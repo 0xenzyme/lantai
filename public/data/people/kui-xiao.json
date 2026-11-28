@@ -29,7 +29,32 @@
       "lane": "end"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "dou-rong",
+      "target": "kui-xiao",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "移书责隗嚣背汉，会高平共破其众"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "cen-peng",
+      "target": "kui-xiao",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "建武八年围嚣于西城，壅谷水灌其城"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "aliases": [

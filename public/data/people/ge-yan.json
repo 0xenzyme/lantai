@@ -28,7 +28,32 @@
       "lane": "general"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "deng-yu",
+      "target": "ge-yan",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "清阳同击铜马，禹进战解延围"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "cen-peng",
+      "target": "ge-yan",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "陇右同役，彭殿后拒嚣诸将全师"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "aliases": [

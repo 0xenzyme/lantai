@@ -29,7 +29,32 @@
       "lane": "end"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "liu-xuan",
+      "target": "dou-rong",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "更始拜融张掖属国都尉，融遂举家西保河西"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "deng-yu",
+      "target": "liu-xuan",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "破其将王匡定河东，奉诏葬更始霸陵"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "aliases": [

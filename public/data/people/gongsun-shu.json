@@ -29,7 +29,32 @@
       "lane": "end"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "feng-yi",
+      "target": "gongsun-shu",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "述屡遣程焉、赵匡扰关中陇右，异辄摧挫"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "cen-peng",
+      "target": "gongsun-shu",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "征蜀死敌，述遣刺客诈降夜刺杀彭"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "aliases": [
