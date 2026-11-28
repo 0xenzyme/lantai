@@ -26,7 +26,32 @@
       "lane": "end"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "gongsun-zan",
+      "target": "zhang-chun",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "瓒奉诏讨张纯张举之叛，石门大破纯"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "liu-yu-yuzhou",
+      "target": "zhang-chun",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "张纯连乌桓叛，虞购募平之，纯首诣虞"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

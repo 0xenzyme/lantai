@@ -27,7 +27,32 @@
       "lane": "general"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "dong-zhuo",
+      "target": "zhang-wen-donghan",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "旧怨忌恨，诬通袁术笞杀温于市"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "zhang-wen-donghan",
+      "target": "gongsun-zan",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "张温发乌桓突骑讨凉州，使涿令瓒将之"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

@@ -64,6 +64,42 @@
       "topicIds": [
         "donghan"
       ]
+    },
+    {
+      "source": "dong-zhuo",
+      "target": "lu-zhi-192",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "废立之议植独抗议，卓怒罢会欲诛之"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "lu-zhi-192",
+      "target": "gongsun-zan",
+      "type": "mentor",
+      "directed": true,
+      "notes": [
+        "瓒少时诣涿郡卢植读经，执弟子之礼"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "lu-zhi-192",
+      "target": "zhang-jiao",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "北中郎将讨角，围广宗垂当拔遭谗征还"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
     }
   ],
   "events": [],
