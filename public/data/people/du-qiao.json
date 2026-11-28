@@ -29,7 +29,44 @@
       "lane": "scholar"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "liu-bao",
+      "target": "du-qiao",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "汉安元年守光禄大夫徇察兖州"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "du-qiao",
+      "target": "liu-zhi",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "与李固同守本议，遭宦谮下狱死"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "du-qiao",
+      "target": "liu-bing",
+      "type": "mentor",
+      "directed": true,
+      "notes": [
+        "太子太傅，高梵迎太子，乔疑不欲从"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "aliases": [

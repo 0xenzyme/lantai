@@ -28,7 +28,56 @@
       "lane": "scholar"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "liu-bao",
+      "target": "li-gu",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "阳嘉二年对策第一，拜议郎多所纳用"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "li-gu",
+      "target": "liu-zhi",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "坚守议立清河王，为冀诬死狱中"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "liu-zuan",
+      "target": "li-gu",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "临危促召太尉固，固伏尸号哭推举侍医"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "liu-bing",
+      "target": "li-gu",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "即位拜太尉参录尚书事，谏太后暮发丧"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "aliases": [

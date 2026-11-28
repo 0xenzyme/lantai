@@ -29,7 +29,32 @@
       "lane": "consort"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "dou-wu",
+      "target": "liu-zhi",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "延熹八年立其女为后；永康中武疏讼党人"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "liu-hong",
+      "target": "dou-wu",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "受其定策迎立；同年九月武遭矫诏族诛"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "aliases": [

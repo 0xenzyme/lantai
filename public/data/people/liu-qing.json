@@ -31,7 +31,56 @@
       "lane": "kin"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "liu-da",
+      "target": "liu-qing",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "建初四年立为太子，七年废为清河王"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "liu-qing",
+      "target": "liu-zhao",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "帝兄，谋诛窦氏令借《外戚传》夜入"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "liu-hu",
+      "target": "liu-qing",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "父清河孝王庆，薨帝遣使吊祭"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "liu-long-shangdi",
+      "target": "liu-qing",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "伯父清河王庆，延平元年就国，子祜嗣统"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "aliases": [

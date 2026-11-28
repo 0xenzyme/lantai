@@ -28,7 +28,32 @@
       "lane": "scholar"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "liu-hu",
+      "target": "zhang-heng",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "雅闻衡善术学，特征拜郎中迁太史令"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "liu-bao",
+      "target": "zhang-heng",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "阳嘉初造候风地动仪，后引侍帷幄讽议"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    }
+  ],
   "events": [
     {
       "id": "zhangheng-didongyi",

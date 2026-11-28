@@ -27,7 +27,32 @@
       "lane": "scholar"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "liu-zhao",
+      "target": "cai-lun",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "元兴元年蔡伦奏上造纸，帝善其能"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "liu-hu",
+      "target": "cai-lun",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "亲政敕伦自致廷尉，伦饮药死"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    }
+  ],
   "events": [
     {
       "id": "cailun-zhizao",

@@ -29,7 +29,32 @@
       "lane": "kin"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "liu-suan",
+      "target": "liu-zhi",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "议立落败，建和元年坐刘文案自杀"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "liu-suan",
+      "target": "liu-zuan",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "议立时李固归心蒜，梁冀独立缵，蒜罢归国"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "aliases": [

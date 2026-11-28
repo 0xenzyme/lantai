@@ -26,7 +26,32 @@
       "lane": "emperor"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "liu-hu",
+      "target": "liu-yi-125",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "崩后阎氏贪立幼年，迎立从弟北乡侯懿"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "liu-bao",
+      "target": "liu-yi-125",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "阎氏立北乡侯，济阴王不得亲临梓宫"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

@@ -27,7 +27,32 @@
       "lane": "consort"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "liu-hu",
+      "target": "deng-zhi-121",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "车骑将军迎立；亲政后遭诬徙罗侯死"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "liu-long-shangdi",
+      "target": "deng-zhi-121",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "骘拜车骑将军仪同三司，帝崩定策禁中"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "aliases": [
