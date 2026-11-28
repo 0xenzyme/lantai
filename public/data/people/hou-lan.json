@@ -29,7 +29,20 @@
       "lane": "end"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "hou-lan",
+      "target": "yang-bing",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "太尉任上劾奏侯览，帝不得已免览官"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "aliases": [
