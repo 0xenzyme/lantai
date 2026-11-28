@@ -30,7 +30,32 @@
       "lane": "general"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "liu-xiu",
+      "target": "dou-rong",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "率五郡会高平共征隗嚣，后拜大司空"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "dou-rong",
+      "target": "dou-xian",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "窦融曾孙，袭外戚世家之绪"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "aliases": [

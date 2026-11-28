@@ -35,6 +35,30 @@
   ],
   "relations": [
     {
+      "source": "cao-cao",
+      "target": "yuan-shu",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "东征袁术，术弃军走渡淮"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "lv-bu",
+      "target": "yuan-shu",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "初拒不受，既婚复绝，布破其军，终不相救"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
       "source": "yuan-shao",
       "target": "yuan-shu",
       "type": "kin",

@@ -28,7 +28,20 @@
       "lane": "general"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "ma-wu",
+      "target": "ma-yuan",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "五溪之役马武受援节度"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "aliases": [

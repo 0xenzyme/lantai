@@ -28,7 +28,32 @@
       "lane": "general"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "liu-zhuang",
+      "target": "geng-bing",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "纳其先击白山之策，遣出居延昆仑塞"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "dou-xian",
+      "target": "geng-bing",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "永元元年同为帅出塞，破北匈奴于稽落山"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "aliases": [

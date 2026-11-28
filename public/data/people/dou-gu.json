@@ -28,7 +28,44 @@
       "lane": "general"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "liu-zhuang",
+      "target": "dou-gu",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "两遣出塞，破呼衍王取伊吾卢置屯田"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "ban-chao",
+      "target": "dou-gu",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "窦固以超为假司马使西域，具上其功效"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "dou-gu",
+      "target": "ma-yuan",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "援戒梁松窦固居高坚自持"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    }
+  ],
   "events": [
     {
       "id": "yongping-xiyu-kaifu",

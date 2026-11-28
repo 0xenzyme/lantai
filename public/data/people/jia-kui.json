@@ -28,7 +28,32 @@
       "lane": "scholar"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "liu-zhuang",
+      "target": "jia-kui",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "重其左氏解诂，令校书郎训中兴颂"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "ban-gu",
+      "target": "jia-kui",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "明帝时同校书，白虎观前共表请杨终与议"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "aliases": [

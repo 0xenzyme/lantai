@@ -29,7 +29,32 @@
       "lane": "kin"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "liu-zhuang",
+      "target": "liu-cang",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "即位拜骠骑将军辅政，永平五年许归藩"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "liu-cang",
+      "target": "ban-gu",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "永平初固弱冠奏记说东平王苍，苍纳之"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "aliases": [

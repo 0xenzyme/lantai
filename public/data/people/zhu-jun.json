@@ -28,7 +28,20 @@
       "lane": "general"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "huangfu-song",
+      "target": "zhu-jun",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "分统四万讨颍川，汝南之役嵩以功归儁"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    }
+  ],
   "events": [
     {
       "id": "huangjin-zhi-luan",

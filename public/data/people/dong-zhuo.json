@@ -87,6 +87,42 @@
       "topicIds": [
         "donghan"
       ]
+    },
+    {
+      "source": "cao-cao",
+      "target": "dong-zhuo",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "拒为骁骑校尉，东归举义兵讨卓"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "dong-zhuo",
+      "target": "lv-bu",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "誓为父子，行止以布自卫，终为布所刺"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "dong-zhuo",
+      "target": "huangfu-song",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "陈仓督卓违其速战议大破王国，卓忌嵩"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
     }
   ],
   "events": [

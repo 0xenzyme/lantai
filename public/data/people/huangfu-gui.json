@@ -31,7 +31,20 @@
       "lane": "general"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "huangfu-gui",
+      "target": "huangfu-song",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "本传称嵩为度辽将军皇甫规之兄子"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "aliases": [
