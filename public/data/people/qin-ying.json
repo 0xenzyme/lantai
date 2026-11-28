@@ -33,24 +33,24 @@
   ],
   "relations": [
     {
-      "source": "ji-jing",
-      "target": "qin-ying",
-      "type": "ruler-subject",
-      "directed": true,
-      "notes": [
-        "周孝王召非子主马于汧渭之间，马大蕃息，乃邑之秦，号曰秦嬴，使续嬴氏祀"
-      ],
-      "topicIds": [
-        "xizhou"
-      ]
-    },
-    {
       "source": "qin-ying",
       "target": "qin-zhong",
       "type": "kin",
       "directed": false,
       "notes": [
         "同出嬴姓，非子为秦之始封，其后仲、庄、襄相承，以救周功列为诸侯"
+      ],
+      "topicIds": [
+        "xizhou"
+      ]
+    },
+    {
+      "source": "ji-pifang",
+      "target": "qin-ying",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "孝王使非子主马于汧、渭之间，邑之秦，使续嬴氏祀，号曰秦嬴"
       ],
       "topicIds": [
         "xizhou"

@@ -28,7 +28,32 @@
       "lane": "king"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "ji-pifang",
+      "target": "ji-xie",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "共王弟辟方立为孝王；孝王崩，诸侯复立懿王太子燮，叔侄相继"
+      ],
+      "topicIds": [
+        "xizhou"
+      ]
+    },
+    {
+      "source": "ji-pifang",
+      "target": "qin-ying",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "孝王使非子主马于汧、渭之间，邑之秦，使续嬴氏祀，号曰秦嬴"
+      ],
+      "topicIds": [
+        "xizhou"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "aliases": [

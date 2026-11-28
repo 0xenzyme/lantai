@@ -28,7 +28,32 @@
       "lane": "king"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "ji-hu",
+      "target": "ji-xie",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "父子。厉王胡为夷王之子"
+      ],
+      "topicIds": [
+        "xizhou"
+      ]
+    },
+    {
+      "source": "ji-pifang",
+      "target": "ji-xie",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "共王弟辟方立为孝王；孝王崩，诸侯复立懿王太子燮，叔侄相继"
+      ],
+      "topicIds": [
+        "xizhou"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "aliases": [
