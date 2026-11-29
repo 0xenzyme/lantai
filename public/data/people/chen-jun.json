@@ -28,7 +28,32 @@
       "lane": "general"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "chen-jun",
+      "target": "wu-han",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "承制拜俊强弩将军，荐俊定太山"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "chen-jun",
+      "target": "geng-yan",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "同讨张步，俊谏闭营待帝，弇言击牛酾酒以待百官"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "aliases": [

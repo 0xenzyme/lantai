@@ -29,7 +29,32 @@
       "lane": "end"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "peng-chong",
+      "target": "wu-han",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "说宠合渔阳上谷突骑南附光武"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "geng-yan",
+      "target": "peng-chong",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "南阳建策首请定彭宠于渔阳，诏弇进讨"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "aliases": [

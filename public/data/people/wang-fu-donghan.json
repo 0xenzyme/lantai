@@ -29,7 +29,20 @@
       "lane": "end"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "duan-jian",
+      "target": "wang-fu-donghan",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "党附王甫枉诛增封，阳球诛甫并及颎"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "aliases": [

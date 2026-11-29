@@ -29,7 +29,32 @@
       "lane": "general"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "ma-cheng",
+      "target": "wu-han",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "十五年率成北击匈奴徙边民"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "lai-she",
+      "target": "ma-cheng",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "与成攻河池下辨遇刺，帝遣成代歙"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "aliases": [
