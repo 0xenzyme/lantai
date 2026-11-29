@@ -5,19 +5,24 @@
   "birthAccuracy": "unknown",
   "death": 168,
   "deathAccuracy": "exact",
-  "title": "太傅，言事不避，与窦武同死",
-  "bio": "汝南平舆人，少有大志，一室不扫而欲扫除天下。为太尉、太傅，与李膺齐名，号为「不畏强御陈仲举」。建宁元年以上疏诛宦官，与窦武谋泄，率官属突入承明门，被执而死。",
+  "birthNote": "原典未载生年；本传云建宁元年遇害时「蕃时年七十余」，通鉴卷56载其自言「蕃以八十之年」，生年不可确指。",
+  "deathNote": "建宁元年九月政变中被执送北寺狱，本传云「即日害之」；灵帝纪系九月丁亥，通鉴卷56系九月辛亥，年份同为168。",
+  "title": "太傅录尚书事，不畏强御，建宁政变死节",
+  "bio": "陈蕃字仲举，汝南平舆人，祖父任河东太守。年十五闲处一室，庭宇芜秽，父友薛勤谓曰：「孺子何不洒埽以待宾客？」答曰：「大丈夫处世，当埽除天下，安事一室乎！」勤知其有清世志，甚奇之。初仕郡，举孝廉，除郎中；遭母忧，弃官行丧；周景辟别驾从事，谏争不合投传而去；公府辟方正皆不就。太尉李固表荐，征拜议郎，再迁乐安太守。时李膺为青州刺史，属城闻风皆自引去，蕃独以清绩留。郡人周璆高洁，唯蕃能致焉，特为置一榻，去则县之。赵宣居墓道服丧二十余年而生五子，蕃罪之。\n\n大将军梁冀威震天下，遣书诣蕃请托，不得通；使者诈求谒，蕃怒笞杀之，坐左转修武令，稍迁拜尚书。零陵、桂阳山贼为害，诏一切得举孝廉、茂才，蕃上疏驳之，忤左右，出为豫章太守。性方峻，不接宾客，唯徐稚来，特设一榻，去则县之；征尚书令，送者不出郭门。延熹二年，上疏荐徐稚等五处士；迁大鸿胪，白马令李云抗疏谏，帝怒当诛，蕃上书救云，与杨秉同坐切责免归。复征拜议郎，数日迁光禄勋；封赏逾制，内宠猥盛，疏谏引「高祖之约，非功臣不侯」，帝颇纳其言，出宫女五百余人。\n\n延熹六年，桓帝校猎广成，蕃上疏谏，言「田野空，朝廷空，仓库空，是谓三空」，不宜扬旗曜武，书奏不纳。与黄琬共典选举，坐势家谮诉免；征尚书仆射，转太中大夫。延熹八年七月，代杨秉为太尉，让于太常胡广、议郎王畅、弛刑徒李膺，帝不许。苏康、管霸排陷忠良，李膺等抵罪，蕃数言其枉，言至流涕，帝不听；刘瓆、成瑨、翟超、黄浮之狱，蕃独上疏言「今寇贼在外，四支之疾；内政不理，心腹之患」，帝愈怒竟无所纳，宦官疾蕃弥甚，犹以蕃名臣不敢加害。延熹九年，太学与李膺、王畅更相褒重，学中语曰「不畏强御，陈仲举」；及膺等以党事下狱，蕃却之不肯平署，极谏言「杜塞天下之口，聋盲一世之人，与秦焚书坑儒，何以为异？」，帝讳其言切，托以蕃辟召非其人，策免之。\n\n永康元年桓帝崩，窦后临朝，诏称蕃「忠清直亮」，拜太傅录尚书事；诸尚书托病不朝，蕃以书责「古人立节，事亡如存」，皆起视事。初桓帝欲立田贵人，蕃争之固，卒立窦后，故临朝委用；灵帝即位封高阳乡侯，蕃章十上固让，竟不受封。蕃与窦武同心戮力，征用名贤李膺、杜密等，天下延颈想望太平；因日食与武定谋，疏请急诛曹节等，太后不纳。建宁元年九月事泄，曹节矫诏诛武；蕃时年七十余，将官属诸生八十余人拔刃突入承明门，呼曰「大将军忠以卫国，黄门反逆，何云窦氏不道邪」，王甫收蕃，执送北寺狱，即日害之；徙家属比景，宗族门生故吏皆禁锢。友人朱震弃官葬之，匿其子逸，后官至鲁相。范晔论曰「以遯世为非义，故屡退而不去；以仁心为己任，虽道远而弥厉」，又称其信义足以携持民心。党人号蕃与窦武、刘淑为三君，言一世之所宗。",
   "tags": [
     "东汉",
-    "党锢"
+    "党锢",
+    "党人三君"
   ],
   "categories": [
+    "chancellor",
     "scholar-official"
   ],
+  "primary": "chancellor",
   "polity": [
     "han"
   ],
-  "gender": "unknown",
+  "gender": "male",
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -87,6 +92,126 @@
       "topicIds": [
         "donghan"
       ]
+    },
+    {
+      "source": "chen-fan",
+      "target": "dou-wu",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "同心戮力谋诛宦官，事泄同见害"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "dou-miao",
+      "target": "chen-fan",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "临朝拜太傅录尚书事，封高阳乡侯"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "liu-hong",
+      "target": "chen-fan",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "即位倚为太傅，死于矫诏之难"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "chen-fan",
+      "target": "liang-ji",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "冀遣书请托不得通，笞杀其使获罪"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "cao-jie-eunuch",
+      "target": "chen-fan",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "节矫诏发难诛武，蕃率属赴难而死"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "chen-fan",
+      "target": "wang-fu-donghan",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "甫让蕃阿党，收执送北寺狱害之"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "chen-fan",
+      "target": "hou-lan",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "蕃疏列览等并乱天下，请急诛"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "chen-fan",
+      "target": "du-mi",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "征用名贤列于朝廷，党狱疏并疏救之"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "chen-fan",
+      "target": "fan-pang",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "党狱上疏极谏，疏举太尉掾范滂"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "chen-fan",
+      "target": "guo-tai",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "太学三万诸生，泰与蕃更相褒重"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
     }
   ],
   "events": [
@@ -102,10 +227,132 @@
     "陈蕃",
     "陈仲举"
   ],
+  "experiences": [
+    {
+      "id": "yanxi-liunian-jian-guangcheng",
+      "label": "谏桓帝校猎广成，极言三空之厄",
+      "year": 163,
+      "yearAccuracy": "exact",
+      "place": "洛阳",
+      "note": "延熹六年十月桓帝校猎广成，蕃时任光禄勋，上疏谏止，言田野空、朝廷空、仓库空是谓三空，兵戎未戢不宜扬旗曜武，书奏不纳。",
+      "sources": [
+        {
+          "work": "后汉书",
+          "part": "陈王列传",
+          "kind": "classic"
+        },
+        {
+          "work": "资治通鉴",
+          "part": "卷54 汉纪四十六",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "yanxi-banian-bai-taiwei",
+      "label": "代杨秉为太尉，让于胡广王畅李膺",
+      "year": 165,
+      "yearAccuracy": "exact",
+      "place": "洛阳",
+      "note": "延熹八年秋七月代杨秉为太尉，让于太常胡广、议郎王畅、弛刑徒李膺，帝不许；又数言李膺、冯绲、刘祐之枉，请加原宥，言至流涕。",
+      "sources": [
+        {
+          "work": "后汉书",
+          "part": "陈王列传",
+          "kind": "classic"
+        },
+        {
+          "work": "资治通鉴",
+          "part": "卷55 汉纪四十七",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "danggu-zhi-huo",
+      "label": "党锢之祸",
+      "event": "danggu-zhi-huo",
+      "yearAccuracy": "unknown",
+      "note": "延熹九年李膺等以党事下狱考实，蕃案经三府却之不肯平署，上疏极谏比之秦焚书坑儒，帝讳其言切，托以蕃辟召非其人策免之。",
+      "sources": [
+        {
+          "work": "后汉书",
+          "part": "陈王列传",
+          "kind": "classic"
+        },
+        {
+          "work": "资治通鉴",
+          "part": "卷55 汉纪四十七",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "jianning-yuan-bai-taifu",
+      "label": "拜太傅录尚书事，封侯十上不受",
+      "year": 168,
+      "yearAccuracy": "exact",
+      "place": "洛阳",
+      "yearNote": "通鉴卷56系拜太傅于建宁元年正月壬午，本传系诏于桓帝崩、窦后临朝之后；取通鉴纪年。",
+      "note": "窦后临朝，以前太尉蕃忠清直亮拜太傅，与窦武、胡广参录尚书事，责托病诸尚书皆起视事；灵帝即位封高阳乡侯食邑三百户，蕃固让章前后十上竟不受封。",
+      "sources": [
+        {
+          "work": "后汉书",
+          "part": "陈王列传",
+          "kind": "classic"
+        },
+        {
+          "work": "资治通鉴",
+          "part": "卷56 汉纪四十八",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "jianning-zhengbian-si",
+      "label": "建宁政变突入承明门，死节北寺狱",
+      "year": 168,
+      "yearAccuracy": "exact",
+      "place": "洛阳",
+      "note": "九月事泄，曹节等矫诏诛武；蕃时年七十余，将官属诸生八十余人拔刃突入承明门，叱王甫被执，送黄门北寺狱即日害之，徙家属比景，宗族门生故吏皆斥免禁锢。",
+      "sources": [
+        {
+          "work": "后汉书",
+          "part": "陈王列传",
+          "kind": "classic"
+        },
+        {
+          "work": "资治通鉴",
+          "part": "卷56 汉纪四十八",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
       "work": "后汉书",
       "part": "陈王列传",
+      "kind": "classic"
+    },
+    {
+      "work": "后汉书",
+      "part": "灵帝纪",
+      "kind": "classic"
+    },
+    {
+      "work": "资治通鉴",
+      "part": "卷54 汉纪四十六",
+      "kind": "classic"
+    },
+    {
+      "work": "资治通鉴",
+      "part": "卷55 汉纪四十七",
+      "kind": "classic"
+    },
+    {
+      "work": "资治通鉴",
+      "part": "卷56 汉纪四十八",
       "kind": "classic"
     }
   ]

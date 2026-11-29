@@ -29,7 +29,56 @@
       "lane": "scholar"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "chen-fan",
+      "target": "du-mi",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "征用名贤列于朝廷，党狱疏并疏救之"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "du-mi",
+      "target": "li-ying",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "名行相次，时人并称李杜，同狱被系"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "dou-wu",
+      "target": "du-mi",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "疏救杜密得原，复与膺同列朝廷"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "du-mi",
+      "target": "zheng-xuan",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "行春见玄为乡啬夫，召署郡职遣就学"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "aliases": [

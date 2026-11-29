@@ -28,7 +28,32 @@
       "lane": "scholar"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "cai-yong",
+      "target": "kong-rong",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "融与邕素善，邕卒引貌类虎贲同坐"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "kong-rong",
+      "target": "zheng-xuan",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "深敬造门执子孙礼，为玄立郑公乡通德门"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "aliases": [
