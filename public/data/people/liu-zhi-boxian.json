@@ -29,7 +29,32 @@
       "lane": "general"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "geng-chun",
+      "target": "liu-zhi-boxian",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "各率宗亲子弟奉光武，又同列十三将军"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "jian-tan",
+      "target": "liu-zhi-boxian",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "同为十三将军，追贼至潞东、平谷"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "aliases": [

@@ -28,7 +28,32 @@
       "lane": "general"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "du-mao",
+      "target": "wang-liang",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "与王梁击五校于魏郡清河东郡，悉平营保"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "ge-yan",
+      "target": "wang-liang",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "同起渔阳，共将突骑南会光武于广阿"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "aliases": [
