@@ -137,7 +137,7 @@
 | [liu-qing](donghan/liu-qing.md) | 刘庆 | 清河孝王刘庆 | full |
 | [liu-suan](donghan/liu-suan.md) | 刘蒜 | 清河王刘蒜 | full |
 | [zhang-bao](donghan/zhang-bao.md) | 张宝 | 张宝 | full |
-| [zhang-liang-donghan](donghan/zhang-liang-donghan.md) | 张梁 | 张梁（黄巾） | full |
+| [zhang-liang-donghan](donghan/zhang-liang-donghan.md) | 张梁 | 张梁 | full |
 | [mi-heng](donghan/mi-heng.md) | 祢衡 | 祢衡 | full |
 | [dong-cheng](donghan/dong-cheng.md) | 董承 | 董承 | full |
 | [zhang-lu](donghan/zhang-lu.md) | 张鲁 | 张鲁 | full |
@@ -165,7 +165,6 @@
 | [cui-shi](donghan/cui-shi.md) | 崔寔 | 崔寔 | full |
 | [zhang-jian](donghan/zhang-jian.md) | 张俭 | 张俭 | full |
 | [yang-biao-donghan](donghan/yang-biao-donghan.md) | 杨彪 | 杨彪 | full |
-| [zhang-liang-184](donghan/zhang-liang-184.md) | 张梁 | 张梁 | full |
 | [sun-cheng](donghan/sun-cheng.md) | 孙程 | 孙程 | full |
 | [bian-zhang](donghan/bian-zhang.md) | 边章 | 边章 | full |
 | [dian-ling](donghan/dian-ling.md) | 滇零 | 滇零 | full |
