@@ -227,7 +227,8 @@ const CORE_CATEGORIES = new Set(['monarch', 'chancellor', 'regent', 'general', '
 
 /**
  * 升档批的完整度要求：自检的其余部分只核对「写出来的内容对不对」，这里核对「规范要求的内容写没写齐」。
- * 核心人物至少 3 条经历，其他人物至少 2 条；已有关系加本次新提的关系合计至少 2 条。
+ * 核心人物至少 3 条经历，其他人物至少 2 条；已有关系加本次新提或修订的关系合计至少 2 条。
+ * 关系合计不设上限，也不为凑数补写史实：原典只有一处交互的人物，用 relationFixes 修订现有边同样计入。
  * 勘误和恢复批不新增内容，不做这项检查。
  */
 function completenessProblems(scope: Scope, id: string, after: string, sidecar: ItemSidecar): string[] {
@@ -240,15 +241,16 @@ function completenessProblems(scope: Scope, id: string, after: string, sidecar: 
   const experiences = person.experiences?.length ?? 0;
   const existing = sidecar.existingRelations?.length ?? 0;
   const proposed = sidecar.relations?.length ?? 0;
+  const fixed = sidecar.relationFixes?.length ?? 0;
   const problems: string[] = [];
   if (experiences < minimum) {
     problems.push(
       `[COMPLETENESS] 升档批要求${core ? '核心人物' : '人物'}至少 ${minimum} 条 experiences，现在是 ${experiences}。不能用 event 关联公共事件的经历，写成自带 year、yearAccuracy 的经历。`,
     );
   }
-  if (existing + proposed < 2) {
+  if (existing + proposed + fixed < 2) {
     problems.push(
-      `[COMPLETENESS] 升档批要求关系合计至少 2 条：已有 ${existing} 条，本次新提 ${proposed} 条。在 items/${id}.json 的 relations 里补有原典依据的关系。`,
+      `[COMPLETENESS] 升档批要求关系合计至少 2 条：已有 ${existing} 条，本次新提 ${proposed} 条，修订 ${fixed} 条。在 items/${id}.json 的 relations 或 relationFixes 里补有原典依据的关系工作。`,
     );
   }
   return problems;
