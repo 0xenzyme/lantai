@@ -309,7 +309,7 @@ test('升档批自检要求写齐经历和关系，核心人物要求更高；�
     );
   };
   const completeness = (result: ReturnType<typeof checkItem>) =>
-    result.problems.filter((problem) => problem.startsWith('[COMPLETENESS]'));
+    result.hints.filter((hint) => hint.startsWith('[COMPLETENESS]'));
 
   initBatch(root, { id: batchId, description: '合成升档批次', author: 'fixture-writer', mode: 'upgrade', ids: [id] });
 
@@ -332,7 +332,7 @@ test('升档批自检要求写齐经历和关系，核心人物要求更高；�
   assert.match(completeness(checkItem(root, batchId, id)).join('\n'), /核心人物至少 3 条 experiences，现在是 2/);
 });
 
-test('升档批里草稿与正式文件相同、但缺少规范要求的内容，不算完成', () => {
+test('升档批里草稿与正式文件相同、但缺少规范期望的内容，不算可送审的升档', () => {
   const data = loadPipeline(join(root, 'pipeline'));
   const qin = data.topics.find((topic) => topic.meta.id === 'qin')!;
   const [id, otherId] = qin.people
@@ -389,8 +389,10 @@ test('升档批里草稿与正式文件相同、但缺少规范要求的内容�
     }),
   );
   // 草稿就是正式原文，init 已经放好，不再改动。
+  // 完整度配额按内容工作流只作提示；但零改动的草稿本身不构成可送审的升档提案。
   const result = checkItem(root, batchId, id);
-  assert.equal(result.unchanged, false, '缺少经历时不能报「与正式文件相同」');
+  assert.equal(result.unchanged, true, '零改动草稿保持「与正式文件相同」终态');
   assert.equal(result.ok, false);
-  assert.match(result.problems.join('\n'), /\[COMPLETENESS\].*experiences/);
+  assert.match(result.hints.join('\n'), /\[COMPLETENESS\].*experiences/);
+  assert.match(result.problems.join('\n'), /^$/, result.problems.join('; '));
 });

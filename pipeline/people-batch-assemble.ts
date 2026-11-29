@@ -226,9 +226,10 @@ function singleBatch(scope: Scope, items: ContentCandidate[]): ContentBatch {
 const CORE_CATEGORIES = new Set(['monarch', 'chancellor', 'regent', 'general', 'poetry', 'literature']);
 
 /**
- * 升档批的完整度要求：自检的其余部分只核对「写出来的内容对不对」，这里核对「规范要求的内容写没写齐」。
+ * 升档批的完整度提示：自检的其余部分只核对「写出来的内容对不对」，这里提示「规范期望的内容写没写齐」。
  * 核心人物至少 3 条经历，其他人物至少 2 条；已有关系加本次新提或修订的关系合计至少 2 条。
- * 关系合计不设上限，也不为凑数补写史实：原典只有一处交互的人物，用 relationFixes 修订现有边同样计入。
+ * 内容工作流的准入门槛不含数量配额，也不为凑数补写史实：原典材料穷尽的人物（仅一处交互、无经历可系年）
+ * 可以合法通过，因此这些缺口以提示呈现，不作为阻断问题。
  * 勘误和恢复批不新增内容，不做这项检查。
  */
 function completenessProblems(scope: Scope, id: string, after: string, sidecar: ItemSidecar): string[] {
@@ -262,19 +263,17 @@ export function checkItem(root: string, batchId: string, id: string): ItemCheck 
   const data = loadPipeline(join(root, 'pipeline'));
   const built = buildItem(data, root, scope, id);
   const problems = [...built.problems];
+  const hints = [...STANDING_HINTS];
   let evidence: EvidenceResult[] = [];
   let external: string[] = [];
   let unchanged = built.unchanged;
   if (built.candidate && unchanged && built.sidecar) {
-    // 升档批里，草稿与正式文件相同但规范要求的内容没写齐（例如没有任何个人经历），不算完成。
-    const gaps = completenessProblems(scope, id, built.candidate.proposal.after, built.sidecar);
-    if (gaps.length) {
-      problems.push(...gaps);
-      unchanged = false;
-    }
+    // 升档批里，草稿与正式文件相同时给出完整度提示。内容工作流的单一准入门槛不含数量配额，
+    // 原典材料穷尽的人物（仅一处交互、无经历可系年）可以合法通过；配额只作提示，不阻断准入。
+    hints.push(...completenessProblems(scope, id, built.candidate.proposal.after, built.sidecar));
   }
   if (built.candidate && !unchanged) {
-    if (built.sidecar) problems.push(...completenessProblems(scope, id, built.candidate.proposal.after, built.sidecar));
+    if (built.sidecar) hints.push(...completenessProblems(scope, id, built.candidate.proposal.after, built.sidecar));
     evidence = checkEvidence(id, built.candidate.proposal.evidence, root);
     problems.push(
       ...evidence
@@ -305,7 +304,7 @@ export function checkItem(root: string, batchId: string, id: string): ItemCheck 
     problems: [...new Set(problems)],
     evidence,
     external,
-    hints: STANDING_HINTS,
+    hints: [...new Set(hints)],
   };
 }
 
