@@ -42,24 +42,34 @@
   ],
   "people": [
     {
-      "id": "ji-hu",
+      "id": "ji-pifang",
       "lane": "king",
       "order": 1
     },
     {
-      "id": "ji-jing",
+      "id": "ji-xie",
       "lane": "king",
       "order": 2
     },
     {
-      "id": "ji-gongsheng",
+      "id": "ji-hu",
       "lane": "king",
       "order": 3
     },
     {
+      "id": "ji-jing",
+      "lane": "king",
+      "order": 4
+    },
+    {
+      "id": "ji-gongsheng",
+      "lane": "king",
+      "order": 5
+    },
+    {
       "id": "ji-yijiu",
       "lane": "king",
-      "order": 4,
+      "order": 6,
       "title": "幽王太子，东迁后的周天子",
       "bio": "被废的嫡子。申侯和他的条在镐京之年交汇，然后他独自向东延伸——西周专题在洛邑门口停住。"
     },
@@ -1793,12 +1803,6 @@
       "note": "同出虢氏，季子白为王季之后，虢叔为王季之弟支庶，皆为周室卿士"
     },
     {
-      "source": "ji-jing",
-      "target": "qin-ying",
-      "type": "ruler-subject",
-      "note": "周孝王召非子主马于汧渭之间，马大蕃息，乃邑之秦，号曰秦嬴，使续嬴氏祀"
-    },
-    {
       "source": "qin-ying",
       "target": "qin-zhong",
       "type": "kin",
@@ -1827,6 +1831,24 @@
       "target": "e-hou-yufang",
       "type": "ruler-subject",
       "note": "厉王世鄂侯驭方率南淮夷、东夷内犯，王命武公之臣禹讨之，鄂遂不竞"
+    },
+    {
+      "source": "ji-xie",
+      "target": "ji-hu",
+      "type": "kin",
+      "note": "父子。厉王胡为夷王之子"
+    },
+    {
+      "source": "ji-pifang",
+      "target": "ji-xie",
+      "type": "kin",
+      "note": "共王弟辟方立为孝王；孝王崩，诸侯复立懿王太子燮，叔侄相继"
+    },
+    {
+      "source": "ji-pifang",
+      "target": "qin-ying",
+      "type": "ruler-subject",
+      "note": "孝王使非子主马于汧、渭之间，邑之秦，使续嬴氏祀，号曰秦嬴"
     }
   ],
   "events": [

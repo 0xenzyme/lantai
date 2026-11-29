@@ -4,6 +4,8 @@
 
 | id | 姓名 | 显示名 | profile |
 | --- | --- | --- | --- |
+| [ji-pifang](xizhou/ji-pifang.md) | 姬辟方 | 周孝王 | full |
+| [ji-xie](xizhou/ji-xie.md) | 姬燮 | 周夷王 | full |
 | [ji-hu](xizhou/ji-hu.md) | 姬胡 | 周厉王 | full |
 | [ji-jing](xizhou/ji-jing.md) | 姬静 | 周宣王 | full |
 | [ji-gongsheng](xizhou/ji-gongsheng.md) | 姬宫湦 | 周幽王 | full |
