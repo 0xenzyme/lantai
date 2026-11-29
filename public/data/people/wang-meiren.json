@@ -5,14 +5,18 @@
   "birthAccuracy": "unknown",
   "death": 181,
   "deathAccuracy": "exact",
+  "birthNote": "本传不载生年及寿数，无可系年，生年留空，标 unknown。",
+  "deathNote": "皇后纪叙王美人娠皇子协，光和四年生协，后遂鸩杀美人；资治通鉴卷58系此事于光和四年（181年）条。",
   "title": "献帝生母，追尊灵怀皇后",
-  "bio": "赵国人，祖父苞为五官中郎将。丰姿色，聪敏有才明，能书会计，以良家子应法相选入掖庭。光和四年生皇子协，为何皇后鸩杀；灵帝大怒欲废后，诸宦官固请得止，协由董太后自养，号曰董侯。帝愍协早失母又思美人，作《追德赋》《令仪颂》。兴平元年献帝追尊王美人为灵怀皇后，改葬文昭陵。",
+  "bio": "王美人史失其名，赵国人，祖父苞为五官中郎将。她丰姿色，聪敏有才明，能书会计，以良家子应法相选入掖庭，得幸于灵帝。\n\n其时何皇后性强忌，后宫莫不震慑。王美人任娠，畏后，乃服药欲除之，而胎安不动，又数梦负日而行。光和四年生皇子协，为何皇后鸩杀。灵帝大怒欲废后，诸宦官固请得止，协由董太后自养，号曰董侯。帝愍协早失母，又思美人，作《追德赋》《令仪颂》悼之。\n\n初平元年，献帝访求母兄王斌，斌将妻子诣长安，赐第宅田业，拜奉车都尉。兴平元年献帝追尊王美人为灵怀皇后，改葬文昭陵：先是帝加元服，有司奏立长秋宫，帝下诏言「皇母前薨，未卜宅兆」，不忍先言后宫之选，于是有司奏追尊，仪比敬、恭二陵，使光禄大夫持节行司空事奉玺绶，王斌与河南尹骆业复土。范晔论曰汉世皇后无谥，皆因帝谥以为称；帝之庶母及蕃王承统者，以追尊之重特为其号，如恭怀、孝崇之比，灵怀即属此列。王美人生前位号止于美人，身后追谥灵怀，荣宠皆自其子。",
   "tags": [
-    "东汉"
+    "东汉",
+    "灵怀皇后"
   ],
   "categories": [
     "consort"
   ],
+  "primary": "consort",
   "polity": [
     "han"
   ],
@@ -38,14 +42,114 @@
       "topicIds": [
         "donghan"
       ]
+    },
+    {
+      "source": "liu-xie-xiandi",
+      "target": "wang-meiren",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "生皇子协即献帝，产后即遭鸩杀"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "liu-hong",
+      "target": "wang-meiren",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "灵帝宠妃，帝作追德赋令仪颂悼之"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "dong-hou-lingdi",
+      "target": "wang-meiren",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "协丧母由董太后自养，号曰董侯"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
     }
   ],
   "events": [],
   "collections": [],
+  "aliases": [
+    "灵怀皇后",
+    "王夫人"
+  ],
+  "experiences": [
+    {
+      "id": "liangjiazi-ru-yeting",
+      "label": "以良家子选入掖庭",
+      "yearAccuracy": "unknown",
+      "note": "赵国人，祖父苞为五官中郎将；丰姿色，聪敏有才明，能书会计，以良家子应法相选入掖庭，得幸于灵帝。",
+      "sources": [
+        {
+          "work": "后汉书",
+          "part": "卷10下 皇后纪下",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "sheng-xie-bei-zhensha",
+      "label": "光和四年生皇子协，为何后鸩杀",
+      "year": 181,
+      "yearAccuracy": "exact",
+      "place": "洛阳",
+      "note": "任娠畏后，服药欲除之而胎安不动，数梦负日而行；生协，后遂鸩杀美人，帝欲废后，诸宦官固请得止。",
+      "sources": [
+        {
+          "work": "后汉书",
+          "part": "卷10下 皇后纪下",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "zhuizun-linghuai-huanghou",
+      "label": "追尊灵怀皇后，改葬文昭陵",
+      "year": 194,
+      "yearAccuracy": "exact",
+      "place": "长安",
+      "note": "兴平元年帝加元服，有司奏立长秋宫，帝诏念皇母前薨未卜宅兆；有司奏追尊王美人为灵怀皇后，改葬文昭陵。",
+      "sources": [
+        {
+          "work": "后汉书",
+          "part": "卷10下 皇后纪下",
+          "kind": "classic"
+        },
+        {
+          "work": "资治通鉴",
+          "part": "卷61",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
       "work": "后汉书",
       "part": "卷10下 皇后纪下",
+      "kind": "classic"
+    },
+    {
+      "work": "资治通鉴",
+      "part": "卷58",
+      "kind": "classic"
+    },
+    {
+      "work": "资治通鉴",
+      "part": "卷61",
       "kind": "classic"
     }
   ]
