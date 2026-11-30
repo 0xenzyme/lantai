@@ -22,7 +22,20 @@
       "lane": "chancellor"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "liang-shi",
+      "target": "liu-hang",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "皇祐五年四月同监议大乐，同列参政"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

@@ -20,7 +20,32 @@
       "lane": "rival"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "huang-qianshan",
+      "target": "zhang-bangchang",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "邦昌僭位潜善趋白帅府，后主邦昌甚力"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "li-bangyan",
+      "target": "zhang-bangchang",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "同日对拜太宰少宰，靖康相继柄国"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [
