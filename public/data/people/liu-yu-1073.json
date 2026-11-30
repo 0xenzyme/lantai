@@ -29,7 +29,20 @@
       "lane": "rival"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "liu-yu-1073",
+      "target": "wanyan-zongbi",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "宋史载兀术恶刘豫，与挞懒入汴执而废之"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    }
+  ],
   "events": [
     {
       "id": "weiqi",

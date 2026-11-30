@@ -29,7 +29,32 @@
       "lane": "rival"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "hu-bi-lie",
+      "target": "liu-zheng-1212",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "整来附献先取襄阳之策，帝曰朕意决矣"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "bo-yan",
+      "target": "liu-zheng-1212",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "整请于伯颜断索焚栅破樊城；闻伯颜入鄂，愤惋而卒"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    }
+  ],
   "events": [
     {
       "id": "xiangyang-zhizhan",

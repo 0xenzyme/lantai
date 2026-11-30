@@ -21,7 +21,44 @@
       "lane": "rival"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "wanyan-aguda",
+      "target": "wanyan-sheng",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "同母弟吴乞买任谙班勃极烈辅政监国，崩后继位"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "wanyan-aguda",
+      "target": "wanyan-sheng",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "同母弟，兄终弟及，是为金太宗"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "wanyan-sheng",
+      "target": "wanyan-zongbi",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "太宗朝奉诏伐宋，自取汤阴至渡江追宋主"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

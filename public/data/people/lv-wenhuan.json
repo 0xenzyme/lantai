@@ -21,7 +21,44 @@
       "lane": "general"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "hu-bi-lie",
+      "target": "lv-wenhuan",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "襄阳出降后入朝，授昭勇大将军、襄汉大都督"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "bo-yan",
+      "target": "lv-wenhuan",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "同列荆湖行省，以降将随军招谕沙洋、鄂州、临安"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "lv-wenhuan",
+      "target": "zhang-hongfan",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "弘范攻拔樊城，襄阳降后偕吕文焕入觐"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [
