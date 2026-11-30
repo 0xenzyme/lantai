@@ -40,18 +40,6 @@
   ],
   "relations": [
     {
-      "source": "liu-chengjun",
-      "target": "zhao-guangyi",
-      "type": "rival",
-      "directed": false,
-      "notes": [
-        "开宝之围，北汉最后的屏障"
-      ],
-      "topicIds": [
-        "wudai"
-      ]
-    },
-    {
       "source": "zhao-guangyi",
       "target": "zhao-kuangyin",
       "type": "kin",
@@ -334,6 +322,30 @@
       "directed": true,
       "notes": [
         "太宗朝续相监修国史，坐多逊事切责降官致仕"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "zhao-guangyi",
+      "target": "xue-juzheng",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "太平兴国初加左仆射，卒时太宗亲临其丧"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "zhao-guangyi",
+      "target": "zhang-qixian",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "太祖遗言留相；太宗擢进士、淳化二年拜相"
       ],
       "topicIds": [
         "song"

@@ -5,14 +5,19 @@
   "birthAccuracy": "unknown",
   "death": 1272,
   "deathAccuracy": "exact",
+  "birthNote": "本传、理宗纪与宰辅表均不载生年；嘉定十六年（1223）进士及拜相、罢相、卒年俱可系年，生年无从推得，置 unknown，不补年份。",
+  "deathNote": "《宋史·度宗本纪》明书咸淳八年二月癸巳卒、赠少师，咸淳八年即公元 1272 年；《续资治通鉴》卷一百七十九与《宋史》本传「八年卒，特贈少師」同。",
   "title": "理宗朝相位上的蜀人",
-  "bio": "淳祐中拜左相，与宦官董宋臣相抗。后以子弟干政罢。咸淳八年卒，特赠少师。",
+  "bio": "谢方叔字德方，威州人。嘉定十六年（1223）举进士，历官监察御史。谏职任上疏请理宗「秉刚德以回上帝之心，奋威断以回天下之势」，谓享玉食珍羞当思两淮流莩转壑，闻管弦钟鼓当念西蜀白骨如山，帝悦。嘉熙四年（1240）史嵩之入相，方叔因论嵩之罢言职，除宗正少卿，又除太常少卿兼国史编修、实录检讨。淳祐五年（1245）六月，兵部侍郎徐元杰暴卒，左司谏方叔奏请鞫狱捕奸，言狱案「将恐纪纲扫地，而国无以为国矣」，遂迁殿中侍御史。六年（1246）兼侍讲，请旌朱熹门人以劝后学，又极言豪强兼并之患，请限民名田，诏皆从之。\n\n淳祐八年（1248）七月，方叔自给事中除端明殿学士、签书枢密院事，十月兼参知政事；九年闰二月正除参知政事，封永康郡侯。十年十一月与吴潜、徐清叟同乞解机政，诏不允。十一年（1251）三月，除知枢密院事兼参知政事；十一月郑清之薨，帝初欲复用史嵩之，中夜忽悟，甲寅拜方叔为左丞相兼枢密使、吴潜为右丞相。在相位屡与理宗问对边备民生，劝帝以爱身育德；十二月入谢，帝降手诏戒毋分朋党，以玄龄、如晦为法，以赵鼎、张浚为戒。\n\n吴潜既退，方叔独相，宝祐二年（1254）进封惠国公。然「子弟干政，若谗余玠之类是也」：方叔家子侄自永康避地云顶，为拒命的统制姚世安厚结求援；方叔遂倡言蜀帅余玠失利戎之心、旦夕有变，又阴嗾世安密求玠之短陈于帝前，余玠郁郁不乐，宝祐元年一夕暴下卒，或谓仰药死。方叔又荐余晦御北兵，晦帅蜀败事，诬奏阆州守王惟忠潜通蒙古，竟弃市。三年（1255），监察御史洪天锡论宦者卢允升、董宋臣，疏留中不下，大宗正寺丞赵崇璠移书责宰相不闻正救，方叔得书有赧色；谗者谓「天锡之论，方叔意也」，方叔疏自解，七月丙辰与徐清叟同日为御史朱应元所劾，八月乙丑罢相。与宦官董宋臣的相抗至此反噬：董宋臣、卢允升犹厚赂太学生林自养上书乞诛方叔，帝诏董槐、程元凤「毋若方叔之负朕也」，数其「持禄固位，政以贿成，诸子无藉」。此后监察御史李衢两劾褫职罢祠；开庆元年（1259）章士元又言其帅蜀误国，更镌秩，窜其子谢修于广南。\n\n景定二年（1261）五月叙复观文殿大学士致仕；七月王惟忠家讼冤，又诏夺合得恩数。度宗即位，帝初听政诏先朝旧臣方叔与赵葵、程元凤等各上言以匡不逮。咸淳四年（1268）四月乾会节，方叔以一琴、一鹤、金丹来进，帝谓其「托名进香，擅进金器」，贾似道疑其观望再相，讽谏官赵顺孙等论之，诏削四秩，夺观文殿大学士、惠国公；卢钺等又论其昨蜀、广败事。七年（1271）十二月特叙复元官，以惠国公致仕；八年（1272）二月癸巳卒，赠少师。《宋史》论曰：「相业无过人者，晚困于权臣，至以玩好丹剂为人主寿，坐是贬削，有愧金镜多矣。」",
   "tags": [
-    "宋"
+    "宋",
+    "南宋",
+    "左丞相"
   ],
   "categories": [
     "chancellor"
   ],
+  "primary": "chancellor",
   "polity": [
     "song"
   ],
@@ -26,13 +31,299 @@
       "lane": "chancellor"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "li-zong",
+      "target": "xie-fangshu",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "帝悦其谏疏，拔至左相，罢复进退皆出御笔"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "zhao-qi",
+      "target": "xie-fangshu",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "初听政诏其上言；乾会节进献后帝诏削其秩"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "wu-qian",
+      "target": "xie-fangshu",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "淳祐十一年同日拜左右相，十年同乞解机政"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "xie-fangshu",
+      "target": "zheng-qingzhi",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "清之薨四日后，方叔接拜左相"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "dong-huai",
+      "target": "xie-fangshu",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "罢相之日董槐接拜右相，代主枢机"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "cheng-yuanfeng",
+      "target": "xie-fangshu",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "罢相后诏董槐程元凤轮日判机政"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "xie-fangshu",
+      "target": "zhao-kui",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "淳祐九年同日除授，葵拜右相、方叔除参政；度宗朝同诏上言"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "du-fan",
+      "target": "xie-fangshu",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "杜范徐元杰相继暴亡，方叔言请鞫狱捕奸"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "xie-fangshu",
+      "target": "yu-jie",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "倡言玠失利戎之心，阴嗾世安伺玠短"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "jia-sidao",
+      "target": "xie-fangshu",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "似道疑其观望再相，讽谏官夺其官爵"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
+  "aliases": [
+    "德方"
+  ],
+  "experiences": [
+    {
+      "id": "jinshi-jiading16",
+      "label": "嘉定十六年进士",
+      "year": 1223,
+      "yearAccuracy": "exact",
+      "note": "本传载嘉定十六年进士，历官监察御史；谏疏请秉刚德、奋威断，以两淮流莩、西蜀白骨为戒，帝悦。",
+      "sources": [
+        {
+          "work": "宋史",
+          "part": "卷四百一十七·列传第一百七十六·谢方叔传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "lun-shisongzhi-1240",
+      "label": "因论史嵩之罢言职",
+      "year": 1240,
+      "yearAccuracy": "exact",
+      "note": "续通鉴卷一百七十（嘉熙四年）：监察御史谢方叔除宗正少卿，以论史嵩之故也；本传又载除太常少卿兼国史编修、实录检讨。",
+      "sources": [
+        {
+          "work": "续资治通鉴",
+          "part": "卷一百七十",
+          "kind": "classic"
+        },
+        {
+          "work": "宋史",
+          "part": "卷四百一十七·列传第一百七十六·谢方叔传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "xian-tian-1246",
+      "label": "旌表朱熹门人、请限民名田",
+      "year": 1246,
+      "yearAccuracy": "exact",
+      "note": "淳祐六年四月戊寅，殿中侍御史谢方叔与左司谏汤中请旌朱熹门人胡安定、吕焘、蔡模以劝后学（续通鉴卷一百七十一）；食货志系六年，言豪强兼并之患，非限民名田有所不可，从之。",
+      "sources": [
+        {
+          "work": "续资治通鉴",
+          "part": "卷一百七十一",
+          "kind": "classic"
+        },
+        {
+          "work": "宋史",
+          "part": "卷一百七十三·食货志",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "bai-zuoxiang-1251",
+      "label": "拜左丞相兼枢密使",
+      "year": 1251,
+      "yearAccuracy": "exact",
+      "note": "理宗纪：淳祐十一年三月戊寅除知枢密院事兼参知政事，十一月甲寅拜左丞相兼枢密使；续通鉴载帝初欲相史嵩之，中夜忽悟，召学士改相二人；宰辅表同系淳祐十一年。",
+      "sources": [
+        {
+          "work": "宋史",
+          "part": "卷四十三·本纪第四十三",
+          "kind": "classic"
+        },
+        {
+          "work": "续资治通鉴",
+          "part": "卷一百七十三",
+          "kind": "classic"
+        },
+        {
+          "work": "宋史",
+          "part": "卷二百一十四·宰辅表",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "baxiang-baoyou3",
+      "label": "为朱应元所劾罢相",
+      "year": 1255,
+      "yearAccuracy": "exact",
+      "note": "理宗纪：宝祐三年七月丙辰，谢方叔、徐清叟以御史朱应元言罢，壬戌特授观文殿大学士、提举临安府洞霄宫；宰辅表系八月乙丑罢，同日董槐拜右丞相。",
+      "sources": [
+        {
+          "work": "宋史",
+          "part": "卷四十四·本纪第四十四",
+          "kind": "classic"
+        },
+        {
+          "work": "宋史",
+          "part": "卷二百一十四·宰辅表",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
       "work": "宋史",
-      "part": "谢方叔传",
+      "part": "卷四百一十七·列传第一百七十六·谢方叔传",
+      "kind": "classic"
+    },
+    {
+      "work": "宋史",
+      "part": "卷四十三·本纪第四十三",
+      "kind": "classic"
+    },
+    {
+      "work": "宋史",
+      "part": "卷四十四·本纪第四十四",
+      "kind": "classic"
+    },
+    {
+      "work": "宋史",
+      "part": "卷四十五·本纪第四十五",
+      "kind": "classic"
+    },
+    {
+      "work": "宋史",
+      "part": "卷四十六·本纪第四十六",
+      "kind": "classic"
+    },
+    {
+      "work": "宋史",
+      "part": "卷一百七十三·食货志",
+      "kind": "classic"
+    },
+    {
+      "work": "宋史",
+      "part": "卷二百一十四·宰辅表",
+      "kind": "classic"
+    },
+    {
+      "work": "宋史",
+      "part": "卷四百一十六·列传第一百七十五·余玠传",
+      "kind": "classic"
+    },
+    {
+      "work": "续资治通鉴",
+      "part": "卷一百七十",
+      "kind": "classic"
+    },
+    {
+      "work": "续资治通鉴",
+      "part": "卷一百七十一",
+      "kind": "classic"
+    },
+    {
+      "work": "续资治通鉴",
+      "part": "卷一百七十三",
+      "kind": "classic"
+    },
+    {
+      "work": "续资治通鉴",
+      "part": "卷一百七十四",
+      "kind": "classic"
+    },
+    {
+      "work": "续资治通鉴",
+      "part": "卷一百七十八",
+      "kind": "classic"
+    },
+    {
+      "work": "续资治通鉴",
+      "part": "卷一百七十九",
       "kind": "classic"
     }
   ]

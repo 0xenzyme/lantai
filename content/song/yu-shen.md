@@ -8,17 +8,116 @@ polity:
   - song
 categories:
   - chancellor
+primary: chancellor
 birthAccuracy: unknown
+birthNote: 本传不载生年与享年，生年无从推算，存 unknown。
 death: 1128
 deathAccuracy: approx
-deathNote: 卒于建炎二年还乡之后，约当年。
+deathNote: 本传载建炎二年（1128）降中大夫、临江军居住，寻以渡江赦恩还乡里卒；「寻」不著月日，卒约在当年，故 approx。
 title: 深谄蔡京的执中学士
 tags:
   - 宋
+  - 北宋
+  - 名相
 sources:
   - work: 宋史
-    part: 余深传
+    part: 卷三百五十二·列传第一百一十一·余深传
     kind: classic
+  - work: 宋史
+    part: 卷二十·徽宗本纪
+    kind: classic
+  - work: 宋史
+    part: 卷二十二·徽宗本纪
+    kind: classic
+  - work: 宋史
+    part: 卷二十三·钦宗本纪
+    kind: classic
+  - work: 宋史
+    part: 卷三百五十一·列传第一百一十·林摅传
+    kind: classic
+experiences:
+  - id: yuanfeng-jinshi-jidi
+    label: 元丰五年进士及第
+    year: 1082
+    yearAccuracy: exact
+    place: 开封
+    note: 进士及第后入仕；崇宁元年自太常博士、著作佐郎改司封员外郎，拜监察御史、殿中侍御史，试辟雍司业，累官御史中丞兼侍读。
+    sources:
+      - work: 宋史
+        part: 卷三百五十二·列传第一百一十一·余深传
+        kind: classic
+  - id: zhang-huaisu-yan
+    label: 治张怀素狱，曲为掩覆蔡京
+    year: 1107
+    yearAccuracy: approx
+    yearNote: 本传不系年；本纪系吴储、吴侔坐与妖人张怀素谋反伏诛于大观元年（1107），林摅传载深时为御史中丞与摅及内侍杂治其狱，故 approx。
+    place: 开封
+    note: 案情牵连蔡京，与开封尹林摅曲为掩覆，狱辞有及蔡京者辄焚之。
+    sources:
+      - work: 宋史
+        part: 卷二十·徽宗本纪
+        kind: classic
+      - work: 宋史
+        part: 卷三百五十一·列传第一百一十·林摅传
+        kind: classic
+      - work: 宋史
+        part: 卷三百五十二·列传第一百一十一·余深传
+        kind: classic
+  - id: daguan-zhizheng
+    label: 大观二年拜尚书左丞，历转中书、门下侍郎
+    year: 1108
+    yearAccuracy: exact
+    place: 开封
+    note: 蔡京力引骤至执政；本纪系拜尚书左丞于大观二年九月辛亥，三年转中书侍郎，四年转门下侍郎。
+    sources:
+      - work: 宋史
+        part: 卷三百五十二·列传第一百一十一·余深传
+        kind: classic
+      - work: 宋史
+        part: 卷二十·徽宗本纪
+        kind: classic
+  - id: xuanhe-taizai
+    label: 宣和元年拜太宰兼门下侍郎，官至左相
+    year: 1119
+    yearAccuracy: exact
+    place: 开封
+    note: 进拜少保、封丰国公，再封卫国、加少傅；本纪系于宣和元年，与王黼同日拜太宰、少宰。
+    sources:
+      - work: 宋史
+        part: 卷三百五十二·列传第一百一十一·余深传
+        kind: classic
+      - work: 宋史
+        part: 卷二十二·徽宗本纪
+        kind: classic
+  - id: xuanhe-zhifu-fuzhou
+    label: 宣和二年罢政，知福州
+    year: 1120
+    yearAccuracy: exact
+    place: 福州
+    note: 福建以取花果扰民，深为言之，徽宗不悦，遂请罢；本纪系罢于宣和二年十一月己亥，仍少傅，授节度使、知福州，本传作镇江军，本纪并钦宗纪作镇西军。宣和二年九月曾加少傅。
+    sources:
+      - work: 宋史
+        part: 卷二十二·徽宗本纪
+        kind: classic
+      - work: 宋史
+        part: 卷三百五十二·列传第一百一十一·余深传
+        kind: classic
+  - id: jianyan-jiangju-huanli
+    label: 建炎二年降居临江军，赦还乡里卒
+    year: 1128
+    yearAccuracy: exact
+    place: 临江军
+    note: 言者累章劾深，益惧丐致仕；建炎二年降中大夫、临江军居住，寻以渡江赦恩还乡里卒。「寻」不著月日，卒约在此年，deathAccuracy 存 approx。
+    sources:
+      - work: 宋史
+        part: 卷三百五十二·列传第一百一十一·余深传
+        kind: classic
 ---
 
-谄附蔡京，结为死党，官至左相。京罢，深亦丐罢。建炎二年赦恩还乡里卒。
+余深是福州人，生年不详。宋神宗元丰五年（1082）进士及第。徽宗崇宁元年（1102），他由太常博士、著作佐郎改司封员外郎，拜监察御史、殿中侍御史，试辟雍司业，累官御史中丞兼侍读。
+
+大观元年（1107），妖人张怀素谋反案发，朝散郎吴储、承议郎吴侔坐与谋反伏诛，余深时为御史中丞，与开封尹林摅及内侍杂治其狱，案中得民士交关书疏数百。案情牵连蔡京，他与林摅曲为掩覆，狱辞有及京者辄焚之，史谓林摅请焚书疏以安反侧，实为蔡京留地。蔡京于是力引两人骤至执政：大观二年（1108）余深以吏部尚书拜尚书左丞，三年转中书侍郎，四年转门下侍郎。京罢，深亦丐罢——蔡京既致仕，余深不自安，累疏请罢，以资政殿学士出知青州。政和二年（1112），蔡京复赴都堂治事，余深复入为门下侍郎，七年拜少宰。
+
+宣和元年（1119），余深为太宰兼门下侍郎，进拜少保，封丰国公，再封卫国，加少傅，官至左相。当时福建因采取花果扰民，余深为之进言，徽宗不悦，他遂请罢政；宣和二年九月再命加少傅，十一月罢为节度使、知福州——本传作镇江军节度使，本纪与钦宗纪并作镇西军节度使。靖康初（1126），加恩特进、观文殿大学士；故事凡仆射、使相、宣徽使皆判州府，他以少傅、节度使居乡郡，史称有司之失。
+
+《宋史》直书「深谄附蔡京，结为死党。京奸谋诡计得助多者，深为首，摅次之」。靖康以后，言者累章弹劾，余深益惧，丐致仕。建炎二年（1128），降中大夫，临江军居住，寻以渡江赦恩还乡里卒，约当年去世。其子日章，亦因言者论劾罢徽猷阁待制。史论并称「邦彦、安中、深、敏辈误国之罪，当正其僇」，余深遂以蔡京死党之首定于史册。
