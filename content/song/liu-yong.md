@@ -8,6 +8,7 @@ polity:
   - song
 categories:
   - poetry
+primary: poetry
 birthAccuracy: unknown
 death: 1053
 deathAccuracy: approx
@@ -19,8 +20,11 @@ aliases:
   - 柳三变
   - 柳屯田
 sources:
-  - work: 宋史
-    part: 柳永传
+  - work: 避暑录话
+    part: 卷下
+    kind: classic
+  - work: 能改斋漫录
+    part: 卷十六·樂府上·柳三變詞
     kind: classic
 ---
 
