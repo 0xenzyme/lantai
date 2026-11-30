@@ -28,7 +28,32 @@
       "lane": "chancellor"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "lu-duoxun",
+      "target": "xue-juzheng",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "开宝中居正沈义伦为相，多逊参知政事同列"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "shen-yilun",
+      "target": "xue-juzheng",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "开宝六年同日拜相，并相至太平兴国初"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

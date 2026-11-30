@@ -26,7 +26,20 @@
       "lane": "rival"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "fang-la",
+      "target": "wang-fu",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "方腊起，黼匿不以告致蔓延破六郡"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    }
+  ],
   "events": [
     {
       "id": "fang-la-qiyi",

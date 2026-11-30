@@ -20,7 +20,32 @@
       "lane": "chancellor"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "ma-tingluan",
+      "target": "wu-qian",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "日食同守局草疏，潜致书相警，答以公论"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "shi-songzhi",
+      "target": "wu-qian",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "同荐于督府，潜后亦号贤相"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [
