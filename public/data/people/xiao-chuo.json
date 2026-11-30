@@ -30,7 +30,32 @@
       "lane": "rival"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "xiao-chuo",
+      "target": "yelv-longxu",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "母睿智皇后萧氏，奉遗诏摄政二十七年，统和二十七年崩"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "xiao-chuo",
+      "target": "yelv-xiuge",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "承天太后称制，命总南面军务便宜从事"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    }
+  ],
   "events": [
     {
       "id": "chanyuan-zhimeng",
