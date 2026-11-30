@@ -20,7 +20,20 @@
       "lane": "chancellor"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "du-fan",
+      "target": "fan-zhong",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "同日并相，清德雅量与之齐名"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

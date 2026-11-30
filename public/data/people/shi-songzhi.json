@@ -28,7 +28,20 @@
       "lane": "chancellor"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "fan-zhong",
+      "target": "shi-songzhi",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "嵩之谒告，诏钟暂领相事，同列至钟致仕"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

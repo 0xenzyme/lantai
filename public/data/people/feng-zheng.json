@@ -20,7 +20,20 @@
       "lane": "chancellor"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "ding-wei",
+      "target": "feng-zheng",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "承明殿太后欲诛谓，拯力解之，谓罢拯继为首相"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

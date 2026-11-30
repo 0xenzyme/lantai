@@ -29,7 +29,20 @@
       "lane": "rival"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "cui-yuzhi",
+      "target": "li-quan",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "全众来归，与之移书宰相谓召外兵必有后忧"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

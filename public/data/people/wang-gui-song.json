@@ -27,7 +27,32 @@
       "lane": "chancellor"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "cai-que",
+      "target": "wang-gui-song",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "同朝为相诳珪争柄，神宗疾又诬珪怀异意"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "han-zhongyan",
+      "target": "wang-gui-song",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "驳王珪南郊画旨专决，事必经三省"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

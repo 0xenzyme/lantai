@@ -20,7 +20,32 @@
       "lane": "chancellor"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "cui-yuzhi",
+      "target": "you-si",
+      "type": "mentor",
+      "directed": true,
+      "notes": [
+        "帅蜀时荐达蜀中知名士，游似居其列"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "fan-zhong",
+      "target": "you-si",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "同在相位，皆谨饬自将而意见不侔"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

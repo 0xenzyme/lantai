@@ -26,7 +26,20 @@
       "lane": "chancellor"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "fan-zhong",
+      "target": "li-zongmian",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "宗勉薨同日除参政，清德与之齐名"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

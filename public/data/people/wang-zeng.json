@@ -20,7 +20,20 @@
       "lane": "chancellor"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "ding-wei",
+      "target": "wang-zeng",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "曾按视皇堂、质居停语，尝谏谓毋执魁柄"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [
