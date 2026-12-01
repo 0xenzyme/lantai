@@ -20,7 +20,20 @@
       "lane": "chancellor"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "du-jing-quan",
+      "target": "wei-juyuan",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "证圣元年正月戊子同贬"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

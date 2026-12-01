@@ -20,7 +20,32 @@
       "lane": "chancellor"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "du-huang-shang",
+      "target": "zhao-jing",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "吏部侍郎遭谗，赵憬救解同案诸人"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    },
+    {
+      "source": "guan-bo",
+      "target": "zhao-jing",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "送咸安公主，憬为册使副"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

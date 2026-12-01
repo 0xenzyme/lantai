@@ -20,7 +20,20 @@
       "lane": "chancellor"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "cui-dunli",
+      "target": "gao-jifu",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "本传称永徽四年代为侍中"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [
