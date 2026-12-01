@@ -23,3 +23,4 @@
 | `06-收录工作流审查.md` | 事件生产与审批流程 | 见 `docs/decisions/event-workflow-implementation.md` 与 `docs/decisions/event-agent-production.md` |
 | `07-分朝代缺口审计.md` | 专题收录缺口盘点 | 无对应决策文档；缺口数量随内容增长已过期，只作历史 |
 | `07-人物补充盘点/` | 人物补充名单 | 无对应决策文档；以 `content/` 与 `pipeline/topics/*/candidates.json` 为准 |
+| `08-先秦760人编排结果.md` | 先秦人物审核结果与待决名单 | 已应用项以 `content/` 为准；待决项保留专题席位 |
