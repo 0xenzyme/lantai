@@ -5,9 +5,9 @@
   "birthAccuracy": "unknown",
   "death": -530,
   "deathAccuracy": "exact",
-  "deathNote": "史记·郑世家「三十六年，簡公卒，子定公寧立」。僖公卒前566，简公立前565，三十六年得前530。",
-  "title": "郑简公，委政子产",
-  "bio": "郑僖公之子，五岁而立。三年，子孔使尉止杀相子驷而欲自立，子产曰「子驷为不可，诛之，今又效之，是乱无时息也」，子孔从之。十二年，诛专权之子孔，以子产为卿。二十二年，吴延陵季子见子产，戒以为政必以礼。三十六年卒。",
+  "deathNote": "《左传》鲁昭公十二年（前530）三月壬申直记郑伯嘉卒；《郑世家》记简公三十六年卒，子定公寧立。",
+  "title": "郑简公，晋楚之间的郑君",
+  "bio": "郑简公嘉是郑釐公之子。《郑世家》记釐公被害后，他五岁即位。即位初，郑国卿族争权。鲁襄公十年，尉止等人杀子驷，又将郑伯劫往北宫。简公是政争中的被劫者，不能把平乱写成其亲自主持。\n\n《郑世家》记简公十二年诛擅权的子孔，用子产为卿。十九年，简公亲赴晋国，为卫君请求还国，后将部分邑封给子产。二十七年夏，简公朝晋；冬天因畏楚灵王之强，又赴楚朝见，子产随行。这几项有郑简公本人参与，与子产个人事迹不同。\n\n《左传》鲁昭公十二年三月壬申记郑伯嘉卒，为前530年。《郑世家》记简公三十六年卒，子寧继位，为郑定公。五岁即位是史书给出的年龄说法，不足以凭空写出精确生年。",
   "polity": [
     "zheng"
   ],
@@ -21,13 +21,90 @@
       "lane": "lord"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "zheng-jiangong",
+      "target": "zheng-xigong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "釐公之子，幼年继位"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    },
+    {
+      "source": "zheng-dinggong",
+      "target": "zheng-jiangong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "定公寧之父，简公卒后继位"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
+  "experiences": [
+    {
+      "id": "survives-zheng-court-revolt",
+      "label": "子驷被杀后遭乱党劫持",
+      "year": -563,
+      "yearAccuracy": "exact",
+      "note": "《左传》鲁襄公十年记尉止等杀子驷、劫郑伯至北宫；当时简公年幼，并非其本人平定叛乱。",
+      "sources": [
+        {
+          "work": "春秋左傳正義",
+          "part": "襄公十年",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "visits-jin-for-wei-ruler",
+      "label": "赴晋请求卫君还国",
+      "yearAccuracy": "unknown",
+      "note": "《郑世家》记简公十九年本人如晋请求卫君还国；未以世家年数换作无独据的确年。",
+      "sources": [
+        {
+          "work": "史記",
+          "part": "鄭世家",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "visits-jin-and-chu",
+      "label": "先后朝晋、楚",
+      "yearAccuracy": "unknown",
+      "note": "《郑世家》记简公二十七年夏朝晋、冬朝楚，子产随行。",
+      "sources": [
+        {
+          "work": "史記",
+          "part": "鄭世家",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
-      "work": "史记",
-      "part": "郑世家",
+      "work": "春秋左傳正義",
+      "part": "襄公十年",
+      "kind": "classic"
+    },
+    {
+      "work": "春秋左傳正義",
+      "part": "昭公十二年",
+      "kind": "classic"
+    },
+    {
+      "work": "史記",
+      "part": "鄭世家",
       "kind": "classic"
     }
   ]

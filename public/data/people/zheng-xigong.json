@@ -21,7 +21,32 @@
       "lane": "lord"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "zheng-chunqiu-chenggong",
+      "target": "zheng-xigong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "釐公惲之父，成公卒后继位"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    },
+    {
+      "source": "zheng-jiangong",
+      "target": "zheng-xigong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "釐公之子，幼年继位"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

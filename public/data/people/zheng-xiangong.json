@@ -21,7 +21,32 @@
       "lane": "lord"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "zheng-dinggong",
+      "target": "zheng-xiangong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "献公蠆之父，定公卒后继位"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    },
+    {
+      "source": "zheng-shenggong",
+      "target": "zheng-xiangong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "郑献公卒后，其子胜继位为郑声公"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

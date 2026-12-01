@@ -21,7 +21,32 @@
       "lane": "lord"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "zheng-chunqiu-chenggong",
+      "target": "zheng-daogong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "悼公之弟，悼公卒后继位"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    },
+    {
+      "source": "zheng-daogong",
+      "target": "zheng-xianggong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "《郑世家》记郑襄公卒，其子沸继位"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [
