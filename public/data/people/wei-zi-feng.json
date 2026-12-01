@@ -5,9 +5,9 @@
   "birthAccuracy": "unknown",
   "death": -548,
   "deathAccuracy": "exact",
-  "deathNote": "春秋左传正义·襄公二十五年（前548）「楚薳子馮卒，屈建為令尹」（raw/春秋/春秋左傳正義/卷36.md:144）。",
-  "title": "楚令尹，逊位以疾",
-  "bio": "楚薳子冯。子庚卒，王使为令尹，访于申叔豫，豫曰「国多宠而王弱，国不可为也」，遂以疾辞。方暑，阙地下冰而床，重茧衣裘，鲜食而寝。卒，屈建为令尹。",
+  "deathNote": "《春秋左傳正義》襄公二十五年传记薳子冯去世，屈建继任令尹；《十二诸侯年表》系鲁襄公二十五年于前548年。",
+  "title": "楚令尹，劝楚康王暂缓攻打舒鸠",
+  "bio": "鲁襄公二十一年（前552年），楚国令尹子庚去世，楚康王命薳子冯接任。薳子冯向申叔豫请教。申叔豫认为楚国受宠的大臣多，楚王势弱，政事难办。薳子冯便称病推辞。《左传》记他在暑天凿地置冰，在上面安床，穿厚衣，少进食。\n\n次年，楚康王杀了令尹子南，再次命薳子冯出任令尹，同时任屈建为莫敖。这一次，薳子冯后来以令尹身份参与楚国军政。\n\n鲁襄公二十四年（前549年），舒鸠应吴国召请而背楚，楚康王驻军荒浦。舒鸠君向楚国使者否认背叛，请求盟誓。楚王仍想发兵，薳子冯劝他先收兵，让百姓休息。若舒鸠不再背叛，就无须兴师；若它再叛，楚国也有讨伐的理由。楚王于是撤军。\n\n前548年，薳子冯去世，屈建接任令尹。后来舒鸠果然再次背叛，屈建率军攻打舒鸠。",
   "polity": [
     "chu"
   ],
@@ -21,13 +21,117 @@
       "lane": "minister"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "xiong-zhao",
+      "target": "wei-zi-feng",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "楚康王再命薳子冯为令尹，后来采纳其撤军之议"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    },
+    {
+      "source": "qu-jian",
+      "target": "wei-zi-feng",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "二人同次受命为令尹、莫敖，屈建后接任令尹"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
+  "experiences": [
+    {
+      "id": "declines-first-appointment",
+      "label": "称病推辞令尹之任",
+      "year": -552,
+      "yearAccuracy": "exact",
+      "note": "子庚去世，楚康王命薳子冯接任。申叔豫认为受宠的大臣多、王势弱，薳子冯称病辞任。",
+      "sources": [
+        {
+          "work": "春秋左傳正義",
+          "part": "襄公二十有一年",
+          "kind": "classic"
+        },
+        {
+          "work": "史記三家註",
+          "part": "十二諸侯年表",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "appointed-after-zinan",
+      "label": "再受命为令尹",
+      "year": -551,
+      "yearAccuracy": "exact",
+      "note": "楚康王杀令尹子南，重新任命薳子冯为令尹，同次任命屈建为莫敖。",
+      "sources": [
+        {
+          "work": "春秋左傳正義",
+          "part": "襄公二十有二年",
+          "kind": "classic"
+        },
+        {
+          "work": "史記三家註",
+          "part": "十二諸侯年表",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "advises-caution-over-shujiu",
+      "label": "劝楚王从荒浦撤军",
+      "year": -549,
+      "yearAccuracy": "exact",
+      "note": "舒鸠向楚使否认叛楚，请求结盟。薳子冯主张先撤军休民，待对方再叛时再出兵，楚康王采纳。",
+      "sources": [
+        {
+          "work": "春秋左傳正義",
+          "part": "襄公二十有四年",
+          "kind": "classic"
+        },
+        {
+          "work": "史記三家註",
+          "part": "十二諸侯年表",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
-      "work": "春秋左传正义",
-      "part": "襄公二十五年",
+      "work": "春秋左傳正義",
+      "part": "襄公二十有一年",
+      "kind": "classic"
+    },
+    {
+      "work": "春秋左傳正義",
+      "part": "襄公二十有二年",
+      "kind": "classic"
+    },
+    {
+      "work": "春秋左傳正義",
+      "part": "襄公二十有四年",
+      "kind": "classic"
+    },
+    {
+      "work": "春秋左傳正義",
+      "part": "襄公二十有五年",
+      "kind": "classic"
+    },
+    {
+      "work": "史記三家註",
+      "part": "十二諸侯年表",
       "kind": "classic"
     }
   ]

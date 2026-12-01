@@ -21,7 +21,20 @@
       "lane": "minister"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "wei-xuangong",
+      "target": "yi-jiang",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "左传记宣公与庶母夷姜生急子"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [
