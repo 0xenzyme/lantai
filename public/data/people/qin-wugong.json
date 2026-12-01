@@ -21,7 +21,32 @@
       "lane": "lord"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "qin-chuzi",
+      "target": "qin-wugong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "出子先取代兄武公，遇害后武公复立"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    },
+    {
+      "source": "qin-degong",
+      "target": "qin-wugong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "武公死后，子白未立，其弟德公继位"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

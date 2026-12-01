@@ -21,7 +21,32 @@
       "lane": "minister"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "ning-xi",
+      "target": "sun-linfu",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "宁喜攻孙氏，孙林父据戚叛"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    },
+    {
+      "source": "ning-zhi",
+      "target": "sun-linfu",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "同为卫大夫，共逐献公并相公孙剽"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

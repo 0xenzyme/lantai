@@ -85,6 +85,8 @@ Use TypeScript with two-space indentation, semicolons, single quotes, and explic
 
 ## Commits and Pull Requests
 
+Create a local commit for each completed, verified stage. Include its verified source changes and matching generated output.
+
 Use concise imperative commit subjects. Existing history commonly uses Conventional Commit-style scopes, such as `feat(xizhou): publish ...`; follow that style for new work when practical. Pull requests should explain the user-visible change, list validation commands, call out content or schema changes, and include screenshots or a short recording for visual changes.
 
 ## Content and Data Rules

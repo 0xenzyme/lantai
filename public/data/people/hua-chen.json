@@ -5,9 +5,9 @@
   "birthAccuracy": "unknown",
   "death": -556,
   "deathAccuracy": "approx",
-  "deathNote": "卒年不详，取前556年为活动下限（非寿数）。依据春秋左传正义·襄公十七年「宋華臣出奔陳。」（raw/春秋/春秋左傳正義/卷33.md:85）。",
+  "deathNote": "生卒不详；以前556年出奔陈为末见可系年活动，非寿数。",
   "title": "宋卿，乱宗室出奔陈",
-  "bio": "宋卿，华阅之弟。襄公十七年阅卒，臣弱其孤皋比之室，使贼杀宰华吴。宋公欲逐之，左师向戌庇之，后惧罪出奔陈。",
+  "bio": "华臣是宋国华氏之卿，华阅的弟弟。《左传》襄公十七年记华阅去世后，华臣侵凌侄儿皋比的家室。传文未说明华臣此举的动机，也没有记下他更早的仕履。\n\n华臣随后使人杀皋比家宰华吴，并囚禁华吴之妻。宋平公听到此事，认为华臣暴乱宗室、扰乱国政，主张逐他出境。左师向戌认为大臣失顺是国家之耻，请求遮掩此事，宋公于是暂时没有驱逐华臣。向戌的处置阻止了即时惩罚，却没有消除华臣的恐惧。\n\n同年十一月，国人追逐一只疯狗，狗跑入华臣家，国人也追了进去。华臣误以为众人将追究自己，遂奔陈。《左传》经文在秋条下书其出奔，注疏解释实际奔陈发生于冬季，记事月份有追书。这里采用前556年为活动年，不因季节书法差异改动年份。\n\n华臣出奔后，寺人柳曾伪造盟约，诬告华合比打算接回华臣一族。这段记载没有说明华臣本人是否归宋。他此后的行踪与卒年均不可考。",
   "polity": [
     "song-guo"
   ],
@@ -21,13 +21,85 @@
       "lane": "minister"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "hua-chen",
+      "target": "hua-yue",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "华臣是华阅弟，兄卒后侵扰其子家室"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    },
+    {
+      "source": "hua-chen",
+      "target": "xiang-xu",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "向戌为华臣遮掩，宋公暂未逐之"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    },
+    {
+      "source": "hua-chen",
+      "target": "hua-yuan",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "华臣为华元之子"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
+  "experiences": [
+    {
+      "id": "huachen-ruoshi",
+      "label": "侵扰华阅家室",
+      "year": -556,
+      "yearAccuracy": "exact",
+      "note": "兄华阅死后侵凌其子皋比之家，并使人杀华吴。",
+      "sources": [
+        {
+          "work": "春秋左傳正義",
+          "part": "襄公十七年",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "huachen-bencheng",
+      "label": "出奔陈国",
+      "year": -556,
+      "yearAccuracy": "exact",
+      "note": "因担忧国人追究，遂离宋奔陈。",
+      "sources": [
+        {
+          "work": "春秋左傳正義",
+          "part": "襄公十七年",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
-      "work": "春秋左传正义",
+      "work": "春秋左傳正義",
       "part": "襄公十七年",
+      "kind": "classic"
+    },
+    {
+      "work": "春秋左傳正義",
+      "part": "昭公二十年",
       "kind": "classic"
     }
   ]

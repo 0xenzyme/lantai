@@ -21,7 +21,20 @@
       "lane": "minister"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "yin-duan",
+      "target": "zi-pi",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "子皮遣印段赴楚告郑国适晋"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

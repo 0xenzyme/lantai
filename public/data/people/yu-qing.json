@@ -3,11 +3,11 @@
   "name": "虞卿",
   "display": "虞卿",
   "birthAccuracy": "unknown",
-  "death": -255,
+  "death": -259,
   "deathAccuracy": "approx",
-  "deathNote": "生卒不详，取前255年为活动年（非寿数）。据史记·平原君虞卿列传（raw/先秦-西汉/史記/卷076-平原君虞卿列傳.md:38）「虞卿者，遊説之士也。躡蹻檐簦説趙孝成王」。此句无绝对年，年份从台账。",
-  "title": "赵上卿，不割地事秦",
-  "bio": "游说之士，蹑蹻檐簦说赵孝成王，一见赐黄金百镒、白璧一双，再见为赵上卿，故号虞卿。长平既败，秦索六城，虞卿谓「秦以其力攻其所不能取，倦而归；王又以其力之所不能取以送之，是助秦自攻也」，请以六城赂齐以取偿于秦。赵王从之，封虞卿以一城。其后困于魏齐，著书见意。",
+  "deathNote": "《资治通鉴》卷五周赧王五十六年（前259）载虞卿议割地求和、弃相印携魏齐出赵；前259是本人活动年，不是卒年。",
+  "title": "赵上卿，反对割地事秦",
+  "bio": "虞卿是以游说入赵的人。《史记》说他穿草鞋、背伞初见赵孝成王，获金与白璧，再见便拜为赵上卿。原典没有他的籍贯和生年，也没有记载他在入赵以前的仕历。他的地位来自对赵王的直接进言。\n\n长平战事不利，赵王想向秦求和。楼昌主张重使赴秦；虞卿指出和议由秦决定，应先以重宝结交楚、魏，使秦担心合纵，然后才可能谈判。赵王不听，派郑朱入秦；虞卿预言秦将显重使者以阻诸侯救赵，秦果然接待郑朱而不与赵媾和。《资治通鉴》把这段议论系于前260年。\n\n秦解邯郸围后向赵索取六县。虞卿反对把秦军无力夺取的地方主动割给秦，建议改以六城结交齐国，借诸侯之力向秦取偿。赵王采纳其策，虞卿东见齐王，秦使随即到赵；赵封虞卿一城。其后魏请求合纵，虞卿又劝赵王接受。这些行动显示他并非一味拒和，而是主张先争取可用于谈判的外援。\n\n后来魏齐遭秦追索，虞卿不顾相印与封侯，携他离赵奔魏。魏齐死后，虞卿困于大梁，著《虞氏春秋》八篇，借史事讥刺政失。《史记》没有交代虞卿的死期；前259年只定位他晚期仍在活动。",
   "polity": [
     "zhao"
   ],
@@ -21,13 +21,115 @@
       "lane": "minister"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "zhao-xiaochengwang",
+      "target": "yu-qing",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "孝成王两见即拜上卿，后采其联齐策"
+      ],
+      "topicIds": [
+        "zhanguo"
+      ]
+    },
+    {
+      "source": "yu-qing",
+      "target": "zhao-sheng",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "同在赵廷谋长平后和战，并经平原君议合纵"
+      ],
+      "topicIds": [
+        "zhanguo"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
+  "works": [
+    {
+      "id": "yu-shi-chunqiu",
+      "title": "虞氏春秋",
+      "kind": "book",
+      "note": "《史记》记困梁时著八篇，今仅据题名与篇数著录。",
+      "sources": [
+        {
+          "work": "史记",
+          "part": "平原君虞卿列传",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
+  "experiences": [
+    {
+      "id": "yuqing-shangqing",
+      "label": "受拜赵上卿",
+      "yearAccuracy": "unknown",
+      "note": "两次游说孝成王，得赵上卿位。",
+      "sources": [
+        {
+          "work": "史记",
+          "part": "平原君虞卿列传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "yuqing-changping",
+      "label": "长平劝结楚魏",
+      "yearAccuracy": "exact",
+      "note": "长平失利时劝王联络楚、魏，以求和为势。",
+      "sources": [
+        {
+          "work": "资治通鉴",
+          "part": "卷005",
+          "kind": "classic"
+        }
+      ],
+      "year": -260
+    },
+    {
+      "id": "yuqing-six",
+      "label": "拒割六县求和",
+      "yearAccuracy": "exact",
+      "note": "反对把秦军未取之地割秦，并建议结齐。",
+      "sources": [
+        {
+          "work": "资治通鉴",
+          "part": "卷005",
+          "kind": "classic"
+        }
+      ],
+      "year": -259
+    },
+    {
+      "id": "yuqing-exile",
+      "label": "弃相印救魏齐",
+      "yearAccuracy": "exact",
+      "note": "携魏齐离赵，后困魏并著书。",
+      "sources": [
+        {
+          "work": "资治通鉴",
+          "part": "卷005",
+          "kind": "classic"
+        }
+      ],
+      "year": -259
+    }
+  ],
   "sources": [
     {
       "work": "史记",
       "part": "平原君虞卿列传",
+      "kind": "classic"
+    },
+    {
+      "work": "资治通鉴",
+      "part": "卷005",
       "kind": "classic"
     }
   ]

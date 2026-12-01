@@ -21,7 +21,32 @@
       "lane": "lord"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "ju-gonggong",
+      "target": "ju-zhuqiugong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "庚舆是著丘公之弟，后为莒共公"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    },
+    {
+      "source": "ju-jiaogong",
+      "target": "ju-zhuqiugong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "著丘公卒后其子郊公继位"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

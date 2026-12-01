@@ -5,19 +5,15 @@
   "birthAccuracy": "unknown",
   "death": -532,
   "deathAccuracy": "exact",
-  "deathNote": "今本竹书纪年·晋纪「景王十三年，十月，晋平公卒」。",
-  "title": "二十四载，齐晋鞀之战",
-  "bio": "悼公之子。即位之初，韩不信、魏不信等兴乱，后渐定。前589年齐晋战于鞀，齐败归汶阳之田。前582年平丘之会，晋人疑齐，宋华元居间会诸侯于新城。前532年卒。",
+  "deathNote": "《史記·晉世家》平公二十六年卒；《今本竹書紀年·晉紀》景王十三年十月记卒，《史記三家註·十二諸侯年表》对应前532年。",
+  "title": "晋君，伐齐与栾逞之乱",
+  "bio": "晋平公名彪，是悼公之子。悼公去世后他继位。平公元年晋军伐齐，齐军在靡下败退，晋军追围临淄。\n\n平公八年，流亡齐国的栾逞从曲沃袭入晋都绛。平公一度欲自杀，范献子制止并率众击败栾逞；曲沃方面随后杀栾逞，晋灭其族。平公十四年，吴延陵季子出使晋国，认为晋政终将归于赵、韩、魏三家。十九年，晏婴使晋，叔向对他说晋君厚赋建台池而政在私门。史书把晋国内政隐忧放在这些具体交往中，不应把后世三家分晋写作平公朝已成事实。\n\n《晋世家》记平公二十六年卒，子夷继位。《今本竹书纪年》将其卒系周景王十三年十月，《十二诸侯年表》对应前532年。原典没有记平公生年，不能以在位二十六年倒算寿数。",
   "tags": [
-    "鞀之战",
-    "平丘之会",
-    "韩魏兴乱"
+    "晋国"
   ],
   "categories": [
-    "monarch",
-    "vassal"
+    "monarch"
   ],
-  "primary": "vassal",
   "polity": [
     "jin-guo"
   ],
@@ -55,6 +51,30 @@
       "topicIds": [
         "chunqiu"
       ]
+    },
+    {
+      "source": "jin-pinggong",
+      "target": "jin-zhaogong-2",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "平公卒，子夷继立为昭公"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    },
+    {
+      "source": "jin-pinggong",
+      "target": "qiguo-xiaogong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "孝公是晋平公母悼夫人的兄弟，平公之舅"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
     }
   ],
   "events": [],
@@ -62,15 +82,61 @@
   "aliases": [
     "晋平公"
   ],
+  "experiences": [
+    {
+      "id": "jinping-qishu",
+      "label": "即位后晋军伐齐",
+      "yearAccuracy": "unknown",
+      "note": "平公元年晋伐齐，齐军败，晋军追围临淄。",
+      "sources": [
+        {
+          "work": "史記",
+          "part": "晉世家",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "jinping-luancheng",
+      "label": "平定栾逞袭绛之乱",
+      "yearAccuracy": "unknown",
+      "note": "平公八年栾逞率兵袭绛，范献子阻平公自杀，击败栾逞。",
+      "sources": [
+        {
+          "work": "史記",
+          "part": "晉世家",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "jinping-death",
+      "label": "平公卒，昭公继位",
+      "yearAccuracy": "unknown",
+      "note": "平公二十六年卒，子夷继为昭公。",
+      "sources": [
+        {
+          "work": "史記",
+          "part": "晉世家",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
-      "work": "史记",
-      "part": "晋世家",
+      "work": "史記",
+      "part": "晉世家",
       "kind": "classic"
     },
     {
-      "work": "今本竹书纪年",
-      "part": "晋纪",
+      "work": "今本竹書紀年",
+      "part": "晉紀",
+      "kind": "classic"
+    },
+    {
+      "work": "史記三家註",
+      "part": "十二諸侯年表",
       "kind": "classic"
     }
   ]

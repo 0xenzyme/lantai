@@ -21,7 +21,20 @@
       "lane": "minister"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "kong-ning",
+      "target": "yi-xingfu",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "二人同请杀泄冶，同奔楚又同归陈"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

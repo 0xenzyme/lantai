@@ -5,13 +5,12 @@
   "birthAccuracy": "unknown",
   "death": -698,
   "deathAccuracy": "exact",
-  "deathNote": "史记·齐太公世家「三十三年，釐公卒，太子诸儿立，是为襄公」记在位三十三年。卒年由其父齐庄公（姜购，前731，竹书纪年·晋纪「平王四十年，齐庄公卒」）在位六十四年后推得。",
-  "title": "襄公之子，齐桓公霸业之始",
-  "bio": "桓公之子，庄公之孙。襄公为公孙无知所弑，弟亏立，雍林人杀无知，召齐人立之。九年鲁隐公初立，即齐桓公霸业的起点。三十三年卒，在位三十三年。齐自此为桓公诸子争位之世。",
+  "deathNote": "史記·齊太公世家记齐釐公三十三年卒，太子诸儿继立；以其九年为鲁隐公元年（前722）推得三十三年为前698年。",
+  "title": "齐国国君，齐襄公之父",
+  "bio": "姜禄甫是齐庄公之子，继父为齐国国君，史称齐釐公。《史记·齐太公世家》用在位年数记述其事，未载生年。釐公九年，鲁隐公初立；十九年，鲁桓公弑隐公而自立。这两条纪年把釐公在位时期与鲁国政局联系起来，也可用于推定他逝世的绝对年份。\n\n釐公二十五年，北戎攻齐。郑国派太子忽来救援，釐公欲将女儿嫁给忽，忽以郑小齐大、不相匹配为由辞谢。史书只记援齐与议婚的结果，未记釐公如何部署齐军，不能据此写成他亲自领兵击退北戎。\n\n釐公三十二年，同母弟夷仲年去世。釐公疼爱夷仲年之子公孙无知，给他的秩服与供养比照太子。次年釐公去世，太子诸儿继位，即齐襄公。无知后来弑襄公，成为齐国继位纷争中的关键人物；釐公生前提高无知待遇，是这一冲突的前史，但不能据后事倒推釐公已有废立意图。",
   "tags": [
-    "桓公之子",
-    "襄公之弟",
-    "桓公霸业之始"
+    "齐襄公之父",
+    "公孙无知之叔"
   ],
   "categories": [
     "monarch",
@@ -31,17 +30,99 @@
       "lane": "lord"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "qi-chunqiu-ligong",
+      "target": "qi-xianggong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "诸儿为釐公太子，继承其位"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    },
+    {
+      "source": "gongsun-wuzhi",
+      "target": "qi-chunqiu-ligong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "无知为釐公同母弟之子，秩服比太子"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "aliases": [
     "齐釐公",
     "釐公禄甫"
   ],
+  "experiences": [
+    {
+      "id": "qixigong-jili",
+      "label": "继齐庄公之位",
+      "yearAccuracy": "unknown",
+      "note": "齐庄公在位六十四年卒，禄甫继位。",
+      "sources": [
+        {
+          "work": "史記",
+          "part": "齊太公世家",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "qixigong-beirong",
+      "label": "北戎侵齐",
+      "year": -706,
+      "yearAccuracy": "exact",
+      "note": "釐公二十五年，北戎攻齐，郑太子忽来援；釐公欲嫁女，忽辞。",
+      "sources": [
+        {
+          "work": "史記",
+          "part": "齊太公世家",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "qixigong-wuzhi",
+      "label": "宠公孙无知",
+      "year": -699,
+      "yearAccuracy": "exact",
+      "note": "釐公三十二年，同母弟夷仲年卒；釐公令其子公孙无知的秩服奉养比于太子。",
+      "sources": [
+        {
+          "work": "史記",
+          "part": "齊太公世家",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "qixigong-death",
+      "label": "釐公卒，诸儿继位",
+      "year": -698,
+      "yearAccuracy": "exact",
+      "note": "釐公三十三年卒，太子诸儿继位，是为齐襄公。",
+      "sources": [
+        {
+          "work": "史記",
+          "part": "齊太公世家",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
-      "work": "史记",
-      "part": "齐太公世家",
+      "work": "史記",
+      "part": "齊太公世家",
       "kind": "classic"
     }
   ]

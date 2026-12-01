@@ -5,9 +5,9 @@
   "birthAccuracy": "unknown",
   "death": -550,
   "deathAccuracy": "exact",
-  "deathNote": "春秋左传·襄公二十三年（前550）「二十三年，春，杞孝公卒，晉悼夫人喪之」（raw/春秋/春秋左傳正義/卷35.md:102）。经书杞伯匄卒，匄即孝公。",
-  "title": "杞国国君，事晋以存",
-  "bio": "杞伯，名匄。杞微弱，介于齐、鲁、宋之间，事晋以自存。卒，晋悼夫人为之丧。子隐公乞立。",
+  "deathNote": "《春秋左傳正義·襄公二十三年》经书杞伯匄卒，传称杞孝公卒，鲁襄公二十三年为前550年；《史记·陈杞世家》称孝公丐。",
+  "title": "杞国国君，卒于前550年",
+  "bio": "杞孝公名丐，是杞桓公之子。《史记·陈杞世家》记桓公卒后孝公继位，孝公在位十七年。经传没有记其即位以前的个人经历或生年，世家也没有详述他在位中的单独政事。\n\n鲁襄公二十三年（前550年）春，经文书杞伯匄卒，后来又记葬杞孝公；传文也明确称杞孝公卒。其名与谥号可由经传、《史记》相互对照。弟弟益姑在他死后继位，即杞文公。\n\n《左传》记晋悼夫人为孝公服丧。杜预注称悼夫人是晋平公之母，也是孝公的姊妹。晋平公没有因母亲服丧而停止奏乐，传文以礼责之。此事说明杞君室与晋国君室有姻亲关系，却不是孝公自己向晋国出使的记载。",
   "polity": [
     "qi-guo"
   ],
@@ -21,12 +21,95 @@
       "lane": "lord"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "qiguo-huangong",
+      "target": "qiguo-xiaogong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "《杞世家》记桓公卒，子孝公丐立"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    },
+    {
+      "source": "qiguo-wengong",
+      "target": "qiguo-xiaogong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "《杞世家》记孝公卒，弟文公益姑立"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    },
+    {
+      "source": "jin-pinggong",
+      "target": "qiguo-xiaogong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "孝公是晋平公母悼夫人的兄弟，平公之舅"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
+  "experiences": [
+    {
+      "id": "succeeds-huangong",
+      "label": "桓公卒，孝公继位",
+      "year": -567,
+      "yearAccuracy": "approx",
+      "yearNote": "《史记》仅记父死子继；桓公前567年卒见《左传》，孝公当在其后继位。",
+      "note": "世家记杞桓公姑容卒后，其子丐继为孝公。",
+      "sources": [
+        {
+          "work": "史記",
+          "part": "陳杞世家",
+          "kind": "classic"
+        },
+        {
+          "work": "春秋左傳正義",
+          "part": "襄公六年",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "xiaogong-dies",
+      "label": "杞伯匄卒，晋悼夫人服丧",
+      "year": -550,
+      "yearAccuracy": "exact",
+      "note": "经、传记杞孝公卒；晋悼夫人是其姊妹，因而服丧。",
+      "sources": [
+        {
+          "work": "春秋左傳正義",
+          "part": "襄公二十三年",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
-      "work": "春秋左传",
+      "work": "史記",
+      "part": "陳杞世家",
+      "kind": "classic"
+    },
+    {
+      "work": "春秋左傳正義",
+      "part": "襄公六年",
+      "kind": "classic"
+    },
+    {
+      "work": "春秋左傳正義",
       "part": "襄公二十三年",
       "kind": "classic"
     }

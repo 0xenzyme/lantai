@@ -21,7 +21,20 @@
       "lane": "lord"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "zheng-shenggong",
+      "target": "han-da",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "罕达在郑声公时率师多次对外作战"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

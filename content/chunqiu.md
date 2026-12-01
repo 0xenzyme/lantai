@@ -73,7 +73,7 @@
 | [qi-yanruz](chunqiu/qi-yanruz.md) | 姜荼 | 齐晏孺子 | full |
 | [qi-daogong](chunqiu/qi-daogong.md) | 姜阳生 | 齐悼公 | full |
 | [qi-jiangong](chunqiu/qi-jiangong.md) | 姜壬 | 齐简公 | full |
-| [qi-pinggong](chunqiu/qi-pinggong.md) | 姜驩 | 齐平公 | full |
+| [qi-pinggong](chunqiu/qi-pinggong.md) | 姜驁 | 齐平公 | full |
 | [xiong-mi](chunqiu/xiong-mi.md) | 熊眴 | 楚蚡冒 | full |
 | [xiong-tong](chunqiu/xiong-tong.md) | 熊通 | 楚武王 | full |
 | [xiong-zi](chunqiu/xiong-zi.md) | 熊赀 | 楚文王 | full |
@@ -284,7 +284,7 @@
 | [hua-yuan](chunqiu/hua-yuan.md) | 华元 | 华元 | full |
 | [hua-yue](chunqiu/hua-yue.md) | 华阅 | 华阅 | full |
 | [huang-guofu](chunqiu/huang-guofu.md) | 皇国父 | 皇国父 | full |
-| [ji-sun-si](chunqiu/ji-sun-si.md) | 季孙斯 | 季孙斯 | full |
+| [ji-sun-si](chunqiu/ji-sun-si.md) | 季孙斯 | 季桓子 | full |
 | [ji-zhong](chunqiu/ji-zhong.md) | 祭仲 | 祭仲 | full |
 | [kong-da](chunqiu/kong-da.md) | 孔达 | 孔达 | full |
 | [kong-kui](chunqiu/kong-kui.md) | 孔悝 | 孔悝 | full |
@@ -300,9 +300,9 @@
 | [luan-zhi](chunqiu/luan-zhi.md) | 栾枝 | 栾枝 | full |
 | [lv-sheng](chunqiu/lv-sheng.md) | 吕甥 | 吕甥 | full |
 | [mengming-shi](chunqiu/mengming-shi.md) | 孟明视 | 孟明视 | full |
-| [mengsun-heji](chunqiu/mengsun-heji.md) | 仲孙何忌 | 仲孙何忌 | full |
-| [mengsun-mie](chunqiu/mengsun-mie.md) | 仲孙蔑 | 仲孙蔑 | full |
-| [mengsun-su](chunqiu/mengsun-su.md) | 仲孙速 | 仲孙速 | full |
+| [mengsun-heji](chunqiu/mengsun-heji.md) | 仲孙何忌 | 孟懿子 | full |
+| [mengsun-mie](chunqiu/mengsun-mie.md) | 仲孙蔑 | 孟献子 | full |
+| [mengsun-su](chunqiu/mengsun-su.md) | 仲孙速 | 孟庄子 | full |
 | [nan-zi](chunqiu/nan-zi.md) | 南子 | 南子 | full |
 | [nang-wa](chunqiu/nang-wa.md) | 囊瓦 | 囊瓦 | full |
 | [ning-xi](chunqiu/ning-xi.md) | 宁喜 | 宁喜 | full |

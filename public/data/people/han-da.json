@@ -5,9 +5,9 @@
   "birthAccuracy": "unknown",
   "death": -482,
   "deathAccuracy": "approx",
-  "deathNote": "卒年不详，取前482年为活动下限（非寿数）。依据春秋左传正义·哀公十三年「十有三年，春，鄭罕達帥師取宋師於嵒」（raw/春秋/春秋左傳正義/卷59.md:70）。",
-  "title": "郑大夫，嵒之役",
-  "bio": "郑大夫罕达，郑之良将也。哀公十三年，宋师伐郑，罕达逆击，大败之于嵒，获其二帅以归。",
+  "deathNote": "生卒不详；以《左传》哀公十三年取宋师于嵒（前482）为末见活动年，非寿数。",
+  "title": "郑卿，嵒之役",
+  "bio": "罕达是郑国卿，传文又称子姚、武子賸。《左传》注称他是子齹之子、子皮之孙。其出生年份没有可核纪事；他在定公、哀公时期连续领兵，构成其人物时间轴的可靠依据。\n\n定公十五年，罕达率郑军伐宋，并在老丘击败宋军。传文将这次战事与宋公子地奔郑相连，说明郑国出兵有安置宋国来奔者的考虑。罕达此时已作为郑军主将出现在经文中，不只是作为郑国卿的名字列于世系。\n\n哀公二年，晋赵鞅与郑罕达在铁交战，郑军败绩。传文还记郑人送粮支援晋国范氏，罕达以子姚之称参与其事。此前他在老丘胜宋，此役则败于晋军。\n\n晚年宋郑又争嵒、戈、鍚等地。哀公十二年宋军围嵒，罕达率军救援并围宋师；十三年春，郑军在嵒取宋师。此役是罕达最后可直接系年的活动。经传没有记下他的卒年。",
   "polity": [
     "zheng"
   ],
@@ -21,12 +21,91 @@
       "lane": "minister"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "han-da",
+      "target": "zhao-yang",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "铁之战两军主将，郑师败绩"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    },
+    {
+      "source": "zheng-shenggong",
+      "target": "han-da",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "罕达在郑声公时率师多次对外作战"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
+  "experiences": [
+    {
+      "id": "handa-laoqiu",
+      "label": "老丘败宋师",
+      "year": -495,
+      "yearAccuracy": "exact",
+      "note": "定公十五年，罕达率郑师伐宋，败宋师于老丘。",
+      "sources": [
+        {
+          "work": "春秋左傳正義",
+          "part": "定公十五年",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "handa-tiezhi",
+      "label": "铁之战败于晋",
+      "year": -493,
+      "yearAccuracy": "exact",
+      "note": "率郑师与赵鞅所率晋师交战，郑师败绩。",
+      "sources": [
+        {
+          "work": "春秋左傳正義",
+          "part": "哀公二年",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "handa-yanzhi",
+      "label": "嵒之役取宋师",
+      "year": -482,
+      "yearAccuracy": "exact",
+      "note": "救嵒后围宋师，次年春取宋师于嵒。",
+      "sources": [
+        {
+          "work": "春秋左傳正義",
+          "part": "哀公十三年",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
-      "work": "春秋左传正义",
+      "work": "春秋左傳正義",
+      "part": "定公十五年",
+      "kind": "classic"
+    },
+    {
+      "work": "春秋左傳正義",
+      "part": "哀公二年",
+      "kind": "classic"
+    },
+    {
+      "work": "春秋左傳正義",
       "part": "哀公十三年",
       "kind": "classic"
     }

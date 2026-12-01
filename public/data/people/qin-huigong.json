@@ -21,7 +21,20 @@
       "lane": "lord"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "qin-daogong",
+      "target": "qin-huigong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "春秋秦惠公卒，子悼公继位"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

@@ -4,13 +4,13 @@
   "display": "齐灵公",
   "birthAccuracy": "unknown",
   "death": -554,
-  "deathAccuracy": "approx",
-  "deathNote": "史记未记灵公在位年数。卒年由其父顷公卒（前582）与崔杼迎故太子光立庄公（庄公前548）之间推定，作约年。左传·襄公二十八年（前545）载齐侯使子家告于晋，是其末年。",
-  "title": "弑惠公诸子而立，为崔杼所立",
-  "bio": "顷公之子。初立，贵妃有宠，崔杼立之。九年，栾书弑晋厉公，晋伐齐。又八年，高国田氏以庆封为相，害伯子牙，栾公首亦见杀。灵公疾，崔杼迎故太子光而立之，是为庄公。",
+  "deathAccuracy": "exact",
+  "deathNote": "《春秋左傳正義·襄公十九年》传记五月壬辰晦齐灵公卒，杜预注说明经书七月辛卯是光定位后才报丧；《十二诸侯年表》系前554年。",
+  "title": "废太子光而立牙，卒后光正式即位",
+  "bio": "齐灵公名环，是齐顷公无野的儿子。《史记》记顷公死后，环继位。灵公十九年立公子光为太子，使高厚辅佐。其在位年数与鲁《春秋》纪年可互相参照，具体条目仍应按各书自身的纪年叙述。\n\n灵公二十七年，晋军攻齐，齐师败，灵公退入临淄。晏婴曾劝他停止退走，灵公没有采纳；晋军围临淄，焚外郭而去。这是灵公亲历的一次齐国军事危机，不能把晋军的行动算作灵公的功绩。\n\n灵公后来又因宠妾戎姬之请，废原太子光，改立仲姬所生的牙；仲姬曾劝阻他废光。灵公病重时，崔杼迎旧太子光并拥立他；灵公去世后，光正式即位。《史记》记灵公五月壬辰去世，光即位后杀牙和戎姬。《左传》鲁襄公十九年传文记五月壬辰晦灵公卒，与《史记》五月壬辰相合；《春秋》经文则书七月辛卯。杜预注明确说，这是光定位后才报丧，并非两书记载了两个不同的实际卒日。《十二诸侯年表》把此事系于前554年。",
   "tags": [
-    "崔杼立君",
-    "田氏起"
+    "废立太子",
+    "晋军伐齐"
   ],
   "categories": [
     "monarch",
@@ -66,6 +66,30 @@
       "topicIds": [
         "chunqiu"
       ]
+    },
+    {
+      "source": "mengsun-su",
+      "target": "qi-linggong",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "齐侯围孟氏郕邑，仲孙速出而邀击"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    },
+    {
+      "source": "qi-linggong",
+      "target": "qi-zhuanggong-hou",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "灵公先立光为太子，后废之；光继位"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
     }
   ],
   "events": [],
@@ -73,10 +97,67 @@
   "aliases": [
     "齐灵公"
   ],
+  "experiences": [
+    {
+      "id": "appoints-guang-heir",
+      "label": "立公子光为太子",
+      "yearAccuracy": "unknown",
+      "note": "《史记》记灵公十九年立光，令高厚辅佐。",
+      "sources": [
+        {
+          "work": "史記",
+          "part": "齊太公世家",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "defeated-by-jin",
+      "label": "晋军攻齐，退入临淄",
+      "yearAccuracy": "unknown",
+      "note": "《史记》灵公二十七年记齐军败，灵公回到临淄。",
+      "sources": [
+        {
+          "work": "史記",
+          "part": "齊太公世家",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "death-xianggong-nineteen",
+      "label": "齐侯环去世",
+      "year": -554,
+      "yearAccuracy": "exact",
+      "note": "《左传》记五月壬辰晦卒，经七月辛卯书丧，杜预注因光定位后才报丧。",
+      "sources": [
+        {
+          "work": "春秋左傳正義",
+          "part": "襄公十九年",
+          "kind": "classic"
+        },
+        {
+          "work": "史記三家註",
+          "part": "十二諸侯年表",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
-      "work": "史记",
-      "part": "齐太公世家",
+      "work": "史記",
+      "part": "齊太公世家",
+      "kind": "classic"
+    },
+    {
+      "work": "春秋左傳正義",
+      "part": "襄公十九年",
+      "kind": "classic"
+    },
+    {
+      "work": "史記三家註",
+      "part": "十二諸侯年表",
       "kind": "classic"
     }
   ]

@@ -21,7 +21,20 @@
       "lane": "minister"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "lv-sheng",
+      "target": "xi-rui",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "同为惠公旧臣，共谋焚晋宫而死"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

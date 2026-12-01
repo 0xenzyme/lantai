@@ -21,7 +21,32 @@
       "lane": "lord"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "qin-chenggong",
+      "target": "qin-xuangong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "宣公死后九子未立，由弟成公继位"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    },
+    {
+      "source": "qin-degong",
+      "target": "qin-xuangong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "宣公是德公长子，德公卒后即位"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

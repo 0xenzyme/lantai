@@ -21,7 +21,20 @@
       "lane": "lord"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "qin-chuzi",
+      "target": "qin-ninggong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "出子是宁公幼子，宁公死后被拥立"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

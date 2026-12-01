@@ -4,14 +4,13 @@
   "display": "齐庄公（后）",
   "birthAccuracy": "unknown",
   "death": -548,
-  "deathAccuracy": "approx",
-  "deathNote": "史记未记此庄公在位年数。卒年前548，据其即位于灵公卒年、左传·襄公二十一年（前541）载崔杼杀庄公相合，作约年。与前731的第一位齐庄公（釐公之父）务必分清。",
-  "title": "崔杼迎立，六年为崔杼所弑",
-  "bio": "桓公之孙，灵公之废太子。灵公疾，崔杼迎故太子光而立之。五月壬辰灵公卒，光即位，执太子牙于句窦之丘，杀之。任崔杼为右相、庆封为左相，宠信之，遂至国乱。",
+  "deathAccuracy": "exact",
+  "deathNote": "《春秋左傳正義·襄公二十五年》经书五月乙亥齐崔杼弑其君光，《十二诸侯年表》系前548年。",
+  "title": "灵公之子，由崔杼迎立，后被崔杼弑杀",
+  "bio": "齐庄公光是齐灵公之子，曾被立为太子。灵公后来改立公子牙，将光遣往齐国东部。灵公病重时，崔杼迎光回朝；灵公死后，光继君位，牙被杀。本条为灵公之子光，与早期同谥号的另一位齐庄公不是一人。\n\n庄公三年，晋国大夫栾盈奔齐。庄公厚待他，晏婴、田文子劝阻而未被听从。次年庄公支持栾盈潜返晋国，并以兵相随，最终栾盈失败，齐兵退还。这一段有《史记》明确的君臣讨论与跨国军事行动，所叙应归于庄公而不归灵公。\n\n庄公与崔杼妻有私情，屡至崔家。崔杼因而起事；庄公赴崔家时被围，试图登台求解、请盟，都未能脱身，最后越墙中箭被杀。《春秋》鲁襄公二十五年经书「齐崔杼弑其君光」，年表系前548年。崔杼随后立庄公异母弟杵臼，是为齐景公。庄公与崔杼的现有敌对边已经准确记录弑君事实，无需重复增边。",
   "tags": [
     "崔杼迎立",
-    "杀太子牙",
-    "与前731庄公别"
+    "崔杼弑君"
   ],
   "categories": [
     "monarch",
@@ -43,6 +42,30 @@
       "topicIds": [
         "chunqiu"
       ]
+    },
+    {
+      "source": "qi-linggong",
+      "target": "qi-zhuanggong-hou",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "灵公先立光为太子，后废之；光继位"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    },
+    {
+      "source": "qi-zhuanggong-hou",
+      "target": "yan-ying",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "晏婴谏庄公勿厚待栾盈，庄公未听"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
     }
   ],
   "events": [],
@@ -50,10 +73,73 @@
   "aliases": [
     "齐庄公（后）"
   ],
+  "experiences": [
+    {
+      "id": "restored-and-enthroned",
+      "label": "崔杼迎光继位",
+      "year": -554,
+      "yearAccuracy": "exact",
+      "note": "灵公病时崔杼迎旧太子光；灵公卒后，光即位。",
+      "sources": [
+        {
+          "work": "史記",
+          "part": "齊太公世家",
+          "kind": "classic"
+        },
+        {
+          "work": "史記三家註",
+          "part": "十二諸侯年表",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "aids-luan-ying",
+      "label": "厚待栾盈，助其回晋",
+      "yearAccuracy": "unknown",
+      "note": "《史记》庄公三、四年记其收留并支持栾盈。",
+      "sources": [
+        {
+          "work": "史記",
+          "part": "齊太公世家",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "murdered-by-cui-zhu",
+      "label": "被崔杼弑杀",
+      "year": -548,
+      "yearAccuracy": "exact",
+      "note": "《春秋》襄公二十五年经书齐崔杼弑其君光。",
+      "sources": [
+        {
+          "work": "春秋左傳正義",
+          "part": "襄公二十五年",
+          "kind": "classic"
+        },
+        {
+          "work": "史記三家註",
+          "part": "十二諸侯年表",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
-      "work": "史记",
-      "part": "齐太公世家",
+      "work": "史記",
+      "part": "齊太公世家",
+      "kind": "classic"
+    },
+    {
+      "work": "春秋左傳正義",
+      "part": "襄公二十五年",
+      "kind": "classic"
+    },
+    {
+      "work": "史記三家註",
+      "part": "十二諸侯年表",
       "kind": "classic"
     }
   ]

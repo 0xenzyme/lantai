@@ -21,7 +21,32 @@
       "lane": "lord"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "lu-xianggong",
+      "target": "mengsun-mie",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "孟献子为鲁襄公相盟、书劳于庙"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    },
+    {
+      "source": "lu-xianggong",
+      "target": "mengsun-su",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "孟庄子代表鲁国会莒并率师伐邾"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [
