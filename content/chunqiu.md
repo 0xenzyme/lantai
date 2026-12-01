@@ -319,7 +319,7 @@
 | [shi-hu-625](chunqiu/shi-hu-625.md) | 士縠 | 士縠 | full |
 | [shi-hui](chunqiu/shi-hui.md) | 士会 | 士会 | full |
 | [shi-wei](chunqiu/shi-wei.md) | 士蒍 | 士蒍 | full |
-| [shi-yang](chunqiu/shi-yang.md) | 士鞅 | 士鞅 | full |
+| [shi-yang](chunqiu/shi-yang.md) | 士鞅 | 范献子 | full |
 | [shishu-yi](chunqiu/shishu-yi.md) | 大叔仪 | 大叔仪 | full |
 | [shu-duan](chunqiu/shu-duan.md) | 共叔段 | 共叔段 | full |
 | [shusun-bugan](chunqiu/shusun-bugan.md) | 叔孙不敢 | 叔孙不敢 | full |
