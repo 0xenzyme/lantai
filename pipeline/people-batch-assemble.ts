@@ -4,7 +4,7 @@ import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { isDeepStrictEqual } from 'node:util';
 
-import { auditPeople } from './audit-people';
+import { auditPeople, CORE_PERSON_CATEGORIES } from './audit-people';
 import { compileAll } from './compile';
 import { atomicJson, atomicText, readText, safePath } from './content-io';
 import {
@@ -279,9 +279,6 @@ function singleBatch(scope: Scope, items: ContentCandidate[]): ContentBatch {
   };
 }
 
-/** 《详表质量规范》里的核心枢纽：帝王、名相、摄政、名将、文豪。 */
-const CORE_CATEGORIES = new Set(['monarch', 'chancellor', 'regent', 'general', 'poetry', 'literature']);
-
 /**
  * 升档批的完整度提示：自检的其余部分只核对「写出来的内容对不对」，这里提示「规范期望的内容写没写齐」。
  * 核心人物至少 3 条经历，其他人物至少 2 条；已有关系加本次新提或修订的关系合计至少 2 条。
@@ -294,7 +291,7 @@ function completenessProblems(scope: Scope, id: string, after: string, sidecar: 
   const person = parsePersonMarkdown(after, `items/${id}.md`).person;
   if (!person) return [];
   const main = person.primary ?? (person.categories ?? [])[0];
-  const core = main !== undefined && CORE_CATEGORIES.has(main);
+  const core = main !== undefined && CORE_PERSON_CATEGORIES.has(main);
   const minimum = core ? 3 : 2;
   const experiences = person.experiences?.length ?? 0;
   const existing = sidecar.existingRelations?.length ?? 0;
@@ -463,7 +460,9 @@ export function initBatch(root: string, options: InitOptions): BatchInit {
   if (!ids) {
     if (!options.topic) throw new Error('没有 --ids 时需要 --topic');
     const ranked = auditPeople(data, options.topic, { includePeople: true }).people ?? [];
-    const pending = ranked.filter((person) => !person.upgraded).map((person) => person.id);
+    const pending = ranked
+      .filter((person) => !person.upgraded && person.biographyLength?.status !== 'source-limited')
+      .map((person) => person.id);
     const offset = options.offset ?? 0;
     ids = pending.slice(offset, offset + (options.limit ?? 24));
   }

@@ -3,7 +3,7 @@ import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import test from 'node:test';
 
-import { auditPeople } from '../pipeline/audit-people';
+import { auditPeople, formatConsoleReport } from '../pipeline/audit-people';
 import { loadPipeline } from '../pipeline/load';
 import { suggestExperiencesForPerson } from '../pipeline/suggest-experiences';
 
@@ -30,6 +30,42 @@ test('人物数据质量体检看板能正确聚合全站指标与专题细分',
   assert.equal(tangReport.byTopic.length, 1);
   assert.equal(tangReport.byTopic[0].topicId, 'tang');
   assert.ok(tangReport.totalPeople > 200);
+});
+
+test('五代字数体检单列九篇史料不足的传记，不将其列为待补', () => {
+  const report = auditPeople(data, 'wudai', { includePeople: true });
+  const { needsExpansion, sourceLimited } = report.biographyLength;
+  assert.deepEqual(sourceLimited.map(({ id }) => id).sort(), [
+    'duan-sicong',
+    'duan-siliang',
+    'duan-siying',
+    'duan-sushun',
+    'yang-zhao-yining',
+    'zhao-shanzheng',
+    'zheng-longdan',
+    'zheng-maisi',
+    'zheng-renmin',
+  ]);
+  for (const { id, bioChars, minimum, reason } of sourceLimited) {
+    assert.equal(minimum, 700);
+    assert.ok(bioChars < minimum);
+    assert.ok(reason.length > 0);
+    assert.ok(!needsExpansion.some((item) => item.id === id));
+    assert.ok(!report.highPriorityCandidates.some((item) => item.id === id));
+  }
+  const people = new Map(data.people);
+  const general = people.get('gao-xingzhou');
+  assert.ok(general?.bio);
+  people.set(general.id, { ...general, bio: general.bio.slice(0, 650) });
+  const shortened = auditPeople({ ...data, people }, 'wudai').biographyLength;
+  assert.ok(shortened.needsExpansion.some(({ id, minimum }) => id === general.id && minimum === 700));
+  assert.ok(!shortened.sourceLimited.some(({ id }) => id === general.id));
+  const text = formatConsoleReport(report, 'wudai');
+  assert.match(text, /史料不足（9 篇）/);
+  assert.match(text, /杨诏.+追捕段思平/);
+  assert.equal(report.people?.find((item) => item.id === 'gao-xingzhou')?.biographyLength?.minimum, 700);
+  assert.equal(report.people?.find((item) => item.id === 'yang-ningshi')?.biographyLength?.minimum, 500);
+  assert.deepEqual(auditPeople(data, 'tang').biographyLength.sourceLimited, []);
 });
 
 test('经历智能联想工具能正确识别李世民已挂载的核心历史事件', () => {

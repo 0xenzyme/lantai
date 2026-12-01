@@ -3,11 +3,27 @@ import { fileURLToPath } from 'node:url';
 import { writeFileSync } from 'node:fs';
 
 import { primaryOf } from './compile';
+import { biographySourceGaps } from './editorial/biography-source-gaps';
 import { mergeTopicRelations } from './lint';
 import { loadPipeline } from './load';
 import type { PipelineData } from './types';
 
 const repoRoot = resolve(dirname(fileURLToPath(import.meta.url)), '..');
+
+export const CORE_PERSON_CATEGORIES = new Set(['monarch', 'chancellor', 'regent', 'general', 'poetry', 'literature']);
+const WUDAI_CORE_LANES = new Set(['emperor', 'shiguo', 'chancellor', 'general']);
+
+type BiographyMinimum = 500 | 700;
+type BiographyLengthAssessment = { minimum: BiographyMinimum } & (
+  { status: 'meets-minimum' | 'needs-expansion' } | { status: 'source-limited'; reason: string }
+);
+
+interface BiographyLengthRow {
+  id: string;
+  name: string;
+  bioChars: number;
+  minimum: BiographyMinimum;
+}
 
 export interface PersonAuditMetric {
   id: string;
@@ -20,6 +36,7 @@ export interface PersonAuditMetric {
   bioChars: number;
   bioParagraphs: number;
   bioTier: 'empty' | 'thin' | 'medium' | 'rich';
+  biographyLength?: BiographyLengthAssessment;
   relationsCount: number;
   relationsTier: 'isolated' | 'low' | 'medium' | 'rich';
   experiencesCount: number;
@@ -27,7 +44,7 @@ export interface PersonAuditMetric {
   worksCount: number;
   matchedPublicEventsCount: number;
   isFeatured: boolean;
-  /** 已按详表规范升级：传记不少于 300 字，且至少有一条个人经历。 */
+  /** 已达升档筛选线：传记不少于 300 字，且至少有一条个人经历。 */
   upgraded: boolean;
   priorityScore: number;
 }
@@ -61,6 +78,10 @@ export interface AuditReport {
     peopleWithWorks: number;
   };
   byTopic: TopicAuditSummary[];
+  biographyLength: {
+    needsExpansion: BiographyLengthRow[];
+    sourceLimited: Array<BiographyLengthRow & { reason: string }>;
+  };
   highPriorityCandidates: PersonAuditMetric[];
   /** 仅在 --list 时给出：全部人物指标，按优先级分降序。 */
   people?: PersonAuditMetric[];
@@ -75,11 +96,13 @@ export function auditPeople(
 
   // 1. 统计各人物在各专题中的出现
   const personTopics = new Map<string, string[]>();
+  const wudaiCorePeople = new Set<string>();
   for (const topic of data.topics) {
     for (const p of topic.people) {
       const list = personTopics.get(p.id) ?? [];
       list.push(topic.meta.id);
       personTopics.set(p.id, list);
+      if (topic.meta.id === 'wudai' && WUDAI_CORE_LANES.has(p.lane)) wudaiCorePeople.add(p.id);
     }
   }
 
@@ -146,6 +169,19 @@ export function auditPeople(
     // 未显式写 primary 时，与编译器同一口径取主分类，否则这些人物在加分规则里被当成没有身份。
     const primary = person.primary ?? primaryOf(person.categories ?? [], ranks);
     const upgraded = bioChars >= 300 && experiencesCount > 0;
+    const profile = person.profile ?? (person.bio ? 'full' : 'brief');
+    let biographyLength: BiographyLengthAssessment | undefined;
+    if (profile === 'full') {
+      const core =
+        wudaiCorePeople.has(id) ||
+        (primary !== undefined && CORE_PERSON_CATEGORIES.has(primary)) ||
+        (person.categories ?? []).some((category) => CORE_PERSON_CATEGORIES.has(category));
+      const minimum = core ? 700 : 500;
+      const reason = biographySourceGaps.get(id);
+      if (bioChars >= minimum) biographyLength = { minimum, status: 'meets-minimum' };
+      else if (reason) biographyLength = { minimum, status: 'source-limited', reason };
+      else biographyLength = { minimum, status: 'needs-expansion' };
+    }
 
     // 计算升级优先级分数（越是核心人物且当前越单薄，优先级越高）
     let priorityScore = 0;
@@ -165,11 +201,12 @@ export function auditPeople(
       name: person.name,
       display: person.display,
       primary,
-      profile: person.profile ?? (person.bio ? 'full' : 'brief'),
+      profile,
       topics,
       bioChars,
       bioParagraphs,
       bioTier,
+      biographyLength,
       relationsCount,
       relationsTier,
       experiencesCount,
@@ -255,7 +292,15 @@ export function auditPeople(
 
   // 8. 排序候选优先级
   const ranked = [...metrics].sort((a, b) => b.priorityScore - a.priorityScore || a.id.localeCompare(b.id));
-  const highPriorityCandidates = ranked.slice(0, 30);
+  const highPriorityCandidates = ranked.filter((m) => m.biographyLength?.status !== 'source-limited').slice(0, 30);
+  const biographyLength: AuditReport['biographyLength'] = { needsExpansion: [], sourceLimited: [] };
+  for (const { id, name, bioChars, biographyLength: assessment } of ranked) {
+    if (!assessment || assessment.status === 'meets-minimum') continue;
+    const row = { id, name, bioChars, minimum: assessment.minimum };
+    if (assessment.status === 'source-limited')
+      biographyLength.sourceLimited.push({ ...row, reason: assessment.reason });
+    else biographyLength.needsExpansion.push(row);
+  }
 
   return {
     timestamp: new Date().toISOString(),
@@ -272,6 +317,7 @@ export function auditPeople(
       peopleWithWorks,
     },
     byTopic,
+    biographyLength,
     highPriorityCandidates,
     ...(options.includePeople ? { people: ranked } : {}),
   };
@@ -285,7 +331,7 @@ export function formatConsoleReport(report: AuditReport, filterTopic?: string): 
   lines.push(`📊 人物数据质量体检看板 ${filterTopic ? `(专题: ${filterTopic})` : `(全站统计)`}`);
   lines.push(`========================================================================`);
   lines.push(
-    `总人数: ${report.totalPeople} 人 ｜ 简表: ${o.briefCount} ｜ 详表: ${o.fullCount} ｜ 已按详表规范升级: ${o.upgradedCount}`,
+    `总人数: ${report.totalPeople} 人 ｜ 简表: ${o.briefCount} ｜ 详表: ${o.fullCount} ｜ 已达升档筛选线: ${o.upgradedCount}（≥300 字且至少一条经历）`,
   );
   lines.push(
     `传记深度: 极丰富(≥300字): ${o.bioTiers.rich} ｜ 适中(150-299字): ${o.bioTiers.medium} ｜ 单薄(<150字): ${o.bioTiers.thin} ｜ 缺失: ${o.bioTiers.empty}`,
@@ -301,10 +347,8 @@ export function formatConsoleReport(report: AuditReport, filterTopic?: string): 
 
   if (!filterTopic) {
     lines.push(`------------------------------------------------------------------------`);
-    lines.push(
-      `朝代/专题体检明细（按规模排序）。profile 几乎全是 full，不能反映完成度；「达标」指传记不少于 300 字且至少有一条个人经历：`,
-    );
-    lines.push(`专题ID        总人数  达标率  单薄传记  孤立人物  含经历  含作品  平均字数  平均关系`);
+    lines.push(`朝代/专题体检明细（按规模排序）：`);
+    lines.push(`专题ID        总人数  升档筛选率  单薄传记  孤立人物  含经历  含作品  平均字数  平均关系`);
     lines.push(`------------------------------------------------------------------------`);
     const sortedTopics = [...report.byTopic].sort((a, b) => b.totalPeople - a.totalPeople);
     for (const t of sortedTopics) {
@@ -324,6 +368,18 @@ export function formatConsoleReport(report: AuditReport, filterTopic?: string): 
     }
     lines.push(``);
   }
+
+  const { needsExpansion, sourceLimited } = report.biographyLength;
+  lines.push(`------------------------------------------------------------------------`);
+  lines.push(`详表字数待补（${needsExpansion.length} 篇${needsExpansion.length > 25 ? '，显示前 25 篇' : ''}）`);
+  for (const { id, name, bioChars, minimum } of needsExpansion.slice(0, 25)) {
+    lines.push(`${name}（${id}）：${bioChars} / ${minimum} 字`);
+  }
+  lines.push(`史料不足（${sourceLimited.length} 篇）`);
+  for (const { id, name, bioChars, minimum, reason } of sourceLimited) {
+    lines.push(`${name}（${id}）：${bioChars} / ${minimum} 字；${reason}`);
+  }
+  lines.push(``);
 
   lines.push(`------------------------------------------------------------------------`);
   lines.push(`⭐ 待升级核心枢纽优先建议名单（Top 25）:`);
