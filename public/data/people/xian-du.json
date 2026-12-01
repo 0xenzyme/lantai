@@ -21,7 +21,20 @@
       "lane": "minister"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "shi-hu-625",
+      "target": "xian-du",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "同列文公八年作乱，后均被晋人杀"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

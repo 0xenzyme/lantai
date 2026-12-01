@@ -144,7 +144,7 @@
 | [wei-yigong](chunqiu/wei-yigong.md) | 姬赤 | 卫懿公 | full |
 | [wei-daigong](chunqiu/wei-daigong.md) | 姬申 | 卫戴公 | full |
 | [wei-wengong](chunqiu/wei-wengong.md) | 姬燬 | 卫文公 | full |
-| [wei-chenggong](chunqiu/wei-chenggong.md) | 姬鄭 | 卫成公 | full |
+| [wei-chenggong](chunqiu/wei-chenggong.md) | 姬郑 | 卫成公 | full |
 | [wei-mugong](chunqiu/wei-mugong.md) | 卫穆公 | 卫穆公 | full |
 | [wei-dinggong](chunqiu/wei-dinggong.md) | 姬臧 | 卫定公 | full |
 | [wei-shanggong](chunqiu/wei-shanggong.md) | 姬剽 | 卫殇公 | full |

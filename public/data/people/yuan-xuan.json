@@ -21,7 +21,20 @@
       "lane": "minister"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "wei-chenggong",
+      "target": "yuan-xuan",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "元咺因叔武被杀而在晋与成公争讼"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [
