@@ -5,9 +5,9 @@
   "birthAccuracy": "unknown",
   "death": -529,
   "deathAccuracy": "exact",
-  "deathNote": "左传·昭公十三年（前529）弃疾立，子比自缢；史记·楚世家「子比爲王十餘日……又俱誅」。",
-  "title": "楚王子比，立十余日",
-  "bio": "楚共王之子，字子干，灵王之弟。灵王虐，比与弃疾等帅师入郢，立比为王。立十余日，弃疾为乱，比自缢。其立其亡，皆不逾时。",
+  "deathNote": "《春秋左傳正義》卷46昭公十三年經書「楚公子棄疾殺公子比」，傳記子比受驚自殺，兩說皆在昭公十三年（前529）。",
+  "title": "楚公子，字子干",
+  "bio": "王子比，字子干，是楚共王之子、楚灵王之弟。灵王即位前后，子比以右尹身份出奔晋国。此后楚灵王长期掌国，子比离国在外，直到昭公十三年楚国变乱才有机会返回。\n\n观从借蔡公之名召子比与子晳，又率众袭蔡，促成反灵王的联盟。子比随公子弃疾等率陈、蔡及楚诸地兵众入楚，被拥立为王；子晳任令尹，弃疾任司马。《史记·楚世家》称他为王十余日。子比虽然得位，却没有掌握弃疾所控制的局面。\n\n弃疾派人惊呼灵王归来，子比与子晳在恐慌中自杀；弃疾随即即位。《春秋》经文记为弃疾杀公子比，《左传》叙事则明写子比自杀。两者可理解为弃疾对其死亡负有责任，不应把经文改写成弃疾亲手处死子比。子比死后葬于訾，被称訾敖。",
   "polity": [
     "chu"
   ],
@@ -21,18 +21,75 @@
       "lane": "minister"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "wang-zi-bi",
+      "target": "guan-cong",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "观从迎子干归楚，拥立为王"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
+  "experiences": [
+    {
+      "id": "zibi-benjin",
+      "label": "出奔晋国",
+      "year": -541,
+      "yearAccuracy": "exact",
+      "note": "昭公元年，右尹子干出奔晋，注明子干即王子比。",
+      "sources": [
+        {
+          "work": "春秋左傳正義",
+          "part": "卷41",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "zibi-fanchu",
+      "label": "返楚称王",
+      "year": -529,
+      "yearAccuracy": "exact",
+      "note": "昭公十三年受观从召请，随诸公子率军入楚，被立为王。",
+      "sources": [
+        {
+          "work": "春秋左傳正義",
+          "part": "卷46",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "zibi-zisha",
+      "label": "惊惧自杀",
+      "year": -529,
+      "yearAccuracy": "exact",
+      "note": "弃疾使人谎称灵王归来，子比与子晳惊惧自杀。",
+      "sources": [
+        {
+          "work": "春秋左傳正義",
+          "part": "卷46",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
-      "work": "春秋左传",
-      "part": "昭公十三年",
+      "work": "春秋左傳正義",
+      "part": "卷41",
       "kind": "classic"
     },
     {
-      "work": "史记",
-      "part": "楚世家",
+      "work": "春秋左傳正義",
+      "part": "卷46",
       "kind": "classic"
     }
   ]

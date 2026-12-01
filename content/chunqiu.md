@@ -227,7 +227,7 @@
 | [gongzi-wugui](chunqiu/gongzi-wugui.md) | 公子无诡 | 公子无诡 | full |
 | [wang-zi-bi](chunqiu/wang-zi-bi.md) | 王子比 | 王子比 | full |
 | [zi-xi-2](chunqiu/zi-xi-2.md) | 公子黑肱 | 子皙 | full |
-| [taizi-jian](chunqiu/taizi-jian.md) | 姬建 | 太子建 | full |
+| [taizi-jian](chunqiu/taizi-jian.md) | 建 | 太子建 | full |
 | [bai-gong-sheng](chunqiu/bai-gong-sheng.md) | 胜 | 白公胜 | full |
 | [wang-zi-tui](chunqiu/wang-zi-tui.md) | 姬頹 | 王子颓 | full |
 | [hua-du](chunqiu/hua-du.md) | 华督 | 华督 | full |
@@ -449,7 +449,7 @@
 | [tan-zi](chunqiu/tan-zi.md) | 谭子 | 谭子 | full |
 | [tanz-zi](chunqiu/tanz-zi.md) | 郯子 | 郯子 | full |
 | [teng-chenggong](chunqiu/teng-chenggong.md) | 滕成公 | 滕成公 | full |
-| [teng-zijie](chunqiu/teng-zijie.md) | 滕子结 | 滕子结 | full |
+| [teng-zijie](chunqiu/teng-zijie.md) | 滕子结 | 滕顷公 | full |
 | [xu-daogong](chunqiu/xu-daogong.md) | 许悼公 | 许悼公 | full |
 | [xu-linggong](chunqiu/xu-linggong.md) | 许灵公 | 许灵公 | full |
 | [xu-mugong](chunqiu/xu-mugong.md) | 许穆公 | 许穆公 | full |
