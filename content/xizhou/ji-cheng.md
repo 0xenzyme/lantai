@@ -11,7 +11,7 @@ categories:
 birthAccuracy: unknown
 death: -769
 deathAccuracy: exact
-deathNote: 史记：孝公二十五年犬戎杀幽王，二十七年卒。
+deathNote: 《史记·鲁周公世家》记孝公二十七年卒；《十二诸侯年表》以前768年为鲁惠公元年，故孝公卒于前769年。前771年犬戎杀幽王为孝公二十五年，与此相合。
 title: 鲁孝公，宣王所立
 tags:
   - 鲁
@@ -22,9 +22,59 @@ sources:
   - work: 史记
     part: 鲁周公世家
     kind: classic
-  - work: 国语
+  - work: 國語
     part: 周语上
     kind: classic
+  - work: 史記三家註
+    part: 卷014·十二諸侯年表
+    kind: classic
+  - work: 今本竹書紀年
+    part: 周紀
+    kind: classic
+experiences:
+  - id: xuanwang-li-lu-xiaogong
+    label: 宣王立称为鲁孝公
+    year: -796
+    yearAccuracy: exact
+    note: 宣王伐鲁，杀伯御，纳樊穆仲之言，立懿公之弟称于夷宫；《十二诸侯年表》系于前796年。
+    sources:
+      - work: 史记
+        part: 鲁周公世家
+        kind: classic
+      - work: 國語
+        part: 周语上
+        kind: classic
+      - work: 史記三家註
+        part: 卷014·十二諸侯年表
+        kind: classic
+  - id: xiaogong-er-shi-wu-nian
+    label: 在位二十五年逢西周王室之变
+    year: -771
+    yearAccuracy: exact
+    note: 《鲁周公世家》以孝公二十五年系犬戎杀幽王；此事是其在位时代的纪年节点，未载孝公亲自参与。
+    sources:
+      - work: 史记
+        part: 鲁周公世家
+        kind: classic
+      - work: 史記三家註
+        part: 卷014·十二諸侯年表
+        kind: classic
+  - id: xiaogong-zu-huigong-li
+    label: 孝公卒，惠公继立
+    year: -769
+    yearAccuracy: exact
+    note: 《鲁周公世家》载孝公二十七年卒，子弗湟立；《十二诸侯年表》以前768年为鲁惠公元年。
+    sources:
+      - work: 史记
+        part: 鲁周公世家
+        kind: classic
+      - work: 史記三家註
+        part: 卷014·十二諸侯年表
+        kind: classic
 ---
 
-懿公之弟。宣王杀伯御，樊穆仲谓称肃恭明神，立于夷宫。自是后诸侯多畔王命。
+鲁武公敖之子称，是鲁懿公戏的弟弟。武公携长子括与少子戏朝见周宣王，宣王随后立戏为鲁太子；懿公继位后，又为兄括之子伯御所杀。伯御据鲁十一年，宣王出兵伐鲁，杀伯御，另择鲁公子继位。称是在这场鲁国君位更迭中被选中的人。
+
+宣王问鲁公子中谁能治国、引导诸侯。樊穆仲举荐称，称其敬事耆老，赋事行刑能问遗训、咨故实。宣王听后在夷宫立称，是为鲁孝公。《国语·周语上》将伐鲁、荐称与夷宫命侯记在宣王三十二年；《十二诸侯年表》系于前796年。《鲁周公世家》说，此后诸侯多违王命。这是史书对周王干预鲁国继位后局势的叙述，并非孝公另有征伐的记载。
+
+孝公在位二十五年时，犬戎杀周幽王，西周王室发生变故。《鲁周公世家》只用这件事标明孝公在位时期，没有说明孝公本人参与。《今本竹书纪年》另记幽王十一年有鲁侯与申侯等拥立宜臼，但未直书孝公称之名，不据此将拥立之事归给称。孝公二十七年卒，子弗湟继位，是为鲁惠公。《十二诸侯年表》以前768年为惠公元年，故孝公卒年记作前769年。
