@@ -28,7 +28,32 @@
       "lane": "zhou"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "ji-yi",
+      "target": "ji-yu",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "定王崩後子簡王夷繼立"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    },
+    {
+      "source": "ji-xie-xin",
+      "target": "ji-yi",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "父子，簡王崩後靈王泄心立"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "aliases": [

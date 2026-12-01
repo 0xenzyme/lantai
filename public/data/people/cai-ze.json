@@ -21,7 +21,20 @@
       "lane": "minister"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "cai-ze",
+      "target": "fan-ju",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "蔡泽劝范雎功成身退，范雎荐其继任秦相"
+      ],
+      "topicIds": [
+        "zhanguo"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

@@ -21,7 +21,32 @@
       "lane": "lord"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "wei-linggong",
+      "target": "wei-zhuanggong-hou",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "灵公太子蒯聩出奔，父子继承生变"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    },
+    {
+      "source": "wei-linggong",
+      "target": "beigong-xi",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "灵公归国后与北宫喜盟于彭水"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

@@ -21,7 +21,32 @@
       "lane": "lord"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "lu-chenggong",
+      "target": "ji-wen-zi",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "成公时季文子率鲁师会晋战齐"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    },
+    {
+      "source": "lu-chenggong",
+      "target": "lu-xuangong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "宣公卒，子黑肱继立为成公"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

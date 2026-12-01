@@ -21,7 +21,32 @@
       "lane": "lord"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "ji-wusheng",
+      "target": "zheng-zhaogong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "父子，莊公卒後太子忽立"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    },
+    {
+      "source": "gao-qumi",
+      "target": "zheng-zhaogong",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "昭公恶渠弥，渠弥即位后弑之"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    }
+  ],
   "events": [
     {
       "id": "zhouzheng-jiaozhi",

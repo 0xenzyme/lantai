@@ -5,9 +5,9 @@
   "birthAccuracy": "unknown",
   "death": -555,
   "deathAccuracy": "exact",
-  "deathNote": "史记·管蔡世家「二十三年，成公卒，子武公勝立」。成公元年前577，二十三年得前555。",
+  "deathNote": "《史記·管蔡世家》记成公二十三年卒；《史記三家註》卷14《十二諸侯年表》记前577为成公元年，故二十三年为前555。",
   "title": "曹侯，在位二十三年",
-  "bio": "曹成公，名负刍。在位二十三年卒，子武公胜立。时晋楚争霸未已，曹介于其间，会盟征伐，惟强是从。",
+  "bio": "曹成公名负刍，是曹宣公之弟。宣公去世后，负刍杀太子而自立。《左传》将诸侯在戚会讨曹成公，明确归因于这次夺位。曹国处在晋国主导的诸侯秩序中，国君的继立受到外部干预。\n\n成公三年，晋厉公伐曹，将成公俘往晋国，后来释放。《左传》记诸侯会于戚后又执成公送往京师，曹人向晋国陈说其君已列诸侯之会，不应再追究。两书叙事角度不同，均显示成公在位期间曾遭晋方拘执。\n\n《史记·管蔡世家》记成公在位二十三年去世，子武公胜继位。《十二诸侯年表》将成公元年系于前577年，据此二十三年为前555年。其出生年无可靠绝对纪年。",
   "polity": [
     "cao-guo"
   ],
@@ -21,13 +21,93 @@
       "lane": "lord"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "cao-chenggong",
+      "target": "cao-xuangong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "宣公之弟负刍继位"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    },
+    {
+      "source": "cao-chenggong",
+      "target": "cao-wugong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "成公卒，子武公胜立"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    },
+    {
+      "source": "cao-chenggong",
+      "target": "cao-pinggong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "成公之孙平公继曹侯位"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
+  "experiences": [
+    {
+      "id": "caocheng-jili",
+      "label": "被晋拘执",
+      "yearAccuracy": "unknown",
+      "note": "晋伐曹，成公被俘，后得释放。",
+      "sources": [
+        {
+          "work": "史記",
+          "part": "管蔡世家",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "caocheng-qihui",
+      "label": "戚会受讨",
+      "yearAccuracy": "unknown",
+      "note": "诸侯在戚会讨曹成公，并将其执送京师。",
+      "sources": [
+        {
+          "work": "春秋左傳正義",
+          "part": "卷27",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
-      "work": "史记",
+      "work": "史記",
       "part": "管蔡世家",
+      "kind": "classic"
+    },
+    {
+      "work": "史記三家註",
+      "part": "卷014",
+      "kind": "classic"
+    },
+    {
+      "work": "春秋左傳正義",
+      "part": "卷27",
+      "kind": "classic"
+    },
+    {
+      "work": "春秋左傳正義",
+      "part": "卷28",
       "kind": "classic"
     }
   ]

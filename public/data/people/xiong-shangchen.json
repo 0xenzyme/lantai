@@ -30,7 +30,32 @@
       "lane": "lord"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "xiong-shangchen",
+      "target": "xiong-yun",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "父子，商臣圍宮逼成王自縊"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    },
+    {
+      "source": "xiong-shangchen",
+      "target": "cheng-da-xin",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "楚穆王时大心败麇师于防渚"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "aliases": [

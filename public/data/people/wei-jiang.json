@@ -21,7 +21,20 @@
       "lane": "minister"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "jin-daogong",
+      "target": "wei-jiang",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "悼公贤魏绛任其政，令和戎"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

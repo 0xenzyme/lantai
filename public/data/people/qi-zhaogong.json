@@ -31,7 +31,20 @@
       "lane": "lord"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "qi-xiaogong",
+      "target": "qi-zhaogong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "昭公潘为孝公弟，孝公卒后继立"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "aliases": [

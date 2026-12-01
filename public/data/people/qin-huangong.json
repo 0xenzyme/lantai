@@ -21,7 +21,20 @@
       "lane": "lord"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "jin-ligong",
+      "target": "qin-huangong",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "夾河盟後秦背盟，晉伐秦敗於麻隧"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

@@ -5,9 +5,9 @@
   "birthAccuracy": "unknown",
   "death": -765,
   "deathAccuracy": "approx",
-  "deathNote": "卒年不详。史记：哀侯二年卒，子郑侯立；郑侯三十六年卒，子缪侯立（卷034:33）；缪侯七年当鲁隐公元年（前 722，卷034:36）。按世次上推，哀侯卒约当前 765，非精确年。",
+  "deathNote": "史记载哀侯二年卒；今本竹书纪年系于平王六年，按通行纪年约前765年。",
   "title": "燕哀侯，顷侯之子",
-  "bio": "燕哀侯，顷侯之子。顷侯二十四年卒，哀侯立；二年亦卒，子郑侯立。在位日浅，无所表见，世次见《史记·燕召公世家》。",
+  "bio": "《史记·燕召公世家》记顷侯在位二十四年而卒，其子哀侯继立。《今本竹书纪年》把顷侯之卒系于平王四年，故哀侯继位约在这一年或稍后。史书没有记其生年，也未载继位前的经历。\n\n《史记》接着记哀侯在位二年而卒，子郑侯继位。《今本竹书纪年》把哀侯之卒系于平王六年。按通行纪年，这是约前765年。两部史料都只留下燕君更替的记录，没有记哀侯的施政与其他活动。",
   "polity": [
     "yan"
   ],
@@ -21,13 +21,73 @@
       "lane": "lord"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "yan-aihou",
+      "target": "yan-qinghou",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "顷侯卒，子哀侯继立"
+      ],
+      "topicIds": [
+        "xizhou"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
+  "experiences": [
+    {
+      "id": "yan-aihou-succeed",
+      "label": "继顷侯为燕君",
+      "year": -767,
+      "yearAccuracy": "approx",
+      "yearNote": "竹书系顷侯卒于平王四年，按通行纪年约前767年；哀侯继位在同年或随后。",
+      "note": "顷侯卒，子哀侯立。",
+      "sources": [
+        {
+          "work": "史记",
+          "part": "燕召公世家",
+          "kind": "classic"
+        },
+        {
+          "work": "今本竹書紀年",
+          "part": "晉紀·平王四年",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "yan-aihou-death",
+      "label": "哀侯卒，子郑侯继位",
+      "year": -765,
+      "yearAccuracy": "approx",
+      "yearNote": "竹书系于平王六年，按通行纪年约前765年。",
+      "note": "《史记》称哀侯二年卒，子郑侯立。",
+      "sources": [
+        {
+          "work": "史记",
+          "part": "燕召公世家",
+          "kind": "classic"
+        },
+        {
+          "work": "今本竹書紀年",
+          "part": "晉紀·平王六年",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
       "work": "史记",
       "part": "燕召公世家",
+      "kind": "classic"
+    },
+    {
+      "work": "今本竹書紀年",
+      "part": "晉紀·平王六年",
       "kind": "classic"
     }
   ]

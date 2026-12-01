@@ -21,7 +21,20 @@
       "lane": "lord"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "wei-chenggong",
+      "target": "wei-wengong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "卫文公卒，其子成公郑继立"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

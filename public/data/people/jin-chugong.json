@@ -31,7 +31,20 @@
       "lane": "lord"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "jin-chugong",
+      "target": "jin-dinggong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "父子，定公卒后凿继立"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "aliases": [

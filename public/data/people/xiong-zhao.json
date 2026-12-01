@@ -30,7 +30,32 @@
       "lane": "lord"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "xiong-shen",
+      "target": "xiong-zhao",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "楚共王卒，其子康王招继位"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    },
+    {
+      "source": "xiong-wei",
+      "target": "xiong-zhao",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "康王之弟，继康王之子郏敖而立"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "aliases": [

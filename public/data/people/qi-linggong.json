@@ -30,7 +30,44 @@
       "lane": "lord"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "ji-xie-xin",
+      "target": "qi-linggong",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "周王遣劉定公賜齊靈公命"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    },
+    {
+      "source": "qi-linggong",
+      "target": "qi-qinggong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "顷公卒，子灵公环继位"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    },
+    {
+      "source": "qi-linggong",
+      "target": "guo-zuo",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "齐灵公曾复国佐，后又命士华免杀之"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "aliases": [

@@ -3,11 +3,11 @@
   "name": "皇父",
   "display": "皇父",
   "birthAccuracy": "unknown",
-  "death": -773,
+  "death": -777,
   "deathAccuracy": "approx",
-  "deathNote": "卒年不详。竹书幽王五年「皇父作都于向」，与《十月之交》相发，取此年为可见下限。",
-  "title": "宣幽卿士",
-  "bio": "《常武》大师皇父从王伐徐；《十月之交》皇父卿士、作都于向。或为一人，或为同氏先后，暂合写。",
+  "deathNote": "卒年不详。《今本竹书纪年》记幽王五年皇父作都于向；《十二诸侯年表》将幽王五年列前777年。这里仅以约前777年记其活动，不作卒年。",
+  "title": "幽王时卿士",
+  "bio": "《十月之交》在幽王时期的讽刺诗中称皇父为卿士，并列叙述当时其他王臣。诗又责问皇父作事为何不与人商议，写他拆除墙屋、使田地荒废。这些是诗中对他的指斥，不能径当作已由另一史书独立核实的罪状。\n\n《今本竹书纪年》记幽王元年曾锡皇父命，五年又记皇父作都于向。《十月之交》同样说他“作都于向”，并写他选择三有事及有车马之人迁往向。对照《十二诸侯年表》，幽王元年约前781年、五年约前777年；后者只是这位皇父的可见活动年，诗与纪年都不记他的生卒。\n\n《常武》另有宣王征徐时的“大师皇父”，《今本竹书纪年》也在宣王二年、六年分别记皇父受命和从王伐徐。这些记载处于较早的宣王世，与幽王时受命、作都于向的皇父是否同一人，所引原典没有说明。本条保留同名记载供辨，不把宣王征徐事写作幽王卿士已证的经历。",
   "categories": [
     "qingshi"
   ],
@@ -26,48 +26,12 @@
   ],
   "relations": [
     {
-      "source": "ji-jing",
-      "target": "huang-fu",
-      "type": "ruler-subject",
-      "directed": true,
-      "notes": [
-        "《常武》大师皇父从王伐徐"
-      ],
-      "topicIds": [
-        "xizhou"
-      ]
-    },
-    {
       "source": "ji-gongsheng",
       "target": "huang-fu",
       "type": "ruler-subject",
       "directed": true,
       "notes": [
         "《十月之交》皇父卿士，作都于向"
-      ],
-      "topicIds": [
-        "xizhou"
-      ]
-    },
-    {
-      "source": "cheng-bo-xiufu",
-      "target": "huang-fu",
-      "type": "peer",
-      "directed": false,
-      "notes": [
-        "竹书宣王六年皇父、休父从王伐徐"
-      ],
-      "topicIds": [
-        "xizhou"
-      ]
-    },
-    {
-      "source": "fan-situ",
-      "target": "huang-fu",
-      "type": "peer",
-      "directed": false,
-      "notes": [
-        "《十月之交》同列卿士"
       ],
       "topicIds": [
         "xizhou"
@@ -79,20 +43,73 @@
   "aliases": [
     "皇父"
   ],
-  "sources": [
+  "experiences": [
     {
-      "work": "诗经",
-      "part": "大雅·常武",
-      "kind": "classic"
+      "id": "youwang-ximing",
+      "label": "幽王锡命皇父",
+      "year": -781,
+      "yearAccuracy": "approx",
+      "yearNote": "《今本竹书纪年》记幽王元年锡皇父命；《十二诸侯年表》将幽王元年列前781年。",
+      "note": "与太师尹氏同受王命；原典未记锡命的具体职掌。",
+      "sources": [
+        {
+          "work": "今本竹書紀年",
+          "part": "周紀",
+          "kind": "classic"
+        },
+        {
+          "work": "史記三家註",
+          "part": "十二諸侯年表",
+          "kind": "classic"
+        }
+      ]
     },
     {
-      "work": "诗经",
+      "id": "zuodu-xiang",
+      "label": "作都于向",
+      "year": -777,
+      "yearAccuracy": "approx",
+      "yearNote": "《今本竹书纪年》记于幽王五年，《十二诸侯年表》将该王年列前777年。",
+      "place": "向",
+      "note": "《十月之交》指责皇父作都于向，未记其卒年。",
+      "sources": [
+        {
+          "work": "詩經",
+          "part": "小雅·十月之交",
+          "kind": "classic"
+        },
+        {
+          "work": "今本竹書紀年",
+          "part": "周紀",
+          "kind": "classic"
+        },
+        {
+          "work": "史記三家註",
+          "part": "十二諸侯年表",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "work": "詩經",
       "part": "小雅·十月之交",
       "kind": "classic"
     },
     {
-      "work": "今本竹书纪年",
-      "part": "周纪",
+      "work": "今本竹書紀年",
+      "part": "周紀",
+      "kind": "classic"
+    },
+    {
+      "work": "史記三家註",
+      "part": "十二諸侯年表",
+      "kind": "classic"
+    },
+    {
+      "work": "詩經",
+      "part": "大雅·常武",
       "kind": "classic"
     }
   ]

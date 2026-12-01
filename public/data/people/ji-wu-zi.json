@@ -21,7 +21,20 @@
       "lane": "minister"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "ji-wen-zi",
+      "target": "ji-wu-zi",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "季文子之子季武子继其家"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

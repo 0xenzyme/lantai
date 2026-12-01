@@ -3,11 +3,11 @@
   "name": "媯林",
   "display": "陈庄公",
   "birthAccuracy": "unknown",
-  "death": -694,
-  "deathAccuracy": "approx",
-  "deathNote": "史记·陈杞世家「莊公七年卒，少弟杵臼立」。据宣公卒前648（经·僖公十二年）上推得前694—前693，试跑名单取前694，作约年。",
+  "death": -693,
+  "deathAccuracy": "exact",
+  "deathNote": "《春秋左傳正義》卷07庄公元年经记“冬，十月，乙亥，陳侯林卒”，该年为前693；原稿前694与本人经文不符。",
   "title": "陈侯，在位七年卒",
-  "bio": "陈庄公，名林。在位七年卒，少弟杵臼立，是为宣公。当齐桓公霸诸侯，陈北与鲁、宋睦，内则公族相争，国是以不竞。",
+  "bio": "陈庄公名林。《史记·陈杞世家》叙述厉公死后兄弟轮流继位：先立跃为利公，利公去世后立中弟林为庄公。该书将林列为桓公太子免的弟弟；这段早期陈国世系与《左传》疏对厉公、利公的辨析有异，不能据此编造庄公个人的早年事迹。\n\n《史记》记庄公在位七年去世，少弟杵臼继立为宣公。史料在这段叙事中没有记下庄公本人的征战或施政，故其在位经历只能就继承与去世说明，不把齐桓公称霸或陈国公族争斗概括成他的具体行动。\n\n《春秋》鲁庄公元年经书“冬，十月，乙亥，陈侯林卒”，对应前693年。这是本人明确的卒年锚点；原稿前694年的约年应据经文订正。出生年仍无个人绝对纪年。",
   "polity": [
     "chen"
   ],
@@ -21,18 +21,89 @@
       "lane": "lord"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "chen-ligong-2",
+      "target": "chen-zhuanggong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "史记记跃卒后其弟林继位"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    },
+    {
+      "source": "chen-xuangong",
+      "target": "chen-zhuanggong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "庄公卒，少弟杵臼继位"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    },
+    {
+      "source": "chen-huangong",
+      "target": "chen-zhuanggong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "《史记》称庄公林为桓公子"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
+  "experiences": [
+    {
+      "id": "chenzhuang-jiwei",
+      "label": "继兄为陈侯",
+      "yearAccuracy": "unknown",
+      "note": "利公跃去世，弟林继位为庄公。",
+      "sources": [
+        {
+          "work": "史記",
+          "part": "陳杞世家",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "chenzhuang-zunian",
+      "label": "去世与宣公继位",
+      "year": -693,
+      "yearAccuracy": "exact",
+      "note": "陈侯林去世后，其弟杵臼继位。",
+      "sources": [
+        {
+          "work": "春秋左傳正義",
+          "part": "卷07",
+          "kind": "classic"
+        },
+        {
+          "work": "史記",
+          "part": "陳杞世家",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
-      "work": "史记",
-      "part": "陈杞世家",
+      "work": "春秋左傳正義",
+      "part": "卷07",
       "kind": "classic"
     },
     {
-      "work": "春秋左传",
-      "part": "僖公十二年",
+      "work": "史記",
+      "part": "陳杞世家",
       "kind": "classic"
     }
   ]

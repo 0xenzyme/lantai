@@ -21,7 +21,20 @@
       "lane": "minister"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "jin-xianggong",
+      "target": "xian-qieju",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "箕戰後襄公命先且居將中軍"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

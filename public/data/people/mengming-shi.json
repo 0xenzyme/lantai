@@ -21,7 +21,20 @@
       "lane": "minister"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "baiyi-bing",
+      "target": "mengming-shi",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "同率秦军，殽败同获释"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

@@ -20,7 +20,20 @@
       "lane": "chancellor"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "chi-zu-de-zan",
+      "target": "li-jiang",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "新唐书记其以吏部尚书预京西会盟"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

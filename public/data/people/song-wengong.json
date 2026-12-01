@@ -1,13 +1,13 @@
 {
   "id": "song-wengong",
-  "name": "子鮑",
+  "name": "子鲍",
   "display": "宋文公",
   "birthAccuracy": "unknown",
   "death": -589,
   "deathAccuracy": "exact",
-  "deathNote": "史记·宋微子世家「二十二年，文公卒，子共公瑕立」。文公元年前610，二十二年得前589。",
-  "title": "宋公，楚围而盟",
-  "bio": "宋公，名鲍，昭公之弟。昭公无道，襄夫人使卫伯攻杀之，鲍立。楚庄王围宋，城中易子而食，大夫华元夜入楚营见子反，楚师乃退。在位二十二年卒，子共公立。",
+  "deathNote": "《春秋左傳正義》卷25成公二年经记“八月，壬午，宋公鲍卒”；成公二年为前589。",
+  "title": "楚围宋而议和的宋君",
+  "bio": "宋文公名鲍，出自宋国君室，是昭公之弟。《史记》称昭公无道，鲍革善于下士；襄公夫人助其施惠于国。昭公出猎时，夫人使卫伯杀昭公，鲍遂继位。晋国初率诸侯伐宋，责宋国弑君；听闻文公已立，晋军退去。文公即位后，昭公之子与宋国数族作乱，文公诛杀参与者，并逐出武、缪之族。\n\n文公四年，宋将华元出战郑军，兵败被俘，宋国以兵车、马匹赎之，赎物尚未交齐，华元已逃回宋国。文公十六年，宋扣押经过本国的楚使。楚庄王遂围宋，次年围城仍未解，宋城中食粮匮乏。华元夜间见楚将子反，告以城中困境；子反转告庄王，楚军于是撤围。宋国在外军围困中得以存续，却并非文公亲自入楚营交涉。\n\n文公二十二年去世，子共公瑕继位。《春秋》鲁成公二年经直记宋公鲍之卒，纪年可定为前589年；其生年不见明确记录。《史记》在文公卒后记宋国开始厚葬，亦记后人对华元的批评。文公的政治经历同时包含承继时的国乱、与楚交兵和华元斡旋，不能仅以围城议和概括其一生。",
   "polity": [
     "song-guo"
   ],
@@ -21,7 +21,44 @@
       "lane": "lord"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "song-wengong",
+      "target": "hua-yuan",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "宋被楚围时华元夜见子反促撤兵"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    },
+    {
+      "source": "mi-lv",
+      "target": "song-wengong",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "楚庄王因宋拘使而围宋"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    },
+    {
+      "source": "song-gonggong",
+      "target": "song-wengong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "文公卒，子瑕继位"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    }
+  ],
   "events": [
     {
       "id": "chuzhuang-weisong",
@@ -31,10 +68,69 @@
     }
   ],
   "collections": [],
+  "experiences": [
+    {
+      "id": "wengong-jili",
+      "label": "昭公被杀后继位",
+      "yearAccuracy": "unknown",
+      "note": "昭公出猎遭杀后，鲍继立为宋文公。",
+      "sources": [
+        {
+          "work": "史记",
+          "part": "宋微子世家",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "wengong-pingluan",
+      "label": "平定昭公子之乱",
+      "yearAccuracy": "unknown",
+      "note": "即位后诛参与作乱者，逐出武、缪之族。",
+      "sources": [
+        {
+          "work": "史记",
+          "part": "宋微子世家",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "wengong-chuwei",
+      "label": "楚军围宋后撤围",
+      "yearAccuracy": "unknown",
+      "note": "宋扣楚使招致楚围；华元夜见子反，楚军撤围。",
+      "sources": [
+        {
+          "work": "史记",
+          "part": "宋微子世家",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "wengong-zu",
+      "label": "宋公鲍卒",
+      "yearAccuracy": "unknown",
+      "note": "《春秋》成公二年经记其卒。",
+      "sources": [
+        {
+          "work": "春秋左傳正義",
+          "part": "卷25（成公二年經傳）",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
       "work": "史记",
       "part": "宋微子世家",
+      "kind": "classic"
+    },
+    {
+      "work": "春秋左傳正義",
+      "part": "卷25（成公二年經傳）",
       "kind": "classic"
     }
   ]

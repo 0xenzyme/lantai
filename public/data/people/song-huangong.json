@@ -21,7 +21,20 @@
       "lane": "lord"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "song-huangong",
+      "target": "zi-zifu",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "宋桓公卒后，太子兹甫继位为襄公"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

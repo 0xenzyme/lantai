@@ -5,9 +5,9 @@
   "birthAccuracy": "unknown",
   "death": -722,
   "deathAccuracy": "approx",
-  "deathNote": "卒年不详，取前722年为活动下限（非寿数）。依据春秋左传正义·隐公元年「公子呂曰：「國不堪貳，君將若之何？」（raw/春秋/春秋左傳正義/卷01.md:144）。",
-  "title": "郑子封，谋并太叔",
-  "bio": "郑公子吕，字子封。隐公元年，太叔段将袭郑，吕曰国不堪贰，君将若之何，劝庄公早为之所。后太叔出奔共。",
+  "deathNote": "《春秋左傳正義》卷01隐公元年（前722）记公子吕两次向郑庄公劝谏；前722年仅作本人活动下限，非寿数，不是卒年。",
+  "title": "郑子封，谏庄公处段",
+  "bio": "公子吕是郑国大夫，又称子封。隐公元年，共叔段使郑国西、北边邑兼属自己，公子吕向郑庄公指出一国不能有两个权力中心，请他决定是让位给叔段，还是及时除去。庄公答复说叔段会自取祸败。\n\n叔段后来将两属的边邑完全收为己有，又扩至廪延。子封再次劝庄公处置，认为其地盘扩大会获得众人支持。庄公仍认为叔段失义，势盛亦会崩溃。\n\n《左传》直接保留了公子吕的两次劝谏，但没有记其生卒。隐公元年的前722年只能作为已知活动年。",
   "polity": [
     "zheng"
   ],
@@ -21,13 +21,56 @@
       "lane": "minister"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "ji-zheng",
+      "target": "gongzi-lv",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "公子吕两次谏郑庄公处理共叔段"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
+  "experiences": [
+    {
+      "id": "gongzilv-jian",
+      "label": "劝郑庄公除国之贰",
+      "year": -722,
+      "yearAccuracy": "exact",
+      "note": "见叔段命西、北鄙两属，公子吕请庄公决断。",
+      "sources": [
+        {
+          "work": "春秋左傳正義",
+          "part": "卷01",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "gongzilv-zai",
+      "label": "再劝防叔段坐大",
+      "year": -722,
+      "yearAccuracy": "exact",
+      "note": "叔段继续扩地，子封告庄公其势将得众。",
+      "sources": [
+        {
+          "work": "春秋左傳正義",
+          "part": "卷01",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
-      "work": "春秋左传正义",
-      "part": "隐公元年",
+      "work": "春秋左傳正義",
+      "part": "卷01",
       "kind": "classic"
     }
   ]

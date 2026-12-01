@@ -1,13 +1,13 @@
 {
   "id": "bai-gong-sheng",
-  "name": "姬胜",
+  "name": "胜",
   "display": "白公胜",
   "birthAccuracy": "unknown",
   "death": -479,
   "deathAccuracy": "exact",
-  "deathNote": "左传·哀公十六年（前479）白公胜作乱败，「白公奔山而縊」；史记·楚世家载其袭杀令尹子西、子期于朝。",
+  "deathNote": "《春秋左傳正義》卷60哀公十六年记白公败后奔山自缢；《史記·楚世家》则记楚惠王之徒共攻杀之。卒年为前479年，死法两说并记。",
   "title": "楚王孙，白公之乱",
-  "bio": "楚平王之孙，太子建之子，以父难奔吴。返楚为巢大夫，求伐郑以复父仇。怀王十五年，袭杀令尹子西、子期于朝，惠王几殆。叶公定之，胜败，奔山而缢。",
+  "bio": "胜是楚平王太子建之子。太子建在郑被杀后，胜流亡吴国。楚令尹子西不听叶公诸梁的警告，召他回楚，安置在吴境，号为白公。史记记载他意在为父报仇，因而求兵伐郑。\n\n白公胜请求出兵郑国，子西未能满足。他转而聚集亲信，在楚惠王时发动叛乱，于朝中杀子西、子期，劫持惠王。这场叛乱由复仇诉求转为夺取楚国权力。\n\n叶公诸梁率国人反击白公。白公战败。《左传》记他奔山自缢，《史记》则记楚惠王之徒共攻杀之。两说都将他的死亡系于这场叛乱。《左传》将其结局系于鲁哀公十六年；他的出生绝对纪年不见经传。",
   "polity": [
     "chu"
   ],
@@ -21,17 +21,82 @@
       "lane": "minister"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "bai-gong-sheng",
+      "target": "zi-qi",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "白公胜作乱，杀子期于朝"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    },
+    {
+      "source": "bai-gong-sheng",
+      "target": "shen-zhu-liang",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "叶公率国人讨平白公之乱"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    },
+    {
+      "source": "bai-gong-sheng",
+      "target": "xiong-zhen",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "白公胜为昭王异母兄建之子"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
+  "experiences": [
+    {
+      "id": "baigong-zhaochu",
+      "label": "被召回楚",
+      "yearAccuracy": "unknown",
+      "note": "子西从吴地召回胜，使居吴境，称白公。",
+      "sources": [
+        {
+          "work": "春秋左傳正義",
+          "part": "卷60",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "baigong-zuoluan",
+      "label": "发动白公之乱",
+      "yearAccuracy": "unknown",
+      "note": "白公胜袭杀子西、子期，并劫持楚惠王。",
+      "sources": [
+        {
+          "work": "春秋左傳正義",
+          "part": "卷60",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
-      "work": "春秋左传",
-      "part": "哀公十六年",
+      "work": "春秋左傳正義",
+      "part": "卷60",
       "kind": "classic"
     },
     {
-      "work": "史记",
+      "work": "史記",
       "part": "楚世家",
       "kind": "classic"
     }

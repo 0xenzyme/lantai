@@ -21,7 +21,20 @@
       "lane": "minister"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "fei-wu-ji",
+      "target": "taizi-jian",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "费无极为少师却谮太子建叛楚"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

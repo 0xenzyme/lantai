@@ -31,7 +31,32 @@
       "lane": "lord"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "ji-gai",
+      "target": "jin-qinggong",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "晋顷公平王室乱，立敬王"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    },
+    {
+      "source": "jin-dinggong",
+      "target": "jin-qinggong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "父子，顷公卒后午继立"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "aliases": [

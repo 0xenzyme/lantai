@@ -21,7 +21,32 @@
       "lane": "minister"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "jin-dinggong",
+      "target": "zhao-yang",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "晋阳之乱后赦赵鞅复位"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    },
+    {
+      "source": "chang-hong",
+      "target": "zhao-yang",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "周与范氏，赵鞅责周并致苌弘被杀"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

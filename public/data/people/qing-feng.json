@@ -21,7 +21,20 @@
       "lane": "minister"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "cui-zhu",
+      "target": "qing-feng",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "两人分任左右相，庆封攻崔氏致其亡"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

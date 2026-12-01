@@ -21,7 +21,20 @@
       "lane": "minister"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "jin-ligong",
+      "target": "xu-tong",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "命胥童誅三郤，後任為卿"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

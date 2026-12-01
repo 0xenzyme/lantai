@@ -21,7 +21,20 @@
       "lane": "lord"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "song-shanggong",
+      "target": "song-zhuanggong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "殇公被弑后，公子冯由郑返宋继位"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

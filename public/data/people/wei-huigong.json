@@ -21,7 +21,20 @@
       "lane": "lord"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "wei-huigong",
+      "target": "wei-yigong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "惠公卒，子赤继位为懿公"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

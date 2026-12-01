@@ -21,7 +21,20 @@
       "lane": "lord"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "song-pinggong",
+      "target": "song-yuangong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "平公卒，子佐继位为元公"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

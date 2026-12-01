@@ -21,7 +21,32 @@
       "lane": "lord"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "wei-daigong",
+      "target": "wei-wengong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "戴公申卒后，其弟燬继立为卫文公"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    },
+    {
+      "source": "wei-daigong",
+      "target": "wei-yigong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "懿公与戴公为堂兄弟，父辈惠公、昭伯同出宣公"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

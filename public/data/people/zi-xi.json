@@ -21,7 +21,20 @@
       "lane": "minister"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "zi-qi",
+      "target": "zi-xi",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "共议立惠王，并肩伐吴"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    }
+  ],
   "events": [
     {
       "id": "qin-jiuchu",

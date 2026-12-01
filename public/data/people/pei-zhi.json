@@ -20,7 +20,20 @@
       "lane": "chancellor"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "li-chu",
+      "target": "pei-zhi",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "从其议迁庙，贬青州司户"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

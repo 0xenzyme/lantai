@@ -21,7 +21,20 @@
       "lane": "lord"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "yu-gong",
+      "target": "gongzhi-qi",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "宫之奇两次谏虞公勿借道于晋"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

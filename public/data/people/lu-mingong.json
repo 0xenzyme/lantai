@@ -21,7 +21,20 @@
       "lane": "lord"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "lu-mingong",
+      "target": "lu-zhuanggong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "閔公開為莊公之子，莊公卒後被立"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

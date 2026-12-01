@@ -21,7 +21,20 @@
       "lane": "lord"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "gong-bo",
+      "target": "qin-hou",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "《秦本纪》记秦侯生公伯"
+      ],
+      "topicIds": [
+        "xizhou"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

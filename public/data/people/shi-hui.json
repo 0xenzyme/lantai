@@ -21,7 +21,32 @@
       "lane": "minister"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "qin-kanggong",
+      "target": "shi-hui",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "士會留秦受用，康公問戰策並許保其家屬"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    },
+    {
+      "source": "jin-linggong",
+      "target": "shi-hui",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "士季先谏灵公杀宰夫，灵公不改"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

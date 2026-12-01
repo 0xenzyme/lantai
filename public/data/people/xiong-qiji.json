@@ -31,7 +31,32 @@
       "lane": "lord"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "xiong-qiji",
+      "target": "cai-chaowu",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "平王信朝吴，置其于蔡"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    },
+    {
+      "source": "xiong-qiji",
+      "target": "fei-wu-ji",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "平王用费无极为太子少师并听其进言"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    }
+  ],
   "events": [
     {
       "id": "chulingwang-zhiluan",

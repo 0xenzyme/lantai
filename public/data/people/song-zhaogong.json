@@ -21,7 +21,20 @@
       "lane": "lord"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "song-zhaogong",
+      "target": "dang-yizhu",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "意诸为宋司城，昭公遇杀时死之"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

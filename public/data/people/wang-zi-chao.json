@@ -5,9 +5,9 @@
   "birthAccuracy": "unknown",
   "death": -505,
   "deathAccuracy": "exact",
-  "deathNote": "左传·定公五年（前505）「王人殺子朝于楚」。逐周敬王据王城数年者。",
-  "title": "王子朝，奉典籍奔楚",
-  "bio": "周景王之子，与敬王争立。景王崩，单、刘之党奉之据王城，敬王居狄泉，王室并立者累年。晋师纳敬王，朝奉周之典籍以奔楚。定五年，王人杀之于楚。",
+  "deathNote": "《春秋左傳正義》卷55定公五年传记“王人殺子朝于楚”；定公五年为前505。",
+  "title": "与敬王争立、奔楚的周王子",
+  "bio": "王子朝是周景王之子，受到景王宠爱。景王曾与宾起谈及立他为嗣，却在王位安排尚有争议时去世。单子迎王猛于庄宫，王室继承遂陷于冲突。《左传》记子朝联结失去职秩的旧官与灵、景两王之族，起兵逐刘子，说明争立不仅关乎王子个人，也牵动王室官族。\n\n此后子朝与敬王一方反复争夺王畿。昭公二十六年，晋师克鞏，子朝渐失支持；召伯盈转而驱逐他。子朝与召氏之族、毛伯得、尹氏固、南宫嚚携周之典籍奔楚，敬王随后入成周。经传明记典籍与其同行，但不说明这些典籍的具体书目，不宜据此称他保存或带走某部可识别的经典。\n\n《左传》鲁定公五年记王人于楚杀子朝，可系于前505年，故卒年有本人的绝对纪年锚点。其生年无可考记载。王子朝既曾得到景王属意，又以王室旧官为力量争位，最终失去王畿而亡于楚；现存记述足以描画王室争立的过程，却不足以推定他的出生年代。",
   "polity": [
     "zhou"
   ],
@@ -21,7 +21,44 @@
       "lane": "minister"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "ji-gai",
+      "target": "wang-zi-chao",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "子朝攻杀悼王，后迫敬王奔晋"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    },
+    {
+      "source": "ji-meng",
+      "target": "wang-zi-chao",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "子朝攻杀猛，二人争立"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    },
+    {
+      "source": "ji-gui",
+      "target": "wang-zi-chao",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "景王宠爱的庶子，拟立为太子"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    }
+  ],
   "events": [
     {
       "id": "wangzichao-zhiluan",
@@ -31,10 +68,74 @@
     }
   ],
   "collections": [],
+  "experiences": [
+    {
+      "id": "zichao-shouchong",
+      "label": "受景王属意",
+      "yearAccuracy": "unknown",
+      "note": "景王宠子朝，与宾起谈及立他。",
+      "sources": [
+        {
+          "work": "春秋左傳正義",
+          "part": "卷50（昭公二十二年傳）",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "zichao-qibing",
+      "label": "起兵逐刘子",
+      "yearAccuracy": "unknown",
+      "note": "子朝率失职旧官及王族起兵，逐刘子。",
+      "sources": [
+        {
+          "work": "春秋左傳正義",
+          "part": "卷50（昭公二十二年傳）",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "zichao-benchu",
+      "label": "奉周典籍奔楚",
+      "yearAccuracy": "unknown",
+      "note": "子朝与随行者携周典籍奔楚。",
+      "sources": [
+        {
+          "work": "春秋左傳正義",
+          "part": "卷52（昭公二十六年經傳）",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "zichao-zu",
+      "label": "王人于楚杀子朝",
+      "yearAccuracy": "unknown",
+      "note": "鲁定公五年传记其在楚被杀。",
+      "sources": [
+        {
+          "work": "春秋左傳正義",
+          "part": "卷55（定公五年傳）",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
-      "work": "春秋左传",
-      "part": "定公五年",
+      "work": "春秋左傳正義",
+      "part": "卷55（定公五年傳）",
+      "kind": "classic"
+    },
+    {
+      "work": "春秋左傳正義",
+      "part": "卷52（昭公二十六年經傳）",
+      "kind": "classic"
+    },
+    {
+      "work": "春秋左傳正義",
+      "part": "卷50（昭公二十二年傳）",
       "kind": "classic"
     }
   ]

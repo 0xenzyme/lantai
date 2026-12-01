@@ -21,7 +21,44 @@
       "lane": "minister"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "feng-shu",
+      "target": "xun-linfu",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "荀林父率晋军灭酆舒执政之潞氏"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    },
+    {
+      "source": "jin-jinggong",
+      "target": "xun-linfu",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "邲败后景公听劝不杀荀林父；荀灭潞"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    },
+    {
+      "source": "xian-hu",
+      "target": "xun-linfu",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "邲役林父欲还，先縠率部先济河"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

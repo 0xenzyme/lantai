@@ -21,7 +21,32 @@
       "lane": "minister"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "jin-ligong",
+      "target": "luan-shu",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "厲公放還欒書，書後執公使程滑弑之"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    },
+    {
+      "source": "luan-shu",
+      "target": "xi-zhi",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "鄢陵战前战后异议，三郤之难与栾书相涉"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

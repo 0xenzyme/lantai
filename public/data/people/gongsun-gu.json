@@ -3,11 +3,11 @@
   "name": "公孙固",
   "display": "公孙固",
   "birthAccuracy": "unknown",
-  "death": -638,
-  "deathAccuracy": "approx",
-  "deathNote": "卒年不详，取前638年为活动下限（非寿数）。依据春秋左传正义·僖公二十二年「宋公將戰，大司馬固諫曰」（raw/春秋/春秋左傳正義/卷14.md:60）。",
-  "title": "宋司马，谏泓之战",
-  "bio": "宋大司马公孙固。僖公二十二年，宋公将战于泓，固谏曰天之弃商久矣，不可。公不听，师大败，公伤股。",
+  "death": -620,
+  "deathAccuracy": "exact",
+  "deathNote": "《春秋左傳正義》卷18文公七年（前620）记乱兵「殺公孫固、公孫鄭於公宮」，为明确卒年。",
+  "title": "宋大司马，谏战与告急",
+  "bio": "公孙固是宋庄公之孙，在宋国任大司马。僖公二十二年，楚伐宋救郑，宋襄公准备迎战。公孙固以商朝已久失天命为由，劝宋公勿战，未被采纳。宋军随后在泓水败于楚军。\n\n僖公二十七年，楚与诸侯围宋，公孙固赴晋告急。两年后，他又与晋狐偃等人在翟泉会盟。两件事显示他不仅在宋国任职，也参与宋国对外求援和会盟。\n\n文公七年，宋昭公想排斥公族，引发穆公、襄公后裔率国人攻宫。公孙固与公孙郑在宫中被杀。《左传》明确记其遇害，因此前620年是可定的卒年。",
   "polity": [
     "song-guo"
   ],
@@ -24,10 +24,83 @@
   "relations": [],
   "events": [],
   "collections": [],
+  "experiences": [
+    {
+      "id": "gongsungu-jian",
+      "label": "谏宋襄公勿与楚战",
+      "year": -638,
+      "yearAccuracy": "exact",
+      "note": "宋襄公将战，公孙固以商亡天命劝阻，襄公不听。",
+      "sources": [
+        {
+          "work": "春秋左傳正義",
+          "part": "卷14",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "gongsungu-gao",
+      "label": "赴晋告宋围急",
+      "year": -633,
+      "yearAccuracy": "exact",
+      "note": "楚率诸侯围宋，公孙固赴晋求援。",
+      "sources": [
+        {
+          "work": "春秋左傳正義",
+          "part": "卷15",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "gongsungu-meng",
+      "label": "参与翟泉之盟",
+      "year": -631,
+      "yearAccuracy": "exact",
+      "note": "与晋狐偃等会盟翟泉。",
+      "sources": [
+        {
+          "work": "春秋左傳正義",
+          "part": "卷16",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "gongsungu-si",
+      "label": "死于宋宫之乱",
+      "year": -620,
+      "yearAccuracy": "exact",
+      "note": "宋国内乱时，与公孙郑同在宫中被杀。",
+      "sources": [
+        {
+          "work": "春秋左傳正義",
+          "part": "卷18",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
-      "work": "春秋左传正义",
-      "part": "僖公二十二年",
+      "work": "春秋左傳正義",
+      "part": "卷14",
+      "kind": "classic"
+    },
+    {
+      "work": "春秋左傳正義",
+      "part": "卷15",
+      "kind": "classic"
+    },
+    {
+      "work": "春秋左傳正義",
+      "part": "卷16",
+      "kind": "classic"
+    },
+    {
+      "work": "春秋左傳正義",
+      "part": "卷18",
       "kind": "classic"
     }
   ]

@@ -20,7 +20,32 @@
       "lane": "shiguo"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "wang-shenzhi",
+      "target": "wang-yanjun",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "父子；王延钧立庙追尊父祖"
+      ],
+      "topicIds": [
+        "wudai"
+      ]
+    },
+    {
+      "source": "wang-shenzhi",
+      "target": "wang-yanxi",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "父子；王延羲是王审知幼子"
+      ],
+      "topicIds": [
+        "wudai"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

@@ -7,7 +7,7 @@
   "deathAccuracy": "exact",
   "deathNote": "左传·宣公十年（前599）夏征舒弑陈灵公；史记·陈杞世家同载其事。共公卒前614，灵公立前613，十五年得前599。",
   "title": "陈侯，见弑于征舒",
-  "bio": "陈灵公，名平国。与大夫孔宁、仪行父淫于夏姬，朝夕戏于株林。其子夏征舒耻之，伏弩杀之。楚庄王因讨陈，县陈，后复封之。",
+  "bio": "陈灵公名平国，是陈共公之子。《史记》记共公卒后他即位；其初年楚庄王立，六年楚伐陈，十年陈与楚和好。陈国在楚势力扩张的时期维持君位，其事迹在史籍中主要围绕与楚的关系和末年内乱展开。\n\n灵公十四年，灵公与大夫孔宁、仪行父都与夏姬私通，穿她的衣服在朝廷戏谑。泄冶以“君臣淫乱，民何效焉”劝谏；灵公告知二大夫，二人请杀泄冶，他没有制止。这一段《史记》揭示君臣私事转为公开的政治失序。次年灵公与二大夫饮于夏氏，拿夏姬之子征舒的相貌相互打趣，征舒由此愤怒。\n\n宴后灵公出门，夏征舒伏弩厩门射杀灵公。《左传》宣公十年经也载“陈夏征舒弑其君平国”，为前599年的直接纪年。孔宁、仪行父奔楚，太子午奔晋。楚庄王以讨征舒为名伐陈，一度将陈设为楚县；经申叔时劝谏，复立太子午为陈成公。灵公之死引发的连锁变动，既是陈国内乱，也是楚直接干预陈国的一次契机。",
   "polity": [
     "chen"
   ],
@@ -21,12 +21,93 @@
       "lane": "lord"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "chen-chenggong",
+      "target": "chen-linggong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "灵公被弑，太子午出奔后继立"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    },
+    {
+      "source": "chen-gonggong",
+      "target": "chen-linggong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "共公卒，子平国继为灵公"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    },
+    {
+      "source": "chen-linggong",
+      "target": "xia-zhengshu",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "夏征舒伏弩厩门射杀灵公"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
+  "experiences": [
+    {
+      "id": "chu-ping",
+      "label": "陈与楚修平",
+      "year": -604,
+      "yearAccuracy": "exact",
+      "note": "史记记灵公十年，陈及楚平。",
+      "sources": [
+        {
+          "work": "史记",
+          "part": "陈杞世家",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "xia-shi",
+      "label": "夏姬事与泄冶被杀",
+      "year": -600,
+      "yearAccuracy": "exact",
+      "note": "史记记灵公十四年与孔宁、仪行父通夏姬，未禁二人杀泄冶。",
+      "sources": [
+        {
+          "work": "史记",
+          "part": "陈杞世家",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "yu-shi",
+      "label": "夏征舒弑灵公",
+      "year": -599,
+      "yearAccuracy": "exact",
+      "note": "左传宣公十年经书夏征舒弑其君平国。",
+      "sources": [
+        {
+          "work": "春秋左傳正義",
+          "part": "宣公十年",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
-      "work": "春秋左传",
+      "work": "春秋左傳正義",
       "part": "宣公十年",
       "kind": "classic"
     },

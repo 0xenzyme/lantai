@@ -21,7 +21,20 @@
       "lane": "general"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "meng-wu",
+      "target": "wang-jian",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "始皇二十四年共同攻楚"
+      ],
+      "topicIds": [
+        "zhanguo"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

@@ -21,7 +21,20 @@
       "lane": "lord"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "zheng-ligong",
+      "target": "fu-xia",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "傅瑕迎厉公入郑，旋被厉公所杀"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    }
+  ],
   "events": [
     {
       "id": "wangzitui-zhiluan",

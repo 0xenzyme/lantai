@@ -21,7 +21,20 @@
       "lane": "minister"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "lu-zhuanggong",
+      "target": "qing-fu",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "慶父為莊公弟，病中爭繼嗣"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

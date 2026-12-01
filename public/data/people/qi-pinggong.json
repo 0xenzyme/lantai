@@ -31,7 +31,20 @@
       "lane": "lord"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "qi-jiangong",
+      "target": "qi-pinggong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "简公被弑后弟驁立为平公"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "aliases": [

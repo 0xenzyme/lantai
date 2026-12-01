@@ -30,7 +30,20 @@
       "lane": "lord"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "jin-xiaohou",
+      "target": "jin-zhaohou",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "昭侯被弑后晋人立其子平为孝侯"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "aliases": [

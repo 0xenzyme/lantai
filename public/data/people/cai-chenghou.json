@@ -21,7 +21,20 @@
       "lane": "lord"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "cai-chenghou",
+      "target": "cai-zhaohou",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "昭侯遇害，子朔繼位為成侯"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

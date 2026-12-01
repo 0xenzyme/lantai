@@ -5,9 +5,9 @@
   "birthAccuracy": "unknown",
   "death": -760,
   "deathAccuracy": "approx",
-  "deathNote": "卒年不详。史记：釐侯三十九年当周幽王为犬戎所杀之年（前 771，卷035:30）；四十八年釐侯卒，子共侯兴立，共侯二年卒（卷035:32）。按世次推算，共侯卒约当前 760，非精确年。",
+  "deathNote": "卒年不详。史记：釐侯三十九年当周幽王为犬戎所杀之年（前 771，卷035:30）；四十八年釐侯卒，子共侯兴立，共侯二年卒（卷035:32）。按世次推算，共侯卒约前 760 年，非精确年。",
   "title": "蔡共侯，当平王之世",
-  "bio": "蔡共侯，釐侯之子，名兴。立二年卒，时周室东徙未久。子戴侯立，世次见《史记·管蔡世家》。",
+  "bio": "蔡共侯名兴，是蔡釐侯之子。《史记·管蔡世家》先记釐侯三十九年周幽王被犬戎杀害、周室东迁，再记釐侯四十八年卒，兴继立为蔡侯。共侯的生年与即位前事迹未见于这段世家记载；他承接的是周室东迁后的蔡国君位。\n\n《後漢書·南蠻西南夷列傳》另记平王东迁后，蛮侵扰上国，晋文侯辅政，率蔡共侯击破来犯者。这是两部史书中少见的共侯在位行动记录。该传未写具体战年与战地，也未说明蔡军人数或共侯在战中的独立指挥过程，因而只能确认他随晋文侯参战，不能据此推定更详的战功。\n\n《史记》记共侯在位二年而卒，其子戴侯继位。《十二诸侯年表》将共侯元年列于前761年，世次相推，卒年约在前760年；这一年代仍宜作为约数，而非直接记载的精确卒日。现存所引史料没有交代共侯的生年、卒因和其余政事。蔡国君位由釐侯、共侯至戴侯相继传承，而共侯短暂的在位期中，随晋文侯击蛮是有明确记载的一事。",
   "polity": [
     "cai"
   ],
@@ -21,13 +21,101 @@
       "lane": "lord"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "cai-daihou",
+      "target": "cai-gonghou",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "共侯之子，继父位为蔡侯"
+      ],
+      "topicIds": [
+        "xizhou"
+      ]
+    },
+    {
+      "source": "cai-gonghou",
+      "target": "cai-xihou",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "釐侯卒，子兴继立共侯"
+      ],
+      "topicIds": [
+        "xizhou"
+      ]
+    },
+    {
+      "source": "cai-gonghou",
+      "target": "ji-chou",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "晋文侯率共侯击破侵扰之蛮"
+      ],
+      "topicIds": [
+        "xizhou"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
+  "experiences": [
+    {
+      "id": "jiwei-caihou",
+      "label": "继釐侯为蔡侯",
+      "yearAccuracy": "unknown",
+      "note": "釐侯在位四十八年而卒，其子兴继立，是为共侯。",
+      "sources": [
+        {
+          "work": "史记",
+          "part": "管蔡世家",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "tong-jin-po-man",
+      "label": "随晋文侯击蛮",
+      "yearAccuracy": "unknown",
+      "note": "《後漢書》记平王东迁后，晋文侯率蔡共侯击破侵扰上国的蛮；未载战地及具体纪年。",
+      "sources": [
+        {
+          "work": "後漢書",
+          "part": "南蠻西南夷列傳",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "gonghou-er-nian-zu",
+      "label": "在位二年而卒",
+      "yearAccuracy": "unknown",
+      "note": "《史记》记共侯二年卒，其子戴侯继立；卒年以世次约系前760年。",
+      "sources": [
+        {
+          "work": "史记",
+          "part": "管蔡世家",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
       "work": "史记",
       "part": "管蔡世家",
+      "kind": "classic"
+    },
+    {
+      "work": "後漢書",
+      "part": "南蠻西南夷列傳",
+      "kind": "classic"
+    },
+    {
+      "work": "史記三家註",
+      "part": "十二諸侯年表",
       "kind": "classic"
     }
   ]

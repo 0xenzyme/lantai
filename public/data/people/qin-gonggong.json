@@ -21,7 +21,20 @@
       "lane": "lord"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "qin-gonggong",
+      "target": "qin-kanggong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "康公卒後子共公繼位"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

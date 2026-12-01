@@ -21,7 +21,20 @@
       "lane": "lord"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "song-chenggong",
+      "target": "zi-zifu",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "宋襄公病创卒，子成公王臣继立"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

@@ -21,7 +21,20 @@
       "lane": "minister"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "ying-renhao",
+      "target": "you-yu",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "穆公禮由余，採其謀伐戎王"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

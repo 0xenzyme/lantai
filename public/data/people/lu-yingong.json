@@ -21,7 +21,20 @@
       "lane": "lord"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "gongzi-hui",
+      "target": "lu-yingong",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "羽父遣贼弑隐公并拥立桓公"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

@@ -3,11 +3,11 @@
   "name": "北宫佗",
   "display": "北宫佗",
   "birthAccuracy": "unknown",
-  "death": -542,
+  "death": -531,
   "deathAccuracy": "approx",
-  "deathNote": "卒年不详，取前542年为活动下限（非寿数）。依据春秋左传正义·襄公三十一年「十二月，北宮文子相衛襄公以如楚」（raw/春秋/春秋左傳正義/卷40.md:189）。",
+  "deathNote": "《春秋左傳正義》卷45鲁昭公十一年（前531）经仍列卫北宫佗参加厥憖之会；前531年是本人活动下限，也是卒年下限，非寿数、非实际卒年。实际卒年不详。",
   "title": "卫大夫，北宫文子",
-  "bio": "卫大夫，谥文子。襄公三十一年，相卫襄公以如楚，宋之盟故也。尝论威仪之辩，谓君子有令德，而后可以临下。",
+  "bio": "北宫佗是卫国大夫，称北宫文子。襄公三十年，他以卫国代表身份参加澶渊诸侯大夫之会，商议宋国火灾后的救济。会后诸大夫没有按议归还财物，《左传》把会者整体未履行承诺视为失信；传文没有单独说明北宫佗是否归还。\n\n襄公三十一年，北宫佗陪同卫襄公赴楚，途经郑国。郑人以礼接待，他向卫侯称郑国有礼，认为礼对政事如濯手以救热。到楚后，他又从楚令尹的举止推测其志向，向卫侯解释君臣各有相称的威仪。\n\n北宫佗以使臣身份参与诸侯往来，也留下关于礼与威仪的议论。卷45鲁昭公十一年经又列他与郑罕虎同在厥憖之会，对应前531年。这是目前可直接定位的较晚本人活动年，故可作活动及卒年下限；传文并未记他的实际卒年。",
   "polity": [
     "wei-guo"
   ],
@@ -21,13 +21,97 @@
       "lane": "minister"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "wei-xianggong",
+      "target": "beigong-tuo",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "北宫佗相卫襄公赴楚"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    },
+    {
+      "source": "beigong-tuo",
+      "target": "zi-pi",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "与郑罕虎同赴澶渊及厥憖之会"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    },
+    {
+      "source": "beigong-tuo",
+      "target": "gongsun-hui",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "北宫文子访郑时，公孙挥以行人身份接待"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
+  "experiences": [
+    {
+      "id": "beigongtuo-chu",
+      "label": "相卫襄公赴楚",
+      "yearAccuracy": "unknown",
+      "note": "北宫文子北宫佗陪同卫襄公出使楚国。",
+      "sources": [
+        {
+          "work": "春秋左傳正義",
+          "part": "卷40",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "beigongtuo-weiyi",
+      "label": "论楚令尹威仪",
+      "yearAccuracy": "unknown",
+      "note": "北宫文子向卫侯议论楚令尹的威仪及君臣礼制。",
+      "sources": [
+        {
+          "work": "春秋左傳正義",
+          "part": "卷40",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "beigongtuo-jueyin",
+      "label": "参加厥憖之会",
+      "year": -531,
+      "yearAccuracy": "exact",
+      "note": "鲁昭公十一年经列卫北宫佗与郑罕虎等会于厥憖。",
+      "sources": [
+        {
+          "work": "春秋左傳正義",
+          "part": "卷45",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
-      "work": "春秋左传正义",
-      "part": "襄公三十一年",
+      "work": "春秋左傳正義",
+      "part": "卷40",
+      "kind": "classic"
+    },
+    {
+      "work": "春秋左傳正義",
+      "part": "卷45",
       "kind": "classic"
     }
   ]

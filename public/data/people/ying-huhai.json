@@ -2,11 +2,13 @@
   "id": "ying-huhai",
   "name": "嬴胡亥",
   "display": "秦二世",
-  "birthAccuracy": "unknown",
+  "birth": -230,
+  "birthAccuracy": "approx",
   "death": -207,
   "deathAccuracy": "exact",
+  "birthNote": "《史记·秦始皇本纪》载「二世皇帝元年，年二十一」，元年为前209年，据此逆推生于前230年前后，非原典明载生年。同纪谱叙又云「二世生十二年而立」，与此不合，未采信。",
   "title": "秦二世皇帝，赵高所立，三年而亡",
-  "bio": "始皇少子。沙丘之谋后即位，杀扶苏、蒙恬，诛诸公子与公主，续修阿房、骊山。三年后赵高指鹿为马，望夷之变中被逼自杀。条短，却是秦从统一到崩塌的全部时间。",
+  "bio": "胡亥是始皇少子。赵高曾教胡亥书及狱律令法事，胡亥私幸之，这层旧谊成了沙丘矫诏的引线。三十七年（前210）十月始皇末次出巡，左丞相李斯从行，右丞相去疾留守，余子莫从，独胡亥「爱慕请从」。\n\n三十七年七月丙寅，始皇崩于沙丘平台。李斯恐诸公子及天下有变，秘不发丧。赐扶苏的玺书在赵高处未授使者；赵高与胡亥、李斯谋，破去原书，诈受遗诏沙丘立胡亥为太子，另作书赐扶苏、蒙恬死。扶苏自杀，蒙恬被系阳周；使者还报，「胡亥、斯、高大喜」。车至咸阳发丧，太子胡亥袭位，为二世皇帝；九月葬始皇郦山，令后宫无子者皆从死。明年为二世元年，时年二十一，赵高为郎中令任用事；二世下诏增始皇寝庙牺牲，令群臣议尊始皇庙，群臣请皇帝复称「朕」。春，东行郡县，到碣石、并海、南至会稽，尽刻始皇所立刻石，遂至辽东而还。\n\n二世问赵高「欲悉耳目之所好，穷心志之所乐」；赵高答以「沙丘之谋，诸公子及大臣皆疑焉」，劝其严法刻刑、除先帝故臣。二世然其言，乃更为法律，诛大臣及诸公子，六公子戮死于杜，公子将闾昆弟三人被令自杀，将闾仰天大呼「天乎！吾无罪！」，兄弟三人流涕自尽，宗室振恐；李斯传作公子十二人僇死咸阳市、十公主矺死于杜。四月还咸阳，以「释阿房宫弗就，则是章先帝举事过也」复作阿房宫。七月戍卒陈胜反于故荆地，称「张楚」；谒者以反者闻，二世怒而下吏，后使者改口称「群盗」，谓「今尽得，不足忧」。二年冬周章兵至戏，二世从少府章邯之请大赦骊山徒授兵，破周章、杀陈胜、破项梁、灭魏咎。章邯破逐群盗后，使者覆案三川责让李斯；李斯恐惧，乃阿二世意上书陈督责之术，二世悦，督责益严，以「税民深者为明吏」「杀人众者为忠臣」。\n\n赵高又说天子当深居禁中、「固不闻声」，二世遂不坐朝廷见大臣，事皆决于高。右丞相去疾、左丞相李斯、将军冯劫谏止阿房，二世引韩非之说驳之，三人下吏，去疾、劫自杀；李斯下狱，狱中上书自陈七罪，赵高弃去不奏，其年七月具五刑，腰斩咸阳市。三年项羽救钜鹿，虏王离，章邯降诸侯。八月己亥，赵高持鹿献于二世曰「马也」，二世笑曰「丞相误邪？谓鹿为马」，群臣或默或言马，言鹿者为高所中。二世因梦白虎啮其左骖马，卜曰泾水为祟，斋于望夷宫；赵高惧诛，与婿咸阳令阎乐、弟赵成谋，遣乐入宫。二世求见丞相，请为郡王、万户侯、黔首皆不许，遂自杀。赵高以黔首葬之杜南宜春苑，立二世兄子子婴为秦王。贾谊谓二世「受之，因而不改，暴虐以重祸」，终以「是二世之过也」断之。",
   "tags": [
     "秦朝",
     "亡秦"
@@ -41,12 +43,120 @@
       ]
     },
     {
-      "source": "zhao-gao",
-      "target": "ying-huhai",
+      "source": "ying-huhai",
+      "target": "zhao-gao",
       "type": "ruler-subject",
       "directed": true,
       "notes": [
-        "矫诏立胡亥，自任郎中令"
+        "用高为郎中令，事皆决于高，终被弑"
+      ],
+      "topicIds": [
+        "qin"
+      ]
+    },
+    {
+      "source": "ying-fusu",
+      "target": "ying-huhai",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "沙丘矫诏赐死长兄扶苏，闻报大喜"
+      ],
+      "topicIds": [
+        "qin"
+      ]
+    },
+    {
+      "source": "ying-huhai",
+      "target": "li-si",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "用其督责之书，终下吏就五刑"
+      ],
+      "topicIds": [
+        "qin"
+      ]
+    },
+    {
+      "source": "ying-huhai",
+      "target": "zhang-han",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "赦骊山徒授兵，使击周章"
+      ],
+      "topicIds": [
+        "qin"
+      ]
+    },
+    {
+      "source": "ying-huhai",
+      "target": "ying-ziying",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "二世兄子，二世死后被立为秦王"
+      ],
+      "topicIds": [
+        "qin"
+      ]
+    },
+    {
+      "source": "ying-huhai",
+      "target": "gongzi-gao",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "可其请从死之书，赐钱十万以葬"
+      ],
+      "topicIds": [
+        "qin"
+      ]
+    },
+    {
+      "source": "gongzi-jianglu",
+      "target": "ying-huhai",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "赵高称诸公子尽帝兄，二世诛之"
+      ],
+      "topicIds": [
+        "qin"
+      ]
+    },
+    {
+      "source": "ying-huhai",
+      "target": "meng-tian",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "二世遣使阳周赐死，法及其弟蒙毅"
+      ],
+      "topicIds": [
+        "qin"
+      ]
+    },
+    {
+      "source": "ying-huhai",
+      "target": "meng-yi",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "听赵高之谮，系毅于代而赐死"
+      ],
+      "topicIds": [
+        "qin"
+      ]
+    },
+    {
+      "source": "ying-huhai",
+      "target": "feng-quji",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "二世下吏案责，去疾以将相不辱自杀"
       ],
       "topicIds": [
         "qin"
@@ -71,6 +181,97 @@
   "aliases": [
     "秦二世",
     "胡亥"
+  ],
+  "experiences": [
+    {
+      "id": "cong-xun-shaqiu",
+      "label": "少子从巡，至沙丘",
+      "year": -210,
+      "yearAccuracy": "exact",
+      "place": "沙丘",
+      "note": "三十七年十月始皇出游，左丞相李斯从，右丞相去疾守；少子胡亥爱慕请从，余子莫从。七月丙寅，始皇崩于沙丘平台，丞相李斯秘不发丧。",
+      "sources": [
+        {
+          "work": "史记",
+          "part": "秦始皇本纪",
+          "kind": "classic"
+        },
+        {
+          "work": "史记",
+          "part": "李斯列传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "shaqiu-jiaozhao",
+      "label": "沙丘矫诏，立为太子",
+      "year": -210,
+      "yearAccuracy": "exact",
+      "place": "沙丘",
+      "note": "赵高与胡亥、李斯谋，破去始皇所封赐扶苏书，诈为丞相斯受遗诏沙丘，立胡亥为太子，别作书赐扶苏、蒙恬死；扶苏自杀，使者还报，胡亥、斯、高大喜。至咸阳发丧，太子胡亥袭位，为二世皇帝。",
+      "sources": [
+        {
+          "work": "史记",
+          "part": "秦始皇本纪",
+          "kind": "classic"
+        },
+        {
+          "work": "史记",
+          "part": "李斯列传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "yuanian-dongxun",
+      "label": "元年东行郡县，尽刻始皇刻石",
+      "year": -209,
+      "yearAccuracy": "exact",
+      "place": "碣石、会稽",
+      "note": "二世与赵高谋，恐晏然不巡行即见弱，遂东行郡县，李斯从；到碣石，并海，南至会稽，尽刻始皇所立刻石，石旁著大臣从者名，以章先帝成功盛德，遂至辽东而还。",
+      "sources": [
+        {
+          "work": "史记",
+          "part": "秦始皇本纪",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "zhu-dachen-gongzi",
+      "label": "诛大臣诸公子，复作阿房",
+      "year": -209,
+      "yearAccuracy": "exact",
+      "place": "咸阳",
+      "note": "二世然赵高之言，更为法律，诛大臣及诸公子，六公子戮死于杜，公子将闾昆弟三人被令自杀；李斯传作公子十二人僇死咸阳市、十公主矺死于杜。四月还咸阳，复作阿房宫，征材士五万人屯卫咸阳，用法益刻深。",
+      "sources": [
+        {
+          "work": "史记",
+          "part": "秦始皇本纪",
+          "kind": "classic"
+        },
+        {
+          "work": "史记",
+          "part": "李斯列传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "wangyigong-zhibian",
+      "label": "望夷宫之变",
+      "yearAccuracy": "unknown",
+      "event": "wangyigong-zhibian",
+      "note": "三年八月己亥赵高持鹿献于二世曰「马也」，二世笑曰「丞相误邪？谓鹿为马」；赵高惧诛，与婿咸阳令阎乐、弟赵成谋，遣乐将吏卒入望夷宫，二世请为郡王、万户侯、黔首皆不许，遂自杀。赵高以黔首葬之杜南宜春苑，立二世兄子子婴为秦王。",
+      "sources": [
+        {
+          "work": "史记",
+          "part": "秦始皇本纪",
+          "kind": "classic"
+        }
+      ]
+    }
   ],
   "sources": [
     {

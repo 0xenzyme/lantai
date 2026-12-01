@@ -21,7 +21,32 @@
       "lane": "minister"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "cai-zhaohou",
+      "target": "nang-wa",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "子常索裘不得留蔡侯，蔡請晉吳伐楚"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    },
+    {
+      "source": "nang-wa",
+      "target": "shen-yin-xu",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "柏举前议分兵毁舟，子常未从"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

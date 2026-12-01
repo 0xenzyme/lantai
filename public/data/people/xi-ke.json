@@ -33,12 +33,24 @@
   ],
   "relations": [
     {
-      "source": "qi-jiangong",
+      "source": "jin-jinggong",
+      "target": "xi-ke",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "景公拒郤克私怨伐齐，后命其出兵"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    },
+    {
+      "source": "qi-qinggong",
       "target": "xi-ke",
       "type": "rival",
       "directed": false,
       "notes": [
-        "郤克使齐见笑，请伐而晋景公不答；明年齐侵鲁，郤克战于鞌，齐师大败，顷公乃请盟"
+        "鞌战齐晋相敌，郤克率晋军破齐"
       ],
       "topicIds": [
         "chunqiu"

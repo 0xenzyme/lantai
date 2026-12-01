@@ -3,11 +3,11 @@
   "name": "国佐",
   "display": "国佐",
   "birthAccuracy": "unknown",
-  "death": -574,
-  "deathAccuracy": "approx",
-  "deathNote": "左传·成公十八年传（前573）齐灵公杀国佐于内宫之朝，经书「齊殺其大夫國佐」。试跑名单作前574，两说差一年，从名单取前574，作约年。",
-  "title": "齐宾媚人，鞍之盟",
-  "bio": "齐大夫国佐，字宾媚人。鞍之战，齐师败绩，晋人以萧同叔子及齐之垄为质。佐奉册致命，辞严而晋人屈，盟于袁娄。后为齐灵公所杀。",
+  "death": -573,
+  "deathAccuracy": "exact",
+  "deathNote": "《春秋左傳正義》卷28成公十八年（前573）直记齐侯命士华免杀国佐于内宫之朝，为明确卒年。",
+  "title": "齐大夫宾媚人，鞍后使晋",
+  "bio": "国佐是齐国大夫，传注称宾媚人即国佐。《左传》不确定“宾媚人”是何种名号，不能简单断作字。成公二年鞍之战齐败后，齐侯派他赴晋军交涉。晋方要求以齐侯之母萧同叔子为质，并令齐境田垄尽向东；国佐分别以孝道和土地之宜反驳。\n\n齐、晋后来在爰娄结盟。成公十七年，国佐随诸侯围郑，因齐国内难请归，随后杀庆克并据谷叛齐。齐侯与他在徐关盟誓，使其复归。\n\n成公十八年，齐灵公命士华免在内宫之朝杀国佐。《左传》又记齐人杀其子国胜，国弱出奔。国佐之死直接系于前573年。",
   "polity": [
     "qi"
   ],
@@ -21,13 +21,89 @@
       "lane": "minister"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "qi-linggong",
+      "target": "guo-zuo",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "齐灵公曾复国佐，后又命士华免杀之"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
+  "experiences": [
+    {
+      "id": "guozuo-an",
+      "label": "鞍战后奉使晋军",
+      "year": -589,
+      "yearAccuracy": "exact",
+      "note": "齐军战败后奉齐侯命赴晋师，反驳质母与改田垄的要求。",
+      "sources": [
+        {
+          "work": "春秋左傳正義",
+          "part": "卷25",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "guozuo-meng",
+      "label": "盟于爰娄",
+      "year": -589,
+      "yearAccuracy": "exact",
+      "note": "与晋军盟于爰娄。",
+      "sources": [
+        {
+          "work": "春秋左傳正義",
+          "part": "卷25",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "guozuo-fan",
+      "label": "杀庆克据谷",
+      "year": -574,
+      "yearAccuracy": "exact",
+      "note": "从诸侯围郑归来，杀庆克、据谷反齐；齐侯又与其盟而复任。",
+      "sources": [
+        {
+          "work": "春秋左傳正義",
+          "part": "卷28",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "guozuo-si",
+      "label": "死于内宫之朝",
+      "year": -573,
+      "yearAccuracy": "exact",
+      "note": "齐灵公命士华免持戈杀国佐。",
+      "sources": [
+        {
+          "work": "春秋左傳正義",
+          "part": "卷28",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
-      "work": "春秋左传",
-      "part": "成公十八年",
+      "work": "春秋左傳正義",
+      "part": "卷25",
+      "kind": "classic"
+    },
+    {
+      "work": "春秋左傳正義",
+      "part": "卷28",
       "kind": "classic"
     }
   ]

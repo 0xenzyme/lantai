@@ -21,7 +21,20 @@
       "lane": "minister"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "cheng-jia",
+      "target": "pan-chong",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "子孔与潘崇同伐群舒"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

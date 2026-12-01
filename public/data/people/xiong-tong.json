@@ -31,7 +31,44 @@
       "lane": "lord"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "xiong-tong",
+      "target": "xiong-zi",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "楚武王伐随卒，子熊赀继立为楚文王"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    },
+    {
+      "source": "deng-man",
+      "target": "xiong-tong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "左传明记邓曼为楚武王夫人"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    },
+    {
+      "source": "xiong-tong",
+      "target": "dou-bo-bi",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "斗伯比三次向楚武王议伐随与济师"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    }
+  ],
   "events": [
     {
       "id": "chuwu-fa-sui",

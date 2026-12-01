@@ -21,7 +21,44 @@
       "lane": "lord"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "lu-huangong",
+      "target": "lu-zhuanggong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "桓公卒後太子同繼立為莊公"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    },
+    {
+      "source": "lu-huangong",
+      "target": "qi-xianggong",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "襄公灌醉鲁桓公并命彭生杀之"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    },
+    {
+      "source": "lu-huangong",
+      "target": "gongzi-hui",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "羽父立桓公，后奉其命赴齐迎女"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

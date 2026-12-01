@@ -21,7 +21,20 @@
       "lane": "lord"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "wei-xianggong",
+      "target": "beigong-tuo",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "北宫佗相卫襄公赴楚"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [
