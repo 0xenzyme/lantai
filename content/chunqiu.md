@@ -130,7 +130,7 @@
 | [song-shanggong](chunqiu/song-shanggong.md) | 子與夷 | 宋殇公 | full |
 | [song-zhuanggong](chunqiu/song-zhuanggong.md) | 子馮 | 宋庄公 | full |
 | [song-mingong](chunqiu/song-mingong.md) | 子捷 | 宋湣公 | full |
-| [song-huangong](chunqiu/song-huangong.md) | 子禦說 | 宋桓公 | full |
+| [song-huangong](chunqiu/song-huangong.md) | 子御說 | 宋桓公 | full |
 | [song-chenggong](chunqiu/song-chenggong.md) | 子王臣 | 宋成公 | full |
 | [song-zhaogong](chunqiu/song-zhaogong.md) | 子杵臼 | 宋昭公 | full |
 | [song-wengong](chunqiu/song-wengong.md) | 子鲍 | 宋文公 | full |
