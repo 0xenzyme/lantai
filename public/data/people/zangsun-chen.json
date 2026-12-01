@@ -5,9 +5,9 @@
   "birthAccuracy": "unknown",
   "death": -617,
   "deathAccuracy": "exact",
-  "deathNote": "春秋左传正义·文公十年（前617）「十年，春，王三月，辛卯，臧孫辰卒。」（raw/春秋/春秋左傳正義/卷18.md:313）。",
+  "deathNote": "《春秋左传正义》鲁文公十年（前617）经书“十年，春，王三月，辛卯，臧孙辰卒”。",
   "title": "鲁大夫臧文仲",
-  "bio": "鲁大夫，谥文仲。僖公二十一年夏大旱，公欲焚巫尪，文仲曰「非旱备也，修城郭，贬食省用，务穑劝分」。又闻宋襄公欲合诸侯，曰「以欲从人则可，以人从欲鲜济」。文公十年卒。孔子讥其知柳下惠之贤而不与立。",
+  "bio": "臧孙辰是鲁国大夫，又称臧文仲。鲁庄公二十八年，鲁国麦、禾歉收。臧孙辰赴齐国请求购粮，《左传》说此举合乎礼制。后来的《左传》杜注又记臧孙许为他的儿子。现存经传没有交代他的出生年份。\n\n前639年鲁国大旱，僖公想焚烧巫尪求雨。文仲劝他整修城郭、节省饮食用度，重视农业，并劝有粮者分给缺粮的人。他认为烧人不能作为应对旱灾的办法。僖公听从了这番建议，《左传》说当年饥荒没有伤害百姓。\n\n前634年，文仲与东门襄仲赴楚，请求楚国出兵。《左传》杜注称他是襄仲的副使。文仲见楚臣子玉，提出齐、宋未尽臣事周室，可以作为伐齐、宋的理由。另据《左传》追记，文仲曾教季文子行父事君之礼；这段追叙没有交代教学年份。\n\n孔子后来从六个方面批评臧文仲，其中包括压低贤者展禽、废关、任家人织蒲、使用不合身份的礼器，以及纵容逆祀等。此为后人评价，不能与文仲本人政论混作一说。前617年，《春秋》经文记载臧孙辰去世。",
   "polity": [
     "lu"
   ],
@@ -21,13 +21,112 @@
       "lane": "minister"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "zangsun-chen",
+      "target": "ji-wen-zi",
+      "type": "mentor",
+      "directed": true,
+      "notes": [
+        "《左传》记文仲教季文子事君之礼"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    },
+    {
+      "source": "zangsun-chen",
+      "target": "zangsun-xu",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "杜注称臧孙许为臧文仲之子"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
+  "experiences": [
+    {
+      "id": "buys-grain-from-qi",
+      "label": "鲁歉收时赴齐告籴",
+      "year": -666,
+      "yearAccuracy": "exact",
+      "note": "鲁国没有收获麦与禾，臧孙辰赴齐请购粮食；《左传》称此举合礼。",
+      "sources": [
+        {
+          "work": "春秋左傳正義",
+          "part": "莊公二十有八年",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "opposes-burning-shaman-in-drought",
+      "label": "劝僖公勿焚巫尪求雨",
+      "year": -639,
+      "yearAccuracy": "exact",
+      "note": "鲁国大旱，僖公想焚巫尪。文仲建议整备城防、节省用度并劝富者分粮，僖公听从。",
+      "sources": [
+        {
+          "work": "春秋左傳正義",
+          "part": "僖公二十有一年",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "seeks-chu-aid-with-xiangzhong",
+      "label": "与东门襄仲赴楚乞师",
+      "year": -634,
+      "yearAccuracy": "exact",
+      "note": "臧文仲为襄仲副使，到楚国求师，并向楚臣子玉提出齐、宋不臣于周的理由。",
+      "sources": [
+        {
+          "work": "春秋左傳正義",
+          "part": "僖公二十有六年",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
-      "work": "春秋左传正义",
+      "work": "春秋左傳正義",
+      "part": "莊公二十有八年",
+      "kind": "classic"
+    },
+    {
+      "work": "春秋左傳正義",
+      "part": "僖公二十有一年",
+      "kind": "classic"
+    },
+    {
+      "work": "春秋左傳正義",
+      "part": "僖公二十有六年",
+      "kind": "classic"
+    },
+    {
+      "work": "春秋左傳正義",
+      "part": "文公二年",
+      "kind": "classic"
+    },
+    {
+      "work": "春秋左傳正義",
       "part": "文公十年",
+      "kind": "classic"
+    },
+    {
+      "work": "春秋左傳正義",
+      "part": "宣公十五年",
+      "kind": "classic"
+    },
+    {
+      "work": "春秋左傳正義",
+      "part": "宣公十八年",
       "kind": "classic"
     }
   ]
