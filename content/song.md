@@ -224,7 +224,7 @@
 | [wen-tianxiang](song/wen-tianxiang.md) | 文天祥 | 文天祥 | full |
 | [lu-xiufu](song/lu-xiufu.md) | 陆秀夫 | 陆秀夫 | full |
 | [duan-suying](song/duan-suying.md) | 段素英 | 段素英 | brief |
-| [duan-sulian](song/duan-sulian.md) | 段素廉 | 段素廉 | brief |
+| [duan-sulian](song/duan-sulian.md) | 段素廉 | 段素廉 | full |
 | [duan-sulong](song/duan-sulong.md) | 段素隆 | 段素隆 | brief |
 | [duan-suzhen](song/duan-suzhen.md) | 段素真 | 段素真 | brief |
 | [duan-suxing](song/duan-suxing.md) | 段素兴 | 段素兴 | brief |

@@ -68,10 +68,10 @@
 | [zhao-xiaochengwang](zhanguo/zhao-xiaochengwang.md) | 赵孝成王 | 赵孝成王 | full |
 | [zhao-daoxiangwang](zhanguo/zhao-daoxiangwang.md) | 赵悼襄王 | 赵悼襄王 | full |
 | [tian-he](zhanguo/tian-he.md) | 田和 | 齐太公 | full |
-| [tian-kanggong](zhanguo/tian-kanggong.md) | 齐康公 | 齐康公 | full |
+| [tian-kanggong](zhanguo/tian-kanggong.md) | 姜贷 | 齐康公 | full |
 | [tian-wu](zhanguo/tian-wu.md) | 田午 | 田齐桓公 | full |
 | [tian-xuanwang](zhanguo/tian-xuanwang.md) | 齐宣王 | 齐宣王 | full |
-| [tian-fa](zhanguo/tian-fa.md) | 田法 | 齐襄王 | full |
+| [tian-fa](zhanguo/tian-fa.md) | 田法章 | 齐襄王 | full |
 | [chu-shengwang](zhanguo/chu-shengwang.md) | 楚声王 | 楚声王 | full |
 | [chu-daowang](zhanguo/chu-daowang.md) | 楚悼王 | 楚悼王 | full |
 | [chu-suwang](zhanguo/chu-suwang.md) | 楚肃王 | 楚肃王 | full |
