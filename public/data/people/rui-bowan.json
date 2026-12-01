@@ -3,11 +3,11 @@
   "name": "芮伯万",
   "display": "芮伯万",
   "birthAccuracy": "unknown",
-  "death": -709,
+  "death": -707,
   "deathAccuracy": "approx",
-  "deathNote": "春秋左传·桓公三年（前709）「芮伯萬之母芮姜惡芮伯之多寵人也，故逐之」（raw/春秋/春秋左傳正義/卷05.md:84）。活动年，非寿数。记芮伯万出居，不书卒。",
-  "title": "芮伯，见逐于母",
-  "bio": "芮伯。母芮姜恶其多宠人也，逐之使出居于魏。秦师尝侵芮，败焉，说者以为无备故也。芮自是益微。",
+  "deathNote": "《春秋左傳正義·桓公五年》记秦人纳芮伯万于芮，对应前707年；此为本人最后可考活动年，并非卒年。",
+  "title": "遭母逐出芮国，后由秦人复纳",
+  "bio": "芮伯万是芮国国君。《左传》桓公三年（前709年）记他的母亲芮姜厌恶他宠幸多人，便驱逐他，芮伯万出居魏国。这是本传可考的本人活动，而非他的卒年。\n\n次年，秦军轻视芮国，出兵侵芮却败北。冬天，周王师与秦军围魏，执芮伯万而归。《左传》注说，芮伯出居魏后，芮国另立国君；秦在芮兵手下战败，于是把芮伯带回，准备再拥立他。\n\n桓公五年（前707年），秦人终于把芮伯万纳回芮国。《左传》至此没有再记他的结局，故时间轴以这一年标记最后活动，而不称去世。",
   "polity": [
     "rui-guo"
   ],
@@ -24,10 +24,84 @@
   "relations": [],
   "events": [],
   "collections": [],
+  "experiences": [
+    {
+      "id": "driven-to-wei",
+      "label": "被母亲逐出芮国",
+      "year": -709,
+      "yearAccuracy": "exact",
+      "note": "芮姜厌恶其宠人多，逐芮伯万，他出居魏国。",
+      "sources": [
+        {
+          "work": "春秋左傳正義",
+          "part": "桓公三年",
+          "kind": "classic"
+        },
+        {
+          "work": "史記三家註",
+          "part": "十二諸侯年表",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "captured-at-wei",
+      "label": "周、秦军围魏，被执",
+      "year": -708,
+      "yearAccuracy": "exact",
+      "note": "秦侵芮失败后与王师围魏，执芮伯万归。",
+      "sources": [
+        {
+          "work": "春秋左傳正義",
+          "part": "桓公四年",
+          "kind": "classic"
+        },
+        {
+          "work": "史記三家註",
+          "part": "十二諸侯年表",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "restored-to-rui",
+      "label": "秦人纳芮伯万于芮",
+      "year": -707,
+      "yearAccuracy": "exact",
+      "note": "桓公五年《左传》记秦人将芮伯万送回芮国。",
+      "sources": [
+        {
+          "work": "春秋左傳正義",
+          "part": "桓公五年",
+          "kind": "classic"
+        },
+        {
+          "work": "史記三家註",
+          "part": "十二諸侯年表",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
-      "work": "春秋左传",
+      "work": "春秋左傳正義",
       "part": "桓公三年",
+      "kind": "classic"
+    },
+    {
+      "work": "春秋左傳正義",
+      "part": "桓公四年",
+      "kind": "classic"
+    },
+    {
+      "work": "春秋左傳正義",
+      "part": "桓公五年",
+      "kind": "classic"
+    },
+    {
+      "work": "史記三家註",
+      "part": "十二諸侯年表",
       "kind": "classic"
     }
   ]
