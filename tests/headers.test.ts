@@ -61,12 +61,12 @@ test('所有响应都带基础安全头，HSTS 不启用 preload 与子域', () 
   assert.doesNotMatch(headers.get('strict-transport-security') ?? '', /preload|includeSubDomains/i);
 });
 
-test('CSP 只放行同源资源，脚本不允许内联，样式允许内联属性', () => {
+test('CSP 只放行同源资源与统计源，脚本不允许内联，样式允许内联属性', () => {
   const csp = cspDirectives(ruleFor(rules, '/*').headers.get('content-security-policy'));
 
   assert.deepEqual(csp.get('default-src'), ["'self'"]);
-  assert.deepEqual(csp.get('script-src'), ["'self'"]);
-  assert.deepEqual(csp.get('connect-src'), ["'self'"]);
+  assert.deepEqual(csp.get('script-src'), ["'self'", 'https://vibefriends.com']);
+  assert.deepEqual(csp.get('connect-src'), ["'self'", 'https://vibefriends.com']);
   assert.deepEqual(csp.get('font-src'), ["'self'"]);
   assert.deepEqual(csp.get('object-src'), ["'none'"]);
   assert.deepEqual(csp.get('base-uri'), ["'self'"]);

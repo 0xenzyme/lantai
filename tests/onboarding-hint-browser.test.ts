@@ -166,13 +166,25 @@ test('首屏状态栏手势提示在 1440 与 1280 视口内可见', { timeout: 
       `${viewport.width}：无历史记录时首屏应落在汉`,
     );
 
+    // VibeFriends 统计脚本是唯一放行的第三方脚本，其余第三方脚本仍然禁止。
+    const telemetryOrigin = 'https://vibefriends.com';
     const externalScripts = await page.evaluate(() =>
       Array.from(document.scripts)
         .map((script) => script.src)
         .filter((src) => src && new URL(src, location.href).origin !== location.origin),
     );
-    assert.deepEqual(externalScripts, [], `${viewport.width}：不得新增第三方脚本`);
-    assert.deepEqual(thirdPartyScriptRequests, [], `${viewport.width}：不得请求第三方脚本`);
+    assert.deepEqual(
+      externalScripts,
+      [`${telemetryOrigin}/telemetry/v1.js`],
+      `${viewport.width}：第三方脚本只允许统计脚本`,
+    );
+    for (const request of thirdPartyScriptRequests) {
+      assert.equal(
+        new URL(request).origin,
+        telemetryOrigin,
+        `${viewport.width}：第三方脚本请求只允许统计脚本：${request}`,
+      );
+    }
     assert.deepEqual(pageErrors, [], `${viewport.width}：页面不应有未捕获错误`);
 
     await page.close();
