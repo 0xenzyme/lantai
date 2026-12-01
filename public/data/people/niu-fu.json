@@ -20,7 +20,20 @@
       "lane": "general"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "fan-tianshun",
+      "target": "niu-fu",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "共守襄樊力战不为衄，本纪书樊城破俱死之"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

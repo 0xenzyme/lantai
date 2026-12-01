@@ -27,7 +27,20 @@
       "lane": "literati"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "yang-shi",
+      "target": "gao-kang",
+      "type": "mentor",
+      "directed": true,
+      "notes": [
+        "宣和末杨时为祭酒，闶为其门下诸生"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "aliases": [

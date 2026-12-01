@@ -223,11 +223,11 @@
 | [jia-sidao](song/jia-sidao.md) | 贾似道 | 贾似道 | full |
 | [wen-tianxiang](song/wen-tianxiang.md) | 文天祥 | 文天祥 | full |
 | [lu-xiufu](song/lu-xiufu.md) | 陆秀夫 | 陆秀夫 | full |
-| [duan-suying](song/duan-suying.md) | 段素英 | 段素英 | brief |
+| [duan-suying](song/duan-suying.md) | 段素英 | 段素英 | full |
 | [duan-sulian](song/duan-sulian.md) | 段素廉 | 段素廉 | full |
-| [duan-sulong](song/duan-sulong.md) | 段素隆 | 段素隆 | brief |
-| [duan-suzhen](song/duan-suzhen.md) | 段素真 | 段素真 | brief |
-| [duan-suxing](song/duan-suxing.md) | 段素兴 | 段素兴 | brief |
+| [duan-sulong](song/duan-sulong.md) | 段素隆 | 段素隆 | full |
+| [duan-suzhen](song/duan-suzhen.md) | 段素真 | 段素真 | full |
+| [duan-suxing](song/duan-suxing.md) | 段素兴 | 段素兴 | full |
 | [duan-silian](song/duan-silian.md) | 段思廉 | 段思廉 | full |
 | [duan-lianyi](song/duan-lianyi.md) | 段廉义 | 段廉义 | full |
 | [duan-shouhui](song/duan-shouhui.md) | 段寿辉 | 段寿辉 | full |
@@ -236,9 +236,9 @@
 | [duan-zhengchun](song/duan-zhengchun.md) | 段正淳 | 段正淳 | full |
 | [duan-zhengyan](song/duan-zhengyan.md) | 段正严 | 段正严 | full |
 | [duan-zhengxing](song/duan-zhengxing.md) | 段正兴 | 段正兴 | full |
-| [duan-zhixing](song/duan-zhixing.md) | 段智兴 | 段智兴 | brief |
+| [duan-zhixing](song/duan-zhixing.md) | 段智兴 | 段智兴 | full |
 | [duan-zhilian](song/duan-zhilian.md) | 段智廉 | 段智廉 | brief |
-| [duan-xiangxing](song/duan-xiangxing.md) | 段祥兴 | 段祥兴 | brief |
+| [duan-xiangxing](song/duan-xiangxing.md) | 段祥兴 | 段祥兴 | full |
 | [duan-xingzhi](song/duan-xingzhi.md) | 段兴智 | 段兴智 | full |
 | [wanyan-yong](song/wanyan-yong.md) | 完颜雍 | 完颜雍 | full |
 | [wanyan-dan](song/wanyan-dan.md) | 完颜亶 | 完颜亶 | full |
