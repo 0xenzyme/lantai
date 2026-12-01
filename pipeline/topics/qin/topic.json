@@ -414,10 +414,10 @@
       "note": "沙丘之谋同定密计，后赵高构陷李斯"
     },
     {
-      "source": "zhao-gao",
-      "target": "ying-huhai",
+      "source": "ying-huhai",
+      "target": "zhao-gao",
       "type": "ruler-subject",
-      "note": "矫诏立胡亥，自任郎中令"
+      "note": "用高为郎中令，事皆决于高，终被弑"
     },
     {
       "source": "ying-ziying",
@@ -497,7 +497,7 @@
       "target": "zhang-han",
       "type": "rival",
       "since": -208,
-      "note": "章邯破陈县，胜败死"
+      "note": "章邯破陈，陈王败走下城父见杀"
     },
     {
       "source": "liu-bang",
@@ -575,31 +575,25 @@
       "source": "ying-zheng",
       "target": "wang-ben",
       "type": "ruler-subject",
-      "note": "王翦之子贲从定荆、江南地，又从灭燕；始皇乃别使贲攻齐，虏王建于共，天下始一"
+      "note": "用其为将，灭魏、燕、代、齐；一统后列名通武侯"
     },
     {
       "source": "ying-zheng",
       "target": "wei-liao",
       "type": "ruler-subject",
-      "note": "大梁人尉缭来说秦王，以为诸侯合从则不可轻，请赂其豪臣以乱其谋；秦王以为秦国尉"
+      "note": "说秦王赂诸侯豪臣，秦王亢礼而以为国尉"
     },
     {
       "source": "wang-ben",
       "target": "wang-jian",
       "type": "kin",
-      "note": "父子，俱为秦将；翦灭楚、定楚地，贲灭齐、虏王建，王氏之功为秦最"
-    },
-    {
-      "source": "wang-jian",
-      "target": "wei-liao",
-      "type": "peer",
-      "note": "同事于秦：一主兵事，一主兵术"
+      "note": "父子。翦定楚，贲灭齐"
     },
     {
       "source": "wei-liao",
       "target": "li-si",
       "type": "peer",
-      "note": "同预秦之帝业：缭主兵术、赂诸侯以孤纵，斯主吏治、一天下而归一法度"
+      "note": "同用事于秦廷：缭进兵谋，斯秉国政"
     },
     {
       "source": "liu-bang",
@@ -614,6 +608,870 @@
       "type": "ruler-subject",
       "note": "高阳酒徒，说齐下七十余城，为田广所烹",
       "since": -207
+    },
+    {
+      "source": "ying-zheng",
+      "target": "lao-ai",
+      "type": "rival",
+      "note": "嫪毐矫玺发卒作乱，王发兵攻之，车裂灭宗"
+    },
+    {
+      "source": "ying-zheng",
+      "target": "zhao-gao",
+      "type": "ruler-subject",
+      "note": "赵高中车府令行符玺事，受遗诏而诈立胡亥"
+    },
+    {
+      "source": "ying-zheng",
+      "target": "wang-jian",
+      "type": "ruler-subject",
+      "note": "王翦下井陉定赵，复召之击荆而虏荆王"
+    },
+    {
+      "source": "ying-zheng",
+      "target": "wang-wan",
+      "type": "ruler-subject",
+      "note": "丞相绾议帝号，又请立诸子，始皇采李斯议"
+    },
+    {
+      "source": "ying-zheng",
+      "target": "feng-quji",
+      "type": "ruler-subject",
+      "note": "右丞相去疾，始皇出游时留守咸阳"
+    },
+    {
+      "source": "ying-huhai",
+      "target": "ying-fusu",
+      "type": "rival",
+      "note": "沙丘矫诏赐死长兄扶苏，闻报大喜"
+    },
+    {
+      "source": "ying-huhai",
+      "target": "li-si",
+      "type": "ruler-subject",
+      "note": "用其督责之书，终下吏就五刑"
+    },
+    {
+      "source": "ying-huhai",
+      "target": "zhang-han",
+      "type": "ruler-subject",
+      "note": "赦骊山徒授兵，使击周章"
+    },
+    {
+      "source": "ying-huhai",
+      "target": "ying-ziying",
+      "type": "kin",
+      "note": "二世兄子，二世死后被立为秦王"
+    },
+    {
+      "source": "meng-tian",
+      "target": "ying-fusu",
+      "type": "peer",
+      "note": "同守上郡，蒙恬劝其复请而后死"
+    },
+    {
+      "source": "zhao-gao",
+      "target": "ying-fusu",
+      "type": "rival",
+      "note": "沙丘主谋矫诏，改立胡亥赐死扶苏"
+    },
+    {
+      "source": "liu-bang",
+      "target": "ying-ziying",
+      "type": "ruler-subject",
+      "note": "受降轵道，以秦王属吏而不杀"
+    },
+    {
+      "source": "xiang-yu",
+      "target": "ying-ziying",
+      "type": "rival",
+      "note": "入关屠咸阳，杀子婴及秦宗族"
+    },
+    {
+      "source": "ying-zheng",
+      "target": "ying-chengjiao",
+      "type": "rival",
+      "note": "成蟜反秦死屯留，兄弟成敌"
+    },
+    {
+      "source": "ying-huhai",
+      "target": "gongzi-gao",
+      "type": "ruler-subject",
+      "note": "可其请从死之书，赐钱十万以葬"
+    },
+    {
+      "source": "zhao-gao",
+      "target": "gongzi-gao",
+      "type": "rival",
+      "note": "主治诸公子之狱，谓其忧死无暇谋变"
+    },
+    {
+      "source": "gongzi-jianglu",
+      "target": "gongzi-gao",
+      "type": "kin",
+      "note": "同为二世所诛宗室，将闾死后高乃上书"
+    },
+    {
+      "source": "ying-huhai",
+      "target": "gongzi-jianglu",
+      "type": "kin",
+      "note": "赵高称诸公子尽帝兄，二世诛之"
+    },
+    {
+      "source": "zhao-gao",
+      "target": "gongzi-jianglu",
+      "type": "rival",
+      "note": "诸公子有罪辄下高鞫治，遂成此狱"
+    },
+    {
+      "source": "di-taihou",
+      "target": "lv-buwei",
+      "type": "ruler-subject",
+      "note": "太后先为不韦姬，后仍私通；嫪毐事发，不韦坐免相"
+    },
+    {
+      "source": "di-taihou",
+      "target": "lao-ai",
+      "type": "ruler-subject",
+      "note": "太后嬖幸嫪毐，事皆决于毐；毐矫太后玺作乱而败"
+    },
+    {
+      "source": "huayang-taihou",
+      "target": "lv-buwei",
+      "type": "peer",
+      "note": "吕不韦献奇物使其姊游说，夫人许立子楚"
+    },
+    {
+      "source": "huayang-taihou",
+      "target": "di-taihou",
+      "type": "kin",
+      "note": "华阳太后为庄襄王嗣母，帝太后为庄襄王之妻"
+    },
+    {
+      "source": "lv-buwei",
+      "target": "lao-ai",
+      "type": "rival",
+      "note": "荐为舍人，后坐嫪毐事相连"
+    },
+    {
+      "source": "lv-buwei",
+      "target": "li-si",
+      "type": "mentor",
+      "note": "任李斯为郎，李斯因以得说秦王"
+    },
+    {
+      "source": "li-si",
+      "target": "ying-fusu",
+      "type": "rival",
+      "note": "沙丘矫诏，赐死扶苏于上郡"
+    },
+    {
+      "source": "li-si",
+      "target": "meng-tian",
+      "type": "rival",
+      "note": "沙丘同谋，矫诏夺兵赐死阳周"
+    },
+    {
+      "source": "wang-wan",
+      "target": "li-si",
+      "type": "rival",
+      "note": "廷议封建，绾请立诸子，李斯驳之"
+    },
+    {
+      "source": "zhao-gao",
+      "target": "meng-yi",
+      "type": "rival",
+      "note": "蒙毅依法当高死罪，高怨之，终谮杀蒙毅"
+    },
+    {
+      "source": "zhao-gao",
+      "target": "meng-tian",
+      "type": "rival",
+      "note": "高恐蒙氏复贵用事，谮杀蒙恬兄弟"
+    },
+    {
+      "source": "zhao-gao",
+      "target": "sima-xin",
+      "type": "rival",
+      "note": "赵高弗见司马欣，欣亡去，章邯遂降诸侯"
+    },
+    {
+      "source": "ying-huhai",
+      "target": "meng-tian",
+      "type": "ruler-subject",
+      "note": "二世遣使阳周赐死，法及其弟蒙毅"
+    },
+    {
+      "source": "ying-ziying",
+      "target": "meng-tian",
+      "type": "peer",
+      "note": "子婴谏二世勿弃蒙氏，胡亥不听"
+    },
+    {
+      "source": "meng-tian",
+      "target": "wang-li",
+      "type": "peer",
+      "note": "矫诏夺其兵，以兵属裨将王离"
+    },
+    {
+      "source": "ying-zheng",
+      "target": "meng-yi",
+      "type": "ruler-subject",
+      "note": "亲信为上卿，出参乘入御前"
+    },
+    {
+      "source": "ying-huhai",
+      "target": "meng-yi",
+      "type": "ruler-subject",
+      "note": "听赵高之谮，系毅于代而赐死"
+    },
+    {
+      "source": "ying-ziying",
+      "target": "meng-yi",
+      "type": "peer",
+      "note": "子婴谏止诛蒙氏，二世不听"
+    },
+    {
+      "source": "wang-ben",
+      "target": "wang-li",
+      "type": "kin",
+      "note": "同出王氏，三世为秦将，离终被虏巨鹿"
+    },
+    {
+      "source": "wang-ben",
+      "target": "wang-wan",
+      "type": "peer",
+      "note": "同列琅邪台刻石从臣，一相一侯"
+    },
+    {
+      "source": "wang-jian",
+      "target": "wang-li",
+      "type": "kin",
+      "note": "祖孙。王翦定六国，孙王离复为秦将"
+    },
+    {
+      "source": "zhang-han",
+      "target": "wang-li",
+      "type": "peer",
+      "note": "钜鹿之役，章邯令王离围城而军其南"
+    },
+    {
+      "source": "xiang-yu",
+      "target": "wang-li",
+      "type": "rival",
+      "note": "项羽救赵九战，绝甬道而虏王离"
+    },
+    {
+      "source": "xiang-liang",
+      "target": "zhang-han",
+      "type": "rival",
+      "note": "定陶破楚军，项梁战死"
+    },
+    {
+      "source": "sima-xin",
+      "target": "zhang-han",
+      "type": "peer",
+      "note": "长史欣佐邯军，归报赵高不见"
+    },
+    {
+      "source": "dong-yi",
+      "target": "zhang-han",
+      "type": "peer",
+      "note": "都尉翳劝邯降楚，后并列三秦"
+    },
+    {
+      "source": "cao-can",
+      "target": "zhang-han",
+      "type": "rival",
+      "note": "曹参击邯军濮阳，后围邯废丘"
+    },
+    {
+      "source": "liu-bang",
+      "target": "zhang-han",
+      "type": "rival",
+      "note": "汉王从故道袭雍，围邯废丘"
+    },
+    {
+      "source": "zhao-gao",
+      "target": "zhang-han",
+      "type": "rival",
+      "note": "赵高不见长史欣，断邯归路"
+    },
+    {
+      "source": "ying-huhai",
+      "target": "feng-quji",
+      "type": "ruler-subject",
+      "note": "二世下吏案责，去疾以将相不辱自杀"
+    },
+    {
+      "source": "chen-sheng",
+      "target": "kong-fu",
+      "type": "ruler-subject",
+      "note": "陈涉王楚，孔鲋为博士，卒与涉俱死"
+    },
+    {
+      "source": "chen-yu",
+      "target": "kong-fu",
+      "type": "peer",
+      "note": "焚书令下，陈馀谓鲋为书籍之主，其危哉"
+    },
+    {
+      "source": "tian-dan-qiwang",
+      "target": "tian-rong",
+      "type": "kin",
+      "note": "从弟，收其余兵东走东阿，后立其子市为王"
+    },
+    {
+      "source": "tian-dan-qiwang",
+      "target": "tian-heng",
+      "type": "kin",
+      "note": "从弟，田荣之弟，后为齐将平齐地"
+    },
+    {
+      "source": "tian-dan-qiwang",
+      "target": "tian-shi",
+      "type": "kin",
+      "note": "子，田荣立为齐王，项羽徙之胶东"
+    },
+    {
+      "source": "zhang-han",
+      "target": "tian-dan-qiwang",
+      "type": "rival",
+      "note": "夜衔枚击临济，破齐魏军而杀之"
+    },
+    {
+      "source": "tian-rong",
+      "target": "tian-heng",
+      "type": "kin",
+      "note": "弟，荣死横收散兵反击项羽于城阳"
+    },
+    {
+      "source": "tian-rong",
+      "target": "tian-shi",
+      "type": "kin",
+      "note": "族侄，荣立之为齐王，又追杀于即墨"
+    },
+    {
+      "source": "tian-rong",
+      "target": "tian-an",
+      "type": "rival",
+      "note": "荣西击杀济北王田安，尽并三齐"
+    },
+    {
+      "source": "tian-rong",
+      "target": "tian-du",
+      "type": "rival",
+      "note": "荣发兵距击，田都亡走楚"
+    },
+    {
+      "source": "xiang-liang",
+      "target": "tian-rong",
+      "type": "peer",
+      "note": "项梁解东阿之围，荣终不肯出兵救梁"
+    },
+    {
+      "source": "xiang-yu",
+      "target": "tian-rong",
+      "type": "rival",
+      "note": "羽徙市胶东、不封荣，北伐齐杀之"
+    },
+    {
+      "source": "tian-rong",
+      "target": "peng-yue",
+      "type": "peer",
+      "note": "荣予彭越将军印，令反梁地"
+    },
+    {
+      "source": "tian-heng",
+      "target": "li-yi-ji",
+      "type": "rival",
+      "note": "横以郦生卖己，怒而烹之"
+    },
+    {
+      "source": "tian-heng",
+      "target": "han-xin",
+      "type": "rival",
+      "note": "韩信袭破历下，横败走梁归彭越"
+    },
+    {
+      "source": "liu-bang",
+      "target": "tian-heng",
+      "type": "rival",
+      "note": "高帝赦罪召之，横自刭不奉诏"
+    },
+    {
+      "source": "tian-heng",
+      "target": "peng-yue",
+      "type": "peer",
+      "note": "横亡走梁归彭越，同居梁地苦楚兵"
+    },
+    {
+      "source": "tian-heng",
+      "target": "tian-shi",
+      "type": "kin",
+      "note": "族叔为将，与荣共平齐地而辅市"
+    },
+    {
+      "source": "xiang-yu",
+      "target": "tian-shi",
+      "type": "ruler-subject",
+      "note": "项羽徙市为胶东王，市畏之而亡就国"
+    },
+    {
+      "source": "tian-du",
+      "target": "tian-shi",
+      "type": "peer",
+      "note": "同受项羽分封，田都代之为齐王，市徙胶东"
+    },
+    {
+      "source": "tian-an",
+      "target": "tian-shi",
+      "type": "peer",
+      "note": "同受项羽封，市王胶东，安王济北"
+    },
+    {
+      "source": "xiang-yu",
+      "target": "tian-an",
+      "type": "ruler-subject",
+      "note": "项羽渡河救赵后立安为济北王，都博阳"
+    },
+    {
+      "source": "tian-an",
+      "target": "tian-du",
+      "type": "peer",
+      "note": "同受项羽分封于齐地，都王临淄"
+    },
+    {
+      "source": "xiang-yu",
+      "target": "tian-du",
+      "type": "ruler-subject",
+      "note": "项羽立田都为齐王，都临菑"
+    },
+    {
+      "source": "zang-tu",
+      "target": "han-guang",
+      "type": "rival",
+      "note": "逐其赴辽东，击杀于无终，并王其地"
+    },
+    {
+      "source": "xiang-yu",
+      "target": "zang-tu",
+      "type": "ruler-subject",
+      "note": "分封诸侯，立荼为燕王，都蓟"
+    },
+    {
+      "source": "liu-bang",
+      "target": "zang-tu",
+      "type": "ruler-subject",
+      "note": "汉五年自将击燕，虏臧荼"
+    },
+    {
+      "source": "fan-kuai",
+      "target": "zang-tu",
+      "type": "rival",
+      "note": "从高祖攻燕，虏荼，定燕地"
+    },
+    {
+      "source": "wu-chen",
+      "target": "han-guang",
+      "type": "ruler-subject",
+      "note": "赵王武臣遣广将兵北徇燕地"
+    },
+    {
+      "source": "xiang-yu",
+      "target": "han-guang",
+      "type": "ruler-subject",
+      "note": "项羽分封，徙广为辽东王"
+    },
+    {
+      "source": "zhang-er",
+      "target": "han-guang",
+      "type": "peer",
+      "note": "张耳说武臣遣广略燕，广因自立"
+    },
+    {
+      "source": "chen-sheng",
+      "target": "zhou-wen",
+      "type": "ruler-subject",
+      "note": "与之将军印，使西击秦至戏"
+    },
+    {
+      "source": "chen-sheng",
+      "target": "qin-jia",
+      "type": "rival",
+      "note": "秦嘉不受命，矫王命杀武平君畔"
+    },
+    {
+      "source": "wu-guang",
+      "target": "zhang-han",
+      "type": "rival",
+      "note": "章邯破周章，秦兵压荥阳，田臧因之杀广"
+    },
+    {
+      "source": "wu-guang",
+      "target": "wu-chen",
+      "type": "peer",
+      "note": "同受陈王命，一西击荥阳，一徇赵地"
+    },
+    {
+      "source": "chen-sheng",
+      "target": "ge-ying",
+      "type": "ruler-subject",
+      "note": "令葛婴徇蕲以东，闻其立襄彊即诛之"
+    },
+    {
+      "source": "ge-ying",
+      "target": "wu-guang",
+      "type": "peer",
+      "note": "同受陈王命将兵，一为假王监军，一徇蕲东"
+    },
+    {
+      "source": "xiang-liang",
+      "target": "qin-jia",
+      "type": "rival",
+      "note": "斥其倍陈王立景驹，追至胡陵击杀之"
+    },
+    {
+      "source": "ying-bu",
+      "target": "qin-jia",
+      "type": "rival",
+      "note": "项梁涉淮西击景驹、秦嘉，布常冠军"
+    },
+    {
+      "source": "zhang-han",
+      "target": "zhou-wen",
+      "type": "rival",
+      "note": "戏下尽败其军，追破曹阳、渑池，周文自刭"
+    },
+    {
+      "source": "chen-sheng",
+      "target": "wu-chen",
+      "type": "ruler-subject",
+      "note": "以故所善武臣为将军，予卒三千徇赵"
+    },
+    {
+      "source": "wu-chen",
+      "target": "zhang-er",
+      "type": "ruler-subject",
+      "note": "立为赵王，以张耳为右丞相"
+    },
+    {
+      "source": "wu-chen",
+      "target": "chen-yu",
+      "type": "ruler-subject",
+      "note": "立为赵王，以陈馀为大将军"
+    },
+    {
+      "source": "zhang-er",
+      "target": "chen-yu",
+      "type": "rival",
+      "note": "相与为刎颈交，后解印收兵成隙"
+    },
+    {
+      "source": "zhao-xie",
+      "target": "zhang-er",
+      "type": "ruler-subject",
+      "note": "求得赵歇立为赵王，共守钜鹿"
+    },
+    {
+      "source": "xiang-yu",
+      "target": "zhang-er",
+      "type": "ruler-subject",
+      "note": "项羽分赵，立张耳为常山王"
+    },
+    {
+      "source": "liu-bang",
+      "target": "zhang-er",
+      "type": "ruler-subject",
+      "note": "布衣时从耳游，后立耳为赵王"
+    },
+    {
+      "source": "zhao-xie",
+      "target": "chen-yu",
+      "type": "ruler-subject",
+      "note": "赵王德陈馀，立以为代王，留傅赵王"
+    },
+    {
+      "source": "xiang-yu",
+      "target": "chen-yu",
+      "type": "rival",
+      "note": "封南皮旁三县而不王，陈馀怨之"
+    },
+    {
+      "source": "han-xin",
+      "target": "chen-yu",
+      "type": "rival",
+      "note": "井陉破赵，斩成安君于泜水上"
+    },
+    {
+      "source": "zhao-xie",
+      "target": "han-xin",
+      "type": "rival",
+      "note": "韩信下井陉破赵，追杀歇于襄国"
+    },
+    {
+      "source": "xiang-yu",
+      "target": "wei-bao",
+      "type": "ruler-subject",
+      "note": "项羽徙豹于河东，封西魏王"
+    },
+    {
+      "source": "liu-bang",
+      "target": "wei-bao",
+      "type": "ruler-subject",
+      "note": "豹以国属汉，汉王令其守荥阳"
+    },
+    {
+      "source": "han-xin",
+      "target": "wei-bao",
+      "type": "rival",
+      "note": "韩信木罂渡军袭安邑，虏豹于河东"
+    },
+    {
+      "source": "zhou-ke",
+      "target": "wei-bao",
+      "type": "rival",
+      "note": "同守荥阳，周苛以反国之王杀豹"
+    },
+    {
+      "source": "xiong-xin",
+      "target": "xiang-liang",
+      "type": "ruler-subject",
+      "note": "项梁求得其于民间，立为楚怀王"
+    },
+    {
+      "source": "xiong-xin",
+      "target": "song-yi",
+      "type": "ruler-subject",
+      "note": "召与计事，置为上将军北救赵"
+    },
+    {
+      "source": "xiong-xin",
+      "target": "liu-bang",
+      "type": "ruler-subject",
+      "note": "封武安侯，遣其西略地入关"
+    },
+    {
+      "source": "xiang-liang",
+      "target": "cao-jiu",
+      "type": "peer",
+      "note": "曹咎为蕲狱掾，作书解项梁栎阳之逮"
+    },
+    {
+      "source": "xiang-liang",
+      "target": "sima-xin",
+      "type": "peer",
+      "note": "司马欣为栎阳狱掾，受书释项梁，有德于梁"
+    },
+    {
+      "source": "xiang-liang",
+      "target": "fan-zeng",
+      "type": "peer",
+      "note": "范增年七十说项梁，劝立楚后以收楚望"
+    },
+    {
+      "source": "xiang-liang",
+      "target": "song-yi",
+      "type": "peer",
+      "note": "宋义谏项梁戒骄，梁不听而败死定陶"
+    },
+    {
+      "source": "xiong-xin",
+      "target": "fan-zeng",
+      "type": "ruler-subject",
+      "note": "范增说项梁立其为楚怀王，怀王命为末将"
+    },
+    {
+      "source": "liu-bang",
+      "target": "fan-zeng",
+      "type": "rival",
+      "note": "鸿门劝项羽急击沛公，视其为争天下之敌"
+    },
+    {
+      "source": "chen-ping",
+      "target": "fan-zeng",
+      "type": "rival",
+      "note": "陈平行反间，项羽疑范增而夺其权"
+    },
+    {
+      "source": "xiang-yu",
+      "target": "song-yi",
+      "type": "rival",
+      "note": "次将请渡河不听，晨朝帐中斩之"
+    },
+    {
+      "source": "fan-zeng",
+      "target": "song-yi",
+      "type": "peer",
+      "note": "同受救赵之命，义上将、增末将"
+    },
+    {
+      "source": "liu-bang",
+      "target": "ji-xin",
+      "type": "ruler-subject",
+      "note": "荥阳急，纪信请代汉王诳楚，汉王因得脱"
+    },
+    {
+      "source": "xiang-yu",
+      "target": "ji-xin",
+      "type": "rival",
+      "note": "项王诘问汉王安在，纪信答已出，遂被烧杀"
+    },
+    {
+      "source": "fan-kuai",
+      "target": "ji-xin",
+      "type": "peer",
+      "note": "鸿门宴后同为四人持剑盾步走从沛公"
+    },
+    {
+      "source": "liu-bang",
+      "target": "zhou-ke",
+      "type": "ruler-subject",
+      "note": "汉王用为御史大夫，遁出荥阳时留其守城"
+    },
+    {
+      "source": "xiang-yu",
+      "target": "zhou-ke",
+      "type": "rival",
+      "note": "拔荥阳生得周苛，许以将位，苛骂而烹之"
+    },
+    {
+      "source": "xiang-yu",
+      "target": "cao-jiu",
+      "type": "ruler-subject",
+      "note": "任为大司马，戒守成皋勿战"
+    },
+    {
+      "source": "cao-jiu",
+      "target": "sima-xin",
+      "type": "peer",
+      "note": "同有德于项梁，同自刭汜水上"
+    },
+    {
+      "source": "xiang-liang",
+      "target": "long-ju",
+      "type": "ruler-subject",
+      "note": "救东阿时龙且以司马属其军"
+    },
+    {
+      "source": "xiang-yu",
+      "target": "long-ju",
+      "type": "ruler-subject",
+      "note": "使将兵救齐，号二十万"
+    },
+    {
+      "source": "han-xin",
+      "target": "long-ju",
+      "type": "rival",
+      "note": "夹潍水而陈，壅水半渡击杀之"
+    },
+    {
+      "source": "ying-bu",
+      "target": "long-ju",
+      "type": "rival",
+      "note": "龙且破布军于淮南，布亡归汉"
+    },
+    {
+      "source": "xiang-yu",
+      "target": "zhongli-mo",
+      "type": "ruler-subject",
+      "note": "项王骨鲠之臣，围荥阳东而项王还救"
+    },
+    {
+      "source": "zhongli-mo",
+      "target": "han-xin",
+      "type": "peer",
+      "note": "素与信善，亡归信，终为信所卖"
+    },
+    {
+      "source": "chen-ping",
+      "target": "zhongli-mo",
+      "type": "rival",
+      "note": "陈平行反间，使项王疑眛"
+    },
+    {
+      "source": "xiang-yu",
+      "target": "sima-xin",
+      "type": "ruler-subject",
+      "note": "项羽分封，以其有德于项梁，立为塞王"
+    },
+    {
+      "source": "liu-bang",
+      "target": "sima-xin",
+      "type": "rival",
+      "note": "汜水破楚军，欣自刭，汉枭其头栎阳"
+    },
+    {
+      "source": "xiang-yu",
+      "target": "sima-ang",
+      "type": "ruler-subject",
+      "note": "项羽分封，立卬为殷王，王河内，都朝歌"
+    },
+    {
+      "source": "liu-bang",
+      "target": "sima-ang",
+      "type": "rival",
+      "note": "汉王渡临晋，下河内，虏殷王，置河内郡"
+    },
+    {
+      "source": "chen-ping",
+      "target": "sima-ang",
+      "type": "rival",
+      "note": "殷王反楚，陈平受命击降之"
+    },
+    {
+      "source": "xiang-yu",
+      "target": "dong-yi",
+      "type": "ruler-subject",
+      "note": "项羽三分关中，立翳为翟王，王上郡"
+    },
+    {
+      "source": "liu-bang",
+      "target": "dong-yi",
+      "type": "ruler-subject",
+      "note": "汉王东略地，翟王翳以地降汉"
+    },
+    {
+      "source": "sima-xin",
+      "target": "dong-yi",
+      "type": "peer",
+      "note": "同佐章邯击盗，并列三秦，同降汉降楚"
+    },
+    {
+      "source": "xiang-yu",
+      "target": "shen-yang",
+      "type": "ruler-subject",
+      "note": "项羽以申阳先下河南之功，立为河南王都洛阳"
+    },
+    {
+      "source": "shen-yang",
+      "target": "dong-yi",
+      "type": "peer",
+      "note": "汉二年与翟王董翳同列降汉"
+    },
+    {
+      "source": "xiang-yu",
+      "target": "gong-wei",
+      "type": "ruler-subject",
+      "note": "项羽立其父共敖为临江王，尉嗣位仍附楚"
+    },
+    {
+      "source": "liu-bang",
+      "target": "gong-wei",
+      "type": "rival",
+      "note": "汉五年共尉不降，刘邦遣卢绾、刘贾击虏之"
+    },
+    {
+      "source": "xiang-yu",
+      "target": "han-wang-cheng",
+      "type": "ruler-subject",
+      "note": "项梁立为韩王，项羽仍其故都，废杀于彭城"
+    },
+    {
+      "source": "han-wang-cheng",
+      "target": "zhang-liang",
+      "type": "ruler-subject",
+      "note": "张良为韩申徒，成以良从汉王故被废杀"
     }
   ],
   "events": [
