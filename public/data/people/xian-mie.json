@@ -3,11 +3,11 @@
   "name": "先蔑",
   "display": "先蔑",
   "birthAccuracy": "unknown",
-  "death": -632,
+  "death": -620,
   "deathAccuracy": "approx",
-  "deathNote": "卒年不详，取前632年为活动下限（非寿数）。史记·晋世家文公五年作三行，「先蔑將左行」（raw/先秦-西汉/史記/卷039-晉世家.md:179）。文公五年即前632。",
-  "title": "晋左行将",
-  "bio": "先蔑，晋卿，士伯。文公五年，作三行以御狄，先蔑将左行。襄公卒，赵盾使先蔑、士会如秦，逆公子雍；晋中变，先蔑遂奔秦。",
+  "deathNote": "卒年不详。《春秋左傳正義》文公七年（前620年）经传明记先蔑奔秦，取该年为本人活动约位，非寿数。",
+  "title": "晋左行与下军主将，曾赴秦迎公子雍",
+  "bio": "先蔑是晋国大夫，又称士伯。鲁僖公二十八年（前632年），晋文公为防御狄人而设三行，荀林父率中行，先蔑率左行。《左传》和《史记》都记先蔑负责左行。\n\n鲁文公六年（前621年），晋襄公去世。赵盾认为公子雍在秦任卿，可以借助秦国，命先蔑和士会赴秦迎接公子雍。荀林父指出晋国仍有夫人与太子，劝先蔑称病辞命。先蔑没有接受劝告。\n\n次年，赵盾等改立晋灵公。晋军出兵抗拒秦国护送公子雍的军队；《左传》记先蔑统下军、先都为副。晋在令狐击败秦军，次日先蔑奔秦，士会随之出走。\n\n先蔑出奔后，荀林父把先蔑的家属、器物与财物送到秦国，说这是出于同僚之义。士会虽然同赴秦国，却三年不见先蔑，自称两人只是同担迎雍之罪。原典没有记下先蔑的确切卒年。",
   "polity": [
     "jin-guo"
   ],
@@ -21,13 +21,134 @@
       "lane": "minister"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "xian-du",
+      "target": "xian-mie",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "晋军迎击秦师，先蔑为下军将，先都为佐"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    },
+    {
+      "source": "xian-mie",
+      "target": "xun-linfu",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "同任三行将；荀林父劝辞行，后送其家属入秦"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    },
+    {
+      "source": "shi-hui",
+      "target": "xian-mie",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "同奉命赴秦迎公子雍，改立灵公后均奔秦"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
+  "experiences": [
+    {
+      "id": "commands-jins-left-formation",
+      "label": "晋设三行，出任左行主将",
+      "year": -632,
+      "yearAccuracy": "exact",
+      "note": "晋文公置三行抵御狄人，荀林父任中行将，先蔑任左行将。",
+      "sources": [
+        {
+          "work": "春秋左傳正義",
+          "part": "僖公二十有八年",
+          "kind": "classic"
+        },
+        {
+          "work": "史記三家註",
+          "part": "十二諸侯年表",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "sent-to-qin-for-prince-yong",
+      "label": "与士会奉命赴秦迎公子雍",
+      "year": -621,
+      "yearAccuracy": "exact",
+      "note": "晋襄公去世，赵盾决定从秦迎立公子雍。荀林父以晋国尚有夫人与太子为由劝先蔑辞命，先蔑没有听从。",
+      "sources": [
+        {
+          "work": "春秋左傳正義",
+          "part": "文公六年",
+          "kind": "classic"
+        },
+        {
+          "work": "春秋左傳正義",
+          "part": "文公七年",
+          "kind": "classic"
+        },
+        {
+          "work": "史記三家註",
+          "part": "十二諸侯年表",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "flees-to-qin-after-linghu",
+      "label": "晋改立灵公，先蔑出奔秦国",
+      "year": -620,
+      "yearAccuracy": "exact",
+      "note": "赵盾改立晋灵公。晋军迎击秦师时，先蔑受记为下军主将；晋军在令狐击败秦师，次日先蔑奔秦，士会随行。",
+      "sources": [
+        {
+          "work": "春秋左傳正義",
+          "part": "文公七年",
+          "kind": "classic"
+        },
+        {
+          "work": "史記三家註",
+          "part": "十二諸侯年表",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
-      "work": "史记",
-      "part": "晋世家",
+      "work": "春秋左傳正義",
+      "part": "僖公二十有八年",
+      "kind": "classic"
+    },
+    {
+      "work": "史記",
+      "part": "晉世家",
+      "kind": "classic"
+    },
+    {
+      "work": "春秋左傳正義",
+      "part": "文公六年",
+      "kind": "classic"
+    },
+    {
+      "work": "春秋左傳正義",
+      "part": "文公七年",
+      "kind": "classic"
+    },
+    {
+      "work": "史記三家註",
+      "part": "十二諸侯年表",
       "kind": "classic"
     }
   ]
