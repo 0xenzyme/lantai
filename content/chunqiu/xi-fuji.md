@@ -7,14 +7,58 @@ gender: male
 polity:
   - cao-guo
 birthAccuracy: unknown
-death: -632
+death: -637
 deathAccuracy: approx
-deathNote: 卒年不详，取前632年为活动下限（非寿数）。依据春秋左传正义·僖公二十八年「爇僖負羈氏。」（raw/春秋/春秋左傳正義/卷15.md:282）。
-title: 曹大夫，一饭之报
+deathNote: 生卒年不详。《十二诸侯年表》在前637年曹共公十六年明记僖负羁私下善待重耳，取此年为本人活动约位，非寿数。前632年史料另记其族受保护与宅第被焚，未说他本人当时在场或遇害。
+title: 曹国大夫，曾私下款待重耳
 sources:
-  - work: 春秋左传正义
-    part: 僖公二十八年
+  - work: 史記
+    part: 晉世家
     kind: classic
+  - work: 史記
+    part: 管蔡世家
+    kind: classic
+  - work: 春秋左傳正義
+    part: 僖公二十有三年
+    kind: classic
+  - work: 春秋左傳正義
+    part: 僖公二十有八年
+    kind: classic
+  - work: 史記三家註
+    part: 十二諸侯年表
+    kind: classic
+experiences:
+  - id: aids-chonger-in-cao
+    label: 劝礼重耳，私下赠食
+    year: -637
+    yearAccuracy: exact
+    note: 重耳流亡经过曹国。曹共公不听僖负羁的劝谏，僖负羁私下送去食物与璧；重耳收下食物而退还璧。
+    sources:
+      - work: 史記
+        part: 晉世家
+        kind: classic
+      - work: 春秋左傳正義
+        part: 僖公二十有三年
+        kind: classic
+      - work: 史記三家註
+        part: 十二諸侯年表
+        kind: classic
+  - id: household-spared-in-decree
+    label: 晋文公下令不许侵扰僖负羁家
+    year: -632
+    yearAccuracy: exact
+    note: 晋军攻入曹国后，晋文公下令不得进入僖负羁的住宅，并饶免其族。魏犨与颠颉违令放火。
+    sources:
+      - work: 春秋左傳正義
+        part: 僖公二十有八年
+        kind: classic
+      - work: 史記三家註
+        part: 十二諸侯年表
+        kind: classic
 ---
 
-僖负羁，曹大夫。文公出亡过曹，负羁之妻曰「从晋公子之从者皆足以相国」，馈盘飧而置璧焉，公子受飧反璧。城濮胜楚，入曹，令无入负羁之宫而免其族，以报其施。魏犨、颠颉怒而焚其氏。
+僖负羁是曹国大夫，《史记》也写作釐负羁。曹共公十六年（前637年），流亡中的晋公子重耳经过曹国。曹共公没有按礼相待，还想看重耳的并肋。僖负羁劝他礼待重耳，曹共公没有采纳。
+
+《左传》记僖负羁的妻子观察到，重耳的随从足以辅佐一国。她提醒丈夫，倘若重耳返晋得势，曹国可能因失礼而先受报复，应及早表明自己与曹君不同。僖负羁私下赠给重耳一盘食物，并放入一块璧。重耳收下食物，退还了璧。
+
+曹共公二十一年（前632年）三月，已经成为晋文公的重耳率军攻入曹国。为报答当年的馈赠，他下令不许进入僖负羁宅第，也不加害他的族人。魏犨与颠颉因不满自己从亡的功劳未获照顾，违令焚烧僖负羁家。《左传》没有记僖负羁本人是否在场，也没有记他的卒年。
