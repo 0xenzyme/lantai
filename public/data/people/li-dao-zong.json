@@ -3,11 +3,12 @@
   "name": "李道宗",
   "display": "李道宗",
   "birth": 600,
-  "birthAccuracy": "exact",
+  "birthAccuracy": "approx",
   "death": 653,
   "deathAccuracy": "exact",
-  "title": "宗室名将，江夏王，送文成公主入蕃",
-  "bio": "字承范，高祖从子，陇西成纪人。从李孝恭平萧铣，又从侯君集击吐谷浑，破伏允，积功封江夏王。贞观中为礼部尚书，十五年持节送文成公主入吐蕃，赞普亲迎于柏海。永徽四年，坐房遗爱案，流象州，道卒。",
+  "birthNote": "宗室传未直载生年；永徽四年道病卒、年五十四，按享年逆推约600年。",
+  "title": "江夏王，送文成公主入蕃",
+  "bio": "字承范，高祖从子。武德中封略阳郡公，从太宗击刘武周、平窦建德，以智勇见称。贞观中历鸿胪卿、礼部尚书，与将帅屡破边寇，封江夏王。\n\n贞观十五年持节送文成公主入吐蕃，赞普至柏海亲迎，执子婿之礼。征辽东时与诸将前驱破敌，亦预图形之功。晚年好学下士，然永徽四年因长孙无忌等疏其与房遗爱交结，配流象州，年五十四道卒。帝后恢复期官爵。",
   "tags": [
     "唐",
     "宗室"
@@ -42,6 +43,30 @@
       "topicIds": [
         "tang"
       ]
+    },
+    {
+      "source": "hou-jun-ji",
+      "target": "li-dao-zong",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "昆丘道副使，同讨吐谷浑"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    },
+    {
+      "source": "li-dao-zong",
+      "target": "wen-cheng-gongzhu",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "持节主婚送文成公主入蕃"
+      ],
+      "topicIds": [
+        "tang"
+      ]
     }
   ],
   "events": [
@@ -53,15 +78,65 @@
     }
   ],
   "collections": [],
+  "aliases": [
+    "李道宗"
+  ],
+  "experiences": [
+    {
+      "id": "ping-tuyuhun",
+      "label": "与侯君集击吐谷浑，破伏允",
+      "year": 635,
+      "yearAccuracy": "approx",
+      "yearNote": "贞观九年西海道行军事，本传载与靖、君集分道破敌",
+      "note": "为昆丘道行军副使，追破吐谷浑伏允。",
+      "sources": [
+        {
+          "work": "旧唐书",
+          "part": "卷60·宗室传 江夏王道宗",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "song-wencheng",
+      "label": "持节送文成公主入吐蕃",
+      "year": 641,
+      "yearAccuracy": "approx",
+      "yearNote": "贞观十五年，与吐蕃传所记主婚相合",
+      "place": "河源",
+      "note": "礼部尚书江夏王持节送公主，赞普至柏海亲迎。",
+      "sources": [
+        {
+          "work": "旧唐书",
+          "part": "卷196上·列传第一百四十六上 吐蕃",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "fangyiai-liu",
+      "label": "房遗爱案牵连，配流象州",
+      "year": 653,
+      "yearAccuracy": "exact",
+      "note": "永徽四年坐房遗爱事，配流象州，道病卒。",
+      "sources": [
+        {
+          "work": "旧唐书",
+          "part": "卷60·宗室传 江夏王道宗",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
       "work": "旧唐书",
-      "part": "李道宗传",
+      "part": "卷60·宗室传 江夏王道宗",
       "kind": "classic"
     },
     {
-      "work": "资治通鉴",
-      "part": "卷一百九十六",
+      "work": "旧唐书",
+      "part": "卷196上·列传第一百四十六上 吐蕃",
       "kind": "classic"
     }
   ]

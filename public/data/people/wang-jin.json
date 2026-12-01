@@ -20,7 +20,32 @@
       "lane": "chancellor"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "du-hong-jian",
+      "target": "wang-jin",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "同受命为相，共造佛寺"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    },
+    {
+      "source": "wang-jin",
+      "target": "yuan-zai",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "同列附会，同坐伏罪贬括州"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

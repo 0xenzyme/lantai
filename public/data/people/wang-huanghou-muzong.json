@@ -21,7 +21,32 @@
       "lane": "consort"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "li-yan",
+      "target": "wang-huanghou-muzong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "义安太后崩，帝从归融以日易月"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    },
+    {
+      "source": "li-zhan",
+      "target": "wang-huanghou-muzong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "生母王氏，即位尊为皇太后"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

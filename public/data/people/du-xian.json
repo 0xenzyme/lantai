@@ -20,7 +20,32 @@
       "lane": "chancellor"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "du-hong-jian",
+      "target": "du-xian",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "故相杜暹之族子"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    },
+    {
+      "source": "du-xian",
+      "target": "li-yuan-hong",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "议事不合，更相奏列，同日罢相"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

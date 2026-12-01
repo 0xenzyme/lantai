@@ -20,7 +20,32 @@
       "lane": "chancellor"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "cui-yuan",
+      "target": "dong-jin",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "奏晋摄殿中侍御史充判官"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    },
+    {
+      "source": "dong-jin",
+      "target": "dou-can",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "讽晋请用窦申，帝问其过，晋无敢隐"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [
