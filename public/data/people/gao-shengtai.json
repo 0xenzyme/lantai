@@ -20,7 +20,32 @@
       "lane": "dali"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "duan-lianyi",
+      "target": "gao-shengtai",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "升泰仕清平官，义贞弑君后起兵讨诛"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "duan-shouhui",
+      "target": "gao-shengtai",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "昇泰起东方兵讨乱拥立寿辉，辉命为鄯阐侯"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [
