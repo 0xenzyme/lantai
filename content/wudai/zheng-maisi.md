@@ -11,10 +11,12 @@ categories:
   - founding
   - outsider
 primary: monarch
-birthAccuracy: unknown
-death: 909
-deathAccuracy: approx
-deathNote: 卒年诸书并作公元 909 年；生年无载。
+birth: 861
+birthAccuracy: approx
+birthNote: 《南诏野史》胡蔚本系其天复二年（902）即位，年四十二，按虚岁约推为 861 年；书内另有天复三年一说。
+death: 910
+deathAccuracy: exact
+deathNote: 《南诏野史》胡蔚本明确记后梁开平四年（910）八月卒，当年子郑仁旻继位。《滇载记》也记子嗣，未系卒年。
 title: 大长和之立，杀主篡南诏
 tags:
   - 云南
@@ -25,6 +27,41 @@ sources:
     kind: classic
   - work: 滇载记
     kind: classic
+experiences:
+  - id: takes-nanzhao
+    label: 建立大长和
+    event: dachanghe-jianli
+    yearAccuracy: unknown
+    note: 杀舜化贞之子，夺取蒙氏政权，改国号大长和。
+    sources:
+      - work: 南诏野史
+        part: 大长和国·郑买嗣
+        kind: classic
+      - work: 滇载记
+        part: 大长和·郑氏
+        kind: classic
+  - id: builds-puming
+    label: 建普明寺
+    year: 907
+    yearAccuracy: exact
+    note: 《南诏野史》记后梁开平元年建寺。
+    sources:
+      - work: 南诏野史
+        part: 大长和国·郑买嗣
+        kind: classic
+  - id: sends-images
+    label: 送佛像入普明寺
+    year: 909
+    yearAccuracy: exact
+    note: 《南诏野史》记开平三年铸佛像送寺祈福。
+    sources:
+      - work: 南诏野史
+        part: 大长和国·郑买嗣
+        kind: classic
 ---
 
-南诏清平官郑回之七世孙，世执国政。南诏末数内乱，舜化贞死，嗣君尚幼，买嗣遂篡蒙氏，改国号大长和，改元安国，蒙氏之族尽焉。在位八年而卒。
+郑买嗣出自南诏的郑氏官僚家族。《南诏野史》称他是郑回的七世孙；郑回原任唐朝巂州西泸令，入南诏后任清平官。《滇载记》也说郑买嗣是郑回的后人，并记郑氏世任南诏清平官。郑买嗣在隆舜朝升为侍中。胡蔚本说，隆舜外出巡幸时常让他留守，郑买嗣因而掌握国政；到舜化贞时，他已经为相。
+
+舜化贞去世后，郑买嗣杀其子，夺取蒙氏政权，改国号为大长和，仍都大理，另立年号安国。《南诏野史》正文把夺位系在唐天复二年（902）十二月，但同书按语作天复三年；《滇载记》所用纪年不同。几种记载都把这次夺位视为南诏蒙氏统治的终点。
+
+《南诏野史》记郑买嗣在后梁开平元年建普明寺，三年铸佛像送入寺中祈福，并把此事与诛杀蒙氏宗族相联系。书中还记他于开平四年（910）八月去世，在位八年，儿子郑仁旻继位。《滇载记》也记郑仁旻继位。大长和后来再传郑隆亶，到杨干贞杀隆亶时灭亡。

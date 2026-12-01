@@ -102,7 +102,7 @@
 | [qian-yuanguan](wudai/qian-yuanguan.md) | 钱元瓘 | 吴越文穆王 | full |
 | [wang-jipeng](wudai/wang-jipeng.md) | 王继鹏 | 闽康宗 | full |
 | [wang-shenzhi](wudai/wang-shenzhi.md) | 王审知 | 闽太祖 | full |
-| [wang-yanhan](wudai/wang-yanhan.md) | 王延翰 | 闽嗣主 | full |
+| [wang-yanhan](wudai/wang-yanhan.md) | 王延翰 | 闽嗣王王延翰 | full |
 | [wang-yanjun](wudai/wang-yanjun.md) | 王延钧 | 闽惠宗 | full |
 | [wang-yanxi](wudai/wang-yanxi.md) | 王延羲 | 闽景宗 | full |
 | [wang-yanzheng](wudai/wang-yanzheng.md) | 王延政 | 殷帝王延政 | full |
