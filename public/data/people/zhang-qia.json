@@ -20,7 +20,32 @@
       "lane": "literati"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "li-fan",
+      "target": "zhang-qia",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "张洽传列燔于所交名士，皆敬慕洽"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "li-fangzi",
+      "target": "zhang-qia",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "张洽传列所交名士，李方子在其间"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

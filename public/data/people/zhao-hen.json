@@ -449,6 +449,30 @@
       "topicIds": [
         "song"
       ]
+    },
+    {
+      "source": "li-huanghou",
+      "target": "zhao-hen",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "真宗即位尊为皇太后，居西宫嘉庆殿"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "zhao-hen",
+      "target": "li-jianzhong",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "祥符五年奉命使泗州，奉御制《汴水发愿文》致醮"
+      ],
+      "topicIds": [
+        "song"
+      ]
     }
   ],
   "events": [
