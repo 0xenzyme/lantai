@@ -21,7 +21,32 @@
       "lane": "lord"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "wei-huangong",
+      "target": "wei-xuangong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "桓公遇弑后，卫人迎其弟晋为宣公"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    },
+    {
+      "source": "wei-huigong",
+      "target": "wei-xuangong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "宣公立子朔为太子，朔后继位"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [
