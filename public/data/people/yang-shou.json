@@ -21,7 +21,32 @@
       "lane": "chancellor"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "kong-wei",
+      "target": "yang-shou",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "杨收奏授长安尉、直弘文馆"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    },
+    {
+      "source": "li-cui",
+      "target": "yang-shou",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "因杨玄价得相，十年长流赐死"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

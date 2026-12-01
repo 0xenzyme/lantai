@@ -21,7 +21,20 @@
       "lane": "general"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "wang-duo",
+      "target": "wang-zhongrong",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "都都统时以王重荣为司马"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

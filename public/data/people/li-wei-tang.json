@@ -20,7 +20,20 @@
       "lane": "chancellor"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "li-cui",
+      "target": "li-wei-tang",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "疏谏禁中饭万僧，帝优诏嘉之"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

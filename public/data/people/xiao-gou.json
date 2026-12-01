@@ -20,7 +20,32 @@
       "lane": "chancellor"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "kong-wei",
+      "target": "xiao-gou",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "称病不见，后劾其受伪命"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    },
+    {
+      "source": "wang-duo",
+      "target": "xiao-gou",
+      "type": "mentor",
+      "directed": true,
+      "notes": [
+        "知贡举时萧遘中选，自称门生"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

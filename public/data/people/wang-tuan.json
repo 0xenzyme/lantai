@@ -20,7 +20,20 @@
       "lane": "chancellor"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "wang-duo",
+      "target": "wang-tuan",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "自辟将佐，以王抟为推官"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

@@ -20,7 +20,32 @@
       "lane": "chancellor"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "niu-xian-ke",
+      "target": "xiao-song",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "嵩请其在幕下，委军政并称荐之"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    },
+    {
+      "source": "pei-yao-qing",
+      "target": "xiao-song",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "同议太子礼服，手敕改绛纱为朱明"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

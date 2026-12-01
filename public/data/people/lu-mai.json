@@ -20,7 +20,32 @@
       "lane": "chancellor"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "lu-mai",
+      "target": "lu-zhi",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "同列白事，诸相更让不言"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    },
+    {
+      "source": "jia-dan",
+      "target": "lu-mai",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "九年同日拜相，十二年同告假"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

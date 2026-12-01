@@ -21,7 +21,32 @@
       "lane": "general"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "guo-yuanzhen",
+      "target": "tang-xiu-jing",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "洪源破吐蕃，元振参预其谋"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    },
+    {
+      "source": "guo-yuanzhen",
+      "target": "wei-an-shi",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "太平构陷时保护安石获免"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [
