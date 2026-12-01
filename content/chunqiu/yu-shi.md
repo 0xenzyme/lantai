@@ -7,14 +7,54 @@ gender: male
 polity:
   - song-guo
 birthAccuracy: unknown
-death: -573
+death: -572
 deathAccuracy: approx
-deathNote: 卒年不详，取前573年为活动下限（非寿数）。依据春秋左传正义·成公十八年「宋魚石復入於彭城」（raw/春秋/春秋左傳正義/卷28.md:353）。
-title: 宋桓族，复入彭城
+deathNote: 卒年不详。《春秋左传正义》鲁襄公元年（前572）记彭城降晋，鱼石等被置于瓠丘。该年是活动下限，非寿数。
+title: 宋国左师，奔楚后复入彭城
 sources:
-  - work: 春秋左传正义
-    part: 成公十八年
+  - work: 春秋左傳正義
+    part: 成公十有五年
     kind: classic
+  - work: 春秋左傳正義
+    part: 成公十有八年
+    kind: classic
+  - work: 春秋左傳正義
+    part: 襄公元年
+    kind: classic
+experiences:
+  - id: takes-office-as-left-master
+    label: 任宋左师，在河上挽留华元
+    year: -576
+    yearAccuracy: exact
+    note: 宋共公葬后，鱼石为左师。司马荡泽杀公子肥，华元出奔；鱼石在河边挽留华元，答应让他回国讨荡氏。
+    sources:
+      - work: 春秋左傳正義
+        part: 成公十有五年
+        kind: classic
+  - id: enters-pengcheng-with-chu-support
+    label: 借楚、郑兵势进入彭城
+    year: -573
+    yearAccuracy: exact
+    note: 楚郑攻宋，把鱼石、向为人等五名宋大夫纳入彭城。楚军留下兵车三百乘驻守。
+    sources:
+      - work: 春秋左傳正義
+        part: 成公十有八年
+        kind: classic
+  - id: settles-in-huqiu-after-pengcheng-falls
+    label: 彭城降晋后被安置在瓠丘
+    year: -572
+    yearAccuracy: exact
+    note: 彭城向晋投降后，晋人带走鱼石等五人，把他们安置在瓠丘。
+    sources:
+      - work: 春秋左傳正義
+        part: 襄公元年
+        kind: classic
 ---
 
-宋大夫。成公十五年，与向为人、鳞朱、向带、鱼府五子奔楚。十八年，楚子、郑伯伐宋，鱼石复入于彭城，楚以三百乘戍之。宋人患之，西鉏吾曰「今将崇诸侯之奸而披其地」，经书「复入」，恶其依阻大国也。
+鱼石是宋国桓族大夫。杜预注说他是公子目夷的曾孙。前576年，宋共公葬后，华元为右师，鱼石为左师。司马荡泽杀公子肥，华元自责不能匡正，出奔晋国。鱼石认为华元有功，国人支持他；若任他离去，桓族反而可能不能自保。他在河边拦住华元，答应让华元回国讨荡氏。
+
+华元回国后，命人攻打荡氏，杀了荡泽。鱼石与向为人、鳞朱、向带、鱼府离开国都，先停在睢水边。华元挽留未成，几人后来出奔楚国。
+
+前573年，楚、郑攻宋，把鱼石等五人纳入彭城，又留下兵车三百乘驻守。经文称鱼石“复入”。《左传》与杜注把这个用词解释为鱼石依仗大国的兵力返回；宋大夫西鉏吾也担忧楚国以外援分割宋地。
+
+前572年，彭城降晋。晋人把鱼石等五名宋大夫带走，安置在瓠丘。《左传》记围彭城是为宋国讨鱼石，故经文仍把彭城系于宋。鱼石此后的经历和卒年不详。
