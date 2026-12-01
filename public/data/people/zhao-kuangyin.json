@@ -97,10 +97,12 @@
       "type": "rival",
       "directed": false,
       "notes": [
-        "周亲扬州举兵，覆亡"
+        "周亲扬州举兵，覆亡",
+        "俱事周室分掌兵柄，扬州举兵太祖亲征灭之"
       ],
       "topicIds": [
-        "wudai"
+        "wudai",
+        "song"
       ]
     },
     {
@@ -109,7 +111,7 @@
       "type": "rival",
       "directed": false,
       "notes": [
-        "称臣之邦，围城三载而陷"
+        "宋于开宝七年出师，八年克金陵，李煜降"
       ],
       "topicIds": [
         "wudai"
@@ -194,6 +196,18 @@
       "directed": true,
       "notes": [
         "征李守贞时赵匡胤应募入其帐下"
+      ],
+      "topicIds": [
+        "wudai"
+      ]
+    },
+    {
+      "source": "liu-jiyuan",
+      "target": "zhao-kuangyin",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "开宝二年宋太祖围太原，刘继元守城"
       ],
       "topicIds": [
         "wudai"
@@ -405,6 +419,18 @@
       "directed": true,
       "notes": [
         "布衣献策西都，太祖语太宗：异时可使辅汝为相"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "du-taihou",
+      "target": "zhao-kuangyin",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "太祖生母，临终命传位于弟光义"
       ],
       "topicIds": [
         "song"
