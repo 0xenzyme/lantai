@@ -36,9 +36,10 @@ test('M5 真实 Collection 只开放已有四个视图并保留显式关系', ()
   assert.equal(realCollection.resolvedRelations.length, 2);
   assert.equal(realCollection.eventRecords.length, 0);
   assert.equal(realCollection.defaultView, 'overview');
-  // 朱熹是详表，带两条写明出处的作品；其余成员没有整理作品，不应被补造。
+  // 朱熹是详表，带两条写明出处的作品；孔子只收《史记·孔子世家》明记的《春秋》。
+  // 其余成员没有整理作品，不应被补造。
   const memberWorks: Record<string, string[]> = {
-    'kong-zi': [],
+    'kong-zi': ['chunqiu'],
     'yan-hui': [],
     'zeng-zi': [],
     'meng-zi': [],
@@ -78,7 +79,7 @@ test('M5 跨时代范围覆盖朱熹并保留未知、BCE 和日期精度', () =
   assert.match(html, /前 551（异说）/);
   assert.match(html, /约 前 372/);
   assert.match(html, /1130—1200/);
-  assert.match(html, /生年取《史记》前 551 年说/);
+  assert.match(html, /保留前551年作为一说/);
   assert.doesNotMatch(html, /from=-560|to=-90/);
 });
 

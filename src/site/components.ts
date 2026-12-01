@@ -121,5 +121,5 @@ export function personCard(person: Person): string {
 
 export function pageError(kind: 'person' | 'event', id: string, notFound: boolean): string {
   const label = kind === 'person' ? '人物' : '事件';
-  return `<main class="lt-page lt-state-page" id="main-content"><h1 tabindex="-1">${notFound ? `未找到该${label}` : `暂时无法加载该${label}`}</h1><p>${notFound ? `「${escapeHtml(id)}」的链接可能已失效。` : '数据请求未完成，请重试。'}</p><div class="lt-actions">${notFound ? '' : '<button type="button" class="lt-button" data-retry>重试</button>'}<a class="lt-button lt-button-secondary" href="/search">全站搜索</a><a class="lt-button lt-button-secondary" href="/timeline">返回年表</a></div></main>`;
+  return `<main class="lt-page lt-state-page" id="main-content" tabindex="-1"><h1 tabindex="-1">${notFound ? `未找到该${label}` : `暂时无法加载该${label}`}</h1><p>${notFound ? `「${escapeHtml(id)}」的链接可能已失效。` : '数据请求未完成，请重试。'}</p><div class="lt-actions">${notFound ? '' : '<button type="button" class="lt-button" data-retry>重试</button>'}<a class="lt-button lt-button-secondary" href="/search">全站搜索</a><a class="lt-button lt-button-secondary" href="/timeline">返回年表</a></div></main>`;
 }

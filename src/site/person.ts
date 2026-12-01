@@ -168,7 +168,7 @@ export function renderPersonDetail(person: PersonDetail, library: SiteLibrary): 
     ? panel('person-sources', '人物出处', 'book', sourceList(person.sources))
     : '';
 
-  return `<main class="lt-page lt-person-page" id="main-content">${pageBanner({
+  return `<main class="lt-page lt-person-page" id="main-content" tabindex="-1">${pageBanner({
     image: 'people',
     title: person.display,
     subtitle: person.title,

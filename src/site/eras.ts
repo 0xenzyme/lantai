@@ -31,7 +31,7 @@ export function erasDirectory(library: SiteLibrary, search: string): string {
   )) {
     groups.set(era.group, [...(groups.get(era.group) ?? []), era]);
   }
-  return `<main class="lt-page lt-directory-page" id="main-content">${pageBanner({
+  return `<main class="lt-page lt-directory-page" id="main-content" tabindex="-1">${pageBanner({
     image: 'eras',
     title: '断代',
     subtitle: '按时期浏览朝代、关键人物和重要事件。朝代区间可以重叠，筛选不代表人物或事件的唯一归属。',
@@ -148,7 +148,7 @@ function renderEraDetail(
   const active = availableTabs.some(([id]) => id === tab) ? tab : 'overview';
   const invalidTab = requested !== null && (requested !== tab || tab !== active);
   if (invalidTab) replaceUrl?.(`/eras/${encodeURIComponent(era.id)}`);
-  return `<main class="lt-page lt-era-page" id="main-content">${invalidNotice({ ...state, invalid: invalidTab ? ['tab'] : [] })}<div class="lt-era-hero lt-detail-hero">${eraHero(era)}<nav class="lt-era-tabs" aria-label="朝代内容">${availableTabs.map(([id, label]) => `<a href="/eras/${encodeURIComponent(era.id)}${id === 'overview' ? '' : `?tab=${id}`}" data-site-link ${active === id ? 'aria-current="page"' : ''}>${label}</a>`).join('')}</nav></div>${eraTab(era, active, library)}</main>`;
+  return `<main class="lt-page lt-era-page" id="main-content" tabindex="-1">${invalidNotice({ ...state, invalid: invalidTab ? ['tab'] : [] })}<div class="lt-era-hero lt-detail-hero">${eraHero(era)}<nav class="lt-era-tabs" aria-label="朝代内容">${availableTabs.map(([id, label]) => `<a href="/eras/${encodeURIComponent(era.id)}${id === 'overview' ? '' : `?tab=${id}`}" data-site-link ${active === id ? 'aria-current="page"' : ''}>${label}</a>`).join('')}</nav></div>${eraTab(era, active, library)}</main>`;
 }
 
 export async function eraPage(
@@ -161,6 +161,6 @@ export async function eraPage(
     return renderEraDetail(await loadEra(id), library, search, replaceUrl);
   } catch (error) {
     const notFound = error instanceof Error && error.message.includes('404');
-    return `<main class="lt-page lt-state-page" id="main-content"><h1 tabindex="-1">${notFound ? '未找到该朝代' : '暂时无法加载该朝代'}</h1><p>${notFound ? `「${escapeHtml(id)}」的链接可能已失效。` : '数据请求未完成，请重试。'}</p><div class="lt-actions">${notFound ? '' : '<button class="lt-button" type="button" data-retry>重试</button>'}<a class="lt-button lt-button-secondary" href="/eras" data-site-link>返回断代</a></div></main>`;
+    return `<main class="lt-page lt-state-page" id="main-content" tabindex="-1"><h1 tabindex="-1">${notFound ? '未找到该朝代' : '暂时无法加载该朝代'}</h1><p>${notFound ? `「${escapeHtml(id)}」的链接可能已失效。` : '数据请求未完成，请重试。'}</p><div class="lt-actions">${notFound ? '' : '<button class="lt-button" type="button" data-retry>重试</button>'}<a class="lt-button lt-button-secondary" href="/eras" data-site-link>返回断代</a></div></main>`;
   }
 }

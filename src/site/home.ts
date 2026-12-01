@@ -96,7 +96,7 @@ export function homePage(library: SiteLibrary, pathPeople: PersonDetail[] = []):
   const heroCollection = recommendedCollections[0];
   const heroEvent = featuredEvents[0];
 
-  return `<main id="main-content" class="lt-home">
+  return `<main id="main-content" tabindex="-1" class="lt-home">
     <section class="lt-home-hero" aria-labelledby="home-title">
       <div class="lt-home-hero-media">${bannerPicture('home-portraits')}</div>
       <div class="lt-home-hero-shell">

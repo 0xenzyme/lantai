@@ -164,7 +164,7 @@ export function renderEventDetail(event: EventDetail, library: SiteLibrary): str
   const summary = event.desc?.split('\n')[0];
 
   return `
-    <main class="lt-page lt-event-page" id="main-content">
+    <main class="lt-page lt-event-page" id="main-content" tabindex="-1">
       <header class="lt-page-banner lt-page-banner-wood lt-event-banner">
         ${bannerPicture(event.id === 'anshi-zhiluan' ? 'event-anshi' : 'events')}
         <div class="lt-page-banner-inner lt-event-banner-inner">

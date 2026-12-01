@@ -92,7 +92,7 @@ export async function loadSitePage(
   else if (path === '/collections') content = collectionsDirectory(library, search);
   else if (path === '/eras') content = erasDirectory(library, search);
   else {
-    content = `<main class="lt-page lt-state-page" id="main-content"><h1 tabindex="-1">未找到该页面</h1><p>链接可能已失效。</p><a class="lt-button" href="/" data-site-link>返回首页</a></main>`;
+    content = `<main class="lt-page lt-state-page" id="main-content" tabindex="-1"><h1 tabindex="-1">未找到该页面</h1><p>链接可能已失效。</p><a class="lt-button" href="/" data-site-link>返回首页</a></main>`;
   }
   const requiredDataFailure =
     (path === '/events' && library.events.length === 0) ||

@@ -303,7 +303,7 @@ export function renderCollectionDetail(
     events: () => events(collection),
     works: () => works(collection, worksResult ?? { people: [], failedIds: [] }),
   };
-  return `<main class="lt-page lt-collection-page" id="main-content">${state.invalid.length ? `<aside class="lt-notice" role="status">无法识别页内参数：${state.invalid.map(escapeHtml).join('、')}。已保留系列内容，并使用可用视图。</aside>` : ''}<div class="lt-collection-hero lt-detail-hero">${collectionHero(collection, library)}<div class="lt-era-tabs lt-collection-tabs" role="tablist" aria-label="系列内容" data-collection-tabs>${views.map((view) => `<a id="collection-tab-${view}" role="tab" href="${collectionUrl(collection, { tab: view })}" data-site-link data-collection-tab="${view}" aria-controls="collection-view" aria-selected="${state.tab === view}" tabindex="${state.tab === view ? '0' : '-1'}">${COLLECTION_VIEW_NAMES[view]}</a>`).join('')}</div></div><div class="lt-collection-view" id="collection-view" role="tabpanel" aria-labelledby="collection-tab-${state.tab}" tabindex="-1">${content[state.tab]()}</div></main>`;
+  return `<main class="lt-page lt-collection-page" id="main-content" tabindex="-1">${state.invalid.length ? `<aside class="lt-notice" role="status">无法识别页内参数：${state.invalid.map(escapeHtml).join('、')}。已保留系列内容，并使用可用视图。</aside>` : ''}<div class="lt-collection-hero lt-detail-hero">${collectionHero(collection, library)}<div class="lt-era-tabs lt-collection-tabs" role="tablist" aria-label="系列内容" data-collection-tabs>${views.map((view) => `<a id="collection-tab-${view}" role="tab" href="${collectionUrl(collection, { tab: view })}" data-site-link data-collection-tab="${view}" aria-controls="collection-view" aria-selected="${state.tab === view}" tabindex="${state.tab === view ? '0' : '-1'}">${COLLECTION_VIEW_NAMES[view]}</a>`).join('')}</div></div><div class="lt-collection-view" id="collection-view" role="tabpanel" aria-labelledby="collection-tab-${state.tab}" tabindex="-1">${content[state.tab]()}</div></main>`;
 }
 
 export async function collectionPage(
@@ -345,6 +345,6 @@ export async function collectionPage(
     return renderCollectionDetail(collection, library, state, timelineUrl, worksResult, timelineFailed);
   } catch (error) {
     const notFound = error instanceof Error && error.message.includes('404');
-    return `<main class="lt-page lt-state-page" id="main-content"><h1 tabindex="-1">${notFound ? '未找到该群像系列' : '暂时无法加载该群像系列'}</h1><p>${notFound ? `「${escapeHtml(id)}」的链接可能已失效。` : '系列数据请求未完成，请重试。'}</p><div class="lt-actions">${notFound ? '' : `<button class="lt-button" type="button" data-retry-collection="${escapeHtml(id)}">重试系列</button>`}<a class="lt-button lt-button-secondary" href="/collections" data-site-link>返回群像</a><a class="lt-button lt-button-secondary" href="/search" data-site-link>全站搜索</a></div></main>`;
+    return `<main class="lt-page lt-state-page" id="main-content" tabindex="-1"><h1 tabindex="-1">${notFound ? '未找到该群像系列' : '暂时无法加载该群像系列'}</h1><p>${notFound ? `「${escapeHtml(id)}」的链接可能已失效。` : '系列数据请求未完成，请重试。'}</p><div class="lt-actions">${notFound ? '' : `<button class="lt-button" type="button" data-retry-collection="${escapeHtml(id)}">重试系列</button>`}<a class="lt-button lt-button-secondary" href="/collections" data-site-link>返回群像</a><a class="lt-button lt-button-secondary" href="/search" data-site-link>全站搜索</a></div></main>`;
   }
 }

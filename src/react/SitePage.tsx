@@ -9,7 +9,7 @@ import { mountPortraits } from '../site/portrait';
 import type { BrowserLocation } from './location';
 import { SiteHeader } from './SiteHeader';
 
-const LOADING_CONTENT = `<main class="lt-page lt-state-page" id="main-content"><h1 tabindex="-1">正在加载</h1><p>正在读取页面数据。</p><div class="lt-loading-rows" aria-hidden="true"><span></span><span></span><span></span></div></main>`;
+const LOADING_CONTENT = `<main class="lt-page lt-state-page" id="main-content" tabindex="-1"><h1 tabindex="-1">正在加载</h1><p>正在读取页面数据。</p><div class="lt-loading-rows" aria-hidden="true"><span></span><span></span><span></span></div></main>`;
 
 interface PageError {
   key: string;
@@ -166,7 +166,7 @@ export function SitePage({ route }: { route: BrowserLocation }) {
   }, [currentResult, currentError, path, route.search, route.hash]);
 
   const content = currentError
-    ? `<main class="lt-page lt-state-page" id="main-content"><h1 tabindex="-1">暂时无法加载页面</h1><p>${escapeHtml(currentError.message)}</p><button class="lt-button" type="button" data-retry>重试</button><a class="lt-button lt-button-secondary" href="/" data-site-link>返回首页</a></main>`
+    ? `<main class="lt-page lt-state-page" id="main-content" tabindex="-1"><h1 tabindex="-1">暂时无法加载页面</h1><p>${escapeHtml(currentError.message)}</p><button class="lt-button" type="button" data-retry>重试</button><a class="lt-button lt-button-secondary" href="/" data-site-link>返回首页</a></main>`
     : (currentResult?.content ?? LOADING_CONTENT);
 
   return (

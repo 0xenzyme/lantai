@@ -127,7 +127,7 @@ export function TimelinePage() {
             </button>
           </div>
         </aside>
-        <main id="main-content" className="lt-timeline-center">
+        <main id="main-content" className="lt-timeline-center" tabIndex={-1}>
           <div className="lt-dynasty-head">
             <button
               type="button"

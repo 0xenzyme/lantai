@@ -57,7 +57,7 @@ function sortPeople(people: SearchRecord[], sort: string): SearchRecord[] {
 
 function shell(kind: string, title: string, description: string, body: string, search = ''): string {
   const image: BannerImage = kind === 'people' ? 'people' : kind === 'events' ? 'events' : 'collections';
-  return `<main class="lt-page lt-directory-page" id="main-content">${pageBanner({
+  return `<main class="lt-page lt-directory-page" id="main-content" tabindex="-1">${pageBanner({
     image,
     title,
     subtitle: description,

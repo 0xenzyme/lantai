@@ -276,7 +276,7 @@ export function runSearch(query: string): SearchHit[] {
   const aliasId = aliasEventId(query);
 
   for (const record of state.library.people) {
-    const fields = [record.name, record.display, ...(record.aliases ?? []), ...(record.tags ?? [])];
+    const fields = [record.name, record.display, record.topicTitle, ...(record.aliases ?? []), ...(record.tags ?? [])];
     if (!fields.some((field) => field && field.toLowerCase().includes(needle))) continue;
     hits.push({
       kind: 'person',
