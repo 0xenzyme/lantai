@@ -20,7 +20,44 @@
       "lane": "sunwu"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "sun-deng",
+      "target": "zhou-yu",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "女配太子登"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "gu-yong",
+      "target": "sun-deng",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "黄武四年往庆其母于庭"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "bu-zhi",
+      "target": "sun-deng",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "太子登驻武昌与骘书"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

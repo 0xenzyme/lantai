@@ -32,11 +32,23 @@
   "relations": [
     {
       "source": "he-yan",
-      "target": "ji-kang",
-      "type": "rival",
+      "target": "wang-bi",
+      "type": "peer",
       "directed": false,
       "notes": [
-        "非汤武薄周孔，与正始玄学相抵"
+        "正始玄学同调，何晏叹其天才；王弼注《老》《易》"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "cao-fang",
+      "target": "he-yan",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "何晏奏请曹芳到式乾殿或游后园时由大臣随从"
       ],
       "topicIds": [
         "sanguo"
@@ -44,11 +56,47 @@
     },
     {
       "source": "he-yan",
-      "target": "wang-bi",
+      "target": "sima-yi",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "正始党于曹爽，高平陵变被诛"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "cao-shuang",
+      "target": "he-yan",
       "type": "peer",
       "directed": false,
       "notes": [
-        "正始玄学同调，何晏叹其天才；王弼注《老》《易》"
+        "爽秉政，以何晏为尚书典选举"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "he-yan",
+      "target": "lu-yu",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "晏等与廷尉毓素有不平"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "fu-gu",
+      "target": "he-yan",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "论其外静内铦，因事免官"
       ],
       "topicIds": [
         "sanguo"

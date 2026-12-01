@@ -20,7 +20,32 @@
       "lane": "caowei"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "cao-zhang",
+      "target": "cao-zhi",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "彰谓先王欲立植，植不许"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "bian-hou",
+      "target": "cao-zhang",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "王公传记卞皇后生任城威王彰"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

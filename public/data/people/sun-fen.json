@@ -20,7 +20,32 @@
       "lane": "sunwu"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "sun-fen",
+      "target": "sun-liang",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "封故齐王奋为章安侯"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "sun-fen",
+      "target": "sun-hao",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "建衡二年诛奋及其五子"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

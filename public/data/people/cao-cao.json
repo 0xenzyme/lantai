@@ -351,7 +351,7 @@
       "type": "ruler-subject",
       "directed": true,
       "notes": [
-        "首席谋主，规划挟天子"
+        "荀彧劝迎汉献帝，常与曹操共议军国大事"
       ],
       "topicIds": [
         "sanguo"
@@ -419,12 +419,12 @@
       ]
     },
     {
-      "source": "sima-yi",
-      "target": "cao-cao",
+      "source": "cao-cao",
+      "target": "sima-yi",
       "type": "ruler-subject",
       "directed": true,
       "notes": [
-        "被辟为文学掾，终受托孤"
+        "丞相辟为文学掾，关羽围樊纳其计"
       ],
       "topicIds": [
         "sanguo"
@@ -564,18 +564,6 @@
     },
     {
       "source": "cao-cao",
-      "target": "mao-hou",
-      "type": "ruler-subject",
-      "directed": true,
-      "notes": [
-        "典选举，倡奉天子以令不臣"
-      ],
-      "topicIds": [
-        "sanguo"
-      ]
-    },
-    {
-      "source": "cao-cao",
       "target": "zhong-yao",
       "type": "ruler-subject",
       "directed": true,
@@ -592,7 +580,7 @@
       "type": "ruler-subject",
       "directed": true,
       "notes": [
-        "曹操征为谏议大夫，魏初为司空"
+        "表征朗，拜谏议大夫参司空军事"
       ],
       "topicIds": [
         "sanguo"
@@ -652,7 +640,7 @@
       "type": "ruler-subject",
       "directed": true,
       "notes": [
-        "曹操时为凉州刺史，魏初为司隶校尉"
+        "太祖召为丞相军谋掾，魏国初建为尚书郎"
       ],
       "topicIds": [
         "sanguo"
@@ -881,6 +869,150 @@
       "directed": true,
       "notes": [
         "曹操时为雍州刺史，平定关中"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "cao-cao",
+      "target": "guan-yu",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "拜偏将军，立效后辞归"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "cao-cao",
+      "target": "ma-chao",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "单马会语，超欲突前捉曹公"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "cao-cao",
+      "target": "huang-zhong",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "克荆州后假行裨将军"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "cao-cao",
+      "target": "zhou-yu",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "赤壁火攻破曹，操书称其虚获此名"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "cao-cao",
+      "target": "cao-zhi",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "父子，几为太子者数矣"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "cao-cao",
+      "target": "zhen-hou",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "魏略书迎取，通鉴书聘之"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "cao-cao",
+      "target": "chen-qun",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "吕布破后辟为司空西曹掾属"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "cao-cao",
+      "target": "wang-guan",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "召为丞相文学掾"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "cao-cao",
+      "target": "cui-lin",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "定冀州召为邬长，壶关之役擢主簿"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "cao-cao",
+      "target": "lu-yu",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "称其执议是，用法曹议令史"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "cao-cao",
+      "target": "sun-li",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "太祖平幽州，召为司空军谋掾"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "cao-cao",
+      "target": "liu-ba",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "曹操辟为掾，使招纳三郡"
       ],
       "topicIds": [
         "sanguo"

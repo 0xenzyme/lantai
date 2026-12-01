@@ -20,7 +20,32 @@
       "lane": "sunwu"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "sun-xiu",
+      "target": "zhu-furen",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "赤乌末纳为妃，五年立为皇后"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "sun-hao",
+      "target": "zhu-furen",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "贬为景皇后，甘露元年七月逼杀"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

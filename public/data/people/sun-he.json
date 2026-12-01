@@ -55,6 +55,54 @@
       "topicIds": [
         "sanguo"
       ]
+    },
+    {
+      "source": "sun-he",
+      "target": "sun-liang",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "和废，权遂立亮为太子"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "kan-ze",
+      "target": "sun-he",
+      "type": "mentor",
+      "directed": true,
+      "notes": [
+        "中书令时教以书艺，赤乌五年为太子太傅"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "xue-zong",
+      "target": "sun-he",
+      "type": "mentor",
+      "directed": true,
+      "notes": [
+        "赤乌五年为太子少傅，以文礼相授"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "sun-he",
+      "target": "sun-jun",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "夺和玺绶，徙新都，遣使赐死"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
     }
   ],
   "events": [],
