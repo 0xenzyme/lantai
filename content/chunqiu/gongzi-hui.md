@@ -7,14 +7,52 @@ gender: male
 polity:
   - lu
 birthAccuracy: unknown
-death: -712
+death: -709
 deathAccuracy: approx
-deathNote: 卒年不详，取前712年为活动下限（非寿数）。依据春秋左传正义·隐公十一年「壬辰，羽父使賊弑公于寪氏，立桓公」（raw/春秋/春秋左傳正義/卷03.md:661）。
-title: 鲁羽父，弑隐公
+deathNote: 《春秋左傳正義》卷05桓公三年（前709）记公子翚赴齐迎女；前709年仅作本人活动下限，非寿数，不是卒年。
+title: 鲁羽父，参与隐桓易位
 sources:
-  - work: 春秋左传正义
-    part: 隐公十一年
+  - work: 春秋左傳正義
+    part: 卷02
     kind: classic
+  - work: 春秋左傳正義
+    part: 卷03
+    kind: classic
+  - work: 春秋左傳正義
+    part: 卷05
+    kind: classic
+experiences:
+  - id: gongzihui-yin
+    label: 谋弑隐公
+    year: -712
+    yearAccuracy: exact
+    note: 为求大宰，羽父先请杀桓公，后又向桓公诬陷隐公。
+    sources:
+      - work: 春秋左傳正義
+        part: 卷03
+        kind: classic
+  - id: gongzihui-shi
+    label: 遣贼弑隐公
+    year: -712
+    yearAccuracy: exact
+    note: 在寪氏遣贼弑鲁隐公，拥立桓公。
+    sources:
+      - work: 春秋左傳正義
+        part: 卷03
+        kind: classic
+  - id: gongzihui-qi
+    label: 赴齐迎女
+    year: -709
+    yearAccuracy: exact
+    note: 桓公三年赴齐迎娶齐女，传称修先君之好。
+    sources:
+      - work: 春秋左傳正義
+        part: 卷05
+        kind: classic
 ---
 
-鲁公子翚，字羽父。请杀桓公以求相，公曰为其少故也，吾将授之矣。羽父惧，反谮于桓公，使贼弑公于寪氏。
+公子翚又称羽父，是鲁国大夫。隐公末年，他为求大宰之位，请隐公杀桓公。隐公表示将来会让位给桓公，并未采纳。羽父因而畏惧，转向桓公诬告隐公，提出弑君之谋。
+
+隐公十一年，羽父派贼人在寪氏杀死隐公，立桓公，又讨寪氏。传文明确把弑君、立新君与嫁祸寪氏连成一事。
+
+桓公三年，公子翚仍在鲁国任事，奉命赴齐迎女。《左传》解释称此举是修先君之好。这条记载晚于弑隐公三年；传文不载翚的卒年，前709年只是其活动下限。

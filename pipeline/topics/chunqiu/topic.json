@@ -1995,6 +1995,13 @@
       "directed": true
     },
     {
+      "id": "mentor",
+      "name": "师承",
+      "color": "#1f7f8f",
+      "dash": null,
+      "directed": true
+    },
+    {
       "id": "kin",
       "name": "亲族",
       "color": "#4a9c5d",
@@ -2077,26 +2084,20 @@
       "source": "ying-renhao",
       "target": "bai-lixi",
       "type": "ruler-subject",
-      "note": "五羖大夫，谋东进与霸西戎"
+      "note": "穆公以五羖羊皮贖百里奚，授國政"
     },
     {
       "source": "ying-renhao",
       "target": "ji-chonger",
       "type": "peer",
       "since": -636,
-      "note": "秦纳文公，三置晋君之一"
+      "note": "穆公迎重耳於楚，厚遇並送歸晉"
     },
     {
       "source": "jiang-xiaobai",
       "target": "zi-zifu",
       "type": "peer",
       "note": "襄公欲继齐桓为盟主"
-    },
-    {
-      "source": "ji-chonger",
-      "target": "zi-zifu",
-      "type": "rival",
-      "note": "襄公争盟失败后，文公城濮定霸"
     },
     {
       "source": "ji-guang",
@@ -2166,13 +2167,13 @@
       "source": "ji-yijiu",
       "target": "ji-wusheng",
       "type": "ruler-subject",
-      "note": "王室东迁后，郑庄公最先坐大"
+      "note": "平王與鄭伯交質，王子狐質鄭"
     },
     {
       "source": "xiong-yun",
       "target": "zi-zifu",
       "type": "rival",
-      "note": "泓之战射伤宋襄公，襄公病创而死"
+      "note": "楚宋战于泓，宋师败绩，襄公伤股后病创而死"
     },
     {
       "source": "zheng-wengong",
@@ -2196,25 +2197,13 @@
       "source": "si-goujian",
       "target": "xi-shi",
       "type": "ruler-subject",
-      "note": "越困于会稽，用范蠡之谋，得西施以献吴；吴王夫差嬖之，由是疏忠黩武，越以灭吴"
-    },
-    {
-      "source": "jin-xianggong",
-      "target": "jian-shu",
-      "type": "rival",
-      "note": "秦师袭郑过晋境，蹇叔哭送而秦穆公不纳；襄公败秦师于殽，三将见获"
+      "note": "文种献美人之策，越王使范蠡献西施于吴"
     },
     {
       "source": "wei-huangong",
       "target": "shi-que",
       "type": "ruler-subject",
       "note": "州吁弑桓公而自立，石碏承陈侯图之，杀州吁于濮，又使其宰獳羊肩杀其子石厚于陈"
-    },
-    {
-      "source": "qi-jiangong",
-      "target": "xi-ke",
-      "type": "rival",
-      "note": "郤克使齐见笑，请伐而晋景公不答；明年齐侵鲁，郤克战于鞌，齐师大败，顷公乃请盟"
     },
     {
       "source": "jin-pinggong",
@@ -2225,38 +2214,38 @@
     {
       "source": "kong-zi",
       "target": "yan-hui",
-      "type": "peer",
-      "note": "弟子，德行科；箪食瓢饮，早夫子而卒"
+      "type": "mentor",
+      "note": "匡厄时师徒重逢，孔丘与颜回对答"
     },
     {
       "source": "kong-zi",
       "target": "zi-lu",
-      "type": "peer",
-      "note": "弟子政事科；死于卫难，结缨而绝"
+      "type": "mentor",
+      "note": "子路问为政之先，孔丘答以正名"
     },
     {
       "source": "kong-zi",
       "target": "zi-gong",
-      "type": "peer",
-      "note": "弟子言语科；夫子没，庐墓六年"
+      "type": "mentor",
+      "note": "子贡问师商贤否，孔丘亲答"
     },
     {
       "source": "kong-zi",
       "target": "zi-xia",
-      "type": "peer",
-      "note": "弟子文学科；孔子没后居西河教授"
+      "type": "mentor",
+      "note": "子夏问孝，孔丘答以色难"
     },
     {
       "source": "kong-zi",
       "target": "min-ziqian",
-      "type": "peer",
-      "note": "弟子德行科；孝哉闵子骞，不仕大夫"
+      "type": "mentor",
+      "note": "闵子骞侍孔丘侧，孔丘又称许其言"
     },
     {
-      "source": "mengsun-heji",
-      "target": "kong-zi",
-      "type": "peer",
-      "note": "孟懿子遵父僖子遗命，与弟学礼于孔子"
+      "source": "kong-zi",
+      "target": "mengsun-heji",
+      "type": "mentor",
+      "note": "孟懿子遵父命，偕南宫敬叔学礼于孔丘"
     },
     {
       "source": "yang-huo",
@@ -2271,17 +2260,11 @@
       "note": "季桓子受齐女乐，三日不朝，孔子遂行"
     },
     {
-      "source": "kong-zi",
-      "target": "lu-dinggong",
+      "source": "lu-dinggong",
+      "target": "kong-zi",
       "type": "ruler-subject",
       "since": -501,
-      "note": "定公以为司寇，夹谷之会以礼却齐"
-    },
-    {
-      "source": "kong-zi",
-      "target": "yan-ying",
-      "type": "peer",
-      "note": "景公欲以尼溪封孔子，婴以为儒难轨法"
+      "note": "定公任孔丘为司寇，夹谷会亲采其谏"
     },
     {
       "source": "kong-zi",
@@ -2311,7 +2294,7 @@
       "source": "ji-chonger",
       "target": "wei-chou",
       "type": "ruler-subject",
-      "note": "从亡旧臣魏武子，奔狄十九年随返"
+      "note": "魏武子从亡，城濮为晋侯戎右"
     },
     {
       "source": "ji-chonger",
@@ -2367,12 +2350,6 @@
       "target": "wu-yuan",
       "type": "kin",
       "note": "父子。奢为费无极所谗，见杀于楚"
-    },
-    {
-      "source": "fan-li",
-      "target": "xi-shi",
-      "type": "peer",
-      "note": "与谋教习西施郑旦，献吴以乱其政"
     },
     {
       "source": "qi-chunqiu-jinggong",
@@ -2457,6 +2434,1488 @@
       "target": "ying-kaoshu",
       "type": "ruler-subject",
       "note": "颍考叔献阙地及泉之策，母子如初"
+    },
+    {
+      "source": "jiang-xiaobai",
+      "target": "gongzi-jiu",
+      "type": "rival",
+      "note": "争齐君位，管仲佐纠射其带钩"
+    },
+    {
+      "source": "jiang-xiaobai",
+      "target": "xiong-yun",
+      "type": "rival",
+      "note": "伐楚至召陵，与楚成王对峙"
+    },
+    {
+      "source": "ji-zheng",
+      "target": "jiang-xiaobai",
+      "type": "ruler-subject",
+      "note": "葵丘赐胙，桓公下拜受赐"
+    },
+    {
+      "source": "ji-guang",
+      "target": "wu-liao",
+      "type": "rival",
+      "note": "光使专诸刺僚而夺吴王位"
+    },
+    {
+      "source": "ji-guang",
+      "target": "cai-zhaohou",
+      "type": "peer",
+      "note": "蔡侯联吴伐楚，共战柏举"
+    },
+    {
+      "source": "ji-guang",
+      "target": "ji-fucha",
+      "type": "kin",
+      "note": "阖闾之子，既为太子而继吴王位"
+    },
+    {
+      "source": "ji-zheng",
+      "target": "ji-chonger",
+      "type": "ruler-subject",
+      "note": "晋文公纳王复位，受王册命为侯伯"
+    },
+    {
+      "source": "ji-gai",
+      "target": "ji-meng",
+      "type": "kin",
+      "note": "猛为景王长子，匄为景王子"
+    },
+    {
+      "source": "ji-gai",
+      "target": "wang-zi-chao",
+      "type": "rival",
+      "note": "子朝攻杀悼王，后迫敬王奔晋"
+    },
+    {
+      "source": "ji-gai",
+      "target": "jin-qinggong",
+      "type": "ruler-subject",
+      "note": "晋顷公平王室乱，立敬王"
+    },
+    {
+      "source": "ji-gai",
+      "target": "jin-dinggong",
+      "type": "ruler-subject",
+      "note": "敬王奔晋后由晋定公复纳"
+    },
+    {
+      "source": "ji-hu-qi",
+      "target": "quwo-wugong",
+      "type": "ruler-subject",
+      "note": "曲沃灭晋后，釐王命武公为晋侯"
+    },
+    {
+      "source": "ji-hu-qi",
+      "target": "wang-zi-tui",
+      "type": "kin",
+      "note": "釐王之弟，惠王时被拥立为王"
+    },
+    {
+      "source": "ji-liang",
+      "target": "wang-zi-tui",
+      "type": "rival",
+      "note": "王子頹與五大夫逐王自立，鄭虢納惠王"
+    },
+    {
+      "source": "ji-liang",
+      "target": "jiang-xiaobai",
+      "type": "ruler-subject",
+      "note": "惠王賜齊桓公為伯"
+    },
+    {
+      "source": "ji-lin",
+      "target": "ji-wusheng",
+      "type": "rival",
+      "note": "桓王伐郑，繻葛败于郑庄公"
+    },
+    {
+      "source": "ji-yijiu",
+      "target": "ji-lin",
+      "type": "kin",
+      "note": "祖孙，平王太子泄父早死后林继位"
+    },
+    {
+      "source": "ji-lin",
+      "target": "ji-tuo",
+      "type": "kin",
+      "note": "父子，桓王崩后庄王佗立"
+    },
+    {
+      "source": "ji-meng",
+      "target": "ji-gui",
+      "type": "kin",
+      "note": "景王长子，景王崩年被奉立"
+    },
+    {
+      "source": "ji-meng",
+      "target": "wang-zi-chao",
+      "type": "rival",
+      "note": "子朝攻杀猛，二人争立"
+    },
+    {
+      "source": "ji-ban",
+      "target": "ji-yu",
+      "type": "kin",
+      "note": "匡王崩後弟瑜繼立為定王"
+    },
+    {
+      "source": "ji-yu",
+      "target": "ji-yi",
+      "type": "kin",
+      "note": "定王崩後子簡王夷繼立"
+    },
+    {
+      "source": "ji-yu",
+      "target": "mi-lv",
+      "type": "rival",
+      "note": "楚莊王觀兵周疆問鼎，定王遣王孫滿應對"
+    },
+    {
+      "source": "ji-gui",
+      "target": "ji-gai",
+      "type": "kin",
+      "note": "景王之子，王猛卒后继位"
+    },
+    {
+      "source": "ji-gui",
+      "target": "wang-zi-chao",
+      "type": "kin",
+      "note": "景王宠爱的庶子，拟立为太子"
+    },
+    {
+      "source": "ji-gai",
+      "target": "ji-ren",
+      "type": "kin",
+      "note": "父子，敬王崩後子仁繼位"
+    },
+    {
+      "source": "ji-ren",
+      "target": "si-goujian",
+      "type": "ruler-subject",
+      "note": "勾踐致貢於周，元王賜胙命伯"
+    },
+    {
+      "source": "ji-tuo",
+      "target": "ji-hu-qi",
+      "type": "kin",
+      "note": "莊王崩後子胡齊繼位為釐王"
+    },
+    {
+      "source": "ji-ren-chen",
+      "target": "ji-ban",
+      "type": "kin",
+      "note": "父子，頃王崩後班繼位為匡王"
+    },
+    {
+      "source": "ji-yi",
+      "target": "ji-xie-xin",
+      "type": "kin",
+      "note": "父子，簡王崩後靈王泄心立"
+    },
+    {
+      "source": "ji-xie-xin",
+      "target": "ji-gui",
+      "type": "kin",
+      "note": "父子，靈王崩後景王貴立"
+    },
+    {
+      "source": "ji-xie-xin",
+      "target": "qi-linggong",
+      "type": "ruler-subject",
+      "note": "周王遣劉定公賜齊靈公命"
+    },
+    {
+      "source": "ji-wusheng",
+      "target": "wu-jiang",
+      "type": "kin",
+      "note": "母子，武姜偏愛段，後與莊公重會"
+    },
+    {
+      "source": "ji-wusheng",
+      "target": "zheng-zhaogong",
+      "type": "kin",
+      "note": "父子，莊公卒後太子忽立"
+    },
+    {
+      "source": "jin-xianggong",
+      "target": "xian-zhen",
+      "type": "ruler-subject",
+      "note": "崤戰勸擊秦，秦將放還後對襄公失禮"
+    },
+    {
+      "source": "xiong-yun",
+      "target": "xiong-shangchen",
+      "type": "kin",
+      "note": "父子，商臣圍宮逼成王自縊"
+    },
+    {
+      "source": "jin-qinggong",
+      "target": "jin-dinggong",
+      "type": "kin",
+      "note": "父子，顷公卒后午继立"
+    },
+    {
+      "source": "jin-dinggong",
+      "target": "jin-chugong",
+      "type": "kin",
+      "note": "父子，定公卒后凿继立"
+    },
+    {
+      "source": "jin-dinggong",
+      "target": "zhao-yang",
+      "type": "ruler-subject",
+      "note": "晋阳之乱后赦赵鞅复位"
+    },
+    {
+      "source": "jin-dinggong",
+      "target": "ji-fucha",
+      "type": "rival",
+      "note": "黄池会盟时吴晋争先"
+    },
+    {
+      "source": "jin-jinggong",
+      "target": "jin-ligong",
+      "type": "kin",
+      "note": "父子，景公病立太子壽曼為厲公"
+    },
+    {
+      "source": "jin-ligong",
+      "target": "qin-huangong",
+      "type": "rival",
+      "note": "夾河盟後秦背盟，晉伐秦敗於麻隧"
+    },
+    {
+      "source": "jin-ligong",
+      "target": "xiong-shen",
+      "type": "rival",
+      "note": "鄢陵親將晉軍與楚共王交戰"
+    },
+    {
+      "source": "jin-ligong",
+      "target": "xi-zhi",
+      "type": "ruler-subject",
+      "note": "聽信通楚之讒，命胥童殺郤至"
+    },
+    {
+      "source": "jin-ligong",
+      "target": "xu-tong",
+      "type": "ruler-subject",
+      "note": "命胥童誅三郤，後任為卿"
+    },
+    {
+      "source": "jin-ligong",
+      "target": "luan-shu",
+      "type": "rival",
+      "note": "厲公放還欒書，書後執公使程滑弑之"
+    },
+    {
+      "source": "jin-ligong",
+      "target": "xun-yan",
+      "type": "rival",
+      "note": "厲公放還中行偃，偃與欒書使程滑弑之"
+    },
+    {
+      "source": "ji-chonger",
+      "target": "jin-xianggong",
+      "type": "kin",
+      "note": "文公之子驩，文公卒後繼晉侯位"
+    },
+    {
+      "source": "jin-xianggong",
+      "target": "jin-linggong",
+      "type": "kin",
+      "note": "襄公太子夷皋，襄公卒時年幼"
+    },
+    {
+      "source": "jin-xianggong",
+      "target": "xian-qieju",
+      "type": "ruler-subject",
+      "note": "箕戰後襄公命先且居將中軍"
+    },
+    {
+      "source": "lu-dinggong",
+      "target": "lu-aigong",
+      "type": "kin",
+      "note": "父子，定公卒後子將立為哀公"
+    },
+    {
+      "source": "lu-aigong",
+      "target": "kong-zi",
+      "type": "ruler-subject",
+      "note": "孔子請伐田常，哀公不聽；卒後作誄"
+    },
+    {
+      "source": "lu-huangong",
+      "target": "lu-zhuanggong",
+      "type": "kin",
+      "note": "桓公卒後太子同繼立為莊公"
+    },
+    {
+      "source": "wen-jiang",
+      "target": "lu-zhuanggong",
+      "type": "kin",
+      "note": "文姜為莊公之母，桓公卒後留齊"
+    },
+    {
+      "source": "lu-zhuanggong",
+      "target": "cao-gui",
+      "type": "ruler-subject",
+      "note": "長勺戰前劌獻策，莊公與之同乘出戰"
+    },
+    {
+      "source": "lu-zhuanggong",
+      "target": "qing-fu",
+      "type": "kin",
+      "note": "慶父為莊公弟，病中爭繼嗣"
+    },
+    {
+      "source": "lu-zhuanggong",
+      "target": "jiang-xiaobai",
+      "type": "rival",
+      "note": "乾時交戰，後兩君於柯會盟"
+    },
+    {
+      "source": "lu-zhuanggong",
+      "target": "lu-mingong",
+      "type": "kin",
+      "note": "閔公開為莊公之子，莊公卒後被立"
+    },
+    {
+      "source": "ying-renhao",
+      "target": "qin-kanggong",
+      "type": "kin",
+      "note": "穆公太子罃繼立為康公"
+    },
+    {
+      "source": "qin-kanggong",
+      "target": "qin-gonggong",
+      "type": "kin",
+      "note": "康公卒後子共公繼位"
+    },
+    {
+      "source": "qin-kanggong",
+      "target": "shi-hui",
+      "type": "ruler-subject",
+      "note": "士會留秦受用，康公問戰策並許保其家屬"
+    },
+    {
+      "source": "wu-yumei",
+      "target": "wu-liao",
+      "type": "kin",
+      "note": "餘眛之子僚在季札讓位後繼吳王"
+    },
+    {
+      "source": "ji-zha",
+      "target": "wu-liao",
+      "type": "kin",
+      "note": "季札為餘眛弟，僚使季札出聘晉國"
+    },
+    {
+      "source": "wu-liao",
+      "target": "zhuan-zhu",
+      "type": "rival",
+      "note": "專諸受公子光命在宴上刺殺王僚"
+    },
+    {
+      "source": "ji-guizhu",
+      "target": "xun-xi",
+      "type": "ruler-subject",
+      "note": "獻公託奚齊於荀息，息為相守諾"
+    },
+    {
+      "source": "xun-xi",
+      "target": "li-ke",
+      "type": "rival",
+      "note": "里克殺奚齊、卓子，荀息立卓而死之"
+    },
+    {
+      "source": "wei-daigong",
+      "target": "wei-wengong",
+      "type": "kin",
+      "note": "戴公申卒后，其弟燬继立为卫文公"
+    },
+    {
+      "source": "wei-wengong",
+      "target": "wei-chenggong",
+      "type": "kin",
+      "note": "卫文公卒，其子成公郑继立"
+    },
+    {
+      "source": "jiang-xiaobai",
+      "target": "wei-wengong",
+      "type": "peer",
+      "note": "齊桓率諸侯城楚丘，助已立文公復衛"
+    },
+    {
+      "source": "mi-lv",
+      "target": "xiong-shen",
+      "type": "kin",
+      "note": "楚庄王卒，其子熊审继立为楚共王"
+    },
+    {
+      "source": "xiong-shen",
+      "target": "xiong-zhao",
+      "type": "kin",
+      "note": "楚共王卒，其子康王招继位"
+    },
+    {
+      "source": "xiong-tong",
+      "target": "xiong-zi",
+      "type": "kin",
+      "note": "楚武王伐随卒，子熊赀继立为楚文王"
+    },
+    {
+      "source": "xiong-zi",
+      "target": "xiong-xia",
+      "type": "kin",
+      "note": "楚文王卒，子熊艰继立为庄敖"
+    },
+    {
+      "source": "xiong-zi",
+      "target": "cai-aihou",
+      "type": "rival",
+      "note": "楚文王从息侯之策，于莘败蔡师并俘蔡哀侯"
+    },
+    {
+      "source": "ying-renhao",
+      "target": "jian-shu",
+      "type": "ruler-subject",
+      "note": "穆公厚幣迎蹇叔為上大夫，後不納其諫"
+    },
+    {
+      "source": "ying-renhao",
+      "target": "you-yu",
+      "type": "ruler-subject",
+      "note": "穆公禮由余，採其謀伐戎王"
+    },
+    {
+      "source": "song-huangong",
+      "target": "zi-zifu",
+      "type": "kin",
+      "note": "宋桓公卒后，太子兹甫继位为襄公"
+    },
+    {
+      "source": "zi-zifu",
+      "target": "song-chenggong",
+      "type": "kin",
+      "note": "宋襄公病创卒，子成公王臣继立"
+    },
+    {
+      "source": "zi-zifu",
+      "target": "gongzi-muyi",
+      "type": "kin",
+      "note": "襄公曾让位庶兄目夷未果，即位后以目夷为相"
+    },
+    {
+      "source": "ran-you",
+      "target": "fan-xu",
+      "type": "peer",
+      "note": "冉求帅鲁左师，樊迟为其车右，助军众越沟"
+    },
+    {
+      "source": "kong-zi",
+      "target": "fan-xu",
+      "type": "mentor",
+      "note": "樊迟向孔子问仁知、请学稼与圃"
+    },
+    {
+      "source": "yan-hui",
+      "target": "zi-lu",
+      "type": "peer",
+      "note": "同侍孔子，各述其志"
+    },
+    {
+      "source": "fan-li",
+      "target": "ji-fucha",
+      "type": "rival",
+      "note": "吴请成时力主拒和，鼓兵逼吴"
+    },
+    {
+      "source": "ji-guizhu",
+      "target": "jin-huigong",
+      "type": "kin",
+      "note": "父子，獻公子夷吾於亂後入立"
+    },
+    {
+      "source": "jin-huigong",
+      "target": "jin-huaigong",
+      "type": "kin",
+      "note": "父子，惠公卒後太子圉立"
+    },
+    {
+      "source": "jin-huigong",
+      "target": "li-ke",
+      "type": "ruler-subject",
+      "note": "里克迎夷吾入立，惠公後賜其死"
+    },
+    {
+      "source": "jin-huigong",
+      "target": "ji-chonger",
+      "type": "rival",
+      "note": "惠公欲遣人殺流亡中的重耳"
+    },
+    {
+      "source": "jin-huigong",
+      "target": "ying-renhao",
+      "type": "rival",
+      "note": "秦納夷吾後失和，韓原交戰而被俘"
+    },
+    {
+      "source": "kong-zi",
+      "target": "ran-you",
+      "type": "mentor",
+      "note": "孔子教冉求，论语记二人议颛臾与聚敛"
+    },
+    {
+      "source": "xi-hou",
+      "target": "cai-aihou",
+      "type": "rival",
+      "note": "蔡侯失禮於息媯，息侯設策誘楚敗蔡"
+    },
+    {
+      "source": "cai-aihou",
+      "target": "cai-miuhou",
+      "type": "kin",
+      "note": "哀侯卒，子肸繼位為蔡繆侯"
+    },
+    {
+      "source": "jin-jinggong",
+      "target": "feng-shu",
+      "type": "rival",
+      "note": "酆舒杀景公姊，景公听劝伐潞"
+    },
+    {
+      "source": "xun-linfu",
+      "target": "feng-shu",
+      "type": "rival",
+      "note": "荀林父率晋军灭酆舒执政之潞氏"
+    },
+    {
+      "source": "gongsun-wuzhi",
+      "target": "qi-xianggong",
+      "type": "rival",
+      "note": "襄公黜无知秩服，无知参与弑襄公"
+    },
+    {
+      "source": "jin-daogong",
+      "target": "wei-jiang",
+      "type": "ruler-subject",
+      "note": "悼公贤魏绛任其政，令和戎"
+    },
+    {
+      "source": "jin-daogong",
+      "target": "shi-kuang",
+      "type": "ruler-subject",
+      "note": "悼公问师旷治国，师旷答仁义为本"
+    },
+    {
+      "source": "jin-daogong",
+      "target": "jin-pinggong",
+      "type": "kin",
+      "note": "悼公卒，子平公彪继位"
+    },
+    {
+      "source": "guan-zhong",
+      "target": "gongzi-jiu",
+      "type": "mentor",
+      "note": "管仲为公子纠之傅，奉其奔鲁"
+    },
+    {
+      "source": "ji-guizhu",
+      "target": "shen-sheng",
+      "type": "kin",
+      "note": "献公之子申生因骊姬谗言自杀"
+    },
+    {
+      "source": "ji-guizhu",
+      "target": "xi-qi",
+      "type": "kin",
+      "note": "献公托子奚齐于荀息辅立"
+    },
+    {
+      "source": "lu-chenggong",
+      "target": "ji-wen-zi",
+      "type": "ruler-subject",
+      "note": "成公时季文子率鲁师会晋战齐"
+    },
+    {
+      "source": "ji-wen-zi",
+      "target": "ji-wu-zi",
+      "type": "kin",
+      "note": "季文子之子季武子继其家"
+    },
+    {
+      "source": "cai-zhaohou",
+      "target": "nang-wa",
+      "type": "rival",
+      "note": "子常索裘不得留蔡侯，蔡請晉吳伐楚"
+    },
+    {
+      "source": "cai-zhaohou",
+      "target": "cai-chenghou",
+      "type": "kin",
+      "note": "昭侯遇害，子朔繼位為成侯"
+    },
+    {
+      "source": "chen-huangong",
+      "target": "chen-ligong",
+      "type": "kin",
+      "note": "佗为桓公弟，桓公卒后蔡人助佗夺位"
+    },
+    {
+      "source": "chen-huangong",
+      "target": "ji-wusheng",
+      "type": "peer",
+      "note": "曾拒郑求和，后与郑使盟并请婚"
+    },
+    {
+      "source": "jin-huaigong",
+      "target": "ji-chonger",
+      "type": "rival",
+      "note": "怀公禁从重耳者，重耳归晋后使杀怀公"
+    },
+    {
+      "source": "ying-renhao",
+      "target": "jin-huaigong",
+      "type": "rival",
+      "note": "子圉自秦亡归，穆公送重耳入晋夺位"
+    },
+    {
+      "source": "jin-jinggong",
+      "target": "xun-linfu",
+      "type": "ruler-subject",
+      "note": "邲败后景公听劝不杀荀林父；荀灭潞"
+    },
+    {
+      "source": "jin-jinggong",
+      "target": "xi-ke",
+      "type": "ruler-subject",
+      "note": "景公拒郤克私怨伐齐，后命其出兵"
+    },
+    {
+      "source": "jin-jinggong",
+      "target": "zhao-wu",
+      "type": "ruler-subject",
+      "note": "应韩厥请，景公命赵武为赵氏后"
+    },
+    {
+      "source": "jin-linggong",
+      "target": "shi-hui",
+      "type": "ruler-subject",
+      "note": "士季先谏灵公杀宰夫，灵公不改"
+    },
+    {
+      "source": "jin-zhaohou",
+      "target": "jin-xiaohou",
+      "type": "kin",
+      "note": "昭侯被弑后晋人立其子平为孝侯"
+    },
+    {
+      "source": "li-ke",
+      "target": "xi-qi",
+      "type": "rival",
+      "note": "献公死后里克于丧次杀奚齐"
+    },
+    {
+      "source": "lu-dinggong",
+      "target": "qi-chunqiu-jinggong",
+      "type": "peer",
+      "note": "夹谷会齐，孔子相礼，齐归鲁侵地"
+    },
+    {
+      "source": "lu-xuangong",
+      "target": "lu-chenggong",
+      "type": "kin",
+      "note": "宣公卒，子黑肱继立为成公"
+    },
+    {
+      "source": "lu-xuangong",
+      "target": "ji-wen-zi",
+      "type": "ruler-subject",
+      "note": "宣公元年季文子为鲁赴齐请会，任事于宣公时"
+    },
+    {
+      "source": "qi-chunqiu-jinggong",
+      "target": "kong-zi",
+      "type": "peer",
+      "note": "景公两度向孔子问政，孔子答君臣之道与节财"
+    },
+    {
+      "source": "qi-daogong",
+      "target": "qi-jiangong",
+      "type": "kin",
+      "note": "齐人立悼公之子壬为简公"
+    },
+    {
+      "source": "qi-jiangong",
+      "target": "qi-pinggong",
+      "type": "kin",
+      "note": "简公被弑后弟驁立为平公"
+    },
+    {
+      "source": "qi-qinggong",
+      "target": "xi-ke",
+      "type": "rival",
+      "note": "鞌战齐晋相敌，郤克率晋军破齐"
+    },
+    {
+      "source": "qi-qinggong",
+      "target": "jin-jinggong",
+      "type": "peer",
+      "note": "齐顷公战后朝晋，欲尊景公为王"
+    },
+    {
+      "source": "qi-qinggong",
+      "target": "qi-linggong",
+      "type": "kin",
+      "note": "顷公卒，子灵公环继位"
+    },
+    {
+      "source": "qi-xianggong",
+      "target": "lu-huangong",
+      "type": "rival",
+      "note": "襄公灌醉鲁桓公并命彭生杀之"
+    },
+    {
+      "source": "qi-xianggong",
+      "target": "gongzi-jiu",
+      "type": "kin",
+      "note": "纠为襄公弟，因惧齐乱奔鲁"
+    },
+    {
+      "source": "qi-xianggong",
+      "target": "jiang-xiaobai",
+      "type": "kin",
+      "note": "小白为襄公弟，齐乱时奔莒"
+    },
+    {
+      "source": "jiang-xiaobai",
+      "target": "qi-xiaogong",
+      "type": "kin",
+      "note": "齐桓公与郑姬生太子昭，继为孝公"
+    },
+    {
+      "source": "zi-zifu",
+      "target": "qi-xiaogong",
+      "type": "peer",
+      "note": "宋襄公率师护太子昭归齐即位"
+    },
+    {
+      "source": "qi-xiaogong",
+      "target": "qi-zhaogong",
+      "type": "kin",
+      "note": "昭公潘为孝公弟，孝公卒后继立"
+    },
+    {
+      "source": "qin-aigong",
+      "target": "shen-baoxu",
+      "type": "peer",
+      "note": "申包胥哭秦庭乞师，哀公赋无衣出师"
+    },
+    {
+      "source": "qin-aigong",
+      "target": "ji-guang",
+      "type": "rival",
+      "note": "哀公出秦军救楚，击败阖闾伐楚吴师"
+    },
+    {
+      "source": "quwo-wugong",
+      "target": "jin-aihou",
+      "type": "rival",
+      "note": "曲沃武公俘哀侯，后遣韩万杀之"
+    },
+    {
+      "source": "quwo-wugong",
+      "target": "jin-xiaozihou",
+      "type": "rival",
+      "note": "武公诱召晋小子侯并杀之"
+    },
+    {
+      "source": "shen-sheng",
+      "target": "ji-chonger",
+      "type": "kin",
+      "note": "同为献公之子，申生死后重耳遭谮"
+    },
+    {
+      "source": "shen-sheng",
+      "target": "jin-huigong",
+      "type": "kin",
+      "note": "同为献公之子，申生死后夷吾遭谮"
+    },
+    {
+      "source": "song-gonggong",
+      "target": "song-pinggong",
+      "type": "kin",
+      "note": "共公少子戌继位为平公"
+    },
+    {
+      "source": "song-pinggong",
+      "target": "song-yuangong",
+      "type": "kin",
+      "note": "平公卒，子佐继位为元公"
+    },
+    {
+      "source": "song-shanggong",
+      "target": "song-zhuanggong",
+      "type": "kin",
+      "note": "殇公被弑后，公子冯由郑返宋继位"
+    },
+    {
+      "source": "song-shanggong",
+      "target": "hua-du",
+      "type": "rival",
+      "note": "华督攻杀孔父后弑殇公"
+    },
+    {
+      "source": "xiong-zhen",
+      "target": "shen-yin-xu",
+      "type": "ruler-subject",
+      "note": "楚昭王时左司马，奉命抗吴"
+    },
+    {
+      "source": "nang-wa",
+      "target": "shen-yin-xu",
+      "type": "peer",
+      "note": "柏举前议分兵毁舟，子常未从"
+    },
+    {
+      "source": "ji-tuo",
+      "target": "wang-zi-tui",
+      "type": "kin",
+      "note": "庄王与王姚生子颓"
+    },
+    {
+      "source": "zheng-wengong",
+      "target": "wang-zi-tui",
+      "type": "rival",
+      "note": "继任郑伯与虢叔入周杀子颓"
+    },
+    {
+      "source": "wei-zhuanggong",
+      "target": "wei-zhou-yu",
+      "type": "kin",
+      "note": "庄公宠妾生州吁，曾使其将兵"
+    },
+    {
+      "source": "wei-zhou-yu",
+      "target": "wei-huangong",
+      "type": "rival",
+      "note": "州吁袭杀桓公而自立"
+    },
+    {
+      "source": "shi-que",
+      "target": "wei-zhou-yu",
+      "type": "rival",
+      "note": "石碏与陈侯谋杀州吁于濮"
+    },
+    {
+      "source": "xi-zhi",
+      "target": "luan-shu",
+      "type": "rival",
+      "note": "鄢陵战前战后异议，三郤之难与栾书相涉"
+    },
+    {
+      "source": "xi-chou",
+      "target": "xi-zhi",
+      "type": "peer",
+      "note": "同为三郤，遭晋厉公同时诛杀"
+    },
+    {
+      "source": "xun-linfu",
+      "target": "xian-hu",
+      "type": "rival",
+      "note": "邲役林父欲还，先縠率部先济河"
+    },
+    {
+      "source": "xun-shou",
+      "target": "xian-hu",
+      "type": "peer",
+      "note": "邲役荀首与先縠同列晋军"
+    },
+    {
+      "source": "song-wengong",
+      "target": "hua-yuan",
+      "type": "ruler-subject",
+      "note": "宋被楚围时华元夜见子反促撤兵"
+    },
+    {
+      "source": "mi-lv",
+      "target": "song-wengong",
+      "type": "rival",
+      "note": "楚庄王因宋拘使而围宋"
+    },
+    {
+      "source": "wei-huigong",
+      "target": "wei-yigong",
+      "type": "kin",
+      "note": "惠公卒，子赤继位为懿公"
+    },
+    {
+      "source": "wei-yigong",
+      "target": "wei-daigong",
+      "type": "kin",
+      "note": "懿公与戴公为堂兄弟，父辈惠公、昭伯同出宣公"
+    },
+    {
+      "source": "song-wengong",
+      "target": "song-gonggong",
+      "type": "kin",
+      "note": "文公卒，子瑕继位"
+    },
+    {
+      "source": "wei-linggong",
+      "target": "wei-zhuanggong-hou",
+      "type": "kin",
+      "note": "灵公太子蒯聩出奔，父子继承生变"
+    },
+    {
+      "source": "nan-zi",
+      "target": "wei-zhuanggong-hou",
+      "type": "rival",
+      "note": "太子图谋杀南子不成而出奔"
+    },
+    {
+      "source": "li-ji",
+      "target": "xi-qi",
+      "type": "kin",
+      "note": "骊姬生奚齐，献公欲立其子"
+    },
+    {
+      "source": "xi-qi",
+      "target": "xun-xi",
+      "type": "ruler-subject",
+      "note": "献公命荀息辅奚齐，荀息守托孤之诺"
+    },
+    {
+      "source": "xiong-wei",
+      "target": "xiong-zhao",
+      "type": "kin",
+      "note": "康王之弟，继康王之子郏敖而立"
+    },
+    {
+      "source": "xiong-wei",
+      "target": "xiong-shen",
+      "type": "kin",
+      "note": "楚共王之子"
+    },
+    {
+      "source": "bo-zhou-li",
+      "target": "xiong-wei",
+      "type": "rival",
+      "note": "先为围答辞，后为围夺位所杀"
+    },
+    {
+      "source": "xiong-yuan",
+      "target": "bo-zhou-li",
+      "type": "ruler-subject",
+      "note": "郏敖时州犁任楚太宰"
+    },
+    {
+      "source": "cai-chaowu",
+      "target": "guan-cong",
+      "type": "peer",
+      "note": "观从事朝吴，共助蔡公起事"
+    },
+    {
+      "source": "xiong-qiji",
+      "target": "cai-chaowu",
+      "type": "ruler-subject",
+      "note": "平王信朝吴，置其于蔡"
+    },
+    {
+      "source": "cai-daohou",
+      "target": "cai-zhaohou",
+      "type": "kin",
+      "note": "悼侯卒，弟昭侯申继位"
+    },
+    {
+      "source": "cai-daohou",
+      "target": "cai-linghou",
+      "type": "kin",
+      "note": "东国为灵侯般之孙"
+    },
+    {
+      "source": "cai-jinghou",
+      "target": "cai-linghou",
+      "type": "kin",
+      "note": "太子般弑父景侯而自立"
+    },
+    {
+      "source": "cai-jinghou",
+      "target": "cai-wenhou",
+      "type": "kin",
+      "note": "文侯卒，子固继为景侯"
+    },
+    {
+      "source": "xiong-wei",
+      "target": "cai-linghou",
+      "type": "rival",
+      "note": "楚灵王诱蔡侯般于申而杀之"
+    },
+    {
+      "source": "cai-miuhou",
+      "target": "cai-zhuanghou",
+      "type": "kin",
+      "note": "缪侯卒，其子庄侯继位"
+    },
+    {
+      "source": "jiang-xiaobai",
+      "target": "cai-miuhou",
+      "type": "rival",
+      "note": "齐桓公伐蔡，俘缪侯后放归"
+    },
+    {
+      "source": "cai-zhuanghou",
+      "target": "cai-wenhou",
+      "type": "kin",
+      "note": "庄侯卒，其子文侯申继位"
+    },
+    {
+      "source": "zi-chan",
+      "target": "zhao-wu",
+      "type": "peer",
+      "note": "使晋交涉馆舍，赵武认可其辞"
+    },
+    {
+      "source": "zi-qi",
+      "target": "zi-xi",
+      "type": "peer",
+      "note": "共议立惠王，并肩伐吴"
+    },
+    {
+      "source": "zi-qi",
+      "target": "bai-gong-sheng",
+      "type": "rival",
+      "note": "白公胜作乱，杀子期于朝"
+    },
+    {
+      "source": "zi-yu",
+      "target": "ji-chonger",
+      "type": "rival",
+      "note": "城濮交兵，晋文公闻其死"
+    },
+    {
+      "source": "lu-zhuanggong",
+      "target": "ai-jiang",
+      "type": "kin",
+      "note": "哀姜嫁鲁庄公为夫人"
+    },
+    {
+      "source": "jiang-xiaobai",
+      "target": "ai-jiang",
+      "type": "kin",
+      "note": "齐桓公之妹哀姜，事乱后为齐所杀"
+    },
+    {
+      "source": "bai-gong-sheng",
+      "target": "shen-zhu-liang",
+      "type": "rival",
+      "note": "叶公率国人讨平白公之乱"
+    },
+    {
+      "source": "bai-gong-sheng",
+      "target": "xiong-zhen",
+      "type": "kin",
+      "note": "白公胜为昭王异母兄建之子"
+    },
+    {
+      "source": "cao-xuangong",
+      "target": "cao-chenggong",
+      "type": "kin",
+      "note": "宣公之弟负刍继位"
+    },
+    {
+      "source": "cao-chenggong",
+      "target": "cao-wugong",
+      "type": "kin",
+      "note": "成公卒，子武公胜立"
+    },
+    {
+      "source": "cao-pinggong",
+      "target": "cao-daogong",
+      "type": "kin",
+      "note": "平公卒，子悼公午立"
+    },
+    {
+      "source": "cao-wugong",
+      "target": "cao-daogong",
+      "type": "kin",
+      "note": "武公之孙悼公承曹侯位"
+    },
+    {
+      "source": "cao-gonggong",
+      "target": "cao-wengong",
+      "type": "kin",
+      "note": "共公卒，子文公寿立"
+    },
+    {
+      "source": "cao-gonggong",
+      "target": "ji-chonger",
+      "type": "rival",
+      "note": "重耳过曹受辱，后伐曹俘共公"
+    },
+    {
+      "source": "cao-wugong",
+      "target": "cao-pinggong",
+      "type": "kin",
+      "note": "武公卒，子平公须继位"
+    },
+    {
+      "source": "cao-chenggong",
+      "target": "cao-pinggong",
+      "type": "kin",
+      "note": "成公之孙平公继曹侯位"
+    },
+    {
+      "source": "cao-wengong",
+      "target": "cao-xuangong",
+      "type": "kin",
+      "note": "曹文公卒，子彊继立为宣公"
+    },
+    {
+      "source": "zhu-wengong",
+      "target": "ceng-zi",
+      "type": "rival",
+      "note": "邾文公奉宋公命用鄫子祭社"
+    },
+    {
+      "source": "chang-hong",
+      "target": "kong-zi",
+      "type": "mentor",
+      "note": "《左传正义》疏记孔子向苌弘学乐"
+    },
+    {
+      "source": "chang-hong",
+      "target": "zhao-yang",
+      "type": "rival",
+      "note": "周与范氏，赵鞅责周并致苌弘被杀"
+    },
+    {
+      "source": "changdi-qiaoru",
+      "target": "lu-wengong",
+      "type": "rival",
+      "note": "长狄伐鲁，文公命叔孙得臣追击并获侨如"
+    },
+    {
+      "source": "chen-aigong",
+      "target": "chen-chenggong",
+      "type": "kin",
+      "note": "成公午卒，子哀公弱继立"
+    },
+    {
+      "source": "chen-aigong",
+      "target": "chen-huigong",
+      "type": "kin",
+      "note": "惠公吴为哀公之孙，乱后复国"
+    },
+    {
+      "source": "chen-chenggong",
+      "target": "chen-linggong",
+      "type": "kin",
+      "note": "灵公被弑，太子午出奔后继立"
+    },
+    {
+      "source": "mi-lv",
+      "target": "chen-chenggong",
+      "type": "peer",
+      "note": "楚庄王听申叔时之谏，迎午复陈"
+    },
+    {
+      "source": "chen-gonggong",
+      "target": "chen-mugong",
+      "type": "kin",
+      "note": "穆公卒，子朔继为共公"
+    },
+    {
+      "source": "chen-gonggong",
+      "target": "chen-linggong",
+      "type": "kin",
+      "note": "共公卒，子平国继为灵公"
+    },
+    {
+      "source": "chen-huaigong",
+      "target": "chen-huigong",
+      "type": "kin",
+      "note": "惠公卒，子柳继为怀公"
+    },
+    {
+      "source": "chen-huaigong",
+      "target": "chen-mingong",
+      "type": "kin",
+      "note": "怀公卒，其子继立为陈闵公"
+    },
+    {
+      "source": "chen-huigong",
+      "target": "ji-guang",
+      "type": "rival",
+      "note": "惠公在位时公子光攻陈，取胡沈"
+    },
+    {
+      "source": "chen-ligong",
+      "target": "chen-ligong-2",
+      "type": "rival",
+      "note": "史记记跃等请蔡人诱杀佗后立跃"
+    },
+    {
+      "source": "chen-huangong",
+      "target": "chen-ligong-2",
+      "type": "kin",
+      "note": "史记明载陈跃为桓公之子"
+    },
+    {
+      "source": "chen-ligong-2",
+      "target": "chen-zhuanggong",
+      "type": "kin",
+      "note": "史记记跃卒后其弟林继位"
+    },
+    {
+      "source": "chen-linggong",
+      "target": "xia-zhengshu",
+      "type": "rival",
+      "note": "夏征舒伏弩厩门射杀灵公"
+    },
+    {
+      "source": "chen-mingong",
+      "target": "ji-fucha",
+      "type": "rival",
+      "note": "吴王夫差数次伐陈，末期召陈侯"
+    },
+    {
+      "source": "chen-xuangong",
+      "target": "chen-mugong",
+      "type": "kin",
+      "note": "宣公卒，子穆公款立"
+    },
+    {
+      "source": "chen-zhuanggong",
+      "target": "chen-xuangong",
+      "type": "kin",
+      "note": "庄公卒，少弟杵臼继位"
+    },
+    {
+      "source": "chen-huangong",
+      "target": "chen-zhuanggong",
+      "type": "kin",
+      "note": "《史记》称庄公林为桓公子"
+    },
+    {
+      "source": "zi-yu",
+      "target": "cheng-da-xin",
+      "type": "kin",
+      "note": "子玉之子大心，曾劝其听荣黄谏"
+    },
+    {
+      "source": "xiong-shangchen",
+      "target": "cheng-da-xin",
+      "type": "ruler-subject",
+      "note": "楚穆王时大心败麇师于防渚"
+    },
+    {
+      "source": "qi-chunqiu-jinggong",
+      "target": "cui-zhu",
+      "type": "ruler-subject",
+      "note": "崔杼立景公并任其右相"
+    },
+    {
+      "source": "cui-zhu",
+      "target": "qing-feng",
+      "type": "rival",
+      "note": "两人分任左右相，庆封攻崔氏致其亡"
+    },
+    {
+      "source": "song-zhaogong",
+      "target": "dang-yizhu",
+      "type": "ruler-subject",
+      "note": "意诸为宋司城，昭公遇杀时死之"
+    },
+    {
+      "source": "dang-ze",
+      "target": "hua-yuan",
+      "type": "rival",
+      "note": "荡泽杀公子肥，华元返宋使人讨杀"
+    },
+    {
+      "source": "deng-man",
+      "target": "xiong-tong",
+      "type": "kin",
+      "note": "左传明记邓曼为楚武王夫人"
+    },
+    {
+      "source": "deng-qihou",
+      "target": "xiong-zi",
+      "type": "kin",
+      "note": "邓祁侯称楚文王为外甥"
+    },
+    {
+      "source": "cheng-jia",
+      "target": "pan-chong",
+      "type": "peer",
+      "note": "子孔与潘崇同伐群舒"
+    },
+    {
+      "source": "si-chuan",
+      "target": "deng-xi",
+      "type": "rival",
+      "note": "驷歂杀邓析而采用其竹刑"
+    },
+    {
+      "source": "ding-jiang",
+      "target": "wei-dinggong",
+      "type": "kin",
+      "note": "左传称定姜为卫定公夫人"
+    },
+    {
+      "source": "ding-jiang",
+      "target": "wei-xiangong",
+      "type": "kin",
+      "note": "左传注称定姜为卫献公嫡母"
+    },
+    {
+      "source": "xiong-tong",
+      "target": "dou-bo-bi",
+      "type": "ruler-subject",
+      "note": "斗伯比三次向楚武王议伐随与济师"
+    },
+    {
+      "source": "dou-yue-jiao",
+      "target": "xiong-shen",
+      "type": "rival",
+      "note": "皋浒之战越椒率若敖氏攻楚庄王"
+    },
+    {
+      "source": "xiong-qiji",
+      "target": "fei-wu-ji",
+      "type": "ruler-subject",
+      "note": "平王用费无极为太子少师并听其进言"
+    },
+    {
+      "source": "fei-wu-ji",
+      "target": "taizi-jian",
+      "type": "rival",
+      "note": "费无极为少师却谮太子建叛楚"
+    },
+    {
+      "source": "fu-gai",
+      "target": "ji-guang",
+      "type": "rival",
+      "note": "夫概自立为吴王，与阖闾交战失败"
+    },
+    {
+      "source": "zheng-ligong",
+      "target": "fu-xia",
+      "type": "ruler-subject",
+      "note": "傅瑕迎厉公入郑，旋被厉公所杀"
+    },
+    {
+      "source": "gao-qumi",
+      "target": "zheng-zhaogong",
+      "type": "rival",
+      "note": "昭公恶渠弥，渠弥即位后弑之"
+    },
+    {
+      "source": "gongshan-buniu",
+      "target": "yang-huo",
+      "type": "peer",
+      "note": "不狃初劝阳虎勿逐仲梁怀，后参与其谋"
+    },
+    {
+      "source": "gongshan-buniu",
+      "target": "kong-zi",
+      "type": "rival",
+      "note": "不狃率费人袭鲁，孔子命大夫反击"
+    },
+    {
+      "source": "gongsun-duan",
+      "target": "zi-chan",
+      "type": "peer",
+      "note": "子产以邑地求段协政，后两人同居卿位"
+    },
+    {
+      "source": "ying-renhao",
+      "target": "baiyi-bing",
+      "type": "ruler-subject",
+      "note": "秦穆公命白乙率军东出"
+    },
+    {
+      "source": "baiyi-bing",
+      "target": "mengming-shi",
+      "type": "peer",
+      "note": "同率秦军，殽败同获释"
+    },
+    {
+      "source": "wei-xianggong",
+      "target": "beigong-tuo",
+      "type": "ruler-subject",
+      "note": "北宫佗相卫襄公赴楚"
+    },
+    {
+      "source": "beigong-tuo",
+      "target": "zi-pi",
+      "type": "peer",
+      "note": "与郑罕虎同赴澶渊及厥憖之会"
+    },
+    {
+      "source": "wei-linggong",
+      "target": "beigong-xi",
+      "type": "ruler-subject",
+      "note": "灵公归国后与北宫喜盟于彭水"
+    },
+    {
+      "source": "zi-chan",
+      "target": "gongsun-hui",
+      "type": "peer",
+      "note": "子产向公孙挥问诸侯事，并使其拟外交辞令"
+    },
+    {
+      "source": "beigong-tuo",
+      "target": "gongsun-hui",
+      "type": "peer",
+      "note": "北宫文子访郑时，公孙挥以行人身份接待"
+    },
+    {
+      "source": "yu-gong",
+      "target": "gongzhi-qi",
+      "type": "ruler-subject",
+      "note": "宫之奇两次谏虞公勿借道于晋"
+    },
+    {
+      "source": "gongzi-hui",
+      "target": "lu-yingong",
+      "type": "rival",
+      "note": "羽父遣贼弑隐公并拥立桓公"
+    },
+    {
+      "source": "lu-huangong",
+      "target": "gongzi-hui",
+      "type": "ruler-subject",
+      "note": "羽父立桓公，后奉其命赴齐迎女"
+    },
+    {
+      "source": "ji-zheng",
+      "target": "gongzi-lv",
+      "type": "ruler-subject",
+      "note": "公子吕两次谏郑庄公处理共叔段"
+    },
+    {
+      "source": "jin-huigong",
+      "target": "guo-she",
+      "type": "kin",
+      "note": "传注称虢射是晋惠公之舅"
+    },
+    {
+      "source": "li-ke",
+      "target": "guo-she",
+      "type": "peer",
+      "note": "里克率军采桑败狄，虢射任车右并议追击"
+    },
+    {
+      "source": "qi-linggong",
+      "target": "guo-zuo",
+      "type": "ruler-subject",
+      "note": "齐灵公曾复国佐，后又命士华免杀之"
     }
   ],
   "events": [
