@@ -45,7 +45,7 @@
 | [jin-ehou](chunqiu/jin-ehou.md) | 姬郤 | 晋鄂侯 | full |
 | [jin-aihou](chunqiu/jin-aihou.md) | 姬光 | 晋哀侯 | full |
 | [jin-xiaozihou](chunqiu/jin-xiaozihou.md) | 姬小子 | 晋小子侯 | full |
-| [jin-hou-min](chunqiu/jin-hou-min.md) | 姬缗 | 晋侯缗 | full |
+| [jin-hou-min](chunqiu/jin-hou-min.md) | 姬緡 | 晋侯缗 | full |
 | [quwo-wugong](chunqiu/quwo-wugong.md) | 姬稱 | 曲沃武公 | full |
 | [jin-huigong](chunqiu/jin-huigong.md) | 姬夷吾 | 晋惠公 | full |
 | [jin-huaigong](chunqiu/jin-huaigong.md) | 姬圉 | 晋怀公 | full |

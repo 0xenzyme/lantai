@@ -3,11 +3,16 @@
   "name": "公子无诡",
   "display": "公子无诡",
   "birthAccuracy": "unknown",
-  "death": -643,
-  "deathAccuracy": "approx",
-  "deathNote": "史记·齐太公世家：桓公卒，五公子争立，易牙立无诡；宋襄公伐齐，齐人杀无诡。左传·僖公十八年（前642）「齊人殺無虧」，试跑名单取前643，作约年。",
-  "title": "齐公子，易牙所立",
-  "bio": "齐公子无诡，桓公之子。桓公卒，五公子争立，易牙与寺人貂立无诡。宋襄公伐齐，齐人杀无诡以说宋，而立孝公。",
+  "death": -642,
+  "deathAccuracy": "exact",
+  "deathNote": "《春秋左傳正義》卷13鲁僖公十八年传“三月，齐人杀无亏”，此年对应前642；《史记·齐太公世家》作“无诡”，为名的异文。",
+  "title": "齐桓公之子，易牙所立的短暂齐君",
+  "bio": "公子无诡是齐桓公与长卫姬所生的儿子。《史记·齐太公世家》写“无诡”，《左传》写“无亏”，注称武孟是公子无亏。桓公原已把公子昭托付宋襄公，定为太子；易牙得到内宠，又请求立武孟，桓公也答应。管仲死后，五公子皆求继位，桓公末年因此形成互相争立的局面。\n\n鲁僖公十七年冬齐桓公卒后，易牙与寺人貂杀群吏，立无亏。孝公昭出奔宋国。次年春，宋襄公率诸侯伐齐，三月齐人杀无亏。鲁僖公十八年为前642，传文直指其被杀。\n\n《齐太公世家》另记无诡立后三个月死，宋军击败齐国其余四公子之徒后立昭为孝公。现存材料没有记下无诡在这几个月中颁行的政令。",
+  "categories": [
+    "monarch",
+    "vassal"
+  ],
+  "primary": "vassal",
   "polity": [
     "qi"
   ],
@@ -21,7 +26,20 @@
       "lane": "minister"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "gongzi-wugui",
+      "target": "jiang-xiaobai",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "齐桓公与长卫姬之子无诡争位继立"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    }
+  ],
   "events": [
     {
       "id": "qihuangong-wuzi",
@@ -31,15 +49,53 @@
     }
   ],
   "collections": [],
+  "aliases": [
+    "公子无亏",
+    "武孟"
+  ],
+  "experiences": [
+    {
+      "id": "wugui-zhengli",
+      "label": "桓公病时参与五公子争立",
+      "yearAccuracy": "unknown",
+      "note": "《史记》与《左传》均记五公子求立；《左传》桓公允许立武孟，桓公死后易牙与寺人貂立无亏。两书名作无诡、无亏。",
+      "sources": [
+        {
+          "work": "春秋左傳正義",
+          "part": "卷13（僖公十七至十八年傳）",
+          "kind": "classic"
+        },
+        {
+          "work": "史記",
+          "part": "齊太公世家",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "wugui-beisha",
+      "label": "宋襄公伐齐后被齐人杀",
+      "year": -642,
+      "yearAccuracy": "exact",
+      "note": "鲁僖公十八年传记三月齐人杀无亏以悦宋，是受害结局，不记作无诡本人的行动。",
+      "sources": [
+        {
+          "work": "春秋左傳正義",
+          "part": "卷13（僖公十七至十八年傳）",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
-      "work": "史记",
-      "part": "齐太公世家",
+      "work": "春秋左傳正義",
+      "part": "卷13（僖公十七至十八年傳）",
       "kind": "classic"
     },
     {
-      "work": "春秋左传",
-      "part": "僖公十八年",
+      "work": "史記",
+      "part": "齊太公世家",
       "kind": "classic"
     }
   ]
