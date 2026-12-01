@@ -17,6 +17,7 @@ import { checkPeopleBatch } from '../pipeline/people-production';
 import { readRawPassage, searchRawBook } from '../pipeline/source-search';
 import type { ContentEvidence } from '../pipeline/content-batch';
 import type { RegistryPerson } from '../pipeline/types';
+import type { Relation } from '../src/types';
 
 // 合成的原典与夹具只测试机制，不表达史实。
 const root = mkdtempSync(join(tmpdir(), 'lantai-people-batch-tools-'));
@@ -107,7 +108,7 @@ test('体检看板按分类词表回退主分类，并标出已升级人物', ()
   assert.ok(tang.overall.upgradedCount > 0 && tang.overall.upgradedCount < tang.totalPeople);
 });
 
-test('批次工作目录：自检拦住坏摘录，审核绑定内容指纹，关系只合并已通过审核的提案', () => {
+test('批次工作目录：自检拦住坏摘录，审核绑定内容指纹，关系变更只应用已通过审核的提案', () => {
   const data = loadPipeline(join(root, 'pipeline'));
   const qin = data.topics.find((topic) => topic.meta.id === 'qin')!;
   const [id, otherId] = qin.people
@@ -120,6 +121,14 @@ test('批次工作目录：自检拦住坏摘录，审核绑定内容指纹，�
   const init = initBatch(root, { id: batchId, description: '合成测试批次', author: 'fixture-writer', ids: [id] });
   assert.deepEqual(init.ids, [id]);
   assert.equal(readFileSync(join(directory, 'items', `${id}.md`), 'utf8'), canonical, '草稿从正式原文起步');
+
+  const topicPath = join(root, 'pipeline/topics/qin/topic.json');
+  const topic = JSON.parse(readFileSync(topicPath, 'utf8'));
+  const thirdId = qin.people.map((person) => person.id).find((personId) => personId !== id && personId !== otherId)!;
+  const reversedEdge = { source: otherId, target: id, type: 'ruler-subject', since: -232, note: '待纠正方向' };
+  const removableEdge = { source: id, target: thirdId, type: 'ruler-subject', note: '无依据旧边' };
+  topic.relations.push(reversedEdge, removableEdge);
+  writeFileSync(topicPath, JSON.stringify(topic));
 
   const parsed = parsePersonMarkdown(canonical, data.personPaths.get(id)!).person!;
   const draft: RegistryPerson = {
@@ -158,6 +167,22 @@ test('批次工作目录：自检拦住坏摘录，审核绑定内容指纹，�
     evidence: [{ id: 'e1', work: '測試書', locator: '卷一', excerpt }],
     claims: [{ text: '全部字段依据合成原典。', fields: facts, sourceIds: ['e1'] }],
     relations: [{ topic: 'qin', source: id, target: otherId, type: 'peer', note: '同朝为官，合成测试' }],
+    relationChanges: [
+      {
+        operation: 'replace',
+        topic: 'qin',
+        before: reversedEdge,
+        after: {
+          topic: 'qin',
+          source: id,
+          target: otherId,
+          type: 'ruler-subject',
+          since: -232,
+          note: '方向已校正',
+        },
+      },
+      { operation: 'remove', topic: 'qin', before: removableEdge },
+    ],
   });
   writeFileSync(sidecarPath, JSON.stringify(sidecar('不在原典的句子')));
   const failed = checkItem(root, batchId, id);
@@ -174,6 +199,14 @@ test('批次工作目录：自检拦住坏摘录，审核绑定内容指纹，�
   const passed = checkItem(root, batchId, id);
   assert.equal(passed.ok, true, passed.problems.join('; '));
   assert.equal(passed.evidence[0].status, 'ok');
+
+  const validSidecar = sidecar('測試人者……年七十。');
+  writeFileSync(sidecarPath, JSON.stringify({ ...validSidecar, relationChanges: [] }));
+  const emptyChangesHash = checkItem(root, batchId, id).hash;
+  writeFileSync(sidecarPath, JSON.stringify({ ...validSidecar, relationChanges: undefined }));
+  assert.equal(checkItem(root, batchId, id).hash, emptyChangesHash, '没有关系边变更时沿用旧指纹，避免让既有审核失效');
+  writeFileSync(sidecarPath, JSON.stringify(validSidecar));
+  assert.equal(checkItem(root, batchId, id).hash, passed.hash, '非空关系变更仍绑定审核指纹');
 
   assert.equal(assembleBatch(root, batchId).items[id].state, 'awaiting-review', '没有审核结论就不进 batch.json');
   const reviewPath = join(directory, 'reviews', `${id}.json`);
@@ -198,16 +231,104 @@ test('批次工作目录：自检拦住坏摘录，审核绑定内容指纹，�
   const checked = checkPeopleBatch(batch, root);
   assert.equal(checked.items[0].state, 'ready', checked.items[0].reasons.join('; '));
 
-  const topicPath = join(root, 'pipeline/topics/qin/topic.json');
   const before = JSON.parse(readFileSync(topicPath, 'utf8')).relations.length;
-  assert.equal(mergeRelations(root, batchId, false)[0].state, 'added', '默认只预演');
+  const preview = mergeRelations(root, batchId, false);
+  assert.equal(preview[0].state, 'added', '默认只预演新增关系');
+  assert.equal(preview.find((item) => item.state === 'changed')?.state, 'changed', '预演方向修订');
+  assert.equal(preview.find((item) => item.state === 'removed')?.state, 'removed', '预演删除关系');
   assert.equal(JSON.parse(readFileSync(topicPath, 'utf8')).relations.length, before);
-  assert.equal(mergeRelations(root, batchId, true)[0].state, 'added');
-  const merged = JSON.parse(readFileSync(topicPath, 'utf8')).relations;
-  assert.equal(merged.length, before + 1);
-  assert.equal(merged[merged.length - 1].note, '同朝为官，合成测试');
-  assert.equal(mergeRelations(root, batchId, true)[0].state, 'exists', '重跑不重复写入');
-  assert.equal(JSON.parse(readFileSync(topicPath, 'utf8')).relations.length, before + 1);
+
+  const topicSnapshot = readFileSync(topicPath, 'utf8');
+  const staleTopic = JSON.parse(topicSnapshot);
+  const staleEdge = staleTopic.relations.find(
+    (relation: Relation) => relation.source === otherId && relation.target === id && relation.type === 'ruler-subject',
+  );
+  staleEdge.note = '并发修改';
+  writeFileSync(topicPath, JSON.stringify(staleTopic));
+  const stale = mergeRelations(root, batchId, false);
+  assert.equal(
+    stale.find((item) => item.kind === 'change' && item.change.operation === 'replace')?.state,
+    'rejected',
+    'before 已不匹配时不覆盖并发修改',
+  );
+  assert.equal(
+    JSON.parse(readFileSync(topicPath, 'utf8')).relations.find(
+      (relation: Relation) =>
+        relation.source === otherId && relation.target === id && relation.type === 'ruler-subject',
+    ).note,
+    '并发修改',
+  );
+  writeFileSync(topicPath, topicSnapshot);
+
+  batch.items[0].review.decision = 'needs-revision';
+  writeFileSync(join(directory, 'batch.json'), JSON.stringify(batch));
+  const denied = mergeRelations(root, batchId, true);
+  assert.ok(
+    denied.every((item) => item.state === 'rejected'),
+    '未通过人物的关系操作全部拒绝',
+  );
+  assert.equal(JSON.parse(readFileSync(topicPath, 'utf8')).relations.length, before);
+
+  batch.items[0].review.decision = 'pass';
+  writeFileSync(join(directory, 'batch.json'), JSON.stringify(batch));
+  const applied = mergeRelations(root, batchId, true);
+  assert.equal(applied[0].state, 'added');
+  assert.equal(applied.find((item) => item.state === 'changed')?.state, 'changed');
+  assert.equal(applied.find((item) => item.state === 'removed')?.state, 'removed');
+  const merged: Relation[] = JSON.parse(readFileSync(topicPath, 'utf8')).relations;
+  assert.equal(merged.length, before, '新增一条并删除一条，替换边不改变数量');
+  assert.ok(
+    merged.some(
+      (relation) =>
+        relation.source === id &&
+        relation.target === otherId &&
+        relation.since === -232 &&
+        relation.note === '方向已校正',
+    ),
+  );
+  const correctedEdge = merged.find(
+    (relation) => relation.source === id && relation.target === otherId && relation.type === 'ruler-subject',
+  );
+  assert.ok(correctedEdge);
+  assert.equal(Object.hasOwn(correctedEdge, 'topic'), false, 'topic 只用于路由，不能写入 topic.json 关系');
+  assert.ok(
+    !merged.some(
+      (relation) => relation.source === otherId && relation.target === id && relation.type === 'ruler-subject',
+    ),
+  );
+  assert.ok(
+    !merged.some(
+      (relation) => relation.source === id && relation.target === thirdId && relation.type === 'ruler-subject',
+    ),
+  );
+  const appliedTopic = readFileSync(topicPath, 'utf8');
+  const mismatchedTopic = JSON.parse(appliedTopic);
+  const targetEdge = mismatchedTopic.relations.find(
+    (relation: Relation) => relation.source === id && relation.target === otherId && relation.type === 'ruler-subject',
+  );
+  targetEdge.since = -231;
+  writeFileSync(topicPath, JSON.stringify(mismatchedTopic));
+  const metadataMismatch = mergeRelations(root, batchId, true);
+  assert.equal(
+    metadataMismatch.find((item) => item.kind === 'change' && item.change.operation === 'replace')?.state,
+    'rejected',
+    '目标边 note 相同但 since 不同，不能视为已完成',
+  );
+  assert.equal(
+    JSON.parse(readFileSync(topicPath, 'utf8')).relations.find(
+      (relation: Relation) =>
+        relation.source === id && relation.target === otherId && relation.type === 'ruler-subject',
+    ).since,
+    -231,
+    '检测到年代不一致时保留当前数据',
+  );
+  writeFileSync(topicPath, appliedTopic);
+
+  const rerun = mergeRelations(root, batchId, true);
+  assert.equal(rerun[0].state, 'exists', '新增关系可幂等重跑');
+  assert.equal(rerun.find((item) => item.kind === 'change' && item.change.operation === 'replace')?.state, 'unchanged');
+  assert.equal(rerun.find((item) => item.kind === 'change' && item.change.operation === 'remove')?.state, 'unchanged');
+  assert.equal(JSON.parse(readFileSync(topicPath, 'utf8')).relations.length, before);
 });
 
 test('自检只对本条目造成的全局错误负责，仓库其他文件的错误单独列出', () => {
@@ -332,7 +453,7 @@ test('升档批自检要求写齐经历和关系，核心人物要求更高；�
   assert.match(completeness(checkItem(root, batchId, id)).join('\n'), /核心人物至少 3 条 experiences，现在是 2/);
 });
 
-test('升档批里草稿与正式文件相同、但缺少规范期望的内容，不算可送审的升档', () => {
+test('已完整的人物也不能把未变化的原稿当成升档候选', () => {
   const data = loadPipeline(join(root, 'pipeline'));
   const qin = data.topics.find((topic) => topic.meta.id === 'qin')!;
   const [id, otherId] = qin.people
@@ -389,10 +510,14 @@ test('升档批里草稿与正式文件相同、但缺少规范期望的内容�
     }),
   );
   // 草稿就是正式原文，init 已经放好，不再改动。
-  // 完整度配额按内容工作流只作提示；但零改动的草稿本身不构成可送审的升档提案。
+  // 零改动的草稿本身不构成可送审的升档提案；本人物已满足完整度提示，不应伪报缺项。
   const result = checkItem(root, batchId, id);
   assert.equal(result.unchanged, true, '零改动草稿保持「与正式文件相同」终态');
   assert.equal(result.ok, false);
-  assert.match(result.hints.join('\n'), /\[COMPLETENESS\].*experiences/);
+  assert.equal(
+    result.hints.some((hint) => hint.startsWith('[COMPLETENESS]')),
+    false,
+  );
   assert.match(result.problems.join('\n'), /^$/, result.problems.join('; '));
+  assert.equal(assembleBatch(root, batchId).items[id].state, 'unchanged');
 });

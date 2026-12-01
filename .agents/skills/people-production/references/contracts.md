@@ -62,11 +62,11 @@ preflight 的 checksPassed 仅指机器检查，admissionGranted 始终为 false
 | --- | --- | --- |
 | `scope.json` | `people:batch:init` | 范围说明、起草者标识、人物 id 列表。init 之后不再变。 |
 | `items/<id>.md` | 起草者 | 候选的目标原文，人物 Markdown，格式与 `content/_template.md` 一致。init 先放下正式原文作起点。 |
-| `items/<id>.json` | 起草者 | `admission`、`evidence`、`claims`、`relations`、`relationFixes`、`changes`。 |
+| `items/<id>.json` | 起草者 | `admission`、`evidence`、`claims`、`relations`、`relationFixes`、`relationChanges`、`changes`。 |
 | `reviews/<id>.json` | 独立审核者 | `reviewer`、`decision`、`reason`、`proposalHash`、`problems`。 |
 | `batch.json` | `people:batch:assemble` | 权威批次。只收录带审核结论的候选；未通过的结论一并留档。 |
 | `assembled.json` | 同上 | 每个人的状态与内容指纹。 |
-| `relations.proposed.json` | 同上 | 已通过审核的关系提案与关系 note 修订。 |
+| `relations.proposed.json` | 同上 | 已通过审核的关系提案、note 修订与关系边修订。 |
 | `relations.applied.json` | `people:batch:relations` | 关系合并结果。 |
 
 `items/<id>.json` 的形状：
@@ -85,14 +85,26 @@ preflight 的 checksPassed 仅指机器检查，admissionGranted 始终为 false
     { "topic": "tang", "source": "yao-chong", "target": "song-jing", "type": "peer", "note": "开元初相继为相，史称姚宋" }
   ],
   "relationFixes": [],
+  "relationChanges": [],
   "changes": ["勘误批逐条记录：原文 → 改后，依据 e1"]
+}
+```
+
+`relationChanges` 用于修改方向、类型或删除缺少依据的既有关系。`replace` 必须同时提供当前 `before` 边和目标 `after` 边；`remove` 提供要删除的 `before` 边。两边可带 `since`；`before` 的端点、类型、note、`since` 必须与当前 `topic.json` 一致，否则工具会拒绝应用。每项关系变更均随人物候选审核，并绑定内容指纹。
+
+```json
+{
+  "operation": "replace",
+  "topic": "chunqiu",
+  "before": { "source": "student-id", "target": "teacher-id", "type": "peer", "note": "旧边说明" },
+  "after": { "source": "teacher-id", "target": "student-id", "type": "mentor", "note": "据原典记师承" }
 }
 ```
 
 - `claims[].fields` 覆盖全部已维护的事实字段。每条顶层 `sources[]` 至少对应一条同 `work` 的 evidence，且 evidence 的 `locator` 包含该条的 `part`。
 - `excerpt` 是 `raw/` 原典的逐字摘录，保留繁体；不相邻的句子用「……」连接。`people:batch:check` 会逐条核对它是否出现在该书正文里。
 - 关系方向：`ruler-subject` 的 source 是君，target 是臣；`mentor` 的 source 是师，target 是弟子；`kin`、`peer`、`rival` 不分方向。`topic` 必须同时收录两端。
-- 审核结论绑定内容指纹（目标原文、理由、摘录、claim、关系提案的摘要）。起草者改动草稿后旧审核失效，须重新审核。
+- 审核结论绑定内容指纹（目标原文、理由、摘录、claim、新关系、note 修订及关系边修订的摘要）。起草者改动草稿后旧审核失效，须重新审核。
 - 升档批（`scope.json` 的 `mode` 为 `upgrade`）的自检另查完整度：核心人物至少 3 条 `experiences`，其他人物至少 2 条；已有关系加本次新提的关系合计至少 2 条。不满足时输出 `[COMPLETENESS]` 问题，不能送审。
 
 ## 关系候选报告

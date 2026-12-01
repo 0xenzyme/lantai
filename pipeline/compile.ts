@@ -408,8 +408,24 @@ export function compilePeopleSearch(data: PipelineData, topics: Topic[]): Search
 }
 
 /**
+ * 去重首包瘦索引里的别称与标签：与正名、显示名或专题名相同的条目不再重复写入，
+ * 检索端已把 name、display、topicTitle 一并纳入关键词比对。
+ */
+function uniqueNames(values: string[], redundant: Array<string | undefined>): string[] {
+  const seen = new Set(redundant.filter((value): value is string => Boolean(value)));
+  const kept: string[] = [];
+  for (const value of values) {
+    if (!value || seen.has(value)) continue;
+    seen.add(value);
+    kept.push(value);
+  }
+  return kept;
+}
+
+/**
  * 年表首包人物瘦索引：保留检索、深链、生卒显示和人物卡身份字段，去掉 bio。
  * 同一个人跨专题出现时只保留首次出现，与年表 personById 的既有口径一致。
+ * 姓名、别称、标签与专题名重复时只保留一份，余下由检索与卡片回落到 name 或 topicTitle。
  */
 export function compileTimelinePeopleIndex(data: PipelineData, topics: Topic[]): TimelinePersonRecord[] {
   const seen = new Set<string>();
@@ -428,9 +444,15 @@ export function compileTimelinePeopleIndex(data: PipelineData, topics: Topic[]):
         topicId: topic.meta.id,
         topicTitle: topic.meta.title,
       };
-      if (registry?.aliases?.length) row.aliases = registry.aliases;
-      if (person.tags && person.tags.length > 0) row.tags = person.tags;
-      if (person.gender) row.gender = person.gender;
+      if (registry?.aliases?.length) {
+        const aliases = uniqueNames(registry.aliases, [person.name, person.display, topic.meta.title]);
+        if (aliases.length > 0) row.aliases = aliases;
+      }
+      if (person.tags && person.tags.length > 0) {
+        const tags = uniqueNames(person.tags, [person.name, person.display, topic.meta.title]);
+        if (tags.length > 0) row.tags = tags;
+      }
+      if (person.gender && person.gender !== 'unknown') row.gender = person.gender;
       if (person.birth !== undefined) row.birth = person.birth;
       if (person.death !== undefined) row.death = person.death;
       rows.push(row);
@@ -466,7 +488,10 @@ export function compileTimelineEventIndex(events: EventRecord[]): TimelineEventR
       catalogs,
     };
     if (event.endYear !== undefined) row.endYear = event.endYear;
-    if (event.aliases && event.aliases.length > 0) row.aliases = event.aliases;
+    if (event.aliases && event.aliases.length > 0) {
+      const aliases = uniqueNames(event.aliases, [event.name, event.display]);
+      if (aliases.length > 0) row.aliases = aliases;
+    }
     rows.push(row);
   }
   return rows.sort(

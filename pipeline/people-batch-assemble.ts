@@ -32,7 +32,7 @@ import type { PipelineData } from './types';
  *     check/<id>.json            单人自检用的临时批次，check 生成
  *     batch.json                 组装后的权威批次，assemble 生成
  *     assembled.json             每人当前状态与内容指纹
- *     relations.proposed.json    已通过审核的关系提案与关系 note 修订
+ *     relations.proposed.json    已通过审核的关系提案、note 修订与边修订
  */
 
 const repoRoot = resolve(dirname(fileURLToPath(import.meta.url)), '..');
@@ -45,6 +45,23 @@ export interface RelationProposal {
   note: string;
 }
 
+export interface RelationEdgeProposal {
+  source: string;
+  target: string;
+  type: string;
+  since?: number;
+  note: string;
+}
+
+export interface ExistingRelationProposal extends RelationEdgeProposal {
+  topic: string;
+}
+
+/** 修订或删除既有关系边；before 精确绑定原边，避免覆盖并发修改。 */
+export type RelationChangeProposal =
+  | { operation: 'replace'; topic: string; before: RelationEdgeProposal; after: RelationEdgeProposal }
+  | { operation: 'remove'; topic: string; before: RelationEdgeProposal };
+
 export interface ItemSidecar {
   id: string;
   admission: string;
@@ -54,10 +71,12 @@ export interface ItemSidecar {
   relations?: RelationProposal[];
   /** 修订 topic.json 里已有关系边的 note，按 topic、端点、type 定位。 */
   relationFixes?: RelationProposal[];
+  /** 修订或删除既有关系边；用于纠正方向、类型或移除无依据的边。 */
+  relationChanges?: RelationChangeProposal[];
   /** 勘误批逐条记录改了什么；升档批可省略。 */
   changes?: string[];
   /** init 写入的参考信息：与本人在各专题里已有的关系边。不属于候选内容，不参与内容指纹。 */
-  existingRelations?: RelationProposal[];
+  existingRelations?: ExistingRelationProposal[];
 }
 
 interface Scope {
@@ -127,6 +146,7 @@ export function readSidecar(root: string, batchId: string, id: string): ItemSide
 /** 审核结论绑定这份指纹：目标原文、理由、摘录、claim、关系提案任一改动，旧审核即失效。 */
 function itemHash(proposal: ContentCandidate['proposal'], sidecar: ItemSidecar): string {
   const { id, after, admission, evidence, claims } = proposal;
+  const relationChanges = sidecar.relationChanges ?? [];
   const payload = JSON.stringify({
     id,
     after,
@@ -135,6 +155,7 @@ function itemHash(proposal: ContentCandidate['proposal'], sidecar: ItemSidecar):
     claims,
     relations: sidecar.relations ?? [],
     relationFixes: sidecar.relationFixes ?? [],
+    ...(relationChanges.length ? { relationChanges } : {}),
   });
   return createHash('sha256').update(payload).digest('hex').slice(0, 16);
 }
@@ -150,6 +171,41 @@ function relationProblems(label: string, relations: RelationProposal[] | undefin
   );
 }
 
+function isRecord(value: unknown): value is Record<string, unknown> {
+  return typeof value === 'object' && value !== null && !Array.isArray(value);
+}
+
+function isRelationEdgeProposal(value: unknown, requireNote: boolean): value is RelationEdgeProposal {
+  if (!isRecord(value)) return false;
+  return (
+    typeof value.source === 'string' &&
+    Boolean(value.source.trim()) &&
+    typeof value.target === 'string' &&
+    Boolean(value.target.trim()) &&
+    typeof value.type === 'string' &&
+    Boolean(value.type.trim()) &&
+    (value.since === undefined || (typeof value.since === 'number' && Number.isInteger(value.since))) &&
+    typeof value.note === 'string' &&
+    (!requireNote || Boolean(value.note.trim()))
+  );
+}
+
+function relationChangeProblems(changes: unknown): string[] {
+  if (changes === undefined) return [];
+  if (!Array.isArray(changes)) return ['relationChanges 必须是数组'];
+  return changes.flatMap((change, index) => {
+    if (!isRecord(change) || typeof change.topic !== 'string' || !change.topic.trim()) {
+      return [`relationChanges[${index}] 必须包含非空 topic`];
+    }
+    if (!isRelationEdgeProposal(change.before, false)) {
+      return [`relationChanges[${index}].before 必须包含 source、target、type、note`];
+    }
+    if (change.operation === 'remove') return [];
+    if (change.operation === 'replace' && isRelationEdgeProposal(change.after, true)) return [];
+    return [`relationChanges[${index}] 必须是有效的 replace 或 remove 操作`];
+  });
+}
+
 function sidecarProblems(sidecar: ItemSidecar | null, id: string): string[] {
   if (!sidecar) return [`缺少 items/${id}.json`];
   const problems: string[] = [];
@@ -160,6 +216,7 @@ function sidecarProblems(sidecar: ItemSidecar | null, id: string): string[] {
   if (!Array.isArray(sidecar.claims) || !sidecar.claims.length) problems.push('claims 至少一条');
   problems.push(...relationProblems('relations', sidecar.relations));
   problems.push(...relationProblems('relationFixes', sidecar.relationFixes));
+  problems.push(...relationChangeProblems(sidecar.relationChanges));
   return problems;
 }
 
@@ -326,6 +383,7 @@ export function assembleBatch(root: string, batchId: string): AssembleReport {
   const items: ContentCandidate[] = [];
   const relations: Array<RelationProposal & { by: string }> = [];
   const fixes: Array<RelationProposal & { by: string }> = [];
+  const changes: Array<RelationChangeProposal & { by: string }> = [];
   for (const id of scope.ids) {
     const built = buildItem(data, root, scope, id);
     if (built.problems.length) {
@@ -365,10 +423,11 @@ export function assembleBatch(root: string, batchId: string): AssembleReport {
     if (review.decision !== 'pass') continue;
     relations.push(...(built.sidecar?.relations ?? []).map((relation) => ({ ...relation, by: id })));
     fixes.push(...(built.sidecar?.relationFixes ?? []).map((relation) => ({ ...relation, by: id })));
+    changes.push(...(built.sidecar?.relationChanges ?? []).map((change) => ({ ...change, by: id })));
   }
   atomicJson(root, previousPath, singleBatch(scope, items));
   atomicJson(root, batchDir(batchId, 'assembled.json'), report);
-  atomicJson(root, batchDir(batchId, 'relations.proposed.json'), { relations, fixes });
+  atomicJson(root, batchDir(batchId, 'relations.proposed.json'), { relations, fixes, changes });
   return report;
 }
 
@@ -435,6 +494,7 @@ export function initBatch(root: string, options: InitOptions): BatchInit {
               source: relation.source,
               target: relation.target,
               type: relation.type,
+              since: relation.since,
               note: relation.note ?? '',
             })),
         );
@@ -445,6 +505,7 @@ export function initBatch(root: string, options: InitOptions): BatchInit {
         claims: [],
         relations: [],
         relationFixes: [],
+        relationChanges: [],
         changes: [],
         existingRelations,
       } satisfies ItemSidecar & { existingRelations: unknown });
