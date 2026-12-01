@@ -77,7 +77,7 @@
 | [xiong-mi](chunqiu/xiong-mi.md) | 熊眴 | 楚蚡冒 | full |
 | [xiong-tong](chunqiu/xiong-tong.md) | 熊通 | 楚武王 | full |
 | [xiong-zi](chunqiu/xiong-zi.md) | 熊赀 | 楚文王 | full |
-| [xiong-xia](chunqiu/xiong-xia.md) | 熊瑕 | 楚堵敖 | full |
+| [xiong-xia](chunqiu/xiong-xia.md) | 熊艰 | 楚堵敖 | full |
 | [xiong-shangchen](chunqiu/xiong-shangchen.md) | 熊商臣 | 楚穆王 | full |
 | [xiong-shen](chunqiu/xiong-shen.md) | 熊审 | 楚共王 | full |
 | [xiong-zhao](chunqiu/xiong-zhao.md) | 熊招 | 楚康王 | full |

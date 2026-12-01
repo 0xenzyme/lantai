@@ -396,8 +396,7 @@
     },
     {
       "id": "xiong-xia",
-      "lane": "lord",
-      "title": "在位三年，为公子羆所弑"
+      "lane": "lord"
     },
     {
       "id": "xiong-shangchen",
@@ -411,8 +410,7 @@
     },
     {
       "id": "xiong-zhao",
-      "lane": "lord",
-      "title": "在位十五年，宠四公子致乱"
+      "lane": "lord"
     },
     {
       "id": "xiong-yuan",
@@ -5403,6 +5401,66 @@
       "target": "xu-chen",
       "type": "peer",
       "note": "二人受晋襄公节制，共同率晋军攻卫"
+    },
+    {
+      "source": "chen-linggong",
+      "target": "xie-ye",
+      "type": "ruler-subject",
+      "note": "泄冶谏陈灵公，灵公不禁二臣杀之"
+    },
+    {
+      "source": "xie-ye",
+      "target": "yi-xingfu",
+      "type": "rival",
+      "note": "仪行父请杀进谏的泄冶"
+    },
+    {
+      "source": "xiong-zhao",
+      "target": "xiong-yuan",
+      "type": "kin",
+      "note": "楚康王之子，康王葬后即位为郏敖"
+    },
+    {
+      "source": "xiong-yuan",
+      "target": "xiong-wei",
+      "type": "rival",
+      "note": "令尹公子围入问疾，杀郏敖后自立为楚灵王"
+    },
+    {
+      "source": "xiong-zhao",
+      "target": "zi-nan",
+      "type": "ruler-subject",
+      "note": "子南任楚令尹，楚康王因观起受宠追究而杀之"
+    },
+    {
+      "source": "qin-kanggong",
+      "target": "xiqi-shu",
+      "type": "ruler-subject",
+      "note": "秦康公命西乞术赴鲁聘问并告拟伐晋"
+    },
+    {
+      "source": "mengming-shi",
+      "target": "xiqi-shu",
+      "type": "peer",
+      "note": "两人同受秦穆公命东进，殽败后同被俘并获释"
+    },
+    {
+      "source": "baiyi-bing",
+      "target": "xiqi-shu",
+      "type": "peer",
+      "note": "同为殽之战秦军三帅之一，被俘后同获释"
+    },
+    {
+      "source": "jin-xianggong",
+      "target": "xu-chen",
+      "type": "ruler-subject",
+      "note": "晋襄公因胥臣荐郤缺，以先茅县赏他"
+    },
+    {
+      "source": "xu-daogong",
+      "target": "xu-yuanggong",
+      "type": "kin",
+      "note": "《世族谱》称许元公成为许悼公之孙"
     }
   ],
   "events": [
