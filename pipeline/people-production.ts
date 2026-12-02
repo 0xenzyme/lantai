@@ -34,7 +34,7 @@ export type { AdmissionItem, ApplyResult, PublishCheckResult };
 
 const repoRoot = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 
-/** 已维护事实字段都需要 claim 依据映射；display 是展示短名，profile 是结构性标记，均不要求独立史实 claim。 */
+/** 新人物的非空事实字段、以及修订中实际变动的事实字段，都需要 claim；display 和 profile 不要求独立史实依据。 */
 const PERSON_CLAIM_FACTS = [
   'name',
   'gender',
@@ -54,7 +54,7 @@ const PERSON_CLAIM_FACTS = [
   'works',
   'experiences',
   'bio',
-];
+] as const;
 
 interface PersonPlan {
   person: RegistryPerson;
@@ -71,18 +71,26 @@ function canonicalPersonPath(topicId: string, id: string): string {
   return `content/${topicId}/${id}.md`;
 }
 
-function personEvidenceProblems(candidate: ContentCandidate, person: RegistryPerson): string[] {
+function personEvidenceProblems(
+  candidate: ContentCandidate,
+  person: RegistryPerson,
+  before?: RegistryPerson,
+): string[] {
   const p = candidate.proposal;
   const problems: string[] = [];
   for (const field of PERSON_CLAIM_FACTS) {
+    const changed = before === undefined || !isDeepStrictEqual(person[field], before[field]);
     if (
-      person[field as keyof RegistryPerson] !== undefined &&
+      changed &&
+      (before !== undefined || person[field] !== undefined) &&
       !p.claims.some((claim) => claim.fields.includes(field))
     ) {
       problems.push(`[CLAIM] 缺少 ${field} 的依据映射`);
     }
   }
-  for (const source of person.sources ?? []) {
+
+  const sourcesChanged = before === undefined || !isDeepStrictEqual(person.sources, before.sources);
+  for (const source of sourcesChanged ? (person.sources ?? []) : []) {
     if (!p.evidence.some((e) => e.work === source.work && (!source.part || e.locator.includes(source.part)))) {
       problems.push(`[EVIDENCE] 缺少 ${source.work} ${source.part ?? ''} 的定位与必要摘录`);
     }
@@ -138,12 +146,14 @@ function buildPlan(data: PipelineData, candidate: ContentCandidate): { plan?: Pe
   const parsed = parsePersonMarkdown(p.after, path);
   problems.push(...parsed.messages.filter((m) => m.level === 'error').map((m) => m.message));
   const person = parsed.person;
+  let original: RegistryPerson | undefined;
   if (problems.length === 0 && !person) problems.push('[PARSE] 不能解析候选');
 
   if (person && topicId) {
     if (p.operation === 'revise') {
       const before = parsePersonMarkdown(p.before!, path);
       if (before.messages.some((m) => m.level === 'error')) problems.push('[BASE] before 必须是可解析且格式正确的原文');
+      else original = before.person;
     }
     if (lane) {
       const topic = data.topics.find((t) => t.meta.id === topicId)!;
@@ -153,7 +163,7 @@ function buildPlan(data: PipelineData, candidate: ContentCandidate): { plan?: Pe
     const polityIds = new Set(data.polities.map((v) => v.id));
     const linted = lintRegistryPerson(person, categoryIds, polityIds, path);
     problems.push(...linted.filter((m) => m.level === 'error').map((m) => m.message));
-    problems.push(...personEvidenceProblems(candidate, person));
+    problems.push(...personEvidenceProblems(candidate, person, original));
   }
   if (problems.length > 0 || !person || !topicId) return { problems };
   return { plan: { person, topicId, lane, consumeCandidate }, problems };

@@ -24,7 +24,7 @@ metadata:
    勘误批将 `--mode` 设为 `errata`。
 2. 对每位人物使用 `npm run sources:search` 检索并整读本地 `raw/` 原典本传，只编辑该人物专属的两个文件：
    - `workspace/content/raw/<batch-id>/items/<id>.md`：目标人物 Markdown，格式与 `npm run people:format` 输出一致。
-   - `workspace/content/raw/<batch-id>/items/<id>.json`：填写 `admission`、保留繁体原文的 `evidence`、覆盖全部已维护事实字段的 `claims`，以及带 `note` 的 `relations` / `relationFixes`。
+   - `workspace/content/raw/<batch-id>/items/<id>.json`：填写 `admission`、保留繁体原文的 `evidence`、为本次新增或改动的事实字段写 `claims`，以及带 `note` 的 `relations` / `relationFixes`。
 3. 对每位人物运行单人自检，修复可确定的问题，直至输出 `可以送审 <id> 指纹 <proposalHash>`（或记录具体待补证原因）：
    ```bash
    npm run people:batch:check -- --id <batch-id> --person <id>
@@ -74,7 +74,7 @@ metadata:
    - **禁止自拟题名**：若原典仅泛称「上疏论事」「有奏议若干卷」而无明确书名或篇名，必须省略 `works`，不得臆造《某某奏议》《某某军律》等名称。
 5. **证据（Evidence）与 claim**：
    - 每条 evidence 是原典的逐字摘录，保留原典的繁体用字；`locator` 写卷篇，并包含对应 `sources[].part`。不相邻的句子用「……」连接。
-   - `bio` 每一段里的硬事实及全部已维护顶层事实字段都要在 `claims` 里列出，并指向支撑它的 evidence。只写「据本传」不算映射。
+   - `bio` 每一段新增的硬事实都要在 `claims` 里列出，并指向支撑它的逐字 evidence。新建人物的非空事实字段都要有 claim；修订人物只对本次改动的事实字段要求 claim，只有改动 `sources` 时才重新要求完整书目证据。只写「据本传」不算映射。
 
 ## 生产辅助工具链
 

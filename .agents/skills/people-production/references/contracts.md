@@ -37,7 +37,7 @@ interface Review {
 
 `revise` 只接受已登记的 Markdown 人物（brief 升 full、生卒校订、补 categories/title/tags/bio/works/experiences 等）。legacy registry JSON 里的 44 人不在本工具范围内，保持原规则手工维护。当维护 `experiences` 并声明 `event: <event-id>` 时，必须遵循继承约束：不得填写 `year`、`endYear`、`place`，且 `yearAccuracy` 必须为 `"unknown"`；同时被引用的事件中必须在 `people` 或 `commanders` 包含该人物。
 
-所有已维护事实字段都需要 claim 映射：name、gender、polity、categories、primary、birth/birthAccuracy/birthNote、death/deathAccuracy/deathNote、title、tags、aliases、sources、works、experiences、bio。display 是展示短名，profile 是结构性标记，均不要求独立史实 claim。sources 每条都要能匹配 evidence 的书名与卷篇定位。省略的可选字段无需补写；不造事实填满可选字段。
+新人物的所有非空事实字段都需要 claim 映射：name、gender、polity、categories、primary、birth/birthAccuracy/birthNote、death/deathAccuracy/deathNote、title、tags、aliases、sources、works、experiences、bio。修订人物只需为本次实际改变的事实字段写 claim；bio 每段新增的硬事实仍须逐项指向支撑它的 evidence。display 是展示短名，profile 是结构性标记，均不要求独立史实 claim。修订中的 sources 未变时不重新提交旧书目证据；sources 改动时，after 中每条书目都要匹配 evidence 的书名与卷篇定位。省略的可选字段无需补写；不造事实填满可选字段。
 
 人物记录自身的 lint（生卒与 accuracy 矛盾、占位符、polity 不在词表、年份只靠 database 出处等）error 全部拦截；warning 同样须清除。全局投影差分把存量 warning 当基线，但「详表尚未写关系」按专题汇总的队列告警被排除在差分之外——它由人在 topic.json 另行收录关系，PLAYBOOK 明确它不拒绝编译。
 
@@ -101,7 +101,7 @@ preflight 的 checksPassed 仅指机器检查，admissionGranted 始终为 false
 }
 ```
 
-- `claims[].fields` 覆盖全部已维护的事实字段。每条顶层 `sources[]` 至少对应一条同 `work` 的 evidence，且 evidence 的 `locator` 包含该条的 `part`。
+- `claims[].fields` 覆盖新人物的所有非空事实字段，或修订人物本次实际改动的事实字段。修订时，只有 `sources[]` 改动才要求其每条书目对应同 `work` 的 evidence，且 evidence 的 `locator` 包含该条的 `part`。
 - `excerpt` 是 `raw/` 原典的逐字摘录，保留繁体；不相邻的句子用「……」连接。`people:batch:check` 会逐条核对它是否出现在该书正文里。
 - 关系方向：`ruler-subject` 的 source 是君，target 是臣；`mentor` 的 source 是师，target 是弟子；`kin`、`peer`、`rival` 不分方向。`topic` 必须同时收录两端。
 - 审核结论绑定内容指纹（目标原文、理由、摘录、claim、新关系、note 修订及关系边修订的摘要）。起草者改动草稿后旧审核失效，须重新审核。

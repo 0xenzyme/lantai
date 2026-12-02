@@ -247,6 +247,40 @@ test('事实字段缺 claim 映射与出处缺证据均拦截', () => {
   assert.match(reasons(batch(noEvidence)), /EVIDENCE/);
 });
 
+test('修订只要求被改动的事实字段有依据，不重验未变的旧出处', () => {
+  const original = person('test-person', {
+    profile: 'full',
+    bio: '原有传记。',
+    sources: [
+      { work: '测试甲书', part: '卷一', kind: 'classic' },
+      { work: '本地缺藏的旧书', part: '卷二', kind: 'classic' },
+    ],
+  });
+  const before = seedPersonFile(original);
+  const revised = { ...original, bio: '扩写后的传记。' };
+  const item = candidate(revised, before);
+  item.proposal.evidence = [{ id: 'bio-source', work: '测试甲书', locator: '卷一', excerpt: '传记扩写的逐字证据。' }];
+  item.proposal.claims = [{ text: '扩写后的传记有原典依据。', fields: ['bio'], sourceIds: ['bio-source'] }];
+  item.review!.reviewedProposal = structuredClone(item.proposal);
+
+  assert.equal(checkPeopleBatch(batch(item), root).ok, true);
+
+  const unsupportedDateChange = candidate({ ...revised, birth: -219 }, before);
+  unsupportedDateChange.proposal.evidence = item.proposal.evidence;
+  unsupportedDateChange.proposal.claims = item.proposal.claims;
+  unsupportedDateChange.review!.reviewedProposal = structuredClone(unsupportedDateChange.proposal);
+  assert.match(reasons(batch(unsupportedDateChange)), /缺少 birth 的依据映射/);
+
+  const unsupportedSourceChange = candidate(
+    { ...revised, sources: [...revised.sources!, { work: '新增书', part: '卷三', kind: 'classic' }] },
+    before,
+  );
+  unsupportedSourceChange.proposal.evidence = item.proposal.evidence;
+  unsupportedSourceChange.proposal.claims = item.proposal.claims;
+  unsupportedSourceChange.review!.reviewedProposal = structuredClone(unsupportedSourceChange.proposal);
+  assert.match(reasons(batch(unsupportedSourceChange)), /缺少 新增书 卷三 的定位与必要摘录/);
+});
+
 test('事件批次的 scope 被人物工具拒绝', () => {
   const input = batch(candidate());
   input.scope = { description: '事件范围', eventIds: ['test-person'] };
