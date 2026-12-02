@@ -21,7 +21,32 @@
       "lane": "end"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "li-bao-chen",
+      "target": "wang-wujun",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "讨惟岳时倒戈缚杀，代领成德"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    },
+    {
+      "source": "li-baozhen",
+      "target": "wang-wujun",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "数骑入营说以大义，共破朱滔"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

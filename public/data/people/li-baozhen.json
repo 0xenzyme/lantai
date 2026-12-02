@@ -30,7 +30,44 @@
       "lane": "general"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "li-baozhen",
+      "target": "ma-sui",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "建中初与马燧连兵破田悦"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    },
+    {
+      "source": "li-baozhen",
+      "target": "wang-wujun",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "数骑入营说以大义，共破朱滔"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    },
+    {
+      "source": "li-baozhen",
+      "target": "zhu-tao",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "经城之战联手武俊大破滔军"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "aliases": [
