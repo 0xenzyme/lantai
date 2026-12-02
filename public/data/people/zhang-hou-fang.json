@@ -5,9 +5,17 @@
   "birthAccuracy": "unknown",
   "death": 254,
   "deathAccuracy": "approx",
-  "deathNote": "本纪云「（嘉平六年）三月，废皇后张氏」raw/三国/三國志/卷04.md:63；此为废黜之年，非卒年，取 approx 254。",
+  "deathNote": "本纪「嘉平六年三月，废皇后张氏」；此为废黜之年，非卒年。",
   "title": "齐王曹芳皇后，坐父废",
-  "bio": "张氏，齐王曹芳之后也。嘉平四年二月，立为皇后。父缉为光禄大夫。嘉平六年春，中书令李丰与皇后父缉等谋废易大臣，事觉，诸所连及者皆伏诛。三月，废皇后张氏，寻别立王氏。",
+  "bio": "张氏，齐王曹芳在位时所立之后也。《三国志》无《后妃传》专篇，事仅载于《魏书·三少帝纪》。甄皇后于嘉平三年秋七月崩，翌年二月册立张氏为皇后，行大赦。后之家世、入宫岁月，史无明文。\n\n嘉平四年二月受册后，本纪不记后族专条。至嘉平六年春，帝纪载「中书令李丰与皇后父光禄大夫张缉等」共谋，亦可证张皇后在位其间，张缉已以中宫之父称官。\n\n嘉平六年春，中书令李丰与皇后父光禄大夫张缉等谋废易大臣，欲以太常夏侯玄为大将军。事觉，庚戌诸所连及者皆伏诛。旋有辛亥大赦，至三月则废皇后张氏。夏四月另立皇后王氏，又大赦。张氏被废后之下落，史不得而闻；本表以废黜之年系其人终局。",
+  "tags": [
+    "三国",
+    "曹魏"
+  ],
+  "categories": [
+    "consort"
+  ],
+  "primary": "consort",
   "polity": [
     "wei"
   ],
@@ -33,14 +41,74 @@
       "topicIds": [
         "sanguo"
       ]
+    },
+    {
+      "source": "cao-fang",
+      "target": "zhang-hou-fang",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "嘉平四年二月立张氏为皇后，大赦"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "xiahou-xuan",
+      "target": "zhang-hou-fang",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "李丰张缉谋以玄为大将军，事觉伏诛而废后"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
     }
   ],
   "events": [],
   "collections": [],
+  "aliases": [
+    "张皇后",
+    "张氏"
+  ],
+  "experiences": [
+    {
+      "id": "jiaping4-lihou",
+      "label": "嘉平四年立为皇后",
+      "year": 252,
+      "yearAccuracy": "exact",
+      "yearNote": "齐王纪「嘉平四年二月，立皇后张氏，大赦」。",
+      "note": "甄皇后崩后次年二月册立，旋即大赦。",
+      "sources": [
+        {
+          "work": "三国志",
+          "part": "魏书·三少帝纪",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "jiaping6-feihou",
+      "label": "嘉平六年废后",
+      "year": 254,
+      "yearAccuracy": "exact",
+      "yearNote": "同年庚戌李丰、张缉等谋事觉伏诛，三月废皇后张氏。",
+      "note": "废黜后四月另立皇后王氏。",
+      "sources": [
+        {
+          "work": "三国志",
+          "part": "魏书·三少帝纪",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
       "work": "三国志",
-      "part": "魏书四 三少帝纪",
+      "part": "魏书·三少帝纪",
       "kind": "classic"
     }
   ]
