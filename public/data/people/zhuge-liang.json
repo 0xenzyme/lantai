@@ -418,6 +418,42 @@
       "topicIds": [
         "sanguo"
       ]
+    },
+    {
+      "source": "gao-ding",
+      "target": "zhuge-liang",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "诸葛亮南征，由越巂入，斩高定"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "zhao-yun",
+      "target": "zhuge-liang",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "亮率溯江，又令据箕谷"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "zhuge-liang",
+      "target": "ma-zhong",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "开府为下督，南征拜牂牁太守"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
     }
   ],
   "events": [
