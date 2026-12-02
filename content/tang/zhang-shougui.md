@@ -6,15 +6,39 @@ profile: full
 gender: male
 polity:
   - tang
+categories:
+  - general
+primary: general
 birthAccuracy: unknown
-death: 727
+death: 739
 deathAccuracy: approx
-deathNote: 开元十五年（727）吐蕃陷瓜州，本传无卒年；以活动年为锚，非寿数。 — raw/唐/舊唐書/卷103.md:45
+deathNote: 本传系开元二十七年贬括州后「到官无几，疽发背而卒」，无 explicit 纪年，据前后系年作约数。 — raw/唐/舊唐書/卷103.md:49
 title: 玄宗名将，节度河北
 sources:
   - work: 旧唐书
-    part: 卷103·列传第五十三
+    part: 卷103·列传第五十三 张守珪
     kind: classic
+experiences:
+  - id: kaiyuan-15-guazhou
+    label: 瓜州御吐蕃
+    year: 727
+    yearAccuracy: exact
+    note: 吐蕃陷瓜州，守珪为刺史筑城，城上置酒退敌，祈祷山水暴至修堰。
+    sources:
+      - work: 旧唐书
+        part: 卷103·列传第五十三 张守珪
+        kind: classic
+  - id: kaiyuan-21-qidan
+    label: 斩契丹可突干
+    year: 733
+    yearAccuracy: exact
+    note: 河北节度，诱李过折斩屈剌、可突干，俘首献东都。
+    sources:
+      - work: 旧唐书
+        part: 卷103·列传第五十三 张守珪
+        kind: classic
 ---
 
-张守珪，陕州河北人。以战功入军。开元十五年，吐蕃陷瓜州，以守珪为瓜州刺史。板堞方立而贼至，城上置酒作乐，贼疑有备而去。渠堰尽毁，祈祷，经宿山水暴至，木塞涧而流，堰复成。二十一年节度河北，诱契丹李过折斩可突干。后掩败为功，贬括州卒。
+张守珪，陕州河北人，仪形瑰壮，善骑射。初从郭虔瓘立功，卢齐卿预言其必节度幽凉。开元十五年吐蕃陷瓜州，拜瓜州刺史；板堞初立贼至，守珪设樽俎于城上，贼疑有备引退，又祷山水暴至木塞涧以复堰。历鄯州、河北节度副大使，数败契丹。
+
+二十一年诱李过折斩屈剌、可突干，献首东都，封过折为北平王；后过折为余党所杀。守珪宗师奏捷，加辅国大将军、河北节度使，坐赵揞、白真陁罗掩败为功；又赂牛仙童，事露贬括州刺史，到官未几疽发背卒。史臣比耿恭拜井，嘉其至诚；又惜其后掩败受赇。曾以逻阳捕获安禄山欲杀之，因禄山大呼释而养为子；张九龄请因其败斩之，玄宗不从。弟守琦、守瑜及子孙亦以军功显赫于中唐。
