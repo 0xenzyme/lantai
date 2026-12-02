@@ -10,7 +10,8 @@ categories:
   - consort
 primary: consort
 birth: 601
-birthAccuracy: exact
+birthAccuracy: approx
+birthNote: 本传未直纪生年，据卒时三十六岁逆推。 — raw/唐/舊唐書/卷51.md:38
 death: 636
 deathAccuracy: exact
 title: 文德皇后，贞观十年崩，年三十六
