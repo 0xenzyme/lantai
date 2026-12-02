@@ -12,7 +12,7 @@ primary: royal-kin
 birthAccuracy: unknown
 death: 250
 deathAccuracy: exact
-deathNote: 二宫构争，太子和既废，霸亦赐死，承赤乌十三年废太子叙事系年。
+deathNote: 《吴主传》赤乌十三年废太子和、鲁王霸赐死，death 系年据此。
 title: 吴鲁王，二宫构争赐死
 tags:
   - 三国
