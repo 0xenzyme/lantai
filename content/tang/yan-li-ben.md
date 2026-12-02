@@ -13,7 +13,7 @@ primary: painting
 birthAccuracy: unknown
 death: 673
 deathAccuracy: exact
-title: 将作大匠、右相，丹青神化，画《步辇图》
+title: 右相驰誉丹青，《凌烟阁功臣图》《秦府十八学士图》
 tags:
   - 唐
   - 将作
@@ -21,8 +21,29 @@ aliases:
   - 阎立本
 sources:
   - work: 旧唐书
-    part: 阎立德传
+    part: 卷77·列传第二十七
     kind: classic
+experiences:
+  - id: zongzhang-1-yan-li-ben-youxiang
+    label: 总章元年拜右相
+    year: 668
+    yearAccuracy: exact
+    note: 总章元年迁右相，赐爵博陵县男。
+    sources:
+      - work: 旧唐书
+        part: 卷77·列传第二十七
+        kind: classic
+  - id: xianheng-4-yan-li-ben-death
+    label: 咸亨四年卒
+    year: 673
+    yearAccuracy: exact
+    note: 咸亨四年卒，谥文贞。
+    sources:
+      - work: 旧唐书
+        part: 卷77·列传第二十七
+        kind: classic
 ---
 
-雍州万年人，阎立德之弟。有巧思，工篆隶，尤善画，秦府十八学士图、凌烟阁功臣图皆出其手。太宗尝与侍臣泛舟春苑池，见异鸟，召立本写之，阁外传呼画师，主爵郎中奔走流汗，归诫其子「尔宜深戒，勿习此末技」。咸亨四年卒，谥文贞，时人以其既辅政又善画，有「右相驰誉丹青」之讥。
+阎立本，雍州万年人，将作大匠阎立德之弟。工篆隶，尤善图画、写真，《秦府十八学士图》《凌烟阁功臣图》皆出其手。太宗欲写春苑池中异鸟，召已为御史主爵郎中的立本执笔；传呼「画师阎立本」，其奔走俯伏之状，因诫子「勿习此末伎」。
+
+显庆中累迁将作大匠、工部尚书，后代立德为相。总章元年为右相，与左相姜恪对掌枢密，时称「左相宣威沙漠，右相驰誉丹青」。咸亨四年卒，谥文贞。
