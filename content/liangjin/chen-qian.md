@@ -24,6 +24,31 @@ sources:
   - work: 晋书
     part: 陈骞传
     kind: classic
+experiences:
+  - id: longyou-expedition
+    label: 持节征蜀退寇
+    yearAccuracy: unknown
+    note: 蜀军侵扰陇右时，陈骞以尚书持节代理征蜀将军，击破来犯者后返回。
+    sources:
+      - work: 晋书
+        part: 陈骞传
+        kind: classic
+  - id: shouchun-campaign
+    label: 平寿春后督淮北
+    yearAccuracy: unknown
+    note: 诸葛诞之乱后，陈骞代理安东将军；寿春平定后，受任都督淮北诸军事、安东将军并进爵广陵侯。
+    sources:
+      - work: 晋书
+        part: 陈骞传
+        kind: classic
+  - id: wu-jiri-campaign
+    label: 督扬州攻吴枳里
+    yearAccuracy: unknown
+    note: 晋武帝受禅后，陈骞出任都督扬州诸军事，攻取吴枳里城并击破涂中屯戍。
+    sources:
+      - work: 晋书
+        part: 陈骞传
+        kind: classic
 ---
 
 陈骞，临淮东阳人，父矫任魏司徒。陈骞沉厚有智谋，年少时便懂得揣摩君臣关系：父亲原本出自广陵刘氏，因外祖陈氏收养而改姓；后来刘晔受魏明帝宠信、谗毁父亲专权，陈骞劝父亲说，魏明帝圣明，父亲若不合旨意，也不过做不成公。夏侯玄曾轻侮陈骞，他神色不变，夏侯玄因此认为他不凡。入仕后历中山、安平太守，均有政绩，继任相国司马、长史等职。
