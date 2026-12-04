@@ -21,7 +21,56 @@
       "lane": "end"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "jiao-fang",
+      "target": "liu-jian",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "健阻芳入吏部；芳附瑾欲除名健、迁"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "jiao-fang",
+      "target": "li-dongyang",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "芳嫉其位己上，日夕构之于瑾"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "jiao-fang",
+      "target": "xie-qian",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "御边四事为迁所抑，芳日夜谋逐健迁"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "jiao-fang",
+      "target": "liu-jin",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "芳驰白瑾，入阁为腹心，代润色批答"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

@@ -21,7 +21,32 @@
       "lane": "chancellor"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "zhu-youtang",
+      "target": "xu-pu",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "即位后入阁预机务，弘治十一年致仕"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "liu-jian",
+      "target": "xu-pu",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "溥首辅时同心辅治，健代为首辅"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [
