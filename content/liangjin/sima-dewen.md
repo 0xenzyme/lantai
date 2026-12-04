@@ -24,6 +24,41 @@ sources:
   - work: 晋书
     part: 恭帝纪
     kind: classic
+experiences:
+  - id: huanxuan-cuanwei
+    label: 桓玄篡位后降封石阳县公
+    yearAccuracy: unknown
+    event: huanxuan-cuanwei
+    note: 桓玄篡位后，司马德文被降为石阳县公，与安帝同居寻阳；桓玄败亡后，他随驾至江陵。
+    sources:
+      - work: 晋书
+        part: 恭帝纪
+        kind: classic
+  - id: jiangling-restoration
+    label: 桓振乱平后复封琅邪王
+    yearAccuracy: unknown
+    note: 桓玄死后，桓振突然闯至安帝阶下质问；德文出言相慰。桓振之乱平定后，德文复封琅邪王，继领徐州刺史并拜大司马。
+    sources:
+      - work: 晋书
+        part: 恭帝纪
+        kind: classic
+  - id: an-di-succession
+    label: 安帝崩后继位
+    yearAccuracy: unknown
+    note: 义熙十四年十二月安帝崩，刘裕矫称遗诏，司马德文当日即位并大赦。
+    sources:
+      - work: 晋书
+        part: 恭帝纪
+        kind: classic
+  - id: liu-yu-dai-jin
+    label: 逊位为零陵王
+    yearAccuracy: unknown
+    event: liu-yu-dai-jin
+    note: 刘裕密令傅亮劝德文禅位；德文书诏，逊位于琅邪第，随后被封为零陵王并居于秣陵。
+    sources:
+      - work: 晋书
+        part: 恭帝纪
+        kind: classic
 ---
 
 司马德文字德文，是晋安帝的同母弟。早年封琅邪王，先后任中军将军、散骑常侍、卫将军；开府仪同三司后加侍中，兼领司徒与录尚书六条事。元兴初年升任车骑大将军。桓玄执政时，德文进位太宰，加兖冕之服、绿綟绶。桓玄篡位后，降德文为石阳县公，与安帝同居寻阳。从琅邪王到石阳县公，他的爵位随政局而变。
