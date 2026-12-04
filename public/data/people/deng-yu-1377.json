@@ -23,7 +23,32 @@
       "lane": "general"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "deng-yu-1377",
+      "target": "li-wenzhong",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "合兵取建德，共却苗帅杨完者"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "deng-yu-1377",
+      "target": "mu-ying",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "洪武十年邓愈为主将、英为副，讨吐番至昆仑"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

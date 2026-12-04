@@ -21,7 +21,80 @@
       "lane": "general"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "zhu-yuanzhang",
+      "target": "feng-sheng",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "洪武二十年征纳哈出大将军，师还收其印"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "feng-sheng",
+      "target": "li-shan-chang",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "同列开国六公，善长位次居首"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "feng-sheng",
+      "target": "xu-da",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "定陕西遣冯胜逼临洮，思齐降"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "chang-yuchun",
+      "target": "feng-sheng",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "诏改左副将军，位居右副将军冯胜上"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "feng-sheng",
+      "target": "tang-he",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "西征同行，自怀庆逾太行取泽潞"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "feng-sheng",
+      "target": "lan-yu",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "为冯胜副将征纳哈出，胜得罪后代总兵事"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

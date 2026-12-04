@@ -26,7 +26,68 @@
       "lane": "end"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "kuokuo-tiemuer-1375",
+      "target": "zhu-yuanzhang",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "沈儿峪大破之走和林，岭北之役明军败绩"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
+    },
+    {
+      "source": "kuokuo-tiemuer-1375",
+      "target": "xu-da",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "太原夜袭其营，沈儿峪大破之"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "chang-yuchun",
+      "target": "kuokuo-tiemuer-1375",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "太原夜袭破扩廓，扩廓跣足走大同"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "kuokuo-tiemuer-1375",
+      "target": "tang-he",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "从大将军败扩廓于定西，遂定宁夏"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "kuokuo-tiemuer-1375",
+      "target": "liu-ji",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "谏王保保未可轻，后定西失利"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

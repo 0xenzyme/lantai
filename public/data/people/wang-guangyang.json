@@ -20,7 +20,32 @@
       "lane": "chancellor"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "liu-ji",
+      "target": "wang-guangyang",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "帝问相，谓其褊浅殆甚于宪"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "hu-wei-yong",
+      "target": "wang-guangyang",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "同相浮沉守位，广洋坐匿刘基毒事赐死"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

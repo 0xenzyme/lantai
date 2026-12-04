@@ -27,7 +27,32 @@
       "lane": "end"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "fang-guozhen-1376",
+      "target": "tang-he",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "拜征南将军讨之，国珍诣军门降"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "fang-guozhen-1376",
+      "target": "liu-ji",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "拒国珍厚赂，答书宣威使入贡"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [
