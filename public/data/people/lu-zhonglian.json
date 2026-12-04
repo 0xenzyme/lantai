@@ -21,7 +21,20 @@
       "lane": "diplomat"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "lu-zhonglian",
+      "target": "tian-dan",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "田单攻狄三月不克，问计鲁仲连而克"
+      ],
+      "topicIds": [
+        "zhanguo"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "experiences": [
