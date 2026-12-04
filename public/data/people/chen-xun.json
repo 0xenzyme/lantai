@@ -21,7 +21,32 @@
       "lane": "chancellor"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "zhu-qiyu",
+      "target": "chen-xun",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "循居中多采纳；易储赐金不敢诤"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "chen-xun",
+      "target": "xu-you-zhen",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "遗玉带求进，循屡荐之；得志弗救"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [
