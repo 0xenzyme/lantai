@@ -403,6 +403,42 @@
       "topicIds": [
         "ming"
       ]
+    },
+    {
+      "source": "fengchen-xiuji",
+      "target": "zhu-yijun",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "明帝册封其为日本国王，封败后两国交兵七年"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "zhu-yijun",
+      "target": "ma-gui",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "起于谪戍，委以宁夏、朝鲜、辽东之任"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "zhu-yijun",
+      "target": "yang-yinglong-1600",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "明帝授应龙都指挥使衔，播州世奉明官"
+      ],
+      "topicIds": [
+        "ming"
+      ]
     }
   ],
   "events": [
