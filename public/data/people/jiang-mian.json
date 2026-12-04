@@ -21,7 +21,20 @@
       "lane": "chancellor"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "jiang-mian",
+      "target": "zhu-youyuan",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "与廷和同执阁议，争帝后加称皇号"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [
