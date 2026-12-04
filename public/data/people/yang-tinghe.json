@@ -30,8 +30,8 @@
   ],
   "relations": [
     {
-      "source": "yang-tinghe",
-      "target": "zhu-houcong",
+      "source": "zhu-houcong",
+      "target": "yang-tinghe",
       "type": "ruler-subject",
       "directed": true,
       "notes": [
@@ -109,6 +109,42 @@
       "directed": false,
       "notes": [
         "江西人狱，廷和解芳裁解额之议"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "yang-tinghe",
+      "target": "zhang-cong",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "兴王邦奇狱构陷廷和"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "gui-e",
+      "target": "yang-tinghe",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "斥廷和广植私党，借京察逐其党"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "yang-shen",
+      "target": "yang-tinghe",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "少师廷和之子，五年驰省、八年奔丧"
       ],
       "topicIds": [
         "ming"

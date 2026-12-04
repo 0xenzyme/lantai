@@ -3,11 +3,13 @@
   "name": "朱厚熜",
   "display": "明世宗朱厚熜",
   "birth": 1507,
-  "birthAccuracy": "exact",
+  "birthAccuracy": "approx",
   "death": 1567,
   "deathAccuracy": "exact",
+  "birthNote": "《明史·世宗本纪》不载生年。本纪记正德十四年（1519）兴献王薨\"帝年十有三，以世子理国事\"，又记四十五年崩\"年六十\"；1507（正德二年）为按本库虚岁口径自这两处纪年逆推的约数，非原典明文。",
+  "deathNote": "《明史·世宗本纪》四十五年十一月己未\"帝不豫\"，十二月庚子大渐，\"自西苑还乾清宫。是日崩，年六十，遗诏裕王嗣位\"；嘉靖四十五年十二月庚子当公历1567年1月。隆庆元年正月上尊谥，庙号世宗，葬永陵。",
   "title": "嘉靖皇帝",
-  "bio": "以兴献王世子入继大统，初革正德弊政，后崇道斋醮、委政严嵩，南倭北虏之患并起。",
+  "bio": "朱厚熜，明宪宗之孙。父兴献王祐杬，藩国安陆，正德十四年（1519）兴献王薨，帝年十有三，他以世子监理王府事。十六年（1521）三月，武宗崩，无嗣，慈寿皇太后与大学士杨廷和定策，以遗诏迎王于兴邸。至京师，止于郊外，礼官具仪，请如皇太子即位礼，王顾长史袁宗皋曰：\"遗诏以我嗣皇帝位，非皇子也。\"杨廷和等请如礼臣所具仪，帝不允；会皇太后趣群臣上笺劝进，乃即郊外受笺，日中入自大明门，出御奉天殿即皇帝位，以明年为嘉靖元年。\n\n即位之初力除弊政：恤录正德中言事罪废诸臣，赐天下明年田租之半；钱宁、江彬伏诛；革锦衣卫冒滥军校三万余人，革传升官，又革监局寺厂司库旗校军士匠役投充新设者，凡十四万八千余人。嘉靖初，张璁、桂萼以议礼先后入阁预机务，杨一清起总制陕西三边，复入阁。五年颁御制《敬一箴》于学宫，九年更建四郊，更正孔庙祀典，定孔子谥号曰至圣先师孔子。《明史》赞曰：\"世宗御极之初，力除一切弊政，天下翕然称治。\"\n\n然大礼之议随即激成朝局巨浪。进士张璁言继统不继嗣，请尊崇所生，杨廷和等抗疏力争，皆不听。嘉靖三年（1524）七月更定章圣皇太后尊号，去本生之称，廷臣伏阙固争，下员外郎马理等一百三十四人锦衣卫狱，杖于廷，死者十有六人，杖修撰杨慎等，戍谪有差；九月定称孝宗为皇伯考，献皇帝为皇考。十七年（1538）上献皇帝庙号睿宗，祔太庙，跻武宗之上。其后崇尚道教：五年命道士邵元节为真人，二十三年方士陶仲文加少师，二十九年封恭诚伯；二十一年（1542）四月大高玄殿成，十月宫人谋逆伏诛，磔端妃曹氏、宁嫔王氏于市。二十七年杀曾铣，逮杀夏言；二十九年（1550）俺答大举入寇，薄都城，京师戒严，兵部尚书丁汝夔弃市；三十一年倭寇浙江，三十四年杀张经、李天宠、杨继盛，南北边患交迫。严嵩以二十一年（1542）八月入阁预机务，至四十一年（1562）五月罢，四十四年（1565）其子世蕃伏诛。\n\n晚年崇奉玄修，营建繁兴，府藏告匮。四十年（1561）万寿宫灾，四十一年（1562）重作万寿宫成。四十五年（1566）二月，户部主事海瑞上疏，下锦衣卫狱。十一月帝不豫，十二月庚子大渐，自西苑还乾清宫，是日崩，年六十，遗诏裕王嗣位。隆庆元年（1567）正月，上尊谥，庙号世宗，葬永陵。《明史》赞语谓其\"崇尚道教，享祀弗经，营建繁兴，府藏告匮，百余年富庶治平之业，因以渐替\"，虽\"剪剔权奸，威柄在御\"，\"要亦中材之主也矣\"。",
   "tags": [
     "明"
   ],
@@ -91,8 +93,8 @@
       ]
     },
     {
-      "source": "yang-tinghe",
-      "target": "zhu-houcong",
+      "source": "zhu-houcong",
+      "target": "yang-tinghe",
       "type": "ruler-subject",
       "directed": true,
       "notes": [
@@ -199,6 +201,126 @@
       "topicIds": [
         "ming"
       ]
+    },
+    {
+      "source": "zhu-houcong",
+      "target": "zhang-cong",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "进士首倡尊崇所生，赐名孚敬，累居内阁"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "zhu-houcong",
+      "target": "gui-e",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "与张璁同倡大礼，嘉靖八年入阁"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "zhu-houcong",
+      "target": "xia-yan",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "十五年入阁预机务，二十七年因议复河套被杀"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "zhu-houcong",
+      "target": "yang-shen",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "大礼议伏阙固争，廷杖后戍谪"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "zhu-houcong",
+      "target": "shao-yuanjie",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "嘉靖五年命道士邵元节为真人"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "zhu-houcong",
+      "target": "tao-zhongwen",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "二十三年加少师，二十九年封恭诚伯"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "zhu-houcong",
+      "target": "hai-rui",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "四十五年户部主事上疏，下锦衣卫狱"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "zhu-houcong",
+      "target": "yang-yiqing",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "起总制三边，复入阁预机务，八年罢"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "chen-huanghou-1528",
+      "target": "zhu-houcong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "世宗元配皇后，帝大怒致堕娠崩"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "fang-huanghou-1547",
+      "target": "zhu-houcong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "第三后，壬寅之变驰救得苏，崩以元后礼葬"
+      ],
+      "topicIds": [
+        "ming"
+      ]
     }
   ],
   "events": [
@@ -216,6 +338,130 @@
     }
   ],
   "collections": [],
+  "works": [
+    {
+      "id": "jingyi-zhen",
+      "title": "敬一箴",
+      "kind": "book",
+      "note": "御制。《明史·艺文志》子部儒家类载一卷；嘉靖五年十月庚午颁御制敬一箴于学宫。",
+      "sources": [
+        {
+          "work": "明史",
+          "part": "卷98·艺文志三",
+          "kind": "classic"
+        },
+        {
+          "work": "明史",
+          "part": "世宗本纪",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "zhu-chengzi-sizhen",
+      "title": "注程子四箴",
+      "kind": "book",
+      "note": "《明史·艺文志》载，与注范浚心箴共二卷。",
+      "sources": [
+        {
+          "work": "明史",
+          "part": "卷98·艺文志三",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "zhu-fanjun-xinzhen",
+      "title": "注范浚心箴",
+      "kind": "book",
+      "note": "《明史·艺文志》载，与注程子四箴共二卷。",
+      "sources": [
+        {
+          "work": "明史",
+          "part": "卷98·艺文志三",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
+  "experiences": [
+    {
+      "id": "ruji-datong",
+      "label": "以世子入继大统",
+      "year": 1521,
+      "yearAccuracy": "exact",
+      "place": "京师",
+      "note": "正德十六年三月武宗崩无嗣，慈寿皇太后与大学士杨廷和定策，以遗诏迎王于兴邸；礼官请如皇太子即位礼，王曰\"遗诏以我嗣皇帝位，非皇子也\"，遂入自大明门，出御奉天殿即皇帝位，以明年为嘉靖元年。",
+      "sources": [
+        {
+          "work": "明史",
+          "part": "卷17·世宗本纪一",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "dali-yi",
+      "label": "大礼议",
+      "yearAccuracy": "unknown",
+      "event": "dali-yi",
+      "note": "进士张璁言继统不继嗣，请尊崇所生；嘉靖三年七月更定章圣皇太后尊号去本生之称，廷臣伏阙固争，杖马理等一百三十四人，死者十有六人，杨慎等戍谪；九月定称孝宗皇伯考、献皇帝皇考。",
+      "sources": [
+        {
+          "work": "明史",
+          "part": "卷17·世宗本纪一",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "chongdao-xuanxiu-gongbian",
+      "label": "崇奉玄修与壬寅宫变",
+      "year": 1542,
+      "yearAccuracy": "exact",
+      "note": "嘉靖五年命道士邵元节为真人，二十三年加方士陶仲文少师、二十九年封恭诚伯；二十一年四月大高玄殿成，十月宫人谋逆伏诛，磔端妃曹氏、宁嫔王氏于市。",
+      "sources": [
+        {
+          "work": "明史",
+          "part": "卷17·世宗本纪一",
+          "kind": "classic"
+        },
+        {
+          "work": "明史",
+          "part": "卷18·世宗本纪二",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "gengxu-zhibian",
+      "label": "庚戌之变",
+      "yearAccuracy": "unknown",
+      "event": "gengxu-zhibian",
+      "note": "嘉靖二十九年八月俺答大举入寇，攻古北口，蓟镇兵溃，薄都城，京师戒严；事定后兵部尚书丁汝夔、巡抚侍郎杨守谦弃市。",
+      "sources": [
+        {
+          "work": "明史",
+          "part": "卷18·世宗本纪二",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "yan-shi-bailuo-hairui-shangshu",
+      "label": "严氏败落与海瑞上疏",
+      "year": 1562,
+      "yearAccuracy": "exact",
+      "note": "嘉靖四十一年五月严嵩罢，四十四年三月严世蕃伏诛；四十五年二月户部主事海瑞上疏，下锦衣卫狱；十一月帝不豫，十二月庚子崩。",
+      "sources": [
+        {
+          "work": "明史",
+          "part": "卷18·世宗本纪二",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
       "work": "明史",

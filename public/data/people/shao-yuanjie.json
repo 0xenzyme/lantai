@@ -21,7 +21,32 @@
       "lane": "literati"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "zhu-houcong",
+      "target": "shao-yuanjie",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "嘉靖五年命道士邵元节为真人"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "shao-yuanjie",
+      "target": "tao-zhongwen",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "与邵元节善，元节老荐仲文于帝"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [
