@@ -32,31 +32,6 @@ sources:
   - work: 资治通鉴
     part: 卷一百一十二
     kind: classic
-experiences:
-  - id: ten-year-old-prince
-    label: 十岁封琅邪王
-    yearAccuracy: unknown
-    note: 司马道子出继琅邪孝王，十岁受封琅邪王，食邑一万七千六百五十一户，并摄会稽国。
-    sources:
-      - work: 晋书
-        part: 会稽文孝王道子传
-        kind: classic
-  - id: xie-an-death-regency
-    label: 谢安卒后受命总揽内外
-    yearAccuracy: unknown
-    note: 谢安去世后，孝武帝诏授道子扬州刺史、录尚书、假节、都督中外诸军事；道子辞让未受。
-    sources:
-      - work: 晋书
-        part: 会稽文孝王道子传
-        kind: classic
-  - id: ancheng-exile
-    label: 被徙安成并遭鸩杀
-    yearAccuracy: unknown
-    note: 桓玄奏称道子酣纵不孝，朝廷令其徙居安成郡并由御史杜竹林防卫；他最终承桓玄之旨遭鸩杀，时年三十九。
-    sources:
-      - work: 晋书
-        part: 会稽文孝王道子传
-        kind: classic
 ---
 
 司马道子字道子，是简文帝之子、生母李夫人，出继琅邪孝王。十岁时受封琅邪王，食邑一万七千六百五十一户，所摄会稽国有五万九千一百四十户。太元初年，他任散骑常侍、中军将军，继而升骠骑将军。公卿曾奏请以他任司徒，他坚辞不受；随后领尚书六条事，受开府、司徒之职。谢安去世后，孝武帝诏令道子兼领扬州刺史、录尚书、假节与都督中外诸军事，卫府文武皆配属骠骑府，道子辞让不受。
