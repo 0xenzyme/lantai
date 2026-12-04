@@ -21,7 +21,32 @@
       "lane": "consort"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "tuo-lie-ge-na",
+      "target": "yelv-chucai",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "称制时面折奸回，拒空纸乱章"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
+    },
+    {
+      "source": "gui-you",
+      "target": "tuo-lie-ge-na",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "六皇后乃马真氏，生定宗；即位后朝政犹出于后"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

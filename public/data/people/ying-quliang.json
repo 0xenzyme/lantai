@@ -78,6 +78,42 @@
       "topicIds": [
         "zhanguo"
       ]
+    },
+    {
+      "source": "chu-xuanwang",
+      "target": "ying-quliang",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "在位时秦始复强，末年秦师南侵楚"
+      ],
+      "topicIds": [
+        "zhanguo"
+      ]
+    },
+    {
+      "source": "zhou-xianwang",
+      "target": "ying-quliang",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "九年致文武胙，二十六年致伯于秦孝公"
+      ],
+      "topicIds": [
+        "zhanguo"
+      ]
+    },
+    {
+      "source": "ying-quliang",
+      "target": "ying-zao",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "同宗先后为君；孝公令以躁公朝为不宁之鉴"
+      ],
+      "topicIds": [
+        "zhanguo"
+      ]
     }
   ],
   "events": [

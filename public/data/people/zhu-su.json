@@ -20,7 +20,32 @@
       "lane": "kin"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "zhu-su",
+      "target": "zhu-yunwen",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "叔侄；削藩首废周王，徙云南"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "zhu-biao",
+      "target": "zhu-su",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "周王数有过，太子辄调护之得返国"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

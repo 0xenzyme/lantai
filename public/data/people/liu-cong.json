@@ -20,7 +20,32 @@
       "lane": "shiliuguo"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "liu-cong",
+      "target": "sima-chi",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "俘帝封会稽公，宴中命其行酒"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "liu-cong",
+      "target": "sima-ye",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "平阳宴席令帝行酒洗爵、执盖"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

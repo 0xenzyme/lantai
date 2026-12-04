@@ -22,7 +22,20 @@
       "lane": "literati"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "ma-zuchang",
+      "target": "yu-ji",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "修经世大典，集荐祖常共领典"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

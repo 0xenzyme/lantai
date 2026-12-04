@@ -21,7 +21,20 @@
       "lane": "literati"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "han-xing",
+      "target": "wang-mian",
+      "type": "mentor",
+      "directed": true,
+      "notes": [
+        "闻而异之，录为弟子"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

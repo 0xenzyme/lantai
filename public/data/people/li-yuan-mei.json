@@ -21,7 +21,32 @@
       "lane": "consort"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "chu-aiwang",
+      "target": "li-yuan-mei",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "哀王之母为考烈王后、李园之妹"
+      ],
+      "topicIds": [
+        "zhanguo"
+      ]
+    },
+    {
+      "source": "chu-youwang",
+      "target": "li-yuan-mei",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "李园妹为幽王生母，春申君列传明记"
+      ],
+      "topicIds": [
+        "zhanguo"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [
