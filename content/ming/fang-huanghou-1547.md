@@ -22,6 +22,9 @@ sources:
   - work: 明史
     part: 卷17·世宗本纪一
     kind: classic
+  - work: 明史
+    part: 卷18·世宗本纪二
+    kind: classic
 experiences:
   - id: ce-jiubin-1531
     label: 册为九嫔

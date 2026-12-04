@@ -29,48 +29,12 @@
   ],
   "relations": [
     {
-      "source": "chen-huanghou-1528",
-      "target": "fang-huanghou-1547",
-      "type": "kin",
-      "directed": false,
-      "notes": [
-        "先后为世宗后，祔庙议并提二后"
-      ],
-      "topicIds": [
-        "ming"
-      ]
-    },
-    {
       "source": "fang-huanghou-1547",
       "target": "zhu-houcong",
       "type": "kin",
       "directed": false,
       "notes": [
         "第三后，壬寅之变驰救得苏，崩以元后礼葬"
-      ],
-      "topicIds": [
-        "ming"
-      ]
-    },
-    {
-      "source": "fang-huanghou-1547",
-      "target": "yan-song",
-      "type": "ruler-subject",
-      "directed": true,
-      "notes": [
-        "祔庙之议，嵩请设位太庙东，后主置别庙"
-      ],
-      "topicIds": [
-        "ming"
-      ]
-    },
-    {
-      "source": "fang-huanghou-1547",
-      "target": "xu-jie",
-      "type": "ruler-subject",
-      "directed": true,
-      "notes": [
-        "祔庙再议，阶言不可，帝震怒"
       ],
       "topicIds": [
         "ming"
@@ -160,6 +124,11 @@
     {
       "work": "明史",
       "part": "卷17·世宗本纪一",
+      "kind": "classic"
+    },
+    {
+      "work": "明史",
+      "part": "卷18·世宗本纪二",
       "kind": "classic"
     }
   ]
