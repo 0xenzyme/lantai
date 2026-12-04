@@ -2,12 +2,21 @@
   "id": "zhang-fu",
   "name": "张辅",
   "display": "张辅",
-  "birthAccuracy": "unknown",
+  "birth": 1375,
+  "birthAccuracy": "approx",
   "death": 1449,
-  "deathAccuracy": "approx",
-  "deathNote": "本传作「四年十月，能卒於軍，輔代領其眾」`raw/明/明史/卷154.md:20`；卒于土木之变（正统十四年，1449），此系近似。",
+  "deathAccuracy": "exact",
+  "birthNote": "本传不载生年，仅记\"至土木，死于难，年七十五\"；1375 为自正统十四年（1449）卒按虚岁逆推的约数，非原典明文。",
+  "deathNote": "本传载\"至土木，死于难，年七十五，追封定兴王\"；《明史·英宗前纪》系师溃土木于正统十四年（1449）八月壬戌，张辅列名死难。",
   "title": "英国公，三定交南的勋臣",
-  "bio": "字文弼，河间王玉长子也。燕师起，从父力战，父没东昌，嗣职。从入京师，封信安伯。永乐三年，安南黎季犛弑其主，辅为右副将军帅师进讨，凡四至交阯，三定交南，威名闻海外。振旅还，进封英国公。王振擅权，大臣望尘顿首，惟辅与抗礼。至土木，死于难。",
+  "bio": "张辅字文弼，河间王张玉长子。燕师起，从父力战，为指挥同知；东昌之战张玉战殁，张辅嗣职，又从战夹河、槁城、彰德、灵璧，皆有功。燕师入京师，封信安伯，禄千石，予世券，妹为帝妃。邱福、朱能进言辅父子功俱高，不可以私亲故薄其赏，永乐三年（1405）进封新城侯。\n\n永乐四年（1406），成祖命成国公朱能为征夷将军、张辅为右副将军，帅十八将军、兵八十万，会西平侯沐晟分道进讨安南；十月朱能卒于军，张辅代领其众，自凭祥度坡垒关，檄黎季犛二十罪，进破隘留、鸡陵二关。十二月攻多邦城，都督黄中等率死士持炬火铜角，夜四鼓越重濠，云梯傅城，都指挥蔡福先登；贼驱象迎战，张辅以画狮蒙马冲之，翼以神机火器，象皆反走，贼大溃，遂克东都、西都。次年五月至奇罗海口，俘黎季犛父子，安南平，求陈氏后不得，遂设交阯布政司；交阯自唐亡沦于蛮服四百余年，至是复入版图。六年夏振旅还京，进封英国公。其后简定、陈季扩相继叛，他又两度受命南讨，获简定于美良山，缚陈季扩送京师；十四年冬召还，凡四至交阯，建置郡邑、增置驿传，规划甚备，交人所畏惟辅。\n\n张辅还一年，黎利即反，累遣将讨之无功；至宣德间柳升败没，王通与贼盟仓卒引还，廷议弃交阯，他力争不能得。仁宗即位，命掌中军都督府事，进太师。成祖之丧满二十七日，群臣皆已从吉，惟张辅与学士杨士奇服如帝，仁宗叹曰：\"辅，武臣也，而知礼过六卿。\"益见亲重，寻命知经筵事，监修《实录》。宣德元年（1426）汉王朱高煦谋反，诱功臣为内应，潜遣人夜至辅所，他执之以闻，因请将兵击之；宣宗决策亲征，命辅扈行，事平加禄三百石。四年都御史顾佐请保全功臣，诏辅解府务，朝夕侍左右，谋画军国重事，进阶光禄大夫左柱国。\n\n张辅雄毅方严，治军整肃，屹如山岳；三定交南，威名闻海外。英宗即位，加号翊连佐理。他历事四朝，连姻帝室，而小心敬慎，与蹇义、夏原吉及三杨同心辅政，二十余年海内宴然，辅有力焉。王振擅权，文武大臣望尘顿首，惟张辅与之抗礼。正统十四年（1449）也先入犯，王振导英宗亲征，张辅从行而不使预军政，年迈默默不敢言，至土木死于难，年七十五。追封定兴王，谥忠烈。",
+  "tags": [
+    "明"
+  ],
+  "categories": [
+    "general"
+  ],
+  "primary": "general",
   "polity": [
     "ming"
   ],
@@ -21,13 +30,205 @@
       "lane": "general"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "zhu-di",
+      "target": "zhang-fu",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "命为征夷副将军，四至交阯，进封英国公"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "zhu-gaochi",
+      "target": "zhang-fu",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "即位进太师掌中军都督府，叹其知礼"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "zhang-fu",
+      "target": "zhu-gaoxu",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "宣德谋反诱内应，夜至辅所被执以闻"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "zhu-zhanji",
+      "target": "zhang-fu",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "决策亲征高煦，命辅扈行"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "zhu-qizhen",
+      "target": "zhang-fu",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "加号翊连佐理，土木扈从死难"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "mu-sheng",
+      "target": "zhang-fu",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "分道进讨安南，合军攻多邦城，夹岸迎战"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "yang-shiqi",
+      "target": "zhang-fu",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "成祖之丧独二人不从吉，同心辅政"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "xia-yuanji",
+      "target": "zhang-fu",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "与蹇、夏、三杨同心辅政，海内宴然"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "wang-zhen-ming",
+      "target": "zhang-fu",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "擅权众皆顿首，惟辅与之抗礼"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "ye-xian",
+      "target": "zhang-fu",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "也先入犯土木之难，辅从征死之"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
+  "experiences": [
+    {
+      "id": "dai-neng-zheng-jiaozhi",
+      "label": "代领征夷军，首征交阯",
+      "year": 1406,
+      "yearAccuracy": "exact",
+      "place": "交阯",
+      "note": "永乐四年十月朱能卒于军，辅代领其众；自凭祥度坡垒关，檄黎季犛二十罪，进破隘留、鸡陵二关。",
+      "sources": [
+        {
+          "work": "明史",
+          "part": "卷154·张辅传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "ping-jiaozhi-feng-yingguo",
+      "label": "俘黎季犛，安南平，进封英国公",
+      "year": 1407,
+      "yearAccuracy": "exact",
+      "place": "交阯",
+      "note": "五年五月至奇罗海口获季犛父子，安南平，设交阯布政司，交阯复入版图；六年夏振旅还，进封英国公。",
+      "sources": [
+        {
+          "work": "明史",
+          "part": "卷154·张辅传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "zhi-gaoxu-neiying",
+      "label": "执高煦内应，扈从亲征",
+      "year": 1426,
+      "yearAccuracy": "exact",
+      "note": "宣德元年高煦反，诱功臣为内应，潜遣人夜至辅所，辅执之以闻；帝决策亲征，命辅扈行，事平加禄三百石。",
+      "sources": [
+        {
+          "work": "明史",
+          "part": "卷154·张辅传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "tu-mu-sishen",
+      "label": "土木死难，追封定兴王",
+      "year": 1449,
+      "yearAccuracy": "exact",
+      "place": "土木",
+      "note": "正统十四年八月师溃于土木，辅死难，年七十五；追封定兴王，谥忠烈。",
+      "sources": [
+        {
+          "work": "明史",
+          "part": "卷154·张辅传",
+          "kind": "classic"
+        },
+        {
+          "work": "明史",
+          "part": "卷10·英宗前纪",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
       "work": "明史",
       "part": "卷154·张辅传",
+      "kind": "classic"
+    },
+    {
+      "work": "明史",
+      "part": "卷10·英宗前纪",
       "kind": "classic"
     }
   ]

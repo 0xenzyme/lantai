@@ -90,6 +90,66 @@
       "topicIds": [
         "ming"
       ]
+    },
+    {
+      "source": "zhu-di",
+      "target": "zhu-zhanji",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "祖孙，永乐九年立为皇太孙，十二年从征北狩"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "yao-guangxiao",
+      "target": "zhu-zhanji",
+      "type": "mentor",
+      "directed": true,
+      "notes": [
+        "皇长孙出阁就学，广孝侍说书"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "zhu-zhanji",
+      "target": "zheng-he",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "宣德五年复命通使西洋诸国"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "zhu-zhanji",
+      "target": "zhang-fu",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "决策亲征高煦，命辅扈行"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "zhu-zhanji",
+      "target": "mu-sheng",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "宣德诏会柳升讨黎利，被劾封章示之"
+      ],
+      "topicIds": [
+        "ming"
+      ]
     }
   ],
   "events": [],

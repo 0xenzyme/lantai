@@ -4,10 +4,17 @@
   "display": "沐晟",
   "birthAccuracy": "unknown",
   "death": 1439,
-  "deathAccuracy": "approx",
-  "deathNote": "本传作「正統三年，麓川思任發反。晟抵金齒」`raw/明/明史/卷126.md:154`；卒于正统四年（1439）征麓川还师后，此系近似。",
-  "title": "世守云南的黔宁王次子",
-  "bio": "沐英次子也，字景茂。少凝重，喜读书，太祖爱之。建文元年嗣侯。讨平诸蛮，以其地为三府二州五长官司，麓川遂定。宣德元年会柳升讨交址黎利，升败死，晟亦退兵。正统三年麓川思任发反，引还至楚雄卒，赠定远王，谥忠敬。",
+  "deathAccuracy": "exact",
+  "deathNote": "本传叙「正统三年，麓川思任发反。晟抵金齿」，明年政中伏死，晟引还惭惧发病，至楚雄卒，赠定远王谥忠敬；英宗前纪系「丁卯，黔国公沐晟卒于军」于正统四年三月，即1439年。",
+  "title": "世守云南的黔国公",
+  "bio": "沐晟，字景茂，沐英次子。少凝重，寡言笑，喜读书，太祖爱之，历官后军左都督。兄沐春嗣西平侯，镇云南七年而卒，无子，建文元年晟嗣侯就镇。时何福已破擒刀干孟，归思伦发；亡何思伦发死，诸蛮分据其地，晟讨平之，以其地为三府二州五长官司，又于怒江西置屯卫千户所戍之，麓川遂定。\n\n永乐三年，八百大甸寇边，遏贡使，晟会车里、木邦讨定之。明年大发兵讨交址，拜征夷左副将军，与大将军张辅异道自云南入，由蒙自径野蒲斩木通道，夺猛烈、掤华诸关隘，舁舟夜出洮水，渡富良江，与辅会师，共破多邦城，捣其东西二都，擒伪王黎季牦。六年秋，论平交址功，封黔国公，岁禄三千石，予世券。\n\n初，岷王封云南，不法，为建文帝所囚；成祖即位，遣归藩，益骄恣，晟稍持之，王怒，谮晟，帝以王故诏诫晟，贻书岷王，称其父功，毋督过。寻交址简定复叛，佩征夷将军印讨之，战生厥江，败绩；张辅再出合讨，擒定送京师，晟留捕陈季扩，连战不能下，辅复出会晟，穷追至占城，获季扩，乃班师，晟亦受上赏。宣德元年，交址黎利势炽，诏晟会安远侯柳升进讨，升败死，晟亦退兵，群臣交劾，帝封其章示之。\n\n仁宗立，加太傅，铸征南将军印给之，沐氏继镇者，辄予印以为常。正统三年，麓川思任发反，晟抵金齿，与弟昂及都督方政会兵；政为前锋，破贼沿江诸寨，大军逐北至高黎共山下，再破之；明年复破其旧寨，政中伏死，官军败绩，晟引还，惭惧发病，至楚雄卒，赠定远王，谥忠敬。史称「晟席父兄业，用兵非所长，战数不利」，朝廷以其绝远且世将，宽假之；而滇人慑晟父子威信，庄事如朝廷，片楮下，土酋具威仪出郭迎，盥而后启，曰「此令旨也」。久镇置田园三百六十区，资财充牣，善事朝贵，赂遗不绝，以故得中外声。",
+  "tags": [
+    "明"
+  ],
+  "categories": [
+    "general"
+  ],
+  "primary": "general",
   "polity": [
     "ming"
   ],
@@ -21,9 +28,226 @@
       "lane": "general"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "mu-sheng",
+      "target": "zhang-fu",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "分道进讨安南，合军攻多邦城，夹岸迎战"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "zhu-yuanzhang",
+      "target": "mu-sheng",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "少凝重寡言笑喜读书，太祖爱之"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "zhu-yunwen",
+      "target": "mu-sheng",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "建文元年嗣西平侯，就镇云南"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "zhu-di",
+      "target": "mu-sheng",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "诏诫晟贻书岷王，拜征夷左副将军讨交址"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "zhu-gaochi",
+      "target": "mu-sheng",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "仁宗立加太傅，铸征南将军印给之"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "zhu-zhanji",
+      "target": "mu-sheng",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "宣德诏会柳升讨黎利，被劾封章示之"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "zhu-qizhen",
+      "target": "mu-sheng",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "正统三年征麓川，明年卒于军"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "mu-sheng",
+      "target": "mu-ying",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "沐英子，兄春无子，弟晟嗣爵镇滇"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
+  "experiences": [
+    {
+      "id": "si-xiping-hou",
+      "label": "建文元年嗣西平侯，就镇讨定诸蛮",
+      "year": 1399,
+      "yearAccuracy": "exact",
+      "yearNote": "本传明载「建文元年嗣侯」，建文元年即1399年。",
+      "place": "云南",
+      "note": "历官后军左都督；比就镇，何福已破擒刀干孟归思伦发；思伦发死后诸蛮分据其地，晟讨平之，以其地为三府二州五长官司，怒江西置屯卫千户所，麓川遂定。",
+      "sources": [
+        {
+          "work": "明史",
+          "part": "卷126·沐晟传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "zheng-jiaozhi-zuofujiang",
+      "label": "征夷左副将军出云南道讨交址",
+      "year": 1406,
+      "yearAccuracy": "exact",
+      "yearNote": "本传「明年大发兵讨交址」承永乐三年之叙；成祖本纪系「朱能为征夷将军，沐晟、张辅副之，帅师分道讨安南」于永乐四年，即1406年。",
+      "place": "交址",
+      "note": "与大将军张辅异道自云南入，由蒙自径野蒲斩木通道，夺猛烈、掤华诸关隘，舁舟夜出洮水渡富良江与辅会师，共破多邦城，捣东西二都，擒伪王黎季牦。",
+      "sources": [
+        {
+          "work": "明史",
+          "part": "卷126·沐晟传",
+          "kind": "classic"
+        },
+        {
+          "work": "明史",
+          "part": "卷6·成祖本纪",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "feng-qian-guo-gong",
+      "label": "论平交址功封黔国公",
+      "year": 1408,
+      "yearAccuracy": "exact",
+      "yearNote": "成祖本纪系「论平交阯功，进封张辅英国公，沐晟黔国公」于永乐六年秋七月，即1408年；本传载「论功封黔国公，岁禄三千石，予世券」。",
+      "note": "岁禄三千石，予世券，沐氏以公爵世镇云南自此始。",
+      "sources": [
+        {
+          "work": "明史",
+          "part": "卷126·沐晟传",
+          "kind": "classic"
+        },
+        {
+          "work": "明史",
+          "part": "卷6·成祖本纪",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "shengjue-jiang-baiji",
+      "label": "讨简定战生厥江败绩",
+      "year": 1408,
+      "yearAccuracy": "exact",
+      "yearNote": "成祖本纪系「交阯简定反，沐晟为征夷将军，讨之」于永乐六年八月、「沐晟及简定战于生厥江，败绩」于同年十二月丁酉，即1408年。",
+      "place": "生厥江",
+      "note": "交址简定复叛，命佩征夷将军印讨之，战生厥江败绩；后张辅复出会晟，穷追至占城获陈季扩，乃班师，晟亦受上赏。",
+      "sources": [
+        {
+          "work": "明史",
+          "part": "卷126·沐晟传",
+          "kind": "classic"
+        },
+        {
+          "work": "明史",
+          "part": "卷6·成祖本纪",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "xuande-tuibing-beihe",
+      "label": "会柳升讨黎利，退兵被劾",
+      "year": 1426,
+      "yearAccuracy": "exact",
+      "yearNote": "本传明载「宣德元年」，即1426年。",
+      "place": "交址",
+      "note": "交址黎利势炽，诏晟会安远侯柳升进讨；升败死，晟亦退兵，群臣交劾晟，帝封其章示之。",
+      "sources": [
+        {
+          "work": "明史",
+          "part": "卷126·沐晟传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "taoluchuan-zhuchuxiong",
+      "label": "征麓川惭惧发病，卒于楚雄",
+      "year": 1438,
+      "yearAccuracy": "exact",
+      "yearNote": "本传明载「正统三年，麓川思任发反」，正统三年即1438年。",
+      "endYear": 1439,
+      "endYearAccuracy": "exact",
+      "endYearNote": "本传叙「明年复破其旧寨」，政中伏死，晟引还惭惧发病，至楚雄卒；英宗前纪系「丁卯，黔国公沐晟卒于军」于正统四年三月，即1439年。",
+      "place": "金齿",
+      "note": "与弟昂及都督方政会兵，政为前锋破沿江诸寨、逐北至高黎共山；明年政中伏死官军败绩，晟引还惭惧发病，至楚雄卒，赠定远王谥忠敬。",
+      "sources": [
+        {
+          "work": "明史",
+          "part": "卷126·沐晟传",
+          "kind": "classic"
+        },
+        {
+          "work": "明史",
+          "part": "卷10·英宗前纪",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
       "work": "明史",
