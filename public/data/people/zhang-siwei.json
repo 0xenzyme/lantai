@@ -31,7 +31,44 @@
       "lane": "chancellor"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "zhang-juzheng",
+      "target": "zhang-siwei",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "由居正荐入阁，恂恂若属吏"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "lv-tiaoyang",
+      "target": "zhang-siwei",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "调阳衰数寝疾，小事由四维代拟旨"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "shen-shixing",
+      "target": "zhang-siwei",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "居正卒后相继柄政，务为宽大"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

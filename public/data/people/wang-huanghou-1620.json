@@ -20,7 +20,44 @@
       "lane": "consort"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "wang-huanghou-1620",
+      "target": "zhu-yijun",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "万历六年册立，正位中宫四十二年"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "li-taihou-1614",
+      "target": "wang-huanghou-1620",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "婆媳，孝端事之得其欢心"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "wang-huanghou-1620",
+      "target": "zheng-guifei",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "中宫四十二年，郑贵妃颛宠而后不较"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [
