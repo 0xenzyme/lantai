@@ -1856,8 +1856,9 @@
     {
       "source": "yang-sichang",
       "target": "lu-xiangsheng",
-      "type": "peer",
-      "note": "同为崇祯朝督师剿寇之臣"
+      "type": "rival",
+      "since": 1638,
+      "note": "主和议掣肘，戒毋浪战，夺尚书"
     },
     {
       "source": "lu-xiangsheng",
@@ -2125,13 +2126,13 @@
       "source": "zhu-youjian",
       "target": "ni-yuanlu",
       "type": "ruler-subject",
-      "note": "崇祯末以户部尚书掌度支，帑藏已尽而征调不已"
+      "note": "超拜户部尚书，帝眷甚，五日三赐对"
     },
     {
       "source": "li-zicheng",
       "target": "ni-yuanlu",
       "type": "rival",
-      "note": "大顺军破外城，元璐整衣冠北向再拜而自缢"
+      "note": "京师陷，元璐整衣冠拜阙，南向坐自缢"
     },
     {
       "source": "zhu-yousong",
@@ -5066,6 +5067,198 @@
       "target": "sun-chengzong",
       "type": "ruler-subject",
       "note": "崇祯召对平台，倚任勤王守御"
+    },
+    {
+      "source": "sun-chuanting",
+      "target": "yang-sichang",
+      "type": "rival",
+      "note": "移书争四正六隅，嗣昌衔之，劾其托疾下狱"
+    },
+    {
+      "source": "sun-chuanting",
+      "target": "zuo-liangyu",
+      "type": "peer",
+      "note": "檄良玉赴汝宁夹击"
+    },
+    {
+      "source": "sun-chuanting",
+      "target": "he-renlong",
+      "type": "ruler-subject",
+      "note": "总督三边，数罪斩贺人龙，一军乃定"
+    },
+    {
+      "source": "zhu-youjian",
+      "target": "lu-xiangsheng",
+      "type": "ruler-subject",
+      "note": "三赐尚方剑督天下援兵，召对问方略"
+    },
+    {
+      "source": "lu-xiangsheng",
+      "target": "li-zicheng",
+      "type": "rival",
+      "note": "确山、七顶山连破自成，歼其精骑"
+    },
+    {
+      "source": "sun-chuanting",
+      "target": "lu-xiangsheng",
+      "type": "peer",
+      "note": "崇祯十一年入卫，代象升督诸镇援军"
+    },
+    {
+      "source": "lu-xiangsheng",
+      "target": "cao-wenzhao",
+      "type": "peer",
+      "note": "文诏殁，象升慷慨洒泣激以忠义"
+    },
+    {
+      "source": "zhu-youjian",
+      "target": "chen-yan",
+      "type": "ruler-subject",
+      "note": "帝最倚信演，入辞被叱，谓一死不足蔽辜"
+    },
+    {
+      "source": "zhou-yanru",
+      "target": "chen-yan",
+      "type": "peer",
+      "note": "延儒罢相，演代为首辅，延儒党尽趋演门"
+    },
+    {
+      "source": "jiang-dejing",
+      "target": "chen-yan",
+      "type": "peer",
+      "note": "同辅政请代督师不许；演引藻德越德璟"
+    },
+    {
+      "source": "ni-yuanlu",
+      "target": "wen-tiren",
+      "type": "rival",
+      "note": "体仁嗾刘孔昭攻其冒封，落职闲住"
+    },
+    {
+      "source": "ni-yuanlu",
+      "target": "liu-zongzhou",
+      "type": "peer",
+      "note": "同里；冒封案联名奏辨王非妾"
+    },
+    {
+      "source": "ni-yuanlu",
+      "target": "chen-yan",
+      "type": "rival",
+      "note": "陈演忌之，讽魏藻德言其不习钱谷"
+    },
+    {
+      "source": "ni-yuanlu",
+      "target": "han-kuang",
+      "type": "peer",
+      "note": "崇祯初上疏力称韩爌忤珰清节"
+    },
+    {
+      "source": "zhu-youjian",
+      "target": "han-kuang",
+      "type": "ruler-subject",
+      "note": "崇祯初复为首辅，倚定逆案"
+    },
+    {
+      "source": "han-kuang",
+      "target": "wei-zhongxian",
+      "type": "rival",
+      "note": "拒其求援，后主逆案尽列其党"
+    },
+    {
+      "source": "han-kuang",
+      "target": "qian-longxi",
+      "type": "peer",
+      "note": "同主钦定逆案，并力救言官"
+    },
+    {
+      "source": "zhu-youjian",
+      "target": "zuo-liangyu",
+      "type": "ruler-subject",
+      "note": "帝专倚办贼，末路犹封宁南伯，然骄蹇不用命"
+    },
+    {
+      "source": "zhu-yousong",
+      "target": "zuo-liangyu",
+      "type": "ruler-subject",
+      "note": "弘光晋侯专委上流；身后军东下，朝命黄得功防剿"
+    },
+    {
+      "source": "ma-shiying",
+      "target": "zuo-liangyu",
+      "type": "rival",
+      "note": "传檄清君侧讨士英；马筑板矶城西防，良玉谓殆防我"
+    },
+    {
+      "source": "zuo-liangyu",
+      "target": "zhang-xianzhong",
+      "type": "rival",
+      "note": "玛瑙山破之擒其妻妾，南阳中两矢，然亦纵之逸"
+    },
+    {
+      "source": "zuo-liangyu",
+      "target": "li-zicheng",
+      "type": "rival",
+      "note": "郾城被围几陷，朱仙镇一夕先遁致全军溃，畏之东走"
+    },
+    {
+      "source": "zhu-youjian",
+      "target": "he-renlong",
+      "type": "ruler-subject",
+      "note": "姑夺职戴罪，密授孙传庭意诛之"
+    },
+    {
+      "source": "zuo-liangyu",
+      "target": "he-renlong",
+      "type": "peer",
+      "note": "玛瑙山偕破献忠；嗣昌许代其印，二人交恶"
+    },
+    {
+      "source": "yang-sichang",
+      "target": "he-renlong",
+      "type": "peer",
+      "note": "私许代左良玉复食言，三檄会师不至"
+    },
+    {
+      "source": "he-renlong",
+      "target": "li-zicheng",
+      "type": "rival",
+      "note": "围陇州移书劝降不报；新蔡襄城对垒先走"
+    },
+    {
+      "source": "he-renlong",
+      "target": "zhang-xianzhong",
+      "type": "rival",
+      "note": "玛瑙山破其众千三百级，阳平百丈拒之"
+    },
+    {
+      "source": "zhu-youjian",
+      "target": "cao-wenzhao",
+      "type": "ruler-subject",
+      "note": "敕诸将限三月平贼，殁后痛悼赠恤建祠"
+    },
+    {
+      "source": "cao-wenzhao",
+      "target": "xiong-tingbi",
+      "type": "peer",
+      "note": "从军辽左历事廷弼，积功至游击"
+    },
+    {
+      "source": "cao-wenzhao",
+      "target": "sun-chengzong",
+      "type": "peer",
+      "note": "从军辽左历事承宗，麾下旧部"
+    },
+    {
+      "source": "cao-wenzhao",
+      "target": "zuo-liangyu",
+      "type": "peer",
+      "note": "崇祯三年同伏玉田洪桥，复四城同进秩"
+    },
+    {
+      "source": "cao-wenzhao",
+      "target": "li-zicheng",
+      "type": "rival",
+      "note": "偕诸将合剿屡大克，湫头镇追贼遇伏死"
     }
   ],
   "events": [
