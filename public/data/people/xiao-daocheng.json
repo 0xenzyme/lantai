@@ -7,7 +7,7 @@
   "death": 482,
   "deathAccuracy": "exact",
   "title": "代宋建齐，尚节俭而国祚短",
-  "bio": "东海兰陵人，萧何二十四世孙。宋末以军功至南兖州刺史，平桂阳王之乱，遂执朝政，升明三年受宋顺帝禅，国号齐，改元建元。在位四年，务行节俭，曰「使我治天下十年，当使黄金与土同价」。谥高帝，建元四年崩，年五十六。",
+  "bio": "东海兰陵人，萧何二十四世孙，父承之以军功见重于宋。太祖以元嘉四年丁卯岁生，姿表英异，龙颙钟声，鳞文遍体。儒士雷次宗立学于鸡笼山，太祖年十三受业，治礼及左氏春秋。后以军功累迁：征沔北蛮、伐索虏，至盱眙与虏遇战败绩，事宁还京师；又领偏军征仇池，拔談堤城，闻文帝崩乃烧城还南郑，袭爵晋兴县五等男。明帝时平东诸贼，一日破贼十二垒，迁骁骑将军、封西阳县侯。泰始三年镇淮阴，遣军主高道庆以数百张弩浮舰淮中遥射城外虏，虏骑相引避之，遂解角城之围；又讨索儿于石梁、葛冢，贼马自相践踏而死，索儿走向钟离。明帝常嫌太祖非人臣相，遣吴喜北使，令留军破釜，自持银壶酒封赐太祖；太祖戎衣出门迎，即酌饮之，帝意乃悦。\n\n元徽二年五月桂阳王休范自寻阳举兵逼建康，太祖力主「请顿新亭以当其锋；征北可以见甲守白下」，元帝从之。太祖亲赴新亭督战，单人单车白服临阵；休范以长斧斫陈显达，而建宁殿宿卫杨运发强弩遏锋，未时张敬儿斩休范首，太祖遣队主陈灵宝送首还台，乱遂平。其后废杀苍梧王，迎立顺帝，与袁粲、褚渊、刘勔共掌机要。升明二年正月沈攸之攻郢城不克，众溃自经，传首京邑，太祖旋镇东府，假黄钺西讨之事遂定，又诛黄回。\n\n升明三年进位相国、封齐公，同年辛卯宋帝禅位，下诏称天人之望有归，太祖乃即皇帝位，国号齐，改元建元，大赦改元。\n\n在位务行节俭：大明泰始以来相承奢侈，百姓成俗，太祖辅政时已罢御府、省二尚方诸饰玩，至是又上表禁民间华伪杂物凡十七条，务欲移风易俗。又减皇后东侧兵仗鼓吹，撤斋饰依宋明帝泰始故事，意者在整饬虚费、重本务实。建元四年三月壬戌太祖崩，太子即位，谥庙号高帝。齐祚仅二十余年，然江左政权由此完成自刘宋以来的又一次禅代。",
   "tags": [
     "南朝",
     "南齐"
@@ -66,6 +66,162 @@
       "topicIds": [
         "nanbei"
       ]
+    },
+    {
+      "source": "shen-youzhi",
+      "target": "xiao-daocheng",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "升明二年西讨，攸之自经"
+      ],
+      "topicIds": [
+        "nanbei"
+      ]
+    },
+    {
+      "source": "xiao-daocheng",
+      "target": "xiao-luan",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "齐高帝抚育始安王子鸾"
+      ],
+      "topicIds": [
+        "nanbei"
+      ]
+    },
+    {
+      "source": "xiao-daocheng",
+      "target": "chu-yuan",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "元徽末引渊定策废立，建齐以渊为佐命录尚书"
+      ],
+      "topicIds": [
+        "nanbei"
+      ]
+    },
+    {
+      "source": "liu-yu-cangwu",
+      "target": "xiao-daocheng",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "顺人情废立，敬则、玉夫弑帝，道成迎立顺帝"
+      ],
+      "topicIds": [
+        "nanbei"
+      ]
+    },
+    {
+      "source": "xiao-daocheng",
+      "target": "wang-jian-nanchang",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "升明右长史佐命，礼仪禅策多出其手"
+      ],
+      "topicIds": [
+        "nanbei"
+      ]
+    },
+    {
+      "source": "chen-xianda",
+      "target": "xiao-daocheng",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "泰始军功佐道成创业"
+      ],
+      "topicIds": [
+        "nanbei"
+      ]
+    },
+    {
+      "source": "xiao-daocheng",
+      "target": "jiang-yan",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "昇明初召掌表记，问沈攸之五胜五败"
+      ],
+      "topicIds": [
+        "nanbei"
+      ]
+    },
+    {
+      "source": "xiao-daocheng",
+      "target": "xie-tiao",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "高宗辅政，掌霸府文笔"
+      ],
+      "topicIds": [
+        "nanbei"
+      ]
+    },
+    {
+      "source": "gao-lian",
+      "target": "xiao-daocheng",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "魏责其使结道成，琏申辩乞恕"
+      ],
+      "topicIds": [
+        "nanbei"
+      ]
+    },
+    {
+      "source": "liu-zhirong",
+      "target": "xiao-daocheng",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "年十余归太祖，嫡妻，建元追尊高昭皇后"
+      ],
+      "topicIds": [
+        "nanbei"
+      ]
+    },
+    {
+      "source": "xiao-daocheng",
+      "target": "wang-jingze",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "密奉太祖，定策诛苍梧"
+      ],
+      "topicIds": [
+        "nanbei"
+      ]
+    },
+    {
+      "source": "xiao-daocheng",
+      "target": "wang-sengqian",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "建元侍中尹，赌书称臣书与陛下并第一"
+      ],
+      "topicIds": [
+        "nanbei"
+      ]
+    },
+    {
+      "source": "xiao-daocheng",
+      "target": "yuan-can",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "升明之夜攻石头殄粲"
+      ],
+      "topicIds": [
+        "nanbei"
+      ]
     }
   ],
   "events": [
@@ -81,6 +237,51 @@
     "萧道成",
     "萧绍伯",
     "齐高帝"
+  ],
+  "experiences": [
+    {
+      "id": "xiao-daocheng-dai-song",
+      "label": "萧道成代宋",
+      "yearAccuracy": "unknown",
+      "event": "xiao-daocheng-dai-song",
+      "note": "升明三年受宋顺帝禅，国号齐，改元建元，宋亡而南齐立。",
+      "sources": [
+        {
+          "work": "南齐书",
+          "part": "高帝纪",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "ping-guiyang-xiufan",
+      "label": "新亭破桂阳王休范",
+      "year": 474,
+      "yearAccuracy": "exact",
+      "place": "新亭",
+      "note": "元徽二年自单车白服出新亭督战，杨运长强弩遏锋，张敬儿斩休范首，乱遂平。",
+      "sources": [
+        {
+          "work": "南齐书",
+          "part": "高帝纪",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "ta-shen-youzhi",
+      "label": "讨平沈攸之",
+      "year": 478,
+      "yearAccuracy": "exact",
+      "note": "升明二年沈攸之举兵，太祖即假黄钺西讨，闻攸之自经，旋镇东府。",
+      "sources": [
+        {
+          "work": "南齐书",
+          "part": "高帝纪",
+          "kind": "classic"
+        }
+      ]
+    }
   ],
   "sources": [
     {

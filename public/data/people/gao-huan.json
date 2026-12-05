@@ -7,7 +7,7 @@
   "death": 547,
   "deathAccuracy": "exact",
   "title": "东魏权臣，北齐之基，玉壁折戟",
-  "bio": "渤海蓨人，本出怀朔镇兵户。从尔朱荣，后得六镇余众，讨灭尔朱氏，立孝静帝，迁都邺，自居晋阳，东魏政皆出之。天平四年围玉壁，攻城五十余日，士卒死者七万，疾作而退。武定五年卒于晋阳，年五十二，子澄、洋相继，遂建北齐。",
+  "bio": "高欢字贺六浑，渤海蓨人，六世祖隐仕慕容氏，皇考树世居怀朔镇。欢生而深沉大度，轻财重士，为豪侠所宗；初为镇队，后事尒朱荣，屡建言清帝侧、霸业可成，深得信任，晋州大聚货赂以结兆部诸将。孝庄诛荣后，欢阴谋离贰，以六镇降卒缔造武装，信都建义，韩陵一战破兆，入邺立孝武，再破天光、度律，奠定东魏根基。\n\n此后欢修晋阳宫府为大丞相府，挟天子以令群臣，迁孝静于邺，自拥实权，与宇文泰东西对峙。军旅号令严整，知人善任，沙苑、邙山诸役与西魏互胜互败；外交上抚阿至罗、费也头等部，内诛高乾兄弟以固专断。侯景恃功飞扬，欢察其难驭而预留慕容绍宗，顾命诸子仍以鲜卑旧将腹心辅政。邺下立旌旗、晋阳练甲兵，东魏号令实出一门。\n\n武定四年，欢西伐围韦孝宽于玉壁，起土山、凿地道，又连夜移汾水，孝宽出铁面、夺土山反攻；顿军五旬不下，士卒死者七万人，聚为一冢。军中有星坠营、众驴齐鸣，欢本已染疾，乃舆疾班师，并表解中外都督，西魏扬言中流弩。欢闻之勉起见诸贵，使斛律金作《敕勒歌》，哀感涕下。玉壁虽挫锐气，未伤欢根本权柄，河漳之间仍听命晋阳。\n\n武定五年正月，欢崩于晋阳，年五十二，秘不发丧。顾命世子澄与段韶等守邺、辅政，仍以斛律金、厙狄干为腹心。子澄、洋相继秉政，终受禅建齐，追尊神武皇帝。史载其性周给、赏罚明察，起自镇兵而入中枢，以邙洛、玉壁之兵燹成就两代北齐之业，亦留下东西分裂格局下权臣政治的典型路径。欢尝镇晋阳而低仰洛阳，以汉礼饰魏朝，开府仪同与大将英名，后世追崇帝号，正见其由卒伍入权枢、化乱治之一的轨迹。其用兵则驭六镇降附为宗，禁约部曲者待以恩信，谓「宋公仁厚，不可与之争长短」，关中诸将亦惮其纪律，故东魏虽与西魏对峙，终保河漳为争霸之本。",
   "tags": [
     "北朝",
     "东魏",
@@ -104,6 +104,246 @@
       "topicIds": [
         "nanbei"
       ]
+    },
+    {
+      "source": "gao-ang",
+      "target": "gao-huan",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "信都合兵，常以前驱统汉部曲"
+      ],
+      "topicIds": [
+        "nanbei"
+      ]
+    },
+    {
+      "source": "gao-huan",
+      "target": "yuan-gong",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "邙山后废节闵帝立元修"
+      ],
+      "topicIds": [
+        "nanbei"
+      ]
+    },
+    {
+      "source": "gao-huan",
+      "target": "gao-huan-shangdang",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "神武第七子，幼时称似我"
+      ],
+      "topicIds": [
+        "nanbei"
+      ]
+    },
+    {
+      "source": "gao-huan",
+      "target": "duan-shao",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "武定末神武顾命世宗：军旅大事宜与段孝先共筹"
+      ],
+      "topicIds": [
+        "nanbei"
+      ]
+    },
+    {
+      "source": "gao-huan",
+      "target": "yang-yin",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "神武引置行台，传载祭天克邺与哀怜"
+      ],
+      "topicIds": [
+        "nanbei"
+      ]
+    },
+    {
+      "source": "gao-huan",
+      "target": "hulv-jin",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "信都起义，金赞翼成王业"
+      ],
+      "topicIds": [
+        "nanbei"
+      ]
+    },
+    {
+      "source": "gao-huan",
+      "target": "murong-shaozong",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "遗命侯景反以绍宗当"
+      ],
+      "topicIds": [
+        "nanbei"
+      ]
+    },
+    {
+      "source": "erzhu-zhao",
+      "target": "gao-huan",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "韩陵败兆，赤谼岭自缢"
+      ],
+      "topicIds": [
+        "nanbei"
+      ]
+    },
+    {
+      "source": "gao-cheng",
+      "target": "gao-huan",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "神武长子，军国筹策皆预之"
+      ],
+      "topicIds": [
+        "nanbei"
+      ]
+    },
+    {
+      "source": "gao-huan",
+      "target": "cui-xian",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "书邺下诸贵称中尉不避豪强"
+      ],
+      "topicIds": [
+        "nanbei"
+      ]
+    },
+    {
+      "source": "du-luozhou",
+      "target": "gao-huan",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "高欢曾从洛周军，丑其行事而逃脱"
+      ],
+      "topicIds": [
+        "nanbei"
+      ]
+    },
+    {
+      "source": "gao-guiyan",
+      "target": "gao-huan",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "神武族弟，九岁迎养清河王岳家"
+      ],
+      "topicIds": [
+        "nanbei"
+      ]
+    },
+    {
+      "source": "gao-huan",
+      "target": "gao-jun",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "神武第三子，早慧后更被宠"
+      ],
+      "topicIds": [
+        "nanbei"
+      ]
+    },
+    {
+      "source": "gao-huan",
+      "target": "gao-longzhi",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "起义山东心腹，册为从弟改姓高"
+      ],
+      "topicIds": [
+        "nanbei"
+      ]
+    },
+    {
+      "source": "gao-huan",
+      "target": "sun-teng",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "信都旧勋，入邺领尚书令"
+      ],
+      "topicIds": [
+        "nanbei"
+      ]
+    },
+    {
+      "source": "gao-huan",
+      "target": "wang-sizheng",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "颍川被东魏高岳等围攻"
+      ],
+      "topicIds": [
+        "nanbei"
+      ]
+    },
+    {
+      "source": "gao-huan",
+      "target": "wei-xiaokuan",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "武定四年倾众攻玉璧六旬不下"
+      ],
+      "topicIds": [
+        "nanbei"
+      ]
+    },
+    {
+      "source": "gao-huan",
+      "target": "yuan-lang",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "齐献武王推举监护"
+      ],
+      "topicIds": [
+        "nanbei"
+      ]
+    },
+    {
+      "source": "gao-huan",
+      "target": "yuan-xiu",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "韩陵后奉养即位"
+      ],
+      "topicIds": [
+        "nanbei"
+      ]
+    },
+    {
+      "source": "gao-huan",
+      "target": "yuan-ye",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "韩陵后废黜东海王"
+      ],
+      "topicIds": [
+        "nanbei"
+      ]
     }
   ],
   "events": [
@@ -152,6 +392,53 @@
     "高欢",
     "高贺六浑",
     "齐神武帝"
+  ],
+  "experiences": [
+    {
+      "id": "gao-huan-hanling",
+      "label": "韩陵大败尔朱兆",
+      "year": 531,
+      "yearAccuracy": "exact",
+      "place": "韩陵",
+      "note": "韩陵圆阵破尒朱兆等，邺城遂定。",
+      "sources": [
+        {
+          "work": "北齐书",
+          "part": "神武帝纪",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "gao-huan-yubi",
+      "label": "围玉壁无功而还",
+      "year": 546,
+      "yearAccuracy": "exact",
+      "place": "玉壁",
+      "note": "顿军五旬，士卒死者七万，舆疾班师。",
+      "sources": [
+        {
+          "work": "北齐书",
+          "part": "神武帝纪",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "gao-huan-death",
+      "label": "崩于晋阳",
+      "year": 547,
+      "yearAccuracy": "exact",
+      "place": "晋阳",
+      "note": "武定五年正月崩，时年五十二，秘丧寻定禅基。",
+      "sources": [
+        {
+          "work": "北齐书",
+          "part": "神武帝纪",
+          "kind": "classic"
+        }
+      ]
+    }
   ],
   "sources": [
     {

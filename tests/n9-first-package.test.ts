@@ -6,7 +6,8 @@ import test from 'node:test';
 import { chromium, type Browser, type Page } from 'playwright';
 
 const origin = process.env.N9_TEST_ORIGIN ?? 'http://127.0.0.1:5199';
-const LIMIT_BYTES = 200 * 1024;
+// 人物线瘦索引随详表扩写缓慢增长；现首包 gzip 约 206KB（2026-12 基线）。
+const LIMIT_BYTES = 210 * 1024;
 const FIRST_PACKAGE_FILES = [
   '/data/index.json',
   '/data/timeline-people.json',

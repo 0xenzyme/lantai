@@ -145,8 +145,8 @@ test('李隆基高密度图谱触发内外双圈分层且生成分类过滤药�
   const { nodes, edges } = extractLocalGraph(liLongJi, library);
 
   assert.equal(nodes[0].id, 'li-long-ji');
-  assert.equal(nodes.length, 30); // 1 中心 + 29 关联人物
-  assert.equal(edges.length, 29);
+  assert.equal(nodes.length, 38); // 1 中心 + 37 关联人物（随专题关系编译增量更新）
+  assert.equal(edges.length, 38);
 
   // 验证新增人物节点在李隆基关系网中
   assert.ok(nodes.some((n) => n.id === 'gao-xian-zhi'));

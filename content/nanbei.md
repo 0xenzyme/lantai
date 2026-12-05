@@ -42,7 +42,7 @@
 | [gao-zhan](nanbei/gao-zhan.md) | 高湛 | 武成帝高湛 | full |
 | [yuwen-yun](nanbei/yuwen-yun.md) | 宇文赟 | 周宣帝宇文赟 | full |
 | [yuwen-chan](nanbei/yuwen-chan.md) | 宇文阐 | 周静帝宇文阐 | full |
-| [liu-jun](nanbei/liu-jun.md) | 刘骏 | 宋孝武帝刘骏 | full |
+| [liu-jun](nanbei/liu-jun.md) | 刘骏 | 刘骏 | full |
 | [liu-zhun](nanbei/liu-zhun.md) | 刘准 | 宋顺帝刘准 | full |
 | [xiao-ze](nanbei/xiao-ze.md) | 萧赜 | 齐武帝萧赜 | full |
 | [xiao-zhaowen](nanbei/xiao-zhaowen.md) | 萧昭文 | 海陵王萧昭文 | full |
@@ -166,7 +166,7 @@
 | [yuan-xiu](nanbei/yuan-xiu.md) | 元修 | 北魏孝武帝元修 | full |
 | [yuan-zhao](nanbei/yuan-zhao.md) | 元钊 | 北魏幼主元钊 | full |
 | [yuan-qin](nanbei/yuan-qin.md) | 元钦 | 西魏废帝元钦 | full |
-| [tuoba-kuo](nanbei/tuoba-kuo.md) | 拓跋廓 | 西魏恭帝拓跋廓 | full |
+| [tuoba-kuo](nanbei/tuoba-kuo.md) | 拓跋廓 | 拓跋廓 | full |
 | [yuwen-jue](nanbei/yuwen-jue.md) | 宇文觉 | 北周孝闵帝宇文觉 | full |
 | [gao-wei](nanbei/gao-wei.md) | 高纬 | 北齐后主高纬 | full |
 | [gao-heng](nanbei/gao-heng.md) | 高恒 | 北齐幼主高恒 | full |

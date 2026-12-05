@@ -65,7 +65,13 @@ test('五代字数体检单列九篇史料不足的传记，不将其列为待�
   assert.match(text, /杨诏.+追捕段思平/);
   assert.equal(report.people?.find((item) => item.id === 'gao-xingzhou')?.biographyLength?.minimum, 700);
   assert.equal(report.people?.find((item) => item.id === 'yang-ningshi')?.biographyLength?.minimum, 500);
-  assert.deepEqual(auditPeople(data, 'tang').biographyLength.sourceLimited, []);
+  const tangLimited = auditPeople(data, 'tang').biographyLength.sourceLimited;
+  assert.deepEqual(
+    tangLimited.map(({ id }) => id),
+    ['wang-huian'],
+    '唐代仅惠安皇后王氏登记史料不足',
+  );
+  assert.ok(tangLimited[0].reason.includes('惠安皇后'));
 });
 
 test('经历智能联想工具能正确识别李世民已挂载的核心历史事件', () => {
@@ -85,10 +91,9 @@ test('经历智能联想工具能正确提取诸葛亮的核心三国事件', ()
   const result = suggestExperiencesForPerson(data, 'zhuge-liang');
 
   assert.equal(result.person.id, 'zhuge-liang');
-  assert.ok(result.directSuggestions.length >= 6);
-
-  const eventIds = new Set(result.directSuggestions.map((s) => s.eventId));
-  assert.ok(eventIds.has('chibi-zhizhan'), '应包含赤壁之战');
-  assert.ok(eventIds.has('baidi-tuogu'), '应包含白帝托孤');
-  assert.ok(eventIds.has('zhuge-liang-beifa'), '应包含诸葛亮北伐');
+  const linkedIds = new Set(result.alreadyLinked.map((s) => s.eventId));
+  assert.ok(linkedIds.has('chibi-zhizhan'), '应已挂载赤壁之战');
+  assert.ok(linkedIds.has('baidi-tuogu'), '应已挂载白帝托孤');
+  assert.ok(linkedIds.has('zhuge-liang-beifa'), '应已挂载诸葛亮北伐');
+  assert.ok(result.directSuggestions.length >= 4, '未挂载的直接参与事件仍应有多条候选');
 });

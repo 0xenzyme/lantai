@@ -42,7 +42,7 @@ test('M5 真实 Collection 只开放已有四个视图并保留显式关系', ()
     'kong-zi': ['chunqiu'],
     'yan-hui': [],
     'zeng-zi': [],
-    'meng-zi': [],
+    'meng-zi': ['meng-zi'],
     'zhu-xi': ['sishu-zhangju-jizhu', 'bailudong-shuyuan-jieshi'],
   };
   for (const member of realCollection.members) {

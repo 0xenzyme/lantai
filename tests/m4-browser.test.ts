@@ -118,7 +118,7 @@ test('M4 Chrome 内容发现、返回、四档视口、异常与年表回归', {
 
   await page.goto(`${origin}/people?dynasty=tang&category=poetry&sort=birth&view=grid`);
   await ready(page, '.lt-person-card');
-  assert.equal(await page.locator('.lt-person-card').count(), 10);
+  assert.equal(await page.locator('.lt-person-card').count(), 11);
   await page.evaluate(() => scrollTo(0, 500));
   const sourceScroll = await page.evaluate(() => scrollY);
   await page
