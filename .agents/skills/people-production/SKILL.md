@@ -85,7 +85,7 @@ metadata:
 - `npm run people:suggest-events -- <person-id>`：从公共事件库检索已包含该人物的事件，输出可直接改用的 `experiences` 片段和同场人物。
 - `npm run relations:candidates -- <topic> <person-id>`：检索同代重叠轴上人物，辅助构筑局部关系图谱。
 - `npm run people:batch:init -- …`：建分片批次目录，放下正式原文草稿起点与 `existingRelations` 参考。
-- `npm run people:batch:check -- --id <批次id> --person <人物id> [--json]`：单人自检（格式、claim 映射、`raw/` 摘录逐字、升档完整度、人物 lint、全局投影），输出 `proposalHash` 指纹。交接前必须通过。
+- `npm run people:batch:check -- --id <批次id> --person <人物id> [--json]`：单人自检（格式、claim 映射、`raw/` 摘录逐字、人物 lint、全局投影），另给出非阻断的升档完整度提示；输出 `proposalHash` 指纹。交接前必须通过。
 - `npm run people:evidence:check -- --batch <batch.json>`：对单文件 `batch.json` 逐条核验 `raw/` 繁体摘录。
 
 ## 按反馈继续
