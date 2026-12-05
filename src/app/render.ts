@@ -20,7 +20,17 @@ import {
   type LayoutItem,
 } from './layout';
 import { EVENT_COLORS, paletteFor, ribbonBand, type Palette } from './skins';
-import { FONT_SANS, FONT_SERIF, clamp, fmtYear, personFrom, personTo, pickStep, roundRect } from './util';
+import {
+  FONT_SANS,
+  FONT_SERIF,
+  clamp,
+  fmtYear,
+  hasTimelineDate,
+  personFrom,
+  personTo,
+  pickStep,
+  roundRect,
+} from './util';
 import {
   contentH,
   ctx,
@@ -53,6 +63,7 @@ export function peopleSpan(topic: Topic): [number, number] {
   }
   let [lo, hi] = topic.meta.range;
   for (const person of topic.people) {
+    if (!hasTimelineDate(person.birth, person.death)) continue;
     lo = Math.min(lo, personFrom(person.birth, person.death));
     hi = Math.max(hi, personTo(person.birth, person.death));
   }

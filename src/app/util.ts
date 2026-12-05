@@ -51,3 +51,7 @@ export function personFrom(birth: number | undefined, death: number | undefined)
 export function personTo(birth: number | undefined, death: number | undefined): number {
   return death != null ? death : (birth ?? 0) + 40;
 }
+
+export function hasTimelineDate(birth: number | undefined, death: number | undefined): boolean {
+  return birth != null || death != null;
+}

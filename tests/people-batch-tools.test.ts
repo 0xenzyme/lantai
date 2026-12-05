@@ -93,6 +93,35 @@ test('bio 不接受 Markdown 标题，详情页按空行分段，卡片只取首
   assert.equal(cardBio(undefined), undefined);
 });
 
+test('已独立登记史料不足的人物可保留未知生卒年', () => {
+  const person: RegistryPerson = {
+    id: 'zhu-yanxi',
+    name: '朱延禧',
+    display: '朱延禧',
+    profile: 'full',
+    gender: 'male',
+    polity: ['ming'],
+    categories: ['chancellor'],
+    primary: 'chancellor',
+    birthAccuracy: 'unknown',
+    deathAccuracy: 'unknown',
+    sources: [{ work: '明史', part: '卷110·宰辅年表', kind: 'classic' }],
+    bio: '可核的任职经历。',
+  };
+  const checkedGap = lintRegistryPerson(person, new Set(['chancellor']), new Set(['ming']));
+  assert.equal(
+    checkedGap.some((message) => message.message === '生卒年全为空'),
+    false,
+  );
+
+  const unregistered = lintRegistryPerson(
+    { ...person, id: 'unregistered-unknown-years' },
+    new Set(['chancellor']),
+    new Set(['ming']),
+  );
+  assert.ok(unregistered.some((message) => message.message === '生卒年全为空'));
+});
+
 test('体检看板按分类词表回退主分类，并标出已升级人物', () => {
   const report = auditPeople(loadPipeline(resolve('pipeline')), 'song', { includePeople: true });
   assert.equal(report.byTopic.length, 1);

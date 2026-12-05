@@ -1,6 +1,6 @@
 import type { EventRecord, EventType, Person, Topic } from '../types';
 import { EVENT_COLORS, TYPE_NAMES } from './skins';
-import { personFrom, personTo } from './util';
+import { hasTimelineDate, personFrom, personTo } from './util';
 
 export const AXIS_H = 48;
 export const STRIP_H = 40;
@@ -116,7 +116,7 @@ export function buildPeopleLayout(topic: Topic, hiddenLanes: Set<string>, pitch:
   for (const lane of topic.lanes) {
     if (hiddenLanes.has(lane.id)) continue;
     const members = topic.people
-      .filter((person) => person.lane === lane.id)
+      .filter((person) => person.lane === lane.id && hasTimelineDate(person.birth, person.death))
       .sort((a, b) => personFrom(a.birth, a.death) - personFrom(b.birth, b.death) || (a.order ?? 99) - (b.order ?? 99));
     const packed = pack(
       members,
@@ -219,6 +219,7 @@ const WAR_TYPES: EventType[] = ['military', 'rebellion'];
 const HISTORY_TYPES: EventType[] = ['political', 'institutional', 'diplomatic', 'cultural'];
 
 function personOverlapsDomain(person: Person, domain: [number, number] | undefined): boolean {
+  if (!hasTimelineDate(person.birth, person.death)) return false;
   return overlapsDomain(personFrom(person.birth, person.death), personTo(person.birth, person.death), domain);
 }
 

@@ -72,6 +72,27 @@ test('合法专题通过校验', () => {
   assert.deepEqual(validateTopic(topic(), 'han'), []);
 });
 
+test('生卒均不可考的人物可保留在专题数据中', () => {
+  assert.deepEqual(
+    validateTopic(
+      topic({
+        people: [
+          {
+            id: 'undated',
+            name: '未详',
+            display: '未详',
+            lane: 'lane-a',
+            birthAccuracy: 'unknown',
+            deathAccuracy: 'unknown',
+          },
+        ],
+      }),
+      'han',
+    ),
+    [],
+  );
+});
+
 test('专题校验覆盖泳道、生卒顺序与 id 重复', () => {
   const problems = validateTopic(
     topic({

@@ -478,9 +478,8 @@ export function validateTopic(topic: Topic, expectedId?: string): string[] {
   for (const person of topic.people ?? []) {
     const tag = `人物 ${person.id}`;
     if (!laneIds.has(person.lane)) problems.push(`${tag} 引用了不存在的泳道 ${person.lane}`);
-    if (person.birth === undefined && person.death === undefined) {
-      problems.push(`${tag} 生卒年全为空`);
-    }
+    // Compiled topic data can contain a source-limited person with both years unknown.
+    // Pipeline lint keeps this state restricted to independently confirmed source gaps.
     if (person.birth !== undefined && person.death !== undefined && person.birth > person.death) {
       problems.push(`${tag} 生年晚于卒年`);
     }

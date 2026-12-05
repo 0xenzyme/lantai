@@ -110,6 +110,17 @@ test('缺生卒年时按前后 40 年补齐', () => {
   );
 });
 
+test('生卒均不可考的人物不绘制到时间轴上', () => {
+  const undated = person({ id: 'undated', birthAccuracy: 'unknown', deathAccuracy: 'unknown' });
+  const scoped = topic({ people: [undated] });
+
+  assert.deepEqual(buildPeopleLayout(scoped, new Set(), PITCH)[0].items, []);
+  const combined = buildCombinedLayout(scoped, [], new Set(), { people: true, war: false, history: false }, PITCH, {
+    domain: [-200, 200],
+  });
+  assert.deepEqual(combined[0].items, []);
+});
+
 test('barTop 在行距内垂直居中', () => {
   const lane = buildPeopleLayout(topic(), new Set(), PITCH)[0];
   assert.equal(barTop(lane, 0), lane.y + LANE_TITLE_H + (PITCH - BAR_H) / 2);

@@ -24,7 +24,7 @@ import {
 } from './layout';
 import { createLibrary, ensureEventLines, ensureLine, findTopicEntry, loadTopicData, type TimeLineId } from './model';
 import { invalidatePalette, paletteFor } from './skins';
-import { clamp, esc, fmtYear, personFrom, personTo } from './util';
+import { clamp, esc, fmtYear, hasTimelineDate, personFrom, personTo } from './util';
 import {
   announce,
   buildLanePanel,
@@ -526,7 +526,7 @@ async function selectAndReveal(selection: Selection, sync = true, keepDomain = f
         state.viewId = state.topic?.views.find((view) => !view.people)?.id ?? null;
         buildLanePanel();
       }
-      if (!keepDomain && !restoringTimeline) {
+      if (!keepDomain && !restoringTimeline && hasTimelineDate(person.birth, person.death)) {
         centerDomain((personFrom(person.birth, person.death) + personTo(person.birth, person.death)) / 2, 180);
       }
       if (!restoringTimeline) {
@@ -623,7 +623,7 @@ function adjustCompareDomain(): void {
   let maxYear = -Infinity;
   for (const id of ids) {
     const p = state.topic?.people.find((item) => item.id === id) ?? state.library.personById.get(id);
-    if (!p) continue;
+    if (!p || !hasTimelineDate(p.birth, p.death)) continue;
     const b = personFrom(p.birth, p.death);
     const d = personTo(p.birth, p.death);
     if (b < minYear) minYear = b;
