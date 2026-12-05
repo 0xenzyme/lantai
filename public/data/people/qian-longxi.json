@@ -31,7 +31,32 @@
       "lane": "chancellor"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "han-kuang",
+      "target": "qian-longxi",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "同主钦定逆案，并力救言官"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "huang-daozhou",
+      "target": "qian-longxi",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "三疏救故相龙锡，坐降调而龙锡得减死"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [
