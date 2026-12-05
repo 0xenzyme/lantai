@@ -85,7 +85,7 @@
 | [yan-yiwang](zhanguo/yan-yiwang.md) | 燕易王 | 燕易王 | full |
 | [yan-kuaiwang](zhanguo/yan-kuaiwang.md) | 燕王哙 | 燕王哙 | full |
 | [yan-wuchengwang](zhanguo/yan-wuchengwang.md) | 燕武成王 | 燕武成王 | full |
-| [yan-xiaowang](zhanguo/yan-xiaowang.md) | 燕王喜 | 燕王喜 | full |
+| [yan-xiaowang](zhanguo/yan-xiaowang.md) | 燕孝王 | 燕孝王 | full |
 | [zhou-weiliewang](zhanguo/zhou-weiliewang.md) | 周威烈王 | 周威烈王 | full |
 | [zhou-anwang](zhanguo/zhou-anwang.md) | 周安王 | 周安王 | full |
 | [zhou-xianwang](zhanguo/zhou-xianwang.md) | 周显王 | 周显王 | full |
