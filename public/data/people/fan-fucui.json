@@ -30,7 +30,20 @@
       "lane": "chancellor"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "cai-guoyong",
+      "target": "fan-fucui",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "同日入阁五人，骤增阁臣之列"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "experiences": [

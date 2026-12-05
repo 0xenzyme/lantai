@@ -31,7 +31,32 @@
       "lane": "end"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "gu-bingqian",
+      "target": "wei-guangwei",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "同日拜命，共点缙绅便览逐正人"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "gu-bingqian",
+      "target": "zhang-ruitu",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "同为依媚取容之阁臣，逆案同坐赎徒为民"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

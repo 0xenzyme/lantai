@@ -30,7 +30,32 @@
       "lane": "chancellor"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "cai-guoyong",
+      "target": "zhang-sizhi",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "本传谓与四知同列皆庸才，碌碌无所见"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "wei-zhaocheng",
+      "target": "zhang-sizhi",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "同日拜相，同阁四载，《明史》谓庸劣充位"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [
