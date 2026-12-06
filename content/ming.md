@@ -81,7 +81,7 @@
 | [cai-guoyong](ming/cai-guoyong.md) | 蔡国用 | 蔡国用 | full |
 | [fan-fucui](ming/fan-fucui.md) | 范复粹 | 范复粹 | full |
 | [zhang-sizhi](ming/zhang-sizhi.md) | 张四知 | 张四知 | full |
-| [wei-zhaocheng](ming/wei-zhaocheng.md) | 魏炤乘 | 魏炤乘 | full |
+| [wei-zhaocheng](ming/wei-zhaocheng.md) | 魏照乘 | 魏照乘 | full |
 | [chang-yuchun](ming/chang-yuchun.md) | 常遇春 | 常遇春 | full |
 | [xu-da](ming/xu-da.md) | 徐达 | 徐达 | full |
 | [li-wenzhong](ming/li-wenzhong.md) | 李文忠 | 李文忠 | full |
