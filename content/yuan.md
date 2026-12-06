@@ -162,7 +162,7 @@
 | [a-lu-tu](yuan/a-lu-tu.md) | 阿魯圖 | 阿魯圖 | full |
 | [wang-jia-nu](yuan/wang-jia-nu.md) | 汪家奴 | 汪家奴 | full |
 | [da-shi-tie-mu-er](yuan/da-shi-tie-mu-er.md) | 達識帖睦邇 | 達識帖睦邇 | full |
-| [a-li-bie](yuan/a-li-bie.md) | 阿里別 | 阿里別 | full |
+| [a-li-bie](yuan/a-li-bie.md) | 阿里別 | 阿里别 | full |
 | [a-la-han](yuan/a-la-han.md) | 阿剌罕 | 阿剌罕 | full |
 | [a-ta-hai](yuan/a-ta-hai.md) | 阿塔海 | 阿塔海 | full |
 | [suo-du](yuan/suo-du.md) | 唆都 | 唆都 | full |
@@ -215,7 +215,7 @@
 | [xiong-penglai](yuan/xiong-penglai.md) | 熊朋来 | 熊朋来 | full |
 | [cheng-duanxue](yuan/cheng-duanxue.md) | 程端学 | 程端学 | full |
 | [hu-changru](yuan/hu-changru.md) | 胡长孺 | 胡长孺 | full |
-| [ni-zan](yuan/ni-zan.md) | 倪瓚 | 倪瓚 | full |
+| [ni-zan](yuan/ni-zan.md) | 倪瓒 | 倪瓚 | full |
 | [ta-cha-er](yuan/ta-cha-er.md) | 塔察儿 | 塔察儿 | full |
 | [shan-si](yuan/shan-si.md) | 赡思 | 赡思 | full |
 | [wang-meng-1385](yuan/wang-meng-1385.md) | 王蒙 | 王蒙 | full |
