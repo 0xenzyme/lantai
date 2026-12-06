@@ -2,14 +2,23 @@ import {
   validateCatalog,
   validateCollectionDetail,
   validateCollectionIndex,
+  validateConceptDetail,
+  validateConceptIndex,
   validateEventDetail,
   validateEventLine,
   validateEraDetail,
   validateEraIndex,
+  validatePathDetail,
+  validatePathIndex,
   validatePersonDetail,
+  validatePlaceDetail,
+  validatePlaceIndex,
+  validateReignTitleIndex,
+  validateRelationGraphIndex,
   validateTimelineEventIndex,
   validateTimelinePeopleIndex,
   validateTopic,
+  validateWorkIndex,
 } from './contract';
 import {
   CONTRACT_VERSION,
@@ -18,18 +27,33 @@ import {
   type CenturySegment,
   type CollectionDetail,
   type CollectionSummary,
+  type ConceptDetail,
+  type ConceptIndex,
+  type ConceptSummary,
   type EventDetail,
   type EraDetail,
   type EraSummary,
   type EventLineView,
   type EventRecord,
   type PersonDetail,
+  type PlaceDetail,
+  type PlaceIndex,
+  type PlaceSummary,
+  type ReadingPathDetail,
+  type ReadingPathIndex,
+  type ReadingPathSummary,
+  type ReignTitle,
+  type ReignTitleIndex,
+  type RelationGraphEdge,
+  type RelationGraphIndex,
   type SearchRecord,
   type TimelineEventIndex,
   type TimelineEventRecord,
   type TimelinePeopleIndex,
   type TimelinePersonRecord,
   type Topic,
+  type WorkIndex,
+  type WorkSearchRecord,
 } from './types';
 
 export { validateEventLine } from './contract';
@@ -248,4 +272,46 @@ export async function loadEraIndex(url: string): Promise<EraSummary[]> {
 
 export async function loadEraDetail(url: string, expectedId: string): Promise<EraDetail> {
   return loadDetail(url, '断代详情', (value) => validateEraDetail(value, expectedId));
+}
+
+export async function loadReignTitles(url: string): Promise<ReignTitle[]> {
+  const payload = await loadDetail<ReignTitleIndex>(url, '年号索引', validateReignTitleIndex);
+  return payload.reignTitles;
+}
+
+export async function loadRelationsGraph(url: string): Promise<RelationGraphEdge[]> {
+  const payload = await loadDetail<RelationGraphIndex>(url, '关系图索引', validateRelationGraphIndex);
+  return payload.edges;
+}
+
+export async function loadPlaceIndex(url: string): Promise<PlaceSummary[]> {
+  const payload = await loadDetail<PlaceIndex>(url, '地点索引', validatePlaceIndex);
+  return payload.places;
+}
+
+export async function loadPlaceDetail(url: string, expectedId: string): Promise<PlaceDetail> {
+  return loadDetail(url, '地点详情', (value) => validatePlaceDetail(value, expectedId));
+}
+
+export async function loadWorkIndex(url: string): Promise<WorkSearchRecord[]> {
+  const payload = await loadDetail<WorkIndex>(url, '作品索引', validateWorkIndex);
+  return payload.works;
+}
+
+export async function loadConceptIndex(url: string): Promise<ConceptSummary[]> {
+  const payload = await loadDetail<ConceptIndex>(url, '制度概念索引', validateConceptIndex);
+  return payload.concepts;
+}
+
+export async function loadConceptDetail(url: string, expectedId: string): Promise<ConceptDetail> {
+  return loadDetail(url, '制度概念详情', (value) => validateConceptDetail(value, expectedId));
+}
+
+export async function loadPathIndex(url: string): Promise<ReadingPathSummary[]> {
+  const payload = await loadDetail<ReadingPathIndex>(url, '导读索引', validatePathIndex);
+  return payload.paths;
+}
+
+export async function loadPathDetail(url: string, expectedId: string): Promise<ReadingPathDetail> {
+  return loadDetail(url, '导读详情', (value) => validatePathDetail(value, expectedId));
 }

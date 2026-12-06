@@ -3,9 +3,9 @@
   "status": "reconciliation-in-progress",
   "canonicalSource": "content/events/<id>.md",
   "legacySource": "pipeline/topics/<topic>/topic.json#events[]",
-  "generatedAt": "2026-10-03",
-  "legacyEntryCount": 258,
-  "sourceDigest": "3d6e2f5bcba606a92da848348498ac075b8cd380890a7af5cef516b3eb0be7a7",
+  "generatedAt": "2026-12-07",
+  "legacyEntryCount": 253,
+  "sourceDigest": "eafbbe00d8238be09317bcdc3b92dbbbdc4f3e40b87bbc965eebd5a4981a85a0",
   "legacyInputPolicy": "frozen-inline",
   "entryKey": "<legacyTopic>/<legacyId>",
   "entrySchema": {
@@ -43,7 +43,7 @@
     {
       "topic": "zhanguo",
       "source": "pipeline/topics/zhanguo/topic.json",
-      "count": 27
+      "count": 28
     },
     {
       "topic": "qin",
@@ -109,11 +109,6 @@
       "topic": "qing",
       "source": "pipeline/topics/qing/topic.json",
       "count": 24
-    },
-    {
-      "topic": "rujia",
-      "source": "pipeline/topics/rujia/topic.json",
-      "count": 6
     }
   ],
   "duplicateGroups": [
@@ -123,51 +118,6 @@
       "sources": [
         "xizhou/pingwang-dongqian",
         "chunqiu/dongqian"
-      ],
-      "decision": "pending"
-    },
-    {
-      "id": "legacy-id-zhouyou",
-      "reason": "same legacy id in multiple topic inputs",
-      "sources": [
-        "chunqiu/zhouyou",
-        "rujia/zhouyou"
-      ],
-      "decision": "pending"
-    },
-    {
-      "id": "legacy-id-kongzi-zu",
-      "reason": "same legacy id in multiple topic inputs",
-      "sources": [
-        "chunqiu/kongzi-zu",
-        "rujia/kongzi-zu"
-      ],
-      "decision": "pending"
-    },
-    {
-      "id": "legacy-id-meng-liang",
-      "reason": "same legacy id in multiple topic inputs",
-      "sources": [
-        "zhanguo/meng-liang",
-        "rujia/meng-liang"
-      ],
-      "decision": "pending"
-    },
-    {
-      "id": "legacy-id-hanfei-qin",
-      "reason": "same legacy id in multiple topic inputs",
-      "sources": [
-        "zhanguo/hanfei-qin",
-        "rujia/hanfei-qin"
-      ],
-      "decision": "pending"
-    },
-    {
-      "id": "same-name-f8ccfa6912--134",
-      "reason": "same name and year require identity comparison",
-      "sources": [
-        "han/qian134-bachu",
-        "rujia/bachu"
       ],
       "decision": "pending"
     }
@@ -1004,7 +954,7 @@
       "candidateId": null,
       "aliases": [],
       "status": "frozen-inline",
-      "duplicateGroup": "legacy-id-zhouyou",
+      "duplicateGroup": null,
       "evidence": [],
       "review": [],
       "gates": {
@@ -1099,7 +1049,7 @@
         "kongzi-zu"
       ],
       "status": "verified",
-      "duplicateGroup": "legacy-id-kongzi-zu",
+      "duplicateGroup": null,
       "evidence": [
         "content/events/kongzi-zu.md",
         "workspace/content/raw/legacy-reconcile-20261119/reconcile-mapping.json",
@@ -1434,7 +1384,7 @@
       "candidateId": null,
       "aliases": [],
       "status": "frozen-inline",
-      "duplicateGroup": "legacy-id-meng-liang",
+      "duplicateGroup": null,
       "evidence": [],
       "review": [],
       "gates": {
@@ -1714,7 +1664,7 @@
       "candidateId": null,
       "aliases": [],
       "status": "frozen-inline",
-      "duplicateGroup": "legacy-id-hanfei-qin",
+      "duplicateGroup": null,
       "evidence": [],
       "review": [],
       "gates": {
@@ -1983,6 +1933,33 @@
         "ying-zheng"
       ],
       "legacyDesc": "项燕立昌平君为荆王，反秦于淮南；王翦蒙武大破之，昌平君死、项燕自杀，楚亡。一人在轴上同时接住秦相与楚末王两条线。",
+      "candidateId": null,
+      "aliases": [],
+      "status": "frozen-inline",
+      "duplicateGroup": null,
+      "evidence": [],
+      "review": [],
+      "gates": {
+        "identity": "pending",
+        "taxonomy": "pending",
+        "evidence": "pending",
+        "references": "pending",
+        "compile": "pending",
+        "catalog": "pending"
+      }
+    },
+    {
+      "entryKey": "zhanguo/xun-jixia",
+      "legacyTopic": "zhanguo",
+      "legacyId": "xun-jixia",
+      "legacyName": "荀子三为稷下祭酒",
+      "legacyKind": "point",
+      "legacyYear": -264,
+      "legacyEndYear": null,
+      "legacyPeople": [
+        "xun-zi"
+      ],
+      "legacyDesc": "齐襄王时荀子在稷下学宫最为老师，三为祭酒，儒法思想在此交汇。",
       "candidateId": null,
       "aliases": [],
       "status": "frozen-inline",
@@ -2608,7 +2585,7 @@
         "qian134-bachu"
       ],
       "status": "verified",
-      "duplicateGroup": "same-name-f8ccfa6912--134",
+      "duplicateGroup": null,
       "evidence": [
         "content/events/bachu-baijia.md",
         "workspace/content/raw/legacy-reconcile-20261119/reconcile-mapping.json",
@@ -8234,186 +8211,6 @@
         "references": "pending",
         "compile": "pending",
         "catalog": "pending"
-      }
-    },
-    {
-      "entryKey": "rujia/zhouyou",
-      "legacyTopic": "rujia",
-      "legacyId": "zhouyou",
-      "legacyName": "孔子周游列国",
-      "legacyKind": "span",
-      "legacyYear": -497,
-      "legacyEndYear": -484,
-      "legacyPeople": [
-        "kong-zi",
-        "yan-hui"
-      ],
-      "legacyDesc": "去鲁适卫、陈、蔡等地十四年，求行其道而未得，后返鲁整理文献。",
-      "candidateId": null,
-      "aliases": [],
-      "status": "frozen-inline",
-      "duplicateGroup": "legacy-id-zhouyou",
-      "evidence": [],
-      "review": [],
-      "gates": {
-        "identity": "pending",
-        "taxonomy": "pending",
-        "evidence": "pending",
-        "references": "pending",
-        "compile": "pending",
-        "catalog": "pending"
-      }
-    },
-    {
-      "entryKey": "rujia/kongzi-zu",
-      "legacyTopic": "rujia",
-      "legacyId": "kongzi-zu",
-      "legacyName": "孔子卒",
-      "legacyKind": "point",
-      "legacyYear": -479,
-      "legacyEndYear": null,
-      "legacyPeople": [
-        "kong-zi"
-      ],
-      "legacyDesc": "鲁哀公十六年，孔子卒于曲阜，年七十三。其后学散游诸侯，儒学始分。",
-      "candidateId": "kongzi-zu",
-      "aliases": [
-        "kongzi-zu"
-      ],
-      "status": "verified",
-      "duplicateGroup": "legacy-id-kongzi-zu",
-      "evidence": [
-        "content/events/kongzi-zu.md",
-        "workspace/content/raw/legacy-reconcile-20261119/reconcile-mapping.json",
-        "workspace/content/raw/legacy-reconcile-20261119/reconcile-review.json"
-      ],
-      "review": [
-        "workspace/content/raw/legacy-reconcile-20261119/reconcile-review.json"
-      ],
-      "gates": {
-        "identity": "pass",
-        "taxonomy": "pass",
-        "evidence": "pass",
-        "references": "pass",
-        "compile": "pass",
-        "catalog": "pass"
-      }
-    },
-    {
-      "entryKey": "rujia/meng-liang",
-      "legacyTopic": "rujia",
-      "legacyId": "meng-liang",
-      "legacyName": "孟子见梁惠王",
-      "legacyKind": "point",
-      "legacyYear": -320,
-      "legacyEndYear": null,
-      "legacyPeople": [
-        "meng-zi"
-      ],
-      "legacyDesc": "惠王问何以利吾国，孟子答以仁义。其问答后入《孟子》首篇。",
-      "candidateId": null,
-      "aliases": [],
-      "status": "frozen-inline",
-      "duplicateGroup": "legacy-id-meng-liang",
-      "evidence": [],
-      "review": [],
-      "gates": {
-        "identity": "pending",
-        "taxonomy": "pending",
-        "evidence": "pending",
-        "references": "pending",
-        "compile": "pending",
-        "catalog": "pending"
-      }
-    },
-    {
-      "entryKey": "rujia/xun-jixia",
-      "legacyTopic": "rujia",
-      "legacyId": "xun-jixia",
-      "legacyName": "荀子三为稷下祭酒",
-      "legacyKind": "point",
-      "legacyYear": -264,
-      "legacyEndYear": null,
-      "legacyPeople": [
-        "xun-zi"
-      ],
-      "legacyDesc": "齐襄王时荀子在稷下学宫最为老师，三为祭酒，儒法思想在此交汇。",
-      "candidateId": null,
-      "aliases": [],
-      "status": "frozen-inline",
-      "duplicateGroup": null,
-      "evidence": [],
-      "review": [],
-      "gates": {
-        "identity": "pending",
-        "taxonomy": "pending",
-        "evidence": "pending",
-        "references": "pending",
-        "compile": "pending",
-        "catalog": "pending"
-      }
-    },
-    {
-      "entryKey": "rujia/hanfei-qin",
-      "legacyTopic": "rujia",
-      "legacyId": "hanfei-qin",
-      "legacyName": "韩非使秦，死于云阳",
-      "legacyKind": "point",
-      "legacyYear": -233,
-      "legacyEndYear": null,
-      "legacyPeople": [
-        "han-fei",
-        "xun-zi"
-      ],
-      "legacyDesc": "韩王遣非使秦。秦王悦其书，李斯、姚贾害之，非死狱中。",
-      "candidateId": null,
-      "aliases": [],
-      "status": "frozen-inline",
-      "duplicateGroup": "legacy-id-hanfei-qin",
-      "evidence": [],
-      "review": [],
-      "gates": {
-        "identity": "pending",
-        "taxonomy": "pending",
-        "evidence": "pending",
-        "references": "pending",
-        "compile": "pending",
-        "catalog": "pending"
-      }
-    },
-    {
-      "entryKey": "rujia/bachu",
-      "legacyTopic": "rujia",
-      "legacyId": "bachu",
-      "legacyName": "罢黜百家，独尊儒术",
-      "legacyKind": "point",
-      "legacyYear": -134,
-      "legacyEndYear": null,
-      "legacyPeople": [
-        "dong-zhongshu"
-      ],
-      "legacyDesc": "武帝采董仲舒对策，儒学成为官方正统，孔门之学由此进入制度。",
-      "candidateId": "bachu-baijia",
-      "aliases": [
-        "bachu"
-      ],
-      "status": "verified",
-      "duplicateGroup": "same-name-f8ccfa6912--134",
-      "evidence": [
-        "content/events/bachu-baijia.md",
-        "workspace/content/raw/legacy-reconcile-20261119/reconcile-mapping.json",
-        "workspace/content/raw/legacy-reconcile-20261119/reconcile-review.json"
-      ],
-      "review": [
-        "workspace/content/raw/legacy-reconcile-20261119/reconcile-review.json"
-      ],
-      "gates": {
-        "identity": "pass",
-        "taxonomy": "pass",
-        "evidence": "pass",
-        "references": "pass",
-        "compile": "pass",
-        "catalog": "pass"
       }
     }
   ],

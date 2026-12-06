@@ -29,7 +29,11 @@ test('全部断代产物通过运行时契约，推荐真实去重且朝代区�
     ['xuanwu-zhibian', 'zhenguan-zhizhi', 'kaiyuan-shengshi', 'anshi-zhiluan', 'huangchao-zhi-luan'],
   );
   assert.equal(tang.founderRecords[0]?.id, 'li-yuan');
-  assert.equal(tang.collections.length, 0);
+  for (const id of ['kai-guo-huang-di', 'tang-song-ba-da-jia', 'zhen-guan-ming-chen']) {
+    assert.ok(tang.collections.includes(id), id);
+  }
+  assert.deepEqual(read<EraDetail>('public/data/eras/three-kingdoms.json').collections, ['san-cao']);
+  assert.equal(read<EraDetail>('public/data/eras/xia.json').collections.length, 0);
 });
 
 test('首页编辑推荐只引用真实朝代和 published Collection，Discovery lint 通过', () => {

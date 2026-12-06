@@ -3,6 +3,7 @@ import { TYPE_NAMES } from '../app/skins';
 import { fmtYear } from '../app/util';
 import { loadTimelineEventIndex, loadTimelinePeopleIndex } from '../loader';
 import { openEntity, openSiteUrl } from '../site/context';
+import { parseTimeQuery } from '../site/synchronicity';
 import type { TimelineEventRecord, TimelinePersonRecord } from '../types';
 
 interface QuickHit {
@@ -11,6 +12,15 @@ interface QuickHit {
   title: string;
   meta: string;
 }
+
+interface QuickYearHit {
+  kind: 'year';
+  year: number;
+  title: string;
+  meta: string;
+}
+
+type QuickRow = QuickHit | QuickYearHit | 'site';
 
 interface QuickIndex {
   people: TimelinePersonRecord[];
@@ -72,8 +82,18 @@ export function QuickSearch() {
   const [index, setIndex] = useState<QuickIndex | null>(null);
   const [selected, setSelected] = useState(0);
   const hits = useMemo(() => (index ? searchHits(query, index) : []), [query, index]);
+  const yearHits = useMemo<QuickYearHit[]>(
+    () =>
+      parseTimeQuery(query, []).map((match) => ({
+        kind: 'year',
+        year: match.year,
+        title: `直达 ${match.label}`,
+        meta: '那一年',
+      })),
+    [query],
+  );
   const needle = query.trim();
-  const rows: Array<QuickHit | 'site'> = needle.length > 0 ? [...hits, 'site'] : [];
+  const rows: QuickRow[] = needle.length > 0 ? [...yearHits, ...hits, 'site'] : [];
 
   useEffect(() => {
     const onKey = (event: KeyboardEvent): void => {
@@ -100,9 +120,11 @@ export function QuickSearch() {
     }
   }, [open]);
 
-  const run = (row: QuickHit | 'site'): void => {
+  const run = (row: QuickRow): void => {
     if (row === 'site') {
       openSiteUrl(`/search?q=${encodeURIComponent(needle)}`);
+    } else if (row.kind === 'year') {
+      openSiteUrl(`/year/${row.year}`);
     } else {
       openEntity(row.kind, row.id);
     }
@@ -151,7 +173,7 @@ export function QuickSearch() {
           const isSite = row === 'site';
           const active = position === selected;
           return (
-            <li key={isSite ? 'site' : `${row.kind}:${row.id}`}>
+            <li key={isSite ? 'site' : row.kind === 'year' ? `year:${row.year}` : `${row.kind}:${row.id}`}>
               <button
                 type="button"
                 className={active ? 'active' : ''}
@@ -175,7 +197,7 @@ export function QuickSearch() {
           );
         })}
         {needle.length > 0 && index === null && <li className="lt-quick-search-empty">正在载入索引…</li>}
-        {needle.length > 0 && index !== null && hits.length === 0 && (
+        {needle.length > 0 && index !== null && hits.length === 0 && yearHits.length === 0 && (
           <li className="lt-quick-search-empty">没有匹配「{needle}」的人物或纪事</li>
         )}
       </ul>

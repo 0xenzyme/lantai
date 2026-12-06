@@ -148,7 +148,7 @@ function renderEraDetail(
   const active = availableTabs.some(([id]) => id === tab) ? tab : 'overview';
   const invalidTab = requested !== null && (requested !== tab || tab !== active);
   if (invalidTab) replaceUrl?.(`/eras/${encodeURIComponent(era.id)}`);
-  return `<main class="lt-page lt-era-page" id="main-content" tabindex="-1">${invalidNotice({ ...state, invalid: invalidTab ? ['tab'] : [] })}<div class="lt-era-hero lt-detail-hero">${eraHero(era)}<nav class="lt-era-tabs" aria-label="朝代内容">${availableTabs.map(([id, label]) => `<a href="/eras/${encodeURIComponent(era.id)}${id === 'overview' ? '' : `?tab=${id}`}" data-site-link ${active === id ? 'aria-current="page"' : ''}>${label}</a>`).join('')}</nav></div>${eraTab(era, active, library)}</main>`;
+  return `<main class="lt-page lt-era-page" id="main-content" tabindex="-1" data-study-footprint-bucket="eras" data-study-footprint-id="${escapeHtml(era.id)}">${invalidNotice({ ...state, invalid: invalidTab ? ['tab'] : [] })}<div class="lt-era-hero lt-detail-hero">${eraHero(era)}<nav class="lt-era-tabs" aria-label="朝代内容">${availableTabs.map(([id, label]) => `<a href="/eras/${encodeURIComponent(era.id)}${id === 'overview' ? '' : `?tab=${id}`}" data-site-link ${active === id ? 'aria-current="page"' : ''}>${label}</a>`).join('')}</nav></div>${eraTab(era, active, library)}</main>`;
 }
 
 export async function eraPage(

@@ -33,11 +33,6 @@
       "id": "han",
       "title": "汉代",
       "lane": "scholar"
-    },
-    {
-      "id": "rujia",
-      "title": "儒学传承",
-      "lane": "ru"
     }
   ],
   "relations": [
@@ -149,18 +144,6 @@
       ],
       "topicIds": [
         "han"
-      ]
-    },
-    {
-      "source": "dong-zhongshu",
-      "target": "xun-zi",
-      "type": "peer",
-      "directed": false,
-      "notes": [
-        "礼法与天人，皆为汉儒所资"
-      ],
-      "topicIds": [
-        "rujia"
       ]
     }
   ],

@@ -13,7 +13,11 @@ import type {
   Lane,
   PersonExperience,
   PersonWork,
+  PlaceRecord,
   RegistryCollection,
+  RegistryConcept,
+  RegistryReadingPath,
+  ReignTitle,
   Relation,
   RelationType,
   SourceRef,
@@ -22,7 +26,7 @@ import type {
 } from '../src/types';
 
 export type { DynastyTerm, EventCatalog, SourceRef };
-export type { RegistryCollection } from '../src/types';
+export type { RegistryCollection, RegistryConcept, RegistryReadingPath } from '../src/types';
 
 /** 事件登记。kind 由 endYear 推导，不录入；desc 只从 Markdown 正文来。 */
 export interface RegistryEvent {
@@ -46,6 +50,7 @@ export interface RegistryEvent {
   endYearNote?: string;
   place?: string;
   placeNow?: string;
+  placeIds?: string[];
   belligerents?: string[];
   polity?: string[];
   commanders?: EventCommander[];
@@ -55,6 +60,10 @@ export interface RegistryEvent {
   parent?: string;
   /** 事件组成，成员指向组合；每项独立记录组成说明与出处。 */
   partOf?: EventPartRef[];
+  /** 前因事件 id 列表（向后兼容可选字段）。 */
+  causes?: string[];
+  /** 后续事件 id 列表（向后兼容可选字段）。 */
+  consequences?: string[];
   aliases?: string[];
   tags?: string[];
   sources: SourceRef[];
@@ -82,6 +91,8 @@ export interface RegistryPerson {
   /** 政权归属，取自 vocab/polities.json，可多值（如伍子胥 = chu + wu-guo） */
   polity?: string[];
   gender?: Gender;
+  birthPlaceId?: string;
+  activePlaces?: string[];
   /**
    * 简表 brief：只够上轴。详表 full：已写 bio，并应补关系。
    * 缺省时，有 bio 视为 full，否则视为 brief。
@@ -163,6 +174,10 @@ export interface PipelineData {
   polities: VocabFile[];
   /** 朝代年份区间表。只用于筛选与分段标签，不用于推导归属。 */
   dynasties: DynastyTerm[];
+  /** 年号—公元换算词表。 */
+  reignTitles?: ReignTitle[];
+  /** 历史地理词表。 */
+  places?: PlaceRecord[];
   dynastyProfiles: Map<string, DynastyProfile>;
   dynastyProfilePaths: Map<string, string>;
   homeEditorial: HomeEditorial;
@@ -179,6 +194,14 @@ export interface PipelineData {
   /** draft 只参与完整校验，不进入目录、反查或运行时产物。 */
   draftCollections: Map<string, RegistryCollection>;
   draftCollectionPaths: Map<string, string>;
+  concepts?: Map<string, RegistryConcept>;
+  conceptPaths?: Map<string, string>;
+  draftConcepts?: Map<string, RegistryConcept>;
+  draftConceptPaths?: Map<string, string>;
+  paths?: Map<string, RegistryReadingPath>;
+  pathPaths?: Map<string, string>;
+  draftPaths?: Map<string, RegistryReadingPath>;
+  draftPathPaths?: Map<string, string>;
   topics: TopicDraft[];
   /** 键是专题 id */
   candidates: Map<string, CandidateEntry[]>;

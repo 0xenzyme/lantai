@@ -6,6 +6,7 @@
  * DOM 视图装配在 view.ts，共享状态在 runtime.ts。
  */
 
+import { COLLECTION_TOPIC_PREFIX } from '../collection-timeline';
 import type { Library } from './model';
 import type { EventRecord } from '../types';
 import type { Route } from '../routing';
@@ -159,7 +160,12 @@ export async function boot(root: ParentNode, signal: AbortSignal): Promise<void>
     if (location.hash) document.body.classList.add('timeline-legacy');
     if (initialTimeline) {
       if (initialTimeline.line) state.line = initialTimeline.line;
-      if (initialTimeline.topic && library.topics.some((topic) => topic.id === initialTimeline?.topic))
+      else if (initialTimeline.topic?.startsWith(COLLECTION_TOPIC_PREFIX)) state.line = 'people';
+      if (
+        initialTimeline.topic &&
+        (initialTimeline.topic.startsWith(COLLECTION_TOPIC_PREFIX) ||
+          library.topics.some((topic) => topic.id === initialTimeline?.topic))
+      )
         state.topicId = initialTimeline.topic;
       if (initialTimeline.chip && ['all', 'military', 'political', 'cultural', 'female'].includes(initialTimeline.chip))
         state.chip = initialTimeline.chip as ChipId;
@@ -200,7 +206,8 @@ async function applyTimelineState(timeline: TimelineState | null): Promise<void>
   motion.dragging = false;
   document.body.dataset.timelineRestoring = 'true';
   try {
-    if (timeline.line && timeline.line !== state.line) setLine(timeline.line, false);
+    const line = timeline.line ?? (timeline.topic?.startsWith(COLLECTION_TOPIC_PREFIX) ? 'people' : undefined);
+    if (line && line !== state.line) setLine(line, false);
     if (timeline.topic && timeline.topic !== state.topicId) await setTopic(timeline.topic, false);
     if (timeline.view && state.topic?.views.some((view) => view.id === timeline.view)) {
       state.viewId = timeline.view;
@@ -300,7 +307,7 @@ function rebuildLayout(): void {
   const build = (pitch: number): LaneLayout[] => {
     if (state.line === 'people') {
       return state.topic
-        ? buildCombinedLayout(state.topic, state.library.events, hiddenLaneIds(), state.groups, pitch, {
+        ? buildCombinedLayout(state.topic, visibleEvents(), hiddenLaneIds(), state.groups, pitch, {
             viewId: state.viewId,
             domain: state.domain,
             selectedPersonId: selectedPersonId(),
@@ -368,6 +375,7 @@ function setLine(line: LineId, sync = true): void {
     return;
   }
   state.line = line;
+  invalidateEventDensity();
   localStorage.setItem(STORAGE.line, line);
   state.chip = 'all';
   document.querySelectorAll<HTMLElement>('.chip').forEach((chip) => {
@@ -460,7 +468,7 @@ function reportChipResult(label: string): void {
 async function setTopic(topicId: string, sync = true): Promise<void> {
   if (topicId === state.topicId && state.topic) return;
   const entry = findTopicEntry(state.library, topicId);
-  if (!entry) return;
+  if (!entry && !topicId.startsWith(COLLECTION_TOPIC_PREFIX)) return;
   state.topicId = topicId;
   localStorage.setItem(STORAGE.topic, topicId);
   setLoadingTopic(true);
@@ -468,6 +476,7 @@ async function setTopic(topicId: string, sync = true): Promise<void> {
   setLoadingTopic(false);
   if (!topic) return;
   state.topic = topic;
+  invalidateEventDensity();
   state.viewId = topic.views[0]?.id ?? null;
   state.domain = state.line === 'people' ? peopleSpan(topic) : defaultDomain();
   state.scrollY = 0;

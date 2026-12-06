@@ -1,4 +1,4 @@
-import type { CollectionSummary, EraSummary, EventRecord, Person, PersonDetail } from '../types';
+import type { CollectionSummary, EraSummary, EventRecord, Person, PersonDetail, ReadingPathSummary } from '../types';
 import { bannerPicture } from './banner';
 import { collectionCategoryName, type SiteLibrary } from './data';
 import { escapeHtml } from './escape';
@@ -22,6 +22,33 @@ function homeEventCard(event: EventRecord): string {
 
 function homeEraCard(era: EraSummary): string {
   return `<li class="lt-era-card lt-home-era-card">${eraSummary(era, { className: 'lt-home-era-summary' })}</li>`;
+}
+
+function homePathCard(path: ReadingPathSummary): string {
+  return `<article class="lt-home-path-card">
+    <div class="lt-home-path-card-meta">
+      <span class="lt-tag">${path.stepCount} 步导读</span>
+      <span class="lt-data">约 ${path.readingMinutes} 分钟</span>
+    </div>
+    <p class="lt-home-path-card-question">${escapeHtml(path.question)}</p>
+    <h3><a href="/paths/${encodeURIComponent(path.id)}" data-site-link>${escapeHtml(path.title)}</a></h3>
+    <p class="lt-home-path-card-summary">${escapeHtml(path.summary)}</p>
+    <a class="lt-home-path-card-link" href="/paths/${encodeURIComponent(path.id)}" data-site-link>开始导读 ${icon('arrow-right')}</a>
+  </article>`;
+}
+
+function homePathsSection(homePaths: ReadingPathSummary[]): string {
+  if (homePaths.length === 0) return '';
+  return `<section class="lt-home-paths" aria-labelledby="home-paths-title">
+    ${sectionHeading('问题切片导读', {
+      id: 'home-paths-title',
+      className: 'lt-home-section-heading',
+      description: '以一个历史问题切入，沿着 3 至 5 个相互关联的节点串读列传、纪事与共时切片。',
+      href: '/paths',
+      linkLabel: '浏览全部',
+    })}
+    <div class="lt-home-paths-grid">${homePaths.map(homePathCard).join('')}</div>
+  </section>`;
 }
 
 function homeState(message: string, retryKey?: string): string {
@@ -118,6 +145,56 @@ export function homePage(library: SiteLibrary, pathPeople: PersonDetail[] = []):
       </div>
     </section>
     <div class="lt-home-content">
+      <nav class="lt-home-synchronicity-bar" aria-label="共时显微镜">
+        <a class="lt-home-synchronicity-link" href="/year" data-site-link>
+          ${icon('calendar')}
+          <span class="lt-home-synchronicity-copy">
+            <strong>那一年（共时切片）</strong>
+            <small>输入公元年或年号，查看当年年号、大事与在世人物</small>
+          </span>
+          ${icon('arrow-right')}
+        </a>
+        <a class="lt-home-synchronicity-link" href="/compare" data-site-link>
+          ${icon('collections')}
+          <span class="lt-home-synchronicity-copy">
+            <strong>自由对比台</strong>
+            <small>并排对照多人物生命跨度、同龄际遇与显式关系路径</small>
+          </span>
+          ${icon('arrow-right')}
+        </a>
+        <a class="lt-home-synchronicity-link" href="/places" data-site-link>
+          ${icon('eras')}
+          <span class="lt-home-synchronicity-copy">
+            <strong>一城千年</strong>
+            <small>按历代都城、重镇与古战场梳理事件与人物空间脉络</small>
+          </span>
+          ${icon('arrow-right')}
+        </a>
+        <a class="lt-home-synchronicity-link" href="/concepts" data-site-link>
+          ${icon('book')}
+          <span class="lt-home-synchronicity-copy">
+            <strong>制度与概念</strong>
+            <small>沿官制、赋役、科举与学术脉络对照推行与修正者</small>
+          </span>
+          ${icon('arrow-right')}
+        </a>
+        <a class="lt-home-synchronicity-link" href="/paths" data-site-link>
+          ${icon('timeline')}
+          <span class="lt-home-synchronicity-copy">
+            <strong>问题切片</strong>
+            <small>以历史问题为线索，分步串起列传、纪事与对比台</small>
+          </span>
+          ${icon('arrow-right')}
+        </a>
+        <a class="lt-home-synchronicity-link" href="/study" data-site-link>
+          ${icon('book')}
+          <span class="lt-home-synchronicity-copy">
+            <strong>我的书房</strong>
+            <small>管理本机收藏、自定义人物对比组合与探索足迹</small>
+          </span>
+          ${icon('arrow-right')}
+        </a>
+      </nav>
       <section class="lt-home-featured lt-home-recommendations" aria-labelledby="home-featured-title">
         ${sectionHeading('兰台精选', { id: 'home-featured-title', className: 'lt-home-section-heading', description: '从人物、纪事与断代出发，找到下一段阅读路径。' })}
         <div class="lt-home-featured-grid">
@@ -126,6 +203,7 @@ export function homePage(library: SiteLibrary, pathPeople: PersonDetail[] = []):
           <section class="lt-home-recommendations lt-home-featured-group" aria-labelledby="home-eras-title">${sectionHeading('推荐朝代', { id: 'home-eras-title', level: 3, className: 'lt-home-group-heading', href: '/eras', linkLabel: '浏览断代' })}${failed('eras') ? homeState('推荐朝代暂时无法加载。', 'eras') : recommendedEras.length ? `<ul class="lt-era-recommendations lt-home-era-list">${recommendedEras.map(homeEraCard).join('')}</ul>` : homeState('朝代资料尚未整理。')}</section>
         </div>
       </section>
+      ${homePathsSection(library.catalog?.homePaths ?? [])}
       ${homeClosing(recommendedCollections, pathPeople)}
     </div>
   </main>`;

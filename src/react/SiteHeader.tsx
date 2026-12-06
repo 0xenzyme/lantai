@@ -2,7 +2,21 @@ import { useEffect, useRef, useState, type FormEvent, type KeyboardEvent as Reac
 import { openSiteUrl } from '../site/context';
 import { ICON_PATHS, type IconId } from '../site/icons';
 
-export type SiteSection = 'home' | 'timeline' | 'people' | 'collections' | 'events' | 'eras' | 'search' | 'other';
+export type SiteSection =
+  | 'home'
+  | 'timeline'
+  | 'people'
+  | 'collections'
+  | 'events'
+  | 'eras'
+  | 'places'
+  | 'concepts'
+  | 'paths'
+  | 'search'
+  | 'year'
+  | 'compare'
+  | 'study'
+  | 'other';
 
 interface NavigationContext {
   section: SiteSection;

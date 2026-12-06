@@ -8,6 +8,7 @@ import {
   lifeDates,
   pageError,
   sourceList,
+  studyBookmarkButton,
 } from './components';
 import { categoryName, eventRecords, loadPerson, polityName, type SiteLibrary } from './data';
 import { directoryFallback } from './context';
@@ -112,7 +113,14 @@ export function renderPersonDetail(person: PersonDetail, library: SiteLibrary): 
     ),
   ];
   const breadcrumb = `<div class="lt-page-banner-breadcrumb lt-return-row lt-person-breadcrumb"><button class="lt-return" type="button" data-return-fallback="${escapeHtml(timeline ?? directoryFallback('person'))}">← 返回</button><span class="lt-person-breadcrumb-separator" aria-hidden="true">/</span><nav aria-label="面包屑"><ol><li><a href="/people" data-site-link>列传</a></li><li aria-current="page">${escapeHtml(person.display)}</li></ol></nav></div>`;
-  const identity = `<aside class="lt-person-identity" aria-label="人物身份"><div class="lt-person-monogram" data-person-image="${escapeHtml(person.id)}" data-person-image-size="800" aria-hidden="true">${escapeHtml(person.display.slice(0, 1))}</div><div class="lt-identity-copy"><p class="lt-life-dates">${lifeDates(person)}</p>${accuracyNote(person.birthAccuracy, person.birthNote, '生')}${accuracyNote(person.deathAccuracy, person.deathNote, '卒')}${tags.length ? `<div class="lt-tags">${tags.join('')}</div>` : ''}${timeline ? `<a class="lt-button lt-person-timeline-button" href="${escapeHtml(timeline)}">${icon('timeline')}<span>在年表中查看</span>${icon('arrow-right')}</a>` : '<p class="lt-notice">缺少可定位的年份。</p>'}${identityFacts(person, library)}</div></aside>`;
+  const bookmarkBtn = studyBookmarkButton({
+    kind: 'person',
+    id: person.id,
+    title: person.display || person.name,
+    href: `/people/${encodeURIComponent(person.id)}`,
+    subtitle: [lifeDates(person), person.title].filter(Boolean).join(' · ') || undefined,
+  });
+  const identity = `<aside class="lt-person-identity" aria-label="人物身份"><div class="lt-person-monogram" data-person-image="${escapeHtml(person.id)}" data-person-image-size="800" aria-hidden="true">${escapeHtml(person.display.slice(0, 1))}</div><div class="lt-identity-copy"><p class="lt-life-dates">${lifeDates(person)}</p>${accuracyNote(person.birthAccuracy, person.birthNote, '生')}${accuracyNote(person.deathAccuracy, person.deathNote, '卒')}${tags.length ? `<div class="lt-tags">${tags.join('')}</div>` : ''}${timeline ? `<a class="lt-button lt-person-timeline-button" href="${escapeHtml(timeline)}">${icon('timeline')}<span>在年表中查看</span>${icon('arrow-right')}</a>` : '<p class="lt-notice">缺少可定位的年份。</p>'}<a class="lt-button lt-button-secondary lt-person-compare-button" href="/compare?people=${encodeURIComponent(person.id)}" data-site-link><span>加入对比台</span>${icon('arrow-right')}</a>${bookmarkBtn}${identityFacts(person, library)}</div></aside>`;
   const biography = panel('person-bio', '生平简介', 'book', bioHtml(person.bio));
   const experiencePanel = experiences.length
     ? panel(

@@ -15,16 +15,21 @@ import {
   compileAll,
   compileCollectionDetails,
   compileCollectionSummaries,
+  compileConceptDetails,
   compileEraDetails,
   compileEraSummaries,
   compileEventDetails,
+  compilePathDetails,
   compilePeopleSearch,
   compilePersonDetails,
+  compilePlaceDetails,
   toPrettyJson,
 } from './compile';
 import { checkLegacyEventManifest } from './event-migration';
 import { EventMarkdownError } from './event-md';
 import { CollectionMarkdownError } from './collection-md';
+import { ConceptMarkdownError } from './concept-md';
+import { PathMarkdownError } from './path-md';
 import { lintPipeline, summarizeRoster } from './lint';
 import { lintTimelineEventSchema, lintTimelinePeopleSchema } from './lint-schema';
 import { loadPipeline } from './load';
@@ -78,14 +83,29 @@ function main(): void {
     if (
       error instanceof PersonMarkdownError ||
       error instanceof EventMarkdownError ||
-      error instanceof CollectionMarkdownError
+      error instanceof CollectionMarkdownError ||
+      error instanceof ConceptMarkdownError ||
+      error instanceof PathMarkdownError
     ) {
       console.error(error.message);
       process.exit(1);
     }
     throw error;
   }
-  const { catalog, topics, events, lines, timelinePeople, timelineEvents } = compileAll(data);
+  const {
+    catalog,
+    topics,
+    events,
+    lines,
+    timelinePeople,
+    timelineEvents,
+    reignTitles,
+    relationsGraph,
+    places,
+    works,
+    concepts,
+    paths,
+  } = compileAll(data);
   const lints = lintPipeline(data, topics, catalog);
   const roster = summarizeRoster(data);
   console.log(
@@ -118,6 +138,12 @@ function main(): void {
     ['timeline-events.json', { contractVersion: catalog.contractVersion, events: timelineEvents }],
     ['collections.json', compileCollectionSummaries(data)],
     ['eras.json', compileEraSummaries(data, topics, events)],
+    ['reign-titles.json', reignTitles],
+    ['relations-graph.json', relationsGraph],
+    ['places.json', places],
+    ['works.json', works],
+    ['concepts.json', concepts],
+    ['paths.json', paths],
     ...lines.map((line) => [`${line.id}.json`, line] as [string, unknown]),
     ...topics.map((topic) => [`${topic.meta.id}.json`, topic] as [string, unknown]),
     ...compilePersonDetails(data, events).map((detail) => [`people/${detail.id}.json`, detail] as [string, unknown]),
@@ -126,6 +152,9 @@ function main(): void {
       (detail) => [`collections/${detail.id}.json`, detail] as [string, unknown],
     ),
     ...compileEraDetails(data, topics, events).map((detail) => [`eras/${detail.id}.json`, detail] as [string, unknown]),
+    ...compilePlaceDetails(data, events).map((detail) => [`places/${detail.id}.json`, detail] as [string, unknown]),
+    ...compileConceptDetails(data, events).map((detail) => [`concepts/${detail.id}.json`, detail] as [string, unknown]),
+    ...compilePathDetails(data).map((detail) => [`paths/${detail.id}.json`, detail] as [string, unknown]),
   ];
 
   if (checkOnly) {

@@ -1,4 +1,10 @@
 import { openSiteUrl } from './context';
+import { loadSiteLibrary } from './data';
+import { searchScore } from './discovery-state';
+import { lifeDates } from './components';
+import { wireStudyAndShareControls } from './study-controls';
+import { MAX_COMPARE_PEOPLE, parseTimeQuery } from './synchronicity';
+import type { SearchRecord } from '../types';
 
 let collectionTabFocusRequest: string | undefined;
 
@@ -111,6 +117,8 @@ export function wirePageControls(root: HTMLElement): () => void {
     { signal },
   );
   wirePersonGraphInteractions(root, signal);
+  wireSynchronicityControls(root, signal);
+  wireStudyAndShareControls(root, signal);
   return () => controller.abort();
 }
 
@@ -276,4 +284,245 @@ function wirePersonGraphInteractions(root: HTMLElement, signal: AbortSignal): vo
 
   root.addEventListener('pointerup', endDrag, { signal });
   root.addEventListener('pointercancel', endDrag, { signal });
+}
+
+function readCurrentCompareIds(root: HTMLElement): string[] {
+  const fromQuery = new URLSearchParams(location.search)
+    .getAll('people')
+    .flatMap((value) => value.split(','))
+    .map((value) => value.trim())
+    .filter(Boolean);
+  if (location.pathname === '/compare' || fromQuery.length > 0) {
+    return [...new Set(fromQuery)];
+  }
+  const picker = root.querySelector<HTMLElement>('[data-compare-picker]');
+  const attr = picker?.dataset.compareCurrent ?? '';
+  return [
+    ...new Set(
+      attr
+        .split(',')
+        .map((value) => value.trim())
+        .filter(Boolean),
+    ),
+  ];
+}
+
+function filterCompareCandidates(
+  query: string,
+  people: readonly SearchRecord[],
+  excludeIds: Set<string>,
+): SearchRecord[] {
+  const needle = query.trim();
+  if (!needle) return [];
+  const unique = new Map<string, SearchRecord>();
+  for (const person of people) {
+    if (person.kind === 'event' || excludeIds.has(person.id) || unique.has(person.id)) continue;
+    unique.set(person.id, person);
+  }
+  return [...unique.values()]
+    .map((person) => ({
+      person,
+      score: searchScore(
+        needle,
+        [person.name, person.display, ...(person.aliases ?? [])],
+        [person.title ?? '', ...(person.tags ?? [])],
+      ),
+    }))
+    .filter((entry) => entry.score >= 0)
+    .sort(
+      (left, right) =>
+        left.score - right.score ||
+        (left.person.display || left.person.name).localeCompare(right.person.display || right.person.name, 'zh-CN') ||
+        left.person.id.localeCompare(right.person.id),
+    )
+    .slice(0, 8)
+    .map((entry) => entry.person);
+}
+
+function compareUrlWith(ids: readonly string[]): string {
+  const unique: string[] = [];
+  for (const id of ids) {
+    if (!id || unique.includes(id)) continue;
+    unique.push(id);
+    if (unique.length >= MAX_COMPARE_PEOPLE) break;
+  }
+  return unique.length > 0 ? `/compare?people=${unique.map((id) => encodeURIComponent(id)).join(',')}` : '/compare';
+}
+
+function wireSynchronicityControls(root: HTMLElement, signal: AbortSignal): void {
+  root.addEventListener(
+    'submit',
+    async (event) => {
+      const form = (event.target as HTMLElement).closest<HTMLFormElement>('[data-year-jump-form]');
+      if (!form) return;
+      event.preventDefault();
+      const input = form.querySelector<HTMLInputElement>('input[name="q"]');
+      const status = form.querySelector<HTMLElement>('[data-year-jump-status]');
+      const raw = input?.value.trim() ?? '';
+      if (!raw) {
+        if (status) status.textContent = '请输入公元年份（如 755、前221）或年号（如 贞观十七年）。';
+        return;
+      }
+      if (status) status.textContent = '正在解析年份或年号…';
+      try {
+        const library = await loadSiteLibrary(['reignTitles']);
+        if (signal.aborted) return;
+        const matches = parseTimeQuery(raw, library.reignTitles ?? []);
+        if (matches.length === 1) {
+          openSiteUrl(`/year/${matches[0].year}`);
+          return;
+        }
+        if (matches.length > 1) {
+          openSiteUrl(`/search?q=${encodeURIComponent(raw)}`);
+          return;
+        }
+        if (status) {
+          const looksZero = /^(公元前|前|-|公元)?\s*0\s*年?$/.test(raw);
+          status.textContent = looksZero
+            ? '历史上不存在公元 0 年；请输入非零整数年份（如 755、前221）或已知年号。'
+            : `未能将「${raw}」识别为有效年份或已知年号，可尝试 755、前221、贞观十七年。`;
+        }
+      } catch {
+        if (!signal.aborted && status) status.textContent = '年号词表暂时无法加载，请重试。';
+      }
+    },
+    { signal },
+  );
+
+  root.addEventListener(
+    'input',
+    async (event) => {
+      const input = (event.target as HTMLElement).closest<HTMLInputElement>('[data-compare-input]');
+      if (!input) return;
+      const picker = input.closest<HTMLElement>('[data-compare-picker]');
+      const suggestions = picker?.querySelector<HTMLElement>('[data-compare-suggestions]');
+      const status = picker?.querySelector<HTMLElement>('[data-compare-status]');
+      if (!picker || !suggestions) return;
+
+      const query = input.value.trim();
+      if (status) status.textContent = '';
+      if (!query) {
+        suggestions.replaceChildren();
+        return;
+      }
+
+      try {
+        const library = await loadSiteLibrary(['people']);
+        if (signal.aborted || input.value.trim() !== query) return;
+        const exclude = new Set(readCurrentCompareIds(root));
+        const candidates = filterCompareCandidates(query, library.people, exclude);
+        if (candidates.length === 0) {
+          const empty = document.createElement('li');
+          empty.className = 'lt-compare-suggestion-empty';
+          empty.textContent = `未找到匹配「${query}」的未选人物`;
+          suggestions.replaceChildren(empty);
+          return;
+        }
+        const items = candidates.map((person) => {
+          const li = document.createElement('li');
+          li.setAttribute('role', 'option');
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'lt-compare-suggestion-btn';
+          btn.dataset.compareAdd = person.id;
+
+          const title = document.createElement('span');
+          title.className = 'lt-compare-suggestion-name';
+          title.textContent = person.display || person.name;
+
+          const meta = document.createElement('span');
+          meta.className = 'lt-compare-suggestion-meta';
+          const dates = lifeDates({
+            birth: person.birth,
+            birthAccuracy: person.birthAccuracy ?? 'unknown',
+            death: person.death,
+            deathAccuracy: person.deathAccuracy ?? 'unknown',
+          });
+          meta.textContent = person.title ? `${dates} · ${person.title}` : dates;
+
+          btn.append(title, meta);
+          li.append(btn);
+          return li;
+        });
+        suggestions.replaceChildren(...items);
+      } catch {
+        if (!signal.aborted && status) status.textContent = '人物索引暂时无法加载，请重试。';
+      }
+    },
+    { signal },
+  );
+
+  root.addEventListener(
+    'submit',
+    async (event) => {
+      const picker = (event.target as HTMLElement).closest<HTMLFormElement>('[data-compare-picker]');
+      if (!picker) return;
+      event.preventDefault();
+      const firstAdd = picker.querySelector<HTMLButtonElement>('[data-compare-add]');
+      if (firstAdd?.dataset.compareAdd) {
+        const nextIds = [...readCurrentCompareIds(root), firstAdd.dataset.compareAdd];
+        openSiteUrl(compareUrlWith(nextIds));
+        return;
+      }
+      const input = picker.querySelector<HTMLInputElement>('[data-compare-input]');
+      const status = picker.querySelector<HTMLElement>('[data-compare-status]');
+      const query = input?.value.trim() ?? '';
+      if (!query) {
+        if (status) status.textContent = '请先输入人物姓名或字号进行筛选。';
+        return;
+      }
+      try {
+        const library = await loadSiteLibrary(['people']);
+        if (signal.aborted) return;
+        const exclude = new Set(readCurrentCompareIds(root));
+        const candidates = filterCompareCandidates(query, library.people, exclude);
+        if (candidates.length > 0) {
+          openSiteUrl(compareUrlWith([...exclude, candidates[0].id]));
+        } else if (status) {
+          status.textContent = `未找到匹配「${query}」的未选人物。`;
+        }
+      } catch {
+        if (!signal.aborted && status) status.textContent = '人物索引暂时无法加载，请重试。';
+      }
+    },
+    { signal },
+  );
+
+  root.addEventListener(
+    'click',
+    async (event) => {
+      const target = event.target as HTMLElement;
+
+      const addBtn = target.closest<HTMLButtonElement>('[data-compare-add]');
+      if (addBtn?.dataset.compareAdd) {
+        event.preventDefault();
+        const nextIds = [...readCurrentCompareIds(root), addBtn.dataset.compareAdd];
+        openSiteUrl(compareUrlWith(nextIds));
+        return;
+      }
+
+      const removeBtn = target.closest<HTMLButtonElement>('[data-compare-remove]');
+      if (removeBtn?.dataset.compareRemove) {
+        event.preventDefault();
+        const removeId = removeBtn.dataset.compareRemove;
+        const nextIds = readCurrentCompareIds(root).filter((id) => id !== removeId);
+        openSiteUrl(compareUrlWith(nextIds));
+        return;
+      }
+
+      const copyBtn = target.closest<HTMLButtonElement>('[data-compare-copy]');
+      if (copyBtn) {
+        event.preventDefault();
+        const status = root.querySelector<HTMLElement>('[data-compare-copy-status]');
+        try {
+          if (!navigator.clipboard?.writeText) throw new Error('clipboard unavailable');
+          await navigator.clipboard.writeText(location.href);
+          if (!signal.aborted && status) status.textContent = '已复制对比链接';
+        } catch {
+          if (!signal.aborted && status) status.textContent = '请从地址栏复制当前对比链接';
+        }
+      }
+    },
+    { signal },
+  );
 }

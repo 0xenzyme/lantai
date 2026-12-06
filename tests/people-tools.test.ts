@@ -14,7 +14,7 @@ test('人物数据质量体检看板能正确聚合全站指标与专题细分',
   const report = auditPeople(data);
 
   assert.ok(report.totalPeople > 3000, '总人数应大于 3000');
-  assert.equal(report.byTopic.length, 17, '应覆盖 17 个专题');
+  assert.equal(report.byTopic.length, data.order.length, '应覆盖全部朝代专题');
   assert.ok(report.highPriorityCandidates.length >= 20, '应生成高优先级建议升级候选');
 
   // 验证李隆基和杜甫由于传记丰富且多关系，处于已充实状态

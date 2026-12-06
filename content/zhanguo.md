@@ -157,3 +157,4 @@
 | [shen-dao](zhanguo/shen-dao.md) | 慎到 | 慎到 | full |
 | [tian-pian](zhanguo/tian-pian.md) | 田骈 | 田骈 | full |
 | [zhuang-zhou](zhanguo/zhuang-zhou.md) | 庄子 | 庄子 | full |
+| [zi-si](zhanguo/zi-si.md) | 孔伋 | 子思 | full |

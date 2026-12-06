@@ -1,0 +1,74 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://history-timeline.local/schema/concept.schema.json",
+  "title": "Concept",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "status", "name", "category", "summary", "dynasties", "sources"],
+  "properties": {
+    "id": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" },
+    "status": { "enum": ["draft", "published"] },
+    "name": { "type": "string", "minLength": 1 },
+    "aliases": { "type": "array", "minItems": 1, "items": { "type": "string", "minLength": 1 } },
+    "category": { "enum": ["politics", "economy", "selection", "military", "thought"] },
+    "summary": { "type": "string", "minLength": 1 },
+    "body": { "type": "string", "minLength": 1 },
+    "dynasties": { "type": "array", "minItems": 1, "items": { "type": "string", "minLength": 1 } },
+    "proponents": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/personRole" }
+    },
+    "opponents": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/personRole" }
+    },
+    "evolution": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["era", "label", "note"],
+        "properties": {
+          "era": { "type": "string", "minLength": 1 },
+          "year": { "type": "integer" },
+          "yearAccuracy": { "enum": ["exact", "approx", "disputed", "unknown"] },
+          "label": { "type": "string", "minLength": 1 },
+          "note": { "type": "string", "minLength": 1 }
+        }
+      }
+    },
+    "events": { "type": "array", "minItems": 1, "items": { "type": "string", "minLength": 1 } },
+    "collections": { "type": "array", "minItems": 1, "items": { "type": "string", "minLength": 1 } },
+    "sources": { "$ref": "#/$defs/sources" }
+  },
+  "$defs": {
+    "personRole": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "role"],
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "role": { "type": "string", "minLength": 1 }
+      }
+    },
+    "sources": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/source" }
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["work"],
+      "properties": {
+        "work": { "type": "string", "minLength": 1 },
+        "part": { "type": "string", "minLength": 1 },
+        "note": { "type": "string", "minLength": 1 },
+        "kind": { "enum": ["classic", "modern", "database"] }
+      }
+    }
+  }
+}

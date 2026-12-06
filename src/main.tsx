@@ -1,6 +1,10 @@
 import { createRoot } from 'react-dom/client';
 import { App } from './react/App';
 import './styles.css';
+import './site/styles/synchronicity.css';
+import './site/styles/places.css';
+import './site/styles/wave4.css';
+import './site/styles/study.css';
 
 const deepLink = new URLSearchParams(location.search).get('path');
 if (deepLink?.startsWith('/') && !deepLink.startsWith('//') && !deepLink.includes('\\')) {

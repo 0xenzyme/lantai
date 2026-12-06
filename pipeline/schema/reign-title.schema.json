@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://history-timeline.local/schema/reign-title.schema.json",
+  "title": "年号词条",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "name", "polity", "rulerName", "from", "to"],
+  "properties": {
+    "id": { "type": "string", "minLength": 1, "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" },
+    "name": { "type": "string", "minLength": 1 },
+    "polity": { "type": "string", "minLength": 1 },
+    "rulerName": { "type": "string", "minLength": 1 },
+    "rulerId": { "type": "string", "minLength": 1, "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" },
+    "from": { "type": "integer" },
+    "to": { "type": "integer" },
+    "note": { "type": "string", "minLength": 1 }
+  }
+}

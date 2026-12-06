@@ -471,3 +471,4 @@
 | [fan-xu](chunqiu/fan-xu.md) | 樊须 | 樊迟 | full |
 | [sima-rangju](chunqiu/sima-rangju.md) | 司马穰苴 | 司马穰苴 | full |
 | [zhao-wuxu](chunqiu/zhao-wuxu.md) | 赵无恤 | 赵襄子 | full |
+| [zeng-zi](chunqiu/zeng-zi.md) | 曾参 | 曾子 | full |

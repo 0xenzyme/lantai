@@ -836,3 +836,72 @@
     text-align: left;
   }
 }
+
+.lt-credibility-badge {
+  display: inline-block;
+  max-width: 100%;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.lt-credibility-badge[data-credibility='exact'] {
+  color: #34594d;
+  background: #eaf1ec;
+}
+.lt-credibility-badge[data-credibility='approx'] {
+  color: #395972;
+  background: #eaf0f5;
+}
+.lt-credibility-badge[data-credibility='disputed'] {
+  color: #795825;
+  background: #f6eddc;
+}
+.lt-credibility-badge[data-credibility='folklore'] {
+  color: #784d55;
+  background: #f4e9eb;
+}
+.lt-year-note summary .lt-credibility-badge {
+  margin-inline-start: 0.65em;
+}
+
+.lt-collection-basis {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.4em 0.8em;
+  color: var(--lt-ink-secondary);
+  overflow-wrap: anywhere;
+}
+
+.lt-related-people ul {
+  list-style: none;
+  padding: 0;
+}
+.lt-related-people li,
+.lt-collection-comparison {
+  padding-block: 12px;
+  overflow-wrap: anywhere;
+}
+.lt-related-people li + li,
+.lt-collection-comparison + .lt-collection-comparison {
+  border-top: 1px solid var(--lt-border-subtle);
+}
+.lt-related-people .lt-member-heading {
+  flex-wrap: wrap;
+}
+.lt-collection-comparison dl {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+  gap: 1rem;
+}
+.lt-collection-comparison dd {
+  margin: 0.5em 0 0;
+  line-height: 1.7;
+}
+.lt-relation-node[data-person-role='related'] circle {
+  stroke-dasharray: 4 3;
+}

@@ -20,17 +20,22 @@ export const COLLECTION_MD_KEYS = [
   'name',
   'aliases',
   'category',
+  'listType',
+  'listBasis',
   'summary',
   'tags',
   'featuredOrder',
   'cover',
   'members',
+  'relatedPeople',
   'relations',
   'events',
   'dynasties',
   'views',
   'defaultView',
   'path',
+  'route',
+  'comparisons',
   'sources',
 ] as const;
 
@@ -40,7 +45,7 @@ export const COLLECTION_INDEX_NAME = 'collections.md';
 export const COLLECTION_TEMPLATE_PATH = `content/${COLLECTION_TEMPLATE_NAME}`;
 export const COLLECTION_INDEX_PATH = `content/${COLLECTION_INDEX_NAME}`;
 export const COLLECTION_ID_PATTERN = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
-export const COLLECTION_VIEWS = new Set(['overview', 'members', 'timeline', 'relations', 'events', 'works']);
+export const COLLECTION_VIEWS = new Set(['overview', 'members', 'timeline', 'relations', 'events', 'works', 'route']);
 
 export const COLLECTION_TEMPLATE: RegistryCollection = {
   id: 'example-collection',
@@ -114,18 +119,31 @@ export function parseCollectionMarkdown(text: string, path: string): CollectionM
   for (const view of Array.isArray(parsed.views) ? parsed.views : []) {
     if (!COLLECTION_VIEWS.has(String(view))) messages.push({ level: 'error', path, message: `未知视图 ${view}` });
   }
-  for (const source of Array.isArray(parsed.sources) ? parsed.sources : []) {
-    if (!isRecord(source)) {
-      messages.push({ level: 'error', path, message: '出处必须是字段表' });
-      continue;
+  function checkSources(sources: unknown, label: string): void {
+    if (!Array.isArray(sources)) {
+      messages.push({ level: 'error', path, message: `${label} 必须是数组` });
+      return;
     }
-    for (const key of Object.keys(source)) {
-      if (!SOURCE_KEYS.includes(key as (typeof SOURCE_KEYS)[number])) {
-        messages.push({ level: 'error', path, message: `出处字段 ${key} 不在模板中` });
+    for (const source of sources) {
+      if (!isRecord(source)) {
+        messages.push({ level: 'error', path, message: `${label} 出处必须是字段表` });
+        continue;
+      }
+      for (const key of Object.keys(source)) {
+        if (!SOURCE_KEYS.includes(key as (typeof SOURCE_KEYS)[number])) {
+          messages.push({ level: 'error', path, message: `${label} 出处字段 ${key} 不在模板中` });
+        }
+      }
+      if (source.kind !== undefined && !SOURCE_KINDS.has(String(source.kind))) {
+        messages.push({ level: 'error', path, message: `${label} 出处 kind 必须是 classic、modern 或 database` });
       }
     }
-    if (source.kind !== undefined && !SOURCE_KINDS.has(String(source.kind))) {
-      messages.push({ level: 'error', path, message: '出处 kind 必须是 classic、modern 或 database' });
+  }
+  if (parsed.sources !== undefined) checkSources(parsed.sources, 'sources');
+  if (Array.isArray(parsed.comparisons)) {
+    for (const [index, comparison] of parsed.comparisons.entries()) {
+      if (isRecord(comparison) && comparison.sources !== undefined)
+        checkSources(comparison.sources, `comparisons[${index}].sources`);
     }
   }
   const collection = parsed as unknown as RegistryCollection;

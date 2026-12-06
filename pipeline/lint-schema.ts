@@ -2,10 +2,10 @@ import { readFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-import type { Catalog, DynastyProfile, HomeEditorial, Topic } from '../src/types';
+import type { Catalog, DynastyProfile, HomeEditorial, PlaceRecord, ReignTitle, Topic } from '../src/types';
 import type { TimelineEventIndex, TimelinePeopleIndex } from '../src/types';
 import type { CandidateEntry, LintMessage, RegistryEvent, RegistryPerson } from './types';
-import type { RegistryCollection } from '../src/types';
+import type { RegistryCollection, RegistryConcept, RegistryReadingPath } from '../src/types';
 
 const pipelineRoot = dirname(fileURLToPath(new URL(import.meta.url)));
 
@@ -52,6 +52,14 @@ const timelinePeopleSchema = JSON.parse(
 const timelineEventsSchema = JSON.parse(
   readFileSync(join(pipelineRoot, 'schema', 'timeline-events.schema.json'), 'utf8'),
 ) as SchemaProp;
+const reignTitleSchema = JSON.parse(
+  readFileSync(join(pipelineRoot, 'schema', 'reign-title.schema.json'), 'utf8'),
+) as SchemaProp;
+const placeSchema = JSON.parse(readFileSync(join(pipelineRoot, 'schema', 'place.schema.json'), 'utf8')) as SchemaProp;
+const conceptSchema = JSON.parse(
+  readFileSync(join(pipelineRoot, 'schema', 'concept.schema.json'), 'utf8'),
+) as SchemaProp;
+const pathSchema = JSON.parse(readFileSync(join(pipelineRoot, 'schema', 'path.schema.json'), 'utf8')) as SchemaProp;
 
 function typeMatches(value: unknown, type: string): boolean {
   switch (type) {
@@ -184,4 +192,20 @@ export function lintTimelinePeopleSchema(index: TimelinePeopleIndex, path: strin
 
 export function lintTimelineEventSchema(index: TimelineEventIndex, path: string): LintMessage[] {
   return lintSchemaValue(index, timelineEventsSchema, timelineEventsSchema, path);
+}
+
+export function lintReignTitleSchema(reignTitle: ReignTitle, path: string): LintMessage[] {
+  return lintSchemaValue(reignTitle, reignTitleSchema, reignTitleSchema, path);
+}
+
+export function lintPlaceSchema(place: PlaceRecord, path: string): LintMessage[] {
+  return lintSchemaValue(place, placeSchema, placeSchema, path);
+}
+
+export function lintConceptSchema(concept: RegistryConcept, path: string): LintMessage[] {
+  return lintSchemaValue(concept, conceptSchema, conceptSchema, path);
+}
+
+export function lintPathSchema(readingPath: RegistryReadingPath, path: string): LintMessage[] {
+  return lintSchemaValue(readingPath, pathSchema, pathSchema, path);
 }

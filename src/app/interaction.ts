@@ -17,6 +17,7 @@ import {
   maxScroll,
   plotWidth,
   ribbonXAt,
+  visibleEvents,
   xOf,
   yearAt,
 } from './render';
@@ -31,7 +32,7 @@ export function hitTest(px: number, py: number): CanvasHit | null {
   if (state.line === 'people' && state.stripOpen && py > AXIS_H + 4 && py < hdrH()) {
     let best: EventRecord | null = null;
     let bestDistance = 14;
-    for (const event of state.library.events) {
+    for (const event of visibleEvents()) {
       // 绘制按 chipMatchEvent 过滤，命中测试必须用同一口径，否则筛选掉的事件点不中却仍能命中。
       if (!chipMatchEvent(event)) continue;
       const x = xOf(event.year);

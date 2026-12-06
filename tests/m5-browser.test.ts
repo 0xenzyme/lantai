@@ -182,6 +182,21 @@ test('M5 Chrome 真实儒家传承、来源往返、键盘和响应式', { timeo
     });
     const page = await browser.newPage({ viewport: { width: 1440, height: 900 } });
     page.on('pageerror', (error) => errors.push(error.message));
+    await page.goto(`${origin}/collections`);
+    const query = page.getByRole('searchbox', { name: '搜索群像' });
+    await query.fill('萧何');
+    await query.press('Enter');
+    await page.waitForURL((url) => url.searchParams.get('q') === '萧何');
+    await page.getByRole('link', { name: '汉初三杰', exact: true }).click();
+    await ready(page, '#collection-related-people');
+    assert.equal(await page.locator('#collection-related-people').innerText(), '关联人物（不计入正式名单）');
+    assert.equal(await page.locator('.lt-related-people a[href="/people/liu-bang"]').innerText(), '汉高祖');
+    await page.locator('[data-collection-tab="timeline"]').click();
+    await page.locator('.lt-collection-view [data-timeline-link]').click();
+    await page.waitForSelector('[data-lane="related"]', { state: 'attached' });
+    assert.equal(await page.locator('.lane-row:has([data-lane="members"]) .lane-count').textContent(), '3');
+    assert.equal(await page.locator('.lane-row:has([data-lane="related"]) .lane-count').textContent(), '1');
+
     const real = '/collections/rujia-chuancheng';
 
     await page.goto(`${origin}/search?q=%E5%84%92%E5%AE%B6%E4%BC%A0%E6%89%BF&type=collection`);
@@ -232,6 +247,10 @@ test('M5 Chrome 真实儒家传承、来源往返、键盘和响应式', { timeo
     assert.match(chronology, /1130—1200/);
     await page.locator('.lt-collection-view [data-timeline-link]').click();
     await page.waitForSelector('.timeline-app #chart');
+    await page.waitForFunction(() => document.querySelector('#topic-head .lt-topic-name')?.textContent === '儒家传承');
+    assert.equal(await page.locator('[data-group-count="people"]').first().textContent(), '（5）');
+    assert.equal(await page.locator('[data-dynasty][aria-current="true"]').count(), 0);
+    assert.match(page.url(), /collection=rujia-chuancheng/);
     assert.match(page.url(), /from=-604&to=1253/);
     await page.goBack();
     await ready(page, '.lt-member-timeline');
@@ -415,13 +434,12 @@ test('M5 Chrome 隔离 fixture 事件、作品、空状态与局部重试', { ti
     const page = await browser.newPage({ viewport: { width: 1440, height: 900 } });
     const { collection, people } = fixtureCollection();
     let failWork = true;
-    let failTimeline = true;
     await page.route('**/data/collections/m5-fixture.json', (route) =>
       route.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify(collection) }),
     );
     await page.route('**/data/people/fixture-*.json', (route) => {
       const id = route.request().url().split('/').pop()!.replace('.json', '');
-      if ((id === 'fixture-b' && failWork) || (id === 'fixture-a' && failTimeline)) {
+      if (id === 'fixture-b' && failWork) {
         return route.fulfill({ status: 500, body: 'fixture failure' });
       }
       return route.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify(people.get(id)) });
@@ -469,16 +487,13 @@ test('M5 Chrome 隔离 fixture 事件、作品、空状态与局部重试', { ti
 
     await page.goto(`${origin}/collections/m5-fixture?tab=timeline`);
     await ready(page, '.lt-member-timeline');
-    assert.match(await page.locator('.lt-module-error').innerText(), /人物专题入口暂时无法加载/);
+    assert.equal(await page.locator('.lt-module-error').count(), 0);
     assert.equal(await page.locator('.lt-collection-chronology > li').count(), 4);
     assert.match(await page.locator('.lt-undated-members').innerText(), /戊|生卒年不详/);
     assert.match(await page.locator('.lt-collection-chronology').innerText(), /约 前 400/);
-    failTimeline = false;
-    await page.locator('[data-collection-retry="timeline"]').click();
-    await ready(page, '.lt-member-timeline');
     assert.match(
       (await page.locator('.lt-collection-view [data-timeline-link]').getAttribute('href')) ?? '',
-      /topic=chunqiu/,
+      /collection=m5-fixture/,
     );
 
     await page.goto(`${origin}/collections/m5-fixture?tab=relations`);

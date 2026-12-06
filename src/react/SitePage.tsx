@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { COLLECTION_VIEW_NAMES, type CollectionViewState } from '../site/collection-views';
 import type { CollectionView } from '../types';
-import { retryCollection, retrySiteData, type SiteDataKey } from '../site/data';
+import { retryCollection, retryConcept, retryPath, retryPlace, retrySiteData, type SiteDataKey } from '../site/data';
 import { escapeHtml } from '../site/escape';
 import { loadSitePage, sitePageTitle, siteSectionFor, type SitePageResult } from '../site/page-loader';
 import { consumeCollectionTabFocusRequest, wirePageControls } from '../site/page-controls';
@@ -133,12 +133,35 @@ export function SitePage({ route }: { route: BrowserLocation }) {
         if (button.dataset.retryCollection) {
           retryCollection(button.dataset.retryCollection);
           reload();
+        } else if (button.dataset.retryPlace) {
+          retryPlace(button.dataset.retryPlace);
+          reload();
+        } else if (button.dataset.retryConcept) {
+          retryConcept(button.dataset.retryConcept);
+          reload();
+        } else if (button.dataset.retryPath) {
+          retryPath(button.dataset.retryPath);
+          reload();
         } else if (button.hasAttribute('data-collection-retry')) {
           reload();
         } else if (button.hasAttribute('data-retry')) {
           const key = button.dataset.retry;
           retrySiteData(
-            key && ['catalog', 'people', 'history', 'military', 'collections', 'eras'].includes(key)
+            key &&
+              [
+                'catalog',
+                'people',
+                'history',
+                'military',
+                'collections',
+                'eras',
+                'reignTitles',
+                'relationsGraph',
+                'places',
+                'works',
+                'concepts',
+                'paths',
+              ].includes(key)
               ? (key as SiteDataKey)
               : undefined,
           );

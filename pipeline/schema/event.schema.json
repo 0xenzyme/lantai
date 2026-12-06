@@ -33,6 +33,11 @@
     "endYearNote": { "type": "string", "minLength": 1 },
     "place": { "type": "string", "minLength": 1 },
     "placeNow": { "type": "string", "minLength": 1 },
+    "placeIds": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string", "minLength": 1, "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" }
+    },
     "belligerents": { "type": "array", "items": { "type": "string", "minLength": 1 } },
     "polity": { "type": "array", "items": { "type": "string", "minLength": 1 } },
     "commanders": {
@@ -77,6 +82,16 @@
           }
         }
       }
+    },
+    "causes": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string", "minLength": 1, "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" }
+    },
+    "consequences": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string", "minLength": 1, "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" }
     },
     "aliases": { "type": "array", "items": { "type": "string", "minLength": 1 } },
     "tags": { "type": "array", "items": { "type": "string", "minLength": 1 } },

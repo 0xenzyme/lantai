@@ -1,4 +1,5 @@
 import type { CollectionSummary, EraSummary, EventRecord, SearchRecord } from '../types';
+import { COLLECTION_LIST_TYPE_NAMES } from './collection-views';
 import { entityLink, eventDates, eventType, lifeDates } from './components';
 import { categoryName, collectionCategoryName, personName, polityName, type SiteLibrary } from './data';
 import { escapeHtml } from './escape';
@@ -13,7 +14,7 @@ export function eraCard(era: EraSummary, featured = false, compact = false): str
 export function collectionCard(collection: CollectionSummary, categoryLabel: string): string {
   const featured = collection.featuredMembers.slice(0, 3);
   const href = `/collections/${encodeURIComponent(collection.id)}`;
-  return `<article class="lt-collection-card"><div class="lt-collection-mark" aria-hidden="true">${escapeHtml(categoryLabel.slice(0, 1))}</div><div class="lt-collection-copy"><div class="lt-collection-card-meta"><span class="lt-tag">${escapeHtml(categoryLabel)}</span><span class="lt-collection-count">系列人物 ${collection.memberCount} 位</span></div><a class="lt-card-primary" href="${href}"><h3>${escapeHtml(collection.name)}</h3></a><p class="lt-collection-summary">${escapeHtml(collection.summary)}</p>${featured.length ? `<p class="lt-collection-members">代表人物：${featured.map((person) => entityLink('person', person.id, person.display || person.name)).join(' · ')}</p>` : ''}<footer class="lt-directory-card-footer"><a href="${href}" aria-label="进入${escapeHtml(collection.name)}系列">进入系列 ${icon('arrow-up-right')}</a></footer></div></article>`;
+  return `<article class="lt-collection-card"><div class="lt-collection-mark" aria-hidden="true">${escapeHtml(categoryLabel.slice(0, 1))}</div><div class="lt-collection-copy"><div class="lt-collection-card-meta"><span class="lt-tag">${escapeHtml(categoryLabel)}</span>${collection.listType ? `<span class="lt-list-type">${escapeHtml(COLLECTION_LIST_TYPE_NAMES[collection.listType])}</span>` : ''}<span class="lt-collection-count">系列人物 ${collection.memberCount} 位</span></div><a class="lt-card-primary" href="${href}"><h3>${escapeHtml(collection.name)}</h3></a><p class="lt-collection-summary">${escapeHtml(collection.summary)}</p>${featured.length ? `<p class="lt-collection-members">代表人物：${featured.map((person) => entityLink('person', person.id, person.display || person.name)).join(' · ')}</p>` : ''}<footer class="lt-directory-card-footer"><a href="${href}" aria-label="进入${escapeHtml(collection.name)}系列">进入系列 ${icon('arrow-up-right')}</a></footer></div></article>`;
 }
 
 export function personDirectoryCard(person: SearchRecord, library: SiteLibrary): string {

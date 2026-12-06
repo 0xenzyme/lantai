@@ -1,10 +1,19 @@
 import { SCALE_NAMES } from '../app/skins';
 import type { EventDetail, EventPartRef, EventRecord } from '../types';
 import { bannerPicture } from './banner';
-import { entityLink, eventDates, eventType, expandableSources, pageError, sourceList } from './components';
+import {
+  accuracyNote,
+  entityLink,
+  eventDates,
+  eventType,
+  expandableSources,
+  pageError,
+  sourceList,
+  studyBookmarkButton,
+} from './components';
 import { loadEvent, polityName, type SiteLibrary } from './data';
 import { escapeHtml } from './escape';
-import { formatEventRange, yearNote } from './format';
+import { formatEventRange } from './format';
 import { icon, type IconId } from './icons';
 
 interface EventAnchor {
@@ -163,6 +172,25 @@ export function renderEventDetail(event: EventDetail, library: SiteLibrary): str
   const navigation = anchorLinks(anchors);
   const summary = event.desc?.split('\n')[0];
 
+  const placeLinks = (event.placeIds ?? []).length
+    ? `<span class="lt-event-place-links">${(event.placeIds ?? [])
+        .map((id) => {
+          const placeName = library.places?.find((item) => item.id === id)?.name ?? id;
+          return `<a class="lt-event-place-link" href="/places/${encodeURIComponent(id)}" data-site-link>一城千年 · ${escapeHtml(placeName)}</a>`;
+        })
+        .join('')}</span>`
+    : '';
+  const placeFact = event.place
+    ? fact(
+        '地点',
+        `${escapeHtml(event.place)}${event.placeNow ? `<small>${escapeHtml(event.placeNow)}</small>` : ''}${placeLinks}`,
+      )
+    : event.placeNow
+      ? fact('今地', `${escapeHtml(event.placeNow)}${placeLinks}`)
+      : placeLinks
+        ? fact('地点', placeLinks)
+        : '';
+
   return `
     <main class="lt-page lt-event-page" id="main-content" tabindex="-1">
       <header class="lt-page-banner lt-page-banner-wood lt-event-banner">
@@ -174,7 +202,15 @@ export function renderEventDetail(event: EventDetail, library: SiteLibrary): str
             <div class="lt-event-banner-meta"><p class="lt-event-banner-dates">${icon('calendar')}${formatEventRange(event)}</p><div class="lt-tags lt-event-banner-tags">${eventType(event)}${dynastyNames.map((name) => `<span class="lt-tag">${escapeHtml(name)}</span>`).join('')}</div></div>
             ${summary ? `<p class="lt-page-banner-subtitle lt-event-summary">${escapeHtml(summary)}</p>` : ''}
           </div>
-          <div class="lt-page-banner-actions lt-event-banner-actions"><a class="lt-button" href="${escapeHtml(timeline)}">${icon('timeline')}<span>在年表中查看</span>${icon('arrow-right')}</a></div>
+          <div class="lt-page-banner-actions lt-event-banner-actions"><a class="lt-button" href="${escapeHtml(timeline)}">${icon('timeline')}<span>在年表中查看</span>${icon('arrow-right')}</a>${studyBookmarkButton(
+            {
+              kind: 'event',
+              id: event.id,
+              title: event.display || event.name,
+              href: `/events/${encodeURIComponent(event.id)}`,
+              subtitle: [formatEventRange(event), event.place].filter(Boolean).join(' · ') || undefined,
+            },
+          )}</div>
         </div>
       </header>
       <div class="lt-event-layout">
@@ -182,7 +218,7 @@ export function renderEventDetail(event: EventDetail, library: SiteLibrary): str
         <details class="lt-event-mobile-nav"><summary><span>本页内容</span><strong>事件概览</strong></summary><nav aria-label="本页内容（移动端）">${navigation}</nav></details>
         <div class="lt-detail-main lt-event-main">
           <section class="lt-section lt-event-card" id="event-overview" aria-labelledby="event-overview-title">${heading('book', 'event-overview-title', '事件概览')}<dl class="lt-event-facts">${fact('时间', formatEventRange(event))}${fact('类型', eventType(event))}${dynastyNames.length ? fact('朝代', dynastyNames.map(escapeHtml).join('、')) : ''}${fact('性质', nature)}</dl></section>
-          <section class="lt-section lt-event-card" id="event-time-place" aria-labelledby="event-time-place-title">${heading('calendar', 'event-time-place-title', '时间与地点')}<dl class="lt-event-time-list">${fact('时间范围', `<span class="lt-data">${formatEventRange(event)}</span>${yearNote('起始', event.yearNote)}${yearNote('结束', event.endYearNote)}`)}${event.place ? fact('地点', `${escapeHtml(event.place)}${event.placeNow ? `<small>${escapeHtml(event.placeNow)}</small>` : ''}`) : event.placeNow ? fact('今地', escapeHtml(event.placeNow)) : ''}${parties}</dl></section>
+          <section class="lt-section lt-event-card" id="event-time-place" aria-labelledby="event-time-place-title">${heading('calendar', 'event-time-place-title', '时间与地点')}<dl class="lt-event-time-list">${fact('时间范围', `<span class="lt-data">${formatEventRange(event)}</span>${accuracyNote(event.yearAccuracy, event.yearNote, '起始')}${accuracyNote(event.endYearAccuracy, event.endYearNote, '结束')}`)}${placeFact}${parties}</dl></section>
           ${event.desc ? `<section class="lt-section lt-event-card" id="event-background" aria-labelledby="event-background-title">${heading('events', 'event-background-title', '背景与经过')}<p class="lt-prose">${escapeHtml(event.desc)}</p></section>` : ''}
           ${event.result ? `<section class="lt-section lt-event-card" id="event-result" aria-labelledby="event-result-title">${heading('arrow-right', 'event-result-title', '结果与影响')}<p class="lt-prose">${escapeHtml(event.result)}</p></section>` : ''}
           ${chronologySection}

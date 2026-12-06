@@ -110,10 +110,24 @@ export function searchScore(query: string, names: string[], otherFields: string[
   return -1;
 }
 
-export function filterSummary(state: DirectoryQuery): string {
+export function collectionSearchScore(
+  query: string,
+  names: string[],
+  memberTerms: string[],
+  otherFields: string[],
+): number {
+  const needle = query.trim().toLocaleLowerCase();
+  if (!needle || names.some((name) => name.toLocaleLowerCase() === needle)) return 0;
+  const matches = (field: string) => field.toLocaleLowerCase().includes(needle);
+  if (names.some(matches)) return 1;
+  if (memberTerms.some(matches)) return 2;
+  return otherFields.some(matches) ? 3 : -1;
+}
+
+export function filterSummary(state: DirectoryQuery, categoryLabel = '身份'): string {
   const labels: Record<string, string> = {
-    dynasty: '时期',
-    category: '身份',
+    dynasty: '时代',
+    category: categoryLabel,
     type: '类型',
     catalog: '目录',
     person: '人物',

@@ -1,3 +1,4 @@
+import { COLLECTION_TOPIC_PREFIX, LEGACY_CONFUCIAN_COLLECTION } from './collection-timeline';
 import type { Catalog } from './types';
 
 export type LineId = 'military' | 'history';
@@ -80,6 +81,14 @@ export function parseHash(hash: string, catalog: Catalog): Route {
     };
   }
 
+  if (parts[0] === 'rujia' || parts[0].startsWith(COLLECTION_TOPIC_PREFIX)) {
+    return {
+      ...empty,
+      topicId: parts[0] === 'rujia' ? COLLECTION_TOPIC_PREFIX + LEGACY_CONFUCIAN_COLLECTION : parts[0],
+      viewId: 'overview',
+      canonicalize: true,
+    };
+  }
   const known = (id: string) => catalog.topics.some((item) => item.id === id);
   if (parts.length >= 2) {
     if (!known(parts[0])) {

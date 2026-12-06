@@ -42,7 +42,9 @@ function topicContexts(): TopicIndexContext[] {
 }
 
 function vocabIds(name: string): Set<string> {
-  const rows = JSON.parse(readFileSync(join(pipelineRoot, 'vocab', name), 'utf8')) as Array<{ id: string }>;
+  const full = join(pipelineRoot, 'vocab', name);
+  if (!existsSync(full)) return new Set();
+  const rows = JSON.parse(readFileSync(full, 'utf8')) as Array<{ id: string }>;
   return new Set(rows.map((row) => row.id));
 }
 
@@ -57,6 +59,7 @@ function commandCheck(): void {
   );
   const categoryIds = vocabIds('categories.json');
   const polityIds = vocabIds('polities.json');
+  const placeIds = vocabIds('places.json');
 
   for (const file of publishedPersonMarkdown(files)) {
     if (!file.person) continue;
@@ -67,7 +70,7 @@ function commandCheck(): void {
         message: `与 pipeline/registry/people/${file.person.id}.json 重复`,
       });
     }
-    messages.push(...lintRegistryPerson(file.person, categoryIds, polityIds, file.path));
+    messages.push(...lintRegistryPerson(file.person, categoryIds, polityIds, file.path, placeIds));
   }
 
   const warnings = messages.filter((item) => item.level === 'warning');

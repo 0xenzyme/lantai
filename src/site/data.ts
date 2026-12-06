@@ -2,24 +2,42 @@ import {
   loadCatalog,
   loadCollectionDetail,
   loadCollectionIndex,
+  loadConceptDetail,
+  loadConceptIndex,
   loadEventDetail,
   loadEraDetail,
   loadEraIndex,
   loadLine,
+  loadPathDetail,
+  loadPathIndex,
   loadPersonDetail,
+  loadPlaceDetail,
+  loadPlaceIndex,
+  loadReignTitles,
+  loadRelationsGraph,
   loadSearchIndex,
+  loadWorkIndex,
 } from '../loader';
 import type {
   Catalog,
   CollectionSummary,
   CollectionDetail,
+  ConceptDetail,
+  ConceptSummary,
   EraDetail,
   EraSummary,
   EventDetail,
   EventLineView,
   EventRecord,
   PersonDetail,
+  PlaceDetail,
+  PlaceSummary,
+  ReadingPathDetail,
+  ReadingPathSummary,
+  ReignTitle,
+  RelationGraphEdge,
   SearchRecord,
+  WorkSearchRecord,
 } from '../types';
 
 export interface SiteLibrary {
@@ -28,10 +46,28 @@ export interface SiteLibrary {
   events: EventLineView[];
   collections: CollectionSummary[];
   eras: EraSummary[];
+  reignTitles?: ReignTitle[];
+  relationsGraph?: RelationGraphEdge[];
+  places?: PlaceSummary[];
+  works?: WorkSearchRecord[];
+  concepts?: ConceptSummary[];
+  paths?: ReadingPathSummary[];
   failures: string[];
 }
 
-export type SiteDataKey = 'catalog' | 'people' | 'history' | 'military' | 'collections' | 'eras';
+export type SiteDataKey =
+  | 'catalog'
+  | 'people'
+  | 'history'
+  | 'military'
+  | 'collections'
+  | 'eras'
+  | 'reignTitles'
+  | 'relationsGraph'
+  | 'places'
+  | 'works'
+  | 'concepts'
+  | 'paths';
 export const SITE_DATA_ALL: SiteDataKey[] = ['catalog', 'people', 'history', 'military', 'collections', 'eras'];
 
 let siteLibrary: Promise<SiteLibrary> | undefined;
@@ -40,6 +76,15 @@ let sitePeople: Promise<SearchRecord[]> | undefined;
 const siteEras = new Map<string, Promise<EraSummary[]>>();
 const siteCollections = new Map<string, Promise<CollectionSummary[]>>();
 const siteLines = new Map<string, Promise<EventLineView>>();
+const siteReignTitles = new Map<string, Promise<ReignTitle[]>>();
+const siteRelationsGraph = new Map<string, Promise<RelationGraphEdge[]>>();
+const sitePlaces = new Map<string, Promise<PlaceSummary[]>>();
+const siteWorks = new Map<string, Promise<WorkSearchRecord[]>>();
+const siteConcepts = new Map<string, Promise<ConceptSummary[]>>();
+const sitePaths = new Map<string, Promise<ReadingPathSummary[]>>();
+const placeDetails = new Map<string, Promise<PlaceDetail>>();
+const conceptDetails = new Map<string, Promise<ConceptDetail>>();
+const pathDetails = new Map<string, Promise<ReadingPathDetail>>();
 const collectionDetails = new Map<string, Promise<CollectionDetail>>();
 const collectionPeople = new Map<string, Promise<PersonDetail>>();
 
@@ -50,6 +95,15 @@ function reset(): void {
   siteEras.clear();
   siteCollections.clear();
   siteLines.clear();
+  siteReignTitles.clear();
+  siteRelationsGraph.clear();
+  sitePlaces.clear();
+  siteWorks.clear();
+  siteConcepts.clear();
+  sitePaths.clear();
+  placeDetails.clear();
+  conceptDetails.clear();
+  pathDetails.clear();
   collectionDetails.clear();
   collectionPeople.clear();
 }
@@ -65,6 +119,12 @@ export function retrySiteData(key?: SiteDataKey): void {
   if (key === 'eras') siteEras.clear();
   if (key === 'collections') siteCollections.clear();
   if (key === 'history' || key === 'military') siteLines.delete(key);
+  if (key === 'reignTitles') siteReignTitles.clear();
+  if (key === 'relationsGraph') siteRelationsGraph.clear();
+  if (key === 'places') sitePlaces.clear();
+  if (key === 'works') siteWorks.clear();
+  if (key === 'concepts') siteConcepts.clear();
+  if (key === 'paths') sitePaths.clear();
 }
 
 function cached<T>(cache: Map<string, Promise<T>>, key: string, load: () => Promise<T>): Promise<T> {
@@ -96,7 +156,20 @@ export function loadSiteLibrary(keys: SiteDataKey[] = SITE_DATA_ALL): Promise<Si
         }
       };
       // 全部数据并行加载：catalog 放进同一轮 Promise.all，避免先等一次往返。
-      const [catalog, people, history, military, collections, eras] = await Promise.all([
+      const [
+        catalog,
+        people,
+        history,
+        military,
+        collections,
+        eras,
+        reignTitles,
+        relationsGraph,
+        places,
+        works,
+        concepts,
+        paths,
+      ] = await Promise.all([
         keys.includes('catalog')
           ? (siteCatalog ??= loadCatalog('/data/index.json').catch((error) => {
               siteCatalog = undefined;
@@ -121,6 +194,24 @@ export function loadSiteLibrary(keys: SiteDataKey[] = SITE_DATA_ALL): Promise<Si
           [],
         ),
         optional('eras', () => cached(siteEras, 'all', () => loadEraIndex('/data/eras.json')), []),
+        optional(
+          'reignTitles',
+          () => cached(siteReignTitles, 'all', () => loadReignTitles('/data/reign-titles.json')),
+          undefined,
+        ),
+        optional(
+          'relationsGraph',
+          () => cached(siteRelationsGraph, 'all', () => loadRelationsGraph('/data/relations-graph.json')),
+          undefined,
+        ),
+        optional('places', () => cached(sitePlaces, 'all', () => loadPlaceIndex('/data/places.json')), undefined),
+        optional('works', () => cached(siteWorks, 'all', () => loadWorkIndex('/data/works.json')), undefined),
+        optional(
+          'concepts',
+          () => cached(siteConcepts, 'all', () => loadConceptIndex('/data/concepts.json')),
+          undefined,
+        ),
+        optional('paths', () => cached(sitePaths, 'all', () => loadPathIndex('/data/paths.json')), undefined),
       ]);
       return {
         catalog,
@@ -128,6 +219,12 @@ export function loadSiteLibrary(keys: SiteDataKey[] = SITE_DATA_ALL): Promise<Si
         events: [history, military].filter((line): line is EventLineView => line !== null),
         collections,
         eras,
+        ...(keys.includes('reignTitles') ? { reignTitles: reignTitles ?? [] } : {}),
+        ...(keys.includes('relationsGraph') ? { relationsGraph: relationsGraph ?? [] } : {}),
+        ...(keys.includes('places') ? { places: places ?? [] } : {}),
+        ...(keys.includes('works') ? { works: works ?? [] } : {}),
+        ...(keys.includes('concepts') ? { concepts: concepts ?? [] } : {}),
+        ...(keys.includes('paths') ? { paths: paths ?? [] } : {}),
         failures,
       };
     })().catch((error) => {
@@ -142,6 +239,30 @@ let siteLibrarySignature = '';
 
 export function loadEra(id: string): Promise<EraDetail> {
   return loadEraDetail(`/data/eras/${encodeURIComponent(id)}.json`, id);
+}
+
+export function loadPlace(id: string): Promise<PlaceDetail> {
+  return cached(placeDetails, id, () => loadPlaceDetail(`/data/places/${encodeURIComponent(id)}.json`, id));
+}
+
+export function retryPlace(id: string): void {
+  placeDetails.delete(id);
+}
+
+export function loadConcept(id: string): Promise<ConceptDetail> {
+  return cached(conceptDetails, id, () => loadConceptDetail(`/data/concepts/${encodeURIComponent(id)}.json`, id));
+}
+
+export function retryConcept(id: string): void {
+  conceptDetails.delete(id);
+}
+
+export function loadPath(id: string): Promise<ReadingPathDetail> {
+  return cached(pathDetails, id, () => loadPathDetail(`/data/paths/${encodeURIComponent(id)}.json`, id));
+}
+
+export function retryPath(id: string): void {
+  pathDetails.delete(id);
 }
 
 export function loadPerson(id: string): Promise<PersonDetail> {

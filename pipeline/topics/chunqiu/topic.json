@@ -1974,6 +1974,14 @@
     {
       "id": "zhao-wuxu",
       "lane": "minister"
+    },
+    {
+      "id": "zeng-zi",
+      "lane": "shi"
+    },
+    {
+      "id": "zi-si",
+      "lane": "shi"
     }
   ],
   "relationTypes": [
@@ -5802,6 +5810,24 @@
       "target": "you-ruo",
       "type": "mentor",
       "note": "有若為孔門弟子，孔子卒後一度被推為師"
+    },
+    {
+      "source": "kong-zi",
+      "target": "zeng-zi",
+      "type": "mentor",
+      "note": "孔门弟子"
+    },
+    {
+      "source": "kong-zi",
+      "target": "zi-si",
+      "type": "kin",
+      "note": "祖孙"
+    },
+    {
+      "source": "zeng-zi",
+      "target": "zi-si",
+      "type": "mentor",
+      "note": "传统道统所记"
     }
   ],
   "events": [

@@ -19,9 +19,11 @@ export const PERSON_MD_KEYS = [
   'birth',
   'birthAccuracy',
   'birthNote',
+  'birthPlaceId',
   'death',
   'deathAccuracy',
   'deathNote',
+  'activePlaces',
   'title',
   'tags',
   'aliases',
@@ -313,12 +315,22 @@ export function readContentMarkdown(
     EVENT_TEMPLATE_NAME,
     'collections.md',
     '_template-collection.md',
+    'concepts.md',
+    '_template-concept.md',
+    'paths.md',
+    '_template-path.md',
   ]);
 
   for (const entry of entries) {
     if (entry.isDirectory) {
-      // 事件实体库与人物目录并列，不是专题目录
-      if (entry.name === EVENT_DIR || entry.name === 'collections') continue;
+      // 事件、群像、制度概念与导读切片与人物目录并列，不是专题目录
+      if (
+        entry.name === EVENT_DIR ||
+        entry.name === 'collections' ||
+        entry.name === 'concepts' ||
+        entry.name === 'paths'
+      )
+        continue;
       if (!topicIds.has(entry.name)) {
         const path = `content/${entry.name}`;
         files.push({ path, messages: [{ level: 'error', path, message: '目录名必须是专题 id' }] });
@@ -381,7 +393,14 @@ export function readContentMarkdown(
 export function findPersonMarkdown(contentRoot: string, id: string): string | undefined {
   if (!existsSync(contentRoot)) return undefined;
   for (const entry of readdirSync(contentRoot, { withFileTypes: true })) {
-    if (!entry.isDirectory() || entry.name === EVENT_DIR || entry.name === 'collections') continue;
+    if (
+      !entry.isDirectory() ||
+      entry.name === EVENT_DIR ||
+      entry.name === 'collections' ||
+      entry.name === 'concepts' ||
+      entry.name === 'paths'
+    )
+      continue;
     if (existsSync(join(contentRoot, entry.name, `${id}.md`))) return `content/${entry.name}/${id}.md`;
   }
   return undefined;

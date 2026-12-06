@@ -80,7 +80,7 @@ function syncDynastyHighlight(): void {
   let currentId = '';
   if (state.line === 'people') {
     const range = state.topic?.meta.range;
-    if (range) {
+    if (range && !state.topic?.collectionEvents) {
       let best = 0;
       for (const dynasty of state.library.dynasties) {
         const overlap = Math.min(range[1], dynasty.to) - Math.max(range[0], dynasty.from);

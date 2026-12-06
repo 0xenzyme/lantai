@@ -19,4 +19,6 @@ npm run content                  # 编译进 public/data
 
 `_template.md` 与 `_template-full.md` 都不带 `polity`，要自己补上：显式 `profile` 缺 `polity` 会被校验拒绝。模板里的 `gender: male` 和「待填」都是占位，要改成这个人自己的。模板没有年份。缺年份不能编译上轴。
 
+群像的成员、阅读顺序和选用的关系、事件只在 `content/collections/<id>.md` 维护。群像页和完整年表读取同一份编译后的群像详情；不要为群像另建 `pipeline/topics/<id>/topic.json`。
+
 不要手改 `public/data`。卡片 `cards/` 仍是草稿，不参与编译。

@@ -18,11 +18,15 @@ import type {
 import {
   lintCandidatesSchema,
   lintCatalogSchema,
+  lintConceptSchema,
   lintEventSchema,
   lintCollectionSchema,
   lintDynastyProfileSchema,
   lintHomeEditorialSchema,
+  lintPathSchema,
   lintPersonSchema,
+  lintPlaceSchema,
+  lintReignTitleSchema,
   lintTopicSchema,
 } from './lint-schema';
 
@@ -265,6 +269,7 @@ export function lintRegistryPerson(
   categoryIds: Set<string>,
   polityIds: Set<string>,
   path = `pipeline/registry/people/${person.id}.json`,
+  placeIds?: Set<string>,
 ): LintMessage[] {
   const messages = lintPersonSchema(person, path);
   const categories = Array.isArray(person.categories) ? person.categories : [];
@@ -286,6 +291,20 @@ export function lintRegistryPerson(
   for (const polity of polities) {
     if (!polityIds.has(polity)) {
       messages.push({ level: 'error', path, message: `polity ${polity} 不在词表中` });
+    }
+  }
+  if (person.birthPlaceId !== undefined && placeIds && !placeIds.has(person.birthPlaceId)) {
+    messages.push({ level: 'error', path, message: `birthPlaceId ${person.birthPlaceId} 不在地点词表中` });
+  }
+  const activePlaces = Array.isArray(person.activePlaces) ? person.activePlaces : [];
+  if (new Set(activePlaces).size !== activePlaces.length) {
+    messages.push({ level: 'error', path, message: 'activePlaces 不能有重复值' });
+  }
+  if (placeIds) {
+    for (const placeId of activePlaces) {
+      if (!placeIds.has(placeId)) {
+        messages.push({ level: 'error', path, message: `activePlaces 引用的地点不在词表中：${placeId}` });
+      }
     }
   }
   if (!person.sources || person.sources.length === 0) {
@@ -395,6 +414,7 @@ export const EVENT_YEAR_MAX = 1949;
 export interface EventLintContext {
   polityIds: Set<string>;
   people: Set<string>;
+  placeIds?: Set<string>;
   /** 完整人物登记；events:check 可只传 people，content:check 传入后启用跨实体门禁。 */
   personRecords?: Map<string, RegistryPerson>;
   events: Map<string, RegistryEvent>;
@@ -599,6 +619,26 @@ export function lintRegistryEvent(
   if (partIds.size !== (event.partOf ?? []).length) {
     messages.push({ level: 'error', path, message: 'partOf 不能重复引用同一组合' });
   }
+  for (const [field, refs] of [
+    ['causes', event.causes],
+    ['consequences', event.consequences],
+  ] as const) {
+    if (refs === undefined) continue;
+    if (!Array.isArray(refs)) continue;
+    if (new Set(refs).size !== refs.length) {
+      messages.push({ level: 'error', path, message: `${field} 不能有重复引用` });
+    }
+    for (const refId of refs) {
+      if (refId === event.id) {
+        messages.push({ level: 'error', path, message: `${field} 不能引用自身` });
+        continue;
+      }
+      const target = ctx.events.get(refId);
+      if (!target || (ctx.publishedEventIds && !ctx.publishedEventIds.has(refId) && event.status !== 'draft')) {
+        messages.push({ level: 'error', path, message: `${field} 引用的事件不存在或未发布：${refId}` });
+      }
+    }
+  }
   const belligerents = Array.isArray(event.belligerents) ? event.belligerents : [];
   const polities = Array.isArray(event.polity) ? event.polity : [];
   for (const [label, values] of [
@@ -613,6 +653,17 @@ export function lintRegistryEvent(
   for (const polity of [...belligerents, ...polities]) {
     if (!ctx.polityIds.has(polity)) {
       messages.push({ level: 'error', path, message: `政权 ${polity} 不在词表中` });
+    }
+  }
+  const eventPlaceIds = Array.isArray(event.placeIds) ? event.placeIds : [];
+  if (new Set(eventPlaceIds).size !== eventPlaceIds.length) {
+    messages.push({ level: 'error', path, message: 'placeIds 不能有重复值' });
+  }
+  if (ctx.placeIds) {
+    for (const placeId of eventPlaceIds) {
+      if (!ctx.placeIds.has(placeId)) {
+        messages.push({ level: 'error', path, message: `placeIds 引用的地点不在词表中：${placeId}` });
+      }
     }
   }
   const commanders = Array.isArray(event.commanders) ? event.commanders : [];
@@ -821,6 +872,77 @@ function lintDynasties(dynasties: DynastyTerm[]): LintMessage[] {
   return messages;
 }
 
+export function lintReignTitles(data: PipelineData): LintMessage[] {
+  const messages: LintMessage[] = [];
+  const entries = data.reignTitles ?? [];
+  const polityIds = vocabSet(data.polities);
+  const seen = new Set<string>();
+  for (const [index, entry] of entries.entries()) {
+    const path = `pipeline/vocab/reign-titles.json[${index}]`;
+    messages.push(...lintReignTitleSchema(entry, path));
+    if (!entry || typeof entry !== 'object') continue;
+    if (typeof entry.id === 'string' && entry.id.length > 0) {
+      if (seen.has(entry.id)) {
+        messages.push({ level: 'error', path, message: `年号 id 重复：${entry.id}` });
+      }
+      seen.add(entry.id);
+    }
+    if (entry.from === 0) {
+      messages.push({ level: 'error', path, message: `${entry.id || index} 的 from 不能为公元 0 年` });
+    }
+    if (entry.to === 0) {
+      messages.push({ level: 'error', path, message: `${entry.id || index} 的 to 不能为公元 0 年` });
+    }
+    if (Number.isInteger(entry.from) && Number.isInteger(entry.to) && entry.from > entry.to) {
+      messages.push({ level: 'error', path, message: `${entry.id || index} 的 from 晚于 to` });
+    }
+    if (typeof entry.polity === 'string' && entry.polity.length > 0 && !polityIds.has(entry.polity)) {
+      messages.push({ level: 'error', path, message: `${entry.id || index} 的 polity ${entry.polity} 不在词表中` });
+    }
+    if (entry.rulerId !== undefined && !data.people.has(entry.rulerId)) {
+      messages.push({ level: 'error', path, message: `${entry.id || index} 的 rulerId ${entry.rulerId} 不在人物库中` });
+    }
+  }
+  return messages;
+}
+
+export function lintPlaces(data: PipelineData): LintMessage[] {
+  const messages: LintMessage[] = [];
+  const places = data.places ?? [];
+  const dynastyIds = vocabSet(data.dynasties);
+  const seen = new Set<string>();
+  for (const [index, place] of places.entries()) {
+    const path = `pipeline/vocab/places.json[${index}]`;
+    messages.push(...lintPlaceSchema(place, path));
+    if (!place || typeof place !== 'object') continue;
+    if (typeof place.id === 'string' && place.id.length > 0) {
+      if (seen.has(place.id)) {
+        messages.push({ level: 'error', path, message: `地点 id 重复：${place.id}` });
+      }
+      seen.add(place.id);
+    }
+    if (Array.isArray(place.aliases) && new Set(place.aliases).size !== place.aliases.length) {
+      messages.push({ level: 'error', path, message: `${place.id || index} 的 aliases 不能有重复值` });
+    }
+    if (place.coords !== undefined) {
+      const [lng, lat] = Array.isArray(place.coords) ? place.coords : [Number.NaN, Number.NaN];
+      if (!Number.isFinite(lng) || !Number.isFinite(lat) || lng < -180 || lng > 180 || lat < -90 || lat > 90) {
+        messages.push({ level: 'error', path, message: `${place.id || index} 的 coords 经纬度范围无效` });
+      }
+    }
+    for (const role of place.eraRoles ?? []) {
+      if (role && typeof role.era === 'string' && !dynastyIds.has(role.era)) {
+        messages.push({
+          level: 'error',
+          path,
+          message: `${place.id || index} 的 eraRoles.era ${role.era} 不在朝代词表中`,
+        });
+      }
+    }
+  }
+  return messages;
+}
+
 /** 同一事件只允许一个 canonical 实体：不同 id 的事件 name 重复即缺陷（事件线规则 0.1）。 */
 export function lintEventNameUniqueness(events: Map<string, RegistryEvent>, paths: Map<string, string>): LintMessage[] {
   const messages: LintMessage[] = [];
@@ -846,6 +968,7 @@ export function lintEvents(data: PipelineData): LintMessage[] {
   const ctx: EventLintContext = {
     polityIds: vocabSet(data.polities),
     people: new Set(data.people.keys()),
+    placeIds: vocabSet(data.places ?? []),
     personRecords: data.people,
     events: data.events,
     publishedEventIds: new Set(data.events.keys()),
@@ -936,6 +1059,7 @@ export function lintCollections(data: PipelineData): LintMessage[] {
   const messages: LintMessage[] = [];
   const categoryIds = vocabSet(data.collectionCategories);
   const dynastyIds = vocabSet(data.dynasties);
+  const placeIds = vocabSet(data.places ?? []);
   const merged = mergeTopicRelations(data.topics);
   const conflicts = new Set(merged.messages.map((message) => message.path));
   const relationKeys = new Set(merged.relations.map((relation) => relation.key));
@@ -954,12 +1078,24 @@ export function lintCollections(data: PipelineData): LintMessage[] {
     }
     messages.push(...lintCollectionSchema(collection, path));
     messages.push(...lintSources(collection.sources, path, 'sources'));
+    const publishedText = [collection.name, collection.summary, collection.body, collection.listBasis];
+    if (Array.isArray(collection.comparisons)) {
+      for (const [index, comparison] of collection.comparisons.entries()) {
+        if (!comparison) continue;
+        publishedText.push(comparison.topic, comparison.history, comparison.alternate, comparison.alternateLabel);
+        if (comparison.sources !== undefined)
+          messages.push(...lintSources(comparison.sources, path, `comparisons[${index}].sources`));
+      }
+    }
+    if (Array.isArray(collection.route)) {
+      for (const step of collection.route) {
+        if (!step) continue;
+        publishedText.push(step.placeName, step.modernName, step.label, step.note);
+      }
+    }
     if (!categoryIds.has(collection.category))
       messages.push({ level: 'error', path, message: `未知 category ${collection.category}` });
-    if (
-      collection.status === 'published' &&
-      /待填|TODO|TBD/i.test(`${collection.name}\n${collection.summary}\n${collection.body ?? ''}`)
-    ) {
+    if (collection.status === 'published' && /待填|TODO|TBD/i.test(publishedText.join('\n'))) {
       messages.push({ level: 'error', path, message: 'published Collection 仍有占位文本' });
     }
     const memberIds = new Set<string>();
@@ -972,9 +1108,22 @@ export function lintCollections(data: PipelineData): LintMessage[] {
       if (!data.people.has(member.id)) messages.push({ level: 'error', path, message: `成员不存在 ${member.id}` });
     }
     if (memberIds.size < 2) messages.push({ level: 'error', path, message: 'Collection 至少需要两名成员' });
+    const relatedIds = new Set<string>();
+    for (const item of Array.isArray(collection.relatedPeople) ? collection.relatedPeople : []) {
+      if (!item) continue;
+      if (!data.people.has(item.id)) messages.push({ level: 'error', path, message: `关联人物不存在 ${item.id}` });
+      if (relatedIds.has(item.id)) messages.push({ level: 'error', path, message: `重复关联人物 ${item.id}` });
+      if (memberIds.has(item.id)) messages.push({ level: 'error', path, message: `关联人物与成员重叠 ${item.id}` });
+      relatedIds.add(item.id);
+    }
+    const allPeopleIds = new Set([...memberIds, ...relatedIds]);
     for (const relation of collection.relations ?? []) {
-      if (!memberIds.has(relation.source) || !memberIds.has(relation.target)) {
-        messages.push({ level: 'error', path, message: `关系 ${relation.source}→${relation.target} 的端点不全是成员` });
+      if (!allPeopleIds.has(relation.source) || !allPeopleIds.has(relation.target)) {
+        messages.push({
+          level: 'error',
+          path,
+          message: `关系 ${relation.source}→${relation.target} 的端点必须是成员或关联人物`,
+        });
       }
       const key = resolveCollectionRelationKey(data.topics, relation);
       const relationPath = key?.replaceAll('\0', '/');
@@ -1008,11 +1157,56 @@ export function lintCollections(data: PipelineData): LintMessage[] {
     if (views.includes('works') && ![...memberIds].some((id) => (data.people.get(id)?.works ?? []).length > 0)) {
       messages.push({ level: 'error', path, message: 'works 视图需要至少一名成员有作品' });
     }
+    if (views.includes('route') && (collection.route ?? []).length < 2) {
+      messages.push({ level: 'error', path, message: 'route 视图需要至少 2 个路线节点' });
+    }
+    const routeOrders = new Set<number>();
+    for (const step of collection.route ?? []) {
+      if (!step) continue;
+      if (routeOrders.has(step.order)) {
+        messages.push({ level: 'error', path, message: `路线节点 order 重复：${step.order}` });
+      }
+      routeOrders.add(step.order);
+      if (step.placeId !== undefined && !placeIds.has(step.placeId)) {
+        messages.push({
+          level: 'error',
+          path,
+          message: `路线节点 ${step.label} 引用的地点不在词表中：${step.placeId}`,
+        });
+      }
+      if (step.year === 0) {
+        messages.push({ level: 'error', path, message: `路线节点 ${step.label} 的 year 不能为公元 0 年` });
+      }
+      if (step.yearAccuracy === 'unknown' && step.year !== undefined) {
+        messages.push({
+          level: 'error',
+          path,
+          message: `路线节点 ${step.label} 的 yearAccuracy 为 unknown 时不能写 year`,
+        });
+      }
+      if (step.personIds !== undefined) {
+        if (new Set(step.personIds).size !== step.personIds.length) {
+          messages.push({ level: 'error', path, message: `路线节点 ${step.label} 的 personIds 不能有重复值` });
+        }
+        for (const personId of step.personIds) {
+          if (!allPeopleIds.has(personId)) {
+            messages.push({ level: 'error', path, message: `路线节点 ${step.label} 引用未收录人物 ${personId}` });
+          }
+        }
+      }
+      if (step.eventId !== undefined && !data.events.has(step.eventId)) {
+        messages.push({
+          level: 'error',
+          path,
+          message: `路线节点 ${step.label} 引用的事件不存在或未发布：${step.eventId}`,
+        });
+      }
+    }
     for (const step of collection.path ?? []) {
       if (Number(Boolean(step.person)) + Number(Boolean(step.event)) > 1)
         messages.push({ level: 'error', path, message: `探索步骤 ${step.label} 至多一个 person 或 event` });
-      if (step.person && !memberIds.has(step.person))
-        messages.push({ level: 'error', path, message: `探索步骤引用非成员 ${step.person}` });
+      if (step.person && !allPeopleIds.has(step.person))
+        messages.push({ level: 'error', path, message: `探索步骤引用未收录人物 ${step.person}` });
       if (step.event && !(collection.events ?? []).includes(step.event))
         messages.push({ level: 'error', path, message: `探索步骤引用未收录事件 ${step.event}` });
       if (step.view && !views.includes(step.view))
@@ -1023,6 +1217,190 @@ export function lintCollections(data: PipelineData): LintMessage[] {
       if (owner || data.collections.has(alias))
         messages.push({ level: 'error', path, message: `alias ${alias} 与其他 Collection 冲突` });
       seenAliases.set(alias, collection.id);
+    }
+  }
+  return messages;
+}
+
+export function lintConcepts(data: PipelineData): LintMessage[] {
+  const messages: LintMessage[] = [];
+  const dynastyIds = vocabSet(data.dynasties);
+  const seenAliases = new Map<string, string>();
+  const publishedConcepts = data.concepts ?? new Map();
+  const concepts = [...publishedConcepts.values(), ...(data.draftConcepts?.values() ?? [])];
+  for (const concept of concepts) {
+    const path =
+      data.conceptPaths?.get(concept.id) ??
+      data.draftConceptPaths?.get(concept.id) ??
+      `content/concepts/${concept.id}.md`;
+    messages.push(...lintConceptSchema(concept, path));
+    messages.push(...lintSources(concept.sources, path, 'sources'));
+    const textChunks: Array<string | undefined> = [concept.name, concept.summary, concept.body];
+    if (new Set(concept.dynasties ?? []).size !== (concept.dynasties ?? []).length) {
+      messages.push({ level: 'error', path, message: 'dynasties 不能有重复引用' });
+    }
+    for (const dynastyId of concept.dynasties ?? []) {
+      if (!dynastyIds.has(dynastyId)) {
+        messages.push({ level: 'error', path, message: `朝代引用不存在 ${dynastyId}` });
+      }
+    }
+    const proponentIds = new Set<string>();
+    for (const item of concept.proponents ?? []) {
+      if (!item) continue;
+      textChunks.push(item.role);
+      if (proponentIds.has(item.id)) messages.push({ level: 'error', path, message: `proponents 人物重复 ${item.id}` });
+      proponentIds.add(item.id);
+      if (!data.people.has(item.id))
+        messages.push({ level: 'error', path, message: `proponents 人物不存在 ${item.id}` });
+    }
+    const opponentIds = new Set<string>();
+    for (const item of concept.opponents ?? []) {
+      if (!item) continue;
+      textChunks.push(item.role);
+      if (opponentIds.has(item.id)) messages.push({ level: 'error', path, message: `opponents 人物重复 ${item.id}` });
+      if (proponentIds.has(item.id)) {
+        messages.push({ level: 'error', path, message: `人物 ${item.id} 不能同时出现在 proponents 与 opponents` });
+      }
+      opponentIds.add(item.id);
+      if (!data.people.has(item.id))
+        messages.push({ level: 'error', path, message: `opponents 人物不存在 ${item.id}` });
+    }
+    for (const [index, step] of (concept.evolution ?? []).entries()) {
+      if (!step) continue;
+      textChunks.push(step.era, step.label, step.note);
+      if (step.year !== undefined && (!Number.isInteger(step.year) || step.year === 0)) {
+        messages.push({ level: 'error', path, message: `evolution[${index}] year 不能为 0` });
+      }
+      if (step.yearAccuracy === 'unknown' && step.year !== undefined) {
+        messages.push({ level: 'error', path, message: `evolution[${index}] yearAccuracy 为 unknown 时不应写 year` });
+      }
+    }
+    if (new Set(concept.events ?? []).size !== (concept.events ?? []).length) {
+      messages.push({ level: 'error', path, message: 'events 不能有重复引用' });
+    }
+    for (const eventId of concept.events ?? []) {
+      if (!data.events.has(eventId)) {
+        messages.push({ level: 'error', path, message: `事件引用不存在或未发布 ${eventId}` });
+      }
+    }
+    if (new Set(concept.collections ?? []).size !== (concept.collections ?? []).length) {
+      messages.push({ level: 'error', path, message: 'collections 不能有重复引用' });
+    }
+    for (const collectionId of concept.collections ?? []) {
+      if (!data.collections.has(collectionId)) {
+        messages.push({ level: 'error', path, message: `群像引用不存在或未发布 ${collectionId}` });
+      }
+    }
+    for (const alias of concept.aliases ?? []) {
+      const owner = seenAliases.get(alias);
+      if (owner || publishedConcepts.has(alias)) {
+        messages.push({ level: 'error', path, message: `alias ${alias} 与其他 Concept 冲突` });
+      }
+      seenAliases.set(alias, concept.id);
+    }
+    if (concept.status === 'published' && /待填|TODO|TBD/i.test(textChunks.filter(Boolean).join('\n'))) {
+      messages.push({ level: 'error', path, message: 'published Concept 仍有占位文本' });
+    }
+  }
+  return messages;
+}
+
+export function lintPaths(data: PipelineData): LintMessage[] {
+  const messages: LintMessage[] = [];
+  const placeIds = vocabSet(data.places ?? []);
+  const publishedConcepts = data.concepts ?? new Map();
+  const publishedPaths = data.paths ?? new Map();
+  const paths = [...publishedPaths.values(), ...(data.draftPaths?.values() ?? [])];
+  for (const readingPath of paths) {
+    const path =
+      data.pathPaths?.get(readingPath.id) ??
+      data.draftPathPaths?.get(readingPath.id) ??
+      `content/paths/${readingPath.id}.md`;
+    messages.push(...lintPathSchema(readingPath, path));
+    messages.push(...lintSources(readingPath.sources, path, 'sources'));
+    if (!Number.isInteger(readingPath.readingMinutes) || readingPath.readingMinutes < 1) {
+      messages.push({ level: 'error', path, message: 'readingMinutes 必须是正整数' });
+    }
+    const textChunks: Array<string | undefined> = [
+      readingPath.title,
+      readingPath.question,
+      readingPath.summary,
+      readingPath.body,
+    ];
+    const orders = new Set<number>();
+    for (const [index, step] of (readingPath.steps ?? []).entries()) {
+      if (!step) continue;
+      const tag = `steps[${index}]`;
+      textChunks.push(step.title, step.summary, step.quote, step.quoteSource, step.target?.label);
+      if (!Number.isInteger(step.order) || step.order < 1) {
+        messages.push({ level: 'error', path, message: `${tag} order 必须是正整数` });
+      } else if (orders.has(step.order)) {
+        messages.push({ level: 'error', path, message: `${tag} order 重复：${step.order}` });
+      } else {
+        orders.add(step.order);
+      }
+      const target = step.target;
+      if (!target) continue;
+      if (target.kind === 'person') {
+        if (!target.id || !data.people.has(target.id)) {
+          messages.push({ level: 'error', path, message: `${tag} target.person 不存在：${target.id ?? '(空)'}` });
+        }
+      } else if (target.kind === 'event') {
+        if (!target.id || !data.events.has(target.id)) {
+          messages.push({
+            level: 'error',
+            path,
+            message: `${tag} target.event 不存在或未发布：${target.id ?? '(空)'}`,
+          });
+        }
+      } else if (target.kind === 'place') {
+        if (!target.id || !placeIds.has(target.id)) {
+          messages.push({ level: 'error', path, message: `${tag} target.place 不在词表中：${target.id ?? '(空)'}` });
+        }
+      } else if (target.kind === 'concept') {
+        if (!target.id || !publishedConcepts.has(target.id)) {
+          messages.push({
+            level: 'error',
+            path,
+            message: `${tag} target.concept 不存在或未发布：${target.id ?? '(空)'}`,
+          });
+        }
+      } else if (target.kind === 'collection') {
+        if (!target.id || !data.collections.has(target.id)) {
+          messages.push({
+            level: 'error',
+            path,
+            message: `${tag} target.collection 不存在或未发布：${target.id ?? '(空)'}`,
+          });
+        }
+      } else if (target.kind === 'year') {
+        if (target.year === undefined || !Number.isInteger(target.year) || target.year === 0) {
+          messages.push({ level: 'error', path, message: `${tag} target.year 必须是非零整数` });
+        }
+      } else if (target.kind === 'compare') {
+        const people = target.people ?? [];
+        if (!Array.isArray(target.people) || people.length < 2 || people.length > 8) {
+          messages.push({ level: 'error', path, message: `${tag} target.compare 的 people 需为 2 至 8 人` });
+        } else if (new Set(people).size !== people.length) {
+          messages.push({ level: 'error', path, message: `${tag} target.compare 的 people 不能重复` });
+        } else {
+          for (const personId of people) {
+            if (!data.people.has(personId)) {
+              messages.push({ level: 'error', path, message: `${tag} target.compare 引用的人物不存在：${personId}` });
+            }
+          }
+        }
+      }
+    }
+    for (const [index, nextItem] of (readingPath.next ?? []).entries()) {
+      if (!nextItem) continue;
+      textChunks.push(nextItem.label);
+      if (typeof nextItem.href !== 'string' || !nextItem.href.startsWith('/')) {
+        messages.push({ level: 'error', path, message: `next[${index}].href 必须以 / 开头` });
+      }
+    }
+    if (readingPath.status === 'published' && /待填|TODO|TBD/i.test(textChunks.filter(Boolean).join('\n'))) {
+      messages.push({ level: 'error', path, message: 'published ReadingPath 仍有占位文本' });
     }
   }
   return messages;
@@ -1214,6 +1592,7 @@ export function lintPipeline(data: PipelineData, compiled: Topic[], catalog?: Ca
   const themeIds = vocabSet(data.themes);
   const categoryIds = vocabSet(data.categories);
   const polityIds = vocabSet(data.polities);
+  const placeIds = vocabSet(data.places ?? []);
   const usedPeople = new Set<string>();
   const approxGaps: string[] = [];
   const polityGaps: string[] = [];
@@ -1227,7 +1606,7 @@ export function lintPipeline(data: PipelineData, compiled: Topic[], catalog?: Ca
         message: `禁止在 pipeline/registry/people/ 新增遗留 JSON；请建档至 content/<topic>/${person.id}.md`,
       });
     }
-    messages.push(...lintRegistryPerson(person, categoryIds, polityIds, path));
+    messages.push(...lintRegistryPerson(person, categoryIds, polityIds, path, placeIds));
     for (const experience of person.experiences ?? []) {
       if (!experience.event) continue;
       const event = data.events.get(experience.event);
@@ -1345,7 +1724,11 @@ export function lintPipeline(data: PipelineData, compiled: Topic[], catalog?: Ca
 
   messages.push(...lintCandidates(data));
   messages.push(...lintEvents(data));
+  messages.push(...lintPlaces(data));
+  messages.push(...lintReignTitles(data));
   messages.push(...lintCollections(data));
+  messages.push(...lintConcepts(data));
+  messages.push(...lintPaths(data));
   messages.push(...lintDiscovery(data));
   for (const message of mergeTopicRelations(data.topics).messages) {
     if (message.message.includes('directed')) {

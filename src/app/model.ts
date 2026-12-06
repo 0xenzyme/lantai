@@ -1,5 +1,7 @@
+import { COLLECTION_TOPIC_PREFIX, collectionTimelineTopic, type TimelineTopic } from '../collection-timeline';
 import {
   loadCatalog,
+  loadCollectionDetail,
   loadLine,
   loadPersonDetail,
   loadSearchIndex,
@@ -16,7 +18,6 @@ import type {
   SearchRecord,
   TimelineEventRecord,
   TimelinePersonRecord,
-  Topic,
 } from '../types';
 
 export type LineId = 'people' | 'military' | 'history';
@@ -50,7 +51,7 @@ export interface Library {
   /** 跨专题人物瘦索引。人物卡、事件卡与检索用它把 id 换成姓名。 */
   people: TimelinePersonRecord[];
   personById: Map<string, TimelinePersonRecord>;
-  topicCache: Map<string, Topic>;
+  topicCache: Map<string, TimelineTopic>;
   /** 年表卡片按需读取的传记正文，按人物 id 缓存。 */
   personBio: Map<string, string>;
   personBioLoads: Map<string, Promise<string | undefined>>;
@@ -339,9 +340,17 @@ export async function ensureEventLines(library: Library, eventId: string): Promi
   );
 }
 
-export async function loadTopicData(library: Library, topicId: string): Promise<Topic | null> {
+export async function loadTopicData(library: Library, topicId: string): Promise<TimelineTopic | null> {
   const cached = library.topicCache.get(topicId);
   if (cached) return cached;
+  if (topicId.startsWith(COLLECTION_TOPIC_PREFIX)) {
+    const id = topicId.slice(COLLECTION_TOPIC_PREFIX.length);
+    const topic = collectionTimelineTopic(
+      await loadCollectionDetail(dataUrl(`collections/${encodeURIComponent(id)}.json`), id),
+    );
+    library.topicCache.set(topicId, topic);
+    return topic;
+  }
   const entry = library.topics.find((topic) => topic.id === topicId);
   if (!entry) return null;
   const topic = await loadTopic(dataUrl(entry.file), topicId);

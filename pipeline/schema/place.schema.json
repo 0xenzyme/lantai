@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://history-timeline.local/schema/place.schema.json",
+  "title": "地理词条",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "name", "modernName", "aliases", "region", "kind", "summary"],
+  "properties": {
+    "id": { "type": "string", "minLength": 1, "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" },
+    "name": { "type": "string", "minLength": 1 },
+    "modernName": { "type": "string", "minLength": 1 },
+    "aliases": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 }
+    },
+    "region": { "type": "string", "minLength": 1 },
+    "kind": { "type": "string", "enum": ["capital", "city", "battlefield", "pass", "region"] },
+    "coords": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 2,
+      "items": { "type": "number" }
+    },
+    "summary": { "type": "string", "minLength": 1 },
+    "eraRoles": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["era", "label"],
+        "properties": {
+          "era": { "type": "string", "minLength": 1 },
+          "label": { "type": "string", "minLength": 1 }
+        }
+      }
+    }
+  }
+}

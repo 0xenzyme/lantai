@@ -115,9 +115,9 @@ export function maxScroll(): number {
 
 // ---------- 筛选 ----------
 
-/** 当前内容线要画的事件：人物线取全量，事件线取本目录。 */
+/** 当前内容线要画的事件：群像取选定事件，朝代取全量，事件线取本目录。 */
 export function visibleEvents(): EventRecord[] {
-  if (state.line === 'people') return state.library.events;
+  if (state.line === 'people') return state.topic?.collectionEvents ?? state.library.events;
   return state.library.lines[state.line].events;
 }
 
@@ -1281,7 +1281,7 @@ function dynastyHues(dynasties: DynastyTerm[]): Map<string, number> {
 function drawEventStrip(c: CanvasRenderingContext2D, width: number): void {
   const C = skinPalette();
   const [d0, d1] = state.domain;
-  const events = state.library.events
+  const events = visibleEvents()
     .filter((event) => event.year >= d0 - 5 && event.year <= d1 + 5 && chipMatchEvent(event))
     .sort((a, b) => a.year - b.year);
   if (events.length === 0) return;
@@ -1374,7 +1374,8 @@ function densityBuckets(): number[] {
   if (densityCache) return densityCache;
   const [g0, g1] = fullSpan();
   const counts = new Array<number>(DENSITY_BUCKETS).fill(0);
-  for (const event of state.library.events) {
+  const events = state.line === 'people' ? visibleEvents() : state.library.events;
+  for (const event of events) {
     const index = clamp(Math.floor(((event.year - g0) / (g1 - g0)) * DENSITY_BUCKETS), 0, DENSITY_BUCKETS - 1);
     counts[index] += 1;
   }

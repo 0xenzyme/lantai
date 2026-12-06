@@ -10,23 +10,46 @@ import {
   type EventDetail,
   type Person,
   type PersonDetail,
+  type PlaceDetail,
+  type PlaceIndex,
+  type PlacePersonRef,
+  type PlacePersonRole,
+  type PlaceRecord,
+  type PlaceSummary,
+  type ReignTitleIndex,
+  type RelationGraphEdge,
+  type RelationGraphIndex,
   type RegistryCollection,
   type CollectionDetail,
   type CollectionSummary,
+  type ConceptDetail,
+  type ConceptIndex,
+  type ConceptSummary,
   type HomeEditorial,
+  type ReadingPathDetail,
+  type ReadingPathIndex,
+  type ReadingPathSummary,
   type SearchRecord,
   type TimelineEventIndex,
   type TimelineEventRecord,
   type TimelinePeopleIndex,
   type TimelinePersonRecord,
   type Topic,
+  type WorkIndex,
+  type WorkSearchRecord,
 } from '../src/types';
 import {
   validateCatalog,
+  validateConceptIndex,
   validateEventLine,
+  validatePathIndex,
+  validatePlaceIndex,
+  validateReignTitleIndex,
+  validateRelationGraphIndex,
   validateTimelineEventIndex,
   validateTimelinePeopleIndex,
   validateTopic,
+  validateWorkIndex,
 } from '../src/contract';
 import { buildSegments } from './segments';
 import type { PersonOverlay, PipelineData, RegistryEvent, RegistryPerson } from './types';
@@ -334,8 +357,85 @@ export function compileEraDetails(data: PipelineData, topics: Topic[], events: E
   });
 }
 
-/** 事件实体编译。kind 由 endYear 推导，display 回退 name。 */
-export function compileEvent(registry: RegistryEvent, dynasties: DynastyTerm[]): EventRecord {
+const AMBIGUOUS_PLACE_TERMS = new Set([
+  '京师',
+  '东都',
+  '西京',
+  '东京',
+  '行在',
+  '天下',
+  '江南',
+  '中原',
+  '关中',
+  '河西',
+  '河南',
+  '江东',
+  '淮南',
+  '山东',
+  '河北',
+  '岭南',
+  '塞北',
+  '西南',
+  '东南',
+  '东北',
+  '西北',
+  '中国',
+  '朝廷',
+  '京城',
+  '都城',
+  '行宫',
+  '京畿',
+  '上京',
+  '中京',
+  '西都',
+  '北都',
+  '陪都',
+  '皇都',
+  '帝都',
+  '边塞',
+  '塞外',
+  '关外',
+  '关内',
+]);
+
+function matchesPlaceTerm(text: string, term: string): boolean {
+  const trimmed = term.trim();
+  if (trimmed.length < 2 || AMBIGUOUS_PLACE_TERMS.has(trimmed)) return false;
+  if (trimmed === '北平') return /(?<!右)北平/.test(text);
+  if (trimmed === '大都') return /大都(?!(?:督|市))/.test(text);
+  if (trimmed === '大理') return /大理(?!(?:寺|少卿|评事|卿|正))/.test(text);
+  if (trimmed === '大同') return /大同(?!(?:江|世界))/.test(text);
+  if (trimmed === '西安') return /西安(?!定)/.test(text);
+  return text.includes(trimmed);
+}
+
+/** 仅按明确无歧义专名与别名匹配地点，排除单字简称及「京师」「东都」「天下」「江南」等泛称。 */
+export function resolvePlaceIdsForText(text: string | undefined, places: readonly PlaceRecord[]): string[] {
+  if (!text || !text.trim() || places.length === 0) return [];
+  const normalized = text.trim();
+  const matched: string[] = [];
+  for (const place of places) {
+    const modernStripped = place.modernName.startsWith('今') ? place.modernName.slice(1) : place.modernName;
+    const candidates = [place.name, place.modernName, modernStripped, ...(place.aliases ?? [])];
+    if (candidates.some((term) => matchesPlaceTerm(normalized, term))) {
+      matched.push(place.id);
+    }
+  }
+  return matched;
+}
+
+/** 事件实体编译。kind 由 endYear 推导，display 回退 name，placeIds 合并显式配置与文本识别。 */
+export function compileEvent(
+  registry: RegistryEvent,
+  dynasties: DynastyTerm[],
+  places: readonly PlaceRecord[] = [],
+): EventRecord {
+  const explicitPlaceIds = registry.placeIds ?? [];
+  const resolvedPlaceIds =
+    places.length > 0
+      ? [...resolvePlaceIdsForText(registry.place, places), ...resolvePlaceIdsForText(registry.placeNow, places)]
+      : [];
+  const placeIds = [...new Set([...explicitPlaceIds, ...resolvedPlaceIds])];
   return {
     id: registry.id,
     name: registry.name,
@@ -353,6 +453,7 @@ export function compileEvent(registry: RegistryEvent, dynasties: DynastyTerm[]):
     endYearNote: registry.endYearNote,
     place: registry.place,
     placeNow: registry.placeNow,
+    ...(placeIds.length > 0 ? { placeIds } : {}),
     belligerents: registry.belligerents,
     polity: registry.polity,
     commanders: registry.commanders,
@@ -360,6 +461,8 @@ export function compileEvent(registry: RegistryEvent, dynasties: DynastyTerm[]):
     result: registry.result,
     parent: registry.parent,
     partOf: registry.partOf,
+    causes: registry.causes,
+    consequences: registry.consequences,
     aliases: registry.aliases,
     tags: registry.tags,
     dynasties: dynastyHits(dynasties, registry.year, registry.endYear),
@@ -370,9 +473,10 @@ export function compileEvent(registry: RegistryEvent, dynasties: DynastyTerm[]):
 
 /** 全量实体，按 id 排序，保证产物确定。 */
 export function compileEvents(data: PipelineData): EventRecord[] {
+  const places = data.places ?? [];
   return [...data.events.values()]
     .sort((left, right) => left.id.localeCompare(right.id))
-    .map((registry) => compileEvent(registry, data.dynasties));
+    .map((registry) => compileEvent(registry, data.dynasties, places));
 }
 
 export function compileLine(data: PipelineData, line: 'military' | 'history'): EventLineView {
@@ -517,6 +621,8 @@ function personBase(registry: RegistryPerson): Omit<Person, 'lane'> {
     primary: registry.primary,
     polity: registry.polity,
     gender: registry.gender,
+    ...(registry.birthPlaceId ? { birthPlaceId: registry.birthPlaceId } : {}),
+    ...(registry.activePlaces?.length ? { activePlaces: registry.activePlaces } : {}),
   };
 }
 
@@ -578,8 +684,11 @@ export function compilePersonDetails(data: PipelineData, events: EventRecord[]):
                 : []),
             ],
           })),
-        collections: collectionIds(data, (collection) =>
-          collection.members.some((member) => member.id === registry.id),
+        collections: collectionIds(
+          data,
+          (collection) =>
+            collection.members.some((member) => member.id === registry.id) ||
+            (collection.relatedPeople ?? []).some((item) => item.id === registry.id),
         ),
         aliases: registry.aliases,
         works: registry.works,
@@ -615,26 +724,34 @@ export function compileEventDetails(data: PipelineData, events: EventRecord[]): 
 }
 
 export function compileCollectionSummaries(data: PipelineData): CollectionSummary[] {
-  return [...data.collections.values()].map((collection) => ({
-    contractVersion: CONTRACT_VERSION,
-    id: collection.id,
-    name: collection.name,
-    aliases: collection.aliases,
-    category: collection.category,
-    summary: collection.summary,
-    tags: collection.tags,
-    featuredOrder: collection.featuredOrder,
-    cover: collection.cover,
-    memberCount: collection.members.length,
-    featuredMembers: collection.members
-      .filter((member) => member.featured)
-      .sort((left, right) => left.order - right.order)
-      .map((member) => {
-        const registry = data.people.get(member.id);
-        if (!registry) throw new Error(`Collection ${collection.id} 的成员不存在 ${member.id}`);
-        return personCard(registry);
-      }),
-  }));
+  return [...data.collections.values()].map((collection) => {
+    const terms = new Set<string>();
+    for (const item of [...collection.members, ...(collection.relatedPeople ?? [])]) {
+      const person = data.people.get(item.id);
+      if (!person) throw new Error(`Collection ${collection.id} 引用的人物不存在 ${item.id}`);
+      for (const term of [person.name, person.display, ...(person.aliases ?? [])]) terms.add(term);
+    }
+    for (const term of [collection.name, ...(collection.aliases ?? [])]) terms.delete(term);
+    return {
+      contractVersion: CONTRACT_VERSION,
+      id: collection.id,
+      name: collection.name,
+      aliases: collection.aliases,
+      category: collection.category,
+      summary: collection.summary,
+      tags: collection.tags,
+      featuredOrder: collection.featuredOrder,
+      cover: collection.cover,
+      ...(collection.listType && { listType: collection.listType }),
+      ...(collection.dynasties && { dynasties: collection.dynasties }),
+      ...(terms.size > 0 && { memberSearchTerms: [...terms] }),
+      memberCount: collection.members.length,
+      featuredMembers: collection.members
+        .filter((member) => member.featured)
+        .sort((left, right) => left.order - right.order)
+        .map((member) => personCard(data.people.get(member.id)!)),
+    };
+  });
 }
 
 export function compileCollectionDetails(data: PipelineData, events: EventRecord[]): CollectionDetail[] {
@@ -647,7 +764,11 @@ export function compileCollectionDetails(data: PipelineData, events: EventRecord
       if (!events.some((event) => event.id === eventId))
         throw new Error(`Collection ${collection.id} 的事件不存在 ${eventId}`);
     }
-    const memberIds = new Set(collection.members.map((member) => member.id));
+    const allPeopleIds = new Set(collection.members.map((member) => member.id));
+    for (const item of collection.relatedPeople ?? []) {
+      if (!data.people.has(item.id)) throw new Error(`Collection ${collection.id} 的关联人物不存在 ${item.id}`);
+      allPeopleIds.add(item.id);
+    }
     const eventIds = new Set(collection.events ?? []);
     return {
       ...collection,
@@ -656,8 +777,11 @@ export function compileCollectionDetails(data: PipelineData, events: EventRecord
         .slice()
         .sort((left, right) => left.order - right.order)
         .map((member) => personCard(data.people.get(member.id)!)),
+      ...(collection.relatedPeople?.length && {
+        relatedPeopleRecords: collection.relatedPeople.map((item) => personCard(data.people.get(item.id)!)),
+      }),
       resolvedRelations: relations
-        .filter((relation) => memberIds.has(relation.source) && memberIds.has(relation.target))
+        .filter((relation) => allPeopleIds.has(relation.source) && allPeopleIds.has(relation.target))
         .filter((relation) =>
           (collection.relations ?? []).some((ref) => resolveCollectionRelationKey(data.topics, ref) === relation.key),
         )
@@ -723,6 +847,368 @@ export function compileSearch(topics: Topic[], events: EventRecord[]): SearchRec
   return rows;
 }
 
+const PLACE_ROLE_ORDER: PlacePersonRole[] = ['event', 'experience', 'origin'];
+
+function buildPlaceDetails(data: PipelineData, events: EventRecord[]): PlaceDetail[] {
+  const places = data.places ?? [];
+  if (places.length === 0) return [];
+  const collectionSummaries = compileCollectionSummaries(data);
+  const collectionSummaryMap = new Map(collectionSummaries.map((item) => [item.id, item]));
+  const dynastyOrder = new Map(data.dynasties.map((dynasty, index) => [dynasty.id, index]));
+
+  // 预索引人物经历中的地点命中，避免对每座城重复扫 3591 个人物。
+  const expHitsByPlace = new Map<
+    string,
+    Array<{ person: RegistryPerson; exp: NonNullable<RegistryPerson['experiences']>[number] }>
+  >();
+  const originHitsByPlace = new Map<string, RegistryPerson[]>();
+  const eventExpHitsByEvent = new Map<
+    string,
+    Array<{ person: RegistryPerson; exp: NonNullable<RegistryPerson['experiences']>[number] }>
+  >();
+  for (const person of data.people.values()) {
+    const originPlaces = new Set<string>([
+      ...(person.birthPlaceId ? [person.birthPlaceId] : []),
+      ...(person.activePlaces ?? []),
+    ]);
+    for (const placeId of originPlaces) {
+      const list = originHitsByPlace.get(placeId) ?? [];
+      list.push(person);
+      originHitsByPlace.set(placeId, list);
+    }
+    for (const exp of person.experiences ?? []) {
+      if (exp.event) {
+        const list = eventExpHitsByEvent.get(exp.event) ?? [];
+        list.push({ person, exp });
+        eventExpHitsByEvent.set(exp.event, list);
+      }
+      if (!exp.place) continue;
+      for (const placeId of resolvePlaceIdsForText(exp.place, places)) {
+        const list = expHitsByPlace.get(placeId) ?? [];
+        list.push({ person, exp });
+        expHitsByPlace.set(placeId, list);
+      }
+    }
+  }
+
+  return places.map((place) => {
+    const placeEvents = events
+      .filter((event) => (event.placeIds ?? []).includes(place.id))
+      .slice()
+      .sort(
+        (left, right) =>
+          left.year - right.year || right.importance - left.importance || left.id.localeCompare(right.id),
+      );
+    const placeEventIds = new Set(placeEvents.map((event) => event.id));
+
+    const eraBreakdown = data.dynasties
+      .map((dynasty) => ({
+        eraId: dynasty.id,
+        eraName: dynasty.name,
+        eventCount: placeEvents.filter((event) => (event.dynasties ?? []).includes(dynasty.id)).length,
+      }))
+      .filter((item) => item.eventCount > 0);
+
+    const dynastySet = new Set<string>([
+      ...eraBreakdown.map((item) => item.eraId),
+      ...(place.eraRoles ?? []).map((role) => role.era),
+    ]);
+    const dynasties = [...dynastySet].sort(
+      (left, right) =>
+        (dynastyOrder.get(left) ?? Number.MAX_SAFE_INTEGER) - (dynastyOrder.get(right) ?? Number.MAX_SAFE_INTEGER),
+    );
+
+    const peopleMap = new Map<
+      string,
+      { person: Person; roles: Set<PlacePersonRole>; sampleNote?: string; sampleYear?: number; hasExpSample: boolean }
+    >();
+    const ensureEntry = (registry: RegistryPerson) => {
+      let entry = peopleMap.get(registry.id);
+      if (!entry) {
+        entry = { person: personCard(registry), roles: new Set<PlacePersonRole>(), hasExpSample: false };
+        peopleMap.set(registry.id, entry);
+      }
+      return entry;
+    };
+
+    for (const event of placeEvents) {
+      const eventPeopleIds = new Set<string>([
+        ...(event.people ?? []),
+        ...(event.commanders ?? []).map((commander) => commander.id),
+      ]);
+      for (const personId of eventPeopleIds) {
+        const registry = data.people.get(personId);
+        if (!registry) continue;
+        const entry = ensureEntry(registry);
+        entry.roles.add('event');
+        if (entry.sampleNote === undefined) {
+          entry.sampleNote = event.display || event.name;
+          entry.sampleYear = event.year;
+        }
+      }
+      for (const { person, exp } of eventExpHitsByEvent.get(event.id) ?? []) {
+        const entry = ensureEntry(person);
+        entry.roles.add('experience');
+        if (!entry.hasExpSample) {
+          entry.sampleNote = exp.label;
+          entry.sampleYear = exp.year ?? event.year;
+          entry.hasExpSample = true;
+        }
+      }
+    }
+
+    for (const { person, exp } of expHitsByPlace.get(place.id) ?? []) {
+      const entry = ensureEntry(person);
+      entry.roles.add('experience');
+      if (!entry.hasExpSample) {
+        entry.sampleNote = exp.label;
+        entry.sampleYear = exp.year;
+        entry.hasExpSample = true;
+      }
+    }
+
+    for (const person of originHitsByPlace.get(place.id) ?? []) {
+      const entry = ensureEntry(person);
+      entry.roles.add('origin');
+      if (entry.sampleNote === undefined && person.birthNote) {
+        entry.sampleNote = person.birthNote;
+      }
+      if (entry.sampleYear === undefined && person.birth !== undefined) {
+        entry.sampleYear = person.birth;
+      }
+    }
+
+    const people: PlacePersonRef[] = [...peopleMap.values()]
+      .map((entry) => ({
+        person: entry.person,
+        roles: PLACE_ROLE_ORDER.filter((role) => entry.roles.has(role)),
+        ...(entry.sampleNote ? { sampleNote: entry.sampleNote } : {}),
+        ...(entry.sampleYear !== undefined ? { sampleYear: entry.sampleYear } : {}),
+      }))
+      .sort(
+        (left, right) =>
+          (left.sampleYear ?? left.person.birth ?? left.person.death ?? Number.MAX_SAFE_INTEGER) -
+            (right.sampleYear ?? right.person.birth ?? right.person.death ?? Number.MAX_SAFE_INTEGER) ||
+          left.person.id.localeCompare(right.person.id),
+      );
+
+    const collections = collectionIds(
+      data,
+      (collection) =>
+        (collection.route ?? []).some((step) => step.placeId === place.id) ||
+        (collection.events ?? []).some((eventId) => placeEventIds.has(eventId)),
+    );
+    const collectionRecords = collections
+      .map((id) => collectionSummaryMap.get(id))
+      .filter((item): item is CollectionSummary => item !== undefined);
+
+    const summary: PlaceSummary = {
+      id: place.id,
+      name: place.name,
+      modernName: place.modernName,
+      aliases: place.aliases,
+      region: place.region,
+      kind: place.kind,
+      ...(place.coords ? { coords: place.coords } : {}),
+      summary: place.summary,
+      eventCount: placeEvents.length,
+      personCount: people.length,
+      dynasties,
+    };
+
+    return {
+      ...summary,
+      contractVersion: CONTRACT_VERSION,
+      ...(place.eraRoles?.length ? { eraRoles: place.eraRoles } : {}),
+      eventRecords: placeEvents,
+      people,
+      collections,
+      collectionRecords,
+      eraBreakdown,
+    };
+  });
+}
+
+export function compilePlaceIndex(data: PipelineData, events: EventRecord[]): PlaceIndex {
+  const details = buildPlaceDetails(data, events);
+  return {
+    contractVersion: CONTRACT_VERSION,
+    places: details.map(
+      ({
+        contractVersion: _cv,
+        eraRoles: _er,
+        eventRecords: _ev,
+        people: _pp,
+        collections: _co,
+        collectionRecords: _cr,
+        eraBreakdown: _eb,
+        ...summary
+      }) => summary,
+    ),
+  };
+}
+
+export function compilePlaceDetails(data: PipelineData, events: EventRecord[]): PlaceDetail[] {
+  return buildPlaceDetails(data, events);
+}
+
+export function compileReignTitles(data: PipelineData): ReignTitleIndex {
+  return {
+    contractVersion: CONTRACT_VERSION,
+    reignTitles: [...(data.reignTitles ?? [])],
+  };
+}
+
+export function compileRelationsGraph(data: PipelineData): RelationGraphIndex {
+  const merged = mergeTopicRelations(data.topics).relations;
+  const edges: RelationGraphEdge[] = merged
+    .map((relation) => {
+      const edge: RelationGraphEdge = {
+        source: relation.source,
+        target: relation.target,
+        type: relation.type,
+        directed: relation.directed,
+      };
+      if (relation.since !== undefined) edge.since = relation.since;
+      if (relation.notes.length > 0) edge.note = relation.notes.join('；');
+      return edge;
+    })
+    .sort(
+      (left, right) =>
+        left.source.localeCompare(right.source) ||
+        left.target.localeCompare(right.target) ||
+        left.type.localeCompare(right.type),
+    );
+  return {
+    contractVersion: CONTRACT_VERSION,
+    edges,
+  };
+}
+
+export function compileWorkIndex(data: PipelineData): WorkIndex {
+  const works: WorkSearchRecord[] = [];
+  for (const registry of [...data.people.values()].sort((left, right) => left.id.localeCompare(right.id))) {
+    if (!registry.works || registry.works.length === 0) continue;
+    const personCollections = collectionIds(
+      data,
+      (collection) =>
+        collection.members.some((member) => member.id === registry.id) ||
+        (collection.relatedPeople ?? []).some((item) => item.id === registry.id),
+    );
+    for (const work of registry.works) {
+      works.push({
+        id: work.id,
+        title: work.title,
+        ...(work.kind ? { kind: work.kind } : {}),
+        authorId: registry.id,
+        authorName: registry.name,
+        ...(work.year !== undefined ? { year: work.year } : {}),
+        ...(work.yearAccuracy ? { yearAccuracy: work.yearAccuracy } : {}),
+        ...(work.note ? { note: work.note } : {}),
+        collectionIds: personCollections,
+      });
+    }
+  }
+  works.sort(
+    (left, right) =>
+      (left.year ?? Number.MAX_SAFE_INTEGER) - (right.year ?? Number.MAX_SAFE_INTEGER) ||
+      left.authorId.localeCompare(right.authorId) ||
+      left.id.localeCompare(right.id),
+  );
+  return {
+    contractVersion: CONTRACT_VERSION,
+    works,
+  };
+}
+
+export function compileConceptDetails(data: PipelineData, events: EventRecord[]): ConceptDetail[] {
+  const published = [...(data.concepts?.values() ?? [])].sort((left, right) => left.id.localeCompare(right.id));
+  if (published.length === 0) return [];
+  const eventMap = new Map(events.map((event) => [event.id, event]));
+  const collectionMap = new Map(compileCollectionSummaries(data).map((item) => [item.id, item]));
+  return published.map((concept) => {
+    const proponentRecords = (concept.proponents ?? []).map((item) => {
+      const person = data.people.get(item.id);
+      if (!person) throw new Error(`Concept ${concept.id} 的推行者不存在 ${item.id}`);
+      return personCard(person);
+    });
+    const opponentRecords = (concept.opponents ?? []).map((item) => {
+      const person = data.people.get(item.id);
+      if (!person) throw new Error(`Concept ${concept.id} 的反对/调整者不存在 ${item.id}`);
+      return personCard(person);
+    });
+    const eventRecords = (concept.events ?? []).map((eventId) => {
+      const event = eventMap.get(eventId);
+      if (!event) throw new Error(`Concept ${concept.id} 的关联事件不存在 ${eventId}`);
+      return event;
+    });
+    const collectionRecords = (concept.collections ?? []).map((collectionId) => {
+      const collection = collectionMap.get(collectionId);
+      if (!collection) throw new Error(`Concept ${concept.id} 的关联群像不存在 ${collectionId}`);
+      return collection;
+    });
+    return {
+      ...concept,
+      contractVersion: CONTRACT_VERSION,
+      proponentRecords,
+      opponentRecords,
+      eventRecords,
+      collectionRecords,
+    };
+  });
+}
+
+export function compileConceptSummaries(data: PipelineData): ConceptIndex {
+  const concepts: ConceptSummary[] = [...(data.concepts?.values() ?? [])]
+    .sort((left, right) => left.id.localeCompare(right.id))
+    .map((concept) => ({
+      id: concept.id,
+      name: concept.name,
+      ...(concept.aliases?.length ? { aliases: concept.aliases } : {}),
+      category: concept.category,
+      summary: concept.summary,
+      dynasties: concept.dynasties,
+      proponentCount: concept.proponents?.length ?? 0,
+      opponentCount: concept.opponents?.length ?? 0,
+      eventCount: concept.events?.length ?? 0,
+    }));
+  return {
+    contractVersion: CONTRACT_VERSION,
+    concepts,
+  };
+}
+
+export function compilePathDetails(data: PipelineData): ReadingPathDetail[] {
+  return [...(data.paths?.values() ?? [])]
+    .sort(
+      (left, right) =>
+        (left.featuredOrder ?? Number.MAX_SAFE_INTEGER) - (right.featuredOrder ?? Number.MAX_SAFE_INTEGER) ||
+        left.id.localeCompare(right.id),
+    )
+    .map((readingPath) => ({
+      ...readingPath,
+      contractVersion: CONTRACT_VERSION,
+      steps: readingPath.steps.slice().sort((left, right) => left.order - right.order),
+    }));
+}
+
+export function compilePathSummaries(data: PipelineData): ReadingPathIndex {
+  const paths: ReadingPathSummary[] = compilePathDetails(data).map((readingPath) => ({
+    id: readingPath.id,
+    title: readingPath.title,
+    question: readingPath.question,
+    summary: readingPath.summary,
+    ...(readingPath.tags?.length ? { tags: readingPath.tags } : {}),
+    ...(readingPath.featuredOrder !== undefined ? { featuredOrder: readingPath.featuredOrder } : {}),
+    readingMinutes: readingPath.readingMinutes,
+    stepCount: readingPath.steps.length,
+  }));
+  return {
+    contractVersion: CONTRACT_VERSION,
+    paths,
+  };
+}
+
 export function compileAll(data: PipelineData): {
   catalog: Catalog;
   topics: Topic[];
@@ -730,11 +1216,19 @@ export function compileAll(data: PipelineData): {
   lines: EventLineView[];
   timelinePeople: TimelinePersonRecord[];
   timelineEvents: TimelineEventRecord[];
+  reignTitles: ReignTitleIndex;
+  relationsGraph: RelationGraphIndex;
+  places: PlaceIndex;
+  works: WorkIndex;
+  concepts: ConceptIndex;
+  paths: ReadingPathIndex;
 } {
   const events = compileEvents(data);
+  const paths = compilePathSummaries(data);
   const catalog: Catalog = {
     ...compileCatalog(data),
     homeEvents: compileHomeEvents(data.homeEditorial, events),
+    ...(paths.paths.length > 0 ? { homePaths: paths.paths.slice(0, 4) } : {}),
   };
   const topics = data.topics.map((draft) => compileTopic(data, draft.meta.id));
   const lines = [compileLine(data, 'military'), compileLine(data, 'history')];
@@ -742,6 +1236,11 @@ export function compileAll(data: PipelineData): {
   const timelineEvents = compileTimelineEventIndex(events);
   const peopleIndex: TimelinePeopleIndex = { contractVersion: CONTRACT_VERSION, people: timelinePeople };
   const eventIndex: TimelineEventIndex = { contractVersion: CONTRACT_VERSION, events: timelineEvents };
+  const reignTitles = compileReignTitles(data);
+  const relationsGraph = compileRelationsGraph(data);
+  const places = compilePlaceIndex(data, events);
+  const works = compileWorkIndex(data);
+  const concepts = compileConceptSummaries(data);
   const problems = [
     ...validateCatalog(catalog).map((item) => `目录：${item}`),
     ...topics.flatMap((topic) => validateTopic(topic, topic.meta.id).map((item) => `${topic.meta.id}：${item}`)),
@@ -749,11 +1248,30 @@ export function compileAll(data: PipelineData): {
     ...lines.flatMap((line) => validateEventLine(line, line.id).map((item) => `${line.id}：${item}`)),
     ...validateTimelinePeopleIndex(peopleIndex).map((item) => `timeline-people：${item}`),
     ...validateTimelineEventIndex(eventIndex).map((item) => `timeline-events：${item}`),
+    ...validateReignTitleIndex(reignTitles).map((item) => `reign-titles：${item}`),
+    ...validateRelationGraphIndex(relationsGraph).map((item) => `relations-graph：${item}`),
+    ...validatePlaceIndex(places).map((item) => `places：${item}`),
+    ...validateWorkIndex(works).map((item) => `works：${item}`),
+    ...validateConceptIndex(concepts).map((item) => `concepts：${item}`),
+    ...validatePathIndex(paths).map((item) => `paths：${item}`),
   ];
   if (problems.length > 0) {
     throw new Error(`编译校验未通过（${problems.length} 项）：\n${problems.join('\n')}`);
   }
-  return { catalog, topics, events, lines, timelinePeople, timelineEvents };
+  return {
+    catalog,
+    topics,
+    events,
+    lines,
+    timelinePeople,
+    timelineEvents,
+    reignTitles,
+    relationsGraph,
+    places,
+    works,
+    concepts,
+    paths,
+  };
 }
 
 export function toPrettyJson(value: unknown): string {

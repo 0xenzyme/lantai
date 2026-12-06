@@ -1,4 +1,21 @@
-import type { CollectionDetail, CollectionMember, CollectionView, Person, PersonDetail } from '../types';
+import { collectionTimelineBounds } from '../collection-timeline';
+export { collectionTimelineBounds, RELATION_TYPE_NAMES } from '../collection-timeline';
+import type {
+  CollectionDetail,
+  CollectionListType,
+  CollectionRelatedPerson,
+  CollectionMember,
+  CollectionRouteStep,
+  CollectionView,
+  Person,
+  PersonDetail,
+} from '../types';
+
+export const COLLECTION_LIST_TYPE_NAMES: Record<CollectionListType, string> = {
+  roster: '原始名册',
+  traditional: '后世合称',
+  curated: '编者选录',
+};
 
 export const COLLECTION_VIEW_NAMES: Record<CollectionView, string> = {
   overview: '概览',
@@ -7,14 +24,7 @@ export const COLLECTION_VIEW_NAMES: Record<CollectionView, string> = {
   relations: '人物关系',
   events: '相关纪事',
   works: '成员作品',
-};
-
-export const RELATION_TYPE_NAMES: Record<string, string> = {
-  mentor: '师承',
-  peer: '同辈',
-  rival: '对手',
-  kin: '亲属',
-  'ruler-subject': '君臣',
+  route: '历史路线',
 };
 
 export interface CollectionViewState {
@@ -39,7 +49,8 @@ export function availableCollectionViews(collection: CollectionDetail): Collecti
       ['overview', 'members', 'timeline'].includes(view) ||
       (view === 'relations' && collection.resolvedRelations.length > 0) ||
       (view === 'events' && collection.eventRecords.length > 0) ||
-      (view === 'works' && collection.members.length > 0),
+      (view === 'works' && collection.members.length > 0) ||
+      (view === 'route' && (collection.route ?? []).length >= 2),
   );
 }
 
@@ -69,14 +80,18 @@ export function resolveCollectionView(
       ? collection.defaultView
       : 'overview';
   const member = query.get('member');
+  const validMember =
+    member !== null &&
+    (collection.members.some((item) => item.id === member) ||
+      collection.relatedPeople?.some((item) => item.id === member));
   const relationMode = query.get('relation');
   return {
     tab,
-    member: member && collection.members.some((item) => item.id === member) ? member : undefined,
+    member: validMember ? member : undefined,
     relationMode: relationMode === 'list' || relationMode === 'graph' ? relationMode : defaultRelationMode,
     invalid: [
       ...(requested !== null && requested !== tab ? ['tab'] : []),
-      ...(member !== null && !collection.members.some((item) => item.id === member) ? ['member'] : []),
+      ...(member !== null && !validMember ? ['member'] : []),
       ...(relationMode !== null && !['graph', 'list'].includes(relationMode) ? ['relation'] : []),
     ],
   };
@@ -93,33 +108,32 @@ export function orderedCollectionMembers(collection: CollectionDetail): Collecti
     });
 }
 
+export function orderedRouteSteps(collection: CollectionDetail): CollectionRouteStep[] {
+  return (collection.route ?? []).slice().sort((left, right) => left.order - right.order);
+}
+
+export interface CollectionRelatedPersonRecord extends CollectionRelatedPerson {
+  person: Person;
+}
+
+export function collectionRelatedPeople(collection: CollectionDetail): CollectionRelatedPersonRecord[] {
+  const people = new Map(collection.relatedPeopleRecords?.map((person) => [person.id, person]));
+  return (collection.relatedPeople ?? []).flatMap((item) => {
+    const person = people.get(item.id);
+    return person ? [{ ...item, person }] : [];
+  });
+}
+
 export function featuredCollectionMembers(collection: CollectionDetail): CollectionMemberRecord[] {
   const members = orderedCollectionMembers(collection);
   const featured = members.filter((member) => member.featured);
   return (featured.length ? featured : members.slice(0, 3)).sort((left, right) => left.order - right.order);
 }
 
-export interface CollectionTimelineBounds {
-  from: number;
-  to: number;
-}
-
-export function collectionTimelineBounds(collection: CollectionDetail): CollectionTimelineBounds | null {
-  const years = collection.people.flatMap((person) =>
-    [person.birth, person.death].filter((year) => year !== undefined),
-  );
-  if (!years.length) return null;
-  const from = Math.min(...years);
-  const to = Math.max(...years);
-  const padding = Math.max(8, Math.round((to - from) * 0.03));
-  return { from: from - padding, to: to + padding };
-}
-
-export function collectionTimelineUrl(collection: CollectionDetail, topicId?: string): string | null {
+export function collectionTimelineUrl(collection: CollectionDetail): string | null {
   const bounds = collectionTimelineBounds(collection);
   if (!bounds) return null;
-  const selected = collection.people.find((person) => person.birth !== undefined || person.death !== undefined);
-  return `/timeline?${topicId ? `topic=${encodeURIComponent(topicId)}` : 'line=history'}${selected ? `&person=${encodeURIComponent(selected.id)}` : ''}&from=${bounds.from}&to=${bounds.to}`;
+  return `/timeline?collection=${encodeURIComponent(collection.id)}&from=${bounds.from}&to=${bounds.to}`;
 }
 
 export function timelineMembers(collection: CollectionDetail): {

@@ -1,0 +1,794 @@
+/* Wave 3: 空间与地缘脉络（一城千年目录与详情、群像历史路线 SVG、搜索与事件空间入口） */
+
+/* ---------- 首页共时/空间三栏入口 ---------- */
+
+.lt-home-synchronicity-bar {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+/* ---------- 搜索「一城千年」直达面板 ---------- */
+
+.lt-search-place-jump {
+  margin-top: 20px;
+  padding: 20px;
+  border: 1px solid var(--lt-border);
+  border-radius: 12px;
+  background: var(--lt-surface);
+}
+
+.lt-search-place-jump h2 {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  margin: 0 0 14px;
+  font-size: 20px;
+}
+
+.lt-search-place-jump h2 span {
+  color: var(--lt-ink-secondary);
+  font-family: var(--font-sans);
+  font-size: 14px;
+}
+
+.lt-search-place-jump-list {
+  display: grid;
+  gap: 12px;
+}
+
+.lt-search-place-jump-card {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 20px;
+  padding: 14px 16px;
+  border: 1px solid var(--lt-border-subtle);
+  border-radius: 10px;
+  background: var(--lt-paper);
+}
+
+.lt-search-place-jump-copy {
+  display: grid;
+  min-width: 0;
+  gap: 6px;
+}
+
+.lt-search-place-jump-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.lt-search-place-jump-title {
+  color: var(--lt-ink);
+  font-family: var(--font-serif);
+  font-size: 19px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.lt-search-place-jump-title:hover {
+  color: var(--lt-link);
+  text-decoration: underline;
+}
+
+.lt-search-place-jump-copy .lt-data {
+  margin: 0;
+  color: var(--lt-ink-secondary);
+}
+
+/* ---------- 事件详情地点跳转链接 ---------- */
+
+.lt-event-place-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.lt-event-place-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 30px;
+  padding: 2px 10px;
+  border: 1px solid var(--lt-accent);
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--lt-accent) 12%, var(--lt-surface));
+  color: var(--lt-link);
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.lt-event-place-link:hover {
+  border-color: var(--lt-accent-hover);
+  background: color-mix(in srgb, var(--lt-accent) 22%, var(--lt-surface));
+}
+
+/* ---------- 「一城千年」目录页 (/places) ---------- */
+
+.lt-place-filters {
+  display: grid;
+  gap: 14px;
+  margin: 24px 0 18px;
+  padding: 18px 20px;
+  border: 1px solid var(--lt-border-subtle);
+  border-radius: 12px;
+  background: var(--lt-surface);
+}
+
+.lt-place-chip-group {
+  display: grid;
+  grid-template-columns: 76px minmax(0, 1fr);
+  align-items: start;
+  gap: 10px 14px;
+}
+
+.lt-place-chip-label {
+  padding-top: 8px;
+  color: var(--lt-ink-secondary);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.lt-directory-page .lt-place-filters .lt-collection-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0;
+}
+
+.lt-chip-count {
+  margin-left: 4px;
+  color: var(--lt-ink-secondary);
+  font-size: 12px;
+  font-weight: 400;
+}
+
+.lt-places-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 20px;
+}
+
+.lt-places-grid.is-list {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.lt-place-card {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 10px;
+  padding: 20px;
+  border: 1px solid var(--lt-border-subtle);
+  border-radius: 12px;
+  background: var(--lt-surface);
+  transition:
+    border-color 140ms ease,
+    box-shadow 140ms ease;
+}
+
+.lt-place-card:hover {
+  border-color: var(--lt-border);
+  box-shadow: 0 6px 18px rgb(53 37 25 / 6%);
+}
+
+.lt-place-card-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px 12px;
+}
+
+.lt-place-card-titles {
+  min-width: 0;
+}
+
+.lt-place-card-titles h3 {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 22px;
+  line-height: 1.3;
+}
+
+.lt-place-card-titles h3 a {
+  color: var(--lt-ink);
+  text-decoration: none;
+}
+
+.lt-place-card-titles h3 a:hover {
+  color: var(--lt-link);
+  text-decoration: underline;
+}
+
+.lt-place-modern {
+  margin: 3px 0 0;
+  color: var(--lt-ink-secondary);
+  font-size: 13px;
+}
+
+.lt-place-aliases {
+  margin: 0;
+  color: var(--lt-ink-secondary);
+  font-size: 13px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.lt-place-aliases span {
+  color: var(--lt-ink);
+  font-weight: 600;
+}
+
+.lt-place-card .lt-card-summary {
+  margin: 0;
+  color: var(--lt-ink);
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+.lt-place-card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: auto;
+  padding-top: 10px;
+  border-top: 1px solid var(--lt-border-subtle);
+}
+
+.lt-place-card-footer a {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--lt-link);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.lt-place-card-footer a:hover {
+  text-decoration: underline;
+}
+
+/* ---------- 「一城千年」详情页 (/places/:id) ---------- */
+
+.lt-place-detail-page > .lt-notice {
+  margin-bottom: 16px;
+}
+
+.lt-place-hero.lt-detail-hero {
+  overflow: hidden;
+  margin: 0 0 28px;
+  border: 1px solid var(--lt-border);
+  border-radius: 12px;
+  background: var(--lt-surface);
+  box-shadow: 0 8px 24px rgb(53 37 25 / 5%);
+}
+
+.lt-place-hero.lt-detail-hero .lt-page-banner {
+  margin: 0;
+  border: 0;
+  background: var(--lt-surface);
+}
+
+.lt-place-hero-meta {
+  display: grid;
+  gap: 10px;
+}
+
+.lt-place-stat-tag {
+  border-color: var(--lt-accent);
+  background: color-mix(in srgb, var(--lt-accent) 12%, var(--lt-surface));
+  color: var(--lt-ink);
+}
+
+.lt-place-hero-aliases {
+  margin: 0;
+  color: var(--lt-ink-secondary);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.lt-place-hero-aliases span {
+  color: var(--lt-ink);
+  font-weight: 600;
+}
+
+.lt-place-detail-stack {
+  display: grid;
+  gap: 24px;
+}
+
+.lt-place-era-roles {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 10px;
+  margin: 16px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.lt-place-era-roles li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 12px;
+  border: 1px solid var(--lt-border-subtle);
+  border-radius: 8px;
+  background: var(--lt-paper);
+}
+
+.lt-place-era-roles li a {
+  text-decoration: none;
+}
+
+.lt-place-era-roles li span {
+  color: var(--lt-ink);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.lt-place-era-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 12px 0 20px;
+}
+
+.lt-place-era-chips a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+  padding: 6px 12px;
+  border: 1px solid var(--lt-border);
+  border-radius: 999px;
+  background: var(--lt-paper);
+  color: var(--lt-ink);
+  font-size: 13px;
+  text-decoration: none;
+}
+
+.lt-place-era-chips a:hover {
+  border-color: var(--lt-accent-hover);
+  background: var(--lt-surface-sunken);
+}
+
+.lt-place-era-chips a[aria-current='page'] {
+  border-color: var(--lt-accent);
+  background: color-mix(in srgb, var(--lt-accent) 22%, var(--lt-surface));
+  font-weight: 700;
+}
+
+.lt-place-event-timeline {
+  display: grid;
+  gap: 14px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.lt-place-event-item {
+  display: grid;
+  grid-template-columns: 150px minmax(0, 1fr);
+  gap: 12px 18px;
+  padding: 16px;
+  border: 1px solid var(--lt-border-subtle);
+  border-radius: 10px;
+  background: var(--lt-paper);
+}
+
+.lt-place-event-year-col {
+  padding-top: 2px;
+}
+
+.lt-place-year-link {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 10px;
+  border: 1px solid var(--lt-border);
+  border-radius: 6px;
+  background: var(--lt-surface);
+  color: var(--lt-link);
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.lt-place-year-link:hover {
+  border-color: var(--lt-accent);
+  text-decoration: underline;
+}
+
+.lt-place-event-body {
+  display: grid;
+  min-width: 0;
+  gap: 8px;
+}
+
+.lt-place-event-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+}
+
+.lt-place-event-title {
+  font-family: var(--font-serif);
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.lt-place-event-spot {
+  color: var(--lt-ink-secondary);
+}
+
+.lt-place-event-desc,
+.lt-place-event-result {
+  margin: 0;
+  color: var(--lt-ink);
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+.lt-place-event-result {
+  color: var(--lt-ink-secondary);
+}
+
+.lt-place-people-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 14px;
+}
+
+.lt-place-person-card {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 8px;
+  padding: 16px;
+  border: 1px solid var(--lt-border-subtle);
+  border-radius: 10px;
+  background: var(--lt-paper);
+}
+
+.lt-place-person-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.lt-place-person-head h3 {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 18px;
+}
+
+.lt-place-person-head .lt-data {
+  margin: 3px 0 0;
+  color: var(--lt-ink-secondary);
+}
+
+.lt-place-person-title,
+.lt-place-person-sample {
+  margin: 0;
+  color: var(--lt-ink-secondary);
+  font-size: 13px;
+  line-height: 1.55;
+}
+
+.lt-place-sample-year {
+  color: var(--lt-link);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.lt-place-sample-year:hover {
+  text-decoration: underline;
+}
+
+.lt-place-person-actions {
+  margin-top: auto;
+  padding-top: 6px;
+}
+
+.lt-place-compare-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--lt-link);
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.lt-place-compare-link:hover {
+  text-decoration: underline;
+}
+
+.lt-place-collections-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 14px;
+}
+
+.lt-place-collection-card {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 8px;
+  padding: 16px;
+  border: 1px solid var(--lt-border-subtle);
+  border-radius: 10px;
+  background: var(--lt-paper);
+}
+
+.lt-place-collection-card h3 {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 18px;
+}
+
+.lt-place-collection-card h3 a {
+  color: var(--lt-ink);
+  text-decoration: none;
+}
+
+.lt-place-collection-card p {
+  margin: 0;
+  color: var(--lt-ink-secondary);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.lt-place-collection-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: auto;
+  padding-top: 6px;
+}
+
+.lt-place-collection-actions a {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--lt-link);
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+/* ---------- 群像「历史路线」SVG 与节点视图 ---------- */
+
+.lt-collection-route-section {
+  display: grid;
+  gap: 18px;
+}
+
+.lt-route-map {
+  margin: 0;
+  padding: 18px;
+  border: 1px solid var(--lt-border);
+  border-radius: 12px;
+  background: var(--lt-surface);
+}
+
+.lt-route-map svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--lt-border-subtle);
+  border-radius: 8px;
+  background: var(--lt-paper);
+}
+
+.lt-route-map figcaption {
+  margin-top: 10px;
+  color: var(--lt-ink-secondary);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.lt-route-grid line {
+  stroke: var(--lt-border-subtle);
+  stroke-dasharray: 4 4;
+  stroke-width: 1;
+}
+
+.lt-route-edge {
+  fill: none;
+  stroke: var(--lt-link);
+  stroke-width: 2.2;
+  stroke-linecap: round;
+  opacity: 0.88;
+}
+
+#collection-route-arrow path {
+  fill: var(--lt-link);
+}
+
+.lt-route-node circle {
+  fill: var(--lt-surface);
+  stroke: var(--lt-link);
+  stroke-width: 2.2;
+}
+
+.lt-route-node.is-start circle {
+  fill: var(--lt-accent);
+  stroke: var(--lt-ink);
+}
+
+.lt-route-node.is-end circle {
+  fill: var(--lt-error);
+  stroke: var(--lt-ink);
+}
+
+.lt-route-node-order {
+  fill: var(--lt-ink);
+  font-family: var(--font-sans);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.lt-route-node.is-end .lt-route-node-order {
+  fill: #fff7e9;
+}
+
+.lt-route-node-label {
+  fill: var(--lt-ink);
+  font-family: var(--font-serif);
+  font-size: 13px;
+  font-weight: 700;
+  paint-order: stroke;
+  stroke: var(--lt-paper);
+  stroke-width: 4px;
+  stroke-linejoin: round;
+}
+
+.lt-route-list {
+  display: grid;
+  gap: 14px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.lt-route-step {
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr);
+  gap: 14px;
+  padding: 18px;
+  border: 1px solid var(--lt-border-subtle);
+  border-radius: 12px;
+  background: var(--lt-surface);
+}
+
+.lt-route-step-order {
+  display: grid;
+  width: 40px;
+  height: 40px;
+  place-items: center;
+  border: 1px solid var(--lt-accent);
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--lt-accent) 18%, var(--lt-surface));
+  color: var(--lt-ink);
+  font-family: var(--font-serif);
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.lt-route-step-body {
+  display: grid;
+  min-width: 0;
+  gap: 8px;
+}
+
+.lt-route-step-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 12px;
+}
+
+.lt-route-step-head h3 {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 19px;
+}
+
+.lt-route-step-year {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 10px;
+  border: 1px solid var(--lt-border);
+  border-radius: 999px;
+  background: var(--lt-paper);
+  color: var(--lt-link);
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.lt-route-step-place {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+}
+
+.lt-route-place-link {
+  color: var(--lt-link);
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.lt-route-place-link:hover {
+  text-decoration: underline;
+}
+
+.lt-route-step-note {
+  margin: 0;
+  color: var(--lt-ink);
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.lt-route-step-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 18px;
+  padding-top: 6px;
+  border-top: 1px solid var(--lt-border-subtle);
+  color: var(--lt-ink-secondary);
+  font-size: 13px;
+}
+
+/* ---------- 响应式断点 ---------- */
+
+@media (max-width: 1080px) {
+  .lt-home-synchronicity-bar,
+  .lt-places-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .lt-home-synchronicity-bar,
+  .lt-places-grid,
+  .lt-place-people-grid,
+  .lt-place-collections-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .lt-place-chip-group,
+  .lt-place-event-item {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .lt-place-chip-label {
+    padding-top: 0;
+  }
+}
+
+@media (max-width: 560px) {
+  .lt-route-map {
+    padding: 12px;
+  }
+
+  .lt-route-step {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+    padding: 14px;
+  }
+}

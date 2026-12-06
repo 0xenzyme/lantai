@@ -151,6 +151,12 @@ test('production sitemap 指向可直接读取正文的静态页面', async (con
     '/events/anshi-zhiluan',
     '/eras/tang',
     '/collections/rujia-chuancheng',
+    '/collections/han-chu-san-jie',
+    '/collections/kai-guo-huang-di',
+    '/collections/tang-song-ba-da-jia',
+    '/collections/xi-han-ming-jiang',
+    '/collections/zhen-guan-ming-chen',
+    '/collections/song-mo-san-jie',
   ]) {
     assert.ok(urls.includes(`${publicOrigin}${path}`), `sitemap 缺少 ${path}`);
   }

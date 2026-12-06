@@ -1,0 +1,446 @@
+/* Wave 5: 我的书房（/study）、全站收藏按钮与 4 类分享卡预览导出弹窗 */
+
+/* ---------- 详情页收藏按钮与头部动作区 ---------- */
+
+.lt-study-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 12px;
+  margin-top: 14px;
+}
+
+.lt-study-bookmark-btn {
+  gap: 8px;
+}
+
+.lt-study-bookmark-btn.is-bookmarked,
+[data-study-save-compare].is-saved {
+  border-color: #9e3b33;
+  background: color-mix(in srgb, #9e3b33 12%, var(--lt-surface));
+  color: #9e3b33 !important;
+}
+
+.lt-person-page .lt-study-bookmark-btn {
+  width: 100%;
+  margin-top: 8px;
+  text-align: center;
+}
+
+.lt-event-page .lt-event-banner-actions,
+.lt-year-snapshot-page .lt-page-banner-actions {
+  flex-wrap: wrap;
+}
+
+.lt-study-inline-note {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px;
+  color: var(--lt-ink-secondary);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.lt-person-page .lt-study-inline-note {
+  justify-content: center;
+  width: 100%;
+  margin-top: 6px;
+}
+
+.lt-study-inline-note a {
+  color: var(--lt-link);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.lt-study-inline-note a:hover {
+  text-decoration: underline;
+}
+
+.lt-study-comparison-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px 16px;
+  margin-bottom: 10px;
+}
+
+.lt-study-comparison-head h3 {
+  margin: 0;
+}
+
+.lt-study-comparison-share-btn {
+  min-height: 36px;
+  padding: 6px 12px;
+  font-size: 13px;
+}
+
+/* ---------- /study 页面整体与反馈 ---------- */
+
+.lt-study-page {
+  display: grid;
+  gap: 24px;
+}
+
+.lt-study-banner-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.lt-study-storage-notice {
+  margin: 0;
+}
+
+.lt-study-feedback {
+  margin: 0;
+  min-height: 0;
+  color: var(--lt-link);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.lt-study-feedback:empty {
+  display: none;
+}
+
+.lt-study-feedback[data-tone='error'] {
+  color: var(--lt-error);
+}
+
+/* ---------- 1. 探索足迹总览 ---------- */
+
+.lt-study-footprints-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 14px;
+  margin-top: 16px;
+}
+
+.lt-study-footprint-card {
+  display: grid;
+  min-width: 0;
+  gap: 10px;
+  padding: 16px;
+  border: 1px solid var(--lt-border-subtle);
+  border-radius: 10px;
+  background: var(--lt-paper);
+}
+
+.lt-study-footprint-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.lt-study-footprint-head h3 {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 18px;
+}
+
+.lt-study-footprint-head h3 a {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--lt-ink);
+  text-decoration: none;
+}
+
+.lt-study-footprint-head h3 a:hover {
+  color: var(--lt-link);
+  text-decoration: underline;
+}
+
+.lt-study-footprint-head h3 a .lt-icon {
+  width: 15px;
+  height: 15px;
+}
+
+.lt-study-footprint-count {
+  color: #9e3b33;
+  font-size: 14px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.lt-study-footprint-desc {
+  margin: 0;
+  color: var(--lt-ink-secondary);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.lt-study-progress-track {
+  overflow: hidden;
+  height: 8px;
+  border-radius: 999px;
+  background: var(--lt-surface-sunken);
+}
+
+.lt-study-progress-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #9e3b33, var(--lt-accent));
+  transition: width 220ms ease;
+}
+
+/* ---------- 2. 已保存对比轴 & 3. 收藏夹 ---------- */
+
+.lt-study-comparison-list,
+.lt-study-bookmark-list {
+  margin-top: 16px;
+}
+
+.lt-study-comparison-items,
+.lt-study-bookmark-items {
+  display: grid;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.lt-study-comparison-card,
+.lt-study-bookmark-card {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 18px;
+  padding: 16px;
+  border: 1px solid var(--lt-border-subtle);
+  border-radius: 10px;
+  background: var(--lt-paper);
+}
+
+.lt-study-comparison-copy,
+.lt-study-bookmark-copy {
+  display: grid;
+  min-width: 0;
+  flex: 1 1 280px;
+  gap: 6px;
+}
+
+.lt-study-comparison-title,
+.lt-study-bookmark-title {
+  color: var(--lt-ink);
+  font-family: var(--font-serif);
+  font-size: 19px;
+  font-weight: 700;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.lt-study-comparison-title:hover,
+.lt-study-bookmark-title:hover {
+  color: var(--lt-link);
+  text-decoration: underline;
+}
+
+.lt-study-bookmark-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 10px;
+}
+
+.lt-study-comparison-meta,
+.lt-study-bookmark-subtitle,
+.lt-study-bookmark-date {
+  margin: 0;
+  color: var(--lt-ink-secondary);
+  font-size: 13px;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+
+.lt-study-item-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.lt-study-remove-btn {
+  min-height: 36px;
+  padding: 6px 12px;
+  font-size: 13px;
+}
+
+.lt-study-bookmark-count {
+  margin-left: 8px;
+  color: var(--lt-ink-secondary);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.lt-study-filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.lt-study-filter-btn {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+  padding: 6px 14px;
+  border: 1px solid var(--lt-border);
+  border-radius: 999px;
+  background: var(--lt-paper);
+  color: var(--lt-ink-secondary);
+  font: inherit;
+  font-size: 13.5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition:
+    border-color 140ms ease,
+    background-color 140ms ease,
+    color 140ms ease;
+}
+
+.lt-study-filter-btn:hover {
+  border-color: var(--lt-accent-hover);
+  color: var(--lt-ink);
+}
+
+.lt-study-filter-btn[aria-pressed='true'],
+.lt-study-filter-btn.is-active {
+  border-color: #9e3b33;
+  background: #9e3b33;
+  color: #fcf9f2;
+}
+
+.lt-study-empty a {
+  color: var(--lt-link);
+  font-weight: 600;
+}
+
+/* ---------- 4. 清空本地书房安全区 ---------- */
+
+.lt-study-danger-zone {
+  border-style: dashed;
+}
+
+.lt-study-clear-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.lt-study-clear-btn[data-confirm-armed='true'] {
+  border-color: var(--lt-error);
+  background: var(--lt-error);
+  color: #fcf9f2 !important;
+}
+
+/* ---------- 分享卡预览与导出 <dialog> ---------- */
+
+.lt-share-dialog {
+  width: min(94vw, 760px);
+  max-width: 100%;
+  max-height: 90dvh;
+  margin: auto;
+  padding: 20px 22px;
+  border: 1px solid var(--lt-border);
+  border-radius: 14px;
+  background: var(--lt-surface);
+  color: var(--lt-ink);
+  box-shadow: 0 24px 60px rgb(38 26 20 / 28%);
+}
+
+.lt-share-dialog::backdrop {
+  background: rgb(38 26 20 / 60%);
+}
+
+.lt-share-dialog-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--lt-border-subtle);
+}
+
+.lt-share-dialog-head h2 {
+  margin: 0;
+  min-width: 0;
+  font-family: var(--font-serif);
+  font-size: 20px;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+
+.lt-share-dialog-head .lt-icon-button {
+  flex: none;
+  border-radius: 8px;
+  color: var(--lt-link);
+  font-size: 20px;
+}
+
+.lt-share-dialog-body {
+  overflow-y: auto;
+  max-height: 62dvh;
+  margin-top: 14px;
+  padding: 12px;
+  border: 1px solid var(--lt-border-subtle);
+  border-radius: 10px;
+  background: #f2ece0;
+}
+
+.lt-share-dialog-preview {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto;
+  border-radius: 6px;
+}
+
+.lt-share-dialog-status {
+  margin: 10px 0 0;
+  min-height: 20px;
+  color: var(--lt-link);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.lt-share-dialog-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+/* ---------- 响应式断点 ---------- */
+
+@media (max-width: 720px) {
+  .lt-study-footprints-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .lt-study-comparison-card,
+  .lt-study-bookmark-card {
+    padding: 14px;
+  }
+
+  .lt-share-dialog {
+    padding: 16px;
+  }
+
+  .lt-share-dialog-actions {
+    justify-content: stretch;
+  }
+
+  .lt-share-dialog-actions .lt-button {
+    flex: 1 1 130px;
+  }
+}

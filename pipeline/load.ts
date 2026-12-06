@@ -3,8 +3,17 @@ import { join } from 'node:path';
 
 import { EventMarkdownError, publishedEventMarkdown, readEventMarkdown } from './event-md';
 import { CollectionMarkdownError, readCollectionMarkdown } from './collection-md';
+import { ConceptMarkdownError, readConceptMarkdown } from './concept-md';
+import { PathMarkdownError, readPathMarkdown } from './path-md';
 import { PersonMarkdownError, publishedPersonMarkdown, readContentMarkdown } from './person-md';
-import type { DynastyProfile, HomeEditorial } from '../src/types';
+import type {
+  DynastyProfile,
+  HomeEditorial,
+  PlaceRecord,
+  RegistryConcept,
+  RegistryReadingPath,
+  ReignTitle,
+} from '../src/types';
 import type {
   CandidateFile,
   CategoryFile,
@@ -43,6 +52,10 @@ export function loadPipeline(
   const categories = readJson<CategoryFile[]>(join(root, 'vocab/categories.json'));
   const polities = readJson<VocabFile[]>(join(root, 'vocab/polities.json'));
   const dynasties = readJson<DynastyTerm[]>(join(root, 'vocab/dynasties.json'));
+  const reignTitlesPath = join(root, 'vocab/reign-titles.json');
+  const reignTitles = existsSync(reignTitlesPath) ? readJson<ReignTitle[]>(reignTitlesPath) : [];
+  const placesPath = join(root, 'vocab/places.json');
+  const places = existsSync(placesPath) ? readJson<PlaceRecord[]>(placesPath) : [];
   const collectionCategories = readJson<VocabFile[]>(join(root, 'vocab/collection-categories.json'));
   const dynastyProfiles = new Map<string, DynastyProfile>();
   const dynastyProfilePaths = new Map<string, string>();
@@ -186,6 +199,50 @@ export function loadPipeline(
   }
   if (collectionErrors.length > 0) throw new CollectionMarkdownError(collectionErrors.join('\n'));
 
+  const concepts = new Map<string, RegistryConcept>();
+  const conceptPaths = new Map<string, string>();
+  const draftConcepts = new Map<string, RegistryConcept>();
+  const draftConceptPaths = new Map<string, string>();
+  const conceptFiles = readConceptMarkdown(join(root, '..', 'content'));
+  const conceptErrors: string[] = [];
+  for (const file of conceptFiles) {
+    for (const message of file.messages) {
+      if (message.level === 'error') conceptErrors.push(`${message.path}: ${message.message}`);
+    }
+  }
+  for (const file of conceptFiles) {
+    const id = file.concept?.id;
+    if (!id || file.path.split('/').pop()?.startsWith('_')) continue;
+    const target = file.concept?.status === 'published' ? concepts : draftConcepts;
+    const targetPaths = file.concept?.status === 'published' ? conceptPaths : draftConceptPaths;
+    if (concepts.has(id) || draftConcepts.has(id)) conceptErrors.push(`Concept id 重复：${id}`);
+    target.set(id, file.concept!);
+    targetPaths.set(id, file.path);
+  }
+  if (conceptErrors.length > 0) throw new ConceptMarkdownError(conceptErrors.join('\n'));
+
+  const paths = new Map<string, RegistryReadingPath>();
+  const pathPaths = new Map<string, string>();
+  const draftPaths = new Map<string, RegistryReadingPath>();
+  const draftPathPaths = new Map<string, string>();
+  const pathFiles = readPathMarkdown(join(root, '..', 'content'));
+  const pathErrors: string[] = [];
+  for (const file of pathFiles) {
+    for (const message of file.messages) {
+      if (message.level === 'error') pathErrors.push(`${message.path}: ${message.message}`);
+    }
+  }
+  for (const file of pathFiles) {
+    const id = file.readingPath?.id;
+    if (!id || file.path.split('/').pop()?.startsWith('_')) continue;
+    const target = file.readingPath?.status === 'published' ? paths : draftPaths;
+    const targetPaths = file.readingPath?.status === 'published' ? pathPaths : draftPathPaths;
+    if (paths.has(id) || draftPaths.has(id)) pathErrors.push(`ReadingPath id 重复：${id}`);
+    target.set(id, file.readingPath!);
+    targetPaths.set(id, file.path);
+  }
+  if (pathErrors.length > 0) throw new PathMarkdownError(pathErrors.join('\n'));
+
   return {
     order,
     regions,
@@ -194,6 +251,8 @@ export function loadPipeline(
     categories,
     polities,
     dynasties,
+    reignTitles,
+    places,
     dynastyProfiles,
     dynastyProfilePaths,
     homeEditorial,
@@ -206,6 +265,14 @@ export function loadPipeline(
     collectionPaths,
     draftCollections,
     draftCollectionPaths,
+    concepts,
+    conceptPaths,
+    draftConcepts,
+    draftConceptPaths,
+    paths,
+    pathPaths,
+    draftPaths,
+    draftPathPaths,
     topics,
     candidates,
   };

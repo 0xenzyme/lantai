@@ -3,6 +3,7 @@ import { pageBanner, type BannerImage } from './banner';
 import { categoryName, collectionCategoryName, eventRecords, personName, type SiteLibrary } from './data';
 import { collectionCard, eventDirectoryCard, eventDirectoryTable, personDirectoryCard } from './directory-cards';
 import {
+  collectionSearchScore,
   directoryUrl,
   filterSummary,
   invalidNotice,
@@ -169,21 +170,18 @@ function desktopFilter(kind: string, state: DirectoryQuery, library: SiteLibrary
   return `<aside class="lt-filter-desktop" aria-label="${filterTitle(kind)}"><form action="/${kind}" method="get" data-native-form>${filterHeading(kind)}${state.q ? `<input type="hidden" name="q" value="${escapeHtml(state.q)}" />` : ''}<input type="hidden" name="sort" value="${state.sort}" /><input type="hidden" name="view" value="${state.view}" />${filterFields(kind, state, library)}<button type="submit" class="lt-button">应用筛选</button></form></aside>`;
 }
 
-function collectionCategoryChips(state: DirectoryQuery, library: SiteLibrary): string {
-  const selected = state.values.category as string | undefined;
-  const choices: Array<[string, string]> = [
-    ['', '全部系列'],
-    ...(library.catalog?.collectionCategories ?? []).map((category): [string, string] => [category.id, category.name]),
-  ];
-  return `<nav class="lt-collection-chips" aria-label="主题分类">${choices
+function collectionChips(state: DirectoryQuery, key: 'category' | 'dynasty', choices: Array<[string, string]>): string {
+  const selected = state.values[key];
+  return `<nav class="lt-collection-chips" aria-label="${key === 'category' ? '主题分类' : '时代筛选'}">${choices
     .map(([value, label]) => {
       const current = value ? selected === value : !selected;
-      return `<a href="${escapeHtml(directoryUrl('/collections', state, { category: value || undefined, page: 1 }))}" data-site-link ${current ? 'aria-current="page"' : ''}>${escapeHtml(label)}</a>`;
+      return `<a href="${escapeHtml(directoryUrl('/collections', state, { [key]: value || undefined, page: 1 }))}" data-site-link ${current ? 'aria-current="page"' : ''}>${escapeHtml(label)}</a>`;
     })
     .join('')}</nav>`;
 }
 
 function directoryControls(kind: string, state: DirectoryQuery, library: SiteLibrary, count: number): string {
+  const summary = filterSummary(state, kind === 'collections' ? '主题分类' : undefined);
   const sortOptions =
     kind === 'people'
       ? [
@@ -199,13 +197,14 @@ function directoryControls(kind: string, state: DirectoryQuery, library: SiteLib
           ]
         : [
             ['featured', '编辑推荐'],
+            ['era', '按起始时代'],
             ['name', '系列名称'],
           ];
   const filterDialog =
     kind === 'collections'
       ? ''
       : `<dialog class="lt-filter-dialog" data-filter-dialog aria-labelledby="filter-title"><form action="/${kind}" method="get" data-native-form>${filterHeading(kind, true)}${state.q ? `<input type="hidden" name="q" value="${escapeHtml(state.q)}" />` : ''}<input type="hidden" name="sort" value="${state.sort}" /><input type="hidden" name="view" value="${state.view}" />${filterFields(kind, state, library)}<div class="lt-filter-actions"><button class="lt-button" type="submit">查看 ${count} 条结果</button></div></form></dialog>`;
-  return `<div class="lt-directory-toolbar"><p aria-live="polite"><strong>${count}</strong> 条结果${filterSummary(state) ? ` · ${filterSummary(state)}` : ''}</p>${kind === 'collections' ? '' : '<button type="button" class="lt-button lt-button-secondary lt-filter-open" data-filter-open aria-haspopup="dialog">筛选</button>'}<label>排序<select data-directory-param="sort">${sortOptions.map(([value, label]) => option(value, label, state.sort === value)).join('')}</select></label>${kind !== 'eras' ? `<label>视图<select data-directory-param="view">${option('grid', '卡片', state.view === 'grid')}${option('list', '列表', state.view === 'list')}</select></label>` : ''}<a href="/${kind}" data-site-link>重置</a></div>${filterDialog}`;
+  return `<div class="lt-directory-toolbar"><p aria-live="polite"><strong>${count}</strong> 条结果${summary ? ` · ${summary}` : ''}</p>${kind === 'collections' ? '' : '<button type="button" class="lt-button lt-button-secondary lt-filter-open" data-filter-open aria-haspopup="dialog">筛选</button>'}<label>排序<select data-directory-param="sort">${sortOptions.map(([value, label]) => option(value, label, state.sort === value)).join('')}</select></label>${kind !== 'eras' ? `<label>视图<select data-directory-param="view">${option('grid', '卡片', state.view === 'grid')}${option('list', '列表', state.view === 'list')}</select></label>` : ''}<a href="/${kind}" data-site-link>重置</a></div>${filterDialog}`;
 }
 
 function emptyResults(kind: string, state: DirectoryQuery, count: number, perPage: number): string {
@@ -323,42 +322,66 @@ export function collectionsDirectory(library: SiteLibrary, search: string): stri
     search,
     {
       category: { values: (library.catalog?.collectionCategories ?? []).map((category) => category.id) },
-      sort: { values: ['featured', 'name'] },
+      dynasty: { values: library.eras.map((era) => era.id) },
+      sort: { values: ['featured', 'era', 'name'] },
       view: { values: ['grid', 'list'] },
     },
     { sort: 'featured', view: 'grid' },
   );
-  const collections = library.collections
-    .filter(
-      (collection) =>
-        (!state.values.category || collection.category === state.values.category) &&
-        (!state.q ||
-          searchScore(
-            state.q,
-            [collection.name, ...(collection.aliases ?? [])],
-            [collection.summary, ...(collection.tags ?? [])],
-          ) >= 0),
-    )
-    .sort((left, right) =>
-      state.sort === 'name'
-        ? left.name.localeCompare(right.name, 'zh-CN') || left.id.localeCompare(right.id)
-        : (left.featuredOrder ?? Number.MAX_SAFE_INTEGER) - (right.featuredOrder ?? Number.MAX_SAFE_INTEGER) ||
-          left.id.localeCompare(right.id),
-    );
+  const eraStarts = new Map(library.eras.map((era) => [era.id, era.from]));
+  const matches = library.collections
+    .filter((collection) => !state.values.category || collection.category === state.values.category)
+    .map((collection) => ({
+      collection,
+      score: collectionSearchScore(
+        state.q,
+        [collection.name, ...(collection.aliases ?? [])],
+        collection.memberSearchTerms ?? [],
+        [collection.summary, ...(collection.tags ?? [])],
+      ),
+      startYear: Math.min(...(collection.dynasties ?? []).map((id) => eraStarts.get(id) ?? Infinity)),
+    }))
+    .filter(({ score }) => score >= 0);
+  const dynasty = state.values.dynasty as string | undefined;
+  const availableIds = new Set(matches.flatMap(({ collection }) => collection.dynasties ?? []));
+  const availableEras = library.eras.filter((era) => availableIds.has(era.id));
+  const eraChips =
+    availableEras.length >= 2 || dynasty
+      ? collectionChips(state, 'dynasty', [
+          ['', '全部时代'],
+          ...availableEras.map((era): [string, string] => [era.id, era.name]),
+        ])
+      : '';
+  const categories = collectionChips(state, 'category', [
+    ['', '全部系列'],
+    ...(library.catalog?.collectionCategories ?? []).map((item): [string, string] => [item.id, item.name]),
+  ]);
+  const collections = matches
+    .filter(({ collection }) => !dynasty || collection.dynasties?.includes(dynasty))
+    .sort((a, b) => {
+      if (a.score !== b.score) return a.score - b.score;
+      const left = a.collection;
+      const right = b.collection;
+      if (state.sort === 'featured')
+        return (left.featuredOrder ?? Infinity) - (right.featuredOrder ?? Infinity) || left.id.localeCompare(right.id);
+      if (state.sort === 'era' && a.startYear !== b.startYear) return a.startYear - b.startYear;
+      return left.name.localeCompare(right.name, 'zh-CN') || left.id.localeCompare(right.id);
+    })
+    .map(({ collection }) => collection);
   const perPage = 12;
   const { start, end } = pageRange(collections.length, state, perPage);
   return shell(
     'collections',
     '群像',
     '看一群人物，知一时风流。按编辑主题阅读经过策展的人物系列。',
-    `${invalidNotice(state)}${collectionCategoryChips(state, library)}<div class="lt-directory-layout lt-collection-directory-layout"><div class="lt-directory-results">${directoryControls('collections', state, library, collections.length)}${
+    `${invalidNotice(state)}${categories}${eraChips}<div class="lt-directory-layout lt-collection-directory-layout"><div class="lt-directory-results">${directoryControls('collections', state, library, collections.length)}${
       collections.slice(start, end).length
         ? `<div class="lt-collection-directory ${state.view === 'list' ? 'lt-directory-list' : ''}">${collections
             .slice(start, end)
             .map((collection) => collectionCard(collection, collectionCategoryName(library, collection.category)))
             .join('')}</div>`
         : emptyResults('collections', state, collections.length, perPage)
-    }${pagination('/collections', state, collections.length, perPage)}<p class="lt-section-note">当前系列概览提供策展说明和成员入口；完整系列年表与关系视图在后续群像阅读中提供。</p></div></div>`,
-    searchForm('collections', state, '搜索系列名称、说明或标签……'),
+    }${pagination('/collections', state, collections.length, perPage)}</div></div>`,
+    searchForm('collections', state, '搜索系列名称、别名、成员或标签……'),
   );
 }

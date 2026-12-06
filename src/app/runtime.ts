@@ -3,7 +3,7 @@
  * DOM 元素引用与 canvas context。状态只在这里定义一次，避免模块之间复制或循环导入。
  */
 
-import type { Topic } from '../types';
+import type { TimelineTopic } from '../collection-timeline';
 import type { EntityGroups, LaneLayout } from './layout';
 import type { Library } from './model';
 import type { Route } from '../routing';
@@ -26,7 +26,7 @@ export interface AppState {
   library: Library;
   line: LineId;
   topicId: string;
-  topic: Topic | null;
+  topic: TimelineTopic | null;
   /** 当前章节 id。地址栏写的是它，缩放不算换章节，所以只有切专题和点章节会改。 */
   viewId: string | null;
   domain: [number, number];

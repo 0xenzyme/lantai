@@ -31,6 +31,8 @@ export interface Person {
   /** 政权归属，取自 vocab/polities.json */
   polity?: string[];
   gender?: Gender;
+  birthPlaceId?: string;
+  activePlaces?: string[];
   /** 同一泳道内生年相同时的排序优先级，越小越靠前 */
   order?: number;
 }
@@ -109,6 +111,8 @@ export interface PersonDetail {
   primary?: string;
   polity?: string[];
   gender?: Gender;
+  birthPlaceId?: string;
+  activePlaces?: string[];
   topics: Array<{ id: string; title: string; lane: string }>;
   relations: PersonRelation[];
   events: PersonEventRef[];
@@ -118,7 +122,39 @@ export interface PersonDetail {
   sources: SourceRef[];
 }
 
-export type CollectionView = 'overview' | 'members' | 'timeline' | 'relations' | 'events' | 'works';
+export type CollectionView = 'overview' | 'members' | 'timeline' | 'relations' | 'events' | 'works' | 'route';
+
+export interface CollectionRouteStep {
+  order: number;
+  placeId?: string;
+  placeName: string;
+  modernName?: string;
+  year?: number;
+  yearAccuracy?: Accuracy;
+  label: string;
+  note: string;
+  personIds?: string[];
+  eventId?: string;
+}
+
+export type CollectionListType = 'roster' | 'traditional' | 'curated';
+
+export interface CollectionRelatedPerson {
+  id: string;
+  role: string;
+  featured?: boolean;
+}
+
+export type CollectionComparisonKind = 'history-vs-folklore' | 'variant';
+
+export interface CollectionComparison {
+  topic: string;
+  kind: CollectionComparisonKind;
+  history: string;
+  alternate: string;
+  alternateLabel?: string;
+  sources?: SourceRef[];
+}
 
 export interface CollectionMember {
   id: string;
@@ -146,18 +182,23 @@ export interface RegistryCollection {
   name: string;
   aliases?: string[];
   category: string;
+  listType?: CollectionListType;
+  listBasis?: string;
   summary: string;
   body?: string;
   tags?: string[];
   featuredOrder?: number;
   cover?: MediaRef;
   members: CollectionMember[];
+  relatedPeople?: CollectionRelatedPerson[];
   relations?: CollectionRelationRef[];
   events?: string[];
   dynasties?: string[];
   views: CollectionView[];
   defaultView: CollectionView;
   path?: CollectionStep[];
+  route?: CollectionRouteStep[];
+  comparisons?: CollectionComparison[];
   sources: SourceRef[];
 }
 
@@ -224,10 +265,13 @@ export interface CollectionSummary {
   name: string;
   aliases?: string[];
   category: string;
+  listType?: CollectionListType;
   summary: string;
   tags?: string[];
   featuredOrder?: number;
   cover?: MediaRef;
+  dynasties?: string[];
+  memberSearchTerms?: string[];
   memberCount: number;
   featuredMembers: Person[];
 }
@@ -235,6 +279,7 @@ export interface CollectionSummary {
 export interface CollectionDetail extends RegistryCollection {
   contractVersion: number;
   people: Person[];
+  relatedPeopleRecords?: Person[];
   resolvedRelations: PersonRelation[];
   eventRecords: EventRecord[];
 }
@@ -281,6 +326,7 @@ export interface EventRecord {
   endYearNote?: string;
   place?: string;
   placeNow?: string;
+  placeIds?: string[];
   belligerents?: string[];
   polity?: string[];
   commanders?: EventCommander[];
@@ -288,6 +334,8 @@ export interface EventRecord {
   result?: string;
   parent?: string;
   partOf?: EventPartRef[];
+  causes?: string[];
+  consequences?: string[];
   aliases?: string[];
   tags?: string[];
   /** 年份落在哪些朝代区间内，仅筛选用 */
@@ -434,6 +482,8 @@ export interface Catalog {
   editorial?: HomeEditorial;
   /** 首页纪事的完整事件记录（编译期解析 editorial.events，按展示顺序排列），首页因此无需下载两条事件线。 */
   homeEvents?: EventRecord[];
+  /** 首页精选问题导读切片（编译期嵌入精简摘要，至多 4 条），避免首页额外请求 paths.json。 */
+  homePaths?: ReadingPathSummary[];
 }
 
 export interface TopicFilters {
@@ -517,4 +567,224 @@ export interface TimelinePeopleIndex {
 export interface TimelineEventIndex {
   contractVersion: number;
   events: TimelineEventRecord[];
+}
+
+export interface ReignTitle {
+  id: string;
+  name: string;
+  polity: string;
+  rulerName: string;
+  rulerId?: string;
+  from: number;
+  to: number;
+  note?: string;
+}
+
+export interface ReignTitleIndex {
+  contractVersion: number;
+  reignTitles: ReignTitle[];
+}
+
+export interface RelationGraphEdge {
+  source: string;
+  target: string;
+  type: string;
+  directed: boolean;
+  since?: number;
+  note?: string;
+}
+
+export interface RelationGraphIndex {
+  contractVersion: number;
+  edges: RelationGraphEdge[];
+}
+
+export type PlaceKind = 'capital' | 'city' | 'battlefield' | 'pass' | 'region';
+
+export interface PlaceEraRole {
+  era: string;
+  label: string;
+}
+
+export interface PlaceRecord {
+  id: string;
+  name: string;
+  modernName: string;
+  aliases: string[];
+  region: string;
+  kind: PlaceKind;
+  coords?: [number, number];
+  summary: string;
+  eraRoles?: PlaceEraRole[];
+}
+
+export interface PlaceSummary {
+  id: string;
+  name: string;
+  modernName: string;
+  aliases: string[];
+  region: string;
+  kind: PlaceKind;
+  coords?: [number, number];
+  summary: string;
+  eventCount: number;
+  personCount: number;
+  dynasties: string[];
+}
+
+export type PlacePersonRole = 'event' | 'experience' | 'origin';
+
+export interface PlacePersonRef {
+  person: Person;
+  roles: PlacePersonRole[];
+  sampleNote?: string;
+  sampleYear?: number;
+}
+
+export interface PlaceDetail extends PlaceSummary {
+  contractVersion: number;
+  eraRoles?: PlaceEraRole[];
+  eventRecords: EventRecord[];
+  people: PlacePersonRef[];
+  collections: string[];
+  collectionRecords: CollectionSummary[];
+  eraBreakdown: Array<{ eraId: string; eraName: string; eventCount: number }>;
+}
+
+export interface PlaceIndex {
+  contractVersion: number;
+  places: PlaceSummary[];
+}
+
+export interface WorkSearchRecord {
+  id: string;
+  title: string;
+  kind?: WorkKind;
+  authorId: string;
+  authorName: string;
+  year?: number;
+  yearAccuracy?: Accuracy;
+  note?: string;
+  collectionIds: string[];
+}
+
+export interface WorkIndex {
+  contractVersion: number;
+  works: WorkSearchRecord[];
+}
+
+export type ConceptCategory = 'politics' | 'economy' | 'selection' | 'military' | 'thought';
+
+export interface ConceptPersonRole {
+  id: string;
+  role: string;
+}
+
+export interface ConceptEvolutionStep {
+  era: string;
+  year?: number;
+  yearAccuracy?: Accuracy;
+  label: string;
+  note: string;
+}
+
+export interface RegistryConcept {
+  id: string;
+  status: 'draft' | 'published';
+  name: string;
+  aliases?: string[];
+  category: ConceptCategory;
+  summary: string;
+  body?: string;
+  dynasties: string[];
+  proponents?: ConceptPersonRole[];
+  opponents?: ConceptPersonRole[];
+  evolution?: ConceptEvolutionStep[];
+  events?: string[];
+  collections?: string[];
+  sources: SourceRef[];
+}
+
+export interface ConceptSummary {
+  id: string;
+  name: string;
+  aliases?: string[];
+  category: ConceptCategory;
+  summary: string;
+  dynasties: string[];
+  proponentCount: number;
+  opponentCount: number;
+  eventCount: number;
+}
+
+export interface ConceptDetail extends RegistryConcept {
+  contractVersion: number;
+  proponentRecords: Person[];
+  opponentRecords: Person[];
+  eventRecords: EventRecord[];
+  collectionRecords: CollectionSummary[];
+}
+
+export interface ConceptIndex {
+  contractVersion: number;
+  concepts: ConceptSummary[];
+}
+
+export type ReadingPathTargetKind = 'person' | 'event' | 'year' | 'place' | 'concept' | 'collection' | 'compare';
+
+export interface ReadingPathStepTarget {
+  kind: ReadingPathTargetKind;
+  id?: string;
+  year?: number;
+  people?: string[];
+  label: string;
+}
+
+export interface ReadingPathStep {
+  order: number;
+  title: string;
+  summary: string;
+  quote?: string;
+  quoteSource?: string;
+  target: ReadingPathStepTarget;
+}
+
+export interface ReadingPathNextLink {
+  label: string;
+  href: string;
+}
+
+export interface RegistryReadingPath {
+  id: string;
+  status: 'draft' | 'published';
+  title: string;
+  question: string;
+  summary: string;
+  body?: string;
+  tags?: string[];
+  featuredOrder?: number;
+  readingMinutes: number;
+  steps: ReadingPathStep[];
+  next?: ReadingPathNextLink[];
+  sources: SourceRef[];
+}
+
+export interface ReadingPathSummary {
+  id: string;
+  title: string;
+  question: string;
+  summary: string;
+  tags?: string[];
+  featuredOrder?: number;
+  readingMinutes: number;
+  stepCount: number;
+}
+
+export interface ReadingPathDetail extends RegistryReadingPath {
+  contractVersion: number;
+}
+
+export interface ReadingPathIndex {
+  contractVersion: number;
+  paths: ReadingPathSummary[];
 }

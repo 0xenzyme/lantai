@@ -17,14 +17,16 @@ import {
 } from './collection-md';
 import { lintCollections } from './lint';
 import { loadPipeline } from './load';
-import type { LintMessage } from './types';
+import type { LintMessage, PipelineData, RegistryPerson } from './types';
 
 const pipelineRoot = dirname(fileURLToPath(import.meta.url));
 const contentRoot = join(pipelineRoot, '..', 'content');
 const collectionDir = join(contentRoot, COLLECTION_DIR);
 
 function usage(): void {
-  console.error('用法：npm run collections:check；npm run collections:format；npm run collections:new -- <id>');
+  console.error(
+    '用法：npm run collections:check；npm run collections:format；npm run collections:new -- <id>；npm run collections:gaps -- <姓名或id>... 或 --file <路径>',
+  );
   process.exit(1);
 }
 
@@ -45,6 +47,50 @@ function commandCheck(): void {
   const data = loadPipeline(pipelineRoot);
   report(lintCollections(data));
   console.log(`collections check passed：模板 1，索引 1，已发布 ${publishedCollectionMarkdown(files).length} 个`);
+}
+
+interface GapReport {
+  total: number;
+  matched: Array<{ query: string; matches: Array<Pick<RegistryPerson, 'id' | 'name' | 'display'>> }>;
+  missing: string[];
+}
+
+export function checkCollectionGaps(data: PipelineData, queries: string[]): GapReport {
+  const terms = new Set(queries.flatMap((query) => query.split(/[\s,，、]+/)).filter(Boolean));
+  const report: GapReport = { total: terms.size, matched: [], missing: [] };
+  const people = [...data.people.values()];
+  for (const query of terms) {
+    const exact = data.people.get(query);
+    let matches = exact ? [exact] : people.filter((person) => person.name === query || person.display === query);
+    if (!matches.length) matches = people.filter((person) => person.aliases?.includes(query));
+    if (matches.length) {
+      report.matched.push({ query, matches: matches.map(({ id, name, display }) => ({ id, name, display })) });
+    } else {
+      report.missing.push(query);
+    }
+  }
+  return report;
+}
+
+function commandGaps(args: string[]): void {
+  const queries: string[] = [];
+  for (let i = 0; i < args.length; i++) {
+    if (args[i] === '--file') {
+      const path = args[++i];
+      if (!path || path.startsWith('--')) return usage();
+      queries.push(readFileSync(path, 'utf8').replace(/#.*$/gm, ''));
+    } else {
+      queries.push(args[i]);
+    }
+  }
+  const { total, matched, missing } = checkCollectionGaps(loadPipeline(pipelineRoot), queries);
+  if (!total) return usage();
+  console.log(`群像缺口检查：命中 ${matched.length}/${total}，缺 ${missing.length} 人`);
+  for (const { query, matches } of matched) {
+    const ids = matches.map(({ id }) => id).join(', ');
+    console.log(`${query}：${matches.length > 1 ? `[歧义: ${ids}]` : ids}`);
+  }
+  console.log(`缺口名单：${missing.join('、') || '无'}`);
 }
 
 function rewriteIndex(): boolean {
@@ -123,6 +169,7 @@ function commandNew(id: string | undefined): void {
 export function runCollectionsCommand(argv: string[]): void {
   const command = argv[0];
   if (command === 'check') commandCheck();
+  else if (command === 'gaps') commandGaps(argv.slice(1));
   else if (command === 'format') commandFormat();
   else if (command === 'new') commandNew(argv[1]);
   else usage();

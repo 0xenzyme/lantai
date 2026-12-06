@@ -30,11 +30,6 @@
       "id": "chunqiu",
       "title": "春秋",
       "lane": "shi"
-    },
-    {
-      "id": "rujia",
-      "title": "儒学传承",
-      "lane": "ru"
     }
   ],
   "relations": [
@@ -44,12 +39,10 @@
       "type": "mentor",
       "directed": true,
       "notes": [
-        "匡厄时师徒重逢，孔丘与颜回对答",
-        "孔门德行科"
+        "匡厄时师徒重逢，孔丘与颜回对答"
       ],
       "topicIds": [
-        "chunqiu",
-        "rujia"
+        "chunqiu"
       ]
     },
     {
@@ -290,7 +283,7 @@
         "孔门弟子"
       ],
       "topicIds": [
-        "rujia"
+        "chunqiu"
       ]
     },
     {
@@ -302,19 +295,7 @@
         "祖孙"
       ],
       "topicIds": [
-        "rujia"
-      ]
-    },
-    {
-      "source": "kong-fu",
-      "target": "kong-zi",
-      "type": "kin",
-      "directed": false,
-      "notes": [
-        "孔子八世孙，世系见孔子世家"
-      ],
-      "topicIds": [
-        "rujia"
+        "chunqiu"
       ]
     }
   ],

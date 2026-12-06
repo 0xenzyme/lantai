@@ -3,15 +3,29 @@ import {
   type Catalog,
   type CollectionDetail,
   type CollectionSummary,
+  type ConceptCategory,
+  type ConceptDetail,
+  type ConceptIndex,
   type EventDetail,
   type EraDetail,
   type EraSummary,
   type EventLineView,
   type PersonDetail,
+  type PlaceDetail,
+  type PlaceIndex,
+  type PlaceKind,
+  type PlacePersonRole,
+  type ReadingPathDetail,
+  type ReadingPathIndex,
+  type ReadingPathTargetKind,
+  type ReignTitleIndex,
+  type RelationGraphIndex,
   type SourceRef,
   type TimelineEventIndex,
   type TimelinePeopleIndex,
   type Topic,
+  type WorkIndex,
+  type WorkKind,
 } from './types';
 
 const detailAccuracies = new Set(['exact', 'approx', 'disputed', 'unknown']);
@@ -19,6 +33,19 @@ const eventTypes = new Set(['military', 'political', 'rebellion', 'institutional
 const eventAccuracies = new Set(['exact', 'approx', 'disputed', 'unknown']);
 const genders = new Set(['female', 'male', 'unknown']);
 const eventCatalogs = new Set(['military', 'history']);
+const placeKinds = new Set<PlaceKind>(['capital', 'city', 'battlefield', 'pass', 'region']);
+const placePersonRoles = new Set<PlacePersonRole>(['event', 'experience', 'origin']);
+const workKinds = new Set<WorkKind>(['poetry', 'prose', 'calligraphy', 'painting', 'music', 'book', 'other']);
+const conceptCategories = new Set<ConceptCategory>(['politics', 'economy', 'selection', 'military', 'thought']);
+const readingPathTargetKinds = new Set<ReadingPathTargetKind>([
+  'person',
+  'event',
+  'year',
+  'place',
+  'concept',
+  'collection',
+  'compare',
+]);
 
 function sourceProblems(sources: SourceRef[] | undefined, label: string): string[] {
   if (!Array.isArray(sources) || sources.length === 0) return [`${label} 缺少 sources`];
@@ -137,6 +164,22 @@ export function validateEventDetail(detail: EventDetail, expectedId?: string): s
       problems.push(`组成 ${component.event?.id ?? '(空)'} 缺少合法反向引用`);
     problems.push(...sourceProblems(component.sources, `组成 ${component.event?.id}`));
   }
+  for (const [field, refs] of [
+    ['causes', detail?.causes],
+    ['consequences', detail?.consequences],
+  ] as const) {
+    if (refs === undefined) continue;
+    if (!Array.isArray(refs) || refs.length === 0) {
+      problems.push(`事件 ${detail.id} 的 ${field} 空数组或类型无效，应省略`);
+      continue;
+    }
+    if (refs.some((ref) => typeof ref !== 'string' || !ref.trim() || ref === detail.id)) {
+      problems.push(`事件 ${detail.id} 的 ${field} 引用无效`);
+    }
+    if (new Set(refs).size !== refs.length) {
+      problems.push(`事件 ${detail.id} 的 ${field} 不能重复`);
+    }
+  }
   return problems;
 }
 
@@ -179,14 +222,62 @@ export function validateCollectionDetail(detail: CollectionDetail, expectedId?: 
     problems.push('Collection defaultView 不可用');
   const memberIds = new Set(members.map((member) => member.id));
   if (memberIds.size !== members.length) problems.push('Collection 成员重复');
+  const related = detail?.relatedPeople ?? [];
+  const records = detail?.relatedPeopleRecords ?? [];
+  const relatedIds = new Set(Array.isArray(related) ? related.map((item) => item?.id) : []);
+  const recordIds = new Set(Array.isArray(records) ? records.map((person) => person?.id) : []);
+  if (
+    !Array.isArray(related) ||
+    !Array.isArray(records) ||
+    relatedIds.size !== related.length ||
+    records.length !== related.length ||
+    recordIds.size !== relatedIds.size ||
+    [...relatedIds].some((id) => !id || memberIds.has(id) || !recordIds.has(id))
+  )
+    problems.push('Collection 关联人物卡与引用不一致');
+  const allPeopleIds = new Set([...memberIds, ...relatedIds]);
   for (const relation of detail?.resolvedRelations ?? []) {
     if (
-      !memberIds.has(relation.source) ||
-      !memberIds.has(relation.target) ||
+      !allPeopleIds.has(relation.source) ||
+      !allPeopleIds.has(relation.target) ||
       !Array.isArray(relation.notes) ||
       relation.notes.length === 0
     )
       problems.push('Collection 关系无效');
+  }
+  if (detail?.views?.includes('route') && (detail?.route ?? []).length < 2) {
+    problems.push('Collection route 视图需要至少 2 个路线节点');
+  }
+  if (detail?.route !== undefined) {
+    if (!Array.isArray(detail.route)) {
+      problems.push('Collection route 必须是数组');
+    } else {
+      const orders = new Set<number>();
+      for (const [idx, step] of detail.route.entries()) {
+        const tag = `Collection route[${idx}]`;
+        if (!step || typeof step !== 'object') {
+          problems.push(`${tag} 不是对象`);
+          continue;
+        }
+        if (!Number.isInteger(step.order)) problems.push(`${tag} order 必须是整数`);
+        else if (orders.has(step.order)) problems.push(`${tag} order 重复`);
+        else orders.add(step.order);
+        if (!step.placeName?.trim() || !step.label?.trim() || !step.note?.trim()) {
+          problems.push(`${tag} 缺少 placeName、label 或 note`);
+        }
+        if (step.year !== undefined && (!Number.isInteger(step.year) || step.year === 0)) {
+          problems.push(`${tag} year 无效`);
+        }
+        if (step.yearAccuracy !== undefined && !detailAccuracies.has(step.yearAccuracy)) {
+          problems.push(`${tag} yearAccuracy 无效`);
+        }
+        if (step.personIds !== undefined) {
+          if (!Array.isArray(step.personIds) || step.personIds.some((id) => !allPeopleIds.has(id))) {
+            problems.push(`${tag} personIds 引用无效`);
+          }
+        }
+      }
+    }
   }
   problems.push(...sourceProblems(detail?.sources, `Collection ${detail?.id}`));
   return problems;
@@ -309,6 +400,22 @@ export function validateEventLine(line: EventLineView, expectedId?: string): str
       if (event.year < line.range[0] || event.year > line.range[1]) problems.push(`${tag} 超出事件线范围`);
       if (event.endYear !== undefined && (event.endYear < line.range[0] || event.endYear > line.range[1]))
         problems.push(`${tag} endYear 超出事件线范围`);
+    }
+    for (const [field, refs] of [
+      ['causes', event.causes],
+      ['consequences', event.consequences],
+    ] as const) {
+      if (refs === undefined) continue;
+      if (!Array.isArray(refs) || refs.length === 0) {
+        problems.push(`${tag} ${field} 无效`);
+        continue;
+      }
+      if (refs.some((ref) => typeof ref !== 'string' || !ref.trim() || ref === event.id)) {
+        problems.push(`${tag} ${field} 引用无效`);
+      }
+      if (new Set(refs).size !== refs.length) {
+        problems.push(`${tag} ${field} 存在重复引用`);
+      }
     }
   }
 
@@ -446,6 +553,401 @@ export function validateTimelineEventIndex(index: TimelineEventIndex): string[] 
         problems.push(`${tag} aliases 无效`);
     }
   }
+  return problems;
+}
+
+export function validateReignTitleIndex(index: ReignTitleIndex): string[] {
+  const problems: string[] = [];
+  if (!index || index.contractVersion !== CONTRACT_VERSION) {
+    problems.push(`年号索引 contractVersion 应为 ${CONTRACT_VERSION}`);
+  }
+  if (!Array.isArray(index?.reignTitles)) {
+    problems.push('年号索引 reignTitles 不是数组');
+    return problems;
+  }
+  const ids = new Set<string>();
+  for (const item of index.reignTitles) {
+    const tag = `年号 ${item?.id ?? '(空)'}`;
+    if (!item || typeof item !== 'object') {
+      problems.push(`${tag} 不是对象`);
+      continue;
+    }
+    if (typeof item.id !== 'string' || item.id.trim() === '') problems.push(`${tag} 缺少 id`);
+    else if (ids.has(item.id)) problems.push(`${tag} id 重复`);
+    else ids.add(item.id);
+    if (typeof item.name !== 'string' || item.name.trim() === '') problems.push(`${tag} 缺少 name`);
+    if (typeof item.polity !== 'string' || item.polity.trim() === '') problems.push(`${tag} 缺少 polity`);
+    if (typeof item.rulerName !== 'string' || item.rulerName.trim() === '') problems.push(`${tag} 缺少 rulerName`);
+    if (item.rulerId !== undefined && (typeof item.rulerId !== 'string' || item.rulerId.trim() === '')) {
+      problems.push(`${tag} rulerId 无效`);
+    }
+    if (!Number.isInteger(item.from) || item.from === 0) problems.push(`${tag} from 无效（不能是公元 0 年）`);
+    if (!Number.isInteger(item.to) || item.to === 0) problems.push(`${tag} to 无效（不能是公元 0 年）`);
+    if (Number.isInteger(item.from) && Number.isInteger(item.to) && item.from > item.to) {
+      problems.push(`${tag} from 晚于 to`);
+    }
+    if (item.note !== undefined && (typeof item.note !== 'string' || item.note.trim() === '')) {
+      problems.push(`${tag} note 无效`);
+    }
+  }
+  return problems;
+}
+
+export function validateRelationGraphIndex(index: RelationGraphIndex): string[] {
+  const problems: string[] = [];
+  if (!index || index.contractVersion !== CONTRACT_VERSION) {
+    problems.push(`关系图索引 contractVersion 应为 ${CONTRACT_VERSION}`);
+  }
+  if (!Array.isArray(index?.edges)) {
+    problems.push('关系图索引 edges 不是数组');
+    return problems;
+  }
+  for (const [idx, edge] of index.edges.entries()) {
+    const tag = `关系边[${idx}]`;
+    if (!edge || typeof edge !== 'object') {
+      problems.push(`${tag} 不是对象`);
+      continue;
+    }
+    if (typeof edge.source !== 'string' || edge.source.trim() === '') problems.push(`${tag} 缺少 source`);
+    if (typeof edge.target !== 'string' || edge.target.trim() === '') problems.push(`${tag} 缺少 target`);
+    if (edge.source && edge.target && edge.source === edge.target) problems.push(`${tag} 指向自身`);
+    if (typeof edge.type !== 'string' || edge.type.trim() === '') problems.push(`${tag} 缺少 type`);
+    if (typeof edge.directed !== 'boolean') problems.push(`${tag} directed 必须是布尔值`);
+    if (edge.since !== undefined && (!Number.isInteger(edge.since) || edge.since === 0)) {
+      problems.push(`${tag} since 无效（不能是公元 0 年）`);
+    }
+    if (edge.note !== undefined && (typeof edge.note !== 'string' || edge.note.trim() === '')) {
+      problems.push(`${tag} note 无效`);
+    }
+  }
+  return problems;
+}
+
+function validatePlaceSummaryFields(place: PlaceIndex['places'][number], tag: string): string[] {
+  const problems: string[] = [];
+  if (typeof place.name !== 'string' || place.name.trim() === '') problems.push(`${tag} 缺少 name`);
+  if (typeof place.modernName !== 'string' || place.modernName.trim() === '') problems.push(`${tag} 缺少 modernName`);
+  if (!Array.isArray(place.aliases) || place.aliases.some((alias) => typeof alias !== 'string' || !alias.trim())) {
+    problems.push(`${tag} aliases 无效`);
+  }
+  if (typeof place.region !== 'string' || place.region.trim() === '') problems.push(`${tag} 缺少 region`);
+  if (!placeKinds.has(place.kind)) problems.push(`${tag} kind 无效`);
+  if (place.coords !== undefined) {
+    if (
+      !Array.isArray(place.coords) ||
+      place.coords.length !== 2 ||
+      !Number.isFinite(place.coords[0]) ||
+      !Number.isFinite(place.coords[1]) ||
+      place.coords[0] < -180 ||
+      place.coords[0] > 180 ||
+      place.coords[1] < -90 ||
+      place.coords[1] > 90
+    ) {
+      problems.push(`${tag} coords 无效`);
+    }
+  }
+  if (typeof place.summary !== 'string' || place.summary.trim() === '') problems.push(`${tag} 缺少 summary`);
+  if (!Number.isInteger(place.eventCount) || place.eventCount < 0) problems.push(`${tag} eventCount 无效`);
+  if (!Number.isInteger(place.personCount) || place.personCount < 0) problems.push(`${tag} personCount 无效`);
+  if (!Array.isArray(place.dynasties) || place.dynasties.some((era) => typeof era !== 'string' || !era.trim())) {
+    problems.push(`${tag} dynasties 无效`);
+  }
+  return problems;
+}
+
+export function validatePlaceIndex(index: PlaceIndex): string[] {
+  const problems: string[] = [];
+  if (!index || index.contractVersion !== CONTRACT_VERSION) {
+    problems.push(`地点索引 contractVersion 应为 ${CONTRACT_VERSION}`);
+  }
+  if (!Array.isArray(index?.places)) {
+    problems.push('地点索引 places 不是数组');
+    return problems;
+  }
+  const ids = new Set<string>();
+  for (const place of index.places) {
+    const tag = `地点 ${place?.id ?? '(空)'}`;
+    if (!place || typeof place !== 'object') {
+      problems.push(`${tag} 不是对象`);
+      continue;
+    }
+    if (typeof place.id !== 'string' || place.id.trim() === '') problems.push(`${tag} 缺少 id`);
+    else if (ids.has(place.id)) problems.push(`${tag} id 重复`);
+    else ids.add(place.id);
+    problems.push(...validatePlaceSummaryFields(place, tag));
+  }
+  return problems;
+}
+
+export function validatePlaceDetail(detail: PlaceDetail, expectedId?: string): string[] {
+  const problems: string[] = [];
+  if (!detail || detail.contractVersion !== CONTRACT_VERSION) {
+    problems.push(`地点详情 contractVersion 应为 ${CONTRACT_VERSION}`);
+  }
+  if (!detail?.id || (expectedId !== undefined && detail.id !== expectedId)) {
+    problems.push('地点详情 id 不匹配');
+  }
+  if (detail && typeof detail === 'object') {
+    problems.push(...validatePlaceSummaryFields(detail, `地点详情 ${detail.id ?? '(空)'}`));
+  }
+  if (detail?.eraRoles !== undefined) {
+    if (
+      !Array.isArray(detail.eraRoles) ||
+      detail.eraRoles.some((role) => !role || typeof role.era !== 'string' || !role.era.trim() || !role.label?.trim())
+    ) {
+      problems.push(`地点详情 ${detail?.id ?? '(空)'} eraRoles 无效`);
+    }
+  }
+  if (!Array.isArray(detail?.eventRecords)) problems.push('地点详情 eventRecords 必须是数组');
+  if (!Array.isArray(detail?.people)) {
+    problems.push('地点详情 people 必须是数组');
+  } else {
+    const personIds = new Set<string>();
+    for (const [idx, ref] of detail.people.entries()) {
+      const tag = `地点详情 people[${idx}]`;
+      if (
+        !ref ||
+        typeof ref !== 'object' ||
+        !ref.person ||
+        typeof ref.person.id !== 'string' ||
+        !ref.person.id.trim()
+      ) {
+        problems.push(`${tag} 缺少 person`);
+        continue;
+      }
+      if (personIds.has(ref.person.id)) problems.push(`${tag} 人物重复：${ref.person.id}`);
+      personIds.add(ref.person.id);
+      if (
+        !Array.isArray(ref.roles) ||
+        ref.roles.length === 0 ||
+        ref.roles.some((role) => !placePersonRoles.has(role))
+      ) {
+        problems.push(`${tag} roles 无效`);
+      }
+    }
+  }
+  if (!Array.isArray(detail?.collections) || !Array.isArray(detail?.collectionRecords)) {
+    problems.push('地点详情 collections 无效');
+  }
+  if (
+    !Array.isArray(detail?.eraBreakdown) ||
+    detail.eraBreakdown.some(
+      (item) =>
+        !item ||
+        typeof item.eraId !== 'string' ||
+        !item.eraId.trim() ||
+        typeof item.eraName !== 'string' ||
+        !item.eraName.trim() ||
+        !Number.isInteger(item.eventCount) ||
+        item.eventCount < 0,
+    )
+  ) {
+    problems.push('地点详情 eraBreakdown 无效');
+  }
+  return problems;
+}
+
+export function validateWorkIndex(index: WorkIndex): string[] {
+  const problems: string[] = [];
+  if (!index || index.contractVersion !== CONTRACT_VERSION) {
+    problems.push(`作品索引 contractVersion 应为 ${CONTRACT_VERSION}`);
+  }
+  if (!Array.isArray(index?.works)) {
+    problems.push('作品索引 works 不是数组');
+    return problems;
+  }
+  const seenKeys = new Set<string>();
+  for (const [idx, work] of index.works.entries()) {
+    const tag = `作品[${idx}] ${work?.id ?? '(空)'}`;
+    if (!work || typeof work !== 'object') {
+      problems.push(`${tag} 不是对象`);
+      continue;
+    }
+    if (typeof work.id !== 'string' || work.id.trim() === '') problems.push(`${tag} 缺少 id`);
+    if (typeof work.title !== 'string' || work.title.trim() === '') problems.push(`${tag} 缺少 title`);
+    if (typeof work.authorId !== 'string' || work.authorId.trim() === '') problems.push(`${tag} 缺少 authorId`);
+    if (typeof work.authorName !== 'string' || work.authorName.trim() === '') problems.push(`${tag} 缺少 authorName`);
+    if (work.id && work.authorId) {
+      const key = `${work.authorId}\0${work.id}`;
+      if (seenKeys.has(key)) problems.push(`${tag} 同一作者作品 id 重复`);
+      seenKeys.add(key);
+    }
+    if (work.kind !== undefined && !workKinds.has(work.kind)) problems.push(`${tag} kind 无效`);
+    if (work.year !== undefined && (!Number.isInteger(work.year) || work.year === 0)) {
+      problems.push(`${tag} year 无效`);
+    }
+    if (work.yearAccuracy !== undefined && !detailAccuracies.has(work.yearAccuracy)) {
+      problems.push(`${tag} yearAccuracy 无效`);
+    }
+    if (!Array.isArray(work.collectionIds) || work.collectionIds.some((id) => typeof id !== 'string' || !id.trim())) {
+      problems.push(`${tag} collectionIds 无效`);
+    }
+  }
+  return problems;
+}
+
+export function validateConceptIndex(index: ConceptIndex): string[] {
+  const problems: string[] = [];
+  if (!index || index.contractVersion !== CONTRACT_VERSION) {
+    problems.push(`制度概念索引 contractVersion 应为 ${CONTRACT_VERSION}`);
+  }
+  if (!Array.isArray(index?.concepts)) {
+    problems.push('制度概念索引 concepts 不是数组');
+    return problems;
+  }
+  const ids = new Set<string>();
+  for (const concept of index.concepts) {
+    const tag = `制度概念 ${concept?.id ?? '(空)'}`;
+    if (!concept || typeof concept !== 'object') {
+      problems.push(`${tag} 不是对象`);
+      continue;
+    }
+    if (typeof concept.id !== 'string' || concept.id.trim() === '') problems.push(`${tag} 缺少 id`);
+    else if (ids.has(concept.id)) problems.push(`${tag} id 重复`);
+    else ids.add(concept.id);
+    if (typeof concept.name !== 'string' || concept.name.trim() === '') problems.push(`${tag} 缺少 name`);
+    if (!conceptCategories.has(concept.category)) problems.push(`${tag} category 无效`);
+    if (typeof concept.summary !== 'string' || concept.summary.trim() === '') problems.push(`${tag} 缺少 summary`);
+    if (!Array.isArray(concept.dynasties) || concept.dynasties.length === 0) problems.push(`${tag} dynasties 无效`);
+    if (!Number.isInteger(concept.proponentCount) || concept.proponentCount < 0)
+      problems.push(`${tag} proponentCount 无效`);
+    if (!Number.isInteger(concept.opponentCount) || concept.opponentCount < 0)
+      problems.push(`${tag} opponentCount 无效`);
+    if (!Number.isInteger(concept.eventCount) || concept.eventCount < 0) problems.push(`${tag} eventCount 无效`);
+  }
+  return problems;
+}
+
+export function validateConceptDetail(detail: ConceptDetail, expectedId?: string): string[] {
+  const problems: string[] = [];
+  if (!detail || detail.contractVersion !== CONTRACT_VERSION) {
+    problems.push(`制度概念详情 contractVersion 应为 ${CONTRACT_VERSION}`);
+  }
+  if (!detail?.id || (expectedId !== undefined && detail.id !== expectedId)) {
+    problems.push('制度概念详情 id 不匹配');
+  }
+  if (typeof detail?.name !== 'string' || detail.name.trim() === '') problems.push('制度概念详情缺少 name');
+  if (!conceptCategories.has(detail?.category)) problems.push('制度概念详情 category 无效');
+  if (typeof detail?.summary !== 'string' || detail.summary.trim() === '') problems.push('制度概念详情缺少 summary');
+  if (!Array.isArray(detail?.dynasties) || detail.dynasties.length === 0) problems.push('制度概念详情 dynasties 无效');
+  if (!Array.isArray(detail?.proponentRecords)) problems.push('制度概念详情 proponentRecords 必须是数组');
+  if (!Array.isArray(detail?.opponentRecords)) problems.push('制度概念详情 opponentRecords 必须是数组');
+  if (!Array.isArray(detail?.eventRecords)) problems.push('制度概念详情 eventRecords 必须是数组');
+  if (!Array.isArray(detail?.collectionRecords)) problems.push('制度概念详情 collectionRecords 必须是数组');
+  const proponents = detail?.proponents ?? [];
+  const opponents = detail?.opponents ?? [];
+  if (Array.isArray(detail?.proponentRecords) && detail.proponentRecords.length !== proponents.length) {
+    problems.push('制度概念详情 proponentRecords 与 proponents 数量不一致');
+  }
+  if (Array.isArray(detail?.opponentRecords) && detail.opponentRecords.length !== opponents.length) {
+    problems.push('制度概念详情 opponentRecords 与 opponents 数量不一致');
+  }
+  for (const [idx, step] of (detail?.evolution ?? []).entries()) {
+    const tag = `制度演进[${idx}]`;
+    if (!step || typeof step !== 'object' || !step.era?.trim() || !step.label?.trim() || !step.note?.trim()) {
+      problems.push(`${tag} 缺少 era、label 或 note`);
+    }
+    if (step?.year !== undefined && (!Number.isInteger(step.year) || step.year === 0)) {
+      problems.push(`${tag} year 无效`);
+    }
+  }
+  problems.push(...sourceProblems(detail?.sources, `制度概念 ${detail?.id}`));
+  return problems;
+}
+
+function validatePathSummaryItem(item: ReadingPathIndex['paths'][number], tag: string): string[] {
+  const problems: string[] = [];
+  if (typeof item.title !== 'string' || item.title.trim() === '') problems.push(`${tag} 缺少 title`);
+  if (typeof item.question !== 'string' || item.question.trim() === '') problems.push(`${tag} 缺少 question`);
+  if (typeof item.summary !== 'string' || item.summary.trim() === '') problems.push(`${tag} 缺少 summary`);
+  if (!Number.isInteger(item.readingMinutes) || item.readingMinutes < 1) problems.push(`${tag} readingMinutes 无效`);
+  if (!Number.isInteger(item.stepCount) || item.stepCount < 1) problems.push(`${tag} stepCount 无效`);
+  if (
+    item.tags !== undefined &&
+    (!Array.isArray(item.tags) || item.tags.some((value) => typeof value !== 'string' || !value.trim()))
+  ) {
+    problems.push(`${tag} tags 无效`);
+  }
+  return problems;
+}
+
+export function validatePathIndex(index: ReadingPathIndex): string[] {
+  const problems: string[] = [];
+  if (!index || index.contractVersion !== CONTRACT_VERSION) {
+    problems.push(`导读索引 contractVersion 应为 ${CONTRACT_VERSION}`);
+  }
+  if (!Array.isArray(index?.paths)) {
+    problems.push('导读索引 paths 不是数组');
+    return problems;
+  }
+  const ids = new Set<string>();
+  for (const item of index.paths) {
+    const tag = `导读 ${item?.id ?? '(空)'}`;
+    if (!item || typeof item !== 'object') {
+      problems.push(`${tag} 不是对象`);
+      continue;
+    }
+    if (typeof item.id !== 'string' || item.id.trim() === '') problems.push(`${tag} 缺少 id`);
+    else if (ids.has(item.id)) problems.push(`${tag} id 重复`);
+    else ids.add(item.id);
+    problems.push(...validatePathSummaryItem(item, tag));
+  }
+  return problems;
+}
+
+export function validatePathDetail(detail: ReadingPathDetail, expectedId?: string): string[] {
+  const problems: string[] = [];
+  if (!detail || detail.contractVersion !== CONTRACT_VERSION) {
+    problems.push(`导读详情 contractVersion 应为 ${CONTRACT_VERSION}`);
+  }
+  if (!detail?.id || (expectedId !== undefined && detail.id !== expectedId)) {
+    problems.push('导读详情 id 不匹配');
+  }
+  if (typeof detail?.title !== 'string' || detail.title.trim() === '') problems.push('导读详情缺少 title');
+  if (typeof detail?.question !== 'string' || detail.question.trim() === '') problems.push('导读详情缺少 question');
+  if (typeof detail?.summary !== 'string' || detail.summary.trim() === '') problems.push('导读详情缺少 summary');
+  if (!Number.isInteger(detail?.readingMinutes) || detail.readingMinutes < 1) {
+    problems.push('导读详情 readingMinutes 无效');
+  }
+  if (!Array.isArray(detail?.steps) || detail.steps.length === 0) {
+    problems.push('导读详情 steps 不能为空');
+  } else {
+    const orders = new Set<number>();
+    for (const [idx, step] of detail.steps.entries()) {
+      const tag = `导读步骤[${idx}]`;
+      if (!step || typeof step !== 'object') {
+        problems.push(`${tag} 不是对象`);
+        continue;
+      }
+      if (!Number.isInteger(step.order) || step.order < 1) problems.push(`${tag} order 无效`);
+      else if (orders.has(step.order)) problems.push(`${tag} order 重复`);
+      else orders.add(step.order);
+      if (typeof step.title !== 'string' || step.title.trim() === '') problems.push(`${tag} 缺少 title`);
+      if (typeof step.summary !== 'string' || step.summary.trim() === '') problems.push(`${tag} 缺少 summary`);
+      const target = step.target;
+      if (!target || typeof target !== 'object') {
+        problems.push(`${tag} 缺少 target`);
+      } else {
+        if (!readingPathTargetKinds.has(target.kind)) problems.push(`${tag} target.kind 无效`);
+        if (typeof target.label !== 'string' || target.label.trim() === '') problems.push(`${tag} target.label 无效`);
+        if (['person', 'event', 'place', 'concept', 'collection'].includes(target.kind) && !target.id?.trim()) {
+          problems.push(`${tag} target 缺少 id`);
+        }
+        if (target.kind === 'year' && (!Number.isInteger(target.year) || target.year === 0)) {
+          problems.push(`${tag} target.year 无效`);
+        }
+        if (
+          target.kind === 'compare' &&
+          (!Array.isArray(target.people) ||
+            target.people.length < 2 ||
+            target.people.some((id) => typeof id !== 'string' || !id.trim()))
+        ) {
+          problems.push(`${tag} target.people 无效`);
+        }
+      }
+    }
+  }
+  problems.push(...sourceProblems(detail?.sources, `导读 ${detail?.id}`));
   return problems;
 }
 
@@ -711,6 +1213,26 @@ export function validateCatalog(catalog: Catalog): string[] {
         ) {
           problems.push(`${tag} endYear 无效`);
         }
+      }
+    }
+  }
+
+  const homePaths = catalog.homePaths;
+  if (homePaths !== undefined) {
+    if (!Array.isArray(homePaths) || homePaths.length > 4) {
+      problems.push('homePaths 应为最多 4 条的导读数组');
+    } else {
+      const seenPathIds = new Set<string>();
+      for (const item of homePaths) {
+        const tag = `homePaths ${item?.id ?? '(空)'}`;
+        if (!item || typeof item !== 'object') {
+          problems.push(`${tag} 不是对象`);
+          continue;
+        }
+        if (typeof item.id !== 'string' || item.id.trim() === '') problems.push(`${tag} 缺少 id`);
+        else if (seenPathIds.has(item.id)) problems.push(`${tag} id 重复`);
+        else seenPathIds.add(item.id);
+        problems.push(...validatePathSummaryItem(item, tag));
       }
     }
   }

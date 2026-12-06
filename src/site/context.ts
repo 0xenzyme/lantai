@@ -71,7 +71,7 @@ export function wireSiteLinks(root: ParentNode = document): () => void {
     )
       return;
     const link = (event.target as HTMLElement).closest<HTMLAnchorElement>(
-      'a[data-site-link], a[data-timeline-link], a[href^="/collections/"], a[data-era-id], a[href^="/people?"], a[href^="/events?"]',
+      'a[data-site-link], a[data-timeline-link], a[href^="/collections/"], a[data-era-id], a[href^="/people?"], a[href^="/events?"], a[href="/places"], a[href^="/places/"], a[href^="/places?"], a[href="/concepts"], a[href^="/concepts/"], a[href^="/concepts?"], a[href="/paths"], a[href^="/paths/"], a[href^="/paths?"], a[href="/year"], a[href^="/year/"], a[href="/compare"], a[href^="/compare?"], a[href="/study"]',
     );
     if (!link) return;
     if (link.getAttribute('aria-disabled') === 'true') {

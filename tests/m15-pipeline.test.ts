@@ -4,8 +4,15 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import test from 'node:test';
 
-import { compileCollectionDetails, compileEventDetails, compileEvent } from '../pipeline/compile';
+import {
+  compileCollectionDetails,
+  compileCollectionSummaries,
+  compilePersonDetails,
+  compileEventDetails,
+  compileEvent,
+} from '../pipeline/compile';
 import { formatCollectionIndex, formatCollectionMarkdown, parseCollectionMarkdown } from '../pipeline/collection-md';
+import { checkCollectionGaps } from '../pipeline/collections-cli';
 import { EVENT_TEMPLATE, formatEventIndex, formatEventMarkdown, parseEventMarkdown } from '../pipeline/event-md';
 import { formatPersonMarkdown, parsePersonMarkdown } from '../pipeline/person-md';
 import { loadPipeline } from '../pipeline/load';
@@ -131,6 +138,34 @@ function data(overrides: Partial<PipelineData> = {}): PipelineData {
     ...overrides,
   };
 }
+
+test('群像缺口按 id、姓名或显示名、别名依次精确匹配，保留歧义与首次输入顺序', () => {
+  const a = { id: 'first', name: '同名', display: '甲' };
+  const b = { id: 'second', name: '同名', display: '乙' };
+  const c = { id: 'third', name: 'first', display: '丙' };
+  const people = [
+    person({ ...a, aliases: ['共用'] }),
+    person({ ...b, aliases: ['共用', '甲'] }),
+    person({ ...c, aliases: ['同名'] }),
+  ];
+  const result = checkCollectionGaps(data({ people: new Map(people.map((p) => [p.id, p])) }), [
+    'first、同名，甲',
+    '共用,缺甲 first',
+    '缺乙',
+    '同名 缺甲',
+    '，',
+  ]);
+  assert.deepEqual(result, {
+    total: 6,
+    matched: [
+      { query: 'first', matches: [a] },
+      { query: '同名', matches: [a, b] },
+      { query: '甲', matches: [a] },
+      { query: '共用', matches: [a, b] },
+    ],
+    missing: ['缺甲', '缺乙'],
+  });
+});
 
 const eventContext = (events: RegistryEvent[]) => ({
   polityIds: new Set(['tang', 'anshi']),
@@ -493,6 +528,171 @@ test('Collection 校验空可选、重复成员、事件和视图引用', () => 
       .join('\n'),
     /重复成员/,
   );
+});
+
+const comparison = {
+  topic: '名单差异',
+  kind: 'variant' as const,
+  history: '正文所录',
+  alternate: '另一版本所录',
+  alternateLabel: '异本',
+  sources: [source],
+};
+
+test('Collection 扩展字段往返，并分别编译正式成员和关联人物', () => {
+  const relation = { source: 'guide', target: 'test-person', type: 'mentor' };
+  const input = collection({
+    status: 'published',
+    aliases: ['系列别名'],
+    listType: 'traditional',
+    listBasis: '据传世名录',
+    relatedPeople: [{ id: 'guide', role: '引荐者', featured: true }],
+    relations: [relation],
+    path: [{ label: '从引荐者读起', person: 'guide' }],
+    comparisons: [comparison],
+    dynasties: ['tang'],
+  });
+  const parsed = parseCollectionMarkdown(formatCollectionMarkdown(input), 'content/collections/test-series.md');
+  assert.deepEqual(parsed.messages, []);
+  assert.deepEqual(parsed.collection, input);
+
+  const people = [
+    person({ aliases: ['系列别名', '同名'] }),
+    person({ id: 'other-person', name: input.name }),
+    person({ id: 'guide', name: '引荐人', display: '引荐', aliases: ['同名', '别称'] }),
+    person({ id: 'outside' }),
+  ];
+  const library = data({
+    people: new Map(people.map((p) => [p.id, p])),
+    topics: [topic([{ ...relation, note: '授业' }])],
+    dynasties: [{ id: 'tang', name: '唐', from: 618, to: 907 }],
+    collections: new Map([[input.id, input]]),
+  });
+  assert.deepEqual(lintCollections(library), []);
+  const [summary] = compileCollectionSummaries(library);
+  assert.equal(summary.listType, input.listType);
+  assert.deepEqual(summary.dynasties, input.dynasties);
+  assert.equal(summary.memberCount, 2);
+  assert.deepEqual(summary.featuredMembers, []);
+  assert.deepEqual(summary.memberSearchTerms, ['测试人物', '测试', '同名', '引荐人', '引荐', '别称']);
+  const [detail] = compileCollectionDetails(library, []);
+  assert.equal(detail.listBasis, input.listBasis);
+  assert.deepEqual(detail.comparisons, [comparison]);
+  assert.deepEqual(
+    detail.people.map((p) => p.id),
+    ['test-person', 'other-person'],
+  );
+  assert.deepEqual(
+    detail.relatedPeopleRecords?.map((p) => p.id),
+    ['guide'],
+  );
+  assert.deepEqual(
+    detail.resolvedRelations.map(({ source, target, type }) => ({ source, target, type })),
+    [relation],
+  );
+  for (const p of compilePersonDetails(library, [])) {
+    assert.deepEqual(p.collections, p.id === 'outside' ? [] : [input.id], p.id);
+  }
+});
+
+test('旧 Collection 不输出未声明的扩展字段或空搜索词', () => {
+  const input = collection({ name: '测试人物', aliases: ['测试'] });
+  const library = data({
+    people: new Map(input.members.map(({ id }) => [id, person({ id })])),
+    collections: new Map([[input.id, input]]),
+  });
+  const [summary] = compileCollectionSummaries(library);
+  for (const key of ['listType', 'dynasties', 'memberSearchTerms']) assert.ok(!Object.hasOwn(summary, key));
+  assert.ok(!Object.hasOwn(compileCollectionDetails(library, [])[0], 'relatedPeopleRecords'));
+});
+
+test('Collection 拒绝重复、重叠、缺失的关联人物及未收录的关系端点和路径', () => {
+  const relation = { source: 'outside', target: 'other-person', type: 'mentor' };
+  const input = collection({
+    relatedPeople: ['test-person', 'ghost', 'ghost'].map((id) => ({ id, role: '引荐者' })),
+    relations: [relation],
+    path: [{ label: '外部', person: 'outside' }],
+  });
+  const library = data({
+    collections: new Map([[input.id, input]]),
+    topics: [topic([{ ...relation, note: '授业' }])],
+    people: new Map(['test-person', 'other-person', 'outside'].map((id) => [id, person({ id })])),
+  });
+  const messages = lintCollections(library)
+    .map((item) => item.message)
+    .join('\n');
+  for (const error of [
+    /重复关联人物 ghost/,
+    /关联人物与成员重叠 test-person/,
+    /关联人物不存在 ghost/,
+    /端点必须是成员或关联人物/,
+    /探索步骤引用未收录人物 outside/,
+  ])
+    assert.match(messages, error);
+  assert.throws(() => compileCollectionDetails(library, []), /关联人物不存在 ghost/);
+  assert.deepEqual(
+    compileCollectionDetails({ ...library, collections: new Map([[input.id, { ...input, relatedPeople: [] }]]) }, [])[0]
+      .resolvedRelations,
+    [],
+  );
+});
+
+test('Collection Markdown 检查各条对照的出处字段与 kind，容忍结构错误以供 schema 报错', () => {
+  const markdown = formatCollectionMarkdown(collection()).replace(
+    'sources:',
+    [
+      'comparisons:',
+      '  - null',
+      '  - sources: 非数组',
+      '  - sources:',
+      '      - work: 书目',
+      '        kind: oral',
+      '        extra: 未知字段',
+      'sources:',
+    ].join('\n'),
+  );
+  const messages = parseCollectionMarkdown(markdown, 'test-series.md')
+    .messages.map((item) => item.message)
+    .join('\n');
+  assert.match(messages, /comparisons\[1\].sources 必须是数组/);
+  assert.match(messages, /comparisons\[2\].sources 出处字段 extra/);
+  assert.match(messages, /comparisons\[2\].sources 出处 kind/);
+});
+
+test('Collection schema 约束新字段，lint 检查对照出处', () => {
+  const input = collection({
+    listType: 'other',
+    listBasis: '',
+    relatedPeople: [{ id: 'guide', extra: true }],
+    comparisons: [{ ...comparison, kind: 'other', alternate: '', extra: true, sources: [source, source] }],
+  } as unknown as Partial<RegistryCollection>);
+  const messages = lintCollections(data({ collections: new Map([[input.id, input]]) }))
+    .map((item) => item.path + ': ' + item.message)
+    .join('\n');
+  for (const error of [
+    /listType: 取值/,
+    /listBasis: 字符串长度/,
+    /relatedPeople\[0\]: 缺少必填字段 role/,
+    /relatedPeople\[0\]: 字段 extra/,
+    /comparisons\[0\].kind: 取值/,
+    /comparisons\[0\].alternate: 字符串长度/,
+    /comparisons\[0\]: 字段 extra/,
+    /comparisons\[0\].sources 不能有重复出处/,
+  ])
+    assert.match(messages, error);
+});
+
+test('Collection 只对已发布的名单依据与对照文本检查占位符', () => {
+  for (const field of ['listBasis', 'topic', 'history', 'alternate', 'alternateLabel']) {
+    const input = collection(
+      field === 'listBasis' ? { listBasis: '待填' } : { comparisons: [{ ...comparison, [field]: 'TBD' }] },
+    );
+    const library = data({ collections: new Map([[input.id, input]]) });
+    const hasPlaceholder = () => lintCollections(library).some((item) => item.message.includes('占位文本'));
+    assert.equal(hasPlaceholder(), false, field);
+    input.status = 'published';
+    assert.equal(hasPlaceholder(), true, field);
+  }
 });
 
 test('关系主键按方向区分，note 合并且冲突定义报错', () => {

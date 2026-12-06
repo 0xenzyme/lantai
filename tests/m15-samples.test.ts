@@ -77,10 +77,19 @@ test('安史之乱组合保留事实类型，成员和组成说明、出处可�
 test('儒家 Collection 跨专题含朱熹，成员反查和显式关系正确', async () => {
   globalThis.fetch = localFetch as typeof fetch;
   const index = await loadCollectionIndex('public/data/collections.json');
-  assert.deepEqual(
-    index.map((collection) => collection.id),
-    ['rujia-chuancheng'],
-  );
+  const indexIds = index.map((collection) => collection.id);
+  for (const id of [
+    'han-chu-san-jie',
+    'kai-guo-huang-di',
+    'rujia-chuancheng',
+    'san-cao',
+    'song-mo-san-jie',
+    'tang-song-ba-da-jia',
+    'xi-han-ming-jiang',
+    'zhen-guan-ming-chen',
+  ]) {
+    assert.ok(indexIds.includes(id), `collections.json 缺少 ${id}`);
+  }
   const collection = await loadCollectionDetail('public/data/collections/rujia-chuancheng.json', 'rujia-chuancheng');
   assert.deepEqual(
     collection.members.map((member) => member.id),
@@ -102,7 +111,7 @@ test('儒家 Collection 跨专题含朱熹，成员反查和显式关系正确',
       read<PersonDetail>(`public/data/people/${member.id}.json`).topics.map((topic) => topic.id),
     ]),
   );
-  assert.ok(personTopics.get('kong-zi')?.includes('rujia'));
+  assert.equal(personTopics.get('kong-zi')?.includes('rujia'), false);
   assert.ok(personTopics.get('kong-zi')?.includes('chunqiu'));
   assert.ok(personTopics.get('zhu-xi')?.includes('song'));
 });

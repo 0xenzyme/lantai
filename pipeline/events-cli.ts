@@ -34,7 +34,9 @@ function usage(): void {
 }
 
 function vocabIds(name: string): Set<string> {
-  const rows = JSON.parse(readFileSync(join(pipelineRoot, 'vocab', name), 'utf8')) as Array<{ id: string }>;
+  const full = join(pipelineRoot, 'vocab', name);
+  if (!existsSync(full)) return new Set();
+  const rows = JSON.parse(readFileSync(full, 'utf8')) as Array<{ id: string }>;
   return new Set(rows.map((row) => row.id));
 }
 
@@ -58,7 +60,7 @@ function personIds(): Set<string> {
 
 function commandCheck(): void {
   const files = readEventMarkdown(contentRoot);
-  const messages = lintEventMarkdownFiles(files, vocabIds('polities.json'), personIds());
+  const messages = lintEventMarkdownFiles(files, vocabIds('polities.json'), personIds(), vocabIds('places.json'));
   reportMessages(messages);
   const published = publishedEventMarkdown(files).length;
   console.log(`events check passed：模板 1，索引 1，事件 ${published} 条`);
@@ -68,6 +70,7 @@ export function lintEventMarkdownFiles(
   files: EventMarkdownFile[],
   polityIds: Set<string>,
   people: Set<string>,
+  placeIds?: Set<string>,
 ): LintMessage[] {
   const messages: LintMessage[] = files.flatMap((file) => file.messages);
   const events = new Map(files.filter((file) => file.event).map((file) => [file.event!.id, file.event!]));
@@ -76,7 +79,7 @@ export function lintEventMarkdownFiles(
       .filter((file) => file.event !== undefined)
       .map((file) => file.event!.id),
   );
-  const ctx = { polityIds, people, events, publishedEventIds };
+  const ctx = { polityIds, people, placeIds, events, publishedEventIds };
 
   // draft 事件也做结构、类型和时间校验；只有发布态才参与跨事件索引和上轴。
   for (const file of files.filter((item) => !item.path.split('/').pop()?.startsWith('_'))) {

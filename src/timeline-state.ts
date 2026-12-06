@@ -1,3 +1,4 @@
+import { COLLECTION_TOPIC_PREFIX, LEGACY_CONFUCIAN_COLLECTION } from './collection-timeline';
 export interface TimelineState {
   topic?: string;
   view?: string;
@@ -23,6 +24,8 @@ export function parseTimelineState(search: string): TimelineState {
   const line = query.get('line');
   const state: TimelineState = {};
   if (query.get('topic')) state.topic = query.get('topic')!;
+  const collection = query.get('collection') || (state.topic === 'rujia' ? LEGACY_CONFUCIAN_COLLECTION : null);
+  if (collection) state.topic = COLLECTION_TOPIC_PREFIX + collection;
   if (query.get('view')) state.view = query.get('view')!;
   if (line === 'people' || line === 'military' || line === 'history') state.line = line;
   if (query.get('person')) state.person = query.get('person')!;
@@ -42,7 +45,9 @@ export function parseTimelineState(search: string): TimelineState {
 export function writeTimelineState(state: TimelineState, mode: 'push' | 'replace' = 'replace'): void {
   if (location.pathname !== '/timeline' && location.pathname !== '/timeline.html') return;
   const query = new URLSearchParams();
-  if (state.topic) query.set('topic', state.topic);
+  if (state.topic?.startsWith(COLLECTION_TOPIC_PREFIX))
+    query.set('collection', state.topic.slice(COLLECTION_TOPIC_PREFIX.length));
+  else if (state.topic) query.set('topic', state.topic);
   if (state.view) query.set('view', state.view);
   if (state.line) query.set('line', state.line);
   if (state.person) query.set('person', state.person);

@@ -2,7 +2,7 @@ import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { createElement } from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { SiteHeader } from '../src/react/SiteHeader';
-import { loadCollection, loadEra, loadEvent, loadPerson } from '../src/site/data';
+import { loadCollection, loadConcept, loadEra, loadEvent, loadPath, loadPerson, loadPlace } from '../src/site/data';
 import { escapeHtml } from '../src/site/escape';
 import { loadSitePage, sitePageTitle } from '../src/site/page-loader';
 
@@ -30,10 +30,31 @@ const directories = [
   ['/events', '浏览中国历史纪事，按年代查阅事件经过、相关人物与出处。'],
   ['/eras', '按朝代浏览中国历史，查看各时期的年代范围、代表人物和事件。'],
   ['/collections', '按历史人物群像阅读专题，了解同一时代、学派或事件中的人物。'],
+  ['/places', '按历史重镇、都城与古战场浏览中国历史事件与人物脉络。'],
+  ['/concepts', '按政治、经济赋役、选官科举、军事与思想脉络浏览中国历史制度与概念。'],
+  ['/paths', '带着历史问题进入正史，以四步导读串联人物、事件、年份与对比台。'],
+  ['/year', '按公元年份或年号切片浏览中国历史：同屏查看当年政权年号、历史事件与在世人物。'],
+  ['/compare', '自由对比多位中国历史人物：并排查看生命区间重叠、同龄对照、共同事件与显式关系路径。'],
+  ['/study', '查看本机保存的历史收藏、自定义人物对比组合与探索足迹，并支持 JSON 备份导入与导出。'],
 ];
 
-// 编辑可在这里调整首批收录名单，正文和详情摘要随内容数据更新。
-const details = ['/people/li-bai', '/events/anshi-zhiluan', '/eras/tang', '/collections/rujia-chuancheng'];
+const collections = JSON.parse(await readFile(new URL('data/collections.json', dist), 'utf8'));
+const pathsPayload = JSON.parse(await readFile(new URL('data/paths.json', dist), 'utf8'));
+const paths = Array.isArray(pathsPayload.paths) ? pathsPayload.paths : [];
+const details = [
+  ...new Set([
+    '/people/li-bai',
+    '/events/anshi-zhiluan',
+    '/eras/tang',
+    '/places/changan',
+    '/places/luoyang',
+    '/places/kaifeng',
+    '/concepts/qingmiao-yifa',
+    '/concepts/keju-zhi',
+    ...paths.map(({ id }) => `/paths/${id}`),
+    ...collections.map(({ id }) => `/collections/${id}`),
+  ]),
+];
 
 const detailMetadata = new Map([
   [
@@ -62,6 +83,27 @@ const detailMetadata = new Map([
     async (id) => {
       const collection = await loadCollection(id);
       return { heading: collection.name, description: collection.summary };
+    },
+  ],
+  [
+    'places',
+    async (id) => {
+      const place = await loadPlace(id);
+      return { heading: place.name, description: place.summary };
+    },
+  ],
+  [
+    'concepts',
+    async (id) => {
+      const concept = await loadConcept(id);
+      return { heading: concept.name, description: concept.summary };
+    },
+  ],
+  [
+    'paths',
+    async (id) => {
+      const path = await loadPath(id);
+      return { heading: path.title, description: path.summary };
     },
   ],
 ]);
@@ -141,4 +183,4 @@ const sitemap = [
   '',
 ].join('\n');
 await writeFile(new URL('sitemap.xml', dist), sitemap);
-console.log(`预渲染 ${locations.length} 个索引页面及年表、搜索，已生成 sitemap.xml。`);
+console.log(`预渲染 ${directories.length} 个索引页、${details.length} 个详情页及年表、搜索，已生成 sitemap.xml。`);

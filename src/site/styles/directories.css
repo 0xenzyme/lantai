@@ -552,3 +552,21 @@
     transition: none;
   }
 }
+
+.lt-list-type {
+  padding: 1px 7px;
+  border: 1px solid var(--lt-border);
+  border-radius: 4px;
+  color: var(--lt-ink-secondary);
+  font-size: 0.8125rem;
+}
+.lt-collection-card-meta .lt-collection-count {
+  margin-inline-start: auto;
+}
+.lt-directory-page .lt-collection-chips + .lt-collection-chips {
+  gap: 6px;
+  margin-top: -12px;
+}
+.lt-directory-page .lt-collection-chips + .lt-collection-chips a {
+  padding-inline: 12px;
+}

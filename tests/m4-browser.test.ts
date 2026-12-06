@@ -137,7 +137,7 @@ test('M4 Chrome 内容发现、返回、四档视口、异常与年表回归', {
 
   await page.goto(`${origin}/people?dynasty=zhanguo&sort=birth&view=grid`);
   await ready(page, '.lt-person-card');
-  assert.match(await page.locator('.lt-directory-toolbar').innerText(), /159 条结果/);
+  assert.match(await page.locator('.lt-directory-toolbar').innerText(), /160 条结果/);
   await page.locator('.lt-person-card h3 a[data-entity-kind="person"]').first().click();
   await ready(page, '.lt-person-page');
   await page.goto(`${origin}/people?dynasty=tang&category=poetry&view=grid`);
@@ -211,7 +211,7 @@ test('M4 Chrome 内容发现、返回、四档视口、异常与年表回归', {
   await page.goto(`${origin}/collections/rujia-chuancheng?tab=timeline`);
   await ready(page, '.lt-member-timeline');
   assert.match(page.url(), /tab=timeline/);
-  await page.goto(`${origin}/eras/tang?tab=collections`);
+  await page.goto(`${origin}/eras/xia?tab=collections`);
   await ready(page, '.lt-era-page');
   assert.doesNotMatch(page.url(), /tab=collections/);
 
@@ -219,13 +219,13 @@ test('M4 Chrome 内容发现、返回、四档视口、异常与年表回归', {
   await ready(page, '.lt-home');
   await page.locator('.lt-main-nav a[href="/collections"]').click();
   await ready(page, '.lt-collection-card');
-  await page.locator('.lt-collection-card .lt-card-primary').click();
+  await page.locator('.lt-collection-card .lt-card-primary').first().click();
   await ready(page, '.lt-collection-page');
   const collectionScroll = await page.evaluate(() => history.state.lantaiSource.scrollY);
   await page.goBack();
   await ready(page, '.lt-collection-card');
   await page.waitForFunction((scroll) => scrollY === scroll, collectionScroll);
-  await page.locator('.lt-collection-card .lt-card-primary').click();
+  await page.locator('.lt-collection-card .lt-card-primary').first().click();
   await ready(page, '.lt-collection-page');
   await page.locator('.lt-era-tabs a[href*="tab=members"]').click();
   await ready(page, '.lt-collection-member-list');

@@ -1,0 +1,79 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://history-timeline.local/schema/path.schema.json",
+  "title": "ReadingPath",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "status", "title", "question", "summary", "readingMinutes", "steps", "sources"],
+  "properties": {
+    "id": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" },
+    "status": { "enum": ["draft", "published"] },
+    "title": { "type": "string", "minLength": 1 },
+    "question": { "type": "string", "minLength": 1 },
+    "summary": { "type": "string", "minLength": 1 },
+    "body": { "type": "string", "minLength": 1 },
+    "tags": { "type": "array", "minItems": 1, "items": { "type": "string", "minLength": 1 } },
+    "featuredOrder": { "type": "integer" },
+    "readingMinutes": { "type": "integer" },
+    "steps": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["order", "title", "summary", "target"],
+        "properties": {
+          "order": { "type": "integer" },
+          "title": { "type": "string", "minLength": 1 },
+          "summary": { "type": "string", "minLength": 1 },
+          "quote": { "type": "string", "minLength": 1 },
+          "quoteSource": { "type": "string", "minLength": 1 },
+          "target": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["kind", "label"],
+            "properties": {
+              "kind": { "enum": ["person", "event", "year", "place", "concept", "collection", "compare"] },
+              "id": { "type": "string", "minLength": 1 },
+              "year": { "type": "integer" },
+              "people": { "type": "array", "minItems": 2, "items": { "type": "string", "minLength": 1 } },
+              "label": { "type": "string", "minLength": 1 }
+            }
+          }
+        }
+      }
+    },
+    "next": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["label", "href"],
+        "properties": {
+          "label": { "type": "string", "minLength": 1 },
+          "href": { "type": "string", "minLength": 1 }
+        }
+      }
+    },
+    "sources": { "$ref": "#/$defs/sources" }
+  },
+  "$defs": {
+    "sources": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/source" }
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["work"],
+      "properties": {
+        "work": { "type": "string", "minLength": 1 },
+        "part": { "type": "string", "minLength": 1 },
+        "note": { "type": "string", "minLength": 1 },
+        "kind": { "enum": ["classic", "modern", "database"] }
+      }
+    }
+  }
+}

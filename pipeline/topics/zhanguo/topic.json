@@ -686,6 +686,10 @@
     {
       "id": "zhuang-zhou",
       "lane": "scholar"
+    },
+    {
+      "id": "zi-si",
+      "lane": "scholar"
     }
   ],
   "relationTypes": [
@@ -3028,6 +3032,12 @@
       "target": "wu-qi",
       "type": "peer",
       "note": "魏文侯问吴起为人，李克评其用兵，文侯以为将"
+    },
+    {
+      "source": "zi-si",
+      "target": "meng-zi",
+      "type": "mentor",
+      "note": "《史记》作受业子思门人；《通鉴》作师子思"
     }
   ],
   "events": [
@@ -3361,6 +3371,16 @@
         "ying-zheng"
       ],
       "desc": "项燕立昌平君为荆王，反秦于淮南；王翦蒙武大破之，昌平君死、项燕自杀，楚亡。一人在轴上同时接住秦相与楚末王两条线。"
+    },
+    {
+      "id": "xun-jixia",
+      "name": "荀子三为稷下祭酒",
+      "kind": "point",
+      "year": -264,
+      "people": [
+        "xun-zi"
+      ],
+      "desc": "齐襄王时荀子在稷下学宫最为老师，三为祭酒，儒法思想在此交汇。"
     }
   ],
   "views": [

@@ -61,9 +61,23 @@ export function eventDates(event: EventRecord): string {
   return formatEventRange(event);
 }
 
-export function accuracyNote(_accuracy: Accuracy | undefined, note: string | undefined, label = '查看'): string {
-  if (!note) return '';
-  return `<details class="lt-year-note"><summary>${escapeHtml(label)}年份说明</summary><p>${escapeHtml(note)}</p></details>`;
+export type CredibilityTier = 'exact' | 'approx' | 'disputed' | 'folklore';
+
+export const CREDIBILITY_LABELS: Record<CredibilityTier, string> = {
+  exact: '正史直载',
+  approx: '考证推算',
+  disputed: '异说并存',
+  folklore: '演义传说',
+};
+
+export function credibilityBadge(tier: CredibilityTier, customLabel?: string): string {
+  return `<span class="lt-credibility-badge" data-credibility="${escapeHtml(tier)}">${escapeHtml(customLabel || CREDIBILITY_LABELS[tier])}</span>`;
+}
+
+export function accuracyNote(accuracy: Accuracy | undefined, note: string | undefined, label = '查看'): string {
+  const badge = accuracy === 'approx' || accuracy === 'disputed' ? credibilityBadge(accuracy) : '';
+  if (!note) return badge;
+  return `<details class="lt-year-note"><summary>${escapeHtml(label)}年份说明${badge}</summary><p>${escapeHtml(note)}</p></details>`;
 }
 
 export function eventType(event: EventRecord): string {
@@ -117,6 +131,19 @@ export function collectionFeature(collection: CollectionSummary, options: Collec
 
 export function personCard(person: Person): string {
   return `<article class="lt-related-card">${entityLink('person', person.id, person.display || person.name, 'lt-related-name')}<span class="lt-data">${lifeDates(person)}</span>${person.title ? `<p>${escapeHtml(person.title)}</p>` : ''}</article>`;
+}
+
+export interface StudyBookmarkButtonOptions {
+  kind: 'person' | 'event' | 'collection' | 'place' | 'concept' | 'path';
+  id: string;
+  title: string;
+  href: string;
+  subtitle?: string;
+}
+
+export function studyBookmarkButton(options: StudyBookmarkButtonOptions): string {
+  const subtitleAttr = options.subtitle ? ` data-bookmark-subtitle="${escapeHtml(options.subtitle)}"` : '';
+  return `<button type="button" class="lt-button lt-button-secondary lt-study-bookmark-btn" data-study-bookmark data-bookmark-kind="${escapeHtml(options.kind)}" data-bookmark-id="${escapeHtml(options.id)}" data-bookmark-title="${escapeHtml(options.title)}" data-bookmark-href="${escapeHtml(options.href)}"${subtitleAttr} aria-pressed="false">收藏到书房</button>`;
 }
 
 export function pageError(kind: 'person' | 'event', id: string, notFound: boolean): string {
