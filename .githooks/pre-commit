@@ -1,4 +1,9 @@
 #!/bin/sh
-# 提交前只校验已纳入格式化的代码；不修改工作区。
+# 提交前校验格式化；若暂存区涉及 content/ 或 pipeline/，同步校验索引与内容格式。不修改工作区。
 set -e
 npm run format:check
+if git diff --cached --name-only | grep -Eq '^(content/|pipeline/)'; then
+  npm run people:check
+  npm run events:check
+  npm run collections:check
+fi
