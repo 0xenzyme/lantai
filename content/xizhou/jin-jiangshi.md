@@ -9,9 +9,8 @@ polity:
 categories:
   - consort
 birthAccuracy: unknown
-death: -802
-deathAccuracy: disputed
-deathNote: 《晋世家》与《十二诸侯年表》将千亩生子系于穆侯十年（前802）；《春秋左传正义》疏将此战比附《周本纪》宣王三十九年（前789）。两种系年未能合一，暂以前802年作有异说的生子活动锚点，非卒年。
+deathAccuracy: unknown
+deathNote: 《晋世家》《十二诸侯年表》《春秋左传正义》等未记姜氏卒年；前802／前789年是成师出生及千亩之战的争议系年，不是姜氏卒年。
 title: 晋穆侯夫人
 tags:
   - 晋
