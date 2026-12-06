@@ -67,11 +67,13 @@ test('五代字数体检单列九篇史料不足的传记，不将其列为待�
   assert.equal(report.people?.find((item) => item.id === 'yang-ningshi')?.biographyLength?.minimum, 500);
   const tangLimited = auditPeople(data, 'tang').biographyLength.sourceLimited;
   assert.deepEqual(
-    tangLimited.map(({ id }) => id),
-    ['wang-huian'],
-    '唐代仅惠安皇后王氏登记史料不足',
+    tangLimited.map(({ id }) => id).sort(),
+    ['hui-neng', 'wang-huian'],
+    '唐代经原典回查确认的史料不足人物应单列，不列入待补',
   );
-  assert.ok(tangLimited[0].reason.includes('惠安皇后'));
+  const huiNeng = tangLimited.find(({ id }) => id === 'hui-neng');
+  assert.ok(huiNeng?.reason.includes('旧唐书》卷191'));
+  assert.ok(tangLimited.some(({ id, reason }) => id === 'wang-huian' && reason.includes('惠安皇后')));
 });
 
 test('经历智能联想工具能正确识别李世民已挂载的核心历史事件', () => {

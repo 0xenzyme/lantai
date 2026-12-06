@@ -27,7 +27,7 @@ export interface Palette {
 type ColorToken = Exclude<keyof Palette, 'eventAlpha' | 'eventAlphaDim'>;
 
 /** token → styles.css 里的变量名。加 token 必须在 styles.css 的 body.skin-voyage 里补变量。 */
-const PALETTE_VARS: Record<ColorToken, string> = {
+export const PALETTE_VARS: Record<ColorToken, string> = {
   paper: '--bg',
   ink: '--ink',
   ink2: '--ink-2',

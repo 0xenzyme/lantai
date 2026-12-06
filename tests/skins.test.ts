@@ -1,7 +1,12 @@
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { dirname, join } from 'node:path';
 import test from 'node:test';
+import { fileURLToPath } from 'node:url';
 
-import { invalidatePalette, paletteFor } from '../src/app/skins';
+import { PALETTE_VARS, invalidatePalette, paletteFor } from '../src/app/skins';
+
+const repoRoot = join(dirname(fileURLToPath(import.meta.url)), '..');
 
 interface GlobalStubs {
   document?: unknown;
@@ -55,5 +60,22 @@ test('变量齐全时 paletteFor 读回全部 token 并带上事件透明度', (
   } finally {
     clearDom();
     invalidatePalette();
+  }
+});
+
+test('src/styles.css 保持单皮肤 body.skin-voyage 且定义 PALETTE_VARS 全部变量', () => {
+  const css = readFileSync(join(repoRoot, 'src', 'styles.css'), 'utf8');
+  const skinSelectors = [...new Set([...css.matchAll(/body\.skin-[a-z0-9-]+/g)].map((match) => match[0]))];
+  assert.deepEqual(skinSelectors, ['body.skin-voyage'], '站内只允许单一皮肤 body.skin-voyage');
+
+  const blockMatch = css.match(/body\.skin-voyage\s*\{([^}]*)\}/s);
+  assert.ok(blockMatch, 'src/styles.css 必须包含 body.skin-voyage 色板定义');
+  const bodyBlock = blockMatch[1]!;
+  for (const [token, varName] of Object.entries(PALETTE_VARS)) {
+    assert.match(
+      bodyBlock,
+      new RegExp(`${varName}\\s*:\\s*[^;\\s][^;]*;`),
+      `body.skin-voyage 缺少 ${token} 对应的变量 ${varName}`,
+    );
   }
 });
