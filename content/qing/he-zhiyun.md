@@ -7,7 +7,8 @@ gender: male
 polity:
   - qing
 birth: 1775
-birthAccuracy: exact
+birthAccuracy: approx
+birthNote: 清史稿卷482载道光元年（1821）卒、年四十七；依虚岁由卒年逆推，约生于1775，非原文直载。raw/清/清史稿/卷482.md:81
 death: 1821
 deathAccuracy: exact
 title: 嘉庆朝汉学家
