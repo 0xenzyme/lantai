@@ -84,6 +84,8 @@ function vocabSet(items: { id: string }[]): Set<string> {
 
 const CANDIDATE_ID = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const CANDIDATE_KEYS = new Set(['id', 'name', 'display', 'seat', 'status', 'anchor', 'reason', 'sources']);
+export const TOPIC_OVERLAY_KEYS = new Set(['id', 'lane', 'display', 'title', 'bio', 'tags', 'order']);
+export const LEGACY_REGISTRY_PEOPLE_ALLOWLIST = new Set(['kuai-zhong']);
 
 export function profileOf(person: RegistryPerson): 'brief' | 'full' {
   if (person.profile) return person.profile;
@@ -1218,6 +1220,13 @@ export function lintPipeline(data: PipelineData, compiled: Topic[], catalog?: Ca
 
   for (const person of data.people.values()) {
     const path = data.personPaths.get(person.id) ?? `pipeline/registry/people/${person.id}.json`;
+    if (path.startsWith('pipeline/registry/people/') && !LEGACY_REGISTRY_PEOPLE_ALLOWLIST.has(person.id)) {
+      messages.push({
+        level: 'error',
+        path,
+        message: `禁止在 pipeline/registry/people/ 新增遗留 JSON；请建档至 content/<topic>/${person.id}.md`,
+      });
+    }
     messages.push(...lintRegistryPerson(person, categoryIds, polityIds, path));
     for (const experience of person.experiences ?? []) {
       if (!experience.event) continue;
@@ -1295,6 +1304,15 @@ export function lintPipeline(data: PipelineData, compiled: Topic[], catalog?: Ca
 
     const overlayIds = new Set<string>();
     for (const overlay of draft.people) {
+      for (const key of Object.keys(overlay)) {
+        if (!TOPIC_OVERLAY_KEYS.has(key)) {
+          messages.push({
+            level: 'error',
+            path,
+            message: `人物 ${overlay.id} 的专题 overlay 不允许覆盖字段 ${key}（仅允许 ${[...TOPIC_OVERLAY_KEYS].join('/')}）`,
+          });
+        }
+      }
       if (overlayIds.has(overlay.id)) {
         messages.push({ level: 'error', path, message: `人物重复收录：${overlay.id}` });
       }
