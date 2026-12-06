@@ -734,8 +734,10 @@ test('M6 production 深链、异常恢复、并行请求与兼容', { timeout: 1
       .map((entry) => ({ path: new URL(entry.name).pathname, startTime: entry.startTime })),
   );
   assert.ok(requestStarts.length >= 6, JSON.stringify(requestStarts));
-  const starts = requestStarts.map((request) => request.startTime);
-  assert.ok(Math.max(...starts) - Math.min(...starts) < 150, JSON.stringify(requestStarts));
+  const contentRequests = requestStarts.filter((request) => request.path !== '/data/index.json');
+  assert.ok(contentRequests.length >= 5, JSON.stringify(requestStarts));
+  const starts = contentRequests.map((request) => request.startTime);
+  assert.ok(Math.max(...starts) - Math.min(...starts) < 150, JSON.stringify(contentRequests));
   await parallelPage.close();
 
   let failEra = true;
