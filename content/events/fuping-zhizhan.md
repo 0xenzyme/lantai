@@ -17,6 +17,7 @@ belligerents:
   - jin-chao
 people:
   - zhang-jun
+  - wanyan-loushi
 result: 宋五路兵败于富平，陕西大震，关陇随后尽陷，金以陕西地与伪齐。
 aliases:
   - 富平之败

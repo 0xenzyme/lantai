@@ -15,6 +15,8 @@ birthNote: 本传仅载卒时享年四十八，未明载生年纪年；据洪武
 death: 1392
 deathAccuracy: exact
 deathNote: 本传明载洪武二十五年六月感疾卒于镇，享年四十八；功臣世表系于六月丁卯，追封黔宁王，谥昭靖。
+activePlaces:
+  - kunming
 title: 黔宁王，世镇云南
 tags:
   - 明

@@ -19,6 +19,7 @@ activePlaces:
   - jiujiang
   - xiangyang
   - hangzhou
+  - jiangxia
 title: 武穆，精忠报国抗金名将
 tags:
   - 宋

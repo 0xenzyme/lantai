@@ -431,6 +431,10 @@ function matchesPlaceTerm(text: string, term: string): boolean {
   if (trimmed === '大理') return /大理(?!(?:寺|少卿|评事|卿|正))/.test(text);
   if (trimmed === '大同') return /大同(?!(?:江|世界))/.test(text);
   if (trimmed === '西安') return /西安(?!定)/.test(text);
+  if (trimmed === '天津') return /(?<!洛阳)天津(?!桥)/.test(text);
+  if (trimmed === '兴庆') return /兴庆(?!宫)/.test(text);
+  if (trimmed === '长平') return /长平(?!公主|侯)/.test(text);
+  if (trimmed === '会宁') return /(?<!甘肃)会宁/.test(text);
   return text.includes(trimmed);
 }
 

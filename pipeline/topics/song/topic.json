@@ -1733,6 +1733,98 @@
     {
       "id": "lv-huiqing",
       "lane": "chancellor"
+    },
+    {
+      "id": "han-derang",
+      "lane": "rival"
+    },
+    {
+      "id": "yelv-xiezhen",
+      "lane": "rival"
+    },
+    {
+      "id": "xiao-paiya",
+      "lane": "rival"
+    },
+    {
+      "id": "liu-liufu",
+      "lane": "rival"
+    },
+    {
+      "id": "yelv-renxian",
+      "lane": "rival"
+    },
+    {
+      "id": "yelv-yixin",
+      "lane": "rival"
+    },
+    {
+      "id": "xiao-fengxian",
+      "lane": "rival"
+    },
+    {
+      "id": "wanyan-sagai",
+      "lane": "rival"
+    },
+    {
+      "id": "wanyan-xieye",
+      "lane": "rival"
+    },
+    {
+      "id": "wanyan-xiyin",
+      "lane": "rival"
+    },
+    {
+      "id": "wanyan-loushi",
+      "lane": "rival"
+    },
+    {
+      "id": "heshilie-liangbi",
+      "lane": "rival"
+    },
+    {
+      "id": "tudan-kening",
+      "lane": "rival"
+    },
+    {
+      "id": "pusan-zhongyi",
+      "lane": "rival"
+    },
+    {
+      "id": "wanyan-heda",
+      "lane": "rival"
+    },
+    {
+      "id": "yila-pua",
+      "lane": "rival"
+    },
+    {
+      "id": "wanyan-chenheshang",
+      "lane": "rival"
+    },
+    {
+      "id": "li-chunyou",
+      "lane": "rival"
+    },
+    {
+      "id": "li-anquan",
+      "lane": "rival"
+    },
+    {
+      "id": "li-dewang",
+      "lane": "rival"
+    },
+    {
+      "id": "yeli-renrong",
+      "lane": "rival"
+    },
+    {
+      "id": "mocang-epang",
+      "lane": "rival"
+    },
+    {
+      "id": "ren-dejing",
+      "lane": "rival"
     }
   ],
   "relationTypes": [
@@ -9133,6 +9225,54 @@
       "target": "li-jie",
       "type": "peer",
       "note": "蔡京请建外学，诏下诫营建辟雍"
+    },
+    {
+      "source": "xiao-chuo",
+      "target": "han-derang",
+      "type": "ruler-subject",
+      "note": "辅佐萧绰主政并总宿卫，赐姓耶律、名隆运"
+    },
+    {
+      "source": "xiao-chuo",
+      "target": "yelv-xiezhen",
+      "type": "ruler-subject",
+      "note": "统和中任北院枢密使，与韩德让共辅萧绰参决大政并屡领兵事"
+    },
+    {
+      "source": "wanyan-sagai",
+      "target": "wanyan-aguda",
+      "type": "kin",
+      "note": "从父弟兄，力赞阿骨打举兵建金"
+    },
+    {
+      "source": "wanyan-xieye",
+      "target": "wanyan-aguda",
+      "type": "kin",
+      "note": "太祖同母弟，任谙班勃极烈协助立国与灭辽"
+    },
+    {
+      "source": "wanyan-aguda",
+      "target": "wanyan-xiyin",
+      "type": "ruler-subject",
+      "note": "金初重臣，创制女真大字并参预建国军谋"
+    },
+    {
+      "source": "wanyan-heda",
+      "target": "yila-pua",
+      "type": "peer",
+      "note": "三峰山之战并肩统率金军主力抗蒙"
+    },
+    {
+      "source": "li-renxiao",
+      "target": "ren-dejing",
+      "type": "rival",
+      "note": "任得敬久专西夏国政图谋分国，终被夏仁宗伏诛"
+    },
+    {
+      "source": "mocang-epang",
+      "target": "li-liangzuo",
+      "type": "rival",
+      "note": "专权摄政并于屈野河侵耕，后被夏毅宗诛杀亲政"
     }
   ],
   "events": [

@@ -10,8 +10,8 @@
   ],
   "summary": "从洪武建国到崇祯自缢，明朝历公元 1368—1644 年；废丞相、靖难之役、土木之变与晚明的内忧外患构成政治主线。",
   "group": "ming-qing",
-  "personCount": 259,
-  "eventCount": 39,
+  "personCount": 261,
+  "eventCount": 43,
   "body": "本页按现有收录组织明代阅读。人物来自明代专题的编辑选取，帝系、开国功臣与士大夫并见；事件按朝代区间与显式推荐确定，甲申之变以后归入清朝。",
   "capitals": [
     {
@@ -505,16 +505,46 @@
     }
   ],
   "collections": [
+    "donglin-renwu",
     "gudai-kexuejia",
+    "gudai-nongxuejia",
+    "gudai-tianwen-shuxue",
     "haishang-yuanhang",
     "jiangnan-sida-caizi",
     "kai-guo-huang-di",
+    "lidai-mingyi",
+    "lidai-zhishui",
     "mingdai-kangwo-mingjiang",
     "mingdai-neige-shoufu",
     "modai-huangdi",
     "songming-lixue"
   ],
   "collectionRecords": [
+    {
+      "contractVersion": 1,
+      "id": "donglin-renwu",
+      "name": "东林党人物",
+      "category": "politics",
+      "summary": "在无锡，东林原是顾宪成、高攀龙讲学的书院。到天启朝，不肯依附魏忠贤的人也被列作东林党人。周顺昌受劾的缘由之一，是给押解途中的朋友送行，还当面订了一门亲。",
+      "featuredOrder": 54,
+      "listType": "curated",
+      "dynasties": [
+        "ming"
+      ],
+      "memberSearchTerms": [
+        "顾宪成",
+        "高攀龙",
+        "杨涟",
+        "文孺",
+        "大洪",
+        "左光斗",
+        "遗直",
+        "周顺昌",
+        "景文"
+      ],
+      "memberCount": 5,
+      "featuredMembers": []
+    },
     {
       "contractVersion": 1,
       "id": "gudai-kexuejia",
@@ -541,6 +571,61 @@
         "徐光启"
       ],
       "memberCount": 5,
+      "featuredMembers": []
+    },
+    {
+      "contractVersion": 1,
+      "id": "gudai-nongxuejia",
+      "name": "古代农学家",
+      "category": "thought",
+      "summary": "王祯怕外地人没见过耧车，光看名字造不出来，便画图说明种子怎样从耧斗落进土里。在另外两部农书中，种桑和护田的办法甚至走出了书页，成了地方官递给朝廷的建议。",
+      "featuredOrder": 61,
+      "listType": "curated",
+      "dynasties": [
+        "northern-southern",
+        "yuan",
+        "ming"
+      ],
+      "memberSearchTerms": [
+        "贾思勰",
+        "王祯",
+        "徐光启"
+      ],
+      "memberCount": 3,
+      "featuredMembers": []
+    },
+    {
+      "contractVersion": 1,
+      "id": "gudai-tianwen-shuxue",
+      "name": "古代天文历算家",
+      "category": "thought",
+      "summary": "元代修历，郭守敬先问测天的仪器准不准。到了明清，同一部《授时历》又有两种读法：徐光启从一次日食失算看出历法该修了，梅文鼎却从历经里读出值得逐条补注的算法。",
+      "featuredOrder": 62,
+      "listType": "curated",
+      "dynasties": [
+        "northern-southern",
+        "tang",
+        "song",
+        "yuan",
+        "ming",
+        "qing"
+      ],
+      "memberSearchTerms": [
+        "祖冲之",
+        "祖文远",
+        "张遂",
+        "一行",
+        "僧一行",
+        "沈括",
+        "沈存中",
+        "郭守敬",
+        "徐光启",
+        "梅文鼎",
+        "李善兰",
+        "壬叔",
+        "秋纫"
+      ],
+      "memberCount": 7,
       "featuredMembers": []
     },
     {
@@ -915,6 +1000,71 @@
           "lane": ""
         }
       ]
+    },
+    {
+      "contractVersion": 1,
+      "id": "lidai-mingyi",
+      "name": "历代名医",
+      "category": "thought",
+      "summary": "虢太子醒来，人们说扁鹊能使死人复生，扁鹊却说太子原本未死。到了李时珍手里，要辨清的换成了药名：两种药合占一条，一种药又分列几处，读者该信哪一条？",
+      "featuredOrder": 60,
+      "listType": "curated",
+      "dynasties": [
+        "warring-states",
+        "eastern-han",
+        "western-jin",
+        "eastern-jin",
+        "tang",
+        "ming"
+      ],
+      "memberSearchTerms": [
+        "秦越人",
+        "扁鹊",
+        "华佗",
+        "华元化",
+        "皇甫谧",
+        "葛洪",
+        "葛稚川",
+        "抱朴子",
+        "孙思邈",
+        "孙真人",
+        "药王",
+        "李时珍",
+        "东璧"
+      ],
+      "memberCount": 6,
+      "featuredMembers": []
+    },
+    {
+      "contractVersion": 1,
+      "id": "lidai-zhishui",
+      "name": "历代治水名臣",
+      "category": "politics",
+      "summary": "徐州洪水围城，苏轼请守军从戏马台起筑堤；到了黄河决口，贾鲁要让水回到旧河床，潘季驯却要借淮水冲沙。即使都在筑堤，想让水往哪里走，也得看眼前的河势。",
+      "featuredOrder": 55,
+      "listType": "curated",
+      "dynasties": [
+        "warring-states",
+        "song",
+        "yuan",
+        "ming",
+        "qing"
+      ],
+      "memberSearchTerms": [
+        "李冰",
+        "苏轼",
+        "苏子瞻",
+        "苏东坡",
+        "东坡居士",
+        "苏文忠",
+        "郭守敬",
+        "贾鲁",
+        "潘季驯",
+        "时良",
+        "林则徐"
+      ],
+      "memberCount": 6,
+      "featuredMembers": []
     },
     {
       "contractVersion": 1,

@@ -11,7 +11,7 @@
   "summary": "从建国号大元到顺帝北走大漠，元朝历公元 1271—1368 年；行省制度、南北海运与中外交流并存，末期农民战争将其推回草原。",
   "group": "song-liao-jin-yuan",
   "personCount": 218,
-  "eventCount": 26,
+  "eventCount": 28,
   "body": "本页按现有收录组织元代阅读。人物来自元代专题的编辑选取，蒙元帝系、汉法文臣与色目官吏并见，铁木真按本站口径归属元；事件按朝代区间与显式推荐确定，建号以前的扩张归入大蒙古国。",
   "capitals": [
     {
@@ -483,7 +483,10 @@
   ],
   "collections": [
     "gudai-kexuejia",
-    "kai-guo-huang-di"
+    "gudai-nongxuejia",
+    "gudai-tianwen-shuxue",
+    "kai-guo-huang-di",
+    "lidai-zhishui"
   ],
   "collectionRecords": [
     {
@@ -512,6 +515,61 @@
         "徐光启"
       ],
       "memberCount": 5,
+      "featuredMembers": []
+    },
+    {
+      "contractVersion": 1,
+      "id": "gudai-nongxuejia",
+      "name": "古代农学家",
+      "category": "thought",
+      "summary": "王祯怕外地人没见过耧车，光看名字造不出来，便画图说明种子怎样从耧斗落进土里。在另外两部农书中，种桑和护田的办法甚至走出了书页，成了地方官递给朝廷的建议。",
+      "featuredOrder": 61,
+      "listType": "curated",
+      "dynasties": [
+        "northern-southern",
+        "yuan",
+        "ming"
+      ],
+      "memberSearchTerms": [
+        "贾思勰",
+        "王祯",
+        "徐光启"
+      ],
+      "memberCount": 3,
+      "featuredMembers": []
+    },
+    {
+      "contractVersion": 1,
+      "id": "gudai-tianwen-shuxue",
+      "name": "古代天文历算家",
+      "category": "thought",
+      "summary": "元代修历，郭守敬先问测天的仪器准不准。到了明清，同一部《授时历》又有两种读法：徐光启从一次日食失算看出历法该修了，梅文鼎却从历经里读出值得逐条补注的算法。",
+      "featuredOrder": 62,
+      "listType": "curated",
+      "dynasties": [
+        "northern-southern",
+        "tang",
+        "song",
+        "yuan",
+        "ming",
+        "qing"
+      ],
+      "memberSearchTerms": [
+        "祖冲之",
+        "祖文远",
+        "张遂",
+        "一行",
+        "僧一行",
+        "沈括",
+        "沈存中",
+        "郭守敬",
+        "徐光启",
+        "梅文鼎",
+        "李善兰",
+        "壬叔",
+        "秋纫"
+      ],
+      "memberCount": 7,
       "featuredMembers": []
     },
     {
@@ -734,6 +792,37 @@
           "lane": ""
         }
       ]
+    },
+    {
+      "contractVersion": 1,
+      "id": "lidai-zhishui",
+      "name": "历代治水名臣",
+      "category": "politics",
+      "summary": "徐州洪水围城，苏轼请守军从戏马台起筑堤；到了黄河决口，贾鲁要让水回到旧河床，潘季驯却要借淮水冲沙。即使都在筑堤，想让水往哪里走，也得看眼前的河势。",
+      "featuredOrder": 55,
+      "listType": "curated",
+      "dynasties": [
+        "warring-states",
+        "song",
+        "yuan",
+        "ming",
+        "qing"
+      ],
+      "memberSearchTerms": [
+        "李冰",
+        "苏轼",
+        "苏子瞻",
+        "苏东坡",
+        "东坡居士",
+        "苏文忠",
+        "郭守敬",
+        "贾鲁",
+        "潘季驯",
+        "时良",
+        "林则徐"
+      ],
+      "memberCount": 6,
+      "featuredMembers": []
     }
   ],
   "sources": [

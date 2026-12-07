@@ -14,7 +14,7 @@
     32.1878
   ],
   "summary": "长江与大运河交汇渡口京口，东晋北府兵驻地与南宋文天祥脱险北返之处。",
-  "eventCount": 7,
+  "eventCount": 8,
   "personCount": 46,
   "dynasties": [
     "eastern-han",
@@ -23,6 +23,7 @@
     "shiliuguo",
     "northern-southern",
     "sui",
+    "liao",
     "song",
     "xixia",
     "jin-chao",
@@ -208,7 +209,8 @@
       "placeIds": [
         "nanjing",
         "guangzhou",
-        "zhenjiang"
+        "zhenjiang",
+        "shaoxing"
       ],
       "polity": [
         "jin"
@@ -364,6 +366,47 @@
         {
           "work": "陈书",
           "part": "后主纪",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "mengxi-bitan",
+      "name": "沈括著《梦溪笔谈》",
+      "display": "梦溪笔谈",
+      "kind": "point",
+      "type": "cultural",
+      "catalogs": [
+        "history"
+      ],
+      "importance": 2,
+      "year": 1090,
+      "yearAccuracy": "approx",
+      "yearNote": "《宋史》记沈括元祐初徙秀州，后居润州八年，未系《笔谈》定稿之年；约1090年取其晚年居润时期。",
+      "placeIds": [
+        "zhenjiang"
+      ],
+      "polity": [
+        "song"
+      ],
+      "people": [
+        "shen-kuo"
+      ],
+      "dynasties": [
+        "liao",
+        "song",
+        "xixia"
+      ],
+      "desc": "沈括晚年居润州，将平日与宾客的谈论记为《笔谈》，其中多有朝廷掌故与前辈人物的行迹。书中也记物理，如凹面镜向日聚光、照物时影像随远近而正倒。",
+      "sources": [
+        {
+          "work": "宋史",
+          "part": "卷三百三十一·沈括传",
+          "kind": "classic"
+        },
+        {
+          "work": "清史稿",
+          "part": "卷五百七·畴人传",
           "kind": "classic"
         }
       ]
@@ -1503,6 +1546,7 @@
         "lane": ""
       },
       "roles": [
+        "event",
         "experience",
         "origin"
       ],
@@ -1980,7 +2024,8 @@
           "hangzhou",
           "zhenjiang",
           "fuzhou",
-          "yashan"
+          "yashan",
+          "jiangxia"
         ],
         "lane": ""
       },
@@ -2561,7 +2606,8 @@
             "hangzhou",
             "zhenjiang",
             "fuzhou",
-            "yashan"
+            "yashan",
+            "jiangxia"
           ],
           "lane": ""
         }
@@ -2600,14 +2646,19 @@
       "eventCount": 1
     },
     {
+      "eraId": "liao",
+      "eraName": "辽",
+      "eventCount": 1
+    },
+    {
       "eraId": "song",
       "eraName": "宋",
-      "eventCount": 1
+      "eventCount": 2
     },
     {
       "eraId": "xixia",
       "eraName": "西夏",
-      "eventCount": 1
+      "eventCount": 2
     },
     {
       "eraId": "jin-chao",

@@ -11,7 +11,7 @@
   "summary": "从入关定鼎到清帝逊位，清朝历公元 1644—1912 年；康雍乾盛世、近代危机与变法革命首尾相接，帝制在此终结。",
   "group": "ming-qing",
   "personCount": 282,
-  "eventCount": 56,
+  "eventCount": 63,
   "body": "本页按现有收录组织清代阅读。人物来自清代专题的编辑选取，帝后与满汉臣工并见；事件按朝代区间与显式推荐确定，清帝逊位以后归入民国，入关以前的后金史事按本站口径同属清。",
   "capitals": [
     {
@@ -494,14 +494,51 @@
     }
   ],
   "collections": [
+    "gudai-tianwen-shuxue",
     "kai-guo-huang-di",
     "kangyongqian-sanchao",
+    "lidai-zhishui",
     "linchao-taihou",
     "modai-huangdi",
     "taishanghuang",
+    "wanqing-yangwu",
     "wuxu-bianfa"
   ],
   "collectionRecords": [
+    {
+      "contractVersion": 1,
+      "id": "gudai-tianwen-shuxue",
+      "name": "古代天文历算家",
+      "category": "thought",
+      "summary": "元代修历，郭守敬先问测天的仪器准不准。到了明清，同一部《授时历》又有两种读法：徐光启从一次日食失算看出历法该修了，梅文鼎却从历经里读出值得逐条补注的算法。",
+      "featuredOrder": 62,
+      "listType": "curated",
+      "dynasties": [
+        "northern-southern",
+        "tang",
+        "song",
+        "yuan",
+        "ming",
+        "qing"
+      ],
+      "memberSearchTerms": [
+        "祖冲之",
+        "祖文远",
+        "张遂",
+        "一行",
+        "僧一行",
+        "沈括",
+        "沈存中",
+        "郭守敬",
+        "徐光启",
+        "梅文鼎",
+        "李善兰",
+        "壬叔",
+        "秋纫"
+      ],
+      "memberCount": 7,
+      "featuredMembers": []
+    },
     {
       "contractVersion": 1,
       "id": "kai-guo-huang-di",
@@ -750,6 +787,37 @@
     },
     {
       "contractVersion": 1,
+      "id": "lidai-zhishui",
+      "name": "历代治水名臣",
+      "category": "politics",
+      "summary": "徐州洪水围城，苏轼请守军从戏马台起筑堤；到了黄河决口，贾鲁要让水回到旧河床，潘季驯却要借淮水冲沙。即使都在筑堤，想让水往哪里走，也得看眼前的河势。",
+      "featuredOrder": 55,
+      "listType": "curated",
+      "dynasties": [
+        "warring-states",
+        "song",
+        "yuan",
+        "ming",
+        "qing"
+      ],
+      "memberSearchTerms": [
+        "李冰",
+        "苏轼",
+        "苏子瞻",
+        "苏东坡",
+        "东坡居士",
+        "苏文忠",
+        "郭守敬",
+        "贾鲁",
+        "潘季驯",
+        "时良",
+        "林则徐"
+      ],
+      "memberCount": 6,
+      "featuredMembers": []
+    },
+    {
+      "contractVersion": 1,
       "id": "linchao-taihou",
       "name": "临朝太后",
       "category": "politics",
@@ -868,6 +936,30 @@
         "清仁宗"
       ],
       "memberCount": 4,
+      "featuredMembers": []
+    },
+    {
+      "contractVersion": 1,
+      "id": "wanqing-yangwu",
+      "name": "晚清洋务重臣",
+      "category": "politics",
+      "summary": "福州马尾的船厂还没动工，倡办的左宗棠便要调走。他举荐沈葆桢接手。船坞建起来，厂旁还得办学堂：造得出船，也要有人会驾船。",
+      "featuredOrder": 53,
+      "listType": "curated",
+      "dynasties": [
+        "qing"
+      ],
+      "memberSearchTerms": [
+        "奕䜣",
+        "曾国藩",
+        "李鸿章",
+        "左宗棠",
+        "张之洞",
+        "沈葆桢",
+        "丁日昌",
+        "郭嵩焘"
+      ],
+      "memberCount": 8,
       "featuredMembers": []
     },
     {

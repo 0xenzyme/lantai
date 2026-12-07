@@ -137,7 +137,7 @@ test('M4 Chrome 内容发现、返回、四档视口、异常与年表回归', {
 
   await page.goto(`${origin}/people?dynasty=zhanguo&sort=birth&view=grid`);
   await ready(page, '.lt-person-card');
-  assert.match(await page.locator('.lt-directory-toolbar').innerText(), /161 条结果/);
+  assert.match(await page.locator('.lt-directory-toolbar').innerText(), /162 条结果/);
   await page.locator('.lt-person-card h3 a[data-entity-kind="person"]').first().click();
   await ready(page, '.lt-person-page');
   await page.goto(`${origin}/people?dynasty=tang&category=poetry&view=grid`);

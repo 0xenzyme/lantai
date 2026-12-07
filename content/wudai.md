@@ -122,3 +122,6 @@
 | [luo-yin](wudai/luo-yin.md) | 罗隐 | 罗隐 | full |
 | [sikong-tu](wudai/sikong-tu.md) | 司空图 | 司空图 | full |
 | [shulv-ping](wudai/shulv-ping.md) | 述律平 | 述律平 | full |
+| [han-yanhui](wudai/han-yanhui.md) | 韩延徽 | 韩延徽 | full |
+| [yelv-wuzhi](wudai/yelv-wuzhi.md) | 耶律屋质 | 耶律屋质 | full |
+| [xiao-siwen](wudai/xiao-siwen.md) | 萧思温 | 萧思温 | full |

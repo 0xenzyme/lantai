@@ -10,9 +10,8 @@ categories:
   - scholar
   - strategist
 birthAccuracy: unknown
-death: -371
-deathAccuracy: approx
-deathNote: 《史記·滑稽列傳》記齊威王八年淳于髡赴趙求救；《史記三家註·六國年表》前371年齊欄為威王八年。前371係由王年對表的個人活動約錨，不是卒年或壽數；齊威王系年另有異說，不作 exact。
+deathAccuracy: unknown
+deathNote: 《史記·滑稽列傳》記齊威王八年（《六國年表》對應前371）赴趙求救，系生平活動年而非卒年；史書未載生卒年或享年。
 title: 齐威王朝使臣、稷下辩士
 tags:
   - 齐国

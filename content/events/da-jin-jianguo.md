@@ -16,6 +16,7 @@ polity:
   - jin-chao
 people:
   - wanyan-aguda
+  - wanyan-sagai
 result: 完颜阿骨打称帝，国号大金，女真由部落联盟立为王朝
 causes:
   - chuhedian-zhizhan

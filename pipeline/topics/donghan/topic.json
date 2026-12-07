@@ -771,6 +771,10 @@
     {
       "id": "pi-tong",
       "lane": "general"
+    },
+    {
+      "id": "cai-wenji",
+      "lane": "scholar"
     }
   ],
   "relationTypes": [
@@ -5384,6 +5388,12 @@
       "target": "deng-zhi-121",
       "type": "rival",
       "note": "骘将五万兵讨羌屯汉阳，遣任尚战平襄败"
+    },
+    {
+      "source": "cai-yong",
+      "target": "cai-wenji",
+      "type": "kin",
+      "note": "父女；蔡邕曾以藏书授女，乱后蔡琰追忆缮录"
     }
   ],
   "events": [

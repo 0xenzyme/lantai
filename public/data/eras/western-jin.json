@@ -6,8 +6,8 @@
   "contractVersion": 1,
   "summary": "从司马炎代魏到愍帝出降，西晋历公元 265—316 年；太康短暂统一之后，八王之乱与永嘉之祸使王朝走向覆亡。",
   "group": "weijin-nanbei",
-  "personCount": 258,
-  "eventCount": 10,
+  "personCount": 260,
+  "eventCount": 11,
   "body": "本页按现有收录组织西晋阅读。人物来自两晋十六国专题的编辑选取，西晋帝系与佐命臣工在列；事件按朝代区间与显式推荐确定，衣冠南渡以后归入东晋与十六国。",
   "capitals": [
     {
@@ -518,10 +518,79 @@
     }
   ],
   "collections": [
+    "langya-wangshi",
+    "lidai-mingyi",
     "lidai-shijia",
     "zhulin-qixian"
   ],
   "collectionRecords": [
+    {
+      "contractVersion": 1,
+      "id": "langya-wangshi",
+      "name": "琅琊王氏",
+      "category": "era",
+      "summary": "王敦与王导曾一同辅佐司马睿。等王敦举兵，王导却要带子弟到朝廷待罪。两人同属一门，临事的选择却差点牵连全家。",
+      "featuredOrder": 58,
+      "listType": "curated",
+      "dynasties": [
+        "western-jin",
+        "eastern-jin",
+        "northern-southern"
+      ],
+      "memberSearchTerms": [
+        "王戎",
+        "王衍",
+        "王导",
+        "王茂弘",
+        "王敦",
+        "王处仲",
+        "王羲之",
+        "王逸少",
+        "王右军",
+        "王献之",
+        "子敬",
+        "大令",
+        "王俭",
+        "王仲宝",
+        "南昌文宪公"
+      ],
+      "memberCount": 7,
+      "featuredMembers": []
+    },
+    {
+      "contractVersion": 1,
+      "id": "lidai-mingyi",
+      "name": "历代名医",
+      "category": "thought",
+      "summary": "虢太子醒来，人们说扁鹊能使死人复生，扁鹊却说太子原本未死。到了李时珍手里，要辨清的换成了药名：两种药合占一条，一种药又分列几处，读者该信哪一条？",
+      "featuredOrder": 60,
+      "listType": "curated",
+      "dynasties": [
+        "warring-states",
+        "eastern-han",
+        "western-jin",
+        "eastern-jin",
+        "tang",
+        "ming"
+      ],
+      "memberSearchTerms": [
+        "秦越人",
+        "扁鹊",
+        "华佗",
+        "华元化",
+        "皇甫谧",
+        "葛洪",
+        "葛稚川",
+        "抱朴子",
+        "孙思邈",
+        "孙真人",
+        "药王",
+        "李时珍",
+        "东璧"
+      ],
+      "memberCount": 6,
+      "featuredMembers": []
+    },
     {
       "contractVersion": 1,
       "id": "lidai-shijia",

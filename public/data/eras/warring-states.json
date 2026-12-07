@@ -9,8 +9,8 @@
   ],
   "summary": "从三家分晋到秦并六国，战国约当公元前 475—前 221 年；变法、兼并战争与诸子争鸣重塑天下，最终走向秦的统一。",
   "group": "pre-qin",
-  "personCount": 161,
-  "eventCount": 64,
+  "personCount": 162,
+  "eventCount": 65,
   "body": "本页按现有收录组织战国阅读。人物来自战国专题，变法君臣、名将纵横家与诸子并见；事件按朝代区间与显式推荐确定，秦统一以后归入秦朝。",
   "founderRecords": [],
   "topics": [
@@ -265,6 +265,9 @@
       "yearNote": "史记·魏世家系惠王三十年、通鉴系显王二十八年,皆为前341(本地已核两处);古本竹书纪年佚文(史记索隐引)作『惠成王二十七年十二月,齐田肦败梁马陵』,另引作二十八年——因古当年首/魏惠王改元换算,主前342年说(钱穆系年框架、知乎《魏惠王纪年》等)与前341年说(杨宽战国史:前342魏攻韩南梁之难起、前341马陵决战)并存。取决战年-341,标 disputed。",
       "place": "马陵",
       "placeNow": "山东莘县西南(一说山东郯城马陵山,存疑)",
+      "placeIds": [
+        "maling"
+      ],
       "belligerents": [
         "qi",
         "wei-zhanguo"
@@ -322,6 +325,9 @@
       "yearNote": "《史記·白起王翦列傳》昭王四十七年（前260）四月王齕攻趙、秦陰使武安君白起為上將軍，大破趙軍；《史記·秦本紀》四十七年「大破趙於長平，四十餘萬盡殺之」；《資治通鑑》卷5赧王五十五年（前260）同。《呂氏春秋·卷18》「秦雖大勝於長平，三年然後決」——自前262上黨降趙起對峙約三年，主錨取決戰之年。",
       "place": "長平",
       "placeNow": "山西省晋城市高平市西北（长平之战遗址）",
+      "placeIds": [
+        "changping"
+      ],
       "belligerents": [
         "qin",
         "zhao"
@@ -448,6 +454,8 @@
     }
   ],
   "collections": [
+    "lidai-mingyi",
+    "lidai-zhishui",
     "rujia-chuancheng",
     "zhanguo-bianfajia",
     "zhanguo-sida-mingjiang",
@@ -455,6 +463,71 @@
     "zhuzi-baijia"
   ],
   "collectionRecords": [
+    {
+      "contractVersion": 1,
+      "id": "lidai-mingyi",
+      "name": "历代名医",
+      "category": "thought",
+      "summary": "虢太子醒来，人们说扁鹊能使死人复生，扁鹊却说太子原本未死。到了李时珍手里，要辨清的换成了药名：两种药合占一条，一种药又分列几处，读者该信哪一条？",
+      "featuredOrder": 60,
+      "listType": "curated",
+      "dynasties": [
+        "warring-states",
+        "eastern-han",
+        "western-jin",
+        "eastern-jin",
+        "tang",
+        "ming"
+      ],
+      "memberSearchTerms": [
+        "秦越人",
+        "扁鹊",
+        "华佗",
+        "华元化",
+        "皇甫谧",
+        "葛洪",
+        "葛稚川",
+        "抱朴子",
+        "孙思邈",
+        "孙真人",
+        "药王",
+        "李时珍",
+        "东璧"
+      ],
+      "memberCount": 6,
+      "featuredMembers": []
+    },
+    {
+      "contractVersion": 1,
+      "id": "lidai-zhishui",
+      "name": "历代治水名臣",
+      "category": "politics",
+      "summary": "徐州洪水围城，苏轼请守军从戏马台起筑堤；到了黄河决口，贾鲁要让水回到旧河床，潘季驯却要借淮水冲沙。即使都在筑堤，想让水往哪里走，也得看眼前的河势。",
+      "featuredOrder": 55,
+      "listType": "curated",
+      "dynasties": [
+        "warring-states",
+        "song",
+        "yuan",
+        "ming",
+        "qing"
+      ],
+      "memberSearchTerms": [
+        "李冰",
+        "苏轼",
+        "苏子瞻",
+        "苏东坡",
+        "东坡居士",
+        "苏文忠",
+        "郭守敬",
+        "贾鲁",
+        "潘季驯",
+        "时良",
+        "林则徐"
+      ],
+      "memberCount": 6,
+      "featuredMembers": []
+    },
     {
       "contractVersion": 1,
       "id": "rujia-chuancheng",

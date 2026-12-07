@@ -181,6 +181,18 @@
       "topicIds": [
         "tang"
       ]
+    },
+    {
+      "source": "li-yuan",
+      "target": "ouyang-xun",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "高祖即位前已待询为宾客，即位后询累迁给事中"
+      ],
+      "topicIds": [
+        "tang"
+      ]
     }
   ],
   "events": [
@@ -199,6 +211,12 @@
     },
     {
       "id": "xuanwu-zhibian",
+      "roles": [
+        "person"
+      ]
+    },
+    {
+      "id": "yiwen-leiju",
       "roles": [
         "person"
       ]

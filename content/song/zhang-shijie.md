@@ -18,6 +18,7 @@ activePlaces:
   - zhenjiang
   - fuzhou
   - yashan
+  - jiangxia
 title: 崖山千舰结寨与飓风覆舟尽节之将
 tags:
   - 宋
@@ -44,7 +45,7 @@ experiences:
     label: 自行伍起家屡立战功，累迁至保康军承宣使
     year: 1259
     yearAccuracy: exact
-    place: 鄂州
+    place: 江夏
     note: 范阳人，少从金军，金亡投宋入吕文德幕，鄂州之役多立奇功，屡挫元军骁勇善战，为南宋末期宿将。
     sources:
       - work: 宋史

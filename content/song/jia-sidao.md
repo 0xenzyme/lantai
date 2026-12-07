@@ -62,7 +62,7 @@ experiences:
     label: 开庆元年右相督师鄂州私自议和，隐匿军情欺蒙朝廷
     year: 1259
     yearAccuracy: exact
-    place: 鄂州
+    place: 江夏
     note: 忽必烈围鄂州，似道以右相往援，密遣宋京赴蒙营请和纳贡，旋因蒙哥汗崩蒙军北撤，似道虚报大捷专权。
     sources:
       - work: 宋史

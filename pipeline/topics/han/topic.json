@@ -932,6 +932,18 @@
     {
       "id": "liu-de-lushu",
       "lane": "kin"
+    },
+    {
+      "id": "wang-zhaojun",
+      "lane": "xiongnu"
+    },
+    {
+      "id": "jieyou-gongzhu",
+      "lane": "kin"
+    },
+    {
+      "id": "ban-jieyu",
+      "lane": "consort"
     }
   ],
   "relationTypes": [
@@ -5555,6 +5567,19 @@
       "target": "kuang-heng",
       "type": "rival",
       "note": "为司隶校尉，劾奏丞相匡衡专地盗土，衡坐免为庶人"
+    },
+    {
+      "source": "hu-han-xie",
+      "target": "wang-zhaojun",
+      "type": "kin",
+      "since": -33,
+      "note": "夫妻；竟宁元年和亲，昭君号宁胡阏氏"
+    },
+    {
+      "source": "liu-ao",
+      "target": "ban-jieyu",
+      "type": "kin",
+      "note": "帝与婕妤；班氏曾辞与成帝同辇，后请奉养太后"
     }
   ],
   "events": [

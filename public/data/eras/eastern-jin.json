@@ -6,7 +6,7 @@
   "contractVersion": 1,
   "summary": "从司马睿建康即位到刘裕代晋，东晋历公元 317—420 年；门阀政治、屡兴北伐与淝水之战构成偏安江左的主线。",
   "group": "weijin-nanbei",
-  "personCount": 258,
+  "personCount": 260,
   "eventCount": 28,
   "body": "本页按现有收录组织东晋阅读。人物来自两晋十六国专题的编辑选取，门阀士族与北伐将帅在列；事件按朝代区间与显式推荐确定，刘裕代晋以后归入南北朝。",
   "capitals": [
@@ -418,6 +418,7 @@
       "place": "淝水",
       "placeNow": "今安徽寿县东南一带",
       "placeIds": [
+        "feishui",
         "shouchun"
       ],
       "belligerents": [
@@ -544,10 +545,43 @@
     }
   ],
   "collections": [
+    "chenjun-xieshi",
     "haishang-yuanhang",
+    "langya-wangshi",
+    "lidai-mingyi",
+    "lidai-nvshiren",
     "xixing-qiufa"
   ],
   "collectionRecords": [
+    {
+      "contractVersion": 1,
+      "id": "chenjun-xieshi",
+      "name": "陈郡谢氏",
+      "category": "era",
+      "summary": "谢安问子侄为什么盼自家子弟成材，谢玄拿庭前的芝兰玉树作答。可在谢道韫眼里，谢玄的学问也有停步的时候，她当面问他究竟是为什么。",
+      "featuredOrder": 59,
+      "listType": "curated",
+      "dynasties": [
+        "eastern-jin",
+        "northern-southern"
+      ],
+      "memberSearchTerms": [
+        "谢安",
+        "谢安石",
+        "谢太傅",
+        "谢玄",
+        "谢幼度",
+        "谢道韫",
+        "谢灵运",
+        "谢客",
+        "康乐公",
+        "谢朓",
+        "谢玄晖",
+        "谢宣城"
+      ],
+      "memberCount": 5,
+      "featuredMembers": []
+    },
     {
       "contractVersion": 1,
       "id": "haishang-yuanhang",
@@ -670,6 +704,101 @@
           "lane": ""
         }
       ]
+    },
+    {
+      "contractVersion": 1,
+      "id": "langya-wangshi",
+      "name": "琅琊王氏",
+      "category": "era",
+      "summary": "王敦与王导曾一同辅佐司马睿。等王敦举兵，王导却要带子弟到朝廷待罪。两人同属一门，临事的选择却差点牵连全家。",
+      "featuredOrder": 58,
+      "listType": "curated",
+      "dynasties": [
+        "western-jin",
+        "eastern-jin",
+        "northern-southern"
+      ],
+      "memberSearchTerms": [
+        "王戎",
+        "王衍",
+        "王导",
+        "王茂弘",
+        "王敦",
+        "王处仲",
+        "王羲之",
+        "王逸少",
+        "王右军",
+        "王献之",
+        "子敬",
+        "大令",
+        "王俭",
+        "王仲宝",
+        "南昌文宪公"
+      ],
+      "memberCount": 7,
+      "featuredMembers": []
+    },
+    {
+      "contractVersion": 1,
+      "id": "lidai-mingyi",
+      "name": "历代名医",
+      "category": "thought",
+      "summary": "虢太子醒来，人们说扁鹊能使死人复生，扁鹊却说太子原本未死。到了李时珍手里，要辨清的换成了药名：两种药合占一条，一种药又分列几处，读者该信哪一条？",
+      "featuredOrder": 60,
+      "listType": "curated",
+      "dynasties": [
+        "warring-states",
+        "eastern-han",
+        "western-jin",
+        "eastern-jin",
+        "tang",
+        "ming"
+      ],
+      "memberSearchTerms": [
+        "秦越人",
+        "扁鹊",
+        "华佗",
+        "华元化",
+        "皇甫谧",
+        "葛洪",
+        "葛稚川",
+        "抱朴子",
+        "孙思邈",
+        "孙真人",
+        "药王",
+        "李时珍",
+        "东璧"
+      ],
+      "memberCount": 6,
+      "featuredMembers": []
+    },
+    {
+      "contractVersion": 1,
+      "id": "lidai-nvshiren",
+      "name": "历代女诗人",
+      "category": "literature",
+      "summary": "班婕妤写长信宫的庭草，蔡文姬把孩子临别的问话写进诗里。读到李清照，《宋史》除了一句诗文有名，还留下两条书目：文集七卷，词六卷。",
+      "featuredOrder": 56,
+      "listType": "curated",
+      "dynasties": [
+        "western-han",
+        "eastern-han",
+        "eastern-jin",
+        "song"
+      ],
+      "memberSearchTerms": [
+        "班婕妤",
+        "班昭",
+        "曹大家",
+        "惠班",
+        "蔡琰",
+        "蔡文姬",
+        "谢道韫",
+        "李清照",
+        "易安居士"
+      ],
+      "memberCount": 5,
+      "featuredMembers": []
     },
     {
       "contractVersion": 1,

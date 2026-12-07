@@ -208,3 +208,6 @@
 | [han-zeng](han/han-zeng.md) | 韩增 | 韩增 | full |
 | [du-yannian](han/du-yannian.md) | 杜延年 | 杜延年 | full |
 | [liu-de-lushu](han/liu-de-lushu.md) | 刘德 | 阳城侯刘德 | full |
+| [wang-zhaojun](han/wang-zhaojun.md) | 王嫱 | 王昭君 | full |
+| [jieyou-gongzhu](han/jieyou-gongzhu.md) | 刘解忧 | 解忧公主 | full |
+| [ban-jieyu](han/ban-jieyu.md) | 班婕妤 | 班婕妤 | full |

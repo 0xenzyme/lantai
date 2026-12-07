@@ -257,3 +257,5 @@
 | [an-bangyan-1629](ming/an-bangyan-1629.md) | 安邦彦 | 安邦彦 | full |
 | [huo-shai-1495](ming/huo-shai-1495.md) | 火筛 | 火筛 | full |
 | [xu-zhenqing](ming/xu-zhenqing.md) | 徐祯卿 | 徐祯卿 | full |
+| [zuo-guangdou](ming/zuo-guangdou.md) | 左光斗 | 左光斗 | full |
+| [zhou-shunchang](ming/zhou-shunchang.md) | 周顺昌 | 周顺昌 | full |

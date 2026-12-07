@@ -115,7 +115,7 @@ function makeCollection(overrides: Partial<RegistryCollection> = {}): RegistryCo
 }
 
 test('places.json 词表数量、核心地点与 lintPlaces 校验全部通过', () => {
-  assert.ok(realPlaces.length >= 45 && realPlaces.length <= 55, `places 数量应为 45–55，实际 ${realPlaces.length}`);
+  assert.ok(realPlaces.length >= 75 && realPlaces.length <= 90, `places 数量应为 75–90，实际 ${realPlaces.length}`);
   const ids = new Set(realPlaces.map((item) => item.id));
   for (const requiredId of [
     'changan',
@@ -166,6 +166,25 @@ test('places.json 词表数量、核心地点与 lintPlaces 校验全部通过',
     'lingwu',
     'dingxiang',
     'daijun',
+    'jiangxia',
+    'shaoxing',
+    'quanzhou',
+    'jingdezhen',
+    'huizhou',
+    'tianjin',
+    'ningbo',
+    'guilin',
+    'kunming',
+    'lhasa',
+    'shenyang',
+    'shangjing-liao',
+    'huining',
+    'xingqing',
+    'yanmenguan',
+    'jiayuguan',
+    'jiange',
+    'kashgar',
+    'turpan',
   ]) {
     assert.ok(ids.has(requiredId), `places.json 缺少必需地点：${requiredId}`);
   }
@@ -216,8 +235,20 @@ test('resolvePlaceIdsForText 精确识别专名与别名，严防泛称与短别
     '大都督',
     '大同江',
     '河南地',
+    '洛阳天津桥',
+    '长安兴庆宫',
+    '长平公主',
+    '甘肃会宁',
+    '庆元二年',
+    '会稽',
   ]) {
-    assert.deepEqual(resolvePlaceIdsForText(ambiguous, realPlaces), [], `不应误匹配：${String(ambiguous)}`);
+    if (ambiguous === '洛阳天津桥') {
+      assert.deepEqual(resolvePlaceIdsForText(ambiguous, realPlaces), ['luoyang']);
+    } else if (ambiguous === '长安兴庆宫') {
+      assert.deepEqual(resolvePlaceIdsForText(ambiguous, realPlaces), ['changan']);
+    } else {
+      assert.deepEqual(resolvePlaceIdsForText(ambiguous, realPlaces), [], `不应误匹配：${String(ambiguous)}`);
+    }
   }
 });
 

@@ -10,7 +10,7 @@
   "summary": "从刘裕代晋到隋灭陈，南北朝历公元 420—589 年；北魏改制、六镇之乱与侯景之乱交错，南北由对峙走向重归统一。",
   "group": "weijin-nanbei",
   "personCount": 269,
-  "eventCount": 68,
+  "eventCount": 69,
   "body": "本页按现有收录组织南北朝阅读。人物来自南朝北朝专题的编辑选取，南北帝王、权将与文人学者并见；事件按朝代区间与显式推荐确定，隋灭陈以后归入隋朝。",
   "capitals": [
     {
@@ -428,10 +428,43 @@
     }
   ],
   "collections": [
+    "chenjun-xieshi",
     "gaige-huangdi",
-    "gudai-kexuejia"
+    "gudai-kexuejia",
+    "gudai-nongxuejia",
+    "gudai-tianwen-shuxue",
+    "langya-wangshi"
   ],
   "collectionRecords": [
+    {
+      "contractVersion": 1,
+      "id": "chenjun-xieshi",
+      "name": "陈郡谢氏",
+      "category": "era",
+      "summary": "谢安问子侄为什么盼自家子弟成材，谢玄拿庭前的芝兰玉树作答。可在谢道韫眼里，谢玄的学问也有停步的时候，她当面问他究竟是为什么。",
+      "featuredOrder": 59,
+      "listType": "curated",
+      "dynasties": [
+        "eastern-jin",
+        "northern-southern"
+      ],
+      "memberSearchTerms": [
+        "谢安",
+        "谢安石",
+        "谢太傅",
+        "谢玄",
+        "谢幼度",
+        "谢道韫",
+        "谢灵运",
+        "谢客",
+        "康乐公",
+        "谢朓",
+        "谢玄晖",
+        "谢宣城"
+      ],
+      "memberCount": 5,
+      "featuredMembers": []
+    },
     {
       "contractVersion": 1,
       "id": "gaige-huangdi",
@@ -491,6 +524,94 @@
         "徐光启"
       ],
       "memberCount": 5,
+      "featuredMembers": []
+    },
+    {
+      "contractVersion": 1,
+      "id": "gudai-nongxuejia",
+      "name": "古代农学家",
+      "category": "thought",
+      "summary": "王祯怕外地人没见过耧车，光看名字造不出来，便画图说明种子怎样从耧斗落进土里。在另外两部农书中，种桑和护田的办法甚至走出了书页，成了地方官递给朝廷的建议。",
+      "featuredOrder": 61,
+      "listType": "curated",
+      "dynasties": [
+        "northern-southern",
+        "yuan",
+        "ming"
+      ],
+      "memberSearchTerms": [
+        "贾思勰",
+        "王祯",
+        "徐光启"
+      ],
+      "memberCount": 3,
+      "featuredMembers": []
+    },
+    {
+      "contractVersion": 1,
+      "id": "gudai-tianwen-shuxue",
+      "name": "古代天文历算家",
+      "category": "thought",
+      "summary": "元代修历，郭守敬先问测天的仪器准不准。到了明清，同一部《授时历》又有两种读法：徐光启从一次日食失算看出历法该修了，梅文鼎却从历经里读出值得逐条补注的算法。",
+      "featuredOrder": 62,
+      "listType": "curated",
+      "dynasties": [
+        "northern-southern",
+        "tang",
+        "song",
+        "yuan",
+        "ming",
+        "qing"
+      ],
+      "memberSearchTerms": [
+        "祖冲之",
+        "祖文远",
+        "张遂",
+        "一行",
+        "僧一行",
+        "沈括",
+        "沈存中",
+        "郭守敬",
+        "徐光启",
+        "梅文鼎",
+        "李善兰",
+        "壬叔",
+        "秋纫"
+      ],
+      "memberCount": 7,
+      "featuredMembers": []
+    },
+    {
+      "contractVersion": 1,
+      "id": "langya-wangshi",
+      "name": "琅琊王氏",
+      "category": "era",
+      "summary": "王敦与王导曾一同辅佐司马睿。等王敦举兵，王导却要带子弟到朝廷待罪。两人同属一门，临事的选择却差点牵连全家。",
+      "featuredOrder": 58,
+      "listType": "curated",
+      "dynasties": [
+        "western-jin",
+        "eastern-jin",
+        "northern-southern"
+      ],
+      "memberSearchTerms": [
+        "王戎",
+        "王衍",
+        "王导",
+        "王茂弘",
+        "王敦",
+        "王处仲",
+        "王羲之",
+        "王逸少",
+        "王右军",
+        "王献之",
+        "子敬",
+        "大令",
+        "王俭",
+        "王仲宝",
+        "南昌文宪公"
+      ],
+      "memberCount": 7,
       "featuredMembers": []
     }
   ],

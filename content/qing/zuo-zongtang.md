@@ -16,6 +16,8 @@ birthAccuracy: exact
 death: 1884
 deathAccuracy: exact
 deathNote: 清史稿卷412《左宗棠传》先记光绪九年，继记光绪十年并载“七月，卒于福州，年七十三”。据本传纪年，卒年为光绪十年（1884），是原典直接系年，非由享年逆推。raw/清/清史稿/卷412.md:66
+activePlaces:
+  - jiuquan
 title: 收复新疆
 tags:
   - 清

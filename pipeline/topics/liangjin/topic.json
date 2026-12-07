@@ -1073,6 +1073,14 @@
     {
       "id": "jiumo-luoshi",
       "lane": "wen"
+    },
+    {
+      "id": "xie-daoyun",
+      "lane": "wen"
+    },
+    {
+      "id": "wang-xianzhi",
+      "lane": "wen"
     }
   ],
   "relationTypes": [
@@ -2502,6 +2510,30 @@
       "target": "sima-yu",
       "type": "ruler-subject",
       "note": "任会稽王昱为丞相"
+    },
+    {
+      "source": "xie-an",
+      "target": "xie-daoyun",
+      "type": "kin",
+      "note": "谢安是道韫的叔父，在家集问雪何似，道韫以柳絮作答"
+    },
+    {
+      "source": "wang-xizhi",
+      "target": "wang-xianzhi",
+      "type": "kin",
+      "note": "父子，羲之见献之幼年执笔甚坚，称其将有大名"
+    },
+    {
+      "source": "xie-daoyun",
+      "target": "wang-xianzhi",
+      "type": "kin",
+      "note": "叔嫂，道韫曾隔青绫步障替献之与客辩论"
+    },
+    {
+      "source": "wang-xianzhi",
+      "target": "wang-shenai",
+      "type": "kin",
+      "note": "父女，神爱立为安帝皇后，献之以父受追赠"
     }
   ],
   "events": [

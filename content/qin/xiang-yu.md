@@ -50,7 +50,7 @@ experiences:
     label: 随项梁杀会稽守，举吴中兵
     year: -209
     yearAccuracy: exact
-    place: 会稽
+    place: 吴中（今苏州）
     note: 陈胜起兵后，项梁、项籍杀会稽守，举吴中兵，得精兵八千人，渡江而西。
     sources:
       - work: 史记

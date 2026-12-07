@@ -12,6 +12,8 @@ birthNote: 本传记嘉靖二十三年科举案后「逾三年卒，年七十」
 death: 1547
 deathAccuracy: approx
 deathNote: 本传记嘉靖二十三年科举案后「逾三年卒，年七十」`raw/明/明史/卷193.md:43-45`；据此约推嘉靖二十六年（1547）卒，原典未明载卒年年份，故标approx，非确年。
+activePlaces:
+  - jiayuguan
 title: 嘉靖阁臣，惟事模棱
 sources:
   - work: 明史

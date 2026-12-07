@@ -18,6 +18,7 @@ death: 1872
 deathAccuracy: exact
 activePlaces:
   - changsha
+  - jiangxia
 title: 湘军创立
 tags:
   - 清

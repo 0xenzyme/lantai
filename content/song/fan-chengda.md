@@ -14,6 +14,8 @@ birth: 1126
 birthAccuracy: exact
 death: 1193
 deathAccuracy: exact
+activePlaces:
+  - guilin
 title: 使金全节不屈与四时田园杂兴之文穆大家
 tags:
   - 宋

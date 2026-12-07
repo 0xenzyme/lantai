@@ -44,7 +44,7 @@ experiences:
     label: 会稽起兵，斩守收精兵八千人
     year: -209
     yearAccuracy: exact
-    place: 会稽
+    place: 吴中（今苏州）
     yearNote: 《项羽本纪》系于秦二世元年七月陈涉起兵之后、其九月；二世元年即前 209 年。
     note: 会稽守通欲发兵响应陈涉，项梁使项羽斩守，持其头佩印绶，收下县得精兵八千人，部署吴中豪杰为校尉、候、司马。
     sources:

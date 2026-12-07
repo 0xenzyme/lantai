@@ -106,11 +106,41 @@
       "topicIds": [
         "song"
       ]
+    },
+    {
+      "source": "xiao-chuo",
+      "target": "han-derang",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "辅佐萧绰主政并总宿卫，赐姓耶律、名隆运"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "xiao-chuo",
+      "target": "yelv-xiezhen",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "统和中任北院枢密使，与韩德让共辅萧绰参决大政并屡领兵事"
+      ],
+      "topicIds": [
+        "song"
+      ]
     }
   ],
   "events": [
     {
       "id": "chanyuan-zhimeng",
+      "roles": [
+        "person"
+      ]
+    },
+    {
+      "id": "qigouguan-zhizhan",
       "roles": [
         "person"
       ]

@@ -10,7 +10,7 @@
   "summary": "从铁木真即大汗位到忽必烈建国号大元，大蒙古国历公元 1206—1271 年；西征与南伐并行，草原帝国走向中原王朝的转型。",
   "group": "song-liao-jin-yuan",
   "personCount": 2,
-  "eventCount": 30,
+  "eventCount": 33,
   "body": "大蒙古国暂未单设独立人物专题，本页按政权归属从站内人物库汇总关键人物。铁木真归入元代专题，也以建国者身份收录于此。事件按朝代区间自动选录，涵盖成吉思汗即位、西征、灭夏与蒙宋开战，建号大元以后归入元。",
   "capitals": [
     {
@@ -345,6 +345,60 @@
       ]
     },
     {
+      "id": "menggu-mie-xia",
+      "name": "夏主李睍出降",
+      "display": "夏主李睍出降",
+      "kind": "point",
+      "type": "military",
+      "catalogs": [
+        "military",
+        "history"
+      ],
+      "scale": "campaign",
+      "importance": 3,
+      "year": 1227,
+      "yearAccuracy": "exact",
+      "yearNote": "《元史·太祖纪》系李晛降于二十二年丁亥六月，《续资治通鉴》同。《元史·察罕传》则记城中正在议降时太祖去世，两说先后不同。",
+      "place": "西夏中兴府",
+      "placeIds": [
+        "xingqing"
+      ],
+      "belligerents": [
+        "mongol",
+        "xixia"
+      ],
+      "people": [
+        "li-xian-1227",
+        "tie-mu-zhen"
+      ],
+      "result": "夏主出降，西夏灭亡。",
+      "parent": "mengxia-zhanzheng",
+      "dynasties": [
+        "song",
+        "xixia",
+        "jin-chao",
+        "mongol"
+      ],
+      "desc": "蒙古军攻至西夏都城中兴府，夏主李睍据城固守，蒙古遣察罕入城劝降。《元史·太祖纪》记丁亥六月夏主出降，《续资治通鉴》记他随后被押走。西夏至此亡国。",
+      "sources": [
+        {
+          "work": "元史",
+          "part": "卷001·太祖紀",
+          "kind": "classic"
+        },
+        {
+          "work": "元史",
+          "part": "卷120·察罕傳",
+          "kind": "classic"
+        },
+        {
+          "work": "續資治通鑑",
+          "part": "卷164·宋宝庆三年",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
       "id": "sanfengshan-zhizhan",
       "name": "三峰山之战",
       "display": "三峰山",
@@ -395,65 +449,6 @@
           "work": "金史",
           "part": "卷十七·哀宗本纪",
           "note": "三峰山金军大溃，合达、陈和尚城破而死，蒲阿被执",
-          "kind": "classic"
-        }
-      ]
-    },
-    {
-      "id": "caizhou-zhizhan",
-      "name": "蔡州之战",
-      "display": "蔡州之战",
-      "kind": "point",
-      "type": "military",
-      "catalogs": [
-        "military",
-        "history"
-      ],
-      "scale": "battle",
-      "importance": 3,
-      "year": 1234,
-      "yearAccuracy": "exact",
-      "yearNote": "孟珙以兵粮来助在金天兴二年十一月。城破在天兴三年正月。本条取城破年。",
-      "place": "蔡州",
-      "belligerents": [
-        "mongol",
-        "jin-chao"
-      ],
-      "commanders": [
-        {
-          "id": "wo-kuo-tai",
-          "side": "mongol"
-        }
-      ],
-      "people": [
-        "meng-gong"
-      ],
-      "result": "金亡",
-      "parent": "mengjin-zhanzheng",
-      "consequences": [
-        "duanping-rulu"
-      ],
-      "aliases": [
-        "金亡",
-        "蔡州破"
-      ],
-      "dynasties": [
-        "song",
-        "jin-chao",
-        "mongol"
-      ],
-      "desc": "1233年冬，宋将孟珙以兵粮助蒙古军攻蔡。1234年正月，金哀宗传位于完颜承麟后自缢，城破，金朝灭亡。金亡之后，蒙古与南宋正面相接。",
-      "sources": [
-        {
-          "work": "元史",
-          "part": "卷二·太宗本纪",
-          "note": "六年正月金主传位于承麟后自经，城拔，金亡",
-          "kind": "classic"
-        },
-        {
-          "work": "金史",
-          "part": "卷十八·哀宗下",
-          "note": "宋将孟珙献粮助攻，哀宗传位后自缢于幽兰轩",
           "kind": "classic"
         }
       ]

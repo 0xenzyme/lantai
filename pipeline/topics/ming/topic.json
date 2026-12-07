@@ -1091,6 +1091,14 @@
     {
       "id": "xu-zhenqing",
       "lane": "literati"
+    },
+    {
+      "id": "zuo-guangdou",
+      "lane": "chancellor"
+    },
+    {
+      "id": "zhou-shunchang",
+      "lane": "chancellor"
     }
   ],
   "relationTypes": [
@@ -5779,6 +5787,24 @@
       "target": "chen-youding-1368",
       "type": "rival",
       "note": "遣将陷汀，友定奉命拒敌"
+    },
+    {
+      "source": "yang-lian",
+      "target": "zuo-guangdou",
+      "type": "peer",
+      "note": "共议移宫，朝野并称杨左；天启五年同日死于诏狱"
+    },
+    {
+      "source": "zuo-guangdou",
+      "target": "wei-zhongxian",
+      "type": "rival",
+      "note": "光斗草疏劾忠贤，未及上奏即遭削籍，后被逮入狱"
+    },
+    {
+      "source": "zhou-shunchang",
+      "target": "wei-zhongxian",
+      "type": "rival",
+      "note": "顺昌为魏大中送行时斥骂忠贤，遭其党诬劾，被害于狱中"
     }
   ],
   "events": [

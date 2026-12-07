@@ -729,5 +729,329 @@
       { "era": "western-han", "label": "霍去病河西之战与置四郡" },
       { "era": "tang", "label": "河西节度使防线" }
     ]
+  },
+  {
+    "id": "changping",
+    "name": "长平",
+    "modernName": "今山西高平西北",
+    "aliases": ["長平"],
+    "region": "上党",
+    "kind": "battlefield",
+    "coords": [112.88, 35.86],
+    "summary": "秦赵两军在上党丹河谷地相持，秦军截断赵军粮道，在长平决战中取胜。",
+    "eraRoles": [{ "era": "warring-states", "label": "秦赵长平之战" }]
+  },
+  {
+    "id": "chengpu",
+    "name": "城濮",
+    "modernName": "今山东鄄城西南一带",
+    "aliases": ["城濮古战场"],
+    "region": "中原",
+    "kind": "battlefield",
+    "coords": [115.37, 35.47],
+    "summary": "春秋卫地，晋军联合齐、秦、宋军在此击败楚军，晋国由此确立霸主地位。",
+    "eraRoles": [{ "era": "spring-autumn", "label": "晋楚城濮之战" }]
+  },
+  {
+    "id": "feishui",
+    "name": "淝水",
+    "modernName": "今安徽寿县东南",
+    "aliases": ["东淝河", "肥水"],
+    "region": "江淮",
+    "kind": "battlefield",
+    "coords": [116.81, 32.55],
+    "summary": "东晋与前秦两军隔淝水列阵，晋军趁秦军后撤渡水进击，击溃秦军。",
+    "eraRoles": [{ "era": "eastern-jin", "label": "晋军渡淝水破前秦" }]
+  },
+  {
+    "id": "muye",
+    "name": "牧野",
+    "modernName": "今河南淇县以南、卫辉以北一带",
+    "aliases": ["牧野古战场"],
+    "region": "中原",
+    "kind": "battlefield",
+    "coords": [114.18, 35.51],
+    "summary": "商都朝歌以南的平野，周军与诸侯联军在此击败商军，商朝覆亡。",
+    "eraRoles": [{ "era": "shang", "label": "商周牧野决战" }]
+  },
+  {
+    "id": "kunyang",
+    "name": "昆阳",
+    "modernName": "今河南叶县",
+    "aliases": ["昆陽"],
+    "region": "中原",
+    "kind": "battlefield",
+    "coords": [113.35, 33.62],
+    "summary": "新朝末年，新军围攻昆阳，城外援军与守军夹击解围。",
+    "eraRoles": [{ "era": "xin", "label": "昆阳之战" }]
+  },
+  {
+    "id": "maling",
+    "name": "马陵",
+    "modernName": "今山东莘县西南一带",
+    "aliases": ["馬陵", "马陵道"],
+    "region": "中原",
+    "kind": "battlefield",
+    "coords": [115.4, 35.89],
+    "summary": "战国齐军在马陵设伏，大败魏军。战址有莘县、郯城等说，图中标示莘县一带。",
+    "eraRoles": [{ "era": "warring-states", "label": "齐魏马陵之战" }]
+  },
+  {
+    "id": "yiling",
+    "name": "夷陵",
+    "modernName": "今湖北宜昌",
+    "aliases": ["猇亭", "西陵"],
+    "region": "荆楚",
+    "kind": "battlefield",
+    "coords": [111.43, 30.55],
+    "summary": "长江出三峡后进入平原的门户。蜀军沿江东进，在夷陵一线与吴军相持，终败于猇亭。",
+    "eraRoles": [{ "era": "three-kingdoms", "label": "吴蜀夷陵之战" }]
+  },
+  {
+    "id": "jiangxia",
+    "name": "江夏",
+    "modernName": "今湖北武汉",
+    "aliases": ["江夏郡", "夏口", "武汉"],
+    "region": "荆楚",
+    "kind": "city",
+    "coords": [114.3, 30.55],
+    "summary": "长江与汉水在武汉交汇，古夏口控扼两江航道；宋代江夏县为鄂州州治。",
+    "eraRoles": [
+      { "era": "three-kingdoms", "label": "长江中游夏口要津" },
+      { "era": "song", "label": "鄂州治江夏县" }
+    ]
+  },
+  {
+    "id": "shaoxing",
+    "name": "绍兴",
+    "modernName": "今浙江绍兴",
+    "aliases": ["越州", "山阴", "东晋会稽", "绍兴府"],
+    "region": "江南",
+    "kind": "city",
+    "coords": [120.58, 30],
+    "summary": "会稽山北麓的越国故都，唐代为越州州治，南宋升为绍兴府。",
+    "eraRoles": [
+      { "era": "spring-autumn", "label": "越国都城" },
+      { "era": "tang", "label": "越州州治" },
+      { "era": "song", "label": "绍兴府治" }
+    ]
+  },
+  {
+    "id": "quanzhou",
+    "name": "泉州",
+    "modernName": "今福建泉州",
+    "aliases": ["刺桐", "清源军"],
+    "region": "东南",
+    "kind": "city",
+    "coords": [118.59, 24.91],
+    "summary": "晋江下游的海港，五代为清源军治所。宋元海商从这里出海，经南海往来于印度洋诸港。",
+    "eraRoles": [
+      { "era": "wudai", "label": "清源军治所" },
+      { "era": "song", "label": "市舶司与海外贸易" },
+      { "era": "yuan", "label": "海上贸易港口" }
+    ]
+  },
+  {
+    "id": "jingdezhen",
+    "name": "景德镇",
+    "modernName": "今江西景德镇",
+    "aliases": ["昌南镇"],
+    "region": "江南",
+    "kind": "city",
+    "coords": [117.2, 29.29],
+    "summary": "窑场沿昌江分布，瓷器经水路外运。宋代以青白瓷闻名，明代设御器厂，为宫廷烧造瓷器。",
+    "eraRoles": [
+      { "era": "song", "label": "青白瓷产地" },
+      { "era": "ming", "label": "御器厂所在地" }
+    ]
+  },
+  {
+    "id": "huizhou",
+    "name": "徽州",
+    "modernName": "今安徽歙县",
+    "aliases": ["新安郡", "歙州"],
+    "region": "江南",
+    "kind": "city",
+    "coords": [118.43, 29.87],
+    "summary": "徽州府治在歙县，新安江经此东流入浙。明清徽商从山区出发，在江南各地经营盐、茶等货物。",
+    "eraRoles": [
+      { "era": "song", "label": "歙州改徽州" },
+      { "era": "ming", "label": "徽州府治与徽商故里" }
+    ]
+  },
+  {
+    "id": "tianjin",
+    "name": "天津",
+    "modernName": "今天津",
+    "aliases": ["直沽", "津门"],
+    "region": "燕蓟",
+    "kind": "city",
+    "coords": [117.19, 39.14],
+    "summary": "元代在直沽设仓，接收由海路运往大都的粮米；明代在运河与海河交汇处设天津卫。",
+    "eraRoles": [
+      { "era": "yuan", "label": "直沽海运粮仓" },
+      { "era": "ming", "label": "天津卫与漕运" }
+    ]
+  },
+  {
+    "id": "ningbo",
+    "name": "宁波",
+    "modernName": "今浙江宁波",
+    "aliases": ["明州", "庆元府", "宁波府"],
+    "region": "江南",
+    "kind": "city",
+    "coords": [121.55, 29.87],
+    "summary": "姚江与奉化江在城中汇为甬江，船只可顺流出海。唐称明州，南宋升庆元府，明代改称宁波府。",
+    "eraRoles": [
+      { "era": "tang", "label": "明州海港" },
+      { "era": "song", "label": "庆元府与对外海运" }
+    ]
+  },
+  {
+    "id": "guilin",
+    "name": "桂林",
+    "modernName": "今广西桂林",
+    "aliases": ["桂州", "静江府"],
+    "region": "岭南",
+    "kind": "city",
+    "coords": [110.3, 25.28],
+    "summary": "漓江畔的桂北重镇，向北经灵渠可通湘江。唐为桂州治所，南宋升为静江府。",
+    "eraRoles": [
+      { "era": "tang", "label": "桂州州治" },
+      { "era": "song", "label": "静江府治" }
+    ]
+  },
+  {
+    "id": "kunming",
+    "name": "昆明",
+    "modernName": "今云南昆明",
+    "aliases": ["滇池", "中庆路"],
+    "region": "西南",
+    "kind": "city",
+    "coords": [102.71, 25.04],
+    "summary": "滇池北岸的城市。元代中庆路治与云南行省治所同设于此，明代为云南府治。",
+    "eraRoles": [
+      { "era": "yuan", "label": "中庆路与云南行省治所" },
+      { "era": "ming", "label": "云南府治" }
+    ]
+  },
+  {
+    "id": "lhasa",
+    "name": "拉萨",
+    "modernName": "今西藏拉萨",
+    "aliases": ["逻些", "逻些城"],
+    "region": "青藏高原",
+    "kind": "capital",
+    "coords": [91.13, 29.65],
+    "summary": "拉萨河谷的高原城市，唐代史籍称吐蕃都城为逻些。清代驻藏大臣驻于此地。",
+    "eraRoles": [
+      { "era": "tang", "label": "吐蕃都城逻些" },
+      { "era": "qing", "label": "驻藏大臣驻地" }
+    ]
+  },
+  {
+    "id": "shenyang",
+    "name": "沈阳",
+    "modernName": "今辽宁沈阳",
+    "aliases": ["盛京", "奉天府"],
+    "region": "辽东",
+    "kind": "capital",
+    "coords": [123.45, 41.8],
+    "summary": "后金迁都沈阳，后改称盛京。清廷迁都北京后，盛京仍为陪都，设奉天府。",
+    "eraRoles": [{ "era": "qing", "label": "盛京陪都与奉天府治" }]
+  },
+  {
+    "id": "shangjing-liao",
+    "name": "上京临潢府",
+    "modernName": "今内蒙古巴林左旗",
+    "aliases": ["临潢", "临潢府"],
+    "region": "塞北",
+    "kind": "capital",
+    "coords": [119.397, 43.965],
+    "summary": "辽的开国都城，城址在今林东镇南，北为皇城，南为汉城。",
+    "eraRoles": [{ "era": "liao", "label": "辽五京之一，开国都城" }]
+  },
+  {
+    "id": "huining",
+    "name": "会宁",
+    "modernName": "今黑龙江哈尔滨阿城",
+    "aliases": ["上京会宁府", "金源", "阿城"],
+    "region": "东北",
+    "kind": "capital",
+    "coords": [126.974, 45.501],
+    "summary": "阿什河畔的金朝早期都城。金廷迁都燕京后，会宁仍保有旧都城址，遗址在今阿城南郊。",
+    "eraRoles": [{ "era": "jin-chao", "label": "金初都城上京会宁府" }]
+  },
+  {
+    "id": "xingqing",
+    "name": "兴庆",
+    "modernName": "今宁夏银川",
+    "aliases": ["兴庆府", "中兴府", "兴州", "银川"],
+    "region": "朔方",
+    "kind": "capital",
+    "coords": [106.28, 38.47],
+    "summary": "西夏都城，西倚贺兰山，东临黄河，所在平原引黄河水灌溉。兴州升为兴庆府，后改称中兴府。",
+    "eraRoles": [{ "era": "xixia", "label": "西夏国都" }]
+  },
+  {
+    "id": "yanmenguan",
+    "name": "雁门关",
+    "modernName": "今山西代县北",
+    "aliases": ["勾注", "西陉关"],
+    "region": "河东",
+    "kind": "pass",
+    "coords": [112.863, 39.187],
+    "summary": "穿越雁门山的关隘，北通大同盆地，南下可入太原。明代与宁武关、偏关同守山西北境。",
+    "eraRoles": [{ "era": "ming", "label": "山西外三关之一" }]
+  },
+  {
+    "id": "jiayuguan",
+    "name": "嘉峪关",
+    "modernName": "今甘肃嘉峪关",
+    "aliases": ["嘉峪关城"],
+    "region": "河西",
+    "kind": "pass",
+    "coords": [98.216, 39.801],
+    "summary": "河西走廊西段的关城，把守由肃州西行出塞的通道，是明长城西端的重要关隘。",
+    "eraRoles": [{ "era": "ming", "label": "长城西端关城" }]
+  },
+  {
+    "id": "jiange",
+    "name": "剑阁",
+    "modernName": "今四川剑阁剑门关镇",
+    "aliases": ["剑门关"],
+    "region": "巴蜀",
+    "kind": "pass",
+    "coords": [105.56, 32.22],
+    "summary": "蜀道穿过大剑山的隘口，扼守从汉中南入成都平原的道路。魏伐蜀时，蜀军曾据险阻住魏军主力。",
+    "eraRoles": [{ "era": "three-kingdoms", "label": "蜀汉北部关隘" }]
+  },
+  {
+    "id": "kashgar",
+    "name": "喀什",
+    "modernName": "今新疆喀什",
+    "aliases": ["疏勒", "喀什噶尔"],
+    "region": "西域",
+    "kind": "city",
+    "coords": [75.99, 39.47],
+    "summary": "塔里木盆地西缘的绿洲，商旅由此西越葱岭。汉代为疏勒国所在，唐代疏勒为安西四镇之一。",
+    "eraRoles": [
+      { "era": "western-han", "label": "西域疏勒国" },
+      { "era": "tang", "label": "安西四镇疏勒镇" }
+    ]
+  },
+  {
+    "id": "turpan",
+    "name": "吐鲁番",
+    "modernName": "今新疆吐鲁番",
+    "aliases": ["高昌", "交河"],
+    "region": "西域",
+    "kind": "region",
+    "coords": [89.18, 42.95],
+    "summary": "天山东部的绿洲盆地，交河故城与高昌故城分处今市区以西、以东。唐平高昌后，在盆地设西州。",
+    "eraRoles": [
+      { "era": "western-han", "label": "车师前国治交河城" },
+      { "era": "tang", "label": "高昌故地置西州" }
+    ]
   }
 ]

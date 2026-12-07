@@ -10,6 +10,8 @@ birthAccuracy: unknown
 death: 1893
 deathAccuracy: exact
 deathNote: 《清史稿》卷459王德榜传直载“十九年，卒，卹如制”；十九年为光绪十九年（1893），原典明确纪卒年，故标 exact。raw/清/清史稿/卷459.md:73
+activePlaces:
+  - jingdezhen
 title: 定边军统领，复谅山
 sources:
   - work: 清史稿

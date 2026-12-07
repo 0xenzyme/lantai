@@ -261,3 +261,5 @@
 | [liu-ling](liangjin/liu-ling.md) | 刘伶 | 刘伶 | full |
 | [ruan-xian](liangjin/ruan-xian.md) | 阮咸 | 阮咸 | full |
 | [jiumo-luoshi](liangjin/jiumo-luoshi.md) | 鸠摩罗什 | 鸠摩罗什 | full |
+| [xie-daoyun](liangjin/xie-daoyun.md) | 谢道韫 | 谢道韫 | full |
+| [wang-xianzhi](liangjin/wang-xianzhi.md) | 王献之 | 王献之 | full |

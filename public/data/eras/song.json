@@ -9,8 +9,8 @@
   ],
   "summary": "从陈桥兵变到厓山之役，两宋历公元 960—1279 年；重文轻武、变法争论与辽夏金元的和战构成政治主线，市井文化空前繁荣。",
   "group": "song-liao-jin-yuan",
-  "personCount": 416,
-  "eventCount": 98,
+  "personCount": 439,
+  "eventCount": 116,
   "body": "本页按现有收录组织宋代阅读。人物来自宋代专题的编辑选取，帝后、士大夫与将帅文人并见；事件按朝代区间与显式推荐确定，靖康前后分属北宋南宋，厓山以后归入元。",
   "capitals": [
     {
@@ -231,7 +231,8 @@
         "nanjing",
         "jiujiang",
         "xiangyang",
-        "hangzhou"
+        "hangzhou",
+        "jiangxia"
       ],
       "lane": ""
     }
@@ -554,10 +555,14 @@
     "beisong-xinjiu-dangzheng",
     "gaige-huangdi",
     "gudai-kexuejia",
+    "gudai-tianwen-shuxue",
     "kai-guo-huang-di",
+    "lidai-nvshiren",
     "lidai-shijia",
+    "lidai-zhishui",
     "linchao-taihou",
     "nansong-zhongxing-sijiang",
+    "nantang-junzhu",
     "qingli-xinzheng",
     "rujia-chuancheng",
     "san-su",
@@ -696,6 +701,40 @@
         "徐光启"
       ],
       "memberCount": 5,
+      "featuredMembers": []
+    },
+    {
+      "contractVersion": 1,
+      "id": "gudai-tianwen-shuxue",
+      "name": "古代天文历算家",
+      "category": "thought",
+      "summary": "元代修历，郭守敬先问测天的仪器准不准。到了明清，同一部《授时历》又有两种读法：徐光启从一次日食失算看出历法该修了，梅文鼎却从历经里读出值得逐条补注的算法。",
+      "featuredOrder": 62,
+      "listType": "curated",
+      "dynasties": [
+        "northern-southern",
+        "tang",
+        "song",
+        "yuan",
+        "ming",
+        "qing"
+      ],
+      "memberSearchTerms": [
+        "祖冲之",
+        "祖文远",
+        "张遂",
+        "一行",
+        "僧一行",
+        "沈括",
+        "沈存中",
+        "郭守敬",
+        "徐光启",
+        "梅文鼎",
+        "李善兰",
+        "壬叔",
+        "秋纫"
+      ],
+      "memberCount": 7,
       "featuredMembers": []
     },
     {
@@ -921,6 +960,34 @@
     },
     {
       "contractVersion": 1,
+      "id": "lidai-nvshiren",
+      "name": "历代女诗人",
+      "category": "literature",
+      "summary": "班婕妤写长信宫的庭草，蔡文姬把孩子临别的问话写进诗里。读到李清照，《宋史》除了一句诗文有名，还留下两条书目：文集七卷，词六卷。",
+      "featuredOrder": 56,
+      "listType": "curated",
+      "dynasties": [
+        "western-han",
+        "eastern-han",
+        "eastern-jin",
+        "song"
+      ],
+      "memberSearchTerms": [
+        "班婕妤",
+        "班昭",
+        "曹大家",
+        "惠班",
+        "蔡琰",
+        "蔡文姬",
+        "谢道韫",
+        "李清照",
+        "易安居士"
+      ],
+      "memberCount": 5,
+      "featuredMembers": []
+    },
+    {
+      "contractVersion": 1,
       "id": "lidai-shijia",
       "name": "历代史家",
       "category": "thought",
@@ -951,6 +1018,37 @@
         "司马文正"
       ],
       "memberCount": 5,
+      "featuredMembers": []
+    },
+    {
+      "contractVersion": 1,
+      "id": "lidai-zhishui",
+      "name": "历代治水名臣",
+      "category": "politics",
+      "summary": "徐州洪水围城，苏轼请守军从戏马台起筑堤；到了黄河决口，贾鲁要让水回到旧河床，潘季驯却要借淮水冲沙。即使都在筑堤，想让水往哪里走，也得看眼前的河势。",
+      "featuredOrder": 55,
+      "listType": "curated",
+      "dynasties": [
+        "warring-states",
+        "song",
+        "yuan",
+        "ming",
+        "qing"
+      ],
+      "memberSearchTerms": [
+        "李冰",
+        "苏轼",
+        "苏子瞻",
+        "苏东坡",
+        "东坡居士",
+        "苏文忠",
+        "郭守敬",
+        "贾鲁",
+        "潘季驯",
+        "时良",
+        "林则徐"
+      ],
+      "memberCount": 6,
       "featuredMembers": []
     },
     {
@@ -1029,6 +1127,33 @@
         "吴王"
       ],
       "memberCount": 4,
+      "featuredMembers": []
+    },
+    {
+      "contractVersion": 1,
+      "id": "nantang-junzhu",
+      "name": "南唐三主",
+      "category": "politics",
+      "summary": "李昪把国号从齐改为唐。到儿子李璟时，国号还在，却已向后周称臣。孙子李煜连国印上的「唐」字也换成了「江南」。",
+      "featuredOrder": 52,
+      "listType": "roster",
+      "dynasties": [
+        "wudai",
+        "song"
+      ],
+      "memberSearchTerms": [
+        "李昪",
+        "南唐烈祖",
+        "徐知诰",
+        "李璟",
+        "南唐元宗",
+        "李景通",
+        "李景",
+        "李煜",
+        "南唐后主",
+        "李从嘉"
+      ],
+      "memberCount": 3,
       "featuredMembers": []
     },
     {
@@ -1379,7 +1504,8 @@
             "hangzhou",
             "zhenjiang",
             "fuzhou",
-            "yashan"
+            "yashan",
+            "jiangxia"
           ],
           "lane": ""
         }

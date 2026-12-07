@@ -298,3 +298,5 @@
 | [lu-zhaolin](tang/lu-zhaolin.md) | 卢照邻 | 卢照邻 | full |
 | [luo-binwang](tang/luo-binwang.md) | 骆宾王 | 骆宾王 | full |
 | [yi-jing](tang/yi-jing.md) | 义净 | 义净 | full |
+| [jincheng-gongzhu](tang/jincheng-gongzhu.md) | 金城公主 | 金城公主 | full |
+| [ouyang-xun](tang/ouyang-xun.md) | 欧阳询 | 欧阳询 | full |

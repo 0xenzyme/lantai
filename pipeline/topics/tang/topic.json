@@ -1247,6 +1247,14 @@
     {
       "id": "yi-jing",
       "lane": "literati"
+    },
+    {
+      "id": "jincheng-gongzhu",
+      "lane": "consort"
+    },
+    {
+      "id": "ouyang-xun",
+      "lane": "literati"
     }
   ],
   "relationTypes": [
@@ -6908,6 +6916,24 @@
       "target": "zhu-ci",
       "type": "kin",
       "note": "泚弟，挟兄入朝后夺卢龙留后"
+    },
+    {
+      "source": "li-xian",
+      "target": "jincheng-gongzhu",
+      "type": "kin",
+      "note": "中宗抚养雍王守礼之女，封为金城公主，送嫁至始平"
+    },
+    {
+      "source": "jincheng-gongzhu",
+      "target": "chi-dai-zhudan",
+      "type": "kin",
+      "note": "夫妻，景龙四年金城公主入嫁吐蕃赞普"
+    },
+    {
+      "source": "li-yuan",
+      "target": "ouyang-xun",
+      "type": "ruler-subject",
+      "note": "高祖即位前已待询为宾客，即位后询累迁给事中"
     }
   ],
   "events": [

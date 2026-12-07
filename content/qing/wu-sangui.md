@@ -19,6 +19,8 @@ birthAccuracy: approx
 birthNote: 《清史稿·吴三桂传》记康熙十七年卒、年六十七，不载生年；1612年由传统虚岁逆推，保留原候选值并标为约略。
 death: 1678
 deathAccuracy: exact
+activePlaces:
+  - kunming
 title: 引清兵入关 · 平西王
 tags:
   - 明

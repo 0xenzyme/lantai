@@ -165,6 +165,42 @@
       "topicIds": [
         "song"
       ]
+    },
+    {
+      "source": "wanyan-aguda",
+      "target": "wanyan-sagai",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "从父弟兄，力赞阿骨打举兵建金"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "wanyan-aguda",
+      "target": "wanyan-xieye",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "太祖同母弟，任谙班勃极烈协助立国与灭辽"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "wanyan-aguda",
+      "target": "wanyan-xiyin",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "金初重臣，创制女真大字并参预建国军谋"
+      ],
+      "topicIds": [
+        "song"
+      ]
     }
   ],
   "events": [
@@ -187,9 +223,27 @@
       ]
     },
     {
+      "id": "hushibugang-zhizhan",
+      "roles": [
+        "commander"
+      ]
+    },
+    {
       "id": "jin-liao-zhanzheng",
       "roles": [
         "commander"
+      ]
+    },
+    {
+      "id": "mengan-mouke-zhi",
+      "roles": [
+        "person"
+      ]
+    },
+    {
+      "id": "nvzhen-wenzi",
+      "roles": [
+        "person"
       ]
     },
     {
