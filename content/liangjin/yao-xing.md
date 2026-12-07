@@ -37,6 +37,62 @@ sources:
   - work: 晋书
     part: 卷118·载记第十八·姚兴载记
     kind: classic
+experiences:
+  - id: po-fudeng-chengdi
+    label: 破苻登，即帝位于槐里
+    year: 394
+    yearAccuracy: exact
+    yearNote: 《晋书》卷117「太元十九年，僭即帝位於槐里，大赦境內，改元曰皇初」。
+    note: 苌死秘不发丧，兴自称大将军率众伐登，自将精骑迫登、遣尹纬领步卒据废桥抗之，登众渴死者十二三夜大溃奔雍；兴乃发丧行服，即帝位改元皇初，遂如安定，寻于山南击杀苻登。
+    sources:
+      - work: 晋书
+        part: 卷117·载记第十七·姚兴载记上
+        kind: classic
+  - id: fa-xiqin-jiang-guigui
+    label: 遣姚硕德伐西秦，乞伏乾归降
+    year: 400
+    yearAccuracy: exact
+    yearNote: 《资治通鉴》卷111系于隆安四年（400）八月乾归降秦。
+    note: 硕德将兵五千伐西秦入自南安峡，兴潜引兵救之；乾归会大风昏雾与中军相失，旦战大败走归苑川，部众三万六千降秦，乾归奔允吾寻至长安，兴以为都督河南诸军事、河州刺史、归义侯。
+    sources:
+      - work: 资治通鉴
+        part: 卷111·晋纪三十三·隆安四年
+        kind: classic
+  - id: fa-houliang-ying-luoshi
+    label: 遣硕德伐后凉，吕隆降；迎鸠摩罗什入长安
+    year: 401
+    yearAccuracy: exact
+    yearNote: 《资治通鉴》卷112系于隆安五年（401）。
+    note: 硕德至姑臧大败吕隆之众，俘斩一万，抚纳夷夏、分置守宰为持久之计，隆惧遂降；兴听鸠摩罗什于澄玄堂演说佛经，与僧略、僧肇等八百余人更出大品，罗什持胡本、兴执旧经考校，续出诸经并论三百余卷，沙门自远而至者五千余人。
+    sources:
+      - work: 资治通鉴
+        part: 卷112·晋纪三十四·隆安五年
+        kind: classic
+      - work: 晋书
+        part: 卷117·载记第十七·姚兴载记上
+        kind: classic
+  - id: chaibi-zhi-bai
+    label: 伐魏救平，柴壁大败而还
+    year: 402
+    yearAccuracy: exact
+    yearNote: 《资治通鉴》卷112系于元兴元年（402）。
+    note: 先是魏主拓跋珪送马千匹求婚于兴，兴许之，以魏别立后遂绝婚，故有柴壁之战；姚平退守柴壁被魏军围之，兴将兵四万七千救之，珪增筑重围内防平出外拒兴入，兴至蒙坑之南为珪逆击退走，平亦不敢出，粮尽兵败。
+    sources:
+      - work: 资治通鉴
+        part: 卷112·晋纪三十四·元兴元年
+        kind: classic
+      - work: 晋书
+        part: 卷118·载记第十八·姚兴载记下
+        kind: classic
+  - id: yijing-sengzhi
+    label: 护持译业，弘法长安
+    yearAccuracy: unknown
+    event: yijing-sengzhi
+    note: 兴托意佛道，以国师之礼安置罗什于西明阁逍遥园，起浮图于永贵里、立波若台于中宫，「州郡化之，事佛者十室而九」，是这一译经与僧制演进阶段的核心护持者。
+    sources:
+      - work: 晋书
+        part: 卷117·载记第十七·姚兴载记上
+        kind: classic
 ---
 
 姚兴字子略，是姚苌长子。苻坚在位时，他任太子舍人；姚苌在马牧时，姚兴从长安冒难投奔，随后被立为皇太子。姚苌出征，常把后方事务交由他统摄。姚兴镇守长安后有威惠，与中舍人梁喜、洗马范勖讲论经籍，不因兵难废学，时人受其影响；他在长安设立律学，并召郡县散吏授以律学。

@@ -26,6 +26,68 @@ sources:
   - work: 晋书
     part: 刘元海载记
     kind: classic
+experiences:
+  - id: liu-yuan-jian-han
+    label: 据左国城称汉王，建国号汉
+    yearAccuracy: unknown
+    event: liu-yuan-jian-han
+    note: 八王之乱中刘宣等密推渊为大单于；渊至左国城，二旬间众已五万，都离石。以汉氏外甥用汉号，永兴元年（304）即汉王位，改元元熙，追尊刘禅为孝怀皇帝，十六国之局自此开。
+    sources:
+      - work: 晋书
+        part: 卷101·载记第一·刘元海载记
+        kind: classic
+  - id: cheng-di-yongfeng
+    label: 僭即皇帝位，改元永凤
+    year: 308
+    yearAccuracy: exact
+    yearNote: 《晋书》卷101称永嘉二年元海僭即皇帝位改元永凤；卷005怀帝纪系于十月甲戌「刘元海僭帝号于平阳，仍称汉」。
+    note: 即皇帝位，大赦境内，以大将军刘和为大司马、尚书令刘欢乐为大司徒、御史大夫呼延翼为大司空，宗室异姓悉封王侯公爵。
+    sources:
+      - work: 晋书
+        part: 卷101·载记第一·刘元海载记
+        kind: classic
+      - work: 晋书
+        part: 卷005·帝纪第五·孝怀帝纪
+        kind: classic
+  - id: qian-du-pingyang
+    label: 徙都平阳，改元河瑞
+    year: 309
+    yearAccuracy: exact
+    yearNote: 《资治通鉴》卷087系于永嘉三年（309）正月，载记叙于永嘉二年称帝之后。
+    note: 太史令宣于修之言「蒲子崎岖，难以久安；平阳气像方昌，请徙都之」，渊从之，大赦改元河瑞；汾水中得王莽旧玺，增刻「泉海光」三字，渊以为己瑞。
+    sources:
+      - work: 资治通鉴
+        part: 卷087·晋纪九·永嘉三年
+        kind: classic
+      - work: 晋书
+        part: 卷101·载记第一·刘元海载记
+        kind: classic
+  - id: kou-luoyang-yishan
+    label: 两度遣兵进寇洛阳
+    year: 309
+    yearAccuracy: exact
+    yearNote: 《资治通鉴》卷087系永嘉三年：秋八月命楚王聪等进攻洛阳，长驱至宜阳，弘农太守垣延诈降夜袭败还；冬十月复遣聪、王弥寇洛阳屯西明门，为北宫纯夜袭所挫，宣于修之言岁在辛未乃得洛阳，渊乃召聪等还师。
+    note: 命其子聪与王弥进寇洛阳，刘曜与赵固等为后继，王师败绩；两度顿兵洛阳城下而退。
+    sources:
+      - work: 资治通鉴
+        part: 卷087·晋纪九·永嘉三年
+        kind: classic
+      - work: 晋书
+        part: 卷101·载记第一·刘元海载记
+        kind: classic
+  - id: qinji-tuogu-er-zu
+    label: 寝疾顾托，以永嘉四年卒
+    year: 310
+    yearAccuracy: exact
+    yearNote: 《晋书》卷101「以永嘉四年死，在位六年」。
+    note: 元海寝疾，将为顾托之计，以欢乐为太宰、洋为太傅、延年为太保、聪为大司马大单于并录尚书事，置单于台于平阳西；疾笃召诸人入禁中受遗诏辅政。子和立，旋为聪所杀。
+    sources:
+      - work: 晋书
+        part: 卷101·载记第一·刘元海载记
+        kind: classic
+      - work: 晋书
+        part: 卷102·载记第二·刘聪载记
+        kind: classic
 ---
 
 刘渊字元海，出身新兴匈奴，史称冒顿之后。《晋书》追溯刘氏姓氏，称汉高祖曾以宗女为公主嫁给冒顿、约为兄弟，子孙因而姓刘；其父豹为左贤王，魏武分匈奴为五部后任左部帅。刘渊幼年英慧，七岁丧母，哀恸感动邻里；及长师事崔游，读《毛诗》《京氏易》《马氏尚书》，尤好《左氏传》和《孙吴兵法》，又学习武艺。咸熙中，他以任子留居洛阳，受文帝礼遇。晋武帝召见后称赞其仪表、机鉴，王济认为其文武才干远胜由余、日磾；孔恂、杨珧则警告授予他本部威权将有后患。

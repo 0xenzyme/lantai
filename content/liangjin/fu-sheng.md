@@ -30,6 +30,49 @@ sources:
   - work: 资治通鉴
     part: 卷一百
     kind: classic
+experiences:
+  - id: huanwen-beifa
+    label: 桓温入关，单马入阵拒战
+    yearAccuracy: unknown
+    event: huanwen-beifa
+    note: 永和十年（354）桓温伐前秦入关中；生力举千钧、击刺骑射冠绝一时，「桓溫之來伐也，生單馬入陣，搴旗斬將者前後十數」。
+    sources:
+      - work: 晋书
+        part: 卷112·载记第十二·苻生载记
+        kind: classic
+  - id: cheng-di-shouguang
+    label: 嗣僭帝位，改元寿光
+    year: 355
+    yearAccuracy: exact
+    yearNote: 《晋书》卷112「健卒，僭即皇帝位，大赦境內，改年壽光，時永和十二年也」。
+    note: 健死，生嗣位，尊母强氏为皇太后、立妻梁氏为皇后；以吕婆楼为侍中、左大将军，苻柳镇蒲阪、苻謏镇陕城。
+    sources:
+      - work: 晋书
+        part: 卷112·载记第十二·苻生载记
+        kind: classic
+  - id: sha-fuzheng-dachen
+    label: 诛杀受遗辅政大臣
+    year: 355
+    yearAccuracy: approx
+    yearNote: 载记叙于改元寿光之后未系月，当在寿光元年（355）内，取约年。
+    note: 中书监胡文、中书令王鱼以星象言不出三年国有大丧、大臣戮死，生竟谓皇后可应大丧、毛太傅梁车骑梁僕射可应大臣，遂杀妻梁氏及太傅毛贵、车骑尚书令梁楞、左仆射梁安；未几又诛雷弱儿及其九子二十七孙，诸羌悉叛。
+    sources:
+      - work: 晋书
+        part: 卷112·载记第十二·苻生载记
+        kind: classic
+  - id: fei-sha-yuewang
+    label: 苻坚废为越王，寻杀之
+    year: 357
+    yearAccuracy: exact
+    yearNote: 《资治通鉴》卷100系于升平元年（357）六月；载记称「時年二十三，在位二年」。
+    note: 生夜对侍婢言「阿法兄弟亦不可信，明當除之」，侍婢告苻法；法与梁平老、强汪率壮士数百潜入云龙门，苻坚与吕婆楼率麾下三百余人鼓噪继进，宿卫将士舍杖归坚。生犹昏寐未寤，引置别室废为越王，俄而杀之，临死犹饮酒数斗，伪谥厉王。
+    sources:
+      - work: 晋书
+        part: 卷112·载记第十二·苻生载记
+        kind: classic
+      - work: 资治通鉴
+        part: 卷100·晋纪二十二·升平元年
+        kind: classic
 ---
 
 苻生字长生，苻健第三子。生而独目，幼年顽劣，祖父苻洪深为厌恶；苻洪曾拿“瞎儿一泪”戏问，他便拔佩刀自刺流血，答说这也是一滴泪。苻洪惊惧，劝苻健早除之，苻雄却说孩子长大自会改变，苻健遂止。生受鞭后还说“性耐刀槊，不堪鞭捶”，更使苻洪忧惧。成年后，苻生力举千钧，勇悍好杀，善于骑射，曾在桓温入关时单骑冲阵、夺旗斩将。

@@ -49,6 +49,39 @@ works:
       - work: 晋书
         part: 卷80·王羲之传
         kind: classic
+experiences:
+  - id: wangxizhi-lanting
+    label: 兰亭修禊，自为之序
+    yearAccuracy: unknown
+    event: wangxizhi-lanting
+    note: 与同志宴集于会稽山阴之兰亭修禊赋诗，羲之自为之序以申其志，本传录其全文；孙绰、李充、许询、支遁等皆筑室东土与之同好。
+    sources:
+      - work: 晋书
+        part: 卷080·列传第五十·王羲之传
+        kind: classic
+  - id: jian-yinhao-beifa
+    label: 遗书谏殷浩北伐
+    year: 352
+    yearAccuracy: approx
+    yearNote: 《资治通鉴》卷099叙「殷浩之北伐也，中軍將軍王羲之以書止之」于永和八年（352）段内，取约年。
+    note: 殷浩与桓温不协，羲之以国家之安在于内外和，与浩书戒之；及浩将北伐，羲之以为必败，以书止之，言甚切至，浩不从，出师果为姚襄所败。
+    sources:
+      - work: 资治通鉴
+        part: 卷099·晋纪二十一·永和八年
+        kind: classic
+      - work: 晋书
+        part: 卷080·列传第五十·王羲之传
+        kind: classic
+  - id: shimu-qu-jun
+    label: 称病去郡，于父母墓前自誓
+    year: 355
+    yearAccuracy: exact
+    yearNote: 誓文首书「維永和十一年三月癸卯朔，九日辛亥」，《晋书》卷080录其全文。
+    note: 王述检察会稽郡刑政，羲之深耻之，遂称病去郡，于父母墓前自誓不贪冒苟进，「信誓之誠，有如皦日」；朝廷以其誓苦，亦不复征之。此后与东土人士尽山水之游，与道士许迈共修服食。
+    sources:
+      - work: 晋书
+        part: 卷080·列传第五十·王羲之传
+        kind: classic
 ---
 
 王羲之字逸少，是司徒王导的从子，幼年不善言谈。十三岁拜见周顗，周顗察觉他不同寻常，让他先尝当时珍重的牛心炙，他由此渐有名声。成年后他以辩才、骨鲠著称，尤其擅长隶书，论者形容其笔势飘若浮云、矫若惊龙。郗鉴请王导替女儿择婿，王氏子弟听说来客都矜持自重，只有羲之在东床坦腹而食，郗鉴遂选他为婿。

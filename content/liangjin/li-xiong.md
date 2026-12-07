@@ -35,6 +35,57 @@ sources:
   - work: 资治通鉴
     part: 卷九十五
     kind: classic
+experiences:
+  - id: li-te-liumin-qiyi
+    label: 六郡流民起事，特败死雄代统其众
+    yearAccuracy: unknown
+    event: li-te-liumin-qiyi
+    note: 关西六郡流民就食入蜀，益州刺史罗尚逼遣返，特起兵绵竹约法三章收蜀人心；特战败被斩，荡伤死，流亡死，雄代领部众自称大都督大将军益州牧，都于郫城。
+    sources:
+      - work: 华阳国志
+        part: 卷08·大同志
+        kind: classic
+      - work: 晋书
+        part: 卷121·载记第二十一·李雄载记
+        kind: classic
+  - id: chenghan-jianli
+    label: 僭称成都王，建国立制
+    yearAccuracy: unknown
+    event: chenghan-jianli
+    note: 永兴元年（304）诸将固请即尊位，雄僭称成都王，建元建兴，除晋法、约法七章；罗尚弃城夜遁，雄遂克成都。
+    sources:
+      - work: 晋书
+        part: 卷121·载记第二十一·李雄载记
+        kind: classic
+      - work: 资治通鉴
+        part: 卷086·晋纪八
+        kind: classic
+  - id: cheng-di-dacheng
+    label: 僭即帝位，国号大成
+    year: 306
+    yearAccuracy: exact
+    yearNote: 《资治通鉴》卷086系于光熙元年（306）：成都王雄即皇帝位，改元晏平，国号大成；《晋书》卷121称「改年曰太武」，纪年互异并存。
+    note: 范长生自西山乘素舆诣成都，雄迎之于门，执版延坐，拜丞相尊曰范贤；长生劝进，雄即帝位，加长生天地太师、封西山侯，复其部曲不豫军征；尚书令阎式上疏请考汉晋故事立百官制度，雄从之。
+    sources:
+      - work: 资治通鉴
+        part: 卷086·晋纪八·光熙元年
+        kind: classic
+      - work: 晋书
+        part: 卷121·载记第二十一·李雄载记
+        kind: classic
+  - id: li-ban-er-zu
+    label: 立兄子班为太子，病疡而卒
+    year: 334
+    yearAccuracy: disputed
+    yearNote: 载记系咸和八年（333）；华阳国志、通鉴并系咸和九年（334）六月，胡三省注已辨载记之误，本条从334，两说并存。
+    note: 雄有子十余人而立亡兄荡之子班为太子，谓「吾兄嫡統，丕祚所歸」；骧谏「亂自此始矣」。雄头生疡，六日后卒，年六十一；班嗣立，旋为李期所废杀。
+    sources:
+      - work: 晋书
+        part: 卷121·载记第二十一·李雄载记
+        kind: classic
+      - work: 资治通鉴
+        part: 卷095·晋纪十七
+        kind: classic
 ---
 
 李雄字仲俊，是李特第三子。母罗氏曾说，两个儿子若先有一人去世，在者必大贵；李荡先于李雄去世，李雄少年以烈气闻名。李特在蜀起兵后，任李雄为前将军；李特战败被斩，李荡追击时触矛受伤而死，李流死后，李雄自称大都督、大将军、益州牧，都于郫城。罗尚遣兵攻他，李雄击退来军；李驤截断罗尚运道，罗尚弃城夜遁，李雄遂克成都。军中饥甚，李雄率众到郪县就食、掘野芋充饥，蜀人则因战乱流散，东下江阳、南入七郡。

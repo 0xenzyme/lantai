@@ -28,6 +28,66 @@ sources:
   - work: 晋书
     part: 姚苌载记
     kind: classic
+experiences:
+  - id: qi-bing-wan-nian-qin-wang
+    label: 起兵渭北，自称万年秦王
+    year: 384
+    yearAccuracy: exact
+    yearNote: 《晋书》卷116「以太元九年自称大将军、大单于、万年秦王……年号白雀」。
+    note: 苻叡败死、赵都谢罪被杀，苌惧而出走渭北马牧；西州豪族尹详等率五万余家推为盟主，天水尹纬劝进，苌遂自称大将军、大单于、万年秦王，大赦境内，年号白雀，称制行事。
+    sources:
+      - work: 晋书
+        part: 卷116·载记第十六·姚苌载记
+        kind: classic
+  - id: zhi-sha-fujian
+    label: 执苻坚，缢于新平佛寺
+    year: 385
+    yearAccuracy: exact
+    yearNote: 苻坚载记称「是岁太元十年也」；通鉴卷106系于太元十年（385）辛丑。
+    note: 坚为慕容冲所逼走入五将山，苌遣骁骑将军吴忠围而执之；苌求传国玺、求禅代皆被坚叱骂，坚骂而求死，苌乃缢坚于新平佛寺中，中山公诜及张夫人并自杀。
+    sources:
+      - work: 晋书
+        part: 卷114·载记第十四·苻坚载记下
+        kind: classic
+      - work: 晋书
+        part: 卷116·载记第十六·姚苌载记
+        kind: classic
+      - work: 资治通鉴
+        part: 卷106·晋纪二十八
+        kind: classic
+  - id: cheng-di-chang-an
+    label: 僭即皇帝位于长安，国号大秦
+    year: 386
+    yearAccuracy: exact
+    yearNote: 《晋书》卷116「以太元十一年萇僭即皇帝位於長安」。
+    note: 败苻驎、降郝奴后入据长安，即皇帝位，改元建初，国号大秦，改长安曰常安，立虵氏为皇后、兴为皇太子，置百官，徙安定五千余户于长安。
+    sources:
+      - work: 晋书
+        part: 卷116·载记第十六·姚苌载记
+        kind: classic
+  - id: xiang-chi-fudeng
+    label: 与苻登相持积年
+    year: 386
+    endYear: 393
+    yearAccuracy: approx
+    yearNote: 载记叙相持于建初称帝之后，取386为起约年；至太元十八年（393）苌死，战事未息，故以393为终约年。
+    endYearAccuracy: approx
+    endYearNote: 终年取苌卒之太元十八年（393），相持未息。
+    note: 「萇既與苻登相持積年，數為登所敗，遠近咸懷去就之計」；诸将留子弟守营供继军粮，随苌征伐，时号苌军为大营；大雪时下书自责，散后宫珍宝供戎事，身食一味，立太学礼先贤之后。
+    sources:
+      - work: 晋书
+        part: 卷116·载记第十六·姚苌载记
+        kind: classic
+  - id: qinji-er-zu
+    label: 寝疾顾托，以太元十八年卒
+    year: 393
+    yearAccuracy: exact
+    yearNote: 《晋书》卷116「以太元十八年死，時年六十四，在位八年」。
+    note: 苌如长安至新支堡疾笃，梦苻坚鬼兵入营；至长安召姚旻、尹纬、姚晃、狄伯支入受遗辅政，戒姚兴「汝撫骨肉以仁，接大臣以禮」；寻死，在位八年。
+    sources:
+      - work: 晋书
+        part: 卷116·载记第十六·姚苌载记
+        kind: classic
 ---
 
 羌人姚苌字景茂，是姚弋仲第二十四子。史书记他少时聪明而多权略，随兄姚襄征伐，常参与大谋。姚襄曾梦见他穿衮衣登御座，醒后以为这个弟弟或能振兴姚氏。麻田之战中，姚襄战马中箭，姚苌下马把自己的马让给兄长；姚襄担心他如何自保，姚苌回答只愿兄长脱险，二人最终都因援兵赶到而免。姚襄死后，姚苌率诸弟降苻生，苻坚任他为扬武将军；后来他历任左卫将军、数郡太守及宁、幽、兖三州刺史，作为苻坚部将屡有战功。

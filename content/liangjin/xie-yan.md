@@ -31,6 +31,41 @@ sources:
   - work: 晋书
     part: 卷010·安帝纪·隆安四年
     kind: classic
+experiences:
+  - id: feishui-zhizhan
+    label: 淝水陷阵破坚，封望蔡公
+    yearAccuracy: unknown
+    event: feishui-zhizhan
+    note: 太元八年苻坚南侵，安以琰有军国才用，出为辅国将军给精卒八千；玄与琰、伊等以精锐八千涉渡肥水，决战肥水南，遂破坚，琰以勋封望蔡公。
+    sources:
+      - work: 晋书
+        part: 卷079·列传第九·谢安传附谢琰
+        kind: classic
+  - id: sunen-luxun-qiyi
+    label: 与刘牢之逆击孙恩
+    yearAccuracy: unknown
+    event: sunen-luxun-qiyi
+    note: 隆安三年（399）十一月孙恩陷会稽，吴兴诸郡皆乱；遣卫将军琰、辅国将军刘牢之逆击走之。琰至义兴斩许允之、进讨吴兴贼丘尪破之，寻以琰为会稽内史都督五郡军事。
+    sources:
+      - work: 晋书
+        part: 卷010·安帝纪·隆安三年
+        kind: classic
+      - work: 晋书
+        part: 卷079·列传第九·谢安传附谢琰
+        kind: classic
+  - id: qianqiuting-bai-si
+    label: 千秋亭兵败，与二子俱被害
+    year: 400
+    yearAccuracy: exact
+    yearNote: 《晋书》卷010安帝纪系于隆安四年（400）五月己卯：「會稽內史謝琰爲孫恩所敗，死之」。
+    note: 恩复寇浹口入余姚，琰曰「苻堅百萬，尚送死淮南，況孫恩奔衄歸海」，不为武备；及战，塘路迮狭琰军鱼贯而前，贼于舰中傍射前后断绝，琰至千秋亭败绩，帐下都督张猛斫其马，琰与二子肇、峻俱被害。追赠侍中、司空，谥忠肃。
+    sources:
+      - work: 晋书
+        part: 卷079·列传第九·谢安传附谢琰
+        kind: classic
+      - work: 晋书
+        part: 卷010·安帝纪·隆安四年
+        kind: classic
 ---
 
 谢琰字瑗度，是谢安之子。弱冠时以贞干著称，风姿出众；虽与从兄谢淡比邻而居，却不往来，只与宗族中少数才令之士交接。起家著作郎，转秘书丞，历任散骑常侍、侍中。太元八年苻坚南侵，谢安认为他有军国才用，任为辅国将军，给精兵八千；谢琰与从兄谢玄同在阵前击败苻坚，因功封望蔡公。

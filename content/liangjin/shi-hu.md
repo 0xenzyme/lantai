@@ -40,6 +40,62 @@ sources:
   - work: 资治通鉴
     part: 卷099·晋纪二十一
     kind: classic
+experiences:
+  - id: zuti-beifa
+    label: 与祖逖相持河南
+    yearAccuracy: unknown
+    event: zuti-beifa
+    note: 建兴元年（313）祖逖率部曲百余家渡江，中流击楫而誓；逖兵与后赵相持河南，黄河以南渐复为晋土，与虎所部隔河对峙。
+    sources:
+      - work: 晋书
+        part: 卷062·列传第三十二·祖逖传
+        kind: classic
+  - id: jicheng-zhi-bai
+    label: 伐燕围棘城，大败而还
+    year: 338
+    yearAccuracy: exact
+    yearNote: 《资治通鉴》卷096系于咸康四年（338）。
+    note: 虎自将伐燕，招诱得三十六城，赵兵四面蚁附缘城攻棘城；慕舆根等昼夜力战十余日，赵兵不能克引退，皝遣子恪帅二千骑追击，赵兵大败，斩获三万余级，诸军弃甲逃溃，惟游击将军石闵一军独全。
+    sources:
+      - work: 资治通鉴
+        part: 卷096·晋纪十八·咸康四年
+        kind: classic
+  - id: ju-she-zhao-tianwang
+    label: 废石弘，称居摄赵天王
+    year: 335
+    yearAccuracy: disputed
+    yearNote: 《晋书》卷106系于咸康元年（335）；《资治通鉴》记废弘自立在咸和九年（334），一岁之差并存，故标 disputed。
+    note: 季龙废勒子弘，群臣劝进；下书称「皇帝之號非所敢聞，且可稱居攝趙天王，以副天人之望」，赦境内改年曰建武，立子邃为太子，迁居邺宫。
+    sources:
+      - work: 晋书
+        part: 卷106·载记第六·石季龙载记上
+        kind: classic
+  - id: sha-taizi-xuan
+    label: 处死太子石宣
+    year: 348
+    yearAccuracy: exact
+    yearNote: 《资治通鉴》卷098系于永和四年（348）秋八月宣杀韬、虎诛宣。
+    note: 宣使杨柸等杀弟韬于佛精舍，虎疑宣所为，诈留宣于中宫，史科告变具服；虎以铁环穿颔锁宣，积柴于邺北，断手足斫眼潰肠焚之，杀其妻子九人，宣小子数岁素爱之，就抱中取而杀之，虎因此发病。
+    sources:
+      - work: 资治通鉴
+        part: 卷098·晋纪二十·永和四年
+        kind: classic
+      - work: 晋书
+        part: 卷106·载记第六·石季龙载记上
+        kind: classic
+  - id: cheng-di-taining
+    label: 僭即皇帝位，改元太宁；寻卒诸子相攻
+    year: 349
+    yearAccuracy: exact
+    yearNote: 《晋书》卷107「以永和五年僭即皇帝位於南郊……建元曰太寧」；同年虎死。
+    note: 虎疾瘳，南郊即皇帝位，大赦境内，百官增位一等，诸子进爵郡王；寻复寝疾，以遵、斌、豺受遗辅政，刘氏与张豺矫命诛斌；俄而虎死，太子世立，五月石遵入邺废世自立，宗室相攻至石氏遂绝。
+    sources:
+      - work: 晋书
+        part: 卷107·载记第七·石季龙载记下
+        kind: classic
+      - work: 资治通鉴
+        part: 卷098·晋纪二十·永和五年
+        kind: classic
 ---
 
 石虎字季龙，是上党武乡羯人石勒的从子。《晋书》记他六七岁时，有善相者说他“此儿貌奇有壮骨，贵不可言”；永兴年间与石勒失散，后来刘琨把他送到葛陂时，他已十七岁。少年石虎性情残忍，好驰猎，曾数次以弹丸射人，军中视为祸患；石勒欲杀他，王氏劝说：“快牛为犊子时，多能破车，汝当小忍之。”十八岁后他稍有收敛，凭弓马勇力获授征虏将军，石勒继而信任他专领征伐。
