@@ -26,6 +26,50 @@ sources:
   - work: 晋书
     part: 卷005·怀帝纪
     kind: classic
+experiences:
+  - id: yongan-1-tao-ying
+    label: 与王浚同起兵讨成都王颖
+    year: 304
+    yearAccuracy: exact
+    yearNote: 《资治通鉴》卷085系王浚与鲜卑段务勿尘乌桓羯朱及东嬴公腾同起兵讨颖于永安元年（304）。
+    note: 惠帝北征成都王颖败于荡阴，幽州刺史和演谋杀王浚事泄，浚与腾共围演杀之；腾与浚合兵击颖将王斌大破之，祁弘败石超于平棘乘胜进军，候骑至邺邺中大震，颖挟帝还洛阳。
+    sources:
+      - work: 资治通鉴
+        part: 卷085·晋纪七·永安元年
+        kind: classic
+  - id: daling-bai-liuyuan
+    label: 遣聂玄击刘渊大陵，兵败乞师拓跋
+    year: 304
+    yearAccuracy: approx
+    yearNote: 《资治通鉴》卷085叙腾遣聂玄击汉王渊战于大陵玄兵大败及腾乞师拓跋猗迤于刘渊起兵之后，未系月，取304年约年。
+    note: 刘渊起兵左国城都离石，腾遣将军聂玄击之，战于大陵玄败；渊遣刘曜寇太原取泫氏屯留长子中都。腾又乞师于拓跋猗迤，猗迤与弟猗卢合兵破渊于西河，与腾盟于汾东而还。
+    sources:
+      - work: 资治通鉴
+        part: 卷085·晋纪七·永安元年
+        kind: classic
+  - id: yongjia-1-xincai
+    label: 改封新蔡王都督司冀，仍镇邺
+    year: 307
+    yearAccuracy: exact
+    yearNote: 《资治通鉴》卷086永嘉元年（307）「東燕王騰爲新蔡王，都督司、冀二州諸軍事，仍鎭鄴」。
+    note: 以迎驾之功改封新蔡王；是年夏五月汲桑破魏郡太守冯嵩长驱入邺。
+    sources:
+      - work: 资治通鉴
+        part: 卷086·晋纪八·永嘉元年
+        kind: classic
+  - id: yongjia-1-sang-qinglei
+    label: 汲桑石勒攻邺，出奔为李丰所杀
+    year: 307
+    yearAccuracy: exact
+    yearNote: 《资治通鉴》卷086系桑大破冯嵩、騰輕騎出奔爲桑將李豐所殺于永嘉元年（307）夏五月；《晋书》卷005怀帝纪同系五月。
+    note: 汲桑自称大将军声言为成都王报仇，以石勒为前驱进攻邺；腾性吝啬无所振惠，临急赐将士米各数升帛各丈尺，人不为用，轻骑出奔被李丰所杀。十二月乞活田甄等为腾报仇斩汲桑于乐陵。
+    sources:
+      - work: 资治通鉴
+        part: 卷086·晋纪八·永嘉元年
+        kind: classic
+      - work: 晋书
+        part: 卷005·怀帝纪
+        kind: classic
 ---
 
 司马腾字元迈，是高密王司马泰之子，出继叔父。早年拜冗从仆射，封东嬴公，历任南阳、魏郡太守并以称职闻名，后任宗正、太常。又奉诏持节为宁北将军、都督并州诸军事、并州刺史，主持北方军务多年。他从并州率部驻真定时遇大雪数尺，掘地得到一尺多高的玉马，随后上表献给朝廷。

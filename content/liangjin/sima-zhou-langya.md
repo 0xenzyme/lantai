@@ -14,6 +14,43 @@ sources:
   - work: 晋书
     part: 卷038·琅邪武王伷
     kind: classic
+experiences:
+  - id: taishi-4-puye
+    label: 入为尚书右仆射，寻代卫瓘镇下邳
+    year: 268
+    yearAccuracy: exact
+    yearNote: 《晋书》卷003武帝纪泰始四年（268）二月「以中軍將軍羊祜爲尚書左僕射，東莞王伷爲尚書右僕射」。
+    note: 伷为尚书右仆射、抚军将军，出为镇东大将军假节都督徐州诸军事，代卫瓘镇下邳；镇御有方得将士死力，吴人惮之。
+    sources:
+      - work: 晋书
+        part: 卷003·武帝纪
+        kind: classic
+      - work: 晋书
+        part: 卷038·琅邪武王伷
+        kind: classic
+  - id: taikang-1-shoujiang
+    label: 平吴之役涂中受孙皓玺绶请降
+    year: 280
+    yearAccuracy: exact
+    yearNote: 《晋书》卷003系太康元年（280）二月孙皓穷蹙请降送玺绶于琅邪王伷；《资治通鉴》卷081同记吴主分遣使者奉书、先送玺绶于伷。
+    note: 伷率众数万出涂中，连据涂中使吴军不得相救，又使琅邪相刘弘进军逼江、长史王恒渡江破吴边守获督蔡机，降附五六万计；孙皓诣伷军请降，诏封伷二子亭侯各三千户赐绢六千匹。
+    sources:
+      - work: 晋书
+        part: 卷038·琅邪武王伷
+        kind: classic
+      - work: 资治通鉴
+        part: 卷081·晋纪三·太康元年
+        kind: classic
+  - id: taikang-4-hong
+    label: 太康四年薨，乞分国封四子
+    year: 283
+    yearAccuracy: exact
+    yearNote: 《晋书》卷038「太康四年薨，時年五十七」。
+    note: 临终表求葬母伏太妃陵次并乞分国封四子，帝许之；子恭王觐立琅邪国，觐子睿即后来的元帝，另封澹繇漼为武陵东安淮陵王。
+    sources:
+      - work: 晋书
+        part: 卷038·琅邪武王伷
+        kind: classic
 ---
 
 司马伷为宣帝与伏夫人之子，字子将，正始初封南安亭侯，早年以才望著称，出仕为宁朔将军，监守邺城，史称其有绥怀之称。随后历任散骑常侍、兖州刺史、征虏将军等职，五等爵制建立后封南皮伯。武帝即位，封东莞郡王，朝廷曾特别允许诸王自选令长；司马伷上表辞让，仍奉诏接受。后来入朝为尚书右仆射、抚军将军，又出任镇东大将军，接替卫瓘镇守下邳。

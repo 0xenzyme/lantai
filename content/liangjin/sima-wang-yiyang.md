@@ -16,6 +16,43 @@ sources:
   - work: 晋书
     part: 卷037·义阳成王望
     kind: classic
+experiences:
+  - id: taishi-3-taiwei
+    label: 泰始三年进位太尉仍领中领军
+    year: 267
+    yearAccuracy: exact
+    yearNote: 《晋书》卷037望传「泰始三年，詔曰……其進位太尉，中領軍如故」。
+    note: 武帝受禅封义阳王给兵二千；泰始三年诏以宗室明德、世济其美进望为太尉，置太尉军司一人，假羽葆鼓吹。
+    sources:
+      - work: 晋书
+        part: 卷037·义阳成王望
+        kind: classic
+  - id: taishi-4-longbei-shaobei
+    label: 屯龙陂援江夏，击退丁奉芍陂
+    year: 268
+    yearAccuracy: exact
+    yearNote: 《晋书》卷003武帝纪系十月施绩入江夏、望屯龙陂及十一月丁奉出芍陂于泰始四年（268）。
+    note: 吴将施绩寇江夏，望统中军步骑二万出屯龙陂假节加大都督，会荆州刺史胡烈距破绩乃班师；十一月吴将丁奉等出芍陂，望与安东将军汝阴王骏击走之，寻拜大司马。
+    sources:
+      - work: 晋书
+        part: 卷037·义阳成王望
+        kind: classic
+      - work: 晋书
+        part: 卷003·武帝纪
+        kind: classic
+  - id: taishi-7-hu-bei
+    label: 屯淮北拒孙皓，寻薨年六十七
+    year: 271
+    yearAccuracy: exact
+    yearNote: 《晋书》卷003系三月孙皓帅众趋寿阳、遣大司马望屯淮北以距之于泰始七年（271）；卷037望传「泰始七年薨，時年六十七」。
+    note: 孙皓退军罢；望性俭吝好聚敛，身亡之后金帛盈溢以此获讥。
+    sources:
+      - work: 晋书
+        part: 卷037·义阳成王望
+        kind: classic
+      - work: 晋书
+        part: 卷003·武帝纪
+        kind: classic
 ---
 
 司马望字子初，出继伯父司马朗，宽厚有父风。先任郡上计吏，举孝廉后辟为司徒掾，历任平阳太守、洛阳典农中郎将。从宣帝讨王凌有功，封永安亭侯；后迁护军将军，改封安乐乡侯，加散骑常侍。魏高贵乡公好才爱士，司马望与裴秀、王沈、钟会一同受亲待，多次侍宴。因他任外官，特给追锋车一乘、武贲五人，以备急召。
