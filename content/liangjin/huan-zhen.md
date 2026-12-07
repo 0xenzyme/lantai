@@ -20,6 +20,43 @@ sources:
   - work: 晋书
     part: 卷010·安帝纪
     kind: classic
+experiences:
+  - id: huanzhen-xijiangling-404
+    label: 袭陷江陵迎安帝
+    year: 404
+    yearAccuracy: exact
+    note: 玄败振匿华容浦，玄故将王稚徽报称桓钦已克京邑、冯稚克寻阳，振信之聚党二百袭江陵，桓谦亦聚众应之；闰月己丑复陷江陵；振见帝于行宫跃马奋戈直至阶下问桓升所在，闻其已死瞋目谓帝曰「臣门户何负国家，而屠灭若是」。
+    sources:
+      - work: 资治通鉴
+        part: 卷113·晋纪三十五·元兴三年闰月
+        kind: classic
+      - work: 晋书
+        part: 卷074·桓豁传附桓振
+        kind: classic
+  - id: huanzhen-zhenjun-404
+    label: 自称荆州刺史纵兵暴虐
+    year: 404
+    yearAccuracy: exact
+    note: 振命群臣称晋祚复归奉还玺绶，自为都督八州、镇西将军、荆州刺史；闻王稚徽死惧而纵意酒色肆行诛杀；谦劝振引兵下战己守江陵，振素轻谦不从；鲁宗之击破其将温楷，振大破宗之。
+    sources:
+      - work: 资治通鉴
+        part: 卷113·晋纪三十五·元兴三年至卷114义熙元年
+        kind: classic
+      - work: 晋书
+        part: 卷074·桓豁传附桓振
+        kind: classic
+  - id: huanzhen-shaqiao-405
+    label: 沙桥之战被斩
+    year: 405
+    yearAccuracy: exact
+    note: 三月振自郧城袭江陵再陷之，荆州刺史司马休之战败奔襄阳，振自称荆州刺史；建威将军刘怀肃自云杜驰赴与振战于沙桥，刘毅遣广武将军唐兴助之，临阵斩振，复取江陵。
+    sources:
+      - work: 资治通鉴
+        part: 卷114·晋纪三十六·义熙元年
+        kind: classic
+      - work: 晋书
+        part: 卷010·安帝纪
+        kind: classic
 ---
 
 桓振字道全，出自桓豁一支，为桓豁之孙、桓石虔一系，桓氏谱系列作“虔子振”。桓玄据荆州时任他为扬武将军、淮南太守，后转江夏相；晋书记他因凶横而被黜。桓玄败后，他才借荆州的变局聚众反攻。

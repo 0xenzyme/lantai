@@ -14,6 +14,49 @@ sources:
   - work: 晋书
     part: 卷100·谯纵传
     kind: classic
+experiences:
+  - id: qiaozong-qibing-405
+    label: 被逼为主据蜀称成都王
+    year: 405
+    yearAccuracy: exact
+    note: 义熙元年毛璩遣参军谯纵、侯晖出涪水东下讨桓振，蜀人不乐远征，晖至五城水口与阳昧谋作乱共逼纵为主；纵投水叩头固辞不得，遂引兵攻涪城，璩弟瑾战死；益州营户李腾开城纳纵入成都，纵自称成都王，以从弟洪为益州刺史、明子屯白帝。
+    sources:
+      - work: 资治通鉴
+        part: 卷114·晋纪三十六·义熙元年
+        kind: classic
+      - work: 晋书
+        part: 卷100·谯纵传
+        kind: classic
+  - id: qiaozong-chengfan-407
+    label: 称藩后秦受册蜀王
+    year: 407
+    yearAccuracy: exact
+    note: 九月谯纵称藩于秦；后又与卢循潜通；409年秦王兴遣使册拜纵大都督、相国、蜀王，加九锡，承制封拜悉如王者之仪。
+    sources:
+      - work: 资治通鉴
+        part: 卷114·晋纪三十六·公元407-409年
+        kind: classic
+  - id: qiaozong-koujingzhou-410
+    label: 遣桓谦寇荆州
+    year: 410
+    yearAccuracy: exact
+    note: 纵遣侍中谯良等入见于秦请兵伐晋；纵以桓谦为荆州刺史、谯道福为梁州刺史帅众二万寇荆州，秦遣苟林会之；荆州刺史刘道规击破谦，谦败死。
+    sources:
+      - work: 资治通鉴
+        part: 卷115·晋纪三十七·义熙六年
+        kind: classic
+  - id: qiaozong-zisi-413
+    label: 朱龄石伐蜀自缢
+    year: 413
+    yearAccuracy: exact
+    note: 六月朱龄石至白帝发函书，诸军悉从外水取成都；纵遣谯道福镇涪城备内水，侯晖、谯诜屯平模，晋军攻破之；纵往投道福，道福怒投剑中其马鞍，纵乃去自缢死，巴西人王志斩其首送龄石。
+    sources:
+      - work: 资治通鉴
+        part: 卷116·晋纪三十八·义熙九年
+        kind: classic
+      - work: 晋书
+        part: 卷100·谯纵传
+        kind: classic
 ---
 
 谯纵是巴西南充人，祖父谯献之在西土有声望；他本人少时谨慎，蜀人爱重，曾任安西府参军。义熙元年，益州刺史毛璩派他与侯晖等率诸县氐兵东下；侯晖等因梁州人不愿远征而生异志，与阳昧谋图毛璩，反而逼谯纵做首领。谯纵惧怕到投水，被侯晖救出后仍遭军队挟持上车。起兵起于胁迫，不等于他后来没有主动经营政权。

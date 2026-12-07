@@ -21,6 +21,33 @@ sources:
   - work: 晋书
     part: 卷032·明穆庾皇后
     kind: classic
+experiences:
+  - id: yuchen-jianwei-308
+    label: 永嘉初为建威将军守会稽
+    year: 308
+    yearAccuracy: approx
+    yearNote: 本传作「永嘉初」（永嘉元年为307，约307-310），未系年，approx。
+    note: 琛永嘉初为建威将军，过江为会稽太守；任虞预为主簿，从其减徭薄赋、宽刑省役、约束迎送人船之议并施行，庾亮少时亦随父在会稽。
+    sources:
+      - work: 晋书
+        part: 卷093·外戚·庾琛
+        kind: classic
+      - work: 晋书
+        part: 卷082·虞预
+        kind: classic
+      - work: 晋书
+        part: 卷073·庾亮
+        kind: classic
+  - id: yuchen-junzijiu-315
+    label: 征丞相军谘祭酒卒官
+    year: 315
+    yearAccuracy: approx
+    yearNote: 本传未系年；司马睿立丞相府约在建兴末建武初（315-317前后），姑approx系于315，不以定卒年。
+    note: 琛征为丞相军谘祭酒，卒于官；以后父追赠左将军，妻毌丘氏追封鄉君，子亮陈先志不受。
+    sources:
+      - work: 晋书
+        part: 卷093·外戚·庾琛
+        kind: classic
 ---
 
 庾琛字子美，是明穆庾皇后的父亲；兄长庾袞另见《孝友传》。永嘉初，他任建威将军，过江后出任会稽太守，之后被征为丞相军谘祭酒，最终卒于官。外戚传没有说明他任职期间的具体战事，只能确认其由地方守官进入丞相府，未留下可以确定寿年的记载。

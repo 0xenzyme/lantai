@@ -17,6 +17,31 @@ sources:
   - work: 晋书
     part: 卷010·安帝纪
     kind: classic
+experiences:
+  - id: tanpz-qibing-404
+    label: 从刘裕举义讨桓玄
+    year: 404
+    yearAccuracy: exact
+    note: 二月刘裕与何无忌、魏咏之、檀凭之、诸葛长民等合谋起兵京口；凭之与刘毅俱以私丧在身墨绖从义，裕以为建武将军；众推裕为盟，以孟昶守京口、凭之为司马，丁巳裕帅二州之众千七百人军于竹里。
+    sources:
+      - work: 资治通鉴
+        part: 卷113·晋纪三十五·元兴三年
+        kind: classic
+      - work: 晋书
+        part: 卷085·檀凭之传
+        kind: classic
+  - id: tanpz-luoluoqiao-404
+    label: 罗落桥战殁
+    year: 404
+    yearAccuracy: exact
+    note: 三月戊午朔裕军与吴甫之遇于江乘，斩甫之进至罗落桥；皇甫敷帅数千人逆战，宁远将军檀凭之败死；裕旋斩皇甫敷，以凭之所领兵配其从子参军檀祗。
+    sources:
+      - work: 资治通鉴
+        part: 卷113·晋纪三十五·元兴三年
+        kind: classic
+      - work: 晋书
+        part: 卷085·檀凭之传
+        kind: classic
 ---
 
 檀凭之字庆子，高平人，少年时便有志气和力量，家内和睦严整，为时人称道。他抚养从兄之子檀韶等五人；这些孩子年幼丧父，凭之待他们如同亲生。早年他任会稽王驃骑行参军，转为桓修长流参军，兼东莞太守并加宁远将军，逐渐进入京口军府的军事网络。

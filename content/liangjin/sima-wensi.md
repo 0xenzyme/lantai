@@ -31,6 +31,37 @@ sources:
   - work: 資治通鑑
     part: 卷124·宋紀六·元嘉十九年
     kind: classic
+experiences:
+  - id: wensi-songjiangling-414
+    label: 执送江陵训厉
+    year: 414
+    yearAccuracy: exact
+    note: 文思在建康性凶暴好通轻侠；三月有司奏擅捶杀国吏，诏诛其党而宥思；刘裕执文思送休之令自训厉，意欲休之杀之；休之但表废文思并与裕书陈谢，裕由是不悦，以孟怀玉兼督豫州六郡以备之。
+    sources:
+      - work: 資治通鑑
+        part: 卷116·晉紀三十八·義熙十年
+        kind: classic
+  - id: wensi-jiangjin-415
+    label: 江津统四万众拒刘裕
+    year: 415
+    yearAccuracy: exact
+    note: 三月壬午裕帅诸将济江攻江陵，鲁轨、司马文思将休之兵四万临峭岸置阵，军士无能登者；裕自被甲欲登为谢晦所抱，胡籓以刀头穿岸先登，休之兵大溃。
+    sources:
+      - work: 資治通鑑
+        part: 卷117·晉紀三十九·義熙十一年
+        kind: classic
+  - id: wensi-benqin-wei-415
+    label: 奔秦后随父降魏
+    year: 415
+    yearAccuracy: exact
+    note: 五月甲午休之、宗之、轨及谯王文思等俱奔秦；417年刘裕灭后秦，文思与休之等诣魏长孙嵩降。
+    sources:
+      - work: 資治通鑑
+        part: 卷117·晉紀三十九·義熙十一年
+        kind: classic
+      - work: 資治通鑑
+        part: 卷118·晉紀四十·義熙十三年
+        kind: classic
 ---
 
 司马文思本为司马休之长子。桓玄害死谯忠王司马尚之；桓玄随后上疏，称闵王不应绝嗣。安帝反正，追赠尚之卫将军，并以文思承嗣，袭封谯郡王。此后文思以“谯王”身份居于建康，父亲休之当时在江陵。

@@ -17,6 +17,64 @@ sources:
   - work: 资治通鉴
     part: 卷088·晋纪十
     kind: classic
+experiences:
+  - id: zhouqi-taobing-303
+    label: 太安二年举兵讨石冰
+    year: 303
+    yearAccuracy: exact
+    note: 十二月议郎周玘与前南平内史王矩起兵江东讨石冰，推前吴兴太守顾秘都督扬州九郡诸军事，杀冰所署将吏；临阵斩羌毒，贺循、葛洪、甘卓等皆起兵应秘。
+    sources:
+      - work: 资治通鉴
+        part: 卷085·晋纪七·公元303年
+        kind: classic
+      - work: 晋书
+        part: 卷058·周处附子玘
+        kind: classic
+  - id: zhouqi-pingbing-304
+    label: 合攻石冰于建康扬徐平
+    year: 304
+    yearAccuracy: exact
+    note: 陈敏与石冰战数十合所向皆捷，遂与玘合攻冰于建康；三月冰北走，云司马张统斩冰以降，扬、徐二州平；玘散众还家不言功赏。
+    sources:
+      - work: 资治通鉴
+        part: 卷085·晋纪七·公元304年
+        kind: classic
+  - id: zhouqi-neiying-307
+    label: 为内应平陈敏之乱
+    year: 307
+    yearAccuracy: exact
+    note: 陈敏据江东署玘安丰太守，玘称疾不之郡；密遣使报征东大将军刘准请发兵临江，己为内应剪发为信，密使钱广杀敏弟昶，与顾荣、甘卓共攻敏，敏众溃被斩。
+    sources:
+      - work: 资治通鉴
+        part: 卷086·晋纪八·永嘉元年
+        kind: classic
+      - work: 晋书
+        part: 卷058·周处附子玘
+        kind: classic
+  - id: zhouqi-qianhui-310
+    label: 讨钱璯三定江南置义兴郡
+    year: 310
+    yearAccuracy: exact
+    note: 建威将军钱璯谋反寇阳羡，睿遣将军郭逸等讨之；玘纠合乡里与逸等共讨璯斩之，传首建康；玘三定江南，睿以玘为吴兴太守，于其乡里置义兴郡以旌之。
+    sources:
+      - work: 资治通鉴
+        part: 卷087·晋纪九·公元310年
+        kind: classic
+      - work: 晋书
+        part: 卷005·孝怀帝纪
+        kind: classic
+  - id: zhouqi-zu-313
+    label: 谋诛执政事泄忧愤而卒
+    year: 313
+    yearAccuracy: exact
+    note: 玘宗族强盛，琅邪王睿颇疑惮之，睿左右多用中州士人驾御吴人；玘自以失职又为刁协所轻，阴与其党谋诛执政以诸南士代之；事泄忧愤发背而卒，将死谓子勰曰「杀我者诸伧子」。
+    sources:
+      - work: 资治通鉴
+        part: 卷088·晋纪十·公元313年
+        kind: classic
+      - work: 晋书
+        part: 卷058·周处附子玘
+        kind: classic
 ---
 
 周玘字宣佩，是周处长子。晋书称他强毅沈断、有父风，但文学不及其父；他闭门洁己，不妄交游，弱冠时州郡征召而不就。刺史到任后虚己备礼相邀，周玘才接受别驾从事，后来举秀才、任议郎。他的势力既来自地方宗族，也来自多次平乱积累的声望。

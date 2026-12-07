@@ -20,6 +20,49 @@ sources:
   - work: 新唐书
     part: 卷072中·宰相世系表
     kind: classic
+experiences:
+  - id: guobao-xinfu-395
+    label: 道子引为心腹朋党竞起
+    year: 395
+    yearAccuracy: exact
+    note: 孝武帝恶道子而擢王恭、殷仲堪、王珣等居内外要任以防之；道子亦引王国宝及其从弟琅邪内史王绪为心腹，朋党竞起，无复向时友爱之欢。
+    sources:
+      - work: 资治通鉴
+        part: 卷108·晋纪三十·公元395年
+        kind: classic
+  - id: guobao-fuwu-396
+    label: 孝武帝崩复事道子
+    year: 396
+    yearAccuracy: exact
+    note: 孝武帝暴崩，国宝夜叩禁门欲入为遗诏，侍中王爽拒之乃止；及帝崩，国宝复事道子，与王绪共为邪谄，参管朝权威震内外，并为时之所疾。
+    sources:
+      - work: 资治通鉴
+        part: 卷108·晋纪三十·太元二十一年
+        kind: classic
+      - work: 晋书
+        part: 卷075·王湛传附国宝
+        kind: classic
+  - id: guobao-zuopu-397
+    label: 隆安元年为左仆射领选
+    year: 397
+    yearAccuracy: exact
+    note: 正月己亥朔安帝加元服改元，以领军将军国宝为左仆射领选，仍加后将军、丹杨尹；会稽王道子悉以东宫兵配国宝使领之。
+    sources:
+      - work: 资治通鉴
+        part: 卷109·晋纪三十一·隆安元年
+        kind: classic
+  - id: guobao-cisi-397
+    label: 王恭举兵被赐死
+    year: 397
+    yearAccuracy: exact
+    note: 四月甲戌王恭上表罪状国宝举兵讨之；绪劝国宝矫相王之命召王珣、车胤杀之，国宝不敢害；道子委罪国宝，遣谯王尚之收付廷尉，甲申赐国宝死、斩绪于市，恭乃罢兵。
+    sources:
+      - work: 资治通鉴
+        part: 卷109·晋纪三十一·隆安元年
+        kind: classic
+      - work: 晋书
+        part: 卷075·王湛传附国宝
+        kind: classic
 ---
 
 王国宝是太原晋阳王氏后裔、王坦之之子。少无士操，不修廉隅；妻父谢安厌其倾侧，常压抑不用。其从妹为会稽王司马道子妃，王国宝由此与道子游处。范宁是他的舅父，王国宝因谄媚侍奉道子，担心范宁不接纳自己，便在两人之间挑拨，亲族关系因此疏离。范宁曾劝孝武帝黜退王国宝；王国宝于是通过袁悦之借尼支妙音向太子之母陈淑媛传书，称自己忠谨、应受信任。孝武帝得知后托称其他罪名杀袁悦之，王国宝因此大惧。

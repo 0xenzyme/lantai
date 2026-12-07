@@ -17,6 +17,49 @@ sources:
   - work: 晋书
     part: 卷074·桓冲传附桓谦
     kind: classic
+experiences:
+  - id: huanqian-jingzhou-402
+    label: 除荆州刺史安抚荆楚
+    year: 402
+    yearAccuracy: exact
+    note: 朝廷将讨桓玄，以桓氏世为荆土所附、冲有遗惠，乃自骠骑司马除谦都督荆益宁梁四州诸军事、荆州刺史；张法顺劝元显令牢之杀谦兄弟以示无贰，元显曰「今非牢之无以知玄」不从。
+    sources:
+      - work: 资治通鉴
+        part: 卷112·晋纪三十四·元兴元年
+        kind: classic
+      - work: 晋书
+        part: 卷074·桓冲传附桓谦
+        kind: classic
+  - id: huanqian-lushang-403
+    label: 楚国建后录尚书事
+    year: 403
+    yearAccuracy: exact
+    note: 九月殷仲文、卞范之劝玄受禅，以谦为侍中、开府、录尚书事；谦私问彭城内史刘裕曰楚王勋德隆重朝廷之情咸谓宜有揖让卿以为何如，裕答楚王勋德盖世乘运禅代有何不可。
+    sources:
+      - work: 资治通鉴
+        part: 卷113·晋纪三十五·公元403年
+        kind: classic
+  - id: huanqian-dongling-404
+    label: 屯东陵拒义军
+    year: 404
+    yearAccuracy: exact
+    note: 玄东还，加扬州刺史新安王谦征讨都督；使谦及游击将军何澹之屯东陵，卞范之屯覆舟山西，众合二万；裕进至覆舟山东数道并前大破之；裕入建康止谦故营。
+    sources:
+      - work: 资治通鉴
+        part: 卷113·晋纪三十五·元兴三年
+        kind: classic
+  - id: huanqian-zhijiang-410
+    label: 募众屯枝江兵败被斩
+    year: 410
+    yearAccuracy: exact
+    note: 谯纵以谦为荆州刺史、谯道福为梁州刺史帅众二万寇荆州，秦遣苟林会之；谦于道召募义旧，民投之者二万人屯枝江；刘道规会将士晓喻去就，率军水陆并进袭谦，谦军大败乘单船走，追斩之。
+    sources:
+      - work: 资治通鉴
+        part: 卷115·晋纪三十七·义熙六年
+        kind: classic
+      - work: 晋书
+        part: 卷074·桓冲传附桓谦
+        kind: classic
 ---
 
 桓谦字敬祖，是桓冲七子之一。晋书称其“详正有器望”，初因父功封宜阳县开国侯，历任辅国将军、吴国内史。孙恩之乱时他出奔无锡，后来被征为尚书；元显又引为咨议参军，转司马。桓谦的仕履先后跨越东晋朝廷与桓玄政权。

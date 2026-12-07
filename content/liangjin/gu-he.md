@@ -14,6 +14,39 @@ sources:
   - work: 晋书
     part: 卷083·顾和传
     kind: classic
+experiences:
+  - id: guhe-yushizhongcheng-335
+    label: 咸康初拜御史中丞劾戴抗
+    year: 335
+    yearAccuracy: approx
+    yearNote: 本传作「咸康初」（咸康元年为335），approx。
+    note: 咸康初拜御史中丞，劾奏尚书左丞戴抗赃污百万付法议罪，并免尚书傅玩、郎刘佣官，百僚惮之；迁侍中，又奏改冕旒饰用玉珠，成帝下太常改之。
+    sources:
+      - work: 晋书
+        part: 卷083·顾和传
+        kind: classic
+  - id: guhe-nanbeijiao-342
+    label: 康帝即位议亲郊
+    year: 342
+    yearAccuracy: approx
+    yearNote: 康帝于咸康八年六月即位（342），议南北郊在即位之初，本传未系月，approx。
+    note: 康帝即位将祀南北郊，和议以为车驾宜亲行，帝从之皆躬亲行礼；迁尚书仆射以母老固辞，诏听暮出朝还。
+    sources:
+      - work: 晋书
+        part: 卷083·顾和传
+        kind: classic
+  - id: guhe-zu-351
+    label: 永和七年卒谥穆
+    year: 351
+    yearAccuracy: exact
+    note: 永和七年四月加尚书令顾和开府仪同三司；秋七月尚书令、左光禄大夫、开府仪同三司顾和卒，年六十四；追赠侍中、司空，谥曰穆。
+    sources:
+      - work: 晋书
+        part: 卷083·顾和传
+        kind: classic
+      - work: 晋书
+        part: 卷008·穆帝纪永和七年
+        kind: classic
 ---
 
 顾和字君孝，是侍中顾众的族子。曾祖顾容任吴荆州刺史，祖父顾相任临海太守；顾和两岁丧父，孩提时便有清操。族叔顾荣很看重他，称他是顾氏“麒麟”，认为他将振兴家族；顾荣又拿他与族中同辈顾球相比，称其才具更胜。
