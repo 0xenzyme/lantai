@@ -58,8 +58,9 @@ experiences:
       - *a1
   - id: tianchang-qingtao
     label: 请讨陈恒
-    yearAccuracy: unknown
-    event: tianchang-shijun
+    year: -481
+    yearAccuracy: exact
+    yearNote: 左传哀公十四年（前481）夏齐陈恒弑简公，孔子沐浴而朝请讨；论语宪问同记其事。
     note: 陈恒弑齐简公后，请鲁哀公出兵讨伐；告三桓而未获允。
     sources:
       - work: 論語
