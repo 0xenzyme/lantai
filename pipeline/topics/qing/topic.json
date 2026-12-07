@@ -1183,6 +1183,31 @@
     {
       "id": "gong-zizhen",
       "lane": "literati"
+    },
+    {
+      "id": "literati",
+      "name": "文学 · 艺术 · 科技",
+      "note": "P3-11 新建扬州画坛人物（金农、李鱓、罗聘、高凤翰、陈撰）建议入 qing topic 既有 literati 泳道，与 zheng-xie 同列"
+    },
+    {
+      "id": "jin-nong",
+      "lane": "literati"
+    },
+    {
+      "id": "li-shan",
+      "lane": "literati"
+    },
+    {
+      "id": "luo-pin",
+      "lane": "literati"
+    },
+    {
+      "id": "gao-fenghan",
+      "lane": "literati"
+    },
+    {
+      "id": "chen-zhuan",
+      "lane": "literati"
     }
   ],
   "relationTypes": [
@@ -3395,6 +3420,288 @@
       "target": "wang-zhong",
       "type": "peer",
       "note": "孔广森骈体兼有汉魏六朝初唐之胜，本传称「江都读之叹为绝手」，江都即时任骈文大家之汪中（汪中字容甫，江都人，自有传，卷481·孔广森传、汪中传）"
+    },
+    {
+      "source": "hong-ren-gan",
+      "target": "chen-yu-cheng",
+      "type": "peer",
+      "note": "咸丰十一年同援安庆：伪干王洪仁玕与章王林绍璋率二万自新安渡至横山铺、练潭，至马踏石窜安庆与玉成会解城围，被多隆阿分击击败（卷475·洪秀全传）"
+    },
+    {
+      "source": "hong-ren-gan",
+      "target": "duo-long-a",
+      "type": "rival",
+      "note": "多隆阿自桐城挂车河进攻安庆援寇林绍璋等，逼溺菜子湖无数；后再破玉成、洪仁玕挂车河八垒，仁玕随玉成败奔桐城（卷475·洪秀全传）"
+    },
+    {
+      "source": "hong-ren-gan",
+      "target": "shen-baozhen",
+      "type": "rival",
+      "note": "同治三年江宁、杭州相继克复后，沈葆桢令席宝田追剿黄文金拥洪福瑱窜江西之众，至石城大破之，阵擒洪仁玕、洪仁政、黄文英等（卷413·沈葆桢传）"
+    },
+    {
+      "source": "feng-yunshan",
+      "target": "hong-xiuquan",
+      "type": "peer",
+      "note": "同邑同师朱九畴所倡上帝会；秀全赴香港入耶稣教后旋偕云山传教至广西桂平，冯云山读书多智计，部署队伍、筹划攻守（卷475·洪秀全传）"
+    },
+    {
+      "source": "feng-yunshan",
+      "target": "xiao-chao-gui",
+      "type": "peer",
+      "note": "咸丰元年闰八月永安僭号太平天国，冯云山封南王、萧朝贵封西王，与杨秀清、韦昌辉、石达开同列初封五王（卷475·洪秀全传）"
+    },
+    {
+      "source": "feng-yunshan",
+      "target": "jiang-zhongyuan",
+      "type": "rival",
+      "note": "咸丰二年冯云山、罗大纲先驱陷兴安、全州将顺流趋长沙，浙江知县江忠源御之蓑衣渡，冯云山中炮死，太平军退走道州（卷475·洪秀全传）"
+    },
+    {
+      "source": "xiao-chao-gui",
+      "target": "hong-xiuquan",
+      "type": "kin",
+      "note": "卷475明书「秀全妹婿蕭朝貴及楊秀清、韋昌輝皆家桂平，與相結納」；妹婿为洪秀全姻亲（卷475·洪秀全传）"
+    },
+    {
+      "source": "hong-tianguifu",
+      "target": "hong-xiuquan",
+      "type": "kin",
+      "note": "秀全子，秀全生时即号其子为幼主，或曰本名天贵福；金陵城破秀全死后年十六袭伪位（卷475·洪秀全传）"
+    },
+    {
+      "source": "hong-tianguifu",
+      "target": "li-xiu-cheng",
+      "type": "peer",
+      "note": "同治三年六月十六日江宁城破当夜，忠王李秀成携秀全幼主从城垣倒口遁去，并以己马与之乘以行（卷475·洪秀全传）"
+    },
+    {
+      "source": "hong-tianguifu",
+      "target": "shen-baozhen",
+      "type": "rival",
+      "note": "同治三年沈葆桢令席宝田追剿至石城，大破之，搜获洪福瑱于荒谷中，槛送南昌伏诛（卷413·沈葆桢传）"
+    },
+    {
+      "source": "chen-yu-cheng",
+      "target": "hong-xiuquan",
+      "type": "ruler-subject",
+      "note": "洪秀全命玉成为前军主将、以潜太黄宿为根据牵制上游楚军；金陵困急时因李秀成之请封玉成英王，赐八方黄金印便宜行事（卷475·洪秀全传）"
+    },
+    {
+      "source": "chen-yu-cheng",
+      "target": "miao-peilin",
+      "type": "rival",
+      "note": "同治元年庐州败后玉成奔寿州乞援，苗沛霖阴受伪封却缚玉成献颍州胜保大营，玉成伏诛；秀成闻之顿足叹「吾無助矣」（卷21·穆宗本纪一，卷475·洪秀全传）"
+    },
+    {
+      "source": "chen-yu-cheng",
+      "target": "duo-long-a",
+      "type": "rival",
+      "note": "咸丰十一年挂车河、棋盘岭八垒为多隆阿设伏所破；同治元年四月戊寅多隆阿军克庐州，玉成遁寿州境被苗沛霖诱擒（卷21·穆宗本纪一，卷475·洪秀全传）"
+    },
+    {
+      "source": "li-shixian",
+      "target": "li-xiu-cheng",
+      "type": "peer",
+      "note": "咸丰十年伪侍王李世贤与忠王李秀成纠众数十万围祁门；同治三年秀成会李侍贤犯江西，趣侍贤持二十日粮道长兴广德入江西（卷412·左宗棠传，卷475·洪秀全传）"
+    },
+    {
+      "source": "li-shixian",
+      "target": "zuo-zongtang",
+      "type": "rival",
+      "note": "左宗棠还师击断祁门饷道之寇，大战于乐平、鄱阳，殭屍十余万，李世贤易服逃，徽州贼亦遁浙江，江皖军势始振（卷412·左宗棠传）"
+    },
+    {
+      "source": "li-shixian",
+      "target": "zeng-guoquan",
+      "type": "rival",
+      "note": "同治元年曾国荃军逼金陵，秀全趣浙酋李世贤还救江宁；江宁援寇大举犯垒以锐卒突雨花台，国荃拔卡纵击大破之（卷475·洪秀全传）"
+    },
+    {
+      "source": "lai-wenguang",
+      "target": "seng-ge-lin-qin",
+      "type": "rival",
+      "note": "同治三年十一月僧格林沁督军追剿，粵匪赖文光与捻酋牛洛红、任柱等窜踞襄阳黄龙垱、峪山，邓州唐坡官军追击；其后僧军追捻日行百里往返三千余里，四年四月曹州北高庄遇害（卷404·僧格林沁传）"
+    },
+    {
+      "source": "lai-wenguang",
+      "target": "ren-huabang",
+      "type": "peer",
+      "note": "东捻任、赖合股：同治五年十二月己丑郭松林等大破任、赖诸匪于德安；六年正月任、赖诸匪窜孝感，十一月赣榆之役任柱伏诛、赖文光旋亦被获（卷21·穆宗本纪一，卷22·穆宗本纪二）"
+    },
+    {
+      "source": "lai-wenguang",
+      "target": "zhang-zongyu",
+      "type": "peer",
+      "note": "同治三年九月戊辰纪书捻首张总愚及赖、任各逆窜扰豫鲁；十一月癸亥赖、任各匪窜舞阳、郾城与张总愚股合，谕鄂豫夹击（卷21·穆宗本纪一）"
+    },
+    {
+      "source": "zhang-zongyu",
+      "target": "zhang-luo-xing",
+      "type": "kin",
+      "note": "卷404明书「捻匪張洛行之侄總愚擾河南，令蘇克金率馬隊往會剿」；张宗禹为张洛行之侄（卷404·僧格林沁传）"
+    },
+    {
+      "source": "zhang-zongyu",
+      "target": "seng-ge-lin-qin",
+      "type": "rival",
+      "note": "同治二年僧格林沁驻军镇慑、令苏克金会剿张总愚；同治三年正月癸丑豫军剿张总愚赵庄山口失利，十月丙子张总愚由鲁山南召南窜（卷404·僧格林沁传，卷21·穆宗本纪一）"
+    },
+    {
+      "source": "zhang-zongyu",
+      "target": "li-hongzhang",
+      "type": "rival",
+      "note": "同治七年正月西捻张总愚由山右渡河北窜定州京师大震，鸿章督军入直，掘捷地壩泄运水筑长墙圈围；七月乙酉张总愚赴水死，捻匪平（卷411·李鸿章传，卷22·穆宗本纪二）"
+    },
+    {
+      "source": "zhang-zongyu",
+      "target": "zeng-guofan",
+      "type": "rival",
+      "note": "同治四年三月壬戌曾国藩移军济宁，督剿张总愚（卷21·穆宗本纪一）"
+    },
+    {
+      "source": "miao-peilin",
+      "target": "seng-ge-lin-qin",
+      "type": "rival",
+      "note": "苗沛霖倔强淮北，张洛行伏诛后惧请散练归农，僧军北行又袭攻蚌埠、怀远、寿州围蒙城；同治二年十月僧格林沁督军讨之，十一月丁未攻剿诛之（卷404·僧格林沁传，卷21·穆宗本纪一）"
+    },
+    {
+      "source": "miao-peilin",
+      "target": "zhang-luo-xing",
+      "type": "peer",
+      "note": "淮北两大捻团相继为僧军所灭：卷404记「沛霖倔強淮北，當張洛行伏誅，懼，請散練歸農」，洛行雉河集覆灭后苗练旋亦被讨平（卷404·僧格林沁传）"
+    },
+    {
+      "source": "zhang-luo-xing",
+      "target": "seng-ge-lin-qin",
+      "type": "rival",
+      "note": "同治元年二月亳捻张洛行合长枪会匪西窜，僧格林沁率马队追至河南杞县许冈大破之；二年二月己丑僧军克雉河集贼巢，张洛行伏诛，亲王世袭罔替（卷404·僧格林沁传，卷21·穆宗本纪一）"
+    },
+    {
+      "source": "ren-huabang",
+      "target": "seng-ge-lin-qin",
+      "type": "rival",
+      "note": "同治三年十一月僧格林沁督军追剿，捻匪牛洛红、任柱、李允与粵匪赖文光等窜踞襄阳黄龙垱、峪山，官军进击小挫后邓州唐坡激战；僧格林沁后追捻至曹州遇害（卷404·僧格林沁传）"
+    },
+    {
+      "source": "lin-qing",
+      "target": "li-wen-cheng",
+      "type": "peer",
+      "note": "嘉庆十八年九月滑县八卦教匪李文成纠众谋逆，与伏居京城之林清约期内外相应；那彦成传概括为「林清糾黨犯禁門」，清既诛乃发京兵（卷16·仁宗本纪，卷367·那彦成传）"
+    },
+    {
+      "source": "lin-qing",
+      "target": "jia-qing",
+      "type": "rival",
+      "note": "嘉庆十八年九月戊寅林清党陈爽数十人突入紫禁城将逼内宫，仁宗下诏罪己称「大內突有非常之事」；辛巳首逆林清就擒，丙戌伏诛（卷16·仁宗本纪）"
+    },
+    {
+      "source": "li-wen-cheng",
+      "target": "na-yancheng",
+      "type": "rival",
+      "note": "滑县变起后命那彦成为钦差大臣剿贼河南；嘉庆十八年十一月那彦成奏攻克道口贼巢进围滑城，戊子奏杨芳等攻克司寨山贼寨歼毙首犯李文成（卷16·仁宗本纪，卷367·那彦成传）"
+    },
+    {
+      "source": "li-wen-cheng",
+      "target": "yang-yu-chun",
+      "type": "rival",
+      "note": "嘉庆十八年九月召杨遇春统兵北上，以提督杨遇春、总兵杨芳带兵协剿河南；那彦成传称其督师率杨遇春、杨芳等讨李文成，司寨之破杨芳与有力（卷16·仁宗本纪，卷367·那彦成传）"
+    },
+    {
+      "source": "wang-lun-qing",
+      "target": "qian-long",
+      "type": "rival",
+      "note": "乾隆三十九年九月乙卯寿张奸民王伦谋逆，高宗命徐绩剿捕、舒赫德先赴山东，又遣拉旺多尔济、阿思哈带健锐火器营兵会剿；丙子临清贼平，王伦自焚死（卷13·高宗本纪）"
+    },
+    {
+      "source": "lin-shuang-wen",
+      "target": "fu-kang-an",
+      "type": "rival",
+      "note": "福康安为将军赴台援诸罗，与爽文部战于崙仔顶解围，又督兵追捕；乾隆五十三年二月甲午获林爽文，三月壬申伏诛（卷15·高宗本纪，卷329·柴大纪传）"
+    },
+    {
+      "source": "lin-shuang-wen",
+      "target": "hai-lan-cha",
+      "type": "rival",
+      "note": "海兰察随福康安赴援，分攻大埔林诸庄、会师解诸罗围，督兵追捕林爽文；五十三年二月获爽文，赏海兰察御用佩囊，旋再赏紫缰珊瑚朝珠（卷15·高宗本纪，卷329·柴大纪传）"
+    },
+    {
+      "source": "cai-qian",
+      "target": "ruan-yuan",
+      "type": "rival",
+      "note": "巡抚阮元与李长庚议夷艇高大、水师战舰不能制，集捐十余万金造大舰三十号曰霆船配炮四百余，连败蔡牵等于海上；后又与王得禄邱良功同心灭贼（卷350·邱良功传）"
+    },
+    {
+      "source": "cai-qian",
+      "target": "jia-qing",
+      "type": "rival",
+      "note": "仁宗屡遣将剿办蔡牵：嘉庆十年蔡牵扰鹿耳门得旨追擒务获；十四年八月黑水洋合击，蔡牵落海淹毙，东南海盗息（卷16·仁宗本纪）"
+    },
+    {
+      "source": "ga-er-dan-ce-ling",
+      "target": "yong-zheng",
+      "type": "rival",
+      "note": "雍正七年三月丙申世宗以准噶尔噶尔丹策零稔恶藏奸终为边患，命傅尔丹、岳钟琪两路进讨；八年策零遣使通问暂缓师期，十年入寇败于额尔德尼昭，自推河窜走（卷9·世宗本纪，卷291·傅鼐传）"
+    },
+    {
+      "source": "luo-bu-cang-dan-jin",
+      "target": "nian-gengyao",
+      "type": "rival",
+      "note": "雍正元年青海诸台吉为罗卜藏丹津所偪内奔，敕川陕总督年羹尧备兵进讨；二年青海平，封年羹尧一等公（卷9·世宗本纪，卷522·青海额鲁特）"
+    },
+    {
+      "source": "luo-bu-cang-dan-jin",
+      "target": "yue-zhong-qi",
+      "type": "rival",
+      "note": "雍正二年诏以岳钟琪为奋威将军专征青海；钟琪侦罗卜藏丹津走乌兰木和尔分兵驰击，擒其母阿尔泰，丹津偕贼党分道窜，走准噶尔（卷9·世宗本纪，卷522·青海额鲁特）"
+    },
+    {
+      "source": "luo-bu-cang-dan-jin",
+      "target": "yong-zheng",
+      "type": "rival",
+      "note": "雍正元年世宗谕年羹尧声讨罗卜藏丹津，区别胁从首恶；二年青海平定后丹津遁走准噶尔，青海始靖（卷9·世宗本纪，卷522·青海额鲁特）"
+    },
+    {
+      "source": "luo-pin",
+      "target": "jin-nong",
+      "type": "mentor",
+      "note": "清史稿卷504：从农游，称高足弟子；歿后罗聘搜辑金农杂文编为集"
+    },
+    {
+      "source": "li-shan",
+      "target": "chen-zhuan",
+      "type": "peer",
+      "note": "清史稿卷504：与鱓齐名，写梅尤雋逸"
+    },
+    {
+      "source": "li-shan",
+      "target": "zheng-xie",
+      "type": "peer",
+      "note": "清史稿卷504：燮同县李鱓，附于郑燮传后"
+    },
+    {
+      "source": "jin-nong",
+      "target": "zheng-xie",
+      "type": "peer",
+      "note": "清史稿卷504：扬州游士所聚名流竞逐，尤著者为高凤翰、郑燮、金农、罗聘等并列"
+    },
+    {
+      "source": "gao-fenghan",
+      "target": "zheng-xie",
+      "type": "peer",
+      "note": "清史稿卷504：扬州名流尤著者名单，高凤翰居首"
+    },
+    {
+      "source": "gao-fenghan",
+      "target": "jin-nong",
+      "type": "peer",
+      "note": "清史稿卷504：扬州名流尤著者名单并称"
+    },
+    {
+      "source": "luo-pin",
+      "target": "zheng-xie",
+      "type": "peer",
+      "note": "清史稿卷504：扬州名流尤著者名单并称"
     }
   ],
   "events": [

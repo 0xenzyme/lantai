@@ -18,6 +18,41 @@ sources:
   - work: 清史稿
     part: 卷475·洪秀全传
     kind: classic
+experiences:
+  - id: htf-xiwei-1864
+    label: 秀全死后袭伪位
+    year: 1864
+    yearAccuracy: exact
+    note: 同治三年六月十六日曾国荃军克江宁，秀全服毒死秘不发丧，其子年十六随即袭伪位；当夜李秀成携秀全幼子从城垣倒口遁去，并以己马与之乘以行。
+    sources:
+      - work: 清史稿
+        part: 卷475·洪秀全传
+        kind: classic
+  - id: htf-huzhou-1864
+    label: 入湖州，余部拥走江西
+    year: 1864
+    yearAccuracy: exact
+    note: 同治三年秋七月，纪书「福瑱入湖州」；其后黄文金等挟幼主由宁国趋昌化白牛桥，约同窜徽境，余部由遂安、开化遁入江西。
+    sources:
+      - work: 清史稿
+        part: 卷21·穆宗本纪一
+        kind: classic
+      - work: 清史稿
+        part: 卷475·洪秀全传
+        kind: classic
+  - id: htf-shicheng-1864
+    label: 石城被获伏诛
+    year: 1864
+    yearAccuracy: approx
+    yearNote: 本传记席宝田追寇于石城、游击周家良搜获秀全幼子于黄谷槛致南昌诛之，系于九月；穆宗本纪系「獲洪福瑱於石城，誅之」于冬十月辛未，两处月份不同，故标 approx。
+    note: 同治三年，席宝田追剿至石城，搜获洪福瑱，槛送南昌伏诛，洪氏遂灭。
+    sources:
+      - work: 清史稿
+        part: 卷21·穆宗本纪一
+        kind: classic
+      - work: 清史稿
+        part: 卷475·洪秀全传
+        kind: classic
 ---
 
 洪秀全生前称其子为幼主，《清史稿》称其本名“或曰天贵福”。史稿还解释“洪福瑱”之称：印文在“洪福”旁列二字，原以为“真王”，细察实为“真主”，并非“真王”。这一区分说明本传对其名号有辨析，并未把印文误合的称呼当作确定本名。

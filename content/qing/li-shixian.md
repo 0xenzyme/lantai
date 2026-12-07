@@ -15,6 +15,46 @@ sources:
   - work: 清史稿
     part: 卷412·左宗棠传
     kind: classic
+experiences:
+  - id: lsx-qimen-1860
+    label: 围祁门，乐平败于左宗棠
+    year: 1860
+    yearAccuracy: exact
+    note: 咸丰十年八月，与忠王李秀成纠众数十万围祁门，断曾国藩饷道；宗棠还师击之，大战于乐平、鄱阳，世贤易服逃，徽州贼亦遁浙江，江、皖军势始振。
+    sources:
+      - work: 清史稿
+        part: 卷412·左宗棠传
+        kind: classic
+  - id: lsx-yuhuatai-1862
+    label: 还救江宁，突犯雨花台
+    year: 1862
+    yearAccuracy: exact
+    note: 同治元年曾国荃军逼金陵城下，秀全趣浙酋李世贤、苏酋李秀成还救江宁；江宁援寇大举犯垒，分二十余队牵掣各军，以锐卒突雨花台，国荃拔卡纵击大破之。
+    sources:
+      - work: 清史稿
+        part: 卷475·洪秀全传
+        kind: classic
+  - id: lsx-jixi-1864
+    label: 陷绩溪，兵败转入江西
+    year: 1864
+    yearAccuracy: exact
+    note: 同治三年正月甲子李世贤窜绩溪；本传记其句合黄文金由宁国上窜陷绩溪、退踞雄路孔灵图扑徽州，为唐义训再破，县城立复；其后转入江西，五月犯抚州陷宜黄崇仁。
+    sources:
+      - work: 清史稿
+        part: 卷21·穆宗本纪一
+        kind: classic
+      - work: 清史稿
+        part: 卷475·洪秀全传
+        kind: classic
+  - id: lsx-death-1865
+    label: 被汪海洋所杀
+    year: 1865
+    yearAccuracy: exact
+    note: 同治四年八月，纪书「粵酋汪海洋殺李世賢」；此前其部据漳州、龙岩与汪海洋合兵，漳州失守后西走。
+    sources:
+      - work: 清史稿
+        part: 卷21·穆宗本纪一
+        kind: classic
 ---
 
 李世贤为洪秀全部将，封侍王。咸丰十年八月，左宗棠传记记他与忠王李秀成纠集数十万人围祁门。左宗棠率楚军经江西转战，先克德兴、婺源；围城之军又趋浮梁、景德镇，截断祁门粮道，左军还师，在乐平、鄱阳大战，李世贤易服逃走，徽州一带太平军也退入浙江。卷412以此说明江、皖局势由危转振。

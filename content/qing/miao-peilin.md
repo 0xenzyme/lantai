@@ -15,6 +15,61 @@ sources:
   - work: 清史稿
     part: 卷21·穆宗本纪一
     kind: classic
+experiences:
+  - id: mpl-shouzhou-1861
+    label: 陷寿州
+    year: 1861
+    yearAccuracy: exact
+    note: 咸丰十一年冬十月丙寅，纪书「苗沛霖陷壽州」；翁同书后以失寿州、定远褫职逮问。
+    sources:
+      - work: 清史稿
+        part: 卷21·穆宗本纪一
+        kind: classic
+  - id: mpl-capture-yucheng-1862
+    label: 诱擒陈玉成献胜保
+    year: 1862
+    yearAccuracy: exact
+    note: 同治元年四月戊寅多隆阿军克庐州，玉成遁至寿州境，苗沛霖诱擒之；本传记苗阴受伪封，缚玉成献颍州胜保大营，玉成正法。
+    sources:
+      - work: 清史稿
+        part: 卷21·穆宗本纪一
+        kind: classic
+      - work: 清史稿
+        part: 卷475·洪秀全传
+        kind: classic
+  - id: mpl-huaiyuan-mengcheng-1863
+    label: 陷怀远、围蒙城
+    year: 1863
+    yearAccuracy: exact
+    note: 同治二年四月戊寅，纪书苗沛霖陷怀远；五月戊申围蒙城。僧格林沁传记张洛行伏诛后沛霖惧请散练归农，及僧军北行又袭攻蚌埠、怀远、寿州，围蒙城，皖军不能制。
+    sources:
+      - work: 清史稿
+        part: 卷21·穆宗本纪一
+        kind: classic
+      - work: 清史稿
+        part: 卷404·僧格林沁传
+        kind: classic
+  - id: mpl-linhuai-1863
+    label: 偪临淮
+    year: 1863
+    yearAccuracy: exact
+    note: 同治二年秋七月乙巳，纪书「苗沛霖偪臨淮，唐訓方擊之」。
+    sources:
+      - work: 清史稿
+        part: 卷21·穆宗本纪一
+        kind: classic
+  - id: mpl-death-1863
+    label: 僧格林沁督军讨诛
+    year: 1863
+    yearAccuracy: exact
+    note: 同治二年十一月丁未，僧格林沁督诸军攻剿苗沛霖，诛之；僧格林沁传记十月大军进亳州连克蒋集、杨家寨，破蔡家圩后沛霖夜逾壕出逃，遭其党刺杀，王万清斩首献。
+    sources:
+      - work: 清史稿
+        part: 卷21·穆宗本纪一
+        kind: classic
+      - work: 清史稿
+        part: 卷404·僧格林沁传
+        kind: classic
 ---
 
 苗沛霖为安徽凤台人，原稿称其为诸生、结捻据淮北，所部号“苗练”。清史稿《僧格林沁传》记张洛行伏诛后，苗沛霖畏惧，曾请求解散练勇、归农；待僧格林沁北行，他又袭攻蚌埠、怀远、寿州并围蒙城。此段写出其在淮北地方武装与清廷之间反复的处境，也说明其势力并未随张洛行被捕而立即消散。

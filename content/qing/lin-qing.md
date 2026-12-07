@@ -24,6 +24,37 @@ sources:
   - work: 清史稿
     part: 卷17·宣宗本纪一
     kind: classic
+experiences:
+  - id: tianlijiao-qiyi
+    label: 天理教起事
+    yearAccuracy: unknown
+    event: tianlijiao-qiyi
+    note: 嘉庆十八年天理教起事，奸人陈爽等数十人突入紫禁城，首逆林清就擒；卷367那彦成传概括为「林清糾黨犯禁門」。
+    sources:
+      - work: 清史稿
+        part: 卷16·仁宗本纪
+        kind: classic
+  - id: lq-huaxian-plot-1813
+    label: 与李文成谋约内外相应
+    year: 1813
+    yearAccuracy: exact
+    note: 嘉庆十八年九月，河南滑县八卦教匪李文成纠众谋逆，与伏居京城的林清约期相应；那彦成传称「林清糾黨犯禁門」，林清伏诛后朝廷乃发京兵赴河南会剿。
+    sources:
+      - work: 清史稿
+        part: 卷16·仁宗本纪
+        kind: classic
+      - work: 清史稿
+        part: 卷367·那彦成传
+        kind: classic
+  - id: lq-arrest-death-1813
+    label: 就擒伏诛
+    year: 1813
+    yearAccuracy: exact
+    note: 嘉庆十八年九月戊寅，林清党陈爽数十人突入紫禁城将逼内宫，王大臣率健锐、火器营兵入尽捕斩之；辛巳首逆林清就擒，丙戌与通逆内监刘进亨等伏诛。
+    sources:
+      - work: 清史稿
+        part: 卷16·仁宗本纪
+        kind: classic
 ---
 
 直隶大兴人，习天理会，传教于畿甸。清史稿没有详载其生平早年、具体任职和起事前的活动，现存传记线索主要见于嘉庆十八年（1813）天理会事变的记载。河南滑县教首李文成谋起事时，与伏居京城的林清约定九月十五日内外同时发动；但强克捷传同时记下，李文成在初六日即被知县强克捷捕获，遭笞断胫骨、与二十四名党羽一同下狱，夜半又被牛亮臣等劫出，攻杀强克捷及其家属并据县城。因此两地并非同日同时发难，京城与滑县的行动先后应分开叙述。

@@ -16,6 +16,37 @@ sources:
   - work: 清史稿
     part: 卷358·乌大经传
     kind: classic
+experiences:
+  - id: wlq-uprising-1774
+    label: 寿张谋逆，连陷三县
+    year: 1774
+    yearAccuracy: exact
+    note: 乾隆三十九年九月乙卯，山东寿张县奸民王伦等谋逆，命山东巡抚徐绩剿捕之；传称其为乱破寿张、堂邑、阳谷，犯东昌及临清，夺粮艘为浮桥欲渡运河。
+    sources:
+      - work: 清史稿
+        part: 卷13·高宗本纪
+        kind: classic
+      - work: 清史稿
+        part: 卷324·周元理传
+        kind: classic
+  - id: wlq-linqing-siege-1774
+    label: 围临清屯闸口
+    year: 1774
+    yearAccuracy: exact
+    note: 乾隆三十九年九月戊午，命大学士舒赫德先赴山东剿捕王伦；辛酉王伦围临清，屯闸口；又命额驸拉旺多尔济、左都御史阿思哈带健锐营、火器营兵继进。
+    sources:
+      - work: 清史稿
+        part: 卷13·高宗本纪
+        kind: classic
+  - id: wlq-death-1774
+    label: 临清败平，自焚死
+    year: 1774
+    yearAccuracy: exact
+    note: 乾隆三十九年九月丙子，纪书「山東臨清賊平，王倫自焚死」；传叙其退守临清旧城后自焚身死。
+    sources:
+      - work: 清史稿
+        part: 卷13·高宗本纪
+        kind: classic
 ---
 
 山东寿张人，清水教首。乾隆三十九年八月，王伦聚众起事，攻破寿张、堂邑、阳谷，进犯东昌及临清。他夺取粮船搭成浮桥，企图渡过运河；朝廷认为畿南相连，命地方守住要害。巡抚袁理迅速赶赴故城，令布政使杨景素、总兵万朝兴、副将玛尔清阿率兵一千二百驻临清西岸，阻截叛军。

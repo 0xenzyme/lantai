@@ -16,6 +16,37 @@ sources:
   - work: 清史稿
     part: 卷329·柴大纪传
     kind: classic
+experiences:
+  - id: lsw-changhua-1786
+    label: 乱起彰化，破城陷诸罗凤山
+    year: 1786
+    yearAccuracy: exact
+    note: 乾隆五十一年十一月，林爽文乱起；与天地会魁庄烟相结谋变，因官捕焚村民怨，夜纠其徒来袭，赫生额等战死，明日遂破彰化，知府孙景燧殉焉；傍攻诸罗、凤山皆陷。
+    sources:
+      - work: 清史稿
+        part: 卷329·柴大纪传
+        kind: classic
+  - id: lsw-fucheng-zhuluo-1787
+    label: 复陷凤山犯府城，久围诸罗
+    year: 1787
+    yearAccuracy: exact
+    note: 乾隆五十二年，爽文复陷凤山，犯台湾府，柴大纪督兵民御之；屡围诸罗，朝廷改诸罗名为嘉义；四月以常青为将军、恒瑞蓝元枚参赞赴剿。
+    sources:
+      - work: 清史稿
+        part: 卷15·高宗本纪
+        kind: classic
+      - work: 清史稿
+        part: 卷329·柴大纪传
+        kind: classic
+  - id: lsw-captured-1788
+    label: 被获伏诛
+    year: 1788
+    yearAccuracy: exact
+    note: 乾隆五十三年二月甲午，获林爽文，赏福康安、海兰察御用佩囊；三月壬申林爽文伏诛，再赏福康安、海兰察紫缰、金黄辫珊瑚朝珠。
+    sources:
+      - work: 清史稿
+        part: 卷15·高宗本纪
+        kind: classic
 ---
 
 林爽文，福建漳州人，迁居台湾彰化，住大里杙。乾隆五十一年十一月乱起前，漳州人庄烟为天地会首领，林爽文与其相结，谋划起事。台湾知府孙景燧赶赴彰化，督同知县俞峻、副将赫生额、游击耿世文捕治会众，并焚毁数个村庄以示惩戒；林爽文因民怨纠集部众夜袭，赫生额等战死。次日他攻破彰化，孙景燧殉职，随后又分攻诸罗、凤山，两地皆陷。

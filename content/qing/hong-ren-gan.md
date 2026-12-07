@@ -25,6 +25,37 @@ sources:
   - work: 清史稿
     part: 卷420·席宝田传
     kind: classic
+experiences:
+  - id: hrg-anqing-relief
+    label: 率军赴安庆会解城围
+    year: 1861
+    yearAccuracy: exact
+    note: 咸丰十一年三月，与伪章王林绍璋率二万人自新安渡至横山铺、练潭一带，连营三十余里，至马踏石窜安庆，与陈玉成会解城围，被多隆阿分击击败。
+    sources:
+      - work: 清史稿
+        part: 卷475·洪秀全传
+        kind: classic
+  - id: hrg-guache-river
+    label: 与玉成再筑垒挂车河败退
+    year: 1861
+    yearAccuracy: exact
+    note: 咸丰十一年陈玉成退走后，纠合林绍璋、洪仁玕、黄文金及捻首孙葵心共三万余并力上犯，筑八垒于挂车河、棋盘岭；多隆阿分军设伏，寇败奔桐城，八垒悉平。
+    sources:
+      - work: 清史稿
+        part: 卷475·洪秀全传
+        kind: classic
+  - id: hrg-captured
+    label: 广昌白水岭被擒伏诛
+    year: 1864
+    yearAccuracy: exact
+    note: 同治三年九月，席宝田追剿湖州逃寇，大歼于广昌白水岭，擒伪干王洪仁玕、伪恤王洪仁政及伪昭王黄文英，皆伏诛；穆宗本纪系「席宝田军获贼酋洪仁玕等」于冬十月。
+    sources:
+      - work: 清史稿
+        part: 卷475·洪秀全传
+        kind: classic
+      - work: 清史稿
+        part: 卷21·穆宗本纪一
+        kind: classic
 ---
 
 秀全族弟，早岁客香港，习洋务。咸丰九年至天京，封干王，总理朝政，进《资政新篇》，主行新政。

@@ -16,6 +16,34 @@ sources:
   - work: 清史稿
     part: 卷367·那彦成传
     kind: classic
+experiences:
+  - id: lwc-huaxian-uprising-1813
+    label: 滑县谋逆，据城而叛
+    year: 1813
+    yearAccuracy: exact
+    note: 嘉庆十八年九月，河南滑县八卦教匪李文成纠众谋逆，知县强克捷捕系狱；其党冯克善、牛亮臣陷县城，克捷死之，直隶长垣、山东曹县贼党咸应。
+    sources:
+      - work: 清史稿
+        part: 卷16·仁宗本纪
+        kind: classic
+  - id: lwc-daokou-1813
+    label: 道口贼巢被克，滑城被围
+    year: 1813
+    yearAccuracy: exact
+    note: 嘉庆十八年十一月甲子，那彦成奏攻克道口贼巢，进围滑城。
+    sources:
+      - work: 清史稿
+        part: 卷16·仁宗本纪
+        kind: classic
+  - id: lwc-sizhai-death-1813
+    label: 司寨自焚死（歼毙）
+    year: 1813
+    yearAccuracy: exact
+    note: 嘉庆十八年十一月戊子，那彦成奏杨芳等攻克司寨山贼寨，歼毙首犯李文成；十二月丙午那彦成奏攻克滑城，贼渠宋元成等伏诛。
+    sources:
+      - work: 清史稿
+        part: 卷16·仁宗本纪
+        kind: classic
 ---
 
 河南滑县人，天理会教首。嘉庆十八年九月谋起事，与伏京城的林清约定十五日内外同时发动。滑县知县强克捷先获悉其谋，初六日将李文成捕获，笞断其胫，与二十四名党羽一同拘系。到了当夜，李的党众牛亮臣等劫狱将他救出，攻杀告发此事的吏员及其家属、据城而叛；强克捷与家属亦死难。李文成先被捕、后获救的经过，表明滑县事变早于原定的十五日约期，不能简写成他按约与林清同时发难。

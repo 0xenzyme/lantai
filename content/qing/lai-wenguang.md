@@ -15,6 +15,41 @@ sources:
   - work: 清史稿
     part: 卷433·吴毓兰传
     kind: classic
+experiences:
+  - id: lwg-xiangyang-1864
+    label: 与任柱合股窜襄阳樊城间
+    year: 1864
+    yearAccuracy: exact
+    note: 同治三年十一月，僧格林沁督军追剿，粵匪赖文光、邱元才、捻匪牛洛红、任柱、李允等窜踞襄阳黄龙垱、峪山，张总愚、陈大憙乘间与合图犯樊城，大军追击于邓州唐坡。
+    sources:
+      - work: 清史稿
+        part: 卷404·僧格林沁传
+        kind: classic
+      - work: 清史稿
+        part: 卷21·穆宗本纪一
+        kind: classic
+  - id: lwg-dean-1866
+    label: 德安之败
+    year: 1866
+    yearAccuracy: exact
+    note: 同治五年十二月己丑，郭松林等大破任、赖诸匪于德安；其部仍转战鄂、豫间。
+    sources:
+      - work: 清史稿
+        part: 卷21·穆宗本纪一
+        kind: classic
+  - id: lwg-gaoyou-1868
+    label: 高邮被获诛死，东捻平
+    year: 1868
+    yearAccuracy: approx
+    yearNote: 同治六年十二月戊戌纪书「淮軍剿賊高郵大捷，獲賴文光等，誅之。辛丑，東捻平」；十二月戊戌已入公历1868年初，故标 approx。卷433吴毓兰传记其为吴毓兰所获。
+    note: 同治六年败窜扬州，为吴毓兰所获；十二月戊戌淮军高邮大捷，获赖文光等诛之，东捻平。
+    sources:
+      - work: 清史稿
+        part: 卷22·穆宗本纪二
+        kind: classic
+      - work: 清史稿
+        part: 卷433·吴毓兰传
+        kind: classic
 ---
 
 赖文光原为太平军将领。清史稿《洪秀全传》列其为“伪增王”，并称他是陈玉成的悍党；天京陷落后，他与张宗禹、任化邦合捻军转战，形成东捻。

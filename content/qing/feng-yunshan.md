@@ -15,6 +15,33 @@ sources:
   - work: 清史稿
     part: 卷475·洪秀全传
     kind: classic
+experiences:
+  - id: fys-guiping-mission
+    label: 偕洪秀全赴桂平传教
+    yearAccuracy: unknown
+    note: 与洪秀全同师朱九畴所倡上帝会；秀全赴香港入耶稣教后，旋偕云山传教至广西桂平，桂平知县诱捕洪时搜获入教名册十七本。原典未系年。
+    sources:
+      - work: 清史稿
+        part: 卷475·洪秀全传
+        kind: classic
+  - id: fys-yongan-fengwang
+    label: 永安建号受封南王
+    year: 1851
+    yearAccuracy: exact
+    note: 咸丰元年闰八月太平军北犯永安陷之，遂僭号太平天国；洪秀全以杨秀清为东王、萧朝贵西王、冯云山南王、韦昌辉北王、石达开翼王，同列初封五王。
+    sources:
+      - work: 清史稿
+        part: 卷475·洪秀全传
+        kind: classic
+  - id: fys-suoyidu
+    label: 先驱入湘，蓑衣渡中炮死
+    year: 1852
+    yearAccuracy: exact
+    note: 咸丰二年与罗大纲先驱陷兴安、全州，将顺流趋长沙；浙江知县江忠源御之蓑衣渡，冯云山中炮死，太平军退走道州。
+    sources:
+      - work: 清史稿
+        part: 卷475·洪秀全传
+        kind: classic
 ---
 
 冯云山，广东花县人，与洪秀全同邑，师事朱九畴所倡上帝会。洪赴香港入耶稣教后，旋与冯同往广西桂平传教；太平军早期骨干杨秀清、韦昌辉等也在当地聚集。

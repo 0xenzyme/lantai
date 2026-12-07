@@ -22,6 +22,34 @@ sources:
   - work: 清史稿
     part: 卷20·文宗本纪
     kind: classic
+experiences:
+  - id: xcg-yongan-xiwang-1851
+    label: 永安建号受封西王
+    year: 1851
+    yearAccuracy: exact
+    note: 咸丰元年闰八月太平军陷永安，僭号太平天国；洪秀全以萧朝贵为西王，与东王杨秀清、南王冯云山、北王韦昌辉、翼王石达开并列初封诸王。
+    sources:
+      - work: 清史稿
+        part: 卷475·洪秀全传
+        kind: classic
+  - id: xcg-changsha-death-1852
+    label: 轻袭长沙，攻南门殪
+    year: 1852
+    yearAccuracy: exact
+    note: 咸丰二年八月，自恃胆智，詗长沙守兵单，率李开芳、林凤祥由永兴、茶陵、醴陵趋长沙设幕城南；攻南门，官兵击之，殪，尸埋老龙潭，后起出枭其首。
+    sources:
+      - work: 清史稿
+        part: 卷475·洪秀全传
+        kind: classic
+  - id: xcg-yanming-1853
+    label: 张亮基奏验明尸身
+    year: 1853
+    yearAccuracy: exact
+    note: 咸丰三年正月，张亮基奏「賊目蕭朝貴實在長沙城外轟斃，起獲屍身，驗明梟剉」，证实其炮毙于长沙城下。
+    sources:
+      - work: 清史稿
+        part: 卷20·文宗本纪
+        kind: classic
 ---
 
 萧朝贵是洪秀全妹婿。清史稿《洪秀全传》说，洪秀全与冯云山到广西桂平传教时，萧朝贵、杨秀清、韦昌辉都住在桂平，并与洪秀全结纳。这段叙述把他放在太平军兴起前的广西活动中，也说明他与几位后来领袖之间的亲属和交往关系。

@@ -15,6 +15,40 @@ sources:
   - work: 清史稿
     part: 卷517·土司六·甘肃
     kind: classic
+experiences:
+  - id: lbcdj-xining-1723
+    label: 逼诸台吉，入寇西宁
+    year: 1723
+    yearAccuracy: exact
+    note: 雍正元年，郡王额尔德尼额尔克托克托鼐、亲王察罕丹津为罗卜藏丹津所偪先后挈众内奔；诏年羹尧备兵；丹津执我使臣常寿，入寇西宁，守备马有仁、参将宋可进败之于申中堡。
+    sources:
+      - work: 清史稿
+        part: 卷9·世宗本纪
+        kind: classic
+      - work: 清史稿
+        part: 卷522·青海额鲁特
+        kind: classic
+  - id: lbcdj-flight-1724
+    label: 兵败逃走准噶尔
+    year: 1724
+    yearAccuracy: exact
+    note: 雍正二年，岳钟琪为奋威将军专征青海；钟琪侦丹津走乌兰木和尔分兵驰击，擒其母阿尔泰，俘户畜无算；达鼐等擒诸台吉，罗卜藏丹津走准噶尔，青海平，封年羹尧一等公、岳钟琪三等公。
+    sources:
+      - work: 清史稿
+        part: 卷522·青海额鲁特
+        kind: classic
+      - work: 清史稿
+        part: 卷9·世宗本纪
+        kind: classic
+  - id: lbcdj-captured-1755
+    label: 伊犁被擒，受俘宥死
+    year: 1755
+    yearAccuracy: exact
+    note: 乾隆二十年平准噶尔，六月己未罗卜藏丹津等解送京师，遣官告祭太庙行献俘礼；庚申上御午门受俘，宥罗卜藏丹津罪。
+    sources:
+      - work: 清史稿
+        part: 卷11·高宗本纪
+        kind: classic
 ---
 
 罗卜藏丹津是顾实汗后裔、达什巴图尔之子，最初承袭父亲的亲王爵，曾随清军入藏。雍正元年从藏地返回后，他觊觎成为唐古特首领，暗中约准噶尔策妄阿喇布坦援助，又召集青海台吉在察罕托罗海盟誓，要求各部恢复旧号之外不得再称王、公等爵，改由他自号“达赖珲台吉”统领。郡王额尔德尼额尔克托克托鼐不从，偕镇国公噶尔丹达什等来奔。清廷起初命传话劝其罢兵，并希望避免和硕特族内战；罗卜藏丹津却诬称反对他的亲王、郡王企图据有唐古特，意在胁迫诸台吉奉己。

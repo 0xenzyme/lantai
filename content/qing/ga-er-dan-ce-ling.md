@@ -15,6 +15,37 @@ sources:
   - work: 清史稿
     part: 卷291·傅鼐传
     kind: classic
+experiences:
+  - id: gdcl-zhengtao-1729
+    label: 清廷两路进讨
+    year: 1729
+    yearAccuracy: exact
+    note: 雍正七年三月丙申，上以准噶尔噶尔丹策零稔恶藏奸终为边患，命傅尔丹为靖边大将军（北路）、岳钟琪为宁远大将军（西路），先后出师征讨。
+    sources:
+      - work: 清史稿
+        part: 卷9·世宗本纪
+        kind: classic
+  - id: gdcl-envoy-1730
+    label: 遣使通问，师期暂缓
+    year: 1730
+    yearAccuracy: exact
+    note: 雍正八年五月丁丑，噶尔丹策零遣使通问，命暂缓师期，召傅尔丹、岳钟琪来京。
+    sources:
+      - work: 清史稿
+        part: 卷9·世宗本纪
+        kind: classic
+  - id: gdcl-eldinzhao-1732
+    label: 入寇喀尔喀，额尔德尼昭大败
+    year: 1732
+    yearAccuracy: exact
+    note: 雍正十年，准噶尔台吉噶尔丹策零入寇，额驸策凌御之额尔德尼昭，大败其军，噶尔丹策零自推河窜走；八月壬申北路军奏追击准夷至额尔得尼招杀贼万余，九月论功加策凌超勇名号，马尔赛以纵贼失机处斩。
+    sources:
+      - work: 清史稿
+        part: 卷291·傅鼐传
+        kind: classic
+      - work: 清史稿
+        part: 卷9·世宗本纪
+        kind: classic
 ---
 
 策妄阿喇布坦死后，噶尔丹策零继立为准噶尔首领。他曾请求赴藏熬茶，并声称要送还被掳的拉藏汗二子；朝廷严兵戒备，将达赖移驻里塘惠远庙。乾隆元年二月，准噶尔使者奉敕归国，清廷命酌定疆界；敕书同时驳斥其以哲尔格西喇呼鲁苏为界、并令喀尔喀内徙之请。雍正八年达赖又迁泰宁，由兵千护卫；每年夏初，西藏官兵赴腾格里海要隘防准噶尔，冬季雪封山才撤兵。卷525把通准噶尔道路分为东西中三线，并说中路腾格里海逼近卫地，守之尤要。

@@ -19,6 +19,37 @@ sources:
   - work: 清史稿
     part: 卷404·僧格林沁传
     kind: classic
+experiences:
+  - id: zlx-putian-raid-1862
+    label: 犯金乡鱼台
+    year: 1862
+    yearAccuracy: exact
+    note: 同治元年正月，捻匪二万余由江北丰县犯金乡、鱼台，僧格林沁令翼长苏克金击走之。
+    sources:
+      - work: 清史稿
+        part: 卷404·僧格林沁传
+        kind: classic
+  - id: zlx-xugang-1862
+    label: 西窜杞县许冈被击破
+    year: 1862
+    yearAccuracy: exact
+    note: 同治元年二月，亳捻张洛行合长枪会匪西窜，势甚张；僧格林沁率马队追至河南杞县许冈，苏克金等奋击毙贼二千余，西路援贼与豫军会剿，余匪夜遁。
+    sources:
+      - work: 清史稿
+        part: 卷404·僧格林沁传
+        kind: classic
+  - id: zlx-jiagou-death-1863
+    label: 雉河集老巢覆灭伏诛
+    year: 1863
+    yearAccuracy: exact
+    note: 同治二年正月以后捻巢次第剿平；二月己丑僧格林沁军克雉河集贼巢，捻首张洛行伏诛，传称尹家沟、雉河集夜遁追至淝河北岸，捻首李勤邦投诚诱擒洛行及其子张憙以献，磔之，蒙亳创乱十年至是扫除。
+    sources:
+      - work: 清史稿
+        part: 卷21·穆宗本纪一
+        kind: classic
+      - work: 清史稿
+        part: 卷404·僧格林沁传
+        kind: classic
 ---
 
 张洛行是安徽蒙、亳一带捻军首领，原传记称其众号数十万、马数万、蹂躏数千里，并与粤匪合流。僧格林沁传引述其奏疏，称捻首张洛行、龚瞎子、孙葵心等聚众出巢打粮，并判断粤捻近年彼此相通；奏疏还称每次出巢有“马步数十万，列队百余里”。这些规模与联结关系是僧格林沁奏报中的判断。
