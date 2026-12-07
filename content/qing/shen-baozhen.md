@@ -18,6 +18,61 @@ sources:
   - work: 清史稿
     part: 卷413·沈葆桢传
     kind: classic
+experiences:
+  - id: shen-baozhen-guangxin-shoucheng
+    label: 广信守城解围
+    year: 1856
+    yearAccuracy: exact
+    note: 咸丰六年署广信府，贼酋杨辅清连陷贵溪弋阳将逼广信，葆桢赴河口筹饷闻警驰回郡；妻林氏先刺血书乞援于浙军总兵饶廷选，廷选先入城七战皆捷解围去；曾国藩上其城守状，诏嘉奖以道员用。
+    sources:
+      - work: 清史稿
+        part: 卷413·沈葆桢传
+        kind: classic
+  - id: shen-baozhen-jiangxi-xunfu
+    label: 超擢江西巡抚、广信筹防
+    year: 1861
+    yearAccuracy: exact
+    note: 咸丰十一年曾国藩屡荐其才，诏赴安庆大营委用，未几超擢江西巡抚；同治元年亲赴广信筹防，令士民筑堡自卫坚壁清野，倚用王德榜、段起、席宝田、江忠义等客军并听指挥，贼至辄击退。
+    sources:
+      - work: 清史稿
+        part: 卷413·沈葆桢传
+        kind: classic
+  - id: shen-baozhen-shicheng-qin-hongfuzhen
+    label: 石城擒洪仁玕、搜获洪福瑱
+    year: 1864
+    yearAccuracy: exact
+    note: 同治三年江宁杭州相继复，黄文金拥洪福瑱由浙皖窜江西图入粤，令席宝田追剿至石城大破之，阵擒洪仁玕、洪仁政、黄文英等，搜获洪福瑱于荒谷中皆伏诛；以擒首逆功予一等轻车都尉世职，推功诸将疏辞。
+    sources:
+      - work: 清史稿
+        part: 卷413·沈葆桢传
+        kind: classic
+  - id: shen-baozhen-zongli-chuanzheng
+    label: 总理船政大臣、创兴马尾船政
+    year: 1867
+    yearAccuracy: exact
+    note: 同治六年命为总理船政大臣；初左宗棠创议福州马尾山麓设船厂未及兴工调陕甘，疏言非葆桢莫能任；造船坞机器诸厂，聘洋员日意格、德克碑监督，月由海关拨经费五万两期以五年告成，附设艺童学堂预募水勇习驾驶；居忧中内閣学士宋晋请暂停船工，上疏力争不可停，诏嘉纳。
+    sources:
+      - work: 清史稿
+        part: 卷413·沈葆桢传
+        kind: classic
+  - id: shen-baozhen-xunshi-taiwan
+    label: 同治十三年巡台筹防
+    year: 1874
+    yearAccuracy: exact
+    note: 同治十三年日本藉商船避风泊台、生番被戕调兵觊觎番社地，诏葆桢巡视台湾兼办各国通商事务；日兵已登岸结营，据理诘之，晓谕番族修城筑垒为战备，提督唐定奎率淮军至，日人如约撤兵；疏陈福建巡抚宜移驻台湾，诏如所请。
+    sources:
+      - work: 清史稿
+        part: 卷413·沈葆桢传
+        kind: classic
+  - id: shen-baozhen-liangjiang-zongdu
+    label: 再赴台开山抚番、擢两江总督
+    year: 1875
+    yearAccuracy: exact
+    note: 光绪元年复往台湾，督唐定奎等伐山开道攻破内外狮头等社，奏设台北府及淡水、新竹、宜兰三县，购机器开台北煤窰；事竣撤军内渡，擢两江总督兼通商大臣；任上整饬吏治严治盗，光绪五年入觐，是年十一月卒于位，谥文肃。
+    sources:
+      - work: 清史稿
+        part: 卷413·沈葆桢传
+        kind: classic
 ---
 
 沈葆桢，字幼丹，福建侯官人，林则徐女婿。道光二十七年中进士，选庶吉士，授编修，后迁御史，屡次上疏论兵事，为文宗所知。咸丰五年出任九江知府时，九江已陷于贼，转从曾国藩办理营务；次年署广信府。杨辅清连陷贵溪、弋阳，逼近广信，沈葆桢当时赴河口筹饷，闻警即驰回。其妻林氏先刺血书，向浙江总兵饶廷选求援；饶廷选先入城，随后七战皆捷，广信之围得解。曾国藩奏报其守城事迹，朝廷嘉奖，命以道员任用。

@@ -25,6 +25,68 @@ sources:
   - work: 清史稿
     part: 卷24·德宗本纪
     kind: classic
+experiences:
+  - id: liu-ming-chuan-mingzi-ying-shanghai
+    label: 率铭字营从李鸿章赴上海
+    year: 1862
+    yearAccuracy: exact
+    note: 同治元年李鸿章募淮军援江苏，铭传率练勇从至上海号铭字营；招抚南汇降众四千人简精锐隶其军，败贼川沙连克奉贤、金山卫，累功擢参将赐号骠勇巴图鲁。
+    sources:
+      - work: 清史稿
+        part: 卷416·刘铭传传
+        kind: classic
+  - id: liu-ming-chuan-ke-changzhou
+    label: 克江阴无锡、克常州擒陈坤书
+    year: 1864
+    yearAccuracy: exact
+    note: 二年春会诸军克福山解常熟围，进规江阴会黄翼升水师力战破李秀成十余万援军，七月克江阴寻复无锡；三年春合围常州破闉而入擒斩贼首陈坤书克之，赐黄马褂；江宁寻下，会诸军击走拥洪福瑱踞广德之余党。
+    sources:
+      - work: 清史稿
+        part: 卷416·刘铭传传
+        kind: classic
+  - id: liu-ming-chuan-zhao-fang
+    label: 剿捻为诸将冠、枪毙任柱东捻平
+    year: 1865
+    yearAccuracy: exact
+    note: 同治四年曾国藩督师剿捻主用淮军，淮军自程学启殁后铭传为诸将冠；移驻周家口迭破贼瓦店南顿扶沟擢直隶提督，筑长堤自河南至山东运河驱贼沙河以南；六年春尹隆河与鲍超约期会击先期至战失利部将唐殿魁死之；整军复进八月战赣榆购降贼内应枪毙任柱于阵，东捻遂平，国藩鸿章奏捷论为首功。
+    sources:
+      - work: 清史稿
+        part: 卷416·刘铭传传
+        kind: classic
+  - id: liu-ming-chuan-changyi-tielu
+    label: 光绪六年召对疏陈铁路之利
+    year: 1880
+    yearAccuracy: exact
+    note: 光绪六年俄罗斯议还伊犁有违言急备边，召至京疏陈兵事，谓练兵造器其机括在铁路，「鐵路一開，南北東西呼吸相通」，可裁兵节饷立自强之基础；疏上虽格未行，中国铁路之兴实自铭传发之。
+    sources:
+      - work: 清史稿
+        part: 卷416·刘铭传传
+        kind: classic
+  - id: liu-ming-chuan-duban-taiwan
+    label: 光绪十年督办台湾事务、复基隆守沪尾
+    year: 1884
+    yearAccuracy: exact
+    note: 光绪十年闰五月丁未命前提督刘铭传督办台湾事务；六月壬辰法人陷基隆，乙未刘铭传复基隆；扼沪尾，敌三犯沪尾又犯月眉山皆击退，相持八阅月；九月壬子授福建巡抚驻台湾督防。
+    sources:
+      - work: 清史稿
+        part: 卷23·德宗本纪
+        kind: classic
+      - work: 清史稿
+        part: 卷416·刘铭传传
+        kind: classic
+  - id: liu-ming-chuan-taiwan-xunfu
+    label: 台湾改建行省任首任台湾巡抚
+    year: 1885
+    yearAccuracy: approx
+    yearNote: 本传系于光绪十一年和议成法兵退之后作「尋改臺灣為行省，改臺灣巡撫」，未标月分，标approx。
+    note: 中法和议成法兵始退；初授福建巡抚，寻台湾改建行省改台湾巡抚，增改郡厅州县，檄将吏剿抚南中北三路及前后山生番；丈田清赋溢旧额三十六万两有奇，增茶盐金煤林木诸税，岁入由九十余万增至三百万；筑炮台兴造铁路电线，加太子少保；十六年加兵部尚书衔帮办海军事务，屡病乞罢。
+    sources:
+      - work: 清史稿
+        part: 卷416·刘铭传传
+        kind: classic
+      - work: 清史稿
+        part: 卷24·德宗本纪
+        kind: classic
 ---
 
 刘铭传，字省三，安徽合肥人。咸丰四年粤匪陷庐州，乡团筑堡自卫；其父惠世受别堡豪强凌辱，铭传年十八时追杀之，由此被诸团推重。此后从官军攻克六安、援救寿州，获奖叙千总。

@@ -14,6 +14,52 @@ sources:
   - work: 清史稿
     part: 卷372·列传一百五十九（裕谦传）
     kind: classic
+experiences:
+  - id: yu-qian-daoguang-6-nian-jingzhou
+    label: 出为湖北荆州知府
+    year: 1826
+    yearAccuracy: exact
+    note: 道光六年出为荆州知府，始改今名裕谦；后调武昌，历荆宜施道、江苏按察使。
+    sources:
+      - work: 清史稿
+        part: 卷372·裕谦传
+        kind: classic
+  - id: yu-qian-daoguang-19-nian-buzhengshi
+    label: 迁江苏布政使署巡抚实授
+    year: 1839
+    yearAccuracy: exact
+    note: 道光十九年就迁布政使，署巡抚，寻实授。
+    sources:
+      - work: 清史稿
+        part: 卷372·裕谦传
+        kind: classic
+  - id: yu-qian-daishu-liangjiang-choufang
+    label: 鸦片战争间代署两江总督筹防、疏劾琦善五罪
+    year: 1840
+    yearAccuracy: exact
+    note: 道光二十年英兵陷定海，伊里布奉命往剿，裕谦代署两江总督，赴宝山、上海筹防，檄王志元佐陈化成防海口；疏陈规复定海之策，谓「浙江必應議戰，且應速戰」，又疏劾琦善五罪，宣宗愤琦善受绐，信裕谦忠直可恃。
+    sources:
+      - work: 清史稿
+        part: 卷372·裕谦传
+        kind: classic
+  - id: yu-qian-qincha-dushi-zhejiang
+    label: 代伊里布为钦差大臣督浙师、实授两江总督
+    year: 1841
+    yearAccuracy: exact
+    note: 道光二十一年春罢伊里布，以裕谦代为钦差大臣督浙师；至镇海渡海治定海善后，寻实授两江总督，以浙事付刘韵珂、余步云，自回江南部署防务。
+    sources:
+      - work: 清史稿
+        part: 卷372·裕谦传
+        kind: classic
+  - id: yu-qian-zhenhai-xunguo
+    label: 镇海督战殉国
+    year: 1841
+    yearAccuracy: exact
+    note: 道光二十一年八月敌舰二十九艘、兵三万来攻定海，血战六昼夜，三镇总兵并死之，定海陷；越数日敌犯镇海，招宝山、金鸡岭同陷，裕谦登城援枹鼓督战，城溃投泮池，救起后以小舟载往余姚，卒于途；赠太子太保，谥靖节，于镇海建专祠。
+    sources:
+      - work: 清史稿
+        part: 卷372·裕谦传
+        kind: classic
 ---
 
 裕谦原名裕泰，字鲁山，博罗忒氏，蒙古镶黄旗人，是一等诚勇公班第曾孙。嘉庆二十二年进士，选庶吉士，散馆后任礼部主事，历荆州知府、荆宜施道、江苏按察使；道光十九年升江苏布政使、署巡抚，旋即实授。

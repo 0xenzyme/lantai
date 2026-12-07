@@ -20,6 +20,61 @@ sources:
   - work: 清史稿
     part: 卷408·李续宾传
     kind: classic
+experiences:
+  - id: li-xu-bin-xianfeng-3-nian-youying
+    label: 援江西令将右营
+    year: 1853
+    yearAccuracy: exact
+    note: 罗泽南讲学里中折节受书；咸丰初奉父命往佐泽南募勇，从平桂东土匪；三年援江西令将右营，泽南每战皆从；归湖南屯衡州复永兴。
+    sources:
+      - work: 清史稿
+        part: 卷408·李续宾传
+        kind: classic
+  - id: li-xu-bin-xianfeng-4-nian-yuezhou
+    label: 岳州半壁山之战
+    year: 1854
+    yearAccuracy: exact
+    note: 从泽南规岳州，湘军仅千人，率数骑驻山冈俟兵集冲锋，驰斩贼目夺其旗追北十余里，塔齐布至战地服其勇由是知名；进攻田家镇手刃逃者三人整肃军心，与塔齐布大战半壁山杀贼数千遂平田家镇，擢知府赐挚勇巴图鲁。
+    sources:
+      - work: 清史稿
+        part: 卷408·李续宾传
+        kind: classic
+  - id: li-xu-bin-dailing-qizhong
+    label: 罗泽南殁后代领其众
+    year: 1856
+    yearAccuracy: exact
+    note: 咸丰六年二月罗泽南以炮伤卒于军，军中新失帅人情汹汹，巡抚胡林翼奏以续宾代领其众军势复振；七月石达开纠江南江西各路贼七八万来援，御之鲁家港，旬日内大小二十余战，解散胁从万余，十一月克武昌。
+    sources:
+      - work: 清史稿
+        part: 卷408·李续宾传
+        kind: classic
+  - id: li-xu-bin-ke-hukou
+    label: 克湖口断九江援路
+    year: 1857
+    yearAccuracy: exact
+    note: 浚长壕三十里围九江；九月令弟续宜攻梅家洲，自率师扬言往宿松潜伏湖口后山，乘贼悉锐拒战破空下，尽歼其众立克湖口县城，贼援遂绝，授浙江布政使。
+    sources:
+      - work: 清史稿
+        part: 卷408·李续宾传
+        kind: classic
+  - id: li-xu-bin-ke-jiujiang
+    label: 地雷轰城克九江
+    year: 1858
+    yearAccuracy: exact
+    note: 咸丰八年四月以地雷轰城百余丈梯而登，殄贼万余擒林启荣及李兴隆等磔之，九江平，加巡抚衔赐黄马褂许专折奏事；旋复太湖、潜山、桐城、舒城。
+    sources:
+      - work: 清史稿
+        part: 卷408·李续宾传
+        kind: classic
+  - id: li-xu-bin-sanhe-xunguo
+    label: 三河之役战死
+    year: 1858
+    yearAccuracy: exact
+    note: 咸丰八年十月攻三河镇，所率临敌仅五千，先破外列九垒杀贼七千余；陈玉成、李世贤纠合捻匪十万来援，大雾中贼分队包抄军惊溃，曰「軍興十年，皆以退走損國威……今日必死」；日暮上马开壁击杀数百人，具衣冠望阙叩首焚所奉廷旨，跃马驰入贼阵死之；赠总督谥忠武，曾国藩疏上其生平战绩宣付史馆，诏嘉其有古名将风。
+    sources:
+      - work: 清史稿
+        part: 卷408·李续宾传
+        kind: classic
 ---
 
 李续宾字迪庵，湖南湘乡人，诸生，膂力过人、善骑射。罗泽南在乡讲学，他折节受书；咸丰初奉父命协助罗募勇，随军平桂东土匪，咸丰三年援江西时任右营将领。随后驻衡州，参加收复永兴。

@@ -22,6 +22,62 @@ sources:
   - work: 清史稿
     part: 卷410·彭玉麟传
     kind: classic
+experiences:
+  - id: peng-yu-lin-xiangjun-shuish-ying
+    label: 领湘军水师一营
+    year: 1853
+    yearAccuracy: exact
+    note: 咸丰三年曾国藩治水师成十营，辟领一营；其九营多武员，白事悉倚玉麟，隐主全军，草创规制多所赞画。
+    sources:
+      - work: 清史稿
+        part: 卷410·彭玉麟传
+        kind: classic
+  - id: peng-yu-lin-xianfeng-4-nian-shuish-shi
+    label: 湘潭岳州武昌田家镇诸捷
+    year: 1854
+    yearAccuracy: exact
+    note: 偕杨岳斌援湘潭会塔齐布陆师夹攻，焚贼辎重复湘潭；再进岳州伏君山、雷公湖毁贼舟百余艘；八月屯沌口规武昌，武昌汉阳同日皆复；十月进逼田家镇与杨岳斌议分四队，椎斧断铁锁焚毁贼舟四千余艘，诏采其战法颁下江南北诸水军。
+    sources:
+      - work: 清史稿
+        part: 卷410·彭玉麟传
+        kind: classic
+  - id: peng-yu-lin-jiu-fu-zhou
+    label: 九洑洲之战
+    year: 1863
+    yearAccuracy: exact
+    note: 同治二年与杨岳斌合兵攻九洑洲，列舟上流，南队向下关北队向草鞋峡；贼枪炮相持不能进，玉麟督诸军更番夜攻，下令「洲不破，不收隊」，选死士从火丛登岸立破洲边屯舟；自田家镇以来是战为最烈，赐黄马褂。
+    sources:
+      - work: 清史稿
+        part: 卷410·彭玉麟传
+        kind: classic
+  - id: peng-yu-lin-chuang-li-shuish-shi-shougong
+    label: 江宁复以创立水师为首功
+    year: 1864
+    yearAccuracy: exact
+    note: 同治三年江宁复论功，以创立水师为首，加太子少保予一等轻车都尉世职；四年命署漕运总督再疏辞。
+    sources:
+      - work: 清史稿
+        part: 卷410·彭玉麟传
+        kind: classic
+  - id: peng-yu-lin-changjiang-shuish-shi-yingzhi
+    label: 会同曾国藩奏定长江水师营制
+    year: 1868
+    yearAccuracy: exact
+    note: 同治七年会同曾国藩奏定长江水师营制，自荆州至崇明五千余里设提督一员、总兵五员，六标分汛，营哨官七百九十八员、兵丁一万二千人，岁饷六十余万两以长江厘税供支不烦户部；旋疏请回籍补行终制。
+    sources:
+      - work: 清史稿
+        part: 卷410·彭玉麟传
+        kind: classic
+  - id: peng-yu-lin-fayue-guangdong-choufang
+    label: 法越构兵赴广东筹防
+    year: 1884
+    yearAccuracy: approx
+    yearNote: 本传系于光绪九年擢兵部尚书之后，未标年份；法越构兵在光绪九年末十年，姑系1884标approx。
+    note: 会法越构兵，命赴广东会筹防务，募四千人从行驻大黄，遣部将王之春、黄得胜等防琼州、钦州、灵山，娄云庆、王永章等驻沙角、大角，增兵设垒；十一年春粤军大捷于镇南关，和议旋成停战撤兵，疏请严备战守，陈海防善后六事。
+    sources:
+      - work: 清史稿
+        part: 卷410·彭玉麟传
+        kind: classic
 ---
 
 彭玉麟字雪琴，湖南衡阳人。十六岁丧父后，族人夺其田产，他避居郡城，靠在协标做书识奉养母亲。知府高人鉴见其文章，招入署中读书。新宁匪乱时，他随协标剿捕，却拒绝因功补武生外委；粤匪来时又倾尽资财助县令募勇防守，敌军因城有准备而未攻，他只求偿还借款。

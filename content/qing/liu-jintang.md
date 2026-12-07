@@ -17,6 +17,61 @@ sources:
   - work: 清史稿
     part: 卷454·刘锦棠传
     kind: classic
+experiences:
+  - id: liu-jintang-jiesong-laoxiangjun
+    label: 金积堡之战松山战死、接统其军
+    year: 1870
+    yearAccuracy: exact
+    note: 从松山讨捻入陕复同州朝邑释省城围；进军甘肃攻金积堡夷旁近七寨破灵州；同治九年击马五寨松山战死，诏加三品卿衔接统其军；军新败偏裨自恃宿将滋骄，礼诎之，丧悬吴忠堡曰「櫬在軍，可係將士心」，一战擒马五再战破河狄，军复振。
+    sources:
+      - work: 清史稿
+        part: 卷454·刘锦棠传
+        kind: classic
+  - id: liu-jintang-zhu-mahualong
+    label: 破金积堡、诛马化龙父子
+    year: 1871
+    yearAccuracy: exact
+    note: 马化龙三决水困军，囊土以御知其诈，乘势克东关，化龙三踵军门乞抚；白宗棠请进止，徙陕回化平川分置甘回于灵州；同治十年诛化龙父子，生致马八条，置丧所臠而祭之遂舆丧归。
+    sources:
+      - work: 清史稿
+        part: 卷454·刘锦棠传
+        kind: classic
+  - id: liu-jintang-du-long-gong-xining
+    label: 度陇攻西宁、提湘军八十营解围
+    year: 1872
+    yearAccuracy: exact
+    note: 明年度陇攻西宁，次碾伯平戎驿先破小峡，遣军夺南北两山围解；是役提湘军八十营扼攻九十里，往往彻夜不休露立冰天雪窖中，诏嘉之；十二年克大通斩叛官马寿，遴陕回为旌善五旗，关陇平。
+    sources:
+      - work: 清史稿
+        part: 卷454·刘锦棠传
+        kind: classic
+  - id: liu-jintang-fu-wulumuqi
+    label: 佯掘井袭黄田、复乌鲁木齐迪化
+    year: 1876
+    yearAccuracy: exact
+    note: 光绪元年出关，白彦虎走依安集延阿古柏助之；二年至阜康与金顺计事议先攻古牧，度戈壁乏水佯掘井以懈敌，阴遣精骑袭夺黄田通汲道收古牧地；复自将精兵走之，遂复乌鲁木齐、迪化，予骑都尉世职。
+    sources:
+      - work: 清史稿
+        part: 卷454·刘锦棠传
+        kind: classic
+  - id: liu-jintang-ding-nanjiang
+    label: 逾岭攻达坂、平定南疆东西四城
+    year: 1877
+    yearAccuracy: exact
+    note: 三年春逾岭西南攻达坂，轰击弹落爆药窖，爱伊德尔呼里以下皆就俘，释降回数千给赀粮纵归曰「吾欲以不戰勝之」；破吐鲁番托克逊南路门洞开，阿古柏被执饮药死；与余虎恩分击复库尔勒，连下库车拜城阿克苏，东四城俱下；自率师径捣叶尔羌进定英吉沙尔，遣董福祥收和阗，西四城亦下，锡二等男。
+    sources:
+      - work: 清史稿
+        part: 卷454·刘锦棠传
+        kind: classic
+  - id: liu-jintang-xinjiang-xunfu
+    label: 筹新疆善后请设行省、首任新疆巡抚
+    year: 1883
+    yearAccuracy: exact
+    note: 俄据伊犁期间宗棠疏请崇其秩资镇抚；宗棠入都后上专以关外事属之，命署钦差大臣徙顿哈密；光绪八年和议成策善后，请设新疆行省省置巡抚布政使，立城垣坛庙学校驿传广屯田兴水利；九年擢兵部右侍郎加尚书衔，旋除新疆巡抚仍行钦差事；十一年进驻乌鲁木齐，奏省参赞大臣改置都统，复增道府厅县，南北郡县之制始定。
+    sources:
+      - work: 清史稿
+        part: 卷454·刘锦棠传
+        kind: classic
 ---
 
 刘锦棠，字毅斋，湖南湘乡人，是刘松山的从子。他随松山讨捻，累积战功至同知直隶州；入陕后复同州、朝邑并解省城之围，升巡守道。同治七年左宗棠西征，刘锦棠从军攻克怀远、镇边，又回军收复绥德，获赐法福凌阿巴图鲁称号。进军甘肃后，他攻金积堡、破灵州；同治九年松山战死，朝廷加刘锦棠三品卿衔，命他接统老湘军。新败后，部分将领自恃宿将、骄慢不服，他以礼节约束部将，随后力战破敌，使军势恢复。
