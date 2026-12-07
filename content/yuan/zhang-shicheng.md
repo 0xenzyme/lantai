@@ -15,6 +15,8 @@ birth: 1321
 birthAccuracy: exact
 death: 1367
 deathAccuracy: exact
+activePlaces:
+  - suzhou
 title: 江浙割据
 tags:
   - 元

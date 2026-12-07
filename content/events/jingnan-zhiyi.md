@@ -21,6 +21,9 @@ people:
   - zhu-di
   - zhu-yunwen
 result: 燕王即皇帝位
+consequences:
+  - beijing-qiandu
+  - zhenghe-xiayang
 aliases:
   - 靖难
 sources:

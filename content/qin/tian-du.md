@@ -14,6 +14,9 @@ birthAccuracy: unknown
 death: -206
 deathAccuracy: approx
 deathNote: 生年不详，原典不载。卒年亦无明文：《项羽本纪》《田儋列传》均记田荣迎击田都而「田都走楚」，此后不再交代其下落；《高祖本纪》另作「杀田都而反楚」，与两篇不合。亡走与被杀两说同在汉元年（前206），故取该年为约略下限：汉元年是最后可考之年，非寿数，不据此断定他已死于此年。
+activePlaces:
+  - julu
+  - linzi
 title: 齐将，项王立为齐王，都临菑
 tags:
   - 秦末

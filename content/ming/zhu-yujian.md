@@ -16,6 +16,8 @@ birthNote: 明史不载生年。本传与诸王世表仅记其"初从世子被�
 death: 1646
 deathAccuracy: exact
 deathNote: 本传：顺治三年八月出走，"数日方至汀州"，大兵奄至，与妃曾氏俱被执，"聿键死于福州"；诸王世表同纪八月"被执死"；卷120亦载"三年八月，大兵取汀州，执唐王聿键"。
+activePlaces:
+  - fuzhou
 title: 南明隆武帝
 tags:
   - 明

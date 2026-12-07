@@ -10,6 +10,9 @@ birthAccuracy: unknown
 death: 1289
 deathAccuracy: exact
 deathNote: 至元二十六年十二月卒，年五十六。
+activePlaces:
+  - xiangyang
+  - hangzhou
 title: 逊都思名将，征日丧师
 tags:
   - 元

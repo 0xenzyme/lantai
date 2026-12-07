@@ -20,6 +20,8 @@ people:
   - yao-chong
   - song-jing
 result: 玄宗前期国力达到顶点，制度与财赋基业臻于极盛
+causes:
+  - xiantian-zhibian
 aliases:
   - tang-kaiyuan
 sources:

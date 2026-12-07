@@ -23,6 +23,21 @@ sources:
   - work: 明史
     part: 卷288·列传第一百七十六·文苑四·董其昌
     kind: classic
+works:
+  - id: huachanshi-suibi
+    title: 画禅室随笔
+    kind: book
+    sources:
+      - work: 明史
+        part: 卷98·艺文三
+        kind: classic
+  - id: rongtai-ji
+    title: 容台集
+    kind: book
+    sources:
+      - work: 明史
+        part: 卷99·艺文四
+        kind: classic
 ---
 
 董其昌字玄宰，松江华亭人。万历十七年（1589）中进士，改授庶吉士。礼部侍郎田一俊任教时去世，他请假跋涉数千里，护送田一俊灵柩归葬；此后任编修。皇长子出阁受学时，董其昌充任讲官，常借事开导，皇长子对他特别亲近。

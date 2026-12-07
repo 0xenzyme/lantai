@@ -10,6 +10,8 @@ birthAccuracy: unknown
 death: 1326
 deathAccuracy: approx
 deathNote: 卒年不详，取1326年为活动年（非寿数）。依据「寬徹普化，泰定三年封，分鎮武昌」（raw/元/元史/卷108.md:523）
+activePlaces:
+  - jiangxia
 title: 威顺王，镇武昌
 sources:
   - work: 元史

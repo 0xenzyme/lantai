@@ -18,6 +18,14 @@ sources:
   - work: 明史
     part: 卷16·武宗本纪
     kind: classic
+works:
+  - id: kongtong-quanji
+    title: 空同全集
+    kind: book
+    sources:
+      - work: 明史
+        part: 卷99·艺文四
+        kind: classic
 ---
 
 李梦阳字献吉，庆阳人。父李正任周王府教授，举家迁居开封；母梦见太阳坠入怀中而生，故名梦阳。弘治六年（1493）举陕西乡试第一，次年成进士，授户部主事，迁郎中榷关，因不避权势而被构陷下狱，后获释。

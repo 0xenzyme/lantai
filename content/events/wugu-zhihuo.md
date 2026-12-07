@@ -11,6 +11,8 @@ yearAccuracy: exact
 yearNote: 征和二年（前 91 年）秋七月掘蛊太子宫、太子与皇后谋起兵，本纪纪年直接可查。
 place: 长安
 placeNow: 今陕西西安
+placeIds:
+  - changan
 polity:
   - han
 people:

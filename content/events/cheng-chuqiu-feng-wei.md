@@ -17,6 +17,8 @@ polity:
 people:
   - jiang-xiaobai
   - wei-wengong
+causes:
+  - di-ru-wei
 sources:
   - work: 史記
     part: 卷032·齊太公世家

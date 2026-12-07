@@ -20,6 +20,7 @@ causes:
   - jiawu-zhanzheng
 consequences:
   - wuxu-bianfa
+  - guafen-kuangchao
 aliases:
   - 马关和约
 sources:

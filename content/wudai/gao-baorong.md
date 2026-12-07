@@ -12,6 +12,8 @@ birthNote: 《新五代史》卷69与《十国春秋》卷101均记建隆元年�
 death: 960
 deathAccuracy: exact
 deathNote: 《新五代史》卷69与《十国春秋》卷101均记建隆元年（960）病卒。《资治通鉴》卷288的 948 年是父亲去世、他接掌军府之年。
+activePlaces:
+  - jiangling
 title: 荆南节度使，进封南平王
 sources:
   - work: 资治通鉴

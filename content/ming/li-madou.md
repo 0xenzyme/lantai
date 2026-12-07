@@ -17,6 +17,9 @@ birthNote: 《明史》不载其生年；1552 沿用原稿通行展示年（今�
 death: 1610
 deathAccuracy: exact
 deathNote: 《意大里亚传》明文「以三十八年四月卒於京。賜葬西郭外」，万历三十八年即 1610 年。
+activePlaces:
+  - beijing
+  - nanjing
 title: 西学东渐之始
 tags:
   - 明

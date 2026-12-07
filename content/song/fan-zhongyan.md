@@ -46,6 +46,22 @@ sources:
   - work: 东都事略
     part: 卷五十九·范仲淹传
     kind: classic
+works:
+  - id: bai-guan-tu
+    title: 百官图
+    kind: other
+    note: 范仲淹据百官迁转次序，指陈用人公私。
+    sources:
+      - work: 宋史
+        part: 卷三百一十四·范仲淹传
+        kind: classic
+  - id: fan-zhong-yan-ji
+    title: 范仲淹集
+    kind: book
+    sources:
+      - work: 宋史
+        part: 卷二百零八·艺文七
+        kind: classic
 experiences:
   - id: duanjihuazhou-jidi
     label: 应天书院断齑画粥苦学三年，大中祥符八年登进士第

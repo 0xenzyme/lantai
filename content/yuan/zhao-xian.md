@@ -14,6 +14,7 @@ primary: monarch
 birth: 1271
 birthAccuracy: exact
 birthNote: 《宋史》本纪明载：咸淳七年九月己丑，生于临安府之大内。
+birthPlaceId: hangzhou
 death: 1323
 deathAccuracy: approx
 deathNote: 卒年本地原典无载：《宋史》本纪止于降封瀛国公；《元史》至顺元年（1330）已市故瀛国公田为大龙翔集庆寺永业，可知此前已卒。原稿 1323 存旧说，精度降为 approx。

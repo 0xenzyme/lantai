@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: 1399
 deathAccuracy: exact
 deathNote: 《明史·恭闵帝本纪》系"夏四月，湘王柏自焚死"于建文元年；诸王世表亦载"建文元年以告反遣讯，王惧自焚"，本传"建文初"即此。生年原典无载。
+activePlaces:
+  - jiangling
 title: 太祖第十二子，湘献王
 tags:
   - 明

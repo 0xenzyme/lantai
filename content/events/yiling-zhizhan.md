@@ -28,6 +28,8 @@ people:
 result: 陆逊火烧蜀军连营，刘备败退白帝城，蜀汉元气大损，转攻为守
 causes:
   - lvmeng-xi-jingzhou
+consequences:
+  - baidi-tuogu
 sources:
   - work: 三国志
     part: 吴书·陆逊传

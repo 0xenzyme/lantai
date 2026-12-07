@@ -16,6 +16,8 @@ endYearAccuracy: exact
 endYearNote: 《春秋·宣公十五年》「夏，五月，宋人及楚人平」，围解之年。
 place: 宋都（商丘）
 placeNow: 今河南商丘
+placeIds:
+  - shangqiu
 belligerents:
   - chu
   - song-guo

@@ -43,9 +43,9 @@
       "place": "成都（战役范围跨汉中、剑阁、阴平、绵竹）",
       "placeNow": "今四川成都",
       "placeIds": [
-        "chengdu",
         "hanzhong",
-        "jiange"
+        "jiange",
+        "chengdu"
       ],
       "belligerents": [
         "wei",
@@ -221,6 +221,9 @@
           "wei"
         ],
         "gender": "male",
+        "activePlaces": [
+          "chengdu"
+        ],
         "lane": ""
       },
       "roles": [
@@ -365,6 +368,9 @@
           "wei"
         ],
         "gender": "male",
+        "activePlaces": [
+          "luoyang"
+        ],
         "lane": ""
       },
       "roles": [
@@ -397,10 +403,14 @@
           "shu"
         ],
         "gender": "male",
+        "activePlaces": [
+          "jiange"
+        ],
         "lane": ""
       },
       "roles": [
-        "experience"
+        "experience",
+        "active"
       ],
       "sampleNote": "剑阁诣降钟会",
       "sampleYear": 263
@@ -432,11 +442,16 @@
           "wei"
         ],
         "gender": "male",
+        "activePlaces": [
+          "shouchun",
+          "jiange"
+        ],
         "lane": ""
       },
       "roles": [
         "event",
-        "experience"
+        "experience",
+        "active"
       ],
       "sampleNote": "魏灭蜀之战",
       "sampleYear": 263

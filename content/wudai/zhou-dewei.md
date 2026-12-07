@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: 919
 deathAccuracy: exact
 deathNote: 天祐十五年十二月癸亥，周德威父子战死于胡柳陂。该日换算为公历 919 年初，史书系在天祐十五年（918）卷末。
+activePlaces:
+  - beijing
 title: 解潞州围、取幽州的晋将
 tags:
   - 五代

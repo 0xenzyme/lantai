@@ -12,6 +12,8 @@ year: 1619
 yearAccuracy: exact
 yearNote: 万历四十七年、天命四年三月。
 place: 萨尔浒
+placeIds:
+  - shenyang
 belligerents:
   - ming
   - qing

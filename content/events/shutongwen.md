@@ -17,6 +17,8 @@ people:
   - ying-zheng
   - li-si
 result: 统一度量衡、车轨与文字，收天下兵销为钟鐻，法令由一统。
+causes:
+  - qin-yitong
 aliases:
   - 书同文
   - 车同轨

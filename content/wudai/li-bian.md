@@ -15,6 +15,9 @@ birthAccuracy: exact
 birthNote: 《十国春秋》卷15记唐光启四年（888）十二月二日生于彭城。
 death: 943
 deathAccuracy: exact
+activePlaces:
+  - nanjing
+  - zhenjiang
 title: 南唐烈祖，受吴禅而守江淮旧地
 tags:
   - 十国

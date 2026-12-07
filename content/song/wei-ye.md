@@ -14,6 +14,14 @@ sources:
   - work: 宋史
     part: 隐逸上
     kind: classic
+works:
+  - id: cao-tang-ji
+    title: 草堂集
+    kind: poetry
+    sources:
+      - work: 宋史
+        part: 卷二百零八·艺文七
+        kind: classic
 ---
 
 魏野字仲先，陕州陕人，世代务农。母亲曾梦见在月中以衣袖承接兔子，随后怀孕生下魏野。野成年后喜吟咏、不求闻达，居州城东郊，手植竹树；清泉环绕，面对云山，景趣幽绝。他凿土成洞，题名“乐天洞”，在洞前筑草堂弹琴。好事者常携酒食来访，与他整日啸咏。

@@ -9,6 +9,8 @@ importance: 2
 year: -515
 yearAccuracy: exact
 yearNote: 左传昭公二十七年（前515）四月，鱄设诸（专诸）刺王僚；史记吴太伯世家系王僚十三年四月丙子，一致。季札复命「先人之道」一节两书互证。
+placeIds:
+  - suzhou
 polity:
   - wu-guo
 people:

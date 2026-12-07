@@ -13,6 +13,9 @@ primary: strategist
 birthAccuracy: unknown
 death: -178
 deathAccuracy: exact
+activePlaces:
+  - xingyang
+  - baideng
 title: 汉丞相，六出奇计，安刘氏
 tags:
   - 汉初

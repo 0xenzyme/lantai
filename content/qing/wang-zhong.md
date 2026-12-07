@@ -8,6 +8,7 @@ polity:
   - qing
 birth: 1744
 birthAccuracy: exact
+birthPlaceId: yangzhou
 death: 1794
 deathAccuracy: exact
 title: 乾嘉学者，述学内外篇作者

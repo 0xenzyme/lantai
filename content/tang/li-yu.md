@@ -11,8 +11,12 @@ categories:
 primary: monarch
 birth: 726
 birthAccuracy: exact
+birthPlaceId: luoyang
 death: 779
 deathAccuracy: exact
+activePlaces:
+  - lingwu
+  - changan
 title: 平定安史，藩镇坐大
 tags:
   - 唐

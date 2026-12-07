@@ -16,6 +16,9 @@ birthNote: 永平五年会融卒，时年七十八，上推生年。
 death: 62
 deathAccuracy: exact
 deathNote: 永平五年，盱妇家上书言状……会融卒，时年七十八，谥曰戴侯。
+activePlaces:
+  - kunyang
+  - hexi
 title: 保河西五郡，举地归光武
 tags:
   - 东汉

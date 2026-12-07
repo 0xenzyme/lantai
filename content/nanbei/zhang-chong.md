@@ -10,6 +10,7 @@ categories:
   - general
 primary: general
 birthAccuracy: unknown
+birthPlaceId: suzhou
 death: 501
 deathAccuracy: approx
 deathNote: 传于永元二年冬后书梁王起兵，明年二月围郢，冲病死。

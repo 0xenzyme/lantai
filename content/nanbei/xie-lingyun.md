@@ -35,6 +35,14 @@ works:
       - work: 宋书
         part: 谢灵运传
         kind: classic
+  - id: zhuanzheng-fu
+    title: 撰征赋
+    kind: prose
+    note: 谢灵运奉使赴彭城慰劳刘裕，因这趟行程作赋。《宋书》本传录其序文。
+    sources:
+      - work: 宋书
+        part: 卷67·谢灵运传
+        kind: classic
 experiences:
   - id: xie-lingyun-yongjia
     label: 出守永嘉山水游放

@@ -15,6 +15,9 @@ birthNote: 本传不书生年，只记太元十三年卒于官、时年四十六
 death: 388
 deathAccuracy: exact
 deathNote: 《资治通鉴》卷一百七太元十三年正月明文「康乐献武公谢玄卒」；《晋书》本传记「十三年，卒于官，时年四十六」，两年相合。
+activePlaces:
+  - yangzhou
+  - feishui
 title: 前将军，北府兵之帅，淝水前锋
 tags:
   - 东晋

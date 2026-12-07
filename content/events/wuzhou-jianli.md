@@ -17,6 +17,8 @@ people:
   - wu-zetian
   - li-dan
 result: 武则天称帝并改国号为周，唐李氏王朝的连续性暂时中断
+causes:
+  - fei-wang-li-wu
 aliases:
   - tang-wu
 sources:

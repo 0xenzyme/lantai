@@ -10,6 +10,9 @@
   "importance": 2,
   "year": 624,
   "yearAccuracy": "exact",
+  "placeIds": [
+    "changan"
+  ],
   "polity": [
     "tang"
   ],
@@ -33,6 +36,12 @@
       "work": "新唐书",
       "part": "卷五十九·艺文志",
       "kind": "classic"
+    },
+    {
+      "work": "陕西省志",
+      "part": "第七十卷·出版志",
+      "note": "《艺文类聚》在长安编纂。",
+      "kind": "modern"
     }
   ],
   "contractVersion": 1,
@@ -62,6 +71,7 @@
         "tang"
       ],
       "gender": "male",
+      "birthPlaceId": "changsha",
       "lane": ""
     },
     {
@@ -90,6 +100,9 @@
         "sui"
       ],
       "gender": "male",
+      "activePlaces": [
+        "zhangye"
+      ],
       "lane": ""
     },
     {

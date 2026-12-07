@@ -11,6 +11,9 @@ categories:
 birthAccuracy: unknown
 death: 621
 deathAccuracy: exact
+activePlaces:
+  - yangzhou
+  - luoyang
 title: 郑帝，据洛阳，降唐而被杀
 tags:
   - 隋末

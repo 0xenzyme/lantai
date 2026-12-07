@@ -15,6 +15,8 @@ birthNote: 生年不详。《史记》记梁惠王曾亲自郊迎邹衍，已早
 death: -298
 deathAccuracy: approx
 deathNote: 卒年不详。前298年是活动约位，非寿数。《资治通鉴》在这一年封平原君的条下附记邹衍过赵论辩；没有另记论辩本年的纪日，不能据此系确定卒年。
+activePlaces:
+  - linzi
 title: 稷下学者，论述五德终始
 tags:
   - 战国

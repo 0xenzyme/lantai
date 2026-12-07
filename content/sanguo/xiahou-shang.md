@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: 225
 deathAccuracy: exact
 deathNote: 本传记黄初六年疾笃还京都后薨，谥悼侯，不书月日。《资治通鉴》将黄初六年系于公元225年。
+activePlaces:
+  - jiangling
 title: 魏征南大将军，都督南方
 tags:
   - 三国

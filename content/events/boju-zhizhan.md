@@ -32,6 +32,8 @@ commanders:
     side: cai
 people:
   - xiong-zhen
+consequences:
+  - qin-jiuchu
 aliases:
   - 吴破楚入郢
 sources:

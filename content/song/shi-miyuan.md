@@ -12,6 +12,7 @@ categories:
 primary: regent
 birth: 1164
 birthAccuracy: exact
+birthPlaceId: ningbo
 death: 1233
 deathAccuracy: exact
 title: 玉津园密谋与两朝擅权专政之相

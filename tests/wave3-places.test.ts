@@ -362,6 +362,11 @@ test('事件与人物空间字段校验及空间反向聚合引擎正确去重�
   const wuweiDetail = details.find((item) => item.id === 'wuwei')!;
   const huoRef = wuweiDetail.people.find((item) => item.person.id === 'huo-qubing')!;
   assert.deepEqual(huoRef.roles, ['event', 'experience']);
+
+  const dingxiangDetail = details.find((item) => item.id === 'dingxiang')!;
+  const weiActiveRef = dingxiangDetail.people.find((item) => item.person.id === 'wei-qing')!;
+  assert.deepEqual(weiActiveRef.roles, ['active']);
+  assert.equal(weiActiveRef.sampleNote, undefined);
 });
 
 test('群像 route 校验与两篇实装路线编排全部通过', () => {

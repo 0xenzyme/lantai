@@ -8,6 +8,7 @@ polity:
   - qing
 birth: 1733
 birthAccuracy: exact
+birthPlaceId: beijing
 death: 1818
 deathAccuracy: exact
 title: 乾嘉学者，精金石考据

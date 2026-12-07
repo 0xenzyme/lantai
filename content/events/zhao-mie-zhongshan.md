@@ -20,6 +20,8 @@ commanders:
   - id: zhao-yong
     side: zhao
 result: 赵灭中山，迁其王于肤施，赵南北疆域连成一片
+causes:
+  - hufu-qishe
 aliases:
   - 前295年一说
   - 前306年一说

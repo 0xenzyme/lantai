@@ -10,6 +10,8 @@ birthAccuracy: unknown
 death: -509
 deathAccuracy: exact
 deathNote: 《春秋左傳正義》卷54定公元年记魏舒在城成周役后返程卒于宁，对应前509年；旧稿前544仅为此前活动年。
+activePlaces:
+  - luoyang
 title: 晋国正卿，魏献子
 sources:
   - work: 春秋左傳正義

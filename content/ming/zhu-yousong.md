@@ -16,6 +16,8 @@ birthNote: 诸王传与诸王世表皆不载生年，世表仅记「萬曆四十
 death: 1646
 deathAccuracy: approx
 deathNote: 诸王传仅记弘光元年九月甲寅「以歸京師」，未记其死；《清史稿》卷499黄调鼎传云「福王死京師」，求柩归葬洛阳，皆不系年。通行考订遇害于顺治三年（1646）五月，故作约略。
+activePlaces:
+  - nanjing
 title: 弘光帝，南明之始
 tags:
   - 明

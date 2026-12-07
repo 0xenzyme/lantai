@@ -23,6 +23,15 @@ sources:
   - work: 资治通鉴
     part: 卷239·唐纪五十五
     kind: classic
+works:
+  - id: lijiang-lunshi-ji
+    title: 李绛论事集
+    kind: book
+    note: 《新唐书·艺文志》著录三卷，特注由蒋偕辑录李绛论事之文。
+    sources:
+      - work: 新唐书
+        part: 卷60·艺文四
+        kind: classic
 experiences:
   - id: li-qian-wealth
     label: 谏宪宗勿没收李锜家财

@@ -22,6 +22,8 @@ people:
   - chen-ba-xian
   - wang-sengbian
 result: 侯景败死，三吴残破、梁室崩溃，南朝由盛转衰
+consequences:
+  - jiangling-zhixian
 aliases:
   - 侯景叛梁
 sources:

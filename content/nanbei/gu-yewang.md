@@ -11,6 +11,7 @@ categories:
   - literature
 primary: scholar
 birthAccuracy: unknown
+birthPlaceId: suzhou
 death: 581
 deathAccuracy: exact
 deathNote: （陈书·顾野王传）书至德元年卒；其时隋开皇元年，卒于隋世而不书隋年。

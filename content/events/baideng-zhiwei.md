@@ -12,6 +12,8 @@ year: -200
 yearAccuracy: exact
 place: 白登山
 placeNow: 今山西大同东北
+placeIds:
+  - baideng
 belligerents:
   - han
   - xiongnu

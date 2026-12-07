@@ -9,6 +9,8 @@ polity:
 birthAccuracy: unknown
 death: 469
 deathAccuracy: exact
+activePlaces:
+  - xuzhou
 title: 北魏降将，开徐宋之地
 sources:
   - work: 魏书

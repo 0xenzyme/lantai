@@ -22,6 +22,8 @@ commanders:
     side: mongol
 result: 蒙古大破金军，金朝精锐尽失，自此由攻转守
 parent: mengjin-zhanzheng
+consequences:
+  - jin-xuanzong-nanqian
 sources:
   - work: 元史
     part: 太祖本纪

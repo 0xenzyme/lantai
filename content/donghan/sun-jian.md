@@ -15,6 +15,10 @@ birthNote: 原典不载生年：《吴录》仅记「坚时年三十七」，而
 death: 191
 deathAccuracy: disputed
 deathNote: 卒年三说并存：《资治通鉴》卷六十系于初平二年（191），《三国志》本传作初平三年（192），《后汉书·袁术传》同，《英雄记》又作初平四年正月七日（193）；本表从《通鉴》编年取191
+activePlaces:
+  - changsha
+  - luoyang
+  - xiangyang
 title: 破虏将军，讨董卓先入洛阳
 tags:
   - 三国

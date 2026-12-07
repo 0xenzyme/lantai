@@ -12,9 +12,12 @@ primary: monarch
 birth: 1123
 birthAccuracy: approx
 birthNote: 《金史》卷六《世宗上》载天辅七年癸卯生于上京；原稿“生年史无明文”不实，按干支纪年换算为1123，保留原稿约数精度。
+birthPlaceId: huining
 death: 1189
 deathAccuracy: exact
 deathNote: 大定二十九年（1189）正月崩，年六十七，为金诸帝之最盛者。
+activePlaces:
+  - beijing
 title: 金世宗，大定之治
 tags:
   - 金

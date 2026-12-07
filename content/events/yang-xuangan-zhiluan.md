@@ -20,6 +20,8 @@ people:
   - yang-guang
   - yu-wen-shu
 result: 杨玄感兵败被杀，统治集团公开发难自此人始
+causes:
+  - sui-zheng-gaogouli
 aliases:
   - 杨玄感起兵
   - 黎阳之变

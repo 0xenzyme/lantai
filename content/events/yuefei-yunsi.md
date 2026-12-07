@@ -17,6 +17,8 @@ people:
   - yue-fei
   - qin-hui
 result: 岳飞赐死于大理寺狱，年三十九；子云、部将张宪同日死
+causes:
+  - shaoxing-shoubing
 aliases:
   - 岳飞之死
 sources:

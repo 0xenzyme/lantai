@@ -10,6 +10,8 @@ year: 229
 yearAccuracy: exact
 place: 武昌
 placeNow: 今湖北鄂州
+placeIds:
+  - wuchang
 polity:
   - wu
 people:
@@ -19,6 +21,10 @@ people:
   - zhuge-jin
   - bu-zhi
 result: 孙权即皇帝位，国号吴，改元黄龙，三国鼎立的法统序列至此齐备
+causes:
+  - shiting-zhizhan
+consequences:
+  - zhongfen-tianxia-zhimeng
 sources:
   - work: 三国志
     part: 吴书·吴主传

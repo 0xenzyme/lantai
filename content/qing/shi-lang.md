@@ -13,6 +13,7 @@ primary: general
 birth: 1621
 birthAccuracy: approx
 birthNote: 《清史稿》卷260·施琅传载康熙三十五年卒、年七十六；生年1621据享年上推，非原典直载。
+birthPlaceId: quanzhou
 death: 1696
 deathAccuracy: exact
 title: 水师提督

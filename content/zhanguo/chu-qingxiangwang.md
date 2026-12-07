@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -263
 deathAccuracy: exact
 deathNote: 《通鑑》赧王五十二年前263年直記顷襄王卒、考烈王立；《楚世家》為顷襄王三十六年，故元年=前298；十四年=前285、二十一年=前278、二十三年=前276、三十六年=前263。
+activePlaces:
+  - jiangling
 title: 楚顷襄王，郢都失守
 tags:
   - 楚国

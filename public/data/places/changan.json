@@ -15,8 +15,8 @@
     34.3416
   ],
   "summary": "周秦汉隋唐等十三朝古都所在，关中平原核心与丝绸之路东端起点。",
-  "eventCount": 72,
-  "personCount": 390,
+  "eventCount": 77,
+  "personCount": 411,
   "dynasties": [
     "xia",
     "western-zhou",
@@ -211,6 +211,9 @@
       "polity": [
         "zhou"
       ],
+      "causes": [
+        "guoren-baodong"
+      ],
       "aliases": [
         "周召共和",
         "共和元年"
@@ -259,6 +262,9 @@
         "shao-hu"
       ],
       "result": "国人逐厉王奔彘，王权中断十四年；此后周天子权威大减。",
+      "consequences": [
+        "gonghe-xingzheng"
+      ],
       "aliases": [
         "厉王奔彘",
         "彘之乱"
@@ -311,6 +317,9 @@
         "ji-you"
       ],
       "result": "申侯联合缯、犬戎攻破宗周，幽王与郑桓公被杀于骊山下；西周灭亡。",
+      "consequences": [
+        "pingwang-dongqian"
+      ],
       "aliases": [
         "西周灭亡",
         "犬戎之祸",
@@ -358,6 +367,9 @@
         "ji-yijiu",
         "qin-xianggong",
         "ji-chou"
+      ],
+      "causes": [
+        "quanrong-gong-youwang"
       ],
       "aliases": [
         "周室东迁洛邑",
@@ -761,6 +773,10 @@
         "zhang-qian"
       ],
       "result": "张骞两使西域，凿空通道，汉遣副使分抵大宛、康居、大月氏，西北国始通于汉",
+      "consequences": [
+        "xijun-gongzhu-heshu",
+        "dayuan-zhizhan"
+      ],
       "aliases": [
         "凿空西域",
         "张骞使西域",
@@ -820,6 +836,9 @@
         "gongsun-hong"
       ],
       "result": "儒学官学地位确立，汉家制度转向儒术",
+      "consequences": [
+        "taixue-yu-boshi-dizi"
+      ],
       "aliases": [
         "独尊儒术",
         "尊儒更化"
@@ -969,6 +988,9 @@
         "dong-zhongshu"
       ],
       "result": "博士官置弟子五十人，一岁课试、高第为郎中，京师始有学官弟子之制",
+      "causes": [
+        "bachu-baijia"
+      ],
       "aliases": [
         "为博士置弟子员",
         "兴太学"
@@ -1020,6 +1042,9 @@
         "sang-hongyang"
       ],
       "result": "郡国调运土产，京师平准按市价贵卖贱买",
+      "consequences": [
+        "yantie-huiyi"
+      ],
       "dynasties": [
         "western-han"
       ],
@@ -1089,6 +1114,104 @@
       ]
     },
     {
+      "id": "shiji-chengshu",
+      "name": "司马迁著《史记》成书",
+      "display": "史记成书",
+      "kind": "point",
+      "type": "cultural",
+      "catalogs": [
+        "history"
+      ],
+      "importance": 2,
+      "year": -91,
+      "yearAccuracy": "approx",
+      "yearNote": "成书年份无定论，诸说自太初末（前104–前101）下及征和（前92–前89）不等。《史记·太史公自序》自述记事讫于太初，书中实有太初以后事，故只能推得大致下限；本条取通行的征和二年说，标 approx。",
+      "placeIds": [
+        "changan"
+      ],
+      "polity": [
+        "han"
+      ],
+      "people": [
+        "sima-qian"
+      ],
+      "result": "纪传体通史成书，正史体例由此定型",
+      "aliases": [
+        "太史公书成",
+        "史记成书"
+      ],
+      "dynasties": [
+        "western-han"
+      ],
+      "desc": "司马迁继父司马谈之志为太史令，据石室金匮之书与二十岁以后南游江淮、北涉汶泗的见闻，撰自上古黄帝下讫太初的通史，凡十二本纪、十表、八书、三十世家、七十列传，百三十篇。全书创纪传体，以人物为经、制度为纬，取代编年独行的旧格局。迁死后其书稍出，宣帝时其外孙杨恽祖述其书，遂宣布于世；此后二千年正史皆沿用其体例。其父司马谈卒于元封元年（前110），早于成书，故本条只列司马迁。",
+      "sources": [
+        {
+          "work": "史记",
+          "part": "太史公自序",
+          "kind": "classic"
+        },
+        {
+          "work": "汉书",
+          "part": "司马迁传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "wudi-tuogu",
+      "name": "武帝托孤，霍光辅政",
+      "display": "武帝托孤",
+      "kind": "point",
+      "type": "political",
+      "catalogs": [
+        "history"
+      ],
+      "importance": 3,
+      "year": -87,
+      "yearAccuracy": "exact",
+      "yearNote": "后元二年（前 87 年）二月丁卯武帝崩于五柞宫，纪传互证。",
+      "place": "五柞宫",
+      "placeNow": "今陕西周至",
+      "placeIds": [
+        "changan"
+      ],
+      "polity": [
+        "han"
+      ],
+      "people": [
+        "liu-che",
+        "huo-guang",
+        "liu-fuling",
+        "jin-mi-di",
+        "shangguan-jie"
+      ],
+      "result": "霍光受遗诏辅少主，昭帝八岁即位，大司马大将军辅政体制确立",
+      "consequences": [
+        "yantie-huiyi",
+        "huoguang-fei-changyiwang"
+      ],
+      "aliases": [
+        "霍光辅政",
+        "昭帝即位"
+      ],
+      "dynasties": [
+        "western-han"
+      ],
+      "desc": "后元二年（前 87 年）二月，武帝立幼子弗陵为皇太子，旋崩于五柞宫；霍光以大司马大将军受遗诏辅少主，昭帝八岁即位，政事壹决于光。辅政体制自此定型，西汉中后期外戚辅政的权力结构由之而来。",
+      "sources": [
+        {
+          "work": "漢書",
+          "part": "卷六 武帝紀",
+          "kind": "classic"
+        },
+        {
+          "work": "漢書",
+          "part": "卷六八 霍光金日磾傳",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
       "id": "yantie-huiyi",
       "name": "盐铁会议",
       "display": "盐铁会议",
@@ -1113,6 +1236,10 @@
         "liu-fuling"
       ],
       "result": "秋七月罢榷酤官，盐铁、均输如故；桓宽据廷论作《盐铁论》",
+      "causes": [
+        "junshu-pingzhun",
+        "wudi-tuogu"
+      ],
       "aliases": [
         "盐铁之议",
         "盐铁论"
@@ -1166,6 +1293,9 @@
         "liu-xun"
       ],
       "result": "刘贺在位二十七日被废，霍光等迎立宣帝，霍氏专权确立",
+      "causes": [
+        "wudi-tuogu"
+      ],
       "aliases": [
         "废昌邑王贺",
         "迎立宣帝"
@@ -1183,6 +1313,54 @@
         {
           "work": "漢書",
           "part": "卷六八 霍光金日磾傳",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "huhanxie-laichao",
+      "name": "呼韩邪单于来朝",
+      "display": "呼韩邪单于来朝",
+      "kind": "point",
+      "type": "diplomatic",
+      "catalogs": [
+        "history"
+      ],
+      "importance": 3,
+      "year": -51,
+      "yearAccuracy": "exact",
+      "yearNote": "甘露三年（前 51 年）春正月，本纪纪年直接可查。",
+      "place": "甘泉宫",
+      "placeNow": "今陕西淳化",
+      "placeIds": [
+        "changan"
+      ],
+      "polity": [
+        "han"
+      ],
+      "people": [
+        "hu-han-xie",
+        "liu-xun",
+        "zhi-zhi"
+      ],
+      "result": "呼韩邪单于来朝甘泉宫，赞谒称藩臣而不名，匈奴首次正式称臣于汉",
+      "aliases": [
+        "匈奴称臣",
+        "呼韩邪归汉"
+      ],
+      "dynasties": [
+        "western-han"
+      ],
+      "desc": "甘露三年（前 51 年）春正月，匈奴呼韩邪单于来朝于甘泉宫，赞谒称藩臣而不名，汉宠以殊礼，位在诸侯王上。匈奴五单于争立后呼韩邪首次正式称臣入朝，北边自此少事，汉匈格局根本改变。",
+      "sources": [
+        {
+          "work": "漢書",
+          "part": "卷八 宣帝紀",
+          "kind": "classic"
+        },
+        {
+          "work": "漢書",
+          "part": "卷九四下 匈奴傳",
           "kind": "classic"
         }
       ]
@@ -1255,6 +1433,9 @@
         "xin"
       ],
       "result": "王莽废孺子婴自立，新朝取代西汉",
+      "consequences": [
+        "lulin-chimei-qiyi"
+      ],
       "aliases": [
         "王莽篡汉"
       ],
@@ -1295,6 +1476,12 @@
         "han"
       ],
       "result": "更始军攻入长安，王莽被杀，新朝覆亡",
+      "causes": [
+        "kunyang-zhizhan"
+      ],
+      "consequences": [
+        "guangwu-dengji"
+      ],
       "aliases": [
         "长安之战"
       ],
@@ -1736,6 +1923,9 @@
         "yao-hong"
       ],
       "result": "后秦灭亡，姚泓被执送建康；次年关中旋失于赫连勃勃，刘裕威望大增，为其代晋张本",
+      "consequences": [
+        "liu-yu-dai-jin"
+      ],
       "aliases": [
         "刘裕伐后秦",
         "义熙北伐（后秦之役）"
@@ -1786,6 +1976,9 @@
         "tuoba-tao"
       ],
       "result": "北方佛教遭毁灭性打击，至文成帝即位（452）方复兴",
+      "causes": [
+        "gaiwu-qiyi"
+      ],
       "aliases": [
         "真君毁佛"
       ],
@@ -1833,6 +2026,9 @@
         "yuan-shanjian"
       ],
       "result": "北魏一分为二为东、西魏，对峙三十余年",
+      "causes": [
+        "hanling-zhizhan"
+      ],
       "aliases": [
         "东西魏分裂",
         "nb-dongxi"
@@ -1919,6 +2115,9 @@
         "yuwen-hu"
       ],
       "result": "宇文护伏诛，十二年权臣之局终，武帝得以亲政",
+      "consequences": [
+        "beizhou-mie-beiqi"
+      ],
       "aliases": [
         "建德诛护"
       ],
@@ -2011,6 +2210,9 @@
         "niu-hong"
       ],
       "result": "定留五百条十二卷，刑网简要，唐律直承此制",
+      "causes": [
+        "yang-jian-dai-zhou"
+      ],
       "aliases": [
         "开皇新律"
       ],
@@ -2051,6 +2253,9 @@
         "yang-jian"
       ],
       "result": "三省分掌出令、审议与执行，六部分理庶务，中央官制定型，为唐宋所承",
+      "causes": [
+        "yang-jian-dai-zhou"
+      ],
       "aliases": [
         "三省六部制",
         "五省六曹",
@@ -2107,6 +2312,10 @@
       "result": "杨坚受禅称帝，国号隋，北周亡，大一统重启",
       "causes": [
         "yuchijiong-zhiluan"
+      ],
+      "consequences": [
+        "kaihuang-lv",
+        "sansheng-liubu"
       ],
       "aliases": [
         "杨坚代周称帝",
@@ -2270,6 +2479,53 @@
           "work": "资治通鉴",
           "part": "卷190",
           "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "yiwen-leiju",
+      "name": "《艺文类聚》修成进呈",
+      "display": "艺文类聚",
+      "kind": "point",
+      "type": "cultural",
+      "catalogs": [
+        "history"
+      ],
+      "importance": 2,
+      "year": 624,
+      "yearAccuracy": "exact",
+      "placeIds": [
+        "changan"
+      ],
+      "polity": [
+        "tang"
+      ],
+      "people": [
+        "ouyang-xun",
+        "pei-ju",
+        "chen-shu-da",
+        "li-yuan"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "desc": "武德七年，欧阳询等进呈《艺文类聚》一百卷，高祖赐帛二百段。此书由裴矩、陈叔达等同修，按事类汇集旧籍与诗文，使读者可就一题查考前代记述与篇章。",
+      "sources": [
+        {
+          "work": "旧唐书",
+          "part": "卷一百八十九上·儒学传·欧阳询",
+          "kind": "classic"
+        },
+        {
+          "work": "新唐书",
+          "part": "卷五十九·艺文志",
+          "kind": "classic"
+        },
+        {
+          "work": "陕西省志",
+          "part": "第七十卷·出版志",
+          "note": "《艺文类聚》在长安编纂。",
+          "kind": "modern"
         }
       ]
     },
@@ -2539,6 +2795,9 @@
         "zhangsun-wu-ji"
       ],
       "result": "武昭仪立为皇后，长孙无忌等顾命大臣失势",
+      "consequences": [
+        "wuzhou-jianli"
+      ],
       "dynasties": [
         "tang"
       ],
@@ -2580,6 +2839,9 @@
         "wei-huang-hou"
       ],
       "result": "李旦复辟，李隆基被立为太子，韦氏集团覆灭",
+      "consequences": [
+        "xiantian-zhibian"
+      ],
       "aliases": [
         "唐隆之变"
       ],
@@ -2597,6 +2859,55 @@
           "work": "新唐书",
           "part": "中宗本纪、睿宗本纪",
           "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "jincheng-gongzhu-ruzang",
+      "name": "金城公主入藏和亲",
+      "display": "金城公主入藏和亲",
+      "kind": "point",
+      "type": "diplomatic",
+      "catalogs": [
+        "history"
+      ],
+      "importance": 2,
+      "year": 710,
+      "yearAccuracy": "exact",
+      "place": "始平百顷泊、吐蕃所筑居城",
+      "placeIds": [
+        "changan"
+      ],
+      "polity": [
+        "tang",
+        "tubo"
+      ],
+      "people": [
+        "jincheng-gongzhu",
+        "li-xian",
+        "chi-dai-zhudan"
+      ],
+      "result": "金城公主入嫁吐蕃赞普，吐蕃为她另筑居城。",
+      "dynasties": [
+        "tang"
+      ],
+      "desc": "吐蕃遣使迎亲，唐中宗命杨矩护送金城公主入嫁赞普。景龙四年正月，中宗亲至始平，在百顷泊旁设宴送别公主和吐蕃使者。公主抵达后，吐蕃另筑一城供她居住。",
+      "sources": [
+        {
+          "work": "旧唐书",
+          "part": "卷7·中宗本纪",
+          "kind": "classic"
+        },
+        {
+          "work": "旧唐书",
+          "part": "卷196上·吐蕃传上",
+          "kind": "classic"
+        },
+        {
+          "work": "西安市志",
+          "part": "大事记·唐",
+          "note": "吐蕃迎亲使团至长安，始平则是中宗饯行之处。",
+          "kind": "modern"
         }
       ]
     },
@@ -2627,6 +2938,9 @@
         "song-jing"
       ],
       "result": "玄宗前期国力达到顶点，制度与财赋基业臻于极盛",
+      "causes": [
+        "xiantian-zhibian"
+      ],
       "aliases": [
         "tang-kaiyuan"
       ],
@@ -2669,6 +2983,12 @@
         "li-long-ji"
       ],
       "result": "太平公主集团被清除，唐玄宗取得实际最高权力",
+      "causes": [
+        "tanglong-zhibian"
+      ],
+      "consequences": [
+        "kaiyuan-shengshi"
+      ],
       "aliases": [
         "先天之变"
       ],
@@ -2730,7 +3050,10 @@
       ],
       "result": "唐廷平定叛乱但中央财政、兵制与藩镇关系长期改组",
       "consequences": [
-        "mawei-zhibian"
+        "mawei-zhibian",
+        "liangshui-fa",
+        "suiyang-baowei-zhan",
+        "tubo-ru-changan"
       ],
       "aliases": [
         "安禄山史思明之乱",
@@ -2871,6 +3194,9 @@
         "guo-zi-yi"
       ],
       "result": "吐蕃军入长安，代宗出奔陕州，郭子仪设疑兵退敌",
+      "causes": [
+        "anshi-zhiluan"
+      ],
       "dynasties": [
         "tang"
       ],
@@ -2912,6 +3238,9 @@
         "yang-yan"
       ],
       "result": "租庸杂徭悉省，以贫富为差、秋夏两征，田亩之税以大历十四年垦数为准",
+      "causes": [
+        "anshi-zhiluan"
+      ],
       "aliases": [
         "两税之法",
         "杨炎两税法"
@@ -3177,6 +3506,9 @@
         }
       ],
       "result": "吴元济败亡，唐廷暂时恢复对淮西的直接控制",
+      "consequences": [
+        "yuanhe-zhongxing"
+      ],
       "aliases": [
         "元和削藩（淮西）"
       ],
@@ -3220,6 +3552,9 @@
         "pei-du"
       ],
       "result": "淮西平定、河朔诸镇归顺，宪宗朝削藩达到顶点",
+      "causes": [
+        "yuanhe-huaixi"
+      ],
       "aliases": [
         "tang-yuanhe"
       ],
@@ -3447,6 +3782,9 @@
         "li-ke-yong"
       ],
       "result": "黄巢军攻入长安后败亡，唐朝财政、军政与藩镇结构进一步崩解",
+      "consequences": [
+        "zhu-wen-dai-tang"
+      ],
       "aliases": [
         "黄巢起义",
         "tang-huangchao"
@@ -3552,6 +3890,9 @@
         }
       ],
       "result": "李自成自缢，清史稿写贼党悉平",
+      "causes": [
+        "kuangshui-liaoxiang"
+      ],
       "consequences": [
         "jiashen-zhibian"
       ],
@@ -3602,6 +3943,13 @@
         "guang-xu"
       ],
       "result": "诏议变法",
+      "causes": [
+        "yihetuan-qiyi"
+      ],
+      "consequences": [
+        "feikeju",
+        "yubei-lixian"
+      ],
       "aliases": [
         "清末新政"
       ],
@@ -4001,10 +4349,14 @@
           "han"
         ],
         "gender": "male",
+        "activePlaces": [
+          "changan"
+        ],
         "lane": ""
       },
       "roles": [
-        "experience"
+        "experience",
+        "active"
       ],
       "sampleNote": "高祖欲废太子，赖大臣与留侯策得不废"
     },
@@ -4048,7 +4400,7 @@
       "roles": [
         "event",
         "experience",
-        "origin"
+        "active"
       ],
       "sampleNote": "先诸侯入关，子婴出降，约法三章",
       "sampleYear": -207
@@ -4123,7 +4475,7 @@
       "roles": [
         "event",
         "experience",
-        "origin"
+        "active"
       ],
       "sampleNote": "鸿门持盾闯帐，斥项羽救沛公",
       "sampleYear": -206
@@ -4151,6 +4503,9 @@
           "chu"
         ],
         "gender": "male",
+        "activePlaces": [
+          "xingyang"
+        ],
         "lane": ""
       },
       "roles": [
@@ -4188,6 +4543,12 @@
           "chu"
         ],
         "gender": "male",
+        "activePlaces": [
+          "suzhou",
+          "julu",
+          "xuzhou",
+          "gaixia"
+        ],
         "lane": ""
       },
       "roles": [
@@ -4234,7 +4595,7 @@
       "roles": [
         "event",
         "experience",
-        "origin"
+        "active"
       ],
       "sampleNote": "鸿门佐刘邦脱身",
       "sampleYear": -206
@@ -4311,7 +4672,7 @@
       },
       "roles": [
         "experience",
-        "origin"
+        "active"
       ],
       "sampleNote": "以代相从攻臧荼有功，封北平侯",
       "sampleYear": -201
@@ -4393,7 +4754,7 @@
       "roles": [
         "event",
         "experience",
-        "origin"
+        "active"
       ],
       "sampleNote": "献计诱斩韩信于长乐宫",
       "sampleYear": -196
@@ -4433,7 +4794,7 @@
       "roles": [
         "event",
         "experience",
-        "origin"
+        "active"
       ],
       "sampleNote": "鸩杀赵王，断戚夫人为「人彘」",
       "sampleYear": -194
@@ -4474,7 +4835,7 @@
       },
       "roles": [
         "experience",
-        "origin"
+        "active"
       ],
       "sampleNote": "继萧何为相国，举事无所变更",
       "sampleYear": -193
@@ -4574,10 +4935,14 @@
           "han"
         ],
         "gender": "male",
+        "activePlaces": [
+          "changan"
+        ],
         "lane": ""
       },
       "roles": [
-        "experience"
+        "experience",
+        "active"
       ],
       "sampleNote": "入宿卫长安，封朱虚侯",
       "sampleYear": -186
@@ -4642,10 +5007,14 @@
           "han"
         ],
         "gender": "male",
+        "activePlaces": [
+          "changan"
+        ],
         "lane": ""
       },
       "roles": [
-        "experience"
+        "experience",
+        "active"
       ],
       "sampleNote": "封东牟侯，与兄章同宿卫长安",
       "sampleYear": -182
@@ -4706,6 +5075,10 @@
           "han"
         ],
         "gender": "male",
+        "activePlaces": [
+          "xingyang",
+          "baideng"
+        ],
         "lane": ""
       },
       "roles": [
@@ -4751,7 +5124,7 @@
       "roles": [
         "event",
         "experience",
-        "origin"
+        "active"
       ],
       "sampleNote": "屯兵荥阳风齐王，与周勃共诛诸吕",
       "sampleYear": -180
@@ -4794,7 +5167,7 @@
       "roles": [
         "event",
         "experience",
-        "origin"
+        "active"
       ],
       "sampleNote": "诸吕既诛，代王入继大统",
       "sampleYear": -180
@@ -4899,7 +5272,7 @@
       "roles": [
         "event",
         "experience",
-        "origin"
+        "active"
       ],
       "sampleNote": "入北军诛诸吕，迎立代王",
       "sampleYear": -180
@@ -5012,7 +5385,7 @@
       },
       "roles": [
         "experience",
-        "origin"
+        "active"
       ],
       "sampleNote": "召为博士，一岁中超迁太中大夫",
       "sampleYear": -178
@@ -5189,7 +5562,7 @@
       "roles": [
         "event",
         "experience",
-        "origin"
+        "active"
       ],
       "sampleNote": "七国以诛晁错为名起兵",
       "sampleYear": -154
@@ -5221,6 +5594,9 @@
           "han"
         ],
         "gender": "male",
+        "activePlaces": [
+          "luoyang"
+        ],
         "lane": ""
       },
       "roles": [
@@ -5258,6 +5634,10 @@
           "han"
         ],
         "gender": "male",
+        "activePlaces": [
+          "yangzhou",
+          "zhenjiang"
+        ],
         "lane": ""
       },
       "roles": [
@@ -5300,7 +5680,7 @@
       "roles": [
         "event",
         "experience",
-        "origin"
+        "active"
       ],
       "sampleNote": "采晁错削藩策，吴楚七国反",
       "sampleYear": -154
@@ -5342,7 +5722,7 @@
       "roles": [
         "event",
         "experience",
-        "origin"
+        "active"
       ],
       "sampleNote": "以太尉东击吴楚，绝粮道三月破平",
       "sampleYear": -154
@@ -5375,6 +5755,9 @@
           "han"
         ],
         "gender": "male",
+        "activePlaces": [
+          "xingyang"
+        ],
         "lane": ""
       },
       "roles": [
@@ -5411,6 +5794,9 @@
           "han"
         ],
         "gender": "male",
+        "activePlaces": [
+          "shangqiu"
+        ],
         "lane": ""
       },
       "roles": [
@@ -5480,6 +5866,9 @@
           "han"
         ],
         "gender": "male",
+        "activePlaces": [
+          "shangqiu"
+        ],
         "lane": ""
       },
       "roles": [
@@ -5657,10 +6046,14 @@
           "han"
         ],
         "gender": "male",
+        "activePlaces": [
+          "changan"
+        ],
         "lane": ""
       },
       "roles": [
-        "experience"
+        "experience",
+        "active"
       ],
       "sampleNote": "弟子王臧、赵绾请立明堂，武帝安车蒲轮迎申公",
       "sampleYear": -140
@@ -5840,7 +6233,7 @@
       },
       "roles": [
         "experience",
-        "origin"
+        "active"
       ],
       "sampleNote": "武帝读赋召见，奏《上林赋》",
       "sampleYear": -138
@@ -5916,7 +6309,7 @@
       "roles": [
         "event",
         "experience",
-        "origin"
+        "active"
       ],
       "sampleNote": "对策天人三策，倡独尊儒术",
       "sampleYear": -134
@@ -5960,7 +6353,7 @@
       "roles": [
         "event",
         "experience",
-        "origin"
+        "active"
       ],
       "sampleNote": "举贤良对策，罢黜百家表章六经",
       "sampleYear": -134
@@ -6141,7 +6534,7 @@
       "roles": [
         "event",
         "experience",
-        "origin"
+        "active"
       ],
       "sampleNote": "说武帝下推恩令，诸侯不削而弱",
       "sampleYear": -127
@@ -6183,7 +6576,7 @@
       "roles": [
         "event",
         "experience",
-        "origin"
+        "active"
       ],
       "sampleNote": "亡走大宛月氏，十三岁得还",
       "sampleYear": -126
@@ -6249,11 +6642,15 @@
           "han"
         ],
         "gender": "male",
+        "activePlaces": [
+          "changan"
+        ],
         "lane": ""
       },
       "roles": [
         "event",
-        "experience"
+        "experience",
+        "active"
       ],
       "sampleNote": "元狩元年立为皇太子，年七岁",
       "sampleYear": -122
@@ -6288,6 +6685,7 @@
         "lane": ""
       },
       "roles": [
+        "event",
         "experience"
       ],
       "sampleNote": "休屠王太子，父被杀，与母弟没入官养马",
@@ -6327,9 +6725,8 @@
         "lane": ""
       },
       "roles": [
-        "origin"
-      ],
-      "sampleNote": "生年不详"
+        "active"
+      ]
     },
     {
       "person": {
@@ -6425,6 +6822,9 @@
           "han"
         ],
         "gender": "male",
+        "activePlaces": [
+          "yangzhou"
+        ],
         "lane": ""
       },
       "roles": [
@@ -6469,7 +6869,7 @@
       },
       "roles": [
         "experience",
-        "origin"
+        "active"
       ],
       "sampleNote": "诘徐偃矫制，奏请征偃即罪",
       "sampleYear": -116
@@ -6578,55 +6978,10 @@
       },
       "roles": [
         "experience",
-        "origin"
+        "active"
       ],
       "sampleNote": "尚平阳长公主，元封五年卒",
       "sampleYear": -106
-    },
-    {
-      "person": {
-        "id": "sima-qian",
-        "name": "司马迁",
-        "display": "太史公",
-        "birth": -145,
-        "birthAccuracy": "approx",
-        "death": -86,
-        "deathAccuracy": "approx",
-        "birthNote": "生卒皆为约数",
-        "deathNote": "卒年史无明文，前 86 为通行推定约数。",
-        "title": "西汉太史令，《史记》作者",
-        "bio": "司马迁，字子长，生于龙门，耕牧河山之阳。年十岁则诵古文。二十而南游江淮，上会稽，探禹穴，窥九疑，浮沅湘；北涉汶泗，讲业齐鲁之都，观孔子遗风；厄困鄱、薛、彭城，过梁、楚以归。于是仕为郎中，奉使西征巴、蜀以南，南略邛、笮、昆明，还报命。\n\n其父司马谈为太史令，学天官于唐都，受易于杨何，习道论于黄子。谈留滞周南，不得从武帝封禅，发愤且卒。迁适使反，见父于河洛之间。谈执迁手而泣曰：「余死，汝必为太史；为太史，无忘吾所欲论著矣。」迁俯首流涕曰：「小子不敏，请悉论先人所次旧闻，弗敢阙。」卒三岁而迁为太史令，紬史记石室金匮之书。太初元年，汉改历，以正月为岁首，迁与壶遂等定其议。\n\n天汉二年，李陵以步卒五千深入匈奴，兵败降敌。迁与李陵俱居门下，素非相善，然观其为人有国士之风，乃力言陵之功，触怒武帝，以为沮贰师、为陵游说，下迁于理。家贫，财赂不足以自赎，交游莫救，卒受宫刑。迁曰：「人固有一死，死有重于泰山，或轻于鸿毛，用之所趋异也。」乃忍辱苟活，发愤著书。迁既被刑，为中书令，尊宠任职。每念斯耻，汗未尝不发背沾衣。\n\n迁据左氏、国语，采世本、战国策，述楚汉春秋，网罗天下放失旧闻，考之行事，稽其成败兴坏之理，凡百三十篇，五十二万六千五百字，为《太史公书》。其书上记轩辕，下至于兹，为十二本纪、十表、八书、三十世家、七十列传。迁曰：「亦欲以究天人之际，通古今之变，成一家之言。」书成，藏之名山，副在京师，以俟后圣君子。迁既死后，其书稍出，宣帝时外孙杨恽祖述其书，遂宣布焉。班固称其「善序事理，辨而不华，质而不俚，其文直，其事核，不虚美，不隐恶，故谓之实录」。自刘向、扬雄博极群书，皆称迁有良史之材。其十篇缺，有录无书。",
-        "tags": [
-          "西汉",
-          "史记",
-          "纪传体",
-          "李陵之祸",
-          "太史公"
-        ],
-        "categories": [
-          "historian",
-          "official",
-          "literature"
-        ],
-        "primary": "historian",
-        "polity": [
-          "han"
-        ],
-        "gender": "male",
-        "activePlaces": [
-          "changan",
-          "linzi",
-          "qufu",
-          "xuzhou"
-        ],
-        "lane": ""
-      },
-      "roles": [
-        "experience",
-        "origin"
-      ],
-      "sampleNote": "太初改历，以正月为岁首",
-      "sampleYear": -104
     },
     {
       "person": {
@@ -6652,6 +7007,10 @@
           "han"
         ],
         "gender": "male",
+        "activePlaces": [
+          "dingxiang",
+          "mobei"
+        ],
         "lane": ""
       },
       "roles": [
@@ -6718,6 +7077,10 @@
           "han"
         ],
         "gender": "male",
+        "activePlaces": [
+          "jiuquan",
+          "zhangye"
+        ],
         "lane": ""
       },
       "roles": [
@@ -6790,7 +7153,7 @@
       },
       "roles": [
         "experience",
-        "origin"
+        "active"
       ],
       "sampleNote": "治巫蛊郡邸狱，护养皇曾孙",
       "sampleYear": -91
@@ -6820,11 +7183,16 @@
           "han"
         ],
         "gender": "male",
+        "birthPlaceId": "handan",
+        "activePlaces": [
+          "changan"
+        ],
         "lane": ""
       },
       "roles": [
         "event",
-        "experience"
+        "experience",
+        "active"
       ],
       "sampleNote": "巫蛊之祸",
       "sampleYear": -91
@@ -6853,13 +7221,63 @@
           "han"
         ],
         "gender": "male",
+        "activePlaces": [
+          "changan"
+        ],
         "lane": ""
       },
       "roles": [
         "event",
-        "experience"
+        "experience",
+        "active"
       ],
       "sampleNote": "巫蛊之祸",
+      "sampleYear": -91
+    },
+    {
+      "person": {
+        "id": "sima-qian",
+        "name": "司马迁",
+        "display": "太史公",
+        "birth": -145,
+        "birthAccuracy": "approx",
+        "death": -86,
+        "deathAccuracy": "approx",
+        "birthNote": "生卒皆为约数",
+        "deathNote": "卒年史无明文，前 86 为通行推定约数。",
+        "title": "西汉太史令，《史记》作者",
+        "bio": "司马迁，字子长，生于龙门，耕牧河山之阳。年十岁则诵古文。二十而南游江淮，上会稽，探禹穴，窥九疑，浮沅湘；北涉汶泗，讲业齐鲁之都，观孔子遗风；厄困鄱、薛、彭城，过梁、楚以归。于是仕为郎中，奉使西征巴、蜀以南，南略邛、笮、昆明，还报命。\n\n其父司马谈为太史令，学天官于唐都，受易于杨何，习道论于黄子。谈留滞周南，不得从武帝封禅，发愤且卒。迁适使反，见父于河洛之间。谈执迁手而泣曰：「余死，汝必为太史；为太史，无忘吾所欲论著矣。」迁俯首流涕曰：「小子不敏，请悉论先人所次旧闻，弗敢阙。」卒三岁而迁为太史令，紬史记石室金匮之书。太初元年，汉改历，以正月为岁首，迁与壶遂等定其议。\n\n天汉二年，李陵以步卒五千深入匈奴，兵败降敌。迁与李陵俱居门下，素非相善，然观其为人有国士之风，乃力言陵之功，触怒武帝，以为沮贰师、为陵游说，下迁于理。家贫，财赂不足以自赎，交游莫救，卒受宫刑。迁曰：「人固有一死，死有重于泰山，或轻于鸿毛，用之所趋异也。」乃忍辱苟活，发愤著书。迁既被刑，为中书令，尊宠任职。每念斯耻，汗未尝不发背沾衣。\n\n迁据左氏、国语，采世本、战国策，述楚汉春秋，网罗天下放失旧闻，考之行事，稽其成败兴坏之理，凡百三十篇，五十二万六千五百字，为《太史公书》。其书上记轩辕，下至于兹，为十二本纪、十表、八书、三十世家、七十列传。迁曰：「亦欲以究天人之际，通古今之变，成一家之言。」书成，藏之名山，副在京师，以俟后圣君子。迁既死后，其书稍出，宣帝时外孙杨恽祖述其书，遂宣布焉。班固称其「善序事理，辨而不华，质而不俚，其文直，其事核，不虚美，不隐恶，故谓之实录」。自刘向、扬雄博极群书，皆称迁有良史之材。其十篇缺，有录无书。",
+        "tags": [
+          "西汉",
+          "史记",
+          "纪传体",
+          "李陵之祸",
+          "太史公"
+        ],
+        "categories": [
+          "historian",
+          "official",
+          "literature"
+        ],
+        "primary": "historian",
+        "polity": [
+          "han"
+        ],
+        "gender": "male",
+        "activePlaces": [
+          "changan",
+          "linzi",
+          "qufu",
+          "xuzhou"
+        ],
+        "lane": ""
+      },
+      "roles": [
+        "event",
+        "experience",
+        "active"
+      ],
+      "sampleNote": "《史记》百三十篇成书",
       "sampleYear": -91
     },
     {
@@ -6959,10 +7377,86 @@
         "lane": ""
       },
       "roles": [
+        "event",
         "experience"
       ],
       "sampleNote": "后元元年与霍光金日磾共诛莽何罗，封安阳侯",
       "sampleYear": -88
+    },
+    {
+      "person": {
+        "id": "huo-guang",
+        "name": "霍光",
+        "display": "霍大将军",
+        "birthAccuracy": "unknown",
+        "death": -68,
+        "deathAccuracy": "exact",
+        "birthNote": "生年不详",
+        "title": "西汉大司马大将军，受遗诏辅昭帝，废昌邑王",
+        "bio": "霍光，字子孟，票骑将军霍去病异母弟，河东平阳人。父霍中孺以县吏给事平阳侯家，与侍者卫少儿私通而生去病；吏毕归家，娶妇生光。光十余岁，去病将之西至长安，任为郎，稍迁诸曹侍中。去病死后，光为奉车都尉、光禄大夫，出则奉车，入侍左右，出入禁闼二十余年，小心谨慎，未尝有过，甚见亲信。光为人沉静详审，长财七尺三寸，白皙，疏眉目，美须髯。\n\n后元二年，武帝病笃，光涕泣问曰：「如有不讳，谁当嗣者？」上曰：「立少子，君行周公之事。」乃以光为大司马大将军，金日磾为车骑将军，上官桀为左将军，桑弘羊为御史大夫，皆拜卧内床下，受遗诏辅少主。明日武帝崩，太子即位，是为孝昭皇帝，年八岁，政事壹决于光。光初辅幼主，政自己出，天下想闻其风采。殿中尝有怪，一夜群臣相惊，光召尚符玺郎，郎不肯授光，光甚谊之，众庶莫不多光。光每出入下殿门，止进有常处，郎仆射窃识视之，不失尺寸。\n\n元凤元年，上官桀、桑弘羊与燕王旦、盖主谋反，诈令人为燕王上书告光。昭帝年十四，觉其诈，曰：「大将军忠臣，先帝所属以辅朕身，敢有毁者坐之。」桀等惧，谋益急，事发，光尽诛桀、安、弘羊、外人宗族，燕王、盖主皆自杀。光威震海内。昭帝既冠，委任光，讫十三年，百姓充实，四夷宾服。\n\n元平元年昭帝崩，无嗣。光迎昌邑王贺，即位二十七日，以行淫乱废之，诛昌邑群臣二百余人；乃立武帝曾孙病已，是为宣帝。光归政，宣帝谦让不受，诸事皆先关白光。光秉政前后二十年，地节二年薨，谥宣成侯。后霍显毒杀许后事泄，霍禹等谋反，霍氏族诛，相连坐者数千家。班固曰：「受襁褓之托，任汉室之寄……拥昭立宣，光为师保，虽周公、阿衡，何以加此！然光不学亡术，暗于大理……死财三年，宗族诛夷，哀哉！」",
+        "tags": [
+          "西汉",
+          "托孤",
+          "辅政",
+          "废昌邑王",
+          "霍氏族诛"
+        ],
+        "categories": [
+          "regent",
+          "official"
+        ],
+        "primary": "regent",
+        "polity": [
+          "han"
+        ],
+        "gender": "male",
+        "activePlaces": [
+          "changan"
+        ],
+        "lane": ""
+      },
+      "roles": [
+        "event",
+        "experience",
+        "active"
+      ],
+      "sampleNote": "受武帝遗诏，辅佐八岁昭帝",
+      "sampleYear": -87
+    },
+    {
+      "person": {
+        "id": "liu-fuling",
+        "name": "刘弗陵",
+        "display": "汉昭帝",
+        "birth": -94,
+        "birthAccuracy": "exact",
+        "death": -74,
+        "deathAccuracy": "exact",
+        "title": "汉昭帝，八岁即位，霍光辅政，昭宣中兴之始",
+        "bio": "刘弗陵，武帝少子，母赵婕妤。后元二年二月，武帝疾病，立弗陵为太子，年八岁。以侍中奉车都尉霍光为大司马大将军，金日磾为车骑将军，上官桀为左将军，受遗诏辅少主。明日武帝崩，太子即皇帝位，谒高庙。大司马大将军霍光秉政，领尚书事，金日磾、上官桀副焉。追尊赵婕妤为皇太后，起云陵。始元元年春二月，黄鹄下建章宫太液池中，公卿上寿。\n\n始元元年，益州廉头、姑缯、牂柯谈指、同并二十四邑皆反，遣水衡都尉吕破胡募吏民及发犍为、蜀郡奔命击之，大破之。九月，车骑将军金日磾薨。始元四年，立上官氏为皇后。始元六年，诏有司问郡国所举贤良文学民所疾苦，议罢盐铁榷酤；秋七月，罢榷酤官，令民得以律占租。是年，栘中监苏武前使匈奴，留单于庭十九岁乃还，奉使全节，以武为典属国。\n\n元凤元年，鄂邑长公主、燕王旦与左将军上官桀、桀子票骑将军安、御史大夫桑弘羊皆谋反。初，桀、安父子与大将军光争权，诈使人为燕王上书言光罪。时昭帝年十四，觉其诈；后有谮光者，上辄怒曰：「大将军国家忠臣，先帝所属，敢有谮毁者，坐之。」光由是得尽忠。事发，桀等伏诛，燕王、盖主皆自杀。元凤四年，帝加元服，见于高庙，赐诸侯王、丞相、大将军、列侯、宗室下至吏民金帛牛酒各有差。\n\n元平元年四月，昭帝崩于未央宫，年二十一，葬平陵。无嗣，霍光迎昌邑王贺，即位二十七日而废，改立武帝曾孙病已，是为宣帝。班固赞曰：「孝昭幼年即位，亦有燕、盍、上官逆乱之谋。成王不疑周公，孝昭委任霍光，各因其时以成名，大矣哉！承孝武奢侈余敝师旅之后，海内虚耗，户口减半，光知时务之要，轻繇薄赋，与民休息。至始元、元凤之间，匈奴和亲，百姓充实。举贤良文学，问民所疾苦，议盐铁而罢榷酤，尊号曰『昭』，不亦宜乎！」",
+        "tags": [
+          "西汉",
+          "霍光辅政",
+          "昭宣中兴",
+          "盐铁会议",
+          "早崩"
+        ],
+        "categories": [
+          "monarch"
+        ],
+        "primary": "monarch",
+        "polity": [
+          "han"
+        ],
+        "gender": "male",
+        "lane": ""
+      },
+      "roles": [
+        "event",
+        "experience"
+      ],
+      "sampleNote": "武帝立为太子，遗诏托孤",
+      "sampleYear": -87
     },
     {
       "person": {
@@ -7032,81 +7526,6 @@
     },
     {
       "person": {
-        "id": "huo-guang",
-        "name": "霍光",
-        "display": "霍大将军",
-        "birthAccuracy": "unknown",
-        "death": -68,
-        "deathAccuracy": "exact",
-        "birthNote": "生年不详",
-        "title": "西汉大司马大将军，受遗诏辅昭帝，废昌邑王",
-        "bio": "霍光，字子孟，票骑将军霍去病异母弟，河东平阳人。父霍中孺以县吏给事平阳侯家，与侍者卫少儿私通而生去病；吏毕归家，娶妇生光。光十余岁，去病将之西至长安，任为郎，稍迁诸曹侍中。去病死后，光为奉车都尉、光禄大夫，出则奉车，入侍左右，出入禁闼二十余年，小心谨慎，未尝有过，甚见亲信。光为人沉静详审，长财七尺三寸，白皙，疏眉目，美须髯。\n\n后元二年，武帝病笃，光涕泣问曰：「如有不讳，谁当嗣者？」上曰：「立少子，君行周公之事。」乃以光为大司马大将军，金日磾为车骑将军，上官桀为左将军，桑弘羊为御史大夫，皆拜卧内床下，受遗诏辅少主。明日武帝崩，太子即位，是为孝昭皇帝，年八岁，政事壹决于光。光初辅幼主，政自己出，天下想闻其风采。殿中尝有怪，一夜群臣相惊，光召尚符玺郎，郎不肯授光，光甚谊之，众庶莫不多光。光每出入下殿门，止进有常处，郎仆射窃识视之，不失尺寸。\n\n元凤元年，上官桀、桑弘羊与燕王旦、盖主谋反，诈令人为燕王上书告光。昭帝年十四，觉其诈，曰：「大将军忠臣，先帝所属以辅朕身，敢有毁者坐之。」桀等惧，谋益急，事发，光尽诛桀、安、弘羊、外人宗族，燕王、盖主皆自杀。光威震海内。昭帝既冠，委任光，讫十三年，百姓充实，四夷宾服。\n\n元平元年昭帝崩，无嗣。光迎昌邑王贺，即位二十七日，以行淫乱废之，诛昌邑群臣二百余人；乃立武帝曾孙病已，是为宣帝。光归政，宣帝谦让不受，诸事皆先关白光。光秉政前后二十年，地节二年薨，谥宣成侯。后霍显毒杀许后事泄，霍禹等谋反，霍氏族诛，相连坐者数千家。班固曰：「受襁褓之托，任汉室之寄……拥昭立宣，光为师保，虽周公、阿衡，何以加此！然光不学亡术，暗于大理……死财三年，宗族诛夷，哀哉！」",
-        "tags": [
-          "西汉",
-          "托孤",
-          "辅政",
-          "废昌邑王",
-          "霍氏族诛"
-        ],
-        "categories": [
-          "regent",
-          "official"
-        ],
-        "primary": "regent",
-        "polity": [
-          "han"
-        ],
-        "gender": "male",
-        "activePlaces": [
-          "changan"
-        ],
-        "lane": ""
-      },
-      "roles": [
-        "event",
-        "experience",
-        "origin"
-      ],
-      "sampleNote": "盐铁会议，罢榷酤",
-      "sampleYear": -81
-    },
-    {
-      "person": {
-        "id": "liu-fuling",
-        "name": "刘弗陵",
-        "display": "汉昭帝",
-        "birth": -94,
-        "birthAccuracy": "exact",
-        "death": -74,
-        "deathAccuracy": "exact",
-        "title": "汉昭帝，八岁即位，霍光辅政，昭宣中兴之始",
-        "bio": "刘弗陵，武帝少子，母赵婕妤。后元二年二月，武帝疾病，立弗陵为太子，年八岁。以侍中奉车都尉霍光为大司马大将军，金日磾为车骑将军，上官桀为左将军，受遗诏辅少主。明日武帝崩，太子即皇帝位，谒高庙。大司马大将军霍光秉政，领尚书事，金日磾、上官桀副焉。追尊赵婕妤为皇太后，起云陵。始元元年春二月，黄鹄下建章宫太液池中，公卿上寿。\n\n始元元年，益州廉头、姑缯、牂柯谈指、同并二十四邑皆反，遣水衡都尉吕破胡募吏民及发犍为、蜀郡奔命击之，大破之。九月，车骑将军金日磾薨。始元四年，立上官氏为皇后。始元六年，诏有司问郡国所举贤良文学民所疾苦，议罢盐铁榷酤；秋七月，罢榷酤官，令民得以律占租。是年，栘中监苏武前使匈奴，留单于庭十九岁乃还，奉使全节，以武为典属国。\n\n元凤元年，鄂邑长公主、燕王旦与左将军上官桀、桀子票骑将军安、御史大夫桑弘羊皆谋反。初，桀、安父子与大将军光争权，诈使人为燕王上书言光罪。时昭帝年十四，觉其诈；后有谮光者，上辄怒曰：「大将军国家忠臣，先帝所属，敢有谮毁者，坐之。」光由是得尽忠。事发，桀等伏诛，燕王、盖主皆自杀。元凤四年，帝加元服，见于高庙，赐诸侯王、丞相、大将军、列侯、宗室下至吏民金帛牛酒各有差。\n\n元平元年四月，昭帝崩于未央宫，年二十一，葬平陵。无嗣，霍光迎昌邑王贺，即位二十七日而废，改立武帝曾孙病已，是为宣帝。班固赞曰：「孝昭幼年即位，亦有燕、盍、上官逆乱之谋。成王不疑周公，孝昭委任霍光，各因其时以成名，大矣哉！承孝武奢侈余敝师旅之后，海内虚耗，户口减半，光知时务之要，轻繇薄赋，与民休息。至始元、元凤之间，匈奴和亲，百姓充实。举贤良文学，问民所疾苦，议盐铁而罢榷酤，尊号曰『昭』，不亦宜乎！」",
-        "tags": [
-          "西汉",
-          "霍光辅政",
-          "昭宣中兴",
-          "盐铁会议",
-          "早崩"
-        ],
-        "categories": [
-          "monarch"
-        ],
-        "primary": "monarch",
-        "polity": [
-          "han"
-        ],
-        "gender": "male",
-        "lane": ""
-      },
-      "roles": [
-        "event",
-        "experience"
-      ],
-      "sampleNote": "诏问民间疾苦，议罢盐铁榷酤",
-      "sampleYear": -81
-    },
-    {
-      "person": {
         "id": "sang-hongyang",
         "name": "桑弘羊",
         "display": "桑大农",
@@ -7140,7 +7559,7 @@
       "roles": [
         "event",
         "experience",
-        "origin"
+        "active"
       ],
       "sampleNote": "盐铁会议与贤良文学辩论",
       "sampleYear": -81
@@ -7178,7 +7597,7 @@
       },
       "roles": [
         "experience",
-        "origin"
+        "active"
       ],
       "sampleNote": "始元六年归汉，拜典属国",
       "sampleYear": -81
@@ -7343,11 +7762,15 @@
           "han"
         ],
         "gender": "male",
+        "activePlaces": [
+          "changan"
+        ],
         "lane": ""
       },
       "roles": [
         "event",
-        "experience"
+        "experience",
+        "active"
       ],
       "sampleNote": "即位二十七日，被霍光废归故国",
       "sampleYear": -74
@@ -7387,7 +7810,7 @@
       "roles": [
         "event",
         "experience",
-        "origin"
+        "active"
       ],
       "sampleNote": "霍光废昌邑王，迎立皇曾孙",
       "sampleYear": -74
@@ -7493,7 +7916,7 @@
       },
       "roles": [
         "experience",
-        "origin"
+        "active"
       ],
       "sampleNote": "与霍光定策，尊立宣帝，封营平侯",
       "sampleYear": -74
@@ -7735,7 +8158,7 @@
       },
       "roles": [
         "experience",
-        "origin"
+        "active"
       ],
       "sampleNote": "宣帝即位，征为大司农，迁御史大夫",
       "sampleYear": -68
@@ -7771,7 +8194,7 @@
         "lane": ""
       },
       "roles": [
-        "origin"
+        "active"
       ]
     },
     {
@@ -7841,7 +8264,7 @@
       },
       "roles": [
         "experience",
-        "origin"
+        "active"
       ],
       "sampleNote": "以善书给事尚书，擢尚书令"
     },
@@ -7947,7 +8370,7 @@
       },
       "roles": [
         "experience",
-        "origin"
+        "active"
       ],
       "sampleNote": "宣帝求京房门人得贺，待诏黄门，说《易》为郎"
     },
@@ -7978,6 +8401,9 @@
           "han"
         ],
         "gender": "male",
+        "activePlaces": [
+          "turpan"
+        ],
         "lane": ""
       },
       "roles": [
@@ -8016,9 +8442,8 @@
         "lane": ""
       },
       "roles": [
-        "origin"
-      ],
-      "sampleNote": "《汉书·楚元王传》只记昭帝初待诏时已三十余岁，未载生年。"
+        "active"
+      ]
     },
     {
       "person": {
@@ -8048,7 +8473,7 @@
         "lane": ""
       },
       "roles": [
-        "origin"
+        "active"
       ]
     },
     {
@@ -8121,10 +8546,9 @@
       },
       "roles": [
         "experience",
-        "origin"
+        "active"
       ],
-      "sampleNote": "游京师待诏，还奏四赋除郎",
-      "sampleYear": -53
+      "sampleNote": "游京师待诏，还奏四赋除郎"
     },
     {
       "person": {
@@ -8161,7 +8585,7 @@
       },
       "roles": [
         "experience",
-        "origin"
+        "active"
       ],
       "sampleNote": "代苏武为典属国，官至右将军",
       "sampleYear": -52
@@ -8195,7 +8619,7 @@
         "lane": ""
       },
       "roles": [
-        "origin"
+        "active"
       ]
     },
     {
@@ -8404,6 +8828,38 @@
         "experience"
       ],
       "sampleNote": "甘露三年以博士与石渠议五经同异",
+      "sampleYear": -51
+    },
+    {
+      "person": {
+        "id": "zhi-zhi",
+        "name": "郅支单于",
+        "display": "郅支单于",
+        "birthAccuracy": "unknown",
+        "death": -36,
+        "deathAccuracy": "exact",
+        "birthNote": "史无生年明文，享年无载；自立之年与卒年均有系年，不足以逆推生年。",
+        "deathNote": "建昭三年（前36）冬，甘延寿、陈汤攻郅支城于都赖水上，郅支被创死，冬斩其首传诣京师；汉书元帝纪系于是年，资治通鉴卷29同系建昭三年，四年春正月首至京师。",
+        "title": "匈奴单于，远遁康居，被陈汤袭斩",
+        "bio": "郅支单于名呼屠吾斯，呼韩邪单于之兄。宣帝时匈奴乱，五单于争立。神爵四年（前58）呼韩邪得立，收兄呼屠吾斯于民间，立为左谷蠡王。五凤二年（前56）屠耆单于败死，休旬王自立为闰振单于在西边，呼屠吾斯亦自立为郅支骨都侯单于在东边。其后二年，闰振东击郅支，郅支杀之并其兵，遂进攻呼韩邪；呼韩邪败走，郅支都单于庭。\n\n呼韩邪既败，用左伊秩訾王计称臣事汉，引众南近塞遣子入侍；郅支亦遣子右大将驹于利受入侍，时甘露元年（前53）。郅支自度不能定匈奴，西去杀道逢自立之伊利目，并其兵五万余人；益西近乌孙，击破之，因北击乌揭，西破坚昆，北降丁令，兼三国而都之，数击乌孙常胜，留都坚昆。甘露三年（前51）呼韩邪入朝甘泉宫，是岁郅支亦遣使奉献；明年两单于俱遣使，汉待呼韩邪使有加。\n\n元帝初即位，郅支自以道远，怨汉拥护呼韩邪，困辱汉使江乃始等；初元四年（前45）遣使奉献，求侍子愿内附。汉遣谷吉送侍子，谷吉以「中国与夷狄有羁縻不绝之义」力请送至单于庭；既至，郅支怒，竟杀谷吉等。自知负汉，又闻呼韩邪益强，会康居王数为乌孙所困遣使来迎，遂引兵而西，人众中寒道死，余财三千人到康居。康居王以女妻郅支，郅支亦以女予之，数借兵击乌孙，深入至赤谷城。郅支乘胜骄，不为康居王礼，怒杀康居王女及贵人、人民数百，或支解投都赖水中；发民作城二岁乃已，又责阖苏、大宛诸国岁遗。汉遣使三辈求谷吉尸，郅支困辱使者，不肯奉诏，反因都护上书言「居困厄，愿归计强汉，遣子入侍」，其骄嫚如此。\n\n建昭三年（前36），西域都护甘延寿、副校尉陈汤矫制发城郭诸国兵与屯田吏士，合四万余人，前至郅支城都赖水上。郅支自度无所往，曰「不如坚守。汉兵远来，不能久攻」，被甲在楼上，阏氏夫人数十以弓射外人，汉军射中其鼻；夜半木城穿，平明四面火起，汉兵推卤楯并入土城，纵火争入，郅支被创死，军候假丞杜勋斩其首，凡斩阏氏、太子、名王以下千五百一十八级。延寿、汤上疏请县头槀街蛮夷邸间，「以示万里，明犯强汉者，虽远必诛」；匡衡、石显以为「郅支本亡逃失国，窃号绝域，非真单于」，元帝仍诏县十日乃埋。郅支既诛，呼韩邪且喜且惧，竟宁元年复入朝；元帝改元，诏称「边垂长无兵革之事」。",
+        "tags": [
+          "匈奴",
+          "陈汤"
+        ],
+        "categories": [
+          "outsider"
+        ],
+        "polity": [
+          "xiongnu"
+        ],
+        "gender": "male",
+        "lane": ""
+      },
+      "roles": [
+        "event",
+        "experience"
+      ],
+      "sampleNote": "呼韩邪单于来朝",
       "sampleYear": -51
     },
     {
@@ -8650,7 +9106,7 @@
       },
       "roles": [
         "experience",
-        "origin"
+        "active"
       ],
       "sampleNote": "举茂材，父死不奔丧下狱",
       "sampleYear": -47
@@ -8722,7 +9178,7 @@
       },
       "roles": [
         "experience",
-        "origin"
+        "active"
       ],
       "sampleNote": "见霍光不肯露索挟持，独不除用"
     },
@@ -8786,10 +9242,14 @@
           "xin"
         ],
         "gender": "male",
+        "activePlaces": [
+          "changan"
+        ],
         "lane": ""
       },
       "roles": [
-        "experience"
+        "experience",
+        "active"
       ],
       "sampleNote": "父曼早死，折节恭俭以取名"
     },
@@ -9096,10 +9556,14 @@
           "han"
         ],
         "gender": "male",
+        "activePlaces": [
+          "changan"
+        ],
         "lane": ""
       },
       "roles": [
-        "experience"
+        "experience",
+        "active"
       ],
       "sampleNote": "王凤荐为长安令，以明习文法补御史中丞",
       "sampleYear": -30
@@ -9504,10 +9968,14 @@
           "han"
         ],
         "gender": "male",
+        "activePlaces": [
+          "changan"
+        ],
         "lane": ""
       },
       "roles": [
-        "experience"
+        "experience",
+        "active"
       ],
       "sampleNote": "少孤为太守府小史，蔡父相之，西至长安受经"
     },
@@ -9615,10 +10083,8 @@
         "lane": ""
       },
       "roles": [
-        "origin"
-      ],
-      "sampleNote": "本纪下论曰「皇考南顿君初为济阳令，以建平元年十二月甲子夜生光武于县舍」，生期有明文；建平元年即前6年，其十二月甲子今人折算为前5年1月，起兵宛时「时年二十八」与此相合，故作前5年。",
-      "sampleYear": -5
+        "active"
+      ]
     },
     {
       "person": {
@@ -9647,10 +10113,14 @@
           "han"
         ],
         "gender": "male",
+        "activePlaces": [
+          "changan"
+        ],
         "lane": ""
       },
       "roles": [
-        "experience"
+        "experience",
+        "active"
       ],
       "sampleNote": "从施雠受《易》，问《论语》于王阳、庸生"
     },
@@ -9719,10 +10189,8 @@
         "lane": ""
       },
       "roles": [
-        "origin"
-      ],
-      "sampleNote": "本传不载生年，惟记「永平元年，年五十七薨」，以虚岁逆推当生于公元2年，非原文明载，故标 approx；年份沿用旧稿。",
-      "sampleYear": 2
+        "active"
+      ]
     },
     {
       "person": {
@@ -9916,10 +10384,15 @@
           "han"
         ],
         "gender": "male",
+        "activePlaces": [
+          "luoyang",
+          "changan"
+        ],
         "lane": ""
       },
       "roles": [
-        "experience"
+        "experience",
+        "active"
       ],
       "sampleNote": "西都长安，委政赵萌",
       "sampleYear": 24
@@ -9948,10 +10421,15 @@
           "han"
         ],
         "gender": "male",
+        "activePlaces": [
+          "luoyang",
+          "changan"
+        ],
         "lane": ""
       },
       "roles": [
-        "experience"
+        "experience",
+        "active"
       ],
       "sampleNote": "攻入长安，倾覆更始",
       "sampleYear": 25
@@ -10019,7 +10497,7 @@
         "lane": ""
       },
       "roles": [
-        "origin"
+        "active"
       ]
     },
     {
@@ -10053,7 +10531,7 @@
       },
       "roles": [
         "experience",
-        "origin"
+        "active"
       ],
       "sampleNote": "陇坻之役力主速进，为前行破王元，诏军汧",
       "sampleYear": 30
@@ -10090,7 +10568,7 @@
         "lane": ""
       },
       "roles": [
-        "origin"
+        "active"
       ]
     },
     {
@@ -10126,7 +10604,7 @@
         "lane": ""
       },
       "roles": [
-        "origin"
+        "active"
       ]
     },
     {
@@ -10159,7 +10637,7 @@
         "lane": ""
       },
       "roles": [
-        "origin"
+        "active"
       ]
     },
     {
@@ -10197,9 +10675,41 @@
         "lane": ""
       },
       "roles": [
-        "origin"
-      ],
-      "sampleNote": "本传仅言王莽居摄中起兵事泄「隆以年未七岁，故得免」，未载生年，留空。"
+        "active"
+      ]
+    },
+    {
+      "person": {
+        "id": "huan-rong",
+        "name": "桓荣",
+        "display": "桓荣",
+        "birthAccuracy": "unknown",
+        "death": 59,
+        "deathAccuracy": "approx",
+        "birthNote": "传不载生年。本传云建武十九年（43）「年六十余」，显宗即位（57）「年逾八十」，逆推生年当西汉末年前后，不得确年，故不系年。",
+        "deathNote": "传不载卒年，惟叙永平二年（59）拜五更封侯后病笃、帝亲临问疾而卒。《资治通鉴》卷44汉纪三十六将其卒系于永平二年之下（「荣卒，帝亲自变服临丧送葬」，其后即入永平三年），从通鉴系年取59，非原典明文卒月。",
+        "title": "帝师，太子少傅、太常，五更，关内侯",
+        "bio": "桓荣字春卿，沛郡龙亢人。少学长安，习《欧阳尚书》，师事博士九江朱普。家贫无资，常为人客佣以自给，精力不倦，十五年不窥家园，至王莽篡位方归。会朱普卒，他奔丧九江，负土成坟，因留教授，门徒数百人。莽败天下乱，他抱经书与弟子逃匿山谷，虽常饥困而讲论不辍，后复客授江淮之间。早年与族人桓元卿同饥厄，讲诵不息，元卿嗤之曰「但自苦气力，何时复施用乎？」荣笑而不应。\n\n建武十九年，桓荣年六十余，始辟大司徒府。时显宗始立为皇太子，荣弟子何汤以《尚书》授太子，光武帝问汤本师，对曰「事沛国桓荣。」即召荣令说《尚书》，甚善之，拜为议郎，赐钱十万，入使授太子；每朝会，辄令荣于公卿前敷奏经书，帝称善曰「得生几晚！」欧阳博士缺，帝欲用荣，荣叩头让于同门彭闳、皋弘，帝仍拜荣为博士。车驾幸太学，会诸博士论难于前，荣被服儒衣，温恭有蕴籍，辩明经义，不以辞长胜人，儒者莫之及；诏赐奇果，受者皆怀之，荣独捧之以拜，帝笑指曰「此真儒生也。」其间他以博士上言宜立辟雍、明堂，事下三公、太常，张纯议同之，帝乃许之。\n\n建武二十八年，大会百官，诏问谁可傅太子，博士张佚正色曰「为天下，则固宜用天下之贤才。」帝称善，即拜佚为太子太傅，而以荣为少傅；荣大会诸生，陈车马印绶，曰「今日所蒙，稽古之力也，可不勉哉！」三十年，拜为太常，元卿叹曰「我农家子，岂意学之为利乃若是哉！」显宗即位，尊以师礼，甚见亲重，拜二子为郎；荣年逾八十，数上书乞身，辄加赏赐。乘舆尝幸太常府，令荣坐东面，设几杖，会百官骠骑将军东平王苍以下及门生数百人，天子亲自执业，每言辄曰「大师在是」。\n\n永平二年，三雍初成，拜荣为五更，封关内侯，食邑五千户；每大射养老礼毕，帝辄引荣及弟子升堂，执经自为下说。及病笃，上疏谢恩，让还爵土，帝幸其家问起居，拥经而前，抚荣垂涕。荣卒，帝亲自变服，临丧送葬，赐冢茔于首山之阳，其余门徒多至公卿，子郁嗣。初，荣受朱普章句四十万言，浮辞繁长，多过其实；及入授显宗，减为二十三万言，郁复删省定成十二万言，由是有「桓君大小太常章句」。范晔称中兴而桓氏尤盛，自荣至典，世宗其道，父子兄弟代作帝师，受其业者皆至卿相。荣以稽古之力致位五更，开东汉累世帝师之统。",
+        "tags": [
+          "东汉"
+        ],
+        "categories": [
+          "scholar",
+          "classics"
+        ],
+        "primary": "scholar",
+        "polity": [
+          "han"
+        ],
+        "gender": "male",
+        "activePlaces": [
+          "changan"
+        ],
+        "lane": ""
+      },
+      "roles": [
+        "active"
+      ]
     },
     {
       "person": {
@@ -10238,7 +10748,7 @@
         "lane": ""
       },
       "roles": [
-        "origin"
+        "active"
       ]
     },
     {
@@ -10274,7 +10784,7 @@
         "lane": ""
       },
       "roles": [
-        "origin"
+        "active"
       ]
     },
     {
@@ -10300,10 +10810,14 @@
           "han"
         ],
         "gender": "male",
+        "activePlaces": [
+          "changan"
+        ],
         "lane": ""
       },
       "roles": [
-        "experience"
+        "experience",
+        "active"
       ],
       "sampleNote": "长安受业，师事右师细君"
     },
@@ -10350,10 +10864,8 @@
         "lane": ""
       },
       "roles": [
-        "origin"
-      ],
-      "sampleNote": "本传不载生年。据《三国志·魏书·武帝纪》建安二十五年（220）正月庚子崩于洛阳、享年六十六逆推，生年当为永寿元年（155）。",
-      "sampleYear": 155
+        "active"
+      ]
     },
     {
       "person": {
@@ -10388,10 +10900,8 @@
         "lane": ""
       },
       "roles": [
-        "origin"
-      ],
-      "sampleNote": "本传书建安二十二年春卒时年四十一，生年据卒年逆推；无另载生年。",
-      "sampleYear": 177
+        "active"
+      ]
     },
     {
       "person": {
@@ -10446,6 +10956,11 @@
           "wu"
         ],
         "gender": "male",
+        "activePlaces": [
+          "changsha",
+          "luoyang",
+          "xiangyang"
+        ],
         "lane": ""
       },
       "roles": [
@@ -10477,10 +10992,14 @@
           "han"
         ],
         "gender": "male",
+        "activePlaces": [
+          "changan"
+        ],
         "lane": ""
       },
       "roles": [
-        "experience"
+        "experience",
+        "active"
       ],
       "sampleNote": "拜太尉，三公在外之始",
       "sampleYear": 186
@@ -10510,11 +11029,16 @@
           "han"
         ],
         "gender": "male",
+        "activePlaces": [
+          "luoyang",
+          "changan"
+        ],
         "lane": ""
       },
       "roles": [
         "event",
-        "experience"
+        "experience",
+        "active"
       ],
       "sampleNote": "董卓乱政与迁都",
       "sampleYear": 189
@@ -10619,7 +11143,7 @@
       "roles": [
         "event",
         "experience",
-        "origin"
+        "active"
       ],
       "sampleNote": "董卓拥立与迁都长安",
       "sampleYear": 189
@@ -10647,11 +11171,16 @@
           "han"
         ],
         "gender": "male",
+        "activePlaces": [
+          "luoyang",
+          "changan"
+        ],
         "lane": ""
       },
       "roles": [
         "event",
-        "experience"
+        "experience",
+        "active"
       ],
       "sampleNote": "杀丁原附卓誓为父子，与王允同谋手刃董卓",
       "sampleYear": 189
@@ -10682,11 +11211,15 @@
           "han"
         ],
         "gender": "male",
+        "activePlaces": [
+          "changan"
+        ],
         "lane": ""
       },
       "roles": [
         "event",
-        "experience"
+        "experience",
+        "active"
       ],
       "sampleNote": "董卓乱政与迁都",
       "sampleYear": 189
@@ -10715,10 +11248,14 @@
           "han"
         ],
         "gender": "female",
+        "activePlaces": [
+          "changan"
+        ],
         "lane": ""
       },
       "roles": [
-        "experience"
+        "experience",
+        "active"
       ],
       "sampleNote": "随驾西迁长安，入掖庭为贵人",
       "sampleYear": 190
@@ -10759,7 +11296,7 @@
       },
       "roles": [
         "experience",
-        "origin"
+        "active"
       ],
       "sampleNote": "死于王允之狱",
       "sampleYear": 192
@@ -10818,6 +11355,9 @@
           "han"
         ],
         "gender": "male",
+        "activePlaces": [
+          "luoyang"
+        ],
         "lane": ""
       },
       "roles": [
@@ -10850,6 +11390,7 @@
           "han"
         ],
         "gender": "female",
+        "birthPlaceId": "handan",
         "lane": ""
       },
       "roles": [
@@ -10857,6 +11398,38 @@
       ],
       "sampleNote": "追尊灵怀皇后，改葬文昭陵",
       "sampleYear": 194
+    },
+    {
+      "person": {
+        "id": "huangfu-song",
+        "name": "皇甫嵩",
+        "display": "皇甫嵩",
+        "birthAccuracy": "unknown",
+        "death": 195,
+        "deathAccuracy": "approx",
+        "birthNote": "后汉书本传不载生年与寿数，birth 留空，accuracy 作 unknown。",
+        "deathNote": "后汉书本传只作「寻李傕作乱，嵩亦病卒」，不系卒年；资治通鉴卷61亦无嵩卒纪事。卒年兴平二年（195）沿原稿旧说，原典无明文，故由 exact 降为 approx。",
+        "title": "平黄巾之首，长社火攻",
+        "bio": "皇甫嵩字义真，安定朝那人，度辽将军皇甫规之兄子，父皇甫节官至雁门太守。少有文武志介，好诗书，习弓马，初举孝廉、茂才；太尉陈蕃、大将军窦武接连辟召，都不应；灵帝时公车征为议郎，迁北地太守。\n\n中平元年黄巾起，旬日之间天下响应。嵩以为宜解党禁，益出中藏钱、西园厩马班赐军士，帝从之，以嵩为左中郎将持节，与右中郎将朱儁各统一军，合四万余人讨颍川黄巾。波才引大众围嵩于长社，嵩兵少，以「兵有奇变，不在众寡」，乘夜纵火，会大风，鼓而奔其陈，贼惊乱奔走；会骑都尉曹操将兵适至，合军更战，大破之，斩首数万级，封都乡侯。乘胜追波才于阳翟、击彭脱于西华，汝南、陈国悉平；又进击东郡黄巾卜己于仓亭，生禽卜己，斩首七千余级。时卢植、董卓讨张角无功而还，诏嵩进兵；十月夜赴广宗，战至晡时大破张梁，获首三万级，赴河死者五万许人；张角先已病死，剖棺戮尸，传首京师。十一月攻下曲阳斩张宝，首获十余万人，筑京观于城南。即拜左车骑将军，领冀州牧，封槐里侯，食邑八千户；奏请冀州一年田租赡济饥民，百姓歌曰「天下大乱兮市为墟，母不保子兮妻失夫，赖得皇甫兮复安居」。\n\n嵩既破黄巾，威震天下，而朝政日乱。信都令阎忠说嵩以「今身建不赏之功，体兼高人之德，而北面庸主，何以求安乎」，嵩答以「夙夜在公，心不忘忠」「非常之谋，不施于有常之势」，愿委忠本朝、守其臣节，忠知计不用，亡去。边章、韩遂作乱陇右，诏嵩回镇长安以卫园陵；先是讨张角路由邺，奏中常侍赵忠舍宅逾制没入之，又拒张让私求钱五千万，二人谮嵩连战无功、所费者多，其秋征还，收左车骑将军印绶，削户六千，更封都乡侯。中平五年王国围陈仓，复拜嵩为左将军，督前将军董卓，卓欲速进，嵩以「百战百胜，不如不战而屈人之兵」不许，坚壁待贼疲敝自解，独进击之，斩首万余级，王国走死，卓由是忌嵩。及卓拜并州牧，诏以其兵属嵩，卓不从；从子皇甫郦劝嵩兴兵讨之，嵩以「专命虽罪，专诛亦有责也」，仅上书显奏，使朝廷裁之。初平元年卓秉政，征嵩为城门校尉，欲诛之，嵩遂就征；子坚寿诣卓质让，责以大义，叩头流涕，坐者感动，嵩得免，复拜议郎，迁御史中丞。卓还长安，讽使御史中丞以下皆拜以屈嵩，抵手曰「义真，怖未乎」，嵩对以明公以德辅朝廷、何怖之有，卓乃解释。\n\n董卓被诛，嵩为征西将军，迁车骑将军，其年秋拜太尉，冬以流星策免，复拜光禄大夫，迁太常；寻李傕作乱，嵩亦病卒，赠骠骑将军印绶。嵩为人爱慎尽勤，前后上表陈谏有补益者五百余事，皆手书毁草，不宣于外；折节下士，门无留客，时人皆称而附之。时人称其不伐：「汝豫之战，归功朱儁，张角之捷，本之于卢植，收名敛策，而己不有焉」；论者谓能不争天下所甚重，故怨祸不深，终以归全，尤为可贵。",
+        "tags": [
+          "东汉",
+          "黄巾"
+        ],
+        "categories": [
+          "general"
+        ],
+        "polity": [
+          "han"
+        ],
+        "gender": "male",
+        "activePlaces": [
+          "changan"
+        ],
+        "lane": ""
+      },
+      "roles": [
+        "active"
+      ]
     },
     {
       "person": {
@@ -10891,7 +11464,7 @@
       },
       "roles": [
         "experience",
-        "origin"
+        "active"
       ],
       "sampleNote": "助天子出长安",
       "sampleYear": 195
@@ -10928,6 +11501,70 @@
     },
     {
       "person": {
+        "id": "xiahou-yuan",
+        "name": "夏侯渊",
+        "display": "夏侯渊",
+        "birthAccuracy": "unknown",
+        "death": 219,
+        "deathAccuracy": "exact",
+        "deathNote": "本传系建安二十四年正月，刘备夜烧围鹿角，渊分兵救张郃时为备所袭战死；谥愍侯。《资治通鉴》卷068将建安二十四年系公元219年。",
+        "title": "魏征西将军，定军山阵殁",
+        "bio": "夏侯渊字妙才，夏侯惇族弟。惇为沛国谯人，渊与惇同宗。太祖居家曾有县官事，渊代引重罪，太祖营救得免。裴注引《魏略》，兖、豫大乱时渊以饥乏弃幼子而活亡弟孤女。太祖起兵，以别部司马、骑都尉从，迁陈留、颍川太守。官渡之战行督军校尉；绍破后督兖、豫、徐州军粮，传馈相继，军以复振。与于禁并力降昌豨，拜典军校尉。裴注引《魏书》，军中语曰「典军校尉夏侯渊，三日五百，六日一千」。他又讨济南、乐安黄巾徐和，斩和平诸县；击庐江雷绪、督徐晃讨太原贼斩商曜；从征韩遂，战于渭南，并督朱灵平平隃糜、汧氐。\n\n十七年太祖还邺，以渊行护军将军屯长安，破南山贼刘雄，斩梁兴，封博昌亭侯。马超围刺史韦康于冀，渊救不及；十九年赵衢、尹奉谋讨超，姜叙起兵，渊不待太祖节度，使张郃由陈仓道先入。郃至渭水，超将氐羌逆战，未战超走。韩遂在显亲，渊击长离诸羌以诱遂救，遂来与渊对阵，渊鼓而大破之，围兴国，氐王千万奔马超。又假渊节。同年冬十月，太祖遣渊自兴国讨枹罕，屠之斩宋建，凉州平。太祖下令曰「我一举灭之，虎步关右，所向无前」，且谓「吾与尔不如也」。二十一年增封并前八百户，击武都氐羌下辩；西征张鲁，与太祖会休亭，以渊摄行都护将军事。\n\n太祖还邺，留渊守汉中，拜征西将军。二十三年刘备军阳平关，渊率诸将拒之，相守连年。太祖常戒曰「为将当有怯弱时，不可但恃勇；将当以勇为本，行之以智计，但知任勇，一匹夫敌耳」。二十四年正月，备夜烧围鹿角。渊使张郃护东围，自将轻兵护南围；备挑郃战，郃军不利，渊分兵助郃，为备所袭，遂战死。\n\n渊妻为太祖内妹，长子衡袭爵转封安宁亭侯；黄初中赐中子霸，太和中又赐霸四弟关内侯。霸后事见本子传《魏略》等文。本传记称、荣诸幼子之才行，系夏侯氏后人追述，不涉渊军务本末。",
+        "tags": [
+          "三国",
+          "曹魏"
+        ],
+        "categories": [
+          "general"
+        ],
+        "primary": "general",
+        "polity": [
+          "wei"
+        ],
+        "gender": "male",
+        "activePlaces": [
+          "changan"
+        ],
+        "lane": ""
+      },
+      "roles": [
+        "active"
+      ]
+    },
+    {
+      "person": {
+        "id": "cao-zhang",
+        "name": "曹彰",
+        "display": "任城威王曹彰",
+        "birthAccuracy": "unknown",
+        "death": 223,
+        "deathAccuracy": "exact",
+        "deathNote": "本传黄初四年朝京都疾薨于邸，谥威，无月日；通鉴卷70载黄初四年癸卯六月甲戌任城威王彰卒，年系取公元二二三年。",
+        "title": "黄须儿，北定代郡乌丸",
+        "bio": "任城威王曹彰字子文，是曹操之子。陈寿本传记他少善射御、膂力过人，手格猛兽，不避险阻，屡次从征，志意慷慨。曹操曾嫌他不爱读书而好骑射击剑，令他读《诗》《书》；曹彰却说自己想像卫青、霍去病那样领骑兵到沙漠立功。曹操问他为将之道，他答称须披坚执锐、临难不顾、为士卒先，且赏罚必信。建安二十一年，他封鄢陵侯。\n\n建安二十三年，代郡乌桓叛乱，曹彰以北中郎将行骁骑将军北征。曹操临行告诫他，居家是父子、受命是君臣，应依王法行事。曹彰进入涿郡界时，叛胡数千骑突然来攻；魏军尚未集齐，只有步卒千人、骑兵数百。曹彰采纳田豫计策固守要隘，待敌退散后追击，亲自搏战，射杀胡骑；战至半日，他身中数箭仍愈战愈勇。追至桑乾后，长史与诸将以路远兵疲、不可越节度为由劝止，他认为放走尚未远遁的敌人并非良将所为，命后出者斩，追了一日一夜，大破叛军，斩获以千计，并加倍犒赏将士。\n\n鲜卑大人轲比能率数万骑观望强弱，见曹彰所向皆破，便请服，北方悉平。曹彰到邺前，太子曹丕提醒他勿自夸；他依言把功劳归于诸将。曹操高兴地抚其胡须，称“黄须儿竟大奇也”。文帝后来下诏称他“清定朔土”，增邑五千、并前万户，正式以封赏表彰北征功绩。曹操东还后，令曹彰行越骑将军、留长安；曹操至洛阳得疾，驿召曹彰，但彰尚未赶到，曹操已崩。\n\n陈寿本传记黄初二年进爵公、三年立为任城王，四年朝京都后因病薨于邸，谥曰威。葬礼赐銮辂、龙旗、虎贲百人，按汉东平王旧例办理。死因另有异说：裴注引《魏略》称曹彰自以先王任用有功，盼望继位后的曹丕授任，听说将按诸侯旧例就国后甚不悦；《魏氏春秋》则称他曾问玺绶、怀有异志，因此来朝未能立即获见，愤怒暴薨。两条注书说法与陈寿本传所记“疾薨于邸”并列，现有材料不足以消解其异。",
+        "tags": [
+          "三国",
+          "曹魏"
+        ],
+        "categories": [
+          "general"
+        ],
+        "primary": "general",
+        "polity": [
+          "wei"
+        ],
+        "gender": "male",
+        "activePlaces": [
+          "changan"
+        ],
+        "lane": ""
+      },
+      "roles": [
+        "active"
+      ]
+    },
+    {
+      "person": {
         "id": "cao-shuang",
         "name": "曹爽",
         "display": "曹爽",
@@ -10950,11 +11587,15 @@
           "wei"
         ],
         "gender": "male",
+        "activePlaces": [
+          "changan"
+        ],
         "lane": ""
       },
       "roles": [
         "event",
-        "experience"
+        "experience",
+        "active"
       ],
       "sampleNote": "正始五年兴势之战",
       "sampleYear": 244
@@ -11225,6 +11866,9 @@
           "jin"
         ],
         "gender": "male",
+        "activePlaces": [
+          "yecheng"
+        ],
         "lane": ""
       },
       "roles": [
@@ -11329,6 +11973,9 @@
           "jin"
         ],
         "gender": "male",
+        "activePlaces": [
+          "yecheng"
+        ],
         "lane": ""
       },
       "roles": [
@@ -11363,10 +12010,15 @@
           "jin"
         ],
         "gender": "male",
+        "activePlaces": [
+          "yecheng",
+          "changan"
+        ],
         "lane": ""
       },
       "roles": [
-        "event"
+        "event",
+        "active"
       ],
       "sampleNote": "八王之乱",
       "sampleYear": 291
@@ -11468,7 +12120,7 @@
       },
       "roles": [
         "experience",
-        "origin"
+        "active"
       ],
       "sampleNote": "作《西征赋》《闲居赋》"
     },
@@ -11577,10 +12229,8 @@
         "lane": ""
       },
       "roles": [
-        "origin"
-      ],
-      "sampleNote": "《高僧传》《佛国记》均不载生年。337 年为通行推定值，非史传明文。",
-      "sampleYear": 337
+        "active"
+      ]
     },
     {
       "person": {
@@ -11609,10 +12259,14 @@
           "shiliuguo"
         ],
         "gender": "male",
+        "activePlaces": [
+          "changan"
+        ],
         "lane": ""
       },
       "roles": [
-        "event"
+        "event",
+        "active"
       ],
       "sampleNote": "桓温北伐",
       "sampleYear": 354
@@ -11678,6 +12332,10 @@
           "jin"
         ],
         "gender": "male",
+        "activePlaces": [
+          "jiangling",
+          "chengdu"
+        ],
         "lane": ""
       },
       "roles": [
@@ -11760,6 +12418,40 @@
     },
     {
       "person": {
+        "id": "xi-jin",
+        "name": "奚斤",
+        "display": "奚斤",
+        "birth": 369,
+        "birthAccuracy": "approx",
+        "death": 448,
+        "deathAccuracy": "exact",
+        "birthNote": "真君九年薨，年八十，上推生年。",
+        "deathNote": "「真君九年薨，時年八十。世祖親臨哀慟」（魏书·奚斤传）。",
+        "title": "北魏开国旧将，统军平兖豫，晚年为太师辅政",
+        "bio": "奚斤代人，世典马牧，太祖时以机敏识度统禁兵，从破慕容宝于参合陂，皇始后屡讨群盗与高车，迁尚书、公。太宗朝与长孙嵩同决囚徒、坐朝堂听理万机；世祖为太子监国时以为左辅，出入乘轺轩，备威仪导从。\n\n刘宋义符初立，国内未附，太宗命斤南征，自滑台趋洛阳，破虎牢拒军，尽歼其众，长驱徇下河南、颍川、陈郡以南，严稜以陈留降；魏初大将征行，唯长孙嵩拒刘裕、斤征河南，独给漏刻与十二牙旗。虎牢克后班师还朝；南征时留公孙表守辎重，自率轻兵徇地，所至多迎降附。世祖即位进宜城王、司空，击赫连昌，遣斤率义兵围蒲坂，乙升西走，斤入城收其资器；又西据长安，秦雍氐羌多来归附。时监军安颉别击擒昌，功不在斤。\n\n斤以元帅身份而擒昌功不在己，深以为耻，舍辎重轻追赫连定于平凉，娥清欲循水而往，斤不从，自北道邀路；定将亡将告以斤军乏粮缺水，定前后邀击，斤军大溃，与娥清、刘拔俱为所擒，士卒死者六七千人。平凉平后得还，世祖暂免为宰人负酒食从驾以辱之，寻仍安东将军、降幅为公。世祖大集群臣于西堂议伐凉州，斤等三十余人持宽裕之议，言士马疲敝、河西宜羁縻，世祖不听而克凉州。真君九年薨，年八十，世祖亲临哀恸，谥曰昭王，子孙袭爵不绝。\n\n斤聪辩强识，善于议论，远说先朝故事，虽未皆是而时有所得，听者叹美，每议大政多见从用，朝廷称焉；太祖时亦以世忠孝追赠其父缊为长宁子而已也。世祖虽以平凉之失暂辱为宰人负酒食，旋以元老还相位，赐安车平决刑狱；凉州平后以战功赐僮隶七十户。斤有数十妇、子男二十余人，长子他观袭爵，世祖以其佐命先朝，论者有孟明洗耻之喻；虽有关西之败，没祀庙庭，子孙袭爵者众，与叔孙建并称魏初善用兵而持重议政的旧臣，足见魏初功过异割之制。",
+        "tags": [
+          "南北朝",
+          "北魏"
+        ],
+        "categories": [
+          "general"
+        ],
+        "primary": "general",
+        "polity": [
+          "bei"
+        ],
+        "gender": "male",
+        "activePlaces": [
+          "changan"
+        ],
+        "lane": ""
+      },
+      "roles": [
+        "active"
+      ]
+    },
+    {
+      "person": {
         "id": "dao-an",
         "name": "道安",
         "display": "道安",
@@ -11827,6 +12519,29 @@
       ],
       "sampleNote": "译经与僧制",
       "sampleYear": 379
+    },
+    {
+      "person": {
+        "id": "fu-deng",
+        "name": "苻登",
+        "display": "苻登",
+        "birthAccuracy": "unknown",
+        "death": 394,
+        "deathAccuracy": "exact",
+        "title": "前秦末帝，载坚神主讨姚",
+        "bio": "苻登字文高，是苻坚族孙，父苻敞在苻生时遇害。苻坚即位后追赠苻敞；苻登早年先后任殿上将军、羽林监、扬武将军、长安令，后因事被贬为狄道长。关中动乱时，他离县投奔毛兴；毛兴先前镇守上邽时任他为长史，苻登回归后，其兄苻同成又请毛兴以他为司马。苻登善于筹划，毛兴有事才召他入营议事；他出言常能切中事理，毛兴虽佩服却没有完全委任。苻登因此收敛锋芒，不妄与人交游。\n\n姚苌作乱时，姚硕德率兵攻毛兴；毛兴临终命苻同成将司马事务转交苻登，并认为能击退姚硕德者只有他。毛兴死后，氐人啖青等认为旧将卫平年老，推苻登为主帅，并遣使向苻丕请命。啖青当众持剑促成推立，反对者不敢出声；苻丕任命苻登为征西大将军、开府仪同三司、南安王等，使他正式统率征伐。\n\n苻丕败亡的消息传来，苻登为他发丧服丧，原请立苻丕幼子苻懿；群臣以乱世应立长君为由劝其即位。苻登遂于太元十一年称帝，改元太初，立苻坚神主随军，三百名武贲士卒护卫；每逢出兵与决策前都先启告神主。史载当时合义军五万，士卒在甲胄刻字，以示决战之志，军中形成强烈的复仇动员。\n\n苻登与姚苌长期相持，军中大饥，曾收桑葚供兵士；姚苌死后，苻登率军东进，争水不及、军士多渴死，继而与姚兴部将尹纬交战，兵败溃散。退至平凉后再战姚兴于山南，战败被杀，在位九年，年五十二，后谥高皇帝。",
+        "polity": [
+          "shiliuguo"
+        ],
+        "gender": "male",
+        "activePlaces": [
+          "changan"
+        ],
+        "lane": ""
+      },
+      "roles": [
+        "active"
+      ]
     },
     {
       "person": {
@@ -11964,10 +12679,8 @@
         "lane": ""
       },
       "roles": [
-        "origin"
-      ],
-      "sampleNote": "隋开皇元年卒，年六十九，上推生年。",
-      "sampleYear": 513
+        "active"
+      ]
     },
     {
       "person": {
@@ -12073,7 +12786,7 @@
       "roles": [
         "event",
         "experience",
-        "origin"
+        "active"
       ],
       "sampleNote": "北魏分裂",
       "sampleYear": 534
@@ -12208,10 +12921,8 @@
         "lane": ""
       },
       "roles": [
-        "origin"
-      ],
-      "sampleNote": "本传未载生年，据贞观十二年卒年八十一逆推。 — raw/唐/舊唐書/卷72.md",
-      "sampleYear": 558
+        "active"
+      ]
     },
     {
       "person": {
@@ -12343,10 +13054,8 @@
         "lane": ""
       },
       "roles": [
-        "origin"
-      ],
-      "sampleNote": "本传「遘疾薨于宫所，年七十四」；卒年有贞观二十一、二十二年两说，生年由寿数上推约 574/575。 — raw/唐/舊唐書/卷63.md:31",
-      "sampleYear": 575
+        "active"
+      ]
     },
     {
       "person": {
@@ -12513,7 +13222,7 @@
       "roles": [
         "event",
         "experience",
-        "origin"
+        "active"
       ],
       "sampleNote": "颁行新律",
       "sampleYear": 581
@@ -12684,10 +13393,15 @@
           "sui"
         ],
         "gender": "male",
+        "activePlaces": [
+          "changan",
+          "luoyang"
+        ],
         "lane": ""
       },
       "roles": [
-        "experience"
+        "experience",
+        "active"
       ],
       "sampleNote": "领营新都副监，规划大兴城",
       "sampleYear": 582
@@ -12715,6 +13429,9 @@
           "sui"
         ],
         "gender": "unknown",
+        "activePlaces": [
+          "nanjing"
+        ],
         "lane": ""
       },
       "roles": [
@@ -12782,6 +13499,10 @@
           "sui"
         ],
         "gender": "male",
+        "activePlaces": [
+          "yecheng",
+          "dunhuang"
+        ],
         "lane": ""
       },
       "roles": [
@@ -12789,6 +13510,71 @@
       ],
       "sampleNote": "与废太子勇同日被杀",
       "sampleYear": 600
+    },
+    {
+      "person": {
+        "id": "yang-you",
+        "name": "杨侑",
+        "display": "隋恭帝杨侑",
+        "birth": 605,
+        "birthAccuracy": "approx",
+        "death": 619,
+        "deathAccuracy": "exact",
+        "birthNote": "本传载武德二年崩时年十五，以虚岁逆推当生于大业元年（605）；原典未明载生年，故作 approx",
+        "deathNote": "卒年三书一致作武德二年（619）；月份有异，《隋书》本传作夏五月，《旧唐书》记五月己卯，《资治通鉴》卷187系于八月丁酉",
+        "title": "隋末皇帝，禅唐封酅国公",
+        "bio": "杨侑是炀帝杨广之孙，元德太子杨昭第三子，母韦妃，「性聪敏，有气度」。大业三年（607）封陈王，数年后改封代王，食邑万户。炀帝亲征辽东时，命他在京师总留后事；大业十一年（615）从幸晋阳，拜太原太守，不久还镇京师，是炀帝孙辈中实际承担留守之任的一个。\n\n大业十三年（617）李渊进军长安时，留守官卫文昇、阴世师和滑仪仍挟代王守城，李渊接连遣使说明来意，都没有得到答复。到城破时，卫文昇已病死，阴世师与滑仪被杀。李渊这才率百官奉杨侑即位，遥尊炀帝为太上皇。《隋书·恭帝纪》记即位于大兴殿是十一月壬戌，《旧唐书·高祖纪》则记为癸亥，相差一天。他改大业十三年为义宁元年，即位诏自陈「襁褓之岁，夙遭悯凶」「僶俛南面，厝身无所」。甲子，李渊受假黄钺、大都督内外诸军事、尚书令、大丞相，进封唐王；丙寅，诏定军国机务事无大小「咸归相府」——杨侑是权臣掌中的少年天子。十二月薛举自称天子寇扶风，秦公为元帅击破之。\n\n义宁二年（618）三月，宇文化及弑太上皇于江都，化及立秦王浩为帝。戊辰，诏唐王备九锡之礼；五月乙巳朔，又诏唐王冕十二旒、建天子旌旗。戊午，杨侑下诏逊位，自伤「予本代王，及予而代，天之所废，岂期如是」，请遵故事逊于旧邸，当日逊位于大唐。逊位诏最后命有司不再将表奏呈递给他，群臣改事唐朝；又遣萧造、裴之隐持皇帝玺绶交给李渊，自己退居旧邸，此后封酅国公。至于东都留守拥立同为元德太子之子的越王侗、改元皇泰，《资治通鉴》系于五月戊辰，已在杨侑逊位之后。\n\n武德二年（619）杨侑崩，年十五。《隋书》本传书夏五月崩；《资治通鉴》系其薨于八月丁酉，谥曰隋恭帝，无后，以族子行基嗣；《旧唐书》记五月己卯薨，追崇为隋帝，谥曰恭。史臣论其「年在幼冲，遭家多难」，又叹「虽欲不遵尧舜之迹，其庸可得乎」，末帝的处境尽在其中。",
+        "tags": [
+          "隋"
+        ],
+        "categories": [
+          "monarch"
+        ],
+        "primary": "monarch",
+        "polity": [
+          "sui"
+        ],
+        "gender": "male",
+        "activePlaces": [
+          "changan"
+        ],
+        "lane": ""
+      },
+      "roles": [
+        "active"
+      ]
+    },
+    {
+      "person": {
+        "id": "yang-zhao",
+        "name": "杨昭",
+        "display": "元德太子杨昭",
+        "birthAccuracy": "unknown",
+        "death": 606,
+        "deathAccuracy": "exact",
+        "birthNote": "生年不发布。封王之年有明文：高祖纪系封河南王于开皇十年春正月乙未（590），本传记其时年十二，按虚岁逆推约生于579；但炀帝纪载开皇元年立晋王时年十三（约生于569），后妃传载炀帝为晋王时高祖始为选妃于梁、遂策为王妃，卷五十九卷首萧皇后生长子昭、次齐王暕，而暕传载遇害时年三十四（618年，约生于585）——诸条不能同时按字面成立，故生年留空待考。",
+        "title": "炀帝长子，大业元年立为皇太子，追尊孝成皇帝",
+        "bio": "杨昭是隋炀帝杨广的长子，萧皇后所生，生而文帝杨坚命养于宫中。三岁时于玄武门弄石狮子，文帝适患腰痛，举手凭文献皇后，昭因避去，如此者再三，文帝叹曰「天生长者，谁复教乎」，由是大奇之。文帝尝对他说「当为尔娶妇」，昭应声而泣，对曰「汉王未婚时，恒在至尊所，一朝娶妇，便则出外。惧将违离，是以啼耳」，文帝叹其有至性，特钟爱焉。年十二，立为河南王。\n\n仁寿初，徙为晋王，拜内史令，兼左卫大将军；后三年，转雍州牧。仁寿四年七月，炀帝即位，便幸洛阳宫，昭留守京师。\n\n大业元年，炀帝遣使者立为皇太子。昭有武力，能引强弩；性谦冲，言色恂恂，未尝忿怒，有深嫌可责者，但云「大不是」。所膳不许多品，帷席极于俭素；臣吏有老父母者，必亲问其安否，岁时皆有惠赐，其仁爱如此。\n\n大业二年，昭朝于洛阳，数月后将还京师，愿得少留，帝不许，拜请无数；体素肥，因致劳疾，帝令巫者视之，云「房陵王为祟」，未几而薨。哀册文明书「维大业二年七月癸丑朔二十三日，皇太子薨于行宫」，三年五月庚辰朔六日，迁座于庄陵。诏内史侍郎虞世基为哀册文，帝深追悼。昭有子三人：韦妃生恭皇帝杨侑，大刘良娣生燕王倓，小刘良娣生越王侗。宇文化及弑逆，元文都等以侗为元德太子之子、属最为近，共尊立之，追尊元德太子为孝成皇帝，庙号世宗。史臣论曰：「元德太子雅性谨重，有君人之量，降年不永，哀哉！」",
+        "tags": [
+          "隋",
+          "皇太子"
+        ],
+        "categories": [
+          "royal-kin"
+        ],
+        "primary": "royal-kin",
+        "polity": [
+          "sui"
+        ],
+        "gender": "male",
+        "activePlaces": [
+          "changan"
+        ],
+        "lane": ""
+      },
+      "roles": [
+        "active"
+      ]
     },
     {
       "person": {
@@ -12823,10 +13609,8 @@
         "lane": ""
       },
       "roles": [
-        "origin"
-      ],
-      "sampleNote": "旧唐书本传只记永淳元年卒、年六十八，不载生年。按虚岁自登记卒年682逆推为615（682-68+1），不是原典写明的生年。",
-      "sampleYear": 615
+        "active"
+      ]
     },
     {
       "person": {
@@ -12859,7 +13643,7 @@
       },
       "roles": [
         "experience",
-        "origin"
+        "active"
       ],
       "sampleNote": "与平阳公主各领一营合围长安",
       "sampleYear": 617
@@ -12897,7 +13681,7 @@
       },
       "roles": [
         "experience",
-        "origin"
+        "active"
       ],
       "sampleNote": "渡渭屯故城，先破长安守军",
       "sampleYear": 617
@@ -12933,7 +13717,7 @@
       },
       "roles": [
         "experience",
-        "origin"
+        "active"
       ],
       "sampleNote": "与刘弘基渡渭，屯长安故城",
       "sampleYear": 617
@@ -12973,7 +13757,7 @@
       "roles": [
         "event",
         "experience",
-        "origin"
+        "active"
       ],
       "sampleNote": "唐朝建立，拜秦王",
       "sampleYear": 618
@@ -13014,6 +13798,7 @@
       "roles": [
         "event",
         "experience",
+        "active",
         "origin"
       ],
       "sampleNote": "受禅登极称帝，建立大唐",
@@ -13050,10 +13835,8 @@
         "lane": ""
       },
       "roles": [
-        "origin"
-      ],
-      "sampleNote": "本传唯记永淳元年四月卒年六十四，生年据此逆推，非原文明载。",
-      "sampleYear": 619
+        "active"
+      ]
     },
     {
       "person": {
@@ -13090,7 +13873,7 @@
       },
       "roles": [
         "experience",
-        "origin"
+        "active"
       ],
       "sampleNote": "镇守黎阳仓归顺李唐，让功李密赐姓",
       "sampleYear": 619
@@ -13121,6 +13904,10 @@
           "sui"
         ],
         "gender": "male",
+        "activePlaces": [
+          "yangzhou",
+          "zhenjiang"
+        ],
         "lane": ""
       },
       "roles": [
@@ -13156,6 +13943,9 @@
           "sui"
         ],
         "gender": "male",
+        "activePlaces": [
+          "nanjing"
+        ],
         "lane": ""
       },
       "roles": [
@@ -13163,6 +13953,71 @@
       ],
       "sampleNote": "入朝留京，拜太子太保",
       "sampleYear": 622
+    },
+    {
+      "person": {
+        "id": "chen-shu-da",
+        "name": "陈叔达",
+        "display": "陈叔达",
+        "birthAccuracy": "unknown",
+        "death": 635,
+        "deathAccuracy": "approx",
+        "deathNote": "《旧唐书》本传于贞观事末书「九年卒」，句中无年号。拜礼部尚书在贞观六年十一月，故此九年为贞观九年。",
+        "title": "江国公，唐初侍中，谏止黜秦王",
+        "bio": "陈叔达，字子聪，陈宣帝第十六子。善容止，颇有才学，在陈封义阳王。年十余岁，尝侍宴，赋诗十韵，援笔便就，仆射徐陵甚奇之。历侍中、丹阳尹、都官尚书。入隋，久不得调。大业中拜内史舍人，出为绛郡通守。新唐书本传不书行次，丹阳作丹杨，入隋作久不试。\n\n义宁元年，绛郡通守陈叔达拒守，辛卯进攻，克之，李渊礼而用之。通鉴称为陈高宗之子。本传称叔达以郡归款，授丞相府主簿，封汉东郡公，与记室温大雅同掌机密，军书、赦令及禅代文诰多出其手。武德元年授黄门侍郎。窦威薨，黄门侍郎陈叔达判纳言。二年正月，新唐书本纪与宰相表作甲子兼纳言，通鉴作甲子为纳言；旧唐书高祖纪系于春正月乙卯条下，未别出日。四年拜侍中。叔达明辩，每有敷奏，缙绅莫不属目。五年进封江国公。新唐书本传于武德初书封江国公。尝赐食于御前，得蒲萄，执而不食。高祖问其故，对曰：「臣母患口干，求之不能致，欲归以遗母。」高祖曰：「卿有母遗乎！」因赐物三百段。新唐书作「臣母病渴，求不能致，愿归奉之。」，赉物百段。\n\n建成、元吉嫉害太宗，阴行谮毁，高祖惑其言，将有贬责，叔达固谏乃止。通鉴系于武德九年六月，谏曰：「秦王有大功于天下，不可黜也。且性刚烈，若加挫抑，恐不胜忧愤，或有不测之疾，陛下悔之何及！」元吉密请杀秦王，高祖不应。六月庚申玄武门变起，高祖已召裴寂、萧瑀、陈叔达等，欲按其事。建成、元吉被杀后，高祖泛舟海池，问当如之何。萧瑀、陈叔达曰：「建成、元吉本不预义谋，又无功于天下，疾秦王功高望重，共为奸谋。今秦王已讨而诛之，秦王功盖宇宙，率土归心，陛下若处以元良，委之国务，无复事矣。」高祖曰：「善！此吾之夙心也。」十月庚辰，萧瑀与陈叔达忿争于上前，坐不敬免官。旧唐书本传系免官于贞观初。萧瑀传不书贞观初，仅于太宗即位之后书寻坐忿诤免官。本纪、宰相表与通鉴则在武德九年十月庚辰。太宗于八月甲子即位，次年正月乙酉改元贞观。太宗即位后，议绞刑之属五十，皆免死而断右趾。王珪、萧瑀与叔达对曰：「受刑者当死而获生，岂惮去一趾？」\n\n免官未几，丁母忧。叔达先有疾，太宗虑其危殆，遣使禁绝吊宾。服阕，授遂州都督，以疾不行。久之拜礼部尚书。通鉴贞观六年十一月庚寅，以左光禄大夫陈叔达为礼部尚书。帝谓叔达曰：「卿武德中有谠言，故以此官相报。」对曰：「臣见隋室父子相残，以取乱亡，当日之言，非为陛下，乃社稷之计耳。」旧唐书本传于免官前书贞观初加授光禄大夫。后坐闺庭不理，为宪司所劾，听以散秩归第。本传书九年卒，谥曰缪，后赠户部尚书，改谥曰忠。礼部之拜在贞观六年，故此九年为贞观九年。有集十五卷。旧唐书经籍志著录唐《陈叔达集》五卷，新唐书艺文志作十五卷。史臣曰：「叔达才学明辩，中二国之选。」",
+        "tags": [
+          "唐",
+          "宰相",
+          "江国公"
+        ],
+        "categories": [
+          "chancellor"
+        ],
+        "primary": "chancellor",
+        "polity": [
+          "tang"
+        ],
+        "gender": "male",
+        "lane": ""
+      },
+      "roles": [
+        "event"
+      ],
+      "sampleNote": "艺文类聚",
+      "sampleYear": 624
+    },
+    {
+      "person": {
+        "id": "ouyang-xun",
+        "name": "欧阳询",
+        "display": "欧阳询",
+        "birthAccuracy": "unknown",
+        "deathAccuracy": "unknown",
+        "birthNote": "《新唐书》记享年八十五，但两《唐书》本传皆未系卒年，不能据此倒算。",
+        "deathNote": "《旧唐书》记年八十余卒，《新唐书》记八十五。贞观十年（636）尚在任，未查到可落实的卒年。",
+        "title": "太子率更令，工书，合撰《艺文类聚》",
+        "bio": "欧阳询字信本，潭州临湘人。父亲欧阳纥是陈朝广州刺史，因起兵被诛，欧阳询原本也要连坐，得以藏匿幸免。陈尚书令江总与父亲是旧交，将他收养，教他读写。欧阳询一眼能读数行，广读经史，尤其熟悉《三史》。入隋任太常博士。李渊称帝前便与他往来，待他为宾客，即位后，欧阳询累迁给事中。\n\n欧阳询起初学王羲之，后来逐渐改变笔法，以险劲自成一体。他写给别人的短信，收信者也留作习字的范本；高丽曾专程派使者来求他的字。《新唐书》记他有一次在路上见到索靖书写的碑，离开几步，又转身回去看。站累了便铺席坐下，后来索性在碑旁过夜，足足三天才走。虞世南与褚遂良谈书法时，拿他作了一个很具体的比较：纸笔称手与否，在欧阳询笔下几乎看不出分别，他总能写到自己想要的地步。\n\n唐初搜集前代文献，欧阳询参与了两项编纂。高祖诏令分撰诸史，派他与秘书监窦璡、秦王文学姚思廉负责陈史。这一轮修史数年未成而罢。另一项有了成果：他和裴矩、陈叔达等奉诏撰《艺文类聚》一百卷，进呈后获赐帛二百段。贞观初，他任太子率更令、弘文馆学士，封渤海县男。贞观十年文德皇后去世时，许敬宗在居丧的朝臣中见到他，因当众失笑被御史弹劾，欧阳询此时仍是率更令。\n\n欧阳询的儿子欧阳通幼年丧父，由母亲徐氏教习父书。徐氏拿钱让他访求父亲留下的字迹，欧阳通因而刻意临仿，数年后亦以书法知名。时人并称父子之书为「大小欧阳体」。《旧唐书》只记欧阳询活了八十余岁，《新唐书》记为八十五岁。",
+        "tags": [
+          "唐",
+          "书法"
+        ],
+        "categories": [
+          "calligraphy",
+          "official"
+        ],
+        "primary": "calligraphy",
+        "polity": [
+          "tang"
+        ],
+        "gender": "male",
+        "birthPlaceId": "changsha",
+        "lane": ""
+      },
+      "roles": [
+        "event"
+      ],
+      "sampleNote": "艺文类聚",
+      "sampleYear": 624
     },
     {
       "person": {
@@ -13235,7 +14090,7 @@
       },
       "roles": [
         "experience",
-        "origin"
+        "active"
       ],
       "sampleNote": "芳林门助战，拜侍中",
       "sampleYear": 626
@@ -13336,9 +14191,13 @@
           "sui"
         ],
         "gender": "male",
+        "activePlaces": [
+          "zhangye"
+        ],
         "lane": ""
       },
       "roles": [
+        "event",
         "experience"
       ],
       "sampleNote": "廷谏太宗罢试贿之诛",
@@ -13378,7 +14237,7 @@
       "roles": [
         "event",
         "experience",
-        "origin"
+        "active"
       ],
       "sampleNote": "玄武门之变射杀元吉，翼卫太宗",
       "sampleYear": 626
@@ -13484,6 +14343,7 @@
       "roles": [
         "event",
         "experience",
+        "active",
         "origin"
       ],
       "sampleNote": "拜尚书右仆射，同心辅就贞观之治",
@@ -13524,7 +14384,7 @@
       "roles": [
         "event",
         "experience",
-        "origin"
+        "active"
       ],
       "sampleNote": "拜尚书左仆射，同心辅就贞观之治",
       "sampleYear": 627
@@ -13600,7 +14460,7 @@
       "roles": [
         "event",
         "experience",
-        "origin"
+        "active"
       ],
       "sampleNote": "犯颜直谏二百余事，辅就贞观之治",
       "sampleYear": 627
@@ -13636,7 +14496,7 @@
       },
       "roles": [
         "event",
-        "origin"
+        "active"
       ],
       "sampleNote": "玄奘西行",
       "sampleYear": 629
@@ -13803,6 +14663,9 @@
           "tubo"
         ],
         "gender": "male",
+        "activePlaces": [
+          "lhasa"
+        ],
         "lane": ""
       },
       "roles": [
@@ -13846,6 +14709,35 @@
     },
     {
       "person": {
+        "id": "yu-wen-shi-ji",
+        "name": "宇文士及",
+        "display": "宇文士及",
+        "birthAccuracy": "unknown",
+        "death": 642,
+        "deathAccuracy": "exact",
+        "title": "贞观十六年卒",
+        "bio": "宇文士及是雍州长安人，隋右卫大将军宇文述之子、宇文化及之弟。隋开皇末，他因父功封新城县公；隋文帝曾召他入卧室交谈，认为他不凡，令他尚炀帝女南阳公主。大业中，他任尚辇奉御，随炀帝幸江都；父丧离职，不久起为鸿胪少卿。宇文化及谋反时顾忌他是主婿而未告知，却在弑杀炀帝后任他为内史令。\n\n士及早年与高祖相结。高祖为殿内少监时，士及任奉御；后来随宇文化及到黎阳，高祖手诏召他，他暗遣家僮绕道赴长安、密献金环表意。到魏县后，宇文化及势衰，士及劝其西归长安，未被采纳，转与封伦督运军粮；宇文化及被窦建德擒后，他没有听从山东豪右北攻窦建德的建议，而同封伦等归唐。高祖责他兄弟本曾图入关，士及则以涿郡、汾阴宫夜谈及秘密输诚自辩；高祖笑言早在六七年前已与他谈天下之事。士及又陈突厥入寇时的威边之策，太宗一度怒斥其失常，数日后又复恩遇。\n\n士及的妹妹任昭仪而得宠，士及因此渐受高祖亲待，授上仪同。他随太宗平宋金刚，有功复封新城县公，太宗以寿光县主妻之；再从军平王世充、窦建德，进爵郢国公，任中书侍郎，后迁太子詹事。太宗即位后，他代封伦为中书令，食益州七百户，兼检校凉州都督。突厥多次入边，他出入时陈列兵卫、折节礼士，凉人服其威惠；他又以蔬食布被示约己，朝廷赐物无算、恩礼逾厚。因病出任蒲州刺史，政令宽简；数年后入为右卫大将军，常被召入阁谈事到深夜，士及休沐归家时太宗也常遣人驰召。他屡请出师立威，所陈多为斩将搴旗之说，太宗虽多不采纳，仍嘉其气骨；他对卫士衣饰鲜丽有所微词，妻独孤也常劝止袭掠，但他终未改。\n\n士及在职七年后复为殿中监，加金紫光禄大夫。贞观十六年冬十月丙申，他卒于家；太宗曾亲自探问病情并流泪，死后赠左卫大将军、凉州都督，陪葬昭陵，赙绢布三百段。他抚养幼弟与兄长遗孤，接济贫亲故友，传有友爱之名；但家居、衣食和玩物极为奢侈。太宗曾指宫中树木称美，士及附和，太宗当面以魏征劝远佞人之言讥他；士及以南衙臣僚常当面谏诤、自己能顺从圣意作答，太宗怒意遂解。寻录其功，太宗另封士及一子为新城县公。同传称士及“通变谨密”；其妻曾问中使传召有何乐事，他始终没有说明。初谥“恭”，刘洎认为他在家奢纵，不配此谥，最终改谥“纵”，传记所记的谨密与奢纵也由此并见。",
+        "tags": [
+          "唐",
+          "宰相"
+        ],
+        "categories": [
+          "chancellor"
+        ],
+        "primary": "chancellor",
+        "polity": [
+          "tang"
+        ],
+        "gender": "male",
+        "birthPlaceId": "changan",
+        "lane": ""
+      },
+      "roles": [
+        "origin"
+      ]
+    },
+    {
+      "person": {
         "id": "hou-jun-ji",
         "name": "侯君集",
         "display": "侯君集",
@@ -13872,7 +14764,7 @@
         "lane": ""
       },
       "roles": [
-        "origin"
+        "active"
       ]
     },
     {
@@ -13938,7 +14830,7 @@
       },
       "roles": [
         "experience",
-        "origin"
+        "active"
       ],
       "sampleNote": "图形凌烟阁",
       "sampleYear": 643
@@ -13974,8 +14866,41 @@
         "lane": ""
       },
       "roles": [
-        "origin"
+        "active"
       ]
+    },
+    {
+      "person": {
+        "id": "wei-an-shi",
+        "name": "韦安石",
+        "display": "韦安石",
+        "birth": 651,
+        "birthAccuracy": "approx",
+        "death": 714,
+        "deathAccuracy": "exact",
+        "birthNote": "旧唐书卷九十二叙开元二年贬沔州后愤激而卒、年六十四；旧纪与通鉴系贬卒于开元二年。新唐书卷一百二十二只记发愤卒、年六十四，未书开元二年。原典未书生年，651依虚岁上推，故作约略。",
+        "title": "中宗、睿宗朝宰相，开元二年贬沔州卒，谥文贞",
+        "bio": "韦安石，京兆万年人，周大司空、郧国公孝宽曾孙。祖津，大业末为民部侍郎，曾留守洛阳拒李密，后事王世充；洛阳平，高祖与津有旧，授谏议大夫、检校黄门侍郎，出为陵州刺史卒。父琬，成州刺史。安石应明经，累授乾封尉。永昌元年三迁雍州司兵。文昌左相苏良嗣谓曰：「大材须大用，何为徒劳於州县也。」荐于则天，擢并州司马。则天手制劳之曰：「闻卿在彼，庶事存心，善政表於能官，仁明彰於镇抚。如此称职，深慰朕怀。」历并、德、郑三州刺史。为政清严，人吏咸畏惮之。\n\n久视元年冬十月，拜鸾台侍郎、同凤阁鸾台平章事，兼太子左庶子。本纪作文昌左丞、甲寅，列传与通鉴作右丞，通鉴作丁巳。长安三年留守神都，兼判天官、秋官，通鉴系闰月丁丑。旧传称寻知纳言，是岁加检校中台左丞；本纪、通鉴则系知纳言于长安四年四月。安石数折辱张易之兄弟与武三思。内殿赐宴，易之引蜀商宋霸子博戏，安石奏曰：「蜀商等贱类，不合预登此筵。」陆元方退而告人曰：「此真宰相，非吾等所及也。」兴泰宫捷路，安石力谏，则天回辇。敕与唐休璟推问易之，未竟而事变。旧传称休璟夏官尚书，通鉴称右庶子。长安四年八月出为检校扬州大都督府长史。通鉴作甲寅，新唐书则系于长安二年。\n\n神龙元年二月甲戌罢为刑部尚书，四月甲戌迁吏部尚书，复知政事。五月兼中书令，六月癸亥正拜。旧传称代张柬之为中书令，封郧国公，赐实封三百户，兼相王府长史。神龙二年三月甲辰罢为户部尚书。景龙三年八月乙酉再为侍中，旧传并称监修国史。中宗与韦庶人正月十五夜幸其第。幸安乐公主池馆，安石谏曰：「御轻舟，乘不测，臣恐非帝王之事。」乃止。景龙末同受中宗遗制，不能正宗楚客、韦温削除相王辅政之辞。\n\n睿宗践祚，景云元年十一月辛亥为太子少保，改封郇国公，罢知政事。景云二年，太平公主使唐晙邀安石，安石不往。睿宗密召曰：「闻朝廷倾心东宫，卿何不察也？」对曰：「陛下何得亡国之言，此必太平之计。太子有大功於社稷，仁明孝友，天下所称，愿陛下无信谗言以致惑也。」睿宗矍然曰：「朕知之矣，卿勿言也。」公主窃听构飞语，郭元振保护获免。通鉴系密对于二月再相之前，旧传系于加开府之后。二月为侍中，四月甲申中书令，五月庚申开府仪同三司。旧传迁左仆射，其冬东都留守，谓实去其权；本纪八月右仆射、十月左仆射东都；通鉴七月左仆射，十月罢政事。薛氏疑李元澄之婢厌杀其女，捕已转嫁者捶死，杨茂谦劾之，出为蒲州刺史，转青州刺史。蒲州时拒姜皎请托。开元二年，姜晦令洪子舆劾其不能匡正遗制，子舆以事经赦固称不可，郭震越次奏之。三月甲辰贬沔州别驾。至州又被奏定陵隐官物。叹曰：「此祇应须我死耳！」愤激而卒，年六十四。开元十七年赠蒲州刺史，天宝初追赠左仆射、郇国公，谥文贞。",
+        "tags": [
+          "唐",
+          "宰相"
+        ],
+        "categories": [
+          "chancellor"
+        ],
+        "primary": "chancellor",
+        "polity": [
+          "tang"
+        ],
+        "gender": "male",
+        "birthPlaceId": "changan",
+        "lane": ""
+      },
+      "roles": [
+        "origin"
+      ],
+      "sampleNote": "旧唐书卷九十二叙开元二年贬沔州后愤激而卒、年六十四；旧纪与通鉴系贬卒于开元二年。新唐书卷一百二十二只记发愤卒、年六十四，未书开元二年。原典未书生年，651依虚岁上推，故作约略。",
+      "sampleYear": 651
     },
     {
       "person": {
@@ -14075,7 +15000,7 @@
       "roles": [
         "event",
         "experience",
-        "origin"
+        "active"
       ],
       "sampleNote": "废王立武，册立中宫皇后",
       "sampleYear": 655
@@ -14117,7 +15042,7 @@
       "roles": [
         "event",
         "experience",
-        "origin"
+        "active"
       ],
       "sampleNote": "坚拒废王立武遭谗，黔州削爵自缢",
       "sampleYear": 655
@@ -14214,7 +15139,7 @@
         "lane": ""
       },
       "roles": [
-        "origin"
+        "active"
       ]
     },
     {
@@ -14250,10 +15175,8 @@
         "lane": ""
       },
       "roles": [
-        "origin"
-      ],
-      "sampleNote": "旧传开元十八年薨、年六十四逆推；两唐书未直载生年。",
-      "sampleYear": 666
+        "active"
+      ]
     },
     {
       "person": {
@@ -14288,10 +15211,40 @@
       },
       "roles": [
         "experience",
-        "origin"
+        "active"
       ],
       "sampleNote": "卧病长安，师事孙思邈",
       "sampleYear": 673
+    },
+    {
+      "person": {
+        "id": "yan-li-ben",
+        "name": "阎立本",
+        "display": "阎立本",
+        "birthAccuracy": "unknown",
+        "death": 673,
+        "deathAccuracy": "exact",
+        "title": "右相驰誉丹青，《凌烟阁功臣图》《秦府十八学士图》",
+        "bio": "阎立本为雍州万年人，是将作大匠阎立德之弟；他承接家学，阎立德以礼制器用和营建见称。武德中，立德任尚衣奉御，所造衮冕、大裘等六服及腰舆、伞扇均依典式；后来他营昭陵、填道造桥、造翠微宫与玉华宫，皆受称许。立本由工艺家传入仕，显庆中累迁将作大匠，后代兄长为工部尚书；兄弟相代为八座，时论荣之。总章元年升右相，赐爵博陵县男。他也工于篆隶。史书既记他有应务之才，也说明他擅长写真、绘画，早期经历因此同时落在朝廷职官和艺术创作两条线上。\n\n阎立本的《秦府十八学士图》和贞观年间《凌烟阁功臣图》都受时人称赞，绘画名声并非偶然一事。太宗与侍臣学士在春苑泛舟，见池中异鸟，命在座人赋诗，并召立本画鸟。时他已任主爵郎中，仍奔走到池边，俯身挥笔；阁外传呼他为“画师阎立本”，他望着座中宾客，不胜羞愧。此处记述把奉命绘画写成朝臣在御前接受差使的场景。\n\n退下后，阎立本告诫儿子，自己少时好读书，幸免面墙，写作亦颇及同辈；如今却只因丹青见知，亲自承担近似厮役的绘画差事，感到“辱莫大焉”，因而说“勿习此末伎”。他把读书写作视为士人本业、把绘事当作不值得传授的末技。传记随后却说立本生性好画，虽想停手也不能，恰好形成自我告诫与创作冲动的反差。\n\n阎立本担任右相后与左相姜恪共同掌管枢密；姜恪历任将军、以塞外战功著称，立本则以绘画闻名。本传直言他“唯善于图画，非宰辅之器”，并记录时人用“左相宣威沙漠，右相驰誉丹青”相对称说，指出其宰辅职任与艺术专长之间的落差。咸亨元年百司恢复旧名，他改任中书令；咸亨四年去世，谥文贞。立本兼有显贵官职与丹青盛名，旧史却以此评价他在政务上的不足，留下双重声誉。",
+        "tags": [
+          "唐",
+          "将作"
+        ],
+        "categories": [
+          "painting",
+          "official"
+        ],
+        "primary": "painting",
+        "polity": [
+          "tang"
+        ],
+        "gender": "male",
+        "birthPlaceId": "changan",
+        "lane": ""
+      },
+      "roles": [
+        "origin"
+      ]
     },
     {
       "person": {
@@ -14395,7 +15348,7 @@
       },
       "roles": [
         "experience",
-        "origin"
+        "active"
       ],
       "sampleNote": "由长安主簿贬临海丞"
     },
@@ -14431,10 +15384,8 @@
         "lane": ""
       },
       "roles": [
-        "origin"
-      ],
-      "sampleNote": "本传只载广德元年（763）卒、春秋七十七，按虚岁逆推约为687年。",
-      "sampleYear": 687
+        "active"
+      ]
     },
     {
       "person": {
@@ -14499,6 +15450,101 @@
       ],
       "sampleNote": "七月矫诏发兵诛武三思，败走终南山",
       "sampleYear": 707
+    },
+    {
+      "person": {
+        "id": "dou-lu-qin-wang",
+        "name": "豆卢钦望",
+        "display": "豆卢钦望",
+        "birthAccuracy": "unknown",
+        "death": 709,
+        "deathAccuracy": "exact",
+        "birthNote": "两唐书本传不载生年。旧传记卒年八十余，新传记年八十，不能回推生年。",
+        "deathNote": "景龙三年十一月卒，本纪、通鉴与宰相表系甲戌。旧传记年八十余，新传记年八十。",
+        "title": "景龙三年卒，年八十余",
+        "bio": "豆卢钦望，旧唐书称京兆万年人，新唐书称雍州万年人。祖宽，旧传记为隋文帝之甥，新传记为隋文帝外孙。高祖改宽为卢氏，永徽元年复姓豆卢。父仁业，高宗时为左卫将军。钦望则天时累迁司宾卿。新传记其拜内史前累官越州都督。\n\n长寿二年九月，司宾卿豆卢钦望为内史。旧纪、通鉴作「为内史」，新纪、宰相表作「守内史」。旧纪、新纪、通鉴系辛丑，宰相表系癸丑。旧传称代宗秦客。时李昭德执权，钦望与韦巨源、陆元方、苏味道、杜景俭并委曲从之。通鉴记延载元年，钦望请京官九品已上输两月俸以赡军。拾遗王求礼谓钦望曰：「明公禄厚，输之无伤；卑官贫迫，奈何不使其知而欺夺之乎？」钦望正色拒之。求礼进言曰：「陛下富有四海，军国有储，何藉贫官九品之俸而欺夺之！」事遂寝。王求礼传系于契丹陷幽州，称左相，语作「公禄厚俸优，辍之可也」，与通鉴不同。证圣元年正月戊子贬赵州刺史。旧传称不能执正，皇甫文备奏其附会昭德、罔上附下；通鉴记周允元与皇甫文备同奏。同年召还，旧传入为司礼卿，新传作司府卿，迁秋官尚书，出为河北道宣劳使。封芮国公，旧传系此年，新传系长寿二年。\n\n旧传记庐陵王复为皇太子，钦望为皇太子宫尹。圣历二年八月庚子，王及善为文昌左相，钦望为文昌右相、同凤阁鸾台三品。久视元年二月乙未罢为太子宾客。宰相表另记神功元年八月庚子一任，通鉴系八月丙戌，皆至圣历元年二月，其时已称太子宫尹，早于旧纪九月立太子；旧纪、旧传不载。表于神功庚子并书狄仁杰兼纳言、武三思检校内史，圣历元年八月庚子又书二人；旧纪、通鉴只系此日。神龙元年五月甲辰，与唐休璟对拜尚书仆射。旧纪、新纪作同中书门下三品，宰相表作同中书门下平章事，通鉴只书休璟同三品如故、钦望为右仆射，未授同品。旧纪、旧传、新传以钦望为左，新纪、宰相表、通鉴以钦望为右。六月癸亥，军国重事中书门下可共平章。通鉴称其专为仆射，不敢预政事，此后专拜仆射者不复为宰相。旧传另载兼中书令、知兵部事、监修国史，本纪以中书令属韦安石，兵部属魏元忠。宰相表记八月检校安国相王府长史。神龙二年十二月丙申进开府仪同三司，依旧平章军国重事。\n\n钦望作相两朝，前后十余年。张易之兄弟及武三思父子专权骄纵，钦望独谨其身，不能匡正，以此获讥于代。新传称其不能裁抑，谨身自全。旧唐书李怀远传记左仆射豆卢钦望谓怀远曰：「公荣贵如此，何不买骏马乘之？」答曰：「此马幸免惊蹶，无假别求。」景龙三年五月，表请气骸，不许。十一月甲戌卒。旧传记年八十余，新传记年八十。赠司空、并州大都督，谥曰元，赐东园秘器，陪葬乾陵。旧书史官合论钦望与张光辅、史务滋、崔元综、周允元等，曰：「或有片言，非无小善，登于大用，可谓具臣。」赞曰：「钦望之属，片善何足。」",
+        "tags": [
+          "唐",
+          "宰相"
+        ],
+        "categories": [
+          "chancellor"
+        ],
+        "primary": "chancellor",
+        "polity": [
+          "tang"
+        ],
+        "gender": "male",
+        "birthPlaceId": "changan",
+        "lane": ""
+      },
+      "roles": [
+        "origin"
+      ],
+      "sampleNote": "两唐书本传不载生年。旧传记卒年八十余，新传记年八十，不能回推生年。"
+    },
+    {
+      "person": {
+        "id": "chi-dai-zhudan",
+        "name": "尺带珠丹",
+        "display": "尺带珠丹",
+        "birthAccuracy": "unknown",
+        "death": 755,
+        "deathAccuracy": "approx",
+        "deathNote": "天宝十四载卒，据旧唐书吐蕃上记事。",
+        "title": "吐蕃赞普，金城公主之夫",
+        "bio": "旧史称前任赞普在讨伐南境诸国时死于军中，诸子争位，国人久后立器弩悉弄之子弃隶蹜赞为赞普，年仅七岁。神龙元年，吐蕃使者来唐告丧，中宗举哀、停朝一日；随后赞普祖母遣大臣悉薰然献方物，为孙求婚，中宗以所养雍王守礼女金城公主许嫁。景龙四年正月，唐廷制书称和亲可息边土兵役，金城公主启程赴蕃，吐蕃另筑一城安置她，此后仍频岁贡献。\n\n睿宗即位后，吐蕃与唐虽外示和好，边境仍相互攻掠。吐蕃请求以河西九曲为金城公主的汤沐之地，鄯州都督杨矩奏请交付。旧史指出九曲土地肥沃，适于驻兵畜牧，又与唐境接近；吐蕃得地后“自是复叛，始率兵入寇”。和亲并未消除围绕边地、牧地与驻兵的冲突，此后唐蕃在河西、陇右仍有战事。\n\n开元二年，吐蕃大将率十余万人进犯临洮、兰、渭等州，掠走监牧羊马。唐军迎战后，吐蕃遣使到洮河祭奠阵亡者并请和，玄宗没有答允，边境自此连年用兵。开元十七年，吐蕃频遣使者请和，玄宗仍因赞普先前国书辞气悖慢而怒。皇甫惟明进言，赞普开元初年尚幼，国书或由边将借机邀功、激怒朝廷，未必出自赞普本意；玄宗遂命皇甫惟明与张元方赴蕃通和。\n\n使者抵达后，赞普与金城公主接受唐廷来意，赞普出示贞观以来的敕书，并遣重臣名悉猎入朝，表称唐蕃为甥舅之国、已约束边将不再侵掠。开元十八年十月，名悉猎抵京，玄宗设宴相待，并遣崔琳报聘；双方在赤岭立碑，约定不再相侵。开元二十九年金城公主去世，吐蕃遣使告哀、再请和，玄宗未许，战事又起。天宝十四载，赞普乞黎苏笼猎赞去世，其子婆悉笼猎赞继位，玄宗遣崔光远持节吊祭。未几，安禄山于天宝十四载十一月在范阳起兵；崔光远返朝时，安禄山已窃据洛阳，朝廷以河、陇兵募令哥舒翰为将、屯兵潼关。",
+        "tags": [
+          "唐",
+          "吐蕃"
+        ],
+        "polity": [
+          "tubo"
+        ],
+        "gender": "male",
+        "lane": ""
+      },
+      "roles": [
+        "event"
+      ],
+      "sampleNote": "金城公主入藏和亲",
+      "sampleYear": 710
+    },
+    {
+      "person": {
+        "id": "jincheng-gongzhu",
+        "name": "金城公主",
+        "display": "金城公主",
+        "birthAccuracy": "unknown",
+        "death": 740,
+        "deathAccuracy": "disputed",
+        "birthNote": "《旧唐书·吐蕃传》载中宗送别时称公主孩幼，并未给出年龄或生年。",
+        "deathNote": "《旧唐书·玄宗本纪》与《资治通鉴》卷214均系薨于开元二十八年（740），《旧唐书·吐蕃传》作二十九年（741）春。《新唐书·吐蕃传》分记公主薨与次年发哀。此取740年，保留异说。",
+        "title": "唐宗室女，入蕃和亲，请立赤岭界碑",
+        "bio": "金城公主是雍王李守礼的女儿，由唐中宗抚养。吐蕃赞普的祖母遣使为孙请婚，中宗将她封为金城公主，许嫁赞普。景龙三年（709）十一月，吐蕃大臣前来迎亲。次年正月，杨矩奉命持节护送，中宗亲至始平，在百顷泊旁设帐，宴请王公和吐蕃使者。席间他将使者召到跟前，说公主年幼，如今为了两国和好才割爱远嫁，说着流下泪来。始平县因这次送别改名金城县。公主到吐蕃后，另有一座城供她居住。\n\n和亲之后，两国并未就此罢兵。吐蕃向杨矩求取河西九曲，说要给公主作汤沐之地，杨矩上奏同意。那里水草丰美，既能驻军牧马，又逼近唐境，后来成了边将争夺的地方。在两国使者难以通行的时候，公主亲自上书，请唐廷准许修好，并转达赞普君臣想与天子重新订盟刻石的意思。玄宗起初认为旧盟仍可遵守，没有答应重订。后来皇甫惟明等人出使，见到公主和赞普，才当面传达朝廷的意思；赞普也出示自贞观以来保存的唐朝诏书，遣使入朝。\n\n开元二十一年（733），公主请在赤岭立碑，明定唐与吐蕃的边界，玄宗应允。双方遣人将约定传告边州，使戍守双方都知道不得相侵。另一件由吐蕃使者转达的请求，是公主想要《毛诗》《礼记》《左传》《文选》各一部。朝廷命秘书省抄写，于休烈担心吐蕃从书中学到用兵权谋，上疏反对，甚至请求至少删去《春秋》一书，玄宗没有采纳。\n\n公主去世，吐蕃遣使报丧，并再度请和，唐廷没有应允。《旧唐书·玄宗本纪》记其卒于开元二十八年（740），同书《吐蕃传》却系于二十九年春。《新唐书·吐蕃传》把公主去世和唐廷次年为她举哀分开记述。",
+        "tags": [
+          "唐",
+          "吐蕃",
+          "和亲"
+        ],
+        "categories": [
+          "royal-kin",
+          "consort",
+          "diplomat"
+        ],
+        "primary": "royal-kin",
+        "polity": [
+          "tang",
+          "tubo"
+        ],
+        "gender": "female",
+        "lane": ""
+      },
+      "roles": [
+        "event"
+      ],
+      "sampleNote": "金城公主入藏和亲",
+      "sampleYear": 710
     },
     {
       "person": {
@@ -14603,9 +15649,41 @@
       "roles": [
         "event",
         "experience",
-        "origin"
+        "active"
       ],
       "sampleNote": "发动唐隆政变，立为皇太子",
+      "sampleYear": 710
+    },
+    {
+      "person": {
+        "id": "li-xian",
+        "name": "李显",
+        "display": "唐中宗李显",
+        "birth": 656,
+        "birthAccuracy": "exact",
+        "death": 710,
+        "deathAccuracy": "exact",
+        "title": "两朝为帝，神龙复位",
+        "bio": "李显是高宗第七子，母为武后，显庆元年生于长安。次年封周王，后徙封英王、改名哲。永隆元年，章怀太子被废，李显被立为皇太子。弘道元年十二月高宗去世，他在灵柩前即位，年号嗣圣。武后临朝称制，政务并未实际由新帝掌握。即位后，李显希望任命后父韦玄贞为侍中，还想授乳母之子五品官；裴炎坚决反对，他因不满而对左右表示，宁可把天下让给韦玄贞，也不愿被阻止任命。武后由此判定其不可继续执政。\n\n嗣圣元年二月，武后将李显废为庐陵王，先幽居别所，五月迁往均州，后来徙居房陵。圣历元年，他被召回东都，重新立为皇太子，并恢复李显之名。神龙元年正月，张柬之、崔玄暐、敬晖、桓彦范、袁恕己等率羽林兵诛杀张易之、张昌宗，迎太子监国。武后随后传位，李显即皇帝位；朝廷恢复唐国号，国家典章依永淳以前旧制，周兴、来俊臣等酷吏制造的冤案也下令平反。\n\n复位后，李显尊武后为则天大圣皇帝，立韦氏为皇后。武三思借上官昭容结韦后，得以入宫谋议，随后骄横用事；敬晖、王同皎等先后被杀。曾参与拥立的敬晖、桓彦范、袁恕己、崔玄暐、张柬之五王于神龙二年一并贬逐，并追夺官爵。景龙年间，韦后、安乐公主及武氏亲属影响朝政；史臣概括孝和之世斜封授官、纳贿趋竞之风盛行。神龙二年三月，朝廷大置员外官，京师诸司与诸州佐合计二千余人；四月又追赠韦玄贞为酆王，玄贞四弟并赠郡王。安乐公主恃宠骄恣，卖官鬻狱，势倾朝廷；长宁公主与其他公主亦相仿效，天下嗟怨。李显常游幸宴乐，对近亲干政也缺少约束，史臣据此批评他失于治理。\n\n景龙四年五月，燕钦融上书指韦后干预国政、安乐公主谋求皇太女，李显召见并命人将他扑杀。旧史记安乐公主希望韦后临朝、自己为皇太女，韦后与她合谋进毒；六月李显遇毒，崩于神龙殿，年五十五。韦后秘不发丧并暂掌政务，临淄王与太平公主之子薛崇简等定策讨乱，率兵诛杀韦氏；相王即位，是为睿宗。九月百官上谥孝和皇帝，十一月葬定陵。史臣讥其漫游隳政，几不免齐眉之祸。",
+        "tags": [
+          "唐"
+        ],
+        "categories": [
+          "monarch"
+        ],
+        "primary": "monarch",
+        "polity": [
+          "tang"
+        ],
+        "gender": "male",
+        "birthPlaceId": "changan",
+        "lane": ""
+      },
+      "roles": [
+        "event",
+        "origin"
+      ],
+      "sampleNote": "金城公主入藏和亲",
       "sampleYear": 710
     },
     {
@@ -14782,7 +15860,7 @@
       },
       "roles": [
         "experience",
-        "origin"
+        "active"
       ],
       "sampleNote": "妙解音律琵琶奏新丰，状元及第拜太乐丞",
       "sampleYear": 721
@@ -14826,7 +15904,7 @@
       },
       "roles": [
         "experience",
-        "origin"
+        "active"
       ],
       "sampleNote": "四十入京太学赋诗，一座倾伏王维结交",
       "sampleYear": 728
@@ -14899,6 +15977,41 @@
     },
     {
       "person": {
+        "id": "du-you",
+        "name": "杜佑",
+        "display": "杜佑",
+        "birth": 735,
+        "birthAccuracy": "exact",
+        "death": 812,
+        "deathAccuracy": "exact",
+        "title": "《通典》作者，三朝宰相",
+        "bio": "杜佑字君卿，京兆万年人，祖父多任官职，父希望历任鸿胪卿、恒州刺史、西河太守。杜佑凭门荫入仕，起初任济南郡参军、剡县丞。润州刺史韦元甫先受恩于其父，起初只把杜佑当故人之子；一次处理疑案，韦元甫临时询问，杜佑应答敏捷、切中要点，遂被荐为司法参军，后来长期在韦氏幕府任职。\n\n杜佑由幕府进入朝廷，历任工部郎中、江西青苗使、抚州刺史、容管经略使和水陆转运使。德宗朝军兴，他负责调度饷运、和籴，升户部侍郎、判度支；受卢杞排挤后出任苏州刺史，因母亲在世避忧阙，改授饶州。其后任岭南节度使，没有兼领五管经略使，母丧时德宗特诏起复，他后来转任刑部尚书、检校右仆射。五管脱离岭南自此开始。贞元三年，他入朝任尚书左丞，随后出任陕州观察使、扬州长史和淮南节度使，在地方与财赋转运之间反复调任。\n\n徐州军队拥立张愔后，杜佑奉诏兼领徐泗节度，准备舟舰遣孟准渡淮迎战，孟准败后，他杖责部将并坚守境内，没有贸然推进。后来淮南军府内宾佐争权、扰乱军政，德宗将有关人员流放。杜佑入朝后，先后掌太清宫、度支和盐铁事务；顺宗即位后，他名义上总领财赋，实际权力多归副使王叔文。王叔文败后，他荐李巽接任副使，随后上奏调整营缮、木炭、染练的职掌，使相关事务分归将作、司农、少府。\n\n元和元年，杜佑册拜司徒、同平章事，封岐国公。河西党项引吐蕃入边，边将请求出兵，他上疏反对穷兵，主张修复军备、约束边将并以文德怀柔远人，宪宗采纳。杜佑通读古今政书，沿刘秩《政典》扩充条目，加入开元礼乐，完成二百卷《通典》，于贞元十七年进献，宪宗命藏于书府。他在进献时自述纂修历时年逾三纪，全书分九门；旧史称《通典》大传于时，为士人所称。元和七年，他多次请辞后获准以太保致仕；同年去世，年七十八，谥安简。史载他性好学、治事有方；又记他在淮南妻梁氏去世后，将嬖妾李氏升为正室、封密国夫人，时论非之。",
+        "tags": [
+          "唐",
+          "宰相"
+        ],
+        "categories": [
+          "chancellor",
+          "scholar"
+        ],
+        "primary": "chancellor",
+        "polity": [
+          "tang"
+        ],
+        "gender": "male",
+        "birthPlaceId": "changan",
+        "activePlaces": [
+          "yangzhou"
+        ],
+        "lane": ""
+      },
+      "roles": [
+        "origin"
+      ],
+      "sampleYear": 735
+    },
+    {
+      "person": {
         "id": "li-shizhi",
         "name": "李适之",
         "display": "李适之",
@@ -14927,6 +16040,33 @@
       ],
       "sampleNote": "入为河南尹",
       "sampleYear": 735
+    },
+    {
+      "person": {
+        "id": "han-xiu",
+        "name": "韩休",
+        "display": "韩休",
+        "birthAccuracy": "unknown",
+        "death": 740,
+        "deathAccuracy": "disputed",
+        "deathNote": "本纪系开元二十八年（740）五月乙未卒；本传作「二十七年病卒，年六十八」，两说并存，今从本纪。 — raw/唐/舊唐書/卷9.md:71",
+        "title": "开元贤相，以直去位",
+        "bio": "韩休，京兆长安人。伯父韩大敏任凤阁舍人，奉命审理梁州都督李行褒被诬告谋反一案；大敏明知朝廷意在除掉李行褒，仍上奏昭雪，后来遭御史复查，反被定罪赐死。父韩大智官至洛州司功。休早有词学，先应制举，后举贤良；玄宗仍在东宫时亲自询问国政，休与赵冬曦同列乙第，授左补阙，继而历中书舍人、礼部侍郎，兼知制诰。\n\n休出为虢州刺史。虢州处两京之间，常被支取税草供给闲厩；休请求把负担均摊到其他州，张说认为不可，下符驳回。休认为刺史若不能替百姓消除弊害，就不算尽到政务。他对僚吏说：“为刺史不能救百姓之弊，何以为政！必以忤上得罪，所甘心也。”此后仍坚持执奏，最终获准。母亲去世后，休离职守丧，并坚持完成礼制；服阕后任工部侍郎，仍知制诰，后升尚书右丞。\n\n开元二十一年裴光庭去世，萧嵩奉命举荐贤臣，以休有志行推荐他，休于是拜黄门侍郎、同中书门下平章事。休为人方直，不经营进取。万年尉李美玉获罪将被流放时，休指出其罪轻，却请求先追究恃宠贪纵的金吾大将军程伯献；玄宗起初不许，休坚持说：“美玉微细犹不容，伯献巨猾岂得不问！”玄宗才采纳他的意见；休接着又说：“陛下若不出伯献，臣即不敢奉诏流美玉。”玄宗见他切直，才依其请求处置。萧嵩原以为休柔和易制，休执政后多次纠正萧嵩，双方渐不相合；宋璟称他此举是“仁者之勇”。\n\n同年夏，休加银青光禄大夫，十二月转工部尚书并罢知政事；开元二十四年迁太子少师、封宜阳子。本传系开元二十七年病卒、年六十八；本纪则记开元二十八年五月卒。其子洽、洪、汯、滉等以学行闻名；安史之乱后西京失守，洪陷于贼后被授伪官，正要受用，却与浩、汯、滉、浑等奔入山谷，准备赴行在；至谷口仍为叛军所执。洪、浩、浑及洪的四个儿子一同遇害。洪素以重交友闻名，目睹者为之掩涕；肃宗闻他能以忠节死难，追赠太常卿。旧传还记他谥文忠，宝应元年追赠太子太师。",
+        "categories": [
+          "chancellor",
+          "official"
+        ],
+        "primary": "chancellor",
+        "polity": [
+          "tang"
+        ],
+        "gender": "male",
+        "birthPlaceId": "changan",
+        "lane": ""
+      },
+      "roles": [
+        "origin"
+      ]
     },
     {
       "person": {
@@ -15002,7 +16142,7 @@
       },
       "roles": [
         "experience",
-        "origin"
+        "active"
       ],
       "sampleNote": "入长安召见金銮殿，供奉翰林",
       "sampleYear": 742
@@ -15076,7 +16216,7 @@
       },
       "roles": [
         "experience",
-        "origin"
+        "active"
       ],
       "sampleNote": "献三大礼赋，待制集贤院",
       "sampleYear": 754
@@ -15115,10 +16255,8 @@
         "lane": ""
       },
       "roles": [
-        "origin"
-      ],
-      "sampleNote": "旧唐书、新唐书只记顺宗召还、诏未至而卒，年五十二。资治通鉴系追诏于永贞元年三月。生年原典不载，由卒年805与享年五十二倒推为754。",
-      "sampleYear": 754
+        "active"
+      ]
     },
     {
       "person": {
@@ -15148,6 +16286,10 @@
           "tang"
         ],
         "gender": "male",
+        "activePlaces": [
+          "beijing",
+          "luoyang"
+        ],
         "lane": ""
       },
       "roles": [
@@ -15183,6 +16325,9 @@
           "tang"
         ],
         "gender": "male",
+        "activePlaces": [
+          "tongguan"
+        ],
         "lane": ""
       },
       "roles": [
@@ -15258,6 +16403,10 @@
           "tang"
         ],
         "gender": "male",
+        "activePlaces": [
+          "beijing",
+          "luoyang"
+        ],
         "lane": ""
       },
       "roles": [
@@ -15324,6 +16473,9 @@
           "tang"
         ],
         "gender": "male",
+        "activePlaces": [
+          "shangqiu"
+        ],
         "lane": ""
       },
       "roles": [
@@ -15551,10 +16703,16 @@
           "tang"
         ],
         "gender": "male",
+        "birthPlaceId": "luoyang",
+        "activePlaces": [
+          "lingwu",
+          "changan"
+        ],
         "lane": ""
       },
       "roles": [
-        "event"
+        "event",
+        "active"
       ],
       "sampleNote": "吐蕃入长安",
       "sampleYear": 763
@@ -15616,6 +16774,11 @@
           "tang"
         ],
         "gender": "male",
+        "activePlaces": [
+          "lingwu",
+          "jiangling",
+          "chengdu"
+        ],
         "lane": ""
       },
       "roles": [
@@ -15689,10 +16852,9 @@
       },
       "roles": [
         "experience",
-        "origin"
+        "active"
       ],
-      "sampleNote": "调授四门博士，力倡古文运动",
-      "sampleYear": 768
+      "sampleNote": "调授四门博士，力倡古文运动"
     },
     {
       "person": {
@@ -15732,7 +16894,7 @@
       "roles": [
         "event",
         "experience",
-        "origin"
+        "active"
       ],
       "sampleNote": "德宗践祚超拜宰相，创立两税法改写赋制",
       "sampleYear": 780
@@ -15798,11 +16960,16 @@
           "tang"
         ],
         "gender": "male",
+        "activePlaces": [
+          "changan",
+          "fengxiang"
+        ],
         "lane": ""
       },
       "roles": [
         "event",
-        "experience"
+        "experience",
+        "active"
       ],
       "sampleNote": "承诏自河北逾飞狐赴难，壁东渭桥以逼朱泚",
       "sampleYear": 783
@@ -15861,6 +17028,10 @@
           "tang"
         ],
         "gender": "male",
+        "activePlaces": [
+          "luoyang",
+          "kaifeng"
+        ],
         "lane": ""
       },
       "roles": [
@@ -15892,6 +17063,9 @@
           "tang"
         ],
         "gender": "male",
+        "activePlaces": [
+          "taiyuan"
+        ],
         "lane": ""
       },
       "roles": [
@@ -15967,6 +17141,7 @@
       "roles": [
         "event",
         "experience",
+        "active",
         "origin"
       ],
       "sampleNote": "贞元二十一年崩于会宁殿",
@@ -15995,10 +17170,12 @@
           "tang"
         ],
         "gender": "male",
+        "birthPlaceId": "changan",
         "lane": ""
       },
       "roles": [
-        "event"
+        "event",
+        "origin"
       ],
       "sampleNote": "永贞革新",
       "sampleYear": 805
@@ -16043,7 +17220,7 @@
       "roles": [
         "event",
         "experience",
-        "origin"
+        "active"
       ],
       "sampleNote": "参预永贞革新谋断大计，事败贬朗州司马",
       "sampleYear": 805
@@ -16083,7 +17260,7 @@
       "roles": [
         "event",
         "experience",
-        "origin"
+        "active"
       ],
       "sampleNote": "参与永贞革新，出任礼部员外郎",
       "sampleYear": 805
@@ -16146,6 +17323,7 @@
           "tang"
         ],
         "gender": "male",
+        "birthPlaceId": "shaoxing",
         "lane": ""
       },
       "roles": [
@@ -16325,10 +17503,15 @@
           "tang"
         ],
         "gender": "male",
+        "activePlaces": [
+          "changan",
+          "xiangyang"
+        ],
         "lane": ""
       },
       "roles": [
-        "experience"
+        "experience",
+        "active"
       ],
       "sampleNote": "任京兆尹纠劾韩晤",
       "sampleYear": 815
@@ -16422,11 +17605,13 @@
           "tang"
         ],
         "gender": "male",
+        "birthPlaceId": "changan",
         "lane": ""
       },
       "roles": [
         "event",
-        "experience"
+        "experience",
+        "origin"
       ],
       "sampleNote": "元和中兴",
       "sampleYear": 817
@@ -16699,7 +17884,7 @@
       },
       "roles": [
         "experience",
-        "origin"
+        "active"
       ],
       "sampleNote": "迁中书舍人，病重焚稿卒于长安",
       "sampleYear": 852
@@ -16762,10 +17947,15 @@
           "tang"
         ],
         "gender": "male",
+        "birthPlaceId": "dunhuang",
+        "activePlaces": [
+          "changan"
+        ],
         "lane": ""
       },
       "roles": [
-        "experience"
+        "experience",
+        "active"
       ],
       "sampleNote": "入朝觐见以明节，拜右神武统军",
       "sampleYear": 867
@@ -16793,11 +17983,16 @@
           "tang"
         ],
         "gender": "male",
+        "activePlaces": [
+          "guangzhou",
+          "changan"
+        ],
         "lane": ""
       },
       "roles": [
         "event",
-        "experience"
+        "experience",
+        "active"
       ],
       "sampleNote": "起兵曹濮转战万里，号冲天大将军",
       "sampleYear": 875
@@ -16829,6 +18024,9 @@
           "wudai"
         ],
         "gender": "male",
+        "activePlaces": [
+          "taiyuan"
+        ],
         "lane": ""
       },
       "roles": [
@@ -16865,6 +18063,10 @@
           "wudai"
         ],
         "gender": "male",
+        "activePlaces": [
+          "kaifeng",
+          "fengxiang"
+        ],
         "lane": ""
       },
       "roles": [
@@ -16966,9 +18168,41 @@
         "lane": ""
       },
       "roles": [
+        "active",
         "origin"
       ],
       "sampleYear": 892
+    },
+    {
+      "person": {
+        "id": "han-wo",
+        "name": "韩偓",
+        "display": "韩偓",
+        "birthAccuracy": "unknown",
+        "death": 923,
+        "deathAccuracy": "exact",
+        "deathNote": "《十国春秋》卷95明记后梁龙德三年（923）卒于南安龙兴寺；旧稿901年是昭宗与韩偓议政之年，不是卒年。",
+        "title": "拒草违礼诏命，晚年避居闽中的唐末学士",
+        "bio": "韩偓字致光，京兆万年人。进士及第后，他曾在河中幕府任职，入朝任左拾遗、左谏议大夫，又由王溥举荐为翰林学士，迁中书舍人。昭宗遭刘季述废黜时，韩偓与崔胤筹划诛杀刘季述，昭宗复位后列为功臣。皇帝打算尽除宦官，韩偓却劝其区分主谋与其余宦官：仓促扩大诛杀，只会令宫中人人自危。他主张先重新掌握朝廷权柄，再利用可任之人削弱宦官集团。昭宗信任他的判断，屡与他议机密。\n\n韩偓又警惕凤翔军入京。崔胤为对付宦官招李茂贞派兵宿卫，韩偓认为外镇军队入宫，朝廷恐再受制。韩全诲等后来果然挟昭宗出奔凤翔，他追至鄠县，随驾入城。宰相韦贻范母丧未毕，朝廷命其复相，韩偓坚拒草制，说“腕可断，麻不可草！”李茂贞、宦官都因此不满。昭宗被困期间，他仍私下与皇帝联系，主张借朱全忠军解围，但也劝皇帝不要把宦官党羽一概处死。他的立场并非单纯投向梁军，而是希望皇帝摆脱内廷与藩镇的双重控制。\n\n昭宗还京后，几次想任韩偓为宰相，他都推辞。朱全忠却因他不肯在宴席上起立致敬而怀恨，崔胤也与他生隙。朱全忠向昭宗指责韩偓，甚至一度想把他召来杀死，终使其贬濮州司马，后又贬荣懿尉、鄧州司马。韩偓出贬时，昭宗握其手流泪，感叹身边无人。天祐二年，朝廷召他恢复学士旧职，他没有再入朝，而是携家南依闽中王审知，僑居南安，最终于龙德三年（923）卒于龙兴寺。《十国春秋》卷95明载其卒地与卒年；旧稿把天复初昭宗向他问政的901年当作卒年，与其905年仍受召还官的记载直接冲突。\n\n韩偓也是唐末诗人，但其可核实的文献著录比传闻作品名更重要。《宋史·艺文志》列《金銮密记》一卷、《香奁小集》一卷，并著录韩偓诗集。他从翰林学士转为南方流寓者，经历了昭宗复位、凤翔围城和朱全忠掌权的连续危局。本传着重记录他以学士身份拒草诏命、劝止滥杀与反对军镇近侍，显示其政治判断与个人处境始终相互牵连。",
+        "tags": [
+          "唐末",
+          "翰林学士"
+        ],
+        "categories": [
+          "minister",
+          "literature"
+        ],
+        "primary": "literature",
+        "polity": [
+          "tang"
+        ],
+        "gender": "male",
+        "birthPlaceId": "changan",
+        "lane": ""
+      },
+      "roles": [
+        "origin"
+      ]
     },
     {
       "person": {
@@ -17041,9 +18275,8 @@
         "lane": ""
       },
       "roles": [
-        "origin"
-      ],
-      "sampleYear": 1006
+        "active"
+      ]
     },
     {
       "person": {
@@ -17080,9 +18313,8 @@
         "lane": ""
       },
       "roles": [
-        "origin"
-      ],
-      "sampleNote": "《金史》卷七十二记娄室二十一岁代父为部长，但未系年，亦未载享年，不能据以定生年。"
+        "active"
+      ]
     },
     {
       "person": {
@@ -17117,9 +18349,8 @@
         "lane": ""
       },
       "roles": [
-        "origin"
-      ],
-      "sampleNote": "卷一百一十二本传未载生年、享年。"
+        "active"
+      ]
     },
     {
       "person": {
@@ -17155,9 +18386,8 @@
         "lane": ""
       },
       "roles": [
-        "origin"
-      ],
-      "sampleNote": "卷一百一十二本传只记少时从军，未载生年、享年。"
+        "active"
+      ]
     },
     {
       "person": {
@@ -17185,10 +18415,14 @@
           "ming"
         ],
         "gender": "male",
+        "activePlaces": [
+          "changan"
+        ],
         "lane": ""
       },
       "roles": [
-        "experience"
+        "experience",
+        "active"
       ],
       "sampleNote": "就藩西安，五月赐玺书",
       "sampleYear": 1378
@@ -17220,10 +18454,16 @@
           "minbian"
         ],
         "gender": "male",
+        "activePlaces": [
+          "changan",
+          "beijing",
+          "shanhaiguan"
+        ],
         "lane": ""
       },
       "roles": [
-        "event"
+        "event",
+        "active"
       ],
       "sampleNote": "明末民变",
       "sampleYear": 1628
@@ -17255,6 +18495,10 @@
           "minbian"
         ],
         "gender": "male",
+        "activePlaces": [
+          "chengdu",
+          "jiangxia"
+        ],
         "lane": ""
       },
       "roles": [
@@ -17295,9 +18539,8 @@
         "lane": ""
       },
       "roles": [
-        "origin"
-      ],
-      "sampleYear": 1835
+        "active"
+      ]
     },
     {
       "person": {
@@ -17332,7 +18575,7 @@
       },
       "roles": [
         "event",
-        "origin"
+        "active"
       ],
       "sampleNote": "诏议变法",
       "sampleYear": 1901
@@ -17368,9 +18611,8 @@
         "lane": ""
       },
       "roles": [
-        "origin"
-      ],
-      "sampleNote": "《晋书》本传记七岁出家、十二岁至沙勒、二十岁还龟兹，未把这些年龄系于可换算的年次。"
+        "active"
+      ]
     }
   ],
   "collections": [
@@ -17388,6 +18630,7 @@
     "chushi-xiyu",
     "xixing-qiufa",
     "zhanguo-sigongzi",
+    "lidai-shijia",
     "gaige-huangdi",
     "taishanghuang",
     "heqin-gongzhu"
@@ -19065,6 +20308,40 @@
     },
     {
       "contractVersion": 1,
+      "id": "lidai-shijia",
+      "name": "历代史家",
+      "category": "thought",
+      "summary": "写多少个朝代，与按什么次序讲述，是修史的两个选择。《史记》和《资治通鉴》都贯通历代，却分别以纪传、编年组织史事；《汉书》和《三国志》则各有断限。",
+      "featuredOrder": 44,
+      "listType": "curated",
+      "dynasties": [
+        "western-han",
+        "eastern-han",
+        "western-jin",
+        "song"
+      ],
+      "memberSearchTerms": [
+        "司马迁",
+        "太史公",
+        "子长",
+        "司马子长",
+        "班固",
+        "孟坚",
+        "班昭",
+        "曹大家",
+        "惠班",
+        "陈寿",
+        "陈承祚",
+        "司马光",
+        "司马君实",
+        "司马温公",
+        "司马文正"
+      ],
+      "memberCount": 5,
+      "featuredMembers": []
+    },
+    {
+      "contractVersion": 1,
       "id": "gaige-huangdi",
       "name": "改革中的皇帝",
       "category": "politics",
@@ -19203,7 +20480,7 @@
     {
       "eraId": "western-han",
       "eraName": "西汉",
-      "eventCount": 14
+      "eventCount": 17
     },
     {
       "eraId": "xin",
@@ -19248,7 +20525,7 @@
     {
       "eraId": "tang",
       "eraName": "唐",
-      "eventCount": 26
+      "eventCount": 28
     },
     {
       "eraId": "wudai",

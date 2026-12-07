@@ -15,6 +15,8 @@ birthNote: 两唐书本传只记卒年五十八，不载生年。按虚岁自长
 death: 822
 deathAccuracy: exact
 deathNote: 旧唐书穆宗纪系于长庆二年十二月庚寅夜。本传称其年十二月病卒，时年五十八，赠太尉。新唐书本传谥曰隐。
+activePlaces:
+  - kaifeng
 title: 宣武节度使、许国公，入朝守司徒兼中书令
 tags:
   - 唐

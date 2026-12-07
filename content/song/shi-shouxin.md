@@ -12,8 +12,12 @@ categories:
 primary: general
 birth: 928
 birthAccuracy: exact
+birthPlaceId: kaifeng
 death: 984
 deathAccuracy: exact
+activePlaces:
+  - shouchun
+  - yangzhou
 title: 义社十兄弟之一，宋初释兵权，封威武郡王
 tags:
   - 宋

@@ -17,6 +17,8 @@ people:
   - yuwen-yong
   - yuwen-hu
 result: 宇文护伏诛，十二年权臣之局终，武帝得以亲政
+consequences:
+  - beizhou-mie-beiqi
 aliases:
   - 建德诛护
 sources:

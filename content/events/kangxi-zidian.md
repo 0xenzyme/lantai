@@ -12,6 +12,8 @@ yearAccuracy: exact
 yearNote: 《清史稿·圣祖本纪》记康熙四十九年（1710）命张玉书、陈廷敬等修字典，五十五年（1716）书成（张玉书于康熙五十年卒于官）。
 endYear: 1716
 endYearAccuracy: exact
+placeIds:
+  - beijing
 polity:
   - qing
 people:

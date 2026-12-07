@@ -23,6 +23,21 @@ sources:
   - work: 清史稿
     part: 卷481·儒林传·段玉裁
     kind: classic
+works:
+  - id: shuowen-jiezi-zhu
+    title: 说文解字注
+    kind: book
+    sources:
+      - work: 清史稿
+        part: 卷481·段玉裁
+        kind: classic
+  - id: liushu-yinjun-biao
+    title: 六书音均表
+    kind: book
+    sources:
+      - work: 清史稿
+        part: 卷481·段玉裁
+        kind: classic
 ---
 
 段玉裁字若膺，号懋堂，江苏金坛人。乾隆二十五年中举，到京师后敬慕休宁戴震之学，遂执弟子礼。此后以教习任贵州知县，旋调四川，曾署富顺、南溪县事，又办理化林坪站务。金川用兵时军需转运繁忙，他处理完公事仍挑灯著述。他撰《六书音均表》，从古韵分部入手，批评旧说混淆支、佳、脂、微等韵，最终厘为十七部；戴震称其见解为唐以来韵学者所未发。

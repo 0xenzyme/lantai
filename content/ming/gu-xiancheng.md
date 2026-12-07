@@ -21,6 +21,14 @@ sources:
   - work: 明史
     part: 顾宪成传
     kind: classic
+works:
+  - id: donglin-shangyu
+    title: 东林商语
+    kind: book
+    sources:
+      - work: 明史
+        part: 卷98·艺文三
+        kind: classic
 ---
 
 顾宪成字叔时，无锡人。万历四年中乡试第一，八年成进士，初授户部主事。张居正患病时，朝士多人为他祈祷，顾宪成不从；同官代署其名，他亲手删去。张居正去世后，他改任吏部主事。此后他多次因不同意执政决策而发言，仕途也因而屡遭挫折。

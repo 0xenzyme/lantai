@@ -15,6 +15,8 @@ polity:
 people:
   - guo-wei
 result: 郭威在汴州即皇帝位，改国号为周，后汉终结。
+consequences:
+  - beihan-jianli
 aliases:
   - wudai-951
   - 后周建立

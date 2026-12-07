@@ -10,6 +10,7 @@ categories:
   - general
 primary: general
 birthAccuracy: unknown
+birthPlaceId: yangzhou
 death: 618
 deathAccuracy: exact
 deathNote: 三征高句丽水军主将。传文：「江都之难，宇文化及忌而害之」，诸子皆遇害（隋书·来护儿传）；隋书本纪未于义宁二年三月点名，卒年据资治通鉴·唐纪一：「又杀内史待郎虞世基、御史大夫裴蕴、左翊卫大将军来护儿……」系于 618 年三月。

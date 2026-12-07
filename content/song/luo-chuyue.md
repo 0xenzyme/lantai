@@ -7,6 +7,7 @@ gender: male
 polity:
   - song
 birthAccuracy: unknown
+birthPlaceId: chengdu
 death: 992
 deathAccuracy: exact
 title: 与王禹偁唱酬，直史馆

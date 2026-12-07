@@ -15,6 +15,8 @@ birthNote: 生年不详
 death: -154
 deathAccuracy: approx
 deathNote: 卒年不详。《汉书·儒林传》载景帝时丁宽为梁孝王将军距吴、楚；吴楚七国之乱在前 154 年，取此年为可见活动年，非寿数。
+activePlaces:
+  - luoyang
 title: 号丁将军，作《易说》三万言，开施孟梁丘三家
 tags:
   - 西汉

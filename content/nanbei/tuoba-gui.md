@@ -14,6 +14,8 @@ birth: 371
 birthAccuracy: exact
 death: 409
 deathAccuracy: exact
+activePlaces:
+  - datong
 title: 北魏道武帝，复代建魏，定都平城
 tags:
   - 北朝

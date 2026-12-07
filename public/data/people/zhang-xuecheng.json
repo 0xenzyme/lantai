@@ -10,6 +10,7 @@
     "qing"
   ],
   "gender": "male",
+  "birthPlaceId": "shaoxing",
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -22,6 +23,32 @@
   "relations": [],
   "events": [],
   "collections": [],
+  "works": [
+    {
+      "id": "wenshi-tongyi",
+      "title": "文史通义",
+      "kind": "book",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷146·艺文二",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "jiaochou-tongyi",
+      "title": "校雠通义",
+      "kind": "book",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷146·艺文二",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
       "work": "清史稿",

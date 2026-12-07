@@ -16,6 +16,8 @@ birthNote: 天保元年立为太子，时年六岁，上推生年。皇建二年
 death: 561
 deathAccuracy: exact
 deathNote: 皇建二年九月殂于晋阳，年十七（北齐书·废帝纪）。
+activePlaces:
+  - taiyuan
 title: 北齐废帝，济南王
 tags:
   - 南北朝

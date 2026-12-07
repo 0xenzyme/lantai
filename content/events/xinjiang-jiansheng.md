@@ -12,6 +12,9 @@ yearNote: 德宗本纪光绪十年新疆改建行省。地理志作光绪九年�
 polity:
   - qing
 result: 新疆改建行省
+causes:
+  - agubo-zhanzheng
+  - yili-heyue
 aliases:
   - 新疆行省
 sources:

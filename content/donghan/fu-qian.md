@@ -11,6 +11,7 @@ categories:
   - classics
 primary: classics
 birthAccuracy: unknown
+birthPlaceId: xingyang
 death: 192
 deathAccuracy: approx
 deathNote: 本传云「免，遭乱行客，病卒」，无卒年；后汉书卷71载初平三年（192）陶谦等奏记朱儁犹列「前九江太守服虔」名，192 为活动下限，卒当在其后乱中，非寿数。生年无载。raw/东汉/後漢書/卷79下.md:159；raw/东汉/後漢書/卷71.md

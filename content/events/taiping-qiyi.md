@@ -22,6 +22,8 @@ people:
   - xian-feng
   - tong-zhi
 result: 克复江宁，江南平
+consequences:
+  - jiangnan-zhizaoju
 aliases:
   - 太平天国
 sources:

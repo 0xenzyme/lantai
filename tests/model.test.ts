@@ -1,8 +1,8 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 
-import { createLibrary, ensureLine } from '../src/app/model';
-import type { EventLineView, SearchRecord } from '../src/types';
+import { createLibrary, ensureLine, ensurePersonBio } from '../src/app/model';
+import { CONTRACT_VERSION, type EventLineView, type SearchRecord } from '../src/types';
 import { catalog, event, eventLine } from './fixtures';
 
 function json(value: unknown, status = 200): Response {
@@ -47,4 +47,45 @@ test('瘦索引失败回退 people.json，事件线加载后补出事件检索',
     '完整事件线加载后应补出可检索的事件行',
   );
   assert.deepEqual(library.eventSearch[0].catalogs, ['military']);
+});
+
+test('ensurePersonBio 缓存无传记但有生卒说明的详情，且加载失败可重试', async () => {
+  let detailCalls = 0;
+  let shouldFail = false;
+  globalThis.fetch = async (input) => {
+    const url = String(input);
+    if (url.endsWith('/data/index.json')) return json(catalog());
+    if (url.endsWith('/data/people.json')) return json([]);
+    if (url.endsWith('/data/people/duan-zhilian.json')) {
+      detailCalls += 1;
+      if (shouldFail) return json({ message: 'error' }, 500);
+      return json({
+        contractVersion: CONTRACT_VERSION,
+        id: 'duan-zhilian',
+        name: '段智廉',
+        display: '段智廉',
+        profile: 'full',
+        deathNote: '《大理国史》记其卒年',
+        sources: [{ work: '大理国史', kind: 'classic' }],
+        topics: [{ id: 'song', title: '宋', kind: 'era', range: [960, 1279] }],
+        events: [],
+        relations: [],
+        collections: [],
+      });
+    }
+    return json({ message: 'missing' }, 404);
+  };
+
+  const library = await createLibrary();
+  shouldFail = true;
+  const failed = await ensurePersonBio(library, 'duan-zhilian');
+  assert.deepEqual(failed, { ok: false });
+  assert.equal(library.personNotes.has('duan-zhilian'), false);
+
+  shouldFail = false;
+  const first = await ensurePersonBio(library, 'duan-zhilian');
+  assert.deepEqual(first, { ok: true, bio: undefined, notes: ['《大理国史》记其卒年'] });
+  const second = await ensurePersonBio(library, 'duan-zhilian');
+  assert.deepEqual(second, { ok: true, bio: undefined, notes: ['《大理国史》记其卒年'] });
+  assert.equal(detailCalls, 2, '失败后允许重拉，成功无正文后二次打开应命中缓存');
 });

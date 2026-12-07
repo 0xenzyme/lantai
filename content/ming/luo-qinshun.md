@@ -10,11 +10,21 @@ birthAccuracy: unknown
 death: 1493
 deathAccuracy: approx
 deathNote: 本传记弘治六年进士及第（1493），后文只记年八十三卒而未系具体年份；1493只是目前可证的活动下限，不是实际卒年或寿数。
+activePlaces:
+  - nanjing
 title: 困知笃学的整庵先生
 sources:
   - work: 明史
     part: 卷282·列传第一百七十·儒林一·罗钦顺
     kind: classic
+works:
+  - id: kunzhi-ji
+    title: 困知记
+    kind: book
+    sources:
+      - work: 明史
+        part: 卷98·艺文三
+        kind: classic
 ---
 
 罗钦顺，字允升，泰和人。弘治六年（1493）进士及第，授编修，后迁南京国子监司业。他与祭酒章懋以实际操守教育诸生。未几，罗钦顺奉亲归乡，请求终养；刘瑾恼怒，把他夺职为民。刘瑾伏诛后他复官，先后任南京太常少卿、南京吏部右侍郎，入京为吏部左侍郎。

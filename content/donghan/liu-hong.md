@@ -16,6 +16,8 @@ birthNote: 原典不书生年。中平六年（189）崩「年三十四」，逆
 death: 189
 deathAccuracy: exact
 deathNote: 本传明载中平六年夏四月「帝崩于南宫嘉德殿，年三十四」，中平六年即公元189年。
+activePlaces:
+  - luoyang
 title: 东汉灵帝，西园卖官，黄巾之岁
 tags:
   - 东汉

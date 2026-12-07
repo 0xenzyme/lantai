@@ -9,6 +9,8 @@ importance: 3
 year: 1636
 yearAccuracy: exact
 yearNote: 崇德元年夏四月乙酉。
+placeIds:
+  - shenyang
 polity:
   - qing
 people:

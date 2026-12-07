@@ -17,6 +17,8 @@ belligerents:
   - minguo
   - riben
 result: 南京陷落，国民政府迁重庆继续抗战
+causes:
+  - songhu-huizhan
 aliases:
   - 南京失守
 sources:

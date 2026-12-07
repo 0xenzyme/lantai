@@ -12,8 +12,11 @@ categories:
 primary: historian
 birth: 1041
 birthAccuracy: exact
+birthPlaceId: chengdu
 death: 1098
 deathAccuracy: exact
+activePlaces:
+  - luoyang
 title: 通鉴唐纪专修十五年经筵侍讲作唐鉴纯夫先生
 tags:
   - 宋

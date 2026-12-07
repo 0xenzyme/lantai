@@ -28,6 +28,8 @@ people:
   - he-hui
   - liu-chengjun
 result: 世宗亲犯矢石，北汉大败；临阵斩逃将，禁军自此整肃。
+consequences:
+  - xiande-gaige
 aliases:
   - wudai-954
 sources:

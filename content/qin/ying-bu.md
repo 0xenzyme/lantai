@@ -13,6 +13,9 @@ primary: monarch
 birthAccuracy: unknown
 death: -196
 deathAccuracy: exact
+activePlaces:
+  - xianyang
+  - gaixia
 title: 九江王、淮南王，黥面出身，常为军锋
 tags:
   - 楚汉

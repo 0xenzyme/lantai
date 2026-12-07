@@ -31,6 +31,15 @@ sources:
   - work: 汉书
     part: 卷029·沟洫志
     kind: classic
+works:
+  - id: liu-fu-qu-zou
+    title: 请开六辅渠奏
+    kind: prose
+    note: 儿宽任左内史时上奏，请在郑国渠旁开六辅渠，把水引到原来难以灌溉的高田。
+    sources:
+      - work: 汉书
+        part: 卷29·沟洫志
+        kind: classic
 experiences:
   - id: daijing-er-chu
     label: 治《尚书》，为弟子都养，带经而锄

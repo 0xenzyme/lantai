@@ -9,6 +9,9 @@ polity:
 birthAccuracy: unknown
 death: 1285
 deathAccuracy: exact
+activePlaces:
+  - xiangyang
+  - quanzhou
 title: 元初骁将，死绥交趾
 sources:
   - work: 元史

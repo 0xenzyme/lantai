@@ -10,6 +10,8 @@ birthAccuracy: unknown
 death: 307
 deathAccuracy: exact
 deathNote: 《晋书》卷005《怀帝纪》系于永嘉元年夏五月；《资治通鉴》卷086永嘉元年纪丁卯（307）。
+activePlaces:
+  - yecheng
 title: 西晋新蔡王，镇邺遇害
 sources:
   - work: 资治通鉴

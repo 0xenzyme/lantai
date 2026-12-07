@@ -36,6 +36,8 @@ partOf:
       - work: 资治通鉴
         part: 卷二百一十九至二百二十
         kind: classic
+causes:
+  - anshi-zhiluan
 sources:
   - work: 旧唐书
     part: 张巡传

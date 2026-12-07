@@ -10,6 +10,8 @@ importance: 2
 year: 1269
 yearAccuracy: exact
 yearNote: 《元史·世祖纪》系颁字诏于至元六年（1269）二月己丑。
+placeIds:
+  - beijing
 polity:
   - yuan
 people:

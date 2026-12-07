@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: 1908
 deathAccuracy: exact
 deathNote: 清史稿·卷455·董福祥传：庚子事后被褫职锢于家，光绪三十四年（1908）卒，其子天纯输银四十万济帑复官。无谥。
+activePlaces:
+  - kashgar
 title: 甘军统领，庚子被褫
 aliases:
   - 星五

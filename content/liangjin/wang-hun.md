@@ -13,6 +13,7 @@ primary: general
 birth: 223
 birthAccuracy: approx
 birthNote: 元康七年（297）薨，年七十五，虚岁上推生年。
+birthPlaceId: taiyuan
 death: 297
 deathAccuracy: exact
 title: 灭吴之将，与王濬争功

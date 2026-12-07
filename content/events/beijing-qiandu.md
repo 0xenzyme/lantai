@@ -19,6 +19,8 @@ polity:
 people:
   - zhu-di
 result: 北京改为京师
+causes:
+  - jingnan-zhiyi
 aliases:
   - 北京为京师
 sources:

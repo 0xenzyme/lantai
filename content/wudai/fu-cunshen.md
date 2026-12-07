@@ -12,6 +12,9 @@ birthNote: 《旧五代史》卷56记同光二年（924）卒，年六十三，�
 death: 924
 deathAccuracy: exact
 deathNote: 《资治通鉴》卷273明载同光二年（924）五月卒于幽州。卷272的 923 年是获荐为卢龙节度使之年。
+activePlaces:
+  - taiyuan
+  - beijing
 title: 后唐名将，配享庄宗庙
 sources:
   - work: 资治通鉴

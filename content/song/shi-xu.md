@@ -14,6 +14,14 @@ sources:
   - work: 宋史
     part: 方技上
     kind: classic
+works:
+  - id: yi-tian-li
+    title: 仪天历
+    kind: book
+    sources:
+      - work: 宋史
+        part: 卷二百零七·艺文六
+        kind: classic
 ---
 
 史序字正伦，京兆人，擅长推演历法与天文计算。太平兴国年间，他补任司天学生，太宗亲自考校时被选中，授主簿；后来升监丞、赐绯鱼，隶属翰林天文院。由学生进入司天机构后，他持续参与朝廷的天文观测与历法事务。

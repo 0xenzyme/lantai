@@ -14,6 +14,9 @@ birthAccuracy: unknown
 death: 199
 deathAccuracy: exact
 deathNote: 《三国志》本传不载生卒；《资治通鉴》卷六十二·汉纪五十四系其死于建安三年十二月癸酉，癸酉换算公历为一九九年二月七日，故卒年作一九九、标 exact。
+activePlaces:
+  - luoyang
+  - changan
 title: 左将军，辕门射戟，白门楼被缢
 tags:
   - 三国

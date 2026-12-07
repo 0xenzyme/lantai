@@ -32,6 +32,14 @@ works:
       - work: 元史
         part: 卷182·列传第六十九 欧阳玄
         kind: classic
+  - id: jing-shi-da-dian
+    title: 经世大典
+    kind: book
+    note: 欧阳玄任艺文少监时奉诏参与纂修。
+    sources:
+      - work: 元史
+        part: 卷一百八十二·欧阳玄传
+        kind: classic
 experiences:
   - id: ou-yangxuan-jinshi
     label: 延祐进士

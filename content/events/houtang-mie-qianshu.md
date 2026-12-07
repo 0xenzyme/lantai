@@ -24,6 +24,8 @@ people:
   - guo-chongtao
   - meng-zhixiang
 result: 王衍出降、大军入成都凡七十五日，前蜀亡，后唐疆域至此达于极盛；战后孟知祥为西川节度使镇蜀，埋下后蜀之基
+consequences:
+  - houshu-jianli
 aliases:
   - 同光伐蜀
   - 郭崇韬伐蜀

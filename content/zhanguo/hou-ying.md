@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -257
 deathAccuracy: exact
 deathNote: 《史記·魏公子列傳》以魏安釐王二十年叙窃符救赵并记侯嬴自刭；《史記三家註·六國年表》前257年魏欄直記二十年公子無忌救邯鄲，故以此行动链定前257年卒。通鑑卷005将初谋追叙于前258年，不能把初谋年当卒年。
+activePlaces:
+  - kaifeng
 title: 大梁夷门监者，助信陵君窃符救赵
 tags:
   - 魏国

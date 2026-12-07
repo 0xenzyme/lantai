@@ -16,6 +16,8 @@ birthNote: 生年不详
 death: -131
 deathAccuracy: exact
 deathNote: 《汉书·武帝纪》元光四年「十二月……魏其侯窦婴有罪，弃市」；《史记》本传作「五年十月，悉论灌夫及家属」「以十二月晦论弃市渭城」，两传系年相差一年，此从《汉书》。
+activePlaces:
+  - xingyang
 title: 窦太后堂侄，七国乱时大将军，武帝初丞相
 tags:
   - 西汉

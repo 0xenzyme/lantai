@@ -14,6 +14,8 @@ birthAccuracy: unknown
 death: 248
 deathAccuracy: approx
 deathNote: 本传承赤乌九年代陆逊为丞相之后接写年次，有十年、十一年两读，分系247、248。点校本补「一」字，取十一年，故作248；此字不是本传原有。吴主传作赤乌十年夏五月卒。通鉴只采十年一读，系魏正始八年，当247，不书月。
+activePlaces:
+  - yiling
 title: 吴丞相，定交州
 tags:
   - 三国

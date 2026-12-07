@@ -23,6 +23,14 @@ sources:
   - work: 清史稿
     part: 卷481·儒林传·阎若璩
     kind: classic
+works:
+  - id: guwen-shangshu-shuzheng
+    title: 古文尚书疏证
+    kind: book
+    sources:
+      - work: 清史稿
+        part: 卷481·阎若璩
+        kind: classic
 ---
 
 阎若璩字百诗，太原人，世业盐筴，侨寓淮安。清史稿记他幼多病，读书默记不出声，十五岁凭商籍补山阳县学生员。年二十读《尚书》古文二十五篇便疑其伪，沉潜三十余年，完成《古文尚书疏证》八卷；本传称其征引经籍、逐一陈明矛盾，列一百二十八条，使古文经的伪作问题大明。

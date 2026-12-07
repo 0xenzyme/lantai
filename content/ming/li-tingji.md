@@ -11,6 +11,7 @@ categories:
   - official
 primary: chancellor
 birthAccuracy: unknown
+birthPlaceId: quanzhou
 death: 1616
 deathAccuracy: approx
 deathNote: 本传记万历四十年九月出都，返乡后「居四年卒」；以四年推为约1616，原典未直书公历卒年。

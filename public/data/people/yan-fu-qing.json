@@ -18,6 +18,7 @@
     "qing"
   ],
   "gender": "male",
+  "birthPlaceId": "fuzhou",
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -34,6 +35,34 @@
     "宗光",
     "又陵",
     "几道"
+  ],
+  "works": [
+    {
+      "id": "tianyan-lun",
+      "title": "天演论",
+      "kind": "book",
+      "note": "译著，《清史稿》本传引录其论说。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷486·严复",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "qunji-quanjie-lun",
+      "title": "群己权界论",
+      "kind": "book",
+      "note": "《清史稿》列入严复所译西书。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷486·严复",
+          "kind": "classic"
+        }
+      ]
+    }
   ],
   "sources": [
     {

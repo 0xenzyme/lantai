@@ -13,6 +13,7 @@
     "ming"
   ],
   "gender": "male",
+  "birthPlaceId": "suzhou",
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -25,6 +26,20 @@
   "relations": [],
   "events": [],
   "collections": [],
+  "works": [
+    {
+      "id": "shitian-shichao",
+      "title": "石田诗钞",
+      "kind": "poetry",
+      "sources": [
+        {
+          "work": "明史",
+          "part": "卷99·艺文四",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
       "work": "明史",

@@ -28,6 +28,10 @@ people:
   - shi-chonggui
   - liu-zhiyuan
 result: 杜重威全军降，德光入汴废晋主，改号大辽；北还，卒于杀胡林。
+causes:
+  - hutuo-zhizhan
+consequences:
+  - liu-zhiyuan-jian-han
 aliases:
   - wudai-947
   - 契丹入汴

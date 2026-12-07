@@ -166,10 +166,16 @@
           "qin"
         ],
         "gender": "male",
+        "birthPlaceId": "kaifeng",
+        "activePlaces": [
+          "handan",
+          "julu"
+        ],
         "lane": ""
       },
       "roles": [
-        "experience"
+        "experience",
+        "active"
       ],
       "sampleNote": "收常山兵，军钜鹿北",
       "sampleYear": -208
@@ -233,10 +239,15 @@
           "qin"
         ],
         "gender": "male",
+        "activePlaces": [
+          "julu",
+          "linzi"
+        ],
         "lane": ""
       },
       "roles": [
-        "experience"
+        "experience",
+        "active"
       ],
       "sampleNote": "畔田荣，助楚救赵",
       "sampleYear": -207
@@ -266,11 +277,15 @@
           "qin"
         ],
         "gender": "male",
+        "activePlaces": [
+          "julu"
+        ],
         "lane": ""
       },
       "roles": [
         "event",
-        "experience"
+        "experience",
+        "active"
       ],
       "sampleNote": "巨鹿之战，为项羽所虏",
       "sampleYear": -207
@@ -303,11 +318,18 @@
           "chu"
         ],
         "gender": "male",
+        "activePlaces": [
+          "suzhou",
+          "julu",
+          "xuzhou",
+          "gaixia"
+        ],
         "lane": ""
       },
       "roles": [
         "event",
-        "experience"
+        "experience",
+        "active"
       ],
       "sampleNote": "斩宋义夺军，破釜沉舟大破秦军",
       "sampleYear": -207
@@ -337,6 +359,9 @@
           "chu"
         ],
         "gender": "male",
+        "activePlaces": [
+          "xuzhou"
+        ],
         "lane": ""
       },
       "roles": [
@@ -363,10 +388,16 @@
           "han"
         ],
         "gender": "male",
+        "birthPlaceId": "kaifeng",
+        "activePlaces": [
+          "handan",
+          "julu"
+        ],
         "lane": ""
       },
       "roles": [
-        "experience"
+        "experience",
+        "active"
       ],
       "sampleNote": "钜鹿被围，与陈馀解印成隙",
       "sampleYear": -207
@@ -392,11 +423,15 @@
           "qin"
         ],
         "gender": "male",
+        "activePlaces": [
+          "julu"
+        ],
         "lane": ""
       },
       "roles": [
         "event",
-        "experience"
+        "experience",
+        "active"
       ],
       "sampleNote": "巨鹿之战",
       "sampleYear": -207
@@ -419,10 +454,14 @@
           "qin"
         ],
         "gender": "male",
+        "activePlaces": [
+          "julu"
+        ],
         "lane": ""
       },
       "roles": [
-        "experience"
+        "experience",
+        "active"
       ],
       "sampleNote": "项羽救赵，钜鹿解围",
       "sampleYear": -207
@@ -462,10 +501,8 @@
         "lane": ""
       },
       "roles": [
-        "origin"
-      ],
-      "sampleNote": "本纪下论曰「皇考南顿君初为济阳令，以建平元年十二月甲子夜生光武于县舍」，生期有明文；建平元年即前6年，其十二月甲子今人折算为前5年1月，起兵宛时「时年二十八」与此相合，故作前5年。",
-      "sampleYear": -5
+        "active"
+      ]
     },
     {
       "person": {
@@ -561,6 +598,9 @@
           "han"
         ],
         "gender": "male",
+        "activePlaces": [
+          "changan"
+        ],
         "lane": ""
       },
       "roles": [
@@ -595,6 +635,9 @@
           "han"
         ],
         "gender": "male",
+        "activePlaces": [
+          "luoyang"
+        ],
         "lane": ""
       },
       "roles": [
@@ -692,6 +735,9 @@
           "han"
         ],
         "gender": "male",
+        "activePlaces": [
+          "luoyang"
+        ],
         "lane": ""
       },
       "roles": [

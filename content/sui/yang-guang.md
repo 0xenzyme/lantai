@@ -14,6 +14,9 @@ birthAccuracy: approx
 birthNote: 隋书炀帝纪不载生年，惟记江都之变崩时「时年五十」，义宁二年即公元618年，据此逆推约生于569年，今从通行生年。
 death: 618
 deathAccuracy: exact
+activePlaces:
+  - yangzhou
+  - luoyang
 title: 隋炀帝，开运河、征高句丽，死于江都
 tags:
   - 隋

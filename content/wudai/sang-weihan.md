@@ -10,9 +10,12 @@ categories:
   - chancellor
 primary: chancellor
 birthAccuracy: unknown
+birthPlaceId: luoyang
 death: 947
 deathAccuracy: exact
 deathNote: 《旧五代史》卷89载开运三年十二月十八日（折合公历947年初），张彦泽奉少帝密意将其杀害；并非耶律德光命杀。
+activePlaces:
+  - kaifeng
 title: 石敬瑭谋臣，力主与契丹守盟
 tags:
   - 五代

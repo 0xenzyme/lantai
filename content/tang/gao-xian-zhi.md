@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: 755
 deathAccuracy: exact
 deathNote: 天宝十四载十二月（756年1月），因边令诚诬奏与封常清同被斩于潼关。
+activePlaces:
+  - tongguan
 title: 安西四镇节度使，悬梯飞索破小勃律，守潼关死于谗
 tags:
   - 唐

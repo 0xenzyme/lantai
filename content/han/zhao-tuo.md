@@ -15,6 +15,8 @@ birthNote: 原典不载生年。史记集解引皇甫谧云「佗盖百岁矣」
 death: -137
 deathAccuracy: exact
 deathNote: 史记本传作「至建元四年卒」，汉书、通鉴并系建元四年佗卒孙胡立，即前137年。
+activePlaces:
+  - guangzhou
 title: 南越武王，据岭南，曾僭号称帝
 tags:
   - 南越

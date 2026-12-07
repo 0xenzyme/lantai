@@ -9,6 +9,8 @@ polity:
 birthAccuracy: unknown
 death: 1882
 deathAccuracy: exact
+activePlaces:
+  - shanghai
 title: 晚清办洋务大臣
 sources:
   - work: 清史稿

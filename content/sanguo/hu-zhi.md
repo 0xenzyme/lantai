@@ -11,9 +11,12 @@ categories:
   - official
 primary: general
 birthAccuracy: unknown
+birthPlaceId: shouchun
 death: 250
 deathAccuracy: exact
 deathNote: 《三国志·魏书·徐胡二王传》嘉平二年薨，追谥贞侯；卷27年注作西元250年。
+activePlaces:
+  - xiangyang
 title: 魏征东将军，清素无声色
 tags:
   - 三国

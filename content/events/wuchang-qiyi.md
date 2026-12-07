@@ -11,6 +11,8 @@ year: 1911
 yearAccuracy: exact
 yearNote: 宣统三年八月乙卯武昌新军变，遂陷武昌。
 place: 武昌
+placeIds:
+  - jiangxia
 polity:
   - qing
 result: 遂陷武昌
@@ -18,6 +20,7 @@ causes:
   - baolu-yundong
 consequences:
   - qingdi-tuiwei
+  - zhonghua-minguo-chengli
 aliases:
   - 武昌起义
 sources:

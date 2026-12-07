@@ -17,6 +17,8 @@ birthNote: 本传不著生年，仅载其死难「时年四十有六」（raw/�
 death: 1402
 deathAccuracy: exact
 deathNote: 本传载建文四年六月乙丑金川门启、燕兵入，帝自焚，是日孝孺被执下狱，成祖怒，命磔诸市（raw/明/明史/卷141.md）。
+activePlaces:
+  - hanzhong
 title: 建文文臣领袖，靖难殉节的正学先生
 tags:
   - 明

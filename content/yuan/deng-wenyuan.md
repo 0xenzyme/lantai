@@ -11,6 +11,8 @@ birthAccuracy: approx
 birthNote: 本传享年71，虚岁上推生年1258，非精确生年。依据「天曆元年卒，年七十一」（raw/元/元史/卷172.md:65）
 death: 1328
 deathAccuracy: exact
+activePlaces:
+  - hangzhou
 title: 绵州廉臣，治狱明决
 tags:
   - 元
@@ -18,6 +20,14 @@ sources:
   - work: 元史
     part: 邓文原传
     kind: classic
+works:
+  - id: nei-zhi-ji
+    title: 内制集
+    kind: book
+    sources:
+      - work: 元史
+        part: 卷一百七十二·邓文原传
+        kind: classic
 experiences:
   - id: qian-xi-zhi-ru
     label: 佥浙西廉访

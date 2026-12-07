@@ -42,6 +42,15 @@ sources:
   - work: 汉书
     part: 卷081·匡张孔马传
     kind: classic
+works:
+  - id: kongcong
+    title: 孔丛
+    kind: book
+    note: 《隋书·经籍志》著录七卷，题“陈胜博士孔鲋撰”。
+    sources:
+      - work: 隋书
+        part: 卷32·经籍志·论语类
+        kind: classic
 experiences:
   - id: cang-shu-dai-qiu
     label: 焚书令下，答陈馀藏书以待求

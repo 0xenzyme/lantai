@@ -12,6 +12,8 @@ yearAccuracy: exact
 yearNote: 三国志·吴主传系黄龙元年六月「蜀遣衞尉陳震慶權踐位。權乃參分天下……造爲盟曰」；通鉴卷71「吳主與漢人盟，約中分天下」。与孙权称帝同年。
 place: 武昌
 placeNow: 今湖北鄂州
+placeIds:
+  - wuchang
 polity:
   - shu
   - wu
@@ -19,6 +21,8 @@ people:
   - sun-quan
   - zhuge-liang
 result: 豫青徐幽属吴、兖冀并凉属蜀、司州以函谷关为界，两国预分魏土、共讨曹魏，盟辞以汉、吴两国并立相认（蜀默认权僭号「未宜明」）
+causes:
+  - sunquan-chengdi
 aliases:
   - 汉吴盟约
   - 参分天下之盟

@@ -36,6 +36,14 @@ works:
       - work: 梁书
         part: 江淹传
         kind: classic
+  - id: yuzhong-shang-jianpingwang-shu
+    title: 狱中上建平王书
+    kind: prose
+    note: 江淹受广陵令郭彦文案牵连入狱，在信里向建平王刘景素陈说自己的遭遇，请他明察。景素看过信，当天便将他释放。
+    sources:
+      - work: 梁书
+        part: 卷14·江淹传
+        kind: classic
 experiences:
   - id: jiang-yan-yushu
     label: 狱中书表自冤得释

@@ -13,6 +13,8 @@ primary: warlord
 birthAccuracy: unknown
 death: 1262
 deathAccuracy: exact
+activePlaces:
+  - jinan
 title: 益都行省，济南之叛
 tags:
   - 元

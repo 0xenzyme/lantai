@@ -11,6 +11,7 @@ categories:
 primary: chancellor
 birthAccuracy: unknown
 birthNote: 生年原典不载，本传仅记淳熙五年（1178）登进士第，入仕前事迹无考。
+birthPlaceId: fuzhou
 death: 1208
 deathAccuracy: approx
 deathNote: 此年为原典可见活动下限（嘉定元年四月戊午再责复州团练副使、雷州安置、籍其家），非卒年、非寿数；死在贬窜之后，本传唯云「后死于广州」，卒年原典不载。

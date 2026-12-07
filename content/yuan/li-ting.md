@@ -9,6 +9,8 @@ polity:
 birthAccuracy: unknown
 death: 1304
 deathAccuracy: exact
+activePlaces:
+  - xiangyang
 title: 蒲察氏将，讨哈丹
 sources:
   - work: 元史

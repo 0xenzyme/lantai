@@ -10,6 +10,8 @@ birthAccuracy: unknown
 death: 1274
 deathAccuracy: exact
 deathNote: 至元十一年以疾卒，即1274。依据「至元八年與阿老瓦丁至京師」（raw/元/元史/卷203.md:79）
+activePlaces:
+  - xiangyang
 title: 回回炮匠，破襄阳城
 sources:
   - work: 元史

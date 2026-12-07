@@ -10,6 +10,8 @@ birthAccuracy: unknown
 death: -622
 deathAccuracy: exact
 deathNote: 《春秋左傳正義》文公五年传记臼季卒，杜预注明臼季即胥臣；《十二诸侯年表》将此事列在前622年。
+activePlaces:
+  - chengpu
 title: 晋国下军副将，因荐郤缺受赏
 sources:
   - work: 春秋左傳正義

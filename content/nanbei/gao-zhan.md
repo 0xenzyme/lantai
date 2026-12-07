@@ -14,6 +14,8 @@ birthAccuracy: approx
 birthNote: 天统四年崩，年三十二，上推生年。
 death: 568
 deathAccuracy: exact
+activePlaces:
+  - yecheng
 title: 北齐武成帝，传位后崩
 tags:
   - 南北朝

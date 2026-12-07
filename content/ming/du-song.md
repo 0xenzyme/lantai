@@ -14,6 +14,8 @@ birthNote: 原典不载生年。
 death: 1619
 deathAccuracy: exact
 deathNote: 《明史》卷21本纪："三月甲申，杜松遇大清兵于吉林崖，战死"；本传："松与梦麟、宣皆殁于阵"（卷239）。
+activePlaces:
+  - shanhaiguan
 title: 万历朝名将，萨尔浒之役西路军主帅
 tags:
   - 明

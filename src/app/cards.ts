@@ -124,7 +124,7 @@ export function renderPersonCard(ctx: CardContext, id: string): string {
     ${person.display && person.display !== person.name ? `<div class="card-sub">${esc(person.name)}</div>` : ''}
     <div class="card-label">生卒</div>
     <div>${esc(life)}</div>
-    ${notes.length > 0 ? `<div class="card-meta">${esc(notes.join('；'))}</div>` : ''}
+    <div class="card-meta" data-person-notes="${esc(id)}"${notes.length ? '' : ' hidden'}>${esc(notes.join('；'))}</div>
     ${categories.length > 0 ? `<div class="card-label">分类</div><div>${chips(categories)}</div>` : ''}
     ${polities.length > 0 ? `<div class="card-label">政权</div><div>${chips(polities)}</div>` : ''}
     ${(person.tags ?? []).length > 0 ? `<div class="card-label">标签</div><div>${chips(person.tags ?? [])}</div>` : ''}

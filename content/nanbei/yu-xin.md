@@ -41,6 +41,17 @@ works:
       - work: 周书
         part: 庾信传
         kind: classic
+  - id: yuxin-ji
+    title: 庾信集
+    kind: book
+    note: 《隋书·经籍志》著录二十一卷，并有目录；太子杨勇曾让魏澹为此集作注。
+    sources:
+      - work: 隋书
+        part: 卷35·经籍志·别集
+        kind: classic
+      - work: 隋书
+        part: 卷58·魏澹传
+        kind: classic
 experiences:
   - id: yu-xin-xuyu
     label: 东宫徐庾体

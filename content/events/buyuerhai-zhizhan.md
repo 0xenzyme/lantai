@@ -12,6 +12,8 @@ year: 1388
 yearAccuracy: exact
 yearNote: 洪武二十一年四月丙辰。
 place: 捕鱼儿海
+placeIds:
+  - mobei
 belligerents:
   - ming
   - yuan

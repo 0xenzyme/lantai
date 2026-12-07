@@ -7,6 +7,7 @@ gender: male
 polity:
   - jin
 birthAccuracy: unknown
+birthPlaceId: chengdu
 death: 315
 deathAccuracy: exact
 title: 西晋末湘中流民之主

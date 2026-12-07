@@ -15,6 +15,10 @@ birthAccuracy: approx
 birthNote: 旧唐书本传记永贞元年十月卒、时年七十六，生年不载，以卒年虚岁逆推为730
 death: 805
 deathAccuracy: exact
+activePlaces:
+  - taiyuan
+  - xiangyang
+  - luoyang
 title: 魏国公，贞元中宰相，进献海内华夷图
 tags:
   - 唐

@@ -107,6 +107,7 @@ test('前端 HTML 注入边界：禁止不安全写入 API 且卡片渲染转义
     personById: new Map(),
     topicCache: new Map(),
     personBio: new Map(),
+    personNotes: new Map(),
     personBioLoads: new Map(),
     loadedLines: new Set(),
     lineLoads: new Map(),

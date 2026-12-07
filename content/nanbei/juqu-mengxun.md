@@ -13,6 +13,9 @@ birthAccuracy: unknown
 death: 433
 deathAccuracy: exact
 deathNote: 「延和二年四月，蒙遜死」（魏书·沮渠蒙逊传）。
+activePlaces:
+  - zhangye
+  - wuwei
 title: 北凉武宣王，灭西凉而统一河西，雄杰之主
 tags:
   - 南北朝

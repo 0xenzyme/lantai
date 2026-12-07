@@ -10,6 +10,8 @@ birthAccuracy: unknown
 death: -259
 deathAccuracy: approx
 deathNote: 《资治通鉴》卷五周赧王五十六年（前259）载虞卿议割地求和、弃相印携魏齐出赵；前259是本人活动年，不是卒年。
+activePlaces:
+  - kaifeng
 title: 赵上卿，反对割地事秦
 sources:
   - work: 史记

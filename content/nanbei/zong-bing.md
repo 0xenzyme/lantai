@@ -16,6 +16,8 @@ birthNote: 元嘉二十年卒，年六十九，上推生年。
 death: 443
 deathAccuracy: exact
 deathNote: （宋书·隐逸传·宗炳）书元嘉二十年卒，時年六十九。
+activePlaces:
+  - jiangling
 title: 卧游山水、澄怀观道，著《画山水序》开山水画论
 tags:
   - 南北朝
@@ -27,6 +29,15 @@ sources:
   - work: 宋书
     part: 隐逸传·宗炳
     kind: classic
+works:
+  - id: shiyou-shanshui
+    title: 室中所绘游历山水
+    kind: painting
+    note: 宗炳年老多病，便把游历过的山水画在居室中，说要“卧以游之”。《宋书》记的是一组自绘山水，未列单幅题名。
+    sources:
+      - work: 宋书
+        part: 卷93·隐逸·宗炳
+        kind: classic
 experiences:
   - id: zong-bing-hengshan
     label: 结宇衡山

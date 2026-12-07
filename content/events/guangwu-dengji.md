@@ -17,6 +17,8 @@ people:
   - liu-xiu
   - deng-yu
 result: 刘秀在鄗南即皇帝位，东汉政权建立
+causes:
+  - xin-mie
 aliases:
   - dh-chengdi
 sources:

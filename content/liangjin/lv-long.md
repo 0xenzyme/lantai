@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: 403
 deathAccuracy: approx
 deathNote: 《资治通鉴》卷113《晋纪三十五》将吕隆请迎秦军、东迁系于元兴二年（403）；这只是投降迁居的活动下限，非个人卒年或寿数。《晋书》卷122以安帝元兴三年记后凉灭亡，只说吕隆“其后”因与子弼谋反被诛，未载个人卒年（raw/晋/晉書/卷122.md:103-105；raw/通代/資治通鑑/卷113.md:23,49）。
+activePlaces:
+  - wuwei
 title: 后凉末主，降于后秦
 sources:
   - work: 资治通鉴

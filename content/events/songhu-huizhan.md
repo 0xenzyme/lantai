@@ -19,6 +19,8 @@ belligerents:
   - minguo
   - riben
 result: 上海失守，日军西趋南京
+consequences:
+  - nanjing-xianluo
 aliases:
   - 八一三事变
   - 淞沪抗战

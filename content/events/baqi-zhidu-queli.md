@@ -14,6 +14,8 @@ polity:
 people:
   - nu-er-ha-chi
 result: 四旗增为八旗，以牛录、甲喇、固山逐级统领
+consequences:
+  - houjin-jianguo
 sources:
   - work: 清史稿
     part: 卷一·太祖本纪

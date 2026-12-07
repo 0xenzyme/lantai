@@ -15,6 +15,8 @@ birthAccuracy: approx
 birthNote: 原典无生年明文。汉书卷63武五子传载张敞地节四年（前66）九月条奏「故王年二十六七」，前92年系据这一年龄记载逆推所得，非原典纪年；故由 exact 降为 approx，年份保留。
 death: -59
 deathAccuracy: exact
+activePlaces:
+  - changan
 title: 昌邑王，在位二十七日而废，后为海昏侯
 tags:
   - 西汉

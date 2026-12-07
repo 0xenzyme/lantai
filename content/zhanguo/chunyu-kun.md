@@ -12,6 +12,8 @@ categories:
 birthAccuracy: unknown
 deathAccuracy: unknown
 deathNote: 《史記·滑稽列傳》記齊威王八年（《六國年表》對應前371）赴趙求救，系生平活動年而非卒年；史書未載生卒年或享年。
+activePlaces:
+  - linzi
 title: 齐威王朝使臣、稷下辩士
 tags:
   - 齐国

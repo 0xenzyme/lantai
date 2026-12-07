@@ -17,6 +17,14 @@ sources:
   - work: 元史
     part: 姚燧传
     kind: classic
+works:
+  - id: mu-an-wen-ji
+    title: 牧庵文集
+    kind: book
+    sources:
+      - work: 元史
+        part: 卷一百七十四·姚燧传
+        kind: classic
 experiences:
   - id: yao-sui-xuxian
     label: 召修世祖实录

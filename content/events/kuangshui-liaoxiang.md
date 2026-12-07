@@ -17,6 +17,10 @@ polity:
 people:
   - zhu-yijun
 result: 国用日繁，加派无艺，而民不堪命，乱自此始
+causes:
+  - wanli-chaoxian
+consequences:
+  - mingmo-minbian
 aliases:
   - 矿税之使
   - 辽饷
@@ -24,6 +28,10 @@ aliases:
 sources:
   - work: 明史
     part: 食货志
+    kind: classic
+  - work: 明史
+    part: 卷三百零五·宦官传
+    note: 苏杭织造兼管税务，激起苏州民变。
     kind: classic
 ---
 

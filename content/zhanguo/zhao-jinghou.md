@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -375
 deathAccuracy: exact
 deathNote: 《資治通鑑》卷001烈王元年（前375）直記趙敬侯薨、子成侯種立；《史記·趙世家》亦記敬侯十二年卒。
+activePlaces:
+  - handan
 title: 赵敬侯，始都邯郸
 tags:
   - 赵国

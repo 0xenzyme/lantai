@@ -13,6 +13,9 @@ birth: 727
 birthAccuracy: exact
 death: 793
 deathAccuracy: exact
+activePlaces:
+  - changan
+  - fengxiang
 title: 中唐名将，定难元勋，收复长安
 tags:
   - 唐

@@ -16,6 +16,8 @@ birthAccuracy: approx
 birthNote: 隆安三年（399）死，年六十三，虚岁上推生年。
 death: 399
 deathAccuracy: exact
+activePlaces:
+  - wuwei
 title: 后凉之主，西征而归据姑臧
 tags:
   - 十六国

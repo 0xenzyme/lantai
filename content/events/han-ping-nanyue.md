@@ -16,6 +16,8 @@ endYearAccuracy: exact
 endYearNote: 元鼎六年（前 111 年）得吕嘉首、定越地置九郡，本纪纪年直接可查。
 place: 番禺
 placeNow: 今广东广州
+placeIds:
+  - guangzhou
 belligerents:
   - han
   - nanyue

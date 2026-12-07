@@ -19,6 +19,8 @@ people:
   - ji-yijiu
   - qin-xianggong
   - ji-chou
+causes:
+  - quanrong-gong-youwang
 aliases:
   - 周室东迁洛邑
   - 平王东迁（秦襄公始封诸侯）

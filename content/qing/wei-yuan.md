@@ -20,6 +20,21 @@ sources:
   - work: 清史稿
     part: 卷486·文苑传·魏源
     kind: classic
+works:
+  - id: haiguo-tuzhi
+    title: 海国图志
+    kind: book
+    sources:
+      - work: 清史稿
+        part: 卷486·魏源
+        kind: classic
+  - id: shengwu-ji
+    title: 圣武记
+    kind: book
+    sources:
+      - work: 清史稿
+        part: 卷486·魏源
+        kind: classic
 ---
 
 魏源，字默深，邵阳人。道光二年举顺天乡试，宣宗读其试卷后挥翰褒赏，名声由此传开。会试落第时，房考刘逢禄作《两生行》惋惜他与龚巩祚，两人皆负才自喜，时人名声相埒。魏源最初纳资任中书，至道光二十四年成进士，后以知州发往江苏，权兴化。

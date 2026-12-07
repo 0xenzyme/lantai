@@ -16,6 +16,8 @@ endYear: -257
 endYearAccuracy: exact
 place: 邯鄲
 placeNow: 河北省邯郸市
+placeIds:
+  - handan
 belligerents:
   - qin
   - zhao

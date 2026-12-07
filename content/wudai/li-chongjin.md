@@ -11,9 +11,13 @@ categories:
   - general
 primary: rebel
 birthAccuracy: unknown
+birthPlaceId: taiyuan
 death: 960
 deathAccuracy: exact
 deathNote: 《宋史》卷1将扬州叛起与城破自焚系于建隆元年（960）九月至十一月；旧稿965及建隆二年均误。
+activePlaces:
+  - shouchun
+  - yangzhou
 title: 起兵扬州的周室懿亲
 tags:
   - 后周

@@ -13,6 +13,8 @@ birth: 1219
 birthAccuracy: exact
 death: 1276
 deathAccuracy: exact
+activePlaces:
+  - yangzhou
 title: 孟珙真传经略两淮死守扬州泰州不屈忠节公
 tags:
   - 宋

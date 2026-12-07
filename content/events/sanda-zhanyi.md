@@ -20,6 +20,8 @@ belligerents:
   - minguo
   - jiefangjun
 result: 国民党军主力被歼，长江以北大局已定
+consequences:
+  - dujiang-zhanyi
 aliases:
   - 战略决战
   - 辽沈淮海平津三大战役

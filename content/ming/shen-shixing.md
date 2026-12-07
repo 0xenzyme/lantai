@@ -12,6 +12,7 @@ primary: chancellor
 birth: 1535
 birthAccuracy: approx
 birthNote: 本传但记「四十二年，時行年八十」`raw/明/明史/卷218.md:25`，未载生年；由卒年1614与享年八十（本库口径为虚岁）逆推，生年约1535（嘉靖十四年），故标 approx。
+birthPlaceId: suzhou
 death: 1614
 deathAccuracy: exact
 deathNote: 本传系万历「四十二年」，「帝遣行人存問。詔書至門而卒」`raw/明/明史/卷218.md:25`；万历四十二年即1614年，卒年原典明载。

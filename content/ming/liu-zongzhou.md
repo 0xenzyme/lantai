@@ -13,6 +13,7 @@ primary: scholar
 birth: 1578
 birthAccuracy: approx
 birthNote: 本传不书生年；据卒年「年六十有八」与乙酉（1645）闰六月八日卒，虚岁逆推为万历六年。
+birthPlaceId: shaoxing
 death: 1645
 deathAccuracy: exact
 deathNote: 本传：绝食二十三日，闰六月八日卒，年六十有八。

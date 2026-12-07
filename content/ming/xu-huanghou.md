@@ -15,6 +15,8 @@ birthNote: 《明史·后妃传》不载生年，仅记永乐五年七月崩「�
 death: 1407
 deathAccuracy: exact
 deathNote: 《明史·后妃传》永乐五年七月「是月乙卯崩，年四十有六」。
+activePlaces:
+  - beijing
 title: 仁孝文皇后
 tags:
   - 明

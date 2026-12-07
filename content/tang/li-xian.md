@@ -11,6 +11,7 @@ categories:
 primary: monarch
 birth: 656
 birthAccuracy: exact
+birthPlaceId: changan
 death: 710
 deathAccuracy: exact
 title: 两朝为帝，神龙复位

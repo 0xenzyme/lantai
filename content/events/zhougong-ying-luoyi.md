@@ -12,6 +12,8 @@ yearAccuracy: approx
 yearNote: 周公东征之后营洛邑，确年无考。通作成王之世、约公元前1042年（一说成王五年）；诸说不一，故从约。
 place: 洛邑
 placeNow: 今河南洛阳
+placeIds:
+  - luoyang
 polity:
   - zhou
 result: 洛邑成，曰成周；周人始有东都，居天下之中以朝诸侯

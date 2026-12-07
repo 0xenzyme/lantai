@@ -10,6 +10,9 @@ birthAccuracy: unknown
 death: -244
 deathAccuracy: exact
 deathNote: 《史記三家註·秦始皇本紀》释王齮为王龁，正文秦王政三年记「王齮死」；政三年为前244年。《秦本紀》庄襄王三年末附「（四年）王龁攻上黨」，与庄襄王三年卒不合，不据此另系卒年。
+activePlaces:
+  - changping
+  - handan
 title: 秦将，攻上党、皮牢与邯郸
 sources:
   - work: 史記

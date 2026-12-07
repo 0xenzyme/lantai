@@ -32,6 +32,15 @@ sources:
   - work: 汉书
     part: 卷009·元帝纪
     kind: classic
+works:
+  - id: jie-zisun-shi
+    title: 戒子孙诗
+    kind: poetry
+    note: 继父为相后，韦玄成写下这首以“于肃君子”起句的诗，回顾自己受黜后重获爵位的经历，以告诫子孙。
+    sources:
+      - work: 汉书
+        part: 卷73·韦贤传附玄成
+        kind: classic
 experiences:
   - id: rang-jue
     label: 父贤病笃，矫令为后，阳狂让爵于兄

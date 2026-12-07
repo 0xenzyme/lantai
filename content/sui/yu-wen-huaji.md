@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: 619
 deathAccuracy: exact
 deathNote: 《通鉴》卷187系窦建德破聊城生擒化及、斩之于武德二年（619）。斩所两书异文：《隋书》本传作「以轞車載化及之河間」，《通鉴》卷187作「以檻車載化及並二子承基、承趾至襄國」。
+activePlaces:
+  - yangzhou
 title: 弑炀帝于江都，自立为许帝
 tags:
   - 隋末

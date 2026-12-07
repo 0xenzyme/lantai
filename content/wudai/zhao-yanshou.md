@@ -10,6 +10,8 @@ birthAccuracy: unknown
 death: 948
 deathAccuracy: disputed
 deathNote: 《辽史》卷5系卒于天禄二年（948）十月，卷76同年；《资治通鉴》卷287在 947 年死讯之后记“后二年”始卒，按足年理解又可系 949。时间轴采用《辽史》本纪的 948。原字段 935 是就任枢密使之年。
+activePlaces:
+  - beijing
 title: 契丹魏王，本姓刘
 sources:
   - work: 资治通鉴

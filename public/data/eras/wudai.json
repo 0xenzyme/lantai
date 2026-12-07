@@ -49,6 +49,10 @@
         "wudai"
       ],
       "gender": "male",
+      "activePlaces": [
+        "kaifeng",
+        "fengxiang"
+      ],
       "lane": ""
     }
   ],
@@ -82,6 +86,10 @@
         "wudai"
       ],
       "gender": "male",
+      "activePlaces": [
+        "kaifeng",
+        "fengxiang"
+      ],
       "lane": ""
     },
     {
@@ -110,6 +118,9 @@
         "wudai"
       ],
       "gender": "male",
+      "activePlaces": [
+        "taiyuan"
+      ],
       "lane": ""
     },
     {
@@ -135,6 +146,10 @@
         "wudai"
       ],
       "gender": "male",
+      "birthPlaceId": "taiyuan",
+      "activePlaces": [
+        "luoyang"
+      ],
       "lane": ""
     },
     {
@@ -184,6 +199,10 @@
         "wudai"
       ],
       "gender": "male",
+      "activePlaces": [
+        "kaifeng",
+        "shouchun"
+      ],
       "lane": ""
     }
   ],
@@ -212,7 +231,8 @@
       ],
       "result": "唐哀帝禅位，朱温建立后梁，唐朝灭亡",
       "causes": [
-        "baima-yi-zhi-huo"
+        "baima-yi-zhi-huo",
+        "huangchao-zhi-luan"
       ],
       "aliases": [
         "唐亡",
@@ -325,6 +345,9 @@
         "zhu-zhen"
       ],
       "result": "闰四月李嗣源袭取郓州楔入梁腹地；十月唐军自郓州兼程直趋大梁，中都破王彦章，戊寅夜梁末帝朱友贞自尽，己卯李嗣源先入汴，后梁亡；李存勖旋定都洛阳。",
+      "causes": [
+        "weibo-zhibian"
+      ],
       "aliases": [
         "汴州之战",
         "同光灭梁",
@@ -441,6 +464,12 @@
         "liu-zhiyuan"
       ],
       "result": "杜重威全军降，德光入汴废晋主，改号大辽；北还，卒于杀胡林。",
+      "causes": [
+        "hutuo-zhizhan"
+      ],
+      "consequences": [
+        "liu-zhiyuan-jian-han"
+      ],
       "aliases": [
         "wudai-947",
         "契丹入汴"

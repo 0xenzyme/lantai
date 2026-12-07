@@ -18,6 +18,9 @@ polity:
 people:
   - zhao-wu
   - song-pinggong
+causes:
+  - jin-daogong-fuba
+  - huayuan-mibing
 aliases:
   - 宋之盟
   - 向戌弭兵

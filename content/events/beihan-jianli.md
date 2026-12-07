@@ -16,6 +16,8 @@ people:
   - liu-chong
   - liu-chengjun
 result: 刘崇即位于太原，国号汉，史称北汉；乞师于辽以抗周。
+causes:
+  - guo-wei-jian-zhou
 sources:
   - work: 资治通鉴
     part: 后周纪·广顺元年

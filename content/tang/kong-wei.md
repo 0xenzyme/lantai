@@ -10,6 +10,7 @@ categories:
   - chancellor
 primary: chancellor
 birthAccuracy: unknown
+birthPlaceId: qufu
 death: 895
 deathAccuracy: exact
 deathNote: 旧唐书本传记乾宁二年九月卒于光德里第，赠太尉。新唐书昭宗纪与资治通鉴系于九月癸亥，通鉴书该年为公元八九五年。

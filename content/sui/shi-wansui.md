@@ -13,6 +13,9 @@ birthAccuracy: unknown
 death: 600
 deathAccuracy: exact
 deathNote: 隋书卷2高祖纪下系于开皇二十年冬十月乙丑，皇太子勇及诸子并废为庶人，同日杀柱国、太平县公史万岁；本传系于帝自仁寿宫初还京师、废皇太子穷东宫党与之日，杨素谮其谒东宫致祸。
+activePlaces:
+  - yecheng
+  - dunhuang
 title: 开皇名将，北破达头、南平夷獠，废储之日枉死
 tags:
   - 隋

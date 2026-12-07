@@ -16,9 +16,9 @@
   "place": "成都（战役范围跨汉中、剑阁、阴平、绵竹）",
   "placeNow": "今四川成都",
   "placeIds": [
-    "chengdu",
     "hanzhong",
-    "jiange"
+    "jiange",
+    "chengdu"
   ],
   "belligerents": [
     "wei",
@@ -99,6 +99,9 @@
         "wei"
       ],
       "gender": "male",
+      "activePlaces": [
+        "luoyang"
+      ],
       "lane": ""
     },
     {
@@ -127,6 +130,10 @@
         "wei"
       ],
       "gender": "male",
+      "activePlaces": [
+        "shouchun",
+        "jiange"
+      ],
       "lane": ""
     },
     {
@@ -153,6 +160,9 @@
         "wei"
       ],
       "gender": "male",
+      "activePlaces": [
+        "chengdu"
+      ],
       "lane": ""
     },
     {

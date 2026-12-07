@@ -9,9 +9,13 @@ polity:
 categories:
   - vassal
 birthAccuracy: unknown
+birthPlaceId: kaifeng
 death: -202
 deathAccuracy: exact
 deathNote: 《史记·张耳陈馀列传》：「漢五年，張耳薨，謚爲景王。」《汉书》本传作「五年秋，耳薨」。汉五年即前 202 年。
+activePlaces:
+  - handan
+  - julu
 title: 常山王，赵景王
 aliases:
   - 常山王

@@ -15,6 +15,8 @@ birthNote: 本传不载生年，仅言平帝时受《施氏易》于沛人戴宾
 death: 57
 deathAccuracy: exact
 deathNote: 本传明载「中元二年卒」；中元二年当公元 57 年。
+activePlaces:
+  - jiangling
 title: 光禄勋，弘农太守
 tags:
   - 东汉

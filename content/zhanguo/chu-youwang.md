@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -228
 deathAccuracy: exact
 deathNote: 《通鑑》始皇帝十九年前228年直記幽王卒；《楚世家》為幽王十年，故元年=前237、三年=前235、十年=前228。
+activePlaces:
+  - shouchun
 title: 楚幽王，国势渐危
 tags:
   - 楚国

@@ -14,6 +14,9 @@ birthAccuracy: unknown
 death: 234
 deathAccuracy: exact
 deathNote: 本传建兴十二年「平闻亮卒，发病死」；《资治通鉴》青龙二年（234）条「李平闻之，亦发病死」。两书无另一套卒年。
+activePlaces:
+  - chengdu
+  - baidicheng
 title: 蜀中都护，与诸葛亮并受托孤
 tags:
   - 三国

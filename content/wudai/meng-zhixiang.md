@@ -15,6 +15,9 @@ birthAccuracy: approx
 birthNote: 明德元年七月崩于成都，年六十一，上推生年。
 death: 934
 deathAccuracy: exact
+activePlaces:
+  - taiyuan
+  - chengdu
 title: 后蜀高祖，以留后而帝西川
 tags:
   - 十国

@@ -26,6 +26,8 @@ people:
   - shang-zhi-xin
   - wu-shifan
 result: 吴三桂反，康熙二十年云南平
+consequences:
+  - taiwan-pingding
 aliases:
   - 撤藩
 sources:

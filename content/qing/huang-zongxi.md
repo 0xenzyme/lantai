@@ -24,6 +24,21 @@ sources:
   - work: 清史稿
     part: 儒林传·黄宗羲
     kind: classic
+works:
+  - id: mingru-xuean
+    title: 明儒学案
+    kind: book
+    sources:
+      - work: 清史稿
+        part: 卷146·艺文二
+        kind: classic
+  - id: mingyi-daifang-lu
+    title: 明夷待访录
+    kind: book
+    sources:
+      - work: 清史稿
+        part: 卷480·黄宗羲
+        kind: classic
 ---
 
 黄宗羲是明清之际思想家，字太冲，余姚人，明御史黄尊素长子。黄尊素因弹劾魏忠贤死于诏狱；崇祯即位后，宗羲入京为父讼冤。魏忠贤已被磔后，他上疏请诛曹钦程、李实；廷讯许显纯、崔应元时，他袖藏铁锥刺许显纯，打崔应元并拔其须，回家祭父，又追杀狱卒叶咨、颜文仲。狱案结束后，他与诸家子弟在狱门设祭，哭声传入宫中，崇祯称之为“忠臣孤子”。此后他力学，痛感科举之学束缚士人，遍读家藏书及同里的藏书。

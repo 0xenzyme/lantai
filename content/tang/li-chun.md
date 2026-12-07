@@ -11,6 +11,7 @@ categories:
 primary: monarch
 birth: 778
 birthAccuracy: exact
+birthPlaceId: changan
 death: 820
 deathAccuracy: exact
 title: 唐宪宗，元和中兴，藩镇暂服

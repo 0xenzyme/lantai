@@ -9,6 +9,9 @@ importance: 3
 year: 1044
 yearAccuracy: exact
 yearNote: 十月庚寅赐誓诏为 1044-10-25。十二月乙未封夏国主为 1044-12-29。十二月后半月才进入 1045，这两个干支日都还在 1044。
+placeIds:
+  - kaifeng
+  - xingqing
 polity:
   - song
   - xixia
@@ -19,6 +22,7 @@ people:
 result: 元昊称臣，宋册为夏国主；岁赐银、绢、茶、彩二十五万五千；沿边开榷场，宋夏战争停止。
 causes:
   - qingli-songxia-zhanzheng
+  - dingchuanzhai-zhizhan
 aliases:
   - 宋夏庆历和约
   - 册夏国主

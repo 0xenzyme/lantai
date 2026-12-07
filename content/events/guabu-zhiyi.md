@@ -24,6 +24,8 @@ people:
   - liu-yilong
 result: 魏军掠民户北还，江淮残破，宋廷经此一蹶不振
 parent: yuanjia-beifa
+causes:
+  - yuanjia-beifa
 aliases:
   - 瓜步之战
 sources:

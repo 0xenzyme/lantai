@@ -12,6 +12,7 @@ primary: chancellor
 birth: 1433
 birthAccuracy: approx
 birthNote: 原典不载生年。本传载嘉靖五年（1526）卒，年九十四；按本库虚岁口径自卒年逆推，生年约为1433，非原典明文，故作approx。
+birthPlaceId: luoyang
 death: 1526
 deathAccuracy: exact
 deathNote: 本传明载「嘉靖五年卒，年九十四」；赠太师，谥文靖。嘉靖五年即公元1526年。

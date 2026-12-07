@@ -12,6 +12,9 @@ primary: official
 birthAccuracy: unknown
 death: 833
 deathAccuracy: exact
+activePlaces:
+  - changan
+  - xiangyang
 title: 长庆宰相，斩乱定军
 tags:
   - 唐

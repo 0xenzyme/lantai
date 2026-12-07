@@ -10,6 +10,8 @@ birthAccuracy: unknown
 death: -627
 deathAccuracy: exact
 deathNote: 《左传》鲁僖公三十三年（前627）记太子商臣谮子上受晋赂，楚王遂杀子上。
+activePlaces:
+  - chengpu
 title: 楚令尹，受谮被杀
 sources:
   - work: 春秋左傳正義

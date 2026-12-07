@@ -12,6 +12,7 @@ categories:
 primary: chancellor
 birth: 999
 birthAccuracy: exact
+birthPlaceId: quanzhou
 death: 1078
 deathAccuracy: exact
 title: 历仁英神三朝主修武经总要拜平章事宣靖

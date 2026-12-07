@@ -15,6 +15,8 @@ birth: 1150
 birthAccuracy: exact
 death: 1223
 deathAccuracy: exact
+activePlaces:
+  - nanjing
 title: 永嘉学派集大成事功名臣水心先生
 tags:
   - 宋

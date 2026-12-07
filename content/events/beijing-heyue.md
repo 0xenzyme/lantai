@@ -20,6 +20,9 @@ polity:
 people:
   - yi-xin
 result: 天津开埠，清廷割九龙司部分土地予英国，又依中俄续约失去乌苏里江以东至海之地。
+causes:
+  - aihui-heyue
+  - tianjin-heyue
 sources:
   - work: 清史稿
     part: 卷153·邦交志·俄罗斯

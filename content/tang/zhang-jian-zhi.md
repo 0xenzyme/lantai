@@ -12,6 +12,7 @@ primary: chancellor
 birth: 625
 birthAccuracy: approx
 birthNote: 据《新唐书》卒年八十二，自神龙二年（706）上推；《新唐书》又载永昌元年（689）以贤良召时年七十余，《旧唐书》本传作卒时年八十余，诸处推算互有出入，从卒年推算。
+birthPlaceId: xiangyang
 death: 706
 deathAccuracy: exact
 deathNote: 神龙二年（706）贬新州司马，寻长流瀧州，至新州愤恚而卒。

@@ -20,6 +20,9 @@ people:
   - zhang-jun-1086
   - yue-fei
 result: 三大将兵权收归御前，宣抚司撤销，统制改为御前统制，仍驻原处。
+consequences:
+  - shaoxing-heyi
+  - yuefei-yunsi
 aliases:
   - 罢三宣抚司
 sources:

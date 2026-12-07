@@ -17,6 +17,8 @@ people:
   - li-dan
   - wei-huang-hou
 result: 李旦复辟，李隆基被立为太子，韦氏集团覆灭
+consequences:
+  - xiantian-zhibian
 aliases:
   - 唐隆之变
 sources:

@@ -14,6 +14,8 @@ primary: classics
 birthAccuracy: unknown
 death: 1195
 deathAccuracy: exact
+activePlaces:
+  - ningbo
 title: 南宋儒臣，谥文简
 tags:
   - 宋

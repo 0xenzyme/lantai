@@ -8,6 +8,7 @@ polity:
   - qing
 birth: 1779
 birthAccuracy: exact
+birthPlaceId: suzhou
 death: 1860
 deathAccuracy: exact
 title: 常州学派经师

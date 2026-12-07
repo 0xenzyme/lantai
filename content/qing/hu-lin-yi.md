@@ -15,6 +15,8 @@ birth: 1812
 birthAccuracy: exact
 death: 1861
 deathAccuracy: exact
+activePlaces:
+  - jiangxia
 title: 抚鄂援湘，与曾并称
 tags:
   - 清
@@ -22,6 +24,21 @@ sources:
   - work: 清史稿
     part: 胡林翼传
     kind: classic
+works:
+  - id: hu-wenzhong-zougao
+    title: 胡文忠奏稿
+    kind: book
+    sources:
+      - work: 清史稿
+        part: 卷146·艺文二
+        kind: classic
+  - id: dushi-binglue
+    title: 读史兵略
+    kind: book
+    sources:
+      - work: 清史稿
+        part: 卷147·艺文三
+        kind: classic
 ---
 
 胡林翼字贶生、号润芝，本传称字润之，湖南益阳人。道光十六年中进士，选庶吉士、授编修，曾因江南副考官失察而降调。服父丧后捐纳内阁中书，改任贵州知府；在安顺、镇远整练乡勇、搜捕盗匪，因靖苗有功获花翎。咸丰元年任黎平，推行保甲团练、建碉楼守要隘并储谷备守。随后他受命赴湖北，开始长期主持鄂省军务。

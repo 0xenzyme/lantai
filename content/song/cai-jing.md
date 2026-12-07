@@ -41,6 +41,21 @@ sources:
   - work: 东都事略
     part: 卷一百零一·蔡京传
     kind: classic
+works:
+  - id: dang-ren-ji
+    title: 党人记
+    kind: book
+    sources:
+      - work: 宋史
+        part: 卷二百零三·艺文二
+        kind: classic
+  - id: chong-ning-ding-shu
+    title: 崇宁鼎书
+    kind: book
+    sources:
+      - work: 宋史
+        part: 卷二百零二·艺文一
+        kind: classic
 experiences:
   - id: touji-bianlian
     label: 熙宁三年进士及第，善附会时势由旧党转投章惇新党

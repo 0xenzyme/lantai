@@ -16,6 +16,8 @@ birthAccuracy: exact
 death: 1864
 deathAccuracy: exact
 deathNote: 天京陷后护幼主出城，被执，作供词数万言而就义。
+activePlaces:
+  - suzhou
 title: 忠王，后期之支柱
 tags:
   - 清

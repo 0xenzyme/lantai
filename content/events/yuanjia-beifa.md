@@ -25,6 +25,8 @@ people:
   - tan-daoji
   - tuoba-tao
 result: 三次北伐皆败，宋军力大耗，南北均势向北倾斜
+consequences:
+  - guabu-zhiyi
 aliases:
   - 元嘉三次北伐
   - nb-yuanjia

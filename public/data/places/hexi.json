@@ -275,7 +275,7 @@
       "roles": [
         "event",
         "experience",
-        "origin"
+        "active"
       ],
       "sampleNote": "两出河西，破浑邪休屠，受降数万",
       "sampleYear": -121
@@ -305,10 +305,15 @@
           "han"
         ],
         "gender": "male",
+        "activePlaces": [
+          "kunyang",
+          "hexi"
+        ],
         "lane": ""
       },
       "roles": [
-        "experience"
+        "experience",
+        "active"
       ],
       "sampleNote": "推行河西五郡大将军事",
       "sampleYear": 25
@@ -456,10 +461,8 @@
         "lane": ""
       },
       "roles": [
-        "origin"
-      ],
-      "sampleNote": "旧新唐书本传不载生年；据新唐书本传卒时年六十一、从上元元年（760）卒逆推得700",
-      "sampleYear": 700
+        "active"
+      ]
     },
     {
       "person": {
@@ -503,10 +506,8 @@
         "lane": ""
       },
       "roles": [
-        "origin"
-      ],
-      "sampleNote": "《旧唐书·高适传》未载生年，后世考证约为长安四年（704）。",
-      "sampleYear": 704
+        "active"
+      ]
     },
     {
       "person": {
@@ -544,10 +545,8 @@
         "lane": ""
       },
       "roles": [
-        "origin"
-      ],
-      "sampleNote": "旧唐书、新唐书载其卒时年五十五，由卒年建中二年十月（781）倒推为727，原典不载生年",
-      "sampleYear": 727
+        "active"
+      ]
     },
     {
       "person": {
@@ -576,6 +575,10 @@
           "tang"
         ],
         "gender": "male",
+        "birthPlaceId": "dunhuang",
+        "activePlaces": [
+          "changan"
+        ],
         "lane": ""
       },
       "roles": [
@@ -624,7 +627,7 @@
       "roles": [
         "event",
         "experience",
-        "origin"
+        "active"
       ],
       "sampleNote": "自将伐夏，崩于萨里川",
       "sampleYear": 1226

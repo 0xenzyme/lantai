@@ -15,6 +15,8 @@ birthNote: 生年不详
 death: -7
 deathAccuracy: exact
 deathNote: 《汉书·翟方进传》：绥和二年春荧惑守心，成帝赐册责让，「方进即日自杀」。
+activePlaces:
+  - changan
 title: 通明相，持法刻深，荧惑守心赐册自杀
 tags:
   - 西汉

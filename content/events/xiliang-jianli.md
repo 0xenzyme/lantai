@@ -16,6 +16,8 @@ polity:
 people:
   - xiao-cha
 result: 后梁立国江陵三十三年，为南北朝末期缓冲政权
+causes:
+  - jiangling-zhixian
 aliases:
   - 后梁建立
   - 萧詧称帝

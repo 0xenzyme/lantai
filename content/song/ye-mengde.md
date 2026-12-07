@@ -7,13 +7,24 @@ gender: male
 polity:
   - song
 birthAccuracy: unknown
+birthPlaceId: suzhou
 death: 1148
 deathAccuracy: exact
+activePlaces:
+  - nanjing
 title: 建康留守叶少蕴
 sources:
   - work: 宋史
     part: 文苑七
     kind: classic
+works:
+  - id: shi-lin-bi-shu-lu
+    title: 石林避暑录
+    kind: book
+    sources:
+      - work: 宋史
+        part: 卷二百零六·艺文五
+        kind: classic
 ---
 
 叶梦得字少蕴，苏州吴县人，勤学早成，熟悉前代典故。绍圣四年登进士第，调任丹徒尉。徽宗朝，他先任婺州教授，后召入编修礼仪与武选事务。蔡京荐他召对时，他进言帝王治理应先正其心，并以国势、法度、人才和民情为政务根本；蔡京重新推行已经废止的法令时，他指出不能只以大臣进退代替皇帝判断，徽宗称许后，遂除起居郎。

@@ -15,6 +15,8 @@ birthNote: 生年不详
 death: -88
 deathAccuracy: approx
 deathNote: 征和三年（前 90）兵败降匈奴，《汉书·匈奴传》称「贰师在匈奴岁余，卫律害其宠……遂屠贰师以祠」，推算约卒于前 88 年。
+activePlaces:
+  - dunhuang
 title: 贰师将军，伐大宛取善马，降匈奴
 tags:
   - 武帝

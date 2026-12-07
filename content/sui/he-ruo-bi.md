@@ -15,6 +15,9 @@ birthNote: 本传不书生年，据大业三年（607）坐诛、时年六十四
 death: 607
 deathAccuracy: exact
 deathNote: 大业三年从驾北巡至榆林，私议得失为人所奏坐诛，本传书时年六十四
+activePlaces:
+  - yangzhou
+  - zhenjiang
 title: 上柱国、宋国公，广陵渡江破陈，以口祸见杀
 tags:
   - 隋

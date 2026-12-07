@@ -15,6 +15,8 @@ birthAccuracy: approx
 birthNote: 天保十年崩，年三十一，上推生年。
 death: 559
 deathAccuracy: exact
+activePlaces:
+  - taiyuan
 title: 北齐文宣帝，受魏禅
 tags:
   - 南北朝

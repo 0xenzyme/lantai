@@ -36,6 +36,14 @@ works:
       - work: 旧唐书
         part: 卷171·列传第一百二十一
         kind: classic
+  - id: qianjin-yifang
+    title: 千金翼方
+    kind: book
+    note: 《新唐书·艺文志》在孙思邈名下另列《千金翼方》三十卷，与《千金方》分录。
+    sources:
+      - work: 新唐书
+        part: 卷59·艺文三
+        kind: classic
 experiences:
   - id: zhenguan-zhaobu
     label: 贞观初召见辞官

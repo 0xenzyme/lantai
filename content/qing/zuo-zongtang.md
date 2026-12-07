@@ -25,6 +25,21 @@ sources:
   - work: 清史稿
     part: 左宗棠传
     kind: classic
+works:
+  - id: zuo-wenxiang-zoushu-chubian
+    title: 左文襄奏疏初编
+    kind: book
+    sources:
+      - work: 清史稿
+        part: 卷146·艺文二
+        kind: classic
+  - id: bingfa-rumen
+    title: 兵法入门
+    kind: book
+    sources:
+      - work: 清史稿
+        part: 卷147·艺文三
+        kind: classic
 ---
 
 左宗棠，字季高，湖南湘阴人。道光十二年中举，三次赴礼部会试不第，遂暂绝仕进，专心研习舆地、兵法。咸丰初，张亮基巡抚湖南时礼聘他出仕，他未应；经胡林翼敦劝才出山，因守长沙有功，由知县擢同知直隶州。张亮基离湘后，他又归隐梓木洞；骆秉章到湖南，复以计请他入幕，倚为左右手。本传记胡林翼极称其才，也记他因自负与名望而引来忌议。

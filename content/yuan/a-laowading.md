@@ -10,6 +10,9 @@ birthAccuracy: unknown
 death: 1312
 deathAccuracy: approx
 deathNote: 皇庆元年卒紧接子富谋只袭职，主语两可，不作确卒年。另有大德四年告老。取1312为约年。依据《元史·方技·阿老瓦丁》
+activePlaces:
+  - changsha
+  - guilin
 title: 回回砲匠，造砲破宋
 tags:
   - 元

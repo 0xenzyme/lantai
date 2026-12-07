@@ -22,6 +22,8 @@ people:
   - wang-anshi
   - zhao-xu
 result: 宋设熙河路，取得熙、河、洮、岷、叠、宕等州。
+causes:
+  - xining-bianfa
 aliases:
   - 王韶开熙河
   - 取熙河

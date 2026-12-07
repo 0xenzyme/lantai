@@ -13,9 +13,12 @@ primary: strategist
 birth: 1335
 birthAccuracy: approx
 birthNote: 本传不书生年，仅记永乐十六年三月入觐，病甚，寻卒，时年八十有四。以卒年永乐十六年（1418）按虚岁上推，生年约为公元1335年，非原典明载纪年，故由 exact 降为 approx。
+birthPlaceId: suzhou
 death: 1418
 deathAccuracy: exact
 deathNote: 本传明载永乐十六年三月入觐，病甚，仍居庆寿寺，寻卒；永乐十六年即公元1418年，帝震悼，以僧礼葬。
+activePlaces:
+  - beijing
 title: 道衍和尚，靖难首谋
 tags:
   - 明

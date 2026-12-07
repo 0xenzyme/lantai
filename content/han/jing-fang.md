@@ -30,6 +30,15 @@ sources:
   - work: 汉书
     part: 卷009·元帝纪
     kind: classic
+works:
+  - id: jingfang-zhouyi-zhangju
+    title: 周易章句
+    kind: book
+    note: 《隋书·经籍志》在《易》类著录《周易》十卷，注明章句出自汉魏郡太守京房。
+    sources:
+      - work: 隋书
+        part: 卷32·经籍志·易
+        kind: classic
 experiences:
   - id: shi-jiaoyanshou
     label: 治《易》事焦延寿，长于灾变

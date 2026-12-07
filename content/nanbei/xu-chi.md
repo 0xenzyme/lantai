@@ -12,6 +12,8 @@ birthNote: 生年无史料直书，由卒年与享年虚岁上推。卒年本身
 death: 551
 deathAccuracy: approx
 deathNote: 简文帝被幽闭在大宝二年（551）。传书幽闭之后感气疾而卒，无月日，作活动下限，非精确卒年。据「太宗後被幽閉，摛不獲朝謁，因感氣疾而卒，年七十八」raw/南朝/梁書/卷30.md:54
+activePlaces:
+  - xiangyang
 title: 宫体诗风开创者，太子左卫率
 sources:
   - work: 梁书

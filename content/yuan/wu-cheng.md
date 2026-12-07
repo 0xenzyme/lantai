@@ -21,6 +21,21 @@ sources:
   - work: 元史
     part: 吴澄传
     kind: classic
+works:
+  - id: xiao-jing-zhang-ju
+    title: 孝经章句
+    kind: book
+    sources:
+      - work: 元史
+        part: 卷一百七十一·吴澄传
+        kind: classic
+  - id: yi-zuan-yan-wai-yi
+    title: 易纂言外翼
+    kind: book
+    sources:
+      - work: 清史稿
+        part: 卷一百四十五·艺文一
+        kind: classic
 experiences:
   - id: wu-cheng-guozi
     label: 任国子监丞讲学

@@ -14,6 +14,8 @@ birthNote: 本传与孝献帝纪皆不载生年与寿数，初平元年（190）
 death: 214
 deathAccuracy: exact
 deathNote: 伏后传：「至十九年，事乃露泄……遂将后下暴室，以幽崩」，承上「十四年卒」之文，是建安十九年，孝献帝纪系于十一月丁卯。后自董承死后始与父完密谋，至十九年事泄幽死，非衣带诏当年。
+activePlaces:
+  - changan
 title: 献帝皇后，与父伏完密谋抗曹
 tags:
   - 东汉

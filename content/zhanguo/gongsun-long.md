@@ -47,6 +47,14 @@ works:
       - work: 漢書
         part: 藝文志
         kind: classic
+  - id: jianbai-lun
+    title: 坚白论
+    kind: prose
+    note: 《荀子·修身》注文引此篇的问答：一块石头的坚、白与石，究竟能算三者还是两者？
+    sources:
+      - work: 荀子
+        part: 修身篇·坚白同异注文
+        kind: classic
 experiences:
   - id: gslong-guest
     label: 任平原君客，辩坚白

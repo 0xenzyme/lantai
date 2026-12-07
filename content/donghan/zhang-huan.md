@@ -16,6 +16,8 @@ birthNote: 本传云「光和四年卒，年七十八」，光和四年即公元
 death: 181
 deathAccuracy: exact
 deathNote: 后汉书本传：「光和四年卒，年七十八。」
+activePlaces:
+  - wuwei
 title: 恩信服羌胡，凉州三明之一
 tags:
   - 东汉

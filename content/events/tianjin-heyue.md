@@ -9,6 +9,8 @@ importance: 3
 year: 1858
 yearAccuracy: exact
 yearNote: 咸丰八年，英使提出五十六条，其后定和约五十六款。
+placeIds:
+  - tianjin
 polity:
   - qing
   - yingjili
@@ -17,6 +19,8 @@ people:
 result: 定和约五十六款
 causes:
   - yapian-zhanzheng-xianfeng
+consequences:
+  - beijing-heyue
 aliases:
   - 天津条约
 sources:

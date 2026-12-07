@@ -14,6 +14,8 @@ primary: vassal
 birthAccuracy: unknown
 death: -177
 deathAccuracy: exact
+activePlaces:
+  - changan
 title: 齐悼惠王子，以功封济北王
 tags:
   - 西汉

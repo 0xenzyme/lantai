@@ -19,6 +19,8 @@ people:
   - lao-ai
   - ying-zheng
   - changping-jun
+consequences:
+  - lvbuwei-baxiang
 aliases:
   - 蕲年宫之变
   - 长信侯毐作乱

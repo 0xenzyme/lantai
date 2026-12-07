@@ -9,6 +9,8 @@ catalogs:
 importance: 2
 year: 1042
 yearAccuracy: exact
+placeIds:
+  - kaifeng
 polity:
   - liao
   - song

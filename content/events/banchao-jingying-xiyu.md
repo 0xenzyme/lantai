@@ -20,6 +20,8 @@ people:
   - ban-chao
   - dou-gu
 result: 汉廷复置西域都护，班超驻龟兹，长史徐干屯疏勒。
+consequences:
+  - ganying-shi-daqin
 sources:
   - work: 后汉书
     part: 卷47·班超传

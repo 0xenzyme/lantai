@@ -9,6 +9,8 @@ polity:
 birthAccuracy: unknown
 death: 1867
 deathAccuracy: exact
+activePlaces:
+  - changsha
 title: 四川总督，擒石达开
 sources:
   - work: 清史稿

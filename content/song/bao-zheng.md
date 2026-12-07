@@ -37,6 +37,14 @@ sources:
   - work: 东都事略
     part: 卷七十三·包拯传
     kind: classic
+works:
+  - id: bao-zheng-zou-yi
+    title: 包拯奏议
+    kind: book
+    sources:
+      - work: 宋史
+        part: 卷二百零八·艺文七
+        kind: classic
 experiences:
   - id: ciyin-shiqin
     label: 天圣五年进士甲科及第，辞官侍奉双亲十余年不出仕

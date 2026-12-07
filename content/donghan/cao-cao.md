@@ -50,6 +50,22 @@ works:
       - work: 三国志
         part: 魏书·武帝纪
         kind: classic
+  - id: duange-xing
+    title: 短歌行
+    kind: poetry
+    note: 《宋书·乐志》录“对酒当歌”一篇，分六解，从感叹朝露写到以周公吐哺自期。
+    sources:
+      - work: 宋书
+        part: 卷21·乐志·短歌行
+        kind: classic
+  - id: buchu-xiamen-xing
+    title: 步出夏门行
+    kind: poetry
+    note: 《宋书·乐志》题为武帝词；歌中临碣石望海，以日月星汉的出没写海之广。
+    sources:
+      - work: 宋书
+        part: 卷21·乐志·步出夏门行
+        kind: classic
 experiences:
   - id: caocao-feng-tianzi
     label: 曹操奉天子迁都许

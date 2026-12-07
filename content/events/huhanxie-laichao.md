@@ -11,6 +11,8 @@ yearAccuracy: exact
 yearNote: 甘露三年（前 51 年）春正月，本纪纪年直接可查。
 place: 甘泉宫
 placeNow: 今陕西淳化
+placeIds:
+  - changan
 polity:
   - han
 people:

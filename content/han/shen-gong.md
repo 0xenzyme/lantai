@@ -15,6 +15,8 @@ birthNote: 生年不详。高祖过鲁时以弟子从师入见，时已从浮丘
 death: -140
 deathAccuracy: approx
 deathNote: 卒年不详。《史记·儒林列传》：「申公亦疾免以归，数年卒。」武帝初迎申公在建元元年（前 140），此为被征之年，非卒年。
+activePlaces:
+  - changan
 title: 鲁诗初祖，为楚王戊傅
 tags:
   - 西汉

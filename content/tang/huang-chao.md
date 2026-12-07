@@ -12,6 +12,9 @@ primary: rebel
 birthAccuracy: unknown
 death: 884
 deathAccuracy: exact
+activePlaces:
+  - guangzhou
+  - changan
 title: 大齐皇帝，流动作战，入长安而败
 tags:
   - 唐

@@ -16,6 +16,8 @@ birthNote: 光熙元年（306）赐死，年二十八，虚岁上推生年。
 death: 306
 deathAccuracy: exact
 deathNote: 传卒句无年号，通鉴卷八十六系光熙元年十月，范阳王虓薨后刘舆称诏夜赐颖死。
+activePlaces:
+  - yecheng
 title: 成都王颖，邺中之望而终自缢
 tags:
   - 晋

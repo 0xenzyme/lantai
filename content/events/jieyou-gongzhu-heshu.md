@@ -15,6 +15,8 @@ polity:
 people:
   - jieyou-gongzhu
 result: 汉与乌孙在细君死后续结婚盟，后来两国合兵对抗匈奴。
+causes:
+  - xijun-gongzhu-heshu
 sources:
   - work: 汉书
     part: 卷096下·西域传下·乌孙国

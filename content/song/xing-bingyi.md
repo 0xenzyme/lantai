@@ -9,6 +9,7 @@ polity:
 birth: 1106
 birthAccuracy: approx
 birthNote: 生年無明載；《宋史·卷243》作「紹興九年，后崩于五國城，年三十四」（raw/宋/宋史/卷243.md:147），據此上推約生於 1106 年，非明記。
+birthPlaceId: kaifeng
 death: 1139
 deathAccuracy: exact
 deathNote: 《宋史》本传明载绍兴九年（1139）崩于五国城，年三十四（raw/宋/宋史/卷243.md:147）。

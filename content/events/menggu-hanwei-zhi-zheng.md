@@ -20,6 +20,8 @@ people:
   - hu-bi-lie
   - a-li-bu-ge
 result: 阿里不哥降，忽必烈独为蒙古共主，大蒙古国一统之局解
+causes:
+  - diaoyucheng-zhizhan
 tags:
   - civil-war
   - succession

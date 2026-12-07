@@ -12,6 +12,9 @@ primary: official
 birthAccuracy: unknown
 death: 799
 deathAccuracy: exact
+activePlaces:
+  - luoyang
+  - kaifeng
 title: 德宗宰相，单骑赴汴
 tags:
   - 唐

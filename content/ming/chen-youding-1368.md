@@ -10,6 +10,8 @@ birthAccuracy: unknown
 death: 1368
 deathAccuracy: approx
 deathNote: 《明史》卷131称洪武元年（1368）擒友定，卷124仅记其械送京师后与子同被杀，未载处死年，故以被擒年作卒年近似值。
+activePlaces:
+  - fuzhou
 title: 元末据闽的殉节之臣
 sources:
   - work: 明史

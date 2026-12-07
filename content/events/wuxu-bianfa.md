@@ -23,6 +23,7 @@ people:
 result: 诏定国是，复垂帘训政
 causes:
   - maguan-heyue
+  - guafen-kuangchao
 aliases:
   - 百日维新
 sources:

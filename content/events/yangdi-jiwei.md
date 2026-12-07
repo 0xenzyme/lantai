@@ -15,6 +15,9 @@ people:
   - yang-guang
   - yang-jian
 result: 杨广即位，次年改元大业，隋由开皇之治转入大业之役
+consequences:
+  - dayunhe-kaozhuo
+  - yingjian-dongdu
 aliases:
   - 杨广即位
   - 仁寿四年即位

@@ -15,6 +15,8 @@ birthNote: 旧唐书本传只记永淳二年十月卒、年八十二，新唐书
 death: 683
 deathAccuracy: exact
 deathNote: 旧传云永淳二年十月卒于家。新唐书本纪书此年十二月丁巳改元。通鉴以弘道元年纪此年，明书公元六八三年。十月在改元之前，仍称永淳二年。
+activePlaces:
+  - shouchun
 title: 仪凤元年同三品，永淳二年卒
 tags:
   - 唐

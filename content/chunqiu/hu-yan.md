@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -630
 deathAccuracy: approx
 deathNote: 卒年不详。前630年为有明确纪年的本人活动下限（非寿数）：《左传》僖公三十年记秦军解郑围后，狐偃请击秦军。旧取前628年晋文公卒年不能证明狐偃仍在世。《史记》晋襄公六年卒者作「咎季子犯」，《左传》同年作臼季，杜注指胥臣，不能据此定狐偃卒年。
+activePlaces:
+  - chengpu
 title: 晋文公之舅，流亡归国与城濮战事的谋臣
 tags:
   - 晋国

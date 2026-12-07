@@ -14,6 +14,8 @@ birthNote: 生年不详，本传不载其寿数
 death: -90
 deathAccuracy: exact
 deathNote: 征和三年（前90）要斩东市：本传叙事系于「其明年」即征和三年，《资治通鉴·卷二十二》明系六月，death 为 -90、deathAccuracy 为 exact。
+activePlaces:
+  - changan
 title: 武帝末左丞相，腰斩东市
 tags:
   - 西汉

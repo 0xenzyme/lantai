@@ -11,6 +11,7 @@ categories:
 primary: monarch
 birth: 483
 birthAccuracy: exact
+birthPlaceId: datong
 death: 515
 deathAccuracy: exact
 title: 北魏宣武帝，孝文第二子

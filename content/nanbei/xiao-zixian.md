@@ -11,6 +11,8 @@ birthAccuracy: approx
 birthNote: 生年无史料直书，由卒年与享年虚岁上推。据「至郡未幾，卒，時年四十九」raw/南朝/梁書/卷35.md:46
 death: 537
 deathAccuracy: exact
+activePlaces:
+  - nanjing
 title: 南齐史家，撰《齐书》六十卷
 sources:
   - work: 梁书

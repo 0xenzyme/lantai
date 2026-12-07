@@ -15,6 +15,9 @@ birthAccuracy: approx
 birthNote: 顺治六年薨，年三十六，上推生年。
 death: 1649
 deathAccuracy: exact
+activePlaces:
+  - yangzhou
+  - nanjing
 title: 豫亲王，定江南
 tags:
   - 清

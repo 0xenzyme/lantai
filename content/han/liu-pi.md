@@ -16,6 +16,9 @@ birthAccuracy: approx
 birthNote: 七国之乱起兵时自称「寡人年六十二」（前 154），据此上推约生于前 216 年，为约数。
 death: -154
 deathAccuracy: exact
+activePlaces:
+  - yangzhou
+  - zhenjiang
 title: 吴王，七国之乱主谋
 tags:
   - 西汉

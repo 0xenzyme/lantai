@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: 739
 deathAccuracy: approx
 deathNote: 本传系开元二十七年贬括州后「到官无几，疽发背而卒」，无 explicit 纪年，据前后系年作约数。 — raw/唐/舊唐書/卷103.md:49
+activePlaces:
+  - beijing
 title: 玄宗名将，节度河北
 sources:
   - work: 旧唐书

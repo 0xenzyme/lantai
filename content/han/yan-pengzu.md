@@ -43,6 +43,15 @@ sources:
   - work: 资治通鉴
     part: 卷029
     kind: classic
+works:
+  - id: yanshi-gongyang-zhuan
+    title: 春秋公羊传
+    kind: book
+    note: 《隋书·经籍志》著录严彭祖所撰十二卷本，并记他从眭孟受《公羊》，后有严氏之学。
+    sources:
+      - work: 隋书
+        part: 卷32·经籍志·春秋
+        kind: classic
 experiences:
   - id: cong-sui-meng-shou-gongyang
     label: 从眭孟受《公羊春秋》

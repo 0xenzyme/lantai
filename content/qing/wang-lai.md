@@ -8,6 +8,7 @@ polity:
   - qing
 birth: 1768
 birthAccuracy: exact
+birthPlaceId: huizhou
 death: 1813
 deathAccuracy: exact
 title: 清中叶算学家

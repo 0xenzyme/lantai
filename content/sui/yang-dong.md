@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: 619
 deathAccuracy: exact
 deathNote: 江都之变后东都拥立为皇泰主，实际称帝。隋书传文无卒年；资治通鉴卷一百八十七（唐纪三，武德二年）系王世充篡位后遣人鸩杀：「饮药，不能绝，以帛缢杀之」，谥曰恭皇帝。卷内系于五月之后、六月庚子之前，年为619。
+activePlaces:
+  - luoyang
 title: 皇泰主，为世充所鸩
 tags:
   - 隋

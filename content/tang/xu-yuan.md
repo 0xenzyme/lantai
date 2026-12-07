@@ -12,6 +12,8 @@ primary: general
 birthAccuracy: unknown
 death: 757
 deathAccuracy: exact
+activePlaces:
+  - shangqiu
 title: 睢阳太守，与张巡并力婴城，保障江淮
 tags:
   - 唐

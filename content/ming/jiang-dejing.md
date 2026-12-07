@@ -7,6 +7,7 @@ gender: male
 polity:
   - ming
 birthAccuracy: unknown
+birthPlaceId: quanzhou
 death: 1646
 deathAccuracy: approx
 deathNote: 本传作「蔣德璟，字申葆，晉江人……天啟二年進士」`raw/明/明史/卷251.md:134`；唐王立于福州召之，卒于隆武二年（1646）前后，此系可见下限，非寿数。

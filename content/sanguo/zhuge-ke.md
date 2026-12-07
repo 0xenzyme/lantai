@@ -17,6 +17,9 @@ birthNote: 《吴录》记恪死时年五十一。卒年取吴建兴二年，即
 death: 253
 deathAccuracy: exact
 deathNote: 吴主传记建兴二年冬十月，孙峻伏兵杀恪于殿堂。通鉴系于嘉平五年冬十月，标公元二五三年。
+activePlaces:
+  - jiujiang
+  - wuchang
 title: 太傅，东兴破魏，新城败还，为孙峻所诛
 tags:
   - 三国

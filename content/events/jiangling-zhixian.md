@@ -12,6 +12,8 @@ year: 554
 yearAccuracy: exact
 place: 江陵
 placeNow: 今湖北荆州
+placeIds:
+  - jiangling
 belligerents:
   - bei
   - nan
@@ -23,6 +25,11 @@ people:
   - yu-jin-sijing
   - xiao-cha
 result: 江陵城陷，梁元帝被杀，江南图籍焚毁，西魏立萧詧为梁主
+causes:
+  - houjing-zhi-luan
+consequences:
+  - xiliang-jianli
+  - wang-sengbian-zhibian
 aliases:
   - 西魏破江陵
   - 江陵焚书

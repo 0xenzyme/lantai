@@ -10,6 +10,8 @@ birthAccuracy: unknown
 death: 421
 deathAccuracy: disputed
 deathNote: 通鉴系永初二年（421）恂自杀（raw/通代/資治通鑑/卷119.md:101）；《晋书》卷八七记事互异，卒年两说未定。
+activePlaces:
+  - dunhuang
 title: 西凉末主，殉于敦煌
 sources:
   - work: 资治通鉴

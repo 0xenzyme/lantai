@@ -16,6 +16,9 @@ birthNote: 《宋史》记开宝六年（973）卒，年三十一，按虚岁推
 death: 973
 deathAccuracy: disputed
 deathNote: 《宋史》卷483、《十国春秋》卷101作开宝六年（973）卒；另有开宝九年（976）说，待考。
+activePlaces:
+  - jiangling
+  - xuzhou
 title: 荆南末主，纳土归宋
 tags:
   - 五代

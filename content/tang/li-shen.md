@@ -27,6 +27,15 @@ sources:
   - work: 新唐书
     part: 卷181·列传第一百八 李绅
     kind: classic
+works:
+  - id: zhuixi-you-shi
+    title: 追昔游诗
+    kind: poetry
+    note: 《新唐书·艺文志》在诗集之中著录李绅此作，共三卷。
+    sources:
+      - work: 新唐书
+        part: 卷60·艺文四
+        kind: classic
 experiences:
   - id: li-shen-sanjun-hanlin
     label: 穆宗朝翰林号三俊

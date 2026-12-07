@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: 216
 deathAccuracy: exact
 deathNote: 本传不系年，只记琰之赐死在「太祖为魏王」之后；武帝纪建安二十一年（216）夏五月进公爵为魏王，今通行年表皆系琰之死于该年。裴注引《魏略》作琰收付狱、髡刑输徒后自杀，与本传「赐琰死」记法不同，年份无异说。
+activePlaces:
+  - yecheng
 title: 曹魏尚书、中尉，答书被诬赐死
 tags:
   - 三国

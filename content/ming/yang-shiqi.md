@@ -29,6 +29,14 @@ sources:
   - work: 明史
     part: 卷109·宰辅年表
     kind: classic
+works:
+  - id: sanchao-shengyu-lu
+    title: 三朝圣谕录
+    kind: book
+    sources:
+      - work: 明史
+        part: 卷97·艺文二
+        kind: classic
 experiences:
   - id: jianwen-ru-hanlin
     label: 建文初召入翰林修《太祖实录》

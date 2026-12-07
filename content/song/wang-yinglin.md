@@ -10,11 +10,28 @@ birthAccuracy: unknown
 death: 1241
 deathAccuracy: approx
 deathNote: 此年为可见活动年（任官年），非卒年、非寿数。淳祐元年举进士（raw/宋/宋史/卷438.md:113）。本传「后二十年卒」所距之召命无年号，不推卒年。
+activePlaces:
+  - huizhou
 title: 著困学纪闻，识拔文天祥
 sources:
   - work: 宋史
     part: 儒林八
     kind: classic
+works:
+  - id: kun-xue-ji-wen
+    title: 困学纪闻
+    kind: book
+    sources:
+      - work: 宋史
+        part: 卷四百三十八·王应麟传
+        kind: classic
+  - id: yu-hai
+    title: 玉海
+    kind: book
+    sources:
+      - work: 宋史
+        part: 卷四百三十八·王应麟传
+        kind: classic
 ---
 
 王应麟字伯厚，庆元府人，九岁通《六经》，淳祐元年中进士，曾从王埜受学。他任西安主簿时，百姓因其年轻而拖延输赋，他依法整饬后事务很快办妥；县学诸生将作乱，县令仓皇无策，他以礼劝谕，使众人服从。后来调任扬州教授。登第后，他认为只做举子文章而不熟悉制度典故不足以成为通儒，便借馆阁藏书苦读，立志以博学宏辞科自见，宝祐四年中该科。

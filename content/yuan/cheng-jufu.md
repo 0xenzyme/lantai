@@ -21,6 +21,15 @@ sources:
   - work: 元史
     part: 卷172·列传第五十九 程钜夫
     kind: classic
+works:
+  - id: cheng-zong-shi-lu
+    title: 成宗实录
+    kind: book
+    note: 程钜夫参与修纂元成宗一朝实录。
+    sources:
+      - work: 元史
+        part: 卷一百七十二·程钜夫传
+        kind: classic
 experiences:
   - id: cheng-qiushi-jiangnan
     label: 奉诏求贤江南

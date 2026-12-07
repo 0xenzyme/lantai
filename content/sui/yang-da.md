@@ -15,6 +15,8 @@ birthNote: 卒于师时年六十二，自卒年逆推；卒年系辽东之役，
 death: 612
 deathAccuracy: exact
 deathNote: 大业八年辽东之役，领右武卫将军，进位左光禄大夫，卒于师，时年六十二（隋书·观德王雄传附弟达）；资治通鉴卷一百八十一系其薨于大业八年五月壬午，故卒年作 exact。
+activePlaces:
+  - luoyang
 title: 纳言，营建东都副监，卒于辽东之役
 tags:
   - 隋

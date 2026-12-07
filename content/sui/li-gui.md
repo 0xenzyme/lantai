@@ -10,6 +10,7 @@ categories:
   - warlord
 primary: warlord
 birthAccuracy: unknown
+birthPlaceId: wuwei
 death: 619
 deathAccuracy: exact
 title: 河西大凉王，隋末割据河右三载而灭

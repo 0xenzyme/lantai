@@ -12,6 +12,7 @@ categories:
 primary: classics
 birthAccuracy: unknown
 birthNote: 生年不详
+birthPlaceId: luoyang
 death: -140
 deathAccuracy: approx
 deathNote: 卒年不详。《汉书·儒林传》只载其为田何弟子、丁宽从之受古义；丁宽景帝时为梁将，其从学当在文帝时，取建元元年（前 140）为约，非寿数。

@@ -7,6 +7,7 @@ gender: male
 polity:
   - ming
 birthAccuracy: unknown
+birthPlaceId: shaoxing
 death: 1526
 deathAccuracy: approx
 deathNote: 本传作「嘉靖五年舉進士」`raw/明/明史/卷283.md:89`；嘉靖五年为1526。生卒不系年。此为活动年，非寿数。

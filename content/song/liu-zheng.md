@@ -11,8 +11,11 @@ categories:
 primary: chancellor
 birth: 1129
 birthAccuracy: exact
+birthPlaceId: quanzhou
 death: 1206
 deathAccuracy: exact
+activePlaces:
+  - chengdu
 title: 历相光宁持重维纲绍熙定策去位相争开禧忠宣
 tags:
   - 宋

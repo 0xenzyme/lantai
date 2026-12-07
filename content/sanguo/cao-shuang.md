@@ -14,6 +14,8 @@ birthAccuracy: unknown
 death: 249
 deathAccuracy: exact
 deathNote: 齐王纪嘉平元年正月奏免曹爽，称其与谋不轨；丁谧等皆与爽通奸谋，夷三族，语在爽传。通奸谋指参与谋逆。爽传书收爽等皆伏诛，夷三族。通鉴书与张当俱夷三族。晋书书收爽兄弟及其党与诛之。年份从嘉平元年题年。
+activePlaces:
+  - changan
 title: 大将军录尚书事，高平陵之变被诛
 tags:
   - 三国

@@ -13,9 +13,12 @@ primary: chancellor
 birth: 978
 birthAccuracy: approx
 birthNote: 据《宋史·杜衍传》嘉祐二年二月卒「年八十」逆推，生于太平兴国三年。
+birthPlaceId: shaoxing
 death: 1057
 deathAccuracy: exact
 deathNote: 《宋史·仁宗本纪四》嘉祐二年（1057）二月壬戌：「太子太师致仕杜衍薨。」
+activePlaces:
+  - shangqiu
 title: 庆历贤相，清介绝俗，谥曰正献
 tags:
   - 北宋

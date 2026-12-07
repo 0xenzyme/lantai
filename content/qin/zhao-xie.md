@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -204
 deathAccuracy: approx
 deathNote: 张耳陈馀列传汉三年：「遣张耳与韩信击破赵井陉，斩陈馀泜水上，追杀赵王歇襄国」；淮阴侯列传作「禽赵王歇」，高祖本纪作「斩陈馀、赵王歇」，汉书高帝纪作「获赵王歇」。资治通鉴系于高帝三年冬十月，折前 204 年。汉初以十月为岁首，年界有一年之差，此数是事件年折算，非原典所记卒年，非寿数。
+activePlaces:
+  - julu
 title: 赵王，襄国被杀
 aliases:
   - 赵王歇

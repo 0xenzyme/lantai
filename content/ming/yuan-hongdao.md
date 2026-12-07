@@ -15,6 +15,14 @@ sources:
   - work: 明史
     part: 卷288·袁宏道传
     kind: classic
+works:
+  - id: yuan-hongdao-shiwenji
+    title: 袁宏道诗文集
+    kind: book
+    sources:
+      - work: 明史
+        part: 卷99·艺文四
+        kind: classic
 ---
 
 袁宏道，字中郎，公安人，与兄宗道、弟中道同有才名，时称“三袁”。十六岁成为诸生，便在城南结社并担任社长，早年写诗与古文，声名传于乡里。万历二十年登进士第后，他归家闭门读书，诗文以妙悟为主；任吴县知县时听讼判断敏捷，公堂事务很少，还常与士大夫谈论诗文，以风雅自许。

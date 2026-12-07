@@ -10,6 +10,10 @@ birthAccuracy: unknown
 death: 1850
 deathAccuracy: approx
 deathNote: 生卒不详。清史稿卷482作道光三十年（1850）进士，改庶吉士；卒年无载，今以该年为活动下限系年，非寿数。raw/清/清史稿/卷482.md:377
+activePlaces:
+  - suzhou
+  - hangzhou
+  - shanghai
 title: 晚清经学家，曲园先生
 sources:
   - work: 清史稿

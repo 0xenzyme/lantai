@@ -34,6 +34,15 @@ sources:
   - work: 后汉书
     part: 卷79上·儒林列传
     kind: classic
+works:
+  - id: fei-shi-yilin
+    title: 易林
+    kind: book
+    note: 《隋书·经籍志》所录费直本为二卷，与同目下署焦赣的十六卷本分列。
+    sources:
+      - work: 隋书
+        part: 卷34·经籍志·五行
+        kind: classic
 experiences:
   - id: zhi-yi-weilang
     label: 治《易》为郎，官至单父令

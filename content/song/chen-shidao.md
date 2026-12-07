@@ -12,6 +12,7 @@ primary: poetry
 birth: 1053
 birthAccuracy: approx
 birthNote: 本传不载生年纪年，仅云「卒，年四十九」；据旧稿所系卒年崇宁元年（1102）与本传享年四十九逆推，得约1053年，故标 approx。
+birthPlaceId: xuzhou
 death: 1102
 deathAccuracy: approx
 deathNote: 本传叙「久之，召为秘书省正字，卒，年四十九」，不系卒年；卒于崇宁元年（1102）为旧稿所记，本库原典未见系年，年份保留旧稿，降为 approx。

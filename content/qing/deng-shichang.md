@@ -11,6 +11,7 @@ categories:
 primary: general
 birth: 1849
 birthAccuracy: exact
+birthPlaceId: guangzhou
 death: 1894
 deathAccuracy: exact
 title: 黄海英烈

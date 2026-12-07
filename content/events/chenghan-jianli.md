@@ -17,6 +17,8 @@ people:
   - li-xiong
   - li-te
 result: 流民李氏据蜀称成都王，益州脱离西晋，成汉四十余年之业自此始
+causes:
+  - li-te-liumin-qiyi
 tags:
   - state-founding
   - 十六国

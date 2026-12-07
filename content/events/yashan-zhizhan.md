@@ -26,6 +26,8 @@ people:
   - wen-tianxiang
 result: 宋末帝赴海，残余朝廷灭亡
 parent: mengsong-zhanzheng
+causes:
+  - linan-xiangbiao
 aliases:
   - 崖山之战
 sources:

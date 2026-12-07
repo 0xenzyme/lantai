@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: 1398
 deathAccuracy: exact
 deathNote: 《明史》卷116晋王传：洪武三十一年三月薨；卷100诸王世表一同。
+activePlaces:
+  - taiyuan
 title: 太祖嫡三子，晋恭王
 tags:
   - 明

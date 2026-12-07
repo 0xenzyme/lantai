@@ -21,6 +21,8 @@ people:
   - xun-xi
   - jin-huigong
   - ji-chonger
+consequences:
+  - jin-wengong-qinwang
 aliases:
   - 骊姬谮申生
   - 申生缢于新城

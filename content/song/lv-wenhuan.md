@@ -10,6 +10,8 @@ birthAccuracy: unknown
 death: 1274
 deathAccuracy: approx
 deathNote: 卒年未載。《宋史·卷450》记咸淳十年（1274）吕文焕至新城攻城（raw/宋/宋史/卷450.md:40），故以1274为在世活动下限，非卒年或寿数。
+activePlaces:
+  - xiangyang
 title: 以襄阳降元，宋失上游
 sources:
   - work: 宋史

@@ -31,6 +31,18 @@ sources:
   - work: 汉书
     part: 卷088·儒林传
     kind: classic
+works:
+  - id: jiaoshi-yilin
+    title: 易林
+    kind: book
+    note: 《隋书·经籍志》署焦赣，著录十六卷，又记梁有三十二卷本。《汉书》京房本传记焦延寿字赣。
+    sources:
+      - work: 隋书
+        part: 卷34·经籍志·五行
+        kind: classic
+      - work: 汉书
+        part: 卷75·京房传
+        kind: classic
 experiences:
   - id: shi-liangwang
     label: 以好学得幸梁王，王供其资用令极意学

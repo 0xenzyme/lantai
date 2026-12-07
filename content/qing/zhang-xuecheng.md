@@ -7,12 +7,28 @@ gender: male
 polity:
   - qing
 birthAccuracy: unknown
+birthPlaceId: shaoxing
 deathAccuracy: unknown
 title: 文史通义作者
 sources:
   - work: 清史稿
     part: 卷485·文苑传二·章学诚
     kind: classic
+works:
+  - id: wenshi-tongyi
+    title: 文史通义
+    kind: book
+    sources:
+      - work: 清史稿
+        part: 卷146·艺文二
+        kind: classic
+  - id: jiaochou-tongyi
+    title: 校雠通义
+    kind: book
+    sources:
+      - work: 清史稿
+        part: 卷146·艺文二
+        kind: classic
 ---
 
 章学诚，字实斋，会稽人。乾隆四十三年进士，官国子监典籍。自少读书，不甘只做章句之学；从山阴、童钰游，习闻蕺山、南雷之说。他熟悉明季朝政始末，所论往往超出正史记述范围，秀水称他有“良史才”，可见其史学声誉已为同时人所注意。这一史学声誉，与他后来追原官礼制度、辨析古今学术的研究方向相互照应。

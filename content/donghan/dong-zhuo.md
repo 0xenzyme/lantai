@@ -15,6 +15,9 @@ birthNote: 后汉书本传与资治通鉴皆不载董卓生年与寿数，birth 
 death: 192
 deathAccuracy: exact
 deathNote: 后汉书董卓列传系卓死于初平三年四月，献帝纪作夏四月辛巳，资治通鉴卷60作夏四月丁巳，纪年无异说，仅日干支记载不同；卒年作 192，标 exact。
+activePlaces:
+  - luoyang
+  - changan
 title: 相国，废立天子，焚洛阳
 tags:
   - 东汉

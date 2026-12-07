@@ -51,6 +51,14 @@ sources:
   - work: 续资治通鉴
     part: 卷六十
     kind: classic
+works:
+  - id: yuan-feng-qing-ye-bei-di
+    title: 元丰清野备敌
+    kind: book
+    sources:
+      - work: 宋史
+        part: 卷二百零七·艺文六
+        kind: classic
 experiences:
   - id: jiayou-taijian
     label: 嘉祐间判三班院议武臣行服，为殿中侍御史极论孙抃、史志聪

@@ -15,6 +15,10 @@ birthNote: 新唐书本传记大历四年卒，年六十一，按虚岁自卒年
 death: 769
 deathAccuracy: exact
 deathNote: 旧纪大历四年十一月乙亥书卒。新纪十一月壬申书罢。新传称罢三日卒，年六十一。通鉴记壬申许辞、乙亥薨，卷首大历四年为公元769年
+activePlaces:
+  - lingwu
+  - jiangling
+  - chengdu
 title: 卫国公，代宗朝宰相，大历四年卒
 tags:
   - 唐

@@ -13,6 +13,9 @@ primary: monarch
 birthAccuracy: unknown
 death: -196
 deathAccuracy: exact
+activePlaces:
+  - shangqiu
+  - gaixia
 title: 梁王，游击梁地绝楚粮，后被醢
 tags:
   - 楚汉

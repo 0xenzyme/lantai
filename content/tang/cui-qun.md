@@ -14,6 +14,8 @@ birthAccuracy: approx
 birthNote: 旧唐书卷一百五十九记太和六年八月卒，年六十一。772年按虚岁由卒年上推，原典未记生年。
 death: 832
 deathAccuracy: exact
+activePlaces:
+  - changsha
 title: 宪宗朝宰相，谏立遂王，出为湖南观察使
 tags:
   - 唐

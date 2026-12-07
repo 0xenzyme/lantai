@@ -10,6 +10,8 @@ birthAccuracy: unknown
 death: -622
 deathAccuracy: exact
 deathNote: 《春秋左传正义》文公五年传明确记「晋赵成子、栾贞子、霍伯、臼季皆卒」，注释指明栾贞子即栾枝；对应前622年。
+activePlaces:
+  - chengpu
 title: 栾贞子，晋国下军将
 sources:
   - work: 春秋左傳正義

@@ -12,6 +12,8 @@ year: 208
 yearAccuracy: exact
 place: 赤壁
 placeNow: 今湖北赤壁市西北，一说黄州赤壁
+placeIds:
+  - chibi
 belligerents:
   - wei
   - wu

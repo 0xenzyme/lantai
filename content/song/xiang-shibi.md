@@ -10,6 +10,8 @@ birthAccuracy: unknown
 death: 1259
 deathAccuracy: approx
 deathNote: 《宋史·卷416》載開慶元年（1259）涪州危，命士璧往援（raw/宋/宋史/卷416.md:73）；以該年為活動錨點，非壽數。
+activePlaces:
+  - changsha
 title: 守潭州的宋末将臣
 sources:
   - work: 宋史

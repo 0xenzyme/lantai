@@ -14,7 +14,7 @@
   ],
   "summary": "齐鲁名城，汉济南国、唐宋齐州及李清照、辛弃疾故乡所在。",
   "eventCount": 5,
-  "personCount": 34,
+  "personCount": 35,
   "dynasties": [
     "spring-autumn",
     "song",
@@ -244,6 +244,10 @@
         "zhu-yunwen"
       ],
       "result": "燕王即皇帝位",
+      "consequences": [
+        "beijing-qiandu",
+        "zhenghe-xiayang"
+      ],
       "aliases": [
         "靖难"
       ],
@@ -454,10 +458,9 @@
       },
       "roles": [
         "experience",
-        "origin"
+        "active"
       ],
-      "sampleNote": "受尚书于伏生，以文学为太常掌故",
-      "sampleYear": -200
+      "sampleNote": "受尚书于伏生，以文学为太常掌故"
     },
     {
       "person": {
@@ -568,10 +571,8 @@
         "lane": ""
       },
       "roles": [
-        "origin"
-      ],
-      "sampleNote": "生年原典未明载。后汉书本传载「年五十六，永平元年卒」，永平元年为公元58年，以虚岁逆推当生于3年，非原文明载，故标 approx；资治通鉴卷39系奉奏诣更始于更始二年（24年）且云「弇时年二十一」，依虚岁逆推则为4年，两推相差一年，从卒年享年逆推作3年，年份沿用旧稿。",
-      "sampleYear": 3
+        "active"
+      ]
     },
     {
       "person": {
@@ -605,7 +606,7 @@
         "lane": ""
       },
       "roles": [
-        "origin"
+        "active"
       ]
     },
     {
@@ -642,7 +643,7 @@
         "lane": ""
       },
       "roles": [
-        "origin"
+        "active"
       ]
     },
     {
@@ -676,7 +677,7 @@
         "lane": ""
       },
       "roles": [
-        "origin"
+        "active"
       ]
     },
     {
@@ -722,10 +723,8 @@
         "lane": ""
       },
       "roles": [
-        "origin"
-      ],
-      "sampleNote": "本传不载生年。据《三国志·魏书·武帝纪》建安二十五年（220）正月庚子崩于洛阳、享年六十六逆推，生年当为永寿元年（155）。",
-      "sampleYear": 155
+        "active"
+      ]
     },
     {
       "person": {
@@ -785,6 +784,9 @@
           "sui"
         ],
         "gender": "male",
+        "activePlaces": [
+          "nanjing"
+        ],
         "lane": ""
       },
       "roles": [
@@ -918,10 +920,8 @@
         "lane": ""
       },
       "roles": [
-        "origin"
-      ],
-      "sampleNote": "据《宋史·苏辙传》政和二年卒「年七十四」逆推，生于宝元二年。",
-      "sampleYear": 1039
+        "active"
+      ]
     },
     {
       "person": {
@@ -964,7 +964,7 @@
       },
       "roles": [
         "experience",
-        "origin"
+        "active"
       ],
       "sampleNote": "历出知齐州福州毫州洪州，治绩明敏除盗赈灾民立生祠",
       "sampleYear": 1077
@@ -1122,6 +1122,7 @@
       },
       "roles": [
         "experience",
+        "active",
         "origin"
       ],
       "sampleNote": "绍兴三十一年聚众起义归耿京，率五十骑突营生擒叛徒南归",
@@ -1159,9 +1160,8 @@
         "lane": ""
       },
       "roles": [
-        "origin"
-      ],
-      "sampleNote": "本传记十六岁随宗辅定陕西，未系本人参战年份，亦未载生年、享年。"
+        "active"
+      ]
     },
     {
       "person": {
@@ -1194,9 +1194,8 @@
         "lane": ""
       },
       "roles": [
-        "origin"
-      ],
-      "sampleYear": 1254
+        "active"
+      ]
     },
     {
       "person": {
@@ -1220,10 +1219,14 @@
           "yuan"
         ],
         "gender": "male",
+        "activePlaces": [
+          "jinan"
+        ],
         "lane": ""
       },
       "roles": [
-        "event"
+        "event",
+        "active"
       ],
       "sampleNote": "李璮之乱",
       "sampleYear": 1262
@@ -1253,6 +1256,9 @@
           "yuan"
         ],
         "gender": "male",
+        "activePlaces": [
+          "xiangyang"
+        ],
         "lane": ""
       },
       "roles": [
@@ -1319,6 +1325,10 @@
           "yuan"
         ],
         "gender": "male",
+        "activePlaces": [
+          "xiangyang",
+          "yashan"
+        ],
         "lane": ""
       },
       "roles": [
@@ -1363,7 +1373,7 @@
       "roles": [
         "event",
         "experience",
-        "origin"
+        "active"
       ],
       "sampleNote": "靖难夺位",
       "sampleYear": 1399
@@ -1425,13 +1435,39 @@
           "ming"
         ],
         "gender": "male",
+        "activePlaces": [
+          "jinan"
+        ],
         "lane": ""
       },
       "roles": [
-        "experience"
+        "experience",
+        "active"
       ],
       "sampleNote": "守济南三阅月，燕师不能下",
       "sampleYear": 1400
+    },
+    {
+      "person": {
+        "id": "li-panlong",
+        "name": "李攀龙",
+        "display": "李攀龙",
+        "birthAccuracy": "unknown",
+        "death": 1567,
+        "deathAccuracy": "approx",
+        "deathNote": "《明史》卷287记归田将十年，隆庆元年（1567）荐起，后奔母丧归、哀毁得疾而卒，但不载卒年；以1567为活动下限锚点，非实际卒年或寿数。`raw/明/明史/卷287.md:133`",
+        "title": "后七子之魁，号沧溟",
+        "bio": "李攀龙字于鳞，历城人。九岁丧父，家贫而自奋读书，稍长为诸生，与许邦才、殷士儋学作诗歌；后来厌倦训诂，每日读古书，乡里人把他看作狂生。嘉靖二十三年中进士，授刑部主事，历员外郎、郎中，后任顺德知府有善政，上官交相推荐，擢陕西提学副使。\n\n乡人殷学任巡抚时曾发文要求李攀龙作文章，他不悦地说文章岂能靠公文催来，拒绝应命。当地数次地震，他心中忧惧，又思念母亲，遂称病归乡。按惯例，外官谢病后不再起用，吏部看重其才，特许他告归，仍保留将来复出的资格。\n\n李攀龙归乡后建白雪楼，声名渐高，却常谢绝登门宾客，连大吏来访也不见，只有殷、许旧交来往密切，因此有简傲之名。归田近十年后，隆庆元年被荐起为浙江副使，改参政，再升河南按察使；不久因母丧归乡，哀伤成疾，病势稍缓时忽然心痛去世。\n\n李攀龙早年在刑曹时与李先芳、谢榛、吴维岳等结诗社，后来宗臣、梁有誉加入称“五子”，徐中行、吴国伦再加入，遂称“七子”，七才子之名传遍天下。他排斥先芳、维岳，后来又排斥谢榛，逐渐成为七子领袖。其文论认为自西京以来的文章、自天宝以来的诗歌都不足观，明代唯独推许李梦阳；他才思劲健，名声最高，世人与王世贞并称“王、李”。其诗强调声调，也因拟作古乐府、文章艰涩难读而受到批评。",
+        "polity": [
+          "ming"
+        ],
+        "gender": "male",
+        "birthPlaceId": "jinan",
+        "lane": ""
+      },
+      "roles": [
+        "origin"
+      ]
     },
     {
       "person": {
@@ -1468,9 +1504,8 @@
         "lane": ""
       },
       "roles": [
-        "origin"
-      ],
-      "sampleYear": 1711
+        "active"
+      ]
     }
   ],
   "collections": [],

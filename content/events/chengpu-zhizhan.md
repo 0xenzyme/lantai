@@ -13,6 +13,8 @@ yearAccuracy: exact
 yearNote: 《春秋·僖公二十八年》「夏，四月己巳，晉侯、齊師、宋師、秦師及楚人戰於城濮，楚師敗績」；《史記·晉世家》文公五年（前632）四月戊辰次城濮、己巳合戰。僖公二十八年＝前632。
 place: 城濮
 placeNow: 今山东鄄城县西南（杜注「城濮，衛地」）
+placeIds:
+  - chengpu
 belligerents:
   - jin-guo
   - chu
@@ -26,6 +28,10 @@ people:
   - hu-yan
   - xiong-yun
 result: 晋胜楚败，子玉自杀；周天子命晋侯为伯，晋文公称霸。
+causes:
+  - jinwen-yuantian
+consequences:
+  - jiantu-zhimeng
 aliases:
   - chengpu
 sources:

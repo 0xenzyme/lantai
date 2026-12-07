@@ -15,6 +15,8 @@ birthNote: 《明史》宁王传与诸王世表均不载生年；袭封（弘治
 death: 1521
 deathAccuracy: disputed
 deathNote: 卷102《诸王世表》作「正德十四年反逆伏诛，除」；卷117本传载正德十五年十二月帝受所献俘回銮，至通州诛之、封除，卷16《武宗本纪》仅载「十二月己丑，宸濠伏诛」。据正德十五年十二月己丑换算，公历年为1521；年次异说并存，故标 disputed。
+activePlaces:
+  - nanchang
 title: 袭宁王而举兵
 tags:
   - 明

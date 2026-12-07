@@ -16,6 +16,8 @@ birthNote: 本传不载生年，仅记咸康五年薨时年六十四。以卒年
 death: 339
 deathAccuracy: exact
 deathNote: 晋书本传明记「咸康五年薨，时年六十四」；成帝纪系年咸康五年秋七月庚申「丞相……王导薨」，卒年 339 无异说。
+activePlaces:
+  - nanjing
 title: 丞相，江东衣冠之主，愦愦之政
 tags:
   - 东晋

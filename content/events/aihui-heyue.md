@@ -13,6 +13,8 @@ polity:
   - qing
   - eluosi
 result: 条约将额尔古纳河口以下的黑龙江左岸划归俄国，乌苏里江以东至海之地暂由两国共管。
+consequences:
+  - beijing-heyue
 sources:
   - work: 清史稿
     part: 卷57·地理志·黑龙江

@@ -17,6 +17,9 @@ birthNote: 本传仅记与李自成同岁，未载绝对生年；无可靠原典
 death: 1646
 deathAccuracy: approx
 deathNote: 《明史》卷309记顺治三年在凤凰坡中箭被擒斩；《清史稿》卷4记顺治三年十一月己巳在西充阵斩。两书末战地点与经过有异，原典未载公历月日；顺治三年换算公历约为1646，故标approx。
+activePlaces:
+  - chengdu
+  - jiangxia
 title: 八大王
 tags:
   - 明

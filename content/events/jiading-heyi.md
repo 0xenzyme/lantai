@@ -20,6 +20,8 @@ people:
   - zhao-kuo
   - shi-miyuan
 result: 宋金改为伯侄之国，岁币定为三十万两、匹，犒军银三百万两，函韩侂胄与苏师旦首，金退还淮南及川陕关隘。
+causes:
+  - kaixi-beifa
 aliases:
   - 嘉定和约
 sources:

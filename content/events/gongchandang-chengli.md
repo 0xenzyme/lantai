@@ -14,6 +14,8 @@ placeNow: 今上海
 polity:
   - minguo
 result: 中国共产党成立，中国革命有了新纲领
+causes:
+  - wusi-yundong
 aliases:
   - 中共一大
   - 中国共产党第一次全国代表大会

@@ -41,6 +41,14 @@ works:
       - work: 资治通鉴
         part: 卷53·汉纪四十五
         kind: classic
+  - id: simin-yueling
+    title: 四民月令
+    kind: book
+    note: 《新唐书·艺文志》将此书列入农家，署崔寔，一卷。
+    sources:
+      - work: 新唐书
+        part: 卷59·艺文三
+        kind: classic
 experiences:
   - id: dulixueshi-duice-chulang
     label: 举至孝独行为郎

@@ -20,6 +20,8 @@ commanders:
   - id: hou-jun-ji
     side: tang
 result: 高昌王国灭亡，唐置西州并确立天山南路东端的直接据点
+consequences:
+  - anxi-duhufu
 sources:
   - work: 旧唐书
     part: 太宗本纪下

@@ -13,9 +13,13 @@ yearAccuracy: disputed
 yearNote: 主流断代工程取前1046，另有前1045、前1044及前1027等方案。
 place: 牧野
 placeNow: 今河南新乡、淇县一带
+placeIds:
+  - muye
 belligerents:
   - zhou
   - shang
+consequences:
+  - zhou-fenfeng
 aliases:
   - 武王伐纣
   - 武王克商

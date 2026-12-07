@@ -14,6 +14,8 @@ birthAccuracy: approx
 birthNote: 元狩元年立为皇太子时年七岁，据此推生于前 128 年前后，史无生日。
 death: -91
 deathAccuracy: exact
+activePlaces:
+  - changan
 title: 戾太子，巫蛊之祸兵败自经
 tags:
   - 巫蛊之祸

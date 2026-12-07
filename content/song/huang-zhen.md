@@ -50,6 +50,17 @@ works:
       - work: 宋史
         part: 卷四百三十八·列传第一百九十七·儒林八·黄震
         kind: classic
+  - id: li-zong-shi-lu
+    title: 理宗实录
+    kind: book
+    note: 黄震任史馆检阅时参与修纂。
+    sources:
+      - work: 宋史
+        part: 卷四百三十八·黄震传
+        kind: classic
+      - work: 宋史
+        part: 卷四十六·度宗本纪
+        kind: classic
 experiences:
   - id: baoyou-jinshi
     label: 宝祐四年登进士第，调吴县尉，不受豪家告

@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -208
 deathAccuracy: exact
 deathNote: 秦始皇本纪在二世二年段写右丞相去疾与冯劫说将相不辱而自杀，三年才另起。集解徐广曰姓冯。六国年表把诛去疾系在前208年。《资治通鉴》以二世元年为前209年，故二世二年即前208年。
+activePlaces:
+  - xianyang
 title: 右丞相，谏止阿房，将相不辱
 tags:
   - 秦朝

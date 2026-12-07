@@ -10,6 +10,8 @@ importance: 3
 year: 1596
 yearAccuracy: approx
 yearNote: 本地《明史·方伎传》载李时珍「书成，将上之朝，时珍遽卒，未几，神宗诏修国史，其子建元以父遗表及是书来献」而未直系年；传统据刻本李建元疏系万历二十四年（1596）。
+placeIds:
+  - beijing
 polity:
   - ming
 sources:

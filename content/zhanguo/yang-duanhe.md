@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -229
 deathAccuracy: approx
 deathNote: 《史记·秦始皇本纪》载秦王政九年攻衍氏、十一年攻邺、十八年围邯郸，未载卒年；前229年围邯郸为其最后可考活动年，仅作轴线定位，非卒年确证。
+activePlaces:
+  - handan
 title: 秦将，攻衍氏、邺，围邯郸
 tags:
   - 秦国

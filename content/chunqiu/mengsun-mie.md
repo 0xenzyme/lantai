@@ -10,6 +10,8 @@ birthAccuracy: unknown
 death: -554
 deathAccuracy: exact
 deathNote: 《春秋左传正义》襄公十九年经记「八月，丙辰，仲孙蔑卒」，即前554年。原稿约前572年为较早活动年，不能作卒年。
+activePlaces:
+  - qufu
 title: 孟献子，鲁国执政之卿
 sources:
   - work: 春秋左傳正義

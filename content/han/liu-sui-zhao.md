@@ -15,6 +15,8 @@ birthAccuracy: unknown
 birthNote: 生年史无明文，寿数不可考，故作 unknown。
 death: -154
 deathAccuracy: exact
+activePlaces:
+  - handan
 title: 赵王，七国之乱城坏自杀
 tags:
   - 西汉

@@ -43,6 +43,7 @@ export const PLACE_KIND_NAMES: Record<PlaceKind, string> = {
 const PLACE_PERSON_ROLE_NAMES: Record<PlacePersonRole, string> = {
   event: '事件参与',
   experience: '个人经历',
+  active: '主要活动',
   origin: '籍贯出身',
 };
 

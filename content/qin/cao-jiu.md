@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -203
 deathAccuracy: exact
 deathNote: 《史记·高祖本纪》系于「四年」，记「大司马咎、长史欣皆自刭汜水上」；《资治通鉴》卷十高帝四年条明注「戊戌，公元前二〇三年」，故为前 203 年。生年与年岁，原典不载。
+activePlaces:
+  - xingyang
 title: 楚大司马，海春侯
 tags:
   - 蕲狱掾

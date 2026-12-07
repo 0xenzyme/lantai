@@ -14,6 +14,8 @@ birthAccuracy: approx
 birthNote: 原典正文不载生年。汉书惠帝纪载「帝年五岁，高祖初为汉王」，汉元年即前 206 年；以五岁逆推，生年为前 210 年。史记集解引皇甫谧曰「帝以秦始皇三十七年生，崩时年二十三」，同作前 210 年。
 death: -188
 deathAccuracy: exact
+activePlaces:
+  - changan
 title: 汉惠帝，仁弱之主，吕后临朝
 tags:
   - 西汉

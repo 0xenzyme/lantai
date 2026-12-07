@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -208
 deathAccuracy: exact
 deathNote: 《史记·张耳陈馀列传》叙武臣徇赵、自立、被杀皆按事件次第，不著年月，只记李良袭邯郸，「竟杀武臣、邵骚」。《汉书·高帝纪》则明记秦二世二年十一月「赵王武臣为其将所杀」；秦以十月为岁首，二世二年当前 208，年、月俱有明文，故用 exact。此年为被杀之年，非寿数；生年原典不载，留空作 unknown。
+activePlaces:
+  - handan
 title: 武信君，自立赵王
 tags:
   - 秦末

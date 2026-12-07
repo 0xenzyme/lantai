@@ -13,6 +13,9 @@ yearAccuracy: exact
 yearNote: 东晋太元八年、前秦建元十九年（383）。《晋书·孝武帝纪》系冬十月乙亥战于肥水，《十六国春秋·前秦录》系建元十九年；通鉴系统十一月，月内小异而年份无异。中国纪年口径，跨公历年界无涉。
 place: 淝水
 placeNow: 今安徽寿县东南一带
+placeIds:
+  - shouchun
+  - feishui
 belligerents:
   - shiliuguo
   - jin
@@ -35,8 +38,11 @@ people:
   - xie-yan
   - liu-laozhi
 result: 东晋以少胜多，前秦瓦解、北方复乱，南北对峙延续至刘宋代晋
+causes:
+  - qianqin-tongyi-beifang
 consequences:
   - xiexuan-beifa
+  - murongchui-jian-houyan
 tags:
   - battle
   - 南北对峙

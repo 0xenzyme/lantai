@@ -14,6 +14,8 @@ birthAccuracy: unknown
 death: -554
 deathAccuracy: exact
 deathNote: 《春秋左傳正義·襄公十九年》传记五月壬辰晦齐灵公卒，杜预注说明经书七月辛卯是光定位后才报丧；《十二诸侯年表》系前554年。
+activePlaces:
+  - linzi
 title: 废太子光而立牙，卒后光正式即位
 tags:
   - 废立太子

@@ -35,6 +35,21 @@ sources:
   - work: 续资治通鉴
     part: 卷九十六至卷一百二十二
     kind: classic
+works:
+  - id: jing-kang-chuan-xin-lu
+    title: 靖康传信录
+    kind: book
+    sources:
+      - work: 宋史
+        part: 卷三百五十九·李纲传
+        kind: classic
+  - id: jian-yan-shi-zheng-ji
+    title: 建炎时政记
+    kind: book
+    sources:
+      - work: 宋史
+        part: 卷三百五十九·李纲传
+        kind: classic
 experiences:
   - id: jingshi-dashui-jian
     label: 政和二年进士及第，宣和元年直言汴京水灾遭贬沙县税务

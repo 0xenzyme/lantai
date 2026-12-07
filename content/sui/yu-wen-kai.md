@@ -15,6 +15,9 @@ birthNote: 生年据本传卒时「时年五十八」与大业八年（612）卒
 death: 612
 deathAccuracy: exact
 deathNote: 本传称其年卒官；炀帝纪系卒于大业八年冬十月甲寅。
+activePlaces:
+  - changan
+  - luoyang
 title: 将作大匠、工部尚书，规划大兴城与东都洛阳
 tags:
   - 隋

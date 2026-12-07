@@ -51,6 +51,14 @@ works:
       - work: 隋书
         part: 卷34·经籍志
         kind: classic
+  - id: jianzhi-shi
+    title: 见志诗二篇
+    kind: poetry
+    note: 仲长统不愿受仕途拘束，作诗二篇自陈志趣。第一篇以飞鸟、蝉蜕和神龙起兴，本传录其辞。
+    sources:
+      - work: 后汉书
+        part: 卷49·仲长统传
+        kind: classic
 experiences:
   - id: youxue-qingxu-bingji
     label: 游学青徐并冀

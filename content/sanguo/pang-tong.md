@@ -13,6 +13,7 @@ primary: strategist
 birth: 179
 birthAccuracy: approx
 birthNote: 本传不书生年。卒时年三十六。通鉴系卒于建安十九年，标注公元二一四年。以卒年与享年逆推，虚岁当生于公元179年，故标 approx。
+birthPlaceId: xiangyang
 death: 214
 deathAccuracy: exact
 deathNote: 本传不书卒年，只记进围雒县为流矢所中，时年三十六。通鉴建安十九年（甲午，公元二一四年）记刘备围雒城且一年，庞统为流矢所中，卒，随后雒城溃。先主传称被攻且一年，十九年夏雒城破，未书卒月。卒年由通鉴纪年写明，故标 exact。

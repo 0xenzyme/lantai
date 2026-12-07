@@ -12,8 +12,11 @@ categories:
 primary: monarch
 birth: 276
 birthAccuracy: exact
+birthPlaceId: luoyang
 death: 323
 deathAccuracy: exact
+activePlaces:
+  - nanjing
 title: 东晋元帝，王与马共天下
 tags:
   - 东晋

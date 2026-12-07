@@ -32,6 +32,10 @@ commanders:
   - id: tian-di
     side: qi
 result: 乐毅率五国联军济西大破齐，下七十余城，齐湣王出奔被杀
+causes:
+  - qi-mie-song
+consequences:
+  - jimo-zhizhan
 sources:
   - work: 资治通鉴
     kind: classic

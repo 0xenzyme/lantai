@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -301
 deathAccuracy: approx
 deathNote: 生卒不详，取前301年为活动年（非寿数）。接子列齐宣王稷下上大夫，宣王卒年《资治通鉴》系于前301（《六国年表》系宣王十九年于前324，异说并存，从专题轴位取前301）；又《孟子荀卿列传》记「田骈之属皆已死齐襄王时」，为卒年上限。
+activePlaces:
+  - linzi
 title: 齐人，稷下先生
 sources:
   - work: 史記

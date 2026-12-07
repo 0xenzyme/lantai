@@ -14,7 +14,7 @@
   ],
   "summary": "战国商鞅变法后秦都与大一统秦帝国首都，渭水北岸咸阳宫所在。",
   "eventCount": 16,
-  "personCount": 32,
+  "personCount": 34,
   "dynasties": [
     "warring-states",
     "qin",
@@ -60,6 +60,9 @@
       ],
       "causes": [
         "likui-bianfa"
+      ],
+      "consequences": [
+        "qin-qian-du-xianyang"
       ],
       "aliases": [
         "商鞅两次变法",
@@ -111,6 +114,9 @@
         "qin"
       ],
       "result": "秦都自栎阳徙咸阳，据泾渭之会以临山东",
+      "causes": [
+        "shangyang-bianfa"
+      ],
       "aliases": [
         "徙都咸阳"
       ],
@@ -244,6 +250,9 @@
         "ying-zheng",
         "changping-jun"
       ],
+      "consequences": [
+        "lvbuwei-baxiang"
+      ],
       "aliases": [
         "蕲年宫之变",
         "长信侯毐作乱"
@@ -284,6 +293,9 @@
       "people": [
         "lv-buwei",
         "ying-zheng"
+      ],
+      "causes": [
+        "liaoai-zhiluan"
       ],
       "aliases": [
         "吕不韦免相就国",
@@ -434,7 +446,8 @@
       ],
       "consequences": [
         "junxian-zhi",
-        "shihuang-cheng-huangdi"
+        "shihuang-cheng-huangdi",
+        "shutongwen"
       ],
       "dynasties": [
         "warring-states",
@@ -533,6 +546,9 @@
         "li-si"
       ],
       "result": "统一度量衡、车轨与文字，收天下兵销为钟鐻，法令由一统。",
+      "causes": [
+        "qin-yitong"
+      ],
       "aliases": [
         "书同文",
         "车同轨",
@@ -788,10 +804,8 @@
         "lane": ""
       },
       "roles": [
-        "origin"
-      ],
-      "sampleNote": "原稿沿用约前389年为展示位；《史記·孟嘗君列傳》只记田文为田婴之子、继立于薛，未载生年，故此年不能作确年。",
-      "sampleYear": -389
+        "active"
+      ]
     },
     {
       "person": {
@@ -823,7 +837,7 @@
       "roles": [
         "event",
         "experience",
-        "origin"
+        "active"
       ],
       "sampleNote": "拟定并颁行秦国变法",
       "sampleYear": -359
@@ -859,7 +873,7 @@
       "roles": [
         "event",
         "experience",
-        "origin"
+        "active"
       ],
       "sampleNote": "任用卫鞅变法",
       "sampleYear": -359
@@ -934,10 +948,8 @@
         "lane": ""
       },
       "roles": [
-        "origin"
-      ],
-      "sampleNote": "生年有前 256、前 247 两说",
-      "sampleYear": -256
+        "active"
+      ]
     },
     {
       "person": {
@@ -975,10 +987,9 @@
       },
       "roles": [
         "experience",
-        "origin"
+        "active"
       ],
-      "sampleNote": "秦时为御史主柱下方书，有罪亡归",
-      "sampleYear": -256
+      "sampleNote": "秦时为御史主柱下方书，有罪亡归"
     },
     {
       "person": {
@@ -1011,7 +1022,7 @@
         "lane": ""
       },
       "roles": [
-        "origin"
+        "active"
       ]
     },
     {
@@ -1039,11 +1050,17 @@
           "qin"
         ],
         "gender": "male",
+        "activePlaces": [
+          "handan",
+          "xianyang",
+          "luoyang"
+        ],
         "lane": ""
       },
       "roles": [
         "event",
-        "experience"
+        "experience",
+        "active"
       ],
       "sampleNote": "《吕氏春秋》成书",
       "sampleYear": -239
@@ -1072,10 +1089,14 @@
           "chu"
         ],
         "gender": "male",
+        "activePlaces": [
+          "xianyang"
+        ],
         "lane": ""
       },
       "roles": [
-        "event"
+        "event",
+        "active"
       ],
       "sampleNote": "嫪毐之乱",
       "sampleYear": -238
@@ -1143,7 +1164,7 @@
         "lane": ""
       },
       "roles": [
-        "origin"
+        "active"
       ]
     },
     {
@@ -1170,11 +1191,15 @@
           "qin"
         ],
         "gender": "male",
+        "activePlaces": [
+          "xianyang"
+        ],
         "lane": ""
       },
       "roles": [
         "event",
-        "experience"
+        "experience",
+        "active"
       ],
       "sampleNote": "矫玺发卒攻蕲年宫，败死车裂",
       "sampleYear": -238
@@ -1214,7 +1239,7 @@
       "roles": [
         "event",
         "experience",
-        "origin"
+        "active"
       ],
       "sampleNote": "冠礼带剑，平嫪毐之乱",
       "sampleYear": -238
@@ -1284,7 +1309,7 @@
       "roles": [
         "event",
         "experience",
-        "origin"
+        "active"
       ],
       "sampleNote": "废分封，行郡县",
       "sampleYear": -221
@@ -1321,7 +1346,7 @@
         "lane": ""
       },
       "roles": [
-        "origin"
+        "active"
       ]
     },
     {
@@ -1426,6 +1451,40 @@
     },
     {
       "person": {
+        "id": "feng-quji",
+        "name": "冯去疾",
+        "display": "冯去疾",
+        "birthAccuracy": "unknown",
+        "death": -208,
+        "deathAccuracy": "exact",
+        "deathNote": "秦始皇本纪在二世二年段写右丞相去疾与冯劫说将相不辱而自杀，三年才另起。集解徐广曰姓冯。六国年表把诛去疾系在前208年。《资治通鉴》以二世元年为前209年，故二世二年即前208年。",
+        "title": "右丞相，谏止阿房，将相不辱",
+        "bio": "冯去疾是秦的右丞相。《汉书·冯奉世传》叙其家世，说冯奉世「其先冯亭，为韩上党守」：秦攻上党，绝太行道，韩不能守，冯亭乃入上党城守于赵，赵封为华阳君，与赵将括距秦，战死长平，宗族由是分散，或留潞，或在赵。秦灭六国后，冯亭之后冯毋择、冯去疾、冯劫皆为秦将相。《资治通鉴》记始皇出游，也写作「右丞相冯去疾」，可知其姓冯。秦以左右丞相并置，李斯居左，去疾居右。\n\n始皇三十七年十月出游，左丞相李斯从行，右丞相去疾留守咸阳。始皇在沙丘病逝，李斯担心皇帝死在外地会生变故，秘不发丧。同行的胡亥、赵高和近侍宦者知情，留守的去疾却不在这几人之中。二世元年春，二世东行郡县，李斯从，到碣石、并海、南至会稽，尽刻始皇所立刻石，石旁著大臣从者名。刻辞末署「丞相臣斯、臣去疾、御史大夫臣德」，三人奏请具刻诏书，制曰可。去疾等人所要补刻的是谁的诏书、为何要刻，石辞也有交代。旧刻都是始皇的作为，却只称「皇帝」；胡亥承用帝号，担心后人看到这些字，会把旧功算在嗣君身上。去疾等人于是请求把二世这段说明完整地刻在石上，诏书的发出者与从前巡行立石的皇帝便不致相混。去疾在这道奏辞里与李斯同称丞相，署名在李斯之后，御史大夫之前。\n\n二世二年，赵高说二世深居禁中，公卿希得朝见，而关东盗贼益多。右丞相去疾与左丞相李斯、将军冯劫进谏，说群盗并起，皆因戍漕转作事苦、赋税太重。秦军已多次出关杀伤起兵者，叛乱却不止息；在去疾等人看来，若继续征人服役、转运军粮，只靠出兵并不能消除反抗的缘由。他们所请是暂且停下阿房宫的工程，减省四边戍转。二世引韩子之言相责，以「君不能禁，又欲罢先帝之所为」为罪，下三人吏，案责他罪。去疾与冯劫曰：「将相不辱。」遂自杀；李斯独就狱，终具五刑。本纪篇末所附班固后记追论二世之政，将「诛斯、去疾，任用赵高」与二世重起阿房宫连在一起叙述。",
+        "tags": [
+          "秦朝",
+          "丞相",
+          "阿房宫",
+          "二世"
+        ],
+        "categories": [
+          "chancellor"
+        ],
+        "primary": "chancellor",
+        "polity": [
+          "qin"
+        ],
+        "gender": "male",
+        "activePlaces": [
+          "xianyang"
+        ],
+        "lane": ""
+      },
+      "roles": [
+        "active"
+      ]
+    },
+    {
+      "person": {
         "id": "sima-xin",
         "name": "司马欣",
         "display": "司马欣",
@@ -1491,7 +1550,7 @@
       },
       "roles": [
         "experience",
-        "origin"
+        "active"
       ],
       "sampleNote": "入咸阳独收秦律令图书",
       "sampleYear": -207
@@ -1519,11 +1578,15 @@
           "qin"
         ],
         "gender": "male",
+        "activePlaces": [
+          "xianyang"
+        ],
         "lane": ""
       },
       "roles": [
         "event",
-        "experience"
+        "experience",
+        "active"
       ],
       "sampleNote": "望夷宫之变",
       "sampleYear": -207
@@ -1597,6 +1660,42 @@
     },
     {
       "person": {
+        "id": "ying-bu",
+        "name": "英布",
+        "display": "英布",
+        "birthAccuracy": "unknown",
+        "death": -196,
+        "deathAccuracy": "exact",
+        "title": "九江王、淮南王，黥面出身，常为军锋",
+        "bio": "英布，六人，姓英氏。秦时为布衣。少年有客相之曰：「当刑而王。」及壮，坐法黥。布欣然笑曰：「人相我当刑而王，几是乎？」人有闻者，共俳笑之。布已论输丽山，丽山之徒数十万人，布皆与其徒长豪桀交通，乃率其曹偶，亡之江中为群盗。陈胜起，布见番君，与其众叛秦，聚兵数千人，番君以其女妻之。\n\n英布闻项梁定江东会稽，涉江而西，以兵属项梁。项梁涉淮而西，击景驹、秦嘉等，布常冠军。项梁败死定陶，布属项羽。项羽救赵，使布先渡河击秦，布数有利；项羽乃悉引兵涉河从之，遂破秦军。项羽坑秦卒二十余万，破关入咸阳，布常为军锋。项王封诸将，立布为九江王，都六。项羽阴令布等击杀义帝于郴。\n\n汉二年，齐王田荣畔楚，项王征兵九江，英布称病不往，遣将将数千人行。汉败楚彭城，布又称病不佐楚。项王由此怨布，数使使者诮让召布，布愈恐，不敢往。汉三年，汉王使随何使淮南，说布归汉。随何直入，坐楚使者上坐，曰：「九江王已归汉，楚何以得发兵？」布愕然，因杀楚使者，起兵攻楚；楚使项声、龙且攻淮南，破布军。布间行与随何俱归汉。汉四年七月，立布为淮南王，与击项籍。\n\n汉五年，英布使人入九江，与刘贾诱大司马周殷，周殷反楚，遂举九江兵与汉击楚，破之垓下。项籍死，布剖符为淮南王，都六，九江、庐江、衡山、豫章郡皆属布。汉十一年，吕后诛淮阴侯，布因心恐；夏，汉诛梁王彭越，醢之，盛其醢遍赐诸侯。布见醢大恐，阴令人部聚兵。其姬与中大夫贲赫有隙，赫上变告布谋反，布遂族赫家，发兵反。高祖自将东击，布败走江南；布故与番君婚，长沙哀王使人绐布，诱走番阳，番阳人杀布于兹乡民田舍。薛公尝曰：「布故丽山之徒也，自致万乘之主，此皆为身，不顾后为百姓万世虑者也，故曰出下计。」",
+        "tags": [
+          "楚汉",
+          "汉初",
+          "九江王",
+          "淮南王",
+          "黥布"
+        ],
+        "categories": [
+          "monarch",
+          "general"
+        ],
+        "primary": "monarch",
+        "polity": [
+          "han"
+        ],
+        "gender": "male",
+        "activePlaces": [
+          "xianyang",
+          "gaixia"
+        ],
+        "lane": ""
+      },
+      "roles": [
+        "active"
+      ]
+    },
+    {
+      "person": {
         "id": "cao-can",
         "name": "曹参",
         "display": "曹参",
@@ -1630,7 +1729,7 @@
         "lane": ""
       },
       "roles": [
-        "origin"
+        "active"
       ]
     },
     {
@@ -1668,7 +1767,7 @@
         "lane": ""
       },
       "roles": [
-        "origin"
+        "active"
       ]
     },
     {
@@ -1706,7 +1805,7 @@
         "lane": ""
       },
       "roles": [
-        "origin"
+        "active"
       ]
     },
     {
@@ -1766,6 +1865,7 @@
           "tang"
         ],
         "gender": "male",
+        "birthPlaceId": "luoyang",
         "lane": ""
       },
       "roles": [
@@ -1844,7 +1944,7 @@
       },
       "roles": [
         "experience",
-        "origin"
+        "active"
       ],
       "sampleNote": "宣慰怀光，请李晟移军东渭桥",
       "sampleYear": 784
@@ -1879,9 +1979,8 @@
         "lane": ""
       },
       "roles": [
-        "origin"
-      ],
-      "sampleNote": "《史记》记其姓秦、名越人，未载生年。"
+        "active"
+      ]
     }
   ],
   "collections": [

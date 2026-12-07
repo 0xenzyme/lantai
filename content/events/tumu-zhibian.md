@@ -29,6 +29,7 @@ people:
 result: 明军大溃，英宗被俘
 consequences:
   - beijing-baowei
+  - duomen-zhibian
 aliases:
   - 土木堡
   - ming-tumu

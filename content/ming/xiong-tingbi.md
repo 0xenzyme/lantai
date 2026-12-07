@@ -13,9 +13,12 @@ primary: general
 birth: 1569
 birthAccuracy: approx
 birthNote: 《明史》本传不载生年；1569 为登记旧存通行约年，今降为 approx，非登第或卒年反推之确年。
+birthPlaceId: jiangxia
 death: 1625
 deathAccuracy: exact
 deathNote: 天启五年八月弃市、传首九边；本传与《熹宗本纪》同系此年。
+activePlaces:
+  - shanhaiguan
 title: 三方布置之策
 tags:
   - 明

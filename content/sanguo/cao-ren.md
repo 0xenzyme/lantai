@@ -15,6 +15,10 @@ birthNote: 本传不载生年。裴注引《魏书》记黄初四年薨时年五
 death: 223
 deathAccuracy: exact
 deathNote: 《三国志·魏书·曹仁传》与《文帝纪》均记黄初四年薨；《文帝纪》系三月丁未。《资治通鉴》将黄初四年系于公元223年。
+activePlaces:
+  - jiangling
+  - xiangyang
+  - tongguan
 title: 魏大司马，守樊拒关羽
 tags:
   - 三国

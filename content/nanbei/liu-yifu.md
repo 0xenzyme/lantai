@@ -12,6 +12,7 @@ primary: monarch
 birth: 406
 birthAccuracy: approx
 birthNote: 景平二年遇害，年十九，上推生年。
+birthPlaceId: zhenjiang
 death: 424
 deathAccuracy: exact
 deathNote: 「六月癸丑，徐羨之等使中書舍人邢安泰弒帝於金昌亭……致殞，時年十九」（宋书·少帝纪），系景平二年。

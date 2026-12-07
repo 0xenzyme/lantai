@@ -16,6 +16,8 @@ birthNote: 諸書均不載生年。晉書·苻堅載記下記其死時年四十�
 death: 385
 deathAccuracy: exact
 deathNote: 晉書·苻堅載記下記姚萇縊堅於新平佛寺「時年四十八」，「是歲太元十年也」；資治通鑑·卷106 繫太元十年（385）辛丑「萇遣人縊堅於新平佛寺」。太元十年即公元385年。
+activePlaces:
+  - changan
 title: 前秦天王，一统北方而败于淝水
 tags:
   - 十六国

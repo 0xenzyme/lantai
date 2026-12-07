@@ -14,6 +14,8 @@ birthAccuracy: unknown
 death: 219
 deathAccuracy: exact
 deathNote: 本传明记建安二十四年卒，不载月日。
+activePlaces:
+  - jiangxia
 title: 吴都护征虏将军，代程普督夏口
 tags:
   - 三国

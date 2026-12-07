@@ -13,6 +13,8 @@ birth: 1264
 birthAccuracy: exact
 death: 1327
 deathAccuracy: exact
+activePlaces:
+  - nanjing
 title: 张弘范之子，四朝老臣
 tags:
   - 元

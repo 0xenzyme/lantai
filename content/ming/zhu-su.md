@@ -14,6 +14,8 @@ birthNote: 《明史》本传与诸王世表均不载生年与享年，生年无
 death: 1425
 deathAccuracy: exact
 deathNote: 《明史》本传及诸王世表一均明载「洪熙元年薨」，洪熙元年即公元 1425 年。
+activePlaces:
+  - kaifeng
 title: 太祖第五子，周定王
 tags:
   - 明

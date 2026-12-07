@@ -27,6 +27,8 @@ commanders:
 people:
   - yuwen-yong
 result: 577 年北齐亡，北方重归统一，为隋统一全国铺平道路
+causes:
+  - zhouwudi-zhu-yuwenhu
 aliases:
   - 周武帝灭齐
   - 建德灭齐

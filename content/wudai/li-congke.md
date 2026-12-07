@@ -16,6 +16,9 @@ birthNote: 《旧五代史》卷46明确记生于唐光启元年（885）正月�
 death: 936
 deathAccuracy: exact
 deathNote: 《旧五代史》卷48载清泰三年（936）闰十一月，石敬瑭入洛前，李从珂举族自焚于玄武楼。
+activePlaces:
+  - fengxiang
+  - luoyang
 title: 后唐末帝，凤翔起兵与玄武楼自焚
 tags:
   - 五代

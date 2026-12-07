@@ -11,6 +11,8 @@ yearAccuracy: exact
 yearNote: 元平元年（前 74 年）六月丙寅刘贺受玺即位、癸巳霍光奏废，本纪纪年直接可查。
 place: 长安
 placeNow: 今陕西西安
+placeIds:
+  - changan
 polity:
   - han
 people:
@@ -18,6 +20,8 @@ people:
   - liu-he
   - liu-xun
 result: 刘贺在位二十七日被废，霍光等迎立宣帝，霍氏专权确立
+causes:
+  - wudi-tuogu
 aliases:
   - 废昌邑王贺
   - 迎立宣帝

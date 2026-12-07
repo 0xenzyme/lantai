@@ -19,6 +19,8 @@ belligerents:
 people:
   - wei-yigong
   - wei-wengong
+consequences:
+  - cheng-chuqiu-feng-wei
 sources:
   - work: 春秋左傳正義
     part: 卷10

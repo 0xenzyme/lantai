@@ -14,6 +14,8 @@ birthAccuracy: approx
 birthNote: 生年无史料直书，由卒年与享年虚岁上推。据「五年十月，卒，時年五十六」raw/南朝/梁書/卷32.md:38
 death: 539
 deathAccuracy: exact
+activePlaces:
+  - luoyang
 title: 梁名将，白袍千里入洛阳
 tags:
   - 南北朝

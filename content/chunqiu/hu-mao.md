@@ -10,6 +10,8 @@ birthAccuracy: unknown
 death: -632
 deathAccuracy: approx
 deathNote: 生卒不详；以僖公二十八年城濮之战（前632）为末见可系年活动，非寿数。《左传》僖公三十一年疏引《晋语》只记其后已卒。
+activePlaces:
+  - chengpu
 title: 晋上军将，城濮之役
 sources:
   - work: 今本竹書紀年

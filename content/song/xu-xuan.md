@@ -7,6 +7,7 @@ gender: male
 polity:
   - song
 birthAccuracy: unknown
+birthPlaceId: yangzhou
 death: 991
 deathAccuracy: approx
 deathNote: 此年为可见活动年（任官年），非卒年、非寿数。淳化二年，庐州女僧道安诬铉奸私事，铉贬静难行军司马（raw/宋/宋史/卷441.md:66）。本传其后「书讫而卒，年七十六」，无卒年。
@@ -15,6 +16,14 @@ sources:
   - work: 宋史
     part: 文苑三
     kind: classic
+works:
+  - id: ji-shen-lu
+    title: 稽神录
+    kind: book
+    sources:
+      - work: 宋史
+        part: 卷二百零六·艺文五
+        kind: classic
 ---
 
 徐铉字鼎臣，扬州广陵人。十岁能写文章，不妄交游，与韩熙载齐名，江东并称“韩、徐”。先在吴国任校书郎，后仕南唐李氏父子，试任知制诰，与宰相宋齐丘不合。因评议军中文檄用典不当，汤悦与宋齐丘诬称徐铉、弟徐锴泄露机密；徐铉因此贬泰州司户掾，徐锴被贬乌江尉，不久兄弟二人复职。

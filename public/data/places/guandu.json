@@ -125,7 +125,7 @@
       "roles": [
         "event",
         "experience",
-        "origin"
+        "active"
       ],
       "sampleNote": "官渡之战",
       "sampleYear": 200
@@ -156,6 +156,7 @@
           "wei"
         ],
         "gender": "male",
+        "birthPlaceId": "wuwei",
         "lane": ""
       },
       "roles": [
@@ -190,11 +191,15 @@
           "wei"
         ],
         "gender": "male",
+        "activePlaces": [
+          "guandu"
+        ],
         "lane": ""
       },
       "roles": [
         "event",
-        "experience"
+        "experience",
+        "active"
       ],
       "sampleNote": "官渡之战",
       "sampleYear": 200
@@ -225,11 +230,16 @@
           "han"
         ],
         "gender": "male",
+        "activePlaces": [
+          "luoyang",
+          "guandu"
+        ],
         "lane": ""
       },
       "roles": [
         "event",
-        "experience"
+        "experience",
+        "active"
       ],
       "sampleNote": "官渡之战",
       "sampleYear": 200
@@ -266,7 +276,7 @@
       },
       "roles": [
         "experience",
-        "origin"
+        "active"
       ],
       "sampleNote": "官渡力战斩淳于琼",
       "sampleYear": 200
@@ -303,7 +313,7 @@
         "lane": ""
       },
       "roles": [
-        "origin"
+        "active"
       ]
     },
     {
@@ -337,7 +347,7 @@
         "lane": ""
       },
       "roles": [
-        "origin"
+        "active"
       ]
     }
   ],

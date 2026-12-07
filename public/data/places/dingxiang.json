@@ -182,7 +182,7 @@
       },
       "roles": [
         "experience",
-        "origin"
+        "active"
       ],
       "sampleNote": "从卫青击匈奴，知水草处，封博望侯",
       "sampleYear": -123
@@ -211,10 +211,15 @@
           "han"
         ],
         "gender": "male",
+        "activePlaces": [
+          "dingxiang",
+          "mobei"
+        ],
         "lane": ""
       },
       "roles": [
-        "experience"
+        "experience",
+        "active"
       ],
       "sampleNote": "漠北之战，以左将军出定襄",
       "sampleYear": -119
@@ -294,7 +299,7 @@
       "roles": [
         "event",
         "experience",
-        "origin"
+        "active"
       ],
       "sampleNote": "漠北失道，不愿对刀笔吏自刎",
       "sampleYear": -119
@@ -379,7 +384,7 @@
       "roles": [
         "event",
         "experience",
-        "origin"
+        "active"
       ],
       "sampleNote": "漠北围单于，追至赵信城",
       "sampleYear": -119
@@ -449,10 +454,8 @@
         "lane": ""
       },
       "roles": [
-        "origin"
-      ],
-      "sampleNote": "按《资治通鉴》的卒年632及《旧唐书》本传的享年三十九，以虚岁逆推：632−39＋1＝594。《新唐书》本传作四十九岁，以同一卒年推得584；若从《贞观政要》的卒年，两种推算均后移一年。",
-      "sampleYear": 594
+        "active"
+      ]
     },
     {
       "person": {
@@ -485,10 +488,8 @@
         "lane": ""
       },
       "roles": [
-        "origin"
-      ],
-      "sampleNote": "本传唯记永淳元年四月卒年六十四，生年据此逆推，非原文明载。",
-      "sampleYear": 619
+        "active"
+      ]
     },
     {
       "person": {
@@ -559,7 +560,7 @@
       "roles": [
         "event",
         "experience",
-        "origin"
+        "active"
       ],
       "sampleNote": "三千轻骑夜袭定襄，覆灭东突厥",
       "sampleYear": 629
@@ -639,7 +640,7 @@
       },
       "roles": [
         "experience",
-        "origin"
+        "active"
       ],
       "sampleNote": "从李靖袭定襄，二百骑乘雾破颉利牙帐",
       "sampleYear": 630

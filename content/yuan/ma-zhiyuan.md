@@ -13,6 +13,7 @@ primary: drama
 birth: 1250
 birthAccuracy: approx
 birthNote: 元人传记不载生年，近人考订约在一二五〇年前后。
+birthPlaceId: beijing
 death: 1321
 deathAccuracy: approx
 deathNote: 一说卒于一三二一或一三二四年，此处采一三二一说。

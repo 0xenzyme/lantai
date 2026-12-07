@@ -14,6 +14,8 @@ birth: 503
 birthAccuracy: exact
 death: 559
 deathAccuracy: exact
+activePlaces:
+  - nanjing
 title: 代梁建陈，平侯景而定江左
 tags:
   - 南朝

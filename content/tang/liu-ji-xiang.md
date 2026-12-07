@@ -10,6 +10,7 @@ categories:
   - chancellor
 primary: chancellor
 birthAccuracy: unknown
+birthPlaceId: jiangling
 death: 645
 deathAccuracy: exact
 deathNote: 旧唐书本纪系贞观十九年十二月赐死，与幸并州同月；新唐书本纪与宰相表书十二月庚申。庚申已入公元646年1月。通行干支换算，儒略历为646年1月18日，格里历为646年1月21日。资治通鉴只把贞观十九年整年标为公元六四五年。定州辅太子在二月，仍属645年。

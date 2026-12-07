@@ -13,6 +13,8 @@ birthNote: 后汉书本传不载生年与寿数，birth 留空，accuracy 作 un
 death: 195
 deathAccuracy: approx
 deathNote: 本传但云「会李傕杀樊稠，而郭汜又自疑，与傕相攻……汜不肯，遂留质儁等。儁素刚，即日发病卒」；傕杀稠在献帝纪兴平二年二月，故卒年系约195年。
+activePlaces:
+  - luoyang
 title: 与皇甫嵩同平黄巾，见质发病卒
 tags:
   - 东汉

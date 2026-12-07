@@ -15,6 +15,8 @@ birthNote: 原典不载生年。据宋史本传「淳熙十三年十一月薨，
 death: 1186
 deathAccuracy: exact
 deathNote: 宋史本传载淳熙十三年（1186）十一月薨；孝宗本纪系十二月甲午薨。年份两处一致作1186，月次两存，从本传。
+activePlaces:
+  - nanjing
 title: 孝宗朝直臣宰相
 tags:
   - 宋

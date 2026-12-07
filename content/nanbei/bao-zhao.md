@@ -37,6 +37,14 @@ works:
       - work: 宋书
         part: 卷051·附鲍照
         kind: classic
+  - id: baozhao-ji
+    title: 鲍照集
+    kind: book
+    note: 《隋书·经籍志》著录鲍照别集十卷，又记梁时所录为六卷。
+    sources:
+      - work: 隋书
+        part: 卷35·经籍志·别集
+        kind: classic
 experiences:
   - id: bao-zhao-heqing
     label: 撰河清颂

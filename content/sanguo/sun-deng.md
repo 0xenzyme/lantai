@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: 241
 deathAccuracy: exact
 deathNote: 本传「立凡二十一年，年三十三卒」，death 系卒年陈述，不另逆推生年。
+activePlaces:
+  - wuchang
 title: 吴太子，宽厚得士心
 tags:
   - 三国

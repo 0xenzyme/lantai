@@ -10,6 +10,8 @@ birthAccuracy: unknown
 death: -572
 deathAccuracy: approx
 deathNote: 卒年不详。《春秋左传正义》鲁襄公元年（前572）记彭城降晋，鱼石等被置于瓠丘。该年是活动下限，非寿数。
+activePlaces:
+  - xuzhou
 title: 宋国左师，奔楚后复入彭城
 sources:
   - work: 春秋左傳正義

@@ -7,6 +7,7 @@ gender: male
 polity:
   - tang
 birthAccuracy: unknown
+birthPlaceId: handan
 death: 699
 deathAccuracy: exact
 deathNote: 圣历二年（699）拜文昌左相，旬日而薨，年八十二。旧唐书卷6本纪作冬十月乙亥薨，新唐书宰相表作九月庚辰薨，月份有异。 — raw/唐/舊唐書/卷90.md:27

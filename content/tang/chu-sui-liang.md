@@ -72,6 +72,14 @@ works:
       - work: 新唐书
         part: 卷60·志第五十 艺文四
         kind: classic
+  - id: yufu-caoji-xiaokai
+    title: 御府草迹小楷影本
+    kind: calligraphy
+    note: 太宗搜求二王、张芝等人的书迹。收入御府的草书，命褚遂良用小楷影写。太宗另命魏征和褚遂良在卷尾各自署名。
+    sources:
+      - work: 新唐书
+        part: 卷57·艺文一
+        kind: classic
 experiences:
   - id: qiju-shishu
     label: 迁起居郎

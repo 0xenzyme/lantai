@@ -14,6 +14,9 @@ birthAccuracy: approx
 birthNote: 旧唐书与旧纪载贞元二十年夏四月辛酉卒，时年六十五；新传只作卒、年六十五。贞元二十年为804。以虚岁由卒年倒推约740，原典不载生年。
 death: 804
 deathAccuracy: exact
+activePlaces:
+  - suzhou
+  - changsha
 title: 德宗相，罢别头贡举与考判官，疏论两税配钱
 tags:
   - 唐

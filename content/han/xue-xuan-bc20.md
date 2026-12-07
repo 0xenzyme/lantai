@@ -15,6 +15,8 @@ birthNote: 生年不详
 death: -20
 deathAccuracy: approx
 deathNote: 《汉书·薛宣朱博传》鸿嘉元年（前 20）册免，「君为丞相，出入六年」；后复征复爵，坐善淳于长罢，卒于家，卒年无确载。取免相之年为活动下限，非寿数。
+activePlaces:
+  - changan
 title: 东海循吏，以文法至丞相
 tags:
   - 西汉

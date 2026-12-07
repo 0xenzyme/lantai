@@ -15,6 +15,9 @@ birthAccuracy: approx
 birthNote: 旧唐书本传记天宝初入奏，玄宗问年，对曰“四十矣”，新唐书本传记生先禄山一日；三书都没有生年，703 是据“年四十”逆推的约数，不是确切生年。思明除日生、禄山岁日生，分属相邻两年，并非同岁。
 death: 761
 deathAccuracy: exact
+activePlaces:
+  - beijing
+  - luoyang
 title: 范阳节度使、大燕皇帝，反唐降唐再叛，相州解围终弑于子
 tags:
   - 唐

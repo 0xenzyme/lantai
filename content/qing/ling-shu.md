@@ -8,6 +8,7 @@ polity:
   - qing
 birth: 1775
 birthAccuracy: exact
+birthPlaceId: yangzhou
 death: 1829
 deathAccuracy: exact
 title: 公羊名家，常州学派

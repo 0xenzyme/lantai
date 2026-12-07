@@ -31,6 +31,23 @@ sources:
   - work: 资治通鉴
     part: 卷093·晋纪十五·鹹和元年
     kind: classic
+works:
+  - id: baopuzi
+    title: 抱朴子
+    kind: book
+    note: 葛洪取自己的号为书名，分内、外篇；内篇谈黄白之术，外篇多所辩难。
+    sources:
+      - work: 晋书
+        part: 卷72·葛洪传
+        kind: classic
+  - id: zhouhou-yaojifang
+    title: 肘后要急方
+    kind: book
+    note: 《晋书》本传列葛洪医方，记此书四卷，另有百卷的《金匮药方》。
+    sources:
+      - work: 晋书
+        part: 卷72·葛洪传
+        kind: classic
 ---
 
 葛洪字稚川，丹阳句容人，祖父葛系任吴大鸿胪，父葛悌在吴亡后入晋，任邵陵太守。葛洪少年好学但家贫，亲自砍柴换纸笔，夜里抄书诵读，因此以儒学知名。他性情木讷、寡欲，不求荣利，也不热衷棋局与樗蒲；闭门却扫，不事交游。在余杭山见何幼道、郭文举时，只是相见无言。他曾为求书问义远行数千里，广览典籍，尤其喜好神仙导养之术。

@@ -10,6 +10,7 @@ categories:
   - chancellor
 primary: chancellor
 birthAccuracy: unknown
+birthPlaceId: changan
 death: 642
 deathAccuracy: exact
 title: 贞观十六年卒

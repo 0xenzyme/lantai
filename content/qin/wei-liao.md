@@ -11,6 +11,7 @@ categories:
   - military-theory
 primary: scholar
 birthAccuracy: unknown
+birthPlaceId: kaifeng
 death: -237
 deathAccuracy: approx
 deathNote: 生卒无明文。《史记·秦始皇本纪》记大梁人尉缭来说秦王政，事在公元前237年。取-237为活动年，非寿数。

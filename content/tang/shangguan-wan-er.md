@@ -24,6 +24,18 @@ sources:
   - work: 旧唐书
     part: 后妃传·上官昭容
     kind: classic
+works:
+  - id: shangguan-zhaorong-ji
+    title: 上官昭容集
+    kind: book
+    note: 玄宗命人收集上官婉儿的诗文，编为二十卷，由张说作序。《新唐书》以她的位号“昭容”著录。
+    sources:
+      - work: 旧唐书
+        part: 卷51·上官昭容传
+        kind: classic
+      - work: 新唐书
+        part: 卷60·艺文四
+        kind: classic
 experiences:
   - id: assist-memorials
     label: 圣历后参决表奏

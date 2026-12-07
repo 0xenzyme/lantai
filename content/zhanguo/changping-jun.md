@@ -14,6 +14,8 @@ birthAccuracy: unknown
 death: -223
 deathAccuracy: exact
 deathNote: 《史記·秦始皇本紀》分記始皇二十三年項燕立昌平君為荊王、二十四年秦軍破荊而昌平君死；《資治通鑑·卷007》二十四年標前223年，但未直記昌平君之死。以本紀死事配通鑑絕對年，定卒年前223；不把二十三年立王誤作卒年。
+activePlaces:
+  - xianyang
 title: 秦廷任官，楚将项燕拥立为荆王
 tags:
   - 秦国

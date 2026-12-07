@@ -16,6 +16,8 @@ birthNote: 原典不载生年。本传仅记卒时年仅四十，《明史·太�
 death: 1369
 deathAccuracy: exact
 deathNote: 《明史·太祖本纪》洪武二年秋七月己亥"鄂国公常遇春卒于军"；本传载师还次柳河川，暴疾卒，年仅四十。
+activePlaces:
+  - poyanghu
 title: 明开国名将，追封开平王
 tags:
   - 明

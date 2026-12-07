@@ -14,6 +14,10 @@ placeNow: 今北京
 polity:
   - minguo
 result: 拒签和约，曹汝霖、陆宗舆等免职
+causes:
+  - xinwenhua-yundong
+consequences:
+  - gongchandang-chengli
 aliases:
   - 五四爱国运动
 sources:

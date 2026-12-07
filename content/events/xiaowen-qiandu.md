@@ -11,6 +11,9 @@ yearAccuracy: exact
 yearNote: 太和十七年（493）以南伐为名定迁都之计，十八年（494）正式定都；禁胡服、断北语、改姓元等汉化诏令延续至 496 年。
 place: 洛阳
 placeNow: 今河南洛阳
+placeIds:
+  - datong
+  - luoyang
 polity:
   - bei
 people:
@@ -18,6 +21,7 @@ people:
 result: 北魏都城由平城迁洛阳，汉化改革全面推行
 consequences:
   - liuzhen-zhiluan
+  - longmen-shiku
 aliases:
   - 孝文汉化
   - 孝文帝迁都洛阳

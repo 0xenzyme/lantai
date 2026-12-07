@@ -24,6 +24,8 @@ commanders:
     side: qi
 result: 田单以火牛阵大破燕军，尽复齐七十余城，迎齐襄王入临淄
 parent: leyifa-qi
+causes:
+  - leyifa-qi
 sources:
   - work: 资治通鉴
     kind: classic

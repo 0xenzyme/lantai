@@ -26,6 +26,14 @@ sources:
   - work: 明史
     part: 于谦传
     kind: classic
+works:
+  - id: yu-qian-zouyi
+    title: 于谦奏议
+    kind: book
+    sources:
+      - work: 明史
+        part: 卷99·艺文四
+        kind: classic
 experiences:
   - id: tumu-zhibian
     label: 土木之变

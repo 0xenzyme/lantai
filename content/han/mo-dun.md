@@ -15,6 +15,9 @@ birthNote: 生年不详
 death: -174
 deathAccuracy: approx
 deathNote: 卒年《史记》不著明文，由与孝文帝通书及老上单于继立排比当前 174，为约数。
+activePlaces:
+  - taiyuan
+  - baideng
 title: 匈奴单于，鸣镝弑父自立，统一草原
 tags:
   - 匈奴

@@ -13,6 +13,7 @@ primary: chancellor
 birth: 1601
 birthAccuracy: approx
 birthNote: 本传不载生年；万历二十九年进士（1601）仅为最迟可证的活动下限，不是出生年，也不按登第年龄推算寿数。
+birthPlaceId: shaoxing
 death: 1641
 deathAccuracy: approx
 deathNote: 本传未明载卒年；记崇祯四年（1631）辞去、家居十年而卒，据此约推为 1641，仍属推算而非确年。

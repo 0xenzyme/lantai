@@ -11,6 +11,7 @@ categories:
 birth: 952
 birthAccuracy: approx
 birthNote: 《宋史》卷242仅记开宝元年立后时年十七、至道元年卒时年四十四；按卒年虚岁倒推约生于952，非明载生年。
+birthPlaceId: luoyang
 death: 995
 deathAccuracy: exact
 title: 太祖末年的中宫

@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: 1884
 deathAccuracy: exact
 deathNote: 清史稿·卷507·畴人传·李善兰：咸丰初客上海，与伟烈亚力同译几何原本后九卷、代微积拾级，粤匪陷吴越后依曾国藩军中，同治七年用巡抚郭嵩焘荐征入同文馆，充算学总教习、总理衙门章京，授户部郎中、三品卿衔，「光绪十年，卒于官，年垂七十」。年号明载，即 1884 年。「年垂七十」是举成数而非确岁，故生年不上推。
+activePlaces:
+  - shanghai
 title: 晚清算学名家
 aliases:
   - 壬叔
@@ -21,6 +23,23 @@ sources:
   - work: 清史稿
     part: 卷507·畴人传·李善兰
     kind: classic
+works:
+  - id: jihe-yuanben
+    title: 几何原本
+    kind: book
+    note: 与伟烈亚力合译后九卷，续明代所译前六卷。
+    sources:
+      - work: 清史稿
+        part: 卷507·李善兰
+        kind: classic
+  - id: daiweiji-shiji
+    title: 代微积拾级
+    kind: book
+    note: 与伟烈亚力合译罗密士的算学著作，合代数、微分、积分为一书。
+    sources:
+      - work: 清史稿
+        part: 卷507·李善兰
+        kind: classic
 ---
 
 李善兰，字壬叔，浙江海宁人，诸生。从陈奂受经，而对算术尤为专好；十岁已通《九章》，后来读《测圆海镜》《句股割圜记》，学问更进。他曾怀疑割圆法并非自然之理，经精思得到自己的理解；清史稿称他把算术中的繁密法则归于“一贯”的原理，并记他与戴煦、张文虎、徐有壬、汪曰桢等明算家交好。

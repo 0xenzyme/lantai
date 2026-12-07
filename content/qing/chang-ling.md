@@ -14,6 +14,8 @@ birthNote: 清史稿·卷367·长龄传：道光十七年（1837）「以八十�
 death: 1838
 deathAccuracy: exact
 deathNote: 清史稿·卷367·长龄传记道光十七年（1837）以病乞休、以八十寿晋一等公爵，接书「次年，卒」，即道光十八年（1838），谥文襄。卒年据原传明确的相对纪年系定，标 exact。
+activePlaces:
+  - kashgar
 title: 道光朝扬威将军
 aliases:
   - 懋亭

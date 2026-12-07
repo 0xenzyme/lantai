@@ -10,6 +10,8 @@ birthAccuracy: unknown
 death: -250
 deathAccuracy: approx
 deathNote: 《資治通鑑》卷006孝文王元年（前250）記魯仲連書諭聊城燕將，後逃隱海上；前250為較晚活動年，非死亡年。《史記·魯仲連鄒陽列傳》另記其在邯鄲拒帝秦及聊城事，無生卒年。
+activePlaces:
+  - handan
 title: 齐士，拒帝秦并解聊城之围
 sources:
   - work: 史記

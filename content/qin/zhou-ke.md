@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -204
 deathAccuracy: approx
 deathNote: 汉书高帝纪系荥阳城破、生得周苛于高祖三年六月，史记张丞相列传作「汉王四年」；取前 204 年，系年有异说，非寿数，故不作 exact。
+activePlaces:
+  - xingyang
 title: 汉御史大夫，荥阳烹死
 tags:
   - 秦末

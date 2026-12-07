@@ -17,6 +17,9 @@ birthNote: 注引会为其母张氏所作传，称黄初六年生会。资治通
 death: 264
 deathAccuracy: exact
 deathNote: 本传记景元五年正月十八日为乱兵所杀，时年四十。三少帝纪系于咸熙元年春正月。资治通鉴咸熙元年即264年。
+activePlaces:
+  - shouchun
+  - jiange
 title: 魏司徒，与邓艾灭蜀而反
 tags:
   - 三国

@@ -11,9 +11,13 @@ categories:
   - official
 primary: general
 birthAccuracy: unknown
+birthPlaceId: taiyuan
 death: 259
 deathAccuracy: exact
 deathNote: 本传明书甘露四年（259年）薨，谥穆侯。《高贵乡公纪》夏六月司空王昶薨，不书日。
+activePlaces:
+  - luoyang
+  - jiangling
 title: 魏司空、征南大将，著治论
 tags:
   - 三国

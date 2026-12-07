@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: 219
 deathAccuracy: exact
 deathNote: 本传系建安二十四年正月，刘备夜烧围鹿角，渊分兵救张郃时为备所袭战死；谥愍侯。《资治通鉴》卷068将建安二十四年系公元219年。
+activePlaces:
+  - changan
 title: 魏征西将军，定军山阵殁
 tags:
   - 三国

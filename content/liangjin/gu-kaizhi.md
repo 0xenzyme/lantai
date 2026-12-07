@@ -25,6 +25,23 @@ sources:
   - work: 晋书
     part: 顾恺之传
     kind: classic
+works:
+  - id: pei-kai-xiang
+    title: 裴楷像
+    kind: painting
+    note: 顾恺之画裴楷，在颊上添了三根毫毛。看画的人觉得，这几笔格外传神。
+    sources:
+      - work: 晋书
+        part: 卷92·顾恺之传
+        kind: classic
+  - id: xie-kun-xiang
+    title: 谢鲲像
+    kind: painting
+    note: 顾恺之把谢鲲画在岩石之间，说此人适合置身丘壑。
+    sources:
+      - work: 晋书
+        part: 卷92·顾恺之传
+        kind: classic
 ---
 
 顾恺之字长康，晋陵无锡人，父悦之任尚书左丞。他博学有才气，曾作《筝赋》，自比嵇康琴赋，认为识者会因作品高奇而看重。桓温引他为大司马参军，十分亲近；桓温去世后，顾恺之拜墓作诗，答问时把自己的哭声比作震雷、泪水比作倾河。后来他任殷仲堪参军，也深受眷顾。

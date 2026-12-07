@@ -18,6 +18,8 @@ people:
   - zheng-he
   - zhu-di
 result: 舟师出使西洋，返回年没有写入
+causes:
+  - jingnan-zhiyi
 aliases:
   - 三保太监下西洋
 sources:

@@ -12,6 +12,8 @@ birthNote: 《新五代史》卷66、《十国春秋》卷068均记开运四年�
 death: 947
 deathAccuracy: exact
 deathNote: 《新五代史》卷66和《十国春秋》卷068明载开运四年（947）卒。
+activePlaces:
+  - changsha
 title: 楚文昭王，立铜柱
 sources:
   - work: 资治通鉴

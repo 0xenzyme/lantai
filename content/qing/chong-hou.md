@@ -12,6 +12,8 @@ birthNote: 清史稿卷446作「十九年，卒，年六十有七」；十九年
 death: 1893
 deathAccuracy: approx
 deathNote: 清史稿卷446作「十九年，卒，年六十有七」；十九年指光绪十九年，即 1893，年岁为虚岁，故系年标 approx。raw/清/清史稿/卷446.md:40
+activePlaces:
+  - tianjin
 title: 晚清办洋务大臣
 sources:
   - work: 清史稿

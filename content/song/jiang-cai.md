@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: 1276
 deathAccuracy: exact
 deathNote: 本传系泰州被执、剮之扬州于七月，其前文云「明年正月，宋亡」，即德祐二年（1276）；《续资治通鉴》卷183亦系泰州事于七月，其后方书八月己巳。
+activePlaces:
+  - yangzhou
 title: 死守扬州的抗元将
 tags:
   - 宋

@@ -34,6 +34,18 @@ sources:
   - work: 史記
     part: 儒林列傳
     kind: classic
+works:
+  - id: sangfu-zhuan
+    title: 丧服传
+    kind: book
+    note: 《隋书·经籍志》把《丧服》一篇的传授追溯到子夏，并记其后诸儒为之作注，经传也有单行本。
+    sources:
+      - work: 隋书
+        part: 卷32·经籍志·礼
+        kind: classic
+      - work: 清史稿
+        part: 卷482·刘逢禄传
+        kind: classic
 experiences:
   - id: zixia-wenshi
     label: 问孔子诗与礼的先后

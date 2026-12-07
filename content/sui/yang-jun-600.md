@@ -15,6 +15,8 @@ birthNote: 本传开皇二年春拜官「时年十二」，逆推约生于571年
 death: 600
 deathAccuracy: exact
 deathNote: 传文「二十年六月，薨于秦邸」；高祖纪系于六月丁丑。传不书享年。
+activePlaces:
+  - yangzhou
 title: 秦王，伐陈为山南道行军元帅，坐奢纵免官
 tags:
   - 隋

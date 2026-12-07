@@ -11,6 +11,8 @@ yearAccuracy: exact
 yearNote: 《晋书·武帝纪》：泰始元年（即咸熙二年）冬十二月丙寅设坛南郊、升坛受禅。按中国纪年口径为 265 年（泰始元年，本地原典旁注亦作 265 年），换算儒略历为 266 年 2 月 8 日。year 取中国纪年口径 265，与 run 窗口「西晋 265–316」一致；approval gate 如统一取公历口径可改 266。
 place: 洛阳
 placeNow: 今河南洛阳
+placeIds:
+  - luoyang
 polity:
   - wei
   - jin
@@ -18,6 +20,8 @@ people:
   - sima-yan
   - sima-zhao
 result: 曹魏禅让，司马炎即皇帝位，国号晋，改元泰始，定都洛阳；西晋开始
+causes:
+  - huainan-sanpan
 tags:
   - dynasty-change
   - abdication

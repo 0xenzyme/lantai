@@ -15,6 +15,8 @@ birthAccuracy: approx
 birthNote: 新唐書·卷100 作「貞觀元年卒，贈絳州刺史，諡曰敬」而前書「年八十」（raw/唐/新唐書/卷100.md:73），生年由卒年與年數上推，非以年數為壽數；舊唐書·卷63 亦作「貞觀元年卒」。
 death: 627
 deathAccuracy: exact
+activePlaces:
+  - zhangye
 title: 经营西域的能臣
 tags:
   - 隋

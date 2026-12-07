@@ -14,6 +14,9 @@ birthAccuracy: approx
 birthNote: 本传记卒时年五十四，上推生年约一二三四年。
 death: 1287
 deathAccuracy: exact
+activePlaces:
+  - xiangyang
+  - yangzhou
 title: 襄阳之役的主将
 tags:
   - 元

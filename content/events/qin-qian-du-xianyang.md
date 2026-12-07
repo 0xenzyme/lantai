@@ -11,9 +11,13 @@ yearAccuracy: approx
 yearNote: 秦孝公十二年作冀阙、徙都咸阳；《史记·商君列传》与《秦本纪》所记略异，通以约公元前350年。变法为商鞅主之，迁都附见。
 place: 咸阳
 placeNow: 今陕西咸阳东
+placeIds:
+  - xianyang
 polity:
   - qin
 result: 秦都自栎阳徙咸阳，据泾渭之会以临山东
+causes:
+  - shangyang-bianfa
 aliases:
   - 徙都咸阳
 sources:

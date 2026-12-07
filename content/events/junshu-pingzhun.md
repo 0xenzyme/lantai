@@ -18,6 +18,8 @@ people:
   - liu-che
   - sang-hongyang
 result: 郡国调运土产，京师平准按市价贵卖贱买
+consequences:
+  - yantie-huiyi
 sources:
   - work: 资治通鉴
     part: 卷二十·汉纪

@@ -14,6 +14,8 @@ yearAccuracy: exact
 yearNote: 通鉴卷3慎靓王三年（前318）：『楚、趙、魏、韓、燕同伐秦，攻函谷關。秦人出兵逆之，五國之師皆敗走。』次年（前317）秦败韩师于修鱼、斩首八万级，首次合纵瓦解。
 place: 函谷关
 placeNow: 今河南省灵宝市北（函谷关故址）
+placeIds:
+  - hanguguan
 belligerents:
   - qin
   - chu

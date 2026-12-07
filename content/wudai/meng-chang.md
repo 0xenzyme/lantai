@@ -11,8 +11,11 @@ categories:
   - falling
 birth: 919
 birthAccuracy: exact
+birthPlaceId: taiyuan
 death: 965
 deathAccuracy: exact
+activePlaces:
+  - chengdu
 title: 后蜀后主，芙蓉锦城，桃符留句
 tags:
   - 十国

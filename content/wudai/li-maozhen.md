@@ -14,6 +14,8 @@ birthAccuracy: approx
 birthNote: 《新五代史》记同光二年（924）卒年六十九，按虚岁逆推约生于856年。
 death: 924
 deathAccuracy: exact
+activePlaces:
+  - fengxiang
 title: 据凤翔称岐王，挟昭宗抗梁的唐末节帅
 tags:
   - 唐末

@@ -13,6 +13,7 @@ primary: regent
 birth: 753
 birthAccuracy: approx
 birthNote: 生年近人系于天宝十二年（753），传世文献无明记
+birthPlaceId: shaoxing
 death: 806
 deathAccuracy: exact
 title: 顺宗朝在翰林裁决政事，谋收神策军兵权

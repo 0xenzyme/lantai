@@ -12,6 +12,9 @@ birthAccuracy: unknown
 death: -240
 deathAccuracy: exact
 deathNote: 《史記·秦始皇本紀》《蒙恬列傳》均载蒙骜卒于始皇七年；《資治通鑑》系始皇七年于前240，故定前240。
+activePlaces:
+  - xingyang
+  - taiyuan
 title: 秦将，蒙氏三世之祖
 tags:
   - 秦国

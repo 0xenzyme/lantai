@@ -13,6 +13,8 @@ yearAccuracy: exact
 yearNote: 建兴四年十一月乙未（公历 316 年 12 月 11 日）愍帝司马邺乘羊车、肉袒衔壁、舆榇出降于刘曜；辛丑蒙尘平阳。
 place: 长安
 placeNow: 今陕西西安
+placeIds:
+  - changan
 belligerents:
   - jin
   - shiliuguo

@@ -15,6 +15,8 @@ birthNote: 两唐书只记大历三年卒、年六十四，不记生年。705按
 death: 768
 deathAccuracy: exact
 deathNote: 旧唐书本传书大历三年六月薨、年六十四，代宗纪书是月庚子卒。通鉴大历三年岁首为公元七六八年，本卷不载其卒。
+activePlaces:
+  - yangzhou
 title: 河池拜相，中书令，节度淮南，谥昭襄
 tags:
   - 唐

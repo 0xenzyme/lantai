@@ -10,6 +10,8 @@ birthAccuracy: unknown
 death: -620
 deathAccuracy: exact
 deathNote: 《春秋左傳正義》卷18文公七年（前620）记乱兵「殺公孫固、公孫鄭於公宮」，为明确卒年。
+activePlaces:
+  - shangqiu
 title: 宋大司马，谏战与告急
 sources:
   - work: 春秋左傳正義

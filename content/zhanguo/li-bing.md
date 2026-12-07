@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -250
 deathAccuracy: approx
 deathNote: 《華陽國志·蜀志》記周滅後秦孝文王以李冰為蜀守；《六國年表》前250列秦孝文王元年。現代校注推任守或在前256至前250，故以前250為任蜀守的約位，不是可考卒年或壽數。
+activePlaces:
+  - chengdu
 title: 秦蜀守，开凿成都二江
 tags:
   - 秦

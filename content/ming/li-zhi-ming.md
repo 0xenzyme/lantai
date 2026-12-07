@@ -12,6 +12,7 @@ primary: thinker
 birth: 1527
 birthAccuracy: approx
 birthNote: 明史附传（卷221 耿定向传后）不载生年；1527 沿用原稿据袁中道《李温陵传》及其自述行迹上推之数，非原典明文。
+birthPlaceId: quanzhou
 death: 1602
 deathAccuracy: approx
 deathNote: 明史卷241 张问达劾其「邪说惑众」，卷221 称「逮死狱中」，事叙于万历三十年十月之前；1602 从诸家校记，本纪不系年。自刭之说出袁中道《李温陵传》，明史不书死状。

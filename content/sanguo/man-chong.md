@@ -14,6 +14,9 @@ birthAccuracy: unknown
 death: 242
 deathAccuracy: exact
 deathNote: 《三国志·魏书·满宠传》载正始三年薨。
+activePlaces:
+  - xiangyang
+  - jiangling
 title: 魏太尉，筑合肥新城
 tags:
   - 三国

@@ -16,6 +16,9 @@ birthNote: 本传不载生年，只记逊卒时年二十。《吴主传》在赤
 death: 274
 deathAccuracy: exact
 deathNote: 本传记凤皇三年秋卒。《孙皓传》在凤皇三年秋七月遣使条后书大司马陆抗卒。《资治通鉴》卷八十系于晋泰始十年，年下注明公元二七四年。
+activePlaces:
+  - jiujiang
+  - yiling
 title: 大司马、荆州牧，西陵诛步阐
 tags:
   - 三国

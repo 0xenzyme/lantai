@@ -16,6 +16,8 @@ birthNote: 本纪只记太熙元年崩、时年五十五，不载生年。按虚
 death: 290
 deathAccuracy: exact
 deathNote: 本纪明载太熙元年夏四月己酉崩于含章殿，时年五十五。太熙元年即公元290年。
+activePlaces:
+  - luoyang
 title: 晋武帝，受魏禅，灭吴一天下
 tags:
   - 三国

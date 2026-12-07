@@ -15,6 +15,11 @@ birthAccuracy: approx
 birthNote: 《项羽本纪》：初起时年二十四。起兵在前 209 年，据此推生于前 232 年前后，史无明载。
 death: -202
 deathAccuracy: exact
+activePlaces:
+  - suzhou
+  - julu
+  - xuzhou
+  - gaixia
 title: 西楚霸王，巨鹿破釜沉舟，垓下乌江自刎
 tags:
   - 秦末

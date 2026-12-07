@@ -137,11 +137,9 @@ function mergePerson(registry: RegistryPerson, overlay: PersonOverlay, ranks: Ma
   };
   if (registry.birth !== undefined) person.birth = registry.birth;
   if (registry.death !== undefined) person.death = registry.death;
-  if (registry.birthNote) person.birthNote = registry.birthNote;
-  if (registry.deathNote) person.deathNote = registry.deathNote;
+  // 与传记正文一样，生卒年说明只在人物详情中下发，年表卡片打开时按需读取。
   const title = overlay.title ?? registry.title;
   if (title) person.title = title;
-  // 传记正文只在人物详情中下发；年表卡片打开时按需读取，专题载荷不重复承载。
   const tags = overlay.tags ?? registry.tags;
   if (tags && tags.length > 0) person.tags = tags;
   if (registry.categories && registry.categories.length > 0) person.categories = registry.categories;
@@ -439,13 +437,24 @@ function matchesPlaceTerm(text: string, term: string): boolean {
 }
 
 /** 仅按明确无歧义专名与别名匹配地点，排除单字简称及「京师」「东都」「天下」「江南」等泛称。 */
-export function resolvePlaceIdsForText(text: string | undefined, places: readonly PlaceRecord[]): string[] {
+export function resolvePlaceIdsForText(
+  text: string | undefined,
+  places: readonly PlaceRecord[],
+  year?: number,
+): string[] {
   if (!text || !text.trim() || places.length === 0) return [];
   const normalized = text.trim();
   const matched: string[] = [];
   for (const place of places) {
     const modernStripped = place.modernName.startsWith('今') ? place.modernName.slice(1) : place.modernName;
-    const candidates = [place.name, place.modernName, modernStripped, ...(place.aliases ?? [])];
+    // 元代以后「武昌」多指今武汉（江夏），古武昌（今鄂州）仅按现代名或「鄂州」「鄂县」匹配。
+    const skipAncientWuchangName = place.id === 'wuchang' && year !== undefined && year >= 1277;
+    const candidates = [
+      ...(skipAncientWuchangName ? [] : [place.name]),
+      place.modernName,
+      modernStripped,
+      ...(place.aliases ?? []),
+    ];
     if (candidates.some((term) => matchesPlaceTerm(normalized, term))) {
       matched.push(place.id);
     }
@@ -462,7 +471,10 @@ export function compileEvent(
   const explicitPlaceIds = registry.placeIds ?? [];
   const resolvedPlaceIds =
     places.length > 0
-      ? [...resolvePlaceIdsForText(registry.place, places), ...resolvePlaceIdsForText(registry.placeNow, places)]
+      ? [
+          ...resolvePlaceIdsForText(registry.place, places, registry.year),
+          ...resolvePlaceIdsForText(registry.placeNow, places, registry.year),
+        ]
       : [];
   const placeIds = [...new Set([...explicitPlaceIds, ...resolvedPlaceIds])];
   return {
@@ -876,7 +888,7 @@ export function compileSearch(topics: Topic[], events: EventRecord[]): SearchRec
   return rows;
 }
 
-const PLACE_ROLE_ORDER: PlacePersonRole[] = ['event', 'experience', 'origin'];
+const PLACE_ROLE_ORDER: PlacePersonRole[] = ['event', 'experience', 'active', 'origin'];
 
 function buildPlaceDetails(data: PipelineData, events: EventRecord[]): PlaceDetail[] {
   const places = data.places ?? [];
@@ -891,19 +903,21 @@ function buildPlaceDetails(data: PipelineData, events: EventRecord[]): PlaceDeta
     Array<{ person: RegistryPerson; exp: NonNullable<RegistryPerson['experiences']>[number] }>
   >();
   const originHitsByPlace = new Map<string, RegistryPerson[]>();
+  const activeHitsByPlace = new Map<string, RegistryPerson[]>();
   const eventExpHitsByEvent = new Map<
     string,
     Array<{ person: RegistryPerson; exp: NonNullable<RegistryPerson['experiences']>[number] }>
   >();
   for (const person of data.people.values()) {
-    const originPlaces = new Set<string>([
-      ...(person.birthPlaceId ? [person.birthPlaceId] : []),
-      ...(person.activePlaces ?? []),
-    ]);
-    for (const placeId of originPlaces) {
-      const list = originHitsByPlace.get(placeId) ?? [];
+    if (person.birthPlaceId) {
+      const list = originHitsByPlace.get(person.birthPlaceId) ?? [];
       list.push(person);
-      originHitsByPlace.set(placeId, list);
+      originHitsByPlace.set(person.birthPlaceId, list);
+    }
+    for (const placeId of new Set(person.activePlaces ?? [])) {
+      const list = activeHitsByPlace.get(placeId) ?? [];
+      list.push(person);
+      activeHitsByPlace.set(placeId, list);
     }
     for (const exp of person.experiences ?? []) {
       if (exp.event) {
@@ -994,6 +1008,11 @@ function buildPlaceDetails(data: PipelineData, events: EventRecord[]): PlaceDeta
         entry.sampleYear = exp.year;
         entry.hasExpSample = true;
       }
+    }
+
+    for (const person of activeHitsByPlace.get(place.id) ?? []) {
+      const entry = ensureEntry(person);
+      entry.roles.add('active');
     }
 
     for (const person of originHitsByPlace.get(place.id) ?? []) {

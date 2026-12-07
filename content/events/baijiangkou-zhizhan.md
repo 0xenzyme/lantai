@@ -23,6 +23,8 @@ commanders:
 people:
   - liu-ren-gui
 result: 唐军大破百济复国军与倭国援军，百济复国势力覆灭
+causes:
+  - tang-mie-baiji
 sources:
   - work: 旧唐书
     part: 刘仁轨传、百济传

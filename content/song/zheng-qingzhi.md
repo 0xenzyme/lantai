@@ -12,6 +12,7 @@ primary: chancellor
 birth: 1176
 birthAccuracy: approx
 birthNote: 本传与理宗纪均不载生年；1176 系据卒于淳祐十一年（1251）、享年七十六（旧稿旧文，本传无载）逆推，虚岁上推，故降为 approx。
+birthPlaceId: ningbo
 death: 1251
 deathAccuracy: exact
 deathNote: 本传：淳祐十一年十一月丁酉退朝感寒疾，寻卒；理宗纪系薨于十一月庚戌，赠尚书令，追封魏郡王，谥忠定。淳祐十一年即公元 1251 年。

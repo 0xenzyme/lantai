@@ -9,6 +9,8 @@ polity:
 birthAccuracy: unknown
 death: 559
 deathAccuracy: exact
+activePlaces:
+  - taiyuan
 title: 北齐御史中尉，弹劾不避权贵
 tags:
   - 南北朝

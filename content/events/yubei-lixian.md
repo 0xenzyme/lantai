@@ -16,6 +16,8 @@ polity:
 people:
   - guang-xu
 result: 宣布预备立宪基础
+causes:
+  - qingmo-xinzheng
 aliases:
   - 仿行宪政
 sources:

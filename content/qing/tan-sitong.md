@@ -25,6 +25,21 @@ sources:
   - work: 清史稿
     part: 谭嗣同传
     kind: classic
+works:
+  - id: renxue
+    title: 仁学
+    kind: book
+    sources:
+      - work: 清史稿
+        part: 卷464·谭嗣同
+        kind: classic
+  - id: mangcangcangzhai-shiji
+    title: 莽苍苍斋诗集
+    kind: poetry
+    sources:
+      - work: 清史稿
+        part: 卷464·谭嗣同
+        kind: classic
 ---
 
 维新志士，著《仁学》；戊戌政变不肯逃，慷慨就义，为六君子之一。清史稿本传记谭嗣同字复生，湖南人，父亲谭继洵任湖北巡抚。传文称他“少倜傥有大志”，以“日新”为学术主旨，和父亲谨慎自守的性情不同。其后入新疆幕府，以捐纳取得知府资格，铨选江苏；陈宝箴巡抚湖南时，他回乡协助新政。梁启超倡办南学会，谭嗣同任会长，传文称每逢会期常有数百人到场，听他慷慨谈论时事而感动。这是本传对其地方经历、学会活动和声望的叙述。

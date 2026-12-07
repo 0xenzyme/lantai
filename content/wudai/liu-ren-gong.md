@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: 914
 deathAccuracy: exact
 deathNote: 《旧五代史》卷135明记天祐十一年正月晋王执刘仁恭父子至晋阳，随后将仁恭送至雁门山下处死；旧稿913年约卒实为幽州陷落之年。
+activePlaces:
+  - beijing
 title: 借晋兵据幽州，终被其子囚禁的卢龙节度使
 tags:
   - 十国

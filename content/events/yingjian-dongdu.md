@@ -22,6 +22,8 @@ people:
   - yang-da
   - yu-wen-kai
 result: 东京成，隋行两都制，政治重心东移
+causes:
+  - yangdi-jiwei
 aliases:
   - 营建东京
   - 建东都

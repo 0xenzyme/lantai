@@ -12,12 +12,16 @@ yearAccuracy: exact
 yearNote: 厉王奔彘与共和元年同为前841，《史记·周本纪》与《竹书纪年》一致，为中国确切纪年之始。
 place: 镐京（宗周）
 placeNow: 今陕西西安西南（沣镐遗址一带）
+placeIds:
+  - changan
 polity:
   - zhou
 people:
   - ji-hu
   - shao-hu
 result: 国人逐厉王奔彘，王权中断十四年；此后周天子权威大减。
+consequences:
+  - gonghe-xingzheng
 aliases:
   - 厉王奔彘
   - 彘之乱

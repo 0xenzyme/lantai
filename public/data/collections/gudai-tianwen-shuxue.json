@@ -286,6 +286,9 @@
         "qing"
       ],
       "gender": "male",
+      "activePlaces": [
+        "shanghai"
+      ],
       "lane": ""
     }
   ],
@@ -369,6 +372,12 @@
           "work": "旧唐书",
           "part": "卷一百九十一·方伎传·一行",
           "kind": "classic"
+        },
+        {
+          "work": "新唐书",
+          "part": "卷三十一·天文志",
+          "note": "改历所用的实测资料中，有浚仪岳台的日影和北极高度。",
+          "kind": "classic"
         }
       ]
     },
@@ -387,6 +396,9 @@
       "endYear": 1281,
       "endYearAccuracy": "exact",
       "endYearNote": "《元史》卷五十二《历志》记至元十七年（1280）冬历成、十八年（1281）颁行天下，故跨度终点取行用年 1281；同书卷一百六十四《王恂传》则记十七年历成后「以其年冬，颁行天下」。",
+      "placeIds": [
+        "beijing"
+      ],
       "polity": [
         "yuan"
       ],

@@ -11,6 +11,7 @@ categories:
   - falling
 primary: general
 birthAccuracy: unknown
+birthPlaceId: datong
 death: 1635
 deathAccuracy: exact
 deathNote: 庄烈帝本纪系其死于崇祯八年六月丙午，「曹文诏追贼至真宁之湫头镇，遇伏，力战死之」；本传亦载六月自宁州进兵，遇贼真宁湫头镇，力不支拔刀自刎死。生年原典不载，留空。

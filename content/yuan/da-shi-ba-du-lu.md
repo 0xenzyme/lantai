@@ -9,6 +9,8 @@ polity:
 birthAccuracy: unknown
 death: 1357
 deathAccuracy: exact
+activePlaces:
+  - xiangyang
 title: 世袭万户，克襄阳
 tags:
   - 元

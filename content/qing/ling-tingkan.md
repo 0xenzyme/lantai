@@ -8,6 +8,7 @@ polity:
   - qing
 birth: 1757
 birthAccuracy: exact
+birthPlaceId: huizhou
 death: 1809
 deathAccuracy: exact
 title: 礼学名家，以礼代理

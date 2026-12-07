@@ -14,6 +14,9 @@ birthAccuracy: unknown
 death: 27
 deathAccuracy: approx
 deathNote: 宜阳之降系于「明年正月」（建武三年），传云「其夏，樊崇、逄安谋反，诛死」，为相对系年。
+activePlaces:
+  - luoyang
+  - changan
 title: 赤眉首领，入长安倾更始
 tags:
   - 东汉

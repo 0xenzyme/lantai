@@ -12,6 +12,7 @@ primary: chancellor
 birth: 651
 birthAccuracy: approx
 birthNote: 旧唐书卷九十二叙开元二年贬沔州后愤激而卒、年六十四；旧纪与通鉴系贬卒于开元二年。新唐书卷一百二十二只记发愤卒、年六十四，未书开元二年。原典未书生年，651依虚岁上推，故作约略。
+birthPlaceId: changan
 death: 714
 deathAccuracy: exact
 title: 中宗、睿宗朝宰相，开元二年贬沔州卒，谥文贞

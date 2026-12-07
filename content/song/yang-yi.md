@@ -20,6 +20,22 @@ sources:
   - work: 宋史
     part: 杨亿传
     kind: classic
+works:
+  - id: xi-kun-chou-chang-ji
+    title: 西昆酬唱集
+    kind: poetry
+    note: 杨亿编集唱和诗，《艺文志》著录二卷。
+    sources:
+      - work: 宋史
+        part: 卷二百零九·艺文八
+        kind: classic
+  - id: jun-ke-si-fu
+    title: 君可思赋
+    kind: prose
+    sources:
+      - work: 宋史
+        part: 卷三百零五·杨亿传
+        kind: classic
 ---
 
 杨亿字大年，建州浦城人。幼时母亲口授小经，他随即成诵；七岁能属文，对客谈论已有老成之风。雍熙初年十一岁，太宗命江南转运使张去华考校他的词艺，送至京师。杨亿连续三日应对，五篇诗赋下笔即成，太宗称赏，授秘书省正字并赐袍笏。父丧服除后，他依从祖杨徽之居许州，日夜读书。杨徽之与他交谈后感叹：“兴吾门者在汝矣。”早慧使他入仕较早，而后来的声望则来自持续的文章写作和经史制度积累。

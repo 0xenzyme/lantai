@@ -14,6 +14,8 @@ birthAccuracy: unknown
 birthNote: 生年不详
 death: -144
 deathAccuracy: exact
+activePlaces:
+  - shangqiu
 title: 梁孝王，景帝同母弟，七国之乱拒吴楚
 tags:
   - 西汉

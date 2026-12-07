@@ -27,6 +27,8 @@ commanders:
     side: chu
 people:
   - qin-aigong
+causes:
+  - boju-zhizhan
 aliases:
   - 申包胥哭秦庭
   - 秦救楚

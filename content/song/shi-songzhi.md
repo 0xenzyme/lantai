@@ -12,9 +12,12 @@ primary: chancellor
 birth: 1189
 birthAccuracy: approx
 birthNote: 生年据卒时年数推算，原典不载生年，仅作约值。
+birthPlaceId: ningbo
 death: 1256
 deathAccuracy: disputed
 deathNote: 《宋史》卷四百一十四本传载宝祐四年（1256）八月癸巳卒，卷四十四《理宗纪四》载宝祐五年（1257）八月己酉薨；本传又云「居闲十有三年」，自淳祐四年（1244）父丧去位数至1257年恰合，纪传互证以1257年为长，姑存1256年并注两说。
+activePlaces:
+  - xiangyang
 title: 联蒙灭金的执行者
 tags:
   - 宋

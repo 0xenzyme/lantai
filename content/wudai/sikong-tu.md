@@ -30,6 +30,15 @@ sources:
   - work: 资治通鉴
     part: 卷266·后梁纪一
     kind: classic
+works:
+  - id: xiuxiu-ting-ji
+    title: 休休亭记
+    kind: prose
+    note: 司空图隐居王官谷，为亭取名“休休”，又作文说明自己为何宜休。《新唐书》引有他解释亭名的一段话。
+    sources:
+      - work: 新唐书
+        part: 卷194·司空图传
+        kind: classic
 experiences:
   - id: serves-wang-ning
     label: 入王凝宣歙幕府

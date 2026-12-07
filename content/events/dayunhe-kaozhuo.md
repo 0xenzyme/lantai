@@ -20,6 +20,8 @@ polity:
 people:
   - yang-guang
 result: 通济渠、永济渠、江南河相继成，以洛阳为中心贯通南北水运
+causes:
+  - yangdi-jiwei
 consequences:
   - suimo-nongmin-qiyi
 aliases:

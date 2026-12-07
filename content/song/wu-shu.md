@@ -14,6 +14,14 @@ sources:
   - work: 宋史
     part: 文苑三
     kind: classic
+works:
+  - id: shi-lei-fu
+    title: 事类赋
+    kind: book
+    sources:
+      - work: 宋史
+        part: 卷二百零七·艺文六
+        kind: classic
 ---
 
 吴淑字正仪，润州丹阳人，父文正曾仕吴、任太子中允，好学并常自抄书。淑幼年才思敏捷，文章下笔快；韩熙载、潘佑在江左以文章知名，见他后颇为器重，遇到义理难明、言辞难下时常令他撰述；他曾以校书郎直内史。

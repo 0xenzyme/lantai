@@ -14,6 +14,8 @@ birth: 1272
 birthAccuracy: exact
 death: 1348
 deathAccuracy: exact
+activePlaces:
+  - beijing
 title: 道园先生，一代文章宗匠
 tags:
   - 元
@@ -21,6 +23,15 @@ sources:
   - work: 元史
     part: 卷181·列传第六十八 虞集
     kind: classic
+works:
+  - id: jing-shi-da-dian
+    title: 经世大典
+    kind: book
+    note: 虞集与赵世延同任总裁，主持编纂元朝典章。
+    sources:
+      - work: 元史
+        part: 卷一百八十一·虞集传
+        kind: classic
 experiences:
   - id: yu-ji-dade-jing
     label: 大德入京任学

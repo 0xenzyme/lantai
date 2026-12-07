@@ -16,6 +16,8 @@ people:
   - ji-chonger
   - xi-hu
   - xian-zhen
+consequences:
+  - chengpu-zhizhan
 sources:
   - work: 春秋左傳正義
     part: 卷15·僖公二十七年傳

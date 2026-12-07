@@ -11,6 +11,7 @@ categories:
   - falling
 birth: 888
 birthAccuracy: exact
+birthPlaceId: kaifeng
 death: 923
 deathAccuracy: exact
 deathNote: 龙德三年十月戊寅，唐军将至汴州，命控鹤都将皇甫麟杀己。

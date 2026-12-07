@@ -14,6 +14,8 @@ birthAccuracy: approx
 birthNote: 本传唯记贞元十一年薨时年七十，生年据此逆推，非原文明载，故标 approx。
 death: 795
 deathAccuracy: exact
+activePlaces:
+  - taiyuan
 title: 与李晟同图凌烟阁
 tags:
   - 唐

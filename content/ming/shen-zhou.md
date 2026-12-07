@@ -9,6 +9,7 @@ polity:
 birth: 1427
 birthAccuracy: approx
 birthNote: 本传作「母年九十九而終，周亦八十矣。又三年，以正德四年卒」`raw/明/明史/卷298.md:55`；正德四年为1509，虚岁上推，生年约1427。
+birthPlaceId: suzhou
 death: 1509
 deathAccuracy: exact
 title: 明中期吴门画坛宗师
@@ -16,6 +17,14 @@ sources:
   - work: 明史
     part: 卷298·隐逸传·沈周
     kind: classic
+works:
+  - id: shitian-shichao
+    title: 石田诗钞
+    kind: poetry
+    sources:
+      - work: 明史
+        part: 卷99·艺文四
+        kind: classic
 ---
 
 沈周字启南，长洲人。祖父沈澄受举人材征召而不就，居于西庄，每日置酒款客，人们把他比作顾仲瑛；伯父贞吉、父亲恒吉也都隐居。家中筑有竹居，兄弟在那里读书。沈周少时从陈孟贤学习，十一岁游南京，作百韵诗呈巡抚侍郎崔恭；崔恭当面试他作《凤凰台赋》，他提笔即成，令崔恭十分惊异。

@@ -15,6 +15,9 @@ birth: 1320
 birthAccuracy: exact
 death: 1363
 deathAccuracy: exact
+activePlaces:
+  - poyanghu
+  - nanchang
 title: 江汉割据
 tags:
   - 元

@@ -9,6 +9,8 @@ polity:
 birthAccuracy: unknown
 death: 361
 deathAccuracy: exact
+activePlaces:
+  - chengdu
 title: 成汉末主，面缚降晋
 sources:
   - work: 资治通鉴

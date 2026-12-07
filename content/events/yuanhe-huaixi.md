@@ -24,6 +24,8 @@ commanders:
   - id: wu-yuan-ji
     side: minbian
 result: 吴元济败亡，唐廷暂时恢复对淮西的直接控制
+consequences:
+  - yuanhe-zhongxing
 aliases:
   - 元和削藩（淮西）
 sources:

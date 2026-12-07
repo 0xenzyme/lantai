@@ -7,6 +7,7 @@ gender: male
 polity:
   - qing
 birthAccuracy: unknown
+birthPlaceId: wuwei
 death: 1858
 deathAccuracy: exact
 title: 两江总督，江宁主款

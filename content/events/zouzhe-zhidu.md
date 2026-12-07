@@ -12,6 +12,8 @@ yearNote: 起于康熙五十一年命内外大臣具折陈事，不以此为个�
 endYear: 1728
 endYearAccuracy: exact
 endYearNote: 取雍正六年追究朱批原折未缴之案，见折奏与缴还之制均已施行。
+placeIds:
+  - beijing
 polity:
   - qing
 people:

@@ -15,6 +15,14 @@ sources:
   - work: 清史稿
     part: 卷481·儒林传二·王鸣盛
     kind: classic
+works:
+  - id: shiqishi-shangque
+    title: 十七史商榷
+    kind: book
+    sources:
+      - work: 清史稿
+        part: 卷146·艺文二
+        kind: classic
 ---
 
 王鸣盛字凤喈，江苏嘉定人。幼年从长洲学诗，后来向惠栋请教经义，转而通习汉学。乾隆十九年中一甲进士，任翰林院编修；翰詹大考列第一，升侍读学士，后充福建乡试正考官，擢内阁学士兼礼部侍郎。因多支驿马被贬为光禄寺卿，母丧后便不再出仕。

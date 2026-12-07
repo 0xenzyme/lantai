@@ -632,7 +632,7 @@ export interface PlaceSummary {
   dynasties: string[];
 }
 
-export type PlacePersonRole = 'event' | 'experience' | 'origin';
+export type PlacePersonRole = 'event' | 'experience' | 'active' | 'origin';
 
 export interface PlacePersonRef {
   person: Person;

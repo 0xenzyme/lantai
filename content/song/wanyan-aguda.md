@@ -17,6 +17,9 @@ birthNote: 《金史·太祖纪》：「咸雍四年戊申七月一日，太祖�
 death: 1123
 deathAccuracy: exact
 deathNote: 《金史·太祖纪》系于天辅七年八月戊申：「上崩于部堵泺西行宫，年五十六。」《宋史·徽宗纪》宣和五年五月亦书「金主阿骨打殂」。天辅七年即 1123 年。
+activePlaces:
+  - shangjing-liao
+  - beijing
 title: 金太祖，起兵反辽建大金
 tags:
   - 金

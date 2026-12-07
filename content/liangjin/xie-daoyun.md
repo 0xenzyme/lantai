@@ -27,6 +27,15 @@ sources:
   - work: 晋书
     part: 卷10·安帝纪
     kind: classic
+works:
+  - id: xiedaoyun-ji
+    title: 谢道韫集
+    kind: book
+    note: 《隋书·经籍志》在别集中著录二卷，题作者为晋江州刺史王凝之妻谢道韫。
+    sources:
+      - work: 隋书
+        part: 卷35·经籍志·别集
+        kind: classic
 experiences:
   - id: yongxue
     label: 谢氏家集咏雪

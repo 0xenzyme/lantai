@@ -16,6 +16,9 @@ birthNote: 原典未载生年。本传仅记卒时年五十四，卒于洪武十
 death: 1385
 deathAccuracy: exact
 deathNote: 本传载洪武十七年达在北平病背疽，明年二月病笃遂卒，即洪武十八年（1385）；太祖本纪系卒于十八年二月己未。
+activePlaces:
+  - beijing
+  - poyanghu
 title: 开国第一将
 tags:
   - 明

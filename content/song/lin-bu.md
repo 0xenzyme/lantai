@@ -12,6 +12,7 @@ categories:
 birth: 967
 birthAccuracy: approx
 birthNote: 本地《宋史》卷457与《續資治通鑑》相关卷篇未载生年；保留原稿系年967，因缺少精确原典依据而改为约数。
+birthPlaceId: hangzhou
 death: 1028
 deathAccuracy: approx
 deathNote: 《宋史》卷457未系卒年；《續資治通鑑》卷037仅记天圣六年赐谥，不能证明当年即卒，保留原稿系年1028并将精度降为约数。
@@ -24,6 +25,21 @@ sources:
   - work: 宋史
     part: 林逋传
     kind: classic
+works:
+  - id: lin-bu-shi
+    title: 林逋诗
+    kind: poetry
+    sources:
+      - work: 宋史
+        part: 卷二百零八·艺文七
+        kind: classic
+  - id: ju-tu
+    title: 句图
+    kind: book
+    sources:
+      - work: 宋史
+        part: 卷二百零九·艺文八
+        kind: classic
 ---
 
 林逋字君复，杭州钱塘人。本传写他少孤、力学，不为章句；他性情恬淡，好古而不趋荣利，家贫、衣食不足，仍然安然自处。早年漫游江、淮，久而后归杭州。传文没有记出游的年份，却把这段漫游放在他结庐孤山之前，勾出从游历到归居的次序。

@@ -21,6 +21,8 @@ belligerents:
   - mongol
   - song
 result: 宋亡，南北对峙结束
+causes:
+  - duanping-rulu
 aliases:
   - 宋元战争
 sources:

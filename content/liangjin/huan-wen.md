@@ -17,6 +17,9 @@ birthNote: 晋书本传只记「时年六十二」而不载生年；通鉴卷103
 death: 373
 deathAccuracy: exact
 deathNote: 资治通鉴卷103「太宗简文皇帝宁康元年……秋，七月，己亥，南郡宣武公桓温薨」，卒年明确，故仍标 exact。
+activePlaces:
+  - jiangling
+  - chengdu
 title: 大司马，灭成汉、三伐北方，欲加九锡
 tags:
   - 东晋

@@ -15,6 +15,8 @@ birth: 852
 birthAccuracy: exact
 death: 932
 deathAccuracy: exact
+activePlaces:
+  - hangzhou
 title: 吴越武肃王，兼镇杭越
 tags:
   - 十国

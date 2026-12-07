@@ -13,6 +13,7 @@ primary: strategist
 birth: 147
 birthAccuracy: approx
 birthNote: 本传未载生年，记其卒时年七十七。《三国志·魏书·文帝纪》载黄初四年六月甲申太尉贾诩薨。《资治通鉴》卷七十系黄初四年为公元223年。按虚岁逆推为147年。
+birthPlaceId: wuwei
 death: 223
 deathAccuracy: exact
 deathNote: 《三国志·魏书·文帝纪》载黄初四年六月甲申，太尉贾诩薨。《资治通鉴》卷七十系该年为公元223年，并记甲申魏寿肃侯贾诩卒。

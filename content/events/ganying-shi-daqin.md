@@ -16,6 +16,8 @@ people:
   - gan-ying
   - ban-chao
 result: 汉使到达条支海滨，未渡海至大秦。
+causes:
+  - banchao-jingying-xiyu
 sources:
   - work: 后汉书
     part: 卷88·西域传·安息国

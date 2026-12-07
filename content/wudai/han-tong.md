@@ -11,6 +11,7 @@ categories:
 primary: general
 birthAccuracy: unknown
 birthNote: 原典未载生年。本传仅称弱冠应募，晋开运末已隶汉祖帐下，无从逆推，故不取年份。
+birthPlaceId: taiyuan
 death: 960
 deathAccuracy: exact
 deathNote: 显德七年正月甲辰，陈桥兵变之日为王彦升所害于宅；次日改元建隆，显德七年即建隆元年（960年）。

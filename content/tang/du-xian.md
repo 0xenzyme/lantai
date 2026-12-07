@@ -12,6 +12,9 @@ primary: chancellor
 birthAccuracy: unknown
 death: 740
 deathAccuracy: exact
+activePlaces:
+  - jiangling
+  - taiyuan
 title: 开元宰相，安西清直
 tags:
   - 唐

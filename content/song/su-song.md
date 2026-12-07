@@ -30,6 +30,29 @@ sources:
   - work: 新仪象法要
     part: 进仪象状
     kind: classic
+works:
+  - id: jiao-ben-cao-tu-jing
+    title: 校本草图经
+    kind: book
+    sources:
+      - work: 宋史
+        part: 卷二百零七·艺文六
+        kind: classic
+  - id: hun-tian-yi-xiang-ming
+    title: 浑天仪象铭
+    kind: prose
+    sources:
+      - work: 宋史
+        part: 卷二百零六·艺文五
+        kind: classic
+  - id: lu-wei-xin-lu
+    title: 鲁卫信录
+    kind: book
+    note: 苏颂奉诏编次宋辽交聘故事，书成后由神宗赐名。
+    sources:
+      - work: 宋史
+        part: 卷三百四十·苏颂传
+        kind: classic
 ---
 
 苏颂字子容，泉州南安人，父亲苏绅葬在润州丹阳后，家族因而迁居当地。苏颂考中进士后，历任宿州观察推官、江宁县知县。当时建业承李氏之后，税赋、图籍皆无定制，征敛高低常由吏员操纵；苏颂先借审案查问民户丁产，待编定户籍时逐户核实，剔除积弊，使赋税办法简明易行。欧阳修将政事委托给他，杜衍也赏识他的处事与判断。

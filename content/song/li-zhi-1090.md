@@ -15,6 +15,14 @@ sources:
   - work: 宋史
     part: 文苑六
     kind: classic
+works:
+  - id: de-yu-tang-hua-pin
+    title: 德隅堂画品
+    kind: book
+    sources:
+      - work: 宋史
+        part: 卷二百零七·艺文六
+        kind: classic
 ---
 
 李廌字方叔，先世由郓州迁往华州。六岁丧父后，他自奋读书，以学问闻于乡里。少年时到黄州拜见苏轼，献文请教；苏轼欣赏他的笔力与才华，勉励他以高节自持，并称其文章笔势仿佛飞沙走石。李廌再拜受教，由此与苏轼结下长期的师友之谊。

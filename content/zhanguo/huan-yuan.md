@@ -14,6 +14,8 @@ birthAccuracy: unknown
 death: -301
 deathAccuracy: approx
 deathNote: 生卒不详。《史记·田敬仲完世家》列环渊于齐宣王稷下学士，宣王卒于十九年，通行纪年为前301年，取为活动下限（非寿数）。史记称楚人，叙事在齐宣王稷下，词表无单独楚人游学 id，标齐。
+activePlaces:
+  - linzi
 title: 楚人，稷下黄老学者
 tags:
   - 稷下

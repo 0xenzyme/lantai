@@ -16,6 +16,8 @@ birthAccuracy: approx
 birthNote: 《新五代史》《旧五代史》均记卒年七十二；光天元年（918）卒，按当时计龄上推约为847年。
 death: 918
 deathAccuracy: exact
+activePlaces:
+  - chengdu
 title: 前蜀高祖，由忠武军起据两川
 tags:
   - 十国

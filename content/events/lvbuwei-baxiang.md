@@ -18,6 +18,8 @@ polity:
 people:
   - lv-buwei
   - ying-zheng
+causes:
+  - liaoai-zhiluan
 aliases:
   - 吕不韦免相就国
   - 文信侯饮鸩

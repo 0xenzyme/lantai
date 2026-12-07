@@ -16,6 +16,8 @@ polity:
 people:
   - tuoba-tao
 result: 北方佛教遭毁灭性打击，至文成帝即位（452）方复兴
+causes:
+  - gaiwu-qiyi
 aliases:
   - 真君毁佛
 sources:

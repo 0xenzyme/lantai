@@ -24,6 +24,21 @@ sources:
   - work: 明史
     part: 卷285·列传第一百七十三·文苑一·总论
     kind: classic
+works:
+  - id: zhenchuan-ji
+    title: 震川集
+    kind: book
+    sources:
+      - work: 明史
+        part: 卷99·艺文四
+        kind: classic
+  - id: sanwu-shuili-lu
+    title: 三吴水利录
+    kind: book
+    sources:
+      - work: 明史
+        part: 卷97·艺文二
+        kind: classic
 ---
 
 归有光，字熙甫，昆山人。《明史》本传不载生年；记他九岁能属文，弱冠时通读《五经》《三史》，师从同邑魏校。嘉靖十九年，他中乡试，此后八次赴会试而未第，便迁居嘉定安亭江上读书谈道。学徒常有数百人，当地称他“震川先生”。从乡试与会试的连续记载，可以看出他早年长期走科举之路；安亭讲学则是他在应举之外聚徒授业的经历。

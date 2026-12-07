@@ -13,6 +13,9 @@ yearAccuracy: exact
 yearNote: 同治三年安集延酋阿古柏作乱，光绪八年全部荡平。
 endYear: 1882
 endYearAccuracy: exact
+placeIds:
+  - kashgar
+  - turpan
 belligerents:
   - qing
   - anjiyan
@@ -22,6 +25,8 @@ commanders:
 people:
   - a-gu-bai
 result: 光绪八年全部荡平
+consequences:
+  - xinjiang-jiansheng
 sources:
   - work: 清史稿
     part: 卷七十六

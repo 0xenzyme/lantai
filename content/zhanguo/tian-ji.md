@@ -13,6 +13,9 @@ birthAccuracy: unknown
 death: -333
 deathAccuracy: approx
 deathNote: 《資治通鑑》卷002于前341年马陵、田忌奔楚后，系前333年齐王召复，为末见活动；《史記·田敬仲完世家》则将召复置于救韩、马陵之前。前333仅作《通鑑》活动上限，非实际卒年或寿数。
+activePlaces:
+  - maling
+  - linzi
 title: 齐将，桂陵与马陵统军
 tags:
   - 战国

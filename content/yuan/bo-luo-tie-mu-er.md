@@ -9,6 +9,8 @@ polity:
 birthAccuracy: unknown
 death: 1365
 deathAccuracy: exact
+activePlaces:
+  - datong
 title: 上都逆臣，犯阙被刺
 tags:
   - 元

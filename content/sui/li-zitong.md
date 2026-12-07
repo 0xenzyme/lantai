@@ -14,6 +14,9 @@ birthAccuracy: unknown
 death: 622
 deathAccuracy: disputed
 deathNote: 通鉴卷190·唐纪六标明起壬午（622），卷内武德五年丁亥杜伏威入朝之后子通谋遁被获伏诛；旧唐书卷1亦系吴王伏威来朝于武德五年秋七月丁亥，伏诛同在武德五年；《新唐书·高祖纪》则系庚寅降与丙申伏诛于武德四年十一月。两说并存，从通鉴作622。生年两唐书本传与通鉴皆无载。
+activePlaces:
+  - yangzhou
+  - zhenjiang
 title: 据江都而僭号吴
 tags:
   - 隋末

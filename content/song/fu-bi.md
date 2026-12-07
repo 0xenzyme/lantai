@@ -42,6 +42,14 @@ sources:
   - work: 东都事略
     part: 卷六十八·富弼传
     kind: classic
+works:
+  - id: qi-dan-yi-meng-bie-lu
+    title: 契丹议盟别录
+    kind: book
+    sources:
+      - work: 宋史
+        part: 卷二百零三·艺文二
+        kind: classic
 experiences:
   - id: maocai-dengdi
     label: 天圣八年举茂材异等，力救范仲淹不畏贬削

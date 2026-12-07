@@ -15,6 +15,9 @@ birthNote: 史记、汉书本传皆不载生年与享年，无从逆推，生年
 death: -196
 deathAccuracy: exact
 deathNote: 本传系柴将军屠参合、斩韩王信于高帝十一年春，即前196年；资治通鉴卷012系「将军柴武斩韩王信于参合」于高帝十一年。
+activePlaces:
+  - xingyang
+  - taiyuan
 title: 汉初韩王，降匈奴败亡参合
 tags:
   - 西汉

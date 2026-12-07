@@ -14,6 +14,9 @@ birthNote: 生年不详，两书本传均不载寿数；最早见于纪年者为
 death: -97
 deathAccuracy: approx
 deathNote: 最后见于记载为天汉四年（前97）强弩都尉路博德将步兵万余人与贰师会，出朔方（《汉书·武帝纪》《匈奴传》）；本传但云「为强弩都尉，屯居延，卒」，卒年无载。以该年为活动下限，非寿数。
+activePlaces:
+  - mobei
+  - guangzhou
 title: 伏波将军，平南越筑居延
 tags:
   - 西汉

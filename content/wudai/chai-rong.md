@@ -13,6 +13,9 @@ birth: 921
 birthAccuracy: exact
 death: 959
 deathAccuracy: exact
+activePlaces:
+  - kaifeng
+  - shouchun
 title: 后周世宗，高平却敌，南征北伐
 tags:
   - 五代

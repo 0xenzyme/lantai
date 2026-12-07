@@ -13,6 +13,8 @@ birthAccuracy: approx
 birthNote: 《史记·秦始皇本纪》载「二世皇帝元年，年二十一」，元年为前209年，据此逆推生于前230年前后，非原典明载生年。同纪谱叙又云「二世生十二年而立」，与此不合，未采信。
 death: -207
 deathAccuracy: exact
+activePlaces:
+  - xianyang
 title: 秦二世皇帝，赵高所立，三年而亡
 tags:
   - 秦朝

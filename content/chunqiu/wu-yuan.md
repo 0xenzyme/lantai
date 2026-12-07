@@ -13,6 +13,9 @@ birthAccuracy: unknown
 death: -484
 deathAccuracy: exact
 deathNote: 《春秋左传正义》鲁哀公十一年（前484）记夫差赐伍子胥属镂以死；《国语·越语下》韦注也系于鲁哀公十一年。
+activePlaces:
+  - suzhou
+  - jiangling
 title: 吴国行人，佐阖闾入郢，谏夫差先越
 tags:
   - 吴国

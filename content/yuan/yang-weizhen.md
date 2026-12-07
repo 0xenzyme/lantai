@@ -33,6 +33,20 @@ works:
       - work: 明史
         part: 卷285·列传第一百七十三 杨维桢
         kind: classic
+  - id: dong-wei-zi-ji
+    title: 东维子集
+    kind: book
+    sources:
+      - work: 明史
+        part: 卷九十九·艺文四
+        kind: classic
+  - id: gu-yue-fu
+    title: 古乐府
+    kind: poetry
+    sources:
+      - work: 明史
+        part: 卷九十九·艺文四
+        kind: classic
 experiences:
   - id: taiding-jinshi
     label: 泰定进士

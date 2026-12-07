@@ -18,6 +18,8 @@ people:
   - yuan-shikai
   - guang-xu
 result: 历千余年之科举，自是停罢；士之进身，一归于学堂
+causes:
+  - qingmo-xinzheng
 aliases:
   - 停罢科举
   - 废八股

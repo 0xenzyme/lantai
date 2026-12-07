@@ -22,6 +22,8 @@ commanders:
   - id: ji-guang
     side: wu-guo
 parent: wuyue-zhanzheng
+consequences:
+  - fujiao-zhizhan
 aliases:
   - 檇李之战
 sources:

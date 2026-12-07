@@ -9,6 +9,8 @@ polity:
 birthAccuracy: unknown
 death: 328
 deathAccuracy: exact
+activePlaces:
+  - nanjing
 title: 东晋重臣，苏峻之乱殉国
 sources:
   - work: 晋书

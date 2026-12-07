@@ -14,6 +14,8 @@ birthAccuracy: unknown
 death: 968
 deathAccuracy: exact
 deathNote: 《宋史》卷483明记乾德六年（968）卒，时任黄州刺史；《十国春秋》仅概称乾德末。
+activePlaces:
+  - jiangling
 title: 南平四主幕臣，《北梦琐言》作者
 tags:
   - 十国

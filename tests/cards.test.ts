@@ -26,6 +26,7 @@ function makeLibrary(overrides: Partial<Library> = {}): Library {
     personById: new Map(),
     topicCache: new Map(),
     personBio: new Map(),
+    personNotes: new Map(),
     personBioLoads: new Map(),
     loadedLines: new Set(),
     lineLoads: new Map(),
@@ -201,4 +202,26 @@ test('人物卡支持对比操作：非主选中人物提供加入对比与移�
   // 查看苏轼自身：不显示对比按钮
   const selfHtml = renderPersonCard(notComparedCtx, 'su-shi');
   assert.ok(!selfHtml.includes('data-action="toggle-compare"'));
+});
+
+test('人物卡支持瘦专题占位与内联传记混合形状', () => {
+  const slim = person({ id: 'duan-zhilian', name: '段智廉', display: '段智廉', bio: undefined, birthNote: undefined });
+  const hybrid = person({
+    id: 'hybrid-person',
+    name: '混合样本',
+    display: '混合样本',
+    bio: '专题保留正文',
+    birthNote: undefined,
+    deathNote: undefined,
+  });
+  const ctx = makeContext({ topic: topic({ people: [slim, hybrid] }) });
+
+  const slimHtml = renderPersonCard(ctx, 'duan-zhilian');
+  assert.ok(slimHtml.includes('data-person-notes="duan-zhilian" hidden'));
+  assert.ok(slimHtml.includes('data-person-bio="duan-zhilian" data-bio-state="loading"'));
+
+  const hybridHtml = renderPersonCard(ctx, 'hybrid-person');
+  assert.ok(hybridHtml.includes('data-person-notes="hybrid-person" hidden'));
+  assert.ok(!hybridHtml.includes('data-bio-state="loading"'));
+  assert.ok(hybridHtml.includes('专题保留正文'));
 });

@@ -14,6 +14,8 @@ birthAccuracy: unknown
 death: 228
 deathAccuracy: exact
 deathNote: 《明帝纪》太和二年正月宣王攻破新城斩达传首。
+activePlaces:
+  - jiangling
 title: 先主将，降魏守新城，谋归蜀被斩
 tags:
   - 三国

@@ -18,6 +18,8 @@ place: 殷东部与东方诸国
 belligerents:
   - zhou
   - shang
+consequences:
+  - yingjian-chengzhou
 aliases:
   - 三监之乱
   - 管蔡之乱

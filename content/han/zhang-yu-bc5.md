@@ -15,6 +15,8 @@ birthNote: 生年不详
 death: -5
 deathAccuracy: exact
 deathNote: 《汉书·匡张孔马传》：「成帝崩，禹及事哀帝，建平二年薨，谥曰节侯。」建平二年即前 5 年。id 取 zhang-yu-bc5：registry 已有东汉张禹（zhang-yu）。
+activePlaces:
+  - changan
 title: 成帝授《论语》师，安昌侯
 tags:
   - 西汉

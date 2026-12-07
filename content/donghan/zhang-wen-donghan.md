@@ -13,6 +13,8 @@ birthNote: 后汉书本传与资治通鉴皆不载张温生年与寿数，birth 
 death: 191
 deathAccuracy: exact
 deathNote: 后汉书献帝纪系董卓杀卫尉张温于初平二年冬十月壬戌，资治通鉴卷60同系初平二年十月壬戌，纪年无异说；卒年作 191，标 exact。
+activePlaces:
+  - changan
 title: 司空、车骑将军、太尉，讨凉州叛军
 tags:
   - 东汉

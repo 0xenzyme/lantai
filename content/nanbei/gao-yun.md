@@ -36,6 +36,14 @@ works:
       - work: 魏书
         part: 高允传
         kind: classic
+  - id: zhengshi-song
+    title: 征士颂
+    kind: prose
+    note: 一同应征的人渐已凋零，高允为他们作颂，略叙各人行迹；奉召而未赴者不列入。
+    sources:
+      - work: 魏书
+        part: 卷48·高允传
+        kind: classic
 experiences:
   - id: gao-yun-guoshi
     label: 与崔浩共撰国记

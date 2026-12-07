@@ -7,6 +7,7 @@ gender: male
 polity:
   - jin
 birthAccuracy: unknown
+birthPlaceId: suzhou
 death: 334
 deathAccuracy: exact
 title: 吴郡陆氏，东晋辅臣

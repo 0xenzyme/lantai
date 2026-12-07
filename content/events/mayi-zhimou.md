@@ -26,6 +26,8 @@ people:
   - li-guang
   - han-anguo
 result: 单于察觉伏击退走，汉军无功而返；汉匈自此绝和亲，转入全面战争
+consequences:
+  - henan-zhizhan
 aliases:
   - 马邑之围
 sources:

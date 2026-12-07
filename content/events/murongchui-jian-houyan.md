@@ -16,6 +16,8 @@ polity:
 people:
   - murong-chui
 result: 慕容垂脱离前秦复国称燕王，前燕故地重归燕室，后燕二十余年之业由此始
+causes:
+  - feishui-zhizhan
 tags:
   - state-founding
   - 十六国

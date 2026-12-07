@@ -10,6 +10,8 @@ year: 223
 yearAccuracy: exact
 place: 白帝城
 placeNow: 今重庆奉节东
+placeIds:
+  - baidicheng
 polity:
   - shu
 people:
@@ -18,6 +20,10 @@ people:
   - liu-shan
   - li-yan-shu
 result: 刘备病笃托后事于诸葛亮，刘禅即位，诸葛亮开府治事，蜀汉进入辅政时期
+causes:
+  - yiling-zhizhan
+consequences:
+  - zhuge-liang-nanzheng
 sources:
   - work: 三国志
     part: 蜀书·先主传

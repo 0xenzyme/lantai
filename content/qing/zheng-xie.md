@@ -14,6 +14,14 @@ sources:
   - work: 清史稿
     part: 卷504·艺术三·郑燮
     kind: classic
+works:
+  - id: banqiao-cichao
+    title: 板桥词钞
+    kind: poetry
+    sources:
+      - work: 清史稿
+        part: 卷148·艺文四
+        kind: classic
 ---
 
 郑燮，字板桥，江苏兴化人。乾隆元年（1736）中进士，任山东潍县知县，清史稿称其“有惠政”。后乞病归，辞官鬻画。

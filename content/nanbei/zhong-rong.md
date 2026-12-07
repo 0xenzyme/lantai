@@ -40,6 +40,17 @@ works:
       - work: 梁书
         part: 文学传
         kind: classic
+  - id: ruishi-song
+    title: 瑞室颂
+    kind: prose
+    note: 山洪冲毁屋舍，何胤山居独存。衡阳王元简命钟嵘作颂，刻石记下此事。
+    sources:
+      - work: 梁书
+        part: 卷49·钟嵘传
+        kind: classic
+      - work: 梁书
+        part: 卷51·何胤传
+        kind: classic
 experiences:
   - id: zhong-rong-maijue
     label: 上书革买爵弊

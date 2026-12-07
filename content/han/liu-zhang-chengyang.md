@@ -16,6 +16,8 @@ birthNote: 本传无生年。《汉书·高五王传》《史记·齐悼惠王�
 death: -177
 deathAccuracy: approx
 deathNote: 《汉书·诸侯王表》载「孝文二年二月乙卯，景王章以悼惠王子朱虚侯立，二年薨」，本传又记「歲餘，章薨」；孝文二年（前178）受封，王二年即薨，约文帝三年（前177）。原文未记薨月，作 approx。
+activePlaces:
+  - changan
 title: 朱虚侯斩吕产，封建城阳王
 tags:
   - 西汉

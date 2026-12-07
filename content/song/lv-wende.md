@@ -15,6 +15,8 @@ birthNote: 绍定年间自樵夫为赵葵拔于行伍，咸淳五年（1269）�
 death: 1269
 deathAccuracy: exact
 deathNote: 《宋史·度宗本纪》载咸淳五年十二月吕文德卒，赠太师，追封和国公。
+activePlaces:
+  - jiangxia
 title: 樵夫起家经略京湖淮蜀吕氏军团统帅卫国公
 tags:
   - 宋

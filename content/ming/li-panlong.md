@@ -7,6 +7,7 @@ gender: male
 polity:
   - ming
 birthAccuracy: unknown
+birthPlaceId: jinan
 death: 1567
 deathAccuracy: approx
 deathNote: 《明史》卷287记归田将十年，隆庆元年（1567）荐起，后奔母丧归、哀毁得疾而卒，但不载卒年；以1567为活动下限锚点，非实际卒年或寿数。`raw/明/明史/卷287.md:133`
@@ -15,6 +16,14 @@ sources:
   - work: 明史
     part: 卷287·李攀龙传
     kind: classic
+works:
+  - id: cangming-ji
+    title: 沧溟集
+    kind: book
+    sources:
+      - work: 明史
+        part: 卷99·艺文四
+        kind: classic
 ---
 
 李攀龙字于鳞，历城人。九岁丧父，家贫而自奋读书，稍长为诸生，与许邦才、殷士儋学作诗歌；后来厌倦训诂，每日读古书，乡里人把他看作狂生。嘉靖二十三年中进士，授刑部主事，历员外郎、郎中，后任顺德知府有善政，上官交相推荐，擢陕西提学副使。

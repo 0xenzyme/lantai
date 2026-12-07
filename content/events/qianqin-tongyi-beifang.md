@@ -22,6 +22,8 @@ commanders:
 people:
   - fu-jian
 result: 前凉张天锡出降、代国拓跋什翼犍出奔，苻坚尽有关中、关东、河西与代北，黄河以北再无割据政权，为淝水之战前夜北方一统之局
+consequences:
+  - feishui-zhizhan
 tags:
   - 灭国
   - 十六国

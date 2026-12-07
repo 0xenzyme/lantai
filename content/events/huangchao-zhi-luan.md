@@ -22,6 +22,8 @@ people:
   - zhu-wen
   - li-ke-yong
 result: 黄巢军攻入长安后败亡，唐朝财政、军政与藩镇结构进一步崩解
+consequences:
+  - zhu-wen-dai-tang
 aliases:
   - 黄巢起义
   - tang-huangchao

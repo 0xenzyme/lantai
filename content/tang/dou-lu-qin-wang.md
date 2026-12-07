@@ -11,6 +11,7 @@ categories:
 primary: chancellor
 birthAccuracy: unknown
 birthNote: 两唐书本传不载生年。旧传记卒年八十余，新传记年八十，不能回推生年。
+birthPlaceId: changan
 death: 709
 deathAccuracy: exact
 deathNote: 景龙三年十一月卒，本纪、通鉴与宰相表系甲戌。旧传记年八十余，新传记年八十。

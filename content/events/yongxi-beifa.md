@@ -22,6 +22,10 @@ people:
   - yang-ye
   - yelv-xiuge
 result: 曹彬东路大败于岐沟关。潘美一路所得云、应等州不守，杨业被擒死。宋再次未能取得燕蓟。
+causes:
+  - yanyun-shiliuzhou-gerang
+consequences:
+  - qigouguan-zhizhan
 aliases:
   - 雍熙三年北伐
 sources:

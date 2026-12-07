@@ -16,6 +16,8 @@ birthNote: 本传载卒年六十八，天宝元年七月辛未卒。原典不载
 death: 742
 deathAccuracy: exact
 deathNote: 旧唐书本纪与资治通鉴记天宝元年七月辛未卒，本传作其年七月卒、年六十八。旧唐书赠尚书左丞，新唐书作赠尚书右丞相，谥曰贞简。
+activePlaces:
+  - wuwei
 title: 河西节度入相，封豳国公，谥贞简
 tags:
   - 唐

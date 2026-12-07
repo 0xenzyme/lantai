@@ -15,6 +15,8 @@ polity:
   - zhao
 people:
   - zhao-yong
+consequences:
+  - zhao-mie-zhongshan
 aliases:
   - 赵武灵王胡服骑射
 sources:

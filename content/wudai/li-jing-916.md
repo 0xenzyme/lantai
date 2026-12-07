@@ -15,6 +15,10 @@ birthAccuracy: disputed
 birthNote: 生年从卒年推算。陆游《南唐书》载卒年四十六，推为916年；《新五代史》作年六十四，推为898年。轴上暂用916年。
 death: 961
 deathAccuracy: exact
+activePlaces:
+  - yangzhou
+  - nanjing
+  - nanchang
 title: 南唐元宗，失淮南后迁南都
 tags:
   - 十国

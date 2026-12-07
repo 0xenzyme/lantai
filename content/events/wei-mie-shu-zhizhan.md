@@ -13,6 +13,10 @@ yearAccuracy: exact
 yearNote: 景元四年（263）秋出兵、同年十一月刘禅出降（三国志卷28钟会传「四年秋，詔諸軍征蜀」、邓艾传「劉禪遣使奉皇帝璽綬，為箋詣艾請降」；通鉴卷78编年）。263单年多役（阳安关/汉中、剑阁对峙、偷渡阴平、绵竹、成都受降），point 不设 endYear；264年钟会姜维之变与邓艾之死为余波，不入本条。
 place: 成都（战役范围跨汉中、剑阁、阴平、绵竹）
 placeNow: 今四川成都
+placeIds:
+  - hanzhong
+  - jiange
+  - chengdu
 belligerents:
   - wei
   - shu

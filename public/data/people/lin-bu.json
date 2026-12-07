@@ -21,6 +21,7 @@
     "song"
   ],
   "gender": "male",
+  "birthPlaceId": "hangzhou",
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -35,6 +36,32 @@
   "collections": [],
   "aliases": [
     "和靖先生"
+  ],
+  "works": [
+    {
+      "id": "lin-bu-shi",
+      "title": "林逋诗",
+      "kind": "poetry",
+      "sources": [
+        {
+          "work": "宋史",
+          "part": "卷二百零八·艺文七",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "ju-tu",
+      "title": "句图",
+      "kind": "book",
+      "sources": [
+        {
+          "work": "宋史",
+          "part": "卷二百零九·艺文八",
+          "kind": "classic"
+        }
+      ]
+    }
   ],
   "sources": [
     {

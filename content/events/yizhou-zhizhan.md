@@ -15,6 +15,8 @@ endYear: 214
 endYearAccuracy: exact
 place: 涪城、雒城、成都（主线）
 placeNow: 今四川绵阳、广汉、成都
+placeIds:
+  - chengdu
 belligerents:
   - shu
   - minbian
@@ -29,6 +31,8 @@ people:
   - zhao-yun
   - zhuge-liang
 result: 刘备破雒城（庞统中流矢死）、进围成都，刘璋出降；备兼并益州自领益州牧，跨有荆益
+consequences:
+  - xiangshui-huajie
 aliases:
   - 刘备入蜀
   - 刘备取益州

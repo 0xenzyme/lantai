@@ -26,6 +26,15 @@ sources:
   - work: 南齐书
     part: 谢朓传
     kind: classic
+works:
+  - id: jinghuanghou-aice
+    title: 敬皇后哀策文
+    kind: prose
+    note: 敬皇后迁祔山陵时，谢朓撰写哀策；《南齐书》将此文与他所长的五言诗并叙。
+    sources:
+      - work: 南齐书
+        part: 卷47·谢朓传
+        kind: classic
 experiences:
   - id: xie-tiao-jingling
     label: 随王子隆文学

@@ -9,6 +9,8 @@ importance: 3
 year: 916
 yearAccuracy: exact
 yearNote: 辽史太祖本纪系神册元年正月丙戌建国号契丹；通鉴系贞明二年，同是916。
+placeIds:
+  - shangjing-liao
 polity:
   - liao
 people:

@@ -12,6 +12,8 @@ yearAccuracy: exact
 yearNote: 辽史太祖本纪系太祖五年（911）剌葛等首谋，七年（913）次第伏诛；通鉴系贞明元年至二年。
 endYear: 913
 endYearAccuracy: exact
+placeIds:
+  - shangjing-liao
 polity:
   - liao
 people:

@@ -19,6 +19,8 @@ people:
   - jin-ligong
   - xiong-shen
   - song-gonggong
+consequences:
+  - xiangxu-mibing
 aliases:
   - 第一次弭兵之盟
   - 宋西门之盟（前579）

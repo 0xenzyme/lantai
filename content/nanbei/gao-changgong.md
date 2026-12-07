@@ -13,6 +13,8 @@ primary: general
 birthAccuracy: unknown
 death: 573
 deathAccuracy: exact
+activePlaces:
+  - taiyuan
 title: 兰陵王，邙山破周军，饮鸩而死
 tags:
   - 北朝

@@ -11,11 +11,15 @@ yearAccuracy: approx
 yearNote: 通以孝文迁洛（493）为龙门始凿之始，古阳洞约太和末年至宣武帝景明间动工，历东西魏、北齐以讫隋唐。
 place: 龙门
 placeNow: 今河南洛阳南
+placeIds:
+  - luoyang
 polity:
   - bei
 people:
   - yuan-hong
 result: 皇家石窟重心自云冈移于伊阙，与云冈并为北朝石窟双璧
+causes:
+  - xiaowen-qiandu
 aliases:
   - 龙门石窟
 sources:

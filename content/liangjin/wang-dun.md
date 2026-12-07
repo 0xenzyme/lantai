@@ -16,6 +16,8 @@ birthAccuracy: approx
 birthNote: 《晋书》卷098记王敦于太宁二年去世、年五十九；现登记266年据享年按虚岁逆推，原典未明载生年。
 death: 324
 deathAccuracy: exact
+activePlaces:
+  - wuchang
 title: 大将军，两举兵内向，死于军中
 tags:
   - 东晋

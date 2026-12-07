@@ -14,6 +14,9 @@ birthAccuracy: unknown
 death: 255
 deathAccuracy: exact
 deathNote: 寿春兵败西走，安风津都尉部民张属射杀之，传首京都，承正元二年叙事系年。
+activePlaces:
+  - shouchun
+  - luoyang
 title: 魏镇东将军，远征高句丽，淮南二叛
 tags:
   - 三国

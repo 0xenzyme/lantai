@@ -15,6 +15,8 @@ birthNote: 本传仅载其遇害时“年三十七”，不著生年；卒年据
 death: 1402
 deathAccuracy: exact
 deathNote: 本传记其于燕王即皇帝位后被执，磔于市；《成祖本纪》系燕师入金川门、即皇帝位于建文四年（1402），卒年据此系年。
+activePlaces:
+  - jinan
 title: 守济南抗燕师
 tags:
   - 明

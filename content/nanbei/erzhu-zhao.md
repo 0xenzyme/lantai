@@ -14,6 +14,8 @@ birthAccuracy: unknown
 death: 533
 deathAccuracy: exact
 deathNote: 「兆竄於窮山，殺所乘馬，自縊於樹」（魏书·尔朱兆传）；传无年号，通鉴卷一百五十六系中大通五年正月（533）高欢讨兆之役。
+activePlaces:
+  - taiyuan
 title: 尔朱荣从子，入洛擒帝，韩陵败后自缢于赤谼岭
 tags:
   - 南北朝

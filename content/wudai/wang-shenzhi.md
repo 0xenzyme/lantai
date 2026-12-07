@@ -14,6 +14,8 @@ birthNote: 《新五代史》《十国春秋》均记同光三年（925）卒年
 death: 925
 deathAccuracy: exact
 deathNote: 《十国春秋》卷90记同光三年十二月辛未卒，《新五代史》卷68亦系同光三年。
+activePlaces:
+  - fuzhou
 title: 由王潮部将继掌福建，受封闽王
 tags:
   - 十国

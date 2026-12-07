@@ -15,6 +15,8 @@ birthAccuracy: unknown
 birthNote: 传无岁数，不编生年。
 death: 301
 deathAccuracy: exact
+activePlaces:
+  - yecheng
 title: 赵王伦，八王之中唯一篡位者
 tags:
   - 晋

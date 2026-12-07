@@ -23,6 +23,14 @@ sources:
   - work: 清史稿
     part: 卷485·文苑传·姚鼐
     kind: classic
+works:
+  - id: xibaoxuan-wenji
+    title: 惜抱轩文集
+    kind: book
+    sources:
+      - work: 清史稿
+        part: 卷485·姚鼐
+        kind: classic
 ---
 
 姚鼐，字姬传，桐城人，刑部尚书文然玄孙。乾隆二十八年进士，选庶吉士，改礼部主事；历充山东、湖南乡试考官和会试同考官，所取多为知名士。四库馆开，姚鼐充纂修官；书成后以御史记名，辞职乞养归乡。

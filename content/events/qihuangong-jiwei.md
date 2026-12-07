@@ -19,6 +19,8 @@ people:
   - bao-shuya
   - gongzi-jiu
   - gongsun-wuzhi
+consequences:
+  - guanzhong-gaige
 aliases:
   - 小白入齐
   - 鲍叔牙荐管仲

@@ -10,6 +10,7 @@ categories:
   - warlord
   - falling
 birthAccuracy: unknown
+birthPlaceId: shangqiu
 death: 27
 deathAccuracy: exact
 deathNote: 建武三年为吴汉、盖延等围睢阳，城中食尽走酇，诸将追急，永将庆吾斩永首降。

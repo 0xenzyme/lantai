@@ -14,6 +14,9 @@ birthNote: 生年不详
 death: -74
 deathAccuracy: exact
 deathNote: 《汉书·李广苏建传》：「陵在匈奴二十余年，元平元年病死。」
+activePlaces:
+  - jiuquan
+  - zhangye
 title: 李广之孙，五千步卒横行匈奴，兵败而降
 tags:
   - 西汉

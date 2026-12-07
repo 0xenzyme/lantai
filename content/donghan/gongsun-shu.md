@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: 36
 deathAccuracy: exact
 deathNote: 建武十二年十一月，臧宫军至咸门，述视占书云「虏死城下」，自将数万人攻吴汉，被刺洞胸，堕马，左右舆入城，其夜死；吴汉屠成都，夷述宗族及延岑。
+activePlaces:
+  - chengdu
 title: 蜀中称帝，国号成家
 tags:
   - 东汉

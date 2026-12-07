@@ -37,6 +37,8 @@ people:
   - zhao-yun
   - cao-zhen
 result: 五次北伐未定陇右关中，张郃追击死于木门；234 年八月亮卒五丈原军中，蜀汉此后转攻为守
+causes:
+  - zhuge-liang-nanzheng
 aliases:
   - 诸葛亮五次北伐
   - 武侯北伐

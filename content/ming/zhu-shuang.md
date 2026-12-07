@@ -14,6 +14,8 @@ birthNote: 明史秦王传与诸王世表一均不书生年，本传亦不载享
 death: 1395
 deathAccuracy: exact
 deathNote: 本传系薨于洪武二十八年三月，即公元1395年（raw/明/明史/卷116.md:34）；诸王世表一作「二十八年薨」（raw/明/明史/卷100.md:24）。
+activePlaces:
+  - changan
 title: 太祖嫡二子，秦愍王
 tags:
   - 明

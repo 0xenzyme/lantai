@@ -13,6 +13,8 @@ yearAccuracy: exact
 yearNote: 幽王十一年；《史记·周本纪》《竹书纪年》一致，西周灭亡于前771为定说。
 place: 骊山（宗周镐京）
 placeNow: 今陕西西安市临潼区骊山北麓
+placeIds:
+  - changan
 belligerents:
   - zhou
   - quanrong
@@ -22,6 +24,8 @@ people:
   - shen-hou
   - ji-you
 result: 申侯联合缯、犬戎攻破宗周，幽王与郑桓公被杀于骊山下；西周灭亡。
+consequences:
+  - pingwang-dongqian
 aliases:
   - 西周灭亡
   - 犬戎之祸

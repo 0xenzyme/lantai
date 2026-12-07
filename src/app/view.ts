@@ -76,16 +76,33 @@ export function trapCardFocus(event: KeyboardEvent): void {
   }
 }
 
-/** 专题载荷不带传记正文；卡片先出骨架，再按人物 id 取详情补上简介。 */
+/** 卡片先显示专题自带的内容，再按人物 id 从详情补上简介和生卒年说明。 */
 async function fillCardBio(id: string): Promise<void> {
   const placeholder = dom.cardBody.querySelector<HTMLElement>(`[data-person-bio="${CSS.escape(id)}"]`);
-  if (!placeholder || placeholder.dataset.bioState !== 'loading') return;
-  const bio = await ensurePersonBio(state.library, id);
+  const initialNotes = dom.cardBody.querySelector<HTMLElement>(`[data-person-notes="${CSS.escape(id)}"]`);
+  const needsBio = placeholder?.dataset.bioState === 'loading';
+  const needsNotes = Boolean(initialNotes?.hidden);
+  if (!needsBio && !needsNotes) return;
+  const result = await ensurePersonBio(state.library, id);
   const target = dom.cardBody.querySelector<HTMLElement>(`[data-person-bio="${CSS.escape(id)}"]`);
-  if (!target || state.selected?.kind !== 'person' || state.selected.id !== id) return;
-  const first = cardBio(bio)?.trim();
-  target.removeAttribute('data-bio-state');
-  target.textContent = first ?? '传记尚未整理。';
+  if (state.selected?.kind !== 'person' || state.selected.id !== id) return;
+  if (!result.ok) {
+    if (target?.dataset.bioState === 'loading') {
+      target.dataset.bioState = 'error';
+      target.textContent = '传记加载失败，请稍后重试。';
+    }
+    return;
+  }
+  const notesEl = dom.cardBody.querySelector<HTMLElement>(`[data-person-notes="${CSS.escape(id)}"]`);
+  if (notesEl?.hidden && result.notes.length > 0) {
+    notesEl.textContent = result.notes.join('；');
+    notesEl.hidden = false;
+  }
+  if (target?.dataset.bioState === 'loading') {
+    const first = cardBio(result.bio)?.trim();
+    target.removeAttribute('data-bio-state');
+    target.textContent = first ?? '传记尚未整理。';
+  }
 }
 
 export function showCard(selection: Selection): void {

@@ -42,6 +42,14 @@ sources:
   - work: 东都事略
     part: 卷六十九·韩琦传
     kind: classic
+works:
+  - id: yue-gu-tang-shi
+    title: 阅古堂诗
+    kind: poetry
+    sources:
+      - work: 宋史
+        part: 卷二百零九·艺文八
+        kind: classic
 experiences:
   - id: ruoguan-dengdi
     label: 天圣五年举进士第二名，景祐弹劾罢相四人震动朝堂

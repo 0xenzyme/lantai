@@ -7,6 +7,7 @@ gender: male
 polity:
   - qing
 birthAccuracy: unknown
+birthPlaceId: qufu
 death: 1790
 deathAccuracy: approx
 deathNote: 生卒不详。清史稿卷481作乾隆五十五年（1790）进士，选云南永平县知县，卒于官；今以该年为活动下限系年，非寿数。raw/清/清史稿/卷481.md:449

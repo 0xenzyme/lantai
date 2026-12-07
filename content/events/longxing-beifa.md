@@ -23,6 +23,8 @@ people:
   - li-xianzhong
   - heshilie-zhining
 result: 宋军一度复宿州，随即在符离大溃，北伐停止。
+consequences:
+  - longxing-heyi
 aliases:
   - 符离之溃
 sources:

@@ -21,6 +21,7 @@ people:
 result: 义和拳会起于山东
 consequences:
   - xinchou-heyue
+  - qingmo-xinzheng
 aliases:
   - 义和团
 sources:

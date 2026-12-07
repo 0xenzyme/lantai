@@ -22,6 +22,22 @@ sources:
   - work: 明史
     part: 卷287·列传第一百七十五·文苑三·王世贞附汪道昆胡应麟弟世懋
     kind: classic
+works:
+  - id: yanzhou-sibu-gao
+    title: 弇州四部稿
+    kind: book
+    note: 分赋、诗、文、说四部，汪道昆作序。
+    sources:
+      - work: 明史
+        part: 卷99·艺文四
+        kind: classic
+  - id: yanshantang-bieji
+    title: 弇山堂别集
+    kind: book
+    sources:
+      - work: 明史
+        part: 卷97·艺文二
+        kind: classic
 ---
 
 王世贞字元美，太仓人，父王忬官至右都御史。史称他天资敏异，读书过目不忘；嘉靖二十六年（1547）以十九岁中进士，授刑部主事。入京后，他参加王宗沐、李先芳、吴维岳等人的诗社，又与李攀龙、宗臣、梁有誉、徐中行、吴国伦等人唱和，沿袭何、李文风，名声渐盛，后来历任员外郎、郎中。

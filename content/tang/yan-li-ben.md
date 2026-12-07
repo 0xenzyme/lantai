@@ -11,6 +11,7 @@ categories:
   - official
 primary: painting
 birthAccuracy: unknown
+birthPlaceId: changan
 death: 673
 deathAccuracy: exact
 title: 右相驰誉丹青，《凌烟阁功臣图》《秦府十八学士图》
@@ -23,6 +24,26 @@ sources:
   - work: 旧唐书
     part: 卷77·列传第二十七
     kind: classic
+works:
+  - id: qinfu-shiba-xueshi-tu
+    title: 秦府十八学士图
+    kind: painting
+    note: 阎立本为秦府学士画像，褚亮作赞，画上题姓名、爵位与里籍，藏在书府。
+    sources:
+      - work: 新唐书
+        part: 卷59·艺文三
+        kind: classic
+      - work: 新唐书
+        part: 卷102·褚亮传
+        kind: classic
+  - id: lingyange-gongchen-tu
+    title: 凌烟阁功臣二十四人图
+    kind: painting
+    note: 《新唐书·艺文志》在阎立本名下与《秦府十八学士图》分列：这一组画的是凌烟阁二十四位功臣。
+    sources:
+      - work: 新唐书
+        part: 卷59·艺文三
+        kind: classic
 experiences:
   - id: zongzhang-1-yan-li-ben-youxiang
     label: 总章元年拜右相

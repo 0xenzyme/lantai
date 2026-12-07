@@ -14,6 +14,7 @@ primary: chancellor
 birth: 966
 birthAccuracy: approx
 birthNote: 《宋史》本传与《续资治通鉴》均不载丁谓生年与享年；据卒年景祐四年（1037）与旧稿所记享年七十二逆推为966年，无原典纪年可据，由 exact 降为 approx，年份保留。
+birthPlaceId: suzhou
 death: 1037
 deathAccuracy: exact
 deathNote: 《续资治通鉴》卷四十景祐四年载「光州言秘书监致仕丁谓卒」；《宋史》本传仅云明道中授秘书监致仕、居光州卒，不书卒年，纪年从《续资治通鉴》。

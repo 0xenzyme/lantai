@@ -20,6 +20,8 @@ people:
   - yuwen-tai
   - yuan-shanjian
 result: 北魏一分为二为东、西魏，对峙三十余年
+causes:
+  - hanling-zhizhan
 aliases:
   - 东西魏分裂
   - nb-dongxi

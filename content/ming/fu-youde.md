@@ -13,6 +13,9 @@ birthAccuracy: unknown
 death: 1394
 deathAccuracy: exact
 deathNote: 《明史》卷一百五·功臣世表明书「二十七年十一月乙丑赐死，爵除」，洪武二十七年即1394年；本传系于二十五年请田、屯田之后的「明年，偕召还。又明年赐死」。
+activePlaces:
+  - poyanghu
+  - datong
 title: 征蜀征滇之将
 tags:
   - 明

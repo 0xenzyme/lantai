@@ -11,6 +11,7 @@ categories:
 primary: monarch
 birth: 570
 birthAccuracy: exact
+birthPlaceId: yecheng
 death: 577
 deathAccuracy: disputed
 deathNote: 北齐亡后与后主同被赐死，卒年有 577、578 两说；生年由即位时年八岁上推。据「隆化二年春正月乙亥，卽皇帝位，時八歲」raw/北朝/北齊書/卷8.md:241

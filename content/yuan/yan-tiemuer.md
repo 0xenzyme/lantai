@@ -14,6 +14,8 @@ birthAccuracy: unknown
 death: 1333
 deathAccuracy: approx
 deathNote: 本传未书薨年月，惟记「体羸溺血而薨」；《顺帝本纪》叙其死后议立拖延，至至顺四年六月初八顺帝即位，故卒年取1333年。
+activePlaces:
+  - beijing
 title: 两都之战的造立者
 tags:
   - 元

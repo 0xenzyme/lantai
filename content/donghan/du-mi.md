@@ -14,6 +14,8 @@ birthAccuracy: unknown
 death: 169
 deathAccuracy: exact
 deathNote: 灵帝纪建宁二年（169）十月丁亥书侯览讽有司奏太仆杜密等皆为钩党下狱，死者百余人；本传云陈蕃辅政复为太仆，明年坐党事被征自杀；党锢列传又书大长秋曹节讽有司奏捕前党太仆杜密等百余人皆死狱中。卒年据建宁二年（169）。
+activePlaces:
+  - daijun
 title: 太仆，与李膺并称「李杜」
 tags:
   - 东汉

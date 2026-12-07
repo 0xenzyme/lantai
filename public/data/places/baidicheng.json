@@ -74,6 +74,9 @@
       "causes": [
         "lvmeng-xi-jingzhou"
       ],
+      "consequences": [
+        "baidi-tuogu"
+      ],
       "dynasties": [
         "three-kingdoms"
       ],
@@ -118,6 +121,12 @@
         "li-yan-shu"
       ],
       "result": "刘备病笃托后事于诸葛亮，刘禅即位，诸葛亮开府治事，蜀汉进入辅政时期",
+      "causes": [
+        "yiling-zhizhan"
+      ],
+      "consequences": [
+        "zhuge-liang-nanzheng"
+      ],
       "dynasties": [
         "three-kingdoms"
       ],
@@ -177,7 +186,7 @@
       "roles": [
         "event",
         "experience",
-        "origin"
+        "active"
       ],
       "sampleNote": "夷陵之战",
       "sampleYear": 222
@@ -280,6 +289,9 @@
           "wu"
         ],
         "gender": "male",
+        "activePlaces": [
+          "jiangling"
+        ],
         "lane": ""
       },
       "roles": [
@@ -313,11 +325,16 @@
           "shu"
         ],
         "gender": "male",
+        "activePlaces": [
+          "chengdu",
+          "baidicheng"
+        ],
         "lane": ""
       },
       "roles": [
         "event",
-        "experience"
+        "experience",
+        "active"
       ],
       "sampleNote": "永安并受遗诏",
       "sampleYear": 223
@@ -400,7 +417,7 @@
       "roles": [
         "event",
         "experience",
-        "origin"
+        "active"
       ],
       "sampleNote": "永安受托",
       "sampleYear": 223
@@ -437,7 +454,7 @@
         "lane": ""
       },
       "roles": [
-        "origin"
+        "active"
       ]
     },
     {
@@ -480,7 +497,7 @@
       },
       "roles": [
         "experience",
-        "origin"
+        "active"
       ],
       "sampleNote": "巫山遇赦东归，病卒当涂",
       "sampleYear": 759
@@ -525,7 +542,7 @@
       },
       "roles": [
         "experience",
-        "origin"
+        "active"
       ],
       "sampleNote": "流寓夔州抱病作诗，客耒阳而卒",
       "sampleYear": 765
@@ -561,6 +578,7 @@
           "song"
         ],
         "gender": "male",
+        "birthPlaceId": "suzhou",
         "lane": ""
       },
       "roles": [

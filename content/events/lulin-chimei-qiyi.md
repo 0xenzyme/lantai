@@ -13,6 +13,10 @@ yearNote: 绿林军于17年起兵，赤眉军约于18年形成；此处以绿林
 polity:
   - xin
 result: 各地反新武装迅速扩大，新朝的地方统治与军事体系走向崩溃
+causes:
+  - wangmang-daihan
+consequences:
+  - kunyang-zhizhan
 aliases:
   - 绿林赤眉起义
 sources:

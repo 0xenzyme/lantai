@@ -24,6 +24,8 @@ commanders:
 people:
   - su-ding-fang
 result: 唐军渡海灭百济，析其地置五都督府
+consequences:
+  - baijiangkou-zhizhan
 sources:
   - work: 旧唐书
     part: 高宗本纪、百济传、苏定方传

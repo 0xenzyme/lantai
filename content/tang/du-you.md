@@ -12,8 +12,11 @@ categories:
 primary: chancellor
 birth: 735
 birthAccuracy: exact
+birthPlaceId: changan
 death: 812
 deathAccuracy: exact
+activePlaces:
+  - yangzhou
 title: 《通典》作者，三朝宰相
 tags:
   - 唐
@@ -41,6 +44,14 @@ works:
     sources:
       - work: 旧唐书
         part: 卷147·列传第九十七 杜佑
+        kind: classic
+  - id: guanshi-zhilue
+    title: 管氏指略
+    kind: book
+    note: 《新唐书·艺文志》在法家类著录杜佑这部书，共二卷。
+    sources:
+      - work: 新唐书
+        part: 卷59·艺文三
         kind: classic
 experiences:
   - id: xianyi-shengguan

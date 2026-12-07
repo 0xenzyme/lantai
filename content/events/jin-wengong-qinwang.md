@@ -22,6 +22,8 @@ people:
   - ji-zheng
   - jin-huigong
   - jin-huaigong
+causes:
+  - liji-zhiluan
 aliases:
   - 重耳归国即位
   - 晋文公勤王

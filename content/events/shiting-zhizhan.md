@@ -26,6 +26,8 @@ commanders:
   - id: cao-xiu
     side: wei
 result: 陆逊诱曹休深入，大破魏军于石亭，魏此后二十余年不敢大举南攻
+consequences:
+  - sunquan-chengdi
 sources:
   - work: 三国志
     part: 吴书·吴主传

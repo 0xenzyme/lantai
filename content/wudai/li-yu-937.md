@@ -16,6 +16,8 @@ birthNote: 《宋史》卷478载太平兴国三年（978）卒、年四十二，
 death: 978
 deathAccuracy: exact
 deathNote: 《宋史》卷478记太平兴国三年七月卒；《十国春秋》卷17作七月辛卯、七夕，并注徐铉《吴王墓志》作七月八日，日数有异说。
+activePlaces:
+  - nanjing
 title: 南唐末主，以《虞美人》词闻名
 tags:
   - 十国
@@ -41,6 +43,14 @@ works:
     sources:
       - work: 十国春秋
         part: 卷17·后主本纪
+        kind: classic
+  - id: lianwai-yuchanchan
+    title: 帘外雨潺潺
+    kind: poetry
+    note: 《十国春秋》引《南唐拾遗记》，记李煜归宋后所作长短句，以“帘外雨潺潺”标识此词。
+    sources:
+      - work: 十国春秋
+        part: 卷17·后主本纪引南唐拾遗记
         kind: classic
 experiences:
   - id: jinling-jiwei

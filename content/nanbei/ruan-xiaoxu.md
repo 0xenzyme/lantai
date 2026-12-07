@@ -35,6 +35,14 @@ works:
       - work: 梁书
         part: 处士传·阮孝绪
         kind: classic
+  - id: gaoyin-zhuan
+    title: 高隐传
+    kind: book
+    note: 阮孝绪选录隐士，上起炎、黄，下迄梁天监末年，将传中人物分为三品。
+    sources:
+      - work: 梁书
+        part: 卷51·阮孝绪传
+        kind: classic
 experiences:
   - id: ruan-xiaoxu-ju
     label: 屏居总署七录

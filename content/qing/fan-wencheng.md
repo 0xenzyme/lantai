@@ -13,6 +13,7 @@ categories:
 primary: official
 birth: 1597
 birthAccuracy: exact
+birthPlaceId: shenyang
 death: 1666
 deathAccuracy: exact
 title: 开国谋臣

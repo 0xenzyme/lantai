@@ -13,6 +13,8 @@ primary: chancellor
 birthAccuracy: unknown
 death: 749
 deathAccuracy: exact
+activePlaces:
+  - wuwei
 title: 玄宗宰相，节度河西
 sources:
   - work: 新唐书

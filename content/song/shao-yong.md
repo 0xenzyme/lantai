@@ -13,6 +13,8 @@ birth: 1011
 birthAccuracy: exact
 death: 1077
 deathAccuracy: exact
+activePlaces:
+  - luoyang
 title: 北宋五子象数宗师创皇极经世书安乐先生康节
 tags:
   - 宋

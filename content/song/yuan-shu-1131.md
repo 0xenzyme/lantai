@@ -13,6 +13,8 @@ birthAccuracy: approx
 birthNote: 按开禧元年（1205）卒、年七十五，以虚岁倒推（1205－75＋1＝1131）；本传未载生年，故原标年仅作推算。
 death: 1205
 deathAccuracy: exact
+activePlaces:
+  - jiangling
 title: 纪事本末体之祖
 tags:
   - 宋
@@ -20,6 +22,14 @@ sources:
   - work: 宋史
     part: 袁枢传
     kind: classic
+works:
+  - id: tong-jian-ji-shi-ben-mo
+    title: 通鉴纪事本末
+    kind: book
+    sources:
+      - work: 宋史
+        part: 卷二百零三·艺文二
+        kind: classic
 ---
 
 袁枢字机仲，建州建安人，幼年勤学，曾以赋文受到周必大、刘珙赏识。参加礼部考试时，他的词赋列第一，随后任温州判官、兴化军教授。乾道七年任礼部试官并兼太学录，他围绕广开言路、恢复大计和士风连上三疏；张说自閤门入枢密院时，袁枢又与太学同僚议论，面陈反对，随后主动请求外补，出任严州教授。

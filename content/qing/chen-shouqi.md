@@ -8,8 +8,12 @@ polity:
   - qing
 birth: 1771
 birthAccuracy: exact
+birthPlaceId: fuzhou
 death: 1834
 deathAccuracy: exact
+activePlaces:
+  - hangzhou
+  - quanzhou
 title: 嘉庆朝经学家
 sources:
   - work: 清史稿

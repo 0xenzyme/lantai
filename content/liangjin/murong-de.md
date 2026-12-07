@@ -16,6 +16,8 @@ birthAccuracy: approx
 birthNote: 义熙元年（405）死，年七十，虚岁上推生年。
 death: 405
 deathAccuracy: exact
+activePlaces:
+  - yecheng
 title: 南燕之祖，潜葬山谷的献武帝
 tags:
   - 十六国

@@ -15,6 +15,8 @@ birthNote: 本传不载生年。传载绍熙四年（1193）薨年六十五，�
 death: 1193
 deathAccuracy: exact
 deathNote: 本传明载「绍熙四年薨，年六十五」；光宗本纪系其年十二月庚戌薨。
+activePlaces:
+  - jiangling
 title: 虞允文所荐的恢复论相
 tags:
   - 宋

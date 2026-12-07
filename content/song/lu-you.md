@@ -12,8 +12,11 @@ categories:
 primary: poetry
 birth: 1125
 birthAccuracy: exact
+birthPlaceId: shaoxing
 death: 1210
 deathAccuracy: exact
+activePlaces:
+  - hanzhong
 title: 放翁，南宋爱国诗人
 tags:
   - 宋

@@ -18,6 +18,8 @@ polity:
 people:
   - yuan-shikai
 result: 帝制失败，共和政体名义恢复，中央权威崩解进入军阀时期
+consequences:
+  - huguo-zhanzheng
 aliases:
   - 袁世凯称帝
   - 护国运动之帝制

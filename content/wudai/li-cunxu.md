@@ -12,8 +12,11 @@ categories:
 primary: monarch
 birth: 885
 birthAccuracy: exact
+birthPlaceId: taiyuan
 death: 926
 deathAccuracy: exact
+activePlaces:
+  - luoyang
 title: 后唐庄宗，灭梁建后唐
 tags:
   - 五代

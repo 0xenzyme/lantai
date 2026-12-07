@@ -14,6 +14,8 @@ birthAccuracy: unknown
 death: 65
 deathAccuracy: exact
 deathNote: 本传明系卒于永平八年（65），「年七十二，卒於官」；生年原典不载，不据寿数逆推系年。
+activePlaces:
+  - changan
 title: 大鸿胪，明帝《论语》师
 tags:
   - 东汉

@@ -15,6 +15,8 @@ birthNote: 本传唯记至元二十三年卒、年六十，生年按享年逆推
 death: 1286
 deathAccuracy: exact
 deathNote: 至元二十三年入朝，加光禄大夫、湖广行省左丞相，即卒，年六十。
+activePlaces:
+  - xiangyang
 title: 经略荆湖南北
 tags:
   - 元

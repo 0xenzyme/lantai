@@ -14,6 +14,8 @@ birthNote: 传无岁数，不编生年。
 death: 402
 deathAccuracy: exact
 deathNote: 传卒句无年号，通鉴卷一百一十二系元兴元年（402）北走新洲，「缢而死」。
+activePlaces:
+  - yangzhou
 title: 北府之将，一人三反而自缢
 tags:
   - 晋

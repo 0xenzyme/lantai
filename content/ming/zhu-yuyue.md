@@ -14,6 +14,8 @@ birthNote: 世表但书「聿𨮁，裕嫡二子」，不著生年 `raw/明/明�
 death: 1647
 deathAccuracy: approx
 deathNote: 世表称「踰月，王師至，被執死」`raw/明/明史/卷102.md:241`；苏观生传系广州陷于顺治三年十二月十五日，聿𨮁被执，「投繯而絕」`raw/明/明史/卷278.md:181`。顺治三年十二月约当公历1647年初，故系1647，非寿数。生年无考。
+activePlaces:
+  - guangzhou
 title: 南明绍武帝
 tags:
   - 明

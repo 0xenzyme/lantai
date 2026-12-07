@@ -12,6 +12,7 @@ categories:
 birth: 1853
 birthAccuracy: approx
 birthNote: 清史稿·卷486·文苑传·严复：辛酉秋卒，年六十有九。虚岁六十九自卒年 1921 上推，约当 1853 年；传又称沈葆桢初创船政招试英俊时严复「年十四」，船政设于同治五年（1866），亦与同推相合。
+birthPlaceId: fuzhou
 death: 1921
 deathAccuracy: exact
 deathNote: 清史稿·卷486·文苑传·严复（林纾传附）：「宣统元年，海军部立，特授协都统……三年，授海军一等参谋官……辛酉秋，卒，年六十有九。」本传已入民国记事，同卷林纾传作「甲子秋，卒」即民国十三年，故辛酉为民国十年，即 1921 年。卒年在清季专题窗口（下限 1920）之外，循康有为、梁启超、溥仪在册之例收入。
@@ -24,6 +25,23 @@ sources:
   - work: 清史稿
     part: 卷486·文苑传·严复
     kind: classic
+works:
+  - id: tianyan-lun
+    title: 天演论
+    kind: book
+    note: 译著，《清史稿》本传引录其论说。
+    sources:
+      - work: 清史稿
+        part: 卷486·严复
+        kind: classic
+  - id: qunji-quanjie-lun
+    title: 群己权界论
+    kind: book
+    note: 《清史稿》列入严复所译西书。
+    sources:
+      - work: 清史稿
+        part: 卷486·严复
+        kind: classic
 ---
 
 严复初名宗光，字又陵，一字几道，侯官人。幼时聪慧，喜欢作文；沈葆桢初创船政、招考海军人才时，见其文章出众，列为同辈第一，时年十四。船政毕业后，严复随舰练习，历游南洋、黄海；日本窥伺台湾，沈葆桢奉命筹防，带他东渡侦察敌情并勘测海口。

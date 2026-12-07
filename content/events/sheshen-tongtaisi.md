@@ -12,6 +12,8 @@ yearAccuracy: exact
 yearNote: 首次舍身在大通元年（527）三月，其后 529、546、547 又三次，均以巨资赎回。
 place: 同泰寺
 placeNow: 今江苏南京（鸡鸣寺一带）
+placeIds:
+  - nanjing
 polity:
   - nan
 people:

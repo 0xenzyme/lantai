@@ -9,6 +9,8 @@ polity:
 birthAccuracy: unknown
 death: 433
 deathAccuracy: exact
+activePlaces:
+  - jiangling
 title: 刘宋北伐主将，丧师而还
 tags:
   - 南北朝

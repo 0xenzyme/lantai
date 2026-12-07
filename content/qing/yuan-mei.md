@@ -7,14 +7,25 @@ gender: male
 polity:
   - qing
 birthAccuracy: unknown
+birthPlaceId: hangzhou
 death: 1739
 deathAccuracy: approx
 deathNote: 本传不载生卒年，只作「卒，年八十二」。清史稿卷485记乾隆四年（1739）成进士；今以成进士之年为活动下限系年，非寿数。raw/清/清史稿/卷485.md:142
+activePlaces:
+  - nanjing
 title: 性灵诗宗，随园居士
 sources:
   - work: 清史稿
     part: 卷485·文苑传·袁枚
     kind: classic
+works:
+  - id: suiyuan-shihua
+    title: 随园诗话
+    kind: book
+    sources:
+      - work: 清史稿
+        part: 卷148·艺文四
+        kind: classic
 ---
 
 袁枚，字子才，钱塘人。幼时聪颖，十二岁补县学生；成年后探望在广西巡抚幕中的叔父，巡抚金鉷见而称异，命作《铜鼓赋》，他当即写成，文辞瑰丽。适逢博学鸿词科开，金鉷上疏荐举；当时被举者二百余人，袁枚年纪最轻，考试后仍未取中。

@@ -15,6 +15,8 @@ birthAccuracy: approx
 birthNote: 本传不载生年，仅记崇祯十一年（1638）高阳城破投缳时「年七十有六」；1563 为按虚岁自卒年逆推的约数，非原典明文。
 death: 1638
 deathAccuracy: exact
+activePlaces:
+  - shanhaiguan
 title: 以大学士督师蓟辽
 tags:
   - 明

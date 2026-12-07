@@ -11,9 +11,12 @@ categories:
   - scholar
 primary: official
 birthAccuracy: unknown
+birthPlaceId: shaoxing
 death: 243
 deathAccuracy: exact
 deathNote: 本传承赤乌五年书「六年冬卒」，不书月日。吴主传赤乌六年冬十一月丞相顾雍卒。通鉴正始四年年题为公元243年，书吴丞相顾雍卒，次年正始五年年题为公元244年。冬事留在赤乌六年。
+activePlaces:
+  - hangzhou
 title: 吴太子太傅，通历数
 tags:
   - 三国

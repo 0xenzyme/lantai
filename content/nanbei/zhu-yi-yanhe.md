@@ -13,6 +13,7 @@ primary: chancellor
 birth: 482
 birthAccuracy: approx
 birthNote: 太清二年卒，年六十七，上推生年。
+birthPlaceId: hangzhou
 death: 548
 deathAccuracy: exact
 deathNote: 「异因慚憤，發病卒，時年六十七」（梁书·朱异传），系太清二年。

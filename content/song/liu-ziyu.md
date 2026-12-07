@@ -9,6 +9,9 @@ polity:
 birthAccuracy: unknown
 death: 1146
 deathAccuracy: exact
+activePlaces:
+  - quanzhou
+  - zhenjiang
 title: 保全蜀，张浚川陕参议
 sources:
   - work: 宋史

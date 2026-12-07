@@ -10,6 +10,7 @@ categories:
   - general
 primary: general
 birthAccuracy: unknown
+birthPlaceId: nanchang
 death: 1581
 deathAccuracy: approx
 deathNote: 明史本传作「九年冬卒官」，叙于万历都掌蛮事定之后，即万历九年（1581）；冬月或跨公历岁末，故标约略。

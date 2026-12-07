@@ -13,6 +13,9 @@ birthAccuracy: unknown
 death: -91
 deathAccuracy: exact
 deathNote: 征和二年春坐巫蛊案下有司穷治，父子死狱中，家族
+activePlaces:
+  - dingxiang
+  - mobei
 title: 武帝朝丞相，封葛绎侯，卫皇后姊夫，死于巫蛊之狱
 tags:
   - 西汉

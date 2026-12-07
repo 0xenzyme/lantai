@@ -44,6 +44,14 @@ works:
       - work: 隋书
         part: 卷35·经籍志
         kind: classic
+  - id: yingwu-fu
+    title: 鹦鹉赋
+    kind: prose
+    note: 黄射宴客，有人献鹦鹉，主人举杯请祢衡作赋。祢衡当席执笔写成，不加涂改。
+    sources:
+      - work: 后汉书
+        part: 卷80下·文苑列传·祢衡
+        kind: classic
 experiences:
   - id: bixing-jingzhou
     label: 兴平中避难荆州

@@ -41,6 +41,17 @@ works:
       - work: 汉书
         part: 卷088·儒林传
         kind: classic
+  - id: hanshi-yizhuan
+    title: 韩氏易传
+    kind: book
+    note: 韩婴除传《诗》外，也教授《易》，推求经意而作传。燕、赵学者更喜《诗》，这部《易》传主要在韩家传授。
+    sources:
+      - work: 汉书
+        part: 卷88·儒林传·韩婴
+        kind: classic
+      - work: 汉书
+        part: 卷77·盖宽饶传
+        kind: classic
 experiences:
   - id: boshi-changshan
     label: 文帝时为博士，景帝时至常山王太傅

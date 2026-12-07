@@ -14,6 +14,8 @@ birthNote: 本传不载生年；十岁为北寇所掠亦无系年，生年不可
 death: 1581
 deathAccuracy: approx
 deathNote: 本传作「七年以疾乞歸。又二年卒」（`raw/明/明史/卷211.md:89`）；万历七年（1579）乞归，又二年即万历九年，换算公元为 1581，故作 approx。
+activePlaces:
+  - datong
 title: 出身虏帐的边镇名将
 tags:
   - 明

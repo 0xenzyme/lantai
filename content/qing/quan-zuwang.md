@@ -8,6 +8,7 @@ polity:
   - qing
 birth: 1705
 birthAccuracy: exact
+birthPlaceId: ningbo
 death: 1755
 deathAccuracy: exact
 title: 续修宋元学案的史家
@@ -15,6 +16,15 @@ sources:
   - work: 清史稿
     part: 卷481·儒林传二·全祖望
     kind: classic
+works:
+  - id: songyuan-xuean
+    title: 宋元学案
+    kind: book
+    note: 黄宗羲原本，全祖望补编。
+    sources:
+      - work: 清史稿
+        part: 卷146·艺文二
+        kind: classic
 ---
 
 全祖望字绍衣，浙江鄞县人。清史稿记他十六岁能作古文，研讨经史；雍正七年督学王兰生选他充贡，入京后又举顺天乡试。乾隆元年受荐举博学鸿词；是春会试先成进士，选为翰林院庶吉士，遂不再参加鸿词科试。散馆时被置于最下等，归班以知县用，却没有再出仕。本传并记张廷玉与李绂不相能，二人都不喜欢祖望，而祖望也不往见。

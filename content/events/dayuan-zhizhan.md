@@ -21,6 +21,8 @@ commanders:
   - id: li-guang-li
     side: han
 result: 汉军再征破大宛，取善马而立亲汉者为宛王
+causes:
+  - zhangqian-tong-xiyu
 aliases:
   - 贰师伐大宛
   - 汗血马之战

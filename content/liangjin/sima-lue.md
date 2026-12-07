@@ -9,6 +9,8 @@ polity:
 birthAccuracy: unknown
 death: 309
 deathAccuracy: exact
+activePlaces:
+  - luoyang
 title: 西晋高密王，征南大将军
 sources:
   - work: 晋书

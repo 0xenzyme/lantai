@@ -24,6 +24,8 @@ belligerents:
   - minguo
   - jiefangjun
 result: 占领南京，国民政府结束；民国最后一段国都与经济重心移手
+causes:
+  - sanda-zhanyi
 aliases:
   - 京沪杭战役
 sources:

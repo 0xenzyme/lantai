@@ -27,6 +27,7 @@ causes:
 consequences:
   - junxian-zhi
   - shihuang-cheng-huangdi
+  - shutongwen
 sources:
   - work: 史记
     part: 卷六·卷006）

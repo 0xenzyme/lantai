@@ -17,6 +17,14 @@ sources:
   - work: 明史
     part: 卷286·何景明传
     kind: classic
+works:
+  - id: dafu-ji
+    title: 大复集
+    kind: book
+    sources:
+      - work: 明史
+        part: 卷99·艺文四
+        kind: classic
 ---
 
 何景明字仲默，信阳人。八岁能作诗、古文；弘治十一年举乡试时年十五，宗室贵人争着让人背负观赏，所到之处围观如堵。弘治十五年成进士，授中书舍人，与李梦阳等倡诗古文，二人声名相匹。

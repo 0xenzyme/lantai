@@ -14,6 +14,9 @@ birthAccuracy: unknown
 death: 25
 deathAccuracy: exact
 deathNote: 更始三年，谢禄使从兵与更始共牧马于郊下，因令缢杀之；《光武纪》于建武元年直书「赤眉杀更始」。
+activePlaces:
+  - luoyang
+  - changan
 title: 更始帝，与光武并立的割据者
 tags:
   - 东汉

@@ -22,6 +22,7 @@ people:
 result: 青苗、免役、保甲、保马、方田、市易等作为一套新法施行，至神宗死仍在；元丰五年改行新官制，仍属同一改革期。
 consequences:
   - yuanyou-genghua
+  - xihe-kaibian
 aliases:
   - 王安石变法
   - 熙丰新法

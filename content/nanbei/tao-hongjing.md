@@ -27,6 +27,15 @@ sources:
   - work: 梁书
     part: 陶弘景传
     kind: classic
+works:
+  - id: didai-nianli
+    title: 帝代年历
+    kind: book
+    note: 陶弘景熟悉星算与历法，《梁书》除记他制作浑天象，也专门记下这部著作。
+    sources:
+      - work: 梁书
+        part: 卷51·陶弘景传
+        kind: classic
 experiences:
   - id: tao-hongjing-yinju
     label: 永明十年辞禄隐茅山

@@ -11,6 +11,8 @@ categories:
 birthAccuracy: unknown
 death: -205
 deathAccuracy: exact
+activePlaces:
+  - julu
 title: 秦将，破陈胜，降项羽，封雍王
 tags:
   - 秦朝

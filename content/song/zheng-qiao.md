@@ -23,6 +23,14 @@ sources:
   - work: 宋史
     part: 郑樵传
     kind: classic
+works:
+  - id: tong-zhi
+    title: 通志
+    kind: book
+    sources:
+      - work: 宋史
+        part: 卷二百零三·艺文二
+        kind: classic
 ---
 
 郑樵字渔仲，兴化军莆田人，喜好著书，不以文章为务，自负学问不在刘向、扬雄之下。他居夹漈山三十年著书，谢绝人事，后来游历名山大川，搜访奇闻古迹；遇到藏书人家，必借书读完才离开。赵鼎、张浚等人都器重他。

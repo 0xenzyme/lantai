@@ -15,6 +15,14 @@ sources:
   - work: 宋史
     part: 宰輔四
     kind: classic
+works:
+  - id: xiu-shui-xian-ju-lu
+    title: 秀水闲居录
+    kind: book
+    sources:
+      - work: 宋史
+        part: 卷二百零三·艺文二
+        kind: classic
 ---
 
 朱胜非字藏一，蔡州人，崇宁二年上舍登第。靖康元年任东道副总管、权应天府，金军攻城时他曾逃离，韩世忠部将杨进击退敌军后，他才回府视事。次年他到济州见康王，称南京是艺祖兴王之地，建议康王前往以图大计；康王后来在南京即位。

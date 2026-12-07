@@ -12,6 +12,7 @@ primary: chancellor
 birth: 1079
 birthAccuracy: approx
 birthNote: 原典不载生年与享年，本传仅书崇宁间中进士第；1079为后世推算值，无可核原典，标approx。
+birthPlaceId: kaifeng
 death: 1126
 deathAccuracy: exact
 deathNote: 靖康元年（1126）正月庚寅盗杀于雍丘，本传载聂山遣武士追杀于雍丘南辅固村，托言为盗所杀；《续资治通鉴》系于辛卯，年份无异。

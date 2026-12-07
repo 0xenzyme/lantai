@@ -9,6 +9,8 @@ polity:
 birthAccuracy: unknown
 death: 1266
 deathAccuracy: exact
+activePlaces:
+  - yangzhou
 title: 抗金儒将，封信国公
 sources:
   - work: 宋史

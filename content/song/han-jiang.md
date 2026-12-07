@@ -19,6 +19,14 @@ sources:
   - work: 宋史
     part: 列传第七十四
     kind: classic
+works:
+  - id: zhi-ping-kuai-ji-lu
+    title: 治平会计录
+    kind: book
+    sources:
+      - work: 宋史
+        part: 卷二百零三·艺文二
+        kind: classic
 ---
 
 韩绛字子华，是韩亿第三子，登进士甲科。先后任陈州通判、集贤院职、开封府推官；任户部判官时，江南饥荒，他奉命为体量安抚使，推行数十条便民措施，并将宣州守廖询贪暴事下吏审理，传记称百姓大悦。

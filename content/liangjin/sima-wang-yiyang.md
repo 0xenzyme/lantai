@@ -9,6 +9,8 @@ polity:
 birthAccuracy: unknown
 death: 271
 deathAccuracy: exact
+activePlaces:
+  - luoyang
 title: 西晋义阳成王，历位三公
 sources:
   - work: 晋书

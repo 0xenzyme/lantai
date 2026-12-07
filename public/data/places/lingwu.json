@@ -13,7 +13,7 @@
   ],
   "summary": "朔方军重镇与安史之乱唐肃宗即位兴复之地，扼黄河河套西缘。",
   "eventCount": 4,
-  "personCount": 22,
+  "personCount": 23,
   "dynasties": [
     "tang",
     "liao",
@@ -71,7 +71,10 @@
       ],
       "result": "唐廷平定叛乱但中央财政、兵制与藩镇关系长期改组",
       "consequences": [
-        "mawei-zhibian"
+        "mawei-zhibian",
+        "liangshui-fa",
+        "suiyang-baowei-zhan",
+        "tubo-ru-changan"
       ],
       "aliases": [
         "安禄山史思明之乱",
@@ -392,6 +395,40 @@
     },
     {
       "person": {
+        "id": "li-yu",
+        "name": "李豫",
+        "display": "唐代宗李豫",
+        "birth": 726,
+        "birthAccuracy": "exact",
+        "death": 779,
+        "deathAccuracy": "exact",
+        "title": "平定安史，藩镇坐大",
+        "bio": "李豫为肃宗长子，开元十四年十二月生于东都上阳宫，初名俶。旧史称他幼好《礼》《易》。安史之乱中，他随肃宗至灵武，被授天下兵马元帅；他招集散落军士，至彭原时兵众已达数万，继而率军收复长安、向东进取洛阳与河南。旧史称官军入长安后军纪严明、百姓安堵，收复两京的功劳则由李豫推让诸将。战乱中积累的军功，使他从亲王成为肃宗倚重的统帅和储君。\n\n上元末年，肃宗与玄宗两宫皆病，李豫往来侍疾。肃宗病危时，张皇后密谋改立越王李系，李辅国、程元振率兵控制宫门，收捕越王一党并幽禁张皇后；肃宗死后，李豫在灵柩前即皇帝位。李辅国后来在出征前夕被盗杀；程元振因吐蕃入寇、京师失守遭弹劾，代宗虽记其迎立旧功，仍削其官爵、放归田里。即位并未结束宫廷权力之争，皇帝仍须在宦官、宰相与统兵将领之间重建中枢秩序。\n\n代宗即位后，史朝义仍据河北；代宗命其子雍王李适率军征讨，李适在横水击败叛军，奏报收复东京、河阳与多处州郡。广德元年，河北降将李怀仙、李宝臣、田承嗣等受命分镇，朝廷以此安定战后州镇，兵权却仍留在地方。吐蕃同年攻入长安，代宗仓促幸陕州；郭子仪收合散卒、招集诸道节度兵，最终收复京城。仆固怀恩死后，代宗拒绝群臣称贺，并自责未能取信于勋臣。平叛与重建中央对地方军队的控制，并非一事。\n\n即位前后，吐蕃侵陷临、洮、成、渭等州，江东又发生大疫；广德二年秋关辅蝗灾，米斗千钱，冬仆固怀恩引吐蕃再寇邠州、奉天，京师戒严，十一月仆固与蕃军自溃。大历中吐蕃、回纥边患频仍。大历五年，鱼朝恩被罢观军容使后自缢；元载、王缙专权，代宗姑息而难制，元载后来伏诛。大历十三年，回纥寇太原，鲍防战不利，张光晟于羊武谷击破回纥。大历十四年五月，代宗命太子监国，是夕崩于紫宸内殿，十月葬元陵。代宗战时统兵收复两京，平乱后又将降将授予河朔节镇；恢复王朝并建立长期中央控制，是两件不同的政治难题。",
+        "tags": [
+          "唐",
+          "安史之乱"
+        ],
+        "categories": [
+          "monarch"
+        ],
+        "primary": "monarch",
+        "polity": [
+          "tang"
+        ],
+        "gender": "male",
+        "birthPlaceId": "luoyang",
+        "activePlaces": [
+          "lingwu",
+          "changan"
+        ],
+        "lane": ""
+      },
+      "roles": [
+        "active"
+      ]
+    },
+    {
+      "person": {
         "id": "an-lu-shan",
         "name": "安禄山",
         "display": "安禄山",
@@ -418,6 +455,10 @@
           "tang"
         ],
         "gender": "male",
+        "activePlaces": [
+          "beijing",
+          "luoyang"
+        ],
         "lane": ""
       },
       "roles": [
@@ -453,6 +494,9 @@
           "tang"
         ],
         "gender": "male",
+        "activePlaces": [
+          "tongguan"
+        ],
         "lane": ""
       },
       "roles": [
@@ -496,7 +540,7 @@
       "roles": [
         "event",
         "experience",
-        "origin"
+        "active"
       ],
       "sampleNote": "安史之乱出镇朔方，收复河北",
       "sampleYear": 755
@@ -598,6 +642,10 @@
           "tang"
         ],
         "gender": "male",
+        "activePlaces": [
+          "beijing",
+          "luoyang"
+        ],
         "lane": ""
       },
       "roles": [
@@ -664,6 +712,9 @@
           "tang"
         ],
         "gender": "male",
+        "activePlaces": [
+          "shangqiu"
+        ],
         "lane": ""
       },
       "roles": [
@@ -699,10 +750,16 @@
           "tang"
         ],
         "gender": "male",
+        "activePlaces": [
+          "lingwu",
+          "jiangling",
+          "chengdu"
+        ],
         "lane": ""
       },
       "roles": [
-        "experience"
+        "experience",
+        "active"
       ],
       "sampleNote": "平凉定计，灵武劝肃宗即位",
       "sampleYear": 756
@@ -738,7 +795,7 @@
       },
       "roles": [
         "experience",
-        "origin"
+        "active"
       ],
       "sampleNote": "灵武即皇帝位",
       "sampleYear": 756
@@ -956,6 +1013,10 @@
           "jin-chao"
         ],
         "gender": "male",
+        "birthPlaceId": "huining",
+        "activePlaces": [
+          "beijing"
+        ],
         "lane": ""
       },
       "roles": [
@@ -996,9 +1057,8 @@
         "lane": ""
       },
       "roles": [
-        "origin"
-      ],
-      "sampleYear": 1190
+        "active"
+      ]
     },
     {
       "person": {
@@ -1039,7 +1099,7 @@
       "roles": [
         "event",
         "experience",
-        "origin"
+        "active"
       ],
       "sampleNote": "自将伐夏，崩于萨里川",
       "sampleYear": 1226

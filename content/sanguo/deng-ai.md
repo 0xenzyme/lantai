@@ -15,6 +15,8 @@ birthNote: 本传与三少帝纪不载生年，亦无享年。段灼疏「七十
 death: 264
 deathAccuracy: exact
 deathNote: 三少帝纪书咸熙元年正月壬戌槛车征，是月见杀。资治通鉴卷七十八以咸熙元年为公元二六四年。本传记田续斩邓艾及子忠于绵竹西。
+activePlaces:
+  - chengdu
 title: 魏征西将军、太尉，阴平道灭蜀
 tags:
   - 三国

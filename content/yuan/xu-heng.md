@@ -23,6 +23,15 @@ sources:
   - work: 元史
     part: 许衡传
     kind: classic
+works:
+  - id: shou-shi-li
+    title: 授时历
+    kind: book
+    note: 许衡领太史院事，与王恂、郭守敬等共定新历。
+    sources:
+      - work: 元史
+        part: 卷一百五十八·许衡传
+        kind: classic
 experiences:
   - id: xu-heng-guozi
     label: 任国子祭酒

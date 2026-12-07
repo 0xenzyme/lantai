@@ -17,6 +17,8 @@ placeNow: 今北京
 polity:
   - minguo
 result: 文学革命与思想启蒙，为马克思主义传播开门
+consequences:
+  - wusi-yundong
 aliases:
   - 文学革命
 sources:

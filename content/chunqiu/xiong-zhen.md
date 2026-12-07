@@ -14,6 +14,8 @@ birthAccuracy: unknown
 death: -489
 deathAccuracy: exact
 deathNote: 《史記三家註·楚世家》记昭王二十七年庚寅卒于军中；《春秋左傳正義》卷58哀公六年經书「秋，七月，庚寅，楚子軫卒」。经传链对应前489年，史记作「珍」。
+activePlaces:
+  - jiangling
 title: 吴入郢奔随，救陈卒于军中
 tags:
   - 吴破楚

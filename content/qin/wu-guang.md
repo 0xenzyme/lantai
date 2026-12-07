@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -208
 deathAccuracy: exact
 deathNote: 《史记·陈涉世家》不系杀吴广之年；《资治通鉴》卷八系田臧矫陈王令诛吴叔于二世皇帝二年（前208）。此为事件系年，非寿数。
+activePlaces:
+  - xingyang
 title: 大泽乡同起，假王，为田臧所杀
 tags:
   - 秦末

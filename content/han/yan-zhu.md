@@ -31,6 +31,15 @@ sources:
   - work: 汉书
     part: 卷006·武帝纪
     kind: classic
+works:
+  - id: huiji-xieshu
+    title: 在会稽答武帝书
+    kind: prose
+    note: 武帝责问严助久无音信，命他据《春秋》作答。严助引周襄王事自责，请亲自入朝呈上三年的政绩。
+    sources:
+      - work: 汉书
+        part: 卷64上·严助传
+        kind: classic
 experiences:
   - id: juxianliang
     label: 郡举贤良，对策百余人，独擢中大夫

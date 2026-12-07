@@ -29,6 +29,7 @@ views:
   - overview
   - members
   - timeline
+  - works
 defaultView: overview
 sources:
   - work: 新唐书

@@ -282,10 +282,8 @@
         "lane": ""
       },
       "roles": [
-        "origin"
-      ],
-      "sampleNote": "生年无确载，由卒年与屯田奏时年逾七十倒推为前 137，为约数。",
-      "sampleYear": -137
+        "active"
+      ]
     },
     {
       "person": {
@@ -313,10 +311,15 @@
           "han"
         ],
         "gender": "male",
+        "activePlaces": [
+          "jiuquan",
+          "zhangye"
+        ],
         "lane": ""
       },
       "roles": [
-        "experience"
+        "experience",
+        "active"
       ],
       "sampleNote": "拜骑都尉，教射酒泉、张掖"
     },
@@ -352,10 +355,8 @@
         "lane": ""
       },
       "roles": [
-        "origin"
-      ],
-      "sampleNote": "本传无生年，只记「其年九月卒，年七十一」；据卒年永元十四年（102）与享年七十一逆推，得建武八年（32），非原典明载之生年。",
-      "sampleYear": 32
+        "active"
+      ]
     },
     {
       "person": {
@@ -380,10 +381,14 @@
           "han"
         ],
         "gender": "male",
+        "activePlaces": [
+          "jiuquan"
+        ],
         "lane": ""
       },
       "roles": [
-        "experience"
+        "experience",
+        "active"
       ],
       "sampleNote": "拜征西将军屯酒泉，度辽将军视事七年",
       "sampleYear": 75
@@ -479,6 +484,10 @@
           "tang"
         ],
         "gender": "male",
+        "birthPlaceId": "dunhuang",
+        "activePlaces": [
+          "changan"
+        ],
         "lane": ""
       },
       "roles": [
@@ -562,9 +571,8 @@
         "lane": ""
       },
       "roles": [
-        "origin"
-      ],
-      "sampleYear": 1812
+        "active"
+      ]
     }
   ],
   "collections": [

@@ -14,6 +14,9 @@ birthAccuracy: approx
 birthNote: 《新五代史》卷61载顺义七年（927）卒，年六十六，按虚岁逆推约生于862年。
 death: 927
 deathAccuracy: exact
+activePlaces:
+  - nanjing
+  - zhenjiang
 title: 掌吴国军政，扶立杨氏两主
 tags:
   - 十国

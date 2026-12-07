@@ -15,6 +15,8 @@ birthAccuracy: approx
 birthNote: 《晋书》卷062只载刘琨卒时年四十八，卷006载其卒于大兴元年（318）；按虚岁逆推318−48+1=271，原典未明载生年，故标为约年。
 death: 318
 deathAccuracy: exact
+activePlaces:
+  - taiyuan
 title: 并州刺史，闻鸡起舞，孤守晋阳
 tags:
   - 西晋
@@ -26,6 +28,15 @@ sources:
   - work: 晋书
     part: 刘琨传
     kind: classic
+works:
+  - id: zeng-luchen
+    title: 赠卢谌
+    kind: poetry
+    note: 刘琨被段匹磾拘禁后，作五言诗赠别驾卢谌，以张良、陈平救主的往事激励他。
+    sources:
+      - work: 晋书
+        part: 卷62·刘琨传
+        kind: classic
 experiences:
   - id: bingzhou-appointment
     label: 出任并州刺史

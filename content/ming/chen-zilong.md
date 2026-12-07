@@ -17,6 +17,8 @@ birthNote: 正史不载生年，本传可系年的最早事迹为崇祯十年（
 death: 1647
 deathAccuracy: exact
 deathNote: 本传书「事露被获，乘间投水死」而不系年；《清史稿·洪承畴传》系于顺治四年（1647）四月，书「承畴遣章京索布图往捕，子龙投水死」。
+activePlaces:
+  - shaoxing
 title: 云间诗派之冠，抗清赴水
 tags:
   - 明

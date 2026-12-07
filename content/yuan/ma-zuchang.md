@@ -16,6 +16,15 @@ sources:
   - work: 元史
     part: 卷143·马祖常
     kind: classic
+works:
+  - id: lie-hou-jin-jian
+    title: 列后金鉴
+    kind: book
+    note: 马祖常编集后进呈朝廷。
+    sources:
+      - work: 元史
+        part: 卷一百四十三·马祖常传
+        kind: classic
 experiences:
   - id: ma-zuchang-ke-ju
     label: 乡会廷试驰名

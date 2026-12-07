@@ -34,6 +34,14 @@ works:
       - work: 魏书
         part: 郦道元传
         kind: classic
+  - id: benzhi
+    title: 本志
+    kind: book
+    note: 《魏书》在四十卷《水经注》之后另记《本志》十三篇，并称其文行于世。
+    sources:
+      - work: 魏书
+        part: 卷89·郦道元传
+        kind: classic
 experiences:
   - id: li-daoyuan-dongjing
     label: 东荆州威猛

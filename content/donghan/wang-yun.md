@@ -17,6 +17,8 @@ birthNote: 后汉书本传载初平三年（192）被害「允时年五十六」
 death: 192
 deathAccuracy: exact
 deathNote: 李傕、郭汜攻围长安，城陷后傕收允与宋翼、王宏并杀之，本传称「允时年五十六」；资治通鉴卷60系于初平三年六月甲子。卒年作 192，标 exact。
+activePlaces:
+  - changan
 title: 司徒，谋诛董卓，录尚书事
 tags:
   - 东汉

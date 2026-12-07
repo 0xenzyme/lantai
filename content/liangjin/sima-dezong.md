@@ -13,6 +13,8 @@ birth: 382
 birthAccuracy: exact
 death: 419
 deathAccuracy: exact
+activePlaces:
+  - nanjing
 title: 东晋安帝，桓玄废而刘裕迎还
 tags:
   - 东晋

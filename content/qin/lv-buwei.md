@@ -13,6 +13,10 @@ birthAccuracy: unknown
 death: -235
 deathAccuracy: exact
 deathNote: 吕不韦列传只写十年十月免相、岁余饮鸩。秦始皇本纪写十二年文信侯不韦死。卒年取本纪十二年。
+activePlaces:
+  - handan
+  - xianyang
+  - luoyang
 title: 秦相，立子楚，著《吕氏春秋》
 tags:
   - 秦国

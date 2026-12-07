@@ -14,6 +14,7 @@ primary: literature
 birth: 1521
 birthAccuracy: approx
 birthNote: 《明史》卷288本传未载生年；为保留原登记年份，本轮将1521由exact降为approx，不据本传断言精确生年。
+birthPlaceId: shaoxing
 death: 1593
 deathAccuracy: approx
 deathNote: 《明史》卷288本传未载卒年；为保留原登记年份，本轮将1593由exact降为approx，不据本传断言精确卒年。
@@ -24,6 +25,15 @@ sources:
   - work: 明史
     part: 卷288·列传第一百七十六·文苑四·徐渭
     kind: classic
+works:
+  - id: shihui
+    title: 释毁
+    kind: prose
+    note: 徐渭少年时仿扬雄《解嘲》而作。
+    sources:
+      - work: 明史
+        part: 卷288·徐渭
+        kind: classic
 ---
 
 徐渭字文长，山阴人。十余岁便仿扬雄《解嘲》作《释毁》，成年后从同里季本学习；为诸生时已负盛名。总督胡宗宪延请他入幕，与余寅、沈明臣同任书记。胡宗宪得到白鹿，准备进献朝廷，命徐渭代草表文；学士选中徐渭所写的版本上呈，世宗读后大为欣赏，胡宗宪也因此更加器重他。这段记载把他的早年文名与胡宗宪幕府相连，也写出他由文稿得到上位者赏识的经过。

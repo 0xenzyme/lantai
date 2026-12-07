@@ -10,6 +10,7 @@ categories:
   - general
 primary: general
 birthAccuracy: unknown
+birthPlaceId: wuwei
 death: 179
 deathAccuracy: exact
 deathNote: 光和二年，复代桥玄为太尉……会日食自劾……时司隶校尉阳球奏诛王甫，并及颎，就狱中诘责之，遂饮鸩死。

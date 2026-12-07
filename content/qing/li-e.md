@@ -7,6 +7,7 @@ gender: male
 polity:
   - qing
 birthAccuracy: unknown
+birthPlaceId: hangzhou
 death: 1736
 deathAccuracy: approx
 deathNote: 生卒不详。清史稿卷485作乾隆元年（1736）举鸿博、报罢；今以该年为活动下限系年，非寿数。raw/清/清史稿/卷485.md:36

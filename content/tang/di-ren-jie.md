@@ -12,9 +12,12 @@ primary: chancellor
 birth: 630
 birthAccuracy: approx
 birthNote: 本传不载生年。新唐书记圣历三年卒、年七十一，自久视元年以虚岁上推为630。
+birthPlaceId: taiyuan
 death: 700
 deathAccuracy: exact
 deathNote: 旧唐书本纪书久视元年九月卒，新唐书作圣历三年卒，资治通鉴于久视元年记辛丑薨，同为700。
+activePlaces:
+  - luoyang
 title: 同凤阁鸾台平章事、内史，谥文惠，追封梁国公
 tags:
   - 唐

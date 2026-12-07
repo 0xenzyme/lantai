@@ -13,6 +13,8 @@ birth: 1818
 birthAccuracy: exact
 death: 1903
 deathAccuracy: exact
+activePlaces:
+  - zhenjiang
 title: 镇南关大捷
 tags:
   - 清

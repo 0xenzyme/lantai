@@ -26,6 +26,8 @@ commanders:
   - id: zhang-xianzhong
     side: minbian
 result: 李自成自缢，清史稿写贼党悉平
+causes:
+  - kuangshui-liaoxiang
 consequences:
   - jiashen-zhibian
 aliases:

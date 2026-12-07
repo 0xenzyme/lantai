@@ -18,6 +18,9 @@ people:
 result: 杨坚受禅称帝，国号隋，北周亡，大一统重启
 causes:
   - yuchijiong-zhiluan
+consequences:
+  - kaihuang-lv
+  - sansheng-liubu
 aliases:
   - 杨坚代周称帝
   - 隋代北周

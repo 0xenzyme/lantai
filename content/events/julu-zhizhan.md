@@ -13,6 +13,8 @@ yearAccuracy: exact
 yearNote: 项羽渡河会战、虏王离系于二世三年（前207），据卷006「三年，章邯等将其卒围钜鹿」；围城始于二世二年冬（前208），故不取 -208 为起点。
 place: 钜鹿
 placeNow: 今河北省邢台市平乡县西南
+placeIds:
+  - julu
 belligerents:
   - qin
   - chu

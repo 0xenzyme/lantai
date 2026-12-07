@@ -27,6 +27,15 @@ sources:
   - work: 梁书
     part: 王筠传
     kind: classic
+works:
+  - id: shaoyao-fu
+    title: 芍药赋
+    kind: prose
+    note: 王筠七岁已能写文章，十六岁作这篇咏芍药的赋。
+    sources:
+      - work: 梁书
+        part: 卷33·王筠传
+        kind: classic
 experiences:
   - id: wang-jun-yun-qicao
     label: 七岁芍药赋见称

@@ -16,6 +16,8 @@ birthNote: 《明史》本传不载生年；通行作 1574，由卒年 1648 与�
 death: 1648
 deathAccuracy: approx
 deathNote: 本传仅言献忠死后「竟以寿终」，不系年；1648（永历二年）为通行系年，本地原典未载。
+activePlaces:
+  - chengdu
 title: 白杆兵，一代女中丈夫
 tags:
   - 明

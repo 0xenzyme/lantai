@@ -33,6 +33,8 @@ people:
   - yao-xing
   - yao-hong
 result: 后秦灭亡，姚泓被执送建康；次年关中旋失于赫连勃勃，刘裕威望大增，为其代晋张本
+consequences:
+  - liu-yu-dai-jin
 tags:
   - war
   - 北伐

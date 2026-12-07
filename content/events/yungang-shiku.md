@@ -14,6 +14,8 @@ endYearAccuracy: approx
 endYearNote: 和平年间营造无确切下限，取和平六年（465）。
 place: 武州塞
 placeNow: 今山西大同云冈
+placeIds:
+  - datong
 polity:
   - bei
 result: 昙曜五窟建成，北朝皇家佛教工程由此发端

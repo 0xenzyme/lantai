@@ -16,6 +16,8 @@ birthNote: 裴注引《魏书》云建安十九年攸年五十八，据卒年上
 death: 214
 deathAccuracy: exact
 deathNote: 本传「从征孙权，道薨」；裴注《魏书》系建安十九年。
+activePlaces:
+  - guandu
 title: 魏尚书令，曹操谋主，画策十二奇
 tags:
   - 三国

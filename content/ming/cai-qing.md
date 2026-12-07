@@ -9,6 +9,7 @@ polity:
 birth: 1453
 birthAccuracy: approx
 birthNote: 《明史》卷282本传载正德三年卒、年五十六；按虚岁逆推生年约1453，属推算，故标approx。
+birthPlaceId: quanzhou
 death: 1508
 deathAccuracy: exact
 title: 精研《易》学的泉州儒臣
@@ -16,6 +17,14 @@ sources:
   - work: 明史
     part: 卷282·列传第一百七十·儒林一·蔡清
     kind: classic
+works:
+  - id: sishu-mengyin
+    title: 四书蒙引
+    kind: book
+    sources:
+      - work: 明史
+        part: 卷96·艺文一
+        kind: classic
 ---
 
 蔡清，字介夫，晋江人。少年到侯官从林比学《易》，本传称他“尽得其肯綮”。成化十三年（1477）乡试第一，二十年（1484）成进士。他先请假归家讲学，之后赴吏部候选，授礼部祠祭主事。科举入仕之前，他已有《易》学师承；成进士后仍先回乡讲学，再出任礼部官职。

@@ -12,8 +12,11 @@ primary: chancellor
 birth: 408
 birthAccuracy: approx
 birthNote: 生年无史料直书，由卒年与享年虚岁上推。据「大明元年，卒官，時年五十」宋书卷059张畅传。
+birthPlaceId: suzhou
 death: 457
 deathAccuracy: exact
+activePlaces:
+  - xuzhou
 title: 彭城退敌雄辩，南郡长史拒义宣
 sources:
   - work: 宋书

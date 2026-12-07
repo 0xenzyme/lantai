@@ -11,6 +11,9 @@
   "year": 710,
   "yearAccuracy": "exact",
   "place": "始平百顷泊、吐蕃所筑居城",
+  "placeIds": [
+    "changan"
+  ],
   "polity": [
     "tang",
     "tubo"
@@ -35,6 +38,12 @@
       "work": "旧唐书",
       "part": "卷196上·吐蕃传上",
       "kind": "classic"
+    },
+    {
+      "work": "西安市志",
+      "part": "大事记·唐",
+      "note": "吐蕃迎亲使团至长安，始平则是中宗饯行之处。",
+      "kind": "modern"
     }
   ],
   "contractVersion": 1,
@@ -91,6 +100,7 @@
         "tang"
       ],
       "gender": "male",
+      "birthPlaceId": "changan",
       "lane": ""
     },
     {

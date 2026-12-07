@@ -14,6 +14,8 @@ primary: general
 birthAccuracy: unknown
 death: 655
 deathAccuracy: exact
+activePlaces:
+  - turpan
 title: 处罗可汗之子，陪葬昭陵
 tags:
   - 唐

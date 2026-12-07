@@ -15,6 +15,8 @@ polity:
 people:
   - guang-xu
 result: 与俄国改订新约成
+consequences:
+  - xinjiang-jiansheng
 aliases:
   - 改订新约
 sources:

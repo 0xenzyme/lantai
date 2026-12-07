@@ -41,6 +41,14 @@ works:
       - work: 宋书
         part: 范晔传
         kind: classic
+  - id: hexiang-fang
+    title: 和香方
+    kind: prose
+    note: 范晔在序中逐味评香：麝香多用反而有害，沉香却容易调和。《宋书》保存了这篇序。
+    sources:
+      - work: 宋书
+        part: 卷69·范晔传
+        kind: classic
 experiences:
   - id: fan-ye-xuancheng
     label: 左迁宣城

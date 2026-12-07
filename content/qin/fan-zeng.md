@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -204
 deathAccuracy: exact
 deathNote: 《史记·项羽本纪》系于汉三年荥阳围急、范增请骸骨归之后，《资治通鉴》卷010 列于高帝三年（前 204）四月，故系于前 204；行未至彭城而卒。
+activePlaces:
+  - xingyang
 title: 项羽谋士，号亚父，历阳侯
 tags:
   - 秦末

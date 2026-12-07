@@ -12,8 +12,11 @@ categories:
 primary: monarch
 birth: 895
 birthAccuracy: exact
+birthPlaceId: taiyuan
 death: 948
 deathAccuracy: exact
+activePlaces:
+  - kaifeng
 title: 后汉高祖，太原起兵而建汉
 tags:
   - 五代

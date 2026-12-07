@@ -509,6 +509,7 @@
 | [wuyue-natu](events/wuyue-natu.md) | 吴越纳土 | 吴越纳土 | diplomatic | 978 |
 | [gaolianghe-zhizhan](events/gaolianghe-zhizhan.md) | 高梁河之战 | 高梁河之战 | military | 979 |
 | [mie-beihan](events/mie-beihan.md) | 灭北汉 | 灭北汉 | military | 979 |
+| [yang-ye-yanmenguan-po-liao](events/yang-ye-yanmenguan-po-liao.md) | 杨业雁门关破辽 | 杨业雁门关破辽 | military | 980 |
 | [qigouguan-zhizhan](events/qigouguan-zhizhan.md) | 岐沟关之战 | 岐沟关之战 | military | 986 |
 | [yongxi-beifa](events/yongxi-beifa.md) | 雍熙北伐 | 雍熙北伐 | military | 986 |
 | [liao-li-zhanzheng](events/liao-li-zhanzheng.md) | 辽丽战争 | 辽丽 | military | 993 |
@@ -627,11 +628,13 @@
 | [chaofa-baihuai](events/chaofa-baihuai.md) | 钞法败坏 | 钞法败坏 | institutional | 1350 |
 | [hongjin-qiyi](events/hongjin-qiyi.md) | 红巾起义 | 红巾起义 | rebellion | 1351 |
 | [yuanmo-qunxiong](events/yuanmo-qunxiong.md) | 元末群雄 | 元末群雄 | rebellion | 1351 |
+| [huizhou-gai-xingan-fu](events/huizhou-gai-xingan-fu.md) | 徽州路改置兴安府 | 徽州改府 | institutional | 1357 |
 | [panyanghu-zhizhan](events/panyanghu-zhizhan.md) | 鄱阳湖之战 | 鄱阳湖之战 | military | 1363 |
 | [dadu-xianluo](events/dadu-xianluo.md) | 大都陷落 | 大都陷落 | military | 1368 |
 | [hongwu-chengdi](events/hongwu-chengdi.md) | 洪武称帝 | 洪武称帝 | political | 1368 |
 | [weisuo-huangce](events/weisuo-huangce.md) | 卫所与黄册 | 卫所与黄册 | institutional | 1370 |
 | [zhongshu-feisheng](events/zhongshu-feisheng.md) | 废除中书省 | 废除中书省 | institutional | 1380 |
+| [zhongqing-guiming](events/zhongqing-guiming.md) | 中庆归明 | 中庆归明 | political | 1382 |
 | [buyuerhai-zhizhan](events/buyuerhai-zhizhan.md) | 捕鱼儿海之战 | 捕鱼儿海之战 | military | 1388 |
 | [lanyu-an](events/lanyu-an.md) | 蓝玉案 | 蓝玉案 | political | 1393 |
 | [jingnan-zhiyi](events/jingnan-zhiyi.md) | 靖难之役 | 靖难之役 | political | 1399 |
@@ -644,6 +647,8 @@
 | [tumu-zhibian](events/tumu-zhibian.md) | 土木之变 | 土木之变 | military | 1449 |
 | [duomen-zhibian](events/duomen-zhibian.md) | 夺门之变 | 夺门之变 | political | 1457 |
 | [jingxiang-liumin](events/jingxiang-liumin.md) | 荆襄流民与郧阳设府 | 荆襄流民与郧阳设府 | rebellion | 1465 |
+| [jiayuguan-biguan-jugong](events/jiayuguan-biguan-jugong.md) | 明闭嘉峪关拒土鲁番贡使 | 嘉峪关拒贡 | diplomatic | 1494 |
+| [jingdezhen-che-duci-zhongguan](events/jingdezhen-che-duci-zhongguan.md) | 明撤景德镇督瓷中官 | 景德镇撤监 | institutional | 1502 |
 | [longchang-wudao](events/longchang-wudao.md) | 龙场悟道 | 龙场悟道 | cultural | 1508 |
 | [liuliu-liuqi-qiyi](events/liuliu-liuqi-qiyi.md) | 刘六刘七起义 | 刘六刘七起义 | rebellion | 1510 |
 | [ningwang-zhiluan](events/ningwang-zhiluan.md) | 宁王之乱 | 宁王之乱 | rebellion | 1519 |
@@ -670,6 +675,7 @@
 | [jiashen-zhibian](events/jiashen-zhibian.md) | 甲申之变 | 甲申之变 | military | 1644 |
 | [shanhaiguan-zhizhan](events/shanhaiguan-zhizhan.md) | 山海关之战 | 山海关之战 | military | 1644 |
 | [zhangxianzhong-daxi](events/zhangxianzhong-daxi.md) | 张献忠与大西政权 | 张献忠与大西政权 | political | 1644 |
+| [guilin-jushou](events/guilin-jushou.md) | 瞿式耜、焦琏守桂林 | 桂林守城 | military | 1647 |
 | [yongli-zhongjie](events/yongli-zhongjie.md) | 永历政权终结 | 永历政权终结 | military | 1662 |
 | [wenziyu](events/wenziyu.md) | 文字狱 | 文字狱 | institutional | 1663 |
 | [sanfan-zhiluan](events/sanfan-zhiluan.md) | 三藩之乱 | 三藩之乱 | rebellion | 1673 |

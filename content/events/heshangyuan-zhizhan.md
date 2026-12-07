@@ -20,12 +20,18 @@ people:
   - wu-lin
   - wanyan-zongbi
 result: 吴玠、吴璘大败兀术，兀术中流矢，仅以身免。金军这一次没有进入汉中。
+causes:
+  - fuping-zhizhan
 sources:
   - work: 宋史
     part: 卷26
     kind: classic
   - work: 续资治通鉴
     part: 卷110
+    kind: classic
+  - work: 宋史
+    part: 卷三百六十六·吴玠传
+    note: 金军一路由凤翔出兵，凤翔百姓也曾向和尚原宋军输送粮草。
     kind: classic
 ---
 

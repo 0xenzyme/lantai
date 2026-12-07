@@ -13,6 +13,8 @@ primary: monarch
 birthAccuracy: unknown
 death: 955
 deathAccuracy: exact
+activePlaces:
+  - taiyuan
 title: 北汉世祖，据晋阳立汉祀
 tags:
   - 十国

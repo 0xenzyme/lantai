@@ -22,6 +22,8 @@ people:
   - meng-gong
 result: 金亡
 parent: mengjin-zhanzheng
+causes:
+  - sanfengshan-zhizhan
 consequences:
   - duanping-rulu
 aliases:
@@ -35,6 +37,10 @@ sources:
   - work: 金史
     part: 卷十八·哀宗下
     note: 宋将孟珙献粮助攻，哀宗传位后自缢于幽兰轩
+    kind: classic
+  - work: 宋史
+    part: 卷四百一十二·孟珙传
+    note: 宋军在襄阳议定援兵和军粮，攻破蔡州后还军襄阳。
     kind: classic
 ---
 

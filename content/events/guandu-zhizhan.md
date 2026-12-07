@@ -12,6 +12,8 @@ year: 200
 yearAccuracy: exact
 place: 官渡
 placeNow: 今河南中牟一带
+placeIds:
+  - guandu
 belligerents:
   - wei
   - minbian

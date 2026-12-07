@@ -15,6 +15,10 @@ polity:
 people:
   - liu-che
 result: 汉与乌孙结为婚姻之国，乌孙昆莫立细君为右夫人。
+causes:
+  - zhangqian-tong-xiyu
+consequences:
+  - jieyou-gongzhu-heshu
 sources:
   - work: 汉书
     part: 卷096下·西域传下·乌孙国

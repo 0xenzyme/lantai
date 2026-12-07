@@ -13,6 +13,8 @@ birthAccuracy: unknown
 birthNote: 传无岁数，不编生年。
 death: 339
 deathAccuracy: exact
+activePlaces:
+  - changsha
 title: 邾城之溺，白龟之报
 tags:
   - 晋

@@ -9,6 +9,8 @@ catalogs:
 importance: 2
 year: 624
 yearAccuracy: exact
+placeIds:
+  - changan
 polity:
   - tang
 people:
@@ -23,6 +25,10 @@ sources:
   - work: 新唐书
     part: 卷五十九·艺文志
     kind: classic
+  - work: 陕西省志
+    part: 第七十卷·出版志
+    note: 《艺文类聚》在长安编纂。
+    kind: modern
 ---
 
 武德七年，欧阳询等进呈《艺文类聚》一百卷，高祖赐帛二百段。此书由裴矩、陈叔达等同修，按事类汇集旧籍与诗文，使读者可就一题查考前代记述与篇章。

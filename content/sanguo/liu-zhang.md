@@ -14,6 +14,8 @@ birthAccuracy: unknown
 death: 219
 deathAccuracy: approx
 deathNote: 蜀书刘二牧传只书「璋卒」不标年；通鉴卷68于权以璋为益州牧驻秭归后系「未几，璋卒」，该卷叙事止于建安二十四年末，取 219 为卒年。 raw/三国/三國志/卷31.md:34 raw/通代/資治通鑑/卷068.md:101
+activePlaces:
+  - chengdu
 title: 益州牧，开门降刘备
 tags:
   - 三国

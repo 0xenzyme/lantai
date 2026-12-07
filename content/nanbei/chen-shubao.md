@@ -13,8 +13,11 @@ categories:
 primary: monarch
 birth: 553
 birthAccuracy: exact
+birthPlaceId: jiangling
 death: 604
 deathAccuracy: exact
+activePlaces:
+  - nanjing
 title: 陈后主，玉树后庭花，为隋所灭
 tags:
   - 南朝

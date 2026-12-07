@@ -14,6 +14,8 @@ birthAccuracy: unknown
 death: 29
 deathAccuracy: exact
 deathNote: 建武五年春，宠斋独在便室，苍头子密等缚之，即斩宠及妻头，持记出城降汉。
+activePlaces:
+  - beijing
 title: 渔阳太守，建武初北州叛者
 tags:
   - 东汉

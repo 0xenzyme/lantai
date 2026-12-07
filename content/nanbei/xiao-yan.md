@@ -12,8 +12,12 @@ categories:
 primary: monarch
 birth: 464
 birthAccuracy: exact
+birthPlaceId: nanjing
 death: 549
 deathAccuracy: exact
+activePlaces:
+  - xiangyang
+  - shouchun
 title: 梁武帝，在位四十八年，饿死台城
 tags:
   - 南朝

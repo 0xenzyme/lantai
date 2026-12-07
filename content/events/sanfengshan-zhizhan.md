@@ -22,6 +22,8 @@ commanders:
     side: mongol
 result: 金军野战主力崩溃
 parent: mengjin-zhanzheng
+consequences:
+  - caizhou-zhizhan
 aliases:
   - 钧州三峰山之战
 sources:

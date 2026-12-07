@@ -11,7 +11,7 @@
   "summary": "从洪武建国到崇祯自缢，明朝历公元 1368—1644 年；废丞相、靖难之役、土木之变与晚明的内忧外患构成政治主线。",
   "group": "ming-qing",
   "personCount": 261,
-  "eventCount": 43,
+  "eventCount": 46,
   "body": "本页按现有收录组织明代阅读。人物来自明代专题的编辑选取，帝系、开国功臣与士大夫并见；事件按朝代区间与显式推荐确定，甲申之变以后归入清朝。",
   "capitals": [
     {
@@ -310,6 +310,10 @@
         "zhu-yunwen"
       ],
       "result": "燕王即皇帝位",
+      "consequences": [
+        "beijing-qiandu",
+        "zhenghe-xiayang"
+      ],
       "aliases": [
         "靖难"
       ],
@@ -415,7 +419,8 @@
       ],
       "result": "明军大溃，英宗被俘",
       "consequences": [
-        "beijing-baowei"
+        "beijing-baowei",
+        "duomen-zhibian"
       ],
       "aliases": [
         "土木堡",
@@ -462,6 +467,9 @@
       "yearAccuracy": "exact",
       "yearNote": "万历四十七年、天命四年三月。",
       "place": "萨尔浒",
+      "placeIds": [
+        "shenyang"
+      ],
       "belligerents": [
         "ming",
         "qing"

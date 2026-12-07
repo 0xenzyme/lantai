@@ -16,6 +16,8 @@ birth: 1814
 birthAccuracy: exact
 death: 1864
 deathAccuracy: exact
+activePlaces:
+  - nanjing
 title: 太平天国
 tags:
   - 清

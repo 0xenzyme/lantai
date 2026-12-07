@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -319
 deathAccuracy: disputed
 deathNote: 《史記·魏世家》于惠王三十六年记卒，按魏武侯卒前370年次约合前335；《今本竹書紀年·魏紀》却记显王三十四年（前335）惠成王三十六年改元，慎靓王二年（前319）方薨，《資治通鑑》亦系薨于前319。两套卒年相差十六年，本站仍取前319并标 disputed。
+activePlaces:
+  - kaifeng
 title: 魏国君主，迁治大梁，问政孟轲
 tags:
   - 魏国

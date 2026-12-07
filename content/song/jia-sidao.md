@@ -15,6 +15,8 @@ birth: 1213
 birthAccuracy: exact
 death: 1275
 deathAccuracy: exact
+activePlaces:
+  - jiangxia
 title: 鄂州诈和与丁家洲败绩之权相
 tags:
   - 宋

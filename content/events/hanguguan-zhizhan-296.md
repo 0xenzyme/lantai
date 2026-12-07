@@ -14,6 +14,8 @@ yearAccuracy: exact
 yearNote: 通鉴卷4赧王十九年（前296）：『齊、韓、魏、趙、宋同擊秦，至鹽氏而還。秦與韓武遂、與魏封陵以和。』通行叙述（孟尝君归齐为相后主导、匡章为帅）将齐魏韩攻秦铺展为前298—前296三年之役，通鉴压缩为一年。
 place: 函谷关—盐氏
 placeNow: 函谷关今河南省灵宝市北；盐氏今山西省运城市（盐池）一带
+placeIds:
+  - hanguguan
 belligerents:
   - qi
   - han-guo

@@ -13,6 +13,7 @@ primary: chancellor
 birth: 168
 birthAccuracy: approx
 birthNote: 传云「为相十九年，年七十六」，据赤乌六年卒上推。
+birthPlaceId: suzhou
 death: 243
 deathAccuracy: exact
 deathNote: 本传只书赤乌六年卒，不书月日，谥肃侯。吴主传系同年冬十一月，不书谥。通鉴正始四年年题公元二四三年，十一月后书卒，不书谥。

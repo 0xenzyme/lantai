@@ -15,6 +15,8 @@ birthNote: 生年不详
 death: -49
 deathAccuracy: approx
 deathNote: 《汉书·景武昭宣元成功臣表》载神爵三年（前59）四月封安远侯、十一年薨，初元元年（前48）子光嗣。由侯年推算，约卒于前49。
+activePlaces:
+  - turpan
 title: 首任西域都护，西汉治西域自此始
 tags:
   - 西汉

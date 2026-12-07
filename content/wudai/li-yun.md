@@ -11,6 +11,7 @@ categories:
   - general
 primary: general
 birthAccuracy: unknown
+birthPlaceId: taiyuan
 death: 960
 deathAccuracy: exact
 deathNote: 《续资治通鉴》卷1系建隆元年（960）六月泽州陷后李筠赴火死；《宋史》卷484正文作赴水，传末又作赴火，死法存异。

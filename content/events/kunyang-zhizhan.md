@@ -12,10 +12,16 @@ year: 23
 yearAccuracy: exact
 place: 昆阳
 placeNow: 今河南叶县
+placeIds:
+  - kunyang
 belligerents:
   - xin
   - minbian
 result: 新军主力溃败，更始政权取得战略主动，新朝覆亡已不可逆转
+causes:
+  - lulin-chimei-qiyi
+consequences:
+  - xin-mie
 sources:
   - work: 汉书
     part: 王莽传下

@@ -17,6 +17,8 @@ people:
   - yu-qian
   - xu-you-zhen
 result: 英宗自南宫复辟，于谦被杀，景泰旧臣尽逐
+causes:
+  - tumu-zhibian
 sources:
   - work: 明史
     part: 于谦传

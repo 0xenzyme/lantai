@@ -20,6 +20,8 @@ people:
   - jin-daogong
   - xun-yan
   - zhao-wu
+consequences:
+  - xiangxu-mibing
 aliases:
   - 晋国复霸
   - 三驾疲楚

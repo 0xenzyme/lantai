@@ -15,7 +15,7 @@
   ],
   "summary": "秦汉南越番禺至唐宋明清岭南首府与海外市舶重港。",
   "eventCount": 19,
-  "personCount": 41,
+  "personCount": 42,
   "dynasties": [
     "qin",
     "western-han",
@@ -288,6 +288,9 @@
         "li-ke-yong"
       ],
       "result": "黄巢军攻入长安后败亡，唐朝财政、军政与藩镇结构进一步崩解",
+      "consequences": [
+        "zhu-wen-dai-tang"
+      ],
       "aliases": [
         "黄巢起义",
         "tang-huangchao"
@@ -602,6 +605,9 @@
         "wu-shifan"
       ],
       "result": "吴三桂反，康熙二十年云南平",
+      "consequences": [
+        "taiwan-pingding"
+      ],
       "aliases": [
         "撤藩"
       ],
@@ -1110,10 +1116,14 @@
           "nanyue"
         ],
         "gender": "male",
+        "activePlaces": [
+          "guangzhou"
+        ],
         "lane": ""
       },
       "roles": [
-        "experience"
+        "experience",
+        "active"
       ],
       "sampleNote": "击并桂林象郡，自立南越武王"
     },
@@ -1219,10 +1229,15 @@
           "han"
         ],
         "gender": "male",
+        "activePlaces": [
+          "mobei",
+          "guangzhou"
+        ],
         "lane": ""
       },
       "roles": [
-        "experience"
+        "experience",
+        "active"
       ],
       "sampleNote": "元鼎六年会攻番禺，招降定越",
       "sampleYear": -111
@@ -1255,10 +1270,14 @@
           "han"
         ],
         "gender": "male",
+        "activePlaces": [
+          "guangzhou"
+        ],
         "lane": ""
       },
       "roles": [
-        "experience"
+        "experience",
+        "active"
       ],
       "sampleNote": "元鼎六年会攻番禺，纵火烧城，封将梁侯",
       "sampleYear": -111
@@ -1288,6 +1307,9 @@
           "jin"
         ],
         "gender": "male",
+        "activePlaces": [
+          "yangzhou"
+        ],
         "lane": ""
       },
       "roles": [
@@ -1483,11 +1505,16 @@
           "tang"
         ],
         "gender": "male",
+        "activePlaces": [
+          "guangzhou",
+          "changan"
+        ],
         "lane": ""
       },
       "roles": [
         "event",
-        "experience"
+        "experience",
+        "active"
       ],
       "sampleNote": "起兵曹濮转战万里，号冲天大将军",
       "sampleYear": 875
@@ -1519,6 +1546,9 @@
           "wudai"
         ],
         "gender": "male",
+        "activePlaces": [
+          "taiyuan"
+        ],
         "lane": ""
       },
       "roles": [
@@ -1555,6 +1585,10 @@
           "wudai"
         ],
         "gender": "male",
+        "activePlaces": [
+          "kaifeng",
+          "fengxiang"
+        ],
         "lane": ""
       },
       "roles": [
@@ -1748,7 +1782,7 @@
       "roles": [
         "event",
         "experience",
-        "origin"
+        "active"
       ],
       "sampleNote": "督南征诸军破万象军，克广州俘刘鋹尽定岭表",
       "sampleYear": 970
@@ -1827,10 +1861,8 @@
         "lane": ""
       },
       "roles": [
-        "origin"
-      ],
-      "sampleNote": "本传但载「大观元年，卒于润州，年七十二」，未书生年；据卒年七十二（虚岁）逆推生于1036年，非原典明载。",
-      "sampleYear": 1036
+        "active"
+      ]
     },
     {
       "person": {
@@ -2009,10 +2041,8 @@
         "lane": ""
       },
       "roles": [
-        "origin"
-      ],
-      "sampleNote": "本传不载生年；旧录 1503 年系据卒年与享年按虚岁口径逆推保留，作约年，待原典补证。",
-      "sampleYear": 1503
+        "active"
+      ]
     },
     {
       "person": {
@@ -2037,10 +2067,14 @@
           "ming"
         ],
         "gender": "male",
+        "activePlaces": [
+          "guangzhou"
+        ],
         "lane": ""
       },
       "roles": [
-        "experience"
+        "experience",
+        "active"
       ],
       "sampleNote": "广州即位，建号绍武",
       "sampleYear": 1646
@@ -2140,10 +2174,14 @@
           "qing"
         ],
         "gender": "male",
+        "activePlaces": [
+          "guangzhou"
+        ],
         "lane": ""
       },
       "roles": [
-        "event"
+        "event",
+        "active"
       ],
       "sampleNote": "三藩之乱",
       "sampleYear": 1673
@@ -2374,10 +2412,40 @@
       },
       "roles": [
         "event",
-        "origin"
+        "active"
       ],
       "sampleNote": "鸦片战争",
       "sampleYear": 1840
+    },
+    {
+      "person": {
+        "id": "deng-shichang",
+        "name": "邓世昌",
+        "display": "邓世昌",
+        "birth": 1849,
+        "birthAccuracy": "exact",
+        "death": 1894,
+        "deathAccuracy": "exact",
+        "title": "黄海英烈",
+        "bio": "邓世昌，字正卿，广东番禺人。少年时有才干，曾随西人学习布算术；成年后入水师学堂，精于测量、驾驶。光绪初年管带海东云舰巡海口；日本窥伺台湾时，他扼守澎湖、基隆诸隘，后调管振威舰，因捕海盗升守备。李鸿章整顿海军，认为他有才，调入北洋；他随丁汝昌赴英国购买铁舰，进一步熟悉海战。光绪八年朝鲜内乱，他又随汝昌泊仁川，为吴长庆陆军殿后；事定升游击，赐勃勇巴图鲁号。其后管扬威快舰往返天津、朝鲜，并巡视台湾、厦门海防，兼任经远、致远、靖远、济远四船营务处，管带致远。\n\n光绪十四年台湾生番起事，世昌以副将随丁汝昌讨伐，在埤南毁其碉寨，升总兵。海军确定编制时，他借补中军副将，汝昌任提督，林泰曾、刘步蟾为左右翼总兵。本传还记汝昌不习海战、威令不行，而世昌以广东人任管驾、非时不登岸，因而受到闽籍同僚嫉视；这是传文对当时军中关系的叙述。\n\n光绪二十年夏，日本侵朝，海道受阻。济远、广乙赴牙山遇敌，广乙重伤，济远遭炮击，沈寿昌、杨建章、黄承勋中炮死；济远逃回后，世昌因愤欲进兵而被汝昌阻止。日舰继而集大连湾、窥金州，北洋舰队驶泊鸭绿江大东沟，以十艘铁舰迎战日本十二艘。日本舰队占上风、机动分合，定远受震、大纛坠落，世昌急将致远舰旗升起以稳军心；战中定远击沉西京丸，超勇被毁。\n\n世昌乘致远与日舰吉野、浪速交战，战至弹药将尽仍誓死抵敌。阵势稍乱时，他高呼今日有死而已、即使战死也要保全海军声威，士卒因此安定。他随后驾驶致远猛冲吉野，舰中鱼雷、船体裂沉。世昌身系气圈浮起，汝昌等命救援，他拒绝上船，缩臂离圈而死；副管带陈金揆同殉，全舰二百五十人无一逃生。\n\n传末记世昌谥壮节、其余死者获优恤，并称他死后诸船或沉或逃，海军遂不成军；“与左宝贵并称双忠”是传者的赞语。",
+        "tags": [
+          "清"
+        ],
+        "categories": [
+          "general"
+        ],
+        "primary": "general",
+        "polity": [
+          "qing"
+        ],
+        "gender": "male",
+        "birthPlaceId": "guangzhou",
+        "lane": ""
+      },
+      "roles": [
+        "origin"
+      ],
+      "sampleYear": 1849
     },
     {
       "person": {

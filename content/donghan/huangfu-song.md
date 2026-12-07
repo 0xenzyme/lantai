@@ -13,6 +13,8 @@ birthNote: 后汉书本传不载生年与寿数，birth 留空，accuracy 作 un
 death: 195
 deathAccuracy: approx
 deathNote: 后汉书本传只作「寻李傕作乱，嵩亦病卒」，不系卒年；资治通鉴卷61亦无嵩卒纪事。卒年兴平二年（195）沿原稿旧说，原典无明文，故由 exact 降为 approx。
+activePlaces:
+  - changan
 title: 平黄巾之首，长社火攻
 tags:
   - 东汉

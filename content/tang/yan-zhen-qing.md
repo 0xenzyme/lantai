@@ -29,6 +29,31 @@ sources:
   - work: 旧唐书
     part: 卷128·列传第七十八
     kind: classic
+works:
+  - id: yuan-dexiu-mubei
+    title: 元德秀墓碑
+    kind: calligraphy
+    note: 李华撰文，颜真卿书，李阳冰篆额。碑成后人们争相临摹，称为“四绝碑”。
+    sources:
+      - work: 旧唐书
+        part: 卷190下·文苑下·李华传
+        kind: classic
+  - id: yanzhenqing-bifa
+    title: 笔法
+    kind: book
+    note: 《宋史·艺文志》在颜真卿名下著录《笔法》一卷，另列韵书；《笔法》是其中专论用笔的一种。
+    sources:
+      - work: 宋史
+        part: 卷202·艺文一·小学
+        kind: classic
+  - id: duobaota-bei
+    title: 多宝塔碑
+    kind: calligraphy
+    note: 清人觉罗豫立曾从碑中集字成诗数十首，再刻上石。《清史稿》记此事时称所取为“颜真卿多宝塔字”。
+    sources:
+      - work: 清史稿
+        part: 卷490·觉罗豫立传
+        kind: classic
 experiences:
   - id: anlu-pingyuan
     label: 平原独守拒贼

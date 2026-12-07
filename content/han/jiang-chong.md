@@ -11,9 +11,12 @@ categories:
 primary: official
 birthAccuracy: unknown
 birthNote: 生年不详
+birthPlaceId: handan
 death: -91
 deathAccuracy: exact
 deathNote: 征和二年七月壬午太子据使客收捕江充，自临斩之；《汉书·武帝纪》《武五子传》均系巫蛊之祸于征和二年，本传所叙入关告变、治巫蛊诸事亦止于此。
+activePlaces:
+  - changan
 title: 武帝时直指绣衣使者，发巫蛊之狱
 tags:
   - 巫蛊之祸

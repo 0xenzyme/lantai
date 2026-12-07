@@ -14,6 +14,8 @@ birthAccuracy: unknown
 death: 67
 deathAccuracy: exact
 deathNote: 《明帝纪》明书永平十年春二月「廣陵王荊有罪，自殺，國除」；本传「立二十九年死」，自建武十五年封公（39年）下数二十九年正相当。
+activePlaces:
+  - yangzhou
 title: 广陵思王，光武帝子，屡谋逆而帝终加恩
 tags:
   - 东汉

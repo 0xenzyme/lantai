@@ -36,6 +36,14 @@ works:
       - work: 宋史
         part: 卷二百八·志第一百六十一·艺文七
         kind: classic
+  - id: bie-ji
+    title: 别集
+    kind: book
+    note: 《艺文志》在《陵阳集》十五卷之外，另录《别集》三卷。
+    sources:
+      - work: 宋史
+        part: 卷二百零八·艺文七
+        kind: classic
 experiences:
   - id: zhenghe-chushen
     label: 政和初献颂召试舍人院，赐进士出身，除秘书省正字

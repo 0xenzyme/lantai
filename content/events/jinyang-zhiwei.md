@@ -25,6 +25,8 @@ people:
   - shi-jingtang
   - liu-zhiyuan
 result: 契丹援军大破后唐围城军，晋安寨五万步骑被围八十余日后举寨降，后唐军事主力瓦解。
+consequences:
+  - shi-jingtang-jie-bing
 aliases:
   - 晋阳之役
 sources:

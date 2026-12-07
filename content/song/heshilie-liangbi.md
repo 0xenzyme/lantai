@@ -35,6 +35,23 @@ sources:
   - work: 金史
     part: 卷七·世宗纪中
     kind: classic
+works:
+  - id: tai-zong-shi-lu
+    title: 太宗实录
+    kind: book
+    note: 纥石烈良弼以监修国史参与修纂，书成受赐。
+    sources:
+      - work: 金史
+        part: 卷八十八·纥石烈良弼传
+        kind: classic
+  - id: rui-zong-shi-lu
+    title: 睿宗实录
+    kind: book
+    note: 纥石烈良弼任监修国史，因进呈此书受赐。
+    sources:
+      - work: 金史
+        part: 卷八十八·纥石烈良弼传
+        kind: classic
 experiences:
   - id: liangbi-jiaoshou
     label: 十四岁任北京教授

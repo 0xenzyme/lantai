@@ -16,6 +16,8 @@ birthNote: 本传不载生年与享年：卬为齐悼惠王肥诸子之一，孝
 death: -154
 deathAccuracy: exact
 deathNote: 孝景三年（前154年）起兵应吴楚，兵败自杀，太后、太子皆死，国除。死法诸书微异：史记吴王濞列传、汉书景帝纪作自杀，史记齐悼惠王世家作杀卬，汉书高五王传作伏诛；卒年无异说。
+activePlaces:
+  - linzi
 title: 胶西王，七国之乱渠率，兵败自杀
 tags:
   - 西汉

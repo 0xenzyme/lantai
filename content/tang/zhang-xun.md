@@ -14,6 +14,8 @@ birthAccuracy: approx
 birthNote: 新唐书本传记城陷遇害时「巡年四十九」，旧唐书、资治通鉴不载享年；709 是据卒年至德二载（757）与年四十九逆推的约数，不是确切生年。
 death: 757
 deathAccuracy: exact
+activePlaces:
+  - shangqiu
 title: 御史中丞，守睢阳十月，城陷而死
 tags:
   - 唐

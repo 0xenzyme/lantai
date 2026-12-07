@@ -13,6 +13,7 @@ primary: chancellor
 birth: 94
 birthAccuracy: approx
 birthNote: 原典不载生年。本传仅记其遇害「时年五十四」，卒于建和元年（147），据享年逆推约生于永元六年（94），故为 approx，非原典明载。
+birthPlaceId: hanzhong
 death: 147
 deathAccuracy: exact
 deathNote: 本传叙其「后岁余」遇诛；后汉书卷7孝桓帝纪建和元年十一月书「前太尉李固、杜乔皆下狱死」，资治通鉴卷53同系于建和元年（147）十一月。

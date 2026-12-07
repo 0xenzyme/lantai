@@ -16,6 +16,8 @@ people:
   - liu-yu
   - sima-dewen
 result: 刘裕受禅称帝，国号宋，南朝开始
+causes:
+  - liuyu-mie-houqin
 aliases:
   - 刘裕建宋
   - 刘宋代晋

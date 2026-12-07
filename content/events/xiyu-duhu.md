@@ -9,6 +9,9 @@ importance: 2
 year: -60
 yearAccuracy: exact
 yearNote: 神爵二年秋。《汉书·宣帝纪》「匈奴日逐王先贤掸将人众万余来降。使都护西域骑都尉郑吉迎日逐，破车师，皆封列侯」；《汉书·西域传上》「乃因使吉并护北道，故号曰都护。都护之起，自吉置矣」。
+place: 交河城（破车师）、乌垒城（都护治所）
+placeIds:
+  - turpan
 polity:
   - han
 people:

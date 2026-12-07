@@ -16,6 +16,14 @@ sources:
   - work: 明史
     part: 卷282·儒林传一·薛瑄
     kind: classic
+works:
+  - id: dushu-lu
+    title: 读书录
+    kind: book
+    sources:
+      - work: 明史
+        part: 卷98·艺文三
+        kind: classic
 ---
 
 薛瑄字德温，河津人。小时聪颖，入塾后听授《诗》《书》很快成诵；父亲改任荥阳时，他随行，十二岁以诗赋呈监司即受赏识。后来听闻魏希文、范汝舟精于理学，父亲延请二人为师；瑄从此焚弃旧作，转而探究洛学、闽学源流，勤学到废寝忘食。

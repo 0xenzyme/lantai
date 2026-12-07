@@ -26,6 +26,15 @@ sources:
   - work: 周书
     part: 苏绰传
     kind: classic
+works:
+  - id: liutiao-zhaoshu
+    title: 六条诏书
+    kind: prose
+    note: 苏绰拟六条施政纲领，首条为“先治心”。宇文泰令百官习诵，牧守令长须通晓六条。
+    sources:
+      - work: 周书
+        part: 卷23·苏绰传
+        kind: classic
 experiences:
   - id: su-chuo-zuocheng
     label: 昆明池对问授政

@@ -16,6 +16,8 @@ placeNow: 今陕西黄陵
 polity:
   - bei
 result: 446 年起事被魏军镇压，太武帝随之下诏灭佛
+consequences:
+  - taiwu-miefo
 aliases:
   - 盖吴之乱
   - 杏城起义

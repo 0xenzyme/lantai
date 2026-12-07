@@ -11,6 +11,8 @@ birthAccuracy: approx
 birthNote: 生年无史料直书，由卒年与享年虚岁上推。据「孝建二年卒，時年五十」raw/南朝/宋書/卷78.md:39
 death: 455
 deathAccuracy: exact
+activePlaces:
+  - xuzhou
 title: 宋外戚将帅，历十二州
 tags:
   - 南北朝

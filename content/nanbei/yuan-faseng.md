@@ -11,6 +11,8 @@ birthAccuracy: approx
 birthNote: 生年无史料直书，由卒年与享年虚岁上推。据「大同二年…薨，時年八十三」raw/南朝/梁書/卷39.md:20
 death: 536
 deathAccuracy: exact
+activePlaces:
+  - xuzhou
 title: 北魏宗室叛将，据彭城称帝
 sources:
   - work: 梁书

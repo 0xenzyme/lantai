@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: 968
 deathAccuracy: exact
 deathNote: 《宋史》卷2记开宝元年（968）北汉主刘钧卒，养子继恩立。
+activePlaces:
+  - taiyuan
 title: 北汉主刘承钧，守太原而倚契丹
 tags:
   - 十国

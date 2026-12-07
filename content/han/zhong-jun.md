@@ -36,6 +36,15 @@ sources:
   - work: 汉书
     part: 卷006·武帝纪
     kind: classic
+works:
+  - id: bailin-qimu-dui
+    title: 白麟奇木对
+    kind: prose
+    note: 武帝得白麟与枝条分而复合的奇木，问及群臣。终军在对文中由这两件异物说到汉与四方的关系。
+    sources:
+      - work: 汉书
+        part: 卷64下·终军传
+        kind: classic
 experiences:
   - id: qixu-ruguan
     label: 年十八选博士弟子，入关弃繻

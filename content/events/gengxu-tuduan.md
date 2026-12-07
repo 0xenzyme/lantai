@@ -16,6 +16,8 @@ polity:
 people:
   - huan-wen
 result: 侨户就地编入所在郡县实籍（废挟注本郡），国家户籍与赋役体系重整，扩大财赋兵源
+causes:
+  - yiguan-nandu
 tags:
   - institutional
   - land-system

@@ -12,6 +12,7 @@ categories:
 primary: official
 birthAccuracy: unknown
 birthNote: 本传不载生年；天禧四年卒时年六十七，逆推约生于十世纪五十年代，不为定年，故生年不详。
+birthPlaceId: jiangling
 death: 1020
 deathAccuracy: exact
 deathNote: 宋史本传：天禧四年八月卒。

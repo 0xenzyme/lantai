@@ -16,6 +16,8 @@ people:
   - shi-lang
   - kang-xi
 result: 郑克塽迎降，台湾平
+causes:
+  - sanfan-zhiluan
 aliases:
   - 施琅入台
 sources:

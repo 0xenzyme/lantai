@@ -15,6 +15,14 @@ sources:
   - work: 清史稿
     part: 卷486·文苑传·龚自珍
     kind: classic
+works:
+  - id: dingan-wenji
+    title: 定盦文集
+    kind: book
+    sources:
+      - work: 清史稿
+        part: 卷148·艺文四
+        kind: classic
 ---
 
 字璱人，号定盦，浙江仁和人。道光中成进士，官内阁中书、礼部主事。学宗公羊，长于西北舆地，讥切时政，主更法。道光二十一年卒于丹阳书院，年五十。

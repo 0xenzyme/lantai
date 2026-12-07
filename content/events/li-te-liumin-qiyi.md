@@ -23,6 +23,8 @@ people:
   - li-te
   - li-xiong
 result: 流民武装起兵据广汉、进围成都，约法三章收蜀人心；李特败死后李流、李雄继起，304 年据成都建大成国（成汉），益州脱离西晋
+consequences:
+  - chenghan-jianli
 tags:
   - uprising
   - refugees

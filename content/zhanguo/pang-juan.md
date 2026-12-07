@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -341
 deathAccuracy: disputed
 deathNote: 《資治通鑑》显王二十八年（前341）记庞涓马陵自刭；《史記·魏世家》系惠王三十年，《史記三家註·孫子吳起列傳》索隐引《紀年》则作惠王二十七年十二月，并指出与本传“后十三岁”不合。惠王纪年又有三十六年改元异系，不能将二十七年直接换算为绝对年；本站马陵事件另列前342年异说。人物暂取《通鑑》前341年定位，标 disputed，并非无争议确年。
+activePlaces:
+  - maling
 title: 魏惠王将军，马陵战败自刭
 tags:
   - 魏国

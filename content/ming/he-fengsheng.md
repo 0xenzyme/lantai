@@ -11,6 +11,7 @@ categories:
   - official
 primary: chancellor
 birthAccuracy: unknown
+birthPlaceId: jiangxia
 death: 1643
 deathAccuracy: exact
 deathNote: 崇祯十六年五月，武昌陷，投墩子湖死。

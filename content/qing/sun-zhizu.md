@@ -8,6 +8,7 @@ polity:
   - qing
 birth: 1737
 birthAccuracy: exact
+birthPlaceId: hangzhou
 death: 1801
 deathAccuracy: exact
 title: 辨伪学者，文选学

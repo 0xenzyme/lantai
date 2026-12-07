@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: 264
 deathAccuracy: exact
 deathNote: 本传载景耀六年与姜维诣降钟会于涪，「明年正月，随会至成都，为乱兵所杀」；景耀六年为263年，正月系于次年，当264年。
+activePlaces:
+  - jiange
 title: 蜀左车骑将军，谏姜维黩武
 tags:
   - 三国

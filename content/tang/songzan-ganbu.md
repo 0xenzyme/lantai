@@ -13,6 +13,8 @@ primary: monarch
 birthAccuracy: unknown
 death: 650
 deathAccuracy: exact
+activePlaces:
+  - lhasa
 title: 吐蕃赞普，统一高原，迎文成公主
 tags:
   - 唐

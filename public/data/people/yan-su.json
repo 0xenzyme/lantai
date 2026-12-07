@@ -21,6 +21,10 @@
     "song"
   ],
   "gender": "male",
+  "activePlaces": [
+    "shaoxing",
+    "ningbo"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -33,6 +37,47 @@
   "relations": [],
   "events": [],
   "collections": [],
+  "works": [
+    {
+      "id": "lian-hua-lou-fa",
+      "title": "莲花漏法",
+      "kind": "book",
+      "note": "燕肃进呈计时漏法，后在任所刻石记其法。",
+      "sources": [
+        {
+          "work": "宋史",
+          "part": "卷二百九十八·燕肃传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "hai-chao-lun",
+      "title": "海潮论",
+      "kind": "prose",
+      "note": "燕肃在明州论述海潮，共二篇。",
+      "sources": [
+        {
+          "work": "宋史",
+          "part": "卷二百九十八·燕肃传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "hai-chao-tu",
+      "title": "海潮图",
+      "kind": "other",
+      "note": "燕肃在明州所绘，与其《海潮论》并见本传。",
+      "sources": [
+        {
+          "work": "宋史",
+          "part": "卷二百九十八·燕肃传",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
       "work": "宋史",

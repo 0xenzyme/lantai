@@ -14,6 +14,8 @@ birthAccuracy: unknown
 death: 249
 deathAccuracy: exact
 deathNote: 本传纪延熙十二年卒，不载月日；同卷王平传延熙元年注为238年，延熙十二年当西元249年。
+activePlaces:
+  - chengdu
 title: 蜀镇南大将军，庲降处夷
 tags:
   - 三国

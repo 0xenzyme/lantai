@@ -16,6 +16,15 @@ sources:
   - work: 明史
     part: 卷287·茅坤传
     kind: classic
+works:
+  - id: tangsong-badajia-wenchao
+    title: 唐宋八大家文钞
+    kind: book
+    note: 茅坤选编的文章总集。
+    sources:
+      - work: 明史
+        part: 卷99·艺文四
+        kind: classic
 ---
 
 茅坤字顺甫，归安人。嘉靖十七年考中进士，先后任青阳、丹徒两县知县。母亲去世后服丧，期满调任礼部主事，随后转吏部稽勋司；因事受牵连，被贬为广平通判。后来升任广西兵备佥事，辖府江道。他爱谈兵，瑶人据鬼子诸寨并杀阳朔县令，朝廷议大举征讨，总督应檟向他征询军策。

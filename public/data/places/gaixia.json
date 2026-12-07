@@ -166,7 +166,7 @@
       "roles": [
         "event",
         "experience",
-        "origin"
+        "active"
       ],
       "sampleNote": "将三十万会垓下，围灭项羽",
       "sampleYear": -202
@@ -211,7 +211,7 @@
       "roles": [
         "event",
         "experience",
-        "origin"
+        "active"
       ],
       "sampleNote": "会诸侯于垓下，灭楚称帝",
       "sampleYear": -202
@@ -241,11 +241,16 @@
           "han"
         ],
         "gender": "male",
+        "activePlaces": [
+          "shangqiu",
+          "gaixia"
+        ],
         "lane": ""
       },
       "roles": [
         "event",
-        "experience"
+        "experience",
+        "active"
       ],
       "sampleNote": "会师垓下，破楚封梁王",
       "sampleYear": -202
@@ -278,11 +283,18 @@
           "chu"
         ],
         "gender": "male",
+        "activePlaces": [
+          "suzhou",
+          "julu",
+          "xuzhou",
+          "gaixia"
+        ],
         "lane": ""
       },
       "roles": [
         "event",
-        "experience"
+        "experience",
+        "active"
       ],
       "sampleNote": "垓下四面楚歌，乌江自刎",
       "sampleYear": -202
@@ -313,11 +325,16 @@
           "han"
         ],
         "gender": "male",
+        "activePlaces": [
+          "xianyang",
+          "gaixia"
+        ],
         "lane": ""
       },
       "roles": [
         "event",
-        "experience"
+        "experience",
+        "active"
       ],
       "sampleNote": "举九江兵会垓下，破楚",
       "sampleYear": -202

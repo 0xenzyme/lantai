@@ -9,6 +9,8 @@ polity:
 birthAccuracy: unknown
 death: 394
 deathAccuracy: exact
+activePlaces:
+  - changan
 title: 前秦末帝，载坚神主讨姚
 sources:
   - work: 晋书

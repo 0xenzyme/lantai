@@ -12,6 +12,8 @@ primary: rebel
 birthAccuracy: unknown
 death: 1367
 deathAccuracy: exact
+activePlaces:
+  - kaifeng
 title: 小明王，龙凤之号
 tags:
   - 元

@@ -11,6 +11,7 @@ categories:
 primary: monarch
 birth: 1240
 birthAccuracy: exact
+birthPlaceId: shaoxing
 death: 1274
 deathAccuracy: exact
 title: 怠政，贾似道专权

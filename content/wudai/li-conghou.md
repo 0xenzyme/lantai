@@ -13,8 +13,12 @@ primary: monarch
 birth: 914
 birthAccuracy: exact
 birthNote: 《旧五代史》记天祐十一年十一月二十八日生于晋阳；两史排行异载，旧史称明宗第三子，新史称第五子。
+birthPlaceId: taiyuan
 death: 934
 deathAccuracy: exact
+activePlaces:
+  - luoyang
+  - kaifeng
 title: 后唐闵帝，凤翔兵变后奔卫州
 tags:
   - 五代

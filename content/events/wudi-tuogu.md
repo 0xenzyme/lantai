@@ -12,6 +12,8 @@ yearAccuracy: exact
 yearNote: 后元二年（前 87 年）二月丁卯武帝崩于五柞宫，纪传互证。
 place: 五柞宫
 placeNow: 今陕西周至
+placeIds:
+  - changan
 polity:
   - han
 people:
@@ -21,6 +23,9 @@ people:
   - jin-mi-di
   - shangguan-jie
 result: 霍光受遗诏辅少主，昭帝八岁即位，大司马大将军辅政体制确立
+consequences:
+  - yantie-huiyi
+  - huoguang-fei-changyiwang
 aliases:
   - 霍光辅政
   - 昭帝即位

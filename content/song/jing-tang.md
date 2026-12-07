@@ -15,6 +15,8 @@ birthNote: 正史不载生年与享年。今通行说法作1138年，属现代�
 death: 1200
 deathAccuracy: exact
 deathNote: 《宋史》本纪第三十七：庆元六年八月丁酉薨；宰辅四表同，时官少傅、左丞相。庆元六年即公元1200年。
+activePlaces:
+  - chengdu
 title: 韩侂胄党的首相
 tags:
   - 宋

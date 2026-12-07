@@ -35,6 +35,9 @@ people:
 result: 唐廷平定叛乱但中央财政、兵制与藩镇关系长期改组
 consequences:
   - mawei-zhibian
+  - liangshui-fa
+  - suiyang-baowei-zhan
+  - tubo-ru-changan
 aliases:
   - 安禄山史思明之乱
   - tang-tianbao

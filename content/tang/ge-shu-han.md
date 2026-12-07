@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: 757
 deathAccuracy: exact
 deathNote: 至德二载十月，安庆绪兵败弃洛阳北逃前夕害哥舒翰。
+activePlaces:
+  - tongguan
 title: 西平郡王、陇右河西节度使，攻拔石堡城，病守潼关受执
 tags:
   - 唐

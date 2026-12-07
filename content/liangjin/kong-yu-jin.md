@@ -7,6 +7,7 @@ gender: male
 polity:
   - jin
 birthAccuracy: unknown
+birthPlaceId: shaoxing
 death: 342
 deathAccuracy: exact
 title: 会稽三康之一，东晋老臣

@@ -15,6 +15,8 @@ polity:
 people:
   - qi-ying
 result: 美国商船在通商口岸的税费与转售规则写入条约，美商获准在口岸租地建礼拜堂。
+causes:
+  - baimen-heyue
 sources:
   - work: 清史稿
     part: 卷19·宣宗本纪

@@ -10,6 +10,8 @@ birthAccuracy: unknown
 death: 1375
 deathAccuracy: approx
 deathNote: 本传作「卒于哈剌那海之衙庭，其妻毛氏亦自經死，蓋洪武八年也」`raw/明/明史/卷124.md:31`。洪武八年为1375。「盖」故作近似。生年无考。
+activePlaces:
+  - taiyuan
 title: 元末名将，百战不屈
 sources:
   - work: 明史

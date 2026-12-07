@@ -30,6 +30,25 @@ sources:
   - work: 晋书
     part: 王羲之传
     kind: classic
+works:
+  - id: lanting-ji-xu
+    title: 兰亭集序
+    kind: prose
+    year: 353
+    yearAccuracy: exact
+    note: 永和九年（353）会稽山阴兰亭修禊，众人临流赋诗，王羲之亲自作序。《晋书》本传录其全文。
+    sources:
+      - work: 晋书
+        part: 卷80·王羲之传
+        kind: classic
+  - id: shanyin-daodejing
+    title: 为山阴道士书《道德经》
+    kind: calligraphy
+    note: 山阴一道士养了好鹅，答应以群鹅换王羲之手书《道德经》。王羲之写罢，便笼鹅而归。
+    sources:
+      - work: 晋书
+        part: 卷80·王羲之传
+        kind: classic
 ---
 
 王羲之字逸少，是司徒王导的从子，幼年不善言谈。十三岁拜见周顗，周顗察觉他不同寻常，让他先尝当时珍重的牛心炙，他由此渐有名声。成年后他以辩才、骨鲠著称，尤其擅长隶书，论者形容其笔势飘若浮云、矫若惊龙。郗鉴请王导替女儿择婿，王氏子弟听说来客都矜持自重，只有羲之在东床坦腹而食，郗鉴遂选他为婿。

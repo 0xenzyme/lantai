@@ -7,6 +7,7 @@ gender: male
 polity:
   - song
 birthAccuracy: unknown
+birthPlaceId: suzhou
 death: 1011
 deathAccuracy: exact
 deathNote: 大中祥符四年祀汾阴，献赋，改乌江县主簿，卒，年四十二（raw/宋/宋史/卷441.md:57）。卒与该年同句，非另标之年。台账活动年 1000 与引文景德二年不合，不采。
@@ -15,6 +16,14 @@ sources:
   - work: 宋史
     part: 文苑三
     kind: classic
+works:
+  - id: hu-qian-bing-jing
+    title: 虎钤兵经
+    kind: book
+    sources:
+      - work: 宋史
+        part: 卷二百零七·艺文六
+        kind: classic
 ---
 
 许洞字洞天，苏州吴县人，父亲许仲容曾任太子洗马，致仕后家居。许洞性情疏放俊爽，幼时学习弓矢击刺，长大后改而勉励读书，尤精《左氏传》。咸平三年中进士，初授雄武军推官。

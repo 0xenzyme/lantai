@@ -15,6 +15,9 @@ birthAccuracy: approx
 birthNote: 新唐书本传记至德二载被杀时“年五十余”，旧唐书、资治通鉴不载享年，三书都没有生年；703 是据此逆推的约数，不是确切生年。
 death: 757
 deathAccuracy: exact
+activePlaces:
+  - beijing
+  - luoyang
 title: 平卢范阳河东三镇节度使、大燕皇帝，起兵范阳发动安史之乱
 tags:
   - 唐

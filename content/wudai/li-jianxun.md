@@ -31,6 +31,15 @@ sources:
   - work: 十国春秋
     part: 卷21·李建勋
     kind: classic
+works:
+  - id: ji-feng-yanlu-shi
+    title: 寄冯延鲁诗
+    kind: poetry
+    note: 出师闽中时，李建勋寄诗提醒冯延鲁：粮多不足为恃，军队久驻，还须提防援兵。
+    sources:
+      - work: 十国春秋
+        part: 卷21·李建勋传引江表志
+        kind: classic
 experiences:
   - id: enters-xu-family
     label: 入徐温家并任幕职

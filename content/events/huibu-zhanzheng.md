@@ -13,6 +13,8 @@ yearAccuracy: exact
 yearNote: 地理志乾隆二十二年再出师，明年回部亦平。
 endYear: 1759
 endYearAccuracy: exact
+placeIds:
+  - kashgar
 belligerents:
   - qing
   - huibu

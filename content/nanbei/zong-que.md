@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: 461
 deathAccuracy: approx
 deathNote: 卒年作 461 之后，取活动下限，非寿数。据「卒，贈征西將軍，諡曰肅侯」宋书卷76。
+activePlaces:
+  - yangzhou
 title: 刘宋名将，乘风破浪
 sources:
   - work: 宋书

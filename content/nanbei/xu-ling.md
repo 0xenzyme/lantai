@@ -36,6 +36,14 @@ works:
       - work: 陈书
         part: 徐陵传
         kind: classic
+  - id: yu-yangzunyan-shu
+    title: 与杨遵彦书
+    kind: prose
+    note: 徐陵出使后被留在北方，屡求归国未果，便写信给仆射杨遵彦。《陈书》本传录有此信。
+    sources:
+      - work: 陈书
+        part: 卷26·徐陵传
+        kind: classic
 experiences:
   - id: xu-ling-donggong
     label: 东宫学士徐庾体

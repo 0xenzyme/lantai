@@ -22,6 +22,8 @@ people:
   - yang-su
   - niu-hong
 result: 定留五百条十二卷，刑网简要，唐律直承此制
+causes:
+  - yang-jian-dai-zhou
 aliases:
   - 开皇新律
 sources:

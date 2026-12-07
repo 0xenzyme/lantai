@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -238
 deathAccuracy: exact
 deathNote: 《史記·楚世家》载考烈王二十五年卒；《春申君列傳》记同年秦始皇帝立九年，秦王政九年前238年为固定锚，故定前238。
+activePlaces:
+  - shouchun
 title: 楚王，春申君助其归国即位
 tags:
   - 楚国

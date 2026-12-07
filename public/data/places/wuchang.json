@@ -13,14 +13,13 @@
     30.3919
   ],
   "summary": "三国孙权营建的东吴前期都城与东晋荆江上游军镇，扼长江中游要冲。",
-  "eventCount": 5,
-  "personCount": 19,
+  "eventCount": 4,
+  "personCount": 20,
   "dynasties": [
     "three-kingdoms",
     "western-jin",
     "eastern-jin",
-    "shiliuguo",
-    "qing"
+    "shiliuguo"
   ],
   "contractVersion": 1,
   "eraRoles": [
@@ -62,6 +61,12 @@
         "bu-zhi"
       ],
       "result": "孙权即皇帝位，国号吴，改元黄龙，三国鼎立的法统序列至此齐备",
+      "causes": [
+        "shiting-zhizhan"
+      ],
+      "consequences": [
+        "zhongfen-tianxia-zhimeng"
+      ],
       "dynasties": [
         "three-kingdoms"
       ],
@@ -106,6 +111,9 @@
         "zhuge-liang"
       ],
       "result": "豫青徐幽属吴、兖冀并凉属蜀、司州以函谷关为界，两国预分魏土、共讨曹魏，盟辞以汉、吴两国并立相认（蜀默认权僭号「未宜明」）",
+      "causes": [
+        "sunquan-chengdi"
+      ],
       "aliases": [
         "汉吴盟约",
         "参分天下之盟",
@@ -234,8 +242,8 @@
       "place": "武昌、建康（石头城）",
       "placeNow": "今湖北鄂州、江苏南京",
       "placeIds": [
-        "nanjing",
-        "wuchang"
+        "wuchang",
+        "nanjing"
       ],
       "polity": [
         "jin"
@@ -279,50 +287,6 @@
           "kind": "classic"
         }
       ]
-    },
-    {
-      "id": "wuchang-qiyi",
-      "name": "武昌新军变",
-      "display": "武昌新军变",
-      "kind": "point",
-      "type": "rebellion",
-      "catalogs": [
-        "military",
-        "history"
-      ],
-      "importance": 3,
-      "year": 1911,
-      "yearAccuracy": "exact",
-      "yearNote": "宣统三年八月乙卯武昌新军变，遂陷武昌。",
-      "place": "武昌",
-      "placeIds": [
-        "wuchang"
-      ],
-      "polity": [
-        "qing"
-      ],
-      "result": "遂陷武昌",
-      "causes": [
-        "baolu-yundong"
-      ],
-      "consequences": [
-        "qingdi-tuiwei"
-      ],
-      "aliases": [
-        "武昌起义"
-      ],
-      "dynasties": [
-        "qing"
-      ],
-      "desc": "宣统三年八月乙卯，武昌新军变附于革命党，总督瑞澂弃城走，遂陷武昌。清朝在湖北的省城失守，各省随后响应。",
-      "sources": [
-        {
-          "work": "清史稿",
-          "part": "卷二十五",
-          "note": "武昌新軍變附於革命黨，總督瑞澂棄城走，遂陷武昌",
-          "kind": "classic"
-        }
-      ]
     }
   ],
   "people": [
@@ -361,10 +325,8 @@
         "lane": ""
       },
       "roles": [
-        "origin"
-      ],
-      "sampleNote": "本传只记愤恚致卒、时年六十三，不书生年。吴主传赤乌八年春二月卒。通鉴卷七十四正始六年注公元二四五年，事在夏六月前。按虚岁上推为183。",
-      "sampleYear": 183
+        "active"
+      ]
     },
     {
       "person": {
@@ -390,6 +352,9 @@
           "wu"
         ],
         "gender": "male",
+        "activePlaces": [
+          "yiling"
+        ],
         "lane": ""
       },
       "roles": [
@@ -425,6 +390,7 @@
           "wu"
         ],
         "gender": "male",
+        "birthPlaceId": "suzhou",
         "lane": ""
       },
       "roles": [
@@ -469,7 +435,7 @@
       "roles": [
         "event",
         "experience",
-        "origin"
+        "active"
       ],
       "sampleNote": "南郊即皇帝位",
       "sampleYear": 229
@@ -587,6 +553,38 @@
     },
     {
       "person": {
+        "id": "sun-deng",
+        "name": "孙登",
+        "display": "吴太子孙登",
+        "birthAccuracy": "unknown",
+        "death": 241,
+        "deathAccuracy": "exact",
+        "deathNote": "本传「立凡二十一年，年三十三卒」，death 系卒年陈述，不另逆推生年。",
+        "title": "吴太子，宽厚得士心",
+        "bio": "孙登字子高，孙权长子也。《三国志·吴书十四》记魏黄初二年孙权为吴王，拜登为东中郎将、封万户侯，登辞疾不受，是岁立为太子，选置师傅，诸葛恪、张休、顾谭、陈表等以选入，侍讲诗书，出从骑射，号为四友。他待接僚属略用布衣之礼，与恪、休、谭等或同舆而载，或共帐而寐。孙权欲使读《汉书》，以张昭师法繁重，令张休从昭受读再授登。\n\n孙权迁都建业后，征上大将军陆逊辅登镇武昌，领宫府留事。传记他射猎当由径道常远避良田，不践苗稼；又不愿加罪失器之人，遣归家而敕亲毋言。其弟虑卒时，权降损膳，登夜兼程至赖乡，谏请无减御膳、以南北未定为忧，权纳之而留之。嘉禾三年，权征新城，登居守总知留事，以岁谷不丰多盗，表定科令，防奸得宜。\n\n他立太子凡二十一年，年三十三卒。临终上疏陈时政，荐诸葛恪、张休、顾谭、谢景等可为腹心爪牙，并请孙权整顿军旅、宽刑轻赋、均息力役；他还建议由将相大臣议定时宜、去除苛烦、养育士马、抚恤百姓。这些是他在战事未息时提出的政务主张，并非已经实施的政绩。奏疏在他死后才上达，孙权读后更加悲感；谢景闻讯弃官奔赴，孙权仍说谢景与太子共事，准其复职。陈寿另注明卒于赤乌四年，故241年系于本传内部年号，不是从享年逆推。谥曰宣太子。卒后葬句容，后置园邑，三年后改葬蒋陵。子璠、希早卒，次子英封吴侯，后来因谋诛孙峻事发自杀，国除。",
+        "tags": [
+          "三国",
+          "孙吴"
+        ],
+        "categories": [
+          "royal-kin"
+        ],
+        "primary": "royal-kin",
+        "polity": [
+          "wu"
+        ],
+        "gender": "male",
+        "activePlaces": [
+          "wuchang"
+        ],
+        "lane": ""
+      },
+      "roles": [
+        "active"
+      ]
+    },
+    {
+      "person": {
         "id": "zhuge-ke",
         "name": "诸葛恪",
         "display": "诸葛恪",
@@ -612,10 +610,15 @@
           "wu"
         ],
         "gender": "male",
+        "activePlaces": [
+          "jiujiang",
+          "wuchang"
+        ],
         "lane": ""
       },
       "roles": [
-        "experience"
+        "experience",
+        "active"
       ],
       "sampleNote": "迁大将军，代陆逊镇武昌",
       "sampleYear": 246
@@ -757,7 +760,7 @@
       "roles": [
         "event",
         "experience",
-        "origin"
+        "active"
       ],
       "sampleNote": "晋灭吴之战",
       "sampleYear": 279
@@ -851,6 +854,10 @@
           "jin"
         ],
         "gender": "male",
+        "birthPlaceId": "luoyang",
+        "activePlaces": [
+          "nanjing"
+        ],
         "lane": ""
       },
       "roles": [
@@ -916,6 +923,9 @@
           "jin"
         ],
         "gender": "male",
+        "activePlaces": [
+          "nanjing"
+        ],
         "lane": ""
       },
       "roles": [
@@ -951,11 +961,15 @@
           "jin"
         ],
         "gender": "male",
+        "activePlaces": [
+          "wuchang"
+        ],
         "lane": ""
       },
       "roles": [
         "event",
-        "experience"
+        "experience",
+        "active"
       ],
       "sampleNote": "武昌举兵，东下建康",
       "sampleYear": 322
@@ -984,10 +998,14 @@
           "jin"
         ],
         "gender": "male",
+        "activePlaces": [
+          "wuchang"
+        ],
         "lane": ""
       },
       "roles": [
-        "event"
+        "event",
+        "active"
       ],
       "sampleNote": "王敦之乱",
       "sampleYear": 322
@@ -1088,11 +1106,6 @@
     {
       "eraId": "shiliuguo",
       "eraName": "十六国",
-      "eventCount": 1
-    },
-    {
-      "eraId": "qing",
-      "eraName": "清",
       "eventCount": 1
     }
   ]

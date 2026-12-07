@@ -9,6 +9,9 @@ importance: 2
 year: -481
 yearAccuracy: exact
 yearNote: 左传哀公十四年（前481）夏四月齐陈恒执其君寘于舒州、齐人弑其君壬于舒州；史记齐世家「甲午，田常弒簡公于俆州」；论语宪问记孔子请讨。经传、史记、论语一致。
+place: 临淄（田氏起事）、舒州（简公遇弑）
+placeIds:
+  - linzi
 polity:
   - qi
 people:

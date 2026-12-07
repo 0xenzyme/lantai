@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -341
 deathAccuracy: approx
 deathNote: 《史記·孫子吳起列傳》在馬陵之戰後不記孫臏卒年；《資治通鑑·卷002》顯王二十八年標前341年，記孫臏為齊軍師參與救韓、誘敵。前341年僅為可定位的末見活動年，非卒年或壽數；《史記三家註》索隱引《紀年》另作梁惠王二十七年十二月，不在此強換絕對年。
+activePlaces:
+  - maling
 title: 齐军师，参与桂陵与马陵两役
 tags:
   - 齐国

@@ -16,6 +16,9 @@ birthAccuracy: approx
 birthNote: 《清史稿·多尔衮传》记顺治七年十二月去世、年三十九，不载生年；1612年由传统虚岁逆推，保留原候选值并标为约略。
 death: 1650
 deathAccuracy: exact
+activePlaces:
+  - shanhaiguan
+  - beijing
 title: 摄政王
 tags:
   - 清

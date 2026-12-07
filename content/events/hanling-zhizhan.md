@@ -23,6 +23,8 @@ commanders:
   - id: erzhu-zhao
     side: erzhu-shi
 result: 尔朱氏联军大溃，高欢入洛掌魏朝，尔朱军阀覆亡
+consequences:
+  - beiwei-fenlie
 aliases:
   - 韩陵山之战
 sources:

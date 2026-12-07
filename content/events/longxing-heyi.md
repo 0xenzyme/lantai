@@ -23,6 +23,8 @@ people:
   - chen-kangbo
   - heshilie-zhining
 result: 宋不再称臣，改为叔侄之国；地界如绍兴之时。岁币金史作二十万，宋制书作减十万。
+causes:
+  - longxing-beifa
 aliases:
   - 乾道和议
   - 大定和议

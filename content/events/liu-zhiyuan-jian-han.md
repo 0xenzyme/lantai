@@ -16,6 +16,8 @@ people:
   - liu-zhiyuan
   - liu-chengyou
 result: 刘知远即位于太原，寻入汴，国号汉；五代第四朝立。
+causes:
+  - qidan-mie-houjin
 aliases:
   - 后汉建立
 sources:

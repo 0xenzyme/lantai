@@ -14,6 +14,7 @@ primary: literature
 birth: 903
 birthAccuracy: approx
 birthNote: 《十国春秋》记建隆元年（960）卒年五十八，按虚岁逆推约903年；又载一作五十七，则约904年，故不可标 exact。
+birthPlaceId: yangzhou
 death: 960
 deathAccuracy: exact
 deathNote: 《十国春秋》卷26记建隆元年五月乙丑卒。
@@ -31,6 +32,15 @@ sources:
   - work: 南唐书
     part: 卷20·党与传上
     kind: classic
+works:
+  - id: guiguo-yao
+    title: 归国谣·江水碧
+    kind: poetry
+    note: 冯延巳写江上闻笛、扁舟送客，以次日关山相隔收束。《十国春秋》在本传注文中引录此词。
+    sources:
+      - work: 十国春秋
+        part: 卷26·冯延巳传
+        kind: classic
 experiences:
   - id: serves-prince
     label: 任吴王府掌书记

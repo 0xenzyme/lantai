@@ -12,6 +12,8 @@ year: -202
 yearAccuracy: exact
 place: 垓下
 placeNow: 今安徽灵璧一带
+placeIds:
+  - gaixia
 belligerents:
   - han
   - chu-han

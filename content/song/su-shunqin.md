@@ -16,6 +16,8 @@ birthNote: 天圣七年（1029）上疏时年二十一，据此上推生于 1008
 death: 1048
 deathAccuracy: exact
 deathNote: 《宋史·文苑四》载复官湖州长史卒；欧阳修《苏子美墓志铭》载以庆历八年（1048）十二月卒。
+activePlaces:
+  - suzhou
 title: 庆历名士建沧浪亭豪放开新风苏学士苏子美
 tags:
   - 宋

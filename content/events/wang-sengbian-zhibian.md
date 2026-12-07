@@ -10,12 +10,19 @@ year: 555
 yearAccuracy: exact
 place: 京口
 placeNow: 今江苏镇江
+placeIds:
+  - zhenjiang
+  - nanjing
 polity:
   - nan
 people:
   - chen-ba-xian
   - wang-sengbian
 result: 陈霸先袭杀王僧辩，尽掌梁政，通向禅代建陈
+causes:
+  - jiangling-zhixian
+consequences:
+  - chen-ba-xian-dai-liang
 aliases:
   - 陈霸先袭杀王僧辩
   - 京口之变

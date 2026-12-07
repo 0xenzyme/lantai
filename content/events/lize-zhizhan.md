@@ -13,6 +13,8 @@ yearAccuracy: exact
 yearNote: 《左傳·哀公十七年》「三月，越子伐吳。吳子禦之笠澤，夾水而陳…越子以三軍潛涉，當吳中軍而鼓之，吳師大亂，遂敗之」。哀公十七年＝前478。
 place: 笠澤
 placeNow: 今江苏省苏州市南（吴江区一带，古水名，太湖东通吴淞江水域）
+placeIds:
+  - suzhou
 belligerents:
   - yue
   - wu-guo
@@ -24,6 +26,8 @@ commanders:
 people:
   - wen-zhong
 parent: wuyue-zhanzheng
+consequences:
+  - yue-mie-wu
 sources:
   - work: 春秋左傳正義
     part: 卷60（哀公十七、二十二年經傳）

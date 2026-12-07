@@ -22,6 +22,21 @@ sources:
   - work: 元史
     part: 卷160·李冶
     kind: classic
+works:
+  - id: ce-yuan-hai-jing
+    title: 测圆海镜
+    kind: book
+    sources:
+      - work: 元史
+        part: 卷一百六十·李冶传
+        kind: classic
+  - id: yi-gu-yan-duan
+    title: 益古演段
+    kind: book
+    sources:
+      - work: 清史稿
+        part: 卷一百四十七·艺文三
+        kind: classic
 experiences:
   - id: li-ye-yuan-qian-di
     label: 潜邸召对

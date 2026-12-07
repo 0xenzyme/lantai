@@ -10,6 +10,7 @@ categories:
   - chancellor
 primary: chancellor
 birthAccuracy: unknown
+birthPlaceId: shangqiu
 death: 707
 deathAccuracy: exact
 deathNote: 旧传与通鉴均言行至涪陵而卒，年七十余。通鉴书于景龙元年九月甲辰贬务川尉之后、冬十月之前，故卒年作707。

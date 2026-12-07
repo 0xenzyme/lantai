@@ -14,6 +14,8 @@ polity:
   - han
   - xin
 result: 王莽废孺子婴自立，新朝取代西汉
+consequences:
+  - lulin-chimei-qiyi
 aliases:
   - 王莽篡汉
 sources:

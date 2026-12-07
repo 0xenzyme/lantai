@@ -16,6 +16,8 @@ placeIds:
   - changan
 polity:
   - zhou
+causes:
+  - guoren-baodong
 aliases:
   - 周召共和
   - 共和元年

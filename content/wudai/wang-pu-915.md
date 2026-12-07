@@ -15,6 +15,8 @@ birthAccuracy: disputed
 birthNote: 《旧五代史》记显德六年（959）卒，年四十五，按虚岁上推约915；《新五代史》作年五十四，约906，生年存疑。
 death: 959
 deathAccuracy: exact
+activePlaces:
+  - kaifeng
 title: 《平边策》定一统之序
 tags:
   - 五代

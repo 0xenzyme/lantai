@@ -14,6 +14,8 @@ endYear: 258
 endYearAccuracy: exact
 place: 寿春
 placeNow: 今安徽寿县
+placeIds:
+  - shouchun
 polity:
   - wei
 people:
@@ -24,6 +26,10 @@ people:
   - sima-shi
   - sima-zhao
 result: 三次举兵先后被司马氏平定，淮南反对力量尽除，司马氏代魏的最后障碍被清除
+causes:
+  - gaopingling-zhibian
+consequences:
+  - jin-jian-guo
 sources:
   - work: 三国志
     part: 魏书·诸葛诞传

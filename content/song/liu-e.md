@@ -12,6 +12,7 @@ categories:
 birth: 969
 birthAccuracy: approx
 birthNote: 生于开宝元年（969）前后，一说开宝二年。
+birthPlaceId: chengdu
 death: 1033
 deathAccuracy: exact
 title: 垂帘十一年，宋代第一位摄政太后

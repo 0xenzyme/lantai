@@ -13,6 +13,7 @@ primary: chancellor
 birth: 610
 birthAccuracy: approx
 birthNote: 龙朔二年没于阵，年五十三，按虚岁上推生年。原典不载生年。
+birthPlaceId: yangzhou
 death: 662
 deathAccuracy: exact
 deathNote: 龙朔二年拒突厥，不介胄而驰，没于阵。新唐书作不介胄而驰贼；旧唐书作不释甲胄赴贼，通鉴作不释甲胄赴敌而死。

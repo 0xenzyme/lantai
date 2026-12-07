@@ -24,6 +24,21 @@ sources:
   - work: 清史稿
     part: 卷481·儒林传·钱大昕
     kind: classic
+works:
+  - id: nianershi-kaoyi
+    title: 廿二史考异
+    kind: book
+    sources:
+      - work: 清史稿
+        part: 卷481·钱大昕
+        kind: classic
+  - id: shijiazhai-yangxin-lu
+    title: 十驾斋养新录
+    kind: book
+    sources:
+      - work: 清史稿
+        part: 卷147·艺文三
+        kind: classic
 ---
 
 钱大昕字晓徵，江苏嘉定人。乾隆十六年召试举人，授内阁中书；十九年中进士，选翰林院庶吉士，散馆后授编修。此后历任春坊官、翰林院侍讲学士，充山东、湖南等省乡试正考官，又任浙江乡试副考官。乾隆三十二年乞假归乡，三十四年补原官，入直上书房并迁詹事府少詹事，后来提督广东学政。四十年父丧，服阕又遭母丧，因病不再出仕；回乡后曾主讲钟山、娄东书院。嘉庆九年卒，年七十七。

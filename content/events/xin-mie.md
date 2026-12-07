@@ -14,6 +14,10 @@ polity:
   - xin
   - han
 result: 更始军攻入长安，王莽被杀，新朝覆亡
+causes:
+  - kunyang-zhizhan
+consequences:
+  - guangwu-dengji
 aliases:
   - 长安之战
 sources:

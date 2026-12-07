@@ -10,6 +10,7 @@ categories:
   - general
 primary: general
 birthAccuracy: unknown
+birthPlaceId: suzhou
 death: 238
 deathAccuracy: exact
 deathNote: 本传纪赤乌元年卒、年六十二；卷56黄武元年注222年，赤乌纪元232—238年，元年当238年。

@@ -10,6 +10,8 @@ year: 249
 yearAccuracy: exact
 place: 洛阳
 placeNow: 今河南洛阳东南，高平陵在汝阳一带
+placeIds:
+  - luoyang
 polity:
   - wei
 people:
@@ -19,6 +21,8 @@ people:
   - he-yan
   - guo-hou-mingyuan
 result: 司马懿乘曹爽陪帝谒陵发动政变，曹爽一族及何晏等被诛，魏政归司马氏
+consequences:
+  - huainan-sanpan
 sources:
   - work: 晋书
     part: 宣帝纪

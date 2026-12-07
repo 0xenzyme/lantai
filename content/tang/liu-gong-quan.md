@@ -25,6 +25,23 @@ sources:
   - work: 旧唐书
     part: 卷165·列传第一百一十六 柳公权
     kind: classic
+works:
+  - id: ximingsi-jingangjing-bei
+    title: 西明寺金刚经碑
+    kind: calligraphy
+    note: 《旧唐书》称这是柳公权的得意之作，一碑兼备钟、王、欧、虞、褚、陆诸家笔法。
+    sources:
+      - work: 旧唐书
+        part: 卷165·柳公权传
+        kind: classic
+  - id: xiari-lianju-tibi
+    title: 夏日联句题壁
+    kind: calligraphy
+    note: 文宗咏夏日，柳公权续以“薰风自南来，殿阁生微凉”。文宗独赏这两句，命他题在殿壁上，字方圆五寸。
+    sources:
+      - work: 旧唐书
+        part: 卷165·柳公权传
+        kind: classic
 experiences:
   - id: mizong-bi-jian
     label: 穆宗问笔法，以笔谏

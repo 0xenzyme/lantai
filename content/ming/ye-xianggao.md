@@ -15,6 +15,8 @@ birthAccuracy: approx
 birthNote: 本传记天启七年（1627）卒、年六十九；1559由卒年与虚岁逆推，非原典明载，故标approx。
 death: 1627
 deathAccuracy: exact
+activePlaces:
+  - nanjing
 title: 万历末独相者
 tags:
   - 明

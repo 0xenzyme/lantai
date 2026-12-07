@@ -17,6 +17,10 @@ birthAccuracy: approx
 birthNote: 《明史·流贼传》记其籍贯、家世和经历，未载可核的生年；保留原候选1606年，约略精度仅表示该旧值未能证实，不代表本传提供了推算依据。
 death: 1645
 deathAccuracy: exact
+activePlaces:
+  - changan
+  - beijing
+  - shanhaiguan
 title: 闯王，灭明
 tags:
   - 明

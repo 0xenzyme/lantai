@@ -11,6 +11,7 @@ categories:
 primary: consort
 birthAccuracy: unknown
 birthNote: 本传不载生年及寿数，无可系年，生年留空，标 unknown。
+birthPlaceId: handan
 death: 181
 deathAccuracy: exact
 deathNote: 皇后纪叙王美人娠皇子协，光和四年生协，后遂鸩杀美人；资治通鉴卷58系此事于光和四年（181年）条。

@@ -9,6 +9,8 @@ polity:
 birthAccuracy: unknown
 death: 1833
 deathAccuracy: exact
+activePlaces:
+  - kashgar
 title: 阿桂之孙，历督直隶
 sources:
   - work: 清史稿

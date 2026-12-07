@@ -13,6 +13,8 @@ birth: 538
 birthAccuracy: exact
 death: 592
 deathAccuracy: exact
+activePlaces:
+  - nanjing
 title: 上柱国，夜渡采石，先入建康
 tags:
   - 隋

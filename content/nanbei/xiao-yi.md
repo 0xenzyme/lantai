@@ -14,6 +14,8 @@ birth: 508
 birthAccuracy: exact
 death: 554
 deathAccuracy: exact
+activePlaces:
+  - jiangling
 title: 梁元帝，江陵陷后被杀
 tags:
   - 南北朝

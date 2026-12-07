@@ -19,6 +19,8 @@ people:
 result: 白门条约成
 causes:
   - yapian-zhanzheng
+consequences:
+  - wangxia-heyue
 aliases:
   - 南京条约
   - 江宁条约

@@ -10,6 +10,7 @@ categories:
   - consort
 primary: consort
 birthAccuracy: unknown
+birthPlaceId: nanjing
 death: 1547
 deathAccuracy: exact
 title: 世宗第三后，壬寅宫变驰救帝苏

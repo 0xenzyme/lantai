@@ -11,6 +11,8 @@ birthAccuracy: approx
 birthNote: 生年无史料直书，由卒年与享年虚岁上推。据「景明二年薨於壽春，年三十八」raw/北朝/魏書/卷63.md:37
 death: 501
 deathAccuracy: exact
+activePlaces:
+  - shouchun
 title: 由齐入魏，孝文礼乐之宗
 sources:
   - work: 魏书

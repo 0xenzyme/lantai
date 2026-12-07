@@ -15,6 +15,8 @@ birthNote: 本传不书生年。《资治通鉴·卷182·隋纪六》系伏威�
 death: 624
 deathAccuracy: exact
 deathNote: 武德七年二月，暴卒于长安。《资治通鉴·卷190·唐纪六》于二月条下书「是月，太保吴王杜伏威薨」，月可考；《旧唐书》本传书「时伏威在长安暴卒」，不系月。
+activePlaces:
+  - nanjing
 title: 隋末江淮群雄之首
 tags:
   - 隋末

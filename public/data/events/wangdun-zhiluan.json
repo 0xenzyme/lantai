@@ -18,8 +18,8 @@
   "place": "武昌、建康（石头城）",
   "placeNow": "今湖北鄂州、江苏南京",
   "placeIds": [
-    "nanjing",
-    "wuchang"
+    "wuchang",
+    "nanjing"
   ],
   "polity": [
     "jin"
@@ -92,6 +92,9 @@
         "jin"
       ],
       "gender": "male",
+      "activePlaces": [
+        "wuchang"
+      ],
       "lane": ""
     },
     {
@@ -143,6 +146,9 @@
         "jin"
       ],
       "gender": "male",
+      "activePlaces": [
+        "nanjing"
+      ],
       "lane": ""
     },
     {
@@ -168,6 +174,9 @@
         "jin"
       ],
       "gender": "male",
+      "activePlaces": [
+        "wuchang"
+      ],
       "lane": ""
     },
     {
@@ -193,6 +202,10 @@
         "jin"
       ],
       "gender": "male",
+      "birthPlaceId": "luoyang",
+      "activePlaces": [
+        "nanjing"
+      ],
       "lane": ""
     }
   ],

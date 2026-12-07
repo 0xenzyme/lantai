@@ -16,6 +16,8 @@ endYearAccuracy: approx
 endYearNote: 结束时间有209年末与210年初两说，取吴主传建安十四年（209）。
 place: 江陵（南郡治所）
 placeNow: 今湖北荆州
+placeIds:
+  - jiangling
 belligerents:
   - wu
   - shu

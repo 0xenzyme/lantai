@@ -13,7 +13,7 @@
   ],
   "summary": "黄土塬与黄河、秦岭挟峙的关中东门第一天险，汉末、安史及明清易代决战所在。",
   "eventCount": 3,
-  "personCount": 25,
+  "personCount": 26,
   "dynasties": [
     "eastern-han",
     "eastern-jin",
@@ -139,6 +139,9 @@
         "yao-hong"
       ],
       "result": "后秦灭亡，姚泓被执送建康；次年关中旋失于赫连勃勃，刘裕威望大增，为其代晋张本",
+      "consequences": [
+        "liu-yu-dai-jin"
+      ],
       "aliases": [
         "刘裕伐后秦",
         "义熙北伐（后秦之役）"
@@ -207,7 +210,10 @@
       ],
       "result": "唐廷平定叛乱但中央财政、兵制与藩镇关系长期改组",
       "consequences": [
-        "mawei-zhibian"
+        "mawei-zhibian",
+        "liangshui-fa",
+        "suiyang-baowei-zhan",
+        "tubo-ru-changan"
       ],
       "aliases": [
         "安禄山史思明之乱",
@@ -242,6 +248,42 @@
     }
   ],
   "people": [
+    {
+      "person": {
+        "id": "cao-ren",
+        "name": "曹仁",
+        "display": "曹仁",
+        "birth": 168,
+        "birthAccuracy": "approx",
+        "death": 223,
+        "deathAccuracy": "exact",
+        "birthNote": "本传不载生年。裴注引《魏书》记黄初四年薨时年五十六，按虚岁由223年逆推约生于168年，非原典明载纪年。",
+        "deathNote": "《三国志·魏书·曹仁传》与《文帝纪》均记黄初四年薨；《文帝纪》系三月丁未。《资治通鉴》将黄初四年系于公元223年。",
+        "title": "魏大司马，守樊拒关羽",
+        "bio": "曹仁字子孝，曹操从弟。曹操沛国谯人，曹氏出于谯。少好弓马弋猎。豪杰并起后，他阴结少年得千余人，周旋淮、泗之间，从曹操为别部司马，行厉锋校尉。破袁术时斩获颇多；征徐州常督骑为前锋，别攻陶谦将吕由；征吕布，别攻句阳，生获布将刘何。迎天子都许，拜广阳太守。曹操器其勇略，不使之郡，以议郎督骑。征张绣，军还为绣所追，士卒丧气，他率厉将士，遂破绣。官渡相持，袁绍遣刘备徇许南诸县，吏民不安。曹仁以为刘备新将绍兵，击之可破。曹操使他将骑击备，破走之，尽复收诸叛县。他又击韩荀于鸡洛山，并与史涣等钞绍运车。河北既定，从围壶关。曹操令城拔皆坑之，连月不下。曹仁言「围城必示之活门」，曹操从之，城降，封都亭侯。\n\n从平荆州，以仁行征南将军，留屯江陵，拒吴将周瑜。瑜将数万众来攻，前锋始至，曹仁募三百人，遣部曲将牛金出战，金为所围。长史陈矫等以为不可当。曹仁不应，被甲上马，将麾下数十骑冲入贼围，救出金兵。矫等叹曰「将军真天人也！」。三军服其勇，转封安平亭侯。《吴书·周瑜传》记瑜渡屯北岸后，仁由是遂退；《资治通鉴》记周瑜攻曹仁岁余，所杀伤甚众，仁委城走。其后曹操讨马超，以他行安西将军，督诸将拒潼关，破超渭南。苏伯、田银反，他行骁骑将军讨破之。复行征南将军，假节屯樊，镇荆州。侯音以宛叛，他率诸军攻破斩音，即拜征南将军。\n\n建安二十四年，关羽率众攻曹仁于樊。汉水暴溢，于禁等七军皆没，禁降羽。曹仁人马数千守城，城不没者数板。羽乘船临城，围数重，外内断绝。有人劝乘轻船夜走，满宠请待外援。曹仁曰「善」。满宠乃沉白马，与军人盟誓。他激励将士，示以必死，将士皆无二心。徐晃救至，从外击羽，曹仁得溃围出，羽退走。曹仁少时不修行检，及长为将，严整奉法令，常置科于左右。鄢陵侯曹彰北征乌丸，文帝在东宫为书戒彰曰「为将奉法，不当如征南邪！」。\n\n文帝即王位，拜他车骑将军，都督荆、扬、益州诸军事，进封陈侯，增邑并前三千五百户。黄初二年，以车骑将军为大将军，旋迁大司马。孙权遣将陈邵据襄阳，他与徐晃攻破邵，入襄阳。黄初三年，文帝分兵伐吴，命他出濡须。朱桓以濡须督拒之。次年春，曹仁遣子泰攻城，分遣常雕等袭中洲，朱桓击破之，魏军皆退。黄初四年三月丁未，大司马曹仁薨，谥忠侯。裴注引《魏书》记时年五十六，按虚岁由黄初四年逆推，约生于168年。傅子曰「曹大司马之勇，贲、育弗加也。张辽其次焉」。",
+        "tags": [
+          "三国",
+          "曹魏"
+        ],
+        "categories": [
+          "general"
+        ],
+        "primary": "general",
+        "polity": [
+          "wei"
+        ],
+        "gender": "male",
+        "activePlaces": [
+          "jiangling",
+          "xiangyang",
+          "tongguan"
+        ],
+        "lane": ""
+      },
+      "roles": [
+        "active"
+      ]
+    },
     {
       "person": {
         "id": "cao-cao",
@@ -286,7 +328,7 @@
       },
       "roles": [
         "event",
-        "origin"
+        "active"
       ],
       "sampleNote": "潼关之战",
       "sampleYear": 211
@@ -317,6 +359,7 @@
           "wei"
         ],
         "gender": "male",
+        "birthPlaceId": "wuwei",
         "lane": ""
       },
       "roles": [
@@ -361,7 +404,7 @@
       "roles": [
         "event",
         "experience",
-        "origin"
+        "active"
       ],
       "sampleNote": "潼关之战",
       "sampleYear": 211
@@ -402,7 +445,7 @@
       "roles": [
         "event",
         "experience",
-        "origin"
+        "active"
       ],
       "sampleNote": "潼关之战",
       "sampleYear": 211
@@ -546,9 +589,8 @@
         "lane": ""
       },
       "roles": [
-        "origin"
-      ],
-      "sampleYear": 507
+        "active"
+      ]
     },
     {
       "person": {
@@ -582,10 +624,8 @@
         "lane": ""
       },
       "roles": [
-        "origin"
-      ],
-      "sampleNote": "《旧唐书》记贞观元年出任洛州都督，次年（628）卒，年七十二。按虚岁逆推，628−72＋1＝557。",
-      "sampleYear": 557
+        "active"
+      ]
     },
     {
       "person": {
@@ -615,6 +655,10 @@
           "sui"
         ],
         "gender": "male",
+        "activePlaces": [
+          "changan",
+          "luoyang"
+        ],
         "lane": ""
       },
       "roles": [
@@ -654,7 +698,7 @@
       },
       "roles": [
         "experience",
-        "origin"
+        "active"
       ],
       "sampleNote": "潼关遇袭，率骑回援",
       "sampleYear": 617
@@ -687,6 +731,10 @@
           "tang"
         ],
         "gender": "male",
+        "activePlaces": [
+          "beijing",
+          "luoyang"
+        ],
         "lane": ""
       },
       "roles": [
@@ -722,10 +770,14 @@
           "tang"
         ],
         "gender": "male",
+        "activePlaces": [
+          "tongguan"
+        ],
         "lane": ""
       },
       "roles": [
-        "experience"
+        "experience",
+        "active"
       ],
       "sampleNote": "临危受命副元帅，退保潼关阻遏安史铁骑",
       "sampleYear": 755
@@ -756,11 +808,15 @@
           "tang"
         ],
         "gender": "male",
+        "activePlaces": [
+          "tongguan"
+        ],
         "lane": ""
       },
       "roles": [
         "event",
-        "experience"
+        "experience",
+        "active"
       ],
       "sampleNote": "抱病受命守天险，杨国忠催出关致灵宝大溃",
       "sampleYear": 755
@@ -900,6 +956,10 @@
           "tang"
         ],
         "gender": "male",
+        "activePlaces": [
+          "beijing",
+          "luoyang"
+        ],
         "lane": ""
       },
       "roles": [
@@ -966,6 +1026,9 @@
           "tang"
         ],
         "gender": "male",
+        "activePlaces": [
+          "shangqiu"
+        ],
         "lane": ""
       },
       "roles": [
@@ -1049,7 +1112,7 @@
       },
       "roles": [
         "experience",
-        "origin"
+        "active"
       ],
       "sampleNote": "潼关陷落驰奔行在，直陈实情拜谏议大夫",
       "sampleYear": 756
@@ -1087,9 +1150,8 @@
         "lane": ""
       },
       "roles": [
-        "origin"
-      ],
-      "sampleNote": "卷一百一十二本传未载生年、享年。"
+        "active"
+      ]
     },
     {
       "person": {
@@ -1125,9 +1187,8 @@
         "lane": ""
       },
       "roles": [
-        "origin"
-      ],
-      "sampleNote": "卷一百一十二本传只记少时从军，未载生年、享年。"
+        "active"
+      ]
     },
     {
       "person": {
@@ -1159,7 +1220,7 @@
         "lane": ""
       },
       "roles": [
-        "origin"
+        "active"
       ]
     }
   ],

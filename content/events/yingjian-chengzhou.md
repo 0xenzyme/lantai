@@ -11,9 +11,13 @@ yearAccuracy: approx
 yearNote: 《尚书·召诰》记成王七年周公营洛、用书命庶殷；《今本竹书纪年》成王七年「遂城东都」；断代工程成王元年前1042，七年约当前1036，随王年体系浮动。
 place: 洛邑（成周）
 placeNow: 今河南洛阳
+placeIds:
+  - luoyang
 polity:
   - zhou
 result: 周在东方建成新都并迁殷顽民，两京体制与经营东方的治理格局确立。
+causes:
+  - zhou-gong-dong-zheng
 aliases:
   - 营建洛邑
   - 城成周

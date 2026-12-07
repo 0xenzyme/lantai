@@ -15,6 +15,9 @@ birthNote: 后汉书卷74上、三国志卷6两处本传均不载绍的生年与
 death: 202
 deathAccuracy: exact
 deathNote: 后汉书本传作「七年夏，薨」，本传注引魏志作「发病欧血死」，三国志本传作「七年，忧死」，通鉴卷64系于建安七年（202），载「袁绍自军败，惭愤，发病呕血；夏，五月，薨」，三处一致，故作 exact。
+activePlaces:
+  - luoyang
+  - guandu
 title: 大将军，四世三公，败于官渡
 tags:
   - 东汉

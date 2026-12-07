@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: 1273
 deathAccuracy: exact
 deathNote: 咸淳九年正月樊城破、二月庚戌吕文焕以襄阳降；本传系天顺自缢于文焕出降之际，度宗本纪书樊城破时死之，两系同在咸淳九年。
+activePlaces:
+  - xiangyang
 title: 襄阳殉国的宋将
 tags:
   - 宋

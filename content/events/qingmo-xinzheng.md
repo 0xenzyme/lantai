@@ -16,6 +16,11 @@ polity:
 people:
   - guang-xu
 result: 诏议变法
+causes:
+  - yihetuan-qiyi
+consequences:
+  - feikeju
+  - yubei-lixian
 aliases:
   - 清末新政
 sources:

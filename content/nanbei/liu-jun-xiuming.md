@@ -14,6 +14,8 @@ birthAccuracy: unknown
 death: 453
 deathAccuracy: exact
 deathNote: 「劭、濬及劭四子……並梟首大航，暴尸於市」（宋书·二凶传），承元嘉三十年纪传系年。
+activePlaces:
+  - zhenjiang
 title: 始兴王，与元凶同弑父，伏诛于大航
 tags:
   - 南北朝

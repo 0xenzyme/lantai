@@ -15,6 +15,9 @@ endYearAccuracy: exact
 endYearNote: 太宁二年（324）七月壬申朔，敦遣兄含及钱凤、周抚、邓岳等水陆五万至于南岸；越城之战王师大破之，王敦愤惋而死；丙申贼烧营宵遁，丁酉帝还宫大赦，分遣诸将追其党与悉平。
 place: 武昌、建康（石头城）
 placeNow: 今湖北鄂州、江苏南京
+placeIds:
+  - wuchang
+  - nanjing
 polity:
   - jin
 people:

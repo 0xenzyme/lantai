@@ -10,6 +10,8 @@ birthAccuracy: unknown
 death: -255
 deathAccuracy: exact
 deathNote: 《史记·赵世家》赵孝成王十一年记武阳君郑安平死；据孝成王元年前265年推为前255年。原前258年只可系降赵，不能充作卒年。
+activePlaces:
+  - handan
 title: 秦将，降赵后封武阳君
 sources:
   - work: 史记

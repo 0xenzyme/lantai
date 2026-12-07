@@ -12,6 +12,7 @@ categories:
 primary: calligraphy
 birthAccuracy: unknown
 birthNote: 《新唐书》记享年八十五，但两《唐书》本传皆未系卒年，不能据此倒算。
+birthPlaceId: changsha
 deathAccuracy: unknown
 deathNote: 《旧唐书》记年八十余卒，《新唐书》记八十五。贞观十年（636）尚在任，未查到可落实的卒年。
 title: 太子率更令，工书，合撰《艺文类聚》
@@ -41,6 +42,19 @@ works:
     sources:
       - work: 旧唐书
         part: 卷189上·儒学上·欧阳询
+        kind: classic
+  - id: kaiyuan-tongbao
+    title: 开元通宝钱文
+    kind: calligraphy
+    year: 621
+    yearAccuracy: exact
+    note: 武德四年（621）初行开元通宝，钱上的四字由欧阳询拟定并书写。《旧唐书》说字兼八分、隶体，既可读作“开元通宝”，回环读又成“开通元宝”。
+    sources:
+      - work: 旧唐书
+        part: 卷48·食货上
+        kind: classic
+      - work: 资治通鉴
+        part: 卷189·唐纪五
         kind: classic
 experiences:
   - id: yiwen-leiju-bianzhuan

@@ -15,6 +15,8 @@ birthNote: 原稿既有生年。《明史》本传与诸王世表均不载朱权
 death: 1448
 deathAccuracy: exact
 deathNote: 本传明载「正统十三年薨」；诸王世表同记正统十三年薨。
+activePlaces:
+  - nanchang
 title: 宁王，带甲八万而改封南昌
 tags:
   - 明

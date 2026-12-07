@@ -8,6 +8,7 @@ polity:
   - qing
 birth: 1788
 birthAccuracy: exact
+birthPlaceId: suzhou
 death: 1858
 deathAccuracy: exact
 title: 说文通训定声作者

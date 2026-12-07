@@ -15,6 +15,9 @@ birthNote: 传无岁数，不编生年。
 death: 306
 deathAccuracy: disputed
 deathNote: 传作「永嘉初」就征司徒，为南阳王模遣梁臣扼杀于雍谷车中；通鉴卷八十六系光熙元年（306），两证异年，从编年并注。
+activePlaces:
+  - yecheng
+  - changan
 title: 河间王颙，关中之主而死于车上
 tags:
   - 晋

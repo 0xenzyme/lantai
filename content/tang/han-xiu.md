@@ -11,6 +11,7 @@ categories:
   - official
 primary: chancellor
 birthAccuracy: unknown
+birthPlaceId: changan
 death: 740
 deathAccuracy: disputed
 deathNote: 本纪系开元二十八年（740）五月乙未卒；本传作「二十七年病卒，年六十八」，两说并存，今从本纪。 — raw/唐/舊唐書/卷9.md:71

@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -301
 deathAccuracy: disputed
 deathNote: 《田敬仲完世家》记宣王十九年卒；《六国年表》前342年为宣王元年、前324年为十九年。《资治通鉴》记齐威王于前320年卒、宣王继立；次年为元年，则十九年约前301年。保留前301年为此系轴位，两说并列。
+activePlaces:
+  - linzi
 title: 齐威王子，礼遇稷下学士
 tags:
   - 齐国

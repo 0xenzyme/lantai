@@ -17,12 +17,19 @@ placeNow: 今山东青岛一带
 polity:
   - qing
 result: 强邻各据军港、画势力范围，中国之不亡几不能以一息
+causes:
+  - maguan-heyue
+consequences:
+  - wuxu-bianfa
 aliases:
   - 势力范围
   - 租借地
 sources:
   - work: 清史稿
     part: 邦交志
+    kind: classic
+  - work: 胶澳租借条约
+    note: 德军先占胶州湾；中德两国在北京签订租借条约。
     kind: classic
 ---
 

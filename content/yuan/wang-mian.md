@@ -32,6 +32,13 @@ works:
       - work: 明史
         part: 列传第一百七十三·王冕
         kind: classic
+  - id: zhu-zhai-shi-ji
+    title: 竹斋诗集
+    kind: poetry
+    sources:
+      - work: 明史
+        part: 卷九十九·艺文四
+        kind: classic
 experiences:
   - id: jiu-li-shanyin
     label: 隐九里山

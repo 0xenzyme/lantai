@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -627
 deathAccuracy: exact
 deathNote: 《春秋左传正义》鲁僖公三十三年传记先轸于八月箕之战免胄入狄师而死；《史记三家注·十二诸侯年表》将鲁僖公三十三年列为前627年。
+activePlaces:
+  - chengpu
 title: 晋中军将，城濮主谋
 tags:
   - 晋国

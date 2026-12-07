@@ -7,6 +7,7 @@ gender: male
 polity:
   - qing
 birthAccuracy: unknown
+birthPlaceId: ningbo
 death: 1683
 deathAccuracy: exact
 title: 精三礼的鄞县学者

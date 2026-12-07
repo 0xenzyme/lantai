@@ -12,6 +12,7 @@ primary: chancellor
 birth: 697
 birthAccuracy: approx
 birthNote: 旧唐书本传只记广德元年卒、时年六十七，不载生年。697按卒年与虚岁逆推，即763减67再加1，非原典明载之年。
+birthPlaceId: luoyang
 death: 763
 deathAccuracy: exact
 title: 至德初拜相，陈涛斜败绩，广德元年卒

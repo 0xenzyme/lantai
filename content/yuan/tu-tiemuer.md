@@ -13,6 +13,9 @@ birth: 1304
 birthAccuracy: exact
 death: 1332
 deathAccuracy: exact
+activePlaces:
+  - nanjing
+  - beijing
 title: 两都之战即位，倡文治
 tags:
   - 元

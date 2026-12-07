@@ -15,6 +15,14 @@ sources:
   - work: 宋史
     part: 文苑六
     kind: classic
+works:
+  - id: xu-shu-duan
+    title: 续书断
+    kind: book
+    sources:
+      - work: 宋史
+        part: 卷二百零二·艺文一
+        kind: classic
 ---
 
 朱长文字伯原，苏州吴人。年未冠时中进士乙科，却因足疾不肯试吏，遂筑室乐圃坊著书阅古。原典记“吴人化其贤”；地方长吏来访，无不先登门请他“谋政所急”。士大夫经过乐圃，若没有拜访，便“以不到乐圃为耻”；他由此“名动京师，公卿荐以自代者众”。

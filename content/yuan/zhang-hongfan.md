@@ -15,6 +15,9 @@ birthNote: 生年原典未载。本传记载卒时年四十三，卒于至元十
 death: 1280
 deathAccuracy: exact
 deathNote: 至元十七年（1280）卒。《续资治通鉴》卷一百八十五系于是年正月，《元史·张珪传》载十七年「未几，弘范卒」。
+activePlaces:
+  - xiangyang
+  - yashan
 title: 崖山海战的元军都元帅
 tags:
   - 元

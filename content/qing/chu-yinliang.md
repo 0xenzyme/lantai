@@ -8,6 +8,7 @@ polity:
   - qing
 birth: 1715
 birthAccuracy: exact
+birthPlaceId: suzhou
 death: 1790
 deathAccuracy: exact
 title: 乾隆朝经学家

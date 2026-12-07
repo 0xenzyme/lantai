@@ -15,6 +15,8 @@ birthNote: 本传未载生年。《三国志》作年六十八、赤乌十二年
 death: 249
 deathAccuracy: exact
 deathNote: 《三国志·吴书·朱治朱然吕范朱桓传》：年六十八，赤乌十二年卒。
+activePlaces:
+  - jiangling
 title: 吴左大司马，守江陵名震敌国
 tags:
   - 三国

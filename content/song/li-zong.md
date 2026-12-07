@@ -11,6 +11,7 @@ categories:
 primary: monarch
 birth: 1205
 birthAccuracy: exact
+birthPlaceId: shaoxing
 death: 1264
 deathAccuracy: exact
 title: 端平入洛，晚宋之主

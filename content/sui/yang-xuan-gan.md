@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: 613
 deathAccuracy: exact
 deathNote: 大业九年（613）六月乙巳反于黎阳，八月壬寅左翊卫大将军宇文述等破杨玄感于阌乡斩之（隋书·炀帝纪下）；本传载其兵败至葭芦戍，令弟积善斫杀，纪传互证卒于这一年。
+activePlaces:
+  - luoyang
 title: 杨素之子，起兵黎阳，隋末首义
 tags:
   - 隋末

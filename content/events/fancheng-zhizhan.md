@@ -13,6 +13,8 @@ yearAccuracy: exact
 yearNote: 三国志·蜀书·关羽传系建安二十四年「羽率眾攻曹仁於樊……秋，大霖雨，漢水汎溢，禁所督七軍皆沒。禁降羽，羽又斬將軍龐德」；通鉴卷68同年八月大霖雨。围樊起于七月、徐晃破围均在年内，battle 取 point 219。
 place: 樊城
 placeNow: 今湖北襄阳樊城区
+placeIds:
+  - xiangyang
 belligerents:
   - shu
   - wei

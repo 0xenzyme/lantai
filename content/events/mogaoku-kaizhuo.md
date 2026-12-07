@@ -11,6 +11,8 @@ yearAccuracy: exact
 yearNote: 武周圣历元年（698）《李克让重修莫高窟佛龛碑》记前秦建元二年沙门乐僔至敦煌鸣沙山造窟一龛，建元二年即 366 年。366 年敦煌名义上属前凉张天锡，碑文记年用前秦年号。
 place: 莫高窟
 placeNow: 今甘肃敦煌东南鸣沙山东麓
+placeIds:
+  - dunhuang
 polity:
   - shiliuguo
 result: 戈壁崖壁上的石窟群自此发端，丝路佛教艺术在河西落地生根

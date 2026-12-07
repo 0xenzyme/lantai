@@ -12,8 +12,11 @@ primary: general
 birth: 799
 birthAccuracy: approx
 birthNote: 生年旧说系于贞元十五年（799）
+birthPlaceId: dunhuang
 death: 872
 deathAccuracy: exact
+activePlaces:
+  - changan
 title: 归义军首任节度使，收复河西十一州
 tags:
   - 唐

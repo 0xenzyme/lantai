@@ -36,6 +36,14 @@ works:
       - work: 梁书
         part: 沈约传
         kind: classic
+  - id: sisheng-pu
+    title: 四声谱
+    kind: book
+    note: 沈约撰此书辨四声，自以为道出了前代词人未曾明说的音律之理。
+    sources:
+      - work: 梁书
+        part: 卷13·沈约传
+        kind: classic
 experiences:
   - id: shen-yue-shanrang
     label: 建康城平进言禅代

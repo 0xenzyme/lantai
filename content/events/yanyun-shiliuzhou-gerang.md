@@ -23,6 +23,8 @@ people:
 result: 中原王朝永久失去燕山—雁门防线与战马产地，华北门户洞开四百余年，直至明初北伐。
 causes:
   - shi-jingtang-jie-bing
+consequences:
+  - yongxi-beifa
 aliases:
   - 割让燕云十六州
   - 燕云十六州割让

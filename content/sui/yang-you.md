@@ -15,6 +15,8 @@ birthNote: 本传载武德二年崩时年十五，以虚岁逆推当生于大业
 death: 619
 deathAccuracy: exact
 deathNote: 卒年三书一致作武德二年（619）；月份有异，《隋书》本传作夏五月，《旧唐书》记五月己卯，《资治通鉴》卷187系于八月丁酉
+activePlaces:
+  - changan
 title: 隋末皇帝，禅唐封酅国公
 tags:
   - 隋

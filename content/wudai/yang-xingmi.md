@@ -15,6 +15,8 @@ birthAccuracy: approx
 birthNote: 《新五代史》卷61记唐天祐二年（905）十一月卒，年五十四，按虚岁约推为 852 年。
 death: 905
 deathAccuracy: exact
+activePlaces:
+  - yangzhou
 title: 吴太祖杨行密，起于淮右据淮南
 tags:
   - 十国

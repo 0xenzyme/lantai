@@ -11,6 +11,7 @@ categories:
 primary: monarch
 birth: 761
 birthAccuracy: exact
+birthPlaceId: changan
 death: 806
 deathAccuracy: exact
 title: 永贞革新，风喑内禅

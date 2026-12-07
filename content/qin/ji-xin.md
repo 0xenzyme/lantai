@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -204
 deathAccuracy: approx
 deathNote: 史记项羽本纪系纪信诳楚、项王烧杀于汉之三年荥阳被围时；汉书高帝纪、资治通鉴卷十均系于三年五月。汉初以十月为岁首，汉三年当公元前 204 年。此为事件系年，非寿数记录，故标 approx。
+activePlaces:
+  - xingyang
 title: 汉将，荥阳代王诳楚
 aliases:
   - 纪信

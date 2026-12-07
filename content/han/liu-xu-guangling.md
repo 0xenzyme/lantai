@@ -14,6 +14,8 @@ birthAccuracy: unknown
 death: -54
 deathAccuracy: exact
 deathNote: 五凤四年（前54）春正月坐祝诅事发，宣帝遣廷尉、大鸿胪即讯，置酒显阳殿自歌，即以绶自绞死。宣帝纪系四年春正月，通鉴系五凤四年春，诸侯王表亦记五凤四年坐祝诅上自杀。赐谥厉王，立六十四年而诛，国除。
+activePlaces:
+  - yangzhou
 title: 广陵厉王，祝诅事发自绞
 tags:
   - 祝诅

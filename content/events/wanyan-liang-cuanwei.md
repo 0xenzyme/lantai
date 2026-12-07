@@ -10,6 +10,8 @@ importance: 2
 year: 1149
 yearAccuracy: exact
 yearNote: 金史熙宗本纪系皇统九年（1149）十二月丁巳，亮弑熙宗于寝殿，即皇帝位，改元天德；月日依中国纪年，公历已入 1150 年。
+placeIds:
+  - huining
 polity:
   - jin-chao
 people:

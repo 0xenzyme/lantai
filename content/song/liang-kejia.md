@@ -13,9 +13,13 @@ primary: chancellor
 birth: 1128
 birthAccuracy: approx
 birthNote: 本传止书卒时「年六十」，淳熙十四年当1187年，以虚岁六十逆推当生于1128年前后，非原典明载生年。
+birthPlaceId: quanzhou
 death: 1187
 deathAccuracy: exact
 deathNote: 本传明载淳熙十四年六月薨，手书遗奏，赠少师，谥文靖。
+activePlaces:
+  - nanjing
+  - fuzhou
 title: 福建首位状元宰相
 tags:
   - 宋
@@ -39,6 +43,14 @@ sources:
   - work: 宋史
     part: 卷三十四·本纪第三十四·孝宗二
     kind: classic
+works:
+  - id: chang-le-zhi
+    title: 长乐志
+    kind: book
+    sources:
+      - work: 宋史
+        part: 卷二百零四·艺文三
+        kind: classic
 experiences:
   - id: liang-kejia-zhuangyuan
     label: 绍兴三十年廷试第一授平江签判

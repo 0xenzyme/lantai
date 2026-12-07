@@ -10,6 +10,7 @@ categories:
   - consort
   - regent
 birthAccuracy: unknown
+birthPlaceId: xingyang
 death: 126
 deathAccuracy: exact
 deathNote: 传文「明年，太后崩」；顺帝纪永建元年春正月「辛未，皇太后阎氏崩」直书，即公元126年。

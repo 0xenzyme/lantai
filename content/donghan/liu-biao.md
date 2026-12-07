@@ -17,6 +17,8 @@ birthNote: 三国志、后汉书两处本传均不载表的生年与寿数，原
 death: 208
 deathAccuracy: exact
 deathNote: 后汉书本传作「十三年，曹操自将征表，未至。八月，表疽发背卒」，三国志本传作「建安十三年，太祖征表，未至，表病死」，资治通鉴卷65系曹操南击刘表于建安十三年秋七月，三书一致，故208作exact。
+activePlaces:
+  - xiangyang
 title: 荆州牧，坐保江汉，死后荆州三分
 tags:
   - 东汉

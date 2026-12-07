@@ -19,6 +19,8 @@ people:
   - li-yuanhao
 result: 葛怀敏战死，元昊大掠渭州。
 parent: qingli-songxia-zhanzheng
+consequences:
+  - qingli-heyi
 aliases:
   - 定川砦之战
 sources:

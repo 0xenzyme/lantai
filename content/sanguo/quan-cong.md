@@ -10,6 +10,7 @@ categories:
   - general
 primary: general
 birthAccuracy: unknown
+birthPlaceId: hangzhou
 death: 249
 deathAccuracy: approx
 deathNote: 本传于赤乌九年拜右大司马、左军师之后接写「十二年卒」，当249。吴主传作赤乌十年春正月右大司马全琮卒，当247。年次两读并存，正文从本传十二年，标approx。

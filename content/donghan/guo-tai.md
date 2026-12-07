@@ -15,6 +15,9 @@ birthNote: 原典未载生年。本传但言卒时「時年四十二」，自卒
 death: 169
 deathAccuracy: exact
 deathNote: 本传系卒于建宁元年（168）陈蕃窦武被害之「明年春」，李贤注引谢承《书》作「泰以建寧二年正月卒」，即公元 169 年。
+activePlaces:
+  - xingyang
+  - luoyang
 title: 太学生之首，人伦之鉴，不仕
 tags:
   - 东汉

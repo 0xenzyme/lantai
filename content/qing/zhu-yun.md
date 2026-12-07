@@ -7,6 +7,7 @@ gender: male
 polity:
   - qing
 birthAccuracy: unknown
+birthPlaceId: beijing
 deathAccuracy: unknown
 title: 首请开四库馆的学政
 sources:

@@ -16,6 +16,8 @@ birthNote: 太元九年（384）卒，年五十七，虚岁上推生年。
 death: 384
 deathAccuracy: exact
 deathNote: 传卒句无年号，通鉴卷一百五系太元九年（384）二月辛巳卒。
+activePlaces:
+  - xiangyang
 title: 桓温之弟，让权谢安而守西藩
 tags:
   - 晋

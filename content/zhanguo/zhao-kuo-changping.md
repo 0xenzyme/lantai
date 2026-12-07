@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -260
 deathAccuracy: exact
 deathNote: 《史記·白起王翦列傳》秦昭王四十七年長平之役記秦軍射殺趙括；《資治通鑑·卷005》赧王五十五年明標前260年，當年亦記趙括被射殺，故卒年為前260年。
+activePlaces:
+  - changping
 title: 长平代廉颇为将，突围时被射杀
 tags:
   - 赵国

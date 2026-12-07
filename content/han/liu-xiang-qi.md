@@ -14,6 +14,8 @@ birthAccuracy: unknown
 death: -179
 deathAccuracy: exact
 deathNote: 《史记》齐悼惠王世家系哀王之卒于文帝元年：「孝文帝元年……是歲，齊哀王卒，太子則立」；《汉书》高五王传同：「文帝元年……是歲，齊哀王薨，子文王則嗣」；《资治通鉴》卷13系「齊哀王襄薨」于文帝前元年。三书一致，deathAccuracy 为 exact。原典不载生年，birthAccuracy 为 unknown，不从袭爵年逆推寿数。
+activePlaces:
+  - linzi
 title: 齐哀王，起兵西诛诸吕
 tags:
   - 齐国

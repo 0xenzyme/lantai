@@ -29,6 +29,15 @@ sources:
   - work: 汉书
     part: 卷072·王贡两龚鲍传
     kind: classic
+works:
+  - id: sheng-yong-zou
+    title: 请省宫廷用度奏
+    kind: prose
+    note: 年成不好，贡禹向元帝陈说民困。元帝随后下令减少食谷的马匹，把宜春下苑的一部分交给贫民。
+    sources:
+      - work: 汉书
+        part: 卷72·贡禹传
+        kind: classic
 experiences:
   - id: mian-guan-qu-guan
     label: 为河南令，免冠谢而弃官

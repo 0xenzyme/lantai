@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: 223
 deathAccuracy: exact
 deathNote: 本传黄初四年朝京都疾薨于邸，谥威，无月日；通鉴卷70载黄初四年癸卯六月甲戌任城威王彰卒，年系取公元二二三年。
+activePlaces:
+  - changan
 title: 黄须儿，北定代郡乌丸
 tags:
   - 三国

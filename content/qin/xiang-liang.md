@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -208
 deathAccuracy: exact
 deathNote: 《汉书·高帝纪》系于秦二世二年九月，《资治通鉴》卷八以二世二年（前二〇八年）统之；二世二年即前 208 年，非由寿数推算。
+activePlaces:
+  - suzhou
 title: 楚将，立楚怀王，定陶战死
 tags:
   - 秦末

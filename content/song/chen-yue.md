@@ -45,6 +45,15 @@ sources:
   - work: 续资治通鉴
     part: 卷031
     kind: classic
+works:
+  - id: ce-fu-yuan-gui
+    title: 册府元龟
+    kind: book
+    note: 陈越参与编修，与陈从易、刘筠同以勤职见称。
+    sources:
+      - work: 宋史
+        part: 卷四百四十一·陈越传
+        kind: classic
 experiences:
   - id: xianliang-zhiju
     label: 贤良制举入第四等，解褐将作监丞

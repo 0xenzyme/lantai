@@ -15,6 +15,8 @@ birthAccuracy: approx
 birthNote: 生年不见本纪，1310 为通行推定约数。
 death: 1363
 deathAccuracy: exact
+activePlaces:
+  - kaifeng
 title: 红巾军首领
 tags:
   - 元

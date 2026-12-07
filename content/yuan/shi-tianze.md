@@ -16,6 +16,8 @@ birthNote: 本传不载生年；至元十二年薨年七十四逆推。
 death: 1275
 deathAccuracy: exact
 deathNote: 至元十二年二月七日薨，年七十四。
+activePlaces:
+  - xiangyang
 title: 汉人世侯之首
 tags:
   - 元

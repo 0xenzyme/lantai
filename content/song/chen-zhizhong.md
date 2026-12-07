@@ -13,6 +13,7 @@ primary: chancellor
 birth: 990
 birthAccuracy: exact
 birthNote: 据《宋史·陈执中传》嘉祐四年卒「年七十」逆推，生于淳化元年。
+birthPlaceId: nanchang
 death: 1059
 deathAccuracy: exact
 deathNote: 《宋史·仁宗本纪四》嘉祐四年（1059）八月癸未：「司徒致仕岐国公陈执中薨。」

@@ -14,6 +14,8 @@ birthAccuracy: approx
 birthNote: 咸和四年（329）卒，年四十二，虚岁上推生年。
 death: 329
 deathAccuracy: exact
+activePlaces:
+  - wuchang
 title: 平王敦、苏峻之乱的江州刺史
 tags:
   - 晋

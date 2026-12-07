@@ -13,9 +13,12 @@ primary: chancellor
 birth: 109
 birthAccuracy: disputed
 birthNote: 传光和六年卒、年七十五，上推生年为109；碑作光和七年五月薨，则前推为110，附两说。
+birthPlaceId: shangqiu
 death: 183
 deathAccuracy: disputed
 deathNote: 两说并存：传「玄以光和六年卒，时年七十五」（光和六年当183）；桥公庙碑「七年五月甲寅，以太中大夫薨于京师」（光和七年五月当184）。蔡邕西鼎铭载光和元年桥玄自言犬马齿七十，故卒年以光和六年为近。
+activePlaces:
+  - luoyang
 title: 刚急名公，光和太尉，不赎劫子
 tags:
   - 东汉

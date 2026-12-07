@@ -15,6 +15,8 @@ birth: 856
 birthAccuracy: exact
 death: 908
 deathAccuracy: exact
+activePlaces:
+  - taiyuan
 title: 河东节度使，沙陀鸦儿军，晋王，后唐太祖
 tags:
   - 唐

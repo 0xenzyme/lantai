@@ -14,6 +14,8 @@ birthAccuracy: unknown
 death: 1676
 deathAccuracy: exact
 deathNote: 康熙十五年十月卒。子之信已叛。
+activePlaces:
+  - guangzhou
 title: 平南亲王
 tags:
   - 清

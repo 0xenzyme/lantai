@@ -19,6 +19,8 @@ people:
   - dong-zhongshu
   - gongsun-hong
 result: 儒学官学地位确立，汉家制度转向儒术
+consequences:
+  - taixue-yu-boshi-dizi
 aliases:
   - 独尊儒术
   - 尊儒更化

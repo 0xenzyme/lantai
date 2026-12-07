@@ -18,6 +18,8 @@ birthNote: 晋书文帝纪只记咸熙二年崩、时年五十五，不载生年
 death: 265
 deathAccuracy: exact
 deathNote: 晋书文帝纪记咸熙二年秋八月辛卯崩于露寝。武帝纪系于泰始元年八月辛卯，同年冬十二月旁注265年。
+activePlaces:
+  - luoyang
 title: 晋王，弑高贵乡公，灭蜀
 tags:
   - 三国

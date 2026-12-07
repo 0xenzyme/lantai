@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -238
 deathAccuracy: exact
 deathNote: 《史记·秦始皇本纪》系于始皇九年（前238）：长信侯毐作乱而觉，矫玺发卒攻蕲年宫，王令昌平君、昌文君发卒攻毐，尽得毐等，车裂以徇，灭其宗；《资治通鉴》卷六系秋九月夷三族。《吕不韦列传》太史公曰另记「毐败亡走，追斩之好畤」，死法与系月有异，年份同为前238。
+activePlaces:
+  - xianyang
 title: 长信侯，矫玺攻蕲年宫
 tags:
   - 秦

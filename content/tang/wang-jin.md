@@ -10,6 +10,9 @@ birthAccuracy: unknown
 death: 781
 deathAccuracy: exact
 deathNote: 建中二年（781）十二月卒，年八十二。 — raw/唐/舊唐書/卷118.md:55
+activePlaces:
+  - taiyuan
+  - luoyang
 title: 代宗宰相，王维之弟
 sources:
   - work: 新唐书

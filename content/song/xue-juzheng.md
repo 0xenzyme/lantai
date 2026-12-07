@@ -13,6 +13,7 @@ primary: chancellor
 birth: 912
 birthAccuracy: approx
 birthNote: 宋史本传不载生年，仅载太平兴国六年六月卒，年七十；912为据享年七十逆推之年，故由exact降为approx。
+birthPlaceId: kaifeng
 death: 981
 deathAccuracy: exact
 deathNote: 太平兴国六年六月卒，年七十；赠太尉、中书令，谥文惠。

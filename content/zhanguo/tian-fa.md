@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -265
 deathAccuracy: exact
 deathNote: 《史記·田敬仲完世家》记襄王十九年卒；《資治通鑑》卷005直系赧王五十年即前265年。
+activePlaces:
+  - linzi
 title: 齐襄王，莒中复国之君
 tags:
   - 齐国

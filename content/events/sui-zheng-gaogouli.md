@@ -27,6 +27,8 @@ commanders:
   - id: lai-hu-er
     side: sui
 result: 三征皆无功，萨水败后丧师，民变四起，隋由此入亡途
+consequences:
+  - yang-xuangan-zhiluan
 aliases:
   - 三征高句丽
   - 辽东之役

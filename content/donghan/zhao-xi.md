@@ -16,6 +16,8 @@ birthAccuracy: approx
 birthNote: 建初五年薨，时年八十四，上推生年为公元前四年。
 death: 80
 deathAccuracy: exact
+activePlaces:
+  - kunyang
 title: 昆阳战将，正身立朝，再典丧礼
 tags:
   - 东汉

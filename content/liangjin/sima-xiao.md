@@ -9,6 +9,8 @@ polity:
 birthAccuracy: unknown
 death: 306
 deathAccuracy: exact
+activePlaces:
+  - xingyang
 title: 西晋范阳王，迎天子还都
 sources:
   - work: 晋书

@@ -11,6 +11,7 @@ categories:
 primary: neo-confucian
 birth: 1152
 birthAccuracy: exact
+birthPlaceId: fuzhou
 death: 1221
 deathAccuracy: exact
 title: 朱熹之婿与理学正统衣钵传人勉斋先生

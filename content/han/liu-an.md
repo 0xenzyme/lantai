@@ -42,6 +42,14 @@ works:
       - work: 汉书
         part: 卷044·淮南衡山济北王传
         kind: classic
+  - id: lisao-zhuan
+    title: 离骚传
+    kind: book
+    note: 淮南王刘安入朝后奉诏作传，早晨受命，到早食时便进呈。
+    sources:
+      - work: 汉书
+        part: 卷44·淮南衡山济北王传
+        kind: classic
 experiences:
   - id: feng-huainan
     label: 孝文十六年立为淮南王

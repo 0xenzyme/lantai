@@ -15,6 +15,8 @@ endYear: 219
 endYearAccuracy: exact
 place: 汉中
 placeNow: 今陕西汉中一带
+placeIds:
+  - hanzhong
 belligerents:
   - shu
   - wei

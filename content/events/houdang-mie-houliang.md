@@ -24,6 +24,8 @@ commanders:
 people:
   - zhu-zhen
 result: 闰四月李嗣源袭取郓州楔入梁腹地；十月唐军自郓州兼程直趋大梁，中都破王彦章，戊寅夜梁末帝朱友贞自尽，己卯李嗣源先入汴，后梁亡；李存勖旋定都洛阳。
+causes:
+  - weibo-zhibian
 aliases:
   - 汴州之战
   - 同光灭梁

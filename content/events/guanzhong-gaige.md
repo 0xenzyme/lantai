@@ -19,6 +19,8 @@ polity:
 people:
   - guan-zhong
   - jiang-xiaobai
+causes:
+  - qihuangong-jiwei
 aliases:
   - 作内政而寄军令
   - 相地而衰征

@@ -11,6 +11,7 @@ categories:
   - literature
 primary: literature
 birthAccuracy: unknown
+birthPlaceId: changan
 death: 923
 deathAccuracy: exact
 deathNote: 《十国春秋》卷95明记后梁龙德三年（923）卒于南安龙兴寺；旧稿901年是昭宗与韩偓议政之年，不是卒年。

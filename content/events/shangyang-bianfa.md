@@ -21,6 +21,8 @@ people:
   - ying-quliang
 causes:
   - likui-bianfa
+consequences:
+  - qin-qian-du-xianyang
 aliases:
   - 商鞅两次变法
   - 徙木立信

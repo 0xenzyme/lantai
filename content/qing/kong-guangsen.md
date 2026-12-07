@@ -8,6 +8,7 @@ polity:
   - qing
 birth: 1752
 birthAccuracy: exact
+birthPlaceId: qufu
 death: 1786
 deathAccuracy: exact
 title: 春秋公羊通义作者

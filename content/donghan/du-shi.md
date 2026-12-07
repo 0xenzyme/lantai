@@ -14,6 +14,9 @@ birthAccuracy: unknown
 death: 38
 deathAccuracy: exact
 deathNote: 本传明载「十四年，坐遣客為弟報仇，被徵，會病卒」，建武十四年即公元38年；生年原典不载，故留空。
+activePlaces:
+  - luoyang
+  - xingyang
 title: 南阳太守，造水排铸农器
 tags:
   - 东汉

@@ -16,6 +16,8 @@ people:
   - li-chun
   - pei-du
 result: 淮西平定、河朔诸镇归顺，宪宗朝削藩达到顶点
+causes:
+  - yuanhe-huaixi
 aliases:
   - tang-yuanhe
 sources:

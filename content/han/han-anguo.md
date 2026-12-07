@@ -15,6 +15,8 @@ birthNote: 生年不详
 death: -127
 deathAccuracy: exact
 deathNote: 《史记·韩长孺列传》：「安国以元朔二年中卒。」元朔二年即前 127 年。
+activePlaces:
+  - shangqiu
 title: 梁国重臣，武帝朝御史大夫，马邑之谋护军
 tags:
   - 西汉

@@ -21,6 +21,22 @@ sources:
   - work: 元史
     part: 许谦传
     kind: classic
+works:
+  - id: zhi-hu-ji-wei
+    title: 治忽几微
+    kind: book
+    note: 按年与国编排史事，记至宋元祐元年司马光卒。
+    sources:
+      - work: 元史
+        part: 卷一百八十九·许谦传
+        kind: classic
+  - id: zi-xing-bian
+    title: 自省编
+    kind: book
+    sources:
+      - work: 元史
+        part: 卷一百八十九·许谦传
+        kind: classic
 experiences:
   - id: xu-qian-xue
     label: 从金履祥学

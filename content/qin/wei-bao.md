@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -204
 deathAccuracy: approx
 deathNote: 魏豹彭越列传：汉王遣韩信击虏豹于河东，传诣荥阳；楚围荥阳急，周苛遂杀魏豹。虏豹见高祖本纪汉三年段。《史记》卷008、卷090 不著月分；《资治通鉴》卷010 系于高帝三年五月，与汉三年合。作前 204 年，故不标 exact。此年是被杀之年，非寿数。
+activePlaces:
+  - xuzhou
 title: 西魏王，畔汉见杀
 aliases:
   - 魏王豹

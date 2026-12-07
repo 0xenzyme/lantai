@@ -12,9 +12,12 @@ primary: chancellor
 birth: 1019
 birthAccuracy: approx
 birthNote: 本传仅载元丰八年五月卒于位，年六十七；原典不载生年，生年据卒年与享年逆推（1085－67＋1＝1019），故由exact降为approx。
+birthPlaceId: chengdu
 death: 1085
 deathAccuracy: exact
 deathNote: 本传载元丰八年五月卒于位；哲宗纪系五月庚戌王珪薨，宰辅表同。
+activePlaces:
+  - kaifeng
 title: 「三旨相公」，元丰末受顾命
 tags:
   - 宋

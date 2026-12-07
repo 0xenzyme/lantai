@@ -15,6 +15,9 @@ birthNote: 原稿旧录961年，按原稿所记康定元年卒、年八十以虚
 death: 1040
 deathAccuracy: approx
 deathNote: 原稿记康定元年（1040）卒、年八十；《宋史》卷298本传记其官至礼部侍郎致仕后卒，未载卒年或享年。《续资治通鉴》卷036、037、039、040记其任职与奏议，未载生卒纪年。故保留原年并降为 approx，不作原典明载的卒年。
+activePlaces:
+  - shaoxing
+  - ningbo
 title: 造指南车、记里鼓的巧思大夫
 tags:
   - 宋
@@ -22,6 +25,31 @@ sources:
   - work: 宋史
     part: 燕肃传
     kind: classic
+works:
+  - id: lian-hua-lou-fa
+    title: 莲花漏法
+    kind: book
+    note: 燕肃进呈计时漏法，后在任所刻石记其法。
+    sources:
+      - work: 宋史
+        part: 卷二百九十八·燕肃传
+        kind: classic
+  - id: hai-chao-lun
+    title: 海潮论
+    kind: prose
+    note: 燕肃在明州论述海潮，共二篇。
+    sources:
+      - work: 宋史
+        part: 卷二百九十八·燕肃传
+        kind: classic
+  - id: hai-chao-tu
+    title: 海潮图
+    kind: other
+    note: 燕肃在明州所绘，与其《海潮论》并见本传。
+    sources:
+      - work: 宋史
+        part: 卷二百九十八·燕肃传
+        kind: classic
 ---
 
 燕肃字穆之，青州益都人。父亲燕峻慷慨任侠，杨光远反叛时率部迎接符彦卿，后来定居曹州。燕肃幼年丧父、家贫，仍外出游学；中进士后，补凤翔府观察推官。寇准任知府时荐举他，改授秘书省著作佐郎、知临邛县。

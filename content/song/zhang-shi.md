@@ -13,6 +13,9 @@ birth: 1133
 birthAccuracy: exact
 death: 1180
 deathAccuracy: exact
+activePlaces:
+  - changsha
+  - jiangling
 title: 张浚之子湖湘学派旗帜东南三贤之南轩
 tags:
   - 宋

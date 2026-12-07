@@ -22,6 +22,21 @@ sources:
   - work: 清史稿
     part: 卷484·文苑传·吴伟业
     kind: classic
+works:
+  - id: meicun-ji
+    title: 梅村集
+    kind: book
+    sources:
+      - work: 清史稿
+        part: 卷148·艺文四
+        kind: classic
+  - id: suikou-jilue
+    title: 绥寇纪略
+    kind: book
+    sources:
+      - work: 明史
+        part: 卷97·艺文二
+        kind: classic
 ---
 
 吴伟业，字骏公，太仓人。明崇祯四年进士，初授编修，继充东宫讲读官，再迁左庶子；东宫讲读是他早年仕历中的一环。弘光时授少詹事，随后请假归里。顺治九年，经两江总督马国柱推荐，朝廷诏他至京。侍郎孙承泽、大学士冯铨相继论荐，吴伟业由此授秘书院侍讲，并受命参与纂修太祖、太宗《圣训》。

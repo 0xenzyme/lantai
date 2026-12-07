@@ -15,6 +15,8 @@ birth: -45
 birthAccuracy: exact
 death: 23
 deathAccuracy: exact
+activePlaces:
+  - changan
 title: 新朝皇帝，篡汉而改制，败于绿林赤眉
 tags:
   - 新莽

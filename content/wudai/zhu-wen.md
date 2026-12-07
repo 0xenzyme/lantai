@@ -15,6 +15,9 @@ birth: 852
 birthAccuracy: exact
 death: 912
 deathAccuracy: exact
+activePlaces:
+  - kaifeng
+  - fengxiang
 title: 后梁太祖，宣武节度使，代唐建梁，朱全忠
 tags:
   - 唐

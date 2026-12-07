@@ -38,6 +38,15 @@ sources:
   - work: 宋书
     part: 卷16·礼志三
     kind: classic
+works:
+  - id: shanmian-wubo-niu
+    title: 扇面乌驳牸牛
+    kind: painting
+    note: 桓温请王献之在扇上题字。一次落笔失误，他顺势把墨迹画成一头花色母牛。
+    sources:
+      - work: 晋书
+        part: 卷80·王羲之传附献之
+        kind: classic
 experiences:
   - id: xueshu
     label: 七八岁从父学书

@@ -32,6 +32,15 @@ sources:
   - work: 汉书
     part: 卷009·元帝纪
     kind: classic
+works:
+  - id: jie-feipi-shu
+    title: 戒妃匹疏
+    kind: prose
+    note: 成帝即位，匡衡上疏，既劝他慎择妃匹，也以经学和礼仪相勉。《汉书》录有疏文。
+    sources:
+      - work: 汉书
+        part: 卷81·匡衡传
+        kind: classic
 experiences:
   - id: jiupin-haoxue
     label: 家贫庸作供资用，诸儒称「匡说诗，解人颐」

@@ -11,6 +11,7 @@ categories:
 primary: chancellor
 birth: 944
 birthAccuracy: exact
+birthPlaceId: luoyang
 death: 1011
 deathAccuracy: exact
 title: 北宋寒门状元宰相，三入中书雅量容人

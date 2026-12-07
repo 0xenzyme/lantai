@@ -14,6 +14,8 @@ birth: 295
 birthAccuracy: exact
 death: 349
 deathAccuracy: exact
+activePlaces:
+  - yecheng
 title: 后赵之主，暴虐甲于十六国
 tags:
   - 十六国

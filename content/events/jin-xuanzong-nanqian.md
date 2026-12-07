@@ -17,6 +17,7 @@ polity:
 result: 金宣宗弃中都迁汴，河北尽失，金之存亡系于河南一隅
 causes:
   - mengjin-zhanzheng
+  - yehuling-zhizhan
 consequences:
   - zhongdu-zhiyi
 sources:

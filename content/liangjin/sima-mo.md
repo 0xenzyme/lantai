@@ -9,6 +9,8 @@ polity:
 birthAccuracy: unknown
 death: 311
 deathAccuracy: exact
+activePlaces:
+  - yecheng
 title: 西晋南阳王，镇关中败死
 sources:
   - work: 晋书

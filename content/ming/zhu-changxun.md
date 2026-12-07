@@ -14,6 +14,8 @@ birthNote: 诸王传与诸王世表皆不著生年，生年留空。
 death: 1641
 deathAccuracy: exact
 deathNote: 诸王世表载「崇祯十四年正月，闯贼陷洛阳，遇害」，系年明确；本传记翌日被执遇害，同在崇祯十四年正月。
+activePlaces:
+  - luoyang
 title: 神宗庶三子，福恭王
 tags:
   - 明
