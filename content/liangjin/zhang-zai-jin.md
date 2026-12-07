@@ -18,6 +18,54 @@ sources:
   - work: 晋书
     part: 卷003·帝纪第三·武帝纪
     kind: classic
+experiences:
+  - id: jian-ge
+    label: 至蜀省父，道经剑阁作《剑阁铭》
+    year: 280
+    yearAccuracy: approx
+    yearNote: 本传作「太康初」；太康元年当公元280年，初年约当280—281年，非确年。
+    note: 至蜀省父道经剑阁，以蜀人恃险好乱著铭作诫，谓「兴实由德，险亦难恃」；益州刺史张敏表上其文，武帝遣使镌之于剑阁山。
+    sources:
+      - work: 晋书
+        part: 卷055·列传第二十五·张载
+        kind: classic
+  - id: meng-si
+    label: 作《蒙汜赋》，傅玄以车迎之
+    yearAccuracy: unknown
+    note: 司隶校尉傅玄见而嗟叹，以车迎之，言谈尽日，为之延誉，载遂知名。
+    sources:
+      - work: 晋书
+        part: 卷055·列传第二十五·张载
+        kind: classic
+  - id: li-guan
+    label: 起家佐著作郎，历肥乡令、太子中舍人、弘农太守
+    yearAccuracy: unknown
+    note: 起家佐著作郎，出补肥乡令，复为著作郎，转太子中舍人，迁乐安相、弘农太守。
+    sources:
+      - work: 晋书
+        part: 卷055·列传第二十五·张载
+        kind: classic
+  - id: changsha
+    label: 长沙王乂请为记室督
+    year: 302
+    yearAccuracy: approx
+    yearNote: 本传未系年；乂于永宁二年十二月（302年末）杀齐王冏执政、为太尉都督中外诸军事（《惠帝纪》），请载当在其执政期间，取为约年。
+    note: 长沙王乂请载为记室督；后拜中书侍郎，复领著作。
+    sources:
+      - work: 晋书
+        part: 卷055·列传第二十五·张载
+        kind: classic
+      - work: 晋书
+        part: 卷004·惠帝纪·太安元年
+        kind: classic
+  - id: gao-gui
+    label: 见世方乱，称疾笃告归，卒于家
+    yearAccuracy: unknown
+    note: 见世方乱，无复进仕意，遂称疾笃告归，卒于家。
+    sources:
+      - work: 晋书
+        part: 卷055·列传第二十五·张载
+        kind: classic
 ---
 
 张载字孟阳，安平人，父亲张收任蜀郡太守。张载性情闲雅，博学而能作文。太康初年，他到蜀地探望父亲，途经剑阁，见蜀地凭险易生动乱，便写《剑阁铭》以作告诫。文中先写剑阁的险峻与交通位置，再以秦、齐、蜀汉的兴亡说明地势不足恃，结论落在“兴实由德，险亦难恃”。益州刺史张敏读后认为出色，表奏朝廷，武帝命人把铭文刻在剑阁山上。

@@ -15,6 +15,83 @@ sources:
   - work: 晋书
     part: 卷092·文苑·袁宏
     kind: classic
+  - work: 资治通鉴
+    part: 卷099·晋纪二十一
+    kind: classic
+  - work: 资治通鉴
+    part: 卷100·晋纪二十二
+    kind: classic
+  - work: 资治通鉴
+    part: 卷103·晋纪二十五
+    kind: classic
+experiences:
+  - id: niu-zhu
+    label: 牛渚秋夜咏史，谢尚迎升舟与谈
+    yearAccuracy: unknown
+    note: 谢尚镇牛渚，秋夜乘月微服泛江，闻宏舫中讽咏，迎升舟与之谭论，申旦不寐；自此名誉日茂。
+    sources:
+      - work: 晋书
+        part: 卷092·文苑·袁宏
+        kind: classic
+  - id: can-jun
+    label: 谢尚引参其军事
+    year: 352
+    yearAccuracy: approx
+    yearNote: 本传记「尚为安西将军、豫州刺史，引宏参其军事」；尚永和八年（352）为安西将军督统进屯寿春（《通鉴》卷099），取为约年。
+    note: 谢尚为安西将军、豫州刺史，引袁宏参其军事。
+    sources:
+      - work: 晋书
+        part: 卷092·文苑·袁宏
+        kind: classic
+      - work: 资治通鉴
+        part: 卷099·晋纪二十一
+        kind: classic
+  - id: bei-zheng
+    label: 从桓温北征，登平乘楼答神州陆沉之叹
+    year: 356
+    yearAccuracy: exact
+    yearNote: 《资治通鉴》卷100系桓温自江陵北伐于永和十二年（356）。
+    note: 温与僚属登平乘楼望中原，叹「遂使神州陆沉，百年丘墟」；记室袁宏对曰「运有兴废，岂必诸人之过」。
+    sources:
+      - work: 资治通鉴
+        part: 卷100·晋纪二十二
+        kind: classic
+  - id: ji-shi
+    label: 累迁大司马记室，专综书记
+    year: 363
+    yearAccuracy: approx
+    yearNote: 本传记「累迁大司马桓温府记室」；桓温兴宁元年五月（363）加大司马（《通鉴》卷101），宏任记室当在其后。
+    note: 桓温重其文笔，使专综书记；作《东征赋》列过江名德，答温问以「风鉴散朗」句称桓彝节义，又以「功以济时」句解陶侃子之逼。
+    sources:
+      - work: 晋书
+        part: 卷092·文苑·袁宏
+        kind: classic
+      - work: 资治通鉴
+        part: 卷101·晋纪二十三
+        kind: classic
+  - id: jiu-xi
+    label: 桓温讽求九锡，宏具草而事缓
+    year: 373
+    yearAccuracy: exact
+    yearNote: 《资治通鉴》卷103系桓温疾笃讽朝廷求九锡于宁康元年（373）七月温薨之前。
+    note: 温疾笃讽求九锡，谢安、王坦之故缓其事，使袁宏具草；宏示王彪之，彪之叹其文辞之美，历旬不就。
+    sources:
+      - work: 资治通鉴
+        part: 卷103·晋纪二十五
+        kind: classic
+  - id: dong-yang
+    label: 自吏部郎出为东阳郡，谢安冶亭赠扇
+    year: 375
+    yearAccuracy: approx
+    yearNote: 本传记谢安为扬州刺史时宏出为东阳郡；安宁康三年（375）领扬州刺史（《通鉴》卷103），宏太元初（376）卒于东阳，出守当在两者之间，取为约年。
+    note: 安欲以卒迫试之，临别执手取扇赠行曰「聊以赠行」，宏应声答「辄当奉扬仁风，慰彼黎庶」，时人叹其率而能要。
+    sources:
+      - work: 晋书
+        part: 卷092·文苑·袁宏
+        kind: classic
+      - work: 资治通鉴
+        part: 卷103·晋纪二十五
+        kind: classic
 ---
 
 袁宏字彦伯，是侍中袁猷之孙，父亲袁勖曾任临汝令。袁宏少年丧父、家贫，靠运送租米为生，却有出众文才。谢尚镇守牛渚时，秋夜乘月微服泛江，恰听见袁宏在船中朗诵咏史诗，因声音清朗、辞藻出色而驻船倾听。得知是“袁临汝郎”后，谢尚邀他登船畅谈，直到天明仍未入睡；此后袁宏名声日渐增长，谢尚也引他参与军府事务。

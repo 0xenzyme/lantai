@@ -15,6 +15,41 @@ sources:
   - work: 晋书
     part: 卷055·张载传附弟协
     kind: classic
+experiences:
+  - id: guan-li
+    label: 辟公府掾，历秘书郎、华阴令、中书侍郎
+    yearAccuracy: unknown
+    note: 少有俊才，与兄载齐名；辟公府掾，转秘书郎，补华阴令、征北大将军从事中郎，迁中书侍郎。
+    sources:
+      - work: 晋书
+        part: 卷055·张载传附弟协
+        kind: classic
+  - id: he-jian
+    label: 转河间内史，清简寡欲
+    yearAccuracy: unknown
+    note: 转河间内史，在郡清简寡欲。
+    sources:
+      - work: 晋书
+        part: 卷055·张载传附弟协
+        kind: classic
+  - id: qi-ming
+    label: 屏居草泽，拟作《七命》
+    yearAccuracy: unknown
+    note: 天下已乱、所在寇盗，协弃绝人事，屏居草泽，以属咏自娱；拟诸文士作《七命》，设冲漠公子与徇华大夫问答，世以为工。
+    sources:
+      - work: 晋书
+        part: 卷055·张载传附弟协
+        kind: classic
+  - id: yong-jia
+    label: 永嘉初复征黄门侍郎，托疾不就
+    year: 307
+    yearAccuracy: approx
+    yearNote: 本传作「永嘉初」；永嘉元年当公元307年，初年约当307—309年。
+    note: 永嘉初复征为黄门侍郎，托疾不就，终于家。
+    sources:
+      - work: 晋书
+        part: 卷055·张载传附弟协
+        kind: classic
 ---
 
 张协字景阳，是安平人张载的弟弟，少年时便有俊才，与兄长齐名。起初被公府征辟为掾，后转秘书郎，曾任华阴令、征北大将军从事中郎，又迁中书侍郎。其后出任河间内史，在任清简寡欲。史料着重记其才学、清简政风与文学活动，官历也反映他曾在中枢和地方任职。

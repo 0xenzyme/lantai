@@ -14,6 +14,57 @@ sources:
   - work: 晋书
     part: 卷094·隐逸·戴逵
     kind: classic
+  - work: 资治通鉴
+    part: 卷107·晋纪二十九
+    kind: classic
+experiences:
+  - id: zheng-xuan-bei
+    label: 总角作《郑玄碑》并自镌之
+    yearAccuracy: unknown
+    note: 以鸡卵汁溲白瓦屑作《郑玄碑》，又为文自镌，词丽器妙，时人莫不惊叹。
+    sources:
+      - work: 晋书
+        part: 卷094·隐逸·戴逵
+        kind: classic
+  - id: po-qin
+    label: 武陵王晞召为伶人，对使破琴
+    yearAccuracy: unknown
+    note: 太宰、武陵王晞闻其善鼓琴使人召之，逵对使破琴曰「戴安道不为王门伶人」，晞怒，更引其兄述，述欣然拥琴而往。
+    sources:
+      - work: 晋书
+        part: 卷094·隐逸·戴逵
+        kind: classic
+  - id: ju-yan
+    label: 徙居会稽剡县，著论放达非道
+    yearAccuracy: unknown
+    note: 后徙居会稽之剡县，性高洁，常以礼度自处，深以放达为非道，乃著论明元康放达之士失其本意。
+    sources:
+      - work: 晋书
+        part: 卷094·隐逸·戴逵
+        kind: classic
+  - id: xie-xuan-shu
+    label: 诏征不起逃吴诣王珣，谢玄上疏请绝召命
+    year: 387
+    yearAccuracy: exact
+    yearNote: 《资治通鉴》卷107系于太元十二年（387）；是岁正月以谢玄为会稽内史。
+    note: 孝武帝累征散骑常侍、国子博士，辞父疾不就；郡县敦逼，逃于吴，潜诣王珣武丘别馆游处积旬。会稽内史谢玄虑其远遁不反，上疏请绝召命，帝许之，逵复还剡。
+    sources:
+      - work: 资治通鉴
+        part: 卷107·晋纪二十九
+        kind: classic
+      - work: 晋书
+        part: 卷094·隐逸·戴逵
+        kind: classic
+  - id: dong-gong
+    label: 太子出东宫，再被旌命，会病卒
+    year: 395
+    yearAccuracy: exact
+    yearNote: 本传记「太元二十年，皇太子始出东宫」，太元二十年当公元395年。
+    note: 太子太傅会稽王道子、少傅王雅、詹事王珣上疏请加旌命以参东宫僚侍，宜下所在备礼发遣；逵重幽居之操，会病卒。
+    sources:
+      - work: 晋书
+        part: 卷094·隐逸·戴逵
+        kind: classic
 ---
 
 戴逵字安道，谯国人，少年博学，善谈论、属文、鼓琴、书画与各类巧艺。总角时，他用鸡卵汁和白瓦屑制作《郑玄碑》，又亲自镌文，作品词丽器妙，当时引起称赞。他不乐仕进，常以琴书自娱，曾在豫章从范宣受学，范宣赏识他并以兄女妻之。

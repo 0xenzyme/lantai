@@ -119,10 +119,28 @@ experiences:
       - work: 晋书
         part: 卷095·艺术传·鸠摩罗什
         kind: classic
+  - id: gui-ci
+    label: 苻坚遣吕光西伐龟兹，罗什被获
+    year: 384
+    yearAccuracy: exact
+    yearNote: 《资治通鉴》卷105系吕光大破龟兹于太元九年（384）。
+    note: 苻坚闻罗什之名，密有迎之意，谓吕光「若获罗什，即驰驿送之」；光破龟兹，以凡人戏之，强妻以龟兹王女，饮以醇酒同闭密室。
+    sources:
+      - work: 晋书
+        part: 卷095·艺术传·鸠摩罗什
+        kind: classic
+      - work: 资治通鉴
+        part: 卷105·晋纪二十七
+        kind: classic
   - id: liangzhou
     label: 离龟兹，随吕光至凉州
-    yearAccuracy: unknown
-    note: 吕光攻破龟兹后有意留下，罗什劝他东还，随后在凉州居留多年。
+    year: 385
+    yearAccuracy: approx
+    endYear: 401
+    endYearAccuracy: approx
+    endYearNote: 姚硕德伐吕隆、罗什随迎入长安，《通鉴》卷112系其役于隆安五年（401），离凉取为约年。
+    yearNote: 吕光太元九年（384）破龟兹获罗什（《通鉴》卷105），劝光东还及其还至凉州当在385—386年间；居凉州至姚兴迎入长安（约401）止。
+    note: 吕光攻破龟兹后有意留下，罗什劝他东还，随后在凉州居留多年；吕光父子既不弘道，蕴其深解无所宣化。
     sources:
       - work: 晋书
         part: 卷095·艺术传·鸠摩罗什
@@ -130,16 +148,24 @@ experiences:
       - work: 晋书
         part: 卷122·吕光载记
         kind: classic
+      - work: 资治通鉴
+        part: 卷106·晋纪二十八
+        kind: classic
   - id: changan
     label: 在长安与姚兴、僧众校译经文
-    yearAccuracy: unknown
-    note: 姚兴以国师之礼相待，集僧众参译《大品》；罗什手执胡本，姚兴对照旧经，逐处商定译文。
+    year: 401
+    yearAccuracy: approx
+    yearNote: 姚硕德西伐破吕隆，《资治通鉴》卷112系于隆安五年（401）；兴迎罗什入长安当在其岁末前后，取为约年。
+    note: 姚兴以国师之礼相待，使入西明阁及逍遥园，集僧睿、僧肇等八百余僧参译《大品》；罗什手执胡本，姚兴对照旧经，逐处商定译文，更出经论凡三百余卷。
     sources:
       - work: 晋书
         part: 卷095·艺术传·鸠摩罗什
         kind: classic
       - work: 晋书
         part: 卷117·姚兴载记上
+        kind: classic
+      - work: 资治通鉴
+        part: 卷112·晋纪三十四
         kind: classic
   - id: jiangjing
     label: 为姚兴及群臣讲经
