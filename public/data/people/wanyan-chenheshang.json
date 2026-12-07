@@ -32,7 +32,34 @@
       "lane": "rival"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "wanyan-shouxu",
+      "target": "wanyan-chenheshang",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 1228,
+      "notes": [
+        "哀宗驰赦曰汝兄死失吾一名将；大昌原陈和尚以四百骑破八千众，奏功第一手诏褒谕，一日名动天下"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "wanyan-chenheshang",
+      "target": "wanyan-heda",
+      "type": "peer",
+      "directed": false,
+      "since": 1228,
+      "notes": [
+        "北兵入大昌原，平章合达问谁可为前锋，陈和尚出应命，先沐浴易衣若将就木，擐甲上马不反顾"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "aliases": [

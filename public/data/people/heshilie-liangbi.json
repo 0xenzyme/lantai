@@ -36,7 +36,59 @@
       "lane": "rival"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "wanyan-liang",
+      "target": "heshilie-liangbi",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 1149,
+      "notes": [
+        "海陵谓良弼言行端正无所阿谄，诏谕臣下必令传旨；拜参知政事进尚书右丞，正隆伐宋谏不听以为右领军大都督"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "wanyan-yong",
+      "target": "heshilie-liangbi",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 1161,
+      "notes": [
+        "世宗即位就以良弼为南京留守，召拜尚书右丞；谓曰卿尝谏正隆伐宋，今复用卿当尽言无复顾忌"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "wanyan-xiyin",
+      "target": "heshilie-liangbi",
+      "type": "mentor",
+      "directed": true,
+      "notes": [
+        "天会中选女直字学生，良弼途遇希尹拜于堂下求见；时人语曰前有谷神后有娄室，学希尹之业者称为第一"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "heshilie-liangbi",
+      "target": "shi-ju",
+      "type": "peer",
+      "directed": false,
+      "since": 1174,
+      "notes": [
+        "大定十四年宋人祈免亲接国书，良弼奏「是無厭也，必不可從」，左丞石琚、右丞唐括安礼以为不从所请必至于用兵；世宗从良弼议，授受礼仪终不复改（金史卷八十八紇石烈良弼传）"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    }
+  ],
   "events": [
     {
       "id": "shizong-dading-zhizhi",

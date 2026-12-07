@@ -25,7 +25,70 @@
       "lane": "chancellor"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "suo-e-tu",
+      "target": "tong-guo-gang",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "康熙二十八年同奉命如尼布楚与俄罗斯使臣费耀多罗议立约定界，卷269记「上命索額圖與都統佟國綱往議」（卷269·索额图传，卷281·佟国纲传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "kang-xi",
+      "target": "suo-e-tu",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 1668,
+      "notes": [
+        "康熙七年授吏部侍郎，八年鳌拜败后授国史院大学士、九年改保和殿大学士，二十八年奉命赴尼布楚定界立碑而还（卷269·索额图传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "kang-xi",
+      "target": "suo-e-tu",
+      "type": "rival",
+      "directed": false,
+      "since": 1703,
+      "notes": [
+        "康熙四十二年五月交宗人府拘禁，寻死于幽所；圣祖后追称其助允礽潜谋，为「本朝第一罪人」（卷269·索额图传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "ming-zhu",
+      "target": "suo-e-tu",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "康熙中同柄朝政、互植私党相倾轧，索额图性倨肆、于朝士独亲李光地，明珠务谦和、结徐乾学，朝士侍皇太子者皆阴斥去（卷269·索额图传、明珠传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "ga-er-dan",
+      "target": "suo-e-tu",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "康熙二十九年将盛京、吉林、科尔沁兵会于巴林，败噶尔丹于乌阑布通；三十五年从上亲征督火器营，费扬古截击于昭莫多（卷269·索额图传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    }
+  ],
   "events": [
     {
       "id": "nibuchu-heyue",
@@ -35,6 +98,97 @@
     }
   ],
   "collections": [],
+  "experiences": [
+    {
+      "id": "suoetu-guoshiyuan-daxueshi",
+      "label": "鳌拜获罪后授国史院大学士",
+      "year": 1669,
+      "yearAccuracy": "exact",
+      "note": "初授侍卫自三等洊升一等，康熙七年授吏部侍郎；八年五月自请解任效力左右，复为一等侍卫。及鳌拜获罪、大学士班布尔善坐党诛，授国史院大学士兼佐领，九年改保和殿大学士，十一年世祖实录成加太子太傅。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷269·索额图传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "suoetu-nibuchu-shijie",
+      "label": "尼布楚定界",
+      "yearAccuracy": "unknown",
+      "event": "nibuchu-heyue",
+      "note": "时俄罗斯屡侵黑龙江边境据雅克萨，察罕汗谢罪使费耀多啰等来议界；二十八年上命索额图与都统佟国纲往议，索额图奏尼布楚、雅克萨两地当归我，圣祖定以额尔固纳河为界，索额图力斥俄使之请，以额尔固纳河及格尔必齐河为界，立碑而还。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷269·索额图传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "suoetu-wulanbutong",
+      "label": "会师巴林、乌阑布通之役",
+      "year": 1690,
+      "yearAccuracy": "exact",
+      "note": "康熙二十九年七月内大臣索额图参抚远大将军福全军事；命将盛京、吉林、科尔沁兵会于巴林，败噶尔丹于乌阑布通，以不穷追镌四级。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷269·索额图传",
+          "kind": "classic"
+        },
+        {
+          "work": "清史稿",
+          "part": "卷7·本纪七·圣祖本纪二",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "suoetu-shicha-geerdan",
+      "label": "奉命与明珠视察噶尔丹",
+      "year": 1695,
+      "yearAccuracy": "exact",
+      "note": "康熙三十四年冬十月丁未，命内大臣索额图、明珠视察噶尔丹，为次年亲征前的侦察议抚部署。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷7·本纪七·圣祖本纪二",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "suoetu-qinzheng-xingqian",
+      "label": "从圣祖亲征噶尔丹、督火器营",
+      "year": 1696,
+      "yearAccuracy": "exact",
+      "note": "康熙三十五年从上亲征，率八旗前锋、察哈尔四旗及汉军绿旗兵前行，并命督火器营；上驻克鲁伦河，噶尔丹遁走，费扬古截击于昭莫多大败其众；三十六年还幸宁夏命督水驿，噶尔丹死后叙功复前所镌级。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷269·索额图传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "suoetu-jubjin-yousuo",
+      "label": "交宗人府拘禁、死于幽所",
+      "year": 1703,
+      "yearAccuracy": "exact",
+      "note": "四十一年奉召至德州侍皇太子疾；四十二年五月上命执索额图交宗人府拘禁，谕其结党妄行、议论国事诸罪，其子交心裕、法保拘禁，党附者麻尔图等并命严锢；寻索额图死于幽所，后圣祖更追称其助允礽潜谋，为「本朝第一罪人」。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷269·索额图传",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
       "work": "清史稿",

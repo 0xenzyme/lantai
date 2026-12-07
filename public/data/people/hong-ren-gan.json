@@ -26,9 +26,95 @@
       "lane": "end"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "chen-yu-cheng",
+      "target": "hong-ren-gan",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "咸丰十一年同援安庆：伪干王洪仁玕与章王林绍璋率二万自新安渡至横山铺、练潭，至马踏石窜安庆与玉成会解城围，被多隆阿分击击败（卷475·洪秀全传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "duo-long-a",
+      "target": "hong-ren-gan",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "多隆阿自桐城挂车河进攻安庆援寇林绍璋等，逼溺菜子湖无数；后再破玉成、洪仁玕挂车河八垒，仁玕随玉成败奔桐城（卷475·洪秀全传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "hong-ren-gan",
+      "target": "shen-baozhen",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "同治三年江宁、杭州相继克复后，沈葆桢令席宝田追剿黄文金拥洪福瑱窜江西之众，至石城大破之，阵擒洪仁玕、洪仁政、黄文英等（卷413·沈葆桢传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
+  "experiences": [
+    {
+      "id": "hrg-anqing-relief",
+      "label": "率军赴安庆会解城围",
+      "year": 1861,
+      "yearAccuracy": "exact",
+      "note": "咸丰十一年三月，与伪章王林绍璋率二万人自新安渡至横山铺、练潭一带，连营三十余里，至马踏石窜安庆，与陈玉成会解城围，被多隆阿分击击败。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷475·洪秀全传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "hrg-guache-river",
+      "label": "与玉成再筑垒挂车河败退",
+      "year": 1861,
+      "yearAccuracy": "exact",
+      "note": "咸丰十一年陈玉成退走后，纠合林绍璋、洪仁玕、黄文金及捻首孙葵心共三万余并力上犯，筑八垒于挂车河、棋盘岭；多隆阿分军设伏，寇败奔桐城，八垒悉平。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷475·洪秀全传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "hrg-captured",
+      "label": "广昌白水岭被擒伏诛",
+      "year": 1864,
+      "yearAccuracy": "exact",
+      "note": "同治三年九月，席宝田追剿湖州逃寇，大歼于广昌白水岭，擒伪干王洪仁玕、伪恤王洪仁政及伪昭王黄文英，皆伏诛；穆宗本纪系「席宝田军获贼酋洪仁玕等」于冬十月。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷475·洪秀全传",
+          "kind": "classic"
+        },
+        {
+          "work": "清史稿",
+          "part": "卷21·穆宗本纪一",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
       "work": "清史稿",

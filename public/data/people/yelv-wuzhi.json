@@ -34,9 +34,28 @@
       "id": "wudai",
       "title": "五代十国",
       "lane": "khitan"
+    },
+    {
+      "id": "song",
+      "title": "宋",
+      "lane": "rival"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "xiao-han",
+      "target": "yelv-wuzhi",
+      "type": "rival",
+      "directed": false,
+      "since": 947,
+      "notes": [
+        "对峙与鞫按。潢河横渡屋质主和议成；翰两谋逆，帝不欲发其事，屋质固诤以为不可，诏屋质鞫按，翰伏辜；后翰复与公主以书结明王安端反，屋质得其书以奏，翰伏诛。卷113·萧翰传"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    }
+  ],
   "events": [
     {
       "id": "huoshendian-zhiluan",

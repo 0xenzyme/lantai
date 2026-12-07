@@ -29,12 +29,167 @@
       "lane": "general"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "hong-taiji",
+      "target": "kong-you-de",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 1633,
+      "notes": [
+        "天聪七年六月入谒，太宗率诸贝勒出德盛门十里至浑河岸设宴亲酌金卮，授都元帅；崇德元年封恭顺王（卷234·孔有德传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "geng-zhong-ming",
+      "target": "kong-you-de",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "同隶毛文龙部、同依登州孙元化，仲明为登州内应、共推有德为帅；来归后同驻辽阳、号天祐兵，自将所部不相属（卷234·孔有德传、耿仲明传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "duo-duo",
+      "target": "kong-you-de",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 1644,
+      "notes": [
+        "顺治元年旋从定国大将军豫亲王多铎西讨李自成，二年移师下江南，克扬州、取明南京、攻江阴皆有劳（卷234·孔有德传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "kong-you-de",
+      "target": "shang-kexi",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "顺治三年同为孔有德平南大将军麾下南征湖广，六年仲明可喜各将万人征广东，制于有德（卷234·孔有德传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "fu-lin",
+      "target": "kong-you-de",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 1649,
+      "notes": [
+        "顺治六年改封定南王授金册金印将二万人征广西，九年桂林死事谥武壮；十一年丧还京师，命亲王以下郊迎、立碑纪绩（卷234·孔有德传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "aliases": [
     "恭顺王",
     "定南王"
+  ],
+  "experiences": [
+    {
+      "id": "kongyoude-laigui-duoyuanshuai",
+      "label": "天聪七年来归、授都元帅号天祐兵",
+      "year": 1633,
+      "yearAccuracy": "exact",
+      "note": "太祖克辽东后与耿仲明奔皮岛依毛文龙，文龙死后依登州巡抚孙元化为步兵左营参将；天聪五年赴援大凌河，次吴桥大雨雪众无所得食，遂叛掠临邑、商河诸城；六年正月率众入登州，仲明等内应城陷，自号都元帅铸印置官属；明师围登州急，粮尽谋降，七年六月入谒，太宗率诸贝勒出德盛门十里至浑河岸设宴亲酌金卮，授都元帅，命率所部驻东京，号其军曰天祐兵。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷234·列传二十一·孔有德",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "kongyoude-feng-gongshunwang",
+      "label": "崇德元年封恭顺王",
+      "year": 1636,
+      "yearAccuracy": "exact",
+      "note": "崇德元年夏四月上受宽温仁圣皇帝尊号，有德从诸贝勒奉宝以进，封恭顺王；十二月从伐朝鲜，二年从硕托以水师取皮岛，三年从攻锦州以炮攻下戚家堡、石家堡及城西台。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷234·列传二十一·孔有德",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "kongyoude-ruguan-xiazuo",
+      "label": "从多尔衮入关、从多铎下江南",
+      "year": 1644,
+      "yearAccuracy": "exact",
+      "note": "顺治元年从睿亲王多尔衮入关追击李自成至庆都，旋从定国大将军豫亲王多铎西讨；二年陕西既定移师下江南，克扬州、取明南京、攻江阴皆有劳；还镇辽阳简士马待征发。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷234·列传二十一·孔有德",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "kongyoude-pingnan-dajiangjun",
+      "label": "授平南大将军南征湖广",
+      "year": 1646,
+      "yearAccuracy": "exact",
+      "note": "三年五月谕兵部召有德等率所部会京师，八月授平南大将军，率耿仲明、尚可喜及续顺公沈志祥等南征，策自湖广下江西赣南入广东，谕诸将悉受有德节制；时明桂王称号，何腾蛟驻湘阴，诸将分屯湖南北号「十三镇」，四年春有德师至，进才自长沙走湖北，进破诸镇。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷234·列传二十一·孔有德",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "kongyoude-feng-dingnanwang",
+      "label": "改封定南王、征广西拔桂林",
+      "year": 1649,
+      "yearAccuracy": "exact",
+      "note": "顺治六年五月改封定南王授金册金印，令将旧兵三千一百、新增万六千九百合二万人征广西，同时仲明、可喜各将万人征广东制于有德；七年春破龙虎关克武冈靖州，入广西境克全州，十二月遂拔桂林，明桂王走南宁，留守大学士瞿式耜死之；八年移藩驻桂林，遣将取梧州、柳州，定思恩、庆远。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷234·列传二十一·孔有德",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "kongyoude-guilin-sishou",
+      "label": "李定国攻桂林、躬守陴自经死",
+      "year": 1652,
+      "yearAccuracy": "exact",
+      "note": "顺治九年五月率轻兵出河池向贵州；七月李定国自西延大埠取间道疾驱，击破全州军薄桂林，驱象攻城昼夜环攻，有德躬守陴矢中额仍指挥击敌；敌夺城北山俯攻，有德令其孥以火殉，遂自经，妻白氏、李氏皆死于火，谥武壮；十一年六月女四贞以其丧还京师，赐白金四千官为营葬立碑纪绩，寻命建祠以白氏、李氏配。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷234·列传二十一·孔有德",
+          "kind": "classic"
+        },
+        {
+          "work": "清史稿",
+          "part": "卷5·本纪五·世祖本纪二",
+          "kind": "classic"
+        }
+      ]
+    }
   ],
   "sources": [
     {

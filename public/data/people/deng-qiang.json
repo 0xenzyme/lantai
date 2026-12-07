@@ -21,9 +21,172 @@
       "lane": "shiliuguo"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "fu-jian",
+      "target": "deng-qiang",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "坚世宿将：羌为坚前锋督护据汾上擒张蚝（升平二年，358），又随王猛伐燕为潞川突击之锋（太和五年，370）（《晉書》卷113；《資治通鑑》卷100、卷102）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "fu-sheng",
+      "target": "deng-qiang",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "苻生遣苻黄眉、苻坚与邓羌率步骑万五千拒姚襄于黄落，羌压垒诱战擒斩襄于三原（永和十二年五月，356）（《資治通鑑》卷100；《晉書》卷112苻生載記）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "deng-qiang",
+      "target": "wang-meng",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "同僚：猛为京兆尹时羌任中丞「與猛協規齊志」，数旬诛贵戚强豪二十余人百僚震肃；五公之乱与潞川皆共军旅（《晉書》卷113苻堅載記）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "deng-qiang",
+      "target": "yao-xiang",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "羌料襄「性剛很，易以剛動」，阳败诱襄至三原回骑击之，襄马倒被擒斩，弟姚苌率众降秦（《資治通鑑》卷100永和十二年；《晉書》卷112）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "deng-qiang",
+      "target": "zhang-hao",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "前锋搭档：升平二年邓羌为前锋督护与蚝相持旬余于汾上，铜壁之战羌擒蚝以献；太和五年潞川决战羌与蚝、徐成跨马运矛驰赴燕阵出入数四，大破慕容评（資治通鑑卷100昇平二年；卷102太和五年十月）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
+  "experiences": [
+    {
+      "id": "deng-qiang-sanyuan-qinyaoxiang",
+      "label": "压垒诱战，三原擒斩姚襄",
+      "year": 356,
+      "yearAccuracy": "exact",
+      "yearNote": "《资治通鉴》卷100系于永和十二年（356），五月羌压垒诱战，襄追至三原被擒斩。",
+      "note": "姚襄图关中，进据黄落；苻生遣苻黄眉、苻坚与羌率步骑万五千拒之。羌料「襄性刚很，易以刚动」，五月帅骑三千压垒而陈，阳不胜而走，诱襄追至三原，回骑击之，黄眉大众继至，襄马倒被擒斩，弟姚苌率众降秦。",
+      "sources": [
+        {
+          "work": "资治通鉴",
+          "part": "卷100·晋纪二十二·永和十二年",
+          "kind": "classic"
+        },
+        {
+          "work": "晋书",
+          "part": "卷112·载记第十二·苻生",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "deng-qiang-fenshang-qinzhanghao",
+      "label": "前锋据汾上，阵擒张蚝",
+      "year": 358,
+      "yearAccuracy": "exact",
+      "yearNote": "《资治通鉴》卷100系于升平二年（358），三月苻坚至铜壁，羌擒蚝以献。",
+      "note": "张平以并州叛，苻坚自将讨之，以羌为前锋督护，率骑五千军于汾上；与平养子张蚝相持旬余，蚝单马大呼出入秦陈，吕光刺之、羌擒蚝以献，平众大溃请降；秦人由是称邓羌、张蚝皆万人敌。",
+      "sources": [
+        {
+          "work": "资治通鉴",
+          "part": "卷100·晋纪二十二·升平二年",
+          "kind": "classic"
+        },
+        {
+          "work": "晋书",
+          "part": "卷113·载记第十三·苻坚上",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "deng-qiang-puban-shancheng",
+      "label": "与王猛攻蒲阪，会攻陕城获苻廋",
+      "year": 368,
+      "yearAccuracy": "exact",
+      "yearNote": "《资治通鉴》卷101系于太和三年（368）：九月猛屯蒲阪遣羌与王鉴等会攻陕城，十二月拔城获苻廋送长安。",
+      "note": "苻双、苻柳、苻廋、苻武并举兵反坚（五公之乱），羌随王猛攻蒲阪；苻柳败灭后，猛遣羌与王鉴等会攻陕城，十二月拔城，获据陕降燕的魏公苻廋送长安，关中乱平。",
+      "sources": [
+        {
+          "work": "资治通鉴",
+          "part": "卷101·晋纪二十三·太和三年",
+          "kind": "classic"
+        },
+        {
+          "work": "晋书",
+          "part": "卷113·载记第十三·苻坚上",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "deng-qiang-luchuan-pojun",
+      "label": "潞川驰入评军，破燕灭前燕",
+      "year": 370,
+      "yearAccuracy": "exact",
+      "yearNote": "《晋书》卷113载记明系「太和五年（370年）」伐暐；潞川决战即在本年。",
+      "note": "苻坚遣王猛率杨安、张蚝、羌等十将六万伐燕，猛与慕容评相持潞川；羌初索司隶见拒，兵交之际猛驰许之，羌大饮帐中，与张蚝、徐成等跨马运矛驰入评军，出入数四，搴旗斩将，评众大败，俘斩五万余、乘胜降斩十万，秦遂围邺灭前燕。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷113·载记第十三·苻坚上",
+          "kind": "classic"
+        },
+        {
+          "work": "资治通鉴",
+          "part": "卷102·晋纪二十四·太和五年",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "deng-qiang-mie-zhangyu",
+      "label": "入蜀讨张育，害之于绵竹",
+      "year": 372,
+      "yearAccuracy": "exact",
+      "yearNote": "《晋书》卷009孝武帝纪系宁康二年（372）：五月张育自号蜀王，秋七月「苻堅將鄧羌攻張育，滅之」。",
+      "note": "蜀人张育、杨光起兵叛坚，育自号蜀王，与巴獠酋帅张重、尹万等五万余人进围成都；坚遣羌与杨安等击败之，育、光退屯绵竹，羌复击育、光于绵竹皆害之，杨安又败张重于成都南，蜀乱平。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷009·孝武帝纪",
+          "kind": "classic"
+        },
+        {
+          "work": "晋书",
+          "part": "卷113·载记第十三·苻坚上",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
       "work": "晋书",

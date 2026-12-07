@@ -26,7 +26,56 @@
       "lane": "literati"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "xu-zhenqing",
+      "target": "zhu-yunming",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "祯卿少与祝允明、唐寅、文徵明齐名，号吴中四才子"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "shen-zhou",
+      "target": "zhu-yunming",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "吴中自吴宽、王鏊以文章领袖馆阁，一时名士沈周、祝允明辈与并驰骋，文风极盛"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "wen-zhengming",
+      "target": "zhu-yunming",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "徵明与祝允明、唐寅、徐祯卿辈相切劘"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "tang-yin",
+      "target": "zhu-yunming",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "寅与张灵纵酒不事诸生业，祝允明规之乃闭户浃岁；二人同列吴中四才子"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    }
+  ],
   "events": [],
   "collections": [
     "jiangnan-sida-caizi"

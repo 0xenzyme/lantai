@@ -29,6 +29,11 @@
       "id": "wudai",
       "title": "五代十国",
       "lane": "khitan"
+    },
+    {
+      "id": "song",
+      "title": "宋",
+      "lane": "rival"
     }
   ],
   "relations": [
@@ -78,6 +83,31 @@
       ],
       "topicIds": [
         "wudai"
+      ]
+    },
+    {
+      "source": "yelv-bei",
+      "target": "yelv-ruan",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "父子。倍遇害洛阳，时年三十八；世宗即位，谥让国皇帝，陵曰显陵，「终辽之代，贤圣继统，皆其子孙」。卷72·义宗倍传"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "yelv-ruan",
+      "target": "xiao-han",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 948,
+      "notes": [
+        "君臣姻亲。天禄二年尚帝妹阿不里；三年正月与阿不里谋反，翰伏诛，阿不里瘐死狱中。卷113·萧翰传、卷5·世宗纪"
+      ],
+      "topicIds": [
+        "song"
       ]
     }
   ],

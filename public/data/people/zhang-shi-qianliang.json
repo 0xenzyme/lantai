@@ -20,7 +20,57 @@
       "lane": "shiliuguo"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "sima-bao-nanyang",
+      "target": "zhang-shi-qianliang",
+      "type": "peer",
+      "directed": false,
+      "since": 319,
+      "notes": [
+        "保自称晋王以寔为征西大将军开府仪同三司；保奔桑城投寔，寔声言护卫实拒之（《资治通鉴》卷091、《晋书》卷037）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "zhang-gui-qianliang",
+      "target": "zhang-shi-qianliang",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "父子：轨长子寔，永嘉二年轨命寔讨张镇、南击曹祛斩之，轨病中使其摄州事，卒表立寔为世子；州人推寔摄父位，愍帝授凉州刺史西平公（《晉書》卷086張軌·子寔；資治通鑑卷086永嘉二年）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "zhang-mao",
+      "target": "zhang-shi-qianliang",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "兄弟：茂为寔同母弟，先知刘弘之谋请诛弘，寔仍遇害；州人推茂为凉州刺史西平公，茂临终执骏手嘱世守臣节（《晉書》卷086寔弟茂；資治通鑑卷091太興三年；卷093太寧二年五月甲申茂薨）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "zhang-jun-qianliang",
+      "target": "zhang-shi-qianliang",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "父子：晋书卷086世系明列「寔子駿」；寔遇害时骏尚幼，茂摄州立骏为世子，茂卒骏嗣（《晉書》卷086卷首世系·張軌（子寔…寔子駿）；資治通鑑卷091·093）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

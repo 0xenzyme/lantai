@@ -21,9 +21,133 @@
       "lane": "end"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "chen-yu-cheng",
+      "target": "miao-peilin",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "同治元年庐州败后玉成奔寿州乞援，苗沛霖阴受伪封却缚玉成献颍州胜保大营，玉成伏诛；秀成闻之顿足叹「吾無助矣」（卷21·穆宗本纪一，卷475·洪秀全传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "miao-peilin",
+      "target": "seng-ge-lin-qin",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "苗沛霖倔强淮北，张洛行伏诛后惧请散练归农，僧军北行又袭攻蚌埠、怀远、寿州围蒙城；同治二年十月僧格林沁督军讨之，十一月丁未攻剿诛之（卷404·僧格林沁传，卷21·穆宗本纪一）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "miao-peilin",
+      "target": "zhang-luo-xing",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "淮北两大捻团相继为僧军所灭：卷404记「沛霖倔強淮北，當張洛行伏誅，懼，請散練歸農」，洛行雉河集覆灭后苗练旋亦被讨平（卷404·僧格林沁传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
+  "experiences": [
+    {
+      "id": "mpl-shouzhou-1861",
+      "label": "陷寿州",
+      "year": 1861,
+      "yearAccuracy": "exact",
+      "note": "咸丰十一年冬十月丙寅，纪书「苗沛霖陷壽州」；翁同书后以失寿州、定远褫职逮问。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷21·穆宗本纪一",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "mpl-capture-yucheng-1862",
+      "label": "诱擒陈玉成献胜保",
+      "year": 1862,
+      "yearAccuracy": "exact",
+      "note": "同治元年四月戊寅多隆阿军克庐州，玉成遁至寿州境，苗沛霖诱擒之；本传记苗阴受伪封，缚玉成献颍州胜保大营，玉成正法。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷21·穆宗本纪一",
+          "kind": "classic"
+        },
+        {
+          "work": "清史稿",
+          "part": "卷475·洪秀全传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "mpl-huaiyuan-mengcheng-1863",
+      "label": "陷怀远、围蒙城",
+      "year": 1863,
+      "yearAccuracy": "exact",
+      "note": "同治二年四月戊寅，纪书苗沛霖陷怀远；五月戊申围蒙城。僧格林沁传记张洛行伏诛后沛霖惧请散练归农，及僧军北行又袭攻蚌埠、怀远、寿州，围蒙城，皖军不能制。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷21·穆宗本纪一",
+          "kind": "classic"
+        },
+        {
+          "work": "清史稿",
+          "part": "卷404·僧格林沁传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "mpl-linhuai-1863",
+      "label": "偪临淮",
+      "year": 1863,
+      "yearAccuracy": "exact",
+      "note": "同治二年秋七月乙巳，纪书「苗沛霖偪臨淮，唐訓方擊之」。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷21·穆宗本纪一",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "mpl-death-1863",
+      "label": "僧格林沁督军讨诛",
+      "year": 1863,
+      "yearAccuracy": "exact",
+      "note": "同治二年十一月丁未，僧格林沁督诸军攻剿苗沛霖，诛之；僧格林沁传记十月大军进亳州连克蒋集、杨家寨，破蔡家圩后沛霖夜逾壕出逃，遭其党刺杀，王万清斩首献。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷21·穆宗本纪一",
+          "kind": "classic"
+        },
+        {
+          "work": "清史稿",
+          "part": "卷404·僧格林沁传",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
       "work": "清史稿",

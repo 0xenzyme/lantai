@@ -80,6 +80,68 @@
       "topicIds": [
         "liangjin"
       ]
+    },
+    {
+      "source": "liu-yao",
+      "target": "sima-bao-nanyang",
+      "type": "rival",
+      "directed": false,
+      "since": 319,
+      "notes": [
+        "陈安自称秦州刺史称藩刘曜，保为曜势所逼南徙桑城；后保嗣瞻亦被送曜处所杀（《资治通鉴》卷091、《晋书》卷037）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "liu-yao",
+      "target": "yang-xianrong",
+      "type": "kin",
+      "directed": false,
+      "since": 311,
+      "notes": [
+        "洛阳陷落曜纳为妃，太兴二年僭号立为赵皇后生二子，永昌元年卒谥献文皇后（《资治通鉴》卷087、卷091、卷092）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "liu-yao",
+      "target": "shi-shi",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "外祖孙：戎昭张豺破上邽获刘曜幼女年十二有殊色，季龙嬖之生子世——刘曜外孙女所生之幼子终立为后赵储嗣，旋与国俱乱（《晉書》卷107「獲劉曜幼女……生子世」）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "liu-yao",
+      "target": "zhang-mao",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "太宁元年刘曜自将戎卒二十八万军于河上击凉州，茂临河诸戍望风奔溃，茂纳马岌议出屯石头、遣陈珍救韩璞；寻遣使称藩，曜拜茂太师凉州牧封凉王加九锡（《資治通鑑》卷092晉紀十四太寧元年）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "liu-yao",
+      "target": "yang-nandi",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "征抚与反覆：永昌元年曜自将击难敌，遣王犷谕以祸福，难敌称藩，曜署其假黄钺都督六州诸军事武都王；太宁三年难敌袭仇池执杀曜所署田崧，刘朗率骑三万袭仇池弗克掠三千户而归（資治通鑑卷092永昌元年；卷093太寧三年；晉書卷103劉曜載記）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
     }
   ],
   "events": [
@@ -108,6 +170,105 @@
   "aliases": [
     "刘曜",
     "刘永明"
+  ],
+  "experiences": [
+    {
+      "id": "yongjia-zhiluan",
+      "label": "永嘉之乱合围洛阳",
+      "yearAccuracy": "unknown",
+      "event": "yongjia-zhiluan",
+      "note": "曜为汉将与会攻洛阳；洛京陷落焚掠，怀帝被俘送平阳，中原腹地崩溃，西晋名存实亡，衣冠南渡由此而起。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷005·帝纪第五·孝怀帝纪",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "xijin-miwang",
+      "label": "西晋灭亡，长安城陷",
+      "yearAccuracy": "unknown",
+      "event": "xijin-miwang",
+      "note": "建兴四年（316）曜连陷北地、泾阳，进逼长安，城中内外断绝、饥窘人相食；长安粮尽，愍帝肉袒出降送平阳，西晋立国五十二年而亡。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷005·帝纪第五·孝愍帝纪",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "shile-jian-houzhao",
+      "label": "石勒建后赵，与曜分河而争",
+      "yearAccuracy": "unknown",
+      "event": "shile-jian-houzhao",
+      "note": "曜徙都长安改国号曰赵（前赵），与同出汉赵的石勒所建后赵争河北、河南之地；328年洛阳兵败曜被执，翌年前赵亡。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷104·载记第四·石勒载记上",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "cheng-di-guangchu",
+      "label": "即皇帝位，改元光初",
+      "year": 318,
+      "yearAccuracy": "exact",
+      "yearNote": "《晋书》卷103「曜以太興元年僭即皇帝位……改元光初」。",
+      "note": "靳准之乱，曜自长安赴平阳，至赤壁，太保呼延晏等上尊号，即皇帝位，大赦境内，惟靳准一门不在赦例；寻诛靳明，靳氏男女无少长皆杀之。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷103·载记第十三·刘曜载记",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "gai-guo-hao-zhao",
+      "label": "徙都长安，改国号曰赵",
+      "year": 319,
+      "yearAccuracy": "exact",
+      "yearNote": "《资治通鉴》卷091系于太兴二年（319）：群臣奏「中山，趙分也，請改國號為趙」。",
+      "note": "徙都长安，起光世、紫光二殿，立羊氏为皇后、熙为皇太子，缮宗庙社稷南北郊，以水承晋金行，国号曰赵；牲牡尚黑，旗帜尚玄，冒顿配天，元海配上帝。",
+      "sources": [
+        {
+          "work": "资治通鉴",
+          "part": "卷091·晋纪十三·太兴二年",
+          "kind": "classic"
+        },
+        {
+          "work": "晋书",
+          "part": "卷103·载记第十三·刘曜载记",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "gaohou-luoyang-bei-zhi",
+      "label": "高候破石虎，洛阳兵败坠马被执",
+      "year": 328,
+      "yearAccuracy": "exact",
+      "yearNote": "《晋书》卷103系于咸和三年（328）；其见杀通鉴卷094系咸和三年、载记谓前赵以咸和四年灭，公历或作329，两说并注。",
+      "note": "曜尽中外精锐救蒲阪，及于高候大破石虎，斩其将军石瞻，枕尸二百余里；遂济自大阳围石生于金墉，决千金堨以灌之。石勒亲率大众来援，曜临阵饮酒数斗，西阳门阵乱，马陷石渠坠于冰上，被创十余为石堪所执，送于勒所。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷103·载记第十三·刘曜载记",
+          "kind": "classic"
+        },
+        {
+          "work": "资治通鉴",
+          "part": "卷094·晋纪十六·咸和三年",
+          "kind": "classic"
+        }
+      ]
+    }
   ],
   "sources": [
     {

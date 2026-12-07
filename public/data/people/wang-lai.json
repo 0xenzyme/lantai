@@ -22,9 +22,118 @@
       "lane": "literati"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "jiao-xun",
+      "target": "wang-lai",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "汪莱客江淮间与焦孝廉循、江上舍藩、李秀才锐辩论宋秦九韶、元李冶立天元一及正负开方诸法（卷507·畴人二·汪莱传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "mei-wending",
+      "target": "wang-lai",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "梅文鼎环中黍尺有以量代算之术，惟缩于内半周之角未详；莱立新术量取不倚外周之角度而三角之量法乃全（卷507·畴人二·汪莱传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
+  "experiences": [
+    {
+      "id": "wang-lai-mu-xiangxianbei-zhixue",
+      "label": "慕江永戴震之学与焦循等辩天元",
+      "yearAccuracy": "unknown",
+      "note": "年十五补博士弟子；弱冠后读书于吴葑门外，慕其乡江文学永、戴庶常震、金殿撰榜、程徵君易畴学，力通经史百家及推步历算之术；客江淮间又与焦孝廉循、江上舍藩、李秀才锐辩论宋秦九韶、元李冶立天元一及正负开方诸法；与郡人巴树谷最友善。本传不系年。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷507·畴人二·汪莱",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "wang-lai-ce-haikou-dishi",
+      "label": "受延测算云梯关外新旧海口",
+      "year": 1806,
+      "yearAccuracy": "exact",
+      "note": "先是十一年夏黄河启放王营减坝，正溜直注张家河会六塘河归海；两江督臣奉上命查量云梯关外旧海口与六塘河新海口地势高下，延莱测算，盖其精算之名久为官卿所知；曾制浑天、简平、一方各仪器观测。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷507·畴人二·汪莱",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "wang-lai-yougong-ru-du-xiuzhi",
+      "label": "优贡入都考取教习入馆纂修",
+      "year": 1807,
+      "yearAccuracy": "exact",
+      "note": "嘉庆十二年以优贡生入都，考取八旗官学教习；会御史徐国楠奏请续修天文、时宪二志，经大学士首举莱与徐准宜、许澐入馆纂修。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷507·畴人二·汪莱",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "wang-lai-shucheng-yixu",
+      "label": "志书成议叙选石埭训导",
+      "year": 1809,
+      "yearAccuracy": "exact",
+      "note": "十四年书成，议叙以本班教职用，选授石埭县训导。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷507·畴人二·汪莱",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "wang-lai-gongjian-chuangshu",
+      "label": "攻坚创术著衡斋算学",
+      "yearAccuracy": "unknown",
+      "note": "天性敏绝极能攻坚，不肯苟于著述，凡所言皆人所未言与夫人所不能言；悟五分之一通弦与五分之三通弦交错为三角形比例立法，弦切之数益密；梅氏环中黍尺量代算术于缩于内半周之角未详，因立新术量取不倚外周之角度而三角之量法乃全；堆垛自三乘四乘以上之尖堆皆可由根知积，补古九章所未备；又纠正梅文穆公（瑴成）句股知积术，指识天元一正负开方之可知不可知，李锐跋其书括为三例；著有衡斋算学七册、考定通艺录磬氏倨句解一册。本传不系年。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷507·畴人二·汪莱",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "wang-lai-zu",
+      "label": "应省试得疾卒于官",
+      "year": 1813,
+      "yearAccuracy": "exact",
+      "note": "十八年应省试，得疾归，卒于官，年四十六。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷507·畴人二·汪莱",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
       "work": "清史稿",

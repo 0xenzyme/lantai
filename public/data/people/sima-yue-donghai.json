@@ -87,6 +87,42 @@
       "topicIds": [
         "liangjin"
       ]
+    },
+    {
+      "source": "sima-pi-donghai",
+      "target": "sima-yue-donghai",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "父子；越世子毗镇军将军，越东屯项留毗与何伦李惲守卫京都（《晋书》卷059）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "sima-xiao",
+      "target": "sima-yue-donghai",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "虓与王浚等共推越为盟主，受都督河北骠骑将军；后共西迎惠帝还都，虓拜司徒（《晋书》卷037、《资治通鉴》卷086）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "sima-yue-donghai",
+      "target": "qian-hui",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "东海王越征钱璯为建武将军使率其属会于京都，促以军期而璯畏懦谋反（《晋书》卷058周玘传、《资治通鉴》卷087永嘉四年）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
     }
   ],
   "events": [

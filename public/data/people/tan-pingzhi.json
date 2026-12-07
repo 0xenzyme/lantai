@@ -20,9 +20,98 @@
       "lane": "dongjin"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "liu-yu",
+      "target": "tan-pingzhi",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "与刘裕同乡旧交屡同东征；裕起兵讨桓玄，凭之墨绖从义为建武将军行司马，罗落桥败死后裕以其兵配其从子檀祗（《晉書》卷085檀憑之傳、《資治通鑑》卷113公元404年）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "huan-xuan",
+      "target": "tan-pingzhi",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "玄遣骁将皇甫敷帅数千人逆战于罗落桥，宁远将军檀凭之败死（《資治通鑑》卷113元興三年公元404年三月戊午朔）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "liu-yi",
+      "target": "tan-pingzhi",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "起兵谋议同列，凭之与刘毅俱以私丧墨绖从义；凭之才望在毅下而官位威名过之（《晉書》卷085、《資治通鑑》卷113）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "he-wuji",
+      "target": "tan-pingzhi",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "刘裕与何无忌、魏咏之等共谋起兵京口，凭之与焉（《資治通鑑》卷113、《晉書》卷085）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
+  "experiences": [
+    {
+      "id": "tanpz-qibing-404",
+      "label": "从刘裕举义讨桓玄",
+      "year": 404,
+      "yearAccuracy": "exact",
+      "note": "二月刘裕与何无忌、魏咏之、檀凭之、诸葛长民等合谋起兵京口；凭之与刘毅俱以私丧在身墨绖从义，裕以为建武将军；众推裕为盟，以孟昶守京口、凭之为司马，丁巳裕帅二州之众千七百人军于竹里。",
+      "sources": [
+        {
+          "work": "资治通鉴",
+          "part": "卷113·晋纪三十五·元兴三年",
+          "kind": "classic"
+        },
+        {
+          "work": "晋书",
+          "part": "卷085·檀凭之传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "tanpz-luoluoqiao-404",
+      "label": "罗落桥战殁",
+      "year": 404,
+      "yearAccuracy": "exact",
+      "note": "三月戊午朔裕军与吴甫之遇于江乘，斩甫之进至罗落桥；皇甫敷帅数千人逆战，宁远将军檀凭之败死；裕旋斩皇甫敷，以凭之所领兵配其从子参军檀祗。",
+      "sources": [
+        {
+          "work": "资治通鉴",
+          "part": "卷113·晋纪三十五·元兴三年",
+          "kind": "classic"
+        },
+        {
+          "work": "晋书",
+          "part": "卷085·檀凭之传",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
       "work": "晋书",

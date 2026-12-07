@@ -37,7 +37,60 @@
       "lane": "rival"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "liu-liufu",
+      "target": "yelv-renxian",
+      "type": "peer",
+      "directed": false,
+      "since": 1042,
+      "notes": [
+        "复与耶律仁先使宋议书贡，宋难之，仁先折以石晋割地之是非，宋无辞"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "yelv-hongji",
+      "target": "yelv-renxian",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 1063,
+      "notes": [
+        "重元犯帷宫，帝悉委仁先讨贼，环车为营大破之；帝执其手曰平乱皆卿之功，咸雍元年加于越"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "yelv-renxian",
+      "target": "yelv-yixin",
+      "type": "rival",
+      "directed": false,
+      "since": 1065,
+      "notes": [
+        "咸雍元年与乙辛共知北院枢密事，乙辛恃宠不法，仁先抑之，由是见忌出为南京留守"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "yelv-asi",
+      "target": "yelv-renxian",
+      "type": "peer",
+      "directed": false,
+      "since": 1063,
+      "notes": [
+        "平乱同僚。清宁九年重元之乱，仁先环车为营率三十余骑拒战，阿思与护卫苏射杀涅鲁古，论曰「德与阿思杀涅鲁古，皆有讨贼之力焉」。卷96·耶律仁先传、耶律阿思传"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "aliases": [

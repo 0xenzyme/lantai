@@ -21,7 +21,45 @@
       "lane": "shiliuguo"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "li-shou",
+      "target": "li-xiong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "骧之子、雄之从弟；雄死受遗辅政，后废期自立改国号汉"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "li-shi-chenghan",
+      "target": "li-shou",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "父子：势为寿长子，期拜势翊军将军、汉王世子；寿卒势嗣位改元太和，在位五年而国灭（《晉書》卷121李勢載記；《資治通鑑》卷097建元元年343年）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "li-shou",
+      "target": "sima-xun",
+      "type": "rival",
+      "directed": false,
+      "since": 336,
+      "notes": [
+        "咸康二年十一月诏建威将军司马勋将兵安集汉中，成汉主李寿击败之，寿遂置汉中守宰戍南郑（《晋书》卷007成帝纪；《资治通鉴》卷095）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

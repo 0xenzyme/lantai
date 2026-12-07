@@ -142,6 +142,128 @@
       "topicIds": [
         "liangjin"
       ]
+    },
+    {
+      "source": "sima-rui",
+      "target": "sima-zhou-langya",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "祖孙；伷子琅邪恭王觐，觐薨子睿立是为元帝（《晋书》卷038觐传）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "sima-mo",
+      "target": "sima-rui",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "模少好学，与元帝及范阳王虓俱有称于宗室（《晋书》卷037模传）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "du-tao",
+      "target": "sima-rui",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "杜弢请降于丞相睿不获许，遗书应詹自陈悔过；睿乃使王运受弢降赦其罪；弢复反败亡（《晋书》卷100杜弢传、《资治通鉴》卷089建兴三年）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "sima-rui",
+      "target": "zhou-qi",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "玘以三定江南为吴兴太守，宗族强盛为琅邪王睿所疑惮；玘谋诛执政事泄忧愤而卒，睿追思其功置义兴郡（《資治通鑑》卷088公元313年、《晉書》卷058）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "sima-rui",
+      "target": "zhuge-hui",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "元帝以恢为主簿镇东参军，湣帝召恢为尚书郎，元帝上疏留之承制调为会稽太守，置酒谓「今之会稽昔之关中」（《晉書》卷077、《資治通鑑》卷087永嘉五年）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "sima-rui",
+      "target": "yu-chen",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "琛永嘉初过江为会稽太守，征为丞相军谘祭酒，卒于官（《晉書》卷093外戚庾琛）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "sima-rui",
+      "target": "kong-yu-jin",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "永嘉中元帝以安东将军镇扬土命愉为参军；建兴初愉出应召为丞相掾、参丞相军事（《晉書》卷078孔愉傳）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "sima-rui",
+      "target": "sima-cheng",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 320,
+      "notes": [
+        "元帝以承为宗室尊属称叔父，太兴三年十二月诏「散騎常侍、左將軍、譙王承貞素款亮……今以承監湘州諸軍事、南中郎將、湘州刺史」，树藩屏以制王敦；建武元年曾承制更封谯王（《晋书》卷006元帝纪、卷037谯闵王承传；《资治通鉴》卷091）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "sima-rui",
+      "target": "xiahou-guangji",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "母子；夏侯光姬为琅邪王妃生元帝司马睿，元帝嗣立称王太妃，永嘉元年薨葬琅邪国（《晋书》卷031元夏侯太妃传）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "sima-rui",
+      "target": "zheng-achun",
+      "type": "kin",
+      "directed": false,
+      "since": 317,
+      "notes": [
+        "夫妻；建武元年元帝纳郑阿春为琅邪王夫人甚有宠，帝崩后诏太子及东海、武陵王皆母事之（《晋书》卷032简文宣郑太后传）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
     }
   ],
   "events": [
@@ -174,6 +296,89 @@
   "aliases": [
     "司马睿",
     "晋元帝"
+  ],
+  "experiences": [
+    {
+      "id": "zhen-jianye",
+      "label": "移镇建业，收江东人心",
+      "year": 307,
+      "yearAccuracy": "exact",
+      "yearNote": "《资治通鉴》卷086系于永嘉元年（307）：己未以琅邪王睿为安东将军都督扬州江南诸军事假节镇建业，九月戊申睿至建业。",
+      "note": "睿用王导计移镇建业，以导为谋主推心亲信；导使睿乘肩舆具威仪，顾荣、贺循应命而至，以循为吴国内史、荣为军司，凡军府政事皆与谋议，「謙以接士，儉以足用，用清靜為政」，故江东归心。",
+      "sources": [
+        {
+          "work": "资治通鉴",
+          "part": "卷086·晋纪八·永嘉元年",
+          "kind": "classic"
+        },
+        {
+          "work": "晋书",
+          "part": "卷006·帝纪第六·元帝纪",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "yiguan-nandu",
+      "label": "衣冠南渡，王与马共天下",
+      "yearAccuracy": "unknown",
+      "event": "yiguan-nandu",
+      "note": "洛京倾覆，中州士女避乱江左者十六七；睿镇建邺宾礼名贤、收南渡贤俊而存问吴土风俗，与王导共主江左，时人谓「王与马，共天下」。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷065·列传第三十五·王导传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "zuti-beifa",
+      "label": "遣祖逖北伐",
+      "yearAccuracy": "unknown",
+      "event": "zuti-beifa",
+      "note": "睿以为奋威将军豫州刺史，给千人廪布三千匹而不给铠仗；逖率部曲百余家渡江，中流击楫而誓，黄河以南复为晋土。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷062·列传第三十二·祖逖传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "simarui-dengji",
+      "label": "即晋王位，续晋统于江左",
+      "yearAccuracy": "unknown",
+      "event": "simarui-dengji",
+      "note": "西都失守、愍帝被执，建武元年（317）睿依魏晋故事即晋王位，改元建武，立宗庙社稷于建康；大兴元年（318）闻愍帝遇害即皇帝位。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷006·帝纪第六·元帝纪",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "wangdun-zhiluan",
+      "label": "王敦举兵犯阙，忧愤而崩",
+      "yearAccuracy": "unknown",
+      "event": "wangdun-zhiluan",
+      "note": "永昌元年（322）王敦以清君侧诛刘隗为名举兵攻陷石头城，六军败绩，刁协被杀、刘隗出奔；睿亲披甲徇六师、遣使谕敦不得，忧愤成疾而崩，时年四十七。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷006·帝纪第六·元帝纪",
+          "kind": "classic"
+        },
+        {
+          "work": "晋书",
+          "part": "卷098·列传第六十八·王敦传",
+          "kind": "classic"
+        }
+      ]
+    }
   ],
   "sources": [
     {

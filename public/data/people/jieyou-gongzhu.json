@@ -31,7 +31,46 @@
       "lane": "kin"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "jieyou-gongzhu",
+      "target": "liu-wu-chu",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "祖孙；楚王戊败国，汉复以戊孙解忧为公主，妻乌孙昆莫"
+      ],
+      "topicIds": [
+        "han"
+      ]
+    },
+    {
+      "source": "chang-hui",
+      "target": "jieyou-gongzhu",
+      "type": "peer",
+      "directed": false,
+      "since": -72,
+      "notes": [
+        "匈奴连发大兵击乌孙、胁求公主欲隔绝汉，公主与昆弥因常惠上书，发五万骑会汉五将军击匈奴"
+      ],
+      "topicIds": [
+        "han"
+      ]
+    },
+    {
+      "source": "liu-xun",
+      "target": "jieyou-gongzhu",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": -51,
+      "notes": [
+        "甘露三年公主年老土思上书求归，宣帝闵而迎之，赐田宅奴婢，朝见仪比公主"
+      ],
+      "topicIds": [
+        "han"
+      ]
+    }
+  ],
   "events": [
     {
       "id": "jieyou-gongzhu-heshu",

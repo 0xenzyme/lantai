@@ -27,6 +27,11 @@
       "id": "wudai",
       "title": "五代十国",
       "lane": "khitan"
+    },
+    {
+      "id": "song",
+      "title": "宋",
+      "lane": "rival"
     }
   ],
   "relations": [
@@ -136,6 +141,31 @@
       ],
       "topicIds": [
         "wudai"
+      ]
+    },
+    {
+      "source": "yelv-bei",
+      "target": "yelv-deguang",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "兄弟。倍知皇太后意欲立德光，与群臣请于太后而让位；太宗既立见疑，以东平为南京徙倍居之，尽迁其民，置卫士阴伺动静，倍遂浮海适唐。卷72·义宗倍传"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "yelv-deguang",
+      "target": "xiao-han",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 945,
+      "notes": [
+        "君臣。会同八年伐晋，翰败晋将杜重威追至望都，奏令军下马而射致败，帝悔曰「此吾用言之过至此」；大同元年三月丙戌朔以翰为宣武军节度使。卷113·萧翰传、卷4·太宗纪"
+      ],
+      "topicIds": [
+        "song"
       ]
     }
   ],

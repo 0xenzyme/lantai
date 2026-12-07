@@ -37,7 +37,45 @@
       "lane": "literati"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "luo-binwang",
+      "target": "yang-jiong",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "炯与王勃、卢照邻、宾王以文词齐名，海内称为王杨卢骆，亦号四杰"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    },
+    {
+      "source": "li-jing-xuan",
+      "target": "luo-binwang",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "李敬玄尤重宾王等四人"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    },
+    {
+      "source": "luo-binwang",
+      "target": "wu-zetian",
+      "type": "rival",
+      "directed": false,
+      "since": 684,
+      "notes": [
+        "文明中与徐敬业扬州起兵，敬业军中书檄皆宾王之词；敬业败伏诛，则天素重其文遣使求之"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    }
+  ],
   "events": [],
   "collections": [
     "chutang-sijie"

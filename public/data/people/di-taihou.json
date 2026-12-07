@@ -38,14 +38,40 @@
   "relations": [
     {
       "source": "di-taihou",
+      "target": "ying-zichu",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "夫妻；吕不韦献邯郸姬，异人以为夫人生子政，庄襄王立为王后"
+      ],
+      "topicIds": [
+        "zhanguo"
+      ]
+    },
+    {
+      "source": "di-taihou",
       "target": "ying-zheng",
       "type": "kin",
       "directed": false,
       "notes": [
+        "母子；庄襄王卒，政年十三立，尊为帝太后",
         "母子。始皇十九年帝太后崩"
       ],
       "topicIds": [
+        "zhanguo",
         "qin"
+      ]
+    },
+    {
+      "source": "di-taihou",
+      "target": "lv-buwei",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "太后时时与文信侯私通；不韦恐祸及己，诈以嫪毐为宦者进于太后，终酿长信侯之乱"
+      ],
+      "topicIds": [
+        "zhanguo"
       ]
     },
     {

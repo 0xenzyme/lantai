@@ -27,7 +27,57 @@
       "lane": "literati"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "qian-long",
+      "target": "qian-daxin",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 1751,
+      "notes": [
+        "乾隆十六年召试举人授内阁中书，十九年进士散馆授编修，大考屡擢侍讲学士，累充山东湖南乡试正考官，入直上书房迁詹事府少詹事，寻提督广东学政（卷481·钱大昕传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "qian-daxin",
+      "target": "wang-mingsheng",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "同列吴中七子：曹仁虎传记「与王鸣盛、王昶、钱大昕、赵文哲及吴泰来、黄文莲称吴中七子」，钱大昕传又记沈德潜吴中七子诗选大昕居一；程瑶田告归，钱大昕、王鸣盛皆赠诗推重（卷485·曹仁虎传，卷481·钱大昕传、程瑶田附传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "jiao-xun",
+      "target": "qian-daxin",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "焦循壮年名重海内，「钱大昕、王鸣盛、程瑶田等皆推敬之」（卷482·焦循传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "hui-dong",
+      "target": "qian-daxin",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "钱大昕尝论宋元以来说经之书盈屋充栋，高者蔑古训以夸心得，独惠氏世守古学而栋所得尤精，拟诸前儒当在何休、服虔之间，马融、赵岐辈不及也（卷481·儒林传二·惠栋传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "aliases": [
@@ -56,6 +106,78 @@
         {
           "work": "清史稿",
           "part": "卷147·艺文三",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
+  "experiences": [
+    {
+      "id": "qian-daxin-zhaoshi-zhongshu",
+      "label": "召试举人授内阁中书",
+      "year": 1751,
+      "yearAccuracy": "exact",
+      "note": "乾隆十六年召试举人，授内阁中书；任中书时与吴烺、褚寅亮同习梅氏算术。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷481·儒林传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "qian-daxin-jinshi-bianxiu",
+      "label": "成进士授编修、大考屡擢",
+      "year": 1754,
+      "yearAccuracy": "exact",
+      "note": "十九年进士，选翰林院庶吉士，散馆授编修；大考二等一名擢右春坊右赞善，累充山东、湖南乡试正考官、浙江乡试副考官；大考一等三名擢翰林院侍讲学士。始以辞章名，沈德潜吴中七子诗选大昕居一。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷481·儒林传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "qian-daxin-shangshufang",
+      "label": "补原官入直上书房提督广东学政",
+      "year": 1769,
+      "yearAccuracy": "exact",
+      "note": "三十二年乞假归，三十四年补原官；入直上书房，迁詹事府少詹事，充河南乡试正考官，寻提督广东学政。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷481·儒林传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "qian-daxin-dingyou",
+      "label": "丁父艰病不复出",
+      "year": 1775,
+      "yearAccuracy": "exact",
+      "note": "四十年丁父艰，服阕又丁母艰，病不复出；在馆时常与修音韵述微、续文献通考、续通志、一统志、天球图诸书。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷481·儒林传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "qian-daxin-zu",
+      "label": "嘉庆九年卒",
+      "year": 1804,
+      "yearAccuracy": "exact",
+      "note": "嘉庆九年卒，年七十七；传称其学错综贯串，于文字、音韵、训诂、天算、地理、氏族、金石瞭如指掌，衍三统术据班志以阐刘歆之说；所著廿二史考异一百卷、潜研堂文集五十卷等，族子塘、坫能传其学。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷481·儒林传",
           "kind": "classic"
         }
       ]

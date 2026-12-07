@@ -65,6 +65,43 @@
       "topicIds": [
         "qing"
       ]
+    },
+    {
+      "source": "fu-heng",
+      "target": "yue-zhong-qi",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "乾隆十三年金川之役傅恒代讷亲为经略用其策；钟琪自党坝攻康八达大破贼，请于傅恒以十三骑入勒乌围开谕，莎罗奔、郎卡出降；传末论曰「大金川之役，傅恆倚以成功」（卷296·岳钟琪传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "fu-heng",
+      "target": "ming-rui",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "伯侄：明瑞为承恩公富文子、富察氏（卷327·明瑞传）；蛮结之捷封一等诚嘉毅勇公时「原襲承恩公畀其弟奎林」（卷327），奎林即承恩公傅文子、帝以奎林孝贤皇后侄（卷331·奎林传），孝贤为傅恒姊（卷301·傅恒传），故明瑞为傅恒侄"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "fu-heng",
+      "target": "zhao-yi",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 1754,
+      "notes": [
+        "乾隆十九年赵翼由举人中明通榜用内阁中书入直军机，大学士傅恒尤重之；后从征缅甸赴军赞画，傅恒经略兵事用其由江东岸取猛密之策（卷485·赵翼传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
     }
   ],
   "events": [
@@ -76,6 +113,78 @@
     }
   ],
   "collections": [],
+  "experiences": [
+    {
+      "id": "fu-heng-junji-xingzou",
+      "label": "入军机处擢户部尚书",
+      "year": 1745,
+      "yearAccuracy": "exact",
+      "note": "自侍卫洊擢户部侍郎；乾隆十年六月命在军机处行走，十二年擢户部尚书，十三年三月孝贤皇后崩于德州扈行典丧仪，四月加太子太保。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷301·傅恒传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "daxiaojinchuan-zhizhi",
+      "label": "经略金川军务",
+      "yearAccuracy": "unknown",
+      "event": "daxiaojinchuan-zhizhi",
+      "note": "乾隆十三年九月命暂管川陕总督经略军务，发京师及诸行省满汉兵三万五千，以部库及诸行省银四百万供军储；主张分路进兵间道绕后，十四年正月奉命班师。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷301·傅恒传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "fu-heng-zhengmian-jinglue",
+      "label": "明瑞败后受命征缅",
+      "year": 1768,
+      "yearAccuracy": "exact",
+      "note": "乾隆三十三年将军明瑞征缅甸败绩，二月授傅恒经略出督师；阿桂为副将军、舒赫德为参赞，寻造舟于蠻暮野牛坝。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷301·傅恒传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "fu-heng-laoguantun",
+      "label": "老官屯受瘴罢兵",
+      "year": 1769,
+      "yearAccuracy": "exact",
+      "note": "三十四年二月师行，发京师及满蒙兵一万三千六百人；师循戛鸠江进攻老官屯久未克，士卒染瘴多物故，水陆军三万一千减至一万三千，十一月遂罢兵议和。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷301·傅恒传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "fu-heng-zu",
+      "label": "班师旋卒谥文忠",
+      "year": 1769,
+      "yearAccuracy": "exact",
+      "note": "三十四年二月班师，上幸天津傅恒朝行在；以缅酋谢罪表久不至，谓傅恒方病不忍治其罪；七月卒，上亲临其第酹酒，命丧葬视宗室镇国公，谥文忠。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷301·傅恒传",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
       "work": "清史稿",

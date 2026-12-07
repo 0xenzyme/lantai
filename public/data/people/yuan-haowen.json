@@ -29,12 +29,42 @@
   "profile": "full",
   "topics": [
     {
+      "id": "song",
+      "title": "宋",
+      "lane": "rival"
+    },
+    {
       "id": "yuan",
       "title": "元",
       "lane": "literati"
     }
   ],
   "relations": [
+    {
+      "source": "wanyan-baisa",
+      "target": "yuan-haowen",
+      "type": "peer",
+      "directed": false,
+      "since": 1232,
+      "notes": [
+        "汴京兵退议罢白撒，白撒谓省令史元好问曰「我妨賢路久矣，得退是幸，為我撰乞致仕表」（金史卷一百一十三完顏白撒传）"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "zhao-bingwen",
+      "target": "yuan-haowen",
+      "type": "mentor",
+      "directed": true,
+      "notes": [
+        "元好问下太行渡大河为《箕山》《琴台》等诗，「禮部趙秉文見之，以為近代無此作也。於是名震京師」（金史卷一百二十六元德明传附元好問）"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
     {
       "source": "yuan-haowen",
       "target": "bai-pu",

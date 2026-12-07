@@ -27,7 +27,70 @@
       "lane": "literati"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "kang-xi",
+      "target": "fang-bao",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 1713,
+      "notes": [
+        "康熙五十二年南山集狱免罪入旗后，圣祖夙知苞文学，大学士李光地亦荐苞，乃召苞直南书房，未几改直蒙养斋编校御制乐律算法诸书，六十一年命充武英殿修书总裁（卷290·方苞传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "yong-zheng",
+      "target": "fang-bao",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 1723,
+      "notes": [
+        "世宗即位赦方苞及其族人归原籍，召入对慰谕曰「先帝执法，朕原情。汝老学，当知此义」，乃特除清要驯致通显，三迁内阁学士（卷290·方苞传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "fang-bao",
+      "target": "li-guangdi",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "方苞南山集狱免罪后，大学士李光地雅重苞、亦荐苞，圣祖乃召苞直南书房；光地及左都御史徐元夢雅重苞，苞见朝政得失有所论列（卷290·方苞传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "fang-bao",
+      "target": "yao-nai",
+      "type": "mentor",
+      "directed": true,
+      "notes": [
+        "桐城古文统绪：康熙间侍郎方苞名重一时，同邑刘大櫆继之，鼐世父範与大櫆善，鼐本所闻于家庭师友间者益以自得，三人皆籍桐城，世传以为桐城派；论者以为鼐辞迈于方、理深于刘（卷485·姚鼐传）。非直接授业，为统绪先后相承"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "fang-bao",
+      "target": "jiang-yong",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "江永尝一至京师，桐城方苞、荆谿吴紱质以礼经疑义，皆大折服（卷481·儒林传二·江永传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "aliases": [
@@ -43,6 +106,92 @@
         {
           "work": "清史稿",
           "part": "卷148·艺文四",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
+  "experiences": [
+    {
+      "id": "fang-bao-ju-ren",
+      "label": "康熙三十八年举人",
+      "year": 1699,
+      "yearAccuracy": "exact",
+      "note": "篤学修內行，治古文，自为诸生已有声于时；康熙三十八年举人。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷290·列传·方苞",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "fang-bao-huishi-gui",
+      "label": "会试中式闻母病归侍",
+      "year": 1706,
+      "yearAccuracy": "exact",
+      "note": "四十五年会试中式，将应殿试，闻母病归侍。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷290·列传·方苞",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "fang-bao-nanshanji-yu",
+      "label": "南山集案辞连下狱",
+      "year": 1711,
+      "yearAccuracy": "exact",
+      "note": "五十年副都御史赵申乔劾编修戴名世所著南山集、孑遗录有悖逆语，辞连苞族祖孝标；名世与苞同县亦工古文，苞为序其集，并逮下狱。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷290·列传·方苞",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "fang-bao-zhi-nanshufang",
+      "label": "免罪入旗、召直南书房",
+      "year": 1713,
+      "yearAccuracy": "exact",
+      "note": "五十二年狱成，名世坐斩，苞及诸与是狱有乾连者皆免罪入旗；圣祖夙知苞文学，大学士李光地亦荐苞，乃召苞直南书房，未几改直蒙养斋，编校御制乐律算法诸书。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷290·列传·方苞",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "fang-bao-sanli-yishu",
+      "label": "乾隆元年充三礼义疏副总裁",
+      "year": 1736,
+      "yearAccuracy": "exact",
+      "note": "世宗即位赦苞及族人归原籍，召入对慰谕之；雍正二年乞归里葬母，三年还京师入直如故，居数年特授左中允，三迁内阁学士，以足疾辞命专领修书；乾隆元年充三礼义疏副总裁，命再直南书房擢礼部侍郎，仍以足疾辞，许解侍郎任以原衔食俸；高宗命苞选录明及本朝诸大家时艺，书成为钦定四书文。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷290·列传·方苞",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "fang-bao-zu",
+      "label": "乾隆十四年卒",
+      "year": 1749,
+      "yearAccuracy": "exact",
+      "note": "苞以事忤河道总督高斌，被发请托私书，上稍不直苞，削侍郎衔仍命修三礼义疏；年已将八十病日深，赐侍讲衔许还里；十四年卒，年八十二；其学宗程朱尤究心春秋三礼，为文尤严于义法，为古文正宗，号桐城派。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷290·列传·方苞",
           "kind": "classic"
         }
       ]

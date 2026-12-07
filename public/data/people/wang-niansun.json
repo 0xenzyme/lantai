@@ -21,7 +21,68 @@
       "lane": "literati"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "dai-zhen",
+      "target": "wang-niansun",
+      "type": "mentor",
+      "directed": true,
+      "notes": [
+        "王念孙初从休宁戴震受声音文字训诂，熟于汉学之门户，分古音为二十一部（卷481·王念孙传）；玉裁与念孙俱师震（卷481·段玉裁传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "wang-niansun",
+      "target": "wang-yinzhi",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "父子：念孙尝语子引之以声音求义破假借读本字之旨，引之因推广庭训成经义述闻十五卷、经传释辞十卷；论者谓高邮王氏一家之学三世相承（卷481·王念孙传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "he-shen",
+      "target": "wang-niansun",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "嘉庆四年仁宗亲政，念孙陈剿贼六事，首劾大学士和珅，疏语援据经义大契圣心，是年授直隶永定河道（卷481·王念孙传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "wang-niansun",
+      "target": "wang-zhong",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "汪中颛意经术，「与高邮王念孙、宝应刘台拱为友，共讨论之」（卷481·汪中传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "shao-jinhan",
+      "target": "wang-niansun",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "王念孙以邵晋涵先为尔雅正义，乃撰广雅疏证，日三字为程阅十年而书成（卷481·儒林传二·王念孙传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "works": [
@@ -33,6 +94,77 @@
         {
           "work": "清史稿",
           "part": "卷481·王念孙",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
+  "experiences": [
+    {
+      "id": "wang-niansun-jinshi",
+      "label": "乾隆四十年进士改工部主事",
+      "year": 1775,
+      "yearAccuracy": "exact",
+      "note": "父安国官吏部尚书谥文肃；八岁读十三经毕旁涉史鉴；高宗南巡，以大臣子迎銮献文册赐举人（本传不系南巡之年）；乾隆四十年进士，选翰林院庶吉士，散馆改工部主事，升郎中，擢陕西道御史，转吏科给事中。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷481·儒林传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "wang-niansun-shouhe",
+      "label": "首劾和珅、授直隶永定河道",
+      "year": 1799,
+      "yearAccuracy": "exact",
+      "note": "嘉庆四年仁宗亲政，时川楚教匪猖獗，念孙陈剿贼六事，首劾大学士和珅，疏语援据经义大契圣心；是年授直隶永定河道。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷481·儒林传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "wang-niansun-hegong",
+      "label": "河堤漫口罢、特旨留督办河工",
+      "year": 1801,
+      "yearAccuracy": "exact",
+      "note": "六年以河堤漫口罢，特旨留督办河工，工竣赏主事衔；河南衡家楼河决命往查勘，又命驰赴台庄治河务；寻授山东运河道，在任六年调永定河道。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷481·儒林传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "wang-niansun-guangya",
+      "label": "撰广雅疏证十年而成",
+      "yearAccuracy": "unknown",
+      "note": "本传不系年：念孙故精熟水利书，官工部著导河议上下篇，又奉旨纂河源纪略力辨议者之讹；初从休宁戴震受声音文字训诂，手编诗三百篇九经楚辞之韵分古音为二十一部；既罢官日以著述自娱，著读书杂志八十二卷，一字之证博及万卷；以邵晋涵先为尔雅正义，乃撰广雅疏证，日三字为程，阅十年而书成，凡三十二卷。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷481·儒林传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "wang-niansun-zu",
+      "label": "道光五年重宴鹿鸣卒",
+      "year": 1825,
+      "yearAccuracy": "exact",
+      "note": "已而永定河水复异涨，念孙自引罪得旨休致；道光五年重宴鹿鸣，卒，年八十有九；尝语子引之以声音求义、破假借读本字之旨，引之推广庭训成经义述闻、经传释辞，论者谓高邮王氏一家之学三世相承。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷481·儒林传",
           "kind": "classic"
         }
       ]

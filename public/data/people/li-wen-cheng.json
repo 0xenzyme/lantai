@@ -22,9 +22,90 @@
       "lane": "end"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "li-wen-cheng",
+      "target": "lin-qing",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "嘉庆十八年九月滑县八卦教匪李文成纠众谋逆，与伏居京城之林清约期内外相应；那彦成传概括为「林清糾黨犯禁門」，清既诛乃发京兵（卷16·仁宗本纪，卷367·那彦成传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "li-wen-cheng",
+      "target": "na-yancheng",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "滑县变起后命那彦成为钦差大臣剿贼河南；嘉庆十八年十一月那彦成奏攻克道口贼巢进围滑城，戊子奏杨芳等攻克司寨山贼寨歼毙首犯李文成（卷16·仁宗本纪，卷367·那彦成传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "li-wen-cheng",
+      "target": "yang-yu-chun",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "嘉庆十八年九月召杨遇春统兵北上，以提督杨遇春、总兵杨芳带兵协剿河南；那彦成传称其督师率杨遇春、杨芳等讨李文成，司寨之破杨芳与有力（卷16·仁宗本纪，卷367·那彦成传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
+  "experiences": [
+    {
+      "id": "lwc-huaxian-uprising-1813",
+      "label": "滑县谋逆，据城而叛",
+      "year": 1813,
+      "yearAccuracy": "exact",
+      "note": "嘉庆十八年九月，河南滑县八卦教匪李文成纠众谋逆，知县强克捷捕系狱；其党冯克善、牛亮臣陷县城，克捷死之，直隶长垣、山东曹县贼党咸应。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷16·仁宗本纪",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "lwc-daokou-1813",
+      "label": "道口贼巢被克，滑城被围",
+      "year": 1813,
+      "yearAccuracy": "exact",
+      "note": "嘉庆十八年十一月甲子，那彦成奏攻克道口贼巢，进围滑城。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷16·仁宗本纪",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "lwc-sizhai-death-1813",
+      "label": "司寨自焚死（歼毙）",
+      "year": 1813,
+      "yearAccuracy": "exact",
+      "note": "嘉庆十八年十一月戊子，那彦成奏杨芳等攻克司寨山贼寨，歼毙首犯李文成；十二月丙午那彦成奏攻克滑城，贼渠宋元成等伏诛。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷16·仁宗本纪",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
       "work": "清史稿",

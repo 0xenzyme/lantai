@@ -21,9 +21,95 @@
       "lane": "end"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "ce-wang-a-la-bu-tan",
+      "target": "ga-er-dan-ce-ling",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "父子：策妄阿喇布坦死，子噶尔丹策零立，请赴藏熬茶并声言送还所虏拉藏汗二子；世系载僧格子策妄阿喇布坦号琿台吉再传（卷525·唐古特，卷522·准噶尔世系）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "da-wa-qi",
+      "target": "ga-er-dan-ce-ling",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "汗统被篡：噶尔丹策零倚大策凌敦多卜善谋，其死后嗣位内乱，大策凌敦多卜孙达瓦齐袭杀噶尔丹策凌嗣而自立，准部遂入族内构兵（卷523·藩部六）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "ga-er-dan-ce-ling",
+      "target": "yong-zheng",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "雍正七年三月丙申世宗以准噶尔噶尔丹策零稔恶藏奸终为边患，命傅尔丹、岳钟琪两路进讨；八年策零遣使通问暂缓师期，十年入寇败于额尔德尼昭，自推河窜走（卷9·世宗本纪，卷291·傅鼐传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
+  "experiences": [
+    {
+      "id": "gdcl-zhengtao-1729",
+      "label": "清廷两路进讨",
+      "year": 1729,
+      "yearAccuracy": "exact",
+      "note": "雍正七年三月丙申，上以准噶尔噶尔丹策零稔恶藏奸终为边患，命傅尔丹为靖边大将军（北路）、岳钟琪为宁远大将军（西路），先后出师征讨。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷9·世宗本纪",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "gdcl-envoy-1730",
+      "label": "遣使通问，师期暂缓",
+      "year": 1730,
+      "yearAccuracy": "exact",
+      "note": "雍正八年五月丁丑，噶尔丹策零遣使通问，命暂缓师期，召傅尔丹、岳钟琪来京。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷9·世宗本纪",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "gdcl-eldinzhao-1732",
+      "label": "入寇喀尔喀，额尔德尼昭大败",
+      "year": 1732,
+      "yearAccuracy": "exact",
+      "note": "雍正十年，准噶尔台吉噶尔丹策零入寇，额驸策凌御之额尔德尼昭，大败其军，噶尔丹策零自推河窜走；八月壬申北路军奏追击准夷至额尔得尼招杀贼万余，九月论功加策凌超勇名号，马尔赛以纵贼失机处斩。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷291·傅鼐传",
+          "kind": "classic"
+        },
+        {
+          "work": "清史稿",
+          "part": "卷9·世宗本纪",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
       "work": "清史稿",

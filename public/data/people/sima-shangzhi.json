@@ -20,9 +20,131 @@
       "lane": "dongjin"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "sima-shangzhi",
+      "target": "sima-xiuzhi",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "谯敬王恬之子，尚之与恢之、允之、休之兄弟；尚之被害休之出奔，其后休之再镇荆州（《晉書》卷037）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "sima-shangzhi",
+      "target": "sima-wensi",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "尚之为桓玄所害无嗣，安帝追赠卫将军，以休之长子文思承嗣袭封谯郡王（《晉書》卷037「文思為尚之嗣，襲封譙郡王」）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "sima-shangzhi",
+      "target": "wang-gong",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "王恭与庾楷起兵以讨尚之为名；道子命尚之距楷，允之败楷子鸿于当利；恭败后尚之为豫州刺史进号前将军（《晉書》卷037、《資治通鑑》卷110隆安二年公元398年）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "huan-xuan",
+      "target": "sima-shangzhi",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "元显西伐以尚之为后部；玄遣冯该攻历阳，杨秋降，尚之众溃被获，斩于建康市（《資治通鑑》卷112元興元年公元402年、《晉書》卷037）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
+  "experiences": [
+    {
+      "id": "shangzhi-shiguo-397",
+      "label": "谏道子宽狱释同党",
+      "year": 397,
+      "yearAccuracy": "exact",
+      "note": "王国宝被诛，散骑常侍刘镇之、彭城内史刘涓子、徐州别驾徐放并以同党被收将加大辟；尚之言于道子曰「刑狱不可广，宜释镇之等」，道子从之。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷037·谯忠王尚之",
+          "kind": "classic"
+        },
+        {
+          "work": "资治通鉴",
+          "part": "卷109·晋纪三十一·隆安元年",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "shangzhi-jukai-398",
+      "label": "拒庾楷进豫州刺史",
+      "year": 398,
+      "yearAccuracy": "exact",
+      "note": "王恭与庾楷举兵以讨尚之为名，南连殷仲堪、桓玄；道子命尚之距楷，允之与楷子鸿战于当利，斩其将段方；恭败后以尚之为建威将军、豫州刺史假节，进号前将军。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷037·谯忠王尚之",
+          "kind": "classic"
+        },
+        {
+          "work": "资治通鉴",
+          "part": "卷110·晋纪三十二·隆安二年",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "shangzhi-weijing-401",
+      "label": "征入卫京师备孙恩",
+      "year": 401,
+      "yearAccuracy": "exact",
+      "note": "孙恩逼京师，冠军将军桓谦等备白石，征豫州刺史谯王尚之入卫京师；尚之帅精锐驰至径屯积弩堂，恩闻尚之在建康不敢进而去。",
+      "sources": [
+        {
+          "work": "资治通鉴",
+          "part": "卷112·晋纪三十四·公元401年",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "shangzhi-shan-402",
+      "label": "历阳兵败被斩于建康",
+      "year": 402,
+      "yearAccuracy": "exact",
+      "note": "元显西伐以尚之为后部；玄至姑孰遣冯该攻历阳断洞浦焚舟舰，尚之帅步卒九千阵浦上遣杨秋屯横江，秋降，众溃逃涂中十余日被获；癸酉斩尚之于建康市，玄上疏请存闵王后嗣。",
+      "sources": [
+        {
+          "work": "资治通鉴",
+          "part": "卷112·晋纪三十四·元兴元年",
+          "kind": "classic"
+        },
+        {
+          "work": "晋书",
+          "part": "卷037·谯忠王尚之",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
       "work": "晋书",

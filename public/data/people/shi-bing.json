@@ -20,9 +20,108 @@
       "lane": "xijin"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "zhang-chang",
+      "target": "shi-bing",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "张昌别率石冰东破江扬二州伪置守长，冰为其东线主将；冰败亡后扬徐平（《晋书》卷100张昌传、卷004惠帝纪）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "chen-min",
+      "target": "shi-bing",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "石冰趣寿春，陈敏建议刘准合率运兵击破吴弘冰等，以少击众每战皆克；永兴元年敏与周玘合攻建康，冰北走死（《晋书》卷100陈敏传、《资治通鉴》卷085）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "shi-bing",
+      "target": "zhou-qi",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "周玘潜结王矩推顾秘都督扬州九郡起兵讨石冰，临阵斩其将羌毒，与陈敏合攻建康致冰败亡（《晋书》卷058周玘传、卷004惠帝纪）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
+  "experiences": [
+    {
+      "id": "taian-two-jiangyang",
+      "label": "太安二年东破江扬二州伪置守长",
+      "year": 303,
+      "yearAccuracy": "exact",
+      "yearNote": "惠帝纪系「昌别帅石冰寇扬州，刺史陈徽与战大败」于太安二年（303）；通鉴卷085同。",
+      "note": "受张昌遣东破江扬二州，败扬州刺史陈徽诸郡尽没，又攻破江州，伪置守长；临淮封云起兵寇徐州以应冰，张昌集团势力跨荆江扬豫徐五州。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷004·惠帝纪·太安二年",
+          "kind": "classic"
+        },
+        {
+          "work": "资治通鉴",
+          "part": "卷085·晋纪七·太安二年",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "taian-two-zhouqi-jiaodong",
+      "label": "冬周玘起义兵江东讨冰",
+      "year": 303,
+      "yearAccuracy": "exact",
+      "yearNote": "惠帝纪系周玘起义讨石冰于太安二年十一月丙寅，通鉴卷085作十二月，纪传小异，年同为303。",
+      "note": "周玘潜结前南平内史王矩，共推吴兴太守顾秘都督扬州九郡军事，江东人士同起义兵，斩冰所置吴兴太守区山及诸长史；冰遣将羌毒率数万人距玘，玘临阵斩之；冰自临淮退趣寿阳，征东将军刘准遣广陵度支陈敏击冰。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷004·惠帝纪·太安二年",
+          "kind": "classic"
+        },
+        {
+          "work": "晋书",
+          "part": "卷058·周玘传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "yongxing-one-si",
+      "label": "永兴元年三月兵败被张统所杀",
+      "year": 304,
+      "yearAccuracy": "exact",
+      "yearNote": "通鉴卷085永兴元年「三月，冰北走，投封云，云司马张统斩冰及云以降，扬、徐二州平」。",
+      "note": "陈敏与冰战数十合、以少击众每战皆克，遂与周玘合攻冰于建康；三月冰北走投封云，封云司马张统斩冰及云以降，扬徐二州平；周玘、贺循皆散众还家，朝廷以陈敏为广陵相。",
+      "sources": [
+        {
+          "work": "资治通鉴",
+          "part": "卷085·晋纪七·永兴元年",
+          "kind": "classic"
+        },
+        {
+          "work": "晋书",
+          "part": "卷058·周玘传",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
       "work": "资治通鉴",

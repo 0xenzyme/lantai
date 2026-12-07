@@ -21,9 +21,126 @@
       "lane": "end"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "bo-luo-ni-du",
+      "target": "huo-ji-zhan",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "兄弟，大和卓与小和卓木：兆惠传称二人分据叶尔羌、喀什噶尔相应为乱；乾隆二十四年八月同败奔巴达克山，同被素尔坦沙迁密室以二百人围杀刃馘以献（卷313·兆惠传，卷529·巴达克山）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "bo-luo-ni-du",
+      "target": "zhao-hui",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "乾隆二十三年兆惠授定边将军讨布拉呢敦、霍集占；布拉呢敦自喀什噶尔来援参与困兆惠黑水营，二十四年呼尔璊之战中创退回喀什噶尔，旋弃城同遁巴达克山（卷313·兆惠传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "bo-luo-ni-du",
+      "target": "qian-long",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "高宗以大小和卓叛命再出师：二十三年克库车、沙雅尔、阿克苏、乌什诸城，二十四年收和阗、喀什噶尔、叶尔羌诸城，二酋走死回部亦平，天山南路改归清朝管辖（卷76·地理志·新疆）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "bo-luo-ni-du",
+      "target": "zhang-ge-er",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "祖孙：波罗尼都次子萨木萨克逃入浩罕，浩罕藉其和卓木（圣裔）之名居为奇货；萨木萨克次子即张格尔，嘉庆二十五年由浩罕纠布鲁特寇边（卷529·属国四·浩罕）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
+  "experiences": [
+    {
+      "id": "bo-luo-ni-du-shifang-1755",
+      "label": "班第释囚使归喀什噶尔",
+      "year": 1755,
+      "yearAccuracy": "exact",
+      "note": "乾隆间准噶尔汗囚大和卓波罗泥都、小和卓霍集占于伊犁；二十年平伊犁，定北将军班第释波罗泥都囚使归喀什噶尔统其众，留霍集占于军。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷76·地理志·疏勒府",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "bo-luo-ni-du-kun-heishuiying-1758",
+      "label": "自喀什噶尔来援困黑水营",
+      "year": 1758,
+      "yearAccuracy": "exact",
+      "note": "乾隆二十三年兆惠授定边将军讨布拉呢敦、霍集占；霍集占三败保叶尔羌不出，布拉呢敦自喀什噶尔至助其困兆惠黑水营，与霍集占为长围数月，围久不下遣使请和兆惠不答。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷313·兆惠传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "bo-luo-ni-du-huermain-1759",
+      "label": "呼尔璊中创退回喀什噶尔",
+      "year": 1759,
+      "yearAccuracy": "exact",
+      "note": "二十四年正月富德帅师至呼尔璊转战五昼夜，阿里衮以驼马至乘夜分师两翼斫阵斩千余级；布拉呢敦出战中弹伤还喀什噶尔，兆惠自围中破垒出与诸军合。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷313·兆惠传",
+          "kind": "classic"
+        },
+        {
+          "work": "清史稿",
+          "part": "卷12·高宗本纪",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "bo-luo-ni-du-badakeshan-1759",
+      "label": "败奔巴达克山被缚杀",
+      "year": 1759,
+      "yearAccuracy": "exact",
+      "note": "乾隆二十四年八月博罗尼都、霍集占兄弟败奔巴达克山，富德以逆状谕示巴酋素尔坦沙令擒献；二贼窜锡克南村诡称假道往墨克大肆劫掠，素尔坦沙缚博罗尼都，迁霍集占兄弟密室以二百人围而杀之刃其馘以献，遂率部落十万户降。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷529·属国四·巴达克山",
+          "kind": "classic"
+        },
+        {
+          "work": "清史稿",
+          "part": "卷313·兆惠传",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
       "work": "清史稿",

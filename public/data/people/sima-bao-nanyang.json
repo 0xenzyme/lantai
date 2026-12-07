@@ -21,9 +21,153 @@
       "lane": "xijin"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "sima-bao-nanyang",
+      "target": "sima-mo",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "父子；模遇害后保收余部保有秦陇，承制置百官，愍帝崩后自称晋王（《晋书》卷037模传附保）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "sima-ye",
+      "target": "sima-bao-nanyang",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 313,
+      "notes": [
+        "愍帝拜保右丞相大都督陕西诸军事，建兴三年进位相国（《晋书》卷005）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "liu-yao",
+      "target": "sima-bao-nanyang",
+      "type": "rival",
+      "directed": false,
+      "since": 319,
+      "notes": [
+        "陈安自称秦州刺史称藩刘曜，保为曜势所逼南徙桑城；后保嗣瞻亦被送曜处所杀（《资治通鉴》卷091、《晋书》卷037）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "sima-bao-nanyang",
+      "target": "zhang-shi-qianliang",
+      "type": "peer",
+      "directed": false,
+      "since": 319,
+      "notes": [
+        "保自称晋王以寔为征西大将军开府仪同三司；保奔桑城投寔，寔声言护卫实拒之（《资治通鉴》卷091、《晋书》卷037）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
+  "experiences": [
+    {
+      "id": "yongjia-6-dasima",
+      "label": "行台奉秦王业为皇太子，保为大司马",
+      "year": 312,
+      "yearAccuracy": "exact",
+      "yearNote": "《资治通鉴》卷088系九月辛巳贾疋等奉秦王业为皇太子建行台于长安、以秦州刺史南阳王保为大司马于永嘉六年（312）。",
+      "note": "贾疋等败汉兵复长安，登坛告类建宗庙社稷，以阎鼎为太子詹事总摄百揆；保时为秦州刺史镇上邽，受大司马号。",
+      "sources": [
+        {
+          "work": "资治通鉴",
+          "part": "卷088·晋纪十·永嘉六年",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "jianxing-1-youxiang",
+      "label": "愍帝拜右丞相大都督陕西",
+      "year": 313,
+      "yearAccuracy": "exact",
+      "yearNote": "《晋书》卷005系五月壬辰以大司马南阳王保为右丞相大都督陕西诸军事于建兴元年（313）；《资治通鉴》卷088同记以琅邪王睿为左丞相、保为右丞相。",
+      "note": "诏书以周邵分陕为喻，令右丞相帅秦凉梁雍武旅三十万径诣长安扫除鲸鲵奉迎梓宫；寻进位相国。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷005·愍帝纪",
+          "kind": "classic"
+        },
+        {
+          "work": "资治通鉴",
+          "part": "卷088·晋纪十·建兴元年",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "jianxing-3-xiangguo",
+      "label": "进位相国",
+      "year": 315,
+      "yearAccuracy": "exact",
+      "yearNote": "《晋书》卷005系二月丙子进右丞相南阳王保为相国于建兴三年（315）；《资治通鉴》卷089建兴三年同记。",
+      "note": "与左丞相琅邪王睿并进：睿为丞相大都督督中外诸军事，保为相国，遥分陕辅而皆不能出关。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷005·愍帝纪",
+          "kind": "classic"
+        },
+        {
+          "work": "资治通鉴",
+          "part": "卷089·晋纪十一·建兴三年",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "taixing-2-cheng-jinwang",
+      "label": "自称晋王改元建康，以张寔为征西大将军",
+      "year": 319,
+      "yearAccuracy": "exact",
+      "yearNote": "《资治通鉴》卷091系南阳王保自称晋王改元建康置百官、以张寔为征西大将军开府仪同三司于太兴二年（319）。",
+      "note": "保承制置百官，陇右氐羌多归附；陈安自称秦州刺史降于汉又降于成，上邽大饥士众困迫，张春奉保奔南安、再奔桑城。",
+      "sources": [
+        {
+          "work": "资治通鉴",
+          "part": "卷091·晋纪十三·太兴二年",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "taixing-3-si",
+      "label": "为张春杨次幽杀（一云病薨），陈安以天子礼葬之",
+      "year": 320,
+      "yearAccuracy": "exact",
+      "yearNote": "《资治通鉴》卷091系张春杨次幽保杀之于太兴三年（320）五月；《晋书》卷037称是岁保病薨时年二十七，两说并存取320。",
+      "note": "张春奉保奔桑城将投凉州，张寔声言护卫实拒之；张春杨次幽保杀之。保无子，春立宗室司马瞻承保后；陈安攻春，瞻降安，安送瞻于刘曜，曜杀之。安迎保柩以天子礼葬上邽，谥曰元。",
+      "sources": [
+        {
+          "work": "资治通鉴",
+          "part": "卷091·晋纪十三·太兴三年",
+          "kind": "classic"
+        },
+        {
+          "work": "晋书",
+          "part": "卷037·南阳王模附子保",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
       "work": "资治通鉴",

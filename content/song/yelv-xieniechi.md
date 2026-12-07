@@ -37,7 +37,7 @@ experiences:
     label: 太祖即位，掌腹心部
     year: 916
     yearAccuracy: exact
-    event: qidan-jianguo
+    yearNote: 辽史卷1神册元年（916）太祖即皇帝位；事件未列其人故自书纪年。
     note: 早隶太祖幕下，尝有疾，太祖赐樽酒饮而愈，辽言酒樽曰「撒剌」，故诏易其字。太祖即皇帝位（卷1系神册元年），斜涅赤掌腹心部。
     sources:
       - work: 辽史
@@ -62,7 +62,7 @@ experiences:
     label: 从太子夜围忽汗城，鼓噪登陴破叛者
     year: 926
     yearAccuracy: exact
-    event: qidan-mie-bohai
+    yearNote: 辽史卷1天显元年（926）讨渤海、卷73载斜涅赤夜围忽汗城事，事件未列其人故自书纪年。
     note: 天显元年讨渤海，破扶余城，斜涅赤从太子大元帅率众夜围忽汗城，大諲譔降；既而复叛，命诸将分地攻之。诘旦，斜涅赤感励士伍，鼓噪登陴，敌震慑莫敢御，遂破之。
     sources:
       - work: 辽史

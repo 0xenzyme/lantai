@@ -20,9 +20,104 @@
       "lane": "literati"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "liu-taigong",
+      "target": "zhu-yun",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "刘台拱在都与学士朱筠、编修程晋芳、庶吉士戴震、学士邵晋涵、御史任大椿、给事中王念孙等交游，稽经考古旦夕讨论（卷481·儒林传二·刘台拱传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "zhu-yun",
+      "target": "hong-liangji",
+      "type": "mentor",
+      "directed": true,
+      "notes": [
+        "洪亮吉少孤贫力学，初佐安徽学政朱筠校文，继入陕西巡抚毕沅幕为校刊古书（卷356·洪亮吉传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
+  "experiences": [
+    {
+      "id": "zhu-yun-cheng-jinshi",
+      "label": "乾隆甲戌成进士",
+      "year": 1754,
+      "yearAccuracy": "exact",
+      "note": "乾隆甲戌即十九年成进士，选庶吉士，授编修；由赞善大考擢侍读学士，屡分校乡会试。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷485·文苑传二·朱筠",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "zhu-yun-dian-fujian-xiangshi",
+      "label": "典福建乡试",
+      "year": 1770,
+      "yearAccuracy": "exact",
+      "note": "庚寅即乾隆三十五年典福建乡试。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷485·文苑传二·朱筠",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "zhu-yun-du-anhui-xuezheng",
+      "label": "督安徽学政",
+      "year": 1771,
+      "yearAccuracy": "exact",
+      "note": "辛卯即乾隆三十六年督安徽学政；视学所至以人才、经术、名义为急务，汲引后进常若不及，因材施教，士多因以得名，时有朱门弟子之目。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷485·文苑传二·朱筠",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "zhu-yun-qing-kai-sikuguan",
+      "label": "奏请开局校辑永乐大典",
+      "yearAccuracy": "unknown",
+      "note": "诏求遗书，奏言翰林院藏永乐大典内多古书，请开局校辑；旋奉上谕派军机大臣为总裁，将大典择取缮写各自为书，每书校其得失撮举大旨叙于卷首，「将来书成，著名四库全书」，四库全书自此始；又请仿汉唐故事校正十三经文字勒石太学。本传不系年，据传文事在督学任内诏求遗书之际。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷485·文苑传二·朱筠",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "zhu-yun-chong-siku-zhuanxiu",
+      "label": "降编修充四库纂修官",
+      "yearAccuracy": "unknown",
+      "note": "未几坐事降编修，充四库全书纂修官，兼修日下旧闻考；高宗尝称筠学问文章殊过人，寻复督学福建。本传不系年。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷485·文苑传二·朱筠",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
       "work": "清史稿",

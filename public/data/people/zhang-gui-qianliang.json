@@ -20,9 +20,110 @@
       "lane": "shiliuguo"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "zhang-gui-qianliang",
+      "target": "zhang-shi-qianliang",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "父子：轨长子寔，永嘉二年轨命寔讨张镇、南击曹祛斩之，轨病中使其摄州事，卒表立寔为世子；州人推寔摄父位，愍帝授凉州刺史西平公（《晉書》卷086張軌·子寔；資治通鑑卷086永嘉二年）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "zhang-gui-qianliang",
+      "target": "zhang-mao",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "父子：茂为轨子，永嘉二年轨病风口不能言「使其子茂攝州事」；轨卒后寔遇害，州人推茂继主凉州（《資治通鑑》卷086永嘉二年；卷091太興三年；《晉書》卷086寔弟茂）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "wang-mi",
+      "target": "zhang-gui-qianliang",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "永嘉二年王弥入许昌逼洛阳，轨遣督护北宫纯将兵卫京师，纯募勇士百余突阵，弥兵大败走渡河；纯等又与汉刘聪战于河东败之；诏封轨西平郡公辞不受（《資治通鑑》卷086晉紀八永嘉二年）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "zhang-gui-qianliang",
+      "target": "sima-ye",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "奉愍帝正朔：建兴二年二月壬寅晋廷拜凉州刺史张轨太尉、封西平郡公，同年五月壬辰轨薨；本传载帝遣大鸿胚辛攀拜轨侍中太尉而轨固辞（《晉書》卷005孝愍帝紀建興二年；卷086張軌）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
+  "experiences": [
+    {
+      "id": "liangzhou-takeover",
+      "label": "永宁初出镇凉州",
+      "year": 301,
+      "yearAccuracy": "exact",
+      "yearNote": "《晉書》卷086「永寧初，出為護羌校尉、涼州刺史」，永寧元年即公元301年。",
+      "note": "轨以时方多难，阴图据河西，筮得《泰》之《观》称「霸者兆也」，求为凉州；到官即讨破反叛鲜卑，斩首万余级，威著西州；以宋配、阴充、氾瑗、阴澹为股肱谋主，征九郡胄子五百人立学校，始置崇文祭酒，春秋行乡射之礼。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷086·张轨",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "qinwang-luoyang-308",
+      "label": "遣北宫纯入卫洛阳，破王弥",
+      "year": 308,
+      "yearAccuracy": "exact",
+      "yearNote": "《資治通鑑》卷086（晉紀八）系於永嘉二年（308）：「張軌亦遣督護北宮純將兵衞京師」「北宮純募勇士百餘人突陳，彌兵大敗」「詔封張軌西平郡公，軌辭不受」。",
+      "note": "王弥入许昌、进逼洛阳，轨遣督护北宫纯将兵卫京师；纯募勇士百余人突阵，弥兵大败走渡河；北宫纯等又与汉刘聪战于河东败之；诏封轨西平郡公，轨辞不受，而岁时遣使贡献不绝。",
+      "sources": [
+        {
+          "work": "资治通鉴",
+          "part": "卷086·晋纪八·永嘉二年",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "jianxing-taiwei",
+      "label": "拜太尉封西平郡公",
+      "year": 314,
+      "yearAccuracy": "exact",
+      "yearNote": "《晉書》卷005帝紀建興二年「二月壬寅……涼州刺史張軌為太尉，封西平郡公」「五月壬辰，太尉、領護羌校尉、涼州刺史、西平公張軌薨」；本傳則載帝遣大鴻臚辛攀拜軌侍中、太尉，軌固辭，兩說並存。",
+      "note": "愍帝建兴二年二月壬寅，晋廷拜轨太尉、封西平郡公（本传记轨固辞）；同年五月壬辰，轨薨于凉州任上，遗令素棺薄葬，表立子寔为世子，谥武公。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷005·帝纪第五·孝愍帝纪",
+          "kind": "classic"
+        },
+        {
+          "work": "晋书",
+          "part": "卷086·张轨",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
       "work": "资治通鉴",

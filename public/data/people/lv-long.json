@@ -28,7 +28,32 @@
       "lane": "shiliuguo"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "lv-long",
+      "target": "yao-xing",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "隆安五年硕德伐后凉，隆惧而降，寻徙隆宗族于长安"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "lv-long",
+      "target": "lv-shao",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "从兄弟：隆为光之弟吕宝之子，与绍同为光之侄；绍之变开吕氏骨肉相残之局，纂后再传至于隆（《晉書》卷122呂隆載記「隆字永基，光弟寶之子也」）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

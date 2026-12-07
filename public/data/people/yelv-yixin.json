@@ -31,7 +31,60 @@
       "lane": "rival"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "yelv-renxian",
+      "target": "yelv-yixin",
+      "type": "rival",
+      "directed": false,
+      "since": 1065,
+      "notes": [
+        "咸雍元年与乙辛共知北院枢密事，乙辛恃宠不法，仁先抑之，由是见忌出为南京留守"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "yelv-hongji",
+      "target": "yelv-yixin",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 1055,
+      "notes": [
+        "道宗以乙辛先朝任使常召决疑议，清宁五年为南院枢密使；重元乱平拜北院枢密使赐平乱功臣，咸雍五年加守太师势震中外"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "xiao-guanyin",
+      "target": "yelv-yixin",
+      "type": "rival",
+      "directed": false,
+      "since": 1075,
+      "notes": [
+        "构陷。大康元年皇太子始预朝政法度修明，乙辛不得逞谋以事诬皇后；宫婢单登、教坊朱顶鹤诬后与惟一私，乙辛以闻，诏乙辛与张孝杰劾状因而实之，族诛惟一赐后自尽；十一月辛酉皇后被诬赐死。卷71·后妃传、卷110·耶律乙辛传、卷23·道宗纪"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "ma-renwang",
+      "target": "yelv-yixin",
+      "type": "rival",
+      "directed": false,
+      "since": 1101,
+      "notes": [
+        "昭雪之狱。「先是，枢密使乙辛窃弄威柄，卒害太子。及天祚嗣位，将报父仇，选人望与萧报恩究其事，人望平心以处，所活甚众」。卷105·马人望传"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "aliases": [

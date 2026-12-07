@@ -103,6 +103,43 @@
       "topicIds": [
         "qing"
       ]
+    },
+    {
+      "source": "jia-qing",
+      "target": "hong-liangji",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 1799,
+      "notes": [
+        "嘉庆四年仁宗亲政，大学士朱珪书起洪亮吉供职与修高宗实录；亮吉上书军机王大臣言事语戆，落职遣戍伊犁；明年诏释还，谕「亮吉所论，实足启沃朕心」，至戍甫百日赦还自号更生居士（卷356·洪亮吉传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "jia-qing",
+      "target": "lin-qing",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "嘉庆十八年九月戊寅林清党陈爽数十人突入紫禁城将逼内宫，仁宗下诏罪己称「大內突有非常之事」；辛巳首逆林清就擒，丙戌伏诛（卷16·仁宗本纪）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "cai-qian",
+      "target": "jia-qing",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "仁宗屡遣将剿办蔡牵：嘉庆十年蔡牵扰鹿耳门得旨追擒务获；十四年八月黑水洋合击，蔡牵落海淹毙，东南海盗息（卷16·仁宗本纪）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
     }
   ],
   "events": [
@@ -126,6 +163,78 @@
     "颙琰",
     "清仁宗",
     "嘉庆"
+  ],
+  "experiences": [
+    {
+      "id": "jia-qing-neishan-shouxi",
+      "label": "受禅接玺即皇帝位",
+      "year": 1796,
+      "yearAccuracy": "exact",
+      "note": "嘉庆元年丙辰春正月戊辰朔举行内禅，高宗御太和殿授玺，上即位，尊高宗为太上皇帝训政；朝政仍在训政之下。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷16·仁宗本纪",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "chuanchu-qiyi",
+      "label": "平川楚教匪",
+      "yearAccuracy": "unknown",
+      "event": "chuanchu-qiyi",
+      "note": "嘉庆元年仍在训政，已命宜绵、永保等分剿湖北教匪；亲政后中外陈奏直达御前，不许副封关会军机处，至三省余匪净尽。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷16·仁宗本纪",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "jia-qing-zhu-heshen",
+      "label": "亲政诛和珅",
+      "year": 1799,
+      "yearAccuracy": "exact",
+      "note": "嘉庆四年正月壬戌太上皇帝崩，上始亲政；丁卯大学士和珅及尚书福长安俱下狱鞫讯，丁丑和珅赐死于狱，籍其家，诏中外陈奏直达朕前。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷16·仁宗本纪",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "tianlijiao-qiyi",
+      "label": "平天理教起事",
+      "yearAccuracy": "unknown",
+      "event": "tianlijiao-qiyi",
+      "note": "嘉庆十八年九月滑县李文成聚众起事，林清党突入紫禁城；命温承惠佩钦差关防剿之，召杨遇春统兵北上，十二月滑城攻克宋元成等伏诛。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷16·仁宗本纪",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "jia-qing-haijiao-caiqian",
+      "label": "海盗蔡牵就歼",
+      "year": 1809,
+      "yearAccuracy": "exact",
+      "note": "嘉庆十四年九月己巳张师诚疏报王得禄、邱良功合剿海盗蔡牵，紧逼贼船冲断船尾，蔡牵落海淹毙，予王得禄子爵、邱良功男爵。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷16·仁宗本纪",
+          "kind": "classic"
+        }
+      ]
+    }
   ],
   "sources": [
     {

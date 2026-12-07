@@ -23,7 +23,45 @@
       "lane": "literati"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "he-jingming",
+      "target": "xu-zhenqing",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "祯卿登第后与何景明游；何李边徐并称四杰"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "he-jingming",
+      "target": "li-mengyang",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "同号七才子，天下语诗文必并称何李；后梦阳主摹仿景明主创造，各树坚垒，交游分左右袒"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "he-jingming",
+      "target": "liu-jin",
+      "type": "rival",
+      "directed": false,
+      "since": 1506,
+      "notes": [
+        "正德改元刘瑾窃柄，上书许进劝秉政毋挠语极激烈，坐罢官；梦阳下狱众莫敢直，景明上书吏部救之"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "works": [

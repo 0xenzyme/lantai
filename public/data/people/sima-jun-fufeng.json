@@ -20,9 +20,153 @@
       "lane": "xijin"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "sima-fu",
+      "target": "sima-jun-fufeng",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "叔侄；孚为宣帝次弟，骏为宣帝伏夫人子（《晋书》卷037、卷038宣五王传）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "sima-jun-fufeng",
+      "target": "sima-zhou-langya",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "同母兄弟，皆宣帝伏夫人所生（《晋书》卷038宣五王传叙伏夫人生亮伷京骏）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "sima-yan",
+      "target": "sima-jun-fufeng",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 277,
+      "notes": [
+        "咸宁三年遣讨树机能诸胡二十万口来降进征西大将军，徙封扶风王，太康初进骠骑将军（《晋书》卷038、《资治通鉴》卷080）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "sima-jun-fufeng",
+      "target": "sima-liang",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "兄弟，皆宣帝子；骏代亮镇关中，母伏太妃随亮在官，骏常委官定省（《晋书》卷038）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "sima-jun-fufeng",
+      "target": "xun-yi",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "荀顗难钟会《易》无互体，又与扶风王司马骏论仁孝孰先，见称于世（《晋书》卷039荀顗传）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
+  "experiences": [
+    {
+      "id": "taishi-4-shaobei",
+      "label": "与义阳王望击退丁奉芍陂",
+      "year": 268,
+      "yearAccuracy": "exact",
+      "yearNote": "《晋书》卷003武帝纪系十一月吴将丁奉等出芍陂于泰始四年（268），「安東將軍汝陰王駿與義陽王望擊走之」。",
+      "note": "骏时为汝阴王都督豫州诸军事；后迁都督扬州代石苞镇寿春，寻复督豫州还镇许昌，迁镇西大将军都督雍凉等州，代汝南王亮镇关中。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷003·武帝纪",
+          "kind": "classic"
+        },
+        {
+          "work": "晋书",
+          "part": "卷038·扶风武王骏",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "xianning-3-wenyang",
+      "label": "遣文鸯威慑树机能，徙封扶风王",
+      "year": 277,
+      "yearAccuracy": "exact",
+      "yearNote": "《资治通鉴》卷080系三月平虏护军文鸯督凉秦雍州诸军讨树机能破之、诸胡二十万口来降于咸宁三年（277）；卷038骏传称咸宁初遣众讨之斩三千余级进征西大将军，其年入朝徙封扶风王。",
+      "note": "骏善扶御劝督农桑，与士卒分役、僚佐将帅兵士人限田十亩具以表闻，诏普下州县；树机能侯弹勃欲劫佃兵，骏命文鸯各进屯以威之，机能遣所领二十部、弹勃面缚军门各遣质子，安定北地金城诸胡二十万口来降。",
+      "sources": [
+        {
+          "work": "资治通鉴",
+          "part": "卷080·晋纪二·咸宁三年",
+          "kind": "classic"
+        },
+        {
+          "work": "晋书",
+          "part": "卷038·扶风武王骏",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "taikang-3-jian-liuqi",
+      "label": "切谏留齐王攸不纳",
+      "year": 282,
+      "yearAccuracy": "exact",
+      "yearNote": "《资治通鉴》卷081系帝命齐王攸之国、扶风王骏与李喜羊琇王济甄德皆切谏于太康三年（282）。",
+      "note": "攸归藩之命下，骏表谏恳切，帝不纳；骏因发病，三年后薨。",
+      "sources": [
+        {
+          "work": "资治通鉴",
+          "part": "卷081·晋纪三·太康三年",
+          "kind": "classic"
+        },
+        {
+          "work": "晋书",
+          "part": "卷038·扶风武王骏",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "taikang-7-hong",
+      "label": "太康七年九月薨，西土树碑",
+      "year": 286,
+      "yearAccuracy": "exact",
+      "yearNote": "《晋书》卷003武帝纪「九月戊寅，驃騎將軍、扶風王駿薨」；《资治通鉴》卷081同系于太康七年（286）九月。",
+      "note": "追赠大司马加侍中假黄钺；西土闻其薨泣者盈路，百姓为之树碑，长老见碑无不下拜。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷003·武帝纪",
+          "kind": "classic"
+        },
+        {
+          "work": "资治通鉴",
+          "part": "卷081·晋纪三·太康七年",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
       "work": "晋书",

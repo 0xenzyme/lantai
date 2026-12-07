@@ -23,7 +23,32 @@
       "lane": "literati"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "shen-zhou",
+      "target": "wen-zhengming",
+      "type": "mentor",
+      "directed": true,
+      "notes": [
+        "徵明学画于沈周，皆父友也；后主风雅数十年"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "shen-zhou",
+      "target": "zhu-yunming",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "吴中自吴宽、王鏊以文章领袖馆阁，一时名士沈周、祝允明辈与并驰骋，文风极盛"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "works": [

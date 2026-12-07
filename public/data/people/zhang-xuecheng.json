@@ -20,7 +20,44 @@
       "lane": "literati"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "dai-zhen",
+      "target": "zhang-xuecheng",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "章学诚「尝与戴震、汪中同客冯廷丞署，廷丞甚敬礼之」；汪中亦谓国朝古学及戴震出而集其大成（卷485·章学诚传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "wang-zhong",
+      "target": "zhang-xuecheng",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "章学诚「尝与戴震、汪中同客冯廷丞署，廷丞甚敬礼之」（卷485·章学诚传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "shao-jinhan",
+      "target": "zhang-xuecheng",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "邵晋涵尝与会稽章学诚论修宋史宗旨，谓宋人门户之习语录庸陋之风诚可鄙，然其立身制行出于伦常日用何可废，学诚闻而耸然（卷481·儒林传二·邵晋涵传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "works": [
@@ -44,6 +81,48 @@
         {
           "work": "清史稿",
           "part": "卷146·艺文二",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
+  "experiences": [
+    {
+      "id": "zhang-xuecheng-jinshi",
+      "label": "乾隆四十三年进士",
+      "year": 1778,
+      "yearAccuracy": "exact",
+      "note": "乾隆四十三年进士，官国子监典籍；自少读书不甘为章句之学。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷485·文苑传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "zhang-xuecheng-zhujun-men",
+      "label": "继游朱筠门纵览群籍",
+      "yearAccuracy": "unknown",
+      "note": "本传不系年：从山阴、童钰游，习闻蕺山、南雷之说；熟于明季朝政始末，往往出于正史外；继游朱筠门，筠藏书甚富，因得纵览群籍与名流相讨论，学益宏富。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷485·文苑传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "zhang-xuecheng-wenshitongyi",
+      "label": "著文史通义、与戴震汪中同客冯廷丞署",
+      "yearAccuracy": "unknown",
+      "note": "本传不系年：著文史通义、校雠通义，推原官礼而有得于向、歆父子之传，立论多前人所未发；尝与戴震、汪中同客冯廷丞署，廷丞甚敬礼之；所修和州、亳州、永清县诸志皆得体要，为世所推。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷485·文苑传",
           "kind": "classic"
         }
       ]

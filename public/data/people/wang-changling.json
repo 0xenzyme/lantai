@@ -36,10 +36,48 @@
       "lane": "literati"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "meng-hao-ran",
+      "target": "wang-changling",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "旧唐书文苑传并举：开元天宝间知名文士崔颢、王昌龄、高适、孟浩然，皆名位不振"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    },
+    {
+      "source": "gao-shi",
+      "target": "wang-changling",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "旧唐书文苑传并举四人，唯高适官达自有传"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    },
+    {
+      "source": "cui-hao-754",
+      "target": "wang-changling",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "旧唐书并称开元天宝知名文士，汴州崔颢与京兆王昌龄名位俱不显"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    }
+  ],
   "events": [],
   "collections": [
-    "shengtang-shiren"
+    "shengtang-shiren",
+    "tang-bianzai-shiren"
   ],
   "aliases": [
     "王昌龄",

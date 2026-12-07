@@ -24,12 +24,176 @@
       "lane": "general"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "ming-rui",
+      "target": "zhao-hui",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "准部回部同役：乾隆二十一年同征阿睦尔撒纳（明瑞以领队大臣有功擢参赞，兆惠解定边右副将军印自伊犁逐捕）；二十四年同征霍集占（明瑞复有功赐双眼花翎，兆惠为定边将军）后并图形紫光阁（卷327·明瑞传，卷313·兆惠传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "zhao-hui",
+      "target": "qian-long",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "乾隆十三年赴金川督粮运、十九年协理北路军务、二十一年授定边右副将军逐捕阿睦尔撒纳、二十三年授定边将军讨回部；二十五年师还上幸良乡行郊劳礼图形紫光阁；二十九年卒上临其丧赠太保谥文襄（卷313·兆惠传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "a-mu-er-sa-na",
+      "target": "zhao-hui",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "乾隆二十年阿睦尔撒纳叛陷伊犁，兆惠移驻巴里坤兼督台站；二十一年自伊犁率五百人逐捕，转战鄂垒扎拉图、库图齐、达勒奇，后诇知其窜入俄罗斯乃还师（卷313·兆惠传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "huo-ji-zhan",
+      "target": "zhao-hui",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "黑水营之围对手：乾隆二十三年兆惠代将讨回部，仅以四百兵薄叶尔羌渡黑水桥圮，霍集占挟数千骑出击鏖战五昼夜，兆惠面胫皆伤筑垒掘濠自卫，被长围数月（卷313·兆惠传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "liu-tongxun",
+      "target": "zhao-hui",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "同为乾隆朝阁臣：二十六年兆惠协办大学士，二十七年偕大学士刘统勋勘江南运河，二十八年又勘直隶海口疏天津静海诸县水道（卷313·兆惠传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "bo-luo-ni-du",
+      "target": "zhao-hui",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "乾隆二十三年兆惠授定边将军讨布拉呢敦、霍集占；布拉呢敦自喀什噶尔来援参与困兆惠黑水营，二十四年呼尔璊之战中创退回喀什噶尔，旋弃城同遁巴达克山（卷313·兆惠传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "aliases": [
     "和甫",
     "文襄"
+  ],
+  "experiences": [
+    {
+      "id": "zhao-hui-jinchuan-duliangyun-1748",
+      "label": "赴金川督粮运",
+      "year": 1748,
+      "yearAccuracy": "exact",
+      "note": "乾隆十三年命兼领户部侍郎赴金川督粮运，疏论粮运事并言诸将惟乌尔登、哈攀龙勇往及诸省遣兵多不实，上命告经略傅恒核实；师还命核军需。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷313·兆惠传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "zhao-hui-zhuibu-amei-1756",
+      "label": "解副将军印率五百人追剿",
+      "year": 1756,
+      "yearAccuracy": "exact",
+      "note": "先于十八年赴西藏防准噶尔，十九年协理北路军务并督粮运，二十年移驻巴里坤；二十一年师收复伊犁，上逮策楞并解扎拉丰阿定边右副将军职以授兆惠，自伊犁将五百人逐捕，鄂垒扎拉图大败达什策零，转战库图齐、达勒奇杀贼数千。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷313·兆惠传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "zhao-hui-tenigeer-1757",
+      "label": "特讷格尔被围封武毅伯",
+      "year": 1757,
+      "yearAccuracy": "exact",
+      "note": "乾隆二十二年正月至乌鲁木齐，诸贼会合日数十战马且尽，步行冰雪中至特讷格尔被围；事闻上嘉其奋勇封一等武毅伯，授户部尚书、镶白旗汉军都统、领侍卫内大臣。围解后追捕巴雅尔至穆垒河源。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷313·兆惠传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "zhao-hui-heishuiying-1758",
+      "label": "黑水营之围",
+      "year": 1758,
+      "yearAccuracy": "exact",
+      "note": "乾隆二十三年授定边将军讨布拉呢敦、霍集占；雅尔哈善坐库车失事被逮命兆惠代将，仅以四百兵自乌什行千五百里薄叶尔羌；渡黑水桥圮，霍集占挟数千骑出，鏖战五昼夜兆惠面胫皆伤，收兵筑垒掘濠自卫；长围数月敌引水灌营于下游开沟泄之，掘井得泉发地得粟。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷313·兆惠传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "zhao-hui-huermain-1759",
+      "label": "呼尔璊解围回部平",
+      "year": 1759,
+      "yearAccuracy": "exact",
+      "note": "二十四年正月富德帅师至呼尔璊转战五昼夜，阿里衮送马至合军再战，布拉呢敦中创还喀什噶尔；兆惠自围中望见火光知援集，率余军破垒出与诸军相合，二酋弃城同遁巴达克山；兆惠抚定喀什噶尔画疆界定贡赋铸泉币。二十五年二月师还，上幸良乡行郊劳礼图形紫光阁。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷313·兆惠传",
+          "kind": "classic"
+        },
+        {
+          "work": "清史稿",
+          "part": "卷12·高宗本纪",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "zhao-hui-xieban-daxueshi-1764",
+      "label": "协办大学士卒谥文襄",
+      "year": 1764,
+      "yearAccuracy": "exact",
+      "note": "乾隆二十六年七月命协办大学士兼领刑部，二十七年偕大学士刘统勋勘江南运河，二十八年勘直隶海口疏天津静海水道；二十九年十一月卒，上临其丧赠太保谥文襄，嘉庆元年十一月配享太庙。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷313·兆惠传",
+          "kind": "classic"
+        }
+      ]
+    }
   ],
   "sources": [
     {

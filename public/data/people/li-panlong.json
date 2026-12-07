@@ -22,7 +22,56 @@
       "lane": "literati"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "li-panlong",
+      "target": "wang-shizhen",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "李攀龙、王世贞辈文主秦汉诗规盛唐，天下推李何王李为四大家；二人与王宗沐辈以诗文相友善"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "wang-shenzhong",
+      "target": "li-panlong",
+      "type": "mentor",
+      "directed": true,
+      "notes": [
+        "攀龙，慎中提学山东时所赏拔者也"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "li-panlong",
+      "target": "wang-shenzhong",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "慎中、顺之辈文宗欧曾，攀龙世贞后起力排之，卒不能掩"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "li-panlong",
+      "target": "tang-shunzhi",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "王唐文宗欧曾，攀龙世贞力排之；嘉靖后七子与唐宋派相抗"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "works": [

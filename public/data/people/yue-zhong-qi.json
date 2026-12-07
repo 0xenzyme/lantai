@@ -25,11 +25,171 @@
       "lane": "general"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "nian-gengyao",
+      "target": "yue-zhong-qi",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 1723,
+      "notes": [
+        "雍正元年师讨青海，抚远大将军年羹尧请以钟琪参赞军事，将六千人出归德堡抚定诸番部；三年四月解羹尧兵柄改授杭州将军，命钟琪上奋威将军印署川陕总督尽护诸军（卷296·岳钟琪传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "yong-zheng",
+      "target": "yue-zhong-qi",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "世宗屡奖其忠诚遂命专征：授奋威将军十五日定青海、署川陕总督、八年宁远大将军出西路；成都讹言将反，世宗谕「鍾琪懋著勳勞，朕故任以要地，付之重兵」；十年坐失宜尽夺官爵交兵部拘禁，十二年拟斩决改监候（卷296·岳钟琪传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "yue-zhong-qi",
+      "target": "qian-long",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "乾隆十三年大金川久无功，高宗命起复予总兵衔至军即授四川提督，复封三等公赐号威信，免西征追偿银七十余万；御制怀旧诗列五功臣称「三朝武臣巨擘」；十九年三月四川提督岳钟琪卒（卷296·岳钟琪传，卷11·高宗本纪）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "fu-heng",
+      "target": "yue-zhong-qi",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "乾隆十三年金川之役傅恒代讷亲为经略用其策；钟琪自党坝攻康八达大破贼，请于傅恒以十三骑入勒乌围开谕，莎罗奔、郎卡出降；传末论曰「大金川之役，傅恆倚以成功」（卷296·岳钟琪传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "ce-wang-a-la-bu-tan",
+      "target": "yue-zhong-qi",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "康熙五十七八年策妄遣其将策凌敦多卜袭西藏，岳钟琪先驱定里塘、巴塘，五十九年随噶尔弼入拉萨大破西藏兵，策凌敦多卜败走西藏平（卷296·岳钟琪传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "luo-bu-cang-dan-jin",
+      "target": "yue-zhong-qi",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "雍正二年诏以岳钟琪为奋威将军专征青海；钟琪侦罗卜藏丹津走乌兰木和尔分兵驰击，擒其母阿尔泰，丹津偕贼党分道窜，走准噶尔（卷9·世宗本纪，卷522·青海额鲁特）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "aliases": [
     "威信公"
+  ],
+  "experiences": [
+    {
+      "id": "yue-zhong-qi-litang-qianqu-1719",
+      "label": "前驱里塘抚定巴塘",
+      "year": 1719,
+      "yearAccuracy": "exact",
+      "note": "康熙五十八年准噶尔策妄阿喇布坦遣其将策凌敦多卜袭西藏，都统法喇督兵出打箭炉檄钟琪前驱；至里塘诛不受命之第巴，巴塘第巴惧献户籍，乍丫、察木多、察哇诸番目皆顺命。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷296·岳钟琪传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "yue-zhong-qi-lasa-1720",
+      "label": "随噶尔弼入藏破敌",
+      "year": 1720,
+      "yearAccuracy": "exact",
+      "note": "康熙五十九年定西将军噶尔弼师自拉里入仍令前驱；选军中通西藏语者三十人间行至洛隆宗斩准噶尔使者番众请降，督兵渡江直薄拉萨大破西藏兵擒内应喇嘛四百余，策凌敦多卜败走西藏平。六十年师还授左都督擢四川提督，讨定郭罗克三部。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷296·岳钟琪传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "yue-zhong-qi-qinghai-1724",
+      "label": "奋威将军十五日定青海",
+      "year": 1724,
+      "yearAccuracy": "exact",
+      "note": "雍正元年师讨青海，抚远大将军年羹尧请以钟琪参赞军事；二年授奋威将军趣进兵，出南路一昼夜驰三百里薄额穆纳布隆吉尔，擒阿尔布坦温布并罗卜藏丹津母女，罗卜藏丹津易妇人服以遁；出师十五日斩八万余级，青海平，授三等公赐黄带。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷296·岳钟琪传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "yue-zhong-qi-ningyuan-jiangjun-1730",
+      "label": "宁远大将军出西路",
+      "year": 1730,
+      "yearAccuracy": "exact",
+      "note": "雍正三年署川陕总督寻真除，兼甘肃巡抚；八年讨噶尔丹策零，以钟琪为宁远大将军屯巴里坤出西路，筑东西二城备储胥简卒伍；五月召诣京师授方略，准噶尔乘间以二万余人犯科舍图牧厂尽驱驼马。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷296·岳钟琪传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "yue-zhong-qi-duo-guanju-1732",
+      "label": "坐失宜夺官爵拘禁",
+      "year": 1732,
+      "yearAccuracy": "exact",
+      "note": "雍正十年正月后用兵失宜，大学士鄂尔泰等劾钟琪专制边疆智不能料敌勇不能歼敌，降三等侯削少保护大将军印；张广泗代为副将军又劾其调兵筹饷种种失宜，尽夺官爵交兵部拘禁。十二年大学士等奏拟斩决，上改监候；乾隆二年释归。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷296·岳钟琪传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "yue-zhong-qi-jinchuan-1748",
+      "label": "起复四川提督平金川",
+      "year": 1748,
+      "yearAccuracy": "exact",
+      "note": "乾隆十三年师征大金川久无功，三月高宗命起钟琪予总兵衔，至军即授四川提督赐孔雀翎；傅恒代讷亲为经略用其党坝直捣之策，自党坝攻康八达山梁大破贼，请于傅恒以十三骑入勒乌围开谕，莎罗奔率郎卡出降，复封三等公赐号威信。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷296·岳钟琪传",
+          "kind": "classic"
+        }
+      ]
+    }
   ],
   "sources": [
     {

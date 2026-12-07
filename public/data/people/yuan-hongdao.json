@@ -21,9 +21,60 @@
       "lane": "literati"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "xu-wei",
+      "target": "yuan-hongdao",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "公安袁宏道游越中得渭残帙示陶望龄，相与激赏，刻其集行世，渭名始大"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "wang-shizhen",
+      "target": "yuan-hongdao",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "宏道力排王李之学，益矫以清新轻俊，学者多舍王李从之目为公安体；宗李何王李者稍衰"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "yuan-hongdao",
+      "target": "yuan-zongdao",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "兄弟，明史称与兄宗道弟中道并有才名时称三袁"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "yuan-hongdao",
+      "target": "yuan-zhongdao",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "兄弟，公安体三袁之行末"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    }
+  ],
   "events": [],
-  "collections": [],
+  "collections": [
+    "gongan-sanyuan"
+  ],
   "works": [
     {
       "id": "yuan-hongdao-shiwenji",

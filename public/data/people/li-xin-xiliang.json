@@ -20,9 +20,111 @@
       "lane": "shiliuguo"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "li-gao",
+      "target": "li-xin-xiliang",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "父子：暠寝疾遗命宋繇善训世子，二月暠卒，官属奉歆为大都督大将军凉公领凉州牧，改元嘉兴，谥暠武昭王（《資治通鑑》卷118義熙十三年417年；《晉書》卷087涼後主歆）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "li-xin-xiliang",
+      "target": "li-xun-xiliang",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "兄弟：歆败死蓼泉，弟恂与翻、预、密、眺、亮西奔敦煌，恂后入敦煌继西凉之统（《資治通鑑》卷119永初元年420年；《晉書》卷087）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
+  "experiences": [
+    {
+      "id": "li-xin-xiliang-siwei-jiaxing",
+      "label": "李暠卒，歆嗣凉公位改元嘉兴",
+      "year": 417,
+      "yearAccuracy": "exact",
+      "yearNote": "《资治通鉴》卷118系于义熙十三年（417）：「二月，暠卒，官屬奉世子歆為大都督、大將軍、涼公……大赦，改元嘉興」。",
+      "note": "凉武昭王李暠寝疾，遗命长史宋繇善训世子；二月暠卒，官属奉世子歆为大都督、大将军、凉公、领凉州牧，大赦改元嘉兴，尊母尹氏为太后，以宋繇录三府事，谥暠武昭王，西凉二代之局自此开。",
+      "sources": [
+        {
+          "work": "资治通鉴",
+          "part": "卷118·晋纪四十·义熙十三年",
+          "kind": "classic"
+        },
+        {
+          "work": "晋书",
+          "part": "卷087·凉后主歆",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "li-xin-xiliang-jiezhi-liaoquan",
+      "label": "蓼泉设伏反噬，歆大破蒙逊",
+      "year": 417,
+      "yearAccuracy": "exact",
+      "yearNote": "《资治通鉴》卷118同系于义熙十三年（417）；《晋书》卷087载其临阵先登、追奔百余里。",
+      "note": "河西王沮渠蒙逊遣张掖太守沮渠广宗诈降诱歆，歆发兵应之；蒙逊将兵三万伏于蓼泉，歆觉之引兵还，蒙逊追之，歆与战于解支涧大破之，斩首七千余级；《晋书》本传称歆临阵先登、追击百余里俘斩七千余人，蒙逊城建康置戍而还。",
+      "sources": [
+        {
+          "work": "资治通鉴",
+          "part": "卷118·晋纪四十·义熙十三年",
+          "kind": "classic"
+        },
+        {
+          "work": "晋书",
+          "part": "卷087·凉后主歆",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "li-xin-xiliang-zhangtishun-jianzhi",
+      "label": "蒙逊伐凉，张体顺固谏乃止",
+      "year": 418,
+      "yearAccuracy": "exact",
+      "yearNote": "《资治通鉴》卷118系于义熙十四年（418）。",
+      "note": "蒙逊复引兵伐凉，歆将拒之，左长史张体顺固谏乃止；蒙逊芟其秋稼而还。是岁朝廷诏以歆为都督高昌等七郡诸军事、征西将军、酒泉公，西凉仍以酒泉、敦煌一隅支应北凉岁岁之逼。",
+      "sources": [
+        {
+          "work": "资治通鉴",
+          "part": "卷118·晋纪四十·义熙十四年",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "li-xin-xiliang-huaicheng-liaoquan",
+      "label": "贪功袭张掖，怀城败死蓼泉",
+      "year": 420,
+      "yearAccuracy": "exact",
+      "yearNote": "《资治通鉴》卷119系于宋永初元年（420）。",
+      "note": "蒙逊露布诈称已克浩亹将攻黄谷，诱歆乘虚袭张掖；太后尹氏、宋繇、张体顺切谏皆不听，歆将步骑三万东出，中计入都渎涧，战于怀城大败；左右劝还保酒泉，歆以「吾違老母之言以取敗，不殺此胡，何面目復見我母」勒兵再战蓼泉，为蒙逊所杀，诸弟西奔敦煌，蒙逊遂入酒泉。",
+      "sources": [
+        {
+          "work": "资治通鉴",
+          "part": "卷119·宋纪一·永初元年",
+          "kind": "classic"
+        },
+        {
+          "work": "晋书",
+          "part": "卷087·凉后主歆",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
       "work": "晋书",

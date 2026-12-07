@@ -21,9 +21,121 @@
       "lane": "dongjin"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "sima-rui",
+      "target": "kong-yu-jin",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "永嘉中元帝以安东将军镇扬土命愉为参军；建兴初愉出应召为丞相掾、参丞相军事（《晉書》卷078孔愉傳）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "kong-yu-jin",
+      "target": "wang-dao",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "刁协刘隗用事王导见疏，愉陈导忠贤有佐命之勋事无大小皆宜咨访；后谏导勿以赵胤为护军，导不从，愉为导所衔（《晉書》卷078）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "kong-yu-jin",
+      "target": "wen-qiao",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "苏峻平后愉诣石头温峤，峤执愉手流涕曰「能持古人之节，岁寒不凋者，唯君一人耳」（《晉書》卷078）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
+  "experiences": [
+    {
+      "id": "kongyu-chuzhao-313",
+      "label": "建兴初出应召参丞相军事",
+      "year": 313,
+      "yearAccuracy": "exact",
+      "yearNote": "建兴元年为313；本传云「时年已五十矣」，由此可约推其生年，非本传直载，不作生年断定。",
+      "note": "永嘉中元帝以安东将军镇扬土命愉为参军，邦族寻求莫知所在；建兴初始出应召，为丞相掾仍除驸马都尉、参丞相军事，时年已五十矣。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷078·孔愉传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "kongyu-shouzongmiao-328",
+      "label": "苏峻乱中朝服守宗庙",
+      "year": 328,
+      "yearAccuracy": "approx",
+      "yearNote": "苏峻之乱在咸和二年至四年（327-329），守宗庙事本传未系日，approx系于328台城陷后。",
+      "note": "苏峻反，愉朝服守宗庙；峻平后愉往石头诣温峤，峤执愉手流涕曰「天下丧乱，忠孝道废，能持古人之节，岁寒不凋者，唯君一人耳」。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷078·孔愉传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "kongyu-gurang-333",
+      "label": "咸和八年固让禀赐谏赵胤",
+      "year": 333,
+      "yearAccuracy": "exact",
+      "note": "诏尚书令陆玩、左仆射愉给亲信禀赐，愉上疏固让，极言强寇未殄政烦役重百姓困苦宜并官省职贬食节用；王导闻而非之；后导欲以赵胤为护军，愉谓导曰「中興以來，處此官者，周伯仁、應思遠耳。今誠乏才，豈宜以趙胤居之邪」，导不从，愉为导所衔。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷078·孔愉传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "kongyu-jiubei-340",
+      "label": "修复句章旧陂",
+      "year": 340,
+      "yearAccuracy": "approx",
+      "yearNote": "本传未系年；愉卒于咸康八年（342），出镇会稽当在咸康中，approx系于340前后。",
+      "note": "出为镇军将军、会稽内史；句章县有汉时旧陂毁废数百年，愉自巡行修复故堰溉田二百余顷皆成良业；在郡三年营山阴侯山宅草屋数间，便弃官居之。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷078·孔愉传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "kongyu-zu-342",
+      "label": "咸康八年卒谥贞",
+      "year": 342,
+      "yearAccuracy": "exact",
+      "note": "年七十五，咸康八年卒；赠车骑将军、开府仪同三司，谥曰贞；遗令敛以时服，乡邑义赙一不得受。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷078·孔愉传",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
       "work": "晋书",

@@ -24,11 +24,176 @@
       "lane": "consort"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "long-ke-duo",
+      "target": "tong-guo-wei",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "父子，一等公佟国维子、孝懿仁皇后弟（卷295·隆科多传：一等公佟國維子；卷167·世爵表：隆科多佟國維子康熙六十一年襲）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "tong-guo-gang",
+      "target": "tong-guo-wei",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "兄弟，同为佟图赖子；乌阑布通之役兄国纲战殁，国维自山腰出贼后击之（卷281·佟国纲传，卷287·佟国维传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "kang-xi",
+      "target": "tong-guo-wei",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "舅甥，孝康章皇后幼弟、孝懿仁皇后之父，圣祖谕称「爾乃國舅，又為大臣」（卷287·佟国维传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "ga-er-dan",
+      "target": "tong-guo-wei",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "康熙二十九年乌阑布通与兄国纲并率左翼兵进战，三十五年、三十六年复随圣祖亲征噶尔丹（卷287·佟国维传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "tong-guo-wei",
+      "target": "yun-si",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "康熙四十七年废储后首陈速赐睿断，诸大臣因保奏允禩，圣祖责其「肆出大言」促成举允禩风波（卷287·佟国维传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "ma-qi",
+      "target": "tong-guo-wei",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "四十七年冬集议建储，马齐先至言众有欲举八阿哥者；四十八年正月圣祖诘孰先举允禩，实出大学士马齐（卷287·佟国维传、马齐传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "aliases": [
     "佟佳氏"
+  ],
+  "experiences": [
+    {
+      "id": "tongguowei-neidachen",
+      "label": "康熙九年授内大臣",
+      "year": 1670,
+      "yearAccuracy": "exact",
+      "note": "顺治间授一等侍卫，康熙九年授内大臣。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷287·列传七十四·佟国维",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "tongguowei-fa-wuyingxiong",
+      "label": "三桂反后揭发吴应熊京师谋乱",
+      "year": 1674,
+      "yearAccuracy": "approx",
+      "yearNote": "本传系于康熙九年至二十一年叙事之间、吴三桂反后，不著月日；据卷166、卷171吴应熊以三桂反于康熙十三年诛，此事发觉当在十三年前后，故标 approx。",
+      "note": "吴三桂反，子应熊以额驸居京师谋为乱，以红帽为号；国维发其事，命率侍卫三十人捕治，获十余人械送刑部诛之。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷287·列传七十四·佟国维",
+          "kind": "classic"
+        },
+        {
+          "work": "清史稿",
+          "part": "卷166·表六·公主表",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "tongguowei-lingshiwei-neidachen",
+      "label": "康熙二十一年授领侍卫内大臣、议政大臣",
+      "year": 1682,
+      "yearAccuracy": "exact",
+      "note": "康熙二十一年授领侍卫内大臣、议政大臣；二十八年推孝懿仁皇后恩封一等公。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷287·列传七十四·佟国维",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "tongguowei-wulanbutong",
+      "label": "乌阑布通率左翼进战、兄国纲战没",
+      "year": 1690,
+      "yearAccuracy": "exact",
+      "note": "康熙二十九年参赞抚远大将军裕亲王军务，次乌阑布通，与兄都统国纲并率左翼兵进战；国纲战没，国维自山腰出贼后击之，溃遁。师还以未穷追，部议夺官，命罢议政大臣镌四级留任。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷287·列传七十四·佟国维",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "tongguowei-congzheng-geerdan",
+      "label": "再随圣祖亲征噶尔丹",
+      "year": 1696,
+      "yearAccuracy": "exact",
+      "note": "康熙三十五年从上征噶尔丹出独石口，以驼运稽迟请罪获宽免；三十六年复从征，噶尔丹窜死，叙功还所镌级；四十三年以老解任。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷287·列传七十四·佟国维",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "tongguowei-qing-su-duan",
+      "label": "四十七年废储后奏请速断",
+      "year": 1708,
+      "yearAccuracy": "exact",
+      "note": "康熙四十七年皇太子允礽以病废幽禁，国维奏请速赐睿断；上命诸大臣保奏可立为皇太子者，诸大臣举允禩，上愈不懌；四十八年正月召国维诘先众陈奏之意，国维引罪，圣祖谕不欲诛戮而责其使诸臣恐惧保奏。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷287·列传七十四·佟国维",
+          "kind": "classic"
+        }
+      ]
+    }
   ],
   "sources": [
     {

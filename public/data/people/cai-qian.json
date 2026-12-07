@@ -22,9 +22,82 @@
       "lane": "end"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "cai-qian",
+      "target": "ruan-yuan",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "巡抚阮元与李长庚议夷艇高大、水师战舰不能制，集捐十余万金造大舰三十号曰霆船配炮四百余，连败蔡牵等于海上；后又与王得禄邱良功同心灭贼（卷350·邱良功传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "cai-qian",
+      "target": "jia-qing",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "仁宗屡遣将剿办蔡牵：嘉庆十年蔡牵扰鹿耳门得旨追擒务获；十四年八月黑水洋合击，蔡牵落海淹毙，东南海盗息（卷16·仁宗本纪）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
+  "experiences": [
+    {
+      "id": "cq-fleet-arms-unknown",
+      "label": "与霆船相抗于浙闽洋面",
+      "yearAccuracy": "unknown",
+      "note": "蔡牵畏霆船贿托闽商造更大艇；阮元与李长庚议夷艇高大、水师战舰不能制，集捐十余万金赴闽造大舰三十号曰霆船，铸大炮四百余配之，连败蔡牵等于海上，军威大振。原典未系年。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷350·邱良功传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "cq-taiwan-zhenhaiwang-1806",
+      "label": "犯台湾，自号镇海王",
+      "year": 1806,
+      "yearAccuracy": "exact",
+      "note": "嘉庆十一年正月，蔡牵合百余艘犯台湾，结土匪万余攻府城，自号镇海王，沉舟鹿耳门阻援兵；李长庚遣许松年、王得禄绕道入攻洲仔尾连败之，二月牵乘风潮夺鹿耳门逸。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷350·邱良功传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "cq-heishuiyang-1809",
+      "label": "渔山黑水洋合击，裂船自沉",
+      "year": 1809,
+      "yearAccuracy": "exact",
+      "note": "嘉庆十四年八月，浙江提督邱良功偕王得禄合击蔡牵于定海渔山外洋，乘上风逼之，追逾黑水洋环攻累日；良功以己舟逼牵舟两篷相结死斗，闽师继之，牵遂裂船自沉；仁宗本纪书蔡牵落海淹毙，予王得禄子爵、邱良功男爵。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷350·邱良功传",
+          "kind": "classic"
+        },
+        {
+          "work": "清史稿",
+          "part": "卷16·仁宗本纪",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
       "work": "清史稿",

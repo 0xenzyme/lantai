@@ -35,7 +35,47 @@
       "lane": "general"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "li-yuan",
+      "target": "liu-hongji",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 617,
+      "notes": [
+        "会高祖镇太原遂自结托，义兵将举召募二千人，伏甲于厅事后执王威、高君雅"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    },
+    {
+      "source": "li-shimin",
+      "target": "liu-hongji",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 617,
+      "notes": [
+        "察太宗有非常之度尤委心焉，大蒙亲礼，出则连骑，入同卧起；从破宋老生、斩首于霍邑"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    },
+    {
+      "source": "liu-hongji",
+      "target": "yin-kaishan",
+      "type": "peer",
+      "directed": false,
+      "since": 617,
+      "notes": [
+        "与统军刘弘基率兵六万屯长安故城，击破隋将卫孝节"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    }
+  ],
   "events": [],
   "collections": [
     "lingyange-ershisi-gongchen"

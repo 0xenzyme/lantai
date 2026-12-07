@@ -21,7 +21,44 @@
       "lane": "general"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "duo-long-a",
+      "target": "li-xuyi",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "咸丰十年率万人屯青草塥居安庆桐城之间，与多隆阿夹击陈玉成援军于挂车河，尽破棠梨山、尊上庵、香铺街、望鹤墩贼垒，追奔二十余里（卷408·李续宜传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "duo-long-a",
+      "target": "hong-ren-gan",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "多隆阿自桐城挂车河进攻安庆援寇林绍璋等，逼溺菜子湖无数；后再破玉成、洪仁玕挂车河八垒，仁玕随玉成败奔桐城（卷475·洪秀全传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "chen-yu-cheng",
+      "target": "duo-long-a",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "咸丰十一年挂车河、棋盘岭八垒为多隆阿设伏所破；同治元年四月戊寅多隆阿军克庐州，玉成遁寿州境被苗沛霖诱擒（卷21·穆宗本纪一，卷475·洪秀全传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

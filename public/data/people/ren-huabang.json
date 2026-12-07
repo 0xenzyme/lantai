@@ -21,9 +21,88 @@
       "lane": "end"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "lai-wenguang",
+      "target": "ren-huabang",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "东捻任、赖合股：同治五年十二月己丑郭松林等大破任、赖诸匪于德安；六年正月任、赖诸匪窜孝感，十一月赣榆之役任柱伏诛、赖文光旋亦被获（卷21·穆宗本纪一，卷22·穆宗本纪二）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "ren-huabang",
+      "target": "seng-ge-lin-qin",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "同治三年十一月僧格林沁督军追剿，捻匪牛洛红、任柱、李允与粵匪赖文光等窜踞襄阳黄龙垱、峪山，官军进击小挫后邓州唐坡激战；僧格林沁后追捻至曹州遇害（卷404·僧格林沁传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
+  "experiences": [
+    {
+      "id": "rhb-xiangyang-1864",
+      "label": "窜踞襄阳黄龙垱峪山",
+      "year": 1864,
+      "yearAccuracy": "exact",
+      "note": "同治三年十一月，僧格林沁督军追剿；捻匪牛洛红、任柱、李允等与粵匪赖文光、邱元才窜踞襄阳黄龙垱、峪山，张总愚、陈大憙乘间与合图犯樊城，大军追击于邓州唐坡。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷404·僧格林沁传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "rhb-dean-xiaogan-1866",
+      "label": "德安大败、孝感转进",
+      "year": 1866,
+      "yearAccuracy": "exact",
+      "note": "同治五年十二月己丑，郭松林等大破任、赖诸匪于德安；六年正月己未，纪书「任、賴諸匪竄孝感」。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷21·穆宗本纪一",
+          "kind": "classic"
+        },
+        {
+          "work": "清史稿",
+          "part": "卷22·穆宗本纪二",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "rhb-ganyu-death-1867",
+      "label": "赣榆战败伏诛",
+      "year": 1867,
+      "yearAccuracy": "exact",
+      "note": "同治六年十一月壬子，刘铭传等军剿贼赣榆大捷，任柱伏诛；丁寿昌传记其霖雨中窜渡沭水而西，寿昌解衣涉水伐木为梁济军后断梁死战，追斩化邦于赣榆城下。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷22·穆宗本纪二",
+          "kind": "classic"
+        },
+        {
+          "work": "清史稿",
+          "part": "卷451·丁寿昌传",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
       "work": "清史稿",

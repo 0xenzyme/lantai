@@ -20,9 +20,133 @@
       "lane": "dongjin"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "zu-ti",
+      "target": "zu-yue",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "祖逖之弟，永嘉末随兄南渡；逖卒后约代领其众，为平西将军、豫州刺史退屯寿春（《晉書》卷100祖約傳、《資治通鑑》卷092公元322年）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "su-jun",
+      "target": "zu-yue",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "苏峻遣徐会推崇约请共讨庾亮，约遣兄子祖涣、女婿许柳以兵会峻；台城陷后峻矫诏授约侍中太尉尚书令（《資治通鑑》卷093咸和二年至卷094咸和三年）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "shi-le",
+      "target": "zu-yue",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "石聪、石堪济淮攻寿春致约众溃奔历阳；程遐谏勒显明逆顺，勒收约并其亲属中外百余人悉诛之（《資治通鑑》卷094咸和三年至五年）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
+  "experiences": [
+    {
+      "id": "zuyue-chaowei-324",
+      "label": "太宁二年诏征入卫讨王敦",
+      "year": 324,
+      "yearAccuracy": "exact",
+      "note": "王敦再举兵逼京师，郗鉴请召苏峻、刘遐，诏征徐州刺史王邃、豫州刺史祖约等入卫京师，帝屯中堂；约又逐敦所署淮南太守任台，以功封五等侯。",
+      "sources": [
+        {
+          "work": "资治通鉴",
+          "part": "卷093·晋纪十五·太宁二年",
+          "kind": "classic"
+        },
+        {
+          "work": "晋书",
+          "part": "卷100·祖约传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "zuyue-shichong-326",
+      "label": "咸和元年石聪寇寿春怨朝廷",
+      "year": 326,
+      "yearAccuracy": "exact",
+      "note": "十一月后赵石聪攻寿春，约屡表请救而朝廷不为出兵，聪进寇逡遒、阜陵杀掠五千余人；朝议又作涂塘以遏胡寇，约曰「是弃我也」，益怀愤恚。",
+      "sources": [
+        {
+          "work": "资治通鉴",
+          "part": "卷093·晋纪十五·咸和元年",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "zuyue-hui-sujun-327",
+      "label": "咸和二年遣兵会苏峻同反",
+      "year": 327,
+      "yearAccuracy": "exact",
+      "note": "苏峻遣参军徐会推崇约，请共讨庾亮，约大喜，从子祖智、祖衍并劝成之；十一月约遣兄子沛内史祖涣、女婿淮南太守许柳以兵会峻。",
+      "sources": [
+        {
+          "work": "资治通鉴",
+          "part": "卷093·晋纪十五·咸和二年",
+          "kind": "classic"
+        },
+        {
+          "work": "晋书",
+          "part": "卷100·祖约传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "zuyue-taiwei-328",
+      "label": "台城陷后矫授侍中太尉",
+      "year": 328,
+      "yearAccuracy": "exact",
+      "note": "咸和三年二月苏峻破台城，矫诏以约为侍中、太尉、尚书令；秋七月后赵石聪、石堪济淮攻寿春，约众溃奔历阳，聪等虏寿春二万余户而归。",
+      "sources": [
+        {
+          "work": "资治通鉴",
+          "part": "卷094·晋纪十六·咸和三年",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "zuyue-sizhao-330",
+      "label": "奔后赵被石勒诛灭",
+      "year": 330,
+      "yearAccuracy": "exact",
+      "note": "咸和四年二月赵胤遣甘苗击约于历阳，约夜帅左右数百人奔后赵，其将牵腾以众降；咸和五年程遐谏勒「显明逆顺」，勒收约并其亲属中外百余人悉诛之，妻妾儿女分赐诸胡。",
+      "sources": [
+        {
+          "work": "资治通鉴",
+          "part": "卷094·晋纪十六·咸和四年至五年",
+          "kind": "classic"
+        },
+        {
+          "work": "晋书",
+          "part": "卷100·祖约传",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
       "work": "资治通鉴",

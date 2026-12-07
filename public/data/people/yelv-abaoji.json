@@ -28,6 +28,11 @@
       "id": "wudai",
       "title": "五代十国",
       "lane": "khitan"
+    },
+    {
+      "id": "song",
+      "title": "宋",
+      "lane": "rival"
     }
   ],
   "relations": [
@@ -77,6 +82,58 @@
       ],
       "topicIds": [
         "wudai"
+      ]
+    },
+    {
+      "source": "yelv-abaoji",
+      "target": "yelv-bei",
+      "type": "kin",
+      "directed": false,
+      "since": 916,
+      "notes": [
+        "父子。神册元年春立倍为皇太子，倍请先祀孔子，太祖建孔子庙诏皇太子春秋释奠；后从征乌古党项为先锋都统。卷72·义宗倍传"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "yelv-abaoji",
+      "target": "yelv-helu",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 916,
+      "notes": [
+        "君臣腹心。痕德堇可汗殁，曷鲁力陈天人所与劝进；太祖即位命总军国事，置腹心部二千余以曷鲁及萧敌鲁总焉，讨平诸弟之乱，拜阿鲁敦于越；后太祖二十一功臣各有所拟，以曷鲁为心。卷73·耶律曷鲁传"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "yelv-abaoji",
+      "target": "yelv-xieniechi",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 916,
+      "notes": [
+        "君臣腹心。早隶太祖幕下，赐樽酒改字撒剌；太祖即位掌腹心部。卷73·耶律斜涅赤传"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "yelv-abaoji",
+      "target": "han-zhigu",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 913,
+      "notes": [
+        "君臣。召见与语贤之命参谋议，总知汉儿司事兼主诸国礼仪，援据故典参酌国俗与汉仪杂就之，迁左仆射、中书令；太祖七年诏分决滞讼以知古录其事，神册三年诏建碑龙化州大广寺。卷74·韩知古传、卷1·太祖纪"
+      ],
+      "topicIds": [
+        "song"
       ]
     }
   ],

@@ -21,9 +21,100 @@
       "lane": "end"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "luo-bu-cang-dan-jin",
+      "target": "nian-gengyao",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "雍正元年青海诸台吉为罗卜藏丹津所偪内奔，敕川陕总督年羹尧备兵进讨；二年青海平，封年羹尧一等公（卷9·世宗本纪，卷522·青海额鲁特）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "luo-bu-cang-dan-jin",
+      "target": "yue-zhong-qi",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "雍正二年诏以岳钟琪为奋威将军专征青海；钟琪侦罗卜藏丹津走乌兰木和尔分兵驰击，擒其母阿尔泰，丹津偕贼党分道窜，走准噶尔（卷9·世宗本纪，卷522·青海额鲁特）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "luo-bu-cang-dan-jin",
+      "target": "yong-zheng",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "雍正元年世宗谕年羹尧声讨罗卜藏丹津，区别胁从首恶；二年青海平定后丹津遁走准噶尔，青海始靖（卷9·世宗本纪，卷522·青海额鲁特）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
+  "experiences": [
+    {
+      "id": "lbcdj-xining-1723",
+      "label": "逼诸台吉，入寇西宁",
+      "year": 1723,
+      "yearAccuracy": "exact",
+      "note": "雍正元年，郡王额尔德尼额尔克托克托鼐、亲王察罕丹津为罗卜藏丹津所偪先后挈众内奔；诏年羹尧备兵；丹津执我使臣常寿，入寇西宁，守备马有仁、参将宋可进败之于申中堡。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷9·世宗本纪",
+          "kind": "classic"
+        },
+        {
+          "work": "清史稿",
+          "part": "卷522·青海额鲁特",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "lbcdj-flight-1724",
+      "label": "兵败逃走准噶尔",
+      "year": 1724,
+      "yearAccuracy": "exact",
+      "note": "雍正二年，岳钟琪为奋威将军专征青海；钟琪侦丹津走乌兰木和尔分兵驰击，擒其母阿尔泰，俘户畜无算；达鼐等擒诸台吉，罗卜藏丹津走准噶尔，青海平，封年羹尧一等公、岳钟琪三等公。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷522·青海额鲁特",
+          "kind": "classic"
+        },
+        {
+          "work": "清史稿",
+          "part": "卷9·世宗本纪",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "lbcdj-captured-1755",
+      "label": "伊犁被擒，受俘宥死",
+      "year": 1755,
+      "yearAccuracy": "exact",
+      "note": "乾隆二十年平准噶尔，六月己未罗卜藏丹津等解送京师，遣官告祭太庙行献俘礼；庚申上御午门受俘，宥罗卜藏丹津罪。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷11·高宗本纪",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
       "work": "清史稿",

@@ -20,7 +20,44 @@
       "lane": "shiliuguo"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "yao-chang",
+      "target": "yao-xiang",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "弋仲之子、襄之弟；襄败死，苌率诸弟降苻生后叛秦建后秦"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "xie-shang",
+      "target": "yao-xiang",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "姚襄帅众归晋单骑渡淮见尚于寿春，尚去仗卫幅巾待之欢若平生；诚桥败后襄弃辎重送尚于芍陂（《資治通鑑》卷099永和八年公元352年）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "deng-qiang",
+      "target": "yao-xiang",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "羌料襄「性剛很，易以剛動」，阳败诱襄至三原回骑击之，襄马倒被擒斩，弟姚苌率众降秦（《資治通鑑》卷100永和十二年；《晉書》卷112）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

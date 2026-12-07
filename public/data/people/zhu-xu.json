@@ -20,7 +20,57 @@
       "lane": "dongjin"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "huan-huo",
+      "target": "zhu-xu",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "豁使督护桓罴讨司马勋、与罗崇攻宛，又表兖州刺史朱序为梁州刺史镇襄阳（《資治通鑑》卷101太和元年、卷104太元二年公元366-377年）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "huan-yi-jin",
+      "target": "zhu-xu",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "太元元年秦攻凉州，桓冲遣朱序等游军沔汉，又遣豫州刺史桓伊帅众向寿阳为凉州声援（《資治通鑑》卷104太元元年公元376年）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "zhai-liao",
+      "target": "zhu-xu",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "累岁相攻：太元十一年辽据黎阳，序遣秦膺童斌与淮泗诸郡讨之，辽寇谯序击走之；太元十二年辽遣子钊寇陈颍，序遣秦膺击走；太元十五年序自河阴北济击西燕永，会辽谋向洛阳，引兵还击走之（資治通鑑卷106太元十一年；卷107太元十二年·十五年）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "sima-xun",
+      "target": "zhu-xu",
+      "type": "rival",
+      "directed": false,
+      "since": 366,
+      "notes": [
+        "太和元年三月桓豁遣桓羆攻南郑讨勋，五月朱序与周楚击破勋军，擒勋送大司马桓温皆斩之，传首建康（《资治通鉴》卷101；《晋书》卷037）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

@@ -22,9 +22,127 @@
       "lane": "literati"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "dai-zhen",
+      "target": "kong-guangsen",
+      "type": "mentor",
+      "directed": true,
+      "notes": [
+        "「震卒后，其小学则高邮、金坛传之；测算之学，曲阜孔广森传之；典章制度之学，则兴化传之：皆其弟子也」（卷481·戴震传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "yao-nai",
+      "target": "kong-guangsen",
+      "type": "mentor",
+      "directed": true,
+      "notes": [
+        "孔广森聪颖特达，尝受经于戴震、姚鼐之门，经史小学沉览妙解（卷481·儒林传二·孔广森传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "kong-guangsen",
+      "target": "ruan-yuan",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "仪征（阮元）谓读孔广森春秋公羊通义始知圣志之所在（卷481·孔广森传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "kong-guangsen",
+      "target": "wang-zhong",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "孔广森骈体兼有汉魏六朝初唐之胜，本传称「江都读之叹为绝手」，江都即时任骈文大家之汪中（汪中字容甫，江都人，自有传，卷481·孔广森传、汪中传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
+  "experiences": [
+    {
+      "id": "kong-guangsen-shou-jing-daizhen-yaonai",
+      "label": "受经于戴震姚鼐之门",
+      "yearAccuracy": "unknown",
+      "note": "孔子六十八代孙，袭封衍圣公之孙，户部主事继汾之子；聪颖特达，尝受经于戴震、姚鼐之门，经史、小学沉览妙解。本传不系年。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷481·儒林传二·孔广森",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "kong-guangsen-cheng-jinshi",
+      "label": "乾隆三十六年成进士授检讨",
+      "year": 1771,
+      "yearAccuracy": "exact",
+      "note": "乾隆三十六年进士，选翰林院庶吉士，散馆授检讨；年少入官，性淡泊，耽著述，不与要人通谒；告养归不复出。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷481·儒林传二·孔广森",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "kong-guangsen-zhuan-gongyang-tongyi",
+      "label": "撰春秋公羊通义",
+      "yearAccuracy": "unknown",
+      "note": "所学在公羊春秋，以左氏旧学湮于征南、谷梁本义汨于武子，何氏体大思精然不无承讹率臆；于是旁通诸家兼采左、谷择善而从，著春秋公羊通义十一卷序一卷，凡诸经籍义有可通于公羊者多著录之；谓春秋上本天道、中用王法、下理人情；能融会贯通使是非之旨不谬于圣人大旨，仪征谓读其书始知圣志之所在。本传不系年。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷481·儒林传二·孔广森",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "kong-guangsen-zhuan-buzhu-shisheng",
+      "label": "撰大戴礼记补注诗声类诸书",
+      "yearAccuracy": "unknown",
+      "note": "又著有大戴礼记补注十四卷、诗声类十三卷、礼学巵言六卷、经学巵言六卷、少广正负术内外篇六卷；骈体兼有汉、魏、六朝、初唐之胜，江都（汪中）读之叹为绝手；不自足，作堂于其居名曰仪郑，自庶几于康成。本传不系年。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷481·儒林传二·孔广森",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "kong-guangsen-zu",
+      "label": "居丧哀卒年三十五",
+      "year": 1786,
+      "yearAccuracy": "exact",
+      "note": "及居大母与父丧，竟以哀卒，时乾隆五十一年，年三十五；惜奔走家难劳思夭年，不充其志，艺林有遗憾焉。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷481·儒林传二·孔广森",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
       "work": "清史稿",

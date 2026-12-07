@@ -21,9 +21,77 @@
       "lane": "xijin"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "sima-pi-donghai",
+      "target": "sima-yue-donghai",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "父子；越世子毗镇军将军，越东屯项留毗与何伦李惲守卫京都（《晋书》卷059）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "shi-le",
+      "target": "sima-pi-donghai",
+      "type": "rival",
+      "directed": false,
+      "since": 311,
+      "notes": [
+        "何伦李惲奉裴妃及毗自洛阳东走，至洧仓遇勒战败，东海世子毗及宗室四十八王皆没于勒（《资治通鉴》卷087永嘉五年）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
+  "experiences": [
+    {
+      "id": "yongjia-4-liushou",
+      "label": "越东屯项，留毗与何伦李惲守卫京都",
+      "year": 310,
+      "yearAccuracy": "exact",
+      "yearNote": "《资治通鉴》卷087系越东屯项以冯嵩为左司马自领豫州牧于永嘉四年（310）；《晋书》卷059越传叙其戎装入见请求出征、留越妃裴氏世子毗李惲何伦守卫京都。",
+      "note": "越以石勒侵逼请出征收抚兖豫以援京师，怀帝以朝廷社稷倚赖于公劝留不可得，越率甲士东屯项；王公卿士随从者甚多，征四方兵莫至，毗留守局面孤立。",
+      "sources": [
+        {
+          "work": "资治通鉴",
+          "part": "卷087·晋纪九·永嘉四年",
+          "kind": "classic"
+        },
+        {
+          "work": "晋书",
+          "part": "卷059·东海王越传附世子毗",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "yongjia-5-weicang",
+      "label": "洧仓遇石勒战败，没于乱军",
+      "year": 311,
+      "yearAccuracy": "exact",
+      "yearNote": "《资治通鉴》卷087系何伦等至洧仓遇勒战败、东海世子毗及宗室四十八王皆没于勒于永嘉五年（311）；《晋书》卷005怀帝纪永嘉五年四月记东海世子毗没于石勒。",
+      "note": "越薨于项后何伦李惲秘不发丧，奉裴妃及毗自洛阳东走，所经暴掠，至洧仓遇勒战败；毗与宗室诸王俱没，何伦奔下邳、李惲奔广宗，裴妃被掠卖后渡江。",
+      "sources": [
+        {
+          "work": "资治通鉴",
+          "part": "卷087·晋纪九·永嘉五年",
+          "kind": "classic"
+        },
+        {
+          "work": "晋书",
+          "part": "卷005·怀帝纪·永嘉五年",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
       "work": "晋书",

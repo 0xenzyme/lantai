@@ -30,6 +30,11 @@
       "id": "wudai",
       "title": "五代十国",
       "lane": "khitan"
+    },
+    {
+      "id": "song",
+      "title": "宋",
+      "lane": "rival"
     }
   ],
   "relations": [
@@ -67,6 +72,31 @@
       ],
       "topicIds": [
         "wudai"
+      ]
+    },
+    {
+      "source": "shulv-ping",
+      "target": "han-zhigu",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "后族与陪臣。太祖平蓟时知古六岁为淳钦皇后兄欲稳所得，后来嬪知古从焉；子匡嗣直长乐宫，皇后视之犹子。卷74·韩知古传"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "shulv-ping",
+      "target": "xiao-han",
+      "type": "rival",
+      "directed": false,
+      "since": 947,
+      "notes": [
+        "潢河横渡之怨。太后问翰曰「汝何怨而叛？」对曰「臣母无罪，太后杀之，以此不能无憾」。卷113·萧翰传"
+      ],
+      "topicIds": [
+        "song"
       ]
     }
   ],

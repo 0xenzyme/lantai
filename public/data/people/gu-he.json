@@ -20,9 +20,121 @@
       "lane": "dongjin"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "gu-he",
+      "target": "xie-shang",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "谢尚领宣城内史收泾令陈干杀之，御史中丞顾和重奏纠劾，以尚为皇太后舅故寝其奏（《晉書》卷083顧和傳）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "gu-he",
+      "target": "wang-dao",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "导为扬州辟和为从事；和停车择虱对周顗言「此中最是难测地」，导称其机警有锋；和以「宁使网漏吞舟」谏导察察为政，导咨嗟称善（《晉書》卷083顧和傳）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "chu-pou",
+      "target": "gu-he",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "和母忧去职既练，卫将军褚裒上疏荐和，起为尚书令，和表疏十余上服阕乃视职（《晉書》卷083）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "sima-yan-cheng",
+      "target": "gu-he",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "成帝欲假保母周氏名号，和独上疏引汉灵帝乳母赵娆事谏止，帝从之（《晉書》卷083）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "gu-he",
+      "target": "xie-shang",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "谢尚领宣城内史收泾令陈干杀之，顾和重奏纠劾宜正刑辟，以尚为皇太后舅故寝其奏（《晉書》卷083顧和傳）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
+  "experiences": [
+    {
+      "id": "guhe-yushizhongcheng-335",
+      "label": "咸康初拜御史中丞劾戴抗",
+      "year": 335,
+      "yearAccuracy": "approx",
+      "yearNote": "本传作「咸康初」（咸康元年为335），approx。",
+      "note": "咸康初拜御史中丞，劾奏尚书左丞戴抗赃污百万付法议罪，并免尚书傅玩、郎刘佣官，百僚惮之；迁侍中，又奏改冕旒饰用玉珠，成帝下太常改之。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷083·顾和传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "guhe-nanbeijiao-342",
+      "label": "康帝即位议亲郊",
+      "year": 342,
+      "yearAccuracy": "approx",
+      "yearNote": "康帝于咸康八年六月即位（342），议南北郊在即位之初，本传未系月，approx。",
+      "note": "康帝即位将祀南北郊，和议以为车驾宜亲行，帝从之皆躬亲行礼；迁尚书仆射以母老固辞，诏听暮出朝还。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷083·顾和传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "guhe-zu-351",
+      "label": "永和七年卒谥穆",
+      "year": 351,
+      "yearAccuracy": "exact",
+      "note": "永和七年四月加尚书令顾和开府仪同三司；秋七月尚书令、左光禄大夫、开府仪同三司顾和卒，年六十四；追赠侍中、司空，谥曰穆。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷083·顾和传",
+          "kind": "classic"
+        },
+        {
+          "work": "晋书",
+          "part": "卷008·穆帝纪永和七年",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
       "work": "晋书",

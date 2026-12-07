@@ -35,7 +35,59 @@
       "lane": "rival"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "wanyan-zongbi",
+      "target": "pusan-zhongyi",
+      "type": "mentor",
+      "directed": true,
+      "notes": [
+        "宗弼再取河南表荐忠义为猛安，称之曰此子勇略过人将帅之器"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "wanyan-yong",
+      "target": "pusan-zhongyi",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 1161,
+      "notes": [
+        "世宗立罢兵入朝拜尚书右丞；大定伐宋以忠义都元帅居南京节制诸军"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "heshilie-zhining",
+      "target": "pusan-zhongyi",
+      "type": "peer",
+      "directed": false,
+      "since": 1162,
+      "notes": [
+        "志宁经略宋事驻军睢阳，都元帅忠义居南京节制诸军，共定大定和议"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "pusan-zhongyi",
+      "target": "zhang-jun",
+      "type": "rival",
+      "directed": false,
+      "since": 1163,
+      "notes": [
+        "志宁移牒宋枢密使张浚使依皇统旧式，浚复书遣使议之；宿州溃后隆兴和议成"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "aliases": [

@@ -25,7 +25,32 @@
       "lane": "end"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "li-wen-cheng",
+      "target": "lin-qing",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "嘉庆十八年九月滑县八卦教匪李文成纠众谋逆，与伏居京城之林清约期内外相应；那彦成传概括为「林清糾黨犯禁門」，清既诛乃发京兵（卷16·仁宗本纪，卷367·那彦成传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "jia-qing",
+      "target": "lin-qing",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "嘉庆十八年九月戊寅林清党陈爽数十人突入紫禁城将逼内宫，仁宗下诏罪己称「大內突有非常之事」；辛巳首逆林清就擒，丙戌伏诛（卷16·仁宗本纪）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    }
+  ],
   "events": [
     {
       "id": "tianlijiao-qiyi",
@@ -35,6 +60,55 @@
     }
   ],
   "collections": [],
+  "experiences": [
+    {
+      "id": "tianlijiao-qiyi",
+      "label": "天理教起事",
+      "yearAccuracy": "unknown",
+      "event": "tianlijiao-qiyi",
+      "note": "嘉庆十八年天理教起事，奸人陈爽等数十人突入紫禁城，首逆林清就擒；卷367那彦成传概括为「林清糾黨犯禁門」。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷16·仁宗本纪",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "lq-huaxian-plot-1813",
+      "label": "与李文成谋约内外相应",
+      "year": 1813,
+      "yearAccuracy": "exact",
+      "note": "嘉庆十八年九月，河南滑县八卦教匪李文成纠众谋逆，与伏居京城的林清约期相应；那彦成传称「林清糾黨犯禁門」，林清伏诛后朝廷乃发京兵赴河南会剿。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷16·仁宗本纪",
+          "kind": "classic"
+        },
+        {
+          "work": "清史稿",
+          "part": "卷367·那彦成传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "lq-arrest-death-1813",
+      "label": "就擒伏诛",
+      "year": 1813,
+      "yearAccuracy": "exact",
+      "note": "嘉庆十八年九月戊寅，林清党陈爽数十人突入紫禁城将逼内宫，王大臣率健锐、火器营兵入尽捕斩之；辛巳首逆林清就擒，丙戌与通逆内监刘进亨等伏诛。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷16·仁宗本纪",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
       "work": "清史稿",

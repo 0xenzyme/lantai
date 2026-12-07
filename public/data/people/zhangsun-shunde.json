@@ -33,7 +33,33 @@
       "lane": "general"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "zhangsun-huanghou",
+      "target": "zhangsun-shunde",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "顺德，文德顺圣皇后之族叔"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    },
+    {
+      "source": "li-yuan",
+      "target": "zhangsun-shunde",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 617,
+      "notes": [
+        "逃匿太原为高祖太宗亲委，与刘弘基等召募旬月万余人，诛王威高君雅，拜统军从平霍邑"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    }
+  ],
   "events": [],
   "collections": [
     "lingyange-ershisi-gongchen"

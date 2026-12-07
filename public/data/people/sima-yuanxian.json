@@ -20,9 +20,135 @@
       "lane": "dongjin"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "sima-daozi",
+      "target": "sima-yuanxian",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "会稽王道子世子；元显讽朝廷解道子司徒扬州刺史而自代，时人称道子东录、元显西录，父子内相猜夺（《資治通鑑》卷111隆安三年公元399年、《晉書》卷064）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "sima-yuanxian",
+      "target": "wang-gong",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "王恭再举兵，元显为征讨都督，遣高素说刘牢之倒戈袭恭，恭败死（《資治通鑑》卷110隆安二年公元398年九月）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "huan-xuan",
+      "target": "sima-yuanxian",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "玄抗表传檄罪状元显举兵东下；新亭对垒牢之降玄，元显部众溃散被收付廷尉，癸酉斩于建康市（《資治通鑑》卷112元興元年公元402年）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "liu-laozhi",
+      "target": "sima-yuanxian",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "牢之为元显前锋都督西讨桓玄，素恶元显恐功名愈盛不为所容，临阵降玄致元显军溃身死（《資治通鑑》卷112公元402年）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
+  "experiences": [
+    {
+      "id": "yuanxian-zhenglu-397",
+      "label": "十六岁为侍中请备二藩",
+      "year": 397,
+      "yearAccuracy": "exact",
+      "note": "王恭举兵讨国宝事平后，会稽世子元显年十六有隽才为侍中，说道子以王恭、殷仲堪终必为患请潜为之备；道子乃拜元显征虏将军，以其卫府及徐州文武悉配之。",
+      "sources": [
+        {
+          "work": "资治通鉴",
+          "part": "卷109·晋纪三十一·隆安元年",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "yuanxian-zhengtao-398",
+      "label": "为征讨都督平王恭",
+      "year": 398,
+      "yearAccuracy": "exact",
+      "note": "九月辛卯加道子黄钺，以元显为征讨都督，遣王珣、谢琰讨恭，谯王尚之讨庾楷；元显知刘牢之怨恭，遣高素说牢之倒戈袭恭，恭败死；杨佺期、桓玄东下时元显守石头。",
+      "sources": [
+        {
+          "work": "资治通鉴",
+          "part": "卷110·晋纪三十二·隆安二年",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "yuanxian-yangzhou-399",
+      "label": "夺道子扬州自领西录",
+      "year": 399,
+      "yearAccuracy": "exact",
+      "note": "道子有疾且无日不醉，元显知朝望去之，讽朝廷解道子司徒、扬州刺史；乙未以元显为扬州刺史，以张法顺为谋主；时人道子为东录、元显为西录，西府车骑填凑。",
+      "sources": [
+        {
+          "work": "资治通鉴",
+          "part": "卷111·晋纪三十三·隆安三年",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "yuanxian-leshu-399",
+      "label": "发乐属激变孙恩",
+      "year": 399,
+      "yearAccuracy": "exact",
+      "note": "元显性苛刻生杀任意，发东土诸郡免奴为客者号曰乐属，移置京师以充兵役，东土嚣然苦之；孙恩因民心骚动自海岛起兵攻会稽，八郡皆应，恩表道子、元显之罪请诛之。",
+      "sources": [
+        {
+          "work": "资治通鉴",
+          "part": "卷111·晋纪三十三·隆安三年",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "yuanxian-bingbai-402",
+      "label": "西讨桓玄兵溃被杀",
+      "year": 402,
+      "yearAccuracy": "exact",
+      "note": "元兴元年正月诏罪状桓玄，以尚书令元显为骠骑大将军、征讨大都督、都督十八州诸军事加黄钺，刘牢之为前锋都督；玄至新亭牢之降玄，元显部众溃散，退入相府被收送付廷尉；癸酉斩元显及谯王尚之等于建康市，晋书本传载其六子同害。",
+      "sources": [
+        {
+          "work": "资治通鉴",
+          "part": "卷112·晋纪三十四·元兴元年",
+          "kind": "classic"
+        },
+        {
+          "work": "晋书",
+          "part": "卷064·会稽王道子附子元显",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
       "work": "晋书",

@@ -26,11 +26,173 @@
       "lane": "end"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "chen-yu-cheng",
+      "target": "zeng-guoquan",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "安庆之役：咸丰十年国荃进军集贤关规攻安庆，陈玉成来援击走之；十一年玉成复纠捻众至菱湖，为多隆阿所败还趋集贤关，国荃迎击破之，困以长壕，八月地雷轰城克安庆（卷413·曾国荃传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "chen-yu-cheng",
+      "target": "li-xu-bin",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "咸丰八年十月三河之役：陈玉成、李世贤纠合捻匪十万来援连营十余里，大雾中贼分队包抄湘军惊溃，李续宾跃马驰入贼阵死之；文宗手敕「惜我良將，不克令終」（卷408·李续宾传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "chen-yu-cheng",
+      "target": "li-xuyi",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "咸丰八年陈玉成陷黄安驰援与兄合击复其城；十年挂车河之战陈玉成以十万众来援与多隆阿夹击走之；十一年玉成悉锐西窜图解安庆之围，续宜提师回援复孝感德安（卷408·李续宜传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "chen-yu-cheng",
+      "target": "hong-ren-gan",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "咸丰十一年同援安庆：伪干王洪仁玕与章王林绍璋率二万自新安渡至横山铺、练潭，至马踏石窜安庆与玉成会解城围，被多隆阿分击击败（卷475·洪秀全传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "chen-yu-cheng",
+      "target": "hong-xiuquan",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "洪秀全命玉成为前军主将、以潜太黄宿为根据牵制上游楚军；金陵困急时因李秀成之请封玉成英王，赐八方黄金印便宜行事（卷475·洪秀全传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "chen-yu-cheng",
+      "target": "miao-peilin",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "同治元年庐州败后玉成奔寿州乞援，苗沛霖阴受伪封却缚玉成献颍州胜保大营，玉成伏诛；秀成闻之顿足叹「吾無助矣」（卷21·穆宗本纪一，卷475·洪秀全传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "chen-yu-cheng",
+      "target": "duo-long-a",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "咸丰十一年挂车河、棋盘岭八垒为多隆阿设伏所破；同治元年四月戊寅多隆阿军克庐州，玉成遁寿州境被苗沛霖诱擒（卷21·穆宗本纪一，卷475·洪秀全传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "aliases": [
     "四眼狗"
+  ],
+  "experiences": [
+    {
+      "id": "cyc-wuchang-1854",
+      "label": "陷武昌汉阳，升检点",
+      "year": 1854,
+      "yearAccuracy": "exact",
+      "note": "咸丰四年六月，领一队入梁子湖达武昌渡江分犯，陷武昌并踞汉阳，巡抚青麟弃城走后被正法；洪秀全以秦日纲留守武昌，授玉成伪殿右十八指挥，还陷田家镇、破广济黄梅、连陷九江，升伪殿右三十检点。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷475·洪秀全传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "cyc-yangzhou-1859",
+      "label": "围扬州，鏖战石梁",
+      "year": 1859,
+      "yearAccuracy": "exact",
+      "note": "咸丰九年四月，玉成围扬州；提督德安击寇天长失利殁于阵，胜保率军进战石梁互有死伤，六月胜保攻克盱眙，玉成负伤遁走。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷475·洪秀全传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "cyc-yingwang-1859",
+      "label": "受封英王",
+      "year": 1859,
+      "yearAccuracy": "exact",
+      "note": "金陵困急援兵不至，李秀成以玉成兵最强，请加封王号寄阃外；是年秀全大封诸王，封玉成英王，赐八方黄金印，便宜行事。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷475·洪秀全传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "cyc-anqing-relief-1861",
+      "label": "率军援安庆，挂车河败退",
+      "year": 1861,
+      "yearAccuracy": "exact",
+      "note": "咸丰十一年正月与捻首龚瞎子率五万人攻松子关图援安庆，闌入集贤关攻围师各垒；后再纠合林绍璋、洪仁玕、黄文金等三万余筑八垒于挂车河、棋盘岭，多隆阿分军设伏大破之，玉成败奔桐城。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷475·洪秀全传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "cyc-luzhou-death-1862",
+      "label": "庐州败亡，被苗沛霖诱擒",
+      "year": 1862,
+      "yearAccuracy": "exact",
+      "note": "同治元年四月戊寅，多隆阿军克庐州，玉成遁至寿州境，苗沛霖诱擒之，缚献颍州胜保大营并所部诸王官二十余俱正法；五月乙巳解京师，诏于中途磔之。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷21·穆宗本纪一",
+          "kind": "classic"
+        },
+        {
+          "work": "清史稿",
+          "part": "卷475·洪秀全传",
+          "kind": "classic"
+        }
+      ]
+    }
   ],
   "sources": [
     {

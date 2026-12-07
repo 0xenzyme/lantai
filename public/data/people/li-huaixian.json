@@ -29,7 +29,47 @@
       "lane": "end"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "li-huaixian",
+      "target": "pugu-huai-en",
+      "type": "peer",
+      "directed": false,
+      "since": 762,
+      "notes": [
+        "怀恩为河北副元帅，遣怀仙分兵追朝义；朝义自缢，怀仙传首以献，河北悉平"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    },
+    {
+      "source": "li-bao-chen",
+      "target": "li-huaixian",
+      "type": "peer",
+      "directed": false,
+      "since": 763,
+      "notes": [
+        "广德元年宝臣授成德、怀仙授幽州、承嗣授魏博，河朔三镇自此成"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    },
+    {
+      "source": "li-huaixian",
+      "target": "tian-cheng-si",
+      "type": "peer",
+      "directed": false,
+      "since": 763,
+      "notes": [
+        "同日受魏博、幽州节度之任，与李宝臣分镇河北"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "experiences": [

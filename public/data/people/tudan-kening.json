@@ -34,7 +34,46 @@
       "lane": "rival"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "wanyan-yong",
+      "target": "tudan-kening",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 1162,
+      "notes": [
+        "大定初诏克宁以本路兵会东京，从完颜谋衍讨契丹窝斡，迁左翼都统"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "heshilie-zhining",
+      "target": "tudan-kening",
+      "type": "peer",
+      "directed": false,
+      "since": 1162,
+      "notes": [
+        "讨窝斡，克宁与志宁为殿遇贼长泺，克宁以善射者二十余人拒突骑，奋击破之"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "wanyan-jing",
+      "target": "tudan-kening",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "章宗时为金源郡王哀毁过甚，克宁谏曰郡王身居冢嗣岂以常礼而忘宗社之重，谨视郡王勿去左右"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "aliases": [

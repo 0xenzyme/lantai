@@ -21,9 +21,126 @@
       "lane": "end"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "bo-luo-ni-du",
+      "target": "zhang-ge-er",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "祖孙：波罗尼都次子萨木萨克逃入浩罕，浩罕藉其和卓木（圣裔）之名居为奇货；萨木萨克次子即张格尔，嘉庆二十五年由浩罕纠布鲁特寇边（卷529·属国四·浩罕）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "yang-changjun",
+      "target": "zhang-ge-er",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "西四城之乱清军追剿：杨芳追张格尔至阿赖岭遇浩罕伏兵二千军几殆，鏖战一昼夜始出险；后长龄奏获张格尔，封杨芳果勇侯（卷529·浩罕，卷17·宣宗本纪）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "na-yancheng",
+      "target": "zhang-ge-er",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "道光八年张格尔伏诛后，钦差那彦成檄浩罕缚献其妻子不从，奏驱留商内地之夷且没入其赀产，诏命绝互市困之；致夷商奉玉素普为和卓木再入寇（卷529·浩罕，卷17·宣宗本纪八年正月丙寅命那彦成偕杨芳办善后）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "dao-guang",
+      "target": "zhang-ge-er",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "道光六年张格尔陷和阗、喀什噶尔、叶尔羌，宣宗命长龄为扬威将军、杨遇春武隆阿参赞军务进讨；七年克喀什噶尔张格尔遁，八年正月长龄奏获张格尔，五月上廷讯磔于市（卷17·宣宗本纪）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
+  "experiences": [
+    {
+      "id": "zhang-ge-er-kou-bian-1820",
+      "label": "嘉庆末由浩罕纠布鲁特寇边",
+      "year": 1820,
+      "yearAccuracy": "exact",
+      "note": "嘉庆二十五年九月斌静奏冲巴噶什爱曼布鲁特比苏兰奇纠萨木萨克之子张格尔作乱，命庆祥兼程赴喀什噶尔剿之。浩罕篇载萨木萨克为波罗尼都次子逃入浩罕，浩罕藉其和卓木（圣裔）之名居为奇货；是年张格尔由浩罕纠布鲁特寇边。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷17·宣宗本纪",
+          "kind": "classic"
+        },
+        {
+          "work": "清史稿",
+          "part": "卷529·属国四·浩罕",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "zhang-ge-er-jie-haoan-1826",
+      "label": "道光六年借浩罕入寇背约",
+      "year": 1826,
+      "yearAccuracy": "exact",
+      "note": "道光六年张格尔复求助浩罕入寇，约破西四城子女玉帛共之且割喀什噶尔酬其劳；浩罕酋自将万人至，张格尔探喀城无援背前约，浩罕军自攻喀城不下宵遁，张格尔追诱其众得二三千人置为亲兵。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷529·属国四·浩罕",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "zhang-ge-er-xian-xisicheng-1826",
+      "label": "陷西四城庆祥死之",
+      "year": 1826,
+      "yearAccuracy": "exact",
+      "note": "道光六年七月癸巳纠安集延、布鲁特回众入卡喀什噶尔回众回应，庚子陷和阗城领队大臣奕湄死之；八月甲戌陷喀什噶尔城参赞大臣庆祥死之，进陷叶尔羌。七年四月壬子长龄等克喀什噶尔张格尔遁。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷17·宣宗本纪",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "zhang-ge-er-fuzhu-1828",
+      "label": "就擒磔于市",
+      "year": 1828,
+      "yearAccuracy": "exact",
+      "note": "道光八年正月壬戌长龄奏获张格尔，封杨芳果勇侯；五月壬子上廷讯张格尔罪磔于市。浩罕篇载八年张格尔既伏诛其妻子留浩罕，钦差那彦成檄令缚献不从，诏命绝其互市困之。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷17·宣宗本纪",
+          "kind": "classic"
+        },
+        {
+          "work": "清史稿",
+          "part": "卷529·属国四·浩罕",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
       "work": "清史稿",

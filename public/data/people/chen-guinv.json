@@ -20,9 +20,79 @@
       "lane": "dongjin"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "chen-guinv",
+      "target": "sima-dezong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "母子；陈归女生安帝，隆安三年三月己卯安帝追尊所生陈夫人为德皇太后（《晋书》卷010安帝纪、卷032安德陈太后传）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "chen-guinv",
+      "target": "sima-dewen",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "母子；陈归女生恭帝，太元十五年薨追崇皇太后（《晋书》卷032安德陈太后传）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
+  "experiences": [
+    {
+      "id": "rugong-shuyuan",
+      "label": "以美色能歌弹入宫为淑媛，生安、恭二帝",
+      "yearAccuracy": "unknown",
+      "note": "陈归女以美色、能歌弹入宫为淑媛，生安帝、恭帝；传文不系入宫与生子的年份，故年节点用 unknown。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷032·安德陈太后",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "taiyuan15-beng-zhuichong",
+      "label": "太元十五年薨，追崇皇太后",
+      "year": 390,
+      "yearAccuracy": "exact",
+      "yearNote": "《晋书》卷032安德陈太后传「太元十五年薨，赠夫人。追崇曰皇太后，神主祔于宣太后庙，陵曰熙平」。",
+      "note": "太元十五年陈归女薨，先赠夫人，追崇皇太后，神主祔宣太后庙，陵名熙平。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷032·安德陈太后",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "longan3-zhuidezhang",
+      "label": "隆安三年安帝追尊德皇太后",
+      "year": 399,
+      "yearAccuracy": "exact",
+      "yearNote": "《晋书》卷010安帝纪隆安三年「三月己卯，追尊所生陈夫人为德皇太后」。",
+      "note": "隆安三年三月己卯，安帝追尊所生陈夫人为德皇太后；「所生」点明其为安帝生母，追尊时她已去世。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷010·安帝纪",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
       "work": "晋书",

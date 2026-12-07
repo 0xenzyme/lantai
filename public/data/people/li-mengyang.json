@@ -21,7 +21,45 @@
       "lane": "literati"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "li-mengyang",
+      "target": "xu-zhenqing",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "祯卿既登第与李梦阳、何景明游，悔少作改趋汉魏盛唐，梦阳讥其守而未化；与边贡并称四杰"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "he-jingming",
+      "target": "li-mengyang",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "同号七才子，天下语诗文必并称何李；后梦阳主摹仿景明主创造，各树坚垒，交游分左右袒"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "li-mengyang",
+      "target": "liu-jin",
+      "type": "rival",
+      "directed": false,
+      "since": 1506,
+      "notes": [
+        "为韩文属草率诸大臣劾瑾，语泄谪山西布政司经历；瑾复摭他事下狱将杀之，康海说瑾乃免"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "works": [

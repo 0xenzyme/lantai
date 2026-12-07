@@ -26,7 +26,33 @@
       "lane": "shiliuguo"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "fu-sheng",
+      "target": "fu-xiong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "叔侄；苻洪欲除生，雄止之曰「儿长成自当修改」；雄为生朝中重臣"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "fu-xiong",
+      "target": "sima-xun",
+      "type": "rival",
+      "directed": false,
+      "since": 354,
+      "notes": [
+        "永和十年「秦丞相雄帥騎七千襲司馬勳於子午谷，破之，勳退屯女媧堡」，雄又击勋于陈仓（《资治通鉴》卷099）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

@@ -152,6 +152,80 @@
       ]
     },
     {
+      "source": "liu-yu",
+      "target": "tan-pingzhi",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "与刘裕同乡旧交屡同东征；裕起兵讨桓玄，凭之墨绖从义为建武将军行司马，罗落桥败死后裕以其兵配其从子檀祗（《晉書》卷085檀憑之傳、《資治通鑑》卷113公元404年）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "liu-yu",
+      "target": "sima-xiuzhi",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "裕收休之次子文宝兄子文祖赐死发兵西击；休之上表罪状裕，联合鲁宗之拒战，江津兵溃北奔秦（《資治通鑑》卷117義熙十一年公元415年）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "liu-yu",
+      "target": "xie-hun",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "义熙八年九月己卯，裕以诏书罪状毅云与刘藩及谢混共谋不轨，收藩混赐死；裕后犹恨不得使益寿奉玺绂（《資治通鑑》卷116、《晉書》卷010安帝紀）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "liu-yu",
+      "target": "qiao-zong",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "裕遣毛修之、刘敬宣先后讨纵不利；义熙九年以朱龄石为益州刺史率二万伐蜀，平模破城纵自缢死（《資治通鑑》卷115-116公元408、413年、《晉書》卷100譙縱傳）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "liu-yu",
+      "target": "liu-jingxuan",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 404,
+      "notes": [
+        "元兴三年敬宣来归即授晋陵太守，寻表为江州刺史镇寻阳；义熙三年表帅众伐蜀，后为青州刺史改镇冀州，皆裕所任（《资治通鉴》卷113、卷114；《晋书》卷084）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "liu-yu",
+      "target": "wang-mi-zhiyuan",
+      "type": "peer",
+      "directed": false,
+      "since": 404,
+      "notes": [
+        "裕为布衣众未之识，惟谧独奇贵之曰「卿當爲一代英雄」并代偿樗蒲直；玄败众谓谧宜诛，裕特保全，谧出奔复遣人追还委任如先（《晋书》卷065；《资治通鉴》卷113）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
       "source": "liu-yilong",
       "target": "liu-yu",
       "type": "kin",
@@ -294,7 +368,9 @@
       ]
     }
   ],
-  "collections": [],
+  "collections": [
+    "nanchao-kaiguo-huangdi"
+  ],
   "aliases": [
     "刘裕",
     "刘德舆",

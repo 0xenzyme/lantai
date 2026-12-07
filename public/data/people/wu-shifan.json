@@ -26,7 +26,45 @@
       "lane": "end"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "wu-sangui",
+      "target": "wu-shifan",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "祖孙，世璠为吴应熊庶子；康熙十七年三桂死于衡州，世璠奔丧贵阳被拥称帝、改元洪化（卷474·吴三桂传附吴世璠）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "kang-xi",
+      "target": "wu-shifan",
+      "type": "rival",
+      "directed": false,
+      "since": 1678,
+      "notes": [
+        "洪化政权三年而亡，康熙二十年十月昆明城破世璠自杀、戮尸传首京师，三藩之乱终（卷474·吴三桂传附吴世璠，卷6·圣祖本纪）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "wu-shifan",
+      "target": "zhao-liang-dong",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "康熙二十年良栋复泸州、叙州克永宁渡金沙江，至云南会城请速战不从，率所部夜攻南坝破垒夺桥遂薄城，彰泰令诸军悉进，吴世璠兵大败乃自杀云南平；城破诸将争取子女玉帛独良栋无所取（卷255·赵良栋传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    }
+  ],
   "events": [
     {
       "id": "sanfan-zhiluan",
@@ -36,6 +74,64 @@
     }
   ],
   "collections": [],
+  "experiences": [
+    {
+      "id": "wushifan-honghua-chengdi",
+      "label": "三桂死后贵阳拥立、改号洪化",
+      "year": 1678,
+      "yearAccuracy": "exact",
+      "note": "康熙十七年八月三桂死于衡州，其孙世璠（吴应熊庶子）留云南，奔丧至贵阳，其下拥称帝，改号洪化，倚吴三桂所署大学士方光琛、封国公之郭壮图为腹心。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷474·列传二百六十一·逆臣传·吴三桂附吴世璠",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "wushifan-guiyang-qihui",
+      "label": "清军三道并进、贵阳失守奔云南",
+      "year": 1679,
+      "yearAccuracy": "exact",
+      "note": "十九年世璠令吴应麒与王会、高启隆、夏国相合兵入四川，掠泸州叙州进陷永宁；彰泰自沅州、喇布自南宁、吴丹赵良栋自遵义三道入云南，十月彰泰克镇远进取平越、新添、龙里薄贵阳，世璠与应麒等奔还云南，贵阳与安顺、石阡、都匀诸府并下，所署侍郎郭昌、邱元等率将吏诣彰泰军降。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷474·列传二百六十一·逆臣传·吴三桂附吴世璠",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "wushifan-panjiang-shanpo",
+      "label": "高启隆拒战与盘江西坡之败",
+      "year": 1680,
+      "yearAccuracy": "exact",
+      "note": "康熙二十年春世璠以高启隆为大将军，与夏国相、王会等将二万人拒彰泰，复陷平远，穆占与提督赵赖进击破之；世璠将线緎、巴养元等以万余人屯盘江西坡，师初战失利，越二日战于沙子哨自午至酉，师分队奋进，緎等夜走退保交水城，黔西、大定诸府皆下。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷474·列传二百六十一·逆臣传·吴三桂附吴世璠",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "wushifan-kunming-chengpo",
+      "label": "昆明城破、洪化政权终结",
+      "yearAccuracy": "unknown",
+      "event": "sanfan-zhiluan",
+      "note": "二十年二月清军进攻云南会城屯归化寺大破象阵，薄城围之数月；九月赵良栋与彰泰、赉塔会师，议断昆明湖水道主速攻，督兵薄城；线緎等谋执世璠及郭壮图以降，二人皆自杀，十月戊申緎等以城降，戮世璠尸、传首京师，云、贵、川、湖广诸省悉平。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷474·列传二百六十一·逆臣传·吴三桂附吴世璠",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
       "work": "清史稿",

@@ -55,6 +55,55 @@
       "topicIds": [
         "liangjin"
       ]
+    },
+    {
+      "source": "liu-cong",
+      "target": "liu-yuan",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "父子；渊卒子和立，聪弑和自立，两攻洛阳终灭西晋"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "sima-ying",
+      "target": "liu-yuan",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "颖拜渊北单于、参丞相军事；渊借还五部赴国难之名离邺，据左国城建汉"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "liu-yuan",
+      "target": "sima-teng",
+      "type": "rival",
+      "directed": false,
+      "since": 304,
+      "notes": [
+        "刘渊起兵离石，腾遣聂玄击渊战于大陵玄兵大败；又乞师拓跋猗迤合兵破渊于西河（《资治通鉴》卷085）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "wang-ru",
+      "target": "liu-yuan",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "王如自称大将军、领司雍二州牧，称藩于刘渊之汉；实自霸沔汉一方（《资治通鉴》卷087永嘉四年）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
     }
   ],
   "events": [
@@ -69,6 +118,102 @@
   "aliases": [
     "刘渊",
     "刘元海"
+  ],
+  "experiences": [
+    {
+      "id": "liu-yuan-jian-han",
+      "label": "据左国城称汉王，建国号汉",
+      "yearAccuracy": "unknown",
+      "event": "liu-yuan-jian-han",
+      "note": "八王之乱中刘宣等密推渊为大单于；渊至左国城，二旬间众已五万，都离石。以汉氏外甥用汉号，永兴元年（304）即汉王位，改元元熙，追尊刘禅为孝怀皇帝，十六国之局自此开。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷101·载记第一·刘元海载记",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "cheng-di-yongfeng",
+      "label": "僭即皇帝位，改元永凤",
+      "year": 308,
+      "yearAccuracy": "exact",
+      "yearNote": "《晋书》卷101称永嘉二年元海僭即皇帝位改元永凤；卷005怀帝纪系于十月甲戌「刘元海僭帝号于平阳，仍称汉」。",
+      "note": "即皇帝位，大赦境内，以大将军刘和为大司马、尚书令刘欢乐为大司徒、御史大夫呼延翼为大司空，宗室异姓悉封王侯公爵。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷101·载记第一·刘元海载记",
+          "kind": "classic"
+        },
+        {
+          "work": "晋书",
+          "part": "卷005·帝纪第五·孝怀帝纪",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "qian-du-pingyang",
+      "label": "徙都平阳，改元河瑞",
+      "year": 309,
+      "yearAccuracy": "exact",
+      "yearNote": "《资治通鉴》卷087系于永嘉三年（309）正月，载记叙于永嘉二年称帝之后。",
+      "note": "太史令宣于修之言「蒲子崎岖，难以久安；平阳气像方昌，请徙都之」，渊从之，大赦改元河瑞；汾水中得王莽旧玺，增刻「泉海光」三字，渊以为己瑞。",
+      "sources": [
+        {
+          "work": "资治通鉴",
+          "part": "卷087·晋纪九·永嘉三年",
+          "kind": "classic"
+        },
+        {
+          "work": "晋书",
+          "part": "卷101·载记第一·刘元海载记",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "kou-luoyang-yishan",
+      "label": "两度遣兵进寇洛阳",
+      "year": 309,
+      "yearAccuracy": "exact",
+      "yearNote": "《资治通鉴》卷087系永嘉三年：秋八月命楚王聪等进攻洛阳，长驱至宜阳，弘农太守垣延诈降夜袭败还；冬十月复遣聪、王弥寇洛阳屯西明门，为北宫纯夜袭所挫，宣于修之言岁在辛未乃得洛阳，渊乃召聪等还师。",
+      "note": "命其子聪与王弥进寇洛阳，刘曜与赵固等为后继，王师败绩；两度顿兵洛阳城下而退。",
+      "sources": [
+        {
+          "work": "资治通鉴",
+          "part": "卷087·晋纪九·永嘉三年",
+          "kind": "classic"
+        },
+        {
+          "work": "晋书",
+          "part": "卷101·载记第一·刘元海载记",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "qinji-tuogu-er-zu",
+      "label": "寝疾顾托，以永嘉四年卒",
+      "year": 310,
+      "yearAccuracy": "exact",
+      "yearNote": "《晋书》卷101「以永嘉四年死，在位六年」。",
+      "note": "元海寝疾，将为顾托之计，以欢乐为太宰、洋为太傅、延年为太保、聪为大司马大单于并录尚书事，置单于台于平阳西；疾笃召诸人入禁中受遗诏辅政。子和立，旋为聪所杀。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷101·载记第一·刘元海载记",
+          "kind": "classic"
+        },
+        {
+          "work": "晋书",
+          "part": "卷102·载记第二·刘聪载记",
+          "kind": "classic"
+        }
+      ]
+    }
   ],
   "sources": [
     {

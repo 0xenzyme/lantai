@@ -69,6 +69,42 @@
       "topicIds": [
         "liangjin"
       ]
+    },
+    {
+      "source": "murong-wei",
+      "target": "murong-ke",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "暐幼冲倚恪为太宰录尚书行周公事；恪临终再荐慕容垂"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "murong-huang",
+      "target": "murong-ke",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "皝第四子；棘城追破赵军，三藏口伏击麻秋，皝临终嘱儁委以国事"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "murong-ke",
+      "target": "murong-ping",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "叔侄共辅：恪为皝第四子、评为皝之弟；暐立，恪以太宰行周公事、评以太傅副赞朝政；恪疾深虑「慕容評性多猜忌，大司馬之位不能允授人望」，临终荐垂（《晉書》卷111慕容暐載記）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
     }
   ],
   "events": [],
@@ -76,6 +112,103 @@
   "aliases": [
     "慕容恪",
     "慕容玄恭"
+  ],
+  "experiences": [
+    {
+      "id": "jicheng-zhuiji",
+      "label": "棘城之战追破赵军，伏击麻秋于三藏口",
+      "year": 338,
+      "yearAccuracy": "exact",
+      "yearNote": "《资治通鉴》卷096系于咸康四年（338）。",
+      "note": "石虎空国伐燕围棘城十余日不克引退，皝遣其子恪帅二千骑追击，赵兵大败，斩获三万余级；十二月又伏精骑七千于密云山，大败赵将麻秋于三藏口，死者什六七。",
+      "sources": [
+        {
+          "work": "资治通鉴",
+          "part": "卷096·晋纪十八·咸康四年",
+          "kind": "classic"
+        },
+        {
+          "work": "晋书",
+          "part": "卷109·载记第九·慕容皝载记",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "liantai-qin-ranmin",
+      "label": "廉台设方陈擒冉闵",
+      "year": 352,
+      "yearAccuracy": "exact",
+      "yearNote": "《资治通鉴》卷099系于永和八年（352）。",
+      "note": "恪追冉闵及于魏昌之廉台，谓将士「冉閔勇而無謀，一夫敵耳」；择鲜卑善射者五千人，以铁锁连其马为方陈而前，两军从旁夹击大破魏兵，闵溃围东走朱龙马毙，为燕兵所执送蓟。恪进屯常山，儁命恪镇中山。",
+      "sources": [
+        {
+          "work": "资治通鉴",
+          "part": "卷099·晋纪二十一·永和八年",
+          "kind": "classic"
+        },
+        {
+          "work": "晋书",
+          "part": "卷111·载记第十一·慕容暐载记附恪",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "fuzheng-xing-zhougong",
+      "label": "儁卒受顾托，辅暐行周公事",
+      "year": 360,
+      "yearAccuracy": "exact",
+      "yearNote": "《晋书》卷111系暐升平四年（360）即位改元建熙，「以慕容恪為太宰、錄尚書，行周公事」。",
+      "note": "儁寢疾，引恪与慕容评属以后事；儁死群臣欲立恪，恪辞「國有儲君，非吾節也」。慕舆根劝恪废暐自立，恪以「儲君嗣統，宰輔受遺，奈何便有私議」拒之；根谋乱事觉伏诛，恪容止如常，出入一人步从，人心稍定。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷111·载记第十一·慕容暐载记",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "gong-xian-luoyang",
+      "label": "与慕容垂共攻陷洛阳",
+      "year": 365,
+      "yearAccuracy": "exact",
+      "yearNote": "《资治通鉴》卷101系于哀帝兴宁三年（365）三月。",
+      "note": "燕太宰恪、吴王垂共攻洛阳，恪谓诸将「洛陽城高而兵弱，易克也」，三月克之，执扬武将军沈劲杀之。恪还邺谓僚属「今定洛陽，使沈勁為戮……身為元帥，實有愧於四海」。恪之图洛阳，秦中大震，苻坚亲将以备潼关。",
+      "sources": [
+        {
+          "work": "资治通鉴",
+          "part": "卷101·晋纪二十三·兴宁三年",
+          "kind": "classic"
+        },
+        {
+          "work": "晋书",
+          "part": "卷111·载记第十一·慕容暐载记",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "linzhong-jian-chui",
+      "label": "疾笃荐慕容垂自代，言终而卒",
+      "year": 367,
+      "yearAccuracy": "exact",
+      "yearNote": "《资治通鉴》卷101系太和二年（367）五月恪卒。",
+      "note": "恪有疾深虑慕容评性多猜忌、大司马之位不能允授人望，谓乐安王臧「吳王天資英傑，經略超時……吾終之後，必以授之」；暐亲临问以后事，恪曰「吳王文武兼才，管、蕭之亞，陛下若任之以政，國其少安」，言终而死，国中皆痛惜。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷111·载记第十一·慕容暐载记附恪",
+          "kind": "classic"
+        },
+        {
+          "work": "资治通鉴",
+          "part": "卷101·晋纪二十三·太和二年",
+          "kind": "classic"
+        }
+      ]
+    }
   ],
   "sources": [
     {

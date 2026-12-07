@@ -192,6 +192,12 @@
           "work": "清史稿",
           "part": "邦交志",
           "kind": "classic"
+        },
+        {
+          "work": "清史稿",
+          "part": "卷一百四十·志一百十五·兵十一",
+          "note": "江蘇亦創立機器局。同治四年，江蘇巡撫李鴻章疏言，統軍在江南剿賊，習見西洋火器之精，乃棄習用之抬槍、鳥槍，而改為洋槍隊",
+          "kind": "classic"
         }
       ]
     },
@@ -661,9 +667,10 @@
         "lane": ""
       },
       "roles": [
-        "event"
+        "event",
+        "experience"
       ],
-      "sampleNote": "鸦片战争",
+      "sampleNote": "鸦片战争下诏议抚",
       "sampleYear": 1840
     },
     {
@@ -993,6 +1000,11 @@
         "贾思勰",
         "王祯",
         "徐光启"
+      ],
+      "memberIds": [
+        "jia-si-xie",
+        "wang-zhen",
+        "xu-guangqi"
       ],
       "memberCount": 3,
       "featuredMembers": []

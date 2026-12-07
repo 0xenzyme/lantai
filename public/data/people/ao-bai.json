@@ -34,6 +34,55 @@
   "relations": [
     {
       "source": "ao-bai",
+      "target": "su-ke-sa-ha",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "镶黄正白换地之争相抗尤力，鳌拜矫命弃市苏纳海、朱昌祚、王登联；康熙六年构其怨望不欲归政罪二十四款处绞（卷249·鳌拜传、苏克萨哈传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "ao-bai",
+      "target": "e-bi-long",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "同受顾命辅政；四大臣当国鳌拜独专恣、屡矫旨诛戮大臣，遏必隆知其恶缄默不加阻亦不劾奏（卷249·遏必隆传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "hong-taiji",
+      "target": "ao-bai",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 1634,
+      "notes": [
+        "天聪八年授牛录章京世职；崇德二年征皮岛为前锋渡海搏战赐号巴图鲁，六年围锦州先陷阵五战皆捷（卷249·鳌拜传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "fu-lin",
+      "target": "ao-bai",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "世祖亲政后授议政大臣，累进二等公、擢领侍卫内大臣、加少傅兼太子太傅，十八年受顾命（卷249·鳌拜传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "ao-bai",
       "target": "kang-xi",
       "type": "rival",
       "directed": false,
@@ -46,7 +95,105 @@
     }
   ],
   "events": [],
-  "collections": [],
+  "collections": [
+    "lidai-fuzheng-dachen"
+  ],
+  "experiences": [
+    {
+      "id": "aobai-pidao-xianfeng",
+      "label": "崇德二年征皮岛为前锋、赐号巴图鲁",
+      "year": 1637,
+      "yearAccuracy": "exact",
+      "note": "初以巴牙喇壮达从征，天聪八年授牛录章京世职、任甲喇额真；崇德二年征皮岛，与甲喇额真准塔为前锋渡海搏战遂克之，进三等梅勒章京，赐号「巴图鲁」。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷249·列传三十六·鳌拜",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "aobai-jinzhou-xianzhen",
+      "label": "崇德六年围锦州先陷阵、擢巴牙喇纛章京",
+      "year": 1641,
+      "yearAccuracy": "exact",
+      "note": "从郑亲王济尔哈朗围锦州，明总督洪承畴赴援，鳌拜辄先陷阵，五战皆捷，明兵大溃，追击擒斩过半；功最进一等，擢巴牙喇纛章京。八年从阿巴泰进薄燕京、略地山东，凯旋又败明总督范志完与吴三桂军，进三等昂邦章京。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷249·列传三十六·鳌拜",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "aobai-zhangxianzhong",
+      "label": "从阿济格征湖广、阵斩张献忠",
+      "year": 1645,
+      "yearAccuracy": "exact",
+      "note": "顺治元年随大兵定燕京；二年从英亲王阿济格征湖广，至安陆破流贼李自成，进征四川，斩张献忠于阵，下遵义、夔州、茂州诸郡县。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷249·列传三十六·鳌拜",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "aobai-shou-guming-fuzheng",
+      "label": "顺治十八年受顾命辅政",
+      "year": 1661,
+      "yearAccuracy": "exact",
+      "note": "世祖亲政后授议政大臣，累进二等公、擢领侍卫内大臣、加少傅兼太子太傅；十八年受顾命为辅政大臣，名列索尼、苏克萨哈之后、遏必隆之前。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷249·列传三十六·鳌拜",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "aobai-huandi-jiaozhi-qishi",
+      "label": "圈地之争矫旨弃市三大臣",
+      "year": 1666,
+      "yearAccuracy": "exact",
+      "note": "康熙五年十一月丙申辅臣鳌拜以改拨圈地诬奏大学士管户部尚书苏纳海、直隶总督朱昌祚、巡抚王登联等罪逮下狱，十二月丙寅矫旨杀之；本传记其倡议镶黄旗与正白旗换地、别圈民地补之，苏克萨哈为正白旗人与相抗尤力。康熙八年诏复三大臣原官并予谥。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷6·本纪六·圣祖本纪一",
+          "kind": "classic"
+        },
+        {
+          "work": "清史稿",
+          "part": "卷249·列传三十六·鳌拜",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "aobai-beiqin-jinbi",
+      "label": "康熙八年下诏逮治、列罪三十禁锢死",
+      "year": 1669,
+      "yearAccuracy": "exact",
+      "note": "上亲政加一等公、加太师后鳌拜益专恣；康熙八年上以其结党专擅勿思悛改，下诏数其罪命议政王等逮治，康亲王杰书等会谳列大罪三十论大辟，上亲鞫俱实，以效力年久不忍加诛，褫职籍没禁锢；鳌拜死禁所。五十二年追赐一等阿思哈尼哈番，世宗立复一等公加封号超武。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷249·列传三十六·鳌拜",
+          "kind": "classic"
+        },
+        {
+          "work": "清史稿",
+          "part": "卷6·本纪六·圣祖本纪一",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
       "work": "清史稿",

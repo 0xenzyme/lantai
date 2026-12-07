@@ -36,7 +36,33 @@
       "lane": "kin"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "li-xiaogong",
+      "target": "li-yuan",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "宗室：孝恭列宗室传，琛之弟；高祖克京师，拜山南道招慰大使，徇巴蜀降三十余州"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    },
+    {
+      "source": "li-jing",
+      "target": "li-xiaogong",
+      "type": "peer",
+      "directed": false,
+      "since": 618,
+      "notes": [
+        "靖为行军总管兼摄孝恭行军长史，帝以孝恭未更戎旅，三军之任一以委靖，遂灭萧铣、平辅公祏"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    }
+  ],
   "events": [],
   "collections": [
     "lingyange-ershisi-gongchen"

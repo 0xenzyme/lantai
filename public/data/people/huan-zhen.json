@@ -20,9 +20,129 @@
       "lane": "dongjin"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "huan-zhen",
+      "target": "sima-xiuzhi",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "振自郧城袭江陵，荆州刺史休之战败奔襄阳；张畅之、刘怀肃走振后休之还镇（《晉書》卷037、《資治通鑑》卷114義熙元年公元405年三月）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "huan-qian",
+      "target": "huan-zhen",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "玄败后谦聚众应振共袭江陵迎安帝；谦苦劝振止暴、自守江陵，振素轻谦不从（《資治通鑑》卷113-114公元404-405年、《晉書》卷074）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "huan-huo",
+      "target": "huan-zhen",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "振为豁之孙、石虔之子，桓氏谱系「虔子振」（《晉書》卷074桓豁傳附振）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "huan-xuan",
+      "target": "huan-zhen",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "玄以振为扬武将军淮南太守转江夏相；玄败后振聚众复起再陷江陵（《晉書》卷074附振、《資治通鑑》卷113公元404年）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "huan-zhen",
+      "target": "liu-yi",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "毅等击破冯该于豫章口讨振；遣广武将军唐兴助刘怀肃战振于沙桥，临阵斩振（《資治通鑑》卷114義熙元年公元405年三月）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
+  "experiences": [
+    {
+      "id": "huanzhen-xijiangling-404",
+      "label": "袭陷江陵迎安帝",
+      "year": 404,
+      "yearAccuracy": "exact",
+      "note": "玄败振匿华容浦，玄故将王稚徽报称桓钦已克京邑、冯稚克寻阳，振信之聚党二百袭江陵，桓谦亦聚众应之；闰月己丑复陷江陵；振见帝于行宫跃马奋戈直至阶下问桓升所在，闻其已死瞋目谓帝曰「臣门户何负国家，而屠灭若是」。",
+      "sources": [
+        {
+          "work": "资治通鉴",
+          "part": "卷113·晋纪三十五·元兴三年闰月",
+          "kind": "classic"
+        },
+        {
+          "work": "晋书",
+          "part": "卷074·桓豁传附桓振",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "huanzhen-zhenjun-404",
+      "label": "自称荆州刺史纵兵暴虐",
+      "year": 404,
+      "yearAccuracy": "exact",
+      "note": "振命群臣称晋祚复归奉还玺绶，自为都督八州、镇西将军、荆州刺史；闻王稚徽死惧而纵意酒色肆行诛杀；谦劝振引兵下战己守江陵，振素轻谦不从；鲁宗之击破其将温楷，振大破宗之。",
+      "sources": [
+        {
+          "work": "资治通鉴",
+          "part": "卷113·晋纪三十五·元兴三年至卷114义熙元年",
+          "kind": "classic"
+        },
+        {
+          "work": "晋书",
+          "part": "卷074·桓豁传附桓振",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "huanzhen-shaqiao-405",
+      "label": "沙桥之战被斩",
+      "year": 405,
+      "yearAccuracy": "exact",
+      "note": "三月振自郧城袭江陵再陷之，荆州刺史司马休之战败奔襄阳，振自称荆州刺史；建威将军刘怀肃自云杜驰赴与振战于沙桥，刘毅遣广武将军唐兴助之，临阵斩振，复取江陵。",
+      "sources": [
+        {
+          "work": "资治通鉴",
+          "part": "卷114·晋纪三十六·义熙元年",
+          "kind": "classic"
+        },
+        {
+          "work": "晋书",
+          "part": "卷010·安帝纪",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
       "work": "资治通鉴",

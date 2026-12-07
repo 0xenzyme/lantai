@@ -26,12 +26,154 @@
       "lane": "general"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "hong-taiji",
+      "target": "geng-zhong-ming",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 1633,
+      "notes": [
+        "天聪七年五月从有德来降，上礼遇优异授总兵官，所部号天祐兵；崇德元年封怀顺王（卷234·耿仲明传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "geng-zhong-ming",
+      "target": "kong-you-de",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "同隶毛文龙部、同依登州孙元化，仲明为登州内应、共推有德为帅；来归后同驻辽阳、号天祐兵，自将所部不相属（卷234·孔有德传、耿仲明传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "duo-duo",
+      "target": "geng-zhong-ming",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 1644,
+      "notes": [
+        "顺治初从睿亲王多尔衮入关，复从豫亲王多铎西讨李自成、移师定江南（卷234·耿仲明传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "geng-jing-zhong",
+      "target": "geng-zhong-ming",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "祖孙，仲明子继茂，继茂长子精忠康熙十年嗣靖南王，十三年叛应三桂，后槛送京师诛之（卷234·耿仲明传，卷474·耿精忠传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "aliases": [
     "怀顺王",
     "靖南王"
+  ],
+  "experiences": [
+    {
+      "id": "gengzhongming-dengzhou-neiying",
+      "label": "登州内应、从有德来降",
+      "year": 1633,
+      "yearAccuracy": "exact",
+      "note": "初事明总兵毛文龙，文龙死后与孔有德俱依登州巡抚孙元化为中军参将；弟仲裕为黄龙所杀，会有德叛还攻登州，仲明纠诸将同籍辽东者为内应，城陷推有德为帅；天聪七年五月从有德来降，上礼遇优异，授总兵官，所部号天祐兵。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷234·列传二十一·耿仲明",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "gengzhongming-feng-huaishunwang",
+      "label": "崇德元年封怀顺王",
+      "year": 1636,
+      "yearAccuracy": "exact",
+      "note": "崇德元年封怀顺王，上屡出师伐明、讨朝鲜，仲明皆从；七年八月命隶正黄旗。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷234·列传二十一·耿仲明",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "gengzhongming-niren-an",
+      "label": "匿逃人案罚银、部将谋杀案",
+      "year": 1642,
+      "yearAccuracy": "exact",
+      "note": "崇德七年九月所部甲喇额真石明雄讦其匿所获松山、杏山人口，为被法逃人收葬设祭、妄杀无辜，鞫实罚白金千两；八年十一月甲喇额真宋国辅、潘孝及明雄谋杀仲明，事闻鞫实，斩国辅等，籍其家畀仲明。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷234·列传二十一·耿仲明",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "gengzhongming-ruguan-xizheng",
+      "label": "从多尔衮入关、从多铎西讨定江南",
+      "year": 1644,
+      "yearAccuracy": "exact",
+      "note": "顺治初从睿亲王多尔衮入关，复从豫亲王多铎西讨李自成，移师定江南。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷234·列传二十一·耿仲明",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "gengzhongming-nanzheng-huguang",
+      "label": "从孔有德南征湖广",
+      "year": 1646,
+      "yearAccuracy": "exact",
+      "note": "顺治三年有德为平南大将军帅师南征，仲明等以所部从，与明将杨国栋战于牛皮滩大破之，克衡州、祁阳、武冈诸郡县，获明将郭肇基。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷234·列传二十一·耿仲明",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "gengzhongming-feng-jingnanwang-zijing",
+      "label": "改封靖南王征广东、逃人案自经",
+      "year": 1649,
+      "yearAccuracy": "exact",
+      "note": "顺治六年改封靖南王赐金册金印，始与有德分道，与尚可喜征广东，将旧兵二千五百、新增七千五百合万人；师既行，刑部论其部将陈绍宗等纵部卒匿逃人罪当死，仲明察得三百余人械归请罪，吏议夺爵，上命宽之；仲明未闻命，十一月次吉安，自经死。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷234·列传二十一·耿仲明",
+          "kind": "classic"
+        },
+        {
+          "work": "清史稿",
+          "part": "卷4·本纪四·世祖本纪一",
+          "kind": "classic"
+        }
+      ]
+    }
   ],
   "sources": [
     {

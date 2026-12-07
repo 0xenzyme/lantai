@@ -25,10 +25,193 @@
       "lane": "chancellor"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "shen-baozhen",
+      "target": "wen-xiang",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "文祥疏言僧格林沁兵力单薄、胜保新募未经行阵，荐富明阿成明隶其军，「又薦江西九江道沈葆楨、湖北候補知縣劉蓉堪大用」，疏上并嘉纳（卷386·文祥传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "lin-zexu",
+      "target": "shen-baozhen",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "沈葆桢为林则徐甥并娶其女：妻林普晴「侯官人，雲貴總督則徐女也」「葆楨故則徐甥」；咸丰六年广信被围，林氏刺血书乞援于饶廷选解围（卷508·列女传沈葆楨妻林，卷413·沈葆桢传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "shen-baozhen",
+      "target": "zeng-guofan",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "咸丰五年九江陷贼从曾国藩管营务，六年广信守城国藩上其城守状诏以道员用，十一年国藩屡荐其才超擢江西巡抚；后因江西协饷之争国藩疏争，御史华祝三言两人龃龉虑误大局，诏两解之命各分其半（卷413·沈葆桢传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "shen-baozhen",
+      "target": "zuo-zongtang",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "左宗棠创议福州马尾山麓设船厂，未及兴工调陕甘，「疏言非葆楨莫能任」，同治六年沈葆桢出任总理船政大臣承其局（卷413·沈葆桢传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "ding-baozhen",
+      "target": "shen-baozhen",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "晚清督抚吏治并称：「至今言吏治者，常與沈葆楨並稱」（卷447·丁宝桢传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "ding-richang",
+      "target": "shen-baozhen",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "船政前后相承：同治六年沈葆桢总理船政，光绪元年丁日昌起授福建巡抚「兼督船政」并力疾渡台抚番（卷448·丁日昌传，卷413·沈葆桢传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "hong-ren-gan",
+      "target": "shen-baozhen",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "同治三年江宁、杭州相继克复后，沈葆桢令席宝田追剿黄文金拥洪福瑱窜江西之众，至石城大破之，阵擒洪仁玕、洪仁政、黄文英等（卷413·沈葆桢传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "hong-tianguifu",
+      "target": "shen-baozhen",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "同治三年沈葆桢令席宝田追剿至石城，大破之，搜获洪福瑱于荒谷中，槛送南昌伏诛（卷413·沈葆桢传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    }
+  ],
   "events": [],
   "collections": [
     "wanqing-yangwu"
+  ],
+  "experiences": [
+    {
+      "id": "shen-baozhen-guangxin-shoucheng",
+      "label": "广信守城解围",
+      "year": 1856,
+      "yearAccuracy": "exact",
+      "note": "咸丰六年署广信府，贼酋杨辅清连陷贵溪弋阳将逼广信，葆桢赴河口筹饷闻警驰回郡；妻林氏先刺血书乞援于浙军总兵饶廷选，廷选先入城七战皆捷解围去；曾国藩上其城守状，诏嘉奖以道员用。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷413·沈葆桢传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "shen-baozhen-jiangxi-xunfu",
+      "label": "超擢江西巡抚、广信筹防",
+      "year": 1861,
+      "yearAccuracy": "exact",
+      "note": "咸丰十一年曾国藩屡荐其才，诏赴安庆大营委用，未几超擢江西巡抚；同治元年亲赴广信筹防，令士民筑堡自卫坚壁清野，倚用王德榜、段起、席宝田、江忠义等客军并听指挥，贼至辄击退。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷413·沈葆桢传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "shen-baozhen-shicheng-qin-hongfuzhen",
+      "label": "石城擒洪仁玕、搜获洪福瑱",
+      "year": 1864,
+      "yearAccuracy": "exact",
+      "note": "同治三年江宁杭州相继复，黄文金拥洪福瑱由浙皖窜江西图入粤，令席宝田追剿至石城大破之，阵擒洪仁玕、洪仁政、黄文英等，搜获洪福瑱于荒谷中皆伏诛；以擒首逆功予一等轻车都尉世职，推功诸将疏辞。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷413·沈葆桢传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "shen-baozhen-zongli-chuanzheng",
+      "label": "总理船政大臣、创兴马尾船政",
+      "year": 1867,
+      "yearAccuracy": "exact",
+      "note": "同治六年命为总理船政大臣；初左宗棠创议福州马尾山麓设船厂未及兴工调陕甘，疏言非葆桢莫能任；造船坞机器诸厂，聘洋员日意格、德克碑监督，月由海关拨经费五万两期以五年告成，附设艺童学堂预募水勇习驾驶；居忧中内閣学士宋晋请暂停船工，上疏力争不可停，诏嘉纳。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷413·沈葆桢传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "shen-baozhen-xunshi-taiwan",
+      "label": "同治十三年巡台筹防",
+      "year": 1874,
+      "yearAccuracy": "exact",
+      "note": "同治十三年日本藉商船避风泊台、生番被戕调兵觊觎番社地，诏葆桢巡视台湾兼办各国通商事务；日兵已登岸结营，据理诘之，晓谕番族修城筑垒为战备，提督唐定奎率淮军至，日人如约撤兵；疏陈福建巡抚宜移驻台湾，诏如所请。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷413·沈葆桢传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "shen-baozhen-liangjiang-zongdu",
+      "label": "再赴台开山抚番、擢两江总督",
+      "year": 1875,
+      "yearAccuracy": "exact",
+      "note": "光绪元年复往台湾，督唐定奎等伐山开道攻破内外狮头等社，奏设台北府及淡水、新竹、宜兰三县，购机器开台北煤窰；事竣撤军内渡，擢两江总督兼通商大臣；任上整饬吏治严治盗，光绪五年入觐，是年十一月卒于位，谥文肃。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷413·沈葆桢传",
+          "kind": "classic"
+        }
+      ]
+    }
   ],
   "sources": [
     {

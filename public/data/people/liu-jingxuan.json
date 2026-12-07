@@ -20,9 +20,176 @@
       "lane": "dongjin"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "liu-jingxuan",
+      "target": "liu-laozhi",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "父子；牢之长子，史称智略不及父而技艺过之（《晋书》卷084刘牢之附子敬宣传）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "liu-jingxuan",
+      "target": "wang-gong",
+      "type": "rival",
+      "directed": false,
+      "since": 398,
+      "notes": [
+        "隆安二年王恭再举兵，敬宣谏父牢之降晋，还袭王恭纵骑横击，恭兵溃走死（《资治通鉴》卷110；《晋书》卷084）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "liu-jingxuan",
+      "target": "sun-en",
+      "type": "rival",
+      "directed": false,
+      "since": 399,
+      "notes": [
+        "孙恩之乱随父征讨所向有功；隆安三年恩陷会稽后随牢之东讨，曾引兵寻救被围之刘裕破贼（《资治通鉴》卷111；《晋书》卷084）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "huan-xuan",
+      "target": "liu-jingxuan",
+      "type": "rival",
+      "directed": false,
+      "since": 404,
+      "notes": [
+        "元兴元年曾奉父命诣玄请降为玄所板；元兴三年闻玄败自南燕来归，与魏咏之等破桓歆斩杨秋于练固，讨桓氏余党（《资治通鉴》卷112、卷113；《晋书》卷084）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "liu-yu",
+      "target": "liu-jingxuan",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 404,
+      "notes": [
+        "元兴三年敬宣来归即授晋陵太守，寻表为江州刺史镇寻阳；义熙三年表帅众伐蜀，后为青州刺史改镇冀州，皆裕所任（《资治通鉴》卷113、卷114；《晋书》卷084）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
+  "experiences": [
+    {
+      "id": "longan2-xigong",
+      "label": "劝父牢之叛王恭，还袭破恭",
+      "year": 398,
+      "yearAccuracy": "exact",
+      "yearNote": "《资治通鉴》卷110系王恭第二次举兵于隆安二年（398），牢之「遣敬宣及其婿東莞太守高雅之還襲恭」即在其年。",
+      "note": "王恭再举兵向京师时，敬宣谏父刘牢之「朝廷虽无成康之美，亦无幽厉之恶」，牢之纳言降晋，至竹里斩颜延以降，遣敬宣与高雅之还袭王恭，纵骑横击，恭兵皆溃，王恭走死。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷084·刘牢之附子敬宣",
+          "kind": "classic"
+        },
+        {
+          "work": "资治通鉴",
+          "part": "卷110·晋纪三十二·隆安二年",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "yuanxing1-yijiang",
+      "label": "奉父命诣桓玄请降，玄败后奔慕容超",
+      "year": 402,
+      "yearAccuracy": "exact",
+      "yearNote": "《资治通鉴》卷112系桓玄东下、牢之「三月乙巳朔遣敬宣诣玄请降」于元兴元年（402）。",
+      "note": "孙恩之乱时敬宣已随父征讨所向有功；元兴元年三月乙巳朔奉牢之命诣桓玄请降，玄阴欲诛牢之，与敬宣宴饮以安其意，板为咨议参军；牢之败亡后，敬宣与高雅之俱奔慕容超，梦服丸土而预言「丸者桓也，我当复土」，旬日而玄败。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷084·刘牢之附子敬宣",
+          "kind": "classic"
+        },
+        {
+          "work": "资治通鉴",
+          "part": "卷112·晋纪三十四·元兴元年",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "yuanxing3-huangui",
+      "label": "闻桓玄败自燕来归，拜晋陵太守，迁江州刺史",
+      "year": 404,
+      "yearAccuracy": "exact",
+      "yearNote": "《资治通鉴》卷113系「敬宣、休之至淮、泗间，聞桓玄敗，遂來歸，劉裕以敬宣為晉陵太守」于元兴三年（404），同年又破桓歆于练固、授江州刺史。",
+      "note": "元兴三年敬宣与司马休之闻桓玄败自南燕来归，刘裕以为晋陵太守；与魏咏之、诸葛长民共击破桓玄兄子桓歆，斩杨秋于练固；寻拜辅国将军、江州刺史，镇寻阳。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷084·刘牢之附子敬宣",
+          "kind": "classic"
+        },
+        {
+          "work": "资治通鉴",
+          "part": "卷113·晋纪三十五·元兴三年",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "yixi3-fashu",
+      "label": "督征蜀军事伐谯纵，黄虎败还坐免官",
+      "year": 407,
+      "yearAccuracy": "exact",
+      "yearNote": "《资治通鉴》卷114系「劉裕乃表襄城太守劉敬宣帥眾五千伐蜀」于义熙三年（407）；黄虎相持、引还免官系于义熙四年（408）。",
+      "note": "义熙三年刘裕表敬宣督征蜀军事假节西伐，自白帝所攻皆克；次年军次黄虎与谯道福相持六十余日，遇疫粮尽引军还，为有司所劾坐免官。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷084·刘牢之附子敬宣",
+          "kind": "classic"
+        },
+        {
+          "work": "资治通鉴",
+          "part": "卷114·晋纪三十六·义熙三年",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "yixi11-yuhai",
+      "label": "从讨卢循后镇冀州，为司马道赐所害",
+      "year": 415,
+      "yearAccuracy": "exact",
+      "yearNote": "《资治通鉴》卷115系刘敬宣从讨卢循于义熙六年（410）冬十月；卷117系「敬宣參軍司馬道賜……取敬宣備身刀殺敬宣」于义熙十一年（415）。",
+      "note": "义熙六年以冠军将军从刘裕南讨卢循，循平迁左卫将军、散骑常侍，又迁征虏将军、青州刺史，寻改镇冀州；义熙十一年刘裕西攻司马休之，敬宣参军司马道赐与辟闾道秀、王猛子谋杀敬宣据广固以应休之，猛子取敬宣备身刀杀之。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷084·刘牢之附子敬宣",
+          "kind": "classic"
+        },
+        {
+          "work": "资治通鉴",
+          "part": "卷117·晋纪三十九·义熙十一年",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
       "work": "晋书",

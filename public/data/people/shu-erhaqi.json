@@ -24,13 +24,118 @@
       "lane": "kin"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "nu-er-ha-chi",
+      "target": "shu-erhaqi",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "同母兄弟，太祖本纪书「弟舒爾哈齊」没于兵间；显祖第三子，初封贝勒，以军功赐号达尔汉巴图鲁（卷1·太祖本纪，卷215·显祖诸子，卷161·皇子世表）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "ji-er-ha-lang",
+      "target": "shu-erhaqi",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "父子，济尔哈朗为舒尔哈齐之子、后封郑献亲王，清初重要宗王（卷161·皇子世表：莊親王舒爾哈齊子…鄭獻親王濟爾哈朗；卷215）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "chu-ying",
+      "target": "shu-erhaqi",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "丁未年（1607）同奉命与代善率兵徙蜚悠城五百户、御乌拉兵一万遮击，褚英代善力战破敌而舒尔哈齐以五百人止山下（卷1·太祖本纪，卷215）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "aliases": [
     "舒尔哈济",
     "庄亲王",
     "达尔汉巴图鲁"
+  ],
+  "experiences": [
+    {
+      "id": "shu-erhaqi-gule-zhinan",
+      "label": "古勒城之难陷于兵间",
+      "year": 1583,
+      "yearAccuracy": "exact",
+      "note": "癸未明万历十一年，明总兵李成梁攻阿太（古勒城），景祖、显祖皆及于难；太祖及弟舒尔哈齐没于兵间，成梁妻奇其貌阴纵之归，途遇额亦都以其徒九人从。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷1·本纪一·太祖本纪",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "shu-erhaqi-gongyu-ming",
+      "label": "奉命赴明廷进贡",
+      "year": 1597,
+      "yearAccuracy": "exact",
+      "note": "丁酉春正月叶赫四部请修好与盟，九月太祖使弟舒尔哈齐贡于明，显示其早期兼理对明交涉。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷1·本纪一·太祖本纪",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "shu-erhaqi-feiyoucheng-xihu",
+      "label": "徙蜚悠城户、乌拉遮击之役",
+      "year": 1607,
+      "yearAccuracy": "exact",
+      "note": "丁未春正月瓦尔喀蜚悠城长穆特黑以乌拉侵暴求内附，太祖命舒尔哈齐与褚英、代善及费英东、扬古利率兵徙其户五百；乌拉发兵一万遮击，褚英、代善击败之，斩首三千获马五千匹，舒尔哈齐以五百人止山下未力战。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷1·本纪一·太祖本纪",
+          "kind": "classic"
+        },
+        {
+          "work": "清史稿",
+          "part": "卷215·诸王一·显祖诸子·舒尔哈齐传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "shu-erhaqi-zhuifeng-zhuang",
+      "label": "顺治十年追封亲王谥庄",
+      "year": 1653,
+      "yearAccuracy": "exact",
+      "note": "皇子世表记舒尔哈齐显祖第三子、初封贝勒，以军功赐号达尔汉巴图鲁，辛亥年（1611）薨；顺治十年追赠亲王，谥曰庄。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷161·皇子世表一·显祖系",
+          "kind": "classic"
+        },
+        {
+          "work": "清史稿",
+          "part": "卷215·诸王一·显祖诸子·舒尔哈齐传",
+          "kind": "classic"
+        }
+      ]
+    }
   ],
   "sources": [
     {

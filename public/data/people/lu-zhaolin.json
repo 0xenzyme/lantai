@@ -35,7 +35,32 @@
       "lane": "literati"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "lu-zhaolin",
+      "target": "yang-jiong",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "愧在卢前：炯与照邻同列王杨卢骆四杰"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    },
+    {
+      "source": "li-jing-xuan",
+      "target": "lu-zhaolin",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "李敬玄尤重照邻等四人"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    }
+  ],
   "events": [],
   "collections": [
     "chutang-sijie"

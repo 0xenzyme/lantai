@@ -20,9 +20,139 @@
       "lane": "xijin"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "sima-fu",
+      "target": "sima-wang-yiyang",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "父子；望出继伯父司马朗后仍列孚传九子之二（《晋书》卷037孚传列九子邕望辅翼晃瑰珪衡景）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "sima-fu",
+      "target": "sima-jun-fufeng",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "叔侄；孚为宣帝次弟，骏为宣帝伏夫人子（《晋书》卷037、卷038宣五王传）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "sima-yan",
+      "target": "sima-fu",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 266,
+      "notes": [
+        "受禅封安平王拜太宰；帝每拜孚跪而止之，尊宠而孚常有忧色（《晋书》卷037）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
+  "experiences": [
+    {
+      "id": "gaoping-tun-simamen",
+      "label": "高平陵之变与景帝屯司马门",
+      "year": 249,
+      "yearAccuracy": "exact",
+      "yearNote": "《晋书》卷001宣帝纪系爽兄弟从帝谒高平陵、景帝将兵屯司马门于嘉平元年（249）正月。",
+      "note": "曹爽擅权，孚不视庶事但正身远害；宣帝诛爽，孚与景帝屯司马门，以功进爵长社县侯加侍中。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷037·安平献王孚",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "yuzhuge-ge-xincheng",
+      "label": "督诸军二十万御诸葛恪围新城",
+      "year": 253,
+      "yearAccuracy": "exact",
+      "yearNote": "《资治通鉴》卷076系吴诸葛恪入寇淮南、五月还军围新城、诏太尉司马孚督诸军二十万往赴之于嘉平五年（253）。",
+      "note": "孚次寿春，遣毌丘俭文钦等进讨；诸将欲速击，孚谓攻者当诈巧不可力争，稽留月余乃进军，吴师望风而退。",
+      "sources": [
+        {
+          "work": "资治通鉴",
+          "part": "卷076·魏纪八·嘉平五年",
+          "kind": "classic"
+        },
+        {
+          "work": "晋书",
+          "part": "卷037·安平献王孚",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "taoxi-xizhen-guanzhong",
+      "label": "西镇关中统诸军御姜维",
+      "year": 255,
+      "yearAccuracy": "exact",
+      "yearNote": "《资治通鉴》卷076系姜维围狄道、雍州刺史王经战败于正元二年（255）；《晋书》卷037即叙遣孚西镇关中于此役。",
+      "note": "蜀将姜维寇陇右，王经战败，遣孚西镇关中统诸军事；征西将军陈泰与安西将军邓艾进击维，维退，孚还京师转太傅。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷037·安平献王孚",
+          "kind": "classic"
+        },
+        {
+          "work": "资治通鉴",
+          "part": "卷076·魏纪八·正元二年",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "zhen-gaoxiang-gong",
+      "label": "枕高贵乡公尸于股痛哭",
+      "year": 260,
+      "yearAccuracy": "exact",
+      "yearNote": "《资治通鉴》卷077系帝帅宿卫讨司马昭、太傅孚奔往枕帝股而哭于甘露五年（260）五月己丑。",
+      "note": "高贵乡公遇害，百官莫敢奔赴，孚枕尸于股哭之恸曰「杀陛下者臣之罪」，奏推主者；太后令以庶人礼葬，孚与群公上表乞以王礼葬。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷037·安平献王孚",
+          "kind": "classic"
+        },
+        {
+          "work": "资治通鉴",
+          "part": "卷077·魏纪九·甘露五年",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "taishi-8-hong",
+      "label": "泰始八年薨，遗令素棺单椁",
+      "year": 272,
+      "yearAccuracy": "exact",
+      "yearNote": "《晋书》卷037「泰始八年薨，時年九十三」。",
+      "note": "临终遗令「有魏貞士河內溫縣司馬孚……當以素棺單槨，斂以時服」；帝于太极东堂举哀三日赐器物供丧，其家遵遗旨一不施用，帝再临丧亲拜尽哀。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷037·安平献王孚",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
       "work": "晋书",

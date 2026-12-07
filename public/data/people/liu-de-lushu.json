@@ -33,7 +33,45 @@
       "lane": "kin"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "liu-de-lushu",
+      "target": "liu-xiang",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "父子；向年十二以父德任辇郎"
+      ],
+      "topicIds": [
+        "han"
+      ]
+    },
+    {
+      "source": "huo-guang",
+      "target": "liu-de-lushu",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "德为宗正杂案上官氏盖主狱，光欲以女妻之，德畏盛满不敢取；后与议立宣帝"
+      ],
+      "topicIds": [
+        "han"
+      ]
+    },
+    {
+      "source": "liu-xun",
+      "target": "liu-de-lushu",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": -74,
+      "notes": [
+        "复为宗正与立宣帝，定策赐爵关内侯，地节中封阳城侯"
+      ],
+      "topicIds": [
+        "han"
+      ]
+    }
+  ],
   "events": [],
   "collections": [
     "qilinge-shiyi-gongchen"

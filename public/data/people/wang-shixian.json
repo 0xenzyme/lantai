@@ -17,12 +17,30 @@
   "profile": "full",
   "topics": [
     {
+      "id": "song",
+      "title": "宋",
+      "lane": "rival"
+    },
+    {
       "id": "yuan",
       "title": "元",
       "lane": "general"
     }
   ],
   "relations": [
+    {
+      "source": "guo-xiama",
+      "target": "wang-shixian",
+      "type": "rival",
+      "directed": false,
+      "since": 1233,
+      "notes": [
+        "天兴二年汪世显欲袭巩昌，惧虾蟆威望遣使约并力破巩昌，虾蟆拒曰「汝帅若欲背国家，任自为之，何及于我」；世显降蒙后复遣使者二十余辈谕以祸福，不从（金史卷一百二十四郭蝦蟆传）"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
     {
       "source": "kuo-duan",
       "target": "wang-shixian",

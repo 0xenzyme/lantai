@@ -21,9 +21,130 @@
       "lane": "wen"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "shu-xi",
+      "target": "zhang-hua",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "华见而奇之召为掾；请皙辨嵩山科斗文竹简"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "sima-yan",
+      "target": "shu-xi",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "武帝问三日曲水之义，皙驳挚虞，赐金五十斤"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
+  "experiences": [
+    {
+      "id": "ji-zhong",
+      "label": "太康二年汲冢竹书出土，随疑分释，迁尚书郎",
+      "year": 281,
+      "yearAccuracy": "exact",
+      "yearNote": "本传记「初，太康二年，汲郡人不准盗发魏襄王墓」，太康二年当公元281年。",
+      "note": "武帝以竹书付秘书校缀次第；皙在著作，得观竹书，随疑分释，皆有义证，迁尚书郎。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷051·列传第二十一·束皙",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "nong-yi",
+      "label": "上议广农，论三魏牧地与徙还西州",
+      "yearAccuracy": "unknown",
+      "note": "朝廷欲广农，皙上议：核游食无课之户，破废三魏境内猪羊马牧以供无业，并请徙阳平顿丘五六千家还西州、赐十年之复。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷051·列传第二十一·束皙",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "xu-ji-zhong",
+      "label": "续成卫恒未竟之汲冢书考正",
+      "year": 291,
+      "yearAccuracy": "approx",
+      "yearNote": "本传（王接条）称「秘书丞卫恒考正汲冢书，未讫而遭难，佐著作郎束皙述而成之」；卫恒随父卫瓘死元康元年六月贾后矫诏之祸（《惠帝纪》），故系于291年。",
+      "note": "卫恒考正汲冢书未讫而遭难，皙以佐著作郎述而成之，事多证异义。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷051·列传第二十一·王接",
+          "kind": "classic"
+        },
+        {
+          "work": "晋书",
+          "part": "卷004·惠帝纪·元康元年",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "ke-dou",
+      "label": "辨嵩山科斗文竹简",
+      "yearAccuracy": "unknown",
+      "note": "张华见而奇之，召皙为掾；嵩高山下得科斗文竹简，张华请皙辨之，皙认作汉明帝显节陵中策文，检验果相合。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷051·列传第二十一·束皙",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "qu-shui",
+      "label": "武帝问三日曲水之义，驳挚虞对，赐金五十斤",
+      "yearAccuracy": "unknown",
+      "note": "挚虞以三女亡于三日为泛觞之源，帝不悦；皙进言周公成洛邑因流水泛酒、秦昭王三日置酒河曲为曲水之始，帝大悦，赐皙金五十斤。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷051·列传第二十一·束皙",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "lun-ba",
+      "label": "赵王伦为相国请为记室，辞疾罢归教授",
+      "year": 300,
+      "yearAccuracy": "approx",
+      "yearNote": "伦于永康元年四月（300）矫诏自为相国（《惠帝纪》）；皙辞疾罢归当在其后，卒年无考。",
+      "note": "赵王伦为相国请皙为记室，皙辞疾罢归，教授门徒，年四十卒，门生故人立碑墓侧。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷051·列传第二十一·束皙",
+          "kind": "classic"
+        },
+        {
+          "work": "晋书",
+          "part": "卷004·惠帝纪·永康元年",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
       "work": "晋书",

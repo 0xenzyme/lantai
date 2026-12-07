@@ -20,9 +20,133 @@
       "lane": "chancellor"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "ding-baozhen",
+      "target": "shen-baozhen",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "晚清督抚吏治并称：「至今言吏治者，常與沈葆楨並稱」（卷447·丁宝桢传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "ding-baozhen",
+      "target": "seng-ge-lin-qin",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "同治二年擢山东按察使，会僧格林沁治兵鲁豫间令击宋景诗；初至山东投谒，僧格林沁贵倨见司道不设坐，宝桢告材官「坐則見，否則罷」，王服其强为改容加礼，自是事无大小皆咨而后行（卷447·丁宝桢传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "ding-baozhen",
+      "target": "li-hongzhang",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "同治六年东捻渡濰河，李鸿章交部议处、丁宝桢褫职留任；濰河本皖将潘鼎新汛地，宝桢抗辩，朝廷宥王心安而责鸿章，宝桢复「屢疏相詆」，上益责鸿章忌刻纵寇（卷447·丁宝桢传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
+  "experiences": [
+    {
+      "id": "ding-baozhen-xianfeng-3-nian-jinshi",
+      "label": "咸丰三年进士、募勇捍乡里",
+      "year": 1853,
+      "yearAccuracy": "exact",
+      "note": "咸丰三年进士选庶吉士；母丧里居，遵义杨隆喜反，斥家财募壮士八百捍乡里，战始不利继获大胜；服阕会苗教蜂起，特旨授编修，增募至四千人复平越、独山诸城。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷447·丁宝桢传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "ding-baozhen-shandong-anchashi",
+      "label": "擢山东按察使随僧格林沁治军",
+      "year": 1863,
+      "yearAccuracy": "exact",
+      "note": "同治二年擢山东按察使，会僧格林沁治兵鲁豫间令击河北宋景诗，旋劾其擅议招抚部议降三级；明年迁布政使；僧格林沁战殁曹州坐议得恩旨留任，言者摭他款弹之，事下曾国藩白其无罪。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷447·丁宝桢传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "ding-baozhen-weihe-shilian",
+      "label": "东捻渡濰河褫职留任、抗辩宥心安责李鸿章",
+      "year": 1866,
+      "yearAccuracy": "exact",
+      "note": "同治六年东捻走濰河，东军王心安堤墙未竣捻长驱渡河，上怒李鸿章交部议、宝桢褫职留任；濰河本皖将潘鼎新汛地皖军甫南移，宝桢抗辩，朝廷宥王心安而责李鸿章，宝桢复屡疏相诋，上益责鸿章忌刻纵寇。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷447·丁宝桢传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "ding-baozhen-beiyuan-dingzhou",
+      "label": "西捻趋定州率军北援、加太子少保",
+      "year": 1868,
+      "yearAccuracy": "exact",
+      "note": "明年西捻趋定州近畿震动，闻警驰至东昌，率骑旅千、精卒三千赍五日粮倍道北援，捻遂南溃；是役宿卫统兵诸将皆获谴，独以宝桢一军猝出寇前转战雄任深祁高肃间复饶阳功最盛，数降敕褒嘉加太子少保。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷447·丁宝桢传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "ding-baozhen-zhu-andede",
+      "label": "诛太监安得海",
+      "year": 1869,
+      "yearAccuracy": "exact",
+      "yearNote": "卷447承同治纪年作「八年秋」（前文系同治六年濰河、七年定州），系同治八年；其诛安得海事在丁宝桢山东巡抚任内。",
+      "note": "安得海以奄人侍慈禧太后颇用事，同治八年秋乘楼船缘运河南下，旗缯殊异称有密遣，所过招纳权贿无敢发者；至泰安宝桢先已入告使骑捕而守之，曰「宦豎私出，非制。且大臣未聞有命，必詐無疑」，奏上遂正法。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷447·丁宝桢传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "ding-baozhen-sichuan-zongdu",
+      "label": "署四川总督、改盐法修都江堰",
+      "year": 1876,
+      "yearAccuracy": "exact",
+      "note": "光绪二年代吴棠署四川总督，至即严劾贪墨吏建机器局，修都江堤，裁夫马革陋规；改盐法官运商销置总局泸州，岁增帑金百余万；言者交章纠奏，上以川盐有成效勿为动，寻予实授；治蜀凡十年，十一年卒官赠太子太保谥文诚。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷447·丁宝桢传",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
       "work": "清史稿",

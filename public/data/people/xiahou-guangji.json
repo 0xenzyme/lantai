@@ -20,9 +20,65 @@
       "lane": "dongjin"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "sima-rui",
+      "target": "xiahou-guangji",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "母子；夏侯光姬为琅邪王妃生元帝司马睿，元帝嗣立称王太妃，永嘉元年薨葬琅邪国（《晋书》卷031元夏侯太妃传）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
+  "experiences": [
+    {
+      "id": "nawei-langya",
+      "label": "纳为琅邪王妃，生元帝",
+      "yearAccuracy": "unknown",
+      "note": "夏侯光姬生自华宗幼而明慧，琅邪武王司马觐为世子时纳焉，生元帝司马睿；本传不系婚娶与生子年份，故年节点用 unknown。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷031·元夏侯太妃",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "chengwangtaifei",
+      "label": "恭王薨后称王太妃",
+      "yearAccuracy": "unknown",
+      "note": "恭王司马觐薨，元帝嗣立，光姬称王太妃；传文不系恭王薨年，故年节点用 unknown。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷031·元夏侯太妃",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "yongjia1-zu",
+      "label": "永嘉元年薨于江左，葬琅邪国",
+      "year": 307,
+      "yearAccuracy": "exact",
+      "yearNote": "《晋书》卷031元夏侯太妃传「永嘉元年，薨于江左，葬琅邪國」。",
+      "note": "永嘉元年夏侯光姬薨于江左，葬琅邪国；本传并记「銅馬入海建鄴期」谶语与太妃小字铜环，应元帝中兴江左之兆。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷031·元夏侯太妃",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
       "work": "晋书",

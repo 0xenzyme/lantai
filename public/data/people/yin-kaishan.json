@@ -33,7 +33,47 @@
       "lane": "general"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "liu-hongji",
+      "target": "yin-kaishan",
+      "type": "peer",
+      "directed": false,
+      "since": 617,
+      "notes": [
+        "与统军刘弘基率兵六万屯长安故城，击破隋将卫孝节"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    },
+    {
+      "source": "li-yuan",
+      "target": "yin-kaishan",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 617,
+      "notes": [
+        "义兵起召补大将军府掾参预谋略，授心腹之寄，累以军功拜光禄大夫"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    },
+    {
+      "source": "li-shimin",
+      "target": "yin-kaishan",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 617,
+      "notes": [
+        "太宗为渭北道元帅引为长史，招慰关中群盗所至皆下；从击薛举为元帅府司马"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    }
+  ],
   "events": [],
   "collections": [
     "lingyange-ershisi-gongchen"

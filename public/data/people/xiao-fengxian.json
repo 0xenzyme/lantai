@@ -32,7 +32,34 @@
       "lane": "rival"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "yelv-yanxi",
+      "target": "xiao-fengxian",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 1101,
+      "notes": [
+        "奉先天祚元妃之兄，因元妃为上眷倚累官枢密使封兰陵郡王；天祚终悟曰汝父子误我至此，并赐死"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "wanyan-aguda",
+      "target": "xiao-fengxian",
+      "type": "peer",
+      "directed": false,
+      "since": 1112,
+      "notes": [
+        "天庆二年头鱼宴阿骨打不肯歌舞，天祚密谓奉先托边事诛之，奉先谏止曰杀之伤向化心"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "experiences": [

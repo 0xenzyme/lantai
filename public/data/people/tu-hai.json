@@ -28,11 +28,154 @@
       "lane": "general"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "tu-hai",
+      "target": "kang-xi",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "圣祖即位授正黄旗满洲都统；康熙二年定西将军、十四年达禄破布尔尼郊劳、十五年抚远大将军统辖全秦降王辅臣进三等公、十八年四路进取汉中；二十年以疾征还卒谥文襄（卷251·图海传，卷6·圣祖本纪）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "tu-hai",
+      "target": "wu-sangui",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "康熙十二年廷议撤籓，莫洛、米思翰、明珠皆主撤而图海独持不可，上意决黜其议；三桂反后命摄户部理饷运，王辅臣以平凉叛应三桂，图海为抚远大将军西征降辅臣定陕西，分四路规汉中（卷251·图海传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "tu-hai",
+      "target": "zhao-liang-dong",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "三藩之乱西线同役：图海督师平凉时良栋及王进宝并听指挥分兵定秦州、西和、礼县；十八年决策分四道进取，图海亲率趋兴安，良栋自徽县进复徽县、略阳（卷251·图海传，卷255·赵良栋传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "aliases": [
     "文襄"
+  ],
+  "experiences": [
+    {
+      "id": "tu-hai-maolushan-1663",
+      "label": "定西将军讨茅麓山",
+      "year": 1663,
+      "yearAccuracy": "exact",
+      "note": "康熙二年命为定西将军副靖西将军穆里玛，将禁旅会湖广、四川诸军讨郝摇旗、刘体纯、李来亨；围茅麓山绝其外援，李来亨穷蹙自焚死，执斩明新乐王俘三千余。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷251·图海传",
+          "kind": "classic"
+        },
+        {
+          "work": "清史稿",
+          "part": "卷6·圣祖本纪",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "tu-hai-fandu-yijian-1673",
+      "label": "廷议撤藩独持不可",
+      "year": 1673,
+      "yearAccuracy": "exact",
+      "note": "康熙十二年平南王尚可喜请老，七月吴三桂继之实探朝旨；廷议移籓莫洛、米思翰、明珠等皆主如所请，惟图海持不可，上意决遂黜其议；三桂既反命摄户部理饷运。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷251·图海传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "tu-hai-dalu-buerdni-1675",
+      "label": "达禄大破察哈尔布尔尼",
+      "year": 1675,
+      "yearAccuracy": "exact",
+      "note": "康熙十四年三月布尔尼叛，命信郡王鄂扎为抚远大将军、大学士图海为副将军讨之；图海籍八旗家奴骁健者率行，谕众破察哈尔可获珍宝，士卒奋勇战于达禄连击大破之，布尔尼以三十骑遁被追斩，察哈尔平；师还圣祖御南苑大红门行郊劳礼。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷251·图海传",
+          "kind": "classic"
+        },
+        {
+          "work": "清史稿",
+          "part": "卷6·圣祖本纪",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "tu-hai-pingliang-jiang-fuchen-1676",
+      "label": "抚远大将军降王辅臣",
+      "year": 1676,
+      "yearAccuracy": "exact",
+      "note": "康熙十五年二月命为抚远大将军统辖全秦，自贝勒洞鄂以下咸受节制；宣言仁义之师先招抚后攻伐，五月夺平凉城北虎山墩断饷道，用幕客周昌策遣其入城谕降，六月王辅臣薙发降；秦地略定叙功进三等公世袭。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷251·图海传",
+          "kind": "classic"
+        },
+        {
+          "work": "清史稿",
+          "part": "卷6·圣祖本纪",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "tu-hai-silu-jinqu-1679",
+      "label": "分四路进取汉中",
+      "year": 1679,
+      "yearAccuracy": "exact",
+      "note": "康熙十八年决策分四路：图海亲率将军佛尼勒等趋兴安，孙思克等自略阳进，王进宝自栈道进，提督赵良栋自徽县进；进败三桂将王遇隆渡乾玉河夺梁河关，兴安既克图海移驻汉中护诸军饷。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷251·图海传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "tu-hai-zu-1681",
+      "label": "病征还卒谥文襄",
+      "year": 1681,
+      "yearAccuracy": "exact",
+      "note": "康熙二十年以疾征还，卒谥文襄；圣祖本纪系是年十二月戊戌大学士图海卒。太宗实录成赠少保兼太子太傅，雍正初追赠一等忠达公配享太庙。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷251·图海传",
+          "kind": "classic"
+        },
+        {
+          "work": "清史稿",
+          "part": "卷6·圣祖本纪",
+          "kind": "classic"
+        }
+      ]
+    }
   ],
   "sources": [
     {

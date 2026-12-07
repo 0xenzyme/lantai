@@ -31,6 +31,31 @@
   ],
   "relations": [
     {
+      "source": "geng-jing-zhong",
+      "target": "zheng-jing",
+      "type": "peer",
+      "directed": false,
+      "since": 1674,
+      "notes": [
+        "康熙十二年精忠约锦为援，十三年相结西攻；既而争泉州、锦师入之，锦遣赵得胜入潮州击破精忠兵，十五年精忠降清后清郑精三方战福建（卷224·郑成功传附子锦）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "geng-jing-zhong",
+      "target": "geng-zhong-ming",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "祖孙，仲明子继茂，继茂长子精忠康熙十年嗣靖南王，十三年叛应三桂，后槛送京师诛之（卷234·耿仲明传，卷474·耿精忠传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
       "source": "kang-xi",
       "target": "geng-jing-zhong",
       "type": "ruler-subject",

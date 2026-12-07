@@ -22,9 +22,140 @@
       "lane": "shiliuguo"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "murong-sheng",
+      "target": "murong-xi",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "叔侄：熙为垂少子、盛之叔；从征高句丽为前锋勇冠诸将，盛曰「叔父雄果，有世祖之風，但弘略不如耳」；盛遇弑，熙以丁太后之援即位（《資治通鑑》卷111隆安四年；《晉書》卷124）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "murong-chui",
+      "target": "murong-xi",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "父子：熙字道文、垂之少子，初封河间王；段速骨之难免祸，兰汗以为辽东公备宗祀（《晉書》卷124慕容熙載記）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "murong-bao",
+      "target": "murong-xi",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "兄弟：熙为宝少弟；盛初即位降熙爵为公，拜都督中外诸军事、骠骑大将军、尚书左仆射领中领军（《晉書》卷124慕容熙載記）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "murong-xi",
+      "target": "murong-yun",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "冯跋等作乱推云为主，熙驰还攻龙城北门不克，微服匿林中为人所执送于云，云数而杀之并其诸子，复姓高氏——后燕终、北燕始（《資治通鑑》卷114義熙三年407年；《晉書》卷124）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
+  "experiences": [
+    {
+      "id": "murong-xi-qianfeng-xi-gaogouli",
+      "label": "为前锋从征高句丽，勇冠诸将",
+      "year": 400,
+      "yearAccuracy": "exact",
+      "yearNote": "《资治通鉴》卷111系于隆安四年（400）二月丙申；盛赞语见《晋书》卷124。",
+      "note": "盛袭高句丽，以骠骑大将军熙为前锋，拔新城、南苏二城，开境七百余里，徙五千余户而还；熙勇冠诸将，盛曰「叔父雄果，有世祖之風，但弘略不如耳」，熙以宗室宿将之姿握后燕兵柄。",
+      "sources": [
+        {
+          "work": "资治通鉴",
+          "part": "卷111·晋纪三十三·隆安四年",
+          "kind": "classic"
+        },
+        {
+          "work": "晋书",
+          "part": "卷124·载记第二十四·慕容熙",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "murong-xi-ji-tianwang-wei",
+      "label": "丁太后废定迎熙，即天王位改元光始",
+      "year": 401,
+      "yearAccuracy": "exact",
+      "yearNote": "《资治通鉴》卷112系于隆安五年（401）：盛卒后「癸巳，熙即天王位……丙寅，大赦，改元光始」。",
+      "note": "盛遇弑，中垒将军慕容拔等白太后丁氏宜立长君；众望本在平原公元，而熙素得幸于丁氏，丁氏遂废太子定密迎熙入宫，群臣劝进、熙让元、元不敢当，癸巳熙即天王位，诛段璣等夷三族、元以嫌疑赐死，丙寅大赦改元光始。",
+      "sources": [
+        {
+          "work": "资治通鉴",
+          "part": "卷112·晋纪三十四·隆安五年",
+          "kind": "classic"
+        },
+        {
+          "work": "晋书",
+          "part": "卷124·载记第二十四·慕容熙",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "murong-xi-mudi-cheng-zhibai",
+      "label": "与苻氏弃辎重轻袭高句丽，木底城不克",
+      "year": 406,
+      "yearAccuracy": "exact",
+      "yearNote": "《资治通鉴》卷114系于义熙二年（406）；《晋书》卷124载「周行三千餘里，士馬疲凍，死者屬路」。",
+      "note": "熙与苻氏袭契丹，惮其众盛将还，苻氏弗听，遂弃辎重轻袭高句骊，周行三千余里，士马疲冻死者属路，攻木底城不克而还；夕阳公云伤于矢且畏熙之虐，君臣离心自此始。",
+      "sources": [
+        {
+          "work": "资治通鉴",
+          "part": "卷114·晋纪三十六·义熙二年",
+          "kind": "classic"
+        },
+        {
+          "work": "晋书",
+          "part": "卷124·载记第二十四·慕容熙",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "murong-xi-fengba-zhiluan-beisha",
+      "label": "冯跋闭城作乱，熙微服被执为云所杀",
+      "year": 407,
+      "yearAccuracy": "exact",
+      "yearNote": "《资治通鉴》卷114系于义熙三年（407）；《晋书》卷124称「時年二十三，在位六年」，后燕以是年覆亡。",
+      "note": "冯跋、张兴等坐事亡奔，因熙政之虐与从兄万泥等二十二人结盟推慕容云为主，发尚方徒五千余人闭门距守；熙送葬苻氏于徽平陵之际闻变，称「鼠盜何能為」，收发贯甲驰还赴难，夜攻龙城北门不克；退入龙腾苑后褚头诈称营兵效顺，熙惊走潜遁，微服匿林中为人所执，送于云，云数而杀之并其诸子，后燕亡。",
+      "sources": [
+        {
+          "work": "资治通鉴",
+          "part": "卷114·晋纪三十六·义熙三年",
+          "kind": "classic"
+        },
+        {
+          "work": "晋书",
+          "part": "卷124·载记第二十四·慕容熙",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
       "work": "晋书",

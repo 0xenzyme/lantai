@@ -27,7 +27,44 @@
       "lane": "literati"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "dai-zhen",
+      "target": "duan-yucai",
+      "type": "mentor",
+      "directed": true,
+      "notes": [
+        "乾隆二十五年段玉裁举人后至京师见休宁戴震，好其学遂师事之；玉裁与念孙俱师震，故戴氏有段、王两家之学，虽耄朔望必庄诵震手札一通（卷481·段玉裁传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "duan-yucai",
+      "target": "gong-zizhen",
+      "type": "mentor",
+      "directed": true,
+      "notes": [
+        "段玉裁为龚自珍父龚丽正之岳家：「父丽正……为段玉裁婿，能传其学。巩祚十二岁，玉裁授以说文部目」，故其说经必原本字训（卷486·魏源传附龚巩祚）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "duan-yucai",
+      "target": "ruan-yuan",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "仪征（阮元）谓玉裁书有功于天下后世者三：言古音一也，言说文二也，汉读考三也（卷481·段玉裁传；阮元自有传在卷364）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "aliases": [
@@ -55,6 +92,64 @@
         {
           "work": "清史稿",
           "part": "卷481·段玉裁",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
+  "experiences": [
+    {
+      "id": "duan-yucai-ju-ren-shishi",
+      "label": "举人后师事戴震",
+      "year": 1760,
+      "yearAccuracy": "exact",
+      "note": "乾隆二十五年举人；至京师见休宁戴震，好其学，遂师事之。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷481·儒林传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "duan-yucai-sichuan-zhixian",
+      "label": "官四川知县篝灯著六书音均表",
+      "yearAccuracy": "unknown",
+      "note": "本传不系年：以教习得贵州知县，旋调四川，署富顺及南溪县事，又办理化林坪站务；时大兵征金川挽输络绎，玉裁处分毕辄篝灯著述不辍，著六书音均表五卷析古韵为十七部；戴震伟其所学之精，云自唐以来讲韵学者所未发。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷481·儒林传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "duan-yucai-yinji-gui",
+      "label": "年四十六引疾归键户著述",
+      "year": 1780,
+      "yearAccuracy": "approx",
+      "yearNote": "本传云「年四十六，以父老引疾归，键户不问世事者三十余年」，未系年号；据卒年八十一（嘉庆二十年，1815）上推虚岁四十六，约当乾隆四十五年（1780）。",
+      "note": "寻任巫山县，年四十六以父老引疾归，键户不问世事者三十余年。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷481·儒林传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "duan-yucai-zu",
+      "label": "嘉庆二十年卒",
+      "year": 1815,
+      "yearAccuracy": "exact",
+      "note": "嘉庆二十年卒，年八十一；积数十年精力专说说文，著说文解字注三十卷，述汉读考先成周礼六卷，又著古文尚书撰异三十二卷等；初与高邮王念孙俱师戴震，故戴氏有段、王两家之学，卒后王念孙谓其弟子长洲曰「若膺死，天下遂无读书人矣」。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷481·儒林传",
           "kind": "classic"
         }
       ]

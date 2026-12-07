@@ -35,7 +35,34 @@
       "lane": "rival"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "cao-bin",
+      "target": "xiao-paiya",
+      "type": "rival",
+      "directed": false,
+      "since": 986,
+      "notes": [
+        "统和四年排押破宋将曹彬、米信兵于望都，是冬攻宋隶先锋围满城先登拔之"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "xiao-paiya",
+      "target": "yelv-xiezhen",
+      "type": "peer",
+      "directed": false,
+      "since": 986,
+      "notes": [
+        "排押总永兴宫分糺等军，与枢密使耶律斜轸收复山西所陷城邑"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "aliases": [

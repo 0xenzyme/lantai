@@ -20,9 +20,88 @@
       "lane": "shiliuguo"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "shi-hu",
+      "target": "shi-shi",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "父子：世为季龙少子，母刘氏；虎以「今世方十歲」立世为太子，旋疾笃死，世嗣伪位（《晉書》卷107石季龍載記下）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "liu-yao",
+      "target": "shi-shi",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "外祖孙：戎昭张豺破上邽获刘曜幼女年十二有殊色，季龙嬖之生子世——刘曜外孙女所生之幼子终立为后赵储嗣，旋与国俱乱（《晉書》卷107「獲劉曜幼女……生子世」）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "shi-shi",
+      "target": "shi-zun",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "兄弟：遵闻季龙之死屯河内，得姚弋仲苻洪石闵等劝进自李城举兵，废世为谯王、寻与刘氏俱杀之，世在位三十三日（《晉書》卷107石世載記；卷008永和五年）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
+  "experiences": [
+    {
+      "id": "shi-shi-siwei-liushi-linchao",
+      "label": "虎卒世嗣伪位，刘氏临朝、豺农相攻",
+      "year": 349,
+      "yearAccuracy": "exact",
+      "yearNote": "《晋书》卷008穆帝纪系永和五年（349）夏四月：「石季龍死，子世嗣偽位」。",
+      "note": "季龙以世母刘氏贵而立之为太子，旋疾笃死，世即伪位，尊刘氏为皇太后临朝，进张豺为丞相；豺请以石遵、石鉴为左右丞相以尉其心，又与张举谋诛李农，举以谋告农，农率骑百余奔广宗、率乞活数万家保于上白，刘氏使张举统宿卫精卒围之，邺中群盗大起迭相劫掠。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷008·穆帝纪",
+          "kind": "classic"
+        },
+        {
+          "work": "晋书",
+          "part": "卷107·载记第七·石世",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "shi-shi-zun-li-cheng-jiangwang",
+      "label": "石遵自李城举兵，废世为谯王、在位三十三日",
+      "year": 349,
+      "yearAccuracy": "exact",
+      "yearNote": "《晋书》卷008穆帝纪系永和五年（349）五月：「石遵廢世而自立」；《晋书》卷107称「世凡立三十三日」。",
+      "note": "石遵闻季龙之死屯于河内，姚弋仲、苻洪、石闵等平秦、洛班师遇遵于李城，劝其声张豺之罪鼓行而讨；遵檄至邺，耆旧羯士逾城迎遵、张离率龙腾二千斩关内遵，行至荡阴已有九万、石闵为前锋。刘氏惧，矫令加遵丞相大司马都督中外诸军录尚书事、黄钺九锡；遵至安阳亭执斩张豺于平乐市，入自凤阳门即位，封世为谯王邑万户待以不臣之礼、废刘氏为太妃，寻皆杀之。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷008·穆帝纪",
+          "kind": "classic"
+        },
+        {
+          "work": "晋书",
+          "part": "卷107·载记第七·石世",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
       "work": "晋书",

@@ -28,12 +28,36 @@
   ],
   "relations": [
     {
+      "source": "ma-qi",
+      "target": "tong-guo-wei",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "四十七年冬集议建储，马齐先至言众有欲举八阿哥者；四十八年正月圣祖诘孰先举允禩，实出大学士马齐（卷287·佟国维传、马齐传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
       "source": "kang-xi",
       "target": "ma-qi",
       "type": "ruler-subject",
       "directed": true,
       "notes": [
         "康熙朝入相，历康雍乾三朝元老"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "ma-qi",
+      "target": "zhang-yushu",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "同朝共事：康熙二十七年与尚书图纳、左都御史马齐同奉命往视中河河工称中河安流（卷127·河渠志，卷267·张玉书传）；四十八年圣祖追诘举储倡议，进大学士玉书问之，对曰「先闻之马齐」，马齐旋以罪拘禁（卷8·圣祖本纪）"
       ],
       "topicIds": [
         "qing"

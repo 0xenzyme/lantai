@@ -92,6 +92,45 @@
       ]
     },
     {
+      "source": "hong-taiji",
+      "target": "ao-bai",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 1634,
+      "notes": [
+        "天聪八年授牛录章京世职；崇德二年征皮岛为前锋渡海搏战赐号巴图鲁，六年围锦州先陷阵五战皆捷（卷249·鳌拜传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "hong-taiji",
+      "target": "geng-zhong-ming",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 1633,
+      "notes": [
+        "天聪七年五月从有德来降，上礼遇优异授总兵官，所部号天祐兵；崇德元年封怀顺王（卷234·耿仲明传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "hong-taiji",
+      "target": "kong-you-de",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 1633,
+      "notes": [
+        "天聪七年六月入谒，太宗率诸贝勒出德盛门十里至浑河岸设宴亲酌金卮，授都元帅；崇德元年封恭顺王（卷234·孔有德传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
       "source": "fu-lin",
       "target": "hong-taiji",
       "type": "kin",
@@ -162,6 +201,19 @@
       "topicIds": [
         "qing"
       ]
+    },
+    {
+      "source": "hong-taiji",
+      "target": "hong-chengchou",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 1642,
+      "notes": [
+        "崇德七年松山城破被俘，太宗命范文程谕降、亲解貂裘受降，隶镶黄旗汉军"
+      ],
+      "topicIds": [
+        "qing"
+      ]
     }
   ],
   "events": [
@@ -186,6 +238,78 @@
   ],
   "collections": [
     "kai-guo-huang-di"
+  ],
+  "experiences": [
+    {
+      "id": "hong-taiji-jiwei-shenyang",
+      "label": "嗣位于沈阳改元天聪",
+      "year": 1626,
+      "yearAccuracy": "exact",
+      "note": "太祖崩后代善与岳讬、萨哈廉称其才德冠世议请嗣位，辞再三乃许；天命十一年丙寅九月庚午朔即位于沈阳，诏以明年为天聪元年。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷2·太宗本纪",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "hong-taiji-qinzheng-yanjing",
+      "label": "亲征明军逼燕京",
+      "year": 1629,
+      "yearAccuracy": "exact",
+      "note": "天聪三年冬十月癸丑上亲征明，征蒙古诸部兵以次来会；左翼克龙井关、右翼入大安口，督军克洪山口，抵遵化后逼近燕京。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷2·太宗本纪",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "daqing-jianguo",
+      "label": "改元崇德定国号大清",
+      "yearAccuracy": "unknown",
+      "event": "daqing-jianguo",
+      "note": "天聪十年改元崇德，建国号曰大清；礼志记帝率群臣诣天坛祗告，筑坛备卤簿，奉御宝登坛升座。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷88·礼志",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "lifanyuan-sheli",
+      "label": "设蒙古衙门后称理藩院",
+      "yearAccuracy": "unknown",
+      "event": "lifanyuan-sheli",
+      "note": "崇德初设蒙古衙门置承政参政各官，三年更名理藩院；蒙古诸部事务自此由专署办理。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷115·职官志",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "songjin-zhizhan",
+      "label": "围锦州破松山",
+      "yearAccuracy": "unknown",
+      "event": "songjin-zhizhan",
+      "note": "崇德六年至七年围锦州、围松山，破明总兵吴三桂、王朴援军；七年二月松山城破，获明蓟辽总督洪承畴。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷216·宗室传",
+          "kind": "classic"
+        }
+      ]
+    }
   ],
   "sources": [
     {

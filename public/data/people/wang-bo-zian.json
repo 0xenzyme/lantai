@@ -37,7 +37,32 @@
       "lane": "literati"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "wang-bo-zian",
+      "target": "yang-jiong",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "炯谓人曰吾愧在卢前耻居王后，时议以为然；海内称王杨卢骆四杰"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    },
+    {
+      "source": "li-jing-xuan",
+      "target": "wang-bo-zian",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "李敬玄尤重杨炯、卢照邻、骆宾王与勃四人，谓必当显贵"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    }
+  ],
   "events": [],
   "collections": [
     "chutang-sijie"

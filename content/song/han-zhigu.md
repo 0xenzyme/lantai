@@ -64,7 +64,6 @@ experiences:
     label: 将汉军征渤海，迁中书令
     year: 926
     yearAccuracy: exact
-    event: qidan-mie-bohai
     note: 拜左仆射后，与康默记将汉军征渤海有功，迁中书令（卷74）。渤海之役系于天显元年（卷2），拔扶余城、围忽汗城，大諲譔出降。
     sources:
       - work: 辽史

@@ -54,7 +54,6 @@ experiences:
     label: 从征渤海，为人皇王主东丹
     year: 926
     yearAccuracy: exact
-    event: qidan-mie-bohai
     note: 天显元年从征渤海，拔扶余城谏毋括户口，乘破竹之势径造忽汗城，与大元帅德光为前锋夜围忽汗城，大諲譔请降。改渤海曰东丹，以倍为人皇王主之，赐天子冠服，建元甘露，称制，置左右大次四相及百官，一用汉法，岁贡布十五万端、马千匹。
     sources:
       - work: 辽史

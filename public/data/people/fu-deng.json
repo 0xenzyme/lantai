@@ -23,7 +23,32 @@
       "lane": "shiliuguo"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "fu-deng",
+      "target": "yao-chang",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "与苌相持积年，数为苌所败；苌至死不能灭登"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "fu-deng",
+      "target": "yao-xing",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "兴继苌讨登，尹纬据废桥大破之，登众夜溃，登败死山南"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

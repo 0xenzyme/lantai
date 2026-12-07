@@ -22,9 +22,84 @@
       "lane": "dongjin"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "wang-fahui",
+      "target": "wang-yun-xiaowu",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "父女；王法慧立为孝武定王皇后，帝以后骄妒召蕴于东堂令加训诫，蕴免冠谢（《晋书》卷032孝武定王皇后、卷093王蕴传）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "sima-yao",
+      "target": "wang-fahui",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "夫妻；宁康三年八月癸巳立王氏为孝武定王皇后，太元五年后崩葬隆平陵（《晋书》卷009孝武帝纪、卷032孝武定王皇后传）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
+  "experiences": [
+    {
+      "id": "ningkang3-lihou",
+      "label": "宁康三年桓冲等奏应选，立为皇后",
+      "year": 375,
+      "yearAccuracy": "exact",
+      "yearNote": "《晋书》卷032「寧康三年，中軍將軍桓沖等奏……於是帝始納焉」；《晋书》卷009孝武帝纪宁康三年「秋八月癸巳，立皇后王氏」。",
+      "note": "宁康三年桓冲等上奏称试守晋陵太守王蕴女天性柔顺、四业允备，可以配德乾元母仪天下，帝始纳焉；同年八月癸巳立为皇后，封蕴妻刘氏为乐平乡君。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷032·孝武定王皇后",
+          "kind": "classic"
+        },
+        {
+          "work": "晋书",
+          "part": "卷009·孝武帝纪",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "dongtang-xunjie",
+      "label": "嗜酒骄妒，帝召其父王蕴入东堂训诫",
+      "yearAccuracy": "unknown",
+      "note": "皇后性嗜酒骄妒，帝深患之，召王蕴于东堂具说后过状令加训诫，蕴免冠谢焉，后于是少自改饰。传文不系此事年份，故年节点用 unknown。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷032·孝武定王皇后",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "taiyuan5-beng",
+      "label": "太元五年崩，葬隆平陵",
+      "year": 380,
+      "yearAccuracy": "exact",
+      "yearNote": "《晋书》卷032孝武定王皇后传「太元五年崩，年二十一，葬隆平陵」。",
+      "note": "太元五年王法慧崩，年二十一，葬隆平陵；生卒间在位仅五年余。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷032·孝武定王皇后",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
       "work": "晋书",

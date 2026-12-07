@@ -23,9 +23,121 @@
       "lane": "xijin"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "sima-bao-nanyang",
+      "target": "sima-mo",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "父子；模遇害后保收余部保有秦陇，承制置百官，愍帝崩后自称晋王（《晋书》卷037模传附保）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "sima-mo",
+      "target": "sima-xiao",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "从兄弟；惠帝西迁后与从兄平昌公模刑白马盟共推东海王越为盟主，虓无子养模子黎为嗣（《晋书》卷037）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "sima-mo",
+      "target": "sima-rui",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "模少好学，与元帝及范阳王虓俱有称于宗室（《晋书》卷037模传）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "liu-can",
+      "target": "sima-mo",
+      "type": "rival",
+      "directed": false,
+      "since": 311,
+      "notes": [
+        "刘聪遣子粲及赵染攻长安，模降，染送模于粲，九月粲杀之（《资治通鉴》卷087永嘉五年）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
+  "experiences": [
+    {
+      "id": "zhenye-gongshifan",
+      "label": "为北中郎将镇邺，拒公师藩",
+      "year": 305,
+      "yearAccuracy": "approx",
+      "yearNote": "《晋书》卷037模传系于成都王颖奔长安之后未详年月；《资治通鉴》卷086系公师藩起兵赵魏于永兴二年（305），取约年。",
+      "note": "成都王颖奔长安，东海王越以模为北中郎将镇邺；颖故帐下督公师藩等攻邺，模左右谋应之，广平太守丁邵率众救模，范阳王虓又遣苟晞援之，藩等散走。模迁镇东大将军镇许昌，进爵南阳王。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷037·南阳王模",
+          "kind": "classic"
+        },
+        {
+          "work": "资治通鉴",
+          "part": "卷086·晋纪八·永兴二年",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "yongjia-1-zhen-changan",
+      "label": "征西大将军镇关中，其年进太尉",
+      "year": 307,
+      "yearAccuracy": "exact",
+      "yearNote": "《资治通鉴》卷086永嘉元年（307）「南陽王模爲征西大將軍，都督秦、雍、梁、益四州諸軍事，鎭長安」；《晋书》卷037称永嘉初转征西大将军，其年进位太尉大都督。",
+      "note": "关中饥荒百姓相啖加以疾疠盗贼公行，模力不能制，铸铜人钟鼎为釜器易谷，议者非之；东海王越表征模为司空，模纳淳于定言不就征，表遣世子保为西中郎将东羌校尉镇上邽。",
+      "sources": [
+        {
+          "work": "资治通鉴",
+          "part": "卷086·晋纪八·永嘉元年",
+          "kind": "classic"
+        },
+        {
+          "work": "晋书",
+          "part": "卷037·南阳王模",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "yongjia-5-jiang-sishu",
+      "label": "降赵染，送刘粲处被杀",
+      "year": 311,
+      "yearAccuracy": "exact",
+      "yearNote": "《资治通鉴》卷087系赵染降汉于永嘉五年（311）、八月聪遣染等攻模于长安、九月粲杀模。",
+      "note": "洛京倾覆，模使牙门赵染戍蒲坂，染求冯翊太守不得怒而降汉；八月刘聪遣染与刘雅帅骑二万攻模，模遣淳于定出战而败，仓库虚竭士卒离散遂降。染箕踞攘袂数模之罪，送模于河内王粲，九月粲杀之，以模妃刘氏赐胡张本为妻。",
+      "sources": [
+        {
+          "work": "资治通鉴",
+          "part": "卷087·晋纪九·永嘉五年",
+          "kind": "classic"
+        },
+        {
+          "work": "晋书",
+          "part": "卷037·南阳王模",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
       "work": "晋书",

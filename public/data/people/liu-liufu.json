@@ -32,7 +32,60 @@
       "lane": "rival"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "fu-bi",
+      "target": "liu-liufu",
+      "type": "rival",
+      "directed": false,
+      "since": 1042,
+      "notes": [
+        "契丹遣萧英、刘六符来求割地，弼报使折冲增币；后六符与仁先持誓书来，岁币称贡"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "yelv-zongzhen",
+      "target": "liu-liufu",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 1042,
+      "notes": [
+        "重熙十一年与萧特末使宋索十县地，定增币称贡而还，加同中书门下平章事"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "liu-liufu",
+      "target": "yelv-renxian",
+      "type": "peer",
+      "directed": false,
+      "since": 1042,
+      "notes": [
+        "复与耶律仁先使宋议书贡，宋难之，仁先折以石晋割地之是非，宋无辞"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "xiao-xiaomu",
+      "target": "liu-liufu",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 1041,
+      "notes": [
+        "君臣同谋。重熙十年十二月，上闻宋设关河治壕堑，与南北枢密吴国王萧孝穆、赵国王萧贯宁谋取宋旧割关南十县地，遂遣萧英、刘六符使宋。卷19·兴宗纪二"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    }
+  ],
   "events": [
     {
       "id": "chongxi-zengbi",

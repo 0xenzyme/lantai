@@ -22,7 +22,73 @@
       "lane": "rival"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "yelv-hongji",
+      "target": "yelv-renxian",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 1063,
+      "notes": [
+        "重元犯帷宫，帝悉委仁先讨贼，环车为营大破之；帝执其手曰平乱皆卿之功，咸雍元年加于越"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "yelv-hongji",
+      "target": "yelv-yixin",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 1055,
+      "notes": [
+        "道宗以乙辛先朝任使常召决疑议，清宁五年为南院枢密使；重元乱平拜北院枢密使赐平乱功臣，咸雍五年加守太师势震中外"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "xiao-guanyin",
+      "target": "yelv-hongji",
+      "type": "kin",
+      "directed": false,
+      "since": 1055,
+      "notes": [
+        "帝后夫妻。清宁初立为懿德皇后，生太子浚，有专房宠；后好音乐，伶官赵惟一得侍左右。卷71·后妃传"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "yelv-hongji",
+      "target": "yelv-asi",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 1095,
+      "notes": [
+        "君臣。寿隆元年阿思为北院枢密使监修国史；寿隆七年道宗崩，受顾命加于越。卷96·耶律阿思传、卷26/卷27·道宗天祚纪"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "yelv-hongji",
+      "target": "yelv-yan",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 1100,
+      "notes": [
+        "君臣。帝晚年倦勤，用人令各掷骰子以采胜者官之，俨得胜采曰「上相之征也」，迁知枢密院事封越国公，修《皇朝实录》七十卷；驾幸鸳鸯泺召至内殿访以政事。卷98·耶律俨传"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

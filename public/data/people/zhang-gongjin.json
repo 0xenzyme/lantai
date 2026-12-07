@@ -35,7 +35,46 @@
       "lane": "general"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "li-shimin",
+      "target": "zhang-gongjin",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 626,
+      "notes": [
+        "以自安之策对甚合旨；玄武门将卜，公谨投龟于地曰事在不疑何卜之有，六月四日与长孙无忌等九人伏玄武门"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    },
+    {
+      "source": "li-jing",
+      "target": "zhang-gongjin",
+      "type": "peer",
+      "directed": false,
+      "since": 629,
+      "notes": [
+        "贞观三年李靖经略突厥以公谨为副，公谨因言突厥可取之状"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    },
+    {
+      "source": "xu-shi-ji",
+      "target": "zhang-gongjin",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "公谨初未知名，李勣、尉迟敬德言之，乃引入秦王府幕府"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    }
+  ],
   "events": [],
   "collections": [
     "lingyange-ershisi-gongchen"

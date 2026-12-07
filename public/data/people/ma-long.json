@@ -21,9 +21,126 @@
       "lane": "xijin"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "sima-yan",
+      "target": "ma-long",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "凉州陷后武帝临朝叹问，听马隆自募三千五百人西讨、给三年军资；咸宁五年十二月隆斩树机能平凉州，后积十余年镇陇右卒于官（《晋书》卷057马隆传、卷003武帝纪）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "ma-long",
+      "target": "yang-jun",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "略阳太守严舒与杨骏通亲，谮马隆年老谬耄谋代其镇，征隆以舒代镇；氏羌聚结民惧，朝廷恐关陇复扰，乃免舒遣隆复职（《晋书》卷057马隆传）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
+  "experiences": [
+    {
+      "id": "xianning-four-xinyang-bai",
+      "label": "咸宁四年先陈杨欣必败、河西断绝",
+      "year": 278,
+      "yearAccuracy": "exact",
+      "yearNote": "《晋书》卷003武帝纪咸宁四年六月「凉州刺史杨欣与虏若罗拔能等战于武威，败绩，死之」；通鉴卷080同系咸宁四年。",
+      "note": "初以司马督上言凉州刺史杨欣失羌戎之和、陈其必败；俄而欣败死，河西断绝，帝每有西顾之忧，临朝叹「谁能为我讨此虏通凉州者乎」。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷003·帝纪第三·武帝纪",
+          "kind": "classic"
+        },
+        {
+          "work": "资治通鉴",
+          "part": "卷080·晋纪二·咸宁四年",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "xianning-five-muyong",
+      "label": "咸宁五年正月请命募勇士三千五百",
+      "year": 279,
+      "yearAccuracy": "exact",
+      "yearNote": "《晋书》卷003武帝纪咸宁五年正月「虏帅树机能攻陷凉州。乙丑，使讨虏护军武威太守马隆击之」。",
+      "note": "树机能陷凉州，隆请自募勇士三千鼓行而西；公卿以为不宜横设赏募乱常典，帝不纳；隆按腰引弩三十六钧、弓四钧立标简试，自旦至中得三千五百人，请自至武库选杖，帝予三年军资。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷003·帝纪第三·武帝纪",
+          "kind": "classic"
+        },
+        {
+          "work": "资治通鉴",
+          "part": "卷080·晋纪二·咸宁五年",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "xianning-five-zhan-shunjineng",
+      "label": "咸宁五年十二月斩树机能平凉州",
+      "year": 279,
+      "yearAccuracy": "exact",
+      "yearNote": "《晋书》卷003武帝纪咸宁五年十二月「马隆击叛虏树机能，大破，斩之，凉州平」。",
+      "note": "西渡温水，依八阵图作偏箱车，地广则鹿角车营、路狭为木屋施于车上，且战且前，转战千里杀伤以千计；十二月与树机能大战斩之，凉州遂平；朝议赏格以卫将军杨珧之驳得行，赐爵加秩各有差。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷003·帝纪第三·武帝纪",
+          "kind": "classic"
+        },
+        {
+          "work": "资治通鉴",
+          "part": "卷080·晋纪二·咸宁五年",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "taikang-xiping-chengxi",
+      "label": "太康初镇西平击破成奚",
+      "year": 281,
+      "yearAccuracy": "approx",
+      "yearNote": "本传作「太康初」；太康元年为280年，取次年为约年。",
+      "note": "以平虏护军、西平太守将所领精兵屯据西平；南虏成奚每为边患，隆令军士皆负农器伪若田者，乘其懈进兵击破之；毕隆之政，不敢为寇。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷057·马隆传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "daguan-shigu",
+      "label": "积十余年镇陇右，卒于官",
+      "year": 300,
+      "yearAccuracy": "approx",
+      "yearNote": "本传作太熙初封奉高县侯、加东羌校尉（太熙元年为290），「积十余年」威信震陇右后「竟卒于官」，实卒年无载；300为其可考活动及约卒下限，非确切卒年。",
+      "note": "太熙初封奉高县侯、加授东羌校尉；略阳太守严舒与杨骏通亲，谮隆年老谬耄不宜服戎而代镇，氏羌聚结百姓惊惧，朝廷恐关陇复扰，乃免舒遣隆复职，竟卒于官。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷057·马隆传",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
       "work": "晋书",

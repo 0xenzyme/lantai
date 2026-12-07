@@ -27,7 +27,80 @@
       "lane": "literati"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "dai-zhen",
+      "target": "duan-yucai",
+      "type": "mentor",
+      "directed": true,
+      "notes": [
+        "乾隆二十五年段玉裁举人后至京师见休宁戴震，好其学遂师事之；玉裁与念孙俱师震，故戴氏有段、王两家之学，虽耄朔望必庄诵震手札一通（卷481·段玉裁传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "dai-zhen",
+      "target": "wang-niansun",
+      "type": "mentor",
+      "directed": true,
+      "notes": [
+        "王念孙初从休宁戴震受声音文字训诂，熟于汉学之门户，分古音为二十一部（卷481·王念孙传）；玉裁与念孙俱师震（卷481·段玉裁传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "dai-zhen",
+      "target": "kong-guangsen",
+      "type": "mentor",
+      "directed": true,
+      "notes": [
+        "「震卒后，其小学则高邮、金坛传之；测算之学，曲阜孔广森传之；典章制度之学，则兴化传之：皆其弟子也」（卷481·戴震传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "dai-zhen",
+      "target": "zhang-xuecheng",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "章学诚「尝与戴震、汪中同客冯廷丞署，廷丞甚敬礼之」；汪中亦谓国朝古学及戴震出而集其大成（卷485·章学诚传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "jiang-yong",
+      "target": "dai-zhen",
+      "type": "mentor",
+      "directed": true,
+      "notes": [
+        "戴震与郡人郑牧、汪肇龙、方矩、程瑶田、金榜从婺源江永游，震出所学质之永，永为之骇叹；永精礼经及推步钟律音声文字之学，惟震能得其全；江永传又称弟子甚众而戴震、程瑶田、金榜尤得其传（卷481·儒林传二·戴震传、江永传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "dai-zhen",
+      "target": "shao-jinhan",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "乾隆三十六年会开四库馆，特诏征邵晋涵与戴震、周永年、余集等入馆编纂（卷481·儒林传二·邵晋涵传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "aliases": [
@@ -43,6 +116,64 @@
         {
           "work": "清史稿",
           "part": "卷481·戴震",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
+  "experiences": [
+    {
+      "id": "dai-zhen-ju-xiangshi",
+      "label": "举乡试、入都与南北学者交",
+      "year": 1762,
+      "yearAccuracy": "exact",
+      "note": "年二十八补诸生，家屡空而学日进；从婺源江永游，永精礼经推步钟律音声文字之学，惟震能得其全；以避仇入都，南北学者皆折节与交，尚书秦蕙田纂五礼通考，震任其事；乾隆二十七年举乡试。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷481·儒林传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "dai-zhen-siku-guan",
+      "label": "荐充四库全书馆纂修",
+      "year": 1773,
+      "yearAccuracy": "exact",
+      "note": "三十八年诏开四库馆，征海内淹贯之士司编校之职，总裁荐震充纂修；晨夕披检无间寒暑，经进图籍论次精审，所校大戴礼记、水经注尤精核；又于永乐大典内得九章、五曹算经七种，皆王锡阐、梅文鼎所未见，正讹补脱以进，得旨刊行。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷481·儒林传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "dai-zhen-dianshi",
+      "label": "特命殿试赐同进士出身",
+      "year": 1775,
+      "yearAccuracy": "exact",
+      "note": "四十年特命与会试中式者同赴殿试，赐同进士出身，改翰林院庶吉士；以文学受知，馆中有奇文疑义辄就咨访。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷481·儒林传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "dai-zhen-zu",
+      "label": "卒于官",
+      "year": 1777,
+      "yearAccuracy": "exact",
+      "note": "四十二年卒于官，年五十有五；其学由声音文字以求训诂、由训诂以寻义理，著孟子字义疏证等；卒后小学高邮金坛传之，测算曲阜孔广森传之，典章制度兴化传之，皆其弟子；后十余年高宗犹问南书房诸臣戴震尚在否，惋惜久之。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷481·儒林传",
           "kind": "classic"
         }
       ]

@@ -35,7 +35,47 @@
       "lane": "chancellor"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "li-yuan",
+      "target": "tang-jian",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 617,
+      "notes": [
+        "父鉴与高祖有旧；俭从容说太宗以隋室昏乱天下可图，开大将军府授记室参军"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    },
+    {
+      "source": "li-shimin",
+      "target": "tang-jian",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 617,
+      "notes": [
+        "太宗为渭北道行军元帅，以俭为司马"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    },
+    {
+      "source": "li-jing",
+      "target": "tang-jian",
+      "type": "peer",
+      "directed": false,
+      "since": 630,
+      "notes": [
+        "贞观四年遣鸿胪卿唐俭持节安抚颉利，靖乘间袭击大破之遂灭其国，俭以身幸免"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    }
+  ],
   "events": [],
   "collections": [
     "lingyange-ershisi-gongchen"

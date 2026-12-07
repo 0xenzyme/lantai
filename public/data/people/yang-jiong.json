@@ -36,7 +36,56 @@
       "lane": "literati"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "wang-bo-zian",
+      "target": "yang-jiong",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "炯谓人曰吾愧在卢前耻居王后，时议以为然；海内称王杨卢骆四杰"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    },
+    {
+      "source": "lu-zhaolin",
+      "target": "yang-jiong",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "愧在卢前：炯与照邻同列王杨卢骆四杰"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    },
+    {
+      "source": "luo-binwang",
+      "target": "yang-jiong",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "炯与王勃、卢照邻、宾王以文词齐名，海内称为王杨卢骆，亦号四杰"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    },
+    {
+      "source": "li-jing-xuan",
+      "target": "yang-jiong",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "李敬玄尤重炯与王勃等四人"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    }
+  ],
   "events": [],
   "collections": [
     "chutang-sijie"

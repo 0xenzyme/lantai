@@ -21,9 +21,124 @@
       "lane": "end"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "a-mu-er-sa-na",
+      "target": "da-wa-qi",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "乾隆十七年达瓦齐、阿睦尔撒纳内讧增兵阿尔泰边隘；十九年阿睦尔撒纳为达瓦齐所败奔额尔齐斯内附，二十年阿睦尔撒纳为北路副将军将六千人先行征达瓦齐，六月达瓦齐就擒准部平（卷11·高宗本纪，卷312·班第传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "da-wa-qi",
+      "target": "ga-er-dan-ce-ling",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "汗统被篡：噶尔丹策零倚大策凌敦多卜善谋，其死后嗣位内乱，大策凌敦多卜孙达瓦齐袭杀噶尔丹策凌嗣而自立，准部遂入族内构兵（卷523·藩部六）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "da-wa-qi",
+      "target": "qian-long",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "乾隆二十年谕两路进兵取伊犁，五月克伊犁，达瓦齐以万人保格登山，侍卫阿玉锡以二十余骑击之惊走；六月戊辰获达瓦齐准部平告祭太庙行献俘礼；俘至京寻释之封亲王不列藩部（卷11·高宗本纪，卷312·班第传，卷522）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
+  "experiences": [
+    {
+      "id": "da-wa-qi-zili-taiji-1752",
+      "label": "袭杀嗣台吉自立",
+      "year": 1752,
+      "yearAccuracy": "exact",
+      "note": "准噶尔台吉喇嘛达尔札与达瓦齐相攻，乾隆十七年五月辛未达尔札被执，达瓦齐自为台吉；本年正月以达瓦齐、阿睦尔撒纳内讧增兵阿尔泰边隘。杜尔伯特篇载大策凌敦多卜孙达瓦齐袭杀噶尔丹策凌嗣而自立。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷11·高宗本纪",
+          "kind": "classic"
+        },
+        {
+          "work": "清史稿",
+          "part": "卷523·藩部六·和硕特部",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "da-wa-qi-xi-sacheding-1753",
+      "label": "遣宰桑袭三车凌未及",
+      "year": 1753,
+      "yearAccuracy": "exact",
+      "note": "乾隆十八年冬杜尔伯特三车凌以达瓦齐与讷默库济尔噶勒构兵弃牧来归，达瓦齐遣宰桑桑禡木特以兵袭不及乃逸；十二月以达瓦齐未遣使来京，谕永常暂停贸易。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷523·藩部六·和硕特部",
+          "kind": "classic"
+        },
+        {
+          "work": "清史稿",
+          "part": "卷11·高宗本纪",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "da-wa-qi-gedengshan-1755",
+      "label": "格登山溃败",
+      "year": 1755,
+      "yearAccuracy": "exact",
+      "note": "乾隆二十年正月两路进征阿睦尔撒纳先行，四月师至博罗塔拉知伊犁无备；五月遂克伊犁，达瓦齐以万人保格登山，侍卫阿玉锡以二十余骑击之惊走；六月丙午阿睦尔撒纳奏兵至格登山大败达瓦齐之兵。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷312·班第传",
+          "kind": "classic"
+        },
+        {
+          "work": "清史稿",
+          "part": "卷11·高宗本纪",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "da-wa-qi-jiufu-1755",
+      "label": "就擒俘京准部平",
+      "year": 1755,
+      "yearAccuracy": "exact",
+      "note": "乾隆二十年六月戊辰获达瓦齐，准部平；七月乌兰泰以获达瓦齐封男爵。世系载俘至京寻释之封亲王不列藩部（获释纪年无明文）。谕称准噶尔互相残杀群遭涂炭，已平定伊犁擒获达瓦齐，四卫拉特各复其部树立君长。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷11·高宗本纪",
+          "kind": "classic"
+        },
+        {
+          "work": "清史稿",
+          "part": "卷522·藩部五·青海额鲁特",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
       "work": "清史稿",

@@ -34,7 +34,32 @@
       "lane": "scholar"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "meng-zi",
+      "target": "mo-zi",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "孟子书直斥其学：杨朱、墨翟之言盈天下，墨氏兼爱是无父也，无父无君是禽兽也"
+      ],
+      "topicIds": [
+        "zhanguo"
+      ]
+    },
+    {
+      "source": "mo-zi",
+      "target": "xun-zi",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "非十二子摈墨翟、宋钘：其持之有故，其言之成理，足以欺惑愚众"
+      ],
+      "topicIds": [
+        "zhanguo"
+      ]
+    }
+  ],
   "events": [],
   "collections": [
     "zhuzi-baijia"

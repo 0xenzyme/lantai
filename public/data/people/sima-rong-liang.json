@@ -20,9 +20,130 @@
       "lane": "xijin"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "sima-lun",
+      "target": "sima-rong-liang",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "永康初共赵王伦废贾后，伦篡位以肜为阿衡；伦败后肜仍为太宰领司徒（《晋书》卷038）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "sima-rong-liang",
+      "target": "zhou-chu",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "梁王肜与处有隙，促令进军而绝其后，卢播不救，处战死六陌，朝廷尤之（《晋书》卷038、《资治通鉴》卷082元康七年）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "sima-zhong",
+      "target": "sima-rong-liang",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "惠帝朝肜为卫将军录尚书事行太子太保，永康初进太宰守尚书令（《晋书》卷038）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "meng-guan",
+      "target": "sima-rong-liang",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "齐万年之役梁王肜等贵戚拥兵，周处败没六陌；陈准称肜非将帅之才、请诏孟观精兵为处前锋，朝廷不从；后张华、陈准卒荐观统宿卫精兵擒齐万年（《晋书》卷060孟观传、卷058周处传、《资治通鉴》卷082）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
+  "experiences": [
+    {
+      "id": "liumo-qiwannian",
+      "label": "屯好畤督周处伐齐万年，促令进军致败",
+      "year": 297,
+      "yearAccuracy": "exact",
+      "yearNote": "《资治通鉴》卷082系梁王肜夏侯骏使周处以五千兵击齐万年、处力战死于六陌于元康七年（297）正月癸丑。",
+      "note": "肜复为征西大将军代赵王伦镇关中，屯好畤督建威将军周处振威将军卢播伐氐贼齐万年；肜与处有隙，促令进军而绝其后，播又不救，处力战而死，朝廷虽尤肜不能罪。",
+      "sources": [
+        {
+          "work": "资治通鉴",
+          "part": "卷082·晋纪四·元康七年",
+          "kind": "classic"
+        },
+        {
+          "work": "晋书",
+          "part": "卷038·梁孝王肜",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "yongkang-1-feijiahou",
+      "label": "与赵王伦合谋废贾后，为太宰守尚书令",
+      "year": 300,
+      "yearAccuracy": "exact",
+      "yearNote": "《资治通鉴》卷083系赵王伦废贾后于永康元年（300）；《晋书》卷038称永康初共伦废贾后，诏以肜为太宰守尚书令增封二万户。",
+      "note": "伦废贾后，肜与合谋受太宰；同年九月改司徒为丞相以授肜，肜固辞不受。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷038·梁孝王肜",
+          "kind": "classic"
+        },
+        {
+          "work": "资治通鉴",
+          "part": "卷083·晋纪五·永康元年",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "lunzuan-aheng",
+      "label": "伦篡位以为阿衡，伦灭后领司徒为宗师",
+      "year": 301,
+      "yearAccuracy": "exact",
+      "yearNote": "赵王伦篡位在永宁元年（301）正月、同年四月败死；肜为阿衡及伦灭后为太宰领司徒皆在是年，叙于《晋书》卷038永康二年薨之前。",
+      "note": "伦篡位以肜为阿衡给武贲百人轩悬之乐；孙秀省司徒为丞相欲授肜以应星变，肜固让不受。伦灭诏以肜为太宰领司徒，代高密王泰为宗师。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷038·梁孝王肜",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "yongkang-2-hong",
+      "label": "永康二年薨，谥议初拟灵",
+      "year": 301,
+      "yearAccuracy": "exact",
+      "yearNote": "《晋书》卷038「永康二年薨，喪葬依汝南文成王亮故事」；永康二年即301年。",
+      "note": "博士蔡克议谥指肜位为宰相而愍怀之废、淮南之难、赵王伦篡逆皆不能匡，宜谥灵；梁国故吏亲党称枉，台议其势不得去，改定谥号。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷038·梁孝王肜",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
       "work": "晋书",

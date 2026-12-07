@@ -35,7 +35,34 @@
       "lane": "general"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "li-shimin",
+      "target": "qutu-tong",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 620,
+      "notes": [
+        "降唐后太宗中分麾下以属通，令与齐王元吉围守洛阳；世充平通功为第一，拜陕东大行台右仆射"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    },
+    {
+      "source": "qutu-tong",
+      "target": "wang-shichong",
+      "type": "rival",
+      "directed": false,
+      "since": 620,
+      "notes": [
+        "大兵围洛阳，通与元吉围守；世充平，通功为第一"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    }
+  ],
   "events": [],
   "collections": [
     "lingyange-ershisi-gongchen"

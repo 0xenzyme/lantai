@@ -25,7 +25,59 @@
       "lane": "end"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "shang-kexi",
+      "target": "shang-zhi-xin",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "父子，平南王可喜子，顺治中入侍秩视公爵；康熙十二年可喜疏请以之信袭爵留镇（卷474·尚之信传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "kang-xi",
+      "target": "shang-zhi-xin",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 1677,
+      "notes": [
+        "归正后命袭平南亲王，谕其安辑粤东继可喜未尽之志；然命取宜章郴州、移师梧州皆不赴（卷474·尚之信传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "kang-xi",
+      "target": "shang-zhi-xin",
+      "type": "rival",
+      "directed": false,
+      "since": 1676,
+      "notes": [
+        "三藩乱中降吴叛父杀金光，康熙十九年以凶残暴虐犹存异志被逮，八月甲申诏赐死，所部改隶汉军（卷474·尚之信传，卷6·圣祖本纪）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "wu-sangui",
+      "target": "shang-zhi-xin",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 1676,
+      "notes": [
+        "之信降吴，三桂授招讨大将军、辅德公，旋进号辅德亲王（卷474·尚之信传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    }
+  ],
   "events": [
     {
       "id": "sanfan-zhiluan",
@@ -35,6 +87,92 @@
     }
   ],
   "collections": [],
+  "experiences": [
+    {
+      "id": "shangzhixin-ruishi-gongjue",
+      "label": "入侍获秩视公爵、奉命佐粤军事",
+      "year": 1671,
+      "yearAccuracy": "exact",
+      "note": "顺治中可喜遣之信入侍，世祖以可喜功多令秩视公爵；康熙十年圣祖允可喜请，令之信佐军事。之信酗酒嗜杀，可喜老病营别宅以居，号令自擅。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷474·列传二百六十一·逆臣传·尚之信",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "shangzhixin-xiqing-xifan",
+      "label": "疏请袭爵留镇与降吴叛父",
+      "year": 1676,
+      "yearAccuracy": "exact",
+      "note": "康熙十二年可喜用客金光策上疏请以二佐领归老海城、以之信袭爵留镇，撤藩中辍；十五年春可喜病剧，之信代治事，三桂招藩下水师副将赵天元、总兵孙楷宗相继叛，之信遂降三桂，遣兵守可喜藩府，杀金光以徇，罢之孝兵，可喜以忧愤卒；三桂授之信招讨大将军、辅德公，旋进号辅德亲王。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷474·列传二百六十一·逆臣传·尚之信",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "shangzhixin-xigui-xiwang",
+      "label": "乞降归正、袭平南亲王",
+      "year": 1677,
+      "yearAccuracy": "exact",
+      "note": "之信旋遣使诣喇布军具疏请立功赎罪，十六年密嗾董重民所部兵噪索饷，乘间擒重民、击败谢厥扶，遣副都统尚之瑛迎师，疏言阖属归正；朝廷以可喜有大勋优容之，命之信袭平南亲王。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷474·列传二百六十一·逆臣传·尚之信",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "shangzhixin-bufu-junming",
+      "label": "命出兵屡不赴、请留镇广东",
+      "year": 1678,
+      "yearAccuracy": "exact",
+      "note": "十六年秋令从征广西后，上令之信自韶州进取宜章、郴州、永州不赴；命移师梧州又不赴；十七年春命策应莽依图，仍以高、雷、廉三郡初定疏请留镇省城，仅遣王国栋率兵赴宜章。及三桂死，请自进广西，命为奋武大将军，师进横州自言病作遽还。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷474·列传二百六十一·逆臣传·尚之信",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "shangzhixin-cisi-wuxuan",
+      "label": "攻武宣被逮、诏赐死",
+      "year": 1680,
+      "yearAccuracy": "exact",
+      "note": "十九年春之信乃自将攻武宣；巡抚金俊疏言其凶残暴虐犹存异志，王国栋与尚之璋、宁天祚密谋图之，护卫张永祥、张士选诣京师告变；宜昌阿传诏逮之信，之信克武宣入城，光祖等合兵围城传诏逮捕，削爵逮诣京师；藩下李天植伏兵杀国栋，狱上，上命赐之信死，之节、之璜、之瑛、天植皆斩，所部十五佐领改隶汉军驻防广州。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷474·列传二百六十一·逆臣传·尚之信",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "shangzhixin-cisi-shengzu-benji",
+      "label": "圣祖本纪诏赐之信死",
+      "yearAccuracy": "unknown",
+      "event": "sanfan-zhiluan",
+      "note": "三藩乱局中，之信先叛降三桂、复归正而阴怀两端，康熙十九年八月甲申圣祖本纪书诏赐之信死；其存亡与三藩战局相始终。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷6·本纪六·圣祖本纪一",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
       "work": "清史稿",

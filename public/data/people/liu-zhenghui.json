@@ -32,7 +32,21 @@
       "lane": "chancellor"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "li-yuan",
+      "target": "liu-zhenghui",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 617,
+      "notes": [
+        "高祖为太原留守，政会率兵隶麾下；奉急变之书告王威高君雅谋反，晋阳元谋功臣"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    }
+  ],
   "events": [],
   "collections": [
     "lingyange-ershisi-gongchen"

@@ -23,10 +23,135 @@
       "lane": "chancellor"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "ding-richang",
+      "target": "zeng-guofan",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "坐吉安不守罢免后「參曾國籓戎幕，復官」，由幕府叙功起复（卷448·丁日昌传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "ding-richang",
+      "target": "li-hongzhang",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "李鸿章治军上海「檄主機器局」，积勋至知府；江宁既下除苏松太道，「鴻章倚以辦外交，事有鉤棘，徐起應付，率皆就範」（卷448·丁日昌传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "ding-richang",
+      "target": "shen-baozhen",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "船政前后相承：同治六年沈葆桢总理船政，光绪元年丁日昌起授福建巡抚「兼督船政」并力疾渡台抚番（卷448·丁日昌传，卷413·沈葆桢传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    }
+  ],
   "events": [],
   "collections": [
     "wanqing-yangwu"
+  ],
+  "experiences": [
+    {
+      "id": "ding-richang-cengmu-jiqiju",
+      "label": "参曾国藩戎幕、李鸿章檄主上海机器局",
+      "year": 1862,
+      "yearAccuracy": "approx",
+      "yearNote": "本传未系年；李鸿章同治元年募淮军至上海，据「鴻章治軍上海，檄主機器局」约略系年标approx。",
+      "note": "以廪贡生治乡团数却潮州寇，补江西万安知县坐吉安不守罢免；参曾国藩戎幕复官；李鸿章治军上海，檄主机器局，积勋至知府。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷448·丁日昌传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "ding-richang-susong-taidao",
+      "label": "江宁既下除苏松太道、调两淮盐运使",
+      "year": 1864,
+      "yearAccuracy": "approx",
+      "yearNote": "本传作「江寧既下，除蘇松太道」，未系年；江宁克复在同治三年六月，除官当在其后，标approx。",
+      "note": "江宁既下除苏松太道，李鸿章倚以办外交，事有钩棘徐起应付率皆就范；调两淮盐运使，禁私贩纠贪吏鬯运道，岁入骤增。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷448·丁日昌传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "ding-richang-jiangsu-xunfu",
+      "label": "擢江苏布政使授巡抚、整饬庶政",
+      "year": 1867,
+      "yearAccuracy": "exact",
+      "note": "同治六年擢布政使授江苏巡抚；江南戎烬后庶政不缉，集流亡除豪猾，设月报词讼册，定钱漕科则下其法于各省，又疏请设局编刻牧令诸书。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷448·丁日昌传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "ding-richang-tiaoshang-liushi",
+      "label": "条上六事、遭忧归",
+      "year": 1869,
+      "yearAccuracy": "exact",
+      "note": "同治八年奉敕训勉臣工，条上六事曰举贤才、汰虚冗、益廉俸、选书吏、输漕粟、变武科，言合旨要；旋遭忧归。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷448·丁日昌传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "ding-richang-fujian-xunfu-chuanzheng",
+      "label": "起授福建巡抚兼督船政、力疾渡台",
+      "year": 1875,
+      "yearAccuracy": "exact",
+      "note": "光绪元年起授福建巡抚兼督船政辞不允；会霪雨城内水逾丈，躬散赈全济灾民数十万；台湾生番未靖，力疾渡台自北而南，遣兵讨平凤山芒社、狮头、龟纹诸社为立善后章程，令中路水埔六社计口给银米教之耕作广设义学，罢台属渔户税，拟筑铁路开矿产。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷448·丁日昌传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "ding-richang-wushishan-jiaoan",
+      "label": "赴福州理乌石山教案",
+      "year": 1878,
+      "yearAccuracy": "exact",
+      "note": "光绪四年疾稍间被命赴福州理乌石山教案；英人道光间就山筑室传教占地愈广闽人几酿变，钩稽旧案获教士侵地左证，与英领事往复诘辩，卒徙教堂城外；逾岁还里，明年诏加总督衔驻南洋会办海防，充兼理各国事务大臣，八年卒。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷448·丁日昌传",
+          "kind": "classic"
+        }
+      ]
+    }
   ],
   "sources": [
     {

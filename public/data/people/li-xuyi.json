@@ -21,9 +21,156 @@
       "lane": "general"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "li-xuyi",
+      "target": "peng-yu-lin",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "咸丰十一年彭玉麟会陆军克孝感德安擢安徽巡抚，累疏固辞谓久居战舰不敢膺疆寄，诏嘉其不欺「以李續宜代之」；同年李续宜会彭玉麟水师夹攻孝感，穴地道克德安（卷410·彭玉麟传，卷408·李续宜传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "li-xu-bin",
+      "target": "li-xuyi",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "兄弟同负重名，曾国藩尝论其昆弟为人：「續賓好蓋覆人過，續宜則嫉惡稍嚴……及其成功一也」；咸丰八年续宾战殁三河，续宜在黄州收辑残部，经岁军气始复振（卷408·李续宾传、李续宜传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "duo-long-a",
+      "target": "li-xuyi",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "咸丰十年率万人屯青草塥居安庆桐城之间，与多隆阿夹击陈玉成援军于挂车河，尽破棠梨山、尊上庵、香铺街、望鹤墩贼垒，追奔二十余里（卷408·李续宜传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "li-xuyi",
+      "target": "liu-changyou",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "咸丰九年石达开围宝庆，胡林翼檄李续宜率兵五千驰援诸援军悉归统属，「與劉長佑軍當賊衝，四戰而圍解」（卷408·李续宜传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "chen-yu-cheng",
+      "target": "li-xuyi",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "咸丰八年陈玉成陷黄安驰援与兄合击复其城；十年挂车河之战陈玉成以十万众来援与多隆阿夹击走之；十一年玉成悉锐西窜图解安庆之围，续宜提师回援复孝感德安（卷408·李续宜传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
+  "experiences": [
+    {
+      "id": "li-xuyi-xianfeng-7-nian-huizhu-hubei",
+      "label": "回援湖北破垒四十、赐伊勒达巴图鲁",
+      "year": 1857,
+      "yearAccuracy": "exact",
+      "note": "咸丰七年率兵千七百人回援湖北，战于黄州坝崎山分三路进毁贼垒；上马家河、火石港、郴柳湾伏兵山下骤起突击破垒四十；月山诱敌至山角发炮直捣其巢破伪城五，赐号伊勒达巴图鲁。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷408·李续宜传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "li-xuyi-ke-hukou-fu-huangan",
+      "label": "克湖口、复黄安",
+      "year": 1858,
+      "yearAccuracy": "exact",
+      "note": "回军江西会攻梅家洲克湖口；十月韦俊率众二万复犯湖口，分兵三路奋击斩获千余，磨盘山设伏破泰坪关援贼；八年九江既克，陈玉成窜蕲黄陷黄安，驰援与兄续宾合击，攻北门破其垒复黄安。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷408·李续宜传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "li-xuyi-baoqing-jiewei",
+      "label": "宝庆解围",
+      "year": 1859,
+      "yearAccuracy": "exact",
+      "note": "咸丰九年授荆宜施道；石达开由江西窜入湖南众号三十万围宝庆府城，胡林翼檄率兵五千驰援，诸援军悉归统属；渡资江而军，与刘长佑军当贼冲，四战而围解，贼窜广西境，加布政使衔。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷408·李续宜传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "li-xuyi-guachehe-jiaji",
+      "label": "挂车河与多隆阿夹击陈玉成",
+      "year": 1860,
+      "yearAccuracy": "exact",
+      "note": "咸丰十年迁安徽按察使；曾国荃方围安庆、多隆阿攻桐城，率万人屯青草塥居安庆桐城之间；陈玉成以十万众来援，与多隆阿夹击于挂车河，尽破棠梨山、尊上庵、香铺街、望鹤墩贼垒，追奔二十余里，赐二品顶戴。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷408·李续宜传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "li-xuyi-anhui-xunfu",
+      "label": "擢安徽巡抚、复孝感德安、授湖北巡抚",
+      "year": 1861,
+      "yearAccuracy": "exact",
+      "note": "咸丰十一年擢安徽巡抚，疏言湖北为众军根本宜提师回援；比抵武昌贼已陷黄州、德安，会彭玉麟水师夹攻孝感乘夜纵火复其城，进攻德安穴地道克之；胡林翼病殁，诏授湖北巡抚驻黄州督师，旋调安徽巡抚。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷408·李续宜传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "li-xuyi-duban-anhui-junwu",
+      "label": "帮办胜保军务、代袁甲三督办安徽军务",
+      "year": 1862,
+      "yearAccuracy": "exact",
+      "note": "同治元年命帮办胜保军务，覆疏苗沛霖叛逆乞抚不足凭；令成大吉、萧庆衍渡淮援颍州，破捻匪张洛行于大桥集解颍州围；会袁甲三以病请去，命代为钦差大臣督办安徽全省军务；旋丁母忧，三疏举唐训方自代；二年十一月卒于家，谥勇毅。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷408·李续宜传",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
       "work": "清史稿",

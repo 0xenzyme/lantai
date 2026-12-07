@@ -20,9 +20,126 @@
       "lane": "dongjin"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "huan-qian",
+      "target": "qiao-zong",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "谯纵上表请桓谦于秦欲与共击刘裕，秦王兴问谦以「小水不容巨鱼」；后纵以谦为荆州刺史帅众寇荆州，谦屯枝江败死（《資治通鑑》卷114-115公元408-410年）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "liu-yu",
+      "target": "qiao-zong",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "裕遣毛修之、刘敬宣先后讨纵不利；义熙九年以朱龄石为益州刺史率二万伐蜀，平模破城纵自缢死（《資治通鑑》卷115-116公元408、413年、《晉書》卷100譙縱傳）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "qiao-zong",
+      "target": "yao-xing",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "纵称藩于秦，兴册拜纵大都督相国蜀王加九锡；纵求救于秦，兴遣姚赏王敏将兵二万赴之（《資治通鑑》卷114-115公元407-409年）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "lu-xun-yuxian",
+      "target": "qiao-zong",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "纵遣使称藩于秦又与卢循潜通，结连上流以抗建康（《資治通鑑》卷114義熙四年公元408年）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
+  "experiences": [
+    {
+      "id": "qiaozong-qibing-405",
+      "label": "被逼为主据蜀称成都王",
+      "year": 405,
+      "yearAccuracy": "exact",
+      "note": "义熙元年毛璩遣参军谯纵、侯晖出涪水东下讨桓振，蜀人不乐远征，晖至五城水口与阳昧谋作乱共逼纵为主；纵投水叩头固辞不得，遂引兵攻涪城，璩弟瑾战死；益州营户李腾开城纳纵入成都，纵自称成都王，以从弟洪为益州刺史、明子屯白帝。",
+      "sources": [
+        {
+          "work": "资治通鉴",
+          "part": "卷114·晋纪三十六·义熙元年",
+          "kind": "classic"
+        },
+        {
+          "work": "晋书",
+          "part": "卷100·谯纵传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "qiaozong-chengfan-407",
+      "label": "称藩后秦受册蜀王",
+      "year": 407,
+      "yearAccuracy": "exact",
+      "note": "九月谯纵称藩于秦；后又与卢循潜通；409年秦王兴遣使册拜纵大都督、相国、蜀王，加九锡，承制封拜悉如王者之仪。",
+      "sources": [
+        {
+          "work": "资治通鉴",
+          "part": "卷114·晋纪三十六·公元407-409年",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "qiaozong-koujingzhou-410",
+      "label": "遣桓谦寇荆州",
+      "year": 410,
+      "yearAccuracy": "exact",
+      "note": "纵遣侍中谯良等入见于秦请兵伐晋；纵以桓谦为荆州刺史、谯道福为梁州刺史帅众二万寇荆州，秦遣苟林会之；荆州刺史刘道规击破谦，谦败死。",
+      "sources": [
+        {
+          "work": "资治通鉴",
+          "part": "卷115·晋纪三十七·义熙六年",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "qiaozong-zisi-413",
+      "label": "朱龄石伐蜀自缢",
+      "year": 413,
+      "yearAccuracy": "exact",
+      "note": "六月朱龄石至白帝发函书，诸军悉从外水取成都；纵遣谯道福镇涪城备内水，侯晖、谯诜屯平模，晋军攻破之；纵往投道福，道福怒投剑中其马鞍，纵乃去自缢死，巴西人王志斩其首送龄石。",
+      "sources": [
+        {
+          "work": "资治通鉴",
+          "part": "卷116·晋纪三十八·义熙九年",
+          "kind": "classic"
+        },
+        {
+          "work": "晋书",
+          "part": "卷100·谯纵传",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
       "work": "晋书",

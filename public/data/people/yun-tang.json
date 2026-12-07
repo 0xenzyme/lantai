@@ -24,12 +24,126 @@
       "lane": "kin"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "yun-si",
+      "target": "yun-tang",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "储位之争同党相援，允禟语允禵入为允禩保奏，六十一年十一月同受末命（卷220）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "kang-xi",
+      "target": "yun-tang",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "父子，圣祖第九子，康熙四十八年封贝子（卷220·允禟传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "yong-zheng",
+      "target": "yun-tang",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "党附允禩获罪：雍正元年出驻西宁，三年夺爵幽禁，四年削宗籍改名塞思黑，八月卒于保定幽所（卷220·允禟传，卷9·世宗本纪）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "aliases": [
     "胤禟",
     "塞思黑"
+  ],
+  "experiences": [
+    {
+      "id": "yuntang-baozou-yunsi",
+      "label": "四十七年为允禩入为保奏",
+      "year": 1708,
+      "yearAccuracy": "exact",
+      "note": "康熙四十七年皇太子允礽既废、圣祖责允禩，允禟语允禵入为保奏，上怒，几致佩刀诛允禵之变；本传又记其此后每随圣祖巡幸。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷220·圣祖诸子·允禟传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "yuntang-feng-beizi",
+      "label": "康熙四十八年封贝子",
+      "year": 1709,
+      "yearAccuracy": "exact",
+      "note": "康熙四十八年三月封贝子，十月奉命往翁牛特送和硕愍恪公主之丧；五十一年获赐银四千两。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷220·圣祖诸子·允禟传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "yuntang-chuzhu-xining",
+      "label": "雍正元年奉命出驻西宁",
+      "year": 1723,
+      "yearAccuracy": "exact",
+      "note": "世宗召允禵回京，以诸王大臣议命允禟出驻西宁；允禟屡请缓行，圣祖所遗诸兄弟与新朝的紧张关系由此展开。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷220·圣祖诸子·允禟传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "yuntang-duojue-youjin",
+      "label": "雍正三年夺爵幽禁西宁",
+      "year": 1725,
+      "yearAccuracy": "exact",
+      "note": "七月陕西巡抚伊都立奏劾允禟纵容所属、庇护生事家人，西人称其九王；世宗手诏斥其傲慢无人臣礼，遂夺爵、撤所属佐领，即西宁幽禁。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷220·圣祖诸子·允禟传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "yuntang-xiaozongji-zu",
+      "label": "削宗籍改名塞思黑、卒于保定",
+      "year": 1726,
+      "yearAccuracy": "exact",
+      "note": "雍正四年正月九门捕役截获允禟所造西洋字式私书，世宗斥其僭妄，命革黄带子、削宗籍，改名塞思黑；六月诸王大臣列罪状二十八事请诛；八月李绂奏允禟以腹疾卒于保定幽所。乾隆四十三年复原名、还宗籍。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷220·圣祖诸子·允禟传",
+          "kind": "classic"
+        },
+        {
+          "work": "清史稿",
+          "part": "卷9·本纪九·世宗本纪",
+          "kind": "classic"
+        }
+      ]
+    }
   ],
   "sources": [
     {

@@ -34,6 +34,93 @@
   "relations": [
     {
       "source": "yong-zheng",
+      "target": "yun-si",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "夺嫡宿怨，雍正四年削爵圈禁高墙改名阿其那，九月卒于禁所（卷220·允禩传，卷9·世宗本纪）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "yong-zheng",
+      "target": "yun-tang",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "党附允禩获罪：雍正元年出驻西宁，三年夺爵幽禁，四年削宗籍改名塞思黑，八月卒于保定幽所（卷220·允禟传，卷9·世宗本纪）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "yong-zheng",
+      "target": "yun-ti",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "同母兄弟，雍正元年谕称特进郡王慰皇妣之心，四年仍与子并锢寿皇殿左右（卷220·允禵传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "yong-zheng",
+      "target": "yun-xiang",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "兄弟，即位封怡亲王，八年薨谥贤、配享太庙（卷220·怡贤亲王允祥传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "yong-zheng",
+      "target": "yun-xiang",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 1722,
+      "notes": [
+        "即位命总理户部三库，雍正三年总理京畿水利、四年分直隶诸河为四局，七年六月命办理西北两路军机（卷220·怡贤亲王允祥传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "yong-zheng",
+      "target": "long-ke-duo",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 1722,
+      "notes": [
+        "即位命与大学士马齐总理事务、袭一等公、授吏部尚书，旋加一等阿达哈哈番（卷295·隆科多传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "long-ke-duo",
+      "target": "yong-zheng",
+      "type": "rival",
+      "directed": false,
+      "since": 1725,
+      "notes": [
+        "谕斥交结专擅，雍正五年玉牒案王大臣会鞫列四十一款当斩，免正法于畅春园外永远禁锢，六年六月死于禁所（卷295·隆科多传，卷9·世宗本纪）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "yong-zheng",
       "target": "nian-gengyao",
       "type": "ruler-subject",
       "directed": true,
@@ -91,6 +178,91 @@
       "topicIds": [
         "qing"
       ]
+    },
+    {
+      "source": "tian-wenjing",
+      "target": "yong-zheng",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "雍正元年祭告华岳，还奏备言山西荒歉状，世宗嘉其直言无隐即命署山西布政使；二年调河南署巡抚，六年授河南山东总督谕谓因人设官不为定例，命抬入正黄旗；自是遂受世宗眷遇，以严厉刻深为治（卷294·田文镜传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "li-wei",
+      "target": "yong-zheng",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "世宗在藩邸知卫才，即位授云南盐驿道，三年擢浙江巡抚、五年授浙江总督管巡抚事、十年授直隶总督命提督以下并受节制；眷遇至厚而屡教诫其尚气使气任性骄纵（卷294·李卫传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "yong-zheng",
+      "target": "yue-zhong-qi",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "世宗屡奖其忠诚遂命专征：授奋威将军十五日定青海、署川陕总督、八年宁远大将军出西路；成都讹言将反，世宗谕「鍾琪懋著勳勞，朕故任以要地，付之重兵」；十年坐失宜尽夺官爵交兵部拘禁，十二年拟斩决改监候（卷296·岳钟琪传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "yong-zheng",
+      "target": "fang-bao",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 1723,
+      "notes": [
+        "世宗即位赦方苞及其族人归原籍，召入对慰谕曰「先帝执法，朕原情。汝老学，当知此义」，乃特除清要驯致通显，三迁内阁学士（卷290·方苞传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "yong-zheng",
+      "target": "yan-ruoqu",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "世宗在潜邸闻其名，延入邸中索观所著书每进一篇必称善；康熙四十三年若璩卒，世宗遣使经纪其丧，亲制诗四章复为文祭之（卷481·儒林传二·阎若璩传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "ga-er-dan-ce-ling",
+      "target": "yong-zheng",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "雍正七年三月丙申世宗以准噶尔噶尔丹策零稔恶藏奸终为边患，命傅尔丹、岳钟琪两路进讨；八年策零遣使通问暂缓师期，十年入寇败于额尔德尼昭，自推河窜走（卷9·世宗本纪，卷291·傅鼐传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "luo-bu-cang-dan-jin",
+      "target": "yong-zheng",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "雍正元年世宗谕年羹尧声讨罗卜藏丹津，区别胁从首恶；二年青海平定后丹津遁走准噶尔，青海始靖（卷9·世宗本纪，卷522·青海额鲁特）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
     }
   ],
   "events": [
@@ -138,6 +310,97 @@
     "胤禛",
     "清世宗",
     "雍正"
+  ],
+  "experiences": [
+    {
+      "id": "yong-zheng-jiwei",
+      "label": "斋宫受诏嗣位",
+      "year": 1722,
+      "yearAccuracy": "exact",
+      "note": "康熙六十一年十一月圣祖在畅春园不豫，甲午大渐，召于斋宫宣诏嗣位；辛丑上即位，以明年为雍正元年，命胤禩、胤祥、马齐、隆科多总理事务。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷9·世宗本纪",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "tanding-ruimu",
+      "label": "推行摊丁入亩",
+      "yearAccuracy": "unknown",
+      "event": "tanding-ruimu",
+      "note": "食货志记雍正初令各省将丁口之赋摊入地亩输纳，准直隶巡抚李维钧请丁银随地起征，直省一体仿行；世宗本纪四年十月辛酉又命河南、陕西、四川均摊丁银入地并征。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷121·食货志",
+          "kind": "classic"
+        },
+        {
+          "work": "清史稿",
+          "part": "卷9·世宗本纪",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "gaitu-guiliu",
+      "label": "命鄂尔泰改土归流",
+      "yearAccuracy": "unknown",
+      "event": "gaitu-guiliu",
+      "note": "雍正四年鄂尔泰疏请东川改隶云南、设三府一镇，黔粤以牂牁江为界增设州营；朝廷命其经理西南苗疆，土司世守之地渐归版籍。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷288·鄂尔泰传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "yong-zheng-ding-qinghai",
+      "label": "平定罗卜藏丹津之乱",
+      "year": 1724,
+      "yearAccuracy": "exact",
+      "note": "青海台吉罗卜藏丹津叛，命年羹尧为抚远大将军进讨，岳钟琪为参赞；雍正二年师定青海，封年羹尧一等公，后以九十二款罪命其狱中自尽。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷292·高其倬传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "junjichu-sheli",
+      "label": "设军机房后称军机处",
+      "yearAccuracy": "unknown",
+      "event": "junjichu-sheli",
+      "note": "职官志记雍正十年用兵西北，虑儤直者泄机密，始设军机房，后改军机处；张廷玉定常事用疏、要事用折之规制，内阁权移于军机处。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷114·职官志",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "yong-zheng-beng",
+      "label": "崩后弘历嗣立",
+      "year": 1735,
+      "yearAccuracy": "exact",
+      "note": "雍正十三年八月丁亥世宗不豫，戊子疾大渐召庄亲王允禄、果亲王允礼、大学士鄂尔泰、张廷玉等入受顾命，己丑崩；启雍正元年立皇太子密封，宣诏弘历即皇帝位。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷10·高宗本纪",
+          "kind": "classic"
+        }
+      ]
+    }
   ],
   "sources": [
     {

@@ -32,6 +32,43 @@
   "relations": [
     {
       "source": "fu-lin",
+      "target": "ao-bai",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "世祖亲政后授议政大臣，累进二等公、擢领侍卫内大臣、加少傅兼太子太傅，十八年受顾命（卷249·鳌拜传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "fu-lin",
+      "target": "e-bi-long",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "世祖亲政许其讼冤复职，并袭一等公，授议政大臣、领侍卫内大臣，十八年受遗诏辅政（卷249·遏必隆传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "fu-lin",
+      "target": "kong-you-de",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 1649,
+      "notes": [
+        "顺治六年改封定南王授金册金印将二万人征广西，九年桂林死事谥武壮；十一年丧还京师，命亲王以下郊迎、立碑纪绩（卷234·孔有德传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "fu-lin",
       "target": "hong-taiji",
       "type": "kin",
       "directed": false,
@@ -92,11 +129,71 @@
     }
   ],
   "events": [],
-  "collections": [],
+  "collections": [
+    "lidai-fuzheng-dachen"
+  ],
   "aliases": [
     "福临",
     "清世祖",
     "顺治"
+  ],
+  "experiences": [
+    {
+      "id": "fu-lin-jiwei-chongde-banian",
+      "label": "六岁嗣位济尔哈朗多尔衮辅政",
+      "year": 1643,
+      "yearAccuracy": "exact",
+      "note": "崇德八年八月太宗崩，礼亲王代善集诸王贝勒议奉福临嗣位，命郑亲王济尔哈朗、睿亲王多尔衮同辅政，笃恭殿即皇帝位，诏以次年为顺治元年。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷216·宗室传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "fu-lin-dingding-yanjing",
+      "label": "定鼎燕京告祭天地",
+      "year": 1644,
+      "yearAccuracy": "exact",
+      "note": "顺治元年九月车驾入山海关至通州，自正阳门入宫；十月朔亲诣南郊告祭天地即皇帝位，诏称定鼎燕京，国号大清、纪元顺治。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷4·世祖本纪",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "fu-lin-qinzheng",
+      "label": "顺治八年亲政",
+      "year": 1651,
+      "yearAccuracy": "exact",
+      "note": "顺治八年正月庚申上亲政，御殿受贺，大赦；诏曰朕躬亲大政，总理万几，天地祖宗付托甚重。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷5·世祖本纪",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "fu-lin-beng-yangxindian",
+      "label": "崩于养心殿遗诏罪己",
+      "year": 1661,
+      "yearAccuracy": "exact",
+      "note": "顺治十八年正月壬子上不豫，丙辰大渐，丁巳崩于养心殿，年二十四；遗诏自叙亲政十八年纪纲法度不能仰法太祖太宗谟烈。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷5·世祖本纪",
+          "kind": "classic"
+        }
+      ]
+    }
   ],
   "sources": [
     {

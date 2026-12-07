@@ -22,9 +22,71 @@
       "lane": "end"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "qian-long",
+      "target": "wang-lun-qing",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "乾隆三十九年九月乙卯寿张奸民王伦谋逆，高宗命徐绩剿捕、舒赫德先赴山东，又遣拉旺多尔济、阿思哈带健锐火器营兵会剿；丙子临清贼平，王伦自焚死（卷13·高宗本纪）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
+  "experiences": [
+    {
+      "id": "wlq-uprising-1774",
+      "label": "寿张谋逆，连陷三县",
+      "year": 1774,
+      "yearAccuracy": "exact",
+      "note": "乾隆三十九年九月乙卯，山东寿张县奸民王伦等谋逆，命山东巡抚徐绩剿捕之；传称其为乱破寿张、堂邑、阳谷，犯东昌及临清，夺粮艘为浮桥欲渡运河。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷13·高宗本纪",
+          "kind": "classic"
+        },
+        {
+          "work": "清史稿",
+          "part": "卷324·周元理传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "wlq-linqing-siege-1774",
+      "label": "围临清屯闸口",
+      "year": 1774,
+      "yearAccuracy": "exact",
+      "note": "乾隆三十九年九月戊午，命大学士舒赫德先赴山东剿捕王伦；辛酉王伦围临清，屯闸口；又命额驸拉旺多尔济、左都御史阿思哈带健锐营、火器营兵继进。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷13·高宗本纪",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "wlq-death-1774",
+      "label": "临清败平，自焚死",
+      "year": 1774,
+      "yearAccuracy": "exact",
+      "note": "乾隆三十九年九月丙子，纪书「山東臨清賊平，王倫自焚死」；传叙其退守临清旧城后自焚身死。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷13·高宗本纪",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
       "work": "清史稿",

@@ -20,7 +20,32 @@
       "lane": "chancellor"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "liu-changyou",
+      "target": "liu-kunyi",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "「坤一為長佑族叔而年少，師事之」：咸丰六年从长佑援江西自领一营复袁州，八年长佑病归代将其军复抚州建昌，同治元年迁广西布政使命接统其军（卷413·刘坤一传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "li-xuyi",
+      "target": "liu-changyou",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "咸丰九年石达开围宝庆，胡林翼檄李续宜率兵五千驰援诸援军悉归统属，「與劉長佑軍當賊衝，四戰而圍解」（卷408·李续宜传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

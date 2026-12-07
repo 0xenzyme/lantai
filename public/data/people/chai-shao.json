@@ -33,7 +33,46 @@
       "lane": "general"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "chai-shao",
+      "target": "li-yuan",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "高祖微时妻之以女，即平阳公主；义旗建，绍自京间道趣太原"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    },
+    {
+      "source": "li-shimin",
+      "target": "chai-shao",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 617,
+      "notes": [
+        "霍邑之战太宗及柴绍阵城南，破宋老生；贞观二年为右卫大将军讨平梁师都"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    },
+    {
+      "source": "chai-shao",
+      "target": "li-jing",
+      "type": "peer",
+      "directed": false,
+      "since": 629,
+      "notes": [
+        "贞观三年讨突厥六道出师，绍出金河道，并受靖节度"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    }
+  ],
   "events": [],
   "collections": [
     "lingyange-ershisi-gongchen"

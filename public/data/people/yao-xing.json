@@ -57,6 +57,78 @@
       "topicIds": [
         "liangjin"
       ]
+    },
+    {
+      "source": "yao-xing",
+      "target": "jiumo-luoshi",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "遣硕德破吕隆迎什入长安，待以国师之礼译经"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "fu-deng",
+      "target": "yao-xing",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "兴继苌讨登，尹纬据废桥大破之，登众夜溃，登败死山南"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "qifu-qiangui",
+      "target": "yao-xing",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "隆安四年硕德伐西秦，乾归大败降秦，兴署归义侯"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "lv-long",
+      "target": "yao-xing",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "隆安五年硕德伐后凉，隆惧而降，寻徙隆宗族于长安"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "qiao-zong",
+      "target": "yao-xing",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "纵称藩于秦，兴册拜纵大都督相国蜀王加九锡；纵求救于秦，兴遣姚赏王敏将兵二万赴之（《資治通鑑》卷114-115公元407-409年）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "yao-xing",
+      "target": "tufa-nutan",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "册授而后反目：义熙二年傉檀献马三千匹羊三万口，姚兴拜之都督河右诸军事车骑大将军凉州刺史镇姑臧；义熙四年兴疑傉檀外内多难，遣姚弼、敛成袭姑臧，傉檀大败秦军斩七千余级，寻复称凉王改元嘉平（資治通鑑卷114晉紀三十六義熙二年·四年）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
     }
   ],
   "events": [
@@ -77,6 +149,92 @@
   "aliases": [
     "姚兴",
     "姚子略"
+  ],
+  "experiences": [
+    {
+      "id": "po-fudeng-chengdi",
+      "label": "破苻登，即帝位于槐里",
+      "year": 394,
+      "yearAccuracy": "exact",
+      "yearNote": "《晋书》卷117「太元十九年，僭即帝位於槐里，大赦境內，改元曰皇初」。",
+      "note": "苌死秘不发丧，兴自称大将军率众伐登，自将精骑迫登、遣尹纬领步卒据废桥抗之，登众渴死者十二三夜大溃奔雍；兴乃发丧行服，即帝位改元皇初，遂如安定，寻于山南击杀苻登。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷117·载记第十七·姚兴载记上",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "fa-xiqin-jiang-guigui",
+      "label": "遣姚硕德伐西秦，乞伏乾归降",
+      "year": 400,
+      "yearAccuracy": "exact",
+      "yearNote": "《资治通鉴》卷111系于隆安四年（400）八月乾归降秦。",
+      "note": "硕德将兵五千伐西秦入自南安峡，兴潜引兵救之；乾归会大风昏雾与中军相失，旦战大败走归苑川，部众三万六千降秦，乾归奔允吾寻至长安，兴以为都督河南诸军事、河州刺史、归义侯。",
+      "sources": [
+        {
+          "work": "资治通鉴",
+          "part": "卷111·晋纪三十三·隆安四年",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "fa-houliang-ying-luoshi",
+      "label": "遣硕德伐后凉，吕隆降；迎鸠摩罗什入长安",
+      "year": 401,
+      "yearAccuracy": "exact",
+      "yearNote": "《资治通鉴》卷112系于隆安五年（401）。",
+      "note": "硕德至姑臧大败吕隆之众，俘斩一万，抚纳夷夏、分置守宰为持久之计，隆惧遂降；兴听鸠摩罗什于澄玄堂演说佛经，与僧略、僧肇等八百余人更出大品，罗什持胡本、兴执旧经考校，续出诸经并论三百余卷，沙门自远而至者五千余人。",
+      "sources": [
+        {
+          "work": "资治通鉴",
+          "part": "卷112·晋纪三十四·隆安五年",
+          "kind": "classic"
+        },
+        {
+          "work": "晋书",
+          "part": "卷117·载记第十七·姚兴载记上",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "chaibi-zhi-bai",
+      "label": "伐魏救平，柴壁大败而还",
+      "year": 402,
+      "yearAccuracy": "exact",
+      "yearNote": "《资治通鉴》卷112系于元兴元年（402）。",
+      "note": "先是魏主拓跋珪送马千匹求婚于兴，兴许之，以魏别立后遂绝婚，故有柴壁之战；姚平退守柴壁被魏军围之，兴将兵四万七千救之，珪增筑重围内防平出外拒兴入，兴至蒙坑之南为珪逆击退走，平亦不敢出，粮尽兵败。",
+      "sources": [
+        {
+          "work": "资治通鉴",
+          "part": "卷112·晋纪三十四·元兴元年",
+          "kind": "classic"
+        },
+        {
+          "work": "晋书",
+          "part": "卷118·载记第十八·姚兴载记下",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "yijing-sengzhi",
+      "label": "护持译业，弘法长安",
+      "yearAccuracy": "unknown",
+      "event": "yijing-sengzhi",
+      "note": "兴托意佛道，以国师之礼安置罗什于西明阁逍遥园，起浮图于永贵里、立波若台于中宫，「州郡化之，事佛者十室而九」，是这一译经与僧制演进阶段的核心护持者。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷117·载记第十七·姚兴载记上",
+          "kind": "classic"
+        }
+      ]
+    }
   ],
   "sources": [
     {

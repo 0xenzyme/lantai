@@ -21,9 +21,102 @@
       "lane": "literati"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "huang-zongxi",
+      "target": "wan-sida",
+      "type": "mentor",
+      "directed": true,
+      "notes": [
+        "父万泰以经史分授诸子，使从黄宗羲游，各名一家；斯大治经尤精春秋三礼，主张非通诸经不能通一经、以经释经（卷481·儒林传二·万斯大传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "jiao-xun",
+      "target": "wan-sida",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "焦循撰春秋传杜氏集解补疏，谓万斯大、惠士奇、顾栋高等未能摘奸而发覆（卷482·儒林传三·焦循传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
+  "experiences": [
+    {
+      "id": "wan-sida-cong-huangzongxi-you",
+      "label": "从黄宗羲游治经",
+      "yearAccuracy": "unknown",
+      "note": "父泰，明丙子举人，与陆符齐名，宁波文学风气泰实开之；以经、史分授诸子，使从黄宗羲游，各名一家；斯大治经以为非通诸经不能通一经，非悟传注之失则不能通经，非以经释经则亦无由悟传注之失。本传不系年。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷481·儒林传二·万斯大",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "wan-sida-jing-chunqiu-sanli",
+      "label": "精研春秋三礼",
+      "yearAccuracy": "unknown",
+      "note": "其为学尤精春秋、三礼；于春秋则有专传论世、属辞比事、原情定罪诸义，于三礼则论社、论禘、论祖宗、论明堂泰坛、论丧服诸义；辨正商周改月改时、周诗周正及兄弟同昭穆皆极确实，宗法十余篇亦颇见推衍；答应撝谦书辨治朝无堂尤为精核。本传不系年。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷481·儒林传二·万斯大",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "wan-sida-zang-zhanghuangyan",
+      "label": "葬张煌言于南屏",
+      "yearAccuracy": "unknown",
+      "note": "性刚毅，慕义若渴；明臣张煌言死后弃骨荒郊，斯大葬之南屏；父执陆符死无后，斯大为葬其两世六棺。本传不系年。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷481·儒林传二·万斯大",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "wan-sida-zhu-shu",
+      "label": "撰学春秋随笔诸书",
+      "yearAccuracy": "unknown",
+      "note": "根柢三礼以释三传，较宋元以后空谈书法者殊；所著有学春秋随笔十卷、学礼质疑二卷、仪礼商三卷、礼记偶笺三卷、周官辨非二卷；其说经以新见长，亦以凿见短，置其非存其是，未始非一家之学。本传不系年。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷481·儒林传二·万斯大",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "wan-sida-zu",
+      "label": "卒年六十",
+      "year": 1683,
+      "yearAccuracy": "exact",
+      "note": "康熙二十二年卒，年六十。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷481·儒林传二·万斯大",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
       "work": "清史稿",

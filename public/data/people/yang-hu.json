@@ -42,20 +42,131 @@
       "topicIds": [
         "liangjin"
       ]
-    }
-  ],
-  "events": [
+    },
     {
-      "id": "jin-mie-wu-zhizhan",
-      "roles": [
-        "person"
+      "source": "du-yu",
+      "target": "yang-hu",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "祜疾笃举预自代；预继都督荆州，缮甲兵间吴将，卒成灭吴之业"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "yang-hu",
+      "target": "zhang-hua",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "帝遣张华就问伐吴筹策，祜曰「成吾志者，子也」"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "wang-jun",
+      "target": "yang-hu",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "濬为祜参军，祜深知之；以伐吴宜藉上流之势，密表留濬复为益州刺史治水军"
+      ],
+      "topicIds": [
+        "liangjin"
       ]
     }
   ],
+  "events": [],
   "collections": [],
   "aliases": [
     "羊祜",
     "羊叔子"
+  ],
+  "experiences": [
+    {
+      "id": "du-du-jingzhou",
+      "label": "都督荆州诸军事，镇襄阳",
+      "year": 269,
+      "yearAccuracy": "exact",
+      "yearNote": "《资治通鉴》卷079系于泰始五年（269）壬寅，以尚书左仆射羊祜都督荆州诸军事镇襄阳。",
+      "note": "帝有灭吴之志，祜出镇南夏，开设庠序，绥怀远近，江汉之心翕然；以诡计使吴罢石城之守，戍逻减半，分以垦田八百余顷。始至军无百日之粮，季年有十年之积。",
+      "sources": [
+        {
+          "work": "资治通鉴",
+          "part": "卷079·晋纪一·泰始五年",
+          "kind": "classic"
+        },
+        {
+          "work": "晋书",
+          "part": "卷034·列传第四·羊祜传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "xiling-zhi-bian",
+      "label": "西陵之役救步阐不克，坐贬平南将军",
+      "year": 272,
+      "yearAccuracy": "exact",
+      "yearNote": "《资治通鉴》卷079系于泰始八年（272）。",
+      "note": "吴西陵督步阐举城来降，陆抗攻之甚急；诏祜迎阐，祜率步军五万出江陵、遣荆州刺史杨肇攻抗，不克，阐竟为抗所擒。有司奏祜顿兵江陵使贼备得设，坐贬平南将军，杨肇免为庶人。",
+      "sources": [
+        {
+          "work": "资治通鉴",
+          "part": "卷079·晋纪一·泰始八年",
+          "kind": "classic"
+        },
+        {
+          "work": "晋书",
+          "part": "卷034·列传第四·羊祜传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "zheng-nan-da-jiangjun",
+      "label": "进征南大将军，开府仪同三司",
+      "year": 276,
+      "yearAccuracy": "exact",
+      "yearNote": "《资治通鉴》卷080系于咸宁二年（276）冬十月，与汝阴王骏同日开府辟召。",
+      "note": "自平南将军进征南大将军，开府仪同三司；徙封南城郡侯，固辞不受，历事二世，凡谋议损益皆焚其草，世莫得闻。",
+      "sources": [
+        {
+          "work": "资治通鉴",
+          "part": "卷080·晋纪二·咸宁二年",
+          "kind": "classic"
+        },
+        {
+          "work": "晋书",
+          "part": "卷034·列传第四·羊祜传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "mianchen-fawu-er-zu",
+      "label": "病入朝面陈伐吴，举杜预自代而卒",
+      "year": 278,
+      "yearAccuracy": "exact",
+      "yearNote": "《资治通鉴》卷080系于咸宁四年（278）。",
+      "note": "祜以病求入朝，面陈伐吴之计，帝遣张华就问筹策，祜谓「孫皓暴虐已甚，於今可不戰而克。若皓不幸而沒，吳人更立令主，長江未可窺也」，又曰「成吾志者，子也」；疾笃举杜预自代，寻卒。南州闻丧罢市巷哭，襄阳人于岘山建碑立庙，号堕泪碑；卒后二年吴平，帝流涕曰「此羊太傅之功也」。",
+      "sources": [
+        {
+          "work": "资治通鉴",
+          "part": "卷080·晋纪二·咸宁四年",
+          "kind": "classic"
+        },
+        {
+          "work": "晋书",
+          "part": "卷034·列传第四·羊祜传",
+          "kind": "classic"
+        }
+      ]
+    }
   ],
   "sources": [
     {

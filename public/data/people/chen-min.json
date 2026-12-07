@@ -20,9 +20,128 @@
       "lane": "xijin"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "chen-min",
+      "target": "shi-bing",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "石冰趣寿春，陈敏建议刘准合率运兵击破吴弘冰等，以少击众每战皆克；永兴元年敏与周玘合攻建康，冰北走死（《晋书》卷100陈敏传、《资治通鉴》卷085）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "chen-min",
+      "target": "zhou-qi",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "陈敏反署周玘安丰太守，玘称疾不行；玘密遣使告刘准为内应翦发为信，讽钱广杀敏弟昶，与顾荣甘卓共攻敏，敏众溃被斩于建业（《晋书》卷058周玘传、卷100陈敏传）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "chen-min",
+      "target": "qian-hui",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "吴兴钱璯亦起义兵讨陈敏；敏平后璯受东海王越征将赴京都而谋反（《晋书》卷058周玘传）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
+  "experiences": [
+    {
+      "id": "taian-two-shouchun-po-bing",
+      "label": "太安二年寿春击破石冰",
+      "year": 303,
+      "yearAccuracy": "exact",
+      "yearNote": "张昌遣石冰趣寿春在太安二年（303，惠帝纪系石冰寇扬州于是年）。",
+      "note": "张昌之乱遣石冰等趣寿春，都督刘准忧惶无计；敏建议此辈本不乐远戍、乌合之众其势易离，请合率运兵击之；准益敏兵，破吴弘、石冰等，乘胜逐北战数十合，以少击众每战皆克。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷100·陈敏传",
+          "kind": "classic"
+        },
+        {
+          "work": "资治通鉴",
+          "part": "卷085·晋纪七·太安二年",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "yongxing-one-hey-guanglingxiang",
+      "label": "永兴元年合攻建康，功为广陵相",
+      "year": 304,
+      "yearAccuracy": "exact",
+      "yearNote": "通鉴卷085永兴元年三月冰北走死，扬徐平，「朝廷以陈敏为广陵相」。",
+      "note": "斩冰别率赵骡于芜湖，与周玘合攻石冰于建康；三月冰北走投封云、旋为张统所杀，扬徐二州平；敏以功为广陵相，其时惠帝幸长安、四方交争，遂萌割据江东之志。",
+      "sources": [
+        {
+          "work": "资治通鉴",
+          "part": "卷085·晋纪七·永兴元年",
+          "kind": "classic"
+        },
+        {
+          "work": "晋书",
+          "part": "卷058·周玘传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "yongxing-two-liyang-pan",
+      "label": "永兴二年据历阳起兵自署楚公",
+      "year": 305,
+      "yearAccuracy": "exact",
+      "yearNote": "通鉴卷086系敏据历阳叛、署置江东于永兴二年（305）。",
+      "note": "父亡去职后，东海王越承制起敏为右将军、假节、前锋都督；敏请东归收兵据历阳叛，使甘卓假称皇太弟令拜扬州刺史，假顾荣等四十余人为将军郡守；弟昶据乌江、恢寇江州、斌东略诸郡，遂据吴越，自署都督江东军事、大司马、楚公，加九锡，称奉迎銮驾。",
+      "sources": [
+        {
+          "work": "资治通鉴",
+          "part": "卷086·晋纪八·永兴二年",
+          "kind": "classic"
+        },
+        {
+          "work": "晋书",
+          "part": "卷100·陈敏传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "yongjia-one-jiangcheng-si",
+      "label": "永嘉元年三月败死建业",
+      "year": 307,
+      "yearAccuracy": "exact",
+      "yearNote": "通鉴卷086永嘉元年「遂斩敏于建业……三月己未朔，馥传敏首至京师」。",
+      "note": "刑政无章不为英俊所服；周玘、顾荣密报刘准为内应、翦发为信，玘讽钱广斩敏弟昶，顾荣说甘卓倒戈，荣以白羽扇麾之众皆溃；敏单骑北走追获于江乘，斩于建业、夷三族，传首京师。",
+      "sources": [
+        {
+          "work": "资治通鉴",
+          "part": "卷086·晋纪八·永嘉元年",
+          "kind": "classic"
+        },
+        {
+          "work": "晋书",
+          "part": "卷100·陈敏传",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
       "work": "资治通鉴",

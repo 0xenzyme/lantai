@@ -20,9 +20,99 @@
       "lane": "dongjin"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "xie-hun",
+      "target": "xie-yan",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "谢琰之子，小字益寿（《晉書》卷079謝安傳附琰孫混）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "xie-an",
+      "target": "xie-hun",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "谢安之孙；孝武帝为晋陵公主求婿，王珣荐混「虽不及真长不减子敬」（《晉書》卷079）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "liu-yi",
+      "target": "xie-hun",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "毅颇涉文雅，朝士清望多归之，混与郗僧施深相凭结；混与毅款昵，从兄谢澹忧其破家渐与疏远（《資治通鑑》卷116義熙八年公元412年）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "liu-yu",
+      "target": "xie-hun",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "义熙八年九月己卯，裕以诏书罪状毅云与刘藩及谢混共谋不轨，收藩混赐死；裕后犹恨不得使益寿奉玺绂（《資治通鑑》卷116、《晉書》卷010安帝紀）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
+  "experiences": [
+    {
+      "id": "xiehun-shangzhu-396",
+      "label": "尚晋陵公主承袭父爵",
+      "year": 396,
+      "yearAccuracy": "approx",
+      "yearNote": "晋书未系年；事在孝武帝末年，帝崩于太元二十一年（396）九月，「未几帝崩」故approx系于396。",
+      "note": "孝武帝为晋陵公主求婿，王珣荐谢混「虽不及真长不减子敬」，帝曰「如此便足」；未几帝崩，袁山松欲以女妻之，珣曰「卿莫近禁脔」；混终尚主，承袭父爵。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷079·谢安传附孙混",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "xiehun-cisi-412",
+      "label": "与刘毅凭结被赐死",
+      "year": 412,
+      "yearAccuracy": "exact",
+      "note": "义熙八年刘毅与尚书仆射谢混、丹杨尹郗僧施深相凭结，阴有图裕之志；九月己卯裕以诏书罪状毅，云与刘藩及谢混共谋不轨，收藩及混赐死；安帝纪系于九月己卯。",
+      "sources": [
+        {
+          "work": "资治通鉴",
+          "part": "卷116·晋纪三十八·义熙八年",
+          "kind": "classic"
+        },
+        {
+          "work": "晋书",
+          "part": "卷010·安帝纪",
+          "kind": "classic"
+        },
+        {
+          "work": "晋书",
+          "part": "卷079·谢安传附孙混",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
       "work": "晋书",

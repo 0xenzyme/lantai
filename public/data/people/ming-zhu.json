@@ -25,9 +25,168 @@
       "lane": "chancellor"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "ming-zhu",
+      "target": "suo-e-tu",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "康熙中同柄朝政、互植私党相倾轧，索额图性倨肆、于朝士独亲李光地，明珠务谦和、结徐乾学，朝士侍皇太子者皆阴斥去（卷269·索额图传、明珠传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "kang-xi",
+      "target": "ming-zhu",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 1673,
+      "notes": [
+        "康熙十二年议撤三藩与米思翰、莫洛同主撤，三桂反后独称上旨，十六年授武英殿大学士；三叛既平圣祖谕「当时有請誅建議者，朕若從之，皆含冤」（卷269·明珠传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "kang-xi",
+      "target": "ming-zhu",
+      "type": "rival",
+      "directed": false,
+      "since": 1688,
+      "notes": [
+        "康熙二十七年二月壬子郭琇疏论列，本纪书明珠有罪免，罢大学士交领侍卫内大臣酌用，后为内大臣二十年不复柄用（卷269·明珠传，卷7·圣祖本纪）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "ming-zhu",
+      "target": "zhao-liang-dong",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "康熙三十四年良栋复自陈战功为大将军图海、彰泰所抑，并咎大学士明珠蔽功，上责其褊隘还其疏，仍敕部优叙（卷255·赵良栋传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "ming-zhu",
+      "target": "nalan-xing-de",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "性德纳喇氏明珠子也，明珠子（卷484·文苑传·性德）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
+  "experiences": [
+    {
+      "id": "mingzhu-hongwenyuan-xueshi",
+      "label": "康熙五年授弘文院学士",
+      "year": 1666,
+      "yearAccuracy": "exact",
+      "note": "由侍卫授銮仪卫治仪正、迁内务府郎中，康熙三年擢总管、五年授弘文院学士；七年奉命阅淮扬河工，议复兴化白驹场旧闸、凿黄河北岸引河，旋授刑部尚书。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷269·明珠传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "mingzhu-bingbu-shangshu",
+      "label": "康熙十一年迁兵部尚书",
+      "year": 1672,
+      "yearAccuracy": "exact",
+      "note": "改都察院左都御史、充经筵讲官，康熙十一年迁兵部尚书。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷269·明珠传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "mingzhu-yi-cheerfan",
+      "label": "议撤三藩、主先发",
+      "year": 1673,
+      "yearAccuracy": "exact",
+      "note": "康熙十二年上幸南苑阅八旗甲兵，明珠先布条教使练习，军容整肃著为令；会尚可喜疏请撤藩，精忠、三桂继请，上召诸大臣询方略，户部尚书米思翰、刑部尚书莫洛等主撤，明珠和之；三桂反后索额图请诛建议者，圣祖曰「此出自朕意，他人何罪」，明珠由是称旨。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷269·明珠传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "mingzhu-wuyingdian-daxueshi",
+      "label": "康熙十六年授武英殿大学士",
+      "year": 1677,
+      "yearAccuracy": "exact",
+      "note": "十四年调吏部尚书，十六年授武英殿大学士，屡充实录、方略、一统志、明史诸书总裁，累加太子太师；三叛既平，圣祖谕廷臣以前议撤藩惟明珠等能称旨。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷269·明珠传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "mingzhu-guoxiu-shu-jie",
+      "label": "郭琇疏劾、罢大学士",
+      "year": 1688,
+      "yearAccuracy": "exact",
+      "note": "康熙二十七年二月壬子御史郭琇疏论列，本纪书大学士勒德洪、明珠、余国柱有罪免；郭琇疏指明珠背公营私、左右票拟、结党纳贿；圣祖罢明珠大学士交领侍卫内大臣酌用，未几授内大臣。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷269·明珠传",
+          "kind": "classic"
+        },
+        {
+          "work": "清史稿",
+          "part": "卷7·本纪七·圣祖本纪二",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "mingzhu-shicha-geerdan",
+      "label": "奉命与索额图视察噶尔丹",
+      "year": 1695,
+      "yearAccuracy": "exact",
+      "note": "康熙三十四年冬十月丁未命内大臣索额图、明珠视察噶尔丹；二十九年乌阑布通之役已以内大臣参军事，自罢政后为内大臣二十年不复柄用，四十七年卒。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷7·本纪七·圣祖本纪二",
+          "kind": "classic"
+        },
+        {
+          "work": "清史稿",
+          "part": "卷269·明珠传",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
       "work": "清史稿",

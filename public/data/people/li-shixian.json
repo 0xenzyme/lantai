@@ -21,9 +21,109 @@
       "lane": "end"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "li-shixian",
+      "target": "li-xiu-cheng",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "咸丰十年伪侍王李世贤与忠王李秀成纠众数十万围祁门；同治三年秀成会李侍贤犯江西，趣侍贤持二十日粮道长兴广德入江西（卷412·左宗棠传，卷475·洪秀全传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "li-shixian",
+      "target": "zuo-zongtang",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "左宗棠还师击断祁门饷道之寇，大战于乐平、鄱阳，殭屍十余万，李世贤易服逃，徽州贼亦遁浙江，江皖军势始振（卷412·左宗棠传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "li-shixian",
+      "target": "zeng-guoquan",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "同治元年曾国荃军逼金陵，秀全趣浙酋李世贤还救江宁；江宁援寇大举犯垒以锐卒突雨花台，国荃拔卡纵击大破之（卷475·洪秀全传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
+  "experiences": [
+    {
+      "id": "lsx-qimen-1860",
+      "label": "围祁门，乐平败于左宗棠",
+      "year": 1860,
+      "yearAccuracy": "exact",
+      "note": "咸丰十年八月，与忠王李秀成纠众数十万围祁门，断曾国藩饷道；宗棠还师击之，大战于乐平、鄱阳，世贤易服逃，徽州贼亦遁浙江，江、皖军势始振。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷412·左宗棠传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "lsx-yuhuatai-1862",
+      "label": "还救江宁，突犯雨花台",
+      "year": 1862,
+      "yearAccuracy": "exact",
+      "note": "同治元年曾国荃军逼金陵城下，秀全趣浙酋李世贤、苏酋李秀成还救江宁；江宁援寇大举犯垒，分二十余队牵掣各军，以锐卒突雨花台，国荃拔卡纵击大破之。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷475·洪秀全传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "lsx-jixi-1864",
+      "label": "陷绩溪，兵败转入江西",
+      "year": 1864,
+      "yearAccuracy": "exact",
+      "note": "同治三年正月甲子李世贤窜绩溪；本传记其句合黄文金由宁国上窜陷绩溪、退踞雄路孔灵图扑徽州，为唐义训再破，县城立复；其后转入江西，五月犯抚州陷宜黄崇仁。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷21·穆宗本纪一",
+          "kind": "classic"
+        },
+        {
+          "work": "清史稿",
+          "part": "卷475·洪秀全传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "lsx-death-1865",
+      "label": "被汪海洋所杀",
+      "year": 1865,
+      "yearAccuracy": "exact",
+      "note": "同治四年八月，纪书「粵酋汪海洋殺李世賢」；此前其部据漳州、龙岩与汪海洋合兵，漳州失守后西走。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷21·穆宗本纪一",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
       "work": "清史稿",

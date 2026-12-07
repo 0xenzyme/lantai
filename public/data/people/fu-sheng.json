@@ -56,6 +56,54 @@
       "topicIds": [
         "liangjin"
       ]
+    },
+    {
+      "source": "fu-sheng",
+      "target": "huan-wen",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "永和十年温入关伐秦，生单马入阵，搴旗斩将前后十数"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "fu-sheng",
+      "target": "fu-xiong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "叔侄；苻洪欲除生，雄止之曰「儿长成自当修改」；雄为生朝中重臣"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "fu-sheng",
+      "target": "deng-qiang",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "苻生遣苻黄眉、苻坚与邓羌率步骑万五千拒姚襄于黄落，羌压垒诱战擒斩襄于三原（永和十二年五月，356）（《資治通鑑》卷100；《晉書》卷112苻生載記）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "zhang-xuanjing",
+      "target": "fu-sheng",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "称藩于秦：永和十二年秦征东大将军苻柳遣阎负、梁殊使凉说玄靓，张瓘初拒称晋臣，负殊陈秦强凉弱，瓘惧，乃以玄靓之命遣使称藩于秦，秦因玄靓所称官爵而授之；晋书系于苻生载记（資治通鑑卷100永和十二年；晉書卷112苻生載記）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
     }
   ],
   "events": [
@@ -71,6 +119,72 @@
   "aliases": [
     "苻生",
     "苻长生"
+  ],
+  "experiences": [
+    {
+      "id": "huanwen-beifa",
+      "label": "桓温入关，单马入阵拒战",
+      "yearAccuracy": "unknown",
+      "event": "huanwen-beifa",
+      "note": "永和十年（354）桓温伐前秦入关中；生力举千钧、击刺骑射冠绝一时，「桓溫之來伐也，生單馬入陣，搴旗斬將者前後十數」。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷112·载记第十二·苻生载记",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "cheng-di-shouguang",
+      "label": "嗣僭帝位，改元寿光",
+      "year": 355,
+      "yearAccuracy": "exact",
+      "yearNote": "《晋书》卷112「健卒，僭即皇帝位，大赦境內，改年壽光，時永和十二年也」。",
+      "note": "健死，生嗣位，尊母强氏为皇太后、立妻梁氏为皇后；以吕婆楼为侍中、左大将军，苻柳镇蒲阪、苻謏镇陕城。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷112·载记第十二·苻生载记",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "sha-fuzheng-dachen",
+      "label": "诛杀受遗辅政大臣",
+      "year": 355,
+      "yearAccuracy": "approx",
+      "yearNote": "载记叙于改元寿光之后未系月，当在寿光元年（355）内，取约年。",
+      "note": "中书监胡文、中书令王鱼以星象言不出三年国有大丧、大臣戮死，生竟谓皇后可应大丧、毛太傅梁车骑梁僕射可应大臣，遂杀妻梁氏及太傅毛贵、车骑尚书令梁楞、左仆射梁安；未几又诛雷弱儿及其九子二十七孙，诸羌悉叛。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷112·载记第十二·苻生载记",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "fei-sha-yuewang",
+      "label": "苻坚废为越王，寻杀之",
+      "year": 357,
+      "yearAccuracy": "exact",
+      "yearNote": "《资治通鉴》卷100系于升平元年（357）六月；载记称「時年二十三，在位二年」。",
+      "note": "生夜对侍婢言「阿法兄弟亦不可信，明當除之」，侍婢告苻法；法与梁平老、强汪率壮士数百潜入云龙门，苻坚与吕婆楼率麾下三百余人鼓噪继进，宿卫将士舍杖归坚。生犹昏寐未寤，引置别室废为越王，俄而杀之，临死犹饮酒数斗，伪谥厉王。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷112·载记第十二·苻生载记",
+          "kind": "classic"
+        },
+        {
+          "work": "资治通鉴",
+          "part": "卷100·晋纪二十二·升平元年",
+          "kind": "classic"
+        }
+      ]
+    }
   ],
   "sources": [
     {

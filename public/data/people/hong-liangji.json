@@ -23,9 +23,157 @@
       "lane": "literati"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "hong-liangji",
+      "target": "zhang-huiyan",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "同县武进人：张惠言乡会两试皆出朱珪门，珪言天子当优有过大臣，惠言言庸猥之辈幸致通显复坏朝廷法度惜全之当何所用，「与同县洪亮吉于广坐诤之」（卷482·张惠言传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "hong-liangji",
+      "target": "sun-xingyan",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "同里阳湖学人：「其同里学人后于翼而知名者，有洪亮吉、孙星衍、赵怀玉、黄景仁、杨伦、吕星垣、徐书受，号为毘陵七子」（卷485·赵翼传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "hong-liangji",
+      "target": "zhao-yi",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "洪亮吉为赵翼同里后辈学人，毘陵七子之首称；赵翼传记「同里学人后于翼而知名者，有洪亮吉、孙星衍……号为毘陵七子」（卷485·赵翼传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "jia-qing",
+      "target": "hong-liangji",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 1799,
+      "notes": [
+        "嘉庆四年仁宗亲政，大学士朱珪书起洪亮吉供职与修高宗实录；亮吉上书军机王大臣言事语戆，落职遣戍伊犁；明年诏释还，谕「亮吉所论，实足启沃朕心」，至戍甫百日赦还自号更生居士（卷356·洪亮吉传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "zhu-yun",
+      "target": "hong-liangji",
+      "type": "mentor",
+      "directed": true,
+      "notes": [
+        "洪亮吉少孤贫力学，初佐安徽学政朱筠校文，继入陕西巡抚毕沅幕为校刊古书（卷356·洪亮吉传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
+  "experiences": [
+    {
+      "id": "hong-liangji-zhujun-biyuan",
+      "label": "佐朱筠校文、入毕沅幕校刊古书",
+      "yearAccuracy": "unknown",
+      "note": "本传不系年：少孤贫力学孝事寡母；初佐安徽学政朱筠校文，继入陕西巡抚毕沅幕为校刊古书；词章考据著于一时，尤精研舆地。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷356·列传·洪亮吉",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "hong-liangji-tanhua",
+      "label": "一甲第二名进士授编修",
+      "year": 1790,
+      "yearAccuracy": "exact",
+      "note": "乾隆五十五年成一甲第二名进士，授翰林院编修，年已四十有五；未散馆分校顺天乡试；后督贵州学政，以古学教士，地僻无书籍，购经史通典文选置各府书院，黔士始治经史；任满还京入直上书房，授皇曾孙奕纯读。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷356·列传·洪亮吉",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "hong-liangji-dakao",
+      "label": "大考翰詹力陈内外弊政",
+      "year": 1798,
+      "yearAccuracy": "exact",
+      "note": "嘉庆三年大考翰詹，试征邪教疏，亮吉力陈内外弊政数千言，为时所忌；以弟丧陈情归。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷356·列传·洪亮吉",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "hong-liangji-shangshu",
+      "label": "上书言事、遣戍伊犁",
+      "year": 1799,
+      "yearAccuracy": "exact",
+      "note": "四年高宗崩，仁宗始亲政，大学士朱珪书起之供职，与修高宗实录；将告归，上书军机王大臣言事，极言励精图治尚未尽法、用人行政未尽改、风俗日趋卑下、赏罚仍不严明、言路似通而未通、吏治欲肃而未肃；书达成亲王以上闻，上怒其语戆，落职下廷臣会鞫，拟大辟，免死遣戍伊犁。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷356·列传·洪亮吉",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "hong-liangji-sheshi",
+      "label": "特诏释还、自号更生居士",
+      "year": 1800,
+      "yearAccuracy": "exact",
+      "note": "明年京师旱，上祷雨未应，命清狱囚释久戍，诏曰「罪亮吉后，言事者日少……亮吉所论，实足启沃朕心」，即传谕伊犁将军释亮吉回籍，诏下而雨；至戍甫百日而赦还，自号更生居士。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷356·列传·洪亮吉",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "hong-liangji-zu",
+      "label": "卒于家",
+      "year": 1809,
+      "yearAccuracy": "approx",
+      "yearNote": "本传云赦还后「后十年，卒于家」，未系年号；库内卒年取约略值1809，非本传明文。",
+      "note": "后十年卒于家，所著书多行世。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷356·列传·洪亮吉",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
       "work": "清史稿",

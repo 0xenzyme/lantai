@@ -25,9 +25,136 @@
       "lane": "chancellor"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "ao-bai",
+      "target": "e-bi-long",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "同受顾命辅政；四大臣当国鳌拜独专恣、屡矫旨诛戮大臣，遏必隆知其恶缄默不加阻亦不劾奏（卷249·遏必隆传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "e-bi-long",
+      "target": "e-yi-du",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "父子，遏必隆为额亦都第十六子、母为和硕公主，后承袭图尔格二等公爵（卷249·遏必隆传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "fu-lin",
+      "target": "e-bi-long",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "世祖亲政许其讼冤复职，并袭一等公，授议政大臣、领侍卫内大臣，十八年受遗诏辅政（卷249·遏必隆传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "kang-xi",
+      "target": "e-bi-long",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 1661,
+      "notes": [
+        "康熙六年亲政加恩辅臣特封一等公加太师；八年逮治鳌拜并下狱论死，宥之削太师夺爵，九年仍以公爵宿卫内廷（卷249·遏必隆传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
+  "experiences": [
+    {
+      "id": "ebilong-xi-yibangzhangjing",
+      "label": "天聪八年袭一等昂邦章京",
+      "year": 1634,
+      "yearAccuracy": "exact",
+      "note": "钮祜禄氏，额亦都第十六子、母和硕公主；天聪八年袭一等昂邦章京，授侍卫、管牛录事。后因贝勒尼堪福晋（其兄图尔格女）诈取仆妇女为己生事徇庇夺世职。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷249·列传三十六·遏必隆",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "ebilong-songshan-yufu-zhan",
+      "label": "崇德六年松山御营夜战",
+      "year": 1641,
+      "yearAccuracy": "exact",
+      "note": "从太宗伐明营松山筑长围守之，明总兵曹变蛟率步骑突围迭败之；夜三鼓变蛟集溃卒突犯御营，遏必隆与内大臣锡翰等力战殪十余人，变蛟负创走，论功优赉。七年从阿巴泰入长城攻夏津先登，予牛录章京世职。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷249·列传三十六·遏必隆",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "ebilong-lijin-tiemenguan",
+      "label": "顺治二年剿李锦、拔铁门关",
+      "year": 1645,
+      "yearAccuracy": "exact",
+      "note": "从顺承郡王勒克德浑剿李自成兄子锦于武昌，拔铁门关，进二等甲喇章京；五年遭侄科普索讦告夺世职及佐领，世祖亲政后讼冤复职。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷249·列传三十六·遏必隆",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "ebilong-shouyizhao-fuzheng",
+      "label": "顺治十八年受遗诏辅政",
+      "year": 1661,
+      "yearAccuracy": "exact",
+      "note": "科普索获罪后并袭图尔格二等公爵为一等公，授议政大臣、领侍卫内大臣，累加少傅兼太子太傅；十八年受遗诏为辅政大臣，位次索尼之后。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷249·列传三十六·遏必隆",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "ebilong-xiayu-youjue",
+      "label": "八年下狱论死、宽宥削爵",
+      "year": 1669,
+      "yearAccuracy": "exact",
+      "note": "康熙六年圣祖亲政加恩辅臣，特封一等公加太师，屡乞罢辅政许之；四大臣当国时鳌拜独专恣、矫旨诛戮大臣，遏必隆知其恶缄默不加阻亦不劾奏。八年上逮治鳌拜并下遏必隆狱，康亲王杰书讞上罪十二论死，上宥之削太师夺爵，九年念其顾命大臣且勋臣子，仍以公爵宿卫内廷，十二年疾笃车驾亲临慰问，卒谥恪僖。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷249·列传三十六·遏必隆",
+          "kind": "classic"
+        },
+        {
+          "work": "清史稿",
+          "part": "卷6·本纪六·圣祖本纪一",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
       "work": "清史稿",

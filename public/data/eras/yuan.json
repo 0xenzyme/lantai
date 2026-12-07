@@ -211,6 +211,52 @@
   ],
   "events": [
     {
+      "id": "xingsheng-zhidu",
+      "name": "行省制度定型",
+      "display": "行省制度定型",
+      "kind": "span",
+      "type": "institutional",
+      "catalogs": [
+        "history"
+      ],
+      "importance": 3,
+      "year": 1260,
+      "yearAccuracy": "exact",
+      "yearNote": "中统元年（1260）世祖立十路宣抚司（元史·世祖纪：乙未，立十路宣抚司，史天泽为河南宣抚使），行省之制权舆于此；至元间诸行中书省寖成定制，通以世祖后期约1280年为定型之世（endYear approx）。",
+      "endYear": 1280,
+      "endYearAccuracy": "approx",
+      "endYearNote": "至元间行中书省由权设而定制，通以世祖后期约1280年为定型之世，系约数。",
+      "polity": [
+        "yuan"
+      ],
+      "people": [
+        "shi-tianze",
+        "xu-heng"
+      ],
+      "result": "中书省统京师，行省分治方面，省之为一级政区自此始",
+      "aliases": [
+        "行中书省"
+      ],
+      "dynasties": [
+        "song",
+        "mongol",
+        "yuan"
+      ],
+      "desc": "元之有天下，北逾阴山，西极流沙，东尽辽左，南越海表，郡县之制不足以御远。中统元年（1260）立十路宣抚司，史天泽领河南宣抚使，行省之制权舆于此。世祖因中书省总庶政，又于要害之地立行中书省，俾掌兵民之重、钱谷之出，朝命所被，得以专制方面。初曰行省，犹云「行署省事」，本以中央大臣出临，非常职；其后寖成定制，与中书省对。凡十有一：曰岭北、辽阳、河南、陕西、四川、甘肃、云南、江浙、江西、湖广，而腹里则直隶中书省。省有丞相、平章、左右丞、参政，以统路府州县；凡钱粮、兵甲、屯种、漕运、军国重事，无不领之。行省之置，非徒为一时之宜，实开后此六百余年省制之先；明、清因之，而民国以来之行省，亦其流裔也。",
+      "sources": [
+        {
+          "work": "元史",
+          "part": "百官志",
+          "kind": "classic"
+        },
+        {
+          "work": "元史",
+          "part": "世祖本纪",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
       "id": "dayuan-jianguo",
       "name": "建国号大元",
       "display": "建大元",
@@ -334,47 +380,6 @@
       ]
     },
     {
-      "id": "xingsheng-zhidu",
-      "name": "行省制度定型",
-      "display": "行省制度定型",
-      "kind": "point",
-      "type": "institutional",
-      "catalogs": [
-        "history"
-      ],
-      "importance": 3,
-      "year": 1280,
-      "yearAccuracy": "approx",
-      "yearNote": "中统、至元间置中书省，又于诸路置行中书省。通以世祖后期为定制之世，约在1280年前后；其源则始于中统元年（1260）置十道宣抚司。",
-      "polity": [
-        "yuan"
-      ],
-      "people": [
-        "shi-tianze",
-        "xu-heng"
-      ],
-      "result": "中书省统京师，行省分治方面，省之为一级政区自此始",
-      "aliases": [
-        "行中书省"
-      ],
-      "dynasties": [
-        "yuan"
-      ],
-      "desc": "元之有天下，北逾阴山，西极流沙，东尽辽左，南越海表，郡县之制不足以御远。世祖因中书省总庶政，又于要害之地立行中书省，俾掌兵民之重、钱谷之出，朝命所被，得以专制方面。初曰行省，犹云「行署省事」，本以中央大臣出临，非常职；其后寖成定制，与中书省对。凡十有一：曰岭北、辽阳、河南、陕西、四川、甘肃、云南、江浙、江西、湖广，而腹里则直隶中书省。省有丞相、平章、左右丞、参政，以统路府州县；凡钱粮、兵甲、屯种、漕运、军国重事，无不领之。行省之置，非徒为一时之宜，实开后此六百余年省制之先；明、清因之，而民国以来之行省，亦其流裔也。",
-      "sources": [
-        {
-          "work": "元史",
-          "part": "百官志",
-          "kind": "classic"
-        },
-        {
-          "work": "元史",
-          "part": "世祖本纪",
-          "kind": "classic"
-        }
-      ]
-    },
-    {
       "id": "hongjin-qiyi",
       "name": "红巾起义",
       "display": "红巾起义",
@@ -489,7 +494,8 @@
     "gudai-nongxuejia",
     "gudai-tianwen-shuxue",
     "kai-guo-huang-di",
-    "lidai-zhishui"
+    "lidai-zhishui",
+    "yuan-sijia"
   ],
   "collectionRecords": [
     {
@@ -517,6 +523,13 @@
         "郭守敬",
         "徐光启"
       ],
+      "memberIds": [
+        "zhang-heng",
+        "zu-chongzhi",
+        "shen-kuo",
+        "guo-shoujing",
+        "xu-guangqi"
+      ],
       "memberCount": 5,
       "featuredMembers": []
     },
@@ -537,6 +550,11 @@
         "贾思勰",
         "王祯",
         "徐光启"
+      ],
+      "memberIds": [
+        "jia-si-xie",
+        "wang-zhen",
+        "xu-guangqi"
       ],
       "memberCount": 3,
       "featuredMembers": []
@@ -571,6 +589,15 @@
         "李善兰",
         "壬叔",
         "秋纫"
+      ],
+      "memberIds": [
+        "zu-chongzhi",
+        "yi-xing",
+        "shen-kuo",
+        "guo-shoujing",
+        "xu-guangqi",
+        "mei-wending",
+        "li-shanlan"
       ],
       "memberCount": 7,
       "featuredMembers": []
@@ -625,6 +652,18 @@
         "明太祖朱元璋",
         "努尔哈赤",
         "皇太极"
+      ],
+      "memberIds": [
+        "ying-zheng",
+        "liu-bang",
+        "yang-jian",
+        "li-yuan",
+        "zhao-kuangyin",
+        "tie-mu-zhen",
+        "hu-bi-lie",
+        "zhu-yuanzhang",
+        "nu-er-ha-chi",
+        "hong-taiji"
       ],
       "memberCount": 10,
       "featuredMembers": [
@@ -824,8 +863,94 @@
         "时良",
         "林则徐"
       ],
+      "memberIds": [
+        "li-bing",
+        "su-shi",
+        "guo-shoujing",
+        "jia-lu",
+        "pan-jixun",
+        "lin-zexu"
+      ],
       "memberCount": 6,
       "featuredMembers": []
+    },
+    {
+      "contractVersion": 1,
+      "id": "yuan-sijia",
+      "name": "元四家",
+      "aliases": [
+        "元季四家"
+      ],
+      "category": "literature",
+      "summary": "《清史稿》记王时敏论画：“元季四家，首推子久。”黄公望年五十始作画，吴镇卖卜自给，倪瓒散尽家财浮游五湖，王蒙入明后死于胡惟庸狱——四家之目，是画史的追认，也是四种元末的活法。",
+      "tags": [
+        "元",
+        "绘画",
+        "文人画"
+      ],
+      "listType": "traditional",
+      "dynasties": [
+        "yuan"
+      ],
+      "memberSearchTerms": [
+        "黄公望",
+        "吴镇",
+        "倪瓒",
+        "倪瓚",
+        "王蒙",
+        "赵孟頫"
+      ],
+      "memberIds": [
+        "huang-gongwang",
+        "wu-zhen",
+        "ni-zan",
+        "wang-meng-1385"
+      ],
+      "memberCount": 4,
+      "featuredMembers": [
+        {
+          "id": "huang-gongwang",
+          "name": "黄公望",
+          "display": "黄公望",
+          "birth": 1269,
+          "birthAccuracy": "approx",
+          "death": 1354,
+          "deathAccuracy": "approx",
+          "birthNote": "生年诸说不一，常见之一二六九年据其自题推得。",
+          "deathNote": "卒年自一三五四至一三五八年诸说并存，此处采一三五四说。",
+          "title": "大痴道人，元四家之首",
+          "bio": "黄公望，元代山水画家，后世以“子久”称之，与吴镇、倪瓒、王蒙并称元四家。《清史稿》论有清一脉画学，谓“元季四家，首推子久”，王氏时敏于黄公望墨法“尤有深契”，暮年“益臻神化”；其孙原祁又于黄公望浅绛法“独有心得”，晚复好用吴镇墨法，可见四家墨法互有所承。原文又载时敏于藏画别业“广收名迹，悉穷秘奥”，因黄公望而通元画宗派，故后代画苑推原祁“高旷之致”过王翚。\n\n王氏时敏尝比较入室之难，以为得其神者惟董其昌，得其形者己不敢让，形神俱得则希望后嗣；原祁中年供奉内廷，时敏评王翚“太熟”、查士标“太生”，而自居不生不熟。原祁每画必以宣德纸、重毫笔、顶烟墨，以为三者不备不足以发“古隽浑逸之趣”。诸传所记皆画史传承，不以仕宦显达为归，与轴上同时代卖卜隐逸之吴镇、倪瓒相映。\n\n本机 raw/ 未收《图绘宝鉴》《录鬼簿》，故升详表出处改系《清史稿》可核之画史论述；旧卡原有里居、仕历、行乐诸说仍保留于 canonical 叙事传统，此处不增无摘取之新行实。人物卡以“元四家之首”标其画坛位置，生卒仍取通行考订。与吴镇之同列关系见专题 edges，清史稿并论子久、吴镇墨法则读画史者可互证。\n\n原祁画为时敏亲授，于黄公望浅绛法独有心得，晚复好用吴镇墨法；清史稿又以董其昌“得其神”、时敏“得其形”比拟入室之阶，可见子久一名虽属元代，但其墨法传承经有清正统画苑反复印证，轴上标“元四家之首”意在画史坐标而非仕宦履历。",
+          "tags": [
+            "元"
+          ],
+          "categories": [
+            "painting"
+          ],
+          "primary": "painting",
+          "polity": [
+            "yuan"
+          ],
+          "gender": "male",
+          "lane": ""
+        },
+        {
+          "id": "ni-zan",
+          "name": "倪瓒",
+          "display": "倪瓚",
+          "birth": 1301,
+          "birthAccuracy": "approx",
+          "death": 1374,
+          "deathAccuracy": "exact",
+          "birthNote": "本传享年74，虚岁上推生年1301，非精确生年。依据「洪武七年卒，年七十四」（raw/明/明史/卷298.md:22）",
+          "title": "元末高士，云林画隐",
+          "bio": "《元史》无倪瓒专传，事迹见《明史》隐逸传。倪瓒字元镇，无锡人，家雄于赀，工诗，善书画，四方名士日至其门。所居有阁曰清閟，幽迥绝尘，藏书数千卷手自勘定，古鼎法书、名琴奇画陈列左右，自号云林居士，时有客觞咏其中；为人有洁癖，俗客去必洗涤其处，求缣素者踵至亦时应之。\n\n至正初海内无事，忽散其赀给亲故，人咸怪之；未几兵兴，富家悉被祸，而瓒扁舟箬笠往来震泽、三泖间，独不罹患。张士诚累欲钩致之，逃渔舟以免；弟士信以币乞画，瓒斥去，士信恚，他日从宾客游湖上闻香出苇间，抶几毙而瓒终无一言。吴平后瓒年老，黄冠野服混迹编氓，洪武七年卒，年七十四。同传列于元季隐逸，与杨维桢、顾瑛等为诗文友。\n\n倪瓚清閟阁藏书自勘，古鼎法书、名琴奇画列于左右，四时花木萦绕，有洁癖而礼待方士；至正初先散家财，兵兴后富家多祸而瓚独扁舟五湖。张士诚欲罗致不得，其弟士信丐画遭斥，后湖上疑似相遇几乎遭挞而无一言。既平吴，黄冠野服混迹编氓，洪武七年卒；明史列隐逸，谓其工诗善书画，与震泽三泖间往还，不交权贵而保持“无污于时”。\n\n明史谓瓚“四方名士日至其门”，又善以轻舟往来水乡；其拒仕张士诚而不入明初征召，与同时隐逸张介福力辞馈赠相类，共同构成元末江南士绅“散赀避祸、卒不污于乱世”的传记群像。",
+          "polity": [
+            "yuan"
+          ],
+          "gender": "male",
+          "lane": ""
+        }
+      ]
     }
   ],
   "sources": [

@@ -34,6 +34,30 @@
   ],
   "relations": [
     {
+      "source": "shang-kexi",
+      "target": "shang-zhi-xin",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "父子，平南王可喜子，顺治中入侍秩视公爵；康熙十二年可喜疏请以之信袭爵留镇（卷474·尚之信传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "kong-you-de",
+      "target": "shang-kexi",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "顺治三年同为孔有德平南大将军麾下南征湖广，六年仲明可喜各将万人征广东，制于有德（卷234·孔有德传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
       "source": "kang-xi",
       "target": "shang-kexi",
       "type": "ruler-subject",

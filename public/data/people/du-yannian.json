@@ -32,7 +32,45 @@
       "lane": "chancellor"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "huo-guang",
+      "target": "du-yannian",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "延年本大将军霍光吏，首发上官桀燕王谋乱封建平侯；谏光刑罚宜宽，数言修孝文政，光纳之"
+      ],
+      "topicIds": [
+        "han"
+      ]
+    },
+    {
+      "source": "liu-xun",
+      "target": "du-yannian",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": -55,
+      "notes": [
+        "五凤三年继黄霸为御史大夫，以病免"
+      ],
+      "topicIds": [
+        "han"
+      ]
+    },
+    {
+      "source": "du-yannian",
+      "target": "su-wu",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "同图麒麟阁十一功臣，延年以御史大夫名列第七"
+      ],
+      "topicIds": [
+        "han"
+      ]
+    }
+  ],
   "events": [],
   "collections": [
     "qilinge-shiyi-gongchen"

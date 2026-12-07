@@ -23,7 +23,32 @@
       "lane": "chancellor"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "na-yancheng",
+      "target": "zhang-ge-er",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "道光八年张格尔伏诛后，钦差那彦成檄浩罕缚献其妻子不从，奏驱留商内地之夷且没入其赀产，诏命绝互市困之；致夷商奉玉素普为和卓木再入寇（卷529·浩罕，卷17·宣宗本纪八年正月丙寅命那彦成偕杨芳办善后）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "li-wen-cheng",
+      "target": "na-yancheng",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "滑县变起后命那彦成为钦差大臣剿贼河南；嘉庆十八年十一月那彦成奏攻克道口贼巢进围滑城，戊子奏杨芳等攻克司寨山贼寨歼毙首犯李文成（卷16·仁宗本纪，卷367·那彦成传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

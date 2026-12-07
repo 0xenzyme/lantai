@@ -20,9 +20,159 @@
       "lane": "dongjin"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "li-shou",
+      "target": "sima-xun",
+      "type": "rival",
+      "directed": false,
+      "since": 336,
+      "notes": [
+        "咸康二年十一月诏建威将军司马勋将兵安集汉中，成汉主李寿击败之，寿遂置汉中守宰戍南郑（《晋书》卷007成帝纪；《资治通鉴》卷095）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "huan-wen",
+      "target": "sima-xun",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 354,
+      "notes": [
+        "永和十年二月桓温伐前秦，「命司馬勳出子午道以伐秦」为奇兵；勋后为秦丞相苻雄所破退屯女媧堡（《资治通鉴》卷099；《晋书》卷037）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "fu-xiong",
+      "target": "sima-xun",
+      "type": "rival",
+      "directed": false,
+      "since": 354,
+      "notes": [
+        "永和十年「秦丞相雄帥騎七千襲司馬勳於子午谷，破之，勳退屯女媧堡」，雄又击勋于陈仓（《资治通鉴》卷099）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "sima-xun",
+      "target": "zhu-xu",
+      "type": "rival",
+      "directed": false,
+      "since": 366,
+      "notes": [
+        "太和元年三月桓豁遣桓羆攻南郑讨勋，五月朱序与周楚击破勋军，擒勋送大司马桓温皆斩之，传首建康（《资治通鉴》卷101；《晋书》卷037）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
+  "experiences": [
+    {
+      "id": "xianhe6-guijin",
+      "label": "自关右还晋，拜谒者仆射",
+      "year": 331,
+      "yearAccuracy": "exact",
+      "yearNote": "《晋书》卷037宗室传「咸和六年，自關右還」。",
+      "note": "长安陷落时勋年十余岁为刘曜将令狐泥所养，及壮便弓马能左右射；咸和六年自关右还，自陈为济南惠王遂曾孙、略阳太守瓘之子，拜谒者仆射，以勇闻。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷037·宗室·司马勋",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "jianyuan2-liangzhou",
+      "label": "代桓宣为梁州刺史，戍西城",
+      "year": 344,
+      "yearAccuracy": "exact",
+      "yearNote": "《晋书》卷007成帝纪建元二年「秋八月丙子……庚辰，持節……梁州刺史、平北將軍、竟陵公桓宣卒」；《资治通鉴》卷097记「參軍司馬勳爲梁州刺史，戍西城」即其时。",
+      "note": "庾翼镇襄阳时梁州刺史桓宣卒，请勋代之，勋以参军为梁州刺史戍西城，初屯西城后退守武当；此前咸康二年（336）十一月曾奉诏建威将军将兵安集汉中，为成汉李寿所败。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷007·成帝纪",
+          "kind": "classic"
+        },
+        {
+          "work": "资治通鉴",
+          "part": "卷097·晋纪十九·建元二年",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "yonghe10-zichuan",
+      "label": "出子午道伐秦，为苻雄所破",
+      "year": 354,
+      "yearAccuracy": "exact",
+      "yearNote": "《资治通鉴》卷099系桓温二月乙丑发江陵、命司马勋出子午道于永和十年（354），同年「秦丞相雄帥騎七千襲司馬勳於子午谷，破之，勳退屯女媧堡」。",
+      "note": "桓温北伐前秦，命勋出子午道伐秦；秦丞相苻雄袭勋于子午谷破之，勋退屯女娲堡；此前勋曾入关中杀张琚、为张琚弟所攻求和归梁州。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷037·宗室·司马勋",
+          "kind": "classic"
+        },
+        {
+          "work": "资治通鉴",
+          "part": "卷099·晋纪二十一·永和十年",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "shengping5-fan",
+      "label": "拥众入剑阁，自号成都王",
+      "year": 361,
+      "yearAccuracy": "exact",
+      "yearNote": "《资治通鉴》卷101升平五年（361）「及撫卒，勳遂舉兵反……十一月，勳引兵入劍閣，攻涪……乙卯，圍益州刺史周楚於成都」。",
+      "note": "勋在梁州常怀据蜀之志，惮益州刺史周抚不敢发；抚卒后举兵反，别驾雍端、西戎司马隗粹切谏皆被诛；升平五年十一月引兵入剑阁攻涪，自号梁益二州牧、成都王，围周楚于成都。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷037·宗室·司马勋",
+          "kind": "classic"
+        },
+        {
+          "work": "资治通鉴",
+          "part": "卷101·晋纪二十三·升平五年",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "taihe1-fuzhu",
+      "label": "兵败被擒，枭首传建康",
+      "year": 366,
+      "yearAccuracy": "exact",
+      "yearNote": "《资治通鉴》卷101太和元年（366）「三月，荊州刺史桓豁使督護桓羆攻南鄭，討司馬勳」「五月……朱序、周楚擊司馬勳，破之，擒勳及其黨，送大司馬溫；溫皆斬之，傳首建康」。",
+      "note": "太和元年三月桓豁遣督护桓羆攻南郑讨勋，五月朱序、周楚击破勋军，擒勋及其子陇子、长史梁惮等送桓温，并斩之，传首建康。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷037·宗室·司马勋",
+          "kind": "classic"
+        },
+        {
+          "work": "资治通鉴",
+          "part": "卷101·晋纪二十四·太和元年",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
       "work": "资治通鉴",
