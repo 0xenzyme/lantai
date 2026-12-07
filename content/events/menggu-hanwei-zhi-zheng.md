@@ -12,6 +12,8 @@ yearAccuracy: exact
 yearNote: 元史世祖本纪系中统元年（1260）三月即位于开平；阿里不哥亦于同年称汗于哈拉和林。至元元年（1264）阿里不哥穷蹙出降。
 endYear: 1264
 endYearAccuracy: exact
+placeIds:
+  - mobei
 polity:
   - mongol
 people:

@@ -13,6 +13,8 @@ yearAccuracy: exact
 yearNote: 三国志·魏书·武帝纪系建安三年（198）：九月东征、冬十月围下邳、决泗沂灌城，月余城破；通鉴卷62系白门楼于建安三年十二月癸酉。公历换算城破或入199年初，年份取198。
 place: 下邳
 placeNow: 今江苏邳州南
+placeIds:
+  - xuzhou
 belligerents:
   - wei
   - minbian

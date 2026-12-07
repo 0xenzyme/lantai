@@ -14,6 +14,8 @@ yearAccuracy: exact
 yearNote: 通鉴卷4赧王三十六年（前279）：田单纵反间使骑劫代乐毅，即墨火牛破燕、杀骑劫，复七十余城，迎襄王于莒入临淄；史记·田单列传系于燕惠王元年（前279）互证。
 place: 即墨
 placeNow: 即墨故城今山东省青岛市平度市东南（大泽山西侧故即墨城址）
+placeIds:
+  - linzi
 belligerents:
   - qi
   - yan

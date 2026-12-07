@@ -23,6 +23,9 @@ people:
   - fan-zhongyan
   - han-qi
 result: 宋军三战皆败，庆历四年宋册元昊为夏国主，岁赐银绢茶彩二十五万五千，战事停止。
+consequences:
+  - qingli-xinzheng
+  - qingli-heyi
 aliases:
   - 元昊攻宋
   - 宋夏战争

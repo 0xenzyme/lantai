@@ -276,6 +276,12 @@
         "cao-cao"
       ],
       "result": "曹丕接受汉献帝禅让，魏代汉，东汉政权终结",
+      "causes": [
+        "caocao-jianweiguo"
+      ],
+      "consequences": [
+        "liubei-chengdi"
+      ],
       "dynasties": [
         "eastern-han",
         "three-kingdoms"
@@ -320,6 +326,9 @@
         "liu-shan"
       ],
       "result": "刘备即皇帝位，国号汉，改元章武，蜀汉政权正式建立",
+      "causes": [
+        "caopi-shou-chan"
+      ],
       "dynasties": [
         "three-kingdoms"
       ],
@@ -353,6 +362,9 @@
       "yearAccuracy": "exact",
       "place": "夷陵",
       "placeNow": "今湖北宜昌东，猇亭一带",
+      "placeIds": [
+        "baidicheng"
+      ],
       "belligerents": [
         "shu",
         "wu"
@@ -372,6 +384,9 @@
         "pan-zhang"
       ],
       "result": "陆逊火烧蜀军连营，刘备败退白帝城，蜀汉元气大损，转攻为守",
+      "causes": [
+        "lvmeng-xi-jingzhou"
+      ],
       "dynasties": [
         "three-kingdoms"
       ],
@@ -481,9 +496,48 @@
     }
   ],
   "collections": [
-    "san-cao"
+    "caowei-wuzi-liangjiang",
+    "san-cao",
+    "shuhan-wuhujiang"
   ],
   "collectionRecords": [
+    {
+      "contractVersion": 1,
+      "id": "caowei-wuzi-liangjiang",
+      "name": "曹魏五子良将",
+      "category": "military",
+      "summary": "官渡战场上，乐进为曹操力战，张郃却是从袁绍军中来降。到了樊城，于禁与徐晃同为援军，结局又截然不同。",
+      "tags": [
+        "汉末",
+        "曹魏",
+        "合肥",
+        "樊城"
+      ],
+      "featuredOrder": 17,
+      "listType": "traditional",
+      "dynasties": [
+        "eastern-han",
+        "three-kingdoms"
+      ],
+      "memberSearchTerms": [
+        "张辽",
+        "张文远",
+        "乐进",
+        "乐文谦",
+        "于禁",
+        "于文则",
+        "张郃",
+        "张儁乂",
+        "徐晃",
+        "徐公明",
+        "曹操",
+        "魏武帝曹操",
+        "曹孟德",
+        "魏武帝"
+      ],
+      "memberCount": 5,
+      "featuredMembers": []
+    },
     {
       "contractVersion": 1,
       "id": "san-cao",
@@ -607,6 +661,49 @@
           "lane": ""
         }
       ]
+    },
+    {
+      "contractVersion": 1,
+      "id": "shuhan-wuhujiang",
+      "name": "蜀汉五虎将",
+      "aliases": [
+        "五虎将",
+        "五虎大将"
+      ],
+      "category": "military",
+      "summary": "刘备进位汉中王时，关羽受拜前将军。若翻到同卷的赵云传，却要回到成都平定之时，才读到他受任翊军将军的一笔。",
+      "tags": [
+        "蜀汉",
+        "三国演义",
+        "武将"
+      ],
+      "featuredOrder": 9,
+      "listType": "traditional",
+      "dynasties": [
+        "eastern-han",
+        "three-kingdoms"
+      ],
+      "memberSearchTerms": [
+        "关羽",
+        "关云长",
+        "关公",
+        "张飞",
+        "张益德",
+        "赵云",
+        "赵子龙",
+        "赵顺平",
+        "马超",
+        "马孟起",
+        "锦马超",
+        "黄忠",
+        "黄汉升",
+        "刘备",
+        "汉昭烈帝刘备",
+        "刘玄德",
+        "汉昭烈帝"
+      ],
+      "memberCount": 5,
+      "featuredMembers": []
     }
   ],
   "sources": [

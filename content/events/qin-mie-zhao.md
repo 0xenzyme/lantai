@@ -26,6 +26,9 @@ people:
   - ying-zheng
 result: 王翦破赵，李牧遭谗被杀，虏赵王迁，公子嘉走代自立
 parent: qin-mie-liuguo
+consequences:
+  - jingke-ciqin
+  - qin-yitong
 sources:
   - work: 史记
     part: 卷六·卷006）

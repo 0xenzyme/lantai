@@ -19,6 +19,8 @@ polity:
 people:
   - a-na-gui
 result: 乱事虽平，北边军事集团崛起，北魏走向分裂
+causes:
+  - xiaowen-qiandu
 aliases:
   - 六镇起义
 sources:

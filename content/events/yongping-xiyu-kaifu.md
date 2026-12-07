@@ -13,6 +13,8 @@ yearAccuracy: exact
 endYear: 74
 endYearAccuracy: exact
 place: 伊吾卢
+placeIds:
+  - hexi
 belligerents:
   - han
   - xiongnu

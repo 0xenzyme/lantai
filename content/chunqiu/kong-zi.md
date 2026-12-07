@@ -15,6 +15,8 @@ birthNote: 《史记·孔子世家》作鲁襄公二十二年，传统换算为�
 death: -479
 deathAccuracy: exact
 deathNote: 《史记·孔子世家》明载鲁哀公十六年四月己丑卒；鲁哀公十六年换算为前479年。
+activePlaces:
+  - qufu
 title: 鲁国司寇，儒家宗师
 tags:
   - 儒家

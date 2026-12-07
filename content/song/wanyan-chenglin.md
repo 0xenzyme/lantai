@@ -5,7 +5,7 @@ display: 完颜承麟
 profile: full
 gender: male
 polity:
-  - liao-jin
+  - jin-chao
 birthAccuracy: unknown
 death: 1234
 deathAccuracy: exact

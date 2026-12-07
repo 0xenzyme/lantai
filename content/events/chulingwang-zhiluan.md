@@ -9,6 +9,8 @@ importance: 1
 year: -529
 yearAccuracy: exact
 yearNote: 春秋经昭公十三年（前529）「夏，四月，楚公子比自晉歸於楚，弑其君虔於乾谿」「楚公子棄疾殺公子比」；史记楚世家系灵王十二年（前530—529之交）乾谿之溃、翌年灵王死。取昭公十三年＝前529。
+placeIds:
+  - jiangling
 polity:
   - chu
 people:

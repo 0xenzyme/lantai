@@ -10,6 +10,8 @@ year: 1127
 yearAccuracy: exact
 yearNote: 建炎元年五月庚寅朔。续资卷098标题作建炎元年、金天会五年，未印公元。1127是这一年的通行纪年。点事件，不写 endYear。
 place: 应天府
+placeIds:
+  - shangqiu
 polity:
   - song
 people:
@@ -17,6 +19,8 @@ people:
   - li-gang
   - zong-ze
 result: 赵构即位于南京应天府，改元建炎，宋政权在南方延续。
+causes:
+  - jingkang-zhibian
 aliases:
   - 赵构即位
   - 建炎即位

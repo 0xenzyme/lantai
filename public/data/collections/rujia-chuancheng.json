@@ -3,7 +3,9 @@
   "status": "published",
   "name": "儒家传承",
   "category": "thought",
-  "summary": "从孔门授受到宋代儒学，按编辑选取的代表人物观察经典解释与学术脉络；成员顺序不是连续师承谱系。",
+  "listType": "curated",
+  "listBasis": "按孔门授受、战国儒学、宋代儒学三个节点选取代表人物，名单不构成连续师承谱系。",
+  "summary": "从孔门弟子传习经典，到孟子论学、朱熹注解四书，沿五位人物读儒学的传授与诠释。",
   "tags": [
     "儒学",
     "经典"
@@ -56,6 +58,11 @@
       "type": "mentor"
     }
   ],
+  "events": [
+    "jiagu-zhihui",
+    "kongzi-zu",
+    "bachu-baijia"
+  ],
   "dynasties": [
     "spring-autumn",
     "warring-states",
@@ -65,7 +72,8 @@
     "overview",
     "members",
     "timeline",
-    "relations"
+    "relations",
+    "events"
   ],
   "defaultView": "overview",
   "path": [
@@ -97,7 +105,7 @@
       "kind": "classic"
     }
   ],
-  "body": "本系列以孔门授受、战国儒学和宋代儒学为三个阅读节点。孔子与颜回、曾参的关系沿用既有专题记录；孟子与朱熹仅作为跨时代代表成员，不由此推出连续或直接师承。",
+  "body": "夹谷之会可见孔子如何用礼处理邦交；孔子卒后，弟子整理所学。至汉代表章六经，儒学也进入朝廷选士的讨论。孔子与颜回、曾参的关系沿用既有专题记录；孟子与朱熹仅作为跨时代代表成员，不由此推出连续或直接师承。",
   "contractVersion": 1,
   "people": [
     {
@@ -125,6 +133,9 @@
         "lu"
       ],
       "gender": "male",
+      "activePlaces": [
+        "qufu"
+      ],
       "lane": ""
     },
     {
@@ -149,6 +160,9 @@
         "lu"
       ],
       "gender": "male",
+      "activePlaces": [
+        "qufu"
+      ],
       "lane": ""
     },
     {
@@ -260,5 +274,144 @@
       ]
     }
   ],
-  "eventRecords": []
+  "eventRecords": [
+    {
+      "id": "bachu-baijia",
+      "name": "罢黜百家，表章六经",
+      "display": "独尊儒术",
+      "kind": "point",
+      "type": "institutional",
+      "catalogs": [
+        "history"
+      ],
+      "importance": 3,
+      "year": -134,
+      "yearAccuracy": "disputed",
+      "yearNote": "《漢書》武帝紀系贤良策问于元光元年五月（前 134 年）；《资治通鉴》系于建元元年（前 140 年），对策年份学界有争议，此从《漢書》本纪。",
+      "place": "长安",
+      "placeNow": "今陕西西安",
+      "placeIds": [
+        "changan"
+      ],
+      "polity": [
+        "han"
+      ],
+      "people": [
+        "liu-che",
+        "dong-zhongshu",
+        "gongsun-hong"
+      ],
+      "result": "儒学官学地位确立，汉家制度转向儒术",
+      "aliases": [
+        "独尊儒术",
+        "尊儒更化"
+      ],
+      "dynasties": [
+        "western-han"
+      ],
+      "desc": "《漢書》武帝紀系贤良策问于元光元年五月，董仲舒、公孙弘等应策而出；董仲舒对策推明孔氏、抑黜百家，为武帝朝尊儒更化之始。事件名出于《漢書》武帝紀赞语「孝武初立，卓然罢黜百家，表章六经」，该语为后赞，不是当时诏令原文。对策年份另有建元元年（前 140 年）一说，本条从《漢書》本纪系于前 134 年，标 disputed。",
+      "sources": [
+        {
+          "work": "漢書",
+          "part": "卷六 武帝紀",
+          "kind": "classic"
+        },
+        {
+          "work": "漢書",
+          "part": "卷五六 董仲舒傳",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "jiagu-zhihui",
+      "name": "夹谷之会",
+      "display": "夹谷之会",
+      "kind": "point",
+      "type": "diplomatic",
+      "catalogs": [
+        "history"
+      ],
+      "importance": 2,
+      "year": -500,
+      "yearAccuracy": "exact",
+      "yearNote": "《春秋·定公十年》「公会齐侯于夹谷」；定公十年即公元前500年，孔子为相礼。",
+      "place": "夹谷",
+      "placeNow": "今山东莱芜境，一说河南",
+      "polity": [
+        "lu",
+        "qi"
+      ],
+      "people": [
+        "kong-zi",
+        "lu-dinggong",
+        "qi-chunqiu-jinggong"
+      ],
+      "result": "孔子赞礼却莱兵，齐归鲁汶阳之田，鲁之分乃正",
+      "aliases": [
+        "夹谷之会"
+      ],
+      "dynasties": [
+        "spring-autumn"
+      ],
+      "desc": "齐景公与鲁定公会于夹谷，孔子为大行，为相礼。齐人奏四方之乐，鼓噪而前，欲以兵劫鲁侯；孔子历阶而进，责以两君合好而夷乐何为，齐侯乃止。又奏宫中之乐，优人侏儒戏于公前，孔子曰匹夫荧惑诸侯者罪当诛，遂斩之。齐侯惧，既盟而归鲁之郓、讙、龟阴之田。《春秋》书「公会齐侯于夹谷」，鲁以弱而得伸，孔子之力为多。",
+      "sources": [
+        {
+          "work": "左传",
+          "part": "定公十年",
+          "kind": "classic"
+        },
+        {
+          "work": "史记",
+          "part": "孔子世家",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "kongzi-zu",
+      "name": "孔子卒",
+      "display": "孔子卒",
+      "kind": "point",
+      "type": "cultural",
+      "catalogs": [
+        "history"
+      ],
+      "importance": 2,
+      "year": -479,
+      "yearAccuracy": "exact",
+      "yearNote": "左传弟子续经哀公十六年（前479）「夏，四月，己丑，孔丘卒」；史记孔子世家「孔子年七十三，以魯哀公十六年四月己丑卒」。杜预注已指出四月十八日为乙丑、己丑实五月十二日，「日月必有误」——年份无争议，仅日干支传抄有差。",
+      "placeIds": [
+        "qufu"
+      ],
+      "polity": [
+        "lu"
+      ],
+      "people": [
+        "kong-zi",
+        "lu-aigong"
+      ],
+      "aliases": [
+        "孔丘卒",
+        "孔子之卒（哀公十六年）",
+        "鲁哀公诔孔子"
+      ],
+      "dynasties": [
+        "spring-autumn"
+      ],
+      "desc": "孔子告老去位后于鲁哀公十六年（前479）夏四月卒，年七十三。弟子续经书「孔丘卒」——鲁之君臣宗其圣德而异其书法。孔子既卒，门弟子相与辑而论纂，六经之传自此始。",
+      "sources": [
+        {
+          "work": "春秋左傳正義 卷60（哀公十六年）",
+          "part": "哀公十六年續經",
+          "kind": "classic"
+        },
+        {
+          "work": "史記·孔子世家",
+          "part": "孔子卒",
+          "kind": "classic"
+        }
+      ]
+    }
+  ]
 }

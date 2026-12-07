@@ -374,6 +374,9 @@
         "guan-ying"
       ],
       "result": "楚军覆败，项羽自杀，楚汉战争结束",
+      "consequences": [
+        "han-jian-guo"
+      ],
       "aliases": [
         "qin-gaixia"
       ],
@@ -406,10 +409,16 @@
       "importance": 3,
       "year": -202,
       "yearAccuracy": "exact",
+      "placeIds": [
+        "changan"
+      ],
       "polity": [
         "han"
       ],
       "result": "刘邦即皇帝位，西汉政权建立",
+      "causes": [
+        "gaixia-zhizhan"
+      ],
       "dynasties": [
         "western-han"
       ],
@@ -456,6 +465,12 @@
         "fan-kuai"
       ],
       "result": "项羽不听范增之谋，纵刘邦使去；楚汉之局自此定",
+      "causes": [
+        "qin-miewang"
+      ],
+      "consequences": [
+        "hanwang-fengjian"
+      ],
       "aliases": [
         "鸿门会"
       ],

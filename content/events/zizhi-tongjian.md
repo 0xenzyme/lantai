@@ -10,6 +10,8 @@ importance: 2
 year: 1085
 yearAccuracy: disputed
 yearNote: 神宗本纪与续资治通鉴都作元丰七年十二月戊辰进书。十二月初一丙寅为 1084-12-30，戊辰为 1085-01-01。续资治通鉴卷题括注写 1084，那是年号年。旧专题 song/song-zizhi 也作 1084。
+placeIds:
+  - luoyang
 polity:
   - song
 people:

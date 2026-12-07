@@ -26,6 +26,8 @@ commanders:
     side: yuan
 result: 襄阳、樊城失守，元军打通入江门户
 parent: mengsong-zhanzheng
+consequences:
+  - dingjiazhou-zhizhan
 aliases:
   - 襄樊之战
 sources:

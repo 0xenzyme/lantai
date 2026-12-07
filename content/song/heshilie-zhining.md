@@ -5,7 +5,7 @@ display: 纥石烈志宁
 profile: full
 gender: male
 polity:
-  - liao-jin
+  - jin-chao
 categories:
   - outsider
   - general

@@ -5,7 +5,7 @@ display: 辽太祖
 profile: full
 gender: male
 polity:
-  - liao-jin
+  - liao
 categories:
   - monarch
   - founding

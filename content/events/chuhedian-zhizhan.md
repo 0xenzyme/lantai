@@ -22,6 +22,8 @@ commanders:
     side: jin-chao
 result: 女真以少击众破辽军，辽之东北藩篱尽撤
 parent: jin-liao-zhanzheng
+consequences:
+  - da-jin-jianguo
 sources:
   - work: 金史
     part: 太祖本纪

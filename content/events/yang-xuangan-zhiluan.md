@@ -11,6 +11,8 @@ year: 613
 yearAccuracy: exact
 place: 黎阳
 placeNow: 今河南浚县东北
+placeIds:
+  - luoyang
 polity:
   - sui
 people:

@@ -10,6 +10,8 @@ importance: 3
 year: 1271
 yearAccuracy: exact
 yearNote: 本纪系于至元八年十一月，不是至元七年或九年。改大都是下一年二月的另一件事。
+placeIds:
+  - beijing
 polity:
   - yuan
 people:

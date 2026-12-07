@@ -5,7 +5,7 @@ display: 萧挞凛
 profile: full
 gender: male
 polity:
-  - liao-jin
+  - liao
 birthAccuracy: unknown
 death: 1004
 deathAccuracy: disputed

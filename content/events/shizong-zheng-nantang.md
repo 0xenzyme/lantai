@@ -14,6 +14,9 @@ yearAccuracy: exact
 yearNote: 起显德二年（955）十一月始伐淮南，止显德五年（958）春李璟献江北之地、去帝号。淮上之役首尾三年，历四次用师。
 endYear: 958
 endYearAccuracy: exact
+placeIds:
+  - shouchun
+  - yangzhou
 belligerents:
   - hou-zhou
   - nantang

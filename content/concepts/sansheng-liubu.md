@@ -30,6 +30,8 @@ evolution:
     note: 武德三年改内书省为中书省，七年定令以三省统九寺五监十四卫，贞观中房玄龄、杜如晦居尚书省总领庶政。
 events:
   - sansheng-liubu
+collections:
+  - zhen-guan-ming-chen
 sources:
   - work: 隋书
     part: 卷二十八·百官志下

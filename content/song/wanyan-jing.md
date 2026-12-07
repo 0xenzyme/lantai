@@ -5,7 +5,7 @@ display: 完颜璟
 profile: full
 gender: male
 polity:
-  - liao-jin
+  - jin-chao
 birth: 1168
 birthAccuracy: exact
 death: 1208

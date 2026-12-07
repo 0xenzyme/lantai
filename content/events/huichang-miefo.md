@@ -10,6 +10,9 @@ year: 845
 yearAccuracy: exact
 endYear: 846
 endYearAccuracy: exact
+placeIds:
+  - changan
+  - luoyang
 polity:
   - tang
 people:

@@ -8,6 +8,8 @@ catalogs:
 importance: 2
 year: 753
 yearAccuracy: exact
+placeIds:
+  - yangzhou
 polity:
   - tang
   - riben

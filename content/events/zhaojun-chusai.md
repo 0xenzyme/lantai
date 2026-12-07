@@ -9,12 +9,16 @@ importance: 1
 year: -33
 yearAccuracy: exact
 yearNote: 竟宁元年春正月。《汉书·元帝纪》「匈奴虖韩邪单于来朝……其改元为竟宁，赐单于待诏掖庭王樯为阏氏」；《汉书·匈奴传下》「单于自言愿婿汉氏以自亲。元帝以后宫良家子王墙字昭君赐单于」。
+placeIds:
+  - changan
 polity:
   - han
   - xiongnu
 people:
   - hu-han-xie
 result: 王嫱为呼韩邪宁胡阏氏，汉匈约为保塞，边郡数十年无大警
+causes:
+  - chen-tang-gong-zhizhi
 aliases:
   - 昭君出塞
   - 宁胡阏氏

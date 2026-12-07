@@ -14,6 +14,10 @@ endYear: 647
 endYearAccuracy: exact
 place: 辽东
 placeNow: 今辽宁辽阳一带
+placeIds:
+  - luoyang
+  - beijing
+  - shanhaiguan
 belligerents:
   - tang
   - gaogouli

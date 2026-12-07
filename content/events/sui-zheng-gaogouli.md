@@ -14,6 +14,8 @@ yearNote: 大业八年（612）正月大军集于涿郡，十年（614）七月�
 endYear: 614
 endYearAccuracy: exact
 endYearNote: 大业十年（614）七月高丽请降告终。
+placeIds:
+  - beijing
 belligerents:
   - sui
   - goguryeo

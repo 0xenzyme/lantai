@@ -15,6 +15,10 @@ placeNow: 今河南开封
 polity:
   - jin-chao
 result: 金宣宗弃中都迁汴，河北尽失，金之存亡系于河南一隅
+causes:
+  - mengjin-zhanzheng
+consequences:
+  - zhongdu-zhiyi
 sources:
   - work: 金史
     part: 宣宗本纪

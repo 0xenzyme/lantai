@@ -9,12 +9,16 @@ importance: 3
 year: 1901
 yearAccuracy: exact
 yearNote: 光绪二十七年，与十一国公使议订和约十二款成。
+placeIds:
+  - beijing
 polity:
   - qing
 people:
   - li-hongzhang
   - guang-xu
 result: 和约十二款成
+causes:
+  - yihetuan-qiyi
 aliases:
   - 辛丑条约
 sources:

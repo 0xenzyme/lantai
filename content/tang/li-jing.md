@@ -15,6 +15,8 @@ birth: 571
 birthAccuracy: exact
 death: 649
 deathAccuracy: exact
+activePlaces:
+  - dingxiang
 title: 卫国公，唐代军神，灭东突厥、破吐谷浑
 tags:
   - 唐

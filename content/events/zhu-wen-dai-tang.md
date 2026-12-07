@@ -8,12 +8,16 @@ catalogs:
 importance: 3
 year: 907
 yearAccuracy: exact
+placeIds:
+  - kaifeng
 polity:
   - tang
 people:
   - zhu-wen
   - li-chu
 result: 唐哀帝禅位，朱温建立后梁，唐朝灭亡
+causes:
+  - baima-yi-zhi-huo
 aliases:
   - 唐亡
   - 后梁代唐

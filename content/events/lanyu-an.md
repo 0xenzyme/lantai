@@ -9,6 +9,8 @@ importance: 2
 year: 1393
 yearAccuracy: exact
 yearNote: 洪武二十六年二月。
+placeIds:
+  - nanjing
 polity:
   - ming
 people:

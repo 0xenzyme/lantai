@@ -7,6 +7,8 @@ import test from 'node:test';
 import {
   compileCollectionDetails,
   compileCollectionSummaries,
+  compileEraDetails,
+  compileTopic,
   compilePersonDetails,
   compileEventDetails,
   compileEvent,
@@ -762,4 +764,53 @@ test('事件 name 重复是缺陷：同一事件只能有一个 canonical 实体
 
   const ok = lintEventNameUniqueness(new Map([[a.id, a]]), new Map());
   assert.deepEqual(ok, []);
+});
+
+test('无专题时代按政权时间窗与建国者去重排序，排除跨朝同名标签并保留有专题时代原逻辑', () => {
+  const people = [
+    person({ id: 'undated', polity: ['mongol'], birth: undefined, birthAccuracy: 'unknown', death: 760 }),
+    person({ id: 'founder', polity: ['yuan'], birth: 660, death: 720 }),
+    person({ id: 'also-founder', polity: ['mongol'] }),
+    person({ id: 'earliest', polity: ['mongol'], birth: 680 }),
+    person({ id: 'later-death-only', polity: ['mongol'], birth: undefined, birthAccuracy: 'unknown', death: 1755 }),
+    person({ id: 'later-span', polity: ['mongol'], birth: 1507, death: 1582 }),
+    person({
+      id: 'no-dates',
+      polity: ['mongol'],
+      birth: undefined,
+      birthAccuracy: 'unknown',
+      death: undefined,
+      deathAccuracy: 'unknown',
+    }),
+    person({ id: 'outside', polity: ['test'] }),
+  ];
+  const draft = topic([]);
+  draft.people = [{ id: 'founder', lane: 'members' }];
+  const library = data({
+    dynasties: ['mongol', 'test', 'xia'].map((id) => ({ id, name: id, from: 650, to: 800 })),
+    dynastyProfiles: new Map([
+      [
+        'mongol',
+        {
+          id: 'mongol',
+          group: 'song-liao-jin-yuan',
+          founders: [{ id: 'founder' }, { id: 'also-founder' }],
+          sources: [source],
+        },
+      ],
+    ]),
+    people: new Map(people.map((p) => [p.id, p])),
+    topics: [draft],
+  });
+  const [mongol, withTopic, empty] = compileEraDetails(library, [compileTopic(library, 'test')], []);
+  assert.deepEqual(
+    mongol.people.map((p) => p.id),
+    ['founder', 'earliest', 'also-founder', 'undated'],
+  );
+  assert.equal(mongol.personCount, 4);
+  assert.deepEqual(
+    withTopic.people.map((p) => p.id),
+    ['founder'],
+  );
+  assert.equal(empty.personCount, 0);
 });

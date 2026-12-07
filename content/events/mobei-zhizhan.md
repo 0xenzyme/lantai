@@ -12,6 +12,10 @@ year: -119
 yearAccuracy: exact
 place: 漠北
 placeNow: 今蒙古高原中部及南部
+placeIds:
+  - mobei
+  - dingxiang
+  - daijun
 belligerents:
   - han
   - xiongnu

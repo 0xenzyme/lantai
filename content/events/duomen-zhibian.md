@@ -8,6 +8,8 @@ catalogs:
 importance: 2
 year: 1457
 yearAccuracy: exact
+placeIds:
+  - beijing
 polity:
   - ming
 people:

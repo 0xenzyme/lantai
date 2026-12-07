@@ -12,6 +12,8 @@ year: -121
 yearAccuracy: exact
 place: 河西走廊
 placeNow: 今甘肃河西走廊
+placeIds:
+  - hexi
 belligerents:
   - han
   - xiongnu

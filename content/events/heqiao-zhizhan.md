@@ -11,6 +11,8 @@ year: 538
 yearAccuracy: exact
 place: 河桥
 placeNow: 今河南孟州西（黄河孟津段）
+placeIds:
+  - luoyang
 belligerents:
   - dongwei
   - xiwei

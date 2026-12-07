@@ -17,6 +17,8 @@ people:
   - zhao-zhen
   - fan-zhongyan
 result: 元昊称臣，宋册为夏国主；岁赐银、绢、茶、彩二十五万五千；沿边开榷场，宋夏战争停止。
+causes:
+  - qingli-songxia-zhanzheng
 aliases:
   - 宋夏庆历和约
   - 册夏国主

@@ -14,6 +14,8 @@ yearAccuracy: exact
 yearNote: 夏国传系大举于元丰四年，永乐陷于元丰五年九月戊戌（1082-10-14）。
 endYear: 1082
 endYearAccuracy: exact
+placeIds:
+  - lingwu
 belligerents:
   - song
   - xixia

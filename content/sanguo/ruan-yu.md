@@ -25,6 +25,15 @@ sources:
   - work: 三国志
     part: 魏书·王卫二刘傅传
     kind: classic
+works:
+  - id: ruan-yu-yu-sun-quan-shu
+    title: 为曹公作书与孙权
+    kind: prose
+    note: 阮瑀代曹操写给孙权，以旧交相称，又追问两家为何兵戎相见；一封书信兼有叙旧与诘问两种口气。
+    sources:
+      - work: 文选
+        part: 卷四十二·阮元瑜《为曹公作书与孙权》
+        kind: classic
 experiences:
   - id: jujue-cao-hong
     label: 拒曹洪掌书记

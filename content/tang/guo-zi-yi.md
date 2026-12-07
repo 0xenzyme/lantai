@@ -14,6 +14,9 @@ birthAccuracy: approx
 birthNote: 本传不载生年。旧唐书载建中二年六月薨、时年八十五，通鉴系卒年于七八一年，据卒年与享年倒推为697
 death: 781
 deathAccuracy: exact
+activePlaces:
+  - lingwu
+  - fengxiang
 title: 汾阳郡王，再造唐室，功高而主不疑
 tags:
   - 唐

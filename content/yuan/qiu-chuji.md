@@ -5,7 +5,8 @@ display: 丘处机
 profile: full
 gender: male
 polity:
-  - liao-jin
+  - jin-chao
+  - mongol
   - yuan
 categories:
   - daoism

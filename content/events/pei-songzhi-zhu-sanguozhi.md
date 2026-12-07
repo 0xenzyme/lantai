@@ -10,6 +10,8 @@ importance: 2
 year: 429
 yearAccuracy: exact
 yearNote: 宋文帝元嘉六年（429），裴松之疏上所注《三国志》，奉诏贮之秘阁。
+placeIds:
+  - nanjing
 polity:
   - nan
 people:

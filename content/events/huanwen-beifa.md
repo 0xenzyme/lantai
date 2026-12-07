@@ -16,6 +16,9 @@ endYearAccuracy: exact
 endYearNote: 太和四年（369）第三次北伐：夏四月庚戌出师伐慕容暐，九月戊子至枋头、丙申焚舟而归，辛丑慕容垂追败温后军于襄邑（《晋书·海西公纪》）。
 place: 中原（关洛至枋头一线）
 placeNow: 今陕西关中及河南中北部一带
+placeIds:
+  - changan
+  - luoyang
 belligerents:
   - jin
   - shiliuguo

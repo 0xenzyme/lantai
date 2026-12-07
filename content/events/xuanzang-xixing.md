@@ -11,6 +11,8 @@ yearAccuracy: disputed
 yearNote: 出发年份有贞观元年（627）与贞观三年（629）两说，本实体以《大慈恩寺三藏法师传》所载贞观三年为锚。
 endYear: 645
 endYearAccuracy: exact
+placeIds:
+  - changan
 polity:
   - tang
 people:

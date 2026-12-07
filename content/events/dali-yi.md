@@ -10,6 +10,8 @@ year: 1524
 yearAccuracy: exact
 yearNote: 嘉靖三年七月。本纪写伏阙，左顺门见纪事本末卷五十。
 place: 左顺门
+placeIds:
+  - beijing
 polity:
   - ming
 people:

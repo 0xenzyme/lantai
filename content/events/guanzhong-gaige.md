@@ -12,6 +12,8 @@ yearNote: 改革起讫史无明文：以桓公即位用管仲（前685）为起�
 endYear: -645
 endYearAccuracy: approx
 endYearNote: 以管仲卒年（齐桓公四十一年，前645）作为改革阶段的收束锚点；改革制度的影响持续到齐桓公晚年以后。
+placeIds:
+  - linzi
 polity:
   - qi
 people:

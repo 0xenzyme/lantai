@@ -11,6 +11,9 @@ year: 548
 yearAccuracy: exact
 endYear: 552
 endYearAccuracy: exact
+placeIds:
+  - shouchun
+  - nanjing
 polity:
   - nan
 people:

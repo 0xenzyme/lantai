@@ -13,6 +13,14 @@ yearAccuracy: exact
 yearNote: 起锚取《資治通鑑》卷6始皇十一年（前236）：「將軍王翦、桓齮、楊端和伐趙，攻鄴，取九城。王翦攻閼與、轑陽」——秦统一大攻势之始；另一常用起锚为始皇十七年（前230）內史騰滅韓（六国之首亡）。终锚始皇二十六年（前221）王賁入臨淄、齊王建降。两口径均已核于本地原典。
 endYear: -221
 endYearAccuracy: exact
+placeIds:
+  - yecheng
+  - handan
+  - beijing
+  - kaifeng
+  - shouchun
+  - daijun
+  - linzi
 belligerents:
   - qin
   - zhao
@@ -27,6 +35,8 @@ commanders:
 people:
   - ying-zheng
 result: 十年之间六国次第而亡，秦并天下、海内为郡县
+consequences:
+  - qin-yitong
 sources:
   - work: 资治通鉴
     part: 卷六

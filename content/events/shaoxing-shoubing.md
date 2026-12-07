@@ -9,6 +9,8 @@ importance: 2
 year: 1141
 yearAccuracy: exact
 yearNote: 绍兴十一年四月壬辰韩世忠、张俊为枢密使，岳飞为枢密副使；乙未罢三宣抚司。点事件。
+placeIds:
+  - hangzhou
 polity:
   - song
 people:

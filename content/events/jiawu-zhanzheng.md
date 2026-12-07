@@ -19,6 +19,8 @@ belligerents:
 people:
   - guang-xu
 result: 下诏宣战，马关和约成
+consequences:
+  - maguan-heyue
 sources:
   - work: 清史稿
     part: 卷二十三

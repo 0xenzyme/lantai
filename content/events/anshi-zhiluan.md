@@ -11,6 +11,16 @@ year: 755
 yearAccuracy: exact
 endYear: 763
 endYearAccuracy: exact
+placeIds:
+  - beijing
+  - luoyang
+  - tongguan
+  - changan
+  - lingwu
+  - fengxiang
+  - shangqiu
+  - yecheng
+  - chengdu
 polity:
   - tang
 people:
@@ -23,6 +33,8 @@ people:
   - li-guang-bi
   - zhang-xun
 result: 唐廷平定叛乱但中央财政、兵制与藩镇关系长期改组
+consequences:
+  - mawei-zhibian
 aliases:
   - 安禄山史思明之乱
   - tang-tianbao

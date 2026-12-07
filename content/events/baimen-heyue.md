@@ -9,12 +9,16 @@ importance: 3
 year: 1842
 yearAccuracy: exact
 yearNote: 道光二十二年画诺于静海寺，是为白门条约。
+placeIds:
+  - nanjing
 polity:
   - qing
   - yingjili
 people:
   - dao-guang
 result: 白门条约成
+causes:
+  - yapian-zhanzheng
 aliases:
   - 南京条约
   - 江宁条约

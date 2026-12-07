@@ -22,6 +22,11 @@ proponents:
     role: 改易旧制，长安二年创置武举，并开殿前策试之端
   - id: wang-anshi
     role: 熙宁四年罢诗赋及明经诸科，改以经义、论、策试进士
+opponents:
+  - id: su-shi
+    role: 反对熙宁年间以更改考法求贤，认为得人关键在知人、责实，未主张废除科举
+  - id: yuan-shikai
+    role: 光绪三十一年与诸督抚奏请停科举，并筹议原有举人、贡生的出路
 evolution:
   - era: 隋开皇七年—十八年
     year: 587
@@ -41,6 +46,9 @@ evolution:
 events:
   - keju-kaishi
   - fenke-juren
+collections:
+  - tang-song-ba-da-jia
+  - qingli-xinzheng
 sources:
   - work: 隋书
     part: 卷一、卷二·高祖纪
@@ -50,6 +58,12 @@ sources:
     kind: classic
   - work: 宋史
     part: 卷十五·神宗纪二、卷一百五十七·选举志三
+    kind: classic
+  - work: 宋史
+    part: 卷一百五十五·选举志一、卷三百一十四·范仲淹传、卷三百三十八·苏轼传
+    kind: classic
+  - work: 清史稿
+    part: 卷一百零六·选举志一
     kind: classic
 ---
 

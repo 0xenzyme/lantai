@@ -12,6 +12,8 @@ year: 222
 yearAccuracy: exact
 place: 夷陵
 placeNow: 今湖北宜昌东，猇亭一带
+placeIds:
+  - baidicheng
 belligerents:
   - shu
   - wu
@@ -24,6 +26,8 @@ people:
   - zhu-ran
   - pan-zhang
 result: 陆逊火烧蜀军连营，刘备败退白帝城，蜀汉元气大损，转攻为守
+causes:
+  - lvmeng-xi-jingzhou
 sources:
   - work: 三国志
     part: 吴书·陆逊传

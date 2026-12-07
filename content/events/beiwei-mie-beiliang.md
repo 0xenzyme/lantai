@@ -12,6 +12,10 @@ year: 439
 yearAccuracy: exact
 place: 姑臧
 placeNow: 今甘肃武威
+placeIds:
+  - wuwei
+  - zhangye
+  - jiuquan
 belligerents:
   - bei
   - shiliuguo

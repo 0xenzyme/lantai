@@ -9,6 +9,9 @@ importance: 3
 year: 936
 yearAccuracy: exact
 yearNote: 通鉴系清泰三年十一月契丹主册敬瑭为帝，约割卢龙、雁门以北；诸州实际入辽至会同初年方竣。
+placeIds:
+  - beijing
+  - datong
 polity:
   - hou-jin
   - liao

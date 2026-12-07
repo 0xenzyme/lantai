@@ -174,6 +174,9 @@
         "song"
       ],
       "gender": "male",
+      "activePlaces": [
+        "fengxiang"
+      ],
       "lane": ""
     },
     {
@@ -219,6 +222,9 @@
       "year": 960,
       "yearAccuracy": "exact",
       "yearNote": "旧五代史系于显德七年正月癸卯夜、未曙军变。新五代史与续资治通鉴系甲辰禅位。建隆元年正月乙巳改元、定国号。正月全月在960年。",
+      "placeIds": [
+        "kaifeng"
+      ],
       "polity": [
         "song"
       ],
@@ -231,6 +237,9 @@
         "han-tong"
       ],
       "result": "后周恭帝禅位，赵匡胤称帝，国号宋。",
+      "consequences": [
+        "beijiu-shibingquan"
+      ],
       "aliases": [
         "陈桥驿兵变",
         "建宋",
@@ -335,6 +344,9 @@
       "yearNote": "熙宁二年二月庚子王安石参知政事，同月创置三司条例司。终点取元丰八年三月戊戌神宗崩，为 1085-04-01。新法成批废除在元祐，不放进本条终点。",
       "endYear": 1085,
       "endYearAccuracy": "exact",
+      "placeIds": [
+        "kaifeng"
+      ],
       "polity": [
         "song"
       ],
@@ -344,6 +356,9 @@
         "sima-guang"
       ],
       "result": "青苗、免役、保甲、保马、方田、市易等作为一套新法施行，至神宗死仍在；元丰五年改行新官制，仍属同一改革期。",
+      "consequences": [
+        "yuanyou-genghua"
+      ],
       "aliases": [
         "王安石变法",
         "熙丰新法",
@@ -395,6 +410,9 @@
       "yearNote": "金史天会三年十月甲辰诏诸将伐宋，为 1125-11-03。宋纪把分道入攻、禅位写在宣和七年十二月：己酉为 1126-01-07，庚申禅位为 1126-01-18，辛酉钦宗即位为 1126-01-19。起点取金军受诏出兵的 1125，不取已经入 1126 的禅位日。终点靖康二年四月庚申朔二帝北迁，为 1127-05-13。",
       "endYear": 1127,
       "endYearAccuracy": "exact",
+      "placeIds": [
+        "kaifeng"
+      ],
       "belligerents": [
         "song",
         "jin-chao"
@@ -408,6 +426,9 @@
         "chong-shidao"
       ],
       "result": "金军两路攻入，开封陷落，徽钦二帝北迁，北宋灭亡。",
+      "consequences": [
+        "nansong-jianli"
+      ],
       "aliases": [
         "靖康之难",
         "靖康之祸",
@@ -454,6 +475,9 @@
       "yearNote": "宋绍兴十一年立盟书，续资系于十一月：淮水中流、割唐邓、银绢各二十五万。金皇统二年二月曹勋许同样岁币和画淮，三月册宋帝，四月以臣宋告中外。不把整约收成无说明的1142。",
       "endYear": 1142,
       "endYearAccuracy": "exact",
+      "placeIds": [
+        "hangzhou"
+      ],
       "polity": [
         "song",
         "jin-chao"
@@ -500,8 +524,14 @@
   ],
   "collections": [
     "kai-guo-huang-di",
+    "nansong-zhongxing-sijiang",
+    "qingli-xinzheng",
     "rujia-chuancheng",
+    "san-su",
     "song-mo-san-jie",
+    "song-si-jia",
+    "songci-mingjia",
+    "songming-lixue",
     "tang-song-ba-da-jia"
   ],
   "collectionRecords": [
@@ -702,10 +732,89 @@
     },
     {
       "contractVersion": 1,
+      "id": "nansong-zhongxing-sijiang",
+      "name": "南宋中兴四将",
+      "category": "military",
+      "summary": "韩世忠扼守长江，张俊迎敌明州，岳飞进军郾城，刘光世领兵淮西。四人并列于一幅画上，离开军队的时机却不相同。",
+      "tags": [
+        "南宋",
+        "宋金战争",
+        "兵权"
+      ],
+      "featuredOrder": 18,
+      "listType": "traditional",
+      "dynasties": [
+        "song"
+      ],
+      "memberSearchTerms": [
+        "岳飞",
+        "岳鹏举",
+        "岳武穆",
+        "岳少保",
+        "韩世忠",
+        "韩良臣",
+        "韩蕲王",
+        "韩忠武",
+        "张俊",
+        "张俊（清河郡王）",
+        "张伯英",
+        "刘光世",
+        "刘锜",
+        "刘信叔",
+        "武穆公",
+        "吴王"
+      ],
+      "memberCount": 4,
+      "featuredMembers": []
+    },
+    {
+      "contractVersion": 1,
+      "id": "qingli-xinzheng",
+      "name": "庆历新政",
+      "category": "politics",
+      "summary": "官员任满是否就该升迁？大臣的子弟凭什么入仕？范仲淹请从升迁、荫补和贡举改起，不久连举荐人才本身也成了朋党之争。",
+      "tags": [
+        "北宋",
+        "官员考核",
+        "贡举",
+        "朋党"
+      ],
+      "featuredOrder": 20,
+      "listType": "curated",
+      "dynasties": [
+        "song"
+      ],
+      "memberSearchTerms": [
+        "范仲淹",
+        "范希文",
+        "范文正",
+        "富弼",
+        "富彦国",
+        "富郑公",
+        "富文忠",
+        "韩琦",
+        "韩稚圭",
+        "韩魏公",
+        "韩忠献",
+        "欧阳修",
+        "欧阳永叔",
+        "醉翁",
+        "六一居士",
+        "欧阳文忠",
+        "赵祯",
+        "宋仁宗",
+        "赵受益",
+        "仁宗皇帝"
+      ],
+      "memberCount": 4,
+      "featuredMembers": []
+    },
+    {
+      "contractVersion": 1,
       "id": "rujia-chuancheng",
       "name": "儒家传承",
       "category": "thought",
-      "summary": "从孔门授受到宋代儒学，按编辑选取的代表人物观察经典解释与学术脉络；成员顺序不是连续师承谱系。",
+      "summary": "从孔门弟子传习经典，到孟子论学、朱熹注解四书，沿五位人物读儒学的传授与诠释。",
       "tags": [
         "儒学",
         "经典"
@@ -716,6 +825,7 @@
         "alt": "孔门讲学水墨意象插画（AI 生成）",
         "credit": "AI 生成插画（现代插画，非历史图像）"
       },
+      "listType": "curated",
       "dynasties": [
         "spring-autumn",
         "warring-states",
@@ -764,6 +874,9 @@
             "lu"
           ],
           "gender": "male",
+          "activePlaces": [
+            "qufu"
+          ],
           "lane": ""
         },
         {
@@ -824,6 +937,41 @@
           "lane": ""
         }
       ]
+    },
+    {
+      "contractVersion": 1,
+      "id": "san-su",
+      "name": "三苏",
+      "category": "literature",
+      "summary": "父子同赴京师，靠欧阳修荐文结识新读者。兄弟分开后，苏辙写诗怀念同题过的墙壁，苏轼在中秋词里惦记弟弟。",
+      "featuredOrder": 13,
+      "listType": "traditional",
+      "dynasties": [
+        "song"
+      ],
+      "memberSearchTerms": [
+        "苏洵",
+        "苏明允",
+        "老泉",
+        "苏老泉",
+        "苏轼",
+        "苏子瞻",
+        "苏东坡",
+        "东坡居士",
+        "苏文忠",
+        "苏辙",
+        "苏子由",
+        "颍滨遗老",
+        "小苏",
+        "苏文定",
+        "欧阳修",
+        "欧阳永叔",
+        "醉翁",
+        "六一居士",
+        "欧阳文忠"
+      ],
+      "memberCount": 3,
+      "featuredMembers": []
     },
     {
       "contractVersion": 1,
@@ -943,6 +1091,133 @@
           "lane": ""
         }
       ]
+    },
+    {
+      "contractVersion": 1,
+      "id": "song-si-jia",
+      "name": "宋四家",
+      "aliases": [
+        "苏黄米蔡",
+        "北宋书法四家"
+      ],
+      "category": "literature",
+      "summary": "仁宗曾命蔡襄书碑。数百年后，张丑却从「蔡」排在「米」之后追问：宋四家里的蔡，会不会原是另一位书家？",
+      "tags": [
+        "北宋",
+        "书法",
+        "书画鉴藏"
+      ],
+      "featuredOrder": 11,
+      "listType": "traditional",
+      "dynasties": [
+        "song"
+      ],
+      "memberSearchTerms": [
+        "苏轼",
+        "苏子瞻",
+        "苏东坡",
+        "东坡居士",
+        "苏文忠",
+        "黄庭坚",
+        "黄鲁直",
+        "山谷道人",
+        "涪翁",
+        "黄文节",
+        "米芾",
+        "米南宫",
+        "蔡襄",
+        "蔡君谟",
+        "蔡忠惠",
+        "端明先生",
+        "蔡京",
+        "蔡元长",
+        "蔡太师"
+      ],
+      "memberCount": 4,
+      "featuredMembers": []
+    },
+    {
+      "contractVersion": 1,
+      "id": "songci-mingjia",
+      "name": "宋词名家",
+      "category": "literature",
+      "summary": "同是离别，柳永预想明早的江岸，周邦彦回看已经远去的送行人。一路读到南宋，再听辛弃疾梦里的军号与姜夔入扬州时听见的戍角。",
+      "featuredOrder": 14,
+      "listType": "curated",
+      "dynasties": [
+        "song"
+      ],
+      "memberSearchTerms": [
+        "柳永",
+        "柳三变",
+        "柳屯田",
+        "苏轼",
+        "苏子瞻",
+        "苏东坡",
+        "东坡居士",
+        "苏文忠",
+        "周邦彦",
+        "清真居士",
+        "李清照",
+        "易安居士",
+        "辛弃疾",
+        "辛幼安",
+        "稼轩居士",
+        "辛忠敏",
+        "姜夔",
+        "姜尧章",
+        "白石道人"
+      ],
+      "memberCount": 6,
+      "featuredMembers": []
+    },
+    {
+      "contractVersion": 1,
+      "id": "songming-lixue",
+      "name": "宋明理学",
+      "category": "thought",
+      "summary": "学做圣贤，该先向事物求理，还是先从本心下手？从二程问学、朱陆鹅湖相会，读到王守仁在龙场重新思考「格物致知」。",
+      "tags": [
+        "理学",
+        "心学",
+        "格物致知",
+        "鹅湖之会"
+      ],
+      "featuredOrder": 22,
+      "listType": "curated",
+      "dynasties": [
+        "song",
+        "ming"
+      ],
+      "memberSearchTerms": [
+        "周敦颐",
+        "周茂叔",
+        "周敦实",
+        "濂溪先生",
+        "元公",
+        "程颢",
+        "程伯淳",
+        "明道先生",
+        "程纯公",
+        "程颐",
+        "程正叔",
+        "伊川先生",
+        "程正公",
+        "朱熹",
+        "朱元晦",
+        "朱晦庵",
+        "朱文公",
+        "朱子",
+        "陆九渊",
+        "陆子静",
+        "象山先生",
+        "陆象山",
+        "陆文安",
+        "王守仁",
+        "王阳明"
+      ],
+      "memberCount": 6,
+      "featuredMembers": []
     },
     {
       "contractVersion": 1,
@@ -1118,6 +1393,9 @@
             "song"
           ],
           "gender": "male",
+          "activePlaces": [
+            "fengxiang"
+          ],
           "lane": ""
         },
         {

@@ -15,6 +15,9 @@ endYearAccuracy: exact
 endYearNote: 乾祐二年七月甲寅克河中外郭、壬戌李守贞自焚（通鉴卷288），949年叛平。
 place: 河中
 placeNow: 山西永济
+placeIds:
+  - fengxiang
+  - changan
 polity:
   - wudai
 people:

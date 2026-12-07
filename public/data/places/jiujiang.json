@@ -14,7 +14,7 @@
     29.7051
   ],
   "summary": "长江与鄱阳湖交汇水陆锁钥，汉晋柴桑浔阳及历代文人贬谪流寓重镇。",
-  "eventCount": 2,
+  "eventCount": 3,
   "personCount": 7,
   "dynasties": [
     "northern-southern",
@@ -123,6 +123,55 @@
         {
           "work": "中华民国史",
           "part": "二次革命相关章节",
+          "kind": "modern"
+        }
+      ]
+    },
+    {
+      "id": "wuhan-huizhan",
+      "name": "武汉会战",
+      "display": "武汉会战",
+      "kind": "span",
+      "type": "military",
+      "catalogs": [
+        "military",
+        "history"
+      ],
+      "scale": "campaign",
+      "importance": 2,
+      "year": 1938,
+      "yearAccuracy": "exact",
+      "yearNote": "1938年6月起日军分路进攻武汉，10月25日武汉失守，抗战进入相持阶段。",
+      "endYear": 1938,
+      "endYearAccuracy": "exact",
+      "place": "武汉",
+      "placeNow": "今湖北武汉",
+      "placeIds": [
+        "poyanghu",
+        "jiujiang"
+      ],
+      "belligerents": [
+        "minguo",
+        "riben"
+      ],
+      "result": "武汉失守，抗战转入相持",
+      "aliases": [
+        "武汉保卫战"
+      ],
+      "dynasties": [
+        "minguo"
+      ],
+      "desc": "1938年6月，日军沿长江与淮河分路西进，武汉会战开始。中国军队在长江两岸、大别山与鄱阳湖一带逐次抵抗，第五、第九战区部队换防轮战，江南野战与要塞作战交错。10月25日武汉失守，日军亦无力继续西进。此役之后，日军兵力与补给见绌，停止战略进攻，抗战转入相持阶段；中共在敌后的游击战与根据地同时铺开，正面与敌后两条战线并立。陈诚、白崇禧、薛岳未入人物库，本条不设人物引用。",
+      "sources": [
+        {
+          "work": "中华民国史事日志",
+          "part": "1938年10月25日",
+          "note": "日军攻武汉，10月25日武汉失守",
+          "kind": "modern"
+        },
+        {
+          "work": "中国抗日战争史",
+          "part": "武汉会战相关章节",
           "kind": "modern"
         }
       ]
@@ -375,7 +424,7 @@
     {
       "eraId": "minguo",
       "eraName": "民国",
-      "eventCount": 1
+      "eventCount": 2
     }
   ]
 }

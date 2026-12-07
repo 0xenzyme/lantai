@@ -10,6 +10,8 @@ year: 627
 yearAccuracy: exact
 endYear: 649
 endYearAccuracy: exact
+placeIds:
+  - changan
 polity:
   - tang
 people:
@@ -19,6 +21,8 @@ people:
   - du-ru-hui
   - li-jing
 result: 太宗一朝制度重建与吏治规范定型，唐开国基业在此底定
+causes:
+  - xuanwu-zhibian
 aliases:
   - tang-zhenghuan
 sources:

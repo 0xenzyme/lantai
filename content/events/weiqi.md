@@ -12,6 +12,8 @@ yearNote: 宋纪建炎四年七月丁卯金立刘豫为帝，九月戊申僭位�
 endYear: 1138
 endYearAccuracy: disputed
 endYearNote: 绍兴七年十一月丁未废刘豫，这一天在公历 1138-01-02。该月朔在 1137-12-15。绍兴七年常被标成 1137。
+placeIds:
+  - kaifeng
 polity:
   - song
   - jin-chao

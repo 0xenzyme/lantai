@@ -9,6 +9,8 @@ importance: 1
 year: -288
 yearAccuracy: exact
 yearNote: 周赧王二十七年（前288）冬十月秦昭王称西帝、遣魏冉立齐湣王为东帝；苏代劝齐去帝，齐称帝二日而复归，十二月秦亦去帝（《资治通鉴》卷四）。
+placeIds:
+  - linzi
 polity:
   - qin
 people:

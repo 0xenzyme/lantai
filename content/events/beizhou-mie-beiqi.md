@@ -14,6 +14,10 @@ yearAccuracy: exact
 yearNote: 建德四年（575）首攻河阴，五年（576）克晋州、取晋阳，六年（577）正月入邺灭齐；旧专题条目以 577 年为锚。
 endYear: 577
 endYearAccuracy: exact
+placeIds:
+  - luoyang
+  - taiyuan
+  - yecheng
 belligerents:
   - beizhou
   - beiqi

@@ -20,6 +20,8 @@ people:
   - ying-zheng
 result: 王贲引河沟灌大梁，三月城坏，魏王假降，魏亡
 parent: qin-mie-liuguo
+consequences:
+  - qin-yitong
 sources:
   - work: 史记
     part: 卷六·卷006）

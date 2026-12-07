@@ -17,6 +17,8 @@ people:
   - yuchi-jiong
   - yang-jian
 result: 尉迟迥兵败自杀，三方之乱平定，杨坚代周再无阻碍
+consequences:
+  - yang-jian-dai-zhou
 aliases:
   - 三方之乱
   - 相州起兵

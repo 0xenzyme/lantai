@@ -8,10 +8,21 @@ catalogs:
 importance: 3
 year: -206
 yearAccuracy: exact
+placeIds:
+  - hanzhong
+  - xuzhou
+  - luoyang
+  - jiangling
+  - beijing
+  - linzi
 polity:
   - chu-han
   - han
 result: 项羽分封十八诸侯，刘邦受封汉王，秦亡后的楚汉争衡由此展开
+causes:
+  - julu-zhizhan
+  - qin-miewang
+  - hongmen-yan
 sources:
   - work: 史记
     part: 项羽本纪、高祖本纪

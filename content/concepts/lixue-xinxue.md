@@ -24,6 +24,9 @@ proponents:
     role: 主「宇宙内事乃己分内事」，与朱熹会于鹅湖，开宋代心学一脉
   - id: wang-shouren
     role: 谪龙场悟格物致知当求诸心，倡「知行合一」与「致良知」，集心学大成
+opponents:
+  - id: han-tuozhou
+    role: 在南宋以「伪学」之名排斥朱熹门人，此为政治上的禁抑，与朱陆之间的学术论辩不同
 evolution:
   - era: 北宋中后期
     label: 濂洛道学兴起
@@ -38,12 +41,16 @@ evolution:
     note: 王守仁正德元年冬（1506）因救戴铣等被杖谪贵州龙场驿丞，穷荒日绎旧闻，悟圣人之道吾性自足，随后专以致良知教人。
 collections:
   - rujia-chuancheng
+  - songming-lixue
 sources:
   - work: 宋史
     part: 卷四百二十七·道学一、卷四百二十九·道学三·朱熹传、卷四百三十四·儒林四·陆九渊传
     kind: classic
   - work: 明史
     part: 卷一百九十五·王守仁传
+    kind: classic
+  - work: 宋史
+    part: 卷四百七十四·韩侂胄传
     kind: classic
 ---
 

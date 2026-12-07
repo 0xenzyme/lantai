@@ -27,6 +27,8 @@ people:
   - ying-ji
   - zhao-xiaochengwang
 result: 白起全歼赵军四十余万（载），赵括战死，六国再无力单独抗秦
+consequences:
+  - handan-zhizhan
 sources:
   - work: 史记
     part: 卷七十三·卷073）

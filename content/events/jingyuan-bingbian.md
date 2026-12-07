@@ -10,6 +10,8 @@ year: 783
 yearAccuracy: exact
 endYear: 784
 endYearAccuracy: exact
+placeIds:
+  - changan
 polity:
   - tang
 people:

@@ -9,6 +9,10 @@ catalogs:
 importance: 3
 year: -154
 yearAccuracy: exact
+placeIds:
+  - changan
+  - shangqiu
+  - linzi
 polity:
   - han
 people:
@@ -20,6 +24,8 @@ people:
   - dou-ying
   - ding-kuan
 result: 吴楚等七国兵败，中央进一步削弱同姓诸侯王的政治与军事权力
+consequences:
+  - tuien-ling
 aliases:
   - 吴楚七国之乱
 sources:

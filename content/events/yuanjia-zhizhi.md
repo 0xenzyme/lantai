@@ -11,6 +11,8 @@ yearAccuracy: exact
 yearNote: 取元嘉年号始终（424–453），以太子劭之乱终结。
 endYear: 453
 endYearAccuracy: exact
+placeIds:
+  - nanjing
 polity:
   - nan
 people:

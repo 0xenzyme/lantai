@@ -13,6 +13,8 @@ yearAccuracy: exact
 yearNote: 228年（蜀建兴六年春、魏太和二年）无异说：三国志卷35「與郃戰于街亭」、通鉴卷71同系228年。与同年魏吴石亭之战为两线。
 place: 街亭
 placeNow: 今甘肃秦安县东北（一说张家川回族自治县境）
+placeIds:
+  - hanzhong
 belligerents:
   - shu
   - wei

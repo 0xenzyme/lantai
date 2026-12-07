@@ -14,6 +14,10 @@ endYear: 1610
 endYearAccuracy: exact
 place: 澳门
 placeNow: 今澳门
+placeIds:
+  - nanchang
+  - nanjing
+  - beijing
 polity:
   - ming
 people:

@@ -5,7 +5,7 @@ display: 辽世宗
 profile: full
 gender: male
 polity:
-  - liao-jin
+  - liao
 categories:
   - monarch
   - outsider

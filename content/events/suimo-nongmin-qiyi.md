@@ -21,6 +21,10 @@ people:
   - dou-jian-de
   - li-mi
 result: 长白山首义后群雄并起，隋的州县统治自下而上瓦解
+causes:
+  - dayunhe-kaozhuo
+consequences:
+  - jinyang-qibing
 aliases:
   - 隋末民变
   - 王薄首义

@@ -10,6 +10,8 @@ importance: 1
 year: 547
 yearAccuracy: approx
 yearNote: 武定五年（547）杨衜之重过洛阳，追记伽蓝盛衰，确切成书年无考。
+placeIds:
+  - luoyang
 polity:
   - bei
 result: 最早系统记录佛寺兴废之作，北朝城市史要籍

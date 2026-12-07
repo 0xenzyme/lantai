@@ -13,6 +13,9 @@ birth: 711
 birthAccuracy: exact
 death: 762
 deathAccuracy: exact
+activePlaces:
+  - lingwu
+  - fengxiang
 title: 唐肃宗，灵武即位，两京收复而不及见
 tags:
   - 唐

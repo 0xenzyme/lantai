@@ -9,6 +9,8 @@ importance: 2
 year: -479
 yearAccuracy: exact
 yearNote: 左传弟子续经哀公十六年（前479）「夏，四月，己丑，孔丘卒」；史记孔子世家「孔子年七十三，以魯哀公十六年四月己丑卒」。杜预注已指出四月十八日为乙丑、己丑实五月十二日，「日月必有误」——年份无争议，仅日干支传抄有差。
+placeIds:
+  - qufu
 polity:
   - lu
 people:

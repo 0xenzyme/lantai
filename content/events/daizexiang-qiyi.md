@@ -17,6 +17,8 @@ people:
   - chen-sheng
   - wu-guang
 result: 秦末民变开端，六国故地并起亡秦
+consequences:
+  - qin-miewang
 aliases:
   - qin-daze
 sources:

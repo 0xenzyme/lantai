@@ -12,6 +12,8 @@ yearNote: 《史记·孙子吴起列传》载吴起相楚行「明法審令，�
 endYear: -381
 endYearAccuracy: approx
 endYearNote: 终年据：《史记·孙子吴起列传》载吴起相楚行「明法審令，捐不急之官，廢公族疏遠者」但未系年；《通鉴》系吴起奔楚相楚于安王年间（约前
+placeIds:
+  - jiangling
 polity:
   - chu
 people:

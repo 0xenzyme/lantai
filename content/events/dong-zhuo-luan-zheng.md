@@ -10,6 +10,9 @@ year: 189
 yearAccuracy: exact
 endYear: 192
 endYearAccuracy: exact
+placeIds:
+  - luoyang
+  - changan
 polity:
   - han
 people:
@@ -20,6 +23,8 @@ people:
   - wang-yun
   - lv-bu
 result: 董卓废立并迁都长安，洛阳焚毁，汉末军阀政治公开化
+consequences:
+  - caocao-feng-tianzi
 aliases:
   - dh-dongzhuo
 sources:

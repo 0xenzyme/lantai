@@ -5,7 +5,7 @@ display: 完颜守绪
 profile: full
 gender: male
 polity:
-  - liao-jin
+  - jin-chao
 birth: 1198
 birthAccuracy: exact
 death: 1234

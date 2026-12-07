@@ -104,7 +104,10 @@ test('儒家 Collection 跨专题含朱熹，成员反查和显式关系正确',
     collection.resolvedRelations.some((relation) => relation.target === 'zhu-xi'),
     false,
   );
-  assert.deepEqual(read<PersonDetail>('public/data/people/zhu-xi.json').collections, ['rujia-chuancheng']);
+  const zhuXiCollections = read<PersonDetail>('public/data/people/zhu-xi.json').collections;
+  for (const id of ['rujia-chuancheng', 'songming-lixue']) {
+    assert.ok(zhuXiCollections.includes(id), id);
+  }
   const personTopics = new Map(
     collection.members.map((member) => [
       member.id,

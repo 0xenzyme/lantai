@@ -22,6 +22,8 @@ people:
   - xie-daoqing
 result: 宋廷降元，朝廷中心结束
 parent: mengsong-zhanzheng
+causes:
+  - dingjiazhou-zhizhan
 aliases:
   - 皋亭降表
   - 宋主降元

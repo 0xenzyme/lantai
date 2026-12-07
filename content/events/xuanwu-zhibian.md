@@ -20,6 +20,8 @@ people:
   - li-yuan
   - yu-chi-gong
 result: 李建成、李元吉被杀，李世民成为皇太子并继位为太宗
+consequences:
+  - zhenguan-zhizhi
 aliases:
   - tang-xuanwu
 sources:

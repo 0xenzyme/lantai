@@ -13,6 +13,9 @@ yearAccuracy: exact
 yearNote: 咸丰七年冬英人合法、美、俄攻城，十年战于八里桥。
 endYear: 1860
 endYearAccuracy: exact
+placeIds:
+  - guangzhou
+  - beijing
 belligerents:
   - qing
   - yingjili
@@ -27,6 +30,9 @@ people:
   - yi-xin
   - seng-ge-lin-qin
 result: 广州城陷，八里桥不利
+consequences:
+  - tianjin-heyue
+  - zongliyamen-sheli
 aliases:
   - 第二次鸦片战争
 sources:

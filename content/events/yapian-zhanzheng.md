@@ -13,6 +13,11 @@ yearAccuracy: exact
 yearNote: 道光二十年英人陷定海，二十二年白门条约。
 endYear: 1842
 endYearAccuracy: exact
+placeIds:
+  - guangzhou
+  - shanghai
+  - zhenjiang
+  - nanjing
 belligerents:
   - qing
   - yingjili
@@ -24,6 +29,8 @@ people:
   - dao-guang
   - guan-tianpei
 result: 英人陷定海，白门条约成
+consequences:
+  - baimen-heyue
 sources:
   - work: 清史稿
     part: 卷十八

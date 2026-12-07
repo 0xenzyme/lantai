@@ -13,6 +13,11 @@ yearAccuracy: exact
 yearNote: 天命三年二月下抚顺起，到康熙元年永历帝死止。
 endYear: 1662
 endYearAccuracy: exact
+placeIds:
+  - shanhaiguan
+  - beijing
+  - nanjing
+  - yangzhou
 belligerents:
   - ming
   - qing

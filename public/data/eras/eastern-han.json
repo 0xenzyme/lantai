@@ -195,6 +195,9 @@
       "importance": 3,
       "year": 25,
       "yearAccuracy": "exact",
+      "placeIds": [
+        "luoyang"
+      ],
       "polity": [
         "han"
       ],
@@ -282,6 +285,9 @@
       "importance": 3,
       "year": 105,
       "yearAccuracy": "exact",
+      "placeIds": [
+        "luoyang"
+      ],
       "polity": [
         "han"
       ],
@@ -322,6 +328,9 @@
       "yearNote": "两次党禁及其后续禁锢，起止按166—184年概括",
       "endYear": 184,
       "endYearAccuracy": "exact",
+      "placeIds": [
+        "luoyang"
+      ],
       "polity": [
         "han"
       ],
@@ -363,6 +372,10 @@
       "endYear": 185,
       "endYearAccuracy": "approx",
       "endYearNote": "主力在184—185年被镇压，余部活动延续更久",
+      "placeIds": [
+        "julu",
+        "luoyang"
+      ],
       "polity": [
         "han"
       ],
@@ -390,9 +403,128 @@
     }
   ],
   "collections": [
-    "san-cao"
+    "caowei-wuzi-liangjiang",
+    "chibi-zhizhan",
+    "jianan-qizi",
+    "san-cao",
+    "shuhan-wuhujiang"
   ],
   "collectionRecords": [
+    {
+      "contractVersion": 1,
+      "id": "caowei-wuzi-liangjiang",
+      "name": "曹魏五子良将",
+      "category": "military",
+      "summary": "官渡战场上，乐进为曹操力战，张郃却是从袁绍军中来降。到了樊城，于禁与徐晃同为援军，结局又截然不同。",
+      "tags": [
+        "汉末",
+        "曹魏",
+        "合肥",
+        "樊城"
+      ],
+      "featuredOrder": 17,
+      "listType": "traditional",
+      "dynasties": [
+        "eastern-han",
+        "three-kingdoms"
+      ],
+      "memberSearchTerms": [
+        "张辽",
+        "张文远",
+        "乐进",
+        "乐文谦",
+        "于禁",
+        "于文则",
+        "张郃",
+        "张儁乂",
+        "徐晃",
+        "徐公明",
+        "曹操",
+        "魏武帝曹操",
+        "曹孟德",
+        "魏武帝"
+      ],
+      "memberCount": 5,
+      "featuredMembers": []
+    },
+    {
+      "contractVersion": 1,
+      "id": "chibi-zhizhan",
+      "name": "赤壁之战",
+      "category": "military",
+      "summary": "鲁肃在长坂劝刘备与孙权并力，诸葛亮到柴桑求援。孙权决定出兵之后，才有周瑜与刘备在江上的合击。",
+      "tags": [
+        "汉末",
+        "孙刘联盟",
+        "荆州"
+      ],
+      "featuredOrder": 15,
+      "listType": "curated",
+      "dynasties": [
+        "eastern-han"
+      ],
+      "memberSearchTerms": [
+        "曹操",
+        "魏武帝曹操",
+        "曹孟德",
+        "魏武帝",
+        "孙权",
+        "吴大帝孙权",
+        "孙仲谋",
+        "吴大帝",
+        "刘备",
+        "汉昭烈帝刘备",
+        "刘玄德",
+        "汉昭烈帝",
+        "周瑜",
+        "周公瑾",
+        "周郎",
+        "鲁肃",
+        "鲁子敬",
+        "诸葛亮",
+        "诸葛孔明",
+        "武侯"
+      ],
+      "memberCount": 6,
+      "featuredMembers": []
+    },
+    {
+      "contractVersion": 1,
+      "id": "jianan-qizi",
+      "name": "建安七子",
+      "category": "literature",
+      "summary": "陈琳的檄文要人表态，阮瑀的书信要人回心，应玚的宴集诗要答主人。曹丕把七人并提，却按他们各自拿手的文体来读。",
+      "featuredOrder": 12,
+      "listType": "traditional",
+      "dynasties": [
+        "eastern-han"
+      ],
+      "memberSearchTerms": [
+        "孔融",
+        "孔文举",
+        "孔北海",
+        "陈琳",
+        "陈孔璋",
+        "王粲",
+        "王仲宣",
+        "徐干",
+        "徐伟长",
+        "徐幹",
+        "阮瑀",
+        "阮元瑜",
+        "应玚",
+        "应德琏",
+        "應瑒",
+        "刘桢",
+        "刘公干",
+        "曹丕",
+        "魏文帝曹丕",
+        "曹子桓",
+        "魏文帝"
+      ],
+      "memberCount": 7,
+      "featuredMembers": []
+    },
     {
       "contractVersion": 1,
       "id": "san-cao",
@@ -516,6 +648,49 @@
           "lane": ""
         }
       ]
+    },
+    {
+      "contractVersion": 1,
+      "id": "shuhan-wuhujiang",
+      "name": "蜀汉五虎将",
+      "aliases": [
+        "五虎将",
+        "五虎大将"
+      ],
+      "category": "military",
+      "summary": "刘备进位汉中王时，关羽受拜前将军。若翻到同卷的赵云传，却要回到成都平定之时，才读到他受任翊军将军的一笔。",
+      "tags": [
+        "蜀汉",
+        "三国演义",
+        "武将"
+      ],
+      "featuredOrder": 9,
+      "listType": "traditional",
+      "dynasties": [
+        "eastern-han",
+        "three-kingdoms"
+      ],
+      "memberSearchTerms": [
+        "关羽",
+        "关云长",
+        "关公",
+        "张飞",
+        "张益德",
+        "赵云",
+        "赵子龙",
+        "赵顺平",
+        "马超",
+        "马孟起",
+        "锦马超",
+        "黄忠",
+        "黄汉升",
+        "刘备",
+        "汉昭烈帝刘备",
+        "刘玄德",
+        "汉昭烈帝"
+      ],
+      "memberCount": 5,
+      "featuredMembers": []
     }
   ],
   "sources": [

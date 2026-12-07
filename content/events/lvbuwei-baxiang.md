@@ -11,6 +11,8 @@ yearAccuracy: exact
 yearNote: 秦王政十年（前237）「相國呂不韋坐嫪毐免」，十二年（前235）「文信侯不韋死」（《史记·秦始皇本纪》；就国河南、诸侯宾客盈门被责、赐书自杀见《吕不韦列传》）。
 endYear: -235
 endYearAccuracy: exact
+placeIds:
+  - xianyang
 polity:
   - qin
 people:

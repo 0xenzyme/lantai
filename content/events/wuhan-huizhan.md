@@ -15,6 +15,9 @@ endYear: 1938
 endYearAccuracy: exact
 place: 武汉
 placeNow: 今湖北武汉
+placeIds:
+  - poyanghu
+  - jiujiang
 belligerents:
   - minguo
   - riben

@@ -9,6 +9,8 @@ importance: 3
 year: 618
 yearAccuracy: exact
 yearNote: 大业十四年（618）三月，宇文化及等率骁果于江都宫弑炀帝；隋亡以此变为断限，同年五月李渊受禅建唐。
+placeIds:
+  - yangzhou
 polity:
   - sui
 people:
@@ -16,6 +18,8 @@ people:
   - yu-wen-huaji
   - yang-hao
 result: 炀帝被弑、秦王浩被立为傀儡，隋朝实际终结
+consequences:
+  - tang-jian-guo
 aliases:
   - 江都宫变
   - 炀帝被弑

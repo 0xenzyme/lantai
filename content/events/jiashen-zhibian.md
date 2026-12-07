@@ -22,6 +22,10 @@ commanders:
     side: ming
 result: 崇祯死于万岁山，北京的明朝朝廷结束
 parent: mingmo-minbian
+causes:
+  - mingmo-minbian
+consequences:
+  - shanhaiguan-zhizhan
 aliases:
   - 甲申
   - 崇祯殉国

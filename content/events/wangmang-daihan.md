@@ -8,6 +8,8 @@ catalogs:
 importance: 3
 year: 9
 yearAccuracy: exact
+placeIds:
+  - changan
 polity:
   - han
   - xin

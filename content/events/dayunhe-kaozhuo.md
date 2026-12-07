@@ -10,11 +10,18 @@ importance: 3
 year: 605
 yearAccuracy: exact
 yearNote: 大业元年（605）营东都并开通济渠，四年（608）开永济渠，六年（610）开江南河。轴年取首役通济渠之年，全工跨度不另立实体。
+placeIds:
+  - luoyang
+  - beijing
+  - yangzhou
+  - hangzhou
 polity:
   - sui
 people:
   - yang-guang
 result: 通济渠、永济渠、江南河相继成，以洛阳为中心贯通南北水运
+consequences:
+  - suimo-nongmin-qiyi
 aliases:
   - 隋唐大运河
   - 通济渠

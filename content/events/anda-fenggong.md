@@ -9,6 +9,8 @@ importance: 2
 year: 1571
 yearAccuracy: exact
 yearNote: 隆庆五年三月己丑。把汉那吉降在前一年冬，不单独立条。
+placeIds:
+  - beijing
 polity:
   - ming
   - mongol

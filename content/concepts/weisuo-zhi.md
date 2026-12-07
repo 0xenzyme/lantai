@@ -21,6 +21,8 @@ evolution:
     note: 全国要害连郡设卫（大率五千六百人）、一郡设所，军户世袭屯耕；洪武十四年诏天下以一百一十户为里编造黄册，定赋役之法。
 events:
   - weisuo-huangce
+collections:
+  - kai-guo-huang-di
 sources:
   - work: 明史
     part: 卷九十·兵志二·卫所

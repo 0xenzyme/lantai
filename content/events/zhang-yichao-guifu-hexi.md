@@ -15,6 +15,11 @@ endYear: 851
 endYearAccuracy: exact
 place: 沙州
 placeNow: 今甘肃敦煌
+placeIds:
+  - dunhuang
+  - zhangye
+  - jiuquan
+  - hexi
 belligerents:
   - tang
   - tubo

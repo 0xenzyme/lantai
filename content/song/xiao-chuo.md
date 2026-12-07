@@ -5,7 +5,7 @@ display: 萧绰
 profile: full
 gender: female
 polity:
-  - liao-jin
+  - liao
 categories:
   - outsider
   - consort

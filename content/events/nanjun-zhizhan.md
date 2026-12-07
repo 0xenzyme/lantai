@@ -33,6 +33,8 @@ people:
   - lv-meng
   - zhang-fei
 result: 周瑜程普围江陵岁余，曹仁伤亡甚众委城北撤，孙吴得南郡，瑜领南郡太守；刘备领荆州牧屯公安
+causes:
+  - chibi-zhizhan
 aliases:
   - 周瑜攻江陵
 sources:

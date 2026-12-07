@@ -32,6 +32,8 @@ people:
   - pang-de
   - xu-huang
 result: 关羽围樊，汉水泛溢没于禁七军，降于禁斩庞德，威震华夏，曹操议徙许都；徐晃破围救樊，羽退军后荆州已失
+consequences:
+  - lvmeng-xi-jingzhou
 aliases:
   - 关羽围樊
   - 水淹七军

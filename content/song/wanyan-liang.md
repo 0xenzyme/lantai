@@ -5,7 +5,7 @@ display: 完颜亮
 profile: full
 gender: male
 polity:
-  - liao-jin
+  - jin-chao
 categories:
   - outsider
   - monarch

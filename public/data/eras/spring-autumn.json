@@ -37,6 +37,9 @@
         "qi"
       ],
       "gender": "male",
+      "activePlaces": [
+        "linzi"
+      ],
       "lane": ""
     },
     {
@@ -60,6 +63,9 @@
         "qi"
       ],
       "gender": "male",
+      "activePlaces": [
+        "linzi"
+      ],
       "lane": ""
     },
     {
@@ -135,6 +141,9 @@
         "lu"
       ],
       "gender": "male",
+      "activePlaces": [
+        "qufu"
+      ],
       "lane": ""
     }
   ],
@@ -152,6 +161,10 @@
       "year": -770,
       "yearAccuracy": "exact",
       "yearNote": "主锚前770：史记周本纪「平王立，東遷于雒邑，辟戎寇」承幽王之亡（前771犬戎杀幽王于骊山）；维基百科亦系前770（其1月11日日期系天文换算，不取精度）。平王东迁与秦襄公始列诸侯同叙（史记秦本纪），二王并立（携惠王）至前750晋文侯杀之而终。",
+      "placeIds": [
+        "changan",
+        "luoyang"
+      ],
       "polity": [
         "zhou",
         "qin"
@@ -201,6 +214,9 @@
       "year": -685,
       "yearAccuracy": "exact",
       "yearNote": "春秋经庄公九年「齊小白入於齊」（前685）；史记齐世家：无知弑襄公（前686）后小白自莒先入，高傒立之为桓公，鲁纳公子纠失败（乾时之战、杀子纠），鲍叔牙荐管仲为相。经传与史记一致。",
+      "placeIds": [
+        "linzi"
+      ],
       "polity": [
         "qi"
       ],
@@ -303,6 +319,9 @@
       "year": -606,
       "yearAccuracy": "exact",
       "yearNote": "左传宣公三年（前606）楚子伐陆浑之戎遂至于雒观兵于周疆，问鼎之大小轻重；史记楚世家系庄王八年（前606），史记周本纪系定王元年，三处一致。",
+      "placeIds": [
+        "luoyang"
+      ],
       "polity": [
         "chu",
         "zhou"
@@ -393,15 +412,59 @@
     }
   ],
   "collections": [
+    "chunqiu-wuba",
     "rujia-chuancheng"
   ],
   "collectionRecords": [
     {
       "contractVersion": 1,
+      "id": "chunqiu-wuba",
+      "name": "春秋五霸",
+      "aliases": [
+        "春秋五伯"
+      ],
+      "category": "politics",
+      "summary": "齐桓、晋文、楚庄见于两份名单。余下两席，《史记索隐》列秦穆、宋襄，《荀子·王霸》却举吴王阖闾、越王勾践。",
+      "tags": [
+        "春秋",
+        "诸侯",
+        "会盟"
+      ],
+      "featuredOrder": 10,
+      "listType": "traditional",
+      "dynasties": [
+        "spring-autumn"
+      ],
+      "memberSearchTerms": [
+        "姜小白",
+        "齐桓公",
+        "姬重耳",
+        "晋文公",
+        "芈侣",
+        "楚庄王",
+        "熊旅",
+        "嬴任好",
+        "秦穆公",
+        "秦繆公",
+        "子兹甫",
+        "宋襄公",
+        "子兹父",
+        "姬光",
+        "吴王阖闾",
+        "阖庐",
+        "姒勾践",
+        "越王勾践",
+        "句践"
+      ],
+      "memberCount": 5,
+      "featuredMembers": []
+    },
+    {
+      "contractVersion": 1,
       "id": "rujia-chuancheng",
       "name": "儒家传承",
       "category": "thought",
-      "summary": "从孔门授受到宋代儒学，按编辑选取的代表人物观察经典解释与学术脉络；成员顺序不是连续师承谱系。",
+      "summary": "从孔门弟子传习经典，到孟子论学、朱熹注解四书，沿五位人物读儒学的传授与诠释。",
       "tags": [
         "儒学",
         "经典"
@@ -412,6 +475,7 @@
         "alt": "孔门讲学水墨意象插画（AI 生成）",
         "credit": "AI 生成插画（现代插画，非历史图像）"
       },
+      "listType": "curated",
       "dynasties": [
         "spring-autumn",
         "warring-states",
@@ -460,6 +524,9 @@
             "lu"
           ],
           "gender": "male",
+          "activePlaces": [
+            "qufu"
+          ],
           "lane": ""
         },
         {

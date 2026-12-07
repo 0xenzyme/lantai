@@ -15,6 +15,8 @@ yearNote: 迁汴在太祖九年甲戌五月，城陷在十年乙亥五月。
 endYear: 1215
 endYearAccuracy: exact
 place: 中都
+placeIds:
+  - beijing
 belligerents:
   - mongol
   - jin-chao
@@ -23,6 +25,8 @@ commanders:
     side: mongol
 result: 中都陷落，金廷已迁汴
 parent: mengjin-zhanzheng
+causes:
+  - jin-xuanzong-nanqian
 aliases:
   - 中都陷落
 sources:

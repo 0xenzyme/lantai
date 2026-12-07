@@ -18,18 +18,21 @@
     32.0603
   ],
   "summary": "六朝古都与明初、民国首都，依长江天险为东南政局枢轴。",
-  "eventCount": 17,
-  "personCount": 84,
+  "eventCount": 55,
+  "personCount": 130,
   "dynasties": [
     "three-kingdoms",
+    "western-jin",
     "eastern-jin",
     "shiliuguo",
     "northern-southern",
+    "sui",
     "wudai",
     "liao",
     "song",
     "xixia",
     "jin-chao",
+    "yuan",
     "ming",
     "qing",
     "minguo"
@@ -59,6 +62,92 @@
   ],
   "eventRecords": [
     {
+      "id": "jin-mie-wu-zhizhan",
+      "name": "晋灭吴之战",
+      "display": "晋灭吴之战",
+      "kind": "span",
+      "type": "military",
+      "catalogs": [
+        "military",
+        "history"
+      ],
+      "scale": "war",
+      "importance": 3,
+      "year": 279,
+      "yearAccuracy": "exact",
+      "yearNote": "《晋书·武帝纪》：咸宁五年十一月大举伐吴，遣六路大军二十余万；十一月约当公历 279 年 12 月前后（通史口径作 279 年 11 月出令）。",
+      "endYear": 280,
+      "endYearAccuracy": "exact",
+      "endYearNote": "太康元年三月壬寅（280 年 5 月 1 日）王濬舟师入建邺石头，孙皓面缚舆榇出降，吴亡，改元太康大赦。",
+      "placeIds": [
+        "jiangling",
+        "wuchang",
+        "nanjing"
+      ],
+      "belligerents": [
+        "jin",
+        "wu"
+      ],
+      "commanders": [
+        {
+          "id": "wang-jun",
+          "side": "jin"
+        },
+        {
+          "id": "du-yu",
+          "side": "jin"
+        },
+        {
+          "id": "jia-chong",
+          "side": "jin"
+        }
+      ],
+      "people": [
+        "wang-jun",
+        "du-yu",
+        "jia-chong",
+        "yang-hu",
+        "zhang-hua",
+        "wang-rong"
+      ],
+      "result": "六路并进，王濬水军先入石头受降，孙皓出降，吴亡；三国鼎立终结，汉末以来近百年的分裂重归统一",
+      "consequences": [
+        "taikang-zhizhi"
+      ],
+      "aliases": [
+        "西晋灭吴",
+        "六路伐吴",
+        "太康平吴"
+      ],
+      "tags": [
+        "war",
+        "unification",
+        "naval"
+      ],
+      "dynasties": [
+        "three-kingdoms",
+        "western-jin"
+      ],
+      "desc": "咸宁五年十一月（279），晋武帝发六路大军二十余万伐吴，太尉贾充总统诸军。太康元年（280）杜预克江陵、平定上流，王濬率巴蜀楼船破铁锁顺流而下，取夏口武昌直逼建邺；三月壬寅王濬舟师入石头，孙皓面缚舆榇出降，吴亡。自汉末董卓之乱以来的分裂至此重归统一。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷三十四·列传第四",
+          "kind": "classic"
+        },
+        {
+          "work": "晋书",
+          "part": "卷三·帝纪第三",
+          "kind": "classic"
+        },
+        {
+          "work": "晋书",
+          "part": "卷四十二·列传第十二",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
       "id": "simarui-dengji",
       "name": "司马睿即位建东晋",
       "display": "司马睿即位建东晋",
@@ -87,6 +176,9 @@
         "wang-dao"
       ],
       "result": "西晋亡后晋室在江左重建，东晋立（317/318–420），司马睿为元帝，王导辅政",
+      "causes": [
+        "xijin-miwang"
+      ],
       "aliases": [
         "东晋建立",
         "司马睿即晋王位",
@@ -143,6 +235,9 @@
         "wang-dao"
       ],
       "result": "中原士族与流民大规模迁居江左，东晋以侨姓士族为立国骨干，经济文化重心开始南移",
+      "causes": [
+        "yongjia-zhiluan"
+      ],
       "aliases": [
         "永嘉南渡",
         "中州士女避乱江左",
@@ -293,6 +388,74 @@
         {
           "work": "晋书",
           "part": "卷一百",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "huanwen-mie-chenghan",
+      "name": "桓温灭成汉之战",
+      "display": "桓温灭成汉之战",
+      "kind": "span",
+      "type": "military",
+      "catalogs": [
+        "military",
+        "history"
+      ],
+      "scale": "war",
+      "importance": 2,
+      "year": 346,
+      "yearAccuracy": "exact",
+      "yearNote": "永和二年（346）十一月辛未安西将军桓温帅周抚、袁乔等伐蜀，拜表辄行（《晋书·穆帝纪》《桓温传》），时康献太后临朝。中国纪年口径，十一月已入公历346年末。",
+      "endYear": 347,
+      "endYearAccuracy": "exact",
+      "endYearNote": "永和三年（347）春三月乙卯桓温攻成都克之，丁亥李势降，益州平（《晋书·穆帝纪》）；《华阳国志·卷九》系于李势嘉宁三年春二月桓温伐蜀军至青衣。",
+      "placeIds": [
+        "chengdu",
+        "nanjing"
+      ],
+      "belligerents": [
+        "jin",
+        "shiliuguo"
+      ],
+      "commanders": [
+        {
+          "id": "huan-wen",
+          "side": "jin"
+        }
+      ],
+      "people": [
+        "huan-wen"
+      ],
+      "result": "成汉灭亡，益州入晋，东晋疆域唯一一次向外大扩张；桓温以功进征西大将军、开府",
+      "aliases": [
+        "桓温伐蜀",
+        "桓温平蜀"
+      ],
+      "tags": [
+        "war",
+        "灭国",
+        "伐蜀"
+      ],
+      "dynasties": [
+        "eastern-jin",
+        "shiliuguo"
+      ],
+      "desc": "永和二年（346）十一月桓温拜表伐蜀，率孤军深入，次年三月笮桥决战破成汉主李势，进据成都；李势面缚舆榇出降送建康，成汉亡。东晋自此收回复叛的益州，桓温亦以此功为日后专政之资。",
+      "sources": [
+        {
+          "work": "华阳国志",
+          "part": "卷九",
+          "kind": "classic"
+        },
+        {
+          "work": "晋书",
+          "part": "卷九十八",
+          "kind": "classic"
+        },
+        {
+          "work": "晋书",
+          "part": "卷八",
           "kind": "classic"
         }
       ]
@@ -471,6 +634,384 @@
       ]
     },
     {
+      "id": "liuyu-mie-nanyan",
+      "name": "刘裕灭南燕之战",
+      "display": "刘裕灭南燕之战",
+      "kind": "span",
+      "type": "military",
+      "catalogs": [
+        "military",
+        "history"
+      ],
+      "scale": "war",
+      "importance": 2,
+      "year": 409,
+      "yearAccuracy": "exact",
+      "yearNote": "东晋义熙五年（409）三月车骑将军刘裕帅师伐慕容超（《晋书·安帝纪》）；《十六国春秋·南燕录》系太上五年二月刘裕率众来伐。对手为南燕（慕容德所建，属十六国），belligerents 用 shiliuguo，desc 注明。中国纪年口径。",
+      "endYear": 410,
+      "endYearAccuracy": "exact",
+      "endYearNote": "义熙六年（410）克广固：《晋书·安帝纪》系春正月丁亥'刘裕攻慕容超，克之，齐地悉平'；《十六国春秋·南燕录》系二月悦寿开门纳晋师、超被执送建康斩之。月分小异，年份410无异。",
+      "placeIds": [
+        "nanjing"
+      ],
+      "belligerents": [
+        "jin",
+        "shiliuguo"
+      ],
+      "commanders": [
+        {
+          "id": "liu-yu",
+          "side": "jin"
+        },
+        {
+          "id": "murong-chao",
+          "side": "shiliuguo"
+        }
+      ],
+      "people": [
+        "liu-yu",
+        "murong-chao"
+      ],
+      "result": "南燕灭亡，青齐入晋",
+      "aliases": [
+        "刘裕伐南燕",
+        "灭南燕之战"
+      ],
+      "tags": [
+        "war",
+        "北伐",
+        "灭国"
+      ],
+      "dynasties": [
+        "eastern-jin",
+        "shiliuguo"
+      ],
+      "desc": "义熙五年（409）三月刘裕自建康北伐南燕，越大岘天险，六月大破慕容超于临朐，进围都城广固；次年克广固，执慕容超送建康斩之，南燕亡，青齐入晋。此役为刘裕取代桓氏后的第一次灭国北伐。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷十",
+          "kind": "classic"
+        },
+        {
+          "work": "十六国春秋",
+          "part": "卷十三",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "liuyu-mie-houqin",
+      "name": "刘裕灭后秦之战",
+      "display": "刘裕灭后秦之战",
+      "kind": "span",
+      "type": "military",
+      "catalogs": [
+        "military",
+        "history"
+      ],
+      "scale": "war",
+      "importance": 2,
+      "year": 416,
+      "yearAccuracy": "exact",
+      "yearNote": "东晋义熙十二年（416）秋八月刘裕出师伐后秦（《晋书·安帝纪》）；《十六国春秋·后秦录》记晋相刘裕总大军伐泓次彭城。中国纪年口径。",
+      "endYear": 417,
+      "endYearAccuracy": "exact",
+      "endYearNote": "义熙十三年（417）秋七月刘裕克长安、执姚泓（《晋书·安帝纪》）；《十六国春秋·后秦录》九月记送泓于建康市戮之。克长安月分纪录七月与《后秦录》/通鉴系统八月小异，年份417无异。",
+      "placeIds": [
+        "nanjing",
+        "xuzhou",
+        "luoyang",
+        "tongguan",
+        "changan"
+      ],
+      "belligerents": [
+        "jin",
+        "shiliuguo"
+      ],
+      "commanders": [
+        {
+          "id": "liu-yu",
+          "side": "jin"
+        },
+        {
+          "id": "yao-hong",
+          "side": "shiliuguo"
+        }
+      ],
+      "people": [
+        "liu-yu",
+        "yao-xing",
+        "yao-hong"
+      ],
+      "result": "后秦灭亡，姚泓被执送建康；次年关中旋失于赫连勃勃，刘裕威望大增，为其代晋张本",
+      "aliases": [
+        "刘裕伐后秦",
+        "义熙北伐（后秦之役）"
+      ],
+      "tags": [
+        "war",
+        "北伐",
+        "灭国"
+      ],
+      "dynasties": [
+        "eastern-jin",
+        "shiliuguo"
+      ],
+      "desc": "义熙十二年（416）八月刘裕自建康誓师伐后秦，先取洛阳；王镇恶、檀道济入自淮肥，次年三月破姚绍于潼关，七月克长安，执后秦主姚泓送建康斩之。后秦灭亡，但刘裕南归后关中即失于赫连勃勃；此役为刘裕代晋铺平道路。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷十",
+          "kind": "classic"
+        },
+        {
+          "work": "十六国春秋",
+          "part": "卷五",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "liu-yu-dai-jin",
+      "name": "刘裕代晋",
+      "display": "刘裕代晋",
+      "kind": "point",
+      "type": "political",
+      "catalogs": [
+        "history"
+      ],
+      "importance": 3,
+      "year": 420,
+      "yearAccuracy": "exact",
+      "placeIds": [
+        "nanjing"
+      ],
+      "polity": [
+        "nan"
+      ],
+      "people": [
+        "liu-yu",
+        "sima-dewen"
+      ],
+      "result": "刘裕受禅称帝，国号宋，南朝开始",
+      "aliases": [
+        "刘裕建宋",
+        "刘宋代晋",
+        "nb-song",
+        "lj-liuyu"
+      ],
+      "dynasties": [
+        "eastern-jin",
+        "shiliuguo",
+        "northern-southern"
+      ],
+      "desc": "420 年（永初元年）六月，刘裕设坛南郊受晋恭帝司马德文禅让，即皇帝位，国号宋，东晋亡。晋室自渡江以来门阀与皇权共治的格局就此终结，历史进入南朝时代。",
+      "sources": [
+        {
+          "work": "宋书",
+          "part": "武帝纪",
+          "kind": "classic"
+        },
+        {
+          "work": "南史",
+          "part": "宋本纪",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "yuanjia-zhizhi",
+      "name": "元嘉之治",
+      "display": "元嘉之治",
+      "kind": "span",
+      "type": "institutional",
+      "catalogs": [
+        "history"
+      ],
+      "importance": 2,
+      "year": 424,
+      "yearAccuracy": "exact",
+      "yearNote": "取元嘉年号始终（424–453），以太子劭之乱终结。",
+      "endYear": 453,
+      "endYearAccuracy": "exact",
+      "placeIds": [
+        "nanjing"
+      ],
+      "polity": [
+        "nan"
+      ],
+      "people": [
+        "liu-yilong"
+      ],
+      "result": "江南出现三十年小康，453 年起为内乱与北伐失利所终结",
+      "aliases": [
+        "元嘉治世"
+      ],
+      "dynasties": [
+        "shiliuguo",
+        "northern-southern"
+      ],
+      "desc": "宋文帝在位三十年，躬勤政事、省徭薄赋、劝课农桑，江左出现“民庶繁息、仓廪充溢”的小康局面，史称元嘉之治。其间兴学崇儒、修撰史籍，文化亦盛；453 年太子刘劭弑逆，治世终结，刘宋由盛转衰。",
+      "sources": [
+        {
+          "work": "宋书",
+          "part": "文帝纪",
+          "kind": "classic"
+        },
+        {
+          "work": "南史",
+          "part": "宋本纪中",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "pei-songzhi-zhu-sanguozhi",
+      "name": "裴松之注《三国志》",
+      "display": "裴注三国志",
+      "kind": "point",
+      "type": "cultural",
+      "catalogs": [
+        "history"
+      ],
+      "importance": 2,
+      "year": 429,
+      "yearAccuracy": "exact",
+      "yearNote": "宋文帝元嘉六年（429），裴松之疏上所注《三国志》，奉诏贮之秘阁。",
+      "placeIds": [
+        "nanjing"
+      ],
+      "polity": [
+        "nan"
+      ],
+      "people": [
+        "pei-songzhi"
+      ],
+      "result": "《三国志》自此有详注本，史注体例为后世所宗",
+      "aliases": [
+        "裴注三国志",
+        "三国志裴注"
+      ],
+      "dynasties": [
+        "shiliuguo",
+        "northern-southern"
+      ],
+      "desc": "陈寿所撰《三国志》简约过甚，宋文帝元嘉六年（429）诏裴松之注之。裴松之博采群书，凡史文失实者正之，事有阙者补之，正史未详者广为耳目，旧事已著者不复重录；其书引《战国策》《汉记》及杂家、地理、医卜诸家之说，备载异闻而不轻信，上奏后奉诏贮之秘阁，与经史同列。注凡六十五卷。此注开史书详注之体，后世注《汉书》《晋书》《隋书》者多仿其例。",
+      "sources": [
+        {
+          "work": "宋书",
+          "part": "裴松之传",
+          "kind": "classic"
+        },
+        {
+          "work": "南史",
+          "part": "裴松之传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "yuanjia-beifa",
+      "name": "元嘉北伐",
+      "display": "元嘉北伐",
+      "kind": "span",
+      "type": "military",
+      "catalogs": [
+        "military",
+        "history"
+      ],
+      "scale": "war",
+      "importance": 3,
+      "year": 430,
+      "yearAccuracy": "exact",
+      "yearNote": "三次北伐（430、450、452），以 430 年第一次为起点；旧专题条目以 450 年（第二次，规模最大）为锚。",
+      "endYear": 452,
+      "endYearAccuracy": "exact",
+      "placeIds": [
+        "luoyang",
+        "xingyang",
+        "nanjing"
+      ],
+      "belligerents": [
+        "nan",
+        "bei"
+      ],
+      "people": [
+        "liu-yilong",
+        "tan-daoji",
+        "tuoba-tao"
+      ],
+      "result": "三次北伐皆败，宋军力大耗，南北均势向北倾斜",
+      "aliases": [
+        "元嘉三次北伐",
+        "nb-yuanjia"
+      ],
+      "dynasties": [
+        "shiliuguo",
+        "northern-southern"
+      ],
+      "desc": "宋文帝刘义隆“自践阼便有志北略”，元嘉七年（430）命到彦之率军五万取河南诸戍，冬为魏军反攻尽失；元嘉二十七年（450）分兵两路大举北上，王玄谟围滑台不克，魏太武帝率军反攻直抵瓜步；二十九年（452）再出师，仍无功而返。三次北伐耗尽“元嘉之治”积累，辛弃疾“元嘉草草，赢得仓皇北顾”即咏此局。",
+      "sources": [
+        {
+          "work": "宋书",
+          "part": "索虏传",
+          "kind": "classic"
+        },
+        {
+          "work": "魏书",
+          "part": "世祖纪",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "tandaoji-zhisi",
+      "name": "檀道济之死",
+      "display": "檀道济之死",
+      "kind": "point",
+      "type": "political",
+      "catalogs": [
+        "history"
+      ],
+      "importance": 1,
+      "year": 436,
+      "yearAccuracy": "exact",
+      "placeIds": [
+        "nanjing"
+      ],
+      "polity": [
+        "nan"
+      ],
+      "people": [
+        "tan-daoji",
+        "liu-yikang",
+        "liu-yilong"
+      ],
+      "result": "名将冤死，宋廷自毁干城，北魏闻之喜曰“道济已死，吴子辈不足复惮”",
+      "aliases": [
+        "自毁长城",
+        "檀道济被诛"
+      ],
+      "dynasties": [
+        "shiliuguo",
+        "northern-southern"
+      ],
+      "desc": "436 年（元嘉十三年）文帝久疾，彭城王刘义康虑宫车晏驾后檀道济不可复制，矫诏收道济付廷尉，与其子八人同时遇害。道济临刑脱帻投地曰：“乃复坏汝万里之长城！”魏人闻之相庆。此事与后来元嘉北伐失利互为注脚，成为南朝杀戮功臣的典型。",
+      "sources": [
+        {
+          "work": "宋书",
+          "part": "檀道济传",
+          "kind": "classic"
+        },
+        {
+          "work": "南史",
+          "part": "宋本纪上",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
       "id": "guabu-zhiyi",
       "name": "瓜步之役",
       "display": "瓜步之役",
@@ -522,6 +1063,399 @@
       ]
     },
     {
+      "id": "yuanxiong-zhiluan",
+      "name": "元凶之乱",
+      "display": "元凶之乱",
+      "kind": "point",
+      "type": "political",
+      "catalogs": [
+        "history"
+      ],
+      "importance": 1,
+      "year": 453,
+      "yearAccuracy": "exact",
+      "placeIds": [
+        "nanjing"
+      ],
+      "polity": [
+        "nan"
+      ],
+      "people": [
+        "liu-shao",
+        "liu-yilong",
+        "liu-jun"
+      ],
+      "result": "刘劭弑逆旋被讨灭，孝武帝刘骏即位，元嘉之治终结",
+      "aliases": [
+        "刘劭弑逆",
+        "太子劭之乱"
+      ],
+      "dynasties": [
+        "northern-southern"
+      ],
+      "desc": "453 年（元嘉三十年）太子刘劭与东阳公主家巫严道育事发，惧诛，遂弑文帝于含章殿，自立为帝，改元太初。江州刺史刘骏起兵讨逆，四月克建康，劭与濬伏诛。史称元凶之乱，刘宋宗室相残自此愈演愈烈。",
+      "sources": [
+        {
+          "work": "宋书",
+          "part": "二凶传",
+          "kind": "classic"
+        },
+        {
+          "work": "宋书",
+          "part": "文帝纪",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "daming-li",
+      "name": "祖冲之上大明历",
+      "display": "大明历",
+      "kind": "point",
+      "type": "cultural",
+      "catalogs": [
+        "history"
+      ],
+      "importance": 1,
+      "year": 462,
+      "yearAccuracy": "exact",
+      "placeIds": [
+        "nanjing"
+      ],
+      "polity": [
+        "nan"
+      ],
+      "people": [
+        "zu-chongzhi"
+      ],
+      "result": "历法因驳难未行，至梁天监九年（510）始颁行",
+      "aliases": [
+        "大明历",
+        "大明历之争"
+      ],
+      "dynasties": [
+        "northern-southern"
+      ],
+      "desc": "462 年（大明六年）南徐州从事史祖冲之上《大明历》，引入岁差修正回归年、改革置闰之法，精度远迈前历。宠臣戴法兴斥其“诬天背经”，祖冲之著《驳议》力辩“愿闻显据，以核理实”。新历迟至梁天监九年（510）方颁行，为中国历法史上的精度突破。",
+      "sources": [
+        {
+          "work": "宋书",
+          "part": "律历志下",
+          "kind": "classic"
+        },
+        {
+          "work": "百度百科：大明历",
+          "kind": "database"
+        }
+      ]
+    },
+    {
+      "id": "xiao-daocheng-dai-song",
+      "name": "萧道成代宋",
+      "display": "萧道成代宋",
+      "kind": "point",
+      "type": "political",
+      "catalogs": [
+        "history"
+      ],
+      "importance": 2,
+      "year": 479,
+      "yearAccuracy": "exact",
+      "placeIds": [
+        "nanjing"
+      ],
+      "polity": [
+        "nan"
+      ],
+      "people": [
+        "xiao-daocheng"
+      ],
+      "result": "萧道成受禅称帝，国号齐，刘宋亡",
+      "aliases": [
+        "萧道成建齐",
+        "齐代宋"
+      ],
+      "dynasties": [
+        "northern-southern"
+      ],
+      "desc": "宋末宗室自相残杀，萧道成以中领军辅政，先后废杀后废帝、顺帝而代之。479 年（建元元年）四月受宋禅即皇帝位于南郊，国号齐。刘宋立国六十年而亡，南朝更替的禅让剧本自此定型。",
+      "sources": [
+        {
+          "work": "南齐书",
+          "part": "高帝纪",
+          "kind": "classic"
+        },
+        {
+          "work": "南史",
+          "part": "齐本纪上",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "yongming-zhizhi",
+      "name": "永明之治",
+      "display": "永明之治",
+      "kind": "span",
+      "type": "institutional",
+      "catalogs": [
+        "history"
+      ],
+      "importance": 2,
+      "year": 482,
+      "yearAccuracy": "exact",
+      "yearNote": "起建元四年（482）武帝亲政，讫永明十一年（493）武帝崩；南齐二十三年唯此十年余称治。",
+      "endYear": 493,
+      "endYearAccuracy": "exact",
+      "placeIds": [
+        "nanjing"
+      ],
+      "polity": [
+        "nan"
+      ],
+      "people": [
+        "xiao-ze"
+      ],
+      "result": "宋室甫亡而齐政粗定，十年间吴会殷阜，为南齐唯一治世",
+      "aliases": [
+        "永明小康"
+      ],
+      "dynasties": [
+        "northern-southern"
+      ],
+      "desc": "齐武帝萧赜聿遵俭素，罢土木之役、宽商税之征，遣使分行州郡问民疾苦，吴会一时殷阜，史称永明之治。其时典签督刺诸王、检籍之法并行，文教亦盛，「永明体」诗歌声律之谈出于王融、沈约辈。本实体记录时代总体，检籍之政与唐寓之乱另行由各事件记载，不在本实体中拆录。武帝一崩，南齐入于宗室相残，十年之业随之而尽。",
+      "sources": [
+        {
+          "work": "南齐书",
+          "part": "武帝纪",
+          "kind": "classic"
+        },
+        {
+          "work": "南史",
+          "part": "齐本纪上",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "wenxin-diaolong",
+      "name": "文心雕龙成书",
+      "display": "文心雕龙",
+      "kind": "point",
+      "type": "cultural",
+      "catalogs": [
+        "history"
+      ],
+      "importance": 1,
+      "year": 501,
+      "yearAccuracy": "approx",
+      "yearNote": "成书无确切纪年，学界通常推断为齐末（501 年前后）；《梁书·刘勰传》载书成后取定于沈约。",
+      "placeIds": [
+        "nanjing"
+      ],
+      "polity": [
+        "nan"
+      ],
+      "people": [
+        "liu-xie"
+      ],
+      "result": "中国文学批评史上第一部体大思精的体系著作",
+      "aliases": [
+        "文心雕龙"
+      ],
+      "dynasties": [
+        "northern-southern"
+      ],
+      "desc": "齐末刘勰依定林寺校经之暇撰《文心雕龙》五十篇，论古今文体、剖情析采，成书后负书求沈约品评，约读之大重，谓“深得文理”。此书为中国文学批评史上体大思精的第一部专著，后世“龙学”由此而生。",
+      "sources": [
+        {
+          "work": "梁书",
+          "part": "刘勰传",
+          "kind": "classic"
+        },
+        {
+          "work": "南史",
+          "part": "文学传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "xiao-yan-dai-qi",
+      "name": "萧衍代齐建梁",
+      "display": "萧衍代齐建梁",
+      "kind": "point",
+      "type": "political",
+      "catalogs": [
+        "history"
+      ],
+      "importance": 3,
+      "year": 502,
+      "yearAccuracy": "exact",
+      "placeIds": [
+        "xiangyang",
+        "nanjing"
+      ],
+      "polity": [
+        "nan"
+      ],
+      "people": [
+        "xiao-yan",
+        "shen-yue"
+      ],
+      "result": "萧衍受禅称帝，国号梁，梁武帝时代开启",
+      "aliases": [
+        "萧衍建梁",
+        "梁代齐",
+        "nb-xiao"
+      ],
+      "dynasties": [
+        "northern-southern"
+      ],
+      "desc": "齐明帝身后宗室相残，永元中东昏侯肆虐，雍州刺史萧衍自襄阳起兵，501 年破建康杀东昏侯，502 年（天监元年）四月受齐禅即皇帝位，国号梁。沈约、范云佐命草禅代之礼。梁武帝在位近五十年，南朝文物制度至此极盛。",
+      "sources": [
+        {
+          "work": "梁书",
+          "part": "武帝纪",
+          "kind": "classic"
+        },
+        {
+          "work": "南史",
+          "part": "梁本纪",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "tianjian-zhizhi",
+      "name": "天监之治",
+      "display": "天监之治",
+      "kind": "span",
+      "type": "institutional",
+      "catalogs": [
+        "history"
+      ],
+      "importance": 2,
+      "year": 502,
+      "yearAccuracy": "exact",
+      "yearNote": "起天监元年（502）受禅，讫大通元年（527）武帝舍身同泰寺、政始移于佛事；通史所称虽以年号名，实括梁武前期二十余年之治。",
+      "endYear": 527,
+      "endYearAccuracy": "exact",
+      "placeIds": [
+        "nanjing"
+      ],
+      "polity": [
+        "nan"
+      ],
+      "people": [
+        "xiao-yan"
+      ],
+      "result": "制礼作乐、兴学崇文、轻刑薄赋，南朝文物制度臻于极盛",
+      "aliases": [
+        "梁武之治"
+      ],
+      "dynasties": [
+        "northern-southern"
+      ],
+      "desc": "梁武帝受禅之后，删订律令、制礼作乐，立五馆、置五经博士，吴会复臻殷阜，朝野号称小康。州郡述职、亲讯囚徒，吏治称清；又以范云、周舍诸相辅导，政事宽和，为东晋南朝所未有。本实体记录时代总体，具体政令、战役与佞佛之失另行由各事件记载，不在本实体中拆录。普通以后政事渐怠，大通元年舍身同泰寺，治世之业终为佛事所蚀。",
+      "sources": [
+        {
+          "work": "梁书",
+          "part": "武帝纪",
+          "kind": "classic"
+        },
+        {
+          "work": "南史",
+          "part": "梁本纪",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "shenmielun-zhizheng",
+      "name": "神灭论之争",
+      "display": "神灭论之争",
+      "kind": "point",
+      "type": "cultural",
+      "catalogs": [
+        "history"
+      ],
+      "importance": 1,
+      "year": 507,
+      "yearAccuracy": "exact",
+      "placeIds": [
+        "nanjing"
+      ],
+      "polity": [
+        "nan"
+      ],
+      "people": [
+        "xiao-yan"
+      ],
+      "result": "范缜不屈，神灭之说未为权力所屈，论战遂成思想史名局",
+      "aliases": [
+        "范缜神灭论"
+      ],
+      "dynasties": [
+        "northern-southern"
+      ],
+      "desc": "范缜自齐世即与竟陵王萧子良辩因果，退而著《神灭论》，以“形存则神存，形谢则神灭”立论。507 年（天监六年）公开宣布其说，崇佛的梁武帝亲下敕答，组织王公朝贵六十余人群起围攻，范缜“辩摧众口，日服千人”终不屈。中国古代思想史上反佛无神论的顶点。",
+      "sources": [
+        {
+          "work": "梁书",
+          "part": "范缜传",
+          "kind": "classic"
+        },
+        {
+          "work": "百度百科：神灭论",
+          "kind": "database"
+        }
+      ]
+    },
+    {
+      "id": "wenxuan",
+      "name": "文选编成",
+      "display": "文选",
+      "kind": "point",
+      "type": "cultural",
+      "catalogs": [
+        "history"
+      ],
+      "importance": 2,
+      "year": 526,
+      "yearAccuracy": "approx",
+      "yearNote": "编成无确切纪年，通说在普通年间至中大通三年（531 萧统卒）之间，取约 526。",
+      "placeIds": [
+        "nanjing"
+      ],
+      "polity": [
+        "nan"
+      ],
+      "people": [
+        "xiao-tong"
+      ],
+      "result": "成为此后千年文章教育与科举文学的选本标准",
+      "aliases": [
+        "昭明文选"
+      ],
+      "dynasties": [
+        "northern-southern"
+      ],
+      "desc": "昭明太子萧统集东宫文士编《文选》三十卷，上起周秦、下讫当代，选录诗文辞赋之精者分体列目。隋唐以降科举取士，士人必读《文选》，“文选学”由此而生，千余年间为文章教育的最高范本。",
+      "sources": [
+        {
+          "work": "梁书",
+          "part": "昭明太子传",
+          "kind": "classic"
+        },
+        {
+          "work": "隋书",
+          "part": "经籍志",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
       "id": "sheshen-tongtaisi",
       "name": "梁武帝舍身同泰寺",
       "display": "舍身同泰寺",
@@ -563,6 +1497,222 @@
         {
           "work": "维基百科：萧衍",
           "kind": "database"
+        }
+      ]
+    },
+    {
+      "id": "houjing-zhi-luan",
+      "name": "侯景之乱",
+      "display": "侯景之乱",
+      "kind": "span",
+      "type": "rebellion",
+      "catalogs": [
+        "military",
+        "history"
+      ],
+      "importance": 3,
+      "year": 548,
+      "yearAccuracy": "exact",
+      "endYear": 552,
+      "endYearAccuracy": "exact",
+      "placeIds": [
+        "shouchun",
+        "nanjing"
+      ],
+      "polity": [
+        "nan"
+      ],
+      "people": [
+        "hou-jing",
+        "xiao-yan",
+        "chen-ba-xian",
+        "wang-sengbian"
+      ],
+      "result": "侯景败死，三吴残破、梁室崩溃，南朝由盛转衰",
+      "aliases": [
+        "侯景叛梁"
+      ],
+      "dynasties": [
+        "northern-southern"
+      ],
+      "desc": "548 年（太清二年）东魏叛将侯景据寿春举兵反梁，渡江围台城百三十日，城陷，梁武帝忧愤而崩；景旋废立，551 年僭位。552 年王僧辩、陈霸先自江州东下，破侯景于建康，景败死。三吴经此残破，梁宗室萧绎、萧詧各倚外援，南朝在江南的统治重心自此瓦解，陈与西梁皆由此而生。",
+      "sources": [
+        {
+          "work": "梁书",
+          "part": "侯景传",
+          "kind": "classic"
+        },
+        {
+          "work": "南史",
+          "part": "贼臣传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "chen-ba-xian-dai-liang",
+      "name": "陈霸先代梁",
+      "display": "陈霸先代梁",
+      "kind": "point",
+      "type": "political",
+      "catalogs": [
+        "history"
+      ],
+      "importance": 2,
+      "year": 557,
+      "yearAccuracy": "exact",
+      "placeIds": [
+        "nanjing"
+      ],
+      "polity": [
+        "nan"
+      ],
+      "people": [
+        "chen-ba-xian"
+      ],
+      "result": "陈霸先受禅称帝，国号陈，南朝最后一朝立国",
+      "aliases": [
+        "陈霸先建陈",
+        "陈代梁",
+        "nb-chen"
+      ],
+      "dynasties": [
+        "northern-southern"
+      ],
+      "desc": "平定侯景之乱、袭杀王僧辩之后，陈霸先总揽梁政，立敬帝萧方智。557 年（永定元年）十月受梁禅即皇帝位于南郊，国号陈。江南经侯景之乱疮痍未复，陈以江左一隅立国，为南朝最后的三十余年。",
+      "sources": [
+        {
+          "work": "陈书",
+          "part": "高祖纪下",
+          "kind": "classic"
+        },
+        {
+          "work": "南史",
+          "part": "陈本纪上",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "taijian-beifa",
+      "name": "太建北伐",
+      "display": "太建北伐",
+      "kind": "span",
+      "type": "military",
+      "catalogs": [
+        "military",
+        "history"
+      ],
+      "scale": "war",
+      "importance": 2,
+      "year": 573,
+      "yearAccuracy": "exact",
+      "yearNote": "太建五年（573）吴明彻统十万收淮南；九年（577）再伐彭城；十年（578）吕梁兵败，吴明彻被俘。",
+      "endYear": 578,
+      "endYearAccuracy": "exact",
+      "placeIds": [
+        "nanjing",
+        "shouchun",
+        "xuzhou"
+      ],
+      "belligerents": [
+        "nan",
+        "bei"
+      ],
+      "people": [
+        "chen-xu"
+      ],
+      "result": "先复淮南，后吕梁兵败吴明彻被俘，淮南得而复失",
+      "aliases": [
+        "吴明彻北伐",
+        "太建五年北伐"
+      ],
+      "dynasties": [
+        "northern-southern"
+      ],
+      "desc": "太建五年（573）陈宣帝力排众议，命吴明彻统十万众发自白下北伐，乘北齐衰乱尽复淮南之地。北周灭齐后，陈军于太建九年再伐彭城争淮北，翌年周军断其水路，吕梁大败，吴明彻被俘。南朝最后一次大规模北进以先胜后败告终，陈自此失去制衡之力。",
+      "sources": [
+        {
+          "work": "陈书",
+          "part": "宣帝纪",
+          "kind": "classic"
+        },
+        {
+          "work": "陈书",
+          "part": "吴明彻传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "sui-mie-chen",
+      "name": "隋灭陈",
+      "display": "隋灭陈",
+      "kind": "span",
+      "type": "military",
+      "catalogs": [
+        "military",
+        "history"
+      ],
+      "scale": "war",
+      "importance": 3,
+      "year": 588,
+      "yearAccuracy": "exact",
+      "yearNote": "开皇八年（588）十月誓师多路南下，九年（589）正月贺若弼、韩擒虎渡江入建康；旧专题条目以 589 年为锚。",
+      "endYear": 589,
+      "endYearAccuracy": "exact",
+      "placeIds": [
+        "yangzhou",
+        "zhenjiang",
+        "nanjing"
+      ],
+      "belligerents": [
+        "sui",
+        "nan"
+      ],
+      "commanders": [
+        {
+          "id": "he-ruo-bi",
+          "side": "sui"
+        },
+        {
+          "id": "han-qinhu",
+          "side": "sui"
+        },
+        {
+          "id": "yang-su",
+          "side": "sui"
+        }
+      ],
+      "people": [
+        "yang-jian",
+        "chen-shubao",
+        "he-ruo-bi",
+        "han-qinhu",
+        "yang-su"
+      ],
+      "result": "韩擒虎入建康，陈后主被擒，陈亡，南北重归一统",
+      "aliases": [
+        "灭陈一统",
+        "后主亡陈",
+        "sui-pingchen",
+        "nb-chenwang"
+      ],
+      "dynasties": [
+        "northern-southern",
+        "sui"
+      ],
+      "desc": "开皇八年（588）十月隋文帝以晋王杨广为元帅、杨素等为行军元帅，五路并进誓师伐陈；九年正月贺若弼自广陵、韩擒虎自横江同时渡江，陈军缘江诸戍望风尽走。韩擒虎率轻骑自朱雀航入建康，陈后主与张贵妃等匿于景阳井，被隋军引出擒获。陈亡，自西晋末近三百年的分裂终告结束。",
+      "sources": [
+        {
+          "work": "南史",
+          "part": "陈本纪下",
+          "kind": "classic"
+        },
+        {
+          "work": "陈书",
+          "part": "后主纪",
+          "kind": "classic"
         }
       ]
     },
@@ -619,6 +1769,53 @@
       ]
     },
     {
+      "id": "libian-dai-wu",
+      "name": "南唐代吴",
+      "display": "南唐代吴",
+      "kind": "point",
+      "type": "political",
+      "catalogs": [
+        "history"
+      ],
+      "importance": 2,
+      "year": 937,
+      "yearAccuracy": "exact",
+      "yearNote": "通鉴卷281系天福二年（937）十月：\"甲申，齐王诰即皇帝位于金陵……改元升元，国号唐\"，奉杨溥为高尚思玄弘古让皇；新五代史卷62作受禅时\"国号齐\"，至天福四年（939）复姓李氏改国号曰唐。事件系年两书一致（十月甲申），国号细节两书有别，desc 需并存表述（主流称南唐）。",
+      "placeIds": [
+        "nanjing"
+      ],
+      "polity": [
+        "nantang"
+      ],
+      "people": [
+        "li-bian"
+      ],
+      "result": "李昪受杨溥禅让称帝于金陵，杨吴亡、南唐立，江南政权更替完成。",
+      "aliases": [
+        "李昪受禅",
+        "南唐建立",
+        "吴唐禅代",
+        "李昪代吴"
+      ],
+      "dynasties": [
+        "wudai",
+        "liao"
+      ],
+      "desc": "937 年十月甲申，徐知诰受杨溥禅让，即皇帝位于金陵，改元升元，奉杨溥为高尚思玄弘古让皇。受禅时国号两书有别：通鉴书\"国号唐\"，新五代史书\"国号齐\"；939 年徐知诰复姓李氏、改名昪，改国号曰唐，即南唐。杨吴亡，江南政权更替完成。",
+      "sources": [
+        {
+          "work": "资治通鉴",
+          "part": "卷281",
+          "kind": "classic"
+        },
+        {
+          "work": "新五代史",
+          "part": "卷62",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
       "id": "nantang-jianli",
       "name": "南唐建立",
       "display": "南唐建立",
@@ -662,6 +1859,184 @@
         {
           "work": "新五代史",
           "part": "南唐世家",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "beisong-tongyi",
+      "name": "北宋统一战争",
+      "display": "宋统一",
+      "kind": "span",
+      "type": "military",
+      "catalogs": [
+        "military",
+        "history"
+      ],
+      "scale": "war",
+      "importance": 3,
+      "year": 963,
+      "yearAccuracy": "exact",
+      "yearNote": "起乾德元年平荆湖，止太平兴国四年五月北汉降。吴越纳土在这个跨度里，但是纳土，不挂成战役。南唐纳降日跨入976年，不改变战争的979终点。",
+      "endYear": 979,
+      "endYearAccuracy": "exact",
+      "placeIds": [
+        "jiangling",
+        "chengdu",
+        "guangzhou",
+        "nanjing",
+        "taiyuan"
+      ],
+      "belligerents": [
+        "song",
+        "jingnan",
+        "hunan",
+        "houshu",
+        "nanhan",
+        "nantang",
+        "beihan"
+      ],
+      "people": [
+        "zhao-kuangyin",
+        "zhao-guangyi"
+      ],
+      "result": "荆湖、后蜀、南汉、南唐和北汉先后并入宋，十国的割据局面结束。",
+      "aliases": [
+        "宋灭诸国",
+        "宋平列国"
+      ],
+      "dynasties": [
+        "liao",
+        "song"
+      ],
+      "desc": "乾德元年至太平兴国四年五月，宋先后平荆湖、后蜀、南汉、南唐，并灭北汉。荆湖、后蜀、南汉、南唐和北汉先后并入宋，十国的割据局面结束。这场十余年的征服把南方和河东并进宋的疆域；吴越纳土不挂成战役。",
+      "sources": [
+        {
+          "work": "宋史",
+          "part": "卷1",
+          "kind": "classic"
+        },
+        {
+          "work": "宋史",
+          "part": "卷2",
+          "kind": "classic"
+        },
+        {
+          "work": "宋史",
+          "part": "卷3",
+          "kind": "classic"
+        },
+        {
+          "work": "宋史",
+          "part": "卷4",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "mie-nantang",
+      "name": "灭南唐",
+      "display": "灭南唐",
+      "kind": "span",
+      "type": "military",
+      "catalogs": [
+        "military",
+        "history"
+      ],
+      "scale": "campaign",
+      "importance": 2,
+      "year": 974,
+      "yearAccuracy": "exact",
+      "yearNote": "开宝七年九月癸亥命曹彬伐江南，该月在 974-09-19 至 974-10-17，癸亥是 974-10-06。开宝八年十一月乙未克昇州。十一月己巳朔是 975-12-06，乙未是第二十七日，为 976-01-01。下一朔戊戌是 976-01-04。开宝八年常被标成 975，终点取克城日的公历年，故 endYearAccuracy 为 disputed。推算用今人历表，不是原典里的公历。",
+      "endYear": 976,
+      "endYearAccuracy": "disputed",
+      "endYearNote": "开宝八年十一月乙未克昇州，合朔推算约在公历 976 年初；开宝八年常被标成 975。",
+      "place": "昇州",
+      "placeIds": [
+        "nanjing"
+      ],
+      "belligerents": [
+        "song",
+        "nantang"
+      ],
+      "people": [
+        "zhao-kuangyin",
+        "cao-bin",
+        "pan-mei",
+        "li-yu-937"
+      ],
+      "result": "曹彬克昇州，俘李煜，南唐亡。宋得十九州、三军、一百八十县。",
+      "parent": "beisong-tongyi",
+      "aliases": [
+        "宋平江南",
+        "伐江南",
+        "wudai-975"
+      ],
+      "dynasties": [
+        "liao",
+        "song"
+      ],
+      "desc": "开宝七年九月曹彬伐江南，开宝八年十一月乙未克昇州，俘李煜，南唐亡。宋得十九州、三军、一百八十县。江南并入宋。",
+      "sources": [
+        {
+          "work": "宋史",
+          "part": "卷3",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "jinjun-dujiang",
+      "name": "金军渡江",
+      "display": "金军渡江",
+      "kind": "span",
+      "type": "military",
+      "catalogs": [
+        "military",
+        "history"
+      ],
+      "scale": "campaign",
+      "importance": 3,
+      "year": 1129,
+      "yearAccuracy": "exact",
+      "yearNote": "建炎三年十一月兀术入建康，十二月高宗航海；建炎四年五月金人焚建康北归。战役跨年。",
+      "endYear": 1130,
+      "endYearAccuracy": "exact",
+      "place": "长江",
+      "placeIds": [
+        "nanjing",
+        "hangzhou",
+        "zhenjiang"
+      ],
+      "belligerents": [
+        "song",
+        "jin-chao"
+      ],
+      "people": [
+        "zhao-gou",
+        "wanyan-zongbi",
+        "han-shizhong",
+        "zhang-jun-1086"
+      ],
+      "result": "金军渡江追至海上，未能俘获高宗；韩世忠邀击失败后，金军焚建康北归。南宋政权留在江南。",
+      "aliases": [
+        "建炎渡江"
+      ],
+      "dynasties": [
+        "song",
+        "xixia",
+        "jin-chao"
+      ],
+      "desc": "建炎三年十一月，兀术入建康，高宗航海至昌国；四年正月金舟师袭御舟被击退，四月韩世忠再战败绩，兀术渡江屯六合，五月金人焚建康北归。金军渡江追至海上，未能俘获高宗。金军退回后南宋政权留在江南，南北格局从这一役开始站住。",
+      "sources": [
+        {
+          "work": "宋史",
+          "part": "卷25",
+          "kind": "classic"
+        },
+        {
+          "work": "宋史",
+          "part": "卷26",
           "kind": "classic"
         }
       ]
@@ -728,6 +2103,56 @@
       ]
     },
     {
+      "id": "hongwu-chengdi",
+      "name": "洪武称帝",
+      "display": "洪武称帝",
+      "kind": "point",
+      "type": "political",
+      "catalogs": [
+        "history"
+      ],
+      "importance": 3,
+      "year": 1368,
+      "yearAccuracy": "exact",
+      "yearNote": "至正二十八年、洪武元年正月乙亥。续资标题写一三六八年。八月徐达入大都已发布为 dadu-xianluo，不并入本条。",
+      "placeIds": [
+        "nanjing"
+      ],
+      "polity": [
+        "ming"
+      ],
+      "people": [
+        "zhu-yuanzhang"
+      ],
+      "result": "定国号曰明，建元洪武",
+      "causes": [
+        "panyanghu-zhizhan"
+      ],
+      "aliases": [
+        "朱元璋称帝",
+        "建国号明"
+      ],
+      "dynasties": [
+        "yuan",
+        "ming"
+      ],
+      "desc": "至正二十八年正月乙亥，朱元璋即皇帝位，定国号曰明，建元洪武。明朝从这一天开始。大都陷落另有已发布条目，不并入本条。",
+      "sources": [
+        {
+          "work": "明史",
+          "part": "卷二",
+          "note": "洪武元年正月乙亥即皇帝位，定号曰明，建元洪武",
+          "kind": "classic"
+        },
+        {
+          "work": "续资治通鉴",
+          "part": "卷二百二十",
+          "note": "至正二十八年正月乙亥即皇帝位，定国号曰明，建元洪武",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
       "id": "weisuo-huangce",
       "name": "卫所与黄册",
       "display": "卫所与黄册",
@@ -771,6 +2196,131 @@
         {
           "work": "明史",
           "part": "食货志",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "zhongshu-feisheng",
+      "name": "废除中书省",
+      "display": "废除中书省",
+      "kind": "point",
+      "type": "institutional",
+      "catalogs": [
+        "history"
+      ],
+      "importance": 3,
+      "year": 1380,
+      "yearAccuracy": "exact",
+      "yearNote": "洪武十三年正月戊戌。胡惟庸伏诛与废相是同一月的一件事，不拆成两条。",
+      "placeIds": [
+        "nanjing"
+      ],
+      "polity": [
+        "ming"
+      ],
+      "people": [
+        "zhu-yuanzhang",
+        "hu-wei-yong"
+      ],
+      "result": "罢中书省，废丞相，改五军都督府",
+      "aliases": [
+        "胡惟庸案",
+        "废丞相"
+      ],
+      "dynasties": [
+        "ming"
+      ],
+      "desc": "洪武十三年正月戊戌，左丞相胡惟庸伏诛。同月罢中书省，废丞相，更定六部官秩，改大都督府为五军都督府。",
+      "sources": [
+        {
+          "work": "明史",
+          "part": "卷二",
+          "note": "洪武十三年正月戊戌胡惟庸伏诛，罢中书省，废丞相，改五军都督府",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "lanyu-an",
+      "name": "蓝玉案",
+      "display": "蓝玉案",
+      "kind": "point",
+      "type": "political",
+      "catalogs": [
+        "history"
+      ],
+      "importance": 2,
+      "year": 1393,
+      "yearAccuracy": "exact",
+      "yearNote": "洪武二十六年二月。",
+      "placeIds": [
+        "nanjing"
+      ],
+      "polity": [
+        "ming"
+      ],
+      "people": [
+        "lan-yu",
+        "zhu-yuanzhang"
+      ],
+      "result": "蓝玉坐诛，颁逆臣录",
+      "aliases": [
+        "蓝玉党案"
+      ],
+      "dynasties": [
+        "ming"
+      ],
+      "desc": "洪武二十六年二月，凉国公蓝玉以谋反坐诛，并及鹤庆侯张翼等，颁逆臣录于天下。此案不并入洪武十三年的罢中书省。",
+      "sources": [
+        {
+          "work": "明史",
+          "part": "卷三",
+          "note": "洪武二十六年二月蓝玉以谋反坐诛，颁逆臣录",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "jingnan-zhiyi",
+      "name": "靖难之役",
+      "display": "靖难之役",
+      "kind": "span",
+      "type": "political",
+      "catalogs": [
+        "history"
+      ],
+      "importance": 3,
+      "year": 1399,
+      "yearAccuracy": "exact",
+      "yearNote": "建文元年七月举兵，建文四年六月金川门、即位。",
+      "endYear": 1402,
+      "endYearAccuracy": "exact",
+      "placeIds": [
+        "beijing",
+        "jinan",
+        "nanjing"
+      ],
+      "polity": [
+        "ming"
+      ],
+      "people": [
+        "zhu-di",
+        "zhu-yunwen"
+      ],
+      "result": "燕王即皇帝位",
+      "aliases": [
+        "靖难"
+      ],
+      "dynasties": [
+        "ming"
+      ],
+      "desc": "建文元年七月癸酉，燕王举兵，称其师曰靖难。建文四年六月乙丑金川门开，都城陷，己巳即皇帝位。双方都是明朝，皇统转到燕王一系。",
+      "sources": [
+        {
+          "work": "明史",
+          "part": "卷五",
+          "note": "建文元年七月举兵，称其师曰靖难。建文四年六月金川门开，己巳即皇帝位",
           "kind": "classic"
         }
       ]
@@ -825,6 +2375,319 @@
       ]
     },
     {
+      "id": "beijing-qiandu",
+      "name": "迁都北京",
+      "display": "迁都北京",
+      "kind": "span",
+      "type": "political",
+      "catalogs": [
+        "history"
+      ],
+      "importance": 2,
+      "year": 1420,
+      "yearAccuracy": "exact",
+      "yearNote": "永乐十八年九月下诏，自明年改北京为京师。十一月诏天下。改称落在永乐十九年。",
+      "endYear": 1421,
+      "endYearAccuracy": "exact",
+      "placeIds": [
+        "nanjing",
+        "beijing"
+      ],
+      "polity": [
+        "ming"
+      ],
+      "people": [
+        "zhu-di"
+      ],
+      "result": "北京改为京师",
+      "aliases": [
+        "北京为京师"
+      ],
+      "dynasties": [
+        "ming"
+      ],
+      "desc": "永乐十八年九月丁亥，诏自明年改京师为南京、北京为京师。十一月戊辰以迁都北京诏天下。京师改称落在永乐十九年。",
+      "sources": [
+        {
+          "work": "明史",
+          "part": "卷七",
+          "note": "永乐十八年九月丁亥诏自明年改京师为南京、北京为京师。十一月戊辰以迁都北京诏天下",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "limadou-xixue",
+      "name": "利玛窦来华",
+      "display": "西学东渐",
+      "kind": "span",
+      "type": "cultural",
+      "catalogs": [
+        "history"
+      ],
+      "importance": 2,
+      "year": 1583,
+      "yearAccuracy": "exact",
+      "yearNote": "万历十一年，利玛窦至肇庆建堂传教，绘《坤舆万国全图》；卒于万历三十八年（1610）京师。见《明史·意大利亚传》。",
+      "endYear": 1610,
+      "endYearAccuracy": "exact",
+      "place": "澳门",
+      "placeNow": "今澳门",
+      "placeIds": [
+        "nanchang",
+        "nanjing",
+        "beijing"
+      ],
+      "polity": [
+        "ming"
+      ],
+      "people": [
+        "li-madou",
+        "xu-guangqi"
+      ],
+      "result": "西士东来，天文、历算、舆地、火器之学入中国，士大夫始知地为圆体",
+      "aliases": [
+        "西学东渐",
+        "利玛窦传教"
+      ],
+      "dynasties": [
+        "ming"
+      ],
+      "desc": "利玛窦，大西洋意大利亚人。万历中泛海入中国，始至澳门，习华言、衣华服、读华书；既而入肇庆建堂传教，继入南昌、南京，二十九年至京师，进方物，赐居东华门，卒于京。其学长于天文、历算、舆地。入中国，乃绘《坤舆万国全图》，示人以地为圆体、有五大洲，又言地具寒温五带，中国人闻所未闻。又以欧几里得《几何原本》授徐光启，光启与之共译前六卷，为中国算学别开一途；其徒庞迪我、熊三拔、龙华民等先后东来，译介历算、水利、火器之书。士大夫之与游者，徐光启、李之藻、杨廷筠、叶向高、冯应京，皆一时之选。然其学以天主教为体，缙绅之攻之者亦众；而西学之入中国，实自利玛窦始。",
+      "sources": [
+        {
+          "work": "明史",
+          "part": "意大利亚传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "mingqing-zhanzheng",
+      "name": "明清战争",
+      "display": "明清战争",
+      "kind": "span",
+      "type": "military",
+      "catalogs": [
+        "military",
+        "history"
+      ],
+      "scale": "war",
+      "importance": 3,
+      "year": 1618,
+      "yearAccuracy": "exact",
+      "yearNote": "天命三年二月下抚顺起，到康熙元年永历帝死止。",
+      "endYear": 1662,
+      "endYearAccuracy": "exact",
+      "placeIds": [
+        "shanhaiguan",
+        "beijing",
+        "nanjing",
+        "yangzhou"
+      ],
+      "belligerents": [
+        "ming",
+        "qing"
+      ],
+      "commanders": [
+        {
+          "id": "nu-er-ha-chi",
+          "side": "qing"
+        }
+      ],
+      "result": "永历帝被杀，清史稿写明亡",
+      "aliases": [
+        "辽东战争"
+      ],
+      "dynasties": [
+        "ming",
+        "qing"
+      ],
+      "desc": "天命三年二月，努尔哈赤以七大恨告天伐明，下抚顺。战争收到康熙元年四月永历帝被绞，清史稿写明亡。终点不是郑成功取台湾。一六一六年至一六三六年国号仍是金，交战方沿用 qing。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷一",
+          "note": "天命三年二月以七大恨告天伐明，下抚顺",
+          "kind": "classic"
+        },
+        {
+          "work": "清史稿",
+          "part": "卷四百七十四",
+          "note": "康熙元年四月吴三桂绞杀朱由榔，明亡",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "yapian-zhanzheng",
+      "name": "鸦片战争",
+      "display": "鸦片战争",
+      "kind": "span",
+      "type": "military",
+      "catalogs": [
+        "military",
+        "history"
+      ],
+      "scale": "war",
+      "importance": 3,
+      "year": 1840,
+      "yearAccuracy": "exact",
+      "yearNote": "道光二十年英人陷定海，二十二年白门条约。",
+      "endYear": 1842,
+      "endYearAccuracy": "exact",
+      "placeIds": [
+        "guangzhou",
+        "shanghai",
+        "zhenjiang",
+        "nanjing"
+      ],
+      "belligerents": [
+        "qing",
+        "yingjili"
+      ],
+      "commanders": [
+        {
+          "id": "lin-zexu",
+          "side": "qing"
+        }
+      ],
+      "people": [
+        "lin-zexu",
+        "dao-guang",
+        "guan-tianpei"
+      ],
+      "result": "英人陷定海，白门条约成",
+      "consequences": [
+        "baimen-heyue"
+      ],
+      "dynasties": [
+        "qing"
+      ],
+      "desc": "道光二十年，林则徐击毁载烟洋艇，英人陷定海县。二十一年春正月英人寇广东虎门，副将陈连陛及其子举鹏死之；二月英人陷虎门炮台及乌涌卡座，广东水师提督关天培等死之。道光二十二年画诺于静海寺，是为白门条约。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷十八",
+          "note": "林則徐等奏擊毀載煙洋艇",
+          "kind": "classic"
+        },
+        {
+          "work": "清史稿",
+          "part": "卷十八",
+          "note": "英人陷定海縣",
+          "kind": "classic"
+        },
+        {
+          "work": "清史稿",
+          "part": "卷十九",
+          "note": "英人寇廣東虎門，副將陳連陛及其子舉鵬死之",
+          "kind": "classic"
+        },
+        {
+          "work": "清史稿",
+          "part": "卷一百五十四",
+          "note": "畫諾於靜海寺，是為白門條約",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "baimen-heyue",
+      "name": "白门条约",
+      "display": "白门条约",
+      "kind": "point",
+      "type": "diplomatic",
+      "catalogs": [
+        "history"
+      ],
+      "importance": 3,
+      "year": 1842,
+      "yearAccuracy": "exact",
+      "yearNote": "道光二十二年画诺于静海寺，是为白门条约。",
+      "placeIds": [
+        "nanjing"
+      ],
+      "polity": [
+        "qing",
+        "yingjili"
+      ],
+      "people": [
+        "dao-guang"
+      ],
+      "result": "白门条约成",
+      "causes": [
+        "yapian-zhanzheng"
+      ],
+      "aliases": [
+        "南京条约",
+        "江宁条约"
+      ],
+      "dynasties": [
+        "qing"
+      ],
+      "desc": "道光二十二年，耆英等诣英舟，与璞鼎查画诺于静海寺，是为白门条约。鸦片战事的和约在这一纸落下。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷一百五十四",
+          "note": "耆英等遂詣英舟，與璞鼎查等用舉手加額禮訂約，復親具牛酒犒師，畫諾於靜海寺，是為白門條約",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "taiping-qiyi",
+      "name": "金田起事",
+      "display": "金田起事",
+      "kind": "span",
+      "type": "rebellion",
+      "catalogs": [
+        "military",
+        "history"
+      ],
+      "importance": 3,
+      "year": 1850,
+      "yearAccuracy": "exact",
+      "yearNote": "道光三十年金田起事，同治三年克复江宁。",
+      "endYear": 1864,
+      "endYearAccuracy": "exact",
+      "placeIds": [
+        "nanjing"
+      ],
+      "polity": [
+        "qing"
+      ],
+      "people": [
+        "hong-xiuquan",
+        "li-xiu-cheng",
+        "xian-feng",
+        "tong-zhi"
+      ],
+      "result": "克复江宁，江南平",
+      "aliases": [
+        "太平天国"
+      ],
+      "dynasties": [
+        "qing"
+      ],
+      "desc": "道光三十年，洪秀全在广西桂平县金田起事。同治三年官军克复江宁，洪秀全先自尽，李秀成被获，江南平。长江下游的对立政权到这一年结束。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷二十",
+          "note": "廣東花縣人洪秀全在廣西桂平縣金田起事",
+          "kind": "classic"
+        },
+        {
+          "work": "清史稿",
+          "part": "卷二十一",
+          "note": "官軍克復江寧，洪秀全先自盡，其子福瑱遁，獲賊酋洪仁達、李秀成，江南平",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
       "id": "zhonghua-minguo-chengli",
       "name": "中华民国临时政府成立",
       "display": "中华民国成立",
@@ -869,6 +2732,60 @@
         {
           "work": "中华民国史",
           "part": "中华民国建立相关章节",
+          "kind": "modern"
+        }
+      ]
+    },
+    {
+      "id": "kangri-zhanzheng",
+      "name": "抗日战争",
+      "display": "抗日战争",
+      "kind": "span",
+      "type": "military",
+      "catalogs": [
+        "military",
+        "history"
+      ],
+      "scale": "war",
+      "importance": 3,
+      "year": 1937,
+      "yearAccuracy": "exact",
+      "yearNote": "全面抗战起点为1937年7月7日卢沟桥事变；1931年起的局部抗战以九一八事变另列；终点1945年（8月15日日本宣布投降，9月2日签署降书）",
+      "endYear": 1945,
+      "endYearAccuracy": "exact",
+      "placeIds": [
+        "beijing",
+        "shanghai",
+        "nanjing"
+      ],
+      "belligerents": [
+        "minguo",
+        "riben"
+      ],
+      "result": "1945年日本投降，中国收回台湾，成为联合国创始会员国",
+      "aliases": [
+        "全面抗战",
+        "抗日战争（全面）",
+        "中国抗日战争"
+      ],
+      "dynasties": [
+        "minguo"
+      ],
+      "desc": "1937年7月7日，卢沟桥事变爆发，中国进入全面抗战，国民政府领导抗战，国共合作抗日。1945年8月15日，日本宣布投降；9月2日签署降书，战争结束。中国收回台湾，并成为联合国创始会员国。",
+      "sources": [
+        {
+          "work": "The Cambridge History of China, Vol.13 Part 2",
+          "part": "Ch.11 Nationalist China during the Sino-Japanese War 1937-1945, pp.547-608",
+          "kind": "modern"
+        },
+        {
+          "work": "The Cambridge History of China, Vol.13 Part 2",
+          "part": "Ch.10 Japanese aggression and China's international position 1931-1949, pp.492-546",
+          "kind": "modern"
+        },
+        {
+          "work": "中国大百科全书（第三版网络版）",
+          "part": "条目「七七事变」",
           "kind": "modern"
         }
       ]
@@ -960,6 +2877,57 @@
         {
           "work": "中国抗日战争史",
           "part": "受降与台湾光复相关章节",
+          "kind": "modern"
+        }
+      ]
+    },
+    {
+      "id": "dujiang-zhanyi",
+      "name": "渡江战役",
+      "display": "渡江战役",
+      "kind": "span",
+      "type": "military",
+      "catalogs": [
+        "military",
+        "history"
+      ],
+      "scale": "campaign",
+      "importance": 3,
+      "year": 1949,
+      "yearAccuracy": "exact",
+      "yearNote": "1949年4月20日夜人民解放军发起渡江作战，4月23日占领南京，5月27日上海解放，战役收场。",
+      "endYear": 1949,
+      "endYearAccuracy": "exact",
+      "endYearNote": "同月上海解放，战役即告收场，故与 year 同年而纪其事。",
+      "place": "长江下游",
+      "placeNow": "今江苏江阴至安徽湖口一带",
+      "placeIds": [
+        "nanjing",
+        "shanghai",
+        "hangzhou"
+      ],
+      "belligerents": [
+        "minguo",
+        "jiefangjun"
+      ],
+      "result": "占领南京，国民政府结束；民国最后一段国都与经济重心移手",
+      "aliases": [
+        "京沪杭战役"
+      ],
+      "dynasties": [
+        "minguo"
+      ],
+      "desc": "1949年4月，北平和平移交之后，国共谈判仍破裂。4月20日夜，人民解放军第二、第三野战军百万之众自江阴至湖口一线渡江，一举撕开长江防线。4月23日占领南京，国民政府结束；随后分兵东取沪杭、南下皖浙赣。5月27日上海解放，渡江战役收场。此役把民国的最后一段国都与经济重心移手，也直接引出此后南方的追歼与新政权建都北平。毛泽东、朱德、粟裕、汤恩伯未入人物库，本条不设人物引用。",
+      "sources": [
+        {
+          "work": "中华民国史事日志",
+          "part": "1949年4月20日",
+          "note": "4月20日夜发起渡江作战，4月23日占领南京，5月27日上海解放",
+          "kind": "modern"
+        },
+        {
+          "work": "中华民国史",
+          "part": "渡江战役相关章节",
           "kind": "modern"
         }
       ]
@@ -1095,6 +3063,207 @@
       ],
       "sampleNote": "腊会伏诛，夷三族",
       "sampleYear": 258
+    },
+    {
+      "person": {
+        "id": "du-yu",
+        "name": "杜预",
+        "display": "杜预",
+        "birth": 222,
+        "birthAccuracy": "approx",
+        "death": 285,
+        "deathAccuracy": "approx",
+        "birthNote": "《晋书》卷034载杜预卒时年六十三；《资治通鉴》卷081载其卒于太康五年（284），据享年逆推，生年为约数，原典未明载。",
+        "deathNote": "原登记285年与《晋书》卷003、《资治通鉴》卷081所载太康五年（284）卒不合；保留原年份并降为approx，记其与原典所载相差一年。",
+        "title": "镇南大将军，灭吴统帅，作《春秋左氏传集解》",
+        "bio": "杜预字元凯，京兆杜陵人，祖父杜畿曾任魏尚书仆射，父亲杜恕任幽州刺史。杜恕与宣帝不合，死于幽州，杜预因此久不得调；文帝嗣立后，他尚帝妹高陆公主，起家为尚书郎，承袭丰乐亭侯。在职四年后，他转入相府参军事，钟会伐蜀时任镇西长史。钟会反叛，僚佐多被杀害，杜预凭机智脱身，增邑一千一百五十户。他博学多通，常说：“德不可以企及，立功立言可庶几也。”他不仅熟悉典籍，也愿意以功业与政务立身。\n\n西晋初年，杜预与贾充等人定律令，完成后为法令作注，主张条文简约直截，并强调“必审名分”，使禁令易守。泰始年间，他任河南尹，奉诏议官员考课。他指出魏氏考课过密，主张删去繁细条文，交由主管官逐年考察属官，累积六年后再按优劣升黜。后司隶校尉石鉴以旧怨奏劾，他被免职；陇右遭虏军侵扰时，他又任安西军司、秦州刺史。石鉴命他出兵，他判断敌军正盛、晋军兵粮悬乏，建议合力运粮、待春进讨，并陈述五不可、四不须。石鉴另以修饰城门官舍、稽乏军兴奏劾，杜预以列侯身份赎罪；后来陇右战局果如他所料。\n\n回到朝廷后，杜预因善筹略参与军国决策，先后再任度支尚书。他奏请立籍田、经营边防，并提出兴常平仓、定谷价、较盐运、制课调等五十余条措施，内求利国、外图救边，多被采纳。他也活跃于礼制、历法与工程：为元皇后丧礼议定皇太子以谅闇终制，获准；针对历法误差奏上《二元乾度历》，并使之施行；因孟津渡口险要，请建河桥于富平津。他以“造舟为梁”回应反对意见，河桥建成后，武帝率百官临会、举觞赞他，杜预则把成功归于君主支持。周庙欹器旧有形制失传后，他重新制成并奏上，武帝对此大加赞叹。精细施政和工程治理，使朝野赞他号“杜武库”，称其所学所能无所不有。\n\n平吴之议兴起时，杜预与羊祜、张华赞成出兵；羊祜病重举他自代，朝廷任为镇南大将军、都督荆州诸军事。他袭破吴西陵督张政，再把俘获士兵送还孙皓，促使孙皓召回张政、改派刘宪。太康元年正月，杜预在江陵部署进军，遣军沿江西上，另令周旨等率奇兵八百人夜渡袭乐乡，以旗帜和巴山火光扰敌，最终擒吴都督孙歆、攻克江陵，沅湘以南至交、广各州郡相继归降。诸军有人想等来年再攻，杜预说：“今兵威已振，譬如破竹，数节之后，皆迎刃而解，无复着手处也。”吴平后，他主张天下虽安也不可忘战，勤于讲武；他疏引滍水、淯水灌田万余顷，开杨口以通零、桂水运，荆州百姓称他“杜父”。杜预本人不跨马作战，射箭不能穿札，却能统兵制胜；晚年潜心经籍，著《春秋左氏经传集解》《释例》《盟会图》《春秋长历》《女记赞》。太康五年（284）他在赴任司隶校尉途中卒于邓县，年六十三。史臣称他“兼儒风而转战”。",
+        "tags": [
+          "西晋"
+        ],
+        "categories": [
+          "general",
+          "classics"
+        ],
+        "primary": "general",
+        "polity": [
+          "jin"
+        ],
+        "gender": "male",
+        "lane": ""
+      },
+      "roles": [
+        "event",
+        "experience"
+      ],
+      "sampleNote": "晋灭吴之战",
+      "sampleYear": 279
+    },
+    {
+      "person": {
+        "id": "jia-chong",
+        "name": "贾充",
+        "display": "贾充",
+        "birth": 217,
+        "birthAccuracy": "approx",
+        "death": 282,
+        "deathAccuracy": "exact",
+        "birthNote": "太康三年（282）薨，年六十六，虚岁上推生年。",
+        "title": "西晋权臣，弑君之谋主",
+        "bio": "贾充字公闾，平阳襄陵人，父贾逵为魏豫州刺史。父亲晚年得子，取名充，寄以家门兴盛之愿。贾充少孤，居丧以孝闻，袭爵后入仕，任尚书郎，参与制定科令、度支考课，所拟章程多见施行；此后随景帝出征毌丘俭、文钦，又留监诸军，因功增邑。文帝执政后，贾充任大将军司马、右长史。\n\n文帝命他往见诸葛诞，表面商议讨吴，暗察其意。贾充询问天下是否都愿禅代，诸葛诞斥责他世受魏恩，不可把国家交给他人。贾充返回后判断诸葛诞终将反叛，建议及早征召；随军征讨诸葛诞时，他又建议深沟高垒、逼城而不战。高贵乡公攻相府时，贾充率众拒战；兵势将败，成济问他如何处置，贾充答道：“公等养汝，正拟今日，复何疑！”成济随即拔戈犯跸，刺杀皇帝，天子崩于车中。\n\n钟会在蜀地叛乱时，贾充受命督关中、陇右军务。军国多事，朝廷机密也与他商议，文帝又命他定律。文帝原欲以舞阳侯攸继位，贾充却说武帝年长宽仁、有君主之德，宜承社稷；文帝卧病询问后事，还以“知汝者贾公闾也”回答武帝。他参与晋受禅，先后任车骑将军、尚书仆射。新律颁行后，诏书称贾充与郑冲、荀顗、荀勖等共同典正律法，称刑宽禁简、百姓便利；朝廷还赐贾充子弟一人关内侯、绢五百匹，他坚辞，朝廷没有接受辞让。\n\n贾充有刀笔才，能观察上旨，也常荐达士人；《晋书》批评他无公方之操、不能正身率下、专以谄媚取容。任恺、庾纯等刚直守正，皆厌恶他。氐羌反叛后，任恺建议贾充镇关中，武帝遂命他都督秦、凉二州诸军事。将赴镇时，荀勖建议以贾充女南风配太子，武帝采纳；京师大雪，军不得发，皇储婚事已定，贾充遂未赴西镇，复居本职。南风后来册为太子妃。此后他转任太尉、行太子太保、录尚书事；咸宁三年请逊位未准，武帝又以公丘增封。伐吴时武帝命他为大都督，他以北有幽并、西有昆夷之患、岁谷不登、年老难胜等理由力谏停兵；武帝答称“君不行，吾便自出”，贾充不得已受节钺、统率中军南屯襄阳。孙皓降后，他获赐帛八千匹、增邑八千户；吴平后大惭惧，曾议请罪，武帝预到东堂等候，罢其节钺与僚佐，仍赐鼓吹、麾幢。疾笃后逊位，太康三年去世，年六十六，追赠太宰、谥武。",
+        "tags": [
+          "晋",
+          "西晋"
+        ],
+        "categories": [
+          "chancellor",
+          "official"
+        ],
+        "polity": [
+          "jin"
+        ],
+        "gender": "male",
+        "lane": ""
+      },
+      "roles": [
+        "event",
+        "experience"
+      ],
+      "sampleNote": "晋灭吴之战",
+      "sampleYear": 279
+    },
+    {
+      "person": {
+        "id": "wang-jun",
+        "name": "王濬",
+        "display": "王濬",
+        "birth": 206,
+        "birthAccuracy": "approx",
+        "death": 285,
+        "deathAccuracy": "exact",
+        "birthNote": "太康六年（285）卒、年八十，按虚岁逆推为206；原典未载生年。",
+        "deathNote": "《晋书·武帝纪》《王濬传》与《资治通鉴》卷八十一均系于太康六年（285）。",
+        "title": "龙骧将军，楼船下益州，先入建业",
+        "bio": "王濬出自弘农湖，家族世代为二千石官员。他博览典籍，姿貌出众，却不修饰名声，早年不为乡里称许；后来改换作风，变得疏朗通达，胸怀恢廓，志向远大。建宅时，他把门前道路拓宽数十步，表示要容纳长戟幡旗，旁人发笑，他以“燕雀安知鸿鹄之志”作答。州郡征辟他为河东从事后，不廉洁的守令常望风自退。燕国刺史徐邈选婿时，女儿在内堂相看佐吏，独指王濬，徐邈遂将女儿嫁给他。后来他参与征南军务，羊祜赏识他的才略；羊祜侄子担忧他志气过高、奢侈不节，羊祜仍认为他有大才，可以任用。\n\n王濬先后任巴郡、广汉太守。巴郡与吴接壤，戍卒服役辛苦，生下男孩常不抚养；他严明法令，又减轻徭课，对生育者给以休复，因而保全了数千人的性命。转任广汉后，他施行政令，百姓受惠。张弘杀益州刺史皇甫晏后，王濬受命为益州刺史，设谋平定张弘等人，凭功封关内侯；他又以威信招抚边地，徼外部族多来归附。朝廷原将他征为右卫将军、大司农，羊祜认为他有奇略，密表留任，他遂再任益州刺史。\n\n武帝谋伐吴，命王濬修造舟舰，木屑顺江漂下，吾彦劝孙皓增兵，孙皓没有听从。朝议仍多反对出兵时，王濬先受任龙骧将军、监梁益诸军事；他随后上疏，指出孙皓荒暴、吴人怨愤，自己造船七年已有朽败，且年已七十，力主尽快出兵。武帝采纳此议，发诏分遣诸军，王濬遂统兵。太康元年正月，他从成都出发，率唐彬攻下丹杨；二月克西陵、荆门、夷道、乐乡，沿江东下。吴将张象率舟师万人迎战，望见晋军旗帜便降。王濬抵达石头，孙皓率伪太子等出降；王濬解孙皓之缚，受璧焚榇，随后收取吴国图籍、封存府库，军无私焉。\n\n攻入建业前，王浑曾遣使邀王濬停船商议，王濬答以风利不能停泊，继续前进。王浑遂上表指他违诏、不受节度；武帝也责备他擅自行动，但仍认为其功不可因一过抹去。王濬先后上书自理、再次上表申辩；他又自认功大受王浑父子等抑制，屡次入见陈述攻伐之劳与遭枉情形，有时忿愤而径自离席。益州护军范通劝他凯旋后归功武帝与诸帅、少言平吴之事；王濬说自己怕受邓艾旧事牵连，难以释怀，承认这是偏失。时人称其“功重报轻”，秦秀等上表为他申诉，武帝升他为镇军大将军。王濬平吴后不复以素业自居，生活奢侈，后转任抚军大将军、开府仪同三司。史臣肯定其平吴之功，也批评他矜功。太康六年（285），王濬去世，年八十；《晋书》与《资治通鉴》均系于这一年。",
+        "tags": [
+          "西晋",
+          "灭吴"
+        ],
+        "categories": [
+          "general"
+        ],
+        "primary": "general",
+        "polity": [
+          "jin"
+        ],
+        "gender": "male",
+        "lane": ""
+      },
+      "roles": [
+        "event",
+        "experience"
+      ],
+      "sampleNote": "晋灭吴之战",
+      "sampleYear": 279
+    },
+    {
+      "person": {
+        "id": "wang-rong",
+        "name": "王戎",
+        "display": "王戎",
+        "birth": 234,
+        "birthAccuracy": "approx",
+        "death": 305,
+        "deathAccuracy": "exact",
+        "birthNote": "永兴二年（305）薨，年七十二，虚岁上推生年。",
+        "title": "竹林七贤，西晋司徒",
+        "bio": "王戎字濬冲，琅邪临沂人，父王浑任凉州刺史。传记以两则少年故事写其早慧：六七岁时围观猛兽，众人奔走而他神色自若；又见路边李树多果，料定果实必苦，摘尝果然。十五岁随父在郎署，阮籍与父亲交游，却每次停留后特意久谈王戎，称赞他的清赏。朝贤上巳禊洛时，王戎谈张良、季札，受到赏识；他为竹林七贤之一，回忆曾与嵇康、阮籍于黄公酒垆酣饮，自称参与竹林之游。父亲王浑死于凉州时，故吏赠送数百万钱，王戎辞而不受，因此显名。\n\n步入仕途后，他承袭父爵，历吏部黄门郎、散骑常侍、河东太守和荆州刺史。任豫州刺史时受命伐吴，派罗尚、刘乔为前锋，攻武昌；吴将杨雍、孙述等率众来降，牙门将孟泰又以蕲春、邾二县归降。吴平后，王戎进爵安丰侯，增邑六千户、赐绢六千匹；渡江安抚新附，荐举清节之士石伟，荆土悦服。南郡太守刘肇曾以五十端筒中细布贿赂王戎；司隶据此纠劾，王戎因知情却未收纳而不获罪。皇帝解释他只是“不欲为异”，清慎之士仍鄙视他，王戎因此损名。\n\n此后他迁光禄勋、吏部尚书，后任司徒。王戎创设甲午制，选举时先治百姓，然后授官。司隶傅咸上奏反对，指出官员任职未满就奏请调还，会使送故迎新不断、投机滋生，妨害农政。湣怀太子被废时，他没有出言匡谏。《晋书》本传称他“与时舒卷，无蹇谔之节”，并称典选以来“未尝进寒素”，只“与时浮沉，户调门选”。齐王冏向他问策时，他劝冏委权退让、退归私第，以保全自身；冏的谋臣葛旟发怒后，王戎佯作药发、坠厕脱身。\n\n王戎的名士风度与吝啬并存。任司徒时，他仍乘小马、走便门出游，家有田园水碓，广置产业，积财无度，却不自奉养；他每自执牙筹、昼夜算计，恒若不足；女儿嫁裴頠后向他借数万钱，久未归还，他便不悦；家中好李出售时，他常钻去果核以防种出同树，因而受世人讥议。此后他随帝北征，荡阴战败后又奔赴邺地，随驾还洛阳；西迁时出奔郏县，在危难中仍谈笑自若。早年他曾劝从弟王衍在乡议中给孙秀品第，孙秀后来得志、清算宿怨时，王戎、王衍因此获免。永兴二年死于郏县，时年七十二，谥元。",
+        "tags": [
+          "晋",
+          "西晋",
+          "琅邪王氏",
+          "竹林七贤"
+        ],
+        "categories": [
+          "chancellor",
+          "official"
+        ],
+        "polity": [
+          "jin"
+        ],
+        "gender": "male",
+        "lane": ""
+      },
+      "roles": [
+        "event",
+        "experience"
+      ],
+      "sampleNote": "晋灭吴之战",
+      "sampleYear": 279
+    },
+    {
+      "person": {
+        "id": "yang-hu",
+        "name": "羊祜",
+        "display": "羊祜",
+        "birth": 221,
+        "birthAccuracy": "approx",
+        "death": 278,
+        "deathAccuracy": "exact",
+        "birthNote": "按卒年278与《晋书·羊祜传》享年五十八依虚岁反推；原典未明载生年，保留为推算约年。",
+        "title": "征南大将军，与陆抗对境而各保其民",
+        "bio": "羊祜字叔子，泰山南城人，家族九世多以清德闻，祖父羊续曾任汉南阳太守，父亲羊道曾任上党太守；他是蔡邕外孙，也是景献皇后的同产弟。十二岁丧父后，羊祜哀思过度，侍奉叔父羊耽十分谨慎。长成后，他博学能文，郡中长官夏侯威看重他，把兄长夏侯霸的女儿嫁给他。夏侯霸降蜀后，姻亲多与之断绝往来，羊祜仍善待其妻族，恩礼有加。州府、五府先后征辟，他都不应召；与王沈一同受曹爽征辟时，他也认为委身事人不可轻率。这些选择显示出他不急于进取、重视名节与亲情的处世方式。\n\n文帝任大将军后征辟羊祜，他先未就职，随后由公车征授中书侍郎，继而历任给事中、黄门郎等职。武帝受禅后，以他参与辅佐之功任中军将军；皇帝有意灭吴，便委任他都督荆州诸军、持节镇守南夏。羊祜在荆州设立学校，安抚边境百姓，也让吴国降人来去自便。吴国石城守军原常侵扰襄阳，他设法使吴方撤守，晋军将戍逻减半，转为开垦八百余顷田地；他刚到任时军中粮储不足百日，任镇后期已积至十年之用。整顿军备与经营屯田并行，使前线能长期守备，而不只仰赖临时征发。\n\n羊祜以守信和克制经营晋吴边界。与陆抗对阵时，他约定日期再战，不用突袭；陆抗常告诫戍卒：“彼专为德，我专为暴，是不战而自服也。各保分界而已，无求细利。”陆抗称羊祜德量深厚；陆抗病时，羊祜馈药，陆抗服用而无疑，有人劝防，他答：「羊祜岂鸩人者！」有人俘获吴方两个孩子，他命人送还其家；吴将邓香被俘，他赦免对方，邓香后来感念其恩，率部下归降。晋军在吴境割谷，他核算所侵数量并送绢赔偿；游猎时若取得已被吴人射伤的禽兽，也都封还。陆抗认为晋军以德自持、吴军若专行暴虐，最终会不战而服。这种边地治理既争取人心，也为日后更大规模的战争保留了条件。\n\n羊祜长期主张伐吴，并参与制定进军方略。他早先在上疏中以“孙皓之暴，侈于刘禅；吴人之困，甚于巴蜀”说明吴国处境，并列出晋军由梁益、荆楚及徐扬等方向并进的计划。病重入朝后，武帝遣张华询问筹策；羊祜称伐吴可混一天下、兴起文教，也指出若孙皓去世而吴另立明主，长江将更难逾越，可能转成后患。他又举杜预自代。咸宁四年，羊祜病卒，年五十八。南州人听闻丧讯后罢市，巷中哭声相接；襄阳百姓在他常游的峴山立碑建庙，望碑者多流泪，杜预因称之为“堕泪碑”。他去世两年后吴国被平定，武帝举杯流泪，说：“此羊太傅之功也。”《晋书》还记载，羊祜所著文章及《老子传》并行于世。",
+        "tags": [
+          "西晋",
+          "灭吴"
+        ],
+        "categories": [
+          "general"
+        ],
+        "primary": "general",
+        "polity": [
+          "jin"
+        ],
+        "gender": "male",
+        "lane": ""
+      },
+      "roles": [
+        "event"
+      ],
+      "sampleNote": "晋灭吴之战",
+      "sampleYear": 279
+    },
+    {
+      "person": {
+        "id": "zhang-hua",
+        "name": "张华",
+        "display": "张华",
+        "birth": 232,
+        "birthAccuracy": "approx",
+        "death": 300,
+        "deathAccuracy": "exact",
+        "birthNote": "《晋书·张华传》载张华永康元年遇害、时年六十九；按虚岁倒推，约生于232年，不能视为确年。",
+        "title": "司空，博物洽闻，死于赵王伦之难",
+        "bio": "张华字茂先，范阳方城人，父张平曾任魏渔阳郡守。幼年失父，家贫牧羊；卢钦见而器重他，刘放也赏其才，以女妻之。张华学业博洽、文辞温丽，图纬方技无不详览，未成名时作《鹪鹩赋》寄意。阮籍读赋后称他有王佐之才，自此声名始著。张华后来著《博物志》十篇，文章亦流传于世。鲜于嗣荐他为太常博士，卢钦又向文帝推荐；张华先任河南尹丞而未赴，继任佐著作郎、长史、兼中书郎，奏议多获施行。晋受禅后，他任黄门侍郎，封关内侯。\n\n张华记忆过人。武帝曾询问汉代宫室制度和建章宫规模，他对答如流、画地成图，令武帝十分惊异。武帝暗中与羊祜谋划伐吴，群臣多以为不可，张华独赞成；羊祜病重时，武帝又遣张华问计。大举攻吴时，张华任度支尚书，核算漕运以定军谋。诸军进发却暂未有战果，贾充等上奏请求诛张华以谢天下；武帝说明这是自己的主意，张华仍坚信必胜。吴平后，诏书称其与羊祜共创大计、掌军分遣，进封广武县侯、增邑万户。晋史、礼仪典章和诏诰也多由他整理或起草。\n\n武帝问可托付后事的人选时，张华举荐齐王司马攸；此议不合帝意后，他被调出朝廷，任幽州都督、安北将军。张华抚纳新旧部众，戎夏归心，马韩、新弥等远方诸国遣使朝献，幽州边境安宁、连年丰收。惠帝即位后，他任太子少傅。杨骏被诛后朝廷议废皇太后，张华认为她并未得罪先帝，主张降号、别宫安置以全尊荣，未获采纳。楚王玮矫诏杀汝南王亮、卫瓘，朝廷惊慌；张华建议遣驺虞幡让外军解严，玮军果然败，他因功升任右光禄大夫、侍中、中书监。\n\n贾谧与贾后想让张华居朝纲、咨询政事；《晋书》称他尽忠匡辅、弥缝补阙，使海内晏然。他作《女史箴》讽谏后族，数年后代下邳王晃为司空。贾后谋废太子时，刘卞提出借太子兵力废后，张华以君父伦常和权柄难安为由拒绝；惠帝向群臣展示太子手书时，他又警告废黜正嫡可能招致丧乱，劝帝详察。赵王伦、孙秀谋废贾后之际，孙秀遣司马雅夜间邀张华合谋；张华认定其将篡夺而拒绝。当夜张华被诈称诏命收捕，临死前向张林申辩自己曾在式乾殿进谏，仍遭处斩、夷三族，时年六十九。《晋书》记他死时家无余财、文史满箱，迁居时曾载书三十车；其死令朝野悲痛，史家以“博物洽闻，世无与比”称其学识。他在西晋末朝局中的居中调护地位，也由此可见。",
+        "tags": [
+          "西晋",
+          "八王之乱"
+        ],
+        "categories": [
+          "official",
+          "literature"
+        ],
+        "primary": "official",
+        "polity": [
+          "jin"
+        ],
+        "gender": "male",
+        "lane": ""
+      },
+      "roles": [
+        "event"
+      ],
+      "sampleNote": "晋灭吴之战",
+      "sampleYear": 279
     },
     {
       "person": {
@@ -1394,6 +3563,42 @@
       ],
       "sampleNote": "苏峻之乱",
       "sampleYear": 327
+    },
+    {
+      "person": {
+        "id": "huan-wen",
+        "name": "桓温",
+        "display": "桓温",
+        "birth": 312,
+        "birthAccuracy": "approx",
+        "death": 373,
+        "deathAccuracy": "exact",
+        "birthNote": "晋书本传只记「时年六十二」而不载生年；通鉴卷103系其卒于宁康元年（373）七月己亥。312 为由卒年与享年逆推之约数，非年谱确证，故不标 exact。",
+        "deathNote": "资治通鉴卷103「太宗简文皇帝宁康元年……秋，七月，己亥，南郡宣武公桓温薨」，卒年明确，故仍标 exact。",
+        "title": "大司马，灭成汉、三伐北方，欲加九锡",
+        "bio": "桓温字元子，谯国龙亢人，宣城太守桓彝之子。生未期而温峤见之，称为「真英物」，遂以为名。桓彝为韩晃所害，温时年十五，枕戈泣血，志在复仇；十八岁诡称吊宾，手刃仇家江播之子彪兄弟三人，时人称之。少与刘惔善，惔称其「眼如紫石棱，须作猥毛磔，孙仲谋、晋宣王之流亚也」。尚南康长公主，拜驸马都尉，累迁徐州刺史。庾翼荐其「少有雄略」；翼卒，温都督荆梁四州诸军事、安西将军、荆州刺史。\n\n永和二年，温志在立勋于蜀，率众西伐。军次彭模，命参军周楚、孙盛守辎重，自将步卒直指成都，三战三捷。李势悉众战于笮桥，参军龚护战没，众惧欲退，鼓吏误鸣进鼓，因大破之。李势夜遁，至葭萌，面缚舆榇请命；温解缚焚櫬，送于京师。停蜀三旬，举贤旌善，以王誓、邓定、常璩等为参军，百姓咸悦；军未旋而王誓、邓定等反，温复讨平之。振旅还江陵，进位征西大将军、开府，封临贺郡公。朝廷杖殷浩等以抗温，温甚忿之；殷浩屡败，温奏废浩，自此内外大权一归温。永和十年北伐至霸上，耆老感泣曰：「不图今日复见官军！」苻健芟苗清野，军粮不属，收三千余口而还。\n\n后自江陵北伐，行经金城，见少为琅邪时所种柳皆已十围，慨然曰：「木犹如此，人何以堪！」攀枝执条，泫然流涕。登平乘楼眺瞩中原，又曰：「遂使神州陆沈，百年丘墟，王夷甫诸人不得不任其责！」袁宏以「运有兴废，岂必诸人之过」对，温作色以刘表大牛为喻，坐中失色。师次伊水，温亲被甲督弟冲等奋击姚襄，襄大败西走；温入金墉城，谒先帝诸陵，被毁者皆缮复之，迁降人三千余家于江汉之间。\n\n太和四年，温悉众北伐，凿钜野三百余里通舟运；至枋头，袁真不能开石门，军粮竭尽。温焚舟步退，凿井而饮，行七百余里；慕容垂以八千骑追及于襄邑，温军败绩，死者三万人。温深耻丧败，归罪于袁真，奏废为庶人；后破秦兵，擒袁瑾、朱辅送建康斩之。名实顿减，参军郗超进废立之计，温乃废帝而立简文帝。尝抚枕起曰：「既不能流芳后世，不足复遗臭万载邪！」简文遗诏「家国事一禀之于公，如诸葛武侯、王丞相故事」，温望禅位不副所望，甚愤怨。宁康元年入朝，讽朝廷加九锡；谢安、王坦之缓其事，锡文未及成而薨，时年六十二。史臣谓其「挺雄豪之逸气，韫文武之奇才」，而「挟震主之威，蓄无君之志」。",
+        "tags": [
+          "东晋",
+          "北伐"
+        ],
+        "categories": [
+          "regent",
+          "general",
+          "official"
+        ],
+        "primary": "regent",
+        "polity": [
+          "jin"
+        ],
+        "gender": "male",
+        "lane": ""
+      },
+      "roles": [
+        "event",
+        "experience"
+      ],
+      "sampleNote": "桓温灭成汉之战",
+      "sampleYear": 346
     },
     {
       "person": {
@@ -1729,6 +3934,113 @@
     },
     {
       "person": {
+        "id": "murong-chao",
+        "name": "慕容超",
+        "display": "慕容超",
+        "birth": 385,
+        "birthAccuracy": "approx",
+        "death": 410,
+        "deathAccuracy": "exact",
+        "birthNote": "义熙六年（410）送建康市斩之，时年二十六，虚岁上推生年。",
+        "title": "南燕末主，广固城破而族灭",
+        "bio": "慕容超字祖明，是慕容德兄长慕容纳的遗腹子。苻坚破邺后，纳曾任广武太守，去官后居张掖；慕容德南征时留下金刀。慕容垂在山东起兵后，苻昌杀害纳与德诸子，纳母公孙氏获免，怀孕的段氏入狱；狱掾呼延平因受德免罪之恩，救出两人逃到羌地，超在那里出生。超十岁时，公孙氏临终将金刀交给他，嘱他东归后还给叔父。呼延平又带超母子投奔吕光；吕隆降姚兴后，他们随凉州人迁长安。超母为报呼延氏恩情，把呼延平之女嫁给超。超怕姚氏拘留，装疯行乞；姚绍赏识他，劝姚兴留用。姚兴召见交谈后以为他愚钝，遂让他自由出入。慕容德遣使迎超时，他未告母妻便归广固，献上金刀并说明祖母遗言，德抚之号恸。\n\n德待超甚厚，封北海王，拜侍中、骠骑大将军、司隶校尉，开府置佐；因无子而有意立超为嗣，后立为太子。德死后，超于义熙元年继位，改元太上。超初任慕容钟都督中外诸军、录尚书事，慕容法都督四州，慕容镇任尚书令；又外放钟、段宏等宗室。封孚反对外放并谏公孙五楼不可内辅，超未采纳；史载钟、段宏面有不平。五楼不愿钟等留朝，屡进谗言；慕容法与超早先因言语结憾，德死后法又因不奔丧受超责让，常惧祸至，遂与钟、段宏谋反。超诛慕容统、慕容根、段封，并车裂封嵩；钟杀妻子后奔秦，慕容法、封融奔魏。\n\n姚兴仍拘超母妻，要求南燕称藩、献太乐伎。群臣议论时，张华反对侵掠吴地，主张暂降号求和并遣韩范出使；超称此议合意，令韩范出使姚兴。其后超遣张华、宗正元送太乐伎一百二十人，姚兴大悦，归还母妻。义熙三年，超追尊父为穆皇帝，立母段氏为皇太后、妻呼延氏为皇后。超不恤政事、好田猎；韩𧨳劝他闭关养士、勿攻东邻，超不听，遣兵陷宿豫，掳男女二千五百人交太乐。公孙五楼任侍中、尚书、左卫将军，“专总朝政”，其宗亲布满近侍，王公内外畏惧；宿豫战后，超封斛谷提等为郡县公，慕容镇指出公孙归“结祸延兵”而反对封赏，超怒不答，此后百官不敢进言。超曾议恢复肉刑、九等选官，因群臣意见不一而作罢。\n\n刘裕北伐时，公孙五楼主张守大峴、清野断粮，慕容超自恃兵力，不采其策；贺赖卢苦谏，慕容镇劝据险或出峴迎战、失利再守，超仍不从并将镇下狱。晋军过峴，败燕军于临朐，超逃回广固，遣张纲向姚兴乞师。围城后，他又写信刘裕，请为藩臣、以大峴为界并献马千区求和，刘裕拒绝。姚兴派姚强率一万步骑来援，因赫连勃勃大破秦军而召其返回；韩范随后降刘裕，并随刘裕巡城。城中男女大半患脚弱病，悦寿劝超降，超答：“吾宁奋剑决死，不能衔璧求生。”悦寿开门纳王师，超与左右数十骑出逃被俘，送建康市斩，时年二十六、在位六年。晋书记南燕历德、超二世十一年，于义熙六年灭亡。",
+        "tags": [
+          "十六国",
+          "南燕",
+          "慕容"
+        ],
+        "categories": [
+          "monarch",
+          "outsider",
+          "falling"
+        ],
+        "primary": "monarch",
+        "polity": [
+          "shiliuguo"
+        ],
+        "gender": "male",
+        "lane": ""
+      },
+      "roles": [
+        "event",
+        "experience"
+      ],
+      "sampleNote": "广固陷落，南燕灭亡",
+      "sampleYear": 409
+    },
+    {
+      "person": {
+        "id": "yao-hong",
+        "name": "姚泓",
+        "display": "姚泓",
+        "birth": 388,
+        "birthAccuracy": "approx",
+        "death": 417,
+        "deathAccuracy": "exact",
+        "birthNote": "义熙十三年（417）送建康市斩之，时年三十，虚岁上推生年。",
+        "title": "后秦末主，长安城破送建康市",
+        "bio": "姚泓字元子，是姚兴长子。史书称他孝友宽和，同时记其多病、欠缺经世之用；姚兴曾考虑立他为嗣，迟疑一段时间后才立为太子。姚兴每逢出征或巡游，常让姚泓总摄后事。姚泓博学善谈论，尤其喜爱诗咏；王尚、段章、富允文以儒术侍讲，胡义周、夏侯稚也以文章与他交游。他反对王敏、郭播建议的严刑酷法，认为政教烦苛只会使人求免；还亲自探视博士淳于岐，拜于床下，自此公侯见师傅皆拜。\n\n姚泓代父主政时曾平定刘厥在万年聚众的叛乱，之后拒绝诸将夸大战功的建议，称自己绥御失和，应引咎归罪。他也没有因姚弼谋夺太子之位而改变兄弟间的礼遇。义熙十二年（416），姚兴病逝，姚泓诛杀姚愔、尹元等谋乱者，发丧后即帝位，改元永和；父亲下葬后，才亲自处理政务，并请文武官员直言时政得失。\n\n新君即位后，姚泓接连处理羌酋党容、北地太守毛雍的反叛，姚绍等人平定了叛乱。外患也随即压境：赫连勃勃进攻阴密、侵扰雍州，刘裕率军由东面北伐。姚绍建议迁诸镇户、充实京畿，梁喜认为安定仍可守，姚泓采纳梁喜之议。洛阳被围时，他派阎生、姚益男前往救援，并令姚懿出兵策应；姚洸最终因部将主张出战而向晋军投降。姚懿随后举兵僭号，姚绍渡薄津击破临晋叛户，进入蒲阪后擒获姚懿。\n\n随后，姚恢率安定镇户三万八千，焚烧室宇，从北雍州进逼长安，姚泓一度陷于内外离叛。姚泓命姚绍率步骑五万拒晋军于潼关；姚绍派姚洽等截断晋军转运，姚洽等战败后，他忧愤发病，托姚赞后事，吐血而死。姚泓遣使向魏求援，魏军进据河内声援。刘裕随后至陕城、潼关，王镇恶在渭桥大破姚丕；姚泓出援时，秦军败退践踏，姚泓单骑还宫，后与姚裕等数百骑出奔石桥。姚泓计无所出，谋降刘裕；幼子姚佛念劝他自裁，姚泓没有回应，佛念登宫墙投下而死。姚泓随后携妻子至晋军营垒请降，被送往建康斩于市，时年三十，在位二年。姚苌僭立起，至姚泓而亡，后秦历三世而灭。",
+        "tags": [
+          "十六国",
+          "后秦",
+          "羌"
+        ],
+        "categories": [
+          "monarch",
+          "outsider",
+          "falling"
+        ],
+        "primary": "monarch",
+        "polity": [
+          "shiliuguo"
+        ],
+        "gender": "male",
+        "lane": ""
+      },
+      "roles": [
+        "event",
+        "experience"
+      ],
+      "sampleNote": "长安失守，携妻子请降",
+      "sampleYear": 416
+    },
+    {
+      "person": {
+        "id": "yao-xing",
+        "name": "姚兴",
+        "display": "姚兴",
+        "birth": 366,
+        "birthAccuracy": "approx",
+        "death": 416,
+        "deathAccuracy": "disputed",
+        "birthNote": "生年依卷118所记义熙十二年（416）卒、年五十一按虚岁上推；卷010另系卒于义熙十一年（415），故此推算受卒年异说影响。",
+        "deathNote": "卷118《姚兴载记》记义熙十二年（416）卒，年五十一、在位二十二年；卷010《安帝纪》系于义熙十一年（415），两书有异，字段暂取卷118所记年份。",
+        "title": "后秦之主，弘法译经而守成",
+        "bio": "姚兴字子略，是姚苌长子。苻坚在位时，他任太子舍人；姚苌在马牧时，姚兴从长安冒难投奔，随后被立为皇太子。姚苌出征，常把后方事务交由他统摄。姚兴镇守长安后有威惠，与中舍人梁喜、洗马范勖讲论经籍，不因兵难废学，时人受其影响；他在长安设立律学，并召郡县散吏授以律学。\n\n姚苌死后，姚兴秘不发丧，安排叔父姚绪镇守安定、姚硕德镇阴密、弟弟姚崇守长安；姚硕德到后，姚兴优礼相待并遣之。他一向谦恭孝友，待姚绪、姚硕德如家人；朝廷大政，也先咨询两位叔父再施行。姚兴自称大将军，率军讨伐苻登；苻登来攻时，他亲率精骑迫近敌军，又令尹纬率步军援助据守马嵬堡的姚详。狄伯支传达姚兴“苻登窮寇，宜持重，不可輕戰”的意见，尹纬却坚持出战，最终大破苻登，苻登军夜间溃散，姚兴这才发丧。太元十九年（394），姚兴在槐里即帝位，改元皇初；之后又在山南击杀苻登，遣散其部众归农，并把阴密三万户迁往长安。\n\n即位后，后秦由关中向河洛扩张。隆安三年（399），姚兴攻陷洛阳，执河南太守辛恭靖；《晋书·姚兴载记》还记洛阳陷落后，淮、汉以北诸城多请求降附。姚兴命郡国每年荐举清廉孝行者一人。次年，他讨伐乞伏乾归，使其归降；隆安五年（401），吕隆也向姚兴投降。同年姚兴进攻北魏，却遭大败而还。这些事实呈现后秦势力一度伸展到河洛，也记下其与北魏交锋受挫。\n\n姚兴礼遇鸠摩罗什，迎他入关，以国师之礼安置于西明阁、逍遥园。姚兴又使八百余沙门传受经旨、续译经论三百余卷；他弘扬佛法，在永贵里起浮图、于中宫立波若台，远方沙门来者五千余人。晚年姚弼数次谋乱，姚兴曾免去他的尚书令，让他以将军、公爵身份归第；姚兴病危时，少子姚耕儿误传父已崩，姚愔与其党率甲士攻端门。姚兴抱病临前殿赐死姚弼，东宫兵随后从后夹击，姚愔等败退逃往骊山；姚兴召姚绍、姚赞、梁喜、尹昭、敛曼嵬入内寝受遗辅政。《晋书》卷118记姚兴于义熙十二年（416）去世，时年五十一、在位二十二年；卷010则系其卒于义熙十一年（415）。按卷118纪年，明年刘裕克长安、执姚泓；卷010也记刘裕于义熙十三年（417）克长安并执姚泓，姚兴卒年存在异说。",
+        "tags": [
+          "十六国",
+          "后秦",
+          "羌"
+        ],
+        "categories": [
+          "monarch",
+          "outsider"
+        ],
+        "primary": "monarch",
+        "polity": [
+          "shiliuguo"
+        ],
+        "gender": "male",
+        "lane": ""
+      },
+      "roles": [
+        "event"
+      ],
+      "sampleNote": "刘裕灭后秦之战",
+      "sampleYear": 416
+    },
+    {
+      "person": {
         "id": "fu-liang",
         "name": "傅亮",
         "display": "傅亮",
@@ -1794,6 +4106,38 @@
     },
     {
       "person": {
+        "id": "liu-yilong",
+        "name": "刘义隆",
+        "display": "宋文帝刘义隆",
+        "birth": 407,
+        "birthAccuracy": "exact",
+        "death": 453,
+        "deathAccuracy": "exact",
+        "title": "宋文帝，元嘉之治，北伐三败",
+        "bio": "太祖文皇帝讳义隆，小字车儿，武帝第三子，义熙三年生于京口。少封宜都王、食邑三千户，镇荆州，是岁入朝，时年十四，长七尺五寸，博涉经史，善隶书。景平二年少帝废，百官奉迎，行台至江陵进玺绂，义隆还于中堂即皇帝位；改元元嘉，大赦天下，追尊生母胡婕妤为皇太后，谥曰章后。\n\n即位后亲览朝政，元嘉三年正月下诏罪徐羡之、傅亮，羡之闻诏自刭，傅亮伏诛；又遣中领军到彦之、征北将军檀道济讨荆州刺史谢晦，帝亲率六师西征，大赦天下。戊辰大破谢晦于隐矶，己卯擒晦于延头，送京师伏诛，纲维备举。元嘉二年春司徒徐羡之、尚书令傅亮表归政，帝始亲览。即位之初减荆湘二州今年税布之半，蠲民间逋负，数诏劝课农桑、遣使巡方。史臣论其「纪纲备举、条禁明密」，每以「元嘉」与东汉建武、永平并称，谓海内谧如；又讥其「优制兵略」而事乖于疆场者，已先著于论赞之中；故有「虽覆师丧旅，而摧强纵敌，后寇边鄙，计也不审」之论，元嘉盛名与北伐失算遂并存于国史一篇。\n\n然性终多猜忌，名将功臣多以疑见杀。自元嘉七年锐意北略，到彦之、王玄谟等屡兴师河南，得失无定，史臣称「虽覆师丧旅，而摧强纵敌，后寇边鄙，计也不审」。十三年檀道济与子弟同日伏诛，自毁长城。二十七年十二月戊午内外纂严，庚午虏伪主率大众至瓜步，壬午内外戒严，建康震动，江淮残破，为南朝立国以来所未有之江北大警。\n\n三十年春太子劭事发到难回，二月甲子帝崩于含章殿，时年四十七，谥曰景皇帝，庙曰中宗。史臣论其幼年特秀，弱心智达，内清外晏，四海谧如；然动必以正，每以建武、永平故事自期，偏于文德而于大事多所抉择失宜。虽覆师丧旅而不惩前失，遂使寇隙日深，瓜步之警足以见矣。晚遭宫闱之变，元嘉治局遂告终结。",
+        "tags": [
+          "南朝",
+          "刘宋"
+        ],
+        "categories": [
+          "monarch"
+        ],
+        "primary": "monarch",
+        "polity": [
+          "nan"
+        ],
+        "gender": "male",
+        "lane": ""
+      },
+      "roles": [
+        "event",
+        "experience"
+      ],
+      "sampleNote": "元嘉之治",
+      "sampleYear": 424
+    },
+    {
+      "person": {
         "id": "xu-xianzhi",
         "name": "徐羡之",
         "display": "徐羡之",
@@ -1824,6 +4168,103 @@
       ],
       "sampleNote": "废少帝立文帝",
       "sampleYear": 424
+    },
+    {
+      "person": {
+        "id": "pei-songzhi",
+        "name": "裴松之",
+        "display": "裴松之",
+        "birth": 372,
+        "birthAccuracy": "approx",
+        "death": 451,
+        "deathAccuracy": "exact",
+        "birthNote": "《宋书·裴松之传》称元嘉二十八年卒时年八十，据元嘉二十八年（451）按虚岁上推得 372。",
+        "deathNote": "元嘉二十八年（451）卒，年八十，事在《宋书·裴松之传》。",
+        "title": "元嘉六年奏上《三国志》注六十五卷，与《三国志》并行传世，为史注之冠",
+        "bio": "裴松之字世期，河东闻喜人。祖昧为光禄大夫，父珪历员外郎。松之年八岁即通《论语》《毛诗》，博览坟籍，立身简素。弱冠拜殿中将军。义熙初为吴兴故鄣令，在任有绩，入为尚书祠部郎。\n\n松之以世立私碑往往乖实、劳费百姓，上表论碑铭之制，请凡欲立碑者悉先奏闻、经朝议许可然后听之，由是并断妄立。论谓碑铭乖实、虚伪成俗，不加禁裁其敝无已。元嘉三年太祖分遣大使巡行诸州，班宣诏书访民隐、旌操行，松之使湘州，返朝奏二十四条，备述湘州礼俗得失，论者美其奉使之议。稍迁中书侍郎、司冀二州大中正。\n\n时诏松之注陈寿《三国志》。松之鸠集传记，增广异闻，既成奏上六十五卷。太祖善之，称「此为不朽矣」。出为永嘉太守，勤恤百姓，吏民便之。入补通直散骑常侍，复领二州大中正，寻出为南琅邪太守。\n\n元嘉十四年致仕，拜中散大夫，寻领国子博士，进太中大夫。太祖北征洛下，曾以松之领司州主簿、治中；又历零陵内史，徵为国子博士。论五庙乐，以臧氏庙乐亦宜与四庙同，典礼精熟。续何承天国史未及撰述，元嘉二十八年卒，时年八十。子駰为南中郎参军，又注《司马迁史记》。松之所著文论及《晋纪》并行于世。后人论史注，必与范晔《后汉书》并称南朝史学双璧，为后世读《三国志》所不可或缺的注本。",
+        "tags": [
+          "南北朝",
+          "刘宋"
+        ],
+        "categories": [
+          "official",
+          "historian"
+        ],
+        "primary": "historian",
+        "polity": [
+          "nan"
+        ],
+        "gender": "male",
+        "lane": ""
+      },
+      "roles": [
+        "event",
+        "experience"
+      ],
+      "sampleNote": "注《三国志》成",
+      "sampleYear": 429
+    },
+    {
+      "person": {
+        "id": "tan-daoji",
+        "name": "檀道济",
+        "display": "檀道济",
+        "birthAccuracy": "unknown",
+        "death": 436,
+        "deathAccuracy": "exact",
+        "title": "征南大将军，万里长城之冤死",
+        "bio": "高平金乡人，左将军檀韶少弟也，少孤，居丧备礼，奉姊事兄，以和谨致称。高祖创义，道济从入京城，随征桓循、卢循、桓谦等，身先士卒，所至辄捷，以军功见重。义熙中从刘道规西讨，又为太尉府佐；世子镇京口时为其司马，与江北军镇往还。宋代建构，以佐命功封公侯，历护军、丹阳尹、镇北将军，屡破北魏寇边。宋景平、元嘉初讨谢晦、诛徐傅之役，道济皆预其功，朝廷愈倚之为方面之帅。\n\n义熙十二年高祖北伐，道济为前锋，所至城戍望风降服；议者谓应悉戮以为京观，道济曰「伐罪吊民，正在今日」，皆释而遣之。长安平后，又为西中郎司马、南蛮校尉。元嘉三年与到彦之大破谢晦于隐矶，车驾自芜湖反旆，晦走延头被禽；事平，迁都督江州等四郡诸军事、征南大将军、开府仪同三司、江州刺史，威权之盛，百官莫及。道济诸子侄并骁辩有才干，宗族强盛，虽功臣宿将亦为之侧目。彼时江州刺史镇南之任，实冠当时诸将。\n\n元嘉八年加道济都督征讨诸军事，率众北讨，军至东平寿张县，值虏安平公乙旃眷，连战破之；虽终陷滑台，于历城全军而反，不失旗鼓，进位司空，威震江左。\n\n朝廷因此疑畏：太祖寝疾累年，屡经危殆，彭城王义康虑宫车晏驾，道济不可复制，遂与内廷相谋。元嘉十三年春，将遣道济还镇，已下船矣，会上疾动，召入祖道，收付廷尉，与其子及女婿等八人同日伏诛。初，道济见收，脱帻投地曰「乃复坏汝万里之长城」。是日收道济与子给事黄门侍郎植等八人，并于廷尉伏诛；又收司空参军薛彤付建康伏法，复遣人至寻阳收道济子夷、邕、演及参军高进之诛之。薛彤、进之并道济腹心，有勇力，时以比张飞、关羽。邕子孺儿时被宥，后仕奉朝请，而道济一系军事骨干已尽矣。遂为南朝自毁长城之喻，北境屏藩由此而大损矣。",
+        "tags": [
+          "南朝",
+          "刘宋"
+        ],
+        "categories": [
+          "general"
+        ],
+        "primary": "general",
+        "polity": [
+          "nan"
+        ],
+        "gender": "male",
+        "lane": ""
+      },
+      "roles": [
+        "event",
+        "experience"
+      ],
+      "sampleNote": "元嘉北伐",
+      "sampleYear": 430
+    },
+    {
+      "person": {
+        "id": "liu-yikang",
+        "name": "刘义康",
+        "display": "刘义康",
+        "birthAccuracy": "unknown",
+        "death": 451,
+        "deathAccuracy": "exact",
+        "deathNote": "「義康不肯服藥，曰：『佛教自殺不復得人身』」（宋书·彭城王义康传），承元嘉二十八年安成郡纪传系年。",
+        "title": "彭城王，宋文帝弟，主相之争而贬死安成",
+        "bio": "彭城王义康，宋武帝第四子，少而聪察。年十二出镇寿阳督四州，封彭城王；太祖践祚后历荆湘雍梁益宁南北秦八州刺史，又录尚书与司徒王弘共辅朝政。弘多疾且谦退，内外众务一断义康；刘湛为长史，人物政令多所咨访，故藩镇尚有善政之声。义康性好吏事，锐意文案，府门常数百乘车，寒贱亦得引接，一闻不忘；爱吝官爵，朝士才俊引入府中，忤旨者即度为台官，权倾一时。\n\n义康侍疾尽诚，太祖疾剧常赖其参决，遂使义康具顾命草诏；湛与孔胤秀等因疾濒危索晋立康帝故事，义康不答而奸党已萌。十六年后帝绝幸东府，以西州贡甘供御以次献义康等事触嫌。十七年诛刘湛、刘斌、孔胤秀等，义康表逊位，改授江州出镇豫章，朝廷大事仍报之；至范晔等谋反并逮义康，表请削爵废为庶人，徙安成郡。\n\n安成相沈邵守之，义康读淮南厉王长事，叹曰「前代乃有此，我得罪为宜」。使沈邵、萧斌总豫章事，谢综、范晔辈往来；尚书大事仍报，资赐优厚如旧，帝忌心遂不可解。豫章胡诞世等谋奉义康为乱，事觉，上忧异志者复奉义康，命齎药赐死。义康不肯服，曰「佛教自杀不复得人身」，人掩杀之，时年四十三。会稽长公主叩头请保全弟命，帝指蒋山为誓，其后晔狱仍牵连义康。义康女与诸子多受诛徙，孝明后始有翻雪之诏。\n\n义康之死，标志元嘉中学武与侨置南北经略背景下宗室辅政之终结：文帝兄弟之恩不敌猜忌，湛党、孔胤秀、范晔之徒又层层附翼。会稽公主叩帝借彭城王命、蒋山为誓而晔狱仍至，可见猜忌之深。史载檀道济被戮亦出于虑帝崩后难制之语，读义康传宜知功臣宗室并遭削权。东晋以来柴桑用弟、刘宋之鉴于此一变，中枢遂由文帝亲揽而勿复假王协政。江夏王义恭、南郡王义宣等虽分镇方州，再无意复彭城、录尚书之局，元嘉政体由此定型，史家遂并称「王侯辅政之祸」。",
+        "tags": [
+          "南北朝",
+          "刘宋"
+        ],
+        "categories": [
+          "royal-kin"
+        ],
+        "primary": "royal-kin",
+        "polity": [
+          "nan"
+        ],
+        "gender": "male",
+        "lane": ""
+      },
+      "roles": [
+        "event"
+      ],
+      "sampleNote": "檀道济之死",
+      "sampleYear": 436
     },
     {
       "person": {
@@ -1862,38 +4303,6 @@
     },
     {
       "person": {
-        "id": "liu-yilong",
-        "name": "刘义隆",
-        "display": "宋文帝刘义隆",
-        "birth": 407,
-        "birthAccuracy": "exact",
-        "death": 453,
-        "deathAccuracy": "exact",
-        "title": "宋文帝，元嘉之治，北伐三败",
-        "bio": "太祖文皇帝讳义隆，小字车儿，武帝第三子，义熙三年生于京口。少封宜都王、食邑三千户，镇荆州，是岁入朝，时年十四，长七尺五寸，博涉经史，善隶书。景平二年少帝废，百官奉迎，行台至江陵进玺绂，义隆还于中堂即皇帝位；改元元嘉，大赦天下，追尊生母胡婕妤为皇太后，谥曰章后。\n\n即位后亲览朝政，元嘉三年正月下诏罪徐羡之、傅亮，羡之闻诏自刭，傅亮伏诛；又遣中领军到彦之、征北将军檀道济讨荆州刺史谢晦，帝亲率六师西征，大赦天下。戊辰大破谢晦于隐矶，己卯擒晦于延头，送京师伏诛，纲维备举。元嘉二年春司徒徐羡之、尚书令傅亮表归政，帝始亲览。即位之初减荆湘二州今年税布之半，蠲民间逋负，数诏劝课农桑、遣使巡方。史臣论其「纪纲备举、条禁明密」，每以「元嘉」与东汉建武、永平并称，谓海内谧如；又讥其「优制兵略」而事乖于疆场者，已先著于论赞之中；故有「虽覆师丧旅，而摧强纵敌，后寇边鄙，计也不审」之论，元嘉盛名与北伐失算遂并存于国史一篇。\n\n然性终多猜忌，名将功臣多以疑见杀。自元嘉七年锐意北略，到彦之、王玄谟等屡兴师河南，得失无定，史臣称「虽覆师丧旅，而摧强纵敌，后寇边鄙，计也不审」。十三年檀道济与子弟同日伏诛，自毁长城。二十七年十二月戊午内外纂严，庚午虏伪主率大众至瓜步，壬午内外戒严，建康震动，江淮残破，为南朝立国以来所未有之江北大警。\n\n三十年春太子劭事发到难回，二月甲子帝崩于含章殿，时年四十七，谥曰景皇帝，庙曰中宗。史臣论其幼年特秀，弱心智达，内清外晏，四海谧如；然动必以正，每以建武、永平故事自期，偏于文德而于大事多所抉择失宜。虽覆师丧旅而不惩前失，遂使寇隙日深，瓜步之警足以见矣。晚遭宫闱之变，元嘉治局遂告终结。",
-        "tags": [
-          "南朝",
-          "刘宋"
-        ],
-        "categories": [
-          "monarch"
-        ],
-        "primary": "monarch",
-        "polity": [
-          "nan"
-        ],
-        "gender": "male",
-        "lane": ""
-      },
-      "roles": [
-        "event",
-        "experience"
-      ],
-      "sampleNote": "瓜步之役",
-      "sampleYear": 450
-    },
-    {
-      "person": {
         "id": "tuoba-tao",
         "name": "拓跋焘",
         "display": "太武帝拓跋焘",
@@ -1923,6 +4332,105 @@
       ],
       "sampleNote": "瓜步之役",
       "sampleYear": 450
+    },
+    {
+      "person": {
+        "id": "liu-jun",
+        "name": "刘骏",
+        "display": "刘骏",
+        "birth": 430,
+        "birthAccuracy": "exact",
+        "death": 464,
+        "deathAccuracy": "exact",
+        "deathNote": "宋书·孝武帝纪：大明八年闰五月庚申帝崩于玉烛殿，年三十五。",
+        "title": "刘宋孝武帝，大明八年崩",
+        "bio": "刘骏字休龙，小字道民，文帝第三子，元嘉七年八月生。十六年立武陵王，食邑二千户，历都督湘、南豫、雍、徐、江诸州，戍石头，尤以襄阳、彭城两镇“未有皇子重镇”，史称为日后经略关河伏笔。二十七年坐汝阳战败降号镇军，又督江州讨缘江蛮，三十年正月出次西阳五洲，正值东宫之乱爆发。\n\n太子刘劭与始兴王濬弑文帝于含章殿，劭自立；骏徙征南将军、加侍中，率众入讨，江夏王义恭、南谯王义宣、雍州刺史臧质并举义兵。四月元景前锋至新亭立营，劭亲攻元景大败；丙寅上次江宁，戊辰至于新亭，己巳即皇帝位，改元孝建，大赦、荡除赃议、赐复田租；五月甲戌申坦克京城，丙子克定京邑，劭、濬伏诛。尊所生路淑媛为皇太后，立妃王氏为皇后；义恭录尚书、义宣丞相、沈庆之领军，王僧达等为相国辅弼。\n\n孝建二年鲁爽、臧质、义宣、徐遗宝连兵，骏内外戒严，沈庆之斩爽于历阳小岘，王玄谟梁山破义宣，臧质走武昌见杀，七月义宣于江陵赐死。继而分扬立东扬、郢州，省录尚书事，频改封诸王；大明改元后立子业为皇太子，广陵破诞“悉诛男丁”、休祐、休业等皇子迭徙，大明三重税、坊市之禁、王公诏狱、华林听讼，皆反映出位后猜忌宗室与加紧搜敛。\n\n北边索虏屡寇青徐，恍惚间讨番禺、川西蛮酋，江南水旱饥荒赈恤不绝；湘东王彧、建安王休仁等掌禁旅方镇，而子业、子鸾、休祐先后争抚军、扬都督之柄。大明八年闰五月庚申崩于玉烛殿，年三十五，葬秣陵景宁陵。即位之初赐文武爵、从军者二等，改中兴亭名号，解严后车驾幸东府，分扬立东扬、郢州以削方镇之权，孝建之风由此转切。即位诏分遣大使巡省方俗，孝建、大明间屡遣陆徽、江淹等东州乡巡赈恤，亦数下崇儒、减吏员、停征敛之诏，而行废不逮意；方镇刺史迭夺边要，以至淮南袁景弃市、襄城王子韶忤旨。沈约论孝武以“尽民命以自养”，犹桀纣之行，大明之治遂与元嘉盛世判然两途。",
+        "tags": [
+          "南北朝",
+          "刘宋"
+        ],
+        "categories": [
+          "monarch"
+        ],
+        "primary": "monarch",
+        "polity": [
+          "nan"
+        ],
+        "gender": "male",
+        "lane": ""
+      },
+      "roles": [
+        "event",
+        "experience"
+      ],
+      "sampleNote": "元凶之乱",
+      "sampleYear": 453
+    },
+    {
+      "person": {
+        "id": "liu-shao",
+        "name": "刘劭",
+        "display": "元凶刘劭",
+        "birthAccuracy": "unknown",
+        "death": 453,
+        "deathAccuracy": "exact",
+        "deathNote": "「劭、濬及劭四子……並梟首大航，暴尸於市」（宋书·二凶传），承元嘉三十年台城之陷纪传系年。",
+        "title": "弑父自立之元凶，在位三月，枭首大航",
+        "bio": "元凶劭字休远，文帝长子，帝即位后生之，三岁方公布，六岁立皇太子。天姿美须眉，好弓马史传，长于禁中总领府事，恩宠无度；武帝欲劝农，后宫皆蚕，劭与始兴王濬共托女巫严道育偃蛊，埋文帝形像于含章殿前，又以隐语通书，呼父为「彼人」，专为奸慝。\n\n元嘉三十年春，其事备发，帝将废劭、赐死濬，使收严道育二婢，濬驰告劭，劭遂定谋。帝睡眠中欲停半輗，严道育对小黄门言「此事自与汝不涉」；二十日夜，劭诈诏鲁秀反，率腹心二千余人入宫，于夫妇对榻之际手刃文帝，并杀徐湛之、江湛、潘淑妃等。迟明伪即帝位，改元太初，任萧斌、何尚之，而尽杀宗室与不利己者。遣使杀荀赤松、江徽等徐湛之、江湛亲党，收武库兵仗，又以王僧绰阻改元、预废立而诛之；鲁秀怀惧，劭反以手书安之。文帝兄弟骨肉多被囚于城中，人心崩离。\n\n世祖刘骏与义宣、诞等举义，檄称「枭镜反噬，难发天属」，柳元景自石头东下，沈庆之等分路赴讨。劭调兵守石头、新亭，恶战旬日，台城涅，尚以数人迎奉。孝武入城，枭劭首于大航，暴尸于市，四子同日伏诛，在位仅三月。始兴王濬亦被擒斩，萧斌等并夷。\n\n史臣称巫蛊之祸本由鬻官并进、东宫怨望相激，劭之狂悖虽自取，亦反映元嘉中晚期太子权盛与忧疑帝心之长。太初僭位后任萧斌、何尚之而杀王僧绰、袁淑诸老臣，欲以「薄赋轻徭」安抚，然檄至而义师云集，石头新亭连番恶战，终至枭首。读《二凶传》须并观文帝疾笃增兵、彗星守氐与前夜昏晦等细节，知蓄谋非一夕，而台城血变遂为南朝宫闱之惨烈极点。孝武即位后改元孝建，追谥先帝为太祖，洗削太初年号，南朝法统因之一再正名。始兴王濬同谋而在京口，闻变驰入同弑，后亦伏诛；兄弟二人并号「二凶」，为宋代宫闱大狱最触目之称。史称太初政令多仍元嘉旧制，而朝廷已空悬数月。",
+        "tags": [
+          "南北朝",
+          "刘宋"
+        ],
+        "categories": [
+          "royal-kin",
+          "rebel"
+        ],
+        "primary": "royal-kin",
+        "polity": [
+          "nan"
+        ],
+        "gender": "male",
+        "lane": ""
+      },
+      "roles": [
+        "event",
+        "experience"
+      ],
+      "sampleNote": "元凶之乱",
+      "sampleYear": 453
+    },
+    {
+      "person": {
+        "id": "zu-chongzhi",
+        "name": "祖冲之",
+        "display": "祖冲之",
+        "birth": 429,
+        "birthAccuracy": "exact",
+        "death": 500,
+        "deathAccuracy": "exact",
+        "title": "历算大家，圆周率与《大明历》",
+        "bio": "祖冲之字文远，范阳遒人，祖昌为宋大匠卿，父朔之奉朝请。家世工巧，冲之因之兼通天文历数。冲之少稽古有机思，孝武帝使直华林学省。宋元嘉中取何承天历，冲之以为岁差疏阔、置闰多误，乃立新法：定岁首发自虚一、上元在甲子，合交회迟疾于岁首；又定圆周密率，较刘徽以来大为精密。上表举改易置法二条、设法三条，孝武令朝士善历者难之不能屈，会帝崩遂寝。\n\n昇明中太祖辅政，使追修古法造指南车，铜机圆转司方如一；与北人索驭麟对校，差僻者焚之。又造欹器献竟陵王，诸葛亮木牛流马之喻，乃造器不因风水，自行百余里；千里船试于新亭江，乐游苑水碓磨世祖亲览。解钟律，博塞独绝，著《易老庄义释》《论语孝经注》及《九章》缀述。\n\n宋元嘉中上改历之表，孝武令善历者难之不能屈，会帝崩不施行。推圆周率，密率圆径一百一十三、周周三百五十五，约率径七周二十二，订古今量尺。大明六年上历未行；文惠太子请施行而太子寻薨。建武中明帝使巡行四方兴利民功，会以军旅不行。历官娄县令、谒者仆射、长水校尉，竟陵王好古，冲之造欹器、以古人镌器寓意。永元二年卒，年七十二。所著《缀术》为算家所称，子孙后上甲子元历于梁，体现南朝数理由实测推演历法机械之进，为后世算历所宗。",
+        "tags": [
+          "南朝"
+        ],
+        "categories": [
+          "science",
+          "astronomy",
+          "craft"
+        ],
+        "primary": "astronomy",
+        "polity": [
+          "nan"
+        ],
+        "gender": "male",
+        "lane": ""
+      },
+      "roles": [
+        "event",
+        "experience"
+      ],
+      "sampleNote": "上《大明历》",
+      "sampleYear": 462
     },
     {
       "person": {
@@ -2091,6 +4599,72 @@
     },
     {
       "person": {
+        "id": "xiao-daocheng",
+        "name": "萧道成",
+        "display": "齐高帝萧道成",
+        "birth": 427,
+        "birthAccuracy": "exact",
+        "death": 482,
+        "deathAccuracy": "exact",
+        "title": "代宋建齐，尚节俭而国祚短",
+        "bio": "东海兰陵人，萧何二十四世孙，父承之以军功见重于宋。太祖以元嘉四年丁卯岁生，姿表英异，龙颙钟声，鳞文遍体。儒士雷次宗立学于鸡笼山，太祖年十三受业，治礼及左氏春秋。后以军功累迁：征沔北蛮、伐索虏，至盱眙与虏遇战败绩，事宁还京师；又领偏军征仇池，拔談堤城，闻文帝崩乃烧城还南郑，袭爵晋兴县五等男。明帝时平东诸贼，一日破贼十二垒，迁骁骑将军、封西阳县侯。泰始三年镇淮阴，遣军主高道庆以数百张弩浮舰淮中遥射城外虏，虏骑相引避之，遂解角城之围；又讨索儿于石梁、葛冢，贼马自相践踏而死，索儿走向钟离。明帝常嫌太祖非人臣相，遣吴喜北使，令留军破釜，自持银壶酒封赐太祖；太祖戎衣出门迎，即酌饮之，帝意乃悦。\n\n元徽二年五月桂阳王休范自寻阳举兵逼建康，太祖力主「请顿新亭以当其锋；征北可以见甲守白下」，元帝从之。太祖亲赴新亭督战，单人单车白服临阵；休范以长斧斫陈显达，而建宁殿宿卫杨运发强弩遏锋，未时张敬儿斩休范首，太祖遣队主陈灵宝送首还台，乱遂平。其后废杀苍梧王，迎立顺帝，与袁粲、褚渊、刘勔共掌机要。升明二年正月沈攸之攻郢城不克，众溃自经，传首京邑，太祖旋镇东府，假黄钺西讨之事遂定，又诛黄回。\n\n升明三年进位相国、封齐公，同年辛卯宋帝禅位，下诏称天人之望有归，太祖乃即皇帝位，国号齐，改元建元，大赦改元。\n\n在位务行节俭：大明泰始以来相承奢侈，百姓成俗，太祖辅政时已罢御府、省二尚方诸饰玩，至是又上表禁民间华伪杂物凡十七条，务欲移风易俗。又减皇后东侧兵仗鼓吹，撤斋饰依宋明帝泰始故事，意者在整饬虚费、重本务实。建元四年三月壬戌太祖崩，太子即位，谥庙号高帝。齐祚仅二十余年，然江左政权由此完成自刘宋以来的又一次禅代。",
+        "tags": [
+          "南朝",
+          "南齐"
+        ],
+        "categories": [
+          "monarch",
+          "founding"
+        ],
+        "primary": "monarch",
+        "polity": [
+          "nan"
+        ],
+        "gender": "male",
+        "lane": ""
+      },
+      "roles": [
+        "event",
+        "experience"
+      ],
+      "sampleNote": "萧道成代宋",
+      "sampleYear": 479
+    },
+    {
+      "person": {
+        "id": "xiao-ze",
+        "name": "萧赜",
+        "display": "齐武帝萧赜",
+        "birth": 440,
+        "birthAccuracy": "approx",
+        "death": 493,
+        "deathAccuracy": "exact",
+        "birthNote": "永明十一年崩，年五十四，上推生年。",
+        "title": "南齐武帝，永明十一年崩",
+        "bio": "萧赜字宣远，小讳龙儿，齐高帝太祖长子，生于建康青溪宅。江州晋安王子勋反时，不肯从命，破南康相沈肃之缚送，率部曲举义；事平后历赣令、宁朔将军、广兴相，元徽四年据盆口城为战守，太祖喜曰「此真我子也」。昇明二年平西事定，封闻喜县侯；齐国建为世子，改封竟陵王太子。建元四年三月即皇帝位，改元永元为大赦，以褚渊录尚书、王俭为令。沈攸之西叛时曾表请专征，据盆口以扼上流，太祖深以此子为得人。受禅前为世子，赐班剑四十、车驾服章同东宫之例。\n\n即位后力行宽赋劝农：永明元年诏蠲三署军徒、逋负督赃；三年南郊大赦，诏修国学、严郡县考课；四年藉田，诏停贡献、蠲逋租；六年又原雍州四年以前逋租。史称其「御衮垂旒，府藏内充，民鲜劳役」，与太祖创业相接的十年间，江南政局粗定，吴会殷阜，时称永明之治。七年又诏民产子蠲其父调役一年，劝增人口；连年蠲吴会、义兴水潦之租，遣使赈二县贫弱。然亦数兴土木，起新林苑，十年皇太子长懋谒庙礼成，方有劝课婚姻、丧葬之诏以抑浮奢，并下令雕文篆刻岁时光新都须停省。\n\n永明八年后宫闱事亟：巴东王子响镇荆州而骄纵，帝遣丹阳尹萧顺之率军讨之，子响伏诛。十一年春皇太子长懋薨，乃立皇太孙萧昭业为太孙，委内阁于竟陵王子良、西昌侯萧鸾等。是岁帝多疾，徙御延昌殿，虏侵边则遣陈显达镇樊城；慮朝野忧惶，力疾召乐府奏正声。七月大渐，年五十四。\n\n遗诏以皇太孙有德、宗社有寄，内外军政悉付王晏、徐孝嗣、萧鸾、王敬则等。又订丧祭从俭：身上着夏衣画天衣，器用不得宝饰，「祭敬之本在因心」，唯设饼茶饮干饭酒脯，天下贵贱咸同；禁公私出家立塔，遠近荐献務存節儉。史论称其刚毅有断，以富国为先，不喜游宴雕绮；临终犹诏凡游费宜休息。史臣称其南面嗣业、职贡有恒，外无风尘而府藏殷实，为安乐延年之世；然割爱诸穆、晚谙汉文推恩晚悟之憾，于宗室抚养亦存议论。临终再诏远近荐献不得奢丽，与遗命一贯。九月葬景安陵。",
+        "tags": [
+          "南北朝",
+          "南齐"
+        ],
+        "categories": [
+          "monarch"
+        ],
+        "primary": "monarch",
+        "polity": [
+          "nan"
+        ],
+        "gender": "male",
+        "lane": ""
+      },
+      "roles": [
+        "event",
+        "experience"
+      ],
+      "sampleNote": "永明之治",
+      "sampleYear": 482
+    },
+    {
+      "person": {
         "id": "xiao-zhaowen",
         "name": "萧昭文",
         "display": "海陵王萧昭文",
@@ -2188,6 +4762,39 @@
     },
     {
       "person": {
+        "id": "liu-xie",
+        "name": "刘勰",
+        "display": "刘勰",
+        "birthAccuracy": "unknown",
+        "death": 520,
+        "deathAccuracy": "approx",
+        "deathNote": "《梁书》云出家后未期而卒，约在梁普通元年前后（公元 520 年），无确切年份。",
+        "title": "《文心雕龙》作者，昭明太子所重",
+        "bio": "刘勰字彦和，东莞莒人，祖刘灵真为宋司空刘秀之弟，父刘尚为越骑校尉。勰早孤，笃志好学，家贫不婚娶，依沙门僧祐居定林寺十馀年，博通经论，因区别部类录而序之，今定林寺经藏实勰所订。梁天监初起家奉朝请，历临川王记室、车骑仓曹、太末令，政有清绩；历仁威南康王记室、东宫通事舍人，兼事文翰。\n\n勰于梁代郊庙礼仪颇有建言，奏二郊宜与七庙同改蔬食，诏付尚书从其所陈。又为京师寺塔碑志撰文，敕与慧震沙门定林寺撰经证，官位虽止步兵校尉，文名已通台阁。又好文学，与昭明太子萧统相交深厚；所撰《文心雕龙》五十篇，「本乎道，师乎圣，体乎经」，自《原道》《征圣》《宗经》以至序志，分别古今文体、声字神性，折中历代文论而未成虚誉。书成未为时流所称，勰负稿候沈约于车前，约读而大重，常陈几案，由此士林始识其学。\n\n勰又长于佛理，京师寺塔碑志多请其撰文；敕与慧震沙门于定林寺撰经证。功毕启求出家，先燔鬓发自誓，武帝许之，于寺变服改名慧地，未期而卒。文集行世，《梁书》存其《文心雕龙·序志》大段，可见梦中执礼器随孔子南行之志，实为以儒学条理文学批评之象征。\n\n《文心雕龙》与钟嵘《诗品》、萧统《文选》并成南朝文艺学三角：选文字，品诗风，勰则通论骨风与共词，下及笔砚，上追六经。书中以《叙志》自述夜梦执礼器随孔子南行，乃以儒学条理文艺批评；「原道」「征圣」「宗经」开篇，复以《程器》《知音》裁量作家，实为将经义与文体学相沟通。后人虽续撰篇目，要以勰为文学批评自成学科之祖。勰由释门入仕、终皈释门，一生轨迹折射梁代士族与佛法纠缠之势，读其书宜并观《梁书》本传与定林寺遗事。昭明太子既好士，沈约又主文风，勰以穷儒干进，终借文艺自重，实为梁初士庶以才自售之一例。",
+        "tags": [
+          "南朝",
+          "萧梁"
+        ],
+        "categories": [
+          "literature",
+          "buddhism"
+        ],
+        "primary": "literature",
+        "polity": [
+          "nan"
+        ],
+        "gender": "male",
+        "lane": ""
+      },
+      "roles": [
+        "event",
+        "experience"
+      ],
+      "sampleNote": "文心雕龙成书",
+      "sampleYear": 501
+    },
+    {
+      "person": {
         "id": "shen-yue",
         "name": "沈约",
         "display": "沈约",
@@ -2215,6 +4822,7 @@
         "lane": ""
       },
       "roles": [
+        "event",
         "experience"
       ],
       "sampleNote": "建康城平进言禅代",
@@ -2250,8 +4858,139 @@
         "event",
         "experience"
       ],
-      "sampleNote": "舍身同泰寺",
-      "sampleYear": 527
+      "sampleNote": "襄樊起兵，代齐建梁",
+      "sampleYear": 502
+    },
+    {
+      "person": {
+        "id": "xiao-tong",
+        "name": "萧统",
+        "display": "昭明太子萧统",
+        "birth": 501,
+        "birthAccuracy": "exact",
+        "death": 531,
+        "deathAccuracy": "exact",
+        "title": "昭明太子，编《文选》三十卷",
+        "bio": "萧统字德施，高祖长子，母丁贵嫔。齐中兴元年九月生于襄阳。天监元年十一月立为皇太子。生而聪睿，三岁受《孝经》《论语》，五岁遍读五经。性仁孝，出居东宫后常思恋不悦，高祖每五日一朝，多留永福省。\n\n太子美姿貌，读书数行并下，赋诗至十数韵。高祖弘佛，太子亦崇三宝，于宫内别立慧义殿集会名僧，自立二谛、法身诸义，甘露降殿，咸以为至德所感。自加元服后省万机，奏事有谬辄当面辨析，未尝弹纠一人，多所全宥，平断法狱天下称仁。性爱山水，于玄圃穿筑亭馆；尝泛舟后池，侯轨称宜奏女乐，太子咏思《招隐》而不答，出宫二十余年不畜声乐。引纳才学之士，刘孝绰、刘勰等并奉命商榷古今，东宫藏书近三万卷，文学之盛晋宋以来所未有。\n\n七年贵嫔有疾，太子侍疾衣不解带；及薨，水浆不入口，腰带减削过半，高祖屡敕强食而仅进麦粥。普通中大军北讨、京師谷贵，太子菲衣减膳，遣左右周行闾巷振赐贫冻；又以户口未实，重于劳扰。\n\n统集先代诗文为《文选》三十卷，区分体类，后世总集多祖其意。始兴王憺薨，太子疑东宫礼绝旁亲，命刘孝绰等议丧乐之制，奏请称慕悲悼，付典书遵用；八年又于寿安殿讲《孝经》通大义，高祖亲临释奠国学。太子孝谨，每未五鼓守开城门，虽燕居内殿一坐一起恒向西南面臺，宿召则危坐达旦。\n\n中大通二年上疏，以比岁东境失收、丁壮疏少，谏发吴兴三郡民工开漕大渎，陈蚕农之妨与草窃之虞，高祖优诏喻之而止役。三年春寝疾，恐贻父忧，敕左右勿奏，及笃犹曰「云何令至尊知我如此恶」，四月乙巳薨于东宫，年三十一，谥昭明，葬安宁陵。\n\n高祖临哭尽哀，诏王筠为哀册。统身后诸王袭封亦曾博引东宫仪制，哀太子故弟哀怀、愍怀等皆在梁末宗藩流传。后萧詧追尊宣帝、统为昭明皇帝，其在南朝文化史上的地位，尤在于是书与东宫学士之地。",
+        "tags": [
+          "南朝",
+          "萧梁"
+        ],
+        "categories": [
+          "royal-kin",
+          "literature"
+        ],
+        "primary": "literature",
+        "polity": [
+          "nan"
+        ],
+        "gender": "male",
+        "lane": ""
+      },
+      "roles": [
+        "event",
+        "experience"
+      ],
+      "sampleNote": "编《文选》",
+      "sampleYear": 526
+    },
+    {
+      "person": {
+        "id": "chen-ba-xian",
+        "name": "陈霸先",
+        "display": "陈武帝陈霸先",
+        "birth": 503,
+        "birthAccuracy": "exact",
+        "death": 559,
+        "deathAccuracy": "exact",
+        "title": "代梁建陈，平侯景而定江左",
+        "bio": "吴兴长城下若里人，汉太丘长陈寔之后，世居颍川。高祖以梁天监二年癸未岁生，少倜傥有大志，不治生产；既长，读兵书、多武艺，明达果断，身长七尺五寸、日角龙颜、垂手过膝。初为里司、油库吏，以军功起家。大同初依吴兴太守萧映，随府之镇，招集士马众至千人；讨李贲时率精兵三千卷甲兼行，频战屡捷，屈獠斩贲传首京师，梁武帝授直閤将军、封新安子。侯景寇京师，高祖于南海集义兵，自大庾岭出兵，破蔡路养，湘东王承制授官，累迁豫州、江州诸镇。\n\n承圣元年正月，高祖率甲士三万人、强弩五千张、舟舰二千乘，自豫章发军。二月与王僧辩会于白茅湾，登岸结坛、刑牲盟约，进军克姑熟，次蔡洲。侯景登石头城观望，谓左右「此军上有紫气，不易可当」。高祖请先立栅渡北岸，诸军次连八城；临阵又命分兵以弱制强，亲率攻城，景与百余骑弃桕执刀，众大溃，逐北至西明门。五月齐众围严超达于秦郡，高祖自率万人解其围，纵兵四面击齐军，齐人收兵而退。\n\n江陵陷后，高祖与王僧辩政见不合，又虑贞阳侯乱梁统，承圣四年九月召徐度、侯安都、周文育等谋之，是夜发南徐州讨王僧辩于石头，僧辩穷迫就擒，当夜缢僧辩及子。乃拥晋安王方智临朝，追破齐援徐嗣徽、杜龛等。太平元年进位丞相、封陈公，录尚书事；二年受相国、都督中外诸军事，陈公备九锡，进爵陈王，五日一朝，不名不趋，剑履上殿。十月辛未，梁帝禅位于陈，百官备依憯、文之礼，诏下而国号陈立。\n\n在位三年，镇抚江左经侯景残破之境，尊崇雅乐，立太祖庙，追崇武、文帝。齐聘求割广陵，僧辩许之，高祖引军还南徐州，江北随军而南者万余口。永定三年高祖疾又甚，景午崩于璇玑殿，时年五十七，遗诏追临川王蒨入纂。陈为南朝四朝之终，疆土已蹙，然赖其累年征战，梁末散境得以重系于建康政权之下。",
+        "tags": [
+          "南朝",
+          "南陈"
+        ],
+        "categories": [
+          "monarch",
+          "founding"
+        ],
+        "primary": "monarch",
+        "polity": [
+          "nan"
+        ],
+        "gender": "male",
+        "lane": ""
+      },
+      "roles": [
+        "event",
+        "experience"
+      ],
+      "sampleNote": "侯景之乱",
+      "sampleYear": 548
+    },
+    {
+      "person": {
+        "id": "hou-jing",
+        "name": "侯景",
+        "display": "侯景",
+        "birthAccuracy": "unknown",
+        "death": 552,
+        "deathAccuracy": "exact",
+        "deathNote": "「鯤殺之，送屍于王僧辯，傳首西臺，曝屍于建康市」（梁书·侯景传），承圣元年王僧辩等东下平景系年。",
+        "title": "羯胡之将，渡江乱梁，覆建康而僭号，终为羊鲲所杀",
+        "bio": "侯景字万景，朔方人，一云雁门人。少不羁而为乡里所惮，长骁勇善骑射，以选入北镇戍兵。魏孝昌间从尔朱荣击葛荣，以功擢定州刺史、大行台，封濮阳郡公，威名遂著；尔朱氏亡而复降东魏高欢，专制河南，位亚神武，魏拜司徒、南道行台，拥众十万。\n\n太清元年，欢死，澄继政，欢临终称景“狡猾多计，反覆难知，我死后必不为汝用”，乃召景；景虑祸，遣使请降于梁。武帝纳之，封河南王、大行台，给鼓吹，而谢举等屡言非宜，高祖不从。景据寿春、悬瓠，与慕容绍宗战于长社，数叛周章；甲申多纳之后猜阻愈炽，太清二年八月举兵，陷台城，武帝忧愤而崩。景废簡文、弑子孙，僭号汉，以王伟辈赋诗顶踵，建康千里无烟。\n\n湘东王绎与王僧辩、陈霸先等逐北，巴陵、姑孰连战，景众溃。承圣元年春，僧辩大军下建康，景与腹心数十人单舸走，推二子入水，自沪渎入海。至壶豆洲，为前太子舍人羊鲲所杀，尸送王僧辩，传首西台，曝尸建康市，百姓争屠脍焚骨，曾罹其祸者以灰和酒饮之。\n\n景行末苛酷而分赏将士，故一时竭命；历事尔朱、高氏、萧梁，背德栽覆，史家与论者咸以为边将跋扈、南朝纳降失策相激之祸。其乱历三载，台城饿殍、王侯屠灭，《梁书》列宦五十云“逆竖霆击”，侯景居首，诚台城祸变与江左鼎沸之为烈者也。姚思廉辑《梁书》，列传第五十专叙景事，并载与文襄往复书檄，使后人得见南北权相各以义利责成其叛附；斯人既绝，江左体制再难复开皇以前之全幅江山。",
+        "tags": [
+          "南北朝",
+          "梁"
+        ],
+        "categories": [
+          "rebel",
+          "warlord"
+        ],
+        "primary": "rebel",
+        "polity": [
+          "nan"
+        ],
+        "gender": "male",
+        "lane": ""
+      },
+      "roles": [
+        "event"
+      ],
+      "sampleNote": "侯景之乱",
+      "sampleYear": 548
+    },
+    {
+      "person": {
+        "id": "wang-sengbian",
+        "name": "王僧辩",
+        "display": "王僧辩",
+        "birthAccuracy": "unknown",
+        "death": 555,
+        "deathAccuracy": "exact",
+        "deathNote": "陈霸先夜袭石头城，「爾夜斬之」（梁书·王僧辩传），事在承圣四年。",
+        "title": "平侯景之乱的主帅，为陈霸先夜袭所杀",
+        "bio": "王僧辩字君才，右卫将军王神念之子，以天监中随父来奔梁朝。起家湘东王国左常侍，随萧绎历丹阳尹、会稽、荆州，迁武宁太守、广平太守，又代柳仲礼为竟陵太守。侯景反后，湘东王命僧辩假节总督舟师赴援，才至京都宫城已陷，天子蒙尘。僧辩与柳仲礼、赵伯超等不得已先屈膝于景，入宫后景收其军实而厚加绥抚，未几遣归竟陵；僧辩乃倍道兼行西就世祖，世祖承制授领军将军，倚为腹心。\n\n与鲍泉讨长沙河东王，僧辩欲待竟陵兵集再进，因言于泉而异于密旨，世祖性严忌，怒欲斩之，中僧辩左髀，血流至地；后许戴罪督军，与泉共破湘土，长沙诸垒以次底定。侯景西寇巴陵，僧辩为大都督守城，分命众军偃旗卧鼓，午后贼退更起长栅；任约来援又败，景烧营夜遁。进号征东将军，沿江东讨，至湓口与陈霸先会于白茅洲登坛盟誓，石头一战大破侯景，入据台城，传景党于江陵。\n\n世祖即位，僧辩累迁司徒、镇卫将军，纲纪号令多出门下。湘州陆纳据城反叛，僧辩督众军与之车轮苦战，历载方克；又西讨武陵王纪，平纪后班师还镇建康。台城既复，僧辩传侯景党于江陵，佐成承圣政局，位极人臣而威振江左。\n\n承圣三年魏军将至，僧辩次于姑孰；江陵陷后奉敬帝，与霸先共定君臣之礼，然许纳齐贞阳侯渊明为帝，霸先虑其翻复。僧辩守建康而霸先镇京口，彼此猜隙。承圣四年九月，霸先时为司空、南徐州刺史，恶僧辩翻复，与诸将议袭之，自京口举兵水陆俱至建康。僧辩不备京口之兵，卒遭夜袭，乞命不可，其夜斩之。僧辩父子并受梁元帝倚任，北伐南征多与其名，卒殒于功臣相轧之祸。史臣论其仗义宣威、功高一代，而纳齐立支庶、不能和会霸先，终以功高见忌、自取杀身，梁末藩镇相噬之局面由此而更烈，足为后之将帅鉴焉，亦见梁季忠臣不得善终之悲。",
+        "tags": [
+          "南北朝",
+          "梁"
+        ],
+        "categories": [
+          "general",
+          "chancellor"
+        ],
+        "primary": "general",
+        "polity": [
+          "nan"
+        ],
+        "gender": "male",
+        "lane": ""
+      },
+      "roles": [
+        "event",
+        "experience"
+      ],
+      "sampleNote": "侯景之乱",
+      "sampleYear": 548
     },
     {
       "person": {
@@ -2354,38 +5093,6 @@
     },
     {
       "person": {
-        "id": "wang-sengbian",
-        "name": "王僧辩",
-        "display": "王僧辩",
-        "birthAccuracy": "unknown",
-        "death": 555,
-        "deathAccuracy": "exact",
-        "deathNote": "陈霸先夜袭石头城，「爾夜斬之」（梁书·王僧辩传），事在承圣四年。",
-        "title": "平侯景之乱的主帅，为陈霸先夜袭所杀",
-        "bio": "王僧辩字君才，右卫将军王神念之子，以天监中随父来奔梁朝。起家湘东王国左常侍，随萧绎历丹阳尹、会稽、荆州，迁武宁太守、广平太守，又代柳仲礼为竟陵太守。侯景反后，湘东王命僧辩假节总督舟师赴援，才至京都宫城已陷，天子蒙尘。僧辩与柳仲礼、赵伯超等不得已先屈膝于景，入宫后景收其军实而厚加绥抚，未几遣归竟陵；僧辩乃倍道兼行西就世祖，世祖承制授领军将军，倚为腹心。\n\n与鲍泉讨长沙河东王，僧辩欲待竟陵兵集再进，因言于泉而异于密旨，世祖性严忌，怒欲斩之，中僧辩左髀，血流至地；后许戴罪督军，与泉共破湘土，长沙诸垒以次底定。侯景西寇巴陵，僧辩为大都督守城，分命众军偃旗卧鼓，午后贼退更起长栅；任约来援又败，景烧营夜遁。进号征东将军，沿江东讨，至湓口与陈霸先会于白茅洲登坛盟誓，石头一战大破侯景，入据台城，传景党于江陵。\n\n世祖即位，僧辩累迁司徒、镇卫将军，纲纪号令多出门下。湘州陆纳据城反叛，僧辩督众军与之车轮苦战，历载方克；又西讨武陵王纪，平纪后班师还镇建康。台城既复，僧辩传侯景党于江陵，佐成承圣政局，位极人臣而威振江左。\n\n承圣三年魏军将至，僧辩次于姑孰；江陵陷后奉敬帝，与霸先共定君臣之礼，然许纳齐贞阳侯渊明为帝，霸先虑其翻复。僧辩守建康而霸先镇京口，彼此猜隙。承圣四年九月，霸先时为司空、南徐州刺史，恶僧辩翻复，与诸将议袭之，自京口举兵水陆俱至建康。僧辩不备京口之兵，卒遭夜袭，乞命不可，其夜斩之。僧辩父子并受梁元帝倚任，北伐南征多与其名，卒殒于功臣相轧之祸。史臣论其仗义宣威、功高一代，而纳齐立支庶、不能和会霸先，终以功高见忌、自取杀身，梁末藩镇相噬之局面由此而更烈，足为后之将帅鉴焉，亦见梁季忠臣不得善终之悲。",
-        "tags": [
-          "南北朝",
-          "梁"
-        ],
-        "categories": [
-          "general",
-          "chancellor"
-        ],
-        "primary": "general",
-        "polity": [
-          "nan"
-        ],
-        "gender": "male",
-        "lane": ""
-      },
-      "roles": [
-        "experience"
-      ],
-      "sampleNote": "克复建康",
-      "sampleYear": 552
-    },
-    {
-      "person": {
         "id": "chen-qian-wendi",
         "name": "陈蒨",
         "display": "陈文帝陈蒨",
@@ -2451,37 +5158,6 @@
     },
     {
       "person": {
-        "id": "chen-xu",
-        "name": "陈顼",
-        "display": "陈宣帝陈顼",
-        "birth": 530,
-        "birthAccuracy": "exact",
-        "death": 582,
-        "deathAccuracy": "exact",
-        "title": "陈宣帝，太建北伐而淮南旋失",
-        "bio": "始兴昭烈王第二子，梁中大通二年七月生，少宽厚多智略，及长美容仪、身长八尺、善骑射。高祖平景镇京口，元帝徵宗室入侍，高宗赴江陵，累官直阁将军、中书侍郎。及江陵陷，迁于关右。永定元年遥袭封始兴郡王，三年世祖嗣位改封安成王；天嘉三年自周还，授侍中、中书监、中卫将军，寻都督扬南徐等五州、扬州牧，进号骠骑将军。天康元年授尚书令，废帝嗣位拜司徒、录尚书、都督中外诸军事。\n\n光大二年正月进太傅，十一月甲寅慈训太后令废临海王伯宗，以高宗入纂。太建元年春正月甲午即皇帝位于太极前殿，改光大三年为太建，大赦天下，立后、立太子叔宝。嗣位后分命大使巡行四方，屡诏蠲租宽民、删革烦役，议立东宫、颁军装训令，朝中行赏与议和齐使并存。军事上锐意淮南，太建五年三月壬午分命众军北伐，以吴明彻都督征讨诸军事；历阳、寿阳连克，伪齐诸郡多降。七年吴明彻复破齐军，九月克寿阳，俘杀王琳；闰九月壬辰又于吕梁大破齐军，是月甘露频降乐游苑，高宗幸苑采甘露、宴群臣，南北战局一时利于陈师，淮南诸城多入版籍。\n\n太建九年十月戊午，吴明彻再破周将梁士彦众数万于吕梁；至十年二月甲子，北讨众军败绩于吕梁，司空吴明彻及将卒并为周军所获。朝廷分命淳于量督水陆、樊毅守朱沛清口，任忠守寿阳诸军，终不能挽淮上颓局，清口诸城亦陆续失守。史载宣帝享国日久，志大意逸，吕梁覆军使淮南得之复失，陈之北伐势头由此顿挫。\n\n太建十四年春正月己酉高宗不豫，甲寅崩于宣福殿，时年五十三，皇太子叔宝即位。宣帝自幼历梁末陈初之乱，居藩关右既久，深知齐周兵势；入承大统后专于太建淮南用兵，大赦蠲租之令不绝，而吕梁覆军后北防线吃紧、府库日蹙，享国十四年而陈势由盛转衰，太子叔宝继统后时政日弛，史家多归之于晚年志大意逸、太建用兵得失反复于淮南淮北之间。",
-        "tags": [
-          "南北朝",
-          "陈"
-        ],
-        "categories": [
-          "monarch"
-        ],
-        "primary": "monarch",
-        "polity": [
-          "nan"
-        ],
-        "gender": "male",
-        "lane": ""
-      },
-      "roles": [
-        "experience"
-      ],
-      "sampleNote": "太建元年即位",
-      "sampleYear": 569
-    },
-    {
-      "person": {
         "id": "mai-tie-zhang",
         "name": "麦铁杖",
         "display": "麦铁杖",
@@ -2512,6 +5188,211 @@
       ],
       "sampleNote": "陈太建中执伞为盗",
       "sampleYear": 569
+    },
+    {
+      "person": {
+        "id": "chen-xu",
+        "name": "陈顼",
+        "display": "陈宣帝陈顼",
+        "birth": 530,
+        "birthAccuracy": "exact",
+        "death": 582,
+        "deathAccuracy": "exact",
+        "title": "陈宣帝，太建北伐而淮南旋失",
+        "bio": "始兴昭烈王第二子，梁中大通二年七月生，少宽厚多智略，及长美容仪、身长八尺、善骑射。高祖平景镇京口，元帝徵宗室入侍，高宗赴江陵，累官直阁将军、中书侍郎。及江陵陷，迁于关右。永定元年遥袭封始兴郡王，三年世祖嗣位改封安成王；天嘉三年自周还，授侍中、中书监、中卫将军，寻都督扬南徐等五州、扬州牧，进号骠骑将军。天康元年授尚书令，废帝嗣位拜司徒、录尚书、都督中外诸军事。\n\n光大二年正月进太傅，十一月甲寅慈训太后令废临海王伯宗，以高宗入纂。太建元年春正月甲午即皇帝位于太极前殿，改光大三年为太建，大赦天下，立后、立太子叔宝。嗣位后分命大使巡行四方，屡诏蠲租宽民、删革烦役，议立东宫、颁军装训令，朝中行赏与议和齐使并存。军事上锐意淮南，太建五年三月壬午分命众军北伐，以吴明彻都督征讨诸军事；历阳、寿阳连克，伪齐诸郡多降。七年吴明彻复破齐军，九月克寿阳，俘杀王琳；闰九月壬辰又于吕梁大破齐军，是月甘露频降乐游苑，高宗幸苑采甘露、宴群臣，南北战局一时利于陈师，淮南诸城多入版籍。\n\n太建九年十月戊午，吴明彻再破周将梁士彦众数万于吕梁；至十年二月甲子，北讨众军败绩于吕梁，司空吴明彻及将卒并为周军所获。朝廷分命淳于量督水陆、樊毅守朱沛清口，任忠守寿阳诸军，终不能挽淮上颓局，清口诸城亦陆续失守。史载宣帝享国日久，志大意逸，吕梁覆军使淮南得之复失，陈之北伐势头由此顿挫。\n\n太建十四年春正月己酉高宗不豫，甲寅崩于宣福殿，时年五十三，皇太子叔宝即位。宣帝自幼历梁末陈初之乱，居藩关右既久，深知齐周兵势；入承大统后专于太建淮南用兵，大赦蠲租之令不绝，而吕梁覆军后北防线吃紧、府库日蹙，享国十四年而陈势由盛转衰，太子叔宝继统后时政日弛，史家多归之于晚年志大意逸、太建用兵得失反复于淮南淮北之间。",
+        "tags": [
+          "南北朝",
+          "陈"
+        ],
+        "categories": [
+          "monarch"
+        ],
+        "primary": "monarch",
+        "polity": [
+          "nan"
+        ],
+        "gender": "male",
+        "lane": ""
+      },
+      "roles": [
+        "event",
+        "experience"
+      ],
+      "sampleNote": "太建北伐",
+      "sampleYear": 573
+    },
+    {
+      "person": {
+        "id": "chen-shubao",
+        "name": "陈叔宝",
+        "display": "陈后主陈叔宝",
+        "birth": 553,
+        "birthAccuracy": "exact",
+        "death": 604,
+        "deathAccuracy": "exact",
+        "title": "陈后主，玉树后庭花，为隋所灭",
+        "bio": "陈叔宝字元秀，小字黄奴，梁承圣二年（553）十一月生于江陵，是陈宣帝陈顼的嫡长子。次年江陵陷落，陈顼迁关右，叔宝留于穰城，天嘉三年（562）归京师，立为安成王世子。太建元年（569）正月，立为皇太子。太建十四年（582）正月陈顼去世，始兴王陈叔陵作逆，旋即伏诛，太子即皇帝位于太极前殿，次年（583）正月改元至德。\n\n魏徵后来论后主「初惧阽危，屡有哀矜之诏，后稍安集，复扇淫侈之风」。即位之后，后主因循，未遑改革，施文庆、沈客卿之徒专掌军国要务，「以裒刻为功，自取身荣，不存国计」，「朝经堕废，祸生邻国」。后主于光昭殿前起临春、结绮、望仙三阁，自居临春阁，张丽华居结绮阁，孔贵嫔居望仙阁，复道交相往来。每引宾客游宴，使诸贵人及女学士与狎客共赋新诗，采其艳丽者以为曲调，被以新声，选宫女千百数习而歌之，其曲有《玉树后庭花》《临春乐》等，「璧月夜夜满，琼树朝朝新」，大抵皆美张贵妃、孔贵嫔之容色。尚书令江总不持政务，「唯与陈暄、孔范、王瑳等十余人，当时谓之狎客」，君臣酣饮，从夕达旦，以此为常。百司启奏，后主倚隐囊，置张贵妃于膝上共决之，张、孔之权熏灼四方，贿赂公行，纲纪瞀乱。\n\n祯明二年（588）十一月，隋以晋王杨广为元帅，「督八十总管致讨」，数十道俱入，缘江镇戍相继奏闻，施文庆、沈客卿掌机密用事，「并抑而不言，故无备御」；上游诸州之兵又都为杨素军所阻，不得东下。后主自恃「王气在此」，「但奏伎纵酒，作诗不辍」。祯明三年（589）正月乙丑朔，贺若弼自广陵济京口，韩擒虎趋横江济采石，南北道并进。甲申，后主遣众军与弼合战，众军败绩，弼进攻宫城，烧北掖门。任忠出降，引韩擒虎经朱雀航自南掖门入，城内文武百司皆遁出，唯尚书仆射袁宪在殿内。后主闻兵至，从宫人十余出后堂景阳殿，将自投于井，袁宪苦谏不从，后阁舍人夏侯公韵以身蔽井，后主与之相争久之，方得入井，及夜为隋军所执。军人窥井呼之不应，欲投石乃闻叫声，以绳引出，与张贵妃、孔贵人三人同乘而上；张丽华随即被斩于青溪中桥。三月己巳，后主与王公百司发自建邺，入于长安。\n\n隋文帝权分京城人宅以待，「遣使迎劳之」；宣诏让后主，「伏地屏息不能对，乃见宥」。隋仁寿四年（604）十一月壬子，薨于洛阳，年五十二，追赠大将军，封长城县公，谥曰炀，葬河南洛阳之芒山。魏徵论亡国之君「多有才艺」，然「不崇教义之本，偏尚淫丽之文，徒长浇伪之风，无救乱亡之祸」；「生深宫之中，长妇人之手」，遂成这位君臣酣宴、委政群小的末帝千古定评。",
+        "tags": [
+          "南朝",
+          "南陈",
+          "亡国"
+        ],
+        "categories": [
+          "monarch",
+          "falling",
+          "poetry"
+        ],
+        "primary": "monarch",
+        "polity": [
+          "nan"
+        ],
+        "gender": "male",
+        "lane": ""
+      },
+      "roles": [
+        "event",
+        "experience"
+      ],
+      "sampleNote": "隋灭陈",
+      "sampleYear": 588
+    },
+    {
+      "person": {
+        "id": "han-qinhu",
+        "name": "韩擒虎",
+        "display": "韩擒虎",
+        "birth": 538,
+        "birthAccuracy": "exact",
+        "death": 592,
+        "deathAccuracy": "exact",
+        "title": "上柱国，夜渡采石，先入建康",
+        "bio": "韩擒虎，字子通，河南东垣人，后家新安。父韩雄，以武烈知名，仕周官至大将军、洛虞等八州刺史。擒虎少慷慨，以胆略见称，容貌魁岸，有雄杰之表；性又好书，经史百家皆略知大旨。周太祖见而异之，令与诸子游集。后以军功拜都督、新安太守，稍迁仪同三司，袭爵新义郡公。周武帝伐齐，齐将独孤永业守金墉城，擒虎说下之；进平范阳，加上仪同，拜永州刺史。陈人逼光州，擒虎以行军总管击破之；又从宇文忻平合州。\n\n杨坚作相，迁和州刺史。陈将甄庆、任蛮奴、萧摩诃等共为声援，频寇江北，前后入界，擒虎屡挫其锋，陈人夺气。开皇初，文帝潜有吞并江南之志，以擒虎有文武才用、夙著声名，拜庐州总管，委以平陈之任，甚为敌人所惮。开皇八年大举伐陈，擒虎为先锋，出庐江，与五十一万八千大军皆受晋王杨广节度。九年正月，擒虎率五百人宵济，袭采石，守者皆醉，遂取之；进攻姑熟，半日而拔，次于新林。江南父老素闻其威信，来谒军门，昼夜不绝；陈将樊巡、鲁世真、田瑞等相继降之。晋王遣行军总管杜彦与擒虎合军，步骑二万。陈叔宝遣领军蔡徵守朱雀航，闻擒虎将至，众惧而溃。任蛮奴为贺若弼所败，弃军降于擒虎，擒虎以精骑五百直入朱雀门。陈人欲战，任蛮奴劝众说：「老夫尚降，诸君何事！」众皆散走，遂平金陵，执陈主叔宝。文帝下诏于晋王，称二公「深谋大略」，「平定江表，二人之力也」，赐物万段。\n\n班师至京，贺若弼与擒虎争功于上前。弼曰：「臣在蒋山死战，破其锐卒，擒其骁将，震扬威武，遂平陈国。韩擒虎略不交阵，岂臣之比！」擒虎曰：「本奉明旨，令臣与弼同时合势，以取伪都。……臣以轻骑五百，兵不血刃，直取金陵，降任蛮奴，执陈叔宝，据其府库，倾其巢穴。……弼至夕，方扣北掖门，臣启关而纳之。斯乃救罪不暇，安得与臣相比！」文帝曰：「二将俱合上勋。」于是进位上柱国，赐物八千段。有司劾擒虎放纵士卒，淫污陈宫，坐此不加爵邑。先是江东有谣歌：「黄斑青骢马，发自寿阳涘。来时冬气末，去日春风始。」皆不知所谓；擒虎本名豹，平陈之际又乘青骢马，往反时节与歌相应，至是方悟。\n\n其后突厥来朝，文帝问：「汝闻江南有陈国天子乎？」命左右引突厥诣擒虎前，说：「此是执得陈国天子者。」擒虎厉然顾之，突厥惶恐，不敢仰视。别封寿光县公，食邑千户。以行军总管屯金城，御备胡寇，即拜凉州总管；俄征还京，宴之内殿，恩礼殊厚。无何，邻母见擒虎门下仪卫甚盛，有同王者，中人曰「我来迎王」；又有疾笃者惊走至其家，称欲谒阎罗王。擒虎止子弟勿挞，说：「生为上柱国，死作阎罗王，斯亦足矣。」因寝疾，数日竟卒，时年五十五，事在开皇十二年十一月。子世谔嗣，倜傥骁捷，有父风，后从杨玄感作乱，玄感败，逃奔山贼，不知所终。史臣论曰：「武毅威雄，韩擒虎称重」，又叹其「敌国既破，名遂身全，幸也」；贺若弼传载炀帝在东宫尝问三人优劣，弼对曰：「韩擒虎是斗将，非领将。」",
+        "tags": [
+          "隋",
+          "平陈"
+        ],
+        "categories": [
+          "general"
+        ],
+        "primary": "general",
+        "polity": [
+          "sui"
+        ],
+        "gender": "unknown",
+        "lane": ""
+      },
+      "roles": [
+        "event",
+        "experience"
+      ],
+      "sampleNote": "先锋宵济采石，直入朱雀执陈叔宝",
+      "sampleYear": 588
+    },
+    {
+      "person": {
+        "id": "he-ruo-bi",
+        "name": "贺若弼",
+        "display": "贺若弼",
+        "birth": 544,
+        "birthAccuracy": "approx",
+        "death": 607,
+        "deathAccuracy": "exact",
+        "birthNote": "本传不书生年，据大业三年（607）坐诛、时年六十四，按虚岁倒推，非精确生年",
+        "deathNote": "大业三年从驾北巡至榆林，私议得失为人所奏坐诛，本传书时年六十四",
+        "title": "上柱国、宋国公，广陵渡江破陈，以口祸见杀",
+        "bio": "贺若弼，字辅伯，河南洛阳人。父贺若敦以武烈知名，仕北周为金州总管，为宇文护所忌遇害。临刑呼弼，以「吾必欲平江南，然此心不果，汝当成吾志。且吾以舌死，汝不可不思」为诫，又引锥刺弼舌出血，诫以慎口。弼少慷慨有大志，骁勇便弓马，博涉书记，有重名于当世，周齐王宇文宪引为记室，未几封当亭县公，迁小内史。周武帝时上柱国乌丸轨言太子非帝王器，帝呼弼问之，弼知太子不可动摇，恐祸及己，诡对：「皇太子德业日新，未睹其阙。」轨让其背己，弼答：「君不密则失臣，臣不密则失身，所以不敢轻议也。」及宣帝嗣位，乌丸轨竟见诛，弼乃获免。后与韦孝宽伐陈，弼计居多，拜寿州刺史，改封襄邑县公。\n\n杨坚为丞相，尉迥作乱邺城，恐弼为变，遣长孙平驰驿代之。文帝受禅后访可任者，高颎曰：「朝臣之内，文武才干，无若贺若弼者。」开皇元年拜吴州总管，镇广陵，委以平陈之事。弼献取陈十策，赐以宝刀；又遗寿州总管源雄诗：「交河骠骑幕，合浦伏波营，勿使骐驎上，无我二人名。」复请缘江防人每交代之际必集历阳，大列旗帜，陈人以为大兵至而悉发士马，既知为防人交代，习以为常，不复设备。开皇九年大举伐陈，弼为行军总管；正月，将渡江酹酒咒誓，自广陵引兵济江，陈人弗觉，袭拔南徐州，执刺史黄恪，军令严肃，秋毫不犯，有军士入民间沽酒者立斩。进屯蒋山白土冈，击走田瑞，鲁达、任蛮奴、萧摩诃等相继递进，弼军屡却，弼揣知其骄惰，督厉将士殊死战，遂大破之，麾下擒萧摩诃，摩诃颜色自若，弼释而礼之，从北掖门而入。\n\n时韩擒虎已先执陈叔宝，弼恚恨不获叔宝、功居其后，与擒虎相争，挺刃而出。晋王杨广以弼先期决战、违军命，以属吏；文帝驿召之，迎劳曰：「克定三吴，公之功也。」赐物八千段，加位上柱国，进爵宋国公，真食襄邑三千户，拜右领军大将军，寻转右武候大将军，兄隆、弟东并封郡公，家珍玩不可胜计，时人荣之。弼自谓功名出朝臣之右，每以宰相自许；既而杨素为右仆射，己仍为将军，甚不平，形于言色，由是免官，怨望愈甚。数年后下狱，文帝谓：「我以高颎、杨素为宰相，汝每倡言，云此二人惟堪啖饭耳，是何意也？」弼对：「颎，臣之故人，素，臣之舅子，臣并知其为人，诚有此语。」公卿奏其怨望罪当死，文帝惜其功，除名为民，岁余复爵位，然不复任使。\n\n开皇十九年，文帝幸仁寿宫宴王公，诏弼为五言诗，词意愤怨，帝览而容之。尝遇突厥入朝，帝赐之射，弼再拜祝曰：「臣若赤诚奉国者，当一发破的。如其不然，发不中也。」一发而中，帝大悦，顾谓突厥曰：「此人天赐我也！」炀帝在东宫，尝问杨素、韩擒虎、史万岁三人优劣，弼评曰：「杨素是猛将，非谋将；韩擒虎是斗将，非领将；史万岁是骑将，非大将。」太子问：「然则大将谁也？」弼拜曰：「唯殿下所择」，盖自许为大将。炀帝嗣位，尤被疏忌。大业三年从驾北巡至榆林，帝为大帐，其下可坐数千人，召突厥启民可汗飨之，弼以为大侈，与高颎、宇文弼等私议得失，为人所奏，竟坐诛，时年六十四，果如其父所诫，终以口舌取祸；妻子为官奴婢，群从徙边，子怀亮坐为官奴，旋亦诛死。史臣谓其「功成名立，矜伐不已，竟颠殒于非命，亦不密以失身」，若念父临终之言，必不及于斯祸。",
+        "tags": [
+          "隋",
+          "平陈"
+        ],
+        "categories": [
+          "general"
+        ],
+        "primary": "general",
+        "polity": [
+          "sui"
+        ],
+        "gender": "unknown",
+        "lane": ""
+      },
+      "roles": [
+        "event",
+        "experience"
+      ],
+      "sampleNote": "自广陵济江，白土冈大破陈军",
+      "sampleYear": 588
+    },
+    {
+      "person": {
+        "id": "yang-jian",
+        "name": "杨坚",
+        "display": "隋文帝杨坚",
+        "birth": 541,
+        "birthAccuracy": "exact",
+        "death": 604,
+        "deathAccuracy": "exact",
+        "title": "隋文帝，代周建隋，开皇之治",
+        "bio": "杨坚，弘农郡华阴人，汉太尉杨震十四世孙。父杨忠从周太祖起义关西，赐姓普六茹氏，位至柱国、大司空、隋国公。西魏大统七年六月癸丑夜，杨坚生于冯翊般若寺，有尼自河东来，谓其母曰「此儿所从来甚异，不可于俗间处之」，遂躬自抚养于别馆。他为人龙颜，额上五柱入顶，目光外射，沉深严重。年十四，京兆尹薛善辟为功曹；十五，以太祖勋授散骑常侍、车骑大将军、仪同三司，封成纪县公；十六，迁骠骑大将军，加开府。周太祖见而叹曰：「此儿风骨，不似代间人！」其后袭爵隋国公，武帝娉其长女为皇太子妃。齐王宪言其相貌非常，请早除之；内史王轨骤言其貌有反相，武帝皆不纳，坚深自晦匿。建德中，率水军三万破齐师于河桥；明年从武帝平齐，进位柱国，除定州总管，寻转亳州总管。宣帝即位，以后父征拜上柱国、大司马；大象初，转大前疑，每巡幸恒委居守。\n\n大象二年五月，宣帝崩，静帝幼冲。内史上大夫郑译、御正大夫刘昉以杨坚为皇后之父，众望所归，矫诏引其入总朝政，都督内外诸军事；庚戌，拜假黄钺、左大丞相，百官总己而听。杨坚大崇惠政，「法令清简，躬履节俭，天下悦之」。相州总管尉迟迥举兵东夏，旬日之间众至十余万，郧州司马消难、益州王谦相继起兵。韦孝宽破尉迟迥于相州，传首阙下；消难奔陈，梁睿讨平王谦；周室五王阴谋滋甚，先后被诛。十二月，进爵隋王；翌年二月，受相国、总百揆、九锡之礼。甲子，杨坚自相府常服入宫，备礼即皇帝位于临光殿，设坛南郊柴燎告天，告庙大赦，改元开皇。立独孤氏为皇后，世子勇为皇太子，以高颎为尚书左仆射兼纳言，李德林为内史令。\n\n开皇元年十月，颁行新律。二年十二月，名新都曰大兴城；三年三月，常服入新都；受禅后颁新令，丁男中男给永业露田。五年五月，诏置义仓；七月，突厥沙钵略上表称臣。七年正月，制诸州岁贡三人；九月，废梁国。十九年，突厥利可汗内附，十月册为启民可汗，筑大利城处其部落。八年十月，诏伐陈，命晋王广、秦王俊、清河公杨素并为行军元帅，「合总管九十，兵五十一万八千，皆受晋王节度」，东接沧海，西拒巴、蜀，旌旗舟楫横亘数千里。九年正月，贺若弼拔陈京口，韩擒虎拔陈南豫州；贺若弼败陈师于蒋山，获萧摩诃；韩擒虎进师入建邺，获陈主叔宝。陈国平，得州三十、郡一百、县四百，南北复归一统，三军凯入，献俘于太庙。其后诏军人悉属州县，垦田籍帐一与民同；制人年五十，免役收庸；十三年二月，诏营仁寿宫。\n\n开皇二十年十月，皇太子勇及诸子并废为庶人，同月杀太平县公史万岁；十一月，立晋王广为皇太子。仁寿二年八月，皇后独孤氏崩；十二月，蜀王秀废为庶人。四年正月幸仁寿宫，诏赏罚支度事无巨细并付皇太子；七月甲辰，疾甚，卧于仁寿宫与百僚辞诀，握手歔欷，丁未崩于大宝殿，时年六十四；十月合葬太陵。史臣称其「外质木而内明敏，有大略」，推赤心于周之旧臣，不逾期月克定三边，未及十年平一四海，「薄赋敛，轻刑罚」，「每旦听朝，日昃忘倦」，居处服玩务存节俭，人庶殷繁，帑藏充实，「虽未能臻于至治，亦足称近代之良主」，「二十年间，天下无事，区宇之内晏如也」。然「天性沉猜，素无学术」，草创元勋及有功诸将诛夷罪退，罕有存者，「逮于暮年，持法尤峻，喜怒不常，过于杀戮」，溺宠废嫡，「坟土未干，子孙继踵屠戮」，史论谓乱亡之兆「起自高祖，成于炀帝」。",
+        "tags": [
+          "隋",
+          "开国皇帝",
+          "开皇之治"
+        ],
+        "categories": [
+          "monarch",
+          "founding"
+        ],
+        "primary": "monarch",
+        "polity": [
+          "sui"
+        ],
+        "gender": "male",
+        "lane": ""
+      },
+      "roles": [
+        "event",
+        "experience"
+      ],
+      "sampleNote": "灭陈一统",
+      "sampleYear": 588
+    },
+    {
+      "person": {
+        "id": "yang-su",
+        "name": "杨素",
+        "display": "杨素",
+        "birth": 544,
+        "birthAccuracy": "approx",
+        "death": 606,
+        "deathAccuracy": "exact",
+        "birthNote": "隋书卷48本传、北史卷41、资治通鉴卷180均不载寿数与生年（北史卷41杨素传作「其年病薨，諡曰景武」，亦无寿数）；生年544为前稿旧值，来历于原典无考，或系前稿所记「卒年六十三」逆推（606-63+1=544），「卒年六十三」于上列三书均无载，未采信为据，仅承旧值作 approx。卒于大业二年（606）有本传「其年，卒官」及通鉴卷180「乙亥，素薨」为据。",
+        "title": "隋朝名将权相，平陈水师统帅，助立炀帝而见忌",
+        "bio": "杨素字处道，弘农华阴人。祖杨暄，魏辅国将军、谏议大夫；父杨敷，周汾州刺史，没于齐。素少落拓，有大志，不拘小节，唯从叔祖魏尚书仆射杨宽深异之，每谓子孙曰「处道当逸群绝伦，非常之器」。后与安定牛弘同志好学，研精不倦，善属文，工草隶。周大冢宰宇文护引为中外记室。武帝亲总万机，素为陷齐未蒙朝命的父亲上表申理，帝怒命斩之，素大言「臣事无道天子，死其分也」，帝壮其言，追赠杨敷大将军，拜素车骑大将军、仪同三司。草诏下笔立成，词义兼美，素应声答「臣但恐富贵来逼臣，臣无心图富贵」。平齐之役，请率父麾下先驱，从齐王宪战河阴，以功封清河县子，齐平加上开府，改封成安县公。\n\n杨坚为丞相，素深自结纳，拜汴州刺史；尉迥作乱，击破据武牢的宇文胄，迁徐州总管，进位柱国，封清河郡公。开皇四年拜御史大夫，数进取陈之计，出为信州总管，居永安造五牙大舰，楼五层高百余尺，容战士八百人。开皇八年大举伐陈，素为行军元帅，引舟师出三峡，夜袭狼尾滩；素坐平乘大船东下，容貌雄伟，陈人望之惧曰「清河公即江神也」，又以五牙四艘柏樯碎贼十余舰，巴陵以东无敢守者。平陈后转讨江南叛众，前后百余战，高智慧被执送斩于泉州，江南大定，代苏威为尚书右仆射，与高颎专掌朝政。开皇十八年突厥达头可汗犯塞，素为灵州道行军总管，改旧法为骑阵，大破达头精骑十余万，达头被重创而遁；仁寿初复出云州击突厥，碛南无复虏庭。\n\n素监营仁寿宫，夷山堙谷督役严急，作者多死；高祖不悦，素惧，北门启独孤皇后，后以此理谕上，上意乃解。驭戎严整，临阵辄斩不陷阵而还者，将士股栗有必死之心，战无不胜，称为名将。晋王广卑躬以交素，用张衡计遣宇文述赂素弟杨约通王意，素抚掌曰「吾之智思，殊不及此，赖汝起予」，遂行其策，太子勇果废，「及为太子，素之谋也」。又构蜀王秀之罪致其废黜，贺若弼、史万岁等皆遭阴中；梁毗抗表论其作威作福，文帝渐疏忌夺其权。仁寿四年文帝不豫，太子问素，事状误传帝所，帝大恚；帝崩之日素矫诏追东宫兵士帖上台宿卫，门禁取宇文述、郭衍节度，由是颇有异论。汉王谅反，素潜入霍山破赵子开于高壁，进围并州，谅穷蹙而降。\n\n仁寿四年，素平谅还京师；十一月从驾幸洛阳，领营东京大监；大业元年迁尚书令，诏与杨达、宇文恺营建东京；明年拜司徒，改封楚公，其年卒官，谥曰景武。帝虽赠太尉、葬送甚盛，然外示殊礼，内情甚薄：素寝疾，帝密问医者恒恐不死；素不肯服药，每语弟约曰「我岂须更活耶」。素贵盛近古未闻，家僮数千，第宅制拟宫禁；贪冒财货营求产业，时议鄙之。尝以五言诗七百字赠番州刺史薛道衡，词气宏拔，风韵秀上，为一时盛作，有集十卷。子玄感嗣，后举兵反族灭。史臣谓其「专以智诈自立，不由仁义之道」，「谋废冢嫡，致国于倾危」，「究其祸败之源，实乃素之由也」。",
+        "tags": [
+          "隋",
+          "名将",
+          "权臣",
+          "平陈",
+          "仁寿宫变"
+        ],
+        "categories": [
+          "regent",
+          "chancellor",
+          "general"
+        ],
+        "primary": "general",
+        "polity": [
+          "sui"
+        ],
+        "gender": "male",
+        "lane": ""
+      },
+      "roles": [
+        "event",
+        "experience"
+      ],
+      "sampleNote": "统水师灭陈",
+      "sampleYear": 588
     },
     {
       "person": {
@@ -2565,7 +5446,7 @@
           "outsider"
         ],
         "polity": [
-          "liao-jin"
+          "liao"
         ],
         "gender": "male",
         "lane": ""
@@ -2597,7 +5478,7 @@
           "outsider"
         ],
         "polity": [
-          "liao-jin"
+          "liao"
         ],
         "gender": "male",
         "lane": ""
@@ -2639,8 +5520,8 @@
         "event",
         "experience"
       ],
-      "sampleNote": "复姓李并改国号唐",
-      "sampleYear": 938
+      "sampleNote": "受吴禅登位",
+      "sampleYear": 937
     },
     {
       "person": {
@@ -2700,6 +5581,114 @@
     },
     {
       "person": {
+        "id": "zhao-guangyi",
+        "name": "赵光义",
+        "display": "赵光义",
+        "birth": 939,
+        "birthAccuracy": "exact",
+        "death": 997,
+        "deathAccuracy": "exact",
+        "title": "宋太宗，平定北汉，开拓文治",
+        "bio": "宋太宗本名匡义，后因避太祖讳改名光义，即位后更名炅。生于浚仪官舍，宋宣祖赵弘殷第三子，宋太祖亲弟。少聪颖博学，沉毅寡言，喜读史策，工行草，兼善骑射。显德七年（960）随太祖北征陈桥，参赞发难帷幄，军士以黄袍加太祖身，光义与赵普力赞大计。太祖即位，拜殿前都虞候，领睦州防御使。建隆二年（961）出任开封府尹，进封晋王。光义坐镇开封府尹十六年之久，决理京畿庶政，广辟幕府延揽四方名儒奇士，宋初钱俶纳土与四方进贡多经其手，勋望日隆，居百官之上，俨然国之储嗣。\n\n建隆二年太祖生母杜太后病重，召宰相赵普受顾命，太后谓太祖曰：「若非周世宗任用幼主，天下岂得为汝所有？汝百岁后当传位光义，国有长君，社稷之福也！」太祖泣诺，命赵普书其誓辞，藏之于金匮。开宝九年（976）十月太祖暴崩，光义即位，改元太平兴国。太平兴国三年（978），吴越王钱俶奉表纳土，两浙十三州一朝归宋。太平兴国四年二月，太宗御驾亲征并州太原，遣潘美、崔彦进合围，太宗亲临城濠督战发矢。五月，北汉主刘继元降，太宗毁太原故城，五代十国八十载分裂割据自此彻底终结，华夏复归一统。\n\n平灭北汉之后，太宗不顾诸将将士劳苦，欲乘破竹之势收复燕云十六州，遂亲统大军直插幽州。初战虽破辽兵，然宋军围幽州久攻不拔。五月，辽名将耶律休哥、耶律斜轸分翼突袭于高梁河，宋军军阵崩溃，太宗亲负箭创，仓皇乘驴车逃脱回京。雍熙三年（986），太宗见辽主幼妇弱，大举发动“雍熙北伐”，命曹彬、潘美、田重进各统一路分道并进。东路曹彬军因乏粮中道溃退于岐沟关，致全线被动；西路副帅杨业转战陈家谷，监军王侁强令出兵，潘美不救，杨业重创被俘绝食殉国。两度北伐挫折彻底破灭宋廷收复幽燕之念，太宗由是确立“守内虚外”之基本国策。\n\n太宗在位中后期，为拔除唐末五代军阀干政痼疾，极力确立“崇文抑武”之祖宗家法。极大扩充科举登第名额，每次省试、殿试录取进士达数百人，王禹偁、寇准、吕蒙正、李沆等寒庶才隽相继登庸相位，彻底奠定“士大夫与皇帝共天下”之文治格局。又命李昉、徐铉等儒臣编纂《太平御览》《太平广记》《文苑英华》《册府元龟》四大类书巨著，收罗天下群书，文教盛极一时。至道三年（997）三月二十九日，太宗崩于开封万岁殿，享年五十九。谥号至仁应道神功圣德文武睿烈大明广孝皇帝，庙号太宗，太子赵恒即位为真宗。",
+        "tags": [
+          "宋",
+          "北宋",
+          "皇帝",
+          "金匮之盟",
+          "灭北汉",
+          "雍熙北伐"
+        ],
+        "categories": [
+          "monarch"
+        ],
+        "primary": "monarch",
+        "polity": [
+          "song"
+        ],
+        "gender": "male",
+        "lane": ""
+      },
+      "roles": [
+        "event"
+      ],
+      "sampleNote": "宋统一",
+      "sampleYear": 963
+    },
+    {
+      "person": {
+        "id": "zhao-kuangyin",
+        "name": "赵匡胤",
+        "display": "赵匡胤",
+        "birth": 927,
+        "birthAccuracy": "exact",
+        "death": 976,
+        "deathAccuracy": "exact",
+        "title": "宋太祖，陈桥兵变开国",
+        "bio": "赵匡胤祖籍涿郡，生于洛阳夹马营，父赵弘殷为后周禁军名将。匡胤少怀异志，容貌雄伟，善骑射，通晓韬略，游历天下见尽民生疾苦。后周显德元年（954）高平之战爆发，北汉勾结契丹大举南下，后周步军指挥使樊爱能、何徽等临阵惊溃，战局危在旦夕。赵匡胤策马跃出，与张永德并肩领数千铁骑直插敌军中坚，冒矢石死战力挽狂澜，大破北汉精兵。后周世宗柴荣深赏其英烈沉毅，拔为殿前都虞候。随后从征淮南三克寿春、战紫金山斩将搴旗，累迁殿前都点检，领宋州节度使。匡胤结石守信、王审琦等为“义社十兄弟”，军威盖世，掌控后周殿前禁卫精锐。\n\n显德六年（959）世宗柴荣英年早逝，七岁幼帝柴宗训即位。显德七年正月初一，镇州报契丹与北汉联军南犯，宰相范质等仓皇无措，遣殿前都点检赵匡胤率禁军精锐北上御寇。正月三日军至开封陈桥驿，军中将士夜聚谋变，慨叹“主幼臣疑，吾辈效死谁知，不如立点检为天子”。四日拂晓，诸将排阖拥入驿舍寝榻，以黄袍加匡胤之身，山呼万岁。匡胤勒马回城，申明号令严禁剽掠宫掖市井，范质等文武重臣惊慑下拜。恭帝禅位，匡胤登基称帝，建国号大宋，建隆改元，定都开封，终结五代五十余载兵戈扰攘篡弑之祸。\n\n建国之初，昭义李筠、淮南李重进相继起兵抗命，太祖二度亲征雷霆荡平二镇。太祖深知五代之所以天子数易者，皆因“藩镇太重，君弱臣强，爪牙跋扈”。某日雪夜，太祖微服访宰相赵普宅，定下“稍夺其权，制其钱谷，收其精兵”之万世之策。建隆二年（961）七月，太祖于晚朝退殿后设私宴召见石守信、高怀德、王审琦诸宿将，温言谕以利害：「人生如白驹过隙，所贪者富贵耳，卿等不如释去兵柄，多买良田美宅以遗子孙，朕与卿等约为婚姻，君臣两全，不亦美乎？」诸将涕泣感悟，次日皆称疾解兵纳印。太祖罢殿前副都点检不再除人，设枢密院分掌调兵，置转运使收地方财赋，遣文臣知州事，彻底化解中原数百年武夫割据之源。\n\n在赵普谋划下，太祖确立“先南后北、先易后难”平定海内之方略。命慕容延钊平荆南、湖南，王全斌扫灭后蜀，潘美攻拔南汉，曹彬督楼船铁骑渡长江围灭南唐，后主李煜肉袒出降。太祖立太祖誓碑，严敕后世“不得杀士大夫及上书言事人”，设封辰库积蓄天下赋税银帛备日后赎回幽云十六州。开宝九年（976）十月十九日夜，太祖召其弟晋王赵光义入万岁殿饮酒，左右侍卫皆避去，隔窗但见烛影摇红，光义时有避席之态，又闻太祖以柱斧戳地曰「好为之」。二十日清晨太祖暴崩于寝殿，享年五十，光义即位为太宗。太祖谥号启运立极英武睿文神德圣功至明大孝皇帝，庙号太祖，开启三百年文运鼎盛之大宋赵氏基业。",
+        "tags": [
+          "宋",
+          "北宋",
+          "开国皇帝",
+          "陈桥兵变",
+          "杯酒释兵权"
+        ],
+        "categories": [
+          "monarch",
+          "founding"
+        ],
+        "primary": "monarch",
+        "polity": [
+          "song"
+        ],
+        "gender": "male",
+        "lane": ""
+      },
+      "roles": [
+        "event",
+        "experience"
+      ],
+      "sampleNote": "先南后北定一统宏规，扫灭荆楚蜀汉下江南",
+      "sampleYear": 963
+    },
+    {
+      "person": {
+        "id": "cao-bin",
+        "name": "曹彬",
+        "display": "曹彬",
+        "birth": 931,
+        "birthAccuracy": "exact",
+        "death": 999,
+        "deathAccuracy": "exact",
+        "title": "北宋开国第一名将，平定江南枢密使",
+        "bio": "曹彬字国华，真定灵寿人。祖父曹芸为后汉成德军节度使，父曹信亦为后周宿将。后周世宗柴荣之后为张贵妃，彬为外戚贵盛，然自少器度淳厚，性温良恭谨，虽处膏粱之中而恂恂若儒生。郭威时累迁供奉官，后出使吴越，吴越王钱俶厚赠黄金白璧及珍奇海产，彬再三辞谢不得已而受之，及还京师悉数送交中枢内廷，私无留蓄。周世宗大奇其清介，拔为引进使，随世宗南征淮南督理军粮飞刍。彬治事严整精勤，所部秋毫无犯，世宗深为器重，叹为王佐干城之器。\n\n显德六年周世宗早逝，赵匡胤掌殿前司重兵，禁旅宿将多奔竞附会往来结纳，曹彬以典掌内庭供奉独秉公守职，无所私谒。宋太祖即位，深重其忠谅骨鲠，拔拜客省使、兼左神武大将军。乾德二年（964）太祖决意伐后蜀，命王全斌为正帅，曹彬任前军都监。彬领步骑分道攻入蜀峡，连拔峡口、克归州。后蜀平定后，王全斌、崔彦进等主将贪暴自恣，纵兵四出剽掠蜀中府库民财，苛虐降卒致全蜀降军激变大反。唯独曹彬严申军令，麾下秋毫无犯，所得俸禄赏赐皆分赡贫病将士，归都之时囊橐中唯图书衾枕数袭。太祖登殿按法痛斥全斌等贪黩之罪，独抚慰嘉叹曹彬仁廉，超擢拜宣徽南院使、义成军节度使。\n\n开宝七年（974）宋太祖定策平灭南唐，命曹彬为升州西南面行营马步军战棹都部署，总领水陆大军十余万进讨江南，潘美为副统兵进击。曹彬善用兵机，步骑水陆齐进，采石矶夜架浮桥破敌沿江锁钥，连破南唐水陆主力，大军合围金陵。南唐后主李煜退守坚城拒守数月，外城被破，金陵旦夕可拔。曹彬忽于军中称疾卧床不起，诸将惶恐皆入帐问疾。彬神色肃穆对诸将曰：「余疾非医药可治，唯需诸公于佛前齐焚信香，自发宏誓，城破之日绝不妄杀一人，吾疾立愈。」诸将相顾感泣，皆焚香立誓从命。次日金陵破城，后主李煜肉袒出降，曹彬以宾礼相接，大军入城士庶晏然市不易肆，南唐十九州全入大宋版图。曹彬以不嗜杀戮之大功拜枢密使，朝野同尊其为一代仁将。\n\n宋太宗即位进封鲁国公。雍熙三年（986）太宗不顾边事疲竭发动雍熙北伐，命曹彬统东路军十万出雄州为主力，与潘美西路军分道克取幽蓟。曹彬初战连下固安、涿州，然因辽军断其粮饷飞挽，士卒饥疲，东路被迫南退。五月进至岐沟关，辽将耶律休哥率精锐铁骑蹑后掩杀，宋军大败溃渡拒马河，致全线北伐溃乱。曹彬引咎免死，贬为右骁卫上将军。后起知天平军、平卢军。咸平元年（998）宋真宗即位，笃念先朝元老，复召曹彬拜枢密使。咸平二年（999）曹彬卒于私第，享年六十九。真宗亲临其丧痛哭辍朝，赠中书令，追封鲁王，赐谥号武惠。曹彬出入将相数十载，功高盖世而推诚远嫌，在途遇士夫必引车避让，子孙玮、琮、璨皆为名臣良将，宋室公推为开国名将第一。",
+        "tags": [
+          "宋",
+          "北宋",
+          "开国名将",
+          "平后蜀",
+          "灭南唐",
+          "枢密使"
+        ],
+        "categories": [
+          "general",
+          "founding"
+        ],
+        "primary": "general",
+        "polity": [
+          "song"
+        ],
+        "gender": "male",
+        "lane": ""
+      },
+      "roles": [
+        "event",
+        "experience"
+      ],
+      "sampleNote": "水陆大军十万下江南，焚香设誓破金陵不妄戮",
+      "sampleYear": 974
+    },
+    {
+      "person": {
         "id": "li-yu-937",
         "name": "李煜",
         "display": "南唐后主",
@@ -2727,10 +5716,49 @@
         "lane": ""
       },
       "roles": [
+        "event",
         "experience"
       ],
-      "sampleNote": "金陵继位",
-      "sampleYear": 961
+      "sampleNote": "灭南唐",
+      "sampleYear": 974
+    },
+    {
+      "person": {
+        "id": "pan-mei",
+        "name": "潘美",
+        "display": "潘美",
+        "birth": 925,
+        "birthAccuracy": "exact",
+        "death": 991,
+        "deathAccuracy": "exact",
+        "title": "北宋开国元戎，平岭南灭江南宿将",
+        "bio": "潘美字仲询，大名宗城人。美少时慷慨倜傥，怀廓清海内之宏志，尝指画古今对挚友叹曰：「汉唐衰微，四海鼎沸干戈扰攘，大丈夫当乘时以金戈铁马取公相富贵，安能老死于笔砚章句之间乎！」少仕后周为开封府典乘，从世宗柴荣北征南伐，赵匡胤素察其沉勇机略，深引为心腹知己。显德七年（960）陈桥兵变，赵匡胤黄袍加身建宋，陕州节度使慕容延钊拥重兵坐观中原变局。太祖深虑陕右为乱，遂遣潘美单车驰驿往陕州宣谕密旨，宣谕威德。延钊见美至，遂稽首听命俯首称臣，关陕全局遂定。太祖深嘉其功，命为陕州监军，旋从延钊平李筠之乱，连战泽潞，威名显赫。\n\n开宝三年（970）九月，宋太祖命潘美为行营诸军都部署，大举南征伐南汉。美督前军克富州、贺州、昭州，长驱直捣韶州。南汉主刘鋹遣名将郭崇岳率象军数万扼守莲花峰，潘美令弩手集万矢齐发象耳，巨象奔骇自践汉军，美乘胜纵火大破之。开宝四年二月，宋军进逼广州，刘鋹窘蹙纵火焚宫室降宋，南汉六十州悉归版图。潘美以全功知广州事，抚恤岭表疮痍，通商蠲赋，威惠播于南海。开宝五年岭南大定，美拜山南东道节度使。\n\n开宝七年（974）宋太祖决意平灭南唐，潘美以升州西南面行营马步军战棹都虞候为副帅，与大将曹彬共领大军出师。潘美亲率轻锐进据采石矶，督工匠连巨缆夜筑跨江浮桥，引十万铁骑履险如平地径度长江天堑。随后于秦淮河畔大破南唐十万救军，生擒统帅，长驱合围金陵。开宝八年金陵城破，后主李煜纳降，南唐全境平定，潘美以功进拜宣徽北院使。太平兴国四年（979）太宗亲征太原灭北汉，以潘美为北路都招讨判官，督率诸军昼夜环攻太原城，北汉主刘继元开城出降。旋即从太宗移军攻辽幽州，累战有大勋，太宗深加宠渥，进封韩国公。潘美出入战阵三十余载，攻无不克，与曹彬并为宋初第一等元勋。\n\n雍熙三年（986）宋太宗分道发动雍熙北伐，命潘美为主帅、降将杨业为副帅统领西路军出雁门关。美兵锋所向连破契丹，迅速攻拔寰、朔、云、应四州。及东路曹彬于岐沟关溃败，朝廷严令西路军护送四州百姓内迁。辽兵十万突至，副将杨业力主避敌坚守，监军王侁反讥业畏死强令出兵，潘美不能制止，遂与业约于陈家谷口列阵接应。杨业奋战自辰至巳，辽大军四集，王侁妄以为辽兵已遁擅引伏军争功而散，潘美未能力守谷口亦引兵退。杨业力战转至谷口无援，身负数十创被俘绝食殉国。太宗闻讯震怒，将潘美削秩三等贬为检校太保。潘美自此深居谢客，淳化二年（991）卒于开封私第，享年六十七。太宗震悼辍朝，册赠中书令，追封郑王，赐谥号武惠。",
+        "tags": [
+          "宋",
+          "北宋",
+          "开国名将",
+          "灭南汉",
+          "灭南唐",
+          "征太原",
+          "雍熙北伐"
+        ],
+        "categories": [
+          "general",
+          "founding"
+        ],
+        "primary": "general",
+        "polity": [
+          "song"
+        ],
+        "gender": "male",
+        "lane": ""
+      },
+      "roles": [
+        "event",
+        "experience"
+      ],
+      "sampleNote": "采石矶飞架浮桥渡天堑，合围昇州覆灭南唐",
+      "sampleYear": 974
     },
     {
       "person": {
@@ -2755,7 +5783,7 @@
         ],
         "primary": "general",
         "polity": [
-          "liao-jin"
+          "liao"
         ],
         "gender": "male",
         "lane": ""
@@ -2878,6 +5906,42 @@
     },
     {
       "person": {
+        "id": "han-shizhong",
+        "name": "韩世忠",
+        "display": "韩世忠",
+        "birth": 1089,
+        "birthAccuracy": "exact",
+        "death": 1151,
+        "deathAccuracy": "exact",
+        "title": "蕲王，黄天荡阻金名将",
+        "bio": "韩世忠字良臣，延安人。出身贫寒，风骨伟岸，目瞬如电，早年勇猛好酒，曾因醉搏杀恶徒投入延安府军伍。崇宁至宣和年间屡破西夏兵，宣和三年（1121）随童贯南征方腊起义，韩世忠深入清溪帮源洞生擒方腊本人，然因辛兴宗掠夺其功而遭排挤。靖康至建炎年间转战中原抗金，扈从康王赵构南渡。建炎三年（1129）三月在杭州爆发苗傅、刘正彦兵变逼高宗退位，韩世忠闻讯自秀州率劲旅疾驰平叛，斩苗、刘二逆迎高宗复位，赐号“忠勇”，跃居南宋第一流核心大将。\n\n建炎四年（1130）春，金将完颜宗弼（兀术）自临安搜山检海北归，率兵十万满载战利品至镇江江面。韩世忠预先率领精锐水师八千人扼守长江焦山寺，与其夫人梁红玉亲执桴鼓指挥海鳅战船邀击。金军战船不习水战，屡战屡败，被韩世忠死死封锁在建康东北之死港“黄天荡”内长达四十八天。金兀术屡次重金求和皆遭世忠严拒，几欲就擒。后金人得汉奸指点凿通老鹳河故道并施火攻，世忠战船帆篷受焚突围方退。黄天荡一战以八千破十万，极大振奋南宋军民抗金士气，金兵自此不敢轻易渡江。\n\n黄天荡之后，韩世忠受命镇守楚州（淮安）与镇江长达十余年，经营淮东边防，披荆斩棘修筑城垣，军民同耕自给。绍兴四年（1134）金将聂儿孛堇与伪齐合兵南下，韩世忠在大仪镇设伏诱敌，命背嵬精骑持长斧专斩敌马足、下砍马蹄，生擒金将拓跋耶乌等二百余人，取得南宋“中兴武功第一”之大捷。其与岳飞并称抗金双璧，始终力主北伐恢复中原，深为秦桧所忌恨。\n\n绍兴十一年（1141）宋高宗与秦桧决意议和，以明升暗降之策授韩世忠枢密使，实则解除其淮东数十万大军兵权。及秦桧构陷岳飞父子下狱，朝臣畏祸不敢言，唯独韩世忠不顾自身安危登门诘问秦桧：「岳飞何罪？」秦桧答以「莫须有」，世忠怒斥曰：「莫须有三字，何以服天下！」岳飞冤死后，韩世忠看透朝局绝望，遂上表辞去枢密使，杜门谢客，绝口不谈兵事，每日携酒骑驴游历西湖灵隐、飞来峰间，自号“清凉居士”。绍兴二十一年（1151）八月薨于临安，享年六十三，追封蕲王，谥号忠武，为“中兴四将”之一。",
+        "tags": [
+          "宋",
+          "南宋",
+          "抗金",
+          "黄天荡之战",
+          "中兴四将",
+          "蕲王"
+        ],
+        "categories": [
+          "general"
+        ],
+        "primary": "general",
+        "polity": [
+          "song"
+        ],
+        "gender": "male",
+        "lane": ""
+      },
+      "roles": [
+        "event",
+        "experience"
+      ],
+      "sampleNote": "建炎三年金兀术渡江破临安，世忠整军江防准备截击归师",
+      "sampleYear": 1129
+    },
+    {
+      "person": {
         "id": "lv-yihao",
         "name": "吕颐浩",
         "display": "吕颐浩",
@@ -2913,42 +5977,6 @@
     },
     {
       "person": {
-        "id": "han-shizhong",
-        "name": "韩世忠",
-        "display": "韩世忠",
-        "birth": 1089,
-        "birthAccuracy": "exact",
-        "death": 1151,
-        "deathAccuracy": "exact",
-        "title": "蕲王，黄天荡阻金名将",
-        "bio": "韩世忠字良臣，延安人。出身贫寒，风骨伟岸，目瞬如电，早年勇猛好酒，曾因醉搏杀恶徒投入延安府军伍。崇宁至宣和年间屡破西夏兵，宣和三年（1121）随童贯南征方腊起义，韩世忠深入清溪帮源洞生擒方腊本人，然因辛兴宗掠夺其功而遭排挤。靖康至建炎年间转战中原抗金，扈从康王赵构南渡。建炎三年（1129）三月在杭州爆发苗傅、刘正彦兵变逼高宗退位，韩世忠闻讯自秀州率劲旅疾驰平叛，斩苗、刘二逆迎高宗复位，赐号“忠勇”，跃居南宋第一流核心大将。\n\n建炎四年（1130）春，金将完颜宗弼（兀术）自临安搜山检海北归，率兵十万满载战利品至镇江江面。韩世忠预先率领精锐水师八千人扼守长江焦山寺，与其夫人梁红玉亲执桴鼓指挥海鳅战船邀击。金军战船不习水战，屡战屡败，被韩世忠死死封锁在建康东北之死港“黄天荡”内长达四十八天。金兀术屡次重金求和皆遭世忠严拒，几欲就擒。后金人得汉奸指点凿通老鹳河故道并施火攻，世忠战船帆篷受焚突围方退。黄天荡一战以八千破十万，极大振奋南宋军民抗金士气，金兵自此不敢轻易渡江。\n\n黄天荡之后，韩世忠受命镇守楚州（淮安）与镇江长达十余年，经营淮东边防，披荆斩棘修筑城垣，军民同耕自给。绍兴四年（1134）金将聂儿孛堇与伪齐合兵南下，韩世忠在大仪镇设伏诱敌，命背嵬精骑持长斧专斩敌马足、下砍马蹄，生擒金将拓跋耶乌等二百余人，取得南宋“中兴武功第一”之大捷。其与岳飞并称抗金双璧，始终力主北伐恢复中原，深为秦桧所忌恨。\n\n绍兴十一年（1141）宋高宗与秦桧决意议和，以明升暗降之策授韩世忠枢密使，实则解除其淮东数十万大军兵权。及秦桧构陷岳飞父子下狱，朝臣畏祸不敢言，唯独韩世忠不顾自身安危登门诘问秦桧：「岳飞何罪？」秦桧答以「莫须有」，世忠怒斥曰：「莫须有三字，何以服天下！」岳飞冤死后，韩世忠看透朝局绝望，遂上表辞去枢密使，杜门谢客，绝口不谈兵事，每日携酒骑驴游历西湖灵隐、飞来峰间，自号“清凉居士”。绍兴二十一年（1151）八月薨于临安，享年六十三，追封蕲王，谥号忠武，为“中兴四将”之一。",
-        "tags": [
-          "宋",
-          "南宋",
-          "抗金",
-          "黄天荡之战",
-          "中兴四将",
-          "蕲王"
-        ],
-        "categories": [
-          "general"
-        ],
-        "primary": "general",
-        "polity": [
-          "song"
-        ],
-        "gender": "male",
-        "lane": ""
-      },
-      "roles": [
-        "event",
-        "experience"
-      ],
-      "sampleNote": "建炎四年八千水师邀击兀术十万大军，困敌黄天荡四十八日",
-      "sampleYear": 1130
-    },
-    {
-      "person": {
         "id": "wanyan-zongbi",
         "name": "完颜宗弼",
         "display": "完颜宗弼",
@@ -2971,16 +5999,89 @@
         ],
         "primary": "general",
         "polity": [
-          "liao-jin"
+          "jin-chao"
         ],
         "gender": "male",
         "lane": ""
       },
       "roles": [
-        "event"
+        "event",
+        "experience"
       ],
-      "sampleNote": "黄天荡之战",
-      "sampleYear": 1130
+      "sampleNote": "天会七年渡江追袭宋主，宋主走入于海",
+      "sampleYear": 1129
+    },
+    {
+      "person": {
+        "id": "zhang-jun-1086",
+        "name": "张俊",
+        "display": "张俊",
+        "birth": 1086,
+        "birthAccuracy": "approx",
+        "death": 1154,
+        "deathAccuracy": "exact",
+        "birthNote": "本传不载生年，卒时年六十九，自绍兴二十四年（1154）逆推",
+        "deathNote": "本传明载绍兴二十四年六月薨",
+        "title": "中兴四将而附和议",
+        "bio": "张俊字伯英，凤翔府成纪人。好骑射，负才气，起于诸盗，年十六为三阳弓箭手。政和七年（1117）从讨南蛮，转都指挥使；宣和初从攻夏人仁多泉，始授承信郎；又平郓州李太及河朔、山东武胡群寇，进武德郎。靖康元年（1126）以守东明县功转武功大夫。金人攻太原，种师中往援屯榆次，俊时为队将，进击杀伤甚众，获马千匹；榆次遂破，师中死之，俊率所部数百人突围而出，且行且战，至乌河川再遇敌，斩五百级。金人围汴京，俊勒兵从信德守臣梁扬祖勤王，高宗见俊英伟，擢元帅府后军统制。汴京破，二帝北迁，俊恳辞劝进，表三上，高宗即位应天府，初置御营司，以俊为御营前军统制。\n\n建炎初，俊讨平杜用、赵万、陈通等江淮群盗。苗傅、刘正彦之变，俊时屯吴江，知其矫诏，拒不受，引所部八千人至平江，与张浚泣决起兵问罪，与吕颐浩、刘光世、韩世忠共讨，临平一战傅等兵败，拜镇西军节度使、御前右军都统制。金军渡江深入，高宗留俊守明州拒敌，赐亲札曰「朕非卿，则倡义谁先；卿舍朕，则前功俱废。宜戮力共捍敌兵，一战成功，当封王爵」。除夕、正旦两战，俊与守臣刘洪道大破金兵，金人死于江者无数。绍兴元年（1131）李成连兵数万，强据江淮湖湘十余州，俊慨然请行为江淮路招讨使，以岳飞为先锋，用杨沂中计前后夹击，大破贼党马进，李成北走降刘豫，贼中号俊为「张铁山」，拜太尉。四年（1134）金人与刘豫分道入侵，俊力主持重不避，与赵鼎定议聚兵守平江，自屯建康，遣张宗颜潜渡六合出其背，乘其半济大败之，获程师回、张延寿。六年（1136）刘麟、刘猊大举犯淮西，俊与杨存中合兵，李家湾一战杀获略尽，降者万余人，猊仅以身免，拜少保。十年（1140）复亳州，进少师，封济国公。\n\n十一年（1141）兀术入合肥，俊遣兵渡江，谕诸将曰「先得和州者胜」，王德渡采石先登，柘皋一战与杨存中、刘锜会师大败金军，拜枢密使。俊知朝廷欲罢兵，首请纳所统兵，力赞和议，与秦桧意合，言无不从。桧德其助和议，尽罢诸将，以兵权付俊；岳飞冤狱，韩世忠救之，俊独助桧成其事。濠、寿之役俊与刘锜有隙，独以杨沂中为腹心，故有濠梁之劫。十二年（1142）罢为节度使，充醴泉观使，寻进封清河郡王；二十一年（1151）帝幸其第，拜太师，子弟迁秩十三人。帝眷俊特厚，然警敕不绝口，教其读《郭子仪传》，戒毋与民争利、毋兴土木。\n\n绍兴二十四年（1154）六月薨，年六十九，辍视朝三日，帝临奠哭之恸，追封循王。南渡后俊握兵最早，屡立战功，与韩世忠、刘锜、岳飞并为名将，世称张、韩、刘、岳；论曰「南渡诸将以张、韩、刘、岳并称，而俊为之冠」，又责其「附桧主和，谋杀岳飞，保全富贵」，功过并著，毁誉相仍。五子：子琦、子厚、子颜、子正、子仁。",
+        "tags": [
+          "宋",
+          "南宋",
+          "抗金"
+        ],
+        "categories": [
+          "general"
+        ],
+        "primary": "general",
+        "polity": [
+          "song"
+        ],
+        "gender": "male",
+        "lane": ""
+      },
+      "roles": [
+        "event",
+        "experience"
+      ],
+      "sampleNote": "金军渡江，留驻明州两败金兵",
+      "sampleYear": 1129
+    },
+    {
+      "person": {
+        "id": "zhao-gou",
+        "name": "赵构",
+        "display": "赵构",
+        "birth": 1107,
+        "birthAccuracy": "exact",
+        "death": 1187,
+        "deathAccuracy": "exact",
+        "title": "宋高宗，南宋开国之君与绍兴和议",
+        "bio": "赵构为宋徽宗第九子，封康王。靖康元年（1126）金兵围困东京开封，康王挺身充当人质出使金营议和，因镇定刚毅被金帅怀疑为将门之子而遣还。次年金军再南下，命康王任河北兵马大元帅驻相州。靖康二年（1127）四月汴京陷落，徽钦二宗及宗室三千余人被掳北去，唯独康王因身在外府幸免于难。同年五月一日，赵构在南京应天府（今河南商丘）登基称帝，改元建炎，重建大宋政权，是为宋高宗。\n\n即位之初，高宗起用主战名臣李纲为相，然畏金之心甚笃，七十五日即罢李纲，宠信主和派黄潜善、汪伯彦。建炎三年（1129）金将完颜宗弼（兀术）分路渡江追击，高宗仓皇弃扬州南渡镇江、临安，直至明州（宁波）入海避兵，金兵“搜山检海捉赵构”。同年三月在杭州爆发“苗刘兵变”，将领苗傅、刘正彦逼高宗退位予三岁幼子，幸赖韩世忠、张浚、吕颐浩等勤王平叛，高宗方得复位，然幼子因惊悸早夭，高宗亦失去唯一子嗣。\n\n绍兴八年（1138）高宗正式定都临安府（今杭州），行偏安之局。其既赖岳飞、韩世忠、刘锜、吴玠等名将浴血奋战，在襄阳、顺昌、郾城击退金军以立国基；又深恐诸将拥兵自重、若果真迎还徽钦二宗将动摇自身皇位。绍兴十一年（1141）高宗与宰相秦桧定计，先以明升暗降之策罢去韩世忠、岳飞、张俊兵权，随即制造莫须有冤狱杀害岳飞，并于同年十一月与金订立“绍兴和议”：宋向金称臣，以淮水—大散关为界，岁贡银二十五万两、绢二十五万匹，换取金放还韦太后及徽宗灵柩。\n\n绍兴和议后，高宗与秦桧维持近二十年偏安和平，直至绍兴二十五年秦桧病死，高宗方始稍收大权。绍兴三十一年（1161）金海陵王完颜亮撕毁和约大举南侵，幸虞允文在采石矶大破金军，亮为其部下所弑。绍兴三十二年（1162）高宗因年迈倦勤，且无亲生子嗣，遂将皇位禅让于养子、太祖七世孙赵昚（宋孝宗），自称太上皇退居德寿宫，奉养长达二十五年。淳熙十四年（1187）十月崩于德寿殿，享年八十一岁，谥号圣神武文宪孝皇帝，庙号高宗。",
+        "tags": [
+          "宋",
+          "南宋",
+          "开国皇帝",
+          "建炎南渡",
+          "绍兴和议",
+          "偏安江南"
+        ],
+        "categories": [
+          "monarch",
+          "founding"
+        ],
+        "primary": "monarch",
+        "polity": [
+          "song"
+        ],
+        "gender": "male",
+        "lane": ""
+      },
+      "roles": [
+        "event",
+        "experience"
+      ],
+      "sampleNote": "建炎三年金兀术渡江南下追击，奔明州入海避兵",
+      "sampleYear": 1129
     },
     {
       "person": {
@@ -3197,6 +6298,45 @@
     },
     {
       "person": {
+        "id": "zhu-yuanzhang",
+        "name": "朱元璋",
+        "display": "明太祖朱元璋",
+        "birth": 1328,
+        "birthAccuracy": "exact",
+        "death": 1398,
+        "deathAccuracy": "exact",
+        "birthNote": "据《明史·太祖本纪》：至正四年旱蝗大饥疫，「太祖时年十七」，逆推生于1328年，与卒年「年七十有一」相合。",
+        "deathNote": "《明史·太祖本纪》：洪武三十一年闰月乙酉「崩于西宫，年七十有一」。",
+        "title": "驱元建明",
+        "bio": "朱元璋，讳元璋，字国瑞，先世家沛，徙句容，再徙泗州，至其父朱世珍始徙濠州之钟离。兄弟四人他最幼。至正四年，旱蝗大饥疫，他时年十七，父母兄相继殁，贫不克葬，里人刘继祖与之地乃克葬，遂入皇觉寺为僧，游食合肥，历光、固、汝、颍诸州三年，复还寺。其时元政不纲，盗贼四起，刘福通奉韩山童起于颍，徐寿辉僭帝号起于蕲，天下大乱。至正十二年他年二十五，谋避兵卜于神，去留皆不吉，自问「得毋当举大事乎？」卜之得吉，遂入濠州投郭子兴。子兴奇其状貌，留为亲兵，战辄胜，又妻以所抚马公女，即后来的高皇后。\n\n至正十三年收里中兵七百人，署为镇抚，旋以所部付他将，独与徐达、汤和等南略定远，夜袭横涧山，收卒二万，道遇李善长，与语大悦。十五年渡江，常遇春来归，取采石、太平；十六年攻破集庆，改集庆路为应天府，诸将奉为吴国公，仍奉韩林儿龙凤年号以令军中。二十年徵刘基、宋濂、章溢、叶琛至；其时陈友谅弑徐寿辉称帝，约张士诚合攻应天，令康茂才以书绐友谅速来，龙湾水陆夹击大破之。二十三年，友谅以六十万众围洪都，他自将救之，决战鄱阳湖，纵火焚其巨舟，友谅中流矢死。二十四年即吴王位，以李善长为右相国、徐达为左相国。二十七年克平江，执张士诚；继命徐达为征虏大将军、常遇春为副将军，帅师二十五万北取中原，用「先取山东，撤彼屏蔽」之方略。\n\n洪武元年正月乙亥，他祀天地于南郊，即皇帝位，定有天下之号曰明，建元洪武，立马氏为皇后、朱标为皇太子；八月徐达入元都，封府库图籍，元帝北走上都。明军次第扫平残余：三年徐达大破扩廓帖木儿于沈儿峪，大封功臣；十四年傅友德、蓝玉、沐英征云南，十五年云南平；二十年纳哈出降，二十一年蓝玉袭破元嗣君于捕鱼儿海。又重建制度：诏修《元史》，编祖训录、颁定大明律，晚年颁大诰、皇明祖训于天下。洪武十三年，左丞相胡惟庸以谋反伏诛，他遂罢中书省，废丞相等官，改大都督府为五军都督府，晚年重申：「朕罢丞相，设府、部、都察院分理庶政，事权归于朝廷。嗣君不许复立丞相。」洪武十五年马皇后崩，葬孝陵；二十三年太师韩国公李善长赐死；二十五年皇太子标薨，立皇孙允炆为皇太孙；二十六年蓝玉以谋反坐诛，傅友德、冯胜坐事诛，开国宿将相继凋零。\n\n洪武三十一年五月，帝不豫，闰月乙酉崩于西宫，年七十有一，葬孝陵，谥曰高皇帝，庙号太祖。遗诏以「皇太孙允炆仁明孝友，天下归心，宜登大位」内外文武同心辅政。他晚年自论取天下之略，以「志骄则好生事，器小则无远图」解释先攻友谅、后图士诚的次序。《明史》赞曰：「崛起布衣，奄奠海宇，西汉以后所未有也」，「武定祸乱，文致太平，太祖实身兼之」，又谓其「惩元政废弛，治尚严峻」，而「用此子孙承业二百余年」。",
+        "tags": [
+          "元",
+          "明"
+        ],
+        "categories": [
+          "monarch",
+          "warlord",
+          "rebel",
+          "founding",
+          "falling"
+        ],
+        "primary": "monarch",
+        "polity": [
+          "yuan",
+          "ming"
+        ],
+        "gender": "male",
+        "lane": ""
+      },
+      "roles": [
+        "event",
+        "experience"
+      ],
+      "sampleNote": "洪武称帝",
+      "sampleYear": 1368
+    },
+    {
+      "person": {
         "id": "feng-sheng",
         "name": "冯胜",
         "display": "冯胜",
@@ -3229,41 +6369,34 @@
     },
     {
       "person": {
-        "id": "zhu-yuanzhang",
-        "name": "朱元璋",
-        "display": "明太祖朱元璋",
-        "birth": 1328,
-        "birthAccuracy": "exact",
-        "death": 1398,
+        "id": "hu-wei-yong",
+        "name": "胡惟庸",
+        "display": "胡惟庸",
+        "birthAccuracy": "unknown",
+        "death": 1380,
         "deathAccuracy": "exact",
-        "birthNote": "据《明史·太祖本纪》：至正四年旱蝗大饥疫，「太祖时年十七」，逆推生于1328年，与卒年「年七十有一」相合。",
-        "deathNote": "《明史·太祖本纪》：洪武三十一年闰月乙酉「崩于西宫，年七十有一」。",
-        "title": "驱元建明",
-        "bio": "朱元璋，讳元璋，字国瑞，先世家沛，徙句容，再徙泗州，至其父朱世珍始徙濠州之钟离。兄弟四人他最幼。至正四年，旱蝗大饥疫，他时年十七，父母兄相继殁，贫不克葬，里人刘继祖与之地乃克葬，遂入皇觉寺为僧，游食合肥，历光、固、汝、颍诸州三年，复还寺。其时元政不纲，盗贼四起，刘福通奉韩山童起于颍，徐寿辉僭帝号起于蕲，天下大乱。至正十二年他年二十五，谋避兵卜于神，去留皆不吉，自问「得毋当举大事乎？」卜之得吉，遂入濠州投郭子兴。子兴奇其状貌，留为亲兵，战辄胜，又妻以所抚马公女，即后来的高皇后。\n\n至正十三年收里中兵七百人，署为镇抚，旋以所部付他将，独与徐达、汤和等南略定远，夜袭横涧山，收卒二万，道遇李善长，与语大悦。十五年渡江，常遇春来归，取采石、太平；十六年攻破集庆，改集庆路为应天府，诸将奉为吴国公，仍奉韩林儿龙凤年号以令军中。二十年徵刘基、宋濂、章溢、叶琛至；其时陈友谅弑徐寿辉称帝，约张士诚合攻应天，令康茂才以书绐友谅速来，龙湾水陆夹击大破之。二十三年，友谅以六十万众围洪都，他自将救之，决战鄱阳湖，纵火焚其巨舟，友谅中流矢死。二十四年即吴王位，以李善长为右相国、徐达为左相国。二十七年克平江，执张士诚；继命徐达为征虏大将军、常遇春为副将军，帅师二十五万北取中原，用「先取山东，撤彼屏蔽」之方略。\n\n洪武元年正月乙亥，他祀天地于南郊，即皇帝位，定有天下之号曰明，建元洪武，立马氏为皇后、朱标为皇太子；八月徐达入元都，封府库图籍，元帝北走上都。明军次第扫平残余：三年徐达大破扩廓帖木儿于沈儿峪，大封功臣；十四年傅友德、蓝玉、沐英征云南，十五年云南平；二十年纳哈出降，二十一年蓝玉袭破元嗣君于捕鱼儿海。又重建制度：诏修《元史》，编祖训录、颁定大明律，晚年颁大诰、皇明祖训于天下。洪武十三年，左丞相胡惟庸以谋反伏诛，他遂罢中书省，废丞相等官，改大都督府为五军都督府，晚年重申：「朕罢丞相，设府、部、都察院分理庶政，事权归于朝廷。嗣君不许复立丞相。」洪武十五年马皇后崩，葬孝陵；二十三年太师韩国公李善长赐死；二十五年皇太子标薨，立皇孙允炆为皇太孙；二十六年蓝玉以谋反坐诛，傅友德、冯胜坐事诛，开国宿将相继凋零。\n\n洪武三十一年五月，帝不豫，闰月乙酉崩于西宫，年七十有一，葬孝陵，谥曰高皇帝，庙号太祖。遗诏以「皇太孙允炆仁明孝友，天下归心，宜登大位」内外文武同心辅政。他晚年自论取天下之略，以「志骄则好生事，器小则无远图」解释先攻友谅、后图士诚的次序。《明史》赞曰：「崛起布衣，奄奠海宇，西汉以后所未有也」，「武定祸乱，文致太平，太祖实身兼之」，又谓其「惩元政废弛，治尚严峻」，而「用此子孙承业二百余年」。",
+        "deathNote": "本传系诛惟庸于涂节上变、廷臣更讯之后；《太祖本纪》记洪武十三年春正月戊戌，左丞相胡惟庸谋反伏诛，当公元1380年。",
+        "title": "最后一位丞相",
+        "bio": "胡惟庸是定远人。他在和州归附太祖，授元帅府奏差，寻转宣使，历任宁国主簿、知县，迁吉安通判，擢湖广佥事。吴元年（1367）召为太常少卿，进本寺卿。洪武三年（1370）拜中书省参知政事，不久代汪广洋为左丞。\n\n洪武六年（1373）正月，右丞相汪广洋左迁广东行省参政，太祖难其人，久不置相，他独专省事；七月拜右丞相，久之进左丞相，复以汪广洋为右丞相。自杨宪诛，帝以惟庸为才，宠任之；他亦自励，尝以曲谨当上意，宠遇日盛，独相数岁，生杀黜陟，或不奏径行。内外诸司上封事必先取阅，害己者辄匿不以闻；四方躁进之徒与失职功臣武夫争走其门，馈遗金帛、名马、玩好不可胜数。\n\n大将军徐达深疾其奸，从容言于帝，他诱徐达阍者福寿图害徐达，被福寿揭发。御史中丞刘基亦尝言其短；刘基病，帝遣他挟医视疾，遂以毒中之，此后益无所忌。他与太师李善长相结，以兄女妻善长从子李佑；学士吴伯宗劾之，几得危祸。谀者争引定远旧宅井中生石笋、祖父三世冢上夜有火光烛天为符瑞，他益喜自负，遂有异谋：胁诱吉安侯陆仲亨、平凉侯费聚，令在外收集军马；与陈宁坐省中阅天下军马籍，令都督毛骧取刘遇贤、魏文进等为心膂；令李存义阴说李善长，善长已老，依违其间；又遣林贤下海招倭，遣封绩致书称臣于元嗣君，请兵为外应。其子驰马坠死车下，他杀挽车者，太祖怒命偿死，请以金帛给其家不许，遂与御史大夫陈宁、中丞涂节等谋起事。\n\n洪武十二年（1379）九月，占城来贡，惟庸等不以闻，太祖怒，尽囚诸臣穷诘主者，未几赐汪广洋死。十三年（1380）正月，涂节上变，御史中丞商暠亦以阴事告，廷臣更讯，遂诛惟庸、陈宁并及涂节；同月癸卯，罢中书省，废丞相等官，更定六部官秩，改大都督府为五军都督府。惟庸既死，反状犹未尽露：十八年李存义为人首告，免死安置崇明；十九年十月林贤狱成，通倭事始著；二十三年封绩事发，李善长家奴卢仲谦首告善长与惟庸往来状，词所连及坐诛者三万余人，太祖为《昭示奸党录》布告天下。惟庸败后，丞相之官遂废不设，终明之世不复置相。",
         "tags": [
-          "元",
           "明"
         ],
         "categories": [
-          "monarch",
-          "warlord",
-          "rebel",
-          "founding",
-          "falling"
+          "regent"
         ],
-        "primary": "monarch",
+        "primary": "regent",
         "polity": [
-          "yuan",
           "ming"
         ],
         "gender": "male",
         "lane": ""
       },
       "roles": [
-        "event"
+        "event",
+        "experience"
       ],
-      "sampleNote": "卫所与黄册",
-      "sampleYear": 1370
+      "sampleNote": "谋逆伏诛，罢中书省废丞相",
+      "sampleYear": 1380
     },
     {
       "person": {
@@ -3329,6 +6462,104 @@
       ],
       "sampleNote": "举应天乡试第一，明年成进士",
       "sampleYear": 1384
+    },
+    {
+      "person": {
+        "id": "lan-yu",
+        "name": "蓝玉",
+        "display": "蓝玉",
+        "birthAccuracy": "unknown",
+        "death": 1393,
+        "deathAccuracy": "exact",
+        "birthNote": "生年史无明文，《明史》本传不载，不据卒年逆推。",
+        "deathNote": "《明史·太祖本纪》洪武二十六年（1393）二月载凉国公蓝玉以谋反坐诛。",
+        "title": "明初名将，捕鱼儿海破元嗣主，进封凉国公",
+        "bio": "蓝玉，定远人，开平王常遇春的妻弟。初隶遇春帐下，临敌勇敢，所向皆捷，常遇春数称之于太祖，由管军镇抚积功至大都督府佥事。洪武四年从傅友德伐蜀克绵州，五年从徐达北征，先出雁门，败元兵于乱山，再败之于土剌河；七年帅兵拔兴和，获其国公帖里密赤等五十九人；十一年同西平侯沐英讨西番，擒其酋三副使，斩获千计。次年师还，封永昌侯，食禄二千五百石，予世券。早年功名，皆积功于宿将麾下。\n\n洪武十四年，蓝玉以征南左副将军从傅友德征云南，擒元平章达里麻于曲靖，滇地悉平；功为多，益禄五百石，帝册其女为蜀王妃。二十年，以征虏左副将军从冯胜征纳哈出，闻元兵屯庆州，乘大雪帅轻骑袭破之，杀平章果来。纳哈出请降，玉往受降，席间解衣让酒，纳哈出覆酒于地，郑国公常茂直前砍伤之，余众惊溃悉降。冯胜获罪被收大将军印，玉代行总兵官事，即军中拜大将军，移屯蓟州。二十一年三月，他帅师十五万出塞，谍知元嗣主脱古思帖木儿在捕鱼儿海，间道兼程进兵。去海四十里不见敌，玉欲引还，定远侯王弼力谏：“吾辈提十余万众，深入漠北，无所得，遽班师，何以覆命？”玉遂令军士穴地而爨、毋见烟火，乘夜疾进。大风扬沙，昼晦，敌不设备，王弼为前锋直薄其营，猝至破之，杀太尉蛮子，元主与太子天保奴以数十骑遁去。获其次子地保奴及妃、公主以下百余人，追获吴王朵儿只、代王达里麻及平章以下官属三千人，男女七万七千余人，马驼牛羊十五万余。太祖大喜，赐敕褒劳，比之卫青、李靖；又破哈剌章营，师还进封凉国公。\n\n蓝玉长身赪面，饶勇略，有大将才。捕鱼儿海后，他又督修四川城池；洪武二十三年平施南、忠建、都匀、散毛诸洞，二十四年讨月鲁帖木儿，诱缚其父子送京诛之，增置屯卫之请获准。此后他渐骄蹇自恣，多蓄庄奴、假子：尝占东昌民田，怒逐按问的御史；北征夜扣喜峰关，关吏不时纳，他纵兵毁关；又传其私元主妃，妃惭自经，太祖切责。太祖初欲封梁国公，后因过改凉，并将过失镌于世券；蓝玉犹不悛，侍宴傲慢，擅黜陟将校，帝屡谯让。西征后命为太子太傅，他不乐居宋、颍两公下，称“我不堪太师耶！”，其后奏事多不被听，益怏怏。\n\n洪武二十六年二月，锦衣卫指挥蒋瓛告蓝玉谋反，下吏鞫讯。狱辞称玉同景川侯曹震、鹤庆侯张翼、舳舻侯朱寿、东莞伯何荣及吏部尚书詹徽、户部侍郎傅友文等谋为变，将伺帝出耤田举事。狱具，族诛，列侯以下坐党夷灭者不可胜数。太祖手诏布告天下，条列爰书为《逆臣录》，至九月下诏：“蓝贼为乱，谋泄，族诛者万五千人。自今胡党、蓝党概赦不问。”列名《逆臣录》者一公、十三侯、二伯；连坐都督多玉部下偏裨，勇力武健之士芟夷略尽。蓝玉以骁勇佐明开国，捕鱼儿海使元嗣主远遁；恃功骄纵，终以谋反案族灭。",
+        "tags": [
+          "明"
+        ],
+        "categories": [
+          "general"
+        ],
+        "primary": "general",
+        "polity": [
+          "ming"
+        ],
+        "gender": "male",
+        "lane": ""
+      },
+      "roles": [
+        "event",
+        "experience"
+      ],
+      "sampleNote": "蓝玉案",
+      "sampleYear": 1393
+    },
+    {
+      "person": {
+        "id": "zhu-di",
+        "name": "朱棣",
+        "display": "明成祖朱棣",
+        "birth": 1360,
+        "birthAccuracy": "approx",
+        "death": 1424,
+        "deathAccuracy": "exact",
+        "birthNote": "《明史·成祖本纪》不载生年，惟永乐二十二年秋七月辛卯「崩，年六十有五」，以虚岁逆推当生于1360年，故 birth 作 approx。",
+        "deathNote": "《明史·成祖本纪》：永乐二十二年七月己丑「次苍崖戍，不豫」，庚寅「至榆木川，大渐」，辛卯「崩，年六十有五」。",
+        "title": "永乐大帝，迁都北京",
+        "bio": "明成祖朱棣是太祖第四子，母孝慈高皇后，洪武三年封燕王，十三年之藩北平。《明史》称他「貌奇伟，美髭髯。智勇有大略，能推诚任人」。洪武二十三年，他与晋王同讨乃儿不花，晋王怯不敢进，他倍道趋迤都山，获其全部而还，太祖大喜；此后屡帅诸将出征，并令节制沿边士马，威名大振。太祖崩，皇太孙朱允炆即位，纳齐泰、黄子澄之谋，欲因事以次削除诸王；惮燕王强未发，先废周王橚以牵引燕邸，湘、代、齐、岷皆以罪废，燕王内自危，佯狂称疾。\n\n建文元年，燕山百户倪谅告变，谢贵、张昺以兵守王宫，朱棣密与僧道衍谋，令张玉、朱能潜纳勇士八百人入府。秋七月癸酉，他杀贵、昺，遂夺九门，上书指泰、子澄为奸臣，并援祖训「朝无正臣，内有奸恶，则亲王训兵待命，天子密诏诸王统领镇兵讨平之」，举兵称其师曰「靖难」。真定夹击耿炳文军大破之，郑村坝以精骑先破其七营，白沟河乘风纵火，斩首数万、溺死十余万人；然东昌大败，亡数万人，张玉战死，此后屡濒于危，所克城邑「兵去旋复为朝廷守，仅据有北平、保定、永平三府而已」。三年冬，他慨然曰「频年用兵，何时已乎？要当临江一决，不复返顾矣」；四年六月乙丑，谷王橞、李景隆等开金川门纳王，都城遂陷，他升辇诣奉天殿即皇帝位。\n\n永乐元年，以北平为北京；四年诏建北京宫殿，分遣大臣采木于四川、湖广、江西、浙江、山西；十八年诏自明年改京师为南京、北京为京师，十九年正月奉安五庙神主、御奉天殿受朝贺，迁都告成。文治上，以解缙等所编未备，复敕姚广孝等重修，四历寒暑而成，更定名《永乐大典》，凡二万二千九百卷，帝亲制序，又编《圣学心法》四卷。武功上，永乐三年遣中官郑和帅舟师使西洋诸国；五年安南平，置交阯布政司；北边则永乐八年渡饮马河，及于斡难河大败本雅失里，又败阿鲁台，十二年次忽兰忽失温大败马哈木，二十年后三出漠北，六师屡出，漠北尘清。十八年始设东厂，命中官刺事。\n\n其治亦有酷烈处：即位之始，杀齐泰、黄子澄、方孝孺，并夷其族，坐奸党死者甚众；永乐十二年以太子迎驾缓，黄淮、杨士奇、杨溥下狱，十九年议北征军饷，又下夏原吉于狱。十三年法司奏侵冒官粮者，帝怒命戮之，及覆奏，帝曰「朕过矣，仍论如律，自今死罪者皆五覆奏，著为令」；十九年四月奉天、华盖、谨身三殿灾，诏群臣直陈阙失。二十二年复北征，宴群臣于应昌，闻中官歌太祖御制词，曰「此先帝所以戒后嗣也，虽在军旅何敢忘」；七月己丑不豫，至榆木川大渐，辛卯崩，年六十有五，遗诏传位皇太子。九月上尊谥，庙号太宗，葬长陵；嘉靖十七年改上尊谥，庙号成祖。《明史》赞曰：「文皇少长习兵，据幽燕形胜之地」，「六师屡出，漠北尘清」，「幅陨之广，远迈汉、唐」，而「革除之际，倒行逆施，惭德亦曷可掩哉」。",
+        "tags": [
+          "明"
+        ],
+        "categories": [
+          "monarch"
+        ],
+        "primary": "monarch",
+        "polity": [
+          "ming"
+        ],
+        "gender": "male",
+        "lane": ""
+      },
+      "roles": [
+        "event",
+        "experience"
+      ],
+      "sampleNote": "靖难夺位",
+      "sampleYear": 1399
+    },
+    {
+      "person": {
+        "id": "zhu-yunwen",
+        "name": "朱允炆",
+        "display": "明建文帝朱允炆",
+        "birth": 1377,
+        "birthAccuracy": "approx",
+        "death": 1402,
+        "deathAccuracy": "disputed",
+        "birthNote": "《明史·恭闵帝本纪》未载生年，仅记“年十四，侍懿文太子疾……更二年，太子薨”；懿文太子薨于洪武二十五年（1392，据《明史·兴宗传》），逆推约生于洪武十年（1377），故作 approx。",
+        "deathNote": "建文四年六月，谷王橞与李景隆纳燕兵，都城陷，宫中火起，帝不知所终；《明史》又载“或云帝由地道出亡”，正统五年复有冒称建文帝者。1402 为建文纪年终点，非确凿卒年。",
+        "title": "削藩引发靖难",
+        "bio": "朱允炆是明太祖朱元璋之孙，懿文太子朱标的第二子，生母吕氏。《明史》称他“颖慧好学，性至孝”。十四岁时，他侍奉患病的朱标，昼夜不离；两年后朱标去世，他居丧毁瘠，朱元璋抚慰他说：“而诚纯孝，顾不念我乎。”洪武二十五年九月，他被立为皇太孙。此前太祖命太子省决章奏，太子性仁厚，于刑狱多所减省；至此改命太孙，太孙亦复佐以宽大。他曾请于太祖，遍考礼经、参之历朝刑法，改定洪武律畸重者七十三条，天下莫不颂德。\n\n洪武三十一年闰五月太祖崩，朱允炆即皇帝位，以明年为建文元年，葬太祖于孝陵，诏行三年丧。群臣请以日易月，他说：“朕非效古人亮阴不言也。朝则麻冕裳，退则齐衰杖绖，食则饘粥，郊社宗庙如常礼。”他任齐泰为兵部尚书、黄子澄为太常卿，二人同参军国事，又召汉中府教授方孝孺为翰林院侍讲；诏文臣五品以上及州县官各举所知，省并州县、革冗员，行宽政、蠲逋赋。建文元年，追尊朱标为孝康皇帝；重农桑、兴学校、考察官吏，更定内外大小官制；又均江浙田赋，苏松官田悉与减免，“亩毋逾一斗”。史称他践阼之初亲贤好学，典章制度锐意复古；曾因病晏朝，尹昌隆进谏，他即深自引咎，宣其疏于中外。\n\n这位年轻的君主随即着手削藩。即位当年八月，周王橚废为庶人，徙云南；建文元年四月，湘王柏自焚死，齐王榑、代王桂废为庶人；六月，岷王楩废为庶人，徙漳州。朝廷又诏诸王毋得节制文武吏士。建文元年七月癸酉，燕王棣举兵反，杀布政使张昺、都司谢贵。朝廷先后命耿炳文、李景隆为大将军讨燕，滹沱河、郑村坝、白沟河接连败绩；建文二年，铁铉、盛庸坚守济南，击退燕兵，围解复德州，十二月东昌之役大败燕军，斩其将张玉，庸军势大振；建文三年夹河之战先胜后败，藁城又败。为缓和战局，帝一度罢齐泰、黄子澄官以谢燕，寻复其官，旋又贬之，谕燕罢兵。建文四年，诸将大战于灵璧，败绩，燕兵渡淮趋扬州；六月乙丑，谷王橞与李景隆叛，纳燕兵，都城陷。\n\n城陷之日，宫中火起，帝不知所终；燕王遣中使出帝后尸于火中，越八日壬申葬之。《明史》又记“或云帝由地道出亡”。正统五年，有僧自云南至广西诡称建文皇帝，按问乃钧州人杨行祥，下狱而死；此后滇、黔、巴、蜀间相传有帝为僧时往来迹。正德、万历、崇祯间，诸臣请续封帝后、加庙谥，皆下部议，不果行。《明史》赞惠帝天资仁厚，除军卫单丁、减苏松重赋，皆惠民之大者；又叹“革命而后，纪年复称洪武”，子孙臣庶以纪载为嫌，草野传疑，不无讹谬。清乾隆元年廷臣集议，追谥恭闵惠皇帝，君德用彰；而其最终下落，史无定论。",
+        "tags": [
+          "明"
+        ],
+        "categories": [
+          "monarch"
+        ],
+        "primary": "monarch",
+        "polity": [
+          "ming"
+        ],
+        "gender": "male",
+        "lane": ""
+      },
+      "roles": [
+        "event",
+        "experience"
+      ],
+      "sampleNote": "靖难之役",
+      "sampleYear": 1399
     },
     {
       "person": {
@@ -3427,39 +6658,6 @@
         "experience"
       ],
       "sampleNote": "《永乐大典》纂修",
-      "sampleYear": 1403
-    },
-    {
-      "person": {
-        "id": "zhu-di",
-        "name": "朱棣",
-        "display": "明成祖朱棣",
-        "birth": 1360,
-        "birthAccuracy": "approx",
-        "death": 1424,
-        "deathAccuracy": "exact",
-        "birthNote": "《明史·成祖本纪》不载生年，惟永乐二十二年秋七月辛卯「崩，年六十有五」，以虚岁逆推当生于1360年，故 birth 作 approx。",
-        "deathNote": "《明史·成祖本纪》：永乐二十二年七月己丑「次苍崖戍，不豫」，庚寅「至榆木川，大渐」，辛卯「崩，年六十有五」。",
-        "title": "永乐大帝，迁都北京",
-        "bio": "明成祖朱棣是太祖第四子，母孝慈高皇后，洪武三年封燕王，十三年之藩北平。《明史》称他「貌奇伟，美髭髯。智勇有大略，能推诚任人」。洪武二十三年，他与晋王同讨乃儿不花，晋王怯不敢进，他倍道趋迤都山，获其全部而还，太祖大喜；此后屡帅诸将出征，并令节制沿边士马，威名大振。太祖崩，皇太孙朱允炆即位，纳齐泰、黄子澄之谋，欲因事以次削除诸王；惮燕王强未发，先废周王橚以牵引燕邸，湘、代、齐、岷皆以罪废，燕王内自危，佯狂称疾。\n\n建文元年，燕山百户倪谅告变，谢贵、张昺以兵守王宫，朱棣密与僧道衍谋，令张玉、朱能潜纳勇士八百人入府。秋七月癸酉，他杀贵、昺，遂夺九门，上书指泰、子澄为奸臣，并援祖训「朝无正臣，内有奸恶，则亲王训兵待命，天子密诏诸王统领镇兵讨平之」，举兵称其师曰「靖难」。真定夹击耿炳文军大破之，郑村坝以精骑先破其七营，白沟河乘风纵火，斩首数万、溺死十余万人；然东昌大败，亡数万人，张玉战死，此后屡濒于危，所克城邑「兵去旋复为朝廷守，仅据有北平、保定、永平三府而已」。三年冬，他慨然曰「频年用兵，何时已乎？要当临江一决，不复返顾矣」；四年六月乙丑，谷王橞、李景隆等开金川门纳王，都城遂陷，他升辇诣奉天殿即皇帝位。\n\n永乐元年，以北平为北京；四年诏建北京宫殿，分遣大臣采木于四川、湖广、江西、浙江、山西；十八年诏自明年改京师为南京、北京为京师，十九年正月奉安五庙神主、御奉天殿受朝贺，迁都告成。文治上，以解缙等所编未备，复敕姚广孝等重修，四历寒暑而成，更定名《永乐大典》，凡二万二千九百卷，帝亲制序，又编《圣学心法》四卷。武功上，永乐三年遣中官郑和帅舟师使西洋诸国；五年安南平，置交阯布政司；北边则永乐八年渡饮马河，及于斡难河大败本雅失里，又败阿鲁台，十二年次忽兰忽失温大败马哈木，二十年后三出漠北，六师屡出，漠北尘清。十八年始设东厂，命中官刺事。\n\n其治亦有酷烈处：即位之始，杀齐泰、黄子澄、方孝孺，并夷其族，坐奸党死者甚众；永乐十二年以太子迎驾缓，黄淮、杨士奇、杨溥下狱，十九年议北征军饷，又下夏原吉于狱。十三年法司奏侵冒官粮者，帝怒命戮之，及覆奏，帝曰「朕过矣，仍论如律，自今死罪者皆五覆奏，著为令」；十九年四月奉天、华盖、谨身三殿灾，诏群臣直陈阙失。二十二年复北征，宴群臣于应昌，闻中官歌太祖御制词，曰「此先帝所以戒后嗣也，虽在军旅何敢忘」；七月己丑不豫，至榆木川大渐，辛卯崩，年六十有五，遗诏传位皇太子。九月上尊谥，庙号太宗，葬长陵；嘉靖十七年改上尊谥，庙号成祖。《明史》赞曰：「文皇少长习兵，据幽燕形胜之地」，「六师屡出，漠北尘清」，「幅陨之广，远迈汉、唐」，而「革除之际，倒行逆施，惭德亦曷可掩哉」。",
-        "tags": [
-          "明"
-        ],
-        "categories": [
-          "monarch"
-        ],
-        "primary": "monarch",
-        "polity": [
-          "ming"
-        ],
-        "gender": "male",
-        "lane": ""
-      },
-      "roles": [
-        "event",
-        "experience"
-      ],
-      "sampleNote": "敕修《永乐大典》",
       "sampleYear": 1403
     },
     {
@@ -3659,6 +6857,109 @@
     },
     {
       "person": {
+        "id": "li-madou",
+        "name": "利玛窦",
+        "display": "利玛窦",
+        "birth": 1552,
+        "birthAccuracy": "approx",
+        "death": 1610,
+        "deathAccuracy": "exact",
+        "birthNote": "《明史》不载其生年；1552 沿用原稿通行展示年（今人研究通说），非原典所系。",
+        "deathNote": "《意大里亚传》明文「以三十八年四月卒於京。賜葬西郭外」，万历三十八年即 1610 年。",
+        "title": "西学东渐之始",
+        "bio": "利玛窦，意大里亚人，其国居大西洋中，自古不通中国，欧罗巴诸国悉奉天主耶稣教。玛窦以耶稣会士东来，精于天文、历算之学。万历九年始泛海九万里，抵广州之香山澳，其教遂沾染中土。\n\n其后寄居内地二十年，尝居南京，士大夫多宗之。万历二十九年入京师，中官马堂以其方物进献，自称大西洋人。礼部两疏议令还国，乞给赐冠带还国，勿令潜居两京，与中人交往，皆不报。已而帝嘉其远来，假馆授粲，给赐优厚，公卿以下重其人，咸与晋接，玛窦安之，遂留居不去。\n\n在京为《万国全图》，言天下有五大洲：曰亚细亚、欧罗巴、利未亚、亚墨利加，最后得墨瓦腊泥加洲，亚细亚洲中凡百余国，而中国居其一。万历中制浑仪、天球、地球等器，发微阐奥，运算制器，前此未尝有也。徐光启从之学天文、历算、火器，尽其术，与之合译《几何原本》；徐光启、李之藻辈首好其说，且为润色其文词，故其教骤兴。所著书多华人所未道，一时好异者咸尚之。\n\n万历三十八年四月卒于京，赐葬西郭外。其年十一月朔日食，历官推算多谬，朝议将修改；庞迪我、熊三拔等深明历法，所携历书有中国载籍所未及者，崇祯间徐光启请令罗雅谷、汤若望以新法相参较，开局纂修，遂成《崇祯历》，书虽未颁行，其法视《大统历》为密。其国人东来者，大都聪明特达之士，意专行教，不求禄利。西学东渐，玛窦实为之始。",
+        "tags": [
+          "明",
+          "西洋"
+        ],
+        "categories": [
+          "outsider",
+          "science",
+          "astronomy"
+        ],
+        "primary": "outsider",
+        "polity": [
+          "ming"
+        ],
+        "gender": "male",
+        "lane": ""
+      },
+      "roles": [
+        "event",
+        "experience"
+      ],
+      "sampleNote": "利玛窦来华",
+      "sampleYear": 1583
+    },
+    {
+      "person": {
+        "id": "xu-guangqi",
+        "name": "徐光启",
+        "display": "徐光启",
+        "birth": 1562,
+        "birthAccuracy": "approx",
+        "death": 1633,
+        "deathAccuracy": "exact",
+        "birthNote": "明史本传不载生年；1562（嘉靖四十一年）为现代考证通行值，非原典明文，承原稿年份保留，accuracy 由 exact 降为 approx。",
+        "deathNote": "本传系于崇祯五年五月入阁之后的「明年十月卒」，即崇祯六年（1633）；《庄烈帝本纪》六年「冬十月戊辰，徐光啟卒」直证互证；赠少保，谥文定。",
+        "title": "农政与西学先驱",
+        "bio": "徐光启，字子先，上海人。万历二十五年（1597）举乡试第一，又七年成进士，由庶吉士历赞善。从西洋人利玛窦学天文、历算、火器，尽其术，遂遍习兵机、屯田、盐策、水利诸书，倡务实用，尤重水利荒政；所译《几何原本》，开中西会通之风。\n\n万历四十七年（1619）杨镐四路丧师，京师大震。光启累疏请练兵自效，神宗壮之，超擢少詹事兼河南道御史，练兵通州，列上十议；时辽事方急，不能如所请，光启疏争，乃稍给以民兵戎械。未几熹宗即位，志不得展，请裁去不听，既而以疾归。辽阳破，召起之；还朝，力请多铸西洋大炮以资城守，帝善其言。方议用，而与兵部尚书崔景荣议不合，御史邱兆麟劾之，复移疾归。天启三年（1623）起故官，旋擢礼部右侍郎；五年（1625），魏忠贤党智铤劾之，落职闲住。\n\n崇祯元年（1628）召还，复申练兵之说，未几以左侍郎理部事。帝忧国用不足，敕廷臣献屯盐善策，光启言屯政在乎垦荒，盐政在严禁私贩，帝褒纳之，擢本部尚书。会帝以日食失验，欲罪台官，光启言：「台官测候本郭守敬法。元时尝当食不食，守敬且尔，无怪台官之失占。臣闻历久必差，宜及时修正。」帝从其言，诏西洋人龙华民、邓玉函、罗雅谷等推算历法，光启为监督。四年（1631）春正月进《日躔历指》《测天约说》《大测》诸书；是冬十月辛丑朔日食，复上测候四说，其辩时差里差之法最为详密。《艺文志》题其督修之书为《崇祯历书》一百二十六卷，注崇祯二年敕与李之藻、西洋人罗雅谷等陆续成书。\n\n五年（1632）五月，以本官兼东阁大学士，入参机务，寻加太子太保，进文渊阁。光启雅负经济才，有志用世；及柄用，年已老，值周延儒、温体仁专政，不能有所建白。六年（1633）十月卒，赠少保。御史言光启与郑以伟相继没，「盖棺之日，囊无余赀」，请优恤以愧贪墨者，帝纳之，乃谥文定。久之，帝念光启博学强识，索其家遣书，子骥进《农政全书》六十卷，诏令有司刊布，加赠太保，其孙为中书舍人。",
+        "tags": [
+          "明"
+        ],
+        "categories": [
+          "official",
+          "science",
+          "astronomy",
+          "agronomy"
+        ],
+        "primary": "science",
+        "polity": [
+          "ming"
+        ],
+        "gender": "male",
+        "lane": ""
+      },
+      "roles": [
+        "event",
+        "experience"
+      ],
+      "sampleNote": "利玛窦来华，从利玛窦学天文历算火器",
+      "sampleYear": 1583
+    },
+    {
+      "person": {
+        "id": "nu-er-ha-chi",
+        "name": "努尔哈赤",
+        "display": "努尔哈赤",
+        "birth": 1559,
+        "birthAccuracy": "exact",
+        "death": 1626,
+        "deathAccuracy": "exact",
+        "title": "后金大汗",
+        "bio": "《清史稿》记努尔哈赤为显祖塔克世长子，母喜塔喇氏，己未年（1559）生。显祖之父为景祖觉昌安。邻部古勒城主阿太受明总兵李成梁攻打时，景祖携子孙前往，阿太开城后，景祖觉昌安和显祖塔克世都死于乱兵。努尔哈赤与弟弟舒尔哈齐陷于兵间，李成梁之妻因其相貌出众，暗中放他归来；途中遇见额亦都，额亦都率九名随从来从。归后他只有十三副甲胄。\n\n癸未夏五月（明万历十一年），努尔哈赤起兵讨尼堪外兰，先后追击至明边，因诺米纳失约、泄露出兵日期而未竟其功，遂杀诺米纳及其弟奈喀达。甲申年九月，王甲部请求助攻翁克洛城，努尔哈赤应请出兵；鄂尔果尼射中其盔，罗科又穿甲伤颈，努尔哈赤伤愈后复往攻克，仍称二人为壮士，授佐领、户三百。\n\n癸巳秋九月，叶赫集结扈伦三部、蒙古三部、长白二部共九部三万兵来犯。努尔哈赤先击其前军，再乘势追击，俘获甚多，并擒乌拉贝勒之弟布占泰。此后他征讨朱舍里、讷殷两路，次年科尔沁明安、喀尔喀老萨遣使通好，蒙古使节往来不绝。己亥二月，《清史稿》记他“始制国书”。天命元年丙辰春正月，他即位、建元天命、定国号金。\n\n其后他征讨、招徕邻部，逐步推进建州诸部的统一，本纪概括为“归徕日众，疆域益广”。乙卯年改定兵制，本纪记原以黄、红、白、黑四旗统兵，至此增四镶旗、易黑旗为蓝。萨尔浒之战，本纪记四日内破明军三路。天命六年三月，努尔哈赤入沈阳，败陈策等援军，继而入辽阳；袁应泰引水注濠、环城列炮，率军出战不支，退守城楼，城破后自焚。他命德格类率兵经略辽南，所到多迎降，军队驻城而不入民舍。天命十年乙丑三月，他迁都沈阳，定名盛京。天命十一年丙寅正月，他亲率兵攻宁远，袁崇焕、满桂与祖大寿坚守；严寒冻土使挖掘城墙无功，城上西洋炮造成伤亡，他于是停止攻城。八月他病重乘舟回师，至爱鸡堡去世。本纪记其在位十一年、年六十八。",
+        "tags": [
+          "清"
+        ],
+        "categories": [
+          "monarch",
+          "founding"
+        ],
+        "primary": "monarch",
+        "polity": [
+          "qing"
+        ],
+        "gender": "male",
+        "lane": ""
+      },
+      "roles": [
+        "event"
+      ],
+      "sampleNote": "明清战争",
+      "sampleYear": 1618
+    },
+    {
+      "person": {
         "id": "ma-shiying",
         "name": "马士英",
         "display": "马士英",
@@ -3725,6 +7026,223 @@
     },
     {
       "person": {
+        "id": "dao-guang",
+        "name": "旻宁",
+        "display": "道光",
+        "birth": 1782,
+        "birthAccuracy": "exact",
+        "death": 1850,
+        "deathAccuracy": "exact",
+        "title": "鸦片战火开国门",
+        "bio": "旻宁为仁宗次子，母孝淑睿皇后，生于乾隆四十七年八月初十。清史稿本纪记他幼年好学，先后从秦承业、万承风受读，又与汪廷珍、徐頲朝夕讲论；秦承业为编修、万承风为检讨，汪廷珍时任礼部右侍郎，徐頲为翰林侍读学士。高宗行围时，旻宁曾引弓获鹿，获赐黄马褂、花翎。嘉庆四年，仁宗亲书其名藏于鐍匣，预立为皇太子。嘉庆十八年林清党突入宫禁时，旻宁持枪击退闯入者，事平后封智亲王。\n\n嘉庆二十五年七月，仁宗巡幸木兰，在避暑山庄病笃，宣诏立旻宁为皇太子；仁宗崩后，旻宁奉懿旨即位，告祭天地、太庙与社稷，以次年为道光元年。继位既有仁宗旧诏，也有皇太后懿旨。旻宁在位时以节俭自持，鸦片贸易与沿海交涉逐渐成为朝廷面对的外部危局。\n\n道光十八年，许乃济请弛鸦片禁，朝廷命其休致，并召林则徐来京；同年十一月，林则徐受命为钦差大臣，查办广东海口事件、节制水师。十九年三月，林则徐等奏报躉船呈缴烟土；七月，朝廷命他以禁贩鸦片檄谕在粤洋商。二十年六月，英船入浙围攻定海，清廷命余步云等援防，定海失陷后知县姚怀祥等死难。二十一年正月，英军犯虎门，虎门陷后朝廷命奕山为靖逆将军、隆文与杨芳为参赞督办广东海防；九月镇海陷落，钦差裕谦死难，提督余步云逃遁，宁波亦陷，清廷再命奕经等督办浙江海防。二十二年六月，英船进犯京口、镇江，副都统海龄死守，镇江终陷。七月英军寇江宁，朝廷命伊里布等议款、奕经驻常州，准耆英等定约；八月议定广州、福州、厦门、宁波、上海五口通商。《清史稿》地理志另记广州商埠为道光二十二年英国《南京条约》订开。\n\n旻宁于道光三十年正月在圆明园慎德堂崩，宣宗本纪记载他临终御书立皇四子为皇太子；四月上尊谥、庙号宣宗，咸丰二年二月葬慕陵。其在位期间，沿海战事与通商条约接连改变朝局。",
+        "tags": [
+          "清"
+        ],
+        "categories": [
+          "monarch"
+        ],
+        "primary": "monarch",
+        "polity": [
+          "qing"
+        ],
+        "gender": "male",
+        "lane": ""
+      },
+      "roles": [
+        "event"
+      ],
+      "sampleNote": "鸦片战争",
+      "sampleYear": 1840
+    },
+    {
+      "person": {
+        "id": "guan-tianpei",
+        "name": "关天培",
+        "display": "关天培",
+        "birth": 1781,
+        "birthAccuracy": "exact",
+        "death": 1841,
+        "deathAccuracy": "exact",
+        "title": "虎门殉国",
+        "bio": "关天培，字滋圃，江苏山阳人，由行伍历升水师副将、苏松镇总兵。道光六年，他督护一百四十余艘海运船抵天津，获优叙；七年擢苏松镇总兵，十三年署江南提督，十四年调任广东水师提督。英船屡入内河，前任提督李增阶因疏防被黜，关天培到任后亲自巡察海口险要，修整虎门、南山、横档炮台，铸造六千斤重炮四十座，并请拨操练、犒赏经费。十八年英人马他伦借查商务来澳，递交文书不合制度，关天培拒绝受理；禁烟后，他与邓廷桢一起缉查烟贩。\n\n道光十九年林则徐到粤，命关天培督催躉船缴烟。虎门横档山海面较狭，关天培在水面架设两重铁链，以阻敌船，常驻沙角，督本标及阳江、碣石两镇师船排日操练。七月英舰突犯九龙山口，赖恩爵将其击退；九月英舰在穿鼻洋阻止商船进港、挑起战端，关天培亲立桅前拔刀督阵，以奖赏鼓励炮手，炮击敌舰后迫使其退走。其后英军又争夺官涌、胡椒角等处，关天培增设炮位、调水陆兵分路进攻，击退夜袭，烧毁敌舰，并受朝廷嘉奖，赐号法福灵阿巴图鲁。\n\n道光二十年春，英船仍在海上招引奸民运输鸦片，关天培沿海搜捕，又派渔船、蟹艇乘隙焚毁敌船。琦善接替林则徐后主张议抚，先撤沿海防务、裁散团练；十二月英军攻陷沙角、大角炮台，陈连升战死，虎门形势危急。关天培与李廷钰分别守靖远、威远炮台，屡次请求增援，琦善仅派二百人夜赴。\n\n道光二十一年正月英军进攻虎门，守台兵仅数百，关天培自出私财犒军，率游击麦廷章昼夜督战。敌舰冲断铁链，又围攻横档、永安炮台并转攻虎门；炮门进水不能发射，英军从台后夹击。关天培身受数十创伤，仍坚持守御，随后将印交给仆人孙长庆令其突围，自己殉于阵地，麦廷章也战死。遗体被寻回后，朝廷予骑都尉世职、谥忠节，入昭忠祠并建专祠，另命地方官照看其年逾八十的母亲。",
+        "tags": [
+          "清"
+        ],
+        "categories": [
+          "general"
+        ],
+        "primary": "general",
+        "polity": [
+          "qing"
+        ],
+        "gender": "male",
+        "lane": ""
+      },
+      "roles": [
+        "event"
+      ],
+      "sampleNote": "鸦片战争",
+      "sampleYear": 1840
+    },
+    {
+      "person": {
+        "id": "lin-zexu",
+        "name": "林则徐",
+        "display": "林则徐",
+        "birth": 1785,
+        "birthAccuracy": "exact",
+        "death": 1850,
+        "deathAccuracy": "exact",
+        "title": "禁烟大臣",
+        "bio": "林则徐，字少穆，福建侯官人，嘉庆十六年中进士，选庶吉士、授编修，历典江西、云南乡试并任御史。外任杭嘉湖道时修海塘、兴水利；道光二年起授淮海道，后来历江苏按察使、布政使。道光十一年任河东河道总督，亲赴各厅勘验河工，指出秸料是河工大弊，并建议按地制宜使用碎石辅埽。十二年调江苏巡抚，江南连年饥荒，他奏免拖欠赋税、筹办抚恤与积谷，又清理官员交代、审结京控积案。\n\n道光十七年擢湖广总督，修治荆襄堤工、整顿盐课。十八年，黄爵滋奏请禁烟，林则徐主张用重典，称鸦片之害若不除，将无饷可筹、无兵可用。宣宗召见十九次，授钦差大臣赴广东查办。抵粤后，他檄英国领事义律缴烟、撤躉船，令水师提督关天培整兵严备；英商交出鸦片二万余箱，林亲到虎门验收焚毁，四十余日方尽，并请定夹带鸦片的罪名。\n\n其后英方多次抗命并以兵船挑衅。道光十九年七月，义律以货船载兵攻九龙山炮台，赖恩爵击退；九月，英船阻拦商船、开炮来攻，关天培率军击败；十月，英舰再犯虎门官涌，官军分路进击，连战皆捷。林则徐同时察看沿海炮台，反对一概断绝他国贸易，认为可借各国之间的牵制防英。道光二十年，他令关天培密装炮械、借渔船出海设伏纵火，焚毁接济销烟的附夷匪船；五月又在磨刀洋焚毁英船，得知敌船北上后再奏请沿海戒严。\n\n英船转犯浙江并陷定海、掠宁波，林则徐自请治罪，同时密陈不可因兵事而中止防务，愿戴罪赴浙。道光二十一年，他先获四品卿衔赴镇海协防，后被褫职遣戍伊犁；途中开封河决，他奉命襄办堵口，工竣后仍赴戍。宗室奕山传记载，奕山抵广州时曾向林问策，林提出先暂缓英舰、堵河道并积沙囊御炮，再以守为攻，奕山未能采用。\n\n道光二十四年，林则徐受命总理新疆屯田，巡视南疆、疏浚水源沟渠、开垦田亩，并安排回民耕种。此后历任陕甘总督、陕西巡抚、云贵总督；处理保山汉回争端时，他主张分辨良莠、不按族属一概处置，并亲自督师平乱。道光二十九年，腾越边外野夷滋扰，他遣兵平定，因病乞归。次年（道光三十年）文宗即位，朝廷授林则徐钦差大臣督师广西，并署广西巡抚；他行至潮州时病卒。朝廷赠太子太傅，谥文忠。",
+        "tags": [
+          "清"
+        ],
+        "categories": [
+          "minister",
+          "official"
+        ],
+        "primary": "official",
+        "polity": [
+          "qing"
+        ],
+        "gender": "male",
+        "lane": ""
+      },
+      "roles": [
+        "event"
+      ],
+      "sampleNote": "鸦片战争",
+      "sampleYear": 1840
+    },
+    {
+      "person": {
+        "id": "hong-xiuquan",
+        "name": "洪秀全",
+        "display": "洪秀全",
+        "birth": 1814,
+        "birthAccuracy": "exact",
+        "death": 1864,
+        "deathAccuracy": "exact",
+        "title": "太平天国",
+        "bio": "洪秀全，广东花县人。科举失意后，他以演卜往来粤、湘，师事朱九畴所倡的上帝会；朱九畴死后，会众推他为教主。官府搜捕时，他赴香港入耶稣教，旋与冯云山前往广西桂平传教。\n\n洪秀全自称能通天语，称耶和华为天父、耶稣为长子、自居次子，以“上帝召我，有大劫，惟拜上帝可免”劝人入会；他制作宝诰、真言秘密传播，并派人到武宣、象州、藤县、陆川、博白等地招众。他时常独卧一室，数日不进饮食，出后称与上帝议事，会众因而信服。\n\n粤西饥荒、多盗之际，洪与杨秀清创立保良攻匪会，练兵筹饷。桂平知县诱捕洪，搜出入教名册十七本；巡抚郑祖琛未能决断，洪因而获释。杨秀清率众迎回并招集亡命，秦日纲、林凤祥、罗大纲等来附，队伍增至万人；冯云山部署队伍、筹划攻守，众人在金田起事。\n\n咸丰元年（1851），洪自称天王，焚毁故墟，分扰桂平、贵县、武宣、平南等地。闰八月，太平军北犯永安并攻下，遂建号太平天国、建元天德；洪自为天王，杨秀清等五人受封。杨建议封王以羁縻人心。九月清军移军会攻永安，次年正月再围城。此后太平军转战湖南、湖北而入长江；洪在长沙南门外得玉玺、自称天赐，夜渡湘水、经宁乡、益阳，夺民船过洞庭取岳州，旬日间夺五千余艘，再进汉阳、武昌；咸丰三年攻入金陵，势力扩展席卷半壁。\n\n定都金陵后，洪扩建宫室，设朝内、军中、守土等官制，并颁登极制诰、谒明太祖陵。军中以军帅统军、监军和总制监督，师帅、旅帅、卒长、两司马逐级分领；守土乡官兼理军民事务，狱讼钱粮由军帅、监军区画。朝堂议政议战，说教台每日集官民听讲，制度与仪式同时扩展。1856年江南大营溃败后，杨秀清权势更盛，本传称洪遂密召韦昌辉图之。同治三年（1864）金陵危急，洪服毒身死；城破后其尸在伪宫中被搜掘焚毁，幼主由李秀成带出逃亡。",
+        "tags": [
+          "清"
+        ],
+        "categories": [
+          "warlord",
+          "rebel",
+          "falling"
+        ],
+        "primary": "rebel",
+        "polity": [
+          "qing",
+          "minbian"
+        ],
+        "gender": "male",
+        "lane": ""
+      },
+      "roles": [
+        "event"
+      ],
+      "sampleNote": "金田起事",
+      "sampleYear": 1850
+    },
+    {
+      "person": {
+        "id": "li-xiu-cheng",
+        "name": "李秀成",
+        "display": "李秀成",
+        "birth": 1823,
+        "birthAccuracy": "exact",
+        "death": 1864,
+        "deathAccuracy": "exact",
+        "deathNote": "天京陷后护幼主出城，被执，作供词数万言而就义。",
+        "title": "忠王，后期之支柱",
+        "bio": "广西藤县人，太平军后期支柱，封忠王，曾两破江北大营并经营苏福省。洪秀全曾召他入内慰勉，称其“忠义”而进封忠王。洪秀全一度命他率所部限一月攻取苏州、常州；此后他率所部精卒潜出九龙山，从高桥背后进击。玉良军大败、无锡陷落，玉良退走杭州后，长洲、元和两县广勇开门迎他入踞苏州；他随后据苏州十一日，改北街吴氏复园为伪府，并出示安民。\n\n在伪京与诸党会议时，李秀成指出曾国藩善于用兵、将士听命，认为若皖省有变，便要固守京城、广积粮食作持久之计。洪秀全责他畏怯，秀成叹息而出；其后与蒙得恩、林绍璋等再三商议，众人同意他的建议，商定王侯出资购米入公仓、平价出粜。洪仁发等却改议售盐引、牙帖，商贩受阻后粮食反而断绝；秀成再请废帖，洪秀全未准。太平天国分军部署时，他列为五军主将。\n\n秀成曾率精卒从句容攻丹阳，入城后命人收敛张国梁尸体，称“两国交兵，各忠其事”，并以礼安葬。后来他先赴青浦救援、击退洋军，直攻上海不克；遂由松江、浦邑回师援嘉兴，攻取嘉兴、平湖，连战五日。江宁危急时，他带兵回援，并向洪秀全主张谋求解围，不应让部众都困死城中。\n\n同治三年六月十六日，江宁城破，伪天王府当夜被焚；李秀成带着洪秀全幼子从城垣缺口逃出，并让幼主乘自己的马。官军后来在江宁天印山搜获李秀成，曾国藩亲自讯问；本传记供词成案后，他与同被讯者一并被处决于市，另记其供词数万言。",
+        "tags": [
+          "清"
+        ],
+        "categories": [
+          "warlord",
+          "rebel"
+        ],
+        "primary": "rebel",
+        "polity": [
+          "qing",
+          "minbian"
+        ],
+        "gender": "male",
+        "lane": ""
+      },
+      "roles": [
+        "event"
+      ],
+      "sampleNote": "金田起事",
+      "sampleYear": 1850
+    },
+    {
+      "person": {
+        "id": "tong-zhi",
+        "name": "载淳",
+        "display": "同治",
+        "birth": 1856,
+        "birthAccuracy": "exact",
+        "death": 1875,
+        "deathAccuracy": "exact",
+        "title": "两宫垂帘，同治中兴",
+        "bio": "载淳为文宗长子，生母孝钦显皇后那拉氏，咸丰六年（1856）生于储秀宫。咸丰十一年文宗崩于行宫，载淳继位；其后朝廷诏改祺祥为同治，并以明年为同治元年。皇帝年幼，朝廷一度依遗命以赞襄政务王大臣共理军国，而两宫皇太后也参与中枢决策；清廷从咸丰末年的行在转入幼主继承，权力安排随即成为首要问题。同年回京后的礼仪、用人和军务，也由两宫、议政王及军机大臣共同处置。\n\n两宫奉穆宗回京后垂帘，恭亲王奕訢被授议政王并入军机处。载垣、端华、肃顺等赞襄大臣与两宫发生冲突，帝位年幼使朝廷决策落在太后、议政王和军机重臣之间；肃顺等被治罪后，两宫仍于养心殿垂帘，奕訢在军机处行走。慈禧传称，太后每日召议政王、军机大臣同入对，章奏阅后由王大臣拟旨，再用文宗所赐同道堂小玺钤识；又命翰林编录前代帝王政治及母后垂帘事迹，作为法戒。载淳曾在弘德殿入学读书，由祁俊藻、翁心存授读。\n\n同治元年初，朝廷命曾国藩选将保上海。同治三年六月，官军克复江宁，洪秀全已死，清廷记江南平，上奉两宫贺捷并论功晋封曾国藩、曾国荃、李鸿章等；七月诏称江南新复、民生凋敝，命有司招徕抚恤。同治五年十一月，朝廷授李鸿章钦差大臣、节制湘淮各军，专任剿匪。其后捻军仍扰北方，至同治七年戊辰，张总愚赴水死、捻匪平。史稿《穆宗本纪》论赞以“国运中兴”概括政局，属于编者评价；本纪所记平乱行动见于各路将帅与官军。\n\n同治十一年壬申，阿鲁特氏册立为皇后。同治十二年癸酉（1873），两宫谕勉讲求用人行政，载淳亲政，诏言恪遵慈训、敬天法祖、勤政爱民；内务府奉旨核实撙节，岁费六十万两外不得借支。亲政后，他奉两宫谒东陵，并在瀛台接见各国公使、接受国书。同治十三年甲戌十二月，他病重，崩于养心殿，年十九。穆宗无嗣，两宫召诸王大臣入奉懿旨，命醇亲王之子载湉承继文宗为嗣皇帝。",
+        "tags": [
+          "清"
+        ],
+        "categories": [
+          "monarch"
+        ],
+        "primary": "monarch",
+        "polity": [
+          "qing"
+        ],
+        "gender": "male",
+        "lane": ""
+      },
+      "roles": [
+        "event"
+      ],
+      "sampleNote": "金田起事",
+      "sampleYear": 1850
+    },
+    {
+      "person": {
+        "id": "xian-feng",
+        "name": "奕詝",
+        "display": "咸丰",
+        "birth": 1831,
+        "birthAccuracy": "exact",
+        "death": 1861,
+        "deathAccuracy": "exact",
+        "title": "内忧外患",
+        "bio": "奕詝为道光帝第四子，母孝全成皇后钮祜禄氏，道光十一年（1831）生。道光二十六年，他的名字依立储家法密藏；道光三十年正月，宣宗病重，召大臣以朱笔立他为皇太子，宣宗崩后即位，并定次年为咸丰元年。他即位后尊封兄弟，封奕訢为恭亲王、奕枻为醇郡王等，安排新朝宗室秩序。登基之初，他即诏斥各省纠众滋事、河南捻匪结党，责问地方官所司何事。\n\n道光三十年六月，《清史稿》卷20《文宗本纪》记广东花县人洪秀全在广西桂平金田起事；卷475《洪秀全传》则在咸丰元年记“秀全僭号伪天王”，两篇纪年口径不一，本文并列原载。咸丰元年四月，《文宗本纪》记朝廷命赛尚阿驰赴广西接办军务；闰八月，洪秀全陷永安州，踞之并僭号太平天国。其后，赛尚阿奏新墟贼匪翻山窜出、陷永安州，文宗切责并交部议处；九月赛尚阿又奏巴清德、向荣托病推卸、进兵迟延，文宗命二人夺职自效。《文宗本纪》记杜受田疏陈整军威、募精勇、劝乡团、察地形四事，发军前大臣。战乱初起时，文宗诏免直省已奏销民欠钱粮及江苏民欠漕粮；咸丰二年，罗绕典、骆秉章奏贼陷安仁、攸县并图省城；朝廷命赛尚阿急解省围，命廷臣会筹军储，又调福建、浙江兵一千赴江西防堵。\n\n外部压力在咸丰末年直逼京畿。咸丰十年英法军由北塘登陆，清军在八里桥战败，天津告陷；八月文宗命恭亲王奕訢为钦差大臣办理抚局，自己从圆明园出发赴木兰，继而驻跸避暑山庄。本纪记英使坚持入京换约，一度交涉受阻；九月文宗敕奕訢照会英人，勿修城北炮台、速行议约。其间英使巴夏礼被擒，后抚局议成，清廷停撤各省援兵。英法联军入侵期间圆明园被焚，战败、迁驻和议和相继，朝廷离京仍须处置军政。\n\n咸丰十一年七月，他病势加重，召王大臣承写朱谕，立皇长子为皇太子，次日崩于行宫，年三十一。十月奉移梓宫至京，十二月朝廷恭上尊谥；同治四年九月葬定陵。论赞称文宗“奄忽一纪”，并反问“鄉使假年御宇，安有後來之伏患哉？”这是史臣的反事实判断。留给朝廷的是一名幼主和由两宫皇太后垂帘听政的辅政局面。清史稿论赞概括其遭遇为“外强要盟，内孽竞作”，又称其“任贤擢材”；前者回应本纪所见战祸，后者是史臣评价，不等同于逐日记事本身。",
+        "tags": [
+          "清"
+        ],
+        "categories": [
+          "monarch"
+        ],
+        "primary": "monarch",
+        "polity": [
+          "qing"
+        ],
+        "gender": "male",
+        "lane": ""
+      },
+      "roles": [
+        "event"
+      ],
+      "sampleNote": "金田起事",
+      "sampleYear": 1850
+    },
+    {
+      "person": {
         "id": "yuan-shikai",
         "name": "袁世凯",
         "display": "袁世凯",
@@ -3758,63 +7276,319 @@
       "sampleYear": 1912
     }
   ],
-  "collections": [],
-  "collectionRecords": [],
+  "collections": [
+    "kai-guo-huang-di",
+    "nansong-zhongxing-sijiang"
+  ],
+  "collectionRecords": [
+    {
+      "contractVersion": 1,
+      "id": "kai-guo-huang-di",
+      "name": "开国皇帝",
+      "category": "politics",
+      "summary": "杨坚建隋在先，灭陈在后；赵匡胤建宋，北汉则到宋太宗时才归降。从十位君主的经历看，开国、定国号与统一各在何时发生。",
+      "featuredOrder": 3,
+      "listType": "curated",
+      "dynasties": [
+        "qin",
+        "western-han",
+        "sui",
+        "tang",
+        "song",
+        "mongol",
+        "yuan",
+        "ming",
+        "qing"
+      ],
+      "memberSearchTerms": [
+        "嬴政",
+        "秦王政",
+        "秦始皇",
+        "刘邦",
+        "汉高祖",
+        "刘季",
+        "沛公",
+        "汉王",
+        "高祖",
+        "杨坚",
+        "隋文帝杨坚",
+        "杨那罗延",
+        "隋文帝",
+        "李渊",
+        "唐高祖李渊",
+        "李叔德",
+        "唐高祖",
+        "赵匡胤",
+        "宋太祖",
+        "赵香孩",
+        "铁木真",
+        "元太祖",
+        "成吉思汗",
+        "忽必烈",
+        "元世祖忽必烈",
+        "薛禅皇帝",
+        "朱元璋",
+        "明太祖朱元璋",
+        "努尔哈赤",
+        "皇太极"
+      ],
+      "memberCount": 10,
+      "featuredMembers": [
+        {
+          "id": "ying-zheng",
+          "name": "嬴政",
+          "display": "秦王政",
+          "birth": -259,
+          "birthAccuracy": "exact",
+          "death": -210,
+          "deathAccuracy": "exact",
+          "birthNote": "本纪明载「以秦昭王四十八年正月生於邯鄲」，秦昭王四十八年即前 259 年，非据享年逆推。",
+          "deathNote": "本纪三十七年「七月丙寅，始皇崩於沙丘平臺」，三十七年即前 210 年。",
+          "title": "秦王，灭六国，后称始皇帝",
+          "bio": "秦始皇帝名政，秦庄襄王之子。庄襄王为秦质子于赵，见吕不韦姬而取之，生政，以秦昭王四十八年正月生于邯郸，名为政，姓赵氏。年十三岁，庄襄王死，政代立为秦王。其时秦已并巴、蜀、汉中，置南郡，灭二周，置三川郡；吕不韦为相，号文信侯，李斯为舍人。王年少，初即位，委国事大臣。八年，王弟长安君成蟜击赵，反，死屯留。九年四月，王宿雍，己酉，冠，带剑。长信侯嫪毐矫王御玺及太后玺发卒作乱，欲攻蕲年宫，王令相国昌平君、昌文君发卒攻毐，战咸阳，尽得毐等，车裂以徇，灭其宗。十年，相国吕不韦坐嫪毐免，王迎太后于雍入咸阳，又止逐客令。\n\n李斯说秦王先取韩以恐他国；大梁人尉缭来说赂诸侯豪臣以乱其谋，秦王从其计，以为秦国尉。十七年，内史腾攻韩，得韩王安，以其地为颍川郡；十九年，王翦、羌瘣尽定赵地，得赵王；二十二年，王贲引河沟灌大梁，魏王请降；二十三年，秦王复召王翦，强起之，使将击荆，虏荆王；二十五年，王贲得燕王喜，还攻代，虏代王嘉；二十六年，王贲从燕南攻齐，得齐王建。六王咸伏其辜，天下大定。秦王令丞相、御史议帝号，以名号不更则无以称成功、传后世；王采上古帝位号，号曰皇帝，追尊庄襄王为太上皇，除谥法，自称始皇帝。分天下为三十六郡，郡置守、尉、监；收天下兵聚咸阳，销为钟鐻、金人十二，一法度衡石丈尺，车同轨，书同文字。\n\n其后始皇巡行郡县。二十八年，上邹峄山、泰山立石颂德，禅梁父，遣徐巿发童男女数千人入海求仙人。还过彭城，欲出周鼎泗水，使千人没水求之，弗得；至湘山祠逢大风，怒使刑徒三千人伐湘山树，赭其山。二十九年东游，至阳武博狼沙中为盗所惊，令天下大索十日。三十二年，卢生奏录图书曰「亡秦者胡也」，始皇乃使蒙恬发兵三十万人北击胡，略取河南地。三十四年，用李斯议，史官非秦记皆烧之，非博士官所职，天下敢有藏诗、书、百家语者悉诣守、尉杂烧之。三十五年，使御史案问诸生，犯禁者四百六十余人皆坑之咸阳；长子扶苏谏，始皇怒，使北监蒙恬于上郡。又营朝宫渭南，先作前殿阿房，隐宫徒刑者七十余万人。\n\n三十六年，荧惑守心，有坠星下东郡，至地为石，或刻其石曰「始皇帝死而地分」；使者夜过华阴，有人持璧言「今年祖龙死」。始皇卜之，卦得游徙吉。三十七年十月出游，左丞相斯从，右丞相去疾守，少子胡亥请从。至平原津而病，始皇恶言死，群臣莫敢言死事。七月丙寅，崩于沙丘平台。丞相斯与中车府令赵高、胡亥阴谋，秘不发丧，诈为遗诏立胡亥为太子。九月，葬始皇郦山，穿三泉，以水银为百川江河大海。太史公引贾生之言，谓秦以六合为家、殽函为宫，一夫作难而七庙堕，身死人手，为天下笑者，「仁义不施而攻守之势异也」。",
+          "tags": [
+            "秦国",
+            "统一"
+          ],
+          "categories": [
+            "monarch"
+          ],
+          "primary": "monarch",
+          "polity": [
+            "qin"
+          ],
+          "gender": "male",
+          "lane": ""
+        },
+        {
+          "id": "liu-bang",
+          "name": "刘邦",
+          "display": "汉高祖",
+          "birth": -256,
+          "birthAccuracy": "disputed",
+          "death": -195,
+          "deathAccuracy": "exact",
+          "birthNote": "生年有前 256、前 247 两说",
+          "title": "汉高祖，布衣提三尺剑取天下",
+          "bio": "刘邦，沛郡丰邑中阳里人，字季。父太公，母刘媪。为人隆准而龙颜，美须髯，仁而爱人，喜施，意豁如也，常有大度，不事家人生业。壮年试为泗水亭长，好酒及色，廷中吏无所不狎侮。尝繇咸阳纵观，见秦始皇出巡，喟然太息曰：「嗟乎，大丈夫当如此也！」单父人吕公避仇居沛，好相人，见刘邦状貌，奇之，遂以女吕雉妻之。\n\n秦二世元年，陈胜起蕲，沛令欲应之。萧何、曹参召刘邦，樊哙从之来。沛令后悔闭城，父老杀令迎刘邦，立为沛公。刘邦祠黄帝，祭蚩尤，帜皆赤。此后从项梁、项羽连破秦军，受楚怀王命西略地。刘邦宽大长者，所过毋得掠卤，秦人喜。汉元年十月，军至霸上，秦王子婴素车白马，系颈以组，降轵道旁。刘邦西入咸阳，封秦重宝财物府库，还军霸上，召诸县父老约法三章：杀人者死，伤人及盗抵罪，余悉除去秦法。\n\n项羽入关，背约立刘邦为汉王，王巴蜀汉中，都南郑。刘邦烧绝栈道，示无东意。后用韩信计，还定三秦。汉二年，刘邦劫五诸侯兵东伐楚，入彭城，为项羽精兵所破，睢水为之不流，父母妻子皆为楚所虏。刘邦收兵荥阳，赖萧何转漕关中、韩信等略定河北，与楚相持。汉五年，与韩信、彭越会师垓下，项羽败走乌江。诸侯将相共尊刘邦为皇帝，即位于定陶氾水之阳，国号汉，后定都关中。\n\n称帝后，刘邦论功行封，以萧何第一，赐剑履上殿；翦除韩信、彭越、英布等异姓王，分封同姓。汉七年亲征韩王信，追匈奴至平城，被围白登七日，乃用陈平秘计得脱，此后汉匈以和亲相处。汉十二年过沛，置酒沛宫，召故人父老子弟纵酒，自为歌诗曰：「大风起兮云飞扬，威加海内兮归故乡，安得猛士兮守四方！」慷慨伤怀，泣数行下。同年四月崩于长乐宫。临终吕后问后事，刘邦曰曹参可，王陵、陈平、周勃次之，「安刘氏者必勃也」。刘邦起布衣，提三尺剑取天下，知人善任，自谓能用三杰，故能灭楚兴汉。",
+          "tags": [
+            "汉",
+            "西汉",
+            "开国皇帝",
+            "楚汉",
+            "约法三章"
+          ],
+          "categories": [
+            "monarch",
+            "founding"
+          ],
+          "primary": "monarch",
+          "polity": [
+            "han"
+          ],
+          "gender": "male",
+          "lane": ""
+        },
+        {
+          "id": "yang-jian",
+          "name": "杨坚",
+          "display": "隋文帝杨坚",
+          "birth": 541,
+          "birthAccuracy": "exact",
+          "death": 604,
+          "deathAccuracy": "exact",
+          "title": "隋文帝，代周建隋，开皇之治",
+          "bio": "杨坚，弘农郡华阴人，汉太尉杨震十四世孙。父杨忠从周太祖起义关西，赐姓普六茹氏，位至柱国、大司空、隋国公。西魏大统七年六月癸丑夜，杨坚生于冯翊般若寺，有尼自河东来，谓其母曰「此儿所从来甚异，不可于俗间处之」，遂躬自抚养于别馆。他为人龙颜，额上五柱入顶，目光外射，沉深严重。年十四，京兆尹薛善辟为功曹；十五，以太祖勋授散骑常侍、车骑大将军、仪同三司，封成纪县公；十六，迁骠骑大将军，加开府。周太祖见而叹曰：「此儿风骨，不似代间人！」其后袭爵隋国公，武帝娉其长女为皇太子妃。齐王宪言其相貌非常，请早除之；内史王轨骤言其貌有反相，武帝皆不纳，坚深自晦匿。建德中，率水军三万破齐师于河桥；明年从武帝平齐，进位柱国，除定州总管，寻转亳州总管。宣帝即位，以后父征拜上柱国、大司马；大象初，转大前疑，每巡幸恒委居守。\n\n大象二年五月，宣帝崩，静帝幼冲。内史上大夫郑译、御正大夫刘昉以杨坚为皇后之父，众望所归，矫诏引其入总朝政，都督内外诸军事；庚戌，拜假黄钺、左大丞相，百官总己而听。杨坚大崇惠政，「法令清简，躬履节俭，天下悦之」。相州总管尉迟迥举兵东夏，旬日之间众至十余万，郧州司马消难、益州王谦相继起兵。韦孝宽破尉迟迥于相州，传首阙下；消难奔陈，梁睿讨平王谦；周室五王阴谋滋甚，先后被诛。十二月，进爵隋王；翌年二月，受相国、总百揆、九锡之礼。甲子，杨坚自相府常服入宫，备礼即皇帝位于临光殿，设坛南郊柴燎告天，告庙大赦，改元开皇。立独孤氏为皇后，世子勇为皇太子，以高颎为尚书左仆射兼纳言，李德林为内史令。\n\n开皇元年十月，颁行新律。二年十二月，名新都曰大兴城；三年三月，常服入新都；受禅后颁新令，丁男中男给永业露田。五年五月，诏置义仓；七月，突厥沙钵略上表称臣。七年正月，制诸州岁贡三人；九月，废梁国。十九年，突厥利可汗内附，十月册为启民可汗，筑大利城处其部落。八年十月，诏伐陈，命晋王广、秦王俊、清河公杨素并为行军元帅，「合总管九十，兵五十一万八千，皆受晋王节度」，东接沧海，西拒巴、蜀，旌旗舟楫横亘数千里。九年正月，贺若弼拔陈京口，韩擒虎拔陈南豫州；贺若弼败陈师于蒋山，获萧摩诃；韩擒虎进师入建邺，获陈主叔宝。陈国平，得州三十、郡一百、县四百，南北复归一统，三军凯入，献俘于太庙。其后诏军人悉属州县，垦田籍帐一与民同；制人年五十，免役收庸；十三年二月，诏营仁寿宫。\n\n开皇二十年十月，皇太子勇及诸子并废为庶人，同月杀太平县公史万岁；十一月，立晋王广为皇太子。仁寿二年八月，皇后独孤氏崩；十二月，蜀王秀废为庶人。四年正月幸仁寿宫，诏赏罚支度事无巨细并付皇太子；七月甲辰，疾甚，卧于仁寿宫与百僚辞诀，握手歔欷，丁未崩于大宝殿，时年六十四；十月合葬太陵。史臣称其「外质木而内明敏，有大略」，推赤心于周之旧臣，不逾期月克定三边，未及十年平一四海，「薄赋敛，轻刑罚」，「每旦听朝，日昃忘倦」，居处服玩务存节俭，人庶殷繁，帑藏充实，「虽未能臻于至治，亦足称近代之良主」，「二十年间，天下无事，区宇之内晏如也」。然「天性沉猜，素无学术」，草创元勋及有功诸将诛夷罪退，罕有存者，「逮于暮年，持法尤峻，喜怒不常，过于杀戮」，溺宠废嫡，「坟土未干，子孙继踵屠戮」，史论谓乱亡之兆「起自高祖，成于炀帝」。",
+          "tags": [
+            "隋",
+            "开国皇帝",
+            "开皇之治"
+          ],
+          "categories": [
+            "monarch",
+            "founding"
+          ],
+          "primary": "monarch",
+          "polity": [
+            "sui"
+          ],
+          "gender": "male",
+          "lane": ""
+        },
+        {
+          "id": "zhao-kuangyin",
+          "name": "赵匡胤",
+          "display": "赵匡胤",
+          "birth": 927,
+          "birthAccuracy": "exact",
+          "death": 976,
+          "deathAccuracy": "exact",
+          "title": "宋太祖，陈桥兵变开国",
+          "bio": "赵匡胤祖籍涿郡，生于洛阳夹马营，父赵弘殷为后周禁军名将。匡胤少怀异志，容貌雄伟，善骑射，通晓韬略，游历天下见尽民生疾苦。后周显德元年（954）高平之战爆发，北汉勾结契丹大举南下，后周步军指挥使樊爱能、何徽等临阵惊溃，战局危在旦夕。赵匡胤策马跃出，与张永德并肩领数千铁骑直插敌军中坚，冒矢石死战力挽狂澜，大破北汉精兵。后周世宗柴荣深赏其英烈沉毅，拔为殿前都虞候。随后从征淮南三克寿春、战紫金山斩将搴旗，累迁殿前都点检，领宋州节度使。匡胤结石守信、王审琦等为“义社十兄弟”，军威盖世，掌控后周殿前禁卫精锐。\n\n显德六年（959）世宗柴荣英年早逝，七岁幼帝柴宗训即位。显德七年正月初一，镇州报契丹与北汉联军南犯，宰相范质等仓皇无措，遣殿前都点检赵匡胤率禁军精锐北上御寇。正月三日军至开封陈桥驿，军中将士夜聚谋变，慨叹“主幼臣疑，吾辈效死谁知，不如立点检为天子”。四日拂晓，诸将排阖拥入驿舍寝榻，以黄袍加匡胤之身，山呼万岁。匡胤勒马回城，申明号令严禁剽掠宫掖市井，范质等文武重臣惊慑下拜。恭帝禅位，匡胤登基称帝，建国号大宋，建隆改元，定都开封，终结五代五十余载兵戈扰攘篡弑之祸。\n\n建国之初，昭义李筠、淮南李重进相继起兵抗命，太祖二度亲征雷霆荡平二镇。太祖深知五代之所以天子数易者，皆因“藩镇太重，君弱臣强，爪牙跋扈”。某日雪夜，太祖微服访宰相赵普宅，定下“稍夺其权，制其钱谷，收其精兵”之万世之策。建隆二年（961）七月，太祖于晚朝退殿后设私宴召见石守信、高怀德、王审琦诸宿将，温言谕以利害：「人生如白驹过隙，所贪者富贵耳，卿等不如释去兵柄，多买良田美宅以遗子孙，朕与卿等约为婚姻，君臣两全，不亦美乎？」诸将涕泣感悟，次日皆称疾解兵纳印。太祖罢殿前副都点检不再除人，设枢密院分掌调兵，置转运使收地方财赋，遣文臣知州事，彻底化解中原数百年武夫割据之源。\n\n在赵普谋划下，太祖确立“先南后北、先易后难”平定海内之方略。命慕容延钊平荆南、湖南，王全斌扫灭后蜀，潘美攻拔南汉，曹彬督楼船铁骑渡长江围灭南唐，后主李煜肉袒出降。太祖立太祖誓碑，严敕后世“不得杀士大夫及上书言事人”，设封辰库积蓄天下赋税银帛备日后赎回幽云十六州。开宝九年（976）十月十九日夜，太祖召其弟晋王赵光义入万岁殿饮酒，左右侍卫皆避去，隔窗但见烛影摇红，光义时有避席之态，又闻太祖以柱斧戳地曰「好为之」。二十日清晨太祖暴崩于寝殿，享年五十，光义即位为太宗。太祖谥号启运立极英武睿文神德圣功至明大孝皇帝，庙号太祖，开启三百年文运鼎盛之大宋赵氏基业。",
+          "tags": [
+            "宋",
+            "北宋",
+            "开国皇帝",
+            "陈桥兵变",
+            "杯酒释兵权"
+          ],
+          "categories": [
+            "monarch",
+            "founding"
+          ],
+          "primary": "monarch",
+          "polity": [
+            "song"
+          ],
+          "gender": "male",
+          "lane": ""
+        },
+        {
+          "id": "zhu-yuanzhang",
+          "name": "朱元璋",
+          "display": "明太祖朱元璋",
+          "birth": 1328,
+          "birthAccuracy": "exact",
+          "death": 1398,
+          "deathAccuracy": "exact",
+          "birthNote": "据《明史·太祖本纪》：至正四年旱蝗大饥疫，「太祖时年十七」，逆推生于1328年，与卒年「年七十有一」相合。",
+          "deathNote": "《明史·太祖本纪》：洪武三十一年闰月乙酉「崩于西宫，年七十有一」。",
+          "title": "驱元建明",
+          "bio": "朱元璋，讳元璋，字国瑞，先世家沛，徙句容，再徙泗州，至其父朱世珍始徙濠州之钟离。兄弟四人他最幼。至正四年，旱蝗大饥疫，他时年十七，父母兄相继殁，贫不克葬，里人刘继祖与之地乃克葬，遂入皇觉寺为僧，游食合肥，历光、固、汝、颍诸州三年，复还寺。其时元政不纲，盗贼四起，刘福通奉韩山童起于颍，徐寿辉僭帝号起于蕲，天下大乱。至正十二年他年二十五，谋避兵卜于神，去留皆不吉，自问「得毋当举大事乎？」卜之得吉，遂入濠州投郭子兴。子兴奇其状貌，留为亲兵，战辄胜，又妻以所抚马公女，即后来的高皇后。\n\n至正十三年收里中兵七百人，署为镇抚，旋以所部付他将，独与徐达、汤和等南略定远，夜袭横涧山，收卒二万，道遇李善长，与语大悦。十五年渡江，常遇春来归，取采石、太平；十六年攻破集庆，改集庆路为应天府，诸将奉为吴国公，仍奉韩林儿龙凤年号以令军中。二十年徵刘基、宋濂、章溢、叶琛至；其时陈友谅弑徐寿辉称帝，约张士诚合攻应天，令康茂才以书绐友谅速来，龙湾水陆夹击大破之。二十三年，友谅以六十万众围洪都，他自将救之，决战鄱阳湖，纵火焚其巨舟，友谅中流矢死。二十四年即吴王位，以李善长为右相国、徐达为左相国。二十七年克平江，执张士诚；继命徐达为征虏大将军、常遇春为副将军，帅师二十五万北取中原，用「先取山东，撤彼屏蔽」之方略。\n\n洪武元年正月乙亥，他祀天地于南郊，即皇帝位，定有天下之号曰明，建元洪武，立马氏为皇后、朱标为皇太子；八月徐达入元都，封府库图籍，元帝北走上都。明军次第扫平残余：三年徐达大破扩廓帖木儿于沈儿峪，大封功臣；十四年傅友德、蓝玉、沐英征云南，十五年云南平；二十年纳哈出降，二十一年蓝玉袭破元嗣君于捕鱼儿海。又重建制度：诏修《元史》，编祖训录、颁定大明律，晚年颁大诰、皇明祖训于天下。洪武十三年，左丞相胡惟庸以谋反伏诛，他遂罢中书省，废丞相等官，改大都督府为五军都督府，晚年重申：「朕罢丞相，设府、部、都察院分理庶政，事权归于朝廷。嗣君不许复立丞相。」洪武十五年马皇后崩，葬孝陵；二十三年太师韩国公李善长赐死；二十五年皇太子标薨，立皇孙允炆为皇太孙；二十六年蓝玉以谋反坐诛，傅友德、冯胜坐事诛，开国宿将相继凋零。\n\n洪武三十一年五月，帝不豫，闰月乙酉崩于西宫，年七十有一，葬孝陵，谥曰高皇帝，庙号太祖。遗诏以「皇太孙允炆仁明孝友，天下归心，宜登大位」内外文武同心辅政。他晚年自论取天下之略，以「志骄则好生事，器小则无远图」解释先攻友谅、后图士诚的次序。《明史》赞曰：「崛起布衣，奄奠海宇，西汉以后所未有也」，「武定祸乱，文致太平，太祖实身兼之」，又谓其「惩元政废弛，治尚严峻」，而「用此子孙承业二百余年」。",
+          "tags": [
+            "元",
+            "明"
+          ],
+          "categories": [
+            "monarch",
+            "warlord",
+            "rebel",
+            "founding",
+            "falling"
+          ],
+          "primary": "monarch",
+          "polity": [
+            "yuan",
+            "ming"
+          ],
+          "gender": "male",
+          "lane": ""
+        }
+      ]
+    },
+    {
+      "contractVersion": 1,
+      "id": "nansong-zhongxing-sijiang",
+      "name": "南宋中兴四将",
+      "category": "military",
+      "summary": "韩世忠扼守长江，张俊迎敌明州，岳飞进军郾城，刘光世领兵淮西。四人并列于一幅画上，离开军队的时机却不相同。",
+      "tags": [
+        "南宋",
+        "宋金战争",
+        "兵权"
+      ],
+      "featuredOrder": 18,
+      "listType": "traditional",
+      "dynasties": [
+        "song"
+      ],
+      "memberSearchTerms": [
+        "岳飞",
+        "岳鹏举",
+        "岳武穆",
+        "岳少保",
+        "韩世忠",
+        "韩良臣",
+        "韩蕲王",
+        "韩忠武",
+        "张俊",
+        "张俊（清河郡王）",
+        "张伯英",
+        "刘光世",
+        "刘锜",
+        "刘信叔",
+        "武穆公",
+        "吴王"
+      ],
+      "memberCount": 4,
+      "featuredMembers": []
+    }
+  ],
   "eraBreakdown": [
+    {
+      "eraId": "three-kingdoms",
+      "eraName": "三国",
+      "eventCount": 1
+    },
+    {
+      "eraId": "western-jin",
+      "eraName": "西晋",
+      "eventCount": 1
+    },
     {
       "eraId": "eastern-jin",
       "eraName": "东晋",
-      "eventCount": 7
+      "eventCount": 11
     },
     {
       "eraId": "shiliuguo",
       "eraName": "十六国",
-      "eventCount": 7
+      "eventCount": 15
     },
     {
       "eraId": "northern-southern",
       "eraName": "南北朝",
-      "eventCount": 2
+      "eventCount": 20
+    },
+    {
+      "eraId": "sui",
+      "eraName": "隋",
+      "eventCount": 1
     },
     {
       "eraId": "wudai",
       "eraName": "五代十国",
-      "eventCount": 2
+      "eventCount": 3
     },
     {
       "eraId": "liao",
       "eraName": "辽",
-      "eventCount": 2
+      "eventCount": 5
     },
     {
       "eraId": "song",
       "eraName": "宋",
-      "eventCount": 1
+      "eventCount": 4
     },
     {
       "eraId": "xixia",
       "eraName": "西夏",
-      "eventCount": 1
+      "eventCount": 2
     },
     {
       "eraId": "jin-chao",
       "eraName": "金",
+      "eventCount": 2
+    },
+    {
+      "eraId": "yuan",
+      "eraName": "元",
       "eventCount": 1
     },
     {
       "eraId": "ming",
       "eraName": "明",
-      "eventCount": 2
+      "eventCount": 9
     },
     {
       "eraId": "qing",
       "eraName": "清",
-      "eventCount": 1
+      "eventCount": 5
     },
     {
       "eraId": "minguo",
       "eraName": "民国",
-      "eventCount": 3
+      "eventCount": 5
     }
   ]
 }

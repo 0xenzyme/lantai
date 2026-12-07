@@ -9,6 +9,8 @@ importance: 3
 year: 1898
 yearAccuracy: exact
 yearNote: 光绪二十四年诏定国是，八月皇太后复垂帘于便殿训政。
+placeIds:
+  - beijing
 polity:
   - qing
 people:
@@ -19,6 +21,8 @@ people:
   - tan-sitong
   - yuan-shikai
 result: 诏定国是，复垂帘训政
+causes:
+  - maguan-heyue
 aliases:
   - 百日维新
 sources:

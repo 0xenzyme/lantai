@@ -5,7 +5,7 @@ display: 耶律隆绪
 profile: full
 gender: male
 polity:
-  - liao-jin
+  - liao
 categories:
   - outsider
   - monarch

@@ -14,6 +14,9 @@ yearAccuracy: exact
 yearNote: 辽史天祚皇帝纪系天庆四年（1114）出河店之败，为金人首胜；金史太祖本纪系收国元年（1115）建国以前女真已数胜辽军。起年取首战之 1114。
 endYear: 1125
 endYearAccuracy: exact
+placeIds:
+  - beijing
+  - datong
 belligerents:
   - liao
   - jin-chao

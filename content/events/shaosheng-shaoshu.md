@@ -11,6 +11,8 @@ yearAccuracy: exact
 yearNote: 绍圣元年四月癸丑改元，壬戌章惇为左仆射，范纯仁罢。元符三年正月己卯哲宗崩，为 1100-02-23。
 endYear: 1100
 endYearAccuracy: exact
+placeIds:
+  - kaifeng
 polity:
   - song
 people:
@@ -18,6 +20,8 @@ people:
   - zhao-xu-zhe
   - zeng-bu
 result: 元祐大臣罢免，青苗、免役恢复，元祐章疏被编类。
+causes:
+  - yuanyou-genghua
 aliases:
   - 绍述
   - 哲宗亲政

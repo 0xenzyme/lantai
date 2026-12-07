@@ -13,6 +13,8 @@ yearAccuracy: approx
 yearNote: 起点238/247/249三说，取蒋琬死后姜维独立统军之247；238-246属蒋琬主政期协作出兵（三国志·姜维传「隨大將軍蔣琬住漢中……數率偏軍西入」），入 desc。终点262无异议：景耀五年出侯和为邓艾所破、还住沓中（三国志卷44；通鉴卷78）。演义「九伐中原」次数不可用。
 endYear: 262
 endYearAccuracy: exact
+placeIds:
+  - hanzhong
 belligerents:
   - shu
   - wei

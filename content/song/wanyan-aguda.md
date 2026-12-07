@@ -5,7 +5,7 @@ display: 完颜阿骨打
 profile: full
 gender: male
 polity:
-  - liao-jin
+  - jin-chao
 categories:
   - outsider
   - monarch

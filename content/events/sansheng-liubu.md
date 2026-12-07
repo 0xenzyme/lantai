@@ -9,6 +9,8 @@ importance: 3
 year: 581
 yearAccuracy: disputed
 yearNote: 隋书百官下系开皇元年改周六官、置五省，尚书省总吏部、礼部、兵部、都官、度支、工部六曹；三年四月改度支为户部、都官为刑部，六部名目定型。旧说或系于开皇元年（581）改官之始，或系于开皇三年（583）六部名目定型之后，轴年取开皇元年，异说并存。
+placeIds:
+  - changan
 polity:
   - sui
 people:

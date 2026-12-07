@@ -13,6 +13,8 @@ year: 750
 yearAccuracy: exact
 endYear: 754
 endYearAccuracy: exact
+placeIds:
+  - dali
 belligerents:
   - tang
   - nanzhao

@@ -14,6 +14,10 @@ yearNote: 建炎三年十一月兀术入建康，十二月高宗航海；建炎�
 endYear: 1130
 endYearAccuracy: exact
 place: 长江
+placeIds:
+  - nanjing
+  - hangzhou
+  - zhenjiang
 belligerents:
   - song
   - jin-chao

@@ -9,6 +9,8 @@ importance: 3
 year: 936
 yearAccuracy: exact
 yearNote: 通鉴卷280系丙申（936）十一月：契丹主作册书命敬瑭为大晋皇帝，筑坛柳林，是日即皇帝位，己亥改长兴七年为天福元年；旧五代史卷75载册文"天显九年岁次丙申十一月丙戌朔十二日丁酉"，新五代史卷8书"十一月丁酉，皇帝即位，国号晋"。三书系日一致。军事经过（张敬达围太原、晋安寨、团柏谷、唐亡）归军事线，本条只写政治面（册立、称帝、改元）。
+placeIds:
+  - taiyuan
 polity:
   - wudai
   - liao
@@ -17,6 +19,8 @@ people:
   - yelv-deguang
   - liu-zhiyuan
 result: 石敬瑭受契丹册立称帝于晋阳，国号晋、改元天福，年内后唐亡。
+causes:
+  - shi-jingtang-jie-bing
 aliases:
   - 石敬瑭称帝建立后晋
   - 后晋建国

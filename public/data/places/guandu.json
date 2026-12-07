@@ -63,6 +63,9 @@
         }
       ],
       "result": "曹操以少胜多击败袁绍，北方统一趋势形成",
+      "consequences": [
+        "caocao-jianweiguo"
+      ],
       "dynasties": [
         "eastern-han"
       ],
@@ -251,7 +254,8 @@
     }
   ],
   "collections": [
-    "san-cao"
+    "san-cao",
+    "caowei-wuzi-liangjiang"
   ],
   "collectionRecords": [
     {
@@ -377,6 +381,43 @@
           "lane": ""
         }
       ]
+    },
+    {
+      "contractVersion": 1,
+      "id": "caowei-wuzi-liangjiang",
+      "name": "曹魏五子良将",
+      "category": "military",
+      "summary": "官渡战场上，乐进为曹操力战，张郃却是从袁绍军中来降。到了樊城，于禁与徐晃同为援军，结局又截然不同。",
+      "tags": [
+        "汉末",
+        "曹魏",
+        "合肥",
+        "樊城"
+      ],
+      "featuredOrder": 17,
+      "listType": "traditional",
+      "dynasties": [
+        "eastern-han",
+        "three-kingdoms"
+      ],
+      "memberSearchTerms": [
+        "张辽",
+        "张文远",
+        "乐进",
+        "乐文谦",
+        "于禁",
+        "于文则",
+        "张郃",
+        "张儁乂",
+        "徐晃",
+        "徐公明",
+        "曹操",
+        "魏武帝曹操",
+        "曹孟德",
+        "魏武帝"
+      ],
+      "memberCount": 5,
+      "featuredMembers": []
     }
   ],
   "eraBreakdown": [

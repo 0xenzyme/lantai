@@ -5,7 +5,7 @@ display: 完颜宗望
 profile: full
 gender: male
 polity:
-  - liao-jin
+  - jin-chao
 categories:
   - outsider
   - general

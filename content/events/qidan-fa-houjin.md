@@ -14,6 +14,8 @@ yearNote: 起兵系于天福八年十二月（通鉴卷283：十二月乙巳朔�
 endYear: 947
 endYearAccuracy: exact
 endYearNote: 军事终结：开运三年十二月丙寅杜威举军降、癸酉张彦泽入大梁（通鉴卷285），当公历947年1月；德光入汴（947年正月）归政治线。
+placeIds:
+  - kaifeng
 belligerents:
   - wudai
   - liao

@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { spawn, type ChildProcess } from 'node:child_process';
-import { existsSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import test, { after, before } from 'node:test';
 import { chromium, type Browser, type Page } from 'playwright';
@@ -143,8 +143,13 @@ test(
         await page.locator('.lt-place-era-chips a[href="/places/changan?era=tang"]').getAttribute('aria-current'),
         'page',
       );
+      const changanData = JSON.parse(readFileSync('public/data/places/changan.json', 'utf8')) as {
+        eraBreakdown?: Array<{ eraId: string; eventCount: number }>;
+      };
+      const expectedTangEvents = changanData.eraBreakdown?.find((item) => item.eraId === 'tang')?.eventCount ?? 0;
+      assert.ok(expectedTangEvents >= 7 && expectedTangEvents < totalChanganEvents);
       const tangChanganEvents = await page.locator('.lt-place-events-section .lt-place-event-item').count();
-      assert.equal(tangChanganEvents, 7);
+      assert.equal(tangChanganEvents, expectedTangEvents);
 
       // 恢复全部时期
       await page.locator('.lt-place-era-chips a[href="/places/changan"]').click();

@@ -14,6 +14,10 @@ yearNote: 开战取开禧二年五月丁亥宋诏伐金，与金泰和六年五�
 endYear: 1207
 endYearAccuracy: exact
 place: 两淮
+placeIds:
+  - xiangyang
+  - kaifeng
+  - hangzhou
 belligerents:
   - song
   - jin-chao

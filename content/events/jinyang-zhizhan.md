@@ -14,6 +14,9 @@ yearNote: 《春秋·定公十三年》「晉趙鞅入于晉陽以叛」；《�
 endYear: -490
 endYearAccuracy: exact
 endYearNote: 《左傳·哀公五年》「晉圍柏人，荀寅、士吉射奔齊」——范氏中行氏出奔为战争终点。哀公五年＝前490。
+placeIds:
+  - taiyuan
+  - handan
 belligerents:
   - jin-guo
   - zheng

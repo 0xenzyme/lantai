@@ -17,6 +17,8 @@ people:
   - sima-rui
   - wang-dao
 result: 中原士族与流民大规模迁居江左，东晋以侨姓士族为立国骨干，经济文化重心开始南移
+causes:
+  - yongjia-zhiluan
 tags:
   - migration
   - gate-clan

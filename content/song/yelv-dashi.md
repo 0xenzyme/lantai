@@ -5,7 +5,7 @@ display: 耶律大石
 profile: full
 gender: male
 polity:
-  - liao-jin
+  - liao
 categories:
   - monarch
   - founding

@@ -9,6 +9,8 @@ importance: 3
 year: 1906
 yearAccuracy: exact
 yearNote: 光绪三十二年宣布预备立宪基础。
+placeIds:
+  - beijing
 polity:
   - qing
 people:

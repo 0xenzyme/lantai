@@ -10,6 +10,8 @@ importance: 3
 year: 1900
 yearAccuracy: exact
 yearNote: 光绪二十六年拳匪起山东，号义和拳会。
+placeIds:
+  - beijing
 polity:
   - qing
 people:
@@ -17,6 +19,8 @@ people:
   - yuan-shikai
   - guang-xu
 result: 义和拳会起于山东
+consequences:
+  - xinchou-heyue
 aliases:
   - 义和团
 sources:

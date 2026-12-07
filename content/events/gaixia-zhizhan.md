@@ -27,6 +27,8 @@ people:
   - zhou-bo
   - guan-ying
 result: 楚军覆败，项羽自杀，楚汉战争结束
+consequences:
+  - han-jian-guo
 aliases:
   - qin-gaixia
 sources:

@@ -22,6 +22,8 @@ people:
   - yang-ye
 result: 刘继元降，北汉亡。宋得十州、四十县。
 parent: beisong-tongyi
+consequences:
+  - gaolianghe-zhizhan
 aliases:
   - 宋平北汉
   - 平太原

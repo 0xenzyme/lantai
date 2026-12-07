@@ -9,6 +9,8 @@ catalogs:
 importance: 3
 year: 690
 yearAccuracy: exact
+placeIds:
+  - luoyang
 polity:
   - zhou
 people:

@@ -9,6 +9,9 @@ importance: 2
 year: 1405
 yearAccuracy: exact
 yearNote: 永乐三年六月初使。宣德五年六月再出。明史不写返回之年，本条不补结束年。
+placeIds:
+  - suzhou
+  - fuzhou
 polity:
   - ming
 people:

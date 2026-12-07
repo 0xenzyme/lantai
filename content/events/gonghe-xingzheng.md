@@ -12,6 +12,8 @@ yearNote: 传统以共和元年为前841；共伯和摄政、周公召公共行�
 endYear: -828
 endYearAccuracy: disputed
 endYearNote: 共和十四年厉王死、太子静即位，绝对年随纪年方案有差异。
+placeIds:
+  - changan
 polity:
   - zhou
 aliases:

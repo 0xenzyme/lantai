@@ -5,7 +5,7 @@ display: 耶律休哥
 profile: full
 gender: male
 polity:
-  - liao-jin
+  - liao
 categories:
   - outsider
   - general

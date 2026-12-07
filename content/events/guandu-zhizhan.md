@@ -23,6 +23,8 @@ commanders:
   - id: xun-you
     side: wei
 result: 曹操以少胜多击败袁绍，北方统一趋势形成
+consequences:
+  - caocao-jianweiguo
 sources:
   - work: 三国志
     part: 魏书·武帝纪

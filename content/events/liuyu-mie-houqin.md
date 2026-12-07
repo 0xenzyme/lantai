@@ -14,6 +14,12 @@ yearNote: 东晋义熙十二年（416）秋八月刘裕出师伐后秦（《晋�
 endYear: 417
 endYearAccuracy: exact
 endYearNote: 义熙十三年（417）秋七月刘裕克长安、执姚泓（《晋书·安帝纪》）；《十六国春秋·后秦录》九月记送泓于建康市戮之。克长安月分纪录七月与《后秦录》/通鉴系统八月小异，年份417无异。
+placeIds:
+  - nanjing
+  - xuzhou
+  - luoyang
+  - tongguan
+  - changan
 belligerents:
   - jin
   - shiliuguo

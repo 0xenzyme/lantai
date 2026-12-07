@@ -16,6 +16,8 @@ people:
   - kang-xi
   - suo-e-tu
 result: 定尼布楚为界
+causes:
+  - yaksa-zhizhan
 aliases:
   - 尼布楚条约
 sources:

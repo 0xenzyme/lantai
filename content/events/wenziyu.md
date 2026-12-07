@@ -12,6 +12,8 @@ yearNote: 清初文字之狱，自康熙二年庄廷鑨《明史》案起，历�
 endYear: 1780
 endYearAccuracy: approx
 endYearNote: 通以乾隆中为极盛之世，约讫于十八世纪八十年代，非有确年。
+placeIds:
+  - hangzhou
 polity:
   - qing
 people:

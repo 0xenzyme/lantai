@@ -17,6 +17,8 @@ people:
   - ying-zheng
   - li-si
 result: 王号改称皇帝，确立制、诏、朕等帝制名物。
+causes:
+  - qin-yitong
 aliases:
   - 议帝号
   - 自称朕

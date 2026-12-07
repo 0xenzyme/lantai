@@ -9,6 +9,8 @@ importance: 3
 year: 1732
 yearAccuracy: exact
 yearNote: 雍正十年六月，军机大臣之设始于此。
+placeIds:
+  - beijing
 polity:
   - qing
 people:

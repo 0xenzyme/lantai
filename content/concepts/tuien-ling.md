@@ -22,6 +22,8 @@ evolution:
     note: 武帝下诏准梁王、城阳王等分邑子弟，此后诸侯子弟毕侯，所析侯国别属汉郡。
 events:
   - tuien-ling
+collections:
+  - wenjing-zhizhi
 sources:
   - work: 汉书
     part: 卷六·武帝纪

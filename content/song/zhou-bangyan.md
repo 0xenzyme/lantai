@@ -24,6 +24,23 @@ sources:
   - work: 宋史
     part: 周邦彦传
     kind: classic
+works:
+  - id: zhou-bangyan-lan-ling-wang
+    title: 兰陵王·柳阴直
+    kind: poetry
+    note: 从隋堤的柳色写到送行的酒席，又从远去的船上回望津亭；末段才忆起曾与人携手的地方。
+    sources:
+      - work: 片玉词
+        part: 四库全书本·卷上《兰陵王》
+        kind: classic
+  - id: zhou-bangyan-pian-yu-ci
+    title: 片玉词
+    kind: book
+    note: 周邦彦词集。卷上《兰陵王》写隋堤送别，可与柳永《雨霖铃》对读。
+    sources:
+      - work: 片玉词
+        part: 四库全书本·卷上、卷下
+        kind: classic
 ---
 
 周邦彦，字美成，钱塘人。《宋史》本传说他早年“疏隽少检”，不受乡里推重，却博涉百家之书。元丰初，他游京师，献《汴都赋》万余言。神宗认为此赋有异，命侍臣在邇英閣诵读，又召他赴政事堂。传文把这篇赋置于其入仕开端，交代了他由太学诸生进入仕途的契机。

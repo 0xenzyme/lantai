@@ -17,6 +17,8 @@ people:
   - zhuge-liang
   - liu-shan
 result: 刘备即皇帝位，国号汉，改元章武，蜀汉政权正式建立
+causes:
+  - caopi-shou-chan
 sources:
   - work: 三国志
     part: 蜀书·先主传

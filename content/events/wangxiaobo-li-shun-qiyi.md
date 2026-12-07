@@ -14,6 +14,8 @@ endYear: 995
 endYearAccuracy: exact
 place: 青城
 placeNow: 今四川都江堰东南
+placeIds:
+  - chengdu
 polity:
   - song
 people:

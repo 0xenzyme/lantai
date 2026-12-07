@@ -5,7 +5,7 @@ display: 述律平
 profile: full
 gender: female
 polity:
-  - liao-jin
+  - liao
 categories:
   - consort
   - regent

@@ -13,6 +13,11 @@ year: 1226
 yearAccuracy: exact
 endYear: 1227
 endYearAccuracy: exact
+placeIds:
+  - hexi
+  - jiuquan
+  - zhangye
+  - lingwu
 belligerents:
   - mongol
   - xixia

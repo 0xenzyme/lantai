@@ -12,6 +12,8 @@ year: 532
 yearAccuracy: exact
 place: 韩陵
 placeNow: 今河南安阳东北
+placeIds:
+  - yecheng
 belligerents:
   - bei
   - erzhu-shi

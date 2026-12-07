@@ -15,6 +15,8 @@ yearNote: 通鉴卷4赧王三十一年（前284）『燕王悉起兵，以樂毅
 endYear: -279
 endYearAccuracy: approx
 endYearNote: 战争下限取田单复齐（前279）之年，据本 Run 中期军事 packet；济西破齐在前284
+placeIds:
+  - linzi
 belligerents:
   - yan
   - qin

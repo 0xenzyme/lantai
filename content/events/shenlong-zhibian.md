@@ -8,6 +8,8 @@ catalogs:
 importance: 3
 year: 705
 yearAccuracy: exact
+placeIds:
+  - luoyang
 polity:
   - tang
 people:

@@ -17,6 +17,8 @@ people:
   - zai-feng
   - yuan-shikai
 result: 川乱作而鄂军入蜀，武汉空虚；八月武昌新军之变，清社之屋由此决
+consequences:
+  - wuchang-qiyi
 aliases:
   - 铁路风潮
   - 四川保路同志会

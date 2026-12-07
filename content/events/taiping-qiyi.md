@@ -12,6 +12,8 @@ yearAccuracy: exact
 yearNote: 道光三十年金田起事，同治三年克复江宁。
 endYear: 1864
 endYearAccuracy: exact
+placeIds:
+  - nanjing
 polity:
   - qing
 people:

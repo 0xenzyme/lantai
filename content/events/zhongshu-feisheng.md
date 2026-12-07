@@ -9,6 +9,8 @@ importance: 3
 year: 1380
 yearAccuracy: exact
 yearNote: 洪武十三年正月戊戌。胡惟庸伏诛与废相是同一月的一件事，不拆成两条。
+placeIds:
+  - nanjing
 polity:
   - ming
 people:

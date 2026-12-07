@@ -9,11 +9,17 @@ importance: 2
 year: -227
 yearAccuracy: exact
 yearNote: 《史記·秦始皇本紀》二十年（前227）：「燕太子丹患秦兵至國……使荊軻刺秦王。秦王覺之，體解軻以徇，而使王翦、辛勝攻燕」；《資治通鑑》卷7始皇二十年（前227）荊軻至咸陽條；《史記·刺客列傳》叙事最详但无独立纪年——系年依秦纪。
+placeIds:
+  - xianyang
 polity:
   - qin
 people:
   - taizi-dan
   - ying-zheng
+causes:
+  - qin-mie-zhao
+consequences:
+  - qin-po-yan
 sources:
   - work: 史记
     part: 卷八十六·卷086）

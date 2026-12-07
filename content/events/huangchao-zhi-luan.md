@@ -11,6 +11,10 @@ year: 875
 yearAccuracy: exact
 endYear: 884
 endYearAccuracy: exact
+placeIds:
+  - guangzhou
+  - luoyang
+  - changan
 polity:
   - tang
 people:

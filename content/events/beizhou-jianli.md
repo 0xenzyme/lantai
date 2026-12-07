@@ -8,6 +8,8 @@ catalogs:
 importance: 2
 year: 557
 yearAccuracy: exact
+placeIds:
+  - changan
 polity:
   - bei
 result: 宇文觉即天王位，国号周，史称北周，宇文护专政格局随之形成

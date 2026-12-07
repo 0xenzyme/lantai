@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -643
 deathAccuracy: approx
 deathNote: 《史记·齐太公世家》记桓公四十三年冬十月乙亥卒；《春秋左傳正義》僖公十七年传同记十月卒、十二月乙亥赴告。前643年为通行纪年换算，故标约年。
+activePlaces:
+  - linzi
 title: 春秋首霸
 tags:
   - 齐国

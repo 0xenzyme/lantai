@@ -10,6 +10,8 @@ importance: 1
 year: 501
 yearAccuracy: approx
 yearNote: 成书无确切纪年，学界通常推断为齐末（501 年前后）；《梁书·刘勰传》载书成后取定于沈约。
+placeIds:
+  - nanjing
 polity:
   - nan
 people:

@@ -20,6 +20,8 @@ commanders:
     side: minbian
 result: 大顺军溃，李自成弃北京西走
 parent: mingqing-zhanzheng
+causes:
+  - jiashen-zhibian
 aliases:
   - 清军入关
   - 一片石

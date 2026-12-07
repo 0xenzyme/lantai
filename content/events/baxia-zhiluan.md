@@ -12,6 +12,10 @@ yearNote: 《晋书·惠帝纪》：元康元年三月辛卯诛太傅杨骏、�
 endYear: 306
 endYearAccuracy: exact
 endYearNote: 终于光熙元年：东海王越迎惠帝还洛、录尚书事掌政，十一月庚午惠帝崩于显阳殿（儒略历 307-01-08，「或云司马越之鸩」），立怀帝，乱平。endYear 按中国纪年取 306（光熙元年）。
+placeIds:
+  - luoyang
+  - yecheng
+  - changan
 polity:
   - jin
 people:
@@ -26,6 +30,9 @@ people:
   - sima-yue-donghai
   - sima-zhong
 result: 前后十六年诸王与贾后连环相攻，赵王伦一度篡位；东海王越最终胜出但西晋中央与宗室武力耗竭，直接开启五胡入局与永嘉之乱
+consequences:
+  - liu-yuan-jian-han
+  - yongjia-zhiluan
 tags:
   - civil-war
   - court-politics

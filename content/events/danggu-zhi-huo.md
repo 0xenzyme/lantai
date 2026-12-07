@@ -11,6 +11,8 @@ yearAccuracy: approx
 yearNote: 两次党禁及其后续禁锢，起止按166—184年概括
 endYear: 184
 endYearAccuracy: exact
+placeIds:
+  - luoyang
 polity:
   - han
 people:

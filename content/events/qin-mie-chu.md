@@ -15,6 +15,8 @@ endYear: -223
 endYearAccuracy: exact
 place: 陳—蘄南
 placeNow: 河南省周口市淮阳区（陳）
+placeIds:
+  - shouchun
 belligerents:
   - qin
   - chu
@@ -27,6 +29,8 @@ people:
   - changping-jun
 result: 王翦率六十万大破楚军、杀项燕，虏楚王负刍，楚亡
 parent: qin-mie-liuguo
+consequences:
+  - qin-yitong
 sources:
   - work: 资治通鉴
     part: 卷七

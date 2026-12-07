@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -264
 deathAccuracy: approx
 deathNote: 《資治通鑑·卷005》赧王五十一年（前264）直記「田單為齊相」，是本人末見可定位活動年。原典不載卒年；前264年只作活動下限，非壽數、非死亡年。
+activePlaces:
+  - linzi
 title: 即墨守将，以火牛破燕复齐
 tags:
   - 齐国

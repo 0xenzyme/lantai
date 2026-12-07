@@ -12,6 +12,8 @@ yearAccuracy: exact
 yearNote: 嘉庆元年宜都教匪起，九年三省余匪净尽。
 endYear: 1804
 endYearAccuracy: exact
+placeIds:
+  - xiangyang
 polity:
   - qing
 people:

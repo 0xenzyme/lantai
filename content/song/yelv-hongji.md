@@ -5,7 +5,7 @@ display: 耶律洪基
 profile: full
 gender: male
 polity:
-  - liao-jin
+  - liao
 birth: 1032
 birthAccuracy: approx
 birthNote: 据《辽史》卷26记寿昌七年崩、年七十；按虚岁倒推，1101−70＋1＝1032。原典未明载生年，故标approx。

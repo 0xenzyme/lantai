@@ -529,6 +529,13 @@
       "yearNote": "起乾德元年平荆湖，止太平兴国四年五月北汉降。吴越纳土在这个跨度里，但是纳土，不挂成战役。南唐纳降日跨入976年，不改变战争的979终点。",
       "endYear": 979,
       "endYearAccuracy": "exact",
+      "placeIds": [
+        "jiangling",
+        "chengdu",
+        "guangzhou",
+        "nanjing",
+        "taiyuan"
+      ],
       "belligerents": [
         "song",
         "jingnan",
@@ -588,6 +595,9 @@
       "year": 960,
       "yearAccuracy": "exact",
       "yearNote": "旧五代史系于显德七年正月癸卯夜、未曙军变。新五代史与续资治通鉴系甲辰禅位。建隆元年正月乙巳改元、定国号。正月全月在960年。",
+      "placeIds": [
+        "kaifeng"
+      ],
       "polity": [
         "song"
       ],
@@ -600,6 +610,9 @@
         "han-tong"
       ],
       "result": "后周恭帝禅位，赵匡胤称帝，国号宋。",
+      "consequences": [
+        "beijiu-shibingquan"
+      ],
       "aliases": [
         "陈桥驿兵变",
         "建宋",
@@ -650,6 +663,9 @@
       "yearAccuracy": "exact",
       "yearNote": "金泰和六年。元史作九游白旗、斡难河、成吉思皇帝。续资作九进、鄂诺河、青吉斯皇帝。年份没有异说。",
       "place": "斡难河",
+      "placeIds": [
+        "mobei"
+      ],
       "polity": [
         "mongol"
       ],
@@ -744,6 +760,9 @@
       "year": 1271,
       "yearAccuracy": "exact",
       "yearNote": "本纪系于至元八年十一月，不是至元七年或九年。改大都是下一年二月的另一件事。",
+      "placeIds": [
+        "beijing"
+      ],
       "polity": [
         "yuan"
       ],
@@ -795,10 +814,16 @@
       "importance": 3,
       "year": -202,
       "yearAccuracy": "exact",
+      "placeIds": [
+        "changan"
+      ],
       "polity": [
         "han"
       ],
       "result": "刘邦即皇帝位，西汉政权建立",
+      "causes": [
+        "gaixia-zhizhan"
+      ],
       "dynasties": [
         "western-han"
       ],
@@ -829,6 +854,9 @@
       "year": 1368,
       "yearAccuracy": "exact",
       "yearNote": "至正二十八年、洪武元年正月乙亥。续资标题写一三六八年。八月徐达入大都已发布为 dadu-xianluo，不并入本条。",
+      "placeIds": [
+        "nanjing"
+      ],
       "polity": [
         "ming"
       ],
@@ -836,6 +864,9 @@
         "zhu-yuanzhang"
       ],
       "result": "定国号曰明，建元洪武",
+      "causes": [
+        "panyanghu-zhizhan"
+      ],
       "aliases": [
         "朱元璋称帝",
         "建国号明"
@@ -909,11 +940,28 @@
       "year": -221,
       "yearAccuracy": "exact",
       "yearNote": "《史記·秦始皇本紀》二十六年（前221）：「齊王建與其相后勝發兵守其西界，不通秦。秦使將軍王賁從燕南攻齊，得齊王建」；《資治通鑑》卷7始皇二十六年（前221）：「王賁自燕南攻齊，卒入臨淄，民莫敢格者……齊王遂降，秦遷之共」。",
+      "placeIds": [
+        "linzi",
+        "xianyang"
+      ],
       "polity": [
         "qin"
       ],
       "people": [
         "ying-zheng"
+      ],
+      "causes": [
+        "zhengguo-qu",
+        "qin-mie-liuguo",
+        "qin-mie-han",
+        "qin-mie-zhao",
+        "qin-mie-wei",
+        "qin-mie-chu",
+        "qin-mie-yan"
+      ],
+      "consequences": [
+        "junxian-zhi",
+        "shihuang-cheng-huangdi"
       ],
       "dynasties": [
         "warring-states",
@@ -958,6 +1006,9 @@
         "li-si"
       ],
       "result": "王号改称皇帝，确立制、诏、朕等帝制名物。",
+      "causes": [
+        "qin-yitong"
+      ],
       "aliases": [
         "议帝号",
         "自称朕",
@@ -1001,6 +1052,11 @@
       "yearNote": "开皇八年（588）十月誓师多路南下，九年（589）正月贺若弼、韩擒虎渡江入建康；旧专题条目以 589 年为锚。",
       "endYear": 589,
       "endYearAccuracy": "exact",
+      "placeIds": [
+        "yangzhou",
+        "zhenjiang",
+        "nanjing"
+      ],
       "belligerents": [
         "sui",
         "nan"
@@ -1063,6 +1119,9 @@
       "importance": 3,
       "year": 618,
       "yearAccuracy": "exact",
+      "placeIds": [
+        "changan"
+      ],
       "polity": [
         "tang"
       ],
@@ -1071,6 +1130,10 @@
         "li-shimin"
       ],
       "result": "李渊在长安即帝位，隋唐政权完成更替",
+      "causes": [
+        "jinyang-qibing",
+        "jiangdu-zhibian"
+      ],
       "aliases": [
         "tang-gai"
       ],
@@ -1104,6 +1167,9 @@
       "importance": 3,
       "year": 581,
       "yearAccuracy": "exact",
+      "placeIds": [
+        "changan"
+      ],
       "polity": [
         "sui"
       ],
@@ -1112,6 +1178,9 @@
         "yuwen-chan"
       ],
       "result": "杨坚受禅称帝，国号隋，北周亡，大一统重启",
+      "causes": [
+        "yuchijiong-zhiluan"
+      ],
       "aliases": [
         "杨坚代周称帝",
         "隋代北周",

@@ -57,7 +57,8 @@
     "yuanyou-genghua"
   ],
   "collections": [
-    "tang-song-ba-da-jia"
+    "tang-song-ba-da-jia",
+    "san-su"
   ],
   "sources": [
     {
@@ -195,6 +196,9 @@
         "song"
       ],
       "gender": "male",
+      "activePlaces": [
+        "fengxiang"
+      ],
       "lane": ""
     },
     {
@@ -244,6 +248,9 @@
       "yearNote": "熙宁二年二月庚子王安石参知政事，同月创置三司条例司。终点取元丰八年三月戊戌神宗崩，为 1085-04-01。新法成批废除在元祐，不放进本条终点。",
       "endYear": 1085,
       "endYearAccuracy": "exact",
+      "placeIds": [
+        "kaifeng"
+      ],
       "polity": [
         "song"
       ],
@@ -253,6 +260,9 @@
         "sima-guang"
       ],
       "result": "青苗、免役、保甲、保马、方田、市易等作为一套新法施行，至神宗死仍在；元丰五年改行新官制，仍属同一改革期。",
+      "consequences": [
+        "yuanyou-genghua"
+      ],
       "aliases": [
         "王安石变法",
         "熙丰新法",
@@ -302,6 +312,9 @@
       "yearNote": "高太后垂帘、神宗之死在元丰八年三月戊戌（1085-04-01），司马光同月后入朝，十月已罢方田。年号元祐与司马光任左仆射、八月罢青苗都在 1086。终点元祐八年九月戊寅太皇太后崩，为 1093-09-26。起点可系 1085 或 1086，不单取一边。",
       "endYear": 1093,
       "endYearAccuracy": "exact",
+      "placeIds": [
+        "kaifeng"
+      ],
       "polity": [
         "song"
       ],
@@ -311,6 +324,12 @@
         "zhao-xu-zhe"
       ],
       "result": "宣仁垂帘，旧党主政，青苗等新法被罢，熙丰班底退出政府。",
+      "causes": [
+        "xining-bianfa"
+      ],
+      "consequences": [
+        "shaosheng-shaoshu"
+      ],
       "aliases": [
         "元祐复辟旧法"
       ],
@@ -509,6 +528,9 @@
             "song"
           ],
           "gender": "male",
+          "activePlaces": [
+            "fengxiang"
+          ],
           "lane": ""
         },
         {
@@ -542,6 +564,41 @@
           "lane": ""
         }
       ]
+    },
+    {
+      "contractVersion": 1,
+      "id": "san-su",
+      "name": "三苏",
+      "category": "literature",
+      "summary": "父子同赴京师，靠欧阳修荐文结识新读者。兄弟分开后，苏辙写诗怀念同题过的墙壁，苏轼在中秋词里惦记弟弟。",
+      "featuredOrder": 13,
+      "listType": "traditional",
+      "dynasties": [
+        "song"
+      ],
+      "memberSearchTerms": [
+        "苏洵",
+        "苏明允",
+        "老泉",
+        "苏老泉",
+        "苏轼",
+        "苏子瞻",
+        "苏东坡",
+        "东坡居士",
+        "苏文忠",
+        "苏辙",
+        "苏子由",
+        "颍滨遗老",
+        "小苏",
+        "苏文定",
+        "欧阳修",
+        "欧阳永叔",
+        "醉翁",
+        "六一居士",
+        "欧阳文忠"
+      ],
+      "memberCount": 3,
+      "featuredMembers": []
     }
   ]
 }

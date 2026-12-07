@@ -12,6 +12,8 @@ yearAccuracy: exact
 yearNote: 太初元年八月，《汉书·武帝纪》「遣贰师将军李广利发天下谪民西征大宛」。初征失利还屯敦煌，太初四年（前101）再征破大宛，本条以首发之年为轴点，不设 endYear。
 place: 大宛
 placeNow: 今乌兹别克斯坦费尔干纳盆地一带
+placeIds:
+  - dunhuang
 belligerents:
   - han
   - xiyu

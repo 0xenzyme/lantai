@@ -21,6 +21,8 @@ people:
   - li-zong
   - wo-kuo-tai
 result: 宋军一度进入汴、洛，粮尽兵溃，退回，宋蒙随即转入战争。
+causes:
+  - caizhou-zhizhan
 aliases:
   - 端平北伐
   - 三京之役

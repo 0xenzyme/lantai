@@ -19,6 +19,8 @@ belligerents:
 people:
   - qian-long
 result: 获达瓦齐，准部平
+consequences:
+  - huibu-zhanzheng
 sources:
   - work: 清史稿
     part: 卷十一

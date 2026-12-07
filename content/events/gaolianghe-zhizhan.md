@@ -12,6 +12,8 @@ year: 979
 yearAccuracy: exact
 yearNote: 宋史与辽史都系于七月癸未。宋太平兴国四年、辽乾亨元年，同是979。battle 不写 endYear。
 place: 高梁河
+placeIds:
+  - beijing
 belligerents:
   - song
   - liao
@@ -19,6 +21,8 @@ people:
   - zhao-guangyi
   - yelv-xiuge
 result: 宋师败绩，次日班师。辽方记休哥、斜轸横击，宋主仅以身免。燕云未入宋。
+causes:
+  - mie-beihan
 aliases:
   - 高梁河之败
   - 幽州之战

@@ -12,6 +12,8 @@ yearNote: 开皇元年（581）诏高颎、杨素等更定新律；三年（583�
 endYear: 583
 endYearAccuracy: exact
 endYearNote: 开皇三年定本十二卷五百条，据《隋書》卷二五 刑法志系年。
+placeIds:
+  - changan
 polity:
   - sui
 people:

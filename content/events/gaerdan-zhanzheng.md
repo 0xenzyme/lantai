@@ -13,6 +13,8 @@ yearAccuracy: exact
 yearNote: 康熙二十九年征厄鲁特，三十六年噶尔丹仰药死。
 endYear: 1697
 endYearAccuracy: exact
+placeIds:
+  - mobei
 belligerents:
   - qing
   - mongol

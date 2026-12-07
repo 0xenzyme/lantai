@@ -13,6 +13,10 @@ yearAccuracy: exact
 yearNote: 崇祯元年陕西流贼大起，顺治二年闰六月李自成自缢。
 endYear: 1645
 endYearAccuracy: exact
+placeIds:
+  - changan
+  - luoyang
+  - beijing
 belligerents:
   - ming
   - minbian
@@ -22,6 +26,8 @@ commanders:
   - id: zhang-xianzhong
     side: minbian
 result: 李自成自缢，清史稿写贼党悉平
+consequences:
+  - jiashen-zhibian
 aliases:
   - 流贼
   - 李自成起兵

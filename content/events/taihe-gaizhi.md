@@ -11,6 +11,8 @@ yearAccuracy: exact
 yearNote: 班俸禄（太和八年 484）→均田令（九年 485）→立三长（十年 486），三步成套。
 endYear: 486
 endYearAccuracy: exact
+placeIds:
+  - datong
 polity:
   - bei
 people:

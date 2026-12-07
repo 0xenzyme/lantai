@@ -11,6 +11,8 @@ yearAccuracy: exact
 yearNote: 宋绍兴十一年立盟书，续资系于十一月：淮水中流、割唐邓、银绢各二十五万。金皇统二年二月曹勋许同样岁币和画淮，三月册宋帝，四月以臣宋告中外。不把整约收成无说明的1142。
 endYear: 1142
 endYearAccuracy: exact
+placeIds:
+  - hangzhou
 polity:
   - song
   - jin-chao

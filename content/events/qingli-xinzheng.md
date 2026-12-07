@@ -11,6 +11,8 @@ yearAccuracy: exact
 yearNote: 庆历三年九月开天章阁，范仲淹上十事；五年正月乙酉范仲淹、富弼罢，为 1045-02-17。
 endYear: 1045
 endYearAccuracy: exact
+placeIds:
+  - kaifeng
 polity:
   - song
 people:
@@ -20,6 +22,8 @@ people:
   - ou-yangxiu
   - zhao-zhen
 result: 十事大多颁行，府兵法未行；主持者于庆历五年正月罢职，新法停废。
+causes:
+  - qingli-songxia-zhanzheng
 aliases:
   - 庆历革新
   - song-qingli

@@ -16,6 +16,10 @@ people:
   - li-hongzhang
   - guang-xu
 result: 马关和约成
+causes:
+  - jiawu-zhanzheng
+consequences:
+  - wuxu-bianfa
 aliases:
   - 马关和约
 sources:

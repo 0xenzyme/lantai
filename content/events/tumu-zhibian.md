@@ -12,6 +12,9 @@ year: 1449
 yearAccuracy: exact
 yearNote: 正统十四年八月壬戌。次土木之日两卷异：卷十作「辛酉次土木被围，壬戌师溃」，卷三百四作「壬戌始次土木」；师溃同在壬戌，事件年 1449 不受影响。
 place: 土木堡
+placeIds:
+  - datong
+  - beijing
 belligerents:
   - ming
   - mongol
@@ -24,6 +27,8 @@ people:
   - yu-qian
   - wang-zhen-ming
 result: 明军大溃，英宗被俘
+consequences:
+  - beijing-baowei
 aliases:
   - 土木堡
   - ming-tumu

@@ -10,6 +10,8 @@ importance: 2
 year: 526
 yearAccuracy: approx
 yearNote: 编成无确切纪年，通说在普通年间至中大通三年（531 萧统卒）之间，取约 526。
+placeIds:
+  - nanjing
 polity:
   - nan
 people:

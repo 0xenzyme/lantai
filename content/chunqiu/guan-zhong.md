@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -645
 deathAccuracy: approx
 deathNote: 《春秋左传正义》记鲁庄公九年齐小白入齐，《史记·齐太公世家》将此事系于桓公元年，又记桓公四十一年管仲卒。按鲁庄公九年通常对应前685年的纪年换算，约卒于前645年；原典未直接记公元前年份。
+activePlaces:
+  - linzi
 title: 齐桓公相
 tags:
   - 齐国

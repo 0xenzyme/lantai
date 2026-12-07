@@ -12,11 +12,15 @@ yearNote: 太康元年（280）灭吴统一、改元大赦起；「太康」纪�
 endYear: 289
 endYearAccuracy: approx
 endYearNote: 下限取武帝末年（289/290 太熙之际），无明确事件节点，故 approx。
+placeIds:
+  - luoyang
 polity:
   - jin
 people:
   - sima-yan
 result: 统一后近十年轻徭薄赋、社会安定、人口回升，为西晋唯一承平盛世
+causes:
+  - jin-mie-wu-zhizhan
 tags:
   - golden-age
   - governance

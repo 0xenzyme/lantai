@@ -9,6 +9,8 @@ importance: 1
 year: 907
 yearAccuracy: exact
 yearNote: 口径：取 907 年四月辛未后梁封马殷楚王为主锚点（通鉴卷266；新五代史卷66"梁太祖即位……封楚王"），与吴越（907 封王）口径统一；927 年六月丙申后唐封楚国王，仪制始备（通鉴卷275）。若采"封国王年"口径可改 year=927，两步均已核验在案。
+placeIds:
+  - changsha
 polity:
   - shiguo
 people:

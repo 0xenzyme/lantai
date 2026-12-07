@@ -13,6 +13,8 @@ endYear: 1293
 endYearAccuracy: exact
 place: 会通河
 placeNow: 今山东临清至东平，南以北接泗、北以南接卫
+placeIds:
+  - beijing
 polity:
   - yuan
 people:

@@ -14,6 +14,8 @@ yearNote: 贞祐二年（1214）李全起于潍州，杨安儿之众盛于山东
 endYear: 1231
 endYearAccuracy: approx
 endYearNote: 绍定四年（1231）李全败死于扬州，红袄余众离散；此前杨安儿、刘二祖两支已先后败亡。
+placeIds:
+  - yangzhou
 polity:
   - jin-chao
 result: 山东义军蹂躏金之腹心，金腹背受敌而亡形日著

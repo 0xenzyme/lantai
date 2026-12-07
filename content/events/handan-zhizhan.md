@@ -36,6 +36,8 @@ people:
   - bai-qi
   - huang-xie
 result: 秦围邯郸三年不下，信陵君窃符、楚春申君来援，秦军大败而退
+causes:
+  - changping-zhizhan
 sources:
   - work: 资治通鉴
     part: 卷五

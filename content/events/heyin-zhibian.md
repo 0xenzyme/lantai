@@ -10,6 +10,9 @@ year: 528
 yearAccuracy: exact
 place: 河阴
 placeNow: 今河南孟津北
+placeIds:
+  - luoyang
+  - taiyuan
 polity:
   - bei
 people:
@@ -18,6 +21,8 @@ people:
   - yuan-ziyou
   - yuan-xu
 result: 王公朝士二千余人被屠，北魏皇权为尔朱氏所制
+consequences:
+  - chenqingzhi-beifa
 aliases:
   - nb-heyin
 sources:

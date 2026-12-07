@@ -13,6 +13,9 @@ yearAccuracy: exact
 yearNote: 《左傳·定公五年》「申包胥以秦師至。秦子蒲、子虎帥車五百乘以救楚」；《史記·楚世家》昭王十一年（前505）六月「敗呉於稷」。定公五年＝前505。
 place: 沂、稷、軍祥（楚地）
 placeNow: 今湖北北部襄阳—随州一线（沂、稷、军祥细部地望有异说）
+placeIds:
+  - fengxiang
+  - jiangling
 belligerents:
   - qin
   - chu

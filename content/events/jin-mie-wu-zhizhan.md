@@ -14,6 +14,10 @@ yearNote: 《晋书·武帝纪》：咸宁五年十一月大举伐吴，遣六�
 endYear: 280
 endYearAccuracy: exact
 endYearNote: 太康元年三月壬寅（280 年 5 月 1 日）王濬舟师入建邺石头，孙皓面缚舆榇出降，吴亡，改元太康大赦。
+placeIds:
+  - jiangling
+  - wuchang
+  - nanjing
 belligerents:
   - jin
   - wu
@@ -32,6 +36,8 @@ people:
   - zhang-hua
   - wang-rong
 result: 六路并进，王濬水军先入石头受降，孙皓出降，吴亡；三国鼎立终结，汉末以来近百年的分裂重归统一
+consequences:
+  - taikang-zhizhi
 tags:
   - war
   - unification

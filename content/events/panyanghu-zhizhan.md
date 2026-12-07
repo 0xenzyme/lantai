@@ -27,6 +27,8 @@ people:
   - zhu-yuanzhang
   - zhang-shicheng
 result: 友谅败死，其地为元璋所并；东南之敌一，而明之兴基于此
+consequences:
+  - hongwu-chengdi
 aliases:
   - 鄱阳湖水战
 sources:

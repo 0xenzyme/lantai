@@ -9,12 +9,17 @@ catalogs:
 importance: 3
 year: 618
 yearAccuracy: exact
+placeIds:
+  - changan
 polity:
   - tang
 people:
   - li-yuan
   - li-shimin
 result: 李渊在长安即帝位，隋唐政权完成更替
+causes:
+  - jinyang-qibing
+  - jiangdu-zhibian
 aliases:
   - tang-gai
 sources:

@@ -33,6 +33,9 @@
   "events": [
     "tuien-ling"
   ],
+  "collections": [
+    "wenjing-zhizhi"
+  ],
   "sources": [
     {
       "work": "汉书",
@@ -131,6 +134,9 @@
         "zhu-fu-yan"
       ],
       "result": "诸侯王分邑子弟，王国逐代析为侯国，不削而自弱，藩国始分",
+      "causes": [
+        "qiguo-zhi-luan"
+      ],
       "aliases": [
         "推恩诏",
         "推恩之令",
@@ -155,5 +161,44 @@
       ]
     }
   ],
-  "collectionRecords": []
+  "collectionRecords": [
+    {
+      "contractVersion": 1,
+      "id": "wenjing-zhizhi",
+      "name": "文景之治",
+      "category": "politics",
+      "summary": "文帝减免田租时，贾谊已在问：诸侯国太大，朝廷如何约束？到景帝采纳晁错的削地之议，这道难题从朝议变成了战事。",
+      "tags": [
+        "西汉",
+        "田租",
+        "诸侯王",
+        "削藩"
+      ],
+      "featuredOrder": 19,
+      "listType": "curated",
+      "dynasties": [
+        "western-han"
+      ],
+      "memberSearchTerms": [
+        "刘恒",
+        "汉文帝",
+        "代王",
+        "孝文皇帝",
+        "刘启",
+        "汉景帝",
+        "孝景皇帝",
+        "贾谊",
+        "贾太傅",
+        "贾生",
+        "贾长沙",
+        "晁错",
+        "晁御史",
+        "鼂错",
+        "周亚夫",
+        "条侯"
+      ],
+      "memberCount": 5,
+      "featuredMembers": []
+    }
+  ]
 }

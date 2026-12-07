@@ -9,6 +9,8 @@ importance: 1
 year: 564
 yearAccuracy: exact
 yearNote: 河清三年（564）三月“以律令班下”，《北齐律》十二篇颁行，同时重定均田、赋役之制。
+placeIds:
+  - taiyuan
 polity:
   - bei
 result: 《北齐律》颁行，为隋《开皇律》与唐律的直接蓝本

@@ -11,6 +11,9 @@ yearAccuracy: exact
 yearNote: 永乐十八年九月下诏，自明年改北京为京师。十一月诏天下。改称落在永乐十九年。
 endYear: 1421
 endYearAccuracy: exact
+placeIds:
+  - nanjing
+  - beijing
 polity:
   - ming
 people:

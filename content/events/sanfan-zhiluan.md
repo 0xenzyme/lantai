@@ -12,6 +12,10 @@ yearAccuracy: exact
 yearNote: 康熙十二年十二月吴三桂反。
 endYear: 1681
 endYearAccuracy: exact
+placeIds:
+  - guangzhou
+  - fuzhou
+  - changsha
 polity:
   - qing
 people:

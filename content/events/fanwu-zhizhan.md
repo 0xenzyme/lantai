@@ -11,6 +11,9 @@ year: -232
 yearAccuracy: exact
 yearNote: 《史記·趙世家》幽繆王遷四年（前232）：「秦攻番吾，李牧與之戰，卻之」；《資治通鑑》卷6始皇十五年（前232）：「王大興師伐趙，一軍抵鄴，一軍抵太原，取狼孟；遇李牧〔於番吾，秦師敗〕還」。
 place: 番吾
+placeIds:
+  - yecheng
+  - taiyuan
 belligerents:
   - qin
   - zhao

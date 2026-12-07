@@ -12,6 +12,9 @@ year: 840
 yearAccuracy: exact
 endYear: 843
 endYearAccuracy: exact
+placeIds:
+  - mobei
+  - datong
 belligerents:
   - tang
   - huihu

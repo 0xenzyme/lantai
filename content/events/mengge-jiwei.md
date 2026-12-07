@@ -9,6 +9,8 @@ importance: 2
 year: 1251
 yearAccuracy: exact
 yearNote: 元史作六月即位于斡难河，大会之地又作阔帖兀阿阑。续资作莽赉扣即位于库腾敖拉。年份没有异说。
+placeIds:
+  - mobei
 polity:
   - mongol
 people:

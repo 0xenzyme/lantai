@@ -23,6 +23,8 @@ commanders:
 people:
   - zhu-qiyu
 result: 也先退走，北京未破
+causes:
+  - tumu-zhibian
 aliases:
   - 北京保卫
 sources:

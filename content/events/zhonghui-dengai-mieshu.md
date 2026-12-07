@@ -12,6 +12,9 @@ year: 263
 yearAccuracy: exact
 place: 剑阁、阴平
 placeNow: 今四川剑阁与甘肃文县一带
+placeIds:
+  - chengdu
+  - hanzhong
 belligerents:
   - wei
   - shu

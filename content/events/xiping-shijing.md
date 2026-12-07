@@ -10,6 +10,8 @@ year: 175
 yearAccuracy: exact
 endYear: 183
 endYearAccuracy: exact
+placeIds:
+  - luoyang
 polity:
   - han
 people:

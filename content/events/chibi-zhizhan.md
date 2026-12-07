@@ -26,6 +26,10 @@ commanders:
 people:
   - zhuge-liang
 result: 孙刘联军火攻大破曹军，三分之势始定
+causes:
+  - changban-zhizhan
+consequences:
+  - nanjun-zhizhan
 sources:
   - work: 三国志
     part: 吴书 · 周瑜传

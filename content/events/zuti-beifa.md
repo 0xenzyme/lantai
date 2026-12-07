@@ -16,6 +16,8 @@ endYearAccuracy: exact
 endYearNote: 大兴四年（321）九月壬寅，镇西将军、豫州刺史祖逖卒（《晋书·元帝纪》）；本传云'俄卒于雍丘，时年五十六'，北伐随之中止。
 place: 谯城
 placeNow: 今安徽亳州一带
+placeIds:
+  - zhenjiang
 belligerents:
   - jin
   - shiliuguo

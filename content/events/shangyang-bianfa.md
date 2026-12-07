@@ -12,11 +12,15 @@ yearNote: 初令系年三说并存：《通鉴》卷二系于显王十年（前3
 endYear: -350
 endYearAccuracy: approx
 endYearNote: 终年据：初令系年三说并存：《通鉴》卷二系于显王十年（前359，即孝公三年议法后颁令），《史记·秦本纪》孝公三年（前359）议法「
+placeIds:
+  - xianyang
 polity:
   - qin
 people:
   - shang-yang
   - ying-quliang
+causes:
+  - likui-bianfa
 aliases:
   - 商鞅两次变法
   - 徙木立信

@@ -266,8 +266,33 @@ function dynastyTopics(data: PipelineData, dynastyId: string): string[] {
     .map((topic) => topic.meta.id);
 }
 
+function personMatchesEraWindow(person: RegistryPerson, dynasty: { from: number; to: number }): boolean {
+  if (person.birth !== undefined && person.death !== undefined) {
+    return person.birth <= dynasty.to && person.death >= dynasty.from;
+  }
+  if (person.death !== undefined) {
+    return person.death >= dynasty.from && person.death <= dynasty.to + 40;
+  }
+  if (person.birth !== undefined) {
+    return person.birth <= dynasty.to && person.birth >= dynasty.from - 80;
+  }
+  return false;
+}
+
 function eraPeople(data: PipelineData, topics: Topic[], dynastyId: string): Person[] {
   const topicIds = new Set(dynastyTopics(data, dynastyId));
+  if (topicIds.size === 0) {
+    const dynasty = data.dynasties.find((item) => item.id === dynastyId);
+    const founderIds = new Set(data.dynastyProfiles.get(dynastyId)?.founders?.map((founder) => founder.id));
+    return [...data.people.values()]
+      .filter(
+        (person) =>
+          founderIds.has(person.id) ||
+          (Boolean(person.polity?.includes(dynastyId)) && (!dynasty || personMatchesEraWindow(person, dynasty))),
+      )
+      .sort((left, right) => (left.birth ?? Infinity) - (right.birth ?? Infinity) || left.id.localeCompare(right.id))
+      .map(personCard);
+  }
   const seen = new Set<string>();
   const people: Person[] = [];
   for (const topic of topics) {

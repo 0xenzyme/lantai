@@ -13,6 +13,8 @@ yearAccuracy: exact
 yearNote: 金史天会三年十月甲辰诏诸将伐宋，为 1125-11-03。宋纪把分道入攻、禅位写在宣和七年十二月：己酉为 1126-01-07，庚申禅位为 1126-01-18，辛酉钦宗即位为 1126-01-19。起点取金军受诏出兵的 1125，不取已经入 1126 的禅位日。终点靖康二年四月庚申朔二帝北迁，为 1127-05-13。
 endYear: 1127
 endYearAccuracy: exact
+placeIds:
+  - kaifeng
 belligerents:
   - song
   - jin-chao
@@ -24,6 +26,8 @@ people:
   - li-gang
   - chong-shidao
 result: 金军两路攻入，开封陷落，徽钦二帝北迁，北宋灭亡。
+consequences:
+  - nansong-jianli
 aliases:
   - 靖康之难
   - 靖康之祸

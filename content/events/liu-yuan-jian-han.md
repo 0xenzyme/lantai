@@ -11,6 +11,8 @@ yearAccuracy: exact
 yearNote: 永兴元年（304）。《晋书·刘元海载记》：「永興元年，元海乃為壇於南郊，僭即漢王位……年號元熙」；《惠帝纪》系于冬十一月，《十六国春秋》作十月，月份小异而年份无异。国号汉，史家后称汉赵/前赵（319 年刘曜徙都长安改号赵），polity 按 brief 用 shiliuguo。
 place: 左国城
 placeNow: 今山西离石北
+placeIds:
+  - yecheng
 polity:
   - shiliuguo
 people:
@@ -18,6 +20,8 @@ people:
   - wang-mi
   - shi-le
 result: 匈奴刘渊据离石、左国城称汉王，建国号汉（史称汉赵/前赵），成为此后覆灭西晋的主力，十六国之局自此开启
+causes:
+  - baxia-zhiluan
 tags:
   - state-founding
   - xiongnu

@@ -14,6 +14,8 @@ endYear: 1512
 endYearAccuracy: exact
 place: 霸州
 placeNow: 今河北霸州
+placeIds:
+  - yangzhou
 polity:
   - ming
 people:

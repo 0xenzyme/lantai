@@ -20,6 +20,8 @@ people:
   - sima-rui
   - wang-dao
 result: 西晋亡后晋室在江左重建，东晋立（317/318–420），司马睿为元帝，王导辅政
+causes:
+  - xijin-miwang
 tags:
   - dynasty-change
   - gate-clan

@@ -203,7 +203,9 @@ test('M4 Chrome 内容发现、返回、四档视口、异常与年表回归', {
   assert.equal(await page.locator('.lt-era-card').count(), 1);
   await page.goto(`${origin}/collections?category=thought`);
   await ready(page, '.lt-collection-card');
-  await page.locator('.lt-collection-card .lt-card-primary').click({ position: { x: 8, y: 8 } });
+  await page
+    .locator('.lt-collection-card .lt-card-primary[href="/collections/rujia-chuancheng"]')
+    .click({ position: { x: 8, y: 8 } });
   await ready(page, '.lt-collection-page');
   await page.locator('[data-return-fallback]').click();
   await ready(page, '.lt-collection-card');

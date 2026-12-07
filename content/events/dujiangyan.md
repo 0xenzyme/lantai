@@ -9,6 +9,8 @@ importance: 2
 year: -256
 yearAccuracy: approx
 yearNote: 《史记·河渠书》载「蜀守冰鑿離碓，辟沫水之害，穿二江成都之中」未系年；通说取秦昭襄王五十一年（约前256）李冰主持修建（光明网等通说源）。
+placeIds:
+  - chengdu
 polity:
   - qin
 aliases:

@@ -17,6 +17,8 @@ birth: 1037
 birthAccuracy: exact
 death: 1101
 deathAccuracy: exact
+activePlaces:
+  - fengxiang
 title: 东坡居士，宋代文豪与书画全才
 tags:
   - 宋

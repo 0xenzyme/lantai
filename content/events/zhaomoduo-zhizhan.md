@@ -12,6 +12,8 @@ year: 1696
 yearAccuracy: exact
 yearNote: 康熙三十五大败噶尔丹于昭莫多。
 place: 昭莫多
+placeIds:
+  - mobei
 belligerents:
   - qing
   - mongol

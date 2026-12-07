@@ -9,12 +9,16 @@ importance: 3
 year: 1912
 yearAccuracy: approx
 yearNote: 宣统三年十二月诏书遂逊位。十二月已入1912。
+placeIds:
+  - beijing
 polity:
   - qing
 people:
   - xuan-tong
   - yuan-shikai
 result: 清帝遂逊位
+causes:
+  - wuchang-qiyi
 aliases:
   - 清帝退位
 sources:

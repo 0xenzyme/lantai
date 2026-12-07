@@ -9,6 +9,8 @@ importance: 3
 year: -685
 yearAccuracy: exact
 yearNote: 春秋经庄公九年「齊小白入於齊」（前685）；史记齐世家：无知弑襄公（前686）后小白自莒先入，高傒立之为桓公，鲁纳公子纠失败（乾时之战、杀子纠），鲍叔牙荐管仲为相。经传与史记一致。
+placeIds:
+  - linzi
 polity:
   - qi
 people:

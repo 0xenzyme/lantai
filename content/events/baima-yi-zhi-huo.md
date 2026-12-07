@@ -14,6 +14,8 @@ people:
   - zhu-wen
   - li-chu
 result: 朱温诛杀朝臣三十余人，唐廷中央官僚体系被摧毁
+consequences:
+  - zhu-wen-dai-tang
 aliases:
   - 白马之祸
 sources:

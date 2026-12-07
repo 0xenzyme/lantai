@@ -17,6 +17,8 @@ people:
   - liu-che
   - zhu-fu-yan
 result: 诸侯王分邑子弟，王国逐代析为侯国，不削而自弱，藩国始分
+causes:
+  - qiguo-zhi-luan
 aliases:
   - 推恩诏
   - 推恩之令

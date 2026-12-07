@@ -27,6 +27,9 @@ commanders:
 people:
   - xiong-xin
 result: 项羽破釜沉舟九战绝甬道，杀苏角、虏王离，涉间自焚；章邯寻降，秦军主力覆灭。
+consequences:
+  - qin-miewang
+  - hanwang-fengjian
 aliases:
   - 鉅鹿之战
   - 破釜沉舟

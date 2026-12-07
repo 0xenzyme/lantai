@@ -19,6 +19,8 @@ people:
   - ying-zheng
 result: 内史腾虏韩王安，以韩地为颍川郡，六国第一个出局
 parent: qin-mie-liuguo
+consequences:
+  - qin-yitong
 sources:
   - work: 史记
     part: 卷六·卷006）

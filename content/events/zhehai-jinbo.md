@@ -9,6 +9,8 @@ importance: 2
 year: 1757
 yearAccuracy: exact
 yearNote: 乾隆二十二年申禁洋船收泊浙海，令回粤贸易。
+placeIds:
+  - guangzhou
 polity:
   - qing
 people:

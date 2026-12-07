@@ -5,7 +5,7 @@ display: 元好问
 profile: full
 gender: male
 polity:
-  - liao-jin
+  - jin-chao
   - yuan
 categories:
   - literature

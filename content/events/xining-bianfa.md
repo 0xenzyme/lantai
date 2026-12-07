@@ -11,6 +11,8 @@ yearAccuracy: exact
 yearNote: 熙宁二年二月庚子王安石参知政事，同月创置三司条例司。终点取元丰八年三月戊戌神宗崩，为 1085-04-01。新法成批废除在元祐，不放进本条终点。
 endYear: 1085
 endYearAccuracy: exact
+placeIds:
+  - kaifeng
 polity:
   - song
 people:
@@ -18,6 +20,8 @@ people:
   - zhao-xu
   - sima-guang
 result: 青苗、免役、保甲、保马、方田、市易等作为一套新法施行，至神宗死仍在；元丰五年改行新官制，仍属同一改革期。
+consequences:
+  - yuanyou-genghua
 aliases:
   - 王安石变法
   - 熙丰新法

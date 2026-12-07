@@ -5,7 +5,7 @@ display: 完颜晟
 profile: full
 gender: male
 polity:
-  - liao-jin
+  - jin-chao
 birth: 1075
 birthAccuracy: exact
 death: 1135

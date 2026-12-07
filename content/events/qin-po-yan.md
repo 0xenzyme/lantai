@@ -24,6 +24,10 @@ people:
   - ying-zheng
 result: 王翦破燕代联军于易水之西，拔蓟城，燕王喜走辽东
 parent: qin-mie-liuguo
+causes:
+  - jingke-ciqin
+consequences:
+  - qin-mie-yan
 sources:
   - work: 资治通鉴
     part: 卷七

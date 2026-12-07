@@ -35,6 +35,8 @@ people:
   - xie-yan
   - liu-laozhi
 result: 东晋以少胜多，前秦瓦解、北方复乱，南北对峙延续至刘宋代晋
+consequences:
+  - xiexuan-beifa
 tags:
   - battle
   - 南北对峙

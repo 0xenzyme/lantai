@@ -213,6 +213,9 @@
       "year": 1368,
       "yearAccuracy": "exact",
       "yearNote": "至正二十八年、洪武元年正月乙亥。续资标题写一三六八年。八月徐达入大都已发布为 dadu-xianluo，不并入本条。",
+      "placeIds": [
+        "nanjing"
+      ],
       "polity": [
         "ming"
       ],
@@ -220,6 +223,9 @@
         "zhu-yuanzhang"
       ],
       "result": "定国号曰明，建元洪武",
+      "causes": [
+        "panyanghu-zhizhan"
+      ],
       "aliases": [
         "朱元璋称帝",
         "建国号明"
@@ -259,6 +265,11 @@
       "yearNote": "建文元年七月举兵，建文四年六月金川门、即位。",
       "endYear": 1402,
       "endYearAccuracy": "exact",
+      "placeIds": [
+        "beijing",
+        "jinan",
+        "nanjing"
+      ],
       "polity": [
         "ming"
       ],
@@ -348,6 +359,10 @@
       "yearAccuracy": "exact",
       "yearNote": "正统十四年八月壬戌。次土木之日两卷异：卷十作「辛酉次土木被围，壬戌师溃」，卷三百四作「壬戌始次土木」；师溃同在壬戌，事件年 1449 不受影响。",
       "place": "土木堡",
+      "placeIds": [
+        "datong",
+        "beijing"
+      ],
       "belligerents": [
         "ming",
         "mongol"
@@ -367,6 +382,9 @@
         "wang-zhen-ming"
       ],
       "result": "明军大溃，英宗被俘",
+      "consequences": [
+        "beijing-baowei"
+      ],
       "aliases": [
         "土木堡",
         "ming-tumu",
@@ -455,7 +473,9 @@
     }
   ],
   "collections": [
-    "kai-guo-huang-di"
+    "kai-guo-huang-di",
+    "mingdai-neige-shoufu",
+    "songming-lixue"
   ],
   "collectionRecords": [
     {
@@ -652,6 +672,85 @@
           "lane": ""
         }
       ]
+    },
+    {
+      "contractVersion": 1,
+      "id": "mingdai-neige-shoufu",
+      "name": "明代内阁首辅",
+      "category": "politics",
+      "summary": "杨廷和屡次封还御批，夏言却因河套之议获罪；同在内阁，能否影响政务，既看谁拟答章奏，也看皇帝肯不肯采纳。",
+      "tags": [
+        "明代内阁",
+        "大礼议",
+        "票拟",
+        "赋役"
+      ],
+      "featuredOrder": 21,
+      "listType": "curated",
+      "dynasties": [
+        "ming"
+      ],
+      "memberSearchTerms": [
+        "杨廷和",
+        "介夫",
+        "夏言",
+        "严嵩",
+        "徐阶",
+        "子升",
+        "高拱",
+        "张居正",
+        "张叔大"
+      ],
+      "memberCount": 6,
+      "featuredMembers": []
+    },
+    {
+      "contractVersion": 1,
+      "id": "songming-lixue",
+      "name": "宋明理学",
+      "category": "thought",
+      "summary": "学做圣贤，该先向事物求理，还是先从本心下手？从二程问学、朱陆鹅湖相会，读到王守仁在龙场重新思考「格物致知」。",
+      "tags": [
+        "理学",
+        "心学",
+        "格物致知",
+        "鹅湖之会"
+      ],
+      "featuredOrder": 22,
+      "listType": "curated",
+      "dynasties": [
+        "song",
+        "ming"
+      ],
+      "memberSearchTerms": [
+        "周敦颐",
+        "周茂叔",
+        "周敦实",
+        "濂溪先生",
+        "元公",
+        "程颢",
+        "程伯淳",
+        "明道先生",
+        "程纯公",
+        "程颐",
+        "程正叔",
+        "伊川先生",
+        "程正公",
+        "朱熹",
+        "朱元晦",
+        "朱晦庵",
+        "朱文公",
+        "朱子",
+        "陆九渊",
+        "陆子静",
+        "象山先生",
+        "陆象山",
+        "陆文安",
+        "王守仁",
+        "王阳明"
+      ],
+      "memberCount": 6,
+      "featuredMembers": []
     }
   ],
   "sources": [

@@ -15,6 +15,8 @@ people:
   - yang-guo-zhong
   - yang-yu-huan
 result: 禁军杀杨国忠并迫玄宗赐死杨贵妃，玄宗入蜀、太子北上灵武
+causes:
+  - anshi-zhiluan
 aliases:
   - tang-maiwu
   - 马嵬驿之变

@@ -32,7 +32,10 @@ test('全部断代产物通过运行时契约，推荐真实去重且朝代区�
   for (const id of ['kai-guo-huang-di', 'tang-song-ba-da-jia', 'zhen-guan-ming-chen']) {
     assert.ok(tang.collections.includes(id), id);
   }
-  assert.deepEqual(read<EraDetail>('public/data/eras/three-kingdoms.json').collections, ['san-cao']);
+  const threeKingdomsCollections = read<EraDetail>('public/data/eras/three-kingdoms.json').collections;
+  for (const id of ['san-cao', 'caowei-wuzi-liangjiang', 'shuhan-wuhujiang']) {
+    assert.ok(threeKingdomsCollections.includes(id), id);
+  }
   assert.equal(read<EraDetail>('public/data/eras/xia.json').collections.length, 0);
 });
 

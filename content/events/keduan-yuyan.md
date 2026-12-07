@@ -9,6 +9,8 @@ importance: 2
 year: -722
 yearAccuracy: exact
 yearNote: 春秋经隐公元年「夏，五月，鄭伯克段于鄢」（隐公元年＝前722）；史记郑世家系段袭郑于庄公二十二年（庄公元年＝前761起算与鲁纪年并行不悖，袭郑即隐公元年）。经传一致。
+placeIds:
+  - xingyang
 polity:
   - zheng
 people:

@@ -11,6 +11,8 @@ year: 1206
 yearAccuracy: exact
 yearNote: 金泰和六年。元史作九游白旗、斡难河、成吉思皇帝。续资作九进、鄂诺河、青吉斯皇帝。年份没有异说。
 place: 斡难河
+placeIds:
+  - mobei
 polity:
   - mongol
 people:

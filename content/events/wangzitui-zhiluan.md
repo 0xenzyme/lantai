@@ -11,6 +11,8 @@ yearAccuracy: exact
 yearNote: 左传庄公十九至二十一年（前675—前673）：庄公十九年五大夫奉子颓伐惠王不克、子颓居王所，庄公二十一年郑伯与虢叔纳王、杀子颓及五大夫；史记周本纪系惠王二年至四年，两者一致。
 endYear: -673
 endYearAccuracy: exact
+placeIds:
+  - luoyang
 polity:
   - zhou
   - zheng

@@ -15,6 +15,8 @@ polity:
 people:
   - xian-feng
 result: 定和约五十六款
+causes:
+  - yapian-zhanzheng-xianfeng
 aliases:
   - 天津条约
 sources:

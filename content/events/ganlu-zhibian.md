@@ -8,6 +8,8 @@ catalogs:
 importance: 3
 year: 835
 yearAccuracy: exact
+placeIds:
+  - changan
 polity:
   - tang
 result: 文宗诛宦官计划失败，宦官控制禁军与朝政进一步巩固

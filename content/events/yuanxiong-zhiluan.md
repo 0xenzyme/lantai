@@ -8,6 +8,8 @@ catalogs:
 importance: 1
 year: 453
 yearAccuracy: exact
+placeIds:
+  - nanjing
 polity:
   - nan
 people:

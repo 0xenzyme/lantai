@@ -11,6 +11,8 @@ year: 1519
 yearAccuracy: exact
 yearNote: 正德十四年六月丙子起兵，七月丁巳樵舍被擒。
 place: 樵舍
+placeIds:
+  - nanchang
 polity:
   - ming
 people:

@@ -9,6 +9,9 @@ importance: 1
 year: 934
 yearAccuracy: exact
 yearNote: 通鉴卷279系应顺元年（934）：二月己卯徙潞王从珂镇河东激变，三月五镇合兵围凤翔、潞王登城泣诉、诸军倒戈；四月癸酉太后废少帝为鄂王、甲戌令潞王即位、乙亥即位于柩前；旧五代史卷46同（"乙亥，监国赴西宫，柩前告奠即位"）。事件跨二至四月，用单年 point（year=934），跨月折叠于此。
+placeIds:
+  - fengxiang
+  - luoyang
 polity:
   - wudai
 people:

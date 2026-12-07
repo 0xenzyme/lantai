@@ -9,6 +9,8 @@ importance: 2
 year: 1625
 yearAccuracy: exact
 yearNote: 天启五年三月。
+placeIds:
+  - beijing
 polity:
   - ming
 people:

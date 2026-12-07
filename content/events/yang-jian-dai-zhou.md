@@ -8,12 +8,16 @@ catalogs:
 importance: 3
 year: 581
 yearAccuracy: exact
+placeIds:
+  - changan
 polity:
   - sui
 people:
   - yang-jian
   - yuwen-chan
 result: 杨坚受禅称帝，国号隋，北周亡，大一统重启
+causes:
+  - yuchijiong-zhiluan
 aliases:
   - 杨坚代周称帝
   - 隋代北周

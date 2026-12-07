@@ -13,6 +13,9 @@ yearAccuracy: exact
 yearNote: 永乐八年二月亲征起，永乐二十二年七月崩于榆木川止。丘福败于永乐七年，只作开战原因。
 endYear: 1424
 endYearAccuracy: exact
+placeIds:
+  - beijing
+  - mobei
 belligerents:
   - ming
   - mongol

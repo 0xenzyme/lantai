@@ -27,6 +27,15 @@ sources:
   - work: 后汉书
     part: 卷80下·列传·刘梁
     kind: classic
+works:
+  - id: liu-zhen-zeng-congdi
+    title: 赠从弟三首
+    kind: poetry
+    note: 第二首写山上松与谷中风，直到风霜最盛才点出松柏本性，把对从弟的期许留到篇末。
+    sources:
+      - work: 文选
+        part: 卷二十三·刘公干《赠从弟三首》
+        kind: classic
 experiences:
   - id: chengxiang-zhuoshu
     label: 辟为丞相掾属

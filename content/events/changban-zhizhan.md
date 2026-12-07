@@ -12,6 +12,8 @@ yearAccuracy: exact
 yearNote: 三国志·蜀书·先主传系建安十三年「及于当阳之长坂」，在九月曹操入荆州、刘备南撤之后；公历约208年9至10月。
 place: 长坂（当阳）
 placeNow: 今湖北当阳
+placeIds:
+  - xiangyang
 belligerents:
   - wei
   - shu
@@ -27,6 +29,8 @@ people:
   - zhao-yun
   - zhang-fei
 result: 曹操五千精骑一日一夜三百里追及刘备，备弃妻子与数十骑走；张飞二十骑据水断桥拒后，赵云保甘夫人刘禅得免
+consequences:
+  - chibi-zhizhan
 aliases:
   - 长坂坡
   - 当阳之败

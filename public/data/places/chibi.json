@@ -68,6 +68,12 @@
         "zhuge-liang"
       ],
       "result": "孙刘联军火攻大破曹军，三分之势始定",
+      "causes": [
+        "changban-zhizhan"
+      ],
+      "consequences": [
+        "nanjun-zhizhan"
+      ],
       "dynasties": [
         "eastern-han"
       ],
@@ -296,7 +302,8 @@
     }
   ],
   "collections": [
-    "san-cao"
+    "san-cao",
+    "chibi-zhizhan"
   ],
   "collectionRecords": [
     {
@@ -422,6 +429,47 @@
           "lane": ""
         }
       ]
+    },
+    {
+      "contractVersion": 1,
+      "id": "chibi-zhizhan",
+      "name": "赤壁之战",
+      "category": "military",
+      "summary": "鲁肃在长坂劝刘备与孙权并力，诸葛亮到柴桑求援。孙权决定出兵之后，才有周瑜与刘备在江上的合击。",
+      "tags": [
+        "汉末",
+        "孙刘联盟",
+        "荆州"
+      ],
+      "featuredOrder": 15,
+      "listType": "curated",
+      "dynasties": [
+        "eastern-han"
+      ],
+      "memberSearchTerms": [
+        "曹操",
+        "魏武帝曹操",
+        "曹孟德",
+        "魏武帝",
+        "孙权",
+        "吴大帝孙权",
+        "孙仲谋",
+        "吴大帝",
+        "刘备",
+        "汉昭烈帝刘备",
+        "刘玄德",
+        "汉昭烈帝",
+        "周瑜",
+        "周公瑾",
+        "周郎",
+        "鲁肃",
+        "鲁子敬",
+        "诸葛亮",
+        "诸葛孔明",
+        "武侯"
+      ],
+      "memberCount": 6,
+      "featuredMembers": []
     }
   ],
   "eraBreakdown": [

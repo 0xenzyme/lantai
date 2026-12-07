@@ -17,6 +17,9 @@ proponents:
     role: 采纳廷尉李斯之议，不立诸子为王，分天下为三十六郡
   - id: li-si
     role: 廷尉，两度议驳分封诸子之请，力主「海内为郡县，法令由一统」
+opponents:
+  - id: wang-wan
+    role: 秦统一后主张在燕、齐、荆等远地分封皇子，与李斯主张一律设郡县相左
 evolution:
   - era: 秦始皇二十六年
     year: -221
@@ -31,6 +34,8 @@ evolution:
 events:
   - junxian-zhi
   - qin-yitong
+collections:
+  - kai-guo-huang-di
 sources:
   - work: 史记
     part: 卷六·秦始皇本纪

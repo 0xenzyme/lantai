@@ -9,6 +9,8 @@ importance: 3
 year: 1861
 yearAccuracy: exact
 yearNote: 咸丰十一年肃顺处斩，养心殿垂帘听政。
+placeIds:
+  - beijing
 polity:
   - qing
 people:

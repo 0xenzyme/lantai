@@ -16,6 +16,8 @@ polity:
   - qin
 people:
   - ying-zheng
+consequences:
+  - qin-yitong
 aliases:
   - 郑国渠工程
   - 疲秦计

@@ -12,6 +12,9 @@ year: 1211
 yearAccuracy: exact
 endYear: 1234
 endYearAccuracy: exact
+placeIds:
+  - beijing
+  - kaifeng
 belligerents:
   - jin-chao
   - mongol
@@ -19,6 +22,8 @@ commanders:
   - id: tie-mu-zhen
     side: mongol
 result: 蒙古联宋灭金，金亡，蒙古据有中原
+consequences:
+  - jin-xuanzong-nanqian
 sources:
   - work: 元史
     part: 太祖本纪

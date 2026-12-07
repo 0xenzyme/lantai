@@ -14,6 +14,12 @@ yearAccuracy: exact
 yearNote: 起乾德元年平荆湖，止太平兴国四年五月北汉降。吴越纳土在这个跨度里，但是纳土，不挂成战役。南唐纳降日跨入976年，不改变战争的979终点。
 endYear: 979
 endYearAccuracy: exact
+placeIds:
+  - jiangling
+  - chengdu
+  - guangzhou
+  - nanjing
+  - taiyuan
 belligerents:
   - song
   - jingnan

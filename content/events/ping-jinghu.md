@@ -12,6 +12,8 @@ year: 963
 yearAccuracy: exact
 yearNote: 本纪用乾德元年追记正月出师、二月荆南归附、三月湖南平。改元在这年十一月。公历仍是963。同月完成，不写 endYear。
 place: 荆湖
+placeIds:
+  - jiangling
 belligerents:
   - song
   - jingnan

@@ -15,6 +15,8 @@ endYear: 976
 endYearAccuracy: disputed
 endYearNote: 开宝八年十一月乙未克昇州，合朔推算约在公历 976 年初；开宝八年常被标成 975。
 place: 昇州
+placeIds:
+  - nanjing
 belligerents:
   - song
   - nantang

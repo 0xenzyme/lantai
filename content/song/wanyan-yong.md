@@ -5,7 +5,7 @@ display: 完颜雍
 profile: full
 gender: male
 polity:
-  - liao-jin
+  - jin-chao
 categories:
   - monarch
 primary: monarch

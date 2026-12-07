@@ -5,7 +5,7 @@ display: 耶律延禧
 profile: full
 gender: male
 polity:
-  - liao-jin
+  - liao
 birth: 1075
 birthAccuracy: disputed
 birthNote: 生年异说：《遼史·卷30》不载生年，本纪作「以疾終，年五十有四」，据 1125 年卒上推约 1072，与台账所取 1075 不合，故标 disputed（raw/辽/遼史/卷30.md:17）。

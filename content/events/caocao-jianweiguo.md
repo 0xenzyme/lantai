@@ -20,6 +20,10 @@ people:
   - xun-you
   - dong-zhao
 result: 曹操受封魏公建魏公国于邺、置丞相以下百官，216进魏王，汉魏易代的前置建制完成
+causes:
+  - guandu-zhizhan
+consequences:
+  - caopi-shou-chan
 aliases:
   - 进爵魏公
   - 进爵魏王

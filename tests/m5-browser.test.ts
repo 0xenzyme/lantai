@@ -209,6 +209,7 @@ test('M5 Chrome 真实儒家传承、来源往返、键盘和响应式', { timeo
       '系列人物',
       '人物年表',
       '人物关系',
+      '相关纪事',
     ]);
     assert.equal(await page.locator('.lt-collection-member-list > li').count(), 3);
     assert.equal(await page.locator('.lt-collection-path > li').count(), 3);
@@ -304,9 +305,14 @@ test('M5 Chrome 真实儒家传承、来源往返、键盘和响应式', { timeo
     await page.setViewportSize({ width: 390, height: 560 });
     await page.goto(`${origin}/eras/spring-autumn?tab=collections`);
     await ready(page, '.lt-collection-card');
-    await page.evaluate(() => scrollTo({ top: 440, behavior: 'instant' }));
+    const eraCollectionLink = page.locator(
+      '.lt-collection-card .lt-card-primary[href="/collections/rujia-chuancheng"]',
+    );
+    const eraScrollTarget = await eraCollectionLink.evaluate((node) => node.getBoundingClientRect().top + scrollY);
+    await page.evaluate((top) => scrollTo({ top, behavior: 'instant' }), eraScrollTarget);
     const eraSourceScroll = await page.evaluate(() => scrollY);
-    await page.locator('.lt-collection-card .lt-card-primary').click();
+    assert.ok(eraSourceScroll > 0);
+    await eraCollectionLink.click();
     await ready(page, '.lt-collection-page');
     assert.equal(await page.evaluate(() => document.activeElement?.tagName), 'H1');
     await page.locator('[data-collection-tab="members"]').click();
@@ -339,6 +345,7 @@ test('M5 Chrome 真实儒家传承、来源往返、键盘和响应式', { timeo
     assert.equal(await page.locator('.lt-relation-graph-container').isHidden(), true);
     await page.goto(`${origin}/collections/not-a-collection`);
     await ready(page, '.lt-state-page');
+    await page.waitForFunction(() => document.querySelector('h1')?.textContent?.includes('未找到该群像系列'));
     assert.match(await page.locator('h1').innerText(), /未找到该群像系列/);
     let failCore = true;
     await page.route(`**/data/collections/rujia-chuancheng.json`, (route) =>

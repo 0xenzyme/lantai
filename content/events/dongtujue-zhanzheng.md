@@ -13,6 +13,8 @@ year: 629
 yearAccuracy: exact
 endYear: 630
 endYearAccuracy: exact
+placeIds:
+  - dingxiang
 belligerents:
   - tang
   - tujue

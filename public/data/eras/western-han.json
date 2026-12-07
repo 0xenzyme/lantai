@@ -165,6 +165,9 @@
         "han"
       ],
       "gender": "male",
+      "activePlaces": [
+        "hexi"
+      ],
       "lane": ""
     },
     {
@@ -241,6 +244,9 @@
         "guan-ying"
       ],
       "result": "楚军覆败，项羽自杀，楚汉战争结束",
+      "consequences": [
+        "han-jian-guo"
+      ],
       "aliases": [
         "qin-gaixia"
       ],
@@ -273,10 +279,16 @@
       "importance": 3,
       "year": -202,
       "yearAccuracy": "exact",
+      "placeIds": [
+        "changan"
+      ],
       "polity": [
         "han"
       ],
       "result": "刘邦即皇帝位，西汉政权建立",
+      "causes": [
+        "gaixia-zhizhan"
+      ],
       "dynasties": [
         "western-han"
       ],
@@ -307,6 +319,11 @@
       "importance": 3,
       "year": -154,
       "yearAccuracy": "exact",
+      "placeIds": [
+        "changan",
+        "shangqiu",
+        "linzi"
+      ],
       "polity": [
         "han"
       ],
@@ -320,6 +337,9 @@
         "ding-kuan"
       ],
       "result": "吴楚等七国兵败，中央进一步削弱同姓诸侯王的政治与军事权力",
+      "consequences": [
+        "tuien-ling"
+      ],
       "aliases": [
         "吴楚七国之乱"
       ],
@@ -353,6 +373,9 @@
       "year": -138,
       "yearAccuracy": "approx",
       "yearNote": "通史与教科书以建元三年（前138）为使年。《汉书·张骞传》只记「建元中为郎」「留骞十余岁」与「初，骞行时百余人，去十三岁，唯二人得还」，未书出使之年；《资治通鉴》卷18叙其还于元朔三年（前126），上推十三年得前138。两说相合而本纪无明文，故标 approx。元朔三年还长安，元狩四年（前119）再使乌孙。",
+      "placeIds": [
+        "changan"
+      ],
       "polity": [
         "han"
       ],
@@ -445,6 +468,7 @@
   "collections": [
     "han-chu-san-jie",
     "kai-guo-huang-di",
+    "wenjing-zhizhi",
     "xi-han-ming-jiang"
   ],
   "collectionRecords": [
@@ -772,6 +796,44 @@
     },
     {
       "contractVersion": 1,
+      "id": "wenjing-zhizhi",
+      "name": "文景之治",
+      "category": "politics",
+      "summary": "文帝减免田租时，贾谊已在问：诸侯国太大，朝廷如何约束？到景帝采纳晁错的削地之议，这道难题从朝议变成了战事。",
+      "tags": [
+        "西汉",
+        "田租",
+        "诸侯王",
+        "削藩"
+      ],
+      "featuredOrder": 19,
+      "listType": "curated",
+      "dynasties": [
+        "western-han"
+      ],
+      "memberSearchTerms": [
+        "刘恒",
+        "汉文帝",
+        "代王",
+        "孝文皇帝",
+        "刘启",
+        "汉景帝",
+        "孝景皇帝",
+        "贾谊",
+        "贾太傅",
+        "贾生",
+        "贾长沙",
+        "晁错",
+        "晁御史",
+        "鼂错",
+        "周亚夫",
+        "条侯"
+      ],
+      "memberCount": 5,
+      "featuredMembers": []
+    },
+    {
+      "contractVersion": 1,
       "id": "xi-han-ming-jiang",
       "name": "西汉名将",
       "category": "military",
@@ -854,6 +916,9 @@
             "han"
           ],
           "gender": "male",
+          "activePlaces": [
+            "hexi"
+          ],
           "lane": ""
         },
         {

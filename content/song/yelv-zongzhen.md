@@ -5,7 +5,7 @@ display: 耶律宗真
 profile: full
 gender: male
 polity:
-  - liao-jin
+  - liao
 birth: 1016
 birthAccuracy: exact
 death: 1055

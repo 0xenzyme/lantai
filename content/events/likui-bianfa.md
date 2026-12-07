@@ -16,6 +16,8 @@ polity:
   - wei-zhanguo
 people:
   - wei-wenhou
+consequences:
+  - shangyang-bianfa
 aliases:
   - 李悝变法（魏）
   - 李克变法

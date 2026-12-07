@@ -38,6 +38,7 @@ events:
   - yuanyou-genghua
 collections:
   - tang-song-ba-da-jia
+  - san-su
 sources:
   - work: 宋史
     part: 卷一百七十六·食货志上四、卷一百七十七·食货志上五

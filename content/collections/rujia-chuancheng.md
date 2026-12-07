@@ -3,7 +3,9 @@ id: rujia-chuancheng
 status: published
 name: 儒家传承
 category: thought
-summary: 从孔门授受到宋代儒学，按编辑选取的代表人物观察经典解释与学术脉络；成员顺序不是连续师承谱系。
+listType: curated
+listBasis: 按孔门授受、战国儒学、宋代儒学三个节点选取代表人物，名单不构成连续师承谱系。
+summary: 从孔门弟子传习经典，到孟子论学、朱熹注解四书，沿五位人物读儒学的传授与诠释。
 tags:
   - 儒学
   - 经典
@@ -38,6 +40,10 @@ relations:
   - source: kong-zi
     target: zeng-zi
     type: mentor
+events:
+  - jiagu-zhihui
+  - kongzi-zu
+  - bachu-baijia
 dynasties:
   - spring-autumn
   - warring-states
@@ -47,6 +53,7 @@ views:
   - members
   - timeline
   - relations
+  - events
 defaultView: overview
 path:
   - label: 孔门授受
@@ -67,4 +74,4 @@ sources:
     kind: classic
 ---
 
-本系列以孔门授受、战国儒学和宋代儒学为三个阅读节点。孔子与颜回、曾参的关系沿用既有专题记录；孟子与朱熹仅作为跨时代代表成员，不由此推出连续或直接师承。
+夹谷之会可见孔子如何用礼处理邦交；孔子卒后，弟子整理所学。至汉代表章六经，儒学也进入朝廷选士的讨论。孔子与颜回、曾参的关系沿用既有专题记录；孟子与朱熹仅作为跨时代代表成员，不由此推出连续或直接师承。

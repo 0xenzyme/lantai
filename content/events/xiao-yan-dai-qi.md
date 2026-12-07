@@ -8,6 +8,9 @@ catalogs:
 importance: 3
 year: 502
 yearAccuracy: exact
+placeIds:
+  - xiangyang
+  - nanjing
 polity:
   - nan
 people:

@@ -9,6 +9,8 @@ importance: 3
 year: -546
 yearAccuracy: exact
 yearNote: 左传襄公二十七年（前546）：宋向戌合晋楚齐秦于宋，「請晉、楚之從，交相見也」，盟于宋西门之外；国语晋语八记宋之盟楚人固请先歃。经传与国语一致。
+placeIds:
+  - shangqiu
 polity:
   - jin-guo
   - chu

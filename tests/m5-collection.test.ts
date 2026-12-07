@@ -32,15 +32,22 @@ const library: SiteLibrary = {
   failures: [],
 };
 
-test('M5 真实 Collection 只开放已有四个视图并保留显式关系', () => {
+test('M5 真实 Collection 开放五个视图并保留显式关系', () => {
   assert.equal(realCollection.id, 'rujia-chuancheng');
   assert.deepEqual(
     realCollection.members.map((member) => member.id),
     ['kong-zi', 'yan-hui', 'zeng-zi', 'meng-zi', 'zhu-xi'],
   );
-  assert.deepEqual(availableCollectionViews(realCollection), ['overview', 'members', 'timeline', 'relations']);
+  assert.deepEqual(availableCollectionViews(realCollection), [
+    'overview',
+    'members',
+    'timeline',
+    'relations',
+    'events',
+  ]);
+  assert.equal(realCollection.listType, 'curated');
   assert.equal(realCollection.resolvedRelations.length, 2);
-  assert.equal(realCollection.eventRecords.length, 0);
+  assert.equal(realCollection.eventRecords.length, 3);
   assert.equal(realCollection.defaultView, 'overview');
   // 朱熹是详表，带两条写明出处的作品；孔子只收《史记·孔子世家》明记的《春秋》。
   // 其余成员没有整理作品，不应被补造。
@@ -68,11 +75,14 @@ test('M5 真实 Collection 只开放已有四个视图并保留显式关系', ()
   );
 });
 
-test('Wave 1-4 已发布八个群像；刘邦是汉初三杰的关系入口，独占关联人物泳道', () => {
+test('Wave 1-4 及 Phase 2 已发布群像；刘邦是汉初三杰的关系入口，独占关联人物泳道', () => {
   const index = JSON.parse(readFileSync('public/data/collections.json', 'utf8')) as Array<{ id: string }>;
-  assert.equal(index.length, 8);
+  assert.ok(index.length >= 22);
   assert.ok(index.some(({ id }) => id === 'han-chu-san-jie'));
   assert.ok(index.some(({ id }) => id === 'san-cao'));
+  assert.ok(index.some(({ id }) => id === 'shuhan-wuhujiang'));
+  assert.ok(index.some(({ id }) => id === 'jianan-qizi'));
+  assert.ok(index.some(({ id }) => id === 'chibi-zhizhan'));
   const han = JSON.parse(readFileSync('public/data/collections/han-chu-san-jie.json', 'utf8')) as CollectionDetail;
   assert.deepEqual(validateCollectionDetail(han), []);
   assert.equal(han.listType, 'traditional');
@@ -138,8 +148,9 @@ test('M5 tab/defaultView/member 由 Collection 契约驱动，非法参数明确
   const generic = { ...realCollection, defaultView: 'members' as const };
   assert.equal(resolveCollectionView(generic, '').tab, 'members');
   assert.equal(collectionUrl(generic, { tab: 'members' }), '/collections/rujia-chuancheng');
-  assert.equal(resolveCollectionView(realCollection, '?tab=events').tab, 'overview');
+  assert.equal(resolveCollectionView(realCollection, '?tab=events').tab, 'events');
   assert.equal(resolveCollectionView(realCollection, '?tab=works').tab, 'overview');
+  assert.equal(resolveCollectionView(realCollection, '?tab=route').tab, 'overview');
 });
 
 test('M5 关系图包含孤立成员但不生成额外关系，移动默认可读列表', () => {

@@ -9,10 +9,24 @@ importance: 3
 year: -221
 yearAccuracy: exact
 yearNote: 《史記·秦始皇本紀》二十六年（前221）：「齊王建與其相后勝發兵守其西界，不通秦。秦使將軍王賁從燕南攻齊，得齊王建」；《資治通鑑》卷7始皇二十六年（前221）：「王賁自燕南攻齊，卒入臨淄，民莫敢格者……齊王遂降，秦遷之共」。
+placeIds:
+  - linzi
+  - xianyang
 polity:
   - qin
 people:
   - ying-zheng
+causes:
+  - zhengguo-qu
+  - qin-mie-liuguo
+  - qin-mie-han
+  - qin-mie-zhao
+  - qin-mie-wei
+  - qin-mie-chu
+  - qin-mie-yan
+consequences:
+  - junxian-zhi
+  - shihuang-cheng-huangdi
 sources:
   - work: 史记
     part: 卷六·卷006）

@@ -11,6 +11,8 @@ yearAccuracy: exact
 yearNote: 起点：左传昭公二十二年（前520）夏四月景王崩、葬王后王子朝因旧官百工以作乱，与史记周本纪景王崩后子朝攻杀猛（悼王）相合；终点：昭公二十六年（前516）晋率诸侯入敬王、子朝奉周之典籍奔楚（史记系敬王四年）。经传一致。
 endYear: -516
 endYearAccuracy: exact
+placeIds:
+  - luoyang
 polity:
   - zhou
   - jin-guo

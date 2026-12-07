@@ -10,6 +10,8 @@ importance: 2
 year: 1813
 yearAccuracy: exact
 yearNote: 嘉庆十八年李文成谋逆，林清就擒。
+placeIds:
+  - beijing
 polity:
   - qing
 people:

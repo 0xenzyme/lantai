@@ -13,6 +13,10 @@ yearAccuracy: exact
 yearNote: 三次北伐（430、450、452），以 430 年第一次为起点；旧专题条目以 450 年（第二次，规模最大）为锚。
 endYear: 452
 endYearAccuracy: exact
+placeIds:
+  - luoyang
+  - xingyang
+  - nanjing
 belligerents:
   - nan
   - bei

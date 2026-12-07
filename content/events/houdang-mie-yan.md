@@ -13,6 +13,9 @@ yearAccuracy: exact
 yearNote: 起：资治通鉴卷268系三镇兵出飞狐于乾化二年正月（912）。讫：乾化三年十月至十二月（913年末）檀州道破守光、晋王诣幽州（卷268十一月甲辰），幽州陷，十二月癸酉守光被擒于燕乐境（卷269）。斩守光在乾化四年正月丙辰（914年初，卷269），不计入 endYear。war 取 912—913。注意卷268维基文库文本在十一月甲辰后截断，末段以卷269补。
 endYear: 913
 endYearAccuracy: exact
+placeIds:
+  - beijing
+  - taiyuan
 belligerents:
   - hou-tang
   - minbian

@@ -12,6 +12,8 @@ yearNote: 悼公即位于成公十八年（前573，《史記·晉世家》欒�
 endYear: -558
 endYearAccuracy: approx
 endYearNote: 悼公卒于前558（见 yearNote）；区间内关键节点：前571戚之会城虎牢、前564—前562三驾之役、前562萧鱼之会（经文明书「會於蕭魚」，杜注：鄭服而諸侯會）。
+placeIds:
+  - xingyang
 polity:
   - jin-guo
 people:

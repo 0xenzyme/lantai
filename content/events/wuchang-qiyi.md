@@ -14,6 +14,10 @@ place: 武昌
 polity:
   - qing
 result: 遂陷武昌
+causes:
+  - baolu-yundong
+consequences:
+  - qingdi-tuiwei
 aliases:
   - 武昌起义
 sources:

@@ -15,6 +15,10 @@ people:
   - liu-xie-xiandi
   - cao-cao
 result: 曹丕接受汉献帝禅让，魏代汉，东汉政权终结
+causes:
+  - caocao-jianweiguo
+consequences:
+  - liubei-chengdi
 sources:
   - work: 三国志
     part: 魏书·文帝纪

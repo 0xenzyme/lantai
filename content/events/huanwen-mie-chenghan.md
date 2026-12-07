@@ -14,6 +14,9 @@ yearNote: 永和二年（346）十一月辛未安西将军桓温帅周抚、袁�
 endYear: 347
 endYearAccuracy: exact
 endYearNote: 永和三年（347）春三月乙卯桓温攻成都克之，丁亥李势降，益州平（《晋书·穆帝纪》）；《华阳国志·卷九》系于李势嘉宁三年春二月桓温伐蜀军至青衣。
+placeIds:
+  - chengdu
+  - nanjing
 belligerents:
   - jin
   - shiliuguo

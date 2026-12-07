@@ -13,6 +13,8 @@ yearAccuracy: exact
 endYear: 817
 endYearAccuracy: exact
 place: 淮西
+placeIds:
+  - changan
 belligerents:
   - tang
   - minbian

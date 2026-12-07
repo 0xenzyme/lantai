@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { spawn, type ChildProcess } from 'node:child_process';
-import { existsSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import test, { after, before } from 'node:test';
 import { chromium, type Browser, type Page } from 'playwright';
@@ -129,7 +129,11 @@ test('Wave 4 作品、制度与问题导读切片端到端浏览器回归', { ti
     await page.goto(`${origin}/paths`);
     await ready(page, '.lt-paths-directory-page');
     assert.match(await page.locator('h1').innerText(), /问题切片导读/);
-    assert.equal(await page.locator('.lt-path-card').count(), 4);
+    const pathsData = JSON.parse(readFileSync(join(process.cwd(), 'public/data/paths.json'), 'utf8')) as {
+      paths: unknown[];
+    };
+    assert.ok(pathsData.paths.length >= 10);
+    assert.equal(await page.locator('.lt-path-card').count(), pathsData.paths.length);
 
     await page.goto(`${origin}/paths/yifa-zhizheng`);
     await ready(page, '.lt-path-detail-page');
@@ -157,8 +161,12 @@ test('Wave 4 作品、制度与问题导读切片端到端浏览器回归', { ti
     await page.goto(`${origin}/concepts`);
     await ready(page, '.lt-concepts-directory-page');
     assert.match(await page.locator('h1').innerText(), /制度与概念/);
+    const conceptsData = JSON.parse(readFileSync(join(process.cwd(), 'public/data/concepts.json'), 'utf8')) as {
+      concepts: unknown[];
+    };
+    assert.ok(conceptsData.concepts.length >= 16);
     const initialConceptCards = await page.locator('.lt-concept-card').count();
-    assert.equal(initialConceptCards, 8);
+    assert.equal(initialConceptCards, conceptsData.concepts.length);
 
     const economyChip = page.locator('nav[aria-label="制度类别"] a', { hasText: '经济赋役' });
     await economyChip.click();

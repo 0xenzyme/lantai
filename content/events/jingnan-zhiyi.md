@@ -11,6 +11,10 @@ yearAccuracy: exact
 yearNote: 建文元年七月举兵，建文四年六月金川门、即位。
 endYear: 1402
 endYearAccuracy: exact
+placeIds:
+  - beijing
+  - jinan
+  - nanjing
 polity:
   - ming
 people:

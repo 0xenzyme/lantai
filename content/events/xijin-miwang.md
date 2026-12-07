@@ -23,6 +23,8 @@ people:
   - sima-ye
   - liu-yao
 result: 长安粮尽，愍帝出降送平阳，西晋立国五十二年而亡；北方进入十六国割据，江南由琅邪王司马睿延续晋祚
+consequences:
+  - simarui-dengji
 tags:
   - war
   - siege

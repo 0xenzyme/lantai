@@ -18,6 +18,8 @@ belligerents:
   - nan
   - bei
 result: 一度送元颢入洛阳，旋为尔朱荣军所败，庆之间道南还
+causes:
+  - heyin-zhibian
 aliases:
   - 送元颢入洛
   - 白袍北伐

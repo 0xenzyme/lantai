@@ -12,6 +12,9 @@ year: 1550
 yearAccuracy: exact
 yearNote: 嘉靖二十九年六月犯大同，八月薄都城，同月寇退。不写 endYear。
 place: 京师
+placeIds:
+  - datong
+  - beijing
 belligerents:
   - ming
   - mongol

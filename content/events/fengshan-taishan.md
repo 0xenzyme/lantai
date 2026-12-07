@@ -11,6 +11,8 @@ yearAccuracy: exact
 yearNote: 宋大中祥符元年。是年正月皇城司言有天书降于左承天门南鸱尾，遂改元大中祥符；十月真宗东封泰山，禅社首山。
 place: 泰山
 placeNow: 今山东泰安
+placeIds:
+  - kaifeng
 polity:
   - song
 people:

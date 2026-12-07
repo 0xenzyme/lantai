@@ -22,6 +22,8 @@ people:
   - meng-gong
 result: 金亡
 parent: mengjin-zhanzheng
+consequences:
+  - duanping-rulu
 aliases:
   - 金亡
   - 蔡州破

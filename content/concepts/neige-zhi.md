@@ -32,6 +32,8 @@ evolution:
     note: 张居正出任首辅，行考成法以一政令，阁臣班位久列六部之上，然票拟仍须待内廷司礼监批红乃行。
 events:
   - zhongshu-feisheng
+collections:
+  - mingdai-neige-shoufu
 sources:
   - work: 明史
     part: 卷七十二·职官志一

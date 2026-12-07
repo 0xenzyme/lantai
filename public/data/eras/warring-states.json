@@ -148,6 +148,9 @@
       "year": -403,
       "yearAccuracy": "exact",
       "yearNote": "主锚取周威烈王二十三年（前403）初命晋大夫魏斯、赵籍、韩虔为诸侯（《资治通鉴》开篇）；另一常用开端为前453三家灭智氏、三分其地（通鉴卷一追叙），前376晋静公被废、晋绝不祀（《史记·晋世家》）为叙事终点，均入 aliases/备注。",
+      "placeIds": [
+        "taiyuan"
+      ],
       "polity": [
         "jin-guo"
       ],
@@ -195,12 +198,18 @@
       "endYear": -350,
       "endYearAccuracy": "approx",
       "endYearNote": "终年据：初令系年三说并存：《通鉴》卷二系于显王十年（前359，即孝公三年议法后颁令），《史记·秦本纪》孝公三年（前359）议法「",
+      "placeIds": [
+        "xianyang"
+      ],
       "polity": [
         "qin"
       ],
       "people": [
         "shang-yang",
         "ying-quliang"
+      ],
+      "causes": [
+        "likui-bianfa"
       ],
       "aliases": [
         "商鞅两次变法",
@@ -327,6 +336,9 @@
         "zhao-xiaochengwang"
       ],
       "result": "白起全歼赵军四十余万（载），赵括战死，六国再无力单独抗秦",
+      "consequences": [
+        "handan-zhizhan"
+      ],
       "dynasties": [
         "warring-states"
       ],
@@ -371,6 +383,15 @@
       "yearNote": "起锚取《資治通鑑》卷6始皇十一年（前236）：「將軍王翦、桓齮、楊端和伐趙，攻鄴，取九城。王翦攻閼與、轑陽」——秦统一大攻势之始；另一常用起锚为始皇十七年（前230）內史騰滅韓（六国之首亡）。终锚始皇二十六年（前221）王賁入臨淄、齊王建降。两口径均已核于本地原典。",
       "endYear": -221,
       "endYearAccuracy": "exact",
+      "placeIds": [
+        "yecheng",
+        "handan",
+        "beijing",
+        "kaifeng",
+        "shouchun",
+        "daijun",
+        "linzi"
+      ],
       "belligerents": [
         "qin",
         "zhao",
@@ -390,6 +411,9 @@
         "ying-zheng"
       ],
       "result": "十年之间六国次第而亡，秦并天下、海内为郡县",
+      "consequences": [
+        "qin-yitong"
+      ],
       "dynasties": [
         "warring-states",
         "qin"
@@ -415,7 +439,8 @@
     }
   ],
   "collections": [
-    "rujia-chuancheng"
+    "rujia-chuancheng",
+    "zhanguo-sida-mingjiang"
   ],
   "collectionRecords": [
     {
@@ -423,7 +448,7 @@
       "id": "rujia-chuancheng",
       "name": "儒家传承",
       "category": "thought",
-      "summary": "从孔门授受到宋代儒学，按编辑选取的代表人物观察经典解释与学术脉络；成员顺序不是连续师承谱系。",
+      "summary": "从孔门弟子传习经典，到孟子论学、朱熹注解四书，沿五位人物读儒学的传授与诠释。",
       "tags": [
         "儒学",
         "经典"
@@ -434,6 +459,7 @@
         "alt": "孔门讲学水墨意象插画（AI 生成）",
         "credit": "AI 生成插画（现代插画，非历史图像）"
       },
+      "listType": "curated",
       "dynasties": [
         "spring-autumn",
         "warring-states",
@@ -482,6 +508,9 @@
             "lu"
           ],
           "gender": "male",
+          "activePlaces": [
+            "qufu"
+          ],
           "lane": ""
         },
         {
@@ -542,6 +571,32 @@
           "lane": ""
         }
       ]
+    },
+    {
+      "contractVersion": 1,
+      "id": "zhanguo-sida-mingjiang",
+      "name": "战国四大名将",
+      "category": "military",
+      "summary": "长平前后看白起与廉颇各在何时领兵；秦灭六国前夕，再看李牧守赵与王翦攻赵、伐楚。",
+      "tags": [
+        "战国",
+        "秦国",
+        "赵国"
+      ],
+      "featuredOrder": 16,
+      "listType": "traditional",
+      "dynasties": [
+        "warring-states"
+      ],
+      "memberSearchTerms": [
+        "白起",
+        "武安君",
+        "王翦",
+        "廉颇",
+        "李牧"
+      ],
+      "memberCount": 4,
+      "featuredMembers": []
     }
   ],
   "sources": [

@@ -9,6 +9,8 @@ importance: 3
 year: 1860
 yearAccuracy: exact
 yearNote: 咸丰十年冬设总理各国事务衙门。传记在十二月，仍属咸丰十年。
+placeIds:
+  - beijing
 polity:
   - qing
 people:
@@ -16,6 +18,8 @@ people:
   - wen-xiang
   - xian-feng
 result: 设总理各国事务衙门
+causes:
+  - yapian-zhanzheng-xianfeng
 aliases:
   - 总理各国事务衙门
 sources:

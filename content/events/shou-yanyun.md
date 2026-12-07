@@ -13,6 +13,8 @@ yearAccuracy: exact
 yearNote: 宣和四年金人约夹攻，童贯出兵；郭药师袭燕失败，刘延庆溃于卢沟。宣和五年四月癸巳金以誓书及燕京等州来归。四月初一为 1123-04-28，癸巳仍在 1123。
 endYear: 1123
 endYearAccuracy: exact
+placeIds:
+  - beijing
 belligerents:
   - song
   - liao

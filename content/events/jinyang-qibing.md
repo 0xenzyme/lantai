@@ -24,6 +24,10 @@ people:
   - li-yuan
   - li-shimin
 result: 李渊取晋阳入据长安，隋在该地区的统治瓦解
+causes:
+  - suimo-nongmin-qiyi
+consequences:
+  - tang-jian-guo
 sources:
   - work: 旧唐书
     part: 高祖本纪

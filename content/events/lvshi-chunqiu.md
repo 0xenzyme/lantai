@@ -10,6 +10,8 @@ importance: 2
 year: -239
 yearAccuracy: approx
 yearNote: 《史记·吕不韦列传》载吕不韦使门客著《吕氏春秋》、「布咸陽市門，懸千金其上」但未系年；学界通取秦王政八年前后（约前239）成书。
+placeIds:
+  - xianyang
 polity:
   - qin
 people:

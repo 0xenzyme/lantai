@@ -12,6 +12,9 @@ yearAccuracy: exact
 endYear: 185
 endYearAccuracy: approx
 endYearNote: 主力在184—185年被镇压，余部活动延续更久
+placeIds:
+  - julu
+  - luoyang
 polity:
   - han
 people:

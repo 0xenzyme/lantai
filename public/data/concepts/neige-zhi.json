@@ -47,6 +47,9 @@
   "events": [
     "zhongshu-feisheng"
   ],
+  "collections": [
+    "mingdai-neige-shoufu"
+  ],
   "sources": [
     {
       "work": "明史",
@@ -136,6 +139,9 @@
       "year": 1380,
       "yearAccuracy": "exact",
       "yearNote": "洪武十三年正月戊戌。胡惟庸伏诛与废相是同一月的一件事，不拆成两条。",
+      "placeIds": [
+        "nanjing"
+      ],
       "polity": [
         "ming"
       ],
@@ -162,5 +168,37 @@
       ]
     }
   ],
-  "collectionRecords": []
+  "collectionRecords": [
+    {
+      "contractVersion": 1,
+      "id": "mingdai-neige-shoufu",
+      "name": "明代内阁首辅",
+      "category": "politics",
+      "summary": "杨廷和屡次封还御批，夏言却因河套之议获罪；同在内阁，能否影响政务，既看谁拟答章奏，也看皇帝肯不肯采纳。",
+      "tags": [
+        "明代内阁",
+        "大礼议",
+        "票拟",
+        "赋役"
+      ],
+      "featuredOrder": 21,
+      "listType": "curated",
+      "dynasties": [
+        "ming"
+      ],
+      "memberSearchTerms": [
+        "杨廷和",
+        "介夫",
+        "夏言",
+        "严嵩",
+        "徐阶",
+        "子升",
+        "高拱",
+        "张居正",
+        "张叔大"
+      ],
+      "memberCount": 6,
+      "featuredMembers": []
+    }
+  ]
 }

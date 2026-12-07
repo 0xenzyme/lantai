@@ -17,6 +17,8 @@ belligerents:
   - qing
   - huibu
 result: 回部亦平
+causes:
+  - zhungeer-zhanzheng
 sources:
   - work: 清史稿
     part: 卷七十六

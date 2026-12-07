@@ -26,6 +26,15 @@ sources:
   - work: 三国志
     part: 魏书·王卫二刘傅传
     kind: classic
+works:
+  - id: ying-yang-jianzhang-tai
+    title: 侍五官中郎将建章台集诗
+    kind: poetry
+    note: 写席间宾客的心事，先让一只遭过霜雪的雁回答自己从哪里来，再落到公子待客的宴席上。
+    sources:
+      - work: 文选
+        part: 卷二十·公宴·应德琏《侍五官中郎将建章台集诗》
+        kind: classic
 experiences:
   - id: qi-zi-you-shan
     label: 与七子并友善

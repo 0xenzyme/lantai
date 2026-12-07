@@ -9,6 +9,8 @@ importance: 2
 year: 446
 yearAccuracy: exact
 yearNote: 太平真君七年（446）三月诏诸州坑沙门、毁诸佛像。
+placeIds:
+  - changan
 polity:
   - bei
 people:

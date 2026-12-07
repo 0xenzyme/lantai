@@ -8,6 +8,8 @@ catalogs:
 importance: 2
 year: 817
 yearAccuracy: exact
+placeIds:
+  - changan
 polity:
   - tang
 people:

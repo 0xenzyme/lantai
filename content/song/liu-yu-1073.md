@@ -5,7 +5,7 @@ display: 刘豫
 profile: full
 gender: male
 polity:
-  - liao-jin
+  - jin-chao
 categories:
   - warlord
   - monarch

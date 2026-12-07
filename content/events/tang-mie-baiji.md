@@ -12,6 +12,9 @@ year: 660
 yearAccuracy: exact
 place: 泗沚城
 placeNow: 今韩国扶余
+placeIds:
+  - taiyuan
+  - luoyang
 belligerents:
   - tang
   - baiji

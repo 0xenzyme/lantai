@@ -9,6 +9,8 @@ importance: 3
 year: 960
 yearAccuracy: exact
 yearNote: 旧五代史系于显德七年正月癸卯夜、未曙军变。新五代史与续资治通鉴系甲辰禅位。建隆元年正月乙巳改元、定国号。正月全月在960年。
+placeIds:
+  - kaifeng
 polity:
   - song
 people:
@@ -19,6 +21,8 @@ people:
   - fan-zhi
   - han-tong
 result: 后周恭帝禅位，赵匡胤称帝，国号宋。
+consequences:
+  - beijiu-shibingquan
 aliases:
   - 陈桥驿兵变
   - 建宋

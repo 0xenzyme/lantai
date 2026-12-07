@@ -195,7 +195,7 @@ test('works.json 聚合全站作品并通过契约与异常校验', () => {
   assert.ok(dupProblems.some((msg) => msg.includes('year 无效')));
 });
 
-test('8 篇制度与概念实体通过 Markdown 解析、跨实体 lint 与编译契约校验', () => {
+test('制度与概念实体通过 Markdown 解析、跨实体 lint 与编译契约校验', () => {
   const data = loadPipeline('pipeline');
   assert.equal(lintConcepts(data).filter((item) => item.level === 'error').length, 0);
 
@@ -211,12 +211,13 @@ test('8 篇制度与概念实体通过 Markdown 解析、跨实体 lint 与编�
   ];
   const conceptIndex = read<ConceptIndex>('public/data/concepts.json');
   assert.deepEqual(validateConceptIndex(conceptIndex), []);
-  assert.deepEqual(
-    conceptIndex.concepts.map((item) => item.id),
-    expectedConceptIds,
-  );
-
+  assert.ok(conceptIndex.concepts.length >= 16);
+  const conceptIds = conceptIndex.concepts.map((item) => item.id);
   for (const id of expectedConceptIds) {
+    assert.ok(conceptIds.includes(id), `concepts.json 缺少 ${id}`);
+  }
+
+  for (const id of conceptIds) {
     const mdPath = `content/concepts/${id}.md`;
     const parsed = parseConceptMarkdown(readFileSync(mdPath, 'utf8'), mdPath);
     assert.deepEqual(parsed.messages, [], mdPath);
@@ -237,10 +238,8 @@ test('8 篇制度与概念实体通过 Markdown 解析、跨实体 lint 与编�
     qingmiao.eventRecords.map((e) => e.id),
     ['xining-bianfa', 'yuanyou-genghua'],
   );
-  assert.deepEqual(
-    qingmiao.collectionRecords.map((c) => c.id),
-    ['tang-song-ba-da-jia'],
-  );
+  assert.ok(qingmiao.collectionRecords.some((c) => c.id === 'tang-song-ba-da-jia'));
+  assert.ok(qingmiao.collectionRecords.some((c) => c.id === 'san-su'));
 
   // 负向校验：不存在的人物/朝代/事件、year=0、占位文本
   const badConcept: RegistryConcept = {
@@ -275,19 +274,20 @@ test('8 篇制度与概念实体通过 Markdown 解析、跨实体 lint 与编�
   assert.ok(lintMsgs.some((msg) => msg.includes('占位文本')));
 });
 
-test('4 篇问题导读切片与 Catalog.homePaths 通过校验、编译并保持首页首包精简', () => {
+test('问题导读切片与 Catalog.homePaths 通过校验、编译并保持首页首包精简', () => {
   const data = loadPipeline('pipeline');
   assert.equal(lintPaths(data).filter((item) => item.level === 'error').length, 0);
 
   const expectedPathIds = ['yifa-zhizheng', 'kaiguo-yu-tongyi', 'gongyuan-755-shengtang', 'nangong-sanjie'];
   const pathIndex = read<ReadingPathIndex>('public/data/paths.json');
   assert.deepEqual(validatePathIndex(pathIndex), []);
-  assert.deepEqual(
-    pathIndex.paths.map((item) => item.id),
-    expectedPathIds,
-  );
-
+  assert.ok(pathIndex.paths.length >= 10);
+  const pathIds = pathIndex.paths.map((item) => item.id);
   for (const id of expectedPathIds) {
+    assert.ok(pathIds.includes(id), `paths.json 缺少 ${id}`);
+  }
+
+  for (const id of pathIds) {
     const mdPath = `content/paths/${id}.md`;
     const parsed = parsePathMarkdown(readFileSync(mdPath, 'utf8'), mdPath);
     assert.deepEqual(parsed.messages, [], mdPath);
@@ -424,9 +424,9 @@ test('前端按需加载 works、concepts、paths 正常且不改变默认首包
   };
 
   assert.equal((await loadWorkIndex('/data/works.json')).length, realWorks.works.length);
-  assert.equal((await loadConceptIndex('/data/concepts.json')).length, 8);
+  assert.equal((await loadConceptIndex('/data/concepts.json')).length, realConcepts.concepts.length);
   assert.equal((await loadConceptDetail('/data/concepts/qingmiao-yifa.json', 'qingmiao-yifa')).id, 'qingmiao-yifa');
-  assert.equal((await loadPathIndex('/data/paths.json')).length, 4);
+  assert.equal((await loadPathIndex('/data/paths.json')).length, realPaths.paths.length);
   assert.equal((await loadPathDetail('/data/paths/yifa-zhizheng.json', 'yifa-zhizheng')).id, 'yifa-zhizheng');
 
   await assert.rejects(loadConceptDetail('/data/concepts/qingmiao-yifa.json', 'other'), /id 不匹配/);
@@ -434,8 +434,8 @@ test('前端按需加载 works、concepts、paths 正常且不改变默认首包
 
   const lib = await loadSiteLibrary(['works', 'concepts', 'paths']);
   assert.equal(lib.works?.length, realWorks.works.length);
-  assert.equal(lib.concepts?.length, 8);
-  assert.equal(lib.paths?.length, 4);
+  assert.equal(lib.concepts?.length, realConcepts.concepts.length);
+  assert.equal(lib.paths?.length, realPaths.paths.length);
   assert.deepEqual(lib.failures, []);
 
   counts.clear();

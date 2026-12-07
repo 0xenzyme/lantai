@@ -12,6 +12,8 @@ year: 238
 yearAccuracy: exact
 place: 襄平
 placeNow: 今辽宁辽阳
+placeIds:
+  - luoyang
 belligerents:
   - wei
   - han

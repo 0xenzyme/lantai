@@ -21,6 +21,10 @@ people:
   - zhang-hongfan
 result: 宋军溃于丁家洲，贾似道奔扬州，沿江诸城相继不守。
 parent: mengsong-zhanzheng
+causes:
+  - xiangyang-zhizhan
+consequences:
+  - linan-xiangbiao
 aliases:
   - 鲁港之溃
 sources:

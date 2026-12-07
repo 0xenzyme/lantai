@@ -11,6 +11,8 @@ yearAccuracy: exact
 yearNote: 即位：左传僖公二十四年（前636）壬寅入于晋师、丙午入于曲沃、丁未朝于武宫，史记晋世家文公元年同；勤王：僖公二十五年（前635）秦伯师于河上、晋辞秦师而下，入襄王于周、杀叔带。两事经传史记一致。
 endYear: -635
 endYearAccuracy: exact
+placeIds:
+  - luoyang
 polity:
   - jin-guo
   - zhou
