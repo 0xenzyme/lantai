@@ -19,6 +19,7 @@ belligerents:
 commanders:
   - id: ji-fucha
     side: wu-guo
+result: 吴鲁联军大败齐师，获主帅国书等卿佐，革车八百乘，齐军精锐尽丧
 sources:
   - work: 春秋左傳正義
     part: 卷58（哀公十一年經傳）

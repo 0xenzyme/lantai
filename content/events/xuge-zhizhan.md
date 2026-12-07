@@ -21,6 +21,7 @@ commanders:
     side: zheng
   - id: ji-lin
     side: zhou
+result: 郑败王师于繻葛，祝聃射桓王中肩，周天子威信扫地
 aliases:
   - 繻葛之役
   - 郑败王师

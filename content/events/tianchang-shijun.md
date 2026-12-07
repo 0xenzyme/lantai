@@ -16,7 +16,6 @@ polity:
   - qi
 people:
   - qi-jiangong
-  - kong-zi
 aliases:
   - 陈恒弑君
   - 田氏专齐之始

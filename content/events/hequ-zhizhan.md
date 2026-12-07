@@ -18,6 +18,7 @@ belligerents:
 commanders:
   - id: qin-kanggong
     side: qin
+result: 秦晋相持于河曲，交绥而退，两军皆无功
 sources:
   - work: 春秋左傳正義
     part: 卷19

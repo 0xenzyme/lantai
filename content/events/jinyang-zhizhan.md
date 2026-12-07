@@ -2,6 +2,7 @@
 id: jinyang-zhizhan
 status: published
 name: 晋阳之战（范氏、中行氏之乱）
+display: 晋阳之战
 type: military
 catalogs:
   - military
@@ -25,6 +26,7 @@ commanders:
     side: jin-guo
 people:
   - jin-dinggong
+result: 赵氏胜，范氏中行氏出奔齐，晋六卿并为四卿，三家分晋格局成形
 aliases:
   - 范中行之乱
   - 赵鞅围晋阳之役

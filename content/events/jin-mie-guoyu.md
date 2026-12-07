@@ -2,6 +2,7 @@
 id: jin-mie-guoyu
 status: published
 name: 晋灭虢、虞（假道伐虢）
+display: 假道伐虢
 type: military
 catalogs:
   - military
@@ -23,6 +24,7 @@ commanders:
 people:
   - ji-guizhu
   - bai-lixi
+result: 晋灭虢还师袭灭虞，虢虞俱亡，晋控崤函、拓地至黄河北岸
 sources:
   - work: 春秋左傳正義
     part: 卷11

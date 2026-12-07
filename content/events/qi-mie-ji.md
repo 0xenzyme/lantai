@@ -2,6 +2,7 @@
 id: qi-mie-ji
 status: published
 name: 齐灭纪（纪侯大去其国）
+display: 齐灭纪
 type: military
 catalogs:
   - military
@@ -19,6 +20,7 @@ belligerents:
 commanders:
   - id: qi-xianggong
     side: qi
+result: 纪侯大去其国、纪国灭亡，齐地东拓至淄潍流域
 aliases:
   - 齐襄公灭纪
   - 齐师迁纪郱鄑郚

@@ -24,6 +24,7 @@ commanders:
     side: qi
 people:
   - guan-zhong
+result: 齐师破山戎至于孤竹，燕危得解，桓公割地敦燕
 sources:
   - work: 春秋左傳正義
     part: 卷09

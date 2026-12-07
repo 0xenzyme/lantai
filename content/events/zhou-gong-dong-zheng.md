@@ -18,6 +18,7 @@ place: 殷东部与东方诸国
 belligerents:
   - zhou
   - shang
+result: 周公东征平定管蔡、武庚之乱，商遗民秩序重整、周室统治巩固
 consequences:
   - yingjian-chengzhou
 aliases:

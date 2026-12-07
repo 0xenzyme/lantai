@@ -23,6 +23,7 @@ commanders:
     side: jin-guo
 people:
   - bai-lixi
+result: 晋与姜戎设伏尽获秦三帅，秦师覆没，东进受挫
 sources:
   - work: 春秋左傳正義
     part: 卷16

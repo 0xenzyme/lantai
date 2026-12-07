@@ -2,6 +2,7 @@
 id: jingxiang-liumin
 status: published
 name: 荆襄流民与郧阳设府
+display: 荆襄流民变
 type: rebellion
 catalogs:
   - military

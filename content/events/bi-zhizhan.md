@@ -23,6 +23,7 @@ commanders:
     side: chu
   - id: xian-hu
     side: jin-guo
+result: 晋军大败，晋将智罃被俘，楚庄王由此确立中原霸权
 sources:
   - work: 春秋左傳正義
     part: 卷23

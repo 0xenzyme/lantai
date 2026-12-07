@@ -2,6 +2,7 @@
 id: wangmang-daihan
 status: published
 name: 王莽代汉，建立新朝
+display: 王莽代汉
 type: political
 catalogs:
   - history

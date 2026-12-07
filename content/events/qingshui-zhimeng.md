@@ -2,6 +2,7 @@
 id: qingshui-zhimeng
 status: published
 name: 清水会盟与平凉劫盟
+display: 清水之盟
 type: diplomatic
 catalogs:
   - history

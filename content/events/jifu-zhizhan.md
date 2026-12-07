@@ -22,6 +22,7 @@ commanders:
     side: wu-guo
   - id: ji-guang
     side: wu-guo
+result: 吴大败楚率七国之师，胡沈之君被获，吴夺吴楚战争主动权
 sources:
   - work: 春秋左傳正義
     part: 卷50（昭公二十三年經傳）

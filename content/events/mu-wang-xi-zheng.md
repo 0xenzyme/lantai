@@ -18,6 +18,7 @@ place: 西方诸戎地
 belligerents:
   - zhou
   - xirong
+result: 西征犬戎，获其五王，遂迁戎于太原
 sources:
   - work: 今本竹書紀年疏證
     part: 卷下

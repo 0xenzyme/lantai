@@ -34,6 +34,7 @@ commanders:
     side: yue
 people:
   - tai-zai-pi
+result: 越灭吴，夫差自缢，勾践北上会齐晋、号称霸王，东南格局倒转
 aliases:
   - 吴越战争
 sources:

@@ -19,6 +19,7 @@ belligerents:
 people:
   - jin-jinggong
   - feng-shu
+result: 晋灭赤狄潞氏、执潞子婴儿，次年尽灭赤狄余种
 sources:
   - work: 春秋左傳正義
     part: 卷24

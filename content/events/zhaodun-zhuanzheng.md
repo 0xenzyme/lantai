@@ -2,6 +2,7 @@
 id: zhaodun-zhuanzheng
 status: published
 name: 赵盾专政与晋灵公被弑
+display: 赵盾专政
 type: political
 catalogs:
   - history

@@ -2,6 +2,7 @@
 id: qihuangong-jiwei
 status: published
 name: 齐桓公即位与管仲相齐
+display: 齐桓即位
 type: political
 catalogs:
   - history

@@ -2,6 +2,7 @@
 id: yue-xi-wu-482
 status: published
 name: 越袭吴都（黄池会盟期间）
+display: 越袭吴都
 type: military
 catalogs:
   - military
@@ -23,6 +24,7 @@ commanders:
     side: yue
   - id: fan-li
     side: yue
+result: 越乘虚攻入吴都，获太子友、焚姑苏，夫差仓卒自黄池返国
 parent: wuyue-zhanzheng
 aliases:
   - 越入吴（哀公十三年）

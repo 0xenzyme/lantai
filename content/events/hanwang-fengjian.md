@@ -2,6 +2,7 @@
 id: hanwang-fengjian
 status: published
 name: 刘邦受封汉王与诸侯分封
+display: 汉王受封
 type: political
 catalogs:
   - history

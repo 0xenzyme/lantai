@@ -2,6 +2,7 @@
 id: boju-zhizhan
 status: published
 name: 柏举之战（吴入郢）
+display: 柏举之战
 type: military
 catalogs:
   - military
@@ -32,6 +33,7 @@ commanders:
     side: cai
 people:
   - xiong-zhen
+result: 吴师大败楚军，五战及郢、攻破郢都，楚昭王出奔，令尹子常奔郑
 consequences:
   - qin-jiuchu
 aliases:

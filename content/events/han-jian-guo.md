@@ -2,6 +2,7 @@
 id: han-jian-guo
 status: published
 name: 刘邦称帝，西汉建立
+display: 西汉建立
 type: political
 catalogs:
   - history

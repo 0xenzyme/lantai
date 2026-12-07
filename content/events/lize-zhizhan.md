@@ -25,6 +25,7 @@ commanders:
     side: wu-guo
 people:
   - wen-zhong
+result: 越潜涉大败吴师，再败之于没、郊，进围吴都
 parent: wuyue-zhanzheng
 consequences:
   - yue-mie-wu

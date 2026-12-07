@@ -8,14 +8,13 @@ catalogs:
 importance: 2
 year: 304
 yearAccuracy: exact
-yearNote: 永兴元年（304）李特败死，李雄继领其众，取成都称成都王，建国之始。国号大成，史称成汉；即皇帝位在 306 年。
+yearNote: 太安二年（303）李特败死（《晋书·惠帝纪》：太安二年三月宋岱击斩李特），李雄继领其众；永兴元年（304）十月李雄取成都称成都王，建国之始。国号大成，史称成汉；即皇帝位在 306 年。
 place: 成都
 placeNow: 今四川成都
 polity:
   - chenghan
 people:
   - li-xiong
-  - li-te
 result: 流民李氏据蜀称成都王，益州脱离西晋，成汉四十余年之业自此始
 causes:
   - li-te-liumin-qiyi

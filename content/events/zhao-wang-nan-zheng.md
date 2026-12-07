@@ -18,6 +18,7 @@ place: 汉水流域
 belligerents:
   - zhou
   - chu
+result: 周师屡征荆楚，末役丧六师于汉水，昭王南征不返
 sources:
   - work: 今本竹書紀年疏證
     part: 卷下

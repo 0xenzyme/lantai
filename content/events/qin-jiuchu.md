@@ -2,6 +2,7 @@
 id: qin-jiuchu
 status: published
 name: 秦师救楚（申包胥哭秦庭）
+display: 秦师救楚
 type: military
 catalogs:
   - military
@@ -27,6 +28,7 @@ commanders:
     side: chu
 people:
   - qin-aigong
+result: 秦楚联军连败吴师，楚昭王复入郢，吴灭楚之势遂挫
 causes:
   - boju-zhizhan
 aliases:

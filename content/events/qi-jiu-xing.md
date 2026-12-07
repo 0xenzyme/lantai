@@ -2,6 +2,7 @@
 id: qi-jiu-xing
 status: published
 name: 齐人救邢、诸侯城邢
+display: 救邢城邢
 type: military
 catalogs:
   - military
@@ -24,6 +25,7 @@ belligerents:
 people:
   - jiang-xiaobai
   - guan-zhong
+result: 齐率宋曹救邢退狄，迁邢于夷仪、诸侯为之筑城
 sources:
   - work: 春秋左傳正義
     part: 卷10

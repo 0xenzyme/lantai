@@ -16,6 +16,7 @@ placeNow: 今山西运城夏县一带，地望有异说
 belligerents:
   - shang
   - xia
+result: 商汤败夏桀于鸣条，桀遭放逐，夏亡商建
 aliases:
   - 商汤伐夏
   - 汤灭夏

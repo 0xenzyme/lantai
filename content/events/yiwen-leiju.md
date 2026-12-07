@@ -15,7 +15,6 @@ polity:
   - tang
 people:
   - ouyang-xun
-  - pei-ju
   - chen-shu-da
   - li-yuan
 sources:

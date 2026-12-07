@@ -2,6 +2,7 @@
 id: chuwu-fa-sui
 status: published
 name: 楚武王伐随（僭号称王）
+display: 楚武王伐随
 type: military
 catalogs:
   - military
@@ -22,6 +23,7 @@ belligerents:
 commanders:
   - id: xiong-tong
     side: chu
+result: 楚败随师于速杞，随与楚平，熊通自立为武王，楚始僭王号
 aliases:
   - 楚武王侵随
   - 速杞之战

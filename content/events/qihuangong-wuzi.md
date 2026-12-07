@@ -2,6 +2,7 @@
 id: qihuangong-wuzi
 status: published
 name: 齐桓公卒与五公子争立
+display: 五公子争立
 type: political
 catalogs:
   - history

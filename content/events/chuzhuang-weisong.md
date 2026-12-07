@@ -26,6 +26,7 @@ commanders:
     side: chu
 people:
   - song-wengong
+result: 围宋九阅月，宋力屈请平，楚退三十里而盟，宋服于楚
 sources:
   - work: 春秋左傳正義
     part: 卷24

@@ -2,6 +2,7 @@
 id: jingyuan-zhibian
 status: published
 name: 泾原兵变与奉天之难
+display: 泾原兵变
 type: rebellion
 catalogs:
   - military

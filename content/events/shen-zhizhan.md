@@ -2,6 +2,7 @@
 id: shen-zhizhan
 status: published
 name: 莘之战（楚败蔡师）
+display: 莘之战
 type: military
 catalogs:
   - military
@@ -21,6 +22,7 @@ commanders:
     side: chu
   - id: cai-aihou
     side: cai
+result: 楚败蔡师于莘，虏蔡侯献舞，由此介入中原纷争
 aliases:
   - 楚败蔡于莘
   - 蔡侯献舞被虏

@@ -2,6 +2,7 @@
 id: di-ru-wei
 status: published
 name: 狄入卫（卫懿公败死）
+display: 狄入卫
 type: military
 catalogs:
   - military
@@ -19,6 +20,7 @@ belligerents:
 people:
   - wei-yigong
   - wei-wengong
+result: 卫师败于荥泽，懿公战死，卫一度亡国，遗民渡河立戴公于曹邑
 consequences:
   - cheng-chuqiu-feng-wei
 sources:

@@ -18,6 +18,7 @@ belligerents:
 commanders:
   - id: qin-kanggong
     side: qin
+result: 晋背约潜师夜袭，败秦师于令狐，先蔑、士会奔秦
 sources:
   - work: 春秋左傳正義
     part: 卷18

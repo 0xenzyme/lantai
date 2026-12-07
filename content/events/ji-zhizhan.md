@@ -20,6 +20,7 @@ commanders:
     side: jin-guo
   - id: xian-zhen
     side: jin-guo
+result: 晋败狄于箕，郤缺获白狄子，中军将先轸战死
 sources:
   - work: 春秋左傳正義
     part: 卷16

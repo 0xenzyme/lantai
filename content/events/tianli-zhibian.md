@@ -2,6 +2,7 @@
 id: tianli-zhibian
 status: published
 name: 天历之变与两都之战
+display: 天历之变
 type: political
 catalogs:
   - history

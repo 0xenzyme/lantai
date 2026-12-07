@@ -2,6 +2,7 @@
 id: chu-wen-beijin
 status: published
 name: 楚文王北进（伐申、灭息、县申息、伐郑）
+display: 楚文王北进
 type: military
 catalogs:
   - military
@@ -25,6 +26,7 @@ belligerents:
 commanders:
   - id: xiong-zi
     side: chu
+result: 楚灭息、县申息，境拓至汝水一线，又伐郑、灭邓
 aliases:
   - 楚文王县申息
   - 荆伐郑

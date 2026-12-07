@@ -21,6 +21,7 @@ commanders:
     side: song-guo
   - id: xiong-yun
     side: chu
+result: 宋师大败，襄公伤股，宋襄公图霸就此破灭
 sources:
   - work: 春秋左傳正義
     part: 卷14

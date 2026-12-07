@@ -21,6 +21,7 @@ commanders:
     side: qin
   - id: jin-huigong
     side: jin-guo
+result: 秦败晋师、俘晋惠公，旋以礼归之，晋献河西之地、太子入质
 sources:
   - work: 春秋左傳正義
     part: 卷13

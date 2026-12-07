@@ -2,6 +2,7 @@
 id: dongmen-zhiyi
 status: published
 name: 东门之役（卫州吁联合伐郑）
+display: 东门之役
 type: military
 catalogs:
   - military
@@ -27,6 +28,7 @@ commanders:
     side: song-guo
   - id: chen-huangong
     side: chen
+result: 诸侯围郑东门五日不克而还，州吁旋为卫人所杀
 aliases:
   - 宋陈蔡卫伐郑
   - 围郑东门

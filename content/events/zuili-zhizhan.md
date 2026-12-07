@@ -21,6 +21,7 @@ commanders:
     side: yue
   - id: ji-guang
     side: wu-guo
+result: 越大败吴师，阖闾伤将指卒于陘，夫差誓三年报越
 parent: wuyue-zhanzheng
 consequences:
   - fujiao-zhizhan

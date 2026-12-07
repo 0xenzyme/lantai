@@ -18,6 +18,7 @@ placeIds:
 belligerents:
   - zhou
   - shang
+result: 周武王联军大败商军，商王朝终结，周取得天下
 consequences:
   - zhou-fenfeng
 aliases:

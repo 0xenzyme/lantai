@@ -2,6 +2,7 @@
 id: jin-daogong-fuba
 status: published
 name: 晋悼公复霸（三分四军、三驾疲楚）
+display: 晋悼公复霸
 type: political
 catalogs:
   - history
