@@ -24,6 +24,53 @@ sources:
   - work: 清史稿
     part: 卷305·鄒一桂传
     kind: classic
+experiences:
+  - id: yun-shouping-congfu-ru-min-bei-lue
+    label: 十三岁随父入闽被掠
+    year: 1649
+    yearAccuracy: approx
+    yearNote: 本传不系年，惟言「格年十三，從父至閩」；寿平生年原典不载（1637 为据卒年五十四逆推之约年），按虚岁顺推约当顺治六年（1649），非确年。
+    note: 父日初见隐逸传；格年十三从父至闽，时王祈起兵建宁，日初依之；总督陈锦兵克建宁，格被掠，锦妻抚以为子。
+    sources:
+      - work: 清史稿
+        part: 卷504·艺术三·恽格
+        kind: classic
+  - id: yun-shouping-lingyin-chongfeng
+    label: 灵隐寺父子重逢得归奉父
+    yearAccuracy: unknown
+    note: 从游杭州灵隐寺，日初侦遇之，绐使出家为僧乃得归；格以父忠于明不应举，擅诗名，鬻画养父。本传不系年。
+    sources:
+      - work: 清史稿
+        part: 卷504·艺术三·恽格
+        kind: classic
+  - id: yun-shouping-jiao-wanghui-zhuan-huaniao
+    label: 与王翚论画专意写生花鸟
+    yearAccuracy: unknown
+    note: 画出天性，山水学元王蒙；既与王翚交曰「君独步矣！吾不为第二手」，遂兼用徐熙、黄筌法作花鸟，天机物趣毕集豪端，比之天仙化人；画成辄自题咏书之，世号南田三绝；虽自专意写生，间作山水皆超逸，得元人冷淡幽隽之致。本传不系年。
+    sources:
+      - work: 清史稿
+        part: 卷504·艺术三·恽格
+        kind: classic
+  - id: yun-shouping-wangshimin-xiangyao
+    label: 王时敏邀见病榻一握
+    yearAccuracy: unknown
+    note: 王时敏闻其名招之，不时至；至则时敏已病，榻前一握手而已；家酷贫，风雨常闭门饿，以金币乞画者非其人不与。本传不系年。
+    sources:
+      - work: 清史稿
+        part: 卷504·艺术三·恽格
+        kind: classic
+  - id: yun-shouping-zu
+    label: 卒王翚经理其丧
+    year: 1690
+    yearAccuracy: exact
+    note: 康熙二十九年卒，年五十四；子不能具丧，王翚葬之；后邹一桂画工花卉，承恽格后为专家。
+    sources:
+      - work: 清史稿
+        part: 卷504·艺术三·恽格
+        kind: classic
+      - work: 清史稿
+        part: 卷305·鄒一桂传
+        kind: classic
 ---
 
 初名格，字寿平，后以字行，改字正叔，号南田，江南武进人。十三岁随父日初入闽，王祈起兵于建宁；陈锦军克建宁后，他被掠，陈锦之妻收为养子。日初在杭州灵隐寺遇见儿子，诱使他剃发出家，父子重逢后寿平才得归家。

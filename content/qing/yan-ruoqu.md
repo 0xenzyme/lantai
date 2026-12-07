@@ -31,6 +31,50 @@ works:
       - work: 清史稿
         part: 卷481·阎若璩
         kind: classic
+experiences:
+  - id: yan-ruoqu-yi-guwen-shangshu
+    label: 二十岁疑古文尚书伪撰疏证
+    yearAccuracy: unknown
+    note: 幼多病，读书闇记不出声，年十五以商籍补山阳县学生员；年二十读尚书至古文二十五篇即疑其讹，沉潜三十余年乃尽得其症结所在，作古文尚书疏证八卷，引经据古一一陈其矛盾之故，古文之伪大明，所列一百二十八条；毛奇龄尚书古文冤词百计相轧，终不能以强辞夺正理。起讫之年本传不载。
+    sources:
+      - work: 清史稿
+        part: 卷481·儒林传·阎若璩
+        kind: classic
+  - id: yan-ruoqu-gai-gui-taiyuan
+    label: 康熙元年改归太原补廪膳生
+    year: 1662
+    yearAccuracy: exact
+    note: 康熙元年游京师，旋改归太原故籍，补廪膳生；尝集陶弘景、皇甫谧语题其柱曰「一物不知，以为深耻；遭人而问，少有暇日」，海内名流过淮必主其家。
+    sources:
+      - work: 清史稿
+        part: 卷481·儒林传·阎若璩
+        kind: classic
+  - id: yan-ruoqu-bo-xue-hongru-baba
+    label: 应博学鸿儒科报罢
+    year: 1679
+    yearAccuracy: exact
+    note: 十八年应博学鸿儒科试，报罢；昆山顾炎武以所撰日知录相质，即为改定数条，炎武虚心从之；编修汪琬著五服考异，若璩纠其谬，尚书徐乾学叹服。
+    sources:
+      - work: 清史稿
+        part: 卷481·儒林传·阎若璩
+        kind: classic
+  - id: yan-ruoqu-xiu-yitongzhi
+    label: 与修一统志撰四书释地
+    yearAccuracy: unknown
+    note: 徐乾学奉敕修一统志，开局洞庭山，若璩与其事；于地理尤精审，山川形势州郡沿革瞭如指掌，撰四书释地五卷；又据孟子七篇参以史记诸书作孟子生卒年月考一卷，著潜丘札记六卷，手校困学纪闻二十卷。本传不系年，事在鸿科报罢之后。
+    sources:
+      - work: 清史稿
+        part: 卷481·儒林传·阎若璩
+        kind: classic
+  - id: yan-ruoqu-zu
+    label: 卒世宗亲制诗祭之
+    year: 1704
+    yearAccuracy: exact
+    note: 世宗在潜邸闻其名，延入邸中索观所著书，每进一篇必称善；疾革请移就城外，以大床为舆上施青纱帐，二十人舁之出；康熙四十三年卒，年六十九；世宗遣使经纪其丧，亲制诗四章复为文祭之，有云「读书等身，一字无假，孔思周情，旨深言大」。
+    sources:
+      - work: 清史稿
+        part: 卷481·儒林传·阎若璩
+        kind: classic
 ---
 
 阎若璩字百诗，太原人，世业盐筴，侨寓淮安。清史稿记他幼多病，读书默记不出声，十五岁凭商籍补山阳县学生员。年二十读《尚书》古文二十五篇便疑其伪，沉潜三十余年，完成《古文尚书疏证》八卷；本传称其征引经籍、逐一陈明矛盾，列一百二十八条，使古文经的伪作问题大明。

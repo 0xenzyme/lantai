@@ -15,6 +15,60 @@ sources:
   - work: 清史稿
     part: 卷506·畴人一·梅文鼎
     kind: classic
+experiences:
+  - id: mei-wending-shao-shi-niguanshu
+    label: 少年仰观星象师事倪观湖
+    yearAccuracy: unknown
+    note: 儿时侍父士昌及塾师罗王宾仰观星象，辄了然于次舍运转大意；年二十七师事竹冠道士倪观湖，受麻孟旋所藏台官交食法，与弟文鼐、文鼏共习之，稍稍发明其立法之故补其遗缺，著历学骈枝二卷后增为四卷，倪为首肯。本传不系年。
+    sources:
+      - work: 清史稿
+        part: 卷506·畴人一·梅文鼎
+        kind: classic
+  - id: mei-wending-mingshi-lizhi
+    label: 康熙己未明史开局属稿历志
+    year: 1679
+    yearAccuracy: exact
+    note: 康熙己未明史开局，历志为钱塘吴任臣分修，经嘉禾徐善、北平刘献廷、毗陵杨文言各有增定，最后以属黄宗羲又以属文鼎；摘其讹误五十余处以算草、通轨补之，作明史历志拟稿一卷；所著历算之书凡八十余种。
+    sources:
+      - work: 清史稿
+        part: 卷506·畴人一·梅文鼎
+        kind: classic
+  - id: mei-wending-ye-liguangdi-jin-shu
+    label: 谒李光地作历学疑问进呈
+    year: 1689
+    yearAccuracy: exact
+    note: 己巳至京师谒李光地于邸第，谓历法至本朝大备而经生家犹若望洋，宜略仿元赵友钦革象新书体例作简要之书俾人人得其门户，因作历学疑问三卷；光地扈驾南巡驻跸德州，以所刻历学疑问谨呈；奉旨朕留心历算多年此事朕能决其是非，将书留览再发；二日后召见光地，上云昨所呈书甚细心且议论亦公平，此人用力深矣，朕带回宫中仔细看阅。
+    sources:
+      - work: 清史稿
+        part: 卷506·畴人一·梅文鼎
+        kind: classic
+  - id: mei-wending-yubi-pidian-fahui
+    label: 圣祖御笔批点发回历学疑问
+    year: 1703
+    yearAccuracy: exact
+    note: 明年癸未春驾复南巡，于行在发回原书面谕光地「朕已细细看过」；中间圈点涂抹及签贴批语皆上手笔也；光地复请此书疵缪所在，上云无疵缪但算法未备。
+    sources:
+      - work: 清史稿
+        part: 卷506·畴人一·梅文鼎
+        kind: classic
+  - id: mei-wending-zhaodui-yuzhou
+    label: 召对御舟三日赐绩学参微
+    year: 1705
+    yearAccuracy: exact
+    note: 圣祖西巡问隐沦之士，光地以关中李颙、河南张沐及文鼎三人对；乙酉二月南巡狩，上问宣城处士梅文鼎焉在，四月十九日光地与文鼎伏迎河干，越晨俱召对御舟中从容垂问，如是者三日；上谓光地曰历象算法朕最留心，此学今鲜知者，如文鼎真仅见也，其人亦雅士惜乎老矣；连日赐御书扇幅颁赐珍馔，临辞特赐绩学参微四大字；越明年又命其孙瑴成内廷学习。
+    sources:
+      - work: 清史稿
+        part: 卷506·畴人一·梅文鼎
+        kind: classic
+  - id: mei-wending-zu
+    label: 卒年八十九帝命经纪其丧
+    year: 1721
+    yearAccuracy: exact
+    note: 岁在辛丑卒，年八十九；上闻特命有地治者经纪其丧，士论荣之；居京师时裕亲王以礼延致朱邸称梅先生而不名；宿迁徐用锡、晋江陈万策、景州魏廷珍、河间王之锐、交河王兰生皆以得与参校为荣。
+    sources:
+      - work: 清史稿
+        part: 卷506·畴人一·梅文鼎
+        kind: classic
 ---
 
 梅文鼎，字定九，号勿庵，安徽宣城人。儿时侍父亲与塾师罗王宾仰观星象，便能领会星宿次舍的运行大意；二十七岁拜竹冠道士倪观湖为师，学习麻孟旋收藏的台官交食法，并与弟文鼐、文鼏共同研习。由此发明历法立法缘由、补足原有缺处，所作《历学骈枝》先二卷，后增为四卷，得到倪观湖认可。

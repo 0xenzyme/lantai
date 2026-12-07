@@ -25,6 +25,59 @@ works:
       - work: 清史稿
         part: 卷146·艺文二
         kind: classic
+experiences:
+  - id: quan-zuwang-chong-gong
+    label: 雍正七年充贡举顺天乡试
+    year: 1729
+    yearAccuracy: exact
+    note: 十六岁能为古文，讨论经史，证明掌故，补诸生；雍正七年督学王兰生选以充贡，入京师，旋举顺天乡试；户部侍郎李绂见其文，曰「此深宁、东发后一人也」。
+    sources:
+      - work: 清史稿
+        part: 卷481·儒林传二·全祖望
+        kind: classic
+  - id: quan-zuwang-cheng-jinshi
+    label: 乾隆元年成进士选庶吉士
+    year: 1736
+    yearAccuracy: exact
+    note: 乾隆元年荐举博学鸿词，是春会试先成进士，选翰林院庶吉士，遂不再与鸿词试；时张廷玉当国，与李绂不相能，并恶祖望，祖望又不往见。
+    sources:
+      - work: 清史稿
+        part: 卷481·儒林传二·全祖望
+        kind: classic
+  - id: quan-zuwang-san-guan-guibai
+    label: 散馆归班不复出
+    year: 1737
+    yearAccuracy: exact
+    note: 二年散馆，寘之最下等，归班以知县用，遂不复出；在翰林时与李绂共借永乐大典读之，每日各尽二十卷；时开明史馆，复为书六通，先论艺文，次论表，次论忠义、隐逸两列传，皆以其言为韪。
+    sources:
+      - work: 清史稿
+        part: 卷481·儒林传二·全祖望
+        kind: classic
+  - id: quan-zuwang-zhujiang-shuyuan
+    label: 主讲蕺山端溪书院
+    yearAccuracy: unknown
+    note: 性伉直，既归贫且病，饔飧不给，人有所餽弗受；主蕺山、端谿书院讲席，为士林仰重。本传不系年，据传文上下系于归班不仕之后。
+    sources:
+      - work: 清史稿
+        part: 卷481·儒林传二·全祖望
+        kind: classic
+  - id: quan-zuwang-buji-songyuan-xuean
+    label: 补辑宋元学案百卷
+    yearAccuracy: unknown
+    note: 平生服膺黄宗羲，宗羲表章明季忠节诸人，祖望益广修枌社掌故、桑海遗闻以益之，详尽而核实，可当续史；宗羲宋元学案甫创草稿，祖望博采诸书为之补辑，编成百卷；又七校水经注，三箋困学纪闻；答弟子董秉纯、张炳、蒋学镛、卢鎬等所问经史疑义，录为经史问答十卷。本传不系年。
+    sources:
+      - work: 清史稿
+        part: 卷481·儒林传二·全祖望
+        kind: classic
+  - id: quan-zuwang-zu
+    label: 卒于家年五十一
+    year: 1755
+    yearAccuracy: exact
+    note: 乾隆二十年卒于家，年五十一；晚年定文稿删其十七，为鲒埼亭文集五十卷；仪征尝谓经学、史才、词科三者得一足传，而祖望兼之，其经史问答实足以继古贤、启后学，与顾炎武日知录相埒。
+    sources:
+      - work: 清史稿
+        part: 卷481·儒林传二·全祖望
+        kind: classic
 ---
 
 全祖望字绍衣，浙江鄞县人。清史稿记他十六岁能作古文，研讨经史；雍正七年督学王兰生选他充贡，入京后又举顺天乡试。乾隆元年受荐举博学鸿词；是春会试先成进士，选为翰林院庶吉士，遂不再参加鸿词科试。散馆时被置于最下等，归班以知县用，却没有再出仕。本传并记张廷玉与李绂不相能，二人都不喜欢祖望，而祖望也不往见。
