@@ -259,3 +259,5 @@
 | [xu-zhenqing](ming/xu-zhenqing.md) | 徐祯卿 | 徐祯卿 | full |
 | [zuo-guangdou](ming/zuo-guangdou.md) | 左光斗 | 左光斗 | full |
 | [zhou-shunchang](ming/zhou-shunchang.md) | 周顺昌 | 周顺昌 | full |
+| [yuan-zongdao](ming/yuan-zongdao.md) | 袁宗道 | 袁宗道 | full |
+| [yuan-zhongdao](ming/yuan-zhongdao.md) | 袁中道 | 袁中道 | full |

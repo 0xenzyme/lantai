@@ -300,3 +300,5 @@
 | [yi-jing](tang/yi-jing.md) | 义净 | 义净 | full |
 | [jincheng-gongzhu](tang/jincheng-gongzhu.md) | 金城公主 | 金城公主 | full |
 | [ouyang-xun](tang/ouyang-xun.md) | 欧阳询 | 欧阳询 | full |
+| [cui-hao-754](tang/cui-hao-754.md) | 崔颢 | 崔颢 | full |
+| [wang-han](tang/wang-han.md) | 王翰 | 王翰 | full |

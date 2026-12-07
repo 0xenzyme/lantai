@@ -15,6 +15,7 @@
 | [dongwu-mingjiang](collections/dongwu-mingjiang.md) | 东吴名将 | military | 4 |
 | [fengpei-jituan](collections/fengpei-jituan.md) | 丰沛集团 | era | 8 |
 | [gaige-huangdi](collections/gaige-huangdi.md) | 改革中的皇帝 | politics | 4 |
+| [gongan-sanyuan](collections/gongan-sanyuan.md) | 公安三袁 | literature | 3 |
 | [gudai-kexuejia](collections/gudai-kexuejia.md) | 古代科学家 | thought | 5 |
 | [gudai-nongxuejia](collections/gudai-nongxuejia.md) | 古代农学家 | thought | 3 |
 | [gudai-tianwen-shuxue](collections/gudai-tianwen-shuxue.md) | 古代天文历算家 | thought | 7 |
@@ -26,6 +27,8 @@
 | [kai-guo-huang-di](collections/kai-guo-huang-di.md) | 开国皇帝 | politics | 10 |
 | [kangyongqian-sanchao](collections/kangyongqian-sanchao.md) | 康雍乾三朝 | politics | 3 |
 | [langya-wangshi](collections/langya-wangshi.md) | 琅琊王氏 | era | 7 |
+| [lidai-fuzheng-dachen](collections/lidai-fuzheng-dachen.md) | 历代辅政大臣 | politics | 6 |
+| [lidai-jianchen](collections/lidai-jianchen.md) | 历代谏臣 | politics | 6 |
 | [lidai-mingyi](collections/lidai-mingyi.md) | 历代名医 | thought | 6 |
 | [lidai-nvshiren](collections/lidai-nvshiren.md) | 历代女诗人 | literature | 5 |
 | [lidai-shijia](collections/lidai-shijia.md) | 历代史家 | thought | 5 |
@@ -35,6 +38,7 @@
 | [mingdai-kangwo-mingjiang](collections/mingdai-kangwo-mingjiang.md) | 明代抗倭名将 | military | 3 |
 | [mingdai-neige-shoufu](collections/mingdai-neige-shoufu.md) | 明代内阁首辅 | politics | 6 |
 | [modai-huangdi](collections/modai-huangdi.md) | 末代皇帝 | politics | 4 |
+| [nanchao-kaiguo-huangdi](collections/nanchao-kaiguo-huangdi.md) | 南朝开国皇帝 | politics | 4 |
 | [nansong-zhongxing-sijiang](collections/nansong-zhongxing-sijiang.md) | 南宋中兴四将 | military | 4 |
 | [nantang-junzhu](collections/nantang-junzhu.md) | 南唐三主 | politics | 3 |
 | [qilinge-shiyi-gongchen](collections/qilinge-shiyi-gongchen.md) | 麒麟阁十一功臣 | era | 11 |
@@ -51,15 +55,19 @@
 | [songci-mingjia](collections/songci-mingjia.md) | 宋词名家 | literature | 6 |
 | [songming-lixue](collections/songming-lixue.md) | 宋明理学 | thought | 6 |
 | [taishanghuang](collections/taishanghuang.md) | 太上皇 | politics | 4 |
+| [tang-bianzai-shiren](collections/tang-bianzai-shiren.md) | 唐代边塞诗人 | literature | 5 |
 | [tang-song-ba-da-jia](collections/tang-song-ba-da-jia.md) | 唐宋八大家 | literature | 8 |
 | [tangchu-mingjiang](collections/tangchu-mingjiang.md) | 唐初名将 | military | 4 |
 | [tangdai-shufajia](collections/tangdai-shufajia.md) | 唐代书法大家 | literature | 5 |
 | [wanqing-yangwu](collections/wanqing-yangwu.md) | 晚清洋务重臣 | politics | 8 |
 | [wenjing-zhizhi](collections/wenjing-zhizhi.md) | 文景之治 | politics | 5 |
+| [wudai-kaiguo-huangdi](collections/wudai-kaiguo-huangdi.md) | 五代开国皇帝 | politics | 5 |
 | [wuxu-bianfa](collections/wuxu-bianfa.md) | 戊戌变法 | politics | 5 |
 | [xi-han-ming-jiang](collections/xi-han-ming-jiang.md) | 西汉名将 | military | 3 |
 | [xixing-qiufa](collections/xixing-qiufa.md) | 西行求法高僧 | thought | 3 |
 | [yangjiajiang](collections/yangjiajiang.md) | 杨家将 | literature | 3 |
+| [yangzhou-baguai](collections/yangzhou-baguai.md) | 扬州八怪 | literature | 5 |
+| [yuan-sijia](collections/yuan-sijia.md) | 元四家 | literature | 4 |
 | [yuntai-ershiba-jiang](collections/yuntai-ershiba-jiang.md) | 云台二十八将 | military | 28 |
 | [zhanguo-bianfajia](collections/zhanguo-bianfajia.md) | 战国变法家 | thought | 3 |
 | [zhanguo-sida-mingjiang](collections/zhanguo-sida-mingjiang.md) | 战国四大名将 | military | 4 |

@@ -1099,6 +1099,14 @@
     {
       "id": "zhou-shunchang",
       "lane": "chancellor"
+    },
+    {
+      "id": "yuan-zongdao",
+      "lane": "literati"
+    },
+    {
+      "id": "yuan-zhongdao",
+      "lane": "literati"
     }
   ],
   "relationTypes": [
@@ -5915,6 +5923,30 @@
       "target": "wang-shizhen",
       "type": "rival",
       "note": "宏道力排王李之学，益矫以清新轻俊，学者多舍王李从之目为公安体；宗李何王李者稍衰"
+    },
+    {
+      "source": "yuan-zongdao",
+      "target": "yuan-hongdao",
+      "type": "kin",
+      "note": "兄弟，明史称与兄宗道弟中道并有才名时称三袁"
+    },
+    {
+      "source": "yuan-hongdao",
+      "target": "yuan-zhongdao",
+      "type": "kin",
+      "note": "兄弟，公安体三袁之行末"
+    },
+    {
+      "source": "yuan-zongdao",
+      "target": "yuan-zhongdao",
+      "type": "kin",
+      "note": "兄弟，长兄定方向幼弟足遍天下"
+    },
+    {
+      "source": "hai-rui",
+      "target": "zhu-houcong",
+      "type": "ruler-subject",
+      "note": "上治安疏直谏世宗，市一棺诀妻子待罪于朝"
     }
   ],
   "events": [
