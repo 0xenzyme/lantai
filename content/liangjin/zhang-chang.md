@@ -14,6 +14,59 @@ sources:
   - work: 晋书
     part: 卷100·张昌传
     kind: classic
+experiences:
+  - id: taian-two-shiyan-qibing
+    label: 太安二年五月石岩山起兵立刘尼
+    year: 303
+    yearAccuracy: exact
+    yearNote: 《晋书》卷004惠帝纪太安二年「五月，义阳蛮张昌举兵反，以山都人丘沈为主……建元神凤」。
+    note: 太安二年于安陆石岩山屯聚，改名李辰，破太守弓钦军据江夏；迎山都县吏丘沈立为天子，改名刘尼称汉后，自为相国，建元神凤，郊祀服色依汉故事；散布讹言驱众，旬月间众至三万，江沔间一时猋起。
+    sources:
+      - work: 晋书
+        part: 卷004·惠帝纪·太安二年
+        kind: classic
+      - work: 晋书
+        part: 卷100·张昌传
+        kind: classic
+  - id: taian-two-xiangyang-sha-xin
+    label: 西破宛襄阳、别遣石冰东略江扬
+    year: 303
+    yearAccuracy: exact
+    yearNote: 惠帝纪将宛、襄阳之败及石冰寇扬州均系于太安二年（303）。
+    note: 昌自领其众西攻宛破赵骧、害羊伊，进攻襄阳害镇南大将军新野王歆；别率石冰东破江扬二州伪置守长，又遣陈贞等攻长沙湘东零陵诸郡，荆江扬豫徐五州多畏逼从逆；所置牧守皆桀盗小人，以劫掠为务，人情渐离。
+    sources:
+      - work: 晋书
+        part: 卷004·惠帝纪·太安二年
+        kind: classic
+      - work: 晋书
+        part: 卷100·张昌传
+        kind: classic
+  - id: taian-two-jingling-daibai
+    label: 竟陵苦战大败窜下俊山
+    year: 303
+    yearAccuracy: exact
+    yearNote: 惠帝纪六月「遣荆州刺史刘弘等讨张昌于方城，王师败绩」；弘遣陶侃等破昌于竟陵亦在是年。
+    note: 诏以刘弘镇宛，弘遣司马陶侃、参军蒯桓、皮初等讨昌于竟陵，苦战累日大破其众，纳降万计，昌沉窜下俊山；刘乔另遣李杨、尹奉总兵向江夏。
+    sources:
+      - work: 晋书
+        part: 卷004·惠帝纪·太安二年
+        kind: classic
+      - work: 晋书
+        part: 卷100·张昌传
+        kind: classic
+  - id: yongxing-one-qinzhan
+    label: 永兴元年被擒传首京师
+    year: 304
+    yearAccuracy: approx
+    yearNote: 卷100本传作「明年秋，乃擒之，传首京师」；通鉴卷085系荆州兵擒斩张昌于永兴元年（304），故年取304，月按「秋」。
+    note: 永兴元年秋荆州兵擒斩张昌，同党夷三族；其起事利用壬午征发与流民聚集迅速扩张，符瑞宣传不能替代治理，破灭甚速。
+    sources:
+      - work: 晋书
+        part: 卷100·张昌传
+        kind: classic
+      - work: 资治通鉴
+        part: 卷085·晋纪七·永兴元年
+        kind: classic
 ---
 
 张昌本为义阳蛮，早年任平氏县吏，武力出众，常自占卜、谈论攻战，旁人起初不以为意。李流在蜀起兵时，他曾潜藏半年、聚集数千人，并盗得幢麾，假称奉朝廷命令募兵讨李流。后来朝廷征发武勇赴益州，号为“壬午兵”。本传又记当时数术者称帝王将兴于江左，民众不愿西征，张昌党众因这些说法受惑；郡县官长被限期催遣，征兵转而屯聚劫掠，江夏又逢丰收，流民聚集。

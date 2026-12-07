@@ -14,6 +14,72 @@ sources:
   - work: 晋书
     part: 卷039·荀顗传
     kind: classic
+experiences:
+  - id: zhengyuan-yutao-bjian
+    label: 正元二年预讨毌丘俭进爵亭侯
+    year: 255
+    yearAccuracy: exact
+    yearNote: 毌丘俭、文钦反于正元二年正月（255，通鉴卷076纪年）。
+    note: 高贵乡公立，顗言于景帝宜速遣使宣德四方且察外志；毌丘俭、文钦果举兵反，顗预讨有功，进爵万岁亭侯，邑四百户；此前曹爽专权时营救太常傅嘏免于被害。
+    sources:
+      - work: 晋书
+        part: 卷039·荀顗传
+        kind: classic
+      - work: 资治通鉴
+        part: 卷076·魏纪八·正元二年
+        kind: classic
+  - id: yanxi-sikong-dingli
+    label: 咸熙中迁司空奉命撰定晋礼
+    year: 264
+    yearAccuracy: approx
+    yearNote: 本传作「咸熙中，遷司空」及「及蜀平，興復五等，命顗定禮儀」；蜀平于景元四年（263）冬，五等爵复置于咸熙初，取264年。
+    note: 咸熙中迁司空、进爵乡侯；蜀平兴复五等后奉命定礼仪，上请羊祜、任恺、庾峻、应贞、孔颢共删改旧文，撰定晋礼。
+    sources:
+      - work: 晋书
+        part: 卷039·荀顗传
+        kind: classic
+      - work: 资治通鉴
+        part: 卷078·魏纪十·景元四年
+        kind: classic
+  - id: taishi-yuan-linhuai-gong
+    label: 泰始元年受禅进爵临淮公
+    year: 265
+    yearAccuracy: exact
+    yearNote: 《晋书》卷003武帝纪泰始元年「司空荀顗为临淮公」。
+    note: 武帝受禅，司空荀顗进爵临淮公，食邑一千八百户；诏称其翼亮先皇、有佐命弼导之勋。
+    sources:
+      - work: 晋书
+        part: 卷003·帝纪第三·武帝纪
+        kind: classic
+      - work: 晋书
+        part: 卷039·荀顗传
+        kind: classic
+  - id: taishi-three-situ
+    label: 泰始三年九月拜司徒
+    year: 267
+    yearAccuracy: exact
+    yearNote: 《晋书》卷003武帝纪泰始三年「九月甲申……司空荀顗为司徒」。
+    note: 泰始三年九月甲申以司空荀顗为司徒；寻迁太尉、都督城外牙门诸军事，又以公行太子太傅，掌朝廷礼教与东宫辅导。
+    sources:
+      - work: 晋书
+        part: 卷003·帝纪第三·武帝纪
+        kind: classic
+      - work: 晋书
+        part: 卷039·荀顗传
+        kind: classic
+  - id: taishi-ten-si
+    label: 泰始十年四月薨于太尉
+    year: 274
+    yearAccuracy: exact
+    yearNote: 《晋书》卷003武帝纪泰始十年「夏四月己未，太尉、临淮公荀顗薨」。
+    note: 泰始十年四月己未薨，谥康，帝为举哀、皇太子临丧；时《正德》《大豫》雅颂未合，奉命定乐而事未终；咸宁初论次功臣，铭功太常、配享清庙。
+    sources:
+      - work: 晋书
+        part: 卷003·帝纪第三·武帝纪
+        kind: classic
+      - work: 晋书
+        part: 卷039·荀顗传
+        kind: classic
 ---
 
 荀顗字景倩，颍川人，魏太尉荀彧第六子。幼为姊婿陈群赏识，性至孝，少年已知名，博学多闻而善于推理。魏时凭父勋得任中郎，司马懿辅政后见而称许，擢为散骑侍郎，后迁侍中；他曾为魏少帝讲经，受封关内侯，也以《易》学与扶风王司马骏论仁孝先后，受到称许。

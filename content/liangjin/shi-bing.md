@@ -17,6 +17,46 @@ sources:
   - work: 晋书
     part: 卷100·张昌传
     kind: classic
+experiences:
+  - id: taian-two-jiangyang
+    label: 太安二年东破江扬二州伪置守长
+    year: 303
+    yearAccuracy: exact
+    yearNote: 惠帝纪系「昌别帅石冰寇扬州，刺史陈徽与战大败」于太安二年（303）；通鉴卷085同。
+    note: 受张昌遣东破江扬二州，败扬州刺史陈徽诸郡尽没，又攻破江州，伪置守长；临淮封云起兵寇徐州以应冰，张昌集团势力跨荆江扬豫徐五州。
+    sources:
+      - work: 晋书
+        part: 卷004·惠帝纪·太安二年
+        kind: classic
+      - work: 资治通鉴
+        part: 卷085·晋纪七·太安二年
+        kind: classic
+  - id: taian-two-zhouqi-jiaodong
+    label: 冬周玘起义兵江东讨冰
+    year: 303
+    yearAccuracy: exact
+    yearNote: 惠帝纪系周玘起义讨石冰于太安二年十一月丙寅，通鉴卷085作十二月，纪传小异，年同为303。
+    note: 周玘潜结前南平内史王矩，共推吴兴太守顾秘都督扬州九郡军事，江东人士同起义兵，斩冰所置吴兴太守区山及诸长史；冰遣将羌毒率数万人距玘，玘临阵斩之；冰自临淮退趣寿阳，征东将军刘准遣广陵度支陈敏击冰。
+    sources:
+      - work: 晋书
+        part: 卷004·惠帝纪·太安二年
+        kind: classic
+      - work: 晋书
+        part: 卷058·周玘传
+        kind: classic
+  - id: yongxing-one-si
+    label: 永兴元年三月兵败被张统所杀
+    year: 304
+    yearAccuracy: exact
+    yearNote: 通鉴卷085永兴元年「三月，冰北走，投封云，云司马张统斩冰及云以降，扬、徐二州平」。
+    note: 陈敏与冰战数十合、以少击众每战皆克，遂与周玘合攻冰于建康；三月冰北走投封云，封云司马张统斩冰及云以降，扬徐二州平；周玘、贺循皆散众还家，朝廷以陈敏为广陵相。
+    sources:
+      - work: 资治通鉴
+        part: 卷085·晋纪七·永兴元年
+        kind: classic
+      - work: 晋书
+        part: 卷058·周玘传
+        kind: classic
 ---
 
 现存记载将石冰置于张昌集团的东线战事中：张昌起兵后，派他率部攻取江、扬二州，并设置地方守长。张昌集团的势力一度跨及荆、江、扬、豫、徐五州，五州范围并非石冰一人所据；石冰负责的是东方战线，首先是控制江、扬地区并维持所置官吏。

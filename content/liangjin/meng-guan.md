@@ -18,6 +18,59 @@ sources:
   - work: 晋书
     part: 卷004·惠帝纪·永宁元年
     kind: classic
+experiences:
+  - id: yuankang-one-xuanzhao
+    label: 元康元年三月宣诏诛杨骏
+    year: 291
+    yearAccuracy: exact
+    yearNote: 通鉴卷082系于元康元年（291）三月辛卯；卷060叙于惠帝即位后，纪年从通鉴。
+    note: 受贾后旨与李肇启帝夜作诏，诬杨骏谋反，收骏及骏弟珧、济等皆夷三族；骏诛后迁黄门侍郎，特给亲信四十人，迁积弩将军、封上谷郡公。
+    sources:
+      - work: 资治通鉴
+        part: 卷082·晋纪四·元康元年
+        kind: classic
+      - work: 晋书
+        part: 卷060·孟观传
+        kind: classic
+  - id: yuankang-nine-zhongting
+    label: 元康九年正月中亭之战生擒齐万年
+    year: 299
+    yearAccuracy: exact
+    yearNote: 《晋书》卷004惠帝纪元康九年正月「左积弩将军孟观伐氐，战于中亭，大破之，获齐万年」。
+    note: 齐万年反于关中众数十万、诸将覆败相继；陈准、张华以赵王梁王等贵戚拥兵不用、周处丧败职此之由，荐观讨之；观统宿卫趫捷勇悍之兵并统关中士卒，身当矢石大战十数皆破之，遂生擒齐万年，威慑氐羌，转东羌校尉、征拜右将军。
+    sources:
+      - work: 晋书
+        part: 卷004·惠帝纪·元康九年
+        kind: classic
+      - work: 晋书
+        part: 卷060·孟观传
+        kind: classic
+  - id: yongning-lun-shuguan
+    label: 永宁元年赵王伦篡位署观屯宛
+    year: 301
+    yearAccuracy: exact
+    yearNote: 赵王伦篡位系永宁元年正月乙丑（《晋书》卷004惠帝纪）。
+    note: 赵王伦篡位，以观所在著绩，署为安南将军、监河北诸军事、假节屯宛；观子孟平为淮南王允前锋讨伦战死，孙秀以观杖兵在外，假言平为允兵所害，赠积弩将军以安观。
+    sources:
+      - work: 晋书
+        part: 卷004·惠帝纪·永宁元年
+        kind: classic
+      - work: 晋书
+        part: 卷060·孟观传
+        kind: classic
+  - id: yongning-fanshi-zhu
+    label: 四月帝反正后被斩夷三族
+    year: 301
+    yearAccuracy: approx
+    yearNote: 卷060仅记「及帝反正」后被斩；惠帝反正系永宁元年四月（301，卷004），301为按叙事推定的约年，非直载卒年。
+    note: 义军既起，多劝观应齐王冏；观以紫宫帝坐无他变，谓伦应之，不从众议而为伦守城；帝反正后，永饶冶令空桐机斩观首传于洛阳，遂夷三族。
+    sources:
+      - work: 晋书
+        part: 卷060·孟观传
+        kind: classic
+      - work: 晋书
+        part: 卷004·惠帝纪·永宁元年
+        kind: classic
 ---
 
 孟观字叔时，渤海东光人，少年时喜读书，能通晓天文。惠帝即位后，他逐步迁任殿中中郎。贾皇后想诛杀杨骏并废太后，数次向惠帝进言，又使人暗示孟观参与；楚王司马玮准备讨伐杨骏时，孟观奉贾后之命宣诏，并在诏中加以不实指控。杨骏被诛后，孟观升任黄门侍郎，获配亲信四十人，后任积弩将军并封上谷郡公。
