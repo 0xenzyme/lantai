@@ -18,6 +18,36 @@ sources:
   - work: 晋书
     part: 卷032·穆章何皇后
     kind: classic
+experiences:
+  - id: gaoshang-bushi
+    label: 州府交辟不就，答兄何充「第五之名何灭骠骑」
+    yearAccuracy: unknown
+    note: 何准弱冠知名，州府交辟并不就；兄何充为骠骑将军劝其仕，准以兄弟中排行第五答「第五之名何灭骠骑」，何充居宰辅权重一时，准仍散带衡门、唯诵佛经修营塔庙，朝廷征拜散骑郎亦不起。传文皆不系年。
+    sources:
+      - work: 晋书
+        part: 卷093·外戚·何准
+        kind: classic
+  - id: nian47-zu
+    label: 年四十七卒
+    yearAccuracy: unknown
+    note: 本传记何准年四十七卒而不系公元年；卒年无法确指，故年节点用 unknown（昇平元年追赠仅为卒年下限）。
+    sources:
+      - work: 晋书
+        part: 卷093·外戚·何准
+        kind: classic
+  - id: shengping1-zhuizeng
+    label: 升平元年追赠金紫光禄大夫、晋兴县侯
+    year: 357
+    yearAccuracy: exact
+    yearNote: 《晋书》卷093外戚传「昇平元年，追赠金紫光禄大夫，封晋兴县侯」，时值穆章何皇后（何准遗女何法倪）立后当年。
+    note: 升平元年朝廷追赠何准金紫光禄大夫、封晋兴县侯；子何惔以父素行高洁，上表让爵不受。
+    sources:
+      - work: 晋书
+        part: 卷093·外戚·何准
+        kind: classic
+      - work: 晋书
+        part: 卷032·穆章何皇后
+        kind: classic
 ---
 
 何准字幼道，是穆章何皇后的父亲。年轻时已以名声闻于州郡，各州府交相征辟，他都不肯应命。兄长何充任骠骑将军，曾劝他出仕；何准答道：“第五之名何灭骠骑？”他在兄弟中排行第五，不愿借入仕与兄长相争。

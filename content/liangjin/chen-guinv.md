@@ -17,6 +17,35 @@ sources:
   - work: 晋书
     part: 卷010·安帝纪
     kind: classic
+experiences:
+  - id: rugong-shuyuan
+    label: 以美色能歌弹入宫为淑媛，生安、恭二帝
+    yearAccuracy: unknown
+    note: 陈归女以美色、能歌弹入宫为淑媛，生安帝、恭帝；传文不系入宫与生子的年份，故年节点用 unknown。
+    sources:
+      - work: 晋书
+        part: 卷032·安德陈太后
+        kind: classic
+  - id: taiyuan15-beng-zhuichong
+    label: 太元十五年薨，追崇皇太后
+    year: 390
+    yearAccuracy: exact
+    yearNote: 《晋书》卷032安德陈太后传「太元十五年薨，赠夫人。追崇曰皇太后，神主祔于宣太后庙，陵曰熙平」。
+    note: 太元十五年陈归女薨，先赠夫人，追崇皇太后，神主祔宣太后庙，陵名熙平。
+    sources:
+      - work: 晋书
+        part: 卷032·安德陈太后
+        kind: classic
+  - id: longan3-zhuidezhang
+    label: 隆安三年安帝追尊德皇太后
+    year: 399
+    yearAccuracy: exact
+    yearNote: 《晋书》卷010安帝纪隆安三年「三月己卯，追尊所生陈夫人为德皇太后」。
+    note: 隆安三年三月己卯，安帝追尊所生陈夫人为德皇太后；「所生」点明其为安帝生母，追尊时她已去世。
+    sources:
+      - work: 晋书
+        part: 卷010·安帝纪
+        kind: classic
 ---
 
 陈归女是松滋浔阳人，父亲陈广以倡进身，仕至平昌太守。后妃传以安德陈太后为篇题，先记籍贯和父亲仕历，再转入她本人的宫中经历。父亲的太守官职属于陈广；陈归女的生平从入宫后的名位写起，两人的经历不可混作一条仕途。

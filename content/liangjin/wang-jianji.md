@@ -21,6 +21,41 @@ sources:
   - work: 晋书
     part: 卷093·外戚传·王遐
     kind: classic
+experiences:
+  - id: weihui-shizi
+    label: 为会稽王妃，生世子道生
+    yearAccuracy: unknown
+    note: 王简姬以冠族初为会稽王妃，生道生，道生立为世子；传文不系成婚与生子年份，故年节点用 unknown。
+    sources:
+      - work: 晋书
+        part: 卷032·简文顺王皇后
+        kind: classic
+      - work: 晋书
+        part: 卷064·简文三子
+        kind: classic
+  - id: yonghe4-youfei
+    label: 永和四年母子俱被幽废，以忧薨
+    year: 348
+    yearAccuracy: exact
+    yearNote: 《晋书》卷032简文顺王皇后传「永和四年，母子並失帝意，俱被幽廢，后遂以憂薨」。
+    note: 永和四年王简姬与世子道生并失会稽王（简文帝）之意，俱被幽废；道生后以忧卒年二十四无后，简姬遂以忧薨。
+    sources:
+      - work: 晋书
+        part: 卷032·简文顺王皇后
+        kind: classic
+      - work: 晋书
+        part: 卷064·简文三子
+        kind: classic
+  - id: xianan2-zhuizun
+    label: 咸安二年追尊顺皇后，合葬高平陵
+    year: 372
+    yearAccuracy: exact
+    yearNote: 《晋书》卷032「咸安二年，孝武帝即位，追尊曰順皇后，合葬高平陵」。
+    note: 咸安二年孝武帝即位，追尊生母王简姬为顺皇后，与简文帝合葬高平陵；同条追赠后父王遐特进、光禄大夫加散骑常侍。
+    sources:
+      - work: 晋书
+        part: 卷032·简文顺王皇后
+        kind: classic
 ---
 
 王简姬是太原晋阳人，父亲王遐；本传以其出自冠族说明她成为会稽王妃的背景。外戚传记王遐字桓子，仕至光禄勋，宁康初追赠特进、光禄大夫并加散骑常侍。她后来嫁给简文帝，生下儿子道生，道生被立为世子。王简姬由宗室王妃进入储位家庭，身份既与丈夫的宗室地位相连，也因儿子成为世子而多了一层母亲身份。

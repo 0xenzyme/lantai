@@ -23,6 +23,59 @@ sources:
   - work: 資治通鑑
     part: 卷107·晉紀二十九
     kind: classic
+experiences:
+  - id: xianan1-hewen
+    label: 御史中丞任上奏劾桓温吹角大不敬
+    year: 371
+    yearAccuracy: exact
+    yearNote: 《晋书》卷009简文帝纪咸安元年「冬十一月己酉即皇帝位。桓溫出次中堂，令兵屯衛」；本传「值海西廢，簡文帝登阼，未解嚴，大司馬桓溫屯中堂，吹警角，恬奏劾溫大不敬」即系其时。
+    note: 海西公被废、简文帝即位而朝廷未解严，桓温屯中堂吹警角，御史中丞司马恬奏劾温大不敬请科罪，温视奏叹「此兒乃敢彈我，真可畏也」。
+    sources:
+      - work: 晋书
+        part: 卷037·谯敬王恬
+        kind: classic
+      - work: 晋书
+        part: 卷009·简文帝纪
+        kind: classic
+  - id: taiyuan11-puye
+    label: 太元十一年拜尚书右仆射
+    year: 386
+    yearAccuracy: exact
+    yearNote: 《晋书》卷009孝武帝纪太元十一年「癸巳，以尚書僕射陸納爲尚書左僕射，譙王恬爲尚書右僕射」。
+    note: 恬此前已历右卫将军、司雍秦梁四州大中正、尚书、侍中领左卫将军、吴国内史兼太子詹事；太元十一年拜尚书右仆射。
+    sources:
+      - work: 晋书
+        part: 卷009·孝武帝纪
+        kind: classic
+      - work: 晋书
+        part: 卷037·谯敬王恬
+        kind: classic
+  - id: taiyuan13-zhenbei
+    label: 太元十三年出为镇北将军、青兖二州刺史
+    year: 388
+    yearAccuracy: exact
+    yearNote: 《晋书》卷009孝武帝纪太元十三年「夏四月戊午……譙王恬之爲鎮北將軍、青兗二州刺史」；《资治通鉴》卷107记其代朱序督兖、冀、幽、并诸军事。
+    note: 孝武帝倚重恬宗室勋望与才用，四月戊午以之为镇北将军、青兖二州刺史，都督兖青冀幽并诸军事、假节出镇。
+    sources:
+      - work: 晋书
+        part: 卷009·孝武帝纪
+        kind: classic
+      - work: 晋书
+        part: 卷037·谯敬王恬
+        kind: classic
+  - id: taiyuan15-zu
+    label: 太元十五年薨，追赠车骑将军
+    year: 390
+    yearAccuracy: exact
+    yearNote: 《晋书》卷009孝武帝纪太元十五年「春正月乙亥，鎮北將軍、譙王恬之薨」。
+    note: 太元十五年正月乙亥司马恬薨，追赠车骑将军；四子尚之、恢之、允之、休之，尚之嗣封。
+    sources:
+      - work: 晋书
+        part: 卷009·孝武帝纪
+        kind: classic
+      - work: 晋书
+        part: 卷037·谯敬王恬
+        kind: classic
 ---
 
 司马恬字元愉，是谯烈王司马无忌之子。少年时任散骑侍郎，逐渐升至散骑常侍、黄门郎、御史中丞。海西公被废、简文帝即位时，朝廷仍未解严，大司马桓温驻在中堂吹警角；司马恬上奏弹劾桓温大不敬，请求定罪。桓温见奏后感叹：“此儿乃敢弹我，真可畏也。”本传称他忠正有干局，在朝廷中令人敬畏。

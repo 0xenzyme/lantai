@@ -18,6 +18,59 @@ sources:
   - work: 资治通鉴
     part: 卷094·晋纪十六·咸和三年
     kind: classic
+experiences:
+  - id: yongchang1-juwangdun
+    label: 王敦举兵，拒甘卓试探忠于朝廷
+    year: 322
+    yearAccuracy: exact
+    yearNote: 王敦举兵在永昌元年（322，见《晋书》卷006元帝纪）；本传「王敦之反也，梁州刺史甘卓不從，欲觀該去就」即系其时。
+    note: 王敦之反，梁州刺史甘卓不从，欲观魏该去就，试以敦旨动之；该答「我本去賊，惟忠於國。今王公舉兵向天子，非吾所宜與也」，遂距而不应。
+    sources:
+      - work: 晋书
+        part: 卷063·魏该传
+        kind: classic
+      - work: 晋书
+        part: 卷006·元帝纪
+        kind: classic
+  - id: xianhe1-benxiangyang
+    label: 刘曜部寇酂，帅众奔襄阳
+    year: 326
+    yearAccuracy: exact
+    yearNote: 《晋书》卷007成帝纪咸和元年冬十月「是月，劉曜將黃秀、帛成寇酂，平北將軍魏該帥眾奔襄陽」。
+    note: 该此前以周访讨杜曾功诏为顺阳太守，受任前锋都督、平北将军、雍州刺史；咸和元年十月刘曜将黄秀、帛成寇酂，魏该帅众奔襄阳。
+    sources:
+      - work: 晋书
+        part: 卷007·成帝纪
+        kind: classic
+      - work: 晋书
+        part: 卷063·魏该传
+        kind: classic
+  - id: xianhe3-caizhou
+    label: 苏峻之乱帅舟军赴蔡洲，受陶侃节度
+    year: 328
+    yearAccuracy: exact
+    yearNote: 《晋书》卷007成帝纪咸和三年（328）五月「丙午，征西大將軍陶侃、平南將軍溫嶠、護軍將軍庾亮、平北將軍魏該舟軍四萬，次于蔡洲」。
+    note: 苏峻反后魏该率众救台，军次石头受陶侃节度；五月丙午与陶侃、温峤、庾亮舟军四万次于蔡洲。
+    sources:
+      - work: 晋书
+        part: 卷007·成帝纪
+        kind: classic
+      - work: 晋书
+        part: 卷063·魏该传
+        kind: classic
+  - id: xianhe3-zuyudao
+    label: 病笃还屯，卒于道葬武陵
+    year: 328
+    yearAccuracy: exact
+    yearNote: 《晋书》卷007成帝纪咸和三年六月「壬辰，平北將軍、雍州刺史魏該卒于師」；《资治通鉴》卷094同系此年。
+    note: 峻未平，该病笃还屯，卒于道葬武陵，从子魏雄统其众。
+    sources:
+      - work: 晋书
+        part: 卷007·成帝纪
+        kind: classic
+      - work: 资治通鉴
+        part: 卷094·晋纪十六·咸和三年
+        kind: classic
 ---
 
 魏该一名亥，本来侨居京兆阴磐。河间王司马顒讨伐赵王伦时，他担任将兵都尉；刘曜攻洛阳，他随魏浚赴难并守金墉城，因此得以保全。其后刘曜围攻魏浚，浚夜遁被擒而死，族子魏该领其众。魏该逐渐成为当地领兵者，同李矩、郭默结盟抵御刘曜；荀籓任命他为武威将军，元帝承制又加冠军将军、河东太守，并令他统护河东、河南、平阳三郡。

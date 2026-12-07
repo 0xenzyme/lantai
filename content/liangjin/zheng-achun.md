@@ -14,6 +14,45 @@ sources:
   - work: 晋书
     part: 卷032·简文宣郑太后
     kind: classic
+experiences:
+  - id: jianwu1-naruren
+    label: 建武元年纳为琅邪王夫人，甚有宠
+    year: 317
+    yearAccuracy: exact
+    yearNote: 《晋书》卷032简文宣郑太后传「建武元年，納爲琅邪王夫人，甚有寵」；建武元年即元帝为晋王之317年。
+    note: 元帝为丞相时将纳吴氏女，或言「鄭氏女雖嫠，賢於吳氏遠矣」；建武元年纳郑阿春为琅邪王夫人；其忧妹未嫁，帝托刘隗为择佳对、召王褒为尚书郎以悦后意。
+    sources:
+      - work: 晋书
+        part: 卷032·简文宣郑太后
+        kind: classic
+  - id: shengzi-jianwen
+    label: 生琅邪悼王、简文帝、寻阳公主
+    yearAccuracy: unknown
+    note: 郑阿春生琅邪悼王、简文帝昱与寻阳公主；帝称尊号后，诏太子及东海、武陵王皆母事之；帝崩后称建平国夫人。生卒皆不系年，故年节点用 unknown。
+    sources:
+      - work: 晋书
+        part: 卷032·简文宣郑太后
+        kind: classic
+  - id: xianhe1-beng
+    label: 咸和元年薨，追号会稽太妃
+    year: 326
+    yearAccuracy: exact
+    yearNote: 《晋书》卷032简文宣郑太后传「咸和元年薨」；简文帝时为琅邪王服重、徙封会稽王并追号会稽太妃皆在此后。
+    note: 咸和元年郑阿春薨，简文帝时为琅邪王，上疏请服重丧，明穆皇后不夺其志；朝廷乃徙琅邪王昱为会稽王，追号后曰会稽太妃。
+    sources:
+      - work: 晋书
+        part: 卷032·简文宣郑太后
+        kind: classic
+  - id: taiyuan19-zhuizun
+    label: 太元十九年追尊简文太后，陵曰嘉平
+    year: 394
+    yearAccuracy: exact
+    yearNote: 《晋书》卷032简文宣郑太后传「太元十九年，孝武帝下詔……上太妃尊號曰簡文太后。于是立廟于太廟路西，陵曰嘉平」。
+    note: 太元十九年孝武帝依先帝遗旨、依阳秋二汉孝怀皇帝故事上太妃尊号曰简文太后，立庙太庙路西；群臣多谓应配食元帝，帝问太子前率徐邈，邈谓平素不伉俪于先帝、祔葬配食义所不可，帝从之。
+    sources:
+      - work: 晋书
+        part: 卷032·简文宣郑太后
+        kind: classic
 ---
 
 郑阿春是河南荥阳人，出自世代冠族；祖父郑合任临济令，父亲郑恺字祖元，任安丰太守。她早年丧父，没有兄弟，在四姐妹中居长。她先嫁给渤海田氏，生下一子后守寡，依靠舅父濮阳吴氏居住。前婚所生之子与她后来为元帝生的孩子分属两段婚姻，传文将两段经历分别记下。

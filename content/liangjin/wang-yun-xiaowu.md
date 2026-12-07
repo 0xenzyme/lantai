@@ -17,6 +17,64 @@ sources:
   - work: 晋书
     part: 卷032·孝武定王皇后
     kind: classic
+experiences:
+  - id: wuxing-kaicang
+    label: 吴兴开仓赈饥，坐违科降晋陵太守
+    yearAccuracy: unknown
+    note: 王蕴补吴兴太守甚有德政，郡荒民饥辄开仓赡恤，主簿请先列表待报，蕴答「專輒之愆，罪在太守」，大振贷之，赖全者十七八；朝廷以违科免官，士庶诣阙讼之，诏特左降晋陵太守，复有惠化百姓歌之。传文不系年，故年节点用 unknown。
+    sources:
+      - work: 晋书
+        part: 卷093·外戚·王蕴
+        kind: classic
+  - id: ningkang3-houfu
+    label: 女立为皇后，封建昌县侯固辞不受
+    year: 375
+    yearAccuracy: exact
+    yearNote: 《晋书》卷009孝武帝纪宁康三年（375）八月癸巳立皇后王氏；本传记定后立后蕴迁光禄大夫封建昌县侯固辞，即系此年。
+    note: 定后立，蕴以后父迁光禄大夫领五兵尚书、本州大中正，封建昌县侯；以恩泽赐爵非三代令典固辞不受，朝廷敦劝终不肯拜。
+    sources:
+      - work: 晋书
+        part: 卷093·外戚·王蕴
+        kind: classic
+      - work: 晋书
+        part: 卷009·孝武帝纪
+        kind: classic
+  - id: taiyuan2-jingkou
+    label: 左将军徐州刺史，受命镇京口
+    year: 377
+    yearAccuracy: exact
+    yearNote: 《晋书》卷009孝武帝纪太元二年（377）「冬十月辛丑……尚書王蘊爲徐州刺史、督江南晉陵諸軍」。
+    note: 蕴复固让徐州刺史之任，谢安劝其「宜依褚公故事，可暫臨此任，以紓國姻之重」，乃受命镇京口。
+    sources:
+      - work: 晋书
+        part: 卷009·孝武帝纪
+        kind: classic
+      - work: 晋书
+        part: 卷093·外戚·王蕴
+        kind: classic
+  - id: taiyuan4-puye
+    label: 太元四年迁尚书仆射，后求出为会稽内史
+    year: 379
+    yearAccuracy: exact
+    yearNote: 《晋书》卷009孝武帝纪太元四年（379）「秋八月丁亥，以左將軍王蘊爲尚書僕射」。
+    note: 太元四年八月丁亥蕴为尚书仆射，将军如故；迁丹阳尹后以姻戚不欲在内，苦求外出，复为都督浙江东五郡、镇军将军、会稽内史；素嗜酒末年尤甚，在会稽略少醒日，犹以和简为百姓所悦。
+    sources:
+      - work: 晋书
+        part: 卷009·孝武帝纪
+        kind: classic
+      - work: 晋书
+        part: 卷093·外戚·王蕴
+        kind: classic
+  - id: taiyuan9-zu
+    label: 太元九年卒，追赠开府仪同三司
+    year: 384
+    yearAccuracy: exact
+    yearNote: 《晋书》卷093外戚传「太元九年卒，年五十五，追贈左光祿大夫、開府儀同三司」。
+    note: 太元九年王蕴卒，年五十五，追赠左光禄大夫、开府仪同三司；长子华早卒，次恭、弟爽知名当世。
+    sources:
+      - work: 晋书
+        part: 卷093·外戚·王蕴
+        kind: classic
 ---
 
 王蕴字叔仁，司徒左长史王濛之子，也是孝武定王皇后的父亲。起家为佐著作郎，历迁尚书吏部郎。史书称他“性平和，不抑寒素”：每逢官位空缺，即使求者众多，他也不偏私裁断，而将人选的门第与才干分别陈报简文帝，希望按各人所长进用，因此未获任用者也少有怨言。
