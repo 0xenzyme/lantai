@@ -15,6 +15,32 @@ sources:
   - work: 清史稿
     part: 卷484·文苑传·性德
     kind: classic
+experiences:
+  - id: nalan-jinshi-shiwei
+    label: 康熙十四年成进士授三等侍卫
+    year: 1675
+    yearAccuracy: exact
+    note: 传云「康熙十四年成进士，年十六」；初名成德，以避皇太子允礽嫌名改。圣祖以其世家子授三等侍卫，再迁至一等；令赋乾清门应制诗、译御制松赋皆称旨。事亲孝，侍疾衣不解带。
+    sources:
+      - work: 清史稿
+        part: 卷484·文苑传
+        kind: classic
+  - id: nalan-tongzhitang-jingjie
+    label: 乡试出徐乾学门、裒刻通志堂经解
+    yearAccuracy: unknown
+    note: 本传不系年：性德乡试出徐乾学门，与从揅讨学术，裒刻宋、元人说经诸书为之序，附自撰礼记陈氏集说补正，合为通志堂经解；善诗尤长倚声，遍涉南唐北宋诸家，著饮水、侧帽二集，清新秀隽自然超逸。
+    sources:
+      - work: 清史稿
+        part: 卷484·文苑传
+        kind: classic
+  - id: nalan-guzhenguan-jiaoyou
+    label: 与顾贞观等交游、营救吴兆骞
+    yearAccuracy: unknown
+    note: 本传不系年：好宾礼士大夫，与严绳孙、顾贞观、陈维崧、姜宸英诸人游；贞观友吴江吴兆骞坐科场狱戍宁古塔，贞观赋金缕曲二篇寄焉，性德读之叹曰「山阳思旧、都尉河梁，并此而三矣」，贞观因力请为兆骞谋得释还，士尤称之。后疾作，上遣中官将御医视疾，遽卒，年止三十一，本传不载卒年。
+    sources:
+      - work: 清史稿
+        part: 卷484·文苑传
+        kind: classic
 ---
 
 纳兰性德，叶赫那拉氏，大学士明珠长子，字容若，满洲正黄旗人。《清史稿》称其为纳喇氏、明珠之子；他初名成德，因避皇太子允礽嫌名改名。幼年习骑射，稍长擅长文翰；康熙十四年成进士，传称其时年十六。圣祖以其世家子授三等侍卫，后迁一等；又命他作乾清门应制诗、译御制《松赋》，均称帝意。

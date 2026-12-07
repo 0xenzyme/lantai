@@ -38,6 +38,43 @@ works:
       - work: 清史稿
         part: 卷481·段玉裁
         kind: classic
+experiences:
+  - id: duan-yucai-ju-ren-shishi
+    label: 举人后师事戴震
+    year: 1760
+    yearAccuracy: exact
+    note: 乾隆二十五年举人；至京师见休宁戴震，好其学，遂师事之。
+    sources:
+      - work: 清史稿
+        part: 卷481·儒林传
+        kind: classic
+  - id: duan-yucai-sichuan-zhixian
+    label: 官四川知县篝灯著六书音均表
+    yearAccuracy: unknown
+    note: 本传不系年：以教习得贵州知县，旋调四川，署富顺及南溪县事，又办理化林坪站务；时大兵征金川挽输络绎，玉裁处分毕辄篝灯著述不辍，著六书音均表五卷析古韵为十七部；戴震伟其所学之精，云自唐以来讲韵学者所未发。
+    sources:
+      - work: 清史稿
+        part: 卷481·儒林传
+        kind: classic
+  - id: duan-yucai-yinji-gui
+    label: 年四十六引疾归键户著述
+    year: 1780
+    yearAccuracy: approx
+    yearNote: 本传云「年四十六，以父老引疾归，键户不问世事者三十余年」，未系年号；据卒年八十一（嘉庆二十年，1815）上推虚岁四十六，约当乾隆四十五年（1780）。
+    note: 寻任巫山县，年四十六以父老引疾归，键户不问世事者三十余年。
+    sources:
+      - work: 清史稿
+        part: 卷481·儒林传
+        kind: classic
+  - id: duan-yucai-zu
+    label: 嘉庆二十年卒
+    year: 1815
+    yearAccuracy: exact
+    note: 嘉庆二十年卒，年八十一；积数十年精力专说说文，著说文解字注三十卷，述汉读考先成周礼六卷，又著古文尚书撰异三十二卷等；初与高邮王念孙俱师戴震，故戴氏有段、王两家之学，卒后王念孙谓其弟子长洲曰「若膺死，天下遂无读书人矣」。
+    sources:
+      - work: 清史稿
+        part: 卷481·儒林传
+        kind: classic
 ---
 
 段玉裁字若膺，号懋堂，江苏金坛人。乾隆二十五年中举，到京师后敬慕休宁戴震之学，遂执弟子礼。此后以教习任贵州知县，旋调四川，曾署富顺、南溪县事，又办理化林坪站务。金川用兵时军需转运繁忙，他处理完公事仍挑灯著述。他撰《六书音均表》，从古韵分部入手，批评旧说混淆支、佳、脂、微等韵，最终厘为十七部；戴震称其见解为唐以来韵学者所未发。

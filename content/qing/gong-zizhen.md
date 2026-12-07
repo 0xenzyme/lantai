@@ -23,6 +23,41 @@ works:
       - work: 清史稿
         part: 卷148·艺文四
         kind: classic
+experiences:
+  - id: gong-zizhen-shuowen-shouye
+    label: 十二岁段玉裁授说文部目
+    yearAccuracy: unknown
+    note: 本传不系年：父丽正进士官苏松兵备道，为段玉裁婿，能传其学；巩祚十二岁，玉裁授以说文部目，故其说经必原本字训。
+    sources:
+      - work: 清史稿
+        part: 卷486·文苑传
+        kind: classic
+  - id: gong-zizhen-zhongshu-shangshu
+    label: 援例为中书、上书论西北塞外
+    yearAccuracy: unknown
+    note: 本传不系年：初由举人援例为中书；官中书时上书总裁论西北塞外部落源流山川形势，订一统志之疏漏凡五千言；后复上书论礼部四司政体宜沿革者亦三千言；洊擢宗人府主事改礼部，谒告归遂不出。
+    sources:
+      - work: 清史稿
+        part: 卷486·文苑传
+        kind: classic
+  - id: gong-zizhen-daochang-jinshi
+    label: 道光年间成进士
+    yearAccuracy: unknown
+    note: 本传仅云「道光时成进士，归本班」，未系年号。
+    sources:
+      - work: 清史稿
+        part: 卷486·文苑传
+        kind: classic
+  - id: gong-zizhen-zu
+    label: 卒于丹阳书院
+    year: 1841
+    yearAccuracy: approx
+    yearNote: 本传云「年五十，卒於丹陽書院」，无年号；库内卒年取通说道光二十一年（1841），非本传明文。
+    note: 年五十卒于丹阳书院；其文字骜桀出入诸子百家自成学派，所至必惊众名声藉藉，顾仕宦不达；著有尚书序大义、春秋决事比、定庵诗文集等。
+    sources:
+      - work: 清史稿
+        part: 卷486·文苑传
+        kind: classic
 ---
 
 字璱人，号定盦，浙江仁和人。道光中成进士，官内阁中书、礼部主事。学宗公羊，长于西北舆地，讥切时政，主更法。道光二十一年卒于丹阳书院，年五十。

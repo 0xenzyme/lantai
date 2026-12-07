@@ -31,6 +31,52 @@ works:
       - work: 清史稿
         part: 卷485·姚鼐
         kind: classic
+experiences:
+  - id: yao-nai-jinshi
+    label: 乾隆二十八年进士
+    year: 1763
+    yearAccuracy: exact
+    note: 乾隆二十八年进士，选庶吉士，改礼部主事；历充山东、湖南乡试考官、会试同考官，所得多知名士。
+    sources:
+      - work: 清史稿
+        part: 卷485·文苑传
+        kind: classic
+  - id: yao-nai-siku
+    label: 四库全书馆充纂修官
+    year: 1773
+    yearAccuracy: approx
+    yearNote: 本传不系年，仅云四库馆开充纂修官；四库馆之开据卷481·戴震传系乾隆三十八年（1773）。
+    note: 四库馆开，充纂修官；书成，以御史记名，乞养归。
+    sources:
+      - work: 清史稿
+        part: 卷485·文苑传
+        kind: classic
+  - id: yao-nai-zhushu-shuyuan
+    label: 主讲江南钟山书院四十余年
+    yearAccuracy: unknown
+    note: 本传不系年：自告归后主讲江南、钟山书院四十余年，以诲迪后进为务；清约寡欲，接人极和蔼，世言学品兼备推鼐无异词。
+    sources:
+      - work: 清史稿
+        part: 卷485·文苑传
+        kind: classic
+  - id: yao-nai-luming
+    label: 重赴鹿鸣加四品衔
+    year: 1810
+    yearAccuracy: exact
+    note: 嘉庆十五年重赴鹿鸣，加四品衔。
+    sources:
+      - work: 清史稿
+        part: 卷485·文苑传
+        kind: classic
+  - id: yao-nai-zu
+    label: 嘉庆二十年卒
+    year: 1815
+    yearAccuracy: exact
+    note: 二十年卒，年八十有五；工为古文，康熙间方苞名重一时，同邑刘大櫆继之，鼐世父範与大櫆善，鼐本所闻于家庭师友间者益以自得，三人皆籍桐城，世传以为桐城派，论者以为辞迈于方、理深于刘；尝仿王士祯五七言古体诗选为今体诗选；著九经说、惜抱轩文集、诗集等。
+    sources:
+      - work: 清史稿
+        part: 卷485·文苑传
+        kind: classic
 ---
 
 姚鼐，字姬传，桐城人，刑部尚书文然玄孙。乾隆二十八年进士，选庶吉士，改礼部主事；历充山东、湖南乡试考官和会试同考官，所取多为知名士。四库馆开，姚鼐充纂修官；书成后以御史记名，辞职乞养归乡。

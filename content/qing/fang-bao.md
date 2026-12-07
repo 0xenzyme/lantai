@@ -31,6 +31,61 @@ works:
       - work: 清史稿
         part: 卷148·艺文四
         kind: classic
+experiences:
+  - id: fang-bao-ju-ren
+    label: 康熙三十八年举人
+    year: 1699
+    yearAccuracy: exact
+    note: 篤学修內行，治古文，自为诸生已有声于时；康熙三十八年举人。
+    sources:
+      - work: 清史稿
+        part: 卷290·列传·方苞
+        kind: classic
+  - id: fang-bao-huishi-gui
+    label: 会试中式闻母病归侍
+    year: 1706
+    yearAccuracy: exact
+    note: 四十五年会试中式，将应殿试，闻母病归侍。
+    sources:
+      - work: 清史稿
+        part: 卷290·列传·方苞
+        kind: classic
+  - id: fang-bao-nanshanji-yu
+    label: 南山集案辞连下狱
+    year: 1711
+    yearAccuracy: exact
+    note: 五十年副都御史赵申乔劾编修戴名世所著南山集、孑遗录有悖逆语，辞连苞族祖孝标；名世与苞同县亦工古文，苞为序其集，并逮下狱。
+    sources:
+      - work: 清史稿
+        part: 卷290·列传·方苞
+        kind: classic
+  - id: fang-bao-zhi-nanshufang
+    label: 免罪入旗、召直南书房
+    year: 1713
+    yearAccuracy: exact
+    note: 五十二年狱成，名世坐斩，苞及诸与是狱有乾连者皆免罪入旗；圣祖夙知苞文学，大学士李光地亦荐苞，乃召苞直南书房，未几改直蒙养斋，编校御制乐律算法诸书。
+    sources:
+      - work: 清史稿
+        part: 卷290·列传·方苞
+        kind: classic
+  - id: fang-bao-sanli-yishu
+    label: 乾隆元年充三礼义疏副总裁
+    year: 1736
+    yearAccuracy: exact
+    note: 世宗即位赦苞及族人归原籍，召入对慰谕之；雍正二年乞归里葬母，三年还京师入直如故，居数年特授左中允，三迁内阁学士，以足疾辞命专领修书；乾隆元年充三礼义疏副总裁，命再直南书房擢礼部侍郎，仍以足疾辞，许解侍郎任以原衔食俸；高宗命苞选录明及本朝诸大家时艺，书成为钦定四书文。
+    sources:
+      - work: 清史稿
+        part: 卷290·列传·方苞
+        kind: classic
+  - id: fang-bao-zu
+    label: 乾隆十四年卒
+    year: 1749
+    yearAccuracy: exact
+    note: 苞以事忤河道总督高斌，被发请托私书，上稍不直苞，削侍郎衔仍命修三礼义疏；年已将八十病日深，赐侍讲衔许还里；十四年卒，年八十二；其学宗程朱尤究心春秋三礼，为文尤严于义法，为古文正宗，号桐城派。
+    sources:
+      - work: 清史稿
+        part: 卷290·列传·方苞
+        kind: classic
 ---
 
 方苞，字灵皋，江南桐城人，父仲舒寄籍上元，方苞为其次子。少年笃学、修身谨慎，治古文已有声名；康熙三十八年中举，四十五年会试中式，原将参加殿试，因母病返家侍奉。康熙五十年，副都御史赵申乔弹劾戴名世《南山集》《孑遗录》有悖逆言论，方苞因给同县戴名世文集作序而被牵连下狱。五十二年狱案结后，戴名世被斩，方苞及其他有牵连者免罪入旗。康熙帝早知其文学，李光地也荐举他，遂召入南书房，后改直蒙养斋，编校御制乐律、算法书；康熙六十一年又命为武英殿修书总裁。雍正即位后赦其出旗，准回原籍。

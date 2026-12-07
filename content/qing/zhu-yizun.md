@@ -15,6 +15,34 @@ sources:
   - work: 清史稿
     part: 卷484·文苑传·朱彝尊
     kind: classic
+experiences:
+  - id: zhu-yizun-hongbo-jiantao
+    label: 试博学鸿词除检讨同修明史
+    year: 1679
+    yearAccuracy: exact
+    note: 康熙十八年试鸿博，除检讨；与富平李因笃、吴江潘耒、无锡严绳孙皆以布衣入选，同修明史。建议访遗书、宽期限，毋效元史之迫时日；又辨方孝孺之友诸人咸不及于难，谓九族本宗一族不足据，作史者未可存门户之见、以同异分邪正。
+    sources:
+      - work: 清史稿
+        part: 卷484·文苑传
+        kind: classic
+  - id: zhu-yizun-nanshufang
+    label: 充日讲起居注官入值南书房
+    year: 1681
+    yearAccuracy: exact
+    note: 二十年充日讲起居注官，典试江南称得士；入值南书房，赐紫禁城骑马，数与内廷宴、被文绮时果之赉皆纪以诗；旋坐私挟小胥入内写书被劾降一级，后复原官。
+    sources:
+      - work: 清史稿
+        part: 卷484·文苑传
+        kind: classic
+  - id: zhu-yizun-jiagui-wuxi
+    label: 假归里居、御书「研经博物」之赐
+    year: 1692
+    yearAccuracy: exact
+    note: 三十一年假归；圣祖南巡，迎驾无锡，御书「研经博物」额赐之。传称当时王士祯工诗、汪琬工文、毛奇龄工考据，独彝尊兼有众长；著经义考、日下旧闻、曝书亭集，又选明诗综，卒年八十一。
+    sources:
+      - work: 清史稿
+        part: 卷484·文苑传
+        kind: classic
 ---
 
 朱彝尊，字锡鬯，秀水人，明大学士国祚曾孙。本传称他“生有异秉”，读书过目不忘。家贫后客游四方，南越岭，北出云朔，东泛沧海，登之罘、经瓯越；沿途搜集丛祠、荒冢、破炉和残碣文字，逐一考证，并与史传参校异同。归里后，他约李良年、周篔、缪泳等人作诗课，文名逐渐传开。

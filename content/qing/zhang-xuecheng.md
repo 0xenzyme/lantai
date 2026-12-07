@@ -29,6 +29,32 @@ works:
       - work: 清史稿
         part: 卷146·艺文二
         kind: classic
+experiences:
+  - id: zhang-xuecheng-jinshi
+    label: 乾隆四十三年进士
+    year: 1778
+    yearAccuracy: exact
+    note: 乾隆四十三年进士，官国子监典籍；自少读书不甘为章句之学。
+    sources:
+      - work: 清史稿
+        part: 卷485·文苑传
+        kind: classic
+  - id: zhang-xuecheng-zhujun-men
+    label: 继游朱筠门纵览群籍
+    yearAccuracy: unknown
+    note: 本传不系年：从山阴、童钰游，习闻蕺山、南雷之说；熟于明季朝政始末，往往出于正史外；继游朱筠门，筠藏书甚富，因得纵览群籍与名流相讨论，学益宏富。
+    sources:
+      - work: 清史稿
+        part: 卷485·文苑传
+        kind: classic
+  - id: zhang-xuecheng-wenshitongyi
+    label: 著文史通义、与戴震汪中同客冯廷丞署
+    yearAccuracy: unknown
+    note: 本传不系年：著文史通义、校雠通义，推原官礼而有得于向、歆父子之传，立论多前人所未发；尝与戴震、汪中同客冯廷丞署，廷丞甚敬礼之；所修和州、亳州、永清县诸志皆得体要，为世所推。
+    sources:
+      - work: 清史稿
+        part: 卷485·文苑传
+        kind: classic
 ---
 
 章学诚，字实斋，会稽人。乾隆四十三年进士，官国子监典籍。自少读书，不甘只做章句之学；从山阴、童钰游，习闻蕺山、南雷之说。他熟悉明季朝政始末，所论往往超出正史记述范围，秀水称他有“良史才”，可见其史学声誉已为同时人所注意。这一史学声誉，与他后来追原官礼制度、辨析古今学术的研究方向相互照应。

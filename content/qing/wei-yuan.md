@@ -35,6 +35,51 @@ works:
       - work: 清史稿
         part: 卷486·魏源
         kind: classic
+experiences:
+  - id: wei-yuan-ju-shuntian
+    label: 道光二年举顺天乡试
+    year: 1822
+    yearAccuracy: exact
+    note: 道光二年举顺天乡试，宣宗阅其试卷挥翰褒赏，名藉甚；会试落第，房考刘逢禄赋两生行惜之，两生谓源及龚巩祚，两人皆负才自喜名亦相埒。
+    sources:
+      - work: 清史稿
+        part: 卷486·文苑传
+        kind: classic
+  - id: wei-yuan-jinshi
+    label: 道光二十四年成进士
+    year: 1844
+    yearAccuracy: exact
+    note: 入赀为中书，至二十四年成进士；以知州发江苏，权兴化。
+    sources:
+      - work: 清史稿
+        part: 卷486·文苑传
+        kind: classic
+  - id: wei-yuan-xinghua-dashui
+    label: 兴化大水亲击鼓制府护堤
+    year: 1848
+    yearAccuracy: exact
+    note: 二十八年大水，河帅将启闸；源力争不能得，则亲击鼓制府，总督陆建瀛驰勘得免，士民德之；后补高邮，坐迟误驿递免，副都御史袁甲三奏复其官。
+    sources:
+      - work: 清史稿
+        part: 卷486·文苑传
+        kind: classic
+  - id: wei-yuan-shengwu-haiguo
+    label: 成圣武记、海国图志
+    yearAccuracy: unknown
+    note: 本传不系年：以我朝幅员广武功实迈前古，借观史馆官书参以士大夫私著，成圣武记四十余万言；晚遭夷变，谓筹夷事必知夷情，据史志及林则徐所译西夷四州志等成海国图志一百卷；又作筹卤差篇上总督陶澍，尝谓河宜改复北行故道，至咸丰五年铜瓦厢决口河果北流。
+    sources:
+      - work: 清史稿
+        part: 卷486·文苑传
+        kind: classic
+  - id: wei-yuan-zu
+    label: 咸丰六年卒
+    year: 1856
+    yearAccuracy: exact
+    note: 咸丰六年卒；熟于朝章国故，论古今成败利病学术流别驰骋往复四座皆屈。
+    sources:
+      - work: 清史稿
+        part: 卷486·文苑传
+        kind: classic
 ---
 
 魏源，字默深，邵阳人。道光二年举顺天乡试，宣宗读其试卷后挥翰褒赏，名声由此传开。会试落第时，房考刘逢禄作《两生行》惋惜他与龚巩祚，两人皆负才自喜，时人名声相埒。魏源最初纳资任中书，至道光二十四年成进士，后以知州发往江苏，权兴化。

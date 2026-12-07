@@ -35,6 +35,60 @@ works:
       - work: 清史稿
         part: 卷147·艺文三
         kind: classic
+experiences:
+  - id: wang-shizhen-shunzhi-jinshi
+    label: 顺治十二年成进士授扬州推官
+    year: 1655
+    yearAccuracy: exact
+    note: 幼慧即能诗，举于乡年十八；顺治十二年成进士，授江南扬州推官。按治通海寇狱严反坐、宽无辜，所全活甚多；扬州鹺贾逋课数万逮系久不能偿，募款代输之事乃解。
+    sources:
+      - work: 清史稿
+        part: 卷266·列传·王士禛
+        kind: classic
+  - id: wang-shizhen-libu-zhushi
+    label: 交章论荐内擢礼部主事
+    year: 1664
+    yearAccuracy: exact
+    note: 康熙三年，总督郎廷佐、巡抚张尚贤、河督朱之锡交章论荐，内擢礼部主事，累迁户部郎中。
+    sources:
+      - work: 清史稿
+        part: 卷266·列传·王士禛
+        kind: classic
+  - id: wang-shizhen-dian-sichuan
+    label: 典四川乡试
+    year: 1672
+    yearAccuracy: exact
+    note: 十一年典四川试，母忧归，服阕起故官。
+    sources:
+      - work: 清史稿
+        part: 卷266·列传·王士禛
+        kind: classic
+  - id: wang-shizhen-nanshufang
+    label: 入对懋勤殿改侍讲入直南书房
+    yearAccuracy: unknown
+    note: 本传不系年，居康熙十一年典四川试与二十三年迁少詹事之间：上从容问大学士李霨今世博学善诗文者孰最，霨以士禛对，冯溥、陈廷敬、张英皆如霨言；召入对懋勤殿赋诗称旨，改翰林院侍讲迁侍读入直南书房，汉臣自部曹改词臣自士禛始；上征其诗录三百篇曰御览集。
+    sources:
+      - work: 清史稿
+        part: 卷266·列传·王士禛
+        kind: classic
+  - id: wang-shizhen-zuodu-yushi
+    label: 迁左都御史争御史员额
+    year: 1698
+    yearAccuracy: exact
+    note: 三十七年迁左都御史；会廷议省御史员额，士禛言「国初设御史六十，后减为四十，又减为二十四。天子耳目官，可增不可减」，朝廷从其议。后迁刑部尚书，屡争杨成、王训、于相元、房得亮诸狱得减等。
+    sources:
+      - work: 清史稿
+        part: 卷266·列传·王士禛
+        kind: classic
+  - id: wang-shizhen-wangwu-qianba
+    label: 坐王五、吴谦狱罢官
+    year: 1704
+    yearAccuracy: exact
+    note: 四十三年坐王五、吴谦狱，以瞻徇夺官；四十九年上眷念诸旧臣诏复职，五十年卒，传称其以神韵为宗、主持风雅数十年。
+    sources:
+      - work: 清史稿
+        part: 卷266·列传·王士禛
+        kind: classic
 ---
 
 王士禛，字贻上，号阮亭，山东新城人。幼慧能诗，乡试中举时年十八；顺治十二年成进士，授江南扬州推官。侍郎叶成格奉命驻江宁查办“通海”案，株连甚众；王士禛主张反坐并宽释无辜，传称救活多人。扬州盐商拖欠课税被拘、久不能偿，他募集钱款代为补缴，事情才得解决。
