@@ -26,6 +26,64 @@ sources:
   - work: 清史稿
     part: 世宗本纪
     kind: classic
+experiences:
+  - id: yong-zheng-jiwei
+    label: 斋宫受诏嗣位
+    year: 1722
+    yearAccuracy: exact
+    note: 康熙六十一年十一月圣祖在畅春园不豫，甲午大渐，召于斋宫宣诏嗣位；辛丑上即位，以明年为雍正元年，命胤禩、胤祥、马齐、隆科多总理事务。
+    sources:
+      - work: 清史稿
+        part: 卷9·世宗本纪
+        kind: classic
+  - id: tanding-ruimu
+    label: 推行摊丁入亩
+    yearAccuracy: unknown
+    event: tanding-ruimu
+    note: 食货志记雍正初令各省将丁口之赋摊入地亩输纳，准直隶巡抚李维钧请丁银随地起征，直省一体仿行；世宗本纪四年十月辛酉又命河南、陕西、四川均摊丁银入地并征。
+    sources:
+      - work: 清史稿
+        part: 卷121·食货志
+        kind: classic
+      - work: 清史稿
+        part: 卷9·世宗本纪
+        kind: classic
+  - id: gaitu-guiliu
+    label: 命鄂尔泰改土归流
+    yearAccuracy: unknown
+    event: gaitu-guiliu
+    note: 雍正四年鄂尔泰疏请东川改隶云南、设三府一镇，黔粤以牂牁江为界增设州营；朝廷命其经理西南苗疆，土司世守之地渐归版籍。
+    sources:
+      - work: 清史稿
+        part: 卷288·鄂尔泰传
+        kind: classic
+  - id: yong-zheng-ding-qinghai
+    label: 平定罗卜藏丹津之乱
+    year: 1724
+    yearAccuracy: exact
+    note: 青海台吉罗卜藏丹津叛，命年羹尧为抚远大将军进讨，岳钟琪为参赞；雍正二年师定青海，封年羹尧一等公，后以九十二款罪命其狱中自尽。
+    sources:
+      - work: 清史稿
+        part: 卷292·高其倬传
+        kind: classic
+  - id: junjichu-sheli
+    label: 设军机房后称军机处
+    yearAccuracy: unknown
+    event: junjichu-sheli
+    note: 职官志记雍正十年用兵西北，虑儤直者泄机密，始设军机房，后改军机处；张廷玉定常事用疏、要事用折之规制，内阁权移于军机处。
+    sources:
+      - work: 清史稿
+        part: 卷114·职官志
+        kind: classic
+  - id: yong-zheng-beng
+    label: 崩后弘历嗣立
+    year: 1735
+    yearAccuracy: exact
+    note: 雍正十三年八月丁亥世宗不豫，戊子疾大渐召庄亲王允禄、果亲王允礼、大学士鄂尔泰、张廷玉等入受顾命，己丑崩；启雍正元年立皇太子密封，宣诏弘历即皇帝位。
+    sources:
+      - work: 清史稿
+        part: 卷10·高宗本纪
+        kind: classic
 ---
 
 胤禛是康熙帝第四子。康熙六十一年十一月，康熙病重，召他到斋宫宣诏继位；胤禛即位后以次年为雍正元年，并命胤禩、胤祥、马齐、隆科多总理事务。登基后他要求各省清理仓库亏空，限定三年补足，逾期治罪；雍正七年又命河南、陕西、四川把丁银摊入地亩征收，改变地方赋税征取方式。整顿仓储与改造丁银征法，是新朝开局时同时推进的两项政务。

@@ -24,6 +24,49 @@ sources:
   - work: 清史稿
     part: 卷1·本纪一·太祖本纪
     kind: classic
+experiences:
+  - id: shu-erhaqi-gule-zhinan
+    label: 古勒城之难陷于兵间
+    year: 1583
+    yearAccuracy: exact
+    note: 癸未明万历十一年，明总兵李成梁攻阿太（古勒城），景祖、显祖皆及于难；太祖及弟舒尔哈齐没于兵间，成梁妻奇其貌阴纵之归，途遇额亦都以其徒九人从。
+    sources:
+      - work: 清史稿
+        part: 卷1·本纪一·太祖本纪
+        kind: classic
+  - id: shu-erhaqi-gongyu-ming
+    label: 奉命赴明廷进贡
+    year: 1597
+    yearAccuracy: exact
+    note: 丁酉春正月叶赫四部请修好与盟，九月太祖使弟舒尔哈齐贡于明，显示其早期兼理对明交涉。
+    sources:
+      - work: 清史稿
+        part: 卷1·本纪一·太祖本纪
+        kind: classic
+  - id: shu-erhaqi-feiyoucheng-xihu
+    label: 徙蜚悠城户、乌拉遮击之役
+    year: 1607
+    yearAccuracy: exact
+    note: 丁未春正月瓦尔喀蜚悠城长穆特黑以乌拉侵暴求内附，太祖命舒尔哈齐与褚英、代善及费英东、扬古利率兵徙其户五百；乌拉发兵一万遮击，褚英、代善击败之，斩首三千获马五千匹，舒尔哈齐以五百人止山下未力战。
+    sources:
+      - work: 清史稿
+        part: 卷1·本纪一·太祖本纪
+        kind: classic
+      - work: 清史稿
+        part: 卷215·诸王一·显祖诸子·舒尔哈齐传
+        kind: classic
+  - id: shu-erhaqi-zhuifeng-zhuang
+    label: 顺治十年追封亲王谥庄
+    year: 1653
+    yearAccuracy: exact
+    note: 皇子世表记舒尔哈齐显祖第三子、初封贝勒，以军功赐号达尔汉巴图鲁，辛亥年（1611）薨；顺治十年追赠亲王，谥曰庄。
+    sources:
+      - work: 清史稿
+        part: 卷161·皇子世表一·显祖系
+        kind: classic
+      - work: 清史稿
+        part: 卷215·诸王一·显祖诸子·舒尔哈齐传
+        kind: classic
 ---
 
 舒尔哈齐为显祖第三子、太祖努尔哈赤同母弟，早年初封贝勒。邻部古勒城遭明总兵李成梁攻破，太祖与舒尔哈齐都陷于兵间；清史稿说成梁之妻觉得舒尔哈齐相貌奇异，暗中放他归去。归途中，他们遇到额亦都；太祖本纪记额亦都带九名随从从太祖行。丁酉年太祖曾命他赴明廷进贡，显示其早期职责还包括对外交涉。

@@ -18,6 +18,64 @@ sources:
   - work: 清史稿
     part: 卷269·索额图传
     kind: classic
+experiences:
+  - id: suoetu-guoshiyuan-daxueshi
+    label: 鳌拜获罪后授国史院大学士
+    year: 1669
+    yearAccuracy: exact
+    note: 初授侍卫自三等洊升一等，康熙七年授吏部侍郎；八年五月自请解任效力左右，复为一等侍卫。及鳌拜获罪、大学士班布尔善坐党诛，授国史院大学士兼佐领，九年改保和殿大学士，十一年世祖实录成加太子太傅。
+    sources:
+      - work: 清史稿
+        part: 卷269·索额图传
+        kind: classic
+  - id: suoetu-nibuchu-shijie
+    label: 尼布楚定界
+    yearAccuracy: unknown
+    event: nibuchu-heyue
+    note: 时俄罗斯屡侵黑龙江边境据雅克萨，察罕汗谢罪使费耀多啰等来议界；二十八年上命索额图与都统佟国纲往议，索额图奏尼布楚、雅克萨两地当归我，圣祖定以额尔固纳河为界，索额图力斥俄使之请，以额尔固纳河及格尔必齐河为界，立碑而还。
+    sources:
+      - work: 清史稿
+        part: 卷269·索额图传
+        kind: classic
+  - id: suoetu-wulanbutong
+    label: 会师巴林、乌阑布通之役
+    year: 1690
+    yearAccuracy: exact
+    note: 康熙二十九年七月内大臣索额图参抚远大将军福全军事；命将盛京、吉林、科尔沁兵会于巴林，败噶尔丹于乌阑布通，以不穷追镌四级。
+    sources:
+      - work: 清史稿
+        part: 卷269·索额图传
+        kind: classic
+      - work: 清史稿
+        part: 卷7·本纪七·圣祖本纪二
+        kind: classic
+  - id: suoetu-shicha-geerdan
+    label: 奉命与明珠视察噶尔丹
+    year: 1695
+    yearAccuracy: exact
+    note: 康熙三十四年冬十月丁未，命内大臣索额图、明珠视察噶尔丹，为次年亲征前的侦察议抚部署。
+    sources:
+      - work: 清史稿
+        part: 卷7·本纪七·圣祖本纪二
+        kind: classic
+  - id: suoetu-qinzheng-xingqian
+    label: 从圣祖亲征噶尔丹、督火器营
+    year: 1696
+    yearAccuracy: exact
+    note: 康熙三十五年从上亲征，率八旗前锋、察哈尔四旗及汉军绿旗兵前行，并命督火器营；上驻克鲁伦河，噶尔丹遁走，费扬古截击于昭莫多大败其众；三十六年还幸宁夏命督水驿，噶尔丹死后叙功复前所镌级。
+    sources:
+      - work: 清史稿
+        part: 卷269·索额图传
+        kind: classic
+  - id: suoetu-jubjin-yousuo
+    label: 交宗人府拘禁、死于幽所
+    year: 1703
+    yearAccuracy: exact
+    note: 四十一年奉召至德州侍皇太子疾；四十二年五月上命执索额图交宗人府拘禁，谕其结党妄行、议论国事诸罪，其子交心裕、法保拘禁，党附者麻尔图等并命严锢；寻索额图死于幽所，后圣祖更追称其助允礽潜谋，为「本朝第一罪人」。
+    sources:
+      - work: 清史稿
+        part: 卷269·索额图传
+        kind: classic
 ---
 
 索额图出自赫舍里氏，索尼第二子，康熙初袭一等公；本传记其初授侍卫，后自三等洊升一等。康熙七年任吏部侍郎，八年自请解任以侍卫身份效力左右；鳌拜获罪后，他受任国史院大学士，次年改保和殿大学士，因《世祖实录》告成加太子太傅。康熙十五年，他参与弹劾因改写、毁去票本草签而失当的熊赐履；十八年又因把顾八代的考语由“政勤才长”改作“浮躁”，导致顾被降调。

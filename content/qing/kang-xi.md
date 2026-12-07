@@ -51,6 +51,61 @@ works:
       - work: 清史稿
         part: 卷8·圣祖本纪
         kind: classic
+experiences:
+  - id: kang-xi-jiwei-banian
+    label: 八岁即位四大臣辅政
+    year: 1661
+    yearAccuracy: exact
+    note: 顺治十八年正月丙辰世祖崩，帝即位，年八岁，改元康熙；遗诏索尼、苏克萨哈、遏必隆、鳌拜四大臣辅政。
+    sources:
+      - work: 清史稿
+        part: 卷6·圣祖本纪
+        kind: classic
+  - id: kang-xi-zhi-aobai
+    label: 智擒辅臣鳌拜
+    year: 1669
+    yearAccuracy: exact
+    note: 康熙八年五月戊申诏逮辅臣鳌拜交廷鞫；选侍卫拜唐阿为扑击之戏，鳌拜入见即令侍卫掊而絷之，列大罪三十，念其战功免死籍没拘禁。
+    sources:
+      - work: 清史稿
+        part: 卷6·圣祖本纪
+        kind: classic
+  - id: sanfan-zhiluan
+    label: 平三藩之乱
+    yearAccuracy: unknown
+    event: sanfan-zhiluan
+    note: 康熙十二年吴三桂起兵，命勒尔锦率军讨吴；二十年王师入云南城，吴世璠自杀余党降，云南平定，群臣请上尊号而拒之。
+    sources:
+      - work: 清史稿
+        part: 卷6·圣祖本纪
+        kind: classic
+  - id: taiwan-pingding
+    label: 命施琅平台湾
+    yearAccuracy: unknown
+    event: taiwan-pingding
+    note: 康熙二十二年施琅率师入台湾，郑克塽、刘国轩等迎降；封施琅靖海侯，诏沿海迁民归复田里，次年设台湾府县官隶福建行省。
+    sources:
+      - work: 清史稿
+        part: 卷8·圣祖本纪
+        kind: classic
+  - id: nibuchu-heyue
+    label: 与俄罗斯定界尼布楚
+    yearAccuracy: unknown
+    event: nibuchu-heyue
+    note: 康熙二十八年索额图奏报与俄罗斯议定以尼布楚为界，在界上立碑，刻五体文字。
+    sources:
+      - work: 清史稿
+        part: 卷8·圣祖本纪
+        kind: classic
+  - id: zhaomoduo-zhizhan
+    label: 亲征噶尔丹昭莫多告捷
+    yearAccuracy: unknown
+    event: zhaomoduo-zhizhan
+    note: 康熙三十五年亲统六师出塞，自将中路，费扬古率西路获胜；军行遇大雨雪，露立待军士结营炊饭后乃入行幄。
+    sources:
+      - work: 清史稿
+        part: 卷7·圣祖本纪
+        kind: classic
 ---
 
 玄烨是顺治帝第三子，顺治十一年三月生于景仁宫。顺治十八年正月，他八岁即位，同年改元康熙，由索尼、苏克萨哈、遏必隆、鳌拜四大臣辅政。康熙八年，他令年轻侍卫、拜唐阿习扑击之戏，鳌拜入见时即被擒拿，交廷臣审讯。案列罪三十，原拟族诛；康熙念其多年效力、屡立战功，免死改为籍没拘禁。本纪记其后设善扑营，由近臣统领。

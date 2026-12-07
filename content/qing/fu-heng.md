@@ -21,6 +21,52 @@ sources:
   - work: 清史稿
     part: 傅恒传
     kind: classic
+experiences:
+  - id: fu-heng-junji-xingzou
+    label: 入军机处擢户部尚书
+    year: 1745
+    yearAccuracy: exact
+    note: 自侍卫洊擢户部侍郎；乾隆十年六月命在军机处行走，十二年擢户部尚书，十三年三月孝贤皇后崩于德州扈行典丧仪，四月加太子太保。
+    sources:
+      - work: 清史稿
+        part: 卷301·傅恒传
+        kind: classic
+  - id: daxiaojinchuan-zhizhi
+    label: 经略金川军务
+    yearAccuracy: unknown
+    event: daxiaojinchuan-zhizhi
+    note: 乾隆十三年九月命暂管川陕总督经略军务，发京师及诸行省满汉兵三万五千，以部库及诸行省银四百万供军储；主张分路进兵间道绕后，十四年正月奉命班师。
+    sources:
+      - work: 清史稿
+        part: 卷301·傅恒传
+        kind: classic
+  - id: fu-heng-zhengmian-jinglue
+    label: 明瑞败后受命征缅
+    year: 1768
+    yearAccuracy: exact
+    note: 乾隆三十三年将军明瑞征缅甸败绩，二月授傅恒经略出督师；阿桂为副将军、舒赫德为参赞，寻造舟于蠻暮野牛坝。
+    sources:
+      - work: 清史稿
+        part: 卷301·傅恒传
+        kind: classic
+  - id: fu-heng-laoguantun
+    label: 老官屯受瘴罢兵
+    year: 1769
+    yearAccuracy: exact
+    note: 三十四年二月师行，发京师及满蒙兵一万三千六百人；师循戛鸠江进攻老官屯久未克，士卒染瘴多物故，水陆军三万一千减至一万三千，十一月遂罢兵议和。
+    sources:
+      - work: 清史稿
+        part: 卷301·傅恒传
+        kind: classic
+  - id: fu-heng-zu
+    label: 班师旋卒谥文忠
+    year: 1769
+    yearAccuracy: exact
+    note: 三十四年二月班师，上幸天津傅恒朝行在；以缅酋谢罪表久不至，谓傅恒方病不忍治其罪；七月卒，上亲临其第酹酒，命丧葬视宗室镇国公，谥文忠。
+    sources:
+      - work: 清史稿
+        part: 卷301·傅恒传
+        kind: classic
 ---
 
 傅恒，字春和，富察氏，满洲镶黄旗人，孝贤纯皇后之弟。自侍卫累迁户部侍郎，乾隆十年入军机处，十二年任户部尚书。乾隆十三年金川军务吃紧，朝廷令他暂管川陕总督、经略军务，调京师与各省满汉兵三万五千，拨库银四百万作军储，并从京师、山西、湖北发马七千匹。孝贤皇后同年随驾南巡，在德州去世，傅恒扈行并主持丧仪，受加太子太保。经陕西时，他上奏称驿政不修误军兴，乾隆命尹继善署理陕西总督、主管馈运；入川后又因马匹不足，命尹督察川陕。

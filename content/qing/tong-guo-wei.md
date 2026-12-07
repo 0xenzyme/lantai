@@ -22,6 +22,65 @@ sources:
   - work: 清史稿
     part: 卷214·后妃传·孝懿仁皇后
     kind: classic
+experiences:
+  - id: tongguowei-neidachen
+    label: 康熙九年授内大臣
+    year: 1670
+    yearAccuracy: exact
+    note: 顺治间授一等侍卫，康熙九年授内大臣。
+    sources:
+      - work: 清史稿
+        part: 卷287·列传七十四·佟国维
+        kind: classic
+  - id: tongguowei-fa-wuyingxiong
+    label: 三桂反后揭发吴应熊京师谋乱
+    year: 1674
+    yearAccuracy: approx
+    yearNote: 本传系于康熙九年至二十一年叙事之间、吴三桂反后，不著月日；据卷166、卷171吴应熊以三桂反于康熙十三年诛，此事发觉当在十三年前后，故标 approx。
+    note: 吴三桂反，子应熊以额驸居京师谋为乱，以红帽为号；国维发其事，命率侍卫三十人捕治，获十余人械送刑部诛之。
+    sources:
+      - work: 清史稿
+        part: 卷287·列传七十四·佟国维
+        kind: classic
+      - work: 清史稿
+        part: 卷166·表六·公主表
+        kind: classic
+  - id: tongguowei-lingshiwei-neidachen
+    label: 康熙二十一年授领侍卫内大臣、议政大臣
+    year: 1682
+    yearAccuracy: exact
+    note: 康熙二十一年授领侍卫内大臣、议政大臣；二十八年推孝懿仁皇后恩封一等公。
+    sources:
+      - work: 清史稿
+        part: 卷287·列传七十四·佟国维
+        kind: classic
+  - id: tongguowei-wulanbutong
+    label: 乌阑布通率左翼进战、兄国纲战没
+    year: 1690
+    yearAccuracy: exact
+    note: 康熙二十九年参赞抚远大将军裕亲王军务，次乌阑布通，与兄都统国纲并率左翼兵进战；国纲战没，国维自山腰出贼后击之，溃遁。师还以未穷追，部议夺官，命罢议政大臣镌四级留任。
+    sources:
+      - work: 清史稿
+        part: 卷287·列传七十四·佟国维
+        kind: classic
+  - id: tongguowei-congzheng-geerdan
+    label: 再随圣祖亲征噶尔丹
+    year: 1696
+    yearAccuracy: exact
+    note: 康熙三十五年从上征噶尔丹出独石口，以驼运稽迟请罪获宽免；三十六年复从征，噶尔丹窜死，叙功还所镌级；四十三年以老解任。
+    sources:
+      - work: 清史稿
+        part: 卷287·列传七十四·佟国维
+        kind: classic
+  - id: tongguowei-qing-su-duan
+    label: 四十七年废储后奏请速断
+    year: 1708
+    yearAccuracy: exact
+    note: 康熙四十七年皇太子允礽以病废幽禁，国维奏请速赐睿断；上命诸大臣保奏可立为皇太子者，诸大臣举允禩，上愈不懌；四十八年正月召国维诘先众陈奏之意，国维引罪，圣祖谕不欲诛戮而责其使诸臣恐惧保奏。
+    sources:
+      - work: 清史稿
+        part: 卷287·列传七十四·佟国维
+        kind: classic
 ---
 
 佟国维为满洲镶黄旗人，佟图赖次子，孝康章皇后幼弟、孝懿仁皇后之父。《清史稿》卷287本传在父名处作“佟國賴”；这里并列记录文字异文，不据此推断为不同人。顺治年间授一等侍卫，康熙九年任内大臣；吴三桂起兵后，他揭发吴应熊在京谋乱、以红帽为号，奉命率三十名侍卫捕治，十余人被械送刑部处死。康熙二十一年，他任领侍卫内大臣、议政大臣，二十八年受封一等公。

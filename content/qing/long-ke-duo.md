@@ -22,6 +22,70 @@ sources:
   - work: 清史稿
     part: 卷9·本纪九·世宗本纪
     kind: classic
+experiences:
+  - id: longkeduo-shou-yidengshiwei
+    label: 康熙二十七年授一等侍卫銮仪使
+    year: 1688
+    yearAccuracy: exact
+    note: 康熙二十七年授一等侍卫，擢銮仪使，兼正蓝旗蒙古副都统；四十四年因所属人员违法罢副都统、銮仪使，在一等侍卫上行走。
+    sources:
+      - work: 清史稿
+        part: 卷295·列传八十二·隆科多
+        kind: classic
+  - id: longkeduo-bujun-tongling
+    label: 康熙五十年授步军统领
+    year: 1711
+    yearAccuracy: exact
+    note: 康熙五十年授步军统领，掌京师内卫；五十九年擢理藩院尚书仍管步军统领。
+    sources:
+      - work: 清史稿
+        part: 卷295·列传八十二·隆科多
+        kind: classic
+  - id: longkeduo-lifanyuan-shangshu
+    label: 康熙五十九年擢理藩院尚书
+    year: 1720
+    yearAccuracy: exact
+    note: 康熙五十九年十一月庚寅擢理藩院尚书，仍管步军统领；尚书年表与此相合。
+    sources:
+      - work: 清史稿
+        part: 卷295·列传八十二·隆科多
+        kind: classic
+      - work: 清史稿
+        part: 卷181·表二十一·尚书年表一
+        kind: classic
+  - id: longkeduo-shou-guming
+    label: 圣祖大渐受顾命、总理事务袭一等公
+    year: 1722
+    yearAccuracy: exact
+    note: 康熙六十一年十一月圣祖大渐，召隆科多受顾命；世宗即位命与大学士马齐总理事务，袭一等公、授吏部尚书，旋以总理劳加一等阿达哈哈番；一等公表作康熙六十一年袭。
+    sources:
+      - work: 清史稿
+        part: 卷295·列传八十二·隆科多
+        kind: classic
+      - work: 清史稿
+        part: 卷167·表七·世爵世职表一
+        kind: classic
+  - id: longkeduo-niulun-hui
+    label: 家仆案罢尚书、勘议俄罗斯边界
+    year: 1726
+    yearAccuracy: exact
+    note: 雍正三年解步军统领，削太保及一等阿达哈哈番世职，命往阿兰善修城垦地；四年家仆牛伦挟势索贿事发，鞫得收受年羹尧等贿，斩牛伦、罢隆科多尚书，令料理阿尔泰等路边疆事务，寻命勘议俄罗斯边界。
+    sources:
+      - work: 清史稿
+        part: 卷295·列传八十二·隆科多
+        kind: classic
+  - id: longkeduo-yupu-an-jinbi
+    label: 玉牒案会鞫、永远禁锢
+    year: 1727
+    yearAccuracy: exact
+    note: 雍正五年宗人府奏劾阿布兰以玉牒畀隆科多藏于家，召还京师王大臣会鞫，列大不敬、欺罔、紊乱朝政、党奸、不法、贪婪四十一款当斩；帝以承旨大臣惟隆科多一人不忍正法，免罪于畅春园外筑屋三楹永远禁锢，六年六月死于禁所。
+    sources:
+      - work: 清史稿
+        part: 卷295·列传八十二·隆科多
+        kind: classic
+      - work: 清史稿
+        part: 卷9·本纪九·世宗本纪
+        kind: classic
 ---
 
 隆科多，佟佳氏，满洲镶黄旗人，一等公佟国维之子、孝懿仁皇后之弟。康熙二十七年授一等侍卫，升銮仪使，并兼正蓝旗蒙古副都统。四十四年因所属人员违法、被责未能尽心任事，罢副都统与銮仪使，改在一等侍卫上行走；五十年授步军统领，五十九年升理藩院尚书，仍兼步军统领，掌京师内卫与理藩事务。

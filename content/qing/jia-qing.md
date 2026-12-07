@@ -26,6 +26,52 @@ sources:
   - work: 清史稿
     part: 仁宗本纪
     kind: classic
+experiences:
+  - id: jia-qing-neishan-shouxi
+    label: 受禅接玺即皇帝位
+    year: 1796
+    yearAccuracy: exact
+    note: 嘉庆元年丙辰春正月戊辰朔举行内禅，高宗御太和殿授玺，上即位，尊高宗为太上皇帝训政；朝政仍在训政之下。
+    sources:
+      - work: 清史稿
+        part: 卷16·仁宗本纪
+        kind: classic
+  - id: chuanchu-qiyi
+    label: 平川楚教匪
+    yearAccuracy: unknown
+    event: chuanchu-qiyi
+    note: 嘉庆元年仍在训政，已命宜绵、永保等分剿湖北教匪；亲政后中外陈奏直达御前，不许副封关会军机处，至三省余匪净尽。
+    sources:
+      - work: 清史稿
+        part: 卷16·仁宗本纪
+        kind: classic
+  - id: jia-qing-zhu-heshen
+    label: 亲政诛和珅
+    year: 1799
+    yearAccuracy: exact
+    note: 嘉庆四年正月壬戌太上皇帝崩，上始亲政；丁卯大学士和珅及尚书福长安俱下狱鞫讯，丁丑和珅赐死于狱，籍其家，诏中外陈奏直达朕前。
+    sources:
+      - work: 清史稿
+        part: 卷16·仁宗本纪
+        kind: classic
+  - id: tianlijiao-qiyi
+    label: 平天理教起事
+    yearAccuracy: unknown
+    event: tianlijiao-qiyi
+    note: 嘉庆十八年九月滑县李文成聚众起事，林清党突入紫禁城；命温承惠佩钦差关防剿之，召杨遇春统兵北上，十二月滑城攻克宋元成等伏诛。
+    sources:
+      - work: 清史稿
+        part: 卷16·仁宗本纪
+        kind: classic
+  - id: jia-qing-haijiao-caiqian
+    label: 海盗蔡牵就歼
+    year: 1809
+    yearAccuracy: exact
+    note: 嘉庆十四年九月己巳张师诚疏报王得禄、邱良功合剿海盗蔡牵，紧逼贼船冲断船尾，蔡牵落海淹毙，予王得禄子爵、邱良功男爵。
+    sources:
+      - work: 清史稿
+        part: 卷16·仁宗本纪
+        kind: classic
 ---
 
 颙琰为高宗第十五子，母魏佳氏。清史稿本纪记其生于乾隆二十五年十月初六，五十四年封嘉亲王，六十年九月被策立为皇太子。嘉庆元年正月，高宗举行内禅、授玺，颙琰即位，尊父为太上皇帝；皇帝虽已即位，朝政仍在高宗训政之下。两次权力交接相隔四年，嘉庆初年的决策环境不能与亲政后混为一谈。

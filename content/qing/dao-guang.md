@@ -24,6 +24,52 @@ sources:
   - work: 清史稿
     part: 宣宗本纪
     kind: classic
+experiences:
+  - id: dao-guang-jiwei
+    label: 奉懿旨嗣位御太和殿
+    year: 1820
+    yearAccuracy: exact
+    note: 嘉庆二十五年七月仁宗崩于避暑山庄，旻宁奉懿旨即位；庚戌御太和殿即皇帝位，告祭天地太庙社稷，以明年为道光元年。
+    sources:
+      - work: 清史稿
+        part: 卷17·宣宗本纪
+        kind: classic
+  - id: zhanggeer-zhiluan
+    label: 西陲平张格尔之乱
+    yearAccuracy: unknown
+    event: zhanggeer-zhiluan
+    note: 嘉庆二十五年九月斌静奏萨木萨克之子张格尔作乱，命庆祥兼程赴喀什噶尔剿之；道光间乱事蔓延西四城，终至张格尔就擒、回疆四城复。
+    sources:
+      - work: 清史稿
+        part: 卷17·宣宗本纪
+        kind: classic
+  - id: dao-guang-ming-lin-zexu
+    label: 命林则徐查办广东海口
+    year: 1838
+    yearAccuracy: exact
+    note: 道光十八年十一月癸丑命林则徐为钦差大臣，查办广东海口事件，节制该省水师；许乃济请弛鸦片禁者被命休致。
+    sources:
+      - work: 清史稿
+        part: 卷18·宣宗本纪
+        kind: classic
+  - id: yapian-zhanzheng
+    label: 鸦片战争下诏议抚
+    yearAccuracy: unknown
+    event: yapian-zhanzheng
+    note: 道光二十年六月英船入浙围攻定海，知县姚怀祥等死难；二十一年命奕山为靖逆将军，二十二年六月英船进犯京口镇江，海龄死守，镇江终陷。
+    sources:
+      - work: 清史稿
+        part: 卷18·宣宗本纪
+        kind: classic
+  - id: baimen-heyue
+    label: 准耆英定白门条约
+    yearAccuracy: unknown
+    event: baimen-heyue
+    note: 道光二十二年七月英军寇江宁，朝廷命伊里布等议款、奕经驻常州，准耆英等定约；八月议定广州、福州、厦门、宁波、上海五口通商。
+    sources:
+      - work: 清史稿
+        part: 卷18·宣宗本纪
+        kind: classic
 ---
 
 旻宁为仁宗次子，母孝淑睿皇后，生于乾隆四十七年八月初十。清史稿本纪记他幼年好学，先后从秦承业、万承风受读，又与汪廷珍、徐頲朝夕讲论；秦承业为编修、万承风为检讨，汪廷珍时任礼部右侍郎，徐頲为翰林侍读学士。高宗行围时，旻宁曾引弓获鹿，获赐黄马褂、花翎。嘉庆四年，仁宗亲书其名藏于鐍匣，预立为皇太子。嘉庆十八年林清党突入宫禁时，旻宁持枪击退闯入者，事平后封智亲王。

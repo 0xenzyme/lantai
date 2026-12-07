@@ -25,6 +25,61 @@ sources:
   - work: 清史稿
     part: 卷164·皇子世表四·圣祖系
     kind: classic
+experiences:
+  - id: yunti-feng-beizi
+    label: 康熙四十八年封贝子
+    year: 1709
+    yearAccuracy: exact
+    note: 康熙四十八年封贝子，五十年起从圣祖幸塞外，此后巡幸辄从；五十一年获赐银四千两。
+    sources:
+      - work: 清史稿
+        part: 卷220·圣祖诸子·恂勤郡王允禵传
+        kind: classic
+  - id: yunti-fuyuan-dajiangjun
+    label: 受命抚远大将军讨策妄阿喇布坦
+    year: 1718
+    yearAccuracy: exact
+    note: 康熙五十七年命为抚远大将军讨策妄阿喇布坦，十二月师行，圣祖御太和殿授印，命用正黄旗纛；次年劾吏部侍郎色尔图督饷失职、都统胡锡图索诈骚扰。
+    sources:
+      - work: 清史稿
+        part: 卷220·圣祖诸子·恂勤郡王允禵传
+        kind: classic
+  - id: yunti-buyinke-jie
+    label: 移军穆鲁斯乌苏、遣延信入藏败敌
+    year: 1720
+    yearAccuracy: exact
+    note: 康熙五十九年正月移军穆鲁斯乌苏，遣平逆将军延信率师入藏，令宗查布防西宁、讷尔素防古木，并遣兵送新立胡必尔汗入藏；十月延信击败准噶尔将策零敦多卜等于卜克河诸地，本传将战果记于延信名下。
+    sources:
+      - work: 清史稿
+        part: 卷220·圣祖诸子·恂勤郡王允禵传
+        kind: classic
+  - id: yunti-ganzhou-junjing
+    label: 驻甘州议进兵、请富宁安相机援抚
+    year: 1721
+    yearAccuracy: exact
+    note: 康熙六十年五月率师驻甘州，请于明年进兵；闰六月厄鲁特兵五百围回民寨，允禵以粮运艰阻、兵难久驻，请谕靖逆将军富宁安相机援抚，朝廷从之，十月召来京面授方略。
+    sources:
+      - work: 清史稿
+        part: 卷220·圣祖诸子·恂勤郡王允禵传
+        kind: classic
+  - id: yunti-jinzhong-shouhuangdian
+    label: 雍正四年禁锢寿皇殿左右
+    year: 1726
+    yearAccuracy: exact
+    note: 雍正三年宗人府劾其任大将军时苦累兵丁、侵扰地方、糜费军帑，降授贝子；四年诸王大臣请正国法，世宗谕其奸诈阴险与允禩、允禟相去甚远，因奸民蔡怀玺造言，与子白起并锢于寿皇殿左右。
+    sources:
+      - work: 清史稿
+        part: 卷220·圣祖诸子·恂勤郡王允禵传
+        kind: classic
+  - id: yunti-feng-fuguogong
+    label: 乾隆二年封辅国公
+    year: 1737
+    yearAccuracy: exact
+    note: 高宗即位命释之，乾隆二年封辅国公；十二年进贝勒，十三年正月进封恂郡王，西北军务旧绩与新朝宽政相继。
+    sources:
+      - work: 清史稿
+        part: 卷220·圣祖诸子·恂勤郡王允禵传
+        kind: classic
 ---
 
 允禵为圣祖第十四子，原稿所记旧名胤祯沿用。康熙四十八年封贝子，五十年起随圣祖出塞。五十七年朝廷命他为抚远大将军讨策妄阿喇布坦，十二月圣祖在太和殿授印，命用正黄旗纛。次年允禵弹劾负责军饷的吏部侍郎失职、都统索诈骚扰，后来按延信的建议驻军西宁。

@@ -50,6 +50,61 @@ works:
       - work: 清史稿
         part: 卷504·艺术三·张鹏翀
         kind: classic
+experiences:
+  - id: qian-long-jiwei
+    label: 启密诏即皇帝位
+    year: 1735
+    yearAccuracy: exact
+    note: 雍正十三年八月丁亥世宗不豫，戊子疾大渐入受顾命，己丑崩；庄亲王允禄等启雍正元年立皇太子密封，宣诏即皇帝位，以明年为乾隆元年。
+    sources:
+      - work: 清史稿
+        part: 卷10·高宗本纪
+        kind: classic
+  - id: daxiaojinchuan-zhizhi
+    label: 两金川之役遣将经略
+    yearAccuracy: unknown
+    event: daxiaojinchuan-zhizhi
+    note: 金川战事中温福战死清军溃退，命阿桂为定西将军重整队伍；四十一年索诺木率众降，金川平，诏封阿桂一等诚谋英勇公，高宗亲至良乡郊劳。
+    sources:
+      - work: 清史稿
+        part: 卷318·阿桂传
+        kind: classic
+  - id: zhungeer-zhanzheng
+    label: 平定准噶尔
+    yearAccuracy: unknown
+    event: zhungeer-zhanzheng
+    note: 乾隆十九年准噶尔台吉阿睦尔撒纳与达瓦齐内讧来投，清廷增兵阿尔泰边隘决意出师，寻定伊犁。
+    sources:
+      - work: 清史稿
+        part: 卷11·高宗本纪
+        kind: classic
+  - id: siku-quanshu
+    label: 开四库全书馆
+    yearAccuracy: unknown
+    event: siku-quanshu
+    note: 乾隆三十八年闰三月命刘统勋等充办理四库全书总裁；四十七年全书告成，馆臣搜辑校勘典籍并核查违禁书籍。
+    sources:
+      - work: 清史稿
+        part: 卷13·高宗本纪
+        kind: classic
+  - id: tulhute-guifu
+    label: 受土尔扈特投诚
+    yearAccuracy: unknown
+    event: tulhute-guifu
+    note: 乾隆三十六年六月命巴图济尔噶勒赴伊犁办土尔扈特投诚事宜，谕投诚大台吉均来避暑山庄朝觐，命额驸色布腾巴勒珠尔驰驿迎之。
+    sources:
+      - work: 清史稿
+        part: 卷13·高宗本纪
+        kind: classic
+  - id: magani-shituan
+    label: 万树园觐见马戛尔尼
+    yearAccuracy: unknown
+    event: magani-shituan
+    note: 乾隆五十八年六月英吉利贡船至天津；七月庚午上御万树园大幄，英吉利国正使马戛尔尼、副使斯当东等入觐。
+    sources:
+      - work: 清史稿
+        part: 卷15·高宗本纪
+        kind: classic
 ---
 
 弘历是雍正帝第四子，康熙五十年八月十三日生于雍亲王府，幼年受学于福敏。雍正元年，父亲把其名密封藏在正大光明匾后；雍正十三年，弘历依密诏即皇帝位，改次年为乾隆元年。他在位六十年，晚年自号“十全老人”；即位后继续处置西北边务，并亲自决定用兵、议和和朝廷人事。

@@ -23,6 +23,52 @@ sources:
   - work: 清史稿
     part: 太宗本纪
     kind: classic
+experiences:
+  - id: hong-taiji-jiwei-shenyang
+    label: 嗣位于沈阳改元天聪
+    year: 1626
+    yearAccuracy: exact
+    note: 太祖崩后代善与岳讬、萨哈廉称其才德冠世议请嗣位，辞再三乃许；天命十一年丙寅九月庚午朔即位于沈阳，诏以明年为天聪元年。
+    sources:
+      - work: 清史稿
+        part: 卷2·太宗本纪
+        kind: classic
+  - id: hong-taiji-qinzheng-yanjing
+    label: 亲征明军逼燕京
+    year: 1629
+    yearAccuracy: exact
+    note: 天聪三年冬十月癸丑上亲征明，征蒙古诸部兵以次来会；左翼克龙井关、右翼入大安口，督军克洪山口，抵遵化后逼近燕京。
+    sources:
+      - work: 清史稿
+        part: 卷2·太宗本纪
+        kind: classic
+  - id: daqing-jianguo
+    label: 改元崇德定国号大清
+    yearAccuracy: unknown
+    event: daqing-jianguo
+    note: 天聪十年改元崇德，建国号曰大清；礼志记帝率群臣诣天坛祗告，筑坛备卤簿，奉御宝登坛升座。
+    sources:
+      - work: 清史稿
+        part: 卷88·礼志
+        kind: classic
+  - id: lifanyuan-sheli
+    label: 设蒙古衙门后称理藩院
+    yearAccuracy: unknown
+    event: lifanyuan-sheli
+    note: 崇德初设蒙古衙门置承政参政各官，三年更名理藩院；蒙古诸部事务自此由专署办理。
+    sources:
+      - work: 清史稿
+        part: 卷115·职官志
+        kind: classic
+  - id: songjin-zhizhan
+    label: 围锦州破松山
+    yearAccuracy: unknown
+    event: songjin-zhizhan
+    note: 崇德六年至七年围锦州、围松山，破明总兵吴三桂、王朴援军；七年二月松山城破，获明蓟辽总督洪承畴。
+    sources:
+      - work: 清史稿
+        part: 卷216·宗室传
+        kind: classic
 ---
 
 《清史稿》记皇太极为努尔哈赤第八子，生于壬辰年（1592），母为孝慈高皇后。天命元年，努尔哈赤将他列为四大贝勒之一。太祖去世后储嗣未定，代善与岳托、萨哈廉称皇太极才德出众，议请他继位；他辞让再三，最终在天命十一年九月于沈阳即位，诏以次年为天聪元年。

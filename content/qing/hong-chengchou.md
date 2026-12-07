@@ -17,6 +17,61 @@ sources:
   - work: 清史稿
     part: 卷237·洪承畴传
     kind: classic
+experiences:
+  - id: hong-chengchou-jinshi
+    label: 万历四十四年进士
+    year: 1616
+    yearAccuracy: exact
+    note: 福建南安人，明万历四十四年进士；累迁陕西布政使参政，崇祯初迁延绥巡抚、陕西三边总督，加太子太保、兵部尚书兼督河南、山、陕、川、湖军务。
+    sources:
+      - work: 清史稿
+        part: 卷237·洪承畴传
+        kind: classic
+  - id: songjin-zhizhan
+    label: 松山城破被俘受降
+    yearAccuracy: unknown
+    event: songjin-zhizhan
+    note: 率八总兵十三万兵援锦州，松山被围阅六月食尽；崇德七年二月壬戌城破被俘，范文程谕降，太宗亲临解所御貂裘衣之，乃叩头请降，隶镶黄旗汉军，终太宗世未尝命以官。
+    sources:
+      - work: 清史稿
+        part: 卷237·洪承畴传
+        kind: classic
+  - id: hong-chengchou-shangshu-jizang
+    label: 从入关佐理机务
+    year: 1644
+    yearAccuracy: exact
+    note: 顺治元年四月睿亲王多尔衮帅师伐明，承畴从；既定京师，命仍以太子太保、兵部尚书兼右副都御史同内院官佐理机务，与冯铨复明内阁题奏拟旨故事。
+    sources:
+      - work: 清史稿
+        part: 卷237·洪承畴传
+        kind: classic
+  - id: hong-chengchou-zhaofu-jiangnan
+    label: 招抚江南各省
+    year: 1645
+    yearAccuracy: exact
+    note: 顺治二年闰六月命以原官总督军务，招抚江南各省，铸招抚南方总督军务大学士印；遣兵破绩溪、婺源等地明军，江南众郡县以次定。
+    sources:
+      - work: 清史稿
+        part: 卷237·洪承畴传
+        kind: classic
+  - id: hong-chengchou-jinglue-wusheng
+    label: 经略湖广云贵五省
+    year: 1653
+    yearAccuracy: exact
+    note: 顺治十年五月加太保兼太子太师、内翰林国史院大学士、兵部尚书兼右副都御史，经略湖广、广东、广西、云南、贵州，总督军务兼理粮饷，抚镇以下咸听节制，铸经略大学士印。
+    sources:
+      - work: 清史稿
+        part: 卷237·洪承畴传
+        kind: classic
+  - id: hong-chengchou-zu
+    label: 乞致仕卒谥文襄
+    year: 1665
+    yearAccuracy: exact
+    note: 以目疾乞解任命回京调理，圣祖即位乞致仕，予三等阿达哈哈番世职；康熙四年二月卒，谥文襄。
+    sources:
+      - work: 清史稿
+        part: 卷237·洪承畴传
+        kind: classic
 ---
 
 洪承畴，字亨九，福建南安人，万历四十四年中进士，明末历任陕西布政使参政、延绥巡抚、陕西三边总督及兵部尚书，兼督河南、山西、陕西、四川、湖广军务。他曾与高迎祥、李自成等部交战；临潼大破李自成，迎祥被俘，自成一度只带十八骑逃入商洛。后来明廷调他总督蓟辽，统率八总兵、十三万兵和四万马援锦州。

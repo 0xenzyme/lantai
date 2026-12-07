@@ -21,6 +21,61 @@ sources:
   - work: 清史稿
     part: 太祖本纪
     kind: classic
+experiences:
+  - id: nu-er-ha-chi-shibing-nikan-wailan
+    label: 癸未起兵讨尼堪外兰
+    year: 1583
+    yearAccuracy: exact
+    note: 癸未夏五月，起兵讨尼堪外兰，克图伦城；本纪系于是岁，记"是岁癸未，明万历十一年也，太祖年二十五"。
+    sources:
+      - work: 清史稿
+        part: 卷1·太祖本纪
+        kind: classic
+  - id: baqi-zhidu-queli
+    label: 增四镶旗定八旗兵制
+    yearAccuracy: unknown
+    event: baqi-zhidu-queli
+    note: 乙卯年改定兵制，原四旗至是增四镶旗、易黑旗为蓝；职官志并记乙卯年定五牛录置一扎兰额真、五扎兰置一固山额真。
+    sources:
+      - work: 清史稿
+        part: 卷1·太祖本纪
+        kind: classic
+  - id: houjin-jianguo
+    label: 即位建元天命
+    yearAccuracy: unknown
+    event: houjin-jianguo
+    note: 天命元年丙辰春正月壬申朔，上即位，建元天命，定国号曰金，诸贝勒大臣上尊号覆育列国英明皇帝。
+    sources:
+      - work: 清史稿
+        part: 卷1·太祖本纪
+        kind: classic
+  - id: mingqing-zhanzheng
+    label: 以七大恨告天伐明
+    yearAccuracy: unknown
+    event: mingqing-zhanzheng
+    note: 天命三年戊午二月壬寅，上伐明，以七大恨告天，祭堂子而行；右四旗兵趋抚顺，明抚顺游击李永芳降。
+    sources:
+      - work: 清史稿
+        part: 卷1·太祖本纪
+        kind: classic
+  - id: saerhu-zhizhan
+    label: 破明四路进师于萨尔浒
+    yearAccuracy: unknown
+    event: saerhu-zhizhan
+    note: 天命四年三月甲申朔，明经略杨镐督四路兵来伐，先破杜松于萨尔浒，次日复破马林军，刘綎一路亦败没。
+    sources:
+      - work: 清史稿
+        part: 卷1·太祖本纪
+        kind: classic
+  - id: nu-er-ha-chi-ru-shenyang
+    label: 入沈阳下辽阳
+    year: 1621
+    yearAccuracy: exact
+    note: 天命六年三月壬子大举攻明沈阳，乙卯入沈阳，复败总兵陈策等援军于浑河；庚申乘胜趋辽阳，袁应泰出战不支。
+    sources:
+      - work: 清史稿
+        part: 卷1·太祖本纪
+        kind: classic
 ---
 
 《清史稿》记努尔哈赤为显祖塔克世长子，母喜塔喇氏，己未年（1559）生。显祖之父为景祖觉昌安。邻部古勒城主阿太受明总兵李成梁攻打时，景祖携子孙前往，阿太开城后，景祖觉昌安和显祖塔克世都死于乱兵。努尔哈赤与弟弟舒尔哈齐陷于兵间，李成梁之妻因其相貌出众，暗中放他归来；途中遇见额亦都，额亦都率九名随从来从。归后他只有十三副甲胄。

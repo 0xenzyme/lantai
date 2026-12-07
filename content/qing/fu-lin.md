@@ -25,6 +25,43 @@ sources:
   - work: 清史稿
     part: 世祖本纪
     kind: classic
+experiences:
+  - id: fu-lin-jiwei-chongde-banian
+    label: 六岁嗣位济尔哈朗多尔衮辅政
+    year: 1643
+    yearAccuracy: exact
+    note: 崇德八年八月太宗崩，礼亲王代善集诸王贝勒议奉福临嗣位，命郑亲王济尔哈朗、睿亲王多尔衮同辅政，笃恭殿即皇帝位，诏以次年为顺治元年。
+    sources:
+      - work: 清史稿
+        part: 卷216·宗室传
+        kind: classic
+  - id: fu-lin-dingding-yanjing
+    label: 定鼎燕京告祭天地
+    year: 1644
+    yearAccuracy: exact
+    note: 顺治元年九月车驾入山海关至通州，自正阳门入宫；十月朔亲诣南郊告祭天地即皇帝位，诏称定鼎燕京，国号大清、纪元顺治。
+    sources:
+      - work: 清史稿
+        part: 卷4·世祖本纪
+        kind: classic
+  - id: fu-lin-qinzheng
+    label: 顺治八年亲政
+    year: 1651
+    yearAccuracy: exact
+    note: 顺治八年正月庚申上亲政，御殿受贺，大赦；诏曰朕躬亲大政，总理万几，天地祖宗付托甚重。
+    sources:
+      - work: 清史稿
+        part: 卷5·世祖本纪
+        kind: classic
+  - id: fu-lin-beng-yangxindian
+    label: 崩于养心殿遗诏罪己
+    year: 1661
+    yearAccuracy: exact
+    note: 顺治十八年正月壬子上不豫，丙辰大渐，丁巳崩于养心殿，年二十四；遗诏自叙亲政十八年纪纲法度不能仰法太祖太宗谟烈。
+    sources:
+      - work: 清史稿
+        part: 卷5·世祖本纪
+        kind: classic
 ---
 
 福临是太宗第九子，孝庄文皇后所生。太宗崩时，继承人尚未议定；礼亲王代善召集诸王、贝勒、贝子和文武群臣商议，奉福临嗣位，并由郑亲王济尔哈朗、睿亲王多尔衮共同辅政。福临随后在笃恭殿即皇帝位，诏告以次年为顺治元年。《世祖本纪》把幼主登极与两位亲王受命辅政连在同一段记载，留下清初权力交接的正式叙述。
