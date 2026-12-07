@@ -23,6 +23,73 @@ sources:
   - work: 清史稿
     part: 卷174·大学士年表
     kind: classic
+experiences:
+  - id: zhang-yushu-jinshi-1661
+    label: 顺治十八年成进士授编修
+    year: 1661
+    yearAccuracy: exact
+    note: 顺治十八年进士，选庶吉士授编修；累迁左庶子充日讲起居注官，康熙十九年以进讲称旨加詹事衔，二十年擢内阁学士充经筵讲官，寻迁礼部侍郎兼翰林院掌院学士。
+    sources:
+      - work: 清史稿
+        part: 卷267·张玉书传
+        kind: classic
+  - id: zhang-yushu-kan-zhonghe-1688
+    label: 偕图纳马齐勘中河
+    year: 1688
+    yearAccuracy: exact
+    note: 康熙二十七年河道总督靳辅奏中河工成，命偕尚书图纳、左都御史马齐往勘，遍察毛城铺、高家堰及海口；还奏请于萧家渡、杨家庄增建减水坝相时宣泄，上悉从之。河渠志亦记是年复遣玉书、图纳、马齐往视，称中河安流舟楫甚便。
+    sources:
+      - work: 清史稿
+        part: 卷267·张玉书传
+        kind: classic
+      - work: 清史稿
+        part: 卷127·河渠志
+        kind: classic
+  - id: zhang-yushu-waihuadian-daxueshi-1690
+    label: 拜文华殿大学士
+    year: 1690
+    yearAccuracy: exact
+    note: 康熙二十九年拜文华殿大学士兼户部尚书；大学士年表系六月己酉。此后居政地二十年，远避权势，从容密勿，为圣祖所亲任。
+    sources:
+      - work: 清史稿
+        part: 卷267·张玉书传
+        kind: classic
+      - work: 清史稿
+        part: 卷174·大学士年表
+        kind: classic
+  - id: zhang-yushu-suji-gaerdan-1696
+    label: 扈驾亲征噶尔丹预参帷幄
+    year: 1696
+    yearAccuracy: exact
+    note: 康熙三十五年上亲征噶尔丹，玉书扈行预参帷幄；师次克鲁伦河噶尔丹北窜，大将军费扬古截击斩杀几尽，玉书率百官上贺。三十六年充平定朔漠方略总裁官。
+    sources:
+      - work: 清史稿
+        part: 卷267·张玉书传
+        kind: classic
+  - id: kangxi-zidian
+    label: 奉敕纂辑康熙字典
+    yearAccuracy: unknown
+    event: kangxi-zidian
+    note: 康熙四十九年三月乙亥命编纂字典，玉书奉敕纂辑；艺文志载《康熙字典》四十二卷康熙五十五年张玉书等奉敕撰（玉书先于五十年卒于官）。
+    sources:
+      - work: 清史稿
+        part: 卷8·圣祖本纪
+        kind: classic
+      - work: 清史稿
+        part: 卷145·艺文志
+        kind: classic
+  - id: zhang-yushu-zu-1711
+    label: 随幸热河病卒谥文贞
+    year: 1711
+    yearAccuracy: exact
+    note: 康熙五十年从幸热河，甫至疾作遂卒，年七十；上深惜之亲制挽诗，加赠太子太保谥文贞。圣祖本纪系四月丙午留京大学士张玉书卒，上悼惜赋诗遣官治丧。
+    sources:
+      - work: 清史稿
+        part: 卷267·张玉书传
+        kind: classic
+      - work: 清史稿
+        part: 卷8·圣祖本纪
+        kind: classic
 ---
 
 张玉书，字素存，江南丹徒人。顺治十八年成进士，选庶吉士，授编修，后累迁左庶子，充日讲起居注官。康熙十九年因进讲称旨，加詹事衔；二十年任内阁学士、经筵讲官，继迁礼部侍郎兼翰林院掌院学士。三藩平定后，有人请求行封禅礼，玉书上议反对，朝廷遂停止此事。父丧守制结束后，他由家中起用为刑部尚书，转兵部。

@@ -17,6 +17,61 @@ sources:
   - work: 清史稿
     part: 卷331·海兰察传
     kind: classic
+experiences:
+  - id: hai-lan-cha-bayaer-1755
+    label: 追擒巴雅尔赐额尔克巴图鲁
+    year: 1755
+    yearAccuracy: exact
+    note: 乾隆二十年以索伦马甲从征准噶尔；辉特台吉巴雅尔既降复从阿睦尔撒纳叛，遁入塔尔巴哈台山中，海兰察力追及之射坠马生获以归，赐号额尔克巴图鲁，累擢头等侍卫予骑都尉兼云骑尉世职图形紫光阁。
+    sources:
+      - work: 清史稿
+        part: 卷331·海兰察传
+        kind: classic
+  - id: hai-lan-cha-miandian-1767
+    label: 从征缅甸先驱老官屯
+    year: 1767
+    yearAccuracy: exact
+    note: 乾隆三十二年以记名副都统从征缅甸，师出虎踞关率轻骑先驱，至罕塔遇贼殪三人俘七人，遂攻老官屯设伏歼贼四百；三十三年再出师度万仞关败贼戛鸠江，授镶黄旗蒙古副都统，师还命留军防边。
+    sources:
+      - work: 清史稿
+        part: 卷331·海兰察传
+        kind: classic
+  - id: hai-lan-cha-meimeizhai-1772
+    label: 金川合攻美美寨
+    year: 1772
+    yearAccuracy: exact
+    note: 乾隆三十六年师征金川命自云南赴四川与师会；三十七年六月与参赞大臣丰升额合力奋击克美美寨，乘胜毁贼寨十三克木城；十月进攻路顶宗破碉卡三百余擢正红旗蒙古都统，十二月进攻明郭宗直捣美诺。
+    sources:
+      - work: 清史稿
+        part: 卷331·海兰察传
+        kind: classic
+  - id: hai-lan-cha-jinchuan-hou-1776
+    label: 金川平封一等超勇侯
+    year: 1776
+    yearAccuracy: exact
+    note: 三十八年木果木大营陷时殿军护送败兵，阿桂按治奏其拦阻溃兵未与懦卒同溃，左授领队大臣停俸；后随阿桂再进克勒乌围。四十一年二月大金川酋索诺木就缚金川平，封一等超勇侯赐双眼花翎，图形紫光阁列前五十功臣，授领侍卫内大臣。
+    sources:
+      - work: 清史稿
+        part: 卷331·海兰察传
+        kind: classic
+  - id: hai-lan-cha-hualinshan-1781
+    label: 华林山破撒拉尔回众
+    year: 1781
+    yearAccuracy: exact
+    note: 乾隆四十六年三月甘肃撒拉尔回苏四十三争立新教为乱破河州据华林山，大学士阿桂视师疏请以海兰察自佐；逾水磨沟猝上华林山歼贼甚众，贼退保华林寺督兵逼寺立栅歼其众馘渠传示各回民。
+    sources:
+      - work: 清史稿
+        part: 卷331·海兰察传
+        kind: classic
+  - id: hai-lan-cha-taiwan-1787
+    label: 渡台援嘉义解围
+    year: 1787
+    yearAccuracy: exact
+    note: 乾隆五十二年台湾林爽文为乱，命将军福康安视师仍授参赞大臣；十月渡鹿仔港率巴图鲁二十人至彰化八卦山察地势跃马登杀贼，十一月自笨港开道同福康安援嘉义，越溪径上山梁克贼栅嘉义围解，晋二等超勇公。五十三年正月擒林爽文于老衢崎台湾平。
+    sources:
+      - work: 清史稿
+        part: 卷331·海兰察传
+        kind: classic
 ---
 
 海兰察，多拉尔氏，满洲镶黄旗人，世居黑龙江。乾隆二十年，他以索伦马甲从征准噶尔；辉特台吉巴雅尔先降后又随阿睦尔撒纳叛，海兰察追入塔尔巴哈台山中，射落其马并生擒，因功赐号额尔克巴图鲁，后来升头等侍卫，获骑都尉兼云骑尉世职并图形紫光阁。乾隆三十二年，他以记名副都统身份随征缅甸，率轻骑先驱，在罕塔击杀、俘获敌军，继而攻老官屯、设伏再破敌。三十三年再征，越万仞关进攻戛鸠江、老官屯，战后奉命留军防边，先后调任蒙古副都统。

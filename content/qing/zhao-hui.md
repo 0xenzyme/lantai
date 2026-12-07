@@ -20,6 +20,64 @@ sources:
   - work: 清史稿
     part: 卷313·兆惠传
     kind: classic
+experiences:
+  - id: zhao-hui-jinchuan-duliangyun-1748
+    label: 赴金川督粮运
+    year: 1748
+    yearAccuracy: exact
+    note: 乾隆十三年命兼领户部侍郎赴金川督粮运，疏论粮运事并言诸将惟乌尔登、哈攀龙勇往及诸省遣兵多不实，上命告经略傅恒核实；师还命核军需。
+    sources:
+      - work: 清史稿
+        part: 卷313·兆惠传
+        kind: classic
+  - id: zhao-hui-zhuibu-amei-1756
+    label: 解副将军印率五百人追剿
+    year: 1756
+    yearAccuracy: exact
+    note: 先于十八年赴西藏防准噶尔，十九年协理北路军务并督粮运，二十年移驻巴里坤；二十一年师收复伊犁，上逮策楞并解扎拉丰阿定边右副将军职以授兆惠，自伊犁将五百人逐捕，鄂垒扎拉图大败达什策零，转战库图齐、达勒奇杀贼数千。
+    sources:
+      - work: 清史稿
+        part: 卷313·兆惠传
+        kind: classic
+  - id: zhao-hui-tenigeer-1757
+    label: 特讷格尔被围封武毅伯
+    year: 1757
+    yearAccuracy: exact
+    note: 乾隆二十二年正月至乌鲁木齐，诸贼会合日数十战马且尽，步行冰雪中至特讷格尔被围；事闻上嘉其奋勇封一等武毅伯，授户部尚书、镶白旗汉军都统、领侍卫内大臣。围解后追捕巴雅尔至穆垒河源。
+    sources:
+      - work: 清史稿
+        part: 卷313·兆惠传
+        kind: classic
+  - id: zhao-hui-heishuiying-1758
+    label: 黑水营之围
+    year: 1758
+    yearAccuracy: exact
+    note: 乾隆二十三年授定边将军讨布拉呢敦、霍集占；雅尔哈善坐库车失事被逮命兆惠代将，仅以四百兵自乌什行千五百里薄叶尔羌；渡黑水桥圮，霍集占挟数千骑出，鏖战五昼夜兆惠面胫皆伤，收兵筑垒掘濠自卫；长围数月敌引水灌营于下游开沟泄之，掘井得泉发地得粟。
+    sources:
+      - work: 清史稿
+        part: 卷313·兆惠传
+        kind: classic
+  - id: zhao-hui-huermain-1759
+    label: 呼尔璊解围回部平
+    year: 1759
+    yearAccuracy: exact
+    note: 二十四年正月富德帅师至呼尔璊转战五昼夜，阿里衮送马至合军再战，布拉呢敦中创还喀什噶尔；兆惠自围中望见火光知援集，率余军破垒出与诸军相合，二酋弃城同遁巴达克山；兆惠抚定喀什噶尔画疆界定贡赋铸泉币。二十五年二月师还，上幸良乡行郊劳礼图形紫光阁。
+    sources:
+      - work: 清史稿
+        part: 卷313·兆惠传
+        kind: classic
+      - work: 清史稿
+        part: 卷12·高宗本纪
+        kind: classic
+  - id: zhao-hui-xieban-daxueshi-1764
+    label: 协办大学士卒谥文襄
+    year: 1764
+    yearAccuracy: exact
+    note: 乾隆二十六年七月命协办大学士兼领刑部，二十七年偕大学士刘统勋勘江南运河，二十八年勘直隶海口疏天津静海水道；二十九年十一月卒，上临其丧赠太保谥文襄，嘉庆元年十一月配享太庙。
+    sources:
+      - work: 清史稿
+        part: 卷313·兆惠传
+        kind: classic
 ---
 
 兆惠字和甫，吴雅氏，满洲正黄旗人，为孝恭仁皇后族孙；其父佛标官至都统。兆惠以笔帖式入军机处，七迁至刑部侍郎、正黄旗满洲副都统、镶红旗护军统领。乾隆十三年，他兼领户部侍郎，赴金川督粮运，奏报各将与各省遣兵情形；师还后核查军需。十八年，他奉命赴西藏防准噶尔；十九年朝廷议用兵，他协理北路军务并督粮运。

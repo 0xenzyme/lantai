@@ -23,6 +23,64 @@ sources:
   - work: 清史稿
     part: 卷13·高宗本纪
     kind: classic
+experiences:
+  - id: ming-rui-zheng-amei-1756
+    label: 领队大臣征阿睦尔撒纳
+    year: 1756
+    yearAccuracy: exact
+    note: 乾隆二十一年师征阿睦尔撒纳，明瑞以副都统衔授领队大臣有功，擢户部侍郎授参赞大臣，于公爵加毅勇字号承恩毅勇公。
+    sources:
+      - work: 清史稿
+        part: 卷327·明瑞传
+        kind: classic
+  - id: ming-rui-zheng-huojizhan-1759
+    label: 从征霍集占图形紫光阁
+    year: 1759
+    yearAccuracy: exact
+    note: 乾隆二十四年师征霍集占复有功，赐双眼花翎加云骑尉世职；师还图形紫光阁，擢正白旗汉军都统。
+    sources:
+      - work: 清史稿
+        part: 卷327·明瑞传
+        kind: classic
+  - id: ming-rui-yili-jiangjun-1762
+    label: 出任伊犁将军
+    year: 1762
+    yearAccuracy: exact
+    note: 乾隆二十七年出为伊犁将军，进加骑都尉世职，为朝廷倚重的边将。
+    sources:
+      - work: 清史稿
+        part: 卷327·明瑞传
+        kind: classic
+  - id: ming-rui-wushi-zhiluan-1765
+    label: 讨平乌什回乱
+    year: 1765
+    yearAccuracy: exact
+    note: 乾隆三十年二月乌什回为乱，驻乌什副都统素诚自戕；明瑞遣观音保往讨帅师继进，力战破敌夺炮台七合围其城，夜携云梯薄城毁堞断汲道，贼缚献额色木图拉等四十二人降。疏陈素诚狂纵激变，上令尚书阿桂至军按诛纳世通、弁塔哈。
+    sources:
+      - work: 清史稿
+        part: 卷327·明瑞传
+        kind: classic
+  - id: ming-rui-manjie-1767
+    label: 蛮结破栅封诚嘉毅勇公
+    year: 1767
+    yearAccuracy: exact
+    note: 乾隆三十二年二月命以云贵总督兼兵部尚书经略缅甸军务；十一月至宛顶进攻木邦，留珠鲁讷守之，自率兵万余渡锡箔江攻蛮结，寇二万立十六寨环以木栅列象阵，令分兵十二队身先陷阵目伤不退，毁栅大胜，封一等诚嘉毅勇公。
+    sources:
+      - work: 清史稿
+        part: 卷327·明瑞传
+        kind: classic
+  - id: ming-rui-xiaomengyu-1768
+    label: 小猛育殿后殉国
+    year: 1768
+    yearAccuracy: exact
+    note: 乾隆三十三年正月木邦失守北路援阻于老官屯，二月军至小猛育食罄药竭，令达兴阿、本进忠分队突围自为殿，血战万寇中负创行二十余里，截辫发授仆归报，缢于树下；谥果烈，建旌勇祠京师，上亲临奠，磔额尔登额族属戍新疆。
+    sources:
+      - work: 清史稿
+        part: 卷327·明瑞传
+        kind: classic
+      - work: 清史稿
+        part: 卷13·高宗本纪
+        kind: classic
 ---
 
 明瑞，字筠亭，富察氏，满洲镶黄旗人，承恩公富文之子，自官学生袭爵。乾隆二十一年征阿睦尔撒纳，明瑞以副都统衔任领队大臣，因功升户部侍郎、参赞大臣，公爵加“毅勇”字，号承恩毅勇公。乾隆二十四年征霍集占再立战功，获双眼花翎和云骑尉世职；还朝后图形紫光阁，升正白旗汉军都统。乾隆二十七年出任伊犁将军，进加骑都尉世职，成为朝廷倚重的边将。
