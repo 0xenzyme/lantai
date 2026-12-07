@@ -13,9 +13,13 @@ primary: neo-confucian
 birth: 1032
 birthAccuracy: exact
 birthNote: 据《宋史·程颢传》元丰八年卒「年五十四」逆推，生于明道元年。
+birthPlaceId: luoyang
 death: 1085
 deathAccuracy: exact
 deathNote: 《宋史·程颢传》：元丰八年（1085）召为宗正丞，「未行而卒，年五十四。」
+activePlaces:
+  - kaifeng
+  - luoyang
 title: 洛学奠基人，明道先生，体贴天理，谥曰纯公
 tags:
   - 北宋

@@ -14,6 +14,10 @@ birth: 1008
 birthAccuracy: exact
 death: 1075
 deathAccuracy: exact
+activePlaces:
+  - kaifeng
+  - yangzhou
+  - taiyuan
 title: 两朝顾命定策元勋，韩范并称贤相
 tags:
   - 宋

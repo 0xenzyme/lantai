@@ -12,8 +12,13 @@ categories:
 primary: monarch
 birth: 927
 birthAccuracy: exact
+birthPlaceId: luoyang
 death: 976
 deathAccuracy: exact
+activePlaces:
+  - kaifeng
+  - taiyuan
+  - luoyang
 title: 宋太祖，陈桥兵变开国
 tags:
   - 宋

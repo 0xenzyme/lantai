@@ -16,6 +16,9 @@ birth: 1823
 birthAccuracy: exact
 death: 1901
 deathAccuracy: exact
+activePlaces:
+  - shanghai
+  - beijing
 title: 洋务领袖
 tags:
   - 清

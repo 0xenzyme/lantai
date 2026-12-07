@@ -15,6 +15,13 @@ birth: 1236
 birthAccuracy: exact
 death: 1283
 deathAccuracy: exact
+activePlaces:
+  - hangzhou
+  - suzhou
+  - zhenjiang
+  - yangzhou
+  - yashan
+  - beijing
 title: 留取丹心照汗青与浩然正气之相
 tags:
   - 宋

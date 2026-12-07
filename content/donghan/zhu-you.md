@@ -13,6 +13,9 @@ primary: general
 birthAccuracy: unknown
 death: 48
 deathAccuracy: exact
+activePlaces:
+  - changan
+  - luoyang
 title: 云台将，建义质直，受降不戮
 tags:
   - 东汉

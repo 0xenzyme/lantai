@@ -12,8 +12,11 @@ categories:
 primary: monarch
 birth: 1906
 birthAccuracy: exact
+birthPlaceId: beijing
 death: 1967
 deathAccuracy: exact
+activePlaces:
+  - beijing
 title: 末代皇帝
 tags:
   - 清

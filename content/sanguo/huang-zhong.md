@@ -13,6 +13,10 @@ birthAccuracy: unknown
 death: 220
 deathAccuracy: approx
 deathNote: 本传只记建安二十四年先主为汉中王、与关羽等齐位之后「明年卒」，无独立纪年。资治通鉴标建安二十四年为西元二一九年，下一年黄初元年为西元二二零年。卒年取220，是这条推算，不把年末改记到下一年。
+activePlaces:
+  - changsha
+  - chengdu
+  - hanzhong
 title: 后将军，定军山斩夏侯渊
 tags:
   - 三国

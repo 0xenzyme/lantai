@@ -15,6 +15,8 @@ birthAccuracy: approx
 birthNote: 生年无直接记载，前 241 由卒年与年岁倒推，为约数。
 death: -180
 deathAccuracy: exact
+activePlaces:
+  - changan
 title: 汉高祖皇后，中国第一位临朝称制的女性
 tags:
   - 西汉

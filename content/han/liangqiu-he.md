@@ -15,6 +15,8 @@ birthNote: 生年不详
 death: -59
 deathAccuracy: approx
 deathNote: 卒年不详。《汉书·百官公卿表》神爵三年「光禄大夫梁丘贺为少府」，《儒林传》称其「年老终官」；取神爵三年（前 59）为可见活动下限，非确切卒年。
+activePlaces:
+  - changan
 title: 筮昭庙之变，为梁丘《易》先师
 tags:
   - 西汉

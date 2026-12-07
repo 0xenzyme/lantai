@@ -7,9 +7,13 @@ gender: male
 polity:
   - ming
 birthAccuracy: unknown
+birthPlaceId: suzhou
 death: 1526
 deathAccuracy: exact
 deathNote: 本传作「嘉靖五年卒」`raw/明/明史/卷286.md:125`。嘉靖五年为1526。生年无考。
+activePlaces:
+  - suzhou
+  - nanjing
 title: 长洲书家，自号枝山
 sources:
   - work: 明史
@@ -21,6 +25,63 @@ sources:
   - work: 明史
     part: 卷286·徐祯卿传
     kind: classic
+works:
+  - id: zhu-yunming-zhushi-jilue
+    title: 祝氏集略
+    kind: book
+    note: 别集三十卷。
+    sources:
+      - work: 明史
+        part: 卷99·艺文四
+        kind: classic
+  - id: zhu-yunming-xiaoji
+    title: 小集
+    kind: book
+    note: 七卷，与《祝氏集略》分别著录。
+    sources:
+      - work: 明史
+        part: 卷99·艺文四
+        kind: classic
+  - id: zhu-yunming-jiuchao-yeji
+    title: 九朝野记
+    kind: book
+    note: 四卷。
+    sources:
+      - work: 明史
+        part: 卷97·艺文二
+        kind: classic
+  - id: zhu-yunming-jianghai-jianquji
+    title: 江海歼渠记
+    kind: book
+    note: 一卷，记刘六、刘七、赵风子事。
+    sources:
+      - work: 明史
+        part: 卷97·艺文二
+        kind: classic
+  - id: zhu-yunming-sucai-xiaozuan
+    title: 苏材小纂
+    kind: book
+    note: 六卷。
+    sources:
+      - work: 明史
+        part: 卷97·艺文二
+        kind: classic
+  - id: zhu-yunming-qianwenji
+    title: 前闻记
+    kind: book
+    note: 一卷。
+    sources:
+      - work: 明史
+        part: 卷98·艺文三
+        kind: classic
+  - id: zhu-yunming-dushu-biji
+    title: 读书笔记
+    kind: book
+    note: 一卷。
+    sources:
+      - work: 明史
+        part: 卷98·艺文三
+        kind: classic
 ---
 
 祝允明，字希哲，长洲人。弘治五年乡试中举后，长久未能及第，随后授广东兴宁县知县。他在任内捕杀盗魁三十余人，县境因此安定无警；稍后升任应天府通判，不久称病辞官归乡。本传所见他的官历以兴宁知县和应天通判为主，仕途并不长；嘉靖五年去世。

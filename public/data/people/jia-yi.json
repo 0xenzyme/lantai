@@ -26,6 +26,12 @@
     "han"
   ],
   "gender": "male",
+  "birthPlaceId": "luoyang",
+  "activePlaces": [
+    "changan",
+    "luoyang",
+    "changsha"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -125,6 +131,24 @@
         {
           "work": "汉书",
           "part": "卷048·贾谊传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "jia-yi-fu-niao-fu",
+      "title": "鵩鸟赋",
+      "kind": "prose",
+      "note": "贾谊居长沙，因鸟飞入舍中而作赋自宽。《史记》本传载赋辞，《伯夷列传》索隐明确题作《鵩鸟赋》。",
+      "sources": [
+        {
+          "work": "史记",
+          "part": "卷084·屈原贾生列传",
+          "kind": "classic"
+        },
+        {
+          "work": "史記三家註",
+          "part": "卷061·伯夷列傳索隱",
           "kind": "classic"
         }
       ]

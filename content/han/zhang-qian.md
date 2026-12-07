@@ -13,8 +13,12 @@ categories:
 primary: explorer
 birthAccuracy: unknown
 birthNote: 生年不详
+birthPlaceId: hanzhong
 death: -114
 deathAccuracy: exact
+activePlaces:
+  - changan
+  - dingxiang
 title: 博望侯，凿空西域，丝绸之路开拓者
 tags:
   - 西域

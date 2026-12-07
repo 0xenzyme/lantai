@@ -13,6 +13,8 @@ birthNote: 《史记·秦本纪》记献公四年正月庚寅孝公生；《史�
 death: -338
 deathAccuracy: exact
 deathNote: 《资治通鉴》卷二将秦孝公薨系于周显王三十一年，即前 338 年。
+activePlaces:
+  - xianyang
 title: 秦国国君，任用卫鞅变法
 tags:
   - 秦国

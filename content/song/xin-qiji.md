@@ -12,8 +12,17 @@ categories:
 primary: poetry
 birth: 1140
 birthAccuracy: exact
+birthPlaceId: jinan
 death: 1207
 deathAccuracy: exact
+activePlaces:
+  - jinan
+  - nanjing
+  - jiangling
+  - changsha
+  - nanchang
+  - fuzhou
+  - zhenjiang
 title: 稼轩，词中之龙与抗金义士
 tags:
   - 宋

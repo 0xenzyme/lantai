@@ -17,6 +17,8 @@ birthAccuracy: approx
 birthNote: 《晋书》只记“年二十而吴灭”；《晋书》卷3记孙皓于太康元年（280）三月降。按虚岁上推，280－20＋1＝261；这是推算，保留原年份而将准确度降为 approx。
 death: 303
 deathAccuracy: exact
+activePlaces:
+  - luoyang
 title: 平原内史，《文赋》作者，死于八王之乱
 tags:
   - 西晋

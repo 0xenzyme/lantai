@@ -13,6 +13,11 @@ primary: general
 birthAccuracy: unknown
 death: 1279
 deathAccuracy: exact
+activePlaces:
+  - hangzhou
+  - zhenjiang
+  - fuzhou
+  - yashan
 title: 崖山千舰结寨与飓风覆舟尽节之将
 tags:
   - 宋

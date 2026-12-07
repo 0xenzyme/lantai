@@ -17,6 +17,11 @@ birthNote: 生卒皆为约数
 death: -86
 deathAccuracy: approx
 deathNote: 卒年史无明文，前 86 为通行推定约数。
+activePlaces:
+  - changan
+  - linzi
+  - qufu
+  - xuzhou
 title: 西汉太史令，《史记》作者
 tags:
   - 西汉
@@ -47,6 +52,54 @@ works:
     sources:
       - work: 汉书
         part: 卷062·司马迁传
+        kind: classic
+  - id: sima-qian-bao-ren-an-shu
+    title: 报任安书
+    kind: prose
+    note: 《汉书》记任安来书责以推贤进士之义，随后全文载录司马迁的复信，起句为“少卿足下”。
+    sources:
+      - work: 汉书
+        part: 卷062·司马迁传
+        kind: classic
+  - id: shiji-benji
+    title: 史记·本纪
+    kind: book
+    note: 《太史公自序》所列五体之一。十二篇，上起黄帝，考察历代王业的兴衰。
+    sources:
+      - work: 史记
+        part: 卷130·太史公自序
+        kind: classic
+  - id: shiji-biao
+    title: 史记·表
+    kind: book
+    note: 《太史公自序》所列五体之一。十篇，用以对照诸国并行而纪年不一的史事。
+    sources:
+      - work: 史记
+        part: 卷130·太史公自序
+        kind: classic
+  - id: shiji-shu
+    title: 史记·书
+    kind: book
+    note: 《太史公自序》所列五体之一。八篇，分述礼乐、律历等制度的沿革。
+    sources:
+      - work: 史记
+        part: 卷130·太史公自序
+        kind: classic
+  - id: shiji-shijia
+    title: 史记·世家
+    kind: book
+    note: 《太史公自序》所列五体之一。三十篇，自序以众星环北辰比喻辅弼君主之臣。
+    sources:
+      - work: 史记
+        part: 卷130·太史公自序
+        kind: classic
+  - id: shiji-liezhuan
+    title: 史记·列传
+    kind: book
+    note: 《太史公自序》所列五体之一。七十篇，记扶义立功等人物，自序亦列在其中。
+    sources:
+      - work: 史记
+        part: 卷130·太史公自序
         kind: classic
 experiences:
   - id: nanyou

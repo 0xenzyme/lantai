@@ -14,6 +14,9 @@ birthAccuracy: approx
 birthNote: 本传未载生年，据贞观十二年卒年八十一逆推。 — raw/唐/舊唐書/卷72.md
 death: 638
 deathAccuracy: exact
+activePlaces:
+  - yangzhou
+  - changan
 title: 贞观名臣，五绝之一，书名与欧阳询并称
 tags:
   - 唐

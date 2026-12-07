@@ -24,6 +24,9 @@
     "han"
   ],
   "gender": "male",
+  "activePlaces": [
+    "luoyang"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -103,7 +106,9 @@
       ]
     }
   ],
-  "collections": [],
+  "collections": [
+    "gudai-kexuejia"
+  ],
   "aliases": [
     "张衡",
     "张平子"
@@ -183,6 +188,45 @@
         {
           "work": "后汉书",
           "part": "张衡列传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "zhang-heng-qi-bian",
+      "title": "七辩",
+      "kind": "prose",
+      "note": "《后汉书·张衡列传》篇末列所著三十二篇，《七辩》在具名著述之中。",
+      "sources": [
+        {
+          "work": "后汉书",
+          "part": "卷59·张衡列传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "zhang-heng-xun-gao",
+      "title": "巡诰",
+      "kind": "prose",
+      "note": "《后汉书·张衡列传》篇末列所著三十二篇，《巡诰》在具名著述之中。",
+      "sources": [
+        {
+          "work": "后汉书",
+          "part": "卷59·张衡列传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "zhang-heng-xuan-tu",
+      "title": "悬图",
+      "kind": "other",
+      "note": "《后汉书·张衡列传》篇末列所著三十二篇，《悬图》在具名著述之中。",
+      "sources": [
+        {
+          "work": "后汉书",
+          "part": "卷59·张衡列传",
           "kind": "classic"
         }
       ]

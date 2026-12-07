@@ -11,8 +11,12 @@ categories:
   - official
 primary: strategist
 birthAccuracy: unknown
+birthPlaceId: linzi
 death: -127
 deathAccuracy: exact
+activePlaces:
+  - changan
+  - linzi
 title: 倡推恩令，一岁四迁，终以齐事族诛
 tags:
   - 推恩令

@@ -13,7 +13,7 @@
   ],
   "summary": "朔方军重镇与安史之乱唐肃宗即位兴复之地，扼黄河河套西缘。",
   "eventCount": 3,
-  "personCount": 18,
+  "personCount": 19,
   "dynasties": [
     "tang",
     "liao",
@@ -505,6 +505,12 @@
           "tang"
         ],
         "gender": "male",
+        "birthPlaceId": "luoyang",
+        "activePlaces": [
+          "luoyang",
+          "changan",
+          "chengdu"
+        ],
         "lane": ""
       },
       "roles": [
@@ -747,6 +753,11 @@
           "song"
         ],
         "gender": "male",
+        "birthPlaceId": "hangzhou",
+        "activePlaces": [
+          "kaifeng",
+          "zhenjiang"
+        ],
         "lane": ""
       },
       "roles": [
@@ -784,6 +795,10 @@
           "song"
         ],
         "gender": "male",
+        "birthPlaceId": "kaifeng",
+        "activePlaces": [
+          "kaifeng"
+        ],
         "lane": ""
       },
       "roles": [
@@ -792,6 +807,42 @@
       ],
       "sampleNote": "元丰四年发动五路伐夏，灵州永乐城惨败忧愤损寿",
       "sampleYear": 1081
+    },
+    {
+      "person": {
+        "id": "yelv-chucai",
+        "name": "耶律楚材",
+        "display": "耶律楚材",
+        "birth": 1190,
+        "birthAccuracy": "exact",
+        "death": 1244,
+        "deathAccuracy": "exact",
+        "title": "契丹贤相，定中原制度",
+        "bio": "耶律楚材字晋卿，辽东丹王突欲八世孙；父履以学行事金世宗，终尚书右丞。楚材三岁而孤，母杨氏教之学，及长博极群书，旁通天文、地理、律历、术数及释老、医卜。金制宰相子例试补省掾，楚材欲试进士科，章宗诏如旧制，以疑狱对试独优，辟为掾，后仕开州同知。贞祐二年宣宗迁汴，完颜福兴行尚书事留守燕，辟为左右司员外郎。\n\n太祖定燕闻其名而召见；楚材身长八尺、美髯宏声，帝欲为辽金雪仇，对曰既已为臣不敢仇君，帝重其言而置之左右，呼楚材曰吾图撒合里而不名。所占谶纬多验于西域、回回之役；夏人常八斤自矜造弓，楚材以治天下须用治天下匠对，益见亲用。帝每征讨必命卜筮，且指谓太宗曰此人天赐予我家，尔后军国庶政当悉委之。角端之兽劝班师，下灵武则收大黄医疫；又入奏禁州郡擅杀、囚死待报，与睿宗穷治燕城剧贼十六人于市。\n\n己丑秋太宗将即位，楚材言于睿宗宗社大计宜早定，遂定礼仪，使察合台王率先拜，皇族臣僚尊属拜礼自此始。太宗即位后奏请肆宥，条便宜十八事颁天下；别迭等言汉人可悉空为牧地，楚材陈均定地税、商税、盐酒铁冶之利岁可得银五十万两，帝令行之，立燕京等十路征收课税使。辛卯帝见十路贡赋盈廷，即日拜中书令；壬辰南征渡河，为降民立旗使归田里。汴梁将下，诸将请屠，楚材入言将士所欲在土地人民，帝诏罪止完颜氏，得避兵之民百四十七万，又求孔子后袭封衍圣公、立编修经籍所，文治由此而兴。括户定赋、拒裂州县赐功臣、定二户出一斤丝之制，并以刘中考试经义词赋论三科，释儒俘为奴者亦令就试。\n\n太宗在位楚材屡谏嗜酒、采女、扑买课税，曾至声色俱厉；戊戌课银议增至二百二十万两，力不能止而叹民困自此始。辛丑帝疾笃，楚材请赦天下囚徒，帝首肯而瘳。十一月帝出猎，楚材以太乙数言不可，五日而帝崩于行在。乃马真皇后称制，奥都剌合蛮用事，楚材面折廷争、拒空纸敷奏，后虽憾之亦敬惮先朝旧勋。甲辰夏五月薨于位，年五十五；查其家唯琴阮十余与古今书画金石遗文数千卷。至顺元年赠经国议制寅亮佐运功臣、太师、上柱国，追封广宁王，谥文正；子铸嗣领中书，后世祖朝官至左丞相，祖孙相继辅元初政。",
+        "tags": [
+          "元",
+          "汉法"
+        ],
+        "categories": [
+          "chancellor",
+          "outsider",
+          "confucian"
+        ],
+        "primary": "chancellor",
+        "polity": [
+          "yuan"
+        ],
+        "gender": "male",
+        "activePlaces": [
+          "beijing",
+          "lingwu"
+        ],
+        "lane": ""
+      },
+      "roles": [
+        "origin"
+      ],
+      "sampleYear": 1190
     },
     {
       "person": {
@@ -820,18 +871,127 @@
           "yuan"
         ],
         "gender": "male",
+        "activePlaces": [
+          "mobei",
+          "datong",
+          "beijing",
+          "hexi",
+          "lingwu"
+        ],
         "lane": ""
       },
       "roles": [
         "event",
-        "experience"
+        "experience",
+        "origin"
       ],
       "sampleNote": "自将伐夏，崩于萨里川",
       "sampleYear": 1226
     }
   ],
-  "collections": [],
-  "collectionRecords": [],
+  "collections": [
+    "shengtang-shiren",
+    "taishanghuang"
+  ],
+  "collectionRecords": [
+    {
+      "contractVersion": 1,
+      "id": "shengtang-shiren",
+      "name": "盛唐诗人",
+      "category": "literature",
+      "summary": "杜甫曾与李白、高适在汴州登台怀古，王维则把孟浩然的像画在郢州刺史亭。循着这两处交游，再读安史乱中李白与高适各自接到的征召。",
+      "tags": [
+        "唐诗",
+        "开元",
+        "天宝",
+        "诗人交游"
+      ],
+      "featuredOrder": 26,
+      "listType": "curated",
+      "dynasties": [
+        "tang"
+      ],
+      "memberSearchTerms": [
+        "李白",
+        "李太白",
+        "李青莲",
+        "诗仙",
+        "青莲居士",
+        "杜甫",
+        "杜子美",
+        "杜少陵",
+        "杜工部",
+        "诗圣",
+        "王维",
+        "王摩诘",
+        "王右丞",
+        "诗佛",
+        "孟浩然",
+        "孟襄阳",
+        "鹿门处士",
+        "高适",
+        "高达夫",
+        "高常侍",
+        "渤海公",
+        "岑参",
+        "王昌龄",
+        "王少伯",
+        "王江宁"
+      ],
+      "memberCount": 7,
+      "featuredMembers": []
+    },
+    {
+      "contractVersion": 1,
+      "id": "taishanghuang",
+      "name": "太上皇",
+      "category": "politics",
+      "summary": "唐玄宗在蜀中得知太子已即位，定下军国大事由新帝先处置、再报自己知晓的次序。乾隆亲自择日传位，却要新帝遇到军国重务仍奏请他裁决。",
+      "featuredOrder": 49,
+      "listType": "curated",
+      "dynasties": [
+        "tang",
+        "song",
+        "qing"
+      ],
+      "memberSearchTerms": [
+        "李渊",
+        "唐高祖李渊",
+        "李叔德",
+        "唐高祖",
+        "李隆基",
+        "唐玄宗李隆基",
+        "唐玄宗",
+        "唐明皇",
+        "赵构",
+        "宋高宗",
+        "康王赵构",
+        "德寿太上皇",
+        "弘历",
+        "乾隆",
+        "清高宗",
+        "李世民",
+        "唐太宗李世民",
+        "唐太宗",
+        "秦王",
+        "天可汗",
+        "李亨",
+        "唐肃宗李亨",
+        "李嗣升",
+        "唐肃宗",
+        "赵昚",
+        "赵伯琮",
+        "赵玮",
+        "宋孝宗",
+        "秀王之子",
+        "颙琰",
+        "嘉庆",
+        "清仁宗"
+      ],
+      "memberCount": 4,
+      "featuredMembers": []
+    }
+  ],
   "eraBreakdown": [
     {
       "eraId": "tang",

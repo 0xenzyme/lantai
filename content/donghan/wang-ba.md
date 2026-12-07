@@ -14,6 +14,15 @@ birthAccuracy: unknown
 death: 59
 deathAccuracy: approx
 deathNote: 永平二年（59）以病免，「后数月卒」，或跨入永平三年，依免年定为59。
+activePlaces:
+  - changan
+  - luoyang
+  - beijing
+  - handan
+  - hanguguan
+  - xingyang
+  - daijun
+  - datong
 title: 云台将，疾风知劲草，二十年镇代北
 tags:
   - 东汉

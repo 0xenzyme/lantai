@@ -15,6 +15,10 @@ birthAccuracy: disputed
 birthNote: 生年由卒年逆推：旧唐书本传载会昌二年（842）卒时年七十一，推生于七七二年；新唐书本传作卒年七十二，则生七七一。生年从旧唐书。
 death: 842
 deathAccuracy: exact
+activePlaces:
+  - changan
+  - suzhou
+  - luoyang
 title: 太子宾客、检校礼部尚书，诗豪，永贞革新中坚，玄都观里傲霜雪
 tags:
   - 唐

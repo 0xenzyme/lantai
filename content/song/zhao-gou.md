@@ -12,8 +12,16 @@ categories:
 primary: monarch
 birth: 1107
 birthAccuracy: exact
+birthPlaceId: kaifeng
 death: 1187
 deathAccuracy: exact
+activePlaces:
+  - kaifeng
+  - shangqiu
+  - yangzhou
+  - zhenjiang
+  - hangzhou
+  - nanjing
 title: 宋高宗，南宋开国之君与绍兴和议
 tags:
   - 宋

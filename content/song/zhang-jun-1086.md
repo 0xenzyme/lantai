@@ -15,6 +15,14 @@ birthNote: 本传不载生年，卒时年六十九，自绍兴二十四年（115
 death: 1154
 deathAccuracy: exact
 deathNote: 本传明载绍兴二十四年六月薨
+activePlaces:
+  - taiyuan
+  - shangqiu
+  - zhenjiang
+  - yangzhou
+  - hangzhou
+  - suzhou
+  - nanjing
 title: 中兴四将而附和议
 tags:
   - 宋

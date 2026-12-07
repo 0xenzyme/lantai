@@ -15,6 +15,11 @@ birthNote: 本传未载生年，只记从吕布东奔徐州、领鲁相时年二
 death: 222
 deathAccuracy: approx
 deathNote: 本传记黄初二年朝洛阳之后，孙权再叛，张辽与曹休至海陵，是岁破吕范，病笃薨于江都，未写明年号。吴主传将曹休、张辽出洞口、吕范拒战记在黄武元年秋九月。资治通鉴把同一战役系于文帝三年，并标西元二二二年。本传在卒后才记六年追念。故卒年仍取222年，标约略。
+activePlaces:
+  - xuzhou
+  - yecheng
+  - luoyang
+  - yangzhou
 title: 魏征东将军，逍遥津八百破十万
 tags:
   - 三国

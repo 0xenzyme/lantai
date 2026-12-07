@@ -11,6 +11,8 @@ categories:
 birthAccuracy: unknown
 death: -257
 deathAccuracy: exact
+activePlaces:
+  - jiangling
 title: 秦将，武安君，坑杀长平
 tags:
   - 秦国

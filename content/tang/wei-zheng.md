@@ -13,6 +13,9 @@ birth: 580
 birthAccuracy: exact
 death: 643
 deathAccuracy: exact
+activePlaces:
+  - luoyang
+  - changan
 title: 侍中，一代诤臣，以人为镜
 tags:
   - 唐

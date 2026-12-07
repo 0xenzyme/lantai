@@ -14,6 +14,10 @@ birth: 1019
 birthAccuracy: exact
 death: 1086
 deathAccuracy: exact
+activePlaces:
+  - taiyuan
+  - kaifeng
+  - luoyang
 title: 旧党领袖与史学巨擘，《资治通鉴》主编
 tags:
   - 宋
@@ -37,6 +41,37 @@ sources:
   - work: 东都事略
     part: 卷八十七·司马光传
     kind: classic
+  - work: 宋史
+    part: 卷二百〇三·艺文志二
+    kind: classic
+works:
+  - id: zizhi-tongjian-shu
+    title: 资治通鉴
+    kind: book
+    note: 《宋史·艺文志二》著录司马光《资治通鉴》三百五十四卷（合目录、考异）；本传记其历十九年编成通史，起战国迄五代。
+    sources:
+      - work: 宋史
+        part: 卷二百〇三·艺文志二
+        kind: classic
+      - work: 宋史
+        part: 卷三百三十六·司马光传
+        kind: classic
+  - id: jigu-lu
+    title: 稽古录
+    kind: book
+    note: 《宋史·艺文志二》著录司马光《稽古录》二十卷。
+    sources:
+      - work: 宋史
+        part: 卷二百〇三·艺文志二
+        kind: classic
+  - id: zizhi-tongjian-juyaoli
+    title: 资治通鉴举要历
+    kind: book
+    note: 《宋史·艺文志二》著录司马光《资治通鉴举要历》八十卷。
+    sources:
+      - work: 宋史
+        part: 卷二百〇三·艺文志二
+        kind: classic
 experiences:
   - id: poweng-dengke
     label: 幼年击瓮救童名播京洛，宝元元年举进士甲科入朝直谏

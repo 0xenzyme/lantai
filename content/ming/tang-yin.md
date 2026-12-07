@@ -13,9 +13,15 @@ primary: painting
 birth: 1470
 birthAccuracy: approx
 birthNote: 《明史》卷286、卷70均不载生年；1470沿用原档旧值，但本地原典不能支持精确生年，亦不据弘治十一年乡试倒推。
+birthPlaceId: suzhou
 death: 1524
 deathAccuracy: approx
 deathNote: 《明史》卷286本传只记“年五十四而卒”，未载纪年；1524沿用原档旧值，仅作约年，不作本传确年。
+activePlaces:
+  - suzhou
+  - nanjing
+  - beijing
+  - nanchang
 title: 吴中才子，丹青自放
 tags:
   - 明
@@ -32,6 +38,31 @@ sources:
   - work: 明史
     part: 卷286·列传第一百七十四·文苑二·徐祯卿附唐寅
     kind: classic
+works:
+  - id: tang-yin-ji
+    title: 唐寅集
+    kind: book
+    note: 别集四卷。
+    sources:
+      - work: 明史
+        part: 卷99·艺文四
+        kind: classic
+  - id: tang-yin-huapu
+    title: 画谱
+    kind: book
+    note: 三卷，著录于艺术类。
+    sources:
+      - work: 明史
+        part: 卷98·艺文三
+        kind: classic
+  - id: tang-yin-pipa
+    title: 琵琶行诗意画
+    kind: painting
+    note: 据题材标目。清高宗题金廷标《琵琶行图》时说，唐寅旧图把琵琶伎画在别船，金廷标则只画白居易侧耳听。
+    sources:
+      - work: 清史稿
+        part: 卷504·艺术三·金廷标
+        kind: classic
 ---
 
 唐寅，字伯虎，一字子畏，吴县人。《明史》本传称他「性颖利」；少年与乡里狂生张灵纵酒，不事诸生业。祝允明规劝之后，唐寅闭门读书浃岁。弘治十一年（1498）乡试，他中第一；座主梁储赏识其文，返京后将文章示给学士程敏政，程也称许。由早年的纵饮游荡到乡试得魁，本传先写其性情与才名，再转入会试案，后来的骤变因此更显突出。

@@ -16,6 +16,9 @@ birthNote: 本传载初平三年（192）卓诛后邕遂死狱中「时年六十
 death: 192
 deathAccuracy: exact
 deathNote: 卒于董卓被诛之年，资治通鉴卷60系于初平三年（192）；后汉书卷60下本传载「时年六十一」。
+activePlaces:
+  - luoyang
+  - changan
 title: 熹平石经书丹，直谏徙朔方，死于王允之狱
 tags:
   - 东汉
@@ -93,6 +96,22 @@ works:
     sources:
       - work: 隋书
         part: 卷35·经籍志
+        kind: classic
+  - id: cai-yong-xu-yue
+    title: 叙乐
+    kind: prose
+    note: 《后汉书·蔡邕列传》篇末据名列举所著诗文，《叙乐》与《独断》《劝学》等并见。
+    sources:
+      - work: 后汉书
+        part: 卷60下·蔡邕列传
+        kind: classic
+  - id: cai-yong-nv-xun
+    title: 女训
+    kind: prose
+    note: 《后汉书·蔡邕列传》篇末据名列举所著诗文，《女训》与《独断》《劝学》等并见。
+    sources:
+      - work: 后汉书
+        part: 卷60下·蔡邕列传
         kind: classic
 experiences:
   - id: xiping-shijing

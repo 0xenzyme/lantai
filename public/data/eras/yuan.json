@@ -48,6 +48,10 @@
         "yuan"
       ],
       "gender": "male",
+      "activePlaces": [
+        "beijing",
+        "dali"
+      ],
       "lane": ""
     }
   ],
@@ -81,6 +85,13 @@
         "yuan"
       ],
       "gender": "male",
+      "activePlaces": [
+        "mobei",
+        "datong",
+        "beijing",
+        "hexi",
+        "lingwu"
+      ],
       "lane": ""
     },
     {
@@ -107,6 +118,10 @@
         "yuan"
       ],
       "gender": "male",
+      "activePlaces": [
+        "beijing",
+        "dali"
+      ],
       "lane": ""
     },
     {
@@ -133,6 +148,10 @@
         "yuan"
       ],
       "gender": "male",
+      "activePlaces": [
+        "beijing",
+        "lingwu"
+      ],
       "lane": ""
     },
     {
@@ -184,6 +203,9 @@
         "yuan"
       ],
       "gender": "male",
+      "activePlaces": [
+        "beijing"
+      ],
       "lane": ""
     }
   ],
@@ -460,9 +482,38 @@
     }
   ],
   "collections": [
+    "gudai-kexuejia",
     "kai-guo-huang-di"
   ],
   "collectionRecords": [
+    {
+      "contractVersion": 1,
+      "id": "gudai-kexuejia",
+      "name": "古代科学家",
+      "category": "thought",
+      "summary": "地动仪落了铜丸，京师却无人觉得地动，该信哪一边？从史书所记的陇西驿报，到徐光启面对的一次日食失算，五个事例各有可以核对的凭据。",
+      "featuredOrder": 45,
+      "listType": "curated",
+      "dynasties": [
+        "eastern-han",
+        "northern-southern",
+        "song",
+        "yuan",
+        "ming"
+      ],
+      "memberSearchTerms": [
+        "张衡",
+        "张平子",
+        "祖冲之",
+        "祖文远",
+        "沈括",
+        "沈存中",
+        "郭守敬",
+        "徐光启"
+      ],
+      "memberCount": 5,
+      "featuredMembers": []
+    },
     {
       "contractVersion": 1,
       "id": "kai-guo-huang-di",
@@ -540,6 +591,11 @@
             "qin"
           ],
           "gender": "male",
+          "birthPlaceId": "handan",
+          "activePlaces": [
+            "xianyang",
+            "fengxiang"
+          ],
           "lane": ""
         },
         {
@@ -569,6 +625,13 @@
             "han"
           ],
           "gender": "male",
+          "activePlaces": [
+            "xianyang",
+            "hanzhong",
+            "xingyang",
+            "gaixia",
+            "changan"
+          ],
           "lane": ""
         },
         {
@@ -595,6 +658,9 @@
             "sui"
           ],
           "gender": "male",
+          "activePlaces": [
+            "changan"
+          ],
           "lane": ""
         },
         {
@@ -623,6 +689,12 @@
             "song"
           ],
           "gender": "male",
+          "birthPlaceId": "luoyang",
+          "activePlaces": [
+            "kaifeng",
+            "taiyuan",
+            "luoyang"
+          ],
           "lane": ""
         },
         {
@@ -654,6 +726,11 @@
             "ming"
           ],
           "gender": "male",
+          "activePlaces": [
+            "nanjing",
+            "nanchang",
+            "poyanghu"
+          ],
           "lane": ""
         }
       ]

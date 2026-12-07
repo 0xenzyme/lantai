@@ -12,6 +12,10 @@ birthAccuracy: unknown
 death: -220
 deathAccuracy: approx
 deathNote: 旧稿约记前220年。《史记·白起王翦列传》仅记秦二世时王翦与子王贲均已死，未载王翦卒年；此前末见于始皇二十五年平楚江南。前220年仍是约值，不是史书记载的卒年。
+activePlaces:
+  - yecheng
+  - handan
+  - beijing
 title: 秦将，灭赵、灭楚
 tags:
   - 秦国

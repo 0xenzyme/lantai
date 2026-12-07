@@ -81,6 +81,14 @@ works:
       - work: 明史
         part: 卷9·本纪第九 宣宗
         kind: classic
+  - id: zhu-zhanji-shouxingtu
+    title: 寿星图
+    kind: painting
+    note: 宣宗亲笔画寿星，赐给夏原吉。
+    sources:
+      - work: 明史
+        part: 卷149·夏原吉传
+        kind: classic
 experiences:
   - id: shouliu-beijing
     label: 留守北京

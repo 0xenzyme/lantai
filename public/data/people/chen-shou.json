@@ -21,6 +21,9 @@
     "jin"
   ],
   "gender": "male",
+  "activePlaces": [
+    "luoyang"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -45,10 +48,89 @@
     }
   ],
   "events": [],
-  "collections": [],
+  "collections": [
+    "lidai-shijia"
+  ],
   "aliases": [
     "陈寿",
     "陈承祚"
+  ],
+  "works": [
+    {
+      "id": "chen-shou-san-guo-zhi",
+      "title": "三国志",
+      "kind": "book",
+      "note": "陈寿分魏、蜀、吴三书叙事，共六十五篇。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷082·陈寿传",
+          "kind": "classic"
+        },
+        {
+          "work": "隋书",
+          "part": "卷33·经籍志二",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "chen-shou-yi-bu-qi-jiu-zhuan",
+      "title": "益部耆旧传",
+      "kind": "book",
+      "note": "《旧唐书》著录十四卷；《晋书》本传题作《益都耆旧传》，记为十篇。",
+      "sources": [
+        {
+          "work": "旧唐书",
+          "part": "卷46·经籍志上",
+          "kind": "classic"
+        },
+        {
+          "work": "晋书",
+          "part": "卷082·陈寿传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "chen-shou-gu-guo-zhi",
+      "title": "古国志",
+      "kind": "book",
+      "note": "本传记陈寿撰五十篇。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷082·陈寿传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "chen-shou-shu-xiang-zhuge-liang-ji",
+      "title": "蜀相诸葛亮集",
+      "kind": "book",
+      "note": "陈寿辑录诸葛亮的遗文，编成后奏上。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷082·陈寿传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "chen-shou-wei-ming-chen-zou-shi",
+      "title": "魏名臣奏事",
+      "kind": "book",
+      "note": "《隋书》题陈寿撰，四十卷，另有目录一卷。",
+      "sources": [
+        {
+          "work": "隋书",
+          "part": "卷33·经籍志二",
+          "kind": "classic"
+        }
+      ]
+    }
   ],
   "sources": [
     {

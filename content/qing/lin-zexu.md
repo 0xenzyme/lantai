@@ -14,6 +14,9 @@ birth: 1785
 birthAccuracy: exact
 death: 1850
 deathAccuracy: exact
+activePlaces:
+  - guangzhou
+  - kaifeng
 title: 禁烟大臣
 tags:
   - 清

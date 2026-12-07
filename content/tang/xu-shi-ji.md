@@ -16,6 +16,9 @@ birthNote: 本传不载生年。旧唐书本传总章二年卒时年七十六，
 death: 669
 deathAccuracy: exact
 deathNote: 旧唐书高宗纪总章二年十二月戊申薨。享年旧唐书本传作七十六，新唐书本传作八十六，生年从旧唐书推算。
+activePlaces:
+  - changan
+  - taiyuan
 title: 英国公，出将入相，灭高句丽
 tags:
   - 唐

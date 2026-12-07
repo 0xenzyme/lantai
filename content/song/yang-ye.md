@@ -10,8 +10,12 @@ categories:
   - general
 primary: general
 birthAccuracy: unknown
+birthPlaceId: taiyuan
 death: 986
 deathAccuracy: exact
+activePlaces:
+  - taiyuan
+  - datong
 title: 北宋「杨无敌」，雁门大捷与陈家谷殉国
 tags:
   - 宋

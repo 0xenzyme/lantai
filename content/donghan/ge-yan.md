@@ -14,6 +14,11 @@ birthAccuracy: unknown
 death: 39
 deathAccuracy: exact
 deathNote: 本传书建武十五年薨于位；《后汉书·光武帝纪》系建武十五年「虎牙大将军盖延薨」。生年两书均不载，留空。
+activePlaces:
+  - beijing
+  - shangqiu
+  - xuzhou
+  - changan
 title: 云台将，虎牙定东方
 tags:
   - 东汉

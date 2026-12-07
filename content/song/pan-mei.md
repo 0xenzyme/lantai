@@ -14,6 +14,12 @@ birth: 925
 birthAccuracy: exact
 death: 991
 deathAccuracy: exact
+activePlaces:
+  - kaifeng
+  - guangzhou
+  - nanjing
+  - taiyuan
+  - datong
 title: 北宋开国元戎，平岭南灭江南宿将
 tags:
   - 宋

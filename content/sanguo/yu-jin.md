@@ -13,6 +13,11 @@ birthAccuracy: unknown
 death: 221
 deathAccuracy: exact
 deathNote: 文帝纪记黄初二年秋八月孙权遣使奉章，并遣于禁等还。本传记谒高陵后惭恚发病薨，未别书年月。资治通鉴文帝二年明记发病死，年题西元二二一年。
+activePlaces:
+  - guandu
+  - xiangyang
+  - jiangling
+  - yecheng
 title: 魏左将军，晚节一跌
 tags:
   - 三国

@@ -15,6 +15,9 @@ birthNote: 皇后纪·何皇后传：光和三年立为皇后，时王美人任�
 death: 234
 deathAccuracy: exact
 deathNote: 孝献帝纪明载「魏青龙二年三月庚寅，山阳公薨……年五十四」，青龙二年即公元 234 年。
+activePlaces:
+  - luoyang
+  - changan
 title: 东汉献帝，禅于曹丕，青龙二年卒
 tags:
   - 东汉

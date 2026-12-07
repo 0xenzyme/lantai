@@ -12,8 +12,13 @@ categories:
 primary: poetry
 birth: 1084
 birthAccuracy: exact
+birthPlaceId: jinan
 death: 1155
 deathAccuracy: exact
+activePlaces:
+  - kaifeng
+  - nanjing
+  - hangzhou
 title: 易安居士，千古第一才女与婉约词宗
 tags:
   - 宋

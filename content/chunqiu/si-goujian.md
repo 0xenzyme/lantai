@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -465
 deathAccuracy: approx
 deathNote: 《史记三家注·越王句践世家》索隐引《纪年》记晋出公十年十一月句践卒；依专题晋君纪年链换算约为前465年，非原典直接记载的绝对年。
+activePlaces:
+  - suzhou
 title: 越王，灭吴
 tags:
   - 越国

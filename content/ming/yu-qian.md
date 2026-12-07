@@ -16,6 +16,8 @@ birthNote: 《明史》本传不载生年与享年，仅记生七岁有僧奇之
 death: 1457
 deathAccuracy: exact
 deathNote: 《明史》本传明书景泰八年正月石亨等迎上皇复位、即执谦与王文下狱，丙戌改元天顺，丁亥弃谦市；卒年纪年直书，故标 exact。
+activePlaces:
+  - beijing
 title: 救时宰相，北京保卫战主帅
 tags:
   - 明

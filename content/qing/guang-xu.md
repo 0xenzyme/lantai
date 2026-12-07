@@ -11,8 +11,14 @@ categories:
 primary: monarch
 birth: 1871
 birthAccuracy: exact
+birthPlaceId: beijing
 death: 1908
 deathAccuracy: exact
+activePlaces:
+  - beijing
+  - datong
+  - taiyuan
+  - changan
 title: 戊戌变法
 tags:
   - 清

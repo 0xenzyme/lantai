@@ -17,6 +17,8 @@ birthAccuracy: approx
 birthNote: 《宋书》载元嘉四年（427）卒、年六十三，按虚岁逆推约生于365年；史书未载具体生年。
 death: 427
 deathAccuracy: exact
+activePlaces:
+  - jiujiang
 title: 彭泽令，不为五斗米折腰
 tags:
   - 东晋

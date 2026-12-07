@@ -14,6 +14,10 @@ birthAccuracy: approx
 birthNote: 永兴二年（305）薨，年七十二，虚岁上推生年。
 death: 305
 deathAccuracy: exact
+activePlaces:
+  - wuchang
+  - yecheng
+  - luoyang
 title: 竹林七贤，西晋司徒
 tags:
   - 晋

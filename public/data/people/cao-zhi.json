@@ -24,6 +24,11 @@
     "wei"
   ],
   "gender": "male",
+  "activePlaces": [
+    "yecheng",
+    "linzi",
+    "luoyang"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -151,6 +156,89 @@
         {
           "work": "隋书",
           "part": "卷33·经籍志",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "cao-zhi-luo-shen-fu",
+      "title": "洛神赋",
+      "kind": "prose",
+      "note": "《南齐书》录陆厥与沈约论文，以此赋与陈思王其他赋作相较；《隋书》著录孙壑注本一卷。",
+      "sources": [
+        {
+          "work": "南齐书",
+          "part": "卷52·陆厥传",
+          "kind": "classic"
+        },
+        {
+          "work": "隋书",
+          "part": "卷35·经籍志四",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "cao-zhi-deng-tai-fu",
+      "title": "登台赋",
+      "kind": "prose",
+      "note": "邺城铜爵台落成，曹植随父登台，应命作赋，写漳水、飞阁和春日园景。",
+      "sources": [
+        {
+          "work": "三国志",
+          "part": "卷19·陈思王植传注引《魏纪》",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "cao-zhi-yu-yang-de-zu-shu",
+      "title": "与杨德祖书",
+      "kind": "prose",
+      "note": "致杨修书，评说同时文士，也谈自己乐于听取文章批评的缘故。",
+      "sources": [
+        {
+          "work": "三国志",
+          "part": "卷19·陈思王植传注引《典略》",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "cao-zhi-qiu-zi-shi-biao",
+      "title": "求自试表",
+      "kind": "prose",
+      "note": "曹植自陈有志而未获任用，请求为国效力。",
+      "sources": [
+        {
+          "work": "三国志",
+          "part": "卷19·陈思王植传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "cao-zhi-qiu-tong-qin-qin-biao",
+      "title": "求通亲亲表",
+      "kind": "prose",
+      "note": "请求放宽对诸王的限制，使兄弟亲族能互通庆吊、四时问候。",
+      "sources": [
+        {
+          "work": "三国志",
+          "part": "卷19·陈思王植传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "cao-zhi-qi-ai-shi",
+      "title": "七哀诗",
+      "kind": "poetry",
+      "note": "《宋书》以《明月》录东阿王词七解，从高楼明月写到思妇久候远人。",
+      "sources": [
+        {
+          "work": "宋书",
+          "part": "卷21·乐志三·楚调怨诗",
           "kind": "classic"
         }
       ]

@@ -4,7 +4,7 @@ import { fileURLToPath } from 'node:url';
 
 import type { Catalog, Topic } from '../src/types';
 import { dynastyHits } from './compile';
-import { biographySourceGaps } from './editorial/biography-source-gaps';
+import { biographyDateGaps, biographySourceGaps } from './editorial/biography-source-gaps';
 import type {
   CandidateEntry,
   DynastyTerm,
@@ -310,8 +310,13 @@ export function lintRegistryPerson(
   if (!person.sources || person.sources.length === 0) {
     messages.push({ level: 'error', path, message: '缺少出处' });
   }
-  // 已登记史料不足且生卒俱不可考者可同时留空；其他人物至少要有一端的时间锚点。
-  if (person.birth === undefined && person.death === undefined && !biographySourceGaps.has(person.id)) {
+  // 已登记史料不足或仅缺生卒日期且生卒俱不可考者可同时留空；其他人物至少要有一端的时间锚点。
+  if (
+    person.birth === undefined &&
+    person.death === undefined &&
+    !biographySourceGaps.has(person.id) &&
+    !biographyDateGaps.has(person.id)
+  ) {
     messages.push({ level: 'error', path, message: '生卒年全为空' });
   }
   if (person.birth === undefined && person.birthAccuracy !== 'unknown') {

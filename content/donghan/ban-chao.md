@@ -15,6 +15,9 @@ birthNote: 本传无生年，只记「其年九月卒，年七十一」；据卒
 death: 102
 deathAccuracy: exact
 deathNote: 本传明载永元十四年八月至洛阳拜射声校尉，「其年九月卒，年七十一」。
+activePlaces:
+  - luoyang
+  - jiuquan
 title: 西域都护，封定远侯
 tags:
   - 东汉

@@ -14,6 +14,9 @@ birthAccuracy: unknown
 death: 246
 deathAccuracy: disputed
 deathNote: 后主传记延熙九年冬十一月卒，延熙元年注为238年，九年当246年，十一月不改入下一年；通鉴卷七十四系于正始六年冬十一月，该年标注公元245年。取后主传纪年，两说并存。
+activePlaces:
+  - chengdu
+  - hanzhong
 title: 大司马，继亮执政，因循不革
 tags:
   - 三国

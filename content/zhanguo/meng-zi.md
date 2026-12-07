@@ -15,6 +15,9 @@ birthNote: 生年不见本传；前372年沿用旧稿推定约数，不能视为
 death: -289
 deathAccuracy: approx
 deathNote: 本传不载卒年；前289年沿用旧稿推定约数，不能视为确年。
+activePlaces:
+  - kaifeng
+  - linzi
 title: 邹人，游说仁政的儒者
 tags:
   - 性善
@@ -56,6 +59,62 @@ works:
     sources:
       - work: 史記
         part: 孟子荀卿列傳
+        kind: classic
+  - id: mengzi-liang-hui-wang-shang
+    title: 梁惠王上
+    kind: prose
+    note: 《孟子》分篇。梁惠王问何以利国，孟子答以仁义，并指出君臣上下争利的后果。
+    sources:
+      - work: 孟子
+        part: 梁惠王上
+        kind: classic
+  - id: mengzi-gongsun-chou-shang
+    title: 公孙丑上
+    kind: prose
+    note: 《孟子》分篇。公孙丑问孟子所长，孟子答以知言、善养浩然之气。
+    sources:
+      - work: 孟子
+        part: 公孫丑上
+        kind: classic
+  - id: mengzi-teng-wen-gong-shang
+    title: 滕文公上
+    kind: prose
+    note: 《孟子》分篇。滕文公问为国，孟子从农时民事谈到经界、井田和庠序之教。
+    sources:
+      - work: 孟子
+        part: 滕文公上
+        kind: classic
+  - id: mengzi-li-lou-shang
+    title: 离娄上
+    kind: prose
+    note: 《孟子》分篇。篇首以离娄之目仍须规矩为喻，说明有仁心而不行仁政，百姓不能得其利。
+    sources:
+      - work: 孟子
+        part: 離婁上
+        kind: classic
+  - id: mengzi-wan-zhang-shang
+    title: 万章上
+    kind: prose
+    note: 《孟子》分篇。篇首万章问舜为何在田间号泣，孟子借舜与父母的关系论孝。
+    sources:
+      - work: 孟子
+        part: 萬章上
+        kind: classic
+  - id: mengzi-gao-zi-shang
+    title: 告子上
+    kind: prose
+    note: 《孟子》分篇。告子以水流可东可西比人性，孟子以水趋下回应，申说性善。
+    sources:
+      - work: 孟子
+        part: 告子上
+        kind: classic
+  - id: mengzi-jin-xin-xia
+    title: 尽心下
+    kind: prose
+    note: 《孟子》分篇。篇中论民、社稷与君的轻重，以得民心为得天下之本。
+    sources:
+      - work: 孟子
+        part: 盡心下
         kind: classic
 experiences:
   - id: mengzi-teng

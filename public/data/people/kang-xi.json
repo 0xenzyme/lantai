@@ -19,6 +19,17 @@
     "qing"
   ],
   "gender": "male",
+  "birthPlaceId": "beijing",
+  "activePlaces": [
+    "beijing",
+    "mobei",
+    "qufu",
+    "yangzhou",
+    "zhenjiang",
+    "suzhou",
+    "hangzhou",
+    "nanjing"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -219,11 +230,41 @@
       ]
     }
   ],
-  "collections": [],
+  "collections": [
+    "kangyongqian-sanchao"
+  ],
   "aliases": [
     "玄烨",
     "清圣祖",
     "康熙"
+  ],
+  "works": [
+    {
+      "id": "kang-xi-wanshi-shibiao",
+      "title": "万世师表",
+      "kind": "calligraphy",
+      "note": "圣祖为孔庙书额，悬于大成殿，并颁各省学宫。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷84·礼志·先师孔子",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "kang-xi-yiluntang",
+      "title": "彝伦堂",
+      "kind": "calligraphy",
+      "note": "国子监落成时，圣祖为彝伦堂书额。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷8·圣祖本纪",
+          "kind": "classic"
+        }
+      ]
+    }
   ],
   "sources": [
     {

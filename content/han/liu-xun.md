@@ -13,6 +13,9 @@ birth: -91
 birthAccuracy: exact
 death: -48
 deathAccuracy: exact
+activePlaces:
+  - changan
+  - fengxiang
 title: 汉宣帝，昭宣中兴，匈奴称臣
 tags:
   - 西汉

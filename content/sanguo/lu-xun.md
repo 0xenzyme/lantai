@@ -14,9 +14,13 @@ primary: general
 birth: 183
 birthAccuracy: approx
 birthNote: 本传只记愤恚致卒、时年六十三，不书生年。吴主传赤乌八年春二月卒。通鉴卷七十四正始六年注公元二四五年，事在夏六月前。按虚岁上推为183。
+birthPlaceId: suzhou
 death: 245
 deathAccuracy: exact
 deathNote: 吴主传赤乌八年春二月卒。通鉴卷七十四系愤恚而卒于正始六年，年下注公元二四五年，事在夏六月前。本传不书月。
+activePlaces:
+  - wuchang
+  - xiangyang
 title: 丞相，夷陵烧营，石亭破魏
 tags:
   - 三国

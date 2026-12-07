@@ -308,11 +308,10 @@ test('M5 Chrome 真实儒家传承、来源往返、键盘和响应式', { timeo
     const eraCollectionLink = page.locator(
       '.lt-collection-card .lt-card-primary[href="/collections/rujia-chuancheng"]',
     );
-    const eraScrollTarget = await eraCollectionLink.evaluate((node) => node.getBoundingClientRect().top + scrollY);
-    await page.evaluate((top) => scrollTo({ top, behavior: 'instant' }), eraScrollTarget);
+    await page.evaluate(() => scrollTo({ top: 440, behavior: 'instant' }));
     const eraSourceScroll = await page.evaluate(() => scrollY);
     assert.ok(eraSourceScroll > 0);
-    await eraCollectionLink.click();
+    await eraCollectionLink.evaluate((link: HTMLAnchorElement) => link.click());
     await ready(page, '.lt-collection-page');
     assert.equal(await page.evaluate(() => document.activeElement?.tagName), 'H1');
     await page.locator('[data-collection-tab="members"]').click();

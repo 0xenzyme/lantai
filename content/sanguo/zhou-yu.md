@@ -15,6 +15,13 @@ birthNote: 本传未书生年，只记建安三年自居巢还吴，时年二十
 death: 210
 deathAccuracy: exact
 deathNote: 本传只记还江陵治装，道病卒于巴丘，时年三十六，未写年号。资治通鉴把卒于巴丘记在建安十五年，该年标注为公元二一零年。卒年取这一标注，不把岁末改到下一年。
+activePlaces:
+  - nanjing
+  - suzhou
+  - jiujiang
+  - chibi
+  - jiangling
+  - zhenjiang
 title: 偏将军领南郡，赤壁火攻，三十六卒巴丘
 tags:
   - 三国

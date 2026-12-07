@@ -203,3 +203,8 @@
 | [gao-kang-han](han/gao-kang-han.md) | 高康 | 高康 | full |
 | [wang-huang](han/wang-huang.md) | 王璜 | 王璜 | full |
 | [zhao-bin](han/zhao-bin.md) | 赵宾 | 赵宾 | full |
+| [xiahou-ying](han/xiahou-ying.md) | 夏侯婴 | 夏侯婴 | full |
+| [lu-wan](han/lu-wan.md) | 卢绾 | 卢绾 | full |
+| [han-zeng](han/han-zeng.md) | 韩增 | 韩增 | full |
+| [du-yannian](han/du-yannian.md) | 杜延年 | 杜延年 | full |
+| [liu-de-lushu](han/liu-de-lushu.md) | 刘德 | 阳城侯刘德 | full |

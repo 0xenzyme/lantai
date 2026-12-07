@@ -15,6 +15,11 @@ birthAccuracy: approx
 birthNote: 《明史》卷226记万历十三年正月“瑞年已七十二”，按虚岁逆推（1585−72+1=1514），原典未直接记载生年。
 death: 1587
 deathAccuracy: exact
+activePlaces:
+  - beijing
+  - suzhou
+  - shanghai
+  - nanjing
 title: 海青天
 tags:
   - 明

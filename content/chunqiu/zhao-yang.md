@@ -10,6 +10,9 @@ birthAccuracy: unknown
 death: -458
 deathAccuracy: exact
 deathNote: 《史记·赵世家》记晋出公十七年赵简子卒、子毋恤继立；《六国年表》前474列出公元年，十七年为前458，前457列赵襄子元年，故定前458年。
+activePlaces:
+  - taiyuan
+  - handan
 title: 晋卿赵简子
 sources:
   - work: 春秋左傳正義

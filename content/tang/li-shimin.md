@@ -14,6 +14,11 @@ birthAccuracy: disputed
 birthNote: 生年诸说相差一至二年：旧唐书本纪作隋开皇十八年十二月戊午生于武功之别馆，以通行干支纪日推算在公元599年1月下旬；同纪载崩年五十二，逆推为598年；新唐书本纪载崩年五十三，逆推为597年。今取598年（旧唐书纪年与崩年五十二）。
 death: 649
 deathAccuracy: exact
+activePlaces:
+  - taiyuan
+  - changan
+  - luoyang
+  - xingyang
 title: 唐太宗，天可汗，贞观之治
 tags:
   - 唐

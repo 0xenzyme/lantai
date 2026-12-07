@@ -11,8 +11,13 @@ categories:
 primary: monarch
 birth: 742
 birthAccuracy: exact
+birthPlaceId: changan
 death: 805
 deathAccuracy: exact
+activePlaces:
+  - changan
+  - luoyang
+  - hanzhong
 title: 唐德宗，两税法，奉天之难
 tags:
   - 唐

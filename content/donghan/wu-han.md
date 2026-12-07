@@ -14,6 +14,12 @@ birthAccuracy: unknown
 death: 44
 deathAccuracy: exact
 deathNote: 建武二十年病笃，车驾亲临问所欲言；五月辛亥薨，赐谥忠侯，送葬如大将军霍光故事（《后汉书》本传、《资治通鉴》卷43）。生年两书均不载，留空。
+activePlaces:
+  - beijing
+  - handan
+  - yecheng
+  - shangqiu
+  - chengdu
 title: 云台将，广阿突骑，平蜀而还
 tags:
   - 东汉

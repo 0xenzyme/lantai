@@ -13,6 +13,9 @@ birth: 1017
 birthAccuracy: exact
 death: 1073
 deathAccuracy: exact
+activePlaces:
+  - nanchang
+  - jiujiang
 title: 理学开山宗师创太极图说通书作爱莲说濂溪先生
 tags:
   - 宋

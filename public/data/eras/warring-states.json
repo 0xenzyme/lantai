@@ -9,7 +9,7 @@
   ],
   "summary": "从三家分晋到秦并六国，战国约当公元前 475—前 221 年；变法、兼并战争与诸子争鸣重塑天下，最终走向秦的统一。",
   "group": "pre-qin",
-  "personCount": 160,
+  "personCount": 161,
   "eventCount": 64,
   "body": "本页按现有收录组织战国阅读。人物来自战国专题，变法君臣、名将纵横家与诸子并见；事件按朝代区间与显式推荐确定，秦统一以后归入秦朝。",
   "founderRecords": [],
@@ -39,6 +39,9 @@
         "qin"
       ],
       "gender": "male",
+      "activePlaces": [
+        "xianyang"
+      ],
       "lane": ""
     },
     {
@@ -62,6 +65,9 @@
         "qin"
       ],
       "gender": "male",
+      "activePlaces": [
+        "xianyang"
+      ],
       "lane": ""
     },
     {
@@ -106,6 +112,9 @@
         "qin"
       ],
       "gender": "male",
+      "activePlaces": [
+        "jiangling"
+      ],
       "lane": ""
     },
     {
@@ -440,7 +449,10 @@
   ],
   "collections": [
     "rujia-chuancheng",
-    "zhanguo-sida-mingjiang"
+    "zhanguo-bianfajia",
+    "zhanguo-sida-mingjiang",
+    "zhanguo-sigongzi",
+    "zhuzi-baijia"
   ],
   "collectionRecords": [
     {
@@ -538,6 +550,10 @@
             "zhu-guo"
           ],
           "gender": "male",
+          "activePlaces": [
+            "kaifeng",
+            "linzi"
+          ],
           "lane": ""
         },
         {
@@ -568,9 +584,49 @@
             "song"
           ],
           "gender": "male",
+          "activePlaces": [
+            "jiujiang",
+            "changsha",
+            "hangzhou"
+          ],
           "lane": ""
         }
       ]
+    },
+    {
+      "contractVersion": 1,
+      "id": "zhanguo-bianfajia",
+      "name": "战国变法家",
+      "category": "thought",
+      "summary": "丰年谷贱，魏国怎样让农人不至于白忙？楚国想养兵，可以从哪里省下用度？到了秦国，宗室子弟还能不能单凭出身享有特权？",
+      "tags": [
+        "战国",
+        "变法",
+        "农政",
+        "军功"
+      ],
+      "featuredOrder": 40,
+      "listType": "curated",
+      "dynasties": [
+        "warring-states"
+      ],
+      "memberSearchTerms": [
+        "李悝",
+        "李克",
+        "吴起",
+        "公孙鞅",
+        "商鞅",
+        "卫鞅",
+        "商君",
+        "魏文侯",
+        "文侯（魏）",
+        "楚悼王",
+        "悼王（楚）",
+        "嬴渠梁",
+        "秦孝公"
+      ],
+      "memberCount": 3,
+      "featuredMembers": []
     },
     {
       "contractVersion": 1,
@@ -596,6 +652,71 @@
         "李牧"
       ],
       "memberCount": 4,
+      "featuredMembers": []
+    },
+    {
+      "contractVersion": 1,
+      "id": "zhanguo-sigongzi",
+      "name": "战国四公子",
+      "category": "politics",
+      "summary": "邯郸被围，平原君向魏国求兵，又亲赴楚国求援。门客毛遂随他入楚，姻亲信陵君在魏设法出兵，一场围城牵动了两家门庭。",
+      "tags": [
+        "战国",
+        "门客",
+        "合纵"
+      ],
+      "featuredOrder": 39,
+      "listType": "traditional",
+      "dynasties": [
+        "warring-states"
+      ],
+      "memberSearchTerms": [
+        "田文",
+        "孟尝君",
+        "薛公",
+        "赵胜",
+        "平原君",
+        "魏无忌",
+        "信陵君",
+        "黄歇",
+        "春申君"
+      ],
+      "memberCount": 4,
+      "featuredMembers": []
+    },
+    {
+      "contractVersion": 1,
+      "id": "zhuzi-baijia",
+      "name": "诸子百家",
+      "category": "thought",
+      "summary": "看见孩子快掉进井里，人为什么会心惊？孟子从这一念追问仁的起点。荀子却从另一件小事问起：人饿了想吃饭，见到长辈却知道先让，这份礼让是从哪里学来的？",
+      "tags": [
+        "先秦思想",
+        "性善与性恶",
+        "儒墨之辩"
+      ],
+      "featuredOrder": 27,
+      "listType": "curated",
+      "dynasties": [
+        "spring-autumn",
+        "warring-states"
+      ],
+      "memberSearchTerms": [
+        "孔丘",
+        "孔子",
+        "墨翟",
+        "墨子",
+        "子墨子",
+        "孟轲",
+        "孟子",
+        "庄子",
+        "庄周",
+        "荀况",
+        "荀子",
+        "韩非",
+        "韩非子"
+      ],
+      "memberCount": 6,
       "featuredMembers": []
     }
   ],

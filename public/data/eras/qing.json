@@ -98,6 +98,17 @@
         "qing"
       ],
       "gender": "male",
+      "birthPlaceId": "beijing",
+      "activePlaces": [
+        "beijing",
+        "mobei",
+        "qufu",
+        "yangzhou",
+        "zhenjiang",
+        "suzhou",
+        "hangzhou",
+        "nanjing"
+      ],
       "lane": ""
     },
     {
@@ -121,6 +132,9 @@
         "qing"
       ],
       "gender": "male",
+      "activePlaces": [
+        "beijing"
+      ],
       "lane": ""
     },
     {
@@ -144,6 +158,16 @@
         "qing"
       ],
       "gender": "male",
+      "birthPlaceId": "beijing",
+      "activePlaces": [
+        "beijing",
+        "jinan",
+        "qufu",
+        "suzhou",
+        "hangzhou",
+        "nanjing",
+        "zhenjiang"
+      ],
       "lane": ""
     },
     {
@@ -168,6 +192,12 @@
         "qing"
       ],
       "gender": "female",
+      "activePlaces": [
+        "beijing",
+        "datong",
+        "taiyuan",
+        "changan"
+      ],
       "lane": ""
     }
   ],
@@ -464,7 +494,12 @@
     }
   ],
   "collections": [
-    "kai-guo-huang-di"
+    "kai-guo-huang-di",
+    "kangyongqian-sanchao",
+    "linchao-taihou",
+    "modai-huangdi",
+    "taishanghuang",
+    "wuxu-bianfa"
   ],
   "collectionRecords": [
     {
@@ -544,6 +579,11 @@
             "qin"
           ],
           "gender": "male",
+          "birthPlaceId": "handan",
+          "activePlaces": [
+            "xianyang",
+            "fengxiang"
+          ],
           "lane": ""
         },
         {
@@ -573,6 +613,13 @@
             "han"
           ],
           "gender": "male",
+          "activePlaces": [
+            "xianyang",
+            "hanzhong",
+            "xingyang",
+            "gaixia",
+            "changan"
+          ],
           "lane": ""
         },
         {
@@ -599,6 +646,9 @@
             "sui"
           ],
           "gender": "male",
+          "activePlaces": [
+            "changan"
+          ],
           "lane": ""
         },
         {
@@ -627,6 +677,12 @@
             "song"
           ],
           "gender": "male",
+          "birthPlaceId": "luoyang",
+          "activePlaces": [
+            "kaifeng",
+            "taiyuan",
+            "luoyang"
+          ],
           "lane": ""
         },
         {
@@ -658,9 +714,185 @@
             "ming"
           ],
           "gender": "male",
+          "activePlaces": [
+            "nanjing",
+            "nanchang",
+            "poyanghu"
+          ],
           "lane": ""
         }
       ]
+    },
+    {
+      "contractVersion": 1,
+      "id": "kangyongqian-sanchao",
+      "name": "康雍乾三朝",
+      "category": "politics",
+      "summary": "康熙撤藩后，云南传来吴三桂起兵的消息；雍正面对西北军务，在宫中设了军机房；到乾隆朝，两路进军伊犁的命令又从京师发出。",
+      "featuredOrder": 46,
+      "listType": "curated",
+      "dynasties": [
+        "qing"
+      ],
+      "memberSearchTerms": [
+        "玄烨",
+        "康熙",
+        "清圣祖",
+        "胤禛",
+        "雍正",
+        "清世宗",
+        "弘历",
+        "乾隆",
+        "清高宗"
+      ],
+      "memberCount": 3,
+      "featuredMembers": []
+    },
+    {
+      "contractVersion": 1,
+      "id": "linchao-taihou",
+      "name": "临朝太后",
+      "category": "politics",
+      "summary": "少帝在位时，吕雉能决定谁可封王；光绪已经亲政，慈禧仍能重新垂帘。两汉称制、北宋垂帘、清代训政，各要看皇帝是谁、号令由谁发出。",
+      "featuredOrder": 50,
+      "listType": "curated",
+      "dynasties": [
+        "western-han",
+        "eastern-han",
+        "song",
+        "qing"
+      ],
+      "memberSearchTerms": [
+        "吕雉",
+        "吕后",
+        "高后",
+        "吕太后",
+        "邓绥",
+        "和熹皇后邓绥",
+        "和熹皇后",
+        "邓太后",
+        "高滔滔",
+        "宣仁圣烈皇后",
+        "高太后",
+        "慈禧",
+        "慈禧太后",
+        "武曌",
+        "武则天",
+        "武媚娘",
+        "则天皇后",
+        "圣神皇帝",
+        "司马光",
+        "司马君实",
+        "司马温公",
+        "司马文正"
+      ],
+      "memberCount": 4,
+      "featuredMembers": []
+    },
+    {
+      "contractVersion": 1,
+      "id": "modai-huangdi",
+      "name": "末代皇帝",
+      "category": "politics",
+      "summary": "汉献帝交出玺绶后还能用天子车服祭祀，唐哀帝受封为王却很快被杀。北京城破时没有禅位诏书，清帝退位时有诏书，却没有下一位皇帝接位。",
+      "featuredOrder": 48,
+      "listType": "curated",
+      "dynasties": [
+        "eastern-han",
+        "tang",
+        "ming",
+        "qing"
+      ],
+      "memberSearchTerms": [
+        "刘协",
+        "汉献帝",
+        "李柷",
+        "唐哀帝李柷",
+        "李祚",
+        "唐哀帝",
+        "济阴王",
+        "朱由检",
+        "明思宗朱由检",
+        "溥仪",
+        "宣统",
+        "清逊帝"
+      ],
+      "memberCount": 4,
+      "featuredMembers": []
+    },
+    {
+      "contractVersion": 1,
+      "id": "taishanghuang",
+      "name": "太上皇",
+      "category": "politics",
+      "summary": "唐玄宗在蜀中得知太子已即位，定下军国大事由新帝先处置、再报自己知晓的次序。乾隆亲自择日传位，却要新帝遇到军国重务仍奏请他裁决。",
+      "featuredOrder": 49,
+      "listType": "curated",
+      "dynasties": [
+        "tang",
+        "song",
+        "qing"
+      ],
+      "memberSearchTerms": [
+        "李渊",
+        "唐高祖李渊",
+        "李叔德",
+        "唐高祖",
+        "李隆基",
+        "唐玄宗李隆基",
+        "唐玄宗",
+        "唐明皇",
+        "赵构",
+        "宋高宗",
+        "康王赵构",
+        "德寿太上皇",
+        "弘历",
+        "乾隆",
+        "清高宗",
+        "李世民",
+        "唐太宗李世民",
+        "唐太宗",
+        "秦王",
+        "天可汗",
+        "李亨",
+        "唐肃宗李亨",
+        "李嗣升",
+        "唐肃宗",
+        "赵昚",
+        "赵伯琮",
+        "赵玮",
+        "宋孝宗",
+        "秀王之子",
+        "颙琰",
+        "嘉庆",
+        "清仁宗"
+      ],
+      "memberCount": 4,
+      "featuredMembers": []
+    },
+    {
+      "contractVersion": 1,
+      "id": "wuxu-bianfa",
+      "name": "戊戌变法",
+      "category": "politics",
+      "summary": "康有为请设制度局，光绪下诏先办京师大学堂。梁启超领的是译书局的差事，谭嗣同接过的是拟旨的任务。等到慈禧回宫，发号施令的人又换了。",
+      "featuredOrder": 51,
+      "listType": "curated",
+      "dynasties": [
+        "qing"
+      ],
+      "memberSearchTerms": [
+        "载湉",
+        "光绪",
+        "清德宗",
+        "康有为",
+        "梁启超",
+        "谭嗣同",
+        "慈禧",
+        "慈禧太后"
+      ],
+      "memberCount": 5,
+      "featuredMembers": []
     }
   ],
   "sources": [

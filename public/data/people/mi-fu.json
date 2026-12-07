@@ -21,6 +21,9 @@
     "song"
   ],
   "gender": "male",
+  "activePlaces": [
+    "kaifeng"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -38,10 +41,79 @@
   "aliases": [
     "米南宫"
   ],
+  "works": [
+    {
+      "id": "mi-fu-qianzi-yunyu",
+      "title": "仿黄庭小楷千字韵语",
+      "kind": "calligraphy",
+      "note": "《宋史·文苑六·米芾传》记其「尝奉诏仿《黄庭》小楷作周兴嗣《千字韵语》」。",
+      "sources": [
+        {
+          "work": "宋史",
+          "part": "卷四百四十四·米芾传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "mi-fu-shuping",
+      "title": "书评",
+      "kind": "book",
+      "note": "《宋史·艺文志一》小学类著录米芾《书评》一卷，又《宝章待访集》一卷。",
+      "sources": [
+        {
+          "work": "宋史",
+          "part": "卷二百〇二·艺文志一",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "mi-fu-huashi",
+      "title": "画史",
+      "kind": "book",
+      "note": "《宋史·艺文志六》著录米芾《画史》一卷。",
+      "sources": [
+        {
+          "work": "宋史",
+          "part": "卷二百〇七·艺文志六",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "mi-fu-shanlin-ji",
+      "title": "山林集拾遗",
+      "kind": "book",
+      "note": "《宋史·艺文志七》著录米芾《山林集拾遗》八卷。",
+      "sources": [
+        {
+          "work": "宋史",
+          "part": "卷二百〇八·艺文志七",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
       "work": "宋史",
       "part": "米芾传",
+      "kind": "classic"
+    },
+    {
+      "work": "宋史",
+      "part": "卷二百〇二·艺文志一",
+      "kind": "classic"
+    },
+    {
+      "work": "宋史",
+      "part": "卷二百〇七·艺文志六",
+      "kind": "classic"
+    },
+    {
+      "work": "宋史",
+      "part": "卷二百〇八·艺文志七",
       "kind": "classic"
     }
   ]

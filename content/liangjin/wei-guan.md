@@ -15,6 +15,10 @@ birthAccuracy: approx
 birthNote: 元康元年（291）被害，年七十二，虚岁上推生年。
 death: 291
 deathAccuracy: exact
+activePlaces:
+  - chengdu
+  - xuzhou
+  - luoyang
 title: 西晋太保，灭蜀监军
 tags:
   - 晋

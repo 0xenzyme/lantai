@@ -15,6 +15,10 @@ birthNote: 生年不详
 death: -143
 deathAccuracy: exact
 deathNote: 本传称其下廷尉，「不食五日，呕血而死」，事在景帝后元年（前143）。
+activePlaces:
+  - changan
+  - luoyang
+  - xingyang
 title: 西汉太尉、丞相，细柳屯军，三月平吴楚
 tags:
   - 西汉

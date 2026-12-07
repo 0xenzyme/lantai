@@ -14,6 +14,8 @@ birthAccuracy: unknown
 death: 217
 deathAccuracy: exact
 deathNote: 本传「幹、琳、瑒、楨二十二年卒」，death 系建安二十二年（217）。
+activePlaces:
+  - luoyang
 title: 建安七子之一，章表书记为当世俊才
 tags:
   - 三国
@@ -36,6 +38,14 @@ works:
         kind: classic
       - work: 三国志
         part: 卷二十一·魏书·王粲传附陈琳
+        kind: classic
+  - id: chen-lin-ji
+    title: 陈琳集
+    kind: book
+    note: 《隋书》录三卷，并记梁本十卷，另有目录一卷。
+    sources:
+      - work: 隋书
+        part: 卷35·经籍志四
         kind: classic
 experiences:
   - id: hejin-zhubu-jian

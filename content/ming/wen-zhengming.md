@@ -13,9 +13,13 @@ primary: painting
 birth: 1470
 birthAccuracy: approx
 birthNote: 《明史》卷287本传只记嘉靖三十八年卒、年九十；按虚岁逆推生年约1470，原典未载，故标approx。
+birthPlaceId: suzhou
 death: 1559
 deathAccuracy: exact
 deathNote: 《明史》卷287本传载嘉靖三十八年卒，换算为1559年。
+activePlaces:
+  - suzhou
+  - beijing
 title: 吴门书画之宗
 tags:
   - 明
@@ -23,6 +27,23 @@ sources:
   - work: 明史
     part: 卷287·列传第一百七十五·文苑三·文徵明附
     kind: classic
+works:
+  - id: wen-zhengming-futianji
+    title: 甫田集
+    kind: book
+    note: 别集三十五卷。
+    sources:
+      - work: 明史
+        part: 卷99·艺文四
+        kind: classic
+  - id: wen-zhengming-wuzong-shilu
+    title: 武宗实录
+    kind: book
+    note: 文徵明任翰林院待诏时参与纂修。
+    sources:
+      - work: 明史
+        part: 卷287·文苑三·文徵明
+        kind: classic
 ---
 
 文徵明，长洲人，初名璧，以字行，后更字徵仲，别号衡山。少年时并不聪慧，稍长才渐显，学文于吴宽、学书于李应祯、学画于沈周；又与祝允明、唐寅、徐祯卿相切磋，声名日著。父文林任温州知府去世后，吏民凑千金为赙，徵明年十六时全部退还；乡民后来修“却金亭”并记录此事。

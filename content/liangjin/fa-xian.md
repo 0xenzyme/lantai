@@ -16,6 +16,10 @@ birthNote: 《高僧传》《佛国记》均不载生年。337 年为通行推�
 death: 418
 deathAccuracy: disputed
 deathNote: 《高僧传·法显传》只记「后至荆州卒于辛寺。春秋八十有六」，未系具体年份。通行卒年有义熙十四年（418）、永初元年（420）、景平元年（423）诸说；今从义熙十四年，异说并存。传记春秋八十有六，若与生年 337 年相合则在 422 年前后，与 418 年说不合。
+activePlaces:
+  - changan
+  - nanjing
+  - jiangling
 title: 西行求法僧，《佛国记》的作者
 tags:
   - 晋
@@ -34,6 +38,29 @@ sources:
     part: 法显自撰求法行记
     note: 发长安、天竺求律及义熙八年浮海归国始末据此
     kind: classic
+works:
+  - id: fa-xian-fo-guo-ji
+    title: 佛国记
+    kind: book
+    note: 法显记西行沿途诸国的见闻。《隋书》著录一卷，明题法显撰。
+    sources:
+      - work: 隋书
+        part: 卷33·经籍志二
+        kind: classic
+      - work: 魏书
+        part: 卷114·释老志
+        kind: classic
+  - id: fa-xian-seng-qi-lv
+    title: 僧祇律
+    kind: book
+    note: 法显携律本归国，在江南与天竺禅师共同辨定译文。
+    sources:
+      - work: 魏书
+        part: 卷114·释老志
+        kind: classic
+      - work: 隋书
+        part: 卷35·经籍志四
+        kind: classic
 ---
 
 平阳武阳人，俗姓龚。晋末与慧景、道整、慧应、慧嵬等结伴西行，隆安三年（399，弘始元年岁在己亥）发长安，历西域、葱岭、北天竺、中天竺，深入师子国求取律藏，前后十余年。义熙八年（412）浮海归国，登陆青州长广郡牢山（今山东青岛崂山），留青州一冬一夏；次年（413）南造京师，于道场寺从外国禅师佛驮跋陀罗译出《摩诃僧祇律》《方等泥洹经》《杂阿毗昙心》，垂一百余万言。其所记游历见《佛国记》，是中土第一部亲身行程记。传末仅记其卒于荆州辛寺，春秋八十有六。

@@ -14,6 +14,8 @@ birthNote: 《史記三家註·秦本紀》索隱稱子楚三十二而立；《�
 death: -247
 deathAccuracy: exact
 deathNote: 《資治通鑑》卷006莊襄王三年前247年五月丙午直記王薨、太子政立；《秦本紀》同記五月丙午卒。
+activePlaces:
+  - handan
 title: 秦王，灭东周，初置三川郡
 tags:
   - 秦国

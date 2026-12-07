@@ -12,9 +12,14 @@ categories:
 primary: monarch
 birth: 566
 birthAccuracy: exact
+birthPlaceId: changan
 death: 635
 deathAccuracy: exact
 deathNote: 新唐书作崩于垂拱前殿、年七十一、谥曰太武；从旧唐书作年七十、谥曰大武皇帝。
+activePlaces:
+  - xingyang
+  - taiyuan
+  - changan
 title: 唐高祖，太原起兵，五年定天下
 tags:
   - 唐

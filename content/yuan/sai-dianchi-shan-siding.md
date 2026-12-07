@@ -9,6 +9,9 @@ polity:
 birthAccuracy: unknown
 death: 1279
 deathAccuracy: exact
+activePlaces:
+  - taiyuan
+  - beijing
 title: 回回重臣，抚治云南
 sources:
   - work: 元史

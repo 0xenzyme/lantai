@@ -13,6 +13,9 @@ birth: -188
 birthAccuracy: exact
 death: -141
 deathAccuracy: exact
+activePlaces:
+  - changan
+  - fengxiang
 title: 汉景帝，削藩平七国，承文景之治
 tags:
   - 西汉

@@ -13,8 +13,11 @@ primary: chancellor
 birth: 594
 birthAccuracy: approx
 birthNote: 两唐书本传不载生年，卒时享年亦无明文；594 是现代通行的推算值，未见于本地原典，存为约略。
+birthPlaceId: luoyang
 death: 659
 deathAccuracy: exact
+activePlaces:
+  - changan
 title: 太尉、赵国公，凌烟功臣第一，主持修定《唐律疏议》，死于废立
 tags:
   - 唐

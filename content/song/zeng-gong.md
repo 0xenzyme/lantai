@@ -16,6 +16,13 @@ birthNote: 据《宋史·曾巩传》元丰六年卒「年六十五」逆推，�
 death: 1083
 deathAccuracy: exact
 deathNote: 《宋史·神宗本纪四》元丰六年（1083）四月丁巳：「中书舍人曾巩卒。」
+activePlaces:
+  - kaifeng
+  - jinan
+  - xiangyang
+  - nanchang
+  - fuzhou
+  - nanjing
 title: 唐宋八大家，醇深雅正，校理馆阁，谥曰文定
 tags:
   - 北宋

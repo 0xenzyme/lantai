@@ -14,6 +14,10 @@ birthAccuracy: approx
 birthNote: 原典未明载生年，据乾封二年（667）卒、享年七十六推算。
 death: 667
 deathAccuracy: exact
+activePlaces:
+  - dingxiang
+  - luoyang
+  - wuwei
 title: 邢国公，灭三国皆擒其主，前后开疆万里
 tags:
   - 唐

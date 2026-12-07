@@ -15,6 +15,8 @@ birthAccuracy: approx
 birthNote: 本传未载生年；缢杀时年七十七，按享年逆推约709年。 — raw/唐/舊唐書/卷128.md
 death: 784
 deathAccuracy: exact
+activePlaces:
+  - fengxiang
 title: 太子太师，颜体书法，使李希烈而死
 tags:
   - 唐

@@ -14,6 +14,8 @@ birthAccuracy: unknown
 death: 33
 deathAccuracy: exact
 deathNote: 本传「九年春，卒於軍」，资治通鉴卷42系于建武九年（33）春正月「穎陽成侯祭遵薨於軍」；生年原典不载，birth 留空。
+activePlaces:
+  - changan
 title: 云台将，征虏守死善道
 tags:
   - 东汉

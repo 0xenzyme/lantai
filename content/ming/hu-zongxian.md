@@ -16,6 +16,9 @@ birthNote: 《明史·胡宗宪传》（卷205）不载生年与享年，仅记"
 death: 1565
 deathAccuracy: approx
 deathNote: 本传仅记"宗宪竟瘐死，汝正得释"，不载卒年纪年；《明史·世宗本纪》（卷18）亦无系年。1565（嘉靖四十四年）为后世考订之卒年，故 deathAccuracy 由 exact 降为 approx，年份沿用原稿。
+activePlaces:
+  - datong
+  - hangzhou
 title: 总督东南倭事
 tags:
   - 明

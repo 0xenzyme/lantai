@@ -13,8 +13,16 @@ categories:
 primary: chancellor
 birth: 989
 birthAccuracy: exact
+birthPlaceId: suzhou
 death: 1052
 deathAccuracy: exact
+activePlaces:
+  - shangqiu
+  - suzhou
+  - kaifeng
+  - zhenjiang
+  - hangzhou
+  - xuzhou
 title: 先忧后乐，庆历新政主将
 tags:
   - 宋

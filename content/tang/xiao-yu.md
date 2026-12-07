@@ -15,6 +15,9 @@ birthNote: 本传「遘疾薨于宫所，年七十四」；卒年有贞观二十
 death: 648
 deathAccuracy: disputed
 deathNote: 本纪系贞观二十二年（648）六月癸酉薨；本传作贞观二十一年（647），两说并存，今从本纪。 — raw/唐/舊唐書/卷3.md:343
+activePlaces:
+  - changan
+  - luoyang
 title: 凌烟功臣，疾风知劲草
 sources:
   - work: 旧唐书

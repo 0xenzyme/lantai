@@ -17,6 +17,9 @@ birthNote: 《明史·宦官传》本传不载生年，仅言其世称三保太�
 death: 1433
 deathAccuracy: approx
 deathNote: 本传不载卒年，仅言“和亦老且死”，亦无享年可据以逆推。1433（宣德八年）为原稿既有的现代通行卒年推算值，非原典明载，故降为approx，年份本身保留。
+activePlaces:
+  - beijing
+  - nanjing
 title: 三保太监，七下西洋
 tags:
   - 明

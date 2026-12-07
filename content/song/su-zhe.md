@@ -16,6 +16,10 @@ birthNote: 据《宋史·苏辙传》政和二年卒「年七十四」逆推，�
 death: 1112
 deathAccuracy: exact
 deathNote: 《宋史·徽宗本纪》政和二年（1112）十月：「前门下侍郎苏辙卒。」
+activePlaces:
+  - kaifeng
+  - jinan
+  - shangqiu
 title: 唐宋八大家，小苏沉潜，仕至门下侍郎，谥文定
 tags:
   - 北宋

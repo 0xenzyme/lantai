@@ -13,6 +13,11 @@ birthAccuracy: unknown
 death: 229
 deathAccuracy: exact
 deathNote: 本传记建兴七年卒，未书西元。同书李恢传于建兴七年旁注229年。后主传该年春陈式克武都、阴平，资治通鉴系于太和三年，标西元二二九年。
+activePlaces:
+  - yecheng
+  - chengdu
+  - hanzhong
+  - baidicheng
 title: 当阳护后主，汉中号虎威，谥顺平侯
 tags:
   - 三国

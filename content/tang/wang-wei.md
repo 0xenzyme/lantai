@@ -17,6 +17,11 @@ birthNote: 旧新唐书本传不载生年；据新唐书本传卒时年六十一
 death: 760
 deathAccuracy: disputed
 deathNote: 两传异说：旧唐书本传作乾元二年（759）七月卒；新唐书本传作上元初卒、年六十一。从新唐书，上元初系于上元元年（庚子，760，《资治通鉴》卷二百二十一）
+activePlaces:
+  - changan
+  - hexi
+  - wuwei
+  - luoyang
 title: 尚书右丞、诗佛，诗中有画画中有诗，开创水墨山水与辋川别业
 tags:
   - 唐
@@ -72,6 +77,57 @@ works:
     sources:
       - work: 宣和画谱
         part: 卷十
+        kind: classic
+  - id: wang-wei-ning-bi-shi
+    title: 凝碧诗
+    kind: poetry
+    note: 王维被拘洛阳时，闻旧日乐工被迫为安禄山奏乐而作。本传录全诗，称为「凝碧诗」。
+    sources:
+      - work: 旧唐书
+        part: 卷190下·王维传
+        kind: classic
+  - id: wang-wei-meng-hao-ran-xiang
+    title: 孟浩然像
+    kind: painting
+    note: 王维过郢州，在刺史亭画孟浩然像，亭因画像而称浩然亭。
+    sources:
+      - work: 新唐书
+        part: 卷203·孟浩然传
+        kind: classic
+  - id: wang-wei-chi-guo-si-shan-shui
+    title: 持国寺山水壁画
+    kind: painting
+    note: 郑嵎诗注述王维为持国寺所画的两壁山水，记寺毁后画已不存。
+    sources:
+      - work: 唐诗纪事
+        part: 卷62·郑嵎《津阳门诗》注
+        kind: classic
+  - id: wang-wei-bie-jin-shu
+    title: 别缙书
+    kind: prose
+    note: 病危时弟弟王缙远在凤翔，王维索笔写信向他告别。
+    sources:
+      - work: 旧唐书
+        part: 卷190下·王维传
+        kind: classic
+  - id: wang-wei-ji
+    title: 王维集
+    kind: book
+    note: 王缙从亲友处搜集兄长遗作，进呈四百余篇；《新唐书》著录其集十卷。
+    sources:
+      - work: 新唐书
+        part: 卷060·艺文志四
+        kind: classic
+      - work: 旧唐书
+        part: 卷190下·王维传
+        kind: classic
+  - id: wang-wei-cui-yuan-zhai-bi
+    title: 崔圆斋壁画
+    kind: painting
+    note: 郑虔、张通、王维同被拘禁时，崔圆命三人为其斋壁作画。本传未分记各人所画。
+    sources:
+      - work: 新唐书
+        part: 卷202·郑虔传
         kind: classic
 experiences:
   - id: zhuangyuan-ruxuan

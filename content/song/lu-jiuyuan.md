@@ -13,6 +13,8 @@ birth: 1139
 birthAccuracy: exact
 death: 1193
 deathAccuracy: exact
+activePlaces:
+  - hangzhou
 title: 心即理与发明本心之象山先生
 tags:
   - 宋

@@ -14,6 +14,10 @@ birthAccuracy: unknown
 death: 236
 deathAccuracy: exact
 deathNote: 本传只记青龙四年薨，谥曰靖侯，无月日。明帝纪在青龙四年条书十二月癸巳，司空陈群薨，不载谥，次年正月为景初元年。通鉴青龙四年（丙辰，公元二三六年）书十二月癸巳，颍阴靖侯陈群卒。十二月在岁末，仍计为236年。谥号本传称靖侯，通鉴称颍阴靖侯。
+activePlaces:
+  - xuzhou
+  - luoyang
+  - yangzhou
 title: 魏司空，立九品官人之法
 tags:
   - 三国

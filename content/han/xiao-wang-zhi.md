@@ -14,6 +14,8 @@ birthAccuracy: unknown
 birthNote: 生年不详
 death: -47
 deathAccuracy: exact
+activePlaces:
+  - changan
 title: 元帝之师，遭石显谮构，饮鸩自杀
 tags:
   - 西汉

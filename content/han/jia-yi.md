@@ -14,8 +14,13 @@ primary: literature
 birth: -200
 birthAccuracy: approx
 birthNote: 生年无确载，由本传卒时年三十三自前 168 倒推为前 200，为约数。
+birthPlaceId: luoyang
 death: -168
 deathAccuracy: exact
+activePlaces:
+  - changan
+  - luoyang
+  - changsha
 title: 西汉政论家、文学家，过秦论与治安策
 tags:
   - 西汉
@@ -62,6 +67,17 @@ works:
     sources:
       - work: 汉书
         part: 卷048·贾谊传
+        kind: classic
+  - id: jia-yi-fu-niao-fu
+    title: 鵩鸟赋
+    kind: prose
+    note: 贾谊居长沙，因鸟飞入舍中而作赋自宽。《史记》本传载赋辞，《伯夷列传》索隐明确题作《鵩鸟赋》。
+    sources:
+      - work: 史记
+        part: 卷084·屈原贾生列传
+        kind: classic
+      - work: 史記三家註
+        part: 卷061·伯夷列傳索隱
         kind: classic
 experiences:
   - id: boshi-chaoqian

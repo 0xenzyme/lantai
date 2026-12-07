@@ -17,6 +17,9 @@ birthNote: 生卒皆为约数
 death: -104
 deathAccuracy: approx
 deathNote: 卒年无确载，前 104 为通行推定约数，本传止记以寿终。
+activePlaces:
+  - changan
+  - yangzhou
 title: 西汉大儒，天人三策，罢黜百家
 tags:
   - 天人三策
@@ -53,6 +56,33 @@ works:
     sources:
       - work: 汉书
         part: 卷030·艺文志
+        kind: classic
+  - id: dong-chunqiu-fanlu
+    title: 春秋繁露
+    kind: book
+    note: 《隋书·经籍志》著录十七卷，题汉胶西相董仲舒撰。《汉书》本传另列《蕃露》等名目，未将十七卷作为汉时卷数。
+    sources:
+      - work: 隋书
+        part: 卷32·经籍志
+        kind: classic
+      - work: 汉书
+        part: 卷056·董仲舒传
+        kind: classic
+  - id: dong-yu-bei
+    title: 玉杯
+    kind: prose
+    note: 《汉书》列举董仲舒评论《春秋》所记史事得失的著述，具列《玉杯》之名。
+    sources:
+      - work: 汉书
+        part: 卷056·董仲舒传
+        kind: classic
+  - id: dong-zhu-lin
+    title: 竹林
+    kind: prose
+    note: 《汉书》列举董仲舒评论《春秋》所记史事得失的著述，具列《竹林》之名。
+    sources:
+      - work: 汉书
+        part: 卷056·董仲舒传
         kind: classic
 experiences:
   - id: xiawei-jiangxue

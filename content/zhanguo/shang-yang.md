@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -338
 deathAccuracy: exact
 deathNote: 《史記·秦本紀》记秦孝公卒、惠文君立之年诛卫鞅；孝公二十四年按秦国纪年换算为前338年。
+activePlaces:
+  - xianyang
 title: 秦孝公相，推行变法，封商君
 tags:
   - 秦国

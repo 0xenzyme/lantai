@@ -181,3 +181,5 @@
 | [liu-kun-57](donghan/liu-kun-57.md) | 刘昆 | 刘昆 | full |
 | [wa-dan](donghan/wa-dan.md) | 洼丹 | 洼丹 | full |
 | [wei-hong](donghan/wei-hong.md) | 卫宏 | 卫宏 | full |
+| [wan-xiu](donghan/wan-xiu.md) | 万修 | 万修 | full |
+| [pi-tong](donghan/pi-tong.md) | 邳彤 | 邳彤 | full |

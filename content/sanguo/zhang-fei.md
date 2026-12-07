@@ -13,6 +13,9 @@ birthAccuracy: unknown
 death: 221
 deathAccuracy: exact
 deathNote: 资治通鉴将汉中王称帝、改元章武与张飞临发被杀记于文帝二年，并标西元二二一年。先主传记章武元年夏四月改年，六月车骑将军张飞为其左右所害。本传记杀者为帐下将张达、范强。卒年取221年。
+activePlaces:
+  - jiangling
+  - chengdu
 title: 车骑将军，当阳据水断桥
 tags:
   - 三国

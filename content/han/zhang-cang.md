@@ -16,6 +16,9 @@ birthNote: 传称「苍年百有余岁而卒」，卒于景帝前五年（前 15
 death: -152
 deathAccuracy: exact
 deathNote: 《史记·张丞相列传》：「孝景前五年，苍卒，谥为文侯。」一说前 151 年。
+activePlaces:
+  - xianyang
+  - changan
 title: 汉初计相，定汉家律历，文帝朝丞相
 tags:
   - 汉初

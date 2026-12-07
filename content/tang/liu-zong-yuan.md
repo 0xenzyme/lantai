@@ -15,6 +15,8 @@ birth: 773
 birthAccuracy: exact
 death: 819
 deathAccuracy: exact
+activePlaces:
+  - changan
 title: 柳州刺史，永贞革新，永州八记与捕蛇者说，唐宋八大家
 tags:
   - 唐
@@ -68,6 +70,49 @@ works:
     sources:
       - work: 新唐书
         part: 艺文志
+        kind: classic
+  - id: liu-zong-yuan-zhen-fu
+    title: 贞符
+    kind: prose
+    note: 主张受命之本在于得民，以仁政而非祥瑞论唐朝立国。
+    sources:
+      - work: 新唐书
+        part: 卷168·柳宗元传
+        kind: classic
+  - id: liu-zong-yuan-cheng-jiu-fu
+    title: 惩咎赋
+    kind: prose
+    note: 贬居不得召还时作赋自警，本传从「惩咎愆以本始兮」起录其文。
+    sources:
+      - work: 新唐书
+        part: 卷168·柳宗元传
+        kind: classic
+  - id: liu-zong-yuan-ji-xu-jing-zhao-meng-rong-shu
+    title: 寄许京兆孟容书
+    kind: prose
+    note: 写给京兆尹许孟容，述贬居以来不能祭扫先墓、照管故宅的忧虑。
+    sources:
+      - work: 新唐书
+        part: 卷168·柳宗元传
+        kind: classic
+  - id: liu-zong-yuan-fei-guo-yu
+    title: 非国语
+    kind: book
+    note: 柳宗元辨论《国语》之作，《新唐书》著录二卷。
+    sources:
+      - work: 新唐书
+        part: 卷057·艺文志一
+        kind: classic
+  - id: liu-zong-yuan-ji
+    title: 柳宗元集
+    kind: book
+    note: 《新唐书》目录作三十卷，《旧唐书》本传记其文集四十卷。
+    sources:
+      - work: 新唐书
+        part: 卷060·艺文志四
+        kind: classic
+      - work: 旧唐书
+        part: 卷160·柳宗元传
         kind: classic
 experiences:
   - id: yongzhen-gexin

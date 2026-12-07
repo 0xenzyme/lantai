@@ -12,9 +12,13 @@ categories:
 birth: 1056
 birthAccuracy: approx
 birthNote: 《宋史》卷444与《續資治通鑑》卷77未载生年；保留原稿系年1056，因本地原典无精确依据而改为约数。
+birthPlaceId: hangzhou
 death: 1121
 deathAccuracy: approx
 deathNote: 《宋史》卷444仅记卒年六十六，未载绝对卒年；保留原稿系年1121，故将准确度改为约数。
+activePlaces:
+  - kaifeng
+  - nanjing
 title: 「词家之冠」，格律派的集大成
 tags:
   - 宋

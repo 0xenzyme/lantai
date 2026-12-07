@@ -15,6 +15,8 @@ birthNote: 《宋史》卷444仅载米芾卒年四十九，未载生年；旧稿
 death: 1107
 deathAccuracy: approx
 deathNote: 《宋史》卷444仅载米芾出知淮阳军后卒、年四十九，未载公历卒年；旧稿生卒年1051、1107相差约56（周岁）或57（虚岁），与本传年龄不合。本地原典无可核的生、卒年份出典，故保留1107并将卒年精度降为approx。
+activePlaces:
+  - kaifeng
 title: 「米颠」拜石的书画怪杰
 tags:
   - 宋
@@ -24,6 +26,48 @@ sources:
   - work: 宋史
     part: 米芾传
     kind: classic
+  - work: 宋史
+    part: 卷二百〇二·艺文志一
+    kind: classic
+  - work: 宋史
+    part: 卷二百〇七·艺文志六
+    kind: classic
+  - work: 宋史
+    part: 卷二百〇八·艺文志七
+    kind: classic
+works:
+  - id: mi-fu-qianzi-yunyu
+    title: 仿黄庭小楷千字韵语
+    kind: calligraphy
+    note: 《宋史·文苑六·米芾传》记其「尝奉诏仿《黄庭》小楷作周兴嗣《千字韵语》」。
+    sources:
+      - work: 宋史
+        part: 卷四百四十四·米芾传
+        kind: classic
+  - id: mi-fu-shuping
+    title: 书评
+    kind: book
+    note: 《宋史·艺文志一》小学类著录米芾《书评》一卷，又《宝章待访集》一卷。
+    sources:
+      - work: 宋史
+        part: 卷二百〇二·艺文志一
+        kind: classic
+  - id: mi-fu-huashi
+    title: 画史
+    kind: book
+    note: 《宋史·艺文志六》著录米芾《画史》一卷。
+    sources:
+      - work: 宋史
+        part: 卷二百〇七·艺文志六
+        kind: classic
+  - id: mi-fu-shanlin-ji
+    title: 山林集拾遗
+    kind: book
+    note: 《宋史·艺文志七》著录米芾《山林集拾遗》八卷。
+    sources:
+      - work: 宋史
+        part: 卷二百〇八·艺文志七
+        kind: classic
 ---
 
 米芾字元章，吴人。其母曾侍奉宣仁太后于藩邸，因旧恩为他补授浛光尉。此后他历任雍丘县、涟水军地方官，又做太常博士、知无为军；后来被召为书画学博士，获准在便殿奏对，呈上儿子米友仁所作《楚山清晓图》，继而升礼部员外郎，出知淮阳军。

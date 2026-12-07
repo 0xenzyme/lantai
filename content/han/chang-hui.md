@@ -12,9 +12,12 @@ categories:
 primary: diplomat
 birthAccuracy: unknown
 birthNote: 生年不详
+birthPlaceId: taiyuan
 death: -47
 deathAccuracy: approx
 deathNote: 元帝于黄龙元年（前49）十二月即位，本传称常惠事元帝三岁，首尾计年约为前47。《景武昭宣元成功臣表》载本始四年（前70）封、二十四年薨，初元二年（前47）子成嗣，亦与此相合。
+activePlaces:
+  - changan
 title: 随苏武使匈奴，持节护乌孙兵，官至右将军
 tags:
   - 西汉

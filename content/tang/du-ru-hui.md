@@ -11,8 +11,13 @@ categories:
 primary: chancellor
 birth: 585
 birthAccuracy: exact
+birthPlaceId: changan
 death: 630
 deathAccuracy: exact
+activePlaces:
+  - changan
+  - luoyang
+  - xingyang
 title: 尚书右仆射，房谋杜断，开国元勋
 tags:
   - 唐

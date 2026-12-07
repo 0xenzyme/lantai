@@ -11,8 +11,12 @@ categories:
 primary: monarch
 birth: 467
 birthAccuracy: exact
+birthPlaceId: datong
 death: 499
 deathAccuracy: exact
+activePlaces:
+  - datong
+  - luoyang
 title: 北魏孝文帝，改汉姓、迁洛阳
 tags:
   - 北朝

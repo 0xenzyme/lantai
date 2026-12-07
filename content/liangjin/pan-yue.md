@@ -16,6 +16,9 @@ birthNote: 传无岁数，不编生年。
 death: 300
 deathAccuracy: exact
 deathNote: 传卒句无年号，通鉴卷八十三系永康元年（300）淮南王允之变后，孙秀诬岳与石崇等同乱，族诛。
+activePlaces:
+  - luoyang
+  - changan
 title: 潘江陆海，谄事贾谧而族诛
 tags:
   - 晋

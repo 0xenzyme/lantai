@@ -17,6 +17,8 @@ birthNote: 本传不载生年，仅卒时「年六十二」；永和四年当公
 death: 139
 deathAccuracy: exact
 deathNote: 本传明载「年六十二，永和四年卒」，永和四年即公元 139 年。
+activePlaces:
+  - luoyang
 title: 太史令，作浑天仪与候风地动仪，著《二京赋》
 tags:
   - 东汉
@@ -82,6 +84,30 @@ works:
     sources:
       - work: 后汉书
         part: 张衡列传
+        kind: classic
+  - id: zhang-heng-qi-bian
+    title: 七辩
+    kind: prose
+    note: 《后汉书·张衡列传》篇末列所著三十二篇，《七辩》在具名著述之中。
+    sources:
+      - work: 后汉书
+        part: 卷59·张衡列传
+        kind: classic
+  - id: zhang-heng-xun-gao
+    title: 巡诰
+    kind: prose
+    note: 《后汉书·张衡列传》篇末列所著三十二篇，《巡诰》在具名著述之中。
+    sources:
+      - work: 后汉书
+        part: 卷59·张衡列传
+        kind: classic
+  - id: zhang-heng-xuan-tu
+    title: 悬图
+    kind: other
+    note: 《后汉书·张衡列传》篇末列所著三十二篇，《悬图》在具名著述之中。
+    sources:
+      - work: 后汉书
+        part: 卷59·张衡列传
         kind: classic
 experiences:
   - id: zuo-er-jing-fu

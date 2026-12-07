@@ -14,6 +14,8 @@ birthAccuracy: unknown
 death: 36
 deathAccuracy: exact
 deathNote: 本传明书「十二年卒，谥曰威侯」，建武十二年当公元36年；生年诸传不载，无从推算。
+activePlaces:
+  - luoyang
 title: 云台将，守河内足食足兵
 tags:
   - 东汉

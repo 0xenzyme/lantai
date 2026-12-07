@@ -83,6 +83,11 @@
         "song"
       ],
       "gender": "male",
+      "activePlaces": [
+        "taiyuan",
+        "kaifeng",
+        "luoyang"
+      ],
       "lane": ""
     },
     {
@@ -111,6 +116,12 @@
         "song"
       ],
       "gender": "male",
+      "birthPlaceId": "shouchun",
+      "activePlaces": [
+        "kaifeng",
+        "yangzhou",
+        "chengdu"
+      ],
       "lane": ""
     },
     {
@@ -139,8 +150,15 @@
         "song"
       ],
       "gender": "male",
+      "birthPlaceId": "kaifeng",
+      "activePlaces": [
+        "kaifeng"
+      ],
       "lane": ""
     }
   ],
-  "collections": []
+  "collections": [
+    "beisong-xinjiu-dangzheng",
+    "linchao-taihou"
+  ]
 }

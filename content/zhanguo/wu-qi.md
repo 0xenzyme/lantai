@@ -14,6 +14,8 @@ birthAccuracy: unknown
 death: -381
 deathAccuracy: exact
 deathNote: 《史記·孫子吳起列傳》記楚悼王死後宗室大臣攻吳起、射刺及其身；《資治通鑑·卷001》安王二十一年標前381年並直記悼王薨、吳起被攻，故吳起卒年定前381年。
+activePlaces:
+  - jiangling
 title: 魏守西河，楚相悼王推行变法
 tags:
   - 魏国

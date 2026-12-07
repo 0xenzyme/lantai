@@ -13,7 +13,7 @@
   ],
   "summary": "战国秦东守门户关隘，六国合纵攻秦屡次顿兵于此。",
   "eventCount": 4,
-  "personCount": 7,
+  "personCount": 8,
   "dynasties": [
     "warring-states"
   ],
@@ -373,10 +373,17 @@
           "wei-zhanguo"
         ],
         "gender": "male",
+        "activePlaces": [
+          "kaifeng",
+          "yecheng",
+          "handan",
+          "hanguguan"
+        ],
         "lane": ""
       },
       "roles": [
-        "event"
+        "event",
+        "origin"
       ],
       "sampleNote": "信陵君合纵却秦",
       "sampleYear": -247
@@ -403,10 +410,17 @@
           "chu"
         ],
         "gender": "male",
+        "activePlaces": [
+          "xianyang",
+          "handan",
+          "hanguguan",
+          "suzhou"
+        ],
         "lane": ""
       },
       "roles": [
-        "event"
+        "event",
+        "origin"
       ],
       "sampleNote": "五国合纵伐秦",
       "sampleYear": -241
@@ -438,17 +452,96 @@
           "han"
         ],
         "gender": "male",
+        "birthPlaceId": "jinan",
+        "activePlaces": [
+          "hanguguan",
+          "changan"
+        ],
         "lane": ""
       },
       "roles": [
-        "experience"
+        "experience",
+        "origin"
       ],
       "sampleNote": "年十八选博士弟子，入关弃繻",
       "sampleYear": -130
+    },
+    {
+      "person": {
+        "id": "wang-ba",
+        "name": "王霸",
+        "display": "王霸",
+        "birthAccuracy": "unknown",
+        "death": 59,
+        "deathAccuracy": "approx",
+        "deathNote": "永平二年（59）以病免，「后数月卒」，或跨入永平三年，依免年定为59。",
+        "title": "云台将，疾风知劲草，二十年镇代北",
+        "bio": "王霸字符伯，颍川颍阳人，世好文法，父为郡决曹掾，霸亦少为狱吏，常慷慨不乐吏职，其父奇之，遣他西学长安。汉兵起，光武过颍阳，霸率宾客上谒：「将军兴义兵，窃不自知量，贪慕威德，愿充行伍。」光武答：「梦想贤士，共成功业，岂有二哉！」遂从击破王寻、王邑于昆阳，还休乡里。光武为司隶校尉道过颍阳，霸请其父愿从，父勉之曰：「吾老矣，不任军旅，汝往，勉之！」霸从至洛阳；光武为大司马，以霸为功曹令史，从度河北。\n\n既度河，宾客从霸者数十人稍稍引去，独霸留不去，光武勖之曰：「颍川从我者皆逝，而子独留。努力！疾风知劲草。」及王郎起，光武在蓟，令霸至市中募人以击郎，市人皆大笑、举手邪揄之，霸惭懅而还。光武南驰，从者皆恐；至虖沱河，候吏白河水流澌无船不可济，官属大惧。霸恐惊众，还即诡曰：「冰坚可度。」官属皆喜，遂前；比至河，河冰亦合，令霸护度，未毕数骑而冰解。光武曰：「安吾觿得济免者，卿之力也。」又谓官属：「王霸权以济事，殆天瑞也。」以为军正，爵关内侯。既至信都，发兵攻拔邯郸，霸追斩王郎，得其玺绶，封王乡侯。\n\n光武即位，以霸晓兵爱士，可独任，拜偏将军，并将臧宫、傅俊兵；从平河北，常与臧宫、傅俊共营，霸独善抚士卒，死者脱衣以敛之，伤者躬亲以养之。建武二年更封富波侯。四年秋，使霸与捕虏将军马武东讨周建于垂惠，苏茂将五校兵四千余人救建。马武为茂、建所败，奔过霸营大呼求救，霸曰：「贼兵盛，出必两败，努力而已。」乃闭营坚壁；茂、建果悉出攻武，霸知士心锐，开营后出精骑袭其背，茂、建前后受敌，惊乱败走。贼复聚众挑战，霸坚卧不出，方飨士作倡乐，茂雨射营中，中霸前酒樽，霸安坐不动。霸曰：「苏茂客兵远来，粮食不足，故数挑战，以儌一切之胜。今闭营休士，所谓不战而屈人之兵，善之善者也。」其夜建兄子诵反，茂、建遁去。五年春拜讨虏将军；六年屯田新安，八年屯田函谷关，击荥阳、中牟盗贼皆平之。\n\n建武九年，霸与吴汉等五万余人击卢芳将贾览、闵堪于高柳，匈奴遣骑助芳，战不利；玺书拜霸上谷太守，领屯兵如故，捕击胡虏，无拘郡界。明年复与吴汉等四将军六万人出高柳击贾览，连战平城下，破匈奴左南将军，追出塞斩首数百级。十三年增邑更封向侯，时卢芳与匈奴、乌桓连兵，寇盗尤数，诏霸将刑徒六千余人与杜茂治飞狐道，堆石布土，筑起亭障、修烽火，自代至平城三百余里。凡与匈奴、乌桓大小数十百战，颇识边事，数上书言宜与匈奴结和亲，又陈委输可从温水漕，以省陆转输之劳，事皆施行。后南单于、乌桓降服，北边无事，霸在上谷二十余岁。三十年定封淮陵侯。永平二年以病免，后数月卒，子符嗣。永平中，显宗追感前世功臣，图画二十八将于南宫云台，霸以「上谷太守淮陵侯」在列。",
+        "tags": [
+          "东汉",
+          "云台二十八将"
+        ],
+        "categories": [
+          "general",
+          "founding"
+        ],
+        "primary": "general",
+        "polity": [
+          "han"
+        ],
+        "gender": "male",
+        "activePlaces": [
+          "changan",
+          "luoyang",
+          "beijing",
+          "handan",
+          "hanguguan",
+          "xingyang",
+          "daijun",
+          "datong"
+        ],
+        "lane": ""
+      },
+      "roles": [
+        "origin"
+      ]
     }
   ],
-  "collections": [],
-  "collectionRecords": [],
+  "collections": [
+    "zhanguo-sigongzi"
+  ],
+  "collectionRecords": [
+    {
+      "contractVersion": 1,
+      "id": "zhanguo-sigongzi",
+      "name": "战国四公子",
+      "category": "politics",
+      "summary": "邯郸被围，平原君向魏国求兵，又亲赴楚国求援。门客毛遂随他入楚，姻亲信陵君在魏设法出兵，一场围城牵动了两家门庭。",
+      "tags": [
+        "战国",
+        "门客",
+        "合纵"
+      ],
+      "featuredOrder": 39,
+      "listType": "traditional",
+      "dynasties": [
+        "warring-states"
+      ],
+      "memberSearchTerms": [
+        "田文",
+        "孟尝君",
+        "薛公",
+        "赵胜",
+        "平原君",
+        "魏无忌",
+        "信陵君",
+        "黄歇",
+        "春申君"
+      ],
+      "memberCount": 4,
+      "featuredMembers": []
+    }
+  ],
   "eraBreakdown": [
     {
       "eraId": "warring-states",

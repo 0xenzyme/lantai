@@ -13,6 +13,12 @@ birth: 1006
 birthAccuracy: exact
 death: 1097
 deathAccuracy: exact
+activePlaces:
+  - chengdu
+  - kaifeng
+  - luoyang
+  - changan
+  - taiyuan
 title: 四朝元老名相，出将入相五十年
 tags:
   - 宋

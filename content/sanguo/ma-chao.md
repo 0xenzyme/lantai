@@ -15,6 +15,10 @@ birthNote: 本传只记章武二年卒、时年四十七，没有写出出生纪
 death: 222
 deathAccuracy: exact
 deathNote: 本传明记章武二年卒。通鉴记汉中王于夏四月即皇帝位、改元章武，系在文帝二年并标西元二二一年；次年文帝三年标西元二二二年。卒年取222年，不是由享年逆推。
+activePlaces:
+  - tongguan
+  - hanzhong
+  - chengdu
 title: 骠骑将军，潼关战曹操，威著西凉
 tags:
   - 三国

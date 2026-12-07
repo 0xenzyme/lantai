@@ -16,6 +16,8 @@ birthNote: 原典未载生年。本传称其死狱中"时年六十一"，卒于�
 death: 92
 deathAccuracy: exact
 deathNote: 《后汉书·班彪列传》载固坐宪氏宾客逮考，洛阳令种兢捕系死狱中，时年六十一；《后汉纪·孝和皇帝纪》纪其事于永元四年（92）。
+activePlaces:
+  - luoyang
 title: 《汉书》作者，兰台令史
 tags:
   - 东汉
@@ -79,6 +81,33 @@ works:
     sources:
       - work: 后汉书
         part: 班彪列传
+        kind: classic
+  - id: ban-gu-yanran-shan-ming
+    title: 燕然山铭
+    kind: prose
+    note: 《后汉书》记窦宪登燕然山，令班固作铭刻石，并录铭辞；篇名见《北史》。
+    sources:
+      - work: 后汉书
+        part: 卷23·窦融列传
+        kind: classic
+      - work: 北史
+        part: 卷026
+        kind: classic
+  - id: ban-gu-mingtang-shi
+    title: 明堂诗
+    kind: poetry
+    note: 《两都赋》末东都主人示西都宾五篇诗，此为其中一篇。写明堂祭上帝，以光武帝配享。
+    sources:
+      - work: 后汉书
+        part: 卷40下·班彪列传
+        kind: classic
+  - id: ban-gu-biyong-shi
+    title: 辟雍诗
+    kind: poetry
+    note: 《两都赋》末东都主人示西都宾五篇诗，此为其中一篇。写天子临辟雍、礼养老人的仪节。
+    sources:
+      - work: 后汉书
+        part: 卷40下·班彪列传
         kind: classic
 experiences:
   - id: baihu-xian-huiyi

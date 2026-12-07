@@ -12,9 +12,14 @@ primary: chancellor
 birth: 1459
 birthAccuracy: approx
 birthNote: 本传不书生年，书卒「年七十一」；由嘉靖八年（1529）六月卒按虚岁口径逆推生天顺三年（1459）。本传又书成化十四年（1478）成进士「年十九」，按虚岁逆推为 1460，两处推算相差一年，生年非原典明载，取卒年享年逆推，作约年。
+birthPlaceId: chengdu
 death: 1529
 deathAccuracy: exact
 deathNote: 本传书「七年，《明伦大典》成……姑削职为民。明年六月卒，年七十一」；七年即嘉靖七年（1528），明年即嘉靖八年（1529）六月，《世宗本纪》同系是年。
+activePlaces:
+  - chengdu
+  - beijing
+  - nanjing
 title: 定策迎世宗
 tags:
   - 明

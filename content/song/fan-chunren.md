@@ -11,8 +11,14 @@ categories:
 primary: chancellor
 birth: 1027
 birthAccuracy: exact
+birthPlaceId: suzhou
 death: 1101
 deathAccuracy: exact
+activePlaces:
+  - kaifeng
+  - xiangyang
+  - luoyang
+  - taiyuan
 title: 仲淹次子布衣宰相元祐秉政持平宽厚忠宣公
 tags:
   - 宋

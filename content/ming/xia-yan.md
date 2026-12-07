@@ -15,6 +15,8 @@ birthNote: 本传不著生年；卒于嘉靖二十七年（1548）十月，「�
 death: 1548
 deathAccuracy: exact
 deathNote: 本传谓「其年十月竟弃言市」；《宰辅年表》系「十月弃市」，《世宗本纪》作十月癸卯杀夏言，故卒于嘉靖二十七年（1548）十月。
+activePlaces:
+  - beijing
 title: 嘉靖首辅，为严嵩所挤死
 tags:
   - 明

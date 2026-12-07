@@ -15,6 +15,12 @@ birthNote: 本传与资治通鉴只记年四十二，没有写出生年。通鉴
 death: 219
 deathAccuracy: exact
 deathNote: 本传不书纪年，只记年四十二，卒于内殿。通鉴系疾发与竟卒于建安二十四年（己亥，西元二一九年）年题之内，且不入下一年。
+activePlaces:
+  - chibi
+  - jiangling
+  - changsha
+  - jiujiang
+  - nanjing
 title: 南郡太守，袭荆州获关羽
 tags:
   - 三国

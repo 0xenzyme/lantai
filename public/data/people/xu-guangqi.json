@@ -24,6 +24,11 @@
     "ming"
   ],
   "gender": "male",
+  "birthPlaceId": "shanghai",
+  "activePlaces": [
+    "beijing",
+    "shanghai"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -127,7 +132,9 @@
       ]
     }
   ],
-  "collections": [],
+  "collections": [
+    "gudai-kexuejia"
+  ],
   "works": [
     {
       "id": "nongzheng-quanshu",
@@ -185,6 +192,24 @@
         {
           "work": "明史",
           "part": "艺文一·诗类",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "xu-guangqi-jihe-yuanben",
+      "title": "几何原本",
+      "kind": "book",
+      "note": "徐光启与利玛窦合译前六卷。《明史》把六卷本列在利玛窦名下，《清史稿·杜知耕传》并记两位译者。",
+      "sources": [
+        {
+          "work": "明史",
+          "part": "卷98·艺文三",
+          "kind": "classic"
+        },
+        {
+          "work": "清史稿",
+          "part": "卷506·畴人一·杜知耕",
           "kind": "classic"
         }
       ]

@@ -16,6 +16,8 @@ birthNote: 《后汉书》不载生年，据兄班固生年与出嫁年推算约
 death: 117
 deathAccuracy: approx
 deathNote: 卒年诸书不一，约在安帝永初、元初之间（公元 110—120 年），今从约 117 年；本传仅言「年七十余卒」，时皇太后素服举哀，知在邓太后临朝（106—121）之世，故系约年。
+activePlaces:
+  - luoyang
 title: 续成《汉书》，作《女诫》
 tags:
   - 东汉
@@ -53,6 +55,25 @@ works:
     sources:
       - work: 后汉书
         part: 列女传
+        kind: classic
+  - id: ban-zhao-dongzheng-fu
+    title: 东征赋
+    kind: prose
+    note: 《旧唐书》记张说读魏氏《南征赋》，以“曹大家《东征》”相比。《后汉书》本传载班昭号大家。
+    sources:
+      - work: 旧唐书
+        part: 卷193·宋庭瑜妻魏氏传
+        kind: classic
+      - work: 后汉书
+        part: 卷84·列女传
+        kind: classic
+  - id: nvjie-fuxing
+    title: 妇行
+    kind: prose
+    note: 《女诫》第四篇，分别解释妇德、妇言、妇容、妇功四项要求。
+    sources:
+      - work: 后汉书
+        part: 卷84·列女传
         kind: classic
 experiences:
   - id: xu-cheng-hanshu

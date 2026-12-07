@@ -15,9 +15,13 @@ primary: science
 birth: 1031
 birthAccuracy: approx
 birthNote: 本传只云卒时年六十五，未载生年纪年；据享年与本传纪事逆推，生年约当天圣九年（1031），故标 approx。
+birthPlaceId: hangzhou
 death: 1095
 deathAccuracy: approx
 deathNote: 本传云元祐初徙秀州、继以光禄少卿分司，居润八年卒，未载纪年；元祐初约当1086至1088年，居润八年逆推得约1093至1096年，旧稿取通行的绍圣二年（1095），故标 approx。
+activePlaces:
+  - kaifeng
+  - zhenjiang
 title: 科学家，《梦溪笔谈》
 tags:
   - 宋

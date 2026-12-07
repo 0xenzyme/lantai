@@ -16,6 +16,12 @@ birthNote: 本纪下论曰「皇考南顿君初为济阳令，以建平元年十
 death: 57
 deathAccuracy: exact
 deathNote: 本纪下「中元二年二月戊戌，帝崩于南宫前殿，年六十二」，中元二年即公元57年；按虚岁以卒年逆推生年当在前6年，与论曰所载生期相差一岁，纪文自相出入，今从生卒明文，故标 exact。
+activePlaces:
+  - changan
+  - beijing
+  - julu
+  - handan
+  - luoyang
 title: 东汉光武帝，布衣起兵，重建汉室
 tags:
   - 东汉

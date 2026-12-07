@@ -6,7 +6,7 @@
   "contractVersion": 1,
   "summary": "从司马炎代魏到愍帝出降，西晋历公元 265—316 年；太康短暂统一之后，八王之乱与永嘉之祸使王朝走向覆亡。",
   "group": "weijin-nanbei",
-  "personCount": 254,
+  "personCount": 258,
   "eventCount": 10,
   "body": "本页按现有收录组织西晋阅读。人物来自两晋十六国专题的编辑选取，西晋帝系与佐命臣工在列；事件按朝代区间与显式推荐确定，衣冠南渡以后归入东晋与十六国。",
   "capitals": [
@@ -517,8 +517,84 @@
       ]
     }
   ],
-  "collections": [],
-  "collectionRecords": [],
+  "collections": [
+    "lidai-shijia",
+    "zhulin-qixian"
+  ],
+  "collectionRecords": [
+    {
+      "contractVersion": 1,
+      "id": "lidai-shijia",
+      "name": "历代史家",
+      "category": "thought",
+      "summary": "写多少个朝代，与按什么次序讲述，是修史的两个选择。《史记》和《资治通鉴》都贯通历代，却分别以纪传、编年组织史事；《汉书》和《三国志》则各有断限。",
+      "featuredOrder": 44,
+      "listType": "curated",
+      "dynasties": [
+        "western-han",
+        "eastern-han",
+        "western-jin",
+        "song"
+      ],
+      "memberSearchTerms": [
+        "司马迁",
+        "太史公",
+        "子长",
+        "司马子长",
+        "班固",
+        "孟坚",
+        "班昭",
+        "曹大家",
+        "惠班",
+        "陈寿",
+        "陈承祚",
+        "司马光",
+        "司马君实",
+        "司马温公",
+        "司马文正"
+      ],
+      "memberCount": 5,
+      "featuredMembers": []
+    },
+    {
+      "contractVersion": 1,
+      "id": "zhulin-qixian",
+      "name": "竹林七贤",
+      "category": "thought",
+      "summary": "山涛想荐嵇康接替自己的选官职务，等来的却是一封绝交书。嵇康临刑前，又把山涛当作儿子可以依靠的人。这段交情，比一个「隐」字更难说尽。",
+      "tags": [
+        "魏晋",
+        "竹林之游",
+        "老庄",
+        "出仕与隐居"
+      ],
+      "featuredOrder": 25,
+      "listType": "traditional",
+      "dynasties": [
+        "three-kingdoms",
+        "western-jin"
+      ],
+      "memberSearchTerms": [
+        "阮籍",
+        "阮嗣宗",
+        "阮步兵",
+        "嵇康",
+        "嵇叔夜",
+        "嵇中散",
+        "山涛",
+        "山巨源",
+        "向秀",
+        "向子期",
+        "刘伶",
+        "刘伯伦",
+        "王戎",
+        "阮咸",
+        "阮仲容"
+      ],
+      "memberCount": 7,
+      "featuredMembers": []
+    }
+  ],
   "sources": [
     {
       "work": "晋书",

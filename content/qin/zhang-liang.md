@@ -13,6 +13,11 @@ primary: strategist
 birthAccuracy: unknown
 death: -186
 deathAccuracy: exact
+activePlaces:
+  - xianyang
+  - xingyang
+  - luoyang
+  - changan
 title: 汉留侯，运筹帷幄，决胜千里
 tags:
   - 楚汉

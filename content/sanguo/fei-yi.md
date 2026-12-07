@@ -14,6 +14,9 @@ birthAccuracy: unknown
 death: 253
 deathAccuracy: exact
 deathNote: 后主纪延熙十六年春正月为郭循所杀于汉寿；通鉴嘉平五年正月朔，公元253年。
+activePlaces:
+  - chengdu
+  - hanzhong
 title: 大将军，录尚书事，和辑内外，为魏降人所刺
 tags:
   - 三国

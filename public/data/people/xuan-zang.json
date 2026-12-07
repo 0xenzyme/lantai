@@ -21,6 +21,9 @@
     "tang"
   ],
   "gender": "male",
+  "activePlaces": [
+    "changan"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -64,7 +67,9 @@
       ]
     }
   ],
-  "collections": [],
+  "collections": [
+    "xixing-qiufa"
+  ],
   "aliases": [
     "玄奘",
     "陈玄奘",
@@ -80,6 +85,19 @@
         {
           "work": "旧唐书",
           "part": "卷191·列传第一百四十一 僧玄奘",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "xuan-zang-bo-re-bo-luo-mi-duo-xin-jing",
+      "title": "般若波罗蜜多心经",
+      "kind": "book",
+      "note": "玄奘译，一卷。《宋史》在题首「般若」前多一「波」字。",
+      "sources": [
+        {
+          "work": "宋史",
+          "part": "卷205·艺文志四",
           "kind": "classic"
         }
       ]

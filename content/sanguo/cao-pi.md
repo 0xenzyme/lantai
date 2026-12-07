@@ -17,6 +17,11 @@ birthNote: 《三国志·魏书·文帝纪》明载中平四年冬生于谯，�
 death: 226
 deathAccuracy: exact
 deathNote: 《三国志·魏书·文帝纪》明载黄初七年五月崩于嘉福殿，即公元226年。
+activePlaces:
+  - yecheng
+  - luoyang
+  - shouchun
+  - yangzhou
 title: 魏文帝，受汉禅，立九品
 tags:
   - 三国
@@ -69,6 +74,54 @@ works:
     sources:
       - work: 三国志
         part: 魏书·文帝纪
+        kind: classic
+  - id: cao-pi-yan-ge-xing
+    title: 燕歌行
+    kind: poetry
+    note: 《宋书》录文帝词两首，一首起于秋风萧瑟，一首起于别日何易会日难。
+    sources:
+      - work: 宋书
+        part: 卷21·乐志三
+        kind: classic
+  - id: cao-pi-duan-ge-xing
+    title: 短歌行
+    kind: poetry
+    note: 以「仰瞻帷幕，俯察几筵」起句，写旧物尚在而父亲已逝。
+    sources:
+      - work: 宋书
+        part: 卷21·乐志三
+        kind: classic
+  - id: cao-pi-huang-huang-jing-luo-xing
+    title: 煌煌京洛行
+    kind: poetry
+    note: 诗中以淮阴侯、张良、苏秦等人的遭际品评谋略与得失。
+    sources:
+      - work: 宋书
+        part: 卷21·乐志三
+        kind: classic
+  - id: cao-pi-yu-wu-zhi-shu
+    title: 与吴质书
+    kind: prose
+    note: 写给吴质的信，回忆南皮游宴与同读、论辩、听筝的往事。
+    sources:
+      - work: 三国志
+        part: 卷21·王粲传附吴质注引《魏略》
+        kind: classic
+  - id: cao-pi-you-yu-wu-zhi-shu
+    title: 又与吴质书
+    kind: prose
+    note: 建安二十三年的另一通信，追悼亡友徐干、陈琳、应玚、刘桢，并逐一品评其文。
+    sources:
+      - work: 三国志
+        part: 卷21·王粲传附吴质注引《魏略》
+        kind: classic
+  - id: cao-pi-wei-wen-di-ji
+    title: 魏文帝集
+    kind: book
+    note: 《隋书》录十卷，并记梁时本为二十三卷。
+    sources:
+      - work: 隋书
+        part: 卷35·经籍志四
         kind: classic
 experiences:
   - id: wancheng-tuo-shen

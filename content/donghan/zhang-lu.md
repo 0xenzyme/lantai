@@ -14,6 +14,8 @@ birthAccuracy: unknown
 death: 216
 deathAccuracy: approx
 deathNote: 《三国志·魏书·张鲁传》止记「鲁薨，谥之曰原侯」，《后汉书》作「鲁卒，谥曰原侯」，皆不系年，《资治通鉴》亦不载其卒年。216 为据建安二十年（215）十一月出降、次年约计之说，非原典明载，故标 approx；其出降在建安二十年（215）曹操平汉中之役。
+activePlaces:
+  - hanzhong
 title: 五斗米道师君，雄据巴汉三十年，降曹拜镇南将军
 tags:
   - 东汉

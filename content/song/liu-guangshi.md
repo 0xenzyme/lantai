@@ -9,6 +9,10 @@ polity:
 birthAccuracy: unknown
 death: 1142
 deathAccuracy: exact
+activePlaces:
+  - zhenjiang
+  - jiujiang
+  - nanjing
 title: 南宋初将，最早解兵柄
 sources:
   - work: 宋史

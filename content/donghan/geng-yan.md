@@ -15,6 +15,12 @@ birthAccuracy: approx
 birthNote: 生年原典未明载。后汉书本传载「年五十六，永平元年卒」，永平元年为公元58年，以虚岁逆推当生于3年，非原文明载，故标 approx；资治通鉴卷39系奉奏诣更始于更始二年（24年）且云「弇时年二十一」，依虚岁逆推则为4年，两推相差一年，从卒年享年逆推作3年，年份沿用旧稿。
 death: 58
 deathAccuracy: exact
+activePlaces:
+  - beijing
+  - handan
+  - xingyang
+  - jinan
+  - linzi
 title: 云台将，少好兵事，平齐地
 tags:
   - 东汉

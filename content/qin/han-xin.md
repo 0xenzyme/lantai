@@ -13,6 +13,10 @@ primary: general
 birthAccuracy: unknown
 death: -196
 deathAccuracy: exact
+activePlaces:
+  - hanzhong
+  - linzi
+  - gaixia
 title: 汉初三杰，登坛拜将，垓下破楚
 tags:
   - 楚汉

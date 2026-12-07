@@ -15,6 +15,10 @@ birthNote: 本传与通鉴皆不载生年，亦无享年可逆推，生年留空
 death: 55
 deathAccuracy: exact
 deathNote: 本传「三十一年卒，谥曰刚侯」承建武纪年，即建武三十一年（公元55年）；通鉴无卒年异说
+activePlaces:
+  - handan
+  - beijing
+  - luoyang
 title: 云台二十八将，被羽先登，未尝丧败
 tags:
   - 东汉

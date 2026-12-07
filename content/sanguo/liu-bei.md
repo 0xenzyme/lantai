@@ -16,6 +16,14 @@ birthNote: 本传不载生年。先主传记章武三年夏四月癸巳殂于永
 death: 223
 deathAccuracy: exact
 deathNote: 先主传：章武三年夏四月癸巳，先主殂于永安宫，时年六十三，五月谥昭烈皇帝。资治通鉴卷七十系于黄初四年，西元二二三年。
+activePlaces:
+  - xuzhou
+  - xiangyang
+  - chibi
+  - zhenjiang
+  - chengdu
+  - hanzhong
+  - baidicheng
 title: 蜀汉先主，织席贩履而起
 tags:
   - 三国

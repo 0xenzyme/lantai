@@ -16,6 +16,14 @@ birthNote: 本传不载生年；新唐书仅记白卒时「年六十餘」，701
 death: 762
 deathAccuracy: approx
 deathNote: 新旧唐书本传不载卒年；新唐书仅记代宗立以左拾遗召而白已卒，旧唐书谓醉死于宣城。762 为后世通说推定。
+activePlaces:
+  - jiangling
+  - changan
+  - luoyang
+  - kaifeng
+  - nanjing
+  - jiujiang
+  - baidicheng
 title: 诗仙，供奉翰林，赐金放还
 tags:
   - 唐
@@ -72,6 +80,46 @@ works:
     sources:
       - work: 新唐书
         part: 卷60·志第五十 艺文四
+        kind: classic
+  - id: li-bai-ding-du-hu-ge
+    title: 丁都护歌
+    kind: poetry
+    note: 《清史稿》记乾隆南巡题诗反用李白此作，题中点明作者与篇名。
+    sources:
+      - work: 清史稿
+        part: 卷307·陈大受传
+        kind: classic
+  - id: li-bai-xi-zeng-du-fu
+    title: 戏赠杜甫
+    kind: poetry
+    note: 《旧唐书》记李白以饭颗山之诗调侃杜甫，未录诗题。
+    sources:
+      - work: 旧唐书
+        part: 卷190下·杜甫传
+        kind: classic
+  - id: li-bai-nu-wa-nong-huang-tu
+    title: 女娲弄黄土
+    kind: poetry
+    note: 《唐诗纪事》引皎然《诗式》，录李白咏女娲抟土造人的四句，此处以引文首句为题。
+    sources:
+      - work: 唐诗纪事
+        part: 卷73·僧皎然
+        kind: classic
+  - id: li-bai-cao-tang-ji
+    title: 草堂集
+    kind: book
+    note: 李阳冰辑录李白诗文，《新唐书》著录二十卷。
+    sources:
+      - work: 新唐书
+        part: 卷060·艺文志四
+        kind: classic
+  - id: li-bai-chen-xiang-ting-yue-zhang
+    title: 沉香亭应诏乐章
+    kind: poetry
+    note: 玄宗在沉香亭召李白作乐章，白酒醒后援笔成文。本传未载曲名，此处据作诗缘起标识。
+    sources:
+      - work: 新唐书
+        part: 卷202·李白传
         kind: classic
 experiences:
   - id: zhangjian-shangyou

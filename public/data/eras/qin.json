@@ -43,6 +43,11 @@
         "qin"
       ],
       "gender": "male",
+      "birthPlaceId": "handan",
+      "activePlaces": [
+        "xianyang",
+        "fengxiang"
+      ],
       "lane": ""
     }
   ],
@@ -74,6 +79,11 @@
         "qin"
       ],
       "gender": "male",
+      "birthPlaceId": "handan",
+      "activePlaces": [
+        "xianyang",
+        "fengxiang"
+      ],
       "lane": ""
     },
     {
@@ -100,6 +110,9 @@
         "qin"
       ],
       "gender": "male",
+      "activePlaces": [
+        "xianyang"
+      ],
       "lane": ""
     },
     {
@@ -447,10 +460,99 @@
     }
   ],
   "collections": [
+    "fengpei-jituan",
+    "gaige-huangdi",
     "han-chu-san-jie",
     "kai-guo-huang-di"
   ],
   "collectionRecords": [
+    {
+      "contractVersion": 1,
+      "id": "fengpei-jituan",
+      "name": "丰沛集团",
+      "aliases": [
+        "沛丰集团",
+        "丰沛故人"
+      ],
+      "category": "era",
+      "summary": "萧何进咸阳先收秦朝的律令图书，夏侯婴在败退的车上救回刘邦的儿女，灌婴领骑兵追到东城。从旧县吏到贩缯人，他们各凭什么在汉军中立足？",
+      "tags": [
+        "秦末",
+        "楚汉之争",
+        "开国功臣"
+      ],
+      "featuredOrder": 24,
+      "listType": "curated",
+      "dynasties": [
+        "qin",
+        "western-han"
+      ],
+      "memberSearchTerms": [
+        "刘邦",
+        "汉高祖",
+        "刘季",
+        "沛公",
+        "汉王",
+        "高祖",
+        "萧何",
+        "萧相国",
+        "酂侯",
+        "文终侯",
+        "曹参",
+        "平阳侯",
+        "曹相国",
+        "樊哙",
+        "舞阳侯",
+        "夏侯婴",
+        "滕公",
+        "汝阴侯",
+        "周勃",
+        "绛侯",
+        "周武侯",
+        "卢绾",
+        "燕王绾",
+        "长安侯",
+        "东胡卢王",
+        "灌婴",
+        "颍阴侯",
+        "灌将军"
+      ],
+      "memberCount": 8,
+      "featuredMembers": []
+    },
+    {
+      "contractVersion": 1,
+      "id": "gaige-huangdi",
+      "name": "改革中的皇帝",
+      "category": "politics",
+      "summary": "同是防止封国坐大，秦始皇不肯再立诸侯王，汉武帝却让更多王子受封。北魏和北宋的两次改制，则可从一户人家领多少田、要不要亲身服役读起。",
+      "featuredOrder": 47,
+      "listType": "curated",
+      "dynasties": [
+        "qin",
+        "western-han",
+        "northern-southern",
+        "song"
+      ],
+      "memberSearchTerms": [
+        "嬴政",
+        "秦王政",
+        "秦始皇",
+        "刘彻",
+        "汉武帝",
+        "孝武皇帝",
+        "世宗",
+        "元宏",
+        "孝文帝元宏",
+        "拓跋宏",
+        "孝文帝",
+        "赵顼",
+        "宋神宗",
+        "赵仲鍼"
+      ],
+      "memberCount": 4,
+      "featuredMembers": []
+    },
     {
       "contractVersion": 1,
       "id": "han-chu-san-jie",
@@ -520,6 +622,11 @@
             "han"
           ],
           "gender": "male",
+          "activePlaces": [
+            "xianyang",
+            "hanzhong",
+            "changan"
+          ],
           "lane": ""
         },
         {
@@ -547,6 +654,12 @@
             "han"
           ],
           "gender": "male",
+          "activePlaces": [
+            "xianyang",
+            "xingyang",
+            "luoyang",
+            "changan"
+          ],
           "lane": ""
         },
         {
@@ -574,6 +687,11 @@
             "han"
           ],
           "gender": "male",
+          "activePlaces": [
+            "hanzhong",
+            "linzi",
+            "gaixia"
+          ],
           "lane": ""
         }
       ]
@@ -655,6 +773,11 @@
             "qin"
           ],
           "gender": "male",
+          "birthPlaceId": "handan",
+          "activePlaces": [
+            "xianyang",
+            "fengxiang"
+          ],
           "lane": ""
         },
         {
@@ -684,6 +807,13 @@
             "han"
           ],
           "gender": "male",
+          "activePlaces": [
+            "xianyang",
+            "hanzhong",
+            "xingyang",
+            "gaixia",
+            "changan"
+          ],
           "lane": ""
         },
         {
@@ -710,6 +840,9 @@
             "sui"
           ],
           "gender": "male",
+          "activePlaces": [
+            "changan"
+          ],
           "lane": ""
         },
         {
@@ -738,6 +871,12 @@
             "song"
           ],
           "gender": "male",
+          "birthPlaceId": "luoyang",
+          "activePlaces": [
+            "kaifeng",
+            "taiyuan",
+            "luoyang"
+          ],
           "lane": ""
         },
         {
@@ -769,6 +908,11 @@
             "ming"
           ],
           "gender": "male",
+          "activePlaces": [
+            "nanjing",
+            "nanchang",
+            "poyanghu"
+          ],
           "lane": ""
         }
       ]

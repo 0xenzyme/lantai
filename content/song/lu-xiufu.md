@@ -14,6 +14,11 @@ birth: 1236
 birthAccuracy: exact
 death: 1279
 deathAccuracy: exact
+activePlaces:
+  - zhenjiang
+  - hangzhou
+  - fuzhou
+  - yashan
 title: 负幼帝蹈海尽节的末代左相
 tags:
   - 宋

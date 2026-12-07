@@ -16,6 +16,9 @@ birthAccuracy: approx
 birthNote: 太康四年（283）薨，年七十九，虚岁上推生年。
 death: 283
 deathAccuracy: exact
+activePlaces:
+  - yecheng
+  - luoyang
 title: 竹林之贤，典选十年而论兵得天下名言
 tags:
   - 晋

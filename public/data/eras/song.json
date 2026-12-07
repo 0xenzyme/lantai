@@ -9,7 +9,7 @@
   ],
   "summary": "从陈桥兵变到厓山之役，两宋历公元 960—1279 年；重文轻武、变法争论与辽夏金元的和战构成政治主线，市井文化空前繁荣。",
   "group": "song-liao-jin-yuan",
-  "personCount": 413,
+  "personCount": 416,
   "eventCount": 98,
   "body": "本页按现有收录组织宋代阅读。人物来自宋代专题的编辑选取，帝后、士大夫与将帅文人并见；事件按朝代区间与显式推荐确定，靖康前后分属北宋南宋，厓山以后归入元。",
   "capitals": [
@@ -49,6 +49,12 @@
         "song"
       ],
       "gender": "male",
+      "birthPlaceId": "luoyang",
+      "activePlaces": [
+        "kaifeng",
+        "taiyuan",
+        "luoyang"
+      ],
       "lane": ""
     }
   ],
@@ -82,6 +88,12 @@
         "song"
       ],
       "gender": "male",
+      "birthPlaceId": "luoyang",
+      "activePlaces": [
+        "kaifeng",
+        "taiyuan",
+        "luoyang"
+      ],
       "lane": ""
     },
     {
@@ -112,6 +124,10 @@
         "song"
       ],
       "gender": "male",
+      "activePlaces": [
+        "kaifeng",
+        "nanjing"
+      ],
       "lane": ""
     },
     {
@@ -141,6 +157,11 @@
         "song"
       ],
       "gender": "male",
+      "activePlaces": [
+        "taiyuan",
+        "kaifeng",
+        "luoyang"
+      ],
       "lane": ""
     },
     {
@@ -205,6 +226,13 @@
         "song"
       ],
       "gender": "male",
+      "activePlaces": [
+        "kaifeng",
+        "nanjing",
+        "jiujiang",
+        "xiangyang",
+        "hangzhou"
+      ],
       "lane": ""
     }
   ],
@@ -523,7 +551,12 @@
     }
   ],
   "collections": [
+    "beisong-xinjiu-dangzheng",
+    "gaige-huangdi",
+    "gudai-kexuejia",
     "kai-guo-huang-di",
+    "lidai-shijia",
+    "linchao-taihou",
     "nansong-zhongxing-sijiang",
     "qingli-xinzheng",
     "rujia-chuancheng",
@@ -532,9 +565,139 @@
     "song-si-jia",
     "songci-mingjia",
     "songming-lixue",
-    "tang-song-ba-da-jia"
+    "taishanghuang",
+    "tang-song-ba-da-jia",
+    "yangjiajiang"
   ],
   "collectionRecords": [
+    {
+      "contractVersion": 1,
+      "id": "beisong-xinjiu-dangzheng",
+      "name": "北宋新旧党争",
+      "category": "politics",
+      "summary": "百姓该轮流到官府服役，还是出钱雇人代役？王安石改行免役，司马光要恢复差役。到了政事堂上，反对骤然改回旧制的却是苏轼。",
+      "tags": [
+        "北宋",
+        "役法",
+        "青苗法",
+        "元祐更化"
+      ],
+      "featuredOrder": 23,
+      "listType": "curated",
+      "dynasties": [
+        "song"
+      ],
+      "memberSearchTerms": [
+        "王安石",
+        "王介甫",
+        "王半山",
+        "王荆公",
+        "王文公",
+        "吕惠卿",
+        "吉甫",
+        "曾布",
+        "子宣",
+        "蔡确",
+        "持正",
+        "蔡持正",
+        "章惇",
+        "子厚",
+        "司马光",
+        "司马君实",
+        "司马温公",
+        "司马文正",
+        "吕公著",
+        "吕晦叔",
+        "吕申公",
+        "吕正献",
+        "文彦博",
+        "文宽夫",
+        "文潞公",
+        "文忠烈",
+        "范纯仁",
+        "范尧夫",
+        "范忠宣",
+        "刘挚",
+        "苏轼",
+        "苏子瞻",
+        "苏东坡",
+        "东坡居士",
+        "苏文忠",
+        "赵顼",
+        "宋神宗",
+        "赵仲鍼",
+        "高滔滔",
+        "宣仁圣烈皇后",
+        "高太后",
+        "赵煦",
+        "宋哲宗赵煦",
+        "宋哲宗",
+        "赵佣"
+      ],
+      "memberCount": 11,
+      "featuredMembers": []
+    },
+    {
+      "contractVersion": 1,
+      "id": "gaige-huangdi",
+      "name": "改革中的皇帝",
+      "category": "politics",
+      "summary": "同是防止封国坐大，秦始皇不肯再立诸侯王，汉武帝却让更多王子受封。北魏和北宋的两次改制，则可从一户人家领多少田、要不要亲身服役读起。",
+      "featuredOrder": 47,
+      "listType": "curated",
+      "dynasties": [
+        "qin",
+        "western-han",
+        "northern-southern",
+        "song"
+      ],
+      "memberSearchTerms": [
+        "嬴政",
+        "秦王政",
+        "秦始皇",
+        "刘彻",
+        "汉武帝",
+        "孝武皇帝",
+        "世宗",
+        "元宏",
+        "孝文帝元宏",
+        "拓跋宏",
+        "孝文帝",
+        "赵顼",
+        "宋神宗",
+        "赵仲鍼"
+      ],
+      "memberCount": 4,
+      "featuredMembers": []
+    },
+    {
+      "contractVersion": 1,
+      "id": "gudai-kexuejia",
+      "name": "古代科学家",
+      "category": "thought",
+      "summary": "地动仪落了铜丸，京师却无人觉得地动，该信哪一边？从史书所记的陇西驿报，到徐光启面对的一次日食失算，五个事例各有可以核对的凭据。",
+      "featuredOrder": 45,
+      "listType": "curated",
+      "dynasties": [
+        "eastern-han",
+        "northern-southern",
+        "song",
+        "yuan",
+        "ming"
+      ],
+      "memberSearchTerms": [
+        "张衡",
+        "张平子",
+        "祖冲之",
+        "祖文远",
+        "沈括",
+        "沈存中",
+        "郭守敬",
+        "徐光启"
+      ],
+      "memberCount": 5,
+      "featuredMembers": []
+    },
     {
       "contractVersion": 1,
       "id": "kai-guo-huang-di",
@@ -612,6 +775,11 @@
             "qin"
           ],
           "gender": "male",
+          "birthPlaceId": "handan",
+          "activePlaces": [
+            "xianyang",
+            "fengxiang"
+          ],
           "lane": ""
         },
         {
@@ -641,6 +809,13 @@
             "han"
           ],
           "gender": "male",
+          "activePlaces": [
+            "xianyang",
+            "hanzhong",
+            "xingyang",
+            "gaixia",
+            "changan"
+          ],
           "lane": ""
         },
         {
@@ -667,6 +842,9 @@
             "sui"
           ],
           "gender": "male",
+          "activePlaces": [
+            "changan"
+          ],
           "lane": ""
         },
         {
@@ -695,6 +873,12 @@
             "song"
           ],
           "gender": "male",
+          "birthPlaceId": "luoyang",
+          "activePlaces": [
+            "kaifeng",
+            "taiyuan",
+            "luoyang"
+          ],
           "lane": ""
         },
         {
@@ -726,9 +910,89 @@
             "ming"
           ],
           "gender": "male",
+          "activePlaces": [
+            "nanjing",
+            "nanchang",
+            "poyanghu"
+          ],
           "lane": ""
         }
       ]
+    },
+    {
+      "contractVersion": 1,
+      "id": "lidai-shijia",
+      "name": "历代史家",
+      "category": "thought",
+      "summary": "写多少个朝代，与按什么次序讲述，是修史的两个选择。《史记》和《资治通鉴》都贯通历代，却分别以纪传、编年组织史事；《汉书》和《三国志》则各有断限。",
+      "featuredOrder": 44,
+      "listType": "curated",
+      "dynasties": [
+        "western-han",
+        "eastern-han",
+        "western-jin",
+        "song"
+      ],
+      "memberSearchTerms": [
+        "司马迁",
+        "太史公",
+        "子长",
+        "司马子长",
+        "班固",
+        "孟坚",
+        "班昭",
+        "曹大家",
+        "惠班",
+        "陈寿",
+        "陈承祚",
+        "司马光",
+        "司马君实",
+        "司马温公",
+        "司马文正"
+      ],
+      "memberCount": 5,
+      "featuredMembers": []
+    },
+    {
+      "contractVersion": 1,
+      "id": "linchao-taihou",
+      "name": "临朝太后",
+      "category": "politics",
+      "summary": "少帝在位时，吕雉能决定谁可封王；光绪已经亲政，慈禧仍能重新垂帘。两汉称制、北宋垂帘、清代训政，各要看皇帝是谁、号令由谁发出。",
+      "featuredOrder": 50,
+      "listType": "curated",
+      "dynasties": [
+        "western-han",
+        "eastern-han",
+        "song",
+        "qing"
+      ],
+      "memberSearchTerms": [
+        "吕雉",
+        "吕后",
+        "高后",
+        "吕太后",
+        "邓绥",
+        "和熹皇后邓绥",
+        "和熹皇后",
+        "邓太后",
+        "高滔滔",
+        "宣仁圣烈皇后",
+        "高太后",
+        "慈禧",
+        "慈禧太后",
+        "武曌",
+        "武则天",
+        "武媚娘",
+        "则天皇后",
+        "圣神皇帝",
+        "司马光",
+        "司马君实",
+        "司马温公",
+        "司马文正"
+      ],
+      "memberCount": 4,
+      "featuredMembers": []
     },
     {
       "contractVersion": 1,
@@ -904,6 +1168,10 @@
             "zhu-guo"
           ],
           "gender": "male",
+          "activePlaces": [
+            "kaifeng",
+            "linzi"
+          ],
           "lane": ""
         },
         {
@@ -934,6 +1202,11 @@
             "song"
           ],
           "gender": "male",
+          "activePlaces": [
+            "jiujiang",
+            "changsha",
+            "hangzhou"
+          ],
           "lane": ""
         }
       ]
@@ -1031,6 +1304,14 @@
             "song"
           ],
           "gender": "male",
+          "activePlaces": [
+            "hangzhou",
+            "suzhou",
+            "zhenjiang",
+            "yangzhou",
+            "yashan",
+            "beijing"
+          ],
           "lane": ""
         },
         {
@@ -1060,6 +1341,12 @@
             "song"
           ],
           "gender": "male",
+          "activePlaces": [
+            "zhenjiang",
+            "hangzhou",
+            "fuzhou",
+            "yashan"
+          ],
           "lane": ""
         },
         {
@@ -1088,6 +1375,12 @@
             "song"
           ],
           "gender": "male",
+          "activePlaces": [
+            "hangzhou",
+            "zhenjiang",
+            "fuzhou",
+            "yashan"
+          ],
           "lane": ""
         }
       ]
@@ -1221,6 +1514,56 @@
     },
     {
       "contractVersion": 1,
+      "id": "taishanghuang",
+      "name": "太上皇",
+      "category": "politics",
+      "summary": "唐玄宗在蜀中得知太子已即位，定下军国大事由新帝先处置、再报自己知晓的次序。乾隆亲自择日传位，却要新帝遇到军国重务仍奏请他裁决。",
+      "featuredOrder": 49,
+      "listType": "curated",
+      "dynasties": [
+        "tang",
+        "song",
+        "qing"
+      ],
+      "memberSearchTerms": [
+        "李渊",
+        "唐高祖李渊",
+        "李叔德",
+        "唐高祖",
+        "李隆基",
+        "唐玄宗李隆基",
+        "唐玄宗",
+        "唐明皇",
+        "赵构",
+        "宋高宗",
+        "康王赵构",
+        "德寿太上皇",
+        "弘历",
+        "乾隆",
+        "清高宗",
+        "李世民",
+        "唐太宗李世民",
+        "唐太宗",
+        "秦王",
+        "天可汗",
+        "李亨",
+        "唐肃宗李亨",
+        "李嗣升",
+        "唐肃宗",
+        "赵昚",
+        "赵伯琮",
+        "赵玮",
+        "宋孝宗",
+        "秀王之子",
+        "颙琰",
+        "嘉庆",
+        "清仁宗"
+      ],
+      "memberCount": 4,
+      "featuredMembers": []
+    },
+    {
+      "contractVersion": 1,
       "id": "tang-song-ba-da-jia",
       "name": "唐宋八大家",
       "aliases": [
@@ -1301,6 +1644,11 @@
             "tang"
           ],
           "gender": "male",
+          "activePlaces": [
+            "changan",
+            "kaifeng",
+            "xuzhou"
+          ],
           "lane": ""
         },
         {
@@ -1329,6 +1677,9 @@
             "tang"
           ],
           "gender": "male",
+          "activePlaces": [
+            "changan"
+          ],
           "lane": ""
         },
         {
@@ -1360,6 +1711,12 @@
             "song"
           ],
           "gender": "male",
+          "activePlaces": [
+            "kaifeng",
+            "luoyang",
+            "yangzhou",
+            "shangqiu"
+          ],
           "lane": ""
         },
         {
@@ -1426,9 +1783,47 @@
             "song"
           ],
           "gender": "male",
+          "activePlaces": [
+            "kaifeng",
+            "nanjing"
+          ],
           "lane": ""
         }
       ]
+    },
+    {
+      "contractVersion": 1,
+      "id": "yangjiajiang",
+      "name": "杨家将",
+      "category": "literature",
+      "summary": "《宋史》说契丹人惮于延昭的威名，称他「杨六郎」；写到他的下一代，只用三个字交代世系：「子文广」。戏台也有六郎和文广，两人之间却隔出了一代。",
+      "tags": [
+        "北宋",
+        "杨家将戏",
+        "陈家谷"
+      ],
+      "featuredOrder": 30,
+      "listType": "traditional",
+      "dynasties": [
+        "song"
+      ],
+      "memberSearchTerms": [
+        "杨业",
+        "杨继业",
+        "杨崇贵",
+        "杨无敌",
+        "杨延昭",
+        "杨延朗",
+        "杨六郎",
+        "杨文广",
+        "仲容",
+        "潘美",
+        "潘仲询",
+        "韩国公潘美",
+        "郑王潘美"
+      ],
+      "memberCount": 3,
+      "featuredMembers": []
     }
   ],
   "sources": [

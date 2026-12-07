@@ -14,6 +14,8 @@ birthAccuracy: approx
 birthNote: 本传未载生年，据显庆六年卒时年五十六虚岁逆推。
 death: 661
 deathAccuracy: exact
+activePlaces:
+  - changan
 title: 三藏法师，西行取经，译经千卷
 tags:
   - 唐
@@ -34,6 +36,14 @@ works:
     sources:
       - work: 旧唐书
         part: 卷191·列传第一百四十一 僧玄奘
+        kind: classic
+  - id: xuan-zang-bo-re-bo-luo-mi-duo-xin-jing
+    title: 般若波罗蜜多心经
+    kind: book
+    note: 玄奘译，一卷。《宋史》在题首「般若」前多一「波」字。
+    sources:
+      - work: 宋史
+        part: 卷205·艺文志四
         kind: classic
 experiences:
   - id: zhenguan-1-xi-xing

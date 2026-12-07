@@ -15,6 +15,10 @@ birthNote: 本传不载生年，生年无可考；嘉靖二十三年（1544）�
 death: 1577
 deathAccuracy: exact
 deathNote: 本传作「綸三疏乞罷，優詔留之。五年卒官」`raw/明/明史/卷222.md:34`；「五年」承万历纪年，即万历五年（1577），原典明载卒年，非据享龄逆推。
+activePlaces:
+  - nanjing
+  - beijing
+  - shanhaiguan
 title: 抗倭名将，与戚继光齐名
 tags:
   - 明

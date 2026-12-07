@@ -16,6 +16,8 @@ birthNote: 本传云遇害「時年五十六」，通鉴卷65系弃市于建安�
 death: 208
 deathAccuracy: exact
 deathNote: 通鉴卷65系「壬子，太中大夫孔融棄市」于建安十三年（208）；本传云下狱弃市，时年五十六。
+activePlaces:
+  - luoyang
 title: 孔子二十世孙，北海相、少府，为曹操所杀
 tags:
   - 东汉
@@ -65,6 +67,17 @@ works:
     sources:
       - work: 隋书
         part: 卷32·经籍志
+        kind: classic
+  - id: kong-rong-jian-mi-heng-biao
+    title: 荐祢衡表
+    kind: prose
+    note: 孔融上疏荐祢衡，称其过目能诵、闻言不忘。《后汉书》载表文，《隋书》引作孔文举《荐祢衡表》。
+    sources:
+      - work: 后汉书
+        part: 卷80下·文苑列传祢衡
+        kind: classic
+      - work: 隋书
+        part: 卷42·李德林传
         kind: classic
 experiences:
   - id: cang-zhang-jian

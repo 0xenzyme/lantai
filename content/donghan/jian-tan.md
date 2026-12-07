@@ -15,6 +15,9 @@ birthNote: 本传只记字籍乡里与吏历，不载生年，生年不可考。
 death: 50
 deathAccuracy: exact
 deathNote: 本传明载「二十六年，卒」，即建武二十六年（50）。
+activePlaces:
+  - luoyang
+  - yecheng
 title: 云台将，晨开上东门降朱鲔
 tags:
   - 东汉

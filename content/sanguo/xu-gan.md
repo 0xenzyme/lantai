@@ -14,6 +14,8 @@ birthAccuracy: unknown
 death: 217
 deathAccuracy: exact
 deathNote: 本传「幹、琳、瑒、楨二十二年卒」，death 系建安二十二年（217）。
+activePlaces:
+  - yecheng
 title: 建安七子之一，著《中论》
 tags:
   - 三国
@@ -37,6 +39,46 @@ works:
     sources:
       - work: 三国志
         part: 魏书·王卫二刘傅传
+        kind: classic
+  - id: xu-gan-xuan-yuan-fu
+    title: 玄猿赋
+    kind: prose
+    note: 曹丕评徐干辞赋时列举此篇，原文题作「玄猨」。
+    sources:
+      - work: 三国志
+        part: 卷21·王粲传注引《典论》
+        kind: classic
+  - id: xu-gan-lou-zhi-fu
+    title: 漏卮赋
+    kind: prose
+    note: 《典论》列入徐干所长的四篇辞赋，原文作「漏巵」。
+    sources:
+      - work: 三国志
+        part: 卷21·王粲传注引《典论》
+        kind: classic
+  - id: xu-gan-yuan-shan-fu
+    title: 圆扇赋
+    kind: prose
+    note: 曹丕举此篇与《橘赋》等并论。
+    sources:
+      - work: 三国志
+        part: 卷21·王粲传注引《典论》
+        kind: classic
+  - id: xu-gan-ju-fu
+    title: 橘赋
+    kind: prose
+    note: 曹丕举徐干咏橘之赋，与王粲的辞赋相提并论。
+    sources:
+      - work: 三国志
+        part: 卷21·王粲传注引《典论》
+        kind: classic
+  - id: xu-gan-ji
+    title: 徐干集
+    kind: book
+    note: 《隋书》在别集中著录五卷。
+    sources:
+      - work: 隋书
+        part: 卷35·经籍志四
         kind: classic
 experiences:
   - id: junmou-wenxue

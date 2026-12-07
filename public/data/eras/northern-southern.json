@@ -104,6 +104,11 @@
         "bei"
       ],
       "gender": "male",
+      "birthPlaceId": "datong",
+      "activePlaces": [
+        "datong",
+        "luoyang"
+      ],
       "lane": ""
     },
     {
@@ -422,8 +427,73 @@
       ]
     }
   ],
-  "collections": [],
-  "collectionRecords": [],
+  "collections": [
+    "gaige-huangdi",
+    "gudai-kexuejia"
+  ],
+  "collectionRecords": [
+    {
+      "contractVersion": 1,
+      "id": "gaige-huangdi",
+      "name": "改革中的皇帝",
+      "category": "politics",
+      "summary": "同是防止封国坐大，秦始皇不肯再立诸侯王，汉武帝却让更多王子受封。北魏和北宋的两次改制，则可从一户人家领多少田、要不要亲身服役读起。",
+      "featuredOrder": 47,
+      "listType": "curated",
+      "dynasties": [
+        "qin",
+        "western-han",
+        "northern-southern",
+        "song"
+      ],
+      "memberSearchTerms": [
+        "嬴政",
+        "秦王政",
+        "秦始皇",
+        "刘彻",
+        "汉武帝",
+        "孝武皇帝",
+        "世宗",
+        "元宏",
+        "孝文帝元宏",
+        "拓跋宏",
+        "孝文帝",
+        "赵顼",
+        "宋神宗",
+        "赵仲鍼"
+      ],
+      "memberCount": 4,
+      "featuredMembers": []
+    },
+    {
+      "contractVersion": 1,
+      "id": "gudai-kexuejia",
+      "name": "古代科学家",
+      "category": "thought",
+      "summary": "地动仪落了铜丸，京师却无人觉得地动，该信哪一边？从史书所记的陇西驿报，到徐光启面对的一次日食失算，五个事例各有可以核对的凭据。",
+      "featuredOrder": 45,
+      "listType": "curated",
+      "dynasties": [
+        "eastern-han",
+        "northern-southern",
+        "song",
+        "yuan",
+        "ming"
+      ],
+      "memberSearchTerms": [
+        "张衡",
+        "张平子",
+        "祖冲之",
+        "祖文远",
+        "沈括",
+        "沈存中",
+        "郭守敬",
+        "徐光启"
+      ],
+      "memberCount": 5,
+      "featuredMembers": []
+    }
+  ],
   "sources": [
     {
       "work": "魏书",

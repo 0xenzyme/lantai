@@ -15,6 +15,11 @@ birthAccuracy: approx
 birthNote: 史无生年明文。本传云太元二年夏四月薨，时年七十一；通鉴系于魏嘉平四年（252）夏四月。据享年逆推为182，故为约略。
 death: 252
 deathAccuracy: exact
+activePlaces:
+  - suzhou
+  - zhenjiang
+  - wuchang
+  - nanjing
 title: 吴大帝，赤壁抗曹，晚年嫌忌
 tags:
   - 三国

@@ -12,6 +12,11 @@
     "ming"
   ],
   "gender": "male",
+  "birthPlaceId": "suzhou",
+  "activePlaces": [
+    "suzhou",
+    "nanjing"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -23,7 +28,102 @@
   ],
   "relations": [],
   "events": [],
-  "collections": [],
+  "collections": [
+    "jiangnan-sida-caizi"
+  ],
+  "works": [
+    {
+      "id": "zhu-yunming-zhushi-jilue",
+      "title": "祝氏集略",
+      "kind": "book",
+      "note": "别集三十卷。",
+      "sources": [
+        {
+          "work": "明史",
+          "part": "卷99·艺文四",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "zhu-yunming-xiaoji",
+      "title": "小集",
+      "kind": "book",
+      "note": "七卷，与《祝氏集略》分别著录。",
+      "sources": [
+        {
+          "work": "明史",
+          "part": "卷99·艺文四",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "zhu-yunming-jiuchao-yeji",
+      "title": "九朝野记",
+      "kind": "book",
+      "note": "四卷。",
+      "sources": [
+        {
+          "work": "明史",
+          "part": "卷97·艺文二",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "zhu-yunming-jianghai-jianquji",
+      "title": "江海歼渠记",
+      "kind": "book",
+      "note": "一卷，记刘六、刘七、赵风子事。",
+      "sources": [
+        {
+          "work": "明史",
+          "part": "卷97·艺文二",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "zhu-yunming-sucai-xiaozuan",
+      "title": "苏材小纂",
+      "kind": "book",
+      "note": "六卷。",
+      "sources": [
+        {
+          "work": "明史",
+          "part": "卷97·艺文二",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "zhu-yunming-qianwenji",
+      "title": "前闻记",
+      "kind": "book",
+      "note": "一卷。",
+      "sources": [
+        {
+          "work": "明史",
+          "part": "卷98·艺文三",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "zhu-yunming-dushu-biji",
+      "title": "读书笔记",
+      "kind": "book",
+      "note": "一卷。",
+      "sources": [
+        {
+          "work": "明史",
+          "part": "卷98·艺文三",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
       "work": "明史",

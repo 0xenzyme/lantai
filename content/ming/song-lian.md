@@ -16,6 +16,8 @@ birthNote: 本传不载生年。本传系其卒于安置茂州（洪武十三年
 death: 1381
 deathAccuracy: approx
 deathNote: 本传不直书卒年，系于「十三年，长孙慎坐胡惟庸党，帝欲置濂死。皇后太子力救，乃安置茂州」之「其明年，卒于夔，年七十二」，即洪武十四年（1381）。
+activePlaces:
+  - nanjing
 title: 明初文章第一
 tags:
   - 明

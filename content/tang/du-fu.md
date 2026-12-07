@@ -16,6 +16,14 @@ birthNote: 两唐书不载生年。旧唐书本传作永泰二年（766）卒于
 death: 766
 deathAccuracy: disputed
 deathNote: 卒年两书异说：旧唐书本传作永泰二年（766）啗牛肉白酒、一夕而卒于耒阳；新唐书本传作大历中、不系年，俱载年五十九。death 取旧唐书永泰二年（766）。
+activePlaces:
+  - luoyang
+  - kaifeng
+  - changan
+  - fengxiang
+  - chengdu
+  - baidicheng
+  - changsha
 title: 诗圣，历经安史之乱，检校工部员外郎
 tags:
   - 唐
@@ -97,6 +105,57 @@ works:
     sources:
       - work: 旧唐书
         part: 卷190下·列传第一百四十下 文苑下 杜甫传
+        kind: classic
+  - id: du-fu-xin-an-li
+    title: 新安吏
+    kind: poetry
+    note: 白居易论杜诗的讽谕之作，与《石壕吏》《潼关吏》并举，文中简称《新安》。
+    sources:
+      - work: 旧唐书
+        part: 卷166·白居易传
+        kind: classic
+  - id: du-fu-tong-guan-li
+    title: 潼关吏
+    kind: poetry
+    note: 白居易致元稹书论诗，以此篇为杜甫写时事之例。
+    sources:
+      - work: 旧唐书
+        part: 卷166·白居易传
+        kind: classic
+  - id: du-fu-sai-lu-zi
+    title: 塞芦子
+    kind: poetry
+    note: 白居易论杜诗时以所咏关名举此篇，称《芦子关》。
+    sources:
+      - work: 旧唐书
+        part: 卷166·白居易传
+        kind: classic
+  - id: du-fu-liu-hua-men
+    title: 留花门
+    kind: poetry
+    note: 白居易举杜甫关切时事的诗篇，简称此篇为《花门》。
+    sources:
+      - work: 旧唐书
+        part: 卷166·白居易传
+        kind: classic
+  - id: du-fu-ba-ai-shi
+    title: 八哀诗
+    kind: poetry
+    note: 组诗中有哀悼李邕之作；《新唐书》在李邕本传明记其篇名。
+    sources:
+      - work: 新唐书
+        part: 卷202·李邕传
+        kind: classic
+  - id: du-fu-san-da-li-fu
+    title: 三大礼赋
+    kind: prose
+    note: 杜甫因玄宗朝献太清宫、享庙、郊祀而进赋三篇，获召试文章。
+    sources:
+      - work: 旧唐书
+        part: 卷190下·杜甫传
+        kind: classic
+      - work: 新唐书
+        part: 卷201·杜审言传附杜甫
         kind: classic
 experiences:
   - id: liangsong-tongyou

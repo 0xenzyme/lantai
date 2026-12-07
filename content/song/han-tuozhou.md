@@ -14,6 +14,8 @@ birth: 1152
 birthAccuracy: exact
 death: 1207
 deathAccuracy: exact
+activePlaces:
+  - hangzhou
 title: 定策专权与开禧北伐平章军国事
 tags:
   - 宋

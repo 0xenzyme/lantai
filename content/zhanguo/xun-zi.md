@@ -15,6 +15,8 @@ birthNote: 本传不载生年；前313年沿用旧稿推定约数，不能视为
 death: -238
 deathAccuracy: approx
 deathNote: 《史記·孟子荀卿列傳》记春申君死后荀卿被废、家兰陵、著述而卒；前238年为春申君死的活动下限，并非荀卿实际卒年，旧稿数值暂留作轴上约位。
+activePlaces:
+  - linzi
 title: 稷下祭酒，楚兰陵令
 tags:
   - 性恶
@@ -50,6 +52,38 @@ works:
         kind: classic
       - work: 荀子
         part: 荀子序
+        kind: classic
+  - id: xunzi-quan-xue
+    title: 劝学
+    kind: prose
+    note: 《荀子》分篇。篇首说学习不可停止，以青出于蓝、冰寒于水为喻。
+    sources:
+      - work: 荀子
+        part: 勸學篇
+        kind: classic
+  - id: xunzi-tian-lun
+    title: 天论
+    kind: prose
+    note: 《荀子》分篇。以天行有常立论，分辨天时与人治各自的作用。
+    sources:
+      - work: 荀子
+        part: 天論篇
+        kind: classic
+  - id: xunzi-jie-bi
+    title: 解蔽
+    kind: prose
+    note: 《荀子》分篇。从人容易拘于一端说起，辨析偏见如何遮蔽对全局的判断。
+    sources:
+      - work: 荀子
+        part: 解蔽篇
+        kind: classic
+  - id: xunzi-xing-e
+    title: 性恶
+    kind: prose
+    note: 《荀子》分篇。区分天性与后天作为，论证人须经师法礼义才能养成善行。
+    sources:
+      - work: 荀子
+        part: 性惡篇
         kind: classic
 experiences:
   - id: xunzi-qi

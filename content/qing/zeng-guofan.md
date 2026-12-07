@@ -16,6 +16,8 @@ birth: 1811
 birthAccuracy: exact
 death: 1872
 deathAccuracy: exact
+activePlaces:
+  - changsha
 title: 湘军创立
 tags:
   - 清

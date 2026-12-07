@@ -14,6 +14,11 @@ birth: 1835
 birthAccuracy: exact
 death: 1908
 deathAccuracy: exact
+activePlaces:
+  - beijing
+  - datong
+  - taiyuan
+  - changan
 title: 垂帘听政
 tags:
   - 清

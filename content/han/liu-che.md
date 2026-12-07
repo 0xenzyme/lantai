@@ -14,6 +14,11 @@ birthAccuracy: disputed
 birthNote: 生年有前 156、前 157 两说
 death: -87
 deathAccuracy: exact
+activePlaces:
+  - changan
+  - fengxiang
+  - xingyang
+  - luoyang
 title: 汉武帝，罢黜百家，北击匈奴，开疆拓土
 tags:
   - 西汉

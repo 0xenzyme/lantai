@@ -11,8 +11,12 @@ categories:
 primary: monarch
 birth: 407
 birthAccuracy: exact
+birthPlaceId: zhenjiang
 death: 453
 deathAccuracy: exact
+activePlaces:
+  - jiangling
+  - nanjing
 title: 宋文帝，元嘉之治，北伐三败
 tags:
   - 南朝

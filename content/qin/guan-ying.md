@@ -13,6 +13,11 @@ primary: general
 birthAccuracy: unknown
 death: -176
 deathAccuracy: exact
+activePlaces:
+  - xingyang
+  - linzi
+  - datong
+  - changan
 title: 汉颍阴侯，骑兵名将，后为丞相
 tags:
   - 汉初

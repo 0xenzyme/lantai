@@ -13,6 +13,11 @@ birthAccuracy: unknown
 death: -243
 deathAccuracy: exact
 deathNote: 《史記·魏世家》安釐王三十一年記秦王政初立，三十四年記安釐王與無忌同歲卒；《資治通鑑·卷006》秦王政元年標前246年、四年標前243年，故定前243年。《魏公子列傳》僅記無忌病酒而卒。
+activePlaces:
+  - kaifeng
+  - yecheng
+  - handan
+  - hanguguan
 title: 信陵君，窃符救赵、率五国兵破秦
 tags:
   - 魏国

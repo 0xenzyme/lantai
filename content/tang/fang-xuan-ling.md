@@ -12,9 +12,12 @@ primary: chancellor
 birth: 579
 birthAccuracy: disputed
 birthNote: 生年由卒年逆推：《旧唐书》本传云「寻薨，年七十」，为579年；《新唐书》本传作「薨，年七十一」，为578年，两说并存，今从《旧唐书》。
+birthPlaceId: linzi
 death: 648
 deathAccuracy: exact
 deathNote: 本纪系贞观二十二年（648）秋七月癸卯，《新唐书》本纪、宰相表与《资治通鉴》并同；《旧唐书》本传叙幸玉华宫作「二十三年」，与本纪不合，不取。
+activePlaces:
+  - changan
 title: 尚书左仆射，房谋杜断，贞观之相
 tags:
   - 唐

@@ -16,6 +16,14 @@ birthAccuracy: approx
 birthNote: 《旧唐书·高适传》未载生年，后世考证约为长安四年（704）。
 death: 765
 deathAccuracy: exact
+activePlaces:
+  - kaifeng
+  - shangqiu
+  - hexi
+  - wuwei
+  - tongguan
+  - chengdu
+  - yangzhou
 title: 散骑常侍、渤海县侯，盛唐边塞诗派宗师，沉雄壮烈官至方伯
 tags:
   - 唐

@@ -14,6 +14,8 @@ birthAccuracy: unknown
 death: 217
 deathAccuracy: exact
 deathNote: 本传「幹、琳、瑒、楨二十二年卒」，death 系建安二十二年（217）。
+activePlaces:
+  - yecheng
 title: 建安七子之一，五官将文学
 tags:
   - 三国
@@ -34,6 +36,14 @@ works:
     sources:
       - work: 文选
         part: 卷二十·公宴·应德琏《侍五官中郎将建章台集诗》
+        kind: classic
+  - id: ying-yang-ji
+    title: 应玚集
+    kind: book
+    note: 《隋书》录一卷，注明梁时有五卷本。
+    sources:
+      - work: 隋书
+        part: 卷35·经籍志四
         kind: classic
 experiences:
   - id: qi-zi-you-shan

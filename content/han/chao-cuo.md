@@ -16,6 +16,9 @@ birthNote: 生年无确载，前 200 为通行推定约数。
 death: -154
 deathAccuracy: approx
 deathNote: 卒于前 154 年吴楚七国乱起后，朝服斩于东市；取其年，月日史无明文。
+activePlaces:
+  - changan
+  - jinan
 title: 汉景帝御史大夫，削藩策的推行者
 tags:
   - 西汉

@@ -15,6 +15,9 @@ birthNote: 本传不载生年与寿数，生年无据，不立推算整数。
 death: 58
 deathAccuracy: exact
 deathNote: 《后汉书》本传：宫永平元年卒，谥曰湣侯。永平元年即公元58年。
+activePlaces:
+  - chengdu
+  - jiangling
 title: 云台将，沈水破蜀，质朴敢谏
 tags:
   - 东汉

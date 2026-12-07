@@ -15,6 +15,11 @@ birthNote: 本传但载「大观元年，卒于润州，年七十二」，未书
 death: 1107
 deathAccuracy: exact
 deathNote: 本传明载大观元年卒于润州；徽宗纪书「八月乙卯，曾布卒」，大观元年即1107年。
+activePlaces:
+  - kaifeng
+  - changsha
+  - guangzhou
+  - zhenjiang
 title: 曾巩之弟，徽宗初独相，谥文肃
 tags:
   - 宋

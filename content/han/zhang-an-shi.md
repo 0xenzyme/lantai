@@ -13,6 +13,8 @@ primary: chancellor
 birthAccuracy: unknown
 death: -62
 deathAccuracy: exact
+activePlaces:
+  - changan
 title: 张汤之子，麒麟阁功臣之首
 tags:
   - 西汉

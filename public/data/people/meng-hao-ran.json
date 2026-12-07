@@ -26,6 +26,12 @@
     "tang"
   ],
   "gender": "male",
+  "birthPlaceId": "xiangyang",
+  "activePlaces": [
+    "xiangyang",
+    "changan",
+    "jiangling"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -87,7 +93,9 @@
     }
   ],
   "events": [],
-  "collections": [],
+  "collections": [
+    "shengtang-shiren"
+  ],
   "aliases": [
     "孟浩然",
     "孟襄阳",
@@ -129,6 +137,32 @@
         {
           "work": "新唐书",
           "part": "卷60·志第五十 艺文四",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "meng-hao-ran-sui-mu-gui-nan-shan",
+      "title": "岁暮归南山",
+      "kind": "poetry",
+      "note": "本传记孟浩然在玄宗面前自诵此诗，引「不才明主弃」一句，未录篇题。",
+      "sources": [
+        {
+          "work": "新唐书",
+          "part": "卷203·孟浩然传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "meng-hao-ran-shi-ji",
+      "title": "孟浩然诗集",
+      "kind": "book",
+      "note": "《新唐书》著录三卷，并记宜城王士源编次其诗，分为七类。",
+      "sources": [
+        {
+          "work": "新唐书",
+          "part": "卷060·艺文志四",
           "kind": "classic"
         }
       ]

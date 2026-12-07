@@ -12,9 +12,13 @@ categories:
 primary: diplomat
 birthAccuracy: unknown
 birthNote: 生年不详。死时年二十余，卒于元鼎五年（前 112），据此上推约生于前 133 年前后，史无明载。
+birthPlaceId: jinan
 death: -112
 deathAccuracy: exact
 deathNote: 《汉书·严朱吾丘主父徐严终王贾传》元鼎五年（前 112）使南越，「越相吕嘉不欲内属，发兵攻杀其王，及汉使者皆死」；「军死时年二十余，故世谓之终童」。
+activePlaces:
+  - hanguguan
+  - changan
 title: 终童请缨，死于南越
 tags:
   - 武帝

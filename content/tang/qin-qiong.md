@@ -11,8 +11,12 @@ categories:
   - founding
 primary: general
 birthAccuracy: unknown
+birthPlaceId: jinan
 death: 638
 deathAccuracy: exact
+activePlaces:
+  - xingyang
+  - changan
 title: 胡国公，骁勇善马槊，晚岁多病
 tags:
   - 唐

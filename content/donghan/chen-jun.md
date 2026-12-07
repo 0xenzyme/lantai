@@ -14,6 +14,9 @@ birthAccuracy: unknown
 death: 47
 deathAccuracy: exact
 deathNote: 本传书「二十三年卒」，系建武二十三年（公元47年）；生年本传与《资治通鉴》均不载，留空。
+activePlaces:
+  - xingyang
+  - jinan
 title: 云台将，强弩困贼坚壁之策
 tags:
   - 东汉

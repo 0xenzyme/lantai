@@ -11,8 +11,11 @@ categories:
 primary: monarch
 birth: 1470
 birthAccuracy: exact
+birthPlaceId: beijing
 death: 1505
 deathAccuracy: exact
+activePlaces:
+  - beijing
 title: 弘治中兴
 tags:
   - 明

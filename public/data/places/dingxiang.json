@@ -13,7 +13,7 @@
   ],
   "summary": "汉代阴山南麓边郡，卫青元朔、元狩年间数度出师击匈奴之出塞总集结地。",
   "eventCount": 2,
-  "personCount": 11,
+  "personCount": 13,
   "dynasties": [
     "western-han",
     "tang"
@@ -173,10 +173,16 @@
           "han"
         ],
         "gender": "male",
+        "birthPlaceId": "hanzhong",
+        "activePlaces": [
+          "changan",
+          "dingxiang"
+        ],
         "lane": ""
       },
       "roles": [
-        "experience"
+        "experience",
+        "origin"
       ],
       "sampleNote": "从卫青击匈奴，知水草处，封博望侯",
       "sampleYear": -123
@@ -277,11 +283,18 @@
           "han"
         ],
         "gender": "male",
+        "activePlaces": [
+          "changan",
+          "daijun",
+          "dingxiang",
+          "mobei"
+        ],
         "lane": ""
       },
       "roles": [
         "event",
-        "experience"
+        "experience",
+        "origin"
       ],
       "sampleNote": "漠北失道，不愿对刀笔吏自刎",
       "sampleYear": -119
@@ -314,6 +327,12 @@
           "han"
         ],
         "gender": "male",
+        "activePlaces": [
+          "changan",
+          "fengxiang",
+          "xingyang",
+          "luoyang"
+        ],
         "lane": ""
       },
       "roles": [
@@ -350,11 +369,17 @@
           "han"
         ],
         "gender": "male",
+        "activePlaces": [
+          "changan",
+          "dingxiang",
+          "mobei"
+        ],
         "lane": ""
       },
       "roles": [
         "event",
-        "experience"
+        "experience",
+        "origin"
       ],
       "sampleNote": "漠北围单于，追至赵信城",
       "sampleYear": -119
@@ -391,6 +416,79 @@
       ],
       "sampleNote": "遣兵大入边郡，坏汉亭障",
       "sampleYear": -102
+    },
+    {
+      "person": {
+        "id": "zhang-gongjin",
+        "name": "张公谨",
+        "display": "张公谨",
+        "birth": 594,
+        "birthAccuracy": "approx",
+        "death": 632,
+        "deathAccuracy": "disputed",
+        "birthNote": "按《资治通鉴》的卒年632及《旧唐书》本传的享年三十九，以虚岁逆推：632−39＋1＝594。《新唐书》本传作四十九岁，以同一卒年推得584；若从《贞观政要》的卒年，两种推算均后移一年。",
+        "deathNote": "《资治通鉴》卷194记贞观六年（632）四月辛卯卒，次日太宗发哀；《贞观政要》卷6将卒与发哀系于贞观七年（633）。此取《通鉴》有月日的一说。",
+        "title": "郯国公，守玄武门，向太宗陈取突厥六事",
+        "bio": "张公谨字弘慎，魏州繁水人。他原在王世充所辖洧州任长史，与刺史崔枢举城归唐。朝廷先授他邹州别驾，几经迁转，又任右武候长史。起初在唐并不知名，经李勣、尉迟敬德举荐，才进入秦王幕府。李世民准备对太子李建成动手，命人占卜吉凶。张公谨从外面进来，把龟甲抛在地上：占卜本是为了解决疑事，若事已不能停止，即使卜出不吉，又怎能因此罢手？李世民听从了他。\n\n武德九年六月四日，张公谨参与玄武门之变。李建成、李元吉死后，冯立、薛万彻、谢叔方等率东宫、齐王府兵二千人赶到。张公谨独自关上宫门，把这支人马挡在门外。事后他升左武候将军，获封定远郡公，实封一千户。贞观元年，他出任代州都督，主张设置屯田，减少往边地转运粮食的费用，此外前后上奏十余条时政得失，太宗多予采纳。\n\n贞观三年，张公谨列举东突厥可取的六项条件，先论颉利滥杀忠良、亲近小人，又论薛延陀等部各立君长，不再服从号令。突利等受到猜忌或出师失利，塞北因早霜而粮草匮乏，是第三、第四项。余下两项都关乎出兵之后的应变：颉利疏远本部，亲信他部，军临境时或有人生变；北地还有从中原迁去、已据山险自保的人，也可能出而响应。太宗命他为李靖之副。到次年唐使入颉利营议降，李靖准备趁势进兵，他却提出异议：朝廷既已许降，使者还在对方营中，如何能趁机进攻？李靖没有采纳，仍率军趋阴山。唐使唐俭脱身而归。\n\n东突厥败后，太宗以玺书慰劳张公谨，进封邹国公。他转任襄州都督，本传记他在当地施行惠政，最后卒于任上。太宗要为他举哀，有司以辰日忌哭相劝，太宗认为君臣间也有父子之情，悲痛出于内心，不应因日子而回避，仍然举哀。朝廷赠张公谨左骁卫大将军，谥襄。贞观十三年追改封郯国公，后以郯襄公列名凌烟阁。永徽年间再追赠荆州都督。长子张大象继承爵位，后任户部侍郎。",
+        "tags": [
+          "唐",
+          "凌烟阁功臣"
+        ],
+        "categories": [
+          "general",
+          "strategist"
+        ],
+        "primary": "general",
+        "polity": [
+          "tang"
+        ],
+        "gender": "male",
+        "activePlaces": [
+          "dingxiang"
+        ],
+        "lane": ""
+      },
+      "roles": [
+        "origin"
+      ],
+      "sampleNote": "按《资治通鉴》的卒年632及《旧唐书》本传的享年三十九，以虚岁逆推：632−39＋1＝594。《新唐书》本传作四十九岁，以同一卒年推得584；若从《贞观政要》的卒年，两种推算均后移一年。",
+      "sampleYear": 594
+    },
+    {
+      "person": {
+        "id": "pei-xing-jian",
+        "name": "裴行俭",
+        "display": "裴行俭",
+        "birth": 619,
+        "birthAccuracy": "approx",
+        "death": 682,
+        "deathAccuracy": "exact",
+        "birthNote": "本传唯记永淳元年四月卒年六十四，生年据此逆推，非原文明载。",
+        "title": "金牙道大总管，未行而卒",
+        "bio": "裴行俭出自绛州闻喜裴氏，祖辈受封琅邪公；父亲裴仁基陷于王世充后谋归唐，事泄遇害，唐初追赠原州都督。行俭幼凭门荫进入弘文馆，贞观中举明经，任左屯卫仓曹参军。苏定方看重他的才能，把用兵奇术尽数传授。显庆二年，他任长安县令；高宗欲废王皇后、立武昭仪时，行俭与长孙无忌、褚遂良私下议论，遭人诬陷，左迁西州都督府长史。\n\n麟德二年，裴行俭任安西大都护，西域诸国多慕义归降。其后他回朝任司列少常伯、吏部侍郎，与李敬玄同掌选举十余年，时称“裴李”；他创设长名姓历榜、铨注等办法，也厘定州县升降与官资高下，后来沿作制度。高宗知道他擅长草书，曾命他在绢上抄写《文选》，阅后称善并赐帛五百段。\n\n仪凤二年，十姓可汗阿史那都支与李遮匐煽动部落，并联结吐蕃。裴行俭借册立波斯王子之名出使，途经莫贺延碛遇风沙，停营致祭后找到水草；抵西州后，他声称暑热难行，待秋凉再发，暗中借畋猎操练随行兵众。数日后他倍道进军，出其不意擒获都支，又劝降李遮匐。此役使西突厥部众归服，高宗廷劳其功，授礼部尚书、兼检校右卫大将军。\n\n调露元年阿史德温傅叛乱，裴行俭受命为定襄道行军大总管，统率各路大军，唐代出师规模空前。他以粮车设伏，击溃来抢粮的敌军；扎营后又命全军移往高处，夜间暴雨使旧营积水丈余，众将方知判断之准。翌年他用反间使阿史那伏念与温傅猜疑，伏念终于缚温傅投降；此前伏念所部也有数十万之众，行俭仍令诸军严阵等待，不因烟尘骤起而乱，判断来者果是押送温傅的降军。裴炎却说降将是被逼来降，朝廷未录裴行俭之功并处死二人，他因而称疾不出。永淳元年他奉诏讨车薄，出师未发即病卒，年六十四，谥献。史书还记他著《草字杂体》《选谱》，识拔杨炯、王勃等文士并荐举多名将领。",
+        "tags": [
+          "唐"
+        ],
+        "categories": [
+          "general"
+        ],
+        "primary": "general",
+        "polity": [
+          "tang"
+        ],
+        "gender": "male",
+        "activePlaces": [
+          "changan",
+          "dingxiang",
+          "luoyang"
+        ],
+        "lane": ""
+      },
+      "roles": [
+        "origin"
+      ],
+      "sampleNote": "本传唯记永淳元年四月卒年六十四，生年据此逆推，非原文明载。",
+      "sampleYear": 619
     },
     {
       "person": {
@@ -493,6 +591,10 @@
           "tang"
         ],
         "gender": "male",
+        "activePlaces": [
+          "changan",
+          "taiyuan"
+        ],
         "lane": ""
       },
       "roles": [
@@ -528,17 +630,24 @@
           "tang"
         ],
         "gender": "male",
+        "activePlaces": [
+          "dingxiang",
+          "luoyang",
+          "wuwei"
+        ],
         "lane": ""
       },
       "roles": [
-        "experience"
+        "experience",
+        "origin"
       ],
       "sampleNote": "从李靖袭定襄，二百骑乘雾破颉利牙帐",
       "sampleYear": 630
     }
   ],
   "collections": [
-    "xi-han-ming-jiang"
+    "xi-han-ming-jiang",
+    "tangchu-mingjiang"
   ],
   "collectionRecords": [
     {
@@ -597,6 +706,11 @@
             "han"
           ],
           "gender": "male",
+          "activePlaces": [
+            "changan",
+            "dingxiang",
+            "mobei"
+          ],
           "lane": ""
         },
         {
@@ -654,9 +768,44 @@
             "han"
           ],
           "gender": "male",
+          "activePlaces": [
+            "changan",
+            "daijun",
+            "dingxiang",
+            "mobei"
+          ],
           "lane": ""
         }
       ]
+    },
+    {
+      "contractVersion": 1,
+      "id": "tangchu-mingjiang",
+      "name": "唐初名将",
+      "category": "military",
+      "summary": "李靖出击东突厥时，苏定方领前锋，李勣守住碛口。到高宗朝，苏定方已能独当一路，薛仁贵也在攻下扶余城后与李勣会师。",
+      "featuredOrder": 42,
+      "listType": "curated",
+      "dynasties": [
+        "tang"
+      ],
+      "memberSearchTerms": [
+        "李靖",
+        "李药师",
+        "卫国公",
+        "徐世勣",
+        "李勣",
+        "徐懋功",
+        "英国公",
+        "苏定方",
+        "苏烈",
+        "邢国公",
+        "薛仁贵",
+        "薛礼",
+        "平阳郡公"
+      ],
+      "memberCount": 4,
+      "featuredMembers": []
     }
   ],
   "eraBreakdown": [

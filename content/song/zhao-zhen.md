@@ -13,6 +13,8 @@ birth: 1010
 birthAccuracy: exact
 death: 1063
 deathAccuracy: exact
+activePlaces:
+  - kaifeng
 title: 宋仁宗，宽厚恭俭与庆历之治
 tags:
   - 宋

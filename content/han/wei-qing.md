@@ -14,6 +14,10 @@ birthAccuracy: unknown
 birthNote: 生年不详
 death: -106
 deathAccuracy: exact
+activePlaces:
+  - changan
+  - dingxiang
+  - mobei
 title: 西汉大司马大将军，长平侯，七出击匈奴
 tags:
   - 西汉

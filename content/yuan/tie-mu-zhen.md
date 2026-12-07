@@ -17,6 +17,12 @@ birthNote: 本传不载生年，只记二十二年丁亥（1227）崩、寿六�
 death: 1227
 deathAccuracy: exact
 deathNote: 本纪系二十二年丁亥秋七月己丑，崩于萨里川哈老徒之行宫，寿六十六；元年丙寅明记为金泰和六年。
+activePlaces:
+  - mobei
+  - datong
+  - beijing
+  - hexi
+  - lingwu
 title: 成吉思汗，蒙古帝国的缔造者
 tags:
   - 元

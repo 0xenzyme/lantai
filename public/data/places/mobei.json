@@ -676,11 +676,18 @@
           "han"
         ],
         "gender": "male",
+        "activePlaces": [
+          "changan",
+          "daijun",
+          "dingxiang",
+          "mobei"
+        ],
         "lane": ""
       },
       "roles": [
         "event",
-        "experience"
+        "experience",
+        "origin"
       ],
       "sampleNote": "漠北失道，不愿对刀笔吏自刎",
       "sampleYear": -119
@@ -713,6 +720,12 @@
           "han"
         ],
         "gender": "male",
+        "activePlaces": [
+          "changan",
+          "fengxiang",
+          "xingyang",
+          "luoyang"
+        ],
         "lane": ""
       },
       "roles": [
@@ -749,11 +762,17 @@
           "han"
         ],
         "gender": "male",
+        "activePlaces": [
+          "changan",
+          "dingxiang",
+          "mobei"
+        ],
         "lane": ""
       },
       "roles": [
         "event",
-        "experience"
+        "experience",
+        "origin"
       ],
       "sampleNote": "漠北围单于，追至赵信城",
       "sampleYear": -119
@@ -818,6 +837,9 @@
           "han"
         ],
         "gender": "male",
+        "activePlaces": [
+          "luoyang"
+        ],
         "lane": ""
       },
       "roles": [
@@ -988,11 +1010,19 @@
           "yuan"
         ],
         "gender": "male",
+        "activePlaces": [
+          "mobei",
+          "datong",
+          "beijing",
+          "hexi",
+          "lingwu"
+        ],
         "lane": ""
       },
       "roles": [
         "event",
-        "experience"
+        "experience",
+        "origin"
       ],
       "sampleNote": "即皇帝位，号成吉思皇帝",
       "sampleYear": 1206
@@ -1120,6 +1150,10 @@
           "yuan"
         ],
         "gender": "male",
+        "activePlaces": [
+          "beijing",
+          "dali"
+        ],
         "lane": ""
       },
       "roles": [
@@ -1153,11 +1187,19 @@
           "ming"
         ],
         "gender": "male",
+        "activePlaces": [
+          "beijing",
+          "jinan",
+          "zhenjiang",
+          "nanjing",
+          "mobei"
+        ],
         "lane": ""
       },
       "roles": [
         "event",
-        "experience"
+        "experience",
+        "origin"
       ],
       "sampleNote": "永乐北征",
       "sampleYear": 1410
@@ -1211,10 +1253,22 @@
           "qing"
         ],
         "gender": "male",
+        "birthPlaceId": "beijing",
+        "activePlaces": [
+          "beijing",
+          "mobei",
+          "qufu",
+          "yangzhou",
+          "zhenjiang",
+          "suzhou",
+          "hangzhou",
+          "nanjing"
+        ],
         "lane": ""
       },
       "roles": [
-        "event"
+        "event",
+        "origin"
       ],
       "sampleNote": "噶尔丹之役",
       "sampleYear": 1690
@@ -1302,6 +1356,11 @@
             "qin"
           ],
           "gender": "male",
+          "birthPlaceId": "handan",
+          "activePlaces": [
+            "xianyang",
+            "fengxiang"
+          ],
           "lane": ""
         },
         {
@@ -1331,6 +1390,13 @@
             "han"
           ],
           "gender": "male",
+          "activePlaces": [
+            "xianyang",
+            "hanzhong",
+            "xingyang",
+            "gaixia",
+            "changan"
+          ],
           "lane": ""
         },
         {
@@ -1357,6 +1423,9 @@
             "sui"
           ],
           "gender": "male",
+          "activePlaces": [
+            "changan"
+          ],
           "lane": ""
         },
         {
@@ -1385,6 +1454,12 @@
             "song"
           ],
           "gender": "male",
+          "birthPlaceId": "luoyang",
+          "activePlaces": [
+            "kaifeng",
+            "taiyuan",
+            "luoyang"
+          ],
           "lane": ""
         },
         {
@@ -1416,6 +1491,11 @@
             "ming"
           ],
           "gender": "male",
+          "activePlaces": [
+            "nanjing",
+            "nanchang",
+            "poyanghu"
+          ],
           "lane": ""
         }
       ]
@@ -1476,6 +1556,11 @@
             "han"
           ],
           "gender": "male",
+          "activePlaces": [
+            "changan",
+            "dingxiang",
+            "mobei"
+          ],
           "lane": ""
         },
         {
@@ -1533,6 +1618,12 @@
             "han"
           ],
           "gender": "male",
+          "activePlaces": [
+            "changan",
+            "daijun",
+            "dingxiang",
+            "mobei"
+          ],
           "lane": ""
         }
       ]

@@ -15,6 +15,10 @@ birthNote: 本传开篇只记字籍乡里与所学，不载生年，生年不可
 death: 34
 deathAccuracy: exact
 deathNote: 本传建武九年春祭遵卒后，明年夏与诸将攻落门未拔，「病发，薨于军」，谥曰节侯，即建武十年；《资治通鉴》卷四十二系于建武十年（34）夏。
+activePlaces:
+  - handan
+  - xingyang
+  - luoyang
 title: 云台将，大树将军，定关中
 tags:
   - 东汉

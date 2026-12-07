@@ -13,6 +13,9 @@ birthAccuracy: unknown
 death: 26
 deathAccuracy: exact
 deathNote: 《后汉书·光武帝纪上》建武二年九月（26）明书「驃騎大將軍景丹薨」。
+activePlaces:
+  - changan
+  - xingyang
 title: 云台将，将渔阳突骑南下
 tags:
   - 东汉

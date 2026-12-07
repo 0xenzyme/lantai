@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -381
 deathAccuracy: exact
 deathNote: 《通鑑》安王二十一年前381年直記悼王卒；《楚世家》為悼王二十一年，故元年為前401年，二年=前400、九年=前393、十一年=前391、二十一年=前381。
+activePlaces:
+  - jiangling
 title: 楚王，任吴起变法
 tags:
   - 楚国

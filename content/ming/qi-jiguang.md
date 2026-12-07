@@ -16,6 +16,9 @@ birthNote: 明史本传不载生卒纪年。原稿嘉靖七年（1528）为后�
 death: 1588
 deathAccuracy: approx
 deathNote: 明史本传仅言「继光亦遂卒」，不载卒年。原稿1588年为据享年六十一（虚岁）逆推的通行说法，原典无明文，改标约略。
+activePlaces:
+  - fuzhou
+  - shanhaiguan
 title: 抗倭名将
 tags:
   - 明

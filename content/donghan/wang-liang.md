@@ -14,6 +14,12 @@ birthAccuracy: unknown
 death: 38
 deathAccuracy: exact
 deathNote: 本传书「十四年，卒官」，系建武十四年（38）；生年本传、《资治通鉴》均不载，留空。
+activePlaces:
+  - beijing
+  - handan
+  - yecheng
+  - luoyang
+  - jinan
 title: 云台将，以谶文拜大司空
 tags:
   - 东汉

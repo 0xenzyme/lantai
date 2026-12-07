@@ -14,6 +14,10 @@ primary: chancellor
 birthAccuracy: unknown
 death: -193
 deathAccuracy: exact
+activePlaces:
+  - xianyang
+  - hanzhong
+  - changan
 title: 汉相国，收秦图籍，镇抚关中，功第一
 tags:
   - 汉初

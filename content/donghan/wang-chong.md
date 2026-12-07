@@ -16,6 +16,8 @@ birthNote: 本传不载生年。今人据本传「年渐七十」与卒于永元
 death: 97
 deathAccuracy: approx
 deathNote: 《后汉书》仅云「年渐七十」「病卒于家」，卒年诸说不一，约在和帝永元（公元 90—105）间，今从约公元 97 年。
+activePlaces:
+  - luoyang
 title: 《论衡》作者，疾虚妄
 tags:
   - 东汉

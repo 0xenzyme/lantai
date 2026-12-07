@@ -16,11 +16,14 @@ birthNote: 原典未载生年。旧稿作1032（据卒年六十二逆推）；ra
 death: 1093
 deathAccuracy: exact
 deathNote: 元祐八年九月三日崩于崇庆宫（《宋史·礼志》卷123）；十二月己巳上谥宣仁圣烈、绍圣元年二月己酉葬永厚陵（《宋史·哲宗纪》）。
+activePlaces:
+  - kaifeng
 title: 「女中尧舜」，元祐垂帘九年
 tags:
   - 宋
 aliases:
   - 宣仁圣烈皇后
+  - 高太后
 sources:
   - work: 宋史
     part: 后妃传·宣仁圣烈高皇后

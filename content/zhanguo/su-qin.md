@@ -9,9 +9,12 @@ polity:
 categories:
   - diplomat
 birthAccuracy: unknown
+birthPlaceId: luoyang
 death: -284
 deathAccuracy: disputed
 deathNote: 《史记》将苏秦置于张仪之前，与马王堆《战国纵横家书》不合。今从战国中后期合纵于燕、约前 284 年死于齐一说。
+activePlaces:
+  - luoyang
 title: 合纵士，活动于燕昭王前后
 tags:
   - 燕国

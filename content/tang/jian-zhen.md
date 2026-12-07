@@ -12,8 +12,12 @@ primary: buddhism
 birth: 687
 birthAccuracy: approx
 birthNote: 本传只载广德元年（763）卒、春秋七十七，按虚岁逆推约为687年。
+birthPlaceId: yangzhou
 death: 763
 deathAccuracy: exact
+activePlaces:
+  - yangzhou
+  - changan
 title: 扬州大明寺僧，东渡日本传戒
 tags:
   - 唐

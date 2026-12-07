@@ -11,8 +11,11 @@ categories:
 primary: monarch
 birth: 1077
 birthAccuracy: exact
+birthPlaceId: kaifeng
 death: 1100
 deathAccuracy: exact
+activePlaces:
+  - kaifeng
 title: 宋哲宗，元祐更化与绍圣绍述
 tags:
   - 宋

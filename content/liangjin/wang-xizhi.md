@@ -16,6 +16,8 @@ birthNote: 本传未载生年；按年五十九卒及约年卒年361推算，约
 death: 361
 deathAccuracy: approx
 deathNote: 本传仅载年五十九卒，未直接系公元纪年；361年保留为约年。
+activePlaces:
+  - nanjing
 title: 右军将军，兰亭集序，书圣
 tags:
   - 东晋

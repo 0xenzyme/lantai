@@ -12,9 +12,13 @@ categories:
 primary: literature
 birthAccuracy: unknown
 birthNote: 生年不详
+birthPlaceId: chengdu
 death: -118
 deathAccuracy: approx
 deathNote: 本传不书卒年；据「相如既卒五岁，上始祭后土」（元鼎四年，前 113）上推，通行即前 118 年。
+activePlaces:
+  - chengdu
+  - changan
 title: 辞赋之宗，《子虚》《上林》
 tags:
   - 汉赋

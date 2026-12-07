@@ -14,6 +14,9 @@ birth: 1858
 birthAccuracy: exact
 death: 1927
 deathAccuracy: exact
+activePlaces:
+  - beijing
+  - shanghai
 title: 维新领袖
 tags:
   - 清

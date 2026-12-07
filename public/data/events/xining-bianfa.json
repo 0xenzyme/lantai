@@ -93,6 +93,10 @@
         "song"
       ],
       "gender": "male",
+      "activePlaces": [
+        "kaifeng",
+        "nanjing"
+      ],
       "lane": ""
     },
     {
@@ -122,6 +126,10 @@
         "song"
       ],
       "gender": "male",
+      "birthPlaceId": "kaifeng",
+      "activePlaces": [
+        "kaifeng"
+      ],
       "lane": ""
     },
     {
@@ -151,10 +159,17 @@
         "song"
       ],
       "gender": "male",
+      "activePlaces": [
+        "taiyuan",
+        "kaifeng",
+        "luoyang"
+      ],
       "lane": ""
     }
   ],
   "collections": [
-    "tang-song-ba-da-jia"
+    "tang-song-ba-da-jia",
+    "beisong-xinjiu-dangzheng",
+    "gaige-huangdi"
   ]
 }

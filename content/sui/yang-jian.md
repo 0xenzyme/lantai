@@ -14,6 +14,8 @@ birth: 541
 birthAccuracy: exact
 death: 604
 deathAccuracy: exact
+activePlaces:
+  - changan
 title: 隋文帝，代周建隋，开皇之治
 tags:
   - 隋

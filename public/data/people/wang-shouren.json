@@ -24,6 +24,13 @@
     "ming"
   ],
   "gender": "male",
+  "activePlaces": [
+    "shanhaiguan",
+    "beijing",
+    "nanjing",
+    "nanchang",
+    "hangzhou"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -208,6 +215,58 @@
         {
           "work": "明史",
           "part": "卷九十九·志第七十五·艺文四",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "wang-shouren-xiaojing-dayi",
+      "title": "孝经大义",
+      "kind": "book",
+      "note": "一卷。",
+      "sources": [
+        {
+          "work": "明史",
+          "part": "卷96·艺文一",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "wang-shouren-wujing-yishuo",
+      "title": "五经臆说",
+      "kind": "book",
+      "note": "四十六卷。",
+      "sources": [
+        {
+          "work": "明史",
+          "part": "卷96·艺文一",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "wang-shouren-guben-daxuezhu",
+      "title": "古本大学注",
+      "kind": "book",
+      "note": "一卷。",
+      "sources": [
+        {
+          "work": "明史",
+          "part": "卷96·艺文一",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "wang-shouren-yangming-zeyan",
+      "title": "阳明则言",
+      "kind": "book",
+      "note": "二卷，与《传习录》分别著录。",
+      "sources": [
+        {
+          "work": "明史",
+          "part": "卷98·艺文三",
           "kind": "classic"
         }
       ]

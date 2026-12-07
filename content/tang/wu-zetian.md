@@ -14,6 +14,9 @@ birthAccuracy: disputed
 birthNote: 享年三说并存：《资治通鉴》神龙元年作八十二、《旧唐书》作八十三、《新唐书》作八十一。正文从通鉴八十二——与通鉴系入宫于贞观十一年（637）时年十四相合，上推生年 624；旧唐书八十三上推约 623，新唐书八十一上推约 625。
 death: 705
 deathAccuracy: exact
+activePlaces:
+  - changan
+  - luoyang
 title: 则天大圣皇帝，中国唯一女皇帝
 tags:
   - 唐

@@ -23,6 +23,9 @@
     "han"
   ],
   "gender": "female",
+  "activePlaces": [
+    "luoyang"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -107,7 +110,9 @@
     }
   ],
   "events": [],
-  "collections": [],
+  "collections": [
+    "lidai-shijia"
+  ],
   "aliases": [
     "班昭",
     "曹大家",
@@ -136,6 +141,37 @@
         {
           "work": "后汉书",
           "part": "列女传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "ban-zhao-dongzheng-fu",
+      "title": "东征赋",
+      "kind": "prose",
+      "note": "《旧唐书》记张说读魏氏《南征赋》，以“曹大家《东征》”相比。《后汉书》本传载班昭号大家。",
+      "sources": [
+        {
+          "work": "旧唐书",
+          "part": "卷193·宋庭瑜妻魏氏传",
+          "kind": "classic"
+        },
+        {
+          "work": "后汉书",
+          "part": "卷84·列女传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "nvjie-fuxing",
+      "title": "妇行",
+      "kind": "prose",
+      "note": "《女诫》第四篇，分别解释妇德、妇言、妇容、妇功四项要求。",
+      "sources": [
+        {
+          "work": "后汉书",
+          "part": "卷84·列女传",
           "kind": "classic"
         }
       ]

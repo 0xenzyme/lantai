@@ -15,9 +15,13 @@ primary: science
 birth: 1562
 birthAccuracy: approx
 birthNote: 明史本传不载生年；1562（嘉靖四十一年）为现代考证通行值，非原典明文，承原稿年份保留，accuracy 由 exact 降为 approx。
+birthPlaceId: shanghai
 death: 1633
 deathAccuracy: exact
 deathNote: 本传系于崇祯五年五月入阁之后的「明年十月卒」，即崇祯六年（1633）；《庄烈帝本纪》六年「冬十月戊辰，徐光啟卒」直证互证；赠少保，谥文定。
+activePlaces:
+  - beijing
+  - shanghai
 title: 农政与西学先驱
 tags:
   - 明
@@ -78,6 +82,17 @@ works:
     sources:
       - work: 明史
         part: 艺文一·诗类
+        kind: classic
+  - id: xu-guangqi-jihe-yuanben
+    title: 几何原本
+    kind: book
+    note: 徐光启与利玛窦合译前六卷。《明史》把六卷本列在利玛窦名下，《清史稿·杜知耕传》并记两位译者。
+    sources:
+      - work: 明史
+        part: 卷98·艺文三
+        kind: classic
+      - work: 清史稿
+        part: 卷506·畴人一·杜知耕
         kind: classic
 experiences:
   - id: limadou-xixue

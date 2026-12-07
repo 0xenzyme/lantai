@@ -15,6 +15,8 @@ birth: 1231
 birthAccuracy: exact
 death: 1316
 deathAccuracy: exact
+activePlaces:
+  - beijing
 title: 天文学家，授时历
 tags:
   - 元
@@ -30,6 +32,70 @@ works:
     sources:
       - work: 元史
         part: 列传第五十一·王恂
+        kind: classic
+  - id: guo-shoujing-tuibu
+    title: 推步
+    kind: book
+    note: 七卷。王恂去世后，郭守敬整理新历的推步法，编次成书奏进。
+    sources:
+      - work: 元史
+        part: 卷164·郭守敬传
+        kind: classic
+  - id: guo-shoujing-licheng
+    title: 立成
+    kind: book
+    note: 二卷。新历颁行时立成之数尚无定稿，郭守敬整理后与《推步》一同奏进。
+    sources:
+      - work: 元史
+        part: 卷164·郭守敬传
+        kind: classic
+  - id: guo-shoujing-yixiang-fashi
+    title: 仪象法式
+    kind: book
+    note: 二卷，列入官藏测验书。
+    sources:
+      - work: 元史
+        part: 卷164·郭守敬传
+        kind: classic
+  - id: guo-shoujing-erzhi-guijingkao
+    title: 二至晷景考
+    kind: book
+    note: 二十卷，列入官藏测验书。
+    sources:
+      - work: 元史
+        part: 卷164·郭守敬传
+        kind: classic
+  - id: guo-shoujing-wuxing-xixingkao
+    title: 五星细行考
+    kind: book
+    note: 五十卷，列入官藏测验书。
+    sources:
+      - work: 元史
+        part: 卷164·郭守敬传
+        kind: classic
+  - id: guo-shoujing-gujin-jiaoshikao
+    title: 古今交食考
+    kind: book
+    note: 一卷，列入官藏测验书。
+    sources:
+      - work: 元史
+        part: 卷164·郭守敬传
+        kind: classic
+  - id: guo-shoujing-xince-wuming-zhuxing
+    title: 新测无名诸星
+    kind: book
+    note: 一卷，列入官藏测验书。
+    sources:
+      - work: 元史
+        part: 卷164·郭守敬传
+        kind: classic
+  - id: guo-shoujing-yuelikao
+    title: 月离考
+    kind: book
+    note: 一卷，列入官藏测验书。
+    sources:
+      - work: 元史
+        part: 卷164·郭守敬传
         kind: classic
 experiences:
   - id: shoushi-li-cheng

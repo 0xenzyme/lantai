@@ -15,6 +15,9 @@ birthAccuracy: unknown
 death: 647
 deathAccuracy: exact
 deathNote: 贞观二十一年正月壬辰薨。旧唐书本传年七十二，新唐书本传年七十一，不据此逆推生年。通鉴系正月辛卯临诀、壬辰薨；旧传系幸第诀别于二十年。贬安州在贞观元年八月戊戌，不在武德九年。
+activePlaces:
+  - changan
+  - chengdu
 title: 申文献公，文德皇后之舅
 tags:
   - 唐

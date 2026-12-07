@@ -12,8 +12,11 @@ categories:
 primary: monarch
 birth: 1611
 birthAccuracy: exact
+birthPlaceId: beijing
 death: 1644
 deathAccuracy: exact
+activePlaces:
+  - beijing
 title: 崇祯皇帝，明亡之君
 tags:
   - 明

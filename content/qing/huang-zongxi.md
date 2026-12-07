@@ -15,6 +15,8 @@ birth: 1610
 birthAccuracy: exact
 death: 1695
 deathAccuracy: exact
+activePlaces:
+  - beijing
 title: 明夷待访录
 tags:
   - 清

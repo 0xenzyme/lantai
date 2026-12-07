@@ -11,6 +11,9 @@ categories:
 birthAccuracy: unknown
 death: -496
 deathAccuracy: exact
+activePlaces:
+  - suzhou
+  - jiangling
 title: 吴王，破楚入郢
 tags:
   - 吴国

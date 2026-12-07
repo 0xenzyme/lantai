@@ -13,6 +13,12 @@ primary: general
 birthAccuracy: unknown
 death: -169
 deathAccuracy: exact
+activePlaces:
+  - hanzhong
+  - taiyuan
+  - datong
+  - daijun
+  - changan
 title: 汉太尉，诛诸吕，安刘氏
 tags:
   - 汉初

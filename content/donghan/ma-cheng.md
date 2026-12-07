@@ -14,6 +14,11 @@ birthAccuracy: unknown
 death: 56
 deathAccuracy: disputed
 deathNote: 后汉书本传直书「三十二年卒」，然建武纪元止三十一年（55），三十二年即中元元年（56），传犹追计建武之年；袁宏后汉纪卷8则将「全椒侯马成薨」系于建武二十八年（52）之末，与本传相歧。两说皆可征，标disputed，姑从本传系56。
+activePlaces:
+  - shouchun
+  - luoyang
+  - taiyuan
+  - yecheng
 title: 云台将，围舒定江淮，缮塞备北边
 tags:
   - 东汉

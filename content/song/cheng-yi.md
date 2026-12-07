@@ -13,9 +13,14 @@ primary: neo-confucian
 birth: 1033
 birthAccuracy: exact
 birthNote: 据《宋史·程颐传》大观元年卒「年七十五」逆推，生于明道二年。
+birthPlaceId: luoyang
 death: 1107
 deathAccuracy: exact
 deathNote: 《宋史·程颐传》：大观元年（1107）卒，「年七十五。」
+activePlaces:
+  - kaifeng
+  - jiangling
+  - luoyang
 title: 伊川先生，洛学大宗，性即理也，谥曰正公
 tags:
   - 北宋

@@ -14,6 +14,9 @@ birthAccuracy: unknown
 death: 31
 deathAccuracy: exact
 deathNote: 本传明书「七年，卒，谥曰威侯」，纪年承建武二年封昆阳侯、三年拜积弩将军，卒年即建武七年（公元31年）。
+activePlaces:
+  - handan
+  - luoyang
 title: 云台将，积弩定江东
 tags:
   - 东汉

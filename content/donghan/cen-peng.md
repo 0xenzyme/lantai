@@ -14,6 +14,9 @@ birthAccuracy: unknown
 death: 35
 deathAccuracy: exact
 deathNote: 建武十一年春与吴汉伐蜀，破荆门、长驱武阳，「会日暮，蜀刺客诈为亡奴降，夜刺杀彭」；吴汉传明系「十一年……会岑彭为刺客所杀」，卒年定在十一年。
+activePlaces:
+  - yecheng
+  - luoyang
 title: 云台二十八将，征南定荆楚入蜀
 tags:
   - 东汉

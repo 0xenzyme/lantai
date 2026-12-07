@@ -15,6 +15,8 @@ birthNote: 两唐书本传不载生年，年份留空。
 death: 858
 deathAccuracy: approx
 deathNote: 两传不载卒年；旧书云「大中末，仲郢坐专杀左迁，商隐废罢，还郑州，未几病卒」，新书云「府罢，客荥阳，卒」，约当大中末，故系858年。
+activePlaces:
+  - xingyang
 title: 晚唐诗人，无题与《锦瑟》，困于牛李党争，小李杜
 tags:
   - 唐

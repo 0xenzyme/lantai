@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: 217
 deathAccuracy: exact
 deathNote: 本传「幹、琳、瑒、楨二十二年卒」，death 系建安二十二年（217）；不载月日。
+activePlaces:
+  - yecheng
 title: 建安七子之一，五言诗妙绝时人
 tags:
   - 三国
@@ -35,6 +37,22 @@ works:
     sources:
       - work: 文选
         part: 卷二十三·刘公干《赠从弟三首》
+        kind: classic
+  - id: liu-zhen-mao-shi-yi-wen
+    title: 毛诗义问
+    kind: book
+    note: 刘桢论《毛诗》的著作，《隋书》著录十卷。
+    sources:
+      - work: 隋书
+        part: 卷32·经籍志一
+        kind: classic
+  - id: liu-zhen-ji
+    title: 刘桢集
+    kind: book
+    note: 《隋书》录别集四卷，目录一卷。
+    sources:
+      - work: 隋书
+        part: 卷35·经籍志四
         kind: classic
 experiences:
   - id: chengxiang-zhuoshu

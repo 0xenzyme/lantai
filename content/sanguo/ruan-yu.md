@@ -34,6 +34,14 @@ works:
       - work: 文选
         part: 卷四十二·阮元瑜《为曹公作书与孙权》
         kind: classic
+  - id: ruan-yu-ji
+    title: 阮瑀集
+    kind: book
+    note: 《隋书》以汉丞相仓曹属署阮瑀，录其集五卷。
+    sources:
+      - work: 隋书
+        part: 卷35·经籍志四
+        kind: classic
 experiences:
   - id: jujue-cao-hong
     label: 拒曹洪掌书记

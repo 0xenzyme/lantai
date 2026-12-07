@@ -16,6 +16,9 @@ birthNote: 本传书建安二十二年春卒时年四十一，生年据卒年逆
 death: 217
 deathAccuracy: exact
 deathNote: 《魏书·王卫二刘傅传》：建安二十一年从征吴，二十二年春道病卒，时年四十一。
+activePlaces:
+  - changan
+  - xiangyang
 title: 建安七子之冠，诗赋赋咏建安风骨
 tags:
   - 三国
@@ -57,6 +60,38 @@ works:
     sources:
       - work: 三国志
         part: 魏书·王卫二刘傅传
+        kind: classic
+  - id: wang-can-han-mo-ying-xiong-ji
+    title: 汉末英雄记
+    kind: book
+    note: 《隋书》录王粲撰本八卷，注明已经残缺，梁时有十卷本。
+    sources:
+      - work: 隋书
+        part: 卷33·经籍志二
+        kind: classic
+  - id: wang-can-shang-shu-shi-wen
+    title: 尚书释问
+    kind: book
+    note: 梁代书目所载王粲《尚书》学著作，四卷；《隋书》列为亡书。
+    sources:
+      - work: 隋书
+        part: 卷32·经籍志一
+        kind: classic
+  - id: wang-can-qu-fa-lun-ji
+    title: 去伐论集
+    kind: book
+    note: 《隋书》记梁时有此书三卷，题王粲撰，后已亡佚。
+    sources:
+      - work: 隋书
+        part: 卷34·经籍志三
+        kind: classic
+  - id: wang-can-ji
+    title: 王粲集
+    kind: book
+    note: 《隋书》在别集中著录十一卷。
+    sources:
+      - work: 隋书
+        part: 卷35·经籍志四
         kind: classic
 experiences:
   - id: jingzhou-liubiao

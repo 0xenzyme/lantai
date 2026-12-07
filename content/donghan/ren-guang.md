@@ -13,6 +13,9 @@ birthAccuracy: unknown
 death: 29
 deathAccuracy: exact
 deathNote: 传云「五年，征诣京师，奉朝请。其冬卒」，上承「建武元年入洛阳、明年击檀乡」系年，五年即建武五年（29）；旧报告作26，误以「是岁更封阿陵侯」之封侯年（建武二年）为卒年。
+activePlaces:
+  - handan
+  - luoyang
 title: 云台将，孤城守汉，迎光武于信都
 tags:
   - 东汉

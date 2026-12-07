@@ -13,6 +13,12 @@ birth: 1098
 birthAccuracy: exact
 death: 1162
 deathAccuracy: exact
+activePlaces:
+  - zhenjiang
+  - changsha
+  - jiangling
+  - yangzhou
+  - hangzhou
 title: 顺昌大捷破铁浮图拐子马一代中兴名将
 tags:
   - 宋

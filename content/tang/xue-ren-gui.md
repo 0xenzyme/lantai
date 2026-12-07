@@ -15,6 +15,8 @@ birthNote: 本传不载生年，据《新唐书》本传永淳二年（683）卒
 death: 683
 deathAccuracy: exact
 deathNote: 《新唐书》本传作永淳二年（683）卒，年七十；《旧唐书》本传不系年，云云州破敌「其年」病卒。
+activePlaces:
+  - datong
 title: 右领军卫将军，三箭定天山，白袍名将
 tags:
   - 唐

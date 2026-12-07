@@ -14,6 +14,8 @@ birthAccuracy: unknown
 death: 520
 deathAccuracy: approx
 deathNote: 《梁书》云出家后未期而卒，约在梁普通元年前后（公元 520 年），无确切年份。
+activePlaces:
+  - nanjing
 title: 《文心雕龙》作者，昭明太子所重
 tags:
   - 南朝

@@ -116,6 +116,12 @@
           "han"
         ],
         "gender": "male",
+        "activePlaces": [
+          "xingyang",
+          "linzi",
+          "datong",
+          "changan"
+        ],
         "lane": ""
       },
       "roles": [
@@ -150,11 +156,17 @@
           "han"
         ],
         "gender": "male",
+        "activePlaces": [
+          "hanzhong",
+          "linzi",
+          "gaixia"
+        ],
         "lane": ""
       },
       "roles": [
         "event",
-        "experience"
+        "experience",
+        "origin"
       ],
       "sampleNote": "将三十万会垓下，围灭项羽",
       "sampleYear": -202
@@ -187,11 +199,19 @@
           "han"
         ],
         "gender": "male",
+        "activePlaces": [
+          "xianyang",
+          "hanzhong",
+          "xingyang",
+          "gaixia",
+          "changan"
+        ],
         "lane": ""
       },
       "roles": [
         "event",
-        "experience"
+        "experience",
+        "origin"
       ],
       "sampleNote": "会诸侯于垓下，灭楚称帝",
       "sampleYear": -202
@@ -327,6 +347,13 @@
           "han"
         ],
         "gender": "male",
+        "activePlaces": [
+          "hanzhong",
+          "taiyuan",
+          "datong",
+          "daijun",
+          "changan"
+        ],
         "lane": ""
       },
       "roles": [
@@ -338,7 +365,8 @@
     }
   ],
   "collections": [
-    "han-chu-san-jie"
+    "han-chu-san-jie",
+    "fengpei-jituan"
   ],
   "collectionRecords": [
     {
@@ -410,6 +438,11 @@
             "han"
           ],
           "gender": "male",
+          "activePlaces": [
+            "xianyang",
+            "hanzhong",
+            "changan"
+          ],
           "lane": ""
         },
         {
@@ -437,6 +470,12 @@
             "han"
           ],
           "gender": "male",
+          "activePlaces": [
+            "xianyang",
+            "xingyang",
+            "luoyang",
+            "changan"
+          ],
           "lane": ""
         },
         {
@@ -464,9 +503,68 @@
             "han"
           ],
           "gender": "male",
+          "activePlaces": [
+            "hanzhong",
+            "linzi",
+            "gaixia"
+          ],
           "lane": ""
         }
       ]
+    },
+    {
+      "contractVersion": 1,
+      "id": "fengpei-jituan",
+      "name": "丰沛集团",
+      "aliases": [
+        "沛丰集团",
+        "丰沛故人"
+      ],
+      "category": "era",
+      "summary": "萧何进咸阳先收秦朝的律令图书，夏侯婴在败退的车上救回刘邦的儿女，灌婴领骑兵追到东城。从旧县吏到贩缯人，他们各凭什么在汉军中立足？",
+      "tags": [
+        "秦末",
+        "楚汉之争",
+        "开国功臣"
+      ],
+      "featuredOrder": 24,
+      "listType": "curated",
+      "dynasties": [
+        "qin",
+        "western-han"
+      ],
+      "memberSearchTerms": [
+        "刘邦",
+        "汉高祖",
+        "刘季",
+        "沛公",
+        "汉王",
+        "高祖",
+        "萧何",
+        "萧相国",
+        "酂侯",
+        "文终侯",
+        "曹参",
+        "平阳侯",
+        "曹相国",
+        "樊哙",
+        "舞阳侯",
+        "夏侯婴",
+        "滕公",
+        "汝阴侯",
+        "周勃",
+        "绛侯",
+        "周武侯",
+        "卢绾",
+        "燕王绾",
+        "长安侯",
+        "东胡卢王",
+        "灌婴",
+        "颍阴侯",
+        "灌将军"
+      ],
+      "memberCount": 8,
+      "featuredMembers": []
     }
   ],
   "eraBreakdown": [

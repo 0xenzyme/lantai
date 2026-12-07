@@ -25,6 +25,11 @@
     "song"
   ],
   "gender": "male",
+  "activePlaces": [
+    "taiyuan",
+    "kaifeng",
+    "luoyang"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -323,12 +328,62 @@
       ]
     }
   ],
-  "collections": [],
+  "collections": [
+    "beisong-xinjiu-dangzheng",
+    "lidai-shijia",
+    "linchao-taihou"
+  ],
   "aliases": [
     "司马光",
     "司马君实",
     "司马温公",
     "司马文正"
+  ],
+  "works": [
+    {
+      "id": "zizhi-tongjian-shu",
+      "title": "资治通鉴",
+      "kind": "book",
+      "note": "《宋史·艺文志二》著录司马光《资治通鉴》三百五十四卷（合目录、考异）；本传记其历十九年编成通史，起战国迄五代。",
+      "sources": [
+        {
+          "work": "宋史",
+          "part": "卷二百〇三·艺文志二",
+          "kind": "classic"
+        },
+        {
+          "work": "宋史",
+          "part": "卷三百三十六·司马光传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "jigu-lu",
+      "title": "稽古录",
+      "kind": "book",
+      "note": "《宋史·艺文志二》著录司马光《稽古录》二十卷。",
+      "sources": [
+        {
+          "work": "宋史",
+          "part": "卷二百〇三·艺文志二",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "zizhi-tongjian-juyaoli",
+      "title": "资治通鉴举要历",
+      "kind": "book",
+      "note": "《宋史·艺文志二》著录司马光《资治通鉴举要历》八十卷。",
+      "sources": [
+        {
+          "work": "宋史",
+          "part": "卷二百〇三·艺文志二",
+          "kind": "classic"
+        }
+      ]
+    }
   ],
   "experiences": [
     {
@@ -408,6 +463,11 @@
     {
       "work": "东都事略",
       "part": "卷八十七·司马光传",
+      "kind": "classic"
+    },
+    {
+      "work": "宋史",
+      "part": "卷二百〇三·艺文志二",
       "kind": "classic"
     }
   ]

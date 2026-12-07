@@ -13,6 +13,9 @@ birthAccuracy: unknown
 death: 219
 deathAccuracy: exact
 deathNote: 资治通鉴把建安二十四年标为己亥、西元二一九年，十二月于章乡斩关羽及子平仍在这一年下。本传只记二十四年斩于临沮，不书公元。旧稿作220年，与这一纪年不合，故改取219年。
+activePlaces:
+  - jiangling
+  - xiangyang
 title: 汉寿亭侯、前将军，威震华夏
 tags:
   - 三国

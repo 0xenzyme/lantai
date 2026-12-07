@@ -17,6 +17,9 @@ birthNote: 本传只记景元四年冬卒、时年五十四，未载生年。210
 death: 263
 deathAccuracy: exact
 deathNote: 本传记景元四年冬卒。资治通鉴卷七十八以景元四年为公元263年。冬仍系于263年。
+activePlaces:
+  - luoyang
+  - xingyang
 title: 竹林七贤之一，咏怀诗八十余篇
 tags:
   - 三国

@@ -15,6 +15,9 @@ birth: 1873
 birthAccuracy: exact
 death: 1929
 deathAccuracy: exact
+activePlaces:
+  - beijing
+  - changsha
 title: 变法喉舌
 tags:
   - 清

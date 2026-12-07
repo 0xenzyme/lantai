@@ -15,6 +15,9 @@ birthNote: 旧唐书本传只记永淳元年卒、年六十八，不载生年。
 death: 682
 deathAccuracy: exact
 deathNote: 旧唐书本传记永淳元年卒，年六十八，赠兖州都督。新唐书作卒官，谥曰文宪。
+activePlaces:
+  - changan
+  - yangzhou
 title: 典选称能，青海败后贬衡州
 tags:
   - 唐

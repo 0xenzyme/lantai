@@ -14,6 +14,9 @@ birthAccuracy: unknown
 death: 26
 deathAccuracy: exact
 deathNote: 《后汉书·光武帝纪上》于建武二年（26）三月记骁骑将军刘植击密贼战殁。
+activePlaces:
+  - handan
+  - luoyang
 title: 云台将，据昌城开门迎世祖
 tags:
   - 东汉

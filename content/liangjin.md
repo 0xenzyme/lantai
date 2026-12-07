@@ -257,3 +257,7 @@
 | [zhang-jun-qianliang](liangjin/zhang-jun-qianliang.md) | 张骏 | 张骏 | full |
 | [zhang-zai-jin](liangjin/zhang-zai-jin.md) | 张载 | 西晋张载 | full |
 | [yuan-hong-jin](liangjin/yuan-hong-jin.md) | 袁宏 | 袁宏 | full |
+| [xiang-xiu](liangjin/xiang-xiu.md) | 向秀 | 向秀 | full |
+| [liu-ling](liangjin/liu-ling.md) | 刘伶 | 刘伶 | full |
+| [ruan-xian](liangjin/ruan-xian.md) | 阮咸 | 阮咸 | full |
+| [jiumo-luoshi](liangjin/jiumo-luoshi.md) | 鸠摩罗什 | 鸠摩罗什 | full |

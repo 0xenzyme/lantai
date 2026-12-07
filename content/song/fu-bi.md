@@ -12,8 +12,12 @@ categories:
 primary: chancellor
 birth: 1004
 birthAccuracy: exact
+birthPlaceId: luoyang
 death: 1083
 deathAccuracy: exact
+activePlaces:
+  - kaifeng
+  - luoyang
 title: 北宋外交名臣与贤相，庆历使辽增币息兵
 tags:
   - 宋

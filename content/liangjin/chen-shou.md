@@ -15,6 +15,8 @@ birthAccuracy: approx
 birthNote: 据《晋书》卷082记载的297年卒、享年六十五逆推，生年约为233年；本传未明载生年。
 death: 297
 deathAccuracy: exact
+activePlaces:
+  - luoyang
 title: 《三国志》作者，著作郎
 tags:
   - 西晋
@@ -25,6 +27,53 @@ sources:
   - work: 晋书
     part: 陈寿传
     kind: classic
+works:
+  - id: chen-shou-san-guo-zhi
+    title: 三国志
+    kind: book
+    note: 陈寿分魏、蜀、吴三书叙事，共六十五篇。
+    sources:
+      - work: 晋书
+        part: 卷082·陈寿传
+        kind: classic
+      - work: 隋书
+        part: 卷33·经籍志二
+        kind: classic
+  - id: chen-shou-yi-bu-qi-jiu-zhuan
+    title: 益部耆旧传
+    kind: book
+    note: 《旧唐书》著录十四卷；《晋书》本传题作《益都耆旧传》，记为十篇。
+    sources:
+      - work: 旧唐书
+        part: 卷46·经籍志上
+        kind: classic
+      - work: 晋书
+        part: 卷082·陈寿传
+        kind: classic
+  - id: chen-shou-gu-guo-zhi
+    title: 古国志
+    kind: book
+    note: 本传记陈寿撰五十篇。
+    sources:
+      - work: 晋书
+        part: 卷082·陈寿传
+        kind: classic
+  - id: chen-shou-shu-xiang-zhuge-liang-ji
+    title: 蜀相诸葛亮集
+    kind: book
+    note: 陈寿辑录诸葛亮的遗文，编成后奏上。
+    sources:
+      - work: 晋书
+        part: 卷082·陈寿传
+        kind: classic
+  - id: chen-shou-wei-ming-chen-zou-shi
+    title: 魏名臣奏事
+    kind: book
+    note: 《隋书》题陈寿撰，四十卷，另有目录一卷。
+    sources:
+      - work: 隋书
+        part: 卷33·经籍志二
+        kind: classic
 ---
 
 陈寿字承祚，是巴西安汉人，少年好学，曾从同郡谯周受业。仕蜀时任观阁令史，黄皓专权而群臣多曲意依附，陈寿不肯屈从，因此屡遭谴责、黜退。父亲去世时他因病让婢女制药，来访者见到后乡里议论；蜀亡后，这些旧事又使他多年沉滞。传记将他的早年经历写成一条由地方学业、蜀汉仕职到亡国后不遇的曲折道路。

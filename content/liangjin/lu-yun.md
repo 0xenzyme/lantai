@@ -16,6 +16,8 @@ birthAccuracy: approx
 birthNote: 太安二年（303）与兄同诛，时年四十二，虚岁上推生年。
 death: 303
 deathAccuracy: exact
+activePlaces:
+  - luoyang
 title: 云间二陆，与兄同诛于成都王
 tags:
   - 晋

@@ -13,6 +13,12 @@ birth: 1103
 birthAccuracy: exact
 death: 1142
 deathAccuracy: exact
+activePlaces:
+  - kaifeng
+  - nanjing
+  - jiujiang
+  - xiangyang
+  - hangzhou
 title: 武穆，精忠报国抗金名将
 tags:
   - 宋

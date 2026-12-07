@@ -15,6 +15,10 @@ birth: 768
 birthAccuracy: exact
 death: 824
 deathAccuracy: exact
+activePlaces:
+  - changan
+  - kaifeng
+  - xuzhou
 title: 吏部侍郎，文起八代之衰，谏迎佛骨，唐宋八大家之首
 tags:
   - 唐
@@ -71,6 +75,65 @@ works:
     sources:
       - work: 新唐书
         part: 卷176·列传第一百一 韩愈
+        kind: classic
+  - id: han-yu-jin-xue-jie
+    title: 进学解
+    kind: prose
+    note: 韩愈以国子先生劝学、学生反诘的问答，写自己的求学与仕途。
+    sources:
+      - work: 新唐书
+        part: 卷176·韩愈传
+        kind: classic
+  - id: han-yu-yuan-xing
+    title: 原性
+    kind: prose
+    note: 《新唐书》将这篇论人性的文章与《原道》《师说》并举。
+    sources:
+      - work: 新唐书
+        part: 卷176·韩愈传
+        kind: classic
+  - id: han-yu-ping-huai-xi-bei
+    title: 平淮西碑
+    kind: prose
+    note: 奉诏撰文记平定淮西，叙裴度事较详，后来朝廷命段文昌重撰碑文。
+    sources:
+      - work: 新唐书
+        part: 卷214·吴元济传
+        kind: classic
+      - work: 旧唐书
+        part: 卷160·韩愈传
+        kind: classic
+  - id: han-yu-hui-bian
+    title: 讳辨
+    kind: prose
+    note: 为李贺应进士之争而作，辨其父名晋是否妨碍应举。
+    sources:
+      - work: 旧唐书
+        part: 卷160·韩愈传
+        kind: classic
+  - id: han-yu-mao-ying-zhuan
+    title: 毛颖传
+    kind: prose
+    note: 韩愈为毛笔立传的戏拟之作，《旧唐书》本传载其篇名。
+    sources:
+      - work: 旧唐书
+        part: 卷160·韩愈传
+        kind: classic
+  - id: han-yu-shun-zong-shi-lu
+    title: 顺宗实录
+    kind: book
+    note: 韩愈撰修顺宗朝实录，后经穆宗、文宗两朝诏令史臣增改。
+    sources:
+      - work: 旧唐书
+        part: 卷160·韩愈传
+        kind: classic
+  - id: han-yu-ji
+    title: 韩愈集
+    kind: book
+    note: 《新唐书》著录四十卷。
+    sources:
+      - work: 新唐书
+        part: 卷060·艺文志四
         kind: classic
 experiences:
   - id: changdao-guwen

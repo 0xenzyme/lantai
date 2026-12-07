@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -229
 deathAccuracy: exact
 deathNote: 《史記·趙世家》记赵王迁七年李牧被诛；同卷记孝成王二十年秦王政初立、二十一年孝成王卒、悼襄王九年卒，顺系迁七年为前229年。
+activePlaces:
+  - daijun
 title: 赵将，守代雁门，封武安君
 tags:
   - 赵国

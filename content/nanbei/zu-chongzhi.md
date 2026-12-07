@@ -15,6 +15,8 @@ birth: 429
 birthAccuracy: exact
 death: 500
 deathAccuracy: exact
+activePlaces:
+  - nanjing
 title: 历算大家，圆周率与《大明历》
 tags:
   - 南朝
@@ -44,6 +46,46 @@ works:
     sources:
       - work: 隋书
         part: 律历志
+        kind: classic
+  - id: zu-chongzhi-shu-yi-ji
+    title: 述异记
+    kind: book
+    note: 《隋书》明题祖冲之撰，十卷。
+    sources:
+      - work: 隋书
+        part: 卷33·经籍志二
+        kind: classic
+  - id: zu-chongzhi-an-bian-lun
+    title: 安边论
+    kind: prose
+    note: 祖冲之主张开屯田、广农殖，以充实边地。
+    sources:
+      - work: 南齐书
+        part: 卷52·祖冲之传
+        kind: classic
+  - id: zu-chongzhi-yi-lao-zhuang-yi-shi
+    title: 易老庄义释
+    kind: book
+    note: 本传在数学著述之外，还列出他阐释《易》《老》《庄》义理的著作。
+    sources:
+      - work: 南齐书
+        part: 卷52·祖冲之传
+        kind: classic
+  - id: zu-chongzhi-lun-yu-xiao-jing-zhu
+    title: 论语孝经注
+    kind: book
+    note: 本传将祖冲之注解《论语》《孝经》的著作合题著录。
+    sources:
+      - work: 南齐书
+        part: 卷52·祖冲之传
+        kind: classic
+  - id: zu-chongzhi-ji
+    title: 祖冲之集
+    kind: book
+    note: 《隋书》追记梁时有五十一卷，已佚。
+    sources:
+      - work: 隋书
+        part: 卷35·经籍志四
         kind: classic
 experiences:
   - id: zu-chongzhi-daming

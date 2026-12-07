@@ -14,6 +14,10 @@ birthAccuracy: approx
 birthNote: 本传唯记永淳元年四月卒年六十四，生年据此逆推，非原文明载。
 death: 682
 deathAccuracy: exact
+activePlaces:
+  - changan
+  - dingxiang
+  - luoyang
 title: 金牙道大总管，未行而卒
 tags:
   - 唐

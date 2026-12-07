@@ -13,9 +13,13 @@ primary: chancellor
 birth: 1525
 birthAccuracy: approx
 birthNote: 明史本传不载生年，亦无享年明文。1525 为原稿保留年份：据卒于万历十年（1582）与通行享年五十八（本库口径虚岁）逆推，本地原典无享年记载可据，降为 approx，非原典明载纪年。
+birthPlaceId: jiangling
 death: 1582
 deathAccuracy: exact
 deathNote: 本传不载卒年；神宗本纪系张居正卒于万历十年六月丙午，即 1582 年，卒年保持 exact。
+activePlaces:
+  - jiangling
+  - beijing
 title: 万历首辅，一条鞭法
 tags:
   - 明

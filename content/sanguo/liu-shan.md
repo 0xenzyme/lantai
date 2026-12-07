@@ -16,6 +16,9 @@ birthNote: 本传只云五月袭位于成都，时年十七，是岁魏黄初四
 death: 271
 deathAccuracy: exact
 deathNote: 后主传记泰始七年薨于洛阳。资治通鉴泰始七年即271年，是岁安乐思公刘禅卒。卒年有年号可系，标 exact。旧稿年六十五，原典未直书，按袭位时年十七以虚岁计得六十五，写入传记，不另作纪年。
+activePlaces:
+  - chengdu
+  - luoyang
 title: 蜀汉后主，出降而乐不思蜀
 tags:
   - 三国

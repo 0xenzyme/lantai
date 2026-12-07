@@ -36,7 +36,9 @@
     }
   ],
   "events": [],
-  "collections": [],
+  "collections": [
+    "zhuzi-baijia"
+  ],
   "aliases": [
     "庄周"
   ],
@@ -55,6 +57,58 @@
         {
           "work": "史記",
           "part": "老子韓非列傳",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "zhuangzi-yu-fu",
+      "title": "渔父",
+      "kind": "prose",
+      "note": "《史记·老子韩非列传》在庄周著书一节列举此篇，与《盗跖》《胠箧》并举。",
+      "sources": [
+        {
+          "work": "史记",
+          "part": "老子韩非列传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "zhuangzi-dao-zhi",
+      "title": "盗跖",
+      "kind": "prose",
+      "note": "《史记·老子韩非列传》在庄周著书一节列举此篇，与《渔父》《胠箧》并举。",
+      "sources": [
+        {
+          "work": "史记",
+          "part": "老子韩非列传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "zhuangzi-qu-qie",
+      "title": "胠箧",
+      "kind": "prose",
+      "note": "《史记·老子韩非列传》在庄周著书一节列举此篇，与《渔父》《盗跖》并举。",
+      "sources": [
+        {
+          "work": "史记",
+          "part": "老子韩非列传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "zhuangzi-xiaoyao",
+      "title": "逍遥篇",
+      "kind": "prose",
+      "note": "《梁书》记刘歊十一岁读《庄子·逍遥篇》，并能应答客问。依传中篇名称录。",
+      "sources": [
+        {
+          "work": "梁书",
+          "part": "卷51·刘歊传",
           "kind": "classic"
         }
       ]

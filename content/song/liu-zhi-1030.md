@@ -11,6 +11,9 @@ birthAccuracy: approx
 birthNote: 生年无明载。《宋史·卷340》绍圣四年贬新州，数月以疾卒，年六十八（raw/宋/宋史/卷340.md:122），虚岁上推约生于 1030，非明记。
 death: 1097
 deathAccuracy: exact
+activePlaces:
+  - jiangling
+  - kaifeng
 title: 河朔三令，力陈新法十害
 sources:
   - work: 宋史

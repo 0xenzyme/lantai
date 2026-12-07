@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: 1053
 deathAccuracy: approx
 deathNote: 卒年约皇祐五年（1053），诸说在1050—1057间。
+activePlaces:
+  - kaifeng
 title: 「凡有井水处皆能歌柳词」
 tags:
   - 宋

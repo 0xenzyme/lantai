@@ -16,6 +16,8 @@ birthNote: 据《宋史·苏洵传》治平三年卒「年五十八」逆推，�
 death: 1066
 deathAccuracy: exact
 deathNote: 《宋史·英宗本纪》治平三年（1066）四月戊申：「霸州文安县主簿苏洵卒。」
+activePlaces:
+  - kaifeng
 title: 二十七始发愤，六国论传世，唐宋八大家
 tags:
   - 北宋

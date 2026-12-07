@@ -12,9 +12,14 @@ primary: poetry
 birth: 689
 birthAccuracy: approx
 birthNote: 两《唐书》本传不载生年；689 由卒年开元二十八年（740）、享年五十二的旧说逆推，旧说出自本地原典以外的文献（未核对），故 exact 降为 approx。
+birthPlaceId: xiangyang
 death: 740
 deathAccuracy: approx
 deathNote: 《新唐书》本传仅记「开元末，病疽背卒」，不系年份；开元二十八年（740）之说出自本地原典以外的文献（未核对），故 exact 降为 approx。
+activePlaces:
+  - xiangyang
+  - changan
+  - jiangling
 title: 襄阳高士、鹿门布衣，开创盛世山水田园诗派，王孟并称
 tags:
   - 唐
@@ -61,6 +66,22 @@ works:
     sources:
       - work: 新唐书
         part: 卷60·志第五十 艺文四
+        kind: classic
+  - id: meng-hao-ran-sui-mu-gui-nan-shan
+    title: 岁暮归南山
+    kind: poetry
+    note: 本传记孟浩然在玄宗面前自诵此诗，引「不才明主弃」一句，未录篇题。
+    sources:
+      - work: 新唐书
+        part: 卷203·孟浩然传
+        kind: classic
+  - id: meng-hao-ran-shi-ji
+    title: 孟浩然诗集
+    kind: book
+    note: 《新唐书》著录三卷，并记宜城王士源编次其诗，分为七类。
+    sources:
+      - work: 新唐书
+        part: 卷060·艺文志四
         kind: classic
 experiences:
   - id: lumen-yinju

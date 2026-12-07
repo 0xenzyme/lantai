@@ -15,6 +15,9 @@ birth: 1613
 birthAccuracy: exact
 death: 1682
 deathAccuracy: exact
+activePlaces:
+  - nanjing
+  - beijing
 title: 经世致用
 tags:
   - 清

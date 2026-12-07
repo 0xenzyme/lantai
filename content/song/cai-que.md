@@ -15,6 +15,8 @@ birthNote: 宋史本传与帝纪均不载蔡确生年，本地原典亦无享年
 death: 1093
 deathAccuracy: exact
 deathNote: 元祐八年正月甲申，卒于新州贬所。
+activePlaces:
+  - kaifeng
 title: 新党首领，车盖亭诗案
 tags:
   - 宋

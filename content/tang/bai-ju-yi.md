@@ -15,6 +15,11 @@ birthAccuracy: exact
 death: 846
 deathAccuracy: disputed
 deathNote: 新唐书本传作会昌六年（846）卒、年七十五；旧唐书本传作大中元年（847）卒、时年七十六。两史异说，从新唐书系年会昌六年。
+activePlaces:
+  - jiujiang
+  - hangzhou
+  - suzhou
+  - luoyang
 title: 诗魔，新乐府与《长恨歌》《琵琶行》，香山居士
 tags:
   - 唐

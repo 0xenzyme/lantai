@@ -13,6 +13,8 @@ primary: chancellor
 birthAccuracy: unknown
 death: -55
 deathAccuracy: exact
+activePlaces:
+  - changan
 title: 汉宣帝朝丞相，郡邸狱护皇曾孙，知大体
 tags:
   - 西汉

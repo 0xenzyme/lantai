@@ -13,6 +13,10 @@ birthAccuracy: unknown
 death: 218
 deathAccuracy: exact
 deathNote: 本传明记建安二十三年薨，不载月日。
+activePlaces:
+  - guandu
+  - yecheng
+  - xiangyang
 title: 魏右将军，以骁果先登
 tags:
   - 三国

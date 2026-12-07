@@ -16,6 +16,8 @@ birthNote: 据《宋史·黄庭坚传》崇宁四年卒「年六十一」逆推�
 death: 1105
 deathAccuracy: exact
 deathNote: 《宋史·黄庭坚传》：崇宁四年（1105）九月「未闻命而卒，年六十一。」
+activePlaces:
+  - kaifeng
 title: 江西诗派宗师，宋四家之一，苏门四学士之首
 tags:
   - 北宋

@@ -15,6 +15,10 @@ birth: 507
 birthAccuracy: exact
 death: 556
 deathAccuracy: exact
+activePlaces:
+  - changan
+  - tongguan
+  - luoyang
 title: 西魏权臣，府兵之制，北周之基
 tags:
   - 北朝

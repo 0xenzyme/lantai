@@ -13,6 +13,12 @@ primary: general
 birthAccuracy: unknown
 death: -189
 deathAccuracy: exact
+activePlaces:
+  - hanzhong
+  - xianyang
+  - xingyang
+  - daijun
+  - changan
 title: 汉舞阳侯，鸿门闯帐，吕后妹夫
 tags:
   - 汉初

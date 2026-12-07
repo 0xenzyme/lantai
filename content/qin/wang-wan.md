@@ -14,6 +14,8 @@ birthAccuracy: unknown
 death: -219
 deathAccuracy: approx
 deathNote: 生卒不详。《史记·秦始皇本纪》始皇二十六年有「丞相绾等言」「请立诸子」，二十八年琅邪刻石列从臣仍有「丞相王绾」，故取前219年为活动下限，非寿数。三十四年咸阳宫议封建，本纪已称「丞相李斯曰」，王绾之名不复见，卒年无考。
+activePlaces:
+  - xianyang
 title: 秦丞相，议帝号，请立诸子
 tags:
   - 秦朝

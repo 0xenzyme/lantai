@@ -18,6 +18,12 @@ birthNote: 本传不载生年；以卒年嘉靖七年与本传「年五十七」
 death: 1529
 deathAccuracy: exact
 deathNote: 本传系卒于嘉靖七年冬：病甚不俟命竟归，行至南安卒，年五十七；卷二百八十三钱德洪传「七年冬……闻守仁讣」同证。通行卒日为十一月廿九，当公历 1529 年初。
+activePlaces:
+  - shanhaiguan
+  - beijing
+  - nanjing
+  - nanchang
+  - hangzhou
 title: 心学集大成者
 tags:
   - 明
@@ -47,6 +53,38 @@ works:
     sources:
       - work: 明史
         part: 卷九十九·志第七十五·艺文四
+        kind: classic
+  - id: wang-shouren-xiaojing-dayi
+    title: 孝经大义
+    kind: book
+    note: 一卷。
+    sources:
+      - work: 明史
+        part: 卷96·艺文一
+        kind: classic
+  - id: wang-shouren-wujing-yishuo
+    title: 五经臆说
+    kind: book
+    note: 四十六卷。
+    sources:
+      - work: 明史
+        part: 卷96·艺文一
+        kind: classic
+  - id: wang-shouren-guben-daxuezhu
+    title: 古本大学注
+    kind: book
+    note: 一卷。
+    sources:
+      - work: 明史
+        part: 卷96·艺文一
+        kind: classic
+  - id: wang-shouren-yangming-zeyan
+    title: 阳明则言
+    kind: book
+    note: 二卷，与《传习录》分别著录。
+    sources:
+      - work: 明史
+        part: 卷98·艺文三
         kind: classic
 experiences:
   - id: longchang-wudao

@@ -12,8 +12,12 @@ categories:
 primary: monarch
 birth: 892
 birthAccuracy: exact
+birthPlaceId: changan
 death: 908
 deathAccuracy: exact
+activePlaces:
+  - changan
+  - luoyang
 title: 唐亡国之君
 tags:
   - 唐

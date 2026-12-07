@@ -14,6 +14,8 @@ birthAccuracy: unknown
 death: -255
 deathAccuracy: approx
 deathNote: 《史記》卷079《范雎蔡澤列傳》从秦昭王四十三年起记“後五年”长平、“後二歲”王稽获罪，随后范雎荐蔡泽并免相；《資治通鑑》卷006昭襄王五十二年即前255年记王稽获罪、蔡泽入秦及范雎免相；前255年为末见活动年，非寿数，不是卒年。
+activePlaces:
+  - xianyang
 title: 秦相应侯，主张远交近攻
 tags:
   - 战国

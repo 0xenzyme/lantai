@@ -53,6 +53,12 @@
         "wei"
       ],
       "gender": "male",
+      "activePlaces": [
+        "yecheng",
+        "luoyang",
+        "shouchun",
+        "yangzhou"
+      ],
       "lane": ""
     },
     {
@@ -80,6 +86,15 @@
         "shu"
       ],
       "gender": "male",
+      "activePlaces": [
+        "xuzhou",
+        "xiangyang",
+        "chibi",
+        "zhenjiang",
+        "chengdu",
+        "hanzhong",
+        "baidicheng"
+      ],
       "lane": ""
     },
     {
@@ -106,6 +121,12 @@
         "wu"
       ],
       "gender": "male",
+      "activePlaces": [
+        "suzhou",
+        "zhenjiang",
+        "wuchang",
+        "nanjing"
+      ],
       "lane": ""
     }
   ],
@@ -140,6 +161,18 @@
         "wei"
       ],
       "gender": "male",
+      "activePlaces": [
+        "luoyang",
+        "jinan",
+        "kaifeng",
+        "guandu",
+        "yecheng",
+        "xiangyang",
+        "chibi",
+        "tongguan",
+        "changan",
+        "hanzhong"
+      ],
       "lane": ""
     },
     {
@@ -167,6 +200,15 @@
         "shu"
       ],
       "gender": "male",
+      "activePlaces": [
+        "xuzhou",
+        "xiangyang",
+        "chibi",
+        "zhenjiang",
+        "chengdu",
+        "hanzhong",
+        "baidicheng"
+      ],
       "lane": ""
     },
     {
@@ -193,6 +235,12 @@
         "wu"
       ],
       "gender": "male",
+      "activePlaces": [
+        "suzhou",
+        "zhenjiang",
+        "wuchang",
+        "nanjing"
+      ],
       "lane": ""
     },
     {
@@ -221,6 +269,13 @@
         "shu"
       ],
       "gender": "male",
+      "activePlaces": [
+        "xiangyang",
+        "jiangling",
+        "chengdu",
+        "baidicheng",
+        "hanzhong"
+      ],
       "lane": ""
     },
     {
@@ -497,8 +552,12 @@
   ],
   "collections": [
     "caowei-wuzi-liangjiang",
+    "dongwu-mingjiang",
     "san-cao",
-    "shuhan-wuhujiang"
+    "sanguo-kaiguo-huangdi",
+    "shuhan-sixiang",
+    "shuhan-wuhujiang",
+    "zhulin-qixian"
   ],
   "collectionRecords": [
     {
@@ -536,6 +595,36 @@
         "魏武帝"
       ],
       "memberCount": 5,
+      "featuredMembers": []
+    },
+    {
+      "contractVersion": 1,
+      "id": "dongwu-mingjiang",
+      "name": "东吴名将",
+      "category": "military",
+      "summary": "赤壁时，鲁肃劝刘备与孙权合力，周瑜领兵迎曹操；到夷陵，陆逊奉孙权之命抵御的正是刘备。中间隔着鲁肃接兵、吕蒙取荆州两次转折。",
+      "featuredOrder": 43,
+      "listType": "curated",
+      "dynasties": [
+        "eastern-han",
+        "three-kingdoms"
+      ],
+      "memberSearchTerms": [
+        "周瑜",
+        "周公瑾",
+        "周郎",
+        "鲁肃",
+        "鲁子敬",
+        "吕蒙",
+        "吕子明",
+        "陆逊",
+        "陆伯言",
+        "孙权",
+        "吴大帝孙权",
+        "孙仲谋",
+        "吴大帝"
+      ],
+      "memberCount": 4,
       "featuredMembers": []
     },
     {
@@ -602,6 +691,18 @@
             "wei"
           ],
           "gender": "male",
+          "activePlaces": [
+            "luoyang",
+            "jinan",
+            "kaifeng",
+            "guandu",
+            "yecheng",
+            "xiangyang",
+            "chibi",
+            "tongguan",
+            "changan",
+            "hanzhong"
+          ],
           "lane": ""
         },
         {
@@ -630,6 +731,12 @@
             "wei"
           ],
           "gender": "male",
+          "activePlaces": [
+            "yecheng",
+            "luoyang",
+            "shouchun",
+            "yangzhou"
+          ],
           "lane": ""
         },
         {
@@ -658,9 +765,91 @@
             "wei"
           ],
           "gender": "male",
+          "activePlaces": [
+            "yecheng",
+            "linzi",
+            "luoyang"
+          ],
           "lane": ""
         }
       ]
+    },
+    {
+      "contractVersion": 1,
+      "id": "sanguo-kaiguo-huangdi",
+      "name": "三国开国皇帝",
+      "category": "politics",
+      "summary": "曹丕受汉禅，刘备在成都以继汉为由即位。此时孙权接受的是魏所封的吴王之号；直到黄龙元年，他才在武昌称帝。",
+      "tags": [
+        "三国",
+        "帝位",
+        "禅让"
+      ],
+      "featuredOrder": 37,
+      "listType": "curated",
+      "dynasties": [
+        "three-kingdoms"
+      ],
+      "memberSearchTerms": [
+        "曹丕",
+        "魏文帝曹丕",
+        "曹子桓",
+        "魏文帝",
+        "刘备",
+        "汉昭烈帝刘备",
+        "刘玄德",
+        "汉昭烈帝",
+        "孙权",
+        "吴大帝孙权",
+        "孙仲谋",
+        "吴大帝",
+        "曹操",
+        "魏武帝曹操",
+        "曹孟德",
+        "魏武帝"
+      ],
+      "memberCount": 3,
+      "featuredMembers": []
+    },
+    {
+      "contractVersion": 1,
+      "id": "shuhan-sixiang",
+      "name": "蜀汉四相",
+      "aliases": [
+        "蜀汉四英"
+      ],
+      "category": "politics",
+      "summary": "诸葛亮出兵时，蒋琬在后方筹措兵粮，董允在宫中进谏。后来费祎任大将军，董允又以侍中守尚书令，做了他的副手。",
+      "tags": [
+        "蜀汉",
+        "辅政"
+      ],
+      "featuredOrder": 38,
+      "listType": "traditional",
+      "dynasties": [
+        "three-kingdoms"
+      ],
+      "memberSearchTerms": [
+        "诸葛亮",
+        "诸葛孔明",
+        "武侯",
+        "蒋琬",
+        "蒋公琰",
+        "费祎",
+        "费文伟",
+        "董允",
+        "董休昭",
+        "刘备",
+        "汉昭烈帝刘备",
+        "刘玄德",
+        "汉昭烈帝",
+        "刘禅",
+        "后主刘禅",
+        "刘公嗣",
+        "安乐公"
+      ],
+      "memberCount": 4,
+      "featuredMembers": []
     },
     {
       "contractVersion": 1,
@@ -703,6 +892,44 @@
         "汉昭烈帝"
       ],
       "memberCount": 5,
+      "featuredMembers": []
+    },
+    {
+      "contractVersion": 1,
+      "id": "zhulin-qixian",
+      "name": "竹林七贤",
+      "category": "thought",
+      "summary": "山涛想荐嵇康接替自己的选官职务，等来的却是一封绝交书。嵇康临刑前，又把山涛当作儿子可以依靠的人。这段交情，比一个「隐」字更难说尽。",
+      "tags": [
+        "魏晋",
+        "竹林之游",
+        "老庄",
+        "出仕与隐居"
+      ],
+      "featuredOrder": 25,
+      "listType": "traditional",
+      "dynasties": [
+        "three-kingdoms",
+        "western-jin"
+      ],
+      "memberSearchTerms": [
+        "阮籍",
+        "阮嗣宗",
+        "阮步兵",
+        "嵇康",
+        "嵇叔夜",
+        "嵇中散",
+        "山涛",
+        "山巨源",
+        "向秀",
+        "向子期",
+        "刘伶",
+        "刘伯伦",
+        "王戎",
+        "阮咸",
+        "阮仲容"
+      ],
+      "memberCount": 7,
       "featuredMembers": []
     }
   ],

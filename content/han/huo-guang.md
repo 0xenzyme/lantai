@@ -14,6 +14,8 @@ birthAccuracy: unknown
 birthNote: 生年不详
 death: -68
 deathAccuracy: exact
+activePlaces:
+  - changan
 title: 西汉大司马大将军，受遗诏辅昭帝，废昌邑王
 tags:
   - 西汉

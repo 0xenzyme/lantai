@@ -15,6 +15,9 @@ birthNote: 原典未载生年。1035 从原稿保留为通行考证值：章惇�
 death: 1105
 deathAccuracy: exact
 deathNote: 崇宁四年十一月己未卒，据《续资治通鉴》卷八十九；《宋史》本传不载卒年，作「徙睦州，卒」，两书所记最后安置地不同。
+activePlaces:
+  - kaifeng
+  - changsha
 title: 绍圣绍述的悍相
 tags:
   - 宋

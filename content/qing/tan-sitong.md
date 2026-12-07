@@ -14,6 +14,9 @@ birth: 1865
 birthAccuracy: exact
 death: 1898
 deathAccuracy: exact
+activePlaces:
+  - changsha
+  - beijing
 title: 戊戌六君子
 tags:
   - 清

@@ -14,6 +14,10 @@ birthAccuracy: unknown
 death: 37
 deathAccuracy: disputed
 deathNote: 两说并存：本传明载「十三年，卒官，謚曰成侯」，建武十三年即公元37年；通鉴卷043系王常、耿况、耿纯之薨于「建武十二年（丙申，公元三六年）」条下，即公元36年，卷15王常传「十二年，薨於屯所」与之相合，通鉴系年自洽。卒年从本传取37，不以一说为精确。
+activePlaces:
+  - changan
+  - handan
+  - jinan
 title: 云台将，举宗归汉，定计真定
 tags:
   - 东汉

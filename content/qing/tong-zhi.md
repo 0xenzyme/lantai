@@ -11,8 +11,11 @@ categories:
 primary: monarch
 birth: 1856
 birthAccuracy: exact
+birthPlaceId: beijing
 death: 1875
 deathAccuracy: exact
+activePlaces:
+  - beijing
 title: 两宫垂帘，同治中兴
 tags:
   - 清

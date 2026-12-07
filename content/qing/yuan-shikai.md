@@ -17,6 +17,8 @@ birth: 1859
 birthAccuracy: exact
 death: 1916
 deathAccuracy: exact
+activePlaces:
+  - beijing
 title: 北洋领袖
 tags:
   - 清

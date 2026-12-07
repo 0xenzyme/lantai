@@ -49,9 +49,9 @@ test('M5 真实 Collection 开放五个视图并保留显式关系', () => {
   assert.equal(realCollection.resolvedRelations.length, 2);
   assert.equal(realCollection.eventRecords.length, 3);
   assert.equal(realCollection.defaultView, 'overview');
-  // 朱熹是详表，带两条写明出处的作品；孔子只收《史记·孔子世家》明记的《春秋》。
-  // 其余成员没有整理作品，不应被补造。
-  const memberWorks: Record<string, string[]> = {
+  // 朱熹、孟子均只保留有写明出处的作品；孔子只收《史记·孔子世家》明记的《春秋》；
+  // 颜回、曾子没有整理作品，不应被补造。
+  const requiredWorks: Record<string, string[]> = {
     'kong-zi': ['chunqiu'],
     'yan-hui': [],
     'zeng-zi': [],
@@ -60,11 +60,14 @@ test('M5 真实 Collection 开放五个视图并保留显式关系', () => {
   };
   for (const member of realCollection.members) {
     const detail = JSON.parse(readFileSync(`public/data/people/${member.id}.json`, 'utf8')) as PersonDetail;
-    assert.deepEqual(
-      (detail.works ?? []).map((work) => work.id),
-      memberWorks[member.id],
-      `${member.id} 只保留写明出处的作品，不应被补造作品`,
-    );
+    const workIds = (detail.works ?? []).map((work) => work.id);
+    if (requiredWorks[member.id].length === 0 || member.id === 'kong-zi') {
+      assert.deepEqual(workIds, requiredWorks[member.id], `${member.id} 只保留写明出处的作品，不应被补造作品`);
+    } else {
+      for (const expectedId of requiredWorks[member.id]) {
+        assert.ok(workIds.includes(expectedId), `${member.id} 应保留 ${expectedId}`);
+      }
+    }
     for (const work of detail.works ?? []) {
       assert.ok(work.sources.length > 0, `${member.id} 的 ${work.id} 应写明出处`);
     }

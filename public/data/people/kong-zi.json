@@ -335,18 +335,24 @@
     }
   ],
   "collections": [
-    "rujia-chuancheng"
+    "rujia-chuancheng",
+    "zhuzi-baijia"
   ],
   "works": [
     {
       "id": "chunqiu",
       "title": "春秋",
       "kind": "book",
-      "note": "《史记·孔子世家》记“乃因史记作春秋”；著录依司马迁所述，不断定今本逐字皆出孔丘。",
+      "note": "《史记·孔子世家》记“乃因史记作春秋”；著录依司马迁所述，不断定今本逐字皆出孔丘。另据《史记》《汉书·艺文志》，孔子尝整理《诗》《书》，《论语》则为其卒后弟子及门人辑录答问而成，均不作个人撰著署名。",
       "sources": [
         {
           "work": "史记",
           "part": "孔子世家",
+          "kind": "classic"
+        },
+        {
+          "work": "汉书",
+          "part": "卷030·艺文志",
           "kind": "classic"
         }
       ]

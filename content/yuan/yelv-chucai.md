@@ -15,6 +15,9 @@ birth: 1190
 birthAccuracy: exact
 death: 1244
 deathAccuracy: exact
+activePlaces:
+  - beijing
+  - lingwu
 title: 契丹贤相，定中原制度
 tags:
   - 元

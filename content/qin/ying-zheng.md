@@ -12,9 +12,13 @@ primary: monarch
 birth: -259
 birthAccuracy: exact
 birthNote: 本纪明载「以秦昭王四十八年正月生於邯鄲」，秦昭王四十八年即前 259 年，非据享年逆推。
+birthPlaceId: handan
 death: -210
 deathAccuracy: exact
 deathNote: 本纪三十七年「七月丙寅，始皇崩於沙丘平臺」，三十七年即前 210 年。
+activePlaces:
+  - xianyang
+  - fengxiang
 title: 秦王，灭六国，后称始皇帝
 tags:
   - 秦国

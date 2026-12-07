@@ -11,8 +11,13 @@ categories:
 primary: monarch
 birth: 685
 birthAccuracy: exact
+birthPlaceId: luoyang
 death: 762
 deathAccuracy: exact
+activePlaces:
+  - luoyang
+  - changan
+  - chengdu
 title: 唐玄宗，开元盛世与天宝之乱
 tags:
   - 唐

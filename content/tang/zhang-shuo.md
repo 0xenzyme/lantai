@@ -12,8 +12,13 @@ primary: chancellor
 birth: 666
 birthAccuracy: approx
 birthNote: 旧传开元十八年薨、年六十四逆推；两唐书未直载生年。
+birthPlaceId: luoyang
 death: 730
 deathAccuracy: exact
+activePlaces:
+  - luoyang
+  - changan
+  - taiyuan
 title: 开元十八年薨，年六十四
 tags:
   - 唐

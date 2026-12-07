@@ -14,6 +14,10 @@ birth: 1047
 birthAccuracy: exact
 death: 1126
 deathAccuracy: exact
+activePlaces:
+  - kaifeng
+  - hangzhou
+  - changsha
 title: 北宋权相，四度当国十七年「六贼」之首
 tags:
   - 宋

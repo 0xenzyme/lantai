@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -251
 deathAccuracy: disputed
 deathNote: 《史記三家註·六國年表》前251年趙欄直記「十五 平原君卒」，《平原君虞卿列傳》亦作孝成王十五年；《趙世家》作十四年死，故展示前251並標 disputed。
+activePlaces:
+  - handan
 title: 赵相平原君，合纵救邯郸
 tags:
   - 赵国

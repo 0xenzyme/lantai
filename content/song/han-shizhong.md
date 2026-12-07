@@ -13,6 +13,10 @@ birth: 1089
 birthAccuracy: exact
 death: 1151
 deathAccuracy: exact
+activePlaces:
+  - hangzhou
+  - zhenjiang
+  - nanjing
 title: 蕲王，黄天荡阻金名将
 tags:
   - 宋

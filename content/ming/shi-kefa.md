@@ -17,6 +17,9 @@ birthNote: 本传不载生年，仅言其督师时「年四十余，无子」。
 death: 1645
 deathAccuracy: exact
 deathNote: 本传系城破于「大清顺治之二年」四月，可法被执大呼「我史督师也」遂杀之；《清史稿·世祖本纪》顺治二年四月丁丑「克扬州，故明阁部史可法不屈，杀之」，两书相合。
+activePlaces:
+  - nanjing
+  - yangzhou
 title: 南明督师，殉国扬州
 tags:
   - 明

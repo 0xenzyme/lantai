@@ -12,8 +12,11 @@ primary: official
 birth: -152
 birthAccuracy: approx
 birthNote: 生年无确载，据《平准书》年十三侍中倒推为前 152，为约数。
+birthPlaceId: luoyang
 death: -80
 deathAccuracy: exact
+activePlaces:
+  - changan
 title: 西汉大农令，盐铁官营、均输平准的推行者
 tags:
   - 盐铁官营

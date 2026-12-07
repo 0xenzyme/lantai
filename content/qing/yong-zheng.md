@@ -13,6 +13,8 @@ birth: 1678
 birthAccuracy: exact
 death: 1735
 deathAccuracy: exact
+activePlaces:
+  - beijing
 title: 肃政集权
 tags:
   - 清

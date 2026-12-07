@@ -12,6 +12,8 @@ primary: general
 birthAccuracy: unknown
 death: 643
 deathAccuracy: exact
+activePlaces:
+  - changan
 title: 灭高昌，承乾事发被斩
 tags:
   - 唐

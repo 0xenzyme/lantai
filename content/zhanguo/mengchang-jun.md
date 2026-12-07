@@ -16,6 +16,10 @@ birthNote: 原稿沿用约前389年为展示位；《史記·孟嘗君列傳》�
 death: -279
 deathAccuracy: approx
 deathNote: 《資治通鑑》卷004赧王三十六年（前279）在追述齐湣王亡、齐襄王复国后记孟尝君卒；《史記·孟嘗君列傳》只记襄王与薛公复亲后文卒。前279依《通鑑》系年作约卒，不作原典共同确年。
+activePlaces:
+  - linzi
+  - xianyang
+  - kaifeng
 title: 齐宗室薛公，秦齐魏三国历相
 tags:
   - 战国

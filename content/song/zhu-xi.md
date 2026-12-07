@@ -14,6 +14,10 @@ birth: 1130
 birthAccuracy: exact
 death: 1200
 deathAccuracy: exact
+activePlaces:
+  - jiujiang
+  - changsha
+  - hangzhou
 title: 晦庵，程朱理学集大成者
 tags:
   - 宋

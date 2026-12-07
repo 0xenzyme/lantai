@@ -10,6 +10,8 @@ birthAccuracy: unknown
 death: -676
 deathAccuracy: exact
 deathNote: 《史记·秦本纪》载德公立二年卒；《十二诸侯年表》以元年为前677年、二年为前676年。
+activePlaces:
+  - fengxiang
 title: 秦伯，始居雍城，初作伏
 sources:
   - work: 史記

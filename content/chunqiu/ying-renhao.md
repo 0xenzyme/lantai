@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -621
 deathAccuracy: exact
 deathNote: 《春秋左傳正義》卷18魯文公六年傳明記「秦伯任好卒」，魯文公六年為前621年；《史記三家註·十二諸侯年表》前621年列秦穆公三十九年薨，《史記·秦本紀》亦記三十九年卒。
+activePlaces:
+  - fengxiang
 title: 东争晋而西霸戎的秦君
 tags:
   - 秦国

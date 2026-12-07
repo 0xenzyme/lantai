@@ -20,6 +20,10 @@ birthNote: 据《明史·太祖本纪》：至正四年旱蝗大饥疫，「太�
 death: 1398
 deathAccuracy: exact
 deathNote: 《明史·太祖本纪》：洪武三十一年闰月乙酉「崩于西宫，年七十有一」。
+activePlaces:
+  - nanjing
+  - nanchang
+  - poyanghu
 title: 驱元建明
 tags:
   - 元

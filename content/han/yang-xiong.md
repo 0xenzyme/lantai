@@ -13,9 +13,12 @@ primary: literature
 birth: -53
 birthAccuracy: approx
 birthNote: 本传只载「年七十一，天凤五年卒」，未载生年；以卒年公元18年上推71年逆推，生年约当前53年，故作 approx。
+birthPlaceId: chengdu
 death: 18
 deathAccuracy: exact
 deathNote: 本传载「年七十一，天凤五年卒」；资治通鉴卷038系于天凤五年（戊寅，公元一八年），是岁扬雄卒。
+activePlaces:
+  - changan
 title: 西汉辞赋家、思想家，《太玄》《法言》作者
 tags:
   - 汉赋

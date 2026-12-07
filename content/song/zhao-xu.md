@@ -11,8 +11,11 @@ categories:
 primary: monarch
 birth: 1048
 birthAccuracy: exact
+birthPlaceId: kaifeng
 death: 1085
 deathAccuracy: exact
+activePlaces:
+  - kaifeng
 title: 宋神宗，锐意熙宁变法与元丰改制
 tags:
   - 宋

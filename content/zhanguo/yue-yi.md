@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -279
 deathAccuracy: approx
 deathNote: 《資治通鑑·卷004》赧王三十六年（前279）記樂毅遭騎劫取代後奔趙；《史記·樂毅列傳》又記其後與燕復通、往來為燕趙客卿，終卒於趙，但未載卒年。前279年為可定位活動下限，非死亡年、非壽數。
+activePlaces:
+  - linzi
 title: 燕上将军，合五国兵破齐
 tags:
   - 燕国

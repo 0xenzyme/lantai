@@ -12,6 +12,10 @@ birthAccuracy: unknown
 death: -591
 deathAccuracy: exact
 deathNote: 《春秋左传正义》宣公十八年经记「甲戌，楚子旅卒」；鲁宣公十八年为前591年。《史记·楚世家》亦记庄王二十三年卒。
+activePlaces:
+  - jiangling
+  - luoyang
+  - shangqiu
 title: 楚国霸主，问鼎中原
 tags:
   - 楚国

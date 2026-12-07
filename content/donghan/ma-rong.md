@@ -15,6 +15,8 @@ birthNote: 本传不载生年。载融“年八十八，延熹九年卒于家”
 death: 166
 deathAccuracy: exact
 deathNote: 《后汉书·马融列传》：“年八十八，延熹九年卒于家。遗令薄葬。”延熹九年即公元166年。
+activePlaces:
+  - luoyang
 title: 经学家，绛帐授徒，注遍群经
 tags:
   - 东汉

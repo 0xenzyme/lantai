@@ -10,6 +10,8 @@ birthAccuracy: unknown
 death: -425
 deathAccuracy: exact
 deathNote: 《六国年表》前425栏直记「三十三 襄子卒」；《赵世家》也记立三十三年卒，前457为年表元年。晋哀公四年据年表前456元年换算为前453，与晋阳之战年表相合，不构成前426年卒的异说。
+activePlaces:
+  - taiyuan
 title: 赵襄子，晋阳灭知伯
 sources:
   - work: 史記

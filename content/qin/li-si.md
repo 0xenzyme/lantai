@@ -13,6 +13,8 @@ primary: chancellor
 birthAccuracy: unknown
 death: -208
 deathAccuracy: exact
+activePlaces:
+  - xianyang
 title: 秦丞相，郡县与同文，腰斩咸阳
 tags:
   - 秦朝

@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -65
 deathAccuracy: exact
 deathNote: 《汉书·景武昭宣元成功臣表》义阳侯傅介子行：「七月乙巳封，十三年，元康元年薨。嗣子有罪，不得代。」元凤四年（前77）七月乙巳封侯，在位十三年而薨，即元康元年（前65）。本传只言「介子薨」不系年；原稿以元凤四年为活动下限，今据功臣表改订为确凿卒年。
+activePlaces:
+  - changan
 title: 平乐监，刺楼兰王安归，封义阳侯
 tags:
   - 西汉

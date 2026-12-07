@@ -19,6 +19,16 @@
     "qing"
   ],
   "gender": "male",
+  "birthPlaceId": "beijing",
+  "activePlaces": [
+    "beijing",
+    "jinan",
+    "qufu",
+    "suzhou",
+    "hangzhou",
+    "nanjing",
+    "zhenjiang"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -218,11 +228,42 @@
       ]
     }
   ],
-  "collections": [],
+  "collections": [
+    "kangyongqian-sanchao",
+    "taishanghuang"
+  ],
   "aliases": [
     "弘历",
     "清高宗",
     "乾隆"
+  ],
+  "works": [
+    {
+      "id": "qian-long-pipa-zhezhi",
+      "title": "枇杷折枝",
+      "kind": "painting",
+      "note": "高宗赐给张鹏翀的御笔花卉画，与《松竹双清图》并见于本传。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷504·艺术三·张鹏翀",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "qian-long-songzhu-shuangqing",
+      "title": "松竹双清图",
+      "kind": "painting",
+      "note": "高宗御笔，赐给曾在御舟奉命作画的张鹏翀。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷504·艺术三·张鹏翀",
+          "kind": "classic"
+        }
+      ]
+    }
   ],
   "sources": [
     {

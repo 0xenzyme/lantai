@@ -14,6 +14,8 @@ birth: 1592
 birthAccuracy: exact
 death: 1643
 deathAccuracy: exact
+activePlaces:
+  - beijing
 title: 改国号为清
 tags:
   - 清

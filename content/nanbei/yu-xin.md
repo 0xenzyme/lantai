@@ -15,6 +15,11 @@ birthNote: 隋开皇元年卒，年六十九，上推生年。
 death: 581
 deathAccuracy: exact
 deathNote: （周书·庾信传）书隋开皇元年卒，年六十九；卒于隋而不书隋年。
+activePlaces:
+  - nanjing
+  - yecheng
+  - jiangling
+  - changan
 title: 梁宫体而后转悲凉，「暮年诗赋动江关」
 tags:
   - 南北朝

@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -245
 deathAccuracy: approx
 deathNote: 《資治通鑑》卷006始皇帝二年（前245）直記廉頗取繁陽後因樂乘代將而奔魏；《史記·廉頗藺相如列傳》續記其在魏、楚，終卒壽春但無卒年。前245僅是本人可定位活動年，非死亡年或壽數。
+activePlaces:
+  - handan
 title: 赵将，长平守御、晚年奔魏楚
 tags:
   - 赵国

@@ -18,6 +18,17 @@ birthNote: 本传不载生年。据《三国志·魏书·武帝纪》建安二�
 death: 220
 deathAccuracy: exact
 deathNote: 《三国志·魏书·武帝纪》：建安二十五年春正月「庚子，王崩于洛阳，年六十六」。谥曰武王，葬高陵。
+activePlaces:
+  - luoyang
+  - jinan
+  - kaifeng
+  - guandu
+  - yecheng
+  - xiangyang
+  - chibi
+  - tongguan
+  - changan
+  - hanzhong
 title: 魏王、丞相，挟天子以令诸侯
 tags:
   - 三国

@@ -91,6 +91,9 @@
         "jin-guo"
       ],
       "gender": "male",
+      "activePlaces": [
+        "luoyang"
+      ],
       "lane": ""
     },
     {
@@ -114,6 +117,11 @@
         "chu"
       ],
       "gender": "male",
+      "activePlaces": [
+        "jiangling",
+        "luoyang",
+        "shangqiu"
+      ],
       "lane": ""
     },
     {
@@ -413,7 +421,8 @@
   ],
   "collections": [
     "chunqiu-wuba",
-    "rujia-chuancheng"
+    "rujia-chuancheng",
+    "zhuzi-baijia"
   ],
   "collectionRecords": [
     {
@@ -554,6 +563,10 @@
             "zhu-guo"
           ],
           "gender": "male",
+          "activePlaces": [
+            "kaifeng",
+            "linzi"
+          ],
           "lane": ""
         },
         {
@@ -584,9 +597,49 @@
             "song"
           ],
           "gender": "male",
+          "activePlaces": [
+            "jiujiang",
+            "changsha",
+            "hangzhou"
+          ],
           "lane": ""
         }
       ]
+    },
+    {
+      "contractVersion": 1,
+      "id": "zhuzi-baijia",
+      "name": "诸子百家",
+      "category": "thought",
+      "summary": "看见孩子快掉进井里，人为什么会心惊？孟子从这一念追问仁的起点。荀子却从另一件小事问起：人饿了想吃饭，见到长辈却知道先让，这份礼让是从哪里学来的？",
+      "tags": [
+        "先秦思想",
+        "性善与性恶",
+        "儒墨之辩"
+      ],
+      "featuredOrder": 27,
+      "listType": "curated",
+      "dynasties": [
+        "spring-autumn",
+        "warring-states"
+      ],
+      "memberSearchTerms": [
+        "孔丘",
+        "孔子",
+        "墨翟",
+        "墨子",
+        "子墨子",
+        "孟轲",
+        "孟子",
+        "庄子",
+        "庄周",
+        "荀况",
+        "荀子",
+        "韩非",
+        "韩非子"
+      ],
+      "memberCount": 6,
+      "featuredMembers": []
     }
   ],
   "sources": [

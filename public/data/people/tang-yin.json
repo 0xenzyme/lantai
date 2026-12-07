@@ -22,6 +22,13 @@
     "ming"
   ],
   "gender": "male",
+  "birthPlaceId": "suzhou",
+  "activePlaces": [
+    "suzhou",
+    "nanjing",
+    "beijing",
+    "nanchang"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -58,7 +65,50 @@
     }
   ],
   "events": [],
-  "collections": [],
+  "collections": [
+    "jiangnan-sida-caizi"
+  ],
+  "works": [
+    {
+      "id": "tang-yin-ji",
+      "title": "唐寅集",
+      "kind": "book",
+      "note": "别集四卷。",
+      "sources": [
+        {
+          "work": "明史",
+          "part": "卷99·艺文四",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "tang-yin-huapu",
+      "title": "画谱",
+      "kind": "book",
+      "note": "三卷，著录于艺术类。",
+      "sources": [
+        {
+          "work": "明史",
+          "part": "卷98·艺文三",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "tang-yin-pipa",
+      "title": "琵琶行诗意画",
+      "kind": "painting",
+      "note": "据题材标目。清高宗题金廷标《琵琶行图》时说，唐寅旧图把琵琶伎画在别船，金廷标则只画白居易侧耳听。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷504·艺术三·金廷标",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
       "work": "明史",

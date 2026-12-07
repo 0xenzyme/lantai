@@ -15,6 +15,12 @@ birthAccuracy: disputed
 birthNote: 生年有前 256、前 247 两说
 death: -195
 deathAccuracy: exact
+activePlaces:
+  - xianyang
+  - hanzhong
+  - xingyang
+  - gaixia
+  - changan
 title: 汉高祖，布衣提三尺剑取天下
 tags:
   - 汉

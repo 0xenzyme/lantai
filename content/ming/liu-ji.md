@@ -19,6 +19,9 @@ birthNote: 明史本传不载生年，仅卒时书「居一月而卒，年六十
 death: 1375
 deathAccuracy: exact
 deathNote: 本传书洪武八年三月帝亲制文赐之，遣使护归，居一月而卒；卷105功臣世表作八年四月丁巳卒。洪武八年即1375年。
+activePlaces:
+  - nanjing
+  - poyanghu
 title: 刘伯温，开国谋主
 tags:
   - 明

@@ -12,9 +12,13 @@ primary: chancellor
 birth: 1503
 birthAccuracy: approx
 birthNote: 本传不载生年，仅载「万历十年，阶年八十」（明史卷213）；万历十年当1582年，以本库虚岁口径逆推生于1503年，系享年逆推，作 approx。
+birthPlaceId: shanghai
 death: 1583
 deathAccuracy: exact
 deathNote: 本传载万历十年存问后「明年卒」，万历十一年当1583年；赠太师，谥文贞（明史卷213）。
+activePlaces:
+  - beijing
+  - shanghai
 title: 代严嵩当国、匡救嘉隆之政的名相
 tags:
   - 明

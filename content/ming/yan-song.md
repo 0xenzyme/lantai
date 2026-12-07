@@ -17,6 +17,10 @@ birthNote: 本传不载生年。嵩嘉靖四十一年（1562）罢相南归，�
 death: 1567
 deathAccuracy: approx
 deathNote: 本传不载卒年。严世蕃伏诛在嘉靖四十四年（1565，据卷18世宗本纪「辛酉，严世蕃伏诛」），本传随后言「又二年，嵩老病，寄食墓舍以死」，逆推嵩卒约当隆庆元年（1567）；原稿 1567 与此相合，年份保留，accuracy 降为 approx。
+activePlaces:
+  - nanjing
+  - beijing
+  - nanchang
 title: 嘉靖权相
 tags:
   - 明

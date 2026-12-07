@@ -14,6 +14,9 @@ birthAccuracy: approx
 birthNote: 生年无确载，由卒年与屯田奏时年逾七十倒推为前 137，为约数。
 death: -52
 deathAccuracy: exact
+activePlaces:
+  - changan
+  - jiuquan
 title: 西汉后将军，屯田平羌，麒麟阁功臣
 tags:
   - 西汉

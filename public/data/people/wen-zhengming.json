@@ -22,6 +22,11 @@
     "ming"
   ],
   "gender": "male",
+  "birthPlaceId": "suzhou",
+  "activePlaces": [
+    "suzhou",
+    "beijing"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -58,7 +63,37 @@
     }
   ],
   "events": [],
-  "collections": [],
+  "collections": [
+    "jiangnan-sida-caizi"
+  ],
+  "works": [
+    {
+      "id": "wen-zhengming-futianji",
+      "title": "甫田集",
+      "kind": "book",
+      "note": "别集三十五卷。",
+      "sources": [
+        {
+          "work": "明史",
+          "part": "卷99·艺文四",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "wen-zhengming-wuzong-shilu",
+      "title": "武宗实录",
+      "kind": "book",
+      "note": "文徵明任翰林院待诏时参与纂修。",
+      "sources": [
+        {
+          "work": "明史",
+          "part": "卷287·文苑三·文徵明",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
       "work": "明史",

@@ -13,6 +13,10 @@ birthAccuracy: unknown
 death: 231
 deathAccuracy: exact
 deathNote: 本传记飞矢中郃右膝薨，谥壮侯，不载月日。通鉴卷72系太和五年（西元231年）追诸葛亮至木门战死。
+activePlaces:
+  - guandu
+  - yecheng
+  - hanzhong
 title: 魏车骑将军，街亭破马谡
 tags:
   - 三国

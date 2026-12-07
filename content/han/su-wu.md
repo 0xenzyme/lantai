@@ -13,6 +13,8 @@ primary: diplomat
 birthAccuracy: unknown
 death: -60
 deathAccuracy: exact
+activePlaces:
+  - changan
 title: 西汉典属国，持节使匈奴十九年
 tags:
   - 西汉

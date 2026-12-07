@@ -13,6 +13,13 @@ birthAccuracy: unknown
 death: 227
 deathAccuracy: exact
 deathNote: 本传明载太和元年薨，正文注（227年），谥壮侯；不书月日。
+activePlaces:
+  - luoyang
+  - yecheng
+  - jiangling
+  - tongguan
+  - hanzhong
+  - xiangyang
 title: 魏右将军，解樊城之围
 tags:
   - 三国

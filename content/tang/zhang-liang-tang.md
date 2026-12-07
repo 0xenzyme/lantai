@@ -10,8 +10,13 @@ categories:
   - chancellor
 primary: chancellor
 birthAccuracy: unknown
+birthPlaceId: xingyang
 death: 646
 deathAccuracy: exact
+activePlaces:
+  - xingyang
+  - luoyang
+  - changan
 title: 贞观二十年斩于市
 tags:
   - 唐

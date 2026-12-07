@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -637
 deathAccuracy: exact
 deathNote: 《春秋左傳正義》卷14鲁僖公二十三年經直书“夏五月庚寅宋公茲父卒”，傳言伤于前一年泓战；该年为前637。《史記·宋微子世家》名茲甫，經作茲父，为名的异文。
+activePlaces:
+  - shangqiu
 title: 争盟诸侯、泓战伤股的宋君
 tags:
   - 宋国

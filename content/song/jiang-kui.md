@@ -15,6 +15,10 @@ birthAccuracy: exact
 death: 1221
 deathAccuracy: approx
 deathNote: 卒年约嘉定十四年（1221），一说其后数年。
+activePlaces:
+  - yangzhou
+  - suzhou
+  - hangzhou
 title: 自度曲律吕双绝与清空骚雅之白石道人
 tags:
   - 宋

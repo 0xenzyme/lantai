@@ -13,6 +13,8 @@ birth: 1760
 birthAccuracy: exact
 death: 1820
 deathAccuracy: exact
+activePlaces:
+  - beijing
 title: 亲政诛和珅
 tags:
   - 清

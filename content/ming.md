@@ -256,3 +256,4 @@
 | [she-chongming-1629](ming/she-chongming-1629.md) | 奢崇明 | 奢崇明 | full |
 | [an-bangyan-1629](ming/an-bangyan-1629.md) | 安邦彦 | 安邦彦 | full |
 | [huo-shai-1495](ming/huo-shai-1495.md) | 火筛 | 火筛 | full |
+| [xu-zhenqing](ming/xu-zhenqing.md) | 徐祯卿 | 徐祯卿 | full |

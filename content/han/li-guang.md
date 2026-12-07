@@ -13,6 +13,11 @@ birthAccuracy: unknown
 birthNote: 生年不详
 death: -119
 deathAccuracy: exact
+activePlaces:
+  - changan
+  - daijun
+  - dingxiang
+  - mobei
 title: 西汉名将，匈奴号飞将军
 tags:
   - 西汉

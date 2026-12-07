@@ -12,6 +12,11 @@ birthAccuracy: unknown
 death: -238
 deathAccuracy: exact
 deathNote: 《史記·春申君列傳》記考烈王卒後黃歇為李園死士所殺，末記「是歲也，秦始皇帝立九年矣」；《資治通鑑·卷006》始皇帝九年標前238年並同記棘門刺殺，故定前238年。
+activePlaces:
+  - xianyang
+  - handan
+  - hanguguan
+  - suzhou
 title: 楚相，助太子完归国继位
 tags:
   - 楚国

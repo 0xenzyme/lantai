@@ -408,3 +408,6 @@
 | [moqi-xie](song/moqi-xie.md) | 万俟卨 | 万俟卨 | full |
 | [wang-boyan](song/wang-boyan.md) | 汪伯彦 | 汪伯彦 | full |
 | [fan-xiang](song/fan-xiang.md) | 范祥 | 范祥 | full |
+| [yang-yanzhao](song/yang-yanzhao.md) | 杨延昭 | 杨延昭 | full |
+| [yang-wenguang](song/yang-wenguang.md) | 杨文广 | 杨文广 | full |
+| [lv-huiqing](song/lv-huiqing.md) | 吕惠卿 | 吕惠卿 | full |

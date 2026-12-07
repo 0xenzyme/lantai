@@ -14,6 +14,11 @@ birthAccuracy: unknown
 death: 61
 deathAccuracy: exact
 deathNote: 本传记「永平四年，卒」，即公元61年；生年原典不载，享年无考，birth 留空维持 unknown。
+activePlaces:
+  - handan
+  - yecheng
+  - changan
+  - luoyang
 title: 云台二十八将，捕虏将军破羌东西邯
 tags:
   - 东汉

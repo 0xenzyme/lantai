@@ -16,6 +16,11 @@ birth: 1007
 birthAccuracy: exact
 death: 1072
 deathAccuracy: exact
+activePlaces:
+  - kaifeng
+  - luoyang
+  - yangzhou
+  - shangqiu
 title: 北宋文宗与古文运动领袖，六一居士
 tags:
   - 宋

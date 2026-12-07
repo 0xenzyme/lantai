@@ -15,6 +15,9 @@ birth: 1021
 birthAccuracy: exact
 death: 1086
 deathAccuracy: exact
+activePlaces:
+  - kaifeng
+  - nanjing
 title: 熙宁变法主帅，荆公新学与唐宋八大家
 tags:
   - 宋

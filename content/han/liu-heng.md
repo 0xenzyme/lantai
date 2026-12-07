@@ -15,6 +15,10 @@ birthAccuracy: approx
 birthNote: 生年无直接记载，前 203 由卒年与即位年岁倒推，为约数。
 death: -157
 deathAccuracy: exact
+activePlaces:
+  - changan
+  - taiyuan
+  - fengxiang
 title: 汉文帝，与民休息，除肉刑，开文景之治
 tags:
   - 西汉

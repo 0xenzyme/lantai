@@ -14,6 +14,11 @@ birth: 1012
 birthAccuracy: exact
 death: 1067
 deathAccuracy: exact
+activePlaces:
+  - luoyang
+  - kaifeng
+  - fuzhou
+  - hangzhou
 title: 宋四家之首造万安桥著茶录荔枝谱忠惠蔡君谟
 tags:
   - 宋

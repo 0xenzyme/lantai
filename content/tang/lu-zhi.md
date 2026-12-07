@@ -14,6 +14,12 @@ birthAccuracy: approx
 birthNote: 旧唐书、新唐书只记顺宗召还、诏未至而卒，年五十二。资治通鉴系追诏于永贞元年三月。生年原典不载，由卒年805与享年五十二倒推为754。
 death: 805
 deathAccuracy: exact
+activePlaces:
+  - shouchun
+  - changan
+  - xianyang
+  - hanzhong
+  - luoyang
 title: 奉天草诏称内相，贞元八年拜相，贬死忠州
 tags:
   - 唐

@@ -11,8 +11,13 @@ categories:
 primary: chancellor
 birth: 1018
 birthAccuracy: exact
+birthPlaceId: shouchun
 death: 1089
 deathAccuracy: exact
+activePlaces:
+  - kaifeng
+  - yangzhou
+  - chengdu
 title: 北宋名相，元祐更化主政重臣
 tags:
   - 宋

@@ -25,6 +25,11 @@
     "jin"
   ],
   "gender": "male",
+  "activePlaces": [
+    "changan",
+    "nanjing",
+    "jiangling"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -49,10 +54,51 @@
     }
   ],
   "events": [],
-  "collections": [],
+  "collections": [
+    "haishang-yuanhang",
+    "xixing-qiufa"
+  ],
   "aliases": [
     "法显",
     "沙门法显"
+  ],
+  "works": [
+    {
+      "id": "fa-xian-fo-guo-ji",
+      "title": "佛国记",
+      "kind": "book",
+      "note": "法显记西行沿途诸国的见闻。《隋书》著录一卷，明题法显撰。",
+      "sources": [
+        {
+          "work": "隋书",
+          "part": "卷33·经籍志二",
+          "kind": "classic"
+        },
+        {
+          "work": "魏书",
+          "part": "卷114·释老志",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "fa-xian-seng-qi-lv",
+      "title": "僧祇律",
+      "kind": "book",
+      "note": "法显携律本归国，在江南与天竺禅师共同辨定译文。",
+      "sources": [
+        {
+          "work": "魏书",
+          "part": "卷114·释老志",
+          "kind": "classic"
+        },
+        {
+          "work": "隋书",
+          "part": "卷35·经籍志四",
+          "kind": "classic"
+        }
+      ]
+    }
   ],
   "sources": [
     {

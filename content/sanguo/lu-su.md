@@ -17,6 +17,10 @@ birthNote: 本传仅云建安二十二年卒、年四十六，不记生年。通
 death: 217
 deathAccuracy: exact
 deathNote: 本传云建安二十二年卒，不记月。通鉴卷68标西元二一七年，不改入下一年。
+activePlaces:
+  - suzhou
+  - chibi
+  - zhenjiang
 title: 横江将军，榻上策，力主联刘
 tags:
   - 三国

@@ -14,6 +14,11 @@ birthAccuracy: unknown
 death: -190
 deathAccuracy: exact
 deathNote: 《史记·曹相国世家》系卒于惠帝五年（前190）；《汉书》本传书「为相国三年，薨」，自萧何卒年（惠帝二年）推得相合。
+activePlaces:
+  - xianyang
+  - hanzhong
+  - linzi
+  - changan
 title: 汉相国，萧规曹随，清静无为
 tags:
   - 汉初

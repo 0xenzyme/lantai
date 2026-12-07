@@ -11,8 +11,18 @@ categories:
 primary: monarch
 birth: 1654
 birthAccuracy: exact
+birthPlaceId: beijing
 death: 1722
 deathAccuracy: exact
+activePlaces:
+  - beijing
+  - mobei
+  - qufu
+  - yangzhou
+  - zhenjiang
+  - suzhou
+  - hangzhou
+  - nanjing
 title: 康乾盛世之始
 tags:
   - 清
@@ -24,6 +34,23 @@ sources:
   - work: 清史稿
     part: 圣祖本纪
     kind: classic
+works:
+  - id: kang-xi-wanshi-shibiao
+    title: 万世师表
+    kind: calligraphy
+    note: 圣祖为孔庙书额，悬于大成殿，并颁各省学宫。
+    sources:
+      - work: 清史稿
+        part: 卷84·礼志·先师孔子
+        kind: classic
+  - id: kang-xi-yiluntang
+    title: 彝伦堂
+    kind: calligraphy
+    note: 国子监落成时，圣祖为彝伦堂书额。
+    sources:
+      - work: 清史稿
+        part: 卷8·圣祖本纪
+        kind: classic
 ---
 
 玄烨是顺治帝第三子，顺治十一年三月生于景仁宫。顺治十八年正月，他八岁即位，同年改元康熙，由索尼、苏克萨哈、遏必隆、鳌拜四大臣辅政。康熙八年，他令年轻侍卫、拜唐阿习扑击之戏，鳌拜入见时即被擒拿，交廷臣审讯。案列罪三十，原拟族诛；康熙念其多年效力、屡立战功，免死改为籍没拘禁。本纪记其后设善扑营，由近臣统领。

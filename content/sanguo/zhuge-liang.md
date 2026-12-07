@@ -17,6 +17,12 @@ birthNote: 本传不书生年。建兴十二年八月卒于军，时年五十四
 death: 234
 deathAccuracy: exact
 deathNote: 本传载其年八月疾病，卒于军，其年为建兴十二年。后主传载秋八月亮卒渭滨。通鉴青龙二年（西元二三四年）八月记是月亮卒于军中。陈寿表称青龙二年秋病卒。诸葛瞻传附注建兴十二年即公元234年。卒年由年号与通鉴纪年写明，故标 exact。
+activePlaces:
+  - xiangyang
+  - jiangling
+  - chengdu
+  - baidicheng
+  - hanzhong
 title: 蜀汉丞相，永安受托，卒于五丈原
 tags:
   - 三国

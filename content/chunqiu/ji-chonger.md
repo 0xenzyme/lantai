@@ -14,6 +14,8 @@ birthNote: 《史记·晋世家》称重耳奔狄时年四十三，以献公二�
 death: -628
 deathAccuracy: exact
 deathNote: 《春秋左傳正義》卷16《僖公三十二年经》明记十二月己卯晋侯重耳卒；僖公三十二年通算前628年。
+activePlaces:
+  - luoyang
 title: 晋国国君，春秋霸主
 tags:
   - 晋国

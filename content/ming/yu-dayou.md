@@ -15,6 +15,11 @@ birthNote: 本传不载生年；旧录 1503 年系据卒年与享年按虚岁口
 death: 1580
 deathAccuracy: approx
 deathNote: 本传仅记万历元年复任、三疏乞归而卒，赠左都督谥武襄，不载卒年；旧录 1580 年保留为约年，并据以逆推生年。
+activePlaces:
+  - suzhou
+  - shanghai
+  - datong
+  - guangzhou
 title: 俞家军，与戚齐名
 tags:
   - 明

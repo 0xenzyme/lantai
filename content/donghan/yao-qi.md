@@ -15,6 +15,10 @@ birthNote: 本传只记字籍、状貌与父官，不载生年，生年不可考
 death: 34
 deathAccuracy: exact
 deathNote: 本传明书「十年卒」，即建武十年（公元34年），帝亲临襚敛，谥曰忠侯。
+activePlaces:
+  - beijing
+  - yecheng
+  - luoyang
 title: 云台将，瞋目全光武于蓟城
 tags:
   - 东汉

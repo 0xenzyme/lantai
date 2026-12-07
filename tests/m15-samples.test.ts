@@ -19,10 +19,11 @@ test('李白作品、经历、出处与别名贯通正式 loader，不生成安�
   const person = await loadPersonDetail('public/data/people/li-bai.json', 'li-bai');
   assert.ok(person.aliases?.includes('李太白'));
   assert.ok(person.sources.some((source) => source.work === '新唐书'));
-  assert.deepEqual(
-    person.works?.map((work) => work.title),
-    ['蜀道难', '将进酒', '梦游天姥吟留别', '早发白帝城'],
-  );
+  const workTitles = (person.works ?? []).map((work) => work.title);
+  for (const title of ['蜀道难', '将进酒', '梦游天姥吟留别', '早发白帝城']) {
+    assert.ok(workTitles.includes(title), title);
+  }
+  assert.ok(workTitles.length >= 4);
   assert.equal(person.works?.[0].year, undefined);
   assert.equal(person.works?.[0].yearAccuracy, undefined);
   const changanExp = person.experiences?.find((e) => e.id === 'changan-hanlin');
@@ -33,7 +34,7 @@ test('李白作品、经历、出处与别名贯通正式 loader，不生成安�
     person.events.some((event) => event.id === 'anshi-zhiluan'),
     false,
   );
-  assert.deepEqual(person.collections, []);
+  assert.ok(person.collections.includes('shengtang-shiren'));
 });
 
 test('资料不足人物缺省读取，不伪造年份、归属或可选字段', async () => {

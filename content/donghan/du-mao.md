@@ -14,6 +14,11 @@ birthAccuracy: unknown
 death: 43
 deathAccuracy: exact
 deathNote: 本传书「十九年，卒」，系建武十九年（43）；生年本传、《资治通鉴》均不载，留空。
+activePlaces:
+  - yecheng
+  - taiyuan
+  - daijun
+  - datong
 title: 云台将，骠骑屯北拒卢芳
 tags:
   - 东汉

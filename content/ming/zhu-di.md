@@ -15,6 +15,12 @@ birthNote: 《明史·成祖本纪》不载生年，惟永乐二十二年秋七�
 death: 1424
 deathAccuracy: exact
 deathNote: 《明史·成祖本纪》：永乐二十二年七月己丑「次苍崖戍，不豫」，庚寅「至榆木川，大渐」，辛卯「崩，年六十有五」。
+activePlaces:
+  - beijing
+  - jinan
+  - zhenjiang
+  - nanjing
+  - mobei
 title: 永乐大帝，迁都北京
 tags:
   - 明

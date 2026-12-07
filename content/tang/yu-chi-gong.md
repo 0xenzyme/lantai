@@ -15,6 +15,9 @@ birthAccuracy: approx
 birthNote: 两唐书未直载生年，据显庆三年薨年七十四逆推。
 death: 658
 deathAccuracy: exact
+activePlaces:
+  - changan
+  - xiangyang
 title: 鄂国公，玄武门之功，凌烟阁功臣
 tags:
   - 唐

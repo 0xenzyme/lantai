@@ -17,6 +17,9 @@ birthNote: 两唐书本传不载生年，唯载卒时年五十——旧唐书「
 death: 852
 deathAccuracy: approx
 deathNote: 两唐书本传与资治通鉴皆不载卒年，旧唐书唯载卒时年五十；852 依卒于大中六年（当公元 852 年）之说，该系年不在本地原典，故作 approx 而非 exact。
+activePlaces:
+  - yangzhou
+  - changan
 title: 中书舍人，晚唐俊爽之诗，阿房宫赋与注《孙子》，小李杜
 tags:
   - 唐

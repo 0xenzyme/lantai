@@ -15,6 +15,12 @@ birthNote: 本传仅言王莽居摄中起兵事泄「隆以年未七岁，故得
 death: 57
 deathAccuracy: exact
 deathNote: 本传书「中元二年，卒，谥曰靖侯」，中元二年当公元57年。
+activePlaces:
+  - changan
+  - luoyang
+  - yecheng
+  - shangqiu
+  - jiangling
 title: 云台二十八将，代吴汉行大司军事
 tags:
   - 东汉

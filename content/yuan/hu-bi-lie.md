@@ -16,6 +16,9 @@ birthNote: 《元史·世祖本纪》记「以乙亥岁八月乙卯生」，乙�
 death: 1294
 deathAccuracy: exact
 deathNote: 《元史·世祖本纪》记至元三十一年正月「帝崩于紫檀殿」，即1294年；同纪记「在位三十五年，寿八十」。
+activePlaces:
+  - beijing
+  - dali
 title: 元世祖，灭宋建元的大汗
 tags:
   - 元

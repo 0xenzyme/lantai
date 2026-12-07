@@ -15,6 +15,8 @@ birthNote: 《明史》卷213本传通篇不载生年与享年；1513 系升档�
 death: 1578
 deathAccuracy: approx
 deathNote: 本传仅言「居家数年，卒」，不系卒年与享年；1578 系升档前旧稿承自现代研究的通行年（万历六年卒），本库 raw/ 原典无法核证，降为 approx 保留待考，原典可确证者惟卒后「赠太师，谥文襄」。
+activePlaces:
+  - beijing
 title: 俺答封贡的主持者
 tags:
   - 明

@@ -13,6 +13,8 @@ birth: 1127
 birthAccuracy: exact
 death: 1194
 deathAccuracy: exact
+activePlaces:
+  - hangzhou
 title: 宋孝宗，南宋中兴之主与乾淳之治
 tags:
   - 宋

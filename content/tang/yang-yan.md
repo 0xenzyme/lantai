@@ -12,8 +12,13 @@ primary: chancellor
 birth: 727
 birthAccuracy: approx
 birthNote: 旧唐书、新唐书载其卒时年五十五，由卒年建中二年十月（781）倒推为727，原典不载生年
+birthPlaceId: fengxiang
 death: 781
 deathAccuracy: exact
+activePlaces:
+  - hexi
+  - fengxiang
+  - changan
 title: 德宗相，创行两税法，改写天下赋税大政
 tags:
   - 唐

@@ -16,6 +16,8 @@ birthNote: 《晋书·谢安传》只记「寻薨，时年六十六」，不书�
 death: 385
 deathAccuracy: exact
 deathNote: 《资治通鉴》卷一○六明记太元十年（385）八月丁酉「建昌文靖公谢安薨」，《晋书·谢安传》记「寻薨，时年六十六」，与385年相合。
+activePlaces:
+  - yangzhou
 title: 太保，围棋赌墅，淝水之主
 tags:
   - 东晋

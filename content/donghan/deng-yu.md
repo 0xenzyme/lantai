@@ -16,6 +16,10 @@ birthNote: 本传不载生年，惟记「永平元年，年五十七薨」，以
 death: 58
 deathAccuracy: exact
 deathNote: 本传记「永平元年，年五十七薨，谥曰元侯」，永平元年即公元58年，卒年有明文。
+activePlaces:
+  - changan
+  - yecheng
+  - luoyang
 title: 云台之首，佐光武定河北
 tags:
   - 东汉
