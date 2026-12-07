@@ -17,6 +17,33 @@ sources:
   - work: 晋书
     part: 载记第七·石世
     kind: classic
+experiences:
+  - id: shi-shi-siwei-liushi-linchao
+    label: 虎卒世嗣伪位，刘氏临朝、豺农相攻
+    year: 349
+    yearAccuracy: exact
+    yearNote: 《晋书》卷008穆帝纪系永和五年（349）夏四月：「石季龍死，子世嗣偽位」。
+    note: 季龙以世母刘氏贵而立之为太子，旋疾笃死，世即伪位，尊刘氏为皇太后临朝，进张豺为丞相；豺请以石遵、石鉴为左右丞相以尉其心，又与张举谋诛李农，举以谋告农，农率骑百余奔广宗、率乞活数万家保于上白，刘氏使张举统宿卫精卒围之，邺中群盗大起迭相劫掠。
+    sources:
+      - work: 晋书
+        part: 卷008·穆帝纪
+        kind: classic
+      - work: 晋书
+        part: 卷107·载记第七·石世
+        kind: classic
+  - id: shi-shi-zun-li-cheng-jiangwang
+    label: 石遵自李城举兵，废世为谯王、在位三十三日
+    year: 349
+    yearAccuracy: exact
+    yearNote: 《晋书》卷008穆帝纪系永和五年（349）五月：「石遵廢世而自立」；《晋书》卷107称「世凡立三十三日」。
+    note: 石遵闻季龙之死屯于河内，姚弋仲、苻洪、石闵等平秦、洛班师遇遵于李城，劝其声张豺之罪鼓行而讨；遵檄至邺，耆旧羯士逾城迎遵、张离率龙腾二千斩关内遵，行至荡阴已有九万、石闵为前锋。刘氏惧，矫令加遵丞相大司马都督中外诸军录尚书事、黄钺九锡；遵至安阳亭执斩张豺于平乐市，入自凤阳门即位，封世为谯王邑万户待以不臣之礼、废刘氏为太妃，寻皆杀之。
+    sources:
+      - work: 晋书
+        part: 卷008·穆帝纪
+        kind: classic
+      - work: 晋书
+        part: 卷107·载记第七·石世
+        kind: classic
 ---
 
 石虎之少子，母刘氏，刘曜之女。
