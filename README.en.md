@@ -4,8 +4,8 @@
 [![License: MIT](https://img.shields.io/badge/Code-MIT-blue)](LICENSE)
 [![Content: CC BY-SA 4.0](https://img.shields.io/badge/Content-CC%20BY--SA%204.0-orange)](LICENSE-CONTENT.md)
 
-**3,521 historical figures · 698 events · 2070 BCE — 1949 CE**, aligned on a single zoomable, searchable timeline.
-Lifelines of people sit next to the wars and events of their time — drag Li Bai next to the An Lushan Rebellion and history becomes a web.
+**3,630 historical figures · 762 events · 71 thematic collections · 80 historical cities · 2070 BCE — 1949 CE**, aligned on a single zoomable, searchable timeline.
+Lifelines of people sit next to wars, institutions, cities, and classical works — drag Li Bai next to the An Lushan Rebellion and history becomes a web.
 
 > **Try it live: <https://lantai.0xenzyme.dev>**
 > Pure static site, no login required. 中文说明见 [README.md](README.md)。
@@ -14,11 +14,13 @@ Lifelines of people sit next to the wars and events of their time — drag Li Ba
 
 ## Highlights
 
-- **People and events on one axis**: select any person or event and a gold year line anchors everything alive at that moment into one vertical slice. Every viewport and selection is a shareable URL.
-- **Adaptive density**: at full span, hundreds of lifelines compress into dense bars; zoom into a narrow window and rows upgrade automatically to "name · dates · lifeline" cards — no manual toggle.
-- **Shareable, exportable**: deep links restore viewport, chapter and selection; export the current view as PNG or SVG.
-- **Mobile ready**: the primary path works at 375px width with 44px touch targets.
-- **One archival design**: a paper, wood and gold "chronicle archive" palette shared by the canvas and every page via a single token map.
+- **Panoramic timeline canvas**: people and events share one axis; selecting any entry drops a gold year line across everything alive at that moment. Density upgrades automatically as you zoom, and every viewport, chapter, and selection is a shareable deep link.
+- **"That Year" & Comparison Desk**: jump to any BCE/CE year or reign title (570 reign titles indexed) to see concurrent rulers, ongoing events, and living figures with exact ages; compare 2–8 figures side by side with lifespan overlaps, same-age milestones, shared events, and shortest verified relation paths.
+- **71 thematic collections & history-vs-folklore notes**: curated cohorts across politics, warfare, literature, and travel routes, labeled by provenance (`roster` / `traditional` / `curated`), with side-by-side "standard history vs. romance/variant" comparisons, timelines, and works views.
+- **"One City, A Thousand Years"**: 80 structured historical places linking ancient and modern names, chronologically aggregating each city's major events and notable figures.
+- **Institutions, guided paths & intent search**: 24 institutional concepts, 16 structured reading paths, 1,464 works, and 8,888 verified relation edges, surfaced via ⌘K intent search across years, reign titles, ancient/modern places, concepts, and people.
+- **Local-first Study & high-density share cards**: browser-local bookmarks, saved comparisons, and reading progress (`localStorage` with JSON import/export and graceful incognito fallback); export timelines as PNG / true vector SVG plus 4 high-density share cards (That Year, Comparison, Collection map, History-vs-variant).
+- **Four-tier dating confidence & primary-source verification**: every life and event date preserves `exact` / `approx` / `disputed` / `unknown` provenance with notes verified against classical chronicles.
 
 ![Tang overview: hundreds of lifelines on one axis](.github/assets/timeline-overview.jpg)
 
@@ -27,10 +29,10 @@ Lifelines of people sit next to the wars and events of their time — drag Li Ba
 ## Engineering notes
 
 - **Canvas timeline engine**: [d3-zoom](https://d3js.org/d3-zoom) gestures with a custom lane layout; 4,000+ entries stay smooth across four millennia.
-- **Canvas accessibility**: a DOM entity list stays in sync with the viewport, so keyboard and screen-reader users can walk through the real entries in view — where most canvas projects ship nothing.
-- **Lean first package**: the boot path loads a lean index under 200KB gzipped; full event lines load on demand with an automatic fallback.
-- **Light and static**: runtime dependencies are React plus d3-zoom/scale/selection. No server, no database, no external fonts or third-party scripts; `dist/` self-hosts on any static server (full CSP).
-- **Content as code**: one Markdown file per person, JSON Schema validation and lint gates at compile time, same CI as the code.
+- **Canvas accessibility**: a DOM entity list stays in sync with the viewport for keyboard and screen-reader traversal; the primary mobile path works at 375px width with 44px touch targets.
+- **Lean boot & static prerendering**: the boot path loads lean indexes and fetches details on demand; build-time prerendering outputs all index pages, 26 eras, 80 places, 24 concepts, 71 collections, 16 guided paths, and `sitemap.xml`.
+- **Light and static**: zero server, zero database, zero external fonts or third-party scripts; `dist/` self-hosts on any static server with full CSP. Light (rice-paper) and dark archival themes share one token map.
+- **Content as code**: people, events, collections, concepts, and paths live in Markdown with JSON Schema validation, chronological/relation lint gates, and CI alongside application code.
 
 ## Quick start
 
@@ -39,27 +41,28 @@ Requires Node.js 22 or newer.
 ```bash
 npm ci
 npm run dev        # http://localhost:5180
-npm run build      # type checks + content validation + dist/
+npm run build      # type checks + content validation + prerendered dist/
 npm test
 ```
 
-## Contributing content
+## Contributing content & docs
 
 Adding a person is one Markdown file:
 
 ```bash
 npm run people:new -- <topic> <id>   # scaffolds content/<topic>/<id>.md
 # fill in identity, life dates and sources, then:
-npm run people:format && npm run content
+npm run people:format && npm run content && npm run content:check
 ```
 
-Events and collections work the same way (`events:new` / `collections:new`). The content rules are written in Chinese:
+Events and collections work the same way (`events:new` / `collections:new`). Project documentation (mostly in Chinese):
 
-- [内容编写手册](pipeline/PLAYBOOK.md) — admission, date accuracy (`exact` / `approx` / `disputed` / `unknown`), sources, polity attribution
-- [事件线规则](docs/事件线规则.md) — event entities and citation rules
-- [CONTRIBUTING.md](CONTRIBUTING.md) — code and docs workflow
+- [content/README.md](content/README.md) — directory layout and build commands for people, events, collections, concepts, and paths
+- [AGENTS.md](AGENTS.md) — polity attribution, primary-source verification, and date-accuracy conventions
+- [Product Architecture](docs/产品形态总纲.md) · [Evolution Plan](docs/开发演进计划.md) — product design and Wave 0–5 roadmap
+- [Content Plan](docs/内容规划.md) · [Collection Curation](docs/群像专题策划.md) — content expansion and collection planning
 
-Report errors through Issues with checkable sources. Bulk content production runs on an auditable two-session agent pipeline (drafting and independent review stay separate); see [内容工作流](docs/内容工作流.md).
+Report factual errors via Issues with checkable sources. See [SECURITY.md](SECURITY.md) for security disclosures and [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) for community guidelines.
 
 This is an open-collaboration visualization and does not replace professional historical research or primary sources.
 
