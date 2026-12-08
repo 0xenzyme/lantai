@@ -38,19 +38,18 @@ const directories = [
   ['/study', '查看本机保存的历史收藏、自定义人物对比组合与探索足迹，并支持 JSON 备份导入与导出。'],
 ];
 
+const eras = JSON.parse(await readFile(new URL('data/eras.json', dist), 'utf8'));
+const { places } = JSON.parse(await readFile(new URL('data/places.json', dist), 'utf8'));
+const { concepts } = JSON.parse(await readFile(new URL('data/concepts.json', dist), 'utf8'));
 const collections = JSON.parse(await readFile(new URL('data/collections.json', dist), 'utf8'));
-const pathsPayload = JSON.parse(await readFile(new URL('data/paths.json', dist), 'utf8'));
-const paths = Array.isArray(pathsPayload.paths) ? pathsPayload.paths : [];
+const { paths } = JSON.parse(await readFile(new URL('data/paths.json', dist), 'utf8'));
 const details = [
   ...new Set([
     '/people/li-bai',
     '/events/anshi-zhiluan',
-    '/eras/tang',
-    '/places/changan',
-    '/places/luoyang',
-    '/places/kaifeng',
-    '/concepts/qingmiao-yifa',
-    '/concepts/keju-zhi',
+    ...eras.map(({ id }) => `/eras/${id}`),
+    ...places.map(({ id }) => `/places/${id}`),
+    ...concepts.map(({ id }) => `/concepts/${id}`),
     ...paths.map(({ id }) => `/paths/${id}`),
     ...collections.map(({ id }) => `/collections/${id}`),
   ]),
@@ -75,7 +74,10 @@ const detailMetadata = new Map([
     'eras',
     async (id) => {
       const era = await loadEra(id);
-      return { heading: era.name, description: era.summary };
+      return {
+        heading: era.name,
+        description: era.summary?.trim() || `浏览${era.name}时期的年代范围、历史事件与人物脉络。`,
+      };
     },
   ],
   [
@@ -89,14 +91,20 @@ const detailMetadata = new Map([
     'places',
     async (id) => {
       const place = await loadPlace(id);
-      return { heading: place.name, description: place.summary };
+      return {
+        heading: place.name,
+        description: place.summary?.trim() || `了解${place.name}的历史沿革，浏览与此地相关的事件和人物。`,
+      };
     },
   ],
   [
     'concepts',
     async (id) => {
       const concept = await loadConcept(id);
-      return { heading: concept.name, description: concept.summary };
+      return {
+        heading: concept.name,
+        description: concept.summary?.trim() || `了解${concept.name}的历史背景，浏览相关人物与事件。`,
+      };
     },
   ],
   [

@@ -786,6 +786,7 @@ export function compileCollectionSummaries(data: PipelineData): CollectionSummar
       ...(collection.listType && { listType: collection.listType }),
       ...(collection.dynasties && { dynasties: collection.dynasties }),
       ...(terms.size > 0 && { memberSearchTerms: [...terms] }),
+      memberIds: [...new Set(collection.members.map((member) => member.id))],
       memberCount: collection.members.length,
       featuredMembers: collection.members
         .filter((member) => member.featured)

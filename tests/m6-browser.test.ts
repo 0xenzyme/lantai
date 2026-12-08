@@ -617,6 +617,10 @@ test('M6 production 移动导航、键盘、缩放和快速导航', { timeout: 9
   for (let index = 0; index < 5; index += 1) await page.keyboard.press('Tab');
   assert.equal(await page.evaluate(() => document.activeElement?.textContent), '断代');
   await page.keyboard.press('Tab');
+  assert.equal(await page.evaluate(() => document.activeElement?.textContent?.trim()), '那一年');
+  for (let index = 0; index < 5; index += 1) await page.keyboard.press('Tab');
+  assert.equal(await page.evaluate(() => document.activeElement?.textContent?.trim()), '我的书房');
+  await page.keyboard.press('Tab');
   assert.equal(await page.evaluate(() => document.activeElement?.textContent), '操作说明');
   await page.keyboard.press('Tab');
   assert.equal(await page.evaluate(() => document.activeElement?.textContent), 'GitHub');

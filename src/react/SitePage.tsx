@@ -7,7 +7,7 @@ import { loadSitePage, sitePageTitle, siteSectionFor, type SitePageResult } from
 import { consumeCollectionTabFocusRequest, wirePageControls } from '../site/page-controls';
 import { mountPortraits } from '../site/portrait';
 import type { BrowserLocation } from './location';
-import { SiteHeader } from './SiteHeader';
+import { SiteFooter, SiteHeader } from './SiteHeader';
 
 const LOADING_CONTENT = `<main class="lt-page lt-state-page" id="main-content" tabindex="-1"><h1 tabindex="-1">正在加载</h1><p>正在读取页面数据。</p><div class="lt-loading-rows" aria-hidden="true"><span></span><span></span><span></span></div></main>`;
 
@@ -192,10 +192,12 @@ export function SitePage({ route }: { route: BrowserLocation }) {
     ? `<main class="lt-page lt-state-page" id="main-content" tabindex="-1"><h1 tabindex="-1">暂时无法加载页面</h1><p>${escapeHtml(currentError.message)}</p><button class="lt-button" type="button" data-retry>重试</button><a class="lt-button lt-button-secondary" href="/" data-site-link>返回首页</a></main>`
     : (currentResult?.content ?? LOADING_CONTENT);
 
+  const activeSection = currentResult?.section ?? siteSectionFor(path);
+
   return (
     <>
       <SiteHeader
-        section={currentResult?.section ?? siteSectionFor(path)}
+        section={activeSection}
         query={currentResult?.query ?? new URLSearchParams(route.search).get('q') ?? ''}
       />
       <div
@@ -204,6 +206,7 @@ export function SitePage({ route }: { route: BrowserLocation }) {
         aria-busy={!currentResult && !currentError}
         dangerouslySetInnerHTML={{ __html: content }}
       />
+      <SiteFooter section={activeSection} />
     </>
   );
 }

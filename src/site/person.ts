@@ -1,4 +1,5 @@
 import { pageBanner } from './banner';
+import { WORK_KIND_NAMES } from './collection';
 import { escapeHtml } from './escape';
 import {
   accuracyNote,
@@ -39,16 +40,40 @@ function panel(id: string, title: string, iconId: IconId, body: string): string 
   return `<section class="lt-section lt-person-panel" aria-labelledby="${id}"><h2 id="${id}">${icon(iconId)}<span>${escapeHtml(title)}</span></h2>${body}</section>`;
 }
 
+function placeName(library: SiteLibrary, id: string): string {
+  return library.places?.find((item) => item.id === id)?.name ?? id;
+}
+
+function placeLink(id: string, library: SiteLibrary): string {
+  return `<a class="lt-person-place-link lt-event-place-link" href="/places/${encodeURIComponent(id)}" data-site-link>${escapeHtml(placeName(library, id))}</a>`;
+}
+
 function identityFacts(person: PersonDetail, library: SiteLibrary): string {
-  const facts: Array<[string, string]> = [];
-  if (person.display !== person.name) facts.push(['姓名', person.name]);
+  const facts: Array<{ label: string; valueHtml: string }> = [];
+  if (person.display !== person.name) facts.push({ label: '姓名', valueHtml: escapeHtml(person.name) });
   const polities = (person.polity ?? []).map((id) => polityName(library, id));
   const categories = (person.categories ?? []).map((id) => categoryName(library, id));
-  if (polities.length) facts.push(['朝代', polities.join('、')]);
-  if (categories.length) facts.push(['领域', categories.join('、')]);
+  if (polities.length) facts.push({ label: '朝代', valueHtml: escapeHtml(polities.join('、')) });
+  if (categories.length) facts.push({ label: '领域', valueHtml: escapeHtml(categories.join('、')) });
+  const birthPlaceId = person.birthPlaceId?.trim();
+  if (birthPlaceId) {
+    facts.push({
+      label: '籍贯出身',
+      valueHtml: `<span class="lt-person-place-links lt-event-place-links">${placeLink(birthPlaceId, library)}</span>`,
+    });
+  }
+  const activePlaces = [...new Set((person.activePlaces ?? []).map((id) => id.trim()).filter(Boolean))];
+  if (activePlaces.length) {
+    facts.push({
+      label: '主要活动地',
+      valueHtml: `<span class="lt-person-place-links lt-event-place-links">${activePlaces
+        .map((id) => placeLink(id, library))
+        .join('')}</span>`,
+    });
+  }
   if (!facts.length) return '';
   return `<dl class="lt-person-facts">${facts
-    .map(([label, value]) => `<div><dt>${escapeHtml(label)}</dt><dd>${escapeHtml(value)}</dd></div>`)
+    .map(({ label, valueHtml }) => `<div><dt>${escapeHtml(label)}</dt><dd>${valueHtml}</dd></div>`)
     .join('')}</dl>`;
 }
 
@@ -138,7 +163,7 @@ export function renderPersonDetail(person: PersonDetail, library: SiteLibrary): 
         `<div class="lt-work-list lt-person-work-list">${works
           .map(
             (work) =>
-              `<article><div class="lt-person-work-heading"><h3><span class="lt-person-work-chip">《${escapeHtml(work.title)}》</span></h3>${work.kind ? `<span class="lt-tag">${escapeHtml(work.kind === 'poetry' ? '诗歌' : work.kind)}</span>` : ''}${work.year !== undefined ? `<span class="lt-data">${formatYear(work.year, work.yearAccuracy)}</span>` : ''}</div>${work.note ? `<p>${escapeHtml(work.note)}</p>` : ''}${accuracyNote(work.yearAccuracy, work.yearNote)}${expandableSources(work.sources)}</article>`,
+              `<article><div class="lt-person-work-heading"><h3><span class="lt-person-work-chip">《${escapeHtml(work.title)}》</span></h3>${work.kind ? `<span class="lt-tag">${escapeHtml(WORK_KIND_NAMES[work.kind] ?? work.kind)}</span>` : ''}${work.year !== undefined ? `<span class="lt-data">${formatYear(work.year, work.yearAccuracy)}</span>` : ''}</div>${work.note ? `<p>${escapeHtml(work.note)}</p>` : ''}${accuracyNote(work.yearAccuracy, work.yearNote)}${expandableSources(work.sources)}</article>`,
           )
           .join('')}</div>`,
       )

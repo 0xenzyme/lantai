@@ -375,6 +375,66 @@
   line-height: 1.6;
 }
 
+.lt-event-page .lt-event-causality-lead {
+  margin: 0 0 16px;
+  color: var(--lt-ink-secondary);
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+.lt-event-page .lt-event-causality-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 20px;
+  align-items: start;
+}
+
+.lt-event-page .lt-event-causality-grid.is-split {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.lt-event-page .lt-event-causality-group {
+  min-width: 0;
+  padding: 16px;
+  border: 1px solid var(--lt-border-subtle);
+  border-radius: 10px;
+  background: var(--lt-surface-sunken);
+}
+
+.lt-event-page .lt-event-causality-group > h3 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 6px;
+  color: var(--lt-ink);
+  font-size: 18px;
+}
+
+.lt-event-page .lt-event-causality-list {
+  display: grid;
+  gap: 12px;
+  margin: 14px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.lt-event-page .lt-event-causality-item {
+  min-width: 0;
+  padding: 12px 14px;
+  border: 1px solid var(--lt-border-subtle);
+  border-left: 3px solid var(--lt-accent);
+  border-radius: 8px;
+  background: var(--lt-surface);
+}
+
+.lt-event-page .lt-event-causality-group[data-causality-role='causes'] .lt-event-causality-item {
+  border-left-color: var(--lt-link);
+}
+
+.lt-event-page .lt-event-causality-item .lt-event-row-title .lt-related-name {
+  font-size: 18px;
+}
+
 .lt-event-page .lt-event-chronology {
   margin: 8px 0 0;
   padding: 0;
@@ -672,6 +732,10 @@
   .lt-event-page .lt-event-banner h1 {
     font-size: 36px;
   }
+
+  .lt-event-page .lt-event-causality-grid.is-split {
+    grid-template-columns: minmax(0, 1fr);
+  }
 }
 
 @media (max-width: 767px) {
@@ -803,6 +867,10 @@
     grid-column: 2;
   }
 
+  .lt-event-page .lt-event-causality-grid.is-split {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
   .lt-event-page .lt-event-aside {
     display: block;
   }
@@ -843,5 +911,13 @@
 
   .lt-event-page .lt-event-row-heading > .lt-event-type {
     margin-top: 8px;
+  }
+
+  .lt-event-page .lt-event-causality-group {
+    padding: 12px;
+  }
+
+  .lt-event-page .lt-event-causality-item {
+    padding: 12px;
   }
 }

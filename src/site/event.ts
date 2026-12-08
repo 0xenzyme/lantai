@@ -61,6 +61,52 @@ function eventRow(event: EventRecord, note?: string, sources?: EventPartRef['sou
   return `<article class="lt-event-row"><div class="lt-event-row-heading"><div class="lt-event-row-title">${entityLink('event', event.id, event.display || event.name, 'lt-related-name')}${showDate ? `<span class="lt-data">${eventDates(event)}</span>` : ''}</div>${eventType(event)}</div>${note ? `<p class="lt-event-row-note">${escapeHtml(note)}</p>` : event.desc ? `<p class="lt-event-row-note">${escapeHtml(event.desc)}</p>` : ''}${sources ? expandableSources(sources) : ''}</article>`;
 }
 
+function eventExcerpt(event: EventRecord): string | undefined {
+  const firstLine = event.desc
+    ?.split('\n')
+    .map((line) => line.trim())
+    .find(Boolean);
+  return firstLine || undefined;
+}
+
+function resolveRelatedEvents(ids: readonly string[] | undefined, records: Map<string, EventRecord>): EventRecord[] {
+  if (!ids?.length) return [];
+  const seen = new Set<string>();
+  const resolved: EventRecord[] = [];
+  for (const id of ids) {
+    if (seen.has(id)) continue;
+    seen.add(id);
+    const record = records.get(id);
+    if (record) resolved.push(record);
+  }
+  return resolved.sort(compareEvents);
+}
+
+function causalityGroup(kind: 'causes' | 'consequences', title: string, note: string, items: EventRecord[]): string {
+  if (items.length === 0) return '';
+  const headingId = `event-causality-${kind}-title`;
+  const rows = items
+    .map((item) => `<li class="lt-event-causality-item">${eventRow(item, eventExcerpt(item))}</li>`)
+    .join('');
+  return `<section class="lt-event-relation-group lt-event-causality-group" data-causality-role="${kind}" aria-labelledby="${headingId}"><h3 id="${headingId}"><span>${title}</span><span class="lt-event-count">${items.length}</span></h3><p class="lt-section-note">${note}</p><ol class="lt-event-causality-list">${rows}</ol></section>`;
+}
+
+function causalitySection(event: EventDetail, records: Map<string, EventRecord>): string {
+  const causes = resolveRelatedEvents(event.causes, records);
+  const consequences = resolveRelatedEvents(event.consequences, records);
+  const total = causes.length + consequences.length;
+  if (total === 0) return '';
+
+  const groups = [
+    causalityGroup('causes', '直接前因', '经史料考据标注、直接促成或诱发本事件的前序事件。', causes),
+    causalityGroup('consequences', '后续事件', '经史料考据标注、由本事件直接引发或推动的后续演变。', consequences),
+  ]
+    .filter(Boolean)
+    .join('');
+
+  return `<section class="lt-section lt-event-card lt-event-causality-module" id="event-causality" aria-labelledby="event-causality-title">${heading('timeline', 'event-causality-title', '前因与后续', total)}<p class="lt-section-note lt-event-causality-lead">以下关联为经过考据标注的历史因果链（区别于仅按从属或时间编排的「组成事件」与「军事层级」），按年份升序排列。</p><div class="lt-event-causality-grid${causes.length && consequences.length ? ' is-split' : ''}">${groups}</div></section>`;
+}
+
 function chronologyGroup(title: string, note: string, rows: string[]): string {
   return `<section class="lt-event-relation-group"><h3>${title}</h3><p class="lt-section-note">${note}</p><ol class="lt-event-chronology">${rows.join('')}</ol></section>`;
 }
@@ -155,6 +201,7 @@ export function renderEventDetail(event: EventDetail, library: SiteLibrary): str
   const relationsSection = relations
     ? `<section class="lt-section lt-event-card" id="event-relations" aria-labelledby="event-relations-title">${heading('events', 'event-relations-title', '相关战争或上级事件')}${relations}</section>`
     : '';
+  const causality = causalitySection(event, records);
   const people = peopleSection(event, library);
   const collections = collectionsSection(event, library);
 
@@ -163,6 +210,7 @@ export function renderEventDetail(event: EventDetail, library: SiteLibrary): str
     { id: 'event-time-place', label: '时间与地点', icon: 'calendar' },
     ...(event.desc ? [{ id: 'event-background', label: '背景与经过', icon: 'events' as const }] : []),
     ...(event.result ? [{ id: 'event-result', label: '结果与影响', icon: 'arrow-right' as const }] : []),
+    ...(causality ? [{ id: 'event-causality', label: '前因与后续', icon: 'timeline' as const }] : []),
     ...(chronologySection ? [{ id: 'event-chronology', label: '事件年表', icon: 'timeline' as const }] : []),
     ...(people ? [{ id: 'event-people', label: '相关人物', icon: 'people' as const }] : []),
     ...(relationsSection ? [{ id: 'event-relations', label: '相关战争或上级事件', icon: 'events' as const }] : []),
@@ -221,6 +269,7 @@ export function renderEventDetail(event: EventDetail, library: SiteLibrary): str
           <section class="lt-section lt-event-card" id="event-time-place" aria-labelledby="event-time-place-title">${heading('calendar', 'event-time-place-title', '时间与地点')}<dl class="lt-event-time-list">${fact('时间范围', `<span class="lt-data">${formatEventRange(event)}</span>${accuracyNote(event.yearAccuracy, event.yearNote, '起始')}${accuracyNote(event.endYearAccuracy, event.endYearNote, '结束')}`)}${placeFact}${parties}</dl></section>
           ${event.desc ? `<section class="lt-section lt-event-card" id="event-background" aria-labelledby="event-background-title">${heading('events', 'event-background-title', '背景与经过')}<p class="lt-prose">${escapeHtml(event.desc)}</p></section>` : ''}
           ${event.result ? `<section class="lt-section lt-event-card" id="event-result" aria-labelledby="event-result-title">${heading('arrow-right', 'event-result-title', '结果与影响')}<p class="lt-prose">${escapeHtml(event.result)}</p></section>` : ''}
+          ${causality}
           ${chronologySection}
         </div>
         <aside class="lt-detail-aside lt-event-aside" aria-label="相关人物、事件与出处">

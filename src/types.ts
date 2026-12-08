@@ -272,6 +272,8 @@ export interface CollectionSummary {
   cover?: MediaRef;
   dynasties?: string[];
   memberSearchTerms?: string[];
+  /** 全部正式成员的去重 ID，用于搜索与反查；可选以兼容旧版 fixture。 */
+  memberIds?: string[];
   memberCount: number;
   featuredMembers: Person[];
 }

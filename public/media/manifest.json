@@ -156,6 +156,82 @@
       "reviewStatus": "approved"
     },
     {
+      "id": "banner-places",
+      "kind": "banner",
+      "usage": "一城千年栏目装饰带",
+      "src": "/media/banners/banner-places-2000.webp",
+      "variants": [
+        768,
+        1440,
+        2000
+      ],
+      "sourceFile": "temp/assets/banner-places.png",
+      "alt": "",
+      "decorative": true,
+      "credit": "AI 生成插画（现代插画，非历史图像）",
+      "provenance": "ai-generated",
+      "license": "项目自有生成素材，按 LICENSE-CONTENT.md 发布",
+      "modifications": "从 2400×800 源图缩放至 768×256 / 1440×480 / 2000×667，WebP q82；浅色宣纸水墨风格，左侧留白叠标题，未烘焙文字或界面控件",
+      "reviewStatus": "approved"
+    },
+    {
+      "id": "banner-concepts",
+      "kind": "banner",
+      "usage": "制度与概念栏目装饰带",
+      "src": "/media/banners/banner-concepts-2000.webp",
+      "variants": [
+        768,
+        1440,
+        2000
+      ],
+      "sourceFile": "temp/assets/banner-concepts.png",
+      "alt": "",
+      "decorative": true,
+      "credit": "AI 生成插画（现代插画，非历史图像）",
+      "provenance": "ai-generated",
+      "license": "项目自有生成素材，按 LICENSE-CONTENT.md 发布",
+      "modifications": "从 2400×800 源图缩放至 768×256 / 1440×480 / 2000×667，WebP q82；浅色宣纸水墨风格，左侧留白叠标题，未烘焙文字或界面控件",
+      "reviewStatus": "approved"
+    },
+    {
+      "id": "banner-paths",
+      "kind": "banner",
+      "usage": "问题切片栏目装饰带",
+      "src": "/media/banners/banner-paths-2000.webp",
+      "variants": [
+        768,
+        1440,
+        2000
+      ],
+      "sourceFile": "temp/assets/banner-paths.png",
+      "alt": "",
+      "decorative": true,
+      "credit": "AI 生成插画（现代插画，非历史图像）",
+      "provenance": "ai-generated",
+      "license": "项目自有生成素材，按 LICENSE-CONTENT.md 发布",
+      "modifications": "从 2400×800 源图缩放至 768×256 / 1440×480 / 2000×667，WebP q82；浅色宣纸水墨风格，左侧留白叠标题，未烘焙文字或界面控件",
+      "reviewStatus": "approved"
+    },
+    {
+      "id": "banner-study",
+      "kind": "banner",
+      "usage": "我的书房栏目装饰带",
+      "src": "/media/banners/banner-study-2000.webp",
+      "variants": [
+        768,
+        1440,
+        2000
+      ],
+      "sourceFile": "temp/assets/banner-study.png",
+      "alt": "",
+      "decorative": true,
+      "credit": "AI 生成插画（现代插画，非历史图像）",
+      "provenance": "ai-generated",
+      "license": "项目自有生成素材，按 LICENSE-CONTENT.md 发布",
+      "modifications": "从 2400×800 源图缩放至 768×256 / 1440×480 / 2000×667，WebP q82；浅色宣纸水墨风格，左侧留白叠标题，未烘焙文字或界面控件",
+      "reviewStatus": "approved"
+    },
+    {
       "id": "person-li-bai",
       "kind": "person",
       "entityId": "li-bai",
@@ -476,6 +552,63 @@
       "provenance": "ai-generated",
       "license": "项目自有生成素材，按 LICENSE-CONTENT.md 发布",
       "modifications": "按首页精选构图重制为儒家学者群像，缩放至 480×270 / 960×540，WebP q84；未烘焙文字",
+      "reviewStatus": "approved"
+    },
+    {
+      "id": "collection-han-chu-san-jie-cover",
+      "kind": "collection-cover",
+      "entityId": "han-chu-san-jie",
+      "usage": "汉初三杰系列封面",
+      "src": "/media/collections/han-chu-san-jie-960.webp",
+      "variants": [
+        480,
+        960
+      ],
+      "sourceFile": "temp/assets/collections/han-chu-san-jie.png",
+      "alt": "",
+      "decorative": true,
+      "credit": "AI 生成插画（现代插画，非历史图像）",
+      "provenance": "ai-generated",
+      "license": "项目自有生成素材，按 LICENSE-CONTENT.md 发布",
+      "modifications": "从 1600×900 源图缩放至 480×270 / 960×540，WebP q84；浅色宣纸水墨群像，未烘焙文字或界面控件",
+      "reviewStatus": "approved"
+    },
+    {
+      "id": "collection-kai-guo-huang-di-cover",
+      "kind": "collection-cover",
+      "entityId": "kai-guo-huang-di",
+      "usage": "开国皇帝系列封面",
+      "src": "/media/collections/kai-guo-huang-di-960.webp",
+      "variants": [
+        480,
+        960
+      ],
+      "sourceFile": "temp/assets/collections/kai-guo-huang-di.png",
+      "alt": "",
+      "decorative": true,
+      "credit": "AI 生成插画（现代插画，非历史图像）",
+      "provenance": "ai-generated",
+      "license": "项目自有生成素材，按 LICENSE-CONTENT.md 发布",
+      "modifications": "从 1600×900 源图缩放至 480×270 / 960×540，WebP q84；浅色宣纸水墨长卷，未烘焙文字或界面控件",
+      "reviewStatus": "approved"
+    },
+    {
+      "id": "collection-tang-song-ba-da-jia-cover",
+      "kind": "collection-cover",
+      "entityId": "tang-song-ba-da-jia",
+      "usage": "唐宋八大家系列封面",
+      "src": "/media/collections/tang-song-ba-da-jia-960.webp",
+      "variants": [
+        480,
+        960
+      ],
+      "sourceFile": "temp/assets/collections/tang-song-ba-da-jia.png",
+      "alt": "",
+      "decorative": true,
+      "credit": "AI 生成插画（现代插画，非历史图像）",
+      "provenance": "ai-generated",
+      "license": "项目自有生成素材，按 LICENSE-CONTENT.md 发布",
+      "modifications": "从 1600×900 源图缩放至 480×270 / 960×540，WebP q84；浅色宣纸水墨群像，未烘焙文字或界面控件",
       "reviewStatus": "approved"
     }
   ]

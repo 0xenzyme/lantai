@@ -161,7 +161,7 @@
 
 .lt-person-page .lt-person-facts > div {
   display: grid;
-  grid-template-columns: 52px minmax(0, 1fr);
+  grid-template-columns: 72px minmax(0, 1fr);
   gap: 12px;
   padding: 10px 0;
   border-bottom: 1px solid var(--lt-border-subtle);
@@ -181,6 +181,35 @@
   min-width: 0;
   margin: 0;
   overflow-wrap: anywhere;
+}
+
+.lt-person-page .lt-person-place-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 0;
+}
+
+.lt-person-page .lt-person-place-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 28px;
+  max-width: 100%;
+  padding: 2px 10px;
+  border: 1px solid var(--lt-accent);
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--lt-accent) 12%, var(--lt-surface));
+  color: var(--lt-link);
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.4;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.lt-person-page .lt-person-place-link:hover {
+  border-color: var(--lt-accent-hover);
+  background: color-mix(in srgb, var(--lt-accent) 22%, var(--lt-surface));
 }
 
 .lt-person-page .lt-person-panel > h2 {

@@ -200,6 +200,11 @@ export function validateCollectionIndex(collections: CollectionSummary[]): strin
       collection.memberCount < 2
     )
       problems.push(`Collection ${collection.id} 的索引内容无效`);
+    if (
+      collection.memberIds !== undefined &&
+      (!Array.isArray(collection.memberIds) || collection.memberIds.some((id) => typeof id !== 'string' || !id.trim()))
+    )
+      problems.push(`Collection ${collection.id} 的 memberIds 必须是非空字符串组成的数组`);
     if (!Array.isArray(collection.featuredMembers)) problems.push(`Collection ${collection.id} 缺代表成员数组`);
   }
   return problems;

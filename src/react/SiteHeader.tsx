@@ -23,7 +23,7 @@ interface NavigationContext {
   query?: string;
 }
 
-const NAV_ITEMS: Array<readonly [SiteSection, string, string, IconId]> = [
+export const NAV_ITEMS: Array<readonly [SiteSection, string, string, IconId]> = [
   ['home', '/', '首页', 'home'],
   ['timeline', '/timeline', '年表', 'timeline'],
   ['people', '/people', '列传', 'people'],
@@ -31,6 +31,31 @@ const NAV_ITEMS: Array<readonly [SiteSection, string, string, IconId]> = [
   ['events', '/events', '纪事', 'events'],
   ['eras', '/eras', '断代', 'eras'],
 ];
+
+export interface ExploreNavItem {
+  readonly id: SiteSection;
+  readonly href: string;
+  readonly label: string;
+  readonly iconId: IconId;
+  readonly description: string;
+}
+
+export const EXPLORE_ITEMS: readonly ExploreNavItem[] = [
+  { id: 'year', href: '/year', label: '那一年', iconId: 'calendar', description: '公元年或年号共时切片' },
+  {
+    id: 'compare',
+    href: '/compare',
+    label: '自由对比台',
+    iconId: 'collections',
+    description: '多人物生命区间与关系对照',
+  },
+  { id: 'places', href: '/places', label: '一城千年', iconId: 'eras', description: '历代都城、重镇与古战场' },
+  { id: 'concepts', href: '/concepts', label: '制度与概念', iconId: 'book', description: '官制、赋役、科举与学脉' },
+  { id: 'paths', href: '/paths', label: '问题切片', iconId: 'timeline', description: '以历史问题串读人物与纪事' },
+  { id: 'study', href: '/study', label: '我的书房', iconId: 'book', description: '本机收藏、对比组合与足迹' },
+];
+
+const EXPLORE_SECTIONS = new Set<SiteSection>(EXPLORE_ITEMS.map((item) => item.id));
 
 type DialogId = 'help';
 
@@ -55,17 +80,23 @@ export function Icon({ id, className = '' }: { id: IconId; className?: string })
 
 export function SiteHeader({ section, query = '' }: NavigationContext) {
   const [menuOpen, setMenuOpen] = useState(false);
+  const [exploreOpen, setExploreOpen] = useState(false);
   const [dialog, setDialog] = useState<DialogId | null>(null);
   const menuRef = useRef<HTMLElement>(null);
   const menuToggleRef = useRef<HTMLButtonElement>(null);
+  const exploreRef = useRef<HTMLDivElement>(null);
+  const exploreToggleRef = useRef<HTMLButtonElement>(null);
+  const exploreMenuRef = useRef<HTMLDivElement>(null);
   const helpDialogRef = useRef<HTMLDialogElement>(null);
   const dialogTriggerRef = useRef<HTMLElement | null>(null);
   const lastSectionRef = useRef<SiteSection>(section);
+  const exploreActive = EXPLORE_SECTIONS.has(section);
 
   useEffect(() => {
     if (lastSectionRef.current === section) return;
     lastSectionRef.current = section;
     setMenuOpen(false);
+    setExploreOpen(false);
   }, [section]);
 
   useEffect(() => {
@@ -73,6 +104,38 @@ export function SiteHeader({ section, query = '' }: NavigationContext) {
     const menu = menuRef.current;
     (menu?.querySelector<HTMLElement>('a[aria-current="page"]') ?? menu?.querySelector<HTMLElement>('a'))?.focus();
   }, [menuOpen]);
+
+  useEffect(() => {
+    if (!menuOpen || dialog) return;
+    const onPointerDown = (event: PointerEvent) => {
+      const target = event.target;
+      if (!(target instanceof Node)) return;
+      if (menuRef.current?.contains(target) || menuToggleRef.current?.contains(target)) return;
+      setMenuOpen(false);
+    };
+    document.addEventListener('pointerdown', onPointerDown);
+    return () => document.removeEventListener('pointerdown', onPointerDown);
+  }, [menuOpen, dialog]);
+
+  useEffect(() => {
+    if (!exploreOpen) return;
+    const onPointerDown = (event: PointerEvent) => {
+      const target = event.target;
+      if (!(target instanceof Node)) return;
+      if (!exploreRef.current?.contains(target)) setExploreOpen(false);
+    };
+    const onFocusIn = (event: FocusEvent) => {
+      const target = event.target;
+      if (!(target instanceof Node)) return;
+      if (!exploreRef.current?.contains(target)) setExploreOpen(false);
+    };
+    document.addEventListener('pointerdown', onPointerDown);
+    document.addEventListener('focusin', onFocusIn);
+    return () => {
+      document.removeEventListener('pointerdown', onPointerDown);
+      document.removeEventListener('focusin', onFocusIn);
+    };
+  }, [exploreOpen]);
 
   useEffect(() => {
     const element = dialog === 'help' ? helpDialogRef.current : null;
@@ -90,12 +153,49 @@ export function SiteHeader({ section, query = '' }: NavigationContext) {
 
   const openDialog = (id: DialogId, trigger: HTMLElement) => {
     dialogTriggerRef.current = trigger;
+    setExploreOpen(false);
     setDialog(id);
   };
 
   const closeMenu = (restoreFocus = false) => {
     setMenuOpen(false);
     if (restoreFocus) menuToggleRef.current?.focus();
+  };
+
+  const closeExplore = (restoreFocus = false) => {
+    setExploreOpen(false);
+    if (restoreFocus) exploreToggleRef.current?.focus();
+  };
+
+  const onExploreKeyDown = (event: ReactKeyboardEvent<HTMLElement>) => {
+    const links = [...(exploreMenuRef.current?.querySelectorAll<HTMLElement>('a[href]') ?? [])];
+    if (event.key === 'Escape' && exploreOpen) {
+      event.preventDefault();
+      event.stopPropagation();
+      closeExplore(true);
+      return;
+    }
+    if (event.key === 'ArrowDown') {
+      event.preventDefault();
+      if (!exploreOpen) {
+        setExploreOpen(true);
+        requestAnimationFrame(() => {
+          (
+            exploreMenuRef.current?.querySelector<HTMLElement>('a[aria-current="page"]') ??
+            exploreMenuRef.current?.querySelector<HTMLElement>('a[href]')
+          )?.focus();
+        });
+        return;
+      }
+      const idx = links.indexOf(document.activeElement as HTMLElement);
+      const next = links[(idx + 1) % links.length];
+      next?.focus();
+    } else if (event.key === 'ArrowUp' && exploreOpen && links.length > 0) {
+      event.preventDefault();
+      const idx = links.indexOf(document.activeElement as HTMLElement);
+      const prev = links[(idx <= 0 ? links.length : idx) - 1];
+      prev?.focus();
+    }
   };
 
   const onMenuKeyDown = (event: ReactKeyboardEvent<HTMLElement>) => {
@@ -153,6 +253,59 @@ export function SiteHeader({ section, query = '' }: NavigationContext) {
               <span>{label}</span>
             </a>
           ))}
+          <div ref={exploreRef} className="lt-nav-explore" onKeyDown={onExploreKeyDown}>
+            <button
+              ref={exploreToggleRef}
+              type="button"
+              className="lt-nav-explore-trigger"
+              data-explore-toggle
+              data-active={exploreActive ? 'true' : undefined}
+              aria-expanded={exploreOpen}
+              aria-controls="lt-explore-menu"
+              onClick={() => setExploreOpen((open) => !open)}
+            >
+              <Icon id="calendar" />
+              <span>探索</span>
+              <svg
+                className="lt-nav-caret"
+                width="12"
+                height="12"
+                viewBox="0 0 12 12"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="1.6"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <path d="M3 4.5 6 7.5l3-3" />
+              </svg>
+            </button>
+            <div
+              ref={exploreMenuRef}
+              id="lt-explore-menu"
+              className="lt-explore-menu"
+              role="region"
+              aria-label="深度探索栏目"
+              hidden={!exploreOpen}
+            >
+              {EXPLORE_ITEMS.map((item) => (
+                <a
+                  key={item.id}
+                  className="lt-explore-menu-item"
+                  {...linkProps(item.id, item.href)}
+                  onClick={() => setExploreOpen(false)}
+                >
+                  <Icon id={item.iconId} />
+                  <span className="lt-explore-menu-copy">
+                    <strong>{item.label}</strong>
+                    <small>{item.description}</small>
+                  </span>
+                </a>
+              ))}
+            </div>
+          </div>
         </nav>
         <form
           className="lt-global-search"
@@ -173,7 +326,7 @@ export function SiteHeader({ section, query = '' }: NavigationContext) {
               name="q"
               type="search"
               defaultValue={query}
-              placeholder="搜索人物、事件、群像"
+              placeholder="搜人物、事件、年份、地名、制度"
               required
             />
             <kbd className="lt-global-search-kbd" aria-hidden="true">
@@ -194,6 +347,16 @@ export function SiteHeader({ section, query = '' }: NavigationContext) {
           栏目
         </button>
         <div className="lt-header-tools">
+          <a
+            className="lt-icon-button"
+            href="/study"
+            data-site-link
+            aria-label="我的书房"
+            title="我的书房"
+            {...(section === 'study' ? { 'aria-current': 'page' as const } : {})}
+          >
+            <Icon id="book" />
+          </a>
           <button
             className="lt-icon-button"
             type="button"
@@ -224,21 +387,34 @@ export function SiteHeader({ section, query = '' }: NavigationContext) {
         onKeyDown={onMenuKeyDown}
       >
         {NAV_ITEMS.map(([id, href, label]) => (
-          <a key={id} {...linkProps(id, href)}>
+          <a key={id} {...linkProps(id, href)} onClick={() => setMenuOpen(false)}>
             {label}
           </a>
         ))}
-        <button
-          type="button"
-          data-help-open
-          aria-haspopup="dialog"
-          onClick={(event) => openDialog('help', event.currentTarget)}
-        >
-          操作说明
-        </button>
-        <a href="https://github.com/0xenzyme/lantai" target="_blank" rel="noreferrer noopener">
-          GitHub
-        </a>
+        <p className="lt-site-menu-group-label" id="lt-site-menu-explore-label">
+          深度探索
+        </p>
+        <div className="lt-site-menu-group" role="group" aria-labelledby="lt-site-menu-explore-label">
+          {EXPLORE_ITEMS.map((item) => (
+            <a key={item.id} {...linkProps(item.id, item.href)} onClick={() => setMenuOpen(false)}>
+              <Icon id={item.iconId} />
+              <span>{item.label}</span>
+            </a>
+          ))}
+        </div>
+        <div className="lt-site-menu-actions">
+          <button
+            type="button"
+            data-help-open
+            aria-haspopup="dialog"
+            onClick={(event) => openDialog('help', event.currentTarget)}
+          >
+            操作说明
+          </button>
+          <a href="https://github.com/0xenzyme/lantai" target="_blank" rel="noreferrer noopener">
+            GitHub
+          </a>
+        </div>
       </nav>
       <dialog
         ref={helpDialogRef}
@@ -272,14 +448,77 @@ export function SiteHeader({ section, query = '' }: NavigationContext) {
           <li>键盘：画布聚焦后，左右方向键平移，加号减号缩放。</li>
           <li>「分类」选择显示的泳道与事件类型；「导出」保存 PNG 或 SVG。</li>
         </ul>
-        <h3>全站</h3>
+        <h3>全站检索与分享</h3>
         <ul>
-          <li>全站搜索覆盖人物、事件、群像和朝代，输入关键词后回车或点击搜索按钮。</li>
-          <li>快捷键 ⌘K / Ctrl+K 唤起快速查找，直达人物与纪事详情。</li>
-          <li>人物与事件详情页的「在年表中查看」回到对应时间窗。</li>
+          <li>全站搜索支持人物、事件、群像与朝代，并可直接匹配公元年份、帝王年号、古今地名、制度与作品。</li>
+          <li>快捷键 ⌘K / Ctrl+K 唤起快速查找，输入姓名、纪事或公元年份即可直达详情或「那一年」。</li>
+          <li>
+            人物与事件详情页的「在年表中查看」可回到对应时间窗；详情页与「自由对比台」支持生成并导出分享卡（SVG /
+            PNG）。
+          </li>
           <li>目录页筛选与排序写入地址栏，可直接分享链接。</li>
+        </ul>
+        <h3>深度探索与书房</h3>
+        <ul>
+          <li>「那一年」按公元年或帝王年号查看当年政权、大事与在世人物共时切片。</li>
+          <li>「自由对比台」支持并排对照多位人物的生命跨度、同龄际遇、共同事件与显式关系路径。</li>
+          <li>「一城千年」与「制度与概念」分别按历代都城重镇与官制、赋役、科举脉络纵览历史演进。</li>
+          <li>
+            「问题切片」沿专题问题串读正史；「我的书房」保存本机收藏、对比组合与探索足迹，并支持 JSON 备份导入与导出。
+          </li>
         </ul>
       </dialog>
     </>
+  );
+}
+
+export function SiteFooter({ section }: { section: SiteSection }) {
+  const linkProps = (id: SiteSection, href: string) => ({
+    href,
+    ...(id === 'timeline' ? { 'data-timeline-link': true } : { 'data-site-link': true }),
+    ...(section === id ? { 'aria-current': 'page' as const } : {}),
+  });
+
+  return (
+    <footer className="lt-site-footer" aria-label="全站导航">
+      <div className="lt-site-footer-inner">
+        <div className="lt-site-footer-brand">
+          <a className="lt-site-footer-title" href="/" data-site-link>
+            <span className="lt-brand-seal" aria-hidden="true">
+              蘭
+            </span>
+            <span>
+              兰台 <small>Lantai</small>
+            </span>
+          </a>
+          <p className="lt-site-footer-tagline">纵横千年，人物相望 · 以时间为经，以人物为纬。</p>
+        </div>
+        <nav className="lt-site-footer-nav" aria-label="页脚站点地图">
+          <div className="lt-site-footer-col">
+            <h2>基础目录</h2>
+            <ul>
+              {NAV_ITEMS.filter(([id]) => id !== 'home').map(([id, href, label]) => (
+                <li key={id}>
+                  <a {...linkProps(id, href)}>{label}</a>
+                </li>
+              ))}
+              <li>
+                <a {...linkProps('search', '/search')}>全站搜索</a>
+              </li>
+            </ul>
+          </div>
+          <div className="lt-site-footer-col">
+            <h2>深度工具与切片</h2>
+            <ul>
+              {EXPLORE_ITEMS.map((item) => (
+                <li key={item.id}>
+                  <a {...linkProps(item.id, item.href)}>{item.label}</a>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </nav>
+      </div>
+    </footer>
   );
 }

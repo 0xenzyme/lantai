@@ -284,3 +284,8 @@
 | [liu-taigong](qing/liu-taigong.md) | 刘台拱 | 刘台拱 | full |
 | [yu-yue](qing/yu-yue.md) | 俞樾（曲园） | 俞樾（曲园） | full |
 | [gong-zizhen](qing/gong-zizhen.md) | 龚自珍 | 龚自珍 | full |
+| [jin-nong](qing/jin-nong.md) | 金农 | 金农 | full |
+| [li-shan](qing/li-shan.md) | 李鱓 | 李鱓 | full |
+| [luo-pin](qing/luo-pin.md) | 罗聘 | 罗聘 | full |
+| [gao-fenghan](qing/gao-fenghan.md) | 高凤翰 | 高凤翰 | full |
+| [chen-zhuan](qing/chen-zhuan.md) | 陈撰 | 陈撰 | full |

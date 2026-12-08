@@ -102,6 +102,7 @@ function requiredData(path: string): SiteDataKey[] {
     return ['catalog', 'paths'];
   }
   if (path === '/people') return ['catalog', 'people', 'collections'];
+  if (path.startsWith('/people/')) return ['catalog', 'people', 'history', 'military', 'collections', 'places'];
   if (path === '/events') return ['people', 'history', 'military', 'eras'];
   if (path === '/collections') return ['catalog', 'collections', 'eras'];
   if (path === '/eras') return ['eras'];

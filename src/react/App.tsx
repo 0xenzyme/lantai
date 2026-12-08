@@ -1,11 +1,12 @@
-import { useEffect, useState } from 'react';
+import { lazy, Suspense, useEffect, useState } from 'react';
 import { flushSync } from 'react-dom';
 import { wireEntityLinks, wireReturnLinks, wireSiteLinks } from '../site/context';
 import { isTimelinePage, readBrowserLocation, type BrowserLocation } from './location';
 import { SITE_ROUTE_EVENT, TIMELINE_ROUTE_EVENT } from './navigation-events';
 import { QuickSearch } from './QuickSearch';
 import { SitePage } from './SitePage';
-import { TimelinePage } from './TimelinePage';
+
+const TimelinePage = lazy(() => import('./TimelinePage').then((module) => ({ default: module.TimelinePage })));
 
 export function App() {
   const [route, setRoute] = useState<BrowserLocation>(readBrowserLocation);
@@ -40,7 +41,21 @@ export function App() {
 
   return (
     <>
-      {timeline ? <TimelinePage /> : <SitePage route={route} />}
+      {timeline ? (
+        <Suspense
+          fallback={
+            <div id="timeline-root">
+              <div className="boot" id="boot">
+                正在载入数据…
+              </div>
+            </div>
+          }
+        >
+          <TimelinePage />
+        </Suspense>
+      ) : (
+        <SitePage route={route} />
+      )}
       <QuickSearch />
     </>
   );
