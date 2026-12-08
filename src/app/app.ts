@@ -89,6 +89,7 @@ import {
   type Selection,
 } from './runtime';
 import { parseTimelineState, writeTimelineState, type TimelineState } from '../timeline-state';
+import { trackEvent } from '../analytics';
 import { openTimelineEntity } from './navigation';
 import { syncWorkspaceChrome, wireWorkspace } from './workspace';
 
@@ -476,6 +477,10 @@ async function setTopic(topicId: string, sync = true): Promise<void> {
   setLoadingTopic(false);
   if (!topic) return;
   state.topic = topic;
+  // 首屏就绪前的专题载入属于初始化/深链恢复，不计为用户的专题切换。
+  if (document.body.dataset.timelineReady === 'true') {
+    trackEvent('timeline-topic', { topic: topicId });
+  }
   invalidateEventDensity();
   state.viewId = topic.views[0]?.id ?? null;
   state.domain = state.line === 'people' ? peopleSpan(topic) : defaultDomain();

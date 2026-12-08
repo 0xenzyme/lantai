@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
+import { trackEvent } from '../analytics';
 import { TYPE_NAMES } from '../app/skins';
 import { fmtYear } from '../app/util';
 import {
@@ -218,6 +219,7 @@ export function QuickSearch() {
     if (!dialog) return;
     if (open) {
       if (!dialog.open) dialog.showModal();
+      trackEvent('search-open');
       void loadIndex().then(setIndex);
       inputRef.current?.select();
     } else {
@@ -228,6 +230,7 @@ export function QuickSearch() {
   }, [open]);
 
   const run = (row: QuickRow): void => {
+    trackEvent('search-select', { kind: row === 'site' ? 'site' : row.kind });
     if (row === 'site') {
       openSiteUrl(`/search?q=${encodeURIComponent(needle)}`);
     } else if (row.kind === 'year') {

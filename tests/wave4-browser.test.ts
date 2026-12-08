@@ -75,6 +75,9 @@ test('Wave 4 作品、制度与问题导读切片端到端浏览器回归', { ti
     await page.route('https://vibefriends.com/**', (route) =>
       route.fulfill({ status: 200, contentType: 'application/javascript', body: '' }),
     );
+    await page.route('https://umami.geolyze.org/**', (route) =>
+      route.fulfill({ status: 200, contentType: 'application/javascript', body: '' }),
+    );
     page.on('pageerror', (error) => pageErrors.push(error.message));
     page.on('console', (message) => {
       if (message.type() === 'error') {

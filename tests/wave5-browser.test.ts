@@ -72,6 +72,9 @@ async function setupContextRoutesAndErrors(
   await context.route('https://vibefriends.com/**', (route) =>
     route.fulfill({ status: 200, contentType: 'application/javascript', body: '' }),
   );
+  await context.route('https://umami.geolyze.org/**', (route) =>
+    route.fulfill({ status: 200, contentType: 'application/javascript', body: '' }),
+  );
   const page = await context.newPage();
   page.on('pageerror', (error) => pageErrors.push(error.message));
   page.on('console', (message) => {

@@ -6,6 +6,7 @@ import {
   type RenderedShareCard,
   type ShareCardPayload,
 } from './share-cards';
+import { trackEvent } from '../analytics';
 import {
   clearStudyState,
   exportStudyBackup,
@@ -373,6 +374,7 @@ export function wireStudyAndShareControls(root: HTMLElement, signal: AbortSignal
   let sharePngBtn: HTMLButtonElement | null = null;
   let currentPreviewUrl: string | null = null;
   let currentCard: RenderedShareCard | null = null;
+  let currentShareKind: ShareCardPayload['kind'] | null = null;
   let dialogTrigger: HTMLElement | null = null;
 
   const revokePreviewUrl = () => {
@@ -465,6 +467,7 @@ export function wireStudyAndShareControls(root: HTMLElement, signal: AbortSignal
         }
         if (target.closest('[data-share-download-svg]') && currentCard) {
           downloadShareCardSvg(currentCard);
+          trackEvent('share-download', { card: currentShareKind ?? 'unknown', format: 'svg' });
           status.textContent = '已导出 SVG 分享卡。';
           return;
         }
@@ -473,7 +476,10 @@ export function wireStudyAndShareControls(root: HTMLElement, signal: AbortSignal
           status.textContent = '正在生成 2× 高清 PNG…';
           void downloadShareCardPng(currentCard, 2)
             .then(() => {
-              if (!signal.aborted) status.textContent = '已导出 PNG 分享卡。';
+              if (!signal.aborted) {
+                trackEvent('share-download', { card: currentShareKind ?? 'unknown', format: 'png' });
+                status.textContent = '已导出 PNG 分享卡。';
+              }
             })
             .catch(() => {
               if (!signal.aborted) status.textContent = 'PNG 导出失败，请改用「导出 SVG」。';
@@ -505,6 +511,7 @@ export function wireStudyAndShareControls(root: HTMLElement, signal: AbortSignal
     shareStatusEl = null;
     sharePngBtn = null;
     currentCard = null;
+    currentShareKind = null;
   });
 
   // 5. 事件委托
@@ -525,6 +532,7 @@ export function wireStudyAndShareControls(root: HTMLElement, signal: AbortSignal
         if (!isBookmarkKind(kind) || !id || !title || !href) return;
 
         const res = toggleBookmark({ kind, id, title, href, subtitle: subtitle || undefined });
+        trackEvent('bookmark-toggle', { kind, id, action: res.bookmarked ? 'add' : 'remove' });
         root.querySelectorAll<HTMLButtonElement>('[data-study-bookmark]').forEach(syncBookmarkButtonState);
         showBookmarkInlineNote(bookmarkBtn, res.bookmarked);
         return;
@@ -538,6 +546,7 @@ export function wireStudyAndShareControls(root: HTMLElement, signal: AbortSignal
         if (ids.length < 2) return;
         const labels = parseCompareLabels(saveCompareBtn.dataset.compareLabels, ids);
         const result = saveComparison({ people: ids, labels });
+        trackEvent('compare-save', { count: ids.length, updated: result.updated ? 1 : 0 });
         saveCompareBtn.textContent = '已保存到书房';
         saveCompareBtn.classList.add('is-saved');
         const statusEl = root.querySelector<HTMLElement>('[data-compare-copy-status]');
@@ -560,6 +569,8 @@ export function wireStudyAndShareControls(root: HTMLElement, signal: AbortSignal
           const dialog = ensureShareDialog();
           revokePreviewUrl();
           currentCard = card;
+          currentShareKind = payload.kind;
+          trackEvent('share-open', { card: payload.kind });
           dialogTrigger = shareBtn;
           currentPreviewUrl = createShareCardPreviewUrl(card.svg);
           if (shareTitleEl) {
@@ -616,6 +627,7 @@ export function wireStudyAndShareControls(root: HTMLElement, signal: AbortSignal
       if (target.closest('[data-study-export]')) {
         const today = new Date().toISOString().slice(0, 10);
         triggerJsonDownload(exportStudyBackup(), `lantai-study-backup-${today}.json`);
+        trackEvent('study-export');
         setStudyFeedback(`已导出 JSON 备份（lantai-study-backup-${today}.json）。`);
         return;
       }
@@ -650,6 +662,7 @@ export function wireStudyAndShareControls(root: HTMLElement, signal: AbortSignal
           setStudyFeedback('请再次点击「再次点击确认清空」以完成清空（此操作不可撤销）。');
         } else {
           clearStudyState();
+          trackEvent('study-clear');
           clearBtn.dataset.confirmArmed = 'false';
           clearBtn.textContent = '清空本地书房';
           if (cancelBtn) cancelBtn.hidden = true;
@@ -674,6 +687,7 @@ export function wireStudyAndShareControls(root: HTMLElement, signal: AbortSignal
           const text = await file.text();
           if (signal.aborted) return;
           const res = importStudyBackup(text, 'merge');
+          trackEvent('study-import', { result: res.ok ? 'ok' : 'error' });
           if (res.ok) {
             setStudyFeedback(`已合并导入备份：新增 ${res.addedBookmarks} 条收藏、${res.addedComparisons} 组对比。`);
             renderStudyPage();
@@ -681,7 +695,10 @@ export function wireStudyAndShareControls(root: HTMLElement, signal: AbortSignal
             setStudyFeedback(`导入失败：${res.error}`, 'error');
           }
         } catch {
-          if (!signal.aborted) setStudyFeedback('导入失败：无法读取所选文件。', 'error');
+          if (!signal.aborted) {
+            trackEvent('study-import', { result: 'error' });
+            setStudyFeedback('导入失败：无法读取所选文件。', 'error');
+          }
         } finally {
           input.value = '';
         }
