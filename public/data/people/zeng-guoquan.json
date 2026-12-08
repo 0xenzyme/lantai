@@ -136,7 +136,15 @@
           "part": "卷413·曾国荃传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "陈玉成",
+            "personId": "chen-yu-cheng"
+          }
+        ]
+      }
     },
     {
       "id": "zeng-guoquan-yu-huatai-ku-zhan",
@@ -150,7 +158,20 @@
           "part": "卷413·曾国荃传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李世贤",
+            "personId": "li-shixian"
+          },
+          {
+            "text": "苏州",
+            "kind": "place",
+            "id": "suzhou"
+          }
+        ]
+      }
     },
     {
       "id": "zeng-guoquan-ke-jiangning-feng-weiyi",
@@ -187,5 +208,28 @@
       "part": "卷413·曾国荃传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "曾国藩",
+      "personId": "zeng-guofan"
+    },
+    {
+      "text": "陈玉成",
+      "personId": "chen-yu-cheng"
+    },
+    {
+      "text": "李世贤",
+      "personId": "li-shixian"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "景德镇",
+        "kind": "place",
+        "id": "jingdezhen"
+      }
+    ]
+  }
 }

@@ -79,7 +79,16 @@
           "part": "哀公十七年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "孔子卒",
+            "kind": "event",
+            "id": "kongzi-zu"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -103,5 +112,24 @@
       "part": "卷36·陳杞世家",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "陈怀公",
+      "personId": "chen-huaigong"
+    },
+    {
+      "text": "吴王夫差",
+      "personId": "ji-fucha"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "孔子卒",
+        "kind": "event",
+        "id": "kongzi-zu"
+      }
+    ]
+  }
 }

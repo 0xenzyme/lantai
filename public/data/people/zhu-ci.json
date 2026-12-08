@@ -145,7 +145,15 @@
           "part": "卷200下·列传第一百五十下 朱泚",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李怀光",
+            "personId": "li-huaiguang"
+          }
+        ]
+      }
     },
     {
       "id": "chang-an-fu",
@@ -168,5 +176,34 @@
       "part": "卷200下·列传第一百五十下 朱泚",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "朱滔",
+      "personId": "zhu-tao"
+    },
+    {
+      "text": "李怀光",
+      "personId": "li-huaiguang"
+    },
+    {
+      "text": "李晟",
+      "personId": "li-sheng"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "凤翔",
+        "kind": "place",
+        "id": "fengxiang",
+        "occurrence": 1
+      },
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      }
+    ]
+  }
 }

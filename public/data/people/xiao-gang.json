@@ -163,7 +163,15 @@
           "part": "简文帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "侯景",
+            "personId": "hou-jing"
+          }
+        ]
+      }
     },
     {
       "id": "xiao-gang-tunang",
@@ -187,5 +195,24 @@
       "part": "简文帝纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "昭明太子",
+      "personId": "xiao-tong"
+    },
+    {
+      "text": "侯景",
+      "personId": "hou-jing"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "侯景之乱",
+        "kind": "event",
+        "id": "houjing-zhi-luan"
+      }
+    ]
+  }
 }

@@ -451,7 +451,15 @@
           "part": "卷318·阿桂传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "阿桂",
+            "personId": "a-gui"
+          }
+        ]
+      }
     },
     {
       "id": "zhungeer-zhanzheng",
@@ -465,7 +473,19 @@
           "part": "卷11·高宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "阿睦尔撒纳",
+            "personId": "a-mu-er-sa-na"
+          },
+          {
+            "text": "达瓦齐",
+            "personId": "da-wa-qi"
+          }
+        ]
+      }
     },
     {
       "id": "siku-quanshu",
@@ -479,7 +499,15 @@
           "part": "卷13·高宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘统勋",
+            "personId": "liu-tongxun"
+          }
+        ]
+      }
     },
     {
       "id": "tulhute-guifu",
@@ -493,7 +521,16 @@
           "part": "卷13·高宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "土尔扈特投诚",
+            "kind": "event",
+            "id": "tulhute-guifu"
+          }
+        ]
+      }
     },
     {
       "id": "magani-shituan",
@@ -507,7 +544,16 @@
           "part": "卷15·高宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "天津",
+            "kind": "place",
+            "id": "tianjin"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -515,6 +561,32 @@
       "work": "清史稿",
       "part": "高宗本纪",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "阿桂",
+      "personId": "a-gui"
+    },
+    {
+      "text": "明瑞",
+      "personId": "ming-rui"
+    },
+    {
+      "text": "傅恒",
+      "personId": "fu-heng"
+    },
+    {
+      "text": "刘统勋",
+      "personId": "liu-tongxun"
+    },
+    {
+      "text": "于敏中",
+      "personId": "yu-minzhong"
+    },
+    {
+      "text": "和珅",
+      "personId": "he-shen"
     }
   ]
 }

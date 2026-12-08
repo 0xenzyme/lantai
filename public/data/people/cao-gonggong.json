@@ -73,7 +73,15 @@
           "part": "管蔡世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "僖负羁",
+            "personId": "xi-fuji"
+          }
+        ]
+      }
     },
     {
       "id": "caogong-fugui",
@@ -86,7 +94,15 @@
           "part": "管蔡世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "晋文公",
+            "personId": "ji-chonger"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -104,6 +120,16 @@
       "work": "春秋左傳正義",
       "part": "卷15",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "僖负羁",
+      "personId": "xi-fuji"
+    },
+    {
+      "text": "晋文公",
+      "personId": "ji-chonger"
     }
   ]
 }

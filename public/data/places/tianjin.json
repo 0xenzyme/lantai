@@ -185,7 +185,32 @@
           "part": "卷155·邦交志·法兰西",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "奕䜣",
+            "personId": "yi-xin"
+          },
+          {
+            "text": "北京",
+            "kind": "place",
+            "id": "beijing"
+          },
+          {
+            "text": "天津",
+            "kind": "place",
+            "id": "tianjin"
+          }
+        ],
+        "result": [
+          {
+            "text": "天津",
+            "kind": "place",
+            "id": "tianjin"
+          }
+        ]
+      }
     }
   ],
   "people": [
@@ -219,6 +244,11 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "song",
+        "mongol",
+        "yuan"
+      ],
       "roles": [
         "event"
       ],
@@ -252,6 +282,13 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "ming",
+        "qing"
+      ],
+      "aliases": [
+        "勇略将军"
+      ],
       "roles": [
         "active"
       ]
@@ -278,6 +315,9 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "qing"
+      ],
       "roles": [
         "active"
       ]
@@ -306,6 +346,14 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "qing"
+      ],
+      "aliases": [
+        "奕詝",
+        "清文宗",
+        "咸丰"
+      ],
       "roles": [
         "event",
         "experience"
@@ -340,6 +388,9 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "qing"
+      ],
       "roles": [
         "event"
       ],
@@ -366,6 +417,9 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "minguo"
+      ],
       "roles": [
         "active"
       ]
@@ -375,14 +429,34 @@
   "collectionRecords": [],
   "eraBreakdown": [
     {
+      "eraId": "song",
+      "eraName": "宋",
+      "eventCount": 0
+    },
+    {
+      "eraId": "mongol",
+      "eraName": "大蒙古国",
+      "eventCount": 0
+    },
+    {
       "eraId": "yuan",
       "eraName": "元",
       "eventCount": 1
     },
     {
+      "eraId": "ming",
+      "eraName": "明",
+      "eventCount": 0
+    },
+    {
       "eraId": "qing",
       "eraName": "清",
       "eventCount": 2
+    },
+    {
+      "eraId": "minguo",
+      "eraName": "民国",
+      "eventCount": 0
     }
   ]
 }

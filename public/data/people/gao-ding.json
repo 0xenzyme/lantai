@@ -83,7 +83,15 @@
           "part": "卷40·蜀书·李严传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李严",
+            "personId": "li-yan-shu"
+          }
+        ]
+      }
     },
     {
       "id": "yuexi-fan",
@@ -104,7 +112,19 @@
           "part": "卷70·魏纪二",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "雍闿",
+            "personId": "yong-kai"
+          },
+          {
+            "text": "诸葛亮",
+            "personId": "zhuge-liang"
+          }
+        ]
+      }
     },
     {
       "id": "nan-zheng-baishi",
@@ -124,7 +144,20 @@
           "part": "卷33·蜀书·后主传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "诸葛亮",
+            "personId": "zhuge-liang"
+          },
+          {
+            "text": "诸葛亮南征",
+            "kind": "event",
+            "id": "zhuge-liang-nanzheng"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -152,6 +185,20 @@
       "work": "三国志",
       "part": "卷43·蜀书·张嶷传",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "李严",
+      "personId": "li-yan-shu"
+    },
+    {
+      "text": "雍闿",
+      "personId": "yong-kai"
+    },
+    {
+      "text": "诸葛亮",
+      "personId": "zhuge-liang"
     }
   ]
 }

@@ -131,7 +131,15 @@
           "part": "卷120·恭帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "赵匡胤",
+            "personId": "zhao-kuangyin"
+          }
+        ]
+      }
     },
     {
       "id": "chai-zongxun-fangzhou",
@@ -165,5 +173,41 @@
       "part": "卷12·周本纪第三",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "周世宗",
+      "personId": "chai-rong"
+    },
+    {
+      "text": "范质",
+      "personId": "fan-zhi"
+    },
+    {
+      "text": "王溥",
+      "personId": "wang-pu"
+    },
+    {
+      "text": "韩通",
+      "personId": "han-tong"
+    },
+    {
+      "text": "赵匡胤",
+      "personId": "zhao-kuangyin"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "汴京",
+        "kind": "place",
+        "id": "kaifeng"
+      },
+      {
+        "text": "陈桥兵变",
+        "kind": "event",
+        "id": "chenqiao-bingbian"
+      }
+    ]
+  }
 }

@@ -90,7 +90,15 @@
           "part": "衛康叔世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "卫宣公",
+            "personId": "wei-xuangong"
+          }
+        ]
+      }
     },
     {
       "id": "joins-shuo-against-crown-prince-ji",
@@ -115,7 +123,15 @@
           "part": "十二諸侯年表",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "卫宣公",
+            "personId": "wei-xuangong"
+          }
+        ]
+      }
     },
     {
       "id": "forms-household-with-zhaobo",
@@ -128,7 +144,19 @@
           "part": "閔公二年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "卫戴公",
+            "personId": "wei-daigong"
+          },
+          {
+            "text": "卫文公",
+            "personId": "wei-wengong"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -156,6 +184,24 @@
       "work": "春秋左傳正義",
       "part": "昭公二十年",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "卫宣公",
+      "personId": "wei-xuangong"
+    },
+    {
+      "text": "卫惠公",
+      "personId": "wei-huigong"
+    },
+    {
+      "text": "卫戴公",
+      "personId": "wei-daigong"
+    },
+    {
+      "text": "卫文公",
+      "personId": "wei-wengong"
     }
   ]
 }

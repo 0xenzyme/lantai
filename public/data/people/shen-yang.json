@@ -72,7 +72,15 @@
           "part": "卷001·高帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "项羽",
+            "personId": "xiang-yu"
+          }
+        ]
+      }
     },
     {
       "id": "jiang-han",
@@ -132,5 +140,20 @@
       "part": "卷009",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "项羽",
+      "personId": "xiang-yu"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

@@ -121,7 +121,15 @@
           "part": "卷088·儒林传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王璜",
+            "personId": "wang-huang"
+          }
+        ]
+      }
     },
     {
       "id": "guwen-tong",
@@ -173,5 +181,29 @@
       "part": "卷79上·儒林列传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "高相",
+      "personId": "gao-xiang"
+    },
+    {
+      "text": "王璜",
+      "personId": "wang-huang"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "西汉",
+        "kind": "era",
+        "id": "western-han"
+      },
+      {
+        "text": "东汉",
+        "kind": "era",
+        "id": "eastern-han"
+      }
+    ]
+  }
 }

@@ -97,7 +97,15 @@
           "part": "齊太公世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "齐惠公",
+            "personId": "qi-huigong"
+          }
+        ]
+      }
     },
     {
       "id": "cuizhu-li-guang",
@@ -152,7 +160,15 @@
           "part": "卷38",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "庆封",
+            "personId": "qing-feng"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -170,6 +186,24 @@
       "work": "史記三家註",
       "part": "齊太公世家",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "齐惠公",
+      "personId": "qi-huigong"
+    },
+    {
+      "text": "齐景公",
+      "personId": "qi-chunqiu-jinggong"
+    },
+    {
+      "text": "庆封",
+      "personId": "qing-feng"
+    },
+    {
+      "text": "齐太史",
+      "personId": "qi-taishi"
     }
   ]
 }

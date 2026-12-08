@@ -256,6 +256,7 @@ test('事件与人物空间字段校验及空间反向聚合引擎正确去重�
   const placeIds = new Set(realPlaces.map((item) => item.id));
   const p1 = makePerson({
     id: 'wei-qing',
+    aliases: ['卫仲卿', '长平侯'],
     birthPlaceId: 'changan',
     activePlaces: ['dingxiang'],
     experiences: [
@@ -353,6 +354,10 @@ test('事件与人物空间字段校验及空间反向聚合引擎正确去重�
   assert.equal(changanDetail.eventCount, 1);
   assert.equal(changanDetail.personCount, 2);
   const weiRef = changanDetail.people.find((item) => item.person.id === 'wei-qing')!;
+  assert.deepEqual(weiRef.aliases, ['卫仲卿', '长平侯']);
+  assert.deepEqual(validatePlaceDetail({ ...changanDetail, people: [{ ...weiRef, aliases: [' '] }] }), [
+    '地点详情 people[0] aliases 无效',
+  ]);
   assert.deepEqual(weiRef.roles, ['event', 'experience', 'origin']);
   assert.equal(weiRef.sampleNote, '长安入侍');
   assert.equal(weiRef.sampleYear, -130);
@@ -361,12 +366,55 @@ test('事件与人物空间字段校验及空间反向聚合引擎正确去重�
 
   const wuweiDetail = details.find((item) => item.id === 'wuwei')!;
   const huoRef = wuweiDetail.people.find((item) => item.person.id === 'huo-qubing')!;
+  assert.equal('aliases' in huoRef, false);
   assert.deepEqual(huoRef.roles, ['event', 'experience']);
 
   const dingxiangDetail = details.find((item) => item.id === 'dingxiang')!;
   const weiActiveRef = dingxiangDetail.people.find((item) => item.person.id === 'wei-qing')!;
   assert.deepEqual(weiActiveRef.roles, ['active']);
   assert.equal(weiActiveRef.sampleNote, undefined);
+  assert.deepEqual(weiActiveRef.eraIds, ['western-han']);
+  assert.deepEqual(dingxiangDetail.eraBreakdown, [{ eraId: 'western-han', eraName: '西汉', eventCount: 0 }]);
+});
+
+test('地名名录只按有依据的在世区间匹配朝代，事件结束和身后记载不延长生平', () => {
+  const dynasties = [
+    { id: 'sui', name: '隋', from: 581, to: 618 },
+    { id: 'tang', name: '唐', from: 618, to: 907 },
+  ];
+  const resident = (id: string, overrides: Partial<RegistryPerson> = {}) =>
+    makePerson({ id, death: undefined, deathAccuracy: 'unknown', activePlaces: ['changan'], ...overrides });
+  const exp = (year: number) => ({
+    id: `exp-${year}`,
+    label: '纪年记载',
+    year,
+    yearAccuracy: 'exact' as const,
+    note: '',
+    sources: [source],
+  });
+  const people = [
+    resident('birth-only', { birth: 600, birthAccuracy: 'exact' }),
+    resident('death-only', { death: 625, deathAccuracy: 'exact' }),
+    resident('experience-only', { experiences: [exp(600), exp(630)] }),
+    resident('posthumous', { death: 610, deathAccuracy: 'exact', experiences: [exp(625)] }),
+    resident('event-only'),
+    resident('undated'),
+  ];
+  const event = compileEvent(
+    makeEvent({ year: 617, endYear: 625, placeIds: ['changan'], people: ['event-only'] }),
+    dynasties,
+    realPlaces,
+  );
+  const data = sampleData({ dynasties, people: new Map(people.map((person) => [person.id, person])) });
+  const changan = compilePlaceDetails(data, [event]).find((place) => place.id === 'changan')!;
+  assert.deepEqual(Object.fromEntries(changan.people.map((ref) => [ref.person.id, ref.eraIds])), {
+    'birth-only': ['sui'],
+    'death-only': ['tang'],
+    'experience-only': ['sui', 'tang'],
+    posthumous: ['sui'],
+    'event-only': ['sui'],
+    undated: [],
+  });
 });
 
 test('群像 route 校验与两篇实装路线编排全部通过', () => {
@@ -429,6 +477,11 @@ test('前端契约校验与按需加载 places 正常且不改变默认首包', 
   const realChangan = JSON.parse(readFileSync('public/data/places/changan.json', 'utf8')) as PlaceDetail;
   assert.deepEqual(validatePlaceIndex(realIndex), []);
   assert.deepEqual(validatePlaceDetail(realChangan, 'changan'), []);
+  const tangPeople = new Set(
+    realChangan.people.filter((ref) => ref.eraIds?.includes('tang')).map((ref) => ref.person.id),
+  );
+  assert.ok(tangPeople.has('li-bai'));
+  assert.ok(!tangPeople.has('wei-qing'));
 
   assert.ok(validatePlaceIndex({ contractVersion: 99, places: [] }).length > 0);
   assert.ok(validatePlaceDetail({ ...realChangan, id: 'other' }, 'changan').length > 0);

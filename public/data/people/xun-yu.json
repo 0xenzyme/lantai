@@ -150,7 +150,15 @@
           "part": "卷六十",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "曹操",
+            "personId": "cao-cao"
+          }
+        ]
+      }
     },
     {
       "id": "defend-juancheng",
@@ -170,7 +178,15 @@
           "part": "魏书·程郭董刘蒋刘传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "程昱",
+            "personId": "cheng-yu"
+          }
+        ]
+      }
     },
     {
       "id": "advise-welcoming-emperor",
@@ -204,7 +220,20 @@
           "part": "卷六十六",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "曹操",
+            "personId": "cao-cao"
+          },
+          {
+            "text": "寿春",
+            "kind": "place",
+            "id": "shouchun"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -223,5 +252,54 @@
       "part": "卷六十六",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "曹操",
+      "personId": "cao-cao"
+    },
+    {
+      "text": "程昱",
+      "personId": "cheng-yu"
+    },
+    {
+      "text": "汉献帝",
+      "personId": "liu-xie-xiandi"
+    },
+    {
+      "text": "荀攸",
+      "personId": "xun-you"
+    },
+    {
+      "text": "钟繇",
+      "personId": "zhong-yao"
+    },
+    {
+      "text": "郭嘉",
+      "personId": "guo-jia"
+    },
+    {
+      "text": "董昭",
+      "personId": "dong-zhao"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      },
+      {
+        "text": "官渡",
+        "kind": "place",
+        "id": "guandu"
+      },
+      {
+        "text": "寿春",
+        "kind": "place",
+        "id": "shouchun"
+      }
+    ]
+  }
 }

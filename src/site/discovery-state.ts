@@ -68,6 +68,11 @@ export function directoryUrl(
   return `${path}${suffix ? `?${suffix}` : ''}`;
 }
 
+export function directoryFacets(title: string, selected: (string | undefined)[], content: string): string {
+  const selection = selected.filter(Boolean).join('、');
+  return `<details class="lt-directory-facets" data-disclosure="facets" open><summary>${escapeHtml(title)}${selection ? `<span>${escapeHtml(selection)}</span>` : ''}</summary>${content}</details>`;
+}
+
 export function pagination(path: string, state: DirectoryQuery, total: number, perPage: number): string {
   const pages = Math.ceil(total / perPage);
   if (pages <= 1) return '';
@@ -124,13 +129,15 @@ export function collectionSearchScore(
   return otherFields.some(matches) ? 3 : -1;
 }
 
-export function filterSummary(state: DirectoryQuery, categoryLabel = '身份'): string {
+export function filterSummary(state: DirectoryQuery, categoryLabel = '身份', selectedPerson?: string): string {
   const labels: Record<string, string> = {
     dynasty: '时代',
     category: categoryLabel,
     type: '类型',
     catalog: '目录',
-    person: '人物',
+    person: selectedPerson ? `人物：${escapeHtml(selectedPerson)}` : '人物',
+    region: '区域',
+    kind: '地名类型',
   };
   return [
     state.q ? `关键词「${escapeHtml(state.q)}」` : '',

@@ -153,7 +153,15 @@
           "part": "卷088·儒林传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "田王孙",
+            "personId": "tian-wangsun"
+          }
+        ]
+      }
     },
     {
       "id": "xi-changling",
@@ -167,7 +175,23 @@
           "part": "卷088·儒林传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "田王孙",
+            "personId": "tian-wangsun"
+          },
+          {
+            "text": "孟喜",
+            "personId": "meng-xi"
+          },
+          {
+            "text": "梁丘贺",
+            "personId": "liangqiu-he"
+          }
+        ]
+      }
     },
     {
       "id": "jian-shou-lin",
@@ -181,7 +205,15 @@
           "part": "卷088·儒林传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "梁丘贺",
+            "personId": "liangqiu-he"
+          }
+        ]
+      }
     },
     {
       "id": "jian-bo-shi",
@@ -238,6 +270,20 @@
       "work": "汉书",
       "part": "卷030·艺文志",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "田王孙",
+      "personId": "tian-wangsun"
+    },
+    {
+      "text": "孟喜",
+      "personId": "meng-xi"
+    },
+    {
+      "text": "梁丘贺",
+      "personId": "liangqiu-he"
     }
   ]
 }

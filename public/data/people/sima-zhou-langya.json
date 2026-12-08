@@ -92,7 +92,15 @@
           "part": "卷038·琅邪武王伷",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "卫瓘",
+            "personId": "wei-guan"
+          }
+        ]
+      }
     },
     {
       "id": "taikang-1-shoujiang",
@@ -136,5 +144,25 @@
       "part": "卷038·琅邪武王伷",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "卫瓘",
+      "personId": "wei-guan"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "邺城",
+        "kind": "place",
+        "id": "yecheng"
+      },
+      {
+        "text": "徐州",
+        "kind": "place",
+        "id": "xuzhou"
+      }
+    ]
+  }
 }

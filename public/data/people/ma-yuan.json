@@ -181,7 +181,15 @@
           "part": "马援列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "隗嚣",
+            "personId": "kui-xiao"
+          }
+        ]
+      }
     },
     {
       "id": "longxi-taishou",
@@ -258,5 +266,32 @@
       "part": "汉纪三十六",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "隗嚣",
+      "personId": "kui-xiao"
+    },
+    {
+      "text": "公孙述",
+      "personId": "gongsun-shu"
+    },
+    {
+      "text": "马武",
+      "personId": "ma-wu"
+    },
+    {
+      "text": "耿弇",
+      "personId": "geng-yan"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "邯郸",
+        "kind": "place",
+        "id": "handan"
+      }
+    ]
+  }
 }

@@ -83,7 +83,15 @@
           "part": "卷四百五十·列传第二百〇九·忠义五",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "牛富",
+            "personId": "niu-fu"
+          }
+        ]
+      }
     },
     {
       "id": "fan-tianshun-fancheng",
@@ -123,7 +131,20 @@
           "part": "卷四十六·本纪第四十六·度宗",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "吕文焕",
+            "personId": "lv-wenhuan"
+          },
+          {
+            "text": "襄阳",
+            "kind": "place",
+            "id": "xiangyang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -142,5 +163,24 @@
       "part": "卷一百八十",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "牛富",
+      "personId": "niu-fu"
+    },
+    {
+      "text": "吕文焕",
+      "personId": "lv-wenhuan"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "襄阳",
+        "kind": "place",
+        "id": "xiangyang"
+      }
+    ]
+  }
 }

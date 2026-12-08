@@ -174,7 +174,15 @@
           "part": "卷三十二·高宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "汤思退",
+            "personId": "tang-situi"
+          }
+        ]
+      }
     },
     {
       "id": "chen-junqing-longxing",
@@ -221,7 +229,15 @@
           "part": "卷三十四·孝宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "虞允文",
+            "personId": "yu-yunwen"
+          }
+        ]
+      }
     },
     {
       "id": "chen-junqing-fuzhou",
@@ -248,7 +264,16 @@
           "part": "卷三十五·孝宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "建康",
+            "kind": "place",
+            "id": "nanjing"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -282,5 +307,42 @@
       "part": "卷一百三十八",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "汤思退",
+      "personId": "tang-situi"
+    },
+    {
+      "text": "张浚",
+      "personId": "zhang-jun"
+    },
+    {
+      "text": "虞允文",
+      "personId": "yu-yunwen"
+    },
+    {
+      "text": "李焘",
+      "personId": "li-dao"
+    },
+    {
+      "text": "朱熹",
+      "personId": "zhu-xi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "建康",
+        "kind": "place",
+        "id": "nanjing"
+      },
+      {
+        "text": "福州",
+        "kind": "place",
+        "id": "fuzhou",
+        "occurrence": 1
+      }
+    ]
+  }
 }

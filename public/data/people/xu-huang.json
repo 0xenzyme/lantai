@@ -225,7 +225,19 @@
           "part": "卷066",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "马超",
+            "personId": "ma-chao"
+          },
+          {
+            "text": "夏侯渊",
+            "personId": "xiahou-yuan"
+          }
+        ]
+      }
     },
     {
       "id": "fancheng-zhizhan",
@@ -244,7 +256,24 @@
           "part": "卷068",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "曹仁",
+            "personId": "cao-ren"
+          },
+          {
+            "text": "关羽",
+            "personId": "guan-yu"
+          },
+          {
+            "text": "襄阳",
+            "kind": "place",
+            "id": "xiangyang"
+          }
+        ]
+      }
     },
     {
       "id": "shangyong-xu-huang",
@@ -269,7 +298,19 @@
           "part": "卷069",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "夏侯尚",
+            "personId": "xiahou-shang"
+          },
+          {
+            "text": "孟达",
+            "personId": "meng-da"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -303,5 +344,72 @@
       "part": "卷069",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "曹操",
+      "personId": "cao-cao"
+    },
+    {
+      "text": "满宠",
+      "personId": "man-chong"
+    },
+    {
+      "text": "关羽",
+      "personId": "guan-yu"
+    },
+    {
+      "text": "曹仁",
+      "personId": "cao-ren"
+    },
+    {
+      "text": "周瑜",
+      "personId": "zhou-yu"
+    },
+    {
+      "text": "马超",
+      "personId": "ma-chao"
+    },
+    {
+      "text": "夏侯渊",
+      "personId": "xiahou-yuan"
+    },
+    {
+      "text": "于禁",
+      "personId": "yu-jin"
+    },
+    {
+      "text": "夏侯尚",
+      "personId": "xiahou-shang"
+    },
+    {
+      "text": "张辽",
+      "personId": "zhang-liao"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      },
+      {
+        "text": "江陵",
+        "kind": "place",
+        "id": "jiangling"
+      },
+      {
+        "text": "潼关",
+        "kind": "place",
+        "id": "tongguan"
+      },
+      {
+        "text": "襄阳",
+        "kind": "place",
+        "id": "xiangyang",
+        "occurrence": 1
+      }
+    ]
+  }
 }

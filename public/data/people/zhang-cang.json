@@ -158,7 +158,21 @@
           "part": "卷096·张丞相列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "咸阳",
+            "kind": "place",
+            "id": "xianyang"
+          },
+          {
+            "text": "汉中",
+            "kind": "place",
+            "id": "hanzhong"
+          }
+        ]
+      }
     },
     {
       "id": "jixiang",
@@ -189,7 +203,15 @@
           "part": "卷096·张丞相列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "灌婴",
+            "personId": "guan-ying"
+          }
+        ]
+      }
     },
     {
       "id": "gongsunchen-zhi-zheng",
@@ -224,5 +246,29 @@
       "part": "卷030·艺文志",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "周勃",
+      "personId": "zhou-bo"
+    },
+    {
+      "text": "灌婴",
+      "personId": "guan-ying"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "咸阳",
+        "kind": "place",
+        "id": "xianyang"
+      },
+      {
+        "text": "汉中",
+        "kind": "place",
+        "id": "hanzhong"
+      }
+    ]
+  }
 }

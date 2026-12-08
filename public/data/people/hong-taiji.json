@@ -252,7 +252,16 @@
           "part": "卷2·太宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "沈阳",
+            "kind": "place",
+            "id": "shenyang"
+          }
+        ]
+      }
     },
     {
       "id": "hong-taiji-qinzheng-yanjing",
@@ -280,7 +289,16 @@
           "part": "卷88·礼志",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "大清",
+            "kind": "era",
+            "id": "qing"
+          }
+        ]
+      }
     },
     {
       "id": "lifanyuan-sheli",
@@ -308,7 +326,15 @@
           "part": "卷216·宗室传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "洪承畴",
+            "personId": "hong-chengchou"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -317,5 +343,56 @@
       "part": "太宗本纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "努尔哈赤",
+      "personId": "nu-er-ha-chi"
+    },
+    {
+      "text": "孝慈高皇后",
+      "personId": "xiao-ci"
+    },
+    {
+      "text": "多尔衮",
+      "personId": "duo-er-gun"
+    },
+    {
+      "text": "孔有德",
+      "personId": "kong-you-de"
+    },
+    {
+      "text": "耿仲明",
+      "personId": "geng-zhong-ming"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "沈阳",
+        "kind": "place",
+        "id": "shenyang"
+      },
+      {
+        "text": "前汉",
+        "kind": "era",
+        "id": "western-han"
+      },
+      {
+        "text": "山海关",
+        "kind": "place",
+        "id": "shanhaiguan"
+      },
+      {
+        "text": "大清",
+        "kind": "era",
+        "id": "qing"
+      },
+      {
+        "text": "十六国",
+        "kind": "era",
+        "id": "shiliuguo"
+      }
+    ]
+  }
 }

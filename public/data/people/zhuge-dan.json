@@ -194,7 +194,15 @@
           "part": "魏书·王毌丘诸葛邓钟传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "司马昭",
+            "personId": "sima-zhao"
+          }
+        ]
+      }
     },
     {
       "id": "ganlu-shouchun",
@@ -218,5 +226,40 @@
       "part": "魏书·王毌丘诸葛邓钟传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "王凌",
+      "personId": "wang-ling"
+    },
+    {
+      "text": "司马懿",
+      "personId": "sima-yi"
+    },
+    {
+      "text": "诸葛恪",
+      "personId": "zhuge-ke"
+    },
+    {
+      "text": "毌丘俭",
+      "personId": "guanqiu-jian"
+    },
+    {
+      "text": "司马师",
+      "personId": "sima-shi"
+    },
+    {
+      "text": "司马昭",
+      "personId": "sima-zhao"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "寿春",
+        "kind": "place",
+        "id": "shouchun"
+      }
+    ]
+  }
 }

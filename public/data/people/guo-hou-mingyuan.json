@@ -194,7 +194,15 @@
           "part": "卷075",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "曹爽",
+            "personId": "cao-shuang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -253,5 +261,33 @@
       "part": "卷078",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "曹爽",
+      "personId": "cao-shuang"
+    },
+    {
+      "text": "何晏",
+      "personId": "he-yan"
+    },
+    {
+      "text": "高贵乡公",
+      "personId": "cao-mao"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "高平陵之变",
+        "kind": "event",
+        "id": "gaopingling-zhibian"
+      },
+      {
+        "text": "寿春",
+        "kind": "place",
+        "id": "shouchun"
+      }
+    ]
+  }
 }

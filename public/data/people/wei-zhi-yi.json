@@ -143,7 +143,23 @@
           "part": "卷一百三十五·列传第八十五·韦执谊",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王叔文",
+            "personId": "wang-shu-wen"
+          },
+          {
+            "text": "柳宗元",
+            "personId": "liu-zong-yuan"
+          },
+          {
+            "text": "刘禹锡",
+            "personId": "liu-yu-xi"
+          }
+        ]
+      }
     },
     {
       "id": "yongzhen-gexin",
@@ -162,7 +178,15 @@
           "part": "卷一百三十五·列传第八十五·韦执谊",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王叔文",
+            "personId": "wang-shu-wen"
+          }
+        ]
+      }
     },
     {
       "id": "bian-yazhou-bisi",
@@ -182,7 +206,19 @@
           "part": "卷二百三十六",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "柳宗元",
+            "personId": "liu-zong-yuan"
+          },
+          {
+            "text": "刘禹锡",
+            "personId": "liu-yu-xi"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -201,5 +237,44 @@
       "part": "卷二百三十五至二百三十六",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "王叔文",
+      "personId": "wang-shu-wen"
+    },
+    {
+      "text": "王伾",
+      "personId": "wang-pi"
+    },
+    {
+      "text": "柳宗元",
+      "personId": "liu-zong-yuan"
+    },
+    {
+      "text": "刘禹锡",
+      "personId": "liu-yu-xi"
+    },
+    {
+      "text": "李诵",
+      "personId": "li-song"
+    },
+    {
+      "text": "李纯",
+      "personId": "li-chun"
+    },
+    {
+      "text": "杜黄裳",
+      "personId": "du-huang-shang"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "永贞革新",
+        "kind": "event",
+        "id": "yongzhen-gexin"
+      }
+    ]
+  }
 }

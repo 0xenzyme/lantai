@@ -252,7 +252,15 @@
           "part": "卷478·世家·南唐李景",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李昪",
+            "personId": "li-bian"
+          }
+        ]
+      }
     },
     {
       "id": "gong-min",
@@ -271,7 +279,15 @@
           "part": "卷285·后晋纪·开运二年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王延政",
+            "personId": "wang-yanzheng"
+          }
+        ]
+      }
     },
     {
       "id": "jin-tan-zhou",
@@ -285,7 +301,16 @@
           "part": "卷62·南唐世家·李璟",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "金陵",
+            "kind": "place",
+            "id": "nanjing"
+          }
+        ]
+      }
     },
     {
       "id": "shi-huai-nan",
@@ -324,7 +349,20 @@
           "part": "卷62·南唐世家·李璟",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李从嘉",
+            "personId": "li-yu-937"
+          },
+          {
+            "text": "金陵",
+            "kind": "place",
+            "id": "nanjing"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -343,5 +381,63 @@
       "part": "卷2·元宗本纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "李昪",
+      "personId": "li-bian"
+    },
+    {
+      "text": "宋齐丘",
+      "personId": "song-qi-qiu"
+    },
+    {
+      "text": "冯延巳",
+      "personId": "feng-yansi"
+    },
+    {
+      "text": "王延政",
+      "personId": "wang-yanzheng"
+    },
+    {
+      "text": "马希萼",
+      "personId": "ma-xi-e"
+    },
+    {
+      "text": "马希崇",
+      "personId": "ma-xichong"
+    },
+    {
+      "text": "柴荣",
+      "personId": "chai-rong"
+    },
+    {
+      "text": "赵匡胤",
+      "personId": "zhao-kuangyin"
+    },
+    {
+      "text": "李从嘉",
+      "personId": "li-yu-937"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "金陵",
+        "kind": "place",
+        "id": "nanjing"
+      },
+      {
+        "text": "唐朝",
+        "kind": "era",
+        "id": "tang"
+      },
+      {
+        "text": "福州",
+        "kind": "place",
+        "id": "fuzhou",
+        "occurrence": 1
+      }
+    ]
+  }
 }

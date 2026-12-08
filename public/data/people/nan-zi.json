@@ -73,7 +73,16 @@
           "part": "卷56",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "宋朝",
+            "kind": "era",
+            "id": "song"
+          }
+        ]
+      }
     },
     {
       "id": "nanzi-huobai",
@@ -87,7 +96,15 @@
           "part": "卷56",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "卫灵公",
+            "personId": "wei-linggong"
+          }
+        ]
+      }
     },
     {
       "id": "nanzi-kongzi",
@@ -102,7 +119,19 @@
           "part": "孔子世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "孔子",
+            "personId": "kong-zi"
+          },
+          {
+            "text": "卫灵公",
+            "personId": "wei-linggong"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -116,5 +145,20 @@
       "part": "孔子世家",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "卫灵公",
+      "personId": "wei-linggong"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "宋朝",
+        "kind": "era",
+        "id": "song"
+      }
+    ]
+  }
 }

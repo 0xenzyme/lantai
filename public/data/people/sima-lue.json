@@ -78,7 +78,16 @@
           "part": "卷037·高密孝王略",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "临淄",
+            "kind": "place",
+            "id": "linzi"
+          }
+        ]
+      }
     },
     {
       "id": "yongjia-1-zhengnan",
@@ -98,7 +107,16 @@
           "part": "卷037·高密孝王略",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "襄阳",
+            "kind": "place",
+            "id": "xiangyang"
+          }
+        ]
+      }
     },
     {
       "id": "yongjia-wangyou-luan",
@@ -147,5 +165,20 @@
       "part": "卷085·晉紀七",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "愍怀太子",
+      "personId": "sima-yu-minhuai"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

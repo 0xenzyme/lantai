@@ -214,7 +214,15 @@
           "part": "卷087·李斯列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "文信侯",
+            "personId": "lv-buwei"
+          }
+        ]
+      }
     },
     {
       "id": "junxian-zhi",
@@ -228,7 +236,15 @@
           "part": "卷006·秦始皇本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王绾",
+            "personId": "wang-wan"
+          }
+        ]
+      }
     },
     {
       "id": "shutongwen",
@@ -247,7 +263,16 @@
           "part": "卷087·李斯列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "咸阳",
+            "kind": "place",
+            "id": "xianyang"
+          }
+        ]
+      }
     },
     {
       "id": "shaqiu-zhi-mou",
@@ -266,7 +291,23 @@
           "part": "卷088·蒙恬列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "赵高",
+            "personId": "zhao-gao"
+          },
+          {
+            "text": "公子扶苏",
+            "personId": "ying-fusu"
+          },
+          {
+            "text": "蒙恬",
+            "personId": "meng-tian"
+          }
+        ]
+      }
     },
     {
       "id": "ju-wuxing",
@@ -280,7 +321,20 @@
           "part": "卷087·李斯列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "赵高",
+            "personId": "zhao-gao"
+          },
+          {
+            "text": "咸阳",
+            "kind": "place",
+            "id": "xianyang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -304,5 +358,33 @@
       "part": "卷030·艺文志",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "文信侯",
+      "personId": "lv-buwei"
+    },
+    {
+      "text": "赵高",
+      "personId": "zhao-gao"
+    },
+    {
+      "text": "公子扶苏",
+      "personId": "ying-fusu"
+    },
+    {
+      "text": "蒙恬",
+      "personId": "meng-tian"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "咸阳",
+        "kind": "place",
+        "id": "xianyang",
+        "occurrence": 1
+      }
+    ]
+  }
 }

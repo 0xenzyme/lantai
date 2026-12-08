@@ -158,7 +158,15 @@
           "part": "卷003",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "公孙龙",
+            "personId": "gongsun-long"
+          }
+        ]
+      }
     },
     {
       "id": "teach-king-zhao-of-yan",
@@ -171,7 +179,15 @@
           "part": "孟子荀卿列傳",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "燕昭王",
+            "personId": "ji-zhi"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -194,6 +210,16 @@
       "work": "漢書",
       "part": "藝文志",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "公孙龙",
+      "personId": "gongsun-long"
+    },
+    {
+      "text": "燕昭王",
+      "personId": "ji-zhi"
     }
   ]
 }

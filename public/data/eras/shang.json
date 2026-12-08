@@ -1,4 +1,25 @@
 {
+  "proseLinks": {
+    "summary": [
+      {
+        "text": "牧野",
+        "kind": "place",
+        "id": "muye"
+      }
+    ],
+    "body": [
+      {
+        "text": "鸣条之战",
+        "kind": "event",
+        "id": "ming-tiao-zhizhan"
+      },
+      {
+        "text": "牧野之战",
+        "kind": "event",
+        "id": "muye-zhizhan"
+      }
+    ]
+  },
   "id": "shang",
   "name": "商",
   "from": -1600,
@@ -207,7 +228,16 @@
           "part": "卷四·世俘",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "牧野",
+            "kind": "place",
+            "id": "muye"
+          }
+        ]
+      }
     },
     {
       "id": "zhou-fenfeng",
@@ -254,7 +284,28 @@
           "part": "夏商周年表",
           "kind": "modern"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "曲阜",
+            "kind": "place",
+            "id": "qufu"
+          },
+          {
+            "text": "封邦建国",
+            "kind": "concept",
+            "id": "fenfeng-zongfa"
+          }
+        ],
+        "result": [
+          {
+            "text": "封邦建国",
+            "kind": "concept",
+            "id": "fenfeng-zongfa"
+          }
+        ]
+      }
     }
   ],
   "collections": [],

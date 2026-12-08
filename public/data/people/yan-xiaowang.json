@@ -76,7 +76,15 @@
           "part": "卷005",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "武成王",
+            "personId": "yan-wuchengwang"
+          }
+        ]
+      }
     },
     {
       "id": "yan-xiao-handan",
@@ -95,7 +103,16 @@
           "part": "卷005",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "邯郸",
+            "kind": "place",
+            "id": "handan"
+          }
+        ]
+      }
     },
     {
       "id": "yan-xiao-death",
@@ -133,5 +150,25 @@
       "part": "卷006",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "燕武成王",
+      "personId": "yan-wuchengwang"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "长平",
+        "kind": "place",
+        "id": "changping"
+      },
+      {
+        "text": "长平之战",
+        "kind": "event",
+        "id": "changping-zhizhan"
+      }
+    ]
+  }
 }

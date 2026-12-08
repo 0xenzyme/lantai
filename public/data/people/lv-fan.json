@@ -106,7 +106,15 @@
           "part": "魏书·武帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "周瑜",
+            "personId": "zhou-yu"
+          }
+        ]
+      }
     },
     {
       "id": "shou-jianye",
@@ -174,6 +182,24 @@
       "work": "三国志",
       "part": "吴书·吴主传",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "孙策",
+      "personId": "sun-ce"
+    },
+    {
+      "text": "孙权",
+      "personId": "sun-quan"
+    },
+    {
+      "text": "张昭",
+      "personId": "zhang-zhao"
+    },
+    {
+      "text": "周瑜",
+      "personId": "zhou-yu"
     }
   ]
 }

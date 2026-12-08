@@ -196,7 +196,15 @@
           "part": "卷75 魏纪七",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "吕岱",
+            "personId": "lv-dai"
+          }
+        ]
+      }
     },
     {
       "id": "dongxing-po-wei",
@@ -211,7 +219,15 @@
           "part": "吴书·孙亮传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "诸葛诞",
+            "personId": "zhuge-dan"
+          }
+        ]
+      }
     },
     {
       "id": "fei-kuaiji-wang",
@@ -283,5 +299,41 @@
       "part": "卷03·废帝",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "孙权",
+      "personId": "sun-quan"
+    },
+    {
+      "text": "诸葛恪",
+      "personId": "zhuge-ke"
+    },
+    {
+      "text": "吕岱",
+      "personId": "lv-dai"
+    },
+    {
+      "text": "诸葛诞",
+      "personId": "zhuge-dan"
+    },
+    {
+      "text": "孙峻",
+      "personId": "sun-jun"
+    },
+    {
+      "text": "章安侯",
+      "personId": "sun-fen"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "寿春",
+        "kind": "place",
+        "id": "shouchun",
+        "occurrence": 1
+      }
+    ]
+  }
 }

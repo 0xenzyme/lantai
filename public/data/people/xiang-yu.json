@@ -518,7 +518,16 @@
           "part": "卷007·项羽本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "垓下",
+            "kind": "place",
+            "id": "gaixia"
+          }
+        ]
+      }
     }
   ],
   "experiences": [
@@ -535,7 +544,15 @@
           "part": "卷007·项羽本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "项梁",
+            "personId": "xiang-liang"
+          }
+        ]
+      }
     },
     {
       "id": "julu-zhizhan",
@@ -549,7 +566,19 @@
           "part": "卷007·项羽本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "宋义",
+            "personId": "song-yi"
+          },
+          {
+            "text": "王离",
+            "personId": "wang-li"
+          }
+        ]
+      }
     },
     {
       "id": "hongmen-yan",
@@ -563,7 +592,23 @@
           "part": "卷007·项羽本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "范增",
+            "personId": "fan-zeng"
+          },
+          {
+            "text": "刘邦",
+            "personId": "liu-bang"
+          },
+          {
+            "text": "樊哙",
+            "personId": "fan-kuai"
+          }
+        ]
+      }
     },
     {
       "id": "fenfeng-shuba",
@@ -592,7 +637,16 @@
           "part": "卷007·项羽本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "垓下",
+            "kind": "place",
+            "id": "gaixia"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -606,5 +660,56 @@
       "part": "卷031·陈胜项籍传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "项梁",
+      "personId": "xiang-liang"
+    },
+    {
+      "text": "章邯",
+      "personId": "zhang-han"
+    },
+    {
+      "text": "宋义",
+      "personId": "song-yi"
+    },
+    {
+      "text": "王离",
+      "personId": "wang-li"
+    },
+    {
+      "text": "刘邦",
+      "personId": "liu-bang"
+    },
+    {
+      "text": "范增",
+      "personId": "fan-zeng"
+    },
+    {
+      "text": "樊哙",
+      "personId": "fan-kuai"
+    },
+    {
+      "text": "韩信",
+      "personId": "han-xin"
+    },
+    {
+      "text": "彭越",
+      "personId": "peng-yue"
+    },
+    {
+      "text": "英布",
+      "personId": "ying-bu"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "垓下",
+        "kind": "place",
+        "id": "gaixia"
+      }
+    ]
+  }
 }

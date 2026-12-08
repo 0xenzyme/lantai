@@ -166,7 +166,15 @@
           "part": "卷四百四十七·列传第二百六·忠义二",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "程颐",
+            "personId": "cheng-yi"
+          }
+        ]
+      }
     },
     {
       "id": "qiandao-cihui",
@@ -265,5 +273,28 @@
       "part": "卷一百四十一",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "程颐",
+      "personId": "cheng-yi"
+    },
+    {
+      "text": "程颢",
+      "personId": "cheng-hao"
+    },
+    {
+      "text": "杨时",
+      "personId": "yang-shi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

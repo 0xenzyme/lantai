@@ -89,7 +89,15 @@
           "part": "卷088·儒林传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "梁丘贺",
+            "personId": "liangqiu-he"
+          }
+        ]
+      }
     },
     {
       "id": "fengshi-shiqu",
@@ -140,7 +148,15 @@
           "part": "卷088·儒林传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "五鹿充宗",
+            "personId": "wuliu-chongzong"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -154,5 +170,28 @@
       "part": "卷072·王贡两龚鲍传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "梁丘贺",
+      "personId": "liangqiu-he"
+    },
+    {
+      "text": "王骏",
+      "personId": "wang-jun-han"
+    },
+    {
+      "text": "五鹿充宗",
+      "personId": "wuliu-chongzong"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "西汉",
+        "kind": "era",
+        "id": "western-han"
+      }
+    ]
+  }
 }

@@ -158,7 +158,15 @@
           "part": "卷01（隱公元年經傳）",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "武姜",
+            "personId": "wu-jiang"
+          }
+        ]
+      }
     },
     {
       "id": "zhouzheng-jiaozhi",
@@ -190,7 +198,19 @@
           "part": "卷01（隱公元年經傳）",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "武姜",
+            "personId": "wu-jiang"
+          },
+          {
+            "text": "颍考叔",
+            "personId": "ying-kaoshu"
+          }
+        ]
+      }
     },
     {
       "id": "xuge-zhizhan",
@@ -209,7 +229,15 @@
           "part": "卷05（桓公五年傳）",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "周桓王",
+            "personId": "ji-lin"
+          }
+        ]
+      }
     },
     {
       "id": "zhuang-gong-zu",
@@ -276,6 +304,24 @@
       "work": "春秋左傳正義",
       "part": "卷06（桓公十一年經）",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "武姜",
+      "personId": "wu-jiang"
+    },
+    {
+      "text": "颍考叔",
+      "personId": "ying-kaoshu"
+    },
+    {
+      "text": "周平王",
+      "personId": "ji-yijiu"
+    },
+    {
+      "text": "周桓王",
+      "personId": "ji-lin"
     }
   ]
 }

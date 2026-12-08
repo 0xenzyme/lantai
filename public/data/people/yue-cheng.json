@@ -109,7 +109,15 @@
           "part": "赵世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "赵孝成王",
+            "personId": "zhao-xiaochengwang"
+          }
+        ]
+      }
     },
     {
       "id": "yue-cheng-wuxiang",
@@ -129,7 +137,15 @@
           "part": "乐毅列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "孝成王",
+            "personId": "zhao-xiaochengwang"
+          }
+        ]
+      }
     },
     {
       "id": "yue-cheng-replace",
@@ -176,6 +192,20 @@
       "work": "资治通鉴",
       "part": "卷006",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "乐毅",
+      "personId": "yue-yi"
+    },
+    {
+      "text": "赵孝成王",
+      "personId": "zhao-xiaochengwang"
+    },
+    {
+      "text": "悼襄王",
+      "personId": "zhao-daoxiangwang"
     }
   ]
 }

@@ -85,7 +85,15 @@
           "part": "季氏第十六",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "孔子",
+            "personId": "kong-zi"
+          }
+        ]
+      }
     },
     {
       "id": "ranyou-shuai-zuoshi",
@@ -99,7 +107,15 @@
           "part": "卷58（哀公十一年傳）",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "樊迟",
+            "personId": "fan-xu"
+          }
+        ]
+      }
     },
     {
       "id": "ranyou-ju-lian",
@@ -112,7 +128,15 @@
           "part": "先進第十一",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "孔子",
+            "personId": "kong-zi"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -145,6 +169,16 @@
       "work": "論語",
       "part": "季氏第十六",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "孔子",
+      "personId": "kong-zi"
+    },
+    {
+      "text": "樊迟",
+      "personId": "fan-xu"
     }
   ]
 }

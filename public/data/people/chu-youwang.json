@@ -104,7 +104,19 @@
           "part": "卷006",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "考烈王",
+            "personId": "chu-kaoliewang"
+          },
+          {
+            "text": "春申君",
+            "personId": "huang-xie"
+          }
+        ]
+      }
     },
     {
       "id": "chuyouwang-qin",
@@ -165,5 +177,28 @@
       "part": "卷006",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "楚考烈王",
+      "personId": "chu-kaoliewang"
+    },
+    {
+      "text": "春申君",
+      "personId": "huang-xie"
+    },
+    {
+      "text": "李园妹",
+      "personId": "li-yuan-mei"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "寿春",
+        "kind": "place",
+        "id": "shouchun"
+      }
+    ]
+  }
 }

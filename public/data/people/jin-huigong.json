@@ -199,7 +199,15 @@
           "part": "晉紀·襄王",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "里克",
+            "personId": "li-ke"
+          }
+        ]
+      }
     },
     {
       "id": "bei-yue-bu-yu-qin-su",
@@ -212,7 +220,15 @@
           "part": "晉世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "虢射",
+            "personId": "guo-she"
+          }
+        ]
+      }
     },
     {
       "id": "hanyuan-zhizhan",
@@ -231,7 +247,15 @@
           "part": "卷13（僖公十五年經傳）",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "秦穆公",
+            "personId": "ying-renhao"
+          }
+        ]
+      }
     },
     {
       "id": "huigong-zu",
@@ -289,5 +313,44 @@
       "part": "卷13（僖公十五年經傳）",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "晋献公",
+      "personId": "ji-guizhu"
+    },
+    {
+      "text": "奚齐",
+      "personId": "xi-qi"
+    },
+    {
+      "text": "申生",
+      "personId": "shen-sheng"
+    },
+    {
+      "text": "里克",
+      "personId": "li-ke"
+    },
+    {
+      "text": "卓子",
+      "personId": "zhuo-zi"
+    },
+    {
+      "text": "秦穆公",
+      "personId": "ying-renhao"
+    },
+    {
+      "text": "虢射",
+      "personId": "guo-she"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "骊姬之乱",
+        "kind": "event",
+        "id": "liji-zhiluan"
+      }
+    ]
+  }
 }

@@ -248,7 +248,16 @@
           "part": "太祖本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "鄱阳湖",
+            "kind": "place",
+            "id": "poyanghu"
+          }
+        ]
+      }
     },
     {
       "id": "dadu-xianluo",
@@ -277,7 +286,16 @@
           "part": "卷一百二十五·列传第十三·徐达",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "潼关",
+            "kind": "place",
+            "id": "tongguan"
+          }
+        ]
+      }
     },
     {
       "id": "dafeng-gongchen",
@@ -312,7 +330,15 @@
           "part": "太祖本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "蓝玉",
+            "personId": "lan-yu"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -326,5 +352,50 @@
       "part": "太祖本纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "常遇春",
+      "personId": "chang-yuchun"
+    },
+    {
+      "text": "陈友谅",
+      "personId": "chen-youliang"
+    },
+    {
+      "text": "李善长",
+      "personId": "li-shan-chang"
+    },
+    {
+      "text": "扩廓帖木儿",
+      "personId": "kuokuo-tiemuer-1375"
+    },
+    {
+      "text": "蓝玉",
+      "personId": "lan-yu"
+    },
+    {
+      "text": "胡惟庸",
+      "personId": "hu-wei-yong"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "镇江",
+        "kind": "place",
+        "id": "zhenjiang"
+      },
+      {
+        "text": "鄱阳湖之战",
+        "kind": "event",
+        "id": "panyanghu-zhizhan"
+      },
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

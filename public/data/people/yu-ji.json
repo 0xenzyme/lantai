@@ -120,7 +120,16 @@
           "part": "卷一百八十一·虞集传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "元朝",
+            "kind": "era",
+            "id": "yuan"
+          }
+        ]
+      }
     }
   ],
   "experiences": [
@@ -167,7 +176,15 @@
           "part": "卷181·列传第六十八 虞集",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "马祖常",
+            "personId": "ma-zuchang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -176,5 +193,29 @@
       "part": "卷181·列传第六十八 虞集",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "吴澄",
+      "personId": "wu-cheng"
+    },
+    {
+      "text": "马祖常",
+      "personId": "ma-zuchang"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "行中书省",
+        "kind": "concept",
+        "id": "xingsheng-zhi"
+      },
+      {
+        "text": "中统钞",
+        "kind": "concept",
+        "id": "jiaozi-baiyin"
+      }
+    ]
+  }
 }

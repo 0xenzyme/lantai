@@ -1,5 +1,6 @@
 import { exportBasename } from '../app/exporter';
 import { escapeHtml } from './escape';
+import { yearSpan } from './synchronicity';
 
 const PAPER_BG = '#f8f4ec';
 const CARD_BG = '#fcf9f2';
@@ -36,8 +37,8 @@ export interface CompareShareCardPayload {
   kind: 'compare';
   title: string;
   overlapSummary: string;
-  axisStart: number;
-  axisEnd: number;
+  axisStart?: number;
+  axisEnd?: number;
   people: Array<{ name: string; birth?: number; death?: number; lifeText: string; highlight?: string }>;
   highlights: string[];
   sources: string[];
@@ -439,23 +440,27 @@ function renderCompareBody(parts: string[], payload: CompareShareCardPayload, st
   y += renderSectionHeading(parts, CONTENT_X, y, '共时生命轴');
   const trackX = CONTENT_X + 206;
   const trackW = CONTENT_W - 206;
-  const span = Math.max(1, payload.axisEnd - payload.axisStart);
-
-  parts.push(
-    svgText(trackX, y - 20, formatAxisYear(payload.axisStart), {
-      size: 12,
-      fill: INK_MUTED,
-      font: MONO_FONT,
-    }),
-  );
-  parts.push(
-    svgText(trackX + trackW, y - 20, formatAxisYear(payload.axisEnd), {
-      size: 12,
-      fill: INK_MUTED,
-      font: MONO_FONT,
-      anchor: 'end',
-    }),
-  );
+  const { axisStart, axisEnd } = payload;
+  const hasAxis = axisStart !== undefined && axisEnd !== undefined;
+  const usableW = trackW - 14;
+  const position = (year: number) => {
+    if (!hasAxis) return trackX;
+    const span = yearSpan(axisStart, axisEnd);
+    return trackX + (span ? yearSpan(axisStart, year) / span : 0) * usableW;
+  };
+  if (hasAxis) {
+    parts.push(svgText(trackX, y - 20, formatAxisYear(axisStart), { size: 12, fill: INK_MUTED, font: MONO_FONT }));
+    if (axisEnd !== axisStart) {
+      parts.push(
+        svgText(trackX + usableW, y - 20, formatAxisYear(axisEnd), {
+          size: 12,
+          fill: INK_MUTED,
+          font: MONO_FONT,
+          anchor: 'end',
+        }),
+      );
+    }
+  }
 
   y += 6;
   for (const person of payload.people.slice(0, 8)) {
@@ -484,23 +489,17 @@ function renderCompareBody(parts: string[], payload: CompareShareCardPayload, st
     );
 
     const barY = y + 13;
-    parts.push(
-      `<rect x="${n(trackX)}" y="${n(barY)}" width="${n(trackW - 14)}" height="14" rx="7" fill="${TRACK_BG}"/>`,
-    );
-    const usableW = trackW - 14;
-    if (person.birth !== undefined && person.death !== undefined) {
-      const clampedStart = Math.max(payload.axisStart, Math.min(payload.axisEnd, person.birth));
-      const clampedEnd = Math.max(clampedStart, Math.min(payload.axisEnd, person.death));
-      const barX = trackX + ((clampedStart - payload.axisStart) / span) * usableW;
-      const barW = Math.min(usableW - (barX - trackX), Math.max(8, ((clampedEnd - clampedStart) / span) * usableW));
-      parts.push(
-        `<rect x="${n(barX)}" y="${n(barY)}" width="${n(Math.max(8, barW))}" height="14" rx="7" fill="${CINNABAR}"/>`,
-      );
-    } else if (person.birth !== undefined || person.death !== undefined) {
-      const known = person.birth ?? person.death ?? payload.axisStart;
-      const clamped = Math.max(payload.axisStart, Math.min(payload.axisEnd, known));
-      const cx = trackX + ((clamped - payload.axisStart) / span) * usableW;
-      parts.push(`<circle cx="${n(cx)}" cy="${n(barY + 7)}" r="5" fill="${CINNABAR}"/>`);
+    if (hasAxis && (person.birth !== undefined || person.death !== undefined)) {
+      parts.push(`<rect x="${n(trackX)}" y="${n(barY)}" width="${n(usableW)}" height="14" rx="7" fill="${TRACK_BG}"/>`);
+      if (person.birth !== undefined && person.death !== undefined && person.birth !== person.death) {
+        const left = position(person.birth);
+        parts.push(
+          `<rect x="${n(left)}" y="${n(barY)}" width="${n(position(person.death) - left)}" height="14" rx="7" fill="${CINNABAR}"/>`,
+        );
+      } else {
+        const known = person.birth ?? person.death!;
+        parts.push(`<circle cx="${n(position(known))}" cy="${n(barY + 7)}" r="5" fill="${CINNABAR}"/>`);
+      }
     }
 
     if (highlightLines.length > 0) {

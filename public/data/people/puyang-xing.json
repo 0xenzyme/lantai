@@ -105,7 +105,15 @@
           "part": "吴书·三嗣主传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "孙休",
+            "personId": "sun-xiu"
+          }
+        ]
+      }
     },
     {
       "id": "pu-li-tang",
@@ -151,7 +159,15 @@
           "part": "卷七十八·魏纪十",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "孙休",
+            "personId": "sun-xiu"
+          }
+        ]
+      }
     },
     {
       "id": "ying-hao-sha",
@@ -181,7 +197,20 @@
           "part": "卷七十八·魏纪十",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "孙皓",
+            "personId": "sun-hao"
+          },
+          {
+            "text": "广州",
+            "kind": "place",
+            "id": "guangzhou"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -215,5 +244,32 @@
       "part": "卷七十八·魏纪十",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "孙权",
+      "personId": "sun-quan"
+    },
+    {
+      "text": "孙休",
+      "personId": "sun-xiu"
+    },
+    {
+      "text": "孙皓",
+      "personId": "sun-hao"
+    },
+    {
+      "text": "丁奉",
+      "personId": "ding-feng"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "广州",
+        "kind": "place",
+        "id": "guangzhou"
+      }
+    ]
+  }
 }

@@ -162,7 +162,16 @@
           "part": "卷085·吕不韦列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "咸阳",
+            "kind": "place",
+            "id": "xianyang"
+          }
+        ]
+      }
     }
   ],
   "experiences": [
@@ -177,7 +186,20 @@
           "part": "卷085·吕不韦列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "华阳夫人",
+            "personId": "huayang-taihou"
+          },
+          {
+            "text": "邯郸",
+            "kind": "place",
+            "id": "handan"
+          }
+        ]
+      }
     },
     {
       "id": "li-zichu-feng-wenxin",
@@ -192,7 +214,20 @@
           "part": "卷085·吕不韦列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "华阳夫人",
+            "personId": "huayang-taihou"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      }
     },
     {
       "id": "lvshi-chunqiu",
@@ -206,7 +241,16 @@
           "part": "卷085·吕不韦列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "咸阳",
+            "kind": "place",
+            "id": "xianyang"
+          }
+        ]
+      }
     },
     {
       "id": "lao-ai-zhi-luan",
@@ -220,7 +264,15 @@
           "part": "卷085·吕不韦列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "嫪毐",
+            "personId": "lao-ai"
+          }
+        ]
+      }
     },
     {
       "id": "mian-xiang-jiu-guo",
@@ -253,5 +305,38 @@
       "part": "卷087·李斯列传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "华阳夫人",
+      "personId": "huayang-taihou"
+    },
+    {
+      "text": "嫪毐",
+      "personId": "lao-ai"
+    },
+    {
+      "text": "秦王政",
+      "personId": "ying-zheng"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "邯郸",
+        "kind": "place",
+        "id": "handan"
+      },
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      },
+      {
+        "text": "咸阳",
+        "kind": "place",
+        "id": "xianyang"
+      }
+    ]
+  }
 }

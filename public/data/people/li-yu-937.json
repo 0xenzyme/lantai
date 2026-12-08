@@ -142,7 +142,15 @@
           "part": "卷62·南唐世家第二·李煜",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李璟",
+            "personId": "li-jing-916"
+          }
+        ]
+      }
     },
     {
       "id": "jiangnan-guozhu",
@@ -171,7 +179,16 @@
           "part": "卷478·南唐李氏世家·李煜",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "金陵",
+            "kind": "place",
+            "id": "nanjing"
+          }
+        ]
+      }
     },
     {
       "id": "guisong-qushi",
@@ -204,5 +221,37 @@
       "part": "卷17·后主本纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "南唐元宗",
+      "personId": "li-jing-916"
+    },
+    {
+      "text": "宋太祖",
+      "personId": "zhao-kuangyin"
+    },
+    {
+      "text": "韩熙载",
+      "personId": "han-xizai"
+    },
+    {
+      "text": "曹彬",
+      "personId": "cao-bin"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "金陵",
+        "kind": "place",
+        "id": "nanjing"
+      },
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

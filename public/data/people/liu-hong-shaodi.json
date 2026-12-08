@@ -174,7 +174,23 @@
           "part": "卷013",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "吕禄",
+            "personId": "lv-lu"
+          },
+          {
+            "text": "周勃",
+            "personId": "zhou-bo"
+          },
+          {
+            "text": "刘章",
+            "personId": "liu-zhang-chengyang"
+          }
+        ]
+      }
     },
     {
       "id": "fei-sha-yu-di",
@@ -195,7 +211,15 @@
           "part": "卷013",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘兴居",
+            "personId": "liu-xingju"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -223,6 +247,32 @@
       "work": "资治通鉴",
       "part": "卷013",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "吕太后",
+      "personId": "lv-zhi"
+    },
+    {
+      "text": "吕禄",
+      "personId": "lv-lu"
+    },
+    {
+      "text": "朱虚侯",
+      "personId": "liu-zhang-chengyang"
+    },
+    {
+      "text": "周勃",
+      "personId": "zhou-bo"
+    },
+    {
+      "text": "陈平",
+      "personId": "chen-ping"
+    },
+    {
+      "text": "刘兴居",
+      "personId": "liu-xingju"
     }
   ]
 }

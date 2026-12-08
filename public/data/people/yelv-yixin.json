@@ -136,7 +136,15 @@
           "part": "卷六十二·刑法志下",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "宣懿皇后",
+            "personId": "xiao-guanyin"
+          }
+        ]
+      }
     },
     {
       "id": "hai-huangtaizi",
@@ -193,5 +201,24 @@
       "part": "卷二十四·道宗纪四",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "耶律仁先",
+      "personId": "yelv-renxian"
+    },
+    {
+      "text": "宣懿皇后",
+      "personId": "xiao-guanyin"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "重元之乱",
+        "kind": "event",
+        "id": "chongyuan-zhiluan"
+      }
+    ]
+  }
 }

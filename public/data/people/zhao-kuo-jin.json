@@ -62,7 +62,15 @@
           "part": "宣公二年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "赵盾",
+            "personId": "zhao-dun-622"
+          }
+        ]
+      }
     },
     {
       "id": "argues-for-battle-at-bi",
@@ -76,7 +84,15 @@
           "part": "宣公十有二年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "赵同",
+            "personId": "zhao-tong"
+          }
+        ]
+      }
     },
     {
       "id": "banishes-yingqi-to-qi",
@@ -90,7 +106,15 @@
           "part": "成公五年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "赵同",
+            "personId": "zhao-tong"
+          }
+        ]
+      }
     },
     {
       "id": "executed-with-zhao-tong",
@@ -109,7 +133,15 @@
           "part": "晉世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "赵同",
+            "personId": "zhao-tong"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -148,5 +180,24 @@
       "part": "趙世家",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "赵同",
+      "personId": "zhao-tong"
+    },
+    {
+      "text": "赵盾",
+      "personId": "zhao-dun-622"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "邲之战",
+        "kind": "event",
+        "id": "bi-zhizhan"
+      }
+    ]
+  }
 }

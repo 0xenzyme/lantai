@@ -74,7 +74,15 @@
           "part": "卷412·左宗棠传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李秀成",
+            "personId": "li-xiu-cheng"
+          }
+        ]
+      }
     },
     {
       "id": "lsx-yuhuatai-1862",
@@ -88,7 +96,24 @@
           "part": "卷475·洪秀全传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "曾国荃",
+            "personId": "zeng-guoquan"
+          },
+          {
+            "text": "李秀成",
+            "personId": "li-xiu-cheng"
+          },
+          {
+            "text": "金陵",
+            "kind": "place",
+            "id": "nanjing"
+          }
+        ]
+      }
     },
     {
       "id": "lsx-jixi-1864",
@@ -130,5 +155,33 @@
       "part": "卷412·左宗棠传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "左宗棠",
+      "personId": "zuo-zongtang"
+    },
+    {
+      "text": "李秀成",
+      "personId": "li-xiu-cheng"
+    },
+    {
+      "text": "曾国荃",
+      "personId": "zeng-guoquan"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "景德镇",
+        "kind": "place",
+        "id": "jingdezhen"
+      },
+      {
+        "text": "徽州",
+        "kind": "place",
+        "id": "huizhou"
+      }
+    ]
+  }
 }

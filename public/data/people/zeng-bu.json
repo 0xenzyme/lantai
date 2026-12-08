@@ -269,7 +269,15 @@
           "part": "卷四百七十一·列传第二百三十·奸臣一·曾布传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王安石",
+            "personId": "wang-anshi"
+          }
+        ]
+      }
     },
     {
       "id": "zeng-bu-xining-shiyi",
@@ -303,7 +311,15 @@
           "part": "卷四百七十一·列传第二百三十·奸臣一·曾布传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "章惇",
+            "personId": "zhang-dun"
+          }
+        ]
+      }
     },
     {
       "id": "shaosheng-shaoshu",
@@ -317,7 +333,15 @@
           "part": "卷四百七十一·列传第二百三十·奸臣一·曾布传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "章惇",
+            "personId": "zhang-dun"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -351,5 +375,44 @@
       "part": "卷二百〇八·志第一百六十一·艺文七",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "曾巩",
+      "personId": "zeng-gong"
+    },
+    {
+      "text": "王安石",
+      "personId": "wang-anshi"
+    },
+    {
+      "text": "韩琦",
+      "personId": "han-qi"
+    },
+    {
+      "text": "司马光",
+      "personId": "sima-guang"
+    },
+    {
+      "text": "章惇",
+      "personId": "zhang-dun"
+    },
+    {
+      "text": "韩忠彦",
+      "personId": "han-zhongyan"
+    },
+    {
+      "text": "蔡京",
+      "personId": "cai-jing"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "广州",
+        "kind": "place",
+        "id": "guangzhou"
+      }
+    ]
+  }
 }

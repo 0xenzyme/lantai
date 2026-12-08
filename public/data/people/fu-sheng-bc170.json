@@ -110,7 +110,16 @@
           "part": "卷121·儒林列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "济南",
+            "kind": "place",
+            "id": "jinan"
+          }
+        ]
+      }
     },
     {
       "id": "jiao-zhang-ouyang",
@@ -124,7 +133,19 @@
           "part": "卷121·儒林列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "儿宽",
+            "personId": "er-kuan"
+          },
+          {
+            "text": "孔安国",
+            "personId": "kong-anguo"
+          }
+        ]
+      }
     },
     {
       "id": "chaocuo-shoushu",
@@ -140,7 +161,15 @@
           "part": "卷088·儒林传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "晁错",
+            "personId": "chao-cuo"
+          }
+        ]
+      }
     },
     {
       "id": "sun-zheng",
@@ -154,7 +183,15 @@
           "part": "卷121·儒林列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "孔安国",
+            "personId": "kong-anguo"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -168,5 +205,28 @@
       "part": "卷088·儒林传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "儿宽",
+      "personId": "er-kuan"
+    },
+    {
+      "text": "孔安国",
+      "personId": "kong-anguo"
+    },
+    {
+      "text": "晁错",
+      "personId": "chao-cuo"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "济南",
+        "kind": "place",
+        "id": "jinan"
+      }
+    ]
+  }
 }

@@ -224,7 +224,27 @@
           "part": "窦何列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李膺",
+            "personId": "li-ying"
+          },
+          {
+            "text": "杜密",
+            "personId": "du-mi"
+          },
+          {
+            "text": "陈蕃",
+            "personId": "chen-fan"
+          },
+          {
+            "text": "胡广",
+            "personId": "hu-guang"
+          }
+        ]
+      }
     },
     {
       "id": "dingce-yingli",
@@ -265,7 +285,16 @@
           "part": "卷56 汉纪四十八",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "清朝",
+            "kind": "era",
+            "id": "qing"
+          }
+        ]
+      }
     },
     {
       "id": "zhengbian-bai-si",
@@ -285,7 +314,15 @@
           "part": "卷56 汉纪四十八",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "张奂",
+            "personId": "zhang-huan"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -319,5 +356,44 @@
       "part": "卷56 汉纪四十八",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "窦融",
+      "personId": "dou-rong"
+    },
+    {
+      "text": "李膺",
+      "personId": "li-ying"
+    },
+    {
+      "text": "杜密",
+      "personId": "du-mi"
+    },
+    {
+      "text": "陈蕃",
+      "personId": "chen-fan"
+    },
+    {
+      "text": "胡广",
+      "personId": "hu-guang"
+    },
+    {
+      "text": "陈寔",
+      "personId": "chen-shi"
+    },
+    {
+      "text": "张奂",
+      "personId": "zhang-huan"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "清朝",
+        "kind": "era",
+        "id": "qing"
+      }
+    ]
+  }
 }

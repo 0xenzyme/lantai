@@ -1,5 +1,6 @@
 import type {
   Accuracy,
+  BioLink,
   DynastyTerm,
   EventCommander,
   EventPartRef,
@@ -82,6 +83,7 @@ export interface RegistryPerson {
   deathNote?: string;
   title?: string;
   bio?: string;
+  bioLinks?: BioLink[];
   tags?: string[];
   aliases?: string[];
   /** 受控分类，取自 vocab/categories.json。多值无序，一人兼具几重身份就写几个 */

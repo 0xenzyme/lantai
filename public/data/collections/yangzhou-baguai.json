@@ -1,4 +1,159 @@
 {
+  "proseLinks": {
+    "body": [
+      {
+        "text": "高凤翰",
+        "personId": "gao-fenghan"
+      },
+      {
+        "text": "郑燮",
+        "personId": "zheng-xie"
+      },
+      {
+        "text": "金农",
+        "personId": "jin-nong"
+      },
+      {
+        "text": "罗聘",
+        "personId": "luo-pin"
+      },
+      {
+        "text": "李鱓",
+        "personId": "li-shan"
+      },
+      {
+        "text": "扬州",
+        "kind": "place",
+        "id": "yangzhou",
+        "occurrence": 4
+      }
+    ],
+    "summary": [
+      {
+        "text": "金农",
+        "personId": "jin-nong"
+      },
+      {
+        "text": "郑燮",
+        "personId": "zheng-xie"
+      },
+      {
+        "text": "李鱓",
+        "personId": "li-shan"
+      },
+      {
+        "text": "罗聘",
+        "personId": "luo-pin"
+      },
+      {
+        "text": "高凤翰",
+        "personId": "gao-fenghan"
+      }
+    ],
+    "listBasis": [
+      {
+        "text": "金农",
+        "personId": "jin-nong"
+      },
+      {
+        "text": "郑燮",
+        "personId": "zheng-xie"
+      },
+      {
+        "text": "罗聘",
+        "personId": "luo-pin"
+      },
+      {
+        "text": "李鱓",
+        "personId": "li-shan"
+      },
+      {
+        "text": "高凤翰",
+        "personId": "gao-fenghan"
+      },
+      {
+        "text": "陈撰",
+        "personId": "chen-zhuan"
+      }
+    ],
+    "member:jin-nong": [
+      {
+        "text": "冬心先生",
+        "personId": "jin-nong"
+      }
+    ],
+    "member:luo-pin": [
+      {
+        "text": "金农",
+        "personId": "jin-nong"
+      },
+      {
+        "text": "花之寺僧",
+        "personId": "luo-pin"
+      }
+    ],
+    "member:chen-zhuan": [
+      {
+        "text": "李鱓",
+        "personId": "li-shan"
+      },
+      {
+        "text": "扬州",
+        "kind": "place",
+        "id": "yangzhou"
+      }
+    ],
+    "history:0": [
+      {
+        "text": "高凤翰",
+        "personId": "gao-fenghan"
+      },
+      {
+        "text": "郑燮",
+        "personId": "zheng-xie"
+      },
+      {
+        "text": "金农",
+        "personId": "jin-nong"
+      },
+      {
+        "text": "罗聘",
+        "personId": "luo-pin"
+      }
+    ],
+    "alternate:0": [
+      {
+        "text": "金农",
+        "personId": "jin-nong"
+      },
+      {
+        "text": "郑燮",
+        "personId": "zheng-xie"
+      },
+      {
+        "text": "罗聘",
+        "personId": "luo-pin"
+      },
+      {
+        "text": "李鱓",
+        "personId": "li-shan"
+      }
+    ],
+    "alternate:1": [
+      {
+        "text": "郑燮",
+        "personId": "zheng-xie"
+      },
+      {
+        "text": "金农",
+        "personId": "jin-nong"
+      },
+      {
+        "text": "高凤翰",
+        "personId": "gao-fenghan"
+      }
+    ]
+  },
   "id": "yangzhou-baguai",
   "status": "published",
   "name": "扬州八怪",
@@ -156,7 +311,21 @@
         "qing"
       ],
       "gender": "male",
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "高凤翰",
+          "personId": "gao-fenghan"
+        },
+        {
+          "text": "金农",
+          "personId": "jin-nong"
+        },
+        {
+          "text": "罗聘",
+          "personId": "luo-pin"
+        }
+      ]
     },
     {
       "id": "jin-nong",
@@ -179,7 +348,35 @@
         "qing"
       ],
       "gender": "male",
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "高凤翰",
+          "personId": "gao-fenghan"
+        },
+        {
+          "text": "郑燮",
+          "personId": "zheng-xie"
+        },
+        {
+          "text": "罗聘",
+          "personId": "luo-pin"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "扬州",
+            "kind": "place",
+            "id": "yangzhou"
+          }
+        ]
+      },
+      "aliases": [
+        "金农",
+        "寿门",
+        "冬心先生"
+      ]
     },
     {
       "id": "gao-fenghan",
@@ -202,7 +399,30 @@
         "qing"
       ],
       "gender": "male",
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "郑燮",
+          "personId": "zheng-xie"
+        },
+        {
+          "text": "金农",
+          "personId": "jin-nong"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "扬州八怪",
+            "kind": "collection",
+            "id": "yangzhou-baguai"
+          }
+        ]
+      },
+      "aliases": [
+        "高凤翰",
+        "西园"
+      ]
     },
     {
       "id": "li-shan",
@@ -225,7 +445,30 @@
         "qing"
       ],
       "gender": "male",
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "郑燮",
+          "personId": "zheng-xie"
+        },
+        {
+          "text": "陈撰",
+          "personId": "chen-zhuan"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "扬州",
+            "kind": "place",
+            "id": "yangzhou"
+          }
+        ]
+      },
+      "aliases": [
+        "李鱓",
+        "复堂"
+      ]
     },
     {
       "id": "luo-pin",
@@ -248,7 +491,27 @@
         "qing"
       ],
       "gender": "male",
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "金农",
+          "personId": "jin-nong"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "扬州",
+            "kind": "place",
+            "id": "yangzhou"
+          }
+        ]
+      },
+      "aliases": [
+        "罗聘",
+        "两峰",
+        "花之寺僧"
+      ]
     }
   ],
   "relatedPeopleRecords": [
@@ -273,7 +536,26 @@
         "qing"
       ],
       "gender": "male",
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "李鱓",
+          "personId": "li-shan"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "扬州",
+            "kind": "place",
+            "id": "yangzhou"
+          }
+        ]
+      },
+      "aliases": [
+        "陈撰",
+        "楞山"
+      ]
     }
   ],
   "resolvedRelations": [

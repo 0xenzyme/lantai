@@ -10,6 +10,8 @@ import {
   loadTopic,
 } from '../loader';
 import type {
+  LinkedProse,
+  BioLink,
   Catalog,
   CatalogEntry,
   DynastyTerm,
@@ -53,8 +55,7 @@ export interface Library {
   personById: Map<string, TimelinePersonRecord>;
   topicCache: Map<string, TimelineTopic>;
   /** 年表卡片按需读取的传记正文与生卒说明，按人物 id 缓存。 */
-  personBio: Map<string, string>;
-  personNotes: Map<string, string[]>;
+  personBio: Map<string, Extract<PersonDetailLoadResult, { ok: true }>>;
   personBioLoads: Map<string, Promise<PersonDetailLoadResult>>;
   /** 已加载的完整事件线。 */
   loadedLines: Set<TimeLineId>;
@@ -260,7 +261,6 @@ export async function createLibrary(): Promise<Library> {
     personById: new Map(people.map((record) => [record.id, record])),
     topicCache: new Map(),
     personBio: new Map(),
-    personNotes: new Map(),
     personBioLoads: new Map(),
     loadedLines: new Set(),
     lineLoads: new Map(),
@@ -269,32 +269,29 @@ export async function createLibrary(): Promise<Library> {
   return library;
 }
 
-export type PersonDetailLoadResult = { ok: true; bio?: string; notes: string[] } | { ok: false };
+export type PersonDetailLoadResult =
+  (LinkedProse & { ok: true; bio?: string; bioLinks?: BioLink[]; notes: string[] }) | { ok: false };
 
 /**
  * 卡片打开时从人物详情读取传记正文和生卒年说明。
  * 同一人物的并发调用共享一个请求；空传记也会缓存，请求失败返回 { ok: false } 不写坏缓存。
  */
 export function ensurePersonBio(library: Library, id: string): Promise<PersonDetailLoadResult> {
-  if (library.personNotes.has(id)) {
-    return Promise.resolve({
-      ok: true,
-      bio: library.personBio.get(id),
-      notes: library.personNotes.get(id) ?? [],
-    });
-  }
-  const cachedBio = library.personBio.get(id);
-  if (cachedBio !== undefined) {
-    return Promise.resolve({ ok: true, bio: cachedBio, notes: [] });
-  }
+  const cached = library.personBio.get(id);
+  if (cached) return Promise.resolve(cached);
   const pending = library.personBioLoads.get(id);
   if (pending) return pending;
   const task = loadPersonDetail(dataUrl(`people/${encodeURIComponent(id)}.json`), id)
     .then((detail): PersonDetailLoadResult => {
-      if (detail.bio) library.personBio.set(id, detail.bio);
-      const notes = [detail.birthNote, detail.deathNote].filter((v): v is string => Boolean(v));
-      library.personNotes.set(id, notes);
-      return { ok: true, bio: detail.bio, notes };
+      const result = {
+        ok: true as const,
+        bio: detail.bio,
+        bioLinks: detail.bioLinks,
+        ...(detail.proseLinks ? { proseLinks: detail.proseLinks } : {}),
+        notes: [detail.birthNote, detail.deathNote].filter((note): note is string => Boolean(note)),
+      };
+      library.personBio.set(id, result);
+      return result;
     })
     .catch((error): PersonDetailLoadResult => {
       console.warn('[人物传记加载失败]', id, error);
@@ -377,54 +374,32 @@ export function findTopicEntry(library: Library, topicId: string): CatalogEntry 
   return library.topics.find((topic) => topic.id === topicId) ?? null;
 }
 
-/** 朝代区间 → 专题：取与该朝代重叠最多的专题。用于底部朝代带跳转。 */
-export function topicForDynasty(library: Library, dynastyId: string): CatalogEntry | null {
-  const dynasty = library.dynasties.find((item) => item.id === dynastyId);
-  if (!dynasty) return null;
-  let best: CatalogEntry | null = null;
-  let bestOverlap = 0;
-  let nearest: CatalogEntry | null = null;
-  let nearestGap = Infinity;
-  for (const entry of library.topics) {
-    const range = topicRange(library, entry);
-    if (!range) continue;
-    const overlap = Math.min(range[1], dynasty.to) - Math.max(range[0], dynasty.from);
-    if (overlap > bestOverlap) {
-      bestOverlap = overlap;
-      best = entry;
-    }
-    const gap = Math.max(range[0] - dynasty.to, dynasty.from - range[1], 0);
-    if (gap < nearestGap) {
-      nearestGap = gap;
-      nearest = entry;
-    }
-  }
-  return best ?? nearest;
-}
-
-/** 专题年份区间。目录里没有区间，用已加载专题的 meta，缺失时按朝代词表估算。 */
-const rangeCache = new Map<string, [number, number] | null>();
-
-/** 专题 eras 用的是 17 个时代 id，朝代词表用的是 26 个朝代 id，少数节点要换名。 */
-const ERA_ALIASES: Record<string, string[]> = {
+/** 专题按时代编目；两晋与十六国在朝代导航中使用更细的节点。 */
+const ERA_DYNASTIES: Record<string, string[]> = {
   jin: ['western-jin', 'eastern-jin'],
   'sixteen-kingdoms': ['shiliuguo'],
 };
 
+function dynastyIdsForTopic(entry: CatalogEntry): string[] {
+  return entry.eras.flatMap((era) => ERA_DYNASTIES[era] ?? [era]);
+}
+
+/** 并行政权可以共用年份；只有专题明确收录的时代才构成对应。 */
+export function topicForDynasty(
+  library: Pick<Library, 'topics' | 'dynasties'>,
+  dynastyId: string,
+): CatalogEntry | null {
+  if (!library.dynasties.some((dynasty) => dynasty.id === dynastyId)) return null;
+  return library.topics.find((entry) => dynastyIdsForTopic(entry).includes(dynastyId)) ?? null;
+}
+
+/** 已加载专题显示实际资料跨度，未加载时用其明确包含的朝代范围。 */
 export function topicRange(library: Library, entry: CatalogEntry): [number, number] | null {
-  const cached = rangeCache.get(entry.id);
-  if (cached !== undefined) return cached;
   const loaded = library.topicCache.get(entry.id);
-  if (loaded) {
-    rangeCache.set(entry.id, loaded.meta.range);
-    return loaded.meta.range;
-  }
-  const eraIds = entry.eras.flatMap((eraId) => ERA_ALIASES[eraId] ?? [eraId]);
-  const eras = eraIds
-    .map((eraId) => library.dynasties.find((item) => item.id === eraId))
-    .filter((item): item is DynastyTerm => Boolean(item));
-  const range: [number, number] | null =
-    eras.length > 0 ? [Math.min(...eras.map((item) => item.from)), Math.max(...eras.map((item) => item.to))] : null;
-  rangeCache.set(entry.id, range);
-  return range;
+  if (loaded) return loaded.meta.range;
+  const ids = dynastyIdsForTopic(entry);
+  const eras = library.dynasties.filter((dynasty) => ids.includes(dynasty.id));
+  return eras.length > 0
+    ? [Math.min(...eras.map((item) => item.from)), Math.max(...eras.map((item) => item.to))]
+    : null;
 }

@@ -90,7 +90,16 @@
           "part": "卷037·宗室·司马勋",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          }
+        ]
+      }
     },
     {
       "id": "jianyuan2-liangzhou",
@@ -110,7 +119,20 @@
           "part": "卷097·晋纪十九·建元二年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李寿",
+            "personId": "li-shou"
+          },
+          {
+            "text": "襄阳",
+            "kind": "place",
+            "id": "xiangyang"
+          }
+        ]
+      }
     },
     {
       "id": "yonghe10-zichuan",
@@ -130,7 +152,24 @@
           "part": "卷099·晋纪二十一·永和十年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "桓温",
+            "personId": "huan-wen"
+          },
+          {
+            "text": "苻雄",
+            "personId": "fu-xiong"
+          },
+          {
+            "text": "桓温北伐",
+            "kind": "event",
+            "id": "huanwen-beifa"
+          }
+        ]
+      }
     },
     {
       "id": "shengping5-fan",
@@ -150,7 +189,22 @@
           "part": "卷101·晋纪二十三·升平五年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "剑阁",
+            "kind": "place",
+            "id": "jiange"
+          },
+          {
+            "text": "成都",
+            "kind": "place",
+            "id": "chengdu",
+            "occurrence": 1
+          }
+        ]
+      }
     },
     {
       "id": "taihe1-fuzhu",
@@ -170,7 +224,19 @@
           "part": "卷101·晋纪二十四·太和元年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "朱序",
+            "personId": "zhu-xu"
+          },
+          {
+            "text": "桓温",
+            "personId": "huan-wen"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -184,5 +250,48 @@
       "part": "卷037",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "桓温",
+      "personId": "huan-wen"
+    },
+    {
+      "text": "苻雄",
+      "personId": "fu-xiong"
+    },
+    {
+      "text": "朱序",
+      "personId": "zhu-xu"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      },
+      {
+        "text": "襄阳",
+        "kind": "place",
+        "id": "xiangyang"
+      },
+      {
+        "text": "桓温北伐",
+        "kind": "event",
+        "id": "huanwen-beifa"
+      },
+      {
+        "text": "剑阁",
+        "kind": "place",
+        "id": "jiange"
+      },
+      {
+        "text": "建康",
+        "kind": "place",
+        "id": "nanjing"
+      }
+    ]
+  }
 }

@@ -196,7 +196,15 @@
           "part": "陈王列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "张让",
+            "personId": "zhang-rang"
+          }
+        ]
+      }
     },
     {
       "id": "xialun-lunjiu",
@@ -212,7 +220,23 @@
           "part": "陈王列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "张让",
+            "personId": "zhang-rang"
+          },
+          {
+            "text": "杨赐",
+            "personId": "yang-ci"
+          },
+          {
+            "text": "何进",
+            "personId": "he-jin"
+          }
+        ]
+      }
     },
     {
       "id": "dong-zhuo-luan-zheng",
@@ -226,7 +250,23 @@
           "part": "陈王列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "何进",
+            "personId": "he-jin"
+          },
+          {
+            "text": "杨彪",
+            "personId": "yang-biao-donghan"
+          },
+          {
+            "text": "董卓",
+            "personId": "dong-zhuo"
+          }
+        ]
+      }
     },
     {
       "id": "zhuzhuo-weiyang",
@@ -246,7 +286,19 @@
           "part": "献帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "吕布",
+            "personId": "lv-bu"
+          },
+          {
+            "text": "董卓",
+            "personId": "dong-zhuo"
+          }
+        ]
+      }
     },
     {
       "id": "sima-sishen",
@@ -266,7 +318,20 @@
           "part": "卷60",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "吕布",
+            "personId": "lv-bu"
+          },
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -305,5 +370,48 @@
       "part": "卷60",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "郭林宗",
+      "personId": "guo-tai"
+    },
+    {
+      "text": "张让",
+      "personId": "zhang-rang"
+    },
+    {
+      "text": "杨赐",
+      "personId": "yang-ci"
+    },
+    {
+      "text": "何进",
+      "personId": "he-jin"
+    },
+    {
+      "text": "杨彪",
+      "personId": "yang-biao-donghan"
+    },
+    {
+      "text": "董卓",
+      "personId": "dong-zhuo"
+    },
+    {
+      "text": "吕布",
+      "personId": "lv-bu"
+    },
+    {
+      "text": "蔡邕",
+      "personId": "cai-yong"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      }
+    ]
+  }
 }

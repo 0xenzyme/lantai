@@ -174,7 +174,15 @@
           "part": "卷55",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "杨秉",
+            "personId": "yang-bing"
+          }
+        ]
+      }
     },
     {
       "id": "zhangjian-juhe",
@@ -225,7 +233,28 @@
           "part": "卷56",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "张俭",
+            "personId": "zhang-jian"
+          },
+          {
+            "text": "李膺",
+            "personId": "li-ying"
+          },
+          {
+            "text": "杜密",
+            "personId": "du-mi"
+          },
+          {
+            "text": "党锢之祸",
+            "kind": "event",
+            "id": "danggu-zhi-huo"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -264,5 +293,36 @@
       "part": "卷56",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "杨秉",
+      "personId": "yang-bing"
+    },
+    {
+      "text": "陈蕃",
+      "personId": "chen-fan"
+    },
+    {
+      "text": "张俭",
+      "personId": "zhang-jian"
+    },
+    {
+      "text": "李膺",
+      "personId": "li-ying"
+    },
+    {
+      "text": "杜密",
+      "personId": "du-mi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "党锢之祸",
+        "kind": "event",
+        "id": "danggu-zhi-huo"
+      }
+    ]
+  }
 }

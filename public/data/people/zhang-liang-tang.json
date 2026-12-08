@@ -105,7 +105,15 @@
           "part": "卷69·列传第十九 张亮",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "房玄龄",
+            "personId": "fang-xuan-ling"
+          }
+        ]
+      }
     },
     {
       "id": "zhenguan-xingbu",
@@ -119,7 +127,15 @@
           "part": "卷69·列传第十九 张亮",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "侯君集",
+            "personId": "hou-jun-ji"
+          }
+        ]
+      }
     },
     {
       "id": "zhenguan-20-zhan",
@@ -156,5 +172,34 @@
       "part": "卷69·列传第十九 张亮",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "房玄龄",
+      "personId": "fang-xuan-ling"
+    },
+    {
+      "text": "侯君集",
+      "personId": "hou-jun-ji"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "荥阳",
+        "kind": "place",
+        "id": "xingyang"
+      },
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      },
+      {
+        "text": "玄武门之变",
+        "kind": "event",
+        "id": "xuanwu-zhibian"
+      }
+    ]
+  }
 }

@@ -93,7 +93,15 @@
           "part": "卷108·列传第三十三 裴行俭（子光庭）",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "张说",
+            "personId": "zhang-shuo"
+          }
+        ]
+      }
     },
     {
       "id": "xun-zige-baixiang",
@@ -126,5 +134,24 @@
       "part": "卷8·本纪第八 玄宗上",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "裴行俭",
+      "personId": "pei-xing-jian"
+    },
+    {
+      "text": "张说",
+      "personId": "zhang-shuo"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "唐朝",
+        "kind": "era",
+        "id": "tang"
+      }
+    ]
+  }
 }

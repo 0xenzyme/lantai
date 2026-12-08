@@ -8,6 +8,15 @@
   "group": "pre-qin",
   "personCount": 146,
   "eventCount": 15,
+  "proseLinks": {
+    "body": [
+      {
+        "text": "共和行政",
+        "kind": "event",
+        "id": "gonghe-xingzheng"
+      }
+    ]
+  },
   "body": "本页按现有收录组织西周阅读。人物来自西周专题的编辑选取，以共和行政前后的王室与列国人物为主；事件按朝代区间与显式推荐确定，幽王覆亡为止，平王东迁以后归入春秋。",
   "capitals": [
     {
@@ -184,7 +193,16 @@
           "part": "卷四·世俘",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "牧野",
+            "kind": "place",
+            "id": "muye"
+          }
+        ]
+      }
     },
     {
       "id": "zhou-fenfeng",
@@ -231,7 +249,28 @@
           "part": "夏商周年表",
           "kind": "modern"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "曲阜",
+            "kind": "place",
+            "id": "qufu"
+          },
+          {
+            "text": "封邦建国",
+            "kind": "concept",
+            "id": "fenfeng-zongfa"
+          }
+        ],
+        "result": [
+          {
+            "text": "封邦建国",
+            "kind": "concept",
+            "id": "fenfeng-zongfa"
+          }
+        ]
+      }
     },
     {
       "id": "zhou-gong-dong-zheng",
@@ -382,7 +421,31 @@
           "part": "卷下 幽王十一年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "郑桓公",
+            "personId": "ji-you"
+          },
+          {
+            "text": "西周",
+            "kind": "era",
+            "id": "western-zhou"
+          }
+        ],
+        "result": [
+          {
+            "text": "郑桓公",
+            "personId": "ji-you"
+          },
+          {
+            "text": "西周",
+            "kind": "era",
+            "id": "western-zhou"
+          }
+        ]
+      }
     }
   ],
   "collections": [],

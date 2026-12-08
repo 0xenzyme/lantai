@@ -129,7 +129,15 @@
           "part": "卷121·儒林列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "公孙弘",
+            "personId": "gongsun-hong"
+          }
+        ]
+      }
     },
     {
       "id": "shou-weitaizi",
@@ -142,7 +150,15 @@
           "part": "卷063·武五子传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "卫太子",
+            "personId": "liu-ju"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -160,6 +176,24 @@
       "work": "史记",
       "part": "卷121·儒林列传",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "韦贤",
+      "personId": "wei-xian"
+    },
+    {
+      "text": "董仲舒",
+      "personId": "dong-zhongshu"
+    },
+    {
+      "text": "公孙弘",
+      "personId": "gongsun-hong"
+    },
+    {
+      "text": "卫太子",
+      "personId": "liu-ju"
     }
   ]
 }

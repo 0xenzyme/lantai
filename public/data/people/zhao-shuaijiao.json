@@ -115,7 +115,16 @@
           "part": "卷271·赵率教传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "大清",
+            "kind": "era",
+            "id": "qing"
+          }
+        ]
+      }
     },
     {
       "id": "zhao-shuaijiao-zunhua",
@@ -139,5 +148,33 @@
       "part": "卷271·赵率教传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "孙承宗",
+      "personId": "sun-chengzong"
+    },
+    {
+      "text": "满桂",
+      "personId": "man-gui"
+    },
+    {
+      "text": "袁崇焕",
+      "personId": "yuan-chonghuan"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "大清",
+        "kind": "era",
+        "id": "qing"
+      },
+      {
+        "text": "山海关",
+        "kind": "place",
+        "id": "shanhaiguan"
+      }
+    ]
+  }
 }

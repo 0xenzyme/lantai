@@ -244,7 +244,15 @@
           "part": "卷四十七·本纪第四十七·瀛国公",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "贾似道",
+            "personId": "jia-sidao"
+          }
+        ]
+      }
     },
     {
       "id": "gaoting-fengxi",
@@ -343,5 +351,55 @@
       "part": "卷一百八十八",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "赵昰",
+      "personId": "zhao-shi"
+    },
+    {
+      "text": "贾似道",
+      "personId": "jia-sidao"
+    },
+    {
+      "text": "文天祥",
+      "personId": "wen-tianxiang"
+    },
+    {
+      "text": "张世杰",
+      "personId": "zhang-shijie"
+    },
+    {
+      "text": "李庭芝",
+      "personId": "li-tingzhi"
+    },
+    {
+      "text": "陆秀夫",
+      "personId": "lu-xiufu"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "临安",
+        "kind": "place",
+        "id": "hangzhou"
+      },
+      {
+        "text": "扬州",
+        "kind": "place",
+        "id": "yangzhou"
+      },
+      {
+        "text": "福州",
+        "kind": "place",
+        "id": "fuzhou"
+      },
+      {
+        "text": "崖山",
+        "kind": "place",
+        "id": "yashan"
+      }
+    ]
+  }
 }

@@ -129,7 +129,15 @@
           "part": "卷84·列传第四十九·北狄·突厥",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "长孙晟",
+            "personId": "zhangsun-sheng"
+          }
+        ]
+      }
     },
     {
       "id": "rensou-beizheng",
@@ -143,7 +151,15 @@
           "part": "卷84·列传第四十九·北狄·突厥",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "杨素",
+            "personId": "yang-su"
+          }
+        ]
+      }
     },
     {
       "id": "yulin-xingzhang",
@@ -182,5 +198,32 @@
       "part": "卷179·仁寿元年",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "隋文帝",
+      "personId": "yang-jian"
+    },
+    {
+      "text": "杨素",
+      "personId": "yang-su"
+    },
+    {
+      "text": "长孙晟",
+      "personId": "zhangsun-sheng"
+    },
+    {
+      "text": "咄吉世",
+      "personId": "shibi-kehan"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "定襄",
+        "kind": "place",
+        "id": "dingxiang"
+      }
+    ]
+  }
 }

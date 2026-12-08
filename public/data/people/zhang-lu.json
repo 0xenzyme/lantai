@@ -155,7 +155,20 @@
           "part": "魏书·张鲁传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘焉",
+            "personId": "liu-yan-yizhou"
+          },
+          {
+            "text": "汉中",
+            "kind": "place",
+            "id": "hanzhong"
+          }
+        ]
+      }
     },
     {
       "id": "ci-hanning-wang",
@@ -239,5 +252,33 @@
       "part": "汉纪五十九",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "刘焉",
+      "personId": "liu-yan-yizhou"
+    },
+    {
+      "text": "刘璋",
+      "personId": "liu-zhang"
+    },
+    {
+      "text": "马超",
+      "personId": "ma-chao"
+    },
+    {
+      "text": "曹操",
+      "personId": "cao-cao"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "汉中",
+        "kind": "place",
+        "id": "hanzhong",
+        "occurrence": 1
+      }
+    ]
+  }
 }

@@ -102,7 +102,15 @@
           "part": "孫子吳起列傳",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "魏惠王",
+            "personId": "wei-huiwang"
+          }
+        ]
+      }
     },
     {
       "id": "pangjuan-harm-sunbin",
@@ -115,7 +123,15 @@
           "part": "孫子吳起列傳",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "孙膑",
+            "personId": "sun-bin"
+          }
+        ]
+      }
     },
     {
       "id": "maling-zhizhan",
@@ -129,7 +145,16 @@
           "part": "孫子吳起列傳",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "马陵",
+            "kind": "place",
+            "id": "maling"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -153,5 +178,32 @@
       "part": "孫子吳起列傳",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "孙膑",
+      "personId": "sun-bin"
+    },
+    {
+      "text": "魏惠王",
+      "personId": "wei-huiwang"
+    },
+    {
+      "text": "田忌",
+      "personId": "tian-ji"
+    },
+    {
+      "text": "齐威王",
+      "personId": "tian-yinqi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "马陵",
+        "kind": "place",
+        "id": "maling"
+      }
+    ]
+  }
 }

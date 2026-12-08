@@ -309,7 +309,19 @@
           "part": "卷27·唐书·庄宗纪一",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李嗣源",
+            "personId": "li-siyuan"
+          },
+          {
+            "text": "周德威",
+            "personId": "zhou-dewei"
+          }
+        ]
+      }
     },
     {
       "id": "wei-bo",
@@ -352,7 +364,15 @@
           "part": "卷5·唐本纪·庄宗",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "郭崇韬",
+            "personId": "guo-chongtao"
+          }
+        ]
+      }
     },
     {
       "id": "xing-jiao-men",
@@ -371,7 +391,15 @@
           "part": "卷34·唐书·庄宗纪八",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "郭从谦",
+            "personId": "guo-congqian"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -385,5 +413,57 @@
       "part": "卷5·唐本纪·庄宗",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "李克用",
+      "personId": "li-ke-yong"
+    },
+    {
+      "text": "刘守光",
+      "personId": "liu-shou-guang"
+    },
+    {
+      "text": "周德威",
+      "personId": "zhou-dewei"
+    },
+    {
+      "text": "石敬瑭",
+      "personId": "shi-jingtang"
+    },
+    {
+      "text": "郭崇韬",
+      "personId": "guo-chongtao"
+    },
+    {
+      "text": "李嗣源",
+      "personId": "li-siyuan"
+    },
+    {
+      "text": "王彦章",
+      "personId": "wang-yanzhang"
+    },
+    {
+      "text": "钱镠",
+      "personId": "qian-liu"
+    },
+    {
+      "text": "郭从谦",
+      "personId": "guo-congqian"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "晋阳",
+        "kind": "place",
+        "id": "taiyuan"
+      },
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

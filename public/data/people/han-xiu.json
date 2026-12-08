@@ -69,7 +69,15 @@
           "part": "卷98·列传第四十八 韩休",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "张说",
+            "personId": "zhang-shuo"
+          }
+        ]
+      }
     },
     {
       "id": "tong-pingzhangshi",
@@ -122,5 +130,29 @@
       "part": "卷98·列传第四十八 韩休",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "张说",
+      "personId": "zhang-shuo"
+    },
+    {
+      "text": "萧嵩",
+      "personId": "xiao-song"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      },
+      {
+        "text": "安史之乱",
+        "kind": "event",
+        "id": "anshi-zhiluan"
+      }
+    ]
+  }
 }

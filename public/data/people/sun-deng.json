@@ -137,7 +137,16 @@
           "part": "吴书·吴主五子传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "武昌",
+            "kind": "place",
+            "id": "wuchang"
+          }
+        ]
+      }
     },
     {
       "id": "jiahe-jushou",
@@ -174,5 +183,20 @@
       "part": "吴书·吴主五子传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "孙权",
+      "personId": "sun-quan"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "武昌",
+        "kind": "place",
+        "id": "wuchang"
+      }
+    ]
+  }
 }

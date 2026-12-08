@@ -1,4 +1,65 @@
 {
+  "proseLinks": {
+    "body": [
+      {
+        "text": "王敦",
+        "personId": "wang-dun"
+      },
+      {
+        "text": "王导",
+        "personId": "wang-dao"
+      },
+      {
+        "text": "王献之",
+        "personId": "wang-xianzhi"
+      },
+      {
+        "text": "王俭",
+        "personId": "wang-jian-nanchang"
+      }
+    ],
+    "summary": [
+      {
+        "text": "王敦",
+        "personId": "wang-dun"
+      },
+      {
+        "text": "王导",
+        "personId": "wang-dao"
+      }
+    ],
+    "listBasis": [
+      {
+        "text": "西晋",
+        "kind": "era",
+        "id": "western-jin"
+      }
+    ],
+    "member:wang-yan": [
+      {
+        "text": "王敦",
+        "personId": "wang-dun"
+      }
+    ],
+    "member:wang-dao": [
+      {
+        "text": "王敦",
+        "personId": "wang-dun"
+      }
+    ],
+    "member:wang-dun": [
+      {
+        "text": "王导",
+        "personId": "wang-dao"
+      }
+    ],
+    "member:wang-xianzhi": [
+      {
+        "text": "王羲之",
+        "personId": "wang-xizhi"
+      }
+    ]
+  },
   "id": "langya-wangshi",
   "status": "published",
   "name": "琅琊王氏",
@@ -129,7 +190,29 @@
         "yecheng",
         "luoyang"
       ],
-      "lane": ""
+      "lane": "",
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "竹林七贤",
+            "kind": "collection",
+            "id": "zhulin-qixian"
+          },
+          {
+            "text": "武昌",
+            "kind": "place",
+            "id": "wuchang"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      },
+      "aliases": [
+        "王戎"
+      ]
     },
     {
       "id": "wang-yan",
@@ -156,7 +239,20 @@
         "jin"
       ],
       "gender": "male",
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "王戎",
+          "personId": "wang-rong"
+        },
+        {
+          "text": "石勒",
+          "personId": "shi-le"
+        }
+      ],
+      "aliases": [
+        "王衍"
+      ]
     },
     {
       "id": "wang-dao",
@@ -186,7 +282,38 @@
       "activePlaces": [
         "nanjing"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "王敦",
+          "personId": "wang-dun"
+        },
+        {
+          "text": "司马睿",
+          "personId": "sima-rui"
+        },
+        {
+          "text": "庾亮",
+          "personId": "yu-liang"
+        },
+        {
+          "text": "温峤",
+          "personId": "wen-qiao"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "建康",
+            "kind": "place",
+            "id": "nanjing"
+          }
+        ]
+      },
+      "aliases": [
+        "王导",
+        "王茂弘"
+      ]
     },
     {
       "id": "wang-dun",
@@ -216,7 +343,44 @@
       "activePlaces": [
         "wuchang"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "王导",
+          "personId": "wang-dao"
+        },
+        {
+          "text": "杜弢",
+          "personId": "du-tao"
+        },
+        {
+          "text": "陶侃",
+          "personId": "tao-kan"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "武昌",
+            "kind": "place",
+            "id": "wuchang"
+          },
+          {
+            "text": "王敦之乱",
+            "kind": "event",
+            "id": "wangdun-zhiluan"
+          },
+          {
+            "text": "东晋",
+            "kind": "era",
+            "id": "eastern-jin"
+          }
+        ]
+      },
+      "aliases": [
+        "王敦",
+        "王处仲"
+      ]
     },
     {
       "id": "wang-xizhi",
@@ -246,7 +410,30 @@
       "activePlaces": [
         "nanjing"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "庾亮",
+          "personId": "yu-liang"
+        },
+        {
+          "text": "孙绰",
+          "personId": "sun-chuo"
+        },
+        {
+          "text": "支遁",
+          "personId": "zhi-dun"
+        },
+        {
+          "text": "谢安",
+          "personId": "xie-an"
+        }
+      ],
+      "aliases": [
+        "王羲之",
+        "王逸少",
+        "王右军"
+      ]
     },
     {
       "id": "wang-xianzhi",
@@ -272,7 +459,17 @@
         "jin"
       ],
       "gender": "male",
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "王羲之",
+          "personId": "wang-xizhi"
+        }
+      ],
+      "aliases": [
+        "子敬",
+        "大令"
+      ]
     },
     {
       "id": "wang-jian-nanchang",
@@ -298,7 +495,22 @@
         "nan"
       ],
       "gender": "male",
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "萧道成",
+          "personId": "xiao-daocheng"
+        },
+        {
+          "text": "褚渊",
+          "personId": "chu-yuan"
+        }
+      ],
+      "aliases": [
+        "王俭",
+        "王仲宝",
+        "南昌文宪公"
+      ]
     }
   ],
   "resolvedRelations": [
@@ -404,7 +616,30 @@
           "part": "卷六",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "王敦",
+            "personId": "wang-dun"
+          },
+          {
+            "text": "温峤",
+            "personId": "wen-qiao"
+          },
+          {
+            "text": "武昌",
+            "kind": "place",
+            "id": "wuchang"
+          }
+        ],
+        "result": [
+          {
+            "text": "王敦",
+            "personId": "wang-dun"
+          }
+        ]
+      }
     },
     {
       "id": "wangxizhi-lanting",
@@ -457,7 +692,19 @@
           "part": "企羡",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "王羲之",
+            "personId": "wang-xizhi"
+          },
+          {
+            "text": "谢安",
+            "personId": "xie-an"
+          }
+        ]
+      }
     }
   ]
 }

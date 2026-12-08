@@ -448,7 +448,15 @@
           "part": "文帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "到彦之",
+            "personId": "dao-yanzhi"
+          }
+        ]
+      }
     },
     {
       "id": "tandaoji-zhisi",
@@ -462,7 +470,15 @@
           "part": "檀道济传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "檀道济",
+            "personId": "tan-daoji"
+          }
+        ]
+      }
     },
     {
       "id": "guabu-zhiyi",
@@ -490,7 +506,20 @@
           "part": "文帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘劭",
+            "personId": "liu-shao"
+          },
+          {
+            "text": "元嘉之治",
+            "kind": "event",
+            "id": "yuanjia-zhizhi"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -499,5 +528,37 @@
       "part": "文帝纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "徐羡之",
+      "personId": "xu-xianzhi"
+    },
+    {
+      "text": "傅亮",
+      "personId": "fu-liang"
+    },
+    {
+      "text": "到彦之",
+      "personId": "dao-yanzhi"
+    },
+    {
+      "text": "檀道济",
+      "personId": "tan-daoji"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "江陵",
+        "kind": "place",
+        "id": "jiangling"
+      },
+      {
+        "text": "东汉",
+        "kind": "era",
+        "id": "eastern-han"
+      }
+    ]
+  }
 }

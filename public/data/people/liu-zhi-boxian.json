@@ -170,7 +170,16 @@
           "part": "卷039·汉纪三十一",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "邯郸",
+            "kind": "place",
+            "id": "handan"
+          }
+        ]
+      }
     },
     {
       "id": "wei-luoyang",
@@ -186,7 +195,28 @@
           "part": "卷17·冯岑贾列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "坚镡",
+            "personId": "jian-tan"
+          },
+          {
+            "text": "祭遵",
+            "personId": "jia-zun"
+          },
+          {
+            "text": "王霸",
+            "personId": "wang-ba"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      }
     },
     {
       "id": "ji-mixian-zhanmo",
@@ -241,5 +271,41 @@
       "part": "卷039·汉纪三十一",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "耿纯",
+      "personId": "geng-chun"
+    },
+    {
+      "text": "坚镡",
+      "personId": "jian-tan"
+    },
+    {
+      "text": "祭遵",
+      "personId": "jia-zun"
+    },
+    {
+      "text": "王霸",
+      "personId": "wang-ba"
+    },
+    {
+      "text": "岑彭",
+      "personId": "cen-peng"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "邯郸",
+        "kind": "place",
+        "id": "handan"
+      },
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

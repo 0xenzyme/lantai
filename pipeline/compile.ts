@@ -51,6 +51,9 @@ import {
   validateTopic,
   validateWorkIndex,
 } from '../src/contract';
+import { catalogueMentionIndex } from './person-mentions';
+import { pageMentionIndex } from './page-mentions';
+import { proseAnnotator } from './prose-links';
 import { buildSegments } from './segments';
 import type { PersonOverlay, PipelineData, RegistryEvent, RegistryPerson } from './types';
 import { profileOf, mergeTopicRelations, resolveCollectionRelationKey } from './lint';
@@ -305,21 +308,29 @@ function eraPeople(data: PipelineData, topics: Topic[], dynastyId: string): Pers
 }
 
 export function compileEraSummaries(data: PipelineData, topics: Topic[], events: EventRecord[]): EraSummary[] {
+  const annotate = proseAnnotator(data);
   return data.dynasties.map((dynasty) => {
     const profile = data.dynastyProfiles.get(dynasty.id);
+    const people = eraPeople(data, topics, dynasty.id);
     return {
+      ...annotate(
+        { kind: 'era', id: dynasty.id, eventIds: profile?.featuredEvents },
+        [...people.map((p) => p.id), ...(profile?.founders ?? []).map((p) => p.id)],
+        { summary: profile?.summary },
+      ),
       ...dynasty,
       contractVersion: CONTRACT_VERSION,
       aliases: profile?.aliases,
       summary: profile?.summary,
       group: profile?.group ?? DYNASTY_GROUPS[dynasty.id] ?? 'ming-qing',
-      personCount: eraPeople(data, topics, dynasty.id).length,
+      personCount: people.length,
       eventCount: events.filter((event) => event.dynasties?.includes(dynasty.id)).length,
     };
   });
 }
 
 export function compileEraDetails(data: PipelineData, topics: Topic[], events: EventRecord[]): EraDetail[] {
+  const annotate = proseAnnotator(data);
   const summaries = new Map(compileEraSummaries(data, topics, events).map((summary) => [summary.id, summary]));
   const collectionSummaries = compileCollectionSummaries(data);
   return data.dynasties.map((dynasty) => {
@@ -362,6 +373,15 @@ export function compileEraDetails(data: PipelineData, topics: Topic[], events: E
     ];
     return {
       ...summaries.get(dynasty.id)!,
+      ...annotate(
+        { kind: 'era', id: dynasty.id, eventIds: profile?.featuredEvents },
+        [...peopleById.keys(), ...(profile?.founders ?? []).map((person) => person.id)],
+        {
+          summary: profile?.summary,
+          body: profile?.body,
+          note: profile?.note,
+        },
+      ),
       body: profile?.body,
       note: profile?.note,
       capitals: profile?.capitals,
@@ -514,10 +534,35 @@ export function compileEvent(
 
 /** 全量实体，按 id 排序，保证产物确定。 */
 export function compileEvents(data: PipelineData): EventRecord[] {
+  const annotate = proseAnnotator(data);
   const places = data.places ?? [];
   return [...data.events.values()]
     .sort((left, right) => left.id.localeCompare(right.id))
-    .map((registry) => compileEvent(registry, data.dynasties, places));
+    .map((registry) => {
+      const event = compileEvent(registry, data.dynasties, places);
+      return {
+        ...event,
+        ...annotate(
+          {
+            kind: 'event',
+            id: registry.id,
+            year: registry.year,
+            placeIds: event.placeIds,
+            eventIds: [
+              ...(registry.causes ?? []),
+              ...(registry.consequences ?? []),
+              ...(registry.partOf ?? []).map((p) => p.id),
+              ...(registry.parent ? [registry.parent] : []),
+            ],
+          },
+          [...(registry.people ?? []), ...(registry.commanders ?? []).map((p) => p.id)],
+          {
+            desc: registry.desc,
+            result: registry.result,
+          },
+        ),
+      };
+    });
 }
 
 export function compileLine(data: PipelineData, line: 'military' | 'history'): EventLineView {
@@ -541,13 +586,18 @@ export function compilePeopleIndex(topics: Topic[]): SearchRecord[] {
   return compileSearch(topics, []).filter((row) => row.kind !== 'event');
 }
 
-export function compilePeopleSearch(data: PipelineData, topics: Topic[]): SearchRecord[] {
+export function compilePeopleSearch(
+  data: { people: ReadonlyMap<string, Pick<PersonDetail, 'bio' | 'bioLinks' | 'proseLinks' | 'aliases'>> },
+  topics: Topic[],
+): SearchRecord[] {
   const rows = compilePeopleIndex(topics);
   for (const row of rows) {
     const registry = data.people.get(row.id);
     if (!registry) continue;
     if (registry.aliases?.length) row.aliases = registry.aliases;
     if (registry.bio) row.bio = registry.bio;
+    if (registry.bioLinks?.length) row.bioLinks = registry.bioLinks;
+    if (registry.proseLinks?.bio) row.proseLinks = { bio: registry.proseLinks.bio };
   }
   return rows;
 }
@@ -657,6 +707,7 @@ function personBase(registry: RegistryPerson): Omit<Person, 'lane'> {
     deathNote: registry.deathNote,
     title: registry.title,
     bio: registry.bio,
+    ...(registry.bioLinks?.length ? { bioLinks: registry.bioLinks } : {}),
     tags: registry.tags,
     categories: registry.categories,
     primary: registry.primary,
@@ -684,6 +735,14 @@ function collectionIds(data: PipelineData, predicate: (collection: RegistryColle
 
 export function compilePersonDetails(data: PipelineData, events: EventRecord[]): PersonDetail[] {
   const mergedRelations = mergeTopicRelations(data.topics).relations;
+  const mentions = catalogueMentionIndex(data);
+  const pages = pageMentionIndex(data);
+  const participants = new Map(
+    events.map((event) => [
+      event.id,
+      [...new Set([...(event.people ?? []), ...(event.commanders ?? []).map((commander) => commander.id)])],
+    ]),
+  );
   return [...data.people.values()]
     .sort((left, right) => left.id.localeCompare(right.id))
     .map((registry) => {
@@ -736,6 +795,41 @@ export function compilePersonDetails(data: PipelineData, events: EventRecord[]):
         experiences: registry.experiences,
         sources: registry.sources,
       };
+      const peers = new Set(detail.relations.map((edge) => (edge.source === detail.id ? edge.target : edge.source)));
+      const source = {
+        kind: 'person' as const,
+        id: detail.id,
+        year: detail.death ?? detail.birth,
+        eventIds: [
+          ...new Set([
+            ...detail.events.map((e) => e.id),
+            ...(detail.experiences ?? []).flatMap((e) => (e.event ? [e.event] : [])),
+          ]),
+        ],
+        placeIds: [...(detail.activePlaces ?? []), ...(detail.birthPlaceId ? [detail.birthPlaceId] : [])],
+      };
+      const annotateNote = <T extends { note?: string; year?: number }>(item: T, ids: ReadonlySet<string>): T => {
+        if (!item.note) return item;
+        const links = [
+          ...mentions.links(item.note, ids, [], detail.id, { skipQuotes: true }),
+          ...pages(item.note, { ...source, year: item.year ?? source.year }),
+        ];
+        return links.length ? { ...item, proseLinks: { note: links } } : item;
+      };
+      if (detail.works) detail.works = detail.works.map((work) => annotateNote(work, peers));
+      if (detail.experiences) {
+        detail.experiences = detail.experiences.map((item) =>
+          annotateNote(item, item.event ? new Set([...peers, ...(participants.get(item.event) ?? [])]) : peers),
+        );
+      }
+      if (detail.bio) {
+        const context = new Set(peers);
+        for (const { id } of detail.events) for (const peer of participants.get(id) ?? []) context.add(peer);
+        const links = mentions.links(detail.bio, context, registry.bioLinks, detail.id);
+        if (links.length) detail.bioLinks = links;
+        const pageLinks = pages(detail.bio, source, registry.bioLinks);
+        if (pageLinks.length) detail.proseLinks = { bio: pageLinks };
+      }
       return detail;
     });
 }
@@ -765,6 +859,7 @@ export function compileEventDetails(data: PipelineData, events: EventRecord[]): 
 }
 
 export function compileCollectionSummaries(data: PipelineData): CollectionSummary[] {
+  const annotate = proseAnnotator(data);
   return [...data.collections.values()].map((collection) => {
     const terms = new Set<string>();
     for (const item of [...collection.members, ...(collection.relatedPeople ?? [])]) {
@@ -774,6 +869,11 @@ export function compileCollectionSummaries(data: PipelineData): CollectionSummar
     }
     for (const term of [collection.name, ...(collection.aliases ?? [])]) terms.delete(term);
     return {
+      ...annotate(
+        { kind: 'collection', id: collection.id, eventIds: collection.events },
+        [...collection.members, ...(collection.relatedPeople ?? [])].map((p) => p.id),
+        { summary: collection.summary },
+      ),
       contractVersion: CONTRACT_VERSION,
       id: collection.id,
       name: collection.name,
@@ -796,7 +896,23 @@ export function compileCollectionSummaries(data: PipelineData): CollectionSummar
   });
 }
 
-export function compileCollectionDetails(data: PipelineData, events: EventRecord[]): CollectionDetail[] {
+export function compileCollectionDetails(
+  data: PipelineData,
+  events: EventRecord[],
+  biographies: ReadonlyMap<string, Pick<Person, 'bioLinks' | 'proseLinks'>> = data.people,
+): CollectionDetail[] {
+  const annotate = proseAnnotator(data);
+  const collectionPerson = (id: string) => {
+    const registry = data.people.get(id)!;
+    const compiled = biographies.get(id);
+    const bioLinks = compiled?.bioLinks;
+    return {
+      ...personCard(registry),
+      ...(bioLinks?.length && { bioLinks }),
+      ...(compiled?.proseLinks?.bio && { proseLinks: { bio: compiled.proseLinks.bio } }),
+      ...(registry.aliases?.length && { aliases: registry.aliases }),
+    };
+  };
   const relations = mergeTopicRelations(data.topics).relations;
   return [...data.collections.values()].map((collection) => {
     for (const member of collection.members) {
@@ -813,14 +929,29 @@ export function compileCollectionDetails(data: PipelineData, events: EventRecord
     }
     const eventIds = new Set(collection.events ?? []);
     return {
+      ...annotate({ kind: 'collection', id: collection.id, eventIds: collection.events }, allPeopleIds, {
+        body: collection.body,
+        summary: collection.summary,
+        listBasis: collection.listBasis,
+        ...Object.fromEntries(
+          [...collection.members, ...(collection.relatedPeople ?? [])].map((p) => [`member:${p.id}`, p.role]),
+        ),
+        ...Object.fromEntries((collection.route ?? []).map((step) => [`route:${step.order}`, step.note])),
+        ...Object.fromEntries(
+          (collection.comparisons ?? []).flatMap((item, i) => [
+            [`history:${i}`, item.history],
+            [`alternate:${i}`, item.alternate],
+          ]),
+        ),
+      }),
       ...collection,
       contractVersion: CONTRACT_VERSION,
       people: collection.members
         .slice()
         .sort((left, right) => left.order - right.order)
-        .map((member) => personCard(data.people.get(member.id)!)),
+        .map((member) => collectionPerson(member.id)),
       ...(collection.relatedPeople?.length && {
-        relatedPeopleRecords: collection.relatedPeople.map((item) => personCard(data.people.get(item.id)!)),
+        relatedPeopleRecords: collection.relatedPeople.map((item) => collectionPerson(item.id)),
       }),
       resolvedRelations: relations
         .filter((relation) => allPeopleIds.has(relation.source) && allPeopleIds.has(relation.target))
@@ -891,7 +1022,20 @@ export function compileSearch(topics: Topic[], events: EventRecord[]): SearchRec
 
 const PLACE_ROLE_ORDER: PlacePersonRole[] = ['event', 'experience', 'active', 'origin'];
 
+function placePersonEraIds(person: RegistryPerson, localEventYears: number[], eras: DynastyTerm[]): string[] {
+  const years = [
+    person.birth,
+    person.death,
+    ...(person.experiences ?? []).flatMap((exp) => [exp.year, exp.endYear]),
+    ...localEventYears,
+  ].filter((year): year is number => year !== undefined);
+  if (!years.length) return [];
+  // 身后追谥等也可能记为经历，不能用这些年份延长已知的生卒区间。
+  return dynastyHits(eras, person.birth ?? Math.min(...years), person.death ?? Math.max(...years));
+}
+
 function buildPlaceDetails(data: PipelineData, events: EventRecord[]): PlaceDetail[] {
+  const annotate = proseAnnotator(data);
   const places = data.places ?? [];
   if (places.length === 0) return [];
   const collectionSummaries = compileCollectionSummaries(data);
@@ -945,16 +1089,9 @@ function buildPlaceDetails(data: PipelineData, events: EventRecord[]): PlaceDeta
       );
     const placeEventIds = new Set(placeEvents.map((event) => event.id));
 
-    const eraBreakdown = data.dynasties
-      .map((dynasty) => ({
-        eraId: dynasty.id,
-        eraName: dynasty.name,
-        eventCount: placeEvents.filter((event) => (event.dynasties ?? []).includes(dynasty.id)).length,
-      }))
-      .filter((item) => item.eventCount > 0);
-
-    const dynastySet = new Set<string>([
-      ...eraBreakdown.map((item) => item.eraId),
+    // 地名索引的叙事时期仍由当地事件和历代角色决定；人物同期筛选另按生平年代计算。
+    const dynastySet = new Set([
+      ...placeEvents.flatMap((event) => event.dynasties ?? []),
       ...(place.eraRoles ?? []).map((role) => role.era),
     ]);
     const dynasties = [...dynastySet].sort(
@@ -964,12 +1101,19 @@ function buildPlaceDetails(data: PipelineData, events: EventRecord[]): PlaceDeta
 
     const peopleMap = new Map<
       string,
-      { person: Person; roles: Set<PlacePersonRole>; sampleNote?: string; sampleYear?: number; hasExpSample: boolean }
+      {
+        registry: RegistryPerson;
+        localEventYears: number[];
+        roles: Set<PlacePersonRole>;
+        sampleNote?: string;
+        sampleYear?: number;
+        hasExpSample: boolean;
+      }
     >();
     const ensureEntry = (registry: RegistryPerson) => {
       let entry = peopleMap.get(registry.id);
       if (!entry) {
-        entry = { person: personCard(registry), roles: new Set<PlacePersonRole>(), hasExpSample: false };
+        entry = { registry, localEventYears: [], roles: new Set<PlacePersonRole>(), hasExpSample: false };
         peopleMap.set(registry.id, entry);
       }
       return entry;
@@ -984,6 +1128,7 @@ function buildPlaceDetails(data: PipelineData, events: EventRecord[]): PlaceDeta
         const registry = data.people.get(personId);
         if (!registry) continue;
         const entry = ensureEntry(registry);
+        entry.localEventYears.push(event.year);
         entry.roles.add('event');
         if (entry.sampleNote === undefined) {
           entry.sampleNote = event.display || event.name;
@@ -992,6 +1137,7 @@ function buildPlaceDetails(data: PipelineData, events: EventRecord[]): PlaceDeta
       }
       for (const { person, exp } of eventExpHitsByEvent.get(event.id) ?? []) {
         const entry = ensureEntry(person);
+        if (exp.year === undefined) entry.localEventYears.push(event.year);
         entry.roles.add('experience');
         if (!entry.hasExpSample) {
           entry.sampleNote = exp.label;
@@ -1029,7 +1175,9 @@ function buildPlaceDetails(data: PipelineData, events: EventRecord[]): PlaceDeta
 
     const people: PlacePersonRef[] = [...peopleMap.values()]
       .map((entry) => ({
-        person: entry.person,
+        person: personCard(entry.registry),
+        eraIds: placePersonEraIds(entry.registry, entry.localEventYears, data.dynasties),
+        ...(entry.registry.aliases?.length ? { aliases: entry.registry.aliases } : {}),
         roles: PLACE_ROLE_ORDER.filter((role) => entry.roles.has(role)),
         ...(entry.sampleNote ? { sampleNote: entry.sampleNote } : {}),
         ...(entry.sampleYear !== undefined ? { sampleYear: entry.sampleYear } : {}),
@@ -1040,6 +1188,15 @@ function buildPlaceDetails(data: PipelineData, events: EventRecord[]): PlaceDeta
             (right.sampleYear ?? right.person.birth ?? right.person.death ?? Number.MAX_SAFE_INTEGER) ||
           left.person.id.localeCompare(right.person.id),
       );
+
+    const peopleEras = new Set(people.flatMap((ref) => ref.eraIds ?? []));
+    const eraBreakdown = data.dynasties
+      .map((dynasty) => ({
+        eraId: dynasty.id,
+        eraName: dynasty.name,
+        eventCount: placeEvents.filter((event) => event.dynasties?.includes(dynasty.id)).length,
+      }))
+      .filter((item) => item.eventCount > 0 || peopleEras.has(item.eraId));
 
     const collections = collectionIds(
       data,
@@ -1067,6 +1224,10 @@ function buildPlaceDetails(data: PipelineData, events: EventRecord[]): PlaceDeta
 
     return {
       ...summary,
+      ...annotate({ kind: 'place', id: place.id }, peopleMap.keys(), {
+        summary: place.summary,
+        ...Object.fromEntries((place.eraRoles ?? []).map((item, i) => [`role:${i}`, item.label])),
+      }),
       contractVersion: CONTRACT_VERSION,
       ...(place.eraRoles?.length ? { eraRoles: place.eraRoles } : {}),
       eventRecords: placeEvents,
@@ -1085,6 +1246,7 @@ export function compilePlaceIndex(data: PipelineData, events: EventRecord[]): Pl
     places: details.map(
       ({
         contractVersion: _cv,
+        proseLinks: _pl,
         eraRoles: _er,
         eventRecords: _ev,
         people: _pp,
@@ -1092,7 +1254,7 @@ export function compilePlaceIndex(data: PipelineData, events: EventRecord[]): Pl
         collectionRecords: _cr,
         eraBreakdown: _eb,
         ...summary
-      }) => summary,
+      }) => ({ ...summary, ...(_pl?.summary && { proseLinks: { summary: _pl.summary } }) }),
     ),
   };
 }
@@ -1134,9 +1296,12 @@ export function compileRelationsGraph(data: PipelineData): RelationGraphIndex {
   };
 }
 
-export function compileWorkIndex(data: PipelineData): WorkIndex {
+export function compileWorkIndex(
+  data: PipelineData,
+  biographies: PersonDetail[] = compilePersonDetails(data, compileEvents(data)),
+): WorkIndex {
   const works: WorkSearchRecord[] = [];
-  for (const registry of [...data.people.values()].sort((left, right) => left.id.localeCompare(right.id))) {
+  for (const registry of biographies) {
     if (!registry.works || registry.works.length === 0) continue;
     const personCollections = collectionIds(
       data,
@@ -1154,6 +1319,7 @@ export function compileWorkIndex(data: PipelineData): WorkIndex {
         ...(work.year !== undefined ? { year: work.year } : {}),
         ...(work.yearAccuracy ? { yearAccuracy: work.yearAccuracy } : {}),
         ...(work.note ? { note: work.note } : {}),
+        ...(work.proseLinks ? { proseLinks: work.proseLinks } : {}),
         collectionIds: personCollections,
       });
     }
@@ -1171,6 +1337,7 @@ export function compileWorkIndex(data: PipelineData): WorkIndex {
 }
 
 export function compileConceptDetails(data: PipelineData, events: EventRecord[]): ConceptDetail[] {
+  const annotate = proseAnnotator(data);
   const published = [...(data.concepts?.values() ?? [])].sort((left, right) => left.id.localeCompare(right.id));
   if (published.length === 0) return [];
   const eventMap = new Map(events.map((event) => [event.id, event]));
@@ -1197,6 +1364,18 @@ export function compileConceptDetails(data: PipelineData, events: EventRecord[])
       return collection;
     });
     return {
+      ...annotate(
+        { kind: 'concept', id: concept.id, eventIds: concept.events },
+        [...proponentRecords, ...opponentRecords].map((p) => p.id),
+        {
+          ...Object.fromEntries(
+            [...(concept.proponents ?? []), ...(concept.opponents ?? [])].map((p) => [`stance:${p.id}`, p.role]),
+          ),
+          body: concept.body,
+          summary: concept.summary,
+          ...Object.fromEntries((concept.evolution ?? []).map((step, i) => [`step:${i}`, step.note])),
+        },
+      ),
       ...concept,
       contractVersion: CONTRACT_VERSION,
       proponentRecords,
@@ -1208,9 +1387,15 @@ export function compileConceptDetails(data: PipelineData, events: EventRecord[])
 }
 
 export function compileConceptSummaries(data: PipelineData): ConceptIndex {
+  const annotate = proseAnnotator(data);
   const concepts: ConceptSummary[] = [...(data.concepts?.values() ?? [])]
     .sort((left, right) => left.id.localeCompare(right.id))
     .map((concept) => ({
+      ...annotate(
+        { kind: 'concept', id: concept.id, eventIds: concept.events },
+        [...(concept.proponents ?? []), ...(concept.opponents ?? [])].map((p) => p.id),
+        { summary: concept.summary },
+      ),
       id: concept.id,
       name: concept.name,
       ...(concept.aliases?.length ? { aliases: concept.aliases } : {}),
@@ -1228,6 +1413,7 @@ export function compileConceptSummaries(data: PipelineData): ConceptIndex {
 }
 
 export function compilePathDetails(data: PipelineData): ReadingPathDetail[] {
+  const annotate = proseAnnotator(data);
   return [...(data.paths?.values() ?? [])]
     .sort(
       (left, right) =>
@@ -1235,6 +1421,23 @@ export function compilePathDetails(data: PipelineData): ReadingPathDetail[] {
         left.id.localeCompare(right.id),
     )
     .map((readingPath) => ({
+      ...annotate(
+        {
+          kind: 'path',
+          id: readingPath.id,
+          eventIds: readingPath.steps.flatMap(({ target }) =>
+            target.kind === 'event' && target.id ? [target.id] : [],
+          ),
+        },
+        readingPath.steps.flatMap(({ target }) =>
+          target.kind === 'person' && target.id ? [target.id] : target.kind === 'compare' ? (target.people ?? []) : [],
+        ),
+        {
+          body: readingPath.body,
+          summary: readingPath.summary,
+          ...Object.fromEntries(readingPath.steps.map((step) => [`step:${step.order}`, step.summary])),
+        },
+      ),
       ...readingPath,
       contractVersion: CONTRACT_VERSION,
       steps: readingPath.steps.slice().sort((left, right) => left.order - right.order),
@@ -1247,6 +1450,7 @@ export function compilePathSummaries(data: PipelineData): ReadingPathIndex {
     title: readingPath.title,
     question: readingPath.question,
     summary: readingPath.summary,
+    ...(readingPath.proseLinks?.summary && { proseLinks: { summary: readingPath.proseLinks.summary } }),
     ...(readingPath.tags?.length ? { tags: readingPath.tags } : {}),
     ...(readingPath.featuredOrder !== undefined ? { featuredOrder: readingPath.featuredOrder } : {}),
     readingMinutes: readingPath.readingMinutes,
@@ -1265,6 +1469,7 @@ export function compileAll(data: PipelineData): {
   lines: EventLineView[];
   timelinePeople: TimelinePersonRecord[];
   timelineEvents: TimelineEventRecord[];
+  personDetails: PersonDetail[];
   reignTitles: ReignTitleIndex;
   relationsGraph: RelationGraphIndex;
   places: PlaceIndex;
@@ -1277,7 +1482,9 @@ export function compileAll(data: PipelineData): {
   const catalog: Catalog = {
     ...compileCatalog(data),
     homeEvents: compileHomeEvents(data.homeEditorial, events),
-    ...(paths.paths.length > 0 ? { homePaths: paths.paths.slice(0, 4) } : {}),
+    ...(paths.paths.length > 0
+      ? { homePaths: paths.paths.slice(0, 4).map(({ proseLinks: _links, ...card }) => card) }
+      : {}),
   };
   const topics = data.topics.map((draft) => compileTopic(data, draft.meta.id));
   const lines = [compileLine(data, 'military'), compileLine(data, 'history')];
@@ -1288,7 +1495,8 @@ export function compileAll(data: PipelineData): {
   const reignTitles = compileReignTitles(data);
   const relationsGraph = compileRelationsGraph(data);
   const places = compilePlaceIndex(data, events);
-  const works = compileWorkIndex(data);
+  const personDetails = compilePersonDetails(data, events);
+  const works = compileWorkIndex(data, personDetails);
   const concepts = compileConceptSummaries(data);
   const problems = [
     ...validateCatalog(catalog).map((item) => `目录：${item}`),
@@ -1314,6 +1522,7 @@ export function compileAll(data: PipelineData): {
     lines,
     timelinePeople,
     timelineEvents,
+    personDetails,
     reignTitles,
     relationsGraph,
     places,

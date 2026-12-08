@@ -130,7 +130,16 @@
           "kind": "classic"
         }
       ],
-      "note": "七月己酉帝为斛斯椿等迫胁出长安，齐献武王迎驾；八月帝不听还洛，留关西。"
+      "note": "七月己酉帝为斛斯椿等迫胁出长安，齐献武王迎驾；八月帝不听还洛，留关西。",
+      "proseLinks": {
+        "note": [
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          }
+        ]
+      }
     },
     {
       "id": "yuan-xiu-yuhai",
@@ -158,5 +167,28 @@
       "part": "卷005·魏本纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "前废帝",
+      "personId": "yuan-gong"
+    },
+    {
+      "text": "高欢",
+      "personId": "gao-huan"
+    },
+    {
+      "text": "宇文泰",
+      "personId": "yuwen-tai"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      }
+    ]
+  }
 }

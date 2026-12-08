@@ -198,7 +198,15 @@
           "part": "卷088·蒙恬列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "蒙毅",
+            "personId": "meng-yi"
+          }
+        ]
+      }
     },
     {
       "id": "shaqiu-jiaozhao",
@@ -213,7 +221,23 @@
           "part": "卷087·李斯列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "公子扶苏",
+            "personId": "ying-fusu"
+          },
+          {
+            "text": "李斯",
+            "personId": "li-si"
+          },
+          {
+            "text": "蒙恬",
+            "personId": "meng-tian"
+          }
+        ]
+      }
     },
     {
       "id": "mie-meng-shi",
@@ -231,7 +255,19 @@
           "part": "卷087·李斯列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "蒙毅",
+            "personId": "meng-yi"
+          },
+          {
+            "text": "蒙恬",
+            "personId": "meng-tian"
+          }
+        ]
+      }
     },
     {
       "id": "gou-xian-li-si",
@@ -251,7 +287,19 @@
           "part": "卷006·秦始皇本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李斯",
+            "personId": "li-si"
+          },
+          {
+            "text": "秦始皇",
+            "personId": "ying-zheng"
+          }
+        ]
+      }
     },
     {
       "id": "zhilu-weima",
@@ -279,7 +327,15 @@
           "part": "卷006·秦始皇本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "章邯",
+            "personId": "zhang-han"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -303,5 +359,37 @@
       "part": "卷095·樊郦滕灌列传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "蒙毅",
+      "personId": "meng-yi"
+    },
+    {
+      "text": "公子扶苏",
+      "personId": "ying-fusu"
+    },
+    {
+      "text": "蒙恬",
+      "personId": "meng-tian"
+    },
+    {
+      "text": "李斯",
+      "personId": "li-si"
+    },
+    {
+      "text": "章邯",
+      "personId": "zhang-han"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "咸阳",
+        "kind": "place",
+        "id": "xianyang",
+        "occurrence": 1
+      }
+    ]
+  }
 }

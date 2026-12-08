@@ -155,7 +155,15 @@
           "part": "卷二百四十九·列传第八·范质",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "周世宗",
+            "personId": "chai-rong"
+          }
+        ]
+      }
     },
     {
       "id": "taqian-guming",
@@ -170,7 +178,19 @@
           "part": "卷一",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王溥",
+            "personId": "wang-pu"
+          },
+          {
+            "text": "柴宗训",
+            "personId": "chai-zongxun"
+          }
+        ]
+      }
     },
     {
       "id": "chenqiao-bingbian",
@@ -189,7 +209,15 @@
           "part": "卷二百四十九·列传第八·范质",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "宋太祖",
+            "personId": "zhao-kuangyin"
+          }
+        ]
+      }
     },
     {
       "id": "che-ta-gai-yi",
@@ -219,7 +247,15 @@
           "part": "卷二百四十九·列传第八·范质",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "赵普",
+            "personId": "zhao-pu"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -238,5 +274,41 @@
       "part": "卷十九·范质传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "周世宗",
+      "personId": "chai-rong"
+    },
+    {
+      "text": "王溥",
+      "personId": "wang-pu"
+    },
+    {
+      "text": "柴宗训",
+      "personId": "chai-zongxun"
+    },
+    {
+      "text": "赵匡胤",
+      "personId": "zhao-kuangyin"
+    },
+    {
+      "text": "赵普",
+      "personId": "zhao-pu"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "高平之战",
+        "kind": "event",
+        "id": "gaoping-zhizhan"
+      },
+      {
+        "text": "宋朝",
+        "kind": "era",
+        "id": "song"
+      }
+    ]
+  }
 }

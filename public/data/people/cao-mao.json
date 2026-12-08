@@ -249,7 +249,28 @@
           "part": "卷七十七·魏纪九",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "诸葛诞",
+            "personId": "zhuge-dan"
+          },
+          {
+            "text": "郭太后",
+            "personId": "guo-hou-mingyuan"
+          },
+          {
+            "text": "司马昭",
+            "personId": "sima-zhao"
+          },
+          {
+            "text": "寿春",
+            "kind": "place",
+            "id": "shouchun"
+          }
+        ]
+      }
     },
     {
       "id": "simazhao-shijun",
@@ -293,5 +314,41 @@
       "part": "卷七十七·魏纪九",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "魏文帝曹丕",
+      "personId": "cao-pi"
+    },
+    {
+      "text": "司马师",
+      "personId": "sima-shi"
+    },
+    {
+      "text": "郭太后",
+      "personId": "guo-hou-mingyuan"
+    },
+    {
+      "text": "司马昭",
+      "personId": "sima-zhao"
+    },
+    {
+      "text": "诸葛诞",
+      "personId": "zhuge-dan"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      },
+      {
+        "text": "寿春",
+        "kind": "place",
+        "id": "shouchun"
+      }
+    ]
+  }
 }

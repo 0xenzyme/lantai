@@ -92,7 +92,15 @@
           "part": "卷101·隐帝纪上",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘知远",
+            "personId": "liu-zhiyuan"
+          }
+        ]
+      }
     },
     {
       "id": "liu-chengyou-three-rebellions",
@@ -107,7 +115,15 @@
           "part": "卷10·汉本纪第十",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "郭威",
+            "personId": "guo-wei"
+          }
+        ]
+      }
     },
     {
       "id": "liu-chengyou-kill-ministers",
@@ -122,7 +138,19 @@
           "part": "卷103·隐帝纪下",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "史弘肇",
+            "personId": "shi-hongzhao"
+          },
+          {
+            "text": "郭威",
+            "personId": "guo-wei"
+          }
+        ]
+      }
     },
     {
       "id": "liu-chengyou-death",
@@ -175,6 +203,20 @@
       "work": "资治通鉴",
       "part": "卷290·后周纪一",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "后汉高祖",
+      "personId": "liu-zhiyuan"
+    },
+    {
+      "text": "史弘肇",
+      "personId": "shi-hongzhao"
+    },
+    {
+      "text": "郭威",
+      "personId": "guo-wei"
     }
   ]
 }

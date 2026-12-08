@@ -975,7 +975,19 @@
           "part": "卷006·武帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "董仲舒",
+            "personId": "dong-zhongshu"
+          },
+          {
+            "text": "公孙弘",
+            "personId": "gongsun-hong"
+          }
+        ]
+      }
     },
     {
       "id": "mayi-zhimou",
@@ -989,7 +1001,15 @@
           "part": "卷006·武帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王恢",
+            "personId": "wang-hui"
+          }
+        ]
+      }
     },
     {
       "id": "mobei-zhizhan",
@@ -1003,7 +1023,19 @@
           "part": "卷006·武帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "卫青",
+            "personId": "wei-qing"
+          },
+          {
+            "text": "霍去病",
+            "personId": "huo-qubing"
+          }
+        ]
+      }
     },
     {
       "id": "wugu-zhihuo",
@@ -1017,7 +1049,27 @@
           "part": "卷006·武帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "江充",
+            "personId": "jiang-chong"
+          },
+          {
+            "text": "刘据",
+            "personId": "liu-ju"
+          },
+          {
+            "text": "卫子夫",
+            "personId": "wei-zifu"
+          },
+          {
+            "text": "刘屈氂",
+            "personId": "liu-qu-mao"
+          }
+        ]
+      }
     },
     {
       "id": "wudi-tuogu",
@@ -1031,7 +1083,23 @@
           "part": "卷006·武帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "霍光",
+            "personId": "huo-guang"
+          },
+          {
+            "text": "金日磾",
+            "personId": "jin-mi-di"
+          },
+          {
+            "text": "上官桀",
+            "personId": "shangguan-jie"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -1050,5 +1118,109 @@
       "part": "卷096下·西域传下",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "汉景帝",
+      "personId": "liu-qi"
+    },
+    {
+      "text": "董仲舒",
+      "personId": "dong-zhongshu"
+    },
+    {
+      "text": "公孙弘",
+      "personId": "gongsun-hong"
+    },
+    {
+      "text": "王恢",
+      "personId": "wang-hui"
+    },
+    {
+      "text": "卫青",
+      "personId": "wei-qing"
+    },
+    {
+      "text": "霍去病",
+      "personId": "huo-qubing"
+    },
+    {
+      "text": "主父偃",
+      "personId": "zhu-fu-yan"
+    },
+    {
+      "text": "吕嘉",
+      "personId": "lv-jia"
+    },
+    {
+      "text": "李陵",
+      "personId": "li-ling"
+    },
+    {
+      "text": "司马迁",
+      "personId": "sima-qian"
+    },
+    {
+      "text": "江充",
+      "personId": "jiang-chong"
+    },
+    {
+      "text": "刘据",
+      "personId": "liu-ju"
+    },
+    {
+      "text": "卫子夫",
+      "personId": "wei-zifu"
+    },
+    {
+      "text": "田千秋",
+      "personId": "che-qian-qiu"
+    },
+    {
+      "text": "霍光",
+      "personId": "huo-guang"
+    },
+    {
+      "text": "金日磾",
+      "personId": "jin-mi-di"
+    },
+    {
+      "text": "上官桀",
+      "personId": "shangguan-jie"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "罢黜百家，表章六经",
+        "kind": "event",
+        "id": "bachu-baijia"
+      },
+      {
+        "text": "酒泉",
+        "kind": "place",
+        "id": "jiuquan"
+      },
+      {
+        "text": "漠北",
+        "kind": "place",
+        "id": "mobei"
+      },
+      {
+        "text": "置十三部刺史",
+        "kind": "event",
+        "id": "cishi-zhidu"
+      },
+      {
+        "text": "算缗告缗",
+        "kind": "event",
+        "id": "suanmin-gaomin"
+      },
+      {
+        "text": "巫蛊之祸",
+        "kind": "event",
+        "id": "wugu-zhihuo"
+      }
+    ]
+  }
 }

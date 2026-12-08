@@ -318,7 +318,16 @@
           "part": "卷189·唐纪五",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "江陵",
+            "kind": "place",
+            "id": "jiangling"
+          }
+        ]
+      }
     },
     {
       "id": "zhou-shi-feng-zi",
@@ -376,7 +385,15 @@
           "part": "卷197·唐纪十三",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "马周",
+            "personId": "ma-zhou"
+          }
+        ]
+      }
     },
     {
       "id": "zu-yu-youzhou",
@@ -485,5 +502,53 @@
       "part": "卷197·唐纪十三",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "李靖",
+      "personId": "li-jing"
+    },
+    {
+      "text": "魏王泰",
+      "personId": "li-tai"
+    },
+    {
+      "text": "高士廉",
+      "personId": "gao-shilian"
+    },
+    {
+      "text": "长孙无忌",
+      "personId": "zhangsun-wu-ji"
+    },
+    {
+      "text": "房玄龄",
+      "personId": "fang-xuan-ling"
+    },
+    {
+      "text": "马周",
+      "personId": "ma-zhou"
+    },
+    {
+      "text": "褚遂良",
+      "personId": "chu-sui-liang"
+    },
+    {
+      "text": "侯君集",
+      "personId": "hou-jun-ji"
+    },
+    {
+      "text": "刘洎",
+      "personId": "liu-ji-xiang"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "江陵",
+        "kind": "place",
+        "id": "jiangling",
+        "occurrence": 1
+      }
+    ]
+  }
 }

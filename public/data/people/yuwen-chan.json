@@ -165,7 +165,15 @@
           "part": "卷八·帝纪第八·静帝",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "杨坚",
+            "personId": "yang-jian"
+          }
+        ]
+      }
     },
     {
       "id": "sanfang-qibing",
@@ -180,7 +188,16 @@
           "part": "卷八·帝纪第八·静帝",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "邺城",
+            "kind": "place",
+            "id": "yecheng"
+          }
+        ]
+      }
     },
     {
       "id": "shou-chan-yu-sui",
@@ -194,7 +211,15 @@
           "part": "卷八·帝纪第八·静帝",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "杨坚",
+            "personId": "yang-jian"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -203,5 +228,28 @@
       "part": "卷八·帝纪第八·静帝",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "周宣帝",
+      "personId": "yuwen-yun"
+    },
+    {
+      "text": "杨坚",
+      "personId": "yang-jian"
+    },
+    {
+      "text": "杨素",
+      "personId": "yang-su"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "邺城",
+        "kind": "place",
+        "id": "yecheng"
+      }
+    ]
+  }
 }

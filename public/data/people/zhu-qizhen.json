@@ -330,7 +330,15 @@
           "part": "英宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "也先",
+            "personId": "ye-xian"
+          }
+        ]
+      }
     },
     {
       "id": "beishou-nangong",
@@ -366,7 +374,19 @@
           "part": "英宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "徐有贞",
+            "personId": "xu-you-zhen"
+          },
+          {
+            "text": "于谦",
+            "personId": "yu-qian"
+          }
+        ]
+      }
     },
     {
       "id": "yizhao-baxunzang",
@@ -390,5 +410,61 @@
       "part": "英宗本纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "张太后",
+      "personId": "zhang-taihu"
+    },
+    {
+      "text": "王振",
+      "personId": "wang-zhen-ming"
+    },
+    {
+      "text": "杨士奇",
+      "personId": "yang-shiqi"
+    },
+    {
+      "text": "杨荣",
+      "personId": "yang-rong"
+    },
+    {
+      "text": "也先",
+      "personId": "ye-xian"
+    },
+    {
+      "text": "张辅",
+      "personId": "zhang-fu"
+    },
+    {
+      "text": "于谦",
+      "personId": "yu-qian"
+    },
+    {
+      "text": "徐有贞",
+      "personId": "xu-you-zhen"
+    },
+    {
+      "text": "景泰帝",
+      "personId": "zhu-qiyu"
+    },
+    {
+      "text": "李贤",
+      "personId": "li-xian-ming"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "北京",
+        "kind": "place",
+        "id": "beijing"
+      },
+      {
+        "text": "国子监",
+        "kind": "concept",
+        "id": "shuyuan-taixue"
+      }
+    ]
+  }
 }

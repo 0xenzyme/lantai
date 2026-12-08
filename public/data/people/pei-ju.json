@@ -167,7 +167,16 @@
           "part": "卷180·隋纪四",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "敦煌",
+            "kind": "place",
+            "id": "dunhuang"
+          }
+        ]
+      }
     },
     {
       "id": "kaiye-pingchen-ji",
@@ -215,7 +224,16 @@
           "part": "卷67·列传第三十二 裴矩",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "广州",
+            "kind": "place",
+            "id": "guangzhou"
+          }
+        ]
+      }
     },
     {
       "id": "xiyu-tuji-zhangye",
@@ -235,7 +253,16 @@
           "part": "卷67·列传第三十二 裴矩",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "张掖",
+            "kind": "place",
+            "id": "zhangye"
+          }
+        ]
+      }
     },
     {
       "id": "limian-tujue-yanmen",
@@ -250,7 +277,19 @@
           "part": "卷67·列传第三十二 裴矩",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "始毕可汗",
+            "personId": "shibi-kehan"
+          },
+          {
+            "text": "虞世基",
+            "personId": "yu-shi-ji"
+          }
+        ]
+      }
     },
     {
       "id": "doujiande-zhaoyi",
@@ -269,7 +308,15 @@
           "part": "卷67·列传第三十二 裴矩",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "窦建德",
+            "personId": "dou-jian-de"
+          }
+        ]
+      }
     },
     {
       "id": "tingjian-shibui",
@@ -328,5 +375,59 @@
       "part": "卷192·唐纪八",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "杨坚",
+      "personId": "yang-jian"
+    },
+    {
+      "text": "史万岁",
+      "personId": "shi-wansui"
+    },
+    {
+      "text": "牛弘",
+      "personId": "niu-hong"
+    },
+    {
+      "text": "薛世雄",
+      "personId": "xue-shixiong"
+    },
+    {
+      "text": "虞世基",
+      "personId": "yu-shi-ji"
+    },
+    {
+      "text": "始毕可汗",
+      "personId": "shibi-kehan"
+    },
+    {
+      "text": "窦建德",
+      "personId": "dou-jian-de"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "广州",
+        "kind": "place",
+        "id": "guangzhou"
+      },
+      {
+        "text": "定襄",
+        "kind": "place",
+        "id": "dingxiang"
+      },
+      {
+        "text": "张掖",
+        "kind": "place",
+        "id": "zhangye"
+      },
+      {
+        "text": "敦煌",
+        "kind": "place",
+        "id": "dunhuang"
+      }
+    ]
+  }
 }

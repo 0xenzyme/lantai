@@ -141,7 +141,15 @@
           "part": "卷007·项羽本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "章邯",
+            "personId": "zhang-han"
+          }
+        ]
+      }
     },
     {
       "id": "julu-zhizhan",
@@ -160,7 +168,19 @@
           "part": "卷073·白起王翦列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "项羽",
+            "personId": "xiang-yu"
+          },
+          {
+            "text": "章邯",
+            "personId": "zhang-han"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -178,6 +198,28 @@
       "work": "史记",
       "part": "卷073·白起王翦列传",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "王翦",
+      "personId": "wang-jian"
+    },
+    {
+      "text": "王贲",
+      "personId": "wang-ben"
+    },
+    {
+      "text": "蒙恬",
+      "personId": "meng-tian"
+    },
+    {
+      "text": "章邯",
+      "personId": "zhang-han"
+    },
+    {
+      "text": "项羽",
+      "personId": "xiang-yu"
     }
   ]
 }

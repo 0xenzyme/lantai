@@ -102,7 +102,21 @@
           "part": "卷074·桓豁传附桓振",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "桓谦",
+            "personId": "huan-qian"
+          },
+          {
+            "text": "江陵",
+            "kind": "place",
+            "id": "jiangling",
+            "occurrence": 1
+          }
+        ]
+      }
     },
     {
       "id": "huanzhen-zhenjun-404",
@@ -121,7 +135,16 @@
           "part": "卷074·桓豁传附桓振",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "江陵",
+            "kind": "place",
+            "id": "jiangling"
+          }
+        ]
+      }
     },
     {
       "id": "huanzhen-shaqiao-405",
@@ -140,7 +163,24 @@
           "part": "卷010·安帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "司马休之",
+            "personId": "sima-xiuzhi"
+          },
+          {
+            "text": "刘毅",
+            "personId": "liu-yi"
+          },
+          {
+            "text": "襄阳",
+            "kind": "place",
+            "id": "xiangyang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -159,5 +199,42 @@
       "part": "卷010·安帝纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "桓豁",
+      "personId": "huan-huo"
+    },
+    {
+      "text": "桓玄",
+      "personId": "huan-xuan"
+    },
+    {
+      "text": "刘毅",
+      "personId": "liu-yi"
+    },
+    {
+      "text": "桓谦",
+      "personId": "huan-qian"
+    },
+    {
+      "text": "司马休之",
+      "personId": "sima-xiuzhi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "江陵",
+        "kind": "place",
+        "id": "jiangling",
+        "occurrence": 1
+      },
+      {
+        "text": "襄阳",
+        "kind": "place",
+        "id": "xiangyang"
+      }
+    ]
+  }
 }

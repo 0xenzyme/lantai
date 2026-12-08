@@ -1,4 +1,46 @@
 {
+  "proseLinks": {
+    "body": [
+      {
+        "text": "孔子",
+        "personId": "kong-zi"
+      },
+      {
+        "text": "墨子",
+        "personId": "mo-zi"
+      }
+    ],
+    "summary": [
+      {
+        "text": "荀子",
+        "personId": "xun-zi"
+      }
+    ],
+    "listBasis": [
+      {
+        "text": "孔子",
+        "personId": "kong-zi"
+      },
+      {
+        "text": "墨子",
+        "personId": "mo-zi"
+      },
+      {
+        "text": "荀子",
+        "personId": "xun-zi"
+      },
+      {
+        "text": "韩非",
+        "personId": "han-fei"
+      }
+    ],
+    "member:han-fei": [
+      {
+        "text": "荀子",
+        "personId": "xun-zi"
+      }
+    ]
+  },
   "id": "zhuzi-baijia",
   "status": "published",
   "name": "诸子百家",
@@ -143,7 +185,50 @@
       "activePlaces": [
         "qufu"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "孟懿子",
+          "personId": "mengsun-heji"
+        },
+        {
+          "text": "鲁定公",
+          "personId": "lu-dinggong"
+        },
+        {
+          "text": "齐景公",
+          "personId": "qi-chunqiu-jinggong"
+        },
+        {
+          "text": "季桓子",
+          "personId": "ji-sun-si"
+        },
+        {
+          "text": "子路",
+          "personId": "zi-lu"
+        },
+        {
+          "text": "季康子",
+          "personId": "ji-kang-zi"
+        },
+        {
+          "text": "鲁哀公",
+          "personId": "lu-aigong"
+        },
+        {
+          "text": "子贡",
+          "personId": "zi-gong"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "西狩获麟",
+            "kind": "event",
+            "id": "xishou-huolin"
+          }
+        ]
+      }
     },
     {
       "id": "mo-zi",
@@ -172,7 +257,11 @@
       "activePlaces": [
         "jiangling"
       ],
-      "lane": ""
+      "lane": "",
+      "aliases": [
+        "墨子",
+        "子墨子"
+      ]
     },
     {
       "id": "meng-zi",
@@ -203,7 +292,21 @@
         "kaifeng",
         "linzi"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "子思",
+          "personId": "zi-si"
+        },
+        {
+          "text": "齐宣王",
+          "personId": "tian-xuanwang"
+        },
+        {
+          "text": "魏惠王",
+          "personId": "wei-huiwang"
+        }
+      ]
     },
     {
       "id": "zhuang-zhou",
@@ -219,7 +322,16 @@
         "song-guo"
       ],
       "gender": "male",
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "楚威王",
+          "personId": "chu-weiwang"
+        }
+      ],
+      "aliases": [
+        "庄周"
+      ]
     },
     {
       "id": "xun-zi",
@@ -249,7 +361,17 @@
       "activePlaces": [
         "linzi"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "春申君",
+          "personId": "huang-xie"
+        },
+        {
+          "text": "韩非",
+          "personId": "han-fei"
+        }
+      ]
     },
     {
       "id": "han-fei",
@@ -273,7 +395,13 @@
         "han-guo"
       ],
       "gender": "male",
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "姚贾",
+          "personId": "yao-jia"
+        }
+      ]
     }
   ],
   "resolvedRelations": [
@@ -390,7 +518,19 @@
           "part": "孔子卒",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "孔子",
+            "personId": "kong-zi"
+          },
+          {
+            "text": "鲁哀公",
+            "personId": "lu-aigong"
+          }
+        ]
+      }
     }
   ]
 }

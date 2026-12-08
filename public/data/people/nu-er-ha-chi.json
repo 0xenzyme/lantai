@@ -295,7 +295,19 @@
           "part": "卷1·太祖本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "杜松",
+            "personId": "du-song"
+          },
+          {
+            "text": "刘綎",
+            "personId": "liu-ting"
+          }
+        ]
+      }
     },
     {
       "id": "nu-er-ha-chi-ru-shenyang",
@@ -309,7 +321,17 @@
           "part": "卷1·太祖本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "沈阳",
+            "kind": "place",
+            "id": "shenyang",
+            "occurrence": 1
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -318,5 +340,41 @@
       "part": "太祖本纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "李成梁",
+      "personId": "li-chengliang"
+    },
+    {
+      "text": "舒尔哈齐",
+      "personId": "shu-erhaqi"
+    },
+    {
+      "text": "额亦都",
+      "personId": "e-yi-du"
+    },
+    {
+      "text": "袁崇焕",
+      "personId": "yuan-chonghuan"
+    },
+    {
+      "text": "祖大寿",
+      "personId": "zu-dashou"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "萨尔浒之战",
+        "kind": "event",
+        "id": "saerhu-zhizhan"
+      },
+      {
+        "text": "沈阳",
+        "kind": "place",
+        "id": "shenyang"
+      }
+    ]
+  }
 }

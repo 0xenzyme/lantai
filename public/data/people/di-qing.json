@@ -215,7 +215,19 @@
           "part": "卷四十二·宋纪四十二",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "韩琦",
+            "personId": "han-qi"
+          },
+          {
+            "text": "范仲淹",
+            "personId": "fan-zhongyan"
+          }
+        ]
+      }
     },
     {
       "id": "qingli-zhu-zhaoanzhai",
@@ -245,7 +257,15 @@
           "part": "卷四十五·宋纪四十五",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "庞籍",
+            "personId": "pang-ji"
+          }
+        ]
+      }
     },
     {
       "id": "huangyou-liunie-fushumi",
@@ -294,7 +314,15 @@
           "part": "卷五十三·宋纪五十三",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "侬智高",
+            "personId": "nong-zhigao"
+          }
+        ]
+      }
     },
     {
       "id": "bashumi-panchenzhou",
@@ -326,7 +354,15 @@
           "part": "卷五十六·宋纪五十六",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "欧阳修",
+            "personId": "ou-yangxiu"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -385,5 +421,36 @@
       "part": "卷五十六·宋纪五十六",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "赵元昊",
+      "personId": "li-yuanhao"
+    },
+    {
+      "text": "韩琦",
+      "personId": "han-qi"
+    },
+    {
+      "text": "范仲淹",
+      "personId": "fan-zhongyan"
+    },
+    {
+      "text": "侬智高",
+      "personId": "nong-zhigao"
+    },
+    {
+      "text": "欧阳修",
+      "personId": "ou-yangxiu"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "广州",
+        "kind": "place",
+        "id": "guangzhou"
+      }
+    ]
+  }
 }

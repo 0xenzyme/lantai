@@ -108,7 +108,15 @@
           "part": "卷008·秦纪三",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "田荣",
+            "personId": "tian-rong"
+          }
+        ]
+      }
     },
     {
       "id": "cong-ru-guan-feng-qi",
@@ -134,7 +142,23 @@
           "part": "卷009·汉纪一",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "项羽",
+            "personId": "xiang-yu"
+          },
+          {
+            "text": "田市",
+            "personId": "tian-shi"
+          },
+          {
+            "text": "田荣",
+            "personId": "tian-rong"
+          }
+        ]
+      }
     },
     {
       "id": "wang-zou-chu",
@@ -159,7 +183,19 @@
           "part": "卷009·汉纪一",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "田荣",
+            "personId": "tian-rong"
+          },
+          {
+            "text": "田市",
+            "personId": "tian-shi"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -188,5 +224,33 @@
       "part": "卷009·汉纪一",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "田荣",
+      "personId": "tian-rong"
+    },
+    {
+      "text": "项羽",
+      "personId": "xiang-yu"
+    },
+    {
+      "text": "田市",
+      "personId": "tian-shi"
+    },
+    {
+      "text": "田安",
+      "personId": "tian-an"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "临淄",
+        "kind": "place",
+        "id": "linzi",
+        "occurrence": 1
+      }
+    ]
+  }
 }

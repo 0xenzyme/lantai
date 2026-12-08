@@ -83,7 +83,15 @@
           "part": "卷287·后汉纪二·奔丧",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "马希萼",
+            "personId": "ma-xi-e"
+          }
+        ]
+      }
     },
     {
       "id": "loses-changsha",
@@ -108,7 +116,15 @@
           "part": "卷289·后汉纪四·乾祐三年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "马希萼",
+            "personId": "ma-xi-e"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -127,5 +143,25 @@
       "part": "卷66·楚世家第六·马希广继位",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "马希范",
+      "personId": "ma-xifan"
+    },
+    {
+      "text": "马希萼",
+      "personId": "ma-xi-e"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "长沙",
+        "kind": "place",
+        "id": "changsha",
+        "occurrence": 1
+      }
+    ]
+  }
 }

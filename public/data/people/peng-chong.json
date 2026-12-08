@@ -144,7 +144,15 @@
           "part": "卷39·汉纪三十一",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "吴汉",
+            "personId": "wu-han"
+          }
+        ]
+      }
     },
     {
       "id": "fa-tuqi-hui-shi-guanga",
@@ -164,7 +172,23 @@
           "part": "卷39·汉纪三十一",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "吴汉",
+            "personId": "wu-han"
+          },
+          {
+            "text": "盖延",
+            "personId": "ge-yan"
+          },
+          {
+            "text": "王梁",
+            "personId": "wang-liang"
+          }
+        ]
+      }
     },
     {
       "id": "ju-bing-fan-gong-zhu-fu",
@@ -224,7 +248,15 @@
           "part": "卷41·汉纪三十三",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "祭遵",
+            "personId": "jia-zun"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -248,5 +280,41 @@
       "part": "卷41·汉纪三十三",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "吴汉",
+      "personId": "wu-han"
+    },
+    {
+      "text": "寇恂",
+      "personId": "kou-xun"
+    },
+    {
+      "text": "盖延",
+      "personId": "ge-yan"
+    },
+    {
+      "text": "王梁",
+      "personId": "wang-liang"
+    },
+    {
+      "text": "祭遵",
+      "personId": "jia-zun"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      },
+      {
+        "text": "邯郸",
+        "kind": "place",
+        "id": "handan"
+      }
+    ]
+  }
 }

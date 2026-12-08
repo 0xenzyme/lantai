@@ -100,7 +100,20 @@
           "part": "王彪之传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "殷浩",
+            "personId": "yin-hao"
+          },
+          {
+            "text": "武昌",
+            "kind": "place",
+            "id": "wuchang"
+          }
+        ]
+      }
     },
     {
       "id": "wang-biaozhi-haixi-ritual",
@@ -127,5 +140,20 @@
       "part": "卷076·弟彬·彬子彪之",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "殷浩",
+      "personId": "yin-hao"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "武昌",
+        "kind": "place",
+        "id": "wuchang"
+      }
+    ]
+  }
 }

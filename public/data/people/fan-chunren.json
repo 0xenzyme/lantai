@@ -163,7 +163,15 @@
           "part": "卷三百一十四·范纯仁传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "范仲淹",
+            "personId": "fan-zhongyan"
+          }
+        ]
+      }
     },
     {
       "id": "fan-chunren-qingmiao",
@@ -193,7 +201,15 @@
           "part": "卷三百一十四·范纯仁传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "司马光",
+            "personId": "sima-guang"
+          }
+        ]
+      }
     },
     {
       "id": "fan-chunren-shishi",
@@ -227,5 +243,39 @@
       "part": "卷三百六十四至卷五百二十",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "范仲淹",
+      "personId": "fan-zhongyan"
+    },
+    {
+      "text": "司马光",
+      "personId": "sima-guang"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "苏州",
+        "kind": "place",
+        "id": "suzhou"
+      },
+      {
+        "text": "徐州",
+        "kind": "place",
+        "id": "xuzhou"
+      },
+      {
+        "text": "熙宁变法",
+        "kind": "event",
+        "id": "xining-bianfa"
+      },
+      {
+        "text": "免役法",
+        "kind": "concept",
+        "id": "qingmiao-yifa"
+      }
+    ]
+  }
 }

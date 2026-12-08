@@ -102,7 +102,15 @@
           "part": "蜀书·诸葛亮传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "邓艾",
+            "personId": "deng-ai"
+          }
+        ]
+      }
     },
     {
       "id": "mianzhu-zhanmo",
@@ -125,6 +133,16 @@
       "part": "蜀书·诸葛亮传",
       "note": "瞻事附见亮传末；生年据亮与瑾书逆推，卒年系于景耀六年冬（263），本传续载绵竹战事与临阵死",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "诸葛亮",
+      "personId": "zhuge-liang"
+    },
+    {
+      "text": "邓艾",
+      "personId": "deng-ai"
     }
   ]
 }

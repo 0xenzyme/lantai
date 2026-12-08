@@ -136,7 +136,15 @@
           "part": "卷15·李王邓来列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "马援",
+            "personId": "ma-yuan"
+          }
+        ]
+      }
     },
     {
       "id": "zhize-kui-xiao-xinzhou-donggui",
@@ -201,7 +209,23 @@
           "part": "卷42·汉纪三十四",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "冯异",
+            "personId": "feng-yi"
+          },
+          {
+            "text": "盖延",
+            "personId": "ge-yan"
+          },
+          {
+            "text": "马援",
+            "personId": "ma-yuan"
+          }
+        ]
+      }
     },
     {
       "id": "hechi-xiayu-yu-ci-xunjie",
@@ -226,7 +250,19 @@
           "part": "卷42·汉纪三十四",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "盖延",
+            "personId": "ge-yan"
+          },
+          {
+            "text": "马成",
+            "personId": "ma-cheng"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -244,6 +280,32 @@
       "work": "资治通鉴",
       "part": "卷42·汉纪三十四",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "马援",
+      "personId": "ma-yuan"
+    },
+    {
+      "text": "公孙述",
+      "personId": "gongsun-shu"
+    },
+    {
+      "text": "冯异",
+      "personId": "feng-yi"
+    },
+    {
+      "text": "耿弇",
+      "personId": "geng-yan"
+    },
+    {
+      "text": "盖延",
+      "personId": "ge-yan"
+    },
+    {
+      "text": "马成",
+      "personId": "ma-cheng"
     }
   ]
 }

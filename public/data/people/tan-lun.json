@@ -235,7 +235,23 @@
           "part": "卷212·戚继光传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "戚继光",
+            "personId": "qi-jiguang"
+          },
+          {
+            "text": "刘显",
+            "personId": "liu-xian"
+          },
+          {
+            "text": "俞大猷",
+            "personId": "yu-dayou"
+          }
+        ]
+      }
     },
     {
       "id": "tan-lun-jizhen",
@@ -250,7 +266,15 @@
           "part": "卷222·谭纶传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "戚继光",
+            "personId": "qi-jiguang"
+          }
+        ]
+      }
     },
     {
       "id": "tan-lun-death",
@@ -273,6 +297,24 @@
       "work": "明史",
       "part": "卷222·谭纶传",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "戚继光",
+      "personId": "qi-jiguang"
+    },
+    {
+      "text": "刘显",
+      "personId": "liu-xian"
+    },
+    {
+      "text": "俞大猷",
+      "personId": "yu-dayou"
+    },
+    {
+      "text": "张居正",
+      "personId": "zhang-juzheng"
     }
   ]
 }

@@ -680,7 +680,20 @@
           "part": "武帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "东昏侯",
+            "personId": "xiao-baojuan"
+          },
+          {
+            "text": "襄阳",
+            "kind": "place",
+            "id": "xiangyang"
+          }
+        ]
+      }
     },
     {
       "id": "tianjian-zhizhi",
@@ -746,7 +759,15 @@
           "part": "武帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "侯景",
+            "personId": "hou-jing"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -775,5 +796,61 @@
       "part": "卷153",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "齐高帝",
+      "personId": "xiao-daocheng"
+    },
+    {
+      "text": "巴陵王",
+      "personId": "xiao-baorong"
+    },
+    {
+      "text": "沈约",
+      "personId": "shen-yue"
+    },
+    {
+      "text": "范云",
+      "personId": "fan-yun"
+    },
+    {
+      "text": "任昉",
+      "personId": "ren-fang"
+    },
+    {
+      "text": "萧颖胄",
+      "personId": "xiao-yingzhou"
+    },
+    {
+      "text": "陈伯之",
+      "personId": "chen-bozhi"
+    },
+    {
+      "text": "侯景",
+      "personId": "hou-jing"
+    },
+    {
+      "text": "临贺王",
+      "personId": "xiao-zhengde"
+    },
+    {
+      "text": "邵陵王",
+      "personId": "xiao-lun"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "寿春",
+        "kind": "place",
+        "id": "shouchun"
+      },
+      {
+        "text": "襄阳",
+        "kind": "place",
+        "id": "xiangyang"
+      }
+    ]
+  }
 }

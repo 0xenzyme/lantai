@@ -79,7 +79,15 @@
           "part": "卷088·儒林传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "费直",
+            "personId": "fei-zhi"
+          }
+        ]
+      }
     },
     {
       "id": "chuan-feishi",
@@ -93,7 +101,15 @@
           "part": "卷79上·儒林列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "费直",
+            "personId": "fei-zhi"
+          }
+        ]
+      }
     },
     {
       "id": "guwen-shangshu",
@@ -140,5 +156,25 @@
       "part": "卷79上·儒林列传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "费直",
+      "personId": "fei-zhi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "西汉",
+        "kind": "era",
+        "id": "western-han"
+      },
+      {
+        "text": "东汉",
+        "kind": "era",
+        "id": "eastern-han"
+      }
+    ]
+  }
 }

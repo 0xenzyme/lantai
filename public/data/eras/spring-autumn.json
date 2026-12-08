@@ -1,4 +1,19 @@
 {
+  "proseLinks": {
+    "summary": [
+      {
+        "text": "平王东迁",
+        "kind": "event",
+        "id": "pingwang-dongqian"
+      }
+    ],
+    "body": [
+      {
+        "text": "孔子",
+        "personId": "kong-zi"
+      }
+    ]
+  },
   "id": "spring-autumn",
   "name": "春秋",
   "from": -770,
@@ -210,7 +225,28 @@
           "part": "襄公七年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "周平王",
+            "personId": "ji-yijiu"
+          },
+          {
+            "text": "秦襄公",
+            "personId": "qin-xianggong"
+          },
+          {
+            "text": "晋文侯",
+            "personId": "ji-chou"
+          },
+          {
+            "text": "犬戎之祸",
+            "kind": "event",
+            "id": "quanrong-gong-youwang"
+          }
+        ]
+      }
     },
     {
       "id": "qihuangong-jiwei",
@@ -261,7 +297,27 @@
           "part": "襄公之乱至桓公立",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "公孙无知",
+            "personId": "gongsun-wuzhi"
+          },
+          {
+            "text": "齐桓公",
+            "personId": "jiang-xiaobai"
+          },
+          {
+            "text": "公子纠",
+            "personId": "gongzi-jiu"
+          },
+          {
+            "text": "管仲",
+            "personId": "guan-zhong"
+          }
+        ]
+      }
     },
     {
       "id": "chengpu-zhizhan",
@@ -327,7 +383,33 @@
           "part": "卷039·晉世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "子玉",
+            "personId": "zi-yu"
+          },
+          {
+            "text": "先轸",
+            "personId": "xian-zhen"
+          },
+          {
+            "text": "楚成王",
+            "personId": "xiong-yun"
+          }
+        ],
+        "result": [
+          {
+            "text": "子玉",
+            "personId": "zi-yu"
+          },
+          {
+            "text": "晋文公",
+            "personId": "ji-chonger"
+          }
+        ]
+      }
     },
     {
       "id": "chuzhuang-wending",
@@ -390,7 +472,15 @@
           "part": "定王元年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "楚庄王",
+            "personId": "mi-lv"
+          }
+        ]
+      }
     },
     {
       "id": "chushuimu",
@@ -431,7 +521,15 @@
           "part": "宣公十五年經傳",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "鲁宣公",
+            "personId": "lu-xuangong"
+          }
+        ]
+      }
     }
   ],
   "collections": [
@@ -441,6 +539,18 @@
   ],
   "collectionRecords": [
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "吴王阖闾",
+            "personId": "ji-guang"
+          },
+          {
+            "text": "越王勾践",
+            "personId": "si-goujian"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "chunqiu-wuba",
       "name": "春秋五霸",
@@ -491,6 +601,14 @@
       "featuredMembers": []
     },
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "朱熹",
+            "personId": "zhu-xi"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "rujia-chuancheng",
       "name": "儒家传承",
@@ -636,6 +754,14 @@
       ]
     },
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "荀子",
+            "personId": "xun-zi"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "zhuzi-baijia",
       "name": "诸子百家",

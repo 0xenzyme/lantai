@@ -86,7 +86,15 @@
           "part": "卷104·晋纪二十六·太元元年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "朱序",
+            "personId": "zhu-xu"
+          }
+        ]
+      }
     },
     {
       "id": "huanyi-feishui-383",
@@ -110,7 +118,19 @@
           "part": "卷081·桓宣传附族子伊",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "谢玄",
+            "personId": "xie-xuan"
+          },
+          {
+            "text": "谢琰",
+            "personId": "xie-yan"
+          }
+        ]
+      }
     },
     {
       "id": "huanyi-jiangzhou-384",
@@ -129,7 +149,19 @@
           "part": "卷081·桓宣传附族子伊",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "谢玄",
+            "personId": "xie-xuan"
+          },
+          {
+            "text": "谢安",
+            "personId": "xie-an"
+          }
+        ]
+      }
     },
     {
       "id": "huanyi-zu-391",
@@ -167,5 +199,28 @@
       "part": "卷09·烈宗孝武皇帝·太元十六年十一月",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "谢玄",
+      "personId": "xie-xuan"
+    },
+    {
+      "text": "谢琰",
+      "personId": "xie-yan"
+    },
+    {
+      "text": "谢安",
+      "personId": "xie-an"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "淝水",
+        "kind": "place",
+        "id": "feishui"
+      }
+    ]
+  }
 }

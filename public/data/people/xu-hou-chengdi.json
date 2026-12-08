@@ -151,7 +151,19 @@
           "part": "卷097下·外戚传下",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王凤",
+            "personId": "wang-feng"
+          },
+          {
+            "text": "赵飞燕",
+            "personId": "zhao-fei-yan"
+          }
+        ]
+      }
     },
     {
       "id": "ci-yao-zisha",
@@ -171,7 +183,15 @@
           "part": "卷032·汉纪二十四",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "淳于长",
+            "personId": "chunyu-chang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -199,6 +219,20 @@
       "work": "资治通鉴",
       "part": "卷032·汉纪二十四",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "阳平侯",
+      "personId": "wang-feng"
+    },
+    {
+      "text": "赵飞燕",
+      "personId": "zhao-fei-yan"
+    },
+    {
+      "text": "定陵侯",
+      "personId": "chunyu-chang"
     }
   ]
 }

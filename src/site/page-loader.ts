@@ -5,6 +5,7 @@ import { collectionsDirectory, eventsDirectory, peopleDirectory } from './direct
 import { eraPage, erasDirectory } from './eras';
 import { homePage } from './home';
 import { eventPage } from './event';
+import { escapeHtml } from './escape';
 import { pathPage, pathsDirectory } from './paths';
 import { personPage } from './person';
 import { placePage, placesDirectory } from './places';
@@ -138,12 +139,18 @@ export async function loadSitePage(
   else if (/^\/paths\/[^/]+$/.test(path)) content = await pathPage(routeEntityId(path), library);
   else if (path === '/search') {
     const requested = query.get('type');
-    const type: SearchKind = ['person', 'event', 'collection', 'dynasty', 'place', 'concept', 'work'].includes(
+    const type: SearchKind = ['person', 'event', 'collection', 'dynasty', 'place', 'concept', 'work', 'path'].includes(
       requested ?? '',
     )
       ? (requested as SearchKind)
       : 'all';
-    content = searchPage(query.get('q') ?? '', type, library, requested !== null && requested !== type);
+    content = searchPage(
+      query.get('q') ?? '',
+      type,
+      library,
+      requested !== null && requested !== type,
+      Number(query.get('page') ?? 1),
+    );
   } else if (path === '/year') content = yearDirectoryPage(library);
   else if (/^\/year\/[^/]+$/.test(path)) content = yearSnapshotPage(routeEntityId(path), library, search);
   else if (path === '/compare') content = comparePage(library, search);
@@ -156,7 +163,7 @@ export async function loadSitePage(
   else if (path === '/collections') content = collectionsDirectory(library, search);
   else if (path === '/eras') content = erasDirectory(library, search);
   else {
-    content = `<main class="lt-page lt-state-page" id="main-content" tabindex="-1"><h1 tabindex="-1">未找到该页面</h1><p>链接可能已失效。</p><a class="lt-button" href="/" data-site-link>返回首页</a></main>`;
+    content = `<main class="lt-page lt-state-page" id="main-content" tabindex="-1"><h1 tabindex="-1">未找到该页面</h1><p>你要访问的地址「${escapeHtml(path)}」没有对应的内容，链接可能已失效。</p><div class="lt-actions"><a class="lt-button" href="/search" data-site-link>全站搜索</a><a class="lt-button lt-button-secondary" href="/timeline" data-site-link>进入年表</a><a class="lt-button lt-button-secondary" href="/people" data-site-link>浏览列传</a><a class="lt-button lt-button-secondary" href="/" data-site-link>返回首页</a></div></main>`;
   }
   const requiredDataFailure =
     (path === '/events' && library.events.length === 0) ||

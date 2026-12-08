@@ -128,7 +128,15 @@
           "part": "魏书·荀彧荀攸贾诩传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "郭嘉",
+            "personId": "guo-jia"
+          }
+        ]
+      }
     },
     {
       "id": "guandu-zhizhan",
@@ -142,7 +150,24 @@
           "part": "魏书·荀彧荀攸贾诩传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "贾诩",
+            "personId": "jia-xu"
+          },
+          {
+            "text": "袁绍",
+            "personId": "yuan-shao"
+          },
+          {
+            "text": "官渡",
+            "kind": "place",
+            "id": "guandu"
+          }
+        ]
+      }
     },
     {
       "id": "caocao-jianweiguo",
@@ -180,5 +205,36 @@
       "part": "魏书·荀彧荀攸贾诩传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "荀彧",
+      "personId": "xun-yu"
+    },
+    {
+      "text": "钟繇",
+      "personId": "zhong-yao"
+    },
+    {
+      "text": "郭嘉",
+      "personId": "guo-jia"
+    },
+    {
+      "text": "袁绍",
+      "personId": "yuan-shao"
+    },
+    {
+      "text": "贾诩",
+      "personId": "jia-xu"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "官渡",
+        "kind": "place",
+        "id": "guandu"
+      }
+    ]
+  }
 }

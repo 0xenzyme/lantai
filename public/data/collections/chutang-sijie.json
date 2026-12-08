@@ -1,4 +1,63 @@
 {
+  "proseLinks": {
+    "body": [
+      {
+        "text": "杨炯",
+        "personId": "yang-jiong"
+      },
+      {
+        "text": "卢照邻",
+        "personId": "lu-zhaolin"
+      },
+      {
+        "text": "李敬玄",
+        "personId": "li-jing-xuan"
+      },
+      {
+        "text": "裴行俭",
+        "personId": "pei-xing-jian"
+      },
+      {
+        "text": "骆宾王",
+        "personId": "luo-binwang"
+      },
+      {
+        "text": "扬州",
+        "kind": "place",
+        "id": "yangzhou"
+      }
+    ],
+    "summary": [
+      {
+        "text": "王勃",
+        "personId": "wang-bo-zian"
+      },
+      {
+        "text": "杨炯",
+        "personId": "yang-jiong"
+      },
+      {
+        "text": "卢照邻",
+        "personId": "lu-zhaolin"
+      },
+      {
+        "text": "骆宾王",
+        "personId": "luo-binwang"
+      }
+    ],
+    "member:li-jing-xuan": [
+      {
+        "text": "裴行俭",
+        "personId": "pei-xing-jian"
+      }
+    ],
+    "member:pei-xing-jian": [
+      {
+        "text": "李敬玄",
+        "personId": "li-jing-xuan"
+      }
+    ]
+  },
   "id": "chutang-sijie",
   "status": "published",
   "name": "初唐四杰",
@@ -100,7 +159,20 @@
       "activePlaces": [
         "nanchang"
       ],
-      "lane": ""
+      "lane": "",
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "唐朝",
+            "kind": "era",
+            "id": "tang"
+          }
+        ]
+      },
+      "aliases": [
+        "王勃",
+        "王子安"
+      ]
     },
     {
       "id": "yang-jiong",
@@ -131,7 +203,25 @@
       "activePlaces": [
         "luoyang"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "王勃",
+          "personId": "wang-bo-zian"
+        },
+        {
+          "text": "卢照邻",
+          "personId": "lu-zhaolin"
+        },
+        {
+          "text": "骆宾王",
+          "personId": "luo-binwang"
+        }
+      ],
+      "aliases": [
+        "杨炯",
+        "杨盈川"
+      ]
     },
     {
       "id": "lu-zhaolin",
@@ -161,7 +251,11 @@
       "activePlaces": [
         "changan"
       ],
-      "lane": ""
+      "lane": "",
+      "aliases": [
+        "卢照邻",
+        "卢升之"
+      ]
     },
     {
       "id": "luo-binwang",
@@ -193,7 +287,31 @@
         "changan",
         "yangzhou"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "杨炯",
+          "personId": "yang-jiong"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "扬州",
+            "kind": "place",
+            "id": "yangzhou"
+          },
+          {
+            "text": "唐朝",
+            "kind": "era",
+            "id": "tang"
+          }
+        ]
+      },
+      "aliases": [
+        "骆宾王",
+        "骆临海"
+      ]
     }
   ],
   "relatedPeopleRecords": [
@@ -226,7 +344,50 @@
         "changan",
         "yangzhou"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "马周",
+          "personId": "ma-zhou"
+        },
+        {
+          "text": "许敬宗",
+          "personId": "xu-jingzong"
+        },
+        {
+          "text": "张文瓘",
+          "personId": "zhang-wenguan"
+        },
+        {
+          "text": "裴行俭",
+          "personId": "pei-xing-jian"
+        },
+        {
+          "text": "戴至德",
+          "personId": "dai-zhide"
+        },
+        {
+          "text": "刘仁轨",
+          "personId": "liu-ren-gui"
+        },
+        {
+          "text": "黑齿常之",
+          "personId": "heichi-changzhi"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "扬州",
+            "kind": "place",
+            "id": "yangzhou"
+          }
+        ]
+      },
+      "aliases": [
+        "李敬玄",
+        "赵国公"
+      ]
     },
     {
       "id": "pei-xing-jian",
@@ -255,7 +416,34 @@
         "dingxiang",
         "luoyang"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "李敬玄",
+          "personId": "li-jing-xuan"
+        },
+        {
+          "text": "裴炎",
+          "personId": "pei-yan"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          },
+          {
+            "text": "定襄",
+            "kind": "place",
+            "id": "dingxiang"
+          }
+        ]
+      },
+      "aliases": [
+        "裴行俭"
+      ]
     }
   ],
   "resolvedRelations": [

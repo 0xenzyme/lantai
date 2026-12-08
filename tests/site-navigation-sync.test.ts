@@ -119,7 +119,7 @@ test('顶栏、首页搜索框 placeholder 与操作说明弹窗文案已同步�
     eras: [],
     failures: [],
   });
-  assert.match(homeHtml, /id="home-query"[^>]*placeholder="搜索人物、事件、群像、年份\/年号、古今地名、制度或作品……"/);
+  assert.match(homeHtml, /id="home-query"[^>]*placeholder="搜人物、事件、年份、地名、制度……"/);
 });
 
 test('SiteFooter 提供基础目录与深度工具结构化链接并正确标记当前栏目', () => {

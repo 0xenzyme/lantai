@@ -67,7 +67,15 @@
           "part": "卷087·凉后主歆",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "凉武昭王",
+            "personId": "li-gao"
+          }
+        ]
+      }
     },
     {
       "id": "li-xin-xiliang-jiezhi-liaoquan",
@@ -122,7 +130,22 @@
           "part": "卷087·凉后主歆",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "敦煌",
+            "kind": "place",
+            "id": "dunhuang"
+          },
+          {
+            "text": "酒泉",
+            "kind": "place",
+            "id": "jiuquan",
+            "occurrence": 1
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -136,5 +159,32 @@
       "part": "卷119·晋纪四十",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "凉武昭王",
+      "personId": "li-gao"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "张掖",
+        "kind": "place",
+        "id": "zhangye",
+        "occurrence": 2
+      },
+      {
+        "text": "敦煌",
+        "kind": "place",
+        "id": "dunhuang"
+      },
+      {
+        "text": "酒泉",
+        "kind": "place",
+        "id": "jiuquan",
+        "occurrence": 2
+      }
+    ]
+  }
 }

@@ -116,7 +116,15 @@
           "part": "田敬仲完世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "淳于髡",
+            "personId": "chunyu-kun"
+          }
+        ]
+      }
     },
     {
       "id": "daoshu-shuo-qi",
@@ -191,5 +199,32 @@
       "part": "士容",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "接子",
+      "personId": "jie-zi"
+    },
+    {
+      "text": "慎到",
+      "personId": "shen-dao"
+    },
+    {
+      "text": "环渊",
+      "personId": "huan-yuan"
+    },
+    {
+      "text": "淳于髡",
+      "personId": "chunyu-kun"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "战国时期",
+        "kind": "era",
+        "id": "warring-states"
+      }
+    ]
+  }
 }

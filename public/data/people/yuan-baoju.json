@@ -90,7 +90,15 @@
           "part": "文帝纪下",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "宇文泰",
+            "personId": "yuwen-tai"
+          }
+        ]
+      }
     },
     {
       "id": "yuan-baoju-beng",
@@ -114,5 +122,25 @@
       "part": "文帝纪下",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "宇文泰",
+      "personId": "yuwen-tai"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      },
+      {
+        "text": "南北朝",
+        "kind": "era",
+        "id": "northern-southern"
+      }
+    ]
+  }
 }

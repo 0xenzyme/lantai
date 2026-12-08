@@ -118,7 +118,20 @@
           "part": "卷25（成公二年經傳）",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "鲁成公",
+            "personId": "lu-chenggong"
+          },
+          {
+            "text": "鞍之战",
+            "kind": "event",
+            "id": "an-zhizhan"
+          }
+        ]
+      }
     },
     {
       "id": "wenzi-wu-siji",
@@ -179,5 +192,24 @@
       "part": "公冶長第五",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "鲁宣公",
+      "personId": "lu-xuangong"
+    },
+    {
+      "text": "鲁成公",
+      "personId": "lu-chenggong"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "鞍之战",
+        "kind": "event",
+        "id": "an-zhizhan"
+      }
+    ]
+  }
 }

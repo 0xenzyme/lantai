@@ -59,6 +59,48 @@
       "kind": "classic"
     }
   ],
+  "proseLinks": {
+    "desc": [
+      {
+        "text": "司马睿",
+        "personId": "sima-rui"
+      },
+      {
+        "text": "王导",
+        "personId": "wang-dao"
+      },
+      {
+        "text": "建康",
+        "kind": "place",
+        "id": "nanjing"
+      },
+      {
+        "text": "东晋",
+        "kind": "era",
+        "id": "eastern-jin"
+      }
+    ],
+    "result": [
+      {
+        "text": "司马睿",
+        "personId": "sima-rui"
+      },
+      {
+        "text": "王导",
+        "personId": "wang-dao"
+      },
+      {
+        "text": "西晋",
+        "kind": "era",
+        "id": "western-jin"
+      },
+      {
+        "text": "东晋",
+        "kind": "era",
+        "id": "eastern-jin"
+      }
+    ]
+  },
   "contractVersion": 1,
   "children": [],
   "components": [],

@@ -102,7 +102,15 @@
           "part": "李冲传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "文明太后",
+            "personId": "feng-taihou"
+          }
+        ]
+      }
     },
     {
       "id": "li-chong-qianyi",
@@ -155,5 +163,24 @@
       "part": "李冲传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "文明太后",
+      "personId": "feng-taihou"
+    },
+    {
+      "text": "元宏",
+      "personId": "yuan-hong"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

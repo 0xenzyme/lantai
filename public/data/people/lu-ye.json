@@ -85,7 +85,15 @@
           "part": "卷006·明帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "卞壸",
+            "personId": "bian-kun"
+          }
+        ]
+      }
     },
     {
       "id": "taining3-shouyizhao",
@@ -105,7 +113,15 @@
           "part": "卷077·陆晔传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "卞壸",
+            "personId": "bian-kun"
+          }
+        ]
+      }
     },
     {
       "id": "sujun-gongcheng",
@@ -159,5 +175,20 @@
       "part": "卷077·陆晔传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "卞壸",
+      "personId": "bian-kun"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "苏峻之乱",
+        "kind": "event",
+        "id": "sujun-zhiluan"
+      }
+    ]
+  }
 }

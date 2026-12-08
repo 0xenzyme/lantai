@@ -109,7 +109,16 @@
           "part": "王充王符仲长统列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      }
     },
     {
       "id": "zuan-lunheng",
@@ -179,5 +188,20 @@
       "part": "班彪列传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "班固",
+      "personId": "ban-gu"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

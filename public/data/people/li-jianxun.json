@@ -114,7 +114,20 @@
           "part": "卷21·李建勋",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李昪",
+            "personId": "li-bian"
+          },
+          {
+            "text": "金陵",
+            "kind": "place",
+            "id": "nanjing"
+          }
+        ]
+      }
     },
     {
       "id": "loses-office-over-edict",
@@ -159,5 +172,24 @@
       "part": "卷21·李建勋",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "李昪",
+      "personId": "li-bian"
+    },
+    {
+      "text": "宋齐丘",
+      "personId": "song-qi-qiu"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "金陵",
+        "kind": "place",
+        "id": "nanjing"
+      }
+    ]
+  }
 }

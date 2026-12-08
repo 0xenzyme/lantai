@@ -75,7 +75,15 @@
           "part": "卷22·熹宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "奢崇明",
+            "personId": "she-chongming-1629"
+          }
+        ]
+      }
     },
     {
       "id": "an-bangyan-heli-1623",
@@ -95,7 +103,15 @@
           "part": "卷316·贵州土司",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "奢崇明",
+            "personId": "she-chongming-1629"
+          }
+        ]
+      }
     },
     {
       "id": "an-bangyan-death-1629",
@@ -129,5 +145,20 @@
       "part": "卷316·贵州土司",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "奢崇明",
+      "personId": "she-chongming-1629"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "诸葛亮南征",
+        "kind": "event",
+        "id": "zhuge-liang-nanzheng"
+      }
+    ]
+  }
 }

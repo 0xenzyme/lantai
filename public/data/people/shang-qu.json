@@ -55,7 +55,15 @@
           "part": "仲尼弟子列傳",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "孔子",
+            "personId": "kong-zi"
+          }
+        ]
+      }
     },
     {
       "id": "shangqu-shiqi",
@@ -68,7 +76,15 @@
           "part": "仲尼弟子列傳",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "孔子",
+            "personId": "kong-zi"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -102,5 +118,20 @@
       "part": "孔子世家",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "孔子",
+      "personId": "kong-zi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "孔子卒",
+        "kind": "event",
+        "id": "kongzi-zu"
+      }
+    ]
+  }
 }

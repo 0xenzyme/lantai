@@ -115,5 +115,30 @@
       "part": "卷15",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "楚成王",
+      "personId": "xiong-yun"
+    },
+    {
+      "text": "晋文公",
+      "personId": "ji-chonger"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "城濮之战",
+        "kind": "event",
+        "id": "chengpu-zhizhan"
+      },
+      {
+        "text": "城濮",
+        "kind": "place",
+        "id": "chengpu",
+        "occurrence": 2
+      }
+    ]
+  }
 }

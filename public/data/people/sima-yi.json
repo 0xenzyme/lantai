@@ -489,7 +489,15 @@
           "part": "卷七十四",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "曹爽",
+            "personId": "cao-shuang"
+          }
+        ]
+      }
     },
     {
       "id": "gaopingling-zhibian",
@@ -508,7 +516,19 @@
           "part": "魏书·三少帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "曹爽",
+            "personId": "cao-shuang"
+          },
+          {
+            "text": "何晏",
+            "personId": "he-yan"
+          }
+        ]
+      }
     },
     {
       "id": "huainan-sanpan",
@@ -542,7 +562,15 @@
           "part": "卷七十五",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王凌",
+            "personId": "wang-ling"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -601,5 +629,52 @@
       "part": "卷七十五",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "魏武帝",
+      "personId": "cao-cao"
+    },
+    {
+      "text": "陈群",
+      "personId": "chen-qun"
+    },
+    {
+      "text": "魏文帝",
+      "personId": "cao-pi"
+    },
+    {
+      "text": "曹真",
+      "personId": "cao-zhen"
+    },
+    {
+      "text": "诸葛亮",
+      "personId": "zhuge-liang"
+    },
+    {
+      "text": "公孙渊",
+      "personId": "gongsun-yuan"
+    },
+    {
+      "text": "曹爽",
+      "personId": "cao-shuang"
+    },
+    {
+      "text": "何晏",
+      "personId": "he-yan"
+    },
+    {
+      "text": "王凌",
+      "personId": "wang-ling"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

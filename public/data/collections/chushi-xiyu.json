@@ -1,4 +1,103 @@
 {
+  "proseLinks": {
+    "body": [
+      {
+        "text": "张骞",
+        "personId": "zhang-qian"
+      },
+      {
+        "text": "常惠",
+        "personId": "chang-hui"
+      }
+    ],
+    "summary": [
+      {
+        "text": "张骞",
+        "personId": "zhang-qian"
+      },
+      {
+        "text": "甘英",
+        "personId": "gan-ying"
+      }
+    ],
+    "member:gan-ying": [
+      {
+        "text": "班超",
+        "personId": "ban-chao"
+      }
+    ],
+    "member:liu-che": [
+      {
+        "text": "汉武帝",
+        "personId": "liu-che"
+      },
+      {
+        "text": "张骞",
+        "personId": "zhang-qian"
+      }
+    ],
+    "member:su-wu": [
+      {
+        "text": "常惠",
+        "personId": "chang-hui"
+      },
+      {
+        "text": "苏武",
+        "personId": "su-wu"
+      }
+    ],
+    "route:1": [
+      {
+        "text": "张骞",
+        "personId": "zhang-qian"
+      },
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      }
+    ],
+    "route:2": [
+      {
+        "text": "张骞",
+        "personId": "zhang-qian"
+      }
+    ],
+    "route:3": [
+      {
+        "text": "傅介子",
+        "personId": "fu-jiezi"
+      }
+    ],
+    "route:4": [
+      {
+        "text": "常惠",
+        "personId": "chang-hui"
+      }
+    ],
+    "route:5": [
+      {
+        "text": "陈汤",
+        "personId": "chen-tang"
+      }
+    ],
+    "route:6": [
+      {
+        "text": "班超",
+        "personId": "ban-chao"
+      }
+    ],
+    "route:7": [
+      {
+        "text": "班超",
+        "personId": "ban-chao"
+      },
+      {
+        "text": "甘英",
+        "personId": "gan-ying"
+      }
+    ]
+  },
   "id": "chushi-xiyu",
   "status": "published",
   "name": "出使西域",
@@ -233,7 +332,30 @@
         "changan",
         "dingxiang"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "卫青",
+          "personId": "wei-qing"
+        },
+        {
+          "text": "李广",
+          "personId": "li-guang"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "汉中",
+            "kind": "place",
+            "id": "hanzhong"
+          }
+        ]
+      },
+      "aliases": [
+        "张骞",
+        "博望侯"
+      ]
     },
     {
       "id": "ban-chao",
@@ -263,7 +385,34 @@
         "luoyang",
         "jiuquan"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "班固",
+          "personId": "ban-gu"
+        },
+        {
+          "text": "窦固",
+          "personId": "dou-gu"
+        },
+        {
+          "text": "班昭",
+          "personId": "ban-zhao"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      },
+      "aliases": [
+        "仲升",
+        "定远侯"
+      ]
     },
     {
       "id": "gan-ying",
@@ -289,7 +438,30 @@
         "han"
       ],
       "gender": "male",
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "班超",
+          "personId": "ban-chao"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "东汉",
+            "kind": "era",
+            "id": "eastern-han"
+          },
+          {
+            "text": "西汉",
+            "kind": "era",
+            "id": "western-han"
+          }
+        ]
+      },
+      "aliases": [
+        "甘英"
+      ]
     },
     {
       "id": "chen-tang",
@@ -321,7 +493,38 @@
         "changan",
         "dunhuang"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "甘延寿",
+          "personId": "gan-yanshou"
+        },
+        {
+          "text": "郑吉",
+          "personId": "zheng-ji"
+        },
+        {
+          "text": "匡衡",
+          "personId": "kuang-heng"
+        },
+        {
+          "text": "王凤",
+          "personId": "wang-feng"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          }
+        ]
+      },
+      "aliases": [
+        "陈汤",
+        "陈子公"
+      ]
     },
     {
       "id": "fu-jiezi",
@@ -350,7 +553,17 @@
       "activePlaces": [
         "changan"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "霍光",
+          "personId": "huo-guang"
+        }
+      ],
+      "aliases": [
+        "傅介子",
+        "义阳侯"
+      ]
     },
     {
       "id": "chang-hui",
@@ -382,7 +595,25 @@
       "activePlaces": [
         "changan"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "苏武",
+          "personId": "su-wu"
+        },
+        {
+          "text": "霍光",
+          "personId": "huo-guang"
+        },
+        {
+          "text": "赵充国",
+          "personId": "zhao-chongguo"
+        }
+      ],
+      "aliases": [
+        "常惠",
+        "长罗侯"
+      ]
     }
   ],
   "relatedPeopleRecords": [
@@ -419,7 +650,117 @@
         "xingyang",
         "luoyang"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "汉景帝",
+          "personId": "liu-qi"
+        },
+        {
+          "text": "董仲舒",
+          "personId": "dong-zhongshu"
+        },
+        {
+          "text": "公孙弘",
+          "personId": "gongsun-hong"
+        },
+        {
+          "text": "王恢",
+          "personId": "wang-hui"
+        },
+        {
+          "text": "卫青",
+          "personId": "wei-qing"
+        },
+        {
+          "text": "霍去病",
+          "personId": "huo-qubing"
+        },
+        {
+          "text": "主父偃",
+          "personId": "zhu-fu-yan"
+        },
+        {
+          "text": "吕嘉",
+          "personId": "lv-jia"
+        },
+        {
+          "text": "李陵",
+          "personId": "li-ling"
+        },
+        {
+          "text": "司马迁",
+          "personId": "sima-qian"
+        },
+        {
+          "text": "江充",
+          "personId": "jiang-chong"
+        },
+        {
+          "text": "刘据",
+          "personId": "liu-ju"
+        },
+        {
+          "text": "卫子夫",
+          "personId": "wei-zifu"
+        },
+        {
+          "text": "田千秋",
+          "personId": "che-qian-qiu"
+        },
+        {
+          "text": "霍光",
+          "personId": "huo-guang"
+        },
+        {
+          "text": "金日磾",
+          "personId": "jin-mi-di"
+        },
+        {
+          "text": "上官桀",
+          "personId": "shangguan-jie"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "罢黜百家，表章六经",
+            "kind": "event",
+            "id": "bachu-baijia"
+          },
+          {
+            "text": "酒泉",
+            "kind": "place",
+            "id": "jiuquan"
+          },
+          {
+            "text": "漠北",
+            "kind": "place",
+            "id": "mobei"
+          },
+          {
+            "text": "置十三部刺史",
+            "kind": "event",
+            "id": "cishi-zhidu"
+          },
+          {
+            "text": "算缗告缗",
+            "kind": "event",
+            "id": "suanmin-gaomin"
+          },
+          {
+            "text": "巫蛊之祸",
+            "kind": "event",
+            "id": "wugu-zhihuo"
+          }
+        ]
+      },
+      "aliases": [
+        "刘彻",
+        "汉武帝",
+        "孝武皇帝",
+        "世宗"
+      ]
     },
     {
       "id": "su-wu",
@@ -449,7 +790,26 @@
       "activePlaces": [
         "changan"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "常惠",
+          "personId": "chang-hui"
+        },
+        {
+          "text": "李陵",
+          "personId": "li-ling"
+        },
+        {
+          "text": "霍光",
+          "personId": "huo-guang"
+        }
+      ],
+      "aliases": [
+        "苏武",
+        "苏子卿",
+        "典属国"
+      ]
     }
   ],
   "resolvedRelations": [
@@ -538,7 +898,21 @@
           "part": "卷018",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "张骞",
+            "personId": "zhang-qian"
+          }
+        ],
+        "result": [
+          {
+            "text": "张骞",
+            "personId": "zhang-qian"
+          }
+        ]
+      }
     }
   ]
 }

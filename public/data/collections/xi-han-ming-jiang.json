@@ -1,4 +1,181 @@
 {
+  "proseLinks": {
+    "body": [
+      {
+        "text": "霍去病",
+        "personId": "huo-qubing"
+      },
+      {
+        "text": "卫青",
+        "personId": "wei-qing"
+      },
+      {
+        "text": "李广",
+        "personId": "li-guang"
+      },
+      {
+        "text": "定襄",
+        "kind": "place",
+        "id": "dingxiang"
+      },
+      {
+        "text": "代郡",
+        "kind": "place",
+        "id": "daijun"
+      }
+    ],
+    "summary": [
+      {
+        "text": "卫青",
+        "personId": "wei-qing"
+      },
+      {
+        "text": "霍去病",
+        "personId": "huo-qubing"
+      },
+      {
+        "text": "李广",
+        "personId": "li-guang"
+      },
+      {
+        "text": "漠北之战",
+        "kind": "event",
+        "id": "mobei-zhizhan"
+      }
+    ],
+    "listBasis": [
+      {
+        "text": "汉武帝",
+        "personId": "liu-che"
+      },
+      {
+        "text": "漠北之战",
+        "kind": "event",
+        "id": "mobei-zhizhan"
+      },
+      {
+        "text": "西汉",
+        "kind": "era",
+        "id": "western-han"
+      }
+    ],
+    "member:wei-qing": [
+      {
+        "text": "定襄",
+        "kind": "place",
+        "id": "dingxiang"
+      },
+      {
+        "text": "漠北",
+        "kind": "place",
+        "id": "mobei"
+      }
+    ],
+    "member:huo-qubing": [
+      {
+        "text": "代郡",
+        "kind": "place",
+        "id": "daijun"
+      },
+      {
+        "text": "漠北",
+        "kind": "place",
+        "id": "mobei"
+      }
+    ],
+    "member:li-guang": [
+      {
+        "text": "卫青",
+        "personId": "wei-qing"
+      }
+    ],
+    "member:liu-che": [
+      {
+        "text": "西汉",
+        "kind": "era",
+        "id": "western-han"
+      },
+      {
+        "text": "漠北之战",
+        "kind": "event",
+        "id": "mobei-zhizhan"
+      }
+    ],
+    "route:1": [
+      {
+        "text": "汉武帝",
+        "personId": "liu-che"
+      },
+      {
+        "text": "卫青",
+        "personId": "wei-qing"
+      },
+      {
+        "text": "霍去病",
+        "personId": "huo-qubing"
+      },
+      {
+        "text": "李广",
+        "personId": "li-guang"
+      }
+    ],
+    "route:2": [
+      {
+        "text": "霍去病",
+        "personId": "huo-qubing"
+      },
+      {
+        "text": "酒泉",
+        "kind": "place",
+        "id": "jiuquan"
+      }
+    ],
+    "route:3": [
+      {
+        "text": "卫青",
+        "personId": "wei-qing"
+      },
+      {
+        "text": "李广",
+        "personId": "li-guang"
+      },
+      {
+        "text": "定襄",
+        "kind": "place",
+        "id": "dingxiang"
+      }
+    ],
+    "route:4": [
+      {
+        "text": "霍去病",
+        "personId": "huo-qubing"
+      },
+      {
+        "text": "定襄",
+        "kind": "place",
+        "id": "dingxiang"
+      },
+      {
+        "text": "代郡",
+        "kind": "place",
+        "id": "daijun"
+      }
+    ],
+    "route:5": [
+      {
+        "text": "卫青",
+        "personId": "wei-qing"
+      },
+      {
+        "text": "李广",
+        "personId": "li-guang"
+      },
+      {
+        "text": "霍去病",
+        "personId": "huo-qubing"
+      }
+    ]
+  },
   "id": "xi-han-ming-jiang",
   "status": "published",
   "name": "西汉名将",
@@ -217,7 +394,40 @@
         "dingxiang",
         "mobei"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "卫子夫",
+          "personId": "wei-zifu"
+        },
+        {
+          "text": "公孙贺",
+          "personId": "gongsun-he"
+        },
+        {
+          "text": "霍去病",
+          "personId": "huo-qubing"
+        },
+        {
+          "text": "李广",
+          "personId": "li-guang"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "定襄",
+            "kind": "place",
+            "id": "dingxiang"
+          }
+        ]
+      },
+      "aliases": [
+        "卫青",
+        "卫仲卿",
+        "长平侯",
+        "卫大将军"
+      ]
     },
     {
       "id": "huo-qubing",
@@ -248,7 +458,37 @@
       "activePlaces": [
         "hexi"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "卫青",
+          "personId": "wei-qing"
+        },
+        {
+          "text": "路博德",
+          "personId": "lu-bode"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "酒泉",
+            "kind": "place",
+            "id": "jiuquan"
+          },
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          }
+        ]
+      },
+      "aliases": [
+        "霍去病",
+        "冠军侯",
+        "骠骑将军",
+        "景桓侯"
+      ]
     },
     {
       "id": "li-guang",
@@ -280,7 +520,32 @@
         "dingxiang",
         "mobei"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "卫青",
+          "personId": "wei-qing"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "代郡",
+            "kind": "place",
+            "id": "daijun"
+          },
+          {
+            "text": "马邑之谋",
+            "kind": "event",
+            "id": "mayi-zhimou"
+          }
+        ]
+      },
+      "aliases": [
+        "李广",
+        "飞将军",
+        "李将军"
+      ]
     }
   ],
   "relatedPeopleRecords": [
@@ -317,7 +582,117 @@
         "xingyang",
         "luoyang"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "汉景帝",
+          "personId": "liu-qi"
+        },
+        {
+          "text": "董仲舒",
+          "personId": "dong-zhongshu"
+        },
+        {
+          "text": "公孙弘",
+          "personId": "gongsun-hong"
+        },
+        {
+          "text": "王恢",
+          "personId": "wang-hui"
+        },
+        {
+          "text": "卫青",
+          "personId": "wei-qing"
+        },
+        {
+          "text": "霍去病",
+          "personId": "huo-qubing"
+        },
+        {
+          "text": "主父偃",
+          "personId": "zhu-fu-yan"
+        },
+        {
+          "text": "吕嘉",
+          "personId": "lv-jia"
+        },
+        {
+          "text": "李陵",
+          "personId": "li-ling"
+        },
+        {
+          "text": "司马迁",
+          "personId": "sima-qian"
+        },
+        {
+          "text": "江充",
+          "personId": "jiang-chong"
+        },
+        {
+          "text": "刘据",
+          "personId": "liu-ju"
+        },
+        {
+          "text": "卫子夫",
+          "personId": "wei-zifu"
+        },
+        {
+          "text": "田千秋",
+          "personId": "che-qian-qiu"
+        },
+        {
+          "text": "霍光",
+          "personId": "huo-guang"
+        },
+        {
+          "text": "金日磾",
+          "personId": "jin-mi-di"
+        },
+        {
+          "text": "上官桀",
+          "personId": "shangguan-jie"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "罢黜百家，表章六经",
+            "kind": "event",
+            "id": "bachu-baijia"
+          },
+          {
+            "text": "酒泉",
+            "kind": "place",
+            "id": "jiuquan"
+          },
+          {
+            "text": "漠北",
+            "kind": "place",
+            "id": "mobei"
+          },
+          {
+            "text": "置十三部刺史",
+            "kind": "event",
+            "id": "cishi-zhidu"
+          },
+          {
+            "text": "算缗告缗",
+            "kind": "event",
+            "id": "suanmin-gaomin"
+          },
+          {
+            "text": "巫蛊之祸",
+            "kind": "event",
+            "id": "wugu-zhihuo"
+          }
+        ]
+      },
+      "aliases": [
+        "刘彻",
+        "汉武帝",
+        "孝武皇帝",
+        "世宗"
+      ]
     }
   ],
   "resolvedRelations": [
@@ -453,7 +828,15 @@
           "part": "卷百十一 衛將軍驃騎列傳",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "卫青",
+            "personId": "wei-qing"
+          }
+        ]
+      }
     },
     {
       "id": "hexi-zhizhan",
@@ -499,7 +882,27 @@
           "part": "卫青霍去病传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "霍去病",
+            "personId": "huo-qubing"
+          },
+          {
+            "text": "河西走廊",
+            "kind": "place",
+            "id": "hexi"
+          }
+        ],
+        "result": [
+          {
+            "text": "河西走廊",
+            "kind": "place",
+            "id": "hexi"
+          }
+        ]
+      }
     },
     {
       "id": "mayi-zhimou",
@@ -559,7 +962,15 @@
           "part": "卷百十 匈奴列傳",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "王恢",
+            "personId": "wang-hui"
+          }
+        ]
+      }
     },
     {
       "id": "mobei-zhizhan",
@@ -613,7 +1024,39 @@
           "part": "卫青霍去病传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "汉武帝",
+            "personId": "liu-che"
+          },
+          {
+            "text": "卫青",
+            "personId": "wei-qing"
+          },
+          {
+            "text": "霍去病",
+            "personId": "huo-qubing"
+          },
+          {
+            "text": "李广",
+            "personId": "li-guang"
+          },
+          {
+            "text": "漠北",
+            "kind": "place",
+            "id": "mobei"
+          }
+        ],
+        "result": [
+          {
+            "text": "漠北",
+            "kind": "place",
+            "id": "mobei"
+          }
+        ]
+      }
     }
   ]
 }

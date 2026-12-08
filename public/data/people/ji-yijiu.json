@@ -249,7 +249,15 @@
           "part": "周紀·幽王",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "伯服",
+            "personId": "ji-bofu"
+          }
+        ]
+      }
     },
     {
       "id": "shen-hou-yongli",
@@ -268,7 +276,15 @@
           "part": "周紀·幽王",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王子余臣",
+            "personId": "ji-yuchen"
+          }
+        ]
+      }
     },
     {
       "id": "pingwang-dongqian",
@@ -300,7 +316,20 @@
           "part": "秦本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "秦襄公",
+            "personId": "qin-xianggong"
+          },
+          {
+            "text": "平王东迁",
+            "kind": "event",
+            "id": "pingwang-dongqian"
+          }
+        ]
+      }
     },
     {
       "id": "zhouzheng-jiaozhi",
@@ -347,6 +376,48 @@
       "work": "春秋左傳正義",
       "part": "卷02·隱公三年",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "周幽王",
+      "personId": "ji-gongsheng"
+    },
+    {
+      "text": "伯服",
+      "personId": "ji-bofu"
+    },
+    {
+      "text": "褒姒",
+      "personId": "bao-si"
+    },
+    {
+      "text": "许男",
+      "personId": "xu-nan"
+    },
+    {
+      "text": "王子余臣",
+      "personId": "ji-yuchen"
+    },
+    {
+      "text": "晋文侯",
+      "personId": "ji-chou"
+    },
+    {
+      "text": "郑武公",
+      "personId": "ji-jutuo"
+    },
+    {
+      "text": "秦襄公",
+      "personId": "qin-xianggong"
+    },
+    {
+      "text": "郑庄公",
+      "personId": "ji-wusheng"
+    },
+    {
+      "text": "周桓王",
+      "personId": "ji-lin"
     }
   ]
 }

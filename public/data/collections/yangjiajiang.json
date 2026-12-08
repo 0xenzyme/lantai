@@ -1,4 +1,76 @@
 {
+  "proseLinks": {
+    "body": [
+      {
+        "text": "杨业",
+        "personId": "yang-ye"
+      }
+    ],
+    "summary": [
+      {
+        "text": "杨六郎",
+        "personId": "yang-yanzhao"
+      }
+    ],
+    "listBasis": [
+      {
+        "text": "杨业",
+        "personId": "yang-ye"
+      },
+      {
+        "text": "杨延昭",
+        "personId": "yang-yanzhao"
+      },
+      {
+        "text": "杨文广",
+        "personId": "yang-wenguang"
+      },
+      {
+        "text": "潘美",
+        "personId": "pan-mei"
+      }
+    ],
+    "member:yang-ye": [
+      {
+        "text": "潘美",
+        "personId": "pan-mei"
+      }
+    ],
+    "member:yang-yanzhao": [
+      {
+        "text": "杨业",
+        "personId": "yang-ye"
+      }
+    ],
+    "member:yang-wenguang": [
+      {
+        "text": "杨延昭",
+        "personId": "yang-yanzhao"
+      }
+    ],
+    "member:pan-mei": [
+      {
+        "text": "杨业",
+        "personId": "yang-ye"
+      }
+    ],
+    "history:0": [
+      {
+        "text": "杨业",
+        "personId": "yang-ye"
+      }
+    ],
+    "history:1": [
+      {
+        "text": "杨业",
+        "personId": "yang-ye"
+      },
+      {
+        "text": "潘美",
+        "personId": "pan-mei"
+      }
+    ]
+  },
   "id": "yangjiajiang",
   "status": "published",
   "name": "杨家将",
@@ -158,7 +230,46 @@
         "taiyuan",
         "datong"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "宋太宗",
+          "personId": "zhao-guangyi"
+        },
+        {
+          "text": "潘美",
+          "personId": "pan-mei"
+        },
+        {
+          "text": "曹彬",
+          "personId": "cao-bin"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "灭北汉",
+            "kind": "event",
+            "id": "mie-beihan"
+          },
+          {
+            "text": "雁门关",
+            "kind": "place",
+            "id": "yanmenguan"
+          },
+          {
+            "text": "雍熙北伐",
+            "kind": "event",
+            "id": "yongxi-beifa"
+          }
+        ]
+      },
+      "aliases": [
+        "杨业",
+        "杨继业",
+        "杨崇贵",
+        "杨无敌"
+      ]
     },
     {
       "id": "yang-yanzhao",
@@ -184,7 +295,17 @@
         "song"
       ],
       "gender": "male",
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "杨业",
+          "personId": "yang-ye"
+        }
+      ],
+      "aliases": [
+        "杨延朗",
+        "杨六郎"
+      ]
     },
     {
       "id": "yang-wenguang",
@@ -208,7 +329,28 @@
         "song"
       ],
       "gender": "male",
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "杨延昭",
+          "personId": "yang-yanzhao"
+        },
+        {
+          "text": "韩琦",
+          "personId": "han-qi"
+        },
+        {
+          "text": "范仲淹",
+          "personId": "fan-zhongyan"
+        },
+        {
+          "text": "狄青",
+          "personId": "di-qing"
+        }
+      ],
+      "aliases": [
+        "仲容"
+      ]
     }
   ],
   "relatedPeopleRecords": [
@@ -247,7 +389,78 @@
         "taiyuan",
         "datong"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "赵匡胤",
+          "personId": "zhao-kuangyin"
+        },
+        {
+          "text": "刘鋹",
+          "personId": "liu-chang"
+        },
+        {
+          "text": "曹彬",
+          "personId": "cao-bin"
+        },
+        {
+          "text": "李煜",
+          "personId": "li-yu-937"
+        },
+        {
+          "text": "宋太宗",
+          "personId": "zhao-guangyi"
+        },
+        {
+          "text": "杨业",
+          "personId": "yang-ye"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "陈桥兵变",
+            "kind": "event",
+            "id": "chenqiao-bingbian"
+          },
+          {
+            "text": "广州",
+            "kind": "place",
+            "id": "guangzhou"
+          },
+          {
+            "text": "灭南唐",
+            "kind": "event",
+            "id": "mie-nantang"
+          },
+          {
+            "text": "金陵",
+            "kind": "place",
+            "id": "nanjing"
+          },
+          {
+            "text": "灭北汉",
+            "kind": "event",
+            "id": "mie-beihan"
+          },
+          {
+            "text": "雍熙北伐",
+            "kind": "event",
+            "id": "yongxi-beifa"
+          },
+          {
+            "text": "雁门关",
+            "kind": "place",
+            "id": "yanmenguan"
+          }
+        ]
+      },
+      "aliases": [
+        "潘美",
+        "潘仲询",
+        "韩国公潘美",
+        "郑王潘美"
+      ]
     }
   ],
   "resolvedRelations": [

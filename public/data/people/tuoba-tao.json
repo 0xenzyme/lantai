@@ -360,7 +360,20 @@
           "part": "世祖纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "沮渠牧犍",
+            "personId": "juqu-muqian"
+          },
+          {
+            "text": "姑臧",
+            "kind": "place",
+            "id": "wuwei"
+          }
+        ]
+      }
     },
     {
       "id": "taiwu-miefo",
@@ -374,7 +387,17 @@
           "part": "世祖纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan",
+            "occurrence": 1
+          }
+        ]
+      }
     },
     {
       "id": "guabu-zhiyi",
@@ -388,7 +411,15 @@
           "part": "世祖纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘义隆",
+            "personId": "liu-yilong"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -402,5 +433,63 @@
       "part": "魏本纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "明元帝拓跋嗣",
+      "personId": "tuoba-si"
+    },
+    {
+      "text": "道武帝",
+      "personId": "tuoba-gui"
+    },
+    {
+      "text": "长孙嵩",
+      "personId": "zhangsun-song"
+    },
+    {
+      "text": "长孙翰",
+      "personId": "zhangsun-han"
+    },
+    {
+      "text": "沮渠牧犍",
+      "personId": "juqu-muqian"
+    },
+    {
+      "text": "崔浩",
+      "personId": "cui-hao"
+    },
+    {
+      "text": "宋文帝刘义隆",
+      "personId": "liu-yilong"
+    },
+    {
+      "text": "拓跋濬",
+      "personId": "tuoba-jun"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "姑臧",
+        "kind": "place",
+        "id": "wuwei"
+      },
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      },
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      },
+      {
+        "text": "国史之狱",
+        "kind": "event",
+        "id": "guoshi-zhiyu"
+      }
+    ]
+  }
 }

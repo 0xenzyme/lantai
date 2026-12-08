@@ -183,7 +183,15 @@
           "part": "卷16·武宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王守仁",
+            "personId": "wang-shouren"
+          }
+        ]
+      }
     },
     {
       "id": "fuzhu-tongzhou",
@@ -223,5 +231,32 @@
       "part": "卷102·诸王世表",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "朱权",
+      "personId": "zhu-quan"
+    },
+    {
+      "text": "刘瑾",
+      "personId": "liu-jin"
+    },
+    {
+      "text": "费宏",
+      "personId": "fei-hong"
+    },
+    {
+      "text": "王守仁",
+      "personId": "wang-shouren"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "南昌",
+        "kind": "place",
+        "id": "nanchang"
+      }
+    ]
+  }
 }

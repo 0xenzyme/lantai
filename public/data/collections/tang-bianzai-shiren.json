@@ -1,4 +1,99 @@
 {
+  "proseLinks": {
+    "body": [
+      {
+        "text": "崔颢",
+        "personId": "cui-hao-754"
+      },
+      {
+        "text": "王昌龄",
+        "personId": "wang-changling"
+      },
+      {
+        "text": "高适",
+        "personId": "gao-shi"
+      },
+      {
+        "text": "孟浩然",
+        "personId": "meng-hao-ran"
+      },
+      {
+        "text": "王翰",
+        "personId": "wang-han"
+      },
+      {
+        "text": "岑参",
+        "personId": "cen-shen"
+      },
+      {
+        "text": "潼关",
+        "kind": "place",
+        "id": "tongguan"
+      }
+    ],
+    "summary": [
+      {
+        "text": "高适",
+        "personId": "gao-shi"
+      },
+      {
+        "text": "岑参",
+        "personId": "cen-shen"
+      },
+      {
+        "text": "王昌龄",
+        "personId": "wang-changling"
+      },
+      {
+        "text": "崔颢",
+        "personId": "cui-hao-754"
+      },
+      {
+        "text": "王翰",
+        "personId": "wang-han"
+      }
+    ],
+    "listBasis": [
+      {
+        "text": "高适",
+        "personId": "gao-shi"
+      },
+      {
+        "text": "王昌龄",
+        "personId": "wang-changling"
+      },
+      {
+        "text": "崔颢",
+        "personId": "cui-hao-754"
+      },
+      {
+        "text": "岑参",
+        "personId": "cen-shen"
+      },
+      {
+        "text": "王翰",
+        "personId": "wang-han"
+      }
+    ],
+    "member:meng-hao-ran": [
+      {
+        "text": "孟浩然",
+        "personId": "meng-hao-ran"
+      },
+      {
+        "text": "崔颢",
+        "personId": "cui-hao-754"
+      },
+      {
+        "text": "王昌龄",
+        "personId": "wang-changling"
+      },
+      {
+        "text": "高适",
+        "personId": "gao-shi"
+      }
+    ]
+  },
   "id": "tang-bianzai-shiren",
   "status": "published",
   "name": "唐代边塞诗人",
@@ -165,7 +260,66 @@
         "chengdu",
         "yangzhou"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "李白",
+          "personId": "li-bai"
+        },
+        {
+          "text": "杜甫",
+          "personId": "du-fu"
+        },
+        {
+          "text": "哥舒翰",
+          "personId": "ge-shu-han"
+        },
+        {
+          "text": "唐玄宗",
+          "personId": "li-long-ji"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang",
+            "occurrence": 1
+          },
+          {
+            "text": "安史之乱",
+            "kind": "event",
+            "id": "anshi-zhiluan"
+          },
+          {
+            "text": "潼关",
+            "kind": "place",
+            "id": "tongguan"
+          },
+          {
+            "text": "成都",
+            "kind": "place",
+            "id": "chengdu"
+          },
+          {
+            "text": "扬州",
+            "kind": "place",
+            "id": "yangzhou"
+          },
+          {
+            "text": "江陵",
+            "kind": "place",
+            "id": "jiangling"
+          }
+        ]
+      },
+      "aliases": [
+        "高适",
+        "高达夫",
+        "高常侍",
+        "渤海公"
+      ]
     },
     {
       "id": "cen-shen",
@@ -191,7 +345,19 @@
         "tang"
       ],
       "gender": "male",
-      "lane": ""
+      "lane": "",
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "东汉",
+            "kind": "era",
+            "id": "eastern-han"
+          }
+        ]
+      },
+      "aliases": [
+        "岑参"
+      ]
     },
     {
       "id": "wang-changling",
@@ -222,7 +388,18 @@
         "xingyang",
         "xiangyang"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "崔颢",
+          "personId": "cui-hao-754"
+        }
+      ],
+      "aliases": [
+        "王昌龄",
+        "王少伯",
+        "王江宁"
+      ]
     },
     {
       "id": "wang-han",
@@ -245,7 +422,19 @@
         "tang"
       ],
       "gender": "male",
-      "lane": ""
+      "lane": "",
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "晋阳",
+            "kind": "place",
+            "id": "taiyuan"
+          }
+        ]
+      },
+      "aliases": [
+        "王翰"
+      ]
     },
     {
       "id": "cui-hao-754",
@@ -269,7 +458,20 @@
         "tang"
       ],
       "gender": "male",
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "王昌龄",
+          "personId": "wang-changling"
+        },
+        {
+          "text": "高适",
+          "personId": "gao-shi"
+        }
+      ],
+      "aliases": [
+        "崔颢"
+      ]
     }
   ],
   "relatedPeopleRecords": [
@@ -307,7 +509,44 @@
         "changan",
         "jiangling"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "李白",
+          "personId": "li-bai"
+        },
+        {
+          "text": "王维",
+          "personId": "wang-wei"
+        },
+        {
+          "text": "唐玄宗",
+          "personId": "li-long-ji"
+        },
+        {
+          "text": "王昌龄",
+          "personId": "wang-changling"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "襄阳",
+            "kind": "place",
+            "id": "xiangyang"
+          },
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          }
+        ]
+      },
+      "aliases": [
+        "孟浩然",
+        "孟襄阳",
+        "鹿门处士"
+      ]
     }
   ],
   "resolvedRelations": [
@@ -424,7 +663,52 @@
           "part": "卷二百一十七至二百二十三",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "安禄山",
+            "personId": "an-lu-shan"
+          },
+          {
+            "text": "哥舒翰",
+            "personId": "ge-shu-han"
+          },
+          {
+            "text": "张巡",
+            "personId": "zhang-xun"
+          },
+          {
+            "text": "史思明",
+            "personId": "shi-si-ming"
+          },
+          {
+            "text": "潼关",
+            "kind": "place",
+            "id": "tongguan"
+          },
+          {
+            "text": "灵武",
+            "kind": "place",
+            "id": "lingwu"
+          },
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          },
+          {
+            "text": "唐朝",
+            "kind": "era",
+            "id": "tang"
+          }
+        ]
+      }
     },
     {
       "id": "anxi-duhufu",
@@ -511,7 +795,15 @@
           "part": "卷207·长安二年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "武则天",
+            "personId": "wu-zetian"
+          }
+        ]
+      }
     }
   ]
 }

@@ -146,7 +146,15 @@
           "part": "卷三百一十一·列传第七十·张士逊",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "赵祯",
+            "personId": "zhao-zhen"
+          }
+        ]
+      }
     },
     {
       "id": "shou-xiang",
@@ -176,7 +184,16 @@
           "part": "卷三百一十一·列传第七十·张士逊",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "西夏",
+            "kind": "era",
+            "id": "xixia"
+          }
+        ]
+      }
     },
     {
       "id": "hong-wenyi",
@@ -204,6 +221,20 @@
       "work": "宋史",
       "part": "卷十一·本纪第十一·仁宗三",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "赵祯",
+      "personId": "zhao-zhen"
+    },
+    {
+      "text": "吕夷简",
+      "personId": "lv-yijian"
+    },
+    {
+      "text": "陈尧佐",
+      "personId": "chen-yaozuo"
     }
   ]
 }

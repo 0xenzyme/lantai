@@ -43,20 +43,70 @@ export function TimelinePage() {
             <p>中国历史年表 · 以人物、战事、事件贯通时代脉络</p>
           </div>
           <div className="lt-timeline-hero-actions">
-            <button type="button" className="lt-hero-button" data-export="png">
-              导出 PNG
+            <button type="button" className="lt-hero-button lt-timeline-copy" data-timeline-copy disabled>
+              复制链接
             </button>
-            <button type="button" className="lt-hero-button" data-export="svg">
-              导出 SVG
+            <button
+              type="button"
+              className="lt-hero-button lt-export-toggle"
+              aria-controls="timeline-export-formats"
+              aria-expanded="false"
+            >
+              导出
+              <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path
+                  d="m4 6 4 4 4-4"
+                  stroke="currentColor"
+                  strokeWidth="1.5"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                />
+              </svg>
             </button>
+            <div className="lt-export-formats" id="timeline-export-formats" role="group" aria-label="导出年表">
+              <button type="button" className="lt-hero-button" data-export="png">
+                导出 PNG
+              </button>
+              <button type="button" className="lt-hero-button" data-export="svg">
+                导出 SVG
+              </button>
+            </div>
           </div>
         </div>
       </header>
-      <a className="lt-skip-link" href="#timeline-tools" data-timeline-only>
+      <dialog className="lt-header-dialog lt-timeline-share-dialog" aria-labelledby="timeline-share-title">
+        <div className="lt-header-dialog-head">
+          <h2 id="timeline-share-title">复制年表链接</h2>
+          <form method="dialog">
+            <button className="lt-icon-button" aria-label="关闭复制年表链接">
+              ×
+            </button>
+          </form>
+        </div>
+        <label htmlFor="timeline-share-url">请手动复制下方链接。</label>
+        <input id="timeline-share-url" type="text" readOnly spellCheck={false} />
+      </dialog>
+      <a
+        className="lt-skip-link"
+        href="#timeline-tools"
+        data-timeline-only
+        onClick={(event) => {
+          event.preventDefault();
+          const toggle = document.getElementById('btn-filter-toggle');
+          if (toggle?.getClientRects().length) toggle.focus();
+          else document.getElementById('search')?.focus();
+        }}
+      >
         跳到年表工具
       </a>
       <div className="lt-workspace" data-timeline-only>
         <aside className="lt-timeline-filters" id="lane-panel" aria-label="年表分类与筛选">
+          <div className="lt-filter-drawer-head">
+            <strong>年表筛选</strong>
+            <button type="button" id="btn-filter-close">
+              完成
+            </button>
+          </div>
           <div id="timeline-tools">
             <div className="search lt-timeline-search" id="timeline-search-box">
               <label className="sr-only" htmlFor="search">
@@ -66,13 +116,11 @@ export function TimelinePage() {
                 className="search-input"
                 id="search"
                 type="search"
-                placeholder="搜索当前年表…"
+                placeholder="查找人物或事件…"
                 autoComplete="off"
-                role="combobox"
-                aria-expanded="false"
                 aria-controls="search-results"
               />
-              <div className="search-results" id="search-results" role="listbox" aria-label="搜索结果" hidden />
+              <div className="search-results" id="search-results" role="group" aria-label="年表搜索结果" hidden />
             </div>
             <section className="lt-filter-group" aria-labelledby="filter-groups-title">
               <h2 id="filter-groups-title">分类</h2>
@@ -101,10 +149,10 @@ export function TimelinePage() {
               </div>
               <div id="lane-list" />
             </section>
-            <div className="chips lt-filter-group" id="chips" role="group" aria-label="快捷筛选">
-              <h2>快捷筛选</h2>
+            <div className="chips lt-filter-group" id="chips" role="group" aria-labelledby="highlight-heading">
+              <h2 id="highlight-heading">高亮显示</h2>
               <div className="lt-chip-row">
-                <button type="button" className="chip on" data-filter="all" title="显示全部条目">
+                <button type="button" className="chip on" data-filter="all" title="取消高亮">
                   全部
                 </button>
                 <button type="button" className="chip" data-filter="military" title="只高亮战事类事件">
@@ -120,9 +168,15 @@ export function TimelinePage() {
                   女性
                 </button>
               </div>
+              <p id="highlight-result" role="status" hidden />
             </div>
             <div id="lane-chapters" />
-            <button type="button" className="lt-filter-reset" id="btn-reset-filters">
+            <button
+              type="button"
+              className="lt-filter-reset"
+              id="btn-reset-filters"
+              title="恢复当前年表的全部分类，保留时间窗"
+            >
               重置筛选
             </button>
           </div>
@@ -141,17 +195,33 @@ export function TimelinePage() {
             </button>
             <div className="lt-dynasty-head-text" id="topic-head" aria-live="polite" />
           </div>
+          <div className="lt-timeline-load-notice" id="timeline-load-notice" hidden>
+            <span role="status" />
+            <button type="button">重试</button>
+          </div>
           <div id="stage">
             <canvas
               id="chart"
               tabIndex={0}
               role="img"
-              aria-label="历史时间轴。使用左右方向键平移，加减键缩放；也可打开当前时间窗实体列表选择对象。"
+              aria-label="历史时间轴。使用左右方向键平移，加减键缩放；也可打开当前时间窗内的人物与事件列表选择对象。"
               aria-describedby="timeline-description"
             />
             <div className="lt-focus-pill" id="focus-pill" hidden aria-live="polite">
               <span className="lt-focus-pill-icon" aria-hidden="true">
-                🎯
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="1.75"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                >
+                  <circle cx="12" cy="12" r="8" />
+                  <circle cx="12" cy="12" r="2.5" fill="currentColor" stroke="none" />
+                </svg>
               </span>
               <span className="lt-focus-pill-text" id="focus-pill-text" />
               <button
@@ -167,18 +237,9 @@ export function TimelinePage() {
               </button>
             </div>
             <div className="lt-gesture-hint" id="gesture-hint" hidden aria-hidden="true">
-              <p className="lt-gesture-hint-title">开始探索</p>
-              <ul>
-                <li>
-                  <strong>滚轮</strong>缩放时间窗
-                </li>
-                <li>
-                  <strong>拖动</strong>平移年代
-                </li>
-                <li>
-                  <strong>点击</strong>查看人物或事件
-                </li>
-              </ul>
+              {typeof window !== 'undefined' && window.matchMedia('(pointer: coarse)').matches
+                ? '拖动平移 · 双指缩放 · 轻点查看详情'
+                : '拖动平移 · 滚轮缩放 · 点击查看详情'}
             </div>
           </div>
           <div className="lt-timeline-statusbar">
@@ -197,25 +258,36 @@ export function TimelinePage() {
               </span>
             </div>
             <p className="hint" id="hint">
-              滚轮缩放 · 拖动平移 · 点击选中，再点取消
+              {typeof window !== 'undefined' && window.matchMedia('(pointer: coarse)').matches
+                ? '双指捏合缩放 · 拖动平移 · 轻点选中，再点取消'
+                : '滚轮缩放 · 拖动平移 · 点击选中，再点取消'}
             </p>
             <details
               className="timeline-accessible-entities"
               id="timeline-accessible-entities"
-              aria-label="当前时间窗实体"
+              aria-label="当前时间窗内的人物与事件"
             >
-              <summary>实体列表</summary>
+              <summary>人物与事件</summary>
               <ul id="timeline-entity-list" />
             </details>
             <div className="lt-zoom" role="group" aria-label="视图控制">
-              <button type="button" className="tool" id="btn-reset" title="回到当前视图的全览位置">
-                复位
+              <button
+                type="button"
+                className="tool lt-strip-toggle"
+                id="btn-strip"
+                aria-pressed="false"
+                title="在画布底部展开或收起事件条"
+              >
+                事件条
+              </button>
+              <button type="button" className="tool" id="btn-reset" title="清除筛选并回到人物年表的全览位置">
+                全部重置
               </button>
               <button type="button" className="tool" id="zoom-out" aria-label="缩小">
                 −
               </button>
               <span className="lt-zoom-level" id="zoom-level" aria-live="off">
-                100%
+                视窗
               </span>
               <button type="button" className="tool" id="zoom-in" aria-label="放大">
                 +
@@ -229,12 +301,6 @@ export function TimelinePage() {
           </button>
           <div id="card-body" />
           <div id="card-actions" />
-          <p className="lt-detail-empty" id="detail-empty">
-            <span className="lt-detail-empty-seal" aria-hidden="true">
-              兰台
-            </span>
-            选择人物或事件，在这里查看预览。
-          </p>
         </aside>
       </div>
       <nav className="lt-dynasty-band" id="dynasty-band" data-timeline-only aria-label="朝代导航">
@@ -247,7 +313,7 @@ export function TimelinePage() {
         </button>
       </nav>
       <p className="sr-only" id="timeline-description" data-timeline-only>
-        人物与事件共用时间坐标。当前时间窗实体列表提供不依赖指针的选择入口。
+        人物与事件共用时间坐标。当前时间窗内的人物与事件列表提供不依赖指针的选择入口。
       </p>
       <div className="lt-legacy-controls" data-timeline-only hidden aria-hidden="true">
         <header className="topbar" id="topbar">
@@ -277,9 +343,6 @@ export function TimelinePage() {
             </button>
           </div>
         </header>
-        <button type="button" className="strip-toggle" id="strip-toggle" aria-expanded="false">
-          事件条 ▾
-        </button>
         <div className="ribbon">
           <canvas id="ribbon-canvas" aria-hidden="true" />
         </div>

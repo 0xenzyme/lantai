@@ -138,7 +138,15 @@
           "part": "卷008",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "项梁",
+            "personId": "xiang-liang"
+          }
+        ]
+      }
     },
     {
       "id": "mo-jiang",
@@ -153,7 +161,19 @@
           "part": "卷007·项羽本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "项羽",
+            "personId": "xiang-yu"
+          },
+          {
+            "text": "宋义",
+            "personId": "song-yi"
+          }
+        ]
+      }
     },
     {
       "id": "hongmen-yan",
@@ -167,7 +187,15 @@
           "part": "卷007·项羽本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "项羽",
+            "personId": "xiang-yu"
+          }
+        ]
+      }
     },
     {
       "id": "ying-yang",
@@ -187,7 +215,24 @@
           "part": "卷031·陈胜项籍传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "项羽",
+            "personId": "xiang-yu"
+          },
+          {
+            "text": "陈平",
+            "personId": "chen-ping"
+          },
+          {
+            "text": "荥阳",
+            "kind": "place",
+            "id": "xingyang"
+          }
+        ]
+      }
     },
     {
       "id": "gui-zu",
@@ -240,5 +285,46 @@
       "part": "卷010",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "项梁",
+      "personId": "xiang-liang"
+    },
+    {
+      "text": "项羽",
+      "personId": "xiang-yu"
+    },
+    {
+      "text": "宋义",
+      "personId": "song-yi"
+    },
+    {
+      "text": "张良",
+      "personId": "zhang-liang"
+    },
+    {
+      "text": "陈平",
+      "personId": "chen-ping"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "巨鹿",
+        "kind": "place",
+        "id": "julu"
+      },
+      {
+        "text": "咸阳",
+        "kind": "place",
+        "id": "xianyang"
+      },
+      {
+        "text": "荥阳",
+        "kind": "place",
+        "id": "xingyang"
+      }
+    ]
+  }
 }

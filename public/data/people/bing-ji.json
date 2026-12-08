@@ -176,7 +176,19 @@
           "part": "卷074·魏相丙吉传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "霍光",
+            "personId": "huo-guang"
+          },
+          {
+            "text": "张安世",
+            "personId": "zhang-an-shi"
+          }
+        ]
+      }
     },
     {
       "id": "feng-boyang",
@@ -207,7 +219,15 @@
           "part": "卷074·魏相丙吉传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "魏相",
+            "personId": "wei-xiang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -215,6 +235,20 @@
       "work": "汉书",
       "part": "卷074·魏相丙吉传",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "霍光",
+      "personId": "huo-guang"
+    },
+    {
+      "text": "张安世",
+      "personId": "zhang-an-shi"
+    },
+    {
+      "text": "魏相",
+      "personId": "wei-xiang"
     }
   ]
 }

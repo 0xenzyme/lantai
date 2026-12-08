@@ -107,7 +107,16 @@
           "part": "卷312·四川土司二·永宁宣抚司",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "成都",
+            "kind": "place",
+            "id": "chengdu"
+          }
+        ]
+      }
     },
     {
       "id": "shi-yongning-tou-shuixi",
@@ -126,7 +135,15 @@
           "part": "卷312·四川土司二·永宁宣抚司",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "安邦彦",
+            "personId": "an-bangyan-1629"
+          }
+        ]
+      }
     },
     {
       "id": "taohongba-mo",
@@ -174,5 +191,20 @@
       "part": "卷312·四川土司二·永宁宣抚司",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "安邦彦",
+      "personId": "an-bangyan-1629"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "成都",
+        "kind": "place",
+        "id": "chengdu"
+      }
+    ]
+  }
 }

@@ -173,7 +173,19 @@
           "part": "成帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "温峤",
+            "personId": "wen-qiao"
+          },
+          {
+            "text": "苏峻",
+            "personId": "su-jun"
+          }
+        ]
+      }
     },
     {
       "id": "guo-mo-rebellion",
@@ -221,5 +233,64 @@
       "part": "陶侃传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "张昌",
+      "personId": "zhang-chang"
+    },
+    {
+      "text": "杜弢",
+      "personId": "du-tao"
+    },
+    {
+      "text": "周访",
+      "personId": "zhou-fang"
+    },
+    {
+      "text": "王敦",
+      "personId": "wang-dun"
+    },
+    {
+      "text": "苏峻",
+      "personId": "su-jun"
+    },
+    {
+      "text": "温峤",
+      "personId": "wen-qiao"
+    },
+    {
+      "text": "庾亮",
+      "personId": "yu-liang"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      },
+      {
+        "text": "襄阳",
+        "kind": "place",
+        "id": "xiangyang"
+      },
+      {
+        "text": "武昌",
+        "kind": "place",
+        "id": "wuchang"
+      },
+      {
+        "text": "长沙",
+        "kind": "place",
+        "id": "changsha"
+      },
+      {
+        "text": "苏峻之乱",
+        "kind": "event",
+        "id": "sujun-zhiluan"
+      }
+    ]
+  }
 }

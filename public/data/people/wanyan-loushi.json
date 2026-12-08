@@ -180,7 +180,15 @@
           "part": "卷三·太宗纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "张浚",
+            "personId": "zhang-jun"
+          }
+        ]
+      }
     },
     {
       "id": "loushi-zhuifeng",
@@ -213,5 +221,20 @@
       "part": "卷三·太宗纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "张浚",
+      "personId": "zhang-jun"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

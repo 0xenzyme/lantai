@@ -161,7 +161,15 @@
           "part": "卷三百六十六·吴玠传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "完颜宗弼",
+            "personId": "wanyan-zongbi"
+          }
+        ]
+      }
     },
     {
       "id": "xianrenguan-zhizhan",
@@ -209,5 +217,43 @@
       "part": "卷一百一十至卷一百二十二",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "张浚",
+      "personId": "zhang-jun"
+    },
+    {
+      "text": "完颜宗弼",
+      "personId": "wanyan-zongbi"
+    },
+    {
+      "text": "吴璘",
+      "personId": "wu-lin"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "西夏",
+        "kind": "era",
+        "id": "xixia"
+      },
+      {
+        "text": "靖康之变",
+        "kind": "event",
+        "id": "jingkang-zhibian"
+      },
+      {
+        "text": "凤翔",
+        "kind": "place",
+        "id": "fengxiang"
+      },
+      {
+        "text": "汉中",
+        "kind": "place",
+        "id": "hanzhong"
+      }
+    ]
+  }
 }

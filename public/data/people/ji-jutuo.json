@@ -84,7 +84,15 @@
           "part": "郑世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "郑桓公",
+            "personId": "ji-you"
+          }
+        ]
+      }
     },
     {
       "id": "fu-pingwang-dongqian",
@@ -97,7 +105,15 @@
           "part": "卷10·晉語四",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "晋文侯",
+            "personId": "ji-chou"
+          }
+        ]
+      }
     },
     {
       "id": "wei-pingwang-qingshi",
@@ -158,6 +174,16 @@
       "work": "春秋左傳正義",
       "part": "卷08·莊公二十一年传注",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "郑桓公",
+      "personId": "ji-you"
+    },
+    {
+      "text": "晋文侯",
+      "personId": "ji-chou"
     }
   ]
 }

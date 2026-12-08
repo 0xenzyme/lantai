@@ -155,7 +155,15 @@
           "part": "楚世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "黄歇",
+            "personId": "huang-xie"
+          }
+        ]
+      }
     },
     {
       "id": "chukao-souchun",
@@ -168,7 +176,16 @@
           "part": "楚世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "寿春",
+            "kind": "place",
+            "id": "shouchun"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -187,5 +204,29 @@
       "part": "卷006",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "黄歇",
+      "personId": "huang-xie"
+    },
+    {
+      "text": "秦昭王",
+      "personId": "ying-ji"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "邯郸",
+        "kind": "place",
+        "id": "handan"
+      },
+      {
+        "text": "寿春",
+        "kind": "place",
+        "id": "shouchun"
+      }
+    ]
+  }
 }

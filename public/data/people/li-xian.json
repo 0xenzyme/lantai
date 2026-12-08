@@ -356,7 +356,15 @@
           "part": "卷7·本纪第七 中宗",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "张柬之",
+            "personId": "zhang-jian-zhi"
+          }
+        ]
+      }
     },
     {
       "id": "jinglong-si",
@@ -393,5 +401,40 @@
       "part": "卷7·本纪第七 中宗",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "裴炎",
+      "personId": "pei-yan"
+    },
+    {
+      "text": "张柬之",
+      "personId": "zhang-jian-zhi"
+    },
+    {
+      "text": "崔玄暐",
+      "personId": "cui-xuanwei"
+    },
+    {
+      "text": "敬晖",
+      "personId": "jing-hui"
+    },
+    {
+      "text": "桓彦范",
+      "personId": "huan-yanfan"
+    },
+    {
+      "text": "袁恕己",
+      "personId": "yuan-shuji"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      }
+    ]
+  }
 }

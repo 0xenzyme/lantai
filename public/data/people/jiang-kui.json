@@ -149,7 +149,16 @@
           "part": "卷四百四十二·姜夔传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "扬州",
+            "kind": "place",
+            "id": "yangzhou"
+          }
+        ]
+      }
     },
     {
       "id": "jiang-kui-shihu",
@@ -164,7 +173,15 @@
           "part": "卷四百四十二·姜夔传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "石湖居士",
+            "personId": "fan-chengda"
+          }
+        ]
+      }
     },
     {
       "id": "jiang-kui-qinzheng",
@@ -201,5 +218,33 @@
       "part": "卷二十·姜白石",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "石湖居士",
+      "personId": "fan-chengda"
+    },
+    {
+      "text": "辛弃疾",
+      "personId": "xin-qiji"
+    },
+    {
+      "text": "杨万里",
+      "personId": "yang-wanli"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "扬州",
+        "kind": "place",
+        "id": "yangzhou"
+      },
+      {
+        "text": "苏州",
+        "kind": "place",
+        "id": "suzhou"
+      }
+    ]
+  }
 }

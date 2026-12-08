@@ -191,7 +191,16 @@
           "part": "卷16·仁宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "军机处",
+            "kind": "concept",
+            "id": "junjichu-zouzhe"
+          }
+        ]
+      }
     },
     {
       "id": "jia-qing-zhu-heshen",
@@ -219,7 +228,19 @@
           "part": "卷16·仁宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "林清",
+            "personId": "lin-qing"
+          },
+          {
+            "text": "杨遇春",
+            "personId": "yang-yu-chun"
+          }
+        ]
+      }
     },
     {
       "id": "jia-qing-haijiao-caiqian",
@@ -233,7 +254,15 @@
           "part": "卷16·仁宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "蔡牵",
+            "personId": "cai-qian"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -242,5 +271,32 @@
       "part": "仁宗本纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "杨遇春",
+      "personId": "yang-yu-chun"
+    },
+    {
+      "text": "旻宁",
+      "personId": "dao-guang"
+    },
+    {
+      "text": "林清",
+      "personId": "lin-qing"
+    },
+    {
+      "text": "蔡牵",
+      "personId": "cai-qian"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "军机处",
+        "kind": "concept",
+        "id": "junjichu-zouzhe"
+      }
+    ]
+  }
 }

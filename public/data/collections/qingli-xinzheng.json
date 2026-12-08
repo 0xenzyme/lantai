@@ -1,4 +1,74 @@
 {
+  "proseLinks": {
+    "body": [
+      {
+        "text": "韩琦",
+        "personId": "han-qi"
+      },
+      {
+        "text": "范仲淹",
+        "personId": "fan-zhongyan"
+      },
+      {
+        "text": "富弼",
+        "personId": "fu-bi"
+      },
+      {
+        "text": "欧阳修",
+        "personId": "ou-yangxiu"
+      },
+      {
+        "text": "熙宁变法",
+        "kind": "event",
+        "id": "xining-bianfa"
+      }
+    ],
+    "summary": [
+      {
+        "text": "范仲淹",
+        "personId": "fan-zhongyan"
+      }
+    ],
+    "listBasis": [
+      {
+        "text": "范仲淹",
+        "personId": "fan-zhongyan"
+      },
+      {
+        "text": "富弼",
+        "personId": "fu-bi"
+      },
+      {
+        "text": "韩琦",
+        "personId": "han-qi"
+      },
+      {
+        "text": "欧阳修",
+        "personId": "ou-yangxiu"
+      },
+      {
+        "text": "宋仁宗",
+        "personId": "zhao-zhen"
+      }
+    ],
+    "member:han-qi": [
+      {
+        "text": "范仲淹",
+        "personId": "fan-zhongyan"
+      },
+      {
+        "text": "西夏",
+        "kind": "era",
+        "id": "xixia"
+      }
+    ],
+    "member:zhao-zhen": [
+      {
+        "text": "宋仁宗",
+        "personId": "zhao-zhen"
+      }
+    ]
+  },
   "id": "qingli-xinzheng",
   "status": "published",
   "name": "庆历新政",
@@ -126,7 +196,53 @@
         "hangzhou",
         "xuzhou"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "吕夷简",
+          "personId": "lv-yijian"
+        },
+        {
+          "text": "李元昊",
+          "personId": "li-yuanhao"
+        },
+        {
+          "text": "韩琦",
+          "personId": "han-qi"
+        },
+        {
+          "text": "宋仁宗",
+          "personId": "zhao-zhen"
+        },
+        {
+          "text": "富弼",
+          "personId": "fu-bi"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "西夏",
+            "kind": "era",
+            "id": "xixia"
+          },
+          {
+            "text": "姑苏",
+            "kind": "place",
+            "id": "suzhou"
+          },
+          {
+            "text": "徐州",
+            "kind": "place",
+            "id": "xuzhou"
+          }
+        ]
+      },
+      "aliases": [
+        "范仲淹",
+        "范希文",
+        "范文正"
+      ]
     },
     {
       "id": "fu-bi",
@@ -161,7 +277,63 @@
         "kaifeng",
         "luoyang"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "范仲淹",
+          "personId": "fan-zhongyan"
+        },
+        {
+          "text": "晏殊",
+          "personId": "yan-shu"
+        },
+        {
+          "text": "刘六符",
+          "personId": "liu-liufu"
+        },
+        {
+          "text": "韩琦",
+          "personId": "han-qi"
+        },
+        {
+          "text": "文彦博",
+          "personId": "wen-yanbo"
+        },
+        {
+          "text": "王安石",
+          "personId": "wang-anshi"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          },
+          {
+            "text": "西夏",
+            "kind": "era",
+            "id": "xixia"
+          },
+          {
+            "text": "庆历新政",
+            "kind": "event",
+            "id": "qingli-xinzheng"
+          },
+          {
+            "text": "青苗法",
+            "kind": "concept",
+            "id": "qingmiao-yifa"
+          }
+        ]
+      },
+      "aliases": [
+        "富弼",
+        "富彦国",
+        "富郑公",
+        "富文忠"
+      ]
     },
     {
       "id": "han-qi",
@@ -196,7 +368,73 @@
         "yangzhou",
         "taiyuan"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "范仲淹",
+          "personId": "fan-zhongyan"
+        },
+        {
+          "text": "富弼",
+          "personId": "fu-bi"
+        },
+        {
+          "text": "宋英宗",
+          "personId": "zhao-shu"
+        },
+        {
+          "text": "宋神宗",
+          "personId": "zhao-xu"
+        },
+        {
+          "text": "王安石",
+          "personId": "wang-anshi"
+        },
+        {
+          "text": "欧阳修",
+          "personId": "ou-yangxiu"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "西夏",
+            "kind": "era",
+            "id": "xixia"
+          },
+          {
+            "text": "庆历新政",
+            "kind": "event",
+            "id": "qingli-xinzheng"
+          },
+          {
+            "text": "扬州",
+            "kind": "place",
+            "id": "yangzhou"
+          },
+          {
+            "text": "熙宁变法",
+            "kind": "event",
+            "id": "xining-bianfa"
+          },
+          {
+            "text": "青苗法",
+            "kind": "concept",
+            "id": "qingmiao-yifa"
+          },
+          {
+            "text": "北京",
+            "kind": "place",
+            "id": "beijing"
+          }
+        ]
+      },
+      "aliases": [
+        "韩琦",
+        "韩稚圭",
+        "韩魏公",
+        "韩忠献"
+      ]
     },
     {
       "id": "ou-yangxiu",
@@ -233,7 +471,64 @@
         "yangzhou",
         "shangqiu"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "梅尧臣",
+          "personId": "mei-yaochen"
+        },
+        {
+          "text": "范仲淹",
+          "personId": "fan-zhongyan"
+        },
+        {
+          "text": "韩琦",
+          "personId": "han-qi"
+        },
+        {
+          "text": "富弼",
+          "personId": "fu-bi"
+        },
+        {
+          "text": "苏轼",
+          "personId": "su-shi"
+        },
+        {
+          "text": "曾巩",
+          "personId": "zeng-gong"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          },
+          {
+            "text": "夷陵",
+            "kind": "place",
+            "id": "yiling"
+          },
+          {
+            "text": "庆历新政",
+            "kind": "event",
+            "id": "qingli-xinzheng"
+          },
+          {
+            "text": "青苗法",
+            "kind": "concept",
+            "id": "qingmiao-yifa"
+          }
+        ]
+      },
+      "aliases": [
+        "欧阳修",
+        "欧阳永叔",
+        "醉翁",
+        "六一居士",
+        "欧阳文忠"
+      ]
     }
   ],
   "relatedPeopleRecords": [
@@ -267,7 +562,69 @@
       "activePlaces": [
         "kaifeng"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "宋真宗",
+          "personId": "zhao-hen"
+        },
+        {
+          "text": "吕夷简",
+          "personId": "lv-yijian"
+        },
+        {
+          "text": "范仲淹",
+          "personId": "fan-zhongyan"
+        },
+        {
+          "text": "欧阳修",
+          "personId": "ou-yangxiu"
+        },
+        {
+          "text": "蔡襄",
+          "personId": "cai-xiang"
+        },
+        {
+          "text": "李元昊",
+          "personId": "li-yuanhao"
+        },
+        {
+          "text": "韩琦",
+          "personId": "han-qi"
+        },
+        {
+          "text": "富弼",
+          "personId": "fu-bi"
+        },
+        {
+          "text": "包拯",
+          "personId": "bao-zheng"
+        },
+        {
+          "text": "宋英宗",
+          "personId": "zhao-shu"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "益州交子务",
+            "kind": "concept",
+            "id": "jiaozi-baiyin"
+          },
+          {
+            "text": "西夏",
+            "kind": "era",
+            "id": "xixia"
+          }
+        ]
+      },
+      "aliases": [
+        "赵祯",
+        "宋仁宗",
+        "赵受益",
+        "仁宗皇帝"
+      ]
     }
   ],
   "resolvedRelations": [
@@ -439,7 +796,19 @@
           "part": "卷十一",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "范仲淹",
+            "personId": "fan-zhongyan"
+          },
+          {
+            "text": "富弼",
+            "personId": "fu-bi"
+          }
+        ]
+      }
     }
   ]
 }

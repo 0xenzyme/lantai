@@ -61,7 +61,12 @@ function commandCheck(): void {
   const polityIds = vocabIds('polities.json');
   const placeIds = vocabIds('places.json');
 
-  for (const file of publishedPersonMarkdown(files)) {
+  const publishedFiles = publishedPersonMarkdown(files);
+  const publishedPeople = new Set([
+    ...jsonIds,
+    ...publishedFiles.flatMap((file) => (file.person ? [file.person.id] : [])),
+  ]);
+  for (const file of publishedFiles) {
     if (!file.person) continue;
     if (jsonIds.has(file.person.id)) {
       messages.push({
@@ -70,7 +75,7 @@ function commandCheck(): void {
         message: `与 pipeline/registry/people/${file.person.id}.json 重复`,
       });
     }
-    messages.push(...lintRegistryPerson(file.person, categoryIds, polityIds, file.path, placeIds));
+    messages.push(...lintRegistryPerson(file.person, categoryIds, polityIds, file.path, placeIds, publishedPeople));
   }
 
   const warnings = messages.filter((item) => item.level === 'warning');
@@ -80,7 +85,7 @@ function commandCheck(): void {
     console.error(errors.map((item) => `error ${item.path}: ${item.message}`).join('\n'));
     process.exit(1);
   }
-  const published = publishedPersonMarkdown(files).length;
+  const published = publishedFiles.length;
   const indexes = topics.filter((topic) => existsSync(join(contentRoot, topic.id))).length;
   console.log(`people check passed：模板 2，索引 ${indexes}，待编译人物 ${published}`);
 }

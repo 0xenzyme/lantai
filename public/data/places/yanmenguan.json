@@ -80,7 +80,19 @@
           "note": "由小陘至雁門北口，南向背擊之，契丹大敗",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "杨业",
+            "personId": "yang-ye"
+          },
+          {
+            "text": "潘美",
+            "personId": "pan-mei"
+          }
+        ]
+      }
     }
   ],
   "people": [
@@ -122,6 +134,17 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "wudai",
+        "liao",
+        "song"
+      ],
+      "aliases": [
+        "潘美",
+        "潘仲询",
+        "韩国公潘美",
+        "郑王潘美"
+      ],
       "roles": [
         "event"
       ],
@@ -162,6 +185,17 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "wudai",
+        "liao",
+        "song"
+      ],
+      "aliases": [
+        "杨业",
+        "杨继业",
+        "杨崇贵",
+        "杨无敌"
+      ],
       "roles": [
         "event",
         "experience"
@@ -173,6 +207,11 @@
   "collections": [],
   "collectionRecords": [],
   "eraBreakdown": [
+    {
+      "eraId": "wudai",
+      "eraName": "五代十国",
+      "eventCount": 0
+    },
     {
       "eraId": "liao",
       "eraName": "辽",

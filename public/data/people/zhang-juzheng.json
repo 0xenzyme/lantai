@@ -348,7 +348,15 @@
           "part": "穆宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "高拱",
+            "personId": "gao-gong"
+          }
+        ]
+      }
     },
     {
       "id": "kaocheng-fa",
@@ -384,7 +392,15 @@
           "part": "卷二百十三·列传第一百〇一·张居正",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "邹元标",
+            "personId": "zou-yuanbiao"
+          }
+        ]
+      }
     },
     {
       "id": "yitiaobian-fa",
@@ -432,5 +448,48 @@
       "part": "神宗本纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "徐阶",
+      "personId": "xu-jie"
+    },
+    {
+      "text": "严嵩",
+      "personId": "yan-song"
+    },
+    {
+      "text": "高拱",
+      "personId": "gao-gong"
+    },
+    {
+      "text": "陈以勤",
+      "personId": "chen-yiqin"
+    },
+    {
+      "text": "李成梁",
+      "personId": "li-chengliang"
+    },
+    {
+      "text": "戚继光",
+      "personId": "qi-jiguang"
+    },
+    {
+      "text": "邹元标",
+      "personId": "zou-yuanbiao"
+    },
+    {
+      "text": "吕调阳",
+      "personId": "lv-tiaoyang"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "江陵",
+        "kind": "place",
+        "id": "jiangling"
+      }
+    ]
+  }
 }

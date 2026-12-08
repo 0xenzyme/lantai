@@ -74,7 +74,15 @@
           "part": "卷008",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "张良",
+            "personId": "zhang-liang"
+          }
+        ]
+      }
     },
     {
       "id": "fei-hou-sha-peng-cheng",
@@ -105,7 +113,15 @@
           "part": "卷009",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "张良",
+            "personId": "zhang-liang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -148,6 +164,16 @@
       "work": "资治通鉴",
       "part": "卷009",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "张良",
+      "personId": "zhang-liang"
+    },
+    {
+      "text": "项羽",
+      "personId": "xiang-yu"
     }
   ]
 }

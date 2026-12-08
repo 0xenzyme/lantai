@@ -259,7 +259,27 @@
           "part": "卷十七·哲宗纪一",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "高太后",
+            "personId": "gao-taotao"
+          },
+          {
+            "text": "司马光",
+            "personId": "sima-guang"
+          },
+          {
+            "text": "吕公著",
+            "personId": "lv-gongzhu"
+          },
+          {
+            "text": "文彦博",
+            "personId": "wen-yanbo"
+          }
+        ]
+      }
     },
     {
       "id": "shaosheng-shaoshu",
@@ -278,7 +298,23 @@
           "part": "卷十八·哲宗纪二",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "高太后",
+            "personId": "gao-taotao"
+          },
+          {
+            "text": "吕大防",
+            "personId": "lv-dafang"
+          },
+          {
+            "text": "章惇",
+            "personId": "zhang-dun"
+          }
+        ]
+      }
     },
     {
       "id": "shaosheng-dangyu",
@@ -293,7 +329,27 @@
           "part": "卷十八·哲宗纪二",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "章惇",
+            "personId": "zhang-dun"
+          },
+          {
+            "text": "司马光",
+            "personId": "sima-guang"
+          },
+          {
+            "text": "吕公著",
+            "personId": "lv-gongzhu"
+          },
+          {
+            "text": "苏轼",
+            "personId": "su-shi"
+          }
+        ]
+      }
     },
     {
       "id": "pingxia-hongshi",
@@ -308,7 +364,24 @@
           "part": "卷十八·哲宗纪二",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "章楶",
+            "personId": "zhang-jie"
+          },
+          {
+            "text": "赵佶",
+            "personId": "zhao-ji"
+          },
+          {
+            "text": "西夏",
+            "kind": "era",
+            "id": "xixia"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -327,5 +400,60 @@
       "part": "卷九·哲宗本纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "宋神宗",
+      "personId": "zhao-xu"
+    },
+    {
+      "text": "高太后",
+      "personId": "gao-taotao"
+    },
+    {
+      "text": "司马光",
+      "personId": "sima-guang"
+    },
+    {
+      "text": "吕公著",
+      "personId": "lv-gongzhu"
+    },
+    {
+      "text": "文彦博",
+      "personId": "wen-yanbo"
+    },
+    {
+      "text": "吕大防",
+      "personId": "lv-dafang"
+    },
+    {
+      "text": "章惇",
+      "personId": "zhang-dun"
+    },
+    {
+      "text": "曾布",
+      "personId": "zeng-bu"
+    },
+    {
+      "text": "苏轼",
+      "personId": "su-shi"
+    },
+    {
+      "text": "章楶",
+      "personId": "zhang-jie"
+    },
+    {
+      "text": "赵佶",
+      "personId": "zhao-ji"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "西夏",
+        "kind": "era",
+        "id": "xixia"
+      }
+    ]
+  }
 }

@@ -17,6 +17,15 @@
   "dynasties": [
     "warring-states"
   ],
+  "proseLinks": {
+    "role:0": [
+      {
+        "text": "长平之战",
+        "kind": "event",
+        "id": "changping-zhizhan"
+      }
+    ]
+  },
   "contractVersion": 1,
   "eraRoles": [
     {
@@ -96,7 +105,25 @@
           "part": "卷四十三·卷043）",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "廉颇",
+            "personId": "lian-po"
+          },
+          {
+            "text": "白起",
+            "personId": "bai-qi"
+          }
+        ],
+        "result": [
+          {
+            "text": "白起",
+            "personId": "bai-qi"
+          }
+        ]
+      }
     }
   ],
   "people": [
@@ -126,6 +153,12 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "warring-states"
+      ],
+      "aliases": [
+        "武安君"
+      ],
       "roles": [
         "event",
         "experience"
@@ -160,6 +193,9 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "warring-states"
+      ],
       "roles": [
         "event",
         "experience"
@@ -191,6 +227,13 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "warring-states"
+      ],
+      "aliases": [
+        "秦昭襄王",
+        "秦昭王"
+      ],
       "roles": [
         "event",
         "experience"
@@ -225,6 +268,13 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "warring-states"
+      ],
+      "aliases": [
+        "赵括",
+        "马服子"
+      ],
       "roles": [
         "event",
         "experience",
@@ -258,6 +308,12 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "warring-states"
+      ],
+      "aliases": [
+        "孝成王"
+      ],
       "roles": [
         "event",
         "experience"
@@ -286,6 +342,9 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "warring-states"
+      ],
       "roles": [
         "active"
       ]
@@ -296,6 +355,26 @@
   ],
   "collectionRecords": [
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "白起",
+            "personId": "bai-qi"
+          },
+          {
+            "text": "廉颇",
+            "personId": "lian-po"
+          },
+          {
+            "text": "李牧",
+            "personId": "li-mu"
+          },
+          {
+            "text": "王翦",
+            "personId": "wang-jian"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "zhanguo-sida-mingjiang",
       "name": "战国四大名将",

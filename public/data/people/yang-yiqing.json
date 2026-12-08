@@ -201,7 +201,19 @@
           "part": "卷198·列传第八十六·杨一清传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘瑾",
+            "personId": "liu-jin"
+          },
+          {
+            "text": "李东阳",
+            "personId": "li-dongyang"
+          }
+        ]
+      }
     },
     {
       "id": "yiqing-zhujin",
@@ -226,7 +238,15 @@
           "part": "卷304·宦官传·张永传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘瑾",
+            "personId": "liu-jin"
+          }
+        ]
+      }
     },
     {
       "id": "yiqing-shoufu",
@@ -249,7 +269,23 @@
           "part": "卷198·列传第八十六·杨一清传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "费宏",
+            "personId": "fei-hong"
+          },
+          {
+            "text": "张璁",
+            "personId": "zhang-cong"
+          },
+          {
+            "text": "桂萼",
+            "personId": "gui-e"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -273,5 +309,44 @@
       "part": "卷304·宦官传·张永传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "刘瑾",
+      "personId": "liu-jin"
+    },
+    {
+      "text": "李东阳",
+      "personId": "li-dongyang"
+    },
+    {
+      "text": "杨廷和",
+      "personId": "yang-tinghe"
+    },
+    {
+      "text": "张璁",
+      "personId": "zhang-cong"
+    },
+    {
+      "text": "费宏",
+      "personId": "fei-hong"
+    },
+    {
+      "text": "桂萼",
+      "personId": "gui-e"
+    },
+    {
+      "text": "谢迁",
+      "personId": "xie-qian"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "镇江",
+        "kind": "place",
+        "id": "zhenjiang"
+      }
+    ]
+  }
 }

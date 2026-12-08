@@ -129,7 +129,15 @@
           "part": "郑世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "祭仲",
+            "personId": "ji-zhong"
+          }
+        ]
+      }
     },
     {
       "id": "ju-li",
@@ -143,7 +151,15 @@
           "part": "郑世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "祭仲",
+            "personId": "ji-zhong"
+          }
+        ]
+      }
     },
     {
       "id": "fu-ru",
@@ -171,7 +187,19 @@
           "kind": "classic"
         }
       ],
-      "event": "wangzitui-zhiluan"
+      "event": "wangzitui-zhiluan",
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王子颓",
+            "personId": "wang-zi-tui"
+          },
+          {
+            "text": "周惠王",
+            "personId": "ji-liang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -179,6 +207,20 @@
       "work": "史记",
       "part": "郑世家",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "祭仲",
+      "personId": "ji-zhong"
+    },
+    {
+      "text": "周惠王",
+      "personId": "ji-liang"
+    },
+    {
+      "text": "王子颓",
+      "personId": "wang-zi-tui"
     }
   ]
 }

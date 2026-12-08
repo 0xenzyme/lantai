@@ -156,7 +156,19 @@
           "part": "卷三百六十·宗泽传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "赵构",
+            "personId": "zhao-gou"
+          },
+          {
+            "text": "岳飞",
+            "personId": "yue-fei"
+          }
+        ]
+      }
     },
     {
       "id": "zong-ze-shoujing",
@@ -202,5 +214,32 @@
       "part": "卷九十六至卷一百二十二",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "康王赵构",
+      "personId": "zhao-gou"
+    },
+    {
+      "text": "李纲",
+      "personId": "li-gang"
+    },
+    {
+      "text": "岳飞",
+      "personId": "yue-fei"
+    },
+    {
+      "text": "黄潜善",
+      "personId": "huang-qianshan"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "汴京",
+        "kind": "place",
+        "id": "kaifeng"
+      }
+    ]
+  }
 }

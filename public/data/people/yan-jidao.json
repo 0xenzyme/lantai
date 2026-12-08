@@ -80,7 +80,19 @@
           "part": "卷三百十一·列传第七十",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "晏殊",
+            "personId": "yan-shu"
+          },
+          {
+            "text": "富弼",
+            "personId": "fu-bi"
+          }
+        ]
+      }
     },
     {
       "id": "fu-yanshu-zu",
@@ -94,7 +106,15 @@
           "part": "卷五十五",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "晏殊",
+            "personId": "yan-shu"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -112,6 +132,16 @@
       "work": "續資治通鑑",
       "part": "卷五十五",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "晏殊",
+      "personId": "yan-shu"
+    },
+    {
+      "text": "富弼",
+      "personId": "fu-bi"
     }
   ]
 }

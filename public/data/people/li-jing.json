@@ -242,7 +242,15 @@
           "part": "卷67·列传第十七 李靖",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李孝恭",
+            "personId": "li-xiaogong"
+          }
+        ]
+      }
     },
     {
       "id": "zhenguan-zhizhi",
@@ -270,7 +278,16 @@
           "part": "卷67·列传第十七 李靖",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "定襄",
+            "kind": "place",
+            "id": "dingxiang"
+          }
+        ]
+      }
     },
     {
       "id": "ping-tuguhun",
@@ -285,7 +302,15 @@
           "part": "卷67·列传第十七 李靖",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "房玄龄",
+            "personId": "fang-xuan-ling"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -299,5 +324,44 @@
       "part": "卷93·列传第十八 李靖",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "赵郡王",
+      "personId": "li-xiaogong"
+    },
+    {
+      "text": "天可汗",
+      "personId": "li-shimin"
+    },
+    {
+      "text": "房玄龄",
+      "personId": "fang-xuan-ling"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      },
+      {
+        "text": "夷陵",
+        "kind": "place",
+        "id": "yiling"
+      },
+      {
+        "text": "江陵",
+        "kind": "place",
+        "id": "jiangling",
+        "occurrence": 1
+      },
+      {
+        "text": "定襄",
+        "kind": "place",
+        "id": "dingxiang"
+      }
+    ]
+  }
 }

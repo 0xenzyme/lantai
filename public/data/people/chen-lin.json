@@ -84,7 +84,15 @@
           "part": "卷二十一·魏书·王粲传附陈琳",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "曹操",
+            "personId": "cao-cao"
+          }
+        ]
+      }
     },
     {
       "id": "chen-lin-ji",
@@ -161,6 +169,16 @@
       "work": "三国志",
       "part": "魏书·王卫二刘傅传",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "曹操",
+      "personId": "cao-cao"
+    },
+    {
+      "text": "阮瑀",
+      "personId": "ruan-yu"
     }
   ]
 }

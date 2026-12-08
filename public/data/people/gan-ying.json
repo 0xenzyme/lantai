@@ -79,7 +79,15 @@
           "part": "卷48",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "班超",
+            "personId": "ban-chao"
+          }
+        ]
+      }
     },
     {
       "id": "tiaozhi-linhai-erhuan",
@@ -115,5 +123,25 @@
       "note": "系班超遣掾甘英使大秦于永元九年，船人语与西域传小异",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "班超",
+      "personId": "ban-chao"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "东汉",
+        "kind": "era",
+        "id": "eastern-han"
+      },
+      {
+        "text": "西汉",
+        "kind": "era",
+        "id": "western-han"
+      }
+    ]
+  }
 }

@@ -188,7 +188,15 @@
           "part": "卷081·匡张孔马传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "翟方进",
+            "personId": "zhai-fang-jin"
+          }
+        ]
+      }
     },
     {
       "id": "chengxiang",
@@ -218,7 +226,19 @@
           "part": "卷081·匡张孔马传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "傅太后",
+            "personId": "fu-taihou"
+          },
+          {
+            "text": "朱博",
+            "personId": "zhu-bo"
+          }
+        ]
+      }
     },
     {
       "id": "fu-chengxiang",
@@ -233,7 +253,23 @@
           "part": "卷081·匡张孔马传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "朱博",
+            "personId": "zhu-bo"
+          },
+          {
+            "text": "傅太后",
+            "personId": "fu-taihou"
+          },
+          {
+            "text": "王嘉",
+            "personId": "wang-jia"
+          }
+        ]
+      }
     },
     {
       "id": "taishi-hong",
@@ -248,7 +284,15 @@
           "part": "卷081·匡张孔马传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王莽",
+            "personId": "wang-mang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -261,6 +305,28 @@
       "work": "汉书",
       "part": "卷011·哀帝纪",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "翟方进",
+      "personId": "zhai-fang-jin"
+    },
+    {
+      "text": "傅太后",
+      "personId": "fu-taihou"
+    },
+    {
+      "text": "朱博",
+      "personId": "zhu-bo"
+    },
+    {
+      "text": "王嘉",
+      "personId": "wang-jia"
+    },
+    {
+      "text": "王莽",
+      "personId": "wang-mang"
     }
   ]
 }

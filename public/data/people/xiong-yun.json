@@ -172,7 +172,15 @@
           "part": "卷11（僖公四年傳）",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "齐桓公",
+            "personId": "jiang-xiaobai"
+          }
+        ]
+      }
     },
     {
       "id": "hongshui-zhizhan",
@@ -215,7 +223,15 @@
           "part": "卷15（僖公二十八年傳）",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "子玉",
+            "personId": "zi-yu"
+          }
+        ]
+      }
     },
     {
       "id": "chengwang-zu",
@@ -278,5 +294,47 @@
       "part": "卷17（文公元年經傳）",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "齐桓公",
+      "personId": "jiang-xiaobai"
+    },
+    {
+      "text": "宋襄公",
+      "personId": "zi-zifu"
+    },
+    {
+      "text": "子玉",
+      "personId": "zi-yu"
+    },
+    {
+      "text": "晋文公",
+      "personId": "ji-chonger"
+    },
+    {
+      "text": "潘崇",
+      "personId": "pan-chong"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "泓水之战",
+        "kind": "event",
+        "id": "hongshui-zhizhan"
+      },
+      {
+        "text": "城濮之战",
+        "kind": "event",
+        "id": "chengpu-zhizhan"
+      },
+      {
+        "text": "城濮",
+        "kind": "place",
+        "id": "chengpu",
+        "occurrence": 1
+      }
+    ]
+  }
 }

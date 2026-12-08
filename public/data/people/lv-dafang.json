@@ -272,7 +272,19 @@
           "part": "卷六十四",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "范纯仁",
+            "personId": "fan-chunren"
+          },
+          {
+            "text": "富弼",
+            "personId": "fu-bi"
+          }
+        ]
+      }
     },
     {
       "id": "xining-luozhigao",
@@ -287,7 +299,15 @@
           "part": "卷三百四十·列传第九十九·吕大防传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "韩绛",
+            "personId": "han-jiang"
+          }
+        ]
+      }
     },
     {
       "id": "yuanfeng-yongxing",
@@ -303,7 +323,21 @@
           "part": "卷三百四十·列传第九十九·吕大防传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "西夏",
+            "kind": "era",
+            "id": "xixia"
+          },
+          {
+            "text": "成都",
+            "kind": "place",
+            "id": "chengdu"
+          }
+        ]
+      }
     },
     {
       "id": "yuanyou-baixiang",
@@ -323,7 +357,15 @@
           "part": "卷十七·本纪第十七·哲宗一",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "吕公著",
+            "personId": "lv-gongzhu"
+          }
+        ]
+      }
     },
     {
       "id": "shaosheng-bianzu",
@@ -417,5 +459,49 @@
       "part": "卷八十六",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "韩绛",
+      "personId": "han-jiang"
+    },
+    {
+      "text": "范纯仁",
+      "personId": "fan-chunren"
+    },
+    {
+      "text": "富弼",
+      "personId": "fu-bi"
+    },
+    {
+      "text": "吕公著",
+      "personId": "lv-gongzhu"
+    },
+    {
+      "text": "章惇",
+      "personId": "zhang-dun"
+    },
+    {
+      "text": "刘挚",
+      "personId": "liu-zhi-1030"
+    },
+    {
+      "text": "苏颂",
+      "personId": "su-song"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "西夏",
+        "kind": "era",
+        "id": "xixia"
+      },
+      {
+        "text": "成都",
+        "kind": "place",
+        "id": "chengdu"
+      }
+    ]
+  }
 }

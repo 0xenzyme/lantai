@@ -78,7 +78,15 @@
           "part": "大理国·太祖·杨诏与段思平",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "段思平",
+            "personId": "duan-siping"
+          }
+        ]
+      }
     },
     {
       "id": "resists-dali",
@@ -97,7 +105,15 @@
           "part": "大理国·太祖·大理建立",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "杨干贞",
+            "personId": "yang-ganzhen"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -110,6 +126,16 @@
       "work": "滇载记",
       "part": "大义宁·杨氏",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "杨干贞",
+      "personId": "yang-ganzhen"
+    },
+    {
+      "text": "段思平",
+      "personId": "duan-siping"
     }
   ]
 }

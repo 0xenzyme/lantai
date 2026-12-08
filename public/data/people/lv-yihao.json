@@ -194,7 +194,15 @@
           "part": "卷二十五·本纪第二十五·高宗二",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "张浚",
+            "personId": "zhang-jun"
+          }
+        ]
+      }
     },
     {
       "id": "lv-yihao-hanghai",
@@ -259,7 +267,19 @@
           "part": "卷二十七·本纪第二十七·高宗四",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "朱胜非",
+            "personId": "zhu-shengfei"
+          },
+          {
+            "text": "秦桧",
+            "personId": "qin-hui"
+          }
+        ]
+      }
     },
     {
       "id": "lv-yihao-wannian",
@@ -313,5 +333,44 @@
       "part": "卷二百〇三·艺文志",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "韩世忠",
+      "personId": "han-shizhong"
+    },
+    {
+      "text": "张浚",
+      "personId": "zhang-jun"
+    },
+    {
+      "text": "赵鼎",
+      "personId": "zhao-ding"
+    },
+    {
+      "text": "秦桧",
+      "personId": "qin-hui"
+    },
+    {
+      "text": "朱胜非",
+      "personId": "zhu-shengfei"
+    },
+    {
+      "text": "李纲",
+      "personId": "li-gang"
+    },
+    {
+      "text": "胡安国",
+      "personId": "hu-anguo"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "建康",
+        "kind": "place",
+        "id": "nanjing"
+      }
+    ]
+  }
 }

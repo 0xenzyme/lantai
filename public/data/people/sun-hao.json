@@ -188,7 +188,15 @@
           "part": "吴书·三嗣主传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "濮阳兴",
+            "personId": "puyang-xing"
+          }
+        ]
+      }
     },
     {
       "id": "bi-zhu-hou",
@@ -217,7 +225,15 @@
           "part": "吴书·三嗣主传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "陆抗",
+            "personId": "lu-kang"
+          }
+        ]
+      }
     },
     {
       "id": "jiang-jin",
@@ -262,7 +278,16 @@
           "part": "卷81·晋纪三",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -286,5 +311,44 @@
       "part": "卷81·晋纪三",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "孙和",
+      "personId": "sun-he"
+    },
+    {
+      "text": "孙休",
+      "personId": "sun-xiu"
+    },
+    {
+      "text": "濮阳兴",
+      "personId": "puyang-xing"
+    },
+    {
+      "text": "丁奉",
+      "personId": "ding-feng"
+    },
+    {
+      "text": "景皇后",
+      "personId": "zhu-furen"
+    },
+    {
+      "text": "陆抗",
+      "personId": "lu-kang"
+    },
+    {
+      "text": "章安侯",
+      "personId": "sun-fen"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

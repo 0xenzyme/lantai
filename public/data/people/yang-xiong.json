@@ -300,7 +300,15 @@
           "part": "卷034",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "朱博",
+            "personId": "zhu-bo"
+          }
+        ]
+      }
     },
     {
       "id": "jianping-jian-danyu",
@@ -335,7 +343,15 @@
           "part": "卷087·扬雄传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "董贤",
+            "personId": "dong-xian"
+          }
+        ]
+      }
     },
     {
       "id": "tou-ge-tianlu",
@@ -349,7 +365,15 @@
           "part": "卷087·扬雄传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王莽",
+            "personId": "wang-mang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -383,5 +407,32 @@
       "part": "卷038",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "王莽",
+      "personId": "wang-mang"
+    },
+    {
+      "text": "刘歆",
+      "personId": "liu-xin-zijun"
+    },
+    {
+      "text": "朱博",
+      "personId": "zhu-bo"
+    },
+    {
+      "text": "董贤",
+      "personId": "dong-xian"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "成都",
+        "kind": "place",
+        "id": "chengdu"
+      }
+    ]
+  }
 }

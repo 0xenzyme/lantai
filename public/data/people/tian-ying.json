@@ -147,7 +147,15 @@
           "part": "卷002",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "齐宣王",
+            "personId": "tian-xuanwang"
+          }
+        ]
+      }
     },
     {
       "id": "tian-ying-envoy",
@@ -167,7 +175,23 @@
           "part": "六國年表",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "韩昭侯",
+            "personId": "han-zhaohou"
+          },
+          {
+            "text": "魏惠王",
+            "personId": "wei-huiwang"
+          },
+          {
+            "text": "齐宣王",
+            "personId": "tian-xuanwang"
+          }
+        ]
+      }
     },
     {
       "id": "tian-ying-minister",
@@ -191,7 +215,15 @@
           "part": "卷002",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "齐宣王",
+            "personId": "tian-xuanwang"
+          }
+        ]
+      }
     },
     {
       "id": "tian-ying-xue",
@@ -235,5 +267,52 @@
       "part": "卷002",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "齐宣王",
+      "personId": "tian-xuanwang"
+    },
+    {
+      "text": "田忌",
+      "personId": "tian-ji"
+    },
+    {
+      "text": "孙膑",
+      "personId": "sun-bin"
+    },
+    {
+      "text": "韩昭侯",
+      "personId": "han-zhaohou"
+    },
+    {
+      "text": "魏惠王",
+      "personId": "wei-huiwang"
+    },
+    {
+      "text": "楚威王",
+      "personId": "chu-weiwang"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "马陵之战",
+        "kind": "event",
+        "id": "maling-zhizhan"
+      },
+      {
+        "text": "马陵",
+        "kind": "place",
+        "id": "maling",
+        "occurrence": 1
+      },
+      {
+        "text": "徐州",
+        "kind": "place",
+        "id": "xuzhou",
+        "occurrence": 1
+      }
+    ]
+  }
 }

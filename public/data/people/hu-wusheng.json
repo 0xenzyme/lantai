@@ -120,7 +120,15 @@
           "part": "卷088·儒林传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "董仲舒",
+            "personId": "dong-zhongshu"
+          }
+        ]
+      }
     },
     {
       "id": "guijiao-yuqi",
@@ -136,7 +144,15 @@
           "part": "卷088·儒林传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "公孙弘",
+            "personId": "gongsun-hong"
+          }
+        ]
+      }
     },
     {
       "id": "dizi",
@@ -164,7 +180,15 @@
           "part": "卷088·儒林传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "严彭祖",
+            "personId": "yan-pengzu"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -178,5 +202,32 @@
       "part": "卷088·儒林传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "董仲舒",
+      "personId": "dong-zhongshu"
+    },
+    {
+      "text": "公孙弘",
+      "personId": "gongsun-hong"
+    },
+    {
+      "text": "儿宽",
+      "personId": "er-kuan"
+    },
+    {
+      "text": "严彭祖",
+      "personId": "yan-pengzu"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

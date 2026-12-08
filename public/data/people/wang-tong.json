@@ -93,7 +93,15 @@
           "part": "卷088·儒林传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "田何",
+            "personId": "tian-he-bc202"
+          }
+        ]
+      }
     },
     {
       "id": "zhu-yizhuan",
@@ -121,7 +129,15 @@
           "part": "卷088·儒林传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "杨何",
+            "personId": "yang-he"
+          }
+        ]
+      }
     },
     {
       "id": "yanghe-yixi",
@@ -135,7 +151,19 @@
           "part": "卷088·儒林传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "杨何",
+            "personId": "yang-he"
+          },
+          {
+            "text": "田何",
+            "personId": "tian-he-bc202"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -149,5 +177,24 @@
       "part": "卷030·艺文志",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "田何",
+      "personId": "tian-he-bc202"
+    },
+    {
+      "text": "杨何",
+      "personId": "yang-he"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "西汉",
+        "kind": "era",
+        "id": "western-han"
+      }
+    ]
+  }
 }

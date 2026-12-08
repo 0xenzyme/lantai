@@ -8,6 +8,7 @@ import type { EntityGroups, LaneLayout } from './layout';
 import type { Library } from './model';
 import type { Route } from '../routing';
 import type { TimelineState } from '../timeline-state';
+import type { DynastyTerm } from '../types';
 
 export type LineId = 'people' | 'military' | 'history';
 export type ChipId = 'all' | 'military' | 'political' | 'cultural' | 'female';
@@ -25,7 +26,9 @@ export const DEFAULT_TOPIC = 'han';
 export interface AppState {
   library: Library;
   line: LineId;
-  topicId: string;
+  topicId: string | null;
+  /** 底栏显式打开或定位的朝代，不从视窗的年份推断。 */
+  dynastyId: string | null;
   topic: TimelineTopic | null;
   /** 当前章节 id。地址栏写的是它，缩放不算换章节，所以只有切专题和点章节会改。 */
   viewId: string | null;
@@ -166,7 +169,7 @@ export function initializeRuntimeDom(root: ParentNode): void {
     lanePanel: get<HTMLElement>('#lane-panel'),
     laneList: get<HTMLElement>('#lane-list'),
     laneChapters: get<HTMLElement>('#lane-chapters'),
-    stripToggle: get<HTMLButtonElement>('#strip-toggle'),
+    stripToggle: get<HTMLButtonElement>('#btn-strip'),
     search: get<HTMLInputElement>('#search'),
     searchResults: get<HTMLElement>('#search-results'),
     status: get<HTMLElement>('#status'),
@@ -187,8 +190,9 @@ export function currentDpr(): number {
 
 /** 由 app.ts 提供的编排回调；render / interaction / view 通过它调用上层流程，避免循环导入。 */
 export interface AppHooks {
+  navigateDynasty(dynasty: DynastyTerm): Promise<void>;
   setLine(line: LineId, sync?: boolean): void;
-  setTopic(topicId: string, sync?: boolean): Promise<void>;
+  setTopic(topicId: string, sync?: boolean, retry?: () => void): Promise<boolean>;
   selectAndReveal(selection: Selection, sync?: boolean, keepDomain?: boolean): Promise<void>;
   rebuildLayout(): void;
   resizeChart(): void;

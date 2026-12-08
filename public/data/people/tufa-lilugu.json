@@ -121,7 +121,15 @@
           "part": "载记第二十六·秃发利鹿孤",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "吕纂",
+            "personId": "lv-zuan"
+          }
+        ]
+      }
     },
     {
       "id": "qigui-refuge-400",
@@ -136,7 +144,15 @@
           "part": "卷111·晋纪三十三·隆安四年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "乞伏乾归",
+            "personId": "qifu-qiangui"
+          }
+        ]
+      }
     },
     {
       "id": "hexiwang-401",
@@ -165,5 +181,28 @@
       "part": "载记第二十六·秃发利鹿孤",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "秃发乌孤",
+      "personId": "tufa-wugu"
+    },
+    {
+      "text": "秃发傉檀",
+      "personId": "tufa-nutan"
+    },
+    {
+      "text": "吕纂",
+      "personId": "lv-zuan"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "殷商",
+        "kind": "era",
+        "id": "shang"
+      }
+    ]
+  }
 }

@@ -66,7 +66,15 @@
           "part": "卷09",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "晋献公",
+            "personId": "ji-guizhu"
+          }
+        ]
+      }
     },
     {
       "id": "shiwei-office",
@@ -94,7 +102,19 @@
           "part": "卷10",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "晋献公",
+            "personId": "ji-guizhu"
+          },
+          {
+            "text": "申生",
+            "personId": "shen-sheng"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -122,6 +142,16 @@
       "work": "史記三家註",
       "part": "卷014",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "晋献公",
+      "personId": "ji-guizhu"
+    },
+    {
+      "text": "申生",
+      "personId": "shen-sheng"
     }
   ]
 }

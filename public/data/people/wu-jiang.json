@@ -61,7 +61,19 @@
           "part": "隱公元年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "郑庄公",
+            "personId": "ji-wusheng"
+          },
+          {
+            "text": "共叔段",
+            "personId": "shu-duan"
+          }
+        ]
+      }
     },
     {
       "id": "plans-to-aid-shu-duan",
@@ -80,7 +92,15 @@
           "part": "十二諸侯年表",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "共叔段",
+            "personId": "shu-duan"
+          }
+        ]
+      }
     },
     {
       "id": "reunites-with-zheng-zhuang-gong",
@@ -116,6 +136,16 @@
       "work": "史記三家註",
       "part": "十二諸侯年表",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "郑庄公",
+      "personId": "ji-wusheng"
+    },
+    {
+      "text": "共叔段",
+      "personId": "shu-duan"
     }
   ]
 }

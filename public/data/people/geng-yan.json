@@ -316,7 +316,15 @@
           "part": "卷39",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "吴汉",
+            "personId": "wu-han"
+          }
+        ]
+      }
     },
     {
       "id": "jianwei-haozhihou",
@@ -336,7 +344,19 @@
           "part": "卷40",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "景丹",
+            "personId": "jing-dan"
+          },
+          {
+            "text": "陈俊",
+            "personId": "chen-jun"
+          }
+        ]
+      }
     },
     {
       "id": "pingqi-pozhangbu",
@@ -356,7 +376,20 @@
           "part": "卷41",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "彭宠",
+            "personId": "peng-chong"
+          },
+          {
+            "text": "临淄",
+            "kind": "place",
+            "id": "linzi"
+          }
+        ]
+      }
     },
     {
       "id": "kangkui-shanglong",
@@ -378,7 +411,19 @@
           "part": "卷42",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "隗嚣",
+            "personId": "kui-xiao"
+          },
+          {
+            "text": "来歙",
+            "personId": "lai-she"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -417,5 +462,59 @@
       "part": "卷44",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "寇恂",
+      "personId": "kou-xun"
+    },
+    {
+      "text": "彭宠",
+      "personId": "peng-chong"
+    },
+    {
+      "text": "景丹",
+      "personId": "jing-dan"
+    },
+    {
+      "text": "吴汉",
+      "personId": "wu-han"
+    },
+    {
+      "text": "陈俊",
+      "personId": "chen-jun"
+    },
+    {
+      "text": "隗嚣",
+      "personId": "kui-xiao"
+    },
+    {
+      "text": "来歙",
+      "personId": "lai-she"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "巨鹿",
+        "kind": "place",
+        "id": "julu"
+      },
+      {
+        "text": "邯郸",
+        "kind": "place",
+        "id": "handan"
+      },
+      {
+        "text": "济南",
+        "kind": "place",
+        "id": "jinan"
+      },
+      {
+        "text": "临淄",
+        "kind": "place",
+        "id": "linzi"
+      }
+    ]
+  }
 }

@@ -391,7 +391,15 @@
           "part": "卷12·本纪第十二 德宗上",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "朱泚",
+            "personId": "zhu-ci"
+          }
+        ]
+      }
     },
     {
       "id": "zhenyuan-beng",
@@ -420,5 +428,46 @@
       "part": "卷13·本纪第十三 德宗下",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "常衮",
+      "personId": "chang-gun"
+    },
+    {
+      "text": "杨炎",
+      "personId": "yang-yan"
+    },
+    {
+      "text": "朱泚",
+      "personId": "zhu-ci"
+    },
+    {
+      "text": "陆贽",
+      "personId": "lu-zhi"
+    },
+    {
+      "text": "李晟",
+      "personId": "li-sheng"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      },
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      },
+      {
+        "text": "租庸调",
+        "kind": "concept",
+        "id": "zuyongdiao-liangshui"
+      }
+    ]
+  }
 }

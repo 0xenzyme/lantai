@@ -80,7 +80,15 @@
           "part": "卷五十五·列传第五·薛举附薛仁杲",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "薛举",
+            "personId": "xue-ju"
+          }
+        ]
+      }
     },
     {
       "id": "litaizi-po-tangbi",
@@ -100,7 +108,15 @@
           "part": "卷八十六·列传第十一·薛举附薛仁杲",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "薛举",
+            "personId": "xue-ju"
+          }
+        ]
+      }
     },
     {
       "id": "fulifeng-zhibai",
@@ -120,7 +136,15 @@
           "part": "卷一百八十四",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "薛举",
+            "personId": "xue-ju"
+          }
+        ]
+      }
     },
     {
       "id": "jili-zhezhi",
@@ -140,7 +164,15 @@
           "part": "卷五十五·列传第五·薛举附薛仁杲",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "薛举",
+            "personId": "xue-ju"
+          }
+        ]
+      }
     },
     {
       "id": "qianshuiyuan-xiangzhan",
@@ -160,7 +192,16 @@
           "part": "卷五十五·列传第五·薛举附薛仁杲",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -179,5 +220,20 @@
       "part": "卷一百八十三至一百八十六",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "薛举",
+      "personId": "xue-ju"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      }
+    ]
+  }
 }

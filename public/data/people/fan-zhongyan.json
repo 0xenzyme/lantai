@@ -351,7 +351,19 @@
           "part": "卷一百一十八",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "吕夷简",
+            "personId": "lv-yijian"
+          },
+          {
+            "text": "欧阳修",
+            "personId": "ou-yangxiu"
+          }
+        ]
+      }
     },
     {
       "id": "qingli-songxia-zhanzheng",
@@ -365,7 +377,20 @@
           "part": "卷三百一十四·列传第七十三·范仲淹",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "韩琦",
+            "personId": "han-qi"
+          },
+          {
+            "text": "西夏",
+            "kind": "era",
+            "id": "xixia"
+          }
+        ]
+      }
     },
     {
       "id": "qingli-xinzheng",
@@ -379,7 +404,19 @@
           "part": "卷一百四十三至卷一百五十四",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "富弼",
+            "personId": "fu-bi"
+          },
+          {
+            "text": "韩琦",
+            "personId": "han-qi"
+          }
+        ]
+      }
     },
     {
       "id": "qingli-heyi",
@@ -393,7 +430,20 @@
           "part": "卷三百一十四·列传第七十三·范仲淹",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "韩琦",
+            "personId": "han-qi"
+          },
+          {
+            "text": "西夏",
+            "kind": "era",
+            "id": "xixia"
+          }
+        ]
+      }
     },
     {
       "id": "yueyanglouji-xianyouchuang",
@@ -408,7 +458,21 @@
           "part": "卷三百一十四·列传第七十三·范仲淹",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "苏州",
+            "kind": "place",
+            "id": "suzhou"
+          },
+          {
+            "text": "徐州",
+            "kind": "place",
+            "id": "xuzhou"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -427,5 +491,46 @@
       "part": "卷五十九·范仲淹传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "吕夷简",
+      "personId": "lv-yijian"
+    },
+    {
+      "text": "李元昊",
+      "personId": "li-yuanhao"
+    },
+    {
+      "text": "韩琦",
+      "personId": "han-qi"
+    },
+    {
+      "text": "宋仁宗",
+      "personId": "zhao-zhen"
+    },
+    {
+      "text": "富弼",
+      "personId": "fu-bi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "西夏",
+        "kind": "era",
+        "id": "xixia"
+      },
+      {
+        "text": "姑苏",
+        "kind": "place",
+        "id": "suzhou"
+      },
+      {
+        "text": "徐州",
+        "kind": "place",
+        "id": "xuzhou"
+      }
+    ]
+  }
 }

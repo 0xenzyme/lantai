@@ -244,7 +244,19 @@
           "part": "卷一百八十六",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "杨侗",
+            "personId": "yang-dong"
+          },
+          {
+            "text": "李密",
+            "personId": "li-mi"
+          }
+        ]
+      }
     },
     {
       "id": "cuan-sui-chengzun",
@@ -259,7 +271,15 @@
           "part": "卷五十四·列传第四·王世充",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "杨侗",
+            "personId": "yang-dong"
+          }
+        ]
+      }
     },
     {
       "id": "luoyang-hulao-jiang",
@@ -278,7 +298,24 @@
           "part": "卷五十四·列传第四·王世充",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李世民",
+            "personId": "li-shimin"
+          },
+          {
+            "text": "窦建德",
+            "personId": "dou-jian-de"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      }
     },
     {
       "id": "yishe-xunchou-bisi",
@@ -312,5 +349,40 @@
       "part": "卷一百八十一至一百八十九",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "隋炀帝",
+      "personId": "yang-guang"
+    },
+    {
+      "text": "李密",
+      "personId": "li-mi"
+    },
+    {
+      "text": "杨侗",
+      "personId": "yang-dong"
+    },
+    {
+      "text": "李世民",
+      "personId": "li-shimin"
+    },
+    {
+      "text": "唐高祖",
+      "personId": "li-yuan"
+    },
+    {
+      "text": "窦建德",
+      "personId": "dou-jian-de"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

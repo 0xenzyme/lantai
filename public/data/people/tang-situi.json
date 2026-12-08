@@ -224,7 +224,15 @@
           "part": "卷三百七十一·列传第一百三十·汤思退传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "秦桧",
+            "personId": "qin-hui"
+          }
+        ]
+      }
     },
     {
       "id": "tang-situi-liangdu-baxiang",
@@ -246,7 +254,15 @@
           "part": "卷一百三十三",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "陈俊卿",
+            "personId": "chen-junqing"
+          }
+        ]
+      }
     },
     {
       "id": "tang-situi-longxing-fuxiang",
@@ -266,7 +282,15 @@
           "part": "卷三百七十一·列传第一百三十·汤思退传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "张浚",
+            "personId": "zhang-jun"
+          }
+        ]
+      }
     },
     {
       "id": "longxing-heyi",
@@ -319,5 +343,32 @@
       "part": "卷一百三十九",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "秦桧",
+      "personId": "qin-hui"
+    },
+    {
+      "text": "陈俊卿",
+      "personId": "chen-junqing"
+    },
+    {
+      "text": "张浚",
+      "personId": "zhang-jun"
+    },
+    {
+      "text": "纥石烈志宁",
+      "personId": "heshilie-zhining"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "扬州",
+        "kind": "place",
+        "id": "yangzhou"
+      }
+    ]
+  }
 }

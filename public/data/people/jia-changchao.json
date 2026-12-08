@@ -172,7 +172,15 @@
           "part": "卷二百八十五·列传第四十四·贾昌朝",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "杜衍",
+            "personId": "du-yan"
+          }
+        ]
+      }
     },
     {
       "id": "bei-xuanfu",
@@ -216,5 +224,24 @@
       "part": "卷十三·本纪第十三·英宗",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "杜衍",
+      "personId": "du-yan"
+    },
+    {
+      "text": "石介",
+      "personId": "shi-jie"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "国子监",
+        "kind": "concept",
+        "id": "shuyuan-taixue"
+      }
+    ]
+  }
 }

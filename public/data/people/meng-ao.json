@@ -107,7 +107,15 @@
           "part": "秦本紀",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "秦庄襄王",
+            "personId": "ying-zichu"
+          }
+        ]
+      }
     },
     {
       "id": "mengao-wei",
@@ -157,5 +165,37 @@
       "part": "卷006",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "秦昭王",
+      "personId": "ying-ji"
+    },
+    {
+      "text": "秦庄襄王",
+      "personId": "ying-zichu"
+    },
+    {
+      "text": "蒙武",
+      "personId": "meng-wu"
+    },
+    {
+      "text": "信陵君",
+      "personId": "wei-wuji"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "荥阳",
+        "kind": "place",
+        "id": "xingyang"
+      },
+      {
+        "text": "晋阳",
+        "kind": "place",
+        "id": "taiyuan"
+      }
+    ]
+  }
 }

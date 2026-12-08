@@ -124,7 +124,20 @@
           "part": "田敬仲完世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "田单",
+            "personId": "tian-dan"
+          },
+          {
+            "text": "临淄",
+            "kind": "place",
+            "id": "linzi"
+          }
+        ]
+      }
     },
     {
       "id": "tianfa-suspect",
@@ -137,7 +150,15 @@
           "part": "卷004",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "田单",
+            "personId": "tian-dan"
+          }
+        ]
+      }
     },
     {
       "id": "tianfa-death",
@@ -169,5 +190,28 @@
       "part": "卷005",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "齐湣王",
+      "personId": "tian-di"
+    },
+    {
+      "text": "君王后",
+      "personId": "junwanghou"
+    },
+    {
+      "text": "田单",
+      "personId": "tian-dan"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "临淄",
+        "kind": "place",
+        "id": "linzi"
+      }
+    ]
+  }
 }

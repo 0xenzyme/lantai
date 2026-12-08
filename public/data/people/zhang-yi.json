@@ -165,7 +165,19 @@
           "part": "张仪列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "苏秦",
+            "personId": "su-qin"
+          },
+          {
+            "text": "秦惠王",
+            "personId": "ying-si"
+          }
+        ]
+      }
     },
     {
       "id": "zhangyi-puyang",
@@ -218,6 +230,28 @@
       "work": "资治通鉴",
       "part": "卷003",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "苏秦",
+      "personId": "su-qin"
+    },
+    {
+      "text": "秦惠王",
+      "personId": "ying-si"
+    },
+    {
+      "text": "司马错",
+      "personId": "sima-cuo"
+    },
+    {
+      "text": "陈轸",
+      "personId": "chen-zhen"
+    },
+    {
+      "text": "秦武王",
+      "personId": "ying-dang"
     }
   ]
 }

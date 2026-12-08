@@ -122,7 +122,15 @@
           "part": "卷193·唐纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李靖",
+            "personId": "li-jing"
+          }
+        ]
+      }
     },
     {
       "id": "tang-jian-luoyang",
@@ -161,5 +169,38 @@
       "part": "卷65·长孙无忌传（贞观十七年图功臣诏）",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "李渊",
+      "personId": "li-yuan"
+    },
+    {
+      "text": "李世民",
+      "personId": "li-shimin"
+    },
+    {
+      "text": "李靖",
+      "personId": "li-jing"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "晋阳",
+        "kind": "place",
+        "id": "taiyuan"
+      },
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      },
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

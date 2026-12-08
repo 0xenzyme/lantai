@@ -138,7 +138,15 @@
           "part": "卷001",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "韩哀侯",
+            "personId": "han-aigong"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -161,6 +169,16 @@
       "work": "資治通鑑",
       "part": "卷001",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "韩文侯",
+      "personId": "han-wenhou"
+    },
+    {
+      "text": "韩哀侯",
+      "personId": "han-aigong"
     }
   ]
 }

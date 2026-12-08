@@ -63,7 +63,16 @@
           "part": "卷055·列传第二十五·张载",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "剑阁",
+            "kind": "place",
+            "id": "jiange"
+          }
+        ]
+      }
     },
     {
       "id": "meng-si",
@@ -109,7 +118,15 @@
           "part": "卷004·惠帝纪·太安元年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "长沙王乂",
+            "personId": "sima-yi-changsha"
+          }
+        ]
+      }
     },
     {
       "id": "gao-gui",
@@ -136,5 +153,20 @@
       "part": "卷003·帝纪第三·武帝纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "长沙王司马乂",
+      "personId": "sima-yi-changsha"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "剑阁",
+        "kind": "place",
+        "id": "jiange"
+      }
+    ]
+  }
 }

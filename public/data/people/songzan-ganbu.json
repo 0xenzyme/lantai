@@ -117,7 +117,16 @@
           "part": "卷一百九十五",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          }
+        ]
+      }
     },
     {
       "id": "wen-cheng-gongzhu-ru-zang",
@@ -136,7 +145,20 @@
           "part": "卷一百九十六上·列传第一百四十六上·吐蕃上",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "文成公主",
+            "personId": "wen-cheng-gongzhu"
+          },
+          {
+            "text": "文成公主入藏",
+            "kind": "event",
+            "id": "wen-cheng-gongzhu-ru-zang"
+          }
+        ]
+      }
     },
     {
       "id": "tianzhu-jiebing",
@@ -185,5 +207,32 @@
       "part": "卷一百九十四至一百九十九",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "唐太宗",
+      "personId": "li-shimin"
+    },
+    {
+      "text": "李道宗",
+      "personId": "li-dao-zong"
+    },
+    {
+      "text": "文成公主",
+      "personId": "wen-cheng-gongzhu"
+    },
+    {
+      "text": "唐高宗",
+      "personId": "li-zhi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "拉萨",
+        "kind": "place",
+        "id": "lhasa"
+      }
+    ]
+  }
 }

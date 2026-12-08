@@ -113,7 +113,15 @@
           "part": "卷二十二·徽宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "童贯",
+            "personId": "tong-guan"
+          }
+        ]
+      }
     },
     {
       "id": "fang-la-xikeng-xianzhou",
@@ -163,7 +171,15 @@
           "part": "卷九十四·宣和三年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "韩世忠",
+            "personId": "han-shizhong"
+          }
+        ]
+      }
     },
     {
       "id": "fang-la-fuzhu",
@@ -177,7 +193,15 @@
           "part": "卷二十二·徽宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "童贯",
+            "personId": "tong-guan"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -206,5 +230,32 @@
       "part": "卷九十四·宣和三年",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "王黼",
+      "personId": "wang-fu"
+    },
+    {
+      "text": "童贯",
+      "personId": "tong-guan"
+    },
+    {
+      "text": "王禀",
+      "personId": "wang-bing"
+    },
+    {
+      "text": "韩世忠",
+      "personId": "han-shizhong"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "汴京",
+        "kind": "place",
+        "id": "kaifeng"
+      }
+    ]
+  }
 }

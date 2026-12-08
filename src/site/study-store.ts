@@ -9,6 +9,15 @@ const PROBE_KEY = '__lantai_study_probe__';
 
 const BOOKMARK_KINDS = new Set<StudyBookmarkKind>(['person', 'event', 'collection', 'place', 'concept', 'path']);
 
+const BOOKMARK_DIRECTORY: Record<StudyBookmarkKind, string> = {
+  person: 'people',
+  event: 'events',
+  collection: 'collections',
+  place: 'places',
+  concept: 'concepts',
+  path: 'paths',
+};
+
 const FOOTPRINT_BUCKETS: readonly StudyFootprintBucket[] = ['eras', 'collections', 'places', 'concepts', 'paths'];
 
 const DANGEROUS_KEYS = new Set(['__proto__', 'constructor', 'prototype']);
@@ -62,6 +71,7 @@ export type ImportStudyBackupResult =
       state: StudyState;
       addedBookmarks: number;
       addedComparisons: number;
+      addedFootprints: number;
     }
   | {
       ok: false;
@@ -208,7 +218,7 @@ function removeRawFromStorage(storage?: StudyStorageLike): void {
 /** 检测底层持久化存储是否可用（SSR / 无痕 / SecurityError / QuotaExceededError 时安全返回 false）。 */
 export function isStudyStorageAvailable(storage?: StudyStorageLike): boolean {
   const target = resolveTargetStorage(storage);
-  if (!target) return false;
+  if (!target || degradedStorages.has(target)) return false;
   try {
     target.setItem(PROBE_KEY, '1');
     const readBack = target.getItem(PROBE_KEY);
@@ -226,11 +236,13 @@ function normalizeBookmark(entry: unknown, fallbackTime: string): StudyBookmark 
   if (!isSafeString(entry.id) || !isSafeString(entry.title) || !isSafeString(entry.href)) return null;
   const savedAt = typeof entry.savedAt === 'string' && entry.savedAt.trim() ? entry.savedAt.trim() : fallbackTime;
   const subtitle = typeof entry.subtitle === 'string' && entry.subtitle.trim() ? entry.subtitle.trim() : undefined;
+  const path = `/${BOOKMARK_DIRECTORY[kind as StudyBookmarkKind]}/${encodeURIComponent(entry.id.trim())}`;
+  const href = entry.href.trim();
   const bookmark: StudyBookmark = {
     kind: kind as StudyBookmarkKind,
     id: entry.id.trim(),
     title: entry.title.trim(),
-    href: entry.href.trim(),
+    href: href === path || href.startsWith(`${path}?`) || href.startsWith(`${path}#`) ? href : path,
     savedAt,
   };
   if (subtitle !== undefined) bookmark.subtitle = subtitle;
@@ -399,6 +411,9 @@ export function toggleBookmark(
     return { state: next, bookmarked: false };
   }
 
+  if (state.bookmarks.length >= MAX_BOOKMARKS) {
+    throw new RangeError(`已达到 ${MAX_BOOKMARKS} 条收藏上限。请先移除不再需要的收藏。`);
+  }
   const nextBookmark: StudyBookmark = {
     kind: input.kind,
     id: normalizedId,
@@ -409,7 +424,7 @@ export function toggleBookmark(
   if (typeof input.subtitle === 'string' && input.subtitle.trim()) {
     nextBookmark.subtitle = input.subtitle.trim();
   }
-  const bookmarks = [nextBookmark, ...state.bookmarks].slice(0, MAX_BOOKMARKS);
+  const bookmarks = [nextBookmark, ...state.bookmarks];
   const next = persistStudyState({ ...state, bookmarks }, storage);
   return { state: next, bookmarked: true };
 }
@@ -459,7 +474,10 @@ export function saveComparison(
   const state = loadStudyState(storage);
   const existingIdx = state.comparisons.findIndex((entry) => entry.id === id);
   const updated = existingIdx >= 0;
-  const comparisons = [item, ...state.comparisons.filter((entry) => entry.id !== id)].slice(0, MAX_COMPARISONS);
+  if (!updated && state.comparisons.length >= MAX_COMPARISONS) {
+    throw new RangeError(`已达到 ${MAX_COMPARISONS} 组对比上限。请先移除不再需要的对比。`);
+  }
+  const comparisons = [item, ...state.comparisons.filter((entry) => entry.id !== id)];
   const next = persistStudyState({ ...state, comparisons }, storage);
   return { state: next, item, updated };
 }
@@ -558,6 +576,7 @@ export function importStudyBackup(
       state: saved,
       addedBookmarks: saved.bookmarks.length,
       addedComparisons: saved.comparisons.length,
+      addedFootprints: FOOTPRINT_BUCKETS.reduce((count, bucket) => count + saved.footprints[bucket].length, 0),
     };
   }
 
@@ -574,9 +593,10 @@ export function importStudyBackup(
       addedBookmarks += 1;
     }
   }
-  const mergedBookmarks = [...bookmarkMap.values()]
-    .sort((a, b) => b.savedAt.localeCompare(a.savedAt))
-    .slice(0, MAX_BOOKMARKS);
+  if (bookmarkMap.size > MAX_BOOKMARKS) {
+    return { ok: false, error: `合并后会超过 ${MAX_BOOKMARKS} 条收藏。本机书房未更改；请先整理收藏再导入。` };
+  }
+  const mergedBookmarks = [...bookmarkMap.values()].sort((a, b) => b.savedAt.localeCompare(a.savedAt));
 
   const comparisonMap = new Map<string, SavedComparison>();
   for (const c of current.comparisons) {
@@ -589,16 +609,19 @@ export function importStudyBackup(
       addedComparisons += 1;
     }
   }
-  const mergedComparisons = [...comparisonMap.values()]
-    .sort((a, b) => b.savedAt.localeCompare(a.savedAt))
-    .slice(0, MAX_COMPARISONS);
+  if (comparisonMap.size > MAX_COMPARISONS) {
+    return { ok: false, error: `合并后会超过 ${MAX_COMPARISONS} 组对比。本机书房未更改；请先整理对比再导入。` };
+  }
+  const mergedComparisons = [...comparisonMap.values()].sort((a, b) => b.savedAt.localeCompare(a.savedAt));
 
   const mergedFootprints = emptyFootprints();
+  let addedFootprints = 0;
   for (const bucket of FOOTPRINT_BUCKETS) {
     mergedFootprints[bucket] = normalizeStringList([
       ...current.footprints[bucket],
       ...importedState.footprints[bucket],
     ]);
+    addedFootprints += mergedFootprints[bucket].length - current.footprints[bucket].length;
   }
 
   const saved = persistStudyState(
@@ -617,5 +640,6 @@ export function importStudyBackup(
     state: saved,
     addedBookmarks,
     addedComparisons,
+    addedFootprints,
   };
 }

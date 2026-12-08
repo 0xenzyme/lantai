@@ -1,4 +1,40 @@
 {
+  "proseLinks": {
+    "body": [
+      {
+        "text": "孔子",
+        "personId": "kong-zi"
+      },
+      {
+        "text": "颜回",
+        "personId": "yan-hui"
+      },
+      {
+        "text": "曾参",
+        "personId": "zeng-zi"
+      },
+      {
+        "text": "朱熹",
+        "personId": "zhu-xi"
+      },
+      {
+        "text": "夹谷之会",
+        "kind": "event",
+        "id": "jiagu-zhihui"
+      },
+      {
+        "text": "孔子卒",
+        "kind": "event",
+        "id": "kongzi-zu"
+      }
+    ],
+    "summary": [
+      {
+        "text": "朱熹",
+        "personId": "zhu-xi"
+      }
+    ]
+  },
   "id": "rujia-chuancheng",
   "status": "published",
   "name": "儒家传承",
@@ -136,7 +172,50 @@
       "activePlaces": [
         "qufu"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "孟懿子",
+          "personId": "mengsun-heji"
+        },
+        {
+          "text": "鲁定公",
+          "personId": "lu-dinggong"
+        },
+        {
+          "text": "齐景公",
+          "personId": "qi-chunqiu-jinggong"
+        },
+        {
+          "text": "季桓子",
+          "personId": "ji-sun-si"
+        },
+        {
+          "text": "子路",
+          "personId": "zi-lu"
+        },
+        {
+          "text": "季康子",
+          "personId": "ji-kang-zi"
+        },
+        {
+          "text": "鲁哀公",
+          "personId": "lu-aigong"
+        },
+        {
+          "text": "子贡",
+          "personId": "zi-gong"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "西狩获麟",
+            "kind": "event",
+            "id": "xishou-huolin"
+          }
+        ]
+      }
     },
     {
       "id": "yan-hui",
@@ -163,7 +242,21 @@
       "activePlaces": [
         "qufu"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "孔子",
+          "personId": "kong-zi"
+        },
+        {
+          "text": "子路",
+          "personId": "zi-lu"
+        }
+      ],
+      "aliases": [
+        "颜渊",
+        "子渊"
+      ]
     },
     {
       "id": "zeng-zi",
@@ -188,7 +281,17 @@
         "lu"
       ],
       "gender": "unknown",
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "孔子",
+          "personId": "kong-zi"
+        },
+        {
+          "text": "子思",
+          "personId": "zi-si"
+        }
+      ]
     },
     {
       "id": "meng-zi",
@@ -219,7 +322,21 @@
         "kaifeng",
         "linzi"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "子思",
+          "personId": "zi-si"
+        },
+        {
+          "text": "齐宣王",
+          "personId": "tian-xuanwang"
+        },
+        {
+          "text": "魏惠王",
+          "personId": "wei-huiwang"
+        }
+      ]
     },
     {
       "id": "zhu-xi",
@@ -254,7 +371,49 @@
         "changsha",
         "hangzhou"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "程颐",
+          "personId": "cheng-yi"
+        },
+        {
+          "text": "吕祖谦",
+          "personId": "lv-zuqian"
+        },
+        {
+          "text": "陆九渊",
+          "personId": "lu-jiuyuan"
+        },
+        {
+          "text": "宋宁宗",
+          "personId": "zhao-kuo"
+        },
+        {
+          "text": "赵汝愚",
+          "personId": "zhao-ruyu"
+        },
+        {
+          "text": "韩侂胄",
+          "personId": "han-tuozhou"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "白鹿洞书院",
+            "kind": "concept",
+            "id": "shuyuan-taixue"
+          }
+        ]
+      },
+      "aliases": [
+        "朱熹",
+        "朱元晦",
+        "朱晦庵",
+        "朱文公",
+        "朱子"
+      ]
     }
   ],
   "resolvedRelations": [
@@ -333,7 +492,19 @@
           "part": "卷五六 董仲舒傳",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "董仲舒",
+            "personId": "dong-zhongshu"
+          },
+          {
+            "text": "公孙弘",
+            "personId": "gongsun-hong"
+          }
+        ]
+      }
     },
     {
       "id": "jiagu-zhihui",
@@ -378,7 +549,29 @@
           "part": "孔子世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "齐景公",
+            "personId": "qi-chunqiu-jinggong"
+          },
+          {
+            "text": "鲁定公",
+            "personId": "lu-dinggong"
+          },
+          {
+            "text": "孔子",
+            "personId": "kong-zi"
+          }
+        ],
+        "result": [
+          {
+            "text": "孔子",
+            "personId": "kong-zi"
+          }
+        ]
+      }
     },
     {
       "id": "kongzi-zu",
@@ -423,7 +616,19 @@
           "part": "孔子卒",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "孔子",
+            "personId": "kong-zi"
+          },
+          {
+            "text": "鲁哀公",
+            "personId": "lu-aigong"
+          }
+        ]
+      }
     }
   ]
 }

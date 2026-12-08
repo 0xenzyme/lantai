@@ -147,7 +147,19 @@
           "part": "史思明传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李光弼",
+            "personId": "li-guang-bi"
+          },
+          {
+            "text": "郭子仪",
+            "personId": "guo-zi-yi"
+          }
+        ]
+      }
     },
     {
       "id": "xiangzhou-dapo",
@@ -162,7 +174,15 @@
           "part": "史思明传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "安庆绪",
+            "personId": "an-qing-xu"
+          }
+        ]
+      }
     },
     {
       "id": "luo-bing-liuquan",
@@ -177,7 +197,15 @@
           "part": "史思明传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李光弼",
+            "personId": "li-guang-bi"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -196,5 +224,47 @@
       "part": "卷二百一十七至二百二十二",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "安禄山",
+      "personId": "an-lu-shan"
+    },
+    {
+      "text": "郭子仪",
+      "personId": "guo-zi-yi"
+    },
+    {
+      "text": "李光弼",
+      "personId": "li-guang-bi"
+    },
+    {
+      "text": "安庆绪",
+      "personId": "an-qing-xu"
+    },
+    {
+      "text": "唐肃宗",
+      "personId": "li-heng"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan",
+        "occurrence": 1
+      },
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      },
+      {
+        "text": "安史之乱",
+        "kind": "event",
+        "id": "anshi-zhiluan"
+      }
+    ]
+  }
 }

@@ -61,7 +61,15 @@
           "part": "卷093·外戚·何准",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "何充",
+            "personId": "he-chong"
+          }
+        ]
+      }
     },
     {
       "id": "nian47-zu",
@@ -108,5 +116,25 @@
       "part": "卷032·穆章何皇后",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "何充",
+      "personId": "he-chong"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "东晋",
+        "kind": "era",
+        "id": "eastern-jin"
+      },
+      {
+        "text": "桓玄篡位",
+        "kind": "event",
+        "id": "huanxuan-cuanwei"
+      }
+    ]
+  }
 }

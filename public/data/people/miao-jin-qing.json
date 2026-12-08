@@ -210,7 +210,15 @@
           "part": "卷一百十三·列传第六十三·苗晋卿",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李林甫",
+            "personId": "li-lin-fu"
+          }
+        ]
+      }
     },
     {
       "id": "yebai-demotion",
@@ -339,5 +347,49 @@
       "part": "卷二百二十三·唐纪三十九",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "李林甫",
+      "personId": "li-lin-fu"
+    },
+    {
+      "text": "安禄山",
+      "personId": "an-lu-shan"
+    },
+    {
+      "text": "杨国忠",
+      "personId": "yang-guo-zhong"
+    },
+    {
+      "text": "元载",
+      "personId": "yuan-zai"
+    },
+    {
+      "text": "李揆",
+      "personId": "li-kui"
+    },
+    {
+      "text": "张延赏",
+      "personId": "zhang-yan-shang"
+    },
+    {
+      "text": "房琯",
+      "personId": "fang-guan"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      },
+      {
+        "text": "凤翔",
+        "kind": "place",
+        "id": "fengxiang"
+      }
+    ]
+  }
 }

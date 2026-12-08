@@ -160,7 +160,16 @@
           "part": "卷39",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      }
     },
     {
       "id": "xindu-gucheng-ying-shizu",
@@ -181,7 +190,15 @@
           "part": "卷39",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李忠",
+            "personId": "li-zhong"
+          }
+        ]
+      }
     },
     {
       "id": "jianwu-wu-nian-zu",
@@ -216,5 +233,36 @@
       "part": "卷39",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "李忠",
+      "personId": "li-zhong"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "昆阳",
+        "kind": "place",
+        "id": "kunyang"
+      },
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      },
+      {
+        "text": "巨鹿",
+        "kind": "place",
+        "id": "julu"
+      },
+      {
+        "text": "邯郸",
+        "kind": "place",
+        "id": "handan",
+        "occurrence": 1
+      }
+    ]
+  }
 }

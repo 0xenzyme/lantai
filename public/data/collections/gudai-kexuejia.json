@@ -1,4 +1,48 @@
 {
+  "proseLinks": {
+    "body": [
+      {
+        "text": "张衡",
+        "personId": "zhang-heng"
+      },
+      {
+        "text": "祖冲之",
+        "personId": "zu-chongzhi"
+      },
+      {
+        "text": "沈括",
+        "personId": "shen-kuo"
+      },
+      {
+        "text": "郭守敬",
+        "personId": "guo-shoujing"
+      },
+      {
+        "text": "徐光启",
+        "personId": "xu-guangqi"
+      }
+    ],
+    "summary": [
+      {
+        "text": "徐光启",
+        "personId": "xu-guangqi"
+      }
+    ],
+    "listBasis": [
+      {
+        "text": "东汉",
+        "kind": "era",
+        "id": "eastern-han"
+      }
+    ],
+    "member:guo-shoujing": [
+      {
+        "text": "汴京",
+        "kind": "place",
+        "id": "kaifeng"
+      }
+    ]
+  },
   "id": "gudai-kexuejia",
   "status": "published",
   "name": "古代科学家",
@@ -112,7 +156,26 @@
       "activePlaces": [
         "luoyang"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "邓骘",
+          "personId": "deng-zhi-121"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      },
+      "aliases": [
+        "张衡",
+        "张平子"
+      ]
     },
     {
       "id": "zu-chongzhi",
@@ -140,7 +203,11 @@
       "activePlaces": [
         "nanjing"
       ],
-      "lane": ""
+      "lane": "",
+      "aliases": [
+        "祖冲之",
+        "祖文远"
+      ]
     },
     {
       "id": "shen-kuo",
@@ -174,7 +241,28 @@
         "kaifeng",
         "zhenjiang"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "王安石",
+          "personId": "wang-anshi"
+        },
+        {
+          "text": "吴充",
+          "personId": "wu-chong"
+        },
+        {
+          "text": "蔡确",
+          "personId": "cai-que"
+        },
+        {
+          "text": "种谔",
+          "personId": "chong-e"
+        }
+      ],
+      "aliases": [
+        "沈存中"
+      ]
     },
     {
       "id": "guo-shoujing",
@@ -202,7 +290,22 @@
       "activePlaces": [
         "beijing"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "张文谦",
+          "personId": "zhang-wenqian"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "西夏",
+            "kind": "era",
+            "id": "xixia"
+          }
+        ]
+      }
     },
     {
       "id": "xu-guangqi",
@@ -235,7 +338,26 @@
         "beijing",
         "shanghai"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "利玛窦",
+          "personId": "li-madou"
+        },
+        {
+          "text": "温体仁",
+          "personId": "wen-tiren"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "上海",
+            "kind": "place",
+            "id": "shanghai"
+          }
+        ]
+      }
     }
   ],
   "resolvedRelations": [],
@@ -280,7 +402,15 @@
           "work": "百度百科：大明历",
           "kind": "database"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "祖冲之",
+            "personId": "zu-chongzhi"
+          }
+        ]
+      }
     },
     {
       "id": "zhangheng-didongyi",
@@ -319,7 +449,21 @@
           "part": "张衡与候风地动仪相关章节",
           "kind": "modern"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "张衡",
+            "personId": "zhang-heng"
+          }
+        ],
+        "result": [
+          {
+            "text": "张衡",
+            "personId": "zhang-heng"
+          }
+        ]
+      }
     }
   ]
 }

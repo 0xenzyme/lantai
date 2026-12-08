@@ -164,7 +164,15 @@
           "part": "卷068·霍光金日磾传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "金日磾",
+            "personId": "jin-mi-di"
+          }
+        ]
+      }
     },
     {
       "id": "tuogu-zuo-jiangjun",
@@ -179,7 +187,23 @@
           "part": "卷068·霍光金日磾传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "霍光",
+            "personId": "huo-guang"
+          },
+          {
+            "text": "金日磾",
+            "personId": "jin-mi-di"
+          },
+          {
+            "text": "孝昭皇帝",
+            "personId": "liu-fuling"
+          }
+        ]
+      }
     },
     {
       "id": "sun-nv-wei-hou",
@@ -194,7 +218,15 @@
           "part": "卷068·霍光金日磾传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "桑乐侯",
+            "personId": "shangguan-an"
+          }
+        ]
+      }
     },
     {
       "id": "zheng-quan",
@@ -243,6 +275,24 @@
       "work": "汉书",
       "part": "卷097上·外戚传上",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "霍光",
+      "personId": "huo-guang"
+    },
+    {
+      "text": "金日磾",
+      "personId": "jin-mi-di"
+    },
+    {
+      "text": "孝昭皇帝",
+      "personId": "liu-fuling"
+    },
+    {
+      "text": "桑乐侯",
+      "personId": "shangguan-an"
     }
   ]
 }

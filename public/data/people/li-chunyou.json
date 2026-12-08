@@ -85,7 +85,16 @@
           "part": "卷12·章宗纪三",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "西夏",
+            "kind": "era",
+            "id": "xixia"
+          }
+        ]
+      }
     },
     {
       "id": "si-wei",
@@ -180,5 +189,29 @@
       "part": "卷1·太祖本纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "夏仁宗",
+      "personId": "li-renxiao"
+    },
+    {
+      "text": "镇夷郡王",
+      "personId": "li-anquan"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "金朝",
+        "kind": "era",
+        "id": "jin-chao"
+      },
+      {
+        "text": "西夏",
+        "kind": "era",
+        "id": "xixia"
+      }
+    ]
+  }
 }

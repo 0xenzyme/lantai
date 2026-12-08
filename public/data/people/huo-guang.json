@@ -508,7 +508,23 @@
           "part": "卷068·霍光金日磾传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "金日磾",
+            "personId": "jin-mi-di"
+          },
+          {
+            "text": "上官桀",
+            "personId": "shangguan-jie"
+          },
+          {
+            "text": "桑弘羊",
+            "personId": "sang-hongyang"
+          }
+        ]
+      }
     },
     {
       "id": "yantie-huiyi",
@@ -537,7 +553,19 @@
           "part": "卷068·霍光金日磾传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "上官桀",
+            "personId": "shangguan-jie"
+          },
+          {
+            "text": "桑弘羊",
+            "personId": "sang-hongyang"
+          }
+        ]
+      }
     },
     {
       "id": "fei-changyiwang",
@@ -566,7 +594,15 @@
           "part": "卷068·霍光金日磾传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "霍禹",
+            "personId": "huo-yu"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -585,5 +621,40 @@
       "part": "卷008·宣帝纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "霍去病",
+      "personId": "huo-qubing"
+    },
+    {
+      "text": "金日磾",
+      "personId": "jin-mi-di"
+    },
+    {
+      "text": "上官桀",
+      "personId": "shangguan-jie"
+    },
+    {
+      "text": "桑弘羊",
+      "personId": "sang-hongyang"
+    },
+    {
+      "text": "孝昭皇帝",
+      "personId": "liu-fuling"
+    },
+    {
+      "text": "霍禹",
+      "personId": "huo-yu"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      }
+    ]
+  }
 }

@@ -190,7 +190,16 @@
           "part": "卷二",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "咸阳",
+            "kind": "place",
+            "id": "xianyang"
+          }
+        ]
+      }
     },
     {
       "id": "qin-wei-campaign",
@@ -257,5 +266,28 @@
       "part": "卷二",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "秦献公",
+      "personId": "ying-shixi"
+    },
+    {
+      "text": "魏惠王",
+      "personId": "wei-huiwang"
+    },
+    {
+      "text": "周显王",
+      "personId": "zhou-xianwang"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "咸阳",
+        "kind": "place",
+        "id": "xianyang"
+      }
+    ]
+  }
 }

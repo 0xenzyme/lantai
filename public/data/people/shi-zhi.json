@@ -111,7 +111,17 @@
           "part": "卷107·载记第七·石祗附传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "邯郸",
+            "kind": "place",
+            "id": "handan",
+            "occurrence": 1
+          }
+        ]
+      }
     },
     {
       "id": "shi-zhi-xiangguo-dabajian",
@@ -165,5 +175,33 @@
       "part": "载记第七",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "石虎",
+      "personId": "shi-hu"
+    },
+    {
+      "text": "石鉴",
+      "personId": "shi-jian-houzhao"
+    },
+    {
+      "text": "冉闵",
+      "personId": "ran-min"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "邯郸",
+        "kind": "place",
+        "id": "handan"
+      },
+      {
+        "text": "东晋",
+        "kind": "era",
+        "id": "eastern-jin"
+      }
+    ]
+  }
 }

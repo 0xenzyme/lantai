@@ -186,7 +186,15 @@
           "part": "卷二百一十二·宰辅表三",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "蔡京",
+            "personId": "cai-jing"
+          }
+        ]
+      }
     },
     {
       "id": "daguan3-daixiang",
@@ -211,7 +219,15 @@
           "part": "卷三百五十一·列传第一百一十·何执中",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "蔡京",
+            "personId": "cai-jing"
+          }
+        ]
+      }
     },
     {
       "id": "zhenghe2-taizai",
@@ -305,5 +321,28 @@
       "part": "卷二百四·艺文志",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "曾巩",
+      "personId": "zeng-gong"
+    },
+    {
+      "text": "蔡京",
+      "personId": "cai-jing"
+    },
+    {
+      "text": "郑居中",
+      "personId": "zheng-juzhong"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "苏州",
+        "kind": "place",
+        "id": "suzhou"
+      }
+    ]
+  }
 }

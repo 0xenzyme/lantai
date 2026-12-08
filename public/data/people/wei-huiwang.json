@@ -217,7 +217,15 @@
           "part": "魏世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "庞涓",
+            "personId": "pang-juan"
+          }
+        ]
+      }
     },
     {
       "id": "weihui-daliang",
@@ -243,7 +251,15 @@
           "part": "魏世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "孟轲",
+            "personId": "meng-zi"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -287,5 +303,41 @@
       "part": "孫子吳起列傳",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "魏武侯",
+      "personId": "wei-wuhou"
+    },
+    {
+      "text": "孙膑",
+      "personId": "sun-bin"
+    },
+    {
+      "text": "庞涓",
+      "personId": "pang-juan"
+    },
+    {
+      "text": "齐威王",
+      "personId": "tian-yinqi"
+    },
+    {
+      "text": "淳于髡",
+      "personId": "chunyu-kun"
+    },
+    {
+      "text": "孟轲",
+      "personId": "meng-zi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "马陵",
+        "kind": "place",
+        "id": "maling",
+        "occurrence": 1
+      }
+    ]
+  }
 }

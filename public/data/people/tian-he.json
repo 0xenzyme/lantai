@@ -140,7 +140,15 @@
           "part": "卷001",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "魏文侯",
+            "personId": "wei-wenhou"
+          }
+        ]
+      }
     },
     {
       "id": "tianhe-zhou",
@@ -215,6 +223,20 @@
       "work": "史記",
       "part": "六國年表",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "齐康公",
+      "personId": "tian-kanggong"
+    },
+    {
+      "text": "周安王",
+      "personId": "zhou-anwang"
+    },
+    {
+      "text": "魏文侯",
+      "personId": "wei-wenhou"
     }
   ]
 }

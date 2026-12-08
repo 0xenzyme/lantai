@@ -20,6 +20,14 @@
     "mongol",
     "yuan"
   ],
+  "proseLinks": {
+    "summary": [
+      {
+        "text": "陆秀夫",
+        "personId": "lu-xiufu"
+      }
+    ]
+  },
   "contractVersion": 1,
   "eraRoles": [
     {
@@ -80,7 +88,16 @@
           "note": "至元十六年崖山，广王赴海死",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "崖山",
+            "kind": "place",
+            "id": "yashan"
+          }
+        ]
+      }
     },
     {
       "id": "yashan-zhizhan",
@@ -148,7 +165,28 @@
           "note": "二月陆秀夫负赵昺投海",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "张弘范",
+            "personId": "zhang-hongfan"
+          },
+          {
+            "text": "张世杰",
+            "personId": "zhang-shijie"
+          },
+          {
+            "text": "陆秀夫",
+            "personId": "lu-xiufu"
+          },
+          {
+            "text": "崖山",
+            "kind": "place",
+            "id": "yashan"
+          }
+        ]
+      }
     }
   ],
   "people": [
@@ -188,6 +226,15 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "song",
+        "mongol",
+        "yuan"
+      ],
+      "aliases": [
+        "陆君实",
+        "陆忠烈"
+      ],
       "roles": [
         "event",
         "experience",
@@ -236,6 +283,17 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "song",
+        "mongol",
+        "yuan"
+      ],
+      "aliases": [
+        "文宋瑞",
+        "文履善",
+        "文文山",
+        "文丞相"
+      ],
       "roles": [
         "event",
         "experience",
@@ -276,6 +334,14 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "song",
+        "mongol",
+        "yuan"
+      ],
+      "aliases": [
+        "张仲畴"
+      ],
       "roles": [
         "event",
         "experience",
@@ -320,6 +386,15 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "song",
+        "mongol",
+        "yuan"
+      ],
+      "aliases": [
+        "张少保",
+        "越国公"
+      ],
       "roles": [
         "event",
         "experience",
@@ -334,6 +409,22 @@
   ],
   "collectionRecords": [
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "文天祥",
+            "personId": "wen-tianxiang"
+          },
+          {
+            "text": "陆秀夫",
+            "personId": "lu-xiufu"
+          },
+          {
+            "text": "张世杰",
+            "personId": "zhang-shijie"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "song-mo-san-jie",
       "name": "宋末三杰",

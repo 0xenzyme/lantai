@@ -165,7 +165,19 @@
           "part": "卷052·窦田灌韩传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李广",
+            "personId": "li-guang"
+          },
+          {
+            "text": "韩安国",
+            "personId": "han-anguo"
+          }
+        ]
+      }
     },
     {
       "id": "feng-nanjiao-hou",
@@ -180,7 +192,19 @@
           "part": "卷055·卫青霍去病传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "卫青",
+            "personId": "wei-qing"
+          },
+          {
+            "text": "李蔡",
+            "personId": "li-cai"
+          }
+        ]
+      }
     },
     {
       "id": "mobei-zuo-jiangjun",
@@ -195,7 +219,20 @@
           "part": "卷055·卫青霍去病传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李广",
+            "personId": "li-guang"
+          },
+          {
+            "text": "定襄",
+            "kind": "place",
+            "id": "dingxiang"
+          }
+        ]
+      }
     },
     {
       "id": "taichu-baixiang",
@@ -215,7 +252,15 @@
           "part": "卷066·公孙刘田王杨蔡陈郑传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "石庆",
+            "personId": "shi-qing"
+          }
+        ]
+      }
     },
     {
       "id": "zhenghe-wugu",
@@ -264,5 +309,50 @@
       "part": "卷052·窦田灌韩传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "卫皇后",
+      "personId": "wei-zifu"
+    },
+    {
+      "text": "李广",
+      "personId": "li-guang"
+    },
+    {
+      "text": "卫青",
+      "personId": "wei-qing"
+    },
+    {
+      "text": "石庆",
+      "personId": "shi-qing"
+    },
+    {
+      "text": "李蔡",
+      "personId": "li-cai"
+    },
+    {
+      "text": "刘屈氂",
+      "personId": "liu-qu-mao"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "定襄",
+        "kind": "place",
+        "id": "dingxiang"
+      },
+      {
+        "text": "漠北",
+        "kind": "place",
+        "id": "mobei"
+      },
+      {
+        "text": "西汉",
+        "kind": "era",
+        "id": "western-han"
+      }
+    ]
+  }
 }

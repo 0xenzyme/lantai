@@ -199,7 +199,20 @@
           "part": "卷四十七·瀛国公纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "贾似道",
+            "personId": "jia-sidao"
+          },
+          {
+            "text": "绍兴",
+            "kind": "place",
+            "id": "shaoxing"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -228,5 +241,20 @@
       "part": "卷一百七十八",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "贾似道",
+      "personId": "jia-sidao"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "绍兴",
+        "kind": "place",
+        "id": "shaoxing"
+      }
+    ]
+  }
 }

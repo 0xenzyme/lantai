@@ -142,7 +142,15 @@
           "part": "卷027",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "呼韩邪",
+            "personId": "hu-han-xie"
+          }
+        ]
+      }
     },
     {
       "id": "huhanxie-laichao",
@@ -161,7 +169,15 @@
           "part": "卷008·宣帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "呼韩邪",
+            "personId": "hu-han-xie"
+          }
+        ]
+      }
     },
     {
       "id": "chen-tang-gong-zhizhi",
@@ -180,7 +196,19 @@
           "part": "卷009·元帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "甘延寿",
+            "personId": "gan-yanshou"
+          },
+          {
+            "text": "陈汤",
+            "personId": "chen-tang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -218,6 +246,16 @@
       "work": "资治通鉴",
       "part": "卷029",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "甘延寿",
+      "personId": "gan-yanshou"
+    },
+    {
+      "text": "陈汤",
+      "personId": "chen-tang"
     }
   ]
 }

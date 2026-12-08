@@ -114,7 +114,19 @@
           "part": "马燧传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李抱真",
+            "personId": "li-baozhen"
+          },
+          {
+            "text": "李晟",
+            "personId": "li-sheng"
+          }
+        ]
+      }
     },
     {
       "id": "ma-sui-huanshui",
@@ -159,7 +171,15 @@
           "part": "马燧传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李晟",
+            "personId": "li-sheng"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -168,5 +188,28 @@
       "part": "马燧传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "李抱真",
+      "personId": "li-baozhen"
+    },
+    {
+      "text": "李晟",
+      "personId": "li-sheng"
+    },
+    {
+      "text": "浑瑊",
+      "personId": "hun-jian"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "安史之乱",
+        "kind": "event",
+        "id": "anshi-zhiluan"
+      }
+    ]
+  }
 }

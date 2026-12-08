@@ -321,7 +321,19 @@
           "part": "卷八十·王羲之传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王羲之",
+            "personId": "wang-xizhi"
+          },
+          {
+            "text": "孙绰",
+            "personId": "sun-chuo"
+          }
+        ]
+      }
     },
     {
       "id": "huan-wen-sima",
@@ -336,7 +348,15 @@
           "part": "谢安传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "桓温",
+            "personId": "huan-wen"
+          }
+        ]
+      }
     },
     {
       "id": "feishui-zhizhan",
@@ -350,7 +370,24 @@
           "part": "谢安传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "苻坚",
+            "personId": "fu-jian"
+          },
+          {
+            "text": "谢玄",
+            "personId": "xie-xuan"
+          },
+          {
+            "text": "东晋",
+            "kind": "era",
+            "id": "eastern-jin"
+          }
+        ]
+      }
     },
     {
       "id": "xiexuan-beifa",
@@ -364,7 +401,15 @@
           "part": "谢安传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "谢玄",
+            "personId": "xie-xuan"
+          }
+        ]
+      }
     },
     {
       "id": "xincheng-huanjia",
@@ -402,6 +447,44 @@
       "work": "资治通鉴",
       "part": "卷一百六·晋纪二十八",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "王羲之",
+      "personId": "wang-xizhi"
+    },
+    {
+      "text": "支遁",
+      "personId": "zhi-dun"
+    },
+    {
+      "text": "孙绰",
+      "personId": "sun-chuo"
+    },
+    {
+      "text": "桓温",
+      "personId": "huan-wen"
+    },
+    {
+      "text": "袁宏",
+      "personId": "yuan-hong-jin"
+    },
+    {
+      "text": "苻坚",
+      "personId": "fu-jian"
+    },
+    {
+      "text": "桓冲",
+      "personId": "huan-chong"
+    },
+    {
+      "text": "桓伊",
+      "personId": "huan-yi-jin"
+    },
+    {
+      "text": "刘牢之",
+      "personId": "liu-laozhi"
     }
   ]
 }

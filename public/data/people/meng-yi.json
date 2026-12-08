@@ -110,7 +110,15 @@
           "part": "蒙恬列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "蒙恬",
+            "personId": "meng-tian"
+          }
+        ]
+      }
     },
     {
       "id": "fa-zhi-zhao-gao",
@@ -123,7 +131,15 @@
           "part": "蒙恬列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "赵高",
+            "personId": "zhao-gao"
+          }
+        ]
+      }
     },
     {
       "id": "huan-dao-shan-chuan",
@@ -158,7 +174,19 @@
           "part": "卷七 秦纪二",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "赵高",
+            "personId": "zhao-gao"
+          },
+          {
+            "text": "蒙恬",
+            "personId": "meng-tian"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -176,6 +204,16 @@
       "work": "资治通鉴",
       "part": "卷七 秦纪二",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "蒙恬",
+      "personId": "meng-tian"
+    },
+    {
+      "text": "赵高",
+      "personId": "zhao-gao"
     }
   ]
 }

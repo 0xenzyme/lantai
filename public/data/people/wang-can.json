@@ -119,7 +119,16 @@
           "part": "魏书·王卫二刘傅传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "建安七子",
+            "kind": "collection",
+            "id": "jianan-qizi"
+          }
+        ]
+      }
     },
     {
       "id": "wang-can-huai",
@@ -211,7 +220,15 @@
           "part": "魏书·王卫二刘傅传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘表",
+            "personId": "liu-biao"
+          }
+        ]
+      }
     },
     {
       "id": "guicao-guicong",
@@ -224,7 +241,15 @@
           "part": "魏书·王卫二刘傅传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘表",
+            "personId": "liu-biao"
+          }
+        ]
+      }
     },
     {
       "id": "shizhong-dianli",
@@ -262,5 +287,24 @@
       "part": "魏书·王卫二刘傅传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "刘表",
+      "personId": "liu-biao"
+    },
+    {
+      "text": "曹操",
+      "personId": "cao-cao"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      }
+    ]
+  }
 }

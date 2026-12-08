@@ -77,7 +77,16 @@
           "part": "卷194·司空图传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "咸阳",
+            "kind": "place",
+            "id": "xianyang"
+          }
+        ]
+      }
     },
     {
       "id": "retires-wangguan",
@@ -123,5 +132,24 @@
       "part": "卷266·后梁纪一",
       "kind": "classic"
     }
-  ]
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      },
+      {
+        "text": "咸阳",
+        "kind": "place",
+        "id": "xianyang"
+      },
+      {
+        "text": "凤翔",
+        "kind": "place",
+        "id": "fengxiang"
+      }
+    ]
+  }
 }

@@ -1,4 +1,75 @@
 {
+  "proseLinks": {
+    "body": [
+      {
+        "text": "李昪",
+        "personId": "li-bian"
+      },
+      {
+        "text": "李璟",
+        "personId": "li-jing-916"
+      },
+      {
+        "text": "李煜",
+        "personId": "li-yu-937"
+      },
+      {
+        "text": "唐朝",
+        "kind": "era",
+        "id": "tang"
+      },
+      {
+        "text": "金陵",
+        "kind": "place",
+        "id": "nanjing"
+      }
+    ],
+    "summary": [
+      {
+        "text": "李昪",
+        "personId": "li-bian"
+      },
+      {
+        "text": "李璟",
+        "personId": "li-jing-916"
+      },
+      {
+        "text": "李煜",
+        "personId": "li-yu-937"
+      }
+    ],
+    "listBasis": [
+      {
+        "text": "李昪",
+        "personId": "li-bian"
+      },
+      {
+        "text": "李璟",
+        "personId": "li-jing-916"
+      },
+      {
+        "text": "李煜",
+        "personId": "li-yu-937"
+      }
+    ],
+    "member:li-jing-916": [
+      {
+        "text": "李昪",
+        "personId": "li-bian"
+      }
+    ],
+    "member:li-yu-937": [
+      {
+        "text": "李璟",
+        "personId": "li-jing-916"
+      },
+      {
+        "text": "金陵",
+        "kind": "place",
+        "id": "nanjing"
+      }
+    ]
+  },
   "id": "nantang-junzhu",
   "status": "published",
   "name": "南唐三主",
@@ -90,7 +161,35 @@
         "nanjing",
         "zhenjiang"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "徐温",
+          "personId": "xu-wen"
+        },
+        {
+          "text": "宋齐丘",
+          "personId": "song-qi-qiu"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "徐州",
+            "kind": "place",
+            "id": "xuzhou"
+          },
+          {
+            "text": "金陵",
+            "kind": "place",
+            "id": "nanjing",
+            "occurrence": 1
+          }
+        ]
+      },
+      "aliases": [
+        "徐知诰"
+      ]
     },
     {
       "id": "li-jing-916",
@@ -121,7 +220,69 @@
         "nanjing",
         "nanchang"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "李昪",
+          "personId": "li-bian"
+        },
+        {
+          "text": "宋齐丘",
+          "personId": "song-qi-qiu"
+        },
+        {
+          "text": "冯延巳",
+          "personId": "feng-yansi"
+        },
+        {
+          "text": "王延政",
+          "personId": "wang-yanzheng"
+        },
+        {
+          "text": "马希萼",
+          "personId": "ma-xi-e"
+        },
+        {
+          "text": "马希崇",
+          "personId": "ma-xichong"
+        },
+        {
+          "text": "柴荣",
+          "personId": "chai-rong"
+        },
+        {
+          "text": "赵匡胤",
+          "personId": "zhao-kuangyin"
+        },
+        {
+          "text": "李从嘉",
+          "personId": "li-yu-937"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "金陵",
+            "kind": "place",
+            "id": "nanjing"
+          },
+          {
+            "text": "唐朝",
+            "kind": "era",
+            "id": "tang"
+          },
+          {
+            "text": "福州",
+            "kind": "place",
+            "id": "fuzhou",
+            "occurrence": 1
+          }
+        ]
+      },
+      "aliases": [
+        "李景通",
+        "李景"
+      ]
     },
     {
       "id": "li-yu-937",
@@ -151,7 +312,42 @@
       "activePlaces": [
         "nanjing"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "南唐元宗",
+          "personId": "li-jing-916"
+        },
+        {
+          "text": "宋太祖",
+          "personId": "zhao-kuangyin"
+        },
+        {
+          "text": "韩熙载",
+          "personId": "han-xizai"
+        },
+        {
+          "text": "曹彬",
+          "personId": "cao-bin"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "金陵",
+            "kind": "place",
+            "id": "nanjing"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      },
+      "aliases": [
+        "李从嘉"
+      ]
     }
   ],
   "resolvedRelations": [

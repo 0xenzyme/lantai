@@ -161,7 +161,15 @@
           "part": "卷054·李广苏建传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "苏武",
+            "personId": "su-wu"
+          }
+        ]
+      }
     },
     {
       "id": "shi-wusun",
@@ -208,7 +216,15 @@
           "part": "卷070·傅常郑甘陈段传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "霍光",
+            "personId": "huo-guang"
+          }
+        ]
+      }
     },
     {
       "id": "you-jiangjun",
@@ -224,7 +240,19 @@
           "part": "卷070·傅常郑甘陈段传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "苏武",
+            "personId": "su-wu"
+          },
+          {
+            "text": "赵充国",
+            "personId": "zhao-chongguo"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -237,6 +265,20 @@
       "work": "汉书",
       "part": "卷054·李广苏建传",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "苏武",
+      "personId": "su-wu"
+    },
+    {
+      "text": "霍光",
+      "personId": "huo-guang"
+    },
+    {
+      "text": "赵充国",
+      "personId": "zhao-chongguo"
     }
   ]
 }

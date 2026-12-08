@@ -1,4 +1,63 @@
 {
+  "proseLinks": {
+    "body": [
+      {
+        "text": "汉献帝",
+        "personId": "liu-xie-xiandi"
+      },
+      {
+        "text": "唐哀帝李柷",
+        "personId": "li-chu"
+      },
+      {
+        "text": "溥仪",
+        "personId": "xuan-tong"
+      },
+      {
+        "text": "唐朝",
+        "kind": "era",
+        "id": "tang"
+      },
+      {
+        "text": "甲申之变",
+        "kind": "event",
+        "id": "jiashen-zhibian"
+      }
+    ],
+    "summary": [
+      {
+        "text": "汉献帝",
+        "personId": "liu-xie-xiandi"
+      },
+      {
+        "text": "唐哀帝",
+        "personId": "li-chu"
+      },
+      {
+        "text": "北京",
+        "kind": "place",
+        "id": "beijing"
+      }
+    ],
+    "listBasis": [
+      {
+        "text": "东汉",
+        "kind": "era",
+        "id": "eastern-han"
+      },
+      {
+        "text": "清朝",
+        "kind": "era",
+        "id": "qing"
+      }
+    ],
+    "member:li-chu": [
+      {
+        "text": "济阴王",
+        "personId": "li-chu"
+      }
+    ]
+  },
   "id": "modai-huangdi",
   "status": "published",
   "name": "末代皇帝",
@@ -100,7 +159,64 @@
         "luoyang",
         "changan"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "汉灵帝",
+          "personId": "liu-hong"
+        },
+        {
+          "text": "王美人",
+          "personId": "wang-meiren"
+        },
+        {
+          "text": "何皇后",
+          "personId": "he-hou-ling"
+        },
+        {
+          "text": "董卓",
+          "personId": "dong-zhuo"
+        },
+        {
+          "text": "弘农王",
+          "personId": "liu-bian"
+        },
+        {
+          "text": "王允",
+          "personId": "wang-yun"
+        },
+        {
+          "text": "曹操",
+          "personId": "cao-cao"
+        },
+        {
+          "text": "董承",
+          "personId": "dong-cheng"
+        },
+        {
+          "text": "伏皇后",
+          "personId": "fu-shou"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang",
+            "occurrence": 1
+          }
+        ]
+      },
+      "aliases": [
+        "刘协",
+        "汉献帝"
+      ]
     },
     {
       "id": "li-chu",
@@ -130,7 +246,27 @@
         "changan",
         "luoyang"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "唐昭宗",
+          "personId": "li-ye"
+        },
+        {
+          "text": "朱全忠",
+          "personId": "zhu-wen"
+        },
+        {
+          "text": "裴贽",
+          "personId": "pei-zhi"
+        }
+      ],
+      "aliases": [
+        "李柷",
+        "李祚",
+        "唐哀帝",
+        "济阴王"
+      ]
     },
     {
       "id": "zhu-youjian",
@@ -158,7 +294,35 @@
       "activePlaces": [
         "beijing"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "魏忠贤",
+          "personId": "wei-zhongxian"
+        },
+        {
+          "text": "袁崇焕",
+          "personId": "yuan-chonghuan"
+        },
+        {
+          "text": "李自成",
+          "personId": "li-zicheng"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "大清",
+            "kind": "era",
+            "id": "qing"
+          },
+          {
+            "text": "襄阳",
+            "kind": "place",
+            "id": "xiangyang"
+          }
+        ]
+      }
     },
     {
       "id": "xuan-tong",
@@ -186,7 +350,35 @@
       "activePlaces": [
         "beijing"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "载沣",
+          "personId": "zai-feng"
+        },
+        {
+          "text": "袁世凯",
+          "personId": "yuan-shikai"
+        },
+        {
+          "text": "隆裕太后",
+          "personId": "long-yu"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "中华民国",
+            "kind": "era",
+            "id": "minguo"
+          }
+        ]
+      },
+      "aliases": [
+        "溥仪",
+        "宣统",
+        "清逊帝"
+      ]
     }
   ],
   "resolvedRelations": [],
@@ -234,7 +426,39 @@
           "part": "献帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "汉献帝",
+            "personId": "liu-xie-xiandi"
+          },
+          {
+            "text": "曹丕",
+            "personId": "cao-pi"
+          },
+          {
+            "text": "东汉",
+            "kind": "era",
+            "id": "eastern-han"
+          }
+        ],
+        "result": [
+          {
+            "text": "曹丕",
+            "personId": "cao-pi"
+          },
+          {
+            "text": "汉献帝",
+            "personId": "liu-xie-xiandi"
+          },
+          {
+            "text": "东汉",
+            "kind": "era",
+            "id": "eastern-han"
+          }
+        ]
+      }
     },
     {
       "id": "jiashen-zhibian",
@@ -299,7 +523,27 @@
           "note": "顺治元年三月李自成陷燕京，明帝自经",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "李自成",
+            "personId": "li-zicheng"
+          },
+          {
+            "text": "北京",
+            "kind": "place",
+            "id": "beijing"
+          }
+        ],
+        "result": [
+          {
+            "text": "北京",
+            "kind": "place",
+            "id": "beijing"
+          }
+        ]
+      }
     },
     {
       "id": "qingdi-tuiwei",
@@ -355,7 +599,15 @@
           "note": "皇太后懿旨，以袁世凱公忠體國，封一等侯爵",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "袁世凯",
+            "personId": "yuan-shikai"
+          }
+        ]
+      }
     },
     {
       "id": "zhu-wen-dai-tang",
@@ -406,7 +658,39 @@
           "part": "哀帝本纪、朱全忠传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "朱温",
+            "personId": "zhu-wen"
+          },
+          {
+            "text": "唐哀帝李柷",
+            "personId": "li-chu"
+          },
+          {
+            "text": "唐朝",
+            "kind": "era",
+            "id": "tang"
+          }
+        ],
+        "result": [
+          {
+            "text": "唐哀帝",
+            "personId": "li-chu"
+          },
+          {
+            "text": "朱温",
+            "personId": "zhu-wen"
+          },
+          {
+            "text": "唐朝",
+            "kind": "era",
+            "id": "tang"
+          }
+        ]
+      }
     }
   ]
 }

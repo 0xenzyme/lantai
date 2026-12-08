@@ -112,7 +112,15 @@
           "part": "卷129·列传第七十九 张延赏",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李晟",
+            "personId": "li-sheng"
+          }
+        ]
+      }
     },
     {
       "id": "zhenyuan-3-si",
@@ -135,5 +143,28 @@
       "part": "卷129·列传第七十九 张延赏",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "苗晋卿",
+      "personId": "miao-jin-qing"
+    },
+    {
+      "text": "李晟",
+      "personId": "li-sheng"
+    },
+    {
+      "text": "张弘靖",
+      "personId": "zhang-hongjing"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "凤翔",
+        "kind": "place",
+        "id": "fengxiang"
+      }
+    ]
+  }
 }

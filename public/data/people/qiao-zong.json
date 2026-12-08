@@ -90,7 +90,16 @@
           "part": "卷100·谯纵传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "成都",
+            "kind": "place",
+            "id": "chengdu"
+          }
+        ]
+      }
     },
     {
       "id": "qiaozong-chengfan-407",
@@ -104,7 +113,15 @@
           "part": "卷114·晋纪三十六·公元407-409年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "卢循",
+            "personId": "lu-xun-yuxian"
+          }
+        ]
+      }
     },
     {
       "id": "qiaozong-koujingzhou-410",
@@ -118,7 +135,15 @@
           "part": "卷115·晋纪三十七·义熙六年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "桓谦",
+            "personId": "huan-qian"
+          }
+        ]
+      }
     },
     {
       "id": "qiaozong-zisi-413",
@@ -146,5 +171,34 @@
       "part": "卷100·谯纵传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "姚兴",
+      "personId": "yao-xing"
+    },
+    {
+      "text": "刘裕",
+      "personId": "liu-yu"
+    },
+    {
+      "text": "桓谦",
+      "personId": "huan-qian"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "成都",
+        "kind": "place",
+        "id": "chengdu",
+        "occurrence": 1
+      },
+      {
+        "text": "江陵",
+        "kind": "place",
+        "id": "jiangling"
+      }
+    ]
+  }
 }

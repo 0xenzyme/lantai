@@ -279,7 +279,15 @@
           "part": "卷七十六",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "傅嘏",
+            "personId": "fu-gu"
+          }
+        ]
+      }
     },
     {
       "id": "shouchun-po-dan",
@@ -306,7 +314,16 @@
           "part": "卷七十七",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "寿春",
+            "kind": "place",
+            "id": "shouchun"
+          }
+        ]
+      }
     },
     {
       "id": "dudu-guanzhong",
@@ -340,7 +357,24 @@
           "part": "魏书·王毌丘诸葛邓钟传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "姜维",
+            "personId": "jiang-wei"
+          },
+          {
+            "text": "刘禅",
+            "personId": "liu-shan"
+          },
+          {
+            "text": "剑阁",
+            "kind": "place",
+            "id": "jiange"
+          }
+        ]
+      }
     },
     {
       "id": "chengdu-moufan",
@@ -370,7 +404,20 @@
           "part": "卷七十八",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "姜维",
+            "personId": "jiang-wei"
+          },
+          {
+            "text": "成都",
+            "kind": "place",
+            "id": "chengdu"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -399,5 +446,67 @@
       "part": "卷七十八",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "钟繇",
+      "personId": "zhong-yao"
+    },
+    {
+      "text": "高贵乡公",
+      "personId": "cao-mao"
+    },
+    {
+      "text": "傅嘏",
+      "personId": "fu-gu"
+    },
+    {
+      "text": "司马文王",
+      "personId": "sima-zhao"
+    },
+    {
+      "text": "诸葛诞",
+      "personId": "zhuge-dan"
+    },
+    {
+      "text": "嵇康",
+      "personId": "ji-kang"
+    },
+    {
+      "text": "姜维",
+      "personId": "jiang-wei"
+    },
+    {
+      "text": "邓艾",
+      "personId": "deng-ai"
+    },
+    {
+      "text": "张翼",
+      "personId": "zhang-yi-shu"
+    },
+    {
+      "text": "刘禅",
+      "personId": "liu-shan"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "寿春",
+        "kind": "place",
+        "id": "shouchun"
+      },
+      {
+        "text": "剑阁",
+        "kind": "place",
+        "id": "jiange"
+      },
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan",
+        "occurrence": 1
+      }
+    ]
+  }
 }

@@ -124,7 +124,16 @@
           "part": "卷一百八十三·隋纪七",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "荥阳",
+            "kind": "place",
+            "id": "xingyang"
+          }
+        ]
+      }
     },
     {
       "id": "dahaisi-zhan-xutuoda",
@@ -212,5 +221,32 @@
       "part": "卷一百八十四·隋纪八",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "李密",
+      "personId": "li-mi"
+    },
+    {
+      "text": "张须陀",
+      "personId": "zhang-xu-tuo"
+    },
+    {
+      "text": "越王侗",
+      "personId": "yang-dong"
+    },
+    {
+      "text": "王世充",
+      "personId": "wang-shichong"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "荥阳",
+        "kind": "place",
+        "id": "xingyang"
+      }
+    ]
+  }
 }

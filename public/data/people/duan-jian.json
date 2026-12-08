@@ -226,7 +226,15 @@
           "part": "皇甫张段列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "桥玄",
+            "personId": "qiao-xuan"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -245,5 +253,28 @@
       "part": "卷57 汉纪四十九",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "皇甫规",
+      "personId": "huangfu-gui"
+    },
+    {
+      "text": "张奂",
+      "personId": "zhang-huan"
+    },
+    {
+      "text": "桥玄",
+      "personId": "qiao-xuan"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "姑臧",
+        "kind": "place",
+        "id": "wuwei"
+      }
+    ]
+  }
 }

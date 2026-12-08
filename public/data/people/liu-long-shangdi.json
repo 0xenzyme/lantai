@@ -148,7 +148,15 @@
           "part": "卷49 汉纪四十一",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "邓骘",
+            "personId": "deng-zhi-121"
+          }
+        ]
+      }
     },
     {
       "id": "yanping-jiansu-shaomin",
@@ -186,7 +194,19 @@
           "part": "卷49 汉纪四十一",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "邓骘",
+            "personId": "deng-zhi-121"
+          },
+          {
+            "text": "孝和皇帝",
+            "personId": "liu-zhao"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -220,5 +240,36 @@
       "part": "卷49 汉纪四十一",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "汉和帝",
+      "personId": "liu-zhao"
+    },
+    {
+      "text": "邓太后",
+      "personId": "deng-sui"
+    },
+    {
+      "text": "邓骘",
+      "personId": "deng-zhi-121"
+    },
+    {
+      "text": "刘庆",
+      "personId": "liu-qing"
+    },
+    {
+      "text": "刘祜",
+      "personId": "liu-hu"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "东汉",
+        "kind": "era",
+        "id": "eastern-han"
+      }
+    ]
+  }
 }

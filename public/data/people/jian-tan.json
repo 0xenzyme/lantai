@@ -264,7 +264,31 @@
           "part": "卷三十九·汉纪三十一",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "冯异",
+            "personId": "feng-yi"
+          },
+          {
+            "text": "铫期",
+            "personId": "yao-qi"
+          },
+          {
+            "text": "祭遵",
+            "personId": "jia-zun"
+          },
+          {
+            "text": "臧宫",
+            "personId": "zang-gong"
+          },
+          {
+            "text": "王霸",
+            "personId": "wang-ba"
+          }
+        ]
+      }
     },
     {
       "id": "bie-po-daqiang",
@@ -290,7 +314,15 @@
           "part": "卷四十·汉纪三十二",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "耿弇",
+            "personId": "geng-yan"
+          }
+        ]
+      }
     },
     {
       "id": "chen-kai-shangdongmen",
@@ -315,7 +347,15 @@
           "part": "卷四十·汉纪三十二",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "朱祐",
+            "personId": "zhu-you"
+          }
+        ]
+      }
     },
     {
       "id": "yedeng-wancheng",
@@ -340,7 +380,15 @@
           "part": "卷四十·汉纪三十二",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "吴汉",
+            "personId": "wu-han"
+          }
+        ]
+      }
     },
     {
       "id": "zuocao-dingfeng-hefei",
@@ -409,5 +457,48 @@
       "part": "光武皇帝纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "冯异",
+      "personId": "feng-yi"
+    },
+    {
+      "text": "铫期",
+      "personId": "yao-qi"
+    },
+    {
+      "text": "祭遵",
+      "personId": "jia-zun"
+    },
+    {
+      "text": "臧宫",
+      "personId": "zang-gong"
+    },
+    {
+      "text": "王霸",
+      "personId": "wang-ba"
+    },
+    {
+      "text": "耿弇",
+      "personId": "geng-yan"
+    },
+    {
+      "text": "吴汉",
+      "personId": "wu-han"
+    },
+    {
+      "text": "朱祐",
+      "personId": "zhu-you"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

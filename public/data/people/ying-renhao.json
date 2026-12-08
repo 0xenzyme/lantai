@@ -188,7 +188,19 @@
           "part": "秦本紀",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "百里奚",
+            "personId": "bai-lixi"
+          },
+          {
+            "text": "蹇叔",
+            "personId": "jian-shu"
+          }
+        ]
+      }
     },
     {
       "id": "hanyuan-zhizhan",
@@ -202,7 +214,15 @@
           "part": "秦本紀",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "晋惠公",
+            "personId": "jin-huigong"
+          }
+        ]
+      }
     },
     {
       "id": "qinmu-na-chonger",
@@ -228,7 +248,19 @@
           "part": "秦本紀",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "蹇叔",
+            "personId": "jian-shu"
+          },
+          {
+            "text": "百里奚",
+            "personId": "bai-lixi"
+          }
+        ]
+      }
     },
     {
       "id": "qinmu-baxirong",
@@ -242,7 +274,15 @@
           "part": "秦本紀",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "由余",
+            "personId": "you-yu"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -261,5 +301,40 @@
       "part": "卷18",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "秦德公",
+      "personId": "qin-degong"
+    },
+    {
+      "text": "百里奚",
+      "personId": "bai-lixi"
+    },
+    {
+      "text": "蹇叔",
+      "personId": "jian-shu"
+    },
+    {
+      "text": "晋惠公",
+      "personId": "jin-huigong"
+    },
+    {
+      "text": "晋文公",
+      "personId": "ji-chonger"
+    },
+    {
+      "text": "由余",
+      "personId": "you-yu"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "韩原之战",
+        "kind": "event",
+        "id": "hanyuan-zhizhan"
+      }
+    ]
+  }
 }

@@ -164,7 +164,15 @@
           "part": "卷23·庄烈帝本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "钱龙锡",
+            "personId": "qian-longxi"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -188,5 +196,24 @@
       "part": "卷306·阉党传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "魏忠贤",
+      "personId": "wei-zhongxian"
+    },
+    {
+      "text": "钱龙锡",
+      "personId": "qian-longxi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "大清",
+        "kind": "era",
+        "id": "qing"
+      }
+    ]
+  }
 }

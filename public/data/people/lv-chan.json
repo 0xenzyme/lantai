@@ -170,7 +170,15 @@
           "part": "卷009·吕太后本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "朱虚侯",
+            "personId": "liu-zhang-chengyang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -194,5 +202,37 @@
       "part": "卷004·文帝纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "吕禄",
+      "personId": "lv-lu"
+    },
+    {
+      "text": "灌婴",
+      "personId": "guan-ying"
+    },
+    {
+      "text": "周勃",
+      "personId": "zhou-bo"
+    },
+    {
+      "text": "朱虚侯",
+      "personId": "liu-zhang-chengyang"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "西汉",
+        "kind": "era",
+        "id": "western-han"
+      },
+      {
+        "text": "荥阳",
+        "kind": "place",
+        "id": "xingyang"
+      }
+    ]
+  }
 }

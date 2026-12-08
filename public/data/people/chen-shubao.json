@@ -195,7 +195,16 @@
           "part": "卷六·本纪第六·后主纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "江陵",
+            "kind": "place",
+            "id": "jiangling"
+          }
+        ]
+      }
     },
     {
       "id": "ji-wei-582",
@@ -228,7 +237,20 @@
           "part": "卷十·陈本纪下",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "韩擒虎",
+            "personId": "han-qinhu"
+          },
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          }
+        ]
+      }
     },
     {
       "id": "hong-luoyang-604",
@@ -243,7 +265,16 @@
           "part": "卷六·本纪第六·后主纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -267,5 +298,50 @@
       "part": "卷三十六·江总传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "陈宣帝陈顼",
+      "personId": "chen-xu"
+    },
+    {
+      "text": "杨广",
+      "personId": "yang-guang"
+    },
+    {
+      "text": "杨素",
+      "personId": "yang-su"
+    },
+    {
+      "text": "贺若弼",
+      "personId": "he-ruo-bi"
+    },
+    {
+      "text": "韩擒虎",
+      "personId": "han-qinhu"
+    },
+    {
+      "text": "隋文帝",
+      "personId": "yang-jian"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "江陵",
+        "kind": "place",
+        "id": "jiangling"
+      },
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      },
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

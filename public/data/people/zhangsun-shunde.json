@@ -88,7 +88,15 @@
           "part": "卷183·隋纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李渊",
+            "personId": "li-yuan"
+          }
+        ]
+      }
     },
     {
       "id": "zhangsun-shunde-taolin",
@@ -103,7 +111,16 @@
           "part": "卷58·长孙顺德传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "潼关",
+            "kind": "place",
+            "id": "tongguan"
+          }
+        ]
+      }
     },
     {
       "id": "zhangsun-shunde-zezhou",
@@ -151,5 +168,29 @@
       "part": "卷192·唐纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "文德皇后",
+      "personId": "zhangsun-huanghou"
+    },
+    {
+      "text": "李渊",
+      "personId": "li-yuan"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "潼关",
+        "kind": "place",
+        "id": "tongguan"
+      },
+      {
+        "text": "唐朝",
+        "kind": "era",
+        "id": "tang"
+      }
+    ]
+  }
 }

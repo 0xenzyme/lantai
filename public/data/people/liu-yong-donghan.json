@@ -181,7 +181,15 @@
           "part": "卷40",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "盖延",
+            "personId": "ge-yan"
+          }
+        ]
+      }
     },
     {
       "id": "suiyang-shijin-beisha",
@@ -202,7 +210,19 @@
           "part": "卷41",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "吴汉",
+            "personId": "wu-han"
+          },
+          {
+            "text": "盖延",
+            "personId": "ge-yan"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -225,6 +245,16 @@
       "work": "资治通鉴",
       "part": "卷41",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "盖延",
+      "personId": "ge-yan"
+    },
+    {
+      "text": "吴汉",
+      "personId": "wu-han"
     }
   ]
 }

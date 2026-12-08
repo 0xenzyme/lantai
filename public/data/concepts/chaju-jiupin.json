@@ -1,4 +1,40 @@
 {
+  "proseLinks": {
+    "stance:wei-guan": [
+      {
+        "text": "西晋",
+        "kind": "era",
+        "id": "western-jin"
+      }
+    ],
+    "body": [
+      {
+        "text": "汉武帝",
+        "personId": "liu-che"
+      },
+      {
+        "text": "卫瓘",
+        "personId": "wei-guan"
+      },
+      {
+        "text": "西晋",
+        "kind": "era",
+        "id": "western-jin"
+      }
+    ],
+    "step:2": [
+      {
+        "text": "陈群",
+        "personId": "chen-qun"
+      }
+    ],
+    "step:3": [
+      {
+        "text": "卫瓘",
+        "personId": "wei-guan"
+      }
+    ]
+  },
   "id": "chaju-jiupin",
   "status": "published",
   "name": "察举制与九品中正制",
@@ -280,7 +316,19 @@
           "part": "卷017",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "董仲舒",
+            "personId": "dong-zhongshu"
+          },
+          {
+            "text": "公孙弘",
+            "personId": "gongsun-hong"
+          }
+        ]
+      }
     },
     {
       "id": "jiupin-zhongzheng",
@@ -328,7 +376,19 @@
           "part": "卷069",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "曹丕",
+            "personId": "cao-pi"
+          },
+          {
+            "text": "陈群",
+            "personId": "chen-qun"
+          }
+        ]
+      }
     }
   ],
   "collectionRecords": []

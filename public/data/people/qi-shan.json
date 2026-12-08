@@ -113,7 +113,20 @@
           "part": "卷370·琦善传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "林则徐",
+            "personId": "lin-zexu"
+          },
+          {
+            "text": "天津",
+            "kind": "place",
+            "id": "tianjin"
+          }
+        ]
+      }
     },
     {
       "id": "qi-shan-shan-yu-xianggang",
@@ -141,7 +154,16 @@
           "part": "卷370·琦善传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "扬州",
+            "kind": "place",
+            "id": "yangzhou"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -150,5 +172,29 @@
       "part": "卷370·列传一百五十七（琦善传）",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "林则徐",
+      "personId": "lin-zexu"
+    },
+    {
+      "text": "关天培",
+      "personId": "guan-tianpei"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "天津",
+        "kind": "place",
+        "id": "tianjin"
+      },
+      {
+        "text": "扬州",
+        "kind": "place",
+        "id": "yangzhou"
+      }
+    ]
+  }
 }

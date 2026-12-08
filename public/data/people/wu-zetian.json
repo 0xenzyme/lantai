@@ -556,7 +556,15 @@
           "part": "高宗本纪、后妃传、长孙无忌传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "长孙无忌",
+            "personId": "zhangsun-wu-ji"
+          }
+        ]
+      }
     },
     {
       "id": "dianshi-chuangzhi",
@@ -590,7 +598,16 @@
           "part": "则天皇后本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      }
     },
     {
       "id": "shenlong-zhibian",
@@ -604,7 +621,19 @@
           "part": "则天皇后本纪、中宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "张柬之",
+            "personId": "zhang-jian-zhi"
+          },
+          {
+            "text": "李显",
+            "personId": "li-xian"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -618,5 +647,62 @@
       "part": "卷4·本纪第四 则天皇后",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "唐高宗李治",
+      "personId": "li-zhi"
+    },
+    {
+      "text": "长孙无忌",
+      "personId": "zhangsun-wu-ji"
+    },
+    {
+      "text": "褚遂良",
+      "personId": "chu-sui-liang"
+    },
+    {
+      "text": "李显",
+      "personId": "li-xian"
+    },
+    {
+      "text": "李旦",
+      "personId": "li-dan"
+    },
+    {
+      "text": "狄仁杰",
+      "personId": "di-ren-jie"
+    },
+    {
+      "text": "姚崇",
+      "personId": "yao-chong"
+    },
+    {
+      "text": "张柬之",
+      "personId": "zhang-jian-zhi"
+    },
+    {
+      "text": "崔玄暐",
+      "personId": "cui-xuanwei"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "唐朝",
+        "kind": "era",
+        "id": "tang"
+      },
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      },
+      {
+        "text": "神龙政变",
+        "kind": "event",
+        "id": "shenlong-zhibian"
+      }
+    ]
+  }
 }

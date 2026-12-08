@@ -178,7 +178,16 @@
           "part": "卷58·志第四十八 艺文二",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "东汉",
+            "kind": "era",
+            "id": "eastern-han"
+          }
+        ]
+      }
     },
     {
       "id": "yuan-he-jun-xian-tu-zhi",
@@ -279,7 +288,15 @@
           "part": "卷148·列传第九十八 李吉甫",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "武元衡",
+            "personId": "wu-yuan-heng"
+          }
+        ]
+      }
     },
     {
       "id": "huai-nan",
@@ -299,7 +316,16 @@
           "part": "卷237·唐纪五十三",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "扬州",
+            "kind": "place",
+            "id": "yangzhou"
+          }
+        ]
+      }
     },
     {
       "id": "zai-xiang",
@@ -381,5 +407,40 @@
       "part": "卷239·唐纪五十五",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "李泌",
+      "personId": "li-bi"
+    },
+    {
+      "text": "窦参",
+      "personId": "dou-can"
+    },
+    {
+      "text": "陆贽",
+      "personId": "lu-zhi"
+    },
+    {
+      "text": "武元衡",
+      "personId": "wu-yuan-heng"
+    },
+    {
+      "text": "牛僧孺",
+      "personId": "niu-seng-ru"
+    },
+    {
+      "text": "李绛",
+      "personId": "li-jiang"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "扬州",
+        "kind": "place",
+        "id": "yangzhou"
+      }
+    ]
+  }
 }

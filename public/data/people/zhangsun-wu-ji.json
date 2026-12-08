@@ -270,7 +270,19 @@
           "part": "长孙无忌传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "房玄龄",
+            "personId": "fang-xuan-ling"
+          },
+          {
+            "text": "杜如晦",
+            "personId": "du-ru-hui"
+          }
+        ]
+      }
     },
     {
       "id": "zhenguan-fubi",
@@ -285,7 +297,15 @@
           "part": "长孙无忌传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李治",
+            "personId": "li-zhi"
+          }
+        ]
+      }
     },
     {
       "id": "tanglv-shuyi",
@@ -314,7 +334,15 @@
           "part": "长孙无忌传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "许敬宗",
+            "personId": "xu-jingzong"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -333,5 +361,62 @@
       "part": "卷一百九十一至二百",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "李世民",
+      "personId": "li-shimin"
+    },
+    {
+      "text": "房玄龄",
+      "personId": "fang-xuan-ling"
+    },
+    {
+      "text": "杜如晦",
+      "personId": "du-ru-hui"
+    },
+    {
+      "text": "长孙皇后",
+      "personId": "zhangsun-huanghou"
+    },
+    {
+      "text": "李治",
+      "personId": "li-zhi"
+    },
+    {
+      "text": "褚遂良",
+      "personId": "chu-sui-liang"
+    },
+    {
+      "text": "韩瑗",
+      "personId": "han-yuan"
+    },
+    {
+      "text": "许敬宗",
+      "personId": "xu-jingzong"
+    },
+    {
+      "text": "李义府",
+      "personId": "li-yi-fu"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      },
+      {
+        "text": "隋朝",
+        "kind": "era",
+        "id": "sui"
+      },
+      {
+        "text": "废王立武",
+        "kind": "event",
+        "id": "fei-wang-li-wu"
+      }
+    ]
+  }
 }

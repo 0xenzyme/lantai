@@ -223,7 +223,15 @@
           "part": "卷1上·光武帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "祭遵",
+            "personId": "jia-zun"
+          }
+        ]
+      }
     },
     {
       "id": "liqiu-wei-qinfeng",
@@ -246,7 +254,20 @@
           "part": "卷17·冯岑贾列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "岑彭",
+            "personId": "cen-peng"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      }
     },
     {
       "id": "tun-nanxingtang",
@@ -276,7 +297,16 @@
           "part": "卷22·朱景王杜马刘傅坚马列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -295,5 +325,36 @@
       "part": "卷17·冯岑贾列传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "坚镡",
+      "personId": "jian-tan"
+    },
+    {
+      "text": "祭遵",
+      "personId": "jia-zun"
+    },
+    {
+      "text": "岑彭",
+      "personId": "cen-peng"
+    },
+    {
+      "text": "吴汉",
+      "personId": "wu-han"
+    },
+    {
+      "text": "臧宫",
+      "personId": "zang-gong"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

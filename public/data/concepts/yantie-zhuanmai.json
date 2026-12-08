@@ -1,4 +1,25 @@
 {
+  "proseLinks": {
+    "stance:sang-hongyang": [
+      {
+        "text": "盐铁会议",
+        "kind": "event",
+        "id": "yantie-huiyi"
+      }
+    ],
+    "body": [
+      {
+        "text": "桑弘羊",
+        "personId": "sang-hongyang"
+      }
+    ],
+    "step:1": [
+      {
+        "text": "桑弘羊",
+        "personId": "sang-hongyang"
+      }
+    ]
+  },
   "id": "yantie-zhuanmai",
   "status": "published",
   "name": "盐铁专卖",
@@ -182,7 +203,19 @@
           "part": "卷一·本议",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "霍光",
+            "personId": "huo-guang"
+          },
+          {
+            "text": "桑弘羊",
+            "personId": "sang-hongyang"
+          }
+        ]
+      }
     }
   ],
   "collectionRecords": []

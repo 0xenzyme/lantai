@@ -74,7 +74,23 @@
           "part": "宣公九年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "泄冶",
+            "personId": "xie-ye"
+          },
+          {
+            "text": "陈灵公",
+            "personId": "chen-linggong"
+          },
+          {
+            "text": "孔宁",
+            "personId": "kong-ning"
+          }
+        ]
+      }
     },
     {
       "id": "flees-to-chu",
@@ -88,7 +104,19 @@
           "part": "宣公十年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "陈灵公",
+            "personId": "chen-linggong"
+          },
+          {
+            "text": "孔宁",
+            "personId": "kong-ning"
+          }
+        ]
+      }
     },
     {
       "id": "is-restored-to-chen",
@@ -102,7 +130,15 @@
           "part": "宣公十有一年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "孔宁",
+            "personId": "kong-ning"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -125,6 +161,20 @@
       "work": "史記",
       "part": "陳杞世家",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "陈灵公",
+      "personId": "chen-linggong"
+    },
+    {
+      "text": "孔宁",
+      "personId": "kong-ning"
+    },
+    {
+      "text": "泄冶",
+      "personId": "xie-ye"
     }
   ]
 }

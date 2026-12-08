@@ -122,7 +122,15 @@
           "part": "卷022",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李广利",
+            "personId": "li-guang-li"
+          }
+        ]
+      }
     },
     {
       "id": "mouli-shian",
@@ -147,7 +155,19 @@
           "part": "卷022",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘屈氂",
+            "personId": "liu-qu-mao"
+          },
+          {
+            "text": "李广利",
+            "personId": "li-guang-li"
+          }
+        ]
+      }
     },
     {
       "id": "houyuan-yuannian-hong",
@@ -211,5 +231,36 @@
       "part": "卷022",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "汉武帝",
+      "personId": "liu-che"
+    },
+    {
+      "text": "李夫人",
+      "personId": "li-furen"
+    },
+    {
+      "text": "李广利",
+      "personId": "li-guang-li"
+    },
+    {
+      "text": "刘屈氂",
+      "personId": "liu-qu-mao"
+    },
+    {
+      "text": "海昏侯",
+      "personId": "liu-he"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "巫蛊之祸",
+        "kind": "event",
+        "id": "wugu-zhihuo"
+      }
+    ]
+  }
 }

@@ -117,7 +117,15 @@
           "part": "秦始皇本紀",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "蒙骜",
+            "personId": "meng-ao"
+          }
+        ]
+      }
     },
     {
       "id": "weijin-hezong",
@@ -174,7 +182,15 @@
           "part": "卷006",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "秦王政",
+            "personId": "ying-zheng"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -193,5 +209,32 @@
       "part": "卷006",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "魏安釐王",
+      "personId": "wei-anxiwang"
+    },
+    {
+      "text": "信陵君",
+      "personId": "wei-wuji"
+    },
+    {
+      "text": "蒙骜",
+      "personId": "meng-ao"
+    },
+    {
+      "text": "秦王政",
+      "personId": "ying-zheng"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "邯郸",
+        "kind": "place",
+        "id": "handan"
+      }
+    ]
+  }
 }

@@ -1,7 +1,8 @@
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { COLLECTION_VIEW_NAMES, type CollectionViewState } from '../site/collection-views';
 import type { CollectionView } from '../types';
 import { retryCollection, retryConcept, retryPath, retryPlace, retrySiteData, type SiteDataKey } from '../site/data';
+import { focusFragment, readingLinks, syncDetailReturn, type DetailSource } from '../site/context';
 import { escapeHtml } from '../site/escape';
 import { loadSitePage, sitePageTitle, siteSectionFor, type SitePageResult } from '../site/page-loader';
 import { consumeCollectionTabFocusRequest, wirePageControls } from '../site/page-controls';
@@ -52,72 +53,11 @@ export function SitePage({ route }: { route: BrowserLocation }) {
     };
   }, [path, route.search, reloadKey]);
 
-  useEffect(() => {
+  useLayoutEffect(() => {
     const page = pageRef.current;
     if (!page || (!currentResult && !currentError)) return;
-    const requestedTabFocus = consumeCollectionTabFocusRequest();
-    const heading = page.querySelector('h1')?.textContent?.trim() || '页面';
-    document.title = sitePageTitle(currentError ? '' : path, heading);
-    const collectionTab = page.querySelector<HTMLElement>('[data-collection-tabs]');
-    if (collectionTab && requestedTabFocus) {
-      collectionTab.querySelector<HTMLElement>('[aria-selected="true"]')?.focus({ preventScroll: true });
-    } else if (route.hash) {
-      let id = '';
-      try {
-        id = decodeURIComponent(route.hash.slice(1));
-      } catch {
-        id = route.hash.slice(1);
-      }
-      const target = id ? document.getElementById(id) : null;
-      if (target instanceof HTMLElement) {
-        if (!target.hasAttribute('tabindex')) target.setAttribute('tabindex', '-1');
-        target.focus({ preventScroll: true });
-        target.scrollIntoView();
-      } else {
-        page.querySelector<HTMLElement>('h1[tabindex="-1"]')?.focus({ preventScroll: true });
-      }
-    } else {
-      page.querySelector<HTMLElement>('h1[tabindex="-1"]')?.focus({ preventScroll: true });
-    }
-
-    const source = (history.state?.lantaiSource ?? history.state?.lantaiRestore ?? null) as {
-      url?: string;
-      scrollY?: number;
-    } | null;
-    let restoreFrame = 0;
-    if (source?.url) {
-      const sourceUrl = new URL(source.url);
-      const sourcePath = sourceUrl.pathname.replace(/\/+$/, '') || '/';
-      if (sourcePath === path && sourceUrl.search === route.search && source.scrollY !== undefined) {
-        restoreFrame = requestAnimationFrame(() => window.scrollTo({ top: source.scrollY!, behavior: 'instant' }));
-      }
-    }
-
-    if (collectionTab) {
-      const tab = collectionTab.querySelector<HTMLElement>('[aria-selected="true"]')?.dataset.collectionTab;
-      collectionTab.querySelector<HTMLElement>('[aria-selected="true"]')?.scrollIntoView({
-        block: 'nearest',
-        inline: 'nearest',
-        behavior: 'instant',
-      });
-      if (tab && Object.keys(COLLECTION_VIEW_NAMES).includes(tab)) {
-        history.replaceState(
-          {
-            ...(history.state ?? {}),
-            lantaiCollection: {
-              tab: tab as CollectionView,
-              member: new URLSearchParams(route.search).get('member') ?? undefined,
-              relationMode: new URLSearchParams(route.search).get('relation') === 'list' ? 'list' : 'graph',
-              invalid: [],
-            } satisfies CollectionViewState,
-          },
-          '',
-          location.href,
-        );
-      }
-    }
-
-    const cleanupControls = wirePageControls(page);
+    syncDetailReturn(page);
+    const cleanupControls = wirePageControls(page, currentResult?.library.people ?? []);
     mountPortraits(page);
     const controller = new AbortController();
     const reload = () => {
@@ -182,16 +122,68 @@ export function SitePage({ route }: { route: BrowserLocation }) {
       { capture: true, signal: controller.signal },
     );
     return () => {
-      cancelAnimationFrame(restoreFrame);
       controller.abort();
       cleanupControls();
     };
+  }, [currentResult, currentError]);
+
+  useLayoutEffect(() => {
+    const page = pageRef.current;
+    if (!page || (!currentResult && !currentError)) return;
+    const requestedTabFocus = consumeCollectionTabFocusRequest();
+    const heading = page.querySelector('h1')?.textContent?.trim() || '页面';
+    document.title = sitePageTitle(currentError ? '' : path, heading);
+    const collectionTab = page.querySelector<HTMLElement>('[data-collection-tabs]');
+    const controlFocus = page.contains(document.activeElement) ? document.activeElement : null;
+    const source: DetailSource | undefined = history.state?.lantaiRestore;
+    const savedLink = source?.url === location.href ? (source.proseLink ?? source.directoryLink) : undefined;
+    const selector = source?.proseLink ? 'a.lt-bio-link' : readingLinks;
+    const link = savedLink ? page.querySelectorAll<HTMLAnchorElement>(selector)[savedLink.index] : undefined;
+    if (link && link.href === savedLink?.href) {
+      link.focus({ preventScroll: true });
+    } else if (collectionTab && requestedTabFocus) {
+      collectionTab.querySelector<HTMLElement>('[aria-selected="true"]')?.focus({ preventScroll: true });
+    } else if (route.hash ? !focusFragment(route.hash) : !controlFocus) {
+      page.querySelector<HTMLElement>('h1[tabindex="-1"]')?.focus({ preventScroll: true });
+    }
+
+    if (source?.url === location.href && source.scrollY !== undefined) {
+      window.scrollTo({ top: source.scrollY, behavior: 'instant' });
+    } else if (!route.hash && controlFocus) {
+      controlFocus.scrollIntoView({ block: 'nearest', behavior: 'instant' });
+    } else if (!route.hash && !requestedTabFocus) {
+      window.scrollTo({ top: 0, behavior: 'instant' });
+    }
+
+    if (collectionTab) {
+      const selected = collectionTab.querySelector<HTMLElement>('[aria-selected="true"]');
+      const tab = selected?.dataset.collectionTab;
+      if (!source && !route.hash && (requestedTabFocus || new URLSearchParams(route.search).has('tab'))) {
+        selected?.scrollIntoView({ block: 'nearest', inline: 'nearest', behavior: 'instant' });
+      }
+      if (tab && Object.keys(COLLECTION_VIEW_NAMES).includes(tab)) {
+        history.replaceState(
+          {
+            ...(history.state ?? {}),
+            lantaiCollection: {
+              tab: tab as CollectionView,
+              member: new URLSearchParams(route.search).get('member') ?? undefined,
+              relationMode: new URLSearchParams(route.search).get('relation') === 'list' ? 'list' : 'graph',
+              invalid: [],
+            } satisfies CollectionViewState,
+          },
+          '',
+          location.href,
+        );
+      }
+    }
   }, [currentResult, currentError, path, route.search, route.hash]);
 
   const content = currentError
     ? `<main class="lt-page lt-state-page" id="main-content" tabindex="-1"><h1 tabindex="-1">暂时无法加载页面</h1><p>${escapeHtml(currentError.message)}</p><button class="lt-button" type="button" data-retry>重试</button><a class="lt-button lt-button-secondary" href="/" data-site-link>返回首页</a></main>`
     : (currentResult?.content ?? LOADING_CONTENT);
 
+  const markup = useMemo(() => ({ __html: content }), [content]);
   const activeSection = currentResult?.section ?? siteSectionFor(path);
 
   return (
@@ -200,12 +192,7 @@ export function SitePage({ route }: { route: BrowserLocation }) {
         section={activeSection}
         query={currentResult?.query ?? new URLSearchParams(route.search).get('q') ?? ''}
       />
-      <div
-        ref={pageRef}
-        id="site-page"
-        aria-busy={!currentResult && !currentError}
-        dangerouslySetInnerHTML={{ __html: content }}
-      />
+      <div ref={pageRef} id="site-page" aria-busy={!currentResult && !currentError} dangerouslySetInnerHTML={markup} />
       <SiteFooter section={activeSection} />
     </>
   );

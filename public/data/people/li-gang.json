@@ -231,7 +231,15 @@
           "part": "卷三百五十八·列传第一百一十七·李纲上",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "完颜宗望",
+            "personId": "wanyan-zongwang"
+          }
+        ]
+      }
     },
     {
       "id": "nansong-jianli",
@@ -245,7 +253,19 @@
           "part": "卷五至卷八",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "宗泽",
+            "personId": "zong-ze"
+          },
+          {
+            "text": "黄潜善",
+            "personId": "huang-qianshan"
+          }
+        ]
+      }
     },
     {
       "id": "huguang-xuanfu",
@@ -260,7 +280,21 @@
           "part": "卷三百五十九·列传第一百一十八·李纲下",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "绍兴和议",
+            "kind": "event",
+            "id": "shaoxing-heyi"
+          },
+          {
+            "text": "福州",
+            "kind": "place",
+            "id": "fuzhou"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -279,5 +313,59 @@
       "part": "卷九十六至卷一百二十二",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "宋钦宗",
+      "personId": "zhao-huan"
+    },
+    {
+      "text": "完颜宗望",
+      "personId": "wanyan-zongwang"
+    },
+    {
+      "text": "白时中",
+      "personId": "bai-shizhong"
+    },
+    {
+      "text": "李邦彦",
+      "personId": "li-bangyan"
+    },
+    {
+      "text": "康王赵构",
+      "personId": "zhao-gou"
+    },
+    {
+      "text": "宗泽",
+      "personId": "zong-ze"
+    },
+    {
+      "text": "黄潜善",
+      "personId": "huang-qianshan"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "募兵制",
+        "kind": "concept",
+        "id": "fubing-mubing"
+      },
+      {
+        "text": "宋朝",
+        "kind": "era",
+        "id": "song"
+      },
+      {
+        "text": "扬州",
+        "kind": "place",
+        "id": "yangzhou"
+      },
+      {
+        "text": "福州",
+        "kind": "place",
+        "id": "fuzhou"
+      }
+    ]
+  }
 }

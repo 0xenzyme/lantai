@@ -20,6 +20,25 @@
     "yuan",
     "minguo"
   ],
+  "proseLinks": {
+    "summary": [
+      {
+        "text": "朱元璋",
+        "personId": "zhu-yuanzhang"
+      },
+      {
+        "text": "陈友谅",
+        "personId": "chen-youliang"
+      }
+    ],
+    "role:0": [
+      {
+        "text": "鄱阳湖之战",
+        "kind": "event",
+        "id": "panyanghu-zhizhan"
+      }
+    ]
+  },
   "contractVersion": 1,
   "eraRoles": [
     {
@@ -89,7 +108,23 @@
           "part": "顺帝本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "陈友谅",
+            "personId": "chen-youliang"
+          },
+          {
+            "text": "朱元璋",
+            "personId": "zhu-yuanzhang"
+          },
+          {
+            "text": "张士诚",
+            "personId": "zhang-shicheng"
+          }
+        ]
+      }
     },
     {
       "id": "wuhan-huizhan",
@@ -139,7 +174,16 @@
           "part": "武汉会战相关章节",
           "kind": "modern"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "鄱阳湖",
+            "kind": "place",
+            "id": "poyanghu"
+          }
+        ]
+      }
     }
   ],
   "people": [
@@ -172,6 +216,14 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "song",
+        "xixia",
+        "jin-chao"
+      ],
+      "aliases": [
+        "字可久"
+      ],
       "roles": [
         "experience"
       ],
@@ -207,6 +259,13 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "yuan",
+        "ming"
+      ],
+      "aliases": [
+        "常十万"
+      ],
       "roles": [
         "experience",
         "active"
@@ -244,6 +303,9 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "yuan"
+      ],
       "roles": [
         "event",
         "active"
@@ -285,6 +347,13 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "yuan",
+        "ming"
+      ],
+      "aliases": [
+        "刘伯温"
+      ],
       "roles": [
         "experience",
         "active"
@@ -323,6 +392,13 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "yuan",
+        "ming"
+      ],
+      "aliases": [
+        "徐天德"
+      ],
       "roles": [
         "experience",
         "active"
@@ -359,6 +435,9 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "yuan"
+      ],
       "roles": [
         "event"
       ],
@@ -402,6 +481,10 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "yuan",
+        "ming"
+      ],
       "roles": [
         "event",
         "experience",
@@ -438,6 +521,9 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "ming"
+      ],
       "roles": [
         "active"
       ]
@@ -447,9 +533,29 @@
   "collectionRecords": [],
   "eraBreakdown": [
     {
+      "eraId": "song",
+      "eraName": "宋",
+      "eventCount": 0
+    },
+    {
+      "eraId": "xixia",
+      "eraName": "西夏",
+      "eventCount": 0
+    },
+    {
+      "eraId": "jin-chao",
+      "eraName": "金",
+      "eventCount": 0
+    },
+    {
       "eraId": "yuan",
       "eraName": "元",
       "eventCount": 1
+    },
+    {
+      "eraId": "ming",
+      "eraName": "明",
+      "eventCount": 0
     },
     {
       "eraId": "minguo",

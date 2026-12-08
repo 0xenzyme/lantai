@@ -217,7 +217,20 @@
           "part": "卷二百四十四",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "牛僧孺",
+            "personId": "niu-seng-ru"
+          },
+          {
+            "text": "扬州",
+            "kind": "place",
+            "id": "yangzhou"
+          }
+        ]
+      }
     },
     {
       "id": "zui-yan-bingfa",
@@ -242,7 +255,15 @@
           "part": "卷二百四十四",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李德裕",
+            "personId": "li-de-yu"
+          }
+        ]
+      }
     },
     {
       "id": "zhongshu-sheren",
@@ -302,5 +323,42 @@
       "part": "卷二百四十七",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "杜佑",
+      "personId": "du-you"
+    },
+    {
+      "text": "牛僧孺",
+      "personId": "niu-seng-ru"
+    },
+    {
+      "text": "李德裕",
+      "personId": "li-de-yu"
+    },
+    {
+      "text": "李商隐",
+      "personId": "li-shang-yin"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "西晋",
+        "kind": "era",
+        "id": "western-jin"
+      },
+      {
+        "text": "扬州",
+        "kind": "place",
+        "id": "yangzhou"
+      },
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      }
+    ]
+  }
 }

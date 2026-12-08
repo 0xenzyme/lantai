@@ -162,7 +162,19 @@
           "part": "廉頗藺相如列傳",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "廉颇",
+            "personId": "lian-po"
+          },
+          {
+            "text": "蔺相如",
+            "personId": "lin-xiangru"
+          }
+        ]
+      }
     },
     {
       "id": "zhao-he-mianchi",
@@ -175,7 +187,19 @@
           "part": "廉頗藺相如列傳",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "廉颇",
+            "personId": "lian-po"
+          },
+          {
+            "text": "蔺相如",
+            "personId": "lin-xiangru"
+          }
+        ]
+      }
     },
     {
       "id": "zhao-he-yanyu",
@@ -193,7 +217,19 @@
           "part": "廉頗藺相如列傳",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "廉颇",
+            "personId": "lian-po"
+          },
+          {
+            "text": "赵奢",
+            "personId": "zhao-she"
+          }
+        ]
+      }
     },
     {
       "id": "zhao-he-death",
@@ -212,7 +248,15 @@
           "part": "卷005",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "孝成王",
+            "personId": "zhao-xiaochengwang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -230,6 +274,36 @@
       "work": "史記",
       "part": "廉頗藺相如列傳",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "赵武灵王",
+      "personId": "zhao-yong"
+    },
+    {
+      "text": "廉颇",
+      "personId": "lian-po"
+    },
+    {
+      "text": "蔺相如",
+      "personId": "lin-xiangru"
+    },
+    {
+      "text": "乐毅",
+      "personId": "yue-yi"
+    },
+    {
+      "text": "赵奢",
+      "personId": "zhao-she"
+    },
+    {
+      "text": "孝成王",
+      "personId": "zhao-xiaochengwang"
+    },
+    {
+      "text": "平原君",
+      "personId": "zhao-sheng"
     }
   ]
 }

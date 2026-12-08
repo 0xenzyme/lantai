@@ -115,7 +115,15 @@
           "part": "卷81·忠懿王世家上",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "钱弘倧",
+            "personId": "qian-hongzong"
+          }
+        ]
+      }
     },
     {
       "id": "removes-hong-name",
@@ -196,5 +204,28 @@
       "part": "卷82·忠懿王世家下",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "钱弘倧",
+      "personId": "qian-hongzong"
+    },
+    {
+      "text": "周世宗",
+      "personId": "chai-rong"
+    },
+    {
+      "text": "宋太祖",
+      "personId": "zhao-kuangyin"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "宋朝",
+        "kind": "era",
+        "id": "song"
+      }
+    ]
+  }
 }

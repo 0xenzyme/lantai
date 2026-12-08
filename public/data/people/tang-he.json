@@ -198,7 +198,16 @@
           "part": "汤和传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "福州",
+            "kind": "place",
+            "id": "fuzhou"
+          }
+        ]
+      }
     },
     {
       "id": "tang-he-faxia",
@@ -262,5 +271,36 @@
       "part": "功臣世表",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "朱元璋",
+      "personId": "zhu-yuanzhang"
+    },
+    {
+      "text": "徐达",
+      "personId": "xu-da"
+    },
+    {
+      "text": "张士诚",
+      "personId": "zhang-shicheng"
+    },
+    {
+      "text": "方国珍",
+      "personId": "fang-guozhen-1376"
+    },
+    {
+      "text": "冯胜",
+      "personId": "feng-sheng"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "福州",
+        "kind": "place",
+        "id": "fuzhou"
+      }
+    ]
+  }
 }

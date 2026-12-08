@@ -151,7 +151,19 @@
           "part": "卷068",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "曹仁",
+            "personId": "cao-ren"
+          },
+          {
+            "text": "徐晃",
+            "personId": "xu-huang"
+          }
+        ]
+      }
     },
     {
       "id": "hefei-xincheng",
@@ -177,7 +189,19 @@
           "part": "卷072",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "蒋济",
+            "personId": "jiang-ji"
+          },
+          {
+            "text": "孙权",
+            "personId": "sun-quan"
+          }
+        ]
+      }
     },
     {
       "id": "xincheng-break",
@@ -262,5 +286,41 @@
       "part": "卷074",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "曹操",
+      "personId": "cao-cao"
+    },
+    {
+      "text": "孙权",
+      "personId": "sun-quan"
+    },
+    {
+      "text": "曹仁",
+      "personId": "cao-ren"
+    },
+    {
+      "text": "徐晃",
+      "personId": "xu-huang"
+    },
+    {
+      "text": "蒋济",
+      "personId": "jiang-ji"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "襄阳",
+        "kind": "place",
+        "id": "xiangyang"
+      },
+      {
+        "text": "江陵",
+        "kind": "place",
+        "id": "jiangling"
+      }
+    ]
+  }
 }

@@ -70,7 +70,19 @@
           "part": "燕召公世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "悼襄王",
+            "personId": "zhao-daoxiangwang"
+          },
+          {
+            "text": "剧辛",
+            "personId": "ju-xin"
+          }
+        ]
+      }
     },
     {
       "id": "pang-zui",
@@ -84,7 +96,15 @@
           "part": "趙世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "悼襄王",
+            "personId": "zhao-daoxiangwang"
+          }
+        ]
+      }
     },
     {
       "id": "pang-raoan",
@@ -98,7 +118,15 @@
           "part": "趙世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "悼襄王",
+            "personId": "zhao-daoxiangwang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -111,6 +139,16 @@
       "work": "史記",
       "part": "燕召公世家",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "剧辛",
+      "personId": "ju-xin"
+    },
+    {
+      "text": "赵悼襄王",
+      "personId": "zhao-daoxiangwang"
     }
   ]
 }

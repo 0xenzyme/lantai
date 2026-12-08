@@ -79,7 +79,15 @@
           "part": "卷014·十二諸侯年表",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "齐哀公",
+            "personId": "qi-aigong"
+          }
+        ]
+      }
     },
     {
       "id": "qi-hugong-move-capital",
@@ -110,7 +118,15 @@
           "part": "卷18·楚語下",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "献公山",
+            "personId": "qi-xiangong"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -133,6 +149,12 @@
       "work": "國語",
       "part": "卷18·楚語下",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "齐哀公",
+      "personId": "qi-aigong"
     }
   ]
 }

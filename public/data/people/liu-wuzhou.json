@@ -109,7 +109,15 @@
           "part": "卷183·隋纪七",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "始毕可汗",
+            "personId": "shibi-kehan"
+          }
+        ]
+      }
     },
     {
       "id": "wei-songjingang-nanqin-bingzhou",
@@ -135,7 +143,16 @@
           "part": "卷187·唐纪三",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "晋阳",
+            "kind": "place",
+            "id": "taiyuan"
+          }
+        ]
+      }
     },
     {
       "id": "ju-taiyuan-xia-jinzhou",
@@ -156,7 +173,21 @@
           "part": "卷187·唐纪三",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          },
+          {
+            "text": "晋阳",
+            "kind": "place",
+            "id": "taiyuan"
+          }
+        ]
+      }
     },
     {
       "id": "queshugu-bai-bentujue",
@@ -182,7 +213,16 @@
           "part": "卷188·唐纪四",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "晋阳",
+            "kind": "place",
+            "id": "taiyuan"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -211,5 +251,35 @@
       "part": "卷188·唐纪四",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "始毕可汗",
+      "personId": "shibi-kehan"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      },
+      {
+        "text": "定襄",
+        "kind": "place",
+        "id": "dingxiang"
+      },
+      {
+        "text": "晋阳",
+        "kind": "place",
+        "id": "taiyuan"
+      },
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      }
+    ]
+  }
 }

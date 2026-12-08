@@ -497,7 +497,16 @@
           "part": "高祖纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "三方之乱",
+            "kind": "event",
+            "id": "yuchijiong-zhiluan"
+          }
+        ]
+      }
     },
     {
       "id": "kaihuang-lv",
@@ -566,6 +575,40 @@
       "work": "隋书",
       "part": "食货志",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "尉迟迥",
+      "personId": "yuchi-jiong"
+    },
+    {
+      "text": "高颎",
+      "personId": "gao-jiong"
+    },
+    {
+      "text": "启民可汗",
+      "personId": "qimin-kehan"
+    },
+    {
+      "text": "杨素",
+      "personId": "yang-su"
+    },
+    {
+      "text": "贺若弼",
+      "personId": "he-ruo-bi"
+    },
+    {
+      "text": "韩擒虎",
+      "personId": "han-qinhu"
+    },
+    {
+      "text": "史万岁",
+      "personId": "shi-wansui"
+    },
+    {
+      "text": "蜀王秀",
+      "personId": "yang-xiu-618"
     }
   ]
 }

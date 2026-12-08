@@ -91,7 +91,15 @@
           "part": "十二諸侯年表",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "秦仲",
+            "personId": "qin-zhong"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -120,5 +128,20 @@
       "part": "仲尼弟子列傳",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "秦仲",
+      "personId": "qin-zhong"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "西周",
+        "kind": "era",
+        "id": "western-zhou"
+      }
+    ]
+  }
 }

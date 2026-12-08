@@ -17,6 +17,19 @@
     "deathNote": { "type": "string" },
     "title": { "type": "string" },
     "bio": { "type": "string" },
+    "bioLinks": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["text", "personId"],
+        "properties": {
+          "text": { "type": "string", "minLength": 1 },
+          "personId": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" }
+        }
+      }
+    },
     "tags": { "type": "array", "items": { "type": "string" } },
     "aliases": { "type": "array", "items": { "type": "string" } },
     "categories": { "type": "array", "items": { "type": "string" } },

@@ -215,7 +215,21 @@
           "part": "刘玄传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          },
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          }
+        ]
+      }
     },
     {
       "id": "jiang-chimei-beisha",
@@ -236,7 +250,15 @@
           "part": "光武帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "邓禹",
+            "personId": "deng-yu"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -250,5 +272,41 @@
       "part": "光武帝纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "刘秀",
+      "personId": "liu-xiu"
+    },
+    {
+      "text": "隗嚣",
+      "personId": "kui-xiao"
+    },
+    {
+      "text": "刘盆子",
+      "personId": "liu-penzi"
+    },
+    {
+      "text": "樊崇",
+      "personId": "fan-chao"
+    },
+    {
+      "text": "邓禹",
+      "personId": "deng-yu"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      },
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      }
+    ]
+  }
 }

@@ -93,7 +93,15 @@
           "part": "卷086·张骏",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "张茂",
+            "personId": "zhang-mao"
+          }
+        ]
+      }
     },
     {
       "id": "henan-recovery-325",
@@ -153,7 +161,17 @@
           "part": "卷095·晋纪十七·咸康元年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "姑臧",
+            "kind": "place",
+            "id": "wuwei",
+            "occurrence": 1
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -187,5 +205,33 @@
       "part": "卷07·前凉录",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "张寔",
+      "personId": "zhang-shi-qianliang"
+    },
+    {
+      "text": "张茂",
+      "personId": "zhang-mao"
+    },
+    {
+      "text": "张重华",
+      "personId": "zhang-zhonghua"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "姑臧",
+        "kind": "place",
+        "id": "wuwei"
+      },
+      {
+        "text": "东晋",
+        "kind": "era",
+        "id": "eastern-jin"
+      }
+    ]
+  }
 }

@@ -177,7 +177,30 @@
           "part": "卷110·匈奴列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "韩王信",
+            "personId": "han-wang-xin"
+          },
+          {
+            "text": "晋阳",
+            "kind": "place",
+            "id": "taiyuan"
+          },
+          {
+            "text": "平城",
+            "kind": "place",
+            "id": "datong"
+          },
+          {
+            "text": "白登",
+            "kind": "place",
+            "id": "baideng"
+          }
+        ]
+      }
     },
     {
       "id": "man-shu",
@@ -193,7 +216,15 @@
           "part": "卷094上·匈奴传上",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "吕太后",
+            "personId": "lv-zhi"
+          }
+        ]
+      }
     },
     {
       "id": "yu-han-wendi",
@@ -223,5 +254,34 @@
       "part": "卷094上·匈奴传上",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "韩王信",
+      "personId": "han-wang-xin"
+    },
+    {
+      "text": "吕太后",
+      "personId": "lv-zhi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "晋阳",
+        "kind": "place",
+        "id": "taiyuan"
+      },
+      {
+        "text": "平城",
+        "kind": "place",
+        "id": "datong"
+      },
+      {
+        "text": "白登",
+        "kind": "place",
+        "id": "baideng"
+      }
+    ]
+  }
 }

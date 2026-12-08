@@ -65,7 +65,19 @@
           "part": "僖公二十七年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "晋文公",
+            "personId": "ji-chonger"
+          },
+          {
+            "text": "先轸",
+            "personId": "xian-zhen"
+          }
+        ]
+      }
     },
     {
       "id": "luanzhi-chengpu",
@@ -127,5 +139,24 @@
       "part": "晉世家",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "晋文公",
+      "personId": "ji-chonger"
+    },
+    {
+      "text": "先轸",
+      "personId": "xian-zhen"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "城濮",
+        "kind": "place",
+        "id": "chengpu"
+      }
+    ]
+  }
 }

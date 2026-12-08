@@ -134,7 +134,24 @@
           "part": "卷007",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "武臣",
+            "personId": "wu-chen"
+          },
+          {
+            "text": "张耳",
+            "personId": "zhang-er"
+          },
+          {
+            "text": "邯郸",
+            "kind": "place",
+            "id": "handan"
+          }
+        ]
+      }
     },
     {
       "id": "jun-ju-lu-bei",
@@ -155,7 +172,28 @@
           "part": "卷007·项羽本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "张耳",
+            "personId": "zhang-er"
+          },
+          {
+            "text": "赵王歇",
+            "personId": "zhao-xie"
+          },
+          {
+            "text": "项羽",
+            "personId": "xiang-yu"
+          },
+          {
+            "text": "邯郸",
+            "kind": "place",
+            "id": "handan"
+          }
+        ]
+      }
     },
     {
       "id": "jie-yin-qu",
@@ -175,7 +213,15 @@
           "part": "卷008",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "张耳",
+            "personId": "zhang-er"
+          }
+        ]
+      }
     },
     {
       "id": "xi-chang-shan-li-dai",
@@ -196,7 +242,23 @@
           "part": "卷009",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "项羽",
+            "personId": "xiang-yu"
+          },
+          {
+            "text": "张耳",
+            "personId": "zhang-er"
+          },
+          {
+            "text": "赵王歇",
+            "personId": "zhao-xie"
+          }
+        ]
+      }
     },
     {
       "id": "jing-xing-zhan-si",
@@ -216,7 +278,23 @@
           "part": "卷089·张耳陈馀列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "韩信",
+            "personId": "han-xin"
+          },
+          {
+            "text": "张耳",
+            "personId": "zhang-er"
+          },
+          {
+            "text": "赵王歇",
+            "personId": "zhao-xie"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -260,5 +338,40 @@
       "part": "卷009",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "张耳",
+      "personId": "zhang-er"
+    },
+    {
+      "text": "孔鲋",
+      "personId": "kong-fu"
+    },
+    {
+      "text": "武臣",
+      "personId": "wu-chen"
+    },
+    {
+      "text": "赵歇",
+      "personId": "zhao-xie"
+    },
+    {
+      "text": "项羽",
+      "personId": "xiang-yu"
+    },
+    {
+      "text": "韩信",
+      "personId": "han-xin"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "邯郸",
+        "kind": "place",
+        "id": "handan"
+      }
+    ]
+  }
 }

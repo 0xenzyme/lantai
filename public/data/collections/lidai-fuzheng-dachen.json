@@ -1,4 +1,228 @@
 {
+  "proseLinks": {
+    "body": [
+      {
+        "text": "霍光",
+        "personId": "huo-guang"
+      },
+      {
+        "text": "诸葛亮",
+        "personId": "zhuge-liang"
+      },
+      {
+        "text": "司马懿",
+        "personId": "sima-yi"
+      },
+      {
+        "text": "曹芳",
+        "personId": "cao-fang"
+      },
+      {
+        "text": "张居正",
+        "personId": "zhang-juzheng"
+      },
+      {
+        "text": "多尔衮",
+        "personId": "duo-er-gun"
+      },
+      {
+        "text": "福临",
+        "personId": "fu-lin"
+      },
+      {
+        "text": "鳌拜",
+        "personId": "ao-bai"
+      },
+      {
+        "text": "白帝托孤",
+        "kind": "event",
+        "id": "baidi-tuogu"
+      },
+      {
+        "text": "高平陵之变",
+        "kind": "event",
+        "id": "gaopingling-zhibian"
+      }
+    ],
+    "summary": [
+      {
+        "text": "霍光",
+        "personId": "huo-guang"
+      },
+      {
+        "text": "诸葛亮",
+        "personId": "zhuge-liang"
+      },
+      {
+        "text": "司马懿",
+        "personId": "sima-yi"
+      },
+      {
+        "text": "张居正",
+        "personId": "zhang-juzheng"
+      },
+      {
+        "text": "多尔衮",
+        "personId": "duo-er-gun"
+      },
+      {
+        "text": "鳌拜",
+        "personId": "ao-bai"
+      }
+    ],
+    "listBasis": [
+      {
+        "text": "霍光",
+        "personId": "huo-guang"
+      },
+      {
+        "text": "诸葛亮",
+        "personId": "zhuge-liang"
+      },
+      {
+        "text": "司马懿",
+        "personId": "sima-yi"
+      },
+      {
+        "text": "张居正",
+        "personId": "zhang-juzheng"
+      },
+      {
+        "text": "多尔衮",
+        "personId": "duo-er-gun"
+      },
+      {
+        "text": "鳌拜",
+        "personId": "ao-bai"
+      }
+    ],
+    "member:zhuge-liang": [
+      {
+        "text": "刘禅",
+        "personId": "liu-shan"
+      },
+      {
+        "text": "白帝城",
+        "kind": "place",
+        "id": "baidicheng"
+      }
+    ],
+    "member:sima-yi": [
+      {
+        "text": "曹芳",
+        "personId": "cao-fang"
+      },
+      {
+        "text": "高平陵之变",
+        "kind": "event",
+        "id": "gaopingling-zhibian"
+      }
+    ],
+    "member:duo-er-gun": [
+      {
+        "text": "福临",
+        "personId": "fu-lin"
+      }
+    ],
+    "member:liu-fuling": [
+      {
+        "text": "汉昭帝",
+        "personId": "liu-fuling"
+      },
+      {
+        "text": "霍光",
+        "personId": "huo-guang"
+      }
+    ],
+    "member:liu-xun": [
+      {
+        "text": "汉宣帝",
+        "personId": "liu-xun"
+      },
+      {
+        "text": "霍光",
+        "personId": "huo-guang"
+      }
+    ],
+    "member:liu-shan": [
+      {
+        "text": "后主刘禅",
+        "personId": "liu-shan"
+      },
+      {
+        "text": "诸葛亮",
+        "personId": "zhuge-liang"
+      }
+    ],
+    "member:cao-fang": [
+      {
+        "text": "魏少帝曹芳",
+        "personId": "cao-fang"
+      },
+      {
+        "text": "司马懿",
+        "personId": "sima-yi"
+      }
+    ],
+    "member:zhu-yijun": [
+      {
+        "text": "明神宗朱翊钧",
+        "personId": "zhu-yijun"
+      },
+      {
+        "text": "张居正",
+        "personId": "zhang-juzheng"
+      }
+    ],
+    "member:fu-lin": [
+      {
+        "text": "清世祖",
+        "personId": "fu-lin"
+      },
+      {
+        "text": "多尔衮",
+        "personId": "duo-er-gun"
+      }
+    ],
+    "member:kang-xi": [
+      {
+        "text": "清圣祖",
+        "personId": "kang-xi"
+      },
+      {
+        "text": "鳌拜",
+        "personId": "ao-bai"
+      }
+    ],
+    "history:0": [
+      {
+        "text": "霍光",
+        "personId": "huo-guang"
+      },
+      {
+        "text": "诸葛亮",
+        "personId": "zhuge-liang"
+      },
+      {
+        "text": "司马懿",
+        "personId": "sima-yi"
+      },
+      {
+        "text": "张居正",
+        "personId": "zhang-juzheng"
+      },
+      {
+        "text": "鳌拜",
+        "personId": "ao-bai"
+      }
+    ],
+    "alternate:0": [
+      {
+        "text": "鳌拜",
+        "personId": "ao-bai"
+      }
+    ]
+  },
   "id": "lidai-fuzheng-dachen",
   "status": "published",
   "name": "历代辅政大臣",
@@ -230,7 +454,48 @@
       "activePlaces": [
         "changan"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "霍去病",
+          "personId": "huo-qubing"
+        },
+        {
+          "text": "金日磾",
+          "personId": "jin-mi-di"
+        },
+        {
+          "text": "上官桀",
+          "personId": "shangguan-jie"
+        },
+        {
+          "text": "桑弘羊",
+          "personId": "sang-hongyang"
+        },
+        {
+          "text": "孝昭皇帝",
+          "personId": "liu-fuling"
+        },
+        {
+          "text": "霍禹",
+          "personId": "huo-yu"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          }
+        ]
+      },
+      "aliases": [
+        "霍光",
+        "霍子孟",
+        "博陆侯",
+        "霍大将军"
+      ]
     },
     {
       "id": "zhuge-liang",
@@ -265,7 +530,86 @@
         "baidicheng",
         "hanzhong"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "徐庶",
+          "personId": "xu-shu"
+        },
+        {
+          "text": "曹操",
+          "personId": "cao-cao"
+        },
+        {
+          "text": "孙权",
+          "personId": "sun-quan"
+        },
+        {
+          "text": "关羽",
+          "personId": "guan-yu"
+        },
+        {
+          "text": "张飞",
+          "personId": "zhang-fei"
+        },
+        {
+          "text": "周瑜",
+          "personId": "zhou-yu"
+        },
+        {
+          "text": "鲁肃",
+          "personId": "lu-su"
+        },
+        {
+          "text": "赵云",
+          "personId": "zhao-yun"
+        },
+        {
+          "text": "李严",
+          "personId": "li-yan-shu"
+        },
+        {
+          "text": "邓芝",
+          "personId": "deng-zhi"
+        },
+        {
+          "text": "张郃",
+          "personId": "zhang-he"
+        },
+        {
+          "text": "司马宣王",
+          "personId": "sima-yi"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "襄阳",
+            "kind": "place",
+            "id": "xiangyang"
+          },
+          {
+            "text": "赤壁",
+            "kind": "place",
+            "id": "chibi"
+          },
+          {
+            "text": "成都",
+            "kind": "place",
+            "id": "chengdu"
+          },
+          {
+            "text": "汉中",
+            "kind": "place",
+            "id": "hanzhong"
+          }
+        ]
+      },
+      "aliases": [
+        "诸葛亮",
+        "诸葛孔明",
+        "武侯"
+      ]
     },
     {
       "id": "sima-yi",
@@ -295,7 +639,60 @@
         "wei"
       ],
       "gender": "male",
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "魏武帝",
+          "personId": "cao-cao"
+        },
+        {
+          "text": "陈群",
+          "personId": "chen-qun"
+        },
+        {
+          "text": "魏文帝",
+          "personId": "cao-pi"
+        },
+        {
+          "text": "曹真",
+          "personId": "cao-zhen"
+        },
+        {
+          "text": "诸葛亮",
+          "personId": "zhuge-liang"
+        },
+        {
+          "text": "公孙渊",
+          "personId": "gongsun-yuan"
+        },
+        {
+          "text": "曹爽",
+          "personId": "cao-shuang"
+        },
+        {
+          "text": "何晏",
+          "personId": "he-yan"
+        },
+        {
+          "text": "王凌",
+          "personId": "wang-ling"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      },
+      "aliases": [
+        "司马懿",
+        "司马仲达",
+        "司马宣王",
+        "晋宣帝"
+      ]
     },
     {
       "id": "zhang-juzheng",
@@ -327,7 +724,53 @@
         "jiangling",
         "beijing"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "徐阶",
+          "personId": "xu-jie"
+        },
+        {
+          "text": "严嵩",
+          "personId": "yan-song"
+        },
+        {
+          "text": "高拱",
+          "personId": "gao-gong"
+        },
+        {
+          "text": "陈以勤",
+          "personId": "chen-yiqin"
+        },
+        {
+          "text": "李成梁",
+          "personId": "li-chengliang"
+        },
+        {
+          "text": "戚继光",
+          "personId": "qi-jiguang"
+        },
+        {
+          "text": "邹元标",
+          "personId": "zou-yuanbiao"
+        },
+        {
+          "text": "吕调阳",
+          "personId": "lv-tiaoyang"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "江陵",
+            "kind": "place",
+            "id": "jiangling"
+          }
+        ]
+      },
+      "aliases": [
+        "张叔大"
+      ]
     },
     {
       "id": "duo-er-gun",
@@ -357,7 +800,35 @@
         "shanhaiguan",
         "beijing"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "豪格",
+          "personId": "hao-ge"
+        },
+        {
+          "text": "济尔哈朗",
+          "personId": "ji-er-ha-lang"
+        },
+        {
+          "text": "吴三桂",
+          "personId": "wu-sangui"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "山海关",
+            "kind": "place",
+            "id": "shanhaiguan"
+          },
+          {
+            "text": "北京",
+            "kind": "place",
+            "id": "beijing"
+          }
+        ]
+      }
     },
     {
       "id": "ao-bai",
@@ -383,7 +854,13 @@
         "qing"
       ],
       "gender": "male",
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "苏克萨哈",
+          "personId": "su-ke-sa-ha"
+        }
+      ]
     }
   ],
   "relatedPeopleRecords": [
@@ -412,7 +889,38 @@
         "han"
       ],
       "gender": "male",
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "赵婕妤",
+          "personId": "gouyi-furen"
+        },
+        {
+          "text": "霍光",
+          "personId": "huo-guang"
+        },
+        {
+          "text": "金日磾",
+          "personId": "jin-mi-di"
+        },
+        {
+          "text": "上官桀",
+          "personId": "shangguan-jie"
+        },
+        {
+          "text": "苏武",
+          "personId": "su-wu"
+        },
+        {
+          "text": "桑弘羊",
+          "personId": "sang-hongyang"
+        }
+      ],
+      "aliases": [
+        "刘弗陵",
+        "汉昭帝",
+        "孝昭皇帝"
+      ]
     },
     {
       "id": "liu-xun",
@@ -443,7 +951,48 @@
         "changan",
         "fengxiang"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "戾太子",
+          "personId": "liu-ju"
+        },
+        {
+          "text": "史良娣",
+          "personId": "shi-liangdi"
+        },
+        {
+          "text": "丙吉",
+          "personId": "bing-ji"
+        },
+        {
+          "text": "霍光",
+          "personId": "huo-guang"
+        },
+        {
+          "text": "霍禹",
+          "personId": "huo-yu"
+        },
+        {
+          "text": "郑吉",
+          "personId": "zheng-ji"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "呼韩邪单于来朝",
+            "kind": "event",
+            "id": "huhanxie-laichao"
+          }
+        ]
+      },
+      "aliases": [
+        "刘询",
+        "刘病已",
+        "汉宣帝",
+        "孝宣皇帝"
+      ]
     },
     {
       "id": "liu-shan",
@@ -474,7 +1023,76 @@
         "chengdu",
         "luoyang"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "甘皇后",
+          "personId": "gan-hou"
+        },
+        {
+          "text": "赵云",
+          "personId": "zhao-yun"
+        },
+        {
+          "text": "蒋琬",
+          "personId": "jiang-wan"
+        },
+        {
+          "text": "费祎",
+          "personId": "fei-yi"
+        },
+        {
+          "text": "姜维",
+          "personId": "jiang-wei"
+        },
+        {
+          "text": "邓艾",
+          "personId": "deng-ai"
+        },
+        {
+          "text": "董允",
+          "personId": "dong-yun"
+        },
+        {
+          "text": "钟会",
+          "personId": "zhong-hui"
+        },
+        {
+          "text": "诸葛瞻",
+          "personId": "zhuge-zhan"
+        },
+        {
+          "text": "谯周",
+          "personId": "qiao-zhou"
+        },
+        {
+          "text": "北地王",
+          "personId": "liu-chen"
+        },
+        {
+          "text": "司马文王",
+          "personId": "sima-zhao"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "成都",
+            "kind": "place",
+            "id": "chengdu"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      },
+      "aliases": [
+        "刘禅",
+        "刘公嗣",
+        "安乐公"
+      ]
     },
     {
       "id": "cao-fang",
@@ -498,7 +1116,46 @@
         "wei"
       ],
       "gender": "male",
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "魏明帝曹叡",
+          "personId": "cao-rui"
+        },
+        {
+          "text": "曹爽",
+          "personId": "cao-shuang"
+        },
+        {
+          "text": "司马懿",
+          "personId": "sima-yi"
+        },
+        {
+          "text": "何晏",
+          "personId": "he-yan"
+        },
+        {
+          "text": "王凌",
+          "personId": "wang-ling"
+        },
+        {
+          "text": "司马师",
+          "personId": "sima-shi"
+        },
+        {
+          "text": "郭太后",
+          "personId": "guo-hou-mingyuan"
+        },
+        {
+          "text": "高柔",
+          "personId": "gao-rou"
+        }
+      ],
+      "aliases": [
+        "曹芳",
+        "曹兰卿",
+        "齐王"
+      ]
     },
     {
       "id": "zhu-yijun",
@@ -523,7 +1180,54 @@
         "ming"
       ],
       "gender": "male",
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "慈圣皇太后",
+          "personId": "li-taihou-1614"
+        },
+        {
+          "text": "张居正",
+          "personId": "zhang-juzheng"
+        },
+        {
+          "text": "李成梁",
+          "personId": "li-chengliang"
+        },
+        {
+          "text": "李如松",
+          "personId": "li-rusong"
+        },
+        {
+          "text": "杨应龙",
+          "personId": "yang-yinglong-1600"
+        },
+        {
+          "text": "沈一贯",
+          "personId": "shen-yiguan"
+        },
+        {
+          "text": "杜松",
+          "personId": "du-song"
+        },
+        {
+          "text": "刘綎",
+          "personId": "liu-ting"
+        },
+        {
+          "text": "熊廷弼",
+          "personId": "xiong-tingbi"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "大清",
+            "kind": "era",
+            "id": "qing"
+          }
+        ]
+      }
     },
     {
       "id": "fu-lin",
@@ -547,7 +1251,41 @@
         "qing"
       ],
       "gender": "male",
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "孝庄文皇后",
+          "personId": "xiao-zhuang"
+        },
+        {
+          "text": "多尔衮",
+          "personId": "duo-er-gun"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "山海关",
+            "kind": "place",
+            "id": "shanhaiguan"
+          },
+          {
+            "text": "大清",
+            "kind": "era",
+            "id": "qing"
+          },
+          {
+            "text": "北京",
+            "kind": "place",
+            "id": "beijing"
+          }
+        ]
+      },
+      "aliases": [
+        "福临",
+        "清世祖",
+        "顺治"
+      ]
     },
     {
       "id": "kang-xi",
@@ -581,7 +1319,55 @@
         "hangzhou",
         "nanjing"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "遏必隆",
+          "personId": "e-bi-long"
+        },
+        {
+          "text": "鳌拜",
+          "personId": "ao-bai"
+        },
+        {
+          "text": "吴三桂",
+          "personId": "wu-sangui"
+        },
+        {
+          "text": "吴世璠",
+          "personId": "wu-shifan"
+        },
+        {
+          "text": "噶尔丹",
+          "personId": "ga-er-dan"
+        },
+        {
+          "text": "施琅",
+          "personId": "shi-lang"
+        },
+        {
+          "text": "索额图",
+          "personId": "suo-e-tu"
+        },
+        {
+          "text": "胤禛",
+          "personId": "yong-zheng"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "三藩之乱",
+            "kind": "event",
+            "id": "sanfan-zhiluan"
+          }
+        ]
+      },
+      "aliases": [
+        "玄烨",
+        "清圣祖",
+        "康熙"
+      ]
     }
   ],
   "resolvedRelations": [
@@ -719,7 +1505,46 @@
           "part": "蜀书·诸葛亮传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "刘备",
+            "personId": "liu-bei"
+          },
+          {
+            "text": "诸葛亮",
+            "personId": "zhuge-liang"
+          },
+          {
+            "text": "刘禅",
+            "personId": "liu-shan"
+          },
+          {
+            "text": "李严",
+            "personId": "li-yan-shu"
+          },
+          {
+            "text": "白帝城",
+            "kind": "place",
+            "id": "baidicheng"
+          }
+        ],
+        "result": [
+          {
+            "text": "刘备",
+            "personId": "liu-bei"
+          },
+          {
+            "text": "诸葛亮",
+            "personId": "zhuge-liang"
+          },
+          {
+            "text": "刘禅",
+            "personId": "liu-shan"
+          }
+        ]
+      }
     },
     {
       "id": "gaopingling-zhibian",
@@ -767,7 +1592,46 @@
           "part": "魏书·曹真传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "曹爽",
+            "personId": "cao-shuang"
+          },
+          {
+            "text": "司马懿",
+            "personId": "sima-yi"
+          },
+          {
+            "text": "郭太后",
+            "personId": "guo-hou-mingyuan"
+          },
+          {
+            "text": "何晏",
+            "personId": "he-yan"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ],
+        "result": [
+          {
+            "text": "司马懿",
+            "personId": "sima-yi"
+          },
+          {
+            "text": "曹爽",
+            "personId": "cao-shuang"
+          },
+          {
+            "text": "何晏",
+            "personId": "he-yan"
+          }
+        ]
+      }
     },
     {
       "id": "shanhaiguan-zhizhan",
@@ -825,7 +1689,31 @@
           "note": "崇祯十七年夏四月大清兵破贼于山海关",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "李自成",
+            "personId": "li-zicheng"
+          },
+          {
+            "text": "山海关",
+            "kind": "place",
+            "id": "shanhaiguan"
+          },
+          {
+            "text": "大清",
+            "kind": "era",
+            "id": "qing"
+          }
+        ],
+        "result": [
+          {
+            "text": "李自成",
+            "personId": "li-zicheng"
+          }
+        ]
+      }
     },
     {
       "id": "wudi-tuogu",
@@ -879,7 +1767,26 @@
           "part": "卷六八 霍光金日磾傳",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "霍光",
+            "personId": "huo-guang"
+          },
+          {
+            "text": "西汉",
+            "kind": "era",
+            "id": "western-han"
+          }
+        ],
+        "result": [
+          {
+            "text": "霍光",
+            "personId": "huo-guang"
+          }
+        ]
+      }
     },
     {
       "id": "yitiaobian-fa",
@@ -934,7 +1841,15 @@
           "note": "当地赋役改征银两，由官府雇人应役。",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "张居正",
+            "personId": "zhang-juzheng"
+          }
+        ]
+      }
     }
   ]
 }

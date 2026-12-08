@@ -138,7 +138,15 @@
           "part": "顺帝本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "韩山童",
+            "personId": "han-shantong"
+          }
+        ]
+      }
     },
     {
       "id": "liu-futong-xiaomingwang",
@@ -151,7 +159,15 @@
           "part": "顺帝本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "韩林儿",
+            "personId": "han-liner"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -160,5 +176,37 @@
       "part": "顺帝本纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "韩山童",
+      "personId": "han-shantong"
+    },
+    {
+      "text": "韩林儿",
+      "personId": "han-liner"
+    },
+    {
+      "text": "徐寿辉",
+      "personId": "xu-shouhui"
+    },
+    {
+      "text": "察罕帖木儿",
+      "personId": "cha-han-tiemuer"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "汴梁",
+        "kind": "place",
+        "id": "kaifeng"
+      },
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

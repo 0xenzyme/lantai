@@ -221,7 +221,16 @@
           "part": "卷190下·列传第一百四十下 文苑下 杜甫传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          }
+        ]
+      }
     },
     {
       "id": "shi-hao-li",
@@ -251,7 +260,16 @@
           "part": "卷190下·列传第一百四十下 文苑下 杜甫传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "白帝城",
+            "kind": "place",
+            "id": "baidicheng"
+          }
+        ]
+      }
     },
     {
       "id": "deng-gao",
@@ -366,7 +384,24 @@
           "part": "卷201·列传第一百二十六 文艺上 杜甫传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李白",
+            "personId": "li-bai"
+          },
+          {
+            "text": "高适",
+            "personId": "gao-shi"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      }
     },
     {
       "id": "xian-sandali-fu",
@@ -408,7 +443,25 @@
           "part": "卷190下·列传第一百四十下 文苑下 杜甫传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "房琯",
+            "personId": "fang-guan"
+          },
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          },
+          {
+            "text": "凤翔",
+            "kind": "place",
+            "id": "fengxiang"
+          }
+        ]
+      }
     },
     {
       "id": "chengdu-caotang",
@@ -431,7 +484,16 @@
           "part": "卷201·列传第一百二十六 文艺上 杜甫传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "成都",
+            "kind": "place",
+            "id": "chengdu"
+          }
+        ]
+      }
     },
     {
       "id": "kui-zhou-piaobo",
@@ -469,5 +531,58 @@
       "part": "卷201·列传第一百二十六 文艺上 杜甫传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "李白",
+      "personId": "li-bai"
+    },
+    {
+      "text": "高适",
+      "personId": "gao-shi"
+    },
+    {
+      "text": "李林甫",
+      "personId": "li-lin-fu"
+    },
+    {
+      "text": "房琯",
+      "personId": "fang-guan"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      },
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan",
+        "occurrence": 1
+      },
+      {
+        "text": "安史之乱",
+        "kind": "event",
+        "id": "anshi-zhiluan"
+      },
+      {
+        "text": "凤翔",
+        "kind": "place",
+        "id": "fengxiang"
+      },
+      {
+        "text": "成都",
+        "kind": "place",
+        "id": "chengdu"
+      },
+      {
+        "text": "长沙",
+        "kind": "place",
+        "id": "changsha"
+      }
+    ]
+  }
 }

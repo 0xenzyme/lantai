@@ -234,7 +234,15 @@
           "part": "卷一百二十八·列传第十六·宋濂",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "宋濂",
+            "personId": "song-lian"
+          }
+        ]
+      }
     },
     {
       "id": "anfeng-jian-poyang",
@@ -254,7 +262,16 @@
           "part": "卷一·本纪第一·太祖一",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "鄱阳湖",
+            "kind": "place",
+            "id": "poyanghu"
+          }
+        ]
+      }
     },
     {
       "id": "taishiling-shang-li",
@@ -347,5 +364,40 @@
       "part": "卷三百八·列传第一百九十六·奸臣·胡惟庸",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "方国珍",
+      "personId": "fang-guozhen-1376"
+    },
+    {
+      "text": "陈友谅",
+      "personId": "chen-youliang"
+    },
+    {
+      "text": "李善长",
+      "personId": "li-shan-chang"
+    },
+    {
+      "text": "汪广洋",
+      "personId": "wang-guangyang"
+    },
+    {
+      "text": "胡惟庸",
+      "personId": "hu-wei-yong"
+    },
+    {
+      "text": "宋濂",
+      "personId": "song-lian"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "鄱阳湖之战",
+        "kind": "event",
+        "id": "panyanghu-zhizhan"
+      }
+    ]
+  }
 }

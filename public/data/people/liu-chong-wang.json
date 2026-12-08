@@ -189,7 +189,19 @@
           "part": "卷二百五十六·唐纪七十二",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王重荣",
+            "personId": "wang-zhongrong"
+          },
+          {
+            "text": "李克用",
+            "personId": "li-ke-yong"
+          }
+        ]
+      }
     },
     {
       "id": "longji-xiang",
@@ -330,5 +342,41 @@
       "part": "卷二百六十二·唐纪七十八",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "杜让能",
+      "personId": "du-rangneng"
+    },
+    {
+      "text": "王重荣",
+      "personId": "wang-zhongrong"
+    },
+    {
+      "text": "李克用",
+      "personId": "li-ke-yong"
+    },
+    {
+      "text": "朱全忠",
+      "personId": "zhu-wen"
+    },
+    {
+      "text": "孔纬",
+      "personId": "kong-wei"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "代郡",
+        "kind": "place",
+        "id": "daijun"
+      },
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

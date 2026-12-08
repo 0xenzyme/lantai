@@ -210,7 +210,16 @@
           "part": "卷三百九十二·赵汝愚传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "成都",
+            "kind": "place",
+            "id": "chengdu"
+          }
+        ]
+      }
     },
     {
       "id": "zhao-ruyu-neishan",
@@ -225,7 +234,19 @@
           "part": "卷三百九十二·赵汝愚传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "赵扩",
+            "personId": "zhao-kuo"
+          },
+          {
+            "text": "朱熹",
+            "personId": "zhu-xi"
+          }
+        ]
+      }
     },
     {
       "id": "zhao-ruyu-dangjin",
@@ -240,7 +261,15 @@
           "part": "卷三百九十二·赵汝愚传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "韩侂胄",
+            "personId": "han-tuozhou"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -259,5 +288,36 @@
       "part": "卷八十三·光宗内禅、卷八十四·庆元党禁",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "留正",
+      "personId": "liu-zheng"
+    },
+    {
+      "text": "韩侂胄",
+      "personId": "han-tuozhou"
+    },
+    {
+      "text": "赵扩",
+      "personId": "zhao-kuo"
+    },
+    {
+      "text": "朱熹",
+      "personId": "zhu-xi"
+    },
+    {
+      "text": "京镗",
+      "personId": "jing-tang"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "成都",
+        "kind": "place",
+        "id": "chengdu"
+      }
+    ]
+  }
 }

@@ -132,7 +132,16 @@
           "part": "卷003",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "函谷关",
+            "kind": "place",
+            "id": "hanguguan"
+          }
+        ]
+      }
     },
     {
       "id": "yan-kuai-cede",
@@ -151,7 +160,15 @@
           "part": "卷003",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "子之",
+            "personId": "zi-zhi"
+          }
+        ]
+      }
     },
     {
       "id": "yan-kuai-death",
@@ -170,7 +187,15 @@
           "part": "卷003",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "子之",
+            "personId": "zi-zhi"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -204,5 +229,32 @@
       "part": "二柄",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "燕易王",
+      "personId": "yan-yiwang"
+    },
+    {
+      "text": "子之",
+      "personId": "zi-zhi"
+    },
+    {
+      "text": "齐宣王",
+      "personId": "tian-xuanwang"
+    },
+    {
+      "text": "燕昭王",
+      "personId": "ji-zhi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "函谷关",
+        "kind": "place",
+        "id": "hanguguan"
+      }
+    ]
+  }
 }

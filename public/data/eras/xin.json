@@ -1,4 +1,28 @@
 {
+  "proseLinks": {
+    "summary": [
+      {
+        "text": "王莽",
+        "personId": "wang-mang"
+      },
+      {
+        "text": "绿林赤眉起义",
+        "kind": "event",
+        "id": "lulin-chimei-qiyi"
+      }
+    ],
+    "body": [
+      {
+        "text": "王莽",
+        "personId": "wang-mang"
+      },
+      {
+        "text": "昆阳之战",
+        "kind": "event",
+        "id": "kunyang-zhizhan"
+      }
+    ]
+  },
   "id": "xin",
   "name": "新",
   "from": 8,
@@ -151,7 +175,23 @@
           "part": "汉纪二十九",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "西汉",
+            "kind": "era",
+            "id": "western-han"
+          }
+        ],
+        "result": [
+          {
+            "text": "西汉",
+            "kind": "era",
+            "id": "western-han"
+          }
+        ]
+      }
     },
     {
       "id": "lulin-chimei-qiyi",
@@ -242,7 +282,16 @@
           "part": "光武帝纪上",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "昆阳",
+            "kind": "place",
+            "id": "kunyang"
+          }
+        ]
+      }
     },
     {
       "id": "xin-mie",
@@ -288,7 +337,23 @@
           "part": "刘玄刘盆子列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          }
+        ],
+        "result": [
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          }
+        ]
+      }
     }
   ],
   "collections": [],

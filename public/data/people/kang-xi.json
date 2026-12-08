@@ -607,7 +607,16 @@
           "part": "卷8·圣祖本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "国子监",
+            "kind": "concept",
+            "id": "shuyuan-taixue"
+          }
+        ]
+      }
     }
   ],
   "experiences": [
@@ -623,7 +632,19 @@
           "part": "卷6·圣祖本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "遏必隆",
+            "personId": "e-bi-long"
+          },
+          {
+            "text": "鳌拜",
+            "personId": "ao-bai"
+          }
+        ]
+      }
     },
     {
       "id": "kang-xi-zhi-aobai",
@@ -637,7 +658,15 @@
           "part": "卷6·圣祖本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "鳌拜",
+            "personId": "ao-bai"
+          }
+        ]
+      }
     },
     {
       "id": "sanfan-zhiluan",
@@ -651,7 +680,19 @@
           "part": "卷6·圣祖本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "吴三桂",
+            "personId": "wu-sangui"
+          },
+          {
+            "text": "吴世璠",
+            "personId": "wu-shifan"
+          }
+        ]
+      }
     },
     {
       "id": "taiwan-pingding",
@@ -665,7 +706,15 @@
           "part": "卷8·圣祖本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "施琅",
+            "personId": "shi-lang"
+          }
+        ]
+      }
     },
     {
       "id": "nibuchu-heyue",
@@ -679,7 +728,15 @@
           "part": "卷8·圣祖本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "索额图",
+            "personId": "suo-e-tu"
+          }
+        ]
+      }
     },
     {
       "id": "zhaomoduo-zhizhan",
@@ -702,5 +759,48 @@
       "part": "圣祖本纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "遏必隆",
+      "personId": "e-bi-long"
+    },
+    {
+      "text": "鳌拜",
+      "personId": "ao-bai"
+    },
+    {
+      "text": "吴三桂",
+      "personId": "wu-sangui"
+    },
+    {
+      "text": "吴世璠",
+      "personId": "wu-shifan"
+    },
+    {
+      "text": "噶尔丹",
+      "personId": "ga-er-dan"
+    },
+    {
+      "text": "施琅",
+      "personId": "shi-lang"
+    },
+    {
+      "text": "索额图",
+      "personId": "suo-e-tu"
+    },
+    {
+      "text": "胤禛",
+      "personId": "yong-zheng"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "三藩之乱",
+        "kind": "event",
+        "id": "sanfan-zhiluan"
+      }
+    ]
+  }
 }

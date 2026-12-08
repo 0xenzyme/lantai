@@ -111,7 +111,16 @@
           "part": "卷110·表十一·宰辅年表二",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -125,5 +134,20 @@
       "part": "卷110·表十一·宰辅年表二",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "蔡国用",
+      "personId": "cai-guoyong"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

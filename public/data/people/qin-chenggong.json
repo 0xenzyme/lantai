@@ -79,7 +79,15 @@
           "part": "十二諸侯年表",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "秦宣公",
+            "personId": "qin-xuangong"
+          }
+        ]
+      }
     },
     {
       "id": "receives-liang-and-rui",
@@ -117,7 +125,15 @@
           "part": "十二諸侯年表",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "秦穆公",
+            "personId": "ying-renhao"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -130,6 +146,20 @@
       "work": "史記三家註",
       "part": "十二諸侯年表",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "秦德公",
+      "personId": "qin-degong"
+    },
+    {
+      "text": "秦宣公",
+      "personId": "qin-xuangong"
+    },
+    {
+      "text": "秦穆公",
+      "personId": "ying-renhao"
     }
   ]
 }

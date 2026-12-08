@@ -332,7 +332,16 @@
           "part": "卷10·本纪第十 肃宗",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "灵武",
+            "kind": "place",
+            "id": "lingwu"
+          }
+        ]
+      }
     },
     {
       "id": "recover-two-capitals",
@@ -370,5 +379,38 @@
       "part": "卷10·本纪第十 肃宗",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "杜鸿渐",
+      "personId": "du-hong-jian"
+    },
+    {
+      "text": "房琯",
+      "personId": "fang-guan"
+    },
+    {
+      "text": "史思明",
+      "personId": "shi-si-ming"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "潼关",
+        "kind": "place",
+        "id": "tongguan"
+      },
+      {
+        "text": "灵武",
+        "kind": "place",
+        "id": "lingwu"
+      },
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

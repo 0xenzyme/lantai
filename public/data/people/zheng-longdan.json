@@ -78,7 +78,15 @@
           "part": "大长和国·买嗣、仁旻与按语",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "郑仁旻",
+            "personId": "zheng-renmin"
+          }
+        ]
+      }
     },
     {
       "id": "era-tianying",
@@ -116,7 +124,15 @@
           "part": "大长和·郑氏",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "杨干贞",
+            "personId": "yang-ganzhen"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -134,6 +150,16 @@
       "work": "滇载记",
       "part": "大长和·郑氏",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "郑仁旻",
+      "personId": "zheng-renmin"
+    },
+    {
+      "text": "杨干贞",
+      "personId": "yang-ganzhen"
     }
   ]
 }

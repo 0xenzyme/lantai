@@ -141,7 +141,19 @@
           "part": "卷四百四十四·列传第二百〇三·文苑六·张耒",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "苏辙",
+            "personId": "su-zhe"
+          },
+          {
+            "text": "苏轼",
+            "personId": "su-shi"
+          }
+        ]
+      }
     },
     {
       "id": "guan-ge",
@@ -156,7 +168,23 @@
           "part": "卷四百四十四·列传第二百〇三·文苑六·张耒",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "黄庭坚",
+            "personId": "huang-tingjian"
+          },
+          {
+            "text": "秦观",
+            "personId": "qin-guan"
+          },
+          {
+            "text": "晁补之",
+            "personId": "chao-buzhi"
+          }
+        ]
+      }
     },
     {
       "id": "shaosheng-bian",
@@ -186,7 +214,15 @@
           "part": "卷四百四十四·列传第二百〇三·文苑六·张耒",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "苏轼",
+            "personId": "su-shi"
+          }
+        ]
+      }
     },
     {
       "id": "cu-chenzhou",
@@ -214,6 +250,28 @@
       "work": "宋史·艺文志",
       "part": "集部·别集类·柯山集",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "苏辙",
+      "personId": "su-zhe"
+    },
+    {
+      "text": "苏轼",
+      "personId": "su-shi"
+    },
+    {
+      "text": "黄庭坚",
+      "personId": "huang-tingjian"
+    },
+    {
+      "text": "秦观",
+      "personId": "qin-guan"
+    },
+    {
+      "text": "晁补之",
+      "personId": "chao-buzhi"
     }
   ]
 }

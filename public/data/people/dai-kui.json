@@ -106,7 +106,19 @@
           "part": "卷094·隐逸·戴逵",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王珣",
+            "personId": "wang-xun"
+          },
+          {
+            "text": "谢玄",
+            "personId": "xie-xuan"
+          }
+        ]
+      }
     },
     {
       "id": "dong-gong",
@@ -121,7 +133,15 @@
           "part": "卷094·隐逸·戴逵",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王珣",
+            "personId": "wang-xun"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -134,6 +154,16 @@
       "work": "资治通鉴",
       "part": "卷107·晋纪二十九",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "王珣",
+      "personId": "wang-xun"
+    },
+    {
+      "text": "谢玄",
+      "personId": "xie-xuan"
     }
   ]
 }

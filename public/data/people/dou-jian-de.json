@@ -224,7 +224,15 @@
           "part": "卷一百八十四至一百八十九",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "薛世雄",
+            "personId": "xue-shixiong"
+          }
+        ]
+      }
     },
     {
       "id": "zhusha-yuwen",
@@ -244,7 +252,19 @@
           "part": "卷一百八十四至一百八十九",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "宇文化及",
+            "personId": "yu-wen-huaji"
+          },
+          {
+            "text": "裴矩",
+            "personId": "pei-ju"
+          }
+        ]
+      }
     },
     {
       "id": "hulao-zhizhan",
@@ -263,7 +283,29 @@
           "part": "卷五十四·列传第四·窦建德",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李世民",
+            "personId": "li-shimin"
+          },
+          {
+            "text": "王世充",
+            "personId": "wang-shichong"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          },
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -282,5 +324,36 @@
       "part": "卷一百八十四至一百八十九",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "薛世雄",
+      "personId": "xue-shixiong"
+    },
+    {
+      "text": "宇文化及",
+      "personId": "yu-wen-huaji"
+    },
+    {
+      "text": "裴矩",
+      "personId": "pei-ju"
+    },
+    {
+      "text": "李世民",
+      "personId": "li-shimin"
+    },
+    {
+      "text": "王世充",
+      "personId": "wang-shichong"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      }
+    ]
+  }
 }

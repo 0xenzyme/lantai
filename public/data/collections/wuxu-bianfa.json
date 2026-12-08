@@ -1,4 +1,42 @@
 {
+  "proseLinks": {
+    "body": [
+      {
+        "text": "康有为",
+        "personId": "kang-youwei"
+      },
+      {
+        "text": "梁启超",
+        "personId": "liang-qichao"
+      },
+      {
+        "text": "谭嗣同",
+        "personId": "tan-sitong"
+      },
+      {
+        "text": "慈禧",
+        "personId": "ci-xi"
+      }
+    ],
+    "summary": [
+      {
+        "text": "康有为",
+        "personId": "kang-youwei"
+      },
+      {
+        "text": "梁启超",
+        "personId": "liang-qichao"
+      },
+      {
+        "text": "谭嗣同",
+        "personId": "tan-sitong"
+      },
+      {
+        "text": "慈禧",
+        "personId": "ci-xi"
+      }
+    ]
+  },
   "id": "wuxu-bianfa",
   "status": "published",
   "name": "戊戌变法",
@@ -103,7 +141,46 @@
         "taiyuan",
         "changan"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "慈禧",
+          "personId": "ci-xi"
+        },
+        {
+          "text": "李鸿章",
+          "personId": "li-hongzhang"
+        },
+        {
+          "text": "康有为",
+          "personId": "kang-youwei"
+        },
+        {
+          "text": "谭嗣同",
+          "personId": "tan-sitong"
+        },
+        {
+          "text": "荣禄",
+          "personId": "rong-lu"
+        },
+        {
+          "text": "张之洞",
+          "personId": "zhang-zhidong"
+        },
+        {
+          "text": "载沣",
+          "personId": "zai-feng"
+        },
+        {
+          "text": "溥仪",
+          "personId": "xuan-tong"
+        }
+      ],
+      "aliases": [
+        "载湉",
+        "清德宗",
+        "光绪"
+      ]
     },
     {
       "id": "kang-youwei",
@@ -132,7 +209,31 @@
         "beijing",
         "shanghai"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "谭嗣同",
+          "personId": "tan-sitong"
+        },
+        {
+          "text": "袁世凯",
+          "personId": "yuan-shikai"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "民国",
+            "kind": "era",
+            "id": "minguo"
+          },
+          {
+            "text": "张勋复辟",
+            "kind": "event",
+            "id": "zhang-xun-fubi"
+          }
+        ]
+      }
     },
     {
       "id": "liang-qichao",
@@ -162,7 +263,17 @@
         "beijing",
         "changsha"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "康有为",
+          "personId": "kang-youwei"
+        },
+        {
+          "text": "谭嗣同",
+          "personId": "tan-sitong"
+        }
+      ]
     },
     {
       "id": "tan-sitong",
@@ -191,7 +302,26 @@
         "changsha",
         "beijing"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "梁启超",
+          "personId": "liang-qichao"
+        },
+        {
+          "text": "袁世凯",
+          "personId": "yuan-shikai"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "天津",
+            "kind": "place",
+            "id": "tianjin"
+          }
+        ]
+      }
     },
     {
       "id": "ci-xi",
@@ -221,7 +351,29 @@
         "taiyuan",
         "changan"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "载淳",
+          "personId": "tong-zhi"
+        },
+        {
+          "text": "肃顺",
+          "personId": "su-shun"
+        },
+        {
+          "text": "慈安",
+          "personId": "ci-an"
+        },
+        {
+          "text": "载湉",
+          "personId": "guang-xu"
+        },
+        {
+          "text": "载沣",
+          "personId": "zai-feng"
+        }
+      ]
     }
   ],
   "resolvedRelations": [
@@ -333,7 +485,31 @@
           "note": "皇太后復垂簾於便殿訓政",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "谭嗣同",
+            "personId": "tan-sitong"
+          },
+          {
+            "text": "康有为",
+            "personId": "kang-youwei"
+          },
+          {
+            "text": "梁启超",
+            "personId": "liang-qichao"
+          },
+          {
+            "text": "袁世凯",
+            "personId": "yuan-shikai"
+          },
+          {
+            "text": "慈禧",
+            "personId": "ci-xi"
+          }
+        ]
+      }
     }
   ]
 }

@@ -221,7 +221,15 @@
           "part": "卷21·神宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "杜松",
+            "personId": "du-song"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -250,5 +258,41 @@
       "part": "卷312·四川土司二·播州宣慰司",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "刘显",
+      "personId": "liu-xian"
+    },
+    {
+      "text": "李如松",
+      "personId": "li-rusong"
+    },
+    {
+      "text": "麻贵",
+      "personId": "ma-gui"
+    },
+    {
+      "text": "杨应龙",
+      "personId": "yang-yinglong-1600"
+    },
+    {
+      "text": "杜松",
+      "personId": "du-song"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "南昌",
+        "kind": "place",
+        "id": "nanchang"
+      },
+      {
+        "text": "大清",
+        "kind": "era",
+        "id": "qing"
+      }
+    ]
+  }
 }

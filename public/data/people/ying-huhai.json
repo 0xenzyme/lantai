@@ -204,7 +204,19 @@
           "part": "李斯列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李斯",
+            "personId": "li-si"
+          },
+          {
+            "text": "右丞相去疾",
+            "personId": "feng-quji"
+          }
+        ]
+      }
     },
     {
       "id": "shaqiu-jiaozhao",
@@ -224,7 +236,32 @@
           "part": "李斯列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "赵高",
+            "personId": "zhao-gao"
+          },
+          {
+            "text": "李斯",
+            "personId": "li-si"
+          },
+          {
+            "text": "扶苏",
+            "personId": "ying-fusu"
+          },
+          {
+            "text": "蒙恬",
+            "personId": "meng-tian"
+          },
+          {
+            "text": "咸阳",
+            "kind": "place",
+            "id": "xianyang"
+          }
+        ]
+      }
     },
     {
       "id": "yuanian-dongxun",
@@ -239,7 +276,19 @@
           "part": "秦始皇本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "赵高",
+            "personId": "zhao-gao"
+          },
+          {
+            "text": "李斯",
+            "personId": "li-si"
+          }
+        ]
+      }
     },
     {
       "id": "zhu-dachen-gongzi",
@@ -259,7 +308,28 @@
           "part": "李斯列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "赵高",
+            "personId": "zhao-gao"
+          },
+          {
+            "text": "公子将闾",
+            "personId": "gongzi-jianglu"
+          },
+          {
+            "text": "李斯",
+            "personId": "li-si"
+          },
+          {
+            "text": "咸阳",
+            "kind": "place",
+            "id": "xianyang"
+          }
+        ]
+      }
     },
     {
       "id": "wangyigong-zhibian",
@@ -273,7 +343,20 @@
           "part": "秦始皇本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "赵高",
+            "personId": "zhao-gao"
+          },
+          {
+            "text": "咸阳",
+            "kind": "place",
+            "id": "xianyang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -287,5 +370,44 @@
       "part": "李斯列传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "赵高",
+      "personId": "zhao-gao"
+    },
+    {
+      "text": "李斯",
+      "personId": "li-si"
+    },
+    {
+      "text": "右丞相去疾",
+      "personId": "feng-quji"
+    },
+    {
+      "text": "扶苏",
+      "personId": "ying-fusu"
+    },
+    {
+      "text": "蒙恬",
+      "personId": "meng-tian"
+    },
+    {
+      "text": "公子将闾",
+      "personId": "gongzi-jianglu"
+    },
+    {
+      "text": "章邯",
+      "personId": "zhang-han"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "咸阳",
+        "kind": "place",
+        "id": "xianyang"
+      }
+    ]
+  }
 }

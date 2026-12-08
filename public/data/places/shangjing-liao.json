@@ -113,7 +113,21 @@
           "part": "后梁纪·贞明二年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "耶律阿保机",
+            "personId": "yelv-abaoji"
+          }
+        ],
+        "result": [
+          {
+            "text": "耶律阿保机",
+            "personId": "yelv-abaoji"
+          }
+        ]
+      }
     },
     {
       "id": "nanbeimian-guanzhi",
@@ -157,7 +171,27 @@
           "note": "将官分南北系于太宗，分别说明两面的职掌及契丹南北二院的归属。",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "辽太宗",
+            "personId": "yelv-deguang"
+          },
+          {
+            "text": "北面官",
+            "kind": "concept",
+            "id": "nanbeimian-guan"
+          }
+        ],
+        "result": [
+          {
+            "text": "北面官",
+            "kind": "concept",
+            "id": "nanbeimian-guan"
+          }
+        ]
+      }
     }
   ],
   "people": [
@@ -195,6 +229,15 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "tang",
+        "wudai",
+        "liao"
+      ],
+      "aliases": [
+        "控温",
+        "洪隐"
+      ],
       "roles": [
         "active"
       ]
@@ -233,6 +276,17 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "tang",
+        "wudai",
+        "liao"
+      ],
+      "aliases": [
+        "图欲",
+        "李赞华",
+        "东丹慕华",
+        "义宗"
+      ],
       "roles": [
         "active"
       ]
@@ -263,6 +317,11 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "tang",
+        "wudai",
+        "liao"
+      ],
       "roles": [
         "event",
         "experience"
@@ -304,6 +363,14 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "wudai",
+        "liao",
+        "song"
+      ],
+      "aliases": [
+        "梦奇"
+      ],
       "roles": [
         "active"
       ]
@@ -339,6 +406,13 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "wudai",
+        "liao"
+      ],
+      "aliases": [
+        "左仆射"
+      ],
       "roles": [
         "active"
       ]
@@ -374,6 +448,14 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "wudai",
+        "liao"
+      ],
+      "aliases": [
+        "撒剌",
+        "铎碗"
+      ],
       "roles": [
         "active"
       ]
@@ -403,6 +485,11 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "tang",
+        "wudai",
+        "liao"
+      ],
       "roles": [
         "event"
       ],
@@ -442,6 +529,16 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "wudai",
+        "liao",
+        "song"
+      ],
+      "aliases": [
+        "韩德昌",
+        "耶律德昌",
+        "耶律隆运"
+      ],
       "roles": [
         "active"
       ]
@@ -478,6 +575,14 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "wudai",
+        "liao"
+      ],
+      "aliases": [
+        "敌烈",
+        "寒真"
+      ],
       "roles": [
         "active"
       ]
@@ -514,6 +619,14 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "wudai",
+        "liao",
+        "song"
+      ],
+      "aliases": [
+        "寅古"
+      ],
       "roles": [
         "active"
       ]
@@ -552,6 +665,15 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "liao",
+        "song",
+        "xixia"
+      ],
+      "aliases": [
+        "伯仁",
+        "脱古思"
+      ],
       "roles": [
         "active"
       ]
@@ -588,6 +710,16 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "liao",
+        "song",
+        "xixia"
+      ],
+      "aliases": [
+        "胡独堇",
+        "燕王",
+        "齐王"
+      ],
       "roles": [
         "active"
       ]
@@ -625,6 +757,16 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "liao",
+        "song",
+        "xixia",
+        "jin-chao"
+      ],
+      "aliases": [
+        "金太祖",
+        "完颜旻"
+      ],
       "roles": [
         "active"
       ]
@@ -660,6 +802,16 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "liao",
+        "song",
+        "xixia"
+      ],
+      "aliases": [
+        "观音",
+        "懿德皇后",
+        "宣懿皇后"
+      ],
       "roles": [
         "active"
       ]
@@ -695,6 +847,15 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "liao",
+        "song",
+        "xixia"
+      ],
+      "aliases": [
+        "撒班",
+        "赵王"
+      ],
       "roles": [
         "active"
       ]
@@ -731,6 +892,15 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "liao",
+        "song",
+        "xixia"
+      ],
+      "aliases": [
+        "若思",
+        "李俨"
+      ],
       "roles": [
         "active"
       ]
@@ -767,6 +937,15 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "liao",
+        "song",
+        "xixia"
+      ],
+      "aliases": [
+        "俨叔",
+        "宣马宣徽"
+      ],
       "roles": [
         "active"
       ]
@@ -807,6 +986,14 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "song",
+        "xixia",
+        "jin-chao"
+      ],
+      "aliases": [
+        "唵"
+      ],
       "roles": [
         "active"
       ]
@@ -845,6 +1032,15 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "liao",
+        "song",
+        "xixia",
+        "jin-chao"
+      ],
+      "aliases": [
+        "斡本"
+      ],
       "roles": [
         "active"
       ]
@@ -884,6 +1080,16 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "song",
+        "xixia",
+        "jin-chao",
+        "mongol"
+      ],
+      "aliases": [
+        "老",
+        "师孟"
+      ],
       "roles": [
         "active"
       ]
@@ -893,6 +1099,11 @@
   "collectionRecords": [],
   "eraBreakdown": [
     {
+      "eraId": "tang",
+      "eraName": "唐",
+      "eventCount": 0
+    },
+    {
       "eraId": "wudai",
       "eraName": "五代十国",
       "eventCount": 3
@@ -901,6 +1112,26 @@
       "eraId": "liao",
       "eraName": "辽",
       "eventCount": 2
+    },
+    {
+      "eraId": "song",
+      "eraName": "宋",
+      "eventCount": 0
+    },
+    {
+      "eraId": "xixia",
+      "eraName": "西夏",
+      "eventCount": 0
+    },
+    {
+      "eraId": "jin-chao",
+      "eraName": "金",
+      "eventCount": 0
+    },
+    {
+      "eraId": "mongol",
+      "eraName": "大蒙古国",
+      "eventCount": 0
     }
   ]
 }

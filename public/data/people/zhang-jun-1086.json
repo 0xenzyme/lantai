@@ -266,7 +266,15 @@
           "part": "卷二十五·本纪第二十五·高宗二",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "张浚",
+            "personId": "zhang-jun"
+          }
+        ]
+      }
     },
     {
       "id": "jinjun-dujiang",
@@ -295,7 +303,23 @@
           "part": "卷三百六十九·列传第一百二十八·张俊传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "岳飞",
+            "personId": "yue-fei"
+          },
+          {
+            "text": "杨沂中",
+            "personId": "yang-cunzhong"
+          },
+          {
+            "text": "刘豫",
+            "personId": "liu-yu-1073"
+          }
+        ]
+      }
     },
     {
       "id": "shaoxing-shoubing",
@@ -309,7 +333,15 @@
           "part": "卷三百六十九·列传第一百二十八·张俊传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "秦桧",
+            "personId": "qin-hui"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -318,5 +350,70 @@
       "part": "卷三百六十九·列传第一百二十八·张俊传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "种师中",
+      "personId": "chong-shizhong"
+    },
+    {
+      "text": "张浚",
+      "personId": "zhang-jun"
+    },
+    {
+      "text": "吕颐浩",
+      "personId": "lv-yihao"
+    },
+    {
+      "text": "刘光世",
+      "personId": "liu-guangshi"
+    },
+    {
+      "text": "韩世忠",
+      "personId": "han-shizhong"
+    },
+    {
+      "text": "岳飞",
+      "personId": "yue-fei"
+    },
+    {
+      "text": "杨沂中",
+      "personId": "yang-cunzhong"
+    },
+    {
+      "text": "刘豫",
+      "personId": "liu-yu-1073"
+    },
+    {
+      "text": "赵鼎",
+      "personId": "zhao-ding"
+    },
+    {
+      "text": "刘锜",
+      "personId": "liu-qi-1098"
+    },
+    {
+      "text": "秦桧",
+      "personId": "qin-hui"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "凤翔",
+        "kind": "place",
+        "id": "fengxiang"
+      },
+      {
+        "text": "汴京",
+        "kind": "place",
+        "id": "kaifeng"
+      },
+      {
+        "text": "金军渡江",
+        "kind": "event",
+        "id": "jinjun-dujiang"
+      }
+    ]
+  }
 }

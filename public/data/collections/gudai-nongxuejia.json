@@ -1,4 +1,26 @@
 {
+  "proseLinks": {
+    "body": [
+      {
+        "text": "贾思勰",
+        "personId": "jia-si-xie"
+      },
+      {
+        "text": "王祯",
+        "personId": "wang-zhen"
+      },
+      {
+        "text": "徐光启",
+        "personId": "xu-guangqi"
+      }
+    ],
+    "summary": [
+      {
+        "text": "王祯",
+        "personId": "wang-zhen"
+      }
+    ]
+  },
   "id": "gudai-nongxuejia",
   "status": "published",
   "name": "古代农学家",
@@ -94,7 +116,25 @@
         "bei"
       ],
       "gender": "male",
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "郦道元",
+          "personId": "li-daoyuan"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "南北朝",
+            "kind": "era",
+            "id": "northern-southern"
+          }
+        ]
+      },
+      "aliases": [
+        "贾思勰"
+      ]
     },
     {
       "id": "wang-zhen",
@@ -119,7 +159,13 @@
         "yuan"
       ],
       "gender": "male",
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "黄道婆",
+          "personId": "huang-daopo"
+        }
+      ]
     },
     {
       "id": "xu-guangqi",
@@ -152,7 +198,26 @@
         "beijing",
         "shanghai"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "利玛窦",
+          "personId": "li-madou"
+        },
+        {
+          "text": "温体仁",
+          "personId": "wen-tiren"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "上海",
+            "kind": "place",
+            "id": "shanghai"
+          }
+        ]
+      }
     }
   ],
   "resolvedRelations": [],
@@ -199,7 +264,15 @@
           "part": "卷一百二十九·河渠志",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "陈子龙",
+            "personId": "chen-zilong"
+          }
+        ]
+      }
     },
     {
       "id": "qimin-yaoshu",
@@ -238,7 +311,15 @@
           "work": "百度百科：齐民要术",
           "kind": "database"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "贾思勰",
+            "personId": "jia-si-xie"
+          }
+        ]
+      }
     }
   ]
 }

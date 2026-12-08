@@ -194,7 +194,15 @@
           "part": "卷三百八十四·陈康伯传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "虞允文",
+            "personId": "yu-yunwen"
+          }
+        ]
+      }
     },
     {
       "id": "chen-kangbo-neishan",
@@ -228,5 +236,28 @@
       "part": "卷二百三十七至二百四十二",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "宋高宗",
+      "personId": "zhao-gou"
+    },
+    {
+      "text": "虞允文",
+      "personId": "yu-yunwen"
+    },
+    {
+      "text": "赵昚",
+      "personId": "zhao-shen"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "靖康之难",
+        "kind": "event",
+        "id": "jingkang-zhibian"
+      }
+    ]
+  }
 }

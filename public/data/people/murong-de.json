@@ -86,5 +86,33 @@
       "part": "慕容德载记",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "慕容皝",
+      "personId": "murong-huang"
+    },
+    {
+      "text": "慕容垂",
+      "personId": "murong-chui"
+    },
+    {
+      "text": "慕容超",
+      "personId": "murong-chao"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      },
+      {
+        "text": "邺城",
+        "kind": "place",
+        "id": "yecheng"
+      }
+    ]
+  }
 }

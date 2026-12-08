@@ -169,7 +169,15 @@
           "part": "卷112·晋纪三十四",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "桓玄",
+            "personId": "huan-xuan"
+          }
+        ]
+      }
     },
     {
       "id": "huanxuan-cuanwei",
@@ -183,7 +191,20 @@
           "part": "安帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "桓玄",
+            "personId": "huan-xuan"
+          },
+          {
+            "text": "江陵",
+            "kind": "place",
+            "id": "jiangling"
+          }
+        ]
+      }
     },
     {
       "id": "yixi-fan-zheng",
@@ -203,7 +224,25 @@
           "part": "卷114·晋纪三十六",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘裕",
+            "personId": "liu-yu"
+          },
+          {
+            "text": "江陵",
+            "kind": "place",
+            "id": "jiangling"
+          },
+          {
+            "text": "建康",
+            "kind": "place",
+            "id": "nanjing"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -252,5 +291,47 @@
       "part": "卷118·晋纪四十",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "司马德文",
+      "personId": "sima-dewen"
+    },
+    {
+      "text": "桓玄",
+      "personId": "huan-xuan"
+    },
+    {
+      "text": "刘裕",
+      "personId": "liu-yu"
+    },
+    {
+      "text": "刘毅",
+      "personId": "liu-yi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "孙恩之乱",
+        "kind": "event",
+        "id": "sunen-luxun-qiyi"
+      },
+      {
+        "text": "江陵",
+        "kind": "place",
+        "id": "jiangling"
+      },
+      {
+        "text": "建康",
+        "kind": "place",
+        "id": "nanjing"
+      },
+      {
+        "text": "东晋",
+        "kind": "era",
+        "id": "eastern-jin"
+      }
+    ]
+  }
 }

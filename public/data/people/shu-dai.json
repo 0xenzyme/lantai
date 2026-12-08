@@ -82,7 +82,15 @@
           "part": "赵世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "周幽王",
+            "personId": "ji-gongsheng"
+          }
+        ]
+      }
     },
     {
       "id": "shi-jin-wenhou",
@@ -100,7 +108,15 @@
           "part": "宰相世系表",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "晋文侯",
+            "personId": "ji-chou"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -113,6 +129,20 @@
       "work": "新唐书",
       "part": "宰相世系表",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "奄父",
+      "personId": "yan-fu"
+    },
+    {
+      "text": "周幽王",
+      "personId": "ji-gongsheng"
+    },
+    {
+      "text": "晋文侯",
+      "personId": "ji-chou"
     }
   ]
 }

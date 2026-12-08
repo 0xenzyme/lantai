@@ -62,7 +62,15 @@
           "part": "卷26",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "季文子",
+            "personId": "ji-wen-zi"
+          }
+        ]
+      }
     },
     {
       "id": "lucheng-jin",
@@ -119,5 +127,24 @@
       "part": "十二諸侯年表",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "鲁宣公",
+      "personId": "lu-xuangong"
+    },
+    {
+      "text": "季孙行父",
+      "personId": "ji-wen-zi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "鞍之战",
+        "kind": "event",
+        "id": "an-zhizhan"
+      }
+    ]
+  }
 }

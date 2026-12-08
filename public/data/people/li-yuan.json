@@ -339,7 +339,16 @@
           "part": "卷1·本纪第一 高祖",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "晋阳",
+            "kind": "place",
+            "id": "taiyuan"
+          }
+        ]
+      }
     },
     {
       "id": "tang-jian-guo",
@@ -353,7 +362,16 @@
           "part": "卷1·本纪第一 高祖",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          }
+        ]
+      }
     },
     {
       "id": "zuyongdiao-zhidu",
@@ -367,7 +385,16 @@
           "part": "卷48·食货志",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "租庸调",
+            "kind": "concept",
+            "id": "zuyongdiao-liangshui"
+          }
+        ]
+      }
     },
     {
       "id": "xuanwu-zhibian",
@@ -381,7 +408,20 @@
           "part": "卷1·本纪第一 高祖",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李世民",
+            "personId": "li-shimin"
+          },
+          {
+            "text": "玄武门之变",
+            "kind": "event",
+            "id": "xuanwu-zhibian"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -395,5 +435,61 @@
       "part": "卷1·本纪第一 高祖",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "李建成",
+      "personId": "li-jian-cheng"
+    },
+    {
+      "text": "李世民",
+      "personId": "li-shimin"
+    },
+    {
+      "text": "李孝恭",
+      "personId": "li-xiaogong"
+    },
+    {
+      "text": "窦建德",
+      "personId": "dou-jian-de"
+    },
+    {
+      "text": "王世充",
+      "personId": "wang-shichong"
+    },
+    {
+      "text": "李元吉",
+      "personId": "li-yuan-ji"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "晋阳",
+        "kind": "place",
+        "id": "taiyuan"
+      },
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan",
+        "occurrence": 1
+      },
+      {
+        "text": "均田制",
+        "kind": "concept",
+        "id": "juntian-zhi"
+      },
+      {
+        "text": "租庸调",
+        "kind": "concept",
+        "id": "zuyongdiao-liangshui"
+      },
+      {
+        "text": "玄武门之变",
+        "kind": "event",
+        "id": "xuanwu-zhibian"
+      }
+    ]
+  }
 }

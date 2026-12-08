@@ -87,7 +87,7 @@ function buildStudyLink(label = '前往我的书房'): HTMLAnchorElement {
   return link;
 }
 
-function showBookmarkInlineNote(button: HTMLButtonElement, bookmarked: boolean): void {
+function showBookmarkInlineNote(button: HTMLButtonElement, message: string, linkToStudy: boolean): void {
   const parent = button.parentElement;
   if (!parent) return;
 
@@ -100,12 +100,8 @@ function showBookmarkInlineNote(button: HTMLButtonElement, bookmarked: boolean):
     button.insertAdjacentElement('afterend', note);
   }
 
-  if (bookmarked) {
-    const prefix = document.createTextNode('已收藏 · ');
-    note.replaceChildren(prefix, buildStudyLink());
-  } else {
-    note.textContent = '已从书房移除';
-  }
+  note.textContent = message;
+  if (linkToStudy) note.append(buildStudyLink());
 }
 
 function syncBookmarkButtonState(button: HTMLButtonElement): void {
@@ -269,7 +265,8 @@ export function wireStudyAndShareControls(root: HTMLElement, signal: AbortSignal
 
   // 3. `/study` 书房页面水合状态
   const studyPageEl = root.querySelector<HTMLElement>('[data-study-page]');
-  let activeFilter: 'all' | StudyBookmarkKind = 'all';
+  const savedFilter = history.state?.lantaiStudyFilter;
+  let activeFilter: 'all' | StudyBookmarkKind = isBookmarkKind(savedFilter) ? savedFilter : 'all';
 
   const setStudyFeedback = (message: string, tone: 'info' | 'error' = 'info') => {
     const feedback = studyPageEl?.querySelector<HTMLElement>('[data-study-feedback]');
@@ -310,11 +307,7 @@ export function wireStudyAndShareControls(root: HTMLElement, signal: AbortSignal
     if (comparisonListEl) {
       if (state.comparisons.length === 0) {
         comparisonListEl.replaceChildren(
-          createEmptyParagraph(
-            '尚未保存对比组合。可前往自由对比台选择 2 至 8 位人物后保存。',
-            '/compare',
-            '前往自由对比台',
-          ),
+          createEmptyParagraph('尚未保存对比组合。到对比台选好人物，再点「保存到书房」。'),
         );
       } else {
         const ul = document.createElement('ul');
@@ -327,9 +320,14 @@ export function wireStudyAndShareControls(root: HTMLElement, signal: AbortSignal
     }
 
     // 收藏夹计数与筛选态
+    const filtered =
+      activeFilter === 'all' ? state.bookmarks : state.bookmarks.filter((item) => item.kind === activeFilter);
     const countBadge = studyPageEl.querySelector<HTMLElement>('[data-study-bookmark-count]');
     if (countBadge) {
-      countBadge.textContent = `${state.bookmarks.length} 条`;
+      countBadge.textContent =
+        activeFilter === 'all'
+          ? `${state.bookmarks.length} 条`
+          : `当前 ${filtered.length} 条，共 ${state.bookmarks.length} 条`;
     }
 
     studyPageEl.querySelectorAll<HTMLButtonElement>('[data-study-filter]').forEach((btn) => {
@@ -339,16 +337,18 @@ export function wireStudyAndShareControls(root: HTMLElement, signal: AbortSignal
       btn.classList.toggle('is-active', selected);
     });
 
+    const filters = studyPageEl.querySelector<HTMLElement>('.lt-study-filter-bar');
+    if (filters) filters.hidden = state.bookmarks.length === 0;
     const bookmarkListEl = studyPageEl.querySelector<HTMLElement>('[data-study-bookmark-list]');
     if (bookmarkListEl) {
-      const filtered =
-        activeFilter === 'all' ? state.bookmarks : state.bookmarks.filter((item) => item.kind === activeFilter);
       if (filtered.length === 0) {
         bookmarkListEl.replaceChildren(
           createEmptyParagraph(
             state.bookmarks.length > 0
-              ? '当前分类下暂无收藏条目，可切换其他分类查看。'
-              : '书房暂未收藏条目。在任意人物、纪事、群像、地名、制度或问题切片页面点击「收藏到书房」即可收录于此。',
+              ? '这个分类还没有收藏，试试其他分类。'
+              : '书房暂未收藏条目。阅读时点「收藏到书房」，下次就能在这里找到。',
+            state.bookmarks.length ? undefined : '/people',
+            '浏览人物列传',
           ),
         );
       } else {
@@ -531,10 +531,22 @@ export function wireStudyAndShareControls(root: HTMLElement, signal: AbortSignal
         const subtitle = bookmarkBtn.dataset.bookmarkSubtitle?.trim();
         if (!isBookmarkKind(kind) || !id || !title || !href) return;
 
-        const res = toggleBookmark({ kind, id, title, href, subtitle: subtitle || undefined });
+        let res: ReturnType<typeof toggleBookmark>;
+        try {
+          res = toggleBookmark({ kind, id, title, href, subtitle: subtitle || undefined });
+        } catch (error) {
+          if (!(error instanceof RangeError)) throw error;
+          showBookmarkInlineNote(bookmarkBtn, error.message, true);
+          return;
+        }
         trackEvent('bookmark-toggle', { kind, id, action: res.bookmarked ? 'add' : 'remove' });
         root.querySelectorAll<HTMLButtonElement>('[data-study-bookmark]').forEach(syncBookmarkButtonState);
-        showBookmarkInlineNote(bookmarkBtn, res.bookmarked);
+        const message = !res.bookmarked
+          ? '已从书房移除'
+          : isStudyStorageAvailable()
+            ? '已收藏 · '
+            : '刷新后会丢失，请先导出备份。';
+        showBookmarkInlineNote(bookmarkBtn, message, res.bookmarked);
         return;
       }
 
@@ -545,13 +557,26 @@ export function wireStudyAndShareControls(root: HTMLElement, signal: AbortSignal
         const ids = parseCompareIds(saveCompareBtn.dataset.compareIds);
         if (ids.length < 2) return;
         const labels = parseCompareLabels(saveCompareBtn.dataset.compareLabels, ids);
-        const result = saveComparison({ people: ids, labels });
+        const statusEl = root.querySelector<HTMLElement>('[data-compare-copy-status]');
+        let result: ReturnType<typeof saveComparison>;
+        try {
+          result = saveComparison({ people: ids, labels });
+        } catch (error) {
+          if (!(error instanceof RangeError)) throw error;
+          statusEl?.replaceChildren(error.message, buildStudyLink());
+          return;
+        }
         trackEvent('compare-save', { count: ids.length, updated: result.updated ? 1 : 0 });
         saveCompareBtn.textContent = '已保存到书房';
         saveCompareBtn.classList.add('is-saved');
-        const statusEl = root.querySelector<HTMLElement>('[data-compare-copy-status]');
         if (statusEl) {
-          const prefix = document.createTextNode(result.updated ? '已更新书房对比 · ' : '已保存到书房 · ');
+          const prefix = document.createTextNode(
+            !isStudyStorageAvailable()
+              ? '刷新后会丢失，请先导出备份。'
+              : result.updated
+                ? '已更新书房对比 · '
+                : '已保存到书房 · ',
+          );
           statusEl.replaceChildren(prefix, buildStudyLink());
         }
         return;
@@ -597,6 +622,7 @@ export function wireStudyAndShareControls(root: HTMLElement, signal: AbortSignal
       if (filterBtn) {
         const nextFilter = filterBtn.dataset.studyFilter;
         activeFilter = nextFilter === 'all' || isBookmarkKind(nextFilter) ? nextFilter : 'all';
+        history.replaceState({ ...history.state, lantaiStudyFilter: activeFilter }, '');
         renderStudyPage();
         return;
       }
@@ -608,8 +634,10 @@ export function wireStudyAndShareControls(root: HTMLElement, signal: AbortSignal
         const id = removeBookmarkBtn.dataset.bookmarkId?.trim();
         if (isBookmarkKind(kind) && id) {
           removeBookmark(kind, id);
-          setStudyFeedback('已从书房移除该收藏条目。');
+          const feedback = studyPageEl.querySelector<HTMLElement>('[data-study-bookmark-feedback]');
+          if (feedback) feedback.textContent = '已取消收藏。';
           renderStudyPage();
+          studyPageEl.querySelector<HTMLElement>('[data-study-bookmark-list] a')?.focus({ preventScroll: true });
         }
         return;
       }
@@ -618,8 +646,10 @@ export function wireStudyAndShareControls(root: HTMLElement, signal: AbortSignal
       const removeCompareBtn = target.closest<HTMLButtonElement>('[data-study-remove-compare]');
       if (removeCompareBtn?.dataset.studyRemoveCompare) {
         removeComparison(removeCompareBtn.dataset.studyRemoveCompare);
-        setStudyFeedback('已移除该对比组合。');
+        const feedback = studyPageEl.querySelector<HTMLElement>('[data-study-comparison-feedback]');
+        if (feedback) feedback.textContent = '已移除这组对比。';
         renderStudyPage();
+        studyPageEl.querySelector<HTMLElement>('[data-study-comparisons] a')?.focus({ preventScroll: true });
         return;
       }
 
@@ -647,6 +677,7 @@ export function wireStudyAndShareControls(root: HTMLElement, signal: AbortSignal
           clearBtn.textContent = '清空本地书房';
         }
         if (cancelBtn) cancelBtn.hidden = true;
+        clearBtn?.focus();
         setStudyFeedback('');
         return;
       }
@@ -659,7 +690,7 @@ export function wireStudyAndShareControls(root: HTMLElement, signal: AbortSignal
           clearBtn.dataset.confirmArmed = 'true';
           clearBtn.textContent = '再次点击确认清空';
           if (cancelBtn) cancelBtn.hidden = false;
-          setStudyFeedback('请再次点击「再次点击确认清空」以完成清空（此操作不可撤销）。');
+          setStudyFeedback('收藏、对比和足迹将全部清除，无法撤销。');
         } else {
           clearStudyState();
           trackEvent('study-clear');
@@ -689,7 +720,9 @@ export function wireStudyAndShareControls(root: HTMLElement, signal: AbortSignal
           const res = importStudyBackup(text, 'merge');
           trackEvent('study-import', { result: res.ok ? 'ok' : 'error' });
           if (res.ok) {
-            setStudyFeedback(`已合并导入备份：新增 ${res.addedBookmarks} 条收藏、${res.addedComparisons} 组对比。`);
+            setStudyFeedback(
+              `已合并导入备份：新增 ${res.addedBookmarks} 条收藏、${res.addedComparisons} 组对比、${res.addedFootprints} 条足迹。`,
+            );
             renderStudyPage();
           } else {
             setStudyFeedback(`导入失败：${res.error}`, 'error');

@@ -17,6 +17,21 @@
   "dynasties": [
     "western-han"
   ],
+  "proseLinks": {
+    "summary": [
+      {
+        "text": "汉高祖",
+        "personId": "liu-bang"
+      }
+    ],
+    "role:0": [
+      {
+        "text": "白登之围",
+        "kind": "event",
+        "id": "baideng-zhiwei"
+      }
+    ]
+  },
   "contractVersion": 1,
   "eraRoles": [
     {
@@ -78,7 +93,20 @@
           "part": "高帝纪下、匈奴传上",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "刘邦",
+            "personId": "liu-bang"
+          },
+          {
+            "text": "白登",
+            "kind": "place",
+            "id": "baideng"
+          }
+        ]
+      }
     }
   ],
   "people": [
@@ -119,6 +147,19 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "warring-states",
+        "qin",
+        "western-han"
+      ],
+      "aliases": [
+        "刘邦",
+        "刘季",
+        "沛公",
+        "汉王",
+        "汉高祖",
+        "高祖"
+      ],
       "roles": [
         "event",
         "experience"
@@ -159,6 +200,14 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "qin",
+        "western-han"
+      ],
+      "aliases": [
+        "冒顿",
+        "冒顿单于"
+      ],
       "roles": [
         "event",
         "experience",
@@ -198,6 +247,15 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "western-han"
+      ],
+      "aliases": [
+        "陈平",
+        "曲逆侯",
+        "户牖侯",
+        "陈丞相"
+      ],
       "roles": [
         "active"
       ]
@@ -206,6 +264,16 @@
   "collections": [],
   "collectionRecords": [],
   "eraBreakdown": [
+    {
+      "eraId": "warring-states",
+      "eraName": "战国",
+      "eventCount": 0
+    },
+    {
+      "eraId": "qin",
+      "eraName": "秦",
+      "eventCount": 0
+    },
     {
       "eraId": "western-han",
       "eraName": "西汉",

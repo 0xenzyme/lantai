@@ -152,7 +152,15 @@
           "part": "卷111·载记第十一·慕容暐载记附恪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "冉闵",
+            "personId": "ran-min"
+          }
+        ]
+      }
     },
     {
       "id": "fuzheng-xing-zhougong",
@@ -167,7 +175,15 @@
           "part": "卷111·载记第十一·慕容暐载记",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "慕容评",
+            "personId": "murong-ping"
+          }
+        ]
+      }
     },
     {
       "id": "gong-xian-luoyang",
@@ -187,7 +203,16 @@
           "part": "卷111·载记第十一·慕容暐载记",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      }
     },
     {
       "id": "linzhong-jian-chui",
@@ -207,7 +232,15 @@
           "part": "卷101·晋纪二十三·太和二年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "慕容评",
+            "personId": "murong-ping"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -221,5 +254,36 @@
       "part": "卷一百一",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "慕容皝",
+      "personId": "murong-huang"
+    },
+    {
+      "text": "慕容儁",
+      "personId": "murong-jun"
+    },
+    {
+      "text": "慕容暐",
+      "personId": "murong-wei"
+    },
+    {
+      "text": "慕容评",
+      "personId": "murong-ping"
+    },
+    {
+      "text": "慕容垂",
+      "personId": "murong-chui"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

@@ -1,4 +1,69 @@
 {
+  "proseLinks": {
+    "stance:su-zhe": [
+      {
+        "text": "司马光",
+        "personId": "sima-guang"
+      }
+    ],
+    "body": [
+      {
+        "text": "王安石",
+        "personId": "wang-anshi"
+      },
+      {
+        "text": "司马光",
+        "personId": "sima-guang"
+      },
+      {
+        "text": "曾布",
+        "personId": "zeng-bu"
+      },
+      {
+        "text": "苏轼",
+        "personId": "su-shi"
+      },
+      {
+        "text": "苏辙",
+        "personId": "su-zhe"
+      },
+      {
+        "text": "熙宁变法",
+        "kind": "event",
+        "id": "xining-bianfa"
+      },
+      {
+        "text": "元祐更化",
+        "kind": "event",
+        "id": "yuanyou-genghua"
+      }
+    ],
+    "summary": [
+      {
+        "text": "司马光",
+        "personId": "sima-guang"
+      },
+      {
+        "text": "熙宁变法",
+        "kind": "event",
+        "id": "xining-bianfa"
+      }
+    ],
+    "step:1": [
+      {
+        "text": "司马光",
+        "personId": "sima-guang"
+      },
+      {
+        "text": "苏轼",
+        "personId": "su-shi"
+      },
+      {
+        "text": "苏辙",
+        "personId": "su-zhe"
+      }
+    ]
+  },
   "id": "qingmiao-yifa",
   "status": "published",
   "name": "青苗法与役法",
@@ -316,7 +381,15 @@
           "part": "卷十七",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "王安石",
+            "personId": "wang-anshi"
+          }
+        ]
+      }
     },
     {
       "id": "yuanyou-genghua",
@@ -371,11 +444,49 @@
           "part": "卷三百三十六",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "司马光",
+            "personId": "sima-guang"
+          }
+        ]
+      }
     }
   ],
   "collectionRecords": [
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "欧阳修",
+            "personId": "ou-yangxiu"
+          },
+          {
+            "text": "曾巩",
+            "personId": "zeng-gong"
+          },
+          {
+            "text": "苏辙",
+            "personId": "su-zhe"
+          },
+          {
+            "text": "王安石",
+            "personId": "wang-anshi"
+          },
+          {
+            "text": "三苏",
+            "kind": "collection",
+            "id": "san-su"
+          },
+          {
+            "text": "青苗法",
+            "kind": "concept",
+            "id": "qingmiao-yifa"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "tang-song-ba-da-jia",
       "name": "唐宋八大家",
@@ -615,6 +726,22 @@
       ]
     },
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "欧阳修",
+            "personId": "ou-yangxiu"
+          },
+          {
+            "text": "苏辙",
+            "personId": "su-zhe"
+          },
+          {
+            "text": "苏轼",
+            "personId": "su-shi"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "san-su",
       "name": "三苏",

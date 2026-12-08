@@ -89,7 +89,15 @@
           "part": "卷446·郭嵩焘传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "曾国藩",
+            "personId": "zeng-guofan"
+          }
+        ]
+      }
     },
     {
       "id": "guo-songtao-beitang-liyi",
@@ -131,7 +139,15 @@
           "part": "卷446·郭嵩焘传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "左宗棠",
+            "personId": "zuo-zongtang"
+          }
+        ]
+      }
     },
     {
       "id": "guo-songtao-chushi-yingguo",
@@ -160,7 +176,15 @@
           "part": "卷446·郭嵩焘传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "崇厚",
+            "personId": "chong-hou"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -168,6 +192,16 @@
       "work": "清史稿",
       "part": "卷446·郭嵩焘传",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "曾国藩",
+      "personId": "zeng-guofan"
+    },
+    {
+      "text": "崇厚",
+      "personId": "chong-hou"
     }
   ]
 }

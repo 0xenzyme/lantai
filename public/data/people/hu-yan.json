@@ -130,7 +130,15 @@
           "part": "卷14（僖公二十三年傳）",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "赵衰",
+            "personId": "zhao-shuai"
+          }
+        ]
+      }
     },
     {
       "id": "jin-wengong-qinwang",
@@ -168,7 +176,24 @@
           "part": "卷15（僖公二十八年傳）",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "狐毛",
+            "personId": "hu-mao"
+          },
+          {
+            "text": "先轸",
+            "personId": "xian-zhen"
+          },
+          {
+            "text": "城濮",
+            "kind": "place",
+            "id": "chengpu"
+          }
+        ]
+      }
     },
     {
       "id": "chengpu-lun-gong",
@@ -181,7 +206,20 @@
           "part": "晉世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "晋文公",
+            "personId": "ji-chonger"
+          },
+          {
+            "text": "城濮",
+            "kind": "place",
+            "id": "chengpu"
+          }
+        ]
+      }
     },
     {
       "id": "qin-wei-zheng-huyan",
@@ -200,7 +238,15 @@
           "part": "十二諸侯年表",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "晋文公",
+            "personId": "ji-chonger"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -249,5 +295,44 @@
       "part": "卷18（文公八年傳）",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "晋怀公",
+      "personId": "jin-huaigong"
+    },
+    {
+      "text": "狐毛",
+      "personId": "hu-mao"
+    },
+    {
+      "text": "赵衰",
+      "personId": "zhao-shuai"
+    },
+    {
+      "text": "周襄王",
+      "personId": "ji-zheng"
+    },
+    {
+      "text": "晋文公",
+      "personId": "ji-chonger"
+    },
+    {
+      "text": "子玉",
+      "personId": "zi-yu"
+    },
+    {
+      "text": "先轸",
+      "personId": "xian-zhen"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "城濮",
+        "kind": "place",
+        "id": "chengpu"
+      }
+    ]
+  }
 }

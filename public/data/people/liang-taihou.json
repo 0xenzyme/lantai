@@ -158,7 +158,15 @@
           "part": "卷24·道宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李秉常",
+            "personId": "li-bingchang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -172,5 +180,25 @@
       "part": "卷24·道宗本纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "李秉常",
+      "personId": "li-bingchang"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "宋朝",
+        "kind": "era",
+        "id": "song"
+      },
+      {
+        "text": "辽朝",
+        "kind": "era",
+        "id": "liao"
+      }
+    ]
+  }
 }

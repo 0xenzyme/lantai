@@ -220,7 +220,15 @@
           "part": "卷223·唐纪三十九",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王缙",
+            "personId": "wang-jin"
+          }
+        ]
+      }
     },
     {
       "id": "ping-shu",
@@ -245,7 +253,16 @@
           "part": "卷224·唐纪四十",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "成都",
+            "kind": "place",
+            "id": "chengdu"
+          }
+        ]
+      }
     },
     {
       "id": "ci-shi",
@@ -349,5 +366,46 @@
       "part": "卷224·唐纪四十",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "杜暹",
+      "personId": "du-xian"
+    },
+    {
+      "text": "郭子仪",
+      "personId": "guo-zi-yi"
+    },
+    {
+      "text": "王缙",
+      "personId": "wang-jin"
+    },
+    {
+      "text": "元载",
+      "personId": "yuan-zai"
+    },
+    {
+      "text": "杨炎",
+      "personId": "yang-yan"
+    },
+    {
+      "text": "杜黄裳",
+      "personId": "du-huang-shang"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "灵武",
+        "kind": "place",
+        "id": "lingwu",
+        "occurrence": 1
+      },
+      {
+        "text": "成都",
+        "kind": "place",
+        "id": "chengdu"
+      }
+    ]
+  }
 }

@@ -326,7 +326,15 @@
           "part": "卷009·吕太后本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘邦",
+            "personId": "liu-bang"
+          }
+        ]
+      }
     },
     {
       "id": "chuhan-zhizi",
@@ -341,7 +349,19 @@
           "part": "卷009·吕太后本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘邦",
+            "personId": "liu-bang"
+          },
+          {
+            "text": "项羽",
+            "personId": "xiang-yu"
+          }
+        ]
+      }
     },
     {
       "id": "renzhi",
@@ -356,7 +376,16 @@
           "part": "卷009·吕太后本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          }
+        ]
+      }
     },
     {
       "id": "linchao-chengzhi",
@@ -371,7 +400,19 @@
           "part": "卷009·吕太后本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "陈平",
+            "personId": "chen-ping"
+          },
+          {
+            "text": "审食其",
+            "personId": "shen-shiju"
+          }
+        ]
+      }
     },
     {
       "id": "gao-hou-beng",
@@ -386,7 +427,19 @@
           "part": "卷009·吕太后本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "吕禄",
+            "personId": "lv-lu"
+          },
+          {
+            "text": "吕产",
+            "personId": "lv-chan"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -405,5 +458,56 @@
       "part": "卷008·高祖本纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "刘邦",
+      "personId": "liu-bang"
+    },
+    {
+      "text": "项羽",
+      "personId": "xiang-yu"
+    },
+    {
+      "text": "陈平",
+      "personId": "chen-ping"
+    },
+    {
+      "text": "周勃",
+      "personId": "zhou-bo"
+    },
+    {
+      "text": "审食其",
+      "personId": "shen-shiju"
+    },
+    {
+      "text": "吕产",
+      "personId": "lv-chan"
+    },
+    {
+      "text": "吕禄",
+      "personId": "lv-lu"
+    },
+    {
+      "text": "齐哀王",
+      "personId": "liu-xiang-qi"
+    },
+    {
+      "text": "灌婴",
+      "personId": "guan-ying"
+    },
+    {
+      "text": "刘恒",
+      "personId": "liu-heng"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      }
+    ]
+  }
 }

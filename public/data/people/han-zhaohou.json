@@ -104,7 +104,20 @@
           "part": "韓世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "申不害",
+            "personId": "shen-buhai"
+          },
+          {
+            "text": "申不害相韩",
+            "kind": "event",
+            "id": "shenbuhai-xianghan"
+          }
+        ]
+      }
     },
     {
       "id": "hanzhao-yiyang",
@@ -144,5 +157,28 @@
       "part": "卷002",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "韩懿侯",
+      "personId": "han-yigong"
+    },
+    {
+      "text": "申不害",
+      "personId": "shen-buhai"
+    },
+    {
+      "text": "宣惠王",
+      "personId": "han-xuanhuiwang"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "申不害相韩",
+        "kind": "event",
+        "id": "shenbuhai-xianghan"
+      }
+    ]
+  }
 }

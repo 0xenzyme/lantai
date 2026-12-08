@@ -122,7 +122,16 @@
           "part": "卷006",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "邯郸",
+            "kind": "place",
+            "id": "handan"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -136,5 +145,34 @@
       "part": "卷006",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "王翦",
+      "personId": "wang-jian"
+    },
+    {
+      "text": "桓齮",
+      "personId": "huan-yi"
+    },
+    {
+      "text": "李牧",
+      "personId": "li-mu"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "嫪毐之乱",
+        "kind": "event",
+        "id": "liaoai-zhiluan"
+      },
+      {
+        "text": "邯郸",
+        "kind": "place",
+        "id": "handan",
+        "occurrence": 1
+      }
+    ]
+  }
 }

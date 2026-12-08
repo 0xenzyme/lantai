@@ -103,7 +103,15 @@
           "kind": "classic"
         }
       ],
-      "note": "尔朱荣入洛，见害河阴，赠太保、司空，谥文贞。"
+      "note": "尔朱荣入洛，见害河阴，赠太保、司空，谥文贞。",
+      "proseLinks": {
+        "note": [
+          {
+            "text": "尔朱荣",
+            "personId": "erzhu-rong"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -112,5 +120,29 @@
       "part": "卷019下·景穆十二王列传下",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "尔朱荣",
+      "personId": "erzhu-rong"
+    },
+    {
+      "text": "元鉴",
+      "personId": "yuan-jian"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      },
+      {
+        "text": "河阴之变",
+        "kind": "event",
+        "id": "heyin-zhibian"
+      }
+    ]
+  }
 }

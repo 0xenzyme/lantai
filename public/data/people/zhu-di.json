@@ -411,7 +411,19 @@
           "part": "艺文志",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "解缙",
+            "personId": "xie-jin"
+          },
+          {
+            "text": "姚广孝",
+            "personId": "yao-guangxiao"
+          }
+        ]
+      }
     },
     {
       "id": "sheng-xue-xin-fa",
@@ -454,7 +466,19 @@
           "part": "艺文志",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "解缙",
+            "personId": "xie-jin"
+          },
+          {
+            "text": "姚广孝",
+            "personId": "yao-guangxiao"
+          }
+        ]
+      }
     },
     {
       "id": "zhenghe-xiayang",
@@ -468,7 +492,15 @@
           "part": "成祖本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "郑和",
+            "personId": "zheng-he"
+          }
+        ]
+      }
     },
     {
       "id": "yongle-beizheng",
@@ -482,7 +514,16 @@
           "part": "成祖本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "漠北",
+            "kind": "place",
+            "id": "mobei"
+          }
+        ]
+      }
     },
     {
       "id": "beijing-qiandu",
@@ -505,5 +546,57 @@
       "part": "成祖本纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "朱允炆",
+      "personId": "zhu-yunwen"
+    },
+    {
+      "text": "齐泰",
+      "personId": "qi-tai"
+    },
+    {
+      "text": "黄子澄",
+      "personId": "huang-zicheng"
+    },
+    {
+      "text": "解缙",
+      "personId": "xie-jin"
+    },
+    {
+      "text": "姚广孝",
+      "personId": "yao-guangxiao"
+    },
+    {
+      "text": "郑和",
+      "personId": "zheng-he"
+    },
+    {
+      "text": "方孝孺",
+      "personId": "fang-xiaoru"
+    },
+    {
+      "text": "杨士奇",
+      "personId": "yang-shiqi"
+    },
+    {
+      "text": "夏原吉",
+      "personId": "xia-yuanji"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "北京",
+        "kind": "place",
+        "id": "beijing"
+      },
+      {
+        "text": "漠北",
+        "kind": "place",
+        "id": "mobei"
+      }
+    ]
+  }
 }

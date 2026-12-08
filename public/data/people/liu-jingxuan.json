@@ -107,7 +107,19 @@
           "part": "卷110·晋纪三十二·隆安二年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王恭",
+            "personId": "wang-gong"
+          },
+          {
+            "text": "刘牢之",
+            "personId": "liu-laozhi"
+          }
+        ]
+      }
     },
     {
       "id": "yuanxing1-yijiang",
@@ -127,7 +139,24 @@
           "part": "卷112·晋纪三十四·元兴元年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "孙恩",
+            "personId": "sun-en"
+          },
+          {
+            "text": "桓玄",
+            "personId": "huan-xuan"
+          },
+          {
+            "text": "孙恩之乱",
+            "kind": "event",
+            "id": "sunen-luxun-qiyi"
+          }
+        ]
+      }
     },
     {
       "id": "yuanxing3-huangui",
@@ -147,7 +176,19 @@
           "part": "卷113·晋纪三十五·元兴三年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "桓玄",
+            "personId": "huan-xuan"
+          },
+          {
+            "text": "刘裕",
+            "personId": "liu-yu"
+          }
+        ]
+      }
     },
     {
       "id": "yixi3-fashu",
@@ -167,7 +208,15 @@
           "part": "卷114·晋纪三十六·义熙三年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘裕",
+            "personId": "liu-yu"
+          }
+        ]
+      }
     },
     {
       "id": "yixi11-yuhai",
@@ -187,7 +236,15 @@
           "part": "卷117·晋纪三十九·义熙十一年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘裕",
+            "personId": "liu-yu"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -201,5 +258,32 @@
       "part": "卷010·安帝纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "刘牢之",
+      "personId": "liu-laozhi"
+    },
+    {
+      "text": "孙恩",
+      "personId": "sun-en"
+    },
+    {
+      "text": "刘裕",
+      "personId": "liu-yu"
+    },
+    {
+      "text": "桓玄",
+      "personId": "huan-xuan"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "孙恩之乱",
+        "kind": "event",
+        "id": "sunen-luxun-qiyi"
+      }
+    ]
+  }
 }

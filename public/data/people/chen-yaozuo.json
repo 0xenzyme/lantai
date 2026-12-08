@@ -160,7 +160,16 @@
           "part": "卷二百八十四·列传第四十三·陈尧佐",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "西夏",
+            "kind": "era",
+            "id": "xixia"
+          }
+        ]
+      }
     },
     {
       "id": "hong-wenhui",
@@ -175,7 +184,16 @@
           "part": "卷十一·本纪第十一·仁宗三",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -188,6 +206,12 @@
       "work": "宋史",
       "part": "卷十一·本纪第十一·仁宗三",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "丁谓",
+      "personId": "ding-wei"
     }
   ]
 }

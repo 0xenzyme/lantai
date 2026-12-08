@@ -352,7 +352,16 @@
           "part": "卷60下·蔡邕列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      }
     },
     {
       "id": "wangming-jianghai",
@@ -388,7 +397,15 @@
           "part": "卷60下·蔡邕列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "董卓",
+            "personId": "dong-zhuo"
+          }
+        ]
+      }
     },
     {
       "id": "si-yu-wangyun-zhi-yu",
@@ -408,7 +425,15 @@
           "part": "卷60·汉纪五十二",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王允",
+            "personId": "wang-yun"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -447,5 +472,49 @@
       "part": "卷35·经籍志",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "胡广",
+      "personId": "hu-guang"
+    },
+    {
+      "text": "桥玄",
+      "personId": "qiao-xuan"
+    },
+    {
+      "text": "杨赐",
+      "personId": "yang-ci"
+    },
+    {
+      "text": "董卓",
+      "personId": "dong-zhuo"
+    },
+    {
+      "text": "王允",
+      "personId": "wang-yun"
+    },
+    {
+      "text": "郑玄",
+      "personId": "zheng-xuan"
+    },
+    {
+      "text": "曹操",
+      "personId": "cao-cao"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      },
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      }
+    ]
+  }
 }

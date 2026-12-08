@@ -104,7 +104,15 @@
           "part": "卷001·高帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "项梁",
+            "personId": "xiang-liang"
+          }
+        ]
+      }
     },
     {
       "id": "bai-shang-jiang-jun",
@@ -129,7 +137,19 @@
           "part": "卷031·陈胜项籍传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "项羽",
+            "personId": "xiang-yu"
+          },
+          {
+            "text": "范增",
+            "personId": "fan-zeng"
+          }
+        ]
+      }
     },
     {
       "id": "an-yang-liu-jun",
@@ -155,7 +175,15 @@
           "part": "卷008",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "项羽",
+            "personId": "xiang-yu"
+          }
+        ]
+      }
     },
     {
       "id": "zhang-zhong-jian-zhan",
@@ -186,7 +214,15 @@
           "part": "卷008",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "项羽",
+            "personId": "xiang-yu"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -219,6 +255,20 @@
       "work": "前漢紀",
       "part": "卷1·高祖皇帝紀第一",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "项梁",
+      "personId": "xiang-liang"
+    },
+    {
+      "text": "项羽",
+      "personId": "xiang-yu"
+    },
+    {
+      "text": "范增",
+      "personId": "fan-zeng"
     }
   ]
 }

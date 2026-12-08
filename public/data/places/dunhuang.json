@@ -22,6 +22,19 @@
     "shiliuguo",
     "tang"
   ],
+  "proseLinks": {
+    "summary": [
+      {
+        "text": "张议潮",
+        "personId": "zhang-yichao"
+      },
+      {
+        "text": "河西走廊",
+        "kind": "place",
+        "id": "hexi"
+      }
+    ]
+  },
   "contractVersion": 1,
   "eraRoles": [
     {
@@ -86,7 +99,30 @@
           "part": "张骞李广利传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "李广利",
+            "personId": "li-guang-li"
+          },
+          {
+            "text": "敦煌",
+            "kind": "place",
+            "id": "dunhuang"
+          },
+          {
+            "text": "高昌之战",
+            "kind": "event",
+            "id": "gaochang-zhizhan"
+          },
+          {
+            "text": "怛罗斯之战",
+            "kind": "event",
+            "id": "talas-zhizhan"
+          }
+        ]
+      }
     },
     {
       "id": "mogaoku-kaizhuo",
@@ -136,7 +172,21 @@
           "part": "释老志",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "敦煌",
+            "kind": "place",
+            "id": "dunhuang"
+          },
+          {
+            "text": "十六国",
+            "kind": "era",
+            "id": "shiliuguo"
+          }
+        ]
+      }
     },
     {
       "id": "zhang-yichao-guifu-hexi",
@@ -191,7 +241,25 @@
           "part": "卷二百四十九",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "张议潮",
+            "personId": "zhang-yichao"
+          },
+          {
+            "text": "河西走廊",
+            "kind": "place",
+            "id": "hexi"
+          },
+          {
+            "text": "安史之乱",
+            "kind": "event",
+            "id": "anshi-zhiluan"
+          }
+        ]
+      }
     }
   ],
   "people": [
@@ -227,6 +295,14 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "western-han"
+      ],
+      "aliases": [
+        "李广利",
+        "贰师将军",
+        "海西侯"
+      ],
       "roles": [
         "event",
         "active"
@@ -267,6 +343,13 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "western-han"
+      ],
+      "aliases": [
+        "陈汤",
+        "陈子公"
+      ],
       "roles": [
         "active"
       ]
@@ -291,6 +374,11 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "eastern-jin",
+        "shiliuguo",
+        "northern-southern"
+      ],
       "roles": [
         "active"
       ]
@@ -326,6 +414,14 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "northern-southern",
+        "sui"
+      ],
+      "aliases": [
+        "史万岁",
+        "太平公"
+      ],
       "roles": [
         "active"
       ]
@@ -363,6 +459,12 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "tang"
+      ],
+      "aliases": [
+        "张义潮"
+      ],
       "roles": [
         "event",
         "experience",
@@ -389,6 +491,16 @@
       "eraId": "shiliuguo",
       "eraName": "十六国",
       "eventCount": 1
+    },
+    {
+      "eraId": "northern-southern",
+      "eraName": "南北朝",
+      "eventCount": 0
+    },
+    {
+      "eraId": "sui",
+      "eraName": "隋",
+      "eventCount": 0
     },
     {
       "eraId": "tang",

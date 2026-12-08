@@ -144,7 +144,16 @@
           "part": "速不台传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "拔都西征",
+            "kind": "event",
+            "id": "badu-xi-zheng"
+          }
+        ]
+      }
     },
     {
       "id": "subutai-death",
@@ -167,5 +176,19 @@
       "part": "速不台传",
       "kind": "classic"
     }
-  ]
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "潼关",
+        "kind": "place",
+        "id": "tongguan"
+      },
+      {
+        "text": "拔都西征",
+        "kind": "event",
+        "id": "badu-xi-zheng"
+      }
+    ]
+  }
 }

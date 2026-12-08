@@ -188,7 +188,15 @@
           "part": "卷十五·神宗本纪二",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "韩绛",
+            "personId": "han-jiang"
+          }
+        ]
+      }
     },
     {
       "id": "minzhou-poqiang",
@@ -208,7 +216,15 @@
           "part": "卷十五·神宗本纪二",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "韩绛",
+            "personId": "han-jiang"
+          }
+        ]
+      }
     },
     {
       "id": "mizhi-wudingchuan",
@@ -250,7 +266,15 @@
           "part": "卷七十七",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "沈括",
+            "personId": "shen-kuo"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -274,5 +298,36 @@
       "part": "卷七十七",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "种世衡",
+      "personId": "chong-shiheng"
+    },
+    {
+      "text": "司马光",
+      "personId": "sima-guang"
+    },
+    {
+      "text": "宋神宗",
+      "personId": "zhao-xu"
+    },
+    {
+      "text": "韩绛",
+      "personId": "han-jiang"
+    },
+    {
+      "text": "沈括",
+      "personId": "shen-kuo"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "西夏",
+        "kind": "era",
+        "id": "xixia"
+      }
+    ]
+  }
 }

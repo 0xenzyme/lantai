@@ -211,7 +211,15 @@
           "part": "卷四百二十七·列传第一百八十六·道学一·程颐",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "胡瑗",
+            "personId": "hu-yuan"
+          }
+        ]
+      }
     },
     {
       "id": "chongzheng-shuoshu",
@@ -226,7 +234,15 @@
           "part": "卷四百二十七·列传第一百八十六·道学一·程颐",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "司马光",
+            "personId": "sima-guang"
+          }
+        ]
+      }
     },
     {
       "id": "shaosheng-bian",
@@ -256,7 +272,16 @@
           "part": "卷四百二十七·列传第一百八十六·道学一·程颐",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      }
     },
     {
       "id": "hong-yichuan",
@@ -271,7 +296,20 @@
           "part": "卷四百二十七·列传第一百八十六·道学一·程颐",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "朱熹",
+            "personId": "zhu-xi"
+          },
+          {
+            "text": "程朱理学",
+            "kind": "concept",
+            "id": "lixue-xinxue"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -285,5 +323,46 @@
       "part": "经部·易类·周易程氏传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "程颢",
+      "personId": "cheng-hao"
+    },
+    {
+      "text": "胡瑗",
+      "personId": "hu-yuan"
+    },
+    {
+      "text": "司马光",
+      "personId": "sima-guang"
+    },
+    {
+      "text": "苏轼",
+      "personId": "su-shi"
+    },
+    {
+      "text": "朱熹",
+      "personId": "zhu-xi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      },
+      {
+        "text": "国子监",
+        "kind": "concept",
+        "id": "shuyuan-taixue"
+      },
+      {
+        "text": "江陵",
+        "kind": "place",
+        "id": "jiangling"
+      }
+    ]
+  }
 }

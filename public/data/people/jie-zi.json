@@ -107,7 +107,19 @@
           "part": "孟子荀卿列傳",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "田骈",
+            "personId": "tian-pian"
+          },
+          {
+            "text": "环渊",
+            "personId": "huan-yuan"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -125,6 +137,20 @@
       "work": "漢書",
       "part": "藝文志",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "田骈",
+      "personId": "tian-pian"
+    },
+    {
+      "text": "慎到",
+      "personId": "shen-dao"
+    },
+    {
+      "text": "环渊",
+      "personId": "huan-yuan"
     }
   ]
 }

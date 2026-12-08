@@ -142,7 +142,20 @@
           "part": "卷八十八·纥石烈良弼传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "完颜希尹",
+            "personId": "wanyan-xiyin"
+          },
+          {
+            "text": "北京",
+            "kind": "place",
+            "id": "beijing"
+          }
+        ]
+      }
     },
     {
       "id": "liangbi-kaifeng",
@@ -241,5 +254,20 @@
       "part": "卷七·世宗纪中",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "完颜希尹",
+      "personId": "wanyan-xiyin"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "西夏",
+        "kind": "era",
+        "id": "xixia"
+      }
+    ]
+  }
 }

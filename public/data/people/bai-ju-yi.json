@@ -162,7 +162,16 @@
           "part": "卷166·列传第一百一十六 白居易",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "安史之乱",
+            "kind": "event",
+            "id": "anshi-zhiluan"
+          }
+        ]
+      }
     },
     {
       "id": "pi-pa-xing",
@@ -178,7 +187,16 @@
           "part": "卷166·列传第一百一十六 白居易",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "浔阳",
+            "kind": "place",
+            "id": "jiujiang"
+          }
+        ]
+      }
     },
     {
       "id": "xin-yue-fu",
@@ -291,7 +309,24 @@
           "part": "卷166·列传第一百一十六 白居易",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "裴度",
+            "personId": "pei-du"
+          },
+          {
+            "text": "刘禹锡",
+            "personId": "liu-yu-xi"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -315,5 +350,29 @@
       "part": "卷239·唐纪五十五",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "高郢",
+      "personId": "gao-ying"
+    },
+    {
+      "text": "刘禹锡",
+      "personId": "liu-yu-xi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "浔阳",
+        "kind": "place",
+        "id": "jiujiang"
+      },
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

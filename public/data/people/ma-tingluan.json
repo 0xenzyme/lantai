@@ -269,7 +269,15 @@
           "part": "卷四十六·本纪第四十六",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "贾似道",
+            "personId": "jia-sidao"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -288,5 +296,28 @@
       "part": "卷一百八十四",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "丁大全",
+      "personId": "ding-da-quan"
+    },
+    {
+      "text": "吴潜",
+      "personId": "wu-qian"
+    },
+    {
+      "text": "贾似道",
+      "personId": "jia-sidao"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "绍兴",
+        "kind": "place",
+        "id": "shaoxing"
+      }
+    ]
+  }
 }

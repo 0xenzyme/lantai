@@ -86,7 +86,16 @@
           "part": "卷102·诸王世表三",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "福州",
+            "kind": "place",
+            "id": "fuzhou"
+          }
+        ]
+      }
     },
     {
       "id": "li-wei-guangzhou-1646",
@@ -107,7 +116,20 @@
           "part": "卷278·苏观生传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "何吾驺",
+            "personId": "he-wuzou"
+          },
+          {
+            "text": "广州",
+            "kind": "place",
+            "id": "guangzhou"
+          }
+        ]
+      }
     },
     {
       "id": "xiang-gong-yongli-1646",
@@ -168,5 +190,33 @@
       "part": "卷278·苏观生传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "朱聿键",
+      "personId": "zhu-yujian"
+    },
+    {
+      "text": "何吾驺",
+      "personId": "he-wuzou"
+    },
+    {
+      "text": "永明王",
+      "personId": "zhu-youlang"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "福州",
+        "kind": "place",
+        "id": "fuzhou"
+      },
+      {
+        "text": "广州",
+        "kind": "place",
+        "id": "guangzhou"
+      }
+    ]
+  }
 }

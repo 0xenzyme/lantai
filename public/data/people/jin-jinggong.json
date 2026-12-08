@@ -150,7 +150,15 @@
           "part": "晉世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "荀林父",
+            "personId": "xun-linfu"
+          }
+        ]
+      }
     },
     {
       "id": "jin-mie-lushi",
@@ -164,7 +172,19 @@
           "part": "卷24（宣公十五年傳）",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "酆舒",
+            "personId": "feng-shu"
+          },
+          {
+            "text": "荀林父",
+            "personId": "xun-linfu"
+          }
+        ]
+      }
     },
     {
       "id": "jinggong-ju-xike",
@@ -177,7 +197,15 @@
           "part": "晉世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "郤克",
+            "personId": "xi-ke"
+          }
+        ]
+      }
     },
     {
       "id": "jinggong-fu-zhaowu",
@@ -190,7 +218,15 @@
           "part": "晉世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "赵武",
+            "personId": "zhao-wu"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -213,6 +249,32 @@
       "work": "今本竹書紀年",
       "part": "晉紀",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "晋成公",
+      "personId": "jin-chenggong"
+    },
+    {
+      "text": "荀林父",
+      "personId": "xun-linfu"
+    },
+    {
+      "text": "酆舒",
+      "personId": "feng-shu"
+    },
+    {
+      "text": "郤克",
+      "personId": "xi-ke"
+    },
+    {
+      "text": "齐顷公",
+      "personId": "qi-qinggong"
+    },
+    {
+      "text": "赵武",
+      "personId": "zhao-wu"
     }
   ]
 }

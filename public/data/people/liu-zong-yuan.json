@@ -170,7 +170,16 @@
           "part": "艺文志",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "郡县制",
+            "kind": "concept",
+            "id": "junxian-zhi"
+          }
+        ]
+      }
     },
     {
       "id": "liu-zong-yuan-zhen-fu",
@@ -183,7 +192,16 @@
           "part": "卷168·柳宗元传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "唐朝",
+            "kind": "era",
+            "id": "tang"
+          }
+        ]
+      }
     },
     {
       "id": "liu-zong-yuan-cheng-jiu-fu",
@@ -256,7 +274,19 @@
           "part": "顺宗本纪、王叔文传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王叔文",
+            "personId": "wang-shu-wen"
+          },
+          {
+            "text": "刘禹锡",
+            "personId": "liu-yu-xi"
+          }
+        ]
+      }
     },
     {
       "id": "yongzhou-chujie",
@@ -286,7 +316,15 @@
           "part": "柳宗元传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘禹锡",
+            "personId": "liu-yu-xi"
+          }
+        ]
+      }
     },
     {
       "id": "liuzhou-huimin",
@@ -315,5 +353,40 @@
       "part": "卷168·列传第九十三 柳宗元",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "刘禹锡",
+      "personId": "liu-yu-xi"
+    },
+    {
+      "text": "韩愈",
+      "personId": "han-yu"
+    },
+    {
+      "text": "李诵",
+      "personId": "li-song"
+    },
+    {
+      "text": "王叔文",
+      "personId": "wang-shu-wen"
+    },
+    {
+      "text": "王伾",
+      "personId": "wang-pi"
+    },
+    {
+      "text": "李纯",
+      "personId": "li-chun"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "唐宋八大家",
+        "kind": "collection",
+        "id": "tang-song-ba-da-jia"
+      }
+    ]
+  }
 }

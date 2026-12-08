@@ -101,7 +101,15 @@
           "part": "卷086·晋纪八·永嘉二年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王弥",
+            "personId": "wang-mi"
+          }
+        ]
+      }
     },
     {
       "id": "jianxing-taiwei",
@@ -140,5 +148,33 @@
       "part": "卷07·前凉录",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "王弥",
+      "personId": "wang-mi"
+    },
+    {
+      "text": "张茂",
+      "personId": "zhang-mao"
+    },
+    {
+      "text": "张寔",
+      "personId": "zhang-shi-qianliang"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "姑臧",
+        "kind": "place",
+        "id": "wuwei"
+      },
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

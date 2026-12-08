@@ -92,7 +92,15 @@
           "part": "卷118·列传第六十八",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "元载",
+            "personId": "yuan-zai"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -106,5 +114,33 @@
       "part": "卷118·列传第六十八",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "王维",
+      "personId": "wang-wei"
+    },
+    {
+      "text": "元载",
+      "personId": "yuan-zai"
+    },
+    {
+      "text": "杜鸿渐",
+      "personId": "du-hong-jian"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "安史之乱",
+        "kind": "event",
+        "id": "anshi-zhiluan"
+      },
+      {
+        "text": "徐州",
+        "kind": "place",
+        "id": "xuzhou"
+      }
+    ]
+  }
 }

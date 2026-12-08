@@ -131,7 +131,15 @@
           "part": "卷045·蒯伍江息夫传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘屈氂",
+            "personId": "liu-qu-mao"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -150,5 +158,25 @@
       "part": "卷006·武帝纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "刘屈氂",
+      "personId": "liu-qu-mao"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "邯郸",
+        "kind": "place",
+        "id": "handan"
+      },
+      {
+        "text": "巫蛊之祸",
+        "kind": "event",
+        "id": "wugu-zhihuo"
+      }
+    ]
+  }
 }

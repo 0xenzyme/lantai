@@ -91,7 +91,15 @@
         }
       ],
       "year": 1287,
-      "yearAccuracy": "exact"
+      "yearAccuracy": "exact",
+      "proseLinks": {
+        "note": [
+          {
+            "text": "玉昔帖木儿",
+            "personId": "yu-xi-tie-mu-er"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -105,5 +113,20 @@
       "part": "卷119·玉昔帖木儿传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "玉昔帖木儿",
+      "personId": "yu-xi-tie-mu-er"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "元朝",
+        "kind": "era",
+        "id": "yuan"
+      }
+    ]
+  }
 }

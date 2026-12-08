@@ -150,7 +150,20 @@
           "part": "卷040",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "田婴",
+            "personId": "tian-ying"
+          },
+          {
+            "text": "徐州",
+            "kind": "place",
+            "id": "xuzhou"
+          }
+        ]
+      }
     },
     {
       "id": "chuweiwang-cong",
@@ -178,7 +191,15 @@
           "part": "卷040",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "熊槐",
+            "personId": "xiong-huai"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -197,5 +218,40 @@
       "part": "卷002",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "楚宣王",
+      "personId": "chu-xuanwang"
+    },
+    {
+      "text": "齐威王",
+      "personId": "tian-yinqi"
+    },
+    {
+      "text": "越王无彊",
+      "personId": "yue-wuqiang"
+    },
+    {
+      "text": "田婴",
+      "personId": "tian-ying"
+    },
+    {
+      "text": "苏秦",
+      "personId": "su-qin"
+    },
+    {
+      "text": "熊槐",
+      "personId": "xiong-huai"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "徐州",
+        "kind": "place",
+        "id": "xuzhou"
+      }
+    ]
+  }
 }

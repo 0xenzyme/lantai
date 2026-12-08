@@ -123,7 +123,15 @@
           "part": "卷280·列传第一百六十八 瞿式耜",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "隆武帝",
+            "personId": "zhu-yujian"
+          }
+        ]
+      }
     },
     {
       "id": "wugang-xiechi-liuli",
@@ -138,7 +146,16 @@
           "part": "卷120·列传第八 诸王五",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "桂林",
+            "kind": "place",
+            "id": "guilin"
+          }
+        ]
+      }
     },
     {
       "id": "anlong-qiongcum-mizhao-dingguo",
@@ -190,7 +207,15 @@
           "part": "卷474·列传二百六十一 吴三桂",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "吴三桂",
+            "personId": "wu-sangui"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -219,5 +244,38 @@
       "part": "卷474·列传二百六十一 吴三桂",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "朱常瀛",
+      "personId": "zhu-changying"
+    },
+    {
+      "text": "隆武帝",
+      "personId": "zhu-yujian"
+    },
+    {
+      "text": "吴三桂",
+      "personId": "wu-sangui"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "福州",
+        "kind": "place",
+        "id": "fuzhou"
+      },
+      {
+        "text": "广州",
+        "kind": "place",
+        "id": "guangzhou"
+      },
+      {
+        "text": "桂林",
+        "kind": "place",
+        "id": "guilin"
+      }
+    ]
+  }
 }

@@ -106,7 +106,19 @@
           "part": "秦本紀",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "张仪",
+            "personId": "zhang-yi"
+          },
+          {
+            "text": "秦惠王",
+            "personId": "ying-si"
+          }
+        ]
+      }
     },
     {
       "id": "cuo-shu-revolt",
@@ -152,6 +164,24 @@
       "work": "資治通鑑",
       "part": "卷003",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "秦惠文王",
+      "personId": "ying-si"
+    },
+    {
+      "text": "张仪",
+      "personId": "zhang-yi"
+    },
+    {
+      "text": "秦昭襄王",
+      "personId": "ying-ji"
+    },
+    {
+      "text": "白起",
+      "personId": "bai-qi"
     }
   ]
 }

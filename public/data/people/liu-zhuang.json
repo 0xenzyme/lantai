@@ -385,7 +385,15 @@
           "part": "卷37·桓荣列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "桓荣",
+            "personId": "huan-rong"
+          }
+        ]
+      }
     },
     {
       "id": "zongsi-mingtang-yanglao",
@@ -404,7 +412,15 @@
           "part": "卷37·桓荣列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "桓荣",
+            "personId": "huan-rong"
+          }
+        ]
+      }
     },
     {
       "id": "yongping-qiu-fa",
@@ -418,7 +434,15 @@
           "part": "卷88·西域传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "楚王英",
+            "personId": "liu-ying-donghan"
+          }
+        ]
+      }
     },
     {
       "id": "chu-yu-xing",
@@ -442,7 +466,15 @@
           "part": "卷045·汉纪三十七",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "楚王英",
+            "personId": "liu-ying-donghan"
+          }
+        ]
+      }
     },
     {
       "id": "yongping-xiyu-kaifu",
@@ -456,7 +488,23 @@
           "part": "卷2·显宗孝明帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "祭肜",
+            "personId": "jia-rong"
+          },
+          {
+            "text": "窦固",
+            "personId": "dou-gu"
+          },
+          {
+            "text": "耿秉",
+            "personId": "geng-bing"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -499,6 +547,40 @@
       "work": "资治通鉴",
       "part": "卷045·汉纪三十七",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "刘秀",
+      "personId": "liu-xiu"
+    },
+    {
+      "text": "桓荣",
+      "personId": "huan-rong"
+    },
+    {
+      "text": "祭肜",
+      "personId": "jia-rong"
+    },
+    {
+      "text": "窦固",
+      "personId": "dou-gu"
+    },
+    {
+      "text": "耿秉",
+      "personId": "geng-bing"
+    },
+    {
+      "text": "山阳王",
+      "personId": "liu-jing"
+    },
+    {
+      "text": "楚王英",
+      "personId": "liu-ying-donghan"
+    },
+    {
+      "text": "光烈皇后",
+      "personId": "yin-lihua"
     }
   ]
 }

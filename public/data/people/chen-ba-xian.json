@@ -172,7 +172,19 @@
           "part": "高祖纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王僧辩",
+            "personId": "wang-sengbian"
+          },
+          {
+            "text": "侯景",
+            "personId": "hou-jing"
+          }
+        ]
+      }
     },
     {
       "id": "wang-sengbian-zhibian",
@@ -186,7 +198,15 @@
           "part": "高祖纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王僧辩",
+            "personId": "wang-sengbian"
+          }
+        ]
+      }
     },
     {
       "id": "chen-ba-xian-dai-liang",
@@ -209,5 +229,32 @@
       "part": "高祖纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "梁武帝",
+      "personId": "xiao-yan"
+    },
+    {
+      "text": "侯景",
+      "personId": "hou-jing"
+    },
+    {
+      "text": "王僧辩",
+      "personId": "wang-sengbian"
+    },
+    {
+      "text": "侯安都",
+      "personId": "hou-andu"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "建康",
+        "kind": "place",
+        "id": "nanjing"
+      }
+    ]
+  }
 }

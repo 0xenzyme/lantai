@@ -171,7 +171,15 @@
           "part": "功臣世表",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "邓愈",
+            "personId": "deng-yu-1377"
+          }
+        ]
+      }
     },
     {
       "id": "chu-sai-qin-tuohuochi",
@@ -252,5 +260,28 @@
       "part": "沐英传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "邓愈",
+      "personId": "deng-yu-1377"
+    },
+    {
+      "text": "蓝玉",
+      "personId": "lan-yu"
+    },
+    {
+      "text": "傅友德",
+      "personId": "fu-youde"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "镇江",
+        "kind": "place",
+        "id": "zhenjiang"
+      }
+    ]
+  }
 }

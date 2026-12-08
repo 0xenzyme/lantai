@@ -292,7 +292,15 @@
           "part": "卷130·太史公自序",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "司马谈",
+            "personId": "sima-tan"
+          }
+        ]
+      }
     },
     {
       "id": "taichu-gaili",
@@ -322,7 +330,15 @@
           "part": "卷062·司马迁传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李陵",
+            "personId": "li-ling"
+          }
+        ]
+      }
     },
     {
       "id": "shiji-chengshu",
@@ -349,6 +365,16 @@
       "work": "汉书",
       "part": "卷062·司马迁传",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "司马谈",
+      "personId": "sima-tan"
+    },
+    {
+      "text": "李陵",
+      "personId": "li-ling"
     }
   ]
 }

@@ -1,4 +1,90 @@
 {
+  "proseLinks": {
+    "body": [
+      {
+        "text": "霍光",
+        "personId": "huo-guang"
+      },
+      {
+        "text": "苏武",
+        "personId": "su-wu"
+      },
+      {
+        "text": "张安世",
+        "personId": "zhang-an-shi"
+      }
+    ],
+    "summary": [
+      {
+        "text": "汉宣帝",
+        "personId": "liu-xun"
+      }
+    ],
+    "listBasis": [
+      {
+        "text": "苏武",
+        "personId": "su-wu"
+      },
+      {
+        "text": "霍光",
+        "personId": "huo-guang"
+      }
+    ],
+    "member:zhang-an-shi": [
+      {
+        "text": "富平侯",
+        "personId": "zhang-an-shi"
+      }
+    ],
+    "member:han-zeng": [
+      {
+        "text": "龙额侯",
+        "personId": "han-zeng"
+      }
+    ],
+    "member:zhao-chongguo": [
+      {
+        "text": "营平侯",
+        "personId": "zhao-chongguo"
+      }
+    ],
+    "member:wei-xiang": [
+      {
+        "text": "高平侯",
+        "personId": "wei-xiang"
+      }
+    ],
+    "member:bing-ji": [
+      {
+        "text": "博阳侯",
+        "personId": "bing-ji"
+      }
+    ],
+    "member:du-yannian": [
+      {
+        "text": "建平侯",
+        "personId": "du-yannian"
+      }
+    ],
+    "member:liu-de-lushu": [
+      {
+        "text": "阳城侯",
+        "personId": "liu-de-lushu"
+      }
+    ],
+    "member:su-wu": [
+      {
+        "text": "典属国",
+        "personId": "su-wu"
+      }
+    ],
+    "member:liu-xun": [
+      {
+        "text": "汉宣帝",
+        "personId": "liu-xun"
+      }
+    ]
+  },
   "id": "qilinge-shiyi-gongchen",
   "status": "published",
   "name": "麒麟阁十一功臣",
@@ -163,7 +249,48 @@
       "activePlaces": [
         "changan"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "霍去病",
+          "personId": "huo-qubing"
+        },
+        {
+          "text": "金日磾",
+          "personId": "jin-mi-di"
+        },
+        {
+          "text": "上官桀",
+          "personId": "shangguan-jie"
+        },
+        {
+          "text": "桑弘羊",
+          "personId": "sang-hongyang"
+        },
+        {
+          "text": "孝昭皇帝",
+          "personId": "liu-fuling"
+        },
+        {
+          "text": "霍禹",
+          "personId": "huo-yu"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          }
+        ]
+      },
+      "aliases": [
+        "霍光",
+        "霍子孟",
+        "博陆侯",
+        "霍大将军"
+      ]
     },
     {
       "id": "zhang-an-shi",
@@ -192,7 +319,22 @@
       "activePlaces": [
         "changan"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "张汤",
+          "personId": "zhang-tang"
+        },
+        {
+          "text": "霍光",
+          "personId": "huo-guang"
+        }
+      ],
+      "aliases": [
+        "张安世",
+        "张子孺",
+        "富平侯"
+      ]
     },
     {
       "id": "han-zeng",
@@ -218,7 +360,40 @@
       "activePlaces": [
         "changan"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "常惠",
+          "personId": "chang-hui"
+        },
+        {
+          "text": "苏武",
+          "personId": "su-wu"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          },
+          {
+            "text": "酒泉",
+            "kind": "place",
+            "id": "jiuquan"
+          },
+          {
+            "text": "张掖",
+            "kind": "place",
+            "id": "zhangye"
+          }
+        ]
+      },
+      "aliases": [
+        "龙额侯",
+        "龙额安侯"
+      ]
     },
     {
       "id": "zhao-chongguo",
@@ -249,7 +424,22 @@
         "changan",
         "jiuquan"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "霍光",
+          "personId": "huo-guang"
+        },
+        {
+          "text": "丙吉",
+          "personId": "bing-ji"
+        }
+      ],
+      "aliases": [
+        "赵充国",
+        "赵翁孙",
+        "营平侯"
+      ]
     },
     {
       "id": "wei-xiang",
@@ -278,7 +468,39 @@
       "activePlaces": [
         "changan"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "霍光",
+          "personId": "huo-guang"
+        },
+        {
+          "text": "丙吉",
+          "personId": "bing-ji"
+        },
+        {
+          "text": "韦贤",
+          "personId": "wei-xian"
+        },
+        {
+          "text": "赵充国",
+          "personId": "zhao-chongguo"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          }
+        ]
+      },
+      "aliases": [
+        "魏相",
+        "魏弱翁",
+        "高平侯"
+      ]
     },
     {
       "id": "bing-ji",
@@ -307,7 +529,26 @@
       "activePlaces": [
         "changan"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "霍光",
+          "personId": "huo-guang"
+        },
+        {
+          "text": "张安世",
+          "personId": "zhang-an-shi"
+        },
+        {
+          "text": "魏相",
+          "personId": "wei-xiang"
+        }
+      ],
+      "aliases": [
+        "丙吉",
+        "丙少卿",
+        "博阳侯"
+      ]
     },
     {
       "id": "du-yannian",
@@ -334,7 +575,17 @@
       "activePlaces": [
         "changan"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "霍光",
+          "personId": "huo-guang"
+        }
+      ],
+      "aliases": [
+        "杜幼公",
+        "建平侯"
+      ]
     },
     {
       "id": "liu-de-lushu",
@@ -362,7 +613,22 @@
       "activePlaces": [
         "changan"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "霍光",
+          "personId": "huo-guang"
+        },
+        {
+          "text": "刘向",
+          "personId": "liu-xiang"
+        }
+      ],
+      "aliases": [
+        "刘路叔",
+        "阳城侯",
+        "缪侯"
+      ]
     },
     {
       "id": "liangqiu-he",
@@ -393,7 +659,42 @@
       "activePlaces": [
         "changan"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "杨何",
+          "personId": "yang-he"
+        },
+        {
+          "text": "田王孙",
+          "personId": "tian-wangsun"
+        },
+        {
+          "text": "梁丘临",
+          "personId": "liangqiu-lin"
+        },
+        {
+          "text": "五鹿充宗",
+          "personId": "wuliu-chongzong"
+        },
+        {
+          "text": "孟喜",
+          "personId": "meng-xi"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "扬州",
+            "kind": "place",
+            "id": "yangzhou"
+          }
+        ]
+      },
+      "aliases": [
+        "梁丘贺",
+        "梁丘长翁"
+      ]
     },
     {
       "id": "xiao-wang-zhi",
@@ -423,7 +724,25 @@
       "activePlaces": [
         "changan"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "丙吉",
+          "personId": "bing-ji"
+        },
+        {
+          "text": "周堪",
+          "personId": "zhou-kan"
+        },
+        {
+          "text": "刘更生",
+          "personId": "liu-xiang"
+        }
+      ],
+      "aliases": [
+        "萧望之",
+        "萧长倩"
+      ]
     },
     {
       "id": "su-wu",
@@ -453,7 +772,26 @@
       "activePlaces": [
         "changan"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "常惠",
+          "personId": "chang-hui"
+        },
+        {
+          "text": "李陵",
+          "personId": "li-ling"
+        },
+        {
+          "text": "霍光",
+          "personId": "huo-guang"
+        }
+      ],
+      "aliases": [
+        "苏武",
+        "苏子卿",
+        "典属国"
+      ]
     }
   ],
   "relatedPeopleRecords": [
@@ -486,7 +824,48 @@
         "changan",
         "fengxiang"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "戾太子",
+          "personId": "liu-ju"
+        },
+        {
+          "text": "史良娣",
+          "personId": "shi-liangdi"
+        },
+        {
+          "text": "丙吉",
+          "personId": "bing-ji"
+        },
+        {
+          "text": "霍光",
+          "personId": "huo-guang"
+        },
+        {
+          "text": "霍禹",
+          "personId": "huo-yu"
+        },
+        {
+          "text": "郑吉",
+          "personId": "zheng-ji"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "呼韩邪单于来朝",
+            "kind": "event",
+            "id": "huhanxie-laichao"
+          }
+        ]
+      },
+      "aliases": [
+        "刘询",
+        "刘病已",
+        "汉宣帝",
+        "孝宣皇帝"
+      ]
     }
   ],
   "resolvedRelations": [
@@ -580,7 +959,30 @@
           "part": "卷六八 霍光金日磾傳",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "霍光",
+            "personId": "huo-guang"
+          },
+          {
+            "text": "西汉",
+            "kind": "era",
+            "id": "western-han"
+          }
+        ],
+        "result": [
+          {
+            "text": "刘贺",
+            "personId": "liu-he"
+          },
+          {
+            "text": "霍光",
+            "personId": "huo-guang"
+          }
+        ]
+      }
     },
     {
       "id": "wudi-tuogu",
@@ -634,7 +1036,26 @@
           "part": "卷六八 霍光金日磾傳",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "霍光",
+            "personId": "huo-guang"
+          },
+          {
+            "text": "西汉",
+            "kind": "era",
+            "id": "western-han"
+          }
+        ],
+        "result": [
+          {
+            "text": "霍光",
+            "personId": "huo-guang"
+          }
+        ]
+      }
     }
   ]
 }

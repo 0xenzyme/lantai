@@ -265,7 +265,15 @@
           "part": "魏书·武帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘备",
+            "personId": "liu-bei"
+          }
+        ]
+      }
     },
     {
       "id": "jiupin-fa",
@@ -399,5 +407,40 @@
       "part": "卷三十五",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "刘备",
+      "personId": "liu-bei"
+    },
+    {
+      "text": "钟繇",
+      "personId": "zhong-yao"
+    },
+    {
+      "text": "王朗",
+      "personId": "wang-lang"
+    },
+    {
+      "text": "曹真",
+      "personId": "cao-zhen"
+    },
+    {
+      "text": "司马宣王",
+      "personId": "sima-yi"
+    },
+    {
+      "text": "曹休",
+      "personId": "cao-xiu"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "徐州",
+        "kind": "place",
+        "id": "xuzhou"
+      }
+    ]
+  }
 }

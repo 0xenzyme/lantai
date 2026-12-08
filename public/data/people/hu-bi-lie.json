@@ -819,7 +819,16 @@
           "part": "世祖本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "大理",
+            "kind": "place",
+            "id": "dali"
+          }
+        ]
+      }
     },
     {
       "id": "jiwei-kai-ping",
@@ -833,7 +842,15 @@
           "part": "世祖本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "阿里不哥",
+            "personId": "a-li-bu-ge"
+          }
+        ]
+      }
     },
     {
       "id": "jian-guo-dayuan",
@@ -847,7 +864,16 @@
           "part": "世祖本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "改中都为大都",
+            "kind": "event",
+            "id": "dadu-gaiming"
+          }
+        ]
+      }
     },
     {
       "id": "ping-song",
@@ -876,7 +902,15 @@
           "part": "世祖本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "乃颜",
+            "personId": "nai-yan"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -940,5 +974,96 @@
       "part": "卷二百四十三·后妃传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "拖雷",
+      "personId": "tuo-lei"
+    },
+    {
+      "text": "贾似道",
+      "personId": "jia-sidao"
+    },
+    {
+      "text": "赵璧",
+      "personId": "zhao-bi"
+    },
+    {
+      "text": "阿里不哥",
+      "personId": "a-li-bu-ge"
+    },
+    {
+      "text": "李璮",
+      "personId": "li-tan"
+    },
+    {
+      "text": "王文统",
+      "personId": "wang-wentong"
+    },
+    {
+      "text": "刘整",
+      "personId": "liu-zheng-1212"
+    },
+    {
+      "text": "吕文焕",
+      "personId": "lv-wenhuan"
+    },
+    {
+      "text": "张弘范",
+      "personId": "zhang-hongfan"
+    },
+    {
+      "text": "文天祥",
+      "personId": "wen-tianxiang"
+    },
+    {
+      "text": "真金",
+      "personId": "zhen-jin"
+    },
+    {
+      "text": "乃颜",
+      "personId": "nai-yan"
+    },
+    {
+      "text": "海都",
+      "personId": "hai-du"
+    },
+    {
+      "text": "阿合马",
+      "personId": "a-he-ma"
+    },
+    {
+      "text": "卢世荣",
+      "personId": "lu-shirong"
+    },
+    {
+      "text": "桑哥",
+      "personId": "sang-ge"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "大理",
+        "kind": "place",
+        "id": "dali"
+      },
+      {
+        "text": "改中都为大都",
+        "kind": "event",
+        "id": "dadu-gaiming"
+      },
+      {
+        "text": "襄阳",
+        "kind": "place",
+        "id": "xiangyang",
+        "occurrence": 2
+      },
+      {
+        "text": "临安",
+        "kind": "place",
+        "id": "hangzhou"
+      }
+    ]
+  }
 }

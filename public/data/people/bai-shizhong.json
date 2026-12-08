@@ -181,7 +181,15 @@
           "part": "卷二十二·本纪第二十二·徽宗四",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李邦彦",
+            "personId": "li-bangyan"
+          }
+        ]
+      }
     },
     {
       "id": "jingkang-qiushou-yizheng",
@@ -201,7 +209,19 @@
           "part": "卷九十五",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李纲",
+            "personId": "li-gang"
+          },
+          {
+            "text": "李邦彦",
+            "personId": "li-bangyan"
+          }
+        ]
+      }
     },
     {
       "id": "luozhi-zu",
@@ -276,5 +296,28 @@
       "part": "卷九十六",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "蔡京",
+      "personId": "cai-jing"
+    },
+    {
+      "text": "李邦彦",
+      "personId": "li-bangyan"
+    },
+    {
+      "text": "李纲",
+      "personId": "li-gang"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "寿春",
+        "kind": "place",
+        "id": "shouchun"
+      }
+    ]
+  }
 }

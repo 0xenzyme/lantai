@@ -1,4 +1,74 @@
 {
+  "proseLinks": {
+    "body": [
+      {
+        "text": "李悝",
+        "personId": "li-kui-wei"
+      },
+      {
+        "text": "吴起",
+        "personId": "wu-qi"
+      },
+      {
+        "text": "商鞅",
+        "personId": "shang-yang"
+      }
+    ],
+    "listBasis": [
+      {
+        "text": "魏文侯",
+        "personId": "wei-wenhou"
+      },
+      {
+        "text": "李悝",
+        "personId": "li-kui-wei"
+      },
+      {
+        "text": "楚悼王",
+        "personId": "chu-daowang"
+      },
+      {
+        "text": "吴起",
+        "personId": "wu-qi"
+      },
+      {
+        "text": "秦孝公",
+        "personId": "ying-quliang"
+      },
+      {
+        "text": "商鞅",
+        "personId": "shang-yang"
+      }
+    ],
+    "member:li-kui-wei": [
+      {
+        "text": "魏文侯",
+        "personId": "wei-wenhou"
+      }
+    ],
+    "member:wei-wenhou": [
+      {
+        "text": "李悝",
+        "personId": "li-kui-wei"
+      }
+    ],
+    "member:chu-daowang": [
+      {
+        "text": "吴起",
+        "personId": "wu-qi"
+      }
+    ],
+    "member:ying-quliang": [
+      {
+        "text": "秦孝公",
+        "personId": "ying-quliang"
+      },
+      {
+        "text": "商鞅",
+        "personId": "shang-yang"
+      }
+    ]
+  },
   "id": "zhanguo-bianfajia",
   "status": "published",
   "name": "战国变法家",
@@ -142,7 +212,17 @@
         "wei-zhanguo"
       ],
       "gender": "male",
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "魏文侯",
+          "personId": "wei-wenhou"
+        }
+      ],
+      "aliases": [
+        "李悝",
+        "李克"
+      ]
     },
     {
       "id": "wu-qi",
@@ -172,7 +252,20 @@
       "activePlaces": [
         "jiangling"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "魏文侯",
+          "personId": "wei-wenhou"
+        },
+        {
+          "text": "楚悼王",
+          "personId": "chu-daowang"
+        }
+      ],
+      "aliases": [
+        "吴起"
+      ]
     },
     {
       "id": "shang-yang",
@@ -198,7 +291,21 @@
       "activePlaces": [
         "xianyang"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "魏惠王",
+          "personId": "wei-huiwang"
+        },
+        {
+          "text": "秦孝公",
+          "personId": "ying-quliang"
+        }
+      ],
+      "aliases": [
+        "卫鞅",
+        "商君"
+      ]
     }
   ],
   "relatedPeopleRecords": [
@@ -223,7 +330,36 @@
         "wei-zhanguo"
       ],
       "gender": "male",
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "秦灵公",
+          "personId": "ying-ling"
+        },
+        {
+          "text": "周威烈王",
+          "personId": "zhou-weiliewang"
+        },
+        {
+          "text": "吴起",
+          "personId": "wu-qi"
+        },
+        {
+          "text": "乐羊",
+          "personId": "yue-yang"
+        },
+        {
+          "text": "周安王",
+          "personId": "zhou-anwang"
+        },
+        {
+          "text": "田和",
+          "personId": "tian-he"
+        }
+      ],
+      "aliases": [
+        "文侯（魏）"
+      ]
     },
     {
       "id": "chu-daowang",
@@ -250,7 +386,20 @@
       "activePlaces": [
         "jiangling"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "楚声王",
+          "personId": "chu-shengwang"
+        },
+        {
+          "text": "吴起",
+          "personId": "wu-qi"
+        }
+      ],
+      "aliases": [
+        "悼王（楚）"
+      ]
     },
     {
       "id": "ying-quliang",
@@ -277,7 +426,33 @@
       "activePlaces": [
         "xianyang"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "秦献公",
+          "personId": "ying-shixi"
+        },
+        {
+          "text": "魏惠王",
+          "personId": "wei-huiwang"
+        },
+        {
+          "text": "周显王",
+          "personId": "zhou-xianwang"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "咸阳",
+            "kind": "place",
+            "id": "xianyang"
+          }
+        ]
+      },
+      "aliases": [
+        "秦孝公"
+      ]
     }
   ],
   "resolvedRelations": [
@@ -364,7 +539,15 @@
           "work": "通识读本：李悝变法条目",
           "kind": "modern"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "魏文侯",
+            "personId": "wei-wenhou"
+          }
+        ]
+      }
     },
     {
       "id": "shangyang-bianfa",
@@ -424,7 +607,24 @@
           "part": "卷六十八·商君列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "秦孝公",
+            "personId": "ying-quliang"
+          },
+          {
+            "text": "商鞅",
+            "personId": "shang-yang"
+          },
+          {
+            "text": "咸阳",
+            "kind": "place",
+            "id": "xianyang"
+          }
+        ]
+      }
     },
     {
       "id": "wuqi-bianfa",
@@ -470,7 +670,15 @@
           "part": "卷一",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "吴起",
+            "personId": "wu-qi"
+          }
+        ]
+      }
     }
   ]
 }

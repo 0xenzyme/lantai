@@ -112,7 +112,15 @@
           "part": "文四子传·秦孝王俊附杨浩",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "秦孝王",
+            "personId": "yang-jun-600"
+          }
+        ]
+      }
     },
     {
       "id": "heyang-shomian",
@@ -132,7 +140,15 @@
           "part": "炀帝纪下",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "宇文述",
+            "personId": "yu-wen-shu"
+          }
+        ]
+      }
     },
     {
       "id": "jiangdu-zhibian",
@@ -151,7 +167,15 @@
           "part": "唐纪一",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "宇文化及",
+            "personId": "yu-wen-huaji"
+          }
+        ]
+      }
     },
     {
       "id": "weixian-yuzhen",
@@ -205,5 +229,28 @@
       "part": "唐纪二",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "秦孝王杨俊",
+      "personId": "yang-jun-600"
+    },
+    {
+      "text": "宇文述",
+      "personId": "yu-wen-shu"
+    },
+    {
+      "text": "宇文化及",
+      "personId": "yu-wen-huaji"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "隋朝",
+        "kind": "era",
+        "id": "sui"
+      }
+    ]
+  }
 }

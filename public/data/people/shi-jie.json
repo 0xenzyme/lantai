@@ -159,7 +159,20 @@
           "part": "卷四百三十二·列传第一百九十一·儒林二·石介",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "范仲淹",
+            "personId": "fan-zhongyan"
+          },
+          {
+            "text": "国子监",
+            "kind": "concept",
+            "id": "shuyuan-taixue"
+          }
+        ]
+      }
     },
     {
       "id": "sheng-de-shi",
@@ -174,7 +187,19 @@
           "part": "卷四百三十二·列传第一百九十一·儒林二·石介",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "杜衍",
+            "personId": "du-yan"
+          },
+          {
+            "text": "范仲淹",
+            "personId": "fan-zhongyan"
+          }
+        ]
+      }
     },
     {
       "id": "cu-puzhou",
@@ -189,7 +214,15 @@
           "part": "卷四百三十二·列传第一百九十一·儒林二·石介",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "杜衍",
+            "personId": "du-yan"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -203,5 +236,28 @@
       "part": "别集类·徂徕集",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "范仲淹",
+      "personId": "fan-zhongyan"
+    },
+    {
+      "text": "杜衍",
+      "personId": "du-yan"
+    },
+    {
+      "text": "胡瑗",
+      "personId": "hu-yuan"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "国子监",
+        "kind": "concept",
+        "id": "shuyuan-taixue"
+      }
+    ]
+  }
 }

@@ -85,7 +85,15 @@
           "part": "卷413·刘坤一传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘长佑",
+            "personId": "liu-changyou"
+          }
+        ]
+      }
     },
     {
       "id": "liu-kunyi-dai-jiang-qijun",
@@ -141,7 +149,15 @@
           "part": "卷413·刘坤一传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "翁同龢",
+            "personId": "weng-tonghe"
+          }
+        ]
+      }
     },
     {
       "id": "liu-kunyi-dongnan-hubao",
@@ -155,7 +171,19 @@
           "part": "卷413·刘坤一传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李鸿章",
+            "personId": "li-hongzhang"
+          },
+          {
+            "text": "张之洞",
+            "personId": "zhang-zhidong"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -164,5 +192,28 @@
       "part": "卷413·列传二百（刘坤一传）",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "刘长佑",
+      "personId": "liu-changyou"
+    },
+    {
+      "text": "李鸿章",
+      "personId": "li-hongzhang"
+    },
+    {
+      "text": "张之洞",
+      "personId": "zhang-zhidong"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "甲午战争",
+        "kind": "event",
+        "id": "jiawu-zhanzheng"
+      }
+    ]
+  }
 }

@@ -129,7 +129,15 @@
           "part": "卷1上·光武帝纪第一上",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "樊崇",
+            "personId": "fan-chao"
+          }
+        ]
+      }
     },
     {
       "id": "chimei-ru-changan",
@@ -149,7 +157,16 @@
           "part": "卷1上·光武帝纪第一上",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          }
+        ]
+      }
     },
     {
       "id": "gui-xishou",
@@ -184,7 +201,19 @@
           "part": "卷1上·光武帝纪第一上",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "冯异",
+            "personId": "feng-yi"
+          },
+          {
+            "text": "樊崇",
+            "personId": "fan-chao"
+          }
+        ]
+      }
     },
     {
       "id": "zhaowang-langzhong",
@@ -200,7 +229,15 @@
           "part": "卷11 刘玄刘盆子列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "樊崇",
+            "personId": "fan-chao"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -214,5 +251,33 @@
       "part": "卷1上·光武帝纪第一上",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "樊崇",
+      "personId": "fan-chao"
+    },
+    {
+      "text": "耿弇",
+      "personId": "geng-yan"
+    },
+    {
+      "text": "冯异",
+      "personId": "feng-yi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      },
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

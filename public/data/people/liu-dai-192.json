@@ -104,7 +104,15 @@
           "part": "魏书·董卓传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "董卓",
+            "personId": "dong-zhuo"
+          }
+        ]
+      }
     },
     {
       "id": "taodong-qibing",
@@ -129,7 +137,15 @@
           "part": "卷58·虞傅盖臧列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "董卓",
+            "personId": "dong-zhuo"
+          }
+        ]
+      }
     },
     {
       "id": "qingzhou-huangjin-zhanshi",
@@ -154,7 +170,15 @@
           "part": "卷60·汉纪五十二",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "曹操",
+            "personId": "cao-cao"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -213,5 +237,32 @@
       "part": "卷60·汉纪五十二",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "董卓",
+      "personId": "dong-zhuo"
+    },
+    {
+      "text": "袁绍",
+      "personId": "yuan-shao"
+    },
+    {
+      "text": "公孙瓒",
+      "personId": "gongsun-zan"
+    },
+    {
+      "text": "曹操",
+      "personId": "cao-cao"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

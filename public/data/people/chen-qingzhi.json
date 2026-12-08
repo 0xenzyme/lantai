@@ -95,7 +95,16 @@
           "part": "卷032·陈庆之传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      }
     },
     {
       "id": "chen-qingzhi-sengqiang",
@@ -133,5 +142,29 @@
       "part": "卷032·陈庆之传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "萧衍",
+      "personId": "xiao-yan"
+    },
+    {
+      "text": "北海王元颢",
+      "personId": "yuan-hao"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "徐州",
+        "kind": "place",
+        "id": "xuzhou"
+      },
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

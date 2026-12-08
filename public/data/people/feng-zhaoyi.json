@@ -106,7 +106,15 @@
           "part": "卷097下·外戚传下",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "傅昭仪",
+            "personId": "fu-taihou"
+          }
+        ]
+      }
     },
     {
       "id": "dang-xiong",
@@ -186,7 +194,15 @@
           "part": "卷079·冯奉世传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "傅太后",
+            "personId": "fu-taihou"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -214,6 +230,16 @@
       "work": "资治通鉴",
       "part": "卷032",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "冯奉世",
+      "personId": "feng-fengshi"
+    },
+    {
+      "text": "傅昭仪",
+      "personId": "fu-taihou"
     }
   ]
 }

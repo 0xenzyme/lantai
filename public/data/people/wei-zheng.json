@@ -176,7 +176,15 @@
           "part": "魏征传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "唐太宗",
+            "personId": "li-shimin"
+          }
+        ]
+      }
     },
     {
       "id": "sui-shu",
@@ -208,7 +216,15 @@
           "part": "魏征传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李建成",
+            "personId": "li-jian-cheng"
+          }
+        ]
+      }
     },
     {
       "id": "xuanwu-zhibian",
@@ -251,5 +267,29 @@
       "part": "卷97·列传第二十二 魏征",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "隐太子李建成",
+      "personId": "li-jian-cheng"
+    },
+    {
+      "text": "李世民",
+      "personId": "li-shimin"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      },
+      {
+        "text": "玄武门之变",
+        "kind": "event",
+        "id": "xuanwu-zhibian"
+      }
+    ]
+  }
 }

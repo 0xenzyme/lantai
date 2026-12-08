@@ -108,7 +108,15 @@
           "part": "卷二",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "楚威王",
+            "personId": "chu-weiwang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -127,5 +135,24 @@
       "part": "卷二",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "齐威王",
+      "personId": "tian-yinqi"
+    },
+    {
+      "text": "楚威王",
+      "personId": "chu-weiwang"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "徐州",
+        "kind": "place",
+        "id": "xuzhou"
+      }
+    ]
+  }
 }

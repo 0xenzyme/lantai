@@ -1,4 +1,12 @@
 {
+  "proseLinks": {
+    "body": [
+      {
+        "text": "袁宏道",
+        "personId": "yuan-hongdao"
+      }
+    ]
+  },
   "id": "gongan-sanyuan",
   "status": "published",
   "name": "公安三袁",
@@ -110,7 +118,27 @@
         "ming"
       ],
       "gender": "male",
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "袁宏道",
+          "personId": "yuan-hongdao"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "三袁",
+            "kind": "collection",
+            "id": "gongan-sanyuan",
+            "occurrence": 1
+          }
+        ]
+      },
+      "aliases": [
+        "袁宗道",
+        "伯修"
+      ]
     },
     {
       "id": "yuan-hongdao",
@@ -126,7 +154,16 @@
         "ming"
       ],
       "gender": "male",
-      "lane": ""
+      "lane": "",
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "国子监",
+            "kind": "concept",
+            "id": "shuyuan-taixue"
+          }
+        ]
+      }
     },
     {
       "id": "yuan-zhongdao",
@@ -150,7 +187,20 @@
         "ming"
       ],
       "gender": "male",
-      "lane": ""
+      "lane": "",
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "三袁",
+            "kind": "collection",
+            "id": "gongan-sanyuan"
+          }
+        ]
+      },
+      "aliases": [
+        "袁中道",
+        "小修"
+      ]
     }
   ],
   "resolvedRelations": [

@@ -218,7 +218,20 @@
           "part": "卷二百五十八·列传第十七·潘美",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘鋹",
+            "personId": "liu-chang"
+          },
+          {
+            "text": "广州",
+            "kind": "place",
+            "id": "guangzhou"
+          }
+        ]
+      }
     },
     {
       "id": "mie-nantang",
@@ -232,7 +245,19 @@
           "part": "卷二百五十八·列传第十七·潘美",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "曹彬",
+            "personId": "cao-bin"
+          },
+          {
+            "text": "李煜",
+            "personId": "li-yu-937"
+          }
+        ]
+      }
     },
     {
       "id": "mie-beihan",
@@ -260,7 +285,15 @@
           "part": "卷二百五十八·列传第十七·潘美",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "杨业",
+            "personId": "yang-ye"
+          }
+        ]
+      }
     },
     {
       "id": "chunhua-hongshi",
@@ -294,5 +327,70 @@
       "part": "卷三十四·潘美传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "赵匡胤",
+      "personId": "zhao-kuangyin"
+    },
+    {
+      "text": "刘鋹",
+      "personId": "liu-chang"
+    },
+    {
+      "text": "曹彬",
+      "personId": "cao-bin"
+    },
+    {
+      "text": "李煜",
+      "personId": "li-yu-937"
+    },
+    {
+      "text": "宋太宗",
+      "personId": "zhao-guangyi"
+    },
+    {
+      "text": "杨业",
+      "personId": "yang-ye"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "陈桥兵变",
+        "kind": "event",
+        "id": "chenqiao-bingbian"
+      },
+      {
+        "text": "广州",
+        "kind": "place",
+        "id": "guangzhou"
+      },
+      {
+        "text": "灭南唐",
+        "kind": "event",
+        "id": "mie-nantang"
+      },
+      {
+        "text": "金陵",
+        "kind": "place",
+        "id": "nanjing"
+      },
+      {
+        "text": "灭北汉",
+        "kind": "event",
+        "id": "mie-beihan"
+      },
+      {
+        "text": "雍熙北伐",
+        "kind": "event",
+        "id": "yongxi-beifa"
+      },
+      {
+        "text": "雁门关",
+        "kind": "place",
+        "id": "yanmenguan"
+      }
+    ]
+  }
 }

@@ -126,7 +126,15 @@
           "part": "蜀书·刘彭廖李刘魏杨传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘封",
+            "personId": "liu-feng"
+          }
+        ]
+      }
     },
     {
       "id": "jiangwei-xincheng",
@@ -195,5 +203,42 @@
       "part": "魏书·明帝纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "法正",
+      "personId": "fa-zheng"
+    },
+    {
+      "text": "魏文帝",
+      "personId": "cao-pi"
+    },
+    {
+      "text": "夏侯尚",
+      "personId": "xiahou-shang"
+    },
+    {
+      "text": "徐晃",
+      "personId": "xu-huang"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "江陵",
+        "kind": "place",
+        "id": "jiangling"
+      },
+      {
+        "text": "汉中",
+        "kind": "place",
+        "id": "hanzhong"
+      },
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

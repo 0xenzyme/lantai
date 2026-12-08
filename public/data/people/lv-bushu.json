@@ -100,7 +100,15 @@
           "part": "儒林传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "董仲舒",
+            "personId": "dong-zhongshu"
+          }
+        ]
+      }
     },
     {
       "id": "ping-zaiyi-shu",
@@ -126,7 +134,15 @@
           "part": "董仲舒传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "董仲舒",
+            "personId": "dong-zhongshu"
+          }
+        ]
+      }
     },
     {
       "id": "jue-huainan-yu",
@@ -152,7 +168,15 @@
           "part": "武帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "淮南王安",
+            "personId": "liu-an"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -185,6 +209,20 @@
       "work": "汉书",
       "part": "地理志",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "董仲舒",
+      "personId": "dong-zhongshu"
+    },
+    {
+      "text": "褚大",
+      "personId": "chu-da"
+    },
+    {
+      "text": "淮南王安",
+      "personId": "liu-an"
     }
   ]
 }

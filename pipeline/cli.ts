@@ -21,7 +21,6 @@ import {
   compileEventDetails,
   compilePathDetails,
   compilePeopleSearch,
-  compilePersonDetails,
   compilePlaceDetails,
   toPrettyJson,
 } from './compile';
@@ -99,6 +98,7 @@ function main(): void {
     lines,
     timelinePeople,
     timelineEvents,
+    personDetails,
     reignTitles,
     relationsGraph,
     places,
@@ -131,9 +131,10 @@ function main(): void {
     .map((item) => `warning ${item.path}: ${item.message}`);
   reportOrphans(lints);
 
+  const biographies = new Map(personDetails.map((detail) => [detail.id, detail]));
   const files: Array<[string, unknown]> = [
     ['index.json', catalog],
-    ['people.json', compilePeopleSearch(data, topics)],
+    ['people.json', compilePeopleSearch({ people: biographies }, topics)],
     ['timeline-people.json', { contractVersion: catalog.contractVersion, people: timelinePeople }],
     ['timeline-events.json', { contractVersion: catalog.contractVersion, events: timelineEvents }],
     ['collections.json', compileCollectionSummaries(data)],
@@ -146,9 +147,9 @@ function main(): void {
     ['paths.json', paths],
     ...lines.map((line) => [`${line.id}.json`, line] as [string, unknown]),
     ...topics.map((topic) => [`${topic.meta.id}.json`, topic] as [string, unknown]),
-    ...compilePersonDetails(data, events).map((detail) => [`people/${detail.id}.json`, detail] as [string, unknown]),
+    ...[...biographies.values()].map((detail) => [`people/${detail.id}.json`, detail] as [string, unknown]),
     ...compileEventDetails(data, events).map((detail) => [`events/${detail.id}.json`, detail] as [string, unknown]),
-    ...compileCollectionDetails(data, events).map(
+    ...compileCollectionDetails(data, events, biographies).map(
       (detail) => [`collections/${detail.id}.json`, detail] as [string, unknown],
     ),
     ...compileEraDetails(data, topics, events).map((detail) => [`eras/${detail.id}.json`, detail] as [string, unknown]),

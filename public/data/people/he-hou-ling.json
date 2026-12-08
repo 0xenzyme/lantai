@@ -203,7 +203,15 @@
           "kind": "classic",
           "part": "皇后纪·灵思何皇后"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王美人",
+            "personId": "wang-meiren"
+          }
+        ]
+      }
     },
     {
       "id": "zun-huangtaihou-linchao",
@@ -233,7 +241,15 @@
           "kind": "classic",
           "part": "皇后纪·孝仁董皇后"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "董太后",
+            "personId": "dong-hou-lingdi"
+          }
+        ]
+      }
     },
     {
       "id": "qian-yongan-gong-jiu",
@@ -258,7 +274,15 @@
           "kind": "classic",
           "part": "卷59"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "董卓",
+            "personId": "dong-zhuo"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -292,5 +316,44 @@
       "part": "卷59",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "王美人",
+      "personId": "wang-meiren"
+    },
+    {
+      "text": "张让",
+      "personId": "zhang-rang"
+    },
+    {
+      "text": "何进",
+      "personId": "he-jin"
+    },
+    {
+      "text": "董太后",
+      "personId": "dong-hou-lingdi"
+    },
+    {
+      "text": "卢植",
+      "personId": "lu-zhi-192"
+    },
+    {
+      "text": "董卓",
+      "personId": "dong-zhuo"
+    },
+    {
+      "text": "弘农王",
+      "personId": "liu-bian"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

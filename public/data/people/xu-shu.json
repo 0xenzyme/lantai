@@ -80,7 +80,15 @@
           "part": "卷65·汉纪五·建安十二年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "诸葛亮",
+            "personId": "zhuge-liang"
+          }
+        ]
+      }
     },
     {
       "id": "changban-biebei",
@@ -128,6 +136,16 @@
       "part": "卷65·汉纪五",
       "note": "编年系新野举亮、长坂北归",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "诸葛亮",
+      "personId": "zhuge-liang"
+    },
+    {
+      "text": "刘备",
+      "personId": "liu-bei"
     }
   ]
 }

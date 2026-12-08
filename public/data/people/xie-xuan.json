@@ -185,7 +185,31 @@
           "part": "谢玄传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "苻坚",
+            "personId": "fu-jian"
+          },
+          {
+            "text": "谢琰",
+            "personId": "xie-yan"
+          },
+          {
+            "text": "桓伊",
+            "personId": "huan-yi-jin"
+          },
+          {
+            "text": "刘牢之",
+            "personId": "liu-laozhi"
+          },
+          {
+            "text": "苻融",
+            "personId": "fu-rong"
+          }
+        ]
+      }
     },
     {
       "id": "xiexuan-beifa",
@@ -199,7 +223,20 @@
           "part": "谢玄传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "谢安",
+            "personId": "xie-an"
+          },
+          {
+            "text": "淝水",
+            "kind": "place",
+            "id": "feishui"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -213,5 +250,44 @@
       "part": "卷一百七·晋纪二十九 太元十三年",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "谢安",
+      "personId": "xie-an"
+    },
+    {
+      "text": "苻坚",
+      "personId": "fu-jian"
+    },
+    {
+      "text": "刘牢之",
+      "personId": "liu-laozhi"
+    },
+    {
+      "text": "苻融",
+      "personId": "fu-rong"
+    },
+    {
+      "text": "谢琰",
+      "personId": "xie-yan"
+    },
+    {
+      "text": "桓伊",
+      "personId": "huan-yi-jin"
+    },
+    {
+      "text": "翟辽",
+      "personId": "zhai-liao"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "淝水",
+        "kind": "place",
+        "id": "feishui"
+      }
+    ]
+  }
 }

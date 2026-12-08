@@ -103,7 +103,15 @@
           "part": "卷088·儒林传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "丁宽",
+            "personId": "ding-kuan"
+          }
+        ]
+      }
     },
     {
       "id": "shou-kang-yong",
@@ -161,5 +169,33 @@
       "part": "卷79上·儒林列传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "费直",
+      "personId": "fei-zhi"
+    },
+    {
+      "text": "丁宽",
+      "personId": "ding-kuan"
+    },
+    {
+      "text": "高康",
+      "personId": "gao-kang-han"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "西汉",
+        "kind": "era",
+        "id": "western-han"
+      },
+      {
+        "text": "东汉",
+        "kind": "era",
+        "id": "eastern-han"
+      }
+    ]
+  }
 }

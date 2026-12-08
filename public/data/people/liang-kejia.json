@@ -152,7 +152,19 @@
           "part": "卷三十一·本纪第三十一·高宗八",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "陈俊卿",
+            "personId": "chen-junqing"
+          },
+          {
+            "text": "陈康伯",
+            "personId": "chen-kangbo"
+          }
+        ]
+      }
     },
     {
       "id": "liang-kejia-zhengshi",
@@ -168,7 +180,15 @@
           "part": "卷三百八十四·列传第一百四十三·梁克家传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "虞允文",
+            "personId": "yu-yunwen"
+          }
+        ]
+      }
     },
     {
       "id": "liang-kejia-baixiang",
@@ -189,7 +209,16 @@
           "part": "卷三十四·本纪第三十四·孝宗二",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "建康",
+            "kind": "place",
+            "id": "nanjing"
+          }
+        ]
+      }
     },
     {
       "id": "liang-kejia-fuzhou",
@@ -206,7 +235,20 @@
           "part": "卷三百八十四·列传第一百四十三·梁克家传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "赵雄",
+            "personId": "zhao-xiong"
+          },
+          {
+            "text": "福州",
+            "kind": "place",
+            "id": "fuzhou"
+          }
+        ]
+      }
     },
     {
       "id": "liang-kejia-hao",
@@ -244,5 +286,42 @@
       "part": "卷三十四·本纪第三十四·孝宗二",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "陈俊卿",
+      "personId": "chen-junqing"
+    },
+    {
+      "text": "陈康伯",
+      "personId": "chen-kangbo"
+    },
+    {
+      "text": "虞允文",
+      "personId": "yu-yunwen"
+    },
+    {
+      "text": "赵雄",
+      "personId": "zhao-xiong"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "泉州",
+        "kind": "place",
+        "id": "quanzhou"
+      },
+      {
+        "text": "建康",
+        "kind": "place",
+        "id": "nanjing"
+      },
+      {
+        "text": "福州",
+        "kind": "place",
+        "id": "fuzhou"
+      }
+    ]
+  }
 }

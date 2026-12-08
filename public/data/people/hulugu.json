@@ -136,7 +136,25 @@
           "part": "卷022",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李广利",
+            "personId": "li-guang-li"
+          },
+          {
+            "text": "李陵",
+            "personId": "li-ling"
+          },
+          {
+            "text": "酒泉",
+            "kind": "place",
+            "id": "jiuquan",
+            "occurrence": 1
+          }
+        ]
+      }
     },
     {
       "id": "yishu",
@@ -211,5 +229,25 @@
       "part": "卷023",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "李广利",
+      "personId": "li-guang-li"
+    },
+    {
+      "text": "李陵",
+      "personId": "li-ling"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "酒泉",
+        "kind": "place",
+        "id": "jiuquan",
+        "occurrence": 1
+      }
+    ]
+  }
 }

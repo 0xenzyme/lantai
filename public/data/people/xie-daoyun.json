@@ -91,7 +91,15 @@
           "part": "卷96·列女传·王凝之妻谢道韫",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "谢安",
+            "personId": "xie-an"
+          }
+        ]
+      }
     },
     {
       "id": "kuaiji-huwai",
@@ -124,5 +132,24 @@
       "part": "卷10·安帝纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "谢安",
+      "personId": "xie-an"
+    },
+    {
+      "text": "王献之",
+      "personId": "wang-xianzhi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "东晋",
+        "kind": "era",
+        "id": "eastern-jin"
+      }
+    ]
+  }
 }

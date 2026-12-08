@@ -246,7 +246,19 @@
           "part": "卷七十四·魏纪六",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "曹爽",
+            "personId": "cao-shuang"
+          },
+          {
+            "text": "司马懿",
+            "personId": "sima-yi"
+          }
+        ]
+      }
     },
     {
       "id": "gaopingling-zhibian",
@@ -265,7 +277,15 @@
           "part": "宣帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "曹爽",
+            "personId": "cao-shuang"
+          }
+        ]
+      }
     },
     {
       "id": "deposed-as-qi-wang",
@@ -285,7 +305,15 @@
           "part": "卷七十六·魏纪八",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "司马师",
+            "personId": "sima-shi"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -328,6 +356,40 @@
       "work": "资治通鉴",
       "part": "卷八十·晋纪二",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "魏明帝曹叡",
+      "personId": "cao-rui"
+    },
+    {
+      "text": "曹爽",
+      "personId": "cao-shuang"
+    },
+    {
+      "text": "司马懿",
+      "personId": "sima-yi"
+    },
+    {
+      "text": "何晏",
+      "personId": "he-yan"
+    },
+    {
+      "text": "王凌",
+      "personId": "wang-ling"
+    },
+    {
+      "text": "司马师",
+      "personId": "sima-shi"
+    },
+    {
+      "text": "郭太后",
+      "personId": "guo-hou-mingyuan"
+    },
+    {
+      "text": "高柔",
+      "personId": "gao-rou"
     }
   ]
 }

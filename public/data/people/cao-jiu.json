@@ -122,7 +122,15 @@
           "part": "卷十",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "项羽",
+            "personId": "xiang-yu"
+          }
+        ]
+      }
     },
     {
       "id": "chenggao-zhi-bai",
@@ -177,5 +185,24 @@
       "part": "卷十",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "项梁",
+      "personId": "xiang-liang"
+    },
+    {
+      "text": "司马欣",
+      "personId": "sima-xin"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "荥阳",
+        "kind": "place",
+        "id": "xingyang"
+      }
+    ]
+  }
 }

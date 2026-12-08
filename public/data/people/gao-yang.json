@@ -183,7 +183,16 @@
           "part": "文宣纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "晋阳",
+            "kind": "place",
+            "id": "taiyuan"
+          }
+        ]
+      }
     },
     {
       "id": "beiqi-jianli",
@@ -236,5 +245,29 @@
       "part": "文宣纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "周文帝",
+      "personId": "yuwen-tai"
+    },
+    {
+      "text": "高欢",
+      "personId": "gao-huan"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "晋阳",
+        "kind": "place",
+        "id": "taiyuan"
+      },
+      {
+        "text": "代郡",
+        "kind": "place",
+        "id": "daijun"
+      }
+    ]
+  }
 }

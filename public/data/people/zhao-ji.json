@@ -481,7 +481,15 @@
           "part": "卷十九·徽宗纪一",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "蔡京",
+            "personId": "cai-jing"
+          }
+        ]
+      }
     },
     {
       "id": "fang-la-qiyi",
@@ -495,7 +503,24 @@
           "part": "卷二十二·徽宗纪四",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "方腊",
+            "personId": "fang-la"
+          },
+          {
+            "text": "童贯",
+            "personId": "tong-guan"
+          },
+          {
+            "text": "方腊起义",
+            "kind": "event",
+            "id": "fang-la-qiyi"
+          }
+        ]
+      }
     },
     {
       "id": "haishang-zhi-meng",
@@ -509,7 +534,19 @@
           "part": "卷九十三至卷九十四",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "童贯",
+            "personId": "tong-guan"
+          },
+          {
+            "text": "王黼",
+            "personId": "wang-fu"
+          }
+        ]
+      }
     },
     {
       "id": "shou-yanyun",
@@ -556,5 +593,54 @@
       "part": "卷十·徽宗本纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "宋神宗",
+      "personId": "zhao-xu"
+    },
+    {
+      "text": "蔡京",
+      "personId": "cai-jing"
+    },
+    {
+      "text": "韩忠彦",
+      "personId": "han-zhongyan"
+    },
+    {
+      "text": "童贯",
+      "personId": "tong-guan"
+    },
+    {
+      "text": "王黼",
+      "personId": "wang-fu"
+    },
+    {
+      "text": "方腊",
+      "personId": "fang-la"
+    },
+    {
+      "text": "赵桓",
+      "personId": "zhao-huan"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "收复燕云",
+        "kind": "event",
+        "id": "shou-yanyun"
+      },
+      {
+        "text": "金朝",
+        "kind": "era",
+        "id": "jin-chao"
+      },
+      {
+        "text": "镇江",
+        "kind": "place",
+        "id": "zhenjiang"
+      }
+    ]
+  }
 }

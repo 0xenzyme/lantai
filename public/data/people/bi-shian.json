@@ -124,7 +124,15 @@
           "part": "卷二百八十一·毕士安传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "寇准",
+            "personId": "kou-zhun"
+          }
+        ]
+      }
     },
     {
       "id": "bi-shian-chanyuan",
@@ -139,7 +147,20 @@
           "part": "卷二百八十一·毕士安传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "寇准",
+            "personId": "kou-zhun"
+          },
+          {
+            "text": "金陵",
+            "kind": "place",
+            "id": "nanjing"
+          }
+        ]
+      }
     },
     {
       "id": "bi-shian-wanren",
@@ -173,5 +194,28 @@
       "part": "卷三十七·毕士安传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "赵恒",
+      "personId": "zhao-hen"
+    },
+    {
+      "text": "寇准",
+      "personId": "kou-zhun"
+    },
+    {
+      "text": "王钦若",
+      "personId": "wang-qinruo"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "金陵",
+        "kind": "place",
+        "id": "nanjing"
+      }
+    ]
+  }
 }

@@ -142,7 +142,15 @@
           "part": "卷289",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "郭威",
+            "personId": "guo-wei"
+          }
+        ]
+      }
     },
     {
       "id": "gaoping-xi-zhen",
@@ -200,7 +208,19 @@
           "part": "太祖本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "范质",
+            "personId": "fan-zhi"
+          },
+          {
+            "text": "王溥",
+            "personId": "wang-pu"
+          }
+        ]
+      }
     },
     {
       "id": "kaibao-taiyuan-zu",
@@ -254,5 +274,28 @@
       "part": "卷294",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "郭威",
+      "personId": "guo-wei"
+    },
+    {
+      "text": "范质",
+      "personId": "fan-zhi"
+    },
+    {
+      "text": "王溥",
+      "personId": "wang-pu"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "淮南之役",
+        "kind": "event",
+        "id": "shizong-zheng-nantang"
+      }
+    ]
+  }
 }

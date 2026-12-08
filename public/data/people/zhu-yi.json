@@ -88,7 +88,15 @@
           "part": "吴书·朱治朱然吕范朱桓传·子异",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "朱然",
+            "personId": "zhu-ran"
+          }
+        ]
+      }
     },
     {
       "id": "liuan-wenqin",
@@ -119,7 +127,15 @@
           "part": "吴书·朱治朱然吕范朱桓传·子异",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "孙綝",
+            "personId": "sun-lin"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -129,5 +145,28 @@
       "note": "朱异附朱桓传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "朱桓",
+      "personId": "zhu-huan"
+    },
+    {
+      "text": "朱然",
+      "personId": "zhu-ran"
+    },
+    {
+      "text": "孙綝",
+      "personId": "sun-lin"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "寿春",
+        "kind": "place",
+        "id": "shouchun"
+      }
+    ]
+  }
 }

@@ -195,7 +195,15 @@
           "part": "卷97·列传第四十七 张说",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "魏元忠",
+            "personId": "wei-yuan-zhong"
+          }
+        ]
+      }
     },
     {
       "id": "jingyun-jian-taizi",
@@ -246,5 +254,28 @@
       "part": "卷97·列传第四十七 张说",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "魏元忠",
+      "personId": "wei-yuan-zhong"
+    },
+    {
+      "text": "姚崇",
+      "personId": "yao-chong"
+    },
+    {
+      "text": "源乾曜",
+      "personId": "yuan-qian-yao"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

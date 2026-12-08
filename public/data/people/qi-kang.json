@@ -168,7 +168,15 @@
           "part": "卷二百三十五·唐纪五十一",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "郑余庆",
+            "personId": "zheng-yu-qing"
+          }
+        ]
+      }
     },
     {
       "id": "baibinke",
@@ -253,5 +261,29 @@
       "part": "卷二百二十七至二百三十六",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "郑余庆",
+      "personId": "zheng-yu-qing"
+    },
+    {
+      "text": "贾耽",
+      "personId": "jia-dan"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "凤翔",
+        "kind": "place",
+        "id": "fengxiang"
+      },
+      {
+        "text": "苏州",
+        "kind": "place",
+        "id": "suzhou"
+      }
+    ]
+  }
 }

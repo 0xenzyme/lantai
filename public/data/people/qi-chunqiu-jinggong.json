@@ -149,7 +149,15 @@
           "part": "孔子世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "孔子",
+            "personId": "kong-zi"
+          }
+        ]
+      }
     },
     {
       "id": "jinggong-jiagu",
@@ -162,7 +170,19 @@
           "part": "齊太公世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "鲁定公",
+            "personId": "lu-dinggong"
+          },
+          {
+            "text": "孔子",
+            "personId": "kong-zi"
+          }
+        ]
+      }
     },
     {
       "id": "jinggong-li-tu",
@@ -212,6 +232,28 @@
       "work": "春秋左傳正義",
       "part": "卷57（哀公五年經傳）",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "崔杼",
+      "personId": "cui-zhu"
+    },
+    {
+      "text": "庆封",
+      "personId": "qing-feng"
+    },
+    {
+      "text": "晏婴",
+      "personId": "yan-ying"
+    },
+    {
+      "text": "孔子",
+      "personId": "kong-zi"
+    },
+    {
+      "text": "鲁定公",
+      "personId": "lu-dinggong"
     }
   ]
 }

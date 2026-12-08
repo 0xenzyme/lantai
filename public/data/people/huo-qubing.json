@@ -162,7 +162,15 @@
           "part": "卷111·卫将军骠骑列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "卫青",
+            "personId": "wei-qing"
+          }
+        ]
+      }
     },
     {
       "id": "hexi-zhizhan",
@@ -219,5 +227,29 @@
       "part": "卷055·卫青霍去病传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "卫青",
+      "personId": "wei-qing"
+    },
+    {
+      "text": "路博德",
+      "personId": "lu-bode"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "酒泉",
+        "kind": "place",
+        "id": "jiuquan"
+      },
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      }
+    ]
+  }
 }

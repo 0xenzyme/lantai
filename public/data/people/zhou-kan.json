@@ -121,7 +121,15 @@
           "part": "卷078·萧望之传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "萧望之",
+            "personId": "xiao-wang-zhi"
+          }
+        ]
+      }
     },
     {
       "id": "ling-shangshu",
@@ -136,7 +144,19 @@
           "part": "卷078·萧望之传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "萧望之",
+            "personId": "xiao-wang-zhi"
+          },
+          {
+            "text": "刘更生",
+            "personId": "liu-xiang"
+          }
+        ]
+      }
     },
     {
       "id": "mian-guan",
@@ -201,6 +221,16 @@
       "work": "汉书",
       "part": "卷036·楚元王传",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "萧望之",
+      "personId": "xiao-wang-zhi"
+    },
+    {
+      "text": "刘更生",
+      "personId": "liu-xiang"
     }
   ]
 }

@@ -282,7 +282,15 @@
           "part": "高祖纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "贺若弼",
+            "personId": "he-ruo-bi"
+          }
+        ]
+      }
     },
     {
       "id": "duo-zong",
@@ -302,7 +310,20 @@
           "part": "高祖纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "杨素",
+            "personId": "yang-su"
+          },
+          {
+            "text": "扬州",
+            "kind": "place",
+            "id": "yangzhou"
+          }
+        ]
+      }
     },
     {
       "id": "sui-zheng-gaogouli",
@@ -330,7 +351,15 @@
           "part": "宇文述传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "来护儿",
+            "personId": "lai-hu-er"
+          }
+        ]
+      }
     },
     {
       "id": "yanmen",
@@ -369,5 +398,40 @@
       "part": "高祖纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "贺若弼",
+      "personId": "he-ruo-bi"
+    },
+    {
+      "text": "杨素",
+      "personId": "yang-su"
+    },
+    {
+      "text": "苏威",
+      "personId": "su-wei"
+    },
+    {
+      "text": "于仲文",
+      "personId": "yu-zhongwen"
+    },
+    {
+      "text": "杨玄感",
+      "personId": "yang-xuan-gan"
+    },
+    {
+      "text": "来护儿",
+      "personId": "lai-hu-er"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "扬州",
+        "kind": "place",
+        "id": "yangzhou"
+      }
+    ]
+  }
 }

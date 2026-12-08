@@ -111,7 +111,16 @@
           "part": "秦始皇本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "咸阳",
+            "kind": "place",
+            "id": "xianyang"
+          }
+        ]
+      }
     },
     {
       "id": "bei-jian-shangjun",
@@ -131,7 +140,15 @@
           "part": "李斯列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "蒙恬",
+            "personId": "meng-tian"
+          }
+        ]
+      }
     },
     {
       "id": "shaqiu-cisi",
@@ -151,7 +168,23 @@
           "part": "蒙恬列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "赵高",
+            "personId": "zhao-gao"
+          },
+          {
+            "text": "李斯",
+            "personId": "li-si"
+          },
+          {
+            "text": "蒙恬",
+            "personId": "meng-tian"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -175,5 +208,28 @@
       "part": "陈涉世家",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "赵高",
+      "personId": "zhao-gao"
+    },
+    {
+      "text": "蒙恬",
+      "personId": "meng-tian"
+    },
+    {
+      "text": "秦始皇",
+      "personId": "ying-zheng"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "咸阳",
+        "kind": "place",
+        "id": "xianyang"
+      }
+    ]
+  }
 }

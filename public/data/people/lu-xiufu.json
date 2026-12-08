@@ -186,7 +186,20 @@
           "part": "卷四百五十一·陆秀夫传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "张世杰",
+            "personId": "zhang-shijie"
+          },
+          {
+            "text": "临安",
+            "kind": "place",
+            "id": "hangzhou"
+          }
+        ]
+      }
     },
     {
       "id": "lu-xiufu-zuoxiang",
@@ -201,7 +214,16 @@
           "part": "卷四百五十一·陆秀夫传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "崖山",
+            "kind": "place",
+            "id": "yashan"
+          }
+        ]
+      }
     },
     {
       "id": "yashan-zhizhan",
@@ -215,7 +237,16 @@
           "part": "卷四百五十一·陆秀夫传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "崖山",
+            "kind": "place",
+            "id": "yashan"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -234,5 +265,47 @@
       "part": "卷一百八十至卷一百八十四",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "文天祥",
+      "personId": "wen-tianxiang"
+    },
+    {
+      "text": "赵昰",
+      "personId": "zhao-shi"
+    },
+    {
+      "text": "张世杰",
+      "personId": "zhang-shijie"
+    },
+    {
+      "text": "张弘范",
+      "personId": "zhang-hongfan"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "临安",
+        "kind": "place",
+        "id": "hangzhou"
+      },
+      {
+        "text": "福州",
+        "kind": "place",
+        "id": "fuzhou"
+      },
+      {
+        "text": "崖山",
+        "kind": "place",
+        "id": "yashan"
+      },
+      {
+        "text": "汴京",
+        "kind": "place",
+        "id": "kaifeng"
+      }
+    ]
+  }
 }

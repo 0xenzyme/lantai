@@ -137,7 +137,20 @@
           "part": "卷081·匡张孔马传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "施雠",
+            "personId": "shi-chou"
+          },
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          }
+        ]
+      }
     },
     {
       "id": "shou-taizi-lunyu",
@@ -168,7 +181,15 @@
           "part": "卷081·匡张孔马传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "阳平侯",
+            "personId": "wang-feng"
+          }
+        ]
+      }
     },
     {
       "id": "chengxiang",
@@ -222,5 +243,24 @@
       "part": "卷081·匡张孔马传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "施雠",
+      "personId": "shi-chou"
+    },
+    {
+      "text": "阳平侯",
+      "personId": "wang-feng"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      }
+    ]
+  }
 }

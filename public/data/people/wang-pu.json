@@ -216,7 +216,15 @@
           "part": "卷288·后汉纪三",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "郭威",
+            "personId": "guo-wei"
+          }
+        ]
+      }
     },
     {
       "id": "xiande-baixiang",
@@ -236,7 +244,15 @@
           "part": "卷291·后周纪二",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "郭威",
+            "personId": "guo-wei"
+          }
+        ]
+      }
     },
     {
       "id": "canzhi-shumi",
@@ -256,7 +272,15 @@
           "part": "卷二百四十九·列传第八·王溥",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "范质",
+            "personId": "fan-zhi"
+          }
+        ]
+      }
     },
     {
       "id": "chenqiao-xianbai",
@@ -271,7 +295,15 @@
           "part": "卷一·宋纪一",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "赵匡胤",
+            "personId": "zhao-kuangyin"
+          }
+        ]
+      }
     },
     {
       "id": "huiyao-shilu-baxiang",
@@ -335,5 +367,32 @@
       "part": "卷三·宋纪三",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "郭威",
+      "personId": "guo-wei"
+    },
+    {
+      "text": "范质",
+      "personId": "fan-zhi"
+    },
+    {
+      "text": "赵匡胤",
+      "personId": "zhao-kuangyin"
+    },
+    {
+      "text": "魏仁浦",
+      "personId": "wei-renpu"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "陈桥兵变",
+        "kind": "event",
+        "id": "chenqiao-bingbian"
+      }
+    ]
+  }
 }

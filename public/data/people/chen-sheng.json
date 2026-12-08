@@ -146,7 +146,15 @@
           "part": "卷031·陈胜项籍传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "吴广",
+            "personId": "wu-guang"
+          }
+        ]
+      }
     },
     {
       "id": "ju-chen-cheng-wang",
@@ -192,7 +200,24 @@
           "part": "卷089·张耳陈馀列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "吴广",
+            "personId": "wu-guang"
+          },
+          {
+            "text": "武臣",
+            "personId": "wu-chen"
+          },
+          {
+            "text": "邯郸",
+            "kind": "place",
+            "id": "handan"
+          }
+        ]
+      }
     },
     {
       "id": "zhou-wen-xi-ji",
@@ -213,7 +238,19 @@
           "part": "卷048·陈涉世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "周文",
+            "personId": "zhou-wen"
+          },
+          {
+            "text": "章邯",
+            "personId": "zhang-han"
+          }
+        ]
+      }
     },
     {
       "id": "xia-cheng-fu-yu-shi",
@@ -239,7 +276,15 @@
           "part": "卷006·秦始皇本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "章邯",
+            "personId": "zhang-han"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -282,6 +327,28 @@
       "work": "资治通鉴",
       "part": "卷008",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "吴广",
+      "personId": "wu-guang"
+    },
+    {
+      "text": "葛婴",
+      "personId": "ge-ying"
+    },
+    {
+      "text": "武臣",
+      "personId": "wu-chen"
+    },
+    {
+      "text": "周文",
+      "personId": "zhou-wen"
+    },
+    {
+      "text": "章邯",
+      "personId": "zhang-han"
     }
   ]
 }

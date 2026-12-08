@@ -222,7 +222,15 @@
           "part": "卷048·陈涉世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "周文",
+            "personId": "zhou-wen"
+          }
+        ]
+      }
     },
     {
       "id": "dingtao-po-xiangliang",
@@ -252,7 +260,27 @@
           "part": "卷007·项羽本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "田儋",
+            "personId": "tian-dan-qiwang"
+          },
+          {
+            "text": "陈胜",
+            "personId": "chen-sheng"
+          },
+          {
+            "text": "项梁",
+            "personId": "xiang-liang"
+          },
+          {
+            "text": "项羽",
+            "personId": "xiang-yu"
+          }
+        ]
+      }
     },
     {
       "id": "julu-zhizhan",
@@ -271,7 +299,19 @@
           "part": "卷007·项羽本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王离",
+            "personId": "wang-li"
+          },
+          {
+            "text": "项羽",
+            "personId": "xiang-yu"
+          }
+        ]
+      }
     },
     {
       "id": "jiang-yongwang",
@@ -291,7 +331,23 @@
           "part": "卷006·秦始皇本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "赵高",
+            "personId": "zhao-gao"
+          },
+          {
+            "text": "长史欣",
+            "personId": "sima-xin"
+          },
+          {
+            "text": "项羽",
+            "personId": "xiang-yu"
+          }
+        ]
+      }
     },
     {
       "id": "feiqiu-zisha",
@@ -311,7 +367,15 @@
           "part": "卷001·高帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "项羽",
+            "personId": "xiang-yu"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -355,5 +419,56 @@
       "part": "高帝纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "秦二世",
+      "personId": "ying-huhai"
+    },
+    {
+      "text": "周文",
+      "personId": "zhou-wen"
+    },
+    {
+      "text": "田儋",
+      "personId": "tian-dan-qiwang"
+    },
+    {
+      "text": "陈胜",
+      "personId": "chen-sheng"
+    },
+    {
+      "text": "项梁",
+      "personId": "xiang-liang"
+    },
+    {
+      "text": "王离",
+      "personId": "wang-li"
+    },
+    {
+      "text": "项羽",
+      "personId": "xiang-yu"
+    },
+    {
+      "text": "长史欣",
+      "personId": "sima-xin"
+    },
+    {
+      "text": "赵高",
+      "personId": "zhao-gao"
+    },
+    {
+      "text": "董翳",
+      "personId": "dong-yi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "咸阳",
+        "kind": "place",
+        "id": "xianyang"
+      }
+    ]
+  }
 }

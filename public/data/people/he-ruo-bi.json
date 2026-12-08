@@ -191,7 +191,15 @@
           "part": "卷一百七十五",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "高颎",
+            "personId": "gao-jiong"
+          }
+        ]
+      }
     },
     {
       "id": "du-jiang-mie-chen",
@@ -210,7 +218,16 @@
           "part": "卷一百七十七",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "建康",
+            "kind": "place",
+            "id": "nanjing"
+          }
+        ]
+      }
     },
     {
       "id": "ren-shou-gong-shi",
@@ -240,7 +257,15 @@
           "part": "卷五十二·列传第十七·贺若弼",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "高颎",
+            "personId": "gao-jiong"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -259,5 +284,40 @@
       "part": "卷一百七十七",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "杨坚",
+      "personId": "yang-jian"
+    },
+    {
+      "text": "高颎",
+      "personId": "gao-jiong"
+    },
+    {
+      "text": "韩擒虎",
+      "personId": "han-qinhu"
+    },
+    {
+      "text": "陈叔宝",
+      "personId": "chen-shubao"
+    },
+    {
+      "text": "杨广",
+      "personId": "yang-guang"
+    },
+    {
+      "text": "杨素",
+      "personId": "yang-su"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

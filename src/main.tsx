@@ -1,8 +1,13 @@
 import { createRoot } from 'react-dom/client';
 import { App } from './react/App';
 import './styles.css';
+import './site/styles/collection-relations.css';
+import './site/styles/discovery.css';
+import './site/styles/directory-person-picker.css';
 import './site/styles/synchronicity.css';
 import './site/styles/places.css';
+import './site/styles/person-roster.css';
+import './site/styles/place-map.css';
 import './site/styles/wave4.css';
 import './site/styles/study.css';
 

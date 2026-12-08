@@ -230,7 +230,15 @@
           "part": "卷三百六十·列传第一百十九·赵鼎",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "张浚",
+            "personId": "zhang-jun"
+          }
+        ]
+      }
     },
     {
       "id": "shaoxing4-jianzheng-xiangyang",
@@ -255,7 +263,19 @@
           "part": "卷二百一十三·宰辅表",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "韩世忠",
+            "personId": "han-shizhong"
+          },
+          {
+            "text": "刘光世",
+            "personId": "liu-guangshi"
+          }
+        ]
+      }
     },
     {
       "id": "shaoxing4-baixiang-qinzheng",
@@ -344,5 +364,50 @@
       "part": "卷一百二十七",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "张浚",
+      "personId": "zhang-jun"
+    },
+    {
+      "text": "岳飞",
+      "personId": "yue-fei"
+    },
+    {
+      "text": "刘豫",
+      "personId": "liu-yu-1073"
+    },
+    {
+      "text": "韩世忠",
+      "personId": "han-shizhong"
+    },
+    {
+      "text": "刘光世",
+      "personId": "liu-guangshi"
+    },
+    {
+      "text": "张俊",
+      "personId": "zhang-jun-1086"
+    },
+    {
+      "text": "秦桧",
+      "personId": "qin-hui"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "扬州",
+        "kind": "place",
+        "id": "yangzhou"
+      },
+      {
+        "text": "绍兴",
+        "kind": "place",
+        "id": "shaoxing",
+        "occurrence": 2
+      }
+    ]
+  }
 }

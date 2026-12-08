@@ -19,6 +19,15 @@
     "eastern-jin",
     "shiliuguo"
   ],
+  "proseLinks": {
+    "summary": [
+      {
+        "text": "东晋",
+        "kind": "era",
+        "id": "eastern-jin"
+      }
+    ]
+  },
   "contractVersion": 1,
   "eraRoles": [
     {
@@ -124,7 +133,39 @@
           "part": "卷四",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "苻坚",
+            "personId": "fu-jian"
+          },
+          {
+            "text": "苻融",
+            "personId": "fu-rong"
+          },
+          {
+            "text": "谢玄",
+            "personId": "xie-xuan"
+          },
+          {
+            "text": "刘牢之",
+            "personId": "liu-laozhi"
+          },
+          {
+            "text": "寿春",
+            "kind": "place",
+            "id": "shouchun"
+          }
+        ],
+        "result": [
+          {
+            "text": "东晋",
+            "kind": "era",
+            "id": "eastern-jin"
+          }
+        ]
+      }
     }
   ],
   "people": [
@@ -160,6 +201,15 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "eastern-jin",
+        "shiliuguo"
+      ],
+      "aliases": [
+        "苻坚",
+        "苻永固",
+        "前秦天王"
+      ],
       "roles": [
         "event",
         "experience"
@@ -195,6 +245,14 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "eastern-jin",
+        "shiliuguo"
+      ],
+      "aliases": [
+        "苻融",
+        "苻博休"
+      ],
       "roles": [
         "event"
       ],
@@ -231,6 +289,14 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "eastern-jin",
+        "shiliuguo"
+      ],
+      "aliases": [
+        "刘牢之",
+        "刘道坚"
+      ],
       "roles": [
         "event",
         "experience"
@@ -262,6 +328,13 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "eastern-jin",
+        "shiliuguo"
+      ],
+      "aliases": [
+        "司马曜"
+      ],
       "roles": [
         "experience"
       ],
@@ -300,6 +373,15 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "eastern-jin",
+        "shiliuguo"
+      ],
+      "aliases": [
+        "谢安",
+        "谢安石",
+        "谢太傅"
+      ],
       "roles": [
         "event",
         "experience"
@@ -339,6 +421,14 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "eastern-jin",
+        "shiliuguo"
+      ],
+      "aliases": [
+        "谢玄",
+        "谢幼度"
+      ],
       "roles": [
         "event",
         "experience",
@@ -373,6 +463,14 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "eastern-jin",
+        "shiliuguo"
+      ],
+      "aliases": [
+        "谢琰",
+        "谢瑗度"
+      ],
       "roles": [
         "event",
         "experience"
@@ -386,6 +484,22 @@
   ],
   "collectionRecords": [
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "谢安",
+            "personId": "xie-an"
+          },
+          {
+            "text": "谢玄",
+            "personId": "xie-xuan"
+          },
+          {
+            "text": "谢道韫",
+            "personId": "xie-daoyun"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "chenjun-xieshi",
       "name": "陈郡谢氏",

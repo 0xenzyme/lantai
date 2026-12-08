@@ -88,6 +88,32 @@ function optionalYearProblems(
   return problems;
 }
 
+export function bioLinkProblems(
+  person: Pick<PersonDetail, 'id' | 'bio' | 'bioLinks'>,
+  publishedPeople?: { has(id: string): boolean },
+): string[] {
+  if (person.bioLinks === undefined) return [];
+  if (!Array.isArray(person.bioLinks) || !person.bioLinks.length) return ['bioLinks 必须是非空数组，无内链时应省略'];
+  const problems: string[] = [];
+  const labels = new Set<string>();
+  for (const link of person.bioLinks) {
+    if (!link || typeof link.text !== 'string' || !link.text.trim() || link.text !== link.text.trim()) {
+      problems.push('bioLinks.text 必须是正文中的非空原文');
+      continue;
+    }
+    if (typeof person.bio !== 'string' || !person.bio.includes(link.text))
+      problems.push(`bioLinks.text 未出现在传记正文：${link.text}`);
+    if (labels.has(link.text)) problems.push(`bioLinks.text 重复：${link.text}`);
+    labels.add(link.text);
+    if (typeof link.personId !== 'string' || !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(link.personId))
+      problems.push(`bioLinks.personId 无效：${link.text}`);
+    else if (link.personId === person.id) problems.push(`bioLinks 不得链接人物自身：${link.text}`);
+    else if (publishedPeople && !publishedPeople.has(link.personId))
+      problems.push(`bioLinks 目标人物不存在或未发布：${link.personId}`);
+  }
+  return problems;
+}
+
 export function validatePersonDetail(detail: PersonDetail, expectedId?: string): string[] {
   const problems: string[] = [];
   if (!detail || detail.contractVersion !== CONTRACT_VERSION)
@@ -103,6 +129,7 @@ export function validatePersonDetail(detail: PersonDetail, expectedId?: string):
   )
     problems.push('人物详情派生索引无效');
   problems.push(...sourceProblems(detail?.sources, `人物 ${detail?.id}`));
+  if (detail) problems.push(...bioLinkProblems(detail));
   if (detail?.works !== undefined && (!Array.isArray(detail.works) || detail.works.length === 0))
     problems.push('works 空数组或类型无效，应省略');
   if (detail?.experiences !== undefined && (!Array.isArray(detail.experiences) || detail.experiences.length === 0))
@@ -722,6 +749,18 @@ export function validatePlaceDetail(detail: PlaceDetail, expectedId?: string): s
       }
       if (personIds.has(ref.person.id)) problems.push(`${tag} 人物重复：${ref.person.id}`);
       personIds.add(ref.person.id);
+      if (
+        ref.eraIds !== undefined &&
+        (!Array.isArray(ref.eraIds) || ref.eraIds.some((id) => typeof id !== 'string' || !id.trim()))
+      ) {
+        problems.push(`${tag} eraIds 无效`);
+      }
+      if (
+        ref.aliases !== undefined &&
+        (!Array.isArray(ref.aliases) || ref.aliases.some((alias) => typeof alias !== 'string' || !alias.trim()))
+      ) {
+        problems.push(`${tag} aliases 无效`);
+      }
       if (
         !Array.isArray(ref.roles) ||
         ref.roles.length === 0 ||

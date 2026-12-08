@@ -90,7 +90,15 @@
           "part": "卷074·桓冲传附桓谦",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "桓玄",
+            "personId": "huan-xuan"
+          }
+        ]
+      }
     },
     {
       "id": "huanqian-lushang-403",
@@ -118,7 +126,16 @@
           "part": "卷113·晋纪三十五·元兴三年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "建康",
+            "kind": "place",
+            "id": "nanjing"
+          }
+        ]
+      }
     },
     {
       "id": "huanqian-zhijiang-410",
@@ -137,7 +154,15 @@
           "part": "卷074·桓冲传附桓谦",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "谯纵",
+            "personId": "qiao-zong"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -151,5 +176,42 @@
       "part": "卷074·桓冲传附桓谦",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "桓冲",
+      "personId": "huan-chong"
+    },
+    {
+      "text": "桓玄",
+      "personId": "huan-xuan"
+    },
+    {
+      "text": "桓振",
+      "personId": "huan-zhen"
+    },
+    {
+      "text": "谯纵",
+      "personId": "qiao-zong"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "孙恩之乱",
+        "kind": "event",
+        "id": "sunen-luxun-qiyi"
+      },
+      {
+        "text": "东晋",
+        "kind": "era",
+        "id": "eastern-jin"
+      },
+      {
+        "text": "江陵",
+        "kind": "place",
+        "id": "jiangling"
+      }
+    ]
+  }
 }

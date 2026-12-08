@@ -308,7 +308,23 @@
           "part": "景帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "司马师",
+            "personId": "sima-shi"
+          },
+          {
+            "text": "傅嘏",
+            "personId": "fu-gu"
+          },
+          {
+            "text": "钟会",
+            "personId": "zhong-hui"
+          }
+        ]
+      }
     },
     {
       "id": "huainan-sanpan",
@@ -322,7 +338,19 @@
           "part": "文帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王凌",
+            "personId": "wang-ling"
+          },
+          {
+            "text": "诸葛诞",
+            "personId": "zhuge-dan"
+          }
+        ]
+      }
     },
     {
       "id": "simazhao-shijun",
@@ -341,7 +369,15 @@
           "part": "魏书·三少帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "曹髦",
+            "personId": "cao-mao"
+          }
+        ]
+      }
     },
     {
       "id": "wei-mie-shu-zhizhan",
@@ -355,7 +391,23 @@
           "part": "文帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "邓艾",
+            "personId": "deng-ai"
+          },
+          {
+            "text": "钟会",
+            "personId": "zhong-hui"
+          },
+          {
+            "text": "刘禅",
+            "personId": "liu-shan"
+          }
+        ]
+      }
     },
     {
       "id": "jin-wang",
@@ -409,5 +461,77 @@
       "part": "经籍四",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "司马懿",
+      "personId": "sima-yi"
+    },
+    {
+      "text": "司马师",
+      "personId": "sima-shi"
+    },
+    {
+      "text": "夏侯玄",
+      "personId": "xiahou-xuan"
+    },
+    {
+      "text": "姜维",
+      "personId": "jiang-wei"
+    },
+    {
+      "text": "郭淮",
+      "personId": "guo-huai"
+    },
+    {
+      "text": "王凌",
+      "personId": "wang-ling"
+    },
+    {
+      "text": "诸葛诞",
+      "personId": "zhuge-dan"
+    },
+    {
+      "text": "高贵乡公",
+      "personId": "cao-mao"
+    },
+    {
+      "text": "毌丘俭",
+      "personId": "guanqiu-jian"
+    },
+    {
+      "text": "傅嘏",
+      "personId": "fu-gu"
+    },
+    {
+      "text": "钟会",
+      "personId": "zhong-hui"
+    },
+    {
+      "text": "陈泰",
+      "personId": "chen-tai"
+    },
+    {
+      "text": "邓艾",
+      "personId": "deng-ai"
+    },
+    {
+      "text": "刘禅",
+      "personId": "liu-shan"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      },
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      }
+    ]
+  }
 }

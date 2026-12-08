@@ -104,7 +104,19 @@
           "part": "卷130·太史公自序",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "太史公",
+            "personId": "sima-qian"
+          },
+          {
+            "text": "杨何",
+            "personId": "yang-he"
+          }
+        ]
+      }
     },
     {
       "id": "yi-houtu-taizhi",
@@ -181,6 +193,16 @@
       "work": "汉书",
       "part": "卷088·儒林传",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "太史公",
+      "personId": "sima-qian"
+    },
+    {
+      "text": "杨何",
+      "personId": "yang-he"
     }
   ]
 }

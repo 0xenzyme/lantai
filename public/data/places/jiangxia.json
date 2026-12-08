@@ -83,7 +83,16 @@
           "note": "三年七月會辦川漢粵漢鐵路，越月武昌變起，瑞澂棄城走，黨軍推黎元洪稱都督",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "清朝",
+            "kind": "era",
+            "id": "qing"
+          }
+        ]
+      }
     },
     {
       "id": "wuhan-huizhan",
@@ -133,7 +142,16 @@
           "part": "武汉会战相关章节",
           "kind": "modern"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "鄱阳湖",
+            "kind": "place",
+            "id": "poyanghu"
+          }
+        ]
+      }
     }
   ],
   "people": [
@@ -166,6 +184,13 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "eastern-han"
+      ],
+      "aliases": [
+        "孙皎",
+        "孙叔朗"
+      ],
       "roles": [
         "active"
       ]
@@ -198,6 +223,14 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "eastern-han",
+        "three-kingdoms"
+      ],
+      "aliases": [
+        "孙奂",
+        "孙季明"
+      ],
       "roles": [
         "experience"
       ],
@@ -226,6 +259,11 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "wudai",
+        "liao",
+        "song"
+      ],
       "roles": [
         "experience"
       ],
@@ -269,6 +307,18 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "liao",
+        "song",
+        "xixia",
+        "jin-chao"
+      ],
+      "aliases": [
+        "岳飞",
+        "岳鹏举",
+        "岳武穆",
+        "岳少保"
+      ],
       "roles": [
         "active"
       ]
@@ -308,6 +358,18 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "song",
+        "xixia",
+        "jin-chao",
+        "mongol",
+        "yuan"
+      ],
+      "aliases": [
+        "贾秋壑",
+        "魏国公",
+        "师臣"
+      ],
       "roles": [
         "experience",
         "active"
@@ -351,6 +413,18 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "song",
+        "xixia",
+        "jin-chao",
+        "mongol"
+      ],
+      "aliases": [
+        "吕安抚",
+        "吕武忠",
+        "卫国公",
+        "崇国公"
+      ],
       "roles": [
         "experience",
         "active"
@@ -394,6 +468,15 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "song",
+        "mongol",
+        "yuan"
+      ],
+      "aliases": [
+        "张少保",
+        "越国公"
+      ],
       "roles": [
         "experience",
         "active"
@@ -421,6 +504,9 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "yuan"
+      ],
       "roles": [
         "active"
       ]
@@ -456,6 +542,9 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "ming"
+      ],
       "roles": [
         "origin"
       ],
@@ -488,6 +577,9 @@
         "birthPlaceId": "jiangxia",
         "lane": ""
       },
+      "eraIds": [
+        "ming"
+      ],
       "roles": [
         "origin"
       ]
@@ -525,6 +617,9 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "qing"
+      ],
       "roles": [
         "active"
       ]
@@ -561,6 +656,9 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "qing"
+      ],
       "roles": [
         "active"
       ]
@@ -594,6 +692,9 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "qing"
+      ],
       "roles": [
         "active"
       ]
@@ -618,6 +719,9 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "qing"
+      ],
       "roles": [
         "active"
       ]
@@ -643,6 +747,9 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "minguo"
+      ],
       "roles": [
         "active"
       ]
@@ -651,6 +758,56 @@
   "collections": [],
   "collectionRecords": [],
   "eraBreakdown": [
+    {
+      "eraId": "eastern-han",
+      "eraName": "东汉",
+      "eventCount": 0
+    },
+    {
+      "eraId": "three-kingdoms",
+      "eraName": "三国",
+      "eventCount": 0
+    },
+    {
+      "eraId": "wudai",
+      "eraName": "五代十国",
+      "eventCount": 0
+    },
+    {
+      "eraId": "liao",
+      "eraName": "辽",
+      "eventCount": 0
+    },
+    {
+      "eraId": "song",
+      "eraName": "宋",
+      "eventCount": 0
+    },
+    {
+      "eraId": "xixia",
+      "eraName": "西夏",
+      "eventCount": 0
+    },
+    {
+      "eraId": "jin-chao",
+      "eraName": "金",
+      "eventCount": 0
+    },
+    {
+      "eraId": "mongol",
+      "eraName": "大蒙古国",
+      "eventCount": 0
+    },
+    {
+      "eraId": "yuan",
+      "eraName": "元",
+      "eventCount": 0
+    },
+    {
+      "eraId": "ming",
+      "eraName": "明",
+      "eventCount": 0
+    },
     {
       "eraId": "qing",
       "eraName": "清",

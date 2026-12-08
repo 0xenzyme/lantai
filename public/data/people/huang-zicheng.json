@@ -169,7 +169,15 @@
           "part": "卷4·恭闵帝本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "齐泰",
+            "personId": "qi-tai"
+          }
+        ]
+      }
     },
     {
       "id": "huang-zicheng-jinglong",
@@ -193,7 +201,16 @@
           "part": "卷126·李景隆传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "济南",
+            "kind": "place",
+            "id": "jinan"
+          }
+        ]
+      }
     },
     {
       "id": "huang-zicheng-qinwang",
@@ -214,7 +231,20 @@
           "part": "卷141·方孝孺传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "齐泰",
+            "personId": "qi-tai"
+          },
+          {
+            "text": "苏州",
+            "kind": "place",
+            "id": "suzhou"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -243,5 +273,34 @@
       "part": "卷126·李景隆传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "朱允炆",
+      "personId": "zhu-yunwen"
+    },
+    {
+      "text": "齐泰",
+      "personId": "qi-tai"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "山海关",
+        "kind": "place",
+        "id": "shanhaiguan"
+      },
+      {
+        "text": "济南",
+        "kind": "place",
+        "id": "jinan"
+      },
+      {
+        "text": "苏州",
+        "kind": "place",
+        "id": "suzhou"
+      }
+    ]
+  }
 }

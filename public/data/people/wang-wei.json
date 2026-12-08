@@ -205,7 +205,20 @@
           "part": "卷190下·王维传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "安禄山",
+            "personId": "an-lu-shan"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      }
     },
     {
       "id": "wang-wei-meng-hao-ran-xiang",
@@ -218,7 +231,15 @@
           "part": "卷203·孟浩然传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "孟浩然",
+            "personId": "meng-hao-ran"
+          }
+        ]
+      }
     },
     {
       "id": "wang-wei-chi-guo-si-shan-shui",
@@ -244,7 +265,20 @@
           "part": "卷190下·王维传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王缙",
+            "personId": "wang-jin"
+          },
+          {
+            "text": "凤翔",
+            "kind": "place",
+            "id": "fengxiang"
+          }
+        ]
+      }
     },
     {
       "id": "wang-wei-ji",
@@ -262,7 +296,15 @@
           "part": "卷190下·王维传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王缙",
+            "personId": "wang-jin"
+          }
+        ]
+      }
     },
     {
       "id": "wang-wei-cui-yuan-zhai-bi",
@@ -323,7 +365,25 @@
           "part": "王维传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "安禄山",
+            "personId": "an-lu-shan"
+          },
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      }
     },
     {
       "id": "wangchuan-chanji",
@@ -339,7 +399,15 @@
           "part": "王维传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王缙",
+            "personId": "wang-jin"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -358,5 +426,29 @@
       "part": "卷二百一十四至二百二十一",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "安禄山",
+      "personId": "an-lu-shan"
+    },
+    {
+      "text": "王缙",
+      "personId": "wang-jin"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      },
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

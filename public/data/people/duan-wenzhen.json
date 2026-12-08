@@ -159,7 +159,16 @@
           "part": "段文振传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "扬州",
+            "kind": "place",
+            "id": "yangzhou"
+          }
+        ]
+      }
     },
     {
       "id": "woye-podatou",
@@ -243,5 +252,29 @@
       "part": "卷181·隋纪五",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "蜀王秀",
+      "personId": "yang-xiu-618"
+    },
+    {
+      "text": "苏威",
+      "personId": "su-wei"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "扬州",
+        "kind": "place",
+        "id": "yangzhou"
+      },
+      {
+        "text": "邺城",
+        "kind": "place",
+        "id": "yecheng"
+      }
+    ]
+  }
 }

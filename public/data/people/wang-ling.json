@@ -173,7 +173,15 @@
           "part": "魏书·王毌丘诸葛邓钟传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "司马懿",
+            "personId": "sima-yi"
+          }
+        ]
+      }
     },
     {
       "id": "jiaping-xiangxiang",
@@ -197,5 +205,20 @@
       "part": "魏书·王毌丘诸葛邓钟传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "司马懿",
+      "personId": "sima-yi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "淮南三叛",
+        "kind": "event",
+        "id": "huainan-sanpan"
+      }
+    ]
+  }
 }

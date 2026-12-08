@@ -157,7 +157,15 @@
           "part": "卷286·文苑二·徐祯卿传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "唐寅",
+            "personId": "tang-yin"
+          }
+        ]
+      }
     },
     {
       "id": "hongzhi-jinshi",
@@ -207,7 +215,19 @@
           "part": "卷286·文苑二·何景明传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李梦阳",
+            "personId": "li-mengyang"
+          },
+          {
+            "text": "何景明",
+            "personId": "he-jingming"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -250,6 +270,28 @@
       "work": "明史",
       "part": "卷194·刘麟传",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "唐寅",
+      "personId": "tang-yin"
+    },
+    {
+      "text": "祝允明",
+      "personId": "zhu-yunming"
+    },
+    {
+      "text": "文徵明",
+      "personId": "wen-zhengming"
+    },
+    {
+      "text": "李梦阳",
+      "personId": "li-mengyang"
+    },
+    {
+      "text": "何景明",
+      "personId": "he-jingming"
     }
   ]
 }

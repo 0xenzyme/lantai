@@ -62,7 +62,15 @@
           "part": "宋微子世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "卫文公",
+            "personId": "wei-wengong"
+          }
+        ]
+      }
     },
     {
       "id": "huangong-rangsi",
@@ -76,7 +84,15 @@
           "part": "宋微子世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "子兹甫",
+            "personId": "zi-zifu"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -94,6 +110,16 @@
       "work": "史記三家註",
       "part": "卷014",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "卫文公",
+      "personId": "wei-wengong"
+    },
+    {
+      "text": "子兹甫",
+      "personId": "zi-zifu"
     }
   ]
 }

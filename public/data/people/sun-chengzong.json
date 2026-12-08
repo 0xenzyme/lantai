@@ -259,7 +259,16 @@
           "part": "卷250·孙承宗传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "大清",
+            "kind": "era",
+            "id": "qing"
+          }
+        ]
+      }
     },
     {
       "id": "sun-chengzong-fusicheng",
@@ -283,5 +292,41 @@
       "part": "卷250·孙承宗传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "袁崇焕",
+      "personId": "yuan-chonghuan"
+    },
+    {
+      "text": "祖大寿",
+      "personId": "zu-dashou"
+    },
+    {
+      "text": "赵率教",
+      "personId": "zhao-shuaijiao"
+    },
+    {
+      "text": "满桂",
+      "personId": "man-gui"
+    },
+    {
+      "text": "何可纲",
+      "personId": "he-kegang"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "山海关",
+        "kind": "place",
+        "id": "shanhaiguan"
+      },
+      {
+        "text": "大清",
+        "kind": "era",
+        "id": "qing"
+      }
+    ]
+  }
 }

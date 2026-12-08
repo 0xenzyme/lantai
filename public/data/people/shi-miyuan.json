@@ -197,7 +197,20 @@
           "part": "卷四百一十四·史弥远传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "韩侂胄",
+            "personId": "han-tuozhou"
+          },
+          {
+            "text": "开禧北伐",
+            "kind": "event",
+            "id": "kaixi-beifa"
+          }
+        ]
+      }
     },
     {
       "id": "jiading-heyi",
@@ -211,7 +224,15 @@
           "part": "卷三十九·宁宗纪三",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "韩侂胄",
+            "personId": "han-tuozhou"
+          }
+        ]
+      }
     },
     {
       "id": "shi-miyuan-feili",
@@ -226,7 +247,15 @@
           "part": "卷四百一十四·史弥远传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "赵昀",
+            "personId": "li-zong"
+          }
+        ]
+      }
     },
     {
       "id": "shi-miyuan-baizuo",
@@ -262,5 +291,38 @@
       "part": "卷一百五十七至卷一百六十六",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "韩侂胄",
+      "personId": "han-tuozhou"
+    },
+    {
+      "text": "赵昀",
+      "personId": "li-zong"
+    },
+    {
+      "text": "魏了翁",
+      "personId": "wei-liaoweng"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "宁波",
+        "kind": "place",
+        "id": "ningbo"
+      },
+      {
+        "text": "开禧北伐",
+        "kind": "event",
+        "id": "kaixi-beifa"
+      },
+      {
+        "text": "宋朝",
+        "kind": "era",
+        "id": "song"
+      }
+    ]
+  }
 }

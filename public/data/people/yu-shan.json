@@ -106,7 +106,15 @@
           "part": "卷017",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王恢",
+            "personId": "wang-hui"
+          }
+        ]
+      }
     },
     {
       "id": "qing-ji-nanyue-chi-liangduan",
@@ -126,7 +134,19 @@
           "part": "卷020",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "吕嘉",
+            "personId": "lv-jia"
+          },
+          {
+            "text": "杨仆",
+            "personId": "yang-pu-han"
+          }
+        ]
+      }
     },
     {
       "id": "fan-han-ke-xi-zi-li",
@@ -155,7 +175,15 @@
           "part": "卷020",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "杨仆",
+            "personId": "yang-pu-han"
+          }
+        ]
+      }
     },
     {
       "id": "ju-gu-sha-yu-shan-guo-chu",
@@ -207,6 +235,20 @@
       "work": "资治通鉴",
       "part": "卷020",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "王恢",
+      "personId": "wang-hui"
+    },
+    {
+      "text": "吕嘉",
+      "personId": "lv-jia"
+    },
+    {
+      "text": "杨仆",
+      "personId": "yang-pu-han"
     }
   ]
 }

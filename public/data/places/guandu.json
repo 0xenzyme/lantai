@@ -17,6 +17,25 @@
   "dynasties": [
     "eastern-han"
   ],
+  "proseLinks": {
+    "summary": [
+      {
+        "text": "曹操",
+        "personId": "cao-cao"
+      },
+      {
+        "text": "袁绍",
+        "personId": "yuan-shao"
+      }
+    ],
+    "role:0": [
+      {
+        "text": "官渡之战",
+        "kind": "event",
+        "id": "guandu-zhizhan"
+      }
+    ]
+  },
   "contractVersion": 1,
   "eraRoles": [
     {
@@ -76,7 +95,34 @@
           "part": "魏书·武帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "曹操",
+            "personId": "cao-cao"
+          },
+          {
+            "text": "袁绍",
+            "personId": "yuan-shao"
+          },
+          {
+            "text": "官渡",
+            "kind": "place",
+            "id": "guandu"
+          }
+        ],
+        "result": [
+          {
+            "text": "曹操",
+            "personId": "cao-cao"
+          },
+          {
+            "text": "袁绍",
+            "personId": "yuan-shao"
+          }
+        ]
+      }
     }
   ],
   "people": [
@@ -122,6 +168,15 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "eastern-han",
+        "three-kingdoms"
+      ],
+      "aliases": [
+        "曹操",
+        "曹孟德",
+        "魏武帝"
+      ],
       "roles": [
         "event",
         "experience",
@@ -159,6 +214,14 @@
         "birthPlaceId": "wuwei",
         "lane": ""
       },
+      "eraIds": [
+        "eastern-han",
+        "three-kingdoms"
+      ],
+      "aliases": [
+        "贾诩",
+        "贾文和"
+      ],
       "roles": [
         "experience"
       ],
@@ -196,6 +259,13 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "eastern-han"
+      ],
+      "aliases": [
+        "荀攸",
+        "荀公达"
+      ],
       "roles": [
         "event",
         "experience",
@@ -236,6 +306,13 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "eastern-han"
+      ],
+      "aliases": [
+        "袁绍",
+        "袁本初"
+      ],
       "roles": [
         "event",
         "experience",
@@ -274,6 +351,13 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "eastern-han"
+      ],
+      "aliases": [
+        "乐进",
+        "乐文谦"
+      ],
       "roles": [
         "experience",
         "active"
@@ -312,6 +396,14 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "eastern-han",
+        "three-kingdoms"
+      ],
+      "aliases": [
+        "于禁",
+        "于文则"
+      ],
       "roles": [
         "active"
       ]
@@ -346,6 +438,14 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "eastern-han",
+        "three-kingdoms"
+      ],
+      "aliases": [
+        "张郃",
+        "张儁乂"
+      ],
       "roles": [
         "active"
       ]
@@ -357,6 +457,22 @@
   ],
   "collectionRecords": [
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "曹操",
+            "personId": "cao-cao"
+          },
+          {
+            "text": "曹丕",
+            "personId": "cao-pi"
+          },
+          {
+            "text": "曹植",
+            "personId": "cao-zhi"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "san-cao",
       "name": "三曹",
@@ -509,6 +625,30 @@
       ]
     },
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "乐进",
+            "personId": "yue-jin"
+          },
+          {
+            "text": "曹操",
+            "personId": "cao-cao"
+          },
+          {
+            "text": "张郃",
+            "personId": "zhang-he"
+          },
+          {
+            "text": "于禁",
+            "personId": "yu-jin"
+          },
+          {
+            "text": "徐晃",
+            "personId": "xu-huang"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "caowei-wuzi-liangjiang",
       "name": "曹魏五子良将",
@@ -558,6 +698,11 @@
       "eraId": "eastern-han",
       "eraName": "东汉",
       "eventCount": 1
+    },
+    {
+      "eraId": "three-kingdoms",
+      "eraName": "三国",
+      "eventCount": 0
     }
   ]
 }

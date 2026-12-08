@@ -145,7 +145,15 @@
           "part": "卷023·汉纪十五",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "上官安",
+            "personId": "shangguan-an"
+          }
+        ]
+      }
     },
     {
       "id": "zu-fu-mie",
@@ -165,7 +173,23 @@
           "part": "卷097上·外戚传上",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "上官桀",
+            "personId": "shangguan-jie"
+          },
+          {
+            "text": "上官安",
+            "personId": "shangguan-an"
+          },
+          {
+            "text": "霍光",
+            "personId": "huo-guang"
+          }
+        ]
+      }
     },
     {
       "id": "zun-taihou",
@@ -248,6 +272,20 @@
       "work": "资治通鉴",
       "part": "卷029·汉纪二十一",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "上官桀",
+      "personId": "shangguan-jie"
+    },
+    {
+      "text": "霍光",
+      "personId": "huo-guang"
+    },
+    {
+      "text": "上官安",
+      "personId": "shangguan-an"
     }
   ]
 }

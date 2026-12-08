@@ -127,7 +127,15 @@
           "part": "范雎蔡澤列傳",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "范雎",
+            "personId": "fan-ju"
+          }
+        ]
+      }
     },
     {
       "id": "caize-sanchao",
@@ -158,7 +166,15 @@
           "part": "六國年表",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "太子丹",
+            "personId": "taizi-dan"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -176,6 +192,20 @@
       "work": "史記三家註",
       "part": "六國年表",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "范雎",
+      "personId": "fan-ju"
+    },
+    {
+      "text": "秦昭襄王",
+      "personId": "ying-ji"
+    },
+    {
+      "text": "太子丹",
+      "personId": "taizi-dan"
     }
   ]
 }

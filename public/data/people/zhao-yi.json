@@ -89,7 +89,15 @@
           "part": "卷485·文苑传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "傅恒",
+            "personId": "fu-heng"
+          }
+        ]
+      }
     },
     {
       "id": "zhao-yi-tansan-jinshi",
@@ -116,7 +124,20 @@
           "part": "卷485·文苑传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "傅恒",
+            "personId": "fu-heng"
+          },
+          {
+            "text": "广州",
+            "kind": "place",
+            "id": "guangzhou"
+          }
+        ]
+      }
     },
     {
       "id": "zhao-yi-taiwan-fenghuan",
@@ -144,7 +165,15 @@
           "part": "卷485·文苑传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "袁枚",
+            "personId": "yuan-mei"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -153,5 +182,20 @@
       "part": "卷485·文苑传·赵翼",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "傅恒",
+      "personId": "fu-heng"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "广州",
+        "kind": "place",
+        "id": "guangzhou"
+      }
+    ]
+  }
 }

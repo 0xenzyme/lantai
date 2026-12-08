@@ -143,7 +143,15 @@
           "part": "卷二百八十五·列传第四十四·陈执中",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "赵祯",
+            "personId": "zhao-zhen"
+          }
+        ]
+      }
     },
     {
       "id": "shou-xiang",
@@ -188,7 +196,15 @@
           "part": "卷二百八十五·列传第四十四·陈执中",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "欧阳修",
+            "personId": "ou-yangxiu"
+          }
+        ]
+      }
     },
     {
       "id": "si-gong",
@@ -217,5 +233,29 @@
       "part": "卷十二·本纪第十二·仁宗四",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "刘沆",
+      "personId": "liu-hang"
+    },
+    {
+      "text": "欧阳修",
+      "personId": "ou-yangxiu"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "南昌",
+        "kind": "place",
+        "id": "nanchang"
+      },
+      {
+        "text": "西夏",
+        "kind": "era",
+        "id": "xixia"
+      }
+    ]
+  }
 }

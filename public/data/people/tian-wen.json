@@ -116,7 +116,16 @@
           "part": "卷003",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "函谷关",
+            "kind": "place",
+            "id": "hanguguan"
+          }
+        ]
+      }
     },
     {
       "id": "hezong-gong-qin",
@@ -137,7 +146,15 @@
           "part": "卷004",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "苏代",
+            "personId": "su-dai"
+          }
+        ]
+      }
     },
     {
       "id": "tian-jia-chu-ben",
@@ -194,5 +211,36 @@
       "part": "卷004",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "靖郭君",
+      "personId": "tian-ying"
+    },
+    {
+      "text": "苏代",
+      "personId": "su-dai"
+    },
+    {
+      "text": "冯谖",
+      "personId": "feng-xuan"
+    },
+    {
+      "text": "魏昭王",
+      "personId": "wei-zhaowang"
+    },
+    {
+      "text": "齐襄王",
+      "personId": "tian-fa"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "函谷关",
+        "kind": "place",
+        "id": "hanguguan"
+      }
+    ]
+  }
 }

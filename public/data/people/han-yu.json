@@ -223,7 +223,15 @@
           "part": "卷160·韩愈传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "裴度",
+            "personId": "pei-du"
+          }
+        ]
+      }
     },
     {
       "id": "han-yu-hui-bian",
@@ -291,7 +299,16 @@
           "part": "卷160·列传第一百一十 韩愈",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "国子监",
+            "kind": "concept",
+            "id": "shuyuan-taixue"
+          }
+        ]
+      }
     },
     {
       "id": "peidu-huaixi",
@@ -311,7 +328,15 @@
           "part": "卷176·列传第一百一 韩愈",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "裴度",
+            "personId": "pei-du"
+          }
+        ]
+      }
     },
     {
       "id": "jian-ying-fogu",
@@ -326,7 +351,15 @@
           "part": "卷160·列传第一百一十 韩愈",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "裴度",
+            "personId": "pei-du"
+          }
+        ]
+      }
     },
     {
       "id": "zhenfu-zhenzhou",
@@ -365,5 +398,35 @@
       "part": "卷176·列传第一百一 韩愈",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "裴度",
+      "personId": "pei-du"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "徐州",
+        "kind": "place",
+        "id": "xuzhou"
+      },
+      {
+        "text": "国子监",
+        "kind": "concept",
+        "id": "shuyuan-taixue"
+      },
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      },
+      {
+        "text": "唐宋八大家",
+        "kind": "collection",
+        "id": "tang-song-ba-da-jia"
+      }
+    ]
+  }
 }

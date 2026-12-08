@@ -123,7 +123,15 @@
           "part": "卷185",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "宇文化及",
+            "personId": "yu-wen-huaji"
+          }
+        ]
+      }
     },
     {
       "id": "jiangdu-yuhai",
@@ -143,7 +151,19 @@
           "part": "卷185",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "独孤盛",
+            "personId": "du-gu-sheng"
+          },
+          {
+            "text": "来护儿",
+            "personId": "lai-hu-er"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -156,6 +176,24 @@
       "work": "资治通鉴",
       "part": "卷185",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "隋炀帝",
+      "personId": "yang-guang"
+    },
+    {
+      "text": "宇文化及",
+      "personId": "yu-wen-huaji"
+    },
+    {
+      "text": "来护儿",
+      "personId": "lai-hu-er"
+    },
+    {
+      "text": "独孤盛",
+      "personId": "du-gu-sheng"
     }
   ]
 }

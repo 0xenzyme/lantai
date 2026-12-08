@@ -68,7 +68,20 @@
           "part": "沮渠蒙逊传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "河西王",
+            "personId": "juqu-muqian"
+          },
+          {
+            "text": "张掖",
+            "kind": "place",
+            "id": "zhangye"
+          }
+        ]
+      }
     },
     {
       "id": "juqu-mengxun-guzang",
@@ -83,7 +96,16 @@
           "part": "沮渠蒙逊传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "姑臧",
+            "kind": "place",
+            "id": "wuwei"
+          }
+        ]
+      }
     },
     {
       "id": "juqu-mengxun-fengwang",
@@ -121,5 +143,26 @@
       "part": "沮渠蒙逊传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "河西王",
+      "personId": "juqu-muqian"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "张掖",
+        "kind": "place",
+        "id": "zhangye",
+        "occurrence": 2
+      },
+      {
+        "text": "姑臧",
+        "kind": "place",
+        "id": "wuwei"
+      }
+    ]
+  }
 }

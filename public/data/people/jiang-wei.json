@@ -230,7 +230,15 @@
           "part": "蜀书·蒋琬费祎姜维传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "诸葛亮",
+            "personId": "zhuge-liang"
+          }
+        ]
+      }
     },
     {
       "id": "beifa",
@@ -264,7 +272,19 @@
           "part": "卷七十八",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "费祎",
+            "personId": "fei-yi"
+          },
+          {
+            "text": "邓艾",
+            "personId": "deng-ai"
+          }
+        ]
+      }
     },
     {
       "id": "shou-jiange",
@@ -283,7 +303,19 @@
           "part": "卷七十八",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "钟会",
+            "personId": "zhong-hui"
+          },
+          {
+            "text": "邓艾",
+            "personId": "deng-ai"
+          }
+        ]
+      }
     },
     {
       "id": "si-zhonghui",
@@ -347,6 +379,40 @@
       "part": "卷七十八",
       "note": "侯和、种麦、伐蜀与咸熙元年正月被杀，并注公元年。",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "诸葛亮",
+      "personId": "zhuge-liang"
+    },
+    {
+      "text": "郭淮",
+      "personId": "guo-huai"
+    },
+    {
+      "text": "蒋琬",
+      "personId": "jiang-wan"
+    },
+    {
+      "text": "费祎",
+      "personId": "fei-yi"
+    },
+    {
+      "text": "张翼",
+      "personId": "zhang-yi-shu"
+    },
+    {
+      "text": "陈泰",
+      "personId": "chen-tai"
+    },
+    {
+      "text": "邓艾",
+      "personId": "deng-ai"
+    },
+    {
+      "text": "钟会",
+      "personId": "zhong-hui"
     }
   ]
 }

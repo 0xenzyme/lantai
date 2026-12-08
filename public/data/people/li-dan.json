@@ -323,7 +323,16 @@
           "part": "卷二百零三至二百一十一",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "神龙政变",
+            "kind": "event",
+            "id": "shenlong-zhibian"
+          }
+        ]
+      }
     },
     {
       "id": "tanglong-zhibian",
@@ -342,7 +351,27 @@
           "part": "卷5·本纪第五 睿宗",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李隆基",
+            "personId": "li-long-ji"
+          },
+          {
+            "text": "太平公主",
+            "personId": "tai-ping-gong-zhu"
+          },
+          {
+            "text": "姚元之",
+            "personId": "yao-chong"
+          },
+          {
+            "text": "宋璟",
+            "personId": "song-jing"
+          }
+        ]
+      }
     },
     {
       "id": "chanwei-xuanzong",
@@ -362,7 +391,19 @@
           "part": "卷5·本纪第五 睿宗",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "太平公主",
+            "personId": "tai-ping-gong-zhu"
+          },
+          {
+            "text": "李隆基",
+            "personId": "li-long-ji"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -381,5 +422,54 @@
       "part": "卷二百零三至二百一十一",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "武则天",
+      "personId": "wu-zetian"
+    },
+    {
+      "text": "唐中宗李显",
+      "personId": "li-xian"
+    },
+    {
+      "text": "韦皇后",
+      "personId": "wei-huang-hou"
+    },
+    {
+      "text": "李隆基",
+      "personId": "li-long-ji"
+    },
+    {
+      "text": "太平公主",
+      "personId": "tai-ping-gong-zhu"
+    },
+    {
+      "text": "姚元之",
+      "personId": "yao-chong"
+    },
+    {
+      "text": "宋璟",
+      "personId": "song-jing"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "神龙政变",
+        "kind": "event",
+        "id": "shenlong-zhibian"
+      },
+      {
+        "text": "唐隆政变",
+        "kind": "event",
+        "id": "tanglong-zhibian"
+      },
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      }
+    ]
+  }
 }

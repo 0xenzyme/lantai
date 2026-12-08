@@ -124,7 +124,23 @@
           "part": "孟子荀卿列傳",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "田骈",
+            "personId": "tian-pian"
+          },
+          {
+            "text": "接子",
+            "personId": "jie-zi"
+          },
+          {
+            "text": "环渊",
+            "personId": "huan-yuan"
+          }
+        ]
+      }
     },
     {
       "id": "shen-dao-shangdafu",
@@ -137,7 +153,15 @@
           "part": "田敬仲完世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "淳于髡",
+            "personId": "chunyu-kun"
+          }
+        ]
+      }
     },
     {
       "id": "shen-dao-zhushi-er-lun",
@@ -183,6 +207,24 @@
       "work": "呂氏春秋",
       "part": "卷十七",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "田骈",
+      "personId": "tian-pian"
+    },
+    {
+      "text": "接子",
+      "personId": "jie-zi"
+    },
+    {
+      "text": "环渊",
+      "personId": "huan-yuan"
+    },
+    {
+      "text": "淳于髡",
+      "personId": "chunyu-kun"
     }
   ]
 }

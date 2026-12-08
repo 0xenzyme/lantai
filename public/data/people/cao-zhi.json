@@ -189,7 +189,16 @@
           "part": "卷19·陈思王植传注引《魏纪》",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "邺城",
+            "kind": "place",
+            "id": "yecheng"
+          }
+        ]
+      }
     },
     {
       "id": "cao-zhi-yu-yang-de-zu-shu",
@@ -202,7 +211,15 @@
           "part": "卷19·陈思王植传注引《典略》",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "杨修",
+            "personId": "yang-xiu"
+          }
+        ]
+      }
     },
     {
       "id": "cao-zhi-qiu-zi-shi-biao",
@@ -416,6 +433,16 @@
       "part": "卷35·经籍志",
       "note": "著录陈思王曹植集三十卷",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "卞皇后",
+      "personId": "bian-hou"
+    },
+    {
+      "text": "杨修",
+      "personId": "yang-xiu"
     }
   ]
 }

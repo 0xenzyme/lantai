@@ -121,7 +121,20 @@
           "part": "卷二百六十五·列传第二十四·吕蒙正",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "宋太宗",
+            "personId": "zhao-guangyi"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      }
     },
     {
       "id": "shouci-ruxiang",
@@ -151,7 +164,19 @@
           "part": "卷四十九",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "吕夷简",
+            "personId": "lv-yijian"
+          },
+          {
+            "text": "富弼",
+            "personId": "fu-bi"
+          }
+        ]
+      }
     },
     {
       "id": "luoyang-hongshi",
@@ -185,5 +210,28 @@
       "part": "卷三十二·吕蒙正传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "宋太宗",
+      "personId": "zhao-guangyi"
+    },
+    {
+      "text": "吕夷简",
+      "personId": "lv-yijian"
+    },
+    {
+      "text": "富弼",
+      "personId": "fu-bi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

@@ -173,7 +173,15 @@
           "part": "党锢列传·杜密",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "胡广",
+            "personId": "hu-guang"
+          }
+        ]
+      }
     },
     {
       "id": "bei-hai-shi-zheng-xuan",
@@ -192,7 +200,15 @@
           "part": "卷055·汉纪四十七",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "郑玄",
+            "personId": "zheng-xuan"
+          }
+        ]
+      }
     },
     {
       "id": "han-chan-zhi-dui",
@@ -242,7 +258,19 @@
           "part": "陈蕃传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李膺",
+            "personId": "li-ying"
+          },
+          {
+            "text": "陈蕃",
+            "personId": "chen-fan"
+          }
+        ]
+      }
     },
     {
       "id": "jian-ning-fu-wei-taipu",
@@ -263,7 +291,19 @@
           "part": "陈蕃传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "陈蕃",
+            "personId": "chen-fan"
+          },
+          {
+            "text": "李膺",
+            "personId": "li-ying"
+          }
+        ]
+      }
     },
     {
       "id": "jian-ning-goudang-sinan",
@@ -283,7 +323,15 @@
           "part": "党锢列传·杜密",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李膺",
+            "personId": "li-ying"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -321,6 +369,32 @@
       "work": "资治通鉴",
       "part": "卷055·汉纪四十七",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "胡广",
+      "personId": "hu-guang"
+    },
+    {
+      "text": "郑玄",
+      "personId": "zheng-xuan"
+    },
+    {
+      "text": "李膺",
+      "personId": "li-ying"
+    },
+    {
+      "text": "陈寔",
+      "personId": "chen-shi"
+    },
+    {
+      "text": "范滂",
+      "personId": "fan-pang"
+    },
+    {
+      "text": "陈蕃",
+      "personId": "chen-fan"
     }
   ]
 }

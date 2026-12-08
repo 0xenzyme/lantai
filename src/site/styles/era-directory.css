@@ -1,0 +1,200 @@
+.lt-era-index-tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px 18px;
+}
+
+.lt-era-full-timeline {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 40px;
+  color: var(--lt-link);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.lt-era-full-timeline .lt-icon {
+  width: 15px;
+  height: 15px;
+}
+
+.lt-era-index-group {
+  display: grid;
+  grid-template-columns: clamp(100px, 9vw, 135px) minmax(0, 1fr);
+  align-items: start;
+  column-gap: 18px;
+  margin: 0;
+  padding-block: 3px 14px;
+  border-top: 1px solid var(--lt-border);
+}
+
+.lt-era-index-group > h2 {
+  padding-block: 16px;
+  margin: 0;
+  color: var(--lt-ink-secondary);
+  font: 600 18px/1.45 var(--font-serif);
+}
+
+.lt-era-entry {
+  display: grid;
+  grid-template-columns: minmax(146px, 0.8fr) minmax(220px, 2.15fr) minmax(92px, 0.48fr);
+  grid-template-areas: 'name summary counts' 'alias summary counts';
+  align-content: start;
+  column-gap: clamp(15px, 2vw, 30px);
+  align-items: start;
+  padding: 14px 0;
+}
+
+.lt-era-entry + .lt-era-entry {
+  border-top: 1px solid var(--lt-border-subtle);
+}
+
+.lt-era-entry h3 {
+  grid-area: name;
+  margin: 0;
+}
+
+.lt-era-entry h3 a {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 12px;
+  color: var(--lt-link);
+  text-decoration: none;
+}
+
+.lt-era-entry h3 strong {
+  font: 650 21px/1.4 var(--font-serif);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+}
+
+.lt-era-entry h3 a:hover strong {
+  color: var(--lt-ink);
+}
+
+.lt-era-entry h3 span,
+.lt-era-entry-counts,
+.lt-era-alias {
+  color: var(--lt-ink-secondary);
+  font: 400 14px/1.55 var(--font-sans);
+  font-variant-numeric: tabular-nums;
+}
+
+.lt-era-entry h3 span {
+  white-space: nowrap;
+}
+
+.lt-era-alias {
+  grid-area: alias;
+}
+.lt-era-entry-summary {
+  grid-area: summary;
+}
+.lt-era-entry-summary p {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.6;
+}
+.lt-era-entry-counts {
+  grid-area: counts;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 10px;
+  margin: 0;
+}
+.lt-era-entry-counts span {
+  white-space: nowrap;
+}
+.lt-era-entry-description summary {
+  color: var(--lt-link);
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.lt-era-entry-description:not([open]) summary span:nth-child(2),
+.lt-era-entry-description[open] summary span:first-child {
+  display: none;
+}
+
+.lt-era-entries.is-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 265px), 1fr));
+  gap: 12px;
+  padding-block: 10px;
+}
+
+.lt-era-entries.is-grid .lt-era-entry {
+  grid-template: 'name' auto 'alias' auto 'summary' 1fr 'counts' auto / minmax(0, 1fr);
+  padding: 14px 16px;
+  border: 1px solid var(--lt-border-subtle);
+  border-radius: 8px;
+  background: var(--lt-surface);
+}
+.is-grid .lt-era-entry-summary {
+  margin: 7px 0;
+}
+
+@media (min-width: 768px) {
+  .lt-era-entry-description[open] > summary {
+    display: none;
+  }
+}
+@media (max-width: 767px) {
+  .lt-era-index-tools {
+    gap: 4px 12px;
+  }
+  .lt-era-index-tools .lt-index-facet {
+    flex: 1;
+  }
+  .lt-era-index-group {
+    display: block;
+    padding-block: 0 8px;
+  }
+  .lt-era-index-group > h2 {
+    padding-block: 8px 1px;
+    font-size: 17px;
+  }
+  .lt-era-entry {
+    grid-template: 'name summary' auto 'alias summary' auto 'counts empty' auto / minmax(0, 1fr) auto;
+    position: relative;
+    align-items: center;
+    column-gap: 8px;
+    padding-block: 6px;
+  }
+  .lt-era-entry h3 a {
+    min-height: 44px;
+    align-items: center;
+  }
+  .lt-era-entry h3 strong {
+    font-size: 19px;
+  }
+  .lt-era-entry-counts {
+    font-size: 13px;
+  }
+  .lt-era-entry-description summary {
+    display: list-item;
+    min-width: 48px;
+    padding-block: 12px;
+    list-style-position: inside;
+  }
+  .lt-era-entries:not(.is-grid) .lt-era-entry-summary {
+    grid-column: 1 / -1;
+    grid-row: 4;
+  }
+  .lt-era-entries:not(.is-grid) .lt-era-entry h3 {
+    padding-inline-end: 44px;
+    grid-column: 1 / -1;
+  }
+  .lt-era-entry-description summary {
+    position: absolute;
+    inset: 6px 0 auto auto;
+  }
+  .lt-era-entry-description p {
+    padding-block: 6px;
+  }
+}

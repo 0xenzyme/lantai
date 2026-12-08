@@ -117,7 +117,19 @@
           "part": "卷009·汉纪一",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "项羽",
+            "personId": "xiang-yu"
+          },
+          {
+            "text": "韩广",
+            "personId": "han-guang"
+          }
+        ]
+      }
     },
     {
       "id": "zhu-han-guang",
@@ -143,7 +155,15 @@
           "part": "卷001·高帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "韩广",
+            "personId": "han-guang"
+          }
+        ]
+      }
     },
     {
       "id": "fan-han",
@@ -204,7 +224,15 @@
           "part": "卷001·高帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "樊哙",
+            "personId": "fan-kuai"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -267,6 +295,20 @@
       "work": "资治通鉴",
       "part": "卷011·汉纪三",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "韩广",
+      "personId": "han-guang"
+    },
+    {
+      "text": "刘邦",
+      "personId": "liu-bang"
+    },
+    {
+      "text": "樊哙",
+      "personId": "fan-kuai"
     }
   ]
 }

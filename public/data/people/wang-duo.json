@@ -225,7 +225,15 @@
           "part": "卷255·唐纪七十一",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "黄巢",
+            "personId": "huang-chao"
+          }
+        ]
+      }
     },
     {
       "id": "gaojibo",
@@ -289,5 +297,53 @@
       "part": "卷256·唐纪七十二",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "萧遘",
+      "personId": "xiao-gou"
+    },
+    {
+      "text": "孔纬",
+      "personId": "kong-wei"
+    },
+    {
+      "text": "黄巢",
+      "personId": "huang-chao"
+    },
+    {
+      "text": "郑畋",
+      "personId": "zheng-tian"
+    },
+    {
+      "text": "王抟",
+      "personId": "wang-tuan"
+    },
+    {
+      "text": "裴贽",
+      "personId": "pei-zhi"
+    },
+    {
+      "text": "王重荣",
+      "personId": "wang-zhongrong"
+    },
+    {
+      "text": "朱温",
+      "personId": "zhu-wen"
+    },
+    {
+      "text": "李克用",
+      "personId": "li-ke-yong"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "江陵",
+        "kind": "place",
+        "id": "jiangling",
+        "occurrence": 2
+      }
+    ]
+  }
 }

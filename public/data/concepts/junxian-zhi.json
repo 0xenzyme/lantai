@@ -1,4 +1,50 @@
 {
+  "proseLinks": {
+    "stance:ying-zheng": [
+      {
+        "text": "李斯",
+        "personId": "li-si"
+      }
+    ],
+    "stance:wang-wan": [
+      {
+        "text": "李斯",
+        "personId": "li-si"
+      }
+    ],
+    "body": [
+      {
+        "text": "王绾",
+        "personId": "wang-wan"
+      },
+      {
+        "text": "李斯",
+        "personId": "li-si"
+      },
+      {
+        "text": "秦始皇",
+        "personId": "ying-zheng"
+      },
+      {
+        "text": "七国之乱",
+        "kind": "event",
+        "id": "qiguo-zhi-luan"
+      }
+    ],
+    "step:0": [
+      {
+        "text": "李斯",
+        "personId": "li-si"
+      }
+    ],
+    "step:1": [
+      {
+        "text": "七国之乱",
+        "kind": "event",
+        "id": "qiguo-zhi-luan"
+      }
+    ]
+  },
   "id": "junxian-zhi",
   "status": "published",
   "name": "郡县制",
@@ -214,7 +260,26 @@
           "note": "廷尉議是。分天下為三十六郡，郡置守、尉、監",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "李斯",
+            "personId": "li-si"
+          },
+          {
+            "text": "郡县制",
+            "kind": "concept",
+            "id": "junxian-zhi"
+          }
+        ],
+        "result": [
+          {
+            "text": "李斯",
+            "personId": "li-si"
+          }
+        ]
+      }
     },
     {
       "id": "qin-yitong",
@@ -269,11 +334,31 @@
           "part": "卷七",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "秦王政",
+            "personId": "ying-zheng"
+          }
+        ]
+      }
     }
   ],
   "collectionRecords": [
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "杨坚",
+            "personId": "yang-jian"
+          },
+          {
+            "text": "赵匡胤",
+            "personId": "zhao-kuangyin"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "kai-guo-huang-di",
       "name": "开国皇帝",

@@ -1,4 +1,55 @@
 {
+  "proseLinks": {
+    "body": [
+      {
+        "text": "祖冲之",
+        "personId": "zu-chongzhi"
+      },
+      {
+        "text": "一行",
+        "personId": "yi-xing"
+      },
+      {
+        "text": "沈括",
+        "personId": "shen-kuo"
+      },
+      {
+        "text": "郭守敬",
+        "personId": "guo-shoujing"
+      },
+      {
+        "text": "徐光启",
+        "personId": "xu-guangqi"
+      },
+      {
+        "text": "梅文鼎",
+        "personId": "mei-wending"
+      },
+      {
+        "text": "李善兰",
+        "personId": "li-shanlan"
+      },
+      {
+        "text": "上海",
+        "kind": "place",
+        "id": "shanghai"
+      }
+    ],
+    "summary": [
+      {
+        "text": "郭守敬",
+        "personId": "guo-shoujing"
+      },
+      {
+        "text": "徐光启",
+        "personId": "xu-guangqi"
+      },
+      {
+        "text": "梅文鼎",
+        "personId": "mei-wending"
+      }
+    ]
+  },
   "id": "gudai-tianwen-shuxue",
   "status": "published",
   "name": "古代天文历算家",
@@ -131,7 +182,11 @@
       "activePlaces": [
         "nanjing"
       ],
-      "lane": ""
+      "lane": "",
+      "aliases": [
+        "祖冲之",
+        "祖文远"
+      ]
     },
     {
       "id": "yi-xing",
@@ -155,7 +210,12 @@
         "tang"
       ],
       "gender": "male",
-      "lane": ""
+      "lane": "",
+      "aliases": [
+        "一行",
+        "张遂",
+        "僧一行"
+      ]
     },
     {
       "id": "shen-kuo",
@@ -189,7 +249,28 @@
         "kaifeng",
         "zhenjiang"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "王安石",
+          "personId": "wang-anshi"
+        },
+        {
+          "text": "吴充",
+          "personId": "wu-chong"
+        },
+        {
+          "text": "蔡确",
+          "personId": "cai-que"
+        },
+        {
+          "text": "种谔",
+          "personId": "chong-e"
+        }
+      ],
+      "aliases": [
+        "沈存中"
+      ]
     },
     {
       "id": "guo-shoujing",
@@ -217,7 +298,22 @@
       "activePlaces": [
         "beijing"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "张文谦",
+          "personId": "zhang-wenqian"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "西夏",
+            "kind": "era",
+            "id": "xixia"
+          }
+        ]
+      }
     },
     {
       "id": "xu-guangqi",
@@ -250,7 +346,26 @@
         "beijing",
         "shanghai"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "利玛窦",
+          "personId": "li-madou"
+        },
+        {
+          "text": "温体仁",
+          "personId": "wen-tiren"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "上海",
+            "kind": "place",
+            "id": "shanghai"
+          }
+        ]
+      }
     },
     {
       "id": "mei-wending",
@@ -289,7 +404,34 @@
       "activePlaces": [
         "shanghai"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "曾国藩",
+          "personId": "zeng-guofan"
+        },
+        {
+          "text": "郭嵩焘",
+          "personId": "guo-songtao"
+        },
+        {
+          "text": "梅文鼎",
+          "personId": "mei-wending"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "上海",
+            "kind": "place",
+            "id": "shanghai"
+          }
+        ]
+      },
+      "aliases": [
+        "壬叔",
+        "秋纫"
+      ]
     }
   ],
   "resolvedRelations": [],
@@ -334,7 +476,15 @@
           "work": "百度百科：大明历",
           "kind": "database"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "祖冲之",
+            "personId": "zu-chongzhi"
+          }
+        ]
+      }
     },
     {
       "id": "dayan-li",
@@ -379,7 +529,19 @@
           "note": "改历所用的实测资料中，有浚仪岳台的日影和北极高度。",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "一行",
+            "personId": "yi-xing"
+          },
+          {
+            "text": "张说",
+            "personId": "zhang-shuo"
+          }
+        ]
+      }
     },
     {
       "id": "shoushi-li",
@@ -427,7 +589,19 @@
           "part": "卷一百八十五",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "郭守敬",
+            "personId": "guo-shoujing"
+          },
+          {
+            "text": "许衡",
+            "personId": "xu-heng"
+          }
+        ]
+      }
     }
   ]
 }

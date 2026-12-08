@@ -203,7 +203,15 @@
           "part": "卷五十八·志第四十八 艺文二",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "武三思",
+            "personId": "wu-sansi"
+          }
+        ]
+      }
     }
   ],
   "experiences": [
@@ -224,7 +232,16 @@
           "part": "卷92·列传第四十二 魏元忠",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      }
     },
     {
       "id": "ping-jingye",
@@ -264,7 +281,15 @@
           "part": "卷207",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "张说",
+            "personId": "zhang-shuo"
+          }
+        ]
+      }
     },
     {
       "id": "shenlong-xiang",
@@ -367,5 +392,40 @@
       "part": "卷208",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "娄师德",
+      "personId": "lou-shi-de"
+    },
+    {
+      "text": "唐休璟",
+      "personId": "tang-xiu-jing"
+    },
+    {
+      "text": "张说",
+      "personId": "zhang-shuo"
+    },
+    {
+      "text": "武三思",
+      "personId": "wu-sansi"
+    },
+    {
+      "text": "萧至忠",
+      "personId": "xiao-zhi-zhong"
+    },
+    {
+      "text": "狄仁杰",
+      "personId": "di-ren-jie"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

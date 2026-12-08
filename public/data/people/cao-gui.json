@@ -49,7 +49,15 @@
           "part": "卷07",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "鲁庄公",
+            "personId": "lu-zhuanggong"
+          }
+        ]
+      }
     },
     {
       "id": "caogui-changshao",
@@ -90,5 +98,20 @@
       "part": "卷09",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "鲁庄公",
+      "personId": "lu-zhuanggong"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "长勺之战",
+        "kind": "event",
+        "id": "changshao-zhizhan"
+      }
+    ]
+  }
 }

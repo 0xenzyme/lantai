@@ -190,7 +190,15 @@
           "part": "卷一百六十五·崔群",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "陆贽",
+            "personId": "lu-zhi"
+          }
+        ]
+      }
     },
     {
       "id": "zhongshu-sheren",
@@ -268,7 +276,15 @@
           "part": "卷二百四十一·唐纪五十七",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "皇甫镈",
+            "personId": "huangfu-bo"
+          }
+        ]
+      }
     },
     {
       "id": "xuzhou",
@@ -288,7 +304,17 @@
           "part": "卷二百四十二·唐纪五十八",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "徐州",
+            "kind": "place",
+            "id": "xuzhou",
+            "occurrence": 1
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -341,6 +367,20 @@
       "work": "资治通鉴",
       "part": "卷二百四十二·唐纪五十八",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "陆贽",
+      "personId": "lu-zhi"
+    },
+    {
+      "text": "皇甫镈",
+      "personId": "huangfu-bo"
+    },
+    {
+      "text": "裴度",
+      "personId": "pei-du"
     }
   ]
 }

@@ -1,4 +1,127 @@
 {
+  "proseLinks": {
+    "body": [
+      {
+        "text": "屈原",
+        "personId": "qu-yuan"
+      },
+      {
+        "text": "魏征",
+        "personId": "wei-zheng"
+      },
+      {
+        "text": "褚遂良",
+        "personId": "chu-sui-liang"
+      },
+      {
+        "text": "包拯",
+        "personId": "bao-zheng"
+      },
+      {
+        "text": "寇准",
+        "personId": "kou-zhun"
+      },
+      {
+        "text": "海瑞",
+        "personId": "hai-rui"
+      },
+      {
+        "text": "贞观之治",
+        "kind": "event",
+        "id": "zhenguan-zhizhi"
+      },
+      {
+        "text": "澶渊之盟",
+        "kind": "event",
+        "id": "chanyuan-zhimeng"
+      }
+    ],
+    "summary": [
+      {
+        "text": "魏征",
+        "personId": "wei-zheng"
+      },
+      {
+        "text": "褚遂良",
+        "personId": "chu-sui-liang"
+      },
+      {
+        "text": "海瑞",
+        "personId": "hai-rui"
+      }
+    ],
+    "listBasis": [
+      {
+        "text": "屈原",
+        "personId": "qu-yuan"
+      },
+      {
+        "text": "魏征",
+        "personId": "wei-zheng"
+      },
+      {
+        "text": "褚遂良",
+        "personId": "chu-sui-liang"
+      },
+      {
+        "text": "包拯",
+        "personId": "bao-zheng"
+      },
+      {
+        "text": "寇准",
+        "personId": "kou-zhun"
+      },
+      {
+        "text": "海瑞",
+        "personId": "hai-rui"
+      }
+    ],
+    "member:li-shimin": [
+      {
+        "text": "唐太宗",
+        "personId": "li-shimin"
+      },
+      {
+        "text": "魏征",
+        "personId": "wei-zheng"
+      }
+    ],
+    "member:li-zhi": [
+      {
+        "text": "唐高宗",
+        "personId": "li-zhi"
+      },
+      {
+        "text": "褚遂良",
+        "personId": "chu-sui-liang"
+      }
+    ],
+    "member:zhao-hen": [
+      {
+        "text": "宋真宗",
+        "personId": "zhao-hen"
+      },
+      {
+        "text": "寇准",
+        "personId": "kou-zhun"
+      },
+      {
+        "text": "澶渊之盟",
+        "kind": "event",
+        "id": "chanyuan-zhimeng"
+      }
+    ],
+    "member:zhao-zhen": [
+      {
+        "text": "宋仁宗",
+        "personId": "zhao-zhen"
+      },
+      {
+        "text": "包拯",
+        "personId": "bao-zheng"
+      }
+    ]
+  },
   "id": "lidai-jianchen",
   "status": "published",
   "name": "历代谏臣",
@@ -191,7 +314,17 @@
         "chu"
       ],
       "gender": "unknown",
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "张仪",
+          "personId": "zhang-yi"
+        }
+      ],
+      "aliases": [
+        "屈原",
+        "正则"
+      ]
     },
     {
       "id": "wei-zheng",
@@ -220,7 +353,36 @@
         "luoyang",
         "changan"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "隐太子李建成",
+          "personId": "li-jian-cheng"
+        },
+        {
+          "text": "李世民",
+          "personId": "li-shimin"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          },
+          {
+            "text": "玄武门之变",
+            "kind": "event",
+            "id": "xuanwu-zhibian"
+          }
+        ]
+      },
+      "aliases": [
+        "魏征",
+        "魏玄成",
+        "郑国公"
+      ]
     },
     {
       "id": "chu-sui-liang",
@@ -249,7 +411,50 @@
         "tang"
       ],
       "gender": "male",
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "魏征",
+          "personId": "wei-zheng"
+        },
+        {
+          "text": "刘洎",
+          "personId": "liu-ji-xiang"
+        },
+        {
+          "text": "长孙无忌",
+          "personId": "zhangsun-wu-ji"
+        },
+        {
+          "text": "房玄龄",
+          "personId": "fang-xuan-ling"
+        },
+        {
+          "text": "李勣",
+          "personId": "xu-shi-ji"
+        },
+        {
+          "text": "许敬宗",
+          "personId": "xu-jingzong"
+        },
+        {
+          "text": "李义府",
+          "personId": "li-yi-fu"
+        },
+        {
+          "text": "韩瑗",
+          "personId": "han-yuan"
+        },
+        {
+          "text": "来济",
+          "personId": "lai-ji"
+        }
+      ],
+      "aliases": [
+        "褚遂良",
+        "褚登善",
+        "褚河南"
+      ]
     },
     {
       "id": "bao-zheng",
@@ -277,7 +482,20 @@
         "song"
       ],
       "gender": "male",
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "欧阳修",
+          "personId": "ou-yangxiu"
+        }
+      ],
+      "aliases": [
+        "包拯",
+        "包希仁",
+        "包待制",
+        "包孝肃",
+        "包青天"
+      ]
     },
     {
       "id": "kou-zhun",
@@ -305,7 +523,36 @@
         "song"
       ],
       "gender": "male",
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "萧太后",
+          "personId": "xiao-chuo"
+        },
+        {
+          "text": "王钦若",
+          "personId": "wang-qinruo"
+        },
+        {
+          "text": "丁谓",
+          "personId": "ding-wei"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "成都",
+            "kind": "place",
+            "id": "chengdu"
+          }
+        ]
+      },
+      "aliases": [
+        "寇准",
+        "寇平仲",
+        "寇莱公",
+        "寇忠愍"
+      ]
     },
     {
       "id": "hai-rui",
@@ -362,7 +609,54 @@
         "chu"
       ],
       "gender": "male",
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "楚威王",
+          "personId": "chu-weiwang"
+        },
+        {
+          "text": "张仪",
+          "personId": "zhang-yi"
+        },
+        {
+          "text": "陈轸",
+          "personId": "chen-zhen"
+        },
+        {
+          "text": "苏秦",
+          "personId": "su-qin"
+        },
+        {
+          "text": "屈原",
+          "personId": "qu-yuan"
+        },
+        {
+          "text": "秦昭王",
+          "personId": "ying-ji"
+        },
+        {
+          "text": "顷襄王",
+          "personId": "chu-qingxiangwang"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "函谷关",
+            "kind": "place",
+            "id": "hanguguan"
+          },
+          {
+            "text": "咸阳",
+            "kind": "place",
+            "id": "xianyang"
+          }
+        ]
+      },
+      "aliases": [
+        "楚怀王"
+      ]
     },
     {
       "id": "li-shimin",
@@ -393,7 +687,113 @@
         "luoyang",
         "xingyang"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "唐高祖李渊",
+          "personId": "li-yuan"
+        },
+        {
+          "text": "窦建德",
+          "personId": "dou-jian-de"
+        },
+        {
+          "text": "王世充",
+          "personId": "wang-shichong"
+        },
+        {
+          "text": "李建成",
+          "personId": "li-jian-cheng"
+        },
+        {
+          "text": "李元吉",
+          "personId": "li-yuan-ji"
+        },
+        {
+          "text": "长孙无忌",
+          "personId": "zhangsun-wu-ji"
+        },
+        {
+          "text": "尉迟敬德",
+          "personId": "yu-chi-gong"
+        },
+        {
+          "text": "房玄龄",
+          "personId": "fang-xuan-ling"
+        },
+        {
+          "text": "杜如晦",
+          "personId": "du-ru-hui"
+        },
+        {
+          "text": "颉利可汗",
+          "personId": "jie-li"
+        },
+        {
+          "text": "李靖",
+          "personId": "li-jing"
+        },
+        {
+          "text": "文成公主",
+          "personId": "wen-cheng-gongzhu"
+        },
+        {
+          "text": "松赞干布",
+          "personId": "songzan-ganbu"
+        },
+        {
+          "text": "李承乾",
+          "personId": "li-cheng-qian"
+        },
+        {
+          "text": "李泰",
+          "personId": "li-tai"
+        },
+        {
+          "text": "李治",
+          "personId": "li-zhi"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "晋阳起兵",
+            "kind": "event",
+            "id": "jinyang-qibing"
+          },
+          {
+            "text": "唐朝建立",
+            "kind": "event",
+            "id": "tang-jian-guo"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          },
+          {
+            "text": "玄武门之变",
+            "kind": "event",
+            "id": "xuanwu-zhibian"
+          },
+          {
+            "text": "贞观之治",
+            "kind": "event",
+            "id": "zhenguan-zhizhi"
+          },
+          {
+            "text": "租庸调",
+            "kind": "concept",
+            "id": "zuyongdiao-liangshui"
+          }
+        ]
+      },
+      "aliases": [
+        "李世民",
+        "唐太宗",
+        "秦王",
+        "天可汗"
+      ]
     },
     {
       "id": "li-zhi",
@@ -421,7 +821,81 @@
         "tang"
       ],
       "gender": "male",
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "李世民",
+          "personId": "li-shimin"
+        },
+        {
+          "text": "长孙无忌",
+          "personId": "zhangsun-wu-ji"
+        },
+        {
+          "text": "褚遂良",
+          "personId": "chu-sui-liang"
+        },
+        {
+          "text": "李勣",
+          "personId": "xu-shi-ji"
+        },
+        {
+          "text": "许敬宗",
+          "personId": "xu-jingzong"
+        },
+        {
+          "text": "李义府",
+          "personId": "li-yi-fu"
+        },
+        {
+          "text": "韩瑗",
+          "personId": "han-yuan"
+        },
+        {
+          "text": "来济",
+          "personId": "lai-ji"
+        },
+        {
+          "text": "苏定方",
+          "personId": "su-ding-fang"
+        },
+        {
+          "text": "刘仁轨",
+          "personId": "liu-ren-gui"
+        },
+        {
+          "text": "裴行俭",
+          "personId": "pei-xing-jian"
+        },
+        {
+          "text": "沙钵罗可汗",
+          "personId": "a-shi-na-he-lu"
+        },
+        {
+          "text": "李显",
+          "personId": "li-xian"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "废王立武",
+            "kind": "event",
+            "id": "fei-wang-li-wu"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      },
+      "aliases": [
+        "李治",
+        "李为善",
+        "唐高宗",
+        "天皇"
+      ]
     },
     {
       "id": "zhao-hen",
@@ -447,7 +921,73 @@
         "song"
       ],
       "gender": "male",
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "宋太宗",
+          "personId": "zhao-guangyi"
+        },
+        {
+          "text": "李沆",
+          "personId": "li-hang"
+        },
+        {
+          "text": "吕蒙正",
+          "personId": "lv-mengzheng"
+        },
+        {
+          "text": "张齐贤",
+          "personId": "zhang-qixian"
+        },
+        {
+          "text": "向敏中",
+          "personId": "xiang-minzhong"
+        },
+        {
+          "text": "王钦若",
+          "personId": "wang-qinruo"
+        },
+        {
+          "text": "寇准",
+          "personId": "kou-zhun"
+        },
+        {
+          "text": "高琼",
+          "personId": "gao-qiong"
+        },
+        {
+          "text": "王旦",
+          "personId": "wang-dan"
+        },
+        {
+          "text": "丁谓",
+          "personId": "ding-wei"
+        },
+        {
+          "text": "李迪",
+          "personId": "li-di"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "澶渊之盟",
+            "kind": "event",
+            "id": "chanyuan-zhimeng"
+          },
+          {
+            "text": "泰山封禅",
+            "kind": "event",
+            "id": "fengshan-taishan"
+          }
+        ]
+      },
+      "aliases": [
+        "宋真宗",
+        "德昌",
+        "元休",
+        "元侃"
+      ]
     },
     {
       "id": "zhao-zhen",
@@ -479,7 +1019,69 @@
       "activePlaces": [
         "kaifeng"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "宋真宗",
+          "personId": "zhao-hen"
+        },
+        {
+          "text": "吕夷简",
+          "personId": "lv-yijian"
+        },
+        {
+          "text": "范仲淹",
+          "personId": "fan-zhongyan"
+        },
+        {
+          "text": "欧阳修",
+          "personId": "ou-yangxiu"
+        },
+        {
+          "text": "蔡襄",
+          "personId": "cai-xiang"
+        },
+        {
+          "text": "李元昊",
+          "personId": "li-yuanhao"
+        },
+        {
+          "text": "韩琦",
+          "personId": "han-qi"
+        },
+        {
+          "text": "富弼",
+          "personId": "fu-bi"
+        },
+        {
+          "text": "包拯",
+          "personId": "bao-zheng"
+        },
+        {
+          "text": "宋英宗",
+          "personId": "zhao-shu"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "益州交子务",
+            "kind": "concept",
+            "id": "jiaozi-baiyin"
+          },
+          {
+            "text": "西夏",
+            "kind": "era",
+            "id": "xixia"
+          }
+        ]
+      },
+      "aliases": [
+        "赵祯",
+        "宋仁宗",
+        "赵受益",
+        "仁宗皇帝"
+      ]
     },
     {
       "id": "zhu-houcong",
@@ -504,7 +1106,49 @@
         "ming"
       ],
       "gender": "male",
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "杨廷和",
+          "personId": "yang-tinghe"
+        },
+        {
+          "text": "张璁",
+          "personId": "zhang-cong"
+        },
+        {
+          "text": "桂萼",
+          "personId": "gui-e"
+        },
+        {
+          "text": "杨一清",
+          "personId": "yang-yiqing"
+        },
+        {
+          "text": "杨慎",
+          "personId": "yang-shen"
+        },
+        {
+          "text": "邵元节",
+          "personId": "shao-yuanjie"
+        },
+        {
+          "text": "陶仲文",
+          "personId": "tao-zhongwen"
+        },
+        {
+          "text": "夏言",
+          "personId": "xia-yan"
+        },
+        {
+          "text": "严嵩",
+          "personId": "yan-song"
+        },
+        {
+          "text": "海瑞",
+          "personId": "hai-rui"
+        }
+      ]
     }
   ],
   "resolvedRelations": [
@@ -663,7 +1307,16 @@
           "part": "卷一百九十二至一百九十九",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "唐朝",
+            "kind": "era",
+            "id": "tang"
+          }
+        ]
+      }
     }
   ]
 }

@@ -214,7 +214,15 @@
           "part": "卷105·晋纪二十七·太元八年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "前秦苻坚",
+            "personId": "fu-jian"
+          }
+        ]
+      }
     },
     {
       "id": "sima-yao-death",
@@ -263,5 +271,37 @@
       "part": "卷108·晋纪三十",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "王彪之",
+      "personId": "wang-biaozhi"
+    },
+    {
+      "text": "谢安",
+      "personId": "xie-an"
+    },
+    {
+      "text": "前秦苻坚",
+      "personId": "fu-jian"
+    },
+    {
+      "text": "司马道子",
+      "personId": "sima-daozi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "寿春",
+        "kind": "place",
+        "id": "shouchun"
+      },
+      {
+        "text": "东晋",
+        "kind": "era",
+        "id": "eastern-jin"
+      }
+    ]
+  }
 }

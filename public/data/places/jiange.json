@@ -17,6 +17,15 @@
   "dynasties": [
     "three-kingdoms"
   ],
+  "proseLinks": {
+    "summary": [
+      {
+        "text": "成都",
+        "kind": "place",
+        "id": "chengdu"
+      }
+    ]
+  },
   "contractVersion": 1,
   "eraRoles": [
     {
@@ -93,7 +102,82 @@
           "part": "卷七十八",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "司马昭",
+            "personId": "sima-zhao"
+          },
+          {
+            "text": "钟会",
+            "personId": "zhong-hui"
+          },
+          {
+            "text": "邓艾",
+            "personId": "deng-ai"
+          },
+          {
+            "text": "姜维",
+            "personId": "jiang-wei"
+          },
+          {
+            "text": "刘禅",
+            "personId": "liu-shan"
+          },
+          {
+            "text": "谯周",
+            "personId": "qiao-zhou"
+          },
+          {
+            "text": "汉中",
+            "kind": "place",
+            "id": "hanzhong"
+          },
+          {
+            "text": "剑阁",
+            "kind": "place",
+            "id": "jiange"
+          },
+          {
+            "text": "成都",
+            "kind": "place",
+            "id": "chengdu"
+          }
+        ],
+        "result": [
+          {
+            "text": "钟会",
+            "personId": "zhong-hui"
+          },
+          {
+            "text": "姜维",
+            "personId": "jiang-wei"
+          },
+          {
+            "text": "邓艾",
+            "personId": "deng-ai"
+          },
+          {
+            "text": "刘禅",
+            "personId": "liu-shan"
+          },
+          {
+            "text": "谯周",
+            "personId": "qiao-zhou"
+          },
+          {
+            "text": "剑阁",
+            "kind": "place",
+            "id": "jiange"
+          },
+          {
+            "text": "成都",
+            "kind": "place",
+            "id": "chengdu"
+          }
+        ]
+      }
     },
     {
       "id": "zhonghui-dengai-mieshu",
@@ -160,7 +244,52 @@
           "part": "魏书·钟会传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "钟会",
+            "personId": "zhong-hui"
+          },
+          {
+            "text": "邓艾",
+            "personId": "deng-ai"
+          },
+          {
+            "text": "姜维",
+            "personId": "jiang-wei"
+          },
+          {
+            "text": "刘禅",
+            "personId": "liu-shan"
+          },
+          {
+            "text": "剑阁",
+            "kind": "place",
+            "id": "jiange"
+          },
+          {
+            "text": "成都",
+            "kind": "place",
+            "id": "chengdu"
+          }
+        ],
+        "result": [
+          {
+            "text": "邓艾",
+            "personId": "deng-ai"
+          },
+          {
+            "text": "刘禅",
+            "personId": "liu-shan"
+          },
+          {
+            "text": "成都",
+            "kind": "place",
+            "id": "chengdu"
+          }
+        ]
+      }
     }
   ],
   "people": [
@@ -189,6 +318,16 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "three-kingdoms",
+        "western-jin"
+      ],
+      "aliases": [
+        "曹奂",
+        "曹景明",
+        "陈留王",
+        "曹璜"
+      ],
       "roles": [
         "event",
         "experience"
@@ -226,6 +365,14 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "eastern-han",
+        "three-kingdoms"
+      ],
+      "aliases": [
+        "邓艾",
+        "邓士载"
+      ],
       "roles": [
         "event",
         "experience"
@@ -260,6 +407,14 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "eastern-han",
+        "three-kingdoms"
+      ],
+      "aliases": [
+        "姜维",
+        "姜伯约"
+      ],
       "roles": [
         "event",
         "experience"
@@ -299,6 +454,16 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "eastern-han",
+        "three-kingdoms",
+        "western-jin"
+      ],
+      "aliases": [
+        "刘禅",
+        "刘公嗣",
+        "安乐公"
+      ],
       "roles": [
         "event",
         "experience"
@@ -332,6 +497,14 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "three-kingdoms",
+        "western-jin"
+      ],
+      "aliases": [
+        "谯周",
+        "谯允南"
+      ],
       "roles": [
         "event",
         "experience"
@@ -373,6 +546,17 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "eastern-han",
+        "three-kingdoms",
+        "western-jin"
+      ],
+      "aliases": [
+        "司马昭",
+        "司马子上",
+        "晋文帝",
+        "司马文王"
+      ],
       "roles": [
         "event",
         "experience"
@@ -408,6 +592,13 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "three-kingdoms"
+      ],
+      "aliases": [
+        "张翼",
+        "张伯恭"
+      ],
       "roles": [
         "experience",
         "active"
@@ -448,6 +639,13 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "three-kingdoms"
+      ],
+      "aliases": [
+        "钟会",
+        "钟士季"
+      ],
       "roles": [
         "event",
         "experience",
@@ -461,9 +659,19 @@
   "collectionRecords": [],
   "eraBreakdown": [
     {
+      "eraId": "eastern-han",
+      "eraName": "东汉",
+      "eventCount": 0
+    },
+    {
       "eraId": "three-kingdoms",
       "eraName": "三国",
       "eventCount": 2
+    },
+    {
+      "eraId": "western-jin",
+      "eraName": "西晋",
+      "eventCount": 0
     }
   ]
 }

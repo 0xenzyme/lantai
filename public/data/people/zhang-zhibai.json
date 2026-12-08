@@ -173,7 +173,15 @@
           "part": "卷三百一十·列传第六十九·张知白",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王曾",
+            "personId": "wang-zeng"
+          }
+        ]
+      }
     },
     {
       "id": "zhang-zhibai-shumi",
@@ -213,7 +221,15 @@
           "part": "卷三百一十·列传第六十九·张知白",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王曾",
+            "personId": "wang-zeng"
+          }
+        ]
+      }
     },
     {
       "id": "zhang-zhibai-shishi",
@@ -252,5 +268,36 @@
       "part": "卷九·仁宗本纪一",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "王曾",
+      "personId": "wang-zeng"
+    },
+    {
+      "text": "王钦若",
+      "personId": "wang-qinruo"
+    },
+    {
+      "text": "丁谓",
+      "personId": "ding-wei"
+    },
+    {
+      "text": "李迪",
+      "personId": "li-di"
+    },
+    {
+      "text": "杜衍",
+      "personId": "du-yan"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "国子监",
+        "kind": "concept",
+        "id": "shuyuan-taixue"
+      }
+    ]
+  }
 }

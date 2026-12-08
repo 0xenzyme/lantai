@@ -51,7 +51,20 @@
           "part": "太宗纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "汪世显",
+            "personId": "wang-shixian"
+          },
+          {
+            "text": "成都",
+            "kind": "place",
+            "id": "chengdu"
+          }
+        ]
+      }
     },
     {
       "id": "gong-shimen",
@@ -66,7 +79,15 @@
           "part": "太宗纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "汪世显",
+            "personId": "wang-shixian"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -75,5 +96,20 @@
       "part": "太宗纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "汪世显",
+      "personId": "wang-shixian"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "成都",
+        "kind": "place",
+        "id": "chengdu"
+      }
+    ]
+  }
 }

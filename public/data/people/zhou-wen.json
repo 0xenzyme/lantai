@@ -81,7 +81,16 @@
           "part": "卷007",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "荥阳",
+            "kind": "place",
+            "id": "xingyang"
+          }
+        ]
+      }
     },
     {
       "id": "zhi-xi-po-jun",
@@ -107,7 +116,15 @@
           "part": "卷031·陈胜项籍传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "章邯",
+            "personId": "zhang-han"
+          }
+        ]
+      }
     },
     {
       "id": "caoyang-mianchi-zijing",
@@ -133,7 +150,15 @@
           "part": "卷008",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "章邯",
+            "personId": "zhang-han"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -161,6 +186,16 @@
       "work": "资治通鉴",
       "part": "卷008",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "陈胜",
+      "personId": "chen-sheng"
+    },
+    {
+      "text": "章邯",
+      "personId": "zhang-han"
     }
   ]
 }

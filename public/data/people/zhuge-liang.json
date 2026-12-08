@@ -564,7 +564,15 @@
           "part": "蜀书·诸葛亮传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王朗",
+            "personId": "wang-lang"
+          }
+        ]
+      }
     },
     {
       "id": "zhuge-liang-ji",
@@ -618,7 +626,19 @@
           "part": "卷六十五·汉纪五十七",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "徐庶",
+            "personId": "xu-shu"
+          },
+          {
+            "text": "曹操",
+            "personId": "cao-cao"
+          }
+        ]
+      }
     },
     {
       "id": "chibi-zhizhan",
@@ -632,7 +652,24 @@
           "part": "蜀书·诸葛亮传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "周瑜",
+            "personId": "zhou-yu"
+          },
+          {
+            "text": "鲁肃",
+            "personId": "lu-su"
+          },
+          {
+            "text": "赤壁",
+            "kind": "place",
+            "id": "chibi"
+          }
+        ]
+      }
     },
     {
       "id": "baidi-tuogu",
@@ -651,7 +688,15 @@
           "part": "蜀书·李严传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李严",
+            "personId": "li-yan-shu"
+          }
+        ]
+      }
     },
     {
       "id": "zhuge-liang-nanzheng",
@@ -670,7 +715,16 @@
           "part": "蜀书·后主传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "成都",
+            "kind": "place",
+            "id": "chengdu"
+          }
+        ]
+      }
     },
     {
       "id": "zhuge-liang-beifa",
@@ -684,7 +738,20 @@
           "part": "蜀书·诸葛亮传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "张郃",
+            "personId": "zhang-he"
+          },
+          {
+            "text": "汉中",
+            "kind": "place",
+            "id": "hanzhong"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -723,5 +790,79 @@
       "part": "卷三十五·志第三十·经籍四",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "徐庶",
+      "personId": "xu-shu"
+    },
+    {
+      "text": "曹操",
+      "personId": "cao-cao"
+    },
+    {
+      "text": "孙权",
+      "personId": "sun-quan"
+    },
+    {
+      "text": "关羽",
+      "personId": "guan-yu"
+    },
+    {
+      "text": "张飞",
+      "personId": "zhang-fei"
+    },
+    {
+      "text": "周瑜",
+      "personId": "zhou-yu"
+    },
+    {
+      "text": "鲁肃",
+      "personId": "lu-su"
+    },
+    {
+      "text": "赵云",
+      "personId": "zhao-yun"
+    },
+    {
+      "text": "李严",
+      "personId": "li-yan-shu"
+    },
+    {
+      "text": "邓芝",
+      "personId": "deng-zhi"
+    },
+    {
+      "text": "张郃",
+      "personId": "zhang-he"
+    },
+    {
+      "text": "司马宣王",
+      "personId": "sima-yi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "襄阳",
+        "kind": "place",
+        "id": "xiangyang"
+      },
+      {
+        "text": "赤壁",
+        "kind": "place",
+        "id": "chibi"
+      },
+      {
+        "text": "成都",
+        "kind": "place",
+        "id": "chengdu"
+      },
+      {
+        "text": "汉中",
+        "kind": "place",
+        "id": "hanzhong"
+      }
+    ]
+  }
 }

@@ -146,7 +146,15 @@
           "part": "刘健传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "徐溥",
+            "personId": "xu-pu"
+          }
+        ]
+      }
     },
     {
       "id": "hongzhi-shiba-guming",
@@ -165,7 +173,19 @@
           "part": "孝宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李东阳",
+            "personId": "li-dongyang"
+          },
+          {
+            "text": "谢迁",
+            "personId": "xie-qian"
+          }
+        ]
+      }
     },
     {
       "id": "zhengde-yuannian-zhishi",
@@ -222,5 +242,36 @@
       "part": "武宗本纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "徐溥",
+      "personId": "xu-pu"
+    },
+    {
+      "text": "李东阳",
+      "personId": "li-dongyang"
+    },
+    {
+      "text": "谢迁",
+      "personId": "xie-qian"
+    },
+    {
+      "text": "刘瑾",
+      "personId": "liu-jin"
+    },
+    {
+      "text": "焦芳",
+      "personId": "jiao-fang"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

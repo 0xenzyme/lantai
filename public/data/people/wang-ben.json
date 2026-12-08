@@ -133,7 +133,15 @@
           "part": "卷007·秦纪二",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王翦",
+            "personId": "wang-jian"
+          }
+        ]
+      }
     },
     {
       "id": "guan-daliang-mie-wei",
@@ -198,7 +206,16 @@
           "part": "卷007·秦纪二",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "临淄",
+            "kind": "place",
+            "id": "linzi"
+          }
+        ]
+      }
     },
     {
       "id": "langya-keshi",
@@ -218,7 +235,19 @@
           "part": "卷007·秦纪二",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "武城侯",
+            "personId": "wang-li"
+          },
+          {
+            "text": "王绾",
+            "personId": "wang-wan"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -237,5 +266,41 @@
       "part": "卷007·秦纪二",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "王翦",
+      "personId": "wang-jian"
+    },
+    {
+      "text": "秦始皇",
+      "personId": "ying-zheng"
+    },
+    {
+      "text": "李信",
+      "personId": "li-xin"
+    },
+    {
+      "text": "武城侯",
+      "personId": "wang-li"
+    },
+    {
+      "text": "王绾",
+      "personId": "wang-wan"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "临淄",
+        "kind": "place",
+        "id": "linzi"
+      },
+      {
+        "text": "巨鹿",
+        "kind": "place",
+        "id": "julu"
+      }
+    ]
+  }
 }

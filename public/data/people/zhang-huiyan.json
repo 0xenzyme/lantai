@@ -89,7 +89,15 @@
           "part": "卷482·儒林传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "洪亮吉",
+            "personId": "hong-liangji"
+          }
+        ]
+      }
     },
     {
       "id": "zhang-huiyan-bianxiu",
@@ -117,7 +125,15 @@
           "part": "卷482·儒林传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "阮元",
+            "personId": "ruan-yuan"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -125,6 +141,16 @@
       "work": "清史稿",
       "part": "卷482·儒林传三·张惠言",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "洪亮吉",
+      "personId": "hong-liangji"
+    },
+    {
+      "text": "阮元",
+      "personId": "ruan-yuan"
     }
   ]
 }

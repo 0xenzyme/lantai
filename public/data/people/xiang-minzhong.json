@@ -150,7 +150,15 @@
           "part": "卷二百八十二·向敏中传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "寇准",
+            "personId": "kou-zhun"
+          }
+        ]
+      }
     },
     {
       "id": "xiang-minzhong-wanren",
@@ -184,5 +192,33 @@
       "part": "卷三十八·向敏中传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "宋太宗",
+      "personId": "zhao-guangyi"
+    },
+    {
+      "text": "宋真宗",
+      "personId": "zhao-hen"
+    },
+    {
+      "text": "寇准",
+      "personId": "kou-zhun"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "成都",
+        "kind": "place",
+        "id": "chengdu"
+      },
+      {
+        "text": "西夏",
+        "kind": "era",
+        "id": "xixia"
+      }
+    ]
+  }
 }

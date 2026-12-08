@@ -184,7 +184,16 @@
           "part": "卷四百五十一·张世杰传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "临安",
+            "kind": "place",
+            "id": "hangzhou"
+          }
+        ]
+      }
     },
     {
       "id": "zhang-shijie-hujia",
@@ -199,7 +208,25 @@
           "part": "卷四百五十一·张世杰传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "陆秀夫",
+            "personId": "lu-xiufu"
+          },
+          {
+            "text": "临安",
+            "kind": "place",
+            "id": "hangzhou"
+          },
+          {
+            "text": "福州",
+            "kind": "place",
+            "id": "fuzhou"
+          }
+        ]
+      }
     },
     {
       "id": "yashan-zhizhan",
@@ -213,7 +240,20 @@
           "part": "卷四百五十一·张世杰传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "张弘范",
+            "personId": "zhang-hongfan"
+          },
+          {
+            "text": "崖山",
+            "kind": "place",
+            "id": "yashan"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -232,5 +272,42 @@
       "part": "卷一百八十至卷一百八十四",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "忽必烈",
+      "personId": "hu-bi-lie"
+    },
+    {
+      "text": "陆秀夫",
+      "personId": "lu-xiufu"
+    },
+    {
+      "text": "赵昰",
+      "personId": "zhao-shi"
+    },
+    {
+      "text": "张弘范",
+      "personId": "zhang-hongfan"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "临安",
+        "kind": "place",
+        "id": "hangzhou"
+      },
+      {
+        "text": "福州",
+        "kind": "place",
+        "id": "fuzhou"
+      },
+      {
+        "text": "崖山",
+        "kind": "place",
+        "id": "yashan"
+      }
+    ]
+  }
 }

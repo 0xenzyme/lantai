@@ -2,8 +2,10 @@ import { pageBanner } from './banner';
 import { WORK_KIND_NAMES } from './collection';
 import { escapeHtml } from './escape';
 import {
+  linkedProse,
   accuracyNote,
   entityLink,
+  linkedBiography,
   eventDates,
   expandableSources,
   lifeDates,
@@ -15,7 +17,7 @@ import { categoryName, eventRecords, loadPerson, polityName, type SiteLibrary } 
 import { directoryFallback } from './context';
 import { formatEventRange, formatYear } from './format';
 import { icon, type IconId } from './icons';
-import { renderPersonLocalGraph } from './person-relation-graph';
+import { RELATION_TYPE_NAMES, renderPersonLocalGraph } from './person-relation-graph';
 import type { EventRecord, PersonDetail, PersonExperience } from '../types';
 
 function timelineUrl(person: PersonDetail): string | null {
@@ -91,7 +93,7 @@ function relationList(person: PersonDetail, library: SiteLibrary): string {
       const topics = relation.topicIds.map(
         (id) => library.catalog?.topics.find((topic) => topic.id === id)?.title ?? id,
       );
-      return `<li><div class="lt-person-relation-heading"><span class="lt-person-relation-monogram" ${other?.id ? `data-person-image="${escapeHtml(other.id)}" data-person-image-size="400"` : ''} aria-hidden="true">${escapeHtml(otherName.slice(0, 1))}</span><div class="lt-person-relation-copy">${other ? entityLink('person', other.id, otherName, 'lt-person-relation-name') : `<span class="lt-person-relation-name">${escapeHtml(otherName)}</span>`}<span class="lt-relation-type">${escapeHtml(relation.type)} · ${escapeHtml(direction)}</span></div></div>${relation.since !== undefined ? `<span class="lt-data lt-person-relation-since">${formatYear(relation.since)}</span>` : ''}${relation.notes
+      return `<li data-relation-person="${escapeHtml(otherId)}" data-relation-type="${escapeHtml(relation.type)}" data-person-name="${escapeHtml(other?.name || otherId)}" data-person-display="${escapeHtml(otherName)}" data-person-aliases="${escapeHtml(JSON.stringify(other?.aliases ?? []))}"><div class="lt-person-relation-heading"><span class="lt-person-relation-monogram" ${other?.id ? `data-person-image="${escapeHtml(other.id)}" data-person-image-size="400"` : ''} aria-hidden="true">${escapeHtml(otherName.slice(0, 1))}</span><div class="lt-person-relation-copy">${other ? entityLink('person', other.id, otherName, 'lt-person-relation-name') : `<span class="lt-person-relation-name">${escapeHtml(otherName)}</span>`}<span class="lt-relation-type">${escapeHtml(RELATION_TYPE_NAMES[relation.type] ?? relation.type)}<span class="lt-relation-direction"> · ${escapeHtml(direction)}</span></span></div></div>${relation.since !== undefined ? `<span class="lt-data lt-person-relation-since">${formatYear(relation.since)}</span>` : ''}${relation.notes
         .filter((note) => note.trim())
         .map((note) => `<p class="lt-person-relation-note">${escapeHtml(note)}</p>`)
         .join('')}${topics.length ? `<small>来源专题：${escapeHtml(topics.join('、'))}</small>` : ''}</li>`;
@@ -99,7 +101,7 @@ function relationList(person: PersonDetail, library: SiteLibrary): string {
     .join('');
 }
 
-/** bio 只写正文段落，按空行分段；这里不渲染 Markdown，每段原样转义成一个 <p>。 */
+/** bio 只写正文段落，按空行分段；这里不渲染 Markdown，保留正文的分段。 */
 export function bioParagraphs(bio: string | undefined): string[] {
   return (bio ?? '')
     .split(/\n\s*\n/)
@@ -107,15 +109,15 @@ export function bioParagraphs(bio: string | undefined): string[] {
     .filter(Boolean);
 }
 
-function bioHtml(bio: string | undefined): string {
-  const paragraphs = bioParagraphs(bio);
+function bioHtml(person: PersonDetail): string {
+  const paragraphs = linkedBiography(person, bioParagraphs(person.bio));
   if (!paragraphs.length) return '<p class="lt-prose">详细生平尚未整理。</p>';
-  return `<div class="lt-person-bio">${paragraphs.map((text) => `<p class="lt-prose">${escapeHtml(text)}</p>`).join('')}</div>`;
+  return `<div class="lt-person-bio">${paragraphs.map((text) => `<p class="lt-prose">${text}</p>`).join('')}</div>`;
 }
 
 function experienceItem(item: PersonExperience): string {
   const dated = item.year !== undefined && item.yearAccuracy !== 'unknown';
-  return `<li><div class="lt-experience-year">${dated ? formatEventRange(item) : '年份待考'}</div><div class="lt-person-experience-copy"><h3>${escapeHtml(item.label)}</h3>${item.place ? `<p class="lt-data lt-person-experience-place">${escapeHtml(item.place)}</p>` : ''}<p class="lt-person-experience-note">${escapeHtml(item.note)}</p>${accuracyNote(item.yearAccuracy, item.yearNote)}${accuracyNote(item.endYearAccuracy, item.endYearNote, '结束')}${item.event ? entityLink('event', item.event, '相关公共事件', 'lt-person-event-link') : ''}${expandableSources(item.sources)}</div></li>`;
+  return `<li><div class="lt-experience-year">${dated ? formatEventRange(item) : '年份待考'}</div><div class="lt-person-experience-copy"><h3>${escapeHtml(item.label)}</h3>${item.place ? `<p class="lt-data lt-person-experience-place">${escapeHtml(item.place)}</p>` : ''}<p class="lt-person-experience-note">${linkedProse(item, 'note', item.note)}</p>${accuracyNote(item.yearAccuracy, item.yearNote)}${accuracyNote(item.endYearAccuracy, item.endYearNote, '结束')}${item.event ? entityLink('event', item.event, '相关公共事件', 'lt-person-event-link') : ''}${expandableSources(item.sources)}</div></li>`;
 }
 
 export function renderPersonDetail(person: PersonDetail, library: SiteLibrary): string {
@@ -131,12 +133,22 @@ export function renderPersonDetail(person: PersonDetail, library: SiteLibrary): 
     const collection = library.collections.find((item) => item.id === id);
     return collection ? [collection] : [];
   });
+  const topicIds = new Set((library.catalog?.topics ?? []).map((topic) => topic.id));
   const tags = [
-    ...(person.categories ?? []).map((id) => `<span class="lt-tag">${escapeHtml(categoryName(library, id))}</span>`),
-    ...(person.polity ?? []).map(
-      (id) => `<span class="lt-tag lt-person-era-tag">${escapeHtml(polityName(library, id))}</span>`,
+    // 身份与归属 chips 直接链到对应筛选视图，识别优于回忆。
+    ...(person.categories ?? []).map(
+      (id) =>
+        `<a class="lt-tag" href="/people?category=${encodeURIComponent(id)}" data-site-link>${escapeHtml(categoryName(library, id))}</a>`,
+    ),
+    ...(person.polity ?? []).map((id) =>
+      topicIds.has(id)
+        ? `<a class="lt-tag lt-person-era-tag" href="/people?dynasty=${encodeURIComponent(id)}" data-site-link>${escapeHtml(polityName(library, id))}</a>`
+        : `<span class="lt-tag lt-person-era-tag">${escapeHtml(polityName(library, id))}</span>`,
     ),
   ];
+  const relationJump = person.relations.length
+    ? `<a class="lt-person-relation-jump" href="#person-relations">查看人物关系 ${icon('arrow-right')}</a>`
+    : '';
   const breadcrumb = `<div class="lt-page-banner-breadcrumb lt-return-row lt-person-breadcrumb"><button class="lt-return" type="button" data-return-fallback="${escapeHtml(timeline ?? directoryFallback('person'))}">← 返回</button><span class="lt-person-breadcrumb-separator" aria-hidden="true">/</span><nav aria-label="面包屑"><ol><li><a href="/people" data-site-link>列传</a></li><li aria-current="page">${escapeHtml(person.display)}</li></ol></nav></div>`;
   const bookmarkBtn = studyBookmarkButton({
     kind: 'person',
@@ -145,8 +157,14 @@ export function renderPersonDetail(person: PersonDetail, library: SiteLibrary): 
     href: `/people/${encodeURIComponent(person.id)}`,
     subtitle: [lifeDates(person), person.title].filter(Boolean).join(' · ') || undefined,
   });
-  const identity = `<aside class="lt-person-identity" aria-label="人物身份"><div class="lt-person-monogram" data-person-image="${escapeHtml(person.id)}" data-person-image-size="800" aria-hidden="true">${escapeHtml(person.display.slice(0, 1))}</div><div class="lt-identity-copy"><p class="lt-life-dates">${lifeDates(person)}</p>${accuracyNote(person.birthAccuracy, person.birthNote, '生')}${accuracyNote(person.deathAccuracy, person.deathNote, '卒')}${tags.length ? `<div class="lt-tags">${tags.join('')}</div>` : ''}${timeline ? `<a class="lt-button lt-person-timeline-button" href="${escapeHtml(timeline)}">${icon('timeline')}<span>在年表中查看</span>${icon('arrow-right')}</a>` : '<p class="lt-notice">缺少可定位的年份。</p>'}<a class="lt-button lt-button-secondary lt-person-compare-button" href="/compare?people=${encodeURIComponent(person.id)}" data-site-link><span>加入对比台</span>${icon('arrow-right')}</a>${bookmarkBtn}${identityFacts(person, library)}</div></aside>`;
-  const biography = panel('person-bio', '生平简介', 'book', bioHtml(person.bio));
+  const facts = identityFacts(person, library);
+  const identity = `<aside class="lt-person-identity" aria-label="人物身份">
+    <div class="lt-person-monogram" data-person-image="${escapeHtml(person.id)}" data-person-image-size="800" aria-hidden="true">${escapeHtml(person.display.slice(0, 1))}</div>
+    <div class="lt-identity-copy"><p class="lt-life-dates">${lifeDates(person)}</p>${accuracyNote(person.birthAccuracy, person.birthNote, '生')}${accuracyNote(person.deathAccuracy, person.deathNote, '卒')}${tags.length || relationJump ? `<div class="lt-tags">${tags.join('')}${relationJump}</div>` : ''}</div>
+    <div class="lt-identity-actions">${timeline ? `<a class="lt-button lt-person-timeline-button" href="${escapeHtml(timeline)}">${icon('timeline')}<span>在年表中查看</span>${icon('arrow-right')}</a>` : '<p class="lt-notice">缺少可定位的年份。</p>'}<a class="lt-button lt-button-secondary lt-person-compare-button" href="/compare?people=${encodeURIComponent(person.id)}" data-site-link><span>以此人开始对比</span>${icon('arrow-right')}</a>${bookmarkBtn}</div>
+    ${facts ? `<details class="lt-person-facts-disclosure" data-disclosure="facts" open><summary>人物小档</summary>${facts}</details>` : ''}
+  </aside>`;
+  const biography = panel('person-bio', '生平简介', 'book', bioHtml(person));
   const experiencePanel = experiences.length
     ? panel(
         'person-experiences',
@@ -163,13 +181,25 @@ export function renderPersonDetail(person: PersonDetail, library: SiteLibrary): 
         `<div class="lt-work-list lt-person-work-list">${works
           .map(
             (work) =>
-              `<article><div class="lt-person-work-heading"><h3><span class="lt-person-work-chip">《${escapeHtml(work.title)}》</span></h3>${work.kind ? `<span class="lt-tag">${escapeHtml(WORK_KIND_NAMES[work.kind] ?? work.kind)}</span>` : ''}${work.year !== undefined ? `<span class="lt-data">${formatYear(work.year, work.yearAccuracy)}</span>` : ''}</div>${work.note ? `<p>${escapeHtml(work.note)}</p>` : ''}${accuracyNote(work.yearAccuracy, work.yearNote)}${expandableSources(work.sources)}</article>`,
+              `<article><div class="lt-person-work-heading"><h3><span class="lt-person-work-chip">《${escapeHtml(work.title)}》</span></h3>${work.kind ? `<span class="lt-tag">${escapeHtml(WORK_KIND_NAMES[work.kind] ?? work.kind)}</span>` : ''}${work.year !== undefined ? `<span class="lt-data">${formatYear(work.year, work.yearAccuracy)}</span>` : ''}</div>${work.note ? `<p>${linkedProse(work, 'note', work.note)}</p>` : ''}${accuracyNote(work.yearAccuracy, work.yearNote)}${expandableSources(work.sources)}</article>`,
           )
           .join('')}</div>`,
       )
     : '';
+  const relationFinder = `<div class="lt-relation-finder" data-relation-finder>
+    <div class="lt-relation-finder-field">
+      ${icon('search')}
+      <input type="search" role="combobox" aria-label="查找关系人物" placeholder="查找姓名或别名" autocomplete="off" aria-autocomplete="list" aria-expanded="false" aria-controls="relation-options" enterkeyhint="search">
+      <button type="button" data-relation-clear aria-label="清空查找" hidden>清空</button>
+      <div class="lt-relation-options" id="relation-options" role="listbox" aria-label="匹配的关系人物" hidden></div>
+    </div>
+    <div class="lt-relation-feedback">
+      <span class="lt-relation-status" data-relation-status role="status" aria-atomic="true"></span>
+      <button type="button" data-relation-switch hidden></button>
+    </div>
+  </div>`;
   const relationPanel = person.relations.length
-    ? `<section class="lt-section lt-person-panel lt-person-relations-panel" aria-labelledby="person-relations"><div class="lt-section-heading"><h2 id="person-relations">${icon('people')}<span>重要关系</span></h2><div class="lt-segmented" aria-label="关系呈现方式"><button type="button" data-person-relation-mode="graph" aria-pressed="true">关系图</button><button type="button" data-person-relation-mode="list" aria-pressed="false">列表</button></div></div><div class="lt-person-relation-graph-container">${renderPersonLocalGraph(person, library)}</div><div class="lt-person-relation-list-container" hidden><ul class="lt-relation-list lt-person-relation-list">${relationList(person, library)}</ul></div></section>`
+    ? `<section class="lt-section lt-person-panel lt-person-relations-panel" aria-labelledby="person-relations"><div class="lt-section-heading"><h2 id="person-relations">${icon('people')}<span>重要关系</span></h2><div class="lt-segmented" aria-label="关系呈现方式"><button type="button" data-person-relation-mode="graph" aria-pressed="true">关系图</button><button type="button" data-person-relation-mode="list" aria-pressed="false">列表</button></div></div>${relationFinder}<div class="lt-person-relation-graph-container">${renderPersonLocalGraph(person, library)}</div><div class="lt-person-relation-list-container" hidden><ul class="lt-relation-list lt-person-relation-list">${relationList(person, library)}</ul></div></section>`
     : '';
   const collectionPanel = collections.length
     ? panel(
@@ -179,7 +209,7 @@ export function renderPersonDetail(person: PersonDetail, library: SiteLibrary): 
         `<ul class="lt-linked-list lt-person-collection-list">${collections
           .map(
             (collection) =>
-              `<li><a href="/collections/${encodeURIComponent(collection.id)}" data-site-link>${escapeHtml(collection.name)}${icon('arrow-up-right')}</a><p>${escapeHtml(collection.summary)}</p></li>`,
+              `<li><a href="/collections/${encodeURIComponent(collection.id)}" data-site-link>${escapeHtml(collection.name)}${icon('arrow-up-right')}</a><p>${linkedProse(collection, 'summary', collection.summary)}</p></li>`,
           )
           .join('')}</ul>`,
       )
@@ -192,7 +222,7 @@ export function renderPersonDetail(person: PersonDetail, library: SiteLibrary): 
       ? `<ul class="lt-linked-list lt-person-event-list">${events
           .map(
             (event) =>
-              `<li>${entityLink('event', event.id, event.display || event.name)}<span class="lt-data">${eventDates(event)}</span>${event.desc ? `<p>${escapeHtml(event.desc)}</p>` : ''}</li>`,
+              `<li>${entityLink('event', event.id, event.display || event.name)}<span class="lt-data">${eventDates(event)}</span>${event.desc ? `<p>${linkedProse(event, 'desc', event.desc)}</p>` : ''}</li>`,
           )
           .join('')}</ul>`
       : '<p class="lt-empty">尚无直接关联事件。</p>',

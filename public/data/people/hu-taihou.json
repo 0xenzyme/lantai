@@ -169,7 +169,15 @@
           "part": "皇后传·宣武灵皇后",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "尔朱荣",
+            "personId": "erzhu-rong"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -178,5 +186,28 @@
       "part": "皇后传·宣武灵皇后",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "胡国珍",
+      "personId": "hu-guozhen"
+    },
+    {
+      "text": "高阳王",
+      "personId": "yuan-yong"
+    },
+    {
+      "text": "尔朱荣",
+      "personId": "erzhu-rong"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "河阴之变",
+        "kind": "event",
+        "id": "heyin-zhibian"
+      }
+    ]
+  }
 }

@@ -214,7 +214,15 @@
           "part": "纥石烈志宁传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李世辅",
+            "personId": "li-xianzhong"
+          }
+        ]
+      }
     },
     {
       "id": "longxing-heyi",
@@ -228,7 +236,15 @@
           "part": "纥石烈志宁传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "徒单克宁",
+            "personId": "tudan-kening"
+          }
+        ]
+      }
     },
     {
       "id": "bai-xiang-feng-wang",
@@ -261,5 +277,38 @@
       "part": "孝宗本纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "张浚",
+      "personId": "zhang-jun"
+    },
+    {
+      "text": "李世辅",
+      "personId": "li-xianzhong"
+    },
+    {
+      "text": "徒单克宁",
+      "personId": "tudan-kening"
+    },
+    {
+      "text": "仆散忠义",
+      "personId": "pusan-zhongyi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "北京",
+        "kind": "place",
+        "id": "beijing",
+        "occurrence": 1
+      },
+      {
+        "text": "隆兴和议",
+        "kind": "event",
+        "id": "longxing-heyi"
+      }
+    ]
+  }
 }

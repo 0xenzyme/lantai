@@ -190,7 +190,15 @@
           "part": "卷二十四·食货志",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "高颎",
+            "personId": "gao-jiong"
+          }
+        ]
+      }
     },
     {
       "id": "kaizao-guangtongqu",
@@ -210,7 +218,16 @@
           "part": "卷六十八·列传第三十三·宇文恺",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "潼关",
+            "kind": "place",
+            "id": "tongguan"
+          }
+        ]
+      }
     },
     {
       "id": "jianxiao-jiangzuo-dajiang",
@@ -230,7 +247,15 @@
           "part": "卷六十八·列传第三十三·宇文恺",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "杨素",
+            "personId": "yang-su"
+          }
+        ]
+      }
     },
     {
       "id": "yingjian-dongdu",
@@ -249,7 +274,19 @@
           "part": "卷六十八·列传第三十三·宇文恺",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "杨素",
+            "personId": "yang-su"
+          },
+          {
+            "text": "杨达",
+            "personId": "yang-da"
+          }
+        ]
+      }
     },
     {
       "id": "dazhang-guanfengdian",
@@ -303,5 +340,46 @@
       "part": "卷二十四·食货志",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "杨坚",
+      "personId": "yang-jian"
+    },
+    {
+      "text": "高颎",
+      "personId": "gao-jiong"
+    },
+    {
+      "text": "杨素",
+      "personId": "yang-su"
+    },
+    {
+      "text": "杨达",
+      "personId": "yang-da"
+    },
+    {
+      "text": "牛弘",
+      "personId": "niu-hong"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "潼关",
+        "kind": "place",
+        "id": "tongguan"
+      },
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      },
+      {
+        "text": "永嘉之乱",
+        "kind": "event",
+        "id": "yongjia-zhiluan"
+      }
+    ]
+  }
 }

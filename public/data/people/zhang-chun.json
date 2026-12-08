@@ -85,7 +85,19 @@
           "part": "卷73 刘虞公孙瓒陶谦列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "张温",
+            "personId": "zhang-wen-donghan"
+          },
+          {
+            "text": "公孙瓒",
+            "personId": "gongsun-zan"
+          }
+        ]
+      }
     },
     {
       "id": "lianmeng-panluan",
@@ -130,7 +142,15 @@
           "part": "卷73 刘虞公孙瓒陶谦列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "公孙瓒",
+            "personId": "gongsun-zan"
+          }
+        ]
+      }
     },
     {
       "id": "chusai-beisha",
@@ -184,5 +204,28 @@
       "part": "卷59",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "张温",
+      "personId": "zhang-wen-donghan"
+    },
+    {
+      "text": "公孙瓒",
+      "personId": "gongsun-zan"
+    },
+    {
+      "text": "刘虞",
+      "personId": "liu-yu-yuzhou"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "东汉",
+        "kind": "era",
+        "id": "eastern-han"
+      }
+    ]
+  }
 }

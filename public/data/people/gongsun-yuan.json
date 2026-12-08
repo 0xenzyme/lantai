@@ -157,7 +157,15 @@
           "part": "魏书·二公孙陶四张传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "司马懿",
+            "personId": "sima-yi"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -171,5 +179,32 @@
       "part": "志第十八·五行志中",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "公孙度",
+      "personId": "gongsun-du"
+    },
+    {
+      "text": "魏明帝",
+      "personId": "cao-rui"
+    },
+    {
+      "text": "毌丘俭",
+      "personId": "guanqiu-jian"
+    },
+    {
+      "text": "司马懿",
+      "personId": "sima-yi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

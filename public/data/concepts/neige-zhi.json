@@ -1,4 +1,22 @@
 {
+  "proseLinks": {
+    "body": [
+      {
+        "text": "朱元璋",
+        "personId": "zhu-yuanzhang"
+      },
+      {
+        "text": "张居正",
+        "personId": "zhang-juzheng"
+      }
+    ],
+    "step:2": [
+      {
+        "text": "张居正",
+        "personId": "zhang-juzheng"
+      }
+    ]
+  },
   "id": "neige-zhi",
   "status": "published",
   "name": "明代内阁制",
@@ -181,11 +199,31 @@
           "note": "洪武十三年正月誅丞相胡惟庸，遂罷中書省，其官屬盡革，惟存中書舍人",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "胡惟庸",
+            "personId": "hu-wei-yong"
+          }
+        ]
+      }
     }
   ],
   "collectionRecords": [
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "杨廷和",
+            "personId": "yang-tinghe"
+          },
+          {
+            "text": "夏言",
+            "personId": "xia-yan"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "mingdai-neige-shoufu",
       "name": "明代内阁首辅",

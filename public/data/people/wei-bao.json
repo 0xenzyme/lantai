@@ -124,7 +124,15 @@
           "part": "卷007·项羽本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "项羽",
+            "personId": "xiang-yu"
+          }
+        ]
+      }
     },
     {
       "id": "beihan-fupan",
@@ -150,7 +158,15 @@
           "part": "卷009·汉纪一",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "韩信",
+            "personId": "han-xin"
+          }
+        ]
+      }
     },
     {
       "id": "zhouke-sha-bao",
@@ -171,7 +187,20 @@
           "part": "卷010·汉纪二",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "周苛",
+            "personId": "zhou-ke"
+          },
+          {
+            "text": "荥阳",
+            "kind": "place",
+            "id": "xingyang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -215,5 +244,28 @@
       "part": "卷010·汉纪二",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "项羽",
+      "personId": "xiang-yu"
+    },
+    {
+      "text": "韩信",
+      "personId": "han-xin"
+    },
+    {
+      "text": "周苛",
+      "personId": "zhou-ke"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "荥阳",
+        "kind": "place",
+        "id": "xingyang"
+      }
+    ]
+  }
 }

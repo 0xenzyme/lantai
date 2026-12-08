@@ -156,7 +156,24 @@
           "part": "萧詧传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "于谨",
+            "personId": "yu-jin-sijing"
+          },
+          {
+            "text": "梁元帝",
+            "personId": "xiao-yi"
+          },
+          {
+            "text": "江陵",
+            "kind": "place",
+            "id": "jiangling"
+          }
+        ]
+      }
     },
     {
       "id": "xiliang-jianli",
@@ -170,7 +187,16 @@
           "part": "萧詧传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "江陵",
+            "kind": "place",
+            "id": "jiangling"
+          }
+        ]
+      }
     },
     {
       "id": "xiao-cha-xiangyang-fan",
@@ -185,7 +211,16 @@
           "part": "萧詧传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "江陵",
+            "kind": "place",
+            "id": "jiangling"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -194,5 +229,37 @@
       "part": "萧詧传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "昭明太子萧统",
+      "personId": "xiao-tong"
+    },
+    {
+      "text": "杨忠",
+      "personId": "yang-zhong"
+    },
+    {
+      "text": "于谨",
+      "personId": "yu-jin-sijing"
+    },
+    {
+      "text": "王琳",
+      "personId": "wang-lin"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "襄阳",
+        "kind": "place",
+        "id": "xiangyang"
+      },
+      {
+        "text": "江陵",
+        "kind": "place",
+        "id": "jiangling"
+      }
+    ]
+  }
 }

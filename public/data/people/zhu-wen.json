@@ -280,7 +280,20 @@
           "part": "僖宗本纪、黄巢传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "黄巢",
+            "personId": "huang-chao"
+          },
+          {
+            "text": "黄巢起义",
+            "kind": "event",
+            "id": "huangchao-zhi-luan"
+          }
+        ]
+      }
     },
     {
       "id": "shangyuanyi-zhibian",
@@ -295,7 +308,15 @@
           "part": "卷二百五十五",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李克用",
+            "personId": "li-ke-yong"
+          }
+        ]
+      }
     },
     {
       "id": "baima-yi-zhi-huo",
@@ -323,7 +344,20 @@
           "part": "太祖纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "唐哀帝李柷",
+            "personId": "li-chu"
+          },
+          {
+            "text": "唐朝",
+            "kind": "era",
+            "id": "tang"
+          }
+        ]
+      }
     },
     {
       "id": "zhu-yougui-shibi",
@@ -337,7 +371,15 @@
           "part": "卷二百六十八 后梁纪三",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "朱友珪",
+            "personId": "zhu-yougui"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -356,5 +398,69 @@
       "part": "唐纪、后梁纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "黄巢",
+      "personId": "huang-chao"
+    },
+    {
+      "text": "唐僖宗",
+      "personId": "li-xuan"
+    },
+    {
+      "text": "李克用",
+      "personId": "li-ke-yong"
+    },
+    {
+      "text": "唐昭宗",
+      "personId": "li-ye"
+    },
+    {
+      "text": "李柷",
+      "personId": "li-chu"
+    },
+    {
+      "text": "李存勖",
+      "personId": "li-cunxu"
+    },
+    {
+      "text": "朱友珪",
+      "personId": "zhu-yougui"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "黄巢起义",
+        "kind": "event",
+        "id": "huangchao-zhi-luan"
+      },
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      },
+      {
+        "text": "唐朝",
+        "kind": "era",
+        "id": "tang"
+      },
+      {
+        "text": "凤翔",
+        "kind": "place",
+        "id": "fengxiang"
+      },
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      },
+      {
+        "text": "五代十国",
+        "kind": "era",
+        "id": "wudai"
+      }
+    ]
+  }
 }

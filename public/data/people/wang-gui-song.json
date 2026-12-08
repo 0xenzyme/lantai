@@ -248,7 +248,15 @@
           "part": "卷15·神宗纪二",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "韩绛",
+            "personId": "han-jiang"
+          }
+        ]
+      }
     },
     {
       "id": "xining9-jin-xiang",
@@ -268,7 +276,15 @@
           "part": "卷15·神宗纪二",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "吴充",
+            "personId": "wu-chong"
+          }
+        ]
+      }
     },
     {
       "id": "yuanfeng5-zuopuye",
@@ -288,7 +304,15 @@
           "part": "卷16·神宗纪三",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "蔡确",
+            "personId": "cai-que"
+          }
+        ]
+      }
     },
     {
       "id": "yuanfeng8-shou-guming",
@@ -367,5 +391,29 @@
       "part": "卷208·艺文志",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "蔡确",
+      "personId": "cai-que"
+    },
+    {
+      "text": "司马光",
+      "personId": "sima-guang"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "成都",
+        "kind": "place",
+        "id": "chengdu"
+      },
+      {
+        "text": "西夏",
+        "kind": "era",
+        "id": "xixia"
+      }
+    ]
+  }
 }

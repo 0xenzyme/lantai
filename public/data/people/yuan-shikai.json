@@ -181,7 +181,16 @@
           "part": "卷25·宣统皇帝本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "上海",
+            "kind": "place",
+            "id": "shanghai"
+          }
+        ]
+      }
     },
     {
       "id": "hongxian-dizhi",
@@ -204,5 +213,24 @@
       "part": "袁世凯传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "荣禄",
+      "personId": "rong-lu"
+    },
+    {
+      "text": "张之洞",
+      "personId": "zhang-zhidong"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "上海",
+        "kind": "place",
+        "id": "shanghai"
+      }
+    ]
+  }
 }

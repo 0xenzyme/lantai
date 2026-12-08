@@ -260,7 +260,15 @@
           "part": "卷8·晋本纪·高祖",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李存勖",
+            "personId": "li-cunxu"
+          }
+        ]
+      }
     },
     {
       "id": "xian-qu-bian-zhou",
@@ -275,7 +283,15 @@
           "part": "卷8·晋本纪·高祖",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李嗣源",
+            "personId": "li-siyuan"
+          }
+        ]
+      }
     },
     {
       "id": "tai-yuan-qi-bing",
@@ -313,7 +329,15 @@
           "part": "卷280·后晋纪·天福元年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "耶律德光",
+            "personId": "yelv-deguang"
+          }
+        ]
+      }
     },
     {
       "id": "zheng-an-chong-rong",
@@ -338,7 +362,19 @@
           "part": "卷282·后晋纪·天福六年十二月",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "安重荣",
+            "personId": "an-chongrong"
+          },
+          {
+            "text": "杜重威",
+            "personId": "du-chongwei"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -357,5 +393,61 @@
       "part": "卷280·后晋纪·天福元年",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "李嗣源",
+      "personId": "li-siyuan"
+    },
+    {
+      "text": "李存勖",
+      "personId": "li-cunxu"
+    },
+    {
+      "text": "李从珂",
+      "personId": "li-congke"
+    },
+    {
+      "text": "桑维翰",
+      "personId": "sang-weihan"
+    },
+    {
+      "text": "耶律德光",
+      "personId": "yelv-deguang"
+    },
+    {
+      "text": "刘知远",
+      "personId": "liu-zhiyuan"
+    },
+    {
+      "text": "冯道",
+      "personId": "feng-dao"
+    },
+    {
+      "text": "安重荣",
+      "personId": "an-chongrong"
+    },
+    {
+      "text": "杜重威",
+      "personId": "du-chongwei"
+    },
+    {
+      "text": "石重贵",
+      "personId": "shi-chonggui"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "雁门关",
+        "kind": "place",
+        "id": "yanmenguan"
+      },
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

@@ -172,7 +172,15 @@
           "part": "卷118·列传第六十八 元载",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王缙",
+            "personId": "wang-jin"
+          }
+        ]
+      }
     },
     {
       "id": "duli-zhuanyi",
@@ -196,5 +204,24 @@
       "part": "卷118·列传第六十八 元载",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "苗晋卿",
+      "personId": "miao-jin-qing"
+    },
+    {
+      "text": "王缙",
+      "personId": "wang-jin"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "扬州",
+        "kind": "place",
+        "id": "yangzhou"
+      }
+    ]
+  }
 }

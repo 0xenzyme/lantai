@@ -174,7 +174,15 @@
           "part": "卷049·外戚世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "吕太后",
+            "personId": "lv-zhi"
+          }
+        ]
+      }
     },
     {
       "id": "ying-li-huangtaihou",
@@ -194,7 +202,15 @@
           "part": "卷004·文帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "孝文皇帝",
+            "personId": "liu-heng"
+          }
+        ]
+      }
     },
     {
       "id": "beng-mang-nanling",
@@ -214,7 +230,15 @@
           "part": "卷015",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "孝文皇帝",
+            "personId": "liu-heng"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -237,6 +261,24 @@
       "work": "资治通鉴",
       "part": "卷015",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "吕太后",
+      "personId": "lv-zhi"
+    },
+    {
+      "text": "孝文皇帝",
+      "personId": "liu-heng"
+    },
+    {
+      "text": "薄皇后",
+      "personId": "bo-hou-jingdi"
+    },
+    {
+      "text": "周勃",
+      "personId": "zhou-bo"
     }
   ]
 }

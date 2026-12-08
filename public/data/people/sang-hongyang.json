@@ -158,7 +158,16 @@
           "part": "卷030·平准书",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      }
     },
     {
       "id": "yantie-junshu",
@@ -218,7 +227,15 @@
           "part": "卷068·霍光金日磾传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "霍光",
+            "personId": "huo-guang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -232,5 +249,20 @@
       "part": "卷024下·食货志下",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "霍光",
+      "personId": "huo-guang"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

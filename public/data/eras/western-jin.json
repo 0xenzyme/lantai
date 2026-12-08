@@ -1,4 +1,34 @@
 {
+  "proseLinks": {
+    "summary": [
+      {
+        "text": "司马炎",
+        "personId": "sima-yan"
+      },
+      {
+        "text": "八王之乱",
+        "kind": "event",
+        "id": "baxia-zhiluan"
+      },
+      {
+        "text": "永嘉之祸",
+        "kind": "event",
+        "id": "yongjia-zhiluan"
+      }
+    ],
+    "body": [
+      {
+        "text": "十六国",
+        "kind": "era",
+        "id": "shiliuguo"
+      },
+      {
+        "text": "东晋",
+        "kind": "era",
+        "id": "eastern-jin"
+      }
+    ]
+  },
   "id": "western-jin",
   "name": "西晋",
   "from": 265,
@@ -244,7 +274,41 @@
           "note": "十二月壬戌，天祿永終，歷數在晉。詔羣公卿士具儀設壇于南郊，使使者奉皇帝璽綬冊，禪位於晉嗣王，如漢魏故事",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "司马炎",
+            "personId": "sima-yan"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          },
+          {
+            "text": "西晋",
+            "kind": "era",
+            "id": "western-jin"
+          }
+        ],
+        "result": [
+          {
+            "text": "司马炎",
+            "personId": "sima-yan"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          },
+          {
+            "text": "西晋",
+            "kind": "era",
+            "id": "western-jin"
+          }
+        ]
+      }
     },
     {
       "id": "jin-mie-wu-zhizhan",
@@ -329,7 +393,39 @@
           "part": "卷四十二·列传第十二",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "贾充",
+            "personId": "jia-chong"
+          },
+          {
+            "text": "杜预",
+            "personId": "du-yu"
+          },
+          {
+            "text": "王濬",
+            "personId": "wang-jun"
+          },
+          {
+            "text": "江陵",
+            "kind": "place",
+            "id": "jiangling"
+          },
+          {
+            "text": "武昌",
+            "kind": "place",
+            "id": "wuchang"
+          }
+        ],
+        "result": [
+          {
+            "text": "王濬",
+            "personId": "wang-jun"
+          }
+        ]
+      }
     },
     {
       "id": "baxia-zhiluan",
@@ -398,7 +494,81 @@
           "note": "西晉之政亂朝危，雖由時主，然而煽其風，速其禍者，咎在八王，故序而論之，總為其傳云耳",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "晋惠帝",
+            "personId": "sima-zhong"
+          },
+          {
+            "text": "贾南风",
+            "personId": "jia-nanfeng"
+          },
+          {
+            "text": "楚王玮",
+            "personId": "sima-wei"
+          },
+          {
+            "text": "汝南王亮",
+            "personId": "sima-liang"
+          },
+          {
+            "text": "赵王伦",
+            "personId": "sima-lun"
+          },
+          {
+            "text": "齐王冏",
+            "personId": "sima-jiong"
+          },
+          {
+            "text": "长沙王乂",
+            "personId": "sima-yi-changsha"
+          },
+          {
+            "text": "成都王颖",
+            "personId": "sima-ying"
+          },
+          {
+            "text": "河间王颙",
+            "personId": "sima-yong"
+          },
+          {
+            "text": "东海王",
+            "personId": "sima-yue-donghai"
+          },
+          {
+            "text": "西晋",
+            "kind": "era",
+            "id": "western-jin"
+          },
+          {
+            "text": "永嘉之乱",
+            "kind": "event",
+            "id": "yongjia-zhiluan"
+          }
+        ],
+        "result": [
+          {
+            "text": "赵王伦",
+            "personId": "sima-lun"
+          },
+          {
+            "text": "东海王",
+            "personId": "sima-yue-donghai"
+          },
+          {
+            "text": "西晋",
+            "kind": "era",
+            "id": "western-jin"
+          },
+          {
+            "text": "永嘉之乱",
+            "kind": "event",
+            "id": "yongjia-zhiluan"
+          }
+        ]
+      }
     },
     {
       "id": "yongjia-zhiluan",
@@ -473,7 +643,58 @@
           "part": "卷五·帝纪第五",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "石勒",
+            "personId": "shi-le"
+          },
+          {
+            "text": "司马越",
+            "personId": "sima-yue-donghai"
+          },
+          {
+            "text": "刘曜",
+            "personId": "liu-yao"
+          },
+          {
+            "text": "王弥",
+            "personId": "wang-mi"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          },
+          {
+            "text": "西晋",
+            "kind": "era",
+            "id": "western-jin"
+          }
+        ],
+        "result": [
+          {
+            "text": "晋怀帝",
+            "personId": "sima-chi"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          },
+          {
+            "text": "西晋",
+            "kind": "era",
+            "id": "western-jin"
+          },
+          {
+            "text": "衣冠南渡",
+            "kind": "event",
+            "id": "yiguan-nandu"
+          }
+        ]
+      }
     },
     {
       "id": "xijin-miwang",
@@ -534,7 +755,61 @@
           "part": "卷五·帝纪第五",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "刘曜",
+            "personId": "liu-yao"
+          },
+          {
+            "text": "司马邺",
+            "personId": "sima-ye"
+          },
+          {
+            "text": "西晋",
+            "kind": "era",
+            "id": "western-jin"
+          },
+          {
+            "text": "十六国",
+            "kind": "era",
+            "id": "shiliuguo"
+          },
+          {
+            "text": "建康",
+            "kind": "place",
+            "id": "nanjing"
+          },
+          {
+            "text": "东晋",
+            "kind": "era",
+            "id": "eastern-jin"
+          },
+          {
+            "text": "永嘉之乱",
+            "kind": "event",
+            "id": "yongjia-zhiluan"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ],
+        "result": [
+          {
+            "text": "西晋",
+            "kind": "era",
+            "id": "western-jin"
+          },
+          {
+            "text": "十六国",
+            "kind": "era",
+            "id": "shiliuguo"
+          }
+        ]
+      }
     }
   ],
   "collections": [
@@ -545,6 +820,18 @@
   ],
   "collectionRecords": [
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "王敦",
+            "personId": "wang-dun"
+          },
+          {
+            "text": "王导",
+            "personId": "wang-dao"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "langya-wangshi",
       "name": "琅琊王氏",
@@ -587,6 +874,18 @@
       "featuredMembers": []
     },
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "扁鹊",
+            "personId": "bian-que"
+          },
+          {
+            "text": "李时珍",
+            "personId": "li-shi-zhen"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "lidai-mingyi",
       "name": "历代名医",
@@ -670,6 +969,18 @@
       "featuredMembers": []
     },
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "山涛",
+            "personId": "shan-tao"
+          },
+          {
+            "text": "嵇康",
+            "personId": "ji-kang"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "zhulin-qixian",
       "name": "竹林七贤",

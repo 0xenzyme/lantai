@@ -91,7 +91,19 @@
           "part": "秦始皇本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "赵高",
+            "personId": "zhao-gao"
+          },
+          {
+            "text": "公子将闾",
+            "personId": "gongzi-jianglu"
+          }
+        ]
+      }
     },
     {
       "id": "shangshu-qing-congsi",
@@ -128,7 +140,15 @@
           "part": "卷007·秦纪二",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "赵高",
+            "personId": "zhao-gao"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -146,6 +166,16 @@
       "work": "资治通鉴",
       "part": "卷007·秦纪二",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "赵高",
+      "personId": "zhao-gao"
+    },
+    {
+      "text": "公子将闾",
+      "personId": "gongzi-jianglu"
     }
   ]
 }

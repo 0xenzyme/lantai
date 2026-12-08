@@ -169,7 +169,15 @@
           "part": "皇甫嵩朱儁列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "皇甫嵩",
+            "personId": "huangfu-song"
+          }
+        ]
+      }
     },
     {
       "id": "jiaozhi-duci",
@@ -199,7 +207,15 @@
           "part": "皇甫嵩朱儁列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "张温",
+            "personId": "zhang-wen-donghan"
+          }
+        ]
+      }
     },
     {
       "id": "juzhuo-baitaipu",
@@ -220,7 +236,15 @@
           "part": "献帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "董卓",
+            "personId": "dong-zhuo"
+          }
+        ]
+      }
     },
     {
       "id": "chu-ping-taiwei",
@@ -254,5 +278,40 @@
       "part": "吴书·孙破虏讨逆传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "皇甫嵩",
+      "personId": "huangfu-song"
+    },
+    {
+      "text": "张温",
+      "personId": "zhang-wen-donghan"
+    },
+    {
+      "text": "孙坚",
+      "personId": "sun-jian"
+    },
+    {
+      "text": "董卓",
+      "personId": "dong-zhuo"
+    },
+    {
+      "text": "孔融",
+      "personId": "kong-rong"
+    },
+    {
+      "text": "杨彪",
+      "personId": "yang-biao-donghan"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

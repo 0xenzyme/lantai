@@ -224,7 +224,19 @@
           "part": "卷40",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王梁",
+            "personId": "wang-liang"
+          },
+          {
+            "text": "吴汉",
+            "personId": "wu-han"
+          }
+        ]
+      }
     },
     {
       "id": "bing-xifang",
@@ -245,7 +257,15 @@
           "part": "卷12·王刘张李彭卢列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "马武",
+            "personId": "ma-wu"
+          }
+        ]
+      }
     },
     {
       "id": "beitun-jinyang-guangwu",
@@ -279,7 +299,20 @@
           "part": "卷43",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王霸",
+            "personId": "wang-ba"
+          },
+          {
+            "text": "平城",
+            "kind": "place",
+            "id": "datong"
+          }
+        ]
+      }
     },
     {
       "id": "mian-guan-cansuihou",
@@ -348,5 +381,45 @@
       "part": "卷43",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "吴汉",
+      "personId": "wu-han"
+    },
+    {
+      "text": "王梁",
+      "personId": "wang-liang"
+    },
+    {
+      "text": "陈俊",
+      "personId": "chen-jun"
+    },
+    {
+      "text": "马武",
+      "personId": "ma-wu"
+    },
+    {
+      "text": "王霸",
+      "personId": "wang-ba"
+    },
+    {
+      "text": "马成",
+      "personId": "ma-cheng"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "晋阳",
+        "kind": "place",
+        "id": "taiyuan"
+      },
+      {
+        "text": "平城",
+        "kind": "place",
+        "id": "datong"
+      }
+    ]
+  }
 }

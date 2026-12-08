@@ -127,7 +127,16 @@
           "part": "卷001",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "邯郸",
+            "kind": "place",
+            "id": "handan"
+          }
+        ]
+      }
     },
     {
       "id": "zhao-jing-qi",
@@ -181,7 +190,15 @@
           "part": "卷001",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "晋静公",
+            "personId": "jin-jinggong-376"
+          }
+        ]
+      }
     },
     {
       "id": "zhao-jing-death",
@@ -219,5 +236,32 @@
       "part": "卷001",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "赵烈侯",
+      "personId": "zhao-liehou"
+    },
+    {
+      "text": "魏武侯",
+      "personId": "wei-wuhou"
+    },
+    {
+      "text": "韩哀侯",
+      "personId": "han-aigong"
+    },
+    {
+      "text": "晋靖公",
+      "personId": "jin-jinggong-376"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "邯郸",
+        "kind": "place",
+        "id": "handan"
+      }
+    ]
+  }
 }

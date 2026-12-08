@@ -315,7 +315,23 @@
           "part": "卷007·昭帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "霍光",
+            "personId": "huo-guang"
+          },
+          {
+            "text": "金日磾",
+            "personId": "jin-mi-di"
+          },
+          {
+            "text": "上官桀",
+            "personId": "shangguan-jie"
+          }
+        ]
+      }
     },
     {
       "id": "jiwei",
@@ -330,7 +346,27 @@
           "part": "卷007·昭帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "霍光",
+            "personId": "huo-guang"
+          },
+          {
+            "text": "金日磾",
+            "personId": "jin-mi-di"
+          },
+          {
+            "text": "上官桀",
+            "personId": "shangguan-jie"
+          },
+          {
+            "text": "赵婕妤",
+            "personId": "gouyi-furen"
+          }
+        ]
+      }
     },
     {
       "id": "yantie-huiyi",
@@ -359,7 +395,23 @@
           "part": "卷007·昭帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "上官桀",
+            "personId": "shangguan-jie"
+          },
+          {
+            "text": "桑弘羊",
+            "personId": "sang-hongyang"
+          },
+          {
+            "text": "霍光",
+            "personId": "huo-guang"
+          }
+        ]
+      }
     },
     {
       "id": "zhaodi-beng",
@@ -374,7 +426,15 @@
           "part": "卷007·昭帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "霍光",
+            "personId": "huo-guang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -387,6 +447,32 @@
       "work": "汉书",
       "part": "卷068·霍光金日磾传",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "赵婕妤",
+      "personId": "gouyi-furen"
+    },
+    {
+      "text": "霍光",
+      "personId": "huo-guang"
+    },
+    {
+      "text": "金日磾",
+      "personId": "jin-mi-di"
+    },
+    {
+      "text": "上官桀",
+      "personId": "shangguan-jie"
+    },
+    {
+      "text": "苏武",
+      "personId": "su-wu"
+    },
+    {
+      "text": "桑弘羊",
+      "personId": "sang-hongyang"
     }
   ]
 }

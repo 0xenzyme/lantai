@@ -82,7 +82,19 @@
           "part": "卷109·晋纪三十一·隆安元年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "殷仲堪",
+            "personId": "yin-zhongkan"
+          },
+          {
+            "text": "王恭",
+            "personId": "wang-gong"
+          }
+        ]
+      }
     },
     {
       "id": "longan2-yongzhou",
@@ -102,7 +114,19 @@
           "part": "卷110·晋纪三十二·隆安二年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王恭",
+            "personId": "wang-gong"
+          },
+          {
+            "text": "桓玄",
+            "personId": "huan-xuan"
+          }
+        ]
+      }
     },
     {
       "id": "longan2-xunyang",
@@ -122,7 +146,15 @@
           "part": "卷110·晋纪三十二·隆安二年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王恭",
+            "personId": "wang-gong"
+          }
+        ]
+      }
     },
     {
       "id": "longan3-baiwang",
@@ -142,7 +174,21 @@
           "part": "卷111·晋纪三十三·隆安三年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "江陵",
+            "kind": "place",
+            "id": "jiangling"
+          },
+          {
+            "text": "襄阳",
+            "kind": "place",
+            "id": "xiangyang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -151,5 +197,33 @@
       "part": "卷084·杨佺期传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "殷仲堪",
+      "personId": "yin-zhongkan"
+    },
+    {
+      "text": "王恭",
+      "personId": "wang-gong"
+    },
+    {
+      "text": "桓玄",
+      "personId": "huan-xuan"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "潼关",
+        "kind": "place",
+        "id": "tongguan"
+      },
+      {
+        "text": "江陵",
+        "kind": "place",
+        "id": "jiangling"
+      }
+    ]
+  }
 }

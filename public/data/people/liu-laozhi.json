@@ -170,7 +170,15 @@
           "part": "卷八十四·刘牢之传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "谢玄",
+            "personId": "xie-xuan"
+          }
+        ]
+      }
     },
     {
       "id": "feishui-zhizhan",
@@ -198,7 +206,19 @@
           "part": "卷八十四·刘牢之传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "孙恩",
+            "personId": "sun-en"
+          },
+          {
+            "text": "刘裕",
+            "personId": "liu-yu"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -211,6 +231,44 @@
       "work": "资治通鉴",
       "part": "卷一百一十二",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "谢玄",
+      "personId": "xie-xuan"
+    },
+    {
+      "text": "苻坚",
+      "personId": "fu-jian"
+    },
+    {
+      "text": "苻融",
+      "personId": "fu-rong"
+    },
+    {
+      "text": "慕容垂",
+      "personId": "murong-chui"
+    },
+    {
+      "text": "王恭",
+      "personId": "wang-gong"
+    },
+    {
+      "text": "孙恩",
+      "personId": "sun-en"
+    },
+    {
+      "text": "谢琰",
+      "personId": "xie-yan"
+    },
+    {
+      "text": "刘裕",
+      "personId": "liu-yu"
+    },
+    {
+      "text": "桓玄",
+      "personId": "huan-xuan"
     }
   ]
 }

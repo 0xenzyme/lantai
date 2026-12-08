@@ -172,7 +172,15 @@
           "part": "史天泽传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李璮",
+            "personId": "li-tan"
+          }
+        ]
+      }
     },
     {
       "id": "xiangyang-zhizhan",
@@ -186,7 +194,20 @@
           "part": "史天泽传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "阿术",
+            "personId": "a-shu"
+          },
+          {
+            "text": "襄阳",
+            "kind": "place",
+            "id": "xiangyang"
+          }
+        ]
+      }
     },
     {
       "id": "shitian-death",
@@ -200,7 +221,16 @@
           "part": "史天泽传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "襄阳",
+            "kind": "place",
+            "id": "xiangyang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -209,5 +239,24 @@
       "part": "史天泽传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "李璮",
+      "personId": "li-tan"
+    },
+    {
+      "text": "阿术",
+      "personId": "a-shu"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "襄阳",
+        "kind": "place",
+        "id": "xiangyang"
+      }
+    ]
+  }
 }

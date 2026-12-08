@@ -193,7 +193,20 @@
           "part": "六國年表",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "乐毅",
+            "personId": "yue-yi"
+          },
+          {
+            "text": "临淄",
+            "kind": "place",
+            "id": "linzi"
+          }
+        ]
+      }
     },
     {
       "id": "reward-yueyi-at-ji",
@@ -207,7 +220,15 @@
           "part": "卷004",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "乐毅",
+            "personId": "yue-yi"
+          }
+        ]
+      }
     },
     {
       "id": "death-and-succession",
@@ -254,6 +275,32 @@
       "work": "資治通鑑",
       "part": "卷004",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "子之",
+      "personId": "zi-zhi"
+    },
+    {
+      "text": "乐毅",
+      "personId": "yue-yi"
+    },
+    {
+      "text": "邹衍",
+      "personId": "zou-yan"
+    },
+    {
+      "text": "剧辛",
+      "personId": "ju-xin"
+    },
+    {
+      "text": "齐湣王",
+      "personId": "tian-di"
+    },
+    {
+      "text": "田单",
+      "personId": "tian-dan"
     }
   ]
 }

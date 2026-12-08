@@ -146,7 +146,15 @@
           "part": "卷275·后唐纪四",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "耶律德光",
+            "personId": "yelv-deguang"
+          }
+        ]
+      }
     },
     {
       "id": "fights-shizong",
@@ -160,7 +168,15 @@
           "part": "卷71·太祖淳钦皇后述律氏传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "耶律阮",
+            "personId": "yelv-ruan"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -174,5 +190,28 @@
       "part": "卷275·后唐纪四",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "耶律阿保机",
+      "personId": "yelv-abaoji"
+    },
+    {
+      "text": "耶律德光",
+      "personId": "yelv-deguang"
+    },
+    {
+      "text": "耶律阮",
+      "personId": "yelv-ruan"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "辽朝",
+        "kind": "era",
+        "id": "liao"
+      }
+    ]
+  }
 }

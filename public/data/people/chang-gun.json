@@ -189,7 +189,15 @@
           "part": "卷一百一十九·列传第六十九·常衮",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "杨炎",
+            "personId": "yang-yan"
+          }
+        ]
+      }
     },
     {
       "id": "libu-yiyi",
@@ -250,7 +258,19 @@
           "part": "卷二百二十五·唐纪四十一",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "郭子仪",
+            "personId": "guo-zi-yi"
+          },
+          {
+            "text": "朱泚",
+            "personId": "zhu-ci"
+          }
+        ]
+      }
     },
     {
       "id": "fujian-guancha",
@@ -319,5 +339,40 @@
       "part": "卷二百二十五·唐纪四十一",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "杨炎",
+      "personId": "yang-yan"
+    },
+    {
+      "text": "颜真卿",
+      "personId": "yan-zhen-qing"
+    },
+    {
+      "text": "关播",
+      "personId": "guan-bo"
+    },
+    {
+      "text": "朱泚",
+      "personId": "zhu-ci"
+    },
+    {
+      "text": "郭子仪",
+      "personId": "guo-zi-yi"
+    },
+    {
+      "text": "李泌",
+      "personId": "li-bi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "国子监",
+        "kind": "concept",
+        "id": "shuyuan-taixue"
+      }
+    ]
+  }
 }

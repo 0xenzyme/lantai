@@ -151,7 +151,16 @@
           "part": "卷13·隗嚣公孙述列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "成都",
+            "kind": "place",
+            "id": "chengdu"
+          }
+        ]
+      }
     },
     {
       "id": "chengjia-chengdi",
@@ -201,7 +210,19 @@
           "part": "卷1下·光武帝纪第一下",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "岑彭",
+            "personId": "cen-peng"
+          },
+          {
+            "text": "来歙",
+            "personId": "lai-she"
+          }
+        ]
+      }
     },
     {
       "id": "chengdu-po-shenwang",
@@ -226,7 +247,24 @@
           "part": "卷43·汉纪三十五",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "吴汉",
+            "personId": "wu-han"
+          },
+          {
+            "text": "臧宫",
+            "personId": "zang-gong"
+          },
+          {
+            "text": "成都",
+            "kind": "place",
+            "id": "chengdu"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -250,5 +288,36 @@
       "part": "卷43·汉纪三十五",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "隗嚣",
+      "personId": "kui-xiao"
+    },
+    {
+      "text": "岑彭",
+      "personId": "cen-peng"
+    },
+    {
+      "text": "来歙",
+      "personId": "lai-she"
+    },
+    {
+      "text": "吴汉",
+      "personId": "wu-han"
+    },
+    {
+      "text": "臧宫",
+      "personId": "zang-gong"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "成都",
+        "kind": "place",
+        "id": "chengdu"
+      }
+    ]
+  }
 }

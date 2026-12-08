@@ -180,7 +180,15 @@
           "part": "卷099上·王莽传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王莽",
+            "personId": "wang-mang"
+          }
+        ]
+      }
     },
     {
       "id": "geng-ming-kan",
@@ -225,7 +233,15 @@
           "part": "卷099上·王莽传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "卫姬",
+            "personId": "wei-ji-zhongshan"
+          }
+        ]
+      }
     },
     {
       "id": "li-wang-huanghou",
@@ -294,5 +310,36 @@
       "part": "卷036",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "卫姬",
+      "personId": "wei-ji-zhongshan"
+    },
+    {
+      "text": "王莽",
+      "personId": "wang-mang"
+    },
+    {
+      "text": "孔光",
+      "personId": "kong-guang"
+    },
+    {
+      "text": "刘歆",
+      "personId": "liu-xin-zijun"
+    },
+    {
+      "text": "刘婴",
+      "personId": "liu-ying-ruzi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "西汉",
+        "kind": "era",
+        "id": "western-han"
+      }
+    ]
+  }
 }

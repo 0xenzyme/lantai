@@ -204,7 +204,15 @@
           "part": "卷052·齐悼惠王世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "张良",
+            "personId": "zhang-liang"
+          }
+        ]
+      }
     },
     {
       "id": "ju-bing-xi-zhulv",
@@ -224,7 +232,15 @@
           "part": "卷013",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "朱虚侯",
+            "personId": "liu-zhang-chengyang"
+          }
+        ]
+      }
     },
     {
       "id": "guan-ying-lianhe",
@@ -249,7 +265,29 @@
           "part": "卷038·高五王传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "吕产",
+            "personId": "lv-chan"
+          },
+          {
+            "text": "灌婴",
+            "personId": "guan-ying"
+          },
+          {
+            "text": "荥阳",
+            "kind": "place",
+            "id": "xingyang"
+          },
+          {
+            "text": "济南",
+            "kind": "place",
+            "id": "jinan"
+          }
+        ]
+      }
     },
     {
       "id": "ba-bing-fudi",
@@ -274,7 +312,20 @@
           "part": "卷013",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "朱虚侯",
+            "personId": "liu-zhang-chengyang"
+          },
+          {
+            "text": "济南",
+            "kind": "place",
+            "id": "jinan"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -293,5 +344,58 @@
       "part": "卷013",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "张良",
+      "personId": "zhang-liang"
+    },
+    {
+      "text": "吕太后",
+      "personId": "lv-zhi"
+    },
+    {
+      "text": "朱虚侯",
+      "personId": "liu-zhang-chengyang"
+    },
+    {
+      "text": "吕禄",
+      "personId": "lv-lu"
+    },
+    {
+      "text": "吕产",
+      "personId": "lv-chan"
+    },
+    {
+      "text": "灌婴",
+      "personId": "guan-ying"
+    },
+    {
+      "text": "周勃",
+      "personId": "zhou-bo"
+    },
+    {
+      "text": "陈平",
+      "personId": "chen-ping"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "济南",
+        "kind": "place",
+        "id": "jinan"
+      },
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      },
+      {
+        "text": "荥阳",
+        "kind": "place",
+        "id": "xingyang"
+      }
+    ]
+  }
 }

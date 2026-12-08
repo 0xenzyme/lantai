@@ -157,7 +157,15 @@
           "part": "太宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "拖雷",
+            "personId": "tuo-lei"
+          }
+        ]
+      }
     },
     {
       "id": "wokuotai-jinmie",
@@ -171,7 +179,15 @@
           "part": "太宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "孟珙",
+            "personId": "meng-gong"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -180,5 +196,36 @@
       "part": "太宗本纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "成吉思汗",
+      "personId": "tie-mu-zhen"
+    },
+    {
+      "text": "耶律楚材",
+      "personId": "yelv-chucai"
+    },
+    {
+      "text": "拖雷",
+      "personId": "tuo-lei"
+    },
+    {
+      "text": "孟珙",
+      "personId": "meng-gong"
+    },
+    {
+      "text": "贵由",
+      "personId": "gui-you"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "凤翔",
+        "kind": "place",
+        "id": "fengxiang"
+      }
+    ]
+  }
 }

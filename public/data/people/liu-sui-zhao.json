@@ -194,7 +194,19 @@
           "part": "卷016",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "晁错",
+            "personId": "chao-cuo"
+          },
+          {
+            "text": "吴王濞",
+            "personId": "liu-pi"
+          }
+        ]
+      }
     },
     {
       "id": "qibing-lian-xiongnu",
@@ -224,7 +236,19 @@
           "part": "卷110·匈奴列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "吴王濞",
+            "personId": "liu-pi"
+          },
+          {
+            "text": "楚王戊",
+            "personId": "liu-wu-chu"
+          }
+        ]
+      }
     },
     {
       "id": "handan-zicheng",
@@ -249,7 +273,16 @@
           "part": "卷016",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "邯郸",
+            "kind": "place",
+            "id": "handan"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -303,5 +336,37 @@
       "part": "卷016",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "晁错",
+      "personId": "chao-cuo"
+    },
+    {
+      "text": "吴王濞",
+      "personId": "liu-pi"
+    },
+    {
+      "text": "楚王戊",
+      "personId": "liu-wu-chu"
+    },
+    {
+      "text": "窦婴",
+      "personId": "dou-ying"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      },
+      {
+        "text": "邯郸",
+        "kind": "place",
+        "id": "handan"
+      }
+    ]
+  }
 }

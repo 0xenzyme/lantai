@@ -109,7 +109,15 @@
           "part": "孫子吳起列傳",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "庞涓",
+            "personId": "pang-juan"
+          }
+        ]
+      }
     },
     {
       "id": "sunbin-qi",
@@ -122,7 +130,15 @@
           "part": "孫子吳起列傳",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "田忌",
+            "personId": "tian-ji"
+          }
+        ]
+      }
     },
     {
       "id": "sunbin-guiling",
@@ -136,7 +152,15 @@
           "part": "孫子吳起列傳",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "田忌",
+            "personId": "tian-ji"
+          }
+        ]
+      }
     },
     {
       "id": "sunbin-maling",
@@ -155,7 +179,20 @@
           "part": "卷002",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "庞涓",
+            "personId": "pang-juan"
+          },
+          {
+            "text": "马陵",
+            "kind": "place",
+            "id": "maling"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -174,5 +211,32 @@
       "part": "孫子吳起列傳",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "庞涓",
+      "personId": "pang-juan"
+    },
+    {
+      "text": "田忌",
+      "personId": "tian-ji"
+    },
+    {
+      "text": "齐威王",
+      "personId": "tian-yinqi"
+    },
+    {
+      "text": "梁惠王",
+      "personId": "wei-huiwang"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "马陵",
+        "kind": "place",
+        "id": "maling"
+      }
+    ]
+  }
 }

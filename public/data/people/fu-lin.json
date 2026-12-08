@@ -150,7 +150,15 @@
           "part": "卷216·宗室传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "多尔衮",
+            "personId": "duo-er-gun"
+          }
+        ]
+      }
     },
     {
       "id": "fu-lin-dingding-yanjing",
@@ -164,7 +172,21 @@
           "part": "卷4·世祖本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "山海关",
+            "kind": "place",
+            "id": "shanhaiguan"
+          },
+          {
+            "text": "大清",
+            "kind": "era",
+            "id": "qing"
+          }
+        ]
+      }
     },
     {
       "id": "fu-lin-qinzheng",
@@ -201,5 +223,34 @@
       "part": "世祖本纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "孝庄文皇后",
+      "personId": "xiao-zhuang"
+    },
+    {
+      "text": "多尔衮",
+      "personId": "duo-er-gun"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "山海关",
+        "kind": "place",
+        "id": "shanhaiguan"
+      },
+      {
+        "text": "大清",
+        "kind": "era",
+        "id": "qing"
+      },
+      {
+        "text": "北京",
+        "kind": "place",
+        "id": "beijing"
+      }
+    ]
+  }
 }

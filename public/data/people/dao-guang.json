@@ -203,7 +203,20 @@
           "part": "卷17·宣宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "张格尔",
+            "personId": "zhang-ge-er"
+          },
+          {
+            "text": "喀什",
+            "kind": "place",
+            "id": "kashgar"
+          }
+        ]
+      }
     },
     {
       "id": "dao-guang-ming-lin-zexu",
@@ -217,7 +230,15 @@
           "part": "卷18·宣宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "林则徐",
+            "personId": "lin-zexu"
+          }
+        ]
+      }
     },
     {
       "id": "yapian-zhanzheng",
@@ -253,6 +274,12 @@
       "work": "清史稿",
       "part": "宣宗本纪",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "林则徐",
+      "personId": "lin-zexu"
     }
   ]
 }

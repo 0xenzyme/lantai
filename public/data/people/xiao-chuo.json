@@ -207,7 +207,15 @@
           "part": "圣宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "萧挞凛",
+            "personId": "xiao-talin"
+          }
+        ]
+      }
     },
     {
       "id": "bengyu-xinggong",
@@ -260,5 +268,40 @@
       "part": "卷二十五",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "耶律隆绪",
+      "personId": "yelv-longxu"
+    },
+    {
+      "text": "耶律斜轸",
+      "personId": "yelv-xiezhen"
+    },
+    {
+      "text": "韩德让",
+      "personId": "han-derang"
+    },
+    {
+      "text": "宋太宗",
+      "personId": "zhao-guangyi"
+    },
+    {
+      "text": "曹彬",
+      "personId": "cao-bin"
+    },
+    {
+      "text": "萧挞凛",
+      "personId": "xiao-talin"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "澶渊之盟",
+        "kind": "event",
+        "id": "chanyuan-zhimeng"
+      }
+    ]
+  }
 }

@@ -140,7 +140,15 @@
           "part": "卷一百九十四下·列传第一百四十四下·突厥下",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "苏定方",
+            "personId": "su-ding-fang"
+          }
+        ]
+      }
     },
     {
       "id": "zhaoling-mian-si",
@@ -155,7 +163,16 @@
           "part": "卷一百九十四下·列传第一百四十四下·突厥下",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -174,5 +191,33 @@
       "part": "卷一百九十九至二百",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "唐太宗",
+      "personId": "li-shimin"
+    },
+    {
+      "text": "唐高宗",
+      "personId": "li-zhi"
+    },
+    {
+      "text": "苏定方",
+      "personId": "su-ding-fang"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "唐朝",
+        "kind": "era",
+        "id": "tang"
+      },
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      }
+    ]
+  }
 }

@@ -111,7 +111,15 @@
           "part": "卷二百五",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李尽忠",
+            "personId": "li-jinzhong"
+          }
+        ]
+      }
     },
     {
       "id": "bohai-jianguo",
@@ -161,7 +169,15 @@
           "part": "卷二百一十九·列传第一百四十四·北狄·渤海",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "唐中宗",
+            "personId": "li-xian"
+          }
+        ]
+      }
     },
     {
       "id": "xuanzong-cefeng",
@@ -239,5 +255,37 @@
       "part": "卷二百一十二",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "武则天",
+      "personId": "wu-zetian"
+    },
+    {
+      "text": "李尽忠",
+      "personId": "li-jinzhong"
+    },
+    {
+      "text": "唐中宗",
+      "personId": "li-xian"
+    },
+    {
+      "text": "唐玄宗",
+      "personId": "li-long-ji"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      },
+      {
+        "text": "唐朝",
+        "kind": "era",
+        "id": "tang"
+      }
+    ]
+  }
 }

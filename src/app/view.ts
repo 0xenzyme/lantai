@@ -5,12 +5,13 @@
 
 import { cardBio, renderEventCard, renderPersonCard, type CardContext } from './cards';
 import { ensurePersonBio } from './model';
+import { linkedBiography } from '../site/components';
 import { mountPortraits } from '../site/portrait';
 import type { EventRecord } from '../types';
 import { BAR_H, ROW_GAP, buildEventLayout, topicPeopleForView } from './layout';
 import { TYPE_NAMES } from './skins';
 import { esc, fmtYear } from './util';
-import { draw, skinPalette, visibleEvents } from './render';
+import { availableEvents, draw, skinPalette } from './render';
 import { dom, getHooks, state, STORAGE, type Selection } from './runtime';
 
 // ---------- 详情卡 ----------
@@ -101,8 +102,38 @@ async function fillCardBio(id: string): Promise<void> {
   if (target?.dataset.bioState === 'loading') {
     const first = cardBio(result.bio)?.trim();
     target.removeAttribute('data-bio-state');
-    target.textContent = first ?? '传记尚未整理。';
+    target.innerHTML = first ? linkedBiography(result, [first])[0] : '传记尚未整理。';
   }
+}
+
+export function rememberCardLink(link: HTMLAnchorElement): void {
+  const reading = {
+    selection: state.selected,
+    href: link.getAttribute('href'),
+    linkIndex: Array.from(dom.cardBody.querySelectorAll('a.lt-bio-link')).indexOf(link),
+    bodyTop: dom.cardBody.scrollTop,
+    cardTop: dom.card.scrollTop,
+  };
+  history.replaceState({ ...history.state, lantaiCardReading: reading }, '');
+}
+
+function restoreCardLink(selection: Selection): void {
+  const reading = history.state?.lantaiCardReading;
+  if (
+    !reading ||
+    reading.selection?.kind !== selection.kind ||
+    reading.selection.id !== selection.id ||
+    state.selected?.kind !== selection.kind ||
+    state.selected.id !== selection.id
+  )
+    return;
+  const link = dom.cardBody.querySelectorAll<HTMLAnchorElement>('a.lt-bio-link')[reading.linkIndex];
+  if (!link || link.getAttribute('href') !== reading.href) return;
+  dom.card.scrollTop = reading.cardTop;
+  dom.cardBody.scrollTop = reading.bodyTop;
+  link.focus({ preventScroll: true });
+  const { lantaiCardReading, ...rest } = history.state;
+  history.replaceState(rest, '');
 }
 
 export function showCard(selection: Selection): void {
@@ -112,7 +143,7 @@ export function showCard(selection: Selection): void {
   const context = cardContext(selection.id);
   if (selection.kind === 'person') {
     dom.cardBody.innerHTML = renderPersonCard(context, selection.id);
-    void fillCardBio(selection.id);
+    void fillCardBio(selection.id).then(() => restoreCardLink(selection));
   } else {
     const event = state.library.eventById.get(selection.id);
     if (!event) return;
@@ -129,6 +160,7 @@ export function showCard(selection: Selection): void {
   syncCardModal();
   dom.card.querySelector<HTMLElement>('.card-title')?.setAttribute('tabindex', '-1');
   dom.card.querySelector<HTMLElement>('.card-title')?.focus({ preventScroll: true });
+  if (selection.kind === 'event') restoreCardLink(selection);
   const detailButton = dom.cardActions.querySelector<HTMLAnchorElement>('[data-open-detail]');
   if (detailButton) {
     detailButton.dataset.entityKind = selection.kind;
@@ -196,24 +228,34 @@ export function buildLanePanel(): void {
       });
     }
   } else if (state.line !== 'people') {
-    const events = visibleEvents();
+    const events = availableEvents();
     for (const lane of buildEventLayout(events, state.line, new Set(), BAR_H + ROW_GAP)) {
       laneDefs.push({ id: lane.id, name: lane.name, color: lane.color, count: lane.items.length });
     }
   }
 
-  dom.laneList.innerHTML = laneDefs
-    .map(
-      (lane) => `
+  const LANE_VISIBLE = 4;
+  const laneGroup = dom.laneList.closest<HTMLElement>('.lt-filter-group');
+  if (laneGroup) laneGroup.hidden = state.line === 'people' && state.topicId === null && laneDefs.length === 0;
+  const needsCollapse = laneDefs.length > LANE_VISIBLE;
+  const headLanes = needsCollapse ? laneDefs.slice(0, LANE_VISIBLE) : laneDefs;
+  const restLanes = needsCollapse ? laneDefs.slice(LANE_VISIBLE) : [];
+  const laneRow = (lane: { id: string; name: string; color: string; count: number }) => `
     <label class="lane-row">
       <input type="checkbox" data-lane="${esc(lane.id)}" ${state.hiddenLanes.has(laneKey(lane.id)) ? '' : 'checked'} />
       <span class="lane-swatch" style="background:${esc(lane.color)}"></span>
       <span>${esc(lane.name)}</span>
       <span class="lane-count">${lane.count}</span>
     </label>
-  `,
-    )
-    .join('');
+  `;
+  dom.laneList.innerHTML =
+    headLanes.map(laneRow).join('') +
+    (restLanes.length
+      ? `<details class="lt-lane-more"${laneMoreOpen ? ' open' : ''}><summary>其余 ${restLanes.length} 类</summary>${restLanes.map(laneRow).join('')}</details>`
+      : '');
+  dom.laneList.querySelector('details.lt-lane-more')?.addEventListener('toggle', (event) => {
+    laneMoreOpen = (event.target as HTMLDetailsElement).open;
+  });
 
   const views = state.line === 'people' ? (state.topic?.views ?? []) : [];
   dom.laneChapters.innerHTML =
@@ -229,6 +271,8 @@ export function buildLanePanel(): void {
 }
 
 /** 泳道勾选按当前内容线隔离，避免人物泳道 id 与事件类型 id 互相影响。 */
+let laneMoreOpen = false;
+
 const laneKey = (id: string): string => (state.line === 'people' ? `lane:${id}` : `type:${id}`);
 
 export function toggleLane(id: string, show: boolean): void {
@@ -260,9 +304,9 @@ export function setAllLanes(show: boolean): void {
 
 export function syncStripToggle(): void {
   const inPeople = state.line === 'people';
-  dom.stripToggle.style.display = inPeople ? 'block' : 'none';
-  dom.stripToggle.textContent = state.stripOpen ? '事件条 ▴' : '事件条 ▾';
-  dom.stripToggle.setAttribute('aria-expanded', String(inPeople && state.stripOpen));
+  dom.stripToggle.hidden = !inPeople;
+  dom.stripToggle.setAttribute('aria-pressed', String(inPeople && state.stripOpen));
+  dom.stripToggle.classList.toggle('is-active', inPeople && state.stripOpen);
   document.body.classList.toggle('strip-open', inPeople && state.stripOpen);
   getHooks().resizeChart();
 }
@@ -378,7 +422,10 @@ export function eventTooltip(event: EventRecord): string {
 }
 
 let hintTimer = 0;
-const DEFAULT_HINT = '滚轮缩放 · 拖动平移 · 点击选中，再点取消';
+// 触屏设备没有滚轮，提示要按输入方式切换。
+const DEFAULT_HINT = window.matchMedia('(pointer: coarse)').matches
+  ? '双指捏合缩放 · 拖动平移 · 轻点选中，再点取消'
+  : '滚轮缩放 · 拖动平移 · 点击选中，再点取消';
 
 export function flashHint(text: string): void {
   dom.hint.textContent = text;

@@ -147,7 +147,15 @@
           "part": "卷059·五宗世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘彻",
+            "personId": "liu-che"
+          }
+        ]
+      }
     },
     {
       "id": "fei-taizi-wang-linjiang",
@@ -171,7 +179,15 @@
           "part": "卷016",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "窦婴",
+            "personId": "dou-ying"
+          }
+        ]
+      }
     },
     {
       "id": "zheng-yi-zisha-zhongweifu",
@@ -200,7 +216,20 @@
           "part": "卷016",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "魏其侯",
+            "personId": "dou-ying"
+          },
+          {
+            "text": "江陵",
+            "kind": "place",
+            "id": "jiangling"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -239,5 +268,36 @@
       "part": "卷016",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "汉景帝",
+      "personId": "liu-qi"
+    },
+    {
+      "text": "河间献王",
+      "personId": "liu-de"
+    },
+    {
+      "text": "刘彻",
+      "personId": "liu-che"
+    },
+    {
+      "text": "窦婴",
+      "personId": "dou-ying"
+    },
+    {
+      "text": "刘武",
+      "personId": "liu-wu"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "江陵",
+        "kind": "place",
+        "id": "jiangling"
+      }
+    ]
+  }
 }

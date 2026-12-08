@@ -341,7 +341,15 @@
           "part": "卷149·夏原吉传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "夏原吉",
+            "personId": "xia-yuanji"
+          }
+        ]
+      }
     }
   ],
   "experiences": [
@@ -358,7 +366,16 @@
           "part": "卷9·本纪第九 宣宗",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "北京",
+            "kind": "place",
+            "id": "beijing"
+          }
+        ]
+      }
     },
     {
       "id": "li-taisun",
@@ -426,5 +443,25 @@
       "part": "卷9·本纪第九 宣宗",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "朱高炽",
+      "personId": "zhu-gaochi"
+    },
+    {
+      "text": "于谦",
+      "personId": "yu-qian"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "北京",
+        "kind": "place",
+        "id": "beijing",
+        "occurrence": 1
+      }
+    ]
+  }
 }

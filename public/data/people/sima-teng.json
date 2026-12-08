@@ -93,7 +93,15 @@
           "part": "卷085·晋纪七·永安元年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "成都王颖",
+            "personId": "sima-ying"
+          }
+        ]
+      }
     },
     {
       "id": "daling-bai-liuyuan",
@@ -108,7 +116,15 @@
           "part": "卷085·晋纪七·永安元年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘渊",
+            "personId": "liu-yuan"
+          }
+        ]
+      }
     },
     {
       "id": "yongjia-1-xincai",
@@ -143,7 +159,15 @@
           "part": "卷005·怀帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "石勒",
+            "personId": "shi-le"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -167,5 +191,20 @@
       "part": "卷005·怀帝纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "成都王颖",
+      "personId": "sima-ying"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "邺城",
+        "kind": "place",
+        "id": "yecheng"
+      }
+    ]
+  }
 }

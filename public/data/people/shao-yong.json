@@ -151,7 +151,19 @@
           "part": "卷四百二十七·邵雍传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "富弼",
+            "personId": "fu-bi"
+          },
+          {
+            "text": "司马光",
+            "personId": "sima-guang"
+          }
+        ]
+      }
     },
     {
       "id": "shao-yong-huangji",
@@ -200,5 +212,32 @@
       "part": "卷四十七至卷七十三",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "周敦颐",
+      "personId": "zhou-dunyi"
+    },
+    {
+      "text": "程颢",
+      "personId": "cheng-hao"
+    },
+    {
+      "text": "富弼",
+      "personId": "fu-bi"
+    },
+    {
+      "text": "司马光",
+      "personId": "sima-guang"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

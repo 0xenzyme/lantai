@@ -81,7 +81,35 @@
           "note": "與胡大海克徽州，遷行樞密院判官守之",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "朱元璋",
+            "personId": "zhu-yuanzhang"
+          },
+          {
+            "text": "邓愈",
+            "personId": "deng-yu-1377"
+          },
+          {
+            "text": "徽州",
+            "kind": "place",
+            "id": "huizhou"
+          }
+        ],
+        "result": [
+          {
+            "text": "邓愈",
+            "personId": "deng-yu-1377"
+          },
+          {
+            "text": "徽州",
+            "kind": "place",
+            "id": "huizhou"
+          }
+        ]
+      }
     }
   ],
   "people": [
@@ -105,6 +133,10 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "song",
+        "mongol"
+      ],
       "roles": [
         "active"
       ]
@@ -139,6 +171,13 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "yuan",
+        "ming"
+      ],
+      "aliases": [
+        "友德"
+      ],
       "roles": [
         "event"
       ],
@@ -182,6 +221,10 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "yuan",
+        "ming"
+      ],
       "roles": [
         "event"
       ],
@@ -206,6 +249,9 @@
         "birthPlaceId": "huizhou",
         "lane": ""
       },
+      "eraIds": [
+        "ming"
+      ],
       "roles": [
         "origin"
       ]
@@ -233,6 +279,9 @@
         "birthPlaceId": "huizhou",
         "lane": ""
       },
+      "eraIds": [
+        "qing"
+      ],
       "roles": [
         "origin"
       ],
@@ -257,6 +306,9 @@
         "birthPlaceId": "huizhou",
         "lane": ""
       },
+      "eraIds": [
+        "qing"
+      ],
       "roles": [
         "origin"
       ],
@@ -280,6 +332,9 @@
         "birthPlaceId": "huizhou",
         "lane": ""
       },
+      "eraIds": [
+        "qing"
+      ],
       "roles": [
         "origin"
       ],
@@ -290,9 +345,29 @@
   "collectionRecords": [],
   "eraBreakdown": [
     {
+      "eraId": "song",
+      "eraName": "宋",
+      "eventCount": 0
+    },
+    {
+      "eraId": "mongol",
+      "eraName": "大蒙古国",
+      "eventCount": 0
+    },
+    {
       "eraId": "yuan",
       "eraName": "元",
       "eventCount": 1
+    },
+    {
+      "eraId": "ming",
+      "eraName": "明",
+      "eventCount": 0
+    },
+    {
+      "eraId": "qing",
+      "eraName": "清",
+      "eventCount": 0
     }
   ]
 }

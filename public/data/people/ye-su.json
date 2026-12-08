@@ -87,7 +87,20 @@
           "part": "也速传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "脱脱",
+            "personId": "tuo-tuo"
+          },
+          {
+            "text": "徐州",
+            "kind": "place",
+            "id": "xuzhou"
+          }
+        ]
+      }
     },
     {
       "id": "ye-su-shandong",
@@ -115,7 +128,19 @@
           "part": "也速传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "扩廓帖木儿",
+            "personId": "kuokuo-tiemuer-1375"
+          },
+          {
+            "text": "也先不花",
+            "personId": "ye-xian-bu-hua"
+          }
+        ]
+      }
     },
     {
       "id": "ye-su-mozhou",
@@ -139,5 +164,33 @@
       "part": "也速传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "脱脱",
+      "personId": "tuo-tuo"
+    },
+    {
+      "text": "孛罗帖木儿",
+      "personId": "bo-luo-tie-mu-er"
+    },
+    {
+      "text": "扩廓帖木儿",
+      "personId": "kuokuo-tiemuer-1375"
+    },
+    {
+      "text": "也先不花",
+      "personId": "ye-xian-bu-hua"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "徐州",
+        "kind": "place",
+        "id": "xuzhou",
+        "occurrence": 1
+      }
+    ]
+  }
 }

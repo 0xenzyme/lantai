@@ -171,7 +171,20 @@
           "part": "卷九十三·列传第三十一·宗浩传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "韩侂胄",
+            "personId": "han-tuozhou"
+          },
+          {
+            "text": "襄阳",
+            "kind": "place",
+            "id": "xiangyang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -190,5 +203,34 @@
       "part": "卷九十四·列传第三十二·瑤里孛迭传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "完颜襄",
+      "personId": "wanyan-xiang"
+    },
+    {
+      "text": "韩侂胄",
+      "personId": "han-tuozhou"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "北京",
+        "kind": "place",
+        "id": "beijing"
+      },
+      {
+        "text": "襄阳",
+        "kind": "place",
+        "id": "xiangyang"
+      },
+      {
+        "text": "嘉定和议",
+        "kind": "event",
+        "id": "jiading-heyi"
+      }
+    ]
+  }
 }

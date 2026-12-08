@@ -104,7 +104,15 @@
           "part": "魏书·武帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "贾诩",
+            "personId": "jia-xu"
+          }
+        ]
+      }
     },
     {
       "id": "zhuo-tianzi",
@@ -118,7 +126,15 @@
           "part": "魏书·董二袁刘传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "郭汜",
+            "personId": "guo-si"
+          }
+        ]
+      }
     },
     {
       "id": "jianan2-zhu",
@@ -152,5 +168,32 @@
       "part": "吴书·孙坚传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "郭汜",
+      "personId": "guo-si"
+    },
+    {
+      "text": "贾诩",
+      "personId": "jia-xu"
+    },
+    {
+      "text": "孙坚",
+      "personId": "sun-jian"
+    },
+    {
+      "text": "刘表",
+      "personId": "liu-biao"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      }
+    ]
+  }
 }

@@ -1,4 +1,29 @@
 {
+  "proseLinks": {
+    "summary": [
+      {
+        "text": "建国号大元",
+        "kind": "event",
+        "id": "dayuan-jianguo"
+      },
+      {
+        "text": "行省制",
+        "kind": "concept",
+        "id": "xingsheng-zhi"
+      }
+    ],
+    "body": [
+      {
+        "text": "铁木真",
+        "personId": "tie-mu-zhen"
+      },
+      {
+        "text": "大蒙古国",
+        "kind": "era",
+        "id": "mongol"
+      }
+    ]
+  },
   "id": "yuan",
   "name": "元",
   "from": 1271,
@@ -254,7 +279,25 @@
           "part": "世祖本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "史天泽",
+            "personId": "shi-tianze"
+          },
+          {
+            "text": "行中书省",
+            "kind": "concept",
+            "id": "xingsheng-zhi"
+          },
+          {
+            "text": "民国",
+            "kind": "era",
+            "id": "minguo"
+          }
+        ]
+      }
     },
     {
       "id": "dayuan-jianguo",
@@ -309,7 +352,19 @@
           "note": "建国号曰大元，从刘秉忠请",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "忽必烈",
+            "personId": "hu-bi-lie"
+          },
+          {
+            "text": "刘秉忠",
+            "personId": "liu-bingzhong"
+          }
+        ]
+      }
     },
     {
       "id": "yashan-zhizhan",
@@ -377,7 +432,28 @@
           "note": "二月陆秀夫负赵昺投海",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "张弘范",
+            "personId": "zhang-hongfan"
+          },
+          {
+            "text": "张世杰",
+            "personId": "zhang-shijie"
+          },
+          {
+            "text": "陆秀夫",
+            "personId": "lu-xiufu"
+          },
+          {
+            "text": "崖山",
+            "kind": "place",
+            "id": "yashan"
+          }
+        ]
+      }
     },
     {
       "id": "hongjin-qiyi",
@@ -425,7 +501,27 @@
           "note": "五月刘福通以红巾陷颍州",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "刘福通",
+            "personId": "liu-futong"
+          },
+          {
+            "text": "韩山童",
+            "personId": "han-shantong"
+          },
+          {
+            "text": "韩林儿",
+            "personId": "han-liner"
+          },
+          {
+            "text": "徐寿辉",
+            "personId": "xu-shouhui"
+          }
+        ]
+      }
     },
     {
       "id": "dadu-xianluo",
@@ -486,7 +582,20 @@
           "note": "八月庚午徐达入元都",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "徐达",
+            "personId": "xu-da"
+          },
+          {
+            "text": "元朝",
+            "kind": "era",
+            "id": "yuan"
+          }
+        ]
+      }
     }
   ],
   "collections": [
@@ -499,6 +608,14 @@
   ],
   "collectionRecords": [
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "徐光启",
+            "personId": "xu-guangqi"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "gudai-kexuejia",
       "name": "古代科学家",
@@ -534,6 +651,14 @@
       "featuredMembers": []
     },
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "王祯",
+            "personId": "wang-zhen"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "gudai-nongxuejia",
       "name": "古代农学家",
@@ -560,6 +685,22 @@
       "featuredMembers": []
     },
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "郭守敬",
+            "personId": "guo-shoujing"
+          },
+          {
+            "text": "徐光启",
+            "personId": "xu-guangqi"
+          },
+          {
+            "text": "梅文鼎",
+            "personId": "mei-wending"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "gudai-tianwen-shuxue",
       "name": "古代天文历算家",
@@ -603,6 +744,18 @@
       "featuredMembers": []
     },
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "杨坚",
+            "personId": "yang-jian"
+          },
+          {
+            "text": "赵匡胤",
+            "personId": "zhao-kuangyin"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "kai-guo-huang-di",
       "name": "开国皇帝",
@@ -836,6 +989,22 @@
       ]
     },
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "苏轼",
+            "personId": "su-shi"
+          },
+          {
+            "text": "贾鲁",
+            "personId": "jia-lu"
+          },
+          {
+            "text": "潘季驯",
+            "personId": "pan-jixun"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "lidai-zhishui",
       "name": "历代治水名臣",
@@ -875,6 +1044,26 @@
       "featuredMembers": []
     },
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "黄公望",
+            "personId": "huang-gongwang"
+          },
+          {
+            "text": "吴镇",
+            "personId": "wu-zhen"
+          },
+          {
+            "text": "倪瓒",
+            "personId": "ni-zan"
+          },
+          {
+            "text": "王蒙",
+            "personId": "wang-meng-1385"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "yuan-sijia",
       "name": "元四家",

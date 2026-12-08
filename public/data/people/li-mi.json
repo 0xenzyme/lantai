@@ -196,7 +196,16 @@
           "part": "卷五十三·列传第三·李密",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      }
     },
     {
       "id": "wagang-xingluocang",
@@ -210,7 +219,19 @@
           "part": "卷一百八十三",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "翟让",
+            "personId": "zhai-rang"
+          },
+          {
+            "text": "张须陀",
+            "personId": "zhang-xu-tuo"
+          }
+        ]
+      }
     },
     {
       "id": "mangshan-shoucuo",
@@ -230,7 +251,19 @@
           "part": "卷一百八十六",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "翟让",
+            "personId": "zhai-rang"
+          },
+          {
+            "text": "王世充",
+            "personId": "wang-shichong"
+          }
+        ]
+      }
     },
     {
       "id": "jiangtang-fupan",
@@ -264,5 +297,44 @@
       "part": "卷一百八十二至一百八十六",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "翟让",
+      "personId": "zhai-rang"
+    },
+    {
+      "text": "张须陀",
+      "personId": "zhang-xu-tuo"
+    },
+    {
+      "text": "徐世勣",
+      "personId": "xu-shi-ji"
+    },
+    {
+      "text": "杨侗",
+      "personId": "yang-dong"
+    },
+    {
+      "text": "宇文化及",
+      "personId": "yu-wen-huaji"
+    },
+    {
+      "text": "王世充",
+      "personId": "wang-shichong"
+    },
+    {
+      "text": "唐高祖李渊",
+      "personId": "li-yuan"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "隋朝",
+        "kind": "era",
+        "id": "sui"
+      }
+    ]
+  }
 }

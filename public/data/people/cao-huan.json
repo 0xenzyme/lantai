@@ -188,7 +188,15 @@
           "part": "卷七十七·魏纪九",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "郭太后",
+            "personId": "guo-hou-mingyuan"
+          }
+        ]
+      }
     },
     {
       "id": "zhonghui-dengai-mieshu",
@@ -202,7 +210,23 @@
           "part": "魏书·三少帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "邓艾",
+            "personId": "deng-ai"
+          },
+          {
+            "text": "钟会",
+            "personId": "zhong-hui"
+          },
+          {
+            "text": "刘禅",
+            "personId": "liu-shan"
+          }
+        ]
+      }
     },
     {
       "id": "chan-wei-yu-jin",
@@ -222,7 +246,15 @@
           "part": "卷三·帝纪第三",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "司马炎",
+            "personId": "sima-yan"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -251,5 +283,41 @@
       "part": "卷八十四·晋纪六",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "司马昭",
+      "personId": "sima-zhao"
+    },
+    {
+      "text": "司马炎",
+      "personId": "sima-yan"
+    },
+    {
+      "text": "郭太后",
+      "personId": "guo-hou-mingyuan"
+    },
+    {
+      "text": "刘禅",
+      "personId": "liu-shan"
+    },
+    {
+      "text": "邓艾",
+      "personId": "deng-ai"
+    },
+    {
+      "text": "钟会",
+      "personId": "zhong-hui"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang",
+        "occurrence": 1
+      }
+    ]
+  }
 }

@@ -147,7 +147,15 @@
           "part": "卷006·武帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "孝景王皇后",
+            "personId": "wang-hou-jing"
+          }
+        ]
+      }
     },
     {
       "id": "jianyuan-taiwei",
@@ -167,7 +175,15 @@
           "part": "卷019·百官公卿表",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "魏其侯",
+            "personId": "dou-ying"
+          }
+        ]
+      }
     },
     {
       "id": "mian-taiwei",
@@ -207,7 +223,15 @@
           "part": "卷017·汉纪九",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "韩安国",
+            "personId": "han-anguo"
+          }
+        ]
+      }
     },
     {
       "id": "maxi-wei-wanghui",
@@ -227,7 +251,15 @@
           "part": "卷018·汉纪十",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王恢",
+            "personId": "wang-hui"
+          }
+        ]
+      }
     },
     {
       "id": "huzi-zusai",
@@ -273,7 +305,15 @@
           "part": "卷018·汉纪十",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "魏其侯",
+            "personId": "dou-ying"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -306,6 +346,24 @@
       "work": "资治通鉴",
       "part": "卷018·汉纪十",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "孝景王皇后",
+      "personId": "wang-hou-jing"
+    },
+    {
+      "text": "窦婴",
+      "personId": "dou-ying"
+    },
+    {
+      "text": "韩安国",
+      "personId": "han-anguo"
+    },
+    {
+      "text": "王恢",
+      "personId": "wang-hui"
     }
   ]
 }

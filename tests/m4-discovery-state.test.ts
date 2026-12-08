@@ -59,7 +59,15 @@ test('群像搜索按题名、成员、标签分档；可信度文字和年份�
       new RegExp(`<summary>生年份说明[^]*data-credibility="${tier}"[^]*</summary><p>&lt;说明&gt;</p>`),
     );
   }
-  assert.match(accuracyNote('exact', '直载', '卒'), /<summary>卒年份说明<\/summary>/);
+  assert.match(
+    accuracyNote('exact', '直载', '卒'),
+    /<summary>卒年份说明 <span class="lt-credibility-badge" data-credibility="exact">正史直载<\/span><\/summary>/,
+  );
+  assert.equal(accuracyNote('unknown', undefined, '生'), '');
+  assert.equal(
+    accuracyNote('exact', undefined, '生'),
+    '<span class="lt-credibility-badge" data-credibility="exact">正史直载</span>',
+  );
 });
 
 test('群像目录从路由加载时代，先按命中档位再排序，仅列出可命中的时代', async (t) => {
@@ -115,12 +123,19 @@ test('群像目录从路由加载时代，先按命中档位再排序，仅列�
   assert.deepEqual(ids(render('?q=孔丘')), ['member']);
   assert.match(page.content, /原始名册/);
   assert.deepEqual(ids(render('?sort=era')), ['member', 'exact', 'partial', 'tag']);
-  const chips = (html: string) => html.match(/aria-label="时代筛选">([^]*?)<\/nav>/)?.[1];
-  assert.match(chips(page.content)!, />late<[^]*>early</);
-  assert.doesNotMatch(chips(page.content)!, /empty/);
-  assert.equal(chips(render('?q=本传')), undefined);
+  const eraOptions = (html: string) =>
+    [...html.matchAll(/<option value="([^"]+)"[^>]*>([^<]+)<\/option>/g)]
+      .filter((entry) => /dynasty=/.test(entry[1]))
+      .map((entry) => entry[2]);
+  assert.deepEqual(eraOptions(page.content), ['late（3）', 'early（1）']);
+  assert.deepEqual(eraOptions(render('?q=本传')), ['late（1）']);
   const filtered = render('?q=仲尼&dynasty=early&sort=era');
   assert.deepEqual(ids(filtered), ['member']);
-  assert.match(chips(filtered)!, /dynasty=late[^"]*sort=era[^"]*page=1/);
-  assert.match(chips(render('?q=missing&dynasty=early'))!, /全部时代/);
+  const switchEra = filtered.match(/href="([^"]+)" data-site-link data-index-focus="dynasty:late"/)![1];
+  const query = new URL(switchEra.replaceAll('&amp;', '&'), 'http://localhost').searchParams;
+  assert.equal(query.get('dynasty'), 'late');
+  assert.equal(query.get('q'), '仲尼');
+  assert.equal(query.get('sort'), 'era');
+  assert.equal(query.has('page'), false);
+  assert.match(render('?q=missing&dynasty=early'), /data-index-focus="dynasty:"/);
 });

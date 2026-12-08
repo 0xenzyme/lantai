@@ -151,7 +151,15 @@
           "part": "卷六十四·列传第二十九 来护儿",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "贺若弼",
+            "personId": "he-ruo-bi"
+          }
+        ]
+      }
     },
     {
       "id": "ping-jiangnan",
@@ -176,7 +184,20 @@
           "part": "卷一百七十七至一百八十五",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "杨素",
+            "personId": "yang-su"
+          },
+          {
+            "text": "泉州",
+            "kind": "place",
+            "id": "quanzhou"
+          }
+        ]
+      }
     },
     {
       "id": "sandian-zheng-gaoliuli",
@@ -215,7 +236,15 @@
           "part": "卷一百七十七至一百八十五",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "宇文述",
+            "personId": "yu-wen-shu"
+          }
+        ]
+      }
     },
     {
       "id": "jiangdu-zhinan",
@@ -235,7 +264,15 @@
           "part": "卷一百七十七至一百八十五",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "宇文化及",
+            "personId": "yu-wen-huaji"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -254,5 +291,36 @@
       "part": "卷一百七十七至一百八十五",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "贺若弼",
+      "personId": "he-ruo-bi"
+    },
+    {
+      "text": "杨素",
+      "personId": "yang-su"
+    },
+    {
+      "text": "宇文述",
+      "personId": "yu-wen-shu"
+    },
+    {
+      "text": "杨玄感",
+      "personId": "yang-xuan-gan"
+    },
+    {
+      "text": "宇文化及",
+      "personId": "yu-wen-huaji"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "辽东之役",
+        "kind": "event",
+        "id": "sui-zheng-gaogouli"
+      }
+    ]
+  }
 }

@@ -211,7 +211,15 @@
           "part": "卷七十四·魏纪六",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "崔林",
+            "personId": "cui-lin"
+          }
+        ]
+      }
     },
     {
       "id": "tu-pushe",
@@ -241,7 +249,15 @@
           "part": "魏书·三少帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "何晏",
+            "personId": "he-yan"
+          }
+        ]
+      }
     },
     {
       "id": "fu-xuanju",
@@ -291,7 +307,15 @@
           "part": "卷七十七·魏纪九",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王观",
+            "personId": "wang-guan"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -349,6 +373,24 @@
       "work": "隋书",
       "part": "卷34·经籍志",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "曹操",
+      "personId": "cao-cao"
+    },
+    {
+      "text": "崔林",
+      "personId": "cui-lin"
+    },
+    {
+      "text": "何晏",
+      "personId": "he-yan"
+    },
+    {
+      "text": "王观",
+      "personId": "wang-guan"
     }
   ]
 }

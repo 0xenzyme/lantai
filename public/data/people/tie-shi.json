@@ -133,7 +133,15 @@
           "part": "卷二十八·英宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "拜住",
+            "personId": "bai-zhu"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -147,5 +155,24 @@
       "part": "泰定帝本纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "铁木迭儿",
+      "personId": "tie-mu-dieer"
+    },
+    {
+      "text": "拜住",
+      "personId": "bai-zhu"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "南坡之变",
+        "kind": "event",
+        "id": "nanpo-zhibian"
+      }
+    ]
+  }
 }

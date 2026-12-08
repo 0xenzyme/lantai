@@ -7,7 +7,7 @@ import type {
   CollectionMember,
   CollectionRouteStep,
   CollectionView,
-  Person,
+  CollectionPerson,
   PersonDetail,
 } from '../types';
 
@@ -40,7 +40,7 @@ export interface CollectionWorksResult {
 }
 
 export interface CollectionMemberRecord extends CollectionMember {
-  person: Person;
+  person: CollectionPerson;
 }
 
 export function availableCollectionViews(collection: CollectionDetail): CollectionView[] {
@@ -113,7 +113,7 @@ export function orderedRouteSteps(collection: CollectionDetail): CollectionRoute
 }
 
 export interface CollectionRelatedPersonRecord extends CollectionRelatedPerson {
-  person: Person;
+  person: CollectionPerson;
 }
 
 export function collectionRelatedPeople(collection: CollectionDetail): CollectionRelatedPersonRecord[] {

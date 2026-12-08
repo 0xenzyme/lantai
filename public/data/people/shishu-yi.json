@@ -53,7 +53,15 @@
           "part": "襄公十有四年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "卫献公",
+            "personId": "wei-xiangong"
+          }
+        ]
+      }
     },
     {
       "id": "remonstrance-on-restoration",
@@ -129,5 +137,20 @@
       "part": "十二諸侯年表",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "卫献公",
+      "personId": "wei-xiangong"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "夏朝",
+        "kind": "era",
+        "id": "xia"
+      }
+    ]
+  }
 }

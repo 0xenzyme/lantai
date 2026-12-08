@@ -18,6 +18,15 @@
   "dynasties": [
     "warring-states"
   ],
+  "proseLinks": {
+    "role:0": [
+      {
+        "text": "齐魏马陵之战",
+        "kind": "event",
+        "id": "maling-zhizhan"
+      }
+    ]
+  },
   "contractVersion": 1,
   "eraRoles": [
     {
@@ -84,7 +93,39 @@
           "part": "卷002·周纪二",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "孙膑",
+            "personId": "sun-bin"
+          },
+          {
+            "text": "庞涓",
+            "personId": "pang-juan"
+          },
+          {
+            "text": "马陵",
+            "kind": "place",
+            "id": "maling"
+          }
+        ],
+        "result": [
+          {
+            "text": "孙膑",
+            "personId": "sun-bin"
+          },
+          {
+            "text": "庞涓",
+            "personId": "pang-juan"
+          },
+          {
+            "text": "马陵",
+            "kind": "place",
+            "id": "maling"
+          }
+        ]
+      }
     }
   ],
   "people": [
@@ -115,6 +156,9 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "warring-states"
+      ],
       "roles": [
         "event",
         "experience",
@@ -151,6 +195,9 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "warring-states"
+      ],
       "roles": [
         "event",
         "experience",
@@ -188,6 +235,14 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "warring-states"
+      ],
+      "aliases": [
+        "田忌",
+        "田期",
+        "陈忌"
+      ],
       "roles": [
         "active"
       ]

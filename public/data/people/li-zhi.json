@@ -574,7 +574,15 @@
           "part": "卷4·本纪第四 高宗上",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "长孙无忌",
+            "personId": "zhangsun-wu-ji"
+          }
+        ]
+      }
     },
     {
       "id": "yonghui-zhizhi",
@@ -594,7 +602,19 @@
           "part": "卷50·志第三十 刑法",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "长孙无忌",
+            "personId": "zhangsun-wu-ji"
+          },
+          {
+            "text": "褚遂良",
+            "personId": "chu-sui-liang"
+          }
+        ]
+      }
     },
     {
       "id": "fei-wang-li-wu",
@@ -613,7 +633,19 @@
           "part": "卷105·列传第三十 长孙无忌",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "褚遂良",
+            "personId": "chu-sui-liang"
+          },
+          {
+            "text": "长孙无忌",
+            "personId": "zhangsun-wu-ji"
+          }
+        ]
+      }
     },
     {
       "id": "tai-shan-fengshan",
@@ -692,5 +724,73 @@
       "part": "卷203·唐纪十九",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "李世民",
+      "personId": "li-shimin"
+    },
+    {
+      "text": "长孙无忌",
+      "personId": "zhangsun-wu-ji"
+    },
+    {
+      "text": "褚遂良",
+      "personId": "chu-sui-liang"
+    },
+    {
+      "text": "李勣",
+      "personId": "xu-shi-ji"
+    },
+    {
+      "text": "许敬宗",
+      "personId": "xu-jingzong"
+    },
+    {
+      "text": "李义府",
+      "personId": "li-yi-fu"
+    },
+    {
+      "text": "韩瑗",
+      "personId": "han-yuan"
+    },
+    {
+      "text": "来济",
+      "personId": "lai-ji"
+    },
+    {
+      "text": "苏定方",
+      "personId": "su-ding-fang"
+    },
+    {
+      "text": "刘仁轨",
+      "personId": "liu-ren-gui"
+    },
+    {
+      "text": "裴行俭",
+      "personId": "pei-xing-jian"
+    },
+    {
+      "text": "沙钵罗可汗",
+      "personId": "a-shi-na-he-lu"
+    },
+    {
+      "text": "李显",
+      "personId": "li-xian"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "废王立武",
+        "kind": "event",
+        "id": "fei-wang-li-wu"
+      },
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

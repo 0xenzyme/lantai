@@ -421,14 +421,14 @@
 .lt-event-page .lt-event-causality-item {
   min-width: 0;
   padding: 12px 14px;
-  border: 1px solid var(--lt-border-subtle);
-  border-left: 3px solid var(--lt-accent);
+  border: 1px solid color-mix(in srgb, var(--lt-accent) 55%, var(--lt-border-subtle));
   border-radius: 8px;
-  background: var(--lt-surface);
+  background: color-mix(in srgb, var(--lt-accent) 7%, var(--lt-surface));
 }
 
 .lt-event-page .lt-event-causality-group[data-causality-role='causes'] .lt-event-causality-item {
-  border-left-color: var(--lt-link);
+  border-color: color-mix(in srgb, var(--lt-link) 45%, var(--lt-border-subtle));
+  background: color-mix(in srgb, var(--lt-link) 6%, var(--lt-surface));
 }
 
 .lt-event-page .lt-event-causality-item .lt-event-row-title .lt-related-name {

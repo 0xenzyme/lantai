@@ -437,7 +437,16 @@
           "part": "卷三百二十七·列传第八十六·王安石",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "宋朝",
+            "kind": "era",
+            "id": "song"
+          }
+        ]
+      }
     },
     {
       "id": "xining-bianfa",
@@ -470,7 +479,15 @@
           "part": "卷三百二十七·列传第八十六·王安石",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王韶",
+            "personId": "wang-shao"
+          }
+        ]
+      }
     },
     {
       "id": "banshan-zhushu",
@@ -485,7 +502,15 @@
           "part": "卷三百二十七·列传第八十六·王安石",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "吕惠卿",
+            "personId": "lv-huiqing"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -504,5 +529,44 @@
       "part": "卷七十九·王安石传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "王韶",
+      "personId": "wang-shao"
+    },
+    {
+      "text": "吕惠卿",
+      "personId": "lv-huiqing"
+    },
+    {
+      "text": "曾布",
+      "personId": "zeng-bu"
+    },
+    {
+      "text": "司马光",
+      "personId": "sima-guang"
+    },
+    {
+      "text": "韩琦",
+      "personId": "han-qi"
+    },
+    {
+      "text": "富弼",
+      "personId": "fu-bi"
+    },
+    {
+      "text": "苏轼",
+      "personId": "su-shi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "青苗法",
+        "kind": "concept",
+        "id": "qingmiao-yifa"
+      }
+    ]
+  }
 }

@@ -118,7 +118,15 @@
           "part": "卷013",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "朱虚侯",
+            "personId": "liu-zhang-chengyang"
+          }
+        ]
+      }
     },
     {
       "id": "chugong-li-wendi",
@@ -227,5 +235,28 @@
       "part": "卷014",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "齐哀王刘襄",
+      "personId": "liu-xiang-qi"
+    },
+    {
+      "text": "朱虚侯",
+      "personId": "liu-zhang-chengyang"
+    },
+    {
+      "text": "刘恒",
+      "personId": "liu-heng"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "荥阳",
+        "kind": "place",
+        "id": "xingyang"
+      }
+    ]
+  }
 }

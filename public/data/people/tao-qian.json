@@ -110,7 +110,15 @@
           "part": "魏书·武帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘备",
+            "personId": "liu-bei"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -129,5 +137,21 @@
       "part": "蜀书·先主传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "刘备",
+      "personId": "liu-bei"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "徐州",
+        "kind": "place",
+        "id": "xuzhou",
+        "occurrence": 3
+      }
+    ]
+  }
 }

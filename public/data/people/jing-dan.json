@@ -171,7 +171,19 @@
           "part": "卷39",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "耿弇",
+            "personId": "geng-yan"
+          },
+          {
+            "text": "寇恂",
+            "personId": "kou-xun"
+          }
+        ]
+      }
     },
     {
       "id": "bai-piaoqi-dajiangjun",
@@ -197,7 +209,15 @@
           "part": "卷40",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "吴汉",
+            "personId": "wu-han"
+          }
+        ]
+      }
     },
     {
       "id": "feng-liyang-wuxiao-hongnong",
@@ -218,7 +238,23 @@
           "part": "卷40",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "吴汉",
+            "personId": "wu-han"
+          },
+          {
+            "text": "耿弇",
+            "personId": "geng-yan"
+          },
+          {
+            "text": "朱祐",
+            "personId": "zhu-you"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -241,6 +277,28 @@
       "work": "资治通鉴",
       "part": "卷40",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "耿弇",
+      "personId": "geng-yan"
+    },
+    {
+      "text": "寇恂",
+      "personId": "kou-xun"
+    },
+    {
+      "text": "吴汉",
+      "personId": "wu-han"
+    },
+    {
+      "text": "祭遵",
+      "personId": "jia-zun"
+    },
+    {
+      "text": "朱祐",
+      "personId": "zhu-you"
     }
   ]
 }

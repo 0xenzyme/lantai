@@ -77,7 +77,15 @@
           "part": "卷124·陈友定附传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "陈友谅",
+            "personId": "chen-youliang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -91,5 +99,24 @@
       "part": "卷124·陈友定传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "陈友谅",
+      "personId": "chen-youliang"
+    },
+    {
+      "text": "汤和",
+      "personId": "tang-he"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "福州",
+        "kind": "place",
+        "id": "fuzhou"
+      }
+    ]
+  }
 }

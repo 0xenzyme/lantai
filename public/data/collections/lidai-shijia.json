@@ -1,4 +1,51 @@
 {
+  "proseLinks": {
+    "body": [
+      {
+        "text": "司马迁",
+        "personId": "sima-qian"
+      },
+      {
+        "text": "司马光",
+        "personId": "sima-guang"
+      },
+      {
+        "text": "班固",
+        "personId": "ban-gu"
+      },
+      {
+        "text": "班昭",
+        "personId": "ban-zhao"
+      },
+      {
+        "text": "陈寿",
+        "personId": "chen-shou"
+      }
+    ],
+    "listBasis": [
+      {
+        "text": "班固",
+        "personId": "ban-gu"
+      },
+      {
+        "text": "班昭",
+        "personId": "ban-zhao"
+      }
+    ],
+    "member:ban-zhao": [
+      {
+        "text": "班固",
+        "personId": "ban-gu"
+      }
+    ],
+    "member:chen-shou": [
+      {
+        "text": "西晋",
+        "kind": "era",
+        "id": "western-jin"
+      }
+    ]
+  },
   "id": "lidai-shijia",
   "status": "published",
   "name": "历代史家",
@@ -129,7 +176,23 @@
         "qufu",
         "xuzhou"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "司马谈",
+          "personId": "sima-tan"
+        },
+        {
+          "text": "李陵",
+          "personId": "li-ling"
+        }
+      ],
+      "aliases": [
+        "司马迁",
+        "太史公",
+        "子长",
+        "司马子长"
+      ]
     },
     {
       "id": "ban-gu",
@@ -159,7 +222,34 @@
       "activePlaces": [
         "luoyang"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "刘苍",
+          "personId": "liu-cang"
+        },
+        {
+          "text": "李育",
+          "personId": "li-yu-79"
+        },
+        {
+          "text": "窦宪",
+          "personId": "dou-xian"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      },
+      "aliases": [
+        "班固",
+        "孟坚"
+      ]
     },
     {
       "id": "ban-zhao",
@@ -189,7 +279,43 @@
       "activePlaces": [
         "luoyang"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "班固",
+          "personId": "ban-gu"
+        },
+        {
+          "text": "班超",
+          "personId": "ban-chao"
+        },
+        {
+          "text": "马融",
+          "personId": "ma-rong"
+        },
+        {
+          "text": "邓太后",
+          "personId": "deng-sui"
+        },
+        {
+          "text": "邓骘",
+          "personId": "deng-zhi-121"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      },
+      "aliases": [
+        "班昭",
+        "曹大家",
+        "惠班"
+      ]
     },
     {
       "id": "chen-shou",
@@ -217,7 +343,26 @@
       "activePlaces": [
         "luoyang"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "张华",
+          "personId": "zhang-hua"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      },
+      "aliases": [
+        "陈寿",
+        "陈承祚"
+      ]
     },
     {
       "id": "sima-guang",
@@ -251,7 +396,53 @@
         "kaifeng",
         "luoyang"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "宋神宗",
+          "personId": "zhao-xu"
+        },
+        {
+          "text": "王安石",
+          "personId": "wang-anshi"
+        },
+        {
+          "text": "范祖禹",
+          "personId": "fan-zuyu"
+        },
+        {
+          "text": "高太后",
+          "personId": "gao-taotao"
+        },
+        {
+          "text": "吕公著",
+          "personId": "lv-gongzhu"
+        },
+        {
+          "text": "苏轼",
+          "personId": "su-shi"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "王安石变法",
+            "kind": "event",
+            "id": "xining-bianfa"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      },
+      "aliases": [
+        "司马光",
+        "司马君实",
+        "司马温公",
+        "司马文正"
+      ]
     }
   ],
   "resolvedRelations": [
@@ -311,7 +502,15 @@
           "part": "司马迁传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "司马迁",
+            "personId": "sima-qian"
+          }
+        ]
+      }
     }
   ]
 }

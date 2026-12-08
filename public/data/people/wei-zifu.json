@@ -191,7 +191,19 @@
           "part": "卷097上·外戚传上",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "卫青",
+            "personId": "wei-qing"
+          },
+          {
+            "text": "霍去病",
+            "personId": "huo-qubing"
+          }
+        ]
+      }
     },
     {
       "id": "wugu-zhihuo",
@@ -206,7 +218,15 @@
           "part": "卷097上·外戚传上",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "江充",
+            "personId": "jiang-chong"
+          }
+        ]
+      }
     },
     {
       "id": "wei-hou-zisha",
@@ -234,6 +254,20 @@
       "work": "史记",
       "part": "卷049·外戚世家",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "卫青",
+      "personId": "wei-qing"
+    },
+    {
+      "text": "霍去病",
+      "personId": "huo-qubing"
+    },
+    {
+      "text": "江充",
+      "personId": "jiang-chong"
     }
   ]
 }

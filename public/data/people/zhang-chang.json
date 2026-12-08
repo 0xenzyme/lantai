@@ -87,7 +87,25 @@
           "part": "卷100·张昌传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "石冰",
+            "personId": "shi-bing"
+          },
+          {
+            "text": "襄阳",
+            "kind": "place",
+            "id": "xiangyang"
+          },
+          {
+            "text": "长沙",
+            "kind": "place",
+            "id": "changsha"
+          }
+        ]
+      }
     },
     {
       "id": "taian-two-jingling-daibai",
@@ -107,7 +125,15 @@
           "part": "卷100·张昌传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "陶侃",
+            "personId": "tao-kan"
+          }
+        ]
+      }
     },
     {
       "id": "yongxing-one-qinzhan",
@@ -136,5 +162,35 @@
       "part": "卷100·张昌传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "石冰",
+      "personId": "shi-bing"
+    },
+    {
+      "text": "陶侃",
+      "personId": "tao-kan"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "江夏",
+        "kind": "place",
+        "id": "jiangxia",
+        "occurrence": 1
+      },
+      {
+        "text": "武昌",
+        "kind": "place",
+        "id": "wuchang"
+      },
+      {
+        "text": "襄阳",
+        "kind": "place",
+        "id": "xiangyang"
+      }
+    ]
+  }
 }

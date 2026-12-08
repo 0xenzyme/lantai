@@ -236,7 +236,15 @@
           "part": "卷七十七",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "高贵乡公",
+            "personId": "cao-mao"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -290,5 +298,21 @@
       "part": "卷七十八",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "高贵乡公",
+      "personId": "cao-mao"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "汉中",
+        "kind": "place",
+        "id": "hanzhong",
+        "occurrence": 1
+      }
+    ]
+  }
 }

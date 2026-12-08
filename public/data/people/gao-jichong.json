@@ -121,7 +121,15 @@
           "part": "卷483·荆南世家·高继冲",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "高保勖",
+            "personId": "gao-baoxu"
+          }
+        ]
+      }
     },
     {
       "id": "surrenders-jingnan",
@@ -161,7 +169,16 @@
           "part": "卷69·南平世家·高继冲·入朝",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "徐州",
+            "kind": "place",
+            "id": "xuzhou"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -180,5 +197,42 @@
       "part": "卷101·荆南二·高继冲世家",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "高保融",
+      "personId": "gao-baorong"
+    },
+    {
+      "text": "高保勖",
+      "personId": "gao-baoxu"
+    },
+    {
+      "text": "宋太祖",
+      "personId": "zhao-kuangyin"
+    },
+    {
+      "text": "孙光宪",
+      "personId": "sun-guangxian"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "江陵",
+        "kind": "place",
+        "id": "jiangling"
+      },
+      {
+        "text": "徐州",
+        "kind": "place",
+        "id": "xuzhou"
+      },
+      {
+        "text": "宋朝",
+        "kind": "era",
+        "id": "song"
+      }
+    ]
+  }
 }

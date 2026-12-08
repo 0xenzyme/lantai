@@ -234,7 +234,16 @@
           "part": "卷107·魏其武安侯列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "荥阳",
+            "kind": "place",
+            "id": "xingyang"
+          }
+        ]
+      }
     },
     {
       "id": "taizi-fu",
@@ -249,7 +258,15 @@
           "part": "卷107·魏其武安侯列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "栗太子",
+            "personId": "liu-rong-linjiang"
+          }
+        ]
+      }
     },
     {
       "id": "chengxiang",
@@ -264,7 +281,15 @@
           "part": "卷107·魏其武安侯列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "武安侯田蚡",
+            "personId": "tian-fen"
+          }
+        ]
+      }
     },
     {
       "id": "weiqi-wuan-zhi-zheng",
@@ -279,7 +304,19 @@
           "part": "卷107·魏其武安侯列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "田蚡",
+            "personId": "tian-fen"
+          },
+          {
+            "text": "韩安国",
+            "personId": "han-anguo"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -293,5 +330,32 @@
       "part": "卷052·窦田灌韩传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "梁孝王",
+      "personId": "liu-wu"
+    },
+    {
+      "text": "栗太子",
+      "personId": "liu-rong-linjiang"
+    },
+    {
+      "text": "武安侯田蚡",
+      "personId": "tian-fen"
+    },
+    {
+      "text": "韩安国",
+      "personId": "han-anguo"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "荥阳",
+        "kind": "place",
+        "id": "xingyang"
+      }
+    ]
+  }
 }

@@ -107,7 +107,19 @@
           "part": "卷二百七十一·列传第一百五十九·满桂",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "孙承宗",
+            "personId": "sun-chengzong"
+          },
+          {
+            "text": "袁崇焕",
+            "personId": "yuan-chonghuan"
+          }
+        ]
+      }
     },
     {
       "id": "ningyuan-jiesi",
@@ -122,7 +134,20 @@
           "part": "卷二百七十一·列传第一百五十九·满桂",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "袁崇焕",
+            "personId": "yuan-chonghuan"
+          },
+          {
+            "text": "大清",
+            "kind": "era",
+            "id": "qing"
+          }
+        ]
+      }
     },
     {
       "id": "ningsi-chuzhen",
@@ -186,5 +211,32 @@
       "part": "卷二十二·熹宗本纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "孙承宗",
+      "personId": "sun-chengzong"
+    },
+    {
+      "text": "袁崇焕",
+      "personId": "yuan-chonghuan"
+    },
+    {
+      "text": "赵率教",
+      "personId": "zhao-shuaijiao"
+    },
+    {
+      "text": "祖大寿",
+      "personId": "zu-dashou"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "大清",
+        "kind": "era",
+        "id": "qing"
+      }
+    ]
+  }
 }

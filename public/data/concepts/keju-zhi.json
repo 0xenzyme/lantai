@@ -1,4 +1,37 @@
 {
+  "proseLinks": {
+    "body": [
+      {
+        "text": "隋文帝",
+        "personId": "yang-jian"
+      },
+      {
+        "text": "武则天",
+        "personId": "wu-zetian"
+      },
+      {
+        "text": "王安石",
+        "personId": "wang-anshi"
+      },
+      {
+        "text": "九品中正制",
+        "kind": "concept",
+        "id": "chaju-jiupin"
+      }
+    ],
+    "step:0": [
+      {
+        "text": "隋文帝",
+        "personId": "yang-jian"
+      }
+    ],
+    "step:2": [
+      {
+        "text": "王安石",
+        "personId": "wang-anshi"
+      }
+    ]
+  },
   "id": "keju-zhi",
   "status": "published",
   "name": "科举制",
@@ -340,7 +373,15 @@
           "part": "选举",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "隋文帝",
+            "personId": "yang-jian"
+          }
+        ]
+      }
     },
     {
       "id": "fenke-juren",
@@ -381,11 +422,57 @@
           "part": "卷一 高祖紀上",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "科举制",
+            "kind": "concept",
+            "id": "keju-zhi"
+          }
+        ],
+        "result": [
+          {
+            "text": "科举制",
+            "kind": "concept",
+            "id": "keju-zhi"
+          }
+        ]
+      }
     }
   ],
   "collectionRecords": [
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "欧阳修",
+            "personId": "ou-yangxiu"
+          },
+          {
+            "text": "曾巩",
+            "personId": "zeng-gong"
+          },
+          {
+            "text": "苏辙",
+            "personId": "su-zhe"
+          },
+          {
+            "text": "王安石",
+            "personId": "wang-anshi"
+          },
+          {
+            "text": "三苏",
+            "kind": "collection",
+            "id": "san-su"
+          },
+          {
+            "text": "青苗法",
+            "kind": "concept",
+            "id": "qingmiao-yifa"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "tang-song-ba-da-jia",
       "name": "唐宋八大家",
@@ -625,6 +712,14 @@
       ]
     },
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "范仲淹",
+            "personId": "fan-zhongyan"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "qingli-xinzheng",
       "name": "庆历新政",

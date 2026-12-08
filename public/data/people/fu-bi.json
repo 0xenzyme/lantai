@@ -274,7 +274,19 @@
           "part": "卷三百一十三·列传第七十二·富弼",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "范仲淹",
+            "personId": "fan-zhongyan"
+          },
+          {
+            "text": "晏殊",
+            "personId": "yan-shu"
+          }
+        ]
+      }
     },
     {
       "id": "qingli-zengbi",
@@ -307,7 +319,15 @@
           "part": "卷三百一十三·列传第七十二·富弼",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "范仲淹",
+            "personId": "fan-zhongyan"
+          }
+        ]
+      }
     },
     {
       "id": "zhihe-bingxiang",
@@ -337,7 +357,25 @@
           "part": "卷三百一十三·列传第七十二·富弼",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "文彦博",
+            "personId": "wen-yanbo"
+          },
+          {
+            "text": "青苗法",
+            "kind": "concept",
+            "id": "qingmiao-yifa"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -356,5 +394,55 @@
       "part": "卷六十八·富弼传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "范仲淹",
+      "personId": "fan-zhongyan"
+    },
+    {
+      "text": "晏殊",
+      "personId": "yan-shu"
+    },
+    {
+      "text": "刘六符",
+      "personId": "liu-liufu"
+    },
+    {
+      "text": "韩琦",
+      "personId": "han-qi"
+    },
+    {
+      "text": "文彦博",
+      "personId": "wen-yanbo"
+    },
+    {
+      "text": "王安石",
+      "personId": "wang-anshi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      },
+      {
+        "text": "西夏",
+        "kind": "era",
+        "id": "xixia"
+      },
+      {
+        "text": "庆历新政",
+        "kind": "event",
+        "id": "qingli-xinzheng"
+      },
+      {
+        "text": "青苗法",
+        "kind": "concept",
+        "id": "qingmiao-yifa"
+      }
+    ]
+  }
 }

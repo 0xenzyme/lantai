@@ -267,7 +267,24 @@
           "part": "高宗纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "朱胜非",
+            "personId": "zhu-shengfei"
+          },
+          {
+            "text": "吕颐浩",
+            "personId": "lv-yihao"
+          },
+          {
+            "text": "建康",
+            "kind": "place",
+            "id": "nanjing"
+          }
+        ]
+      }
     },
     {
       "id": "zhuanxiu-chunqiu-zhuan",
@@ -329,5 +346,44 @@
       "part": "卷一百二十",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "张浚",
+      "personId": "zhang-jun"
+    },
+    {
+      "text": "朱胜非",
+      "personId": "zhu-shengfei"
+    },
+    {
+      "text": "黄潜善",
+      "personId": "huang-qianshan"
+    },
+    {
+      "text": "吕颐浩",
+      "personId": "lv-yihao"
+    },
+    {
+      "text": "秦桧",
+      "personId": "qin-hui"
+    },
+    {
+      "text": "尹焞",
+      "personId": "yin-tun"
+    },
+    {
+      "text": "谢良佐",
+      "personId": "xie-liangzuo"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "建康",
+        "kind": "place",
+        "id": "nanjing"
+      }
+    ]
+  }
 }

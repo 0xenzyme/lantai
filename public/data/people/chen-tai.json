@@ -194,7 +194,19 @@
           "part": "卷七十五",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "姜维",
+            "personId": "jiang-wei"
+          },
+          {
+            "text": "郭淮",
+            "personId": "guo-huai"
+          }
+        ]
+      }
     },
     {
       "id": "luo-men",
@@ -219,7 +231,15 @@
           "part": "卷七十六",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "姜维",
+            "personId": "jiang-wei"
+          }
+        ]
+      }
     },
     {
       "id": "di-dao",
@@ -249,7 +269,15 @@
           "part": "卷七十六",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "郭淮",
+            "personId": "guo-huai"
+          }
+        ]
+      }
     },
     {
       "id": "huai-bei",
@@ -296,7 +324,19 @@
           "part": "卷七十七",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "诸葛诞",
+            "personId": "zhuge-dan"
+          },
+          {
+            "text": "司马昭",
+            "personId": "sima-zhao"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -359,6 +399,44 @@
       "part": "文帝纪",
       "note": "景元元年五月记仆射陈泰对以腰斩贾充，不书呕血。",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "陈群",
+      "personId": "chen-qun"
+    },
+    {
+      "text": "曹爽",
+      "personId": "cao-shuang"
+    },
+    {
+      "text": "郭淮",
+      "personId": "guo-huai"
+    },
+    {
+      "text": "姜维",
+      "personId": "jiang-wei"
+    },
+    {
+      "text": "邓艾",
+      "personId": "deng-ai"
+    },
+    {
+      "text": "司马师",
+      "personId": "sima-shi"
+    },
+    {
+      "text": "司马昭",
+      "personId": "sima-zhao"
+    },
+    {
+      "text": "孙峻",
+      "personId": "sun-jun"
+    },
+    {
+      "text": "诸葛诞",
+      "personId": "zhuge-dan"
     }
   ]
 }

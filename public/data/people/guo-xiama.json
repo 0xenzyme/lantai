@@ -109,7 +109,16 @@
           "part": "卷一百二十四·列传第六十二·忠义四·郭蝦蟆传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "凤翔",
+            "kind": "place",
+            "id": "fengxiang"
+          }
+        ]
+      }
     },
     {
       "id": "xiama-jin-xima",
@@ -123,7 +132,16 @@
           "part": "卷一百二十四·列传第六十二·忠义四·郭蝦蟆传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "凤翔",
+            "kind": "place",
+            "id": "fengxiang"
+          }
+        ]
+      }
     },
     {
       "id": "xiama-ju-wangshixian",
@@ -137,7 +155,15 @@
           "part": "卷一百二十四·列传第六十二·忠义四·郭蝦蟆传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "汪世显",
+            "personId": "wang-shixian"
+          }
+        ]
+      }
     },
     {
       "id": "xiama-sijie-huizhou",
@@ -165,5 +191,20 @@
       "part": "卷一百十七·列传第五十五",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "汪世显",
+      "personId": "wang-shixian"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "凤翔",
+        "kind": "place",
+        "id": "fengxiang"
+      }
+    ]
+  }
 }

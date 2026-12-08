@@ -130,7 +130,15 @@
           "note": "正始六年抗为建武校尉，代领逊众，注明公元二四五年。",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "陆逊",
+            "personId": "lu-xun"
+          }
+        ]
+      }
     },
     {
       "id": "du-xi-ling",
@@ -190,7 +198,15 @@
           "note": "凤皇元年秋八月围取步阐，并注272年。",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "孙皓",
+            "personId": "sun-hao"
+          }
+        ]
+      }
     },
     {
       "id": "da-si-ma",
@@ -217,7 +233,15 @@
           "note": "泰始九年为大司马、荆州牧，注明公元二七三年。",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "孙皓",
+            "personId": "sun-hao"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -257,5 +281,33 @@
       "note": "泰始九年为大司马、荆州牧，泰始十年卒，年下注明公元二七三、二七四年。",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "陆逊",
+      "personId": "lu-xun"
+    },
+    {
+      "text": "孙权",
+      "personId": "sun-quan"
+    },
+    {
+      "text": "诸葛恪",
+      "personId": "zhuge-ke"
+    },
+    {
+      "text": "孙皓",
+      "personId": "sun-hao"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "寿春",
+        "kind": "place",
+        "id": "shouchun",
+        "occurrence": 1
+      }
+    ]
+  }
 }

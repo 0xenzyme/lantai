@@ -106,7 +106,19 @@
           "part": "卷21·任李万邳刘耿列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "任光",
+            "personId": "ren-guang"
+          },
+          {
+            "text": "刘秀",
+            "personId": "liu-xiu"
+          }
+        ]
+      }
     },
     {
       "id": "ping-hebei",
@@ -120,7 +132,20 @@
           "part": "卷21·任李万邳刘耿列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘秀",
+            "personId": "liu-xiu"
+          },
+          {
+            "text": "邯郸",
+            "kind": "place",
+            "id": "handan"
+          }
+        ]
+      }
     },
     {
       "id": "wei-luoyang",
@@ -134,7 +159,20 @@
           "part": "卷17·岑彭贾复列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "坚镡",
+            "personId": "jian-tan"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      }
     },
     {
       "id": "nanyang",
@@ -153,7 +191,15 @@
           "part": "卷22·朱景王杜马刘傅坚马列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "坚镡",
+            "personId": "jian-tan"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -172,5 +218,37 @@
       "part": "卷17·岑彭贾复列传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "任光",
+      "personId": "ren-guang"
+    },
+    {
+      "text": "李忠",
+      "personId": "li-zhong"
+    },
+    {
+      "text": "刘秀",
+      "personId": "liu-xiu"
+    },
+    {
+      "text": "坚镡",
+      "personId": "jian-tan"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "邯郸",
+        "kind": "place",
+        "id": "handan"
+      },
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

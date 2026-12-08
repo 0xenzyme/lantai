@@ -126,7 +126,15 @@
           "part": "卷481·儒林传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "和珅",
+            "personId": "he-shen"
+          }
+        ]
+      }
     },
     {
       "id": "wang-niansun-hegong",
@@ -153,7 +161,19 @@
           "part": "卷481·儒林传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "戴震",
+            "personId": "dai-zhen"
+          },
+          {
+            "text": "邵晋涵",
+            "personId": "shao-jinhan"
+          }
+        ]
+      }
     },
     {
       "id": "wang-niansun-zu",
@@ -175,6 +195,24 @@
       "work": "清史稿",
       "part": "卷481·儒林传二·王念孙",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "和珅",
+      "personId": "he-shen"
+    },
+    {
+      "text": "戴震",
+      "personId": "dai-zhen"
+    },
+    {
+      "text": "邵晋涵",
+      "personId": "shao-jinhan"
+    },
+    {
+      "text": "王引之",
+      "personId": "wang-yinzhi"
     }
   ]
 }

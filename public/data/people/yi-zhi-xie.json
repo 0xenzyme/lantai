@@ -131,7 +131,17 @@
           "part": "卷110·匈奴列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "代郡",
+            "kind": "place",
+            "id": "daijun",
+            "occurrence": 1
+          }
+        ]
+      }
     },
     {
       "id": "youxianwang",
@@ -146,7 +156,15 @@
           "part": "卷110·匈奴列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "卫青",
+            "personId": "wei-qing"
+          }
+        ]
+      }
     },
     {
       "id": "zhaoxin",
@@ -161,7 +179,20 @@
           "part": "卷110·匈奴列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "卫青",
+            "personId": "wei-qing"
+          },
+          {
+            "text": "定襄",
+            "kind": "place",
+            "id": "dingxiang"
+          }
+        ]
+      }
     },
     {
       "id": "mobei",
@@ -206,5 +237,27 @@
       "part": "卷094上·匈奴传上",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "卫青",
+      "personId": "wei-qing"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "代郡",
+        "kind": "place",
+        "id": "daijun",
+        "occurrence": 1
+      },
+      {
+        "text": "定襄",
+        "kind": "place",
+        "id": "dingxiang",
+        "occurrence": 1
+      }
+    ]
+  }
 }

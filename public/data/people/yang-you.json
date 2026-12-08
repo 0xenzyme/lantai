@@ -142,7 +142,16 @@
           "part": "恭帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          }
+        ]
+      }
     },
     {
       "id": "shanwei-guigong",
@@ -204,5 +213,28 @@
       "part": "卷1·本纪第一·高祖",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "杨广",
+      "personId": "yang-guang"
+    },
+    {
+      "text": "元德太子杨昭",
+      "personId": "yang-zhao"
+    },
+    {
+      "text": "越王侗",
+      "personId": "yang-dong"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "唐朝",
+        "kind": "era",
+        "id": "tang"
+      }
+    ]
+  }
 }

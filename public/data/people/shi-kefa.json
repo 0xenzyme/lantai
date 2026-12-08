@@ -141,7 +141,15 @@
           "part": "史可法传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "左良玉",
+            "personId": "zuo-liangyu"
+          }
+        ]
+      }
     },
     {
       "id": "xunfu-sifu-junwu",
@@ -195,7 +203,16 @@
           "part": "世祖本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "扬州",
+            "kind": "place",
+            "id": "yangzhou"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -224,5 +241,29 @@
       "part": "世祖本纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "马士英",
+      "personId": "ma-shiying"
+    },
+    {
+      "text": "左良玉",
+      "personId": "zuo-liangyu"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "扬州",
+        "kind": "place",
+        "id": "yangzhou"
+      },
+      {
+        "text": "徐州",
+        "kind": "place",
+        "id": "xuzhou"
+      }
+    ]
+  }
 }

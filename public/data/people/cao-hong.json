@@ -133,7 +133,16 @@
           "part": "卷059",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "荥阳",
+            "kind": "place",
+            "id": "xingyang"
+          }
+        ]
+      }
     },
     {
       "id": "dongping-juliang",
@@ -166,7 +175,15 @@
           "part": "魏书·诸夏侯曹传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘表",
+            "personId": "liu-biao"
+          }
+        ]
+      }
     },
     {
       "id": "wen-di-shouhong",
@@ -210,5 +227,24 @@
       "part": "卷070",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "曹操",
+      "personId": "cao-cao"
+    },
+    {
+      "text": "刘表",
+      "personId": "liu-biao"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "荥阳",
+        "kind": "place",
+        "id": "xingyang"
+      }
+    ]
+  }
 }

@@ -373,7 +373,15 @@
           "part": "卷三百六十一·列传第一百二十·张浚",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "吕颐浩",
+            "personId": "lv-yihao"
+          }
+        ]
+      }
     },
     {
       "id": "fuping-zhizhan",
@@ -402,7 +410,15 @@
           "part": "卷三百六十一·张浚传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "岳飞",
+            "personId": "yue-fei"
+          }
+        ]
+      }
     },
     {
       "id": "longxing-beifa",
@@ -435,5 +451,54 @@
       "part": "卷一百至卷一百三十八",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "吕颐浩",
+      "personId": "lv-yihao"
+    },
+    {
+      "text": "吴玠",
+      "personId": "wu-jie"
+    },
+    {
+      "text": "吴璘",
+      "personId": "wu-lin"
+    },
+    {
+      "text": "岳飞",
+      "personId": "yue-fei"
+    },
+    {
+      "text": "宋孝宗",
+      "personId": "zhao-shen"
+    },
+    {
+      "text": "李显忠",
+      "personId": "li-xianzhong"
+    },
+    {
+      "text": "张栻",
+      "personId": "zhang-shi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "靖康之变",
+        "kind": "event",
+        "id": "jingkang-zhibian"
+      },
+      {
+        "text": "金朝",
+        "kind": "era",
+        "id": "jin-chao"
+      },
+      {
+        "text": "隆兴和议",
+        "kind": "event",
+        "id": "longxing-heyi"
+      }
+    ]
+  }
 }

@@ -275,7 +275,15 @@
           "note": "别取宜都，还屯夷陵。",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "吕蒙",
+            "personId": "lv-meng"
+          }
+        ]
+      }
     },
     {
       "id": "yiling",
@@ -329,7 +337,15 @@
           "note": "左右翼，三道俱进，庚子卒。",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "曹休",
+            "personId": "cao-xiu"
+          }
+        ]
+      }
     },
     {
       "id": "chengxiang",
@@ -404,5 +420,62 @@
       "note": "正始五年为丞相、六年愤恚卒，注公元二四四年、二四五年。",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "孙权",
+      "personId": "sun-quan"
+    },
+    {
+      "text": "吕蒙",
+      "personId": "lv-meng"
+    },
+    {
+      "text": "朱然",
+      "personId": "zhu-ran"
+    },
+    {
+      "text": "刘备",
+      "personId": "liu-bei"
+    },
+    {
+      "text": "诸葛亮",
+      "personId": "zhuge-liang"
+    },
+    {
+      "text": "曹休",
+      "personId": "cao-xiu"
+    },
+    {
+      "text": "朱桓",
+      "personId": "zhu-huan"
+    },
+    {
+      "text": "全琮",
+      "personId": "quan-cong"
+    },
+    {
+      "text": "诸葛瑾",
+      "personId": "zhuge-jin"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "白帝城",
+        "kind": "place",
+        "id": "baidicheng"
+      },
+      {
+        "text": "武昌",
+        "kind": "place",
+        "id": "wuchang"
+      },
+      {
+        "text": "襄阳",
+        "kind": "place",
+        "id": "xiangyang"
+      }
+    ]
+  }
 }

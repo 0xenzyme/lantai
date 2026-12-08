@@ -190,7 +190,15 @@
           "part": "薛宣朱博传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "薛宣",
+            "personId": "xue-xuan-bc20"
+          }
+        ]
+      }
     },
     {
       "id": "yuanyan-tingwei",
@@ -265,7 +273,15 @@
           "part": "卷034",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "孔光",
+            "personId": "kong-guang"
+          }
+        ]
+      }
     },
     {
       "id": "jianping-er-zisha",
@@ -295,7 +311,19 @@
           "part": "卷034",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "傅太后",
+            "personId": "fu-taihou"
+          },
+          {
+            "text": "何武",
+            "personId": "he-wu"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -363,6 +391,36 @@
       "work": "资治通鉴",
       "part": "卷034",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "王凤",
+      "personId": "wang-feng"
+    },
+    {
+      "text": "薛宣",
+      "personId": "xue-xuan-bc20"
+    },
+    {
+      "text": "翟方进",
+      "personId": "zhai-fang-jin"
+    },
+    {
+      "text": "孔光",
+      "personId": "kong-guang"
+    },
+    {
+      "text": "傅太后",
+      "personId": "fu-taihou"
+    },
+    {
+      "text": "扬雄",
+      "personId": "yang-xiong"
+    },
+    {
+      "text": "氾乡侯",
+      "personId": "he-wu"
     }
   ]
 }

@@ -1,4 +1,98 @@
 {
+  "proseLinks": {
+    "body": [
+      {
+        "text": "曹操",
+        "personId": "cao-cao"
+      },
+      {
+        "text": "刘备",
+        "personId": "liu-bei"
+      },
+      {
+        "text": "孙权",
+        "personId": "sun-quan"
+      },
+      {
+        "text": "周瑜",
+        "personId": "zhou-yu"
+      }
+    ],
+    "summary": [
+      {
+        "text": "鲁肃",
+        "personId": "lu-su"
+      },
+      {
+        "text": "刘备",
+        "personId": "liu-bei"
+      },
+      {
+        "text": "孙权",
+        "personId": "sun-quan"
+      },
+      {
+        "text": "诸葛亮",
+        "personId": "zhuge-liang"
+      },
+      {
+        "text": "周瑜",
+        "personId": "zhou-yu"
+      }
+    ],
+    "listBasis": [
+      {
+        "text": "曹操",
+        "personId": "cao-cao"
+      },
+      {
+        "text": "赤壁",
+        "kind": "place",
+        "id": "chibi"
+      }
+    ],
+    "member:cao-cao": [
+      {
+        "text": "江陵",
+        "kind": "place",
+        "id": "jiangling"
+      }
+    ],
+    "member:sun-quan": [
+      {
+        "text": "周瑜",
+        "personId": "zhou-yu"
+      }
+    ],
+    "member:liu-bei": [
+      {
+        "text": "孙权",
+        "personId": "sun-quan"
+      }
+    ],
+    "member:zhou-yu": [
+      {
+        "text": "刘备",
+        "personId": "liu-bei"
+      }
+    ],
+    "member:lu-su": [
+      {
+        "text": "刘备",
+        "personId": "liu-bei"
+      },
+      {
+        "text": "孙权",
+        "personId": "sun-quan"
+      }
+    ],
+    "member:zhuge-liang": [
+      {
+        "text": "孙权",
+        "personId": "sun-quan"
+      }
+    ]
+  },
   "id": "chibi-zhizhan",
   "status": "published",
   "name": "赤壁之战",
@@ -135,7 +229,135 @@
         "changan",
         "hanzhong"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "桥玄",
+          "personId": "qiao-xuan"
+        },
+        {
+          "text": "董卓",
+          "personId": "dong-zhuo"
+        },
+        {
+          "text": "曹洪",
+          "personId": "cao-hong"
+        },
+        {
+          "text": "袁绍",
+          "personId": "yuan-shao"
+        },
+        {
+          "text": "张郃",
+          "personId": "zhang-he"
+        },
+        {
+          "text": "张辽",
+          "personId": "zhang-liao"
+        },
+        {
+          "text": "蹋顿",
+          "personId": "ta-dun"
+        },
+        {
+          "text": "刘表",
+          "personId": "liu-biao"
+        },
+        {
+          "text": "刘备",
+          "personId": "liu-bei"
+        },
+        {
+          "text": "马超",
+          "personId": "ma-chao"
+        },
+        {
+          "text": "徐晃",
+          "personId": "xu-huang"
+        },
+        {
+          "text": "伏皇后",
+          "personId": "fu-shou"
+        },
+        {
+          "text": "夏侯渊",
+          "personId": "xiahou-yuan"
+        },
+        {
+          "text": "于禁",
+          "personId": "yu-jin"
+        },
+        {
+          "text": "曹仁",
+          "personId": "cao-ren"
+        },
+        {
+          "text": "关羽",
+          "personId": "guan-yu"
+        },
+        {
+          "text": "孙权",
+          "personId": "sun-quan"
+        },
+        {
+          "text": "曹丕",
+          "personId": "cao-pi"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          },
+          {
+            "text": "济南",
+            "kind": "place",
+            "id": "jinan"
+          },
+          {
+            "text": "官渡",
+            "kind": "place",
+            "id": "guandu"
+          },
+          {
+            "text": "邺城",
+            "kind": "place",
+            "id": "yecheng"
+          },
+          {
+            "text": "襄阳",
+            "kind": "place",
+            "id": "xiangyang"
+          },
+          {
+            "text": "赤壁",
+            "kind": "place",
+            "id": "chibi"
+          },
+          {
+            "text": "潼关",
+            "kind": "place",
+            "id": "tongguan"
+          },
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          },
+          {
+            "text": "汉中",
+            "kind": "place",
+            "id": "hanzhong"
+          }
+        ]
+      },
+      "aliases": [
+        "曹操",
+        "曹孟德",
+        "魏武帝"
+      ]
     },
     {
       "id": "sun-quan",
@@ -167,7 +389,89 @@
         "wuchang",
         "nanjing"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "孙坚",
+          "personId": "sun-jian"
+        },
+        {
+          "text": "孙策",
+          "personId": "sun-ce"
+        },
+        {
+          "text": "张昭",
+          "personId": "zhang-zhao"
+        },
+        {
+          "text": "曹操",
+          "personId": "cao-cao"
+        },
+        {
+          "text": "周瑜",
+          "personId": "zhou-yu"
+        },
+        {
+          "text": "吕范",
+          "personId": "lv-fan"
+        },
+        {
+          "text": "鲁肃",
+          "personId": "lu-su"
+        },
+        {
+          "text": "诸葛瑾",
+          "personId": "zhuge-jin"
+        },
+        {
+          "text": "刘备",
+          "personId": "liu-bei"
+        },
+        {
+          "text": "关羽",
+          "personId": "guan-yu"
+        },
+        {
+          "text": "吕蒙",
+          "personId": "lv-meng"
+        },
+        {
+          "text": "陆逊",
+          "personId": "lu-xun"
+        },
+        {
+          "text": "步夫人",
+          "personId": "bu-furen"
+        },
+        {
+          "text": "诸葛恪",
+          "personId": "zhuge-ke"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "襄阳",
+            "kind": "place",
+            "id": "xiangyang"
+          },
+          {
+            "text": "函谷关",
+            "kind": "place",
+            "id": "hanguguan"
+          },
+          {
+            "text": "武昌",
+            "kind": "place",
+            "id": "wuchang"
+          }
+        ]
+      },
+      "aliases": [
+        "孙权",
+        "孙仲谋",
+        "吴大帝"
+      ]
     },
     {
       "id": "liu-bei",
@@ -203,7 +507,101 @@
         "hanzhong",
         "baidicheng"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "公孙瓒",
+          "personId": "gongsun-zan"
+        },
+        {
+          "text": "陶谦",
+          "personId": "tao-qian"
+        },
+        {
+          "text": "刘表",
+          "personId": "liu-biao"
+        },
+        {
+          "text": "诸葛亮",
+          "personId": "zhuge-liang"
+        },
+        {
+          "text": "关羽",
+          "personId": "guan-yu"
+        },
+        {
+          "text": "张飞",
+          "personId": "zhang-fei"
+        },
+        {
+          "text": "赵云",
+          "personId": "zhao-yun"
+        },
+        {
+          "text": "周瑜",
+          "personId": "zhou-yu"
+        },
+        {
+          "text": "刘璋",
+          "personId": "liu-zhang"
+        },
+        {
+          "text": "法正",
+          "personId": "fa-zheng"
+        },
+        {
+          "text": "庞统",
+          "personId": "pang-tong"
+        },
+        {
+          "text": "马超",
+          "personId": "ma-chao"
+        },
+        {
+          "text": "孙权",
+          "personId": "sun-quan"
+        },
+        {
+          "text": "吕蒙",
+          "personId": "lv-meng"
+        },
+        {
+          "text": "黄忠",
+          "personId": "huang-zhong"
+        },
+        {
+          "text": "夏侯渊",
+          "personId": "xiahou-yuan"
+        },
+        {
+          "text": "李严",
+          "personId": "li-yan-shu"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "徐州",
+            "kind": "place",
+            "id": "xuzhou"
+          },
+          {
+            "text": "成都",
+            "kind": "place",
+            "id": "chengdu"
+          },
+          {
+            "text": "汉中",
+            "kind": "place",
+            "id": "hanzhong"
+          }
+        ]
+      },
+      "aliases": [
+        "刘备",
+        "刘玄德",
+        "汉昭烈帝"
+      ]
     },
     {
       "id": "zhou-yu",
@@ -237,7 +635,68 @@
         "jiangling",
         "zhenjiang"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "孙权",
+          "personId": "sun-quan"
+        },
+        {
+          "text": "张昭",
+          "personId": "zhang-zhao"
+        },
+        {
+          "text": "刘备",
+          "personId": "liu-bei"
+        },
+        {
+          "text": "鲁肃",
+          "personId": "lu-su"
+        },
+        {
+          "text": "诸葛亮",
+          "personId": "zhuge-liang"
+        },
+        {
+          "text": "曹仁",
+          "personId": "cao-ren"
+        },
+        {
+          "text": "吕蒙",
+          "personId": "lv-meng"
+        },
+        {
+          "text": "张飞",
+          "personId": "zhang-fei"
+        },
+        {
+          "text": "曹操",
+          "personId": "cao-cao"
+        },
+        {
+          "text": "孙登",
+          "personId": "sun-deng"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "赤壁",
+            "kind": "place",
+            "id": "chibi"
+          },
+          {
+            "text": "江陵",
+            "kind": "place",
+            "id": "jiangling"
+          }
+        ]
+      },
+      "aliases": [
+        "周瑜",
+        "周公瑾",
+        "周郎"
+      ]
     },
     {
       "id": "lu-su",
@@ -270,7 +729,33 @@
         "chibi",
         "zhenjiang"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "周瑜",
+          "personId": "zhou-yu"
+        },
+        {
+          "text": "张昭",
+          "personId": "zhang-zhao"
+        },
+        {
+          "text": "诸葛亮",
+          "personId": "zhuge-liang"
+        },
+        {
+          "text": "吕蒙",
+          "personId": "lv-meng"
+        },
+        {
+          "text": "关羽",
+          "personId": "guan-yu"
+        }
+      ],
+      "aliases": [
+        "鲁肃",
+        "鲁子敬"
+      ]
     },
     {
       "id": "zhuge-liang",
@@ -305,7 +790,86 @@
         "baidicheng",
         "hanzhong"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "徐庶",
+          "personId": "xu-shu"
+        },
+        {
+          "text": "曹操",
+          "personId": "cao-cao"
+        },
+        {
+          "text": "孙权",
+          "personId": "sun-quan"
+        },
+        {
+          "text": "关羽",
+          "personId": "guan-yu"
+        },
+        {
+          "text": "张飞",
+          "personId": "zhang-fei"
+        },
+        {
+          "text": "周瑜",
+          "personId": "zhou-yu"
+        },
+        {
+          "text": "鲁肃",
+          "personId": "lu-su"
+        },
+        {
+          "text": "赵云",
+          "personId": "zhao-yun"
+        },
+        {
+          "text": "李严",
+          "personId": "li-yan-shu"
+        },
+        {
+          "text": "邓芝",
+          "personId": "deng-zhi"
+        },
+        {
+          "text": "张郃",
+          "personId": "zhang-he"
+        },
+        {
+          "text": "司马宣王",
+          "personId": "sima-yi"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "襄阳",
+            "kind": "place",
+            "id": "xiangyang"
+          },
+          {
+            "text": "赤壁",
+            "kind": "place",
+            "id": "chibi"
+          },
+          {
+            "text": "成都",
+            "kind": "place",
+            "id": "chengdu"
+          },
+          {
+            "text": "汉中",
+            "kind": "place",
+            "id": "hanzhong"
+          }
+        ]
+      },
+      "aliases": [
+        "诸葛亮",
+        "诸葛孔明",
+        "武侯"
+      ]
     }
   ],
   "resolvedRelations": [
@@ -437,7 +1001,42 @@
           "part": "蜀书·关张马黄赵传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "刘备",
+            "personId": "liu-bei"
+          },
+          {
+            "text": "张飞",
+            "personId": "zhang-fei"
+          },
+          {
+            "text": "赵云",
+            "personId": "zhao-yun"
+          },
+          {
+            "text": "赤壁之战",
+            "kind": "event",
+            "id": "chibi-zhizhan"
+          }
+        ],
+        "result": [
+          {
+            "text": "刘备",
+            "personId": "liu-bei"
+          },
+          {
+            "text": "张飞",
+            "personId": "zhang-fei"
+          },
+          {
+            "text": "赵云",
+            "personId": "zhao-yun"
+          }
+        ]
+      }
     },
     {
       "id": "chibi-zhizhan",
@@ -502,7 +1101,28 @@
           "part": "卷六十五",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "曹操",
+            "personId": "cao-cao"
+          },
+          {
+            "text": "周瑜",
+            "personId": "zhou-yu"
+          },
+          {
+            "text": "刘备",
+            "personId": "liu-bei"
+          },
+          {
+            "text": "赤壁",
+            "kind": "place",
+            "id": "chibi"
+          }
+        ]
+      }
     }
   ]
 }

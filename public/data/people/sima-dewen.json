@@ -111,7 +111,25 @@
           "part": "恭帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "桓玄",
+            "personId": "huan-xuan"
+          },
+          {
+            "text": "桓玄篡位",
+            "kind": "event",
+            "id": "huanxuan-cuanwei"
+          },
+          {
+            "text": "江陵",
+            "kind": "place",
+            "id": "jiangling"
+          }
+        ]
+      }
     },
     {
       "id": "jiangling-restoration",
@@ -137,7 +155,15 @@
           "part": "恭帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘裕",
+            "personId": "liu-yu"
+          }
+        ]
+      }
     },
     {
       "id": "liu-yu-dai-jin",
@@ -151,7 +177,15 @@
           "part": "恭帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘裕",
+            "personId": "liu-yu"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -160,5 +194,33 @@
       "part": "恭帝纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "晋安帝",
+      "personId": "sima-dezong"
+    },
+    {
+      "text": "桓玄",
+      "personId": "huan-xuan"
+    },
+    {
+      "text": "刘裕",
+      "personId": "liu-yu"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "桓玄篡位",
+        "kind": "event",
+        "id": "huanxuan-cuanwei"
+      },
+      {
+        "text": "江陵",
+        "kind": "place",
+        "id": "jiangling"
+      }
+    ]
+  }
 }

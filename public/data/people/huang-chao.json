@@ -137,7 +137,16 @@
           "part": "僖宗本纪、黄巢传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      }
     },
     {
       "id": "ru-changan-jiwei",
@@ -152,7 +161,16 @@
           "part": "黄巢传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          }
+        ]
+      }
     },
     {
       "id": "langhugu-bingbai",
@@ -172,7 +190,20 @@
           "part": "卷255",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李克用",
+            "personId": "li-ke-yong"
+          },
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -221,5 +252,48 @@
       "part": "卷255",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "唐僖宗",
+      "personId": "li-xuan"
+    },
+    {
+      "text": "朱温",
+      "personId": "zhu-wen"
+    },
+    {
+      "text": "李克用",
+      "personId": "li-ke-yong"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      },
+      {
+        "text": "唐朝",
+        "kind": "era",
+        "id": "tang"
+      },
+      {
+        "text": "福州",
+        "kind": "place",
+        "id": "fuzhou"
+      },
+      {
+        "text": "广州",
+        "kind": "place",
+        "id": "guangzhou"
+      },
+      {
+        "text": "黄巢之乱",
+        "kind": "event",
+        "id": "huangchao-zhi-luan"
+      }
+    ]
+  }
 }

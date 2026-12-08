@@ -99,7 +99,16 @@
           "part": "卷485·文苑传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "国子监",
+            "kind": "concept",
+            "id": "shuyuan-taixue"
+          }
+        ]
+      }
     },
     {
       "id": "zhang-xuecheng-zhujun-men",
@@ -125,7 +134,19 @@
           "part": "卷485·文苑传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "戴震",
+            "personId": "dai-zhen"
+          },
+          {
+            "text": "汪中",
+            "personId": "wang-zhong"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -134,5 +155,24 @@
       "part": "卷485·文苑传二·章学诚",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "戴震",
+      "personId": "dai-zhen"
+    },
+    {
+      "text": "汪中",
+      "personId": "wang-zhong"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "国子监",
+        "kind": "concept",
+        "id": "shuyuan-taixue"
+      }
+    ]
+  }
 }

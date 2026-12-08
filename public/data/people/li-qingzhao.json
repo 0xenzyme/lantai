@@ -139,7 +139,16 @@
           "part": "全文",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "汴京",
+            "kind": "place",
+            "id": "kaifeng"
+          }
+        ]
+      }
     },
     {
       "id": "guilaitang-jinshilu",
@@ -198,5 +207,39 @@
       "part": "全文",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "李格非",
+      "personId": "li-gefei"
+    },
+    {
+      "text": "苏轼",
+      "personId": "su-shi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "汴京",
+        "kind": "place",
+        "id": "kaifeng"
+      },
+      {
+        "text": "建康",
+        "kind": "place",
+        "id": "nanjing"
+      },
+      {
+        "text": "宋朝",
+        "kind": "era",
+        "id": "song"
+      },
+      {
+        "text": "临安",
+        "kind": "place",
+        "id": "hangzhou"
+      }
+    ]
+  }
 }

@@ -1,4 +1,31 @@
 {
+  "proseLinks": {
+    "body": [
+      {
+        "text": "主父偃",
+        "personId": "zhu-fu-yan"
+      },
+      {
+        "text": "汉武帝",
+        "personId": "liu-che"
+      },
+      {
+        "text": "七国之乱",
+        "kind": "event",
+        "id": "qiguo-zhi-luan"
+      }
+    ],
+    "summary": [
+      {
+        "text": "汉武帝",
+        "personId": "liu-che"
+      },
+      {
+        "text": "主父偃",
+        "personId": "zhu-fu-yan"
+      }
+    ]
+  },
   "id": "tuien-ling",
   "status": "published",
   "name": "推恩令",
@@ -169,11 +196,41 @@
           "part": "卷112 平津侯主父列傳",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "主父偃",
+            "personId": "zhu-fu-yan"
+          },
+          {
+            "text": "推恩诏",
+            "kind": "concept",
+            "id": "tuien-ling"
+          },
+          {
+            "text": "七国之乱",
+            "kind": "event",
+            "id": "qiguo-zhi-luan"
+          }
+        ]
+      }
     }
   ],
   "collectionRecords": [
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "贾谊",
+            "personId": "jia-yi"
+          },
+          {
+            "text": "晁错",
+            "personId": "chao-cuo"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "wenjing-zhizhi",
       "name": "文景之治",

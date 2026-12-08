@@ -74,7 +74,15 @@
           "part": "卷20上·本纪第二十上",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王铎",
+            "personId": "wang-duo"
+          }
+        ]
+      }
     },
     {
       "id": "baima-yizhao",
@@ -98,7 +106,15 @@
           "part": "卷265·唐纪八十一",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "朱全忠",
+            "personId": "zhu-wen"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -137,5 +153,34 @@
       "part": "卷265·唐纪八十一",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "王铎",
+      "personId": "wang-duo"
+    },
+    {
+      "text": "朱全忠",
+      "personId": "zhu-wen"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "黄巢之乱",
+        "kind": "event",
+        "id": "huangchao-zhi-luan"
+      },
+      {
+        "text": "凤翔",
+        "kind": "place",
+        "id": "fengxiang"
+      },
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

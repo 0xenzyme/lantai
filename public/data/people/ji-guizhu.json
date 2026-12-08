@@ -138,7 +138,15 @@
           "part": "晉世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "申生",
+            "personId": "shen-sheng"
+          }
+        ]
+      }
     },
     {
       "id": "xiangong-chu-jia-dao",
@@ -157,7 +165,15 @@
           "part": "卷11（僖公二年及五年經傳）",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "荀息",
+            "personId": "xun-xi"
+          }
+        ]
+      }
     },
     {
       "id": "jin-mie-guoyu",
@@ -176,7 +192,15 @@
           "part": "卷11（僖公二年及五年經傳）",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "荀息",
+            "personId": "xun-xi"
+          }
+        ]
+      }
     },
     {
       "id": "xiangong-tuoxi-qi",
@@ -195,7 +219,19 @@
           "part": "卷12（僖公九年經）",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "奚齐",
+            "personId": "xi-qi"
+          },
+          {
+            "text": "荀息",
+            "personId": "xun-xi"
+          }
+        ]
+      }
     },
     {
       "id": "xiangong-zu",
@@ -209,7 +245,15 @@
           "part": "卷12（僖公九年經）",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "奚齐",
+            "personId": "xi-qi"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -228,5 +272,36 @@
       "part": "卷12（僖公九年經）",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "骊姬",
+      "personId": "li-ji"
+    },
+    {
+      "text": "士蒍",
+      "personId": "shi-wei"
+    },
+    {
+      "text": "申生",
+      "personId": "shen-sheng"
+    },
+    {
+      "text": "奚齐",
+      "personId": "xi-qi"
+    },
+    {
+      "text": "荀息",
+      "personId": "xun-xi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "骊姬之乱",
+        "kind": "event",
+        "id": "liji-zhiluan"
+      }
+    ]
+  }
 }

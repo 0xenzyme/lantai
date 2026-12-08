@@ -214,7 +214,20 @@
           "part": "卷一百二十三·列傳第十一·明玉珍傳",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "汤和",
+            "personId": "tang-he"
+          },
+          {
+            "text": "成都",
+            "kind": "place",
+            "id": "chengdu"
+          }
+        ]
+      }
     },
     {
       "id": "fu-youde-zheng-shamo",
@@ -244,7 +257,19 @@
           "part": "卷一百二十九·列傳第十七·傅友德傳",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "蓝玉",
+            "personId": "lan-yu"
+          },
+          {
+            "text": "沐英",
+            "personId": "mu-ying"
+          }
+        ]
+      }
     },
     {
       "id": "fu-youde-sici-chujue",
@@ -263,7 +288,15 @@
           "part": "卷一百五·表第六·功臣世表一",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "冯胜",
+            "personId": "feng-sheng"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -282,5 +315,62 @@
       "part": "卷一百二十三·列傳第十一·明玉珍傳",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "陈友谅",
+      "personId": "chen-youliang"
+    },
+    {
+      "text": "朱元璋",
+      "personId": "zhu-yuanzhang"
+    },
+    {
+      "text": "常遇春",
+      "personId": "chang-yuchun"
+    },
+    {
+      "text": "徐达",
+      "personId": "xu-da"
+    },
+    {
+      "text": "扩廓帖木儿",
+      "personId": "kuokuo-tiemuer-1375"
+    },
+    {
+      "text": "汤和",
+      "personId": "tang-he"
+    },
+    {
+      "text": "冯胜",
+      "personId": "feng-sheng"
+    },
+    {
+      "text": "蓝玉",
+      "personId": "lan-yu"
+    },
+    {
+      "text": "沐英",
+      "personId": "mu-ying"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "鄱阳湖之战",
+        "kind": "event",
+        "id": "panyanghu-zhizhan"
+      },
+      {
+        "text": "徐州",
+        "kind": "place",
+        "id": "xuzhou"
+      },
+      {
+        "text": "成都",
+        "kind": "place",
+        "id": "chengdu"
+      }
+    ]
+  }
 }

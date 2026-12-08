@@ -124,7 +124,23 @@
           "part": "陈杞世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "孔宁",
+            "personId": "kong-ning"
+          },
+          {
+            "text": "仪行父",
+            "personId": "yi-xingfu"
+          },
+          {
+            "text": "泄冶",
+            "personId": "xie-ye"
+          }
+        ]
+      }
     },
     {
       "id": "yu-shi",
@@ -138,7 +154,15 @@
           "part": "宣公十年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "夏征舒",
+            "personId": "xia-zhengshu"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -151,6 +175,28 @@
       "work": "史记",
       "part": "陈杞世家",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "陈共公",
+      "personId": "chen-gonggong"
+    },
+    {
+      "text": "孔宁",
+      "personId": "kong-ning"
+    },
+    {
+      "text": "仪行父",
+      "personId": "yi-xingfu"
+    },
+    {
+      "text": "泄冶",
+      "personId": "xie-ye"
+    },
+    {
+      "text": "夏征舒",
+      "personId": "xia-zhengshu"
     }
   ]
 }

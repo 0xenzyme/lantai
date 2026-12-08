@@ -78,7 +78,15 @@
           "part": "顏淵第十二",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "孔子",
+            "personId": "kong-zi"
+          }
+        ]
+      }
     },
     {
       "id": "yanhui-kuang",
@@ -91,7 +99,15 @@
           "part": "孔子世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "孔子",
+            "personId": "kong-zi"
+          }
+        ]
+      }
     },
     {
       "id": "yanhui-chencai",
@@ -137,6 +153,16 @@
       "work": "清史稿",
       "part": "卷115",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "孔子",
+      "personId": "kong-zi"
+    },
+    {
+      "text": "子路",
+      "personId": "zi-lu"
     }
   ]
 }

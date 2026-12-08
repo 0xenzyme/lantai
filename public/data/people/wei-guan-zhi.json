@@ -182,7 +182,15 @@
           "part": "卷一百五十八·列传第一百〇八·韦贯之",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "崔群",
+            "personId": "cui-qun"
+          }
+        ]
+      }
     },
     {
       "id": "kaoc-xianliang",
@@ -201,7 +209,15 @@
           "part": "卷二百三十七·唐纪五十三",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李吉甫",
+            "personId": "li-ji-fu"
+          }
+        ]
+      }
     },
     {
       "id": "bai-xiang",
@@ -230,7 +246,15 @@
           "part": "卷十五·本纪第十五·宪宗下",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "裴度",
+            "personId": "pei-du"
+          }
+        ]
+      }
     },
     {
       "id": "zu-dongdu",
@@ -299,5 +323,40 @@
       "part": "卷二百三十八·唐纪五十四",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "崔群",
+      "personId": "cui-qun"
+    },
+    {
+      "text": "张弘靖",
+      "personId": "zhang-hongjing"
+    },
+    {
+      "text": "李吉甫",
+      "personId": "li-ji-fu"
+    },
+    {
+      "text": "李绛",
+      "personId": "li-jiang"
+    },
+    {
+      "text": "裴度",
+      "personId": "pei-du"
+    },
+    {
+      "text": "韦处厚",
+      "personId": "wei-chu-hou"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      }
+    ]
+  }
 }

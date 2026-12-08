@@ -79,7 +79,19 @@
           "part": "十二諸侯年表",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "孟明视",
+            "personId": "mengming-shi"
+          },
+          {
+            "text": "白乙丙",
+            "personId": "baiyi-bing"
+          }
+        ]
+      }
     },
     {
       "id": "represents-qin-at-lu",
@@ -98,7 +110,15 @@
           "part": "十二諸侯年表",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "秦康公",
+            "personId": "qin-kanggong"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -126,6 +146,16 @@
       "work": "史記三家註",
       "part": "十二諸侯年表",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "孟明视",
+      "personId": "mengming-shi"
+    },
+    {
+      "text": "白乙丙",
+      "personId": "baiyi-bing"
     }
   ]
 }

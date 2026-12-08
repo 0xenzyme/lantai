@@ -246,7 +246,24 @@
           "part": "光武帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "吴汉",
+            "personId": "wu-han"
+          },
+          {
+            "text": "公孙述",
+            "personId": "gongsun-shu"
+          },
+          {
+            "text": "成都",
+            "kind": "place",
+            "id": "chengdu"
+          }
+        ]
+      }
     },
     {
       "id": "shangshu-qing-ji-xiongnu",
@@ -260,7 +277,15 @@
           "part": "吴盖陈臧列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "杨虚侯",
+            "personId": "ma-wu"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -279,5 +304,45 @@
       "part": "冯岑贾列传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "岑彭",
+      "personId": "cen-peng"
+    },
+    {
+      "text": "耿弇",
+      "personId": "geng-yan"
+    },
+    {
+      "text": "贾复",
+      "personId": "jia-fu-junwen"
+    },
+    {
+      "text": "公孙述",
+      "personId": "gongsun-shu"
+    },
+    {
+      "text": "吴汉",
+      "personId": "wu-han"
+    },
+    {
+      "text": "杨虚侯",
+      "personId": "ma-wu"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "成都",
+        "kind": "place",
+        "id": "chengdu"
+      },
+      {
+        "text": "江陵",
+        "kind": "place",
+        "id": "jiangling"
+      }
+    ]
+  }
 }

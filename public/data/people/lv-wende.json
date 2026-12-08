@@ -163,7 +163,15 @@
           "part": "卷四十二·理宗本纪二",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "赵葵",
+            "personId": "zhao-kui"
+          }
+        ]
+      }
     },
     {
       "id": "lv-wende-ezhou",
@@ -178,7 +186,15 @@
           "part": "卷四十四·理宗本纪四",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "贾似道",
+            "personId": "jia-sidao"
+          }
+        ]
+      }
     },
     {
       "id": "lv-wende-jinghu",
@@ -208,7 +224,15 @@
           "part": "卷四十六·度宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘整",
+            "personId": "liu-zheng-1212"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -227,5 +251,33 @@
       "part": "卷四",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "赵葵",
+      "personId": "zhao-kui"
+    },
+    {
+      "text": "贾似道",
+      "personId": "jia-sidao"
+    },
+    {
+      "text": "刘整",
+      "personId": "liu-zheng-1212"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "寿春",
+        "kind": "place",
+        "id": "shouchun"
+      },
+      {
+        "text": "襄阳",
+        "kind": "place",
+        "id": "xiangyang"
+      }
+    ]
+  }
 }

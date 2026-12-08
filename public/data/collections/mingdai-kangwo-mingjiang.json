@@ -1,4 +1,62 @@
 {
+  "proseLinks": {
+    "body": [
+      {
+        "text": "胡宗宪",
+        "personId": "hu-zongxian"
+      },
+      {
+        "text": "俞大猷",
+        "personId": "yu-dayou"
+      },
+      {
+        "text": "谭纶",
+        "personId": "tan-lun"
+      },
+      {
+        "text": "戚继光",
+        "personId": "qi-jiguang"
+      }
+    ],
+    "summary": [
+      {
+        "text": "戚继光",
+        "personId": "qi-jiguang"
+      },
+      {
+        "text": "俞大猷",
+        "personId": "yu-dayou"
+      },
+      {
+        "text": "谭纶",
+        "personId": "tan-lun"
+      }
+    ],
+    "listBasis": [
+      {
+        "text": "谭纶",
+        "personId": "tan-lun"
+      },
+      {
+        "text": "戚继光",
+        "personId": "qi-jiguang"
+      },
+      {
+        "text": "俞大猷",
+        "personId": "yu-dayou"
+      },
+      {
+        "text": "胡宗宪",
+        "personId": "hu-zongxian"
+      }
+    ],
+    "member:hu-zongxian": [
+      {
+        "text": "俞大猷",
+        "personId": "yu-dayou"
+      }
+    ]
+  },
   "id": "mingdai-kangwo-mingjiang",
   "status": "published",
   "name": "明代抗倭名将",
@@ -127,7 +185,25 @@
         "fuzhou",
         "shanhaiguan"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "俞大猷",
+          "personId": "yu-dayou"
+        },
+        {
+          "text": "谭纶",
+          "personId": "tan-lun"
+        },
+        {
+          "text": "刘显",
+          "personId": "liu-xian"
+        },
+        {
+          "text": "张居正",
+          "personId": "zhang-juzheng"
+        }
+      ]
     },
     {
       "id": "yu-dayou",
@@ -158,7 +234,38 @@
         "datong",
         "guangzhou"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "严嵩",
+          "personId": "yan-song"
+        },
+        {
+          "text": "胡宗宪",
+          "personId": "hu-zongxian"
+        },
+        {
+          "text": "戚继光",
+          "personId": "qi-jiguang"
+        },
+        {
+          "text": "刘显",
+          "personId": "liu-xian"
+        },
+        {
+          "text": "谭纶",
+          "personId": "tan-lun"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "广州",
+            "kind": "place",
+            "id": "guangzhou"
+          }
+        ]
+      }
     },
     {
       "id": "tan-lun",
@@ -189,7 +296,28 @@
         "beijing",
         "shanhaiguan"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "戚继光",
+          "personId": "qi-jiguang"
+        },
+        {
+          "text": "刘显",
+          "personId": "liu-xian"
+        },
+        {
+          "text": "俞大猷",
+          "personId": "yu-dayou"
+        },
+        {
+          "text": "张居正",
+          "personId": "zhang-juzheng"
+        }
+      ],
+      "aliases": [
+        "子理"
+      ]
     }
   ],
   "relatedPeopleRecords": [
@@ -221,7 +349,25 @@
         "datong",
         "hangzhou"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "俞大猷",
+          "personId": "yu-dayou"
+        },
+        {
+          "text": "徐渭",
+          "personId": "xu-wei"
+        },
+        {
+          "text": "戚继光",
+          "personId": "qi-jiguang"
+        },
+        {
+          "text": "徐阶",
+          "personId": "xu-jie"
+        }
+      ]
     }
   ],
   "resolvedRelations": [

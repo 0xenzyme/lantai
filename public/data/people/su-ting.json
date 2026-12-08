@@ -65,7 +65,15 @@
           "part": "卷88·列传第三十八 韦思谦（附苏颋）",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "宋璟",
+            "personId": "song-jing"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -79,5 +87,25 @@
       "part": "卷8·本纪第八 玄宗上",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "宋璟",
+      "personId": "song-jing"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "荥阳",
+        "kind": "place",
+        "id": "xingyang"
+      },
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

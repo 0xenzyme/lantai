@@ -127,7 +127,16 @@
           "part": "匈奴传上·卷094上",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "酒泉",
+            "kind": "place",
+            "id": "jiuquan"
+          }
+        ]
+      }
     },
     {
       "id": "bingsi-chuandi",
@@ -153,7 +162,15 @@
           "part": "卷021·汉纪十三",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "且鞮侯",
+            "personId": "qiedihou"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -171,6 +188,20 @@
       "work": "资治通鉴",
       "part": "卷021·汉纪十三",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "詹师庐",
+      "personId": "er-chanyu"
+    },
+    {
+      "text": "李广利",
+      "personId": "li-guang-li"
+    },
+    {
+      "text": "且鞮侯",
+      "personId": "qiedihou"
     }
   ]
 }

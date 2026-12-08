@@ -148,7 +148,19 @@
           "part": "皇后纪·明德马皇后",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "马援",
+            "personId": "ma-yuan"
+          },
+          {
+            "text": "窦固",
+            "personId": "dou-gu"
+          }
+        ]
+      }
     },
     {
       "id": "li-huanghou",
@@ -250,5 +262,24 @@
       "part": "卷46",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "马援",
+      "personId": "ma-yuan"
+    },
+    {
+      "text": "窦固",
+      "personId": "dou-gu"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "东汉",
+        "kind": "era",
+        "id": "eastern-han"
+      }
+    ]
+  }
 }

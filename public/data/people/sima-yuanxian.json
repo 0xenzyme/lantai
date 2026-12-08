@@ -85,7 +85,15 @@
           "part": "卷109·晋纪三十一·隆安元年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王恭",
+            "personId": "wang-gong"
+          }
+        ]
+      }
     },
     {
       "id": "yuanxian-zhengtao-398",
@@ -99,7 +107,19 @@
           "part": "卷110·晋纪三十二·隆安二年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘牢之",
+            "personId": "liu-laozhi"
+          },
+          {
+            "text": "桓玄",
+            "personId": "huan-xuan"
+          }
+        ]
+      }
     },
     {
       "id": "yuanxian-yangzhou-399",
@@ -146,7 +166,24 @@
           "part": "卷064·会稽王道子附子元显",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "桓玄",
+            "personId": "huan-xuan"
+          },
+          {
+            "text": "刘牢之",
+            "personId": "liu-laozhi"
+          },
+          {
+            "text": "建康",
+            "kind": "place",
+            "id": "nanjing"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -160,5 +197,32 @@
       "part": "卷064·会稽王道子附子元显",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "会稽王司马道子",
+      "personId": "sima-daozi"
+    },
+    {
+      "text": "王恭",
+      "personId": "wang-gong"
+    },
+    {
+      "text": "桓玄",
+      "personId": "huan-xuan"
+    },
+    {
+      "text": "刘牢之",
+      "personId": "liu-laozhi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "孙恩之乱",
+        "kind": "event",
+        "id": "sunen-luxun-qiyi"
+      }
+    ]
+  }
 }

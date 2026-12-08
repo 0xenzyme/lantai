@@ -78,7 +78,16 @@
           "part": "卷40·韦庄",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          }
+        ]
+      }
     },
     {
       "id": "huan-hua-ji",
@@ -138,7 +147,15 @@
           "part": "卷40·韦庄",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王建",
+            "personId": "wang-jian-918"
+          }
+        ]
+      }
     },
     {
       "id": "qian-jin",
@@ -152,7 +169,15 @@
           "part": "卷40·韦庄",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王建",
+            "personId": "wang-jian-918"
+          }
+        ]
+      }
     },
     {
       "id": "wucheng-san",
@@ -180,5 +205,20 @@
       "part": "卷40·韦庄",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "王建",
+      "personId": "wang-jian-918"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      }
+    ]
+  }
 }

@@ -154,7 +154,19 @@
           "part": "春申君列傳",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "顷襄王",
+            "personId": "chu-qingxiangwang"
+          },
+          {
+            "text": "秦昭王",
+            "personId": "ying-ji"
+          }
+        ]
+      }
     },
     {
       "id": "huangxie-taizi",
@@ -167,7 +179,15 @@
           "part": "春申君列傳",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "顷襄王",
+            "personId": "chu-qingxiangwang"
+          }
+        ]
+      }
     },
     {
       "id": "huangxie-xiang",
@@ -180,7 +200,15 @@
           "part": "春申君列傳",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "考烈王",
+            "personId": "chu-kaoliewang"
+          }
+        ]
+      }
     },
     {
       "id": "huangxie-handan",
@@ -194,7 +222,16 @@
           "part": "春申君列傳",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "邯郸",
+            "kind": "place",
+            "id": "handan"
+          }
+        ]
+      }
     },
     {
       "id": "huangxie-death",
@@ -213,7 +250,15 @@
           "part": "卷006",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "考烈王",
+            "personId": "chu-kaoliewang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -232,5 +277,42 @@
       "part": "卷006",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "楚顷襄王",
+      "personId": "chu-qingxiangwang"
+    },
+    {
+      "text": "秦昭王",
+      "personId": "ying-ji"
+    },
+    {
+      "text": "白起",
+      "personId": "bai-qi"
+    },
+    {
+      "text": "楚考烈王",
+      "personId": "chu-kaoliewang"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "邯郸",
+        "kind": "place",
+        "id": "handan"
+      },
+      {
+        "text": "函谷关",
+        "kind": "place",
+        "id": "hanguguan"
+      },
+      {
+        "text": "寿春",
+        "kind": "place",
+        "id": "shouchun"
+      }
+    ]
+  }
 }

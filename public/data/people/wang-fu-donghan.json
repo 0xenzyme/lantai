@@ -198,7 +198,15 @@
           "part": "党锢列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "范滂",
+            "personId": "fan-pang"
+          }
+        ]
+      }
     },
     {
       "id": "jianning-jiaozhao-zhengbian",
@@ -219,7 +227,19 @@
           "part": "孝灵帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "张奂",
+            "personId": "zhang-huan"
+          },
+          {
+            "text": "窦武",
+            "personId": "dou-wu"
+          }
+        ]
+      }
     },
     {
       "id": "xiping-wukui-fengguanjunhou",
@@ -287,7 +307,15 @@
           "part": "孝灵帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "杨彪",
+            "personId": "yang-biao-donghan"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -335,6 +363,32 @@
       "work": "后汉书",
       "part": "孝灵帝纪",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "范滂",
+      "personId": "fan-pang"
+    },
+    {
+      "text": "陈蕃",
+      "personId": "chen-fan"
+    },
+    {
+      "text": "窦武",
+      "personId": "dou-wu"
+    },
+    {
+      "text": "张奂",
+      "personId": "zhang-huan"
+    },
+    {
+      "text": "段颎",
+      "personId": "duan-jian"
+    },
+    {
+      "text": "杨彪",
+      "personId": "yang-biao-donghan"
     }
   ]
 }

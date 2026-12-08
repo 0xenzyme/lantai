@@ -430,7 +430,15 @@
           "part": "卷三百三十六·列传第九十五·司马光",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王安石",
+            "personId": "wang-anshi"
+          }
+        ]
+      }
     },
     {
       "id": "zizhi-tongjian",
@@ -444,7 +452,15 @@
           "part": "卷三百三十六·列传第九十五·司马光",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "范祖禹",
+            "personId": "fan-zuyu"
+          }
+        ]
+      }
     },
     {
       "id": "yuanyou-genghua",
@@ -458,7 +474,15 @@
           "part": "卷三百三十六·列传第九十五·司马光",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "高太后",
+            "personId": "gao-taotao"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -482,5 +506,45 @@
       "part": "卷二百〇三·艺文志二",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "宋神宗",
+      "personId": "zhao-xu"
+    },
+    {
+      "text": "王安石",
+      "personId": "wang-anshi"
+    },
+    {
+      "text": "范祖禹",
+      "personId": "fan-zuyu"
+    },
+    {
+      "text": "高太后",
+      "personId": "gao-taotao"
+    },
+    {
+      "text": "吕公著",
+      "personId": "lv-gongzhu"
+    },
+    {
+      "text": "苏轼",
+      "personId": "su-shi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "王安石变法",
+        "kind": "event",
+        "id": "xining-bianfa"
+      },
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

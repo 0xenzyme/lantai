@@ -9,6 +9,8 @@ function route(pathname: string, hash = ''): BrowserLocation {
 test('React 年表路由判定覆盖正式与兼容入口', () => {
   assert.equal(isTimelinePage(route('/')), false);
   assert.equal(isTimelinePage(route('/', '#tang')), true);
+  assert.equal(isTimelinePage(route('/', '#main-content')), false);
+  assert.equal(isTimelinePage(route('/', '#home-featured-title')), false);
   assert.equal(isTimelinePage(route('/timeline')), true);
   assert.equal(isTimelinePage(route('/timeline.html')), true);
   assert.equal(isTimelinePage(route('/legacy.html')), true);

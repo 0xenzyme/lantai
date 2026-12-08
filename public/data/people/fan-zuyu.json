@@ -150,7 +150,16 @@
           "part": "卷三百三十七·范祖禹传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "成都",
+            "kind": "place",
+            "id": "chengdu"
+          }
+        ]
+      }
     },
     {
       "id": "fan-zuyu-tongjian",
@@ -165,7 +174,15 @@
           "part": "卷三百三十七·范祖禹传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "司马光",
+            "personId": "sima-guang"
+          }
+        ]
+      }
     },
     {
       "id": "fan-zuyu-tangjian",
@@ -180,7 +197,15 @@
           "part": "卷三百三十七·范祖禹传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "程颐",
+            "personId": "cheng-yi"
+          }
+        ]
+      }
     },
     {
       "id": "fan-zuyu-shishi",
@@ -195,7 +220,15 @@
           "part": "卷三百三十七·范祖禹传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "章惇",
+            "personId": "zhang-dun"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -214,5 +247,37 @@
       "part": "卷二·唐鉴",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "司马光",
+      "personId": "sima-guang"
+    },
+    {
+      "text": "程颐",
+      "personId": "cheng-yi"
+    },
+    {
+      "text": "苏轼",
+      "personId": "su-shi"
+    },
+    {
+      "text": "章惇",
+      "personId": "zhang-dun"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "成都",
+        "kind": "place",
+        "id": "chengdu"
+      },
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

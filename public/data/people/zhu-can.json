@@ -146,7 +146,19 @@
           "part": "卷186",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李密",
+            "personId": "li-mi"
+          },
+          {
+            "text": "皇泰主",
+            "personId": "yang-dong"
+          }
+        ]
+      }
     },
     {
       "id": "xian-dengzhou",
@@ -171,7 +183,15 @@
           "part": "卷186",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "皇泰主",
+            "personId": "yang-dong"
+          }
+        ]
+      }
     },
     {
       "id": "huaiyuan-juutan",
@@ -196,7 +216,15 @@
           "part": "卷87·列传第十二·朱粲",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王世充",
+            "personId": "wang-shichong"
+          }
+        ]
+      }
     },
     {
       "id": "zhan-luoshui",
@@ -216,7 +244,15 @@
           "part": "卷五十六·列传第六·朱粲",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王世充",
+            "personId": "wang-shichong"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -264,6 +300,12 @@
       "work": "资治通鉴",
       "part": "卷189·唐纪五",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "王世充",
+      "personId": "wang-shichong"
     }
   ]
 }

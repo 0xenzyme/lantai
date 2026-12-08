@@ -214,7 +214,17 @@
           "part": "卷002·惠帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan",
+            "occurrence": 3
+          }
+        ]
+      }
     },
     {
       "id": "chu-xieshu-lv",
@@ -278,5 +288,33 @@
       "part": "卷054·曹相国世家",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "萧何",
+      "personId": "xiao-he"
+    },
+    {
+      "text": "曹参",
+      "personId": "cao-can"
+    },
+    {
+      "text": "叔孙通",
+      "personId": "shusun-tong"
+    },
+    {
+      "text": "吕太后",
+      "personId": "lv-zhi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan",
+        "occurrence": 3
+      }
+    ]
+  }
 }

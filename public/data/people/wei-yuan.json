@@ -119,7 +119,15 @@
           "part": "卷486·文苑传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘逢禄",
+            "personId": "liu-fenglu"
+          }
+        ]
+      }
     },
     {
       "id": "wei-yuan-jinshi",
@@ -160,7 +168,19 @@
           "part": "卷486·文苑传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "林则徐",
+            "personId": "lin-zexu"
+          },
+          {
+            "text": "陶澍",
+            "personId": "tao-shu"
+          }
+        ]
+      }
     },
     {
       "id": "wei-yuan-zu",
@@ -182,6 +202,20 @@
       "work": "清史稿",
       "part": "卷486·文苑传·魏源",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "刘逢禄",
+      "personId": "liu-fenglu"
+    },
+    {
+      "text": "陶澍",
+      "personId": "tao-shu"
+    },
+    {
+      "text": "林则徐",
+      "personId": "lin-zexu"
     }
   ]
 }

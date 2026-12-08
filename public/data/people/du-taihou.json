@@ -133,7 +133,16 @@
           "part": "卷242·后妃传·昭宪杜太后",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "陈桥兵变",
+            "kind": "event",
+            "id": "chenqiao-bingbian"
+          }
+        ]
+      }
     },
     {
       "id": "jinkui-zhimeng",
@@ -147,7 +156,15 @@
           "part": "卷242·后妃传·昭宪杜太后",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "赵普",
+            "personId": "zhao-pu"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -166,5 +183,24 @@
       "part": "卷002·宋纪二",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "魏仁浦",
+      "personId": "wei-renpu"
+    },
+    {
+      "text": "赵普",
+      "personId": "zhao-pu"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "金匮之盟",
+        "kind": "event",
+        "id": "jinkui-zhimeng"
+      }
+    ]
+  }
 }

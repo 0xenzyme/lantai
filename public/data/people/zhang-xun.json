@@ -123,7 +123,15 @@
           "part": "张巡传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "安禄山",
+            "personId": "an-lu-shan"
+          }
+        ]
+      }
     },
     {
       "id": "suiyang-baowei-zhan",
@@ -142,7 +150,19 @@
           "part": "张巡传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "许远",
+            "personId": "xu-yuan"
+          },
+          {
+            "text": "尹子奇",
+            "personId": "yin-ziqi"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -160,6 +180,28 @@
       "work": "资治通鉴",
       "part": "卷219–220·唐纪三十五至三十六",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "安禄山",
+      "personId": "an-lu-shan"
+    },
+    {
+      "text": "尹子奇",
+      "personId": "yin-ziqi"
+    },
+    {
+      "text": "许远",
+      "personId": "xu-yuan"
+    },
+    {
+      "text": "郭子仪",
+      "personId": "guo-zi-yi"
+    },
+    {
+      "text": "李光弼",
+      "personId": "li-guang-bi"
     }
   ]
 }

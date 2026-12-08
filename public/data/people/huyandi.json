@@ -173,7 +173,19 @@
           "part": "卷008·宣帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "赵充国",
+            "personId": "zhao-chongguo"
+          },
+          {
+            "text": "常惠",
+            "personId": "chang-hui"
+          }
+        ]
+      }
     },
     {
       "id": "ji-wusun-yu-xue",
@@ -243,5 +255,33 @@
       "part": "卷024",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "苏武",
+      "personId": "su-wu"
+    },
+    {
+      "text": "霍光",
+      "personId": "huo-guang"
+    },
+    {
+      "text": "赵充国",
+      "personId": "zhao-chongguo"
+    },
+    {
+      "text": "常惠",
+      "personId": "chang-hui"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "张掖",
+        "kind": "place",
+        "id": "zhangye",
+        "occurrence": 1
+      }
+    ]
+  }
 }

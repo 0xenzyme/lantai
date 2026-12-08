@@ -161,7 +161,20 @@
           "part": "卷255·黄道周传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "黄道周",
+            "personId": "huang-daozhou"
+          },
+          {
+            "text": "福州",
+            "kind": "place",
+            "id": "fuzhou"
+          }
+        ]
+      }
     },
     {
       "id": "tingzhou-beizhi-sishu",
@@ -181,7 +194,16 @@
           "part": "卷102·诸王世表三",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "福州",
+            "kind": "place",
+            "id": "fuzhou"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -200,5 +222,25 @@
       "part": "卷255·黄道周传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "黄道周",
+      "personId": "huang-daozhou"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "福州",
+        "kind": "place",
+        "id": "fuzhou"
+      },
+      {
+        "text": "大清",
+        "kind": "era",
+        "id": "qing"
+      }
+    ]
+  }
 }

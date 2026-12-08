@@ -17,6 +17,21 @@
   "dynasties": [
     "western-han"
   ],
+  "proseLinks": {
+    "summary": [
+      {
+        "text": "西楚霸王",
+        "personId": "xiang-yu"
+      }
+    ],
+    "role:0": [
+      {
+        "text": "垓下之战",
+        "kind": "event",
+        "id": "gaixia-zhizhan"
+      }
+    ]
+  },
   "contractVersion": 1,
   "eraRoles": [
     {
@@ -87,7 +102,30 @@
           "part": "高帝纪下",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "项羽",
+            "personId": "xiang-yu"
+          },
+          {
+            "text": "刘邦",
+            "personId": "liu-bang"
+          },
+          {
+            "text": "垓下",
+            "kind": "place",
+            "id": "gaixia"
+          }
+        ],
+        "result": [
+          {
+            "text": "项羽",
+            "personId": "xiang-yu"
+          }
+        ]
+      }
     }
   ],
   "people": [
@@ -124,6 +162,14 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "western-han"
+      ],
+      "aliases": [
+        "灌婴",
+        "颍阴侯",
+        "灌将军"
+      ],
       "roles": [
         "event"
       ],
@@ -163,6 +209,15 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "western-han"
+      ],
+      "aliases": [
+        "韩信",
+        "淮阴侯",
+        "齐王",
+        "楚王"
+      ],
       "roles": [
         "event",
         "experience",
@@ -208,6 +263,19 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "warring-states",
+        "qin",
+        "western-han"
+      ],
+      "aliases": [
+        "刘邦",
+        "刘季",
+        "沛公",
+        "汉王",
+        "汉高祖",
+        "高祖"
+      ],
       "roles": [
         "event",
         "experience",
@@ -247,6 +315,14 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "western-han"
+      ],
+      "aliases": [
+        "彭越",
+        "彭仲",
+        "梁王"
+      ],
       "roles": [
         "event",
         "experience",
@@ -291,6 +367,17 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "warring-states",
+        "qin",
+        "western-han"
+      ],
+      "aliases": [
+        "项羽",
+        "项籍",
+        "项王",
+        "西楚霸王"
+      ],
       "roles": [
         "event",
         "experience",
@@ -331,6 +418,15 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "western-han"
+      ],
+      "aliases": [
+        "英布",
+        "黥布",
+        "九江王",
+        "淮南王"
+      ],
       "roles": [
         "event",
         "experience",
@@ -373,6 +469,15 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "qin",
+        "western-han"
+      ],
+      "aliases": [
+        "周勃",
+        "绛侯",
+        "周武侯"
+      ],
       "roles": [
         "event",
         "experience"
@@ -387,6 +492,31 @@
   ],
   "collectionRecords": [
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "刘邦",
+            "personId": "liu-bang"
+          },
+          {
+            "text": "萧何",
+            "personId": "xiao-he"
+          },
+          {
+            "text": "张良",
+            "personId": "zhang-liang"
+          },
+          {
+            "text": "韩信",
+            "personId": "han-xin"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "han-chu-san-jie",
       "name": "汉初三杰",
@@ -535,6 +665,31 @@
       ]
     },
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "萧何",
+            "personId": "xiao-he"
+          },
+          {
+            "text": "夏侯婴",
+            "personId": "xiahou-ying"
+          },
+          {
+            "text": "刘邦",
+            "personId": "liu-bang"
+          },
+          {
+            "text": "灌婴",
+            "personId": "guan-ying"
+          },
+          {
+            "text": "秦朝",
+            "kind": "era",
+            "id": "qin"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "fengpei-jituan",
       "name": "丰沛集团",
@@ -600,6 +755,16 @@
     }
   ],
   "eraBreakdown": [
+    {
+      "eraId": "warring-states",
+      "eraName": "战国",
+      "eventCount": 0
+    },
+    {
+      "eraId": "qin",
+      "eraName": "秦",
+      "eventCount": 0
+    },
     {
       "eraId": "western-han",
       "eraName": "西汉",

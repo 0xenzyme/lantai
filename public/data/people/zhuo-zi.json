@@ -69,7 +69,15 @@
           "part": "僖公九年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "荀息",
+            "personId": "xun-xi"
+          }
+        ]
+      }
     },
     {
       "id": "yu-shi",
@@ -83,7 +91,15 @@
           "part": "僖公九年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "里克",
+            "personId": "li-ke"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -96,6 +112,20 @@
       "work": "史记",
       "part": "晋世家",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "荀息",
+      "personId": "xun-xi"
+    },
+    {
+      "text": "奚齐",
+      "personId": "xi-qi"
+    },
+    {
+      "text": "里克",
+      "personId": "li-ke"
     }
   ]
 }

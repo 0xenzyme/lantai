@@ -91,7 +91,19 @@
           "part": "卷008",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "张耳",
+            "personId": "zhang-er"
+          },
+          {
+            "text": "陈馀",
+            "personId": "chen-yu"
+          }
+        ]
+      }
     },
     {
       "id": "ju-lu-jie-wei",
@@ -111,7 +123,15 @@
           "part": "卷008",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "张耳",
+            "personId": "zhang-er"
+          }
+        ]
+      }
     },
     {
       "id": "xi-wang-dai",
@@ -131,7 +151,15 @@
           "part": "张耳陈馀列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "张耳",
+            "personId": "zhang-er"
+          }
+        ]
+      }
     },
     {
       "id": "jing-xing-po-zhao",
@@ -157,7 +185,23 @@
           "part": "卷010",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "韩信",
+            "personId": "han-xin"
+          },
+          {
+            "text": "张耳",
+            "personId": "zhang-er"
+          },
+          {
+            "text": "陈馀",
+            "personId": "chen-yu"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -196,5 +240,29 @@
       "part": "卷010",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "张耳",
+      "personId": "zhang-er"
+    },
+    {
+      "text": "陈馀",
+      "personId": "chen-yu"
+    },
+    {
+      "text": "韩信",
+      "personId": "han-xin"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "邯郸",
+        "kind": "place",
+        "id": "handan",
+        "occurrence": 1
+      }
+    ]
+  }
 }

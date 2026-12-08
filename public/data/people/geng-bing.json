@@ -168,7 +168,15 @@
           "part": "卷45·汉纪三十七",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "窦固",
+            "personId": "dou-gu"
+          }
+        ]
+      }
     },
     {
       "id": "ding-cheshi",
@@ -188,7 +196,15 @@
           "part": "显宗孝明帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "窦固",
+            "personId": "dou-gu"
+          }
+        ]
+      }
     },
     {
       "id": "zhengxi-duliao",
@@ -213,7 +229,16 @@
           "part": "南匈奴列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "酒泉",
+            "kind": "place",
+            "id": "jiuquan"
+          }
+        ]
+      }
     },
     {
       "id": "jiluo-yanran",
@@ -238,7 +263,15 @@
           "part": "卷47·汉纪三十九",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "窦宪",
+            "personId": "dou-xian"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -277,5 +310,32 @@
       "part": "卷47·汉纪三十九",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "耿弇",
+      "personId": "geng-yan"
+    },
+    {
+      "text": "汉明帝",
+      "personId": "liu-zhuang"
+    },
+    {
+      "text": "窦固",
+      "personId": "dou-gu"
+    },
+    {
+      "text": "窦宪",
+      "personId": "dou-xian"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "酒泉",
+        "kind": "place",
+        "id": "jiuquan"
+      }
+    ]
+  }
 }

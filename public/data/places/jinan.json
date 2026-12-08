@@ -21,6 +21,18 @@
     "mongol",
     "ming"
   ],
+  "proseLinks": {
+    "summary": [
+      {
+        "text": "李清照",
+        "personId": "li-qingzhao"
+      },
+      {
+        "text": "辛弃疾",
+        "personId": "xin-qiji"
+      }
+    ]
+  },
   "contractVersion": 1,
   "eraRoles": [
     {
@@ -70,7 +82,15 @@
           "part": "卷07",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "鲁庄公",
+            "personId": "lu-zhuanggong"
+          }
+        ]
+      }
     },
     {
       "id": "an-zhizhan",
@@ -124,7 +144,21 @@
           "part": "卷25（成公元年至二年經傳）",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "齐顷公",
+            "personId": "qi-qinggong"
+          }
+        ],
+        "result": [
+          {
+            "text": "齐顷公",
+            "personId": "qi-qinggong"
+          }
+        ]
+      }
     },
     {
       "id": "ailing-zhizhan",
@@ -217,7 +251,30 @@
           "note": "以涟海三城来归，宋封齐郡王",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "李璮",
+            "personId": "li-tan"
+          },
+          {
+            "text": "王文统",
+            "personId": "wang-wentong"
+          },
+          {
+            "text": "济南",
+            "kind": "place",
+            "id": "jinan"
+          }
+        ],
+        "result": [
+          {
+            "text": "李璮",
+            "personId": "li-tan"
+          }
+        ]
+      }
     },
     {
       "id": "jingnan-zhiyi",
@@ -302,6 +359,12 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "spring-autumn"
+      ],
+      "aliases": [
+        "魯莊公"
+      ],
       "roles": [
         "event",
         "experience"
@@ -326,6 +389,9 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "spring-autumn"
+      ],
       "roles": [
         "event",
         "experience"
@@ -359,6 +425,9 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "spring-autumn"
+      ],
       "roles": [
         "event",
         "experience"
@@ -389,6 +458,13 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "spring-autumn",
+        "warring-states"
+      ],
+      "aliases": [
+        "吴王夫差"
+      ],
       "roles": [
         "event",
         "experience"
@@ -425,6 +501,13 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "western-han"
+      ],
+      "aliases": [
+        "伏生",
+        "伏胜"
+      ],
       "roles": [
         "experience"
       ],
@@ -465,6 +548,14 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "western-han"
+      ],
+      "aliases": [
+        "晁错",
+        "鼂错",
+        "晁御史"
+      ],
       "roles": [
         "experience",
         "active"
@@ -500,6 +591,14 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "western-han"
+      ],
+      "aliases": [
+        "刘辟光",
+        "济南王辟光",
+        "朸侯"
+      ],
       "roles": [
         "experience"
       ],
@@ -540,6 +639,14 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "western-han"
+      ],
+      "aliases": [
+        "终军",
+        "终子云",
+        "终童"
+      ],
       "roles": [
         "origin"
       ],
@@ -579,6 +686,16 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "western-han",
+        "xin",
+        "eastern-han"
+      ],
+      "aliases": [
+        "耿弇",
+        "伯昭",
+        "好畤侯"
+      ],
       "roles": [
         "active"
       ]
@@ -614,6 +731,14 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "eastern-han"
+      ],
+      "aliases": [
+        "耿纯",
+        "耿伯山",
+        "东光侯"
+      ],
       "roles": [
         "active"
       ]
@@ -651,6 +776,14 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "eastern-han"
+      ],
+      "aliases": [
+        "王梁",
+        "王君严",
+        "阜成侯"
+      ],
       "roles": [
         "active"
       ]
@@ -685,6 +818,14 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "eastern-han"
+      ],
+      "aliases": [
+        "陈俊",
+        "陈子昭",
+        "祝阿侯"
+      ],
       "roles": [
         "active"
       ]
@@ -731,6 +872,15 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "eastern-han",
+        "three-kingdoms"
+      ],
+      "aliases": [
+        "曹操",
+        "曹孟德",
+        "魏武帝"
+      ],
       "roles": [
         "active"
       ]
@@ -760,6 +910,13 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "northern-southern"
+      ],
+      "aliases": [
+        "慕容白曜",
+        "济南王"
+      ],
       "roles": [
         "experience"
       ],
@@ -798,6 +955,10 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "sui",
+        "tang"
+      ],
       "roles": [
         "experience"
       ],
@@ -830,6 +991,14 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "sui",
+        "tang"
+      ],
+      "aliases": [
+        "王薄",
+        "知世郎"
+      ],
       "roles": [
         "experience"
       ],
@@ -853,6 +1022,9 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "tang"
+      ],
       "roles": [
         "experience"
       ],
@@ -888,6 +1060,14 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "tang"
+      ],
+      "aliases": [
+        "秦琼",
+        "秦叔宝",
+        "胡国公"
+      ],
       "roles": [
         "origin"
       ]
@@ -928,6 +1108,17 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "liao",
+        "song",
+        "xixia"
+      ],
+      "aliases": [
+        "苏子由",
+        "颍滨遗老",
+        "小苏",
+        "苏文定"
+      ],
       "roles": [
         "active"
       ]
@@ -971,6 +1162,16 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "liao",
+        "song",
+        "xixia"
+      ],
+      "aliases": [
+        "曾子固",
+        "南丰先生",
+        "曾文定"
+      ],
       "roles": [
         "experience",
         "active"
@@ -1014,6 +1215,16 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "liao",
+        "song",
+        "xixia",
+        "jin-chao"
+      ],
+      "aliases": [
+        "李清照",
+        "易安居士"
+      ],
       "roles": [
         "origin"
       ],
@@ -1050,6 +1261,16 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "liao",
+        "song",
+        "xixia"
+      ],
+      "aliases": [
+        "晁无咎",
+        "归来子",
+        "济北遗叟"
+      ],
       "roles": [
         "experience"
       ],
@@ -1083,6 +1304,12 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "liao",
+        "song",
+        "xixia",
+        "jin-chao"
+      ],
       "roles": [
         "experience"
       ],
@@ -1124,6 +1351,16 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "liao",
+        "song",
+        "xixia",
+        "jin-chao"
+      ],
+      "aliases": [
+        "挞懒",
+        "挞懶"
+      ],
       "roles": [
         "active"
       ]
@@ -1168,6 +1405,18 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "song",
+        "xixia",
+        "jin-chao",
+        "mongol"
+      ],
+      "aliases": [
+        "辛弃疾",
+        "辛幼安",
+        "稼轩居士",
+        "辛忠敏"
+      ],
       "roles": [
         "experience",
         "active",
@@ -1207,6 +1456,14 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "song",
+        "xixia",
+        "jin-chao"
+      ],
+      "aliases": [
+        "乌者"
+      ],
       "roles": [
         "active"
       ]
@@ -1241,6 +1498,11 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "song",
+        "mongol",
+        "yuan"
+      ],
       "roles": [
         "active"
       ]
@@ -1272,6 +1534,10 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "song",
+        "mongol"
+      ],
       "roles": [
         "event",
         "active"
@@ -1309,6 +1575,13 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "song",
+        "xixia",
+        "jin-chao",
+        "mongol",
+        "yuan"
+      ],
       "roles": [
         "event",
         "experience"
@@ -1340,6 +1613,10 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "song",
+        "mongol"
+      ],
       "roles": [
         "event",
         "experience"
@@ -1379,6 +1656,14 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "song",
+        "mongol",
+        "yuan"
+      ],
+      "aliases": [
+        "张仲畴"
+      ],
       "roles": [
         "experience"
       ],
@@ -1418,6 +1703,10 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "yuan",
+        "ming"
+      ],
       "roles": [
         "event",
         "experience",
@@ -1452,6 +1741,13 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "ming"
+      ],
+      "aliases": [
+        "朱允炆",
+        "明建文帝"
+      ],
       "roles": [
         "event",
         "experience"
@@ -1488,6 +1784,13 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "yuan",
+        "ming"
+      ],
+      "aliases": [
+        "鼎石"
+      ],
       "roles": [
         "experience",
         "active"
@@ -1513,6 +1816,9 @@
         "birthPlaceId": "jinan",
         "lane": ""
       },
+      "eraIds": [
+        "ming"
+      ],
       "roles": [
         "origin"
       ]
@@ -1551,6 +1857,14 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "qing"
+      ],
+      "aliases": [
+        "弘历",
+        "清高宗",
+        "乾隆"
+      ],
       "roles": [
         "active"
       ]
@@ -1565,9 +1879,64 @@
       "eventCount": 3
     },
     {
+      "eraId": "warring-states",
+      "eraName": "战国",
+      "eventCount": 0
+    },
+    {
+      "eraId": "western-han",
+      "eraName": "西汉",
+      "eventCount": 0
+    },
+    {
+      "eraId": "xin",
+      "eraName": "新",
+      "eventCount": 0
+    },
+    {
+      "eraId": "eastern-han",
+      "eraName": "东汉",
+      "eventCount": 0
+    },
+    {
+      "eraId": "three-kingdoms",
+      "eraName": "三国",
+      "eventCount": 0
+    },
+    {
+      "eraId": "northern-southern",
+      "eraName": "南北朝",
+      "eventCount": 0
+    },
+    {
+      "eraId": "sui",
+      "eraName": "隋",
+      "eventCount": 0
+    },
+    {
+      "eraId": "tang",
+      "eraName": "唐",
+      "eventCount": 0
+    },
+    {
+      "eraId": "liao",
+      "eraName": "辽",
+      "eventCount": 0
+    },
+    {
       "eraId": "song",
       "eraName": "宋",
       "eventCount": 1
+    },
+    {
+      "eraId": "xixia",
+      "eraName": "西夏",
+      "eventCount": 0
+    },
+    {
+      "eraId": "jin-chao",
+      "eraName": "金",
+      "eventCount": 0
     },
     {
       "eraId": "mongol",
@@ -1575,9 +1944,19 @@
       "eventCount": 1
     },
     {
+      "eraId": "yuan",
+      "eraName": "元",
+      "eventCount": 0
+    },
+    {
       "eraId": "ming",
       "eraName": "明",
       "eventCount": 1
+    },
+    {
+      "eraId": "qing",
+      "eraName": "清",
+      "eventCount": 0
     }
   ]
 }

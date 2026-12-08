@@ -93,7 +93,16 @@
         }
       ],
       "year": 1262,
-      "yearAccuracy": "exact"
+      "yearAccuracy": "exact",
+      "proseLinks": {
+        "note": [
+          {
+            "text": "济南",
+            "kind": "place",
+            "id": "jinan"
+          }
+        ]
+      }
     },
     {
       "id": "daminghu-shoufu",
@@ -116,5 +125,20 @@
       "part": "卷206·叛臣传·李璮",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "王文统",
+      "personId": "wang-wentong"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "济南",
+        "kind": "place",
+        "id": "jinan"
+      }
+    ]
+  }
 }

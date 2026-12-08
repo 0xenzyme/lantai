@@ -90,7 +90,19 @@
           "part": "卷088·儒林传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "孟喜",
+            "personId": "meng-xi"
+          },
+          {
+            "text": "白光",
+            "personId": "bai-guang"
+          }
+        ]
+      }
     },
     {
       "id": "wei-boshi",
@@ -104,7 +116,15 @@
           "part": "卷088·儒林传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "白光",
+            "personId": "bai-guang"
+          }
+        ]
+      }
     },
     {
       "id": "fou-jingfang",
@@ -118,7 +138,19 @@
           "part": "卷088·儒林传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "京房",
+            "personId": "jing-fang"
+          },
+          {
+            "text": "孟喜",
+            "personId": "meng-xi"
+          }
+        ]
+      }
     },
     {
       "id": "zhai-meng-bai",
@@ -132,7 +164,15 @@
           "part": "卷088·儒林传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "白光",
+            "personId": "bai-guang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -141,5 +181,33 @@
       "part": "卷088·儒林传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "孟喜",
+      "personId": "meng-xi"
+    },
+    {
+      "text": "白光",
+      "personId": "bai-guang"
+    },
+    {
+      "text": "京房",
+      "personId": "jing-fang"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "西汉",
+        "kind": "era",
+        "id": "western-han"
+      },
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      }
+    ]
+  }
 }

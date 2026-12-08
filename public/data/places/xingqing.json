@@ -24,6 +24,22 @@
     "jin-chao",
     "mongol"
   ],
+  "proseLinks": {
+    "summary": [
+      {
+        "text": "西夏",
+        "kind": "era",
+        "id": "xixia"
+      }
+    ],
+    "role:0": [
+      {
+        "text": "西夏",
+        "kind": "era",
+        "id": "xixia"
+      }
+    ]
+  },
   "contractVersion": 1,
   "eraRoles": [
     {
@@ -80,7 +96,19 @@
           "note": "景祐四年记野利仁荣主蕃学。",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "李元昊",
+            "personId": "li-yuanhao"
+          },
+          {
+            "text": "野利仁荣",
+            "personId": "yeli-renrong"
+          }
+        ]
+      }
     },
     {
       "id": "yuanhao-chengdi",
@@ -130,7 +158,25 @@
           "note": "寶元元年十二月丙寅「鄜延路言趙元昊反」；寶元二年癸丑「趙元昊表請稱帝、改元」，壬午削官爵、除屬籍",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "李元昊",
+            "personId": "li-yuanhao"
+          },
+          {
+            "text": "西夏",
+            "kind": "era",
+            "id": "xixia"
+          },
+          {
+            "text": "宋夏战争",
+            "kind": "event",
+            "id": "qingli-songxia-zhanzheng"
+          }
+        ]
+      }
     },
     {
       "id": "qingli-heyi",
@@ -184,7 +230,23 @@
           "part": "卷四百八十五",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "宋夏战争",
+            "kind": "event",
+            "id": "qingli-songxia-zhanzheng"
+          }
+        ],
+        "result": [
+          {
+            "text": "宋夏战争",
+            "kind": "event",
+            "id": "qingli-songxia-zhanzheng"
+          }
+        ]
+      }
     },
     {
       "id": "tiansheng-gaizhi",
@@ -234,7 +296,15 @@
           "part": "卷060·地理志·宁夏府路",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "夏仁宗",
+            "personId": "li-renxiao"
+          }
+        ]
+      }
     },
     {
       "id": "ren-dejing-zhumie",
@@ -285,7 +355,33 @@
           "part": "卷060·地理志·宁夏府路",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "任得敬",
+            "personId": "ren-dejing"
+          },
+          {
+            "text": "李仁孝",
+            "personId": "li-renxiao"
+          },
+          {
+            "text": "金世宗",
+            "personId": "wanyan-yong"
+          },
+          {
+            "text": "西夏",
+            "kind": "era",
+            "id": "xixia"
+          },
+          {
+            "text": "金朝",
+            "kind": "era",
+            "id": "jin-chao"
+          }
+        ]
+      }
     },
     {
       "id": "menggu-mie-xia",
@@ -339,7 +435,23 @@
           "part": "卷164·宋宝庆三年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "西夏",
+            "kind": "era",
+            "id": "xixia"
+          }
+        ],
+        "result": [
+          {
+            "text": "西夏",
+            "kind": "era",
+            "id": "xixia"
+          }
+        ]
+      }
     }
   ],
   "people": [
@@ -372,6 +484,13 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "liao",
+        "song"
+      ],
+      "aliases": [
+        "广惠王"
+      ],
       "roles": [
         "event",
         "experience",
@@ -412,6 +531,18 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "liao",
+        "song",
+        "xixia"
+      ],
+      "aliases": [
+        "嵬名曩霄",
+        "赵元昊",
+        "曩霄",
+        "嵬名吾祖",
+        "兀卒"
+      ],
       "roles": [
         "event",
         "experience",
@@ -450,6 +581,14 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "liao",
+        "song",
+        "xixia"
+      ],
+      "aliases": [
+        "山遇"
+      ],
       "roles": [
         "active"
       ]
@@ -487,6 +626,17 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "liao",
+        "song",
+        "xixia"
+      ],
+      "aliases": [
+        "赵祯",
+        "宋仁宗",
+        "赵受益",
+        "仁宗皇帝"
+      ],
       "roles": [
         "event"
       ],
@@ -523,6 +673,14 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "liao",
+        "song",
+        "xixia"
+      ],
+      "aliases": [
+        "遇乞"
+      ],
       "roles": [
         "active"
       ]
@@ -568,6 +726,16 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "liao",
+        "song",
+        "xixia"
+      ],
+      "aliases": [
+        "范仲淹",
+        "范希文",
+        "范文正"
+      ],
       "roles": [
         "event",
         "experience"
@@ -606,6 +774,15 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "liao",
+        "song",
+        "xixia"
+      ],
+      "aliases": [
+        "没藏氏",
+        "宣穆惠文皇后"
+      ],
       "roles": [
         "experience",
         "active"
@@ -644,6 +821,15 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "liao",
+        "song",
+        "xixia"
+      ],
+      "aliases": [
+        "恭肃章宪皇后",
+        "梁氏"
+      ],
       "roles": [
         "experience",
         "active"
@@ -682,6 +868,16 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "liao",
+        "song",
+        "xixia"
+      ],
+      "aliases": [
+        "梁太后",
+        "国母梁氏",
+        "小梁太后"
+      ],
       "roles": [
         "experience",
         "active"
@@ -717,6 +913,16 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "liao",
+        "song",
+        "xixia",
+        "jin-chao"
+      ],
+      "aliases": [
+        "李仁孝",
+        "夏仁宗"
+      ],
       "roles": [
         "event"
       ],
@@ -754,6 +960,14 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "song",
+        "xixia",
+        "jin-chao"
+      ],
+      "aliases": [
+        "楚王"
+      ],
       "roles": [
         "event",
         "active"
@@ -793,6 +1007,16 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "liao",
+        "song",
+        "xixia",
+        "jin-chao"
+      ],
+      "aliases": [
+        "金世宗",
+        "完颜乌禄"
+      ],
       "roles": [
         "event"
       ],
@@ -829,6 +1053,16 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "song",
+        "xixia",
+        "jin-chao",
+        "mongol"
+      ],
+      "aliases": [
+        "夏桓宗",
+        "昭简皇帝"
+      ],
       "roles": [
         "active"
       ]
@@ -863,6 +1097,15 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "song",
+        "xixia",
+        "jin-chao",
+        "mongol"
+      ],
+      "aliases": [
+        "夏献宗"
+      ],
       "roles": [
         "active"
       ]
@@ -898,6 +1141,17 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "song",
+        "xixia",
+        "jin-chao",
+        "mongol"
+      ],
+      "aliases": [
+        "夏襄宗",
+        "镇夷郡王",
+        "敬穆皇帝"
+      ],
       "roles": [
         "experience",
         "active"
@@ -921,6 +1175,12 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "song",
+        "xixia",
+        "jin-chao",
+        "mongol"
+      ],
       "roles": [
         "event"
       ],
@@ -963,6 +1223,17 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "song",
+        "xixia",
+        "jin-chao",
+        "mongol"
+      ],
+      "aliases": [
+        "铁木真",
+        "元太祖",
+        "成吉思汗"
+      ],
       "roles": [
         "event"
       ],

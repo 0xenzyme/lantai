@@ -61,7 +61,16 @@
           "part": "魏书·董二袁刘传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          }
+        ]
+      }
     },
     {
       "id": "ying-jia",
@@ -75,7 +84,16 @@
           "part": "魏书·董二袁刘传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          }
+        ]
+      }
     },
     {
       "id": "jianan-rang",
@@ -119,5 +137,21 @@
       "part": "卷72·李傕郭汜传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "刘表",
+      "personId": "liu-biao"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan",
+        "occurrence": 1
+      }
+    ]
+  }
 }

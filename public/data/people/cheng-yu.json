@@ -114,7 +114,19 @@
           "part": "魏书·程郭董刘蒋刘传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "曹操",
+            "personId": "cao-cao"
+          },
+          {
+            "text": "荀彧",
+            "personId": "xun-yu"
+          }
+        ]
+      }
     },
     {
       "id": "caocao-feng-tianzi",
@@ -128,7 +140,19 @@
           "part": "魏书·武帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "荀彧",
+            "personId": "xun-yu"
+          },
+          {
+            "text": "曹操",
+            "personId": "cao-cao"
+          }
+        ]
+      }
     },
     {
       "id": "hold-juancheng-with-few",
@@ -171,6 +195,20 @@
       "work": "资治通鉴",
       "part": "卷六十三·汉纪五十五",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "曹操",
+      "personId": "cao-cao"
+    },
+    {
+      "text": "荀彧",
+      "personId": "xun-yu"
+    },
+    {
+      "text": "郭嘉",
+      "personId": "guo-jia"
     }
   ]
 }

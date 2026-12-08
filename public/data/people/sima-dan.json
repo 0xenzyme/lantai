@@ -154,5 +154,40 @@
       "part": "卷101·晋纪二十三",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "司马昱",
+      "personId": "sima-yu"
+    },
+    {
+      "text": "桓温",
+      "personId": "huan-wen"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "成都",
+        "kind": "place",
+        "id": "chengdu"
+      },
+      {
+        "text": "江陵",
+        "kind": "place",
+        "id": "jiangling"
+      },
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang",
+        "occurrence": 2
+      },
+      {
+        "text": "东晋",
+        "kind": "era",
+        "id": "eastern-jin"
+      }
+    ]
+  }
 }

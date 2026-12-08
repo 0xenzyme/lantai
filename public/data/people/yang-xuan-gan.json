@@ -185,7 +185,15 @@
           "part": "卷70·列传第三十五 杨玄感",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "来护儿",
+            "personId": "lai-hu-er"
+          }
+        ]
+      }
     },
     {
       "id": "wenxiang-bibai",
@@ -205,7 +213,16 @@
           "part": "卷4·帝纪第四 炀帝纪下",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -239,5 +256,32 @@
       "part": "卷182",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "杨素",
+      "personId": "yang-su"
+    },
+    {
+      "text": "段文振",
+      "personId": "duan-wenzhen"
+    },
+    {
+      "text": "来护儿",
+      "personId": "lai-hu-er"
+    },
+    {
+      "text": "宇文述",
+      "personId": "yu-wen-shu"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

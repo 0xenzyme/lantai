@@ -182,7 +182,15 @@
           "part": "卷二十四",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "路振",
+            "personId": "lu-zhen"
+          }
+        ]
+      }
     },
     {
       "id": "shouchun-wangyou",
@@ -237,5 +245,24 @@
       "part": "卷三十四",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "路振",
+      "personId": "lu-zhen"
+    },
+    {
+      "text": "张士逊",
+      "personId": "zhang-shixun"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "江陵",
+        "kind": "place",
+        "id": "jiangling"
+      }
+    ]
+  }
 }

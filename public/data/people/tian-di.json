@@ -172,7 +172,16 @@
           "part": "田敬仲完世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "临淄",
+            "kind": "place",
+            "id": "linzi"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -191,5 +200,37 @@
       "part": "秦本紀",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "齐宣王",
+      "personId": "tian-xuanwang"
+    },
+    {
+      "text": "秦昭王",
+      "personId": "ying-ji"
+    },
+    {
+      "text": "苏代",
+      "personId": "su-dai"
+    },
+    {
+      "text": "乐毅",
+      "personId": "yue-yi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "函谷关",
+        "kind": "place",
+        "id": "hanguguan"
+      },
+      {
+        "text": "临淄",
+        "kind": "place",
+        "id": "linzi"
+      }
+    ]
+  }
 }

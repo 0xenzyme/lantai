@@ -107,7 +107,15 @@
           "part": "陈涉世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "陈胜",
+            "personId": "chen-sheng"
+          }
+        ]
+      }
     },
     {
       "id": "jia-wang-xi-ji-xingyang",
@@ -128,7 +136,16 @@
           "part": "卷七",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "荥阳",
+            "kind": "place",
+            "id": "xingyang"
+          }
+        ]
+      }
     },
     {
       "id": "xingyang-zhi-si",
@@ -173,5 +190,28 @@
       "part": "卷八",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "陈胜",
+      "personId": "chen-sheng"
+    },
+    {
+      "text": "章邯",
+      "personId": "zhang-han"
+    },
+    {
+      "text": "武臣",
+      "personId": "wu-chen"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "荥阳",
+        "kind": "place",
+        "id": "xingyang"
+      }
+    ]
+  }
 }

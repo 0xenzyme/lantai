@@ -1,4 +1,34 @@
 {
+  "proseLinks": {
+    "stance:fang-xuan-ling": [
+      {
+        "text": "杜如晦",
+        "personId": "du-ru-hui"
+      }
+    ],
+    "stance:du-ru-hui": [
+      {
+        "text": "房玄龄",
+        "personId": "fang-xuan-ling"
+      }
+    ],
+    "body": [
+      {
+        "text": "隋文帝",
+        "personId": "yang-jian"
+      }
+    ],
+    "step:1": [
+      {
+        "text": "房玄龄",
+        "personId": "fang-xuan-ling"
+      },
+      {
+        "text": "杜如晦",
+        "personId": "du-ru-hui"
+      }
+    ]
+  },
   "id": "sansheng-liubu",
   "status": "published",
   "name": "三省六部制",
@@ -212,11 +242,44 @@
           "part": "卷42 職官志",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "隋文帝",
+            "personId": "yang-jian"
+          },
+          {
+            "text": "三省六部",
+            "kind": "concept",
+            "id": "sansheng-liubu"
+          }
+        ]
+      }
     }
   ],
   "collectionRecords": [
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "房玄龄",
+            "personId": "fang-xuan-ling"
+          },
+          {
+            "text": "杜如晦",
+            "personId": "du-ru-hui"
+          },
+          {
+            "text": "魏征",
+            "personId": "wei-zheng"
+          },
+          {
+            "text": "长孙无忌",
+            "personId": "zhangsun-wu-ji"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "zhen-guan-ming-chen",
       "name": "贞观名臣",

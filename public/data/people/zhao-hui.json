@@ -159,7 +159,15 @@
           "part": "卷313·兆惠传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "霍集占",
+            "personId": "huo-ji-zhan"
+          }
+        ]
+      }
     },
     {
       "id": "zhao-hui-huermain-1759",
@@ -192,7 +200,15 @@
           "part": "卷313·兆惠传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘统勋",
+            "personId": "liu-tongxun"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -201,5 +217,24 @@
       "part": "卷313·兆惠传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "阿睦尔撒纳",
+      "personId": "a-mu-er-sa-na"
+    },
+    {
+      "text": "霍集占",
+      "personId": "huo-ji-zhan"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "军机处",
+        "kind": "concept",
+        "id": "junjichu-zouzhe"
+      }
+    ]
+  }
 }

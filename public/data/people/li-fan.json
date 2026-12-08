@@ -140,7 +140,15 @@
           "part": "道学传四",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "朱熹",
+            "personId": "zhu-xi"
+          }
+        ]
+      }
     },
     {
       "id": "li-fan-huizang",
@@ -201,7 +209,15 @@
           "part": "道学传四",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李心传",
+            "personId": "li-xinchuan"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -215,5 +231,36 @@
       "part": "卷一百五十五",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "朱熹",
+      "personId": "zhu-xi"
+    },
+    {
+      "text": "真德秀",
+      "personId": "zhen-dexiu"
+    },
+    {
+      "text": "魏了翁",
+      "personId": "wei-liaoweng"
+    },
+    {
+      "text": "李心传",
+      "personId": "li-xinchuan"
+    },
+    {
+      "text": "黄干",
+      "personId": "huang-gan"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "襄阳",
+        "kind": "place",
+        "id": "xiangyang"
+      }
+    ]
+  }
 }

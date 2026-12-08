@@ -278,7 +278,23 @@
           "part": "惠帝本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "齐泰",
+            "personId": "qi-tai"
+          },
+          {
+            "text": "黄子澄",
+            "personId": "huang-zicheng"
+          },
+          {
+            "text": "方孝孺",
+            "personId": "fang-xiaoru"
+          }
+        ]
+      }
     },
     {
       "id": "jingnan-zhiyi",
@@ -301,5 +317,45 @@
       "part": "惠帝本纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "明太祖朱元璋",
+      "personId": "zhu-yuanzhang"
+    },
+    {
+      "text": "太子朱标",
+      "personId": "zhu-biao"
+    },
+    {
+      "text": "齐泰",
+      "personId": "qi-tai"
+    },
+    {
+      "text": "黄子澄",
+      "personId": "huang-zicheng"
+    },
+    {
+      "text": "方孝孺",
+      "personId": "fang-xiaoru"
+    },
+    {
+      "text": "铁铉",
+      "personId": "tie-xuan"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "汉中",
+        "kind": "place",
+        "id": "hanzhong"
+      },
+      {
+        "text": "济南",
+        "kind": "place",
+        "id": "jinan"
+      }
+    ]
+  }
 }

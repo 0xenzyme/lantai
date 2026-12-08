@@ -158,7 +158,15 @@
           "part": "卷138·列传第八十八",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "陆贽",
+            "personId": "lu-zhi"
+          }
+        ]
+      }
     },
     {
       "id": "zhenyuan-12-death",
@@ -181,5 +189,32 @@
       "part": "卷138·列传第八十八",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "关播",
+      "personId": "guan-bo"
+    },
+    {
+      "text": "窦参",
+      "personId": "dou-can"
+    },
+    {
+      "text": "陆贽",
+      "personId": "lu-zhi"
+    },
+    {
+      "text": "杜黄裳",
+      "personId": "du-huang-shang"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "江夏",
+        "kind": "place",
+        "id": "jiangxia"
+      }
+    ]
+  }
 }

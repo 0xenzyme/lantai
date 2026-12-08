@@ -400,7 +400,15 @@
           "part": "卷七十九",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "司马光",
+            "personId": "sima-guang"
+          }
+        ]
+      }
     },
     {
       "id": "shaosheng-shaoshu",
@@ -444,7 +452,15 @@
           "part": "卷八十七",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "曾布",
+            "personId": "zeng-bu"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -458,5 +474,56 @@
       "part": "卷八十九",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "苏轼",
+      "personId": "su-shi"
+    },
+    {
+      "text": "王安石",
+      "personId": "wang-anshi"
+    },
+    {
+      "text": "蔡确",
+      "personId": "cai-que"
+    },
+    {
+      "text": "司马光",
+      "personId": "sima-guang"
+    },
+    {
+      "text": "吕公著",
+      "personId": "lv-gongzhu"
+    },
+    {
+      "text": "孟皇后",
+      "personId": "meng-huanghou"
+    },
+    {
+      "text": "蔡京",
+      "personId": "cai-jing"
+    },
+    {
+      "text": "刘挚",
+      "personId": "liu-zhi-1030"
+    },
+    {
+      "text": "曾布",
+      "personId": "zeng-bu"
+    },
+    {
+      "text": "苏辙",
+      "personId": "su-zhe"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "苏州",
+        "kind": "place",
+        "id": "suzhou"
+      }
+    ]
+  }
 }

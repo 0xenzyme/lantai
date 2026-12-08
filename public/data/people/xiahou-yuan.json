@@ -195,7 +195,16 @@
           "part": "魏书·诸夏侯曹传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "汉中",
+            "kind": "place",
+            "id": "hanzhong"
+          }
+        ]
+      }
     },
     {
       "id": "hanzhong-zhizhan",
@@ -219,7 +228,15 @@
           "part": "卷068",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘备",
+            "personId": "liu-bei"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -253,5 +270,33 @@
       "part": "卷068",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "徐晃",
+      "personId": "xu-huang"
+    },
+    {
+      "text": "张郃",
+      "personId": "zhang-he"
+    },
+    {
+      "text": "刘备",
+      "personId": "liu-bei"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "官渡之战",
+        "kind": "event",
+        "id": "guandu-zhizhan"
+      },
+      {
+        "text": "汉中",
+        "kind": "place",
+        "id": "hanzhong"
+      }
+    ]
+  }
 }

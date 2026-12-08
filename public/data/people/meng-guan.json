@@ -92,7 +92,15 @@
           "part": "卷060·孟观传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "杨骏",
+            "personId": "yang-jun"
+          }
+        ]
+      }
     },
     {
       "id": "yuankang-nine-zhongting",
@@ -132,7 +140,15 @@
           "part": "卷060·孟观传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "赵王伦",
+            "personId": "sima-lun"
+          }
+        ]
+      }
     },
     {
       "id": "yongning-fanshi-zhu",
@@ -152,7 +168,16 @@
           "part": "卷004·惠帝纪·永宁元年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -165,6 +190,16 @@
       "work": "晋书",
       "part": "卷004·惠帝纪·永宁元年",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "杨骏",
+      "personId": "yang-jun"
+    },
+    {
+      "text": "赵王司马伦",
+      "personId": "sima-lun"
     }
   ]
 }

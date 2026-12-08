@@ -140,7 +140,15 @@
           "part": "卷四十三·理宗本纪三",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "孟珙",
+            "personId": "meng-gong"
+          }
+        ]
+      }
     },
     {
       "id": "wang-jian-diaoyu",
@@ -170,7 +178,15 @@
           "part": "卷四十四·理宗本纪四",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "蒙哥",
+            "personId": "meng-ge"
+          }
+        ]
+      }
     },
     {
       "id": "wang-jian-shishi",
@@ -185,7 +201,15 @@
           "part": "卷四十五·理宗本纪五",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "贾似道",
+            "personId": "jia-sidao"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -204,5 +228,37 @@
       "part": "卷九十九·合州之战",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "孟珙",
+      "personId": "meng-gong"
+    },
+    {
+      "text": "余玠",
+      "personId": "yu-jie"
+    },
+    {
+      "text": "蒙哥",
+      "personId": "meng-ge"
+    },
+    {
+      "text": "贾似道",
+      "personId": "jia-sidao"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "西汉",
+        "kind": "era",
+        "id": "western-han"
+      },
+      {
+        "text": "大蒙古国",
+        "kind": "era",
+        "id": "mongol"
+      }
+    ]
+  }
 }

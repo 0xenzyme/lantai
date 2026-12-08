@@ -75,7 +75,15 @@
           "part": "卷091·闽二·惠宗本纪·天成初",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王延翰",
+            "personId": "wang-yanhan"
+          }
+        ]
+      }
     },
     {
       "id": "defeats-wang-yanbin",
@@ -129,5 +137,29 @@
       "part": "卷68·闽世家第八·王延钧与王延禀",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "王审知",
+      "personId": "wang-shenzhi"
+    },
+    {
+      "text": "王延翰",
+      "personId": "wang-yanhan"
+    },
+    {
+      "text": "王继鹏",
+      "personId": "wang-jipeng"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "福州",
+        "kind": "place",
+        "id": "fuzhou",
+        "occurrence": 1
+      }
+    ]
+  }
 }

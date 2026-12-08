@@ -161,7 +161,15 @@
           "part": "卷23·庄烈帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "曹文诏",
+            "personId": "cao-wenzhao"
+          }
+        ]
+      }
     },
     {
       "id": "manaoshan-poxianzhong",
@@ -201,7 +209,15 @@
           "part": "卷273·左良玉传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李自成",
+            "personId": "li-zicheng"
+          }
+        ]
+      }
     },
     {
       "id": "feng-ningnanbo",
@@ -236,7 +252,15 @@
           "part": "卷273·左良玉传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "马士英",
+            "personId": "ma-shiying"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -249,6 +273,24 @@
       "work": "明史",
       "part": "卷24·庄烈帝纪",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "曹文诏",
+      "personId": "cao-wenzhao"
+    },
+    {
+      "text": "张献忠",
+      "personId": "zhang-xianzhong"
+    },
+    {
+      "text": "李自成",
+      "personId": "li-zicheng"
+    },
+    {
+      "text": "马士英",
+      "personId": "ma-shiying"
     }
   ]
 }

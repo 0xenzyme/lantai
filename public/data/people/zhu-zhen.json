@@ -169,7 +169,15 @@
           "part": "卷3·梁本纪下·贞明元、二年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李存勖",
+            "personId": "li-cunxu"
+          }
+        ]
+      }
     },
     {
       "id": "appoints-wang-yanzhang",
@@ -189,7 +197,15 @@
           "part": "卷10·梁书·末帝纪下·龙德三年五至九月",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王彦章",
+            "personId": "wang-yanzhang"
+          }
+        ]
+      }
     },
     {
       "id": "end-of-liang",
@@ -222,5 +238,36 @@
       "part": "卷3·梁本纪下·乾化二至三年",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "朱温",
+      "personId": "zhu-wen"
+    },
+    {
+      "text": "朱友珪",
+      "personId": "zhu-yougui"
+    },
+    {
+      "text": "李存勖",
+      "personId": "li-cunxu"
+    },
+    {
+      "text": "钱镠",
+      "personId": "qian-liu"
+    },
+    {
+      "text": "王彦章",
+      "personId": "wang-yanzhang"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

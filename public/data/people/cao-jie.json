@@ -120,7 +120,19 @@
           "part": "皇后纪·献穆曹皇后",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "曹操",
+            "personId": "cao-cao"
+          },
+          {
+            "text": "伏寿",
+            "personId": "fu-shou"
+          }
+        ]
+      }
     },
     {
       "id": "shou-chan-ju-xi",
@@ -184,5 +196,24 @@
       "part": "卷66",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "曹操",
+      "personId": "cao-cao"
+    },
+    {
+      "text": "伏寿",
+      "personId": "fu-shou"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "东汉",
+        "kind": "era",
+        "id": "eastern-han"
+      }
+    ]
+  }
 }

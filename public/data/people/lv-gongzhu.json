@@ -198,7 +198,19 @@
           "part": "卷三百三十六·列传第九十五·吕公著",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "吕夷简",
+            "personId": "lv-yijian"
+          },
+          {
+            "text": "欧阳修",
+            "personId": "ou-yangxiu"
+          }
+        ]
+      }
     },
     {
       "id": "zhongcheng-bojian",
@@ -218,7 +230,21 @@
           "part": "卷三百三十六·列传第九十五·吕公著",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "青苗法",
+            "kind": "concept",
+            "id": "qingmiao-yifa"
+          },
+          {
+            "text": "扬州",
+            "kind": "place",
+            "id": "yangzhou"
+          }
+        ]
+      }
     },
     {
       "id": "yuanfeng-shumi",
@@ -233,7 +259,20 @@
           "part": "卷三百三十六·列传第九十五·吕公著",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "司马光",
+            "personId": "sima-guang"
+          },
+          {
+            "text": "扬州",
+            "kind": "place",
+            "id": "yangzhou"
+          }
+        ]
+      }
     },
     {
       "id": "yuanyou-genghua",
@@ -247,7 +286,15 @@
           "part": "卷三百三十六·列传第九十五·吕公著",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "司马光",
+            "personId": "sima-guang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -266,5 +313,46 @@
       "part": "卷八十八·吕公著传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "吕夷简",
+      "personId": "lv-yijian"
+    },
+    {
+      "text": "欧阳修",
+      "personId": "ou-yangxiu"
+    },
+    {
+      "text": "王安石",
+      "personId": "wang-anshi"
+    },
+    {
+      "text": "司马光",
+      "personId": "sima-guang"
+    },
+    {
+      "text": "高太后",
+      "personId": "gao-taotao"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "青苗法",
+        "kind": "concept",
+        "id": "qingmiao-yifa"
+      },
+      {
+        "text": "扬州",
+        "kind": "place",
+        "id": "yangzhou"
+      },
+      {
+        "text": "成都",
+        "kind": "place",
+        "id": "chengdu"
+      }
+    ]
+  }
 }

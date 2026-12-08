@@ -238,7 +238,19 @@
           "part": "卷106·吴王濞列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "晁错",
+            "personId": "chao-cuo"
+          },
+          {
+            "text": "楚王戊",
+            "personId": "liu-wu-chu"
+          }
+        ]
+      }
     },
     {
       "id": "bai-si-dantu",
@@ -253,7 +265,15 @@
           "part": "卷106·吴王濞列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "周亚夫",
+            "personId": "zhou-yafu"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -266,6 +286,16 @@
       "work": "汉书",
       "part": "卷035·荆燕吴传",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "晁错",
+      "personId": "chao-cuo"
+    },
+    {
+      "text": "周亚夫",
+      "personId": "zhou-yafu"
     }
   ]
 }

@@ -178,7 +178,15 @@
           "part": "卷020",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "路博德",
+            "personId": "lu-bode"
+          }
+        ]
+      }
     },
     {
       "id": "hui-po-fanyu-fenghou",
@@ -208,7 +216,15 @@
           "part": "卷020",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "吕嘉",
+            "personId": "lv-jia"
+          }
+        ]
+      }
     },
     {
       "id": "chishu-shuwu-po-dongyue",
@@ -233,7 +249,15 @@
           "part": "卷020",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "余善",
+            "personId": "yu-shan"
+          }
+        ]
+      }
     },
     {
       "id": "fubo-wangxian",
@@ -263,7 +287,15 @@
           "part": "卷021",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "荀彘",
+            "personId": "xun-zhi"
+          }
+        ]
+      }
     },
     {
       "id": "zuo-shiwang-shuchu",
@@ -298,7 +330,16 @@
           "part": "卷021",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "夏朝",
+            "kind": "era",
+            "id": "xia"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -361,6 +402,24 @@
       "work": "资治通鉴",
       "part": "卷021",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "吕嘉",
+      "personId": "lv-jia"
+    },
+    {
+      "text": "路博德",
+      "personId": "lu-bode"
+    },
+    {
+      "text": "余善",
+      "personId": "yu-shan"
+    },
+    {
+      "text": "荀彘",
+      "personId": "xun-zhi"
     }
   ]
 }

@@ -249,7 +249,23 @@
           "part": "卷049·汉纪四十一",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "邓太后",
+            "personId": "deng-sui"
+          },
+          {
+            "text": "邓骘",
+            "personId": "deng-zhi-121"
+          },
+          {
+            "text": "孝和皇帝",
+            "personId": "liu-zhao"
+          }
+        ]
+      }
     },
     {
       "id": "yongchu-qiangluan",
@@ -268,7 +284,19 @@
           "part": "卷050·汉纪四十二",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "邓骘",
+            "personId": "deng-zhi-121"
+          },
+          {
+            "text": "滇零",
+            "personId": "dian-ling"
+          }
+        ]
+      }
     },
     {
       "id": "jiaoguan-zhudeng",
@@ -292,7 +320,27 @@
           "part": "卷050·汉纪四十二",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "邓太后",
+            "personId": "deng-sui"
+          },
+          {
+            "text": "孝德皇",
+            "personId": "liu-qing"
+          },
+          {
+            "text": "邓骘",
+            "personId": "deng-zhi-121"
+          },
+          {
+            "text": "蔡伦",
+            "personId": "cai-lun"
+          }
+        ]
+      }
     },
     {
       "id": "fei-huangtaizi",
@@ -335,7 +383,15 @@
           "part": "卷051·汉纪四十三",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "北乡侯",
+            "personId": "liu-yi-125"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -378,6 +434,44 @@
       "work": "资治通鉴",
       "part": "卷051·汉纪四十三",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "清河孝王刘庆",
+      "personId": "liu-qing"
+    },
+    {
+      "text": "邓太后",
+      "personId": "deng-sui"
+    },
+    {
+      "text": "邓骘",
+      "personId": "deng-zhi-121"
+    },
+    {
+      "text": "孝和皇帝",
+      "personId": "liu-zhao"
+    },
+    {
+      "text": "滇零",
+      "personId": "dian-ling"
+    },
+    {
+      "text": "蔡伦",
+      "personId": "cai-lun"
+    },
+    {
+      "text": "杨震",
+      "personId": "yang-zhen"
+    },
+    {
+      "text": "北乡侯",
+      "personId": "liu-yi-125"
+    },
+    {
+      "text": "孙程",
+      "personId": "sun-cheng"
     }
   ]
 }

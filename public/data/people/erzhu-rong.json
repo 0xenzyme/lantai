@@ -255,7 +255,16 @@
           "part": "尔朱荣传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "晋阳",
+            "kind": "place",
+            "id": "taiyuan"
+          }
+        ]
+      }
     },
     {
       "id": "erzhu-rong-mingshan",
@@ -277,6 +286,16 @@
       "work": "魏书",
       "part": "尔朱荣传",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "灵太后",
+      "personId": "hu-taihou"
+    },
+    {
+      "text": "萧宝夤",
+      "personId": "xiao-baoyin"
     }
   ]
 }

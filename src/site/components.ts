@@ -1,5 +1,15 @@
-import type { Accuracy, CollectionSummary, EraSummary, EventRecord, Person, SourceRef } from '../types';
+import type {
+  Accuracy,
+  ProseLink,
+  LinkedProse,
+  CollectionSummary,
+  EraSummary,
+  EventRecord,
+  Person,
+  SourceRef,
+} from '../types';
 import { SOURCE_KIND_NAMES, TYPE_NAMES } from '../app/skins';
+import { entityPath, type EntityKind } from './entity-route';
 import { escapeHtml } from './escape';
 import { formatEventRange, formatLifeRange } from './format';
 import { icon, type IconId } from './icons';
@@ -24,8 +34,57 @@ export function sectionHeading(title: string, options: SectionHeadingOptions = {
   return `<div class="${escapeHtml(options.className ?? 'lt-section-heading')}"><div><h${level}${headingId}>${escapeHtml(title)}</h${level}>${options.description ? `<p>${escapeHtml(options.description)}</p>` : ''}</div>${action}</div>`;
 }
 
-export function entityLink(kind: 'person' | 'event', id: string, label: string, className = ''): string {
-  return `<a class="${escapeHtml(className)}" href="/${kind === 'person' ? 'people' : 'events'}/${encodeURIComponent(id)}" data-entity-kind="${kind}" data-entity-id="${escapeHtml(id)}">${escapeHtml(label)}</a>`;
+export function entityLink(kind: EntityKind, id: string, label: string, className = ''): string {
+  return `<a class="${escapeHtml(className)}" href="${entityPath(kind, id)}" data-entity-kind="${kind}" data-entity-id="${escapeHtml(id)}">${escapeHtml(label)}</a>`;
+}
+
+/** 同一条目仅链接首次出现的位置；遇到同一开头的多个专名，优先完整名称。 */
+export function linkedParagraphs(paragraphs: string[], links: readonly ProseLink[] = []): string[] {
+  if (!links.length) return paragraphs.map(escapeHtml);
+  const linked = new Set<string>();
+  // occurrence 针对整个字段计数；当前若只渲染首段，后文的链接不会被提前。
+  const remaining = links.map((link) => ('kind' in link ? (link.occurrence ?? 0) : 0));
+  return paragraphs.map((text) => {
+    const matches: Array<{ at: number; link: ProseLink }> = [];
+    links.forEach((link, index) => {
+      if (remaining[index] < 0) return;
+      for (let at = text.indexOf(link.text); at >= 0; at = text.indexOf(link.text, at + link.text.length)) {
+        if ('kind' in link) {
+          if (remaining[index] > 0) {
+            remaining[index]--;
+            continue;
+          }
+          remaining[index] = -1;
+          matches.push({ at, link });
+          break;
+        }
+        matches.push({ at, link });
+      }
+    });
+    matches.sort((a, b) => a.at - b.at || b.link.text.length - a.link.text.length);
+    let html = '';
+    let offset = 0;
+    for (const { at, link } of matches) {
+      if (at < offset) continue;
+      const kind = 'kind' in link ? link.kind : 'person';
+      const id = 'kind' in link ? link.id : link.personId;
+      const key = `${kind}:${id}`;
+      html += escapeHtml(text.slice(offset, at));
+      html += linked.has(key) ? escapeHtml(link.text) : entityLink(kind, id, link.text, 'lt-bio-link');
+      linked.add(key);
+      offset = at + link.text.length;
+    }
+    return html + escapeHtml(text.slice(offset));
+  });
+}
+
+export function linkedBiography(person: Pick<Person, 'bioLinks' | 'proseLinks'>, paragraphs: string[]): string[] {
+  return linkedParagraphs(paragraphs, [...(person.bioLinks ?? []), ...(person.proseLinks?.bio ?? [])]);
+}
+
+/** 使用此字段的标注渲染全文或从头截取的摘要。 */
+export function linkedProse(record: LinkedProse, field: string, text: string): string {
+  return linkedParagraphs([text], record.proseLinks?.[field])[0];
 }
 
 export function sourceList(sources: SourceRef[], compact = false): string {
@@ -75,9 +134,10 @@ export function credibilityBadge(tier: CredibilityTier, customLabel?: string): s
 }
 
 export function accuracyNote(accuracy: Accuracy | undefined, note: string | undefined, label = '查看'): string {
-  const badge = accuracy === 'approx' || accuracy === 'disputed' ? credibilityBadge(accuracy) : '';
+  // 精度徽章常显：四档可信度是一等公民，不藏进折叠详情。unknown 不渲染徽章。
+  const badge = accuracy && accuracy !== 'unknown' ? credibilityBadge(accuracy) : '';
   if (!note) return badge;
-  return `<details class="lt-year-note"><summary>${escapeHtml(label)}年份说明${badge}</summary><p>${escapeHtml(note)}</p></details>`;
+  return `<details class="lt-year-note"><summary>${escapeHtml(label)}年份说明${badge ? ` ${badge}` : ''}</summary><p>${escapeHtml(note)}</p></details>`;
 }
 
 export function eventType(event: EventRecord): string {
@@ -88,6 +148,7 @@ export interface EventSummaryOptions {
   className?: string;
   showType?: boolean;
   showPlace?: boolean;
+  excerpt?: 'sentence' | 'paragraph';
 }
 
 /** 事件摘要只负责实体入口、时间、类型和一行正文，不承担通用卡片布局。 */
@@ -98,8 +159,10 @@ export function eventSummary(event: EventRecord, options: EventSummaryOptions = 
     options.showType === false ? '' : eventType(event),
     options.showPlace === false || !event.place ? '' : `<span>${escapeHtml(event.place)}</span>`,
   ].filter(Boolean);
-  const excerpt = event.desc?.split('\n')[0].trim();
-  return `<article class="${classes.join(' ')}"><h3>${entityLink('event', event.id, event.display || event.name)}</h3><div class="lt-event-summary-facts">${facts.join('')}</div>${excerpt ? `<p>${escapeHtml(excerpt)}</p>` : ''}</article>`;
+  const paragraph = event.desc?.split('\n')[0].trim();
+  const excerpt =
+    options.excerpt === 'sentence' ? (paragraph?.match(/^.*?[。！？][”’」』]*/u)?.[0] ?? paragraph) : paragraph;
+  return `<article class="${classes.join(' ')}"><h3>${entityLink('event', event.id, event.display || event.name)}</h3><div class="lt-event-summary-facts">${facts.join('')}</div>${excerpt ? `<p>${linkedProse(event, 'desc', excerpt)}</p>` : ''}</article>`;
 }
 
 export interface EraSummaryOptions {
@@ -110,7 +173,7 @@ export interface EraSummaryOptions {
 export function eraSummary(era: EraSummary, options: EraSummaryOptions = {}): string {
   const classes = ['lt-era-summary', options.className].filter(Boolean).map((value) => escapeHtml(value));
   const years = `${era.from < 0 ? `前 ${-era.from}` : era.from}—${era.to < 0 ? `前 ${-era.to}` : era.to}`;
-  return `<article class="${classes.join(' ')}"><a href="/eras/${encodeURIComponent(era.id)}" data-site-link data-era-id="${escapeHtml(era.id)}"><h3>${escapeHtml(era.name)}</h3><p class="lt-data">${escapeHtml(years)} 年</p>${era.summary ? `<p>${escapeHtml(era.summary)}</p>` : ''}<span aria-hidden="true">${icon('arrow-up-right')}</span></a></article>`;
+  return `<article class="${classes.join(' ')}"><h3><a class="lt-card-primary" href="/eras/${encodeURIComponent(era.id)}" data-site-link data-era-id="${escapeHtml(era.id)}">${escapeHtml(era.name)}</a></h3><p class="lt-data">${escapeHtml(years)} 年</p>${era.summary ? `<p>${linkedProse(era, 'summary', era.summary)}</p>` : ''}<span aria-hidden="true">${icon('arrow-up-right')}</span></article>`;
 }
 
 export interface CollectionFeatureOptions {
@@ -126,7 +189,7 @@ export function collectionFeature(collection: CollectionSummary, options: Collec
   const members = featured.length
     ? `<p>代表人物：${featured.map((person) => entityLink('person', person.id, person.display || person.name)).join('、')}</p>`
     : '';
-  return `<article class="${classes.join(' ')}">${category ? `<div>${category}</div>` : ''}<h3><a href="/collections/${encodeURIComponent(collection.id)}" data-site-link>${escapeHtml(collection.name)}</a></h3><p>${escapeHtml(collection.summary)}</p>${members}<a href="/collections/${encodeURIComponent(collection.id)}" data-site-link>进入系列 ${icon('arrow-up-right')}</a></article>`;
+  return `<article class="${classes.join(' ')}">${category ? `<div>${category}</div>` : ''}<h3><a href="/collections/${encodeURIComponent(collection.id)}" data-site-link>${escapeHtml(collection.name)}</a></h3><p>${linkedProse(collection, 'summary', collection.summary)}</p>${members}<a href="/collections/${encodeURIComponent(collection.id)}" data-site-link>进入系列 ${icon('arrow-up-right')}</a></article>`;
 }
 
 export function personCard(person: Person): string {

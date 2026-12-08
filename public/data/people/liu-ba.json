@@ -98,7 +98,19 @@
           "part": "蜀书·许麋孙简伊秦传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "诸葛亮",
+            "personId": "zhuge-liang"
+          },
+          {
+            "text": "法正",
+            "personId": "fa-zheng"
+          }
+        ]
+      }
     }
   ],
   "experiences": [
@@ -146,7 +158,16 @@
           "part": "卷67·汉纪五十九",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "成都",
+            "kind": "place",
+            "id": "chengdu"
+          }
+        ]
+      }
     },
     {
       "id": "hanzhong-shangshu",
@@ -165,7 +186,15 @@
           "part": "卷68·汉纪六十",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "法正",
+            "personId": "fa-zheng"
+          }
+        ]
+      }
     },
     {
       "id": "zhangwu-wengao",
@@ -190,7 +219,16 @@
           "part": "卷69·魏纪一",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "成都",
+            "kind": "place",
+            "id": "chengdu"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -234,5 +272,32 @@
       "part": "卷69·魏纪一",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "曹操",
+      "personId": "cao-cao"
+    },
+    {
+      "text": "刘备",
+      "personId": "liu-bei"
+    },
+    {
+      "text": "诸葛亮",
+      "personId": "zhuge-liang"
+    },
+    {
+      "text": "法正",
+      "personId": "fa-zheng"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "成都",
+        "kind": "place",
+        "id": "chengdu"
+      }
+    ]
+  }
 }

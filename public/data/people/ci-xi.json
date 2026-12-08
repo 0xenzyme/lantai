@@ -166,7 +166,15 @@
           "part": "卷214·后妃传·孝钦显皇后",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "肃顺",
+            "personId": "su-shun"
+          }
+        ]
+      }
     },
     {
       "id": "ci-xi-guizheng-dezong",
@@ -194,7 +202,19 @@
           "part": "卷23·德宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "康有为",
+            "personId": "kang-youwei"
+          },
+          {
+            "text": "谭嗣同",
+            "personId": "tan-sitong"
+          }
+        ]
+      }
     },
     {
       "id": "ci-xi-xishou",
@@ -222,7 +242,15 @@
           "part": "卷214·后妃传·孝钦显皇后",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "载沣",
+            "personId": "zai-feng"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -230,6 +258,28 @@
       "work": "清史稿",
       "part": "后妃传·孝钦显皇后",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "载淳",
+      "personId": "tong-zhi"
+    },
+    {
+      "text": "肃顺",
+      "personId": "su-shun"
+    },
+    {
+      "text": "慈安",
+      "personId": "ci-an"
+    },
+    {
+      "text": "载湉",
+      "personId": "guang-xu"
+    },
+    {
+      "text": "载沣",
+      "personId": "zai-feng"
     }
   ]
 }

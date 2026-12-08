@@ -330,7 +330,20 @@
           "part": "卷39",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "彭宠",
+            "personId": "peng-chong"
+          },
+          {
+            "text": "邯郸",
+            "kind": "place",
+            "id": "handan"
+          }
+        ]
+      }
     },
     {
       "id": "fazhou-tuqi",
@@ -398,7 +411,24 @@
           "part": "卷43",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "岑彭",
+            "personId": "cen-peng"
+          },
+          {
+            "text": "公孙述",
+            "personId": "gongsun-shu"
+          },
+          {
+            "text": "成都",
+            "kind": "place",
+            "id": "chengdu"
+          }
+        ]
+      }
     },
     {
       "id": "bingdu-shizhonghou",
@@ -452,5 +482,61 @@
       "part": "卷43",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "彭宠",
+      "personId": "peng-chong"
+    },
+    {
+      "text": "邓禹",
+      "personId": "deng-yu"
+    },
+    {
+      "text": "岑彭",
+      "personId": "cen-peng"
+    },
+    {
+      "text": "盖延",
+      "personId": "ge-yan"
+    },
+    {
+      "text": "刘永",
+      "personId": "liu-yong-donghan"
+    },
+    {
+      "text": "隗嚣",
+      "personId": "kui-xiao"
+    },
+    {
+      "text": "公孙述",
+      "personId": "gongsun-shu"
+    },
+    {
+      "text": "马成",
+      "personId": "ma-cheng"
+    },
+    {
+      "text": "马武",
+      "personId": "ma-wu"
+    },
+    {
+      "text": "臧宫",
+      "personId": "zang-gong"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "邯郸",
+        "kind": "place",
+        "id": "handan"
+      },
+      {
+        "text": "成都",
+        "kind": "place",
+        "id": "chengdu"
+      }
+    ]
+  }
 }

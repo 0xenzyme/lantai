@@ -128,7 +128,16 @@
           "part": "卷36·郑范陈贾张列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          }
+        ]
+      }
     },
     {
       "id": "xigui-jian-kuixiao",
@@ -216,7 +225,24 @@
           "part": "卷42·汉纪三十四",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "岑彭",
+            "personId": "cen-peng"
+          },
+          {
+            "text": "吴汉",
+            "personId": "wu-han"
+          },
+          {
+            "text": "成都",
+            "kind": "place",
+            "id": "chengdu"
+          }
+        ]
+      }
     },
     {
       "id": "zuoqian-lianshao-bushi",
@@ -259,5 +285,37 @@
       "part": "卷42·汉纪三十四",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "岑彭",
+      "personId": "cen-peng"
+    },
+    {
+      "text": "吴汉",
+      "personId": "wu-han"
+    },
+    {
+      "text": "卫宏",
+      "personId": "wei-hong"
+    },
+    {
+      "text": "贾逵",
+      "personId": "jia-kui"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      },
+      {
+        "text": "成都",
+        "kind": "place",
+        "id": "chengdu"
+      }
+    ]
+  }
 }

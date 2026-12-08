@@ -103,7 +103,15 @@
           "part": "高祖皇后章要儿传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "临海王",
+            "personId": "chen-bozong"
+          }
+        ]
+      }
     },
     {
       "id": "zhang-yaoer-taijian",
@@ -126,5 +134,33 @@
       "part": "高祖皇后章要儿传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "临海王",
+      "personId": "chen-bozong"
+    },
+    {
+      "text": "陈顼",
+      "personId": "chen-xu"
+    },
+    {
+      "text": "陈霸先",
+      "personId": "chen-ba-xian"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "广州",
+        "kind": "place",
+        "id": "guangzhou"
+      },
+      {
+        "text": "侯景之乱",
+        "kind": "event",
+        "id": "houjing-zhi-luan"
+      }
+    ]
+  }
 }

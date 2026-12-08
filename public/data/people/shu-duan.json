@@ -83,7 +83,15 @@
           "part": "十二諸侯年表",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "武姜",
+            "personId": "wu-jiang"
+          }
+        ]
+      }
     },
     {
       "id": "defeated-and-flees-to-gong",
@@ -102,7 +110,15 @@
           "part": "十二諸侯年表",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "公子吕",
+            "personId": "gongzi-lv"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -125,6 +141,20 @@
       "work": "史記三家註",
       "part": "十二諸侯年表",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "武姜",
+      "personId": "wu-jiang"
+    },
+    {
+      "text": "郑庄公",
+      "personId": "ji-wusheng"
+    },
+    {
+      "text": "公子吕",
+      "personId": "gongzi-lv"
     }
   ]
 }

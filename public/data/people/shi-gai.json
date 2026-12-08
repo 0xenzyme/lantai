@@ -90,7 +90,15 @@
           "part": "襄公十年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "荀偃",
+            "personId": "xun-yan"
+          }
+        ]
+      }
     },
     {
       "id": "shi-gai-luan",
@@ -105,7 +113,15 @@
           "part": "襄公二十三年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "栾盈",
+            "personId": "luan-ying"
+          }
+        ]
+      }
     },
     {
       "id": "shi-gai-zichan",
@@ -148,5 +164,24 @@
       "part": "昭公二十九年",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "荀偃",
+      "personId": "xun-yan"
+    },
+    {
+      "text": "栾盈",
+      "personId": "luan-ying"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "成都",
+        "kind": "place",
+        "id": "chengdu"
+      }
+    ]
+  }
 }

@@ -217,7 +217,15 @@
           "part": "白起王翦列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "公孙喜",
+            "personId": "gongsun-xi"
+          }
+        ]
+      }
     },
     {
       "id": "yanying-zhizhan",
@@ -279,7 +287,16 @@
           "part": "卷五",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "咸阳",
+            "kind": "place",
+            "id": "xianyang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -298,5 +315,39 @@
       "part": "卷五",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "秦昭王",
+      "personId": "ying-ji"
+    },
+    {
+      "text": "公孙喜",
+      "personId": "gongsun-xi"
+    },
+    {
+      "text": "廉颇",
+      "personId": "lian-po"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "长平之战",
+        "kind": "event",
+        "id": "changping-zhizhan"
+      },
+      {
+        "text": "长平",
+        "kind": "place",
+        "id": "changping",
+        "occurrence": 1
+      },
+      {
+        "text": "邯郸",
+        "kind": "place",
+        "id": "handan"
+      }
+    ]
+  }
 }

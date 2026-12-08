@@ -294,7 +294,15 @@
           "part": "卷四百七十四·贾似道传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "忽必烈",
+            "personId": "hu-bi-lie"
+          }
+        ]
+      }
     },
     {
       "id": "jia-sidao-gongtian",
@@ -323,7 +331,21 @@
           "part": "卷四百七十四·贾似道传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "丁家洲之战",
+            "kind": "event",
+            "id": "dingjiazhou-zhizhan"
+          },
+          {
+            "text": "扬州",
+            "kind": "place",
+            "id": "yangzhou"
+          }
+        ]
+      }
     },
     {
       "id": "jia-sidao-mumiang-an",
@@ -357,5 +379,29 @@
       "part": "卷一百七十四至卷一百八十二",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "忽必烈",
+      "personId": "hu-bi-lie"
+    },
+    {
+      "text": "谢道清",
+      "personId": "xie-daoqing"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "襄阳",
+        "kind": "place",
+        "id": "xiangyang"
+      },
+      {
+        "text": "扬州",
+        "kind": "place",
+        "id": "yangzhou"
+      }
+    ]
+  }
 }

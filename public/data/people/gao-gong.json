@@ -139,7 +139,15 @@
           "part": "卷213·高拱传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "徐阶",
+            "personId": "xu-jie"
+          }
+        ]
+      }
     },
     {
       "id": "ba-gui-1567",
@@ -233,5 +241,28 @@
       "part": "高拱传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "陈以勤",
+      "personId": "chen-yiqin"
+    },
+    {
+      "text": "徐阶",
+      "personId": "xu-jie"
+    },
+    {
+      "text": "张居正",
+      "personId": "zhang-juzheng"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "国子监",
+        "kind": "concept",
+        "id": "shuyuan-taixue"
+      }
+    ]
+  }
 }

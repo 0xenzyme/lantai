@@ -443,7 +443,16 @@
           "part": "理宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "国子监",
+            "kind": "concept",
+            "id": "shuyuan-taixue"
+          }
+        ]
+      }
     },
     {
       "id": "xunlian-ming",
@@ -533,7 +542,19 @@
           "part": "理宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "魏了翁",
+            "personId": "wei-liaoweng"
+          },
+          {
+            "text": "真德秀",
+            "personId": "zhen-dexiu"
+          }
+        ]
+      }
     },
     {
       "id": "duanping-rulu",
@@ -547,7 +568,15 @@
           "part": "理宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "赵葵",
+            "personId": "zhao-kui"
+          }
+        ]
+      }
     },
     {
       "id": "kaiqing-ezhou",
@@ -561,7 +590,19 @@
           "part": "理宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "贾似道",
+            "personId": "jia-sidao"
+          },
+          {
+            "text": "王坚",
+            "personId": "wang-jian-1264"
+          }
+        ]
+      }
     },
     {
       "id": "jingding-beng",
@@ -584,5 +625,64 @@
       "part": "理宗本纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "史弥远",
+      "personId": "shi-miyuan"
+    },
+    {
+      "text": "真德秀",
+      "personId": "zhen-dexiu"
+    },
+    {
+      "text": "魏了翁",
+      "personId": "wei-liaoweng"
+    },
+    {
+      "text": "孟珙",
+      "personId": "meng-gong"
+    },
+    {
+      "text": "赵葵",
+      "personId": "zhao-kui"
+    },
+    {
+      "text": "曹友闻",
+      "personId": "cao-youwen"
+    },
+    {
+      "text": "余玠",
+      "personId": "yu-jie"
+    },
+    {
+      "text": "丁大全",
+      "personId": "ding-da-quan"
+    },
+    {
+      "text": "董槐",
+      "personId": "dong-huai"
+    },
+    {
+      "text": "贾似道",
+      "personId": "jia-sidao"
+    },
+    {
+      "text": "李宗勉",
+      "personId": "li-zongmian"
+    },
+    {
+      "text": "崔与之",
+      "personId": "cui-yuzhi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "绍兴",
+        "kind": "place",
+        "id": "shaoxing"
+      }
+    ]
+  }
 }

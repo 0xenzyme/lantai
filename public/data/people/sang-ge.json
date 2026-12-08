@@ -118,7 +118,15 @@
           "part": "卷205·列传第九十二 桑哥",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "卢世荣",
+            "personId": "lu-shirong"
+          }
+        ]
+      }
     },
     {
       "id": "sang-ge-fu-shangshu",
@@ -133,7 +141,16 @@
           "part": "卷205·列传第九十二 桑哥",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "行中书省",
+            "kind": "concept",
+            "id": "xingsheng-zhi"
+          }
+        ]
+      }
     },
     {
       "id": "sang-ge-you-chengxiang",
@@ -163,7 +180,15 @@
           "part": "卷205·列传第九十二 桑哥",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "不忽木",
+            "personId": "bu-humu"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -172,5 +197,24 @@
       "part": "卷205·列传第九十二 桑哥",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "卢世荣",
+      "personId": "lu-shirong"
+    },
+    {
+      "text": "不忽木",
+      "personId": "bu-humu"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "行中书省",
+        "kind": "concept",
+        "id": "xingsheng-zhi"
+      }
+    ]
+  }
 }

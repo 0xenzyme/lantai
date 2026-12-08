@@ -82,7 +82,16 @@
           "part": "庾信传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "金陵",
+            "kind": "place",
+            "id": "nanjing"
+          }
+        ]
+      }
     },
     {
       "id": "yuxin-ji",
@@ -141,7 +150,20 @@
           "part": "庾信传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "梁元帝",
+            "personId": "xiao-yi"
+          },
+          {
+            "text": "江陵",
+            "kind": "place",
+            "id": "jiangling"
+          }
+        ]
+      }
     },
     {
       "id": "yu-xin-death",
@@ -164,5 +186,24 @@
       "part": "庾信传",
       "kind": "classic"
     }
-  ]
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "侯景之乱",
+        "kind": "event",
+        "id": "houjing-zhi-luan"
+      },
+      {
+        "text": "江陵",
+        "kind": "place",
+        "id": "jiangling"
+      },
+      {
+        "text": "南北朝",
+        "kind": "era",
+        "id": "northern-southern"
+      }
+    ]
+  }
 }

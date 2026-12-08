@@ -78,7 +78,19 @@
           "part": "伍子胥列傳",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "楚平王",
+            "personId": "xiong-qiji"
+          },
+          {
+            "text": "太子建",
+            "personId": "taizi-jian"
+          }
+        ]
+      }
     },
     {
       "id": "imprisoned-by-king-ping",
@@ -97,7 +109,19 @@
           "part": "十二諸侯年表",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "太子建",
+            "personId": "taizi-jian"
+          },
+          {
+            "text": "楚平王",
+            "personId": "xiong-qiji"
+          }
+        ]
+      }
     },
     {
       "id": "killed-with-wu-shang",
@@ -121,7 +145,19 @@
           "part": "十二諸侯年表",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "楚平王",
+            "personId": "xiong-qiji"
+          },
+          {
+            "text": "伍员",
+            "personId": "wu-yuan"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -144,6 +180,20 @@
       "work": "史記三家註",
       "part": "十二諸侯年表",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "伍员",
+      "personId": "wu-yuan"
+    },
+    {
+      "text": "楚平王",
+      "personId": "xiong-qiji"
+    },
+    {
+      "text": "太子建",
+      "personId": "taizi-jian"
     }
   ]
 }

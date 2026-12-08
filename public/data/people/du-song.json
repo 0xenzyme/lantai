@@ -101,7 +101,15 @@
           "part": "卷239·杜桐传附弟松传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "麻贵",
+            "personId": "ma-gui"
+          }
+        ]
+      }
     },
     {
       "id": "dai-li-chengliang-zhen-liaodong",
@@ -150,5 +158,29 @@
       "part": "卷21·神宗本纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "麻贵",
+      "personId": "ma-gui"
+    },
+    {
+      "text": "刘綎",
+      "personId": "liu-ting"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "山海关",
+        "kind": "place",
+        "id": "shanhaiguan"
+      },
+      {
+        "text": "大清",
+        "kind": "era",
+        "id": "qing"
+      }
+    ]
+  }
 }

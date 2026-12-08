@@ -177,7 +177,20 @@
           "part": "卷六十·汉纪五十二",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李傕",
+            "personId": "li-jue"
+          },
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          }
+        ]
+      }
     },
     {
       "id": "wancheng-xi-cao",
@@ -202,7 +215,15 @@
           "part": "卷六十二·汉纪五十四",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "曹操",
+            "personId": "cao-cao"
+          }
+        ]
+      }
     },
     {
       "id": "guandu-xiance",
@@ -227,7 +248,15 @@
           "part": "卷六十三·汉纪五十五",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "曹操",
+            "personId": "cao-cao"
+          }
+        ]
+      }
     },
     {
       "id": "tongguan-zhizhan",
@@ -246,7 +275,19 @@
           "part": "魏书·武帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "马超",
+            "personId": "ma-chao"
+          },
+          {
+            "text": "曹操",
+            "personId": "cao-cao"
+          }
+        ]
+      }
     },
     {
       "id": "bai-taiwei",
@@ -265,7 +306,15 @@
           "part": "卷六十九·魏纪一",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "曹丕",
+            "personId": "cao-pi"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -316,5 +365,57 @@
       "note": "系黄初四年为公元223年，并记贾诩卒。",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "李傕",
+      "personId": "li-jue"
+    },
+    {
+      "text": "张绣",
+      "personId": "zhang-xiu"
+    },
+    {
+      "text": "曹操",
+      "personId": "cao-cao"
+    },
+    {
+      "text": "马超",
+      "personId": "ma-chao"
+    },
+    {
+      "text": "曹丕",
+      "personId": "cao-pi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "姑臧",
+        "kind": "place",
+        "id": "wuwei"
+      },
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      },
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan",
+        "occurrence": 1
+      },
+      {
+        "text": "潼关之战",
+        "kind": "event",
+        "id": "tongguan-zhizhan"
+      },
+      {
+        "text": "江陵",
+        "kind": "place",
+        "id": "jiangling"
+      }
+    ]
+  }
 }

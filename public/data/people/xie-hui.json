@@ -76,7 +76,19 @@
           "part": "谢晦传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "徐羡之",
+            "personId": "xu-xianzhi"
+          },
+          {
+            "text": "傅亮",
+            "personId": "fu-liang"
+          }
+        ]
+      }
     },
     {
       "id": "xie-hui-jingzhou",
@@ -115,5 +127,24 @@
       "part": "谢晦传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "徐羡之",
+      "personId": "xu-xianzhi"
+    },
+    {
+      "text": "傅亮",
+      "personId": "fu-liang"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "东晋",
+        "kind": "era",
+        "id": "eastern-jin"
+      }
+    ]
+  }
 }

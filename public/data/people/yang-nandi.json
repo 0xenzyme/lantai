@@ -99,7 +99,15 @@
           "part": "卷103·载记第三·刘曜",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘曜",
+            "personId": "liu-yao"
+          }
+        ]
+      }
     },
     {
       "id": "hanzhong-refuge-323",
@@ -114,7 +122,20 @@
           "part": "卷092·晋纪十四·太宁元年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李雄",
+            "personId": "li-xiong"
+          },
+          {
+            "text": "汉中",
+            "kind": "place",
+            "id": "hanzhong"
+          }
+        ]
+      }
     },
     {
       "id": "qiuchi-recapture-325",
@@ -129,7 +150,16 @@
           "part": "卷093·晋纪十五·太宁三年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "汉中",
+            "kind": "place",
+            "id": "hanzhong"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -148,5 +178,24 @@
       "part": "卷101·氐",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "杨茂搜",
+      "personId": "yang-maosou"
+    },
+    {
+      "text": "刘曜",
+      "personId": "liu-yao"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "汉中",
+        "kind": "place",
+        "id": "hanzhong"
+      }
+    ]
+  }
 }

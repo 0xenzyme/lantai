@@ -107,7 +107,23 @@
           "part": "卷58·汉纪五十",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "皇甫嵩",
+            "personId": "huangfu-song"
+          },
+          {
+            "text": "张角",
+            "personId": "zhang-jiao"
+          },
+          {
+            "text": "赵忠",
+            "personId": "zhao-zhong"
+          }
+        ]
+      }
     },
     {
       "id": "tingzheng-qi-liangzhou",
@@ -147,7 +163,15 @@
           "part": "卷58·汉纪五十",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "赵忠",
+            "personId": "zhao-zhong"
+          }
+        ]
+      }
     },
     {
       "id": "fuhui-qiang-hu-tuntian",
@@ -206,6 +230,20 @@
       "work": "资治通鉴",
       "part": "卷58·汉纪五十",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "皇甫嵩",
+      "personId": "huangfu-song"
+    },
+    {
+      "text": "张角",
+      "personId": "zhang-jiao"
+    },
+    {
+      "text": "赵忠",
+      "personId": "zhao-zhong"
     }
   ]
 }

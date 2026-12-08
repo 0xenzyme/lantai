@@ -230,7 +230,15 @@
           "part": "卷54 汉纪四十六",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "皇甫规",
+            "personId": "huangfu-gui"
+          }
+        ]
+      }
     },
     {
       "id": "hu-xiongnu-zhonglangjiang",
@@ -270,7 +278,15 @@
           "part": "卷56 汉纪四十八",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "董卓",
+            "personId": "dong-zhuo"
+          }
+        ]
+      }
     },
     {
       "id": "jianning-wei-douwu",
@@ -290,7 +306,15 @@
           "part": "卷56 汉纪四十八",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "窦武",
+            "personId": "dou-wu"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -323,6 +347,32 @@
       "work": "资治通鉴",
       "part": "卷56 汉纪四十八",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "梁冀",
+      "personId": "liang-ji"
+    },
+    {
+      "text": "皇甫规",
+      "personId": "huangfu-gui"
+    },
+    {
+      "text": "董卓",
+      "personId": "dong-zhuo"
+    },
+    {
+      "text": "窦武",
+      "personId": "dou-wu"
+    },
+    {
+      "text": "李膺",
+      "personId": "li-ying"
+    },
+    {
+      "text": "段颎",
+      "personId": "duan-jian"
     }
   ]
 }

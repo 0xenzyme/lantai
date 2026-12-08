@@ -89,7 +89,16 @@
           "part": "卷091·晋纪十三·太兴三年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "姑臧",
+            "kind": "place",
+            "id": "wuwei"
+          }
+        ]
+      }
     },
     {
       "id": "qinzhou-conquest-322",
@@ -119,7 +128,15 @@
           "part": "卷092·晋纪十四·太宁元年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘曜",
+            "personId": "liu-yao"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -143,5 +160,28 @@
       "part": "卷07·前凉录",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "张寔",
+      "personId": "zhang-shi-qianliang"
+    },
+    {
+      "text": "张骏",
+      "personId": "zhang-jun-qianliang"
+    },
+    {
+      "text": "刘曜",
+      "personId": "liu-yao"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "姑臧",
+        "kind": "place",
+        "id": "wuwei"
+      }
+    ]
+  }
 }

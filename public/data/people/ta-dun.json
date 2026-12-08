@@ -78,7 +78,15 @@
           "part": "魏书·乌丸鲜卑东夷传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "袁绍",
+            "personId": "yuan-shao"
+          }
+        ]
+      }
     },
     {
       "id": "shang-xi-ben-wu",
@@ -110,7 +118,19 @@
           "part": "魏书·武帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "曹操",
+            "personId": "cao-cao"
+          },
+          {
+            "text": "张辽",
+            "personId": "zhang-liao"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -128,6 +148,24 @@
       "work": "三国志",
       "part": "魏书·张辽传",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "袁绍",
+      "personId": "yuan-shao"
+    },
+    {
+      "text": "曹操",
+      "personId": "cao-cao"
+    },
+    {
+      "text": "郭嘉",
+      "personId": "guo-jia"
+    },
+    {
+      "text": "张辽",
+      "personId": "zhang-liao"
     }
   ]
 }

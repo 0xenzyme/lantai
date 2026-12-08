@@ -183,7 +183,15 @@
           "part": "卷068",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "曹洪",
+            "personId": "cao-hong"
+          }
+        ]
+      }
     },
     {
       "id": "caopi-fawu",
@@ -207,7 +215,23 @@
           "part": "卷069",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "张辽",
+            "personId": "zhang-liao"
+          },
+          {
+            "text": "曹仁",
+            "personId": "cao-ren"
+          },
+          {
+            "text": "曹真",
+            "personId": "cao-zhen"
+          }
+        ]
+      }
     },
     {
       "id": "shiting-zhizhan",
@@ -236,7 +260,15 @@
           "part": "卷071",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "陆逊",
+            "personId": "lu-xun"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -299,6 +331,40 @@
       "work": "资治通鉴",
       "part": "卷071",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "曹操",
+      "personId": "cao-cao"
+    },
+    {
+      "text": "曹洪",
+      "personId": "cao-hong"
+    },
+    {
+      "text": "张辽",
+      "personId": "zhang-liao"
+    },
+    {
+      "text": "曹真",
+      "personId": "cao-zhen"
+    },
+    {
+      "text": "蒋济",
+      "personId": "jiang-ji"
+    },
+    {
+      "text": "朱然",
+      "personId": "zhu-ran"
+    },
+    {
+      "text": "陆逊",
+      "personId": "lu-xun"
+    },
+    {
+      "text": "孙礼",
+      "personId": "sun-li"
     }
   ]
 }

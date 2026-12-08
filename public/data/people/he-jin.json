@@ -283,7 +283,15 @@
           "part": "孝灵帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "张角",
+            "personId": "zhang-jiao"
+          }
+        ]
+      }
     },
     {
       "id": "lingdi-beng-fuzheng-shoushuo",
@@ -317,7 +325,24 @@
           "part": "窦何列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "董卓",
+            "personId": "dong-zhuo"
+          },
+          {
+            "text": "张让",
+            "personId": "zhang-rang"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -340,6 +365,32 @@
       "work": "资治通鉴",
       "part": "卷59",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "张角",
+      "personId": "zhang-jiao"
+    },
+    {
+      "text": "袁绍",
+      "personId": "yuan-shao"
+    },
+    {
+      "text": "董卓",
+      "personId": "dong-zhuo"
+    },
+    {
+      "text": "张让",
+      "personId": "zhang-rang"
+    },
+    {
+      "text": "袁术",
+      "personId": "yuan-shu"
+    },
+    {
+      "text": "卢植",
+      "personId": "lu-zhi-192"
     }
   ]
 }

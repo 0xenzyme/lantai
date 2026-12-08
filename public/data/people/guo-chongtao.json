@@ -149,7 +149,15 @@
           "part": "卷24·唐臣传·郭崇韬",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李存勖",
+            "personId": "li-cunxu"
+          }
+        ]
+      }
     },
     {
       "id": "fortifies-bozhou",
@@ -169,7 +177,15 @@
           "part": "卷24·唐臣传·郭崇韬·筑垒博州",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王彦章",
+            "personId": "wang-yanzhang"
+          }
+        ]
+      }
     },
     {
       "id": "conquest-of-shu",
@@ -188,7 +204,16 @@
           "part": "卷274·后唐纪·同光三年·王衍出降",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "成都",
+            "kind": "place",
+            "id": "chengdu"
+          }
+        ]
+      }
     },
     {
       "id": "killed-at-chengdu",
@@ -222,5 +247,42 @@
       "part": "卷24·唐臣传·郭崇韬",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "李克用",
+      "personId": "li-ke-yong"
+    },
+    {
+      "text": "李存勖",
+      "personId": "li-cunxu"
+    },
+    {
+      "text": "孟知祥",
+      "personId": "meng-zhixiang"
+    },
+    {
+      "text": "王彦章",
+      "personId": "wang-yanzhang"
+    },
+    {
+      "text": "符存审",
+      "personId": "fu-cunshen"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "行中书省",
+        "kind": "concept",
+        "id": "xingsheng-zhi"
+      },
+      {
+        "text": "成都",
+        "kind": "place",
+        "id": "chengdu",
+        "occurrence": 1
+      }
+    ]
+  }
 }

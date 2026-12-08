@@ -1,4 +1,30 @@
 {
+  "proseLinks": {
+    "body": [
+      {
+        "text": "三藩之乱",
+        "kind": "event",
+        "id": "sanfan-zhiluan"
+      },
+      {
+        "text": "雅克萨之战",
+        "kind": "event",
+        "id": "yaksa-zhizhan"
+      },
+      {
+        "text": "军机处",
+        "kind": "concept",
+        "id": "junjichu-zouzhe"
+      }
+    ],
+    "member:kang-xi": [
+      {
+        "text": "雅克萨之战",
+        "kind": "event",
+        "id": "yaksa-zhizhan"
+      }
+    ]
+  },
   "id": "kangyongqian-sanchao",
   "status": "published",
   "name": "康雍乾三朝",
@@ -86,7 +112,55 @@
         "hangzhou",
         "nanjing"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "遏必隆",
+          "personId": "e-bi-long"
+        },
+        {
+          "text": "鳌拜",
+          "personId": "ao-bai"
+        },
+        {
+          "text": "吴三桂",
+          "personId": "wu-sangui"
+        },
+        {
+          "text": "吴世璠",
+          "personId": "wu-shifan"
+        },
+        {
+          "text": "噶尔丹",
+          "personId": "ga-er-dan"
+        },
+        {
+          "text": "施琅",
+          "personId": "shi-lang"
+        },
+        {
+          "text": "索额图",
+          "personId": "suo-e-tu"
+        },
+        {
+          "text": "胤禛",
+          "personId": "yong-zheng"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "三藩之乱",
+            "kind": "event",
+            "id": "sanfan-zhiluan"
+          }
+        ]
+      },
+      "aliases": [
+        "玄烨",
+        "清圣祖",
+        "康熙"
+      ]
     },
     {
       "id": "yong-zheng",
@@ -112,7 +186,51 @@
       "activePlaces": [
         "beijing"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "隆科多",
+          "personId": "long-ke-duo"
+        },
+        {
+          "text": "罗卜藏丹津",
+          "personId": "luo-bu-cang-dan-jin"
+        },
+        {
+          "text": "年羹尧",
+          "personId": "nian-gengyao"
+        },
+        {
+          "text": "岳钟琪",
+          "personId": "yue-zhong-qi"
+        },
+        {
+          "text": "鄂尔泰",
+          "personId": "e-er-tai"
+        },
+        {
+          "text": "张廷玉",
+          "personId": "zhang-tingyu"
+        },
+        {
+          "text": "弘历",
+          "personId": "qian-long"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "军机处",
+            "kind": "concept",
+            "id": "junjichu-zouzhe"
+          }
+        ]
+      },
+      "aliases": [
+        "胤禛",
+        "清世宗",
+        "雍正"
+      ]
     },
     {
       "id": "qian-long",
@@ -145,7 +263,38 @@
         "nanjing",
         "zhenjiang"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "阿桂",
+          "personId": "a-gui"
+        },
+        {
+          "text": "明瑞",
+          "personId": "ming-rui"
+        },
+        {
+          "text": "傅恒",
+          "personId": "fu-heng"
+        },
+        {
+          "text": "刘统勋",
+          "personId": "liu-tongxun"
+        },
+        {
+          "text": "于敏中",
+          "personId": "yu-minzhong"
+        },
+        {
+          "text": "和珅",
+          "personId": "he-shen"
+        }
+      ],
+      "aliases": [
+        "弘历",
+        "清高宗",
+        "乾隆"
+      ]
     }
   ],
   "resolvedRelations": [],
@@ -212,7 +361,37 @@
           "note": "吳世璠自殺，傳首，吳三桂析骸，示中外，誅偽相方光琛，餘黨降，雲南平",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "耿精忠",
+            "personId": "geng-jing-zhong"
+          },
+          {
+            "text": "吴三桂",
+            "personId": "wu-sangui"
+          },
+          {
+            "text": "尚可喜",
+            "personId": "shang-kexi"
+          },
+          {
+            "text": "尚之信",
+            "personId": "shang-zhi-xin"
+          },
+          {
+            "text": "吴世璠",
+            "personId": "wu-shifan"
+          }
+        ],
+        "result": [
+          {
+            "text": "吴三桂",
+            "personId": "wu-sangui"
+          }
+        ]
+      }
     },
     {
       "id": "yaksa-zhizhan",
@@ -263,7 +442,16 @@
           "part": "卷153",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "尼布楚条约",
+            "kind": "event",
+            "id": "nibuchu-heyue"
+          }
+        ]
+      }
     },
     {
       "id": "zhungeer-zhanzheng",

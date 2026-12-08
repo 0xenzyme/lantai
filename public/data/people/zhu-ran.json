@@ -141,7 +141,19 @@
           "part": "吴书·朱治朱然吕范朱桓传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘备",
+            "personId": "liu-bei"
+          },
+          {
+            "text": "陆逊",
+            "personId": "lu-xun"
+          }
+        ]
+      }
     },
     {
       "id": "caopi-fawu",
@@ -155,7 +167,28 @@
           "part": "吴书·朱治朱然吕范朱桓传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "曹真",
+            "personId": "cao-zhen"
+          },
+          {
+            "text": "夏侯尚",
+            "personId": "xiahou-shang"
+          },
+          {
+            "text": "张郃",
+            "personId": "zhang-he"
+          },
+          {
+            "text": "江陵",
+            "kind": "place",
+            "id": "jiangling"
+          }
+        ]
+      }
     },
     {
       "id": "wei-fan",
@@ -175,7 +208,15 @@
           "part": "魏书·毌丘诸葛邓钟传·胡质",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "胡质",
+            "personId": "hu-zhi"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -194,5 +235,52 @@
       "part": "魏书·毌丘诸葛邓钟传·胡质",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "孙权",
+      "personId": "sun-quan"
+    },
+    {
+      "text": "潘璋",
+      "personId": "pan-zhang"
+    },
+    {
+      "text": "吕蒙",
+      "personId": "lv-meng"
+    },
+    {
+      "text": "刘备",
+      "personId": "liu-bei"
+    },
+    {
+      "text": "陆逊",
+      "personId": "lu-xun"
+    },
+    {
+      "text": "曹真",
+      "personId": "cao-zhen"
+    },
+    {
+      "text": "夏侯尚",
+      "personId": "xiahou-shang"
+    },
+    {
+      "text": "张郃",
+      "personId": "zhang-he"
+    },
+    {
+      "text": "胡质",
+      "personId": "hu-zhi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "江陵",
+        "kind": "place",
+        "id": "jiangling"
+      }
+    ]
+  }
 }

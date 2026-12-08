@@ -73,7 +73,15 @@
           "part": "卷17",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "楚成王",
+            "personId": "xiong-yun"
+          }
+        ]
+      }
     },
     {
       "id": "panchong-taishi",
@@ -87,7 +95,15 @@
           "part": "卷17",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "楚穆王",
+            "personId": "xiong-shangchen"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -95,6 +111,16 @@
       "work": "春秋左傳正義",
       "part": "卷17",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "楚成王",
+      "personId": "xiong-yun"
+    },
+    {
+      "text": "楚穆王",
+      "personId": "xiong-shangchen"
     }
   ]
 }

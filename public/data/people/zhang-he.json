@@ -217,7 +217,28 @@
           "part": "魏书·张乐于张徐传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "夏侯渊",
+            "personId": "xiahou-yuan"
+          },
+          {
+            "text": "刘备",
+            "personId": "liu-bei"
+          },
+          {
+            "text": "郭淮",
+            "personId": "guo-huai"
+          },
+          {
+            "text": "汉中",
+            "kind": "place",
+            "id": "hanzhong"
+          }
+        ]
+      }
     },
     {
       "id": "jieting-zhizhan",
@@ -231,7 +252,15 @@
           "part": "魏书·张乐于张徐传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "诸葛亮",
+            "personId": "zhuge-liang"
+          }
+        ]
+      }
     },
     {
       "id": "mumen-zhan-si",
@@ -251,7 +280,15 @@
           "part": "卷72·魏纪四",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "诸葛亮",
+            "personId": "zhuge-liang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -270,5 +307,45 @@
       "part": "卷72·魏纪四",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "张辽",
+      "personId": "zhang-liao"
+    },
+    {
+      "text": "夏侯渊",
+      "personId": "xiahou-yuan"
+    },
+    {
+      "text": "刘备",
+      "personId": "liu-bei"
+    },
+    {
+      "text": "张飞",
+      "personId": "zhang-fei"
+    },
+    {
+      "text": "郭淮",
+      "personId": "guo-huai"
+    },
+    {
+      "text": "诸葛亮",
+      "personId": "zhuge-liang"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "官渡",
+        "kind": "place",
+        "id": "guandu"
+      },
+      {
+        "text": "汉中",
+        "kind": "place",
+        "id": "hanzhong"
+      }
+    ]
+  }
 }

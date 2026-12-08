@@ -111,7 +111,20 @@
           "part": "尔朱兆传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "孝庄帝",
+            "personId": "yuan-ziyou"
+          },
+          {
+            "text": "晋阳",
+            "kind": "place",
+            "id": "taiyuan"
+          }
+        ]
+      }
     },
     {
       "id": "erzhu-zhao-hanling",
@@ -150,5 +163,28 @@
       "part": "尔朱兆传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "尔朱荣",
+      "personId": "erzhu-rong"
+    },
+    {
+      "text": "孝庄帝",
+      "personId": "yuan-ziyou"
+    },
+    {
+      "text": "高欢",
+      "personId": "gao-huan"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "晋阳",
+        "kind": "place",
+        "id": "taiyuan"
+      }
+    ]
+  }
 }

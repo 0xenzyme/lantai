@@ -217,7 +217,15 @@
           "part": "宦者列传·张让赵忠",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "赵忠",
+            "personId": "zhao-zhong"
+          }
+        ]
+      }
     },
     {
       "id": "feng-liehou",
@@ -262,7 +270,15 @@
           "part": "卷58",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "张角",
+            "personId": "zhang-jiao"
+          }
+        ]
+      }
     },
     {
       "id": "lianqian-xiugong",
@@ -319,7 +335,19 @@
           "part": "卷59",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "何进",
+            "personId": "he-jin"
+          },
+          {
+            "text": "袁绍",
+            "personId": "yuan-shao"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -352,6 +380,32 @@
       "work": "资治通鉴",
       "part": "卷59",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "赵忠",
+      "personId": "zhao-zhong"
+    },
+    {
+      "text": "张角",
+      "personId": "zhang-jiao"
+    },
+    {
+      "text": "皇甫嵩",
+      "personId": "huangfu-song"
+    },
+    {
+      "text": "王允",
+      "personId": "wang-yun"
+    },
+    {
+      "text": "袁绍",
+      "personId": "yuan-shao"
+    },
+    {
+      "text": "何进",
+      "personId": "he-jin"
     }
   ]
 }

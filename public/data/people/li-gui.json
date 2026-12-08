@@ -104,7 +104,15 @@
           "part": "卷184·隋纪八",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "薛举",
+            "personId": "xue-ju"
+          }
+        ]
+      }
     },
     {
       "id": "jian-hao-daliang",
@@ -168,5 +176,30 @@
       "part": "卷187·唐纪三",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "薛举",
+      "personId": "xue-ju"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "姑臧",
+        "kind": "place",
+        "id": "wuwei"
+      },
+      {
+        "text": "张掖",
+        "kind": "place",
+        "id": "zhangye"
+      },
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      }
+    ]
+  }
 }

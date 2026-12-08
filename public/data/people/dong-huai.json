@@ -146,7 +146,16 @@
           "part": "卷四百一十四·列传第一百七十三·董槐传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "建康",
+            "kind": "place",
+            "id": "nanjing"
+          }
+        ]
+      }
     },
     {
       "id": "yue-wu-shi-jiaozhi",
@@ -186,7 +195,19 @@
           "part": "卷一百七十四",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "谢方叔",
+            "personId": "xie-fangshu"
+          },
+          {
+            "text": "程元凤",
+            "personId": "cheng-yuanfeng"
+          }
+        ]
+      }
     },
     {
       "id": "ding-da-quan-zhuhuai",
@@ -270,5 +291,26 @@
       "part": "卷一百七十六",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "丁大全",
+      "personId": "ding-da-quan"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "镇江",
+        "kind": "place",
+        "id": "zhenjiang",
+        "occurrence": 1
+      },
+      {
+        "text": "建康",
+        "kind": "place",
+        "id": "nanjing"
+      }
+    ]
+  }
 }

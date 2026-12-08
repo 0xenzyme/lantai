@@ -74,7 +74,15 @@
           "part": "卷106·晋纪二十八·太元十一年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "朱序",
+            "personId": "zhu-xu"
+          }
+        ]
+      }
     },
     {
       "id": "surrender-to-yan-387",
@@ -89,7 +97,15 @@
           "part": "卷107·晋纪二十九·太元十二年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "慕容垂",
+            "personId": "murong-chui"
+          }
+        ]
+      }
     },
     {
       "id": "rebellion-387",
@@ -153,5 +169,29 @@
       "part": "卷107·晋纪二十九·太元十六年",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "朱序",
+      "personId": "zhu-xu"
+    },
+    {
+      "text": "慕容垂",
+      "personId": "murong-chui"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "东晋",
+        "kind": "era",
+        "id": "eastern-jin"
+      },
+      {
+        "text": "荥阳",
+        "kind": "place",
+        "id": "xingyang"
+      }
+    ]
+  }
 }

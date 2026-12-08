@@ -257,7 +257,20 @@
           "part": "卷二·後趙錄·石勒",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘渊",
+            "personId": "liu-yuan"
+          },
+          {
+            "text": "十六国",
+            "kind": "era",
+            "id": "shiliuguo"
+          }
+        ]
+      }
     },
     {
       "id": "yongjia-zhiluan",
@@ -271,7 +284,24 @@
           "part": "卷一百四·载记第四·石勒上",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘曜",
+            "personId": "liu-yao"
+          },
+          {
+            "text": "王弥",
+            "personId": "wang-mi"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      }
     },
     {
       "id": "shile-jian-houzhao",
@@ -295,7 +325,19 @@
           "part": "卷二·後趙錄·石勒",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王弥",
+            "personId": "wang-mi"
+          },
+          {
+            "text": "刘曜",
+            "personId": "liu-yao"
+          }
+        ]
+      }
     },
     {
       "id": "shile-chengdi",
@@ -315,7 +357,20 @@
           "part": "卷二·後趙錄·石勒",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘曜",
+            "personId": "liu-yao"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -339,5 +394,37 @@
       "part": "卷九十五·晉紀十七",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "刘渊",
+      "personId": "liu-yuan"
+    },
+    {
+      "text": "东海王",
+      "personId": "sima-yue-donghai"
+    },
+    {
+      "text": "刘曜",
+      "personId": "liu-yao"
+    },
+    {
+      "text": "王弥",
+      "personId": "wang-mi"
+    },
+    {
+      "text": "石虎",
+      "personId": "shi-hu"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang",
+        "occurrence": 4
+      }
+    ]
+  }
 }

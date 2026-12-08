@@ -184,7 +184,15 @@
           "part": "晉世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "秦桓公",
+            "personId": "qin-huangong"
+          }
+        ]
+      }
     },
     {
       "id": "yanling-zhizhan",
@@ -221,7 +229,27 @@
           "part": "卷28（成公十六至十八年經傳）",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "郤至",
+            "personId": "xi-zhi"
+          },
+          {
+            "text": "胥童",
+            "personId": "xu-tong"
+          },
+          {
+            "text": "郤犨",
+            "personId": "xi-chou"
+          },
+          {
+            "text": "栾书",
+            "personId": "luan-shu"
+          }
+        ]
+      }
     },
     {
       "id": "ligong-beishi",
@@ -245,7 +273,15 @@
           "part": "晉紀·簡王",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "栾书",
+            "personId": "luan-shu"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -268,6 +304,36 @@
       "work": "春秋左傳正義",
       "part": "卷28（成公十六至十八年經傳）",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "晋景公",
+      "personId": "jin-jinggong"
+    },
+    {
+      "text": "秦桓公",
+      "personId": "qin-huangong"
+    },
+    {
+      "text": "楚共王",
+      "personId": "xiong-shen"
+    },
+    {
+      "text": "郤至",
+      "personId": "xi-zhi"
+    },
+    {
+      "text": "栾书",
+      "personId": "luan-shu"
+    },
+    {
+      "text": "胥童",
+      "personId": "xu-tong"
+    },
+    {
+      "text": "郤犨",
+      "personId": "xi-chou"
     }
   ]
 }

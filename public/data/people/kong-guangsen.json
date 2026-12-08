@@ -86,7 +86,19 @@
           "part": "卷481·儒林传二·孔广森",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "戴震",
+            "personId": "dai-zhen"
+          },
+          {
+            "text": "姚鼐",
+            "personId": "yao-nai"
+          }
+        ]
+      }
     },
     {
       "id": "kong-guangsen-cheng-jinshi",
@@ -126,7 +138,15 @@
           "part": "卷481·儒林传二·孔广森",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "汪中",
+            "personId": "wang-zhong"
+          }
+        ]
+      }
     },
     {
       "id": "kong-guangsen-zu",
@@ -149,5 +169,24 @@
       "part": "卷481·儒林传二·孔广森",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "戴震",
+      "personId": "dai-zhen"
+    },
+    {
+      "text": "姚鼐",
+      "personId": "yao-nai"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "曲阜",
+        "kind": "place",
+        "id": "qufu"
+      }
+    ]
+  }
 }

@@ -222,7 +222,15 @@
           "part": "刘禹锡传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "白居易",
+            "personId": "bai-ju-yi"
+          }
+        ]
+      }
     }
   ],
   "experiences": [
@@ -239,7 +247,15 @@
           "part": "刘禹锡传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "柳宗元",
+            "personId": "liu-zong-yuan"
+          }
+        ]
+      }
     },
     {
       "id": "yongzhen-gexin",
@@ -253,7 +269,24 @@
           "part": "顺宗本纪、刘禹锡传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王叔文",
+            "personId": "wang-shu-wen"
+          },
+          {
+            "text": "柳宗元",
+            "personId": "liu-zong-yuan"
+          },
+          {
+            "text": "永贞革新",
+            "kind": "event",
+            "id": "yongzhen-gexin"
+          }
+        ]
+      }
     },
     {
       "id": "xuandu-guan-shi",
@@ -268,7 +301,15 @@
           "part": "刘禹锡传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "柳宗元",
+            "personId": "liu-zong-yuan"
+          }
+        ]
+      }
     },
     {
       "id": "luoyang-changhe",
@@ -283,7 +324,20 @@
           "part": "刘禹锡传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "白居易",
+            "personId": "bai-ju-yi"
+          },
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -312,5 +366,54 @@
       "part": "卷二百三十六至二百四十六",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "柳宗元",
+      "personId": "liu-zong-yuan"
+    },
+    {
+      "text": "韩愈",
+      "personId": "han-yu"
+    },
+    {
+      "text": "唐顺宗李诵",
+      "personId": "li-song"
+    },
+    {
+      "text": "王叔文",
+      "personId": "wang-shu-wen"
+    },
+    {
+      "text": "李纯",
+      "personId": "li-chun"
+    },
+    {
+      "text": "裴度",
+      "personId": "pei-du"
+    },
+    {
+      "text": "白居易",
+      "personId": "bai-ju-yi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      },
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      },
+      {
+        "text": "扬州",
+        "kind": "place",
+        "id": "yangzhou"
+      }
+    ]
+  }
 }

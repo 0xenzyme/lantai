@@ -181,7 +181,15 @@
           "part": "卷51·汉纪四十三",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李固",
+            "personId": "li-gu"
+          }
+        ]
+      }
     },
     {
       "id": "shangshuling-sike",
@@ -227,7 +235,19 @@
           "part": "卷21",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "梁冀",
+            "personId": "liang-ji"
+          },
+          {
+            "text": "胡广",
+            "personId": "hu-guang"
+          }
+        ]
+      }
     },
     {
       "id": "yanxi-fubai-taiwei",
@@ -247,7 +267,23 @@
           "part": "卷54·汉纪四十六",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "梁冀",
+            "personId": "liang-ji"
+          },
+          {
+            "text": "胡广",
+            "personId": "hu-guang"
+          },
+          {
+            "text": "范滂",
+            "personId": "fan-pang"
+          }
+        ]
+      }
     },
     {
       "id": "chuijue-shangshu",
@@ -267,7 +303,19 @@
           "part": "卷55·汉纪四十七",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李固",
+            "personId": "li-gu"
+          },
+          {
+            "text": "杜乔",
+            "personId": "du-qiao"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -305,6 +353,28 @@
       "work": "後漢紀",
       "part": "卷21",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "李固",
+      "personId": "li-gu"
+    },
+    {
+      "text": "梁冀",
+      "personId": "liang-ji"
+    },
+    {
+      "text": "胡广",
+      "personId": "hu-guang"
+    },
+    {
+      "text": "范滂",
+      "personId": "fan-pang"
+    },
+    {
+      "text": "杜乔",
+      "personId": "du-qiao"
     }
   ]
 }

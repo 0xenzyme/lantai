@@ -104,7 +104,15 @@
           "part": "卷184·隋纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "殷开山",
+            "personId": "yin-kaishan"
+          }
+        ]
+      }
     },
     {
       "id": "liu-hongji-qianshui",
@@ -163,5 +171,33 @@
       "part": "卷65·长孙无忌传（贞观十七年图功臣诏）",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "李渊",
+      "personId": "li-yuan"
+    },
+    {
+      "text": "李世民",
+      "personId": "li-shimin"
+    },
+    {
+      "text": "殷开山",
+      "personId": "yin-kaishan"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "隋朝",
+        "kind": "era",
+        "id": "sui"
+      },
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      }
+    ]
+  }
 }

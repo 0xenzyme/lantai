@@ -179,7 +179,15 @@
           "part": "卷003",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "张仪",
+            "personId": "zhang-yi"
+          }
+        ]
+      }
     },
     {
       "id": "weixiang-death",
@@ -246,5 +254,29 @@
       "part": "梁惠王上",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "魏惠王",
+      "personId": "wei-huiwang"
+    },
+    {
+      "text": "齐宣王",
+      "personId": "tian-xuanwang"
+    },
+    {
+      "text": "张仪",
+      "personId": "zhang-yi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "徐州",
+        "kind": "place",
+        "id": "xuzhou",
+        "occurrence": 1
+      }
+    ]
+  }
 }

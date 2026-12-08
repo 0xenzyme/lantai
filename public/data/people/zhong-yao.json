@@ -206,7 +206,16 @@
           "part": "魏书·武帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          }
+        ]
+      }
     },
     {
       "id": "send-horses-guandu",
@@ -231,7 +240,15 @@
           "part": "卷六十三",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "曹操",
+            "personId": "cao-cao"
+          }
+        ]
+      }
     },
     {
       "id": "defeat-guo-yuan",
@@ -383,5 +400,50 @@
       "part": "卷七十一",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "曹操",
+      "personId": "cao-cao"
+    },
+    {
+      "text": "荀彧",
+      "personId": "xun-yu"
+    },
+    {
+      "text": "马超",
+      "personId": "ma-chao"
+    },
+    {
+      "text": "华歆",
+      "personId": "hua-xin"
+    },
+    {
+      "text": "王朗",
+      "personId": "wang-lang"
+    },
+    {
+      "text": "钟会",
+      "personId": "zhong-hui"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      },
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      },
+      {
+        "text": "官渡",
+        "kind": "place",
+        "id": "guandu"
+      }
+    ]
+  }
 }

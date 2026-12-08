@@ -115,7 +115,15 @@
           "part": "秦本紀",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "魏惠王",
+            "personId": "wei-huiwang"
+          }
+        ]
+      }
     },
     {
       "id": "shangyang-bianfa",
@@ -189,7 +197,15 @@
           "part": "秦本紀",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "秦孝公",
+            "personId": "ying-quliang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -202,6 +218,16 @@
       "work": "史記",
       "part": "秦本紀",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "魏惠王",
+      "personId": "wei-huiwang"
+    },
+    {
+      "text": "秦孝公",
+      "personId": "ying-quliang"
     }
   ]
 }

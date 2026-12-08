@@ -124,7 +124,15 @@
           "part": "卷364·列传一百五十一·阮元",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "蔡牵",
+            "personId": "cai-qian"
+          }
+        ]
+      }
     },
     {
       "id": "ruan-yuan-yushan-mie-caiqian",
@@ -138,7 +146,20 @@
           "part": "卷364·列传一百五十一·阮元",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "蔡牵",
+            "personId": "cai-qian"
+          },
+          {
+            "text": "宁波",
+            "kind": "place",
+            "id": "ningbo"
+          }
+        ]
+      }
     },
     {
       "id": "ruan-yuan-liangguang-zongdu-fang-yihuan",
@@ -188,5 +209,20 @@
       "part": "卷364·列传一百五十一·阮元",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "蔡牵",
+      "personId": "cai-qian"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "宁波",
+        "kind": "place",
+        "id": "ningbo"
+      }
+    ]
+  }
 }

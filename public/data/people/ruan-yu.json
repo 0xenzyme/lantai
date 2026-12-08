@@ -88,7 +88,15 @@
           "part": "卷四十二·阮元瑜《为曹公作书与孙权》",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "曹操",
+            "personId": "cao-cao"
+          }
+        ]
+      }
     },
     {
       "id": "ruan-yu-ji",
@@ -153,5 +161,24 @@
       "part": "魏书·王卫二刘傅传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "陈琳",
+      "personId": "chen-lin"
+    },
+    {
+      "text": "曹操",
+      "personId": "cao-cao"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      }
+    ]
+  }
 }

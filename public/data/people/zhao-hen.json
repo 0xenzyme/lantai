@@ -566,7 +566,15 @@
           "part": "真宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李沆",
+            "personId": "li-hang"
+          }
+        ]
+      }
     },
     {
       "id": "ji-huang-di",
@@ -581,7 +589,23 @@
           "part": "真宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "吕端",
+            "personId": "lv-duan"
+          },
+          {
+            "text": "李沆",
+            "personId": "li-hang"
+          },
+          {
+            "text": "张齐贤",
+            "personId": "zhang-qixian"
+          }
+        ]
+      }
     },
     {
       "id": "chanyuan-zhimeng",
@@ -600,7 +624,15 @@
           "part": "卷14·圣宗纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "寇准",
+            "personId": "kou-zhun"
+          }
+        ]
+      }
     },
     {
       "id": "fengshan-taishan",
@@ -631,7 +663,23 @@
           "part": "真宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "寇准",
+            "personId": "kou-zhun"
+          },
+          {
+            "text": "李迪",
+            "personId": "li-di"
+          },
+          {
+            "text": "丁谓",
+            "personId": "ding-wei"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -650,5 +698,65 @@
       "part": "卷14·圣宗纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "宋太宗",
+      "personId": "zhao-guangyi"
+    },
+    {
+      "text": "李沆",
+      "personId": "li-hang"
+    },
+    {
+      "text": "吕蒙正",
+      "personId": "lv-mengzheng"
+    },
+    {
+      "text": "张齐贤",
+      "personId": "zhang-qixian"
+    },
+    {
+      "text": "向敏中",
+      "personId": "xiang-minzhong"
+    },
+    {
+      "text": "王钦若",
+      "personId": "wang-qinruo"
+    },
+    {
+      "text": "寇准",
+      "personId": "kou-zhun"
+    },
+    {
+      "text": "高琼",
+      "personId": "gao-qiong"
+    },
+    {
+      "text": "王旦",
+      "personId": "wang-dan"
+    },
+    {
+      "text": "丁谓",
+      "personId": "ding-wei"
+    },
+    {
+      "text": "李迪",
+      "personId": "li-di"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "澶渊之盟",
+        "kind": "event",
+        "id": "chanyuan-zhimeng"
+      },
+      {
+        "text": "泰山封禅",
+        "kind": "event",
+        "id": "fengshan-taishan"
+      }
+    ]
+  }
 }

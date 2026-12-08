@@ -117,7 +117,15 @@
           "part": "卷8 孝灵帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "皇甫嵩",
+            "personId": "huangfu-song"
+          }
+        ]
+      }
     },
     {
       "id": "meiyang-pozhen",
@@ -142,7 +150,19 @@
           "part": "卷58 汉纪五十",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "张温",
+            "personId": "zhang-wen-donghan"
+          },
+          {
+            "text": "董卓",
+            "personId": "dong-zhuo"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -171,5 +191,28 @@
       "part": "卷58 汉纪五十",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "张温",
+      "personId": "zhang-wen-donghan"
+    },
+    {
+      "text": "董卓",
+      "personId": "dong-zhuo"
+    },
+    {
+      "text": "皇甫嵩",
+      "personId": "huangfu-song"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      }
+    ]
+  }
 }

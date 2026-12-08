@@ -164,7 +164,15 @@
           "part": "卷117·载记第十七·姚兴载记上",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "苻登",
+            "personId": "fu-deng"
+          }
+        ]
+      }
     },
     {
       "id": "fa-xiqin-jiang-guigui",
@@ -179,7 +187,16 @@
           "part": "卷111·晋纪三十三·隆安四年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          }
+        ]
+      }
     },
     {
       "id": "fa-houliang-ying-luoshi",
@@ -199,7 +216,24 @@
           "part": "卷117·载记第十七·姚兴载记上",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "吕隆",
+            "personId": "lv-long"
+          },
+          {
+            "text": "鸠摩罗什",
+            "personId": "jiumo-luoshi"
+          },
+          {
+            "text": "姑臧",
+            "kind": "place",
+            "id": "wuwei"
+          }
+        ]
+      }
     },
     {
       "id": "chaibi-zhi-bai",
@@ -257,5 +291,50 @@
       "part": "卷118·载记第十八·姚兴载记",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "姚苌",
+      "personId": "yao-chang"
+    },
+    {
+      "text": "苻登",
+      "personId": "fu-deng"
+    },
+    {
+      "text": "乞伏乾归",
+      "personId": "qifu-qiangui"
+    },
+    {
+      "text": "吕隆",
+      "personId": "lv-long"
+    },
+    {
+      "text": "鸠摩罗什",
+      "personId": "jiumo-luoshi"
+    },
+    {
+      "text": "刘裕",
+      "personId": "liu-yu"
+    },
+    {
+      "text": "姚泓",
+      "personId": "yao-hong"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan",
+        "occurrence": 1
+      },
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

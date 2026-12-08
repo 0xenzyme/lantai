@@ -165,7 +165,15 @@
           "part": "赵雄传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "虞允文",
+            "personId": "yu-yunwen"
+          }
+        ]
+      }
     },
     {
       "id": "qiandao-guanban-huifuju",
@@ -250,7 +258,16 @@
           "part": "赵雄传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "江陵",
+            "kind": "place",
+            "id": "jiangling"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -279,5 +296,37 @@
       "part": "艺文志",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "虞允文",
+      "personId": "yu-yunwen"
+    },
+    {
+      "text": "朱熹",
+      "personId": "zhu-xi"
+    },
+    {
+      "text": "周必大",
+      "personId": "zhou-bida"
+    },
+    {
+      "text": "张栻",
+      "personId": "zhang-shi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "成都",
+        "kind": "place",
+        "id": "chengdu"
+      },
+      {
+        "text": "江陵",
+        "kind": "place",
+        "id": "jiangling"
+      }
+    ]
+  }
 }

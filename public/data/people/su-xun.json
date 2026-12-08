@@ -151,7 +151,15 @@
           "part": "卷四百四十三·列传第二百〇二·文苑五·苏洵",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "欧阳修",
+            "personId": "ou-yangxiu"
+          }
+        ]
+      }
     },
     {
       "id": "xiu-yingeli",
@@ -181,7 +189,15 @@
           "part": "卷十三·本纪第十三·英宗",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "欧阳修",
+            "personId": "ou-yangxiu"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -195,5 +211,28 @@
       "part": "卷十三·本纪第十三·英宗",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "苏轼",
+      "personId": "su-shi"
+    },
+    {
+      "text": "苏辙",
+      "personId": "su-zhe"
+    },
+    {
+      "text": "欧阳修",
+      "personId": "ou-yangxiu"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "唐宋八大家",
+        "kind": "collection",
+        "id": "tang-song-ba-da-jia"
+      }
+    ]
+  }
 }

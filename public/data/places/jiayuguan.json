@@ -17,6 +17,15 @@
   "dynasties": [
     "ming"
   ],
+  "proseLinks": {
+    "summary": [
+      {
+        "text": "河西走廊",
+        "kind": "place",
+        "id": "hexi"
+      }
+    ]
+  },
   "contractVersion": 1,
   "eraRoles": [
     {
@@ -72,7 +81,27 @@
           "note": "閉嘉峪關，永絕貢道",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "明孝宗",
+            "personId": "zhu-youtang"
+          },
+          {
+            "text": "嘉峪关",
+            "kind": "place",
+            "id": "jiayuguan"
+          }
+        ],
+        "result": [
+          {
+            "text": "嘉峪关",
+            "kind": "place",
+            "id": "jiayuguan"
+          }
+        ]
+      }
     }
   ],
   "people": [
@@ -98,6 +127,9 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "ming"
+      ],
       "roles": [
         "active"
       ]
@@ -130,6 +162,13 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "ming"
+      ],
+      "aliases": [
+        "朱祐樘",
+        "明孝宗"
+      ],
       "roles": [
         "event"
       ],

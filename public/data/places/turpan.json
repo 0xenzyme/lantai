@@ -76,7 +76,25 @@
           "part": "卷二十六",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "郑吉",
+            "personId": "zheng-ji"
+          },
+          {
+            "text": "西汉",
+            "kind": "era",
+            "id": "western-han"
+          },
+          {
+            "text": "东汉",
+            "kind": "era",
+            "id": "eastern-han"
+          }
+        ]
+      }
     },
     {
       "id": "banchao-jingying-xiyu",
@@ -128,7 +146,25 @@
           "part": "卷047·永元三年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "班超",
+            "personId": "ban-chao"
+          },
+          {
+            "text": "窦固",
+            "personId": "dou-gu"
+          }
+        ],
+        "result": [
+          {
+            "text": "班超",
+            "personId": "ban-chao"
+          }
+        ]
+      }
     },
     {
       "id": "anxi-duhufu",
@@ -227,7 +263,15 @@
           "part": "ANU open research chapter",
           "kind": "modern"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "侯君集",
+            "personId": "hou-jun-ji"
+          }
+        ]
+      }
     },
     {
       "id": "agubo-zhanzheng",
@@ -278,7 +322,15 @@
           "note": "同治三年，安集延酋阿古柏作亂，陝回白彥虎應之。光緒八年，全部蕩平",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "阿古柏",
+            "personId": "a-gu-bai"
+          }
+        ]
+      }
     }
   ],
   "people": [
@@ -314,6 +366,13 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "western-han"
+      ],
+      "aliases": [
+        "郑吉",
+        "安远侯"
+      ],
       "roles": [
         "event",
         "active"
@@ -352,6 +411,13 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "eastern-han"
+      ],
+      "aliases": [
+        "仲升",
+        "定远侯"
+      ],
       "roles": [
         "event"
       ],
@@ -383,6 +449,14 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "eastern-han"
+      ],
+      "aliases": [
+        "窦固",
+        "窦孟孙",
+        "显亲侯"
+      ],
       "roles": [
         "event"
       ],
@@ -418,6 +492,12 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "tang"
+      ],
+      "aliases": [
+        "阿史那社尔"
+      ],
       "roles": [
         "experience",
         "active"
@@ -452,6 +532,12 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "tang"
+      ],
+      "aliases": [
+        "侯君集"
+      ],
       "roles": [
         "event"
       ],
@@ -490,6 +576,16 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "sui",
+        "tang"
+      ],
+      "aliases": [
+        "李世民",
+        "唐太宗",
+        "秦王",
+        "天可汗"
+      ],
       "roles": [
         "event"
       ],
@@ -517,6 +613,12 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "qing"
+      ],
+      "aliases": [
+        "帕夏"
+      ],
       "roles": [
         "event"
       ],
@@ -529,6 +631,30 @@
   ],
   "collectionRecords": [
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "高适",
+            "personId": "gao-shi"
+          },
+          {
+            "text": "岑参",
+            "personId": "cen-shen"
+          },
+          {
+            "text": "王昌龄",
+            "personId": "wang-changling"
+          },
+          {
+            "text": "崔颢",
+            "personId": "cui-hao-754"
+          },
+          {
+            "text": "王翰",
+            "personId": "wang-han"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "tang-bianzai-shiren",
       "name": "唐代边塞诗人",
@@ -651,6 +777,11 @@
       "eraId": "eastern-han",
       "eraName": "东汉",
       "eventCount": 1
+    },
+    {
+      "eraId": "sui",
+      "eraName": "隋",
+      "eventCount": 0
     },
     {
       "eraId": "tang",

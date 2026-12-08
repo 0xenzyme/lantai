@@ -181,5 +181,31 @@
       "part": "武成纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "和士开",
+      "personId": "he-shikai"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "邺城",
+        "kind": "place",
+        "id": "yecheng"
+      },
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      },
+      {
+        "text": "晋阳",
+        "kind": "place",
+        "id": "taiyuan",
+        "occurrence": 3
+      }
+    ]
+  }
 }

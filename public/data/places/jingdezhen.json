@@ -71,7 +71,27 @@
           "note": "孝宗初，撤回中官，尋復遣，弘治十五年復撤",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "明孝宗",
+            "personId": "zhu-youtang"
+          },
+          {
+            "text": "景德镇",
+            "kind": "place",
+            "id": "jingdezhen"
+          }
+        ],
+        "result": [
+          {
+            "text": "景德镇",
+            "kind": "place",
+            "id": "jingdezhen"
+          }
+        ]
+      }
     }
   ],
   "people": [
@@ -103,6 +123,13 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "ming"
+      ],
+      "aliases": [
+        "朱祐樘",
+        "明孝宗"
+      ],
       "roles": [
         "event"
       ],
@@ -129,6 +156,9 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "qing"
+      ],
       "roles": [
         "active"
       ]
@@ -141,6 +171,11 @@
       "eraId": "ming",
       "eraName": "明",
       "eventCount": 1
+    },
+    {
+      "eraId": "qing",
+      "eraName": "清",
+      "eventCount": 0
     }
   ]
 }

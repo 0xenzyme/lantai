@@ -196,7 +196,15 @@
           "part": "卷10·汉本纪·高祖",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "石敬瑭",
+            "personId": "shi-jingtang"
+          }
+        ]
+      }
     },
     {
       "id": "tai-yuan-cheng-di",
@@ -235,7 +243,15 @@
           "part": "卷10·汉本纪·高祖及隐帝",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘崇",
+            "personId": "liu-chong"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -254,5 +270,56 @@
       "part": "卷280·后晋纪·天福元年",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "石敬瑭",
+      "personId": "shi-jingtang"
+    },
+    {
+      "text": "李嗣源",
+      "personId": "li-siyuan"
+    },
+    {
+      "text": "杜重威",
+      "personId": "du-chongwei"
+    },
+    {
+      "text": "和凝",
+      "personId": "he-ning"
+    },
+    {
+      "text": "石重贵",
+      "personId": "shi-chonggui"
+    },
+    {
+      "text": "耶律德光",
+      "personId": "yelv-deguang"
+    },
+    {
+      "text": "史弘肇",
+      "personId": "shi-hongzhao"
+    },
+    {
+      "text": "刘崇",
+      "personId": "liu-chong"
+    },
+    {
+      "text": "刘承祐",
+      "personId": "liu-chengyou"
+    },
+    {
+      "text": "郭威",
+      "personId": "guo-wei"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "汴京",
+        "kind": "place",
+        "id": "kaifeng"
+      }
+    ]
+  }
 }

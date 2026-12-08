@@ -127,7 +127,16 @@
           "part": "卷084·翟方进传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -146,5 +155,34 @@
       "part": "卷036",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "翟方进",
+      "personId": "zhai-fang-jin"
+    },
+    {
+      "text": "王莽",
+      "personId": "wang-mang"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "函谷关",
+        "kind": "place",
+        "id": "hanguguan"
+      },
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      },
+      {
+        "text": "西汉",
+        "kind": "era",
+        "id": "western-han"
+      }
+    ]
+  }
 }

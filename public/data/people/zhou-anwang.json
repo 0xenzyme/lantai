@@ -90,7 +90,15 @@
           "part": "周本紀",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "威烈王",
+            "personId": "zhou-weiliewang"
+          }
+        ]
+      }
     },
     {
       "id": "zhou-an-zhuoze",
@@ -104,7 +112,19 @@
           "part": "卷001",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "田和",
+            "personId": "tian-he"
+          },
+          {
+            "text": "魏文侯",
+            "personId": "wei-wenhou"
+          }
+        ]
+      }
     },
     {
       "id": "zhou-an-tianhe",
@@ -118,7 +138,15 @@
           "part": "卷001",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "田和",
+            "personId": "tian-he"
+          }
+        ]
+      }
     },
     {
       "id": "zhou-an-jin",
@@ -164,6 +192,20 @@
       "work": "資治通鑑",
       "part": "卷001",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "周威烈王",
+      "personId": "zhou-weiliewang"
+    },
+    {
+      "text": "田和",
+      "personId": "tian-he"
+    },
+    {
+      "text": "魏文侯",
+      "personId": "wei-wenhou"
     }
   ]
 }

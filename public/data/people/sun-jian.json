@@ -229,7 +229,15 @@
           "part": "卷58",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "朱儁",
+            "personId": "zhu-jun"
+          }
+        ]
+      }
     },
     {
       "id": "zhang-wen-can-jun",
@@ -259,7 +267,19 @@
           "part": "卷58",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "张温",
+            "personId": "zhang-wen-donghan"
+          },
+          {
+            "text": "董卓",
+            "personId": "dong-zhuo"
+          }
+        ]
+      }
     },
     {
       "id": "changsha-taishou-feng-hou",
@@ -284,7 +304,16 @@
           "part": "卷8·灵帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "长沙",
+            "kind": "place",
+            "id": "changsha"
+          }
+        ]
+      }
     },
     {
       "id": "tao-dong-yangren-ru-luoyang",
@@ -321,7 +350,23 @@
           "part": "卷9·献帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "袁术",
+            "personId": "yuan-shu"
+          },
+          {
+            "text": "董卓",
+            "personId": "dong-zhuo"
+          },
+          {
+            "text": "吕布",
+            "personId": "lv-bu"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -360,5 +405,57 @@
       "part": "卷60",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "朱儁",
+      "personId": "zhu-jun"
+    },
+    {
+      "text": "张温",
+      "personId": "zhang-wen-donghan"
+    },
+    {
+      "text": "董卓",
+      "personId": "dong-zhuo"
+    },
+    {
+      "text": "袁术",
+      "personId": "yuan-shu"
+    },
+    {
+      "text": "李傕",
+      "personId": "li-jue"
+    },
+    {
+      "text": "吕布",
+      "personId": "lv-bu"
+    },
+    {
+      "text": "袁绍",
+      "personId": "yuan-shao"
+    },
+    {
+      "text": "刘表",
+      "personId": "liu-biao"
+    },
+    {
+      "text": "孙策",
+      "personId": "sun-ce"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "长沙",
+        "kind": "place",
+        "id": "changsha"
+      },
+      {
+        "text": "襄阳",
+        "kind": "place",
+        "id": "xiangyang"
+      }
+    ]
+  }
 }

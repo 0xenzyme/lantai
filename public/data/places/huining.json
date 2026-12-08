@@ -22,6 +22,15 @@
     "xixia",
     "jin-chao"
   ],
+  "proseLinks": {
+    "summary": [
+      {
+        "text": "金朝",
+        "kind": "era",
+        "id": "jin-chao"
+      }
+    ]
+  },
   "contractVersion": 1,
   "eraRoles": [
     {
@@ -75,7 +84,19 @@
           "note": "记早期名号、编入降部及大定十五年重定户数。",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "完颜阿骨打",
+            "personId": "wanyan-aguda"
+          },
+          {
+            "text": "金世宗",
+            "personId": "wanyan-yong"
+          }
+        ]
+      }
     },
     {
       "id": "da-jin-jianguo",
@@ -124,7 +145,22 @@
           "part": "天祚皇帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "会宁",
+            "kind": "place",
+            "id": "huining"
+          }
+        ],
+        "result": [
+          {
+            "text": "完颜阿骨打",
+            "personId": "wanyan-aguda"
+          }
+        ]
+      }
     },
     {
       "id": "nvzhen-wenzi",
@@ -175,7 +211,19 @@
           "note": "记希尹制字后设学校，命人教授。",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "完颜阿骨打",
+            "personId": "wanyan-aguda"
+          },
+          {
+            "text": "完颜希尹",
+            "personId": "wanyan-xiyin"
+          }
+        ]
+      }
     },
     {
       "id": "wanyan-liang-cuanwei",
@@ -221,7 +269,21 @@
           "part": "海陵本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "完颜亮",
+            "personId": "wanyan-liang"
+          }
+        ],
+        "result": [
+          {
+            "text": "完颜亮",
+            "personId": "wanyan-liang"
+          }
+        ]
+      }
     },
     {
       "id": "shizong-dading-zhizhi",
@@ -273,7 +335,24 @@
           "part": "卷135·宋绍兴三十一年金世宗即位条",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "金世宗",
+            "personId": "wanyan-yong"
+          },
+          {
+            "text": "纥石烈良弼",
+            "personId": "heshilie-liangbi"
+          },
+          {
+            "text": "会宁",
+            "kind": "place",
+            "id": "huining"
+          }
+        ]
+      }
     }
   ],
   "people": [
@@ -309,6 +388,16 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "liao",
+        "song",
+        "xixia",
+        "jin-chao"
+      ],
+      "aliases": [
+        "金世宗",
+        "完颜乌禄"
+      ],
       "roles": [
         "event",
         "origin"
@@ -349,6 +438,16 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "liao",
+        "song",
+        "xixia",
+        "jin-chao"
+      ],
+      "aliases": [
+        "金太祖",
+        "完颜旻"
+      ],
       "roles": [
         "event",
         "experience"
@@ -388,6 +487,12 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "liao",
+        "song",
+        "xixia",
+        "jin-chao"
+      ],
       "roles": [
         "event",
         "experience",
@@ -430,6 +535,15 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "liao",
+        "song",
+        "xixia",
+        "jin-chao"
+      ],
+      "aliases": [
+        "谷神"
+      ],
       "roles": [
         "event",
         "active"
@@ -469,6 +583,16 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "liao",
+        "song",
+        "xixia",
+        "jin-chao"
+      ],
+      "aliases": [
+        "完颜杲",
+        "斜也"
+      ],
       "roles": [
         "active"
       ]
@@ -508,6 +632,16 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "liao",
+        "song",
+        "xixia",
+        "jin-chao"
+      ],
+      "aliases": [
+        "挞懒",
+        "挞懶"
+      ],
       "roles": [
         "active",
         "origin"
@@ -550,6 +684,14 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "song",
+        "xixia",
+        "jin-chao"
+      ],
+      "aliases": [
+        "唵"
+      ],
       "roles": [
         "active",
         "origin"
@@ -591,6 +733,15 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "liao",
+        "song",
+        "xixia",
+        "jin-chao"
+      ],
+      "aliases": [
+        "斡本"
+      ],
       "roles": [
         "active",
         "origin"
@@ -624,6 +775,18 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "liao",
+        "song",
+        "xixia",
+        "jin-chao"
+      ],
+      "aliases": [
+        "迪古乃",
+        "元功",
+        "海陵郡王",
+        "海陵庶人"
+      ],
       "roles": [
         "event",
         "experience"
@@ -663,6 +826,15 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "liao",
+        "song",
+        "xixia",
+        "jin-chao"
+      ],
+      "aliases": [
+        "娄室"
+      ],
       "roles": [
         "event"
       ],
@@ -702,6 +874,14 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "song",
+        "xixia",
+        "jin-chao"
+      ],
+      "aliases": [
+        "浩然"
+      ],
       "roles": [
         "active"
       ]
@@ -741,6 +921,16 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "song",
+        "xixia",
+        "jin-chao",
+        "mongol"
+      ],
+      "aliases": [
+        "老",
+        "师孟"
+      ],
       "roles": [
         "active",
         "origin"
@@ -782,6 +972,15 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "song",
+        "xixia",
+        "jin-chao",
+        "mongol"
+      ],
+      "aliases": [
+        "承裔"
+      ],
       "roles": [
         "active",
         "origin"
@@ -811,6 +1010,11 @@
       "eraId": "jin-chao",
       "eraName": "金",
       "eventCount": 5
+    },
+    {
+      "eraId": "mongol",
+      "eraName": "大蒙古国",
+      "eventCount": 0
     }
   ]
 }

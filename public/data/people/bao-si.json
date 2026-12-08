@@ -111,7 +111,15 @@
           "part": "周紀·幽王",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "伯服",
+            "personId": "ji-bofu"
+          }
+        ]
+      }
     },
     {
       "id": "quanrong-gong-youwang",
@@ -130,7 +138,15 @@
           "part": "周紀·幽王",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "伯服",
+            "personId": "ji-bofu"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -154,5 +170,24 @@
       "part": "周紀·幽王",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "伯服",
+      "personId": "ji-bofu"
+    },
+    {
+      "text": "郑桓公",
+      "personId": "ji-you"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "犬戎攻幽王",
+        "kind": "event",
+        "id": "quanrong-gong-youwang"
+      }
+    ]
+  }
 }

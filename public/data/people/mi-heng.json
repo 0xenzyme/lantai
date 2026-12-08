@@ -139,7 +139,15 @@
           "part": "汉纪·建安元年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "孔融",
+            "personId": "kong-rong"
+          }
+        ]
+      }
     },
     {
       "id": "guzhi-macao",
@@ -155,7 +163,15 @@
           "part": "文苑列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘表",
+            "personId": "liu-biao"
+          }
+        ]
+      }
     },
     {
       "id": "liubiao-huangzu-shuji",
@@ -206,6 +222,20 @@
       "work": "隋书",
       "part": "卷35·经籍志",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "孔融",
+      "personId": "kong-rong"
+    },
+    {
+      "text": "曹操",
+      "personId": "cao-cao"
+    },
+    {
+      "text": "刘表",
+      "personId": "liu-biao"
     }
   ]
 }

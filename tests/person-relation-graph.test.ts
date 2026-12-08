@@ -171,10 +171,29 @@ test('李隆基高密度图谱触发内外双圈分层且生成分类过滤药�
   assert.ok(html.includes('data-graph-action="expand-modal"'));
 });
 
+test('李隆基与杨贵妃的亲族和君臣关系分两条连线绘制', () => {
+  const html = renderPersonLocalGraph(liLongJi, library);
+  const pair = [
+    ...html.matchAll(
+      /data-source="li-long-ji" data-target="yang-yu-huan" data-edge-type="([^"]+)" data-edge-offset="([^"]+)"><line x1="([^"]+)" y1="([^"]+)"[^>]+>/g,
+    ),
+  ];
+  assert.deepEqual(pair.map((line) => line[1]).sort(), ['kin', 'ruler-subject']);
+  assert.equal(Number(pair[0][2]), -Number(pair[1][2]));
+  assert.ok(Math.hypot(Number(pair[0][3]) - Number(pair[1][3]), Number(pair[0][4]) - Number(pair[1][4])) >= 8);
+  assert.match(pair.find((line) => line[1] === 'ruler-subject')![0], /marker-end=/);
+  assert.doesNotMatch(pair.find((line) => line[1] === 'kin')![0], /marker-end=/);
+});
+
 test('局部关系图谱渲染输出合规的 SVG、箭头定义与节点结构', () => {
   const html = renderPersonLocalGraph(liBai, library);
 
-  assert.ok(html.includes('<svg viewBox="0 0 760 480"'));
+  const bounds = html
+    .match(/<svg viewBox="([^"]+)" class="lt-local-graph-svg"/)?.[1]
+    .split(' ')
+    .map(Number);
+  assert.ok(bounds && bounds[2] > 0 && bounds[2] < 760, '稀疏图按人物实际分布收紧横向留白');
+  assert.ok(bounds[3] > 0 && bounds[3] < 480);
   assert.ok(html.includes('data-node-id="li-bai"'));
   assert.ok(html.includes('data-node-id="du-fu"'));
   assert.ok(html.includes('data-node-id="gao-shi"'));

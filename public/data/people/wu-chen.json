@@ -121,7 +121,19 @@
           "part": "卷007",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "张耳",
+            "personId": "zhang-er"
+          },
+          {
+            "text": "陈馀",
+            "personId": "chen-yu"
+          }
+        ]
+      }
     },
     {
       "id": "fan-yang-chuan-xi",
@@ -167,7 +179,19 @@
           "part": "卷007",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "张耳",
+            "personId": "zhang-er"
+          },
+          {
+            "text": "陈馀",
+            "personId": "chen-yu"
+          }
+        ]
+      }
     },
     {
       "id": "li-liang-xi-han-dan",
@@ -187,7 +211,16 @@
           "part": "卷001·高帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "邯郸",
+            "kind": "place",
+            "id": "handan"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -211,5 +244,32 @@
       "part": "卷007",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "陈胜",
+      "personId": "chen-sheng"
+    },
+    {
+      "text": "张耳",
+      "personId": "zhang-er"
+    },
+    {
+      "text": "陈馀",
+      "personId": "chen-yu"
+    },
+    {
+      "text": "韩广",
+      "personId": "han-guang"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "邯郸",
+        "kind": "place",
+        "id": "handan"
+      }
+    ]
+  }
 }

@@ -73,7 +73,19 @@
           "part": "昭公七年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "孟僖子",
+            "personId": "meng-xi-zi"
+          },
+          {
+            "text": "孔子",
+            "personId": "kong-zi"
+          }
+        ]
+      }
     },
     {
       "id": "mengsunheji-xiao",
@@ -86,7 +98,15 @@
           "part": "爲政第二",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "孔子",
+            "personId": "kong-zi"
+          }
+        ]
+      }
     },
     {
       "id": "mengsunheji-duofei",
@@ -100,7 +120,15 @@
           "part": "定公十二年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "季孙斯",
+            "personId": "ji-sun-si"
+          }
+        ]
+      }
     },
     {
       "id": "mengsunheji-fazhu",
@@ -114,7 +142,15 @@
           "part": "哀公二年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "季孙斯",
+            "personId": "ji-sun-si"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -142,6 +178,20 @@
       "work": "春秋左傳正義",
       "part": "哀公十四年",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "孟僖子",
+      "personId": "meng-xi-zi"
+    },
+    {
+      "text": "孔丘",
+      "personId": "kong-zi"
+    },
+    {
+      "text": "季孙斯",
+      "personId": "ji-sun-si"
     }
   ]
 }

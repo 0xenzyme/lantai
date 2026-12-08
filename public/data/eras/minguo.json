@@ -80,7 +80,15 @@
           "note": "皇太后懿旨，以袁世凱公忠體國，封一等侯爵",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "袁世凯",
+            "personId": "yuan-shikai"
+          }
+        ]
+      }
     },
     {
       "id": "zhonghua-minguo-chengli",
@@ -132,7 +140,32 @@
           "part": "中华民国建立相关章节",
           "kind": "modern"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "袁世凯",
+            "personId": "yuan-shikai"
+          },
+          {
+            "text": "中华民国",
+            "kind": "era",
+            "id": "minguo"
+          },
+          {
+            "text": "北京",
+            "kind": "place",
+            "id": "beijing"
+          }
+        ],
+        "result": [
+          {
+            "text": "中华民国",
+            "kind": "era",
+            "id": "minguo"
+          }
+        ]
+      }
     },
     {
       "id": "hongxian-dizhi",
@@ -181,7 +214,15 @@
           "part": "Ch.4 Politics in the aftermath of revolution, pp.208-255",
           "kind": "modern"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "袁世凯",
+            "personId": "yuan-shikai"
+          }
+        ]
+      }
     },
     {
       "id": "xinwenhua-yundong",
@@ -230,7 +271,21 @@
           "part": "新文化运动相关章节",
           "kind": "modern"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "上海",
+            "kind": "place",
+            "id": "shanghai"
+          },
+          {
+            "text": "北京",
+            "kind": "place",
+            "id": "beijing"
+          }
+        ]
+      }
     },
     {
       "id": "wusi-yundong",
@@ -279,7 +334,16 @@
           "part": "五四运动相关章节",
           "kind": "modern"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "北京",
+            "kind": "place",
+            "id": "beijing"
+          }
+        ]
+      }
     },
     {
       "id": "gongchandang-chengli",
@@ -325,7 +389,16 @@
           "part": "中国共产党成立相关章节",
           "kind": "modern"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "上海",
+            "kind": "place",
+            "id": "shanghai"
+          }
+        ]
+      }
     }
   ],
   "collections": [],

@@ -104,7 +104,20 @@
           "part": "卷093·韩信卢绾列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘邦",
+            "personId": "liu-bang"
+          },
+          {
+            "text": "汉中",
+            "kind": "place",
+            "id": "hanzhong"
+          }
+        ]
+      }
     },
     {
       "id": "du-baima",
@@ -136,7 +149,15 @@
           "part": "卷011·汉纪三",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "汉高祖",
+            "personId": "liu-bang"
+          }
+        ]
+      }
     },
     {
       "id": "ru-xiongnu",
@@ -189,5 +210,24 @@
       "part": "卷017·景武昭宣元成功臣表",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "刘邦",
+      "personId": "liu-bang"
+    },
+    {
+      "text": "陈豨",
+      "personId": "chen-xi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "汉中",
+        "kind": "place",
+        "id": "hanzhong"
+      }
+    ]
+  }
 }

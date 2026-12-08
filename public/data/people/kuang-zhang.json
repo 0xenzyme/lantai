@@ -177,7 +177,20 @@
           "part": "卷003",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "暴鸢",
+            "personId": "bao-yuan"
+          },
+          {
+            "text": "垂沙之战",
+            "kind": "event",
+            "id": "chuisha-zhizhan"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -221,5 +234,36 @@
       "part": "卷二十一",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "齐湣王",
+      "personId": "tian-di"
+    },
+    {
+      "text": "燕王哙",
+      "personId": "yan-kuaiwang"
+    },
+    {
+      "text": "孟轲",
+      "personId": "meng-zi"
+    },
+    {
+      "text": "公孙喜",
+      "personId": "gongsun-xi"
+    },
+    {
+      "text": "暴鸢",
+      "personId": "bao-yuan"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "垂沙之战",
+        "kind": "event",
+        "id": "chuisha-zhizhan"
+      }
+    ]
+  }
 }

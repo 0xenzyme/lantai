@@ -143,7 +143,19 @@
           "part": "卷二百一十九至二百二十",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "张巡",
+            "personId": "zhang-xun"
+          },
+          {
+            "text": "尹子奇",
+            "personId": "yin-ziqi"
+          }
+        ]
+      }
     },
     {
       "id": "chengxian-xunnan",
@@ -158,7 +170,15 @@
           "part": "卷一百八十七下·忠义列传下·许远",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "安庆绪",
+            "personId": "an-qing-xu"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -177,5 +197,33 @@
       "part": "卷二百一十七至二百二十",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "安庆绪",
+      "personId": "an-qing-xu"
+    },
+    {
+      "text": "尹子奇",
+      "personId": "yin-ziqi"
+    },
+    {
+      "text": "张巡",
+      "personId": "zhang-xun"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "安史之乱",
+        "kind": "event",
+        "id": "anshi-zhiluan"
+      },
+      {
+        "text": "睢阳保卫战",
+        "kind": "event",
+        "id": "suiyang-baowei-zhan"
+      }
+    ]
+  }
 }

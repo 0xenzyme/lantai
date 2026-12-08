@@ -23,6 +23,14 @@
     "wudai",
     "liao"
   ],
+  "proseLinks": {
+    "summary": [
+      {
+        "text": "唐肃宗",
+        "personId": "li-heng"
+      }
+    ]
+  },
   "contractVersion": 1,
   "eraRoles": [
     {
@@ -103,7 +111,15 @@
           "part": "卷031·吳太伯世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "秦哀公",
+            "personId": "qin-aigong"
+          }
+        ]
+      }
     },
     {
       "id": "liaoai-zhiluan",
@@ -154,7 +170,28 @@
           "note": "嫪毐實非宦者，常與太后私亂，生子二人，皆匿之……於是秦王下吏治，具得情實",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "秦王政",
+            "personId": "ying-zheng"
+          },
+          {
+            "text": "长信侯",
+            "personId": "lao-ai"
+          },
+          {
+            "text": "昌平君",
+            "personId": "changping-jun"
+          },
+          {
+            "text": "咸阳",
+            "kind": "place",
+            "id": "xianyang"
+          }
+        ]
+      }
     },
     {
       "id": "anshi-zhiluan",
@@ -231,7 +268,52 @@
           "part": "卷二百一十七至二百二十三",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "安禄山",
+            "personId": "an-lu-shan"
+          },
+          {
+            "text": "哥舒翰",
+            "personId": "ge-shu-han"
+          },
+          {
+            "text": "张巡",
+            "personId": "zhang-xun"
+          },
+          {
+            "text": "史思明",
+            "personId": "shi-si-ming"
+          },
+          {
+            "text": "潼关",
+            "kind": "place",
+            "id": "tongguan"
+          },
+          {
+            "text": "灵武",
+            "kind": "place",
+            "id": "lingwu"
+          },
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          },
+          {
+            "text": "唐朝",
+            "kind": "era",
+            "id": "tang"
+          }
+        ]
+      }
     },
     {
       "id": "fengxiang-zhibian",
@@ -280,7 +362,48 @@
           "part": "卷46",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "李从珂",
+            "personId": "li-congke"
+          },
+          {
+            "text": "李从厚",
+            "personId": "li-conghou"
+          },
+          {
+            "text": "石敬瑭",
+            "personId": "shi-jingtang"
+          },
+          {
+            "text": "凤翔",
+            "kind": "place",
+            "id": "fengxiang"
+          },
+          {
+            "text": "唐朝",
+            "kind": "era",
+            "id": "tang"
+          }
+        ],
+        "result": [
+          {
+            "text": "李从珂",
+            "personId": "li-congke"
+          },
+          {
+            "text": "石敬瑭",
+            "personId": "shi-jingtang"
+          },
+          {
+            "text": "唐朝",
+            "kind": "era",
+            "id": "tang"
+          }
+        ]
+      }
     },
     {
       "id": "sanpan-zhiluan",
@@ -333,7 +456,21 @@
           "note": "守貞潛積薪芻為自焚之計，二年七月城陷，舉家蹈火而死",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "郭威",
+            "personId": "guo-wei"
+          }
+        ],
+        "result": [
+          {
+            "text": "郭威",
+            "personId": "guo-wei"
+          }
+        ]
+      }
     }
   ],
   "people": [
@@ -357,6 +494,9 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "spring-autumn"
+      ],
       "roles": [
         "active"
       ]
@@ -389,6 +529,13 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "spring-autumn"
+      ],
+      "aliases": [
+        "秦穆公",
+        "秦繆公"
+      ],
       "roles": [
         "active"
       ]
@@ -418,6 +565,9 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "spring-autumn"
+      ],
       "roles": [
         "event",
         "experience"
@@ -442,6 +592,9 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "spring-autumn"
+      ],
       "roles": [
         "event"
       ],
@@ -465,6 +618,9 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "spring-autumn"
+      ],
       "roles": [
         "event"
       ],
@@ -500,6 +656,12 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "warring-states"
+      ],
+      "aliases": [
+        "昌平君"
+      ],
       "roles": [
         "event"
       ],
@@ -535,6 +697,13 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "warring-states"
+      ],
+      "aliases": [
+        "长信侯",
+        "嫪毐"
+      ],
       "roles": [
         "event",
         "experience"
@@ -574,6 +743,14 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "warring-states",
+        "qin"
+      ],
+      "aliases": [
+        "秦始皇",
+        "秦王政"
+      ],
       "roles": [
         "event",
         "experience",
@@ -617,6 +794,15 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "western-han"
+      ],
+      "aliases": [
+        "刘恒",
+        "汉文帝",
+        "代王",
+        "孝文皇帝"
+      ],
       "roles": [
         "active"
       ]
@@ -632,6 +818,20 @@
         "deathAccuracy": "exact",
         "title": "汉景帝，削藩平七国，承文景之治",
         "bio": "刘启，孝文之中子，母窦太后。文帝在代时，前后有三男；及窦太后得幸，前后死，三子更死，故景帝得立。即位后，除田半租，为孝文立太宗庙，与匈奴约和亲。四月赦天下，赐民爵一级。二年，封萧何孙系为武陵侯，令男子二十而得傅。景帝承文帝恭俭之余，务在养民，轻徭薄赋，海内殷富。\n\n景帝三年，晁错为御史大夫，请削诸侯支郡。吴王濞、楚王戊、赵王遂、胶西王卬、济南王辟光、菑川王贤、胶东王雄渠七国反，发兵西乡，以诛晁错、清君侧为名。景帝为诛晁错，遣袁盎谕告，叛军不止，遂西围梁。吴楚攻梁，梁孝王城守睢阳，吴楚尽锐攻之，梁城守数月。景帝乃遣大将军窦婴、太尉周亚夫将兵诛之。周亚夫壁昌邑，绝吴楚粮道，三月而破平；梁孝王以拒吴楚有功，由此与周亚夫有却。\n\n景帝四年，立皇子彻为胶东王。七年，废栗太子为临江王，立胶东王彻为太子，以周亚夫为丞相。中元年，除禁锢。中二年，临江王征至长安，死中尉府中。中六年，梁孝王薨，梁分为五国；更命廷尉为大理、奉常为太常、典客为大行、治粟内史为大农。后元年，下诏劝农，禁内史郡不得食马粟。景帝一朝，同姓诸侯之势大衰，中央集权日益巩固，史称文景之治，为武帝盛世奠基。\n\n后三年正月，皇太子冠；甲子，景帝崩于未央宫。遗诏赐诸侯王以下至民为父后者爵一级，出宫人归其家。太子彻即位，是为孝武皇帝。景帝遵文帝之政，务在养民，轻徭薄赋，在位十六年，诸侯王支郡尽收，匈奴和亲，海内无事。班固曰：「周云成康，汉言文景，美矣！」太史公曰：「汉兴，孝文施大德，天下怀安；至孝景，不复忧异姓，而晁错刻削诸侯，遂使七国俱起，合从而西乡，以诸侯太盛，而错为之不以渐也。及主父偃言之，而诸侯以弱，卒以安。安危之机，岂不以谋哉！」",
+        "bioLinks": [
+          {
+            "text": "窦太后",
+            "personId": "dou-yifang"
+          },
+          {
+            "text": "文帝",
+            "personId": "liu-heng"
+          },
+          {
+            "text": "萧何",
+            "personId": "xiao-he"
+          }
+        ],
         "tags": [
           "西汉",
           "文景之治",
@@ -652,6 +852,14 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "western-han"
+      ],
+      "aliases": [
+        "刘启",
+        "汉景帝",
+        "孝景皇帝"
+      ],
       "roles": [
         "active"
       ]
@@ -692,6 +900,15 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "western-han"
+      ],
+      "aliases": [
+        "刘彻",
+        "汉武帝",
+        "孝武皇帝",
+        "世宗"
+      ],
       "roles": [
         "active"
       ]
@@ -728,6 +945,15 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "western-han"
+      ],
+      "aliases": [
+        "刘询",
+        "刘病已",
+        "汉宣帝",
+        "孝宣皇帝"
+      ],
       "roles": [
         "active"
       ]
@@ -759,6 +985,12 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "western-han"
+      ],
+      "aliases": [
+        "王䜣"
+      ],
       "roles": [
         "experience"
       ],
@@ -790,6 +1022,14 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "sui",
+        "tang"
+      ],
+      "aliases": [
+        "薛仁杲",
+        "薛仁果"
+      ],
       "roles": [
         "experience"
       ],
@@ -826,6 +1066,14 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "tang"
+      ],
+      "aliases": [
+        "颜真卿",
+        "颜清臣",
+        "颜鲁公"
+      ],
       "roles": [
         "active"
       ]
@@ -859,6 +1107,14 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "tang"
+      ],
+      "aliases": [
+        "李亨",
+        "李嗣升",
+        "唐肃宗"
+      ],
       "roles": [
         "active"
       ]
@@ -895,6 +1151,9 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "tang"
+      ],
       "roles": [
         "active"
       ]
@@ -934,6 +1193,12 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "tang"
+      ],
+      "aliases": [
+        "杨公南"
+      ],
       "roles": [
         "active",
         "origin"
@@ -975,6 +1240,14 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "tang"
+      ],
+      "aliases": [
+        "安禄山",
+        "安轧荦山",
+        "大燕皇帝"
+      ],
       "roles": [
         "event",
         "experience"
@@ -1013,6 +1286,13 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "tang"
+      ],
+      "aliases": [
+        "哥舒翰",
+        "西平王"
+      ],
       "roles": [
         "event",
         "experience"
@@ -1051,6 +1331,14 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "tang"
+      ],
+      "aliases": [
+        "郭子仪",
+        "郭令公",
+        "汾阳王"
+      ],
       "roles": [
         "event",
         "experience",
@@ -1085,6 +1373,13 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "tang"
+      ],
+      "aliases": [
+        "李光弼",
+        "临淮王"
+      ],
       "roles": [
         "event"
       ],
@@ -1122,6 +1417,14 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "tang"
+      ],
+      "aliases": [
+        "李隆基",
+        "唐玄宗",
+        "唐明皇"
+      ],
       "roles": [
         "event"
       ],
@@ -1162,6 +1465,15 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "tang"
+      ],
+      "aliases": [
+        "史思明",
+        "史窣干",
+        "大燕皇帝",
+        "顺天皇帝"
+      ],
       "roles": [
         "event",
         "experience"
@@ -1195,6 +1507,14 @@
         "gender": "female",
         "lane": ""
       },
+      "eraIds": [
+        "tang"
+      ],
+      "aliases": [
+        "杨玉环",
+        "杨贵妃",
+        "杨太真"
+      ],
       "roles": [
         "event"
       ],
@@ -1231,6 +1551,13 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "tang"
+      ],
+      "aliases": [
+        "张巡",
+        "张中丞"
+      ],
       "roles": [
         "event",
         "experience"
@@ -1276,6 +1603,16 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "tang"
+      ],
+      "aliases": [
+        "杜甫",
+        "杜子美",
+        "杜少陵",
+        "杜工部",
+        "诗圣"
+      ],
       "roles": [
         "experience",
         "active"
@@ -1311,6 +1648,13 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "tang"
+      ],
+      "aliases": [
+        "苗晋卿",
+        "苗元辅"
+      ],
       "roles": [
         "experience"
       ],
@@ -1344,6 +1688,15 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "tang"
+      ],
+      "aliases": [
+        "韦见素",
+        "会微",
+        "豳国公",
+        "邠国公"
+      ],
       "roles": [
         "experience"
       ],
@@ -1382,6 +1735,13 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "tang"
+      ],
+      "aliases": [
+        "齐抗",
+        "遐举"
+      ],
       "roles": [
         "experience"
       ],
@@ -1421,6 +1781,16 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "tang",
+        "wudai"
+      ],
+      "aliases": [
+        "朱温",
+        "朱全忠",
+        "朱晃",
+        "后梁太祖"
+      ],
       "roles": [
         "active"
       ]
@@ -1455,6 +1825,14 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "tang",
+        "wudai",
+        "liao"
+      ],
+      "aliases": [
+        "宋文通"
+      ],
       "roles": [
         "active"
       ]
@@ -1491,6 +1869,10 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "wudai",
+        "liao"
+      ],
       "roles": [
         "event",
         "experience"
@@ -1530,6 +1912,14 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "tang",
+        "wudai",
+        "liao"
+      ],
+      "aliases": [
+        "王珂"
+      ],
       "roles": [
         "event",
         "experience",
@@ -1564,6 +1954,11 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "tang",
+        "wudai",
+        "liao"
+      ],
       "roles": [
         "event"
       ],
@@ -1596,6 +1991,15 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "tang",
+        "wudai",
+        "liao"
+      ],
+      "aliases": [
+        "郭雀儿",
+        "文仲"
+      ],
       "roles": [
         "event",
         "experience"
@@ -1640,6 +2044,18 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "liao",
+        "song",
+        "xixia"
+      ],
+      "aliases": [
+        "苏轼",
+        "苏子瞻",
+        "苏东坡",
+        "东坡居士",
+        "苏文忠"
+      ],
       "roles": [
         "active"
       ]
@@ -1673,6 +2089,17 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "liao",
+        "song",
+        "xixia",
+        "jin-chao"
+      ],
+      "aliases": [
+        "吴晋卿",
+        "武安公",
+        "涪王"
+      ],
       "roles": [
         "experience"
       ],
@@ -1713,6 +2140,15 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "liao",
+        "song",
+        "xixia",
+        "jin-chao"
+      ],
+      "aliases": [
+        "斡里衍"
+      ],
       "roles": [
         "active"
       ]
@@ -1746,6 +2182,17 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "liao",
+        "song",
+        "xixia",
+        "jin-chao"
+      ],
+      "aliases": [
+        "吴唐卿",
+        "武顺公",
+        "信王"
+      ],
       "roles": [
         "experience"
       ],
@@ -1784,6 +2231,15 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "song",
+        "xixia",
+        "jin-chao",
+        "mongol"
+      ],
+      "aliases": [
+        "郭蛤蟆"
+      ],
       "roles": [
         "active"
       ]
@@ -1823,6 +2279,15 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "song",
+        "xixia",
+        "jin-chao",
+        "mongol"
+      ],
+      "aliases": [
+        "承裔"
+      ],
       "roles": [
         "active"
       ]
@@ -1835,6 +2300,30 @@
   ],
   "collectionRecords": [
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "杜甫",
+            "personId": "du-fu"
+          },
+          {
+            "text": "李白",
+            "personId": "li-bai"
+          },
+          {
+            "text": "高适",
+            "personId": "gao-shi"
+          },
+          {
+            "text": "王维",
+            "personId": "wang-wei"
+          },
+          {
+            "text": "孟浩然",
+            "personId": "meng-hao-ran"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "shengtang-shiren",
       "name": "盛唐诗人",
@@ -1891,6 +2380,14 @@
       "featuredMembers": []
     },
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "唐玄宗",
+            "personId": "li-long-ji"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "taishanghuang",
       "name": "太上皇",
@@ -1947,6 +2444,30 @@
       "featuredMembers": []
     },
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "高适",
+            "personId": "gao-shi"
+          },
+          {
+            "text": "岑参",
+            "personId": "cen-shen"
+          },
+          {
+            "text": "王昌龄",
+            "personId": "wang-changling"
+          },
+          {
+            "text": "崔颢",
+            "personId": "cui-hao-754"
+          },
+          {
+            "text": "王翰",
+            "personId": "wang-han"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "tang-bianzai-shiren",
       "name": "唐代边塞诗人",
@@ -2071,6 +2592,21 @@
       "eventCount": 1
     },
     {
+      "eraId": "qin",
+      "eraName": "秦",
+      "eventCount": 0
+    },
+    {
+      "eraId": "western-han",
+      "eraName": "西汉",
+      "eventCount": 0
+    },
+    {
+      "eraId": "sui",
+      "eraName": "隋",
+      "eventCount": 0
+    },
+    {
       "eraId": "tang",
       "eraName": "唐",
       "eventCount": 1
@@ -2084,6 +2620,26 @@
       "eraId": "liao",
       "eraName": "辽",
       "eventCount": 2
+    },
+    {
+      "eraId": "song",
+      "eraName": "宋",
+      "eventCount": 0
+    },
+    {
+      "eraId": "xixia",
+      "eraName": "西夏",
+      "eventCount": 0
+    },
+    {
+      "eraId": "jin-chao",
+      "eraName": "金",
+      "eventCount": 0
+    },
+    {
+      "eraId": "mongol",
+      "eraName": "大蒙古国",
+      "eventCount": 0
     }
   ]
 }

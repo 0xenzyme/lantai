@@ -97,7 +97,15 @@
           "part": "僖公二十八年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "魏犨",
+            "personId": "wei-chou"
+          }
+        ]
+      }
     },
     {
       "id": "advises-xian-mie",
@@ -110,7 +118,15 @@
           "part": "文公七年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "先蔑",
+            "personId": "xian-mie"
+          }
+        ]
+      }
     },
     {
       "id": "defeated-at-bi",
@@ -129,7 +145,15 @@
           "part": "晉世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "晋景公",
+            "personId": "jin-jinggong"
+          }
+        ]
+      }
     },
     {
       "id": "defeats-red-di-at-quliang",
@@ -176,6 +200,20 @@
       "work": "史記",
       "part": "晉世家",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "魏犨",
+      "personId": "wei-chou"
+    },
+    {
+      "text": "先蔑",
+      "personId": "xian-mie"
+    },
+    {
+      "text": "晋景公",
+      "personId": "jin-jinggong"
     }
   ]
 }

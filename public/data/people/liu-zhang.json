@@ -186,7 +186,15 @@
           "part": "蜀书·刘二牧传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘焉",
+            "personId": "liu-yan-yizhou"
+          }
+        ]
+      }
     },
     {
       "id": "zhaoxin-bei",
@@ -228,5 +236,36 @@
       "part": "卷68·汉纪六十",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "刘焉",
+      "personId": "liu-yan-yizhou"
+    },
+    {
+      "text": "张鲁",
+      "personId": "zhang-lu"
+    },
+    {
+      "text": "刘备",
+      "personId": "liu-bei"
+    },
+    {
+      "text": "法正",
+      "personId": "fa-zheng"
+    },
+    {
+      "text": "黄权",
+      "personId": "huang-quan"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "成都",
+        "kind": "place",
+        "id": "chengdu"
+      }
+    ]
+  }
 }

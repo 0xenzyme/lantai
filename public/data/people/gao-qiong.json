@@ -139,7 +139,15 @@
           "part": "卷二百八十九·列传第四十八·高琼",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "潘美",
+            "personId": "pan-mei"
+          }
+        ]
+      }
     },
     {
       "id": "xianping-daiqian-1000",
@@ -201,7 +209,19 @@
           "part": "卷二十五",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "寇准",
+            "personId": "kou-zhun"
+          },
+          {
+            "text": "冯拯",
+            "personId": "feng-zheng"
+          }
+        ]
+      }
     },
     {
       "id": "zhongwu-zushi-1006",
@@ -259,6 +279,24 @@
       "work": "续资治通鉴",
       "part": "卷二十六",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "潘美",
+      "personId": "pan-mei"
+    },
+    {
+      "text": "寇准",
+      "personId": "kou-zhun"
+    },
+    {
+      "text": "冯拯",
+      "personId": "feng-zheng"
+    },
+    {
+      "text": "王钦若",
+      "personId": "wang-qinruo"
     }
   ]
 }

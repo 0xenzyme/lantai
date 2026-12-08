@@ -76,7 +76,16 @@
           "kind": "classic"
         }
       ],
-      "note": "景明二年至寿春东城戍，任城王澄以礼迎之。"
+      "note": "景明二年至寿春东城戍，任城王澄以礼迎之。",
+      "proseLinks": {
+        "note": [
+          {
+            "text": "寿春",
+            "kind": "place",
+            "id": "shouchun"
+          }
+        ]
+      }
     },
     {
       "id": "xiao-baoyin-xizheng",
@@ -114,5 +123,25 @@
       "part": "萧宝夤传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "齐明帝萧鸾",
+      "personId": "xiao-luan"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "徐州",
+        "kind": "place",
+        "id": "xuzhou"
+      },
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      }
+    ]
+  }
 }

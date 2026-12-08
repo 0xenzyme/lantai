@@ -217,7 +217,16 @@
           "part": "卷049·外戚世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          }
+        ]
+      }
     },
     {
       "id": "hao-huanglao",
@@ -231,7 +240,15 @@
           "part": "卷121·儒林列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "辕固生",
+            "personId": "yuan-gusheng"
+          }
+        ]
+      }
     },
     {
       "id": "yi-liangwang",
@@ -245,7 +262,15 @@
           "part": "卷107·魏其武安侯列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "栗太子",
+            "personId": "liu-rong-linjiang"
+          }
+        ]
+      }
     },
     {
       "id": "dou-taihou-beng",
@@ -279,5 +304,36 @@
       "part": "卷121·儒林列传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "梁孝王",
+      "personId": "liu-wu"
+    },
+    {
+      "text": "薄太后",
+      "personId": "bo-ji"
+    },
+    {
+      "text": "窦婴",
+      "personId": "dou-ying"
+    },
+    {
+      "text": "辕固生",
+      "personId": "yuan-gusheng"
+    },
+    {
+      "text": "栗太子",
+      "personId": "liu-rong-linjiang"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      }
+    ]
+  }
 }

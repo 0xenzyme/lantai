@@ -140,7 +140,16 @@
           "part": "卷22·朱景王杜马刘傅坚马列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "邯郸",
+            "kind": "place",
+            "id": "handan"
+          }
+        ]
+      }
     },
     {
       "id": "shizhong-yinghou",
@@ -160,7 +169,16 @@
           "part": "卷10上·皇后纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      }
     },
     {
       "id": "jinu-jiangdong",
@@ -180,7 +198,15 @@
           "part": "卷41·汉纪三十三",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "岑彭",
+            "personId": "cen-peng"
+          }
+        ]
+      }
     },
     {
       "id": "nanji-tianrong",
@@ -200,7 +226,15 @@
           "part": "卷41·汉纪三十三",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "岑彭",
+            "personId": "cen-peng"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -244,5 +278,41 @@
       "part": "卷4",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "刘秀",
+      "personId": "liu-xiu"
+    },
+    {
+      "text": "王霸",
+      "personId": "wang-ba"
+    },
+    {
+      "text": "臧宫",
+      "personId": "zang-gong"
+    },
+    {
+      "text": "岑彭",
+      "personId": "cen-peng"
+    },
+    {
+      "text": "贾复",
+      "personId": "jia-fu-junwen"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "邯郸",
+        "kind": "place",
+        "id": "handan"
+      },
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

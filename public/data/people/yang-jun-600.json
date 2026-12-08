@@ -220,7 +220,15 @@
           "part": "高祖纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "杨素",
+            "personId": "yang-su"
+          }
+        ]
+      }
     },
     {
       "id": "hong-yu-qin-di",
@@ -255,5 +263,32 @@
       "part": "高祖纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "隋文帝",
+      "personId": "yang-jian"
+    },
+    {
+      "text": "独孤皇后",
+      "personId": "dugu-huanghou"
+    },
+    {
+      "text": "庶人秀",
+      "personId": "yang-xiu-618"
+    },
+    {
+      "text": "杨素",
+      "personId": "yang-su"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "扬州",
+        "kind": "place",
+        "id": "yangzhou"
+      }
+    ]
+  }
 }

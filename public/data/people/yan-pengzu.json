@@ -144,7 +144,15 @@
           "part": "卷027",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘向",
+            "personId": "liu-xiang"
+          }
+        ]
+      }
     },
     {
       "id": "yongguang-yi-ba-guomiao",
@@ -165,7 +173,15 @@
           "part": "卷029",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "韦玄成",
+            "personId": "wei-xuan-cheng"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -203,6 +219,16 @@
       "work": "资治通鉴",
       "part": "卷029",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "刘向",
+      "personId": "liu-xiang"
+    },
+    {
+      "text": "韦玄成",
+      "personId": "wei-xuan-cheng"
     }
   ]
 }

@@ -167,11 +167,8 @@
   white-space: nowrap;
 }
 
-.lt-study-footprint-desc {
-  margin: 0;
-  color: var(--lt-ink-secondary);
-  font-size: 13px;
-  line-height: 1.5;
+.lt-study-footprint-start {
+  min-height: 36px;
 }
 
 .lt-study-progress-track {
@@ -325,7 +322,7 @@
 /* ---------- 4. 清空本地书房安全区 ---------- */
 
 .lt-study-danger-zone {
-  border-style: dashed;
+  border-style: solid;
 }
 
 .lt-study-clear-actions {

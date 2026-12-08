@@ -21,6 +21,20 @@
     "western-zhou",
     "spring-autumn"
   ],
+  "proseLinks": {
+    "summary": [
+      {
+        "text": "孔子",
+        "personId": "kong-zi"
+      }
+    ],
+    "role:1": [
+      {
+        "text": "孔子",
+        "personId": "kong-zi"
+      }
+    ]
+  },
   "contractVersion": 1,
   "eraRoles": [
     {
@@ -78,7 +92,28 @@
           "part": "夏商周年表",
           "kind": "modern"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "曲阜",
+            "kind": "place",
+            "id": "qufu"
+          },
+          {
+            "text": "封邦建国",
+            "kind": "concept",
+            "id": "fenfeng-zongfa"
+          }
+        ],
+        "result": [
+          {
+            "text": "封邦建国",
+            "kind": "concept",
+            "id": "fenfeng-zongfa"
+          }
+        ]
+      }
     },
     {
       "id": "kongzi-zu",
@@ -123,7 +158,19 @@
           "part": "孔子卒",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "孔子",
+            "personId": "kong-zi"
+          },
+          {
+            "text": "鲁哀公",
+            "personId": "lu-aigong"
+          }
+        ]
+      }
     }
   ],
   "people": [
@@ -147,6 +194,9 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "spring-autumn"
+      ],
       "roles": [
         "active"
       ]
@@ -179,6 +229,13 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "spring-autumn"
+      ],
+      "aliases": [
+        "颜渊",
+        "子渊"
+      ],
       "roles": [
         "active"
       ]
@@ -214,6 +271,9 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "spring-autumn"
+      ],
       "roles": [
         "event",
         "experience",
@@ -248,6 +308,13 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "spring-autumn",
+        "warring-states"
+      ],
+      "aliases": [
+        "鲁哀公"
+      ],
       "roles": [
         "event",
         "experience"
@@ -293,6 +360,15 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "western-han"
+      ],
+      "aliases": [
+        "司马迁",
+        "太史公",
+        "子长",
+        "司马子长"
+      ],
       "roles": [
         "active"
       ]
@@ -324,6 +400,13 @@
         "birthPlaceId": "qufu",
         "lane": ""
       },
+      "eraIds": [
+        "tang"
+      ],
+      "aliases": [
+        "孔纬",
+        "化文"
+      ],
       "roles": [
         "origin"
       ]
@@ -363,6 +446,15 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "song",
+        "xixia",
+        "jin-chao",
+        "mongol"
+      ],
+      "aliases": [
+        "世杰"
+      ],
       "roles": [
         "active"
       ]
@@ -402,6 +494,14 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "qing"
+      ],
+      "aliases": [
+        "玄烨",
+        "清圣祖",
+        "康熙"
+      ],
       "roles": [
         "active"
       ]
@@ -440,6 +540,14 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "qing"
+      ],
+      "aliases": [
+        "弘历",
+        "清高宗",
+        "乾隆"
+      ],
       "roles": [
         "active"
       ]
@@ -462,6 +570,9 @@
         "birthPlaceId": "qufu",
         "lane": ""
       },
+      "eraIds": [
+        "qing"
+      ],
       "roles": [
         "origin"
       ],
@@ -485,6 +596,9 @@
         "birthPlaceId": "qufu",
         "lane": ""
       },
+      "eraIds": [
+        "qing"
+      ],
       "roles": [
         "origin"
       ]
@@ -496,6 +610,14 @@
   ],
   "collectionRecords": [
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "朱熹",
+            "personId": "zhu-xi"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "rujia-chuancheng",
       "name": "儒家传承",
@@ -641,6 +763,14 @@
       ]
     },
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "荀子",
+            "personId": "xun-zi"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "zhuzi-baijia",
       "name": "诸子百家",
@@ -699,6 +829,46 @@
       "eraId": "spring-autumn",
       "eraName": "春秋",
       "eventCount": 1
+    },
+    {
+      "eraId": "warring-states",
+      "eraName": "战国",
+      "eventCount": 0
+    },
+    {
+      "eraId": "western-han",
+      "eraName": "西汉",
+      "eventCount": 0
+    },
+    {
+      "eraId": "tang",
+      "eraName": "唐",
+      "eventCount": 0
+    },
+    {
+      "eraId": "song",
+      "eraName": "宋",
+      "eventCount": 0
+    },
+    {
+      "eraId": "xixia",
+      "eraName": "西夏",
+      "eventCount": 0
+    },
+    {
+      "eraId": "jin-chao",
+      "eraName": "金",
+      "eventCount": 0
+    },
+    {
+      "eraId": "mongol",
+      "eraName": "大蒙古国",
+      "eventCount": 0
+    },
+    {
+      "eraId": "qing",
+      "eraName": "清",
+      "eventCount": 0
     }
   ]
 }

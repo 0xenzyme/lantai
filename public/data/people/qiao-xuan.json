@@ -116,7 +116,15 @@
           "part": "卷51·桥玄传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "梁冀",
+            "personId": "liang-ji"
+          }
+        ]
+      }
     },
     {
       "id": "duliao-jiangjun",
@@ -152,7 +160,15 @@
           "part": "卷56·汉纪四十八",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "陈球",
+            "personId": "chen-qiu"
+          }
+        ]
+      }
     },
     {
       "id": "taiwei-guanghe",
@@ -173,7 +189,19 @@
           "part": "卷57·汉纪四十九",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "陈球",
+            "personId": "chen-qiu"
+          },
+          {
+            "text": "蔡邕",
+            "personId": "cai-yong"
+          }
+        ]
+      }
     },
     {
       "id": "shaozi-jiezhi",
@@ -193,7 +221,16 @@
           "part": "卷57·汉纪四十九",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -227,5 +264,32 @@
       "part": "卷24",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "梁冀",
+      "personId": "liang-ji"
+    },
+    {
+      "text": "陈球",
+      "personId": "chen-qiu"
+    },
+    {
+      "text": "蔡邕",
+      "personId": "cai-yong"
+    },
+    {
+      "text": "曹操",
+      "personId": "cao-cao"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

@@ -286,7 +286,20 @@
           "part": "孝献帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "董卓",
+            "personId": "dong-zhuo"
+          },
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          }
+        ]
+      }
     },
     {
       "id": "li-jue-donggui",
@@ -320,7 +333,20 @@
           "part": "孝献帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "曹操",
+            "personId": "cao-cao"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      }
     },
     {
       "id": "fu-hou-zhi-nan",
@@ -335,7 +361,15 @@
           "part": "皇后纪第十下",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "曹操",
+            "personId": "cao-cao"
+          }
+        ]
+      }
     },
     {
       "id": "caopi-shou-chan",
@@ -368,5 +402,58 @@
       "part": "皇后纪第十下",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "汉灵帝",
+      "personId": "liu-hong"
+    },
+    {
+      "text": "王美人",
+      "personId": "wang-meiren"
+    },
+    {
+      "text": "何皇后",
+      "personId": "he-hou-ling"
+    },
+    {
+      "text": "董卓",
+      "personId": "dong-zhuo"
+    },
+    {
+      "text": "弘农王",
+      "personId": "liu-bian"
+    },
+    {
+      "text": "王允",
+      "personId": "wang-yun"
+    },
+    {
+      "text": "曹操",
+      "personId": "cao-cao"
+    },
+    {
+      "text": "董承",
+      "personId": "dong-cheng"
+    },
+    {
+      "text": "伏皇后",
+      "personId": "fu-shou"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      },
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang",
+        "occurrence": 1
+      }
+    ]
+  }
 }

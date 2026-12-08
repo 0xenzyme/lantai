@@ -76,7 +76,15 @@
           "part": "十二諸侯年表",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "熊徇",
+            "personId": "xiong-xun"
+          }
+        ]
+      }
     },
     {
       "id": "xiong-e-death",
@@ -95,7 +103,15 @@
           "part": "周紀",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "熊仪",
+            "personId": "xiong-yi"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -113,6 +129,16 @@
       "work": "今本竹書紀年",
       "part": "周紀",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "熊徇",
+      "personId": "xiong-xun"
+    },
+    {
+      "text": "熊仪",
+      "personId": "xiong-yi"
     }
   ]
 }

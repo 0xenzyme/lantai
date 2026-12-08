@@ -72,7 +72,15 @@
           "part": "卷72 董卓传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "韩遂",
+            "personId": "han-sui"
+          }
+        ]
+      }
     },
     {
       "id": "changping-guibing",
@@ -85,7 +93,15 @@
           "part": "卷72 董卓传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "韩遂",
+            "personId": "han-sui"
+          }
+        ]
+      }
     },
     {
       "id": "weiyu-chaozhao",
@@ -118,7 +134,19 @@
           "part": "卷66·汉纪五十八",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "马超",
+            "personId": "ma-chao"
+          },
+          {
+            "text": "韩遂",
+            "personId": "han-sui"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -146,6 +174,12 @@
       "work": "资治通鉴",
       "part": "卷66·汉纪五十八",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "韩遂",
+      "personId": "han-sui"
     }
   ]
 }

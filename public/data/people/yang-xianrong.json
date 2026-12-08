@@ -101,7 +101,15 @@
           "part": "卷031·惠羊皇后",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "成都王颖",
+            "personId": "sima-ying"
+          }
+        ]
+      }
     },
     {
       "id": "yongjia-5-beifup",
@@ -121,7 +129,20 @@
           "part": "卷031·惠羊皇后",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘曜",
+            "personId": "liu-yao"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      }
     },
     {
       "id": "taixing-2-zhao-huanghou",
@@ -151,7 +172,15 @@
           "part": "卷092·晋纪十四·永昌元年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘曜",
+            "personId": "liu-yao"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -165,5 +194,30 @@
       "part": "卷031·惠羊皇后",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "成都王司马颖",
+      "personId": "sima-ying"
+    },
+    {
+      "text": "刘曜",
+      "personId": "liu-yao"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang",
+        "occurrence": 1
+      },
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      }
+    ]
+  }
 }

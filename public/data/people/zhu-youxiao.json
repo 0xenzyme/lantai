@@ -262,7 +262,16 @@
           "part": "熹宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "大清",
+            "kind": "era",
+            "id": "qing"
+          }
+        ]
+      }
     },
     {
       "id": "liujunzi-siyu-yandang-bangshi",
@@ -276,7 +285,19 @@
           "part": "熹宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "杨涟",
+            "personId": "yang-lian"
+          },
+          {
+            "text": "熊廷弼",
+            "personId": "xiong-tingbi"
+          }
+        ]
+      }
     },
     {
       "id": "ningyuan-jiewei",
@@ -291,7 +312,20 @@
           "part": "熹宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "袁崇焕",
+            "personId": "yuan-chonghuan"
+          },
+          {
+            "text": "大清",
+            "kind": "era",
+            "id": "qing"
+          }
+        ]
+      }
     },
     {
       "id": "beng-qianqinggong-chuanwei-youjian",
@@ -329,5 +363,45 @@
       "part": "杨涟传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "朱常洛",
+      "personId": "zhu-changluo"
+    },
+    {
+      "text": "杨涟",
+      "personId": "yang-lian"
+    },
+    {
+      "text": "魏忠贤",
+      "personId": "wei-zhongxian"
+    },
+    {
+      "text": "熊廷弼",
+      "personId": "xiong-tingbi"
+    },
+    {
+      "text": "孙承宗",
+      "personId": "sun-chengzong"
+    },
+    {
+      "text": "袁崇焕",
+      "personId": "yuan-chonghuan"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "大清",
+        "kind": "era",
+        "id": "qing"
+      },
+      {
+        "text": "山海关",
+        "kind": "place",
+        "id": "shanhaiguan"
+      }
+    ]
+  }
 }

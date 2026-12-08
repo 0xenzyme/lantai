@@ -132,7 +132,19 @@
           "part": "卷161·列传第四十八 刘整",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "吕文德",
+            "personId": "lv-wende"
+          },
+          {
+            "text": "向士璧",
+            "personId": "xiang-shibi"
+          }
+        ]
+      }
     },
     {
       "id": "xian-ce-xiangyang",
@@ -146,7 +158,16 @@
           "part": "卷161·列传第四十八 刘整",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "襄阳",
+            "kind": "place",
+            "id": "xiangyang"
+          }
+        ]
+      }
     },
     {
       "id": "xiangyang-zhizhan",
@@ -160,7 +181,20 @@
           "part": "卷161·列传第四十八 刘整",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "阿术",
+            "personId": "a-shu"
+          },
+          {
+            "text": "襄阳",
+            "kind": "place",
+            "id": "xiangyang"
+          }
+        ]
+      }
     },
     {
       "id": "po-fancheng",
@@ -184,5 +218,42 @@
       "part": "卷161·列传第四十八 刘整",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "吕文德",
+      "personId": "lv-wende"
+    },
+    {
+      "text": "向士璧",
+      "personId": "xiang-shibi"
+    },
+    {
+      "text": "阿术",
+      "personId": "a-shu"
+    },
+    {
+      "text": "吕文焕",
+      "personId": "lv-wenhuan"
+    },
+    {
+      "text": "李庭芝",
+      "personId": "li-tingzhi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "临安",
+        "kind": "place",
+        "id": "hangzhou"
+      },
+      {
+        "text": "襄阳",
+        "kind": "place",
+        "id": "xiangyang",
+        "occurrence": 1
+      }
+    ]
+  }
 }

@@ -124,7 +124,15 @@
           "part": "王僧辩传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "侯景",
+            "personId": "hou-jing"
+          }
+        ]
+      }
     },
     {
       "id": "wang-sengbian-zhibian",
@@ -138,7 +146,15 @@
           "part": "王僧辩传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "陈霸先",
+            "personId": "chen-ba-xian"
+          }
+        ]
+      }
     },
     {
       "id": "wang-sengbian-baling",
@@ -153,7 +169,15 @@
           "part": "王僧辩传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "侯景",
+            "personId": "hou-jing"
+          }
+        ]
+      }
     },
     {
       "id": "wang-sengbian-kejing",
@@ -168,7 +192,15 @@
           "part": "王僧辩传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "侯景",
+            "personId": "hou-jing"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -177,5 +209,33 @@
       "part": "王僧辩传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "萧绎",
+      "personId": "xiao-yi"
+    },
+    {
+      "text": "侯景",
+      "personId": "hou-jing"
+    },
+    {
+      "text": "陈霸先",
+      "personId": "chen-ba-xian"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "江陵",
+        "kind": "place",
+        "id": "jiangling"
+      },
+      {
+        "text": "建康",
+        "kind": "place",
+        "id": "nanjing"
+      }
+    ]
+  }
 }

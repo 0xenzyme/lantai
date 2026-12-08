@@ -214,7 +214,15 @@
           "part": "卷506·畴人一·杜知耕",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "利玛窦",
+            "personId": "li-madou"
+          }
+        ]
+      }
     }
   ],
   "experiences": [
@@ -332,5 +340,24 @@
       "part": "熊廷弼传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "利玛窦",
+      "personId": "li-madou"
+    },
+    {
+      "text": "温体仁",
+      "personId": "wen-tiren"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "上海",
+        "kind": "place",
+        "id": "shanghai"
+      }
+    ]
+  }
 }

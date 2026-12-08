@@ -142,7 +142,15 @@
           "part": "哥舒翰传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王忠嗣",
+            "personId": "wang-zhong-si"
+          }
+        ]
+      }
     },
     {
       "id": "shibaocheng-zhizhan",
@@ -172,7 +180,19 @@
           "part": "哥舒翰传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "杨国忠",
+            "personId": "yang-guo-zhong"
+          },
+          {
+            "text": "安禄山",
+            "personId": "an-lu-shan"
+          }
+        ]
+      }
     },
     {
       "id": "anshi-zhiluan",
@@ -186,7 +206,29 @@
           "part": "哥舒翰传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "高仙芝",
+            "personId": "gao-xian-zhi"
+          },
+          {
+            "text": "杨国忠",
+            "personId": "yang-guo-zhong"
+          },
+          {
+            "text": "潼关",
+            "kind": "place",
+            "id": "tongguan"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -205,5 +247,56 @@
       "part": "卷二百一十五至二百一十八、二百二十",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "王忠嗣",
+      "personId": "wang-zhong-si"
+    },
+    {
+      "text": "安禄山",
+      "personId": "an-lu-shan"
+    },
+    {
+      "text": "杨国忠",
+      "personId": "yang-guo-zhong"
+    },
+    {
+      "text": "高仙芝",
+      "personId": "gao-xian-zhi"
+    },
+    {
+      "text": "郭子仪",
+      "personId": "guo-zi-yi"
+    },
+    {
+      "text": "李光弼",
+      "personId": "li-guang-bi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan",
+        "occurrence": 1
+      },
+      {
+        "text": "安史之乱",
+        "kind": "event",
+        "id": "anshi-zhiluan"
+      },
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      },
+      {
+        "text": "潼关",
+        "kind": "place",
+        "id": "tongguan"
+      }
+    ]
+  }
 }

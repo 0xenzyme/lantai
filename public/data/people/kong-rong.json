@@ -226,7 +226,15 @@
           "part": "卷42·李德林传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "祢衡",
+            "personId": "mi-heng"
+          }
+        ]
+      }
     }
   ],
   "experiences": [
@@ -249,7 +257,15 @@
           "part": "卷56·汉纪四十八",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "张俭",
+            "personId": "zhang-jian"
+          }
+        ]
+      }
     },
     {
       "id": "bei-hai-xiang",
@@ -263,7 +279,15 @@
           "part": "卷70·郑孔荀列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "郑玄",
+            "personId": "zheng-xuan"
+          }
+        ]
+      }
     },
     {
       "id": "yuantan-po-cheng",
@@ -319,7 +343,19 @@
           "part": "卷65·汉纪五十七",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "曹操",
+            "personId": "cao-cao"
+          },
+          {
+            "text": "祢衡",
+            "personId": "mi-heng"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -357,6 +393,32 @@
       "work": "隋书",
       "part": "卷35·经籍志",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "张俭",
+      "personId": "zhang-jian"
+    },
+    {
+      "text": "何进",
+      "personId": "he-jin"
+    },
+    {
+      "text": "董卓",
+      "personId": "dong-zhuo"
+    },
+    {
+      "text": "郑玄",
+      "personId": "zheng-xuan"
+    },
+    {
+      "text": "蔡邕",
+      "personId": "cai-yong"
+    },
+    {
+      "text": "祢衡",
+      "personId": "mi-heng"
     }
   ]
 }

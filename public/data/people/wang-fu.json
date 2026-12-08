@@ -189,7 +189,19 @@
           "part": "卷四百七十·列传第二百二十九·佞幸·王黼",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "蔡京",
+            "personId": "cai-jing"
+          },
+          {
+            "text": "何执中",
+            "personId": "he-zhizhong"
+          }
+        ]
+      }
     },
     {
       "id": "xuanhe-shaozai",
@@ -209,7 +221,20 @@
           "part": "卷二十二·本纪第二十二·徽宗四",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "蔡京",
+            "personId": "cai-jing"
+          },
+          {
+            "text": "宋朝",
+            "kind": "era",
+            "id": "song"
+          }
+        ]
+      }
     },
     {
       "id": "fangla-nigao",
@@ -229,7 +254,15 @@
           "part": "卷二十二·本纪第二十二·徽宗四",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "童贯",
+            "personId": "tong-guan"
+          }
+        ]
+      }
     },
     {
       "id": "fuyanyun-jingkai",
@@ -274,7 +307,15 @@
           "part": "卷九十五至卷九十六",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李纲",
+            "personId": "li-gang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -303,5 +344,45 @@
       "part": "卷九十五至卷九十六",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "何执中",
+      "personId": "he-zhizhong"
+    },
+    {
+      "text": "蔡京",
+      "personId": "cai-jing"
+    },
+    {
+      "text": "郑居中",
+      "personId": "zheng-juzhong"
+    },
+    {
+      "text": "方腊",
+      "personId": "fang-la"
+    },
+    {
+      "text": "童贯",
+      "personId": "tong-guan"
+    },
+    {
+      "text": "李纲",
+      "personId": "li-gang"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "东汉",
+        "kind": "era",
+        "id": "eastern-han"
+      },
+      {
+        "text": "宋朝",
+        "kind": "era",
+        "id": "song"
+      }
+    ]
+  }
 }

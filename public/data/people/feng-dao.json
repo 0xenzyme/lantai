@@ -259,7 +259,15 @@
           "part": "卷281·后晋纪·天福二年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "石敬瑭",
+            "personId": "shi-jingtang"
+          }
+        ]
+      }
     },
     {
       "id": "zhou-zhong-shu",
@@ -273,7 +281,20 @@
           "part": "卷126·周书·冯道传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "郭威",
+            "personId": "guo-wei"
+          },
+          {
+            "text": "郭威建周",
+            "kind": "event",
+            "id": "guo-wei-jian-zhou"
+          }
+        ]
+      }
     },
     {
       "id": "shan-ling",
@@ -288,7 +309,19 @@
           "part": "卷126·周书·冯道传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "柴荣",
+            "personId": "chai-rong"
+          },
+          {
+            "text": "郭威",
+            "personId": "guo-wei"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -307,5 +340,61 @@
       "part": "卷291·后周纪·广顺三年",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "刘守光",
+      "personId": "liu-shou-guang"
+    },
+    {
+      "text": "李存勖",
+      "personId": "li-cunxu"
+    },
+    {
+      "text": "李嗣源",
+      "personId": "li-siyuan"
+    },
+    {
+      "text": "石敬瑭",
+      "personId": "shi-jingtang"
+    },
+    {
+      "text": "刘昫",
+      "personId": "liu-xu"
+    },
+    {
+      "text": "石重贵",
+      "personId": "shi-chonggui"
+    },
+    {
+      "text": "耶律德光",
+      "personId": "yelv-deguang"
+    },
+    {
+      "text": "刘知远",
+      "personId": "liu-zhiyuan"
+    },
+    {
+      "text": "郭威",
+      "personId": "guo-wei"
+    },
+    {
+      "text": "柴荣",
+      "personId": "chai-rong"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "国子监",
+        "kind": "concept",
+        "id": "shuyuan-taixue"
+      },
+      {
+        "text": "后周建立",
+        "kind": "event",
+        "id": "houzhou-jianli"
+      }
+    ]
+  }
 }

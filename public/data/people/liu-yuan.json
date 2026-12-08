@@ -132,7 +132,21 @@
           "part": "卷101·载记第一·刘元海载记",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "八王之乱",
+            "kind": "event",
+            "id": "baxia-zhiluan"
+          },
+          {
+            "text": "十六国",
+            "kind": "era",
+            "id": "shiliuguo"
+          }
+        ]
+      }
     },
     {
       "id": "cheng-di-yongfeng",
@@ -192,7 +206,21 @@
           "part": "卷101·载记第一·刘元海载记",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘曜",
+            "personId": "liu-yao"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang",
+            "occurrence": 1
+          }
+        ]
+      }
     },
     {
       "id": "qinji-tuogu-er-zu",
@@ -221,5 +249,36 @@
       "part": "刘元海载记",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "成都王颖",
+      "personId": "sima-ying"
+    },
+    {
+      "text": "刘曜",
+      "personId": "liu-yao"
+    },
+    {
+      "text": "王弥",
+      "personId": "wang-mi"
+    },
+    {
+      "text": "石勒",
+      "personId": "shi-le"
+    },
+    {
+      "text": "刘聪",
+      "personId": "liu-cong"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

@@ -132,6 +132,31 @@ test('study-store: 收藏增删、排序、去重与 500 条上限保护', () =>
   assert.equal(new Set(migrated.bookmarks.map((b) => `${b.kind}:${b.id}`)).size, 500);
 });
 
+test('study-store: 合并超过容量时保留已存收藏，导入的书签指向本站篇目', () => {
+  const storage = createMemoryStorage();
+  toggleBookmark({ kind: 'person', id: 'su-shi', title: '苏轼', href: '/people/su-shi' }, storage);
+  const before = storage.getItem(STUDY_STORAGE_KEY);
+  const bookmarks = Array.from({ length: 500 }, (_, i) => ({
+    kind: 'person',
+    id: `person-${i}`,
+    title: `人物 ${i}`,
+    href: `/people/person-${i}`,
+  }));
+  const backup = JSON.stringify({ version: 1, state: { bookmarks } });
+  assert.equal(importStudyBackup(backup, 'merge', storage).ok, false);
+  assert.equal(storage.getItem(STUDY_STORAGE_KEY), before);
+  const restored = migrateStudyState({ bookmarks: [{ ...bookmarks[0], href: 'https://example.org/unrelated' }] });
+  assert.equal(restored.bookmarks[0].href, '/people/person-0');
+  const full = createMemoryStorage();
+  assert.ok(importStudyBackup(backup, 'merge', full).ok);
+  assert.throws(
+    () => toggleBookmark({ kind: 'person', id: 'extra', title: '新收藏', href: '/people/extra' }, full),
+    RangeError,
+  );
+  assert.equal(loadStudyState(full).bookmarks.length, 500);
+  assert.ok(isBookmarked('person', 'person-0', full));
+});
+
 test('study-store: 对比保存、同组合覆盖、最多 8 人截断与足迹幂等追加', () => {
   const storage = createMemoryStorage();
 
@@ -206,6 +231,7 @@ test('study-store: JSON 备份导出、merge/replace 导入与非法结构防御
   if (merged.ok) {
     assert.equal(merged.addedBookmarks, 1);
     assert.equal(merged.addedComparisons, 1);
+    assert.equal(merged.addedFootprints, 1);
     assert.equal(merged.state.bookmarks.length, 2);
     assert.deepEqual(merged.state.footprints.eras, ['tang', 'song']);
   }

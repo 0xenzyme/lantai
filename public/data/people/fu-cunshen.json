@@ -93,7 +93,15 @@
           "part": "卷56·唐书三十二·符存审传·柏乡至下博",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李存勖",
+            "personId": "li-cunxu"
+          }
+        ]
+      }
     },
     {
       "id": "holds-old-yuancheng",
@@ -133,7 +141,15 @@
           "part": "卷270·后梁纪五·贞明五年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "周德威",
+            "personId": "zhou-dewei"
+          }
+        ]
+      }
     },
     {
       "id": "is-sent-to-youzhou",
@@ -148,7 +164,15 @@
           "part": "卷272·后唐纪一·同光元年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "郭崇韬",
+            "personId": "guo-chongtao"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -166,6 +190,20 @@
       "work": "新五代史",
       "part": "卷25·唐臣传第十三·符存审",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "李存勖",
+      "personId": "li-cunxu"
+    },
+    {
+      "text": "周德威",
+      "personId": "zhou-dewei"
+    },
+    {
+      "text": "郭崇韬",
+      "personId": "guo-chongtao"
     }
   ]
 }

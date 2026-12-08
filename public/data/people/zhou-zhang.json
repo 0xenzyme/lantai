@@ -129,7 +129,15 @@
           "part": "卷4 孝和孝殇帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "窦宪",
+            "personId": "dou-xian"
+          }
+        ]
+      }
     },
     {
       "id": "yanping-guangluxun",
@@ -143,7 +151,15 @@
           "part": "卷33 朱冯虞郑周列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "邓太后",
+            "personId": "deng-sui"
+          }
+        ]
+      }
     },
     {
       "id": "yongchu-bai-sikong",
@@ -169,7 +185,15 @@
           "part": "卷049·汉纪四十一",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "蔡伦",
+            "personId": "cai-lun"
+          }
+        ]
+      }
     },
     {
       "id": "mou-feili-zisha",
@@ -200,7 +224,19 @@
           "part": "卷049·汉纪四十一",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "邓骘",
+            "personId": "deng-zhi-121"
+          },
+          {
+            "text": "蔡伦",
+            "personId": "cai-lun"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -233,6 +269,24 @@
       "work": "後漢紀",
       "part": "卷16",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "窦宪",
+      "personId": "dou-xian"
+    },
+    {
+      "text": "邓太后",
+      "personId": "deng-sui"
+    },
+    {
+      "text": "蔡伦",
+      "personId": "cai-lun"
+    },
+    {
+      "text": "邓骘",
+      "personId": "deng-zhi-121"
     }
   ]
 }

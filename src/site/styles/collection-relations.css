@@ -1,0 +1,124 @@
+.lt-collection-find {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  margin: 16px 0 10px;
+}
+.lt-collection-find label {
+  font-weight: 650;
+}
+.lt-collection-find input {
+  min-width: 8rem;
+  width: 15rem;
+  max-width: 100%;
+  min-height: 44px;
+  padding: 8px 12px;
+  border: 1px solid var(--lt-border);
+  border-radius: 7px;
+  color: var(--lt-ink);
+  background: var(--lt-surface);
+  font: inherit;
+}
+.lt-collection-find + .lt-relation-members {
+  margin: 0 0 16px;
+}
+.lt-relation-members small {
+  color: var(--lt-ink-secondary);
+}
+[data-collection-relations] [hidden] {
+  display: none;
+}
+[data-collection-relations] .lt-relation-graph {
+  overflow: auto;
+  max-height: min(68vh, 740px);
+  overscroll-behavior-x: contain;
+  margin: 16px 0;
+  border-radius: 4px;
+}
+[data-collection-relations] .lt-relation-graph svg {
+  width: max(100%, var(--collection-graph-width));
+  height: var(--collection-graph-height);
+}
+.lt-relation-node[role='button'],
+.lt-relation-edge[role='button'] {
+  -webkit-tap-highlight-color: transparent;
+  cursor: pointer;
+  outline: none;
+}
+.lt-relation-edge .lt-collection-stroke {
+  pointer-events: none;
+}
+.lt-relation-edge line.lt-collection-hit,
+.lt-relation-edge.is-selected line.lt-collection-hit {
+  stroke: transparent;
+  stroke-width: 24px;
+  pointer-events: stroke;
+}
+.lt-relation-edge:is(:hover, :focus-visible, [aria-pressed='true']) .lt-collection-stroke {
+  stroke: var(--lt-link);
+  stroke-width: 4px;
+}
+.lt-relation-endpoints .is-located {
+  background: var(--lt-surface-sunken);
+  color: var(--lt-link);
+  font-weight: 750;
+  text-decoration-thickness: 2px;
+}
+#collection-edge-note article {
+  margin: 0 0 16px;
+  padding: 12px 16px;
+  border-inline-start: 3px solid var(--lt-link);
+  background: var(--lt-surface-sunken);
+}
+#collection-edge-note p {
+  margin: 4px 0;
+}
+#collection-edge-note small {
+  color: var(--lt-ink-secondary);
+}
+#collection-edge-note .lt-data {
+  margin-inline-start: 8px;
+}
+@media (max-width: 767px) {
+  .lt-collection-find label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+  .lt-collection-find input {
+    flex: 1;
+  }
+}
+[data-collection-relations] .lt-relation-node rect {
+  fill: var(--lt-paper);
+  stroke: var(--lt-bronze-text);
+  stroke-width: 1.5px;
+}
+[data-collection-relations] .lt-relation-node[data-person-role='related'] rect {
+  stroke-dasharray: 4 3;
+}
+[data-collection-relations] .lt-relation-node.is-selected rect {
+  fill: var(--lt-accent);
+  stroke: var(--lt-accent);
+  stroke-width: 3px;
+}
+[data-collection-relations] .lt-relation-node.is-selected text {
+  fill: var(--lt-on-accent);
+}
+[data-collection-relations] .lt-relation-node:hover rect {
+  stroke-width: 3px;
+}
+[data-collection-relations] svg [role='button']:focus-visible {
+  outline: none;
+}
+[data-collection-relations] .lt-relation-node:focus-visible rect,
+[data-collection-relations] .lt-relation-edge:focus-visible .lt-collection-stroke {
+  stroke: var(--lt-focus);
+  stroke-width: 4px;
+}
+[data-collection-relations] .lt-collection-relation-list > li {
+  padding: 16px 20px;
+}

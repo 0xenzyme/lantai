@@ -188,7 +188,15 @@
           "part": "卷七十一",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "曹休",
+            "personId": "cao-xiu"
+          }
+        ]
+      }
     },
     {
       "id": "ba-yi",
@@ -343,5 +351,40 @@
       "part": "卷七十五",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "崔琰",
+      "personId": "cui-yan"
+    },
+    {
+      "text": "卢毓",
+      "personId": "lu-yu"
+    },
+    {
+      "text": "曹休",
+      "personId": "cao-xiu"
+    },
+    {
+      "text": "曹爽",
+      "personId": "cao-shuang"
+    },
+    {
+      "text": "全琮",
+      "personId": "quan-cong"
+    },
+    {
+      "text": "王凌",
+      "personId": "wang-ling"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "荥阳",
+        "kind": "place",
+        "id": "xingyang"
+      }
+    ]
+  }
 }

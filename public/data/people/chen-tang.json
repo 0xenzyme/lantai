@@ -172,7 +172,16 @@
           "part": "卷070·傅常郑甘陈段传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          }
+        ]
+      }
     },
     {
       "id": "qiu-shi-waiguo",
@@ -186,7 +195,15 @@
           "part": "卷070·傅常郑甘陈段传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "甘延寿",
+            "personId": "gan-yanshou"
+          }
+        ]
+      }
     },
     {
       "id": "jiaozhi-fabing",
@@ -232,7 +249,27 @@
           "part": "卷070·傅常郑甘陈段传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "匡衡",
+            "personId": "kuang-heng"
+          },
+          {
+            "text": "安远侯",
+            "personId": "zheng-ji"
+          },
+          {
+            "text": "义成侯",
+            "personId": "gan-yanshou"
+          },
+          {
+            "text": "王凤",
+            "personId": "wang-feng"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -246,5 +283,32 @@
       "part": "卷009·元帝纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "甘延寿",
+      "personId": "gan-yanshou"
+    },
+    {
+      "text": "郑吉",
+      "personId": "zheng-ji"
+    },
+    {
+      "text": "匡衡",
+      "personId": "kuang-heng"
+    },
+    {
+      "text": "王凤",
+      "personId": "wang-feng"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      }
+    ]
+  }
 }

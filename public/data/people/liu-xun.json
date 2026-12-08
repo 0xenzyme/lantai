@@ -511,7 +511,19 @@
           "part": "卷008·宣帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "史良娣",
+            "personId": "shi-liangdi"
+          },
+          {
+            "text": "丙吉",
+            "personId": "bing-ji"
+          }
+        ]
+      }
     },
     {
       "id": "yingli",
@@ -525,7 +537,20 @@
           "part": "卷008·宣帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "霍光",
+            "personId": "huo-guang"
+          },
+          {
+            "text": "霍光废昌邑王",
+            "kind": "event",
+            "id": "huoguang-fei-changyiwang"
+          }
+        ]
+      }
     },
     {
       "id": "qinzheng",
@@ -540,7 +565,15 @@
           "part": "卷008·宣帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "霍光",
+            "personId": "huo-guang"
+          }
+        ]
+      }
     },
     {
       "id": "huoshi-zhumie",
@@ -555,7 +588,19 @@
           "part": "卷008·宣帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "霍禹",
+            "personId": "huo-yu"
+          },
+          {
+            "text": "霍皇后",
+            "personId": "huo-cheng-jun"
+          }
+        ]
+      }
     },
     {
       "id": "huhanxie-laichao",
@@ -569,7 +614,16 @@
           "part": "卷008·宣帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "呼韩邪单于来朝",
+            "kind": "event",
+            "id": "huhanxie-laichao"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -588,5 +642,40 @@
       "part": "卷054·李广苏建传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "戾太子",
+      "personId": "liu-ju"
+    },
+    {
+      "text": "史良娣",
+      "personId": "shi-liangdi"
+    },
+    {
+      "text": "丙吉",
+      "personId": "bing-ji"
+    },
+    {
+      "text": "霍光",
+      "personId": "huo-guang"
+    },
+    {
+      "text": "霍禹",
+      "personId": "huo-yu"
+    },
+    {
+      "text": "郑吉",
+      "personId": "zheng-ji"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "呼韩邪单于来朝",
+        "kind": "event",
+        "id": "huhanxie-laichao"
+      }
+    ]
+  }
 }

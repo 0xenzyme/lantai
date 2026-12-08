@@ -159,7 +159,15 @@
           "part": "卷110·匈奴列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "赵王遂",
+            "personId": "liu-sui-zhao"
+          }
+        ]
+      }
     },
     {
       "id": "mayi",
@@ -174,7 +182,15 @@
           "part": "卷110·匈奴列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王恢",
+            "personId": "wang-hui"
+          }
+        ]
+      }
     },
     {
       "id": "siguang",
@@ -189,7 +205,16 @@
           "part": "卷110·匈奴列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "代郡",
+            "kind": "place",
+            "id": "daijun"
+          }
+        ]
+      }
     },
     {
       "id": "si",
@@ -218,5 +243,24 @@
       "part": "卷094上·匈奴传上",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "赵王遂",
+      "personId": "liu-sui-zhao"
+    },
+    {
+      "text": "王恢",
+      "personId": "wang-hui"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "代郡",
+        "kind": "place",
+        "id": "daijun"
+      }
+    ]
+  }
 }

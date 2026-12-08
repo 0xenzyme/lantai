@@ -95,7 +95,15 @@
           "part": "卷270·后梁纪·贞明四年五月、六月·光天继位",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王建",
+            "personId": "wang-jian-918"
+          }
+        ]
+      }
     },
     {
       "id": "adopts-qiande",
@@ -135,7 +143,15 @@
           "part": "卷274·后唐纪·同光三年·前蜀出降",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "郭崇韬",
+            "personId": "guo-chongtao"
+          }
+        ]
+      }
     },
     {
       "id": "killed-at-qinchuan",
@@ -160,7 +176,20 @@
           "part": "卷63·前蜀世家·同光四年秦川驿",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李存勖",
+            "personId": "li-cunxu"
+          },
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -189,5 +218,33 @@
       "part": "卷274·后唐纪·同光三年·前蜀出降",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "前蜀高祖",
+      "personId": "wang-jian-918"
+    },
+    {
+      "text": "李存勖",
+      "personId": "li-cunxu"
+    },
+    {
+      "text": "郭崇韬",
+      "personId": "guo-chongtao"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "成都",
+        "kind": "place",
+        "id": "chengdu"
+      },
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

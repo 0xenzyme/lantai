@@ -101,7 +101,15 @@
           "part": "文苑七",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "欧阳修",
+            "personId": "ou-yangxiu"
+          }
+        ]
+      }
     },
     {
       "id": "ren-xiao-xue-san-lun",
@@ -200,5 +208,20 @@
       "part": "钦宗纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "欧阳修",
+      "personId": "ou-yangxiu"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "宋朝",
+        "kind": "era",
+        "id": "song"
+      }
+    ]
+  }
 }

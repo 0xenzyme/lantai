@@ -140,7 +140,32 @@
           "part": "卷39 汉纪三十一",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "彭宠",
+            "personId": "peng-chong"
+          },
+          {
+            "text": "盖延",
+            "personId": "ge-yan"
+          },
+          {
+            "text": "吴汉",
+            "personId": "wu-han"
+          },
+          {
+            "text": "寇恂",
+            "personId": "kou-xun"
+          },
+          {
+            "text": "邯郸",
+            "kind": "place",
+            "id": "handan"
+          }
+        ]
+      }
     },
     {
       "id": "chifu-bai-dasikong",
@@ -198,7 +223,15 @@
           "part": "卷22·朱景王杜马刘傅坚马列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "杜茂",
+            "personId": "du-mao"
+          }
+        ]
+      }
     },
     {
       "id": "quhui-bu-cheng-qian-jinan",
@@ -214,7 +247,16 @@
           "part": "卷22·朱景王杜马刘傅坚马列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -233,5 +275,41 @@
       "part": "卷40 汉纪三十二",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "彭宠",
+      "personId": "peng-chong"
+    },
+    {
+      "text": "吴汉",
+      "personId": "wu-han"
+    },
+    {
+      "text": "盖延",
+      "personId": "ge-yan"
+    },
+    {
+      "text": "寇恂",
+      "personId": "kou-xun"
+    },
+    {
+      "text": "杜茂",
+      "personId": "du-mao"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "邯郸",
+        "kind": "place",
+        "id": "handan"
+      },
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

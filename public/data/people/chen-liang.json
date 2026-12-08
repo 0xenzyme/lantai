@@ -138,7 +138,16 @@
           "part": "卷四百三十六·陈亮传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "临安",
+            "kind": "place",
+            "id": "hangzhou"
+          }
+        ]
+      }
     },
     {
       "id": "chen-liang-bianxue",
@@ -168,7 +177,15 @@
           "part": "卷四百三十六·陈亮传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "辛弃疾",
+            "personId": "xin-qiji"
+          }
+        ]
+      }
     },
     {
       "id": "chen-liang-zhuangyuan",
@@ -183,7 +200,16 @@
           "part": "卷四百三十六·陈亮传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "建康",
+            "kind": "place",
+            "id": "nanjing"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -202,5 +228,39 @@
       "part": "卷一百四十四至卷一百五十三",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "朱熹",
+      "personId": "zhu-xi"
+    },
+    {
+      "text": "叶适",
+      "personId": "ye-shi"
+    },
+    {
+      "text": "辛弃疾",
+      "personId": "xin-qiji"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "建康",
+        "kind": "place",
+        "id": "nanjing"
+      },
+      {
+        "text": "程朱理学",
+        "kind": "concept",
+        "id": "lixue-xinxue"
+      },
+      {
+        "text": "临安",
+        "kind": "place",
+        "id": "hangzhou",
+        "occurrence": 1
+      }
+    ]
+  }
 }

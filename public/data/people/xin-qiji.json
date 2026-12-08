@@ -183,7 +183,15 @@
           "part": "卷四百零一·辛弃疾传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "陈亮",
+            "personId": "chen-liang"
+          }
+        ]
+      }
     },
     {
       "id": "yongyule-jingkoubeiguting",
@@ -198,7 +206,16 @@
           "part": "卷四百零一·辛弃疾传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "镇江",
+            "kind": "place",
+            "id": "zhenjiang"
+          }
+        ]
+      }
     },
     {
       "id": "jiaxuan-changduanju",
@@ -231,7 +248,16 @@
           "part": "卷四百零一·辛弃疾传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "建康",
+            "kind": "place",
+            "id": "nanjing"
+          }
+        ]
+      }
     },
     {
       "id": "meiqin-shilun",
@@ -246,7 +272,16 @@
           "part": "卷四百零一·辛弃疾传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "隆兴和议",
+            "kind": "event",
+            "id": "longxing-heyi"
+          }
+        ]
+      }
     },
     {
       "id": "chuangjian-feihujun",
@@ -276,7 +311,23 @@
           "part": "卷四百零一·辛弃疾传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "陈亮",
+            "personId": "chen-liang"
+          },
+          {
+            "text": "朱熹",
+            "personId": "zhu-xi"
+          },
+          {
+            "text": "陆游",
+            "personId": "lu-you"
+          }
+        ]
+      }
     },
     {
       "id": "zhenjiang-hongshi",
@@ -291,7 +342,20 @@
           "part": "卷四百零一·辛弃疾传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "韩侂胄",
+            "personId": "han-tuozhou"
+          },
+          {
+            "text": "镇江",
+            "kind": "place",
+            "id": "zhenjiang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -305,5 +369,63 @@
       "part": "卷三十八·本纪第三十八·宁宗二",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "陈亮",
+      "personId": "chen-liang"
+    },
+    {
+      "text": "朱熹",
+      "personId": "zhu-xi"
+    },
+    {
+      "text": "陆游",
+      "personId": "lu-you"
+    },
+    {
+      "text": "韩侂胄",
+      "personId": "han-tuozhou"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "济南",
+        "kind": "place",
+        "id": "jinan"
+      },
+      {
+        "text": "建康",
+        "kind": "place",
+        "id": "nanjing"
+      },
+      {
+        "text": "宋朝",
+        "kind": "era",
+        "id": "song"
+      },
+      {
+        "text": "隆兴和议",
+        "kind": "event",
+        "id": "longxing-heyi"
+      },
+      {
+        "text": "长沙",
+        "kind": "place",
+        "id": "changsha"
+      },
+      {
+        "text": "绍兴",
+        "kind": "place",
+        "id": "shaoxing",
+        "occurrence": 1
+      },
+      {
+        "text": "镇江",
+        "kind": "place",
+        "id": "zhenjiang"
+      }
+    ]
+  }
 }

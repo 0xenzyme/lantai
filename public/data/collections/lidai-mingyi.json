@@ -1,4 +1,42 @@
 {
+  "proseLinks": {
+    "body": [
+      {
+        "text": "扁鹊",
+        "personId": "bian-que"
+      },
+      {
+        "text": "华佗",
+        "personId": "hua-tuo"
+      },
+      {
+        "text": "皇甫谧",
+        "personId": "huangfu-mi"
+      },
+      {
+        "text": "葛洪",
+        "personId": "ge-hong"
+      },
+      {
+        "text": "孙思邈",
+        "personId": "sun-si-miao"
+      },
+      {
+        "text": "李时珍",
+        "personId": "li-shi-zhen"
+      }
+    ],
+    "summary": [
+      {
+        "text": "扁鹊",
+        "personId": "bian-que"
+      },
+      {
+        "text": "李时珍",
+        "personId": "li-shi-zhen"
+      }
+    ]
+  },
   "id": "lidai-mingyi",
   "status": "published",
   "name": "历代名医",
@@ -119,7 +157,25 @@
         "luoyang",
         "xianyang"
       ],
-      "lane": ""
+      "lane": "",
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "邯郸",
+            "kind": "place",
+            "id": "handan"
+          },
+          {
+            "text": "咸阳",
+            "kind": "place",
+            "id": "xianyang"
+          }
+        ]
+      },
+      "aliases": [
+        "扁鹊",
+        "秦越人"
+      ]
     },
     {
       "id": "hua-tuo",
@@ -144,7 +200,17 @@
         "han"
       ],
       "gender": "unknown",
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "曹操",
+          "personId": "cao-cao"
+        }
+      ],
+      "aliases": [
+        "华佗",
+        "华元化"
+      ]
     },
     {
       "id": "huangfu-mi",
@@ -159,7 +225,17 @@
         "jin"
       ],
       "gender": "male",
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "晋武帝",
+          "personId": "sima-yan"
+        },
+        {
+          "text": "刘毅",
+          "personId": "liu-yi"
+        }
+      ]
     },
     {
       "id": "ge-hong",
@@ -183,7 +259,21 @@
         "jin"
       ],
       "gender": "male",
-      "lane": ""
+      "lane": "",
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      },
+      "aliases": [
+        "葛洪",
+        "葛稚川",
+        "抱朴子"
+      ]
     },
     {
       "id": "sun-si-miao",
@@ -206,7 +296,12 @@
         "tang"
       ],
       "gender": "male",
-      "lane": ""
+      "lane": "",
+      "aliases": [
+        "孙思邈",
+        "孙真人",
+        "药王"
+      ]
     },
     {
       "id": "li-shi-zhen",
@@ -232,7 +327,10 @@
         "ming"
       ],
       "gender": "male",
-      "lane": ""
+      "lane": "",
+      "aliases": [
+        "东璧"
+      ]
     }
   ],
   "resolvedRelations": [],

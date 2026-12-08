@@ -295,7 +295,15 @@
           "part": "卷19下·本纪第十九下 僖宗",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "朱温",
+            "personId": "zhu-wen"
+          }
+        ]
+      }
     },
     {
       "id": "beng-wudedian",
@@ -374,5 +382,57 @@
       "part": "卷175·列传第一百二十五",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "黄巢",
+      "personId": "huang-chao"
+    },
+    {
+      "text": "裴澈",
+      "personId": "pei-che"
+    },
+    {
+      "text": "萧遘",
+      "personId": "xiao-gou"
+    },
+    {
+      "text": "郑畋",
+      "personId": "zheng-tian"
+    },
+    {
+      "text": "王铎",
+      "personId": "wang-duo"
+    },
+    {
+      "text": "王重荣",
+      "personId": "wang-zhongrong"
+    },
+    {
+      "text": "朱温",
+      "personId": "zhu-wen"
+    },
+    {
+      "text": "李克用",
+      "personId": "li-ke-yong"
+    },
+    {
+      "text": "杜让能",
+      "personId": "du-rangneng"
+    },
+    {
+      "text": "孔纬",
+      "personId": "kong-wei"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "潼关",
+        "kind": "place",
+        "id": "tongguan",
+        "occurrence": 1
+      }
+    ]
+  }
 }

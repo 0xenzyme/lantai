@@ -202,7 +202,19 @@
           "part": "卷095·樊郦滕灌列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "项羽",
+            "personId": "xiang-yu"
+          },
+          {
+            "text": "范增",
+            "personId": "fan-zeng"
+          }
+        ]
+      }
     },
     {
       "id": "feng-wuyang",
@@ -217,7 +229,27 @@
           "part": "卷095·樊郦滕灌列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "项籍",
+            "personId": "xiang-yu"
+          },
+          {
+            "text": "燕王臧荼",
+            "personId": "zang-tu"
+          },
+          {
+            "text": "韩信",
+            "personId": "han-xin"
+          },
+          {
+            "text": "陈豨",
+            "personId": "chen-xi"
+          }
+        ]
+      }
     },
     {
       "id": "pai-ta-jian",
@@ -247,7 +279,15 @@
           "part": "卷095·樊郦滕灌列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "陈平",
+            "personId": "chen-ping"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -261,5 +301,44 @@
       "part": "卷041·樊郦滕灌傅靳周传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "项羽",
+      "personId": "xiang-yu"
+    },
+    {
+      "text": "范增",
+      "personId": "fan-zeng"
+    },
+    {
+      "text": "张良",
+      "personId": "zhang-liang"
+    },
+    {
+      "text": "燕王臧荼",
+      "personId": "zang-tu"
+    },
+    {
+      "text": "韩信",
+      "personId": "han-xin"
+    },
+    {
+      "text": "陈豨",
+      "personId": "chen-xi"
+    },
+    {
+      "text": "陈平",
+      "personId": "chen-ping"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "汉中",
+        "kind": "place",
+        "id": "hanzhong"
+      }
+    ]
+  }
 }

@@ -69,7 +69,27 @@
           "work": "资治通鉴",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "樗里疾",
+            "personId": "chuli-zi"
+          },
+          {
+            "text": "函谷关",
+            "kind": "place",
+            "id": "hanguguan"
+          }
+        ],
+        "result": [
+          {
+            "text": "函谷关",
+            "kind": "place",
+            "id": "hanguguan"
+          }
+        ]
+      }
     },
     {
       "id": "hanguguan-zhizhan-296",
@@ -109,7 +129,23 @@
           "work": "资治通鉴",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "函谷关",
+            "kind": "place",
+            "id": "hanguguan"
+          }
+        ],
+        "result": [
+          {
+            "text": "函谷关",
+            "kind": "place",
+            "id": "hanguguan"
+          }
+        ]
+      }
     },
     {
       "id": "xinlingjun-hezong",
@@ -167,7 +203,35 @@
           "part": "卷七十七·卷077）",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "蒙骜",
+            "personId": "meng-ao"
+          },
+          {
+            "text": "信陵君",
+            "personId": "wei-wuji"
+          },
+          {
+            "text": "函谷关",
+            "kind": "place",
+            "id": "hanguguan"
+          }
+        ],
+        "result": [
+          {
+            "text": "信陵君",
+            "personId": "wei-wuji"
+          },
+          {
+            "text": "函谷关",
+            "kind": "place",
+            "id": "hanguguan"
+          }
+        ]
+      }
     },
     {
       "id": "wuguo-fuqin",
@@ -223,7 +287,20 @@
           "part": "卷四十三·卷043）",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "春申君",
+            "personId": "huang-xie"
+          },
+          {
+            "text": "函谷关",
+            "kind": "place",
+            "id": "hanguguan"
+          }
+        ]
+      }
     }
   ],
   "people": [
@@ -251,6 +328,14 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "warring-states"
+      ],
+      "aliases": [
+        "樗里疾",
+        "里疾",
+        "严君"
+      ],
       "roles": [
         "event",
         "experience"
@@ -283,6 +368,12 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "warring-states"
+      ],
+      "aliases": [
+        "孟尝君"
+      ],
       "roles": [
         "experience"
       ],
@@ -317,6 +408,12 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "warring-states"
+      ],
+      "aliases": [
+        "蒙傲"
+      ],
       "roles": [
         "event"
       ],
@@ -347,6 +444,13 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "warring-states"
+      ],
+      "aliases": [
+        "安釐王",
+        "安僖王"
+      ],
       "roles": [
         "event"
       ],
@@ -385,6 +489,13 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "warring-states"
+      ],
+      "aliases": [
+        "信陵君",
+        "魏无忌"
+      ],
       "roles": [
         "event",
         "active"
@@ -422,6 +533,13 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "warring-states"
+      ],
+      "aliases": [
+        "春申君",
+        "黄歇"
+      ],
       "roles": [
         "event",
         "active"
@@ -463,6 +581,14 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "western-han"
+      ],
+      "aliases": [
+        "终军",
+        "终子云",
+        "终童"
+      ],
       "roles": [
         "experience",
         "active"
@@ -506,6 +632,15 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "xin",
+        "eastern-han"
+      ],
+      "aliases": [
+        "王霸",
+        "王符伯",
+        "淮陵侯"
+      ],
       "roles": [
         "active"
       ]
@@ -516,6 +651,18 @@
   ],
   "collectionRecords": [
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "平原君",
+            "personId": "zhao-sheng"
+          },
+          {
+            "text": "信陵君",
+            "personId": "wei-wuji"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "zhanguo-sigongzi",
       "name": "战国四公子",
@@ -557,6 +704,21 @@
       "eraId": "warring-states",
       "eraName": "战国",
       "eventCount": 4
+    },
+    {
+      "eraId": "western-han",
+      "eraName": "西汉",
+      "eventCount": 0
+    },
+    {
+      "eraId": "xin",
+      "eraName": "新",
+      "eventCount": 0
+    },
+    {
+      "eraId": "eastern-han",
+      "eraName": "东汉",
+      "eventCount": 0
     }
   ]
 }

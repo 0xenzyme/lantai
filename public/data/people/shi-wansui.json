@@ -158,7 +158,16 @@
           "part": "卷1·帝纪第一 高祖纪上",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "邺城",
+            "kind": "place",
+            "id": "yecheng"
+          }
+        ]
+      }
     },
     {
       "id": "cong-su-ding-jiangnan",
@@ -178,7 +187,15 @@
           "part": "卷2·帝纪第二 高祖纪下",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "杨素",
+            "personId": "yang-su"
+          }
+        ]
+      }
     },
     {
       "id": "tao-nanning-cuanwan",
@@ -239,7 +256,15 @@
           "part": "卷2·帝纪第二 高祖纪下",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "杨素",
+            "personId": "yang-su"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -258,5 +283,38 @@
       "part": "卷1·帝纪第一 高祖纪上",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "杨素",
+      "personId": "yang-su"
+    },
+    {
+      "text": "蜀王秀",
+      "personId": "yang-xiu-618"
+    },
+    {
+      "text": "高颎",
+      "personId": "gao-jiong"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "邺城",
+        "kind": "place",
+        "id": "yecheng"
+      },
+      {
+        "text": "敦煌",
+        "kind": "place",
+        "id": "dunhuang"
+      },
+      {
+        "text": "灵武",
+        "kind": "place",
+        "id": "lingwu"
+      }
+    ]
+  }
 }

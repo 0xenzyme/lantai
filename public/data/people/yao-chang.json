@@ -152,7 +152,15 @@
           "part": "卷106·晋纪二十八",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "慕容冲",
+            "personId": "murong-chong"
+          }
+        ]
+      }
     },
     {
       "id": "cheng-di-chang-an",
@@ -167,7 +175,17 @@
           "part": "卷116·载记第十六·姚苌载记",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan",
+            "occurrence": 2
+          }
+        ]
+      }
     },
     {
       "id": "xiang-chi-fudeng",
@@ -200,7 +218,25 @@
           "part": "卷116·载记第十六·姚苌载记",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "苻坚",
+            "personId": "fu-jian"
+          },
+          {
+            "text": "姚兴",
+            "personId": "yao-xing"
+          },
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan",
+            "occurrence": 1
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -209,5 +245,41 @@
       "part": "姚苌载记",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "姚襄",
+      "personId": "yao-xiang"
+    },
+    {
+      "text": "苻坚",
+      "personId": "fu-jian"
+    },
+    {
+      "text": "慕容泓",
+      "personId": "murong-hong"
+    },
+    {
+      "text": "慕容冲",
+      "personId": "murong-chong"
+    },
+    {
+      "text": "姚兴",
+      "personId": "yao-xing"
+    },
+    {
+      "text": "苻登",
+      "personId": "fu-deng"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan",
+        "occurrence": 1
+      }
+    ]
+  }
 }

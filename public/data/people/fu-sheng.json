@@ -133,7 +133,15 @@
           "part": "卷112·载记第十二·苻生载记",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "桓温",
+            "personId": "huan-wen"
+          }
+        ]
+      }
     },
     {
       "id": "cheng-di-shouguang",
@@ -183,7 +191,15 @@
           "part": "卷100·晋纪二十二·升平元年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "苻坚",
+            "personId": "fu-jian"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -196,6 +212,24 @@
       "work": "资治通鉴",
       "part": "卷一百",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "苻健",
+      "personId": "fu-jian-jianye"
+    },
+    {
+      "text": "苻雄",
+      "personId": "fu-xiong"
+    },
+    {
+      "text": "桓温",
+      "personId": "huan-wen"
+    },
+    {
+      "text": "苻坚",
+      "personId": "fu-jian"
     }
   ]
 }

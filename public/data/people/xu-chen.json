@@ -106,7 +106,16 @@
           "part": "十二諸侯年表",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "城濮之战",
+            "kind": "event",
+            "id": "chengpu-zhizhan"
+          }
+        ]
+      }
     },
     {
       "id": "receives-award-for-recommending-xi-que",
@@ -120,7 +129,28 @@
           "part": "僖公三十有三年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "郤缺",
+            "personId": "xi-que"
+          },
+          {
+            "text": "晋文公",
+            "personId": "ji-chonger"
+          },
+          {
+            "text": "晋襄公",
+            "personId": "jin-xianggong"
+          },
+          {
+            "text": "箕之战",
+            "kind": "event",
+            "id": "ji-zhizhan"
+          }
+        ]
+      }
     },
     {
       "id": "attacks-wei-with-xian-qieju",
@@ -139,7 +169,19 @@
           "part": "十二諸侯年表",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "晋襄公",
+            "personId": "jin-xianggong"
+          },
+          {
+            "text": "先且居",
+            "personId": "xian-qieju"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -173,5 +215,32 @@
       "part": "十二諸侯年表",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "晋文公",
+      "personId": "ji-chonger"
+    },
+    {
+      "text": "郤缺",
+      "personId": "xi-que"
+    },
+    {
+      "text": "晋襄公",
+      "personId": "jin-xianggong"
+    },
+    {
+      "text": "先且居",
+      "personId": "xian-qieju"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "城濮",
+        "kind": "place",
+        "id": "chengpu"
+      }
+    ]
+  }
 }

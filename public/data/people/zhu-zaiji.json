@@ -216,7 +216,15 @@
           "part": "卷19·本纪第十九 穆宗",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "海瑞",
+            "personId": "hai-rui"
+          }
+        ]
+      }
     },
     {
       "id": "li-huangtaizi",
@@ -258,7 +266,19 @@
           "part": "卷19·本纪第十九 穆宗",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "高拱",
+            "personId": "gao-gong"
+          },
+          {
+            "text": "张居正",
+            "personId": "zhang-juzheng"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -267,5 +287,40 @@
       "part": "穆宗本纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "朱厚熜",
+      "personId": "zhu-houcong"
+    },
+    {
+      "text": "海瑞",
+      "personId": "hai-rui"
+    },
+    {
+      "text": "陈以勤",
+      "personId": "chen-yiqin"
+    },
+    {
+      "text": "张居正",
+      "personId": "zhang-juzheng"
+    },
+    {
+      "text": "高拱",
+      "personId": "gao-gong"
+    },
+    {
+      "text": "徐阶",
+      "personId": "xu-jie"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "俺答封贡",
+        "kind": "event",
+        "id": "anda-fenggong"
+      }
+    ]
+  }
 }

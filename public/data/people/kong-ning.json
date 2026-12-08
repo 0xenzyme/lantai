@@ -74,7 +74,19 @@
           "part": "宣公九年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "泄冶",
+            "personId": "xie-ye"
+          },
+          {
+            "text": "陈灵公",
+            "personId": "chen-linggong"
+          }
+        ]
+      }
     },
     {
       "id": "kongning-flight",
@@ -88,7 +100,19 @@
           "part": "宣公十年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "陈灵公",
+            "personId": "chen-linggong"
+          },
+          {
+            "text": "仪行父",
+            "personId": "yi-xingfu"
+          }
+        ]
+      }
     },
     {
       "id": "kongning-return",
@@ -102,7 +126,15 @@
           "part": "宣公十一年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "仪行父",
+            "personId": "yi-xingfu"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -120,6 +152,20 @@
       "work": "春秋左傳正義",
       "part": "宣公十一年",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "仪行父",
+      "personId": "yi-xingfu"
+    },
+    {
+      "text": "陈灵公",
+      "personId": "chen-linggong"
+    },
+    {
+      "text": "泄冶",
+      "personId": "xie-ye"
     }
   ]
 }

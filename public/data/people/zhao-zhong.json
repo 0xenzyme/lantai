@@ -260,7 +260,15 @@
           "part": "傅燮传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "傅燮",
+            "personId": "fu-xie"
+          }
+        ]
+      }
     },
     {
       "id": "zhongping-liunian-sha-hejin",
@@ -280,7 +288,15 @@
           "part": "何进传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "袁绍",
+            "personId": "yuan-shao"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -339,5 +355,40 @@
       "part": "卷58 汉纪五十",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "张让",
+      "personId": "zhang-rang"
+    },
+    {
+      "text": "陈球",
+      "personId": "chen-qiu"
+    },
+    {
+      "text": "皇甫嵩",
+      "personId": "huangfu-song"
+    },
+    {
+      "text": "傅燮",
+      "personId": "fu-xie"
+    },
+    {
+      "text": "何进",
+      "personId": "he-jin"
+    },
+    {
+      "text": "袁绍",
+      "personId": "yuan-shao"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "东汉",
+        "kind": "era",
+        "id": "eastern-han"
+      }
+    ]
+  }
 }

@@ -1,4 +1,13 @@
 {
+  "proseLinks": {
+    "summary": [
+      {
+        "text": "陈桥兵变",
+        "kind": "event",
+        "id": "chenqiao-bingbian"
+      }
+    ]
+  },
   "id": "song",
   "name": "宋",
   "from": 960,
@@ -303,7 +312,34 @@
           "part": "卷1",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "赵匡胤",
+            "personId": "zhao-kuangyin"
+          },
+          {
+            "text": "韩通",
+            "personId": "han-tong"
+          },
+          {
+            "text": "宋朝",
+            "kind": "era",
+            "id": "song"
+          }
+        ],
+        "result": [
+          {
+            "text": "周恭帝",
+            "personId": "chai-zongxun"
+          },
+          {
+            "text": "赵匡胤",
+            "personId": "zhao-kuangyin"
+          }
+        ]
+      }
     },
     {
       "id": "chanyuan-zhimeng",
@@ -424,7 +460,15 @@
           "part": "卷十七",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "王安石",
+            "personId": "wang-anshi"
+          }
+        ]
+      }
     },
     {
       "id": "jingkang-zhibian",
@@ -584,6 +628,22 @@
   ],
   "collectionRecords": [
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "王安石",
+            "personId": "wang-anshi"
+          },
+          {
+            "text": "司马光",
+            "personId": "sima-guang"
+          },
+          {
+            "text": "苏轼",
+            "personId": "su-shi"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "beisong-xinjiu-dangzheng",
       "name": "北宋新旧党争",
@@ -664,6 +724,18 @@
       "featuredMembers": []
     },
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "秦始皇",
+            "personId": "ying-zheng"
+          },
+          {
+            "text": "汉武帝",
+            "personId": "liu-che"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "gaige-huangdi",
       "name": "改革中的皇帝",
@@ -703,6 +775,14 @@
       "featuredMembers": []
     },
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "徐光启",
+            "personId": "xu-guangqi"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "gudai-kexuejia",
       "name": "古代科学家",
@@ -738,6 +818,22 @@
       "featuredMembers": []
     },
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "郭守敬",
+            "personId": "guo-shoujing"
+          },
+          {
+            "text": "徐光启",
+            "personId": "xu-guangqi"
+          },
+          {
+            "text": "梅文鼎",
+            "personId": "mei-wending"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "gudai-tianwen-shuxue",
       "name": "古代天文历算家",
@@ -781,6 +877,18 @@
       "featuredMembers": []
     },
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "杨坚",
+            "personId": "yang-jian"
+          },
+          {
+            "text": "赵匡胤",
+            "personId": "zhao-kuangyin"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "kai-guo-huang-di",
       "name": "开国皇帝",
@@ -1014,6 +1122,22 @@
       ]
     },
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "魏征",
+            "personId": "wei-zheng"
+          },
+          {
+            "text": "褚遂良",
+            "personId": "chu-sui-liang"
+          },
+          {
+            "text": "海瑞",
+            "personId": "hai-rui"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "lidai-jianchen",
       "name": "历代谏臣",
@@ -1149,6 +1273,22 @@
       ]
     },
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "班婕妤",
+            "personId": "ban-jieyu"
+          },
+          {
+            "text": "蔡文姬",
+            "personId": "cai-wenji"
+          },
+          {
+            "text": "李清照",
+            "personId": "li-qingzhao"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "lidai-nvshiren",
       "name": "历代女诗人",
@@ -1225,6 +1365,22 @@
       "featuredMembers": []
     },
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "苏轼",
+            "personId": "su-shi"
+          },
+          {
+            "text": "贾鲁",
+            "personId": "jia-lu"
+          },
+          {
+            "text": "潘季驯",
+            "personId": "pan-jixun"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "lidai-zhishui",
       "name": "历代治水名臣",
@@ -1264,6 +1420,18 @@
       "featuredMembers": []
     },
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "吕雉",
+            "personId": "lv-zhi"
+          },
+          {
+            "text": "慈禧",
+            "personId": "ci-xi"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "linchao-taihou",
       "name": "临朝太后",
@@ -1311,6 +1479,26 @@
       "featuredMembers": []
     },
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "韩世忠",
+            "personId": "han-shizhong"
+          },
+          {
+            "text": "张俊",
+            "personId": "zhang-jun-1086"
+          },
+          {
+            "text": "岳飞",
+            "personId": "yue-fei"
+          },
+          {
+            "text": "刘光世",
+            "personId": "liu-guangshi"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "nansong-zhongxing-sijiang",
       "name": "南宋中兴四将",
@@ -1354,6 +1542,22 @@
       "featuredMembers": []
     },
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "李昪",
+            "personId": "li-bian"
+          },
+          {
+            "text": "李璟",
+            "personId": "li-jing-916"
+          },
+          {
+            "text": "李煜",
+            "personId": "li-yu-937"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "nantang-junzhu",
       "name": "南唐三主",
@@ -1386,6 +1590,14 @@
       "featuredMembers": []
     },
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "范仲淹",
+            "personId": "fan-zhongyan"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "qingli-xinzheng",
       "name": "庆历新政",
@@ -1434,6 +1646,14 @@
       "featuredMembers": []
     },
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "朱熹",
+            "personId": "zhu-xi"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "rujia-chuancheng",
       "name": "儒家传承",
@@ -1579,6 +1799,22 @@
       ]
     },
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "欧阳修",
+            "personId": "ou-yangxiu"
+          },
+          {
+            "text": "苏辙",
+            "personId": "su-zhe"
+          },
+          {
+            "text": "苏轼",
+            "personId": "su-shi"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "san-su",
       "name": "三苏",
@@ -1619,6 +1855,22 @@
       "featuredMembers": []
     },
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "文天祥",
+            "personId": "wen-tianxiang"
+          },
+          {
+            "text": "陆秀夫",
+            "personId": "lu-xiufu"
+          },
+          {
+            "text": "张世杰",
+            "personId": "zhang-shijie"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "song-mo-san-jie",
       "name": "宋末三杰",
@@ -1764,6 +2016,14 @@
       ]
     },
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "蔡襄",
+            "personId": "cai-xiang"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "song-si-jia",
       "name": "宋四家",
@@ -1814,6 +2074,31 @@
       "featuredMembers": []
     },
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "柳永",
+            "personId": "liu-yong"
+          },
+          {
+            "text": "周邦彦",
+            "personId": "zhou-bangyan"
+          },
+          {
+            "text": "辛弃疾",
+            "personId": "xin-qiji"
+          },
+          {
+            "text": "姜夔",
+            "personId": "jiang-kui"
+          },
+          {
+            "text": "扬州",
+            "kind": "place",
+            "id": "yangzhou"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "songci-mingjia",
       "name": "宋词名家",
@@ -1857,6 +2142,14 @@
       "featuredMembers": []
     },
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "王守仁",
+            "personId": "wang-shouren"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "songming-lixue",
       "name": "宋明理学",
@@ -1913,6 +2206,14 @@
       "featuredMembers": []
     },
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "唐玄宗",
+            "personId": "li-long-ji"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "taishanghuang",
       "name": "太上皇",
@@ -1969,6 +2270,36 @@
       "featuredMembers": []
     },
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "欧阳修",
+            "personId": "ou-yangxiu"
+          },
+          {
+            "text": "曾巩",
+            "personId": "zeng-gong"
+          },
+          {
+            "text": "苏辙",
+            "personId": "su-zhe"
+          },
+          {
+            "text": "王安石",
+            "personId": "wang-anshi"
+          },
+          {
+            "text": "三苏",
+            "kind": "collection",
+            "id": "san-su"
+          },
+          {
+            "text": "青苗法",
+            "kind": "concept",
+            "id": "qingmiao-yifa"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "tang-song-ba-da-jia",
       "name": "唐宋八大家",
@@ -2208,6 +2539,14 @@
       ]
     },
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "杨六郎",
+            "personId": "yang-yanzhao"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "yangjiajiang",
       "name": "杨家将",

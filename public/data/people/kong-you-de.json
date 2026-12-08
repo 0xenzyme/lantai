@@ -113,7 +113,15 @@
           "part": "卷234·列传二十一·孔有德",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "耿仲明",
+            "personId": "geng-zhong-ming"
+          }
+        ]
+      }
     },
     {
       "id": "kongyoude-feng-gongshunwang",
@@ -141,7 +149,15 @@
           "part": "卷234·列传二十一·孔有德",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "多铎",
+            "personId": "duo-duo"
+          }
+        ]
+      }
     },
     {
       "id": "kongyoude-pingnan-dajiangjun",
@@ -155,7 +171,24 @@
           "part": "卷234·列传二十一·孔有德",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "耿仲明",
+            "personId": "geng-zhong-ming"
+          },
+          {
+            "text": "尚可喜",
+            "personId": "shang-kexi"
+          },
+          {
+            "text": "长沙",
+            "kind": "place",
+            "id": "changsha"
+          }
+        ]
+      }
     },
     {
       "id": "kongyoude-feng-dingnanwang",
@@ -169,7 +202,16 @@
           "part": "卷234·列传二十一·孔有德",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "桂林",
+            "kind": "place",
+            "id": "guilin"
+          }
+        ]
+      }
     },
     {
       "id": "kongyoude-guilin-sishou",
@@ -188,7 +230,16 @@
           "part": "卷5·本纪五·世祖本纪二",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "桂林",
+            "kind": "place",
+            "id": "guilin"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -202,5 +253,28 @@
       "part": "卷5·世祖本纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "耿仲明",
+      "personId": "geng-zhong-ming"
+    },
+    {
+      "text": "多铎",
+      "personId": "duo-duo"
+    },
+    {
+      "text": "尚可喜",
+      "personId": "shang-kexi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "桂林",
+        "kind": "place",
+        "id": "guilin"
+      }
+    ]
+  }
 }

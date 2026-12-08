@@ -270,7 +270,15 @@
           "part": "卷25·刑法志",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "杨素",
+            "personId": "yang-su"
+          }
+        ]
+      }
     },
     {
       "id": "yuanbaichangshi-pingchen",
@@ -289,7 +297,16 @@
           "part": "卷177·隋纪一",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "建康",
+            "kind": "place",
+            "id": "nanjing"
+          }
+        ]
+      }
     },
     {
       "id": "chuming-weimin",
@@ -327,7 +344,15 @@
           "part": "卷3·帝纪第三 炀帝上",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "贺若弼",
+            "personId": "he-ruo-bi"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -355,6 +380,32 @@
       "work": "资治通鉴",
       "part": "卷180·隋纪四",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "杨坚",
+      "personId": "yang-jian"
+    },
+    {
+      "text": "苏威",
+      "personId": "su-wei"
+    },
+    {
+      "text": "杨素",
+      "personId": "yang-su"
+    },
+    {
+      "text": "贺若弼",
+      "personId": "he-ruo-bi"
+    },
+    {
+      "text": "虞庆则",
+      "personId": "yu-qingze"
+    },
+    {
+      "text": "观王雄",
+      "personId": "yang-xiong-542"
     }
   ]
 }

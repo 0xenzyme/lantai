@@ -183,5 +183,38 @@
       "part": "洪秀全传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "冯云山",
+      "personId": "feng-yunshan"
+    },
+    {
+      "text": "杨秀清",
+      "personId": "yang-xiu-qing"
+    },
+    {
+      "text": "李秀成",
+      "personId": "li-xiu-cheng"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "金田起事",
+        "kind": "event",
+        "id": "taiping-qiyi"
+      },
+      {
+        "text": "长沙",
+        "kind": "place",
+        "id": "changsha"
+      },
+      {
+        "text": "金陵",
+        "kind": "place",
+        "id": "nanjing"
+      }
+    ]
+  }
 }

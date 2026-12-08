@@ -76,7 +76,32 @@
           "note": "乃以式耜及總兵官焦璉留守桂林",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "朱由榔",
+            "personId": "zhu-youlang"
+          },
+          {
+            "text": "桂林",
+            "kind": "place",
+            "id": "guilin"
+          },
+          {
+            "text": "广州",
+            "kind": "place",
+            "id": "guangzhou"
+          }
+        ],
+        "result": [
+          {
+            "text": "桂林",
+            "kind": "place",
+            "id": "guilin"
+          }
+        ]
+      }
     }
   ],
   "people": [
@@ -113,6 +138,16 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "song",
+        "xixia",
+        "jin-chao"
+      ],
+      "aliases": [
+        "范致能",
+        "石湖居士",
+        "范文穆"
+      ],
       "roles": [
         "active"
       ]
@@ -138,6 +173,10 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "song",
+        "mongol"
+      ],
       "roles": [
         "active"
       ]
@@ -166,6 +205,11 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "song",
+        "mongol",
+        "yuan"
+      ],
       "roles": [
         "active"
       ]
@@ -196,6 +240,12 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "qing"
+      ],
+      "aliases": [
+        "永明王"
+      ],
       "roles": [
         "event"
       ],
@@ -227,6 +277,14 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "ming",
+        "qing"
+      ],
+      "aliases": [
+        "恭顺王",
+        "定南王"
+      ],
       "roles": [
         "active"
       ]
@@ -235,6 +293,36 @@
   "collections": [],
   "collectionRecords": [],
   "eraBreakdown": [
+    {
+      "eraId": "song",
+      "eraName": "宋",
+      "eventCount": 0
+    },
+    {
+      "eraId": "xixia",
+      "eraName": "西夏",
+      "eventCount": 0
+    },
+    {
+      "eraId": "jin-chao",
+      "eraName": "金",
+      "eventCount": 0
+    },
+    {
+      "eraId": "mongol",
+      "eraName": "大蒙古国",
+      "eventCount": 0
+    },
+    {
+      "eraId": "yuan",
+      "eraName": "元",
+      "eventCount": 0
+    },
+    {
+      "eraId": "ming",
+      "eraName": "明",
+      "eventCount": 0
+    },
     {
       "eraId": "qing",
       "eraName": "清",

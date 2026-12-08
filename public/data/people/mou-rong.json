@@ -121,7 +121,15 @@
           "part": "卷26·牟融传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "鲍昱",
+            "personId": "bao-yu"
+          }
+        ]
+      }
     },
     {
       "id": "yongping-sikong",
@@ -151,7 +159,15 @@
           "part": "卷26·牟融传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "赵憙",
+            "personId": "zhao-xi"
+          }
+        ]
+      }
     },
     {
       "id": "jianchu-nan-yangzhong",
@@ -166,7 +182,19 @@
           "part": "卷26·牟融传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "鲍昱",
+            "personId": "bao-yu"
+          },
+          {
+            "text": "班固",
+            "personId": "ban-gu"
+          }
+        ]
+      }
     },
     {
       "id": "jianchu-si-xianjieling",
@@ -189,6 +217,24 @@
       "work": "后汉书",
       "part": "卷26·牟融传",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "鲍昱",
+      "personId": "bao-yu"
+    },
+    {
+      "text": "伏恭",
+      "personId": "fu-gong"
+    },
+    {
+      "text": "赵憙",
+      "personId": "zhao-xi"
+    },
+    {
+      "text": "班固",
+      "personId": "ban-gu"
     }
   ]
 }

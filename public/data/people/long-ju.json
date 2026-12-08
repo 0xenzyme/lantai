@@ -133,7 +133,19 @@
           "part": "高帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "英布",
+            "personId": "ying-bu"
+          },
+          {
+            "text": "项羽",
+            "personId": "xiang-yu"
+          }
+        ]
+      }
     },
     {
       "id": "jiang-bing-jiuqi",
@@ -159,7 +171,19 @@
           "part": "高帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "韩信",
+            "personId": "han-xin"
+          },
+          {
+            "text": "项羽",
+            "personId": "xiang-yu"
+          }
+        ]
+      }
     },
     {
       "id": "weishui-zhanshi",
@@ -185,7 +209,15 @@
           "part": "高帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "韩信",
+            "personId": "han-xin"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -253,6 +285,20 @@
       "work": "资治通鉴",
       "part": "卷十",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "项梁",
+      "personId": "xiang-liang"
+    },
+    {
+      "text": "九江王",
+      "personId": "ying-bu"
+    },
+    {
+      "text": "韩信",
+      "personId": "han-xin"
     }
   ]
 }

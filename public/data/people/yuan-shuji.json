@@ -154,7 +154,19 @@
           "part": "卷九十一·列传第四十一·袁恕己",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "桓彦范",
+            "personId": "huan-yanfan"
+          },
+          {
+            "text": "杨再思",
+            "personId": "yang-zai-si"
+          }
+        ]
+      }
     },
     {
       "id": "shenlong-zhibian",
@@ -183,7 +195,19 @@
           "part": "卷二百七",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "敬晖",
+            "personId": "jing-hui"
+          },
+          {
+            "text": "桓彦范",
+            "personId": "huan-yanfan"
+          }
+        ]
+      }
     },
     {
       "id": "qin-yang-wulian",
@@ -257,7 +281,19 @@
           "part": "卷二百八",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "敬晖",
+            "personId": "jing-hui"
+          },
+          {
+            "text": "桓彦范",
+            "personId": "huan-yanfan"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -321,5 +357,37 @@
       "part": "卷二百八",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "桓彦范",
+      "personId": "huan-yanfan"
+    },
+    {
+      "text": "杨再思",
+      "personId": "yang-zai-si"
+    },
+    {
+      "text": "张柬之",
+      "personId": "zhang-jian-zhi"
+    },
+    {
+      "text": "崔玄暐",
+      "personId": "cui-xuanwei"
+    },
+    {
+      "text": "敬晖",
+      "personId": "jing-hui"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan",
+        "occurrence": 1
+      }
+    ]
+  }
 }

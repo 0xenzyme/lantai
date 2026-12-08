@@ -161,7 +161,15 @@
           "part": "卷274·史可法传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "史可法",
+            "personId": "shi-kefa"
+          }
+        ]
+      }
     },
     {
       "id": "feng-wangmu-zou-zhejiang",
@@ -190,7 +198,15 @@
           "part": "卷308·奸臣 马士英传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "阮大铖",
+            "personId": "ruan-dacheng"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -208,6 +224,28 @@
       "work": "明史",
       "part": "卷255·黄道周传",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "阮大铖",
+      "personId": "ruan-dacheng"
+    },
+    {
+      "text": "史可法",
+      "personId": "shi-kefa"
+    },
+    {
+      "text": "刘宗周",
+      "personId": "liu-zongzhou"
+    },
+    {
+      "text": "黄道周",
+      "personId": "huang-daozhou"
+    },
+    {
+      "text": "左良玉",
+      "personId": "zuo-liangyu"
     }
   ]
 }

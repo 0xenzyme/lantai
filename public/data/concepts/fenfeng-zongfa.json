@@ -1,4 +1,34 @@
 {
+  "proseLinks": {
+    "body": [
+      {
+        "text": "李斯",
+        "personId": "li-si"
+      },
+      {
+        "text": "周初分封",
+        "kind": "event",
+        "id": "zhou-fenfeng"
+      }
+    ],
+    "step:0": [
+      {
+        "text": "曲阜",
+        "kind": "place",
+        "id": "qufu"
+      }
+    ],
+    "step:2": [
+      {
+        "text": "王绾",
+        "personId": "wang-wan"
+      },
+      {
+        "text": "李斯",
+        "personId": "li-si"
+      }
+    ]
+  },
   "id": "fenfeng-zongfa",
   "status": "published",
   "name": "分封制与宗法制",
@@ -174,7 +204,28 @@
           "part": "夏商周年表",
           "kind": "modern"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "曲阜",
+            "kind": "place",
+            "id": "qufu"
+          },
+          {
+            "text": "封邦建国",
+            "kind": "concept",
+            "id": "fenfeng-zongfa"
+          }
+        ],
+        "result": [
+          {
+            "text": "封邦建国",
+            "kind": "concept",
+            "id": "fenfeng-zongfa"
+          }
+        ]
+      }
     },
     {
       "id": "junxian-zhi",
@@ -228,11 +279,42 @@
           "note": "廷尉議是。分天下為三十六郡，郡置守、尉、監",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "李斯",
+            "personId": "li-si"
+          },
+          {
+            "text": "郡县制",
+            "kind": "concept",
+            "id": "junxian-zhi"
+          }
+        ],
+        "result": [
+          {
+            "text": "李斯",
+            "personId": "li-si"
+          }
+        ]
+      }
     }
   ],
   "collectionRecords": [
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "吴王阖闾",
+            "personId": "ji-guang"
+          },
+          {
+            "text": "越王勾践",
+            "personId": "si-goujian"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "chunqiu-wuba",
       "name": "春秋五霸",

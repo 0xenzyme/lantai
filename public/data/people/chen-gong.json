@@ -113,7 +113,15 @@
           "part": "魏书·吕布传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "吕布",
+            "personId": "lv-bu"
+          }
+        ]
+      }
     },
     {
       "id": "hao-meng-an",
@@ -168,7 +176,15 @@
           "part": "魏书·吕布传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "高顺",
+            "personId": "gao-shun"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -201,6 +217,20 @@
       "work": "资治通鉴",
       "part": "卷62·汉纪五十四",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "曹操",
+      "personId": "cao-cao"
+    },
+    {
+      "text": "吕布",
+      "personId": "lv-bu"
+    },
+    {
+      "text": "高顺",
+      "personId": "gao-shun"
     }
   ]
 }

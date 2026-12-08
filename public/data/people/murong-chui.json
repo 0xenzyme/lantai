@@ -226,7 +226,23 @@
           "part": "卷十一·後燕錄·慕容垂",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "桓温",
+            "personId": "huan-wen"
+          },
+          {
+            "text": "慕容评",
+            "personId": "murong-ping"
+          },
+          {
+            "text": "苻坚",
+            "personId": "fu-jian"
+          }
+        ]
+      }
     },
     {
       "id": "murongchui-jian-houyan",
@@ -300,5 +316,61 @@
       "part": "卷十一·後燕錄·慕容垂",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "慕容恪",
+      "personId": "murong-ke"
+    },
+    {
+      "text": "慕容暐",
+      "personId": "murong-wei"
+    },
+    {
+      "text": "桓温",
+      "personId": "huan-wen"
+    },
+    {
+      "text": "慕容评",
+      "personId": "murong-ping"
+    },
+    {
+      "text": "苻坚",
+      "personId": "fu-jian"
+    },
+    {
+      "text": "王猛",
+      "personId": "wang-meng"
+    },
+    {
+      "text": "刘牢之",
+      "personId": "liu-laozhi"
+    },
+    {
+      "text": "翟辽",
+      "personId": "zhai-liao"
+    },
+    {
+      "text": "慕容永",
+      "personId": "murong-yong"
+    },
+    {
+      "text": "慕容德",
+      "personId": "murong-de"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      },
+      {
+        "text": "荥阳",
+        "kind": "place",
+        "id": "xingyang"
+      }
+    ]
+  }
 }

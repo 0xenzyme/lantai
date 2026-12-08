@@ -21,6 +21,31 @@
     "eastern-jin",
     "shiliuguo"
   ],
+  "proseLinks": {
+    "summary": [
+      {
+        "text": "孙权",
+        "personId": "sun-quan"
+      },
+      {
+        "text": "东晋",
+        "kind": "era",
+        "id": "eastern-jin"
+      }
+    ],
+    "role:0": [
+      {
+        "text": "孙权",
+        "personId": "sun-quan"
+      }
+    ],
+    "role:1": [
+      {
+        "text": "王敦",
+        "personId": "wang-dun"
+      }
+    ]
+  },
   "contractVersion": 1,
   "eraRoles": [
     {
@@ -82,7 +107,30 @@
           "part": "蜀书·陈震传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "孙权",
+            "personId": "sun-quan"
+          },
+          {
+            "text": "顾雍",
+            "personId": "gu-yong"
+          },
+          {
+            "text": "武昌",
+            "kind": "place",
+            "id": "wuchang"
+          }
+        ],
+        "result": [
+          {
+            "text": "孙权",
+            "personId": "sun-quan"
+          }
+        ]
+      }
     },
     {
       "id": "zhongfen-tianxia-zhimeng",
@@ -134,7 +182,27 @@
           "part": "卷七十一",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "孙权",
+            "personId": "sun-quan"
+          },
+          {
+            "text": "函谷关",
+            "kind": "place",
+            "id": "hanguguan"
+          }
+        ],
+        "result": [
+          {
+            "text": "函谷关",
+            "kind": "place",
+            "id": "hanguguan"
+          }
+        ]
+      }
     },
     {
       "id": "jin-mie-wu-zhizhan",
@@ -219,7 +287,39 @@
           "part": "卷四十二·列传第十二",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "贾充",
+            "personId": "jia-chong"
+          },
+          {
+            "text": "杜预",
+            "personId": "du-yu"
+          },
+          {
+            "text": "王濬",
+            "personId": "wang-jun"
+          },
+          {
+            "text": "江陵",
+            "kind": "place",
+            "id": "jiangling"
+          },
+          {
+            "text": "武昌",
+            "kind": "place",
+            "id": "wuchang"
+          }
+        ],
+        "result": [
+          {
+            "text": "王濬",
+            "personId": "wang-jun"
+          }
+        ]
+      }
     },
     {
       "id": "wangdun-zhiluan",
@@ -285,7 +385,30 @@
           "part": "卷六",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "王敦",
+            "personId": "wang-dun"
+          },
+          {
+            "text": "温峤",
+            "personId": "wen-qiao"
+          },
+          {
+            "text": "武昌",
+            "kind": "place",
+            "id": "wuchang"
+          }
+        ],
+        "result": [
+          {
+            "text": "王敦",
+            "personId": "wang-dun"
+          }
+        ]
+      }
     }
   ],
   "people": [
@@ -323,6 +446,14 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "eastern-han",
+        "three-kingdoms"
+      ],
+      "aliases": [
+        "陆逊",
+        "陆伯言"
+      ],
       "roles": [
         "active"
       ]
@@ -356,6 +487,15 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "eastern-han",
+        "three-kingdoms"
+      ],
+      "aliases": [
+        "步骘",
+        "步子山",
+        "歩騭"
+      ],
       "roles": [
         "event",
         "experience"
@@ -392,6 +532,14 @@
         "birthPlaceId": "suzhou",
         "lane": ""
       },
+      "eraIds": [
+        "eastern-han",
+        "three-kingdoms"
+      ],
+      "aliases": [
+        "顾雍",
+        "顾元叹"
+      ],
       "roles": [
         "event"
       ],
@@ -431,6 +579,15 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "eastern-han",
+        "three-kingdoms"
+      ],
+      "aliases": [
+        "孙权",
+        "孙仲谋",
+        "吴大帝"
+      ],
       "roles": [
         "event",
         "experience",
@@ -466,6 +623,14 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "eastern-han",
+        "three-kingdoms"
+      ],
+      "aliases": [
+        "张昭",
+        "张子布"
+      ],
       "roles": [
         "event",
         "experience"
@@ -501,6 +666,14 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "eastern-han",
+        "three-kingdoms"
+      ],
+      "aliases": [
+        "诸葛瑾",
+        "诸葛子瑜"
+      ],
       "roles": [
         "event",
         "experience"
@@ -544,6 +717,15 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "eastern-han",
+        "three-kingdoms"
+      ],
+      "aliases": [
+        "诸葛亮",
+        "诸葛孔明",
+        "武侯"
+      ],
       "roles": [
         "event"
       ],
@@ -578,6 +760,13 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "three-kingdoms"
+      ],
+      "aliases": [
+        "孙登",
+        "宣太子"
+      ],
       "roles": [
         "active"
       ]
@@ -615,6 +804,14 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "eastern-han",
+        "three-kingdoms"
+      ],
+      "aliases": [
+        "诸葛恪",
+        "诸葛元逊"
+      ],
       "roles": [
         "experience",
         "active"
@@ -649,6 +846,14 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "three-kingdoms",
+        "western-jin"
+      ],
+      "aliases": [
+        "杜预",
+        "杜元凯"
+      ],
       "roles": [
         "event",
         "experience"
@@ -682,6 +887,14 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "eastern-han",
+        "three-kingdoms",
+        "western-jin"
+      ],
+      "aliases": [
+        "贾充"
+      ],
       "roles": [
         "event",
         "experience"
@@ -716,6 +929,15 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "eastern-han",
+        "three-kingdoms",
+        "western-jin"
+      ],
+      "aliases": [
+        "王濬",
+        "王士治"
+      ],
       "roles": [
         "event",
         "experience"
@@ -756,6 +978,14 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "three-kingdoms",
+        "western-jin",
+        "shiliuguo"
+      ],
+      "aliases": [
+        "王戎"
+      ],
       "roles": [
         "event",
         "experience",
@@ -791,6 +1021,14 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "three-kingdoms",
+        "western-jin"
+      ],
+      "aliases": [
+        "张华",
+        "张茂先"
+      ],
       "roles": [
         "event"
       ],
@@ -827,6 +1065,16 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "three-kingdoms",
+        "western-jin",
+        "eastern-jin",
+        "shiliuguo"
+      ],
+      "aliases": [
+        "司马睿",
+        "晋元帝"
+      ],
       "roles": [
         "event",
         "experience"
@@ -859,6 +1107,15 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "western-jin",
+        "eastern-jin",
+        "shiliuguo"
+      ],
+      "aliases": [
+        "司马绍",
+        "晋明帝"
+      ],
       "roles": [
         "event"
       ],
@@ -896,6 +1153,16 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "three-kingdoms",
+        "western-jin",
+        "eastern-jin",
+        "shiliuguo"
+      ],
+      "aliases": [
+        "王导",
+        "王茂弘"
+      ],
       "roles": [
         "event",
         "experience"
@@ -934,6 +1201,16 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "three-kingdoms",
+        "western-jin",
+        "eastern-jin",
+        "shiliuguo"
+      ],
+      "aliases": [
+        "王敦",
+        "王处仲"
+      ],
       "roles": [
         "event",
         "experience",
@@ -971,6 +1248,14 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "western-jin",
+        "eastern-jin",
+        "shiliuguo"
+      ],
+      "aliases": [
+        "温峤"
+      ],
       "roles": [
         "event",
         "active"
@@ -985,6 +1270,27 @@
   ],
   "collectionRecords": [
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "曹丕",
+            "personId": "cao-pi"
+          },
+          {
+            "text": "刘备",
+            "personId": "liu-bei"
+          },
+          {
+            "text": "孙权",
+            "personId": "sun-quan"
+          },
+          {
+            "text": "成都",
+            "kind": "place",
+            "id": "chengdu"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "sanguo-kaiguo-huangdi",
       "name": "三国开国皇帝",
@@ -1027,6 +1333,18 @@
       "featuredMembers": []
     },
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "王敦",
+            "personId": "wang-dun"
+          },
+          {
+            "text": "王导",
+            "personId": "wang-dao"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "langya-wangshi",
       "name": "琅琊王氏",
@@ -1070,6 +1388,11 @@
     }
   ],
   "eraBreakdown": [
+    {
+      "eraId": "eastern-han",
+      "eraName": "东汉",
+      "eventCount": 0
+    },
     {
       "eraId": "three-kingdoms",
       "eraName": "三国",

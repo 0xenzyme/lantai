@@ -104,7 +104,20 @@
           "part": "卷038·扶风武王骏",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "汝南王亮",
+            "personId": "sima-liang"
+          },
+          {
+            "text": "寿春",
+            "kind": "place",
+            "id": "shouchun"
+          }
+        ]
+      }
     },
     {
       "id": "xianning-3-wenyang",
@@ -178,5 +191,24 @@
       "part": "卷038·扶风武王骏",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "晋武帝",
+      "personId": "sima-yan"
+    },
+    {
+      "text": "汝南王司马亮",
+      "personId": "sima-liang"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "寿春",
+        "kind": "place",
+        "id": "shouchun"
+      }
+    ]
+  }
 }

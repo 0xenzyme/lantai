@@ -151,7 +151,24 @@
           "part": "卷007",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "陈馀",
+            "personId": "chen-yu"
+          },
+          {
+            "text": "武臣",
+            "personId": "wu-chen"
+          },
+          {
+            "text": "邯郸",
+            "kind": "place",
+            "id": "handan"
+          }
+        ]
+      }
     },
     {
       "id": "julu-zhi-wei",
@@ -172,7 +189,24 @@
           "part": "卷008",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "赵王歇",
+            "personId": "zhao-xie"
+          },
+          {
+            "text": "陈馀",
+            "personId": "chen-yu"
+          },
+          {
+            "text": "邯郸",
+            "kind": "place",
+            "id": "handan"
+          }
+        ]
+      }
     },
     {
       "id": "changshan-wang",
@@ -192,7 +226,15 @@
           "part": "卷008·高祖本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "项羽",
+            "personId": "xiang-yu"
+          }
+        ]
+      }
     },
     {
       "id": "guihan-pozhao",
@@ -221,7 +263,19 @@
           "part": "卷032·张耳陈馀传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "陈馀",
+            "personId": "chen-yu"
+          },
+          {
+            "text": "赵王歇",
+            "personId": "zhao-xie"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -255,5 +309,36 @@
       "part": "卷008",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "陈馀",
+      "personId": "chen-yu"
+    },
+    {
+      "text": "武臣",
+      "personId": "wu-chen"
+    },
+    {
+      "text": "韩广",
+      "personId": "han-guang"
+    },
+    {
+      "text": "赵歇",
+      "personId": "zhao-xie"
+    },
+    {
+      "text": "项羽",
+      "personId": "xiang-yu"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "邯郸",
+        "kind": "place",
+        "id": "handan"
+      }
+    ]
+  }
 }

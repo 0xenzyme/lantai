@@ -107,7 +107,15 @@
           "part": "卷088·儒林传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "孟喜",
+            "personId": "meng-xi"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -116,5 +124,20 @@
       "part": "卷088·儒林传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "孟喜",
+      "personId": "meng-xi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "西汉",
+        "kind": "era",
+        "id": "western-han"
+      }
+    ]
+  }
 }

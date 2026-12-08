@@ -88,7 +88,15 @@
           "part": "卷005",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "燕惠王",
+            "personId": "ji-huiwang"
+          }
+        ]
+      }
     },
     {
       "id": "yan-wucheng-zhongyang",
@@ -107,7 +115,15 @@
           "part": "卷005",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "田单",
+            "personId": "tian-dan"
+          }
+        ]
+      }
     },
     {
       "id": "yan-wucheng-changping",
@@ -159,5 +175,34 @@
       "part": "卷005",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "燕惠王",
+      "personId": "ji-huiwang"
+    },
+    {
+      "text": "田单",
+      "personId": "tian-dan"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "长平之战",
+        "kind": "event",
+        "id": "changping-zhizhan"
+      },
+      {
+        "text": "邯郸",
+        "kind": "place",
+        "id": "handan"
+      },
+      {
+        "text": "邯郸之围",
+        "kind": "event",
+        "id": "wei-ba-handan"
+      }
+    ]
+  }
 }

@@ -204,7 +204,15 @@
           "part": "后妃传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "万贵妃",
+            "personId": "wan-guifei"
+          }
+        ]
+      }
     },
     {
       "id": "li-huangtaizi",
@@ -269,7 +277,23 @@
           "part": "孝宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘健",
+            "personId": "liu-jian"
+          },
+          {
+            "text": "李东阳",
+            "personId": "li-dongyang"
+          },
+          {
+            "text": "谢迁",
+            "personId": "xie-qian"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -282,6 +306,32 @@
       "work": "明史",
       "part": "后妃传",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "万贵妃",
+      "personId": "wan-guifei"
+    },
+    {
+      "text": "徐溥",
+      "personId": "xu-pu"
+    },
+    {
+      "text": "刘健",
+      "personId": "liu-jian"
+    },
+    {
+      "text": "于谦",
+      "personId": "yu-qian"
+    },
+    {
+      "text": "李东阳",
+      "personId": "li-dongyang"
+    },
+    {
+      "text": "谢迁",
+      "personId": "xie-qian"
     }
   ]
 }

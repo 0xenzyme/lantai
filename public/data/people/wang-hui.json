@@ -132,7 +132,15 @@
           "part": "卷116·西南夷列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "韩安国",
+            "personId": "han-anguo"
+          }
+        ]
+      }
     },
     {
       "id": "yi-heqin",
@@ -146,7 +154,15 @@
           "part": "卷108·韩长孺列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "韩安国",
+            "personId": "han-anguo"
+          }
+        ]
+      }
     },
     {
       "id": "mayi-zhimou",
@@ -165,7 +181,19 @@
           "part": "卷108·韩长孺列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "韩安国",
+            "personId": "han-anguo"
+          },
+          {
+            "text": "李广",
+            "personId": "li-guang"
+          }
+        ]
+      }
     },
     {
       "id": "yuzhong-zisha",
@@ -184,7 +212,15 @@
           "part": "卷006·武帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "田蚡",
+            "personId": "tian-fen"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -217,6 +253,20 @@
       "work": "汉书",
       "part": "卷006·武帝纪",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "韩安国",
+      "personId": "han-anguo"
+    },
+    {
+      "text": "李广",
+      "personId": "li-guang"
+    },
+    {
+      "text": "田蚡",
+      "personId": "tian-fen"
     }
   ]
 }

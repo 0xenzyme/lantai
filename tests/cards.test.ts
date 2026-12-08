@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 
 import { renderEventCard, renderPersonCard, type CardContext } from '../src/app/cards';
+import { eventSummary, linkedBiography, linkedParagraphs } from '../src/site/components';
 import type { Library } from '../src/app/model';
 import type { Palette } from '../src/app/skins';
 import { catalog, event, person, topic } from './fixtures';
@@ -26,13 +27,63 @@ function makeLibrary(overrides: Partial<Library> = {}): Library {
     personById: new Map(),
     topicCache: new Map(),
     personBio: new Map(),
-    personNotes: new Map(),
     personBioLoads: new Map(),
     loadedLines: new Set(),
     lineLoads: new Map(),
     ...overrides,
   };
 }
+
+test('传记内链保留原文，只链接已编目的首次提及，重叠时用完整称谓', () => {
+  const paragraphs = linkedParagraphs(
+    ['<记>母窦太后。', '窦太后与匈奴约和亲。'],
+    [
+      { text: '窦', personId: 'another-person' },
+      { text: '窦太后', personId: 'dou-yifang' },
+    ],
+  );
+  assert.match(paragraphs[0], /^&lt;记&gt;母<a [^>]+href="\/people\/dou-yifang"[^>]*>窦太后<\/a>。$/);
+  assert.equal(paragraphs[1], '窦太后与匈奴约和亲。');
+  // 用同一目标的不同称谓时，全文仍只链接一次。
+  assert.deepEqual(
+    linkedParagraphs(
+      ['甲与乙。', '又见甲。'],
+      [
+        { text: '甲', personId: 'p' },
+        { text: '乙', personId: 'p' },
+      ],
+    ).map((text) => (text.match(/<a /g) ?? []).length),
+    [1, 0],
+  );
+});
+
+test('传记跨实体链接走对应栏目，同 ID 的人、地名与事件不会互相吞掉', () => {
+  const [first, second] = linkedBiography(
+    {
+      bioLinks: [{ text: '张巡', personId: 'shared' }],
+      proseLinks: {
+        bio: [
+          { text: '长安', kind: 'place', id: 'shared', occurrence: 1 },
+          { text: '长安之战', kind: 'event', id: 'shared' },
+        ],
+      },
+    },
+    ['张巡、长安之战与长安。', '又至长安，闻长安之战。'],
+  );
+  assert.match(first, /href="\/people\/shared"[^>]*>张巡<\/a>/);
+  assert.match(first, /href="\/events\/shared"[^>]*>长安之战<\/a>/);
+  assert.match(first, /href="\/places\/shared"[^>]*>长安<\/a>/);
+  assert.equal(second, '又至长安，闻长安之战。');
+});
+
+test('跨段标注保留原文的同词次序，首段只有年号时不提前生成地名链接', () => {
+  const links = [{ text: '长安', kind: 'place' as const, id: 'changan', occurrence: 2 }];
+  const paragraphs = ['长安三年，居长安宫。', '次年收复长安，遂至长安。'];
+  assert.deepEqual(linkedParagraphs(paragraphs.slice(0, 1), links), [paragraphs[0]]);
+  const [first, second] = linkedParagraphs(paragraphs, links);
+  assert.equal(first, paragraphs[0]);
+  assert.match(second, /^次年收复<a [^>]*href="\/places\/changan"[^>]*>长安<\/a>，遂至长安。$/);
+});
 
 function makePalette(overrides: Partial<Palette> = {}): Palette {
   return {
@@ -112,6 +163,22 @@ test('人物卡转义关系注记、分类名与生平事件名', () => {
   assert.ok(html.includes('&lt;script&gt;cat&lt;/script&gt;'));
   assert.ok(html.includes('note&#39;s &quot;&lt;payload&gt;&quot;'));
   assert.ok(html.includes('a&quot;b&#39;c'));
+});
+
+test('年表卡和年份摘要沿用事件字段自己的内链，不将另一段的同名词或书名误链', () => {
+  const record = event({
+    id: 'two-prose-fields',
+    desc: '刘备在此。《曹操集》另载。刘备还。',
+    result: '曹操还。',
+    proseLinks: { desc: [{ text: '刘备', personId: 'liu-bei' }], result: [{ text: '曹操', personId: 'cao-cao' }] },
+  });
+  const card = renderEventCard(makeContext(), record);
+  assert.equal((card.match(/class="lt-bio-link"/g) ?? []).length, 2);
+  assert.match(card, /href="\/people\/cao-cao"[^>]*>曹操<\/a>还。/);
+  assert.match(card, /《曹操集》另载。刘备还。/);
+  const excerpt = eventSummary(record, { excerpt: 'sentence' });
+  assert.match(excerpt, /href="\/people\/liu-bei"[^>]*>刘备<\/a>在此。/);
+  assert.doesNotMatch(excerpt, /曹操/);
 });
 
 test('事件卡转义名称、地点、描述与出处', () => {

@@ -207,7 +207,15 @@
           "part": "卷二百五十八·列传第十七·曹玮传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "曹玮",
+            "personId": "cao-wei"
+          }
+        ]
+      }
     },
     {
       "id": "tianxi-baixiang",
@@ -227,7 +235,19 @@
           "part": "卷三百一十·列传第六十九·李迪传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "冯拯",
+            "personId": "feng-zheng"
+          },
+          {
+            "text": "丁谓",
+            "personId": "ding-wei"
+          }
+        ]
+      }
     },
     {
       "id": "qianxing-bianhengzhou",
@@ -247,7 +267,23 @@
           "part": "卷三百一十·列传第六十九·李迪传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "寇准",
+            "personId": "kou-zhun"
+          },
+          {
+            "text": "曹玮",
+            "personId": "cao-wei"
+          },
+          {
+            "text": "丁谓",
+            "personId": "ding-wei"
+          }
+        ]
+      }
     },
     {
       "id": "mingdao-zaixiang",
@@ -267,7 +303,15 @@
           "part": "卷三百一十·列传第六十九·李迪传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "吕夷简",
+            "personId": "lv-yijian"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -305,6 +349,32 @@
       "work": "宋史",
       "part": "卷二百五十八·列传第十七·曹玮传",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "曹玮",
+      "personId": "cao-wei"
+    },
+    {
+      "text": "寇准",
+      "personId": "kou-zhun"
+    },
+    {
+      "text": "丁谓",
+      "personId": "ding-wei"
+    },
+    {
+      "text": "吕夷简",
+      "personId": "lv-yijian"
+    },
+    {
+      "text": "王曾",
+      "personId": "wang-zeng"
+    },
+    {
+      "text": "张知白",
+      "personId": "zhang-zhibai"
     }
   ]
 }

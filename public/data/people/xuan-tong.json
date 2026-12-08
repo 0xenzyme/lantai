@@ -118,7 +118,15 @@
           "part": "卷25·宣统皇帝本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "载沣",
+            "personId": "zai-feng"
+          }
+        ]
+      }
     },
     {
       "id": "xuan-tong-zeren-neige",
@@ -146,7 +154,15 @@
           "part": "卷25·宣统皇帝本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "袁世凯",
+            "personId": "yuan-shikai"
+          }
+        ]
+      }
     },
     {
       "id": "qingdi-tuiwei",
@@ -160,7 +176,16 @@
           "part": "卷25·宣统皇帝本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "中华民国",
+            "kind": "era",
+            "id": "minguo"
+          }
+        ]
+      }
     },
     {
       "id": "zhang-xun-fubi",
@@ -183,5 +208,28 @@
       "part": "宣统皇帝本纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "载沣",
+      "personId": "zai-feng"
+    },
+    {
+      "text": "袁世凯",
+      "personId": "yuan-shikai"
+    },
+    {
+      "text": "隆裕太后",
+      "personId": "long-yu"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "中华民国",
+        "kind": "era",
+        "id": "minguo"
+      }
+    ]
+  }
 }

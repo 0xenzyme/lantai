@@ -129,7 +129,15 @@
           "part": "卷074",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "朱然",
+            "personId": "zhu-ran"
+          }
+        ]
+      }
     },
     {
       "id": "jiaping-zu",
@@ -163,5 +171,28 @@
       "part": "卷074",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "蒋济",
+      "personId": "jiang-ji"
+    },
+    {
+      "text": "张辽",
+      "personId": "zhang-liao"
+    },
+    {
+      "text": "朱然",
+      "personId": "zhu-ran"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "寿春",
+        "kind": "place",
+        "id": "shouchun"
+      }
+    ]
+  }
 }

@@ -156,7 +156,24 @@
           "part": "卷012",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "韩王信",
+            "personId": "han-wang-xin"
+          },
+          {
+            "text": "淮阴侯",
+            "personId": "han-xin"
+          },
+          {
+            "text": "平城",
+            "kind": "place",
+            "id": "datong"
+          }
+        ]
+      }
     },
     {
       "id": "fan-dai-zi-li",
@@ -203,7 +220,19 @@
           "part": "卷012",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "周勃",
+            "personId": "zhou-bo"
+          },
+          {
+            "text": "樊哙",
+            "personId": "fan-kuai"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -252,5 +281,42 @@
       "part": "卷012",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "卢绾",
+      "personId": "lu-wan"
+    },
+    {
+      "text": "韩王信",
+      "personId": "han-wang-xin"
+    },
+    {
+      "text": "淮阴侯",
+      "personId": "han-xin"
+    },
+    {
+      "text": "周勃",
+      "personId": "zhou-bo"
+    },
+    {
+      "text": "樊哙",
+      "personId": "fan-kuai"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "平城",
+        "kind": "place",
+        "id": "datong"
+      },
+      {
+        "text": "邯郸",
+        "kind": "place",
+        "id": "handan",
+        "occurrence": 1
+      }
+    ]
+  }
 }

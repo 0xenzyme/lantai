@@ -61,7 +61,15 @@
           "kind": "classic"
         }
       ],
-      "note": "孝武帝时归高澄为妻。"
+      "note": "孝武帝时归高澄为妻。",
+      "proseLinks": {
+        "note": [
+          {
+            "text": "高澄",
+            "personId": "gao-cheng"
+          }
+        ]
+      }
     },
     {
       "id": "yuan-hou-zi",
@@ -98,5 +106,25 @@
       "part": "卷009·后宫",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "高澄",
+      "personId": "gao-cheng"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "邺城",
+        "kind": "place",
+        "id": "yecheng"
+      },
+      {
+        "text": "南北朝",
+        "kind": "era",
+        "id": "northern-southern"
+      }
+    ]
+  }
 }

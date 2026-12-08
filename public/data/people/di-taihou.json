@@ -124,7 +124,21 @@
           "part": "秦始皇本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "吕不韦",
+            "personId": "lv-buwei"
+          },
+          {
+            "text": "邯郸",
+            "kind": "place",
+            "id": "handan",
+            "occurrence": 1
+          }
+        ]
+      }
     },
     {
       "id": "gui-qin",
@@ -139,7 +153,16 @@
           "part": "吕不韦列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "邯郸",
+            "kind": "place",
+            "id": "handan"
+          }
+        ]
+      }
     },
     {
       "id": "lao-ai-zhi-luan",
@@ -159,7 +182,20 @@
           "part": "秦始皇本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "嫪毐",
+            "personId": "lao-ai"
+          },
+          {
+            "text": "咸阳",
+            "kind": "place",
+            "id": "xianyang"
+          }
+        ]
+      }
     },
     {
       "id": "gui-xianyang",
@@ -179,7 +215,17 @@
           "part": "秦始皇本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "咸阳",
+            "kind": "place",
+            "id": "xianyang",
+            "occurrence": 1
+          }
+        ]
+      }
     },
     {
       "id": "hong-shi-di-taihou",
@@ -213,5 +259,29 @@
       "part": "吕不韦列传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "吕不韦",
+      "personId": "lv-buwei"
+    },
+    {
+      "text": "嫪毐",
+      "personId": "lao-ai"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "邯郸",
+        "kind": "place",
+        "id": "handan"
+      },
+      {
+        "text": "咸阳",
+        "kind": "place",
+        "id": "xianyang"
+      }
+    ]
+  }
 }

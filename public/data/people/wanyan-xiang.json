@@ -157,7 +157,16 @@
           "part": "卷十·本纪第十·章宗纪二",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "北京",
+            "kind": "place",
+            "id": "beijing"
+          }
+        ]
+      }
     },
     {
       "id": "xiang-jijin",
@@ -176,7 +185,16 @@
           "part": "卷十一·本纪第十一·章宗纪三",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "北京",
+            "kind": "place",
+            "id": "beijing"
+          }
+        ]
+      }
     },
     {
       "id": "xiang-hong",
@@ -209,5 +227,20 @@
       "part": "卷十一·本纪第十一·章宗纪三",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "金世宗",
+      "personId": "wanyan-yong"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "北京",
+        "kind": "place",
+        "id": "beijing"
+      }
+    ]
+  }
 }

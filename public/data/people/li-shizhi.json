@@ -91,7 +91,15 @@
           "part": "卷99·列传第四十九 李适之",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "牛仙客",
+            "personId": "niu-xian-ke"
+          }
+        ]
+      }
     },
     {
       "id": "li-shizhi-dismissed-yichun",
@@ -107,7 +115,15 @@
           "part": "卷99·列传第四十九 李适之",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李林甫",
+            "personId": "li-lin-fu"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -125,6 +141,16 @@
       "work": "旧唐书",
       "part": "卷9·本纪第九 玄宗下",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "牛仙客",
+      "personId": "niu-xian-ke"
+    },
+    {
+      "text": "李林甫",
+      "personId": "li-lin-fu"
     }
   ]
 }

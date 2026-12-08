@@ -145,7 +145,15 @@
           "part": "魏世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "苏代",
+            "personId": "su-dai"
+          }
+        ]
+      }
     },
     {
       "id": "weianxi-handan",
@@ -159,7 +167,16 @@
           "part": "魏世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "邯郸",
+            "kind": "place",
+            "id": "handan"
+          }
+        ]
+      }
     },
     {
       "id": "weianxi-five-states",
@@ -185,6 +202,32 @@
       "work": "資治通鑑",
       "part": "卷006",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "魏昭王",
+      "personId": "wei-zhaowang"
+    },
+    {
+      "text": "苏代",
+      "personId": "su-dai"
+    },
+    {
+      "text": "秦昭王",
+      "personId": "ying-ji"
+    },
+    {
+      "text": "信陵君",
+      "personId": "wei-wuji"
+    },
+    {
+      "text": "蒙骜",
+      "personId": "meng-ao"
+    },
+    {
+      "text": "景湣王",
+      "personId": "wei-jinminwang"
     }
   ]
 }

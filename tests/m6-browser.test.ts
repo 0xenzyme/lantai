@@ -641,17 +641,29 @@ test('M6 production 移动导航、键盘、缩放和快速导航', { timeout: 9
   await page.locator('#lt-site-menu a[href="/people"]').click();
   await ready(page, '.lt-directory-page');
   assert.equal(new URL(page.url()).pathname, '/people');
-  await page.locator('[data-filter-open]').click();
-  assert.equal(
-    await page.locator('[data-filter-dialog]').evaluate((dialog) => (dialog as HTMLDialogElement).open),
-    true,
+  const period = page.getByRole('combobox', { name: '所属时期' });
+  const tang = await period.locator('option[value*="dynasty=tang"]').getAttribute('value');
+  await period.selectOption(tang!);
+  await page.waitForURL((url) => url.searchParams.get('dynasty') === 'tang');
+  await ready(page, '#people-results-summary');
+  // 重新打开这个筛选链接时，读者可能在数据到达前用键盘跳到正文。
+  let resumePeople!: () => void;
+  const pendingPeople = new Promise<void>((resolve) => (resumePeople = resolve));
+  await page.route(
+    '**/data/people.json',
+    async (route) => {
+      await pendingPeople;
+      await route.continue();
+    },
+    { times: 1 },
   );
-  await page.locator('[data-filter-dialog] input[name="dynasty"][value="tang"]').check();
-  await page.locator('[data-filter-dialog] button[type="submit"]').click();
-  await ready(page, '.lt-directory-page');
+  await page.reload({ waitUntil: 'domcontentloaded' });
+  await ready(page, '#site-page[aria-busy="true"] .lt-state-page');
   assert.match(page.url(), /dynasty=tang/);
   await page.locator('.lt-skip-link').focus();
   await page.keyboard.press('Enter');
+  resumePeople();
+  await ready(page, '#site-page[aria-busy="false"] .lt-directory-page');
   assert.equal(await page.evaluate(() => document.activeElement?.id), 'main-content');
 
   for (const route of ['/people/li-bai', '/events/anshi-zhiluan', '/collections/rujia-chuancheng?tab=relations']) {

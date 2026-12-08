@@ -270,7 +270,15 @@
           "part": "卷009·元帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王政君",
+            "personId": "wang-zhengjun"
+          }
+        ]
+      }
     },
     {
       "id": "xiao-wang-zhi",
@@ -285,7 +293,15 @@
           "part": "卷009·元帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "萧望之",
+            "personId": "xiao-wang-zhi"
+          }
+        ]
+      }
     },
     {
       "id": "zhizhi",
@@ -300,7 +316,15 @@
           "part": "卷009·元帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "陈汤",
+            "personId": "chen-tang"
+          }
+        ]
+      }
     },
     {
       "id": "zhaojun-chusai",
@@ -315,7 +339,16 @@
           "part": "卷009·元帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "呼韩邪单于来朝",
+            "kind": "event",
+            "id": "huhanxie-laichao"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -329,5 +362,44 @@
       "part": "卷098·元后传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "王政君",
+      "personId": "wang-zhengjun"
+    },
+    {
+      "text": "萧望之",
+      "personId": "xiao-wang-zhi"
+    },
+    {
+      "text": "贡禹",
+      "personId": "gong-yu"
+    },
+    {
+      "text": "韦玄成",
+      "personId": "wei-xuan-cheng"
+    },
+    {
+      "text": "匡衡",
+      "personId": "kuang-heng"
+    },
+    {
+      "text": "冯奉世",
+      "personId": "feng-fengshi"
+    },
+    {
+      "text": "陈汤",
+      "personId": "chen-tang"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "呼韩邪单于来朝",
+        "kind": "event",
+        "id": "huhanxie-laichao"
+      }
+    ]
+  }
 }

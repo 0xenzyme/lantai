@@ -123,7 +123,15 @@
           "part": "卷十六",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "冯拯",
+            "personId": "feng-zheng"
+          }
+        ]
+      }
     },
     {
       "id": "anshi-suizhou",
@@ -159,7 +167,15 @@
           "part": "真宗纪一",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王钦若",
+            "personId": "wang-qinruo"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -177,6 +193,16 @@
       "work": "续资治通鉴",
       "part": "卷十六",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "冯拯",
+      "personId": "feng-zheng"
+    },
+    {
+      "text": "王钦若",
+      "personId": "wang-qinruo"
     }
   ]
 }

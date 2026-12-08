@@ -132,7 +132,19 @@
           "part": "卷56·列传第六 罗艺",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "窦建德",
+            "personId": "dou-jian-de"
+          },
+          {
+            "text": "高开道",
+            "personId": "gao-kaidao"
+          }
+        ]
+      }
     },
     {
       "id": "shou-youzhou",
@@ -172,7 +184,15 @@
           "part": "卷190·唐纪六",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘黑闼",
+            "personId": "liu-heita"
+          }
+        ]
+      }
     },
     {
       "id": "jingzhou-panluan",
@@ -236,5 +256,32 @@
       "part": "卷192·唐纪八",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "宇文化及",
+      "personId": "yu-wen-huaji"
+    },
+    {
+      "text": "窦建德",
+      "personId": "dou-jian-de"
+    },
+    {
+      "text": "高开道",
+      "personId": "gao-kaidao"
+    },
+    {
+      "text": "刘黑闼",
+      "personId": "liu-heita"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "襄阳",
+        "kind": "place",
+        "id": "xiangyang"
+      }
+    ]
+  }
 }

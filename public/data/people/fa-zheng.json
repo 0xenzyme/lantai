@@ -198,7 +198,16 @@
           "part": "卷六十八",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "成都",
+            "kind": "place",
+            "id": "chengdu"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -222,5 +231,48 @@
       "part": "卷六十九",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "孟达",
+      "personId": "meng-da"
+    },
+    {
+      "text": "刘璋",
+      "personId": "liu-zhang"
+    },
+    {
+      "text": "许靖",
+      "personId": "xu-jing"
+    },
+    {
+      "text": "诸葛亮",
+      "personId": "zhuge-liang"
+    },
+    {
+      "text": "曹操",
+      "personId": "cao-cao"
+    },
+    {
+      "text": "夏侯渊",
+      "personId": "xiahou-yuan"
+    },
+    {
+      "text": "张郃",
+      "personId": "zhang-he"
+    },
+    {
+      "text": "黄忠",
+      "personId": "huang-zhong"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "成都",
+        "kind": "place",
+        "id": "chengdu"
+      }
+    ]
+  }
 }

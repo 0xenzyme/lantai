@@ -1,4 +1,67 @@
 {
+  "proseLinks": {
+    "body": [
+      {
+        "text": "廉颇",
+        "personId": "lian-po"
+      },
+      {
+        "text": "白起",
+        "personId": "bai-qi"
+      },
+      {
+        "text": "王翦",
+        "personId": "wang-jian"
+      },
+      {
+        "text": "李牧",
+        "personId": "li-mu"
+      }
+    ],
+    "summary": [
+      {
+        "text": "白起",
+        "personId": "bai-qi"
+      },
+      {
+        "text": "廉颇",
+        "personId": "lian-po"
+      },
+      {
+        "text": "李牧",
+        "personId": "li-mu"
+      },
+      {
+        "text": "王翦",
+        "personId": "wang-jian"
+      }
+    ],
+    "listBasis": [
+      {
+        "text": "白起",
+        "personId": "bai-qi"
+      },
+      {
+        "text": "王翦",
+        "personId": "wang-jian"
+      },
+      {
+        "text": "廉颇",
+        "personId": "lian-po"
+      },
+      {
+        "text": "李牧",
+        "personId": "li-mu"
+      }
+    ],
+    "member:lian-po": [
+      {
+        "text": "长平",
+        "kind": "place",
+        "id": "changping"
+      }
+    ]
+  },
   "id": "zhanguo-sida-mingjiang",
   "status": "published",
   "name": "战国四大名将",
@@ -88,7 +151,44 @@
       "activePlaces": [
         "jiangling"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "秦昭王",
+          "personId": "ying-ji"
+        },
+        {
+          "text": "公孙喜",
+          "personId": "gongsun-xi"
+        },
+        {
+          "text": "廉颇",
+          "personId": "lian-po"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "长平之战",
+            "kind": "event",
+            "id": "changping-zhizhan"
+          },
+          {
+            "text": "长平",
+            "kind": "place",
+            "id": "changping",
+            "occurrence": 1
+          },
+          {
+            "text": "邯郸",
+            "kind": "place",
+            "id": "handan"
+          }
+        ]
+      },
+      "aliases": [
+        "武安君"
+      ]
     },
     {
       "id": "wang-jian",
@@ -116,7 +216,42 @@
         "handan",
         "beijing"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "秦王政",
+          "personId": "ying-zheng"
+        },
+        {
+          "text": "桓齮",
+          "personId": "huan-yi"
+        },
+        {
+          "text": "杨端和",
+          "personId": "yang-duanhe"
+        },
+        {
+          "text": "李牧",
+          "personId": "li-mu"
+        },
+        {
+          "text": "李信",
+          "personId": "li-xin"
+        },
+        {
+          "text": "王贲",
+          "personId": "wang-ben"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "邯郸",
+            "kind": "place",
+            "id": "handan"
+          }
+        ]
+      }
     },
     {
       "id": "lian-po",
@@ -142,7 +277,61 @@
       "activePlaces": [
         "handan"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "赵惠文王",
+          "personId": "zhao-he"
+        },
+        {
+          "text": "秦昭王",
+          "personId": "ying-ji"
+        },
+        {
+          "text": "蔺相如",
+          "personId": "lin-xiangru"
+        },
+        {
+          "text": "赵奢",
+          "personId": "zhao-she"
+        },
+        {
+          "text": "赵孝成王",
+          "personId": "zhao-xiaochengwang"
+        },
+        {
+          "text": "白起",
+          "personId": "bai-qi"
+        },
+        {
+          "text": "悼襄王",
+          "personId": "zhao-daoxiangwang"
+        },
+        {
+          "text": "乐乘",
+          "personId": "yue-cheng"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "邯郸",
+            "kind": "place",
+            "id": "handan"
+          },
+          {
+            "text": "长平",
+            "kind": "place",
+            "id": "changping",
+            "occurrence": 1
+          },
+          {
+            "text": "寿春",
+            "kind": "place",
+            "id": "shouchun"
+          }
+        ]
+      }
     },
     {
       "id": "li-mu",
@@ -168,7 +357,25 @@
       "activePlaces": [
         "daijun"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "悼襄王",
+          "personId": "zhao-daoxiangwang"
+        },
+        {
+          "text": "王翦",
+          "personId": "wang-jian"
+        },
+        {
+          "text": "秦始皇",
+          "personId": "ying-zheng"
+        }
+      ],
+      "aliases": [
+        "李牧",
+        "武安君"
+      ]
     }
   ],
   "resolvedRelations": [],
@@ -244,7 +451,25 @@
           "part": "卷四十三·卷043）",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "廉颇",
+            "personId": "lian-po"
+          },
+          {
+            "text": "白起",
+            "personId": "bai-qi"
+          }
+        ],
+        "result": [
+          {
+            "text": "白起",
+            "personId": "bai-qi"
+          }
+        ]
+      }
     },
     {
       "id": "fanwu-zhizhan",
@@ -295,7 +520,21 @@
           "part": "卷六",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "李牧",
+            "personId": "li-mu"
+          }
+        ],
+        "result": [
+          {
+            "text": "李牧",
+            "personId": "li-mu"
+          }
+        ]
+      }
     },
     {
       "id": "qin-mie-chu",
@@ -359,7 +598,21 @@
           "part": "卷六·卷006）",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "王翦",
+            "personId": "wang-jian"
+          }
+        ],
+        "result": [
+          {
+            "text": "王翦",
+            "personId": "wang-jian"
+          }
+        ]
+      }
     },
     {
       "id": "qin-mie-zhao",
@@ -423,7 +676,26 @@
           "part": "卷四十三·卷043）",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "王翦",
+            "personId": "wang-jian"
+          },
+          {
+            "text": "邯郸",
+            "kind": "place",
+            "id": "handan"
+          }
+        ],
+        "result": [
+          {
+            "text": "王翦",
+            "personId": "wang-jian"
+          }
+        ]
+      }
     }
   ]
 }

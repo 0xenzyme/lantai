@@ -79,7 +79,15 @@
           "part": "卷085·晋纪七·太安二年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "张昌",
+            "personId": "zhang-chang"
+          }
+        ]
+      }
     },
     {
       "id": "taian-two-zhouqi-jiaodong",
@@ -99,7 +107,19 @@
           "part": "卷058·周玘传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "周玘",
+            "personId": "zhou-qi"
+          },
+          {
+            "text": "陈敏",
+            "personId": "chen-min"
+          }
+        ]
+      }
     },
     {
       "id": "yongxing-one-si",
@@ -119,7 +139,24 @@
           "part": "卷058·周玘传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "陈敏",
+            "personId": "chen-min"
+          },
+          {
+            "text": "周玘",
+            "personId": "zhou-qi"
+          },
+          {
+            "text": "建康",
+            "kind": "place",
+            "id": "nanjing"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -133,5 +170,43 @@
       "part": "卷100·张昌传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "张昌",
+      "personId": "zhang-chang"
+    },
+    {
+      "text": "周玘",
+      "personId": "zhou-qi"
+    },
+    {
+      "text": "陈敏",
+      "personId": "chen-min"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "徐州",
+        "kind": "place",
+        "id": "xuzhou"
+      },
+      {
+        "text": "扬州",
+        "kind": "place",
+        "id": "yangzhou"
+      },
+      {
+        "text": "寿春",
+        "kind": "place",
+        "id": "shouchun"
+      },
+      {
+        "text": "建康",
+        "kind": "place",
+        "id": "nanjing"
+      }
+    ]
+  }
 }

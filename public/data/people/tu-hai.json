@@ -103,7 +103,15 @@
           "part": "卷251·图海传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "吴三桂",
+            "personId": "wu-sangui"
+          }
+        ]
+      }
     },
     {
       "id": "tu-hai-dalu-buerdni-1675",
@@ -155,7 +163,20 @@
           "part": "卷251·图海传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "赵良栋",
+            "personId": "zhao-liang-dong"
+          },
+          {
+            "text": "汉中",
+            "kind": "place",
+            "id": "hanzhong"
+          }
+        ]
+      }
     },
     {
       "id": "tu-hai-zu-1681",
@@ -188,5 +209,24 @@
       "part": "卷6·圣祖本纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "吴三桂",
+      "personId": "wu-sangui"
+    },
+    {
+      "text": "赵良栋",
+      "personId": "zhao-liang-dong"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "汉中",
+        "kind": "place",
+        "id": "hanzhong"
+      }
+    ]
+  }
 }

@@ -132,7 +132,15 @@
           "part": "卷217·于慎行传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "张居正",
+            "personId": "zhang-juzheng"
+          }
+        ]
+      }
     },
     {
       "id": "lv-tiaoyang-guizang-1578",
@@ -211,5 +219,25 @@
       "part": "卷219·马自强传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "张居正",
+      "personId": "zhang-juzheng"
+    },
+    {
+      "text": "张四维",
+      "personId": "zhang-siwei"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "江陵",
+        "kind": "place",
+        "id": "jiangling",
+        "occurrence": 2
+      }
+    ]
+  }
 }

@@ -106,7 +106,15 @@
           "part": "卷182·隋纪六",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "杜伏威",
+            "personId": "du-fuwei"
+          }
+        ]
+      }
     },
     {
       "id": "xian-jiangdu-chengdi",
@@ -126,7 +134,19 @@
           "part": "卷187·唐纪三",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "沈法兴",
+            "personId": "shen-faxing"
+          },
+          {
+            "text": "杜伏威",
+            "personId": "du-fuwei"
+          }
+        ]
+      }
     },
     {
       "id": "po-faxing-du-yuhang",
@@ -141,7 +161,15 @@
           "part": "卷188·唐纪四",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "辅公祏",
+            "personId": "fu-gongshi"
+          }
+        ]
+      }
     },
     {
       "id": "jiang-tang-fuzhu",
@@ -164,7 +192,15 @@
           "part": "卷190·唐纪六",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "杜伏威",
+            "personId": "du-fuwei"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -213,5 +249,28 @@
       "part": "卷190·唐纪六",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "杜伏威",
+      "personId": "du-fuwei"
+    },
+    {
+      "text": "沈法兴",
+      "personId": "shen-faxing"
+    },
+    {
+      "text": "辅公祏",
+      "personId": "fu-gongshi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "隋朝",
+        "kind": "era",
+        "id": "sui"
+      }
+    ]
+  }
 }

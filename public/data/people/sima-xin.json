@@ -141,7 +141,28 @@
           "part": "卷007·项羽本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "章邯",
+            "personId": "zhang-han"
+          },
+          {
+            "text": "赵高",
+            "personId": "zhao-gao"
+          },
+          {
+            "text": "项羽",
+            "personId": "xiang-yu"
+          },
+          {
+            "text": "咸阳",
+            "kind": "place",
+            "id": "xianyang"
+          }
+        ]
+      }
     },
     {
       "id": "feng-saiwang",
@@ -166,7 +187,32 @@
           "part": "卷009·汉纪一",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "项羽",
+            "personId": "xiang-yu"
+          },
+          {
+            "text": "项梁",
+            "personId": "xiang-liang"
+          },
+          {
+            "text": "章邯",
+            "personId": "zhang-han"
+          },
+          {
+            "text": "董翳",
+            "personId": "dong-yi"
+          },
+          {
+            "text": "咸阳",
+            "kind": "place",
+            "id": "xianyang"
+          }
+        ]
+      }
     },
     {
       "id": "jiang-han-fu-chu",
@@ -192,7 +238,15 @@
           "part": "卷009·汉纪一",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "项羽",
+            "personId": "xiang-yu"
+          }
+        ]
+      }
     },
     {
       "id": "si-yu-shui",
@@ -217,7 +271,19 @@
           "part": "卷010·汉纪二",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "项羽",
+            "personId": "xiang-yu"
+          },
+          {
+            "text": "海春侯",
+            "personId": "cao-jiu"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -256,5 +322,40 @@
       "part": "卷010·汉纪二",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "项梁",
+      "personId": "xiang-liang"
+    },
+    {
+      "text": "曹咎",
+      "personId": "cao-jiu"
+    },
+    {
+      "text": "项羽",
+      "personId": "xiang-yu"
+    },
+    {
+      "text": "章邯",
+      "personId": "zhang-han"
+    },
+    {
+      "text": "董翳",
+      "personId": "dong-yi"
+    },
+    {
+      "text": "赵高",
+      "personId": "zhao-gao"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "咸阳",
+        "kind": "place",
+        "id": "xianyang"
+      }
+    ]
+  }
 }

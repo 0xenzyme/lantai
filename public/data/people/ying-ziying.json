@@ -136,7 +136,15 @@
           "part": "卷006·秦始皇本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "赵高",
+            "personId": "zhao-gao"
+          }
+        ]
+      }
     },
     {
       "id": "zhu-zhao-gao",
@@ -151,7 +159,15 @@
           "part": "卷006·秦始皇本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "赵高",
+            "personId": "zhao-gao"
+          }
+        ]
+      }
     },
     {
       "id": "qin-miewang",
@@ -165,7 +181,16 @@
           "part": "卷008·高祖本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "咸阳",
+            "kind": "place",
+            "id": "xianyang"
+          }
+        ]
+      }
     },
     {
       "id": "wei-xiang-yu-suo-sha",
@@ -181,7 +206,15 @@
           "part": "卷006·秦始皇本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "项籍",
+            "personId": "xiang-yu"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -220,5 +253,24 @@
       "part": "卷八·秦纪三",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "赵高",
+      "personId": "zhao-gao"
+    },
+    {
+      "text": "项籍",
+      "personId": "xiang-yu"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "咸阳",
+        "kind": "place",
+        "id": "xianyang"
+      }
+    ]
+  }
 }

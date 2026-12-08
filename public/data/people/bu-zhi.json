@@ -163,7 +163,20 @@
           "part": "吴书·张顾诸葛步传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "孙权",
+            "personId": "sun-quan"
+          },
+          {
+            "text": "长沙",
+            "kind": "place",
+            "id": "changsha"
+          }
+        ]
+      }
     },
     {
       "id": "bai-piaoqi",
@@ -177,7 +190,15 @@
           "part": "吴书·张顾诸葛步传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "孙权",
+            "personId": "sun-quan"
+          }
+        ]
+      }
     },
     {
       "id": "chiwu-chengxiang",
@@ -220,5 +241,33 @@
       "part": "卷七十五·魏纪七",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "孙权",
+      "personId": "sun-quan"
+    },
+    {
+      "text": "诸葛瑾",
+      "personId": "zhuge-jin"
+    },
+    {
+      "text": "顾雍",
+      "personId": "gu-yong"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "长沙",
+        "kind": "place",
+        "id": "changsha"
+      },
+      {
+        "text": "武昌",
+        "kind": "place",
+        "id": "wuchang"
+      }
+    ]
+  }
 }

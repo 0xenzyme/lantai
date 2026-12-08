@@ -1228,7 +1228,15 @@
           "part": "魏书·武帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "张郃",
+            "personId": "zhang-he"
+          }
+        ]
+      }
     },
     {
       "id": "bailangshan-zhizhan",
@@ -1242,7 +1250,15 @@
           "part": "魏书·武帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "蹋顿",
+            "personId": "ta-dun"
+          }
+        ]
+      }
     },
     {
       "id": "chibi-zhizhan",
@@ -1279,5 +1295,128 @@
       "part": "魏书·武帝纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "桥玄",
+      "personId": "qiao-xuan"
+    },
+    {
+      "text": "董卓",
+      "personId": "dong-zhuo"
+    },
+    {
+      "text": "曹洪",
+      "personId": "cao-hong"
+    },
+    {
+      "text": "袁绍",
+      "personId": "yuan-shao"
+    },
+    {
+      "text": "张郃",
+      "personId": "zhang-he"
+    },
+    {
+      "text": "张辽",
+      "personId": "zhang-liao"
+    },
+    {
+      "text": "蹋顿",
+      "personId": "ta-dun"
+    },
+    {
+      "text": "刘表",
+      "personId": "liu-biao"
+    },
+    {
+      "text": "刘备",
+      "personId": "liu-bei"
+    },
+    {
+      "text": "马超",
+      "personId": "ma-chao"
+    },
+    {
+      "text": "徐晃",
+      "personId": "xu-huang"
+    },
+    {
+      "text": "伏皇后",
+      "personId": "fu-shou"
+    },
+    {
+      "text": "夏侯渊",
+      "personId": "xiahou-yuan"
+    },
+    {
+      "text": "于禁",
+      "personId": "yu-jin"
+    },
+    {
+      "text": "曹仁",
+      "personId": "cao-ren"
+    },
+    {
+      "text": "关羽",
+      "personId": "guan-yu"
+    },
+    {
+      "text": "孙权",
+      "personId": "sun-quan"
+    },
+    {
+      "text": "曹丕",
+      "personId": "cao-pi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      },
+      {
+        "text": "济南",
+        "kind": "place",
+        "id": "jinan"
+      },
+      {
+        "text": "官渡",
+        "kind": "place",
+        "id": "guandu"
+      },
+      {
+        "text": "邺城",
+        "kind": "place",
+        "id": "yecheng"
+      },
+      {
+        "text": "襄阳",
+        "kind": "place",
+        "id": "xiangyang"
+      },
+      {
+        "text": "赤壁",
+        "kind": "place",
+        "id": "chibi"
+      },
+      {
+        "text": "潼关",
+        "kind": "place",
+        "id": "tongguan"
+      },
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      },
+      {
+        "text": "汉中",
+        "kind": "place",
+        "id": "hanzhong"
+      }
+    ]
+  }
 }

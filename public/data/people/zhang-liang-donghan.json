@@ -119,7 +119,15 @@
           "part": "孝灵帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "皇甫嵩",
+            "personId": "huangfu-song"
+          }
+        ]
+      }
     },
     {
       "id": "guangzong-zhanshi",
@@ -163,5 +171,28 @@
       "part": "卷58",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "张角",
+      "personId": "zhang-jiao"
+    },
+    {
+      "text": "皇甫嵩",
+      "personId": "huangfu-song"
+    },
+    {
+      "text": "张宝",
+      "personId": "zhang-bao"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

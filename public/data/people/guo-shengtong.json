@@ -108,7 +108,19 @@
           "part": "卷39·汉纪三十一",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘秀",
+            "personId": "liu-xiu"
+          },
+          {
+            "text": "刘植",
+            "personId": "liu-zhi-boxian"
+          }
+        ]
+      }
     },
     {
       "id": "zhengwei-huanghou",
@@ -133,7 +145,15 @@
           "part": "卷40·汉纪三十二",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "阴丽华",
+            "personId": "yin-lihua"
+          }
+        ]
+      }
     },
     {
       "id": "fei-zhongshan-taihou",
@@ -257,5 +277,28 @@
       "part": "卷44·汉纪三十六",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "刘秀",
+      "personId": "liu-xiu"
+    },
+    {
+      "text": "刘植",
+      "personId": "liu-zhi-boxian"
+    },
+    {
+      "text": "阴丽华",
+      "personId": "yin-lihua"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "东汉",
+        "kind": "era",
+        "id": "eastern-han"
+      }
+    ]
+  }
 }

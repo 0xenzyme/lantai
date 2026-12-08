@@ -150,7 +150,16 @@
           "part": "卷22·熹宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "山海关",
+            "kind": "place",
+            "id": "shanhaiguan"
+          }
+        ]
+      }
     },
     {
       "id": "xiong-tingbi-execution",
@@ -183,5 +192,25 @@
       "part": "卷22·熹宗本纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "江夏",
+        "kind": "place",
+        "id": "jiangxia"
+      },
+      {
+        "text": "沈阳",
+        "kind": "place",
+        "id": "shenyang",
+        "occurrence": 1
+      },
+      {
+        "text": "山海关",
+        "kind": "place",
+        "id": "shanhaiguan"
+      }
+    ]
+  }
 }

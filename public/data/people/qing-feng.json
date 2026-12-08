@@ -79,7 +79,19 @@
           "part": "襄公二十五年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "崔杼",
+            "personId": "cui-zhu"
+          },
+          {
+            "text": "齐景公",
+            "personId": "qi-chunqiu-jinggong"
+          }
+        ]
+      }
     },
     {
       "id": "takes-power-after-cui",
@@ -99,7 +111,15 @@
           "part": "十二諸侯年表",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "崔杼",
+            "personId": "cui-zhu"
+          }
+        ]
+      }
     },
     {
       "id": "flees-from-qi-to-wu",
@@ -165,6 +185,20 @@
       "work": "史記三家註",
       "part": "十二諸侯年表",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "崔杼",
+      "personId": "cui-zhu"
+    },
+    {
+      "text": "齐景公",
+      "personId": "qi-chunqiu-jinggong"
+    },
+    {
+      "text": "晏婴",
+      "personId": "yan-ying"
     }
   ]
 }

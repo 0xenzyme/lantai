@@ -1,4 +1,25 @@
 {
+  "proseLinks": {
+    "body": [
+      {
+        "text": "韩延徽",
+        "personId": "han-yanhui"
+      }
+    ],
+    "summary": [
+      {
+        "text": "辽朝",
+        "kind": "era",
+        "id": "liao"
+      }
+    ],
+    "step:0": [
+      {
+        "text": "韩延徽",
+        "personId": "han-yanhui"
+      }
+    ]
+  },
   "id": "nanbeimian-guan",
   "status": "published",
   "name": "南北面官制",
@@ -156,7 +177,27 @@
           "note": "将官分南北系于太宗，分别说明两面的职掌及契丹南北二院的归属。",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "辽太宗",
+            "personId": "yelv-deguang"
+          },
+          {
+            "text": "北面官",
+            "kind": "concept",
+            "id": "nanbeimian-guan"
+          }
+        ],
+        "result": [
+          {
+            "text": "北面官",
+            "kind": "concept",
+            "id": "nanbeimian-guan"
+          }
+        ]
+      }
     }
   ],
   "collectionRecords": []

@@ -75,7 +75,15 @@
           "part": "卷183·隋纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李渊",
+            "personId": "li-yuan"
+          }
+        ]
+      }
     },
     {
       "id": "liu-zhenghui-taiyuan",
@@ -143,5 +151,20 @@
       "part": "卷187·唐纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "李渊",
+      "personId": "li-yuan"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "晋阳",
+        "kind": "place",
+        "id": "taiyuan"
+      }
+    ]
+  }
 }

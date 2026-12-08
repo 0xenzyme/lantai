@@ -167,7 +167,16 @@
           "part": "卷三百八十八·李焘传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "临安",
+            "kind": "place",
+            "id": "hangzhou"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -186,5 +195,25 @@
       "part": "卷一百三十至卷一百四十九",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "宋孝宗",
+      "personId": "zhao-shen"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "成都",
+        "kind": "place",
+        "id": "chengdu"
+      },
+      {
+        "text": "临安",
+        "kind": "place",
+        "id": "hangzhou"
+      }
+    ]
+  }
 }

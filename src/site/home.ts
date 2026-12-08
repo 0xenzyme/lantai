@@ -2,7 +2,15 @@ import type { CollectionSummary, EraSummary, EventRecord, Person, PersonDetail, 
 import { bannerPicture } from './banner';
 import { collectionCategoryName, type SiteLibrary } from './data';
 import { escapeHtml } from './escape';
-import { collectionFeature, eraSummary, eventDates, eventSummary, eventType, sectionHeading } from './components';
+import {
+  linkedProse,
+  collectionFeature,
+  eraSummary,
+  eventDates,
+  eventSummary,
+  eventType,
+  sectionHeading,
+} from './components';
 import { icon } from './icons';
 
 function homeCollectionCard(library: SiteLibrary, collection: CollectionSummary): string {
@@ -32,7 +40,7 @@ function homePathCard(path: ReadingPathSummary): string {
     </div>
     <p class="lt-home-path-card-question">${escapeHtml(path.question)}</p>
     <h3><a href="/paths/${encodeURIComponent(path.id)}" data-site-link>${escapeHtml(path.title)}</a></h3>
-    <p class="lt-home-path-card-summary">${escapeHtml(path.summary)}</p>
+    <p class="lt-home-path-card-summary">${linkedProse(path, 'summary', path.summary)}</p>
     <a class="lt-home-path-card-link" href="/paths/${encodeURIComponent(path.id)}" data-site-link>开始导读 ${icon('arrow-right')}</a>
   </article>`;
 }
@@ -91,7 +99,7 @@ function homeHeroThread(
 ): string {
   const className = `lt-home-hero-thread-node lt-home-hero-thread-node-${kind}`;
   const content = `<small>${escapeHtml(label)}</small><strong>${escapeHtml(name)}</strong><span>${escapeHtml(detail)}</span>`;
-  if (!id) return `<span class="${className}">${content}</span>`;
+  if (!id) return '';
   if (kind === 'collection') {
     return `<a class="${className}" href="/collections/${encodeURIComponent(id)}" data-site-link>${content}</a>`;
   }
@@ -128,12 +136,11 @@ export function homePage(library: SiteLibrary, pathPeople: PersonDetail[] = []):
       <div class="lt-home-hero-media">${bannerPicture('home-portraits')}</div>
       <div class="lt-home-hero-shell">
         <div class="lt-home-hero-copy">
-          <p class="lt-home-hero-kicker">中国历史 · 交互式档案馆</p>
           <h1 id="home-title" tabindex="-1">纵横千年，人物相望</h1>
-          <p class="lt-home-hero-lede">以时间为经，以人物为纬</p>
+          <p class="lt-home-hero-lede">在同一张年表上，看见谁与谁生活在同一个时代。</p>
           <form class="lt-home-search" action="/search" method="get" role="search" aria-label="首页搜索" data-native-form>
             <label class="sr-only" for="home-query">全站搜索</label>
-            <div class="lt-home-search-box">${icon('search')}<input id="home-query" type="search" name="q" placeholder="搜索人物、事件、群像、年份/年号、古今地名、制度或作品……" required /><input type="hidden" name="type" value="all" /><button class="lt-home-search-submit" type="submit" aria-label="搜索">${icon('arrow-right')}</button></div>
+            <div class="lt-home-search-box">${icon('search')}<input id="home-query" type="search" name="q" placeholder="搜人物、事件、年份、地名、制度……" required /><input type="hidden" name="type" value="all" /><button class="lt-home-search-submit" type="submit" aria-label="搜索">${icon('arrow-right')}</button></div>
           </form>
           <a class="lt-home-timeline-link" href="/timeline" data-timeline-link><span>进入年表</span>${icon('arrow-right')}</a>
         </div>
@@ -145,58 +152,8 @@ export function homePage(library: SiteLibrary, pathPeople: PersonDetail[] = []):
       </div>
     </section>
     <div class="lt-home-content">
-      <nav class="lt-home-synchronicity-bar" aria-label="共时显微镜">
-        <a class="lt-home-synchronicity-link" href="/year" data-site-link>
-          ${icon('calendar')}
-          <span class="lt-home-synchronicity-copy">
-            <strong>那一年（共时切片）</strong>
-            <small>输入公元年或年号，查看当年年号、大事与在世人物</small>
-          </span>
-          ${icon('arrow-right')}
-        </a>
-        <a class="lt-home-synchronicity-link" href="/compare" data-site-link>
-          ${icon('collections')}
-          <span class="lt-home-synchronicity-copy">
-            <strong>自由对比台</strong>
-            <small>并排对照多人物生命跨度、同龄际遇与显式关系路径</small>
-          </span>
-          ${icon('arrow-right')}
-        </a>
-        <a class="lt-home-synchronicity-link" href="/places" data-site-link>
-          ${icon('eras')}
-          <span class="lt-home-synchronicity-copy">
-            <strong>一城千年</strong>
-            <small>按历代都城、重镇与古战场梳理事件与人物空间脉络</small>
-          </span>
-          ${icon('arrow-right')}
-        </a>
-        <a class="lt-home-synchronicity-link" href="/concepts" data-site-link>
-          ${icon('book')}
-          <span class="lt-home-synchronicity-copy">
-            <strong>制度与概念</strong>
-            <small>沿官制、赋役、科举与学术脉络对照推行与修正者</small>
-          </span>
-          ${icon('arrow-right')}
-        </a>
-        <a class="lt-home-synchronicity-link" href="/paths" data-site-link>
-          ${icon('timeline')}
-          <span class="lt-home-synchronicity-copy">
-            <strong>问题切片</strong>
-            <small>以历史问题为线索，分步串起列传、纪事与对比台</small>
-          </span>
-          ${icon('arrow-right')}
-        </a>
-        <a class="lt-home-synchronicity-link" href="/study" data-site-link>
-          ${icon('book')}
-          <span class="lt-home-synchronicity-copy">
-            <strong>我的书房</strong>
-            <small>管理本机收藏、自定义人物对比组合与探索足迹</small>
-          </span>
-          ${icon('arrow-right')}
-        </a>
-      </nav>
       <section class="lt-home-featured lt-home-recommendations" aria-labelledby="home-featured-title">
-        ${sectionHeading('兰台精选', { id: 'home-featured-title', className: 'lt-home-section-heading', description: '从人物、纪事与断代出发，找到下一段阅读路径。' })}
+        ${sectionHeading('兰台精选', { id: 'home-featured-title', className: 'lt-home-section-heading' })}
         <div class="lt-home-featured-grid">
           <section class="lt-home-recommendations lt-home-featured-group" aria-labelledby="home-collections-title">${sectionHeading('精选群像', { id: 'home-collections-title', level: 3, className: 'lt-home-group-heading', href: '/collections', linkLabel: '查看全部' })}${failed('collections') ? homeState('精选群像暂时无法加载。', 'collections') : recommendedCollections.length ? `<div class="lt-home-collection-list">${recommendedCollections.map((collection) => homeCollectionCard(library, collection)).join('')}</div>` : homeState('当前没有编辑精选群像。')}</section>
           <section class="lt-home-recommendations lt-home-featured-group" aria-labelledby="home-events-title">${sectionHeading('本期纪事', { id: 'home-events-title', level: 3, className: 'lt-home-group-heading', href: '/events', linkLabel: '浏览纪事' })}${featuredEvents.length ? `<ul class="lt-home-event-list">${featuredEvents.map(homeEventCard).join('')}</ul>` : homeState('纪事资料尚未载入。')}</section>
@@ -204,6 +161,59 @@ export function homePage(library: SiteLibrary, pathPeople: PersonDetail[] = []):
         </div>
       </section>
       ${homePathsSection(library.catalog?.homePaths ?? [])}
+      <section class="lt-home-tools" aria-labelledby="home-tools-title">
+        <h2 id="home-tools-title">换个角度读历史</h2>
+      <nav class="lt-home-synchronicity-bar" aria-label="探索工具">
+        <a class="lt-home-synchronicity-link" href="/year" data-site-link>
+          ${icon('calendar')}
+          <span class="lt-home-synchronicity-copy">
+            <strong>那一年</strong>
+            <small>查一个年份，看当时发生了什么</small>
+          </span>
+          ${icon('arrow-right')}
+        </a>
+        <a class="lt-home-synchronicity-link" href="/compare" data-site-link>
+          ${icon('collections')}
+          <span class="lt-home-synchronicity-copy">
+            <strong>自由对比台</strong>
+            <small>把几位人物放在一起，比较他们的一生</small>
+          </span>
+          ${icon('arrow-right')}
+        </a>
+        <a class="lt-home-synchronicity-link" href="/places" data-site-link>
+          ${icon('eras')}
+          <span class="lt-home-synchronicity-copy">
+            <strong>一城千年</strong>
+            <small>从一座城，读它历代的人与事</small>
+          </span>
+          ${icon('arrow-right')}
+        </a>
+        <a class="lt-home-synchronicity-link" href="/concepts" data-site-link>
+          ${icon('book')}
+          <span class="lt-home-synchronicity-copy">
+            <strong>制度与概念</strong>
+            <small>追溯一项制度的由来与变迁</small>
+          </span>
+          ${icon('arrow-right')}
+        </a>
+        <a class="lt-home-synchronicity-link" href="/paths" data-site-link>
+          ${icon('timeline')}
+          <span class="lt-home-synchronicity-copy">
+            <strong>问题切片</strong>
+            <small>沿一个问题，串读相关人物和事件</small>
+          </span>
+          ${icon('arrow-right')}
+        </a>
+        <a class="lt-home-synchronicity-link" href="/study" data-site-link>
+          ${icon('book')}
+          <span class="lt-home-synchronicity-copy">
+            <strong>我的书房</strong>
+            <small>重读收藏，找回看过的条目</small>
+          </span>
+          ${icon('arrow-right')}
+        </a>
+      </nav>
+      </section>
       ${homeClosing(recommendedCollections, pathPeople)}
     </div>
   </main>`;

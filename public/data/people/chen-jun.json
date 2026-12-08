@@ -162,7 +162,20 @@
           "part": "卷41",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "吴汉",
+            "personId": "wu-han"
+          },
+          {
+            "text": "济南",
+            "kind": "place",
+            "id": "jinan"
+          }
+        ]
+      }
     },
     {
       "id": "langya-jidongxian",
@@ -233,5 +246,33 @@
       "part": "卷44",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "耿弇",
+      "personId": "geng-yan"
+    },
+    {
+      "text": "吴汉",
+      "personId": "wu-han"
+    },
+    {
+      "text": "杜茂",
+      "personId": "du-mao"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "荥阳",
+        "kind": "place",
+        "id": "xingyang"
+      },
+      {
+        "text": "济南",
+        "kind": "place",
+        "id": "jinan"
+      }
+    ]
+  }
 }

@@ -1,4 +1,17 @@
 {
+  "proseLinks": {
+    "summary": [
+      {
+        "text": "杨坚",
+        "personId": "yang-jian"
+      },
+      {
+        "text": "杨坚代周",
+        "kind": "event",
+        "id": "yang-jian-dai-zhou"
+      }
+    ]
+  },
   "id": "sui",
   "name": "隋",
   "from": 581,
@@ -257,7 +270,30 @@
           "part": "高祖纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "杨坚",
+            "personId": "yang-jian"
+          },
+          {
+            "text": "周静帝宇文阐",
+            "personId": "yuwen-chan"
+          },
+          {
+            "text": "三方之乱",
+            "kind": "event",
+            "id": "yuchijiong-zhiluan"
+          }
+        ],
+        "result": [
+          {
+            "text": "杨坚",
+            "personId": "yang-jian"
+          }
+        ]
+      }
     },
     {
       "id": "keju-kaishi",
@@ -302,7 +338,15 @@
           "part": "选举",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "隋文帝",
+            "personId": "yang-jian"
+          }
+        ]
+      }
     },
     {
       "id": "sui-mie-chen",
@@ -374,7 +418,56 @@
           "part": "后主纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "隋文帝",
+            "personId": "yang-jian"
+          },
+          {
+            "text": "杨素",
+            "personId": "yang-su"
+          },
+          {
+            "text": "贺若弼",
+            "personId": "he-ruo-bi"
+          },
+          {
+            "text": "韩擒虎",
+            "personId": "han-qinhu"
+          },
+          {
+            "text": "陈后主",
+            "personId": "chen-shubao"
+          },
+          {
+            "text": "建康",
+            "kind": "place",
+            "id": "nanjing"
+          },
+          {
+            "text": "西晋",
+            "kind": "era",
+            "id": "western-jin"
+          }
+        ],
+        "result": [
+          {
+            "text": "韩擒虎",
+            "personId": "han-qinhu"
+          },
+          {
+            "text": "陈后主",
+            "personId": "chen-shubao"
+          },
+          {
+            "text": "建康",
+            "kind": "place",
+            "id": "nanjing"
+          }
+        ]
+      }
     },
     {
       "id": "dayunhe-kaozhuo",
@@ -427,7 +520,27 @@
           "part": "州郡典·河南府、古荆河州",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "隋炀帝",
+            "personId": "yang-guang"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ],
+        "result": [
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      }
     },
     {
       "id": "jiangdu-zhibian",
@@ -477,7 +590,34 @@
           "part": "宇文化及传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "宇文化及",
+            "personId": "yu-wen-huaji"
+          },
+          {
+            "text": "隋炀帝",
+            "personId": "yang-guang"
+          },
+          {
+            "text": "秦王杨浩",
+            "personId": "yang-hao"
+          }
+        ],
+        "result": [
+          {
+            "text": "秦王浩",
+            "personId": "yang-hao"
+          },
+          {
+            "text": "隋朝",
+            "kind": "era",
+            "id": "sui"
+          }
+        ]
+      }
     }
   ],
   "collections": [
@@ -485,6 +625,18 @@
   ],
   "collectionRecords": [
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "杨坚",
+            "personId": "yang-jian"
+          },
+          {
+            "text": "赵匡胤",
+            "personId": "zhao-kuangyin"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "kai-guo-huang-di",
       "name": "开国皇帝",

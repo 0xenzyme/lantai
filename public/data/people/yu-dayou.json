@@ -201,7 +201,15 @@
           "part": "卷18·世宗本纪二",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "胡宗宪",
+            "personId": "hu-zongxian"
+          }
+        ]
+      }
     },
     {
       "id": "yu-dayou-zhejiang-general",
@@ -251,7 +259,19 @@
           "part": "卷18·世宗本纪二",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "戚继光",
+            "personId": "qi-jiguang"
+          },
+          {
+            "text": "谭纶",
+            "personId": "tan-lun"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -260,5 +280,36 @@
       "part": "卷212·俞大猷传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "严嵩",
+      "personId": "yan-song"
+    },
+    {
+      "text": "胡宗宪",
+      "personId": "hu-zongxian"
+    },
+    {
+      "text": "戚继光",
+      "personId": "qi-jiguang"
+    },
+    {
+      "text": "刘显",
+      "personId": "liu-xian"
+    },
+    {
+      "text": "谭纶",
+      "personId": "tan-lun"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "广州",
+        "kind": "place",
+        "id": "guangzhou"
+      }
+    ]
+  }
 }

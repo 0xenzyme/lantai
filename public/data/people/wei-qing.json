@@ -202,7 +202,15 @@
           "part": "卷111·卫将军骠骑列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "卫子夫",
+            "personId": "wei-zifu"
+          }
+        ]
+      }
     },
     {
       "id": "henan-zhizhan",
@@ -245,7 +253,16 @@
           "part": "卷111·卫将军骠骑列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "定襄",
+            "kind": "place",
+            "id": "dingxiang"
+          }
+        ]
+      }
     },
     {
       "id": "wei-qing-zu",
@@ -274,5 +291,32 @@
       "part": "卷055·卫青霍去病传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "卫子夫",
+      "personId": "wei-zifu"
+    },
+    {
+      "text": "公孙贺",
+      "personId": "gongsun-he"
+    },
+    {
+      "text": "霍去病",
+      "personId": "huo-qubing"
+    },
+    {
+      "text": "李广",
+      "personId": "li-guang"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "定襄",
+        "kind": "place",
+        "id": "dingxiang"
+      }
+    ]
+  }
 }

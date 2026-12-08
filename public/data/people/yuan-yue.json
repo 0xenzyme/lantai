@@ -80,7 +80,15 @@
           "kind": "classic"
         }
       ],
-      "note": "闻尔朱荣肆毒河阴，南奔萧衍，梁立为魏主。"
+      "note": "闻尔朱荣肆毒河阴，南奔萧衍，梁立为魏主。",
+      "proseLinks": {
+        "note": [
+          {
+            "text": "尔朱荣",
+            "personId": "erzhu-rong"
+          }
+        ]
+      }
     },
     {
       "id": "yuan-yue-zuoxiang",
@@ -108,5 +116,20 @@
       "part": "卷022·孝文五王列传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "尔朱荣",
+      "personId": "erzhu-rong"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "河阴之变",
+        "kind": "event",
+        "id": "heyin-zhibian"
+      }
+    ]
+  }
 }

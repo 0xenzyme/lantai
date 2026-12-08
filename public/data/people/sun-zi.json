@@ -128,7 +128,15 @@
           "part": "卷六十九·黄初元年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘放",
+            "personId": "liu-fang"
+          }
+        ]
+      }
     },
     {
       "id": "jue-zhou-he",
@@ -178,7 +186,23 @@
           "part": "卷七十四·景初二年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "曹爽",
+            "personId": "cao-shuang"
+          },
+          {
+            "text": "司马宣王",
+            "personId": "sima-yi"
+          },
+          {
+            "text": "刘放",
+            "personId": "liu-fang"
+          }
+        ]
+      }
     },
     {
       "id": "xun-wei",
@@ -203,7 +227,15 @@
           "part": "卷七十五",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘放",
+            "personId": "liu-fang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -246,6 +278,20 @@
       "work": "资治通鉴",
       "part": "卷七十五",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "刘放",
+      "personId": "liu-fang"
+    },
+    {
+      "text": "曹爽",
+      "personId": "cao-shuang"
+    },
+    {
+      "text": "司马宣王",
+      "personId": "sima-yi"
     }
   ]
 }

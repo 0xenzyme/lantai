@@ -116,7 +116,16 @@
           "part": "卷507·畴人二·李善兰",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "上海",
+            "kind": "place",
+            "id": "shanghai"
+          }
+        ]
+      }
     },
     {
       "id": "li-shanlan-yi-daiweiji-shiji",
@@ -142,7 +151,15 @@
           "part": "卷507·畴人二·李善兰",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "曾国藩",
+            "personId": "zeng-guofan"
+          }
+        ]
+      }
     },
     {
       "id": "li-shanlan-ru-tongwenguan",
@@ -156,7 +173,15 @@
           "part": "卷507·畴人二·李善兰",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "郭嵩焘",
+            "personId": "guo-songtao"
+          }
+        ]
+      }
     },
     {
       "id": "li-shanlan-zu",
@@ -170,7 +195,15 @@
           "part": "卷507·畴人二·李善兰",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "梅文鼎",
+            "personId": "mei-wending"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -179,5 +212,28 @@
       "part": "卷507·畴人传·李善兰",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "曾国藩",
+      "personId": "zeng-guofan"
+    },
+    {
+      "text": "郭嵩焘",
+      "personId": "guo-songtao"
+    },
+    {
+      "text": "梅文鼎",
+      "personId": "mei-wending"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "上海",
+        "kind": "place",
+        "id": "shanghai"
+      }
+    ]
+  }
 }

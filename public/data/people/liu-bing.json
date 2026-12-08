@@ -130,7 +130,15 @@
           "part": "卷63·李杜列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "杜乔",
+            "personId": "du-qiao"
+          }
+        ]
+      }
     },
     {
       "id": "jiwei-tailingchao",
@@ -155,7 +163,19 @@
           "part": "卷052·汉纪四十四",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李固",
+            "personId": "li-gu"
+          },
+          {
+            "text": "梁冀",
+            "personId": "liang-ji"
+          }
+        ]
+      }
     },
     {
       "id": "zhaoju-xianliang",
@@ -213,7 +233,15 @@
           "part": "卷052·汉纪四十四",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李固",
+            "personId": "li-gu"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -247,5 +275,28 @@
       "part": "卷052·汉纪四十四",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "杜乔",
+      "personId": "du-qiao"
+    },
+    {
+      "text": "李固",
+      "personId": "li-gu"
+    },
+    {
+      "text": "梁冀",
+      "personId": "liang-ji"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "东汉",
+        "kind": "era",
+        "id": "eastern-han"
+      }
+    ]
+  }
 }

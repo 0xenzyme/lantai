@@ -59,7 +59,16 @@
           "part": "卷505·徐寿",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "上海",
+            "kind": "place",
+            "id": "shanghai"
+          }
+        ]
+      }
     }
   ],
   "experiences": [
@@ -75,7 +84,15 @@
           "part": "卷505·艺术传·徐寿",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "曾国藩",
+            "personId": "zeng-guofan"
+          }
+        ]
+      }
     },
     {
       "id": "xu-shou-zao-huanghu-lunchuan",
@@ -103,7 +120,16 @@
           "part": "卷505·艺术传·徐寿",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "上海",
+            "kind": "place",
+            "id": "shanghai"
+          }
+        ]
+      }
     },
     {
       "id": "xu-shou-she-gezhi-shuyuan",
@@ -118,7 +144,16 @@
           "part": "卷505·艺术传·徐寿",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "上海",
+            "kind": "place",
+            "id": "shanghai"
+          }
+        ]
+      }
     },
     {
       "id": "xu-shou-bu-yi-zhong",
@@ -142,5 +177,20 @@
       "part": "卷505·艺术传·徐寿",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "曾国藩",
+      "personId": "zeng-guofan"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "上海",
+        "kind": "place",
+        "id": "shanghai"
+      }
+    ]
+  }
 }

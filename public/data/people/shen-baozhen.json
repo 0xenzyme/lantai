@@ -140,7 +140,15 @@
           "part": "卷413·沈葆桢传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "曾国藩",
+            "personId": "zeng-guofan"
+          }
+        ]
+      }
     },
     {
       "id": "shen-baozhen-jiangxi-xunfu",
@@ -154,7 +162,15 @@
           "part": "卷413·沈葆桢传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "曾国藩",
+            "personId": "zeng-guofan"
+          }
+        ]
+      }
     },
     {
       "id": "shen-baozhen-shicheng-qin-hongfuzhen",
@@ -168,7 +184,15 @@
           "part": "卷413·沈葆桢传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "洪仁玕",
+            "personId": "hong-ren-gan"
+          }
+        ]
+      }
     },
     {
       "id": "shen-baozhen-zongli-chuanzheng",
@@ -182,7 +206,20 @@
           "part": "卷413·沈葆桢传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "左宗棠",
+            "personId": "zuo-zongtang"
+          },
+          {
+            "text": "福州",
+            "kind": "place",
+            "id": "fuzhou"
+          }
+        ]
+      }
     },
     {
       "id": "shen-baozhen-xunshi-taiwan",
@@ -219,5 +256,32 @@
       "part": "卷413·沈葆桢传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "林则徐",
+      "personId": "lin-zexu"
+    },
+    {
+      "text": "曾国藩",
+      "personId": "zeng-guofan"
+    },
+    {
+      "text": "洪仁玕",
+      "personId": "hong-ren-gan"
+    },
+    {
+      "text": "左宗棠",
+      "personId": "zuo-zongtang"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "福州",
+        "kind": "place",
+        "id": "fuzhou"
+      }
+    ]
+  }
 }

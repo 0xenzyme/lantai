@@ -61,7 +61,20 @@
           "part": "齊太公世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "齐简公",
+            "personId": "qi-jiangong"
+          },
+          {
+            "text": "田常弑齐简公",
+            "kind": "event",
+            "id": "tianchang-shijun"
+          }
+        ]
+      }
     },
     {
       "id": "death-after-twenty-five-years",
@@ -93,6 +106,12 @@
       "work": "史記三家註",
       "part": "六國年表",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "齐简公",
+      "personId": "qi-jiangong"
     }
   ]
 }

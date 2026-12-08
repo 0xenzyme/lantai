@@ -104,7 +104,20 @@
           "part": "卷七十四·桓冲传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "桓温",
+            "personId": "huan-wen"
+          },
+          {
+            "text": "襄阳",
+            "kind": "place",
+            "id": "xiangyang"
+          }
+        ]
+      }
     },
     {
       "id": "shangming-fangyu",
@@ -117,7 +130,31 @@
           "part": "卷七十四·桓冲传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "桓豁",
+            "personId": "huan-huo"
+          },
+          {
+            "text": "镇江",
+            "kind": "place",
+            "id": "zhenjiang"
+          },
+          {
+            "text": "江陵",
+            "kind": "place",
+            "id": "jiangling",
+            "occurrence": 1
+          },
+          {
+            "text": "江夏",
+            "kind": "place",
+            "id": "jiangxia"
+          }
+        ]
+      }
     },
     {
       "id": "qianjing-sanfang",
@@ -130,7 +167,15 @@
           "part": "卷七十四·桓冲传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "谢安",
+            "personId": "xie-an"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -144,5 +189,48 @@
       "part": "卷一百五",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "桓温",
+      "personId": "huan-wen"
+    },
+    {
+      "text": "谢安",
+      "personId": "xie-an"
+    },
+    {
+      "text": "桓豁",
+      "personId": "huan-huo"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "襄阳",
+        "kind": "place",
+        "id": "xiangyang"
+      },
+      {
+        "text": "江陵",
+        "kind": "place",
+        "id": "jiangling"
+      },
+      {
+        "text": "武昌",
+        "kind": "place",
+        "id": "wuchang"
+      },
+      {
+        "text": "镇江",
+        "kind": "place",
+        "id": "zhenjiang"
+      },
+      {
+        "text": "江夏",
+        "kind": "place",
+        "id": "jiangxia"
+      }
+    ]
+  }
 }

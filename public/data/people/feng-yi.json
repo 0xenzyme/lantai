@@ -230,7 +230,15 @@
           "part": "卷三十九·汉纪三十一",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "邓禹",
+            "personId": "deng-yu"
+          }
+        ]
+      }
     },
     {
       "id": "jianwu-erdai-xizheng",
@@ -245,7 +253,15 @@
           "part": "冯岑贾列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "邓禹",
+            "personId": "deng-yu"
+          }
+        ]
+      }
     },
     {
       "id": "xiaodi-dapo-chibei",
@@ -260,7 +276,15 @@
           "part": "冯岑贾列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "邓禹",
+            "personId": "deng-yu"
+          }
+        ]
+      }
     },
     {
       "id": "xunyi-po-xingxun",
@@ -275,7 +299,15 @@
           "part": "冯岑贾列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "隗嚣",
+            "personId": "kui-xiao"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -294,5 +326,28 @@
       "part": "卷四十二·汉纪三十四",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "邓禹",
+      "personId": "deng-yu"
+    },
+    {
+      "text": "寇恂",
+      "personId": "kou-xun"
+    },
+    {
+      "text": "隗嚣",
+      "personId": "kui-xiao"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "邯郸",
+        "kind": "place",
+        "id": "handan"
+      }
+    ]
+  }
 }

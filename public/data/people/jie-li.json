@@ -148,7 +148,15 @@
           "part": "卷一百九十四上·列传第一百四十四上·突厥上",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李靖",
+            "personId": "li-jing"
+          }
+        ]
+      }
     },
     {
       "id": "xianfu-changan",
@@ -182,5 +190,34 @@
       "part": "卷一百八十八至一百九十四",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "李世民",
+      "personId": "li-shimin"
+    },
+    {
+      "text": "李靖",
+      "personId": "li-jing"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "唐朝",
+        "kind": "era",
+        "id": "tang"
+      },
+      {
+        "text": "玄武门之变",
+        "kind": "event",
+        "id": "xuanwu-zhibian"
+      },
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      }
+    ]
+  }
 }

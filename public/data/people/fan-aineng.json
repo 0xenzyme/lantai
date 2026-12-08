@@ -90,7 +90,19 @@
           "part": "卷114·周书·世宗纪一",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "何徽",
+            "personId": "he-hui"
+          },
+          {
+            "text": "周世宗",
+            "personId": "chai-rong"
+          }
+        ]
+      }
     },
     {
       "id": "fu-zhu",
@@ -110,7 +122,19 @@
           "part": "卷12·周本纪第二·世宗",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "周世宗",
+            "personId": "chai-rong"
+          },
+          {
+            "text": "何徽",
+            "personId": "he-hui"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -134,5 +158,28 @@
       "part": "卷291·后周纪二·显德元年",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "刘崇",
+      "personId": "liu-chong"
+    },
+    {
+      "text": "周世宗",
+      "personId": "chai-rong"
+    },
+    {
+      "text": "何徽",
+      "personId": "he-hui"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "高平之战",
+        "kind": "event",
+        "id": "gaoping-zhizhan"
+      }
+    ]
+  }
 }

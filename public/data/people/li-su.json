@@ -140,7 +140,16 @@
           "part": "卷133·列传第八十三 李晟（附李愬）",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "徐州",
+            "kind": "place",
+            "id": "xuzhou"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -149,5 +158,42 @@
       "part": "卷133·列传第八十三 李晟（附李愬）",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "李晟",
+      "personId": "li-sheng"
+    },
+    {
+      "text": "吴元济",
+      "personId": "wu-yuan-ji"
+    },
+    {
+      "text": "李逢吉",
+      "personId": "li-feng-ji"
+    },
+    {
+      "text": "裴度",
+      "personId": "pei-du"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "徐州",
+        "kind": "place",
+        "id": "xuzhou"
+      },
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      },
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      }
+    ]
+  }
 }

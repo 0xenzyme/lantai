@@ -1,0 +1,94 @@
+.lt-name-roster-bar {
+  position: sticky;
+  z-index: 3;
+  top: var(--lt-site-header-height);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 0;
+  border-block-end: 1px solid var(--lt-border-subtle);
+  background: var(--lt-paper);
+}
+
+.lt-name-roster-field {
+  display: flex;
+  flex: 0 1 25rem;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  padding-inline-start: 12px;
+  border: 1px solid var(--lt-border);
+  border-radius: 8px;
+  background: var(--lt-surface);
+  color: var(--lt-ink-secondary);
+}
+
+.lt-name-roster-field:has(input:focus-visible) {
+  outline: 2px solid var(--lt-focus);
+  outline-offset: 1px;
+}
+
+body:not(.timeline-app) [data-person-roster] .lt-name-roster-field input {
+  flex: 1 1 0;
+  min-width: 0;
+  height: 44px;
+  padding: 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: var(--lt-ink);
+  font: inherit;
+  font-size: 16px;
+}
+
+body:not(.timeline-app) .lt-name-roster-field input:focus-visible {
+  outline: none;
+}
+
+.lt-name-roster-field input::-webkit-search-cancel-button {
+  appearance: none;
+}
+
+.lt-name-roster-field input::placeholder {
+  color: var(--lt-ink-secondary);
+}
+
+.lt-name-roster-field button {
+  min-width: 48px;
+  min-height: 44px;
+  padding: 0 10px;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--lt-link);
+  font: inherit;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.lt-name-roster-field button:hover {
+  text-decoration: underline;
+}
+
+.lt-name-roster-count {
+  flex-shrink: 0;
+  color: var(--lt-ink-secondary);
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+}
+
+.lt-name-roster-empty {
+  margin: 0;
+  padding: 32px 0;
+  color: var(--lt-ink-secondary);
+}
+
+[data-person-roster] .lt-roster-match {
+  margin: 4px 0;
+  color: var(--lt-link);
+  font-size: 14px;
+}
+
+[data-person-roster] [hidden] {
+  display: none;
+}

@@ -138,7 +138,15 @@
           "part": "卷135·世袭列传·刘崇",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘知远",
+            "personId": "liu-zhiyuan"
+          }
+        ]
+      }
     },
     {
       "id": "beihan-jianli",
@@ -176,7 +184,15 @@
           "part": "卷70·东汉世家·刘旻",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "周世宗",
+            "personId": "chai-rong"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -195,5 +211,38 @@
       "part": "卷290·后周纪一·广顺元年",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "后汉高祖",
+      "personId": "liu-zhiyuan"
+    },
+    {
+      "text": "刘承钧",
+      "personId": "liu-chengjun"
+    },
+    {
+      "text": "周世宗",
+      "personId": "chai-rong"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "刘知远建汉",
+        "kind": "event",
+        "id": "liu-zhiyuan-jian-han"
+      },
+      {
+        "text": "晋阳",
+        "kind": "place",
+        "id": "taiyuan"
+      },
+      {
+        "text": "高平之战",
+        "kind": "event",
+        "id": "gaoping-zhizhan"
+      }
+    ]
+  }
 }

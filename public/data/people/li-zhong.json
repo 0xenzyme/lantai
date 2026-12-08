@@ -97,7 +97,15 @@
           "part": "卷039·汉纪三十一",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "任光",
+            "personId": "ren-guang"
+          }
+        ]
+      }
     },
     {
       "id": "julu-shachongdi",
@@ -113,7 +121,16 @@
           "part": "任李万邳刘耿列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "巨鹿",
+            "kind": "place",
+            "id": "julu"
+          }
+        ]
+      }
     },
     {
       "id": "feng-zhong-shui-hou",
@@ -163,5 +180,24 @@
       "part": "卷039·汉纪三十一",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "任光",
+      "personId": "ren-guang"
+    },
+    {
+      "text": "刘秀",
+      "personId": "liu-xiu"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "巨鹿",
+        "kind": "place",
+        "id": "julu"
+      }
+    ]
+  }
 }

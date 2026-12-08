@@ -225,7 +225,20 @@
           "part": "卷105·功臣世表一",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "沐英",
+            "personId": "mu-ying"
+          },
+          {
+            "text": "寿春",
+            "kind": "place",
+            "id": "shouchun"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -244,5 +257,42 @@
       "part": "卷105·功臣世表一",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "李文忠",
+      "personId": "li-wenzhong"
+    },
+    {
+      "text": "徐达",
+      "personId": "xu-da"
+    },
+    {
+      "text": "常遇春",
+      "personId": "chang-yuchun"
+    },
+    {
+      "text": "沐英",
+      "personId": "mu-ying"
+    },
+    {
+      "text": "李善长",
+      "personId": "li-shan-chang"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "襄阳",
+        "kind": "place",
+        "id": "xiangyang",
+        "occurrence": 1
+      },
+      {
+        "text": "寿春",
+        "kind": "place",
+        "id": "shouchun"
+      }
+    ]
+  }
 }

@@ -118,7 +118,15 @@
           "part": "卷296·岳钟琪传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "策妄阿喇布坦",
+            "personId": "ce-wang-a-la-bu-tan"
+          }
+        ]
+      }
     },
     {
       "id": "yue-zhong-qi-lasa-1720",
@@ -146,7 +154,19 @@
           "part": "卷296·岳钟琪传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "年羹尧",
+            "personId": "nian-gengyao"
+          },
+          {
+            "text": "罗卜藏丹津",
+            "personId": "luo-bu-cang-dan-jin"
+          }
+        ]
+      }
     },
     {
       "id": "yue-zhong-qi-ningyuan-jiangjun-1730",
@@ -188,7 +208,15 @@
           "part": "卷296·岳钟琪传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "傅恒",
+            "personId": "fu-heng"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -202,5 +230,32 @@
       "part": "卷11·高宗本纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "策妄阿喇布坦",
+      "personId": "ce-wang-a-la-bu-tan"
+    },
+    {
+      "text": "年羹尧",
+      "personId": "nian-gengyao"
+    },
+    {
+      "text": "罗卜藏丹津",
+      "personId": "luo-bu-cang-dan-jin"
+    },
+    {
+      "text": "傅恒",
+      "personId": "fu-heng"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "成都",
+        "kind": "place",
+        "id": "chengdu"
+      }
+    ]
+  }
 }

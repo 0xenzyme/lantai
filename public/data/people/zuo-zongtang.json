@@ -163,5 +163,38 @@
       "part": "左宗棠传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "曾国藩",
+      "personId": "zeng-guofan"
+    },
+    {
+      "text": "文祥",
+      "personId": "wen-xiang"
+    },
+    {
+      "text": "刘锦棠",
+      "personId": "liu-jintang"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "长沙",
+        "kind": "place",
+        "id": "changsha"
+      },
+      {
+        "text": "吐鲁番",
+        "kind": "place",
+        "id": "turpan"
+      },
+      {
+        "text": "福州",
+        "kind": "place",
+        "id": "fuzhou"
+      }
+    ]
+  }
 }

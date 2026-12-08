@@ -408,7 +408,16 @@
           "part": "卷七十",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "成都",
+            "kind": "place",
+            "id": "chengdu"
+          }
+        ]
+      }
     },
     {
       "id": "liang-zu-jiang-wan",
@@ -427,7 +436,20 @@
           "part": "卷七十二",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "蒋琬",
+            "personId": "jiang-wan"
+          },
+          {
+            "text": "成都",
+            "kind": "place",
+            "id": "chengdu"
+          }
+        ]
+      }
     },
     {
       "id": "wei-mie-shu-zhizhan",
@@ -446,7 +468,27 @@
           "part": "魏书·三少帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "邓艾",
+            "personId": "deng-ai"
+          },
+          {
+            "text": "诸葛瞻",
+            "personId": "zhuge-zhan"
+          },
+          {
+            "text": "谯周",
+            "personId": "qiao-zhou"
+          },
+          {
+            "text": "北地王",
+            "personId": "liu-chen"
+          }
+        ]
+      }
     },
     {
       "id": "anle-gong",
@@ -478,7 +520,16 @@
           "part": "卷七十九",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -547,5 +598,69 @@
       "part": "卷七十九",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "甘皇后",
+      "personId": "gan-hou"
+    },
+    {
+      "text": "赵云",
+      "personId": "zhao-yun"
+    },
+    {
+      "text": "蒋琬",
+      "personId": "jiang-wan"
+    },
+    {
+      "text": "费祎",
+      "personId": "fei-yi"
+    },
+    {
+      "text": "姜维",
+      "personId": "jiang-wei"
+    },
+    {
+      "text": "邓艾",
+      "personId": "deng-ai"
+    },
+    {
+      "text": "董允",
+      "personId": "dong-yun"
+    },
+    {
+      "text": "钟会",
+      "personId": "zhong-hui"
+    },
+    {
+      "text": "诸葛瞻",
+      "personId": "zhuge-zhan"
+    },
+    {
+      "text": "谯周",
+      "personId": "qiao-zhou"
+    },
+    {
+      "text": "北地王",
+      "personId": "liu-chen"
+    },
+    {
+      "text": "司马文王",
+      "personId": "sima-zhao"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "成都",
+        "kind": "place",
+        "id": "chengdu"
+      },
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

@@ -107,7 +107,15 @@
           "part": "卷001·高帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "赵王武臣",
+            "personId": "wu-chen"
+          }
+        ]
+      }
     },
     {
       "id": "yan-qiu-zhao-wang",
@@ -123,7 +131,19 @@
           "part": "卷089·张耳陈余列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "赵王武臣",
+            "personId": "wu-chen"
+          },
+          {
+            "text": "张耳",
+            "personId": "zhang-er"
+          }
+        ]
+      }
     },
     {
       "id": "zang-tu-jiu-zhao",
@@ -139,7 +159,19 @@
           "part": "卷007·项羽本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "臧荼",
+            "personId": "zang-tu"
+          },
+          {
+            "text": "项羽",
+            "personId": "xiang-yu"
+          }
+        ]
+      }
     },
     {
       "id": "xi-feng-liaodong",
@@ -159,7 +191,15 @@
           "part": "卷001·高帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "臧荼",
+            "personId": "zang-tu"
+          }
+        ]
+      }
     },
     {
       "id": "wu-zhong-jian-sha",
@@ -184,7 +224,15 @@
           "part": "卷001·高帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "臧荼",
+            "personId": "zang-tu"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -213,5 +261,32 @@
       "part": "卷001·高帝纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "武臣",
+      "personId": "wu-chen"
+    },
+    {
+      "text": "张耳",
+      "personId": "zhang-er"
+    },
+    {
+      "text": "项羽",
+      "personId": "xiang-yu"
+    },
+    {
+      "text": "臧荼",
+      "personId": "zang-tu"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "邯郸",
+        "kind": "place",
+        "id": "handan"
+      }
+    ]
+  }
 }

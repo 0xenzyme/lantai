@@ -1,4 +1,81 @@
 {
+  "proseLinks": {
+    "body": [
+      {
+        "text": "刘裕",
+        "personId": "liu-yu"
+      },
+      {
+        "text": "萧道成",
+        "personId": "xiao-daocheng"
+      },
+      {
+        "text": "萧衍",
+        "personId": "xiao-yan"
+      },
+      {
+        "text": "陈霸先",
+        "personId": "chen-ba-xian"
+      },
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang",
+        "occurrence": 1
+      },
+      {
+        "text": "襄阳",
+        "kind": "place",
+        "id": "xiangyang"
+      },
+      {
+        "text": "建康",
+        "kind": "place",
+        "id": "nanjing",
+        "occurrence": 1
+      },
+      {
+        "text": "侯景之乱",
+        "kind": "event",
+        "id": "houjing-zhi-luan"
+      }
+    ],
+    "summary": [
+      {
+        "text": "刘裕",
+        "personId": "liu-yu"
+      },
+      {
+        "text": "陈霸先",
+        "personId": "chen-ba-xian"
+      }
+    ],
+    "listBasis": [
+      {
+        "text": "刘裕",
+        "personId": "liu-yu"
+      },
+      {
+        "text": "萧道成",
+        "personId": "xiao-daocheng"
+      },
+      {
+        "text": "萧衍",
+        "personId": "xiao-yan"
+      },
+      {
+        "text": "陈霸先",
+        "personId": "chen-ba-xian"
+      }
+    ],
+    "member:xiao-yan": [
+      {
+        "text": "建康",
+        "kind": "place",
+        "id": "nanjing"
+      }
+    ]
+  },
   "id": "nanchao-kaiguo-huangdi",
   "status": "published",
   "name": "南朝开国皇帝",
@@ -129,7 +206,82 @@
         "nan"
       ],
       "gender": "male",
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "孙恩",
+          "personId": "sun-en"
+        },
+        {
+          "text": "刘牢之",
+          "personId": "liu-laozhi"
+        },
+        {
+          "text": "桓玄",
+          "personId": "huan-xuan"
+        },
+        {
+          "text": "卢循",
+          "personId": "lu-xun-yuxian"
+        },
+        {
+          "text": "慕容超",
+          "personId": "murong-chao"
+        },
+        {
+          "text": "刘毅",
+          "personId": "liu-yi"
+        },
+        {
+          "text": "谢混",
+          "personId": "xie-hun"
+        },
+        {
+          "text": "姚泓",
+          "personId": "yao-hong"
+        },
+        {
+          "text": "晋恭帝",
+          "personId": "sima-dewen"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "江陵",
+            "kind": "place",
+            "id": "jiangling",
+            "occurrence": 1
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          },
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          },
+          {
+            "text": "建康",
+            "kind": "place",
+            "id": "nanjing",
+            "occurrence": 1
+          },
+          {
+            "text": "东晋",
+            "kind": "era",
+            "id": "eastern-jin"
+          }
+        ]
+      },
+      "aliases": [
+        "刘裕",
+        "刘德舆",
+        "宋武帝",
+        "寄奴"
+      ]
     },
     {
       "id": "xiao-daocheng",
@@ -154,7 +306,34 @@
         "nan"
       ],
       "gender": "male",
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "陈显达",
+          "personId": "chen-xianda"
+        },
+        {
+          "text": "苍梧王",
+          "personId": "liu-yu-cangwu"
+        },
+        {
+          "text": "袁粲",
+          "personId": "yuan-can"
+        },
+        {
+          "text": "褚渊",
+          "personId": "chu-yuan"
+        },
+        {
+          "text": "沈攸之",
+          "personId": "shen-youzhi"
+        }
+      ],
+      "aliases": [
+        "萧道成",
+        "萧绍伯",
+        "齐高帝"
+      ]
     },
     {
       "id": "xiao-yan",
@@ -184,7 +363,68 @@
         "xiangyang",
         "shouchun"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "齐高帝",
+          "personId": "xiao-daocheng"
+        },
+        {
+          "text": "巴陵王",
+          "personId": "xiao-baorong"
+        },
+        {
+          "text": "沈约",
+          "personId": "shen-yue"
+        },
+        {
+          "text": "范云",
+          "personId": "fan-yun"
+        },
+        {
+          "text": "任昉",
+          "personId": "ren-fang"
+        },
+        {
+          "text": "萧颖胄",
+          "personId": "xiao-yingzhou"
+        },
+        {
+          "text": "陈伯之",
+          "personId": "chen-bozhi"
+        },
+        {
+          "text": "侯景",
+          "personId": "hou-jing"
+        },
+        {
+          "text": "临贺王",
+          "personId": "xiao-zhengde"
+        },
+        {
+          "text": "邵陵王",
+          "personId": "xiao-lun"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "寿春",
+            "kind": "place",
+            "id": "shouchun"
+          },
+          {
+            "text": "襄阳",
+            "kind": "place",
+            "id": "xiangyang"
+          }
+        ]
+      },
+      "aliases": [
+        "萧衍",
+        "萧叔达",
+        "梁武帝"
+      ]
     },
     {
       "id": "chen-ba-xian",
@@ -212,7 +452,39 @@
       "activePlaces": [
         "nanjing"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "梁武帝",
+          "personId": "xiao-yan"
+        },
+        {
+          "text": "侯景",
+          "personId": "hou-jing"
+        },
+        {
+          "text": "王僧辩",
+          "personId": "wang-sengbian"
+        },
+        {
+          "text": "侯安都",
+          "personId": "hou-andu"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "建康",
+            "kind": "place",
+            "id": "nanjing"
+          }
+        ]
+      },
+      "aliases": [
+        "陈霸先",
+        "陈兴国",
+        "陈武帝"
+      ]
     }
   ],
   "resolvedRelations": [],
@@ -262,7 +534,26 @@
           "part": "陈本纪上",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "陈霸先",
+            "personId": "chen-ba-xian"
+          },
+          {
+            "text": "侯景之乱",
+            "kind": "event",
+            "id": "houjing-zhi-luan"
+          }
+        ],
+        "result": [
+          {
+            "text": "陈霸先",
+            "personId": "chen-ba-xian"
+          }
+        ]
+      }
     },
     {
       "id": "liu-yu-dai-jin",
@@ -313,7 +604,30 @@
           "part": "宋本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "刘裕",
+            "personId": "liu-yu"
+          },
+          {
+            "text": "晋恭帝",
+            "personId": "sima-dewen"
+          },
+          {
+            "text": "东晋",
+            "kind": "era",
+            "id": "eastern-jin"
+          }
+        ],
+        "result": [
+          {
+            "text": "刘裕",
+            "personId": "liu-yu"
+          }
+        ]
+      }
     },
     {
       "id": "liuyu-mie-houqin",
@@ -388,7 +702,49 @@
           "part": "卷五",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "刘裕",
+            "personId": "liu-yu"
+          },
+          {
+            "text": "姚泓",
+            "personId": "yao-hong"
+          },
+          {
+            "text": "建康",
+            "kind": "place",
+            "id": "nanjing"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          },
+          {
+            "text": "潼关",
+            "kind": "place",
+            "id": "tongguan"
+          },
+          {
+            "text": "刘裕代晋",
+            "kind": "event",
+            "id": "liu-yu-dai-jin"
+          }
+        ],
+        "result": [
+          {
+            "text": "姚泓",
+            "personId": "yao-hong"
+          },
+          {
+            "text": "刘裕",
+            "personId": "liu-yu"
+          }
+        ]
+      }
     },
     {
       "id": "liuyu-mie-nanyan",
@@ -455,7 +811,24 @@
           "part": "卷十三",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "刘裕",
+            "personId": "liu-yu"
+          },
+          {
+            "text": "慕容超",
+            "personId": "murong-chao"
+          },
+          {
+            "text": "建康",
+            "kind": "place",
+            "id": "nanjing"
+          }
+        ]
+      }
     },
     {
       "id": "xiao-daocheng-dai-song",
@@ -498,7 +871,21 @@
           "part": "齐本纪上",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "萧道成",
+            "personId": "xiao-daocheng"
+          }
+        ],
+        "result": [
+          {
+            "text": "萧道成",
+            "personId": "xiao-daocheng"
+          }
+        ]
+      }
     },
     {
       "id": "xiao-yan-dai-qi",
@@ -544,7 +931,30 @@
           "part": "梁本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "萧衍",
+            "personId": "xiao-yan"
+          },
+          {
+            "text": "沈约",
+            "personId": "shen-yue"
+          },
+          {
+            "text": "襄阳",
+            "kind": "place",
+            "id": "xiangyang"
+          }
+        ],
+        "result": [
+          {
+            "text": "萧衍",
+            "personId": "xiao-yan"
+          }
+        ]
+      }
     }
   ]
 }

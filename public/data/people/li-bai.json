@@ -208,7 +208,21 @@
           "part": "卷60·志第五十 艺文四",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "白帝城",
+            "kind": "place",
+            "id": "baidicheng"
+          },
+          {
+            "text": "江陵",
+            "kind": "place",
+            "id": "jiangling"
+          }
+        ]
+      }
     },
     {
       "id": "li-bai-ding-du-hu-ge",
@@ -234,7 +248,15 @@
           "part": "卷190下·杜甫传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "杜甫",
+            "personId": "du-fu"
+          }
+        ]
+      }
     },
     {
       "id": "li-bai-nu-wa-nong-huang-tu",
@@ -291,7 +313,16 @@
           "part": "卷202·列传第一百二十七 文艺中·李白",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "江陵",
+            "kind": "place",
+            "id": "jiangling"
+          }
+        ]
+      }
     },
     {
       "id": "changan-hanlin",
@@ -338,7 +369,24 @@
           "part": "卷190中·列传第一百四十中 文苑中·贺知章",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "杜甫",
+            "personId": "du-fu"
+          },
+          {
+            "text": "高适",
+            "personId": "gao-shi"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      }
     },
     {
       "id": "yongwang-shibai",
@@ -364,7 +412,19 @@
           "part": "卷202·列传第一百二十七 文艺中·李白",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李璘",
+            "personId": "li-lin-757"
+          },
+          {
+            "text": "郭子仪",
+            "personId": "guo-zi-yi"
+          }
+        ]
+      }
     },
     {
       "id": "baimen-shehai",
@@ -380,7 +440,16 @@
           "part": "卷190下·列传第一百四十下 文苑下·李白",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "白帝城",
+            "kind": "place",
+            "id": "baidicheng"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -394,5 +463,52 @@
       "part": "卷202·列传第一百二十七 文艺中·李白",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "杜甫",
+      "personId": "du-fu"
+    },
+    {
+      "text": "高适",
+      "personId": "gao-shi"
+    },
+    {
+      "text": "李璘",
+      "personId": "li-lin-757"
+    },
+    {
+      "text": "郭子仪",
+      "personId": "guo-zi-yi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      },
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      },
+      {
+        "text": "安史之乱",
+        "kind": "event",
+        "id": "anshi-zhiluan"
+      },
+      {
+        "text": "江陵",
+        "kind": "place",
+        "id": "jiangling"
+      },
+      {
+        "text": "白帝城",
+        "kind": "place",
+        "id": "baidicheng"
+      }
+    ]
+  }
 }

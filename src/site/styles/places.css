@@ -2,10 +2,6 @@
 
 /* ---------- 首页共时/空间三栏入口 ---------- */
 
-.lt-home-synchronicity-bar {
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-}
-
 /* ---------- 搜索「一城千年」直达面板 ---------- */
 
 .lt-search-place-jump {
@@ -106,152 +102,11 @@
   background: color-mix(in srgb, var(--lt-accent) 22%, var(--lt-surface));
 }
 
-/* ---------- 「一城千年」目录页 (/places) ---------- */
-
-.lt-place-filters {
-  display: grid;
-  gap: 14px;
-  margin: 24px 0 18px;
-  padding: 18px 20px;
-  border: 1px solid var(--lt-border-subtle);
-  border-radius: 12px;
-  background: var(--lt-surface);
-}
-
-.lt-place-chip-group {
-  display: grid;
-  grid-template-columns: 76px minmax(0, 1fr);
-  align-items: start;
-  gap: 10px 14px;
-}
-
-.lt-place-chip-label {
-  padding-top: 8px;
-  color: var(--lt-ink-secondary);
-  font-size: 13px;
-  font-weight: 600;
-}
-
-.lt-directory-page .lt-place-filters .lt-collection-chips {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin: 0;
-}
-
 .lt-chip-count {
   margin-left: 4px;
   color: var(--lt-ink-secondary);
   font-size: 12px;
   font-weight: 400;
-}
-
-.lt-places-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 18px;
-  margin-top: 20px;
-}
-
-.lt-places-grid.is-list {
-  grid-template-columns: minmax(0, 1fr);
-}
-
-.lt-place-card {
-  display: flex;
-  min-width: 0;
-  flex-direction: column;
-  gap: 10px;
-  padding: 20px;
-  border: 1px solid var(--lt-border-subtle);
-  border-radius: 12px;
-  background: var(--lt-surface);
-  transition:
-    border-color 140ms ease,
-    box-shadow 140ms ease;
-}
-
-.lt-place-card:hover {
-  border-color: var(--lt-border);
-  box-shadow: 0 6px 18px rgb(53 37 25 / 6%);
-}
-
-.lt-place-card-head {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: flex-start;
-  justify-content: space-between;
-  gap: 8px 12px;
-}
-
-.lt-place-card-titles {
-  min-width: 0;
-}
-
-.lt-place-card-titles h3 {
-  margin: 0;
-  font-family: var(--font-serif);
-  font-size: 22px;
-  line-height: 1.3;
-}
-
-.lt-place-card-titles h3 a {
-  color: var(--lt-ink);
-  text-decoration: none;
-}
-
-.lt-place-card-titles h3 a:hover {
-  color: var(--lt-link);
-  text-decoration: underline;
-}
-
-.lt-place-modern {
-  margin: 3px 0 0;
-  color: var(--lt-ink-secondary);
-  font-size: 13px;
-}
-
-.lt-place-aliases {
-  margin: 0;
-  color: var(--lt-ink-secondary);
-  font-size: 13px;
-  line-height: 1.5;
-  overflow-wrap: anywhere;
-}
-
-.lt-place-aliases span {
-  color: var(--lt-ink);
-  font-weight: 600;
-}
-
-.lt-place-card .lt-card-summary {
-  margin: 0;
-  color: var(--lt-ink);
-  font-size: 14px;
-  line-height: 1.65;
-}
-
-.lt-place-card-footer {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-  margin-top: auto;
-  padding-top: 10px;
-  border-top: 1px solid var(--lt-border-subtle);
-}
-
-.lt-place-card-footer a {
-  display: inline-flex;
-  align-items: center;
-  gap: 4px;
-  color: var(--lt-link);
-  font-weight: 600;
-  text-decoration: none;
-}
-
-.lt-place-card-footer a:hover {
-  text-decoration: underline;
 }
 
 /* ---------- 「一城千年」详情页 (/places/:id) ---------- */
@@ -323,7 +178,7 @@
   background: var(--lt-paper);
 }
 
-.lt-place-era-roles li a {
+.lt-place-era-roles li > .lt-tag {
   text-decoration: none;
 }
 
@@ -437,6 +292,17 @@
 
 .lt-place-event-result {
   color: var(--lt-ink-secondary);
+}
+
+.lt-place-roster-jump .lt-icon {
+  width: 14px;
+  height: 14px;
+  transform: rotate(90deg);
+}
+
+#place-events-title,
+#place-people-title {
+  scroll-margin-top: calc(var(--lt-site-header-height) + 12px);
 }
 
 .lt-place-people-grid {
@@ -757,27 +623,20 @@
 /* ---------- 响应式断点 ---------- */
 
 @media (max-width: 1080px) {
-  .lt-home-synchronicity-bar,
-  .lt-places-grid {
+  .lt-home-synchronicity-bar {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
 @media (max-width: 768px) {
   .lt-home-synchronicity-bar,
-  .lt-places-grid,
   .lt-place-people-grid,
   .lt-place-collections-grid {
     grid-template-columns: minmax(0, 1fr);
   }
 
-  .lt-place-chip-group,
   .lt-place-event-item {
     grid-template-columns: minmax(0, 1fr);
-  }
-
-  .lt-place-chip-label {
-    padding-top: 0;
   }
 }
 

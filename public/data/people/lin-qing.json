@@ -73,7 +73,16 @@
           "part": "卷16·仁宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "天理教起事",
+            "kind": "event",
+            "id": "tianlijiao-qiyi"
+          }
+        ]
+      }
     },
     {
       "id": "lq-huaxian-plot-1813",
@@ -92,7 +101,15 @@
           "part": "卷367·那彦成传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李文成",
+            "personId": "li-wen-cheng"
+          }
+        ]
+      }
     },
     {
       "id": "lq-arrest-death-1813",
@@ -124,6 +141,12 @@
       "work": "清史稿",
       "part": "卷17·宣宗本纪一",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "李文成",
+      "personId": "li-wen-cheng"
     }
   ]
 }

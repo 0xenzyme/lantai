@@ -265,7 +265,19 @@
           "part": "卷六十二",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "曹操",
+            "personId": "cao-cao"
+          },
+          {
+            "text": "吕布",
+            "personId": "lv-bu"
+          }
+        ]
+      }
     },
     {
       "id": "bailangshan-zhizhan",
@@ -284,7 +296,19 @@
           "part": "魏书·武帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "曹操",
+            "personId": "cao-cao"
+          },
+          {
+            "text": "蹋顿",
+            "personId": "ta-dun"
+          }
+        ]
+      }
     },
     {
       "id": "xiaoyaojin-zhizhan",
@@ -303,7 +327,15 @@
           "part": "吴书·吴主传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "孙权",
+            "personId": "sun-quan"
+          }
+        ]
+      }
     },
     {
       "id": "luoyang-audience",
@@ -323,7 +355,16 @@
           "part": "卷六十九",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -367,5 +408,60 @@
       "part": "卷六十九",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "吕布",
+      "personId": "lv-bu"
+    },
+    {
+      "text": "曹操",
+      "personId": "cao-cao"
+    },
+    {
+      "text": "夏侯渊",
+      "personId": "xiahou-yuan"
+    },
+    {
+      "text": "乐进",
+      "personId": "yue-jin"
+    },
+    {
+      "text": "蹋顿",
+      "personId": "ta-dun"
+    },
+    {
+      "text": "张郃",
+      "personId": "zhang-he"
+    },
+    {
+      "text": "孙权",
+      "personId": "sun-quan"
+    },
+    {
+      "text": "关羽",
+      "personId": "guan-yu"
+    },
+    {
+      "text": "曹仁",
+      "personId": "cao-ren"
+    },
+    {
+      "text": "徐晃",
+      "personId": "xu-huang"
+    },
+    {
+      "text": "曹休",
+      "personId": "cao-xiu"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "徐州",
+        "kind": "place",
+        "id": "xuzhou"
+      }
+    ]
+  }
 }

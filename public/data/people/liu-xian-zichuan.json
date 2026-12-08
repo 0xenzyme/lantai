@@ -213,7 +213,19 @@
           "part": "卷011·孝景本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "吴王濞",
+            "personId": "liu-pi"
+          },
+          {
+            "text": "胶西王卬",
+            "personId": "liu-ang-jiaoxi"
+          }
+        ]
+      }
     },
     {
       "id": "bing-bai-fuzhu",
@@ -303,5 +315,28 @@
       "part": "卷016",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "齐哀王",
+      "personId": "liu-xiang-qi"
+    },
+    {
+      "text": "吴王濞",
+      "personId": "liu-pi"
+    },
+    {
+      "text": "胶西王刘卬",
+      "personId": "liu-ang-jiaoxi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "七国之乱",
+        "kind": "event",
+        "id": "qiguo-zhi-luan"
+      }
+    ]
+  }
 }

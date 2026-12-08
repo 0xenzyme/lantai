@@ -74,7 +74,15 @@
           "part": "魏公子列傳",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "信陵君",
+            "personId": "wei-wuji"
+          }
+        ]
+      }
     },
     {
       "id": "hou-plan",
@@ -87,7 +95,15 @@
           "part": "魏公子列傳",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "信陵君",
+            "personId": "wei-wuji"
+          }
+        ]
+      }
     },
     {
       "id": "hou-death",
@@ -125,5 +141,24 @@
       "part": "卷005",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "信陵君",
+      "personId": "wei-wuji"
+    },
+    {
+      "text": "魏安釐王",
+      "personId": "wei-anxiwang"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "邯郸",
+        "kind": "place",
+        "id": "handan"
+      }
+    ]
+  }
 }

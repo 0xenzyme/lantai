@@ -79,7 +79,24 @@
           "part": "卷448·丁日昌传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "曾国藩",
+            "personId": "zeng-guofan"
+          },
+          {
+            "text": "李鸿章",
+            "personId": "li-hongzhang"
+          },
+          {
+            "text": "上海",
+            "kind": "place",
+            "id": "shanghai"
+          }
+        ]
+      }
     },
     {
       "id": "ding-richang-susong-taidao",
@@ -94,7 +111,15 @@
           "part": "卷448·丁日昌传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李鸿章",
+            "personId": "li-hongzhang"
+          }
+        ]
+      }
     },
     {
       "id": "ding-richang-jiangsu-xunfu",
@@ -150,7 +175,16 @@
           "part": "卷448·丁日昌传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "福州",
+            "kind": "place",
+            "id": "fuzhou"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -159,5 +193,29 @@
       "part": "卷448·列传二百三十五（丁日昌传）",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "曾国藩",
+      "personId": "zeng-guofan"
+    },
+    {
+      "text": "李鸿章",
+      "personId": "li-hongzhang"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "上海",
+        "kind": "place",
+        "id": "shanghai"
+      },
+      {
+        "text": "福州",
+        "kind": "place",
+        "id": "fuzhou"
+      }
+    ]
+  }
 }

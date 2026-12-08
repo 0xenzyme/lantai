@@ -117,7 +117,15 @@
           "part": "卷7·唐本纪第七·愍帝",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李从珂",
+            "personId": "li-congke"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -131,5 +139,43 @@
       "part": "卷7·唐本纪第七·愍帝",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "后唐明宗",
+      "personId": "li-siyuan"
+    },
+    {
+      "text": "李从珂",
+      "personId": "li-congke"
+    },
+    {
+      "text": "石敬瑭",
+      "personId": "shi-jingtang"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "晋阳",
+        "kind": "place",
+        "id": "taiyuan"
+      },
+      {
+        "text": "凤翔",
+        "kind": "place",
+        "id": "fengxiang"
+      },
+      {
+        "text": "北京",
+        "kind": "place",
+        "id": "beijing"
+      },
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

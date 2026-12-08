@@ -127,7 +127,15 @@
           "part": "十二諸侯年表",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "楚共王",
+            "personId": "xiong-shen"
+          }
+        ]
+      }
     },
     {
       "id": "replaces-zinan-with-wei-zifeng",
@@ -141,7 +149,19 @@
           "part": "襄公二十有二年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "子南",
+            "personId": "zi-nan"
+          },
+          {
+            "text": "薳子冯",
+            "personId": "wei-zi-feng"
+          }
+        ]
+      }
     },
     {
       "id": "withdraws-from-shujiu",
@@ -155,7 +175,15 @@
           "part": "襄公二十有四年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "薳子冯",
+            "personId": "wei-zi-feng"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -193,6 +221,24 @@
       "work": "史記三家註",
       "part": "十二諸侯年表",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "楚共王",
+      "personId": "xiong-shen"
+    },
+    {
+      "text": "薳子冯",
+      "personId": "wei-zi-feng"
+    },
+    {
+      "text": "子南",
+      "personId": "zi-nan"
+    },
+    {
+      "text": "熊员",
+      "personId": "xiong-yuan"
     }
   ]
 }

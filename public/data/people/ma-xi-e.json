@@ -75,7 +75,15 @@
           "part": "卷289·后汉纪四·乾祐三年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李璟",
+            "personId": "li-jing-916"
+          }
+        ]
+      }
     },
     {
       "id": "captures-changsha",
@@ -95,7 +103,15 @@
           "part": "卷66·楚世家第六·兄弟争国",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "马希崇",
+            "personId": "ma-xichong"
+          }
+        ]
+      }
     },
     {
       "id": "is-deposed-and-sent-to-hengshan",
@@ -110,7 +126,15 @@
           "part": "卷66·楚世家第六·端阳门之变",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "马希崇",
+            "personId": "ma-xichong"
+          }
+        ]
+      }
     },
     {
       "id": "remains-in-jinling",
@@ -135,7 +159,16 @@
           "part": "卷069·楚三·恭孝王世家·保大十年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "金陵",
+            "kind": "place",
+            "id": "nanjing"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -154,5 +187,34 @@
       "part": "卷66·楚世家第六·兄弟争国",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "马希广",
+      "personId": "ma-xiguang"
+    },
+    {
+      "text": "马希崇",
+      "personId": "ma-xichong"
+    },
+    {
+      "text": "李璟",
+      "personId": "li-jing-916"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "长沙",
+        "kind": "place",
+        "id": "changsha",
+        "occurrence": 1
+      },
+      {
+        "text": "金陵",
+        "kind": "place",
+        "id": "nanjing"
+      }
+    ]
+  }
 }

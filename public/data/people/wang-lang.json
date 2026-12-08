@@ -262,7 +262,15 @@
           "part": "卷060·汉纪五十二",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "陶谦",
+            "personId": "tao-qian"
+          }
+        ]
+      }
     },
     {
       "id": "guling-ju-ce",
@@ -283,7 +291,15 @@
           "part": "卷062·汉纪五十四",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "孙策",
+            "personId": "sun-ce"
+          }
+        ]
+      }
     },
     {
       "id": "jianyi-dafu",
@@ -303,7 +319,15 @@
           "part": "卷062·汉纪五十四",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "曹操",
+            "personId": "cao-cao"
+          }
+        ]
+      }
     },
     {
       "id": "yushi-sikong",
@@ -417,5 +441,44 @@
       "part": "卷35·经籍四",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "陶谦",
+      "personId": "tao-qian"
+    },
+    {
+      "text": "孙策",
+      "personId": "sun-ce"
+    },
+    {
+      "text": "张昭",
+      "personId": "zhang-zhao"
+    },
+    {
+      "text": "钟繇",
+      "personId": "zhong-yao"
+    },
+    {
+      "text": "华歆",
+      "personId": "hua-xin"
+    },
+    {
+      "text": "陈群",
+      "personId": "chen-qun"
+    },
+    {
+      "text": "诸葛亮",
+      "personId": "zhuge-liang"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      }
+    ]
+  }
 }

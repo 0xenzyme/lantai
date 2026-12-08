@@ -87,7 +87,19 @@
           "part": "卷二百一十六至二百一十七",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "鲜于仲通",
+            "personId": "xianyu-zhongtong"
+          },
+          {
+            "text": "李宓",
+            "personId": "li-mi-tang"
+          }
+        ]
+      }
     },
     {
       "id": "dachanghe-jianli",
@@ -130,7 +142,21 @@
           "part": "大长和",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "郑买嗣",
+            "personId": "zheng-maisi"
+          }
+        ],
+        "result": [
+          {
+            "text": "郑买嗣",
+            "personId": "zheng-maisi"
+          }
+        ]
+      }
     },
     {
       "id": "dali-jianli",
@@ -182,7 +208,21 @@
           "work": "滇载记",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "段思平",
+            "personId": "duan-siping"
+          }
+        ],
+        "result": [
+          {
+            "text": "段思平",
+            "personId": "duan-siping"
+          }
+        ]
+      }
     },
     {
       "id": "dali-zhanzheng",
@@ -230,7 +270,15 @@
           "note": "二年秋七月命忽必烈征大理，三年十二月大理平",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "忽必烈",
+            "personId": "hu-bi-lie"
+          }
+        ]
+      }
     }
   ],
   "people": [
@@ -259,6 +307,9 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "tang"
+      ],
       "roles": [
         "event"
       ],
@@ -292,6 +343,12 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "tang"
+      ],
+      "aliases": [
+        "鲜于向"
+      ],
       "roles": [
         "event"
       ],
@@ -327,6 +384,10 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "tang",
+        "wudai"
+      ],
       "roles": [
         "event",
         "experience"
@@ -363,6 +424,11 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "tang",
+        "wudai",
+        "liao"
+      ],
       "roles": [
         "event",
         "experience"
@@ -397,6 +463,10 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "wudai",
+        "liao"
+      ],
       "roles": [
         "experience"
       ],
@@ -430,6 +500,10 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "wudai",
+        "liao"
+      ],
       "roles": [
         "event",
         "experience"
@@ -463,6 +537,10 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "wudai",
+        "liao"
+      ],
       "roles": [
         "experience"
       ],
@@ -495,6 +573,10 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "wudai",
+        "liao"
+      ],
       "roles": [
         "experience"
       ],
@@ -527,6 +609,11 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "wudai",
+        "liao",
+        "song"
+      ],
       "roles": [
         "experience"
       ],
@@ -559,6 +646,10 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "liao",
+        "song"
+      ],
       "roles": [
         "experience"
       ],
@@ -590,6 +681,11 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "liao",
+        "song",
+        "xixia"
+      ],
       "roles": [
         "experience"
       ],
@@ -622,6 +718,15 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "liao",
+        "song",
+        "xixia"
+      ],
+      "aliases": [
+        "段连义",
+        "上德皇帝"
+      ],
       "roles": [
         "experience"
       ],
@@ -659,6 +764,16 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "song",
+        "xixia",
+        "jin-chao",
+        "mongol",
+        "yuan"
+      ],
+      "aliases": [
+        "薛禅皇帝"
+      ],
       "roles": [
         "event",
         "experience",
@@ -692,9 +807,24 @@
       "eventCount": 1
     },
     {
+      "eraId": "xixia",
+      "eraName": "西夏",
+      "eventCount": 0
+    },
+    {
+      "eraId": "jin-chao",
+      "eraName": "金",
+      "eventCount": 0
+    },
+    {
       "eraId": "mongol",
       "eraName": "大蒙古国",
       "eventCount": 1
+    },
+    {
+      "eraId": "yuan",
+      "eraName": "元",
+      "eventCount": 0
     }
   ]
 }

@@ -87,7 +87,15 @@
           "part": "卷111·载记第十一·慕容暐",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "慕容恪",
+            "personId": "murong-ke"
+          }
+        ]
+      }
     },
     {
       "id": "murong-ping-shouhuo-juyi",
@@ -127,7 +135,16 @@
           "part": "卷111·载记第十一·慕容暐",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      }
     },
     {
       "id": "murong-ping-luchuan-danqi-dun",
@@ -147,7 +164,15 @@
           "part": "卷102·晋纪二十四·太和五年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王猛",
+            "personId": "wang-meng"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -161,5 +186,32 @@
       "part": "卷113·载记第十三·苻坚上",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "慕容恪",
+      "personId": "murong-ke"
+    },
+    {
+      "text": "慕容垂",
+      "personId": "murong-chui"
+    },
+    {
+      "text": "王猛",
+      "personId": "wang-meng"
+    },
+    {
+      "text": "慕容暐",
+      "personId": "murong-wei"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "邺城",
+        "kind": "place",
+        "id": "yecheng"
+      }
+    ]
+  }
 }

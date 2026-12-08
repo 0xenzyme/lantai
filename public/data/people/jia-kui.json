@@ -222,7 +222,15 @@
           "part": "郑范陈贾张列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "班固",
+            "personId": "ban-gu"
+          }
+        ]
+      }
     },
     {
       "id": "jianchu-yi-tiaozou",
@@ -310,5 +318,20 @@
       "part": "经籍志",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "班固",
+      "personId": "ban-gu"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

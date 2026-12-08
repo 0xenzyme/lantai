@@ -309,7 +309,15 @@
           "part": "卷6·唐本纪·明宗",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王彦章",
+            "personId": "wang-yanzhang"
+          }
+        ]
+      }
     },
     {
       "id": "wei-zhou-bing-bian",
@@ -329,7 +337,15 @@
           "part": "卷6·唐本纪·明宗",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "石敬瑭",
+            "personId": "shi-jingtang"
+          }
+        ]
+      }
     },
     {
       "id": "ping-ding-zhou",
@@ -344,7 +360,19 @@
           "part": "卷6·唐本纪·明宗",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王都",
+            "personId": "wang-du"
+          },
+          {
+            "text": "王晏球",
+            "personId": "wang-yanqiu"
+          }
+        ]
+      }
     },
     {
       "id": "guo-zi-jian",
@@ -359,7 +387,16 @@
           "part": "卷277·后唐纪·长兴三年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "国子监",
+            "kind": "concept",
+            "id": "shuyuan-taixue"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -378,5 +415,57 @@
       "part": "卷277·后唐纪·长兴三年",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "李克用",
+      "personId": "li-ke-yong"
+    },
+    {
+      "text": "李存勖",
+      "personId": "li-cunxu"
+    },
+    {
+      "text": "王彦章",
+      "personId": "wang-yanzhang"
+    },
+    {
+      "text": "石敬瑭",
+      "personId": "shi-jingtang"
+    },
+    {
+      "text": "安重诲",
+      "personId": "an-zhonghui"
+    },
+    {
+      "text": "冯道",
+      "personId": "feng-dao"
+    },
+    {
+      "text": "王都",
+      "personId": "wang-du"
+    },
+    {
+      "text": "王晏球",
+      "personId": "wang-yanqiu"
+    },
+    {
+      "text": "李从厚",
+      "personId": "li-conghou"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "柏乡之战",
+        "kind": "event",
+        "id": "baixiang-zhizhan"
+      },
+      {
+        "text": "国子监",
+        "kind": "concept",
+        "id": "shuyuan-taixue"
+      }
+    ]
+  }
 }

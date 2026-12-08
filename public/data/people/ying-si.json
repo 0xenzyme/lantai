@@ -207,7 +207,15 @@
           "part": "卷002",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "商鞅",
+            "personId": "shang-yang"
+          }
+        ]
+      }
     },
     {
       "id": "qin-huiwen-chengwang",
@@ -226,7 +234,15 @@
           "part": "張儀列傳",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "张仪",
+            "personId": "zhang-yi"
+          }
+        ]
+      }
     },
     {
       "id": "qin-huiwen-mianshu",
@@ -245,7 +261,15 @@
           "part": "張儀列傳",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "司马错",
+            "personId": "sima-cuo"
+          }
+        ]
+      }
     },
     {
       "id": "qin-huiwen-danyang",
@@ -264,7 +288,17 @@
           "part": "卷003",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "汉中",
+            "kind": "place",
+            "id": "hanzhong",
+            "occurrence": 1
+          }
+        ]
+      }
     },
     {
       "id": "qin-huiwen-death",
@@ -283,7 +317,20 @@
           "part": "卷003",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "张仪",
+            "personId": "zhang-yi"
+          },
+          {
+            "text": "咸阳",
+            "kind": "place",
+            "id": "xianyang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -317,5 +364,43 @@
       "part": "卷003",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "秦孝公",
+      "personId": "ying-quliang"
+    },
+    {
+      "text": "商鞅",
+      "personId": "shang-yang"
+    },
+    {
+      "text": "张仪",
+      "personId": "zhang-yi"
+    },
+    {
+      "text": "司马错",
+      "personId": "sima-cuo"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "商鞅变法",
+        "kind": "event",
+        "id": "shangyang-bianfa"
+      },
+      {
+        "text": "汉中",
+        "kind": "place",
+        "id": "hanzhong",
+        "occurrence": 1
+      },
+      {
+        "text": "咸阳",
+        "kind": "place",
+        "id": "xianyang"
+      }
+    ]
+  }
 }

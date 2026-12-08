@@ -230,7 +230,15 @@
           "part": "杨震列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "蔡邕",
+            "personId": "cai-yong"
+          }
+        ]
+      }
     },
     {
       "id": "shangshu-xianbu-zhangjiao",
@@ -251,7 +259,19 @@
           "part": "卷58",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "张角",
+            "personId": "zhang-jiao"
+          },
+          {
+            "text": "刘陶",
+            "personId": "liu-tao"
+          }
+        ]
+      }
     },
     {
       "id": "fuwei-sikong-hongzhong",
@@ -299,6 +319,36 @@
       "work": "资治通鉴",
       "part": "卷58",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "杨震",
+      "personId": "yang-zhen"
+    },
+    {
+      "text": "杨秉",
+      "personId": "yang-bing"
+    },
+    {
+      "text": "梁冀",
+      "personId": "liang-ji"
+    },
+    {
+      "text": "蔡邕",
+      "personId": "cai-yong"
+    },
+    {
+      "text": "张角",
+      "personId": "zhang-jiao"
+    },
+    {
+      "text": "刘陶",
+      "personId": "liu-tao"
+    },
+    {
+      "text": "王允",
+      "personId": "wang-yun"
     }
   ]
 }

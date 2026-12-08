@@ -204,7 +204,20 @@
           "part": "卷三百六十四·列传第一百二十三·韩世忠",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "方腊",
+            "personId": "fang-la"
+          },
+          {
+            "text": "西夏",
+            "kind": "era",
+            "id": "xixia"
+          }
+        ]
+      }
     },
     {
       "id": "ping-miaoliu",
@@ -233,7 +246,16 @@
           "part": "卷三百六十四·列传第一百二十三·韩世忠",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "临安",
+            "kind": "place",
+            "id": "hangzhou"
+          }
+        ]
+      }
     },
     {
       "id": "huangtiandang-zhizhan",
@@ -266,7 +288,19 @@
           "part": "卷三百六十四·列传第一百二十三·韩世忠",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "岳飞",
+            "personId": "yue-fei"
+          },
+          {
+            "text": "秦桧",
+            "personId": "qin-hui"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -285,5 +319,56 @@
       "part": "卷九十九至卷一百二十九",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "方腊",
+      "personId": "fang-la"
+    },
+    {
+      "text": "康王赵构",
+      "personId": "zhao-gou"
+    },
+    {
+      "text": "完颜宗弼",
+      "personId": "wanyan-zongbi"
+    },
+    {
+      "text": "岳飞",
+      "personId": "yue-fei"
+    },
+    {
+      "text": "秦桧",
+      "personId": "qin-hui"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "西夏",
+        "kind": "era",
+        "id": "xixia"
+      },
+      {
+        "text": "方腊起义",
+        "kind": "event",
+        "id": "fang-la-qiyi"
+      },
+      {
+        "text": "临安",
+        "kind": "place",
+        "id": "hangzhou"
+      },
+      {
+        "text": "镇江",
+        "kind": "place",
+        "id": "zhenjiang"
+      },
+      {
+        "text": "建康",
+        "kind": "place",
+        "id": "nanjing"
+      }
+    ]
+  }
 }

@@ -129,7 +129,16 @@
           "part": "卷四百七十四·奸臣四·丁大全传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "镇江",
+            "kind": "place",
+            "id": "zhenjiang"
+          }
+        ]
+      }
     },
     {
       "id": "ding-daquan-bipo",
@@ -144,7 +153,15 @@
           "part": "卷四百七十四·丁大全传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "董槐",
+            "personId": "dong-huai"
+          }
+        ]
+      }
     },
     {
       "id": "ding-daquan-zaixiang",
@@ -159,7 +176,15 @@
           "part": "卷四百七十四·丁大全传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "董槐",
+            "personId": "dong-huai"
+          }
+        ]
+      }
     },
     {
       "id": "ding-daquan-yisang",
@@ -189,7 +214,15 @@
           "part": "卷四百七十四·丁大全传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "贾似道",
+            "personId": "jia-sidao"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -208,5 +241,24 @@
       "part": "卷一百七十四至卷一百七十五",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "董槐",
+      "personId": "dong-huai"
+    },
+    {
+      "text": "贾似道",
+      "personId": "jia-sidao"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "镇江",
+        "kind": "place",
+        "id": "zhenjiang"
+      }
+    ]
+  }
 }

@@ -328,7 +328,15 @@
           "part": "卷010·成帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "阳平侯",
+            "personId": "wang-feng"
+          }
+        ]
+      }
     },
     {
       "id": "wuhou",
@@ -343,7 +351,15 @@
           "part": "卷098·元后传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王商",
+            "personId": "wang-shang"
+          }
+        ]
+      }
     },
     {
       "id": "zhaofeiyan",
@@ -358,7 +374,15 @@
           "part": "卷010·成帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王莽",
+            "personId": "wang-mang"
+          }
+        ]
+      }
     },
     {
       "id": "chengdi-beng",
@@ -373,7 +397,19 @@
           "part": "卷010·成帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王莽",
+            "personId": "wang-mang"
+          },
+          {
+            "text": "刘欣",
+            "personId": "liu-xin"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -386,6 +422,28 @@
       "work": "汉书",
       "part": "卷098·元后传",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "阳平侯",
+      "personId": "wang-feng"
+    },
+    {
+      "text": "王商",
+      "personId": "wang-shang"
+    },
+    {
+      "text": "赵飞燕",
+      "personId": "zhao-fei-yan"
+    },
+    {
+      "text": "王莽",
+      "personId": "wang-mang"
+    },
+    {
+      "text": "刘欣",
+      "personId": "liu-xin"
     }
   ]
 }

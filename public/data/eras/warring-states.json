@@ -1,4 +1,20 @@
 {
+  "proseLinks": {
+    "summary": [
+      {
+        "text": "三家分晋",
+        "kind": "event",
+        "id": "sanjia-fenjin"
+      }
+    ],
+    "body": [
+      {
+        "text": "秦朝",
+        "kind": "era",
+        "id": "qin"
+      }
+    ]
+  },
   "id": "warring-states",
   "name": "战国",
   "from": -475,
@@ -189,7 +205,15 @@
           "part": "卷三十九·晋世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "周威烈王",
+            "personId": "zhou-weiliewang"
+          }
+        ]
+      }
     },
     {
       "id": "shangyang-bianfa",
@@ -249,7 +273,24 @@
           "part": "卷六十八·商君列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "秦孝公",
+            "personId": "ying-quliang"
+          },
+          {
+            "text": "商鞅",
+            "personId": "shang-yang"
+          },
+          {
+            "text": "咸阳",
+            "kind": "place",
+            "id": "xianyang"
+          }
+        ]
+      }
     },
     {
       "id": "maling-zhizhan",
@@ -309,7 +350,39 @@
           "part": "卷002·周纪二",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "孙膑",
+            "personId": "sun-bin"
+          },
+          {
+            "text": "庞涓",
+            "personId": "pang-juan"
+          },
+          {
+            "text": "马陵",
+            "kind": "place",
+            "id": "maling"
+          }
+        ],
+        "result": [
+          {
+            "text": "孙膑",
+            "personId": "sun-bin"
+          },
+          {
+            "text": "庞涓",
+            "personId": "pang-juan"
+          },
+          {
+            "text": "马陵",
+            "kind": "place",
+            "id": "maling"
+          }
+        ]
+      }
     },
     {
       "id": "changping-zhizhan",
@@ -382,7 +455,25 @@
           "part": "卷四十三·卷043）",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "廉颇",
+            "personId": "lian-po"
+          },
+          {
+            "text": "白起",
+            "personId": "bai-qi"
+          }
+        ],
+        "result": [
+          {
+            "text": "白起",
+            "personId": "bai-qi"
+          }
+        ]
+      }
     },
     {
       "id": "qin-mie-liuguo",
@@ -453,7 +544,24 @@
           "part": "卷六·卷006）",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "秦王政",
+            "personId": "ying-zheng"
+          },
+          {
+            "text": "王翦",
+            "personId": "wang-jian"
+          },
+          {
+            "text": "临淄",
+            "kind": "place",
+            "id": "linzi"
+          }
+        ]
+      }
     }
   ],
   "collections": [
@@ -468,6 +576,22 @@
   ],
   "collectionRecords": [
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "魏征",
+            "personId": "wei-zheng"
+          },
+          {
+            "text": "褚遂良",
+            "personId": "chu-sui-liang"
+          },
+          {
+            "text": "海瑞",
+            "personId": "hai-rui"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "lidai-jianchen",
       "name": "历代谏臣",
@@ -603,6 +727,18 @@
       ]
     },
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "扁鹊",
+            "personId": "bian-que"
+          },
+          {
+            "text": "李时珍",
+            "personId": "li-shi-zhen"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "lidai-mingyi",
       "name": "历代名医",
@@ -645,6 +781,22 @@
       "featuredMembers": []
     },
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "苏轼",
+            "personId": "su-shi"
+          },
+          {
+            "text": "贾鲁",
+            "personId": "jia-lu"
+          },
+          {
+            "text": "潘季驯",
+            "personId": "pan-jixun"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "lidai-zhishui",
       "name": "历代治水名臣",
@@ -684,6 +836,14 @@
       "featuredMembers": []
     },
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "朱熹",
+            "personId": "zhu-xi"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "rujia-chuancheng",
       "name": "儒家传承",
@@ -869,6 +1029,26 @@
       "featuredMembers": []
     },
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "白起",
+            "personId": "bai-qi"
+          },
+          {
+            "text": "廉颇",
+            "personId": "lian-po"
+          },
+          {
+            "text": "李牧",
+            "personId": "li-mu"
+          },
+          {
+            "text": "王翦",
+            "personId": "wang-jian"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "zhanguo-sida-mingjiang",
       "name": "战国四大名将",
@@ -901,6 +1081,18 @@
       "featuredMembers": []
     },
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "平原君",
+            "personId": "zhao-sheng"
+          },
+          {
+            "text": "信陵君",
+            "personId": "wei-wuji"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "zhanguo-sigongzi",
       "name": "战国四公子",
@@ -937,6 +1129,14 @@
       "featuredMembers": []
     },
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "荀子",
+            "personId": "xun-zi"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "zhuzi-baijia",
       "name": "诸子百家",

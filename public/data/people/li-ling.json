@@ -169,7 +169,25 @@
           "part": "卷054·李广苏建传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李广",
+            "personId": "li-guang"
+          },
+          {
+            "text": "酒泉",
+            "kind": "place",
+            "id": "jiuquan"
+          },
+          {
+            "text": "张掖",
+            "kind": "place",
+            "id": "zhangye"
+          }
+        ]
+      }
     },
     {
       "id": "junjishan",
@@ -215,7 +233,15 @@
           "part": "卷054·李广苏建传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "司马迁",
+            "personId": "sima-qian"
+          }
+        ]
+      }
     },
     {
       "id": "li-ling-zu",
@@ -230,7 +256,15 @@
           "part": "卷054·李广苏建传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "霍光",
+            "personId": "huo-guang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -244,5 +278,41 @@
       "part": "卷109·李将军列传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "李广",
+      "personId": "li-guang"
+    },
+    {
+      "text": "李广利",
+      "personId": "li-guang-li"
+    },
+    {
+      "text": "司马迁",
+      "personId": "sima-qian"
+    },
+    {
+      "text": "苏武",
+      "personId": "su-wu"
+    },
+    {
+      "text": "霍光",
+      "personId": "huo-guang"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "酒泉",
+        "kind": "place",
+        "id": "jiuquan"
+      },
+      {
+        "text": "张掖",
+        "kind": "place",
+        "id": "zhangye"
+      }
+    ]
+  }
 }

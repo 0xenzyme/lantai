@@ -92,7 +92,19 @@
           "part": "晋世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "晋献公",
+            "personId": "ji-guizhu"
+          },
+          {
+            "text": "骊姬",
+            "personId": "li-ji"
+          }
+        ]
+      }
     },
     {
       "id": "xiqi-tuogu",
@@ -105,7 +117,15 @@
           "part": "卷12（僖公九年傳）",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "荀息",
+            "personId": "xun-xi"
+          }
+        ]
+      }
     },
     {
       "id": "xiqi-beisha",
@@ -118,7 +138,15 @@
           "part": "卷12（僖公九年傳）",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "里克",
+            "personId": "li-ke"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -131,6 +159,28 @@
       "work": "春秋左傳正義",
       "part": "卷12（僖公九年傳）",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "骊姬",
+      "personId": "li-ji"
+    },
+    {
+      "text": "晋献公",
+      "personId": "ji-guizhu"
+    },
+    {
+      "text": "申生",
+      "personId": "shen-sheng"
+    },
+    {
+      "text": "荀息",
+      "personId": "xun-xi"
+    },
+    {
+      "text": "里克",
+      "personId": "li-ke"
     }
   ]
 }

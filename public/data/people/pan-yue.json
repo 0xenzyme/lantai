@@ -144,7 +144,15 @@
           "part": "潘岳传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "石崇",
+            "personId": "shi-chong"
+          }
+        ]
+      }
     }
   ],
   "experiences": [
@@ -185,7 +193,15 @@
           "part": "潘岳传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "杨骏",
+            "personId": "yang-jun"
+          }
+        ]
+      }
     },
     {
       "id": "pan-yue-west-expedition-and-retirement",
@@ -218,7 +234,19 @@
           "part": "卷八十三",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "赵王伦",
+            "personId": "sima-lun"
+          },
+          {
+            "text": "石崇",
+            "personId": "shi-chong"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -232,5 +260,36 @@
       "part": "卷八十三",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "晋武帝",
+      "personId": "sima-yan"
+    },
+    {
+      "text": "裴楷",
+      "personId": "pei-kai"
+    },
+    {
+      "text": "杨骏",
+      "personId": "yang-jun"
+    },
+    {
+      "text": "石崇",
+      "personId": "shi-chong"
+    },
+    {
+      "text": "赵王伦",
+      "personId": "sima-lun"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

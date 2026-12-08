@@ -102,7 +102,15 @@
           "part": "卷55·列传第五 刘黑闼",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "高开道",
+            "personId": "gao-kaidao"
+          }
+        ]
+      }
     },
     {
       "id": "cheng-handong-wang",
@@ -196,5 +204,28 @@
       "part": "卷190·唐纪六",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "王世充",
+      "personId": "wang-shichong"
+    },
+    {
+      "text": "高开道",
+      "personId": "gao-kaidao"
+    },
+    {
+      "text": "徐圆朗",
+      "personId": "xu-yuanlang"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      }
+    ]
+  }
 }

@@ -112,7 +112,15 @@
           "part": "郗鉴传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "陶侃",
+            "personId": "tao-kan"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -126,5 +134,20 @@
       "part": "成帝纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "陶侃",
+      "personId": "tao-kan"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "苏峻之乱",
+        "kind": "event",
+        "id": "sujun-zhiluan"
+      }
+    ]
+  }
 }

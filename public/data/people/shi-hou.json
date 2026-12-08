@@ -74,7 +74,15 @@
           "part": "隐公四年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "州吁",
+            "personId": "wei-zhou-yu"
+          }
+        ]
+      }
     },
     {
       "id": "shi-hou-chen-death",
@@ -89,7 +97,19 @@
           "part": "隐公四年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "州吁",
+            "personId": "wei-zhou-yu"
+          },
+          {
+            "text": "石碏",
+            "personId": "shi-que"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -97,6 +117,16 @@
       "work": "春秋左傳正義",
       "part": "隐公四年",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "石碏",
+      "personId": "shi-que"
+    },
+    {
+      "text": "州吁",
+      "personId": "wei-zhou-yu"
     }
   ]
 }

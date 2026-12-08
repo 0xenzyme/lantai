@@ -206,7 +206,15 @@
           "part": "马融列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "梁冀",
+            "personId": "liang-ji"
+          }
+        ]
+      }
     },
     {
       "id": "san-zhuan-yi-tong-shuo",
@@ -232,7 +240,15 @@
           "part": "儒林列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "郑玄",
+            "personId": "zheng-xuan"
+          }
+        ]
+      }
     },
     {
       "id": "mao-shi-zhuan",
@@ -263,7 +279,19 @@
           "part": "马融列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "邓骘",
+            "personId": "deng-zhi-121"
+          },
+          {
+            "text": "邓太后",
+            "personId": "deng-sui"
+          }
+        ]
+      }
     },
     {
       "id": "shang-guang-cheng-song",
@@ -300,7 +328,19 @@
           "part": "卷051·汉纪四十三",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李固",
+            "personId": "li-gu"
+          },
+          {
+            "text": "张衡",
+            "personId": "zhang-heng"
+          }
+        ]
+      }
     },
     {
       "id": "shu-lun-ma-xian-bi-bai",
@@ -347,7 +387,15 @@
           "part": "卷053·汉纪四十五",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "梁冀",
+            "personId": "liang-ji"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -385,6 +433,40 @@
       "work": "资治通鉴",
       "part": "卷053·汉纪四十五",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "邓骘",
+      "personId": "deng-zhi-121"
+    },
+    {
+      "text": "邓太后",
+      "personId": "deng-sui"
+    },
+    {
+      "text": "班昭",
+      "personId": "ban-zhao"
+    },
+    {
+      "text": "李固",
+      "personId": "li-gu"
+    },
+    {
+      "text": "张衡",
+      "personId": "zhang-heng"
+    },
+    {
+      "text": "梁冀",
+      "personId": "liang-ji"
+    },
+    {
+      "text": "卢植",
+      "personId": "lu-zhi-192"
+    },
+    {
+      "text": "郑玄",
+      "personId": "zheng-xuan"
     }
   ]
 }

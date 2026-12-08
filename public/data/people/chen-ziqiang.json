@@ -114,7 +114,16 @@
           "part": "卷三百九十四·列传第一百五十三·陈自强传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "福州",
+            "kind": "place",
+            "id": "fuzhou"
+          }
+        ]
+      }
     },
     {
       "id": "chen-ziqiang-tongzishi",
@@ -134,7 +143,15 @@
           "part": "卷一百五十五",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "韩侂胄",
+            "personId": "han-tuozhou"
+          }
+        ]
+      }
     },
     {
       "id": "chen-ziqiang-baixiang",
@@ -214,7 +231,16 @@
           "part": "卷三百九十四·列传第一百五十三·陈自强传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "广州",
+            "kind": "place",
+            "id": "guangzhou"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -253,5 +279,33 @@
       "part": "卷一百五十八",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "韩侂胄",
+      "personId": "han-tuozhou"
+    },
+    {
+      "text": "吴曦",
+      "personId": "wu-xi"
+    },
+    {
+      "text": "史弥远",
+      "personId": "shi-miyuan"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "福州",
+        "kind": "place",
+        "id": "fuzhou"
+      },
+      {
+        "text": "广州",
+        "kind": "place",
+        "id": "guangzhou"
+      }
+    ]
+  }
 }

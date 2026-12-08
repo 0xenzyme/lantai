@@ -1,4 +1,13 @@
 {
+  "proseLinks": {
+    "summary": [
+      {
+        "text": "元朝",
+        "kind": "era",
+        "id": "yuan"
+      }
+    ]
+  },
   "id": "xingsheng-zhi",
   "status": "published",
   "name": "行省制",
@@ -167,11 +176,41 @@
           "part": "世祖本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "史天泽",
+            "personId": "shi-tianze"
+          },
+          {
+            "text": "行中书省",
+            "kind": "concept",
+            "id": "xingsheng-zhi"
+          },
+          {
+            "text": "民国",
+            "kind": "era",
+            "id": "minguo"
+          }
+        ]
+      }
     }
   ],
   "collectionRecords": [
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "杨坚",
+            "personId": "yang-jian"
+          },
+          {
+            "text": "赵匡胤",
+            "personId": "zhao-kuangyin"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "kai-guo-huang-di",
       "name": "开国皇帝",

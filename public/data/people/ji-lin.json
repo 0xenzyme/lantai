@@ -108,7 +108,15 @@
           "part": "卷05（桓公五年傳）",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "郑庄公",
+            "personId": "ji-wusheng"
+          }
+        ]
+      }
     },
     {
       "id": "xuge-zhizhan",
@@ -165,5 +173,24 @@
       "part": "晉紀·桓王二十三年",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "周平王",
+      "personId": "ji-yijiu"
+    },
+    {
+      "text": "郑庄公",
+      "personId": "ji-wusheng"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "繻葛之战",
+        "kind": "event",
+        "id": "xuge-zhizhan"
+      }
+    ]
+  }
 }

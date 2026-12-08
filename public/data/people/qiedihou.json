@@ -156,7 +156,15 @@
           "part": "卷021",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "苏武",
+            "personId": "su-wu"
+          }
+        ]
+      }
     },
     {
       "id": "jiling-xianji",
@@ -176,7 +184,24 @@
           "part": "卷021",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李广利",
+            "personId": "li-guang-li"
+          },
+          {
+            "text": "李陵",
+            "personId": "li-ling"
+          },
+          {
+            "text": "酒泉",
+            "kind": "place",
+            "id": "jiuquan"
+          }
+        ]
+      }
     },
     {
       "id": "yuwu-zhanyi",
@@ -250,5 +275,32 @@
       "part": "卷022",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "汉武帝",
+      "personId": "liu-che"
+    },
+    {
+      "text": "苏武",
+      "personId": "su-wu"
+    },
+    {
+      "text": "李广利",
+      "personId": "li-guang-li"
+    },
+    {
+      "text": "李陵",
+      "personId": "li-ling"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "酒泉",
+        "kind": "place",
+        "id": "jiuquan"
+      }
+    ]
+  }
 }

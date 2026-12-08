@@ -154,5 +154,38 @@
       "part": "安帝纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "桓玄",
+      "personId": "huan-xuan"
+    },
+    {
+      "text": "刘裕",
+      "personId": "liu-yu"
+    },
+    {
+      "text": "桓振",
+      "personId": "huan-zhen"
+    },
+    {
+      "text": "卢循",
+      "personId": "lu-xun-yuxian"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "桓玄篡位",
+        "kind": "event",
+        "id": "huanxuan-cuanwei"
+      },
+      {
+        "text": "江陵",
+        "kind": "place",
+        "id": "jiangling",
+        "occurrence": 1
+      }
+    ]
+  }
 }

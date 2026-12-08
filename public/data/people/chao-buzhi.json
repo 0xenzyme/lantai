@@ -142,7 +142,15 @@
           "part": "卷四百四十四·列传第二百〇三·文苑六·晁补之",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "苏轼",
+            "personId": "su-shi"
+          }
+        ]
+      }
     },
     {
       "id": "jinshi",
@@ -157,7 +165,24 @@
           "part": "卷四百四十四·列传第二百〇三·文苑六·晁补之",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "苏轼",
+            "personId": "su-shi"
+          },
+          {
+            "text": "黄庭坚",
+            "personId": "huang-tingjian"
+          },
+          {
+            "text": "国子监",
+            "kind": "concept",
+            "id": "shuyuan-taixue"
+          }
+        ]
+      }
     },
     {
       "id": "guan-ge",
@@ -172,7 +197,15 @@
           "part": "卷四百四十四·列传第二百〇三·文苑六·晁补之",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "苏轼",
+            "personId": "su-shi"
+          }
+        ]
+      }
     },
     {
       "id": "shaosheng-bian",
@@ -216,5 +249,32 @@
       "part": "集部·别集类·鸡肋集",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "苏轼",
+      "personId": "su-shi"
+    },
+    {
+      "text": "黄庭坚",
+      "personId": "huang-tingjian"
+    },
+    {
+      "text": "秦观",
+      "personId": "qin-guan"
+    },
+    {
+      "text": "张耒",
+      "personId": "zhang-lei"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "国子监",
+        "kind": "concept",
+        "id": "shuyuan-taixue"
+      }
+    ]
+  }
 }

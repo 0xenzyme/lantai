@@ -181,7 +181,15 @@
           "part": "卷095·艺术传·鸠摩罗什",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "姚兴",
+            "personId": "yao-xing"
+          }
+        ]
+      }
     },
     {
       "id": "laozi-zhu",
@@ -229,7 +237,19 @@
           "part": "卷105·晋纪二十七",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "苻坚",
+            "personId": "fu-jian"
+          },
+          {
+            "text": "吕光",
+            "personId": "lv-guang"
+          }
+        ]
+      }
     },
     {
       "id": "liangzhou",
@@ -257,7 +277,15 @@
           "part": "卷106·晋纪二十八",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "吕光",
+            "personId": "lv-guang"
+          }
+        ]
+      }
     },
     {
       "id": "changan",
@@ -282,7 +310,15 @@
           "part": "卷112·晋纪三十四",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "姚兴",
+            "personId": "yao-xing"
+          }
+        ]
+      }
     },
     {
       "id": "jiangjing",
@@ -296,7 +332,15 @@
           "part": "卷114·晋纪三十六",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "姚兴",
+            "personId": "yao-xing"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -335,5 +379,29 @@
       "part": "卷205·艺文志",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "苻坚",
+      "personId": "fu-jian"
+    },
+    {
+      "text": "吕光",
+      "personId": "lv-guang"
+    },
+    {
+      "text": "姚兴",
+      "personId": "yao-xing"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan",
+        "occurrence": 1
+      }
+    ]
+  }
 }

@@ -102,7 +102,21 @@
           "part": "定公十三年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "邯郸",
+            "kind": "place",
+            "id": "handan"
+          },
+          {
+            "text": "晋阳",
+            "kind": "place",
+            "id": "taiyuan"
+          }
+        ]
+      }
     },
     {
       "id": "returns-from-jinyang",
@@ -116,7 +130,16 @@
           "part": "定公十三年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "晋阳",
+            "kind": "place",
+            "id": "taiyuan"
+          }
+        ]
+      }
     },
     {
       "id": "attends-huangchi-meeting",
@@ -135,7 +158,15 @@
           "part": "晉世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "晋定公",
+            "personId": "jin-dinggong"
+          }
+        ]
+      }
     },
     {
       "id": "sends-wuxu-against-zheng",
@@ -184,5 +215,25 @@
       "part": "六國年表",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "晋定公",
+      "personId": "jin-dinggong"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "邯郸",
+        "kind": "place",
+        "id": "handan"
+      },
+      {
+        "text": "晋阳",
+        "kind": "place",
+        "id": "taiyuan"
+      }
+    ]
+  }
 }

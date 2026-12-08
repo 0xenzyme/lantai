@@ -187,7 +187,15 @@
           "part": "高宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "张浚",
+            "personId": "zhang-jun"
+          }
+        ]
+      }
     },
     {
       "id": "donggong-ann",
@@ -256,7 +264,15 @@
           "part": "列传第一百四十四",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "留正",
+            "personId": "liu-zheng"
+          }
+        ]
+      }
     },
     {
       "id": "ba-xiang-jiankang",
@@ -280,7 +296,21 @@
           "part": "列传第一百四十四",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "建康",
+            "kind": "place",
+            "id": "nanjing"
+          },
+          {
+            "text": "绍兴",
+            "kind": "place",
+            "id": "shaoxing"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -309,5 +339,47 @@
       "part": "高宗本纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "葛胜仲",
+      "personId": "ge-shengzhong"
+    },
+    {
+      "text": "叶梦得",
+      "personId": "ye-mengde"
+    },
+    {
+      "text": "陈与义",
+      "personId": "chen-yuyi"
+    },
+    {
+      "text": "张浚",
+      "personId": "zhang-jun"
+    },
+    {
+      "text": "留正",
+      "personId": "liu-zheng"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "建康",
+        "kind": "place",
+        "id": "nanjing"
+      },
+      {
+        "text": "成都",
+        "kind": "place",
+        "id": "chengdu"
+      },
+      {
+        "text": "绍兴",
+        "kind": "place",
+        "id": "shaoxing",
+        "occurrence": 2
+      }
+    ]
+  }
 }

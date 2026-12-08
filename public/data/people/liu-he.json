@@ -163,7 +163,15 @@
           "part": "卷063·武五子传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "昌邑哀王",
+            "personId": "liu-bo"
+          }
+        ]
+      }
     },
     {
       "id": "ruji-changan",
@@ -178,7 +186,15 @@
           "part": "卷063·武五子传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "霍光",
+            "personId": "huo-guang"
+          }
+        ]
+      }
     },
     {
       "id": "fei-changyiwang",
@@ -192,7 +208,15 @@
           "part": "卷063·武五子传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "霍光",
+            "personId": "huo-guang"
+          }
+        ]
+      }
     },
     {
       "id": "feng-haihun",
@@ -241,5 +265,24 @@
       "part": "卷008·宣帝纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "昌邑哀王",
+      "personId": "liu-bo"
+    },
+    {
+      "text": "霍光",
+      "personId": "huo-guang"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      }
+    ]
+  }
 }

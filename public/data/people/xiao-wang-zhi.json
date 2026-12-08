@@ -145,7 +145,15 @@
           "part": "卷078·萧望之传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "丙吉",
+            "personId": "bing-ji"
+          }
+        ]
+      }
     },
     {
       "id": "yubao-shangshu",
@@ -175,7 +183,16 @@
           "part": "卷078·萧望之传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "呼韩邪单于来朝",
+            "kind": "event",
+            "id": "huhanxie-laichao"
+          }
+        ]
+      }
     },
     {
       "id": "yizhao-fuzheng",
@@ -190,7 +207,19 @@
           "part": "卷078·萧望之传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "周堪",
+            "personId": "zhou-kan"
+          },
+          {
+            "text": "刘更生",
+            "personId": "liu-xiang"
+          }
+        ]
+      }
     },
     {
       "id": "shixian-gou-xian",
@@ -233,6 +262,20 @@
       "work": "汉书",
       "part": "卷009·元帝纪",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "丙吉",
+      "personId": "bing-ji"
+    },
+    {
+      "text": "周堪",
+      "personId": "zhou-kan"
+    },
+    {
+      "text": "刘更生",
+      "personId": "liu-xiang"
     }
   ]
 }

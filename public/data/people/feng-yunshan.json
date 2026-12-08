@@ -73,7 +73,15 @@
           "part": "卷475·洪秀全传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "洪秀全",
+            "personId": "hong-xiuquan"
+          }
+        ]
+      }
     },
     {
       "id": "fys-yongan-fengwang",
@@ -87,7 +95,19 @@
           "part": "卷475·洪秀全传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "洪秀全",
+            "personId": "hong-xiuquan"
+          },
+          {
+            "text": "萧朝贵",
+            "personId": "xiao-chao-gui"
+          }
+        ]
+      }
     },
     {
       "id": "fys-suoyidu",
@@ -101,7 +121,15 @@
           "part": "卷475·洪秀全传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "江忠源",
+            "personId": "jiang-zhongyuan"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -109,6 +137,20 @@
       "work": "清史稿",
       "part": "卷475·洪秀全传",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "洪秀全",
+      "personId": "hong-xiuquan"
+    },
+    {
+      "text": "萧朝贵",
+      "personId": "xiao-chao-gui"
+    },
+    {
+      "text": "江忠源",
+      "personId": "jiang-zhongyuan"
     }
   ]
 }

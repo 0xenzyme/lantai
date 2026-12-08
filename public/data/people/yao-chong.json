@@ -208,7 +208,20 @@
           "part": "卷96·列传第四十六 姚崇",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "唐玄宗",
+            "personId": "li-long-ji"
+          },
+          {
+            "text": "开元盛世",
+            "kind": "event",
+            "id": "kaiyuan-shengshi"
+          }
+        ]
+      }
     }
   ],
   "experiences": [
@@ -240,7 +253,15 @@
           "part": "卷96·列传第四十六 姚崇",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "武则天",
+            "personId": "wu-zetian"
+          }
+        ]
+      }
     },
     {
       "id": "kaiyuan-shengshi",
@@ -293,5 +314,42 @@
       "part": "卷二百零五至二百一十二",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "武则天",
+      "personId": "wu-zetian"
+    },
+    {
+      "text": "唐睿宗",
+      "personId": "li-dan"
+    },
+    {
+      "text": "宋璟",
+      "personId": "song-jing"
+    },
+    {
+      "text": "太平公主",
+      "personId": "tai-ping-gong-zhu"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "神龙政变",
+        "kind": "event",
+        "id": "shenlong-zhibian"
+      },
+      {
+        "text": "开元盛世",
+        "kind": "event",
+        "id": "kaiyuan-shengshi"
+      },
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

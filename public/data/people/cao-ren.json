@@ -276,7 +276,20 @@
           "part": "卷066",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "周瑜",
+            "personId": "zhou-yu"
+          },
+          {
+            "text": "江陵",
+            "kind": "place",
+            "id": "jiangling"
+          }
+        ]
+      }
     },
     {
       "id": "fancheng-zhizhan",
@@ -300,7 +313,27 @@
           "part": "魏书·满宠传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "关羽",
+            "personId": "guan-yu"
+          },
+          {
+            "text": "于禁",
+            "personId": "yu-jin"
+          },
+          {
+            "text": "满宠",
+            "personId": "man-chong"
+          },
+          {
+            "text": "徐晃",
+            "personId": "xu-huang"
+          }
+        ]
+      }
     },
     {
       "id": "caopi-fawu",
@@ -329,7 +362,15 @@
           "part": "卷070",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "朱桓",
+            "personId": "zhu-huan"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -398,5 +439,62 @@
       "part": "卷070",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "曹操",
+      "personId": "cao-cao"
+    },
+    {
+      "text": "周瑜",
+      "personId": "zhou-yu"
+    },
+    {
+      "text": "关羽",
+      "personId": "guan-yu"
+    },
+    {
+      "text": "于禁",
+      "personId": "yu-jin"
+    },
+    {
+      "text": "满宠",
+      "personId": "man-chong"
+    },
+    {
+      "text": "徐晃",
+      "personId": "xu-huang"
+    },
+    {
+      "text": "曹彰",
+      "personId": "cao-zhang"
+    },
+    {
+      "text": "朱桓",
+      "personId": "zhu-huan"
+    },
+    {
+      "text": "张辽",
+      "personId": "zhang-liao"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "江陵",
+        "kind": "place",
+        "id": "jiangling"
+      },
+      {
+        "text": "潼关",
+        "kind": "place",
+        "id": "tongguan"
+      },
+      {
+        "text": "襄阳",
+        "kind": "place",
+        "id": "xiangyang"
+      }
+    ]
+  }
 }

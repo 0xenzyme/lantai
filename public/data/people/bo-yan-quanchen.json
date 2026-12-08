@@ -89,7 +89,15 @@
           "part": "伯颜传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "燕铁木儿",
+            "personId": "yan-tiemuer"
+          }
+        ]
+      }
     },
     {
       "id": "boyan-tangqishi",
@@ -118,7 +126,15 @@
           "part": "伯颜传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "脱脱",
+            "personId": "tuo-tuo"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -126,6 +142,16 @@
       "work": "元史",
       "part": "伯颜传",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "燕铁木儿",
+      "personId": "yan-tiemuer"
+    },
+    {
+      "text": "脱脱",
+      "personId": "tuo-tuo"
     }
   ]
 }

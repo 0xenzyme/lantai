@@ -172,7 +172,15 @@
           "part": "卷118·淮南衡山列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "衡山王",
+            "personId": "liu-ci"
+          }
+        ]
+      }
     },
     {
       "id": "xian-neipian",
@@ -187,7 +195,15 @@
           "part": "卷044·淮南衡山济北王传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "司马相如",
+            "personId": "sima-xiang-ru"
+          }
+        ]
+      }
     },
     {
       "id": "jie-tianfen",
@@ -202,7 +218,15 @@
           "part": "卷118·淮南衡山列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "武安侯田蚡",
+            "personId": "tian-fen"
+          }
+        ]
+      }
     },
     {
       "id": "xue-erxian",
@@ -217,7 +241,16 @@
           "part": "卷118·淮南衡山列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          }
+        ]
+      }
     },
     {
       "id": "liu-an-zij-ing",
@@ -246,5 +279,28 @@
       "part": "卷044·淮南衡山济北王传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "衡山王",
+      "personId": "liu-ci"
+    },
+    {
+      "text": "司马相如",
+      "personId": "sima-xiang-ru"
+    },
+    {
+      "text": "武安侯田蚡",
+      "personId": "tian-fen"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      }
+    ]
+  }
 }

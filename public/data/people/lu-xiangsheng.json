@@ -169,7 +169,15 @@
           "part": "卷261·列传第一百四十九·卢象昇传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李自成",
+            "personId": "li-zicheng"
+          }
+        ]
+      }
     },
     {
       "id": "xuantun-xuanda",
@@ -201,7 +209,16 @@
           "part": "卷261·列传第一百四十九·卢象昇传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "大清",
+            "kind": "era",
+            "id": "qing"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -220,5 +237,24 @@
       "part": "卷262·孙传庭传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "李自成",
+      "personId": "li-zicheng"
+    },
+    {
+      "text": "杨嗣昌",
+      "personId": "yang-sichang"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "大清",
+        "kind": "era",
+        "id": "qing"
+      }
+    ]
+  }
 }

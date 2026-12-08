@@ -280,7 +280,15 @@
           "part": "卷11·本纪第十一 代宗",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "郭子仪",
+            "personId": "guo-zi-yi"
+          }
+        ]
+      }
     },
     {
       "id": "hebe-fanjiang",
@@ -317,5 +325,43 @@
       "part": "卷11·本纪第十一 代宗",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "田承嗣",
+      "personId": "tian-cheng-si"
+    },
+    {
+      "text": "郭子仪",
+      "personId": "guo-zi-yi"
+    },
+    {
+      "text": "元载",
+      "personId": "yuan-zai"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "安史之乱",
+        "kind": "event",
+        "id": "anshi-zhiluan"
+      },
+      {
+        "text": "灵武",
+        "kind": "place",
+        "id": "lingwu"
+      },
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      },
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

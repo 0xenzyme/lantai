@@ -1,4 +1,24 @@
 {
+  "proseLinks": {
+    "summary": [
+      {
+        "text": "刘渊",
+        "personId": "liu-yuan"
+      },
+      {
+        "text": "刘渊建汉",
+        "kind": "event",
+        "id": "liu-yuan-jian-han"
+      }
+    ],
+    "body": [
+      {
+        "text": "南北朝",
+        "kind": "era",
+        "id": "northern-southern"
+      }
+    ]
+  },
   "id": "shiliuguo",
   "name": "十六国",
   "from": 304,
@@ -280,7 +300,59 @@
           "part": "卷一·前赵录",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "刘渊",
+            "personId": "liu-yuan"
+          },
+          {
+            "text": "王弥",
+            "personId": "wang-mi"
+          },
+          {
+            "text": "石勒",
+            "personId": "shi-le"
+          },
+          {
+            "text": "八王之乱",
+            "kind": "event",
+            "id": "baxia-zhiluan"
+          },
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          },
+          {
+            "text": "西晋",
+            "kind": "era",
+            "id": "western-jin"
+          },
+          {
+            "text": "十六国",
+            "kind": "era",
+            "id": "shiliuguo"
+          }
+        ],
+        "result": [
+          {
+            "text": "刘渊",
+            "personId": "liu-yuan"
+          },
+          {
+            "text": "西晋",
+            "kind": "era",
+            "id": "western-jin"
+          },
+          {
+            "text": "十六国",
+            "kind": "era",
+            "id": "shiliuguo"
+          }
+        ]
+      }
     },
     {
       "id": "yongjia-zhiluan",
@@ -355,7 +427,58 @@
           "part": "卷五·帝纪第五",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "石勒",
+            "personId": "shi-le"
+          },
+          {
+            "text": "司马越",
+            "personId": "sima-yue-donghai"
+          },
+          {
+            "text": "刘曜",
+            "personId": "liu-yao"
+          },
+          {
+            "text": "王弥",
+            "personId": "wang-mi"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          },
+          {
+            "text": "西晋",
+            "kind": "era",
+            "id": "western-jin"
+          }
+        ],
+        "result": [
+          {
+            "text": "晋怀帝",
+            "personId": "sima-chi"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          },
+          {
+            "text": "西晋",
+            "kind": "era",
+            "id": "western-jin"
+          },
+          {
+            "text": "衣冠南渡",
+            "kind": "event",
+            "id": "yiguan-nandu"
+          }
+        ]
+      }
     },
     {
       "id": "xijin-miwang",
@@ -416,7 +539,61 @@
           "part": "卷五·帝纪第五",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "刘曜",
+            "personId": "liu-yao"
+          },
+          {
+            "text": "司马邺",
+            "personId": "sima-ye"
+          },
+          {
+            "text": "西晋",
+            "kind": "era",
+            "id": "western-jin"
+          },
+          {
+            "text": "十六国",
+            "kind": "era",
+            "id": "shiliuguo"
+          },
+          {
+            "text": "建康",
+            "kind": "place",
+            "id": "nanjing"
+          },
+          {
+            "text": "东晋",
+            "kind": "era",
+            "id": "eastern-jin"
+          },
+          {
+            "text": "永嘉之乱",
+            "kind": "event",
+            "id": "yongjia-zhiluan"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ],
+        "result": [
+          {
+            "text": "西晋",
+            "kind": "era",
+            "id": "western-jin"
+          },
+          {
+            "text": "十六国",
+            "kind": "era",
+            "id": "shiliuguo"
+          }
+        ]
+      }
     }
   ],
   "collections": [
@@ -424,6 +601,22 @@
   ],
   "collectionRecords": [
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "法显",
+            "personId": "fa-xian"
+          },
+          {
+            "text": "玄奘",
+            "personId": "xuan-zang"
+          },
+          {
+            "text": "义净",
+            "personId": "yi-jing"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "xixing-qiufa",
       "name": "西行求法高僧",

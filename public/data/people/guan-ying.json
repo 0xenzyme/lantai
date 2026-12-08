@@ -210,7 +210,16 @@
           "part": "卷095·樊郦滕灌列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "荥阳",
+            "kind": "place",
+            "id": "xingyang"
+          }
+        ]
+      }
     },
     {
       "id": "xiashu-longju",
@@ -225,7 +234,15 @@
           "part": "卷095·樊郦滕灌列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "韩信",
+            "personId": "han-xin"
+          }
+        ]
+      }
     },
     {
       "id": "zhuixiang-yu",
@@ -254,7 +271,32 @@
           "part": "卷095·樊郦滕灌列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "吕禄",
+            "personId": "lv-lu"
+          },
+          {
+            "text": "齐哀王",
+            "personId": "liu-xiang-qi"
+          },
+          {
+            "text": "陈平",
+            "personId": "chen-ping"
+          },
+          {
+            "text": "孝文皇帝",
+            "personId": "liu-heng"
+          },
+          {
+            "text": "荥阳",
+            "kind": "place",
+            "id": "xingyang"
+          }
+        ]
+      }
     },
     {
       "id": "guan-ying-chengxiang",
@@ -284,5 +326,54 @@
       "part": "卷041·樊郦滕灌傅靳周传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "韩信",
+      "personId": "han-xin"
+    },
+    {
+      "text": "项籍",
+      "personId": "xiang-yu"
+    },
+    {
+      "text": "吕太后",
+      "personId": "lv-zhi"
+    },
+    {
+      "text": "吕禄",
+      "personId": "lv-lu"
+    },
+    {
+      "text": "齐哀王",
+      "personId": "liu-xiang-qi"
+    },
+    {
+      "text": "陈平",
+      "personId": "chen-ping"
+    },
+    {
+      "text": "孝文皇帝",
+      "personId": "liu-heng"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "汉中",
+        "kind": "place",
+        "id": "hanzhong"
+      },
+      {
+        "text": "荥阳",
+        "kind": "place",
+        "id": "xingyang"
+      },
+      {
+        "text": "平城",
+        "kind": "place",
+        "id": "datong"
+      }
+    ]
+  }
 }

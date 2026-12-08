@@ -96,7 +96,16 @@
           "part": "王文统传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "行中书省",
+            "kind": "concept",
+            "id": "xingsheng-zhi"
+          }
+        ]
+      }
     },
     {
       "id": "litan-zhiluan",
@@ -110,7 +119,15 @@
           "part": "王文统传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李璮",
+            "personId": "li-tan"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -119,5 +136,20 @@
       "part": "王文统传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "李璮",
+      "personId": "li-tan"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "行中书省",
+        "kind": "concept",
+        "id": "xingsheng-zhi"
+      }
+    ]
+  }
 }

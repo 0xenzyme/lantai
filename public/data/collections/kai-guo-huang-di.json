@@ -1,4 +1,71 @@
 {
+  "proseLinks": {
+    "body": [
+      {
+        "text": "杨坚",
+        "personId": "yang-jian"
+      },
+      {
+        "text": "赵匡胤",
+        "personId": "zhao-kuangyin"
+      }
+    ],
+    "summary": [
+      {
+        "text": "杨坚",
+        "personId": "yang-jian"
+      },
+      {
+        "text": "赵匡胤",
+        "personId": "zhao-kuangyin"
+      }
+    ],
+    "member:zhao-kuangyin": [
+      {
+        "text": "陈桥兵变",
+        "kind": "event",
+        "id": "chenqiao-bingbian"
+      }
+    ],
+    "member:hong-taiji": [
+      {
+        "text": "大清",
+        "kind": "era",
+        "id": "qing"
+      }
+    ],
+    "history:0": [
+      {
+        "text": "秦王政",
+        "personId": "ying-zheng"
+      }
+    ],
+    "history:1": [
+      {
+        "text": "铁木真",
+        "personId": "tie-mu-zhen"
+      },
+      {
+        "text": "努尔哈赤",
+        "personId": "nu-er-ha-chi"
+      }
+    ],
+    "alternate:1": [
+      {
+        "text": "忽必烈",
+        "personId": "hu-bi-lie"
+      },
+      {
+        "text": "皇太极",
+        "personId": "hong-taiji"
+      },
+      {
+        "text": "大清",
+        "kind": "era",
+        "id": "qing"
+      }
+    ]
+  },
   "id": "kai-guo-huang-di",
   "status": "published",
   "name": "开国皇帝",
@@ -241,7 +308,83 @@
         "xianyang",
         "fengxiang"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "秦庄襄王",
+          "personId": "ying-zichu"
+        },
+        {
+          "text": "吕不韦",
+          "personId": "lv-buwei"
+        },
+        {
+          "text": "李斯",
+          "personId": "li-si"
+        },
+        {
+          "text": "长安君",
+          "personId": "ying-chengjiao"
+        },
+        {
+          "text": "长信侯",
+          "personId": "lao-ai"
+        },
+        {
+          "text": "昌平君",
+          "personId": "changping-jun"
+        },
+        {
+          "text": "尉缭",
+          "personId": "wei-liao"
+        },
+        {
+          "text": "内史腾",
+          "personId": "neishi-teng"
+        },
+        {
+          "text": "王翦",
+          "personId": "wang-jian"
+        },
+        {
+          "text": "王贲",
+          "personId": "wang-ben"
+        },
+        {
+          "text": "蒙恬",
+          "personId": "meng-tian"
+        },
+        {
+          "text": "扶苏",
+          "personId": "ying-fusu"
+        },
+        {
+          "text": "右丞相去疾",
+          "personId": "feng-quji"
+        },
+        {
+          "text": "赵高",
+          "personId": "zhao-gao"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "邯郸",
+            "kind": "place",
+            "id": "handan"
+          },
+          {
+            "text": "咸阳",
+            "kind": "place",
+            "id": "xianyang"
+          }
+        ]
+      },
+      "aliases": [
+        "秦始皇",
+        "秦王政"
+      ]
     },
     {
       "id": "liu-bang",
@@ -277,7 +420,99 @@
         "gaixia",
         "changan"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "吕雉",
+          "personId": "lv-zhi"
+        },
+        {
+          "text": "萧何",
+          "personId": "xiao-he"
+        },
+        {
+          "text": "曹参",
+          "personId": "cao-can"
+        },
+        {
+          "text": "樊哙",
+          "personId": "fan-kuai"
+        },
+        {
+          "text": "项羽",
+          "personId": "xiang-yu"
+        },
+        {
+          "text": "秦王子婴",
+          "personId": "ying-ziying"
+        },
+        {
+          "text": "韩信",
+          "personId": "han-xin"
+        },
+        {
+          "text": "彭越",
+          "personId": "peng-yue"
+        },
+        {
+          "text": "英布",
+          "personId": "ying-bu"
+        },
+        {
+          "text": "韩王信",
+          "personId": "han-wang-xin"
+        },
+        {
+          "text": "陈平",
+          "personId": "chen-ping"
+        },
+        {
+          "text": "周勃",
+          "personId": "zhou-bo"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "咸阳",
+            "kind": "place",
+            "id": "xianyang"
+          },
+          {
+            "text": "汉中",
+            "kind": "place",
+            "id": "hanzhong"
+          },
+          {
+            "text": "荥阳",
+            "kind": "place",
+            "id": "xingyang"
+          },
+          {
+            "text": "垓下",
+            "kind": "place",
+            "id": "gaixia"
+          },
+          {
+            "text": "平城",
+            "kind": "place",
+            "id": "datong"
+          },
+          {
+            "text": "白登",
+            "kind": "place",
+            "id": "baideng"
+          }
+        ]
+      },
+      "aliases": [
+        "刘邦",
+        "刘季",
+        "沛公",
+        "汉王",
+        "汉高祖",
+        "高祖"
+      ]
     },
     {
       "id": "yang-jian",
@@ -306,7 +541,46 @@
       "activePlaces": [
         "changan"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "尉迟迥",
+          "personId": "yuchi-jiong"
+        },
+        {
+          "text": "高颎",
+          "personId": "gao-jiong"
+        },
+        {
+          "text": "启民可汗",
+          "personId": "qimin-kehan"
+        },
+        {
+          "text": "杨素",
+          "personId": "yang-su"
+        },
+        {
+          "text": "贺若弼",
+          "personId": "he-ruo-bi"
+        },
+        {
+          "text": "韩擒虎",
+          "personId": "han-qinhu"
+        },
+        {
+          "text": "史万岁",
+          "personId": "shi-wansui"
+        },
+        {
+          "text": "蜀王秀",
+          "personId": "yang-xiu-618"
+        }
+      ],
+      "aliases": [
+        "杨坚",
+        "杨那罗延",
+        "隋文帝"
+      ]
     },
     {
       "id": "li-yuan",
@@ -338,7 +612,68 @@
         "taiyuan",
         "changan"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "李建成",
+          "personId": "li-jian-cheng"
+        },
+        {
+          "text": "李世民",
+          "personId": "li-shimin"
+        },
+        {
+          "text": "李孝恭",
+          "personId": "li-xiaogong"
+        },
+        {
+          "text": "窦建德",
+          "personId": "dou-jian-de"
+        },
+        {
+          "text": "王世充",
+          "personId": "wang-shichong"
+        },
+        {
+          "text": "李元吉",
+          "personId": "li-yuan-ji"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "晋阳",
+            "kind": "place",
+            "id": "taiyuan"
+          },
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan",
+            "occurrence": 1
+          },
+          {
+            "text": "均田制",
+            "kind": "concept",
+            "id": "juntian-zhi"
+          },
+          {
+            "text": "租庸调",
+            "kind": "concept",
+            "id": "zuyongdiao-liangshui"
+          },
+          {
+            "text": "玄武门之变",
+            "kind": "event",
+            "id": "xuanwu-zhibian"
+          }
+        ]
+      },
+      "aliases": [
+        "李渊",
+        "李叔德",
+        "唐高祖"
+      ]
     },
     {
       "id": "zhao-kuangyin",
@@ -372,7 +707,86 @@
         "taiyuan",
         "luoyang"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "周世宗",
+          "personId": "chai-rong"
+        },
+        {
+          "text": "石守信",
+          "personId": "shi-shouxin"
+        },
+        {
+          "text": "柴宗训",
+          "personId": "chai-zongxun"
+        },
+        {
+          "text": "范质",
+          "personId": "fan-zhi"
+        },
+        {
+          "text": "李筠",
+          "personId": "li-yun"
+        },
+        {
+          "text": "李重进",
+          "personId": "li-chongjin"
+        },
+        {
+          "text": "赵普",
+          "personId": "zhao-pu"
+        },
+        {
+          "text": "高怀德",
+          "personId": "gao-huaide"
+        },
+        {
+          "text": "潘美",
+          "personId": "pan-mei"
+        },
+        {
+          "text": "曹彬",
+          "personId": "cao-bin"
+        },
+        {
+          "text": "李煜",
+          "personId": "li-yu-937"
+        },
+        {
+          "text": "赵光义",
+          "personId": "zhao-guangyi"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          },
+          {
+            "text": "高平之战",
+            "kind": "event",
+            "id": "gaoping-zhizhan"
+          },
+          {
+            "text": "灭后蜀",
+            "kind": "event",
+            "id": "mie-houshu"
+          },
+          {
+            "text": "灭南唐",
+            "kind": "event",
+            "id": "mie-nantang"
+          }
+        ]
+      },
+      "aliases": [
+        "赵匡胤",
+        "宋太祖",
+        "赵香孩"
+      ]
     },
     {
       "id": "tie-mu-zhen",
@@ -407,7 +821,36 @@
         "hexi",
         "lingwu"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "拖雷",
+          "personId": "tuo-lei"
+        },
+        {
+          "text": "木华黎",
+          "personId": "mu-huali"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "大蒙古国",
+            "kind": "era",
+            "id": "mongol"
+          },
+          {
+            "text": "西夏",
+            "kind": "era",
+            "id": "xixia"
+          }
+        ]
+      },
+      "aliases": [
+        "铁木真",
+        "元太祖",
+        "成吉思汗"
+      ]
     },
     {
       "id": "hu-bi-lie",
@@ -437,7 +880,101 @@
         "beijing",
         "dali"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "拖雷",
+          "personId": "tuo-lei"
+        },
+        {
+          "text": "贾似道",
+          "personId": "jia-sidao"
+        },
+        {
+          "text": "赵璧",
+          "personId": "zhao-bi"
+        },
+        {
+          "text": "阿里不哥",
+          "personId": "a-li-bu-ge"
+        },
+        {
+          "text": "李璮",
+          "personId": "li-tan"
+        },
+        {
+          "text": "王文统",
+          "personId": "wang-wentong"
+        },
+        {
+          "text": "刘整",
+          "personId": "liu-zheng-1212"
+        },
+        {
+          "text": "吕文焕",
+          "personId": "lv-wenhuan"
+        },
+        {
+          "text": "张弘范",
+          "personId": "zhang-hongfan"
+        },
+        {
+          "text": "文天祥",
+          "personId": "wen-tianxiang"
+        },
+        {
+          "text": "真金",
+          "personId": "zhen-jin"
+        },
+        {
+          "text": "乃颜",
+          "personId": "nai-yan"
+        },
+        {
+          "text": "海都",
+          "personId": "hai-du"
+        },
+        {
+          "text": "阿合马",
+          "personId": "a-he-ma"
+        },
+        {
+          "text": "卢世荣",
+          "personId": "lu-shirong"
+        },
+        {
+          "text": "桑哥",
+          "personId": "sang-ge"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "大理",
+            "kind": "place",
+            "id": "dali"
+          },
+          {
+            "text": "改中都为大都",
+            "kind": "event",
+            "id": "dadu-gaiming"
+          },
+          {
+            "text": "襄阳",
+            "kind": "place",
+            "id": "xiangyang",
+            "occurrence": 2
+          },
+          {
+            "text": "临安",
+            "kind": "place",
+            "id": "hangzhou"
+          }
+        ]
+      },
+      "aliases": [
+        "薛禅皇帝"
+      ]
     },
     {
       "id": "zhu-yuanzhang",
@@ -473,7 +1010,86 @@
         "nanchang",
         "poyanghu"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "刘福通",
+          "personId": "liu-futong"
+        },
+        {
+          "text": "徐达",
+          "personId": "xu-da"
+        },
+        {
+          "text": "汤和",
+          "personId": "tang-he"
+        },
+        {
+          "text": "李善长",
+          "personId": "li-shan-chang"
+        },
+        {
+          "text": "常遇春",
+          "personId": "chang-yuchun"
+        },
+        {
+          "text": "韩林儿",
+          "personId": "han-liner"
+        },
+        {
+          "text": "刘基",
+          "personId": "liu-ji"
+        },
+        {
+          "text": "宋濂",
+          "personId": "song-lian"
+        },
+        {
+          "text": "陈友谅",
+          "personId": "chen-youliang"
+        },
+        {
+          "text": "张士诚",
+          "personId": "zhang-shicheng"
+        },
+        {
+          "text": "朱标",
+          "personId": "zhu-biao"
+        },
+        {
+          "text": "扩廓帖木儿",
+          "personId": "kuokuo-tiemuer-1375"
+        },
+        {
+          "text": "傅友德",
+          "personId": "fu-youde"
+        },
+        {
+          "text": "蓝玉",
+          "personId": "lan-yu"
+        },
+        {
+          "text": "沐英",
+          "personId": "mu-ying"
+        },
+        {
+          "text": "胡惟庸",
+          "personId": "hu-wei-yong"
+        },
+        {
+          "text": "冯胜",
+          "personId": "feng-sheng"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "鄱阳湖",
+            "kind": "place",
+            "id": "poyanghu"
+          }
+        ]
+      }
     },
     {
       "id": "nu-er-ha-chi",
@@ -497,7 +1113,43 @@
         "qing"
       ],
       "gender": "male",
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "李成梁",
+          "personId": "li-chengliang"
+        },
+        {
+          "text": "舒尔哈齐",
+          "personId": "shu-erhaqi"
+        },
+        {
+          "text": "额亦都",
+          "personId": "e-yi-du"
+        },
+        {
+          "text": "袁崇焕",
+          "personId": "yuan-chonghuan"
+        },
+        {
+          "text": "祖大寿",
+          "personId": "zu-dashou"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "萨尔浒之战",
+            "kind": "event",
+            "id": "saerhu-zhizhan"
+          },
+          {
+            "text": "沈阳",
+            "kind": "place",
+            "id": "shenyang"
+          }
+        ]
+      }
     },
     {
       "id": "hong-taiji",
@@ -524,7 +1176,58 @@
       "activePlaces": [
         "beijing"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "努尔哈赤",
+          "personId": "nu-er-ha-chi"
+        },
+        {
+          "text": "孝慈高皇后",
+          "personId": "xiao-ci"
+        },
+        {
+          "text": "多尔衮",
+          "personId": "duo-er-gun"
+        },
+        {
+          "text": "孔有德",
+          "personId": "kong-you-de"
+        },
+        {
+          "text": "耿仲明",
+          "personId": "geng-zhong-ming"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "沈阳",
+            "kind": "place",
+            "id": "shenyang"
+          },
+          {
+            "text": "前汉",
+            "kind": "era",
+            "id": "western-han"
+          },
+          {
+            "text": "山海关",
+            "kind": "place",
+            "id": "shanhaiguan"
+          },
+          {
+            "text": "大清",
+            "kind": "era",
+            "id": "qing"
+          },
+          {
+            "text": "十六国",
+            "kind": "era",
+            "id": "shiliuguo"
+          }
+        ]
+      }
     }
   ],
   "resolvedRelations": [
@@ -693,7 +1396,34 @@
           "part": "卷1",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "赵匡胤",
+            "personId": "zhao-kuangyin"
+          },
+          {
+            "text": "韩通",
+            "personId": "han-tong"
+          },
+          {
+            "text": "宋朝",
+            "kind": "era",
+            "id": "song"
+          }
+        ],
+        "result": [
+          {
+            "text": "周恭帝",
+            "personId": "chai-zongxun"
+          },
+          {
+            "text": "赵匡胤",
+            "personId": "zhao-kuangyin"
+          }
+        ]
+      }
     },
     {
       "id": "damengguguo-jianguo",
@@ -755,7 +1485,26 @@
           "note": "国书作大蒙古国皇帝奉书日本国王",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "铁木真",
+            "personId": "tie-mu-zhen"
+          },
+          {
+            "text": "大蒙古国",
+            "kind": "era",
+            "id": "mongol"
+          }
+        ],
+        "result": [
+          {
+            "text": "铁木真",
+            "personId": "tie-mu-zhen"
+          }
+        ]
+      }
     },
     {
       "id": "daqing-jianguo",
@@ -800,7 +1549,27 @@
           "note": "以上功德隆，宜正位號……四月，合疏上尊號，改元崇德。禮成，敘功，詔科爾沁部設扎薩克五",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "皇太极",
+            "personId": "hong-taiji"
+          },
+          {
+            "text": "大清",
+            "kind": "era",
+            "id": "qing"
+          }
+        ],
+        "result": [
+          {
+            "text": "大清",
+            "kind": "era",
+            "id": "qing"
+          }
+        ]
+      }
     },
     {
       "id": "dayuan-jianguo",
@@ -855,7 +1624,19 @@
           "note": "建国号曰大元，从刘秉忠请",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "忽必烈",
+            "personId": "hu-bi-lie"
+          },
+          {
+            "text": "刘秉忠",
+            "personId": "liu-bingzhong"
+          }
+        ]
+      }
     },
     {
       "id": "han-jian-guo",
@@ -894,7 +1675,28 @@
           "part": "高帝纪下",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "垓下之战",
+            "kind": "event",
+            "id": "gaixia-zhizhan"
+          },
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          }
+        ],
+        "result": [
+          {
+            "text": "西汉",
+            "kind": "era",
+            "id": "western-han"
+          }
+        ]
+      }
     },
     {
       "id": "hongwu-chengdi",
@@ -944,7 +1746,15 @@
           "note": "至正二十八年正月乙亥即皇帝位，定国号曰明，建元洪武",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "朱元璋",
+            "personId": "zhu-yuanzhang"
+          }
+        ]
+      }
     },
     {
       "id": "houjin-jianguo",
@@ -989,7 +1799,20 @@
           "note": "清初太祖創業，建元天命，正月朔即位，貝勒、群臣集殿前，按翼序立。皇帝御殿，皆跪。八大臣出班，跪進上尊號表",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "努尔哈赤",
+            "personId": "nu-er-ha-chi"
+          },
+          {
+            "text": "大清",
+            "kind": "era",
+            "id": "qing"
+          }
+        ]
+      }
     },
     {
       "id": "qin-yitong",
@@ -1044,7 +1867,15 @@
           "part": "卷七",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "秦王政",
+            "personId": "ying-zheng"
+          }
+        ]
+      }
     },
     {
       "id": "shihuang-cheng-huangdi",
@@ -1170,7 +2001,56 @@
           "part": "后主纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "隋文帝",
+            "personId": "yang-jian"
+          },
+          {
+            "text": "杨素",
+            "personId": "yang-su"
+          },
+          {
+            "text": "贺若弼",
+            "personId": "he-ruo-bi"
+          },
+          {
+            "text": "韩擒虎",
+            "personId": "han-qinhu"
+          },
+          {
+            "text": "陈后主",
+            "personId": "chen-shubao"
+          },
+          {
+            "text": "建康",
+            "kind": "place",
+            "id": "nanjing"
+          },
+          {
+            "text": "西晋",
+            "kind": "era",
+            "id": "western-jin"
+          }
+        ],
+        "result": [
+          {
+            "text": "韩擒虎",
+            "personId": "han-qinhu"
+          },
+          {
+            "text": "陈后主",
+            "personId": "chen-shubao"
+          },
+          {
+            "text": "建康",
+            "kind": "place",
+            "id": "nanjing"
+          }
+        ]
+      }
     },
     {
       "id": "tang-jian-guo",
@@ -1218,7 +2098,36 @@
           "part": "卷上至卷下",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "李渊",
+            "personId": "li-yuan"
+          },
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          },
+          {
+            "text": "唐朝",
+            "kind": "era",
+            "id": "tang"
+          }
+        ],
+        "result": [
+          {
+            "text": "李渊",
+            "personId": "li-yuan"
+          },
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          }
+        ]
+      }
     },
     {
       "id": "yang-jian-dai-zhou",
@@ -1271,7 +2180,30 @@
           "part": "高祖纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "杨坚",
+            "personId": "yang-jian"
+          },
+          {
+            "text": "周静帝宇文阐",
+            "personId": "yuwen-chan"
+          },
+          {
+            "text": "三方之乱",
+            "kind": "event",
+            "id": "yuchijiong-zhiluan"
+          }
+        ],
+        "result": [
+          {
+            "text": "杨坚",
+            "personId": "yang-jian"
+          }
+        ]
+      }
     }
   ]
 }

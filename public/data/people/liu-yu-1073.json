@@ -192,7 +192,16 @@
           "part": "刘豫传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "济南",
+            "kind": "place",
+            "id": "jinan"
+          }
+        ]
+      }
     },
     {
       "id": "weiqi",
@@ -236,7 +245,15 @@
           "part": "刘豫传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "杨沂中",
+            "personId": "yang-cunzhong"
+          }
+        ]
+      }
     },
     {
       "id": "liu-yu-fei",
@@ -260,5 +277,38 @@
       "part": "刘豫传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "岳飞",
+      "personId": "yue-fei"
+    },
+    {
+      "text": "韩世忠",
+      "personId": "han-shizhong"
+    },
+    {
+      "text": "杨沂中",
+      "personId": "yang-cunzhong"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "国子监",
+        "kind": "concept",
+        "id": "shuyuan-taixue"
+      },
+      {
+        "text": "济南",
+        "kind": "place",
+        "id": "jinan"
+      },
+      {
+        "text": "宋朝",
+        "kind": "era",
+        "id": "song"
+      }
+    ]
+  }
 }

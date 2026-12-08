@@ -86,7 +86,19 @@
           "part": "卷32",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "孙林父",
+            "personId": "sun-linfu"
+          },
+          {
+            "text": "卫献公",
+            "personId": "wei-xiangong"
+          }
+        ]
+      }
     },
     {
       "id": "ningzhi-lipiao",
@@ -100,7 +112,15 @@
           "part": "卷32",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "孙林父",
+            "personId": "sun-linfu"
+          }
+        ]
+      }
     },
     {
       "id": "ningzhi-linzhong",
@@ -114,7 +134,15 @@
           "part": "卷34",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "宁喜",
+            "personId": "ning-xi"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -127,6 +155,20 @@
       "work": "春秋左傳正義",
       "part": "卷34",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "卫献公",
+      "personId": "wei-xiangong"
+    },
+    {
+      "text": "孙文子",
+      "personId": "sun-linfu"
+    },
+    {
+      "text": "宁喜",
+      "personId": "ning-xi"
     }
   ]
 }

@@ -152,7 +152,15 @@
           "part": "卷一百八十四至一百九十一",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李世民",
+            "personId": "li-shimin"
+          }
+        ]
+      }
     },
     {
       "id": "cechu-donggong",
@@ -172,7 +180,15 @@
           "part": "卷六十四·列传第十四·隐太子建成",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "魏征",
+            "personId": "wei-zheng"
+          }
+        ]
+      }
     },
     {
       "id": "beizheng-pinghebei",
@@ -197,7 +213,15 @@
           "part": "卷一百八十四至一百九十一",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "魏征",
+            "personId": "wei-zheng"
+          }
+        ]
+      }
     },
     {
       "id": "xuanwu-zhibian",
@@ -216,7 +240,15 @@
           "part": "卷六十四·列传第十四·隐太子建成",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李世民",
+            "personId": "li-shimin"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -234,6 +266,28 @@
       "work": "资治通鉴",
       "part": "卷一百八十四至一百九十一",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "唐高祖李渊",
+      "personId": "li-yuan"
+    },
+    {
+      "text": "魏征",
+      "personId": "wei-zheng"
+    },
+    {
+      "text": "李世民",
+      "personId": "li-shimin"
+    },
+    {
+      "text": "李元吉",
+      "personId": "li-yuan-ji"
+    },
+    {
+      "text": "尉迟敬德",
+      "personId": "yu-chi-gong"
     }
   ]
 }

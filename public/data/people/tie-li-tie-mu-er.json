@@ -62,7 +62,15 @@
           "part": "卷043·顺帝六",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "答纳失里",
+            "personId": "da-na-shi-li"
+          }
+        ]
+      }
     },
     {
       "id": "tie-li-tie-mu-er-yushidafu",
@@ -76,7 +84,16 @@
           "part": "卷045·顺帝八",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "国子监",
+            "kind": "concept",
+            "id": "shuyuan-taixue"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -90,5 +107,20 @@
       "part": "顺帝六",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "答纳失里",
+      "personId": "da-na-shi-li"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "国子监",
+        "kind": "concept",
+        "id": "shuyuan-taixue"
+      }
+    ]
+  }
 }

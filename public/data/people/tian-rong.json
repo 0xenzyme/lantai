@@ -148,7 +148,19 @@
           "part": "项羽本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "田儋",
+            "personId": "tian-dan-qiwang"
+          },
+          {
+            "text": "项梁",
+            "personId": "xiang-liang"
+          }
+        ]
+      }
     },
     {
       "id": "zhu-tian-jia",
@@ -169,7 +181,19 @@
           "part": "项羽本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "田儋",
+            "personId": "tian-dan-qiwang"
+          },
+          {
+            "text": "田横",
+            "personId": "tian-heng"
+          }
+        ]
+      }
     },
     {
       "id": "bu-jiu-xiang-liang",
@@ -190,7 +214,19 @@
           "part": "项羽本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "项梁",
+            "personId": "xiang-liang"
+          },
+          {
+            "text": "项羽",
+            "personId": "xiang-yu"
+          }
+        ]
+      }
     },
     {
       "id": "bing-san-qi",
@@ -216,7 +252,31 @@
           "part": "高祖本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "项羽",
+            "personId": "xiang-yu"
+          },
+          {
+            "text": "齐王市",
+            "personId": "tian-shi"
+          },
+          {
+            "text": "田都",
+            "personId": "tian-du"
+          },
+          {
+            "text": "田安",
+            "personId": "tian-an"
+          },
+          {
+            "text": "项梁",
+            "personId": "xiang-liang"
+          }
+        ]
+      }
     },
     {
       "id": "chengyang-zhi-bai",
@@ -237,7 +297,15 @@
           "part": "高祖本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "项羽",
+            "personId": "xiang-yu"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -255,6 +323,40 @@
       "work": "史记",
       "part": "高祖本纪",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "田儋",
+      "personId": "tian-dan-qiwang"
+    },
+    {
+      "text": "田横",
+      "personId": "tian-heng"
+    },
+    {
+      "text": "项梁",
+      "personId": "xiang-liang"
+    },
+    {
+      "text": "项羽",
+      "personId": "xiang-yu"
+    },
+    {
+      "text": "田市",
+      "personId": "tian-shi"
+    },
+    {
+      "text": "田都",
+      "personId": "tian-du"
+    },
+    {
+      "text": "田安",
+      "personId": "tian-an"
+    },
+    {
+      "text": "彭越",
+      "personId": "peng-yue"
     }
   ]
 }

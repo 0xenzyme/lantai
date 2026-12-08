@@ -103,7 +103,15 @@
           "part": "卷20·越語上",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "太宰嚭",
+            "personId": "tai-zai-pi"
+          }
+        ]
+      }
     },
     {
       "id": "yue-shouguo",
@@ -116,7 +124,15 @@
           "part": "越王勾践世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "范蠡",
+            "personId": "fan-li"
+          }
+        ]
+      }
     },
     {
       "id": "yue-mie-wu",
@@ -130,7 +146,16 @@
           "part": "越王勾践世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "越灭吴",
+            "kind": "event",
+            "id": "yue-mie-wu"
+          }
+        ]
+      }
     },
     {
       "id": "wenzhong-cisi",
@@ -150,7 +175,15 @@
           "part": "勾踐伐吳外傳",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "范蠡",
+            "personId": "fan-li"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -193,6 +226,24 @@
       "work": "春秋左傳正義",
       "part": "卷60",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "越王勾践",
+      "personId": "si-goujian"
+    },
+    {
+      "text": "伍员",
+      "personId": "wu-yuan"
+    },
+    {
+      "text": "太宰嚭",
+      "personId": "tai-zai-pi"
+    },
+    {
+      "text": "范蠡",
+      "personId": "fan-li"
     }
   ]
 }

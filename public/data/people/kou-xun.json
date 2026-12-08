@@ -196,7 +196,19 @@
           "part": "卷三十九·汉纪三十一",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "彭宠",
+            "personId": "peng-chong"
+          },
+          {
+            "text": "耿弇",
+            "personId": "geng-yan"
+          }
+        ]
+      }
     },
     {
       "id": "shou-henei",
@@ -217,7 +229,15 @@
           "part": "卷三十九·汉纪三十一",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "邓禹",
+            "personId": "deng-yu"
+          }
+        ]
+      }
     },
     {
       "id": "po-sumao-wen",
@@ -238,7 +258,20 @@
           "part": "卷四十·汉纪三十二",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "冯异",
+            "personId": "feng-yi"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      }
     },
     {
       "id": "fuyan-yingchuan-fenghou",
@@ -253,7 +286,15 @@
           "part": "卷16·邓寇列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "贾复",
+            "personId": "jia-fu-junwen"
+          }
+        ]
+      }
     },
     {
       "id": "feng-xishu-xiang-gaojun",
@@ -302,5 +343,40 @@
       "part": "卷四十二·汉纪三十四",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "耿弇",
+      "personId": "geng-yan"
+    },
+    {
+      "text": "邓禹",
+      "personId": "deng-yu"
+    },
+    {
+      "text": "冯异",
+      "personId": "feng-yi"
+    },
+    {
+      "text": "贾复",
+      "personId": "jia-fu-junwen"
+    },
+    {
+      "text": "杜茂",
+      "personId": "du-mao"
+    },
+    {
+      "text": "隗嚣",
+      "personId": "kui-xiao"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

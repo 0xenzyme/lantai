@@ -77,7 +77,15 @@
           "part": "卷030·艺文志",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "田何",
+            "personId": "tian-he-bc202"
+          }
+        ]
+      }
     }
   ],
   "experiences": [
@@ -93,7 +101,19 @@
           "part": "卷088·儒林传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "田何",
+            "personId": "tian-he-bc202"
+          },
+          {
+            "text": "丁宽",
+            "personId": "ding-kuan"
+          }
+        ]
+      }
     },
     {
       "id": "zhu-yizhuan",
@@ -135,7 +155,15 @@
           "part": "卷088·儒林传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "丁宽",
+            "personId": "ding-kuan"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -149,5 +177,29 @@
       "part": "卷030·艺文志",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "田何",
+      "personId": "tian-he-bc202"
+    },
+    {
+      "text": "丁宽",
+      "personId": "ding-kuan"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      },
+      {
+        "text": "西汉",
+        "kind": "era",
+        "id": "western-han"
+      }
+    ]
+  }
 }

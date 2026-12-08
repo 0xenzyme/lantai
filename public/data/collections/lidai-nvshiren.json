@@ -1,4 +1,67 @@
 {
+  "proseLinks": {
+    "body": [
+      {
+        "text": "班婕妤",
+        "personId": "ban-jieyu"
+      },
+      {
+        "text": "蔡文姬",
+        "personId": "cai-wenji"
+      },
+      {
+        "text": "班昭",
+        "personId": "ban-zhao"
+      },
+      {
+        "text": "谢道韫",
+        "personId": "xie-daoyun"
+      },
+      {
+        "text": "李清照",
+        "personId": "li-qingzhao"
+      }
+    ],
+    "summary": [
+      {
+        "text": "班婕妤",
+        "personId": "ban-jieyu"
+      },
+      {
+        "text": "蔡文姬",
+        "personId": "cai-wenji"
+      },
+      {
+        "text": "李清照",
+        "personId": "li-qingzhao"
+      }
+    ],
+    "listBasis": [
+      {
+        "text": "班婕妤",
+        "personId": "ban-jieyu"
+      },
+      {
+        "text": "班昭",
+        "personId": "ban-zhao"
+      },
+      {
+        "text": "谢道韫",
+        "personId": "xie-daoyun"
+      },
+      {
+        "text": "东晋",
+        "kind": "era",
+        "id": "eastern-jin"
+      }
+    ],
+    "member:li-qingzhao": [
+      {
+        "text": "易安居士",
+        "personId": "li-qingzhao"
+      }
+    ]
+  },
   "id": "lidai-nvshiren",
   "status": "published",
   "name": "历代女诗人",
@@ -129,7 +192,43 @@
       "activePlaces": [
         "luoyang"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "班固",
+          "personId": "ban-gu"
+        },
+        {
+          "text": "班超",
+          "personId": "ban-chao"
+        },
+        {
+          "text": "马融",
+          "personId": "ma-rong"
+        },
+        {
+          "text": "邓太后",
+          "personId": "deng-sui"
+        },
+        {
+          "text": "邓骘",
+          "personId": "deng-zhi-121"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      },
+      "aliases": [
+        "班昭",
+        "曹大家",
+        "惠班"
+      ]
     },
     {
       "id": "cai-wenji",
@@ -155,7 +254,17 @@
         "han"
       ],
       "gender": "female",
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "蔡邕",
+          "personId": "cai-yong"
+        }
+      ],
+      "aliases": [
+        "蔡琰",
+        "蔡文姬"
+      ]
     },
     {
       "id": "xie-daoyun",
@@ -183,7 +292,26 @@
       "activePlaces": [
         "shaoxing"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "谢安",
+          "personId": "xie-an"
+        },
+        {
+          "text": "王献之",
+          "personId": "wang-xianzhi"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "东晋",
+            "kind": "era",
+            "id": "eastern-jin"
+          }
+        ]
+      }
     },
     {
       "id": "li-qingzhao",
@@ -218,7 +346,45 @@
         "nanjing",
         "hangzhou"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "李格非",
+          "personId": "li-gefei"
+        },
+        {
+          "text": "苏轼",
+          "personId": "su-shi"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "汴京",
+            "kind": "place",
+            "id": "kaifeng"
+          },
+          {
+            "text": "建康",
+            "kind": "place",
+            "id": "nanjing"
+          },
+          {
+            "text": "宋朝",
+            "kind": "era",
+            "id": "song"
+          },
+          {
+            "text": "临安",
+            "kind": "place",
+            "id": "hangzhou"
+          }
+        ]
+      },
+      "aliases": [
+        "李清照",
+        "易安居士"
+      ]
     }
   ],
   "resolvedRelations": [],

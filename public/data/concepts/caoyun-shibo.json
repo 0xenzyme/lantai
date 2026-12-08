@@ -1,4 +1,25 @@
 {
+  "proseLinks": {
+    "stance:bo-yan": [
+      {
+        "text": "宋朝",
+        "kind": "era",
+        "id": "song"
+      }
+    ],
+    "body": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      },
+      {
+        "text": "元朝",
+        "kind": "era",
+        "id": "yuan"
+      }
+    ]
+  },
   "id": "caoyun-shibo",
   "status": "published",
   "name": "漕运与市舶司",
@@ -199,7 +220,27 @@
           "part": "州郡典·河南府、古荆河州",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "隋炀帝",
+            "personId": "yang-guang"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ],
+        "result": [
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      }
     },
     {
       "id": "shibosi-sheli",
@@ -249,7 +290,38 @@
           "note": "载广州、杭明两州及泉州设司，记舶货征取与出海报货给券。",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "广州",
+            "kind": "place",
+            "id": "guangzhou"
+          },
+          {
+            "text": "市舶司",
+            "kind": "concept",
+            "id": "caoyun-shibo"
+          },
+          {
+            "text": "泉州",
+            "kind": "place",
+            "id": "quanzhou"
+          }
+        ],
+        "result": [
+          {
+            "text": "广州",
+            "kind": "place",
+            "id": "guangzhou"
+          },
+          {
+            "text": "泉州",
+            "kind": "place",
+            "id": "quanzhou"
+          }
+        ]
+      }
     },
     {
       "id": "yuan-haiyun-caoliang",

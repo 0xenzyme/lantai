@@ -163,7 +163,16 @@
           "part": "夏国传下",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "西夏",
+            "kind": "era",
+            "id": "xixia"
+          }
+        ]
+      }
     }
   ],
   "experiences": [
@@ -218,7 +227,15 @@
           "part": "卷一百四十一",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "任得敬",
+            "personId": "ren-dejing"
+          }
+        ]
+      }
     },
     {
       "id": "mou-zhu-rendejing",
@@ -286,5 +303,32 @@
       "part": "卷一百四十二",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "任得敬",
+      "personId": "ren-dejing"
+    },
+    {
+      "text": "吴璘",
+      "personId": "wu-lin"
+    },
+    {
+      "text": "虞允文",
+      "personId": "yu-yunwen"
+    },
+    {
+      "text": "金世宗",
+      "personId": "wanyan-yong"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "西夏",
+        "kind": "era",
+        "id": "xixia"
+      }
+    ]
+  }
 }

@@ -145,7 +145,19 @@
           "part": "孝灵帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "何太后",
+            "personId": "he-hou-ling"
+          },
+          {
+            "text": "何进",
+            "personId": "he-jin"
+          }
+        ]
+      }
     },
     {
       "id": "liubian-xiaopingjin",
@@ -160,7 +172,23 @@
           "part": "孝灵帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "张让",
+            "personId": "zhang-rang"
+          },
+          {
+            "text": "何进",
+            "personId": "he-jin"
+          },
+          {
+            "text": "卢植",
+            "personId": "lu-zhi-192"
+          }
+        ]
+      }
     },
     {
       "id": "dong-zhuo-luan-zheng",
@@ -174,7 +202,15 @@
           "part": "董卓列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "董卓",
+            "personId": "dong-zhuo"
+          }
+        ]
+      }
     },
     {
       "id": "liubian-yinzhen",
@@ -188,7 +224,15 @@
           "part": "皇后纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "董卓",
+            "personId": "dong-zhuo"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -237,5 +281,48 @@
       "part": "卷59",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "汉灵帝",
+      "personId": "liu-hong"
+    },
+    {
+      "text": "何皇后",
+      "personId": "he-hou-ling"
+    },
+    {
+      "text": "何进",
+      "personId": "he-jin"
+    },
+    {
+      "text": "刘协",
+      "personId": "liu-xie-xiandi"
+    },
+    {
+      "text": "张让",
+      "personId": "zhang-rang"
+    },
+    {
+      "text": "卢植",
+      "personId": "lu-zhi-192"
+    },
+    {
+      "text": "董卓",
+      "personId": "dong-zhuo"
+    },
+    {
+      "text": "吕布",
+      "personId": "lv-bu"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

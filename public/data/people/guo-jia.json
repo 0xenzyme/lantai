@@ -126,7 +126,19 @@
           "part": "魏书·武帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "曹操",
+            "personId": "cao-cao"
+          },
+          {
+            "text": "荀攸",
+            "personId": "xun-you"
+          }
+        ]
+      }
     },
     {
       "id": "wait-out-yuan-brothers",
@@ -166,7 +178,15 @@
           "part": "魏书·武帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "曹操",
+            "personId": "cao-cao"
+          }
+        ]
+      }
     },
     {
       "id": "bailangshan-zhizhan",
@@ -185,7 +205,15 @@
           "part": "魏书·武帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "曹操",
+            "personId": "cao-cao"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -214,5 +242,36 @@
       "part": "卷六十四·汉纪五十六",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "曹操",
+      "personId": "cao-cao"
+    },
+    {
+      "text": "荀彧",
+      "personId": "xun-yu"
+    },
+    {
+      "text": "荀攸",
+      "personId": "xun-you"
+    },
+    {
+      "text": "陈群",
+      "personId": "chen-qun"
+    },
+    {
+      "text": "程昱",
+      "personId": "cheng-yu"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "官渡之战",
+        "kind": "event",
+        "id": "guandu-zhizhan"
+      }
+    ]
+  }
 }

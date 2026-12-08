@@ -208,7 +208,16 @@
           "part": "卷141·方孝孺传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "汉中",
+            "kind": "place",
+            "id": "hanzhong"
+          }
+        ]
+      }
     },
     {
       "id": "jianwen-shijiang",
@@ -266,5 +275,24 @@
       "part": "卷99·艺文志四",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "宋濂",
+      "personId": "song-lian"
+    },
+    {
+      "text": "姚广孝",
+      "personId": "yao-guangxiao"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "汉中",
+        "kind": "place",
+        "id": "hanzhong"
+      }
+    ]
+  }
 }

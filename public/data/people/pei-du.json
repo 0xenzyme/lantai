@@ -242,7 +242,15 @@
           "part": "卷239·唐纪五十五",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "吴元济",
+            "personId": "wu-yuan-ji"
+          }
+        ]
+      }
     },
     {
       "id": "yuanhe-huaixi",
@@ -256,7 +264,19 @@
           "part": "卷170·列传第一百二十 裴度",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李愬",
+            "personId": "li-su"
+          },
+          {
+            "text": "吴元济",
+            "personId": "wu-yuan-ji"
+          }
+        ]
+      }
     },
     {
       "id": "yuanhe-zhongxing",
@@ -270,7 +290,16 @@
           "part": "卷170·列传第一百二十 裴度",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "元和中兴",
+            "kind": "event",
+            "id": "yuanhe-zhongxing"
+          }
+        ]
+      }
     },
     {
       "id": "lvye-tang-tuiju",
@@ -285,7 +314,24 @@
           "part": "卷170·列传第一百二十 裴度",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "白居易",
+            "personId": "bai-ju-yi"
+          },
+          {
+            "text": "刘禹锡",
+            "personId": "liu-yu-xi"
+          },
+          {
+            "text": "甘露之变",
+            "kind": "event",
+            "id": "ganlu-zhibian"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -299,5 +345,46 @@
       "part": "卷173·列传第九十八 裴度",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "吴元济",
+      "personId": "wu-yuan-ji"
+    },
+    {
+      "text": "李愬",
+      "personId": "li-su"
+    },
+    {
+      "text": "韩愈",
+      "personId": "han-yu"
+    },
+    {
+      "text": "刘禹锡",
+      "personId": "liu-yu-xi"
+    },
+    {
+      "text": "白居易",
+      "personId": "bai-ju-yi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "甘露之变",
+        "kind": "event",
+        "id": "ganlu-zhibian"
+      },
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      },
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      }
+    ]
+  }
 }

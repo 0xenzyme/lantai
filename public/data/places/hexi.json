@@ -23,6 +23,30 @@
     "jin-chao",
     "mongol"
   ],
+  "proseLinks": {
+    "summary": [
+      {
+        "text": "霍去病",
+        "personId": "huo-qubing"
+      },
+      {
+        "text": "西汉",
+        "kind": "era",
+        "id": "western-han"
+      }
+    ],
+    "role:0": [
+      {
+        "text": "霍去病",
+        "personId": "huo-qubing"
+      },
+      {
+        "text": "河西之战",
+        "kind": "event",
+        "id": "hexi-zhizhan"
+      }
+    ]
+  },
   "contractVersion": 1,
   "eraRoles": [
     {
@@ -79,7 +103,27 @@
           "part": "卫青霍去病传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "霍去病",
+            "personId": "huo-qubing"
+          },
+          {
+            "text": "河西走廊",
+            "kind": "place",
+            "id": "hexi"
+          }
+        ],
+        "result": [
+          {
+            "text": "河西走廊",
+            "kind": "place",
+            "id": "hexi"
+          }
+        ]
+      }
     },
     {
       "id": "yongping-xiyu-kaifu",
@@ -129,7 +173,20 @@
           "part": "西域传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "窦固",
+            "personId": "dou-gu"
+          },
+          {
+            "text": "东汉",
+            "kind": "era",
+            "id": "eastern-han"
+          }
+        ]
+      }
     },
     {
       "id": "zhang-yichao-guifu-hexi",
@@ -184,7 +241,25 @@
           "part": "卷二百四十九",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "张议潮",
+            "personId": "zhang-yichao"
+          },
+          {
+            "text": "河西走廊",
+            "kind": "place",
+            "id": "hexi"
+          },
+          {
+            "text": "安史之乱",
+            "kind": "event",
+            "id": "anshi-zhiluan"
+          }
+        ]
+      }
     },
     {
       "id": "mengxia-zhanzheng",
@@ -236,7 +311,31 @@
           "note": "二十一年自将伐夏，二十二年六月李晛降，七月己丑崩于萨里川",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "成吉思汗",
+            "personId": "tie-mu-zhen"
+          },
+          {
+            "text": "西夏",
+            "kind": "era",
+            "id": "xixia"
+          }
+        ],
+        "result": [
+          {
+            "text": "成吉思汗",
+            "personId": "tie-mu-zhen"
+          },
+          {
+            "text": "西夏",
+            "kind": "era",
+            "id": "xixia"
+          }
+        ]
+      }
     }
   ],
   "people": [
@@ -272,6 +371,15 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "western-han"
+      ],
+      "aliases": [
+        "霍去病",
+        "冠军侯",
+        "骠骑将军",
+        "景桓侯"
+      ],
       "roles": [
         "event",
         "experience",
@@ -311,6 +419,16 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "western-han",
+        "xin",
+        "eastern-han"
+      ],
+      "aliases": [
+        "窦融",
+        "窦周公",
+        "安丰侯"
+      ],
       "roles": [
         "experience",
         "active"
@@ -349,6 +467,13 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "eastern-han"
+      ],
+      "aliases": [
+        "仲升",
+        "定远侯"
+      ],
       "roles": [
         "event",
         "experience"
@@ -381,6 +506,14 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "eastern-han"
+      ],
+      "aliases": [
+        "窦固",
+        "窦孟孙",
+        "显亲侯"
+      ],
       "roles": [
         "event",
         "experience"
@@ -414,6 +547,13 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "eastern-han"
+      ],
+      "aliases": [
+        "汉明帝",
+        "显宗"
+      ],
       "roles": [
         "event",
         "experience"
@@ -460,6 +600,15 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "tang"
+      ],
+      "aliases": [
+        "王维",
+        "王摩诘",
+        "王右丞",
+        "诗佛"
+      ],
       "roles": [
         "active"
       ]
@@ -505,6 +654,15 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "tang"
+      ],
+      "aliases": [
+        "高适",
+        "高达夫",
+        "高常侍",
+        "渤海公"
+      ],
       "roles": [
         "active"
       ]
@@ -544,6 +702,12 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "tang"
+      ],
+      "aliases": [
+        "杨公南"
+      ],
       "roles": [
         "active"
       ]
@@ -581,6 +745,12 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "tang"
+      ],
+      "aliases": [
+        "张义潮"
+      ],
       "roles": [
         "event",
         "experience"
@@ -624,6 +794,17 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "song",
+        "xixia",
+        "jin-chao",
+        "mongol"
+      ],
+      "aliases": [
+        "铁木真",
+        "元太祖",
+        "成吉思汗"
+      ],
       "roles": [
         "event",
         "experience",
@@ -638,6 +819,27 @@
   ],
   "collectionRecords": [
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "卫青",
+            "personId": "wei-qing"
+          },
+          {
+            "text": "霍去病",
+            "personId": "huo-qubing"
+          },
+          {
+            "text": "李广",
+            "personId": "li-guang"
+          },
+          {
+            "text": "漠北之战",
+            "kind": "event",
+            "id": "mobei-zhizhan"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "xi-han-ming-jiang",
       "name": "西汉名将",
@@ -776,6 +978,11 @@
       "eraId": "western-han",
       "eraName": "西汉",
       "eventCount": 1
+    },
+    {
+      "eraId": "xin",
+      "eraName": "新",
+      "eventCount": 0
     },
     {
       "eraId": "eastern-han",

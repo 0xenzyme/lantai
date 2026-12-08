@@ -251,7 +251,15 @@
           "part": "卷052·汉纪四十四",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "杜乔",
+            "personId": "du-qiao"
+          }
+        ]
+      }
     },
     {
       "id": "jiankang-baitaiwei",
@@ -301,7 +309,23 @@
           "part": "卷7·孝桓皇帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "梁冀",
+            "personId": "liang-ji"
+          },
+          {
+            "text": "杜乔",
+            "personId": "du-qiao"
+          },
+          {
+            "text": "清河王蒜",
+            "personId": "liu-suan"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -340,5 +364,36 @@
       "part": "卷053·汉纪四十五",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "梁冀",
+      "personId": "liang-ji"
+    },
+    {
+      "text": "黄琼",
+      "personId": "huang-qiong"
+    },
+    {
+      "text": "杜乔",
+      "personId": "du-qiao"
+    },
+    {
+      "text": "清河王蒜",
+      "personId": "liu-suan"
+    },
+    {
+      "text": "胡广",
+      "personId": "hu-guang"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "汉中",
+        "kind": "place",
+        "id": "hanzhong"
+      }
+    ]
+  }
 }

@@ -1,4 +1,12 @@
 {
+  "proseLinks": {
+    "body": [
+      {
+        "text": "海瑞",
+        "personId": "hai-rui"
+      }
+    ]
+  },
   "id": "yitiaobian-tanding",
   "status": "published",
   "name": "一条鞭法与摊丁入亩",
@@ -254,7 +262,15 @@
           "note": "当地赋役改征银两，由官府雇人应役。",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "张居正",
+            "personId": "zhang-juzheng"
+          }
+        ]
+      }
     },
     {
       "id": "tanding-ruimu",
@@ -301,11 +317,32 @@
           "part": "雍正二年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "永不加赋",
+            "kind": "event",
+            "id": "yongbu-jiafu"
+          }
+        ]
+      }
     }
   ],
   "collectionRecords": [
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "杨廷和",
+            "personId": "yang-tinghe"
+          },
+          {
+            "text": "夏言",
+            "personId": "xia-yan"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "mingdai-neige-shoufu",
       "name": "明代内阁首辅",

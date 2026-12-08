@@ -162,7 +162,21 @@
           "part": "卷086·晋纪八·永嘉二年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          },
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          }
+        ]
+      }
     },
     {
       "id": "sima-ye-enthroned",
@@ -181,7 +195,19 @@
           "part": "卷088·晋纪十·建兴元年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "司马睿",
+            "personId": "sima-rui"
+          },
+          {
+            "text": "司马保",
+            "personId": "sima-bao-nanyang"
+          }
+        ]
+      }
     },
     {
       "id": "xijin-miwang",
@@ -200,7 +226,15 @@
           "part": "卷089·晋纪十一·建兴四年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘曜",
+            "personId": "liu-yao"
+          }
+        ]
+      }
     },
     {
       "id": "sima-ye-death",
@@ -249,5 +283,41 @@
       "part": "卷090·晋纪十二·建武元年、太兴元年",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "晋武帝司马炎",
+      "personId": "sima-yan"
+    },
+    {
+      "text": "司马睿",
+      "personId": "sima-rui"
+    },
+    {
+      "text": "司马保",
+      "personId": "sima-bao-nanyang"
+    },
+    {
+      "text": "刘曜",
+      "personId": "liu-yao"
+    },
+    {
+      "text": "刘聪",
+      "personId": "liu-cong"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      },
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      }
+    ]
+  }
 }

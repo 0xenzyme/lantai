@@ -1,6 +1,6 @@
 import type { Accuracy, EventRecord } from '../types';
 import { pageBanner } from './banner';
-import { credibilityBadge, entityLink, eventDates, eventSummary, lifeDates, type CredibilityTier } from './components';
+import { credibilityBadge, entityLink, eventDates, lifeDates, type CredibilityTier } from './components';
 import { categoryName, personName, polityName, type SiteLibrary } from './data';
 import { escapeHtml } from './escape';
 import { formatYear } from './format';
@@ -104,6 +104,12 @@ function renderSelectedChip(entry: ComparePersonEntry, library: SiteLibrary): st
   </li>`;
 }
 
+function missingOverlapReason(people: readonly ComparePersonEntry[]): string {
+  const latestBirth = Math.max(...people.map((entry) => entry.birth ?? -Infinity));
+  const earliestDeath = Math.min(...people.map((entry) => entry.death ?? Infinity));
+  return latestBirth > earliestDeath ? '没有重叠' : '生卒记载不全，无法确定';
+}
+
 function buildCompareSharePayload(comparison: ComparisonResult, library: SiteLibrary): CompareShareCardPayload {
   const names = comparison.people.map((entry) => entry.person.display || entry.person.name);
   const title = names.length <= 4 ? names.join(' · ') : `${names.slice(0, 4).join(' · ')} 等 ${names.length} 人`;
@@ -111,12 +117,7 @@ function buildCompareSharePayload(comparison: ComparisonResult, library: SiteLib
     ? `全体共同在世区间：${formatYear(comparison.commonOverlap.from)} — ${formatYear(
         comparison.commonOverlap.to,
       )}（跨度 ${comparison.commonOverlap.span} 年，含首尾 ${comparison.commonOverlap.inclusiveYears} 年）；共同直接参与 ${comparison.sharedParticipatedEvents.length} 项事件，同世大事件 ${comparison.sharedLifetimeEvents.length} 项。`
-    : `所选 ${comparison.people.length} 位人物无全体同时在世区间；共同直接参与 ${comparison.sharedParticipatedEvents.length} 项事件。`;
-
-  const axisStart = comparison.timelineRange?.minYear ?? 0;
-  const axisEnd = comparison.timelineRange
-    ? Math.max(comparison.timelineRange.minYear + 1, comparison.timelineRange.maxYear)
-    : 100;
+    : `全体共同在世区间：${missingOverlapReason(comparison.people)}；共同直接参与 ${comparison.sharedParticipatedEvents.length} 项事件。`;
 
   const people = comparison.people.slice(0, 8).map((entry) => ({
     name: entry.person.display || entry.person.name,
@@ -170,8 +171,8 @@ function buildCompareSharePayload(comparison: ComparisonResult, library: SiteLib
     kind: 'compare',
     title,
     overlapSummary,
-    axisStart,
-    axisEnd,
+    axisStart: comparison.timelineRange?.minYear,
+    axisEnd: comparison.timelineRange?.maxYear,
     people,
     highlights: highlights.slice(0, 5),
     sources,
@@ -187,22 +188,8 @@ function renderToolbar(comparison: ComparisonResult, library: SiteLibrary): stri
   const comparePayload = canSaveOrShare ? buildCompareSharePayload(comparison, library) : null;
   return `<section class="lt-section lt-compare-toolbar" aria-labelledby="compare-picker-title">
     <div class="lt-compare-toolbar-head">
-      <div>
         <h2 id="compare-picker-title">对比人物（${comparison.personIds.length} / ${MAX_COMPARE_PEOPLE}）</h2>
-        <p class="lt-section-note">搜索并添加最多 ${MAX_COMPARE_PEOPLE} 位人物，地址栏参数实时同步，支持直接分享。</p>
-      </div>
-      <div class="lt-compare-toolbar-actions">
-        ${
-          canSaveOrShare && comparePayload
-            ? `<button type="button" class="lt-button lt-button-secondary" data-study-save-compare data-compare-ids="${escapeHtml(currentCsv)}" data-compare-labels="${escapeHtml(JSON.stringify(compareLabels))}">保存到书房</button><button type="button" class="lt-button lt-button-secondary" data-share-card="compare" data-share-payload="${escapeHtml(JSON.stringify(comparePayload))}">生成对比分享卡</button>`
-            : ''
-        }
-        <button type="button" class="lt-button lt-button-secondary" data-compare-copy ${
-          comparison.personIds.length === 0 ? 'disabled' : ''
-        }>复制对比链接</button>
-        ${comparison.personIds.length > 0 ? '<a class="lt-button lt-button-secondary" href="/compare" data-site-link>清空重选</a>' : ''}
-        <span class="lt-compare-copy-status" data-compare-copy-status role="status" aria-live="polite"></span>
-      </div>
+        <p class="lt-section-note">选两位人物即可对比，最多 ${MAX_COMPARE_PEOPLE} 位。</p>
     </div>
 
     <form class="lt-compare-picker" data-compare-picker data-compare-current="${escapeHtml(currentCsv)}" role="search" aria-label="添加对比人物">
@@ -213,12 +200,12 @@ function renderToolbar(comparison: ComparisonResult, library: SiteLibrary): stri
           type="search"
           autocomplete="off"
           data-compare-input
-          placeholder="${atLimit ? `已达 ${MAX_COMPARE_PEOPLE} 人对比上限` : '输入姓名、字号或拼音筛选候选人物……'}"
+          placeholder="${atLimit ? `已达 ${MAX_COMPARE_PEOPLE} 人对比上限` : '姓名、字号或拼音'}"
           ${atLimit ? 'disabled' : ''}
         />
         <button type="submit" class="lt-button" ${atLimit ? 'disabled' : ''}>添加</button>
       </div>
-      <ul class="lt-compare-suggestions" data-compare-suggestions role="listbox" aria-label="候选人物列表"></ul>
+      <ul class="lt-compare-suggestions" data-compare-suggestions aria-label="候选人物"></ul>
       <p class="lt-compare-picker-status" data-compare-status role="status" aria-live="polite"></p>
     </form>
 
@@ -227,6 +214,20 @@ function renderToolbar(comparison: ComparisonResult, library: SiteLibrary): stri
         ? `<ul class="lt-compare-chips" aria-label="已选对比人物">${comparison.people
             .map((entry) => renderSelectedChip(entry, library))
             .join('')}</ul>`
+        : ''
+    }
+    ${
+      comparison.people.length
+        ? `<div class="lt-compare-toolbar-actions">
+        ${
+          canSaveOrShare && comparePayload
+            ? `<button type="button" class="lt-button lt-button-secondary" data-study-save-compare data-compare-ids="${escapeHtml(currentCsv)}" data-compare-labels="${escapeHtml(JSON.stringify(compareLabels))}">保存到书房</button><button type="button" class="lt-button lt-button-secondary" data-share-card="compare" data-share-payload="${escapeHtml(JSON.stringify(comparePayload))}">生成对比分享卡</button>`
+            : ''
+        }
+        <button type="button" class="lt-button lt-button-secondary" data-compare-copy>复制对比链接</button>
+        <a class="lt-button lt-button-secondary" href="/compare" data-site-link>清空重选</a>
+        <span class="lt-compare-copy-status" data-compare-copy-status role="status" aria-live="polite"></span>
+      </div>`
         : ''
     }
   </section>`;
@@ -246,7 +247,13 @@ function renderLifelinesPanel(comparison: ComparisonResult): string {
     return Math.max(0, Math.min(100, (yearSpan(range.minYear, year) / totalSpan) * 100));
   };
   const ticks = range
-    ? Array.from({ length: 5 }, (_, index) => shiftYear(range.minYear, Math.round((totalSpan * index) / 4)))
+    ? [
+        ...new Set(
+          Array.from({ length: 5 }, (_, index) =>
+            shiftYear(range.minYear, Math.round((yearSpan(range.minYear, range.maxYear) * index) / 4)),
+          ),
+        ),
+      ]
     : [];
 
   const commonOverlapBanner = comparison.commonOverlap
@@ -258,20 +265,15 @@ function renderLifelinesPanel(comparison: ComparisonResult): string {
         <a href="/year/${comparison.commonOverlap.from}" data-site-link>切片：${escapeHtml(formatYear(comparison.commonOverlap.from))} ${icon('arrow-right')}</a>
       </div>`
     : `<div class="lt-compare-overlap-summary is-disjoint">
-        <strong>全体共同在世区间：无</strong>
-        <span>${
-          incomplete.length > 0
-            ? '部分所选人物生卒年未完整载录，无法计算全体共同在世区间。'
-            : '所选人物生卒年代未同时重叠。'
-        }</span>
+        <strong>全体共同在世区间：${missingOverlapReason(comparison.people)}</strong>
       </div>`;
 
   const overlapBand =
     comparison.commonOverlap && range
-      ? `<div class="lt-compare-overlap-band" style="left:${position(comparison.commonOverlap.from).toFixed(2)}%;width:${Math.max(
+      ? `<div class="lt-compare-overlap-area" aria-hidden="true"><div class="lt-compare-overlap-band" style="left:${position(comparison.commonOverlap.from).toFixed(2)}%;width:${Math.max(
           0.6,
           position(comparison.commonOverlap.to) - position(comparison.commonOverlap.from),
-        ).toFixed(2)}%" aria-hidden="true"></div>`
+        ).toFixed(2)}%"></div></div>`
       : '';
 
   const chart =
@@ -294,7 +296,7 @@ function renderLifelinesPanel(comparison: ComparisonResult): string {
                 const name = entry.person.display || entry.person.name;
                 const left = position(entry.birth);
                 const width = Math.max(1.5, position(entry.death) - left);
-                const lifespanText = entry.lifespan !== undefined ? `享跨 ${entry.lifespan} 年` : '';
+                const lifespanText = entry.lifespan !== undefined ? `相隔 ${entry.lifespan} 年` : '';
                 return `<div class="lt-compare-lifeline-row">
                   <div class="lt-compare-lifeline-label">
                     ${entityLink('person', entry.person.id, name)}
@@ -336,7 +338,9 @@ function renderLifelinesPanel(comparison: ComparisonResult): string {
               ? `${escapeHtml(formatYear(pair.overlap.from, 'exact', false))}—${escapeHtml(
                   formatYear(pair.overlap.to),
                 )}（共 ${pair.overlap.inclusiveYears} 年）`
-              : '无重叠或生卒不详'
+              : missingOverlapReason(
+                  comparison.people.filter((entry) => [pair.aId, pair.bId].includes(entry.person.id)),
+                )
           }</strong></li>`;
         })
         .join('')}
@@ -345,7 +349,7 @@ function renderLifelinesPanel(comparison: ComparisonResult): string {
 
   const incompleteList = incomplete.length
     ? `<aside class="lt-compare-incomplete">
-        <h3>无完整生卒记录（单列说明）</h3>
+        <h3>生卒记载不全的人物</h3>
         <ul>
           ${incomplete
             .map((entry) => {
@@ -370,7 +374,7 @@ function renderLifelinesPanel(comparison: ComparisonResult): string {
     <div class="lt-section-heading">
       <div>
         <h2 id="compare-lifelines-title">生命条与重叠区间</h2>
-        <p>横向按历史序数轴对齐（已自动跳过不存在的公元 0 年），并标明生卒精度。</p>
+        <p>每条横带代表一人的一生，底色标出所有人同时在世的年份。</p>
       </div>
     </div>
     ${commonOverlapBanner}
@@ -380,16 +384,24 @@ function renderLifelinesPanel(comparison: ComparisonResult): string {
   </section>`;
 }
 
+/** 余项留在本组原位；合上后仍从同一处继续阅读。 */
+function eventDisclosure(remaining: number, content: string): string {
+  return `<details class="lt-compare-more-events">
+    <summary><span class="lt-compare-expand">展开其余 ${remaining} 项</span><span class="lt-compare-collapse">收起 ${remaining} 项</span></summary>
+    ${content}
+  </details>`;
+}
+
 function renderMilestonesPanel(comparison: ComparisonResult): string {
   return `<section class="lt-section lt-compare-milestones" aria-labelledby="compare-milestones-title">
     <div class="lt-section-heading">
       <div>
         <h2 id="compare-milestones-title">同龄对照表</h2>
-        <p>观察各位人物在 20、30、40、50、60 岁（实岁）时所处的年份与当年发生的重大事件。</p>
+        <p>按实岁对照每个人当时的年份与大事。</p>
       </div>
     </div>
-    <div class="lt-compare-table-wrap">
-      <table class="lt-compare-table">
+    <div class="lt-compare-table-wrap" role="group" aria-label="横向查看同龄对照表" tabindex="0">
+      <table class="lt-compare-table" aria-labelledby="compare-milestones-title">
         <thead>
           <tr>
             <th scope="col">年龄</th>
@@ -417,18 +429,14 @@ function renderMilestonesPanel(comparison: ComparisonResult): string {
                     if (!cell.alive) {
                       return `<td>${yearLink}<span class="lt-muted">（已故）</span></td>`;
                     }
-                    const topEvents = cell.events.slice(0, 3);
-                    const more =
-                      cell.events.length > 3 ? `<span class="lt-muted">等 ${cell.events.length} 件</span>` : '';
+                    const links = cell.events.map(
+                      (ev) => `<li>${entityLink('event', ev.id, ev.display || ev.name)}</li>`,
+                    );
+                    const list = (items: string[]) => `<ul class="lt-compare-milestone-events">${items.join('')}</ul>`;
                     return `<td>
                       <div class="lt-compare-milestone-head">${yearLink}</div>
-                      ${
-                        topEvents.length
-                          ? `<ul class="lt-compare-milestone-events">${topEvents
-                              .map((ev) => `<li>${entityLink('event', ev.id, ev.display || ev.name)}</li>`)
-                              .join('')}${more ? `<li>${more}</li>` : ''}</ul>`
-                          : '<span class="lt-muted">当年无收录大事件</span>'
-                      }
+                      ${links.length ? list(links.slice(0, 3)) : '<span class="lt-muted">当年无收录大事件</span>'}
+                      ${links.length > 3 ? eventDisclosure(links.length - 3, list(links.slice(3))) : ''}
                     </td>`;
                   })
                   .join('')}
@@ -442,53 +450,41 @@ function renderMilestonesPanel(comparison: ComparisonResult): string {
 }
 
 function renderSharedEventsPanel(comparison: ComparisonResult, library: SiteLibrary): string {
-  const lifetimePreviewLimit = 24;
-  const lifetimeEvents: EventRecord[] = comparison.sharedLifetimeEvents.slice(0, lifetimePreviewLimit);
-  const lifetimeRemaining = comparison.sharedLifetimeEvents.length - lifetimeEvents.length;
+  const row = (event: EventRecord, participantIds: string[] = []) => `<li>
+    <div class="lt-compare-event-heading"><h4>${entityLink('event', event.id, event.display || event.name)}</h4>
+      <span class="lt-data">${escapeHtml(eventDates(event))}</span></div>
+    ${participantIds.length ? `<p class="lt-compare-participants">直接参与：${participantIds.map((id) => entityLink('person', id, personName(library, id))).join('、')}</p>` : ''}
+  </li>`;
+  const participated = [...comparison.sharedParticipatedEvents]
+    .sort(
+      (a, b) =>
+        b.participantIds.length - a.participantIds.length ||
+        b.event.importance - a.event.importance ||
+        a.event.year - b.event.year,
+    )
+    .map(({ event, participantIds }) => row(event, participantIds));
+  const background = comparison.sharedLifetimeEvents.map((event) => row(event));
+  const renderGroup = (items: string[]) => {
+    const list = (entries: string[]) => `<ul class="lt-compare-event-list">${entries.join('')}</ul>`;
+    return list(items.slice(0, 3)) + (items.length > 3 ? eventDisclosure(items.length - 3, list(items.slice(3))) : '');
+  };
 
   return `<section class="lt-section lt-compare-events" aria-labelledby="compare-events-title">
-    <div class="lt-section-heading">
-      <div>
-        <h2 id="compare-events-title">共同经历事件</h2>
-        <p>严格区分人物直接参与的公共事件与共同在世期间发生的大时代背景事件。</p>
-      </div>
-    </div>
+    <div class="lt-section-heading"><h2 id="compare-events-title">共同经历事件</h2></div>
     <div class="lt-compare-events-grid">
       <div class="lt-compare-events-block">
-        <h3>共同直接参与 <span>${comparison.sharedParticipatedEvents.length}</span></h3>
-        <p class="lt-section-note">事件显式记录了至少两位对比人物直接参与其中。</p>
-        ${
-          comparison.sharedParticipatedEvents.length
-            ? `<div class="lt-compare-event-list">
-                ${comparison.sharedParticipatedEvents
-                  .map(
-                    ({ event, participantIds }) => `<div class="lt-compare-participated-item">
-                      ${eventSummary(event)}
-                      <p class="lt-compare-participants">直接参与：${participantIds
-                        .map((id) => entityLink('person', id, personName(library, id)))
-                        .join('、')}</p>
-                    </div>`,
-                  )
-                  .join('')}
-              </div>`
-            : '<p class="lt-empty">所选人物尚无共同直接参与的已收录事件。</p>'
-        }
+        <h3>共同直接参与 <span>${participated.length}</span></h3>
+        <p class="lt-section-note">至少两位所选人物有参与记录。</p>
+        ${participated.length ? renderGroup(participated) : '<p class="lt-empty">所选人物尚无共同直接参与的已收录事件。</p>'}
       </div>
-
       <div class="lt-compare-events-block">
-        <h3>共同在世期间大事件 <span>${comparison.sharedLifetimeEvents.length}</span></h3>
-        <p class="lt-section-note">落在全体人物共同在世区间内的其余事件，不代表本人直接参与。</p>
+        <h3>共同在世期间大事件 <span>${background.length}</span></h3>
+        <p class="lt-section-note">所有人同时在世时的时代背景，不代表他们共同参与。</p>
         ${
           comparison.commonOverlap === null
-            ? '<p class="lt-empty">所选人物无全体共同在世区间（或部分人物生卒不详），未列举共同在世事件。</p>'
-            : lifetimeEvents.length
-              ? `<div class="lt-compare-event-list">${lifetimeEvents.map((event) => eventSummary(event)).join('')}</div>${
-                  lifetimeRemaining > 0
-                    ? `<p class="lt-section-note">另余 ${lifetimeRemaining} 条共同在世事件未全部展开，可前往 <a href="/year/${comparison.commonOverlap.from}" data-site-link>${escapeHtml(
-                        formatYear(comparison.commonOverlap.from),
-                      )}</a> 等年份切片查阅。</p>`
-                    : ''
-                }`
+            ? `<p class="lt-empty">全体共同在世区间：${missingOverlapReason(comparison.people)}。</p>`
+            : background.length
+              ? renderGroup(background)
               : '<p class="lt-empty">共同在世区间内暂无其余已收录事件。</p>'
         }
       </div>
@@ -596,7 +592,12 @@ export function comparePage(library: SiteLibrary, search: string): string {
   </section>`;
 
   const panels = !needsMore
-    ? `${renderLifelinesPanel(comparison)}${renderMilestonesPanel(comparison)}${renderSharedEventsPanel(
+    ? `<nav class="lt-compare-sections" aria-label="对比结果">
+        <a href="#compare-lifelines-title">生卒重叠</a>
+        <a href="#compare-milestones-title">同龄对照</a>
+        <a href="#compare-events-title">共同经历</a>
+        <a href="#compare-relations-title">人物关系</a>
+      </nav>${renderLifelinesPanel(comparison)}${renderMilestonesPanel(comparison)}${renderSharedEventsPanel(
         comparison,
         library,
       )}${renderRelationsPanel(comparison, library)}`

@@ -164,7 +164,15 @@
           "part": "卷051·汉纪四十三",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "北乡侯",
+            "personId": "liu-yi-125"
+          }
+        ]
+      }
     },
     {
       "id": "sun-cheng-zheng-bian-qian-li-gong",
@@ -188,7 +196,15 @@
           "part": "卷051·汉纪四十三",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "孙程",
+            "personId": "sun-cheng"
+          }
+        ]
+      }
     },
     {
       "id": "yong-jian-yuan-nian-beng",
@@ -246,5 +262,29 @@
       "part": "卷051·汉纪四十三",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "北乡侯",
+      "personId": "liu-yi-125"
+    },
+    {
+      "text": "孙程",
+      "personId": "sun-cheng"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "荥阳",
+        "kind": "place",
+        "id": "xingyang"
+      },
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

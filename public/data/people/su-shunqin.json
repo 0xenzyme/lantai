@@ -141,7 +141,15 @@
           "part": "卷四百四十二·苏舜钦传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "范仲淹",
+            "personId": "fan-zhongyan"
+          }
+        ]
+      }
     },
     {
       "id": "su-shunqin-canglang",
@@ -156,7 +164,16 @@
           "part": "卷四百四十二·苏舜钦传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "苏州",
+            "kind": "place",
+            "id": "suzhou"
+          }
+        ]
+      }
     },
     {
       "id": "su-shunqin-shishi",
@@ -171,7 +188,20 @@
           "part": "卷三十四·苏子美墓志铭",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "欧阳修",
+            "personId": "ou-yangxiu"
+          },
+          {
+            "text": "苏州",
+            "kind": "place",
+            "id": "suzhou"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -190,5 +220,28 @@
       "part": "卷三十四·苏子美墓志铭",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "范仲淹",
+      "personId": "fan-zhongyan"
+    },
+    {
+      "text": "梅尧臣",
+      "personId": "mei-yaochen"
+    },
+    {
+      "text": "欧阳修",
+      "personId": "ou-yangxiu"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "苏州",
+        "kind": "place",
+        "id": "suzhou"
+      }
+    ]
+  }
 }

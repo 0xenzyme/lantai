@@ -79,7 +79,15 @@
           "part": "卷108·晋纪三十·太元二十一年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "吕光",
+            "personId": "lv-guang"
+          }
+        ]
+      }
     },
     {
       "id": "lv-shao-wei-sizisha",
@@ -99,7 +107,15 @@
           "part": "卷122·载记第二十二·吕纂",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "吕纂",
+            "personId": "lv-zuan"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -112,6 +128,16 @@
       "work": "晋书",
       "part": "载记第二十二·吕纂",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "吕光",
+      "personId": "lv-guang"
+    },
+    {
+      "text": "吕纂",
+      "personId": "lv-zuan"
     }
   ]
 }

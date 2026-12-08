@@ -241,7 +241,19 @@
           "part": "卷四百七十四·奸臣四·韩侂胄传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "赵汝愚",
+            "personId": "zhao-ruyu"
+          },
+          {
+            "text": "赵扩",
+            "personId": "zhao-kuo"
+          }
+        ]
+      }
     },
     {
       "id": "han-tuozhou-dangjin",
@@ -258,7 +270,24 @@
           "part": "卷四百七十四·韩侂胄传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "赵汝愚",
+            "personId": "zhao-ruyu"
+          },
+          {
+            "text": "朱熹",
+            "personId": "zhu-xi"
+          },
+          {
+            "text": "程朱理学",
+            "kind": "concept",
+            "id": "lixue-xinxue"
+          }
+        ]
+      }
     },
     {
       "id": "kaixi-beifa",
@@ -287,7 +316,15 @@
           "part": "卷四百七十四·韩侂胄传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "史弥远",
+            "personId": "shi-miyuan"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -306,5 +343,44 @@
       "part": "卷一百五十三至卷一百五十八",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "赵惇",
+      "personId": "zhao-dun"
+    },
+    {
+      "text": "赵扩",
+      "personId": "zhao-kuo"
+    },
+    {
+      "text": "赵汝愚",
+      "personId": "zhao-ruyu"
+    },
+    {
+      "text": "朱熹",
+      "personId": "zhu-xi"
+    },
+    {
+      "text": "辛弃疾",
+      "personId": "xin-qiji"
+    },
+    {
+      "text": "毕再遇",
+      "personId": "bi-zaiyu"
+    },
+    {
+      "text": "史弥远",
+      "personId": "shi-miyuan"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "程朱理学",
+        "kind": "concept",
+        "id": "lixue-xinxue"
+      }
+    ]
+  }
 }

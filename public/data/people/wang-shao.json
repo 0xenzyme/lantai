@@ -146,7 +146,21 @@
           "part": "卷三百二十八·列传第八十七·王韶传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "西夏",
+            "kind": "era",
+            "id": "xixia"
+          },
+          {
+            "text": "熙河开边",
+            "kind": "event",
+            "id": "xihe-kaibian"
+          }
+        ]
+      }
     },
     {
       "id": "xihe-zhenfa",
@@ -248,7 +262,15 @@
           "part": "卷二百十一·表第二·宰辅二",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王安石",
+            "personId": "wang-anshi"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -282,5 +304,32 @@
       "part": "卷七十六·宋纪七十六",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "宋神宗",
+      "personId": "zhao-xu"
+    },
+    {
+      "text": "郭逵",
+      "personId": "guo-kui"
+    },
+    {
+      "text": "王安石",
+      "personId": "wang-anshi"
+    },
+    {
+      "text": "韩缜",
+      "personId": "han-zhen"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "熙河开边",
+        "kind": "event",
+        "id": "xihe-kaibian"
+      }
+    ]
+  }
 }

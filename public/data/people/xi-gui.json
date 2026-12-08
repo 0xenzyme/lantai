@@ -111,7 +111,15 @@
           "part": "十二諸侯年表",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "楚文王",
+            "personId": "xiong-zi"
+          }
+        ]
+      }
     },
     {
       "id": "answers-king-wen",
@@ -124,7 +132,15 @@
           "part": "莊公十有四年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "楚成王",
+            "personId": "xiong-yun"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -147,6 +163,16 @@
       "work": "史記三家註",
       "part": "十二諸侯年表",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "楚文王",
+      "personId": "xiong-zi"
+    },
+    {
+      "text": "楚成王",
+      "personId": "xiong-yun"
     }
   ]
 }

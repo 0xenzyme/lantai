@@ -652,7 +652,19 @@
           "part": "卷008·高祖本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "萧何",
+            "personId": "xiao-he"
+          },
+          {
+            "text": "曹参",
+            "personId": "cao-can"
+          }
+        ]
+      }
     },
     {
       "id": "qin-miewang",
@@ -666,7 +678,20 @@
           "part": "卷008·高祖本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "秦王子婴",
+            "personId": "ying-ziying"
+          },
+          {
+            "text": "咸阳",
+            "kind": "place",
+            "id": "xianyang"
+          }
+        ]
+      }
     },
     {
       "id": "hongmen-yan",
@@ -680,7 +705,23 @@
           "part": "卷007·项羽本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "项羽",
+            "personId": "xiang-yu"
+          },
+          {
+            "text": "张良",
+            "personId": "zhang-liang"
+          },
+          {
+            "text": "樊哙",
+            "personId": "fan-kuai"
+          }
+        ]
+      }
     },
     {
       "id": "gaixia-zhizhan",
@@ -694,7 +735,28 @@
           "part": "卷008·高祖本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "韩信",
+            "personId": "han-xin"
+          },
+          {
+            "text": "彭越",
+            "personId": "peng-yue"
+          },
+          {
+            "text": "项羽",
+            "personId": "xiang-yu"
+          },
+          {
+            "text": "垓下",
+            "kind": "place",
+            "id": "gaixia"
+          }
+        ]
+      }
     },
     {
       "id": "baideng-zhiwei",
@@ -713,7 +775,29 @@
           "part": "卷110·匈奴列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "韩王信",
+            "personId": "han-wang-xin"
+          },
+          {
+            "text": "陈平",
+            "personId": "chen-ping"
+          },
+          {
+            "text": "平城",
+            "kind": "place",
+            "id": "datong"
+          },
+          {
+            "text": "白登",
+            "kind": "place",
+            "id": "baideng"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -732,5 +816,89 @@
       "part": "卷001下·高帝纪下",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "吕雉",
+      "personId": "lv-zhi"
+    },
+    {
+      "text": "萧何",
+      "personId": "xiao-he"
+    },
+    {
+      "text": "曹参",
+      "personId": "cao-can"
+    },
+    {
+      "text": "樊哙",
+      "personId": "fan-kuai"
+    },
+    {
+      "text": "项羽",
+      "personId": "xiang-yu"
+    },
+    {
+      "text": "秦王子婴",
+      "personId": "ying-ziying"
+    },
+    {
+      "text": "韩信",
+      "personId": "han-xin"
+    },
+    {
+      "text": "彭越",
+      "personId": "peng-yue"
+    },
+    {
+      "text": "英布",
+      "personId": "ying-bu"
+    },
+    {
+      "text": "韩王信",
+      "personId": "han-wang-xin"
+    },
+    {
+      "text": "陈平",
+      "personId": "chen-ping"
+    },
+    {
+      "text": "周勃",
+      "personId": "zhou-bo"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "咸阳",
+        "kind": "place",
+        "id": "xianyang"
+      },
+      {
+        "text": "汉中",
+        "kind": "place",
+        "id": "hanzhong"
+      },
+      {
+        "text": "荥阳",
+        "kind": "place",
+        "id": "xingyang"
+      },
+      {
+        "text": "垓下",
+        "kind": "place",
+        "id": "gaixia"
+      },
+      {
+        "text": "平城",
+        "kind": "place",
+        "id": "datong"
+      },
+      {
+        "text": "白登",
+        "kind": "place",
+        "id": "baideng"
+      }
+    ]
+  }
 }

@@ -10,6 +10,8 @@ import type {
 } from '../types';
 import { pageBanner } from './banner';
 import {
+  linkedParagraphs,
+  linkedProse,
   accuracyNote,
   credibilityBadge,
   entityLink,
@@ -22,16 +24,9 @@ import {
   type CredibilityTier,
 } from './components';
 import { collectionCategoryName, loadConcept, type SiteLibrary } from './data';
-import {
-  directoryUrl,
-  filterSummary,
-  invalidNotice,
-  pageRange,
-  pagination,
-  parseDirectoryQuery,
-  searchScore,
-  type DirectoryQuery,
-} from './discovery-state';
+import { directoryFacetRow, directoryFrame } from './directory-frame';
+import { pageRange, parseDirectoryQuery, searchScore } from './discovery-state';
+import { referenceDirectoryEntry } from './reference-directory';
 import { escapeHtml } from './escape';
 import { formatYear } from './format';
 import { icon } from './icons';
@@ -86,52 +81,6 @@ function compareConcepts(left: ConceptSummary, right: ConceptSummary, sort: stri
   );
 }
 
-function conceptFilterChips(
-  label: string,
-  param: 'category' | 'dynasty',
-  allLabel: string,
-  options: Array<{ value: string; label: string; count: number }>,
-  state: DirectoryQuery,
-): string {
-  const selected = typeof state.values[param] === 'string' ? state.values[param] : '';
-  return `<div class="lt-place-chip-group">
-    <span class="lt-place-chip-label">${escapeHtml(label)}</span>
-    <nav class="lt-collection-chips" aria-label="${escapeHtml(label)}">
-      <a href="${escapeHtml(directoryUrl('/concepts', state, { [param]: undefined, page: 1 }))}" data-site-link ${!selected ? 'aria-current="page"' : ''}>${escapeHtml(allLabel)}</a>
-      ${options
-        .map(
-          (item) =>
-            `<a href="${escapeHtml(directoryUrl('/concepts', state, { [param]: item.value, page: 1 }))}" data-site-link ${selected === item.value ? 'aria-current="page"' : ''}>${escapeHtml(item.label)} <span class="lt-chip-count">${item.count}</span></a>`,
-        )
-        .join('')}
-    </nav>
-  </div>`;
-}
-
-function conceptDirectoryCard(concept: ConceptSummary, library: SiteLibrary, view: string): string {
-  const href = `/concepts/${encodeURIComponent(concept.id)}`;
-  const aliases = concept.aliases?.length
-    ? `<p class="lt-concept-aliases"><span>别名：</span>${concept.aliases.map(escapeHtml).join('、')}</p>`
-    : '';
-  const dynasties = concept.dynasties.map((id) => dynastyLabel(library, id));
-  const peopleTotal = concept.proponentCount + concept.opponentCount;
-  return `<article class="lt-concept-card ${view === 'list' ? 'lt-concept-card-row' : ''}">
-    <div class="lt-concept-card-head">
-      <h3><a href="${href}" data-site-link>${escapeHtml(concept.name)}</a></h3>
-      <div class="lt-tags">
-        <span class="lt-tag">${escapeHtml(CONCEPT_CATEGORY_NAMES[concept.category])}</span>
-        ${dynasties.map((name) => `<span class="lt-tag lt-concept-dynasty-tag">${escapeHtml(name)}</span>`).join('')}
-      </div>
-    </div>
-    ${aliases}
-    <p class="lt-card-summary">${escapeHtml(concept.summary)}</p>
-    <footer class="lt-directory-card-footer lt-concept-card-footer">
-      <span class="lt-data">${peopleTotal} 位代表人物 · ${concept.eventCount} 条关联事件</span>
-      <a href="${href}" data-site-link>制度脉络 ${icon('arrow-up-right')}</a>
-    </footer>
-  </article>`;
-}
-
 export function conceptsDirectory(library: SiteLibrary, search: string): string {
   const concepts = library.concepts ?? [];
   const allCategories = Object.keys(CONCEPT_CATEGORY_NAMES) as ConceptCategory[];
@@ -144,7 +93,7 @@ export function conceptsDirectory(library: SiteLibrary, search: string): string 
       sort: { values: ['events', 'name'] },
       view: { values: ['grid', 'list'] },
     },
-    { sort: 'events', view: 'grid' },
+    { sort: 'events', view: 'list' },
   );
   const selectedCategory = typeof state.values.category === 'string' ? (state.values.category as ConceptCategory) : '';
   const selectedDynasty = typeof state.values.dynasty === 'string' ? state.values.dynasty : '';
@@ -158,7 +107,7 @@ export function conceptsDirectory(library: SiteLibrary, search: string): string 
   const availableCategories = allCategories
     .filter((category) => (categoryCounts.get(category) ?? 0) > 0 || category === selectedCategory)
     .map((category) => ({
-      value: category,
+      id: category,
       label: CONCEPT_CATEGORY_NAMES[category],
       count: categoryCounts.get(category) ?? 0,
     }));
@@ -173,7 +122,7 @@ export function conceptsDirectory(library: SiteLibrary, search: string): string 
   }
   const availableDynasties = allDynasties
     .filter((item) => (dynastyCounts.get(item.id) ?? 0) > 0 || item.id === selectedDynasty)
-    .map((item) => ({ value: item.id, label: item.name, count: dynastyCounts.get(item.id) ?? 0 }));
+    .map((item) => ({ id: item.id, label: item.name, count: dynastyCounts.get(item.id) ?? 0 }));
 
   const filtered = concepts
     .map((concept) => ({ concept, score: state.q ? conceptSearchScore(concept, state.q) : 0 }))
@@ -192,64 +141,70 @@ export function conceptsDirectory(library: SiteLibrary, search: string): string 
   const perPage = 24;
   const { start, end } = pageRange(filtered.length, state, perPage);
   const pageItems = filtered.slice(start, end);
-  const summary = filterSummary(state, '类别');
-  const sortOptions: Array<[string, string]> = [
-    ['events', '关联最多'],
-    ['name', '名称排序'],
-  ];
-
-  const searchFormHtml = `<form class="lt-directory-search" action="/concepts" method="get" role="search" data-native-form>
-    <label for="directory-query">检索制度与概念</label>
-    <div>
-      <input id="directory-query" name="q" type="search" value="${escapeHtml(state.q)}" placeholder="搜索青苗法、科举制、推恩令、三省六部、郡县制……" />
-      ${selectedCategory ? `<input type="hidden" name="category" value="${escapeHtml(selectedCategory)}" />` : ''}
-      ${selectedDynasty ? `<input type="hidden" name="dynasty" value="${escapeHtml(selectedDynasty)}" />` : ''}
-      <input type="hidden" name="sort" value="${escapeHtml(state.sort)}" />
-      <input type="hidden" name="view" value="${escapeHtml(state.view)}" />
-      <button type="submit" class="lt-button">检索</button>
-    </div>
-  </form>`;
-
-  const emptyState =
-    filtered.length === 0
-      ? `<section class="lt-empty-results"><h2>没有符合当前条件的制度与概念</h2><p>可以清除关键词或切换类别与朝代筛选。</p><a class="lt-button" href="/concepts" data-site-link>重置筛选</a></section>`
-      : pageItems.length === 0
-        ? `<section class="lt-empty-results"><h2>这一页没有结果</h2><p>当前筛选共有 ${filtered.length} 项制度与概念，请求的第 ${state.page} 页超出范围。</p><a class="lt-button" href="${escapeHtml(directoryUrl('/concepts', state, { page: 1 }))}" data-site-link>回到第 1 页</a></section>`
-        : '';
-
-  return `<main class="lt-page lt-directory-page lt-concepts-directory-page" id="main-content" tabindex="-1">
-    ${pageBanner({
-      image: 'collections',
-      title: '制度与概念',
-      subtitle: '沿政治官制、经济赋役、选官科举、军事防务与学术思潮，对照不同立场的人物与跨朝演变脉络。',
-      breadcrumb: `<p class="lt-page-banner-breadcrumb"><a href="/" data-site-link>兰台</a> / 制度与概念</p>`,
-      body: searchFormHtml,
-    })}
-    ${invalidNotice(state)}
-    <section class="lt-place-filters lt-concept-filters" aria-label="制度筛选">
-      ${conceptFilterChips('制度类别', 'category', '全部类别', availableCategories, state)}
-      ${conceptFilterChips('覆盖朝代', 'dynasty', '全部朝代', availableDynasties, state)}
-    </section>
-    <div class="lt-directory-toolbar">
-      <p aria-live="polite"><strong>${filtered.length}</strong> 项制度与概念${summary ? ` · ${summary}` : ''}</p>
-      <label>排序<select data-directory-param="sort">${sortOptions
-        .map(
-          ([value, label]) =>
-            `<option value="${escapeHtml(value)}" ${state.sort === value ? 'selected' : ''}>${escapeHtml(label)}</option>`,
-        )
-        .join('')}</select></label>
-      <label>视图<select data-directory-param="view">
-        <option value="grid" ${state.view === 'grid' ? 'selected' : ''}>卡片</option>
-        <option value="list" ${state.view === 'list' ? 'selected' : ''}>列表</option>
-      </select></label>
-      <a href="/concepts" data-site-link>重置</a>
-    </div>
-    ${emptyState || `<div class="lt-concepts-grid ${state.view === 'list' ? 'is-list' : ''}">${pageItems.map((concept) => conceptDirectoryCard(concept, library, state.view)).join('')}</div>`}
-    ${pagination('/concepts', state, filtered.length, perPage)}
-  </main>`;
+  const allDynastyCount = concepts.filter(
+    (concept) =>
+      (!selectedCategory || concept.category === selectedCategory) && conceptSearchScore(concept, state.q) >= 0,
+  ).length;
+  const filters =
+    directoryFacetRow({
+      path: '/concepts',
+      key: 'dynasty',
+      label: '覆盖朝代',
+      state,
+      compact: true,
+      choices: [{ id: '', label: '全部朝代', count: allDynastyCount }, ...availableDynasties],
+    }) +
+    directoryFacetRow({
+      path: '/concepts',
+      key: 'category',
+      label: '制度类别',
+      state,
+      compact: true,
+      choices: [
+        { id: '', label: '全部类别', count: availableCategories.reduce((sum, item) => sum + item.count, 0) },
+        ...availableCategories,
+      ],
+    });
+  const entries = pageItems
+    .map((concept) =>
+      referenceDirectoryEntry({
+        kind: 'concept',
+        grid: state.view === 'grid',
+        href: `/concepts/${encodeURIComponent(concept.id)}`,
+        title: concept.name,
+        subtitle: CONCEPT_CATEGORY_NAMES[concept.category],
+        scope: concept.dynasties.map((id) => dynastyLabel(library, id)).join('、'),
+        stats: `${concept.eventCount} 条关联事件 · ${concept.proponentCount + concept.opponentCount} 位代表人物`,
+        aliases: concept.aliases,
+        summaryHtml: linkedProse(concept, 'summary', concept.summary),
+      }),
+    )
+    .join('');
+  return directoryFrame({
+    kind: 'concepts',
+    title: '制度与概念',
+    caption: `${concepts.length} 项制度与概念 · ${allCategories.length} 个类别`,
+    placeholder: '搜索制度、概念或别名',
+    state,
+    filters,
+    active: [
+      selectedDynasty && dynastyLabel(library, selectedDynasty),
+      selectedCategory && CONCEPT_CATEGORY_NAMES[selectedCategory],
+      state.q && `“${state.q}”`,
+    ].filter(Boolean),
+    count: filtered.length,
+    unit: '项制度与概念',
+    sortOptions: [
+      ['events', '关联最多'],
+      ['name', '名称排序'],
+    ],
+    listLabel: '列表',
+    perPage,
+    results: entries && `<div class="lt-reference-entries${state.view === 'grid' ? ' is-grid' : ''}">${entries}</div>`,
+  });
 }
 
-function renderStanceItem(item: ConceptPersonRole, person: Person | undefined): string {
+function renderStanceItem(concept: ConceptDetail, item: ConceptPersonRole, person: Person | undefined): string {
   const name = person?.display || person?.name || item.id;
   const dates = person ? lifeDates(person) : '';
   return `<li class="lt-concept-stance-item">
@@ -257,7 +212,7 @@ function renderStanceItem(item: ConceptPersonRole, person: Person | undefined): 
       ${person ? entityLink('person', person.id, name, 'lt-concept-person-link') : entityLink('person', item.id, name, 'lt-concept-person-link')}
       ${dates ? `<span class="lt-data">${escapeHtml(dates)}</span>` : ''}
     </div>
-    <p class="lt-concept-stance-role">${escapeHtml(item.role)}</p>
+    <p class="lt-concept-stance-role">${linkedProse(concept, `stance:${item.id}`, item.role)}</p>
   </li>`;
 }
 
@@ -281,7 +236,7 @@ function renderStanceSection(concept: ConceptDetail): string {
         </div>
         ${
           proponents.length
-            ? `<ul class="lt-concept-stance-list">${proponents.map((item) => renderStanceItem(item, peopleMap.get(item.id))).join('')}</ul>`
+            ? `<ul class="lt-concept-stance-list">${proponents.map((item) => renderStanceItem(concept, item, peopleMap.get(item.id))).join('')}</ul>`
             : '<p class="lt-empty">本条目暂未单列提出或推行人物。</p>'
         }
       </section>
@@ -292,7 +247,7 @@ function renderStanceSection(concept: ConceptDetail): string {
         </div>
         ${
           opponents.length
-            ? `<ul class="lt-concept-stance-list">${opponents.map((item) => renderStanceItem(item, peopleMap.get(item.id))).join('')}</ul>`
+            ? `<ul class="lt-concept-stance-list">${opponents.map((item) => renderStanceItem(concept, item, peopleMap.get(item.id))).join('')}</ul>`
             : '<p class="lt-empty">史籍记载本制度以沿革推行为主，暂无集中反对阵营记录。</p>'
         }
       </section>
@@ -317,7 +272,7 @@ function renderEvolutionSection(concept: ConceptDetail): string {
     })}
     <ol class="lt-concept-evolution-list">
       ${steps
-        .map((step) => {
+        .map((step, i) => {
           const yearHtml =
             step.year !== undefined && step.year !== 0
               ? `<a class="lt-concept-year-link" href="/year/${step.year}" data-site-link>${escapeHtml(formatYear(step.year, step.yearAccuracy ?? 'exact'))}</a>`
@@ -334,7 +289,7 @@ function renderEvolutionSection(concept: ConceptDetail): string {
             </div>
             <div class="lt-concept-evolution-body">
               <h3>${escapeHtml(step.label)}</h3>
-              <p>${escapeHtml(step.note)}</p>
+              <p>${linkedProse(concept, `step:${i}`, step.note)}</p>
             </div>
           </li>`;
         })
@@ -352,7 +307,7 @@ function renderConceptEventItem(event: EventRecord): string {
       <span class="lt-data">${escapeHtml(eventDates(event))}</span>
     </div>
     ${accuracyNote(event.yearAccuracy, event.yearNote)}
-    ${firstParagraph ? `<p class="lt-concept-event-desc">${escapeHtml(firstParagraph)}</p>` : ''}
+    ${firstParagraph ? `<p class="lt-concept-event-desc">${linkedProse(event, 'desc', firstParagraph)}</p>` : ''}
   </li>`;
 }
 
@@ -377,7 +332,7 @@ function renderCollectionCard(collection: CollectionSummary, library: SiteLibrar
   return `<article class="lt-place-collection-card">
     <div class="lt-tags"><span class="lt-tag">${escapeHtml(category)}</span><span class="lt-data">${collection.memberCount} 位人物</span></div>
     <h3><a href="/collections/${encodeURIComponent(collection.id)}" data-site-link>${escapeHtml(collection.name)}</a></h3>
-    <p>${escapeHtml(collection.summary)}</p>
+    <p>${linkedProse(collection, 'summary', collection.summary)}</p>
     <div class="lt-place-collection-actions">
       <a href="/collections/${encodeURIComponent(collection.id)}" data-site-link>进入群像 ${icon('arrow-up-right')}</a>
     </div>
@@ -408,10 +363,11 @@ export function renderConceptDetail(concept: ConceptDetail, library: SiteLibrary
     )
     .join('');
   const hero = pageBanner({
-    image: 'collections',
+    image: 'concepts',
     title: concept.name,
     subtitle: concept.summary,
-    breadcrumb: `<div class="lt-detail-breadcrumb"><a class="lt-detail-return" href="/concepts" data-return-fallback="/concepts">← 返回制度与概念</a><nav aria-label="面包屑"><ol><li><a href="/" data-site-link>首页</a></li><li><a href="/concepts" data-site-link>制度与概念</a></li><li aria-current="page">${escapeHtml(concept.name)}</li></ol></nav></div>`,
+    subtitleLinks: concept.proseLinks?.summary,
+    breadcrumb: `<div class="lt-detail-breadcrumb"><a class="lt-detail-return" href="/concepts" data-return-fallback="/concepts">← 返回制度与概念目录</a><nav aria-label="面包屑"><ol><li><a href="/" data-site-link>首页</a></li><li><a href="/concepts" data-site-link>制度与概念</a></li><li aria-current="page">${escapeHtml(concept.name)}</li></ol></nav></div>`,
     body: `<div class="lt-concept-hero-meta">
       <div class="lt-tags">
         <span class="lt-tag">${escapeHtml(CONCEPT_CATEGORY_NAMES[concept.category])}</span>
@@ -436,7 +392,9 @@ export function renderConceptDetail(concept: ConceptDetail, library: SiteLibrary
   const bodySection = bodyParagraphs.length
     ? `<section class="lt-section lt-detail-card lt-concept-body-section" aria-labelledby="concept-body-title">
         ${sectionHeading('制度概要与核心机制', { id: 'concept-body-title' })}
-        <div class="lt-concept-prose">${bodyParagraphs.map((p) => `<p class="lt-prose">${escapeHtml(p)}</p>`).join('')}</div>
+        <div class="lt-concept-prose">${linkedParagraphs(bodyParagraphs, concept.proseLinks?.body)
+          .map((p) => `<p class="lt-prose">${p}</p>`)
+          .join('')}</div>
       </section>`
     : '';
 

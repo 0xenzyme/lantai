@@ -1,4 +1,63 @@
 {
+  "proseLinks": {
+    "body": [
+      {
+        "text": "秦始皇",
+        "personId": "ying-zheng"
+      },
+      {
+        "text": "汉武帝",
+        "personId": "liu-che"
+      },
+      {
+        "text": "孝文帝",
+        "personId": "yuan-hong"
+      },
+      {
+        "text": "宋神宗",
+        "personId": "zhao-xu"
+      },
+      {
+        "text": "均田令",
+        "kind": "concept",
+        "id": "juntian-zhi"
+      },
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ],
+    "summary": [
+      {
+        "text": "秦始皇",
+        "personId": "ying-zheng"
+      },
+      {
+        "text": "汉武帝",
+        "personId": "liu-che"
+      }
+    ],
+    "listBasis": [
+      {
+        "text": "西汉",
+        "kind": "era",
+        "id": "western-han"
+      }
+    ],
+    "member:yuan-hong": [
+      {
+        "text": "均田令",
+        "kind": "concept",
+        "id": "juntian-zhi"
+      },
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  },
   "id": "gaige-huangdi",
   "status": "published",
   "name": "改革中的皇帝",
@@ -102,7 +161,83 @@
         "xianyang",
         "fengxiang"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "秦庄襄王",
+          "personId": "ying-zichu"
+        },
+        {
+          "text": "吕不韦",
+          "personId": "lv-buwei"
+        },
+        {
+          "text": "李斯",
+          "personId": "li-si"
+        },
+        {
+          "text": "长安君",
+          "personId": "ying-chengjiao"
+        },
+        {
+          "text": "长信侯",
+          "personId": "lao-ai"
+        },
+        {
+          "text": "昌平君",
+          "personId": "changping-jun"
+        },
+        {
+          "text": "尉缭",
+          "personId": "wei-liao"
+        },
+        {
+          "text": "内史腾",
+          "personId": "neishi-teng"
+        },
+        {
+          "text": "王翦",
+          "personId": "wang-jian"
+        },
+        {
+          "text": "王贲",
+          "personId": "wang-ben"
+        },
+        {
+          "text": "蒙恬",
+          "personId": "meng-tian"
+        },
+        {
+          "text": "扶苏",
+          "personId": "ying-fusu"
+        },
+        {
+          "text": "右丞相去疾",
+          "personId": "feng-quji"
+        },
+        {
+          "text": "赵高",
+          "personId": "zhao-gao"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "邯郸",
+            "kind": "place",
+            "id": "handan"
+          },
+          {
+            "text": "咸阳",
+            "kind": "place",
+            "id": "xianyang"
+          }
+        ]
+      },
+      "aliases": [
+        "秦始皇",
+        "秦王政"
+      ]
     },
     {
       "id": "liu-che",
@@ -137,7 +272,117 @@
         "xingyang",
         "luoyang"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "汉景帝",
+          "personId": "liu-qi"
+        },
+        {
+          "text": "董仲舒",
+          "personId": "dong-zhongshu"
+        },
+        {
+          "text": "公孙弘",
+          "personId": "gongsun-hong"
+        },
+        {
+          "text": "王恢",
+          "personId": "wang-hui"
+        },
+        {
+          "text": "卫青",
+          "personId": "wei-qing"
+        },
+        {
+          "text": "霍去病",
+          "personId": "huo-qubing"
+        },
+        {
+          "text": "主父偃",
+          "personId": "zhu-fu-yan"
+        },
+        {
+          "text": "吕嘉",
+          "personId": "lv-jia"
+        },
+        {
+          "text": "李陵",
+          "personId": "li-ling"
+        },
+        {
+          "text": "司马迁",
+          "personId": "sima-qian"
+        },
+        {
+          "text": "江充",
+          "personId": "jiang-chong"
+        },
+        {
+          "text": "刘据",
+          "personId": "liu-ju"
+        },
+        {
+          "text": "卫子夫",
+          "personId": "wei-zifu"
+        },
+        {
+          "text": "田千秋",
+          "personId": "che-qian-qiu"
+        },
+        {
+          "text": "霍光",
+          "personId": "huo-guang"
+        },
+        {
+          "text": "金日磾",
+          "personId": "jin-mi-di"
+        },
+        {
+          "text": "上官桀",
+          "personId": "shangguan-jie"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "罢黜百家，表章六经",
+            "kind": "event",
+            "id": "bachu-baijia"
+          },
+          {
+            "text": "酒泉",
+            "kind": "place",
+            "id": "jiuquan"
+          },
+          {
+            "text": "漠北",
+            "kind": "place",
+            "id": "mobei"
+          },
+          {
+            "text": "置十三部刺史",
+            "kind": "event",
+            "id": "cishi-zhidu"
+          },
+          {
+            "text": "算缗告缗",
+            "kind": "event",
+            "id": "suanmin-gaomin"
+          },
+          {
+            "text": "巫蛊之祸",
+            "kind": "event",
+            "id": "wugu-zhihuo"
+          }
+        ]
+      },
+      "aliases": [
+        "刘彻",
+        "汉武帝",
+        "孝武皇帝",
+        "世宗"
+      ]
     },
     {
       "id": "yuan-hong",
@@ -167,7 +412,56 @@
         "datong",
         "luoyang"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "献文帝",
+          "personId": "tuoba-hong"
+        },
+        {
+          "text": "冯太后",
+          "personId": "feng-taihou"
+        },
+        {
+          "text": "咸阳王",
+          "personId": "yuan-xi"
+        },
+        {
+          "text": "李冲",
+          "personId": "li-chong"
+        },
+        {
+          "text": "萧衍",
+          "personId": "xiao-yan"
+        },
+        {
+          "text": "陈显达",
+          "personId": "chen-xianda"
+        },
+        {
+          "text": "王肃",
+          "personId": "wang-su-gongyi"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "平城",
+            "kind": "place",
+            "id": "datong"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      },
+      "aliases": [
+        "元宏",
+        "拓跋宏",
+        "孝文帝"
+      ]
     },
     {
       "id": "zhao-xu",
@@ -200,7 +494,52 @@
       "activePlaces": [
         "kaifeng"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "宋英宗",
+          "personId": "zhao-shu"
+        },
+        {
+          "text": "王安石",
+          "personId": "wang-anshi"
+        },
+        {
+          "text": "韩琦",
+          "personId": "han-qi"
+        },
+        {
+          "text": "司马光",
+          "personId": "sima-guang"
+        },
+        {
+          "text": "王韶",
+          "personId": "wang-shao"
+        },
+        {
+          "text": "赵煦",
+          "personId": "zhao-xu-zhe"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "西夏",
+            "kind": "era",
+            "id": "xixia"
+          },
+          {
+            "text": "三省六部",
+            "kind": "concept",
+            "id": "sansheng-liubu"
+          }
+        ]
+      },
+      "aliases": [
+        "赵顼",
+        "宋神宗",
+        "赵仲鍼"
+      ]
     }
   ],
   "resolvedRelations": [],
@@ -252,7 +591,31 @@
           "part": "食货志",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "冯太后",
+            "personId": "feng-taihou"
+          },
+          {
+            "text": "李冲",
+            "personId": "li-chong"
+          },
+          {
+            "text": "均田令",
+            "kind": "concept",
+            "id": "juntian-zhi"
+          }
+        ],
+        "result": [
+          {
+            "text": "均田制",
+            "kind": "concept",
+            "id": "juntian-zhi"
+          }
+        ]
+      }
     },
     {
       "id": "tuien-ling",
@@ -304,7 +667,25 @@
           "part": "卷112 平津侯主父列傳",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "主父偃",
+            "personId": "zhu-fu-yan"
+          },
+          {
+            "text": "推恩诏",
+            "kind": "concept",
+            "id": "tuien-ling"
+          },
+          {
+            "text": "七国之乱",
+            "kind": "event",
+            "id": "qiguo-zhi-luan"
+          }
+        ]
+      }
     },
     {
       "id": "xiaowen-qiandu",
@@ -356,7 +737,32 @@
           "part": "任城王澄传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "孝文帝",
+            "personId": "yuan-hong"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ],
+        "result": [
+          {
+            "text": "平城",
+            "kind": "place",
+            "id": "datong"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      }
     },
     {
       "id": "xining-bianfa",
@@ -421,7 +827,15 @@
           "part": "卷十七",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "王安石",
+            "personId": "wang-anshi"
+          }
+        ]
+      }
     }
   ]
 }

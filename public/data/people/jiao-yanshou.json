@@ -82,7 +82,15 @@
           "part": "卷75·京房传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "京房",
+            "personId": "jing-fang"
+          }
+        ]
+      }
     }
   ],
   "experiences": [
@@ -98,7 +106,15 @@
           "part": "卷075·眭两夏侯京翼李传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "京房",
+            "personId": "jing-fang"
+          }
+        ]
+      }
     },
     {
       "id": "xiaohuang-ling",
@@ -154,7 +170,15 @@
           "part": "卷075·眭两夏侯京翼李传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "京房",
+            "personId": "jing-fang"
+          }
+        ]
+      }
     },
     {
       "id": "wen-yi-mengxi",
@@ -168,7 +192,19 @@
           "part": "卷088·儒林传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "京房",
+            "personId": "jing-fang"
+          },
+          {
+            "text": "孟喜",
+            "personId": "meng-xi"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -182,5 +218,24 @@
       "part": "卷088·儒林传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "孟喜",
+      "personId": "meng-xi"
+    },
+    {
+      "text": "京房",
+      "personId": "jing-fang"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "西汉",
+        "kind": "era",
+        "id": "western-han"
+      }
+    ]
+  }
 }

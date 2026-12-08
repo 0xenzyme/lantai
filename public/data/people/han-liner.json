@@ -91,7 +91,15 @@
           "part": "卷122·韩林儿传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘福通",
+            "personId": "liu-futong"
+          }
+        ]
+      }
     },
     {
       "id": "hongjin-qiyi",
@@ -105,7 +113,15 @@
           "part": "卷122·韩林儿传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "徐寿辉",
+            "personId": "xu-shouhui"
+          }
+        ]
+      }
     },
     {
       "id": "guabu-shensi",
@@ -128,5 +144,20 @@
       "part": "卷122·韩林儿传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "刘福通",
+      "personId": "liu-futong"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "汴梁",
+        "kind": "place",
+        "id": "kaifeng"
+      }
+    ]
+  }
 }

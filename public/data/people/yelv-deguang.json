@@ -271,7 +271,15 @@
           "part": "卷3·太宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "耶律倍",
+            "personId": "yelv-bei"
+          }
+        ]
+      }
     },
     {
       "id": "ge-yanyun-shi-liu-zhou",
@@ -285,7 +293,15 @@
           "part": "卷4·太宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "石敬瑭",
+            "personId": "shi-jingtang"
+          }
+        ]
+      }
     },
     {
       "id": "qidan-mie-houjin",
@@ -299,7 +315,15 @@
           "part": "卷72·四夷附录第一",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "杜重威",
+            "personId": "du-chongwei"
+          }
+        ]
+      }
     },
     {
       "id": "qidan-gaihao-liao",
@@ -332,5 +356,55 @@
       "part": "卷4·太宗本纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "耶律阿保机",
+      "personId": "yelv-abaoji"
+    },
+    {
+      "text": "耶律倍",
+      "personId": "yelv-bei"
+    },
+    {
+      "text": "石敬瑭",
+      "personId": "shi-jingtang"
+    },
+    {
+      "text": "石重贵",
+      "personId": "shi-chonggui"
+    },
+    {
+      "text": "杜重威",
+      "personId": "du-chongwei"
+    },
+    {
+      "text": "刘知远",
+      "personId": "liu-zhiyuan"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "晋阳",
+        "kind": "place",
+        "id": "taiyuan"
+      },
+      {
+        "text": "汴京",
+        "kind": "place",
+        "id": "kaifeng"
+      },
+      {
+        "text": "辽朝",
+        "kind": "era",
+        "id": "liao"
+      },
+      {
+        "text": "南面官",
+        "kind": "concept",
+        "id": "nanbeimian-guan"
+      }
+    ]
+  }
 }

@@ -12,6 +12,15 @@
   "group": "ming-qing",
   "personCount": 287,
   "eventCount": 64,
+  "proseLinks": {
+    "body": [
+      {
+        "text": "民国",
+        "kind": "era",
+        "id": "minguo"
+      }
+    ]
+  },
   "body": "本页按现有收录组织清代阅读。人物来自清代专题的编辑选取，帝后与满汉臣工并见；事件按朝代区间与显式推荐确定，清帝逊位以后归入民国，入关以前的后金史事按本站口径同属清。",
   "capitals": [
     {
@@ -265,7 +274,27 @@
           "note": "顺治元年三月李自成陷燕京，明帝自经",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "李自成",
+            "personId": "li-zicheng"
+          },
+          {
+            "text": "北京",
+            "kind": "place",
+            "id": "beijing"
+          }
+        ],
+        "result": [
+          {
+            "text": "北京",
+            "kind": "place",
+            "id": "beijing"
+          }
+        ]
+      }
     },
     {
       "id": "sanfan-zhiluan",
@@ -329,7 +358,37 @@
           "note": "吳世璠自殺，傳首，吳三桂析骸，示中外，誅偽相方光琛，餘黨降，雲南平",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "耿精忠",
+            "personId": "geng-jing-zhong"
+          },
+          {
+            "text": "吴三桂",
+            "personId": "wu-sangui"
+          },
+          {
+            "text": "尚可喜",
+            "personId": "shang-kexi"
+          },
+          {
+            "text": "尚之信",
+            "personId": "shang-zhi-xin"
+          },
+          {
+            "text": "吴世璠",
+            "personId": "wu-shifan"
+          }
+        ],
+        "result": [
+          {
+            "text": "吴三桂",
+            "personId": "wu-sangui"
+          }
+        ]
+      }
     },
     {
       "id": "yapian-zhanzheng",
@@ -402,7 +461,31 @@
           "note": "畫諾於靜海寺，是為白門條約",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "林则徐",
+            "personId": "lin-zexu"
+          },
+          {
+            "text": "关天培",
+            "personId": "guan-tianpei"
+          },
+          {
+            "text": "白门条约",
+            "kind": "event",
+            "id": "baimen-heyue"
+          }
+        ],
+        "result": [
+          {
+            "text": "白门条约",
+            "kind": "event",
+            "id": "baimen-heyue"
+          }
+        ]
+      }
     },
     {
       "id": "jiawu-zhanzheng",
@@ -505,7 +588,16 @@
           "note": "三年七月會辦川漢粵漢鐵路，越月武昌變起，瑞澂棄城走，黨軍推黎元洪稱都督",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "清朝",
+            "kind": "era",
+            "id": "qing"
+          }
+        ]
+      }
     }
   ],
   "collections": [
@@ -522,6 +614,22 @@
   ],
   "collectionRecords": [
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "郭守敬",
+            "personId": "guo-shoujing"
+          },
+          {
+            "text": "徐光启",
+            "personId": "xu-guangqi"
+          },
+          {
+            "text": "梅文鼎",
+            "personId": "mei-wending"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "gudai-tianwen-shuxue",
       "name": "古代天文历算家",
@@ -565,6 +673,18 @@
       "featuredMembers": []
     },
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "杨坚",
+            "personId": "yang-jian"
+          },
+          {
+            "text": "赵匡胤",
+            "personId": "zhao-kuangyin"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "kai-guo-huang-di",
       "name": "开国皇帝",
@@ -828,6 +948,34 @@
       "featuredMembers": []
     },
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "霍光",
+            "personId": "huo-guang"
+          },
+          {
+            "text": "诸葛亮",
+            "personId": "zhuge-liang"
+          },
+          {
+            "text": "司马懿",
+            "personId": "sima-yi"
+          },
+          {
+            "text": "张居正",
+            "personId": "zhang-juzheng"
+          },
+          {
+            "text": "多尔衮",
+            "personId": "duo-er-gun"
+          },
+          {
+            "text": "鳌拜",
+            "personId": "ao-bai"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "lidai-fuzheng-dachen",
       "name": "历代辅政大臣",
@@ -964,6 +1112,22 @@
       ]
     },
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "苏轼",
+            "personId": "su-shi"
+          },
+          {
+            "text": "贾鲁",
+            "personId": "jia-lu"
+          },
+          {
+            "text": "潘季驯",
+            "personId": "pan-jixun"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "lidai-zhishui",
       "name": "历代治水名臣",
@@ -1003,6 +1167,18 @@
       "featuredMembers": []
     },
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "吕雉",
+            "personId": "lv-zhi"
+          },
+          {
+            "text": "慈禧",
+            "personId": "ci-xi"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "linchao-taihou",
       "name": "临朝太后",
@@ -1050,6 +1226,23 @@
       "featuredMembers": []
     },
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "汉献帝",
+            "personId": "liu-xie-xiandi"
+          },
+          {
+            "text": "唐哀帝",
+            "personId": "li-chu"
+          },
+          {
+            "text": "北京",
+            "kind": "place",
+            "id": "beijing"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "modai-huangdi",
       "name": "末代皇帝",
@@ -1087,6 +1280,14 @@
       "featuredMembers": []
     },
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "唐玄宗",
+            "personId": "li-long-ji"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "taishanghuang",
       "name": "太上皇",
@@ -1143,6 +1344,18 @@
       "featuredMembers": []
     },
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "左宗棠",
+            "personId": "zuo-zongtang"
+          },
+          {
+            "text": "沈葆桢",
+            "personId": "shen-baozhen"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "wanqing-yangwu",
       "name": "晚清洋务重臣",
@@ -1177,6 +1390,26 @@
       "featuredMembers": []
     },
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "康有为",
+            "personId": "kang-youwei"
+          },
+          {
+            "text": "梁启超",
+            "personId": "liang-qichao"
+          },
+          {
+            "text": "谭嗣同",
+            "personId": "tan-sitong"
+          },
+          {
+            "text": "慈禧",
+            "personId": "ci-xi"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "wuxu-bianfa",
       "name": "戊戌变法",

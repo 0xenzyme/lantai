@@ -108,7 +108,19 @@
           "part": "十二諸侯年表",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "华督",
+            "personId": "hua-du"
+          },
+          {
+            "text": "宋殇公",
+            "personId": "song-shanggong"
+          }
+        ]
+      }
     },
     {
       "id": "arrests-ji-zhong",
@@ -133,7 +145,15 @@
           "part": "十二諸侯年表",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "祭仲",
+            "personId": "ji-zhong"
+          }
+        ]
+      }
     },
     {
       "id": "dies-in-nineteenth-year",
@@ -152,7 +172,15 @@
           "part": "宋微子世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "子捷",
+            "personId": "song-mingong"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -185,6 +213,24 @@
       "work": "史記三家註",
       "part": "十二諸侯年表",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "宋殇公",
+      "personId": "song-shanggong"
+    },
+    {
+      "text": "华督",
+      "personId": "hua-du"
+    },
+    {
+      "text": "祭仲",
+      "personId": "ji-zhong"
+    },
+    {
+      "text": "子捷",
+      "personId": "song-mingong"
     }
   ]
 }

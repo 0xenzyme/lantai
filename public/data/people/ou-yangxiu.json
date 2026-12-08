@@ -263,7 +263,16 @@
           "part": "卷三百一十九·列传第七十八·欧阳修",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "庆历新政",
+            "kind": "event",
+            "id": "qingli-xinzheng"
+          }
+        ]
+      }
     },
     {
       "id": "xin-wudaishi",
@@ -296,7 +305,19 @@
           "part": "卷三百一十九·列传第七十八·欧阳修",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "梅尧臣",
+            "personId": "mei-yaochen"
+          },
+          {
+            "text": "范仲淹",
+            "personId": "fan-zhongyan"
+          }
+        ]
+      }
     },
     {
       "id": "qingli-xinzheng",
@@ -330,7 +351,19 @@
           "part": "卷三百一十九·列传第七十八·欧阳修",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "苏轼",
+            "personId": "su-shi"
+          },
+          {
+            "text": "曾巩",
+            "personId": "zeng-gong"
+          }
+        ]
+      }
     },
     {
       "id": "canzheng-liuyi",
@@ -345,7 +378,16 @@
           "part": "卷三百一十九·列传第七十八·欧阳修",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王安石变法",
+            "kind": "event",
+            "id": "xining-bianfa"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -364,5 +406,55 @@
       "part": "卷七十二·欧阳修传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "梅尧臣",
+      "personId": "mei-yaochen"
+    },
+    {
+      "text": "范仲淹",
+      "personId": "fan-zhongyan"
+    },
+    {
+      "text": "韩琦",
+      "personId": "han-qi"
+    },
+    {
+      "text": "富弼",
+      "personId": "fu-bi"
+    },
+    {
+      "text": "苏轼",
+      "personId": "su-shi"
+    },
+    {
+      "text": "曾巩",
+      "personId": "zeng-gong"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      },
+      {
+        "text": "夷陵",
+        "kind": "place",
+        "id": "yiling"
+      },
+      {
+        "text": "庆历新政",
+        "kind": "event",
+        "id": "qingli-xinzheng"
+      },
+      {
+        "text": "青苗法",
+        "kind": "concept",
+        "id": "qingmiao-yifa"
+      }
+    ]
+  }
 }

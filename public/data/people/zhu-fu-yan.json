@@ -158,7 +158,16 @@
           "part": "卷112·平津侯主父列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "推恩分子弟",
+            "kind": "concept",
+            "id": "tuien-ling"
+          }
+        ]
+      }
     },
     {
       "id": "shuofang-jun",
@@ -173,7 +182,15 @@
           "part": "卷112·平津侯主父列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "公孙弘",
+            "personId": "gongsun-hong"
+          }
+        ]
+      }
     },
     {
       "id": "qi-xiang-zu",
@@ -188,7 +205,15 @@
           "part": "卷112·平津侯主父列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "公孙弘",
+            "personId": "gongsun-hong"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -201,6 +226,12 @@
       "work": "汉书",
       "part": "卷064·严朱吾丘主父徐严终王贾传",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "公孙弘",
+      "personId": "gongsun-hong"
     }
   ]
 }

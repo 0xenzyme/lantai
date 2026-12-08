@@ -150,7 +150,16 @@
           "part": "卷63·汉纪五十五",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "官渡",
+            "kind": "place",
+            "id": "guandu"
+          }
+        ]
+      }
     },
     {
       "id": "biezheng-gaogan",
@@ -176,7 +185,15 @@
           "part": "卷64·汉纪五十六",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "曹操",
+            "personId": "cao-cao"
+          }
+        ]
+      }
     },
     {
       "id": "zhechong-jiangjun",
@@ -196,7 +213,23 @@
           "part": "卷65·汉纪五十七",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "曹操",
+            "personId": "cao-cao"
+          },
+          {
+            "text": "于禁",
+            "personId": "yu-jin"
+          },
+          {
+            "text": "张辽",
+            "personId": "zhang-liao"
+          }
+        ]
+      }
     },
     {
       "id": "xiaoyaojin-zhizhan",
@@ -215,7 +248,23 @@
           "part": "卷67·汉纪五十九",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "曹操",
+            "personId": "cao-cao"
+          },
+          {
+            "text": "张辽",
+            "personId": "zhang-liao"
+          },
+          {
+            "text": "孙权",
+            "personId": "sun-quan"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -249,5 +298,41 @@
       "part": "卷67·汉纪五十九",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "曹操",
+      "personId": "cao-cao"
+    },
+    {
+      "text": "于禁",
+      "personId": "yu-jin"
+    },
+    {
+      "text": "张辽",
+      "personId": "zhang-liao"
+    },
+    {
+      "text": "关羽",
+      "personId": "guan-yu"
+    },
+    {
+      "text": "孙权",
+      "personId": "sun-quan"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "官渡",
+        "kind": "place",
+        "id": "guandu"
+      },
+      {
+        "text": "襄阳",
+        "kind": "place",
+        "id": "xiangyang"
+      }
+    ]
+  }
 }

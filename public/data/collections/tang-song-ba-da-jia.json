@@ -1,4 +1,166 @@
 {
+  "proseLinks": {
+    "body": [
+      {
+        "text": "苏洵",
+        "personId": "su-xun"
+      },
+      {
+        "text": "苏轼",
+        "personId": "su-shi"
+      },
+      {
+        "text": "苏辙",
+        "personId": "su-zhe"
+      },
+      {
+        "text": "欧阳修",
+        "personId": "ou-yangxiu"
+      },
+      {
+        "text": "曾巩",
+        "personId": "zeng-gong"
+      },
+      {
+        "text": "王安石",
+        "personId": "wang-anshi"
+      },
+      {
+        "text": "青苗法",
+        "kind": "concept",
+        "id": "qingmiao-yifa"
+      }
+    ],
+    "summary": [
+      {
+        "text": "欧阳修",
+        "personId": "ou-yangxiu"
+      },
+      {
+        "text": "曾巩",
+        "personId": "zeng-gong"
+      },
+      {
+        "text": "苏辙",
+        "personId": "su-zhe"
+      },
+      {
+        "text": "王安石",
+        "personId": "wang-anshi"
+      },
+      {
+        "text": "三苏",
+        "kind": "collection",
+        "id": "san-su"
+      },
+      {
+        "text": "青苗法",
+        "kind": "concept",
+        "id": "qingmiao-yifa"
+      }
+    ],
+    "listBasis": [
+      {
+        "text": "韩愈",
+        "personId": "han-yu"
+      },
+      {
+        "text": "柳宗元",
+        "personId": "liu-zong-yuan"
+      },
+      {
+        "text": "欧阳修",
+        "personId": "ou-yangxiu"
+      },
+      {
+        "text": "苏洵",
+        "personId": "su-xun"
+      },
+      {
+        "text": "苏轼",
+        "personId": "su-shi"
+      },
+      {
+        "text": "苏辙",
+        "personId": "su-zhe"
+      },
+      {
+        "text": "王安石",
+        "personId": "wang-anshi"
+      },
+      {
+        "text": "曾巩",
+        "personId": "zeng-gong"
+      }
+    ],
+    "member:han-yu": [
+      {
+        "text": "柳宗元",
+        "personId": "liu-zong-yuan"
+      }
+    ],
+    "member:liu-zong-yuan": [
+      {
+        "text": "永贞革新",
+        "kind": "event",
+        "id": "yongzhen-gexin"
+      }
+    ],
+    "member:ou-yangxiu": [
+      {
+        "text": "曾巩",
+        "personId": "zeng-gong"
+      },
+      {
+        "text": "苏洵",
+        "personId": "su-xun"
+      }
+    ],
+    "member:su-xun": [
+      {
+        "text": "欧阳修",
+        "personId": "ou-yangxiu"
+      }
+    ],
+    "member:su-shi": [
+      {
+        "text": "苏洵",
+        "personId": "su-xun"
+      },
+      {
+        "text": "欧阳修",
+        "personId": "ou-yangxiu"
+      }
+    ],
+    "member:su-zhe": [
+      {
+        "text": "苏轼",
+        "personId": "su-shi"
+      },
+      {
+        "text": "王安石",
+        "personId": "wang-anshi"
+      },
+      {
+        "text": "青苗法",
+        "kind": "concept",
+        "id": "qingmiao-yifa"
+      }
+    ],
+    "member:wang-anshi": [
+      {
+        "text": "熙宁变法",
+        "kind": "event",
+        "id": "xining-bianfa"
+      }
+    ],
+    "member:zeng-gong": [
+      {
+        "text": "欧阳修",
+        "personId": "ou-yangxiu"
+      }
+    ]
+  },
   "id": "tang-song-ba-da-jia",
   "status": "published",
   "name": "唐宋八大家",
@@ -205,7 +367,44 @@
         "kaifeng",
         "xuzhou"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "裴度",
+          "personId": "pei-du"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "徐州",
+            "kind": "place",
+            "id": "xuzhou"
+          },
+          {
+            "text": "国子监",
+            "kind": "concept",
+            "id": "shuyuan-taixue"
+          },
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          },
+          {
+            "text": "唐宋八大家",
+            "kind": "collection",
+            "id": "tang-song-ba-da-jia"
+          }
+        ]
+      },
+      "aliases": [
+        "韩愈",
+        "韩退之",
+        "韩昌黎",
+        "韩文公",
+        "昌黎先生"
+      ]
     },
     {
       "id": "liu-zong-yuan",
@@ -236,7 +435,48 @@
       "activePlaces": [
         "changan"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "刘禹锡",
+          "personId": "liu-yu-xi"
+        },
+        {
+          "text": "韩愈",
+          "personId": "han-yu"
+        },
+        {
+          "text": "李诵",
+          "personId": "li-song"
+        },
+        {
+          "text": "王叔文",
+          "personId": "wang-shu-wen"
+        },
+        {
+          "text": "王伾",
+          "personId": "wang-pi"
+        },
+        {
+          "text": "李纯",
+          "personId": "li-chun"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "唐宋八大家",
+            "kind": "collection",
+            "id": "tang-song-ba-da-jia"
+          }
+        ]
+      },
+      "aliases": [
+        "柳宗元",
+        "柳子厚",
+        "柳柳州",
+        "河东先生"
+      ]
     },
     {
       "id": "ou-yangxiu",
@@ -273,7 +513,64 @@
         "yangzhou",
         "shangqiu"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "梅尧臣",
+          "personId": "mei-yaochen"
+        },
+        {
+          "text": "范仲淹",
+          "personId": "fan-zhongyan"
+        },
+        {
+          "text": "韩琦",
+          "personId": "han-qi"
+        },
+        {
+          "text": "富弼",
+          "personId": "fu-bi"
+        },
+        {
+          "text": "苏轼",
+          "personId": "su-shi"
+        },
+        {
+          "text": "曾巩",
+          "personId": "zeng-gong"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          },
+          {
+            "text": "夷陵",
+            "kind": "place",
+            "id": "yiling"
+          },
+          {
+            "text": "庆历新政",
+            "kind": "event",
+            "id": "qingli-xinzheng"
+          },
+          {
+            "text": "青苗法",
+            "kind": "concept",
+            "id": "qingmiao-yifa"
+          }
+        ]
+      },
+      "aliases": [
+        "欧阳修",
+        "欧阳永叔",
+        "醉翁",
+        "六一居士",
+        "欧阳文忠"
+      ]
     },
     {
       "id": "su-xun",
@@ -306,7 +603,35 @@
       "activePlaces": [
         "kaifeng"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "苏轼",
+          "personId": "su-shi"
+        },
+        {
+          "text": "苏辙",
+          "personId": "su-zhe"
+        },
+        {
+          "text": "欧阳修",
+          "personId": "ou-yangxiu"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "唐宋八大家",
+            "kind": "collection",
+            "id": "tang-song-ba-da-jia"
+          }
+        ]
+      },
+      "aliases": [
+        "苏明允",
+        "老泉",
+        "苏老泉"
+      ]
     },
     {
       "id": "su-shi",
@@ -342,7 +667,69 @@
       "activePlaces": [
         "fengxiang"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "苏洵",
+          "personId": "su-xun"
+        },
+        {
+          "text": "苏辙",
+          "personId": "su-zhe"
+        },
+        {
+          "text": "欧阳修",
+          "personId": "ou-yangxiu"
+        },
+        {
+          "text": "王安石",
+          "personId": "wang-anshi"
+        },
+        {
+          "text": "司马光",
+          "personId": "sima-guang"
+        },
+        {
+          "text": "程颐",
+          "personId": "cheng-yi"
+        },
+        {
+          "text": "章惇",
+          "personId": "zhang-dun"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "熙宁变法",
+            "kind": "event",
+            "id": "xining-bianfa"
+          },
+          {
+            "text": "徐州",
+            "kind": "place",
+            "id": "xuzhou",
+            "occurrence": 1
+          },
+          {
+            "text": "免役法",
+            "kind": "concept",
+            "id": "qingmiao-yifa"
+          },
+          {
+            "text": "宋四家",
+            "kind": "collection",
+            "id": "song-si-jia"
+          }
+        ]
+      },
+      "aliases": [
+        "苏轼",
+        "苏子瞻",
+        "苏东坡",
+        "东坡居士",
+        "苏文忠"
+      ]
     },
     {
       "id": "su-zhe",
@@ -377,7 +764,54 @@
         "jinan",
         "shangqiu"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "苏洵",
+          "personId": "su-xun"
+        },
+        {
+          "text": "苏轼",
+          "personId": "su-shi"
+        },
+        {
+          "text": "王安石",
+          "personId": "wang-anshi"
+        },
+        {
+          "text": "司马光",
+          "personId": "sima-guang"
+        },
+        {
+          "text": "章惇",
+          "personId": "zhang-dun"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "商丘",
+            "kind": "place",
+            "id": "shangqiu"
+          },
+          {
+            "text": "青苗法",
+            "kind": "concept",
+            "id": "qingmiao-yifa"
+          },
+          {
+            "text": "唐宋八大家",
+            "kind": "collection",
+            "id": "tang-song-ba-da-jia"
+          }
+        ]
+      },
+      "aliases": [
+        "苏子由",
+        "颍滨遗老",
+        "小苏",
+        "苏文定"
+      ]
     },
     {
       "id": "wang-anshi",
@@ -411,7 +845,53 @@
         "kaifeng",
         "nanjing"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "王韶",
+          "personId": "wang-shao"
+        },
+        {
+          "text": "吕惠卿",
+          "personId": "lv-huiqing"
+        },
+        {
+          "text": "曾布",
+          "personId": "zeng-bu"
+        },
+        {
+          "text": "司马光",
+          "personId": "sima-guang"
+        },
+        {
+          "text": "韩琦",
+          "personId": "han-qi"
+        },
+        {
+          "text": "富弼",
+          "personId": "fu-bi"
+        },
+        {
+          "text": "苏轼",
+          "personId": "su-shi"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "青苗法",
+            "kind": "concept",
+            "id": "qingmiao-yifa"
+          }
+        ]
+      },
+      "aliases": [
+        "王安石",
+        "王介甫",
+        "王半山",
+        "王荆公",
+        "王文公"
+      ]
     },
     {
       "id": "zeng-gong",
@@ -449,7 +929,40 @@
         "fuzhou",
         "nanjing"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "欧阳修",
+          "personId": "ou-yangxiu"
+        },
+        {
+          "text": "曾布",
+          "personId": "zeng-bu"
+        },
+        {
+          "text": "王安石",
+          "personId": "wang-anshi"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "福州",
+            "kind": "place",
+            "id": "fuzhou"
+          },
+          {
+            "text": "唐宋八大家",
+            "kind": "collection",
+            "id": "tang-song-ba-da-jia"
+          }
+        ]
+      },
+      "aliases": [
+        "曾子固",
+        "南丰先生",
+        "曾文定"
+      ]
     }
   ],
   "resolvedRelations": [
@@ -640,7 +1153,19 @@
           "part": "卷十一",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "范仲淹",
+            "personId": "fan-zhongyan"
+          },
+          {
+            "text": "富弼",
+            "personId": "fu-bi"
+          }
+        ]
+      }
     },
     {
       "id": "xining-bianfa",
@@ -705,7 +1230,15 @@
           "part": "卷十七",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "王安石",
+            "personId": "wang-anshi"
+          }
+        ]
+      }
     },
     {
       "id": "yongzhen-gexin",
@@ -766,7 +1299,35 @@
           "part": "卷236",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "王叔文",
+            "personId": "wang-shu-wen"
+          },
+          {
+            "text": "王伾",
+            "personId": "wang-pi"
+          },
+          {
+            "text": "韦执谊",
+            "personId": "wei-zhi-yi"
+          },
+          {
+            "text": "刘禹锡",
+            "personId": "liu-yu-xi"
+          },
+          {
+            "text": "柳宗元",
+            "personId": "liu-zong-yuan"
+          },
+          {
+            "text": "李纯",
+            "personId": "li-chun"
+          }
+        ]
+      }
     }
   ]
 }

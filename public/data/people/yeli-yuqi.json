@@ -92,7 +92,19 @@
           "part": "卷335·种世衡传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "庞籍",
+            "personId": "pang-ji"
+          },
+          {
+            "text": "种世衡",
+            "personId": "chong-shiheng"
+          }
+        ]
+      }
     },
     {
       "id": "wangsong-lashu",
@@ -120,7 +132,15 @@
           "part": "卷335·种世衡传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "庞籍",
+            "personId": "pang-ji"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -134,5 +154,20 @@
       "part": "卷485·夏国上",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "庞籍",
+      "personId": "pang-ji"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "宋夏战争",
+        "kind": "event",
+        "id": "qingli-songxia-zhanzheng"
+      }
+    ]
+  }
 }

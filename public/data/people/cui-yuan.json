@@ -250,7 +250,21 @@
           "part": "卷二百十九",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "凤翔",
+            "kind": "place",
+            "id": "fengxiang"
+          },
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          }
+        ]
+      }
     },
     {
       "id": "qiyong-dongdu",
@@ -276,7 +290,16 @@
           "part": "卷二百二十一",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "襄阳",
+            "kind": "place",
+            "id": "xiangyang"
+          }
+        ]
+      }
     },
     {
       "id": "huainan-jiedu",
@@ -310,7 +333,16 @@
           "part": "卷二百二十四",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "扬州",
+            "kind": "place",
+            "id": "yangzhou"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -404,5 +436,73 @@
       "part": "卷二百二十四",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "杨国忠",
+      "personId": "yang-guo-zhong"
+    },
+    {
+      "text": "房琯",
+      "personId": "fang-guan"
+    },
+    {
+      "text": "韦见素",
+      "personId": "wei-jian-su"
+    },
+    {
+      "text": "苗晋卿",
+      "personId": "miao-jin-qing"
+    },
+    {
+      "text": "李麟",
+      "personId": "li-lin"
+    },
+    {
+      "text": "李泌",
+      "personId": "li-bi"
+    },
+    {
+      "text": "李光弼",
+      "personId": "li-guang-bi"
+    },
+    {
+      "text": "董晋",
+      "personId": "dong-jin"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "成都",
+        "kind": "place",
+        "id": "chengdu"
+      },
+      {
+        "text": "凤翔",
+        "kind": "place",
+        "id": "fengxiang"
+      },
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      },
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      },
+      {
+        "text": "襄阳",
+        "kind": "place",
+        "id": "xiangyang"
+      },
+      {
+        "text": "扬州",
+        "kind": "place",
+        "id": "yangzhou"
+      }
+    ]
+  }
 }

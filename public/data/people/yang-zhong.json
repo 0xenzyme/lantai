@@ -77,7 +77,15 @@
           "part": "杨忠传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "独孤信",
+            "personId": "dugu-xin"
+          }
+        ]
+      }
     },
     {
       "id": "yang-zhong-anlu",
@@ -106,7 +114,16 @@
           "part": "杨忠传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "晋阳",
+            "kind": "place",
+            "id": "taiyuan"
+          }
+        ]
+      }
     },
     {
       "id": "yang-zhong-xiaozhen",
@@ -130,5 +147,24 @@
       "part": "杨忠传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "独孤信",
+      "personId": "dugu-xin"
+    },
+    {
+      "text": "萧詧",
+      "personId": "xiao-cha"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "晋阳",
+        "kind": "place",
+        "id": "taiyuan"
+      }
+    ]
+  }
 }

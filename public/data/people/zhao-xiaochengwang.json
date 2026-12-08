@@ -193,7 +193,15 @@
           "part": "趙世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "平原君",
+            "personId": "zhao-sheng"
+          }
+        ]
+      }
     },
     {
       "id": "zhaoxiao-changping",
@@ -221,7 +229,15 @@
           "part": "趙世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "平原君",
+            "personId": "zhao-sheng"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -235,5 +251,37 @@
       "part": "卷006",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "赵惠文王",
+      "personId": "zhao-he"
+    },
+    {
+      "text": "平原君",
+      "personId": "zhao-sheng"
+    },
+    {
+      "text": "廉颇",
+      "personId": "lian-po"
+    },
+    {
+      "text": "悼襄王",
+      "personId": "zhao-daoxiangwang"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "长平",
+        "kind": "place",
+        "id": "changping"
+      },
+      {
+        "text": "邯郸",
+        "kind": "place",
+        "id": "handan"
+      }
+    ]
+  }
 }

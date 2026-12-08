@@ -190,7 +190,15 @@
           "part": "赵孟頫传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "程钜夫",
+            "personId": "cheng-jufu"
+          }
+        ]
+      }
     },
     {
       "id": "zhao-mengfu-hanlin",
@@ -229,5 +237,24 @@
       "part": "赵孟頫传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "程钜夫",
+      "personId": "cheng-jufu"
+    },
+    {
+      "text": "杨载",
+      "personId": "yang-zai"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "济南",
+        "kind": "place",
+        "id": "jinan"
+      }
+    ]
+  }
 }

@@ -191,7 +191,16 @@
           "part": "卷098·王敦传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "武昌",
+            "kind": "place",
+            "id": "wuchang"
+          }
+        ]
+      }
     },
     {
       "id": "wangdun-gushu",
@@ -234,5 +243,38 @@
       "part": "王敦传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "王导",
+      "personId": "wang-dao"
+    },
+    {
+      "text": "杜弢",
+      "personId": "du-tao"
+    },
+    {
+      "text": "陶侃",
+      "personId": "tao-kan"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "武昌",
+        "kind": "place",
+        "id": "wuchang"
+      },
+      {
+        "text": "王敦之乱",
+        "kind": "event",
+        "id": "wangdun-zhiluan"
+      },
+      {
+        "text": "东晋",
+        "kind": "era",
+        "id": "eastern-jin"
+      }
+    ]
+  }
 }

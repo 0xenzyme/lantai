@@ -82,7 +82,15 @@
           "part": "卷112·晋纪三十四·元兴元年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "桓玄",
+            "personId": "huan-xuan"
+          }
+        ]
+      }
     },
     {
       "id": "yuanxing2-fengxi",
@@ -122,7 +130,19 @@
           "part": "卷113·晋纪三十五·元兴三年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘裕",
+            "personId": "liu-yu"
+          },
+          {
+            "text": "桓玄",
+            "personId": "huan-xuan"
+          }
+        ]
+      }
     },
     {
       "id": "yuanxing3-chuben",
@@ -142,7 +162,15 @@
           "part": "卷113·晋纪三十五·元兴三年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘裕",
+            "personId": "liu-yu"
+          }
+        ]
+      }
     },
     {
       "id": "yixi3-zu",
@@ -166,5 +194,29 @@
       "part": "卷065·王导传附谧",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "桓玄",
+      "personId": "huan-xuan"
+    },
+    {
+      "text": "刘裕",
+      "personId": "liu-yu"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "东晋",
+        "kind": "era",
+        "id": "eastern-jin"
+      },
+      {
+        "text": "桓玄篡位",
+        "kind": "event",
+        "id": "huanxuan-cuanwei"
+      }
+    ]
+  }
 }

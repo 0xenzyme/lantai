@@ -1,4 +1,126 @@
 {
+  "proseLinks": {
+    "body": [
+      {
+        "text": "宋襄公",
+        "personId": "zi-zifu"
+      },
+      {
+        "text": "泓水之战",
+        "kind": "event",
+        "id": "hongshui-zhizhan"
+      }
+    ],
+    "summary": [
+      {
+        "text": "吴王阖闾",
+        "personId": "ji-guang"
+      },
+      {
+        "text": "越王勾践",
+        "personId": "si-goujian"
+      }
+    ],
+    "listBasis": [
+      {
+        "text": "齐桓公",
+        "personId": "jiang-xiaobai"
+      },
+      {
+        "text": "晋文公",
+        "personId": "ji-chonger"
+      },
+      {
+        "text": "楚庄王",
+        "personId": "mi-lv"
+      },
+      {
+        "text": "秦穆公",
+        "personId": "ying-renhao"
+      },
+      {
+        "text": "宋襄公",
+        "personId": "zi-zifu"
+      }
+    ],
+    "member:jiang-xiaobai": [
+      {
+        "text": "齐桓公",
+        "personId": "jiang-xiaobai"
+      }
+    ],
+    "member:ji-chonger": [
+      {
+        "text": "晋文公",
+        "personId": "ji-chonger"
+      },
+      {
+        "text": "城濮",
+        "kind": "place",
+        "id": "chengpu"
+      }
+    ],
+    "member:mi-lv": [
+      {
+        "text": "楚庄王",
+        "personId": "mi-lv"
+      }
+    ],
+    "member:ying-renhao": [
+      {
+        "text": "秦穆公",
+        "personId": "ying-renhao"
+      }
+    ],
+    "member:zi-zifu": [
+      {
+        "text": "宋襄公",
+        "personId": "zi-zifu"
+      },
+      {
+        "text": "齐桓公",
+        "personId": "jiang-xiaobai"
+      }
+    ],
+    "member:ji-guang": [
+      {
+        "text": "吴王阖闾",
+        "personId": "ji-guang"
+      }
+    ],
+    "member:si-goujian": [
+      {
+        "text": "越王勾践",
+        "personId": "si-goujian"
+      },
+      {
+        "text": "吴王阖闾",
+        "personId": "ji-guang"
+      }
+    ],
+    "history:0": [
+      {
+        "text": "齐桓公",
+        "personId": "jiang-xiaobai"
+      },
+      {
+        "text": "晋文公",
+        "personId": "ji-chonger"
+      },
+      {
+        "text": "秦穆公",
+        "personId": "ying-renhao"
+      },
+      {
+        "text": "宋襄公",
+        "personId": "zi-zifu"
+      },
+      {
+        "text": "楚庄王",
+        "personId": "mi-lv"
+      }
+    ]
+  },
   "id": "chunqiu-wuba",
   "status": "published",
   "name": "春秋五霸",
@@ -177,7 +299,48 @@
       "activePlaces": [
         "linzi"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "齐襄公",
+          "personId": "qi-xianggong"
+        },
+        {
+          "text": "鲍叔牙",
+          "personId": "bao-shuya"
+        },
+        {
+          "text": "公子纠",
+          "personId": "gongzi-jiu"
+        },
+        {
+          "text": "管仲",
+          "personId": "guan-zhong"
+        },
+        {
+          "text": "公孙无知",
+          "personId": "gongsun-wuzhi"
+        },
+        {
+          "text": "楚成王",
+          "personId": "xiong-yun"
+        },
+        {
+          "text": "周襄王",
+          "personId": "ji-zheng"
+        },
+        {
+          "text": "宋襄公",
+          "personId": "zi-zifu"
+        },
+        {
+          "text": "公子无诡",
+          "personId": "gongzi-wugui"
+        }
+      ],
+      "aliases": [
+        "齐桓公"
+      ]
     },
     {
       "id": "ji-chonger",
@@ -205,7 +368,69 @@
       "activePlaces": [
         "luoyang"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "晋献公",
+          "personId": "ji-guizhu"
+        },
+        {
+          "text": "赵衰",
+          "personId": "zhao-shuai"
+        },
+        {
+          "text": "狐偃",
+          "personId": "hu-yan"
+        },
+        {
+          "text": "先轸",
+          "personId": "xian-zhen"
+        },
+        {
+          "text": "骊姬",
+          "personId": "li-ji"
+        },
+        {
+          "text": "申生",
+          "personId": "shen-sheng"
+        },
+        {
+          "text": "晋惠公",
+          "personId": "jin-huigong"
+        },
+        {
+          "text": "曹共公",
+          "personId": "cao-gonggong"
+        },
+        {
+          "text": "楚成王",
+          "personId": "xiong-yun"
+        },
+        {
+          "text": "秦穆公",
+          "personId": "ying-renhao"
+        },
+        {
+          "text": "周襄王",
+          "personId": "ji-zheng"
+        },
+        {
+          "text": "子玉",
+          "personId": "zi-yu"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "城濮",
+            "kind": "place",
+            "id": "chengpu"
+          }
+        ]
+      },
+      "aliases": [
+        "晋文公"
+      ]
     },
     {
       "id": "mi-lv",
@@ -233,7 +458,21 @@
         "luoyang",
         "shangqiu"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "周定王",
+          "personId": "ji-yu"
+        },
+        {
+          "text": "夏征舒",
+          "personId": "xia-zhengshu"
+        }
+      ],
+      "aliases": [
+        "楚庄王",
+        "熊旅"
+      ]
     },
     {
       "id": "ying-renhao",
@@ -260,7 +499,46 @@
       "activePlaces": [
         "fengxiang"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "秦德公",
+          "personId": "qin-degong"
+        },
+        {
+          "text": "百里奚",
+          "personId": "bai-lixi"
+        },
+        {
+          "text": "蹇叔",
+          "personId": "jian-shu"
+        },
+        {
+          "text": "晋惠公",
+          "personId": "jin-huigong"
+        },
+        {
+          "text": "晋文公",
+          "personId": "ji-chonger"
+        },
+        {
+          "text": "由余",
+          "personId": "you-yu"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "韩原之战",
+            "kind": "event",
+            "id": "hanyuan-zhizhan"
+          }
+        ]
+      },
+      "aliases": [
+        "秦穆公",
+        "秦繆公"
+      ]
     },
     {
       "id": "zi-zifu",
@@ -286,7 +564,25 @@
       "activePlaces": [
         "shangqiu"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "宋桓公",
+          "personId": "song-huangong"
+        },
+        {
+          "text": "齐桓公",
+          "personId": "jiang-xiaobai"
+        },
+        {
+          "text": "齐孝公",
+          "personId": "qi-xiaogong"
+        }
+      ],
+      "aliases": [
+        "宋襄公",
+        "子兹父"
+      ]
     }
   ],
   "relatedPeopleRecords": [
@@ -314,7 +610,50 @@
         "suzhou",
         "jiangling"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "吴王僚",
+          "personId": "wu-liao"
+        },
+        {
+          "text": "伍员",
+          "personId": "wu-yuan"
+        },
+        {
+          "text": "专诸",
+          "personId": "zhuan-zhu"
+        },
+        {
+          "text": "伯嚭",
+          "personId": "tai-zai-pi"
+        },
+        {
+          "text": "孙武",
+          "personId": "sun-wu"
+        },
+        {
+          "text": "夫概",
+          "personId": "fu-gai"
+        },
+        {
+          "text": "楚昭王",
+          "personId": "xiong-zhen"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "鸡父之战",
+            "kind": "event",
+            "id": "jifu-zhizhan"
+          }
+        ]
+      },
+      "aliases": [
+        "吴王阖闾",
+        "阖庐"
+      ]
     },
     {
       "id": "si-goujian",
@@ -340,7 +679,33 @@
       "activePlaces": [
         "suzhou"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "吴王阖闾",
+          "personId": "ji-guang"
+        },
+        {
+          "text": "范蠡",
+          "personId": "fan-li"
+        },
+        {
+          "text": "文种",
+          "personId": "wen-zhong"
+        },
+        {
+          "text": "伍员",
+          "personId": "wu-yuan"
+        },
+        {
+          "text": "伯嚭",
+          "personId": "tai-zai-pi"
+        }
+      ],
+      "aliases": [
+        "越王勾践",
+        "句践"
+      ]
     }
   ],
   "resolvedRelations": [
@@ -448,7 +813,33 @@
           "part": "卷039·晉世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "子玉",
+            "personId": "zi-yu"
+          },
+          {
+            "text": "先轸",
+            "personId": "xian-zhen"
+          },
+          {
+            "text": "楚成王",
+            "personId": "xiong-yun"
+          }
+        ],
+        "result": [
+          {
+            "text": "子玉",
+            "personId": "zi-yu"
+          },
+          {
+            "text": "晋文公",
+            "personId": "ji-chonger"
+          }
+        ]
+      }
     },
     {
       "id": "chuzhuang-wending",
@@ -511,7 +902,15 @@
           "part": "定王元年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "楚庄王",
+            "personId": "mi-lv"
+          }
+        ]
+      }
     },
     {
       "id": "hongshui-zhizhan",
@@ -560,7 +959,25 @@
           "part": "卷038·宋微子世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "宋襄公",
+            "personId": "zi-zifu"
+          },
+          {
+            "text": "楚成王",
+            "personId": "xiong-yun"
+          }
+        ],
+        "result": [
+          {
+            "text": "宋襄公",
+            "personId": "zi-zifu"
+          }
+        ]
+      }
     },
     {
       "id": "kuiqiu-zhihui",
@@ -617,7 +1034,19 @@
           "part": "桓公三十五年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "周襄王",
+            "personId": "ji-zheng"
+          },
+          {
+            "text": "齐桓公",
+            "personId": "jiang-xiaobai"
+          }
+        ]
+      }
     }
   ]
 }

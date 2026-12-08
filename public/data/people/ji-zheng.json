@@ -116,7 +116,15 @@
           "part": "卷12",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "齐桓公",
+            "personId": "jiang-xiaobai"
+          }
+        ]
+      }
     },
     {
       "id": "jin-wengong-qinwang",
@@ -130,7 +138,15 @@
           "part": "卷15",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "晋文公",
+            "personId": "ji-chonger"
+          }
+        ]
+      }
     },
     {
       "id": "jiantu-zhimeng",
@@ -178,5 +194,28 @@
       "part": "晉紀",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "齐桓公",
+      "personId": "jiang-xiaobai"
+    },
+    {
+      "text": "晋文公",
+      "personId": "ji-chonger"
+    },
+    {
+      "text": "狐偃",
+      "personId": "hu-yan"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "葵丘之会",
+        "kind": "event",
+        "id": "kuiqiu-zhihui"
+      }
+    ]
+  }
 }

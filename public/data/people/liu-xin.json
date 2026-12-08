@@ -227,7 +227,15 @@
           "part": "卷011·哀帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "丁姬",
+            "personId": "ding-taihou"
+          }
+        ]
+      }
     },
     {
       "id": "jiwei",
@@ -242,7 +250,15 @@
           "part": "卷011·哀帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "丁姬",
+            "personId": "ding-taihou"
+          }
+        ]
+      }
     },
     {
       "id": "xiandian",
@@ -272,7 +288,15 @@
           "part": "卷093·佞幸传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "董贤",
+            "personId": "dong-xian"
+          }
+        ]
+      }
     },
     {
       "id": "aidi-beng",
@@ -287,7 +311,23 @@
           "part": "卷011·哀帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王莽",
+            "personId": "wang-mang"
+          },
+          {
+            "text": "董贤",
+            "personId": "dong-xian"
+          },
+          {
+            "text": "刘衎",
+            "personId": "liu-kan"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -300,6 +340,28 @@
       "work": "汉书",
       "part": "卷093·佞幸传",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "丁姬",
+      "personId": "ding-taihou"
+    },
+    {
+      "text": "傅太后",
+      "personId": "fu-taihou"
+    },
+    {
+      "text": "董贤",
+      "personId": "dong-xian"
+    },
+    {
+      "text": "王莽",
+      "personId": "wang-mang"
+    },
+    {
+      "text": "刘衎",
+      "personId": "liu-kan"
     }
   ]
 }

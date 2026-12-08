@@ -327,7 +327,16 @@
           "part": "卷一百九十五·列传第八十三·王守仁",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "南昌",
+            "kind": "place",
+            "id": "nanchang"
+          }
+        ]
+      }
     },
     {
       "id": "zongdu-liangguang",
@@ -360,5 +369,33 @@
       "part": "卷二百八十三·列传第一百七十一·儒林二",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "娄谅",
+      "personId": "lou-liang"
+    },
+    {
+      "text": "刘瑾",
+      "personId": "liu-jin"
+    },
+    {
+      "text": "桂萼",
+      "personId": "gui-e"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "山海关",
+        "kind": "place",
+        "id": "shanhaiguan"
+      },
+      {
+        "text": "南昌",
+        "kind": "place",
+        "id": "nanchang"
+      }
+    ]
+  }
 }

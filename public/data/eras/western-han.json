@@ -1,4 +1,22 @@
 {
+  "proseLinks": {
+    "summary": [
+      {
+        "text": "刘邦",
+        "personId": "liu-bang"
+      },
+      {
+        "text": "王莽",
+        "personId": "wang-mang"
+      }
+    ],
+    "body": [
+      {
+        "text": "王莽",
+        "personId": "wang-mang"
+      }
+    ]
+  },
   "id": "western-han",
   "name": "西汉",
   "from": -202,
@@ -296,7 +314,30 @@
           "part": "高帝纪下",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "项羽",
+            "personId": "xiang-yu"
+          },
+          {
+            "text": "刘邦",
+            "personId": "liu-bang"
+          },
+          {
+            "text": "垓下",
+            "kind": "place",
+            "id": "gaixia"
+          }
+        ],
+        "result": [
+          {
+            "text": "项羽",
+            "personId": "xiang-yu"
+          }
+        ]
+      }
     },
     {
       "id": "han-jian-guo",
@@ -335,7 +376,28 @@
           "part": "高帝纪下",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "垓下之战",
+            "kind": "event",
+            "id": "gaixia-zhizhan"
+          },
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          }
+        ],
+        "result": [
+          {
+            "text": "西汉",
+            "kind": "era",
+            "id": "western-han"
+          }
+        ]
+      }
     },
     {
       "id": "qiguo-zhi-luan",
@@ -389,7 +451,23 @@
           "part": "景帝纪、荆燕吴传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "刘濞",
+            "personId": "liu-pi"
+          },
+          {
+            "text": "晁错",
+            "personId": "chao-cuo"
+          },
+          {
+            "text": "周亚夫",
+            "personId": "zhou-yafu"
+          }
+        ]
+      }
     },
     {
       "id": "zhangqian-tong-xiyu",
@@ -449,7 +527,21 @@
           "part": "卷018",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "张骞",
+            "personId": "zhang-qian"
+          }
+        ],
+        "result": [
+          {
+            "text": "张骞",
+            "personId": "zhang-qian"
+          }
+        ]
+      }
     },
     {
       "id": "bachu-baijia",
@@ -500,7 +592,19 @@
           "part": "卷五六 董仲舒傳",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "董仲舒",
+            "personId": "dong-zhongshu"
+          },
+          {
+            "text": "公孙弘",
+            "personId": "gongsun-hong"
+          }
+        ]
+      }
     }
   ],
   "collections": [
@@ -520,6 +624,18 @@
   ],
   "collectionRecords": [
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "张骞",
+            "personId": "zhang-qian"
+          },
+          {
+            "text": "甘英",
+            "personId": "gan-ying"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "chushi-xiyu",
       "name": "出使西域",
@@ -747,6 +863,31 @@
       ]
     },
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "萧何",
+            "personId": "xiao-he"
+          },
+          {
+            "text": "夏侯婴",
+            "personId": "xiahou-ying"
+          },
+          {
+            "text": "刘邦",
+            "personId": "liu-bang"
+          },
+          {
+            "text": "灌婴",
+            "personId": "guan-ying"
+          },
+          {
+            "text": "秦朝",
+            "kind": "era",
+            "id": "qin"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "fengpei-jituan",
       "name": "丰沛集团",
@@ -811,6 +952,18 @@
       "featuredMembers": []
     },
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "秦始皇",
+            "personId": "ying-zheng"
+          },
+          {
+            "text": "汉武帝",
+            "personId": "liu-che"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "gaige-huangdi",
       "name": "改革中的皇帝",
@@ -850,6 +1003,31 @@
       "featuredMembers": []
     },
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "刘邦",
+            "personId": "liu-bang"
+          },
+          {
+            "text": "萧何",
+            "personId": "xiao-he"
+          },
+          {
+            "text": "张良",
+            "personId": "zhang-liang"
+          },
+          {
+            "text": "韩信",
+            "personId": "han-xin"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "han-chu-san-jie",
       "name": "汉初三杰",
@@ -998,6 +1176,14 @@
       ]
     },
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "金城公主",
+            "personId": "jincheng-gongzhu"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "heqin-gongzhu",
       "name": "和亲公主",
@@ -1031,6 +1217,18 @@
       "featuredMembers": []
     },
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "杨坚",
+            "personId": "yang-jian"
+          },
+          {
+            "text": "赵匡胤",
+            "personId": "zhao-kuangyin"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "kai-guo-huang-di",
       "name": "开国皇帝",
@@ -1264,6 +1462,34 @@
       ]
     },
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "霍光",
+            "personId": "huo-guang"
+          },
+          {
+            "text": "诸葛亮",
+            "personId": "zhuge-liang"
+          },
+          {
+            "text": "司马懿",
+            "personId": "sima-yi"
+          },
+          {
+            "text": "张居正",
+            "personId": "zhang-juzheng"
+          },
+          {
+            "text": "多尔衮",
+            "personId": "duo-er-gun"
+          },
+          {
+            "text": "鳌拜",
+            "personId": "ao-bai"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "lidai-fuzheng-dachen",
       "name": "历代辅政大臣",
@@ -1400,6 +1626,22 @@
       ]
     },
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "班婕妤",
+            "personId": "ban-jieyu"
+          },
+          {
+            "text": "蔡文姬",
+            "personId": "cai-wenji"
+          },
+          {
+            "text": "李清照",
+            "personId": "li-qingzhao"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "lidai-nvshiren",
       "name": "历代女诗人",
@@ -1476,6 +1718,18 @@
       "featuredMembers": []
     },
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "吕雉",
+            "personId": "lv-zhi"
+          },
+          {
+            "text": "慈禧",
+            "personId": "ci-xi"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "linchao-taihou",
       "name": "临朝太后",
@@ -1523,6 +1777,14 @@
       "featuredMembers": []
     },
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "汉宣帝",
+            "personId": "liu-xun"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "qilinge-shiyi-gongchen",
       "name": "麒麟阁十一功臣",
@@ -1595,6 +1857,18 @@
       "featuredMembers": []
     },
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "贾谊",
+            "personId": "jia-yi"
+          },
+          {
+            "text": "晁错",
+            "personId": "chao-cuo"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "wenjing-zhizhi",
       "name": "文景之治",
@@ -1640,6 +1914,27 @@
       "featuredMembers": []
     },
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "卫青",
+            "personId": "wei-qing"
+          },
+          {
+            "text": "霍去病",
+            "personId": "huo-qubing"
+          },
+          {
+            "text": "李广",
+            "personId": "li-guang"
+          },
+          {
+            "text": "漠北之战",
+            "kind": "event",
+            "id": "mobei-zhizhan"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "xi-han-ming-jiang",
       "name": "西汉名将",

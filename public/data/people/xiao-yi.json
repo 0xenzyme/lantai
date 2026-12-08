@@ -193,7 +193,16 @@
           "part": "元帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "江陵",
+            "kind": "place",
+            "id": "jiangling"
+          }
+        ]
+      }
     },
     {
       "id": "xiao-yi-cheng-sheng-dengji",
@@ -208,7 +217,16 @@
           "part": "元帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "江陵",
+            "kind": "place",
+            "id": "jiangling"
+          }
+        ]
+      }
     },
     {
       "id": "xiao-yi-ping-houjing",
@@ -222,7 +240,24 @@
           "part": "元帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王僧辩",
+            "personId": "wang-sengbian"
+          },
+          {
+            "text": "侯景",
+            "personId": "hou-jing"
+          },
+          {
+            "text": "江陵",
+            "kind": "place",
+            "id": "jiangling"
+          }
+        ]
+      }
     },
     {
       "id": "xiao-yi-ke-xiangzhou",
@@ -237,7 +272,15 @@
           "part": "元帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王僧辩",
+            "personId": "wang-sengbian"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -246,5 +289,45 @@
       "part": "元帝纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "侯景",
+      "personId": "hou-jing"
+    },
+    {
+      "text": "王僧辩",
+      "personId": "wang-sengbian"
+    },
+    {
+      "text": "武陵王纪",
+      "personId": "xiao-ji"
+    },
+    {
+      "text": "简文帝",
+      "personId": "xiao-gang"
+    },
+    {
+      "text": "于谨",
+      "personId": "yu-jin-sijing"
+    },
+    {
+      "text": "萧詧",
+      "personId": "xiao-cha"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "江陵",
+        "kind": "place",
+        "id": "jiangling"
+      },
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      }
+    ]
+  }
 }

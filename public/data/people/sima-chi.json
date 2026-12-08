@@ -175,7 +175,24 @@
           "part": "卷087·晋纪九·永嘉五年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "司马越",
+            "personId": "sima-yue-donghai"
+          },
+          {
+            "text": "刘曜",
+            "personId": "liu-yao"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      }
     },
     {
       "id": "sima-chi-death",
@@ -195,7 +212,15 @@
           "part": "卷088·晋纪十·建兴元年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘聪",
+            "personId": "liu-cong"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -224,5 +249,42 @@
       "part": "卷088·晋纪十",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "东海王司马越",
+      "personId": "sima-yue-donghai"
+    },
+    {
+      "text": "刘曜",
+      "personId": "liu-yao"
+    },
+    {
+      "text": "王弥",
+      "personId": "wang-mi"
+    },
+    {
+      "text": "刘聪",
+      "personId": "liu-cong"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      },
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      },
+      {
+        "text": "西晋",
+        "kind": "era",
+        "id": "western-jin"
+      }
+    ]
+  }
 }

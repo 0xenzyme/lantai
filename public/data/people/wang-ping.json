@@ -148,7 +148,15 @@
           "part": "蜀书·黄李吕马王张传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "张郃",
+            "personId": "zhang-he"
+          }
+        ]
+      }
     },
     {
       "id": "jianxing-9-qishan",
@@ -163,7 +171,19 @@
           "part": "蜀书·黄李吕马王张传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "诸葛亮",
+            "personId": "zhuge-liang"
+          },
+          {
+            "text": "张郃",
+            "personId": "zhang-he"
+          }
+        ]
+      }
     },
     {
       "id": "yanan-ping-luan",
@@ -183,7 +203,15 @@
           "part": "蜀书·魏延传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "魏延",
+            "personId": "wei-yan"
+          }
+        ]
+      }
     },
     {
       "id": "xingshi-zhizhan",
@@ -202,7 +230,24 @@
           "part": "蜀书·后主传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "曹爽",
+            "personId": "cao-shuang"
+          },
+          {
+            "text": "费祎",
+            "personId": "fei-yi"
+          },
+          {
+            "text": "成都",
+            "kind": "place",
+            "id": "chengdu"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -226,5 +271,44 @@
       "part": "蜀书·蒋琬费祎姜维传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "刘备",
+      "personId": "liu-bei"
+    },
+    {
+      "text": "张郃",
+      "personId": "zhang-he"
+    },
+    {
+      "text": "诸葛亮",
+      "personId": "zhuge-liang"
+    },
+    {
+      "text": "魏延",
+      "personId": "wei-yan"
+    },
+    {
+      "text": "蒋琬",
+      "personId": "jiang-wan"
+    },
+    {
+      "text": "曹爽",
+      "personId": "cao-shuang"
+    },
+    {
+      "text": "费祎",
+      "personId": "fei-yi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "成都",
+        "kind": "place",
+        "id": "chengdu"
+      }
+    ]
+  }
 }

@@ -63,7 +63,15 @@
           "part": "卷23·苏绰传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "宇文泰",
+            "personId": "yuwen-tai"
+          }
+        ]
+      }
     }
   ],
   "experiences": [
@@ -114,5 +122,20 @@
       "part": "苏绰传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "宇文泰",
+      "personId": "yuwen-tai"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "潼关",
+        "kind": "place",
+        "id": "tongguan"
+      }
+    ]
+  }
 }

@@ -1,0 +1,149 @@
+/* ---------- 空间形势图（等距投影示意） ---------- */
+
+.lt-place-map-section {
+  overflow: hidden;
+}
+
+.lt-place-map {
+  margin: 16px 0 0;
+}
+
+.lt-place-map-frame {
+  overflow: hidden;
+  border: 1px solid var(--lt-border-subtle);
+  border-radius: 10px;
+  background: linear-gradient(160deg, var(--lt-surface), var(--lt-paper));
+}
+
+.lt-place-map-frame svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.lt-place-map-grid {
+  stroke: var(--lt-border-subtle);
+  stroke-width: 0.75;
+  stroke-dasharray: 3 4;
+}
+
+.lt-place-map-land {
+  fill: rgb(185 154 112 / 14%);
+  stroke: var(--lt-border);
+  stroke-width: 1.4;
+  stroke-linejoin: round;
+}
+
+.lt-place-map-grid-label {
+  fill: var(--lt-ink-secondary);
+  font-family: var(--font-sans);
+  font-size: 10px;
+}
+
+.lt-place-map-dot {
+  stroke: var(--lt-surface);
+  stroke-width: 1.2;
+}
+
+.lt-place-map-dot.is-current {
+  fill: #963b28;
+}
+
+.lt-place-map-current-ring {
+  fill: none;
+  stroke: #963b28;
+  stroke-width: 2;
+  stroke-dasharray: 2 2;
+  opacity: 0.85;
+}
+
+.lt-place-map-name {
+  fill: var(--lt-ink);
+  font-family: var(--font-sans);
+  font-size: 11px;
+  paint-order: stroke;
+  stroke: rgb(245 235 218 / 90%);
+  stroke-width: 3px;
+}
+
+.lt-place-map-name.is-current {
+  fill: #963b28;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.lt-place-map-frame a:focus-visible {
+  outline: 2px solid var(--lt-focus);
+  outline-offset: 1px;
+}
+
+.lt-place-map figcaption {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px 16px;
+  margin-top: 10px;
+}
+
+.lt-place-map-legend {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.lt-place-map-legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--lt-ink-secondary);
+  font-size: 12px;
+}
+
+.lt-place-map-legend-item i {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.lt-place-map-note {
+  color: var(--lt-ink-secondary);
+  font-size: 12px;
+}
+
+.lt-place-nearby {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 14px;
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid var(--lt-border-subtle);
+}
+
+.lt-place-nearby-label {
+  color: var(--lt-ink-secondary);
+  font-size: 13px;
+}
+
+.lt-place-nearby a {
+  display: inline-flex;
+  min-height: 36px;
+  align-items: center;
+  gap: 6px;
+  color: var(--lt-link);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.lt-place-nearby a .lt-data {
+  color: var(--lt-ink-secondary);
+  font-weight: 400;
+}
+
+@media (max-width: 720px) {
+  .lt-place-map figcaption {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

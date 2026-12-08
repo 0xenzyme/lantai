@@ -73,7 +73,19 @@
           "part": "吴书·吴主五子传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "孙权",
+            "personId": "sun-quan"
+          },
+          {
+            "text": "孙和",
+            "personId": "sun-he"
+          }
+        ]
+      }
     },
     {
       "id": "chifu",
@@ -96,6 +108,16 @@
       "work": "三国志",
       "part": "吴书·吴主五子传",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "孙和",
+      "personId": "sun-he"
+    },
+    {
+      "text": "孙权",
+      "personId": "sun-quan"
     }
   ]
 }

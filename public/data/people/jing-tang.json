@@ -183,7 +183,16 @@
           "part": "卷三百九十四·列传第一百五十三·京镗",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "成都",
+            "kind": "place",
+            "id": "chengdu"
+          }
+        ]
+      }
     },
     {
       "id": "zhizheng-1194",
@@ -225,7 +234,15 @@
           "part": "卷一百五十一至一百五十六",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "韩侂胄",
+            "personId": "han-tuozhou"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -259,5 +276,33 @@
       "part": "卷一百五十一至一百五十六",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "周必大",
+      "personId": "zhou-bida"
+    },
+    {
+      "text": "赵汝愚",
+      "personId": "zhao-ruyu"
+    },
+    {
+      "text": "韩侂胄",
+      "personId": "han-tuozhou"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "汴京",
+        "kind": "place",
+        "id": "kaifeng"
+      },
+      {
+        "text": "成都",
+        "kind": "place",
+        "id": "chengdu"
+      }
+    ]
+  }
 }

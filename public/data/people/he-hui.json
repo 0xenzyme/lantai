@@ -102,7 +102,15 @@
           "part": "卷114·周书·世宗纪一",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "樊爱能",
+            "personId": "fan-aineng"
+          }
+        ]
+      }
     },
     {
       "id": "fu-zhu",
@@ -122,7 +130,19 @@
           "part": "卷12·周本纪第二·世宗",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "樊爱能",
+            "personId": "fan-aineng"
+          },
+          {
+            "text": "周世宗",
+            "personId": "chai-rong"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -145,6 +165,20 @@
       "work": "资治通鉴",
       "part": "卷291·后周纪二·显德元年",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "刘崇",
+      "personId": "liu-chong"
+    },
+    {
+      "text": "周世宗",
+      "personId": "chai-rong"
+    },
+    {
+      "text": "樊爱能",
+      "personId": "fan-aineng"
     }
   ]
 }

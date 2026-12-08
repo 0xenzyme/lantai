@@ -162,7 +162,15 @@
           "part": "卷47·班梁列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "窦固",
+            "personId": "dou-gu"
+          }
+        ]
+      }
     },
     {
       "id": "gu-mo-shicheng",
@@ -222,7 +230,20 @@
           "part": "卷47·班梁列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "班昭",
+            "personId": "ban-zhao"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -231,5 +252,28 @@
       "part": "卷47·班梁列传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "班固",
+      "personId": "ban-gu"
+    },
+    {
+      "text": "窦固",
+      "personId": "dou-gu"
+    },
+    {
+      "text": "班昭",
+      "personId": "ban-zhao"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

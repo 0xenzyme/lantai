@@ -162,7 +162,15 @@
           "part": "卷1上·光武帝纪第一上",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘盆子",
+            "personId": "liu-penzi"
+          }
+        ]
+      }
     },
     {
       "id": "gong-ru-changan",
@@ -182,7 +190,16 @@
           "part": "卷1上·光武帝纪第一上",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          }
+        ]
+      }
     },
     {
       "id": "yiyang-xiangzhu",
@@ -207,7 +224,15 @@
           "part": "卷41·汉纪三十三",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "冯异",
+            "personId": "feng-yi"
+          }
+        ]
+      }
     },
     {
       "id": "luoyang-fuzhu",
@@ -223,7 +248,16 @@
           "part": "卷11 刘玄刘盆子列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -252,5 +286,29 @@
       "part": "卷41·汉纪三十三",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "刘盆子",
+      "personId": "liu-penzi"
+    },
+    {
+      "text": "冯异",
+      "personId": "feng-yi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      },
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      }
+    ]
+  }
 }

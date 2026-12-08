@@ -115,7 +115,15 @@
           "part": "蜀书·邓张宗杨传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "马忠",
+            "personId": "ma-zhong"
+          }
+        ]
+      }
     },
     {
       "id": "yanzhi-didao",
@@ -147,7 +155,19 @@
           "part": "蜀书·邓张宗杨传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "姜维",
+            "personId": "jiang-wei"
+          },
+          {
+            "text": "钟会",
+            "personId": "zhong-hui"
+          }
+        ]
+      }
     },
     {
       "id": "chengdu-luan-si",
@@ -163,7 +183,20 @@
           "part": "蜀书·邓张宗杨传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "钟会",
+            "personId": "zhong-hui"
+          },
+          {
+            "text": "成都",
+            "kind": "place",
+            "id": "chengdu"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -172,5 +205,38 @@
       "part": "蜀书·邓张宗杨传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "马忠",
+      "personId": "ma-zhong"
+    },
+    {
+      "text": "诸葛亮",
+      "personId": "zhuge-liang"
+    },
+    {
+      "text": "姜维",
+      "personId": "jiang-wei"
+    },
+    {
+      "text": "钟会",
+      "personId": "zhong-hui"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "剑阁",
+        "kind": "place",
+        "id": "jiange"
+      },
+      {
+        "text": "成都",
+        "kind": "place",
+        "id": "chengdu",
+        "occurrence": 1
+      }
+    ]
+  }
 }

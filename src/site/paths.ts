@@ -1,6 +1,6 @@
 import type { ReadingPathDetail, ReadingPathStep, ReadingPathStepTarget, ReadingPathSummary } from '../types';
 import { pageBanner } from './banner';
-import { sectionHeading, sourceList, studyBookmarkButton } from './components';
+import { linkedParagraphs, linkedProse, sectionHeading, sourceList, studyBookmarkButton } from './components';
 import { loadPath, type SiteLibrary } from './data';
 import {
   directoryUrl,
@@ -50,7 +50,7 @@ function pathDirectoryCard(path: ReadingPathSummary, view: string): string {
     </div>
     <p class="lt-path-card-question">${escapeHtml(path.question)}</p>
     <h3><a href="${href}" data-site-link>${escapeHtml(path.title)}</a></h3>
-    <p class="lt-card-summary">${escapeHtml(path.summary)}</p>
+    <p class="lt-card-summary">${linkedProse(path, 'summary', path.summary)}</p>
     <footer class="lt-directory-card-footer lt-path-card-footer">
       <a href="${href}" data-site-link>开始导读 ${icon('arrow-right')}</a>
     </footer>
@@ -106,7 +106,7 @@ export function pathsDirectory(library: SiteLibrary, search: string): string {
 
   return `<main class="lt-page lt-directory-page lt-paths-directory-page" id="main-content" tabindex="-1">
     ${pageBanner({
-      image: 'events',
+      image: 'paths',
       title: '问题切片导读',
       subtitle: '以一个具体的历史问题切入，沿着 3 至 5 个相互勾连的节点串联列传、纪事、共时切片与制度脉络。',
       breadcrumb: `<p class="lt-page-banner-breadcrumb"><a href="/" data-site-link>兰台</a> / 问题切片</p>`,
@@ -127,7 +127,7 @@ export function pathsDirectory(library: SiteLibrary, search: string): string {
       </select></label>
       <a href="/paths" data-site-link>重置</a>
     </div>
-    ${emptyState || `<div class="lt-paths-grid ${state.view === 'list' ? 'is-list' : ''}">${pageItems.map((path) => pathDirectoryCard(path, state.view)).join('')}</div>`}
+    ${emptyState || `<h2 class="sr-only">检索结果</h2><div class="lt-paths-grid ${state.view === 'list' ? 'is-list' : ''}">${pageItems.map((path) => pathDirectoryCard(path, state.view)).join('')}</div>`}
     ${pagination('/paths', state, filtered.length, perPage)}
   </main>`;
 }
@@ -169,7 +169,7 @@ function stepTargetLink(target: ReadingPathStepTarget): string {
   return `<a class="lt-button lt-path-step-target" href="${href}" data-site-link aria-label="${escapeHtml(`${kindLabel}：${target.label}`)}"><span>${label}</span>${icon('arrow-right')}</a>`;
 }
 
-function renderPathStep(step: ReadingPathStep): string {
+function renderPathStep(step: ReadingPathStep, path: ReadingPathDetail): string {
   const quoteHtml = step.quote
     ? `<blockquote class="lt-path-quote"><p>${escapeHtml(step.quote)}</p>${step.quoteSource ? `<cite>${escapeHtml(step.quoteSource)}</cite>` : ''}</blockquote>`
     : '';
@@ -180,7 +180,7 @@ function renderPathStep(step: ReadingPathStep): string {
     </div>
     <div class="lt-path-step-body">
       <h3>${escapeHtml(step.title)}</h3>
-      <p class="lt-path-step-summary">${escapeHtml(step.summary)}</p>
+      <p class="lt-path-step-summary">${linkedProse(path, `step:${step.order}`, step.summary)}</p>
       ${quoteHtml}
       <div class="lt-path-step-actions">
         ${stepTargetLink(step.target)}
@@ -193,7 +193,7 @@ export function renderPathDetail(path: ReadingPathDetail, _library: SiteLibrary)
   const steps = path.steps.slice().sort((left, right) => left.order - right.order);
   const tags = (path.tags ?? []).map((tag) => `<span class="lt-tag">${escapeHtml(tag)}</span>`).join('');
   const hero = pageBanner({
-    image: 'events',
+    image: 'paths',
     title: path.title,
     subtitle: path.question,
     breadcrumb: `<div class="lt-detail-breadcrumb"><a class="lt-detail-return" href="/paths" data-return-fallback="/paths">← 返回问题切片</a><nav aria-label="面包屑"><ol><li><a href="/" data-site-link>首页</a></li><li><a href="/paths" data-site-link>问题切片</a></li><li aria-current="page">${escapeHtml(path.title)}</li></ol></nav></div>`,
@@ -221,8 +221,10 @@ export function renderPathDetail(path: ReadingPathDetail, _library: SiteLibrary)
 
   const overviewSection = `<section class="lt-section lt-detail-card lt-path-overview-section" aria-labelledby="path-overview-title">
     ${sectionHeading('导读概览', { id: 'path-overview-title' })}
-    <p class="lt-prose lt-path-lead">${escapeHtml(path.summary)}</p>
-    ${bodyParagraphs.map((paragraph) => `<p class="lt-prose">${escapeHtml(paragraph)}</p>`).join('')}
+    <p class="lt-prose lt-path-lead">${linkedProse(path, 'summary', path.summary)}</p>
+    ${linkedParagraphs(bodyParagraphs, path.proseLinks?.body)
+      .map((paragraph) => `<p class="lt-prose">${paragraph}</p>`)
+      .join('')}
   </section>`;
 
   const tocSection = steps.length
@@ -244,7 +246,7 @@ export function renderPathDetail(path: ReadingPathDetail, _library: SiteLibrary)
 
   const stepsSection = `<section class="lt-section lt-path-steps-section" aria-labelledby="path-steps-title">
     ${sectionHeading('分步精读', { id: 'path-steps-title' })}
-    <ol class="lt-path-steps">${steps.map(renderPathStep).join('')}</ol>
+    <ol class="lt-path-steps">${steps.map((step) => renderPathStep(step, path)).join('')}</ol>
   </section>`;
 
   const nextSection = path.next?.length

@@ -75,7 +75,15 @@
           "part": "卷一百二十九·河渠志",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "陈子龙",
+            "personId": "chen-zilong"
+          }
+        ]
+      }
     },
     {
       "id": "yapian-zhanzheng",
@@ -148,7 +156,31 @@
           "note": "畫諾於靜海寺，是為白門條約",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "林则徐",
+            "personId": "lin-zexu"
+          },
+          {
+            "text": "关天培",
+            "personId": "guan-tianpei"
+          },
+          {
+            "text": "白门条约",
+            "kind": "event",
+            "id": "baimen-heyue"
+          }
+        ],
+        "result": [
+          {
+            "text": "白门条约",
+            "kind": "event",
+            "id": "baimen-heyue"
+          }
+        ]
+      }
     },
     {
       "id": "jiangnan-zhizaoju",
@@ -199,7 +231,36 @@
           "note": "江蘇亦創立機器局。同治四年，江蘇巡撫李鴻章疏言，統軍在江南剿賊，習見西洋火器之精，乃棄習用之抬槍、鳥槍，而改為洋槍隊",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "曾国藩",
+            "personId": "zeng-guofan"
+          },
+          {
+            "text": "李鸿章",
+            "personId": "li-hongzhang"
+          },
+          {
+            "text": "上海",
+            "kind": "place",
+            "id": "shanghai"
+          },
+          {
+            "text": "天津",
+            "kind": "place",
+            "id": "tianjin"
+          }
+        ],
+        "result": [
+          {
+            "text": "上海",
+            "kind": "place",
+            "id": "shanghai"
+          }
+        ]
+      }
     },
     {
       "id": "gongchandang-chengli",
@@ -245,7 +306,16 @@
           "part": "中国共产党成立相关章节",
           "kind": "modern"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "上海",
+            "kind": "place",
+            "id": "shanghai"
+          }
+        ]
+      }
     },
     {
       "id": "siershi-zhengbian",
@@ -289,7 +359,23 @@
           "part": "四一二政变相关章节",
           "kind": "modern"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "上海",
+            "kind": "place",
+            "id": "shanghai"
+          }
+        ],
+        "result": [
+          {
+            "text": "上海",
+            "kind": "place",
+            "id": "shanghai"
+          }
+        ]
+      }
     },
     {
       "id": "kangri-zhanzheng",
@@ -395,7 +481,23 @@
           "part": "淞沪会战相关章节",
           "kind": "modern"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "上海",
+            "kind": "place",
+            "id": "shanghai"
+          }
+        ],
+        "result": [
+          {
+            "text": "上海",
+            "kind": "place",
+            "id": "shanghai"
+          }
+        ]
+      }
     },
     {
       "id": "dujiang-zhanyi",
@@ -449,7 +551,28 @@
           "part": "渡江战役相关章节",
           "kind": "modern"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "上海",
+            "kind": "place",
+            "id": "shanghai"
+          },
+          {
+            "text": "民国",
+            "kind": "era",
+            "id": "minguo"
+          }
+        ],
+        "result": [
+          {
+            "text": "民国",
+            "kind": "era",
+            "id": "minguo"
+          }
+        ]
+      }
     }
   ],
   "people": [
@@ -484,6 +607,12 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "ming"
+      ],
+      "aliases": [
+        "子升"
+      ],
       "roles": [
         "active",
         "origin"
@@ -523,6 +652,9 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "ming"
+      ],
       "roles": [
         "active"
       ]
@@ -560,6 +692,9 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "ming"
+      ],
       "roles": [
         "active"
       ]
@@ -598,6 +733,9 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "ming"
+      ],
       "roles": [
         "active",
         "origin"
@@ -636,6 +774,10 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "ming",
+        "qing"
+      ],
       "roles": [
         "event"
       ],
@@ -666,6 +808,14 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "qing"
+      ],
+      "aliases": [
+        "旻宁",
+        "清宣宗",
+        "道光"
+      ],
       "roles": [
         "event",
         "experience"
@@ -697,6 +847,9 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "qing"
+      ],
       "roles": [
         "event"
       ],
@@ -732,6 +885,9 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "qing"
+      ],
       "roles": [
         "event"
       ],
@@ -760,6 +916,9 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "qing"
+      ],
       "roles": [
         "active"
       ]
@@ -794,6 +953,10 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "qing",
+        "minguo"
+      ],
       "roles": [
         "active"
       ]
@@ -829,6 +992,9 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "qing"
+      ],
       "roles": [
         "event",
         "active"
@@ -868,6 +1034,9 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "qing"
+      ],
       "roles": [
         "event"
       ],
@@ -893,6 +1062,9 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "qing"
+      ],
       "roles": [
         "active"
       ]
@@ -921,6 +1093,13 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "qing"
+      ],
+      "aliases": [
+        "壬叔",
+        "秋纫"
+      ],
       "roles": [
         "active"
       ]
@@ -949,6 +1128,12 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "qing"
+      ],
+      "aliases": [
+        "雪村"
+      ],
       "roles": [
         "active"
       ]
@@ -974,6 +1159,9 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "minguo"
+      ],
       "roles": [
         "active"
       ]
@@ -984,6 +1172,14 @@
   ],
   "collectionRecords": [
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "王祯",
+            "personId": "wang-zhen"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "gudai-nongxuejia",
       "name": "古代农学家",

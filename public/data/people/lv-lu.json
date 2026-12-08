@@ -167,7 +167,19 @@
           "part": "卷013",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "吕产",
+            "personId": "lv-chan"
+          },
+          {
+            "text": "陈平",
+            "personId": "chen-ping"
+          }
+        ]
+      }
     },
     {
       "id": "shang-jiang-jun-beijun",
@@ -186,7 +198,15 @@
           "part": "卷013",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "吕产",
+            "personId": "lv-chan"
+          }
+        ]
+      }
     },
     {
       "id": "zhulv-zhiluan",
@@ -200,7 +220,19 @@
           "part": "卷009·吕太后本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "吕产",
+            "personId": "lv-chan"
+          },
+          {
+            "text": "周勃",
+            "personId": "zhou-bo"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -244,5 +276,40 @@
       "part": "卷013",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "吕产",
+      "personId": "lv-chan"
+    },
+    {
+      "text": "刘襄",
+      "personId": "liu-xiang-qi"
+    },
+    {
+      "text": "灌婴",
+      "personId": "guan-ying"
+    },
+    {
+      "text": "周勃",
+      "personId": "zhou-bo"
+    },
+    {
+      "text": "朱虚侯",
+      "personId": "liu-zhang-chengyang"
+    },
+    {
+      "text": "陈平",
+      "personId": "chen-ping"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "荥阳",
+        "kind": "place",
+        "id": "xingyang"
+      }
+    ]
+  }
 }

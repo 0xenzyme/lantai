@@ -197,7 +197,16 @@
           "part": "卷13·隗嚣传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "敦煌",
+            "kind": "place",
+            "id": "dunhuang"
+          }
+        ]
+      }
     },
     {
       "id": "ben-gui-tianshui",
@@ -228,7 +237,15 @@
           "part": "卷13·隗嚣传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "邓禹",
+            "personId": "deng-yu"
+          }
+        ]
+      }
     },
     {
       "id": "longdi-juehan",
@@ -243,7 +260,23 @@
           "part": "卷13·隗嚣传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "耿弇",
+            "personId": "geng-yan"
+          },
+          {
+            "text": "冯异",
+            "personId": "feng-yi"
+          },
+          {
+            "text": "祭遵",
+            "personId": "jia-zun"
+          }
+        ]
+      }
     },
     {
       "id": "kun-shou-jizhong",
@@ -284,5 +317,49 @@
       "part": "卷42",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "邓禹",
+      "personId": "deng-yu"
+    },
+    {
+      "text": "冯异",
+      "personId": "feng-yi"
+    },
+    {
+      "text": "公孙述",
+      "personId": "gongsun-shu"
+    },
+    {
+      "text": "耿弇",
+      "personId": "geng-yan"
+    },
+    {
+      "text": "祭遵",
+      "personId": "jia-zun"
+    },
+    {
+      "text": "吴汉",
+      "personId": "wu-han"
+    },
+    {
+      "text": "岑彭",
+      "personId": "cen-peng"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "敦煌",
+        "kind": "place",
+        "id": "dunhuang"
+      },
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      }
+    ]
+  }
 }

@@ -320,7 +320,19 @@
           "part": "郭子仪传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "安禄山",
+            "personId": "an-lu-shan"
+          },
+          {
+            "text": "李光弼",
+            "personId": "li-guang-bi"
+          }
+        ]
+      }
     },
     {
       "id": "xiangjisi-zhizhan",
@@ -334,7 +346,20 @@
           "part": "郭子仪传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "安庆绪",
+            "personId": "an-qing-xu"
+          },
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          }
+        ]
+      }
     },
     {
       "id": "tubo-ru-changan",
@@ -348,7 +373,16 @@
           "part": "代宗本纪、郭子仪传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          }
+        ]
+      }
     },
     {
       "id": "danqi-tui-huihe",
@@ -363,7 +397,15 @@
           "part": "郭子仪传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "仆固怀恩",
+            "personId": "pugu-huai-en"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -377,5 +419,51 @@
       "part": "卷137·列传第六十二 郭子仪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "李光弼",
+      "personId": "li-guang-bi"
+    },
+    {
+      "text": "元载",
+      "personId": "yuan-zai"
+    },
+    {
+      "text": "李亨",
+      "personId": "li-heng"
+    },
+    {
+      "text": "安庆绪",
+      "personId": "an-qing-xu"
+    },
+    {
+      "text": "仆固怀恩",
+      "personId": "pugu-huai-en"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "安史之乱",
+        "kind": "event",
+        "id": "anshi-zhiluan"
+      },
+      {
+        "text": "灵武",
+        "kind": "place",
+        "id": "lingwu"
+      },
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      },
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

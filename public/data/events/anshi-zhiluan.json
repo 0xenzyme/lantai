@@ -74,6 +74,51 @@
       "kind": "classic"
     }
   ],
+  "proseLinks": {
+    "desc": [
+      {
+        "text": "安禄山",
+        "personId": "an-lu-shan"
+      },
+      {
+        "text": "哥舒翰",
+        "personId": "ge-shu-han"
+      },
+      {
+        "text": "张巡",
+        "personId": "zhang-xun"
+      },
+      {
+        "text": "史思明",
+        "personId": "shi-si-ming"
+      },
+      {
+        "text": "潼关",
+        "kind": "place",
+        "id": "tongguan"
+      },
+      {
+        "text": "灵武",
+        "kind": "place",
+        "id": "lingwu"
+      },
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      },
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      },
+      {
+        "text": "唐朝",
+        "kind": "era",
+        "id": "tang"
+      }
+    ]
+  },
   "contractVersion": 1,
   "children": [],
   "components": [
@@ -170,7 +215,34 @@
             "part": "卷二百一十九至二百二十",
             "kind": "classic"
           }
-        ]
+        ],
+        "proseLinks": {
+          "desc": [
+            {
+              "text": "张巡",
+              "personId": "zhang-xun"
+            },
+            {
+              "text": "许远",
+              "personId": "xu-yuan"
+            },
+            {
+              "text": "尹子奇",
+              "personId": "yin-ziqi"
+            },
+            {
+              "text": "安史之乱",
+              "kind": "event",
+              "id": "anshi-zhiluan"
+            }
+          ],
+          "result": [
+            {
+              "text": "张巡",
+              "personId": "zhang-xun"
+            }
+          ]
+        }
       }
     },
     {
@@ -260,7 +332,37 @@
             "part": "郭子仪传",
             "kind": "classic"
           }
-        ]
+        ],
+        "proseLinks": {
+          "desc": [
+            {
+              "text": "安庆绪",
+              "personId": "an-qing-xu"
+            },
+            {
+              "text": "郭子仪",
+              "personId": "guo-zi-yi"
+            },
+            {
+              "text": "长安",
+              "kind": "place",
+              "id": "changan",
+              "occurrence": 1
+            },
+            {
+              "text": "安史之乱",
+              "kind": "event",
+              "id": "anshi-zhiluan"
+            }
+          ],
+          "result": [
+            {
+              "text": "长安",
+              "kind": "place",
+              "id": "changan"
+            }
+          ]
+        }
       }
     }
   ],

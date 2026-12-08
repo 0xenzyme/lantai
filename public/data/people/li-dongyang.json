@@ -208,7 +208,15 @@
           "part": "卷181·列传第六十九·李东阳传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘瑾",
+            "personId": "liu-jin"
+          }
+        ]
+      }
     }
   ],
   "experiences": [
@@ -275,7 +283,23 @@
           "part": "卷181·列传第六十九·李东阳传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘瑾",
+            "personId": "liu-jin"
+          },
+          {
+            "text": "刘健",
+            "personId": "liu-jian"
+          },
+          {
+            "text": "谢迁",
+            "personId": "xie-qian"
+          }
+        ]
+      }
     },
     {
       "id": "zhengde-zhi-shi",
@@ -303,6 +327,28 @@
       "work": "明史",
       "part": "李东阳传",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "谢迁",
+      "personId": "xie-qian"
+    },
+    {
+      "text": "刘健",
+      "personId": "liu-jian"
+    },
+    {
+      "text": "刘瑾",
+      "personId": "liu-jin"
+    },
+    {
+      "text": "焦芳",
+      "personId": "jiao-fang"
+    },
+    {
+      "text": "杨一清",
+      "personId": "yang-yiqing"
     }
   ]
 }

@@ -62,7 +62,15 @@
           "part": "卷12",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "里克",
+            "personId": "li-ke"
+          }
+        ]
+      }
     },
     {
       "id": "guoshe-mi",
@@ -104,5 +112,24 @@
       "part": "卷13",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "晋惠公",
+      "personId": "jin-huigong"
+    },
+    {
+      "text": "里克",
+      "personId": "li-ke"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "韩原之战",
+        "kind": "event",
+        "id": "hanyuan-zhizhan"
+      }
+    ]
+  }
 }

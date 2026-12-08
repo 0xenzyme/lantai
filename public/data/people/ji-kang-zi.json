@@ -86,7 +86,19 @@
           "part": "哀公十一年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "冉有",
+            "personId": "ran-you"
+          },
+          {
+            "text": "孔子",
+            "personId": "kong-zi"
+          }
+        ]
+      }
     },
     {
       "id": "jikang-yingkong",
@@ -99,7 +111,19 @@
           "part": "孔子世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "冉有",
+            "personId": "ran-you"
+          },
+          {
+            "text": "孔子",
+            "personId": "kong-zi"
+          }
+        ]
+      }
     },
     {
       "id": "jikang-wenzheng",
@@ -112,7 +136,15 @@
           "part": "孔子世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "孔子",
+            "personId": "kong-zi"
+          }
+        ]
+      }
     },
     {
       "id": "jikang-zushi",
@@ -149,6 +181,16 @@
       "work": "春秋左傳正義",
       "part": "哀公十一年",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "冉有",
+      "personId": "ran-you"
+    },
+    {
+      "text": "孔子",
+      "personId": "kong-zi"
     }
   ]
 }

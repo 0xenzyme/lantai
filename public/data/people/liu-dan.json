@@ -213,7 +213,19 @@
           "part": "卷023·汉纪十五",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "上官桀",
+            "personId": "shangguan-jie"
+          },
+          {
+            "text": "桑弘羊",
+            "personId": "sang-hongyang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -232,5 +244,40 @@
       "part": "卷023·汉纪十五",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "汉武帝",
+      "personId": "liu-che"
+    },
+    {
+      "text": "广陵厉王",
+      "personId": "liu-xu-guangling"
+    },
+    {
+      "text": "霍光",
+      "personId": "huo-guang"
+    },
+    {
+      "text": "上官桀",
+      "personId": "shangguan-jie"
+    },
+    {
+      "text": "桑弘羊",
+      "personId": "sang-hongyang"
+    },
+    {
+      "text": "上官安",
+      "personId": "shangguan-an"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      }
+    ]
+  }
 }

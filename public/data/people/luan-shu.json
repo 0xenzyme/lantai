@@ -114,7 +114,15 @@
           "part": "晉世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "晋厉公",
+            "personId": "jin-ligong"
+          }
+        ]
+      }
     },
     {
       "id": "luanshu-li",
@@ -128,7 +136,15 @@
           "part": "晉世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "晋厉公",
+            "personId": "jin-ligong"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -147,5 +163,33 @@
       "part": "卷28",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "晋厉公",
+      "personId": "jin-ligong"
+    },
+    {
+      "text": "郤至",
+      "personId": "xi-zhi"
+    },
+    {
+      "text": "胥童",
+      "personId": "xu-tong"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "邲之战",
+        "kind": "event",
+        "id": "bi-zhizhan"
+      },
+      {
+        "text": "鄢陵之战",
+        "kind": "event",
+        "id": "yanling-zhizhan"
+      }
+    ]
+  }
 }

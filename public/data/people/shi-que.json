@@ -87,7 +87,19 @@
           "part": "卷02",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "卫庄公",
+            "personId": "wei-zhuanggong"
+          },
+          {
+            "text": "州吁",
+            "personId": "wei-zhou-yu"
+          }
+        ]
+      }
     },
     {
       "id": "shique-chen-plan",
@@ -101,7 +113,19 @@
           "part": "卷02",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "州吁",
+            "personId": "wei-zhou-yu"
+          },
+          {
+            "text": "石厚",
+            "personId": "shi-hou"
+          }
+        ]
+      }
     },
     {
       "id": "shique-execution",
@@ -115,7 +139,19 @@
           "part": "卷02",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "州吁",
+            "personId": "wei-zhou-yu"
+          },
+          {
+            "text": "石厚",
+            "personId": "shi-hou"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -123,6 +159,20 @@
       "work": "春秋左傳正義",
       "part": "卷02",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "卫庄公",
+      "personId": "wei-zhuanggong"
+    },
+    {
+      "text": "州吁",
+      "personId": "wei-zhou-yu"
+    },
+    {
+      "text": "石厚",
+      "personId": "shi-hou"
     }
   ]
 }

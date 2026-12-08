@@ -37,7 +37,16 @@
           "kind": "classic"
         }
       ],
-      "yearNote": "取本纪、列传纪年推得公历岁次，非精确月日。"
+      "yearNote": "取本纪、列传纪年推得公历岁次，非精确月日。",
+      "proseLinks": {
+        "note": [
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          }
+        ]
+      }
     },
     {
       "id": "mang-ge-la-qin",
@@ -61,5 +70,19 @@
       "part": "卷108·诸王表",
       "kind": "classic"
     }
-  ]
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      },
+      {
+        "text": "乃颜之乱",
+        "kind": "event",
+        "id": "naiyan-zhiluan"
+      }
+    ]
+  }
 }

@@ -204,7 +204,15 @@
           "part": "卷095·晋纪十七",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李期",
+            "personId": "li-qi"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -223,5 +231,30 @@
       "part": "卷九十五",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "李特",
+      "personId": "li-te"
+    },
+    {
+      "text": "李班",
+      "personId": "li-ban"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "成都",
+        "kind": "place",
+        "id": "chengdu",
+        "occurrence": 2
+      },
+      {
+        "text": "汉中",
+        "kind": "place",
+        "id": "hanzhong"
+      }
+    ]
+  }
 }

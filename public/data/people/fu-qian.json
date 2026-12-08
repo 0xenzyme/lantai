@@ -121,7 +121,15 @@
           "part": "卷32·经籍志",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "何休",
+            "personId": "he-xiu"
+          }
+        ]
+      }
     },
     {
       "id": "chengzhang-shuo",
@@ -214,7 +222,15 @@
           "part": "卷79下·儒林列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "何休",
+            "personId": "he-xiu"
+          }
+        ]
+      }
     },
     {
       "id": "bai-jiujiang-taishou",
@@ -235,7 +251,15 @@
           "part": "卷71·皇甫嵩朱儁列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "朱儁",
+            "personId": "zhu-jun"
+          }
+        ]
+      }
     },
     {
       "id": "zouji-tui-zhujun",
@@ -250,7 +274,23 @@
           "part": "卷71·皇甫嵩朱儁列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "朱儁",
+            "personId": "zhu-jun"
+          },
+          {
+            "text": "郑玄",
+            "personId": "zheng-xuan"
+          },
+          {
+            "text": "孔融",
+            "personId": "kong-rong"
+          }
+        ]
+      }
     },
     {
       "id": "zaoluan-xingke-bingsu",
@@ -268,7 +308,15 @@
           "part": "卷71·皇甫嵩朱儁列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "朱儁",
+            "personId": "zhu-jun"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -292,5 +340,37 @@
       "part": "卷一",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "何休",
+      "personId": "he-xiu"
+    },
+    {
+      "text": "朱儁",
+      "personId": "zhu-jun"
+    },
+    {
+      "text": "郑玄",
+      "personId": "zheng-xuan"
+    },
+    {
+      "text": "孔融",
+      "personId": "kong-rong"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "荥阳",
+        "kind": "place",
+        "id": "xingyang"
+      },
+      {
+        "text": "东汉",
+        "kind": "era",
+        "id": "eastern-han"
+      }
+    ]
+  }
 }

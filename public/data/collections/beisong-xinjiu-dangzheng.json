@@ -1,4 +1,169 @@
 {
+  "proseLinks": {
+    "body": [
+      {
+        "text": "王安石",
+        "personId": "wang-anshi"
+      },
+      {
+        "text": "刘挚",
+        "personId": "liu-zhi-1030"
+      },
+      {
+        "text": "高太后",
+        "personId": "gao-taotao"
+      },
+      {
+        "text": "司马光",
+        "personId": "sima-guang"
+      },
+      {
+        "text": "吕公著",
+        "personId": "lv-gongzhu"
+      },
+      {
+        "text": "苏轼",
+        "personId": "su-shi"
+      },
+      {
+        "text": "范纯仁",
+        "personId": "fan-chunren"
+      },
+      {
+        "text": "章惇",
+        "personId": "zhang-dun"
+      },
+      {
+        "text": "免役法",
+        "kind": "concept",
+        "id": "qingmiao-yifa"
+      }
+    ],
+    "summary": [
+      {
+        "text": "王安石",
+        "personId": "wang-anshi"
+      },
+      {
+        "text": "司马光",
+        "personId": "sima-guang"
+      },
+      {
+        "text": "苏轼",
+        "personId": "su-shi"
+      }
+    ],
+    "listBasis": [
+      {
+        "text": "王安石",
+        "personId": "wang-anshi"
+      },
+      {
+        "text": "高太后",
+        "personId": "gao-taotao"
+      },
+      {
+        "text": "司马光",
+        "personId": "sima-guang"
+      },
+      {
+        "text": "吕公著",
+        "personId": "lv-gongzhu"
+      },
+      {
+        "text": "章惇",
+        "personId": "zhang-dun"
+      }
+    ],
+    "member:wang-anshi": [
+      {
+        "text": "熙宁变法",
+        "kind": "event",
+        "id": "xining-bianfa"
+      }
+    ],
+    "member:zeng-bu": [
+      {
+        "text": "吕惠卿",
+        "personId": "lv-huiqing"
+      }
+    ],
+    "member:zhang-dun": [
+      {
+        "text": "免役法",
+        "kind": "concept",
+        "id": "qingmiao-yifa"
+      }
+    ],
+    "member:sima-guang": [
+      {
+        "text": "青苗法",
+        "kind": "concept",
+        "id": "qingmiao-yifa"
+      }
+    ],
+    "member:lv-gongzhu": [
+      {
+        "text": "司马光",
+        "personId": "sima-guang"
+      },
+      {
+        "text": "高太后",
+        "personId": "gao-taotao"
+      }
+    ],
+    "member:fan-chunren": [
+      {
+        "text": "司马光",
+        "personId": "sima-guang"
+      }
+    ],
+    "member:su-shi": [
+      {
+        "text": "司马光",
+        "personId": "sima-guang"
+      }
+    ],
+    "member:zhao-xu": [
+      {
+        "text": "宋神宗",
+        "personId": "zhao-xu"
+      },
+      {
+        "text": "王安石",
+        "personId": "wang-anshi"
+      }
+    ],
+    "member:gao-taotao": [
+      {
+        "text": "高太后",
+        "personId": "gao-taotao"
+      },
+      {
+        "text": "司马光",
+        "personId": "sima-guang"
+      },
+      {
+        "text": "吕公著",
+        "personId": "lv-gongzhu"
+      }
+    ],
+    "member:zhao-xu-zhe": [
+      {
+        "text": "宋哲宗",
+        "personId": "zhao-xu-zhe"
+      },
+      {
+        "text": "章惇",
+        "personId": "zhang-dun"
+      },
+      {
+        "text": "免役法",
+        "kind": "concept",
+        "id": "qingmiao-yifa"
+      }
+    ]
+  },
   "id": "beisong-xinjiu-dangzheng",
   "status": "published",
   "name": "北宋新旧党争",
@@ -215,7 +380,53 @@
         "kaifeng",
         "nanjing"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "王韶",
+          "personId": "wang-shao"
+        },
+        {
+          "text": "吕惠卿",
+          "personId": "lv-huiqing"
+        },
+        {
+          "text": "曾布",
+          "personId": "zeng-bu"
+        },
+        {
+          "text": "司马光",
+          "personId": "sima-guang"
+        },
+        {
+          "text": "韩琦",
+          "personId": "han-qi"
+        },
+        {
+          "text": "富弼",
+          "personId": "fu-bi"
+        },
+        {
+          "text": "苏轼",
+          "personId": "su-shi"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "青苗法",
+            "kind": "concept",
+            "id": "qingmiao-yifa"
+          }
+        ]
+      },
+      "aliases": [
+        "王安石",
+        "王介甫",
+        "王半山",
+        "王荆公",
+        "王文公"
+      ]
     },
     {
       "id": "lv-huiqing",
@@ -245,7 +456,29 @@
         "taiyuan",
         "hangzhou"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "王安石",
+          "personId": "wang-anshi"
+        },
+        {
+          "text": "司马光",
+          "personId": "sima-guang"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "西夏",
+            "kind": "era",
+            "id": "xixia"
+          }
+        ]
+      },
+      "aliases": [
+        "吉甫"
+      ]
     },
     {
       "id": "zeng-bu",
@@ -280,7 +513,49 @@
         "guangzhou",
         "zhenjiang"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "曾巩",
+          "personId": "zeng-gong"
+        },
+        {
+          "text": "王安石",
+          "personId": "wang-anshi"
+        },
+        {
+          "text": "韩琦",
+          "personId": "han-qi"
+        },
+        {
+          "text": "司马光",
+          "personId": "sima-guang"
+        },
+        {
+          "text": "章惇",
+          "personId": "zhang-dun"
+        },
+        {
+          "text": "韩忠彦",
+          "personId": "han-zhongyan"
+        },
+        {
+          "text": "蔡京",
+          "personId": "cai-jing"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "广州",
+            "kind": "place",
+            "id": "guangzhou"
+          }
+        ]
+      },
+      "aliases": [
+        "子宣"
+      ]
     },
     {
       "id": "cai-que",
@@ -312,7 +587,53 @@
       "activePlaces": [
         "kaifeng"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "韩绛",
+          "personId": "han-jiang"
+        },
+        {
+          "text": "王安石",
+          "personId": "wang-anshi"
+        },
+        {
+          "text": "王韶",
+          "personId": "wang-shao"
+        },
+        {
+          "text": "郭逵",
+          "personId": "guo-kui"
+        },
+        {
+          "text": "吴充",
+          "personId": "wu-chong"
+        },
+        {
+          "text": "富弼",
+          "personId": "fu-bi"
+        },
+        {
+          "text": "章惇",
+          "personId": "zhang-dun"
+        },
+        {
+          "text": "司马光",
+          "personId": "sima-guang"
+        },
+        {
+          "text": "范纯仁",
+          "personId": "fan-chunren"
+        },
+        {
+          "text": "蔡京",
+          "personId": "cai-jing"
+        }
+      ],
+      "aliases": [
+        "持正",
+        "蔡持正"
+      ]
     },
     {
       "id": "zhang-dun",
@@ -345,7 +666,61 @@
         "kaifeng",
         "changsha"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "苏轼",
+          "personId": "su-shi"
+        },
+        {
+          "text": "王安石",
+          "personId": "wang-anshi"
+        },
+        {
+          "text": "蔡确",
+          "personId": "cai-que"
+        },
+        {
+          "text": "司马光",
+          "personId": "sima-guang"
+        },
+        {
+          "text": "吕公著",
+          "personId": "lv-gongzhu"
+        },
+        {
+          "text": "孟皇后",
+          "personId": "meng-huanghou"
+        },
+        {
+          "text": "蔡京",
+          "personId": "cai-jing"
+        },
+        {
+          "text": "刘挚",
+          "personId": "liu-zhi-1030"
+        },
+        {
+          "text": "曾布",
+          "personId": "zeng-bu"
+        },
+        {
+          "text": "苏辙",
+          "personId": "su-zhe"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "苏州",
+            "kind": "place",
+            "id": "suzhou"
+          }
+        ]
+      },
+      "aliases": [
+        "子厚"
+      ]
     },
     {
       "id": "sima-guang",
@@ -379,7 +754,53 @@
         "kaifeng",
         "luoyang"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "宋神宗",
+          "personId": "zhao-xu"
+        },
+        {
+          "text": "王安石",
+          "personId": "wang-anshi"
+        },
+        {
+          "text": "范祖禹",
+          "personId": "fan-zuyu"
+        },
+        {
+          "text": "高太后",
+          "personId": "gao-taotao"
+        },
+        {
+          "text": "吕公著",
+          "personId": "lv-gongzhu"
+        },
+        {
+          "text": "苏轼",
+          "personId": "su-shi"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "王安石变法",
+            "kind": "event",
+            "id": "xining-bianfa"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      },
+      "aliases": [
+        "司马光",
+        "司马君实",
+        "司马温公",
+        "司马文正"
+      ]
     },
     {
       "id": "lv-gongzhu",
@@ -413,7 +834,54 @@
         "yangzhou",
         "chengdu"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "吕夷简",
+          "personId": "lv-yijian"
+        },
+        {
+          "text": "欧阳修",
+          "personId": "ou-yangxiu"
+        },
+        {
+          "text": "王安石",
+          "personId": "wang-anshi"
+        },
+        {
+          "text": "司马光",
+          "personId": "sima-guang"
+        },
+        {
+          "text": "高太后",
+          "personId": "gao-taotao"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "青苗法",
+            "kind": "concept",
+            "id": "qingmiao-yifa"
+          },
+          {
+            "text": "扬州",
+            "kind": "place",
+            "id": "yangzhou"
+          },
+          {
+            "text": "成都",
+            "kind": "place",
+            "id": "chengdu"
+          }
+        ]
+      },
+      "aliases": [
+        "吕公著",
+        "吕晦叔",
+        "吕申公",
+        "吕正献"
+      ]
     },
     {
       "id": "wen-yanbo",
@@ -449,7 +917,45 @@
         "changan",
         "taiyuan"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "富弼",
+          "personId": "fu-bi"
+        },
+        {
+          "text": "王安石",
+          "personId": "wang-anshi"
+        },
+        {
+          "text": "司马光",
+          "personId": "sima-guang"
+        },
+        {
+          "text": "高太后",
+          "personId": "gao-taotao"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "青苗法",
+            "kind": "concept",
+            "id": "qingmiao-yifa"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      },
+      "aliases": [
+        "文彦博",
+        "文宽夫",
+        "文潞公",
+        "文忠烈"
+      ]
     },
     {
       "id": "fan-chunren",
@@ -485,7 +991,45 @@
         "luoyang",
         "taiyuan"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "范仲淹",
+          "personId": "fan-zhongyan"
+        },
+        {
+          "text": "司马光",
+          "personId": "sima-guang"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "苏州",
+            "kind": "place",
+            "id": "suzhou"
+          },
+          {
+            "text": "徐州",
+            "kind": "place",
+            "id": "xuzhou"
+          },
+          {
+            "text": "熙宁变法",
+            "kind": "event",
+            "id": "xining-bianfa"
+          },
+          {
+            "text": "免役法",
+            "kind": "concept",
+            "id": "qingmiao-yifa"
+          }
+        ]
+      },
+      "aliases": [
+        "范尧夫",
+        "范忠宣"
+      ]
     },
     {
       "id": "liu-zhi-1030",
@@ -506,7 +1050,13 @@
         "jiangling",
         "kaifeng"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "吕大防",
+          "personId": "lv-dafang"
+        }
+      ]
     },
     {
       "id": "su-shi",
@@ -542,7 +1092,69 @@
       "activePlaces": [
         "fengxiang"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "苏洵",
+          "personId": "su-xun"
+        },
+        {
+          "text": "苏辙",
+          "personId": "su-zhe"
+        },
+        {
+          "text": "欧阳修",
+          "personId": "ou-yangxiu"
+        },
+        {
+          "text": "王安石",
+          "personId": "wang-anshi"
+        },
+        {
+          "text": "司马光",
+          "personId": "sima-guang"
+        },
+        {
+          "text": "程颐",
+          "personId": "cheng-yi"
+        },
+        {
+          "text": "章惇",
+          "personId": "zhang-dun"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "熙宁变法",
+            "kind": "event",
+            "id": "xining-bianfa"
+          },
+          {
+            "text": "徐州",
+            "kind": "place",
+            "id": "xuzhou",
+            "occurrence": 1
+          },
+          {
+            "text": "免役法",
+            "kind": "concept",
+            "id": "qingmiao-yifa"
+          },
+          {
+            "text": "宋四家",
+            "kind": "collection",
+            "id": "song-si-jia"
+          }
+        ]
+      },
+      "aliases": [
+        "苏轼",
+        "苏子瞻",
+        "苏东坡",
+        "东坡居士",
+        "苏文忠"
+      ]
     }
   ],
   "relatedPeopleRecords": [
@@ -577,7 +1189,52 @@
       "activePlaces": [
         "kaifeng"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "宋英宗",
+          "personId": "zhao-shu"
+        },
+        {
+          "text": "王安石",
+          "personId": "wang-anshi"
+        },
+        {
+          "text": "韩琦",
+          "personId": "han-qi"
+        },
+        {
+          "text": "司马光",
+          "personId": "sima-guang"
+        },
+        {
+          "text": "王韶",
+          "personId": "wang-shao"
+        },
+        {
+          "text": "赵煦",
+          "personId": "zhao-xu-zhe"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "西夏",
+            "kind": "era",
+            "id": "xixia"
+          },
+          {
+            "text": "三省六部",
+            "kind": "concept",
+            "id": "sansheng-liubu"
+          }
+        ]
+      },
+      "aliases": [
+        "赵顼",
+        "宋神宗",
+        "赵仲鍼"
+      ]
     },
     {
       "id": "gao-taotao",
@@ -606,7 +1263,33 @@
       "activePlaces": [
         "kaifeng"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "慈圣光献皇后",
+          "personId": "cao-huanghou"
+        },
+        {
+          "text": "司马光",
+          "personId": "sima-guang"
+        },
+        {
+          "text": "吕公著",
+          "personId": "lv-gongzhu"
+        },
+        {
+          "text": "文彦博",
+          "personId": "wen-yanbo"
+        },
+        {
+          "text": "蔡确",
+          "personId": "cai-que"
+        }
+      ],
+      "aliases": [
+        "宣仁圣烈皇后",
+        "高太后"
+      ]
     },
     {
       "id": "zhao-xu-zhe",
@@ -638,7 +1321,67 @@
       "activePlaces": [
         "kaifeng"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "宋神宗",
+          "personId": "zhao-xu"
+        },
+        {
+          "text": "高太后",
+          "personId": "gao-taotao"
+        },
+        {
+          "text": "司马光",
+          "personId": "sima-guang"
+        },
+        {
+          "text": "吕公著",
+          "personId": "lv-gongzhu"
+        },
+        {
+          "text": "文彦博",
+          "personId": "wen-yanbo"
+        },
+        {
+          "text": "吕大防",
+          "personId": "lv-dafang"
+        },
+        {
+          "text": "章惇",
+          "personId": "zhang-dun"
+        },
+        {
+          "text": "曾布",
+          "personId": "zeng-bu"
+        },
+        {
+          "text": "苏轼",
+          "personId": "su-shi"
+        },
+        {
+          "text": "章楶",
+          "personId": "zhang-jie"
+        },
+        {
+          "text": "赵佶",
+          "personId": "zhao-ji"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "西夏",
+            "kind": "era",
+            "id": "xixia"
+          }
+        ]
+      },
+      "aliases": [
+        "赵煦",
+        "宋哲宗",
+        "赵佣"
+      ]
     }
   ],
   "resolvedRelations": [
@@ -816,7 +1559,15 @@
           "part": "卷十七",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "王安石",
+            "personId": "wang-anshi"
+          }
+        ]
+      }
     },
     {
       "id": "yuanyou-genghua",
@@ -871,7 +1622,15 @@
           "part": "卷三百三十六",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "司马光",
+            "personId": "sima-guang"
+          }
+        ]
+      }
     }
   ]
 }

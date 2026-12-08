@@ -256,7 +256,15 @@
           "part": "卷24·德宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李鸿章",
+            "personId": "li-hongzhang"
+          }
+        ]
+      }
     },
     {
       "id": "wuxu-bianfa",
@@ -270,7 +278,15 @@
           "part": "卷23·德宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "谭嗣同",
+            "personId": "tan-sitong"
+          }
+        ]
+      }
     },
     {
       "id": "yihetuan-qiyi",
@@ -303,7 +319,15 @@
           "part": "卷214·后妃传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李鸿章",
+            "personId": "li-hongzhang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -311,6 +335,40 @@
       "work": "清史稿",
       "part": "德宗本纪",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "慈禧",
+      "personId": "ci-xi"
+    },
+    {
+      "text": "李鸿章",
+      "personId": "li-hongzhang"
+    },
+    {
+      "text": "康有为",
+      "personId": "kang-youwei"
+    },
+    {
+      "text": "谭嗣同",
+      "personId": "tan-sitong"
+    },
+    {
+      "text": "荣禄",
+      "personId": "rong-lu"
+    },
+    {
+      "text": "张之洞",
+      "personId": "zhang-zhidong"
+    },
+    {
+      "text": "载沣",
+      "personId": "zai-feng"
+    },
+    {
+      "text": "溥仪",
+      "personId": "xuan-tong"
     }
   ]
 }

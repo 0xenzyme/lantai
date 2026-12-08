@@ -298,7 +298,16 @@
           "part": "卷056·陈丞相世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "荥阳",
+            "kind": "place",
+            "id": "xingyang"
+          }
+        ]
+      }
     },
     {
       "id": "weiyou-yunmeng",
@@ -313,7 +322,15 @@
           "part": "卷056·陈丞相世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "韩信",
+            "personId": "han-xin"
+          }
+        ]
+      }
     },
     {
       "id": "zhulv-zhiluan",
@@ -327,7 +344,19 @@
           "part": "卷056·陈丞相世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "周勃",
+            "personId": "zhou-bo"
+          },
+          {
+            "text": "孝文皇帝",
+            "personId": "liu-heng"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -341,5 +370,36 @@
       "part": "卷040·张陈王周传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "张良",
+      "personId": "zhang-liang"
+    },
+    {
+      "text": "韩信",
+      "personId": "han-xin"
+    },
+    {
+      "text": "樊哙",
+      "personId": "fan-kuai"
+    },
+    {
+      "text": "周勃",
+      "personId": "zhou-bo"
+    },
+    {
+      "text": "孝文皇帝",
+      "personId": "liu-heng"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "荥阳",
+        "kind": "place",
+        "id": "xingyang"
+      }
+    ]
+  }
 }

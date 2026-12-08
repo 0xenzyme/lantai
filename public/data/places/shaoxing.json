@@ -134,7 +134,19 @@
           "part": "企羡",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "王羲之",
+            "personId": "wang-xizhi"
+          },
+          {
+            "text": "谢安",
+            "personId": "xie-an"
+          }
+        ]
+      }
     },
     {
       "id": "sunen-luxun-qiyi",
@@ -199,7 +211,46 @@
           "part": "卷一百",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "孙恩",
+            "personId": "sun-en"
+          },
+          {
+            "text": "谢琰",
+            "personId": "xie-yan"
+          },
+          {
+            "text": "卢循",
+            "personId": "lu-xun-yuxian"
+          },
+          {
+            "text": "刘裕",
+            "personId": "liu-yu"
+          },
+          {
+            "text": "广州",
+            "kind": "place",
+            "id": "guangzhou"
+          }
+        ],
+        "result": [
+          {
+            "text": "刘裕",
+            "personId": "liu-yu"
+          },
+          {
+            "text": "孙恩",
+            "personId": "sun-en"
+          },
+          {
+            "text": "卢循",
+            "personId": "lu-xun-yuxian"
+          }
+        ]
+      }
     }
   ],
   "people": [
@@ -233,6 +284,13 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "three-kingdoms"
+      ],
+      "aliases": [
+        "阚泽",
+        "阚德润"
+      ],
       "roles": [
         "origin"
       ]
@@ -254,6 +312,11 @@
         "birthPlaceId": "shaoxing",
         "lane": ""
       },
+      "eraIds": [
+        "western-jin",
+        "eastern-jin",
+        "shiliuguo"
+      ],
       "roles": [
         "origin"
       ]
@@ -289,6 +352,16 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "western-jin",
+        "eastern-jin",
+        "shiliuguo"
+      ],
+      "aliases": [
+        "王羲之",
+        "王逸少",
+        "王右军"
+      ],
       "roles": [
         "event",
         "experience"
@@ -328,6 +401,15 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "eastern-jin",
+        "shiliuguo"
+      ],
+      "aliases": [
+        "谢安",
+        "谢安石",
+        "谢太傅"
+      ],
       "roles": [
         "event",
         "experience"
@@ -365,6 +447,14 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "eastern-jin",
+        "shiliuguo"
+      ],
+      "aliases": [
+        "刘牢之",
+        "刘道坚"
+      ],
       "roles": [
         "event",
         "experience"
@@ -400,6 +490,17 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "eastern-jin",
+        "shiliuguo",
+        "northern-southern"
+      ],
+      "aliases": [
+        "刘裕",
+        "刘德舆",
+        "宋武帝",
+        "寄奴"
+      ],
       "roles": [
         "event"
       ],
@@ -432,6 +533,14 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "eastern-jin",
+        "shiliuguo"
+      ],
+      "aliases": [
+        "卢循",
+        "卢于先"
+      ],
       "roles": [
         "event"
       ],
@@ -465,6 +574,13 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "eastern-jin",
+        "shiliuguo"
+      ],
+      "aliases": [
+        "孙恩"
+      ],
       "roles": [
         "event"
       ],
@@ -497,6 +613,14 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "eastern-jin",
+        "shiliuguo"
+      ],
+      "aliases": [
+        "谢琰",
+        "谢瑗度"
+      ],
       "roles": [
         "event",
         "experience"
@@ -532,6 +656,12 @@
         "birthPlaceId": "shaoxing",
         "lane": ""
       },
+      "eraIds": [
+        "tang"
+      ],
+      "aliases": [
+        "王叔文"
+      ],
       "roles": [
         "origin"
       ],
@@ -568,6 +698,11 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "liao",
+        "song",
+        "xixia"
+      ],
       "roles": [
         "active"
       ]
@@ -607,6 +742,16 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "liao",
+        "song",
+        "xixia"
+      ],
+      "aliases": [
+        "杜世昌",
+        "杜正献",
+        "祁国公"
+      ],
       "roles": [
         "origin"
       ],
@@ -642,6 +787,16 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "liao",
+        "song",
+        "xixia",
+        "jin-chao"
+      ],
+      "aliases": [
+        "秦会之",
+        "秦太师"
+      ],
       "roles": [
         "experience"
       ],
@@ -682,6 +837,18 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "liao",
+        "song",
+        "xixia",
+        "jin-chao",
+        "mongol"
+      ],
+      "aliases": [
+        "陆游",
+        "陆务观",
+        "陆放翁"
+      ],
       "roles": [
         "experience",
         "origin"
@@ -722,6 +889,14 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "song",
+        "xixia",
+        "jin-chao"
+      ],
+      "aliases": [
+        "字楚辅"
+      ],
       "roles": [
         "active"
       ]
@@ -754,6 +929,17 @@
         "birthPlaceId": "shaoxing",
         "lane": ""
       },
+      "eraIds": [
+        "song",
+        "xixia",
+        "jin-chao",
+        "mongol"
+      ],
+      "aliases": [
+        "赵昀",
+        "宋理宗",
+        "贵诚"
+      ],
       "roles": [
         "origin"
       ],
@@ -784,6 +970,15 @@
         "birthPlaceId": "shaoxing",
         "lane": ""
       },
+      "eraIds": [
+        "song",
+        "mongol",
+        "yuan"
+      ],
+      "aliases": [
+        "赵禥",
+        "宋度宗"
+      ],
       "roles": [
         "origin"
       ],
@@ -807,6 +1002,10 @@
         "birthPlaceId": "shaoxing",
         "lane": ""
       },
+      "eraIds": [
+        "song",
+        "mongol"
+      ],
       "roles": [
         "origin"
       ]
@@ -840,6 +1039,9 @@
         "birthPlaceId": "shaoxing",
         "lane": ""
       },
+      "eraIds": [
+        "ming"
+      ],
       "roles": [
         "origin"
       ],
@@ -864,6 +1066,9 @@
         "birthPlaceId": "shaoxing",
         "lane": ""
       },
+      "eraIds": [
+        "ming"
+      ],
       "roles": [
         "origin"
       ]
@@ -888,6 +1093,9 @@
         "birthPlaceId": "shaoxing",
         "lane": ""
       },
+      "eraIds": [
+        "ming"
+      ],
       "roles": [
         "origin"
       ],
@@ -922,6 +1130,10 @@
         "birthPlaceId": "shaoxing",
         "lane": ""
       },
+      "eraIds": [
+        "ming",
+        "qing"
+      ],
       "roles": [
         "origin"
       ],
@@ -956,6 +1168,9 @@
         "birthPlaceId": "shaoxing",
         "lane": ""
       },
+      "eraIds": [
+        "ming"
+      ],
       "roles": [
         "origin"
       ],
@@ -993,6 +1208,10 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "ming",
+        "qing"
+      ],
       "roles": [
         "active"
       ]
@@ -1026,6 +1245,10 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "eastern-jin",
+        "shiliuguo"
+      ],
       "roles": [
         "active"
       ]
@@ -1046,6 +1269,9 @@
         "birthPlaceId": "shaoxing",
         "lane": ""
       },
+      "eraIds": [
+        "qing"
+      ],
       "roles": [
         "origin"
       ]
@@ -1056,6 +1282,18 @@
   ],
   "collectionRecords": [
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "王敦",
+            "personId": "wang-dun"
+          },
+          {
+            "text": "王导",
+            "personId": "wang-dao"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "langya-wangshi",
       "name": "琅琊王氏",
@@ -1105,6 +1343,16 @@
       "eventCount": 1
     },
     {
+      "eraId": "three-kingdoms",
+      "eraName": "三国",
+      "eventCount": 0
+    },
+    {
+      "eraId": "western-jin",
+      "eraName": "西晋",
+      "eventCount": 0
+    },
+    {
       "eraId": "eastern-jin",
       "eraName": "东晋",
       "eventCount": 2
@@ -1113,6 +1361,56 @@
       "eraId": "shiliuguo",
       "eraName": "十六国",
       "eventCount": 2
+    },
+    {
+      "eraId": "northern-southern",
+      "eraName": "南北朝",
+      "eventCount": 0
+    },
+    {
+      "eraId": "tang",
+      "eraName": "唐",
+      "eventCount": 0
+    },
+    {
+      "eraId": "liao",
+      "eraName": "辽",
+      "eventCount": 0
+    },
+    {
+      "eraId": "song",
+      "eraName": "宋",
+      "eventCount": 0
+    },
+    {
+      "eraId": "xixia",
+      "eraName": "西夏",
+      "eventCount": 0
+    },
+    {
+      "eraId": "jin-chao",
+      "eraName": "金",
+      "eventCount": 0
+    },
+    {
+      "eraId": "mongol",
+      "eraName": "大蒙古国",
+      "eventCount": 0
+    },
+    {
+      "eraId": "yuan",
+      "eraName": "元",
+      "eventCount": 0
+    },
+    {
+      "eraId": "ming",
+      "eraName": "明",
+      "eventCount": 0
+    },
+    {
+      "eraId": "qing",
+      "eraName": "清",
+      "eventCount": 0
     }
   ]
 }

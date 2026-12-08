@@ -130,7 +130,19 @@
           "part": "郑玄列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李育",
+            "personId": "li-yu-79"
+          },
+          {
+            "text": "郑玄",
+            "personId": "zheng-xuan"
+          }
+        ]
+      }
     },
     {
       "id": "zuoshi-gaohang",
@@ -148,7 +160,15 @@
           "part": "郑玄列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "郑玄",
+            "personId": "zheng-xuan"
+          }
+        ]
+      }
     },
     {
       "id": "guliang-feiji",
@@ -166,7 +186,15 @@
           "part": "郑玄列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "郑玄",
+            "personId": "zheng-xuan"
+          }
+        ]
+      }
     }
   ],
   "experiences": [
@@ -188,7 +216,15 @@
           "part": "灵帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "陈蕃",
+            "personId": "chen-fan"
+          }
+        ]
+      }
     },
     {
       "id": "danggu-zhushu",
@@ -222,7 +258,15 @@
           "part": "郑玄列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李育",
+            "personId": "li-yu-79"
+          }
+        ]
+      }
     },
     {
       "id": "dangjin-fuchu",
@@ -290,5 +334,36 @@
       "part": "卷058·汉纪五十",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "陈蕃",
+      "personId": "chen-fan"
+    },
+    {
+      "text": "李育",
+      "personId": "li-yu-79"
+    },
+    {
+      "text": "郑玄",
+      "personId": "zheng-xuan"
+    },
+    {
+      "text": "服虔",
+      "personId": "fu-qian"
+    },
+    {
+      "text": "郭林宗",
+      "personId": "guo-tai"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "东汉",
+        "kind": "era",
+        "id": "eastern-han"
+      }
+    ]
+  }
 }

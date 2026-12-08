@@ -117,7 +117,15 @@
           "part": "晉世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "晋哀侯",
+            "personId": "jin-aihou"
+          }
+        ]
+      }
     },
     {
       "id": "wugong-sha-ai-hou",
@@ -130,7 +138,19 @@
           "part": "晉世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "晋小子侯",
+            "personId": "jin-xiaozihou"
+          },
+          {
+            "text": "晋哀侯",
+            "personId": "jin-aihou"
+          }
+        ]
+      }
     },
     {
       "id": "wugong-sha-xiaozi",
@@ -143,7 +163,15 @@
           "part": "晉世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "晋小子侯",
+            "personId": "jin-xiaozihou"
+          }
+        ]
+      }
     },
     {
       "id": "quwo-daiyi",
@@ -167,7 +195,15 @@
           "part": "卷08（莊公十六年傳）",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "晋侯缗",
+            "personId": "jin-hou-min"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -185,6 +221,32 @@
       "work": "春秋左傳正義",
       "part": "卷08（莊公十六年傳）",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "曲沃庄伯",
+      "personId": "quwo-zhuang-bo"
+    },
+    {
+      "text": "曲沃桓叔",
+      "personId": "ji-chengshi"
+    },
+    {
+      "text": "晋哀侯",
+      "personId": "jin-aihou"
+    },
+    {
+      "text": "晋小子侯",
+      "personId": "jin-xiaozihou"
+    },
+    {
+      "text": "周釐王",
+      "personId": "ji-hu-qi"
+    },
+    {
+      "text": "晋侯缗",
+      "personId": "jin-hou-min"
     }
   ]
 }

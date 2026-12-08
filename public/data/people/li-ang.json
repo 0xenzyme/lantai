@@ -355,7 +355,15 @@
           "part": "卷245·唐纪六十一",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王涯",
+            "personId": "wang-ya"
+          }
+        ]
+      }
     },
     {
       "id": "beng-taihe",
@@ -429,5 +437,57 @@
       "part": "卷165·列传第一百十五 柳公权",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "韦处厚",
+      "personId": "wei-chu-hou"
+    },
+    {
+      "text": "牛僧孺",
+      "personId": "niu-seng-ru"
+    },
+    {
+      "text": "李绛",
+      "personId": "li-jiang"
+    },
+    {
+      "text": "裴度",
+      "personId": "pei-du"
+    },
+    {
+      "text": "李德裕",
+      "personId": "li-de-yu"
+    },
+    {
+      "text": "王涯",
+      "personId": "wang-ya"
+    },
+    {
+      "text": "郑覃",
+      "personId": "zheng-tan"
+    },
+    {
+      "text": "柳公权",
+      "personId": "liu-gong-quan"
+    },
+    {
+      "text": "杨嗣复",
+      "personId": "yang-si-fu"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "成都",
+        "kind": "place",
+        "id": "chengdu"
+      },
+      {
+        "text": "凤翔",
+        "kind": "place",
+        "id": "fengxiang"
+      }
+    ]
+  }
 }

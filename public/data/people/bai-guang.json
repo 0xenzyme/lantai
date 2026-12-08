@@ -91,7 +91,19 @@
           "part": "卷088·儒林传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "孟喜",
+            "personId": "meng-xi"
+          },
+          {
+            "text": "翟牧",
+            "personId": "zhai-mu"
+          }
+        ]
+      }
     },
     {
       "id": "wei-boshi",
@@ -105,7 +117,15 @@
           "part": "卷088·儒林传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "翟牧",
+            "personId": "zhai-mu"
+          }
+        ]
+      }
     },
     {
       "id": "fou-jingfang",
@@ -119,7 +139,23 @@
           "part": "卷088·儒林传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "京房",
+            "personId": "jing-fang"
+          },
+          {
+            "text": "孟喜",
+            "personId": "meng-xi"
+          },
+          {
+            "text": "翟牧",
+            "personId": "zhai-mu"
+          }
+        ]
+      }
     },
     {
       "id": "zhai-meng-bai",
@@ -133,7 +169,15 @@
           "part": "卷088·儒林传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "翟牧",
+            "personId": "zhai-mu"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -142,5 +186,28 @@
       "part": "卷088·儒林传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "孟喜",
+      "personId": "meng-xi"
+    },
+    {
+      "text": "翟牧",
+      "personId": "zhai-mu"
+    },
+    {
+      "text": "京房",
+      "personId": "jing-fang"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "西汉",
+        "kind": "era",
+        "id": "western-han"
+      }
+    ]
+  }
 }

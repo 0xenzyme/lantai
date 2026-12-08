@@ -93,7 +93,15 @@
           "part": "卷一百二十八·慕容超载记",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "慕容德",
+            "personId": "murong-de"
+          }
+        ]
+      }
     },
     {
       "id": "succeed-murong-de",
@@ -107,7 +115,15 @@
           "part": "卷一百二十八·慕容超载记",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "慕容德",
+            "personId": "murong-de"
+          }
+        ]
+      }
     },
     {
       "id": "fall-of-nanyan",
@@ -121,7 +137,15 @@
           "part": "卷一百二十八·慕容超载记",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘裕",
+            "personId": "liu-yu"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -135,5 +159,29 @@
       "part": "安帝纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "慕容德",
+      "personId": "murong-de"
+    },
+    {
+      "text": "刘裕",
+      "personId": "liu-yu"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "张掖",
+        "kind": "place",
+        "id": "zhangye"
+      },
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      }
+    ]
+  }
 }

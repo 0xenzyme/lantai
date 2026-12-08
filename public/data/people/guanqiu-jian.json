@@ -163,7 +163,16 @@
           "part": "魏书·王毌丘诸葛邓钟传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "寿春",
+            "kind": "place",
+            "id": "shouchun"
+          }
+        ]
+      }
     },
     {
       "id": "zhengyuan-anchi",
@@ -187,5 +196,29 @@
       "part": "魏书·王毌丘诸葛邓钟传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "司马懿",
+      "personId": "sima-yi"
+    },
+    {
+      "text": "司马师",
+      "personId": "sima-shi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      },
+      {
+        "text": "寿春",
+        "kind": "place",
+        "id": "shouchun"
+      }
+    ]
+  }
 }

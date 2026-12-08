@@ -184,7 +184,15 @@
           "part": "廉頗藺相如列傳",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "赵惠文王",
+            "personId": "zhao-he"
+          }
+        ]
+      }
     },
     {
       "id": "lianpo-xiangru",
@@ -197,7 +205,15 @@
           "part": "廉頗藺相如列傳",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "蔺相如",
+            "personId": "lin-xiangru"
+          }
+        ]
+      }
     },
     {
       "id": "changping-zhizhan",
@@ -238,7 +254,15 @@
           "part": "卷006",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "乐乘",
+            "personId": "yue-cheng"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -252,5 +276,59 @@
       "part": "卷006",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "赵惠文王",
+      "personId": "zhao-he"
+    },
+    {
+      "text": "秦昭王",
+      "personId": "ying-ji"
+    },
+    {
+      "text": "蔺相如",
+      "personId": "lin-xiangru"
+    },
+    {
+      "text": "赵奢",
+      "personId": "zhao-she"
+    },
+    {
+      "text": "赵孝成王",
+      "personId": "zhao-xiaochengwang"
+    },
+    {
+      "text": "白起",
+      "personId": "bai-qi"
+    },
+    {
+      "text": "悼襄王",
+      "personId": "zhao-daoxiangwang"
+    },
+    {
+      "text": "乐乘",
+      "personId": "yue-cheng"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "邯郸",
+        "kind": "place",
+        "id": "handan"
+      },
+      {
+        "text": "长平",
+        "kind": "place",
+        "id": "changping",
+        "occurrence": 1
+      },
+      {
+        "text": "寿春",
+        "kind": "place",
+        "id": "shouchun"
+      }
+    ]
+  }
 }

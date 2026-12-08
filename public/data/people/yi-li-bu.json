@@ -103,7 +103,15 @@
           "part": "卷370·伊里布传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "裕谦",
+            "personId": "yu-qian-1841"
+          }
+        ]
+      }
     },
     {
       "id": "yi-li-bu-hui-zhe-jiangning-heyi",
@@ -117,7 +125,15 @@
           "part": "卷370·伊里布传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "耆英",
+            "personId": "qi-ying"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -126,5 +142,29 @@
       "part": "卷370·列传一百五十七（伊里布传）",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "裕谦",
+      "personId": "yu-qian-1841"
+    },
+    {
+      "text": "耆英",
+      "personId": "qi-ying"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "国子监",
+        "kind": "concept",
+        "id": "shuyuan-taixue"
+      },
+      {
+        "text": "镇江",
+        "kind": "place",
+        "id": "zhenjiang"
+      }
+    ]
+  }
 }

@@ -253,7 +253,15 @@
           "part": "高帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "宋顺帝",
+            "personId": "liu-zhun"
+          }
+        ]
+      }
     },
     {
       "id": "ping-guiyang-xiufan",
@@ -282,7 +290,15 @@
           "part": "高帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "沈攸之",
+            "personId": "shen-youzhi"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -290,6 +306,28 @@
       "work": "南齐书",
       "part": "高帝纪",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "陈显达",
+      "personId": "chen-xianda"
+    },
+    {
+      "text": "苍梧王",
+      "personId": "liu-yu-cangwu"
+    },
+    {
+      "text": "袁粲",
+      "personId": "yuan-can"
+    },
+    {
+      "text": "褚渊",
+      "personId": "chu-yuan"
+    },
+    {
+      "text": "沈攸之",
+      "personId": "shen-youzhi"
     }
   ]
 }

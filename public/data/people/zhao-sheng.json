@@ -200,7 +200,20 @@
           "part": "平原君虞卿列傳",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "毛遂",
+            "personId": "mao-sui"
+          },
+          {
+            "text": "邯郸",
+            "kind": "place",
+            "id": "handan"
+          }
+        ]
+      }
     },
     {
       "id": "zhaosheng-handan",
@@ -268,5 +281,66 @@
       "part": "六國年表",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "赵惠文王",
+      "personId": "zhao-he"
+    },
+    {
+      "text": "孝成王",
+      "personId": "zhao-xiaochengwang"
+    },
+    {
+      "text": "赵奢",
+      "personId": "zhao-she"
+    },
+    {
+      "text": "廉颇",
+      "personId": "lian-po"
+    },
+    {
+      "text": "毛遂",
+      "personId": "mao-sui"
+    },
+    {
+      "text": "白起",
+      "personId": "bai-qi"
+    },
+    {
+      "text": "虞卿",
+      "personId": "yu-qing"
+    },
+    {
+      "text": "信陵君",
+      "personId": "wei-wuji"
+    },
+    {
+      "text": "公孙龙",
+      "personId": "gongsun-long"
+    },
+    {
+      "text": "范雎",
+      "personId": "fan-ju"
+    },
+    {
+      "text": "秦昭王",
+      "personId": "ying-ji"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "长平",
+        "kind": "place",
+        "id": "changping"
+      },
+      {
+        "text": "邯郸",
+        "kind": "place",
+        "id": "handan",
+        "occurrence": 1
+      }
+    ]
+  }
 }

@@ -360,7 +360,15 @@
           "part": "卷01·周語上",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "伯阳父",
+            "personId": "bo-yangfu"
+          }
+        ]
+      }
     },
     {
       "id": "fei-shenhou-taizi",
@@ -378,7 +386,19 @@
           "part": "周紀·幽王",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "褒姒",
+            "personId": "bao-si"
+          },
+          {
+            "text": "伯服",
+            "personId": "ji-bofu"
+          }
+        ]
+      }
     },
     {
       "id": "wangshi-fa-shen",
@@ -410,7 +430,20 @@
           "part": "周紀·幽王",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "郑桓公",
+            "personId": "ji-you"
+          },
+          {
+            "text": "犬戎攻幽王",
+            "kind": "event",
+            "id": "quanrong-gong-youwang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -434,5 +467,49 @@
       "part": "卷01·周語上",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "周宣王",
+      "personId": "ji-jing"
+    },
+    {
+      "text": "伯阳父",
+      "personId": "bo-yangfu"
+    },
+    {
+      "text": "褒姒",
+      "personId": "bao-si"
+    },
+    {
+      "text": "伯服",
+      "personId": "ji-bofu"
+    },
+    {
+      "text": "虢石父",
+      "personId": "guo-shifu"
+    },
+    {
+      "text": "伯士",
+      "personId": "bo-shi"
+    },
+    {
+      "text": "郑桓公",
+      "personId": "ji-you"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "犬戎攻幽王",
+        "kind": "event",
+        "id": "quanrong-gong-youwang"
+      },
+      {
+        "text": "西周",
+        "kind": "era",
+        "id": "western-zhou"
+      }
+    ]
+  }
 }

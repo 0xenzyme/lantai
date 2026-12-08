@@ -366,7 +366,19 @@
           "part": "卷一百八十",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "史天泽",
+            "personId": "shi-tianze"
+          },
+          {
+            "text": "阿术",
+            "personId": "a-shu"
+          }
+        ]
+      }
     },
     {
       "id": "dingjiazhou-zhizhan",
@@ -385,7 +397,15 @@
           "part": "卷四十七·本纪第四十七·瀛国公",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "贾似道",
+            "personId": "jia-sidao"
+          }
+        ]
+      }
     },
     {
       "id": "linan-xiangbiao",
@@ -404,7 +424,20 @@
           "part": "卷四十七·本纪第四十七·瀛国公",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "文天祥",
+            "personId": "wen-tianxiang"
+          },
+          {
+            "text": "临安",
+            "kind": "place",
+            "id": "hangzhou"
+          }
+        ]
+      }
     },
     {
       "id": "bo-yan-zu-chengzong",
@@ -450,5 +483,41 @@
       "note": "至元、元贞年号与公元纪年对照",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "史天泽",
+      "personId": "shi-tianze"
+    },
+    {
+      "text": "阿术",
+      "personId": "a-shu"
+    },
+    {
+      "text": "贾似道",
+      "personId": "jia-sidao"
+    },
+    {
+      "text": "文天祥",
+      "personId": "wen-tianxiang"
+    },
+    {
+      "text": "昔里吉",
+      "personId": "xi-li-ji"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "行中书省",
+        "kind": "concept",
+        "id": "xingsheng-zhi"
+      },
+      {
+        "text": "临安",
+        "kind": "place",
+        "id": "hangzhou"
+      }
+    ]
+  }
 }

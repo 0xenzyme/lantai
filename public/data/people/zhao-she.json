@@ -147,7 +147,19 @@
           "part": "卷005",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "廉颇",
+            "personId": "lian-po"
+          },
+          {
+            "text": "蔺相如",
+            "personId": "lin-xiangru"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -171,5 +183,32 @@
       "part": "卷005",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "平原君",
+      "personId": "zhao-sheng"
+    },
+    {
+      "text": "赵惠文王",
+      "personId": "zhao-he"
+    },
+    {
+      "text": "廉颇",
+      "personId": "lian-po"
+    },
+    {
+      "text": "蔺相如",
+      "personId": "lin-xiangru"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "长平之战",
+        "kind": "event",
+        "id": "changping-zhizhan"
+      }
+    ]
+  }
 }

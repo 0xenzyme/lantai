@@ -123,7 +123,16 @@
           "part": "王濬传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "成都",
+            "kind": "place",
+            "id": "chengdu"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -131,6 +140,16 @@
       "work": "晋书",
       "part": "王濬传",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "羊祜",
+      "personId": "yang-hu"
+    },
+    {
+      "text": "王浑",
+      "personId": "wang-hun"
     }
   ]
 }

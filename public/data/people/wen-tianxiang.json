@@ -279,7 +279,21 @@
           "part": "卷四百一十八·文天祥传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "临安",
+            "kind": "place",
+            "id": "hangzhou"
+          },
+          {
+            "text": "镇江",
+            "kind": "place",
+            "id": "zhenjiang"
+          }
+        ]
+      }
     },
     {
       "id": "yashan-zhizhan",
@@ -293,7 +307,24 @@
           "part": "卷四百一十八·文天祥传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "张弘范",
+            "personId": "zhang-hongfan"
+          },
+          {
+            "text": "张世杰",
+            "personId": "zhang-shijie"
+          },
+          {
+            "text": "崖山",
+            "kind": "place",
+            "id": "yashan"
+          }
+        ]
+      }
     },
     {
       "id": "wen-tianxiang-jiuyi",
@@ -308,7 +339,15 @@
           "part": "卷四百一十八·文天祥传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "忽必烈",
+            "personId": "hu-bi-lie"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -327,5 +366,55 @@
       "part": "卷一百七十九至卷一百八十六",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "贾似道",
+      "personId": "jia-sidao"
+    },
+    {
+      "text": "谢道清",
+      "personId": "xie-daoqing"
+    },
+    {
+      "text": "赵昰",
+      "personId": "zhao-shi"
+    },
+    {
+      "text": "张弘范",
+      "personId": "zhang-hongfan"
+    },
+    {
+      "text": "张世杰",
+      "personId": "zhang-shijie"
+    },
+    {
+      "text": "忽必烈",
+      "personId": "hu-bi-lie"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "临安",
+        "kind": "place",
+        "id": "hangzhou"
+      },
+      {
+        "text": "镇江",
+        "kind": "place",
+        "id": "zhenjiang"
+      },
+      {
+        "text": "扬州",
+        "kind": "place",
+        "id": "yangzhou"
+      },
+      {
+        "text": "崖山",
+        "kind": "place",
+        "id": "yashan"
+      }
+    ]
+  }
 }

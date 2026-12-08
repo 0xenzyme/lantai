@@ -1,4 +1,54 @@
 {
+  "proseLinks": {
+    "body": [
+      {
+        "text": "李冰",
+        "personId": "li-bing"
+      },
+      {
+        "text": "郭守敬",
+        "personId": "guo-shoujing"
+      },
+      {
+        "text": "苏轼",
+        "personId": "su-shi"
+      },
+      {
+        "text": "贾鲁",
+        "personId": "jia-lu"
+      },
+      {
+        "text": "潘季驯",
+        "personId": "pan-jixun"
+      },
+      {
+        "text": "徐州",
+        "kind": "place",
+        "id": "xuzhou"
+      }
+    ],
+    "summary": [
+      {
+        "text": "苏轼",
+        "personId": "su-shi"
+      },
+      {
+        "text": "贾鲁",
+        "personId": "jia-lu"
+      },
+      {
+        "text": "潘季驯",
+        "personId": "pan-jixun"
+      }
+    ],
+    "member:su-shi": [
+      {
+        "text": "徐州",
+        "kind": "place",
+        "id": "xuzhou"
+      }
+    ]
+  },
   "id": "lidai-zhishui",
   "status": "published",
   "name": "历代治水名臣",
@@ -91,7 +141,27 @@
       "activePlaces": [
         "chengdu"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "秦孝文王",
+          "personId": "ying-zhu"
+        },
+        {
+          "text": "秦昭王",
+          "personId": "ying-ji"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "成都",
+            "kind": "place",
+            "id": "chengdu",
+            "occurrence": 2
+          }
+        ]
+      }
     },
     {
       "id": "su-shi",
@@ -127,7 +197,69 @@
       "activePlaces": [
         "fengxiang"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "苏洵",
+          "personId": "su-xun"
+        },
+        {
+          "text": "苏辙",
+          "personId": "su-zhe"
+        },
+        {
+          "text": "欧阳修",
+          "personId": "ou-yangxiu"
+        },
+        {
+          "text": "王安石",
+          "personId": "wang-anshi"
+        },
+        {
+          "text": "司马光",
+          "personId": "sima-guang"
+        },
+        {
+          "text": "程颐",
+          "personId": "cheng-yi"
+        },
+        {
+          "text": "章惇",
+          "personId": "zhang-dun"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "熙宁变法",
+            "kind": "event",
+            "id": "xining-bianfa"
+          },
+          {
+            "text": "徐州",
+            "kind": "place",
+            "id": "xuzhou",
+            "occurrence": 1
+          },
+          {
+            "text": "免役法",
+            "kind": "concept",
+            "id": "qingmiao-yifa"
+          },
+          {
+            "text": "宋四家",
+            "kind": "collection",
+            "id": "song-si-jia"
+          }
+        ]
+      },
+      "aliases": [
+        "苏轼",
+        "苏子瞻",
+        "苏东坡",
+        "东坡居士",
+        "苏文忠"
+      ]
     },
     {
       "id": "guo-shoujing",
@@ -155,7 +287,22 @@
       "activePlaces": [
         "beijing"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "张文谦",
+          "personId": "zhang-wenqian"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "西夏",
+            "kind": "era",
+            "id": "xixia"
+          }
+        ]
+      }
     },
     {
       "id": "jia-lu",
@@ -207,7 +354,20 @@
         "ming"
       ],
       "gender": "male",
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "张居正",
+          "personId": "zhang-juzheng"
+        },
+        {
+          "text": "申时行",
+          "personId": "shen-shixing"
+        }
+      ],
+      "aliases": [
+        "时良"
+      ]
     },
     {
       "id": "lin-zexu",
@@ -235,7 +395,22 @@
         "guangzhou",
         "kaifeng"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "关天培",
+          "personId": "guan-tianpei"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "广州",
+            "kind": "place",
+            "id": "guangzhou"
+          }
+        ]
+      }
     }
   ],
   "resolvedRelations": [],

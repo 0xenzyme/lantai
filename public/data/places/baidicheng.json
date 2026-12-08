@@ -20,6 +20,24 @@
     "three-kingdoms",
     "tang"
   ],
+  "proseLinks": {
+    "summary": [
+      {
+        "text": "刘备",
+        "personId": "liu-bei"
+      },
+      {
+        "text": "杜甫",
+        "personId": "du-fu"
+      }
+    ],
+    "role:1": [
+      {
+        "text": "杜甫",
+        "personId": "du-fu"
+      }
+    ]
+  },
   "contractVersion": 1,
   "eraRoles": [
     {
@@ -92,7 +110,44 @@
           "part": "蜀书·先主传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "刘备",
+            "personId": "liu-bei"
+          },
+          {
+            "text": "陆逊",
+            "personId": "lu-xun"
+          },
+          {
+            "text": "夷陵",
+            "kind": "place",
+            "id": "yiling"
+          },
+          {
+            "text": "白帝城",
+            "kind": "place",
+            "id": "baidicheng"
+          }
+        ],
+        "result": [
+          {
+            "text": "陆逊",
+            "personId": "lu-xun"
+          },
+          {
+            "text": "刘备",
+            "personId": "liu-bei"
+          },
+          {
+            "text": "白帝城",
+            "kind": "place",
+            "id": "baidicheng"
+          }
+        ]
+      }
     },
     {
       "id": "baidi-tuogu",
@@ -142,7 +197,46 @@
           "part": "蜀书·诸葛亮传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "刘备",
+            "personId": "liu-bei"
+          },
+          {
+            "text": "诸葛亮",
+            "personId": "zhuge-liang"
+          },
+          {
+            "text": "刘禅",
+            "personId": "liu-shan"
+          },
+          {
+            "text": "李严",
+            "personId": "li-yan-shu"
+          },
+          {
+            "text": "白帝城",
+            "kind": "place",
+            "id": "baidicheng"
+          }
+        ],
+        "result": [
+          {
+            "text": "刘备",
+            "personId": "liu-bei"
+          },
+          {
+            "text": "诸葛亮",
+            "personId": "zhuge-liang"
+          },
+          {
+            "text": "刘禅",
+            "personId": "liu-shan"
+          }
+        ]
+      }
     }
   ],
   "people": [
@@ -183,6 +277,15 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "eastern-han",
+        "three-kingdoms"
+      ],
+      "aliases": [
+        "刘备",
+        "刘玄德",
+        "汉昭烈帝"
+      ],
       "roles": [
         "event",
         "experience",
@@ -225,6 +328,14 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "eastern-han",
+        "three-kingdoms"
+      ],
+      "aliases": [
+        "陆逊",
+        "陆伯言"
+      ],
       "roles": [
         "event",
         "experience"
@@ -257,6 +368,14 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "eastern-han",
+        "three-kingdoms"
+      ],
+      "aliases": [
+        "潘璋",
+        "潘文珪"
+      ],
       "roles": [
         "event",
         "experience"
@@ -294,6 +413,14 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "eastern-han",
+        "three-kingdoms"
+      ],
+      "aliases": [
+        "朱然",
+        "朱义封"
+      ],
       "roles": [
         "event",
         "experience"
@@ -331,6 +458,15 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "eastern-han",
+        "three-kingdoms"
+      ],
+      "aliases": [
+        "李严",
+        "李正方",
+        "李平"
+      ],
       "roles": [
         "event",
         "experience",
@@ -371,6 +507,16 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "eastern-han",
+        "three-kingdoms",
+        "western-jin"
+      ],
+      "aliases": [
+        "刘禅",
+        "刘公嗣",
+        "安乐公"
+      ],
       "roles": [
         "event",
         "experience"
@@ -414,6 +560,15 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "eastern-han",
+        "three-kingdoms"
+      ],
+      "aliases": [
+        "诸葛亮",
+        "诸葛孔明",
+        "武侯"
+      ],
       "roles": [
         "event",
         "experience",
@@ -453,6 +608,15 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "eastern-han",
+        "three-kingdoms"
+      ],
+      "aliases": [
+        "赵云",
+        "赵子龙",
+        "赵顺平"
+      ],
       "roles": [
         "active"
       ]
@@ -495,6 +659,16 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "tang"
+      ],
+      "aliases": [
+        "李白",
+        "李太白",
+        "李青莲",
+        "诗仙",
+        "青莲居士"
+      ],
       "roles": [
         "experience",
         "active"
@@ -540,6 +714,16 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "tang"
+      ],
+      "aliases": [
+        "杜甫",
+        "杜子美",
+        "杜少陵",
+        "杜工部",
+        "诗圣"
+      ],
       "roles": [
         "experience",
         "active"
@@ -581,6 +765,15 @@
         "birthPlaceId": "suzhou",
         "lane": ""
       },
+      "eraIds": [
+        "liao",
+        "song"
+      ],
+      "aliases": [
+        "丁谓之",
+        "丁公言",
+        "晋国公"
+      ],
       "roles": [
         "experience"
       ],
@@ -595,6 +788,26 @@
   ],
   "collectionRecords": [
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "诸葛亮",
+            "personId": "zhuge-liang"
+          },
+          {
+            "text": "蒋琬",
+            "personId": "jiang-wan"
+          },
+          {
+            "text": "董允",
+            "personId": "dong-yun"
+          },
+          {
+            "text": "费祎",
+            "personId": "fei-yi"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "shuhan-sixiang",
       "name": "蜀汉四相",
@@ -641,6 +854,30 @@
       "featuredMembers": []
     },
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "鲁肃",
+            "personId": "lu-su"
+          },
+          {
+            "text": "孙权",
+            "personId": "sun-quan"
+          },
+          {
+            "text": "周瑜",
+            "personId": "zhou-yu"
+          },
+          {
+            "text": "陆逊",
+            "personId": "lu-xun"
+          },
+          {
+            "text": "吕蒙",
+            "personId": "lv-meng"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "dongwu-mingjiang",
       "name": "东吴名将",
@@ -677,6 +914,34 @@
       "featuredMembers": []
     },
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "霍光",
+            "personId": "huo-guang"
+          },
+          {
+            "text": "诸葛亮",
+            "personId": "zhuge-liang"
+          },
+          {
+            "text": "司马懿",
+            "personId": "sima-yi"
+          },
+          {
+            "text": "张居正",
+            "personId": "zhang-juzheng"
+          },
+          {
+            "text": "多尔衮",
+            "personId": "duo-er-gun"
+          },
+          {
+            "text": "鳌拜",
+            "personId": "ao-bai"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "lidai-fuzheng-dachen",
       "name": "历代辅政大臣",
@@ -815,9 +1080,34 @@
   ],
   "eraBreakdown": [
     {
+      "eraId": "eastern-han",
+      "eraName": "东汉",
+      "eventCount": 0
+    },
+    {
       "eraId": "three-kingdoms",
       "eraName": "三国",
       "eventCount": 2
+    },
+    {
+      "eraId": "western-jin",
+      "eraName": "西晋",
+      "eventCount": 0
+    },
+    {
+      "eraId": "tang",
+      "eraName": "唐",
+      "eventCount": 0
+    },
+    {
+      "eraId": "liao",
+      "eraName": "辽",
+      "eventCount": 0
+    },
+    {
+      "eraId": "song",
+      "eraName": "宋",
+      "eventCount": 0
     }
   ]
 }

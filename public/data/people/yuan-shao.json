@@ -294,7 +294,15 @@
           "part": "卷59",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "董卓",
+            "personId": "dong-zhuo"
+          }
+        ]
+      }
     },
     {
       "id": "ling-jizhou-mu",
@@ -313,7 +321,15 @@
           "part": "卷60",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "公孙瓒",
+            "personId": "gongsun-zan"
+          }
+        ]
+      }
     },
     {
       "id": "mie-gongsun-zan-ding-youzhou",
@@ -352,7 +368,20 @@
           "part": "魏书·董二袁刘传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "曹操",
+            "personId": "cao-cao"
+          },
+          {
+            "text": "官渡",
+            "kind": "place",
+            "id": "guandu"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -386,5 +415,41 @@
       "part": "卷64",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "赵忠",
+      "personId": "zhao-zhong"
+    },
+    {
+      "text": "何进",
+      "personId": "he-jin"
+    },
+    {
+      "text": "董卓",
+      "personId": "dong-zhuo"
+    },
+    {
+      "text": "公孙瓒",
+      "personId": "gongsun-zan"
+    },
+    {
+      "text": "曹操",
+      "personId": "cao-cao"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      },
+      {
+        "text": "官渡",
+        "kind": "place",
+        "id": "guandu"
+      }
+    ]
+  }
 }

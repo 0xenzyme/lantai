@@ -1,4 +1,82 @@
 {
+  "proseLinks": {
+    "body": [
+      {
+        "text": "顾宪成",
+        "personId": "gu-xiancheng"
+      },
+      {
+        "text": "高攀龙",
+        "personId": "gao-panlong"
+      },
+      {
+        "text": "杨涟",
+        "personId": "yang-lian"
+      },
+      {
+        "text": "左光斗",
+        "personId": "zuo-guangdou"
+      },
+      {
+        "text": "周顺昌",
+        "personId": "zhou-shunchang"
+      }
+    ],
+    "summary": [
+      {
+        "text": "顾宪成",
+        "personId": "gu-xiancheng"
+      },
+      {
+        "text": "高攀龙",
+        "personId": "gao-panlong"
+      },
+      {
+        "text": "周顺昌",
+        "personId": "zhou-shunchang"
+      }
+    ],
+    "listBasis": [
+      {
+        "text": "顾宪成",
+        "personId": "gu-xiancheng"
+      },
+      {
+        "text": "高攀龙",
+        "personId": "gao-panlong"
+      },
+      {
+        "text": "杨涟",
+        "personId": "yang-lian"
+      },
+      {
+        "text": "左光斗",
+        "personId": "zuo-guangdou"
+      },
+      {
+        "text": "周顺昌",
+        "personId": "zhou-shunchang"
+      }
+    ],
+    "member:gao-panlong": [
+      {
+        "text": "顾宪成",
+        "personId": "gu-xiancheng"
+      }
+    ],
+    "member:yang-lian": [
+      {
+        "text": "左光斗",
+        "personId": "zuo-guangdou"
+      }
+    ],
+    "member:zuo-guangdou": [
+      {
+        "text": "杨涟",
+        "personId": "yang-lian"
+      }
+    ]
+  },
   "id": "donglin-renwu",
   "status": "published",
   "name": "东林党人物",
@@ -93,7 +171,17 @@
         "ming"
       ],
       "gender": "male",
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "王锡爵",
+          "personId": "wang-xijue"
+        },
+        {
+          "text": "高攀龙",
+          "personId": "gao-panlong"
+        }
+      ]
     },
     {
       "id": "gao-panlong",
@@ -118,7 +206,21 @@
         "ming"
       ],
       "gender": "male",
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "王锡爵",
+          "personId": "wang-xijue"
+        },
+        {
+          "text": "顾宪成",
+          "personId": "gu-xiancheng"
+        },
+        {
+          "text": "邹元标",
+          "personId": "zou-yuanbiao"
+        }
+      ]
     },
     {
       "id": "yang-lian",
@@ -144,7 +246,29 @@
         "ming"
       ],
       "gender": "male",
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "郑贵妃",
+          "personId": "zheng-guifei"
+        },
+        {
+          "text": "左光斗",
+          "personId": "zuo-guangdou"
+        },
+        {
+          "text": "魏忠贤",
+          "personId": "wei-zhongxian"
+        },
+        {
+          "text": "魏广微",
+          "personId": "wei-guangwei"
+        }
+      ],
+      "aliases": [
+        "文孺",
+        "大洪"
+      ]
     },
     {
       "id": "zuo-guangdou",
@@ -171,7 +295,20 @@
         "ming"
       ],
       "gender": "male",
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "杨涟",
+          "personId": "yang-lian"
+        },
+        {
+          "text": "魏忠贤",
+          "personId": "wei-zhongxian"
+        }
+      ],
+      "aliases": [
+        "遗直"
+      ]
     },
     {
       "id": "zhou-shunchang",
@@ -202,7 +339,25 @@
         "suzhou",
         "beijing"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "魏忠贤",
+          "personId": "wei-zhongxian"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "福州",
+            "kind": "place",
+            "id": "fuzhou"
+          }
+        ]
+      },
+      "aliases": [
+        "景文"
+      ]
     }
   ],
   "resolvedRelations": [

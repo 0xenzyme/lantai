@@ -119,7 +119,19 @@
           "part": "卷61·吴世家第一·徐温",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "杨行密",
+            "personId": "yang-xingmi"
+          },
+          {
+            "text": "杨渥",
+            "personId": "yang-wo"
+          }
+        ]
+      }
     },
     {
       "id": "zhan-zhang-hao",
@@ -134,7 +146,15 @@
           "part": "卷61·吴世家第一·徐温",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "杨渥",
+            "personId": "yang-wo"
+          }
+        ]
+      }
     },
     {
       "id": "jinling-yaojue",
@@ -148,7 +168,15 @@
           "part": "卷61·吴世家第一·徐温",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "杨隆演",
+            "personId": "yang-longyan"
+          }
+        ]
+      }
     },
     {
       "id": "wu-wang-guo",
@@ -163,7 +191,15 @@
           "part": "卷61·吴世家第一·徐温",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "杨隆演",
+            "personId": "yang-longyan"
+          }
+        ]
+      }
     },
     {
       "id": "shunyi-qi-nian",
@@ -186,5 +222,37 @@
       "part": "卷61·吴世家第一·徐温",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "杨行密",
+      "personId": "yang-xingmi"
+    },
+    {
+      "text": "杨渥",
+      "personId": "yang-wo"
+    },
+    {
+      "text": "杨隆演",
+      "personId": "yang-longyan"
+    },
+    {
+      "text": "徐知诰",
+      "personId": "li-bian"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "金陵",
+        "kind": "place",
+        "id": "nanjing"
+      },
+      {
+        "text": "临安",
+        "kind": "place",
+        "id": "hangzhou"
+      }
+    ]
+  }
 }

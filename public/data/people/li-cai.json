@@ -140,7 +140,15 @@
           "part": "卷017·景武昭宣元成功臣表",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "卫青",
+            "personId": "wei-qing"
+          }
+        ]
+      }
     },
     {
       "id": "yushidafu",
@@ -234,5 +242,33 @@
       "part": "卷020·建元以来侯者年表",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "李广",
+      "personId": "li-guang"
+    },
+    {
+      "text": "卫青",
+      "personId": "wei-qing"
+    },
+    {
+      "text": "公孙弘",
+      "personId": "gongsun-hong"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "漠北",
+        "kind": "place",
+        "id": "mobei"
+      },
+      {
+        "text": "漠北之战",
+        "kind": "event",
+        "id": "mobei-zhizhan"
+      }
+    ]
+  }
 }

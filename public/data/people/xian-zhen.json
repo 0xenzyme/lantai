@@ -209,7 +209,15 @@
           "part": "晉世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "晋文公",
+            "personId": "ji-chonger"
+          }
+        ]
+      }
     },
     {
       "id": "ji-zhizhan",
@@ -252,5 +260,32 @@
       "part": "晉語四",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "晋文公",
+      "personId": "ji-chonger"
+    },
+    {
+      "text": "郤縠",
+      "personId": "xi-hu"
+    },
+    {
+      "text": "子玉",
+      "personId": "zi-yu"
+    },
+    {
+      "text": "狐偃",
+      "personId": "hu-yan"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "城濮",
+        "kind": "place",
+        "id": "chengpu"
+      }
+    ]
+  }
 }

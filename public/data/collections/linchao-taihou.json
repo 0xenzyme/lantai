@@ -1,4 +1,73 @@
 {
+  "proseLinks": {
+    "body": [
+      {
+        "text": "吕雉",
+        "personId": "lv-zhi"
+      },
+      {
+        "text": "邓绥",
+        "personId": "deng-sui"
+      },
+      {
+        "text": "司马光",
+        "personId": "sima-guang"
+      },
+      {
+        "text": "慈禧",
+        "personId": "ci-xi"
+      },
+      {
+        "text": "武则天",
+        "personId": "wu-zetian"
+      },
+      {
+        "text": "东汉",
+        "kind": "era",
+        "id": "eastern-han"
+      },
+      {
+        "text": "唐朝",
+        "kind": "era",
+        "id": "tang"
+      }
+    ],
+    "summary": [
+      {
+        "text": "吕雉",
+        "personId": "lv-zhi"
+      },
+      {
+        "text": "慈禧",
+        "personId": "ci-xi"
+      }
+    ],
+    "listBasis": [
+      {
+        "text": "武则天",
+        "personId": "wu-zetian"
+      }
+    ],
+    "member:gao-taotao": [
+      {
+        "text": "司马光",
+        "personId": "sima-guang"
+      }
+    ],
+    "member:wu-zetian": [
+      {
+        "text": "唐朝",
+        "kind": "era",
+        "id": "tang"
+      }
+    ],
+    "member:sima-guang": [
+      {
+        "text": "高太后",
+        "personId": "gao-taotao"
+      }
+    ]
+  },
   "id": "linchao-taihou",
   "status": "published",
   "name": "临朝太后",
@@ -123,7 +192,64 @@
       "activePlaces": [
         "changan"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "刘邦",
+          "personId": "liu-bang"
+        },
+        {
+          "text": "项羽",
+          "personId": "xiang-yu"
+        },
+        {
+          "text": "陈平",
+          "personId": "chen-ping"
+        },
+        {
+          "text": "周勃",
+          "personId": "zhou-bo"
+        },
+        {
+          "text": "审食其",
+          "personId": "shen-shiju"
+        },
+        {
+          "text": "吕产",
+          "personId": "lv-chan"
+        },
+        {
+          "text": "吕禄",
+          "personId": "lv-lu"
+        },
+        {
+          "text": "齐哀王",
+          "personId": "liu-xiang-qi"
+        },
+        {
+          "text": "灌婴",
+          "personId": "guan-ying"
+        },
+        {
+          "text": "刘恒",
+          "personId": "liu-heng"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          }
+        ]
+      },
+      "aliases": [
+        "吕雉",
+        "吕后",
+        "高后",
+        "吕太后"
+      ]
     },
     {
       "id": "deng-sui",
@@ -153,7 +279,35 @@
       "activePlaces": [
         "luoyang"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "邓禹",
+          "personId": "deng-yu"
+        },
+        {
+          "text": "邓骘",
+          "personId": "deng-zhi-121"
+        },
+        {
+          "text": "曹大家",
+          "personId": "ban-zhao"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      },
+      "aliases": [
+        "邓绥",
+        "和熹皇后",
+        "邓太后"
+      ]
     },
     {
       "id": "gao-taotao",
@@ -182,7 +336,33 @@
       "activePlaces": [
         "kaifeng"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "慈圣光献皇后",
+          "personId": "cao-huanghou"
+        },
+        {
+          "text": "司马光",
+          "personId": "sima-guang"
+        },
+        {
+          "text": "吕公著",
+          "personId": "lv-gongzhu"
+        },
+        {
+          "text": "文彦博",
+          "personId": "wen-yanbo"
+        },
+        {
+          "text": "蔡确",
+          "personId": "cai-que"
+        }
+      ],
+      "aliases": [
+        "宣仁圣烈皇后",
+        "高太后"
+      ]
     },
     {
       "id": "ci-xi",
@@ -212,7 +392,29 @@
         "taiyuan",
         "changan"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "载淳",
+          "personId": "tong-zhi"
+        },
+        {
+          "text": "肃顺",
+          "personId": "su-shun"
+        },
+        {
+          "text": "慈安",
+          "personId": "ci-an"
+        },
+        {
+          "text": "载湉",
+          "personId": "guang-xu"
+        },
+        {
+          "text": "载沣",
+          "personId": "zai-feng"
+        }
+      ]
     }
   ],
   "relatedPeopleRecords": [
@@ -243,7 +445,71 @@
         "changan",
         "luoyang"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "唐高宗李治",
+          "personId": "li-zhi"
+        },
+        {
+          "text": "长孙无忌",
+          "personId": "zhangsun-wu-ji"
+        },
+        {
+          "text": "褚遂良",
+          "personId": "chu-sui-liang"
+        },
+        {
+          "text": "李显",
+          "personId": "li-xian"
+        },
+        {
+          "text": "李旦",
+          "personId": "li-dan"
+        },
+        {
+          "text": "狄仁杰",
+          "personId": "di-ren-jie"
+        },
+        {
+          "text": "姚崇",
+          "personId": "yao-chong"
+        },
+        {
+          "text": "张柬之",
+          "personId": "zhang-jian-zhi"
+        },
+        {
+          "text": "崔玄暐",
+          "personId": "cui-xuanwei"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "唐朝",
+            "kind": "era",
+            "id": "tang"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          },
+          {
+            "text": "神龙政变",
+            "kind": "event",
+            "id": "shenlong-zhibian"
+          }
+        ]
+      },
+      "aliases": [
+        "武则天",
+        "武曌",
+        "武媚娘",
+        "则天皇后",
+        "圣神皇帝"
+      ]
     },
     {
       "id": "sima-guang",
@@ -277,7 +543,53 @@
         "kaifeng",
         "luoyang"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "宋神宗",
+          "personId": "zhao-xu"
+        },
+        {
+          "text": "王安石",
+          "personId": "wang-anshi"
+        },
+        {
+          "text": "范祖禹",
+          "personId": "fan-zuyu"
+        },
+        {
+          "text": "高太后",
+          "personId": "gao-taotao"
+        },
+        {
+          "text": "吕公著",
+          "personId": "lv-gongzhu"
+        },
+        {
+          "text": "苏轼",
+          "personId": "su-shi"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "王安石变法",
+            "kind": "event",
+            "id": "xining-bianfa"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      },
+      "aliases": [
+        "司马光",
+        "司马君实",
+        "司马温公",
+        "司马文正"
+      ]
     }
   ],
   "resolvedRelations": [
@@ -365,7 +677,31 @@
           "note": "皇太后復垂簾於便殿訓政",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "谭嗣同",
+            "personId": "tan-sitong"
+          },
+          {
+            "text": "康有为",
+            "personId": "kang-youwei"
+          },
+          {
+            "text": "梁启超",
+            "personId": "liang-qichao"
+          },
+          {
+            "text": "袁世凯",
+            "personId": "yuan-shikai"
+          },
+          {
+            "text": "慈禧",
+            "personId": "ci-xi"
+          }
+        ]
+      }
     },
     {
       "id": "yuanyou-genghua",
@@ -420,7 +756,15 @@
           "part": "卷三百三十六",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "司马光",
+            "personId": "sima-guang"
+          }
+        ]
+      }
     }
   ]
 }

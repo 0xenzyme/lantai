@@ -113,7 +113,16 @@
           "part": "卷283·儒林传二·湛若水",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "国子监",
+            "kind": "concept",
+            "id": "shuyuan-taixue"
+          }
+        ]
+      }
     },
     {
       "id": "ge-wu-tong",
@@ -168,7 +177,16 @@
           "part": "卷283·儒林传二·湛若水",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "国子监",
+            "kind": "concept",
+            "id": "shuyuan-taixue"
+          }
+        ]
+      }
     },
     {
       "id": "hui-shi-ru-hanlin",
@@ -220,5 +238,28 @@
       "part": "卷283·儒林传二·湛若水",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "陈献章",
+      "personId": "chen-xianzhang"
+    },
+    {
+      "text": "王守仁",
+      "personId": "wang-shouren"
+    },
+    {
+      "text": "邹守益",
+      "personId": "zou-shouyi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "国子监",
+        "kind": "concept",
+        "id": "shuyuan-taixue"
+      }
+    ]
+  }
 }

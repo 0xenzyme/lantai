@@ -207,7 +207,20 @@
           "part": "卷41",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李宪",
+            "personId": "li-xian-donghan"
+          },
+          {
+            "text": "寿春",
+            "kind": "place",
+            "id": "shouchun"
+          }
+        ]
+      }
     },
     {
       "id": "dai-laishe-ping-wudu",
@@ -238,7 +251,19 @@
           "part": "卷42",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "来歙",
+            "personId": "lai-she"
+          },
+          {
+            "text": "马援",
+            "personId": "ma-yuan"
+          }
+        ]
+      }
     },
     {
       "id": "tun-beibian-zhangsai",
@@ -260,7 +285,19 @@
           "part": "卷43",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "朱祐",
+            "personId": "zhu-you"
+          },
+          {
+            "text": "杜茂",
+            "personId": "du-mao"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -309,5 +346,36 @@
       "part": "卷8",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "李宪",
+      "personId": "li-xian-donghan"
+    },
+    {
+      "text": "来歙",
+      "personId": "lai-she"
+    },
+    {
+      "text": "马援",
+      "personId": "ma-yuan"
+    },
+    {
+      "text": "朱祐",
+      "personId": "zhu-you"
+    },
+    {
+      "text": "杜茂",
+      "personId": "du-mao"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "寿春",
+        "kind": "place",
+        "id": "shouchun"
+      }
+    ]
+  }
 }

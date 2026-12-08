@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState, type FormEvent, type KeyboardEvent as ReactKeyboardEvent } from 'react';
+import { QUICK_SEARCH_EVENT } from './navigation-events';
 import { openSiteUrl } from '../site/context';
 import { ICON_PATHS, type IconId } from '../site/icons';
 
@@ -90,6 +91,7 @@ export function SiteHeader({ section, query = '' }: NavigationContext) {
   const helpDialogRef = useRef<HTMLDialogElement>(null);
   const dialogTriggerRef = useRef<HTMLElement | null>(null);
   const lastSectionRef = useRef<SiteSection>(section);
+  const shortcut = typeof navigator !== 'undefined' && /Mac|iPhone|iPad/.test(navigator.platform) ? '⌘K' : 'Ctrl K';
   const exploreActive = EXPLORE_SECTIONS.has(section);
 
   useEffect(() => {
@@ -233,7 +235,21 @@ export function SiteHeader({ section, query = '' }: NavigationContext) {
 
   return (
     <>
-      <a className="lt-skip-link" href="#main-content">
+      <a
+        className="lt-skip-link"
+        href="#main-content"
+        data-site-link={section !== 'timeline' || undefined}
+        onClick={(event) => {
+          // 旧年表用 hash 编码专题，跳到画布时保留该地址。
+          if (section !== 'timeline') return;
+          const main = document.getElementById('main-content');
+          if (main) {
+            event.preventDefault();
+            main.focus({ preventScroll: true });
+            main.scrollIntoView({ block: 'start' });
+          }
+        }}
+      >
         跳到主内容
       </a>
       <header className="lt-site-header" onKeyDown={onMenuKeyDown}>
@@ -248,7 +264,11 @@ export function SiteHeader({ section, query = '' }: NavigationContext) {
         <span className="lt-brand-tagline">纵横千年，人物相望</span>
         <nav className="lt-main-nav" aria-label="主导航">
           {NAV_ITEMS.map(([id, href, label, iconId]) => (
-            <a key={id} {...linkProps(id, href)}>
+            <a
+              key={id}
+              title={id === 'collections' ? '按主题策展的人物系列' : id === 'eras' ? '朝代与政权分期' : undefined}
+              {...linkProps(id, href)}
+            >
               <Icon id={iconId} />
               <span>{label}</span>
             </a>
@@ -329,9 +349,15 @@ export function SiteHeader({ section, query = '' }: NavigationContext) {
               placeholder="搜人物、事件、年份、地名、制度"
               required
             />
-            <kbd className="lt-global-search-kbd" aria-hidden="true">
-              ⌘K
-            </kbd>
+            <button
+              className="lt-global-search-kbd"
+              type="button"
+              aria-label="打开快速查找"
+              aria-haspopup="dialog"
+              onClick={() => window.dispatchEvent(new Event(QUICK_SEARCH_EVENT))}
+            >
+              <kbd>{shortcut}</kbd>
+            </button>
             <input type="hidden" name="type" value="all" />
           </div>
         </form>
@@ -386,11 +412,14 @@ export function SiteHeader({ section, query = '' }: NavigationContext) {
         hidden={!menuOpen}
         onKeyDown={onMenuKeyDown}
       >
-        {NAV_ITEMS.map(([id, href, label]) => (
-          <a key={id} {...linkProps(id, href)} onClick={() => setMenuOpen(false)}>
-            {label}
-          </a>
-        ))}
+        <div className="lt-site-menu-group">
+          {NAV_ITEMS.map(([id, href, label, iconId]) => (
+            <a key={id} {...linkProps(id, href)} onClick={() => setMenuOpen(false)}>
+              <Icon id={iconId} />
+              <span>{label}</span>
+            </a>
+          ))}
+        </div>
         <p className="lt-site-menu-group-label" id="lt-site-menu-explore-label">
           深度探索
         </p>
@@ -443,10 +472,10 @@ export function SiteHeader({ section, query = '' }: NavigationContext) {
         </div>
         <h3>年表</h3>
         <ul>
-          <li>滚轮缩放时间窗，拖动平移；点击人物或事件查看预览。</li>
-          <li>底部朝代带可按年代跳转；底部王朝轨切换朝代与主题。</li>
-          <li>键盘：画布聚焦后，左右方向键平移，加号减号缩放。</li>
-          <li>「分类」选择显示的泳道与事件类型；「导出」保存 PNG 或 SVG。</li>
+          <li>滚轮（触屏双指捏合）缩放时间窗，拖动平移；点击人物或事件查看预览。</li>
+          <li>底部朝代带中，「打开专题」进入对应的人物专题；「定位年代」查看那段年份的资料，可包含并行政权。</li>
+          <li>键盘：画布聚焦后，左右方向键平移，加减号缩放，数字 0 复位视窗，Esc 关闭详情卡。</li>
+          <li>「分类」选择显示的泳道与事件类型；「导出」保存当前视窗为 PNG 或 SVG。</li>
         </ul>
         <h3>全站检索与分享</h3>
         <ul>

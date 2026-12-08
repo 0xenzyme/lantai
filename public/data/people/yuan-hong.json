@@ -271,7 +271,20 @@
           "part": "高祖纪上",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "冯太后",
+            "personId": "feng-taihou"
+          },
+          {
+            "text": "均田制",
+            "kind": "concept",
+            "id": "juntian-zhi"
+          }
+        ]
+      }
     },
     {
       "id": "xiaowen-qiandu",
@@ -285,7 +298,21 @@
           "part": "高祖纪下",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          },
+          {
+            "text": "平城",
+            "kind": "place",
+            "id": "datong"
+          }
+        ]
+      }
     },
     {
       "id": "longmen-shiku",
@@ -337,5 +364,49 @@
       "part": "卷138",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "献文帝",
+      "personId": "tuoba-hong"
+    },
+    {
+      "text": "冯太后",
+      "personId": "feng-taihou"
+    },
+    {
+      "text": "咸阳王",
+      "personId": "yuan-xi"
+    },
+    {
+      "text": "李冲",
+      "personId": "li-chong"
+    },
+    {
+      "text": "萧衍",
+      "personId": "xiao-yan"
+    },
+    {
+      "text": "陈显达",
+      "personId": "chen-xianda"
+    },
+    {
+      "text": "王肃",
+      "personId": "wang-su-gongyi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "平城",
+        "kind": "place",
+        "id": "datong"
+      },
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

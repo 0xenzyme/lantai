@@ -130,7 +130,16 @@
           "part": "卷46·唐末帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "凤翔",
+            "kind": "place",
+            "id": "fengxiang"
+          }
+        ]
+      }
     },
     {
       "id": "shi-jingtang-jie-bing",
@@ -144,7 +153,20 @@
           "part": "卷48·唐末帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "石敬瑭",
+            "personId": "shi-jingtang"
+          },
+          {
+            "text": "晋阳",
+            "kind": "place",
+            "id": "taiyuan"
+          }
+        ]
+      }
     },
     {
       "id": "burns-at-xuanwu",
@@ -159,7 +181,15 @@
           "part": "卷48·唐末帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "石敬瑭",
+            "personId": "shi-jingtang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -173,5 +203,35 @@
       "part": "卷48·唐末帝纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "李嗣源",
+      "personId": "li-siyuan"
+    },
+    {
+      "text": "石敬瑭",
+      "personId": "shi-jingtang"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      },
+      {
+        "text": "凤翔",
+        "kind": "place",
+        "id": "fengxiang",
+        "occurrence": 2
+      },
+      {
+        "text": "晋阳",
+        "kind": "place",
+        "id": "taiyuan"
+      }
+    ]
+  }
 }

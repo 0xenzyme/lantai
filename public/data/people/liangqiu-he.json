@@ -159,7 +159,19 @@
           "part": "卷088·儒林传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "杨何",
+            "personId": "yang-he"
+          },
+          {
+            "text": "田王孙",
+            "personId": "tian-wangsun"
+          }
+        ]
+      }
     },
     {
       "id": "de-zhao",
@@ -223,7 +235,15 @@
           "part": "卷088·儒林传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "孟喜",
+            "personId": "meng-xi"
+          }
+        ]
+      }
     },
     {
       "id": "chuan-zi-lin",
@@ -237,7 +257,15 @@
           "part": "卷088·儒林传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "五鹿充宗",
+            "personId": "wuliu-chongzong"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -256,5 +284,36 @@
       "part": "卷030·艺文志",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "杨何",
+      "personId": "yang-he"
+    },
+    {
+      "text": "田王孙",
+      "personId": "tian-wangsun"
+    },
+    {
+      "text": "梁丘临",
+      "personId": "liangqiu-lin"
+    },
+    {
+      "text": "五鹿充宗",
+      "personId": "wuliu-chongzong"
+    },
+    {
+      "text": "孟喜",
+      "personId": "meng-xi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "扬州",
+        "kind": "place",
+        "id": "yangzhou"
+      }
+    ]
+  }
 }

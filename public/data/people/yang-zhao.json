@@ -231,7 +231,16 @@
           "part": "炀帝诸子传·元德太子",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -260,5 +269,41 @@
       "part": "后妃传·炀帝萧皇后",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "隋炀帝杨广",
+      "personId": "yang-guang"
+    },
+    {
+      "text": "萧皇后",
+      "personId": "xiao-huanghou"
+    },
+    {
+      "text": "杨坚",
+      "personId": "yang-jian"
+    },
+    {
+      "text": "文献皇后",
+      "personId": "dugu-huanghou"
+    },
+    {
+      "text": "恭皇帝",
+      "personId": "yang-dong"
+    },
+    {
+      "text": "杨侑",
+      "personId": "yang-you"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang",
+        "occurrence": 1
+      }
+    ]
+  }
 }

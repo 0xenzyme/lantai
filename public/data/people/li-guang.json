@@ -244,7 +244,15 @@
           "part": "卷109·李将军列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "卫青",
+            "personId": "wei-qing"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -258,5 +266,25 @@
       "part": "卷054·李广苏建传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "卫青",
+      "personId": "wei-qing"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "代郡",
+        "kind": "place",
+        "id": "daijun"
+      },
+      {
+        "text": "马邑之谋",
+        "kind": "event",
+        "id": "mayi-zhimou"
+      }
+    ]
+  }
 }

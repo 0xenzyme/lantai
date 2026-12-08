@@ -140,7 +140,15 @@
           "part": "武帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "昌邑哀王",
+            "personId": "liu-bo"
+          }
+        ]
+      }
     },
     {
       "id": "bing-du-tuo-xiong-di",
@@ -203,7 +211,15 @@
           "part": "武帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "霍光",
+            "personId": "huo-guang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -246,6 +262,20 @@
       "work": "资治通鉴",
       "part": "卷022",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "昌邑哀王",
+      "personId": "liu-bo"
+    },
+    {
+      "text": "李广利",
+      "personId": "li-guang-li"
+    },
+    {
+      "text": "霍光",
+      "personId": "huo-guang"
     }
   ]
 }

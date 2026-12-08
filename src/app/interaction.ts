@@ -7,7 +7,6 @@ import type { EventRecord } from '../types';
 import { AXIS_H, LANE_TITLE_H, itemHeight, itemTop, type EventItem, type PersonItem } from './layout';
 import { FONT_SANS, clamp } from './util';
 import {
-  chipMatchEvent,
   draw,
   entryRect,
   fullSpan,
@@ -17,7 +16,7 @@ import {
   maxScroll,
   plotWidth,
   ribbonXAt,
-  visibleEvents,
+  visibleStripEvents,
   xOf,
   yearAt,
 } from './render';
@@ -32,9 +31,7 @@ export function hitTest(px: number, py: number): CanvasHit | null {
   if (state.line === 'people' && state.stripOpen && py > AXIS_H + 4 && py < hdrH()) {
     let best: EventRecord | null = null;
     let bestDistance = 14;
-    for (const event of visibleEvents()) {
-      // 绘制按 chipMatchEvent 过滤，命中测试必须用同一口径，否则筛选掉的事件点不中却仍能命中。
-      if (!chipMatchEvent(event)) continue;
+    for (const event of visibleStripEvents()) {
       const x = xOf(event.year);
       const x1 = event.kind === 'span' && event.endYear !== undefined ? xOf(event.endYear) : x;
       const inside =
@@ -143,12 +140,13 @@ export function canvasPointer(signal: AbortSignal): void {
     window.clearTimeout(wheelTimer);
     wheelTimer = 0;
     pointers.set(event.pointerId, { x: event.clientX, y: event.clientY });
+    dom.canvas.setPointerCapture(event.pointerId);
     if (pointers.size === 2) {
       const [first, second] = [...pointers.values()];
       const rect = dom.canvas.getBoundingClientRect();
       pinchUsed = true;
       pinch = {
-        distance: Math.max(1, Math.abs(first.x - second.x)),
+        distance: Math.max(1, Math.hypot(first.x - second.x, first.y - second.y)),
         domain: [state.domain[0], state.domain[1]],
         anchor: yearAt((first.x + second.x) / 2 - rect.left),
       };
@@ -165,22 +163,22 @@ export function canvasPointer(signal: AbortSignal): void {
       scrollY: state.scrollY,
       moved: false,
     };
-    dom.canvas.setPointerCapture(event.pointerId);
   });
   dom.canvas.addEventListener('pointermove', (event) => {
-    pointers.set(event.pointerId, { x: event.clientX, y: event.clientY });
+    if (pointers.has(event.pointerId)) pointers.set(event.pointerId, { x: event.clientX, y: event.clientY });
     if (pinch && pointers.size >= 2) {
       const [first, second] = [...pointers.values()];
-      const factor = pinch.distance / Math.max(1, Math.abs(first.x - second.x));
+      const factor = pinch.distance / Math.max(1, Math.hypot(first.x - second.x, first.y - second.y));
       const full = fullSpan();
       const span = clamp((pinch.domain[1] - pinch.domain[0]) * factor, 4, full[1] - full[0]);
       const ratio = (pinch.anchor - pinch.domain[0]) / (pinch.domain[1] - pinch.domain[0]);
-      state.domain = [Math.round(pinch.anchor - span * ratio), Math.round(pinch.anchor + span * (1 - ratio))];
+      const from = clamp(pinch.anchor - span * ratio, full[0], full[1] - span);
+      state.domain = [Math.round(from), Math.round(from + span)];
       const rect = dom.canvas.getBoundingClientRect();
       const centerX = (first.x + second.x) / 2 - rect.left;
       if (drawPreservingAnchor(pinch.anchor, centerX)) {
         pinch.domain = [state.domain[0], state.domain[1]];
-        pinch.distance = Math.max(1, Math.abs(first.x - second.x));
+        pinch.distance = Math.max(1, Math.hypot(first.x - second.x, first.y - second.y));
       }
       return;
     }
@@ -243,6 +241,7 @@ export function canvasPointer(signal: AbortSignal): void {
   });
   dom.canvas.addEventListener('pointercancel', (event) => {
     pointers.delete(event.pointerId);
+    if (pointers.size === 0) pinchUsed = false;
     pinch = null;
     motion.drag = null;
     motion.dragging = false;
@@ -336,7 +335,7 @@ export function ribbonPointer(): void {
 
 export function centerDomain(center: number, span: number): void {
   const full = fullSpan();
-  const half = span / 2;
+  const half = Math.min(span, full[1] - full[0]) / 2;
   let d0 = center - half;
   let d1 = center + half;
   if (d0 < full[0]) {
@@ -412,7 +411,7 @@ export function keyboardEvents(signal: AbortSignal): void {
     (event) => {
       if (!document.body.classList.contains('timeline-app')) return;
       // 共享帮助与设置 dialog 自己处理键盘；Escape 不能穿透后关闭年表详情。
-      if (document.querySelector('.lt-header-dialog[open]')) return;
+      if (event.defaultPrevented || document.querySelector('dialog[open]')) return;
       if (event.key === 'Escape') {
         dom.lanePanel.classList.remove('open');
         dom.exportMenu.hidden = true;

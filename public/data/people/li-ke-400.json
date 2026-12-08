@@ -100,7 +100,19 @@
           "part": "卷001",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "魏文侯",
+            "personId": "wei-wenhou"
+          },
+          {
+            "text": "吴起",
+            "personId": "wu-qi"
+          }
+        ]
+      }
     },
     {
       "id": "like-chancellor",
@@ -138,7 +150,15 @@
           "part": "難二",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "乐羊",
+            "personId": "yue-yang"
+          }
+        ]
+      }
     },
     {
       "id": "like-wuhou",
@@ -151,7 +171,15 @@
           "part": "卷十九·適威",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "魏武侯",
+            "personId": "wei-wuhou"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -209,6 +237,20 @@
       "work": "資治通鑑",
       "part": "卷001",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "魏文侯",
+      "personId": "wei-wenhou"
+    },
+    {
+      "text": "吴起",
+      "personId": "wu-qi"
+    },
+    {
+      "text": "乐羊",
+      "personId": "yue-yang"
     }
   ]
 }

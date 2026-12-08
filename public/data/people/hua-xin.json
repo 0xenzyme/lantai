@@ -194,7 +194,16 @@
           "part": "卷六十一",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "徐州",
+            "kind": "place",
+            "id": "xuzhou"
+          }
+        ]
+      }
     },
     {
       "id": "welcome-sun-ce",
@@ -233,7 +242,20 @@
           "part": "卷六十三",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "曹操",
+            "personId": "cao-cao"
+          },
+          {
+            "text": "官渡",
+            "kind": "place",
+            "id": "guandu"
+          }
+        ]
+      }
     },
     {
       "id": "xiangguo-situ",
@@ -281,7 +303,15 @@
           "part": "卷七十一",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "陈群",
+            "personId": "chen-qun"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -360,5 +390,42 @@
       "part": "卷11·管宁",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "孙策",
+      "personId": "sun-ce"
+    },
+    {
+      "text": "孙权",
+      "personId": "sun-quan"
+    },
+    {
+      "text": "荀彧",
+      "personId": "xun-yu"
+    },
+    {
+      "text": "陈群",
+      "personId": "chen-qun"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      },
+      {
+        "text": "徐州",
+        "kind": "place",
+        "id": "xuzhou"
+      },
+      {
+        "text": "官渡",
+        "kind": "place",
+        "id": "guandu"
+      }
+    ]
+  }
 }

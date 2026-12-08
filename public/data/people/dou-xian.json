@@ -185,7 +185,15 @@
           "part": "卷47 汉纪三十九",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "耿秉",
+            "personId": "geng-bing"
+          }
+        ]
+      }
     },
     {
       "id": "yanran-zhizhan",
@@ -199,7 +207,19 @@
           "part": "窦融列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "耿秉",
+            "personId": "geng-bing"
+          },
+          {
+            "text": "班固",
+            "personId": "ban-gu"
+          }
+        ]
+      }
     },
     {
       "id": "jinwei-shan-zhizhan",
@@ -267,6 +287,20 @@
       "work": "资治通鉴",
       "part": "卷48 汉纪四十",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "安丰侯",
+      "personId": "dou-rong"
+    },
+    {
+      "text": "耿秉",
+      "personId": "geng-bing"
+    },
+    {
+      "text": "班固",
+      "personId": "ban-gu"
     }
   ]
 }

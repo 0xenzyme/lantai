@@ -83,7 +83,38 @@
           "note": "载广州、杭明两州及泉州设司，记舶货征取与出海报货给券。",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "广州",
+            "kind": "place",
+            "id": "guangzhou"
+          },
+          {
+            "text": "市舶司",
+            "kind": "concept",
+            "id": "caoyun-shibo"
+          },
+          {
+            "text": "泉州",
+            "kind": "place",
+            "id": "quanzhou"
+          }
+        ],
+        "result": [
+          {
+            "text": "广州",
+            "kind": "place",
+            "id": "guangzhou"
+          },
+          {
+            "text": "泉州",
+            "kind": "place",
+            "id": "quanzhou"
+          }
+        ]
+      }
     }
   ],
   "people": [
@@ -117,6 +148,11 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "liao",
+        "song",
+        "xixia"
+      ],
       "roles": [
         "active"
       ]
@@ -152,6 +188,16 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "liao",
+        "song",
+        "xixia"
+      ],
+      "aliases": [
+        "秦少游",
+        "秦太虚",
+        "淮海居士"
+      ],
       "roles": [
         "experience"
       ],
@@ -187,6 +233,15 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "liao",
+        "song",
+        "xixia",
+        "jin-chao"
+      ],
+      "aliases": [
+        "元直"
+      ],
       "roles": [
         "experience"
       ],
@@ -224,6 +279,14 @@
         "birthPlaceId": "ningbo",
         "lane": ""
       },
+      "eraIds": [
+        "song",
+        "xixia",
+        "jin-chao"
+      ],
+      "aliases": [
+        "抑崇"
+      ],
       "roles": [
         "origin"
       ],
@@ -260,6 +323,16 @@
         "birthPlaceId": "ningbo",
         "lane": ""
       },
+      "eraIds": [
+        "song",
+        "xixia",
+        "jin-chao",
+        "mongol"
+      ],
+      "aliases": [
+        "史同叔",
+        "卫国公"
+      ],
       "roles": [
         "origin"
       ],
@@ -295,6 +368,15 @@
         "birthPlaceId": "ningbo",
         "lane": ""
       },
+      "eraIds": [
+        "song",
+        "xixia",
+        "jin-chao",
+        "mongol"
+      ],
+      "aliases": [
+        "文叔"
+      ],
       "roles": [
         "origin"
       ],
@@ -332,6 +414,14 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "song",
+        "xixia",
+        "jin-chao"
+      ],
+      "aliases": [
+        "泰之"
+      ],
       "roles": [
         "active"
       ]
@@ -371,6 +461,16 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "song",
+        "xixia",
+        "jin-chao",
+        "mongol"
+      ],
+      "aliases": [
+        "史子由",
+        "鲁国公"
+      ],
       "roles": [
         "experience",
         "origin"
@@ -395,6 +495,9 @@
         "birthPlaceId": "ningbo",
         "lane": ""
       },
+      "eraIds": [
+        "qing"
+      ],
       "roles": [
         "origin"
       ]
@@ -417,6 +520,9 @@
         "birthPlaceId": "ningbo",
         "lane": ""
       },
+      "eraIds": [
+        "qing"
+      ],
       "roles": [
         "origin"
       ],
@@ -450,6 +556,21 @@
       "eraId": "xixia",
       "eraName": "西夏",
       "eventCount": 1
+    },
+    {
+      "eraId": "jin-chao",
+      "eraName": "金",
+      "eventCount": 0
+    },
+    {
+      "eraId": "mongol",
+      "eraName": "大蒙古国",
+      "eventCount": 0
+    },
+    {
+      "eraId": "qing",
+      "eraName": "清",
+      "eventCount": 0
     }
   ]
 }

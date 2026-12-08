@@ -210,7 +210,20 @@
           "part": "卷101·袁盎晁错列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "伏生",
+            "personId": "fu-sheng-bc170"
+          },
+          {
+            "text": "济南",
+            "kind": "place",
+            "id": "jinan"
+          }
+        ]
+      }
     },
     {
       "id": "taizi-zhinang",
@@ -239,7 +252,15 @@
           "part": "卷101·袁盎晁错列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "窦婴",
+            "personId": "dou-ying"
+          }
+        ]
+      }
     },
     {
       "id": "qiguo-zhi-luan",
@@ -253,7 +274,15 @@
           "part": "卷101·袁盎晁错列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "窦婴",
+            "personId": "dou-ying"
+          }
+        ]
+      }
     },
     {
       "id": "fu-si-jian",
@@ -283,5 +312,28 @@
       "part": "卷049·爰盎晁错传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "伏生",
+      "personId": "fu-sheng-bc170"
+    },
+    {
+      "text": "申屠嘉",
+      "personId": "shen-tu-jia"
+    },
+    {
+      "text": "窦婴",
+      "personId": "dou-ying"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "济南",
+        "kind": "place",
+        "id": "jinan"
+      }
+    ]
+  }
 }

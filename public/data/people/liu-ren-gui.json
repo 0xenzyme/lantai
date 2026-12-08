@@ -184,7 +184,15 @@
           "part": "卷84·列传第三十四 刘仁轨",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "苏定方",
+            "personId": "su-ding-fang"
+          }
+        ]
+      }
     },
     {
       "id": "baijiangkou-zhizhan",
@@ -243,5 +251,38 @@
       "part": "卷108·列传第三十三 刘仁轨",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "李义府",
+      "personId": "li-yi-fu"
+    },
+    {
+      "text": "苏定方",
+      "personId": "su-ding-fang"
+    },
+    {
+      "text": "武则天",
+      "personId": "wu-zetian"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "唐朝",
+        "kind": "era",
+        "id": "tang"
+      },
+      {
+        "text": "白江口之战",
+        "kind": "event",
+        "id": "baijiangkou-zhizhan"
+      },
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      }
+    ]
+  }
 }

@@ -80,7 +80,15 @@
           "part": "卷135·刘守光传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李克用",
+            "personId": "li-ke-yong"
+          }
+        ]
+      }
     },
     {
       "id": "breaks-with-jin",
@@ -94,7 +102,15 @@
           "part": "卷135·刘守光传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李克用",
+            "personId": "li-ke-yong"
+          }
+        ]
+      }
     },
     {
       "id": "imprisoned-by-son",
@@ -108,7 +124,15 @@
           "part": "卷135·刘守光传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘守光",
+            "personId": "liu-shou-guang"
+          }
+        ]
+      }
     },
     {
       "id": "houdang-mie-yan",
@@ -136,7 +160,15 @@
           "part": "卷135·刘守光传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李克用",
+            "personId": "li-ke-yong"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -150,5 +182,24 @@
       "part": "卷39·刘守光传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "李克用",
+      "personId": "li-ke-yong"
+    },
+    {
+      "text": "刘守光",
+      "personId": "liu-shou-guang"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "晋阳",
+        "kind": "place",
+        "id": "taiyuan"
+      }
+    ]
+  }
 }

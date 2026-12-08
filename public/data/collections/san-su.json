@@ -1,4 +1,58 @@
 {
+  "proseLinks": {
+    "body": [
+      {
+        "text": "苏洵",
+        "personId": "su-xun"
+      },
+      {
+        "text": "欧阳修",
+        "personId": "ou-yangxiu"
+      },
+      {
+        "text": "苏辙",
+        "personId": "su-zhe"
+      },
+      {
+        "text": "苏轼",
+        "personId": "su-shi"
+      }
+    ],
+    "summary": [
+      {
+        "text": "欧阳修",
+        "personId": "ou-yangxiu"
+      },
+      {
+        "text": "苏辙",
+        "personId": "su-zhe"
+      },
+      {
+        "text": "苏轼",
+        "personId": "su-shi"
+      }
+    ],
+    "listBasis": [
+      {
+        "text": "苏洵",
+        "personId": "su-xun"
+      },
+      {
+        "text": "苏轼",
+        "personId": "su-shi"
+      },
+      {
+        "text": "苏辙",
+        "personId": "su-zhe"
+      }
+    ],
+    "member:ou-yangxiu": [
+      {
+        "text": "苏洵",
+        "personId": "su-xun"
+      }
+    ]
+  },
   "id": "san-su",
   "status": "published",
   "name": "三苏",
@@ -131,7 +185,35 @@
       "activePlaces": [
         "kaifeng"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "苏轼",
+          "personId": "su-shi"
+        },
+        {
+          "text": "苏辙",
+          "personId": "su-zhe"
+        },
+        {
+          "text": "欧阳修",
+          "personId": "ou-yangxiu"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "唐宋八大家",
+            "kind": "collection",
+            "id": "tang-song-ba-da-jia"
+          }
+        ]
+      },
+      "aliases": [
+        "苏明允",
+        "老泉",
+        "苏老泉"
+      ]
     },
     {
       "id": "su-shi",
@@ -167,7 +249,69 @@
       "activePlaces": [
         "fengxiang"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "苏洵",
+          "personId": "su-xun"
+        },
+        {
+          "text": "苏辙",
+          "personId": "su-zhe"
+        },
+        {
+          "text": "欧阳修",
+          "personId": "ou-yangxiu"
+        },
+        {
+          "text": "王安石",
+          "personId": "wang-anshi"
+        },
+        {
+          "text": "司马光",
+          "personId": "sima-guang"
+        },
+        {
+          "text": "程颐",
+          "personId": "cheng-yi"
+        },
+        {
+          "text": "章惇",
+          "personId": "zhang-dun"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "熙宁变法",
+            "kind": "event",
+            "id": "xining-bianfa"
+          },
+          {
+            "text": "徐州",
+            "kind": "place",
+            "id": "xuzhou",
+            "occurrence": 1
+          },
+          {
+            "text": "免役法",
+            "kind": "concept",
+            "id": "qingmiao-yifa"
+          },
+          {
+            "text": "宋四家",
+            "kind": "collection",
+            "id": "song-si-jia"
+          }
+        ]
+      },
+      "aliases": [
+        "苏轼",
+        "苏子瞻",
+        "苏东坡",
+        "东坡居士",
+        "苏文忠"
+      ]
     },
     {
       "id": "su-zhe",
@@ -202,7 +346,54 @@
         "jinan",
         "shangqiu"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "苏洵",
+          "personId": "su-xun"
+        },
+        {
+          "text": "苏轼",
+          "personId": "su-shi"
+        },
+        {
+          "text": "王安石",
+          "personId": "wang-anshi"
+        },
+        {
+          "text": "司马光",
+          "personId": "sima-guang"
+        },
+        {
+          "text": "章惇",
+          "personId": "zhang-dun"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "商丘",
+            "kind": "place",
+            "id": "shangqiu"
+          },
+          {
+            "text": "青苗法",
+            "kind": "concept",
+            "id": "qingmiao-yifa"
+          },
+          {
+            "text": "唐宋八大家",
+            "kind": "collection",
+            "id": "tang-song-ba-da-jia"
+          }
+        ]
+      },
+      "aliases": [
+        "苏子由",
+        "颍滨遗老",
+        "小苏",
+        "苏文定"
+      ]
     }
   ],
   "relatedPeopleRecords": [
@@ -241,7 +432,64 @@
         "yangzhou",
         "shangqiu"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "梅尧臣",
+          "personId": "mei-yaochen"
+        },
+        {
+          "text": "范仲淹",
+          "personId": "fan-zhongyan"
+        },
+        {
+          "text": "韩琦",
+          "personId": "han-qi"
+        },
+        {
+          "text": "富弼",
+          "personId": "fu-bi"
+        },
+        {
+          "text": "苏轼",
+          "personId": "su-shi"
+        },
+        {
+          "text": "曾巩",
+          "personId": "zeng-gong"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          },
+          {
+            "text": "夷陵",
+            "kind": "place",
+            "id": "yiling"
+          },
+          {
+            "text": "庆历新政",
+            "kind": "event",
+            "id": "qingli-xinzheng"
+          },
+          {
+            "text": "青苗法",
+            "kind": "concept",
+            "id": "qingmiao-yifa"
+          }
+        ]
+      },
+      "aliases": [
+        "欧阳修",
+        "欧阳永叔",
+        "醉翁",
+        "六一居士",
+        "欧阳文忠"
+      ]
     }
   ],
   "resolvedRelations": [

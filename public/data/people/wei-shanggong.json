@@ -74,7 +74,19 @@
           "part": "卷32",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "孙林父",
+            "personId": "sun-linfu"
+          },
+          {
+            "text": "宁殖",
+            "personId": "ning-zhi"
+          }
+        ]
+      }
     },
     {
       "id": "weishanggong-killed",
@@ -88,7 +100,15 @@
           "part": "卷37",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "宁喜",
+            "personId": "ning-xi"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -116,6 +136,20 @@
       "work": "史記",
       "part": "衛康叔世家",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "孙林父",
+      "personId": "sun-linfu"
+    },
+    {
+      "text": "宁殖",
+      "personId": "ning-zhi"
+    },
+    {
+      "text": "宁喜",
+      "personId": "ning-xi"
     }
   ]
 }

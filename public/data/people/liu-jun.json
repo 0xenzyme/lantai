@@ -214,7 +214,15 @@
           "part": "孝武帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘劭",
+            "personId": "liu-shao"
+          }
+        ]
+      }
     },
     {
       "id": "liu-jun-jianyuan",
@@ -243,7 +251,16 @@
           "part": "孝武帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "江陵",
+            "kind": "place",
+            "id": "jiangling"
+          }
+        ]
+      }
     },
     {
       "id": "liu-jun-beng",
@@ -266,5 +283,20 @@
       "part": "孝武帝纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "刘劭",
+      "personId": "liu-shao"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "江陵",
+        "kind": "place",
+        "id": "jiangling"
+      }
+    ]
+  }
 }

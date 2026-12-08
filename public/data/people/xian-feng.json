@@ -179,7 +179,20 @@
           "part": "卷20·文宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "洪秀全",
+            "personId": "hong-xiuquan"
+          },
+          {
+            "text": "金田起事",
+            "kind": "event",
+            "id": "taiping-qiyi"
+          }
+        ]
+      }
     },
     {
       "id": "yapian-zhanzheng-xianfeng",
@@ -207,7 +220,16 @@
           "part": "卷20·文宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "上海",
+            "kind": "place",
+            "id": "shanghai"
+          }
+        ]
+      }
     },
     {
       "id": "xian-feng-yizhao-xinchou",
@@ -221,7 +243,15 @@
           "part": "卷20·文宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "肃顺",
+            "personId": "su-shun"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -230,5 +260,24 @@
       "part": "文宗本纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "孝全成皇后",
+      "personId": "xiao-quan"
+    },
+    {
+      "text": "洪秀全",
+      "personId": "hong-xiuquan"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "金田起事",
+        "kind": "event",
+        "id": "taiping-qiyi"
+      }
+    ]
+  }
 }

@@ -86,13 +86,14 @@ test('「一城千年」目录页支持搜索精确优先、区域/类型可用�
   assert.match(searchHtml, /6 条事件 · 134 位人物/);
 
   // 区域筛选仅渲染有命中的可用选项（pass/city/battlefield 在当前搜索结果中为 0，不应出现在筛选芯片区）
-  const filtersHtml = searchHtml.match(/<section class="lt-place-filters"[\s\S]*?<\/section>/)?.[0] ?? '';
+  const filtersHtml = searchHtml.match(/<section class="lt-index-filters"[\s\S]*?<\/section>/)?.[0] ?? '';
   assert.match(filtersHtml, /历代都城/);
   assert.match(filtersHtml, /中原/);
   assert.doesNotMatch(filtersHtml, /古战场/);
   assert.doesNotMatch(filtersHtml, /关隘要津/);
   assert.doesNotMatch(filtersHtml, /文化重镇/);
 
+  assert.match(placesDirectory(lib, '?q=不存在的地名'), /没有符合当前条件的历史地名/);
   const regionFiltered = placesDirectory(lib, '?region=荆楚');
   assert.match(regionFiltered, /\/places\/chibi/);
   assert.doesNotMatch(regionFiltered, /\/places\/kaifeng/);
@@ -166,6 +167,7 @@ test('「一城千年」详情页渲染历代角色、朝代事件过滤、人�
           deathAccuracy: 'exact',
         }),
         roles: ['origin', 'experience'],
+        eraIds: ['western-han'],
         sampleYear: -130,
         sampleNote: `长安入侍 ${xss}`,
       },
@@ -180,6 +182,8 @@ test('「一城千年」详情页渲染历代角色、朝代事件过滤、人�
           deathAccuracy: 'approx',
         }),
         roles: ['event'],
+        eraIds: ['tang'],
+        aliases: ['青莲居士', xss],
         sampleYear: 742,
         sampleNote: '翰林待诏',
       },
@@ -225,10 +229,14 @@ test('「一城千年」详情页渲染历代角色、朝代事件过滤、人�
   assert.equal(fullHtml.includes('<script>'), false);
   assert.ok(fullHtml.includes('&lt;script&gt;'));
 
-  // ?era=tang 只显示唐代事件
+  // 名录和事件使用相同的时期，保留真实姓名与别名。
   const tangOnly = renderPlaceDetail(detail, lib, '?era=tang');
   assert.match(tangOnly, /data-entity-id="tang-event"/);
   assert.doesNotMatch(tangOnly, /data-entity-id="han-event"/);
+  assert.match(tangOnly, /data-entity-id="li-bai"/);
+  assert.doesNotMatch(tangOnly, /\/people\/wei-qing/);
+  assert.match(tangOnly, /data-roster-aliases="[^"]*青莲居士/);
+  assert.equal(tangOnly.includes('<script>'), false);
 
   // placePage 失败兜底与重试标记
   retrySiteData();
@@ -296,7 +304,7 @@ test('全站搜索地名直达、事件页地点链接与首页轻入口（不�
   assert.match(bianjingHtml, /lt-search-place-jump/);
   assert.match(bianjingHtml, /href="\/places\/kaifeng"/);
   assert.match(bianjingHtml, /<h2>地名 <span>/);
-  assert.match(bianjingHtml, /搜索人物、事件、群像、朝代、地名、制度、作品或年份……/);
+  assert.match(bianjingHtml, /输入人名、事件、地名或年份/);
   assert.match(bianjingHtml, /type=place/);
 
   const kaifengHtml = searchPage('开封', 'all', lib);
@@ -327,9 +335,9 @@ test('全站搜索地名直达、事件页地点链接与首页轻入口（不�
     lib,
   );
   assert.match(evHtml, /href="\/places\/changan"/);
-  assert.match(evHtml, /一城千年 · 长安/);
+  assert.match(evHtml, />长安</);
   assert.match(evHtml, /href="\/places\/unknown-place-id"/);
-  assert.match(evHtml, /一城千年 · unknown-place-id/);
+  assert.match(evHtml, />unknown-place-id</);
 
   // 首页轻入口存在且首页网络请求绝不拉取 places/reignTitles/relationsGraph/history/military
   const homeHtml = homePage(lib, []);

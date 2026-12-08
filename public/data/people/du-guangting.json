@@ -123,7 +123,16 @@
           "part": "卷40·前蜀列传·李师泰",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "成都",
+            "kind": "place",
+            "id": "chengdu"
+          }
+        ]
+      }
     },
     {
       "id": "guangcheng-xiansheng",
@@ -137,7 +146,15 @@
           "part": "卷268·后梁纪三·乾化三年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王建",
+            "personId": "wang-jian-918"
+          }
+        ]
+      }
     },
     {
       "id": "taizi-yuan-ying",
@@ -151,7 +168,15 @@
           "part": "卷268·后梁纪三·乾化三年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王建",
+            "personId": "wang-jian-918"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -194,6 +219,16 @@
       "work": "十国春秋",
       "part": "卷47·杜光庭传",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "王建",
+      "personId": "wang-jian-918"
+    },
+    {
+      "text": "贯休",
+      "personId": "guan-xiu"
     }
   ]
 }

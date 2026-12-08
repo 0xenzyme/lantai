@@ -313,7 +313,15 @@
           "part": "卷4·帝纪第四 孝和孝殇皇帝",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "窦宪",
+            "personId": "dou-xian"
+          }
+        ]
+      }
     },
     {
       "id": "yanran-zhizhan",
@@ -327,7 +335,15 @@
           "part": "卷4·帝纪第四 孝和孝殇皇帝",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "窦宪",
+            "personId": "dou-xian"
+          }
+        ]
+      }
     },
     {
       "id": "shou-douxian-yinshou",
@@ -367,7 +383,15 @@
           "part": "卷10上·皇后纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "阴皇后",
+            "personId": "yin-hou-hedi"
+          }
+        ]
+      }
     },
     {
       "id": "cailun-zhizao",
@@ -381,7 +405,15 @@
           "part": "卷78·宦者列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "蔡伦",
+            "personId": "cai-lun"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -435,5 +467,48 @@
       "part": "卷84·列女传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "刘炟",
+      "personId": "liu-da"
+    },
+    {
+      "text": "窦宪",
+      "personId": "dou-xian"
+    },
+    {
+      "text": "班超",
+      "personId": "ban-chao"
+    },
+    {
+      "text": "袁安",
+      "personId": "yuan-an"
+    },
+    {
+      "text": "丁鸿",
+      "personId": "ding-hong"
+    },
+    {
+      "text": "阴皇后",
+      "personId": "yin-hou-hedi"
+    },
+    {
+      "text": "蔡伦",
+      "personId": "cai-lun"
+    },
+    {
+      "text": "邓太后",
+      "personId": "deng-sui"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "东汉",
+        "kind": "era",
+        "id": "eastern-han"
+      }
+    ]
+  }
 }

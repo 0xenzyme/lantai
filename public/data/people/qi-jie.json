@@ -82,7 +82,23 @@
           "part": "田單列傳",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "燕惠王",
+            "personId": "ji-huiwang"
+          },
+          {
+            "text": "乐毅",
+            "personId": "yue-yi"
+          },
+          {
+            "text": "田单",
+            "personId": "tian-dan"
+          }
+        ]
+      }
     },
     {
       "id": "qijie-fanjian",
@@ -95,7 +111,15 @@
           "part": "田單列傳",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "田单",
+            "personId": "tian-dan"
+          }
+        ]
+      }
     },
     {
       "id": "qijie-xiangjiang",
@@ -108,7 +132,15 @@
           "part": "田單列傳",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "田单",
+            "personId": "tian-dan"
+          }
+        ]
+      }
     },
     {
       "id": "qijie-jimo",
@@ -127,7 +159,15 @@
           "part": "六國年表",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "田单",
+            "personId": "tian-dan"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -146,5 +186,28 @@
       "part": "六國年表",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "乐毅",
+      "personId": "yue-yi"
+    },
+    {
+      "text": "田单",
+      "personId": "tian-dan"
+    },
+    {
+      "text": "燕惠王",
+      "personId": "ji-huiwang"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "临淄",
+        "kind": "place",
+        "id": "linzi"
+      }
+    ]
+  }
 }

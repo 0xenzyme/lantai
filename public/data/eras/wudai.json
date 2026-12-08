@@ -1,4 +1,29 @@
 {
+  "proseLinks": {
+    "summary": [
+      {
+        "text": "朱温",
+        "personId": "zhu-wen"
+      },
+      {
+        "text": "朱温篡唐",
+        "kind": "event",
+        "id": "zhu-wen-dai-tang"
+      },
+      {
+        "text": "陈桥兵变",
+        "kind": "event",
+        "id": "chenqiao-bingbian"
+      }
+    ],
+    "body": [
+      {
+        "text": "陈桥兵变",
+        "kind": "event",
+        "id": "chenqiao-bingbian"
+      }
+    ]
+  },
   "id": "wudai",
   "name": "五代十国",
   "from": 907,
@@ -256,7 +281,39 @@
           "part": "哀帝本纪、朱全忠传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "朱温",
+            "personId": "zhu-wen"
+          },
+          {
+            "text": "唐哀帝李柷",
+            "personId": "li-chu"
+          },
+          {
+            "text": "唐朝",
+            "kind": "era",
+            "id": "tang"
+          }
+        ],
+        "result": [
+          {
+            "text": "唐哀帝",
+            "personId": "li-chu"
+          },
+          {
+            "text": "朱温",
+            "personId": "zhu-wen"
+          },
+          {
+            "text": "唐朝",
+            "kind": "era",
+            "id": "tang"
+          }
+        ]
+      }
     },
     {
       "id": "liangjin-zhanzheng",
@@ -305,7 +362,23 @@
           "part": "庄宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "李存勖",
+            "personId": "li-cunxu"
+          },
+          {
+            "text": "朱温",
+            "personId": "zhu-wen"
+          },
+          {
+            "text": "朱友贞",
+            "personId": "zhu-zhen"
+          }
+        ]
+      }
     },
     {
       "id": "houdang-mie-houliang",
@@ -377,7 +450,47 @@
           "note": "十月辛未朔壬申帝御大军自杨刘济河，癸酉至郓州，甲戌攻中都（时王彦章守中都）",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "李存勖",
+            "personId": "li-cunxu"
+          },
+          {
+            "text": "李嗣源",
+            "personId": "li-siyuan"
+          },
+          {
+            "text": "朱友贞",
+            "personId": "zhu-zhen"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ],
+        "result": [
+          {
+            "text": "李嗣源",
+            "personId": "li-siyuan"
+          },
+          {
+            "text": "朱友贞",
+            "personId": "zhu-zhen"
+          },
+          {
+            "text": "李存勖",
+            "personId": "li-cunxu"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      }
     },
     {
       "id": "ge-yanyun-shi-liu-zhou",
@@ -421,7 +534,19 @@
           "part": "太宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "耶律德光",
+            "personId": "yelv-deguang"
+          },
+          {
+            "text": "石敬瑭",
+            "personId": "shi-jingtang"
+          }
+        ]
+      }
     },
     {
       "id": "qidan-mie-houjin",
@@ -495,7 +620,33 @@
           "part": "太宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "晋出帝",
+            "personId": "shi-chonggui"
+          },
+          {
+            "text": "杜重威",
+            "personId": "du-chongwei"
+          },
+          {
+            "text": "耶律德光",
+            "personId": "yelv-deguang"
+          },
+          {
+            "text": "刘知远",
+            "personId": "liu-zhiyuan"
+          }
+        ],
+        "result": [
+          {
+            "text": "杜重威",
+            "personId": "du-chongwei"
+          }
+        ]
+      }
     }
   ],
   "collections": [
@@ -504,6 +655,22 @@
   ],
   "collectionRecords": [
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "李昪",
+            "personId": "li-bian"
+          },
+          {
+            "text": "李璟",
+            "personId": "li-jing-916"
+          },
+          {
+            "text": "李煜",
+            "personId": "li-yu-937"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "nantang-junzhu",
       "name": "南唐三主",
@@ -536,6 +703,18 @@
       "featuredMembers": []
     },
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "朱温",
+            "personId": "zhu-wen"
+          },
+          {
+            "text": "郭威",
+            "personId": "guo-wei"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "wudai-kaiguo-huangdi",
       "name": "五代开国皇帝",

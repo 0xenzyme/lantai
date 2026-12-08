@@ -202,7 +202,24 @@
           "part": "卷061·张骞李广利传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李夫人",
+            "personId": "li-furen"
+          },
+          {
+            "text": "昌邑哀王",
+            "personId": "liu-bo"
+          },
+          {
+            "text": "敦煌",
+            "kind": "place",
+            "id": "dunhuang"
+          }
+        ]
+      }
     },
     {
       "id": "fa-wan-fenghou",
@@ -217,7 +234,24 @@
           "part": "卷061·张骞李广利传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "毋寡",
+            "personId": "da-yuan-wang"
+          },
+          {
+            "text": "上官桀",
+            "personId": "shangguan-jie"
+          },
+          {
+            "text": "敦煌",
+            "kind": "place",
+            "id": "dunhuang"
+          }
+        ]
+      }
     },
     {
       "id": "chuwu-yuan",
@@ -277,5 +311,32 @@
       "part": "卷094上·匈奴传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "李夫人",
+      "personId": "li-furen"
+    },
+    {
+      "text": "昌邑哀王",
+      "personId": "liu-bo"
+    },
+    {
+      "text": "毋寡",
+      "personId": "da-yuan-wang"
+    },
+    {
+      "text": "上官桀",
+      "personId": "shangguan-jie"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "敦煌",
+        "kind": "place",
+        "id": "dunhuang"
+      }
+    ]
+  }
 }

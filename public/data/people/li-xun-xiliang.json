@@ -71,7 +71,16 @@
           "part": "卷087·李恂",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "敦煌",
+            "kind": "place",
+            "id": "dunhuang"
+          }
+        ]
+      }
     },
     {
       "id": "li-xun-xiliang-guan-dunhuang",
@@ -91,7 +100,21 @@
           "part": "卷087·李恂",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "敦煌",
+            "kind": "place",
+            "id": "dunhuang"
+          },
+          {
+            "text": "姑臧",
+            "kind": "place",
+            "id": "wuwei"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -105,5 +128,29 @@
       "part": "卷087·李恂",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "李暠",
+      "personId": "li-gao"
+    },
+    {
+      "text": "李歆",
+      "personId": "li-xin-xiliang"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "敦煌",
+        "kind": "place",
+        "id": "dunhuang"
+      },
+      {
+        "text": "姑臧",
+        "kind": "place",
+        "id": "wuwei"
+      }
+    ]
+  }
 }

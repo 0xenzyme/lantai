@@ -80,7 +80,15 @@
           "part": "六國年表",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "秦昭王",
+            "personId": "ying-ji"
+          }
+        ]
+      }
     },
     {
       "id": "libing-river",
@@ -143,5 +151,25 @@
       "part": "六國年表",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "秦孝文王",
+      "personId": "ying-zhu"
+    },
+    {
+      "text": "秦昭王",
+      "personId": "ying-ji"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "成都",
+        "kind": "place",
+        "id": "chengdu",
+        "occurrence": 2
+      }
+    ]
+  }
 }

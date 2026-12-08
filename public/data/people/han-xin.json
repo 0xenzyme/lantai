@@ -335,7 +335,15 @@
           "part": "卷030·艺文志",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "张良",
+            "personId": "zhang-liang"
+          }
+        ]
+      }
     }
   ],
   "experiences": [
@@ -366,7 +374,15 @@
           "part": "卷092·淮阴侯列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "萧何",
+            "personId": "xiao-he"
+          }
+        ]
+      }
     },
     {
       "id": "beishui-pozhao",
@@ -381,7 +397,19 @@
           "part": "卷092·淮阴侯列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "成安君",
+            "personId": "chen-yu"
+          },
+          {
+            "text": "赵王歇",
+            "personId": "zhao-xie"
+          }
+        ]
+      }
     },
     {
       "id": "gaixia-zhizhan",
@@ -395,7 +423,20 @@
           "part": "卷092·淮阴侯列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "项羽",
+            "personId": "xiang-yu"
+          },
+          {
+            "text": "垓下",
+            "kind": "place",
+            "id": "gaixia"
+          }
+        ]
+      }
     },
     {
       "id": "lvhou-sha-hanxin",
@@ -409,7 +450,19 @@
           "part": "卷092·淮阴侯列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "陈豨",
+            "personId": "chen-xi"
+          },
+          {
+            "text": "萧相国",
+            "personId": "xiao-he"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -428,5 +481,53 @@
       "part": "卷030·艺文志",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "项羽",
+      "personId": "xiang-yu"
+    },
+    {
+      "text": "萧何",
+      "personId": "xiao-he"
+    },
+    {
+      "text": "成安君",
+      "personId": "chen-yu"
+    },
+    {
+      "text": "赵王歇",
+      "personId": "zhao-xie"
+    },
+    {
+      "text": "龙且",
+      "personId": "long-ju"
+    },
+    {
+      "text": "张良",
+      "personId": "zhang-liang"
+    },
+    {
+      "text": "陈平",
+      "personId": "chen-ping"
+    },
+    {
+      "text": "陈豨",
+      "personId": "chen-xi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "垓下",
+        "kind": "place",
+        "id": "gaixia"
+      },
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

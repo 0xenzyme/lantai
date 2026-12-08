@@ -163,7 +163,15 @@
           "part": "卷一·宋纪一",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "石守信",
+            "personId": "shi-shouxin"
+          }
+        ]
+      }
     },
     {
       "id": "jianlong-shufu",
@@ -203,7 +211,20 @@
           "part": "卷三·宋纪三",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "慕容延钊",
+            "personId": "murong-yanzhao"
+          },
+          {
+            "text": "江陵",
+            "kind": "place",
+            "id": "jiangling"
+          }
+        ]
+      }
     },
     {
       "id": "bian-zizhou",
@@ -228,7 +249,15 @@
           "part": "卷三·宋纪三",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "慕容延钊",
+            "personId": "murong-yanzhao"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -252,5 +281,25 @@
       "part": "卷三·宋纪三",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "慕容延钊",
+      "personId": "murong-yanzhao"
+    },
+    {
+      "text": "明德皇后",
+      "personId": "li-huanghou"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "江陵",
+        "kind": "place",
+        "id": "jiangling",
+        "occurrence": 2
+      }
+    ]
+  }
 }

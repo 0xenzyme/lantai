@@ -265,7 +265,15 @@
           "part": "卷099上·王莽传上",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "孝元皇后",
+            "personId": "wang-zhengjun"
+          }
+        ]
+      }
     },
     {
       "id": "feng-xindu",
@@ -295,7 +303,15 @@
           "part": "卷099上·王莽传上",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "淳于长",
+            "personId": "chunyu-chang"
+          }
+        ]
+      }
     },
     {
       "id": "anhan-ji-zhen",
@@ -310,7 +326,19 @@
           "part": "卷099上·王莽传上",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘衎",
+            "personId": "liu-kan"
+          },
+          {
+            "text": "孺子婴",
+            "personId": "liu-ying-ruzi"
+          }
+        ]
+      }
     },
     {
       "id": "xin-wang",
@@ -325,7 +353,16 @@
           "part": "卷099下·王莽传下",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -344,5 +381,32 @@
       "part": "卷024·食货志",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "孝元皇后",
+      "personId": "wang-zhengjun"
+    },
+    {
+      "text": "丁姬",
+      "personId": "ding-taihou"
+    },
+    {
+      "text": "刘衎",
+      "personId": "liu-kan"
+    },
+    {
+      "text": "孺子婴",
+      "personId": "liu-ying-ruzi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      }
+    ]
+  }
 }

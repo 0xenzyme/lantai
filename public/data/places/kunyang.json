@@ -17,6 +17,15 @@
   "dynasties": [
     "xin"
   ],
+  "proseLinks": {
+    "role:0": [
+      {
+        "text": "昆阳之战",
+        "kind": "event",
+        "id": "kunyang-zhizhan"
+      }
+    ]
+  },
   "contractVersion": 1,
   "eraRoles": [
     {
@@ -70,7 +79,16 @@
           "part": "光武帝纪上",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "昆阳",
+            "kind": "place",
+            "id": "kunyang"
+          }
+        ]
+      }
     }
   ],
   "people": [
@@ -105,6 +123,16 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "western-han",
+        "xin",
+        "eastern-han"
+      ],
+      "aliases": [
+        "窦融",
+        "窦周公",
+        "安丰侯"
+      ],
       "roles": [
         "active"
       ]
@@ -143,6 +171,15 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "western-han",
+        "xin",
+        "eastern-han"
+      ],
+      "aliases": [
+        "汉光武帝",
+        "刘秀"
+      ],
       "roles": [
         "experience"
       ],
@@ -185,6 +222,15 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "xin",
+        "eastern-han"
+      ],
+      "aliases": [
+        "王霸",
+        "王符伯",
+        "淮陵侯"
+      ],
       "roles": [
         "experience"
       ],
@@ -221,6 +267,15 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "western-han",
+        "xin",
+        "eastern-han"
+      ],
+      "aliases": [
+        "赵憙",
+        "赵伯阳"
+      ],
       "roles": [
         "experience",
         "active"
@@ -234,6 +289,14 @@
   ],
   "collectionRecords": [
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "马成",
+            "personId": "ma-cheng"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "yuntai-ershiba-jiang",
       "name": "云台二十八将",
@@ -366,9 +429,19 @@
   ],
   "eraBreakdown": [
     {
+      "eraId": "western-han",
+      "eraName": "西汉",
+      "eventCount": 0
+    },
+    {
       "eraId": "xin",
       "eraName": "新",
       "eventCount": 1
+    },
+    {
+      "eraId": "eastern-han",
+      "eraName": "东汉",
+      "eventCount": 0
     }
   ]
 }

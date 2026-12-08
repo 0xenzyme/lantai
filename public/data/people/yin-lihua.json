@@ -147,7 +147,20 @@
           "part": "卷10上·皇后纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘秀",
+            "personId": "liu-xiu"
+          },
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          }
+        ]
+      }
     },
     {
       "id": "yuanshi-sheng-xianzong",
@@ -162,7 +175,15 @@
           "part": "卷10上·皇后纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘庄",
+            "personId": "liu-zhuang"
+          }
+        ]
+      }
     },
     {
       "id": "zhengwei-zhonggong",
@@ -226,5 +247,28 @@
       "part": "卷045·汉纪三十七",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "刘秀",
+      "personId": "liu-xiu"
+    },
+    {
+      "text": "郭圣通",
+      "personId": "guo-shengtong"
+    },
+    {
+      "text": "刘庄",
+      "personId": "liu-zhuang"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

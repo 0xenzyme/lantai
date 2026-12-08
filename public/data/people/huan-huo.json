@@ -85,7 +85,19 @@
           "part": "卷101·晋纪二十三·太和元年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "朱序",
+            "personId": "zhu-xu"
+          },
+          {
+            "text": "桓温",
+            "personId": "huan-wen"
+          }
+        ]
+      }
     },
     {
       "id": "huanhuo-wan-367",
@@ -118,7 +130,15 @@
           "part": "卷074·桓豁传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "桓温",
+            "personId": "huan-wen"
+          }
+        ]
+      }
     },
     {
       "id": "huanhuo-biao-zhuxu-377",
@@ -132,7 +152,20 @@
           "part": "卷104·晋纪二十六·太元二年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "朱序",
+            "personId": "zhu-xu"
+          },
+          {
+            "text": "襄阳",
+            "kind": "place",
+            "id": "xiangyang"
+          }
+        ]
+      }
     },
     {
       "id": "huanhuo-zu-377",
@@ -156,7 +189,15 @@
           "part": "卷074·桓豁传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "桓冲",
+            "personId": "huan-chong"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -174,6 +215,16 @@
       "work": "晋书",
       "part": "卷074·桓豁传",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "桓温",
+      "personId": "huan-wen"
+    },
+    {
+      "text": "朱序",
+      "personId": "zhu-xu"
     }
   ]
 }

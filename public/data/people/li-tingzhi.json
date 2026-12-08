@@ -181,7 +181,15 @@
           "part": "卷四百二十一·李庭芝传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "孟珙",
+            "personId": "meng-gong"
+          }
+        ]
+      }
     },
     {
       "id": "li-tingzhi-jinshi",
@@ -196,7 +204,16 @@
           "part": "卷四百二十一·李庭芝传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "扬州",
+            "kind": "place",
+            "id": "yangzhou"
+          }
+        ]
+      }
     },
     {
       "id": "li-tingzhi-yuanshang",
@@ -226,7 +243,16 @@
           "part": "卷四百二十一·李庭芝传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "扬州",
+            "kind": "place",
+            "id": "yangzhou"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -245,5 +271,38 @@
       "part": "卷一百〇七·宋之亡",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "孟珙",
+      "personId": "meng-gong"
+    },
+    {
+      "text": "刘整",
+      "personId": "liu-zheng-1212"
+    },
+    {
+      "text": "姜才",
+      "personId": "jiang-cai"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "扬州",
+        "kind": "place",
+        "id": "yangzhou"
+      },
+      {
+        "text": "襄阳",
+        "kind": "place",
+        "id": "xiangyang"
+      },
+      {
+        "text": "元朝",
+        "kind": "era",
+        "id": "yuan"
+      }
+    ]
+  }
 }

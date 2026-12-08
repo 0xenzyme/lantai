@@ -1,4 +1,88 @@
 {
+  "proseLinks": {
+    "body": [
+      {
+        "text": "刘邦",
+        "personId": "liu-bang"
+      },
+      {
+        "text": "萧何",
+        "personId": "xiao-he"
+      },
+      {
+        "text": "夏侯婴",
+        "personId": "xiahou-ying"
+      },
+      {
+        "text": "灌婴",
+        "personId": "guan-ying"
+      }
+    ],
+    "summary": [
+      {
+        "text": "萧何",
+        "personId": "xiao-he"
+      },
+      {
+        "text": "夏侯婴",
+        "personId": "xiahou-ying"
+      },
+      {
+        "text": "刘邦",
+        "personId": "liu-bang"
+      },
+      {
+        "text": "灌婴",
+        "personId": "guan-ying"
+      },
+      {
+        "text": "秦朝",
+        "kind": "era",
+        "id": "qin"
+      }
+    ],
+    "listBasis": [
+      {
+        "text": "刘邦",
+        "personId": "liu-bang"
+      },
+      {
+        "text": "灌婴",
+        "personId": "guan-ying"
+      }
+    ],
+    "member:cao-can": [
+      {
+        "text": "萧何",
+        "personId": "xiao-he"
+      }
+    ],
+    "member:fan-kuai": [
+      {
+        "text": "鸿门宴",
+        "kind": "event",
+        "id": "hongmen-yan"
+      }
+    ],
+    "member:xiahou-ying": [
+      {
+        "text": "刘邦",
+        "personId": "liu-bang"
+      }
+    ],
+    "member:zhou-bo": [
+      {
+        "text": "刘邦",
+        "personId": "liu-bang"
+      }
+    ],
+    "member:lu-wan": [
+      {
+        "text": "刘邦",
+        "personId": "liu-bang"
+      }
+    ]
+  },
   "id": "fengpei-jituan",
   "status": "published",
   "name": "丰沛集团",
@@ -174,7 +258,99 @@
         "gaixia",
         "changan"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "吕雉",
+          "personId": "lv-zhi"
+        },
+        {
+          "text": "萧何",
+          "personId": "xiao-he"
+        },
+        {
+          "text": "曹参",
+          "personId": "cao-can"
+        },
+        {
+          "text": "樊哙",
+          "personId": "fan-kuai"
+        },
+        {
+          "text": "项羽",
+          "personId": "xiang-yu"
+        },
+        {
+          "text": "秦王子婴",
+          "personId": "ying-ziying"
+        },
+        {
+          "text": "韩信",
+          "personId": "han-xin"
+        },
+        {
+          "text": "彭越",
+          "personId": "peng-yue"
+        },
+        {
+          "text": "英布",
+          "personId": "ying-bu"
+        },
+        {
+          "text": "韩王信",
+          "personId": "han-wang-xin"
+        },
+        {
+          "text": "陈平",
+          "personId": "chen-ping"
+        },
+        {
+          "text": "周勃",
+          "personId": "zhou-bo"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "咸阳",
+            "kind": "place",
+            "id": "xianyang"
+          },
+          {
+            "text": "汉中",
+            "kind": "place",
+            "id": "hanzhong"
+          },
+          {
+            "text": "荥阳",
+            "kind": "place",
+            "id": "xingyang"
+          },
+          {
+            "text": "垓下",
+            "kind": "place",
+            "id": "gaixia"
+          },
+          {
+            "text": "平城",
+            "kind": "place",
+            "id": "datong"
+          },
+          {
+            "text": "白登",
+            "kind": "place",
+            "id": "baideng"
+          }
+        ]
+      },
+      "aliases": [
+        "刘邦",
+        "刘季",
+        "沛公",
+        "汉王",
+        "汉高祖",
+        "高祖"
+      ]
     },
     {
       "id": "xiao-he",
@@ -207,7 +383,36 @@
         "hanzhong",
         "changan"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "刘邦",
+          "personId": "liu-bang"
+        },
+        {
+          "text": "韩信",
+          "personId": "han-xin"
+        },
+        {
+          "text": "曹参",
+          "personId": "cao-can"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "咸阳",
+            "kind": "place",
+            "id": "xianyang"
+          }
+        ]
+      },
+      "aliases": [
+        "萧何",
+        "萧相国",
+        "酂侯",
+        "文终侯"
+      ]
     },
     {
       "id": "cao-can",
@@ -240,7 +445,40 @@
         "linzi",
         "changan"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "萧何",
+          "personId": "xiao-he"
+        },
+        {
+          "text": "章邯",
+          "personId": "zhang-han"
+        },
+        {
+          "text": "韩信",
+          "personId": "han-xin"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "咸阳",
+            "kind": "place",
+            "id": "xianyang"
+          },
+          {
+            "text": "汉中",
+            "kind": "place",
+            "id": "hanzhong"
+          }
+        ]
+      },
+      "aliases": [
+        "曹参",
+        "平阳侯",
+        "曹相国"
+      ]
     },
     {
       "id": "fan-kuai",
@@ -273,7 +511,50 @@
         "daijun",
         "changan"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "项羽",
+          "personId": "xiang-yu"
+        },
+        {
+          "text": "范增",
+          "personId": "fan-zeng"
+        },
+        {
+          "text": "张良",
+          "personId": "zhang-liang"
+        },
+        {
+          "text": "燕王臧荼",
+          "personId": "zang-tu"
+        },
+        {
+          "text": "韩信",
+          "personId": "han-xin"
+        },
+        {
+          "text": "陈豨",
+          "personId": "chen-xi"
+        },
+        {
+          "text": "陈平",
+          "personId": "chen-ping"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "汉中",
+            "kind": "place",
+            "id": "hanzhong"
+          }
+        ]
+      },
+      "aliases": [
+        "樊哙",
+        "舞阳侯"
+      ]
     },
     {
       "id": "xiahou-ying",
@@ -297,7 +578,37 @@
         "xingyang",
         "taiyuan"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "刘邦",
+          "personId": "liu-bang"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "荥阳",
+            "kind": "place",
+            "id": "xingyang"
+          },
+          {
+            "text": "晋阳",
+            "kind": "place",
+            "id": "taiyuan"
+          },
+          {
+            "text": "平城",
+            "kind": "place",
+            "id": "datong",
+            "occurrence": 1
+          }
+        ]
+      },
+      "aliases": [
+        "滕公",
+        "汝阴侯"
+      ]
     },
     {
       "id": "zhou-bo",
@@ -330,7 +641,61 @@
         "daijun",
         "changan"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "项羽",
+          "personId": "xiang-yu"
+        },
+        {
+          "text": "陈豨",
+          "personId": "chen-xi"
+        },
+        {
+          "text": "吕禄",
+          "personId": "lv-lu"
+        },
+        {
+          "text": "吕产",
+          "personId": "lv-chan"
+        },
+        {
+          "text": "陈平",
+          "personId": "chen-ping"
+        },
+        {
+          "text": "刘恒",
+          "personId": "liu-heng"
+        },
+        {
+          "text": "薄太后",
+          "personId": "bo-ji"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "咸阳",
+            "kind": "place",
+            "id": "xianyang"
+          },
+          {
+            "text": "汉中",
+            "kind": "place",
+            "id": "hanzhong"
+          },
+          {
+            "text": "代郡",
+            "kind": "place",
+            "id": "daijun"
+          }
+        ]
+      },
+      "aliases": [
+        "周勃",
+        "绛侯",
+        "周武侯"
+      ]
     },
     {
       "id": "lu-wan",
@@ -356,7 +721,31 @@
       "activePlaces": [
         "hanzhong"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "刘邦",
+          "personId": "liu-bang"
+        },
+        {
+          "text": "陈豨",
+          "personId": "chen-xi"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "汉中",
+            "kind": "place",
+            "id": "hanzhong"
+          }
+        ]
+      },
+      "aliases": [
+        "燕王绾",
+        "长安侯",
+        "东胡卢王"
+      ]
     },
     {
       "id": "guan-ying",
@@ -388,7 +777,61 @@
         "datong",
         "changan"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "韩信",
+          "personId": "han-xin"
+        },
+        {
+          "text": "项籍",
+          "personId": "xiang-yu"
+        },
+        {
+          "text": "吕太后",
+          "personId": "lv-zhi"
+        },
+        {
+          "text": "吕禄",
+          "personId": "lv-lu"
+        },
+        {
+          "text": "齐哀王",
+          "personId": "liu-xiang-qi"
+        },
+        {
+          "text": "陈平",
+          "personId": "chen-ping"
+        },
+        {
+          "text": "孝文皇帝",
+          "personId": "liu-heng"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "汉中",
+            "kind": "place",
+            "id": "hanzhong"
+          },
+          {
+            "text": "荥阳",
+            "kind": "place",
+            "id": "xingyang"
+          },
+          {
+            "text": "平城",
+            "kind": "place",
+            "id": "datong"
+          }
+        ]
+      },
+      "aliases": [
+        "灌婴",
+        "颍阴侯",
+        "灌将军"
+      ]
     }
   ],
   "resolvedRelations": [
@@ -525,7 +968,30 @@
           "part": "高帝纪下",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "项羽",
+            "personId": "xiang-yu"
+          },
+          {
+            "text": "刘邦",
+            "personId": "liu-bang"
+          },
+          {
+            "text": "垓下",
+            "kind": "place",
+            "id": "gaixia"
+          }
+        ],
+        "result": [
+          {
+            "text": "项羽",
+            "personId": "xiang-yu"
+          }
+        ]
+      }
     },
     {
       "id": "han-jian-guo",
@@ -564,7 +1030,28 @@
           "part": "高帝纪下",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "垓下之战",
+            "kind": "event",
+            "id": "gaixia-zhizhan"
+          },
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          }
+        ],
+        "result": [
+          {
+            "text": "西汉",
+            "kind": "era",
+            "id": "western-han"
+          }
+        ]
+      }
     },
     {
       "id": "hanwang-fengjian",
@@ -609,7 +1096,16 @@
           "part": "高帝纪上",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "汉中",
+            "kind": "place",
+            "id": "hanzhong"
+          }
+        ]
+      }
     },
     {
       "id": "hongmen-yan",
@@ -662,7 +1158,41 @@
           "part": "卷031·陈胜项籍传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "项羽",
+            "personId": "xiang-yu"
+          },
+          {
+            "text": "张良",
+            "personId": "zhang-liang"
+          },
+          {
+            "text": "范增",
+            "personId": "fan-zeng"
+          },
+          {
+            "text": "樊哙",
+            "personId": "fan-kuai"
+          }
+        ],
+        "result": [
+          {
+            "text": "项羽",
+            "personId": "xiang-yu"
+          },
+          {
+            "text": "范增",
+            "personId": "fan-zeng"
+          },
+          {
+            "text": "刘邦",
+            "personId": "liu-bang"
+          }
+        ]
+      }
     }
   ]
 }

@@ -115,7 +115,15 @@
           "part": "魏书·后妃传·文昭甄皇后",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "袁绍",
+            "personId": "yuan-shao"
+          }
+        ]
+      }
     },
     {
       "id": "na-yu-ye",
@@ -161,7 +169,16 @@
           "part": "卷70·郑孔荀列传·孔融",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "邺城",
+            "kind": "place",
+            "id": "yecheng"
+          }
+        ]
+      }
     },
     {
       "id": "huangchu-ci-si",
@@ -338,5 +355,24 @@
       "part": "卷70·郑孔荀列传·孔融",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "袁绍",
+      "personId": "yuan-shao"
+    },
+    {
+      "text": "文德郭皇后",
+      "personId": "guo-hou-wende"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "邺城",
+        "kind": "place",
+        "id": "yecheng"
+      }
+    ]
+  }
 }

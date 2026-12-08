@@ -614,7 +614,19 @@
           "part": "卷四·本纪第四·太宗一",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "杜太后",
+            "personId": "du-taihou"
+          },
+          {
+            "text": "赵普",
+            "personId": "zhao-pu"
+          }
+        ]
+      }
     },
     {
       "id": "mie-beihan",
@@ -633,7 +645,19 @@
           "part": "卷四·本纪第四·太宗一",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "潘美",
+            "personId": "pan-mei"
+          },
+          {
+            "text": "刘继元",
+            "personId": "liu-jiyuan"
+          }
+        ]
+      }
     },
     {
       "id": "gaolianghe-zhizhan",
@@ -647,7 +671,20 @@
           "part": "卷二十",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "耶律休哥",
+            "personId": "yelv-xiuge"
+          },
+          {
+            "text": "灭北汉",
+            "kind": "event",
+            "id": "mie-beihan"
+          }
+        ]
+      }
     },
     {
       "id": "yongxi-beifa",
@@ -661,7 +698,23 @@
           "part": "卷五·本纪第五·太宗二",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "曹彬",
+            "personId": "cao-bin"
+          },
+          {
+            "text": "潘美",
+            "personId": "pan-mei"
+          },
+          {
+            "text": "杨业",
+            "personId": "yang-ye"
+          }
+        ]
+      }
     },
     {
       "id": "chongwen-yiwu-hongshi",
@@ -695,5 +748,69 @@
       "part": "卷三·太宗本纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "宋太祖",
+      "personId": "zhao-kuangyin"
+    },
+    {
+      "text": "赵普",
+      "personId": "zhao-pu"
+    },
+    {
+      "text": "杜太后",
+      "personId": "du-taihou"
+    },
+    {
+      "text": "潘美",
+      "personId": "pan-mei"
+    },
+    {
+      "text": "刘继元",
+      "personId": "liu-jiyuan"
+    },
+    {
+      "text": "耶律休哥",
+      "personId": "yelv-xiuge"
+    },
+    {
+      "text": "曹彬",
+      "personId": "cao-bin"
+    },
+    {
+      "text": "杨业",
+      "personId": "yang-ye"
+    },
+    {
+      "text": "寇准",
+      "personId": "kou-zhun"
+    },
+    {
+      "text": "吕蒙正",
+      "personId": "lv-mengzheng"
+    },
+    {
+      "text": "李昉",
+      "personId": "li-fang"
+    },
+    {
+      "text": "赵恒",
+      "personId": "zhao-hen"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "五代十国",
+        "kind": "era",
+        "id": "wudai"
+      },
+      {
+        "text": "灭北汉",
+        "kind": "event",
+        "id": "mie-beihan"
+      }
+    ]
+  }
 }

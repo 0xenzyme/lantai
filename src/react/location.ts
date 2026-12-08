@@ -10,7 +10,7 @@ export function readBrowserLocation(): BrowserLocation {
 
 export function isTimelinePage(route: BrowserLocation): boolean {
   return (
-    (route.pathname === '/' && Boolean(route.hash)) ||
+    (route.pathname === '/' && Boolean(route.hash) && !/^#(?:main-content$|home-)/.test(route.hash)) ||
     route.pathname.endsWith('/index.html') ||
     route.pathname === '/timeline' ||
     route.pathname === '/timeline.html' ||

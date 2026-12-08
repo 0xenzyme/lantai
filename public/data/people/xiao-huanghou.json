@@ -203,7 +203,15 @@
           "part": "卷14·列传第二·隋后妃",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "宇文化及",
+            "personId": "yu-wen-huaji"
+          }
+        ]
+      }
     },
     {
       "id": "ru-tujue",
@@ -241,7 +249,16 @@
           "part": "卷193",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "扬州",
+            "kind": "place",
+            "id": "yangzhou"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -280,5 +297,28 @@
       "part": "卷193",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "隋文帝",
+      "personId": "yang-jian"
+    },
+    {
+      "text": "杨广",
+      "personId": "yang-guang"
+    },
+    {
+      "text": "宇文化及",
+      "personId": "yu-wen-huaji"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "扬州",
+        "kind": "place",
+        "id": "yangzhou"
+      }
+    ]
+  }
 }

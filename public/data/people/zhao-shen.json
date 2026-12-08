@@ -429,7 +429,15 @@
           "part": "卷三十三·孝宗纪一",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "岳飞",
+            "personId": "yue-fei"
+          }
+        ]
+      }
     },
     {
       "id": "longxing-beifa",
@@ -443,7 +451,15 @@
           "part": "卷三十三·孝宗纪一",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李显忠",
+            "personId": "li-xianzhong"
+          }
+        ]
+      }
     },
     {
       "id": "longxing-heyi",
@@ -488,5 +504,63 @@
       "part": "卷一百三十七至卷一百五十三",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "宋高宗",
+      "personId": "zhao-gou"
+    },
+    {
+      "text": "岳飞",
+      "personId": "yue-fei"
+    },
+    {
+      "text": "张浚",
+      "personId": "zhang-jun"
+    },
+    {
+      "text": "李显忠",
+      "personId": "li-xianzhong"
+    },
+    {
+      "text": "纥石烈志宁",
+      "personId": "heshilie-zhining"
+    },
+    {
+      "text": "虞允文",
+      "personId": "yu-yunwen"
+    },
+    {
+      "text": "周必大",
+      "personId": "zhou-bida"
+    },
+    {
+      "text": "赵惇",
+      "personId": "zhao-dun"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "靖康之难",
+        "kind": "event",
+        "id": "jingkang-zhibian"
+      },
+      {
+        "text": "采石之战",
+        "kind": "event",
+        "id": "caishi-zhizhan"
+      },
+      {
+        "text": "隆兴北伐",
+        "kind": "event",
+        "id": "longxing-beifa"
+      },
+      {
+        "text": "金朝",
+        "kind": "era",
+        "id": "jin-chao"
+      }
+    ]
+  }
 }

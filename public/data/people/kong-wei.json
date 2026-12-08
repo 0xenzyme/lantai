@@ -192,7 +192,15 @@
           "part": "卷179·列传第一百二十九 孔纬",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "杜让能",
+            "personId": "du-rangneng"
+          }
+        ]
+      }
     },
     {
       "id": "junzhou-demote",
@@ -271,5 +279,45 @@
       "part": "卷260·唐纪七十六",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "杨收",
+      "personId": "yang-shou"
+    },
+    {
+      "text": "王铎",
+      "personId": "wang-duo"
+    },
+    {
+      "text": "萧遘",
+      "personId": "xiao-gou"
+    },
+    {
+      "text": "裴澈",
+      "personId": "pei-che"
+    },
+    {
+      "text": "杜让能",
+      "personId": "du-rangneng"
+    },
+    {
+      "text": "朱全忠",
+      "personId": "zhu-wen"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "曲阜",
+        "kind": "place",
+        "id": "qufu"
+      },
+      {
+        "text": "黄巢之乱",
+        "kind": "event",
+        "id": "huangchao-zhi-luan"
+      }
+    ]
+  }
 }

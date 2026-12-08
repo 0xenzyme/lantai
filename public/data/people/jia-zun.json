@@ -232,7 +232,16 @@
           "part": "卷39",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "昆阳",
+            "kind": "place",
+            "id": "kunyang"
+          }
+        ]
+      }
     },
     {
       "id": "bai-zhenglu-ding-feng-yingyang-hou",
@@ -247,7 +256,15 @@
           "part": "卷20·铫期王霸祭遵列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "景丹",
+            "personId": "jing-dan"
+          }
+        ]
+      }
     },
     {
       "id": "qin-zhang-feng-ju-liangxiang",
@@ -267,7 +284,19 @@
           "part": "卷41",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "耿弇",
+            "personId": "geng-yan"
+          },
+          {
+            "text": "彭宠",
+            "personId": "peng-chong"
+          }
+        ]
+      }
     },
     {
       "id": "longdi-qianxing-po-wangyuan",
@@ -287,7 +316,15 @@
           "part": "卷42",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "隗嚣",
+            "personId": "kui-xiao"
+          }
+        ]
+      }
     },
     {
       "id": "shanglong-du-liu-zu-yu-jun",
@@ -341,5 +378,44 @@
       "part": "卷42",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "景丹",
+      "personId": "jing-dan"
+    },
+    {
+      "text": "彭宠",
+      "personId": "peng-chong"
+    },
+    {
+      "text": "耿弇",
+      "personId": "geng-yan"
+    },
+    {
+      "text": "盖延",
+      "personId": "ge-yan"
+    },
+    {
+      "text": "马武",
+      "personId": "ma-wu"
+    },
+    {
+      "text": "隗嚣",
+      "personId": "kui-xiao"
+    },
+    {
+      "text": "冯异",
+      "personId": "feng-yi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "云台二十八将",
+        "kind": "collection",
+        "id": "yuntai-ershiba-jiang"
+      }
+    ]
+  }
 }

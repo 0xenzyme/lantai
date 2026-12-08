@@ -109,7 +109,19 @@
           "part": "卷253·程国祥传（附张四知）",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "张四知",
+            "personId": "zhang-sizhi"
+          },
+          {
+            "text": "薛国观",
+            "personId": "xue-guoguan"
+          }
+        ]
+      }
     },
     {
       "id": "nizhi-huangdaozhou",
@@ -125,7 +137,15 @@
           "part": "卷255·列传第一百四十三·黄道周传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "黄道周",
+            "personId": "huang-daozhou"
+          }
+        ]
+      }
     },
     {
       "id": "yinji-zhishi",
@@ -173,6 +193,20 @@
       "work": "明史",
       "part": "卷255·列传第一百四十三·黄道周传",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "张四知",
+      "personId": "zhang-sizhi"
+    },
+    {
+      "text": "薛国观",
+      "personId": "xue-guoguan"
+    },
+    {
+      "text": "黄道周",
+      "personId": "huang-daozhou"
     }
   ]
 }

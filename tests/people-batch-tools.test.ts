@@ -93,6 +93,42 @@ test('bio 不接受 Markdown 标题，详情页按空行分段，卡片只取首
   assert.equal(cardBio(undefined), undefined);
 });
 
+test('传记内链保留正文原文，通过已发布 ID 消歧并拒绝错链', () => {
+  const person: RegistryPerson = {
+    id: 'fixture',
+    name: '甲',
+    display: '甲',
+    profile: 'full',
+    gender: 'unknown',
+    polity: ['qin'],
+    birthAccuracy: 'unknown',
+    deathAccuracy: 'unknown',
+    sources: [{ work: '測試書', part: '卷一', kind: 'classic' }],
+    bio: '甲从太后至故地。',
+    bioLinks: [{ text: '太后', personId: 'queen-mother-a' }],
+  };
+  const parsed = parsePersonMarkdown(formatPersonMarkdown(person), 'content/qin/fixture.md');
+  assert.deepEqual(parsed.person?.bioLinks, person.bioLinks);
+  assert.equal(parsed.person?.bio, person.bio);
+  const published = new Set(['fixture', 'queen-mother-a', 'queen-mother-b']);
+  const linkProblems = (bioLinks: RegistryPerson['bioLinks']) =>
+    lintRegistryPerson({ ...person, bioLinks }, new Set(), new Set(['qin']), 'p', undefined, published)
+      .map((item) => item.message)
+      .filter((message) => message.includes('bioLinks'));
+  assert.deepEqual(linkProblems(person.bioLinks), []);
+  assert.deepEqual(linkProblems(undefined), []);
+  assert.match(linkProblems([{ text: '太后', personId: 'unknown' }]).join(), /不存在或未发布/);
+  assert.match(linkProblems([{ text: '王后', personId: 'queen-mother-a' }]).join(), /未出现在传记正文/);
+  assert.match(linkProblems([{ text: '甲', personId: 'fixture' }]).join(), /自身/);
+  assert.match(
+    linkProblems([
+      { text: '太后', personId: 'queen-mother-a' },
+      { text: '太后', personId: 'queen-mother-b' },
+    ]).join(),
+    /重复/,
+  );
+});
+
 test('已独立登记史料不足的人物可保留未知生卒年', () => {
   const person: RegistryPerson = {
     id: 'zhu-yanxi',

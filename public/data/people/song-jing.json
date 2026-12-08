@@ -179,7 +179,19 @@
           "part": "宋璟传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "姚崇",
+            "personId": "yao-chong"
+          },
+          {
+            "text": "太平公主",
+            "personId": "tai-ping-gong-zhu"
+          }
+        ]
+      }
     },
     {
       "id": "kaiyuan-shengshi",
@@ -193,7 +205,20 @@
           "part": "宋璟传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "姚崇",
+            "personId": "yao-chong"
+          },
+          {
+            "text": "开元盛世",
+            "kind": "event",
+            "id": "kaiyuan-shengshi"
+          }
+        ]
+      }
     },
     {
       "id": "baishang-gongping",
@@ -208,7 +233,16 @@
           "part": "宋璟传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -227,5 +261,37 @@
       "part": "卷二百零七至二百一十四",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "唐睿宗",
+      "personId": "li-dan"
+    },
+    {
+      "text": "姚崇",
+      "personId": "yao-chong"
+    },
+    {
+      "text": "太平公主",
+      "personId": "tai-ping-gong-zhu"
+    },
+    {
+      "text": "李隆基",
+      "personId": "li-long-ji"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "神龙政变",
+        "kind": "event",
+        "id": "shenlong-zhibian"
+      },
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

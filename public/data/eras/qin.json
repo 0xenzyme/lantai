@@ -11,6 +11,19 @@
   "group": "qin-han",
   "personCount": 69,
   "eventCount": 14,
+  "proseLinks": {
+    "body": [
+      {
+        "text": "刘邦",
+        "personId": "liu-bang"
+      },
+      {
+        "text": "西汉",
+        "kind": "era",
+        "id": "western-han"
+      }
+    ]
+  },
   "body": "本页按现有收录组织秦朝阅读。人物来自秦代专题的编辑选取，兼收秦廷君臣与楚汉之际人物；事件按朝代区间与显式推荐确定，刘邦称帝以后归入西汉。",
   "capitals": [
     {
@@ -256,7 +269,15 @@
           "part": "卷七",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "秦王政",
+            "personId": "ying-zheng"
+          }
+        ]
+      }
     },
     {
       "id": "shihuang-cheng-huangdi",
@@ -366,7 +387,15 @@
           "part": "卷088 蒙恬列傳",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "蒙恬",
+            "personId": "meng-tian"
+          }
+        ]
+      }
     },
     {
       "id": "daizexiang-qiyi",
@@ -412,7 +441,19 @@
           "part": "陈胜项籍传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "陈胜",
+            "personId": "chen-sheng"
+          },
+          {
+            "text": "吴广",
+            "personId": "wu-guang"
+          }
+        ]
+      }
     },
     {
       "id": "qin-miewang",
@@ -469,7 +510,31 @@
           "note": "秦王子嬰素車白馬，係頸以組，封皇帝璽符節，降枳道旁",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "刘邦",
+            "personId": "liu-bang"
+          },
+          {
+            "text": "咸阳",
+            "kind": "place",
+            "id": "xianyang"
+          }
+        ],
+        "result": [
+          {
+            "text": "刘邦",
+            "personId": "liu-bang"
+          },
+          {
+            "text": "咸阳",
+            "kind": "place",
+            "id": "xianyang"
+          }
+        ]
+      }
     }
   ],
   "collections": [
@@ -480,6 +545,31 @@
   ],
   "collectionRecords": [
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "萧何",
+            "personId": "xiao-he"
+          },
+          {
+            "text": "夏侯婴",
+            "personId": "xiahou-ying"
+          },
+          {
+            "text": "刘邦",
+            "personId": "liu-bang"
+          },
+          {
+            "text": "灌婴",
+            "personId": "guan-ying"
+          },
+          {
+            "text": "秦朝",
+            "kind": "era",
+            "id": "qin"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "fengpei-jituan",
       "name": "丰沛集团",
@@ -544,6 +634,18 @@
       "featuredMembers": []
     },
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "秦始皇",
+            "personId": "ying-zheng"
+          },
+          {
+            "text": "汉武帝",
+            "personId": "liu-che"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "gaige-huangdi",
       "name": "改革中的皇帝",
@@ -583,6 +685,31 @@
       "featuredMembers": []
     },
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "刘邦",
+            "personId": "liu-bang"
+          },
+          {
+            "text": "萧何",
+            "personId": "xiao-he"
+          },
+          {
+            "text": "张良",
+            "personId": "zhang-liang"
+          },
+          {
+            "text": "韩信",
+            "personId": "han-xin"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "han-chu-san-jie",
       "name": "汉初三杰",
@@ -731,6 +858,18 @@
       ]
     },
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "杨坚",
+            "personId": "yang-jian"
+          },
+          {
+            "text": "赵匡胤",
+            "personId": "zhao-kuangyin"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "kai-guo-huang-di",
       "name": "开国皇帝",

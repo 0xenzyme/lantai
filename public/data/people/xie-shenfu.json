@@ -168,7 +168,20 @@
           "part": "卷三百九十四·谢深甫传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "韩侂胄",
+            "personId": "han-tuozhou"
+          },
+          {
+            "text": "临安",
+            "kind": "place",
+            "id": "hangzhou"
+          }
+        ]
+      }
     },
     {
       "id": "qingyuan-administration",
@@ -184,7 +197,15 @@
           "part": "卷三十七·宁宗纪一",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "赵汝愚",
+            "personId": "zhao-ruyu"
+          }
+        ]
+      }
     },
     {
       "id": "retire-and-death",
@@ -230,5 +251,36 @@
       "part": "卷一百五十六",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "韩侂胄",
+      "personId": "han-tuozhou"
+    },
+    {
+      "text": "赵汝愚",
+      "personId": "zhao-ruyu"
+    },
+    {
+      "text": "朱熹",
+      "personId": "zhu-xi"
+    },
+    {
+      "text": "杨皇后",
+      "personId": "yang-huanghou"
+    },
+    {
+      "text": "谢道清",
+      "personId": "xie-daoqing"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "临安",
+        "kind": "place",
+        "id": "hangzhou"
+      }
+    ]
+  }
 }

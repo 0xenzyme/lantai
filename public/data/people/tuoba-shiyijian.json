@@ -106,7 +106,15 @@
           "part": "序纪·昭成皇帝",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "慕容元真",
+            "personId": "murong-huang"
+          }
+        ]
+      }
     },
     {
       "id": "weibin-crossing-367",
@@ -136,7 +144,15 @@
           "part": "序纪·昭成皇帝",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "苻坚",
+            "personId": "fu-jian"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -144,6 +160,16 @@
       "work": "魏书",
       "part": "序纪·昭成皇帝",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "慕容元真",
+      "personId": "murong-huang"
+    },
+    {
+      "text": "苻坚",
+      "personId": "fu-jian"
     }
   ]
 }

@@ -841,7 +841,15 @@
           "part": "卷一百九十八",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李治",
+            "personId": "li-zhi"
+          }
+        ]
+      }
     },
     {
       "id": "ci-xiao-yu",
@@ -882,7 +890,20 @@
           "part": "高祖本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李渊",
+            "personId": "li-yuan"
+          },
+          {
+            "text": "晋阳",
+            "kind": "place",
+            "id": "taiyuan"
+          }
+        ]
+      }
     },
     {
       "id": "tang-jian-guo",
@@ -896,7 +917,20 @@
           "part": "高祖本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李渊",
+            "personId": "li-yuan"
+          },
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          }
+        ]
+      }
     },
     {
       "id": "hulao-zhizhan",
@@ -910,7 +944,24 @@
           "part": "太宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "窦建德",
+            "personId": "dou-jian-de"
+          },
+          {
+            "text": "王世充",
+            "personId": "wang-shichong"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      }
     },
     {
       "id": "xuanwu-zhibian",
@@ -924,7 +975,19 @@
           "part": "太宗本纪上",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李建成",
+            "personId": "li-jian-cheng"
+          },
+          {
+            "text": "李元吉",
+            "personId": "li-yuan-ji"
+          }
+        ]
+      }
     },
     {
       "id": "zhenguan-zhizhi",
@@ -952,7 +1015,19 @@
           "part": "吐蕃传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "文成公主",
+            "personId": "wen-cheng-gongzhu"
+          },
+          {
+            "text": "松赞干布",
+            "personId": "songzan-ganbu"
+          }
+        ]
+      }
     },
     {
       "id": "tang-taizong-zheng-gaogouli",
@@ -985,5 +1060,105 @@
       "part": "卷2·本纪第二 太宗",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "唐高祖李渊",
+      "personId": "li-yuan"
+    },
+    {
+      "text": "窦建德",
+      "personId": "dou-jian-de"
+    },
+    {
+      "text": "王世充",
+      "personId": "wang-shichong"
+    },
+    {
+      "text": "李建成",
+      "personId": "li-jian-cheng"
+    },
+    {
+      "text": "李元吉",
+      "personId": "li-yuan-ji"
+    },
+    {
+      "text": "长孙无忌",
+      "personId": "zhangsun-wu-ji"
+    },
+    {
+      "text": "尉迟敬德",
+      "personId": "yu-chi-gong"
+    },
+    {
+      "text": "房玄龄",
+      "personId": "fang-xuan-ling"
+    },
+    {
+      "text": "杜如晦",
+      "personId": "du-ru-hui"
+    },
+    {
+      "text": "颉利可汗",
+      "personId": "jie-li"
+    },
+    {
+      "text": "李靖",
+      "personId": "li-jing"
+    },
+    {
+      "text": "文成公主",
+      "personId": "wen-cheng-gongzhu"
+    },
+    {
+      "text": "松赞干布",
+      "personId": "songzan-ganbu"
+    },
+    {
+      "text": "李承乾",
+      "personId": "li-cheng-qian"
+    },
+    {
+      "text": "李泰",
+      "personId": "li-tai"
+    },
+    {
+      "text": "李治",
+      "personId": "li-zhi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "晋阳起兵",
+        "kind": "event",
+        "id": "jinyang-qibing"
+      },
+      {
+        "text": "唐朝建立",
+        "kind": "event",
+        "id": "tang-jian-guo"
+      },
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      },
+      {
+        "text": "玄武门之变",
+        "kind": "event",
+        "id": "xuanwu-zhibian"
+      },
+      {
+        "text": "贞观之治",
+        "kind": "event",
+        "id": "zhenguan-zhizhi"
+      },
+      {
+        "text": "租庸调",
+        "kind": "concept",
+        "id": "zuyongdiao-liangshui"
+      }
+    ]
+  }
 }

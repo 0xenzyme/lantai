@@ -120,7 +120,16 @@
           "part": "周紀·幽王",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "犬戎攻幽王",
+            "kind": "event",
+            "id": "quanrong-gong-youwang"
+          }
+        ]
+      }
     },
     {
       "id": "li-yijiu-yu-shen",
@@ -141,7 +150,15 @@
           "part": "周紀·幽王",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "许男",
+            "personId": "xu-nan"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -160,5 +177,32 @@
       "part": "卷16·鄭語",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "周幽王",
+      "personId": "ji-gongsheng"
+    },
+    {
+      "text": "褒姒",
+      "personId": "bao-si"
+    },
+    {
+      "text": "郑桓公",
+      "personId": "ji-you"
+    },
+    {
+      "text": "许男",
+      "personId": "xu-nan"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "犬戎攻幽王",
+        "kind": "event",
+        "id": "quanrong-gong-youwang"
+      }
+    ]
+  }
 }

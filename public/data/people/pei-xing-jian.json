@@ -145,7 +145,16 @@
           "part": "裴行俭传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "定襄",
+            "kind": "place",
+            "id": "dingxiang"
+          }
+        ]
+      }
     },
     {
       "id": "pei-xingjian-jinyadao",
@@ -169,5 +178,29 @@
       "part": "裴行俭传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "李敬玄",
+      "personId": "li-jing-xuan"
+    },
+    {
+      "text": "裴炎",
+      "personId": "pei-yan"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      },
+      {
+        "text": "定襄",
+        "kind": "place",
+        "id": "dingxiang"
+      }
+    ]
+  }
 }

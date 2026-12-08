@@ -156,7 +156,15 @@
           "part": "魏公子列傳",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "侯嬴",
+            "personId": "hou-ying"
+          }
+        ]
+      }
     },
     {
       "id": "weiwujix-handan",
@@ -170,7 +178,16 @@
           "part": "魏公子列傳",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "邯郸",
+            "kind": "place",
+            "id": "handan"
+          }
+        ]
+      }
     },
     {
       "id": "weiwujix-zhao",
@@ -196,7 +213,20 @@
           "part": "魏公子列傳",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "安釐王",
+            "personId": "wei-anxiwang"
+          },
+          {
+            "text": "函谷关",
+            "kind": "place",
+            "id": "hanguguan"
+          }
+        ]
+      }
     },
     {
       "id": "weiwujix-death",
@@ -220,7 +250,15 @@
           "part": "卷006",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "安釐王",
+            "personId": "wei-anxiwang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -239,5 +277,37 @@
       "part": "卷006",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "魏安釐王",
+      "personId": "wei-anxiwang"
+    },
+    {
+      "text": "侯嬴",
+      "personId": "hou-ying"
+    },
+    {
+      "text": "平原君",
+      "personId": "zhao-sheng"
+    },
+    {
+      "text": "蒙骜",
+      "personId": "meng-ao"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "邯郸",
+        "kind": "place",
+        "id": "handan"
+      },
+      {
+        "text": "函谷关",
+        "kind": "place",
+        "id": "hanguguan"
+      }
+    ]
+  }
 }

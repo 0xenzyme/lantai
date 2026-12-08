@@ -102,7 +102,15 @@
           "part": "卷058·周处附子玘",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "石冰",
+            "personId": "shi-bing"
+          }
+        ]
+      }
     },
     {
       "id": "zhouqi-pingbing-304",
@@ -116,7 +124,24 @@
           "part": "卷085·晋纪七·公元304年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "陈敏",
+            "personId": "chen-min"
+          },
+          {
+            "text": "石冰",
+            "personId": "shi-bing"
+          },
+          {
+            "text": "建康",
+            "kind": "place",
+            "id": "nanjing"
+          }
+        ]
+      }
     },
     {
       "id": "zhouqi-neiying-307",
@@ -135,7 +160,15 @@
           "part": "卷058·周处附子玘",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "陈敏",
+            "personId": "chen-min"
+          }
+        ]
+      }
     },
     {
       "id": "zhouqi-qianhui-310",
@@ -154,7 +187,15 @@
           "part": "卷005·孝怀帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "钱璯",
+            "personId": "qian-hui"
+          }
+        ]
+      }
     },
     {
       "id": "zhouqi-zu-313",
@@ -187,5 +228,38 @@
       "part": "卷088·晋纪十",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "周处",
+      "personId": "zhou-chu"
+    },
+    {
+      "text": "石冰",
+      "personId": "shi-bing"
+    },
+    {
+      "text": "陈敏",
+      "personId": "chen-min"
+    },
+    {
+      "text": "钱璯",
+      "personId": "qian-hui"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "建康",
+        "kind": "place",
+        "id": "nanjing"
+      },
+      {
+        "text": "扬州",
+        "kind": "place",
+        "id": "yangzhou",
+        "occurrence": 2
+      }
+    ]
+  }
 }

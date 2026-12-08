@@ -126,7 +126,16 @@
           "part": "卷301·傅恒传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "军机处",
+            "kind": "concept",
+            "id": "junjichu-zouzhe"
+          }
+        ]
+      }
     },
     {
       "id": "daxiaojinchuan-zhizhi",
@@ -154,7 +163,19 @@
           "part": "卷301·傅恒传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "明瑞",
+            "personId": "ming-rui"
+          },
+          {
+            "text": "阿桂",
+            "personId": "a-gui"
+          }
+        ]
+      }
     },
     {
       "id": "fu-heng-laoguantun",
@@ -191,5 +212,28 @@
       "part": "傅恒传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "富察氏",
+      "personId": "xiao-xian"
+    },
+    {
+      "text": "明瑞",
+      "personId": "ming-rui"
+    },
+    {
+      "text": "阿桂",
+      "personId": "a-gui"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "军机处",
+        "kind": "concept",
+        "id": "junjichu-zouzhe"
+      }
+    ]
+  }
 }

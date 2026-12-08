@@ -218,7 +218,15 @@
           "part": "列传第一百六十六",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "史嵩之",
+            "personId": "shi-songzhi"
+          }
+        ]
+      }
     },
     {
       "id": "du-fan-baixiang",
@@ -237,7 +245,23 @@
           "part": "卷一百七十一",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "史嵩之",
+            "personId": "shi-songzhi"
+          },
+          {
+            "text": "范钟",
+            "personId": "fan-zhong"
+          },
+          {
+            "text": "游似",
+            "personId": "you-si"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -260,6 +284,28 @@
       "work": "續資治通鑑",
       "part": "卷一百七十一",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "郑清之",
+      "personId": "zheng-qingzhi"
+    },
+    {
+      "text": "史嵩之",
+      "personId": "shi-songzhi"
+    },
+    {
+      "text": "范钟",
+      "personId": "fan-zhong"
+    },
+    {
+      "text": "游似",
+      "personId": "you-si"
+    },
+    {
+      "text": "孟珙",
+      "personId": "meng-gong"
     }
   ]
 }

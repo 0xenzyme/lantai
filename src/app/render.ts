@@ -13,6 +13,7 @@ import {
   PAD_X,
   STRIP_H,
   barTop,
+  eventLayer,
   itemHeight,
   itemTop,
   peopleInTimeWindow,
@@ -73,6 +74,14 @@ export function peopleSpan(topic: Topic): [number, number] {
 
 /** 视野钳制的完整跨度：人物线跟着当前专题，事件线跟着该条目录自己的范围。 */
 export function fullSpan(): [number, number] {
+  const dynasty = state.dynastyId && state.library.dynasties.find(({ id }) => id === state.dynastyId);
+  if (dynasty) {
+    if (state.line === 'people' && state.topicId && state.topic && !state.topic.collectionEvents) {
+      const [from, to] = peopleSpan(state.topic);
+      return [Math.min(from, dynasty.from), Math.max(to, dynasty.to)];
+    }
+    return [dynasty.from, dynasty.to];
+  }
   const line = state.line;
   if (line === 'people') return state.topic ? peopleSpan(state.topic) : state.library.lines.history.range;
   return state.library.lines[line].range;
@@ -115,10 +124,16 @@ export function maxScroll(): number {
 
 // ---------- 筛选 ----------
 
-/** 当前内容线要画的事件：群像取选定事件，朝代取全量，事件线取本目录。 */
-export function visibleEvents(): EventRecord[] {
+/** 当前内容线可供筛选的事件：群像取选定事件，朝代取全量，事件线取本目录。 */
+export function availableEvents(): EventRecord[] {
   if (state.line === 'people') return state.topic?.collectionEvents ?? state.library.events;
   return state.library.lines[state.line].events;
+}
+
+export function visibleEvents(): EventRecord[] {
+  const events = availableEvents();
+  if (state.groups.war && state.groups.history) return events;
+  return events.filter((event) => state.groups[eventLayer(event.type)]);
 }
 
 export function chipMatchEvent(event: EventRecord): boolean {
@@ -134,8 +149,20 @@ export function chipMatchEvent(event: EventRecord): boolean {
 }
 
 export function personDim(person: Person): boolean {
-  if (state.chip === 'female') return person.gender !== 'female';
-  return false;
+  return state.chip !== 'all' && (state.chip !== 'female' || person.gender !== 'female' || !state.groups.people);
+}
+
+/** 直接取本次绘制的泳道：章节、图层、隐藏分类和聚焦关系网都已生效。 */
+export function matchingWindowItems(): LayoutItem[] {
+  const [from, to] = state.domain;
+  return layouts.flatMap((lane) =>
+    lane.items.filter(
+      (item) =>
+        item.from <= to &&
+        item.to >= from &&
+        (item.kind === 'person' ? !personDim(item.person) : chipMatchEvent(item.event)),
+    ),
+  );
 }
 
 export interface RelationTheme {
@@ -224,7 +251,12 @@ export function peopleInCurrentWindow(showPeople = state.groups.people): Person[
   if (!state.topic) return [];
   return peopleInTimeWindow(
     state.topic,
-    { viewId: state.viewId, domain: state.domain, selectedPersonId: selectedPersonId() },
+    {
+      viewId: state.viewId,
+      domain: state.domain,
+      selectedPersonId: selectedPersonId(),
+      knownDatesOnly: Boolean(state.dynastyId),
+    },
     (lane) => personCategoryVisible(lane, showPeople),
   );
 }
@@ -265,7 +297,9 @@ export function renderScene(c: CanvasRenderingContext2D, width: number, height: 
       ? '正在载入专题…'
       : loadingLine
         ? `正在载入${loadingLine === 'military' ? '军事' : '历史'}事件…`
-        : '当前筛选下没有条目';
+        : state.line !== 'people' && !state.library.loadedLines.has(state.line)
+          ? '事件尚未载入'
+          : '当前筛选下没有条目';
     c.fillText(emptyLabel, width / 2, height / 2);
     c.textAlign = 'left';
     return;
@@ -373,10 +407,13 @@ function layoutRowLabels(
   entries: { key: string; x0: number; x1: number; lw: number; canInside: boolean }[],
 ): Map<string, Placement> {
   const occupied = entries.map((entry) => [entry.x0, entry.x1] as [number, number]);
-  const fits = (a0: number, a1: number): boolean => !occupied.some(([b0, b1]) => a0 < b1 && a1 > b0);
+  const fits = (a0: number, a1: number): boolean =>
+    a0 >= 2 && a1 <= W - 2 && !occupied.some(([b0, b1]) => a0 < b1 && a1 > b0);
   const result = new Map<string, Placement>();
   for (const entry of entries) {
-    if (entry.canInside && entry.lw + 10 <= entry.x1 - entry.x0) {
+    if (entry.x1 < 0 || entry.x0 > W) continue;
+    const visibleWidth = Math.min(W, entry.x1) - Math.max(0, entry.x0);
+    if (entry.canInside && entry.lw + 10 <= visibleWidth) {
       result.set(entry.key, 'inside');
       continue;
     }
@@ -502,7 +539,7 @@ function drawEventBar(
     (selectedPersonId && event.people?.includes(selectedPersonId)) ||
     (comparedIds && event.people?.some((id) => comparedIds.has(id))),
   );
-  const dim = !chipMatchEvent(event) || (Boolean(selectedPersonId) && !isLinkedToPerson);
+  const dim = !chipMatchEvent(event) || (state.chip === 'all' && Boolean(selectedPersonId) && !isLinkedToPerson);
   c.globalAlpha = dim ? 0.18 : 1;
 
   if (event.kind === 'span') {
@@ -632,19 +669,21 @@ function drawPersonBar(
 
   const filterDim = personDim(person);
   const selectionActive = state.line === 'people' && state.selected?.kind === 'person';
-  const dim = filterDim || (selectionActive && !selected && !related && !isCompared);
+  const dim = filterDim || (state.chip === 'all' && selectionActive && !selected && !related && !isCompared);
   const color = item.color ?? laneColor(lane);
 
   c.globalAlpha = dim ? 0.18 : 1;
   if (!hasBirth || !hasDeath) {
     const gradient = c.createLinearGradient(x0, 0, x0 + width, 0);
+    // 保留未知端的渐隐，但不把白色姓名压在接近纸色的背景上。
+    const fade = placement === 'inside' ? Math.min(0.45, 5 / width) : 0.45;
     if (!hasBirth) {
       gradient.addColorStop(0, 'rgba(0,0,0,0)');
-      gradient.addColorStop(0.45, color);
+      gradient.addColorStop(fade, color);
       gradient.addColorStop(1, color);
     } else {
       gradient.addColorStop(0, color);
-      gradient.addColorStop(0.55, color);
+      gradient.addColorStop(1 - fade, color);
       gradient.addColorStop(1, 'rgba(0,0,0,0)');
     }
     c.fillStyle = gradient;
@@ -735,7 +774,7 @@ function drawPersonLifeRow(
 
   const filterDim = personDim(person);
   const selectionActive = state.line === 'people' && state.selected?.kind === 'person';
-  const dim = filterDim || (selectionActive && !selected && !related && !isCompared);
+  const dim = filterDim || (state.chip === 'all' && selectionActive && !selected && !related && !isCompared);
 
   const compact = W < 640;
   const gutter = plotPadding();
@@ -933,7 +972,7 @@ function drawLabel(
   if (placement === 'inside') {
     c.fillStyle = insideColor ?? C.labelInBar;
     c.textAlign = 'left';
-    c.fillText(label, x0 + 5, yTop + BAR_H - 4.5);
+    c.fillText(label, Math.max(0, x0) + 5, yTop + BAR_H - 4.5);
   } else if (placement === 'right') {
     c.fillStyle = dim ? C.muted : C.ink2;
     c.textAlign = 'left';
@@ -1197,15 +1236,11 @@ function drawHeader(c: CanvasRenderingContext2D, width: number): void {
       c.moveTo(minorX, AXIS_H - (major ? 25 : 19));
       c.lineTo(minorX, AXIS_H - 12);
     }
-    if (state.selected?.kind === 'event' && state.selected.id) {
-      const selectedEvent = state.library.eventById.get(state.selected.id);
-      if (selectedEvent && Math.abs(xOf(selectedEvent.year) - x) < 28) {
-        // 选中年份牌占同一位置时隐藏普通标签，避免两行数字重叠。
-      } else {
-        c.fillText(fmtYear(year), x, AXIS_H - 3);
-      }
-    } else {
-      c.fillText(fmtYear(year), x, AXIS_H - 3);
+    // 公元前 1 年之后是公元 1 年；数轴原点是纪年分界，并非历史年份。
+    const label = year === 0 ? '公元之交' : fmtYear(year);
+    const selectedEvent = state.selected?.kind === 'event' ? state.library.eventById.get(state.selected.id) : null;
+    if (!selectedEvent || Math.abs(xOf(selectedEvent.year) - x) >= 28) {
+      c.fillText(label, x, AXIS_H - 3);
     }
   }
   c.stroke();
@@ -1277,13 +1312,16 @@ function dynastyHues(dynasties: DynastyTerm[]): Map<string, number> {
   return hues;
 }
 
+export function visibleStripEvents(): EventRecord[] {
+  return matchingWindowItems().flatMap((item) =>
+    item.kind === 'event' && item.event.year >= state.domain[0] ? [item.event] : [],
+  );
+}
+
 /** 事件条带：像素距离小于 32 时聚合成计数标记。 */
 function drawEventStrip(c: CanvasRenderingContext2D, width: number): void {
   const C = skinPalette();
-  const [d0, d1] = state.domain;
-  const events = visibleEvents()
-    .filter((event) => event.year >= d0 - 5 && event.year <= d1 + 5 && chipMatchEvent(event))
-    .sort((a, b) => a.year - b.year);
+  const events = visibleStripEvents().sort((a, b) => a.year - b.year);
   if (events.length === 0) return;
 
   const clusters: EventRecord[][] = [];
@@ -1348,7 +1386,7 @@ function drawEventStrip(c: CanvasRenderingContext2D, width: number): void {
       roundRect(c, center - 12, stripTop + STRIP_H - 15, 24, 14, 4);
       c.fill();
       c.shadowBlur = 0;
-      c.fillStyle = C.labelInBar;
+      c.fillStyle = contrastLabel(color);
       c.font = `12px ${FONT_SANS}`;
       c.textAlign = 'center';
       c.textBaseline = 'middle';
@@ -1374,7 +1412,7 @@ function densityBuckets(): number[] {
   if (densityCache) return densityCache;
   const [g0, g1] = fullSpan();
   const counts = new Array<number>(DENSITY_BUCKETS).fill(0);
-  const events = state.line === 'people' ? visibleEvents() : state.library.events;
+  const events = state.line === 'people' ? availableEvents() : state.library.events;
   for (const event of events) {
     const index = clamp(Math.floor(((event.year - g0) / (g1 - g0)) * DENSITY_BUCKETS), 0, DENSITY_BUCKETS - 1);
     counts[index] += 1;

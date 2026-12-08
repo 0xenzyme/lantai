@@ -121,5 +121,29 @@
       "part": "康有为传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "谭嗣同",
+      "personId": "tan-sitong"
+    },
+    {
+      "text": "袁世凯",
+      "personId": "yuan-shikai"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "民国",
+        "kind": "era",
+        "id": "minguo"
+      },
+      {
+        "text": "张勋复辟",
+        "kind": "event",
+        "id": "zhang-xun-fubi"
+      }
+    ]
+  }
 }

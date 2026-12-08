@@ -109,7 +109,15 @@
           "part": "孟嘗君列傳",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "田婴",
+            "personId": "tian-ying"
+          }
+        ]
+      }
     },
     {
       "id": "mengchang-qin",
@@ -149,7 +157,15 @@
           "part": "孟嘗君列傳",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "魏昭王",
+            "personId": "wei-zhaowang"
+          }
+        ]
+      }
     },
     {
       "id": "mengchang-death",
@@ -188,5 +204,28 @@
       "part": "卷004",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "靖郭君",
+      "personId": "tian-ying"
+    },
+    {
+      "text": "苏代",
+      "personId": "su-dai"
+    },
+    {
+      "text": "魏昭王",
+      "personId": "wei-zhaowang"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "函谷关",
+        "kind": "place",
+        "id": "hanguguan"
+      }
+    ]
+  }
 }

@@ -97,7 +97,15 @@
           "part": "卷073·庾亮",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "庾亮",
+            "personId": "yu-liang"
+          }
+        ]
+      }
     },
     {
       "id": "yuchen-junzijiu-315",
@@ -131,5 +139,24 @@
       "part": "卷032·明穆庾皇后",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "明穆庾皇后",
+      "personId": "yu-wenjun"
+    },
+    {
+      "text": "庾亮",
+      "personId": "yu-liang"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "苏峻之乱",
+        "kind": "event",
+        "id": "sujun-zhiluan"
+      }
+    ]
+  }
 }

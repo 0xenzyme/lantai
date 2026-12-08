@@ -210,7 +210,16 @@
           "part": "卷六十五·王导传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "东晋",
+            "kind": "era",
+            "id": "eastern-jin"
+          }
+        ]
+      }
     },
     {
       "id": "simarui-dengji",
@@ -224,7 +233,15 @@
           "part": "卷六十五·王导传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "司马睿",
+            "personId": "sima-rui"
+          }
+        ]
+      }
     },
     {
       "id": "wangdun-zhiluan",
@@ -238,7 +255,15 @@
           "part": "卷六十五·王导传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王敦",
+            "personId": "wang-dun"
+          }
+        ]
+      }
     },
     {
       "id": "sujun-zhiluan",
@@ -254,7 +279,15 @@
           "part": "卷六十五·王导传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "庾亮",
+            "personId": "yu-liang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -268,5 +301,32 @@
       "part": "卷七·成帝纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "王敦",
+      "personId": "wang-dun"
+    },
+    {
+      "text": "司马睿",
+      "personId": "sima-rui"
+    },
+    {
+      "text": "庾亮",
+      "personId": "yu-liang"
+    },
+    {
+      "text": "温峤",
+      "personId": "wen-qiao"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "建康",
+        "kind": "place",
+        "id": "nanjing"
+      }
+    ]
+  }
 }

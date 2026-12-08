@@ -544,7 +544,24 @@
           "part": "秦始皇本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "长信侯",
+            "personId": "lao-ai"
+          },
+          {
+            "text": "昌平君",
+            "personId": "changping-jun"
+          },
+          {
+            "text": "咸阳",
+            "kind": "place",
+            "id": "xianyang"
+          }
+        ]
+      }
     },
     {
       "id": "mie-liuguo",
@@ -558,7 +575,23 @@
           "part": "秦始皇本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "内史腾",
+            "personId": "neishi-teng"
+          },
+          {
+            "text": "王翦",
+            "personId": "wang-jian"
+          },
+          {
+            "text": "王贲",
+            "personId": "wang-ben"
+          }
+        ]
+      }
     },
     {
       "id": "cheng-huangdi",
@@ -586,7 +619,19 @@
           "part": "秦始皇本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "丞相绾",
+            "personId": "wang-wan"
+          },
+          {
+            "text": "李斯",
+            "personId": "li-si"
+          }
+        ]
+      }
     },
     {
       "id": "beiji-xiongnu",
@@ -600,7 +645,15 @@
           "part": "秦始皇本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "蒙恬",
+            "personId": "meng-tian"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -609,5 +662,77 @@
       "part": "秦始皇本纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "秦庄襄王",
+      "personId": "ying-zichu"
+    },
+    {
+      "text": "吕不韦",
+      "personId": "lv-buwei"
+    },
+    {
+      "text": "李斯",
+      "personId": "li-si"
+    },
+    {
+      "text": "长安君",
+      "personId": "ying-chengjiao"
+    },
+    {
+      "text": "长信侯",
+      "personId": "lao-ai"
+    },
+    {
+      "text": "昌平君",
+      "personId": "changping-jun"
+    },
+    {
+      "text": "尉缭",
+      "personId": "wei-liao"
+    },
+    {
+      "text": "内史腾",
+      "personId": "neishi-teng"
+    },
+    {
+      "text": "王翦",
+      "personId": "wang-jian"
+    },
+    {
+      "text": "王贲",
+      "personId": "wang-ben"
+    },
+    {
+      "text": "蒙恬",
+      "personId": "meng-tian"
+    },
+    {
+      "text": "扶苏",
+      "personId": "ying-fusu"
+    },
+    {
+      "text": "右丞相去疾",
+      "personId": "feng-quji"
+    },
+    {
+      "text": "赵高",
+      "personId": "zhao-gao"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "邯郸",
+        "kind": "place",
+        "id": "handan"
+      },
+      {
+        "text": "咸阳",
+        "kind": "place",
+        "id": "xianyang"
+      }
+    ]
+  }
 }

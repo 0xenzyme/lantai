@@ -88,7 +88,15 @@
           "part": "卷五·本纪第五·太宗二",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王小波",
+            "personId": "wang-xiaobo"
+          }
+        ]
+      }
     },
     {
       "id": "ju-chengdu-jian-dashu",
@@ -164,5 +172,25 @@
       "part": "第十八卷",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "王小波",
+      "personId": "wang-xiaobo"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "成都",
+        "kind": "place",
+        "id": "chengdu"
+      },
+      {
+        "text": "凤翔",
+        "kind": "place",
+        "id": "fengxiang"
+      }
+    ]
+  }
 }

@@ -136,7 +136,15 @@
           "part": "卷030·艺文志",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "田何",
+            "personId": "tian-he-bc202"
+          }
+        ]
+      }
     },
     {
       "id": "yi-shuo-san-wan",
@@ -165,7 +173,15 @@
           "part": "卷088·儒林传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "田何",
+            "personId": "tian-he-bc202"
+          }
+        ]
+      }
     },
     {
       "id": "yi-yi-dong",
@@ -193,7 +209,15 @@
           "part": "卷088·儒林传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "周王孙",
+            "personId": "zhou-wangsun"
+          }
+        ]
+      }
     },
     {
       "id": "ding-jiangjun",
@@ -212,7 +236,15 @@
           "part": "卷035·荆燕吴传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "梁孝王",
+            "personId": "liu-wu"
+          }
+        ]
+      }
     },
     {
       "id": "yi-shuo",
@@ -240,7 +272,15 @@
           "part": "卷088·儒林传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "田王孙",
+            "personId": "tian-wangsun"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -254,5 +294,48 @@
       "part": "卷030·艺文志",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "田何",
+      "personId": "tian-he-bc202"
+    },
+    {
+      "text": "周王孙",
+      "personId": "zhou-wangsun"
+    },
+    {
+      "text": "梁孝王",
+      "personId": "liu-wu"
+    },
+    {
+      "text": "周亚夫",
+      "personId": "zhou-yafu"
+    },
+    {
+      "text": "韩安国",
+      "personId": "han-anguo"
+    },
+    {
+      "text": "吴王濞",
+      "personId": "liu-pi"
+    },
+    {
+      "text": "田王孙",
+      "personId": "tian-wangsun"
+    },
+    {
+      "text": "高相",
+      "personId": "gao-xiang"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

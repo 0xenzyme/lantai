@@ -112,7 +112,16 @@
           "part": "卷一百八十一",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "扬州",
+            "kind": "place",
+            "id": "yangzhou"
+          }
+        ]
+      }
     },
     {
       "id": "jiang-cai-yangzhou-changwei",
@@ -162,7 +171,15 @@
           "part": "卷一百八十二",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李庭芝",
+            "personId": "li-tingzhi"
+          }
+        ]
+      }
     },
     {
       "id": "jiang-cai-taizhou-xunguo",
@@ -187,7 +204,16 @@
           "part": "卷一百八十三",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "福州",
+            "kind": "place",
+            "id": "fuzhou"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -221,5 +247,29 @@
       "part": "卷一百八十三",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "谢太后",
+      "personId": "xie-daoqing"
+    },
+    {
+      "text": "李庭芝",
+      "personId": "li-tingzhi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "扬州",
+        "kind": "place",
+        "id": "yangzhou"
+      },
+      {
+        "text": "福州",
+        "kind": "place",
+        "id": "fuzhou"
+      }
+    ]
+  }
 }

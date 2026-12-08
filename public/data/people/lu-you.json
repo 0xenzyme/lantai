@@ -210,7 +210,20 @@
           "part": "卷三百九十五·陆游传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "秦桧",
+            "personId": "qin-hui"
+          },
+          {
+            "text": "临安",
+            "kind": "place",
+            "id": "hangzhou"
+          }
+        ]
+      }
     },
     {
       "id": "cichushen-beifa",
@@ -269,5 +282,51 @@
       "part": "卷一至卷八十五",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "秦桧",
+      "personId": "qin-hui"
+    },
+    {
+      "text": "朱熹",
+      "personId": "zhu-xi"
+    },
+    {
+      "text": "辛弃疾",
+      "personId": "xin-qiji"
+    },
+    {
+      "text": "杨万里",
+      "personId": "yang-wanli"
+    },
+    {
+      "text": "范成大",
+      "personId": "fan-chengda"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "靖康之难",
+        "kind": "event",
+        "id": "jingkang-zhibian"
+      },
+      {
+        "text": "临安",
+        "kind": "place",
+        "id": "hangzhou"
+      },
+      {
+        "text": "西汉",
+        "kind": "era",
+        "id": "western-han"
+      },
+      {
+        "text": "成都",
+        "kind": "place",
+        "id": "chengdu"
+      }
+    ]
+  }
 }

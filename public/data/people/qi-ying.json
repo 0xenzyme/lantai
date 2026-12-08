@@ -94,7 +94,16 @@
           "part": "卷370·宗室耆英传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "山海关",
+            "kind": "place",
+            "id": "shanhaiguan"
+          }
+        ]
+      }
     },
     {
       "id": "qi-ying-jiangning-heyi",
@@ -108,7 +117,15 @@
           "part": "卷370·宗室耆英传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "伊里布",
+            "personId": "yi-li-bu"
+          }
+        ]
+      }
     },
     {
       "id": "qi-ying-guangdong-yitongshang",
@@ -155,7 +172,17 @@
           "part": "卷370·宗室耆英传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "天津",
+            "kind": "place",
+            "id": "tianjin",
+            "occurrence": 1
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -164,5 +191,29 @@
       "part": "卷370·列传一百五十七（宗室耆英传）",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "琦善",
+      "personId": "qi-shan"
+    },
+    {
+      "text": "伊里布",
+      "personId": "yi-li-bu"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "山海关",
+        "kind": "place",
+        "id": "shanhaiguan"
+      },
+      {
+        "text": "江宁条约",
+        "kind": "event",
+        "id": "baimen-heyue"
+      }
+    ]
+  }
 }

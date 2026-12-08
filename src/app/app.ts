@@ -8,7 +8,7 @@
 
 import { COLLECTION_TOPIC_PREFIX } from '../collection-timeline';
 import type { Library } from './model';
-import type { EventRecord } from '../types';
+import type { DynastyTerm, EventRecord } from '../types';
 import type { Route } from '../routing';
 import { parseHash, writeHash, writeLineHash, decodeHash, type HistoryMode } from '../routing';
 import { exportBasename, exportView } from './exporter';
@@ -23,7 +23,17 @@ import {
   layoutHeight,
   type LaneLayout,
 } from './layout';
-import { createLibrary, ensureEventLines, ensureLine, findTopicEntry, loadTopicData, type TimeLineId } from './model';
+import {
+  createLibrary,
+  ensureEventLines,
+  ensureLine,
+  findTopicEntry,
+  loadTopicData,
+  topicForDynasty,
+  type TimeLineId,
+} from './model';
+import { periodTimeline } from './period';
+import { dispatchSiteRoute } from '../react/navigation-events';
 import { invalidatePalette, paletteFor } from './skins';
 import { clamp, esc, fmtYear, hasTimelineDate, personFrom, personTo } from './util';
 import {
@@ -36,6 +46,7 @@ import {
   runSearch,
   setAllLanes,
   showCard,
+  rememberCardLink,
   syncCardModal,
   syncStripToggle,
   toggleLane,
@@ -43,7 +54,7 @@ import {
 } from './view';
 import { canvasPointer, centerDomain, keyboardEvents, ribbonPointer } from './interaction';
 import {
-  chipMatchEvent,
+  availableEvents,
   draw,
   fullSpan,
   getFocusIds,
@@ -52,7 +63,6 @@ import {
   largeRowsActive,
   maxScroll,
   peopleSpan,
-  personDim,
   renderRibbon,
   renderScene,
   skinPalette,
@@ -88,9 +98,17 @@ import {
   type LineId,
   type Selection,
 } from './runtime';
-import { parseTimelineState, writeTimelineState, type TimelineState } from '../timeline-state';
+import {
+  DEFAULT_TIMELINE_LAYERS,
+  parseTimelineState,
+  timelinePath,
+  writeTimelineState,
+  type TimelineState,
+} from '../timeline-state';
 import { trackEvent } from '../analytics';
+import { isEntityKind } from '../site/entity-route';
 import { openTimelineEntity } from './navigation';
+import { wireTimelineShare } from './share-link';
 import { syncWorkspaceChrome, wireWorkspace } from './workspace';
 
 const RIBBON_H = 76;
@@ -111,6 +129,10 @@ export async function boot(root: ParentNode, signal: AbortSignal): Promise<void>
       cancelAnimationFrame(frameId);
       resizeObserver?.disconnect();
       resizeObserver = null;
+      topicRequest++;
+      lineViewLoads.clear();
+      setLoadingTopic(false);
+      setLoadingLine(null);
       motion.drag = null;
       motion.dragging = false;
       document.documentElement.style.removeProperty('--topbar-h');
@@ -126,6 +148,7 @@ export async function boot(root: ParentNode, signal: AbortSignal): Promise<void>
       library,
       line: initialLine(),
       topicId: initialTopic(library),
+      dynastyId: null,
       topic: null,
       viewId: null,
       domain: [0, 0],
@@ -137,86 +160,117 @@ export async function boot(root: ParentNode, signal: AbortSignal): Promise<void>
       compareShowRelations: false,
       hiddenLanes: readHiddenLanes(),
       stripOpen: localStorage.getItem(STORAGE.strip) === '1',
-      groups: { people: true, war: true, history: true },
+      groups: { ...DEFAULT_TIMELINE_LAYERS },
     });
     document.body.classList.add('timeline-app');
     wireEvents(signal);
-    syncChipAvailability();
+    syncChipControls();
     // 画布配色读的是 body 上的变量，class 挂上后才能取，取不到就当场报错。
     document.body.classList.add('skin-voyage');
     invalidatePalette();
     paletteFor();
-    setInitial(location.hash.replace('#', '').trim().length > 0 ? parseHash(location.hash, library.catalog) : null);
-    setInitialTimeline(location.pathname === '/timeline' ? parseTimelineState(location.search) : null);
     const returnUrl = sessionStorage.getItem('lantai-return-url');
     if (
       (location.pathname === '/timeline' || location.pathname === '/') &&
       returnUrl &&
+      history.state?.lantaiRestore?.url === returnUrl &&
       new URL(returnUrl).pathname === location.pathname
     ) {
       history.replaceState(history.state, '', returnUrl);
-      setInitialTimeline(parseTimelineState(location.search));
       sessionStorage.removeItem('lantai-return-url');
     }
-    if (location.hash) document.body.classList.add('timeline-legacy');
+    // 先恢复来源地址，再按入口解析；旧哈希的实体选择不能被空 query 覆盖。
+    enteredWithTarget = location.hash.replace('#', '').trim().length > 0;
+    setInitial(enteredWithTarget ? parseHash(location.hash, library.catalog) : null);
+    setInitialTimeline(location.pathname === '/timeline' ? parseTimelineState(location.search) : null);
     if (initialTimeline) {
       if (initialTimeline.line) state.line = initialTimeline.line;
-      else if (initialTimeline.topic?.startsWith(COLLECTION_TOPIC_PREFIX)) state.line = 'people';
+      else if (initialTimeline.dynasty || initialTimeline.topic?.startsWith(COLLECTION_TOPIC_PREFIX))
+        state.line = 'people';
       if (
         initialTimeline.topic &&
         (initialTimeline.topic.startsWith(COLLECTION_TOPIC_PREFIX) ||
           library.topics.some((topic) => topic.id === initialTimeline?.topic))
       )
         state.topicId = initialTimeline.topic;
-      if (initialTimeline.chip && ['all', 'military', 'political', 'cultural', 'female'].includes(initialTimeline.chip))
-        state.chip = initialTimeline.chip as ChipId;
-      if (initialTimeline.hidden) state.hiddenLanes = new Set(initialTimeline.hidden);
-      if (initialTimeline.strip) state.stripOpen = true;
     }
     if (location.pathname !== '/timeline' || initial) await applyRoute(initial);
-    else {
-      state.topic = await loadTopicData(state.library, state.topicId);
+    else if (!library.dynasties.some((dynasty) => dynasty.id === initialTimeline?.dynasty)) {
+      state.topic = await loadTopicData(state.library, state.topicId!);
       state.viewId = state.topic?.views[0]?.id ?? null;
       ensureDomain();
     }
-    await applyTimelineState(initialTimeline);
+    await applyTimelineState(initialTimeline, initial !== null);
     if (signal.aborted) return;
     resize();
     // 首屏已经可交互；事件线在这之后才按需加载。浏览器测试以这一刻为“首包”边界。
     document.body.dataset.timelineReady = 'true';
+    wireTimelineShare(root, signal, currentTimelineShareUrl);
     document.body.dataset.timelineReadyAt = String(Math.round(performance.now()));
     maybeShowGestureHint(signal);
-    if (state.line !== 'people') void loadLineView(state.line);
+    if (state.line !== 'people') {
+      const explicitRange = initialTimeline?.from !== undefined && initialTimeline.to !== undefined;
+      void loadLineView(state.line, !explicitRange);
+    }
     frameId = requestAnimationFrame(loop);
   } catch (error) {
     if (signal.aborted) return;
-    const message = error instanceof Error ? error.message : String(error);
     bootEl?.remove();
     const el = root.querySelector<HTMLElement>('#boot-error');
     if (el) {
       el.hidden = false;
-      el.textContent = `载入失败：${message}`;
+      el.innerHTML = `数据没有加载成功，请检查网络后重试。<button type="button" class="lt-button" data-boot-retry>重试</button>`;
+      el.querySelector<HTMLButtonElement>('[data-boot-retry]')?.addEventListener('click', () => {
+        location.reload();
+      });
     }
     console.error(error);
   }
 }
 
-async function applyTimelineState(timeline: TimelineState | null): Promise<void> {
+async function applyTimelineState(timeline: TimelineState | null, fromHash = false): Promise<void> {
   if (!timeline) return;
+  // /timeline#… 也接受旧哈希；没有查询设置时，保留哈希刚恢复的选择与视窗。
+  if (fromHash && Object.keys(timeline).length === 0) {
+    syncTimelineUrl();
+    return;
+  }
   restoringTimeline = true;
   motion.dragging = false;
   document.body.dataset.timelineRestoring = 'true';
   try {
-    const line = timeline.line ?? (timeline.topic?.startsWith(COLLECTION_TOPIC_PREFIX) ? 'people' : undefined);
+    const dynasty = state.library.dynasties.find(({ id }) => id === timeline.dynasty);
+    const line =
+      timeline.line ?? (dynasty || timeline.topic?.startsWith(COLLECTION_TOPIC_PREFIX) ? 'people' : undefined);
     if (line && line !== state.line) setLine(line, false);
-    if (timeline.topic && timeline.topic !== state.topicId) await setTopic(timeline.topic, false);
+    const retry = () => void applyTimelineState(timeline, fromHash);
+    if (dynasty) {
+      if (!(await openDynasty(dynasty, timeline.topic, retry))) return;
+    } else {
+      state.dynastyId = null;
+      const topic =
+        timeline.topic ?? (state.line === 'people' && state.topicId === null ? initialTopic(state.library) : null);
+      if (topic && !(await setTopic(topic, false, retry))) return;
+    }
+    const range: [number, number] | null =
+      timeline.from !== undefined && timeline.to !== undefined && timeline.to > timeline.from
+        ? [timeline.from, timeline.to]
+        : null;
+    // 新快照总带图层；旧地址即使指定年份，仍沿用读者本机的泳道和事件条偏好。
+    state.hiddenLanes = timeline.hidden ? new Set(timeline.hidden) : timeline.layers ? new Set() : readHiddenLanes();
+    state.stripOpen = timeline.strip ?? (!timeline.layers && localStorage.getItem(STORAGE.strip) === '1');
+    state.chip =
+      timeline.chip && ['all', 'military', 'political', 'cultural', 'female'].includes(timeline.chip)
+        ? (timeline.chip as ChipId)
+        : 'all';
+    if (!fromHash && state.selected && !timeline.person && !timeline.event) hideCardSilent();
+    setTimelineLayers(timeline.layers);
     if (timeline.view && state.topic?.views.some((view) => view.id === timeline.view)) {
       state.viewId = timeline.view;
       const view = state.topic.views.find((item) => item.id === timeline.view)!;
-      if (timeline.from === undefined || timeline.to === undefined) state.domain = [view.from, view.to];
+      if (!range && !dynasty) state.domain = [view.from, view.to];
     }
-    if (timeline.from !== undefined && timeline.to !== undefined && timeline.to > timeline.from)
-      state.domain = [timeline.from, timeline.to];
+    if (range) state.domain = range;
     if (timeline.chip === 'female' && timeline.person) {
       const selected = state.library.personById.get(timeline.person);
       if (selected && selected.gender !== 'female') state.chip = 'all';
@@ -224,15 +278,11 @@ async function applyTimelineState(timeline: TimelineState | null): Promise<void>
     state.scrollY = timeline.scroll ?? 0;
     buildLanePanel();
     rebuildLayout();
-    syncChipAvailability();
+    syncChipControls();
     syncStripToggle();
-    document
-      .querySelectorAll<HTMLElement>('.chip')
-      .forEach((chip) => chip.classList.toggle('on', chip.dataset.filter === state.chip));
     if (timeline.person) await selectAndReveal({ kind: 'person', id: timeline.person }, false, true);
     if (timeline.event) await selectAndReveal({ kind: 'event', id: timeline.event }, false, true);
-    if (timeline.scroll !== undefined) state.scrollY = timeline.scroll;
-    if (timeline.from !== undefined && timeline.to !== undefined) state.domain = [timeline.from, timeline.to];
+    if (range) state.domain = range;
     state.scrollY = timeline.scroll ?? state.scrollY;
     rebuildLayout();
     if (timeline.scroll === undefined && timeline.person) {
@@ -247,24 +297,31 @@ async function applyTimelineState(timeline: TimelineState | null): Promise<void>
   }
 }
 
+function currentTimelineState(): TimelineState {
+  return {
+    topic: state.line === 'people' ? (state.topicId ?? undefined) : undefined,
+    dynasty: state.dynastyId ?? undefined,
+    view: state.line === 'people' ? (state.viewId ?? undefined) : undefined,
+    line: state.line,
+    person: state.selected?.kind === 'person' ? state.selected.id : undefined,
+    event: state.selected?.kind === 'event' ? state.selected.id : undefined,
+    from: state.domain[0],
+    to: state.domain[1],
+    chip: state.chip,
+    hidden: [...state.hiddenLanes],
+    layers: state.groups,
+    strip: state.stripOpen,
+    scroll: state.scrollY,
+  };
+}
+
+export function currentTimelineShareUrl(): string {
+  return new URL(timelinePath(currentTimelineState()), location.origin).href;
+}
+
 export function syncTimelineUrl(mode: 'push' | 'replace' = 'replace'): void {
   if (restoringTimeline || location.pathname !== '/timeline') return;
-  writeTimelineState(
-    {
-      topic: state.line === 'people' ? state.topicId : undefined,
-      view: state.line === 'people' ? (state.viewId ?? undefined) : undefined,
-      line: state.line,
-      person: state.selected?.kind === 'person' ? state.selected.id : undefined,
-      event: state.selected?.kind === 'event' ? state.selected.id : undefined,
-      from: state.domain[0],
-      to: state.domain[1],
-      chip: state.chip,
-      hidden: [...state.hiddenLanes],
-      strip: state.stripOpen,
-      scroll: state.scrollY,
-    },
-    mode,
-  );
+  writeTimelineState(currentTimelineState(), mode);
 }
 
 function initialLine(): LineId {
@@ -308,7 +365,8 @@ function rebuildLayout(): void {
   const build = (pitch: number): LaneLayout[] => {
     if (state.line === 'people') {
       return state.topic
-        ? buildCombinedLayout(state.topic, visibleEvents(), hiddenLaneIds(), state.groups, pitch, {
+        ? buildCombinedLayout(state.topic, availableEvents(), hiddenLaneIds(), state.groups, pitch, {
+            knownDatesOnly: Boolean(state.dynastyId),
             viewId: state.viewId,
             domain: state.domain,
             selectedPersonId: selectedPersonId(),
@@ -323,6 +381,7 @@ function rebuildLayout(): void {
                 name: record.name,
                 display: record.display,
                 lane: record.topicId,
+                gender: record.gender,
                 birth: record.birth,
                 death: record.death,
                 birthAccuracy: record.birthAccuracy,
@@ -350,7 +409,9 @@ function rebuildLayout(): void {
   const height = layoutHeight(next);
   setLayouts(next);
   setContentH(height);
-  state.scrollY = clamp(state.scrollY, 0, maxScroll());
+  // 单独事件线按需载入，空布局尚不能判定分享视窗的最大纵向位置。
+  if (state.line === 'people' || state.library.loadedLines.has(state.line))
+    state.scrollY = clamp(state.scrollY, 0, maxScroll());
 }
 
 /** 勾选状态按内容线分区存放，这里取出当前线要隐藏的原始 id。 */
@@ -375,18 +436,18 @@ function setLine(line: LineId, sync = true): void {
     if (line !== 'people') void loadLineView(line);
     return;
   }
+  topicRequest++;
+  setLoadingTopic(false);
+  setLoadNotice();
   state.line = line;
   invalidateEventDensity();
   localStorage.setItem(STORAGE.line, line);
   state.chip = 'all';
-  document.querySelectorAll<HTMLElement>('.chip').forEach((chip) => {
-    chip.classList.toggle('on', chip.dataset.filter === 'all');
-  });
   document.querySelectorAll<HTMLElement>('.line-btn').forEach((button) => {
     button.classList.toggle('active', button.dataset.line === line);
   });
   dom.search.value = '';
-  syncChipAvailability();
+  syncChipControls();
   state.scrollY = 0;
   state.domain = defaultDomain();
   buildLanePanel();
@@ -394,8 +455,10 @@ function setLine(line: LineId, sync = true): void {
   syncStripToggle();
   hideCardSilent();
   dom.searchResults.hidden = true;
-  if (sync) syncHash('replace');
-  syncTimelineUrl();
+  if (sync) {
+    syncHash('replace');
+    syncTimelineUrl();
+  }
   draw();
   if (line !== 'people') void loadLineView(line);
 }
@@ -410,27 +473,48 @@ function lineLabelFor(id: TimeLineId): string {
  * 按需加载一条完整事件线。加载时画布显示“正在载入…”，
  * 完成后重建泳道与布局；并发调用共享同一请求。
  */
-function loadLineView(line: TimeLineId): Promise<void> {
+function loadLineView(line: TimeLineId, frameDefault = true): Promise<void> {
   const loaded = state.library.loadedLines.has(line);
   if (loaded) return Promise.resolve();
   const pending = lineViewLoads.get(line);
   if (pending) return pending;
+  const library = state.library;
+  const originalDomain = state.domain;
   const task = (async () => {
     const visible = state.line === line;
     if (visible) {
+      setLoadNotice();
       setLoadingLine(line);
       announce(`正在载入${lineLabelFor(line)}事件…`);
       rebuildLayout();
       draw();
     }
     try {
-      await ensureLine(state.library, line);
+      await ensureLine(library, line);
     } catch (error) {
       console.warn(`[${lineLabelFor(line)}事件线加载失败]`, error);
-      if (state.line === line) flashHint(`${lineLabelFor(line)}事件载入失败，请稍后重试`);
+      if (state.library === library && dom.canvas.isConnected && state.line === line) {
+        setLoadNotice(`${lineLabelFor(line)}事件未能载入。`, () => void loadLineView(line, frameDefault));
+      }
     } finally {
       invalidateEventDensity();
-      if (state.line === line) {
+      if (state.library === library && dom.canvas.isConnected && state.line === line) {
+        // 加载前 defaultDomain 退回了全幅；朝代区间就绪后重新落到密集区间。
+        // 仅在视窗仍是全幅时纠正，用户已经缩放过的视窗不动。
+        const full = fullSpan();
+        if (
+          frameDefault &&
+          !state.dynastyId &&
+          state.domain === originalDomain &&
+          state.domain[0] === full[0] &&
+          state.domain[1] === full[1]
+        ) {
+          const next = defaultDomain();
+          if (next[0] !== full[0] || next[1] !== full[1]) {
+            state.domain = next;
+            syncTimelineUrl();
+          }
+        }
         setLoadingLine(null);
         buildLanePanel();
         rebuildLayout();
@@ -439,43 +523,60 @@ function loadLineView(line: TimeLineId): Promise<void> {
       }
     }
   })().finally(() => {
-    lineViewLoads.delete(line);
+    if (lineViewLoads.get(line) === task) lineViewLoads.delete(line);
   });
   lineViewLoads.set(line, task);
   return task;
 }
 
-/** 「女性」只对人物线有意义，事件线上禁用，避免点了之后整图变暗、像滤镜坏了。 */
-function syncChipAvailability(): void {
-  const femaleChip = document.querySelector<HTMLElement>('.chip[data-filter="female"]');
-  if (femaleChip) femaleChip.toggleAttribute('disabled', state.line !== 'people');
+function syncChipControls(): void {
+  dom.chips.querySelectorAll<HTMLButtonElement>('.chip').forEach((button) => {
+    const pressed = button.dataset.filter === state.chip;
+    button.classList.toggle('on', pressed);
+    button.setAttribute('aria-pressed', String(pressed));
+    button.disabled = button.dataset.filter === 'female' && state.line !== 'people';
+  });
 }
 
-/** 切换筛选芯片后给出结果数；零命中时明说，不让用户猜滤镜是否生效。 */
-function reportChipResult(label: string): void {
-  const count =
-    state.line === 'people'
-      ? (state.topic?.people ?? []).filter((person) => !personDim(person)).length
-      : visibleEvents().filter(chipMatchEvent).length;
-  if (count === 0) {
-    flashHint(`没有命中「${label}」的结果`);
-  } else {
-    const unit = state.line === 'people' ? '人' : '条';
-    flashHint(`已筛选「${label}」：${count} ${unit}`);
-  }
-  announce(`筛选 ${label}，命中 ${count}`);
+function setLoadNotice(message?: string, retry?: () => void): void {
+  const notice = document.getElementById('timeline-load-notice');
+  if (!notice) return;
+  notice.hidden = !message;
+  notice.querySelector('span')!.textContent = message ?? '';
+  const button = notice.querySelector('button')!;
+  button.hidden = !retry;
+  button.onclick = retry ?? null;
 }
 
-async function setTopic(topicId: string, sync = true): Promise<void> {
-  if (topicId === state.topicId && state.topic) return;
-  const entry = findTopicEntry(state.library, topicId);
-  if (!entry && !topicId.startsWith(COLLECTION_TOPIC_PREFIX)) return;
-  state.topicId = topicId;
-  localStorage.setItem(STORAGE.topic, topicId);
-  setLoadingTopic(true);
-  const topic = await loadTopicData(state.library, topicId);
+let topicRequest = 0;
+
+async function setTopic(topicId: string, sync = true, retry?: () => void): Promise<boolean> {
+  const request = ++topicRequest;
   setLoadingTopic(false);
-  if (!topic) return;
+  if (topicId === state.topicId && state.topic) {
+    setLoadNotice();
+    return true;
+  }
+  const entry = findTopicEntry(state.library, topicId);
+  if (!entry && !topicId.startsWith(COLLECTION_TOPIC_PREFIX)) return false;
+  setLoadNotice(`正在载入${entry?.title ?? '专题'}年表…`);
+  setLoadingTopic(true);
+  let topic;
+  try {
+    topic = await loadTopicData(state.library, topicId);
+  } catch {
+    if (request === topicRequest) {
+      setLoadNotice(`未能载入${entry?.title ?? '该专题'}年表。`, retry ?? (() => void setTopic(topicId, sync)));
+    }
+    return false;
+  } finally {
+    if (request === topicRequest) setLoadingTopic(false);
+  }
+  if (!topic || request !== topicRequest) return false;
+  setLoadNotice();
+  state.topicId = topicId;
+  state.dynastyId = null;
+  localStorage.setItem(STORAGE.topic, topicId);
   state.topic = topic;
   // 首屏就绪前的专题载入属于初始化/深链恢复，不计为用户的专题切换。
   if (document.body.dataset.timelineReady === 'true') {
@@ -489,13 +590,76 @@ async function setTopic(topicId: string, sync = true): Promise<void> {
   buildLanePanel();
   rebuildLayout();
   syncStripToggle();
-  if (sync) writeTopicHash('push');
-  syncTimelineUrl();
+  if (sync) {
+    writeTopicHash('push');
+    syncTimelineUrl();
+  }
   draw();
+  return true;
 }
 
+async function openDynasty(
+  dynasty: DynastyTerm,
+  sourceTopic: string | null | undefined,
+  retry: () => void,
+): Promise<boolean> {
+  const entry = topicForDynasty(state.library, dynasty.id);
+  const collection = state.line === 'people' && sourceTopic?.startsWith(COLLECTION_TOPIC_PREFIX) ? sourceTopic : null;
+  const topic = entry?.id ?? collection;
+  if (topic) {
+    if (!(await setTopic(topic, false, retry))) return false;
+    if (entry && state.line !== 'people') setLine('people', false);
+  } else {
+    // 定位不等待专题，也使前一次未完成的专题加载失效。
+    topicRequest++;
+    setLoadingTopic(false);
+    setLoadNotice();
+    if (state.line === 'people') {
+      state.topic = periodTimeline(dynasty, state.library.people);
+      state.topicId = null;
+    }
+  }
+  state.dynastyId = dynasty.id;
+  state.viewId = topic ? (state.topic?.views[0]?.id ?? null) : null;
+  state.domain = [dynasty.from, dynasty.to];
+  state.scrollY = 0;
+  hideCardSilent();
+  invalidateEventDensity();
+  buildLanePanel();
+  rebuildLayout();
+  draw();
+  return true;
+}
+
+async function navigateDynasty(dynasty: DynastyTerm): Promise<void> {
+  if (!(await openDynasty(dynasty, state.topicId, () => void navigateDynasty(dynasty)))) return;
+  if (location.pathname === '/timeline') syncTimelineUrl('push');
+  else {
+    // 旧哈希没有年代定位格式；从旧入口继续导航时使用可恢复的正式地址。
+    history.pushState({}, '', timelinePath(currentTimelineState()));
+    dispatchSiteRoute();
+  }
+}
+
+/** 事件线默认视窗落在事件最密集的朝代区间，避免全幅落地是一屏不可读的密度符号。 */
 function defaultDomain(): [number, number] {
-  return fullSpan();
+  const full = fullSpan();
+  if (state.dynastyId || state.line === 'people') return full;
+  const line = state.library.lines[state.line];
+  const eras = line.dynasties ?? [];
+  if (line.events.length === 0 || eras.length === 0) return full;
+  let best: [number, number] | null = null;
+  let bestCount = 0;
+  for (const era of eras) {
+    const count = line.events.filter(
+      (event) => event.year <= era.to && (event.endYear ?? event.year) >= era.from,
+    ).length;
+    if (count > bestCount) {
+      bestCount = count;
+      best = [era.from, era.to];
+    }
+  }
+  return best ?? full;
 }
 
 /** 首屏和专题载入后必须有一个有效视窗，否则所有条都会挤在左边。 */
@@ -528,7 +692,7 @@ async function selectAndReveal(selection: Selection, sync = true, keepDomain = f
     const inCurrentTopic =
       state.line === 'people' && Boolean(state.topic?.people.some((item) => item.id === selection.id));
     if (!inCurrentTopic && record && record.topicId !== state.topicId) {
-      await setTopic(record.topicId, false);
+      if (!(await setTopic(record.topicId, false, () => void selectAndReveal(selection, sync, keepDomain)))) return;
     }
     if (state.line !== 'people') setLine('people', false);
     state.selected = selection;
@@ -558,6 +722,7 @@ async function selectAndReveal(selection: Selection, sync = true, keepDomain = f
       state.focusMode = false;
     }
     const event = await resolveEventRecord(selection.id);
+    if (state.selected !== selection) return;
     if (!event) {
       flashHint(`没有找到事件「${selection.id}」`);
       return;
@@ -700,7 +865,7 @@ function toggleFocusMode(force?: boolean): void {
 // ---------- 地址 ----------
 
 function writeTopicHash(mode: HistoryMode): void {
-  if (state.line !== 'people') return;
+  if (state.line !== 'people' || state.topicId === null) return;
   const topic = state.topic;
   if (!topic) return;
   const viewId = topic.views.find((view) => view.id === state.viewId)?.id ?? topic.views[0]?.id ?? 'overview';
@@ -721,6 +886,8 @@ function syncHash(mode: HistoryMode): void {
 }
 
 async function applyRoute(route: Route | null): Promise<void> {
+  state.dynastyId = null;
+  state.topicId ??= initialTopic(state.library);
   state.topic = await loadTopicData(state.library, state.topicId);
   if (!state.topic) return;
   state.viewId = state.topic.views[0]?.id ?? null;
@@ -748,13 +915,14 @@ async function applyRoute(route: Route | null): Promise<void> {
   if (route.unknownTopic) {
     flashHint(`地址里的专题「${route.unknownTopic}」不在目录里`);
   }
-  if (route.topicId && route.topicId !== state.topicId) await setTopic(route.topicId, false);
+  if (route.topicId && !(await setTopic(route.topicId, false, () => void applyRoute(route)))) return;
   rebuildLayout();
   if (route.viewId) {
     const view = state.topic?.views.find((item) => item.id === route.viewId);
     if (view) {
       state.viewId = view.id;
       state.domain = [view.from, view.to];
+      buildLanePanel();
       const focus = view.focus ?? view.people?.[0];
       if (focus) await selectAndReveal({ kind: 'person', id: focus }, false, true);
       else {
@@ -772,13 +940,15 @@ async function applyRoute(route: Route | null): Promise<void> {
 // ---------- 交互绑定 ----------
 
 /** 首屏手势浮层：只对没有明确目标的新访客出现，任意操作或超时后消失并记忆。 */
+let enteredWithTarget = false;
+
 function maybeShowGestureHint(signal: AbortSignal): void {
   const el = document.getElementById('gesture-hint');
   if (!el) return;
   if (localStorage.getItem(STORAGE.onboarded) === '1') return;
-  // 带目标进入（hash 深链、选中实体、恢复的视窗状态）不打扰。
+  // 带目标进入（hash 深链、选中实体、恢复的视窗状态）不打扰。hash 会被 syncTimelineUrl 规范化清空，要看启动时记录的意图。
+  if (enteredWithTarget) return;
   // from/to/view 不算目标：普通进入也会被 syncTimelineUrl 写进地址栏。
-  if (location.hash.trim().length > 0) return;
   const params = new URLSearchParams(location.search);
   if (params.get('person') || params.get('event')) return;
   // parseTimelineState 对空参数也返回空对象，只有真带了字段才算恢复视窗。
@@ -795,7 +965,7 @@ function maybeShowGestureHint(signal: AbortSignal): void {
   window.addEventListener('wheel', dismiss, { passive: true, signal });
   window.addEventListener('pointerdown', dismiss, { signal });
   window.addEventListener('keydown', dismiss, { signal });
-  window.setTimeout(dismiss, 5000);
+  window.setTimeout(dismiss, 12000);
 }
 
 function wireEvents(signal: AbortSignal): void {
@@ -834,10 +1004,12 @@ function wireEvents(signal: AbortSignal): void {
     const view = state.topic.views.find((item) => item.id === target.dataset.view);
     if (!view) return;
     dom.lanePanel.classList.remove('open');
+    state.dynastyId = null;
     state.viewId = view.id;
     state.domain = [view.from, view.to];
+    buildLanePanel();
     const focus = view.focus ?? view.people?.[0];
-    if (focus) void selectAndReveal({ kind: 'person', id: focus });
+    if (focus) void selectAndReveal({ kind: 'person', id: focus }, true, true);
     else {
       rebuildLayout();
       draw();
@@ -862,11 +1034,14 @@ function wireEvents(signal: AbortSignal): void {
       toggleComparePerson(compareToggle.dataset.id);
       return;
     }
-    const detail = (event.target as HTMLElement).closest<HTMLAnchorElement>('[data-open-detail]');
-    if (detail?.dataset.entityKind && detail.dataset.entityId) {
+    const detail = (event.target as HTMLElement).closest<HTMLAnchorElement>('[data-open-detail], .lt-bio-link');
+    if (detail && isEntityKind(detail.dataset.entityKind) && detail.dataset.entityId) {
+      if (detail.target && detail.target !== '_self') return;
+      if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
       event.preventDefault();
       event.stopPropagation();
-      openTimelineEntity(detail.dataset.entityKind as 'person' | 'event', detail.dataset.entityId);
+      if (detail.classList.contains('lt-bio-link')) rememberCardLink(detail);
+      openTimelineEntity(detail.dataset.entityKind, detail.dataset.entityId);
       return;
     }
     const action = (event.target as HTMLElement).closest<HTMLElement>('[data-action="locate"]');
@@ -907,25 +1082,32 @@ function wireEvents(signal: AbortSignal): void {
   dom.chips.addEventListener('click', (event) => {
     const chip = (event.target as HTMLElement).closest<HTMLElement>('.chip');
     if (!chip?.dataset.filter || chip.hasAttribute('disabled')) return;
-    const chipId = chip.dataset.filter as ChipId;
-    state.chip = chipId;
-    document.querySelectorAll<HTMLElement>('.chip').forEach((item) => item.classList.toggle('on', item === chip));
-    rebuildLayout();
+    state.chip = chip.dataset.filter as ChipId;
+    syncChipControls();
     draw();
     syncTimelineUrl();
-    if (chipId !== 'all') reportChipResult(chip.textContent?.trim() ?? chipId);
   });
   dom.search.addEventListener('input', () => renderSearchResults(dom.search.value));
   dom.search.addEventListener('keydown', (event) => {
-    if (event.key === 'Escape') {
+    if (event.isComposing) return;
+    if (event.key === 'ArrowDown' && !dom.searchResults.hidden) {
+      const first = dom.searchResults.querySelector<HTMLElement>('button');
+      if (first) {
+        event.preventDefault();
+        first.focus();
+      }
+      return;
+    }
+    if (event.key === 'Escape' && !dom.searchResults.hidden) {
+      event.stopPropagation();
       dom.searchResults.hidden = true;
-      dom.search.blur();
       return;
     }
     if (event.key !== 'Enter') return;
     const hits = runSearch(dom.search.value);
     if (hits.length > 0) {
       dom.searchResults.hidden = true;
+      dom.search.value = '';
       void selectAndReveal({ kind: hits[0].kind, id: hits[0].id });
     } else {
       flashHint(`没有找到「${dom.search.value.trim()}」`);
@@ -959,9 +1141,6 @@ function wireEvents(signal: AbortSignal): void {
     'pointerdown',
     (event) => {
       const target = event.target as HTMLElement;
-      if (dom.lanePanel.classList.contains('open') && !target.closest('#lane-panel') && !target.closest('#btn-lanes')) {
-        dom.lanePanel.classList.remove('open');
-      }
       if (!dom.exportMenu.hidden && !target.closest('#export-menu') && !target.closest('#btn-export')) {
         dom.exportMenu.hidden = true;
       }
@@ -974,9 +1153,21 @@ function wireEvents(signal: AbortSignal): void {
   keyboardEvents(signal);
   canvasPointer(signal);
   ribbonPointer();
-  wireWorkspace(runExport, resetView, signal);
+  wireWorkspace(
+    runExport,
+    () => {
+      clearFilters();
+      buildLanePanel();
+      draw();
+      syncTimelineUrl();
+      announce('已重置筛选');
+      flashHint('已重置筛选');
+    },
+    signal,
+  );
   window.addEventListener('resize', () => resize(), { signal });
   // 应用自己写地址用 history API，不会触发 hashchange；这里只处理外部改动。
+  let restoredHashUrl: string | null = null;
   window.addEventListener(
     'hashchange',
     () => {
@@ -986,6 +1177,10 @@ function wireEvents(signal: AbortSignal): void {
         location.pathname !== '/legacy.html'
       )
         return;
+      if (restoredHashUrl === location.href) {
+        restoredHashUrl = null;
+        return;
+      }
       void applyRoute(parseHash(location.hash, state.library.catalog));
     },
     { signal },
@@ -1001,7 +1196,14 @@ function wireEvents(signal: AbortSignal): void {
         location.pathname !== '/legacy.html'
       )
         return;
-      void applyTimelineState(location.pathname === '/timeline' ? parseTimelineState(location.search) : null);
+      if (location.pathname === '/timeline') {
+        restoredHashUrl = null;
+        void applyTimelineState(parseTimelineState(location.search));
+      } else {
+        // 从正式年代地址后退到 /#专题时只有 popstate；同路径还会随后触发 hashchange。
+        restoredHashUrl = location.href;
+        void applyRoute(parseHash(location.hash, state.library.catalog));
+      }
     },
     { signal },
   );
@@ -1009,22 +1211,17 @@ function wireEvents(signal: AbortSignal): void {
     'lantai:timeline',
     () => {
       const storedUrl = sessionStorage.getItem('lantai-return-url');
-      const savedScroll = storedUrl ? new URL(storedUrl).searchParams.get('scroll') : null;
-      if (storedUrl && new URL(storedUrl).pathname === location.pathname) {
+      if (
+        storedUrl &&
+        history.state?.lantaiRestore?.url === storedUrl &&
+        new URL(storedUrl).pathname === location.pathname
+      ) {
         history.replaceState(history.state, '', storedUrl);
         sessionStorage.removeItem('lantai-return-url');
       }
       const restore = location.pathname === '/timeline' ? parseTimelineState(location.search) : null;
-      if (restore && savedScroll !== null) restore.scroll = Number(savedScroll);
       void applyTimelineState(restore).then(() => {
         if (signal.aborted) return;
-        if (restore?.from !== undefined && restore.to !== undefined) {
-          state.domain = [restore.from, restore.to];
-          state.scrollY = restore.scroll ?? state.scrollY;
-          rebuildLayout();
-          draw();
-          syncTimelineUrl();
-        }
         const source = history.state?.lantaiSource as { scrollY?: number } | undefined;
         if (source?.scrollY !== undefined) window.scrollTo({ top: source.scrollY, behavior: 'instant' });
       });
@@ -1035,21 +1232,37 @@ function wireEvents(signal: AbortSignal): void {
     resizeObserver = new ResizeObserver(() => {
       if (!signal.aborted) resize();
     });
-    resizeObserver.observe(dom.topbar);
+    resizeObserver.observe(dom.stage);
   }
 }
 
 // ---------- 复位 ----------
 
-async function resetView(): Promise<void> {
+function setTimelineLayers(layers = DEFAULT_TIMELINE_LAYERS): void {
+  state.groups = { ...layers };
+  document.querySelectorAll<HTMLInputElement>('[data-group]').forEach((input) => {
+    input.checked = layers[input.dataset.group as keyof typeof layers];
+  });
+}
+
+function clearFilters(): void {
+  setTimelineLayers();
   state.chip = 'all';
-  document
-    .querySelectorAll<HTMLElement>('.chip')
-    .forEach((chip) => chip.classList.toggle('on', chip.dataset.filter === 'all'));
-  state.hiddenLanes = new Set();
+  syncChipControls();
+  state.hiddenLanes.clear();
   localStorage.setItem(STORAGE.lanes, '[]');
-  if (state.line !== 'people') await setLine('people', false);
-  state.domain = defaultDomain();
+}
+
+function resetView(): void {
+  clearFilters();
+  const located = state.dynastyId && state.library.dynasties.find((item) => item.id === state.dynastyId);
+  const period = located && !topicForDynasty(state.library, located.id) ? located : null;
+  if (!period) {
+    state.dynastyId = null;
+    if (state.line !== 'people') setLine('people', false);
+  }
+  state.viewId = state.topic?.views[0]?.id ?? null;
+  state.domain = period ? [period.from, period.to] : defaultDomain();
   state.scrollY = 0;
   hideCardSilent();
   buildLanePanel();
@@ -1057,7 +1270,7 @@ async function resetView(): Promise<void> {
   syncHash('replace');
   syncTimelineUrl();
   draw();
-  flashHint('已复位到本专题全览');
+  flashHint(period ? `已复位到${period.name}的年代范围` : '已复位到本专题全览');
 }
 
 // ---------- 导出 ----------
@@ -1127,6 +1340,7 @@ function resize(): void {
 }
 
 setHooks({
+  navigateDynasty,
   setLine,
   setTopic,
   selectAndReveal,

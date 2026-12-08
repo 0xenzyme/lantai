@@ -108,7 +108,20 @@
           "part": "卷481·世家四·南汉刘鋹",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "潘美",
+            "personId": "pan-mei"
+          },
+          {
+            "text": "广州",
+            "kind": "place",
+            "id": "guangzhou"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -122,5 +135,24 @@
       "part": "卷60·南汉·后主本纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "宋太祖",
+      "personId": "zhao-kuangyin"
+    },
+    {
+      "text": "潘美",
+      "personId": "pan-mei"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "宋朝",
+        "kind": "era",
+        "id": "song"
+      }
+    ]
+  }
 }

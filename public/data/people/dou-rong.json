@@ -229,7 +229,16 @@
           "part": "光武帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -258,5 +267,29 @@
       "part": "卷42 汉纪三十四",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "隗嚣",
+      "personId": "kui-xiao"
+    },
+    {
+      "text": "显亲侯",
+      "personId": "dou-gu"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "昆阳",
+        "kind": "place",
+        "id": "kunyang"
+      },
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

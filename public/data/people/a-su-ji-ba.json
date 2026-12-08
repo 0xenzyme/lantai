@@ -116,7 +116,15 @@
           "part": "明宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "燕铁木儿",
+            "personId": "yan-tiemuer"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -135,5 +143,28 @@
       "part": "宗室世系",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "也孙铁木儿",
+      "personId": "yesun-temur"
+    },
+    {
+      "text": "燕铁木儿",
+      "personId": "yan-tiemuer"
+    },
+    {
+      "text": "图帖睦尔",
+      "personId": "tu-tiemuer"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "江陵",
+        "kind": "place",
+        "id": "jiangling"
+      }
+    ]
+  }
 }

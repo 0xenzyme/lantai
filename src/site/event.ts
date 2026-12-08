@@ -2,6 +2,7 @@ import { SCALE_NAMES } from '../app/skins';
 import type { EventDetail, EventPartRef, EventRecord } from '../types';
 import { bannerPicture } from './banner';
 import {
+  linkedProse,
   accuracyNote,
   entityLink,
   eventDates,
@@ -57,8 +58,16 @@ function fact(label: string, value: string): string {
   return `<div><dt>${label}</dt><dd>${value}</dd></div>`;
 }
 
-function eventRow(event: EventRecord, note?: string, sources?: EventPartRef['sources'], showDate = true): string {
-  return `<article class="lt-event-row"><div class="lt-event-row-heading"><div class="lt-event-row-title">${entityLink('event', event.id, event.display || event.name, 'lt-related-name')}${showDate ? `<span class="lt-data">${eventDates(event)}</span>` : ''}</div>${eventType(event)}</div>${note ? `<p class="lt-event-row-note">${escapeHtml(note)}</p>` : event.desc ? `<p class="lt-event-row-note">${escapeHtml(event.desc)}</p>` : ''}${sources ? expandableSources(sources) : ''}</article>`;
+function eventRow(
+  event: EventRecord,
+  {
+    note,
+    sources,
+    showDate = true,
+    excerpt = false,
+  }: { note?: string; sources?: EventPartRef['sources']; showDate?: boolean; excerpt?: boolean } = {},
+): string {
+  return `<article class="lt-event-row"><div class="lt-event-row-heading"><div class="lt-event-row-title">${entityLink('event', event.id, event.display || event.name, 'lt-related-name')}${showDate ? `<span class="lt-data">${eventDates(event)}</span>` : ''}</div>${eventType(event)}</div>${note ? `<p class="lt-event-row-note">${escapeHtml(note)}</p>` : event.desc ? `<p class="lt-event-row-note">${linkedProse(event, 'desc', excerpt ? (eventExcerpt(event) ?? '') : event.desc)}</p>` : ''}${sources ? expandableSources(sources) : ''}</article>`;
 }
 
 function eventExcerpt(event: EventRecord): string | undefined {
@@ -86,7 +95,7 @@ function causalityGroup(kind: 'causes' | 'consequences', title: string, note: st
   if (items.length === 0) return '';
   const headingId = `event-causality-${kind}-title`;
   const rows = items
-    .map((item) => `<li class="lt-event-causality-item">${eventRow(item, eventExcerpt(item))}</li>`)
+    .map((item) => `<li class="lt-event-causality-item">${eventRow(item, { excerpt: true })}</li>`)
     .join('');
   return `<section class="lt-event-relation-group lt-event-causality-group" data-causality-role="${kind}" aria-labelledby="${headingId}"><h3 id="${headingId}"><span>${title}</span><span class="lt-event-count">${items.length}</span></h3><p class="lt-section-note">${note}</p><ol class="lt-event-causality-list">${rows}</ol></section>`;
 }
@@ -112,7 +121,7 @@ function chronologyGroup(title: string, note: string, rows: string[]): string {
 }
 
 function chronologyItem(event: EventRecord, note?: string, sources?: EventPartRef['sources']): string {
-  return `<li><span class="lt-event-chronology-marker" aria-hidden="true"></span><div class="lt-event-chronology-date">${eventDates(event)}</div>${eventRow(event, note, sources, false)}</li>`;
+  return `<li><span class="lt-event-chronology-marker" aria-hidden="true"></span><div class="lt-event-chronology-date">${eventDates(event)}</div>${eventRow(event, { note, sources, showDate: false })}</li>`;
 }
 
 function peopleSection(event: EventDetail, library: SiteLibrary): string {
@@ -124,7 +133,7 @@ function peopleSection(event: EventDetail, library: SiteLibrary): string {
       const commander = commanders.get(person.id);
       const role = [commander ? '主将' : '', related.has(person.id) ? '相关人物' : ''].filter(Boolean).join('、');
       const name = person.display || person.name;
-      return `<article class="lt-related-card lt-event-person-card"><span class="lt-event-person-monogram" data-person-image="${escapeHtml(person.id)}" data-person-image-size="400" aria-hidden="true">${escapeHtml(name.slice(0, 1))}</span><div>${entityLink('person', person.id, name, 'lt-related-name')}<p>${escapeHtml(role || '相关人物')}</p>${commander?.side ? `<small>${escapeHtml(polityName(library, commander.side))}方</small>` : ''}</div></article>`;
+      return `<article class="lt-related-card lt-event-person-card"><span class="lt-event-person-monogram" data-person-image="${escapeHtml(person.id)}" data-person-image-size="400" aria-hidden="true">${escapeHtml(name.slice(0, 1))}</span><div>${entityLink('person', person.id, name, 'lt-related-name')}${role && role !== '相关人物' ? `<p>${escapeHtml(role)}</p>` : ''}${commander?.side ? `<small>${escapeHtml(polityName(library, commander.side))}方</small>` : ''}</div></article>`;
     })
     .join('');
   return `<section class="lt-section lt-event-card lt-event-people-module" id="event-people" aria-labelledby="event-people-title">${heading('people', 'event-people-title', '相关人物', event.personRecords.length)}<div class="lt-event-people-grid">${cards}</div></section>`;
@@ -139,7 +148,7 @@ function collectionsSection(event: EventDetail, library: SiteLibrary): string {
   return `<section class="lt-section lt-event-card" id="event-collections" aria-labelledby="event-collections-title">${heading('collections', 'event-collections-title', '相关群像')}<ul class="lt-event-collection-list">${collections
     .map(
       (collection) =>
-        `<li><a href="/collections/${encodeURIComponent(collection.id)}">${escapeHtml(collection.name)}${icon('arrow-up-right')}</a><p>${escapeHtml(collection.summary)}</p></li>`,
+        `<li><a href="/collections/${encodeURIComponent(collection.id)}">${escapeHtml(collection.name)}${icon('arrow-up-right')}</a><p>${linkedProse(collection, 'summary', collection.summary)}</p></li>`,
     )
     .join('')}</ul></section>`;
 }
@@ -193,7 +202,7 @@ export function renderEventDetail(event: EventDetail, library: SiteLibrary): str
       ? `<section class="lt-event-relation-group"><h3>所属组合事件</h3><p class="lt-section-note">组成表示当前事件为何构成组合的一部分，不表示因果。</p>${event.partOf
           .map((part) => {
             const combined = records.get(part.id);
-            return combined ? eventRow(combined, part.note, part.sources) : '';
+            return combined ? eventRow(combined, { note: part.note, sources: part.sources }) : '';
           })
           .join('')}</section>`
       : '',
@@ -224,7 +233,7 @@ export function renderEventDetail(event: EventDetail, library: SiteLibrary): str
     ? `<span class="lt-event-place-links">${(event.placeIds ?? [])
         .map((id) => {
           const placeName = library.places?.find((item) => item.id === id)?.name ?? id;
-          return `<a class="lt-event-place-link" href="/places/${encodeURIComponent(id)}" data-site-link>一城千年 · ${escapeHtml(placeName)}</a>`;
+          return `<a class="lt-event-place-link" href="/places/${encodeURIComponent(id)}" data-site-link>${escapeHtml(placeName)}</a>`;
         })
         .join('')}</span>`
     : '';
@@ -248,7 +257,7 @@ export function renderEventDetail(event: EventDetail, library: SiteLibrary): str
             <div class="lt-event-banner-top"><button class="lt-event-return" type="button" data-return-fallback="${escapeHtml(timeline)}">${icon('arrow-right', 'lt-event-return-icon')}<span>返回</span></button><nav class="lt-event-breadcrumb" aria-label="面包屑"><ol><li><a href="/events" data-site-link>纪事</a></li><li aria-current="page">${escapeHtml(event.display)}</li></ol></nav></div>
             <h1 tabindex="-1">${escapeHtml(event.display)}</h1>
             <div class="lt-event-banner-meta"><p class="lt-event-banner-dates">${icon('calendar')}${formatEventRange(event)}</p><div class="lt-tags lt-event-banner-tags">${eventType(event)}${dynastyNames.map((name) => `<span class="lt-tag">${escapeHtml(name)}</span>`).join('')}</div></div>
-            ${summary ? `<p class="lt-page-banner-subtitle lt-event-summary">${escapeHtml(summary)}</p>` : ''}
+            ${summary ? `<p class="lt-page-banner-subtitle lt-event-summary">${linkedProse(event, 'desc', summary)}</p>` : ''}
           </div>
           <div class="lt-page-banner-actions lt-event-banner-actions"><a class="lt-button" href="${escapeHtml(timeline)}">${icon('timeline')}<span>在年表中查看</span>${icon('arrow-right')}</a>${studyBookmarkButton(
             {
@@ -265,10 +274,10 @@ export function renderEventDetail(event: EventDetail, library: SiteLibrary): str
         <nav class="lt-anchor-nav" aria-label="本页内容"><strong>纪事导航</strong>${navigation}</nav>
         <details class="lt-event-mobile-nav"><summary><span>本页内容</span><strong>事件概览</strong></summary><nav aria-label="本页内容（移动端）">${navigation}</nav></details>
         <div class="lt-detail-main lt-event-main">
-          <section class="lt-section lt-event-card" id="event-overview" aria-labelledby="event-overview-title">${heading('book', 'event-overview-title', '事件概览')}<dl class="lt-event-facts">${fact('时间', formatEventRange(event))}${fact('类型', eventType(event))}${dynastyNames.length ? fact('朝代', dynastyNames.map(escapeHtml).join('、')) : ''}${fact('性质', nature)}</dl></section>
+          <section class="lt-section lt-event-card" id="event-overview" aria-labelledby="event-overview-title">${heading('book', 'event-overview-title', '事件概览')}<dl class="lt-event-facts">${fact('类型', eventType(event))}${dynastyNames.length ? fact('朝代', dynastyNames.map(escapeHtml).join('、')) : ''}${fact('性质', nature)}</dl></section>
           <section class="lt-section lt-event-card" id="event-time-place" aria-labelledby="event-time-place-title">${heading('calendar', 'event-time-place-title', '时间与地点')}<dl class="lt-event-time-list">${fact('时间范围', `<span class="lt-data">${formatEventRange(event)}</span>${accuracyNote(event.yearAccuracy, event.yearNote, '起始')}${accuracyNote(event.endYearAccuracy, event.endYearNote, '结束')}`)}${placeFact}${parties}</dl></section>
-          ${event.desc ? `<section class="lt-section lt-event-card" id="event-background" aria-labelledby="event-background-title">${heading('events', 'event-background-title', '背景与经过')}<p class="lt-prose">${escapeHtml(event.desc)}</p></section>` : ''}
-          ${event.result ? `<section class="lt-section lt-event-card" id="event-result" aria-labelledby="event-result-title">${heading('arrow-right', 'event-result-title', '结果与影响')}<p class="lt-prose">${escapeHtml(event.result)}</p></section>` : ''}
+          ${event.desc ? `<section class="lt-section lt-event-card" id="event-background" aria-labelledby="event-background-title">${heading('events', 'event-background-title', '背景与经过')}<p class="lt-prose">${linkedProse(event, 'desc', event.desc)}</p></section>` : ''}
+          ${event.result ? `<section class="lt-section lt-event-card" id="event-result" aria-labelledby="event-result-title">${heading('arrow-right', 'event-result-title', '结果与影响')}<p class="lt-prose">${linkedProse(event, 'result', event.result)}</p></section>` : ''}
           ${causality}
           ${chronologySection}
         </div>

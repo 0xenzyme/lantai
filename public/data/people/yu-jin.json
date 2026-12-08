@@ -168,7 +168,15 @@
           "part": "卷六十二·汉纪五十四",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "曹操",
+            "personId": "cao-cao"
+          }
+        ]
+      }
     },
     {
       "id": "zhan-chang-xi",
@@ -212,7 +220,19 @@
           "part": "卷六十八·汉纪六十",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "关羽",
+            "personId": "guan-yu"
+          },
+          {
+            "text": "庞德",
+            "personId": "pang-de"
+          }
+        ]
+      }
     },
     {
       "id": "ye-gaoling",
@@ -282,5 +302,40 @@
       "part": "卷六十九·魏纪一",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "乐进",
+      "personId": "yue-jin"
+    },
+    {
+      "text": "张辽",
+      "personId": "zhang-liao"
+    },
+    {
+      "text": "徐晃",
+      "personId": "xu-huang"
+    },
+    {
+      "text": "曹仁",
+      "personId": "cao-ren"
+    },
+    {
+      "text": "关羽",
+      "personId": "guan-yu"
+    },
+    {
+      "text": "庞德",
+      "personId": "pang-de"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      }
+    ]
+  }
 }

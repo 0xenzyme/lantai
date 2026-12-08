@@ -61,7 +61,20 @@
           "part": "卷481·儒林传二·万斯大",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "黄宗羲",
+            "personId": "huang-zongxi"
+          },
+          {
+            "text": "宁波",
+            "kind": "place",
+            "id": "ningbo"
+          }
+        ]
+      }
     },
     {
       "id": "wan-sida-jing-chunqiu-sanli",
@@ -123,5 +136,20 @@
       "part": "儒林传二",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "黄宗羲",
+      "personId": "huang-zongxi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "宁波",
+        "kind": "place",
+        "id": "ningbo"
+      }
+    ]
+  }
 }

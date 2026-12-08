@@ -116,7 +116,15 @@
           "part": "燕召公世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "秦王政",
+            "personId": "ying-zheng"
+          }
+        ]
+      }
     },
     {
       "id": "dan-jingke",
@@ -157,7 +165,15 @@
           "part": "卷007",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王翦",
+            "personId": "wang-jian"
+          }
+        ]
+      }
     },
     {
       "id": "dan-death",
@@ -194,6 +210,20 @@
       "work": "資治通鑑",
       "part": "卷007",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "秦王政",
+      "personId": "ying-zheng"
+    },
+    {
+      "text": "王翦",
+      "personId": "wang-jian"
+    },
+    {
+      "text": "李信",
+      "personId": "li-xin"
     }
   ]
 }

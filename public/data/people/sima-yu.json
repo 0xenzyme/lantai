@@ -216,7 +216,19 @@
           "part": "卷103·晋纪二十五·咸安元年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "桓温",
+            "personId": "huan-wen"
+          },
+          {
+            "text": "海西公",
+            "personId": "sima-yi-haixi"
+          }
+        ]
+      }
     },
     {
       "id": "sima-yu-final-testament",
@@ -235,7 +247,15 @@
           "part": "卷103·晋纪二十五·咸安二年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "桓温",
+            "personId": "huan-wen"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -259,5 +279,28 @@
       "part": "卷103·晋纪二十五",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "桓温",
+      "personId": "huan-wen"
+    },
+    {
+      "text": "海西公司马奕",
+      "personId": "sima-yi-haixi"
+    },
+    {
+      "text": "王坦之",
+      "personId": "wang-tanzhi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "建康",
+        "kind": "place",
+        "id": "nanjing"
+      }
+    ]
+  }
 }

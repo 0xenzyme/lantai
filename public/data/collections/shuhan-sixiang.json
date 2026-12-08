@@ -1,4 +1,86 @@
 {
+  "proseLinks": {
+    "body": [
+      {
+        "text": "诸葛亮",
+        "personId": "zhuge-liang"
+      },
+      {
+        "text": "费祎",
+        "personId": "fei-yi"
+      },
+      {
+        "text": "董允",
+        "personId": "dong-yun"
+      },
+      {
+        "text": "蒋琬",
+        "personId": "jiang-wan"
+      }
+    ],
+    "summary": [
+      {
+        "text": "诸葛亮",
+        "personId": "zhuge-liang"
+      },
+      {
+        "text": "蒋琬",
+        "personId": "jiang-wan"
+      },
+      {
+        "text": "董允",
+        "personId": "dong-yun"
+      },
+      {
+        "text": "费祎",
+        "personId": "fei-yi"
+      }
+    ],
+    "listBasis": [
+      {
+        "text": "诸葛亮",
+        "personId": "zhuge-liang"
+      },
+      {
+        "text": "蒋琬",
+        "personId": "jiang-wan"
+      },
+      {
+        "text": "费祎",
+        "personId": "fei-yi"
+      }
+    ],
+    "member:zhuge-liang": [
+      {
+        "text": "刘备",
+        "personId": "liu-bei"
+      }
+    ],
+    "member:jiang-wan": [
+      {
+        "text": "诸葛亮",
+        "personId": "zhuge-liang"
+      }
+    ],
+    "member:fei-yi": [
+      {
+        "text": "蒋琬",
+        "personId": "jiang-wan"
+      }
+    ],
+    "member:dong-yun": [
+      {
+        "text": "费祎",
+        "personId": "fei-yi"
+      }
+    ],
+    "member:liu-bei": [
+      {
+        "text": "诸葛亮",
+        "personId": "zhuge-liang"
+      }
+    ]
+  },
   "id": "shuhan-sixiang",
   "status": "published",
   "name": "蜀汉四相",
@@ -163,7 +245,86 @@
         "baidicheng",
         "hanzhong"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "徐庶",
+          "personId": "xu-shu"
+        },
+        {
+          "text": "曹操",
+          "personId": "cao-cao"
+        },
+        {
+          "text": "孙权",
+          "personId": "sun-quan"
+        },
+        {
+          "text": "关羽",
+          "personId": "guan-yu"
+        },
+        {
+          "text": "张飞",
+          "personId": "zhang-fei"
+        },
+        {
+          "text": "周瑜",
+          "personId": "zhou-yu"
+        },
+        {
+          "text": "鲁肃",
+          "personId": "lu-su"
+        },
+        {
+          "text": "赵云",
+          "personId": "zhao-yun"
+        },
+        {
+          "text": "李严",
+          "personId": "li-yan-shu"
+        },
+        {
+          "text": "邓芝",
+          "personId": "deng-zhi"
+        },
+        {
+          "text": "张郃",
+          "personId": "zhang-he"
+        },
+        {
+          "text": "司马宣王",
+          "personId": "sima-yi"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "襄阳",
+            "kind": "place",
+            "id": "xiangyang"
+          },
+          {
+            "text": "赤壁",
+            "kind": "place",
+            "id": "chibi"
+          },
+          {
+            "text": "成都",
+            "kind": "place",
+            "id": "chengdu"
+          },
+          {
+            "text": "汉中",
+            "kind": "place",
+            "id": "hanzhong"
+          }
+        ]
+      },
+      "aliases": [
+        "诸葛亮",
+        "诸葛孔明",
+        "武侯"
+      ]
     },
     {
       "id": "jiang-wan",
@@ -192,7 +353,51 @@
         "chengdu",
         "hanzhong"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "诸葛亮",
+          "personId": "zhuge-liang"
+        },
+        {
+          "text": "马忠",
+          "personId": "ma-zhong"
+        },
+        {
+          "text": "费祎",
+          "personId": "fei-yi"
+        },
+        {
+          "text": "魏延",
+          "personId": "wei-yan"
+        },
+        {
+          "text": "董允",
+          "personId": "dong-yun"
+        },
+        {
+          "text": "姜维",
+          "personId": "jiang-wei"
+        },
+        {
+          "text": "王平",
+          "personId": "wang-ping"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "汉中",
+            "kind": "place",
+            "id": "hanzhong",
+            "occurrence": 1
+          }
+        ]
+      },
+      "aliases": [
+        "蒋琬",
+        "蒋公琰"
+      ]
     },
     {
       "id": "fei-yi",
@@ -221,7 +426,76 @@
         "chengdu",
         "hanzhong"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "董允",
+          "personId": "dong-yun"
+        },
+        {
+          "text": "诸葛亮",
+          "personId": "zhuge-liang"
+        },
+        {
+          "text": "诸葛恪",
+          "personId": "zhuge-ke"
+        },
+        {
+          "text": "孙权",
+          "personId": "sun-quan"
+        },
+        {
+          "text": "魏延",
+          "personId": "wei-yan"
+        },
+        {
+          "text": "蒋琬",
+          "personId": "jiang-wan"
+        },
+        {
+          "text": "曹爽",
+          "personId": "cao-shuang"
+        },
+        {
+          "text": "王平",
+          "personId": "wang-ping"
+        },
+        {
+          "text": "姜维",
+          "personId": "jiang-wei"
+        },
+        {
+          "text": "张嶷",
+          "personId": "zhang-yi-ni"
+        },
+        {
+          "text": "太子璿",
+          "personId": "liu-xuan-shu"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "诸葛亮南征",
+            "kind": "event",
+            "id": "zhuge-liang-nanzheng"
+          },
+          {
+            "text": "汉中",
+            "kind": "place",
+            "id": "hanzhong"
+          },
+          {
+            "text": "成都",
+            "kind": "place",
+            "id": "chengdu"
+          }
+        ]
+      },
+      "aliases": [
+        "费祎",
+        "费文伟"
+      ]
     },
     {
       "id": "dong-yun",
@@ -248,7 +522,35 @@
       "activePlaces": [
         "chengdu"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "费祎",
+          "personId": "fei-yi"
+        },
+        {
+          "text": "诸葛亮",
+          "personId": "zhuge-liang"
+        },
+        {
+          "text": "蒋琬",
+          "personId": "jiang-wan"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "汉中",
+            "kind": "place",
+            "id": "hanzhong",
+            "occurrence": 1
+          }
+        ]
+      },
+      "aliases": [
+        "董允",
+        "董休昭"
+      ]
     }
   ],
   "relatedPeopleRecords": [
@@ -286,7 +588,101 @@
         "hanzhong",
         "baidicheng"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "公孙瓒",
+          "personId": "gongsun-zan"
+        },
+        {
+          "text": "陶谦",
+          "personId": "tao-qian"
+        },
+        {
+          "text": "刘表",
+          "personId": "liu-biao"
+        },
+        {
+          "text": "诸葛亮",
+          "personId": "zhuge-liang"
+        },
+        {
+          "text": "关羽",
+          "personId": "guan-yu"
+        },
+        {
+          "text": "张飞",
+          "personId": "zhang-fei"
+        },
+        {
+          "text": "赵云",
+          "personId": "zhao-yun"
+        },
+        {
+          "text": "周瑜",
+          "personId": "zhou-yu"
+        },
+        {
+          "text": "刘璋",
+          "personId": "liu-zhang"
+        },
+        {
+          "text": "法正",
+          "personId": "fa-zheng"
+        },
+        {
+          "text": "庞统",
+          "personId": "pang-tong"
+        },
+        {
+          "text": "马超",
+          "personId": "ma-chao"
+        },
+        {
+          "text": "孙权",
+          "personId": "sun-quan"
+        },
+        {
+          "text": "吕蒙",
+          "personId": "lv-meng"
+        },
+        {
+          "text": "黄忠",
+          "personId": "huang-zhong"
+        },
+        {
+          "text": "夏侯渊",
+          "personId": "xiahou-yuan"
+        },
+        {
+          "text": "李严",
+          "personId": "li-yan-shu"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "徐州",
+            "kind": "place",
+            "id": "xuzhou"
+          },
+          {
+            "text": "成都",
+            "kind": "place",
+            "id": "chengdu"
+          },
+          {
+            "text": "汉中",
+            "kind": "place",
+            "id": "hanzhong"
+          }
+        ]
+      },
+      "aliases": [
+        "刘备",
+        "刘玄德",
+        "汉昭烈帝"
+      ]
     },
     {
       "id": "liu-shan",
@@ -317,7 +713,76 @@
         "chengdu",
         "luoyang"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "甘皇后",
+          "personId": "gan-hou"
+        },
+        {
+          "text": "赵云",
+          "personId": "zhao-yun"
+        },
+        {
+          "text": "蒋琬",
+          "personId": "jiang-wan"
+        },
+        {
+          "text": "费祎",
+          "personId": "fei-yi"
+        },
+        {
+          "text": "姜维",
+          "personId": "jiang-wei"
+        },
+        {
+          "text": "邓艾",
+          "personId": "deng-ai"
+        },
+        {
+          "text": "董允",
+          "personId": "dong-yun"
+        },
+        {
+          "text": "钟会",
+          "personId": "zhong-hui"
+        },
+        {
+          "text": "诸葛瞻",
+          "personId": "zhuge-zhan"
+        },
+        {
+          "text": "谯周",
+          "personId": "qiao-zhou"
+        },
+        {
+          "text": "北地王",
+          "personId": "liu-chen"
+        },
+        {
+          "text": "司马文王",
+          "personId": "sima-zhao"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "成都",
+            "kind": "place",
+            "id": "chengdu"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      },
+      "aliases": [
+        "刘禅",
+        "刘公嗣",
+        "安乐公"
+      ]
     }
   ],
   "resolvedRelations": [
@@ -444,7 +909,46 @@
           "part": "蜀书·诸葛亮传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "刘备",
+            "personId": "liu-bei"
+          },
+          {
+            "text": "诸葛亮",
+            "personId": "zhuge-liang"
+          },
+          {
+            "text": "刘禅",
+            "personId": "liu-shan"
+          },
+          {
+            "text": "李严",
+            "personId": "li-yan-shu"
+          },
+          {
+            "text": "白帝城",
+            "kind": "place",
+            "id": "baidicheng"
+          }
+        ],
+        "result": [
+          {
+            "text": "刘备",
+            "personId": "liu-bei"
+          },
+          {
+            "text": "诸葛亮",
+            "personId": "zhuge-liang"
+          },
+          {
+            "text": "刘禅",
+            "personId": "liu-shan"
+          }
+        ]
+      }
     },
     {
       "id": "zhuge-liang-beifa",
@@ -534,7 +1038,34 @@
           "part": "卷1 宣帝紀",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "诸葛亮",
+            "personId": "zhuge-liang"
+          },
+          {
+            "text": "司马懿",
+            "personId": "sima-yi"
+          },
+          {
+            "text": "张郃",
+            "personId": "zhang-he"
+          },
+          {
+            "text": "汉中",
+            "kind": "place",
+            "id": "hanzhong"
+          }
+        ],
+        "result": [
+          {
+            "text": "张郃",
+            "personId": "zhang-he"
+          }
+        ]
+      }
     }
   ]
 }

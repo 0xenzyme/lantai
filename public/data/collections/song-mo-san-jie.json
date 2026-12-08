@@ -1,4 +1,122 @@
 {
+  "proseLinks": {
+    "body": [
+      {
+        "text": "文天祥",
+        "personId": "wen-tianxiang"
+      },
+      {
+        "text": "陆秀夫",
+        "personId": "lu-xiufu"
+      },
+      {
+        "text": "张世杰",
+        "personId": "zhang-shijie"
+      },
+      {
+        "text": "镇江",
+        "kind": "place",
+        "id": "zhenjiang"
+      }
+    ],
+    "summary": [
+      {
+        "text": "文天祥",
+        "personId": "wen-tianxiang"
+      },
+      {
+        "text": "陆秀夫",
+        "personId": "lu-xiufu"
+      },
+      {
+        "text": "张世杰",
+        "personId": "zhang-shijie"
+      }
+    ],
+    "listBasis": [
+      {
+        "text": "文天祥",
+        "personId": "wen-tianxiang"
+      },
+      {
+        "text": "陆秀夫",
+        "personId": "lu-xiufu"
+      },
+      {
+        "text": "张世杰",
+        "personId": "zhang-shijie"
+      }
+    ],
+    "route:1": [
+      {
+        "text": "文天祥",
+        "personId": "wen-tianxiang"
+      },
+      {
+        "text": "陆秀夫",
+        "personId": "lu-xiufu"
+      },
+      {
+        "text": "张世杰",
+        "personId": "zhang-shijie"
+      }
+    ],
+    "route:2": [
+      {
+        "text": "文天祥",
+        "personId": "wen-tianxiang"
+      },
+      {
+        "text": "镇江",
+        "kind": "place",
+        "id": "zhenjiang"
+      }
+    ],
+    "route:3": [
+      {
+        "text": "陆秀夫",
+        "personId": "lu-xiufu"
+      },
+      {
+        "text": "张世杰",
+        "personId": "zhang-shijie"
+      },
+      {
+        "text": "文天祥",
+        "personId": "wen-tianxiang"
+      },
+      {
+        "text": "福州",
+        "kind": "place",
+        "id": "fuzhou"
+      }
+    ],
+    "route:4": [
+      {
+        "text": "张世杰",
+        "personId": "zhang-shijie"
+      },
+      {
+        "text": "陆秀夫",
+        "personId": "lu-xiufu"
+      },
+      {
+        "text": "文天祥",
+        "personId": "wen-tianxiang"
+      },
+      {
+        "text": "崖山",
+        "kind": "place",
+        "id": "yashan"
+      }
+    ],
+    "route:5": [
+      {
+        "text": "文天祥",
+        "personId": "wen-tianxiang"
+      }
+    ]
+  },
   "id": "song-mo-san-jie",
   "status": "published",
   "name": "宋末三杰",
@@ -202,7 +320,63 @@
         "yashan",
         "beijing"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "贾似道",
+          "personId": "jia-sidao"
+        },
+        {
+          "text": "谢道清",
+          "personId": "xie-daoqing"
+        },
+        {
+          "text": "赵昰",
+          "personId": "zhao-shi"
+        },
+        {
+          "text": "张弘范",
+          "personId": "zhang-hongfan"
+        },
+        {
+          "text": "张世杰",
+          "personId": "zhang-shijie"
+        },
+        {
+          "text": "忽必烈",
+          "personId": "hu-bi-lie"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "临安",
+            "kind": "place",
+            "id": "hangzhou"
+          },
+          {
+            "text": "镇江",
+            "kind": "place",
+            "id": "zhenjiang"
+          },
+          {
+            "text": "扬州",
+            "kind": "place",
+            "id": "yangzhou"
+          },
+          {
+            "text": "崖山",
+            "kind": "place",
+            "id": "yashan"
+          }
+        ]
+      },
+      "aliases": [
+        "文宋瑞",
+        "文履善",
+        "文文山",
+        "文丞相"
+      ]
     },
     {
       "id": "lu-xiufu",
@@ -237,7 +411,53 @@
         "fuzhou",
         "yashan"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "文天祥",
+          "personId": "wen-tianxiang"
+        },
+        {
+          "text": "赵昰",
+          "personId": "zhao-shi"
+        },
+        {
+          "text": "张世杰",
+          "personId": "zhang-shijie"
+        },
+        {
+          "text": "张弘范",
+          "personId": "zhang-hongfan"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "临安",
+            "kind": "place",
+            "id": "hangzhou"
+          },
+          {
+            "text": "福州",
+            "kind": "place",
+            "id": "fuzhou"
+          },
+          {
+            "text": "崖山",
+            "kind": "place",
+            "id": "yashan"
+          },
+          {
+            "text": "汴京",
+            "kind": "place",
+            "id": "kaifeng"
+          }
+        ]
+      },
+      "aliases": [
+        "陆君实",
+        "陆忠烈"
+      ]
     },
     {
       "id": "zhang-shijie",
@@ -272,7 +492,48 @@
         "yashan",
         "jiangxia"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "忽必烈",
+          "personId": "hu-bi-lie"
+        },
+        {
+          "text": "陆秀夫",
+          "personId": "lu-xiufu"
+        },
+        {
+          "text": "赵昰",
+          "personId": "zhao-shi"
+        },
+        {
+          "text": "张弘范",
+          "personId": "zhang-hongfan"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "临安",
+            "kind": "place",
+            "id": "hangzhou"
+          },
+          {
+            "text": "福州",
+            "kind": "place",
+            "id": "fuzhou"
+          },
+          {
+            "text": "崖山",
+            "kind": "place",
+            "id": "yashan"
+          }
+        ]
+      },
+      "aliases": [
+        "张少保",
+        "越国公"
+      ]
     }
   ],
   "resolvedRelations": [
@@ -377,7 +638,16 @@
           "note": "德祐二年正月甲申元军至皋亭山，宋上传国玺",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "临安",
+            "kind": "place",
+            "id": "hangzhou"
+          }
+        ]
+      }
     },
     {
       "id": "yashan-zhizhan",
@@ -445,7 +715,28 @@
           "note": "二月陆秀夫负赵昺投海",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "张弘范",
+            "personId": "zhang-hongfan"
+          },
+          {
+            "text": "张世杰",
+            "personId": "zhang-shijie"
+          },
+          {
+            "text": "陆秀夫",
+            "personId": "lu-xiufu"
+          },
+          {
+            "text": "崖山",
+            "kind": "place",
+            "id": "yashan"
+          }
+        ]
+      }
     }
   ]
 }

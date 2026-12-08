@@ -161,7 +161,15 @@
           "part": "卷六十一·列传第十一 陈叔达",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李渊",
+            "personId": "li-yuan"
+          }
+        ]
+      }
     },
     {
       "id": "wude-xiangzhi",
@@ -245,7 +253,15 @@
           "part": "卷六十三·列传第十三 萧瑀",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "萧瑀",
+            "personId": "xiao-yu"
+          }
+        ]
+      }
     },
     {
       "id": "libu-shangshu",
@@ -347,6 +363,16 @@
       "work": "新唐书",
       "part": "卷六十·志第五十 艺文四",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "李渊",
+      "personId": "li-yuan"
+    },
+    {
+      "text": "萧瑀",
+      "personId": "xiao-yu"
     }
   ]
 }

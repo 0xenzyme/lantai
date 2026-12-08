@@ -250,7 +250,19 @@
           "part": "卷05·纪第5 恭帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "裴蕴",
+            "personId": "pei-yun"
+          },
+          {
+            "text": "宇文化及",
+            "personId": "yu-wen-huaji"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -289,5 +301,36 @@
       "part": "卷85·列传第50 宇文化及传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "苏威",
+      "personId": "su-wei"
+    },
+    {
+      "text": "宇文述",
+      "personId": "yu-wen-shu"
+    },
+    {
+      "text": "裴矩",
+      "personId": "pei-ju"
+    },
+    {
+      "text": "裴蕴",
+      "personId": "pei-yun"
+    },
+    {
+      "text": "宇文化及",
+      "personId": "yu-wen-huaji"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "雁门之围",
+        "kind": "event",
+        "id": "yanmen-zhiwei"
+      }
+    ]
+  }
 }

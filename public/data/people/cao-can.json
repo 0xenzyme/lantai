@@ -133,7 +133,20 @@
           "part": "卷054·曹相国世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "萧何",
+            "personId": "xiao-he"
+          },
+          {
+            "text": "咸阳",
+            "kind": "place",
+            "id": "xianyang"
+          }
+        ]
+      }
     },
     {
       "id": "gongfeng-pingyang",
@@ -148,7 +161,15 @@
           "part": "卷054·曹相国世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "韩信",
+            "personId": "han-xin"
+          }
+        ]
+      }
     },
     {
       "id": "xiangqi-huanglao",
@@ -178,7 +199,15 @@
           "part": "卷054·曹相国世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "萧何",
+            "personId": "xiao-he"
+          }
+        ]
+      }
     },
     {
       "id": "cao-can-zu",
@@ -207,5 +236,33 @@
       "part": "卷039·萧何曹参传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "萧何",
+      "personId": "xiao-he"
+    },
+    {
+      "text": "章邯",
+      "personId": "zhang-han"
+    },
+    {
+      "text": "韩信",
+      "personId": "han-xin"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "咸阳",
+        "kind": "place",
+        "id": "xianyang"
+      },
+      {
+        "text": "汉中",
+        "kind": "place",
+        "id": "hanzhong"
+      }
+    ]
+  }
 }

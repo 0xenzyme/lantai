@@ -138,7 +138,15 @@
           "part": "列女传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "马融",
+            "personId": "ma-rong"
+          }
+        ]
+      }
     },
     {
       "id": "nv-jie",
@@ -151,7 +159,15 @@
           "part": "列女传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "马融",
+            "personId": "ma-rong"
+          }
+        ]
+      }
     },
     {
       "id": "ban-zhao-dongzheng-fu",
@@ -197,7 +213,15 @@
           "part": "列女传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "马融",
+            "personId": "ma-rong"
+          }
+        ]
+      }
     },
     {
       "id": "shang-shu-qi-chao",
@@ -212,7 +236,16 @@
           "part": "卷47·班超传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      }
     },
     {
       "id": "lin-chao-yu-wen",
@@ -247,7 +280,15 @@
           "part": "列女传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "邓骘",
+            "personId": "deng-zhi-121"
+          }
+        ]
+      }
     },
     {
       "id": "zuo-nv-jie",
@@ -284,5 +325,36 @@
       "part": "卷10上·皇后纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "班固",
+      "personId": "ban-gu"
+    },
+    {
+      "text": "班超",
+      "personId": "ban-chao"
+    },
+    {
+      "text": "马融",
+      "personId": "ma-rong"
+    },
+    {
+      "text": "邓太后",
+      "personId": "deng-sui"
+    },
+    {
+      "text": "邓骘",
+      "personId": "deng-zhi-121"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

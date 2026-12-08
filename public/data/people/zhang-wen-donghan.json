@@ -165,7 +165,19 @@
           "part": "卷58 汉纪五十",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "董卓",
+            "personId": "dong-zhuo"
+          },
+          {
+            "text": "边章",
+            "personId": "bian-zhang"
+          }
+        ]
+      }
     },
     {
       "id": "meiyang-yuzhong",
@@ -185,7 +197,15 @@
           "part": "卷58 汉纪五十",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "董卓",
+            "personId": "dong-zhuo"
+          }
+        ]
+      }
     },
     {
       "id": "bai-taiwei-sanzaiwai",
@@ -243,7 +263,15 @@
           "part": "卷60 汉纪五十二",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "董卓",
+            "personId": "dong-zhuo"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -276,6 +304,32 @@
       "work": "资治通鉴",
       "part": "卷60 汉纪五十二",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "边章",
+      "personId": "bian-zhang"
+    },
+    {
+      "text": "董卓",
+      "personId": "dong-zhuo"
+    },
+    {
+      "text": "孙坚",
+      "personId": "sun-jian"
+    },
+    {
+      "text": "张纯",
+      "personId": "zhang-chun"
+    },
+    {
+      "text": "公孙瓒",
+      "personId": "gongsun-zan"
+    },
+    {
+      "text": "王允",
+      "personId": "wang-yun"
     }
   ]
 }

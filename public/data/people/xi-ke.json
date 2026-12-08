@@ -148,7 +148,15 @@
           "part": "十二諸侯年表",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "晋景公",
+            "personId": "jin-jinggong"
+          }
+        ]
+      }
     },
     {
       "id": "leads-jin-at-an",
@@ -186,7 +194,15 @@
           "part": "十二諸侯年表",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "齐顷公",
+            "personId": "qi-qinggong"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -220,5 +236,28 @@
       "part": "十二諸侯年表",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "郤缺",
+      "personId": "xi-que"
+    },
+    {
+      "text": "晋景公",
+      "personId": "jin-jinggong"
+    },
+    {
+      "text": "齐顷公",
+      "personId": "qi-qinggong"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "邲之战",
+        "kind": "event",
+        "id": "bi-zhizhan"
+      }
+    ]
+  }
 }

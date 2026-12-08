@@ -128,7 +128,20 @@
           "part": "卷320·外国一·朝鲜",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "麻贵",
+            "personId": "ma-gui"
+          },
+          {
+            "text": "天津",
+            "kind": "place",
+            "id": "tianjin"
+          }
+        ]
+      }
     },
     {
       "id": "xiuji-siming-1598",
@@ -167,5 +180,24 @@
       "part": "卷20·神宗本纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "李如松",
+      "personId": "li-rusong"
+    },
+    {
+      "text": "麻贵",
+      "personId": "ma-gui"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "天津",
+        "kind": "place",
+        "id": "tianjin"
+      }
+    ]
+  }
 }

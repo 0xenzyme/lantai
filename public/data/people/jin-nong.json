@@ -141,7 +141,16 @@
           "part": "卷504·艺术三·金农",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "扬州",
+            "kind": "place",
+            "id": "yangzhou"
+          }
+        ]
+      }
     },
     {
       "id": "jin-nong-fenli-shufa",
@@ -180,7 +189,15 @@
           "part": "卷504·艺术三·金农",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "罗聘",
+            "personId": "luo-pin"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -189,5 +206,28 @@
       "part": "卷504·艺术三·金农",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "高凤翰",
+      "personId": "gao-fenghan"
+    },
+    {
+      "text": "郑燮",
+      "personId": "zheng-xie"
+    },
+    {
+      "text": "罗聘",
+      "personId": "luo-pin"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "扬州",
+        "kind": "place",
+        "id": "yangzhou"
+      }
+    ]
+  }
 }

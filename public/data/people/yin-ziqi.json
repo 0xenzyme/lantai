@@ -92,7 +92,20 @@
           "part": "卷187下·列传第一百三十七下 张巡",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "张巡",
+            "personId": "zhang-xun"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      }
     },
     {
       "id": "cheng-luo-bei",
@@ -115,5 +128,28 @@
       "part": "卷187下·列传第一百三十七下 张巡",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "安庆绪",
+      "personId": "an-qing-xu"
+    },
+    {
+      "text": "张巡",
+      "personId": "zhang-xun"
+    },
+    {
+      "text": "许远",
+      "personId": "xu-yuan"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

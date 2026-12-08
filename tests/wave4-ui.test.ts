@@ -56,8 +56,7 @@ test('制度与概念目录页 (/concepts) 支持搜索精确优先、类别/朝
   assert.doesNotMatch(searchHtml, /\/concepts\/keju-zhi/);
 
   // 筛选区只渲染有命中的可用选项（当前搜索只命中经济赋役与宋）
-  const filtersHtml =
-    searchHtml.match(/<section class="lt-place-filters lt-concept-filters"[\s\S]*?<\/section>/)?.[0] ?? '';
+  const filtersHtml = searchHtml.match(/<section class="lt-index-filters"[\s\S]*?<\/section>/)?.[0] ?? '';
   assert.match(filtersHtml, /经济赋役/);
   assert.match(filtersHtml, /宋/);
   assert.doesNotMatch(filtersHtml, /选官科举/);
@@ -331,7 +330,7 @@ test('全站检索支持制度与作品检索、直达面板与群像作品入�
   assert.match(conceptHtml, /<h2>制度与概念 <span>/);
   assert.match(conceptHtml, /type=concept/);
   assert.match(conceptHtml, /type=work/);
-  assert.match(conceptHtml, /搜索人物、事件、群像、朝代、地名、制度、作品或年份……/);
+  assert.match(conceptHtml, /输入人名、事件、地名或年份/);
 
   // 搜索「前赤壁赋」：命中作品结果组、作者列传链接与唐宋八大家作品导读入口
   const workHtml = searchPage('前赤壁赋', 'all', lib);

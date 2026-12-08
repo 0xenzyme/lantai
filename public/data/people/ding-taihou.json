@@ -93,7 +93,15 @@
           "part": "卷097下·外戚传下",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "傅太后",
+            "personId": "fu-taihou"
+          }
+        ]
+      }
     },
     {
       "id": "zun-hao",
@@ -123,7 +131,19 @@
           "part": "卷011·哀帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "傅太后",
+            "personId": "fu-taihou"
+          },
+          {
+            "text": "王莽",
+            "personId": "wang-mang"
+          }
+        ]
+      }
     },
     {
       "id": "beng",
@@ -153,7 +173,19 @@
           "part": "卷097下·外戚传下",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王莽",
+            "personId": "wang-mang"
+          },
+          {
+            "text": "傅太后",
+            "personId": "fu-taihou"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -166,6 +198,16 @@
       "work": "汉书",
       "part": "卷011·哀帝纪",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "傅太后",
+      "personId": "fu-taihou"
+    },
+    {
+      "text": "王莽",
+      "personId": "wang-mang"
     }
   ]
 }

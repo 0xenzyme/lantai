@@ -189,7 +189,15 @@
           "part": "卷259·袁崇焕传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "满桂",
+            "personId": "man-gui"
+          }
+        ]
+      }
     },
     {
       "id": "yuan-chonghuan-ruwei",
@@ -204,7 +212,20 @@
           "part": "卷259·袁崇焕传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "祖大寿",
+            "personId": "zu-dashou"
+          },
+          {
+            "text": "大清",
+            "kind": "era",
+            "id": "qing"
+          }
+        ]
+      }
     },
     {
       "id": "yuan-chonghuan-execution",
@@ -228,5 +249,40 @@
       "part": "卷259·袁崇焕传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "孙承宗",
+      "personId": "sun-chengzong"
+    },
+    {
+      "text": "满桂",
+      "personId": "man-gui"
+    },
+    {
+      "text": "祖大寿",
+      "personId": "zu-dashou"
+    },
+    {
+      "text": "何可刚",
+      "personId": "he-kegang"
+    },
+    {
+      "text": "努尔哈赤",
+      "personId": "nu-er-ha-chi"
+    },
+    {
+      "text": "赵率教",
+      "personId": "zhao-shuaijiao"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "大清",
+        "kind": "era",
+        "id": "qing"
+      }
+    ]
+  }
 }

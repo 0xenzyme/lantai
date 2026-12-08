@@ -81,7 +81,15 @@
           "part": "卷34·经籍志",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "秦王政",
+            "personId": "ying-zheng"
+          }
+        ]
+      }
     }
   ],
   "experiences": [
@@ -98,7 +106,15 @@
           "part": "卷006·秦始皇本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "秦王政",
+            "personId": "ying-zheng"
+          }
+        ]
+      }
     },
     {
       "id": "wang-qu-gu-zhi",
@@ -113,7 +129,15 @@
           "part": "卷006·秦始皇本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李斯",
+            "personId": "li-si"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -131,6 +155,16 @@
       "work": "隋书",
       "part": "卷34·经籍志",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "秦王政",
+      "personId": "ying-zheng"
+    },
+    {
+      "text": "李斯",
+      "personId": "li-si"
     }
   ]
 }

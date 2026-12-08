@@ -253,7 +253,19 @@
           "part": "卷2·帝纪第二 高祖纪下",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "杨素",
+            "personId": "yang-su"
+          },
+          {
+            "text": "史万岁",
+            "personId": "shi-wansui"
+          }
+        ]
+      }
     },
     {
       "id": "ci-si-fanglingwang",
@@ -273,7 +285,16 @@
           "part": "卷180",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -302,5 +323,36 @@
       "part": "卷180",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "隋文帝杨坚",
+      "personId": "yang-jian"
+    },
+    {
+      "text": "宇文述",
+      "personId": "yu-wen-shu"
+    },
+    {
+      "text": "杨素",
+      "personId": "yang-su"
+    },
+    {
+      "text": "高颎",
+      "personId": "gao-jiong"
+    },
+    {
+      "text": "杨广",
+      "personId": "yang-guang"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      }
+    ]
+  }
 }

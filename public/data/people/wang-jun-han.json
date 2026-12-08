@@ -96,7 +96,15 @@
           "part": "卷072·王贡两龚鲍传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "匡衡",
+            "personId": "kuang-heng"
+          }
+        ]
+      }
     },
     {
       "id": "jian-dafu",
@@ -126,7 +134,15 @@
           "part": "卷072·王贡两龚鲍传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "匡衡",
+            "personId": "kuang-heng"
+          }
+        ]
+      }
     },
     {
       "id": "shaofu",
@@ -200,5 +216,24 @@
       "part": "卷088·儒林传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "梁丘临",
+      "personId": "liangqiu-lin"
+    },
+    {
+      "text": "匡衡",
+      "personId": "kuang-heng"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "西汉",
+        "kind": "era",
+        "id": "western-han"
+      }
+    ]
+  }
 }

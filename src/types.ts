@@ -10,7 +10,27 @@ export interface Lane {
   color: string;
 }
 
-export interface Person {
+export interface BioLink {
+  text: string;
+  personId: string;
+}
+
+export interface PageMention {
+  text: string;
+  kind: 'place' | 'event' | 'concept' | 'collection' | 'era' | 'path';
+  /** 该字段中同一原词的第几次出现，从零起；首次提及时省略。 */
+  occurrence?: number;
+  id: string;
+}
+
+export type ProseLink = BioLink | PageMention;
+
+/** 正文内链按编辑字段保存，避免同一称谓在其它段落或书名中误链。 */
+export interface LinkedProse {
+  proseLinks?: Record<string, ProseLink[]>;
+}
+
+export interface Person extends LinkedProse {
   id: string;
   name: string;
   display: string;
@@ -23,6 +43,7 @@ export interface Person {
   deathNote?: string;
   title?: string;
   bio?: string;
+  bioLinks?: BioLink[];
   tags?: string[];
   /** 受控分类，取自 vocab/categories.json。多值无序，一人兼具几重身份就写几个（褚遂良 = official + calligraphy） */
   categories?: string[];
@@ -48,7 +69,7 @@ export interface SourceRef {
 
 export type WorkKind = 'poetry' | 'prose' | 'calligraphy' | 'painting' | 'music' | 'book' | 'other';
 
-export interface PersonWork {
+export interface PersonWork extends LinkedProse {
   id: string;
   title: string;
   kind?: WorkKind;
@@ -59,7 +80,7 @@ export interface PersonWork {
   sources: SourceRef[];
 }
 
-export interface PersonExperience {
+export interface PersonExperience extends LinkedProse {
   id: string;
   label: string;
   year?: number;
@@ -91,7 +112,7 @@ export interface PersonRelation extends Relation {
   topicIds: string[];
 }
 
-export interface PersonDetail {
+export interface PersonDetail extends LinkedProse {
   contractVersion: number;
   id: string;
   name: string;
@@ -104,6 +125,7 @@ export interface PersonDetail {
   deathNote?: string;
   title?: string;
   bio?: string;
+  bioLinks?: BioLink[];
   profile: 'brief' | 'full';
   tags?: string[];
   aliases?: string[];
@@ -229,7 +251,7 @@ export interface DynastyProfile {
   sources: SourceRef[];
 }
 
-export interface EraSummary extends DynastyTerm {
+export interface EraSummary extends DynastyTerm, LinkedProse {
   contractVersion: number;
   aliases?: string[];
   summary?: string;
@@ -238,7 +260,7 @@ export interface EraSummary extends DynastyTerm {
   eventCount: number;
 }
 
-export interface EraDetail extends EraSummary {
+export interface EraDetail extends EraSummary, LinkedProse {
   body?: string;
   note?: string;
   capitals?: DynastyProfile['capitals'];
@@ -259,7 +281,7 @@ export interface HomeEditorial {
   events?: string[];
 }
 
-export interface CollectionSummary {
+export interface CollectionSummary extends LinkedProse {
   contractVersion: number;
   id: string;
   name: string;
@@ -278,10 +300,14 @@ export interface CollectionSummary {
   featuredMembers: Person[];
 }
 
-export interface CollectionDetail extends RegistryCollection {
+export interface CollectionPerson extends Person {
+  aliases?: string[];
+}
+
+export interface CollectionDetail extends RegistryCollection, LinkedProse {
   contractVersion: number;
-  people: Person[];
-  relatedPeopleRecords?: Person[];
+  people: CollectionPerson[];
+  relatedPeopleRecords?: CollectionPerson[];
   resolvedRelations: PersonRelation[];
   eventRecords: EventRecord[];
 }
@@ -311,7 +337,7 @@ export interface DynastyTerm {
 }
 
 /** 编译后的事件实体。kind 由 endYear 推导，不录入。 */
-export interface EventRecord {
+export interface EventRecord extends LinkedProse {
   id: string;
   name: string;
   display: string;
@@ -497,7 +523,7 @@ export interface TopicFilters {
 }
 
 /** 跨专题搜索用的瘦索引，由管线编译，不含简介。人物与事件共用，用 kind 区分。 */
-export interface SearchRecord {
+export interface SearchRecord extends LinkedProse {
   id: string;
   name: string;
   display: string;
@@ -513,6 +539,7 @@ export interface SearchRecord {
   deathAccuracy?: Accuracy;
   aliases?: string[];
   bio?: string;
+  bioLinks?: BioLink[];
   /** 人物省略此字段，即视为 person。事件行填 event。 */
   kind?: 'person' | 'event';
   year?: number;
@@ -620,7 +647,7 @@ export interface PlaceRecord {
   eraRoles?: PlaceEraRole[];
 }
 
-export interface PlaceSummary {
+export interface PlaceSummary extends LinkedProse {
   id: string;
   name: string;
   modernName: string;
@@ -638,12 +665,15 @@ export type PlacePersonRole = 'event' | 'experience' | 'active' | 'origin';
 
 export interface PlacePersonRef {
   person: Person;
+  /** 已知生平年份覆盖的本地可选朝代，不代表政权归属或在该地的活动年代。 */
+  eraIds?: string[];
+  aliases?: string[];
   roles: PlacePersonRole[];
   sampleNote?: string;
   sampleYear?: number;
 }
 
-export interface PlaceDetail extends PlaceSummary {
+export interface PlaceDetail extends PlaceSummary, LinkedProse {
   contractVersion: number;
   eraRoles?: PlaceEraRole[];
   eventRecords: EventRecord[];
@@ -658,7 +688,7 @@ export interface PlaceIndex {
   places: PlaceSummary[];
 }
 
-export interface WorkSearchRecord {
+export interface WorkSearchRecord extends LinkedProse {
   id: string;
   title: string;
   kind?: WorkKind;
@@ -707,7 +737,7 @@ export interface RegistryConcept {
   sources: SourceRef[];
 }
 
-export interface ConceptSummary {
+export interface ConceptSummary extends LinkedProse {
   id: string;
   name: string;
   aliases?: string[];
@@ -719,7 +749,7 @@ export interface ConceptSummary {
   eventCount: number;
 }
 
-export interface ConceptDetail extends RegistryConcept {
+export interface ConceptDetail extends RegistryConcept, LinkedProse {
   contractVersion: number;
   proponentRecords: Person[];
   opponentRecords: Person[];
@@ -771,7 +801,7 @@ export interface RegistryReadingPath {
   sources: SourceRef[];
 }
 
-export interface ReadingPathSummary {
+export interface ReadingPathSummary extends LinkedProse {
   id: string;
   title: string;
   question: string;
@@ -782,7 +812,7 @@ export interface ReadingPathSummary {
   stepCount: number;
 }
 
-export interface ReadingPathDetail extends RegistryReadingPath {
+export interface ReadingPathDetail extends RegistryReadingPath, LinkedProse {
   contractVersion: number;
 }
 

@@ -171,7 +171,20 @@
           "part": "卷四百三十四·叶适传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "韩侂胄",
+            "personId": "han-tuozhou"
+          },
+          {
+            "text": "建康",
+            "kind": "place",
+            "id": "nanjing"
+          }
+        ]
+      }
     },
     {
       "id": "ye-shi-wanren",
@@ -205,5 +218,38 @@
       "part": "卷一百四十六至卷一百六十二",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "宋宁宗",
+      "personId": "zhao-kuo"
+    },
+    {
+      "text": "韩侂胄",
+      "personId": "han-tuozhou"
+    },
+    {
+      "text": "朱熹",
+      "personId": "zhu-xi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "临安",
+        "kind": "place",
+        "id": "hangzhou"
+      },
+      {
+        "text": "程朱理学",
+        "kind": "concept",
+        "id": "lixue-xinxue"
+      },
+      {
+        "text": "建康",
+        "kind": "place",
+        "id": "nanjing"
+      }
+    ]
+  }
 }

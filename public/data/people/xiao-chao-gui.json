@@ -67,7 +67,19 @@
           "part": "卷475·洪秀全传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "洪秀全",
+            "personId": "hong-xiuquan"
+          },
+          {
+            "text": "冯云山",
+            "personId": "feng-yunshan"
+          }
+        ]
+      }
     },
     {
       "id": "xcg-changsha-death-1852",
@@ -95,7 +107,16 @@
           "part": "卷20·文宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "长沙",
+            "kind": "place",
+            "id": "changsha"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -109,5 +130,25 @@
       "part": "卷20·文宗本纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "洪秀全",
+      "personId": "hong-xiuquan"
+    },
+    {
+      "text": "冯云山",
+      "personId": "feng-yunshan"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "长沙",
+        "kind": "place",
+        "id": "changsha",
+        "occurrence": 2
+      }
+    ]
+  }
 }

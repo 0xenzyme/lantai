@@ -138,7 +138,19 @@
           "part": "卷四百三十四·陆九渊传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "吕祖谦",
+            "personId": "lv-zuqian"
+          },
+          {
+            "text": "朱熹",
+            "personId": "zhu-xi"
+          }
+        ]
+      }
     },
     {
       "id": "lu-jiuyuan-bailudong",
@@ -153,7 +165,20 @@
           "part": "卷四百三十四·陆九渊传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "朱熹",
+            "personId": "zhu-xi"
+          },
+          {
+            "text": "白鹿洞书院",
+            "kind": "concept",
+            "id": "shuyuan-taixue"
+          }
+        ]
+      }
     },
     {
       "id": "lu-jiuyuan-jingmen",
@@ -189,5 +214,29 @@
       "part": "卷一百四十三至卷一百五十三",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "吕祖谦",
+      "personId": "lv-zuqian"
+    },
+    {
+      "text": "朱熹",
+      "personId": "zhu-xi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "国子监",
+        "kind": "concept",
+        "id": "shuyuan-taixue"
+      },
+      {
+        "text": "陆王心学",
+        "kind": "concept",
+        "id": "lixue-xinxue"
+      }
+    ]
+  }
 }

@@ -94,7 +94,19 @@
           "part": "卷121·载记第二十一·李势",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李寿",
+            "personId": "li-shou"
+          },
+          {
+            "text": "李雄",
+            "personId": "li-xiong"
+          }
+        ]
+      }
     },
     {
       "id": "li-shi-chenghan-sha-madang",
@@ -154,7 +166,25 @@
           "part": "卷097·晋纪十九·永和三年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "桓温",
+            "personId": "huan-wen"
+          },
+          {
+            "text": "成都",
+            "kind": "place",
+            "id": "chengdu"
+          },
+          {
+            "text": "建康",
+            "kind": "place",
+            "id": "nanjing"
+          }
+        ]
+      }
     },
     {
       "id": "li-shi-chenghan-si-jiankang",
@@ -188,5 +218,33 @@
       "part": "载记第二十一·李势",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "李寿",
+      "personId": "li-shou"
+    },
+    {
+      "text": "李期",
+      "personId": "li-qi"
+    },
+    {
+      "text": "桓温",
+      "personId": "huan-wen"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "成都",
+        "kind": "place",
+        "id": "chengdu"
+      },
+      {
+        "text": "建康",
+        "kind": "place",
+        "id": "nanjing"
+      }
+    ]
+  }
 }

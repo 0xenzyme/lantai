@@ -1,4 +1,17 @@
 {
+  "proseLinks": {
+    "summary": [
+      {
+        "text": "耶律阿保机",
+        "personId": "yelv-abaoji"
+      },
+      {
+        "text": "南北面官制",
+        "kind": "concept",
+        "id": "nanbeimian-guan"
+      }
+    ]
+  },
   "id": "liao",
   "name": "辽",
   "from": 916,
@@ -268,7 +281,23 @@
           "part": "庄宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "李存勖",
+            "personId": "li-cunxu"
+          },
+          {
+            "text": "朱温",
+            "personId": "zhu-wen"
+          },
+          {
+            "text": "朱友贞",
+            "personId": "zhu-zhen"
+          }
+        ]
+      }
     },
     {
       "id": "qidan-jianguo",
@@ -309,7 +338,21 @@
           "part": "后梁纪·贞明二年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "耶律阿保机",
+            "personId": "yelv-abaoji"
+          }
+        ],
+        "result": [
+          {
+            "text": "耶律阿保机",
+            "personId": "yelv-abaoji"
+          }
+        ]
+      }
     },
     {
       "id": "houdang-mie-houliang",
@@ -381,7 +424,47 @@
           "note": "十月辛未朔壬申帝御大军自杨刘济河，癸酉至郓州，甲戌攻中都（时王彦章守中都）",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "李存勖",
+            "personId": "li-cunxu"
+          },
+          {
+            "text": "李嗣源",
+            "personId": "li-siyuan"
+          },
+          {
+            "text": "朱友贞",
+            "personId": "zhu-zhen"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ],
+        "result": [
+          {
+            "text": "李嗣源",
+            "personId": "li-siyuan"
+          },
+          {
+            "text": "朱友贞",
+            "personId": "zhu-zhen"
+          },
+          {
+            "text": "李存勖",
+            "personId": "li-cunxu"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      }
     },
     {
       "id": "houtang-mie-liang",
@@ -443,7 +526,29 @@
           "part": "唐本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "李存勖",
+            "personId": "li-cunxu"
+          },
+          {
+            "text": "朱友贞",
+            "personId": "zhu-zhen"
+          }
+        ],
+        "result": [
+          {
+            "text": "朱友贞",
+            "personId": "zhu-zhen"
+          },
+          {
+            "text": "李存勖",
+            "personId": "li-cunxu"
+          }
+        ]
+      }
     },
     {
       "id": "houtang-mie-qianshu",
@@ -510,7 +615,39 @@
           "part": "卷33",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "后唐庄宗",
+            "personId": "li-cunxu"
+          },
+          {
+            "text": "郭崇韬",
+            "personId": "guo-chongtao"
+          },
+          {
+            "text": "孟知祥",
+            "personId": "meng-zhixiang"
+          },
+          {
+            "text": "成都",
+            "kind": "place",
+            "id": "chengdu"
+          }
+        ],
+        "result": [
+          {
+            "text": "孟知祥",
+            "personId": "meng-zhixiang"
+          },
+          {
+            "text": "成都",
+            "kind": "place",
+            "id": "chengdu"
+          }
+        ]
+      }
     },
     {
       "id": "ge-yanyun-shi-liu-zhou",
@@ -554,7 +691,19 @@
           "part": "太宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "耶律德光",
+            "personId": "yelv-deguang"
+          },
+          {
+            "text": "石敬瑭",
+            "personId": "shi-jingtang"
+          }
+        ]
+      }
     }
   ],
   "collections": [],

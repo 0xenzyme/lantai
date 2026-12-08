@@ -125,7 +125,19 @@
           "part": "卷61·汉纪五十三",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "吕布",
+            "personId": "lv-bu"
+          },
+          {
+            "text": "曹操",
+            "personId": "cao-cao"
+          }
+        ]
+      }
     },
     {
       "id": "qian-xiaowei",
@@ -157,7 +169,15 @@
           "part": "魏书·武帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "张绣",
+            "personId": "zhang-xiu"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -180,6 +200,20 @@
       "work": "资治通鉴",
       "part": "卷62·汉纪五十四",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "曹操",
+      "personId": "cao-cao"
+    },
+    {
+      "text": "吕布",
+      "personId": "lv-bu"
+    },
+    {
+      "text": "张绣",
+      "personId": "zhang-xiu"
     }
   ]
 }

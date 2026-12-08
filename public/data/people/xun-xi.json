@@ -108,7 +108,15 @@
           "part": "卷11",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "晋献公",
+            "personId": "ji-guizhu"
+          }
+        ]
+      }
     },
     {
       "id": "jin-mie-guoyu",
@@ -127,7 +135,15 @@
           "part": "晉世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "里克",
+            "personId": "li-ke"
+          }
+        ]
+      }
     },
     {
       "id": "xunxi-shougu",
@@ -145,7 +161,15 @@
           "part": "卷12",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "奚齐",
+            "personId": "xi-qi"
+          }
+        ]
+      }
     },
     {
       "id": "liji-zhiluan",
@@ -164,7 +188,23 @@
           "part": "卷12",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "里克",
+            "personId": "li-ke"
+          },
+          {
+            "text": "奚齐",
+            "personId": "xi-qi"
+          },
+          {
+            "text": "卓子",
+            "personId": "zhuo-zi"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -182,6 +222,24 @@
       "work": "春秋左傳正義",
       "part": "卷12",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "晋献公",
+      "personId": "ji-guizhu"
+    },
+    {
+      "text": "里克",
+      "personId": "li-ke"
+    },
+    {
+      "text": "奚齐",
+      "personId": "xi-qi"
+    },
+    {
+      "text": "卓子",
+      "personId": "zhuo-zi"
     }
   ]
 }

@@ -120,7 +120,16 @@
           "part": "安童传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "行中书省",
+            "kind": "concept",
+            "id": "xingsheng-zhi"
+          }
+        ]
+      }
     },
     {
       "id": "antong-fu-bai-xiang",
@@ -157,5 +166,24 @@
       "part": "安童传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "木华黎",
+      "personId": "mu-huali"
+    },
+    {
+      "text": "阿合马",
+      "personId": "a-he-ma"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "行中书省",
+        "kind": "concept",
+        "id": "xingsheng-zhi"
+      }
+    ]
+  }
 }

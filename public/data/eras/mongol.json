@@ -1,4 +1,18 @@
 {
+  "proseLinks": {
+    "summary": [
+      {
+        "text": "铁木真",
+        "personId": "tie-mu-zhen"
+      }
+    ],
+    "body": [
+      {
+        "text": "铁木真",
+        "personId": "tie-mu-zhen"
+      }
+    ]
+  },
   "id": "mongol",
   "name": "大蒙古国",
   "from": 1206,
@@ -180,7 +194,26 @@
           "note": "国书作大蒙古国皇帝奉书日本国王",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "铁木真",
+            "personId": "tie-mu-zhen"
+          },
+          {
+            "text": "大蒙古国",
+            "kind": "era",
+            "id": "mongol"
+          }
+        ],
+        "result": [
+          {
+            "text": "铁木真",
+            "personId": "tie-mu-zhen"
+          }
+        ]
+      }
     },
     {
       "id": "zhongdu-zhiyi",
@@ -235,7 +268,16 @@
           "note": "九年五月金主迁汴，十年五月完颜福兴仰药死",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "蒙金战争",
+            "kind": "event",
+            "id": "mengjin-zhanzheng"
+          }
+        ]
+      }
     },
     {
       "id": "tie-mu-zhen-xi-zheng",
@@ -290,7 +332,23 @@
           "work": "世界征服者史",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "成吉思汗",
+            "personId": "tie-mu-zhen"
+          },
+          {
+            "text": "拖雷",
+            "personId": "tuo-lei"
+          },
+          {
+            "text": "速不台",
+            "personId": "su-butai"
+          }
+        ]
+      }
     },
     {
       "id": "mengxia-zhanzheng",
@@ -342,7 +400,31 @@
           "note": "二十一年自将伐夏，二十二年六月李晛降，七月己丑崩于萨里川",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "成吉思汗",
+            "personId": "tie-mu-zhen"
+          },
+          {
+            "text": "西夏",
+            "kind": "era",
+            "id": "xixia"
+          }
+        ],
+        "result": [
+          {
+            "text": "成吉思汗",
+            "personId": "tie-mu-zhen"
+          },
+          {
+            "text": "西夏",
+            "kind": "era",
+            "id": "xixia"
+          }
+        ]
+      }
     },
     {
       "id": "menggu-mie-xia",
@@ -396,7 +478,23 @@
           "part": "卷164·宋宝庆三年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "西夏",
+            "kind": "era",
+            "id": "xixia"
+          }
+        ],
+        "result": [
+          {
+            "text": "西夏",
+            "kind": "era",
+            "id": "xixia"
+          }
+        ]
+      }
     },
     {
       "id": "sanfengshan-zhizhan",
@@ -454,7 +552,24 @@
           "note": "三峰山金军大溃，合达、陈和尚城破而死，蒲阿被执",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "拖雷",
+            "personId": "tuo-lei"
+          },
+          {
+            "text": "窝阔台",
+            "personId": "wo-kuo-tai"
+          },
+          {
+            "text": "金朝",
+            "kind": "era",
+            "id": "jin-chao"
+          }
+        ]
+      }
     }
   ],
   "collections": [
@@ -462,6 +577,18 @@
   ],
   "collectionRecords": [
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "杨坚",
+            "personId": "yang-jian"
+          },
+          {
+            "text": "赵匡胤",
+            "personId": "zhao-kuangyin"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "kai-guo-huang-di",
       "name": "开国皇帝",

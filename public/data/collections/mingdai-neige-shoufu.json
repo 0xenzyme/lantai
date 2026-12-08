@@ -1,4 +1,98 @@
 {
+  "proseLinks": {
+    "body": [
+      {
+        "text": "杨廷和",
+        "personId": "yang-tinghe"
+      },
+      {
+        "text": "夏言",
+        "personId": "xia-yan"
+      },
+      {
+        "text": "严嵩",
+        "personId": "yan-song"
+      },
+      {
+        "text": "徐阶",
+        "personId": "xu-jie"
+      },
+      {
+        "text": "张居正",
+        "personId": "zhang-juzheng"
+      },
+      {
+        "text": "高拱",
+        "personId": "gao-gong"
+      },
+      {
+        "text": "大礼议",
+        "kind": "event",
+        "id": "dali-yi"
+      },
+      {
+        "text": "俺答封贡",
+        "kind": "event",
+        "id": "anda-fenggong"
+      }
+    ],
+    "summary": [
+      {
+        "text": "杨廷和",
+        "personId": "yang-tinghe"
+      },
+      {
+        "text": "夏言",
+        "personId": "xia-yan"
+      }
+    ],
+    "member:yang-tinghe": [
+      {
+        "text": "大礼议",
+        "kind": "event",
+        "id": "dali-yi"
+      }
+    ],
+    "member:xia-yan": [
+      {
+        "text": "严嵩",
+        "personId": "yan-song"
+      }
+    ],
+    "member:yan-song": [
+      {
+        "text": "夏言",
+        "personId": "xia-yan"
+      }
+    ],
+    "member:xu-jie": [
+      {
+        "text": "严嵩",
+        "personId": "yan-song"
+      },
+      {
+        "text": "张居正",
+        "personId": "zhang-juzheng"
+      }
+    ],
+    "member:gao-gong": [
+      {
+        "text": "张居正",
+        "personId": "zhang-juzheng"
+      },
+      {
+        "text": "俺答封贡",
+        "kind": "event",
+        "id": "anda-fenggong"
+      }
+    ],
+    "member:zhang-juzheng": [
+      {
+        "text": "高拱",
+        "personId": "gao-gong"
+      }
+    ]
+  },
   "id": "mingdai-neige-shoufu",
   "status": "published",
   "name": "明代内阁首辅",
@@ -122,7 +216,40 @@
         "beijing",
         "nanjing"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "刘瑾",
+          "personId": "liu-jin"
+        },
+        {
+          "text": "杨一清",
+          "personId": "yang-yiqing"
+        },
+        {
+          "text": "毛纪",
+          "personId": "mao-ji"
+        },
+        {
+          "text": "蒋冕",
+          "personId": "jiang-mian"
+        },
+        {
+          "text": "张璁",
+          "personId": "zhang-cong"
+        },
+        {
+          "text": "兴献帝",
+          "personId": "zhu-youyuan"
+        },
+        {
+          "text": "杨慎",
+          "personId": "yang-shen"
+        }
+      ],
+      "aliases": [
+        "介夫"
+      ]
     },
     {
       "id": "xia-yan",
@@ -150,7 +277,21 @@
       "activePlaces": [
         "beijing"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "严嵩",
+          "personId": "yan-song"
+        },
+        {
+          "text": "陶仲文",
+          "personId": "tao-zhongwen"
+        },
+        {
+          "text": "徐阶",
+          "personId": "xu-jie"
+        }
+      ]
     },
     {
       "id": "yan-song",
@@ -182,7 +323,17 @@
         "beijing",
         "nanchang"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "夏言",
+          "personId": "xia-yan"
+        },
+        {
+          "text": "徐阶",
+          "personId": "xu-jie"
+        }
+      ]
     },
     {
       "id": "xu-jie",
@@ -212,7 +363,28 @@
         "beijing",
         "shanghai"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "夏言",
+          "personId": "xia-yan"
+        },
+        {
+          "text": "海瑞",
+          "personId": "hai-rui"
+        },
+        {
+          "text": "高拱",
+          "personId": "gao-gong"
+        },
+        {
+          "text": "张居正",
+          "personId": "zhang-juzheng"
+        }
+      ],
+      "aliases": [
+        "子升"
+      ]
     },
     {
       "id": "gao-gong",
@@ -240,7 +412,30 @@
       "activePlaces": [
         "beijing"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "陈以勤",
+          "personId": "chen-yiqin"
+        },
+        {
+          "text": "徐阶",
+          "personId": "xu-jie"
+        },
+        {
+          "text": "张居正",
+          "personId": "zhang-juzheng"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "国子监",
+            "kind": "concept",
+            "id": "shuyuan-taixue"
+          }
+        ]
+      }
     },
     {
       "id": "zhang-juzheng",
@@ -272,7 +467,53 @@
         "jiangling",
         "beijing"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "徐阶",
+          "personId": "xu-jie"
+        },
+        {
+          "text": "严嵩",
+          "personId": "yan-song"
+        },
+        {
+          "text": "高拱",
+          "personId": "gao-gong"
+        },
+        {
+          "text": "陈以勤",
+          "personId": "chen-yiqin"
+        },
+        {
+          "text": "李成梁",
+          "personId": "li-chengliang"
+        },
+        {
+          "text": "戚继光",
+          "personId": "qi-jiguang"
+        },
+        {
+          "text": "邹元标",
+          "personId": "zou-yuanbiao"
+        },
+        {
+          "text": "吕调阳",
+          "personId": "lv-tiaoyang"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "江陵",
+            "kind": "place",
+            "id": "jiangling"
+          }
+        ]
+      },
+      "aliases": [
+        "张叔大"
+      ]
     }
   ],
   "resolvedRelations": [
@@ -374,7 +615,16 @@
           "note": "诏封俺答为顺义王。同书不同篇，不是第二部独立经典",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "元朝",
+            "kind": "era",
+            "id": "yuan"
+          }
+        ]
+      }
     },
     {
       "id": "dali-yi",
@@ -475,7 +725,15 @@
           "note": "当地赋役改征银两，由官府雇人应役。",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "张居正",
+            "personId": "zhang-juzheng"
+          }
+        ]
+      }
     }
   ]
 }

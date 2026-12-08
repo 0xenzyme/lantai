@@ -223,7 +223,19 @@
           "part": "卷六十·汉纪五十二",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "董卓",
+            "personId": "dong-zhuo"
+          },
+          {
+            "text": "王允",
+            "personId": "wang-yun"
+          }
+        ]
+      }
     },
     {
       "id": "ju-yanzhou",
@@ -238,7 +250,19 @@
           "part": "魏书·吕布臧洪传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "曹操",
+            "personId": "cao-cao"
+          },
+          {
+            "text": "陈宫",
+            "personId": "chen-gong"
+          }
+        ]
+      }
     },
     {
       "id": "xi-xiapi",
@@ -258,7 +282,15 @@
           "part": "卷六十二·汉纪五十四",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "袁术",
+            "personId": "yuan-shu"
+          }
+        ]
+      }
     },
     {
       "id": "yuanmen-sheji",
@@ -302,7 +334,23 @@
           "part": "卷六十二·汉纪五十四",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "高顺",
+            "personId": "gao-shun"
+          },
+          {
+            "text": "曹操",
+            "personId": "cao-cao"
+          },
+          {
+            "text": "陈宫",
+            "personId": "chen-gong"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -326,5 +374,57 @@
       "part": "卷六十二·汉纪五十四",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "何进",
+      "personId": "he-jin"
+    },
+    {
+      "text": "董卓",
+      "personId": "dong-zhuo"
+    },
+    {
+      "text": "王允",
+      "personId": "wang-yun"
+    },
+    {
+      "text": "袁术",
+      "personId": "yuan-shu"
+    },
+    {
+      "text": "袁绍",
+      "personId": "yuan-shao"
+    },
+    {
+      "text": "张杨",
+      "personId": "zhang-yang"
+    },
+    {
+      "text": "曹操",
+      "personId": "cao-cao"
+    },
+    {
+      "text": "陈宫",
+      "personId": "chen-gong"
+    },
+    {
+      "text": "高顺",
+      "personId": "gao-shun"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      },
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      }
+    ]
+  }
 }

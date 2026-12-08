@@ -194,7 +194,19 @@
           "part": "吴太伯世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "越王勾践",
+            "personId": "si-goujian"
+          },
+          {
+            "text": "伯嚭",
+            "personId": "tai-zai-pi"
+          }
+        ]
+      }
     },
     {
       "id": "ailing-zhizhan",
@@ -222,7 +234,15 @@
           "part": "吴太伯世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "晋定公",
+            "personId": "jin-dinggong"
+          }
+        ]
+      }
     },
     {
       "id": "lize-zhizhan",
@@ -250,7 +270,16 @@
           "part": "卷60（哀公二十二年傳）",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "越灭吴",
+            "kind": "event",
+            "id": "yue-mie-wu"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -264,5 +293,40 @@
       "part": "卷60（哀公二十二年傳）",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "吴王阖闾",
+      "personId": "ji-guang"
+    },
+    {
+      "text": "伯嚭",
+      "personId": "tai-zai-pi"
+    },
+    {
+      "text": "越王勾践",
+      "personId": "si-goujian"
+    },
+    {
+      "text": "文种",
+      "personId": "wen-zhong"
+    },
+    {
+      "text": "伍员",
+      "personId": "wu-yuan"
+    },
+    {
+      "text": "晋定公",
+      "personId": "jin-dinggong"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "笠泽之战",
+        "kind": "event",
+        "id": "lize-zhizhan"
+      }
+    ]
+  }
 }

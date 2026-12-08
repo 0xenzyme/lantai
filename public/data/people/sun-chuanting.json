@@ -145,7 +145,15 @@
           "part": "庄烈帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李自成",
+            "personId": "li-zicheng"
+          }
+        ]
+      }
     },
     {
       "id": "xueji-xialu",
@@ -165,7 +173,15 @@
           "part": "庄烈帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "杨嗣昌",
+            "personId": "yang-sichang"
+          }
+        ]
+      }
     },
     {
       "id": "shiyuan-zhibai",
@@ -185,7 +201,15 @@
           "part": "庄烈帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "贺人龙",
+            "personId": "he-renlong"
+          }
+        ]
+      }
     },
     {
       "id": "tongguan-baimo",
@@ -219,5 +243,29 @@
       "part": "庄烈帝纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "李自成",
+      "personId": "li-zicheng"
+    },
+    {
+      "text": "杨嗣昌",
+      "personId": "yang-sichang"
+    },
+    {
+      "text": "贺人龙",
+      "personId": "he-renlong"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "潼关",
+        "kind": "place",
+        "id": "tongguan",
+        "occurrence": 1
+      }
+    ]
+  }
 }

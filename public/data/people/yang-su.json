@@ -443,7 +443,15 @@
           "part": "卷48·列传第十三 杨素",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "薛道衡",
+            "personId": "xue-daoheng"
+          }
+        ]
+      }
     },
     {
       "id": "yang-su-ji",
@@ -515,7 +523,15 @@
           "part": "卷48·列传第十三 杨素",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "宇文述",
+            "personId": "yu-wen-shu"
+          }
+        ]
+      }
     },
     {
       "id": "yingjian-dongdu",
@@ -529,7 +545,19 @@
           "part": "卷3·帝纪第三 炀帝纪上",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "杨达",
+            "personId": "yang-da"
+          },
+          {
+            "text": "宇文恺",
+            "personId": "yu-wen-kai"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -558,5 +586,69 @@
       "part": "卷180",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "牛弘",
+      "personId": "niu-hong"
+    },
+    {
+      "text": "杨坚",
+      "personId": "yang-jian"
+    },
+    {
+      "text": "苏威",
+      "personId": "su-wei"
+    },
+    {
+      "text": "高颎",
+      "personId": "gao-jiong"
+    },
+    {
+      "text": "独孤皇后",
+      "personId": "dugu-huanghou"
+    },
+    {
+      "text": "宇文述",
+      "personId": "yu-wen-shu"
+    },
+    {
+      "text": "蜀王秀",
+      "personId": "yang-xiu-618"
+    },
+    {
+      "text": "贺若弼",
+      "personId": "he-ruo-bi"
+    },
+    {
+      "text": "史万岁",
+      "personId": "shi-wansui"
+    },
+    {
+      "text": "杨达",
+      "personId": "yang-da"
+    },
+    {
+      "text": "宇文恺",
+      "personId": "yu-wen-kai"
+    },
+    {
+      "text": "薛道衡",
+      "personId": "xue-daoheng"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "徐州",
+        "kind": "place",
+        "id": "xuzhou"
+      },
+      {
+        "text": "泉州",
+        "kind": "place",
+        "id": "quanzhou"
+      }
+    ]
+  }
 }

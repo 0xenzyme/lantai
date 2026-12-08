@@ -104,7 +104,19 @@
           "part": "魏书·二公孙陶四张传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "曹操",
+            "personId": "cao-cao"
+          },
+          {
+            "text": "典韦",
+            "personId": "dian-wei"
+          }
+        ]
+      }
     },
     {
       "id": "guandu-zaixiang",
@@ -117,7 +129,20 @@
           "part": "魏书·二公孙陶四张传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "贾诩",
+            "personId": "jia-xu"
+          },
+          {
+            "text": "官渡",
+            "kind": "place",
+            "id": "guandu"
+          }
+        ]
+      }
     },
     {
       "id": "nanpi-zengyi",
@@ -164,5 +189,32 @@
       "part": "魏书·典韦传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "刘表",
+      "personId": "liu-biao"
+    },
+    {
+      "text": "典韦",
+      "personId": "dian-wei"
+    },
+    {
+      "text": "曹操",
+      "personId": "cao-cao"
+    },
+    {
+      "text": "贾诩",
+      "personId": "jia-xu"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "官渡",
+        "kind": "place",
+        "id": "guandu"
+      }
+    ]
+  }
 }

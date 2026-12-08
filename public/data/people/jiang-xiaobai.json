@@ -281,7 +281,23 @@
           "part": "卷07·莊公九年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "公子纠",
+            "personId": "gongzi-jiu"
+          },
+          {
+            "text": "鲍叔牙",
+            "personId": "bao-shuya"
+          },
+          {
+            "text": "管仲",
+            "personId": "guan-zhong"
+          }
+        ]
+      }
     },
     {
       "id": "guanzhong-gaige",
@@ -300,7 +316,15 @@
           "part": "卷06·齊語",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "管仲",
+            "personId": "guan-zhong"
+          }
+        ]
+      }
     },
     {
       "id": "zhaoling-zhimeng",
@@ -314,7 +338,15 @@
           "part": "卷032·齊太公世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "管仲",
+            "personId": "guan-zhong"
+          }
+        ]
+      }
     },
     {
       "id": "kuiqiu-zhihui",
@@ -328,7 +360,19 @@
           "part": "卷032·齊太公世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "周襄王",
+            "personId": "ji-zheng"
+          },
+          {
+            "text": "管仲",
+            "personId": "guan-zhong"
+          }
+        ]
+      }
     },
     {
       "id": "qihuangong-wuzi",
@@ -342,7 +386,15 @@
           "part": "卷032·齊太公世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "宋襄公",
+            "personId": "zi-zifu"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -365,6 +417,44 @@
       "work": "國語",
       "part": "卷06·齊語",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "齐襄公",
+      "personId": "qi-xianggong"
+    },
+    {
+      "text": "鲍叔牙",
+      "personId": "bao-shuya"
+    },
+    {
+      "text": "公子纠",
+      "personId": "gongzi-jiu"
+    },
+    {
+      "text": "管仲",
+      "personId": "guan-zhong"
+    },
+    {
+      "text": "公孙无知",
+      "personId": "gongsun-wuzhi"
+    },
+    {
+      "text": "楚成王",
+      "personId": "xiong-yun"
+    },
+    {
+      "text": "周襄王",
+      "personId": "ji-zheng"
+    },
+    {
+      "text": "宋襄公",
+      "personId": "zi-zifu"
+    },
+    {
+      "text": "公子无诡",
+      "personId": "gongzi-wugui"
     }
   ]
 }

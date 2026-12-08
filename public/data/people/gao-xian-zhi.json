@@ -151,7 +151,25 @@
           "part": "高仙芝传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "封常清",
+            "personId": "feng-changqing"
+          },
+          {
+            "text": "安史之乱",
+            "kind": "event",
+            "id": "anshi-zhiluan"
+          },
+          {
+            "text": "潼关",
+            "kind": "place",
+            "id": "tongguan"
+          }
+        ]
+      }
     },
     {
       "id": "tongguan-yuanxi",
@@ -176,7 +194,15 @@
           "part": "卷二百一十七",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "封常清",
+            "personId": "feng-changqing"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -195,5 +221,36 @@
       "part": "卷二百一十五至二百一十七",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "封常清",
+      "personId": "feng-changqing"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "唐朝",
+        "kind": "era",
+        "id": "tang"
+      },
+      {
+        "text": "安史之乱",
+        "kind": "event",
+        "id": "anshi-zhiluan"
+      },
+      {
+        "text": "潼关",
+        "kind": "place",
+        "id": "tongguan"
+      },
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan",
+        "occurrence": 1
+      }
+    ]
+  }
 }

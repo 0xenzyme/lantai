@@ -110,7 +110,16 @@
           "part": "卷一百一十三·列传第五十一·完顏白撒传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "凤翔",
+            "kind": "place",
+            "id": "fengxiang"
+          }
+        ]
+      }
     },
     {
       "id": "baisa-dingxi-baixia",
@@ -162,7 +171,15 @@
           "part": "卷十七·本纪第十七·哀宗纪上",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "元好问",
+            "personId": "yuan-haowen"
+          }
+        ]
+      }
     },
     {
       "id": "baisa-weizhou-bai",
@@ -200,5 +217,33 @@
       "part": "卷十六·本纪第十六·宣宗纪下",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "完颜承麟",
+      "personId": "wanyan-chenglin"
+    },
+    {
+      "text": "完颜合达",
+      "personId": "wanyan-heda"
+    },
+    {
+      "text": "元好问",
+      "personId": "yuan-haowen"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "凤翔",
+        "kind": "place",
+        "id": "fengxiang"
+      },
+      {
+        "text": "西夏",
+        "kind": "era",
+        "id": "xixia"
+      }
+    ]
+  }
 }

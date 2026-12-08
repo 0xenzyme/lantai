@@ -115,7 +115,15 @@
           "part": "卷253·列传第一百四十一（陈演）",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "周延儒",
+            "personId": "zhou-yanru"
+          }
+        ]
+      }
     },
     {
       "id": "chen-yan-ningyuan-1644",
@@ -131,7 +139,16 @@
           "part": "卷253·列传第一百四十一（陈演）",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "山海关",
+            "kind": "place",
+            "id": "shanhaiguan"
+          }
+        ]
+      }
     },
     {
       "id": "chen-yan-death-1644",
@@ -170,5 +187,20 @@
       "part": "卷253·列传第一百四十一（陈演）",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "周延儒",
+      "personId": "zhou-yanru"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "山海关",
+        "kind": "place",
+        "id": "shanhaiguan"
+      }
+    ]
+  }
 }

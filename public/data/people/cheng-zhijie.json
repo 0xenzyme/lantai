@@ -109,7 +109,15 @@
           "part": "卷187·唐纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "秦叔宝",
+            "personId": "qin-qiong"
+          }
+        ]
+      }
     },
     {
       "id": "cheng-zhijie-congshan",
@@ -162,5 +170,24 @@
       "part": "卷200·唐纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "秦叔宝",
+      "personId": "qin-qiong"
+    },
+    {
+      "text": "李世民",
+      "personId": "li-shimin"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "玄武门之变",
+        "kind": "event",
+        "id": "xuanwu-zhibian"
+      }
+    ]
+  }
 }

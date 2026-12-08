@@ -132,7 +132,16 @@
           "part": "卷三百一十二·曾公亮传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "泉州",
+            "kind": "place",
+            "id": "quanzhou"
+          }
+        ]
+      }
     },
     {
       "id": "zeng-gongliang-wujing",
@@ -147,7 +156,16 @@
           "part": "卷三百一十二·曾公亮传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "西夏",
+            "kind": "era",
+            "id": "xixia"
+          }
+        ]
+      }
     },
     {
       "id": "zeng-gongliang-baixiang",
@@ -162,7 +180,19 @@
           "part": "卷三百一十二·曾公亮传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "韩琦",
+            "personId": "han-qi"
+          },
+          {
+            "text": "王安石",
+            "personId": "wang-anshi"
+          }
+        ]
+      }
     },
     {
       "id": "zeng-gongliang-wanren",
@@ -196,5 +226,42 @@
       "part": "卷六十·曾公亮传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "宋仁宗",
+      "personId": "zhao-zhen"
+    },
+    {
+      "text": "韩琦",
+      "personId": "han-qi"
+    },
+    {
+      "text": "宋神宗",
+      "personId": "zhao-xu"
+    },
+    {
+      "text": "王安石",
+      "personId": "wang-anshi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "泉州",
+        "kind": "place",
+        "id": "quanzhou"
+      },
+      {
+        "text": "西夏",
+        "kind": "era",
+        "id": "xixia"
+      },
+      {
+        "text": "熙宁变法",
+        "kind": "event",
+        "id": "xining-bianfa"
+      }
+    ]
+  }
 }

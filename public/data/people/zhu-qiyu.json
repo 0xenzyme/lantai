@@ -229,7 +229,19 @@
           "part": "景帝本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "也先",
+            "personId": "ye-xian"
+          },
+          {
+            "text": "于谦",
+            "personId": "yu-qian"
+          }
+        ]
+      }
     },
     {
       "id": "yinghuan-shanghuang",
@@ -243,7 +255,15 @@
           "part": "景帝本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "也先",
+            "personId": "ye-xian"
+          }
+        ]
+      }
     },
     {
       "id": "yichu-li-jianji",
@@ -271,7 +291,15 @@
           "part": "景帝本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "徐有贞",
+            "personId": "xu-you-zhen"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -280,5 +308,28 @@
       "part": "景帝本纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "于谦",
+      "personId": "yu-qian"
+    },
+    {
+      "text": "也先",
+      "personId": "ye-xian"
+    },
+    {
+      "text": "徐有贞",
+      "personId": "xu-you-zhen"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "夺门之变",
+        "kind": "event",
+        "id": "duomen-zhibian"
+      }
+    ]
+  }
 }

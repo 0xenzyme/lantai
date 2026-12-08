@@ -156,7 +156,16 @@
           "part": "卷七十五·汉纪五十七",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "夷陵",
+            "kind": "place",
+            "id": "yiling"
+          }
+        ]
+      }
     },
     {
       "id": "suppress-guanqiu",
@@ -176,7 +185,15 @@
           "part": "卷七十六·魏纪八",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "司马师",
+            "personId": "sima-shi"
+          }
+        ]
+      }
     },
     {
       "id": "siege-shouchun",
@@ -196,7 +213,16 @@
           "part": "魏书·王毌丘诸葛钟传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "寿春",
+            "kind": "place",
+            "id": "shouchun"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -225,5 +251,42 @@
       "part": "卷七十六·魏纪八",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "王凌",
+      "personId": "wang-ling"
+    },
+    {
+      "text": "诸葛诞",
+      "personId": "zhuge-dan"
+    },
+    {
+      "text": "司马师",
+      "personId": "sima-shi"
+    },
+    {
+      "text": "毌丘俭",
+      "personId": "guanqiu-jian"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "扬州",
+        "kind": "place",
+        "id": "yangzhou"
+      },
+      {
+        "text": "夷陵",
+        "kind": "place",
+        "id": "yiling"
+      },
+      {
+        "text": "江夏",
+        "kind": "place",
+        "id": "jiangxia"
+      }
+    ]
+  }
 }

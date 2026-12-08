@@ -543,7 +543,15 @@
           "part": "卷三·帝纪第三",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "何曾",
+            "personId": "he-zeng"
+          }
+        ]
+      }
     },
     {
       "id": "nanjiao-shouchan",
@@ -557,7 +565,15 @@
           "part": "卷三·帝纪第三",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "陈留王",
+            "personId": "cao-huan"
+          }
+        ]
+      }
     },
     {
       "id": "li-sima-zhong",
@@ -587,7 +603,19 @@
           "part": "卷三·帝纪第三",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "贾充",
+            "personId": "jia-chong"
+          },
+          {
+            "text": "孙皓",
+            "personId": "sun-hao"
+          }
+        ]
+      }
     },
     {
       "id": "beng-hanzhang",
@@ -602,7 +630,15 @@
           "part": "卷三·帝纪第三",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "杨骏",
+            "personId": "yang-jun"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -646,5 +682,65 @@
       "part": "卷七十九·晋纪一",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "司马昭",
+      "personId": "sima-zhao"
+    },
+    {
+      "text": "何曾",
+      "personId": "he-zeng"
+    },
+    {
+      "text": "陈留王",
+      "personId": "cao-huan"
+    },
+    {
+      "text": "安乐公",
+      "personId": "liu-shan"
+    },
+    {
+      "text": "王浑",
+      "personId": "wang-hun"
+    },
+    {
+      "text": "杜预",
+      "personId": "du-yu"
+    },
+    {
+      "text": "王濬",
+      "personId": "wang-jun"
+    },
+    {
+      "text": "贾充",
+      "personId": "jia-chong"
+    },
+    {
+      "text": "孙皓",
+      "personId": "sun-hao"
+    },
+    {
+      "text": "山涛",
+      "personId": "shan-tao"
+    },
+    {
+      "text": "杨骏",
+      "personId": "yang-jun"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "武昌",
+        "kind": "place",
+        "id": "wuchang"
+      },
+      {
+        "text": "江陵",
+        "kind": "place",
+        "id": "jiangling"
+      }
+    ]
+  }
 }

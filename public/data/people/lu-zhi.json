@@ -263,7 +263,15 @@
           "part": "卷二百三十·唐纪四十六",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李晟",
+            "personId": "li-sheng"
+          }
+        ]
+      }
     },
     {
       "id": "bingbu-zhiju",
@@ -301,7 +309,19 @@
           "part": "卷一百三十九·列传第八十九·陆贽",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "窦参",
+            "personId": "dou-can"
+          },
+          {
+            "text": "赵憬",
+            "personId": "zhao-jing"
+          }
+        ]
+      }
     },
     {
       "id": "zhongzhou-bieji",
@@ -382,5 +402,44 @@
       "part": "卷二百三十六·唐纪五十二",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "李怀光",
+      "personId": "li-huaiguang"
+    },
+    {
+      "text": "李晟",
+      "personId": "li-sheng"
+    },
+    {
+      "text": "窦参",
+      "personId": "dou-can"
+    },
+    {
+      "text": "赵憬",
+      "personId": "zhao-jing"
+    },
+    {
+      "text": "贾耽",
+      "personId": "jia-dan"
+    },
+    {
+      "text": "卢迈",
+      "personId": "lu-mai"
+    },
+    {
+      "text": "李吉甫",
+      "personId": "li-ji-fu"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

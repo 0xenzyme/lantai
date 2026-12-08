@@ -1,6 +1,13 @@
 import { openSiteUrl } from './context';
+import { wireDirectoryFrame } from './directory-frame-controls';
+import { wirePeopleDirectoryFilters } from './people-directory-filter-controls';
+import { wireCollectionRelations } from './collection-relation-controls';
+import { wirePersonRoster } from './person-roster';
+import { wirePersonRelationFinder } from './person-relation-finder';
 import { loadSiteLibrary } from './data';
+import { wireDirectoryPersonPickers } from './directory-person-picker';
 import { searchScore } from './discovery-state';
+import { graphEdgeEndpoints } from './person-relation-graph';
 import { lifeDates } from './components';
 import { wireStudyAndShareControls } from './study-controls';
 import { MAX_COMPARE_PEOPLE, parseTimeQuery } from './synchronicity';
@@ -14,9 +21,11 @@ export function consumeCollectionTabFocusRequest(): string | undefined {
   return requested;
 }
 
-export function wirePageControls(root: HTMLElement): () => void {
+export function wirePageControls(root: HTMLElement, people: SearchRecord[]): () => void {
   const controller = new AbortController();
   const { signal } = controller;
+  wirePeopleDirectoryFilters(root, signal);
+  wireDirectoryFrame(root, signal);
   root.addEventListener(
     'keydown',
     (event) => {
@@ -43,169 +52,121 @@ export function wirePageControls(root: HTMLElement): () => void {
     'click',
     (event) => {
       const target = event.target as HTMLElement;
-      const personRelationMode = target.closest<HTMLButtonElement>('[data-person-relation-mode]');
-      if (personRelationMode) {
-        event.preventDefault();
-        event.stopPropagation();
-        const mode = personRelationMode.dataset.personRelationMode;
-        const panel = personRelationMode.closest('.lt-person-relations-panel');
-        if (panel) {
-          const graph = panel.querySelector<HTMLElement>('.lt-person-relation-graph-container');
-          const list = panel.querySelector<HTMLElement>('.lt-person-relation-list-container');
-          if (graph && list) {
-            graph.hidden = mode === 'list';
-            list.hidden = mode === 'graph';
-          }
-          panel.querySelectorAll<HTMLButtonElement>('[data-person-relation-mode]').forEach((btn) => {
-            btn.setAttribute('aria-pressed', String(btn === personRelationMode));
-          });
-        }
-        return;
+      const collectionTab = target.closest<HTMLAnchorElement>('[data-collection-tab]');
+      if (
+        collectionTab &&
+        collectionTab.getAttribute('aria-selected') !== 'true' &&
+        !event.ctrlKey &&
+        !event.metaKey &&
+        !event.shiftKey &&
+        !event.altKey
+      ) {
+        collectionTabFocusRequest = collectionTab.dataset.collectionTab;
       }
-      const viewButton = target.closest<HTMLButtonElement>('[data-collection-view-mode]');
-      if (viewButton) {
-        event.preventDefault();
-        event.stopPropagation();
-        const graph = root.querySelector<HTMLElement>('.lt-relation-graph-container');
-        if (graph) graph.hidden = viewButton.dataset.collectionViewMode === 'list';
-        root.querySelectorAll<HTMLButtonElement>('[data-collection-view-mode]').forEach((item) => {
-          item.setAttribute('aria-pressed', String(item === viewButton));
-        });
-        root.querySelectorAll<HTMLButtonElement>('[data-collection-member-filter]').forEach((item) => {
-          const url = new URL(item.dataset.collectionUrl!, location.href);
-          url.searchParams.set('relation', viewButton.dataset.collectionViewMode!);
-          item.dataset.collectionUrl = `${url.pathname}${url.search}${url.hash}`;
-        });
-        const url = new URL(location.href);
-        url.searchParams.set('relation', viewButton.dataset.collectionViewMode!);
-        if (history.state?.lantaiCollection) {
-          history.replaceState(
-            {
-              ...history.state,
-              lantaiCollection: {
-                ...history.state.lantaiCollection,
-                relationMode: viewButton.dataset.collectionViewMode,
-              },
-            },
-            '',
-            location.href,
-          );
-        }
-        history.replaceState(history.state, '', `${url.pathname}${url.search}${url.hash}`);
-        return;
-      }
-      const memberFilter = target.closest<HTMLButtonElement>('[data-collection-member-filter]');
-      if (memberFilter?.dataset.collectionUrl) {
-        openSiteUrl(memberFilter.dataset.collectionUrl);
-        return;
-      }
-      if (target.closest('[data-filter-open]')) {
-        const dialog = root.querySelector<HTMLDialogElement>('[data-filter-dialog]');
-        dialog?.showModal();
-        dialog?.querySelector<HTMLElement>('select, input, button')?.focus();
-        return;
-      }
-      const close = target.closest<HTMLButtonElement>('[data-filter-close]');
-      if (close) {
-        close.closest('dialog')?.close();
-        root.querySelector<HTMLButtonElement>('[data-filter-open]')?.focus();
-        return;
-      }
-      const dialog = target.closest<HTMLDialogElement>('[data-filter-dialog]');
-      if (dialog && event.target === dialog) dialog.close();
     },
     { signal },
   );
+  const narrow = window.matchMedia('(max-width: 767px)').matches;
+  const pageKey = location.pathname + location.search;
+  const saved = history.state?.lantaiDisclosures;
+  root.querySelectorAll<HTMLDetailsElement>('details[data-disclosure]').forEach((details) => {
+    const name = details.dataset.disclosure!;
+    const stored = saved?.pageKey === pageKey ? saved[name] : undefined;
+    details.open = typeof stored === 'boolean' ? stored : details.hasAttribute('open') && !narrow;
+    let lastOpen = details.open;
+    details.addEventListener(
+      'toggle',
+      () => {
+        if (details.open === lastOpen) return;
+        lastOpen = details.open;
+        const state = history.state ?? {};
+        const previous = state.lantaiDisclosures?.pageKey === pageKey ? state.lantaiDisclosures : {};
+        history.replaceState(
+          { ...state, lantaiDisclosures: { ...previous, pageKey, [name]: details.open } },
+          '',
+          location.href,
+        );
+      },
+      { signal },
+    );
+  });
+  wireCollectionRelations(root, signal);
+  wirePersonRoster(root, signal);
+  wirePersonRelationFinder(root, signal);
   wirePersonGraphInteractions(root, signal);
   wireSynchronicityControls(root, signal);
   wireStudyAndShareControls(root, signal);
+  wireEventAnchorSpy(root, signal);
+  wireDirectoryPersonPickers(root, people, signal);
   return () => controller.abort();
 }
 
+/** 事件页锚点导航：aria-current 跟随滚动位置，不再静态钉在首项。 */
+function wireEventAnchorSpy(root: HTMLElement, signal: AbortSignal): void {
+  const anchors = Array.from(root.querySelectorAll<HTMLAnchorElement>('a.lt-event-anchor'));
+  if (anchors.length === 0) return;
+  const pairs = anchors
+    .map((anchor) => ({ anchor, target: document.getElementById(decodeURIComponent(anchor.hash.slice(1))) }))
+    .filter((pair): pair is { anchor: HTMLAnchorElement; target: HTMLElement } => pair.target !== null);
+  if (pairs.length === 0) return;
+  const mobileLabel = root.querySelector<HTMLElement>('.lt-event-mobile-nav summary strong');
+  let frame = 0;
+  const update = (): void => {
+    frame = 0;
+    let current: (typeof pairs)[number] | null = null;
+    for (const pair of pairs) {
+      if (pair.target.getBoundingClientRect().top <= 120) current = pair;
+    }
+    const last = pairs[pairs.length - 1];
+    const reachedEnd = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4;
+    const active = reachedEnd ? last : (current ?? pairs[0]);
+    pairs.forEach((pair) => {
+      if (pair.target === active.target) pair.anchor.setAttribute('aria-current', 'location');
+      else pair.anchor.removeAttribute('aria-current');
+    });
+    if (mobileLabel) mobileLabel.textContent = active.anchor.textContent;
+  };
+  const onScroll = (): void => {
+    if (frame) return;
+    frame = requestAnimationFrame(update);
+  };
+  window.addEventListener('scroll', onScroll, { passive: true, signal });
+  window.addEventListener('resize', onScroll, { signal });
+  signal.addEventListener('abort', () => cancelAnimationFrame(frame), { once: true });
+  update();
+}
+
 function wirePersonGraphInteractions(root: HTMLElement, signal: AbortSignal): void {
-  // 1. 分类过滤切换
-  root.addEventListener(
-    'click',
-    (event) => {
-      const filterBtn = (event.target as HTMLElement).closest<HTMLButtonElement>('[data-graph-filter]');
-      if (!filterBtn) return;
-      event.preventDefault();
-      event.stopPropagation();
-      const filterType = filterBtn.dataset.graphFilter ?? 'all';
-      const wrapper = filterBtn.closest('.lt-local-relation-graph-wrapper');
-      if (!wrapper) return;
-
-      wrapper.querySelectorAll<HTMLButtonElement>('[data-graph-filter]').forEach((b) => {
-        b.classList.toggle('is-active', b === filterBtn);
-      });
-
-      const edges = wrapper.querySelectorAll<SVGGElement>('.lt-local-graph-edge');
-      const nodes = wrapper.querySelectorAll<SVGGElement>('.lt-local-graph-node');
-
-      if (filterType === 'all') {
-        edges.forEach((e) => e.classList.remove('is-hidden'));
-        nodes.forEach((n) => n.classList.remove('is-hidden'));
-      } else {
-        const visibleNodeIds = new Set<string>();
-        edges.forEach((e) => {
-          const match = e.dataset.edgeType === filterType;
-          e.classList.toggle('is-hidden', !match);
-          if (match) {
-            if (e.dataset.source) visibleNodeIds.add(e.dataset.source);
-            if (e.dataset.target) visibleNodeIds.add(e.dataset.target);
-          }
-        });
-        nodes.forEach((n) => {
-          const id = n.dataset.nodeId;
-          const isCenter = n.classList.contains('is-center');
-          const visible = isCenter || (id ? visibleNodeIds.has(id) : false);
-          n.classList.toggle('is-hidden', !visible);
-        });
-      }
-    },
-    { signal },
-  );
-
-  // 2. 展开大图/恢复视窗
-  root.addEventListener(
-    'click',
-    (event) => {
-      const expandBtn = (event.target as HTMLElement).closest<HTMLButtonElement>('[data-graph-action="expand-modal"]');
-      if (!expandBtn) return;
-      event.preventDefault();
-      event.stopPropagation();
-      const wrapper = expandBtn.closest('.lt-local-relation-graph-wrapper');
-      if (!wrapper) return;
-      const isExpanded = wrapper.classList.toggle('is-expanded-view');
-      expandBtn.textContent = isExpanded ? '✕ 恢复视窗' : '⛶ 展开大图';
-      expandBtn.setAttribute('title', isExpanded ? '退出大图模式' : '全屏查看图谱');
-    },
-    { signal },
-  );
-
-  // 3. 类似 Obsidian 的节点物理拖拽互动 (Drag & Tension)
   let activeNode: SVGGElement | null = null;
   let activeSvg: SVGSVGElement | null = null;
+  let activePointer: number | null = null;
+  let dragging = false;
   let startPointer = { x: 0, y: 0 };
   let startCenter = { x: 0, y: 0 };
-  let nodeId = '';
-  let relatedEdges: Array<{ line: SVGLineElement; isSource: boolean }> = [];
+  let relatedEdges: Array<{
+    line: SVGLineElement;
+    source: SVGCircleElement;
+    target: SVGCircleElement;
+    offset: number;
+  }> = [];
 
   root.addEventListener(
     'pointerdown',
     (event) => {
+      if (event.button !== 0 || !event.isPrimary) return;
       const nodeEl = (event.target as HTMLElement).closest<SVGGElement>('.lt-local-graph-node');
       if (!nodeEl) return;
       const svg = nodeEl.closest<SVGSVGElement>('svg.lt-local-graph-svg');
-      if (!svg) return;
+      if (!svg || svg.hasAttribute('data-relation-viewport')) return;
 
       const circle = nodeEl.querySelector('circle.lt-graph-node-circle');
       if (!circle) return;
 
       activeNode = nodeEl;
       activeSvg = svg;
-      nodeId = nodeEl.dataset.nodeId ?? '';
-      activeNode.classList.add('is-dragging');
+      const nodeId = nodeEl.dataset.nodeId;
+      activePointer = event.pointerId;
+      dragging = false;
 
       const cx = parseFloat(circle.getAttribute('cx') || '0');
       const cy = parseFloat(circle.getAttribute('cy') || '0');
@@ -216,14 +177,16 @@ function wirePersonGraphInteractions(root: HTMLElement, signal: AbortSignal): vo
       svg.querySelectorAll<SVGGElement>('.lt-local-graph-edge').forEach((edge) => {
         const line = edge.querySelector('line');
         if (!line) return;
-        if (edge.dataset.source === nodeId) {
-          relatedEdges.push({ line, isSource: true });
-        } else if (edge.dataset.target === nodeId) {
-          relatedEdges.push({ line, isSource: false });
-        }
+        if (edge.dataset.source !== nodeId && edge.dataset.target !== nodeId) return;
+        const circleFor = (id: string) =>
+          svg.querySelector<SVGCircleElement>(`[data-node-id="${CSS.escape(id)}"] .lt-graph-node-circle`)!;
+        relatedEdges.push({
+          line,
+          source: circleFor(edge.dataset.source!),
+          target: circleFor(edge.dataset.target!),
+          offset: Number(edge.dataset.edgeOffset ?? 0),
+        });
       });
-
-      nodeEl.setPointerCapture(event.pointerId);
     },
     { signal },
   );
@@ -231,17 +194,22 @@ function wirePersonGraphInteractions(root: HTMLElement, signal: AbortSignal): vo
   root.addEventListener(
     'pointermove',
     (event) => {
-      if (!activeNode || !activeSvg) return;
-
-      const rect = activeSvg.getBoundingClientRect();
-      const scaleX = 760 / (rect.width || 760);
-      const scaleY = 480 / (rect.height || 480);
-
-      const dx = (event.clientX - startPointer.x) * scaleX;
-      const dy = (event.clientY - startPointer.y) * scaleY;
-
-      const newX = Math.max(20, Math.min(740, startCenter.x + dx));
-      const newY = Math.max(20, Math.min(460, startCenter.y + dy));
+      if (!activeNode || !activeSvg || event.pointerId !== activePointer) return;
+      const deltaX = event.clientX - startPointer.x;
+      const deltaY = event.clientY - startPointer.y;
+      if (!dragging) {
+        if (Math.hypot(deltaX, deltaY) < 5) return;
+        dragging = true;
+        activeNode.setPointerCapture(event.pointerId);
+        activeNode.classList.add('is-dragging');
+      }
+      const transform = activeSvg.getScreenCTM();
+      if (!transform) return;
+      const { x: dx, y: dy } = new DOMPoint(deltaX, deltaY, 0, 0).matrixTransform(transform.inverse());
+      const bounds = activeSvg.viewBox.baseVal;
+      const radius = activeNode.querySelector<SVGCircleElement>('circle.lt-graph-node-circle')!.r.baseVal.value;
+      const newX = Math.max(bounds.x + radius, Math.min(bounds.x + bounds.width - radius, startCenter.x + dx));
+      const newY = Math.max(bounds.y + radius, Math.min(bounds.y + bounds.height - radius - 18, startCenter.y + dy));
 
       activeNode.querySelectorAll('circle').forEach((c) => {
         c.setAttribute('cx', newX.toFixed(1));
@@ -256,27 +224,30 @@ function wirePersonGraphInteractions(root: HTMLElement, signal: AbortSignal): vo
       const nameText = activeNode.querySelector('text.lt-graph-node-name');
       if (nameText) {
         nameText.setAttribute('x', newX.toFixed(1));
-        const radius = parseFloat(activeNode.querySelector('circle.lt-graph-node-circle')?.getAttribute('r') || '20');
         nameText.setAttribute('y', (newY + radius + 14).toFixed(1));
       }
 
-      relatedEdges.forEach(({ line, isSource }) => {
-        if (isSource) {
-          line.setAttribute('x1', newX.toFixed(1));
-          line.setAttribute('y1', newY.toFixed(1));
-        } else {
-          line.setAttribute('x2', newX.toFixed(1));
-          line.setAttribute('y2', newY.toFixed(1));
-        }
+      relatedEdges.forEach(({ line, source, target, offset }) => {
+        const geometry = (circle: SVGCircleElement) => ({
+          x: circle.cx.baseVal.value,
+          y: circle.cy.baseVal.value,
+          radius: circle.r.baseVal.value,
+        });
+        const [x1, y1, x2, y2] = graphEdgeEndpoints(geometry(source), geometry(target), offset);
+        line.setAttribute('x1', x1.toFixed(1));
+        line.setAttribute('y1', y1.toFixed(1));
+        line.setAttribute('x2', x2.toFixed(1));
+        line.setAttribute('y2', y2.toFixed(1));
       });
     },
     { signal },
   );
 
-  const endDrag = () => {
-    if (activeNode) {
+  const endDrag = (event: PointerEvent) => {
+    if (activeNode && event.pointerId === activePointer) {
       activeNode.classList.remove('is-dragging');
       activeNode = null;
+      activePointer = null;
       activeSvg = null;
       relatedEdges = [];
     }
@@ -284,27 +255,18 @@ function wirePersonGraphInteractions(root: HTMLElement, signal: AbortSignal): vo
 
   root.addEventListener('pointerup', endDrag, { signal });
   root.addEventListener('pointercancel', endDrag, { signal });
+  root.addEventListener(
+    'lostpointercapture',
+    (event) => {
+      if (event.target === activeNode) endDrag(event);
+    },
+    { signal },
+  );
 }
 
 function readCurrentCompareIds(root: HTMLElement): string[] {
-  const fromQuery = new URLSearchParams(location.search)
-    .getAll('people')
-    .flatMap((value) => value.split(','))
-    .map((value) => value.trim())
-    .filter(Boolean);
-  if (location.pathname === '/compare' || fromQuery.length > 0) {
-    return [...new Set(fromQuery)];
-  }
-  const picker = root.querySelector<HTMLElement>('[data-compare-picker]');
-  const attr = picker?.dataset.compareCurrent ?? '';
-  return [
-    ...new Set(
-      attr
-        .split(',')
-        .map((value) => value.trim())
-        .filter(Boolean),
-    ),
-  ];
+  const selected = root.querySelector<HTMLElement>('[data-compare-picker]')?.dataset.compareCurrent;
+  return selected ? selected.split(',') : [];
 }
 
 function filterCompareCandidates(
@@ -325,7 +287,13 @@ function filterCompareCandidates(
       score: searchScore(
         needle,
         [person.name, person.display, ...(person.aliases ?? [])],
-        [person.title ?? '', ...(person.tags ?? [])],
+        [
+          person.id,
+          person.id.replaceAll('-', ''),
+          person.id.replaceAll('-', ' '),
+          person.title ?? '',
+          ...(person.tags ?? []),
+        ],
       ),
     }))
     .filter((entry) => entry.score >= 0)
@@ -349,7 +317,23 @@ function compareUrlWith(ids: readonly string[]): string {
   return unique.length > 0 ? `/compare?people=${unique.map((id) => encodeURIComponent(id)).join(',')}` : '/compare';
 }
 
+let compareFocusDestination = '';
+
+function updateComparePeople(ids: readonly string[]): void {
+  const url = compareUrlWith(ids);
+  compareFocusDestination = url;
+  openSiteUrl(url);
+}
+
 function wireSynchronicityControls(root: HTMLElement, signal: AbortSignal): void {
+  if (compareFocusDestination === location.pathname + location.search) {
+    const focusTarget =
+      root.querySelector<HTMLElement>('[data-compare-input]:not(:disabled)') ??
+      root.querySelector<HTMLElement>('[data-study-save-compare]');
+    focusTarget?.focus({ preventScroll: true });
+  }
+  compareFocusDestination = '';
+
   root.addEventListener(
     'submit',
     async (event) => {
@@ -420,7 +404,6 @@ function wireSynchronicityControls(root: HTMLElement, signal: AbortSignal): void
         }
         const items = candidates.map((person) => {
           const li = document.createElement('li');
-          li.setAttribute('role', 'option');
           const btn = document.createElement('button');
           btn.type = 'button';
           btn.className = 'lt-compare-suggestion-btn';
@@ -453,17 +436,42 @@ function wireSynchronicityControls(root: HTMLElement, signal: AbortSignal): void
   );
 
   root.addEventListener(
+    'keydown',
+    (event) => {
+      const input = (event.target as HTMLElement).closest<HTMLInputElement>('[data-compare-input]');
+      if (input && event.key === 'ArrowDown') {
+        const first = input.closest('[data-compare-picker]')?.querySelector<HTMLButtonElement>('[data-compare-add]');
+        if (first) {
+          event.preventDefault();
+          first.focus();
+        }
+        return;
+      }
+      const btn = (event.target as HTMLElement).closest<HTMLButtonElement>('[data-compare-add]');
+      if (!btn) return;
+      const picker = btn.closest('[data-compare-picker]');
+      const buttons = [...(picker?.querySelectorAll<HTMLButtonElement>('[data-compare-add]') ?? [])];
+      const index = buttons.indexOf(btn);
+      if (event.key === 'ArrowDown' && index < buttons.length - 1) {
+        event.preventDefault();
+        buttons[index + 1].focus();
+      } else if (event.key === 'ArrowUp') {
+        event.preventDefault();
+        if (index > 0) buttons[index - 1].focus();
+        else picker?.querySelector<HTMLInputElement>('[data-compare-input]')?.focus();
+      } else if (event.key === 'Escape') {
+        picker?.querySelector<HTMLInputElement>('[data-compare-input]')?.focus();
+      }
+    },
+    { signal },
+  );
+
+  root.addEventListener(
     'submit',
     async (event) => {
       const picker = (event.target as HTMLElement).closest<HTMLFormElement>('[data-compare-picker]');
       if (!picker) return;
       event.preventDefault();
-      const firstAdd = picker.querySelector<HTMLButtonElement>('[data-compare-add]');
-      if (firstAdd?.dataset.compareAdd) {
-        const nextIds = [...readCurrentCompareIds(root), firstAdd.dataset.compareAdd];
-        openSiteUrl(compareUrlWith(nextIds));
-        return;
-      }
       const input = picker.querySelector<HTMLInputElement>('[data-compare-input]');
       const status = picker.querySelector<HTMLElement>('[data-compare-status]');
       const query = input?.value.trim() ?? '';
@@ -473,11 +481,11 @@ function wireSynchronicityControls(root: HTMLElement, signal: AbortSignal): void
       }
       try {
         const library = await loadSiteLibrary(['people']);
-        if (signal.aborted) return;
+        if (signal.aborted || input?.value.trim() !== query) return;
         const exclude = new Set(readCurrentCompareIds(root));
         const candidates = filterCompareCandidates(query, library.people, exclude);
         if (candidates.length > 0) {
-          openSiteUrl(compareUrlWith([...exclude, candidates[0].id]));
+          updateComparePeople([...exclude, candidates[0].id]);
         } else if (status) {
           status.textContent = `未找到匹配「${query}」的未选人物。`;
         }
@@ -497,7 +505,7 @@ function wireSynchronicityControls(root: HTMLElement, signal: AbortSignal): void
       if (addBtn?.dataset.compareAdd) {
         event.preventDefault();
         const nextIds = [...readCurrentCompareIds(root), addBtn.dataset.compareAdd];
-        openSiteUrl(compareUrlWith(nextIds));
+        updateComparePeople(nextIds);
         return;
       }
 
@@ -506,7 +514,7 @@ function wireSynchronicityControls(root: HTMLElement, signal: AbortSignal): void
         event.preventDefault();
         const removeId = removeBtn.dataset.compareRemove;
         const nextIds = readCurrentCompareIds(root).filter((id) => id !== removeId);
-        openSiteUrl(compareUrlWith(nextIds));
+        updateComparePeople(nextIds);
         return;
       }
 

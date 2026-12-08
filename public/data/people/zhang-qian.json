@@ -139,7 +139,19 @@
           "part": "卷123·大宛列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "卫青",
+            "personId": "wei-qing"
+          },
+          {
+            "text": "李广",
+            "personId": "li-guang"
+          }
+        ]
+      }
     },
     {
       "id": "shi-wusun",
@@ -183,5 +195,24 @@
       "part": "卷061·张骞李广利传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "卫青",
+      "personId": "wei-qing"
+    },
+    {
+      "text": "李广",
+      "personId": "li-guang"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "汉中",
+        "kind": "place",
+        "id": "hanzhong"
+      }
+    ]
+  }
 }

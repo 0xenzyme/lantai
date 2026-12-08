@@ -116,7 +116,19 @@
           "part": "僖公二十四年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "晋文公",
+            "personId": "ji-chonger"
+          },
+          {
+            "text": "郤芮",
+            "personId": "xi-rui"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -140,5 +152,28 @@
       "part": "晉紀",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "郤芮",
+      "personId": "xi-rui"
+    },
+    {
+      "text": "晋惠公",
+      "personId": "jin-huigong"
+    },
+    {
+      "text": "晋文公",
+      "personId": "ji-chonger"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "韩原之战",
+        "kind": "event",
+        "id": "hanyuan-zhizhan"
+      }
+    ]
+  }
 }

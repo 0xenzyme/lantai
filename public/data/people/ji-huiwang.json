@@ -145,7 +145,23 @@
           "part": "卷004",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "田单",
+            "personId": "tian-dan"
+          },
+          {
+            "text": "乐毅",
+            "personId": "yue-yi"
+          },
+          {
+            "text": "骑劫",
+            "personId": "qi-jie"
+          }
+        ]
+      }
     },
     {
       "id": "jihui-jimo",
@@ -164,7 +180,19 @@
           "part": "卷004",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "田单",
+            "personId": "tian-dan"
+          },
+          {
+            "text": "骑劫",
+            "personId": "qi-jie"
+          }
+        ]
+      }
     },
     {
       "id": "jihui-shuyueyi",
@@ -184,7 +212,19 @@
           "part": "卷004",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "骑劫",
+            "personId": "qi-jie"
+          },
+          {
+            "text": "乐毅",
+            "personId": "yue-yi"
+          }
+        ]
+      }
     },
     {
       "id": "jihui-fayan",
@@ -203,7 +243,15 @@
           "part": "燕召公世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "武成王",
+            "personId": "yan-wuchengwang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -227,5 +275,36 @@
       "part": "卷005",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "燕昭王",
+      "personId": "ji-zhi"
+    },
+    {
+      "text": "乐毅",
+      "personId": "yue-yi"
+    },
+    {
+      "text": "田单",
+      "personId": "tian-dan"
+    },
+    {
+      "text": "骑劫",
+      "personId": "qi-jie"
+    },
+    {
+      "text": "武成王",
+      "personId": "yan-wuchengwang"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "临淄",
+        "kind": "place",
+        "id": "linzi"
+      }
+    ]
+  }
 }

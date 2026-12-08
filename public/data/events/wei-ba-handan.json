@@ -57,6 +57,37 @@
       "kind": "classic"
     }
   ],
+  "proseLinks": {
+    "desc": [
+      {
+        "text": "庞涓",
+        "personId": "pang-juan"
+      },
+      {
+        "text": "桂陵之战",
+        "kind": "event",
+        "id": "guiling-zhizhan"
+      },
+      {
+        "text": "邯郸",
+        "kind": "place",
+        "id": "handan",
+        "occurrence": 1
+      }
+    ],
+    "result": [
+      {
+        "text": "邯郸",
+        "kind": "place",
+        "id": "handan"
+      },
+      {
+        "text": "桂陵之战",
+        "kind": "event",
+        "id": "guiling-zhizhan"
+      }
+    ]
+  },
   "contractVersion": 1,
   "children": [],
   "components": [],

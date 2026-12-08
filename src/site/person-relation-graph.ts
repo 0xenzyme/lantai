@@ -40,6 +40,27 @@ export interface LocalGraphEdge {
   notes: string[];
 }
 
+export function graphEdgeEndpoints(
+  source: Pick<LocalGraphNode, 'x' | 'y' | 'radius'>,
+  target: Pick<LocalGraphNode, 'x' | 'y' | 'radius'>,
+  offset = 0,
+): [number, number, number, number] {
+  const dx = target.x - source.x;
+  const dy = target.y - source.y;
+  const length = Math.hypot(dx, dy) || 1;
+  const ux = dx / length;
+  const uy = dy / length;
+  // 平移后的直线与两端圆周分别相交，箭头仍停在目标圆外。
+  const start = Math.sqrt((source.radius + 1) ** 2 - offset ** 2);
+  const end = Math.sqrt((target.radius + 5) ** 2 - offset ** 2);
+  return [
+    source.x - uy * offset + ux * start,
+    source.y + ux * offset + uy * start,
+    target.x - uy * offset - ux * end,
+    target.y + ux * offset - uy * end,
+  ];
+}
+
 /**
  * 局部力导向物理模拟 (Force Simulation)。
  * 支持单圈紧凑模式与高密度内外同心圆轨道模式 (Tiered Orbit Layout)。
@@ -296,6 +317,14 @@ export function renderPersonLocalGraph(person: PersonDetail, library: SiteLibrar
   const { nodes, edges } = extractLocalGraph(person, library);
   const nodeMap = new Map<string, LocalGraphNode>(nodes.map((n) => [n.id, n]));
 
+  // 按实际节点与姓名收紧画框，让稀疏图也能读清；姓名居中排在节点下方。
+  const labelHalfWidth = (node: LocalGraphNode) => Math.max(node.radius, node.display.length * 7);
+  const left = Math.floor(Math.min(...nodes.map((node) => node.x - labelHalfWidth(node))) - 14);
+  const right = Math.ceil(Math.max(...nodes.map((node) => node.x + labelHalfWidth(node))) + 14);
+  const top = Math.floor(Math.min(...nodes.map((node) => node.y - node.radius)) - 14);
+  const bottom = Math.ceil(Math.max(...nodes.map((node) => node.y + node.radius + 18)) + 14);
+  const viewBox = `${left} ${top} ${right - left} ${bottom - top}`;
+
   // 定义各种关系对应的箭头 marker
   const markers = Object.entries(RELATION_COLORS)
     .map(
@@ -306,19 +335,24 @@ export function renderPersonLocalGraph(person: PersonDetail, library: SiteLibrar
 
   // 统计各类型数量
   const typeCounts = new Map<string, number>();
+  const edgesByPerson = new Map<string, LocalGraphEdge[]>();
   for (const edge of edges) {
     typeCounts.set(edge.type, (typeCounts.get(edge.type) ?? 0) + 1);
+    const otherId = edge.source === person.id ? edge.target : edge.source;
+    const pair = edgesByPerson.get(otherId) ?? [];
+    pair.push(edge);
+    edgesByPerson.set(otherId, pair);
   }
 
   // 渲染分类筛选药丸 (Filter Pills)
   let filterPills = '';
   if (typeCounts.size > 1) {
     const pills = [
-      `<button type="button" class="lt-graph-filter-pill is-active" data-graph-filter="all">全部 <span class="lt-pill-count">${edges.length}</span></button>`,
+      `<button type="button" class="lt-graph-filter-pill is-active" data-graph-filter="all" aria-pressed="true">全部 <span class="lt-pill-count">${edges.length}</span></button>`,
       ...Array.from(typeCounts.entries()).map(([type, count]) => {
         const color = RELATION_COLORS[type]?.stroke ?? '#5e4b8b';
         const label = RELATION_TYPE_NAMES[type] ?? type;
-        return `<button type="button" class="lt-graph-filter-pill" data-graph-filter="${escapeHtml(type)}"><span class="lt-pill-dot" style="background-color: ${color}"></span>${escapeHtml(label)} <span class="lt-pill-count">${count}</span></button>`;
+        return `<button type="button" class="lt-graph-filter-pill" data-graph-filter="${escapeHtml(type)}" aria-pressed="false"><span class="lt-pill-dot" style="background-color: ${color}"></span>${escapeHtml(label)} <span class="lt-pill-count">${count}</span></button>`;
       }),
     ];
     filterPills = `<div class="lt-graph-filters" role="group" aria-label="关系分类筛选">${pills.join('')}</div>`;
@@ -331,20 +365,19 @@ export function renderPersonLocalGraph(person: PersonDetail, library: SiteLibrar
       const target = nodeMap.get(edge.target);
       if (!source || !target) return '';
 
-      const dx = target.x - source.x;
-      const dy = target.y - source.y;
-      const len = Math.hypot(dx, dy) || 1;
-      const x1 = source.x + (dx / len) * (source.radius + 1);
-      const y1 = source.y + (dy / len) * (source.radius + 1);
-      const x2 = target.x - (dx / len) * (target.radius + 5);
-      const y2 = target.y - (dy / len) * (target.radius + 5);
+      const outward = source.isCenter;
+      const pair = edgesByPerson.get(outward ? target.id : source.id)!;
+      const span = Math.min((pair.length - 1) * 9, 1.5 * Math.min(source.radius, target.radius));
+      const lane = pair.length > 1 ? pair.indexOf(edge) / (pair.length - 1) - 0.5 : 0;
+      const offset = span * lane * (outward ? 1 : -1);
+      const [x1, y1, x2, y2] = graphEdgeEndpoints(source, target, offset);
 
       const color = RELATION_COLORS[edge.type]?.stroke ?? '#5e4b8b';
       const marker = edge.directed ? ` marker-end="url(#local-graph-arrow-${edge.type})"` : '';
       const typeLabel = RELATION_TYPE_NAMES[edge.type] ?? edge.type;
       const noteText = edge.notes.filter(Boolean).join('；');
 
-      return `<g class="lt-local-graph-edge" data-source="${escapeHtml(edge.source)}" data-target="${escapeHtml(edge.target)}" data-edge-type="${escapeHtml(edge.type)}"><line x1="${x1.toFixed(1)}" y1="${y1.toFixed(1)}" x2="${x2.toFixed(1)}" y2="${y2.toFixed(1)}" stroke="${color}" stroke-width="2" stroke-linecap="round"${marker}></line><title>${escapeHtml(typeLabel)}：${escapeHtml(noteText)}</title></g>`;
+      return `<g class="lt-local-graph-edge" data-source="${escapeHtml(edge.source)}" data-target="${escapeHtml(edge.target)}" data-edge-type="${escapeHtml(edge.type)}" data-edge-offset="${offset}"><line x1="${x1.toFixed(1)}" y1="${y1.toFixed(1)}" x2="${x2.toFixed(1)}" y2="${y2.toFixed(1)}" stroke="${color}" stroke-width="2" stroke-linecap="round"${marker}></line><title>${escapeHtml(typeLabel)}：${escapeHtml(noteText)}</title></g>`;
     })
     .join('');
 
@@ -355,18 +388,18 @@ export function renderPersonLocalGraph(person: PersonDetail, library: SiteLibrar
       const { x, y, radius, isCenter, display, id, types } = node;
       const initial = display.slice(0, 1);
       const circleClass = isCenter ? 'lt-graph-node-circle is-center' : 'lt-graph-node-circle';
-      const initialSize = isCenter ? (isDense ? '17px' : '18px') : isDense ? '13px' : '15px';
-      const nameSize = isCenter ? '14px' : isDense ? '12px' : '13px';
+      const initialSize = isCenter ? (isDense ? 17 : 18) : isDense ? 13 : 15;
+      const nameSize = isCenter ? 14 : isDense ? 12 : 13;
 
-      const nodeContent = `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${radius}" class="${circleClass}"></circle>${isCenter ? `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${radius + 4}" class="lt-graph-node-halo"></circle>` : ''}<text x="${x.toFixed(1)}" y="${(y + (isCenter ? 6 : 5)).toFixed(1)}" class="lt-graph-node-initial" style="font-size:${initialSize}" text-anchor="middle">${escapeHtml(initial)}</text><text x="${x.toFixed(1)}" y="${(y + radius + 14).toFixed(1)}" class="lt-graph-node-name" style="font-size:${nameSize}" text-anchor="middle">${escapeHtml(display)}</text>`;
+      const nodeContent = `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${radius}" class="${circleClass}"></circle>${isCenter ? `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${radius + 4}" class="lt-graph-node-halo"></circle>` : ''}<text x="${x.toFixed(1)}" y="${(y + (isCenter ? 6 : 5)).toFixed(1)}" class="lt-graph-node-initial" font-size="${initialSize}" text-anchor="middle">${escapeHtml(initial)}</text><text x="${x.toFixed(1)}" y="${(y + radius + 14).toFixed(1)}" class="lt-graph-node-name" font-size="${nameSize}" text-anchor="middle">${escapeHtml(display)}</text>`;
 
       const typesAttr = types.join(' ');
       if (isCenter) {
-        return `<g class="lt-local-graph-node is-center" data-node-id="${escapeHtml(id)}" data-node-types="${escapeHtml(typesAttr)}">${nodeContent}</g>`;
+        return `<g class="lt-local-graph-node is-center" data-center-name="${escapeHtml(person.name)}" data-node-id="${escapeHtml(id)}" data-node-types="${escapeHtml(typesAttr)}">${nodeContent}</g>`;
       }
-      return `<g class="lt-local-graph-node" data-node-id="${escapeHtml(id)}" data-node-types="${escapeHtml(typesAttr)}"><a href="/people/${encodeURIComponent(id)}" data-site-link title="${escapeHtml(display)}">${nodeContent}</a></g>`;
+      return `<g class="lt-local-graph-node" data-node-id="${escapeHtml(id)}" data-node-types="${escapeHtml(typesAttr)}" style="--lt-label-lift:${-2 * radius - 20}px"><a href="/people/${encodeURIComponent(id)}" data-entity-kind="person" data-entity-id="${escapeHtml(id)}" aria-label="${escapeHtml(display)}">${nodeContent}</a></g>`;
     })
     .join('');
 
-  return `<div class="lt-local-relation-graph-wrapper"><div class="lt-local-graph-header"><div class="lt-graph-header-top"><span class="lt-graph-stat">包含 <strong>${nodes.length - 1}</strong> 位直接关联人物，<strong>${edges.length}</strong> 条叙事连线</span><button type="button" class="lt-btn-expand-graph" data-graph-action="expand-modal" title="全屏查看图谱">⛶ 展开大图</button></div>${filterPills}</div><div class="lt-local-graph-svg-box"><svg viewBox="0 0 760 480" class="lt-local-graph-svg" role="img" aria-label="${escapeHtml(person.display)}的人物关系图谱"><defs>${markers}</defs><g class="lt-local-graph-content"><g class="lt-edges-group">${renderedEdges}</g><g class="lt-nodes-group">${renderedNodes}</g></g></svg></div><p class="lt-graph-hint">💡 鼠标按住节点可拖拽拉扯，悬停连线可查看叙事，点击可穿梭进入其列传。</p></div>`;
+  return `<div class="lt-local-relation-graph-wrapper"><div class="lt-local-graph-header"><div class="lt-graph-header-top"><span class="lt-graph-stat"><strong>${nodes.length - 1}</strong> 位关联人物 · <strong>${edges.length}</strong> 条关系</span><button type="button" class="lt-btn-expand-graph" data-graph-action="expand-modal" aria-haspopup="dialog"><svg class="lt-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M15 3h6v6"/><path d="M9 21H3v-6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/></svg><span>展开大图</span></button></div>${filterPills}</div><div class="lt-local-graph-svg-box"><svg viewBox="${viewBox}" class="lt-local-graph-svg" role="group" aria-label="${escapeHtml(person.display)}的人物关系图谱"><defs>${markers}</defs><g class="lt-local-graph-content"><g class="lt-edges-group">${renderedEdges}</g><g class="lt-nodes-group">${renderedNodes}</g></g></svg></div><p class="lt-graph-hint">点人物读列传，拖动可调整位置。</p></div>`;
 }

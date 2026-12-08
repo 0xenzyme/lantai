@@ -205,6 +205,16 @@ test('Wave 5 我的书房、本地持久化、降级处理与 4 类分享卡端�
     assert.equal(await page.locator('[data-study-filter="person"]').getAttribute('aria-pressed'), 'true');
     assert.match(await bookmarkList.innerText(), /苏轼/);
     assert.doesNotMatch(await bookmarkList.innerText(), /长安/);
+    assert.equal(await page.locator('[data-study-bookmark-count]').innerText(), '当前 1 条，共 3 条');
+    await bookmarkList.getByRole('link', { name: '苏轼' }).click();
+    await ready(page, '.lt-person-page');
+    await page.goBack();
+    await ready(page, '[data-study-page]');
+    assert.equal(await page.locator('[data-study-filter="person"]').getAttribute('aria-pressed'), 'true');
+    assert.equal(
+      await bookmarkList.getByRole('link', { name: '苏轼' }).evaluate((el) => el === document.activeElement),
+      true,
+    );
 
     await page.locator('[data-study-filter="place"]').click();
     assert.match(await bookmarkList.innerText(), /长安/);

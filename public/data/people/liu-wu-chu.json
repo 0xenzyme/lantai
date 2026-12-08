@@ -226,7 +226,15 @@
           "part": "卷050·楚元王世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "吴王濞",
+            "personId": "liu-pi"
+          }
+        ]
+      }
     },
     {
       "id": "ying-wu-qi-bing",
@@ -246,7 +254,15 @@
           "part": "卷106·吴王濞列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "晁错",
+            "personId": "chao-cuo"
+          }
+        ]
+      }
     },
     {
       "id": "chang-yi-bai-wang",
@@ -271,7 +287,15 @@
           "part": "卷058·梁孝王世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "周亚夫",
+            "personId": "zhou-yafu"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -305,5 +329,28 @@
       "part": "卷106·吴王濞列传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "吴王濞",
+      "personId": "liu-pi"
+    },
+    {
+      "text": "晁错",
+      "personId": "chao-cuo"
+    },
+    {
+      "text": "周亚夫",
+      "personId": "zhou-yafu"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "西汉",
+        "kind": "era",
+        "id": "western-han"
+      }
+    ]
+  }
 }

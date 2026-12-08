@@ -90,7 +90,15 @@
           "part": "卷009·高帝元年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "樊哙",
+            "personId": "fan-kuai"
+          }
+        ]
+      }
     },
     {
       "id": "yingyang-qingdai",
@@ -111,7 +119,16 @@
           "part": "卷001·高帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "荥阳",
+            "kind": "place",
+            "id": "xingyang"
+          }
+        ]
+      }
     },
     {
       "id": "yingyang-xunnan",
@@ -166,5 +183,33 @@
       "part": "卷010·高帝三年",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "刘邦",
+      "personId": "liu-bang"
+    },
+    {
+      "text": "项羽",
+      "personId": "xiang-yu"
+    },
+    {
+      "text": "樊哙",
+      "personId": "fan-kuai"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "荥阳",
+        "kind": "place",
+        "id": "xingyang"
+      },
+      {
+        "text": "唐朝",
+        "kind": "era",
+        "id": "tang"
+      }
+    ]
+  }
 }

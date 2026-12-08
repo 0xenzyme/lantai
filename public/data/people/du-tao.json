@@ -100,7 +100,21 @@
           "part": "卷100·杜弢传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "长沙",
+            "kind": "place",
+            "id": "changsha"
+          },
+          {
+            "text": "广州",
+            "kind": "place",
+            "id": "guangzhou"
+          }
+        ]
+      }
     },
     {
       "id": "yongjia-six-bai-wangcheng",
@@ -120,7 +134,19 @@
           "part": "卷100·杜弢传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王敦",
+            "personId": "wang-dun"
+          },
+          {
+            "text": "陶侃",
+            "personId": "tao-kan"
+          }
+        ]
+      }
     },
     {
       "id": "jianxing-three-shouxiang-fu-pan",
@@ -140,7 +166,19 @@
           "part": "卷100·杜弢传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王敦",
+            "personId": "wang-dun"
+          },
+          {
+            "text": "陶侃",
+            "personId": "tao-kan"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -154,5 +192,29 @@
       "part": "卷100·杜弢传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "王敦",
+      "personId": "wang-dun"
+    },
+    {
+      "text": "陶侃",
+      "personId": "tao-kan"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "成都",
+        "kind": "place",
+        "id": "chengdu"
+      },
+      {
+        "text": "广州",
+        "kind": "place",
+        "id": "guangzhou"
+      }
+    ]
+  }
 }

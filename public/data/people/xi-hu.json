@@ -76,7 +76,19 @@
           "part": "晉語四",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "赵衰",
+            "personId": "zhao-shuai"
+          },
+          {
+            "text": "晋文公",
+            "personId": "ji-chonger"
+          }
+        ]
+      }
     },
     {
       "id": "dies-before-chengpu",
@@ -129,5 +141,28 @@
       "part": "十二諸侯年表",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "晋文公",
+      "personId": "ji-chonger"
+    },
+    {
+      "text": "赵衰",
+      "personId": "zhao-shuai"
+    },
+    {
+      "text": "先轸",
+      "personId": "xian-zhen"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "城濮之战",
+        "kind": "event",
+        "id": "chengpu-zhizhan"
+      }
+    ]
+  }
 }

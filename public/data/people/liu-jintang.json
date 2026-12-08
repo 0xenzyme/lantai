@@ -132,7 +132,20 @@
           "part": "卷454·刘锦棠传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "董福祥",
+            "personId": "dong-fu-xiang"
+          },
+          {
+            "text": "吐鲁番",
+            "kind": "place",
+            "id": "turpan"
+          }
+        ]
+      }
     },
     {
       "id": "liu-jintang-xinjiang-xunfu",
@@ -155,5 +168,29 @@
       "part": "卷454·刘锦棠传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "刘松山",
+      "personId": "liu-songshan"
+    },
+    {
+      "text": "左宗棠",
+      "personId": "zuo-zongtang"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "吐鲁番",
+        "kind": "place",
+        "id": "turpan"
+      },
+      {
+        "text": "郡县制度",
+        "kind": "concept",
+        "id": "junxian-zhi"
+      }
+    ]
+  }
 }

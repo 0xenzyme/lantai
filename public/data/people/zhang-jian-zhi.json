@@ -184,7 +184,24 @@
           "part": "卷二百零七至二百零八",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "武则天",
+            "personId": "wu-zetian"
+          },
+          {
+            "text": "狄仁杰",
+            "personId": "di-ren-jie"
+          },
+          {
+            "text": "灵武",
+            "kind": "place",
+            "id": "lingwu"
+          }
+        ]
+      }
     },
     {
       "id": "shenlong-zhibian",
@@ -198,7 +215,31 @@
           "part": "张柬之传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "崔玄暐",
+            "personId": "cui-xuanwei"
+          },
+          {
+            "text": "敬晖",
+            "personId": "jing-hui"
+          },
+          {
+            "text": "桓彦范",
+            "personId": "huan-yanfan"
+          },
+          {
+            "text": "袁恕己",
+            "personId": "yuan-shuji"
+          },
+          {
+            "text": "武则天",
+            "personId": "wu-zetian"
+          }
+        ]
+      }
     },
     {
       "id": "wushi-gouxian",
@@ -213,7 +254,15 @@
           "part": "张柬之传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "武三思",
+            "personId": "wu-sansi"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -232,5 +281,58 @@
       "part": "卷二百零七至二百零八",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "武则天",
+      "personId": "wu-zetian"
+    },
+    {
+      "text": "狄仁杰",
+      "personId": "di-ren-jie"
+    },
+    {
+      "text": "桓彦范",
+      "personId": "huan-yanfan"
+    },
+    {
+      "text": "敬晖",
+      "personId": "jing-hui"
+    },
+    {
+      "text": "崔玄暐",
+      "personId": "cui-xuanwei"
+    },
+    {
+      "text": "袁恕己",
+      "personId": "yuan-shuji"
+    },
+    {
+      "text": "李显",
+      "personId": "li-xian"
+    },
+    {
+      "text": "武三思",
+      "personId": "wu-sansi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "襄阳",
+        "kind": "place",
+        "id": "xiangyang"
+      },
+      {
+        "text": "灵武",
+        "kind": "place",
+        "id": "lingwu"
+      },
+      {
+        "text": "神龙政变",
+        "kind": "event",
+        "id": "shenlong-zhibian"
+      }
+    ]
+  }
 }

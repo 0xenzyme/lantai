@@ -198,7 +198,21 @@
           "part": "卷四百四十四·列传第二百〇三·文苑六·陈师道传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "苏轼",
+            "personId": "su-shi"
+          },
+          {
+            "text": "徐州",
+            "kind": "place",
+            "id": "xuzhou",
+            "occurrence": 1
+          }
+        ]
+      }
     },
     {
       "id": "jiaoshou-yingzhou-ba-gui",
@@ -212,7 +226,15 @@
           "part": "卷四百四十四·列传第二百〇三·文苑六·陈师道传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "苏轼",
+            "personId": "su-shi"
+          }
+        ]
+      }
     },
     {
       "id": "zhengzi-hanji-zu",
@@ -227,7 +249,15 @@
           "part": "卷四百四十四·列传第二百〇三·文苑六·陈师道传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "赵挺之",
+            "personId": "zhao-tingzhi"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -246,5 +276,40 @@
       "part": "卷三百三十八·列传第九十七·苏轼传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "曾巩",
+      "personId": "zeng-gong"
+    },
+    {
+      "text": "苏轼",
+      "personId": "su-shi"
+    },
+    {
+      "text": "秦观",
+      "personId": "qin-guan"
+    },
+    {
+      "text": "章惇",
+      "personId": "zhang-dun"
+    },
+    {
+      "text": "黄庭坚",
+      "personId": "huang-tingjian"
+    },
+    {
+      "text": "赵挺之",
+      "personId": "zhao-tingzhi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "徐州",
+        "kind": "place",
+        "id": "xuzhou"
+      }
+    ]
+  }
 }

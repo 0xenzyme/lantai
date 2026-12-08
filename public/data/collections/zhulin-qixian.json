@@ -1,4 +1,103 @@
 {
+  "proseLinks": {
+    "body": [
+      {
+        "text": "阮籍",
+        "personId": "ruan-ji"
+      },
+      {
+        "text": "山涛",
+        "personId": "shan-tao"
+      },
+      {
+        "text": "向秀",
+        "personId": "xiang-xiu"
+      },
+      {
+        "text": "刘伶",
+        "personId": "liu-ling"
+      },
+      {
+        "text": "阮咸",
+        "personId": "ruan-xian"
+      },
+      {
+        "text": "王戎",
+        "personId": "wang-rong"
+      }
+    ],
+    "summary": [
+      {
+        "text": "山涛",
+        "personId": "shan-tao"
+      },
+      {
+        "text": "嵇康",
+        "personId": "ji-kang"
+      }
+    ],
+    "listBasis": [
+      {
+        "text": "高平陵之变",
+        "kind": "event",
+        "id": "gaopingling-zhibian"
+      }
+    ],
+    "member:ruan-ji": [
+      {
+        "text": "嵇康",
+        "personId": "ji-kang"
+      },
+      {
+        "text": "山涛",
+        "personId": "shan-tao"
+      }
+    ],
+    "member:ji-kang": [
+      {
+        "text": "山涛",
+        "personId": "shan-tao"
+      }
+    ],
+    "member:shan-tao": [
+      {
+        "text": "嵇康",
+        "personId": "ji-kang"
+      }
+    ],
+    "member:xiang-xiu": [
+      {
+        "text": "嵇康",
+        "personId": "ji-kang"
+      }
+    ],
+    "member:liu-ling": [
+      {
+        "text": "阮籍",
+        "personId": "ruan-ji"
+      },
+      {
+        "text": "嵇康",
+        "personId": "ji-kang"
+      }
+    ],
+    "member:wang-rong": [
+      {
+        "text": "阮籍",
+        "personId": "ruan-ji"
+      },
+      {
+        "text": "嵇康",
+        "personId": "ji-kang"
+      }
+    ],
+    "member:ruan-xian": [
+      {
+        "text": "阮籍",
+        "personId": "ruan-ji"
+      }
+    ]
+  },
   "id": "zhulin-qixian",
   "status": "published",
   "name": "竹林七贤",
@@ -141,7 +240,38 @@
         "luoyang",
         "xingyang"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "阮瑀",
+          "personId": "ruan-yu"
+        },
+        {
+          "text": "嵇康",
+          "personId": "ji-kang"
+        },
+        {
+          "text": "司马懿",
+          "personId": "sima-yi"
+        },
+        {
+          "text": "司马师",
+          "personId": "sima-shi"
+        },
+        {
+          "text": "司马昭",
+          "personId": "sima-zhao"
+        },
+        {
+          "text": "钟会",
+          "personId": "zhong-hui"
+        }
+      ],
+      "aliases": [
+        "阮籍",
+        "阮嗣宗",
+        "阮步兵"
+      ]
     },
     {
       "id": "ji-kang",
@@ -172,7 +302,35 @@
       "activePlaces": [
         "luoyang"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "阮籍",
+          "personId": "ruan-ji"
+        },
+        {
+          "text": "司马昭",
+          "personId": "sima-zhao"
+        },
+        {
+          "text": "钟会",
+          "personId": "zhong-hui"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "竹林七贤",
+            "kind": "collection",
+            "id": "zhulin-qixian"
+          }
+        ]
+      },
+      "aliases": [
+        "嵇康",
+        "嵇叔夜",
+        "嵇中散"
+      ]
     },
     {
       "id": "shan-tao",
@@ -204,7 +362,20 @@
         "yecheng",
         "luoyang"
       ],
-      "lane": ""
+      "lane": "",
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "邺城",
+            "kind": "place",
+            "id": "yecheng"
+          }
+        ]
+      },
+      "aliases": [
+        "山涛",
+        "山巨源"
+      ]
     },
     {
       "id": "xiang-xiu",
@@ -230,7 +401,20 @@
       "activePlaces": [
         "luoyang"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "山涛",
+          "personId": "shan-tao"
+        },
+        {
+          "text": "王戎",
+          "personId": "wang-rong"
+        }
+      ],
+      "aliases": [
+        "向子期"
+      ]
     },
     {
       "id": "liu-ling",
@@ -256,7 +440,29 @@
       "activePlaces": [
         "luoyang"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "山涛",
+          "personId": "shan-tao"
+        },
+        {
+          "text": "王戎",
+          "personId": "wang-rong"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "竹林七贤",
+            "kind": "collection",
+            "id": "zhulin-qixian"
+          }
+        ]
+      },
+      "aliases": [
+        "刘伯伦"
+      ]
     },
     {
       "id": "wang-rong",
@@ -288,7 +494,29 @@
         "yecheng",
         "luoyang"
       ],
-      "lane": ""
+      "lane": "",
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "竹林七贤",
+            "kind": "collection",
+            "id": "zhulin-qixian"
+          },
+          {
+            "text": "武昌",
+            "kind": "place",
+            "id": "wuchang"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      },
+      "aliases": [
+        "王戎"
+      ]
     },
     {
       "id": "ruan-xian",
@@ -315,7 +543,20 @@
       "activePlaces": [
         "luoyang"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "山涛",
+          "personId": "shan-tao"
+        },
+        {
+          "text": "荀勖",
+          "personId": "xun-xu"
+        }
+      ],
+      "aliases": [
+        "阮仲容"
+      ]
     }
   ],
   "resolvedRelations": [
@@ -391,7 +632,46 @@
           "part": "魏书·曹真传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "曹爽",
+            "personId": "cao-shuang"
+          },
+          {
+            "text": "司马懿",
+            "personId": "sima-yi"
+          },
+          {
+            "text": "郭太后",
+            "personId": "guo-hou-mingyuan"
+          },
+          {
+            "text": "何晏",
+            "personId": "he-yan"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ],
+        "result": [
+          {
+            "text": "司马懿",
+            "personId": "sima-yi"
+          },
+          {
+            "text": "曹爽",
+            "personId": "cao-shuang"
+          },
+          {
+            "text": "何晏",
+            "personId": "he-yan"
+          }
+        ]
+      }
     },
     {
       "id": "jin-jian-guo",
@@ -451,7 +731,41 @@
           "note": "十二月壬戌，天祿永終，歷數在晉。詔羣公卿士具儀設壇于南郊，使使者奉皇帝璽綬冊，禪位於晉嗣王，如漢魏故事",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "司马炎",
+            "personId": "sima-yan"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          },
+          {
+            "text": "西晋",
+            "kind": "era",
+            "id": "western-jin"
+          }
+        ],
+        "result": [
+          {
+            "text": "司马炎",
+            "personId": "sima-yan"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          },
+          {
+            "text": "西晋",
+            "kind": "era",
+            "id": "western-jin"
+          }
+        ]
+      }
     }
   ]
 }

@@ -200,7 +200,15 @@
           "part": "谢迁传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李东阳",
+            "personId": "li-dongyang"
+          }
+        ]
+      }
     },
     {
       "id": "zhengde-1-zhishi",
@@ -220,7 +228,15 @@
           "part": "武宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘瑾",
+            "personId": "liu-jin"
+          }
+        ]
+      }
     },
     {
       "id": "zhengde-4-xueji",
@@ -240,7 +256,15 @@
           "part": "武宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "焦芳",
+            "personId": "jiao-fang"
+          }
+        ]
+      }
     },
     {
       "id": "jiajing-6-fuge",
@@ -260,7 +284,19 @@
           "part": "世宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "费宏",
+            "personId": "fei-hong"
+          },
+          {
+            "text": "杨一清",
+            "personId": "yang-yiqing"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -288,6 +324,36 @@
       "work": "明史",
       "part": "焦芳传",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "李东阳",
+      "personId": "li-dongyang"
+    },
+    {
+      "text": "刘健",
+      "personId": "liu-jian"
+    },
+    {
+      "text": "刘瑾",
+      "personId": "liu-jin"
+    },
+    {
+      "text": "焦芳",
+      "personId": "jiao-fang"
+    },
+    {
+      "text": "费宏",
+      "personId": "fei-hong"
+    },
+    {
+      "text": "杨一清",
+      "personId": "yang-yiqing"
+    },
+    {
+      "text": "张璁",
+      "personId": "zhang-cong"
     }
   ]
 }

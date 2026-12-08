@@ -148,7 +148,16 @@
           "part": "卷120·列传第八·诸王传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      }
     },
     {
       "id": "zhu-changxun-zhifan",
@@ -168,7 +177,16 @@
           "part": "卷104·诸王世表五",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      }
     },
     {
       "id": "zhu-changxun-luoyang",
@@ -188,7 +206,20 @@
           "part": "卷104·诸王世表五",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李自成",
+            "personId": "li-zicheng"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -202,5 +233,28 @@
       "part": "卷104·诸王世表五",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "郑贵妃",
+      "personId": "zheng-guifei"
+    },
+    {
+      "text": "李自成",
+      "personId": "li-zicheng"
+    },
+    {
+      "text": "朱由崧",
+      "personId": "zhu-yousong"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

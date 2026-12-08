@@ -1,4 +1,24 @@
 {
+  "proseLinks": {
+    "body": [
+      {
+        "text": "张说",
+        "personId": "zhang-shuo"
+      }
+    ],
+    "step:0": [
+      {
+        "text": "宇文泰",
+        "personId": "yuwen-tai"
+      }
+    ],
+    "step:2": [
+      {
+        "text": "张说",
+        "personId": "zhang-shuo"
+      }
+    ]
+  },
   "id": "fubing-mubing",
   "status": "published",
   "name": "府兵制与募兵制",
@@ -179,7 +199,15 @@
           "work": "维基百科：府兵制",
           "kind": "database"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "宇文泰",
+            "personId": "yuwen-tai"
+          }
+        ]
+      }
     }
   ],
   "collectionRecords": []

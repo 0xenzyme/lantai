@@ -107,25 +107,41 @@ test(
       assert.ok(total755Count > 4);
 
       // 分类芯片过滤在世人物
-      await page.locator('.lt-year-category-chips a[href="/year/755?category=poetry"]').click();
+      await page.locator('.lt-year-category-chips a[href="/year/755?category=poetry#year-people-title"]').click();
       await page.waitForURL((url) => url.pathname === '/year/755' && url.searchParams.get('category') === 'poetry');
       await ready(page, '.lt-year-snapshot-page');
       const poetryCount = await page.locator('.lt-year-person-card').count();
       assert.equal(poetryCount, 4);
       assert.equal(
-        await page.locator('.lt-year-category-chips a[href="/year/755?category=poetry"]').getAttribute('aria-current'),
+        await page
+          .locator('.lt-year-category-chips a[href="/year/755?category=poetry#year-people-title"]')
+          .getAttribute('aria-current'),
         'page',
       );
       const poetryText = await page.locator('.lt-year-people-grid').innerText();
       assert.match(poetryText, /杜甫/);
       assert.match(poetryText, /李白/);
 
-      await page.locator('.lt-year-category-chips a[href="/year/755"]').click();
+      await page.getByRole('link', { name: '名将（13）' }).click();
+      await page.getByRole('heading', { name: '当年在世人物 13' }).waitFor();
+      assert.equal(await page.locator('.lt-year-person-card').count(), 13);
+      assert.equal(await page.locator('.lt-year-people-grid a[href="/people/gao-shi"]').count(), 1);
+      assert.deepEqual(await page.locator('.lt-year-events-section').innerText(), events755);
+
+      await page.getByRole('link', { name: '文臣（6）' }).click();
+      await page.getByRole('heading', { name: '当年在世人物 6' }).waitFor();
+      assert.equal(await page.locator('.lt-year-people-grid a[href="/people/gao-shi"]').count(), 1);
+
+      await page.locator('.lt-year-category-chips a[href="/year/755#year-people-title"]').click();
       await page.waitForURL((url) => url.pathname === '/year/755' && !url.searchParams.has('category'));
       await ready(page, '.lt-year-snapshot-page');
       assert.equal(await page.locator('.lt-year-person-card').count(), total755Count);
 
       // 前一年 / 后一年导航
+      const steps = page.locator('.lt-year-nav-steps');
+      assert.equal(await steps.locator('[href="/year/756"]').count(), 1);
+      assert.match(await steps.locator('[href="/year/756"]').innerText(), /后一年（756 年） · 有大事/);
+      assert.equal(await steps.locator('[href="/year/753"]').innerText(), '上一大事年（753 年）');
       await page
         .locator('.lt-year-nav-steps')
         .getByRole('link', { name: /前一年（754 年）/ })
@@ -185,6 +201,15 @@ test(
       assert.equal(await page.locator('.lt-compare-chip').count(), 2);
       assert.equal(await page.locator('.lt-compare-lifeline-bar').count(), 2);
 
+      const band = await page.locator('.lt-compare-overlap-band').boundingBox();
+      const bars = await page
+        .locator('.lt-compare-lifeline-bar')
+        .evaluateAll((elements) =>
+          elements.map((el) => ({ left: el.getBoundingClientRect().left, right: el.getBoundingClientRect().right })),
+        );
+      assert.ok(band && Math.abs(band.x - Math.max(...bars.map((bar) => bar.left))) < 1);
+      assert.ok(Math.abs(band.x + band.width - Math.min(...bars.map((bar) => bar.right))) < 1);
+
       const overlapText = await page.locator('.lt-compare-overlap-summary').innerText();
       assert.match(overlapText, /全体共同在世区间：1037 年 — 1086 年/);
 
@@ -201,7 +226,7 @@ test(
       assert.ok((await page.locator('.lt-compare-relation-card.is-connected').count()) >= 1);
 
       // 交互添加欧阳修（ou-yangxiu）
-      await page.locator('[data-compare-input]').fill('欧阳修');
+      await page.locator('[data-compare-input]').fill('ouyangxiu');
       const ouyangOption = page.locator('[data-compare-suggestions] [data-compare-add="ou-yangxiu"]');
       await ouyangOption.waitFor({ state: 'visible' });
       await ouyangOption.click();
@@ -210,6 +235,7 @@ test(
         return people.includes('su-shi') && people.includes('wang-anshi') && people.includes('ou-yangxiu');
       });
       await ready(page, '.lt-compare-page');
+      assert.equal(await page.evaluate(() => document.activeElement?.id), 'compare-person-input');
       assert.equal(await page.locator('.lt-compare-chip').count(), 3);
       assert.equal(await page.locator('.lt-compare-lifeline-bar').count(), 3);
       assert.match(await page.locator('#compare-picker-title').innerText(), /对比人物（3 \/ 8）/);
@@ -246,7 +272,7 @@ test(
       await ready(page, '.lt-person-page');
       const personCompareLink = page.locator('.lt-person-compare-button[href="/compare?people=su-shi"]');
       await personCompareLink.waitFor({ state: 'visible' });
-      assert.match(await personCompareLink.innerText(), /加入对比台/);
+      assert.match(await personCompareLink.innerText(), /以此人开始对比/);
       await personCompareLink.click();
       await page.waitForURL((url) => url.pathname === '/compare' && url.searchParams.get('people') === 'su-shi');
       await ready(page, '.lt-compare-page');
@@ -279,3 +305,118 @@ test(
     }
   },
 );
+
+test('753 年切片：首屏可读事件正文，并能打开事件、换年和纠正年份输入', async (t) => {
+  const browser = await launchChrome();
+  t.after(() => browser.close());
+  for (const mobile of [false, true]) {
+    const viewport = mobile ? { width: 390, height: 844 } : { width: 1366, height: 768 };
+    const page = await browser.newPage({ viewport, isMobile: mobile, hasTouch: mobile });
+    const activate = (locator: ReturnType<Page['locator']>) => (mobile ? locator.tap() : locator.click());
+    await page.goto(`${origin}/year/753`);
+    const events = page.getByRole('region', { name: '当年事件' });
+    const event = events.getByRole('link', { name: '鉴真东渡', exact: true });
+    await event.waitFor();
+    await page.evaluate(() => document.fonts.ready);
+    const excerpt = events.locator('article').filter({ hasText: '鉴真东渡' }).locator('p').first();
+    assert.match(await excerpt.innerText(), /鉴真第六次东渡成功/);
+    assert.ok(
+      await excerpt.evaluate(
+        (p) => p.getBoundingClientRect().top + parseFloat(getComputedStyle(p).lineHeight) * 2 <= innerHeight,
+      ),
+      '不滚动即可读到鉴真东渡的前两行正文',
+    );
+    const form = page.locator('[data-year-jump-form]');
+    const input = form.getByRole('searchbox');
+    const next = page.locator('.lt-year-nav-steps a[href="/year/755"]');
+    if (!mobile) {
+      const step = (await next.boundingBox())!;
+      const field = (await input.boundingBox())!;
+      assert.ok(
+        Math.max(step.y, field.y) < Math.min(step.y + step.height, field.y + field.height),
+        '年份步进与输入框同排',
+      );
+    }
+    await noOverflow(page);
+
+    await activate(event);
+    await page.waitForURL((url) => url.pathname === '/events/jianzhen-dongdu');
+    await page.getByRole('heading', { level: 1, name: '鉴真东渡' }).waitFor();
+    await page.goBack();
+    await next.waitFor();
+    await activate(next);
+    await page.waitForURL((url) => url.pathname === '/year/755');
+
+    await input.fill('0');
+    await activate(form.getByRole('button'));
+    await form.getByRole('status').filter({ hasText: '不存在公元 0 年' }).waitFor();
+    await noOverflow(page);
+    await input.fill('贞观十七年');
+    await activate(form.getByRole('button'));
+    await page.waitForURL((url) => url.pathname === '/year/643');
+    await page.locator('.lt-year-reigns-section').getByText('贞观 第 17 年', { exact: true }).waitFor();
+    await page.close();
+  }
+});
+
+test('手机八人对比：横向滑到第八人仍能读年龄，两组事件能独立展开和收起', async (t) => {
+  const browser = await launchChrome();
+  t.after(() => browser.close());
+  const people = 'cao-cao,liu-bei,sun-quan,zhou-yu,lu-su,lu-xun,cao-ren,zhuge-liang';
+  const page = await browser.newPage({
+    viewport: { width: 390, height: 844 },
+    isMobile: true,
+    hasTouch: true,
+    reducedMotion: 'reduce',
+  });
+  await page.goto(`${origin}/compare?people=${people}`);
+  await page.getByRole('link', { name: '同龄对照', exact: true }).tap();
+  const wrap = page.getByRole('group', { name: '横向查看同龄对照表' });
+  const age = wrap.getByRole('rowheader', { name: '20 岁' });
+  const ageLeft = (await age.boundingBox())!.x;
+  const cdp = await page.context().newCDPSession(page);
+  const top = (await wrap.boundingBox())!.y + 50;
+  for (let swipe = 0; swipe < 5; swipe++) {
+    await cdp.send('Input.dispatchTouchEvent', { type: 'touchStart', touchPoints: [{ x: 330, y: top }] });
+    for (const x of [270, 210, 150, 90, 40]) {
+      await cdp.send('Input.dispatchTouchEvent', { type: 'touchMove', touchPoints: [{ x, y: top }] });
+    }
+    await cdp.send('Input.dispatchTouchEvent', { type: 'touchEnd', touchPoints: [] });
+  }
+  await cdp.detach();
+  await page.waitForFunction(() => {
+    const el = document.querySelector('.lt-compare-table-wrap')!;
+    return el.scrollLeft > 0 && el.scrollWidth - el.scrollLeft - el.clientWidth < 2;
+  });
+  assert.equal((await age.boundingBox())!.x, ageLeft);
+  const last = wrap.getByRole('columnheader').last();
+  assert.equal(await last.innerText(), '诸葛亮');
+  const lastBounds = (await last.boundingBox())!;
+  assert.ok(lastBounds.x > ageLeft && lastBounds.x + lastBounds.width <= 390);
+  assert.equal(
+    await wrap.locator('tbody tr').first().locator('td:last-child .lt-compare-milestone-year').innerText(),
+    '201 年',
+  );
+  await noOverflow(page);
+
+  const groups = page.locator('.lt-compare-events-block');
+  const ids = new Set<string>();
+  for (const group of await groups.all()) {
+    const count = Number(await group.locator('h3 > span').first().innerText());
+    const visible = group.locator('.lt-compare-event-list > li:visible');
+    assert.equal(await visible.count(), 3);
+    const toggle = group.locator('summary');
+    assert.equal(await toggle.innerText(), `展开其余 ${count - 3} 项`);
+    await toggle.tap();
+    assert.equal(await visible.count(), count);
+    for (const href of await visible
+      .locator('h4 a')
+      .evaluateAll((links) => links.map((link) => link.getAttribute('href')!))) {
+      assert.ok(!ids.has(href), href);
+      ids.add(href);
+    }
+    assert.equal(await toggle.innerText(), `收起 ${count - 3} 项`);
+    await toggle.tap();
+    assert.equal(await visible.count(), 3);
+  }
+});

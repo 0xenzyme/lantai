@@ -141,7 +141,15 @@
           "part": "卷一百八十五·唐纪一",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "宇文化及",
+            "personId": "yu-wen-huaji"
+          }
+        ]
+      }
     },
     {
       "id": "zeng-guan-shi",
@@ -156,7 +164,15 @@
           "part": "卷七十一·列传第三十六 诚节",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "越王侗",
+            "personId": "yang-dong"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -180,5 +196,25 @@
       "part": "卷一百八十五·唐纪一",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "杨侗",
+      "personId": "yang-dong"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "沙苑之战",
+        "kind": "event",
+        "id": "shayuan-zhizhan"
+      },
+      {
+        "text": "隋朝",
+        "kind": "era",
+        "id": "sui"
+      }
+    ]
+  }
 }

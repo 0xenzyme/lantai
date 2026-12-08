@@ -103,7 +103,15 @@
           "part": "卷091·晋纪十三·太兴三年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王敦",
+            "personId": "wang-dun"
+          }
+        ]
+      }
     },
     {
       "id": "yongchang1-qibing",
@@ -123,7 +131,21 @@
           "part": "卷092·晋纪十四·永昌元年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王敦",
+            "personId": "wang-dun"
+          },
+          {
+            "text": "长沙",
+            "kind": "place",
+            "id": "changsha",
+            "occurrence": 1
+          }
+        ]
+      }
     },
     {
       "id": "yongchang1-yuhai",
@@ -143,7 +165,19 @@
           "part": "卷092·晋纪十四·永昌元年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王敦",
+            "personId": "wang-dun"
+          },
+          {
+            "text": "司马无忌",
+            "personId": "sima-wuji"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -152,5 +186,29 @@
       "part": "卷037·谯闵王承",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "司马睿",
+      "personId": "sima-rui"
+    },
+    {
+      "text": "王敦",
+      "personId": "wang-dun"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "武昌",
+        "kind": "place",
+        "id": "wuchang"
+      },
+      {
+        "text": "扬州",
+        "kind": "place",
+        "id": "yangzhou"
+      }
+    ]
+  }
 }

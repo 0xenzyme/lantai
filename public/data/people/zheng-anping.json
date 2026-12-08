@@ -64,7 +64,15 @@
           "part": "范雎蔡泽列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "范雎",
+            "personId": "fan-ju"
+          }
+        ]
+      }
     },
     {
       "id": "zheng-anping-surrender",
@@ -121,5 +129,24 @@
       "part": "卷六",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "范雎",
+      "personId": "fan-ju"
+    },
+    {
+      "text": "秦昭王",
+      "personId": "ying-ji"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "邯郸",
+        "kind": "place",
+        "id": "handan"
+      }
+    ]
+  }
 }

@@ -125,7 +125,15 @@
           "part": "卷255·赵良栋传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "吴三桂",
+            "personId": "wu-sangui"
+          }
+        ]
+      }
     },
     {
       "id": "zhao-liang-dong-hanzhong-1679",
@@ -139,7 +147,15 @@
           "part": "卷255·赵良栋传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "图海",
+            "personId": "tu-hai"
+          }
+        ]
+      }
     },
     {
       "id": "zhao-liang-dong-chengdu-1680",
@@ -153,7 +169,16 @@
           "part": "卷255·赵良栋传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "成都",
+            "kind": "place",
+            "id": "chengdu"
+          }
+        ]
+      }
     },
     {
       "id": "zhao-liang-dong-nanba-1681",
@@ -195,5 +220,34 @@
       "part": "卷7·圣祖本纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "吴三桂",
+      "personId": "wu-sangui"
+    },
+    {
+      "text": "吴世璠",
+      "personId": "wu-shifan"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "天津",
+        "kind": "place",
+        "id": "tianjin"
+      },
+      {
+        "text": "三藩之乱",
+        "kind": "event",
+        "id": "sanfan-zhiluan"
+      },
+      {
+        "text": "成都",
+        "kind": "place",
+        "id": "chengdu"
+      }
+    ]
+  }
 }

@@ -1,4 +1,125 @@
 {
+  "proseLinks": {
+    "body": [
+      {
+        "text": "朱温",
+        "personId": "zhu-wen"
+      },
+      {
+        "text": "李存勖",
+        "personId": "li-cunxu"
+      },
+      {
+        "text": "李克用",
+        "personId": "li-ke-yong"
+      },
+      {
+        "text": "石敬瑭",
+        "personId": "shi-jingtang"
+      },
+      {
+        "text": "刘知远",
+        "personId": "liu-zhiyuan"
+      },
+      {
+        "text": "郭威",
+        "personId": "guo-wei"
+      },
+      {
+        "text": "晋阳",
+        "kind": "place",
+        "id": "taiyuan"
+      },
+      {
+        "text": "陈桥兵变",
+        "kind": "event",
+        "id": "chenqiao-bingbian"
+      }
+    ],
+    "summary": [
+      {
+        "text": "朱温",
+        "personId": "zhu-wen"
+      },
+      {
+        "text": "郭威",
+        "personId": "guo-wei"
+      }
+    ],
+    "listBasis": [
+      {
+        "text": "朱温",
+        "personId": "zhu-wen"
+      },
+      {
+        "text": "李存勖",
+        "personId": "li-cunxu"
+      },
+      {
+        "text": "石敬瑭",
+        "personId": "shi-jingtang"
+      },
+      {
+        "text": "刘知远",
+        "personId": "liu-zhiyuan"
+      },
+      {
+        "text": "郭威",
+        "personId": "guo-wei"
+      },
+      {
+        "text": "李克用",
+        "personId": "li-ke-yong"
+      }
+    ],
+    "member:li-ke-yong": [
+      {
+        "text": "东晋",
+        "kind": "era",
+        "id": "eastern-jin"
+      }
+    ],
+    "history:0": [
+      {
+        "text": "朱温",
+        "personId": "zhu-wen"
+      },
+      {
+        "text": "李存勖",
+        "personId": "li-cunxu"
+      },
+      {
+        "text": "李克用",
+        "personId": "li-ke-yong"
+      }
+    ],
+    "alternate:0": [
+      {
+        "text": "朱温",
+        "personId": "zhu-wen"
+      },
+      {
+        "text": "李存勖",
+        "personId": "li-cunxu"
+      },
+      {
+        "text": "石敬瑭",
+        "personId": "shi-jingtang"
+      },
+      {
+        "text": "刘知远",
+        "personId": "liu-zhiyuan"
+      },
+      {
+        "text": "郭威",
+        "personId": "guo-wei"
+      },
+      {
+        "text": "李克用",
+        "personId": "li-ke-yong"
+      }
+    ]
+  },
   "id": "wudai-kaiguo-huangdi",
   "status": "published",
   "name": "五代开国皇帝",
@@ -196,7 +317,77 @@
         "kaifeng",
         "fengxiang"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "黄巢",
+          "personId": "huang-chao"
+        },
+        {
+          "text": "唐僖宗",
+          "personId": "li-xuan"
+        },
+        {
+          "text": "李克用",
+          "personId": "li-ke-yong"
+        },
+        {
+          "text": "唐昭宗",
+          "personId": "li-ye"
+        },
+        {
+          "text": "李柷",
+          "personId": "li-chu"
+        },
+        {
+          "text": "李存勖",
+          "personId": "li-cunxu"
+        },
+        {
+          "text": "朱友珪",
+          "personId": "zhu-yougui"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "黄巢起义",
+            "kind": "event",
+            "id": "huangchao-zhi-luan"
+          },
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          },
+          {
+            "text": "唐朝",
+            "kind": "era",
+            "id": "tang"
+          },
+          {
+            "text": "凤翔",
+            "kind": "place",
+            "id": "fengxiang"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          },
+          {
+            "text": "五代十国",
+            "kind": "era",
+            "id": "wudai"
+          }
+        ]
+      },
+      "aliases": [
+        "朱温",
+        "朱全忠",
+        "朱晃",
+        "后梁太祖"
+      ]
     },
     {
       "id": "li-cunxu",
@@ -225,7 +416,62 @@
       "activePlaces": [
         "luoyang"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "李克用",
+          "personId": "li-ke-yong"
+        },
+        {
+          "text": "刘守光",
+          "personId": "liu-shou-guang"
+        },
+        {
+          "text": "周德威",
+          "personId": "zhou-dewei"
+        },
+        {
+          "text": "石敬瑭",
+          "personId": "shi-jingtang"
+        },
+        {
+          "text": "郭崇韬",
+          "personId": "guo-chongtao"
+        },
+        {
+          "text": "李嗣源",
+          "personId": "li-siyuan"
+        },
+        {
+          "text": "王彦章",
+          "personId": "wang-yanzhang"
+        },
+        {
+          "text": "钱镠",
+          "personId": "qian-liu"
+        },
+        {
+          "text": "郭从谦",
+          "personId": "guo-congqian"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "晋阳",
+            "kind": "place",
+            "id": "taiyuan"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      },
+      "aliases": [
+        "亚子"
+      ]
     },
     {
       "id": "shi-jingtang",
@@ -250,7 +496,63 @@
         "wudai"
       ],
       "gender": "male",
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "李嗣源",
+          "personId": "li-siyuan"
+        },
+        {
+          "text": "李存勖",
+          "personId": "li-cunxu"
+        },
+        {
+          "text": "李从珂",
+          "personId": "li-congke"
+        },
+        {
+          "text": "桑维翰",
+          "personId": "sang-weihan"
+        },
+        {
+          "text": "耶律德光",
+          "personId": "yelv-deguang"
+        },
+        {
+          "text": "刘知远",
+          "personId": "liu-zhiyuan"
+        },
+        {
+          "text": "冯道",
+          "personId": "feng-dao"
+        },
+        {
+          "text": "安重荣",
+          "personId": "an-chongrong"
+        },
+        {
+          "text": "杜重威",
+          "personId": "du-chongwei"
+        },
+        {
+          "text": "石重贵",
+          "personId": "shi-chonggui"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "雁门关",
+            "kind": "place",
+            "id": "yanmenguan"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      }
     },
     {
       "id": "liu-zhiyuan",
@@ -279,7 +581,61 @@
       "activePlaces": [
         "kaifeng"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "石敬瑭",
+          "personId": "shi-jingtang"
+        },
+        {
+          "text": "李嗣源",
+          "personId": "li-siyuan"
+        },
+        {
+          "text": "杜重威",
+          "personId": "du-chongwei"
+        },
+        {
+          "text": "和凝",
+          "personId": "he-ning"
+        },
+        {
+          "text": "石重贵",
+          "personId": "shi-chonggui"
+        },
+        {
+          "text": "耶律德光",
+          "personId": "yelv-deguang"
+        },
+        {
+          "text": "史弘肇",
+          "personId": "shi-hongzhao"
+        },
+        {
+          "text": "刘崇",
+          "personId": "liu-chong"
+        },
+        {
+          "text": "刘承祐",
+          "personId": "liu-chengyou"
+        },
+        {
+          "text": "郭威",
+          "personId": "guo-wei"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "汴京",
+            "kind": "place",
+            "id": "kaifeng"
+          }
+        ]
+      },
+      "aliases": [
+        "刘暠"
+      ]
     },
     {
       "id": "guo-wei",
@@ -304,7 +660,45 @@
         "wudai"
       ],
       "gender": "male",
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "石敬瑭",
+          "personId": "shi-jingtang"
+        },
+        {
+          "text": "刘知远",
+          "personId": "liu-zhiyuan"
+        },
+        {
+          "text": "刘承祐",
+          "personId": "liu-chengyou"
+        },
+        {
+          "text": "魏仁浦",
+          "personId": "wei-renpu"
+        },
+        {
+          "text": "冯道",
+          "personId": "feng-dao"
+        },
+        {
+          "text": "范质",
+          "personId": "fan-zhi"
+        },
+        {
+          "text": "柴荣",
+          "personId": "chai-rong"
+        },
+        {
+          "text": "王溥",
+          "personId": "wang-pu"
+        }
+      ],
+      "aliases": [
+        "郭雀儿",
+        "文仲"
+      ]
     }
   ],
   "relatedPeopleRecords": [
@@ -337,7 +731,55 @@
       "activePlaces": [
         "taiyuan"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "黄巢",
+          "personId": "huang-chao"
+        },
+        {
+          "text": "唐僖宗",
+          "personId": "li-xuan"
+        },
+        {
+          "text": "朱温",
+          "personId": "zhu-wen"
+        },
+        {
+          "text": "李存勖",
+          "personId": "li-cunxu"
+        },
+        {
+          "text": "刘仁恭",
+          "personId": "liu-ren-gong"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "黄巢起义",
+            "kind": "event",
+            "id": "huangchao-zhi-luan"
+          },
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      },
+      "aliases": [
+        "李克用",
+        "朱邪克用",
+        "独眼龙",
+        "晋王",
+        "飞虎子"
+      ]
     }
   ],
   "resolvedRelations": [
@@ -437,7 +879,26 @@
           "part": "卷286",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "刘知远",
+            "personId": "liu-zhiyuan"
+          }
+        ],
+        "result": [
+          {
+            "text": "刘知远",
+            "personId": "liu-zhiyuan"
+          },
+          {
+            "text": "晋阳",
+            "kind": "place",
+            "id": "taiyuan"
+          }
+        ]
+      }
     },
     {
       "id": "houjin-jianli",
@@ -493,7 +954,26 @@
           "part": "卷8",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "石敬瑭",
+            "personId": "shi-jingtang"
+          }
+        ],
+        "result": [
+          {
+            "text": "石敬瑭",
+            "personId": "shi-jingtang"
+          },
+          {
+            "text": "晋阳",
+            "kind": "place",
+            "id": "taiyuan"
+          }
+        ]
+      }
     },
     {
       "id": "houtang-mie-liang",
@@ -555,7 +1035,29 @@
           "part": "唐本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "李存勖",
+            "personId": "li-cunxu"
+          },
+          {
+            "text": "朱友贞",
+            "personId": "zhu-zhen"
+          }
+        ],
+        "result": [
+          {
+            "text": "朱友贞",
+            "personId": "zhu-zhen"
+          },
+          {
+            "text": "李存勖",
+            "personId": "li-cunxu"
+          }
+        ]
+      }
     },
     {
       "id": "houzhou-jianli",
@@ -608,7 +1110,21 @@
           "part": "卷110·周书一·太祖纪一",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "郭威",
+            "personId": "guo-wei"
+          }
+        ],
+        "result": [
+          {
+            "text": "郭威",
+            "personId": "guo-wei"
+          }
+        ]
+      }
     },
     {
       "id": "qidan-mie-houjin",
@@ -682,7 +1198,33 @@
           "part": "太宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "晋出帝",
+            "personId": "shi-chonggui"
+          },
+          {
+            "text": "杜重威",
+            "personId": "du-chongwei"
+          },
+          {
+            "text": "耶律德光",
+            "personId": "yelv-deguang"
+          },
+          {
+            "text": "刘知远",
+            "personId": "liu-zhiyuan"
+          }
+        ],
+        "result": [
+          {
+            "text": "杜重威",
+            "personId": "du-chongwei"
+          }
+        ]
+      }
     },
     {
       "id": "zhu-wen-dai-tang",
@@ -733,7 +1275,39 @@
           "part": "哀帝本纪、朱全忠传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "朱温",
+            "personId": "zhu-wen"
+          },
+          {
+            "text": "唐哀帝李柷",
+            "personId": "li-chu"
+          },
+          {
+            "text": "唐朝",
+            "kind": "era",
+            "id": "tang"
+          }
+        ],
+        "result": [
+          {
+            "text": "唐哀帝",
+            "personId": "li-chu"
+          },
+          {
+            "text": "朱温",
+            "personId": "zhu-wen"
+          },
+          {
+            "text": "唐朝",
+            "kind": "era",
+            "id": "tang"
+          }
+        ]
+      }
     }
   ]
 }

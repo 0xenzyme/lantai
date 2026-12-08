@@ -212,7 +212,28 @@
           "part": "端宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李庭芝",
+            "personId": "li-tingzhi"
+          },
+          {
+            "text": "张世杰",
+            "personId": "zhang-shijie"
+          },
+          {
+            "text": "陆秀夫",
+            "personId": "lu-xiufu"
+          },
+          {
+            "text": "福州",
+            "kind": "place",
+            "id": "fuzhou"
+          }
+        ]
+      }
     },
     {
       "id": "zhao-shi-quanzhou-yizhi",
@@ -281,5 +302,56 @@
       "part": "卷一百八十三·至元十三年至十五年",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "谢太后",
+      "personId": "xie-daoqing"
+    },
+    {
+      "text": "贾似道",
+      "personId": "jia-sidao"
+    },
+    {
+      "text": "文天祥",
+      "personId": "wen-tianxiang"
+    },
+    {
+      "text": "陆秀夫",
+      "personId": "lu-xiufu"
+    },
+    {
+      "text": "杨淑妃",
+      "personId": "yang-shufei"
+    },
+    {
+      "text": "李庭芝",
+      "personId": "li-tingzhi"
+    },
+    {
+      "text": "张世杰",
+      "personId": "zhang-shijie"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "福州",
+        "kind": "place",
+        "id": "fuzhou",
+        "occurrence": 1
+      },
+      {
+        "text": "镇江",
+        "kind": "place",
+        "id": "zhenjiang"
+      },
+      {
+        "text": "泉州",
+        "kind": "place",
+        "id": "quanzhou",
+        "occurrence": 1
+      }
+    ]
+  }
 }

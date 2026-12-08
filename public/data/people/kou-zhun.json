@@ -302,7 +302,15 @@
           "part": "卷二百八十一·列传第四十·寇准",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "丁谓",
+            "personId": "ding-wei"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -321,5 +329,28 @@
       "part": "卷四十一·寇准传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "萧太后",
+      "personId": "xiao-chuo"
+    },
+    {
+      "text": "王钦若",
+      "personId": "wang-qinruo"
+    },
+    {
+      "text": "丁谓",
+      "personId": "ding-wei"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "成都",
+        "kind": "place",
+        "id": "chengdu"
+      }
+    ]
+  }
 }

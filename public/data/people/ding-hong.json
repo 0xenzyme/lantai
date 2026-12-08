@@ -193,7 +193,23 @@
           "part": "卷046·汉纪三十九",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "楼望",
+            "personId": "lou-wang"
+          },
+          {
+            "text": "贾逵",
+            "personId": "jia-kui"
+          },
+          {
+            "text": "班固",
+            "personId": "ban-gu"
+          }
+        ]
+      }
     },
     {
       "id": "dai-yuan-an-situ",
@@ -213,7 +229,15 @@
           "part": "卷048·汉纪四十",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "袁安",
+            "personId": "yuan-an"
+          }
+        ]
+      }
     },
     {
       "id": "fengshi-shou-xian",
@@ -233,7 +257,15 @@
           "part": "卷048·汉纪四十",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "窦宪",
+            "personId": "dou-xian"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -257,5 +289,40 @@
       "part": "卷048·汉纪四十",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "桓荣",
+      "personId": "huan-rong"
+    },
+    {
+      "text": "楼望",
+      "personId": "lou-wang"
+    },
+    {
+      "text": "贾逵",
+      "personId": "jia-kui"
+    },
+    {
+      "text": "班固",
+      "personId": "ban-gu"
+    },
+    {
+      "text": "窦宪",
+      "personId": "dou-xian"
+    },
+    {
+      "text": "袁安",
+      "personId": "yuan-an"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "东汉",
+        "kind": "era",
+        "id": "eastern-han"
+      }
+    ]
+  }
 }

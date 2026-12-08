@@ -134,7 +134,15 @@
           "part": "卷481·儒林传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "江永",
+            "personId": "jiang-yong"
+          }
+        ]
+      }
     },
     {
       "id": "dai-zhen-siku-guan",
@@ -176,7 +184,15 @@
           "part": "卷481·儒林传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "孔广森",
+            "personId": "kong-guangsen"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -184,6 +200,16 @@
       "work": "清史稿",
       "part": "卷481·儒林传·戴震",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "江永",
+      "personId": "jiang-yong"
+    },
+    {
+      "text": "孔广森",
+      "personId": "kong-guangsen"
     }
   ]
 }

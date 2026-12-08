@@ -120,7 +120,16 @@
           "part": "卷270·秦良玉传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "成都",
+            "kind": "place",
+            "id": "chengdu"
+          }
+        ]
+      }
     },
     {
       "id": "qinwang-pingtai",
@@ -150,7 +159,15 @@
           "part": "卷270·秦良玉传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "张献忠",
+            "personId": "zhang-xianzhong"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -169,5 +186,24 @@
       "part": "卷513·土司·石砫宣慰使",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "奢崇明",
+      "personId": "she-chongming-1629"
+    },
+    {
+      "text": "张献忠",
+      "personId": "zhang-xianzhong"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "成都",
+        "kind": "place",
+        "id": "chengdu"
+      }
+    ]
+  }
 }

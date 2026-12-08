@@ -157,7 +157,20 @@
           "part": "卷073·韦贤传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "韦贤",
+            "personId": "wei-xian"
+          },
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          }
+        ]
+      }
     },
     {
       "id": "yang-yun-dang",
@@ -219,7 +232,15 @@
           "part": "卷073·韦贤传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "贡禹",
+            "personId": "gong-yu"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -233,5 +254,24 @@
       "part": "卷009·元帝纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "韦贤",
+      "personId": "wei-xian"
+    },
+    {
+      "text": "贡禹",
+      "personId": "gong-yu"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      }
+    ]
+  }
 }

@@ -219,7 +219,15 @@
           "part": "卷二百七十二·列传第三十一·杨业",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "潘美",
+            "personId": "pan-mei"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -243,5 +251,38 @@
       "part": "卷三十四·杨业传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "宋太宗",
+      "personId": "zhao-guangyi"
+    },
+    {
+      "text": "潘美",
+      "personId": "pan-mei"
+    },
+    {
+      "text": "曹彬",
+      "personId": "cao-bin"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "灭北汉",
+        "kind": "event",
+        "id": "mie-beihan"
+      },
+      {
+        "text": "雁门关",
+        "kind": "place",
+        "id": "yanmenguan"
+      },
+      {
+        "text": "雍熙北伐",
+        "kind": "event",
+        "id": "yongxi-beifa"
+      }
+    ]
+  }
 }

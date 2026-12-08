@@ -86,7 +86,15 @@
           "part": "卷76·地理志·疏勒府",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "霍集占",
+            "personId": "huo-ji-zhan"
+          }
+        ]
+      }
     },
     {
       "id": "bo-luo-ni-du-kun-heishuiying-1758",
@@ -100,7 +108,24 @@
           "part": "卷313·兆惠传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "兆惠",
+            "personId": "zhao-hui"
+          },
+          {
+            "text": "霍集占",
+            "personId": "huo-ji-zhan"
+          },
+          {
+            "text": "喀什",
+            "kind": "place",
+            "id": "kashgar"
+          }
+        ]
+      }
     },
     {
       "id": "bo-luo-ni-du-huermain-1759",
@@ -119,7 +144,15 @@
           "part": "卷12·高宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "兆惠",
+            "personId": "zhao-hui"
+          }
+        ]
+      }
     },
     {
       "id": "bo-luo-ni-du-badakeshan-1759",
@@ -138,7 +171,15 @@
           "part": "卷313·兆惠传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "霍集占",
+            "personId": "huo-ji-zhan"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -147,5 +188,25 @@
       "part": "卷529·属国四·巴达克山",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "兆惠",
+      "personId": "zhao-hui"
+    },
+    {
+      "text": "霍集占",
+      "personId": "huo-ji-zhan"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "喀什",
+        "kind": "place",
+        "id": "kashgar",
+        "occurrence": 1
+      }
+    ]
+  }
 }

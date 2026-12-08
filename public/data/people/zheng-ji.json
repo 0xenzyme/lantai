@@ -101,7 +101,16 @@
           "part": "卷070·傅常郑甘陈段传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "张骞通西域",
+            "kind": "event",
+            "id": "zhangqian-tong-xiyu"
+          }
+        ]
+      }
     },
     {
       "id": "ying-rizhu",
@@ -180,5 +189,30 @@
       "part": "卷008·宣帝纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "甘延寿",
+      "personId": "gan-yanshou"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "敦煌",
+        "kind": "place",
+        "id": "dunhuang"
+      },
+      {
+        "text": "张骞通西域",
+        "kind": "event",
+        "id": "zhangqian-tong-xiyu"
+      },
+      {
+        "text": "西汉",
+        "kind": "era",
+        "id": "western-han"
+      }
+    ]
+  }
 }

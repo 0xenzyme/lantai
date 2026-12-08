@@ -77,7 +77,15 @@
           "part": "趙世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "赵武灵王",
+            "personId": "zhao-yong"
+          }
+        ]
+      }
     },
     {
       "id": "lou-shiqin",
@@ -134,7 +142,15 @@
           "part": "平原君虞卿列傳",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "虞卿",
+            "personId": "yu-qing"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -177,6 +193,16 @@
       "work": "史記",
       "part": "秦始皇本紀",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "赵武灵王",
+      "personId": "zhao-yong"
+    },
+    {
+      "text": "虞卿",
+      "personId": "yu-qing"
     }
   ]
 }

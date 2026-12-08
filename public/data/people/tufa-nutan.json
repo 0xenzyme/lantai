@@ -118,7 +118,20 @@
           "part": "卷114·晋纪三十六·义熙二年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "姚兴",
+            "personId": "yao-xing"
+          },
+          {
+            "text": "姑臧",
+            "kind": "place",
+            "id": "wuwei"
+          }
+        ]
+      }
     },
     {
       "id": "yangwu-defeat-407",
@@ -138,7 +151,16 @@
           "part": "载记第二十六·秃发傉檀",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "姑臧",
+            "kind": "place",
+            "id": "wuwei"
+          }
+        ]
+      }
     },
     {
       "id": "qiongquan-defeat-410",
@@ -153,7 +175,16 @@
           "part": "卷115·晋纪三十七·义熙六年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "姑臧",
+            "kind": "place",
+            "id": "wuwei"
+          }
+        ]
+      }
     },
     {
       "id": "ledou-fall-414",
@@ -187,5 +218,20 @@
       "part": "卷116·晋纪三十八·义熙十年",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "姚兴",
+      "personId": "yao-xing"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "姑臧",
+        "kind": "place",
+        "id": "wuwei"
+      }
+    ]
+  }
 }

@@ -109,7 +109,15 @@
           "part": "卷224·列传十一·郑成功附子锦",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "施琅",
+            "personId": "shi-lang"
+          }
+        ]
+      }
     },
     {
       "id": "zhengjing-dongningguo",
@@ -123,7 +131,15 @@
           "part": "卷224·列传十一·郑成功附子锦",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "施琅",
+            "personId": "shi-lang"
+          }
+        ]
+      }
     },
     {
       "id": "zhengjing-xidu-sanfan",
@@ -137,7 +153,15 @@
           "part": "卷224·列传十一·郑成功附子锦",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "耿精忠",
+            "personId": "geng-jing-zhong"
+          }
+        ]
+      }
     },
     {
       "id": "zhengjing-fujian-shoufu",
@@ -151,7 +175,16 @@
           "part": "卷224·列传十一·郑成功附子锦",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "福州",
+            "kind": "place",
+            "id": "fuzhou"
+          }
+        ]
+      }
     },
     {
       "id": "zhengjing-shimen-shoushi",
@@ -173,6 +206,20 @@
       "work": "清史稿",
       "part": "卷224·郑成功传附郑经",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "郑成功",
+      "personId": "zheng-chenggong"
+    },
+    {
+      "text": "施琅",
+      "personId": "shi-lang"
+    },
+    {
+      "text": "耿精忠",
+      "personId": "geng-jing-zhong"
     }
   ]
 }

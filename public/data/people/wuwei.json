@@ -163,7 +163,15 @@
           "part": "卷020·汉纪十二",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "公孙贺",
+            "personId": "gongsun-he"
+          }
+        ]
+      }
     },
     {
       "id": "xun-bian-guo-ji",
@@ -245,7 +253,15 @@
           "part": "卷021·汉纪十三",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "乌师庐",
+            "personId": "er-chanyu"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -274,5 +290,24 @@
       "part": "卷021·汉纪十三",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "公孙贺",
+      "personId": "gongsun-he"
+    },
+    {
+      "text": "乌师庐",
+      "personId": "er-chanyu"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      }
+    ]
+  }
 }

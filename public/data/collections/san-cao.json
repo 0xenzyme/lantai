@@ -1,4 +1,66 @@
 {
+  "proseLinks": {
+    "body": [
+      {
+        "text": "曹操",
+        "personId": "cao-cao"
+      },
+      {
+        "text": "曹丕",
+        "personId": "cao-pi"
+      },
+      {
+        "text": "曹植",
+        "personId": "cao-zhi"
+      }
+    ],
+    "summary": [
+      {
+        "text": "曹操",
+        "personId": "cao-cao"
+      },
+      {
+        "text": "曹丕",
+        "personId": "cao-pi"
+      },
+      {
+        "text": "曹植",
+        "personId": "cao-zhi"
+      }
+    ],
+    "listBasis": [
+      {
+        "text": "曹操",
+        "personId": "cao-cao"
+      },
+      {
+        "text": "曹丕",
+        "personId": "cao-pi"
+      },
+      {
+        "text": "曹植",
+        "personId": "cao-zhi"
+      }
+    ],
+    "member:cao-cao": [
+      {
+        "text": "魏武帝",
+        "personId": "cao-cao"
+      }
+    ],
+    "member:cao-pi": [
+      {
+        "text": "魏文帝",
+        "personId": "cao-pi"
+      }
+    ],
+    "member:cao-zhi": [
+      {
+        "text": "陈思王",
+        "personId": "cao-zhi"
+      }
+    ]
+  },
   "id": "san-cao",
   "status": "published",
   "name": "三曹",
@@ -143,7 +205,135 @@
         "changan",
         "hanzhong"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "桥玄",
+          "personId": "qiao-xuan"
+        },
+        {
+          "text": "董卓",
+          "personId": "dong-zhuo"
+        },
+        {
+          "text": "曹洪",
+          "personId": "cao-hong"
+        },
+        {
+          "text": "袁绍",
+          "personId": "yuan-shao"
+        },
+        {
+          "text": "张郃",
+          "personId": "zhang-he"
+        },
+        {
+          "text": "张辽",
+          "personId": "zhang-liao"
+        },
+        {
+          "text": "蹋顿",
+          "personId": "ta-dun"
+        },
+        {
+          "text": "刘表",
+          "personId": "liu-biao"
+        },
+        {
+          "text": "刘备",
+          "personId": "liu-bei"
+        },
+        {
+          "text": "马超",
+          "personId": "ma-chao"
+        },
+        {
+          "text": "徐晃",
+          "personId": "xu-huang"
+        },
+        {
+          "text": "伏皇后",
+          "personId": "fu-shou"
+        },
+        {
+          "text": "夏侯渊",
+          "personId": "xiahou-yuan"
+        },
+        {
+          "text": "于禁",
+          "personId": "yu-jin"
+        },
+        {
+          "text": "曹仁",
+          "personId": "cao-ren"
+        },
+        {
+          "text": "关羽",
+          "personId": "guan-yu"
+        },
+        {
+          "text": "孙权",
+          "personId": "sun-quan"
+        },
+        {
+          "text": "曹丕",
+          "personId": "cao-pi"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          },
+          {
+            "text": "济南",
+            "kind": "place",
+            "id": "jinan"
+          },
+          {
+            "text": "官渡",
+            "kind": "place",
+            "id": "guandu"
+          },
+          {
+            "text": "邺城",
+            "kind": "place",
+            "id": "yecheng"
+          },
+          {
+            "text": "襄阳",
+            "kind": "place",
+            "id": "xiangyang"
+          },
+          {
+            "text": "赤壁",
+            "kind": "place",
+            "id": "chibi"
+          },
+          {
+            "text": "潼关",
+            "kind": "place",
+            "id": "tongguan"
+          },
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          },
+          {
+            "text": "汉中",
+            "kind": "place",
+            "id": "hanzhong"
+          }
+        ]
+      },
+      "aliases": [
+        "曹操",
+        "曹孟德",
+        "魏武帝"
+      ]
     },
     {
       "id": "cao-pi",
@@ -177,7 +367,77 @@
         "shouchun",
         "yangzhou"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "曹操",
+          "personId": "cao-cao"
+        },
+        {
+          "text": "曹植",
+          "personId": "cao-zhi"
+        },
+        {
+          "text": "贾诩",
+          "personId": "jia-xu"
+        },
+        {
+          "text": "陈群",
+          "personId": "chen-qun"
+        },
+        {
+          "text": "汉献帝",
+          "personId": "liu-xie-xiandi"
+        },
+        {
+          "text": "孙权",
+          "personId": "sun-quan"
+        },
+        {
+          "text": "曹休",
+          "personId": "cao-xiu"
+        },
+        {
+          "text": "曹仁",
+          "personId": "cao-ren"
+        },
+        {
+          "text": "曹真",
+          "personId": "cao-zhen"
+        },
+        {
+          "text": "王朗",
+          "personId": "wang-lang"
+        },
+        {
+          "text": "曹叡",
+          "personId": "cao-rui"
+        },
+        {
+          "text": "司马懿",
+          "personId": "sima-yi"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "九品官人法",
+            "kind": "concept",
+            "id": "chaju-jiupin"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang",
+            "occurrence": 1
+          }
+        ]
+      },
+      "aliases": [
+        "曹丕",
+        "曹子桓",
+        "魏文帝"
+      ]
     },
     {
       "id": "cao-zhi",
@@ -210,7 +470,22 @@
         "linzi",
         "luoyang"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "卞皇后",
+          "personId": "bian-hou"
+        },
+        {
+          "text": "杨修",
+          "personId": "yang-xiu"
+        }
+      ],
+      "aliases": [
+        "曹植",
+        "曹子建",
+        "陈思王"
+      ]
     }
   ],
   "resolvedRelations": [
@@ -308,7 +583,29 @@
           "part": "卷六十六、卷六十七",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "曹操",
+            "personId": "cao-cao"
+          },
+          {
+            "text": "董昭",
+            "personId": "dong-zhao"
+          },
+          {
+            "text": "荀攸",
+            "personId": "xun-you"
+          }
+        ],
+        "result": [
+          {
+            "text": "曹操",
+            "personId": "cao-cao"
+          }
+        ]
+      }
     },
     {
       "id": "caopi-shou-chan",
@@ -353,7 +650,39 @@
           "part": "献帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "汉献帝",
+            "personId": "liu-xie-xiandi"
+          },
+          {
+            "text": "曹丕",
+            "personId": "cao-pi"
+          },
+          {
+            "text": "东汉",
+            "kind": "era",
+            "id": "eastern-han"
+          }
+        ],
+        "result": [
+          {
+            "text": "曹丕",
+            "personId": "cao-pi"
+          },
+          {
+            "text": "汉献帝",
+            "personId": "liu-xie-xiandi"
+          },
+          {
+            "text": "东汉",
+            "kind": "era",
+            "id": "eastern-han"
+          }
+        ]
+      }
     },
     {
       "id": "chibi-zhizhan",
@@ -418,7 +747,28 @@
           "part": "卷六十五",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "曹操",
+            "personId": "cao-cao"
+          },
+          {
+            "text": "周瑜",
+            "personId": "zhou-yu"
+          },
+          {
+            "text": "刘备",
+            "personId": "liu-bei"
+          },
+          {
+            "text": "赤壁",
+            "kind": "place",
+            "id": "chibi"
+          }
+        ]
+      }
     },
     {
       "id": "guandu-zhizhan",
@@ -471,7 +821,34 @@
           "part": "魏书·武帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "曹操",
+            "personId": "cao-cao"
+          },
+          {
+            "text": "袁绍",
+            "personId": "yuan-shao"
+          },
+          {
+            "text": "官渡",
+            "kind": "place",
+            "id": "guandu"
+          }
+        ],
+        "result": [
+          {
+            "text": "曹操",
+            "personId": "cao-cao"
+          },
+          {
+            "text": "袁绍",
+            "personId": "yuan-shao"
+          }
+        ]
+      }
     }
   ]
 }

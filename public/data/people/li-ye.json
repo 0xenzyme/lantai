@@ -187,7 +187,15 @@
           "part": "卷20上·本纪第二十上 昭宗",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李克用",
+            "personId": "li-ke-yong"
+          }
+        ]
+      }
     },
     {
       "id": "tianyou-yusi",
@@ -202,7 +210,15 @@
           "part": "卷20上·本纪第二十上 昭宗",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "朱全忠",
+            "personId": "zhu-wen"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -211,5 +227,30 @@
       "part": "卷20上·本纪第二十上 昭宗",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "李克用",
+      "personId": "li-ke-yong"
+    },
+    {
+      "text": "朱全忠",
+      "personId": "zhu-wen"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "凤翔",
+        "kind": "place",
+        "id": "fengxiang",
+        "occurrence": 1
+      },
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

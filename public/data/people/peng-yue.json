@@ -201,7 +201,20 @@
           "part": "卷090·魏豹彭越列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "项籍",
+            "personId": "xiang-yu"
+          },
+          {
+            "text": "垓下",
+            "kind": "place",
+            "id": "gaixia"
+          }
+        ]
+      }
     },
     {
       "id": "peng-yue-zhu",
@@ -230,5 +243,35 @@
       "part": "卷034·韩彭英卢吴传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "田荣",
+      "personId": "tian-rong"
+    },
+    {
+      "text": "项籍",
+      "personId": "xiang-yu"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "垓下",
+        "kind": "place",
+        "id": "gaixia"
+      },
+      {
+        "text": "邯郸",
+        "kind": "place",
+        "id": "handan"
+      },
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang",
+        "occurrence": 1
+      }
+    ]
+  }
 }

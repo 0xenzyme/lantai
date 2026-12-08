@@ -73,7 +73,15 @@
           "part": "卷19·元宗诸子传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李煜",
+            "personId": "li-yu-937"
+          }
+        ]
+      }
     },
     {
       "id": "held-in-song-capital",
@@ -87,7 +95,15 @@
           "part": "卷19·元宗诸子传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李煜",
+            "personId": "li-yu-937"
+          }
+        ]
+      }
     },
     {
       "id": "southern-tang-falls",
@@ -116,7 +132,16 @@
           "part": "卷478·南唐李氏世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "宋朝",
+            "kind": "era",
+            "id": "song"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -130,5 +155,29 @@
       "part": "卷478·南唐李氏世家",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "南唐元宗",
+      "personId": "li-jing-916"
+    },
+    {
+      "text": "李煜",
+      "personId": "li-yu-937"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "宋朝",
+        "kind": "era",
+        "id": "song"
+      },
+      {
+        "text": "金陵",
+        "kind": "place",
+        "id": "nanjing"
+      }
+    ]
+  }
 }

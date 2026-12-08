@@ -196,7 +196,16 @@
           "part": "卷三十六·本纪第三十六·光宗",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "临安",
+            "kind": "place",
+            "id": "hangzhou"
+          }
+        ]
+      }
     },
     {
       "id": "nei-chan-ji-wei",
@@ -275,5 +284,32 @@
       "part": "卷三百九十二·列传第一百五十一·赵汝愚",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "谢深甫",
+      "personId": "xie-shenfu"
+    },
+    {
+      "text": "留正",
+      "personId": "liu-zheng"
+    },
+    {
+      "text": "赵汝愚",
+      "personId": "zhao-ruyu"
+    },
+    {
+      "text": "韩侂胄",
+      "personId": "han-tuozhou"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "临安",
+        "kind": "place",
+        "id": "hangzhou"
+      }
+    ]
+  }
 }

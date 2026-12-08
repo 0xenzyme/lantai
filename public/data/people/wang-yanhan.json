@@ -70,7 +70,15 @@
           "part": "卷91·嗣王世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王审知",
+            "personId": "wang-shenzhi"
+          }
+        ]
+      }
     },
     {
       "id": "made-jiedushi",
@@ -112,7 +120,16 @@
           "part": "卷91·嗣王世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "福州",
+            "kind": "place",
+            "id": "fuzhou"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -126,5 +143,24 @@
       "part": "卷68·闽世家",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "王审知",
+      "personId": "wang-shenzhi"
+    },
+    {
+      "text": "王延钧",
+      "personId": "wang-yanjun"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "泉州",
+        "kind": "place",
+        "id": "quanzhou"
+      }
+    ]
+  }
 }

@@ -86,7 +86,7 @@ test('N12 375×667 移动端主路径可用', { timeout: 120_000 }, async (conte
   });
   await waitForServer();
   browser = await chromium.launch(launchOptions());
-  const page = await browser.newPage({ viewport });
+  const page = await browser.newPage({ viewport, isMobile: true, hasTouch: true });
   const pageErrors: string[] = [];
   page.on('pageerror', (error) => pageErrors.push(error.message));
 
@@ -94,13 +94,25 @@ test('N12 375×667 移动端主路径可用', { timeout: 120_000 }, async (conte
   await waitForTopic(page, '唐', 'tang');
   await assertNoHorizontalOverflow(page, '初始视图');
 
-  // 1. 打开筛选：按钮本身是触控目标，抽屉打开后搜索框获得焦点。
+  // 1. 触摸打开先看筛选，不唤起软键盘；外接键盘打开则可以直接搜索。
   await touchBox(page.locator('#btn-filter-toggle'), '筛选按钮');
-  await page.locator('#btn-filter-toggle').click();
+  await page.locator('#btn-filter-toggle').tap();
   await page.waitForFunction(() => document.querySelector('#lane-panel')?.classList.contains('open'));
-  await page.waitForFunction(() => document.activeElement?.id === 'search');
+  assert.equal(await page.evaluate(() => document.activeElement?.id), 'btn-filter-close');
   await touchBox(page.locator('#search'), '搜索框');
   await assertNoHorizontalOverflow(page, '筛选抽屉打开');
+
+  const done = page.locator('#btn-filter-close');
+  await touchBox(done, '筛选完成按钮');
+  await done.click();
+  assert.equal(await page.locator('#btn-filter-toggle').getAttribute('aria-expanded'), 'false');
+  assert.equal(await page.evaluate(() => document.activeElement?.id), 'btn-filter-toggle');
+  await page.keyboard.press('Enter');
+  assert.equal(await page.evaluate(() => document.activeElement?.id), 'search');
+  await page.keyboard.press('Escape');
+  await page.locator('#btn-filter-toggle').tap();
+  await page.locator('#search').tap();
+  assert.equal(await page.evaluate(() => document.activeElement?.id), 'search');
 
   // 2. 搜索人物并选中：结果项必须是可点的 44px 触控目标。
   await page.locator('#search').fill('李白');
@@ -150,4 +162,40 @@ test('N12 375×667 移动端主路径可用', { timeout: 120_000 }, async (conte
   await waitForTopic(page, '宋', 'song');
 
   assert.deepEqual(pageErrors, []);
+});
+
+test('320px 年表只留一个导出入口，键盘和触屏都能保存当前视窗', async (t) => {
+  const server = devServer();
+  t.after(() => server?.kill('SIGTERM'));
+  await waitForServer();
+  const browser = await chromium.launch(launchOptions());
+  t.after(() => browser.close());
+  const page = await browser.newPage({ viewport: { width: 320, height: 720 }, isMobile: true, hasTouch: true });
+  await page.goto(origin + '/timeline?topic=tang');
+  await waitForTopic(page, '唐', 'tang');
+  const toggle = page.getByRole('button', { name: '导出', exact: true });
+  const formats = page.locator('#timeline-export-formats');
+  assert.ok(!(await formats.isVisible()));
+  await touchBox(toggle, '导出');
+  await toggle.focus();
+  await page.keyboard.press('Enter');
+  await page.keyboard.press('Tab');
+  const png = formats.getByRole('button', { name: '导出 PNG' });
+  assert.ok(await png.evaluate((button) => button === document.activeElement));
+  const [image] = await Promise.all([page.waitForEvent('download'), page.keyboard.press('Enter')]);
+  assert.match(image.suggestedFilename(), /\.png$/);
+  assert.equal(await image.failure(), null);
+  assert.ok(await toggle.evaluate((button) => button === document.activeElement));
+
+  await toggle.tap();
+  await page.keyboard.press('Escape');
+  assert.ok(!(await formats.isVisible()));
+  await toggle.tap();
+  const svg = formats.getByRole('button', { name: '导出 SVG' });
+  await touchBox(svg, 'SVG');
+  await assertNoHorizontalOverflow(page, '导出菜单');
+  const [vector] = await Promise.all([page.waitForEvent('download'), svg.tap()]);
+  assert.match(vector.suggestedFilename(), /\.svg$/);
+  assert.equal(await vector.failure(), null);
+  assert.ok(!(await formats.isVisible()));
 });

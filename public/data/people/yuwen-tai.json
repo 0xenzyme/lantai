@@ -441,7 +441,20 @@
           "part": "文帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "高欢",
+            "personId": "gao-huan"
+          },
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          }
+        ]
+      }
     },
     {
       "id": "shayuan-zhizhan",
@@ -455,7 +468,15 @@
           "part": "文帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "高欢",
+            "personId": "gao-huan"
+          }
+        ]
+      }
     },
     {
       "id": "taoyue-yue",
@@ -470,7 +491,15 @@
           "part": "文帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "贺拔岳",
+            "personId": "heba-yue"
+          }
+        ]
+      }
     },
     {
       "id": "fubing-chuangzhi",
@@ -498,5 +527,32 @@
       "part": "宇文护传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "贺拔岳",
+      "personId": "heba-yue"
+    },
+    {
+      "text": "高欢",
+      "personId": "gao-huan"
+    },
+    {
+      "text": "苏绰",
+      "personId": "su-chuo"
+    },
+    {
+      "text": "宇文护",
+      "personId": "yuwen-hu"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

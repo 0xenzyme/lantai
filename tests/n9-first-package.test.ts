@@ -4,6 +4,7 @@ import { existsSync } from 'node:fs';
 import { join } from 'node:path';
 import test from 'node:test';
 import { chromium, type Browser, type Page } from 'playwright';
+import { AXIS_H, BAR_H, PAD_X, STRIP_H } from '../src/app/layout';
 
 const origin = process.env.N9_TEST_ORIGIN ?? 'http://127.0.0.1:5199';
 // 人物线瘦索引随详表扩写缓慢增长；现首包 gzip 约 206KB（2026-12 基线）。
@@ -166,12 +167,18 @@ test('N9 年表首包只加载瘦索引且 gzip 合计小于 200KB', { timeout: 
   });
   await page.goto(`${origin}/timeline?${tang}`);
   await page.waitForSelector('body[data-timeline-ready="true"]', { state: 'attached' });
-  // 在此视窗中，隋灭陈位于战事区第一行的 588—589 年处。行高与未隐藏泳道数会随内容扩充微调，纵向步进扫描相邻区间。
+  // 以真实画布的宽度定位 588—589 年的条形中点；右侧预览栏是否展开会改变横坐标。
+  const chart = page.locator('#chart');
+  const box = await chart.boundingBox();
+  assert.ok(box && box.width > 0 && box.height > 0, '年表画布应可见');
+  const from = Number(tang.get('from'));
+  const to = Number(tang.get('to'));
+  const x = PAD_X + ((588.5 - from) / (to - from)) * (box.width - 2 * PAD_X);
   const tooltip = page.locator('#tooltip');
   let tip = '';
-  for (let y = 336; y <= 420; y += 4) {
-    await page.locator('#chart').hover({ position: { x: 120, y } });
-    await page.waitForTimeout(120);
+  // 只扫描正文泳道，不命中顶部事件条。每步小于条高，兼容不同行距。
+  for (let y = AXIS_H + STRIP_H + 1; y < box.height; y += BAR_H / 2) {
+    await page.mouse.move(box.x + x, box.y + y);
     if (!(await tooltip.isVisible())) continue;
     tip = (await tooltip.innerText()).trim();
     if (tip.startsWith('隋灭陈')) break;

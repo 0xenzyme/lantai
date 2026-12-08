@@ -240,7 +240,23 @@
           "part": "卷22·朱景王杜马刘傅坚马列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "彭宠",
+            "personId": "peng-chong"
+          },
+          {
+            "text": "吴汉",
+            "personId": "wu-han"
+          },
+          {
+            "text": "王梁",
+            "personId": "wang-liang"
+          }
+        ]
+      }
     },
     {
       "id": "nanfa-liuyong",
@@ -261,7 +277,27 @@
           "part": "卷40",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "马武",
+            "personId": "ma-wu"
+          },
+          {
+            "text": "马成",
+            "personId": "ma-cheng"
+          },
+          {
+            "text": "王霸",
+            "personId": "wang-ba"
+          },
+          {
+            "text": "刘永",
+            "personId": "liu-yong-donghan"
+          }
+        ]
+      }
     },
     {
       "id": "wei-suiyang-bairi",
@@ -282,7 +318,15 @@
           "part": "卷41",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘永",
+            "personId": "liu-yong-donghan"
+          }
+        ]
+      }
     },
     {
       "id": "lanling-pangmeng",
@@ -308,7 +352,15 @@
           "part": "卷41",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "吴汉",
+            "personId": "wu-han"
+          }
+        ]
+      }
     },
     {
       "id": "hechi-shoujie",
@@ -334,7 +386,15 @@
           "part": "卷1下·光武帝纪第一下",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "来歙",
+            "personId": "lai-she"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -377,6 +437,40 @@
       "work": "资治通鉴",
       "part": "卷42",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "彭宠",
+      "personId": "peng-chong"
+    },
+    {
+      "text": "吴汉",
+      "personId": "wu-han"
+    },
+    {
+      "text": "王梁",
+      "personId": "wang-liang"
+    },
+    {
+      "text": "马武",
+      "personId": "ma-wu"
+    },
+    {
+      "text": "马成",
+      "personId": "ma-cheng"
+    },
+    {
+      "text": "王霸",
+      "personId": "wang-ba"
+    },
+    {
+      "text": "刘永",
+      "personId": "liu-yong-donghan"
+    },
+    {
+      "text": "来歙",
+      "personId": "lai-she"
     }
   ]
 }

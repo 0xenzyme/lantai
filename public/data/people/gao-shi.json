@@ -205,7 +205,15 @@
           "part": "艺文志",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "杜甫",
+            "personId": "du-fu"
+          }
+        ]
+      }
     },
     {
       "id": "yu-he-lan-jin-ming-shu",
@@ -267,7 +275,19 @@
           "part": "卷201·列传第一百二十六 文艺上 杜甫",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李白",
+            "personId": "li-bai"
+          },
+          {
+            "text": "杜甫",
+            "personId": "du-fu"
+          }
+        ]
+      }
     },
     {
       "id": "geshu-mufu",
@@ -293,7 +313,15 @@
           "part": "卷38·志第十八 地理一",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "哥舒翰",
+            "personId": "ge-shu-han"
+          }
+        ]
+      }
     },
     {
       "id": "tongguan-bishi",
@@ -313,7 +341,25 @@
           "part": "卷二百一十八",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "哥舒翰",
+            "personId": "ge-shu-han"
+          },
+          {
+            "text": "潼关",
+            "kind": "place",
+            "id": "tongguan"
+          },
+          {
+            "text": "成都",
+            "kind": "place",
+            "id": "chengdu"
+          }
+        ]
+      }
     },
     {
       "id": "jiannan-fangbo",
@@ -344,7 +390,16 @@
           "part": "卷二百二十三",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "成都",
+            "kind": "place",
+            "id": "chengdu"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -363,5 +418,58 @@
       "part": "卷二百一十七至二百二十三",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "李白",
+      "personId": "li-bai"
+    },
+    {
+      "text": "杜甫",
+      "personId": "du-fu"
+    },
+    {
+      "text": "哥舒翰",
+      "personId": "ge-shu-han"
+    },
+    {
+      "text": "唐玄宗",
+      "personId": "li-long-ji"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang",
+        "occurrence": 1
+      },
+      {
+        "text": "安史之乱",
+        "kind": "event",
+        "id": "anshi-zhiluan"
+      },
+      {
+        "text": "潼关",
+        "kind": "place",
+        "id": "tongguan"
+      },
+      {
+        "text": "成都",
+        "kind": "place",
+        "id": "chengdu"
+      },
+      {
+        "text": "扬州",
+        "kind": "place",
+        "id": "yangzhou"
+      },
+      {
+        "text": "江陵",
+        "kind": "place",
+        "id": "jiangling"
+      }
+    ]
+  }
 }

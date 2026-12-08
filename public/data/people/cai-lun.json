@@ -206,7 +206,15 @@
           "part": "宦者列传·蔡伦",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "邓太后",
+            "personId": "deng-sui"
+          }
+        ]
+      }
     },
     {
       "id": "jian-guang-zhi-si",
@@ -270,5 +278,24 @@
       "part": "卷050·汉纪四十二",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "刘庆",
+      "personId": "liu-qing"
+    },
+    {
+      "text": "邓太后",
+      "personId": "deng-sui"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "东汉",
+        "kind": "era",
+        "id": "eastern-han"
+      }
+    ]
+  }
 }

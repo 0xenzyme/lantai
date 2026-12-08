@@ -288,7 +288,15 @@
           "part": "卷92·河渠志二",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王安石",
+            "personId": "wang-anshi"
+          }
+        ]
+      }
     },
     {
       "id": "yuanfeng3-baxiang-zu",
@@ -352,5 +360,40 @@
       "part": "卷92·河渠志二",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "欧阳修",
+      "personId": "ou-yangxiu"
+    },
+    {
+      "text": "王安石",
+      "personId": "wang-anshi"
+    },
+    {
+      "text": "王韶",
+      "personId": "wang-shao"
+    },
+    {
+      "text": "司马光",
+      "personId": "sima-guang"
+    },
+    {
+      "text": "蔡确",
+      "personId": "cai-que"
+    },
+    {
+      "text": "郭逵",
+      "personId": "guo-kui"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "国子监",
+        "kind": "concept",
+        "id": "shuyuan-taixue"
+      }
+    ]
+  }
 }

@@ -1,4 +1,29 @@
 {
+  "proseLinks": {
+    "summary": [
+      {
+        "text": "完颜阿骨打",
+        "personId": "wanyan-aguda"
+      }
+    ],
+    "body": [
+      {
+        "text": "靖康之变",
+        "kind": "event",
+        "id": "jingkang-zhibian"
+      },
+      {
+        "text": "绍兴和议",
+        "kind": "event",
+        "id": "shaoxing-heyi"
+      },
+      {
+        "text": "蒙金战争",
+        "kind": "event",
+        "id": "mengjin-zhanzheng"
+      }
+    ]
+  },
   "id": "jin-chao",
   "name": "金",
   "from": 1115,
@@ -328,7 +353,19 @@
           "note": "记早期名号、编入降部及大定十五年重定户数。",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "完颜阿骨打",
+            "personId": "wanyan-aguda"
+          },
+          {
+            "text": "金世宗",
+            "personId": "wanyan-yong"
+          }
+        ]
+      }
     },
     {
       "id": "da-jin-jianguo",
@@ -377,7 +414,22 @@
           "part": "天祚皇帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "会宁",
+            "kind": "place",
+            "id": "huining"
+          }
+        ],
+        "result": [
+          {
+            "text": "完颜阿骨打",
+            "personId": "wanyan-aguda"
+          }
+        ]
+      }
     },
     {
       "id": "hushibugang-zhizhan",
@@ -432,7 +484,15 @@
           "part": "卷28·天祚皇帝紀二",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "完颜阿骨打",
+            "personId": "wanyan-aguda"
+          }
+        ]
+      }
     },
     {
       "id": "haishang-zhi-meng",

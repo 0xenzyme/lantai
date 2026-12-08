@@ -95,7 +95,16 @@
           "part": "卷086·晋纪八·永兴二年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          }
+        ]
+      }
     },
     {
       "id": "yongjia-1-zhen-changan",
@@ -154,5 +163,37 @@
       "part": "卷037·高密文献王泰",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "司马睿",
+      "personId": "sima-rui"
+    },
+    {
+      "text": "司马虓",
+      "personId": "sima-xiao"
+    },
+    {
+      "text": "司马保",
+      "personId": "sima-bao-nanyang"
+    },
+    {
+      "text": "刘粲",
+      "personId": "liu-can"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      },
+      {
+        "text": "邺城",
+        "kind": "place",
+        "id": "yecheng"
+      }
+    ]
+  }
 }

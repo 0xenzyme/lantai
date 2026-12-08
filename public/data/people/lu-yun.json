@@ -195,7 +195,19 @@
           "part": "卷054·陆云传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "成都王颖",
+            "personId": "sima-ying"
+          },
+          {
+            "text": "齐王冏",
+            "personId": "sima-jiong"
+          }
+        ]
+      }
     },
     {
       "id": "lu-yun-execution",
@@ -214,7 +226,15 @@
           "part": "卷085·晋纪七·太安二年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "陆机",
+            "personId": "lu-ji"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -242,6 +262,24 @@
       "work": "隋书",
       "part": "卷035·经籍志·集部",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "陆机",
+      "personId": "lu-ji"
+    },
+    {
+      "text": "张华",
+      "personId": "zhang-hua"
+    },
+    {
+      "text": "成都王颖",
+      "personId": "sima-ying"
+    },
+    {
+      "text": "齐王冏",
+      "personId": "sima-jiong"
     }
   ]
 }

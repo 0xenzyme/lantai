@@ -179,7 +179,19 @@
           "part": "卷01·周語上",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "芮良夫",
+            "personId": "rui-liangfu"
+          },
+          {
+            "text": "荣夷公",
+            "personId": "rong-yigong"
+          }
+        ]
+      }
     },
     {
       "id": "jian-bang",
@@ -234,7 +246,15 @@
           "part": "周紀·厲王",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "召穆公",
+            "personId": "shao-hu"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -252,6 +272,24 @@
       "work": "今本竹書紀年",
       "part": "周紀·厲王",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "周夷王",
+      "personId": "ji-xie"
+    },
+    {
+      "text": "荣夷公",
+      "personId": "rong-yigong"
+    },
+    {
+      "text": "虢公长父",
+      "personId": "guo-changfu"
+    },
+    {
+      "text": "芮良夫",
+      "personId": "rui-liangfu"
     }
   ]
 }

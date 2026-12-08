@@ -108,7 +108,16 @@
           "part": "彭城王义康传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "镇江",
+            "kind": "place",
+            "id": "zhenjiang"
+          }
+        ]
+      }
     },
     {
       "id": "liu-yikang-ancheng",
@@ -132,5 +141,24 @@
       "part": "彭城王义康传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "范晔",
+      "personId": "fan-ye"
+    },
+    {
+      "text": "檀道济",
+      "personId": "tan-daoji"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "东晋",
+        "kind": "era",
+        "id": "eastern-jin"
+      }
+    ]
+  }
 }

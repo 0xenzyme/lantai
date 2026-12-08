@@ -109,7 +109,16 @@
           "part": "蜀书·庞统法正传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "襄阳",
+            "kind": "place",
+            "id": "xiangyang"
+          }
+        ]
+      }
     },
     {
       "id": "leiyang",
@@ -130,7 +139,19 @@
           "part": "卷六十六·汉纪五十八",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "鲁肃",
+            "personId": "lu-su"
+          },
+          {
+            "text": "诸葛亮",
+            "personId": "zhuge-liang"
+          }
+        ]
+      }
     },
     {
       "id": "yizhou-zhizhan",
@@ -149,7 +170,15 @@
           "part": "卷六十七·汉纪五十九",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘璋",
+            "personId": "liu-zhang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -183,5 +212,40 @@
       "part": "卷六十七·汉纪五十九",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "诸葛孔明",
+      "personId": "zhuge-liang"
+    },
+    {
+      "text": "鲁肃",
+      "personId": "lu-su"
+    },
+    {
+      "text": "刘璋",
+      "personId": "liu-zhang"
+    },
+    {
+      "text": "张飞",
+      "personId": "zhang-fei"
+    },
+    {
+      "text": "赵云",
+      "personId": "zhao-yun"
+    },
+    {
+      "text": "法正",
+      "personId": "fa-zheng"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "襄阳",
+        "kind": "place",
+        "id": "xiangyang"
+      }
+    ]
+  }
 }

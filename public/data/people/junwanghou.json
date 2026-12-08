@@ -87,7 +87,15 @@
           "part": "卷005",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "齐襄王",
+            "personId": "tian-fa"
+          }
+        ]
+      }
     },
     {
       "id": "junwanghou-changping",
@@ -106,7 +114,16 @@
           "part": "卷005",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "长平",
+            "kind": "place",
+            "id": "changping"
+          }
+        ]
+      }
     },
     {
       "id": "junwanghou-death",
@@ -154,5 +171,25 @@
       "part": "六國年表",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "齐襄王",
+      "personId": "tian-fa"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "长平",
+        "kind": "place",
+        "id": "changping"
+      },
+      {
+        "text": "邯郸",
+        "kind": "place",
+        "id": "handan"
+      }
+    ]
+  }
 }

@@ -152,7 +152,15 @@
           "part": "卷071",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "张郃",
+            "personId": "zhang-he"
+          }
+        ]
+      }
     },
     {
       "id": "wei-jiangwei-taozhong",
@@ -167,7 +175,15 @@
           "part": "魏书·满田牵郭传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "姜维",
+            "personId": "jiang-wei"
+          }
+        ]
+      }
     },
     {
       "id": "jiaoping-baishui-taocheng",
@@ -187,7 +203,19 @@
           "part": "蜀书·邓艾传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "姜维",
+            "personId": "jiang-wei"
+          },
+          {
+            "text": "邓艾",
+            "personId": "deng-ai"
+          }
+        ]
+      }
     },
     {
       "id": "guo-huai-zhengyuan",
@@ -206,7 +234,15 @@
           "part": "卷076",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "陈泰",
+            "personId": "chen-tai"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -239,6 +275,32 @@
       "work": "资治通鉴",
       "part": "卷071",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "夏侯渊",
+      "personId": "xiahou-yuan"
+    },
+    {
+      "text": "张郃",
+      "personId": "zhang-he"
+    },
+    {
+      "text": "司马宣王",
+      "personId": "sima-yi"
+    },
+    {
+      "text": "姜维",
+      "personId": "jiang-wei"
+    },
+    {
+      "text": "陈泰",
+      "personId": "chen-tai"
+    },
+    {
+      "text": "魏延",
+      "personId": "wei-yan"
     }
   ]
 }

@@ -105,7 +105,16 @@
           "part": "卷79上·儒林列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "江陵",
+            "kind": "place",
+            "id": "jiangling"
+          }
+        ]
+      }
     },
     {
       "id": "jianwu-22-guangluxun-shou-taizi",
@@ -125,7 +134,15 @@
           "part": "卷43",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘庄",
+            "personId": "liu-zhuang"
+          }
+        ]
+      }
     },
     {
       "id": "jianwu-30-qigugu",
@@ -154,5 +171,20 @@
       "part": "卷43",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "桓荣",
+      "personId": "huan-rong"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "江陵",
+        "kind": "place",
+        "id": "jiangling"
+      }
+    ]
+  }
 }

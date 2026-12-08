@@ -91,7 +91,19 @@
           "part": "卷038·梁孝王肜",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "赵王伦",
+            "personId": "sima-lun"
+          },
+          {
+            "text": "周处",
+            "personId": "zhou-chu"
+          }
+        ]
+      }
     },
     {
       "id": "yongkang-1-feijiahou",
@@ -141,7 +153,15 @@
           "part": "卷038·梁孝王肜",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "赵王伦",
+            "personId": "sima-lun"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -149,6 +169,16 @@
       "work": "晋书",
       "part": "卷038·梁孝王肜",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "周处",
+      "personId": "zhou-chu"
+    },
+    {
+      "text": "赵王伦",
+      "personId": "sima-lun"
     }
   ]
 }

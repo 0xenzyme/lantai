@@ -222,7 +222,15 @@
           "part": "卷070",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "夏侯尚",
+            "personId": "xiahou-shang"
+          }
+        ]
+      }
     },
     {
       "id": "zhuge-liang-beifa",
@@ -251,7 +259,19 @@
           "part": "卷071",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "诸葛亮",
+            "personId": "zhuge-liang"
+          },
+          {
+            "text": "张郃",
+            "personId": "zhang-he"
+          }
+        ]
+      }
     },
     {
       "id": "zhen-wu-fashu",
@@ -330,5 +350,49 @@
       "part": "卷071",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "曹操",
+      "personId": "cao-cao"
+    },
+    {
+      "text": "曹洪",
+      "personId": "cao-hong"
+    },
+    {
+      "text": "夏侯尚",
+      "personId": "xiahou-shang"
+    },
+    {
+      "text": "陈群",
+      "personId": "chen-qun"
+    },
+    {
+      "text": "司马懿",
+      "personId": "sima-yi"
+    },
+    {
+      "text": "诸葛亮",
+      "personId": "zhuge-liang"
+    },
+    {
+      "text": "张郃",
+      "personId": "zhang-he"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      },
+      {
+        "text": "汉中",
+        "kind": "place",
+        "id": "hanzhong"
+      }
+    ]
+  }
 }

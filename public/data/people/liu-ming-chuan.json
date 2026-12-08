@@ -71,7 +71,20 @@
           "part": "卷416·刘铭传传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李鸿章",
+            "personId": "li-hongzhang"
+          },
+          {
+            "text": "上海",
+            "kind": "place",
+            "id": "shanghai"
+          }
+        ]
+      }
     },
     {
       "id": "liu-ming-chuan-ke-changzhou",
@@ -99,7 +112,15 @@
           "part": "卷416·刘铭传传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "曾国藩",
+            "personId": "zeng-guofan"
+          }
+        ]
+      }
     },
     {
       "id": "liu-ming-chuan-changyi-tielu",
@@ -166,5 +187,24 @@
       "part": "卷24·德宗本纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "李鸿章",
+      "personId": "li-hongzhang"
+    },
+    {
+      "text": "曾国藩",
+      "personId": "zeng-guofan"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "上海",
+        "kind": "place",
+        "id": "shanghai"
+      }
+    ]
+  }
 }

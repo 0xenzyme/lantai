@@ -103,7 +103,15 @@
           "part": "卷001",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "赵成侯",
+            "personId": "zhao-chenghou"
+          }
+        ]
+      }
     },
     {
       "id": "hanyi-ma",
@@ -116,7 +124,16 @@
           "part": "韓世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "马陵",
+            "kind": "place",
+            "id": "maling"
+          }
+        ]
+      }
     },
     {
       "id": "hanyi-hui",
@@ -129,7 +146,15 @@
           "part": "韓世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "魏惠王",
+            "personId": "wei-huiwang"
+          }
+        ]
+      }
     },
     {
       "id": "hanyi-hui2",
@@ -171,5 +196,28 @@
       "part": "韓世家",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "韩哀侯",
+      "personId": "han-aigong"
+    },
+    {
+      "text": "赵成侯",
+      "personId": "zhao-chenghou"
+    },
+    {
+      "text": "魏惠王",
+      "personId": "wei-huiwang"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "马陵",
+        "kind": "place",
+        "id": "maling"
+      }
+    ]
+  }
 }

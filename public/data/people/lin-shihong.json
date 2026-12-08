@@ -144,7 +144,19 @@
           "part": "卷八十七·列传第十二·林士弘",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "张善安",
+            "personId": "zhang-shanan"
+          },
+          {
+            "text": "萧铣",
+            "personId": "xiao-xian-583"
+          }
+        ]
+      }
     },
     {
       "id": "xiang-tang-bai-wang",
@@ -198,5 +210,24 @@
       "part": "卷一百九十·唐纪六",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "张善安",
+      "personId": "zhang-shanan"
+    },
+    {
+      "text": "萧铣",
+      "personId": "xiao-xian-583"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "隋朝",
+        "kind": "era",
+        "id": "sui"
+      }
+    ]
+  }
 }

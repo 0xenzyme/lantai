@@ -247,7 +247,15 @@
           "part": "卷002",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "燕文公",
+            "personId": "yan-wengong"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -261,5 +269,36 @@
       "note": "苏秦年代与《史记》年表冲突，从出土文献后置",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "韩宣王",
+      "personId": "han-xuanhuiwang"
+    },
+    {
+      "text": "楚威王",
+      "personId": "chu-weiwang"
+    },
+    {
+      "text": "秦惠王",
+      "personId": "ying-si"
+    },
+    {
+      "text": "燕易王",
+      "personId": "yan-yiwang"
+    },
+    {
+      "text": "燕文公",
+      "personId": "yan-wengong"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

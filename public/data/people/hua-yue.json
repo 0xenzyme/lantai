@@ -61,7 +61,15 @@
           "part": "襄公九年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "华元",
+            "personId": "hua-yuan"
+          }
+        ]
+      }
     },
     {
       "id": "huayue-xianghui",
@@ -89,7 +97,15 @@
           "part": "襄公十七年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "华臣",
+            "personId": "hua-chen"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -107,6 +123,16 @@
       "work": "春秋左傳正義",
       "part": "襄公十七年",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "华元",
+      "personId": "hua-yuan"
+    },
+    {
+      "text": "华臣",
+      "personId": "hua-chen"
     }
   ]
 }

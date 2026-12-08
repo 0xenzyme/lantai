@@ -152,7 +152,15 @@
           "part": "卷62",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "曹操",
+            "personId": "cao-cao"
+          }
+        ]
+      }
     },
     {
       "id": "shijiang-jinzhong",
@@ -167,7 +175,15 @@
           "part": "卷62 荀韩钟陈列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "孔融",
+            "personId": "kong-rong"
+          }
+        ]
+      }
     },
     {
       "id": "shang-shenjian",
@@ -246,5 +262,24 @@
       "part": "卷99 李大亮传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "曹操",
+      "personId": "cao-cao"
+    },
+    {
+      "text": "孔融",
+      "personId": "kong-rong"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "西汉",
+        "kind": "era",
+        "id": "western-han"
+      }
+    ]
+  }
 }

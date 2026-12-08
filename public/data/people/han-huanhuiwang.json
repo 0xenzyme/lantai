@@ -118,7 +118,16 @@
           "part": "卷005",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "长平",
+            "kind": "place",
+            "id": "changping"
+          }
+        ]
+      }
     },
     {
       "id": "hanhh-zhengguo",
@@ -136,7 +145,15 @@
           "part": "卷006",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "郑国",
+            "personId": "zheng-guo"
+          }
+        ]
+      }
     },
     {
       "id": "hanhh-death",
@@ -188,5 +205,32 @@
       "part": "卷006",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "韩釐王",
+      "personId": "han-xiwang"
+    },
+    {
+      "text": "秦昭王",
+      "personId": "ying-ji"
+    },
+    {
+      "text": "信陵君",
+      "personId": "wei-wuji"
+    },
+    {
+      "text": "郑国",
+      "personId": "zheng-guo"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "长平",
+        "kind": "place",
+        "id": "changping"
+      }
+    ]
+  }
 }

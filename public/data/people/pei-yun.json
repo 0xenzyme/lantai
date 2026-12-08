@@ -179,7 +179,19 @@
           "part": "裴蕴传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "裴矩",
+            "personId": "pei-ju"
+          },
+          {
+            "text": "虞世基",
+            "personId": "yu-shi-ji"
+          }
+        ]
+      }
     },
     {
       "id": "tui-an-xuangan",
@@ -198,7 +210,15 @@
           "part": "炀帝纪下",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "杨玄感",
+            "personId": "yang-xuan-gan"
+          }
+        ]
+      }
     },
     {
       "id": "jiangdu-nan",
@@ -218,7 +238,19 @@
           "part": "恭帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "宇文化及",
+            "personId": "yu-wen-huaji"
+          },
+          {
+            "text": "虞世基",
+            "personId": "yu-shi-ji"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -241,6 +273,32 @@
       "work": "隋书",
       "part": "炀帝纪下",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "裴矩",
+      "personId": "pei-ju"
+    },
+    {
+      "text": "虞世基",
+      "personId": "yu-shi-ji"
+    },
+    {
+      "text": "杨玄感",
+      "personId": "yang-xuan-gan"
+    },
+    {
+      "text": "薛道衡",
+      "personId": "xue-daoheng"
+    },
+    {
+      "text": "苏威",
+      "personId": "su-wei"
+    },
+    {
+      "text": "宇文化及",
+      "personId": "yu-wen-huaji"
     }
   ]
 }

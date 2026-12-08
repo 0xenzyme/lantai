@@ -225,7 +225,19 @@
           "part": "卷128·列传第十六 宋濂",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘基",
+            "personId": "liu-ji"
+          },
+          {
+            "text": "朱标",
+            "personId": "zhu-biao"
+          }
+        ]
+      }
     },
     {
       "id": "zongcai-xiu-yuanshi",
@@ -319,6 +331,24 @@
       "work": "明史",
       "part": "卷99·艺文四",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "朱元璋",
+      "personId": "zhu-yuanzhang"
+    },
+    {
+      "text": "李善长",
+      "personId": "li-shan-chang"
+    },
+    {
+      "text": "刘基",
+      "personId": "liu-ji"
+    },
+    {
+      "text": "朱标",
+      "personId": "zhu-biao"
     }
   ]
 }

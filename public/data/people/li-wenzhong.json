@@ -186,7 +186,15 @@
           "part": "卷1·太祖本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "张士诚",
+            "personId": "zhang-shicheng"
+          }
+        ]
+      }
     },
     {
       "id": "li-wenzhong-hangzhou",
@@ -221,7 +229,19 @@
           "part": "卷126·李文忠传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "常遇春",
+            "personId": "chang-yuchun"
+          },
+          {
+            "text": "徐达",
+            "personId": "xu-da"
+          }
+        ]
+      }
     },
     {
       "id": "li-wenzhong-yingchang",
@@ -236,7 +256,15 @@
           "part": "卷126·李文忠传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "徐达",
+            "personId": "xu-da"
+          }
+        ]
+      }
     },
     {
       "id": "li-wenzhong-helin",
@@ -260,5 +288,40 @@
       "part": "卷126·李文忠传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "邓愈",
+      "personId": "deng-yu-1377"
+    },
+    {
+      "text": "张士诚",
+      "personId": "zhang-shicheng"
+    },
+    {
+      "text": "常遇春",
+      "personId": "chang-yuchun"
+    },
+    {
+      "text": "徐达",
+      "personId": "xu-da"
+    },
+    {
+      "text": "李善长",
+      "personId": "li-shan-chang"
+    },
+    {
+      "text": "沐英",
+      "personId": "mu-ying"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "国子监",
+        "kind": "concept",
+        "id": "shuyuan-taixue"
+      }
+    ]
+  }
 }

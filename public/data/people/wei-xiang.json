@@ -146,7 +146,15 @@
           "part": "卷074·魏相丙吉传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "霍光",
+            "personId": "huo-guang"
+          }
+        ]
+      }
     },
     {
       "id": "yushi-dafu",
@@ -162,7 +170,15 @@
           "part": "卷074·魏相丙吉传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "丙吉",
+            "personId": "bing-ji"
+          }
+        ]
+      }
     },
     {
       "id": "chengxiang",
@@ -177,7 +193,19 @@
           "part": "卷074·魏相丙吉传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "霍光",
+            "personId": "huo-guang"
+          },
+          {
+            "text": "韦贤",
+            "personId": "wei-xian"
+          }
+        ]
+      }
     },
     {
       "id": "jian-xiongnu",
@@ -193,7 +221,15 @@
           "part": "卷074·魏相丙吉传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "赵充国",
+            "personId": "zhao-chongguo"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -202,5 +238,32 @@
       "part": "卷074·魏相丙吉传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "霍光",
+      "personId": "huo-guang"
+    },
+    {
+      "text": "丙吉",
+      "personId": "bing-ji"
+    },
+    {
+      "text": "韦贤",
+      "personId": "wei-xian"
+    },
+    {
+      "text": "赵充国",
+      "personId": "zhao-chongguo"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      }
+    ]
+  }
 }

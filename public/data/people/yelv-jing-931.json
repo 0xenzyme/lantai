@@ -172,7 +172,15 @@
           "part": "卷73·四夷附录·周世宗北伐",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "柴荣",
+            "personId": "chai-rong"
+          }
+        ]
+      }
     },
     {
       "id": "killed-at-huaizhou",
@@ -206,5 +214,36 @@
       "part": "卷290·后周纪一·广顺元年",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "耶律阮",
+      "personId": "yelv-ruan"
+    },
+    {
+      "text": "刘崇",
+      "personId": "liu-chong"
+    },
+    {
+      "text": "刘承钧",
+      "personId": "liu-chengjun"
+    },
+    {
+      "text": "周世宗",
+      "personId": "chai-rong"
+    },
+    {
+      "text": "耶律贤",
+      "personId": "yelv-xian"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "宋朝",
+        "kind": "era",
+        "id": "song"
+      }
+    ]
+  }
 }

@@ -256,7 +256,20 @@
           "part": "僖宗本纪、黄巢传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "黄巢",
+            "personId": "huang-chao"
+          },
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          }
+        ]
+      }
     },
     {
       "id": "shangyuanyi-tuwei",
@@ -271,7 +284,15 @@
           "part": "卷二百五十五",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "朱温",
+            "personId": "zhu-wen"
+          }
+        ]
+      }
     },
     {
       "id": "qinwang-jinwang",
@@ -301,7 +322,24 @@
           "part": "武皇纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "朱温",
+            "personId": "zhu-wen"
+          },
+          {
+            "text": "李存勖",
+            "personId": "li-cunxu"
+          },
+          {
+            "text": "朱温篡唐",
+            "kind": "event",
+            "id": "zhu-wen-dai-tang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -320,5 +358,46 @@
       "part": "卷200下·列传第一百五十下 黄巢",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "黄巢",
+      "personId": "huang-chao"
+    },
+    {
+      "text": "唐僖宗",
+      "personId": "li-xuan"
+    },
+    {
+      "text": "朱温",
+      "personId": "zhu-wen"
+    },
+    {
+      "text": "李存勖",
+      "personId": "li-cunxu"
+    },
+    {
+      "text": "刘仁恭",
+      "personId": "liu-ren-gong"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "黄巢起义",
+        "kind": "event",
+        "id": "huangchao-zhi-luan"
+      },
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      },
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

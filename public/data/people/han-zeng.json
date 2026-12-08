@@ -107,7 +107,16 @@
           "part": "卷068·霍光传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "霍光废昌邑王",
+            "kind": "event",
+            "id": "huoguang-fei-changyiwang"
+          }
+        ]
+      }
     },
     {
       "id": "ji-wudu-di",
@@ -285,5 +294,34 @@
       "part": "卷025·汉纪十七",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "常惠",
+      "personId": "chang-hui"
+    },
+    {
+      "text": "苏武",
+      "personId": "su-wu"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      },
+      {
+        "text": "酒泉",
+        "kind": "place",
+        "id": "jiuquan"
+      },
+      {
+        "text": "张掖",
+        "kind": "place",
+        "id": "zhangye"
+      }
+    ]
+  }
 }

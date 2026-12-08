@@ -97,7 +97,15 @@
           "part": "十二諸侯年表",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "晋悼公",
+            "personId": "jin-daogong"
+          }
+        ]
+      }
     },
     {
       "id": "weijiang-ronge",
@@ -150,7 +158,15 @@
           "part": "卷33",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "栾盈",
+            "personId": "luan-ying"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -183,6 +199,20 @@
       "work": "史記三家註",
       "part": "十二諸侯年表",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "晋悼公",
+      "personId": "jin-daogong"
+    },
+    {
+      "text": "栾黡",
+      "personId": "luan-yan"
+    },
+    {
+      "text": "栾盈",
+      "personId": "luan-ying"
     }
   ]
 }

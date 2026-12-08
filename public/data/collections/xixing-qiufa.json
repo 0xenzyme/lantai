@@ -1,4 +1,153 @@
 {
+  "proseLinks": {
+    "body": [
+      {
+        "text": "法显",
+        "personId": "fa-xian"
+      },
+      {
+        "text": "玄奘",
+        "personId": "xuan-zang"
+      },
+      {
+        "text": "义净",
+        "personId": "yi-jing"
+      }
+    ],
+    "summary": [
+      {
+        "text": "法显",
+        "personId": "fa-xian"
+      },
+      {
+        "text": "玄奘",
+        "personId": "xuan-zang"
+      },
+      {
+        "text": "义净",
+        "personId": "yi-jing"
+      }
+    ],
+    "listBasis": [
+      {
+        "text": "法显",
+        "personId": "fa-xian"
+      },
+      {
+        "text": "玄奘",
+        "personId": "xuan-zang"
+      },
+      {
+        "text": "义净",
+        "personId": "yi-jing"
+      },
+      {
+        "text": "鸠摩罗什",
+        "personId": "jiumo-luoshi"
+      },
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      }
+    ],
+    "member:fa-xian": [
+      {
+        "text": "金陵",
+        "kind": "place",
+        "id": "nanjing"
+      }
+    ],
+    "member:jiumo-luoshi": [
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      }
+    ],
+    "route:1": [
+      {
+        "text": "鸠摩罗什",
+        "personId": "jiumo-luoshi"
+      },
+      {
+        "text": "姑臧",
+        "kind": "place",
+        "id": "wuwei"
+      },
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      }
+    ],
+    "route:2": [
+      {
+        "text": "法显",
+        "personId": "fa-xian"
+      }
+    ],
+    "route:3": [
+      {
+        "text": "鸠摩罗什",
+        "personId": "jiumo-luoshi"
+      }
+    ],
+    "route:4": [
+      {
+        "text": "法显",
+        "personId": "fa-xian"
+      }
+    ],
+    "route:5": [
+      {
+        "text": "玄奘",
+        "personId": "xuan-zang"
+      }
+    ],
+    "route:6": [
+      {
+        "text": "玄奘",
+        "personId": "xuan-zang"
+      },
+      {
+        "text": "唐朝",
+        "kind": "era",
+        "id": "tang"
+      }
+    ],
+    "route:7": [
+      {
+        "text": "玄奘",
+        "personId": "xuan-zang"
+      }
+    ],
+    "route:8": [
+      {
+        "text": "义净",
+        "personId": "yi-jing"
+      },
+      {
+        "text": "法显",
+        "personId": "fa-xian"
+      },
+      {
+        "text": "玄奘",
+        "personId": "xuan-zang"
+      }
+    ],
+    "route:9": [
+      {
+        "text": "义净",
+        "personId": "yi-jing"
+      },
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  },
   "id": "xixing-qiufa",
   "status": "published",
   "name": "西行求法高僧",
@@ -251,7 +400,26 @@
         "nanjing",
         "jiangling"
       ],
-      "lane": ""
+      "lane": "",
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan",
+            "occurrence": 1
+          },
+          {
+            "text": "金陵",
+            "kind": "place",
+            "id": "nanjing"
+          }
+        ]
+      },
+      "aliases": [
+        "法显",
+        "沙门法显"
+      ]
     },
     {
       "id": "xuan-zang",
@@ -279,7 +447,12 @@
       "activePlaces": [
         "changan"
       ],
-      "lane": ""
+      "lane": "",
+      "aliases": [
+        "玄奘",
+        "陈玄奘",
+        "唐三藏"
+      ]
     },
     {
       "id": "yi-jing",
@@ -304,7 +477,25 @@
         "tang"
       ],
       "gender": "male",
-      "lane": ""
+      "lane": "",
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "唐朝",
+            "kind": "era",
+            "id": "tang"
+          },
+          {
+            "text": "泉州",
+            "kind": "place",
+            "id": "quanzhou"
+          }
+        ]
+      },
+      "aliases": [
+        "义净",
+        "释义净"
+      ]
     }
   ],
   "relatedPeopleRecords": [
@@ -335,7 +526,34 @@
         "wuwei",
         "changan"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "苻坚",
+          "personId": "fu-jian"
+        },
+        {
+          "text": "吕光",
+          "personId": "lv-guang"
+        },
+        {
+          "text": "姚兴",
+          "personId": "yao-xing"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan",
+            "occurrence": 1
+          }
+        ]
+      },
+      "aliases": [
+        "罗什"
+      ]
     }
   ],
   "resolvedRelations": [],
@@ -380,7 +598,26 @@
           "part": "方伎传·玄奘",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "玄奘",
+            "personId": "xuan-zang"
+          },
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          }
+        ],
+        "result": [
+          {
+            "text": "玄奘",
+            "personId": "xuan-zang"
+          }
+        ]
+      }
     }
   ]
 }

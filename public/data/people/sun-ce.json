@@ -236,7 +236,15 @@
           "part": "吴书·孙破虏讨逆传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "袁术",
+            "personId": "yuan-shu"
+          }
+        ]
+      }
     },
     {
       "id": "zeze-yuanshu",
@@ -256,7 +264,15 @@
           "part": "卷62 汉纪五十四",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "袁术",
+            "personId": "yuan-shu"
+          }
+        ]
+      }
     },
     {
       "id": "shou-feng-taoni-wuhou",
@@ -275,7 +291,15 @@
           "part": "卷62 汉纪五十四",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "曹操",
+            "personId": "cao-cao"
+          }
+        ]
+      }
     },
     {
       "id": "shaxian-po-huangzu",
@@ -295,7 +319,15 @@
           "part": "卷63 汉纪五十五",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "周瑜",
+            "personId": "zhou-yu"
+          }
+        ]
+      }
     },
     {
       "id": "yuci-tuojquan",
@@ -315,7 +347,15 @@
           "part": "卷63 汉纪五十五",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "张昭",
+            "personId": "zhang-zhao"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -349,5 +389,45 @@
       "part": "卷63 汉纪五十五",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "孙坚",
+      "personId": "sun-jian"
+    },
+    {
+      "text": "周瑜",
+      "personId": "zhou-yu"
+    },
+    {
+      "text": "吕范",
+      "personId": "lv-fan"
+    },
+    {
+      "text": "袁术",
+      "personId": "yuan-shu"
+    },
+    {
+      "text": "张昭",
+      "personId": "zhang-zhao"
+    },
+    {
+      "text": "曹操",
+      "personId": "cao-cao"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "寿春",
+        "kind": "place",
+        "id": "shouchun"
+      },
+      {
+        "text": "官渡",
+        "kind": "place",
+        "id": "guandu"
+      }
+    ]
+  }
 }

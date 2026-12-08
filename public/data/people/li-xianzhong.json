@@ -180,7 +180,15 @@
           "part": "卷三百六十七·李显忠传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "纥石烈志宁",
+            "personId": "heshilie-zhining"
+          }
+        ]
+      }
     },
     {
       "id": "li-xianzhong-wanren",
@@ -214,5 +222,38 @@
       "part": "卷一百二十至卷一百四十五",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "宋孝宗",
+      "personId": "zhao-shen"
+    },
+    {
+      "text": "张浚",
+      "personId": "zhang-jun"
+    },
+    {
+      "text": "纥石烈志宁",
+      "personId": "heshilie-zhining"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "西夏",
+        "kind": "era",
+        "id": "xixia"
+      },
+      {
+        "text": "临安",
+        "kind": "place",
+        "id": "hangzhou"
+      },
+      {
+        "text": "隆兴北伐",
+        "kind": "event",
+        "id": "longxing-beifa"
+      }
+    ]
+  }
 }

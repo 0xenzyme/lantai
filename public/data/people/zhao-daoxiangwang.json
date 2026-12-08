@@ -113,7 +113,23 @@
           "part": "卷006",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "孝成王",
+            "personId": "zhao-xiaochengwang"
+          },
+          {
+            "text": "乐乘",
+            "personId": "yue-cheng"
+          },
+          {
+            "text": "廉颇",
+            "personId": "lian-po"
+          }
+        ]
+      }
     },
     {
       "id": "zhao-dao-li-mu",
@@ -126,7 +142,15 @@
           "part": "趙世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李牧",
+            "personId": "li-mu"
+          }
+        ]
+      }
     },
     {
       "id": "zhao-dao-pangnuan",
@@ -139,7 +163,15 @@
           "part": "趙世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "庞煖",
+            "personId": "pang-nuan"
+          }
+        ]
+      }
     },
     {
       "id": "zhao-dao-death",
@@ -172,5 +204,36 @@
       "part": "卷006",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "赵孝成王",
+      "personId": "zhao-xiaochengwang"
+    },
+    {
+      "text": "廉颇",
+      "personId": "lian-po"
+    },
+    {
+      "text": "乐乘",
+      "personId": "yue-cheng"
+    },
+    {
+      "text": "李牧",
+      "personId": "li-mu"
+    },
+    {
+      "text": "庞煖",
+      "personId": "pang-nuan"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "寿春",
+        "kind": "place",
+        "id": "shouchun"
+      }
+    ]
+  }
 }

@@ -1,4 +1,5 @@
-import type { Accuracy, EventRecord, Person, Relation, Topic } from '../types';
+import type { Accuracy, BioLink, LinkedProse, EventRecord, Person, Relation, Topic } from '../types';
+import { linkedBiography, linkedProse } from '../site/components';
 import type { Library } from './model';
 import { EVENT_COLORS, SCALE_NAMES, SOURCE_KIND_NAMES, TYPE_NAMES, type Palette } from './skins';
 import { esc, fmtYear } from './util';
@@ -13,12 +14,13 @@ export interface CardContext {
 }
 
 /** 人物卡的字段来源：当前专题里的完整记录，或跨专题瘦索引。 */
-interface PersonView {
+interface PersonView extends LinkedProse {
   id: string;
   name: string;
   display: string;
   title?: string;
   bio?: string;
+  bioLinks?: BioLink[];
   lane?: string;
   birth?: number;
   death?: number;
@@ -95,7 +97,9 @@ export function renderPersonCard(ctx: CardContext, id: string): string {
   const life = `${edge(person.birth, person.birthAccuracy)} — ${edge(person.death, person.deathAccuracy)}`;
   const categories = (person.categories ?? []).map((item) => library.categoryNames.get(item) ?? item);
   const polities = (person.polity ?? []).map((item) => library.polityNames.get(item) ?? item);
-  const bio = cardBio(person.bio)?.trim();
+  const cached = library.personBio.get(id);
+  const biography = person.bio ? person : cached;
+  const bio = cardBio(biography?.bio)?.trim();
 
   const relationRows = relationsOf(ctx, id)
     .map((relation) => {
@@ -128,7 +132,7 @@ export function renderPersonCard(ctx: CardContext, id: string): string {
     ${categories.length > 0 ? `<div class="card-label">分类</div><div>${chips(categories)}</div>` : ''}
     ${polities.length > 0 ? `<div class="card-label">政权</div><div>${chips(polities)}</div>` : ''}
     ${(person.tags ?? []).length > 0 ? `<div class="card-label">标签</div><div>${chips(person.tags ?? [])}</div>` : ''}
-    <div class="card-label">简介</div><div class="card-bio" data-person-bio="${esc(id)}"${bio ? '' : ' data-bio-state="loading"'}>${bio ? esc(bio) : '正在读取传记…'}</div>
+    <div class="card-label">简介</div><div class="card-bio" data-person-bio="${esc(id)}"${bio ? '' : ' data-bio-state="loading"'}>${bio && biography ? linkedBiography(biography, [bio])[0] : '正在读取传记…'}</div>
     ${
       relationRows.length > 0
         ? `<div class="card-label-row"><span class="card-label">关系</span><button type="button" class="lt-btn-link-focus" data-action="toggle-focus">${ctx.focusMode ? '退出聚焦' : '仅看关联'}</button></div><div>${relationRows.join('<br>')}</div>`
@@ -137,7 +141,7 @@ export function renderPersonCard(ctx: CardContext, id: string): string {
     ${eventRows.length > 0 ? `<div class="card-label">生平事件</div><div>${eventRows.join('<br>')}${moreEvents > 0 ? `<div class="card-meta">另有 ${moreEvents} 条</div>` : ''}</div>` : ''}
     <div class="card-actions">
       <a class="tool" data-open-detail href="/people/${encodeURIComponent(id)}">查看详情</a>
-      <button type="button" class="tool lt-focus-toggle ${ctx.focusMode && !ctx.isCompared ? 'active' : ''}" data-action="toggle-focus">${ctx.focusMode && !ctx.isCompared ? '✕ 退出聚焦' : relationRows.length > 0 ? '🎯 仅看关联' : '🎯 仅看此人'}</button>
+      <button type="button" class="tool lt-focus-toggle ${ctx.focusMode && !ctx.isCompared ? 'active' : ''}" data-action="toggle-focus">${ctx.focusMode && !ctx.isCompared ? '退出聚焦' : relationRows.length > 0 ? '仅看关联' : '仅看此人'}</button>
       ${
         ctx.selectedPersonId && ctx.selectedPersonId !== id
           ? `<button type="button" class="tool lt-compare-toggle ${ctx.isCompared ? 'active' : ''}" data-action="toggle-compare" data-id="${esc(id)}">${ctx.isCompared ? '✓ 移除对比' : '+ 加入对比'}</button>`
@@ -203,8 +207,8 @@ export function renderEventCard(ctx: CardContext, event: EventRecord): string {
     ${event.place ? `<div class="card-label">地点</div><div>${esc(event.place)}${event.placeNow ? `<div class="card-meta">${esc(event.placeNow)}</div>` : ''}</div>` : ''}
     ${belligerents.length > 0 ? `<div class="card-label">交战方</div><div>${esc(belligerents.join(' ／ '))}</div>` : ''}
     ${commanders.length > 0 ? `<div class="card-label">主将</div><div>${commanders.join('、')}</div>` : ''}
-    ${event.result ? `<div class="card-label">结果</div><div>${esc(event.result)}</div>` : ''}
-    ${event.desc ? `<div class="card-label">描述</div><div>${esc(event.desc)}</div>` : ''}
+    ${event.result ? `<div class="card-label">结果</div><div>${linkedProse(event, 'result', event.result)}</div>` : ''}
+    ${event.desc ? `<div class="card-label">描述</div><div>${linkedProse(event, 'desc', event.desc)}</div>` : ''}
     ${parent ? `<div class="card-label">上级事件</div><div>${link('event', parent.id, parent.display || parent.name)}</div>` : ''}
     ${dynasties.length > 0 ? `<div class="card-label">朝代</div><div>${chips(dynasties)}</div>` : ''}
     ${(event.aliases ?? []).length > 0 ? `<div class="card-label">别名</div><div>${chips(event.aliases ?? [])}</div>` : ''}

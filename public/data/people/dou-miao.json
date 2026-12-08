@@ -241,7 +241,15 @@
           "part": "卷56 汉纪四十八",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "窦武",
+            "personId": "dou-wu"
+          }
+        ]
+      }
     },
     {
       "id": "qian-nangong-yuntai",
@@ -266,7 +274,19 @@
           "part": "卷56 汉纪四十八",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "窦武",
+            "personId": "dou-wu"
+          },
+          {
+            "text": "陈蕃",
+            "personId": "chen-fan"
+          }
+        ]
+      }
     },
     {
       "id": "beng-xuanling",
@@ -334,6 +354,24 @@
       "work": "资治通鉴",
       "part": "卷57 汉纪四十九",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "章德窦皇后",
+      "personId": "dou-zhangde"
+    },
+    {
+      "text": "窦武",
+      "personId": "dou-wu"
+    },
+    {
+      "text": "陈蕃",
+      "personId": "chen-fan"
+    },
+    {
+      "text": "段颎",
+      "personId": "duan-jian"
     }
   ]
 }

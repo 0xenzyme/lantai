@@ -1,4 +1,45 @@
 {
+  "proseLinks": {
+    "body": [
+      {
+        "text": "文成公主",
+        "personId": "wen-cheng-gongzhu"
+      },
+      {
+        "text": "金城公主",
+        "personId": "jincheng-gongzhu"
+      },
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      }
+    ],
+    "summary": [
+      {
+        "text": "金城公主",
+        "personId": "jincheng-gongzhu"
+      }
+    ],
+    "listBasis": [
+      {
+        "text": "王昭君",
+        "personId": "wang-zhaojun"
+      }
+    ],
+    "member:wang-zhaojun": [
+      {
+        "text": "宁胡阏氏",
+        "personId": "wang-zhaojun"
+      }
+    ],
+    "route:7": [
+      {
+        "text": "金城公主",
+        "personId": "jincheng-gongzhu"
+      }
+    ]
+  },
   "id": "heqin-gongzhu",
   "status": "published",
   "name": "和亲公主",
@@ -176,7 +217,22 @@
         "han"
       ],
       "gender": "female",
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "楚王戊",
+          "personId": "liu-wu-chu"
+        },
+        {
+          "text": "常惠",
+          "personId": "chang-hui"
+        }
+      ],
+      "aliases": [
+        "解忧公主",
+        "刘解忧",
+        "楚主"
+      ]
     },
     {
       "id": "wang-zhaojun",
@@ -200,7 +256,23 @@
         "xiongnu"
       ],
       "gender": "female",
-      "lane": ""
+      "lane": "",
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "敦煌",
+            "kind": "place",
+            "id": "dunhuang"
+          }
+        ]
+      },
+      "aliases": [
+        "王昭君",
+        "王嫱",
+        "王樯",
+        "王墙",
+        "宁胡阏氏"
+      ]
     },
     {
       "id": "wen-cheng-gongzhu",
@@ -225,7 +297,13 @@
         "tubo"
       ],
       "gender": "female",
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "李道宗",
+          "personId": "li-dao-zong"
+        }
+      ]
     },
     {
       "id": "jincheng-gongzhu",
@@ -254,7 +332,22 @@
         "tubo"
       ],
       "gender": "female",
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "唐中宗",
+          "personId": "li-xian"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "唐朝",
+            "kind": "era",
+            "id": "tang"
+          }
+        ]
+      }
     }
   ],
   "resolvedRelations": [],
@@ -352,7 +445,25 @@
           "note": "吐蕃迎亲使团至长安，始平则是中宗饯行之处。",
           "kind": "modern"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "唐中宗",
+            "personId": "li-xian"
+          },
+          {
+            "text": "金城公主",
+            "personId": "jincheng-gongzhu"
+          }
+        ],
+        "result": [
+          {
+            "text": "金城公主",
+            "personId": "jincheng-gongzhu"
+          }
+        ]
+      }
     },
     {
       "id": "wen-cheng-gongzhu-ru-zang",
@@ -398,7 +509,27 @@
           "part": "卷一百九十六",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "唐太宗",
+            "personId": "li-shimin"
+          },
+          {
+            "text": "文成公主",
+            "personId": "wen-cheng-gongzhu"
+          },
+          {
+            "text": "松赞干布",
+            "personId": "songzan-ganbu"
+          },
+          {
+            "text": "李道宗",
+            "personId": "li-dao-zong"
+          }
+        ]
+      }
     },
     {
       "id": "zhaojun-chusai",
@@ -446,7 +577,15 @@
           "part": "卷二十九",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "result": [
+          {
+            "text": "呼韩邪",
+            "personId": "hu-han-xie"
+          }
+        ]
+      }
     }
   ]
 }

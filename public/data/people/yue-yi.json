@@ -154,7 +154,15 @@
           "part": "樂毅列傳",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "燕昭王",
+            "personId": "ji-zhi"
+          }
+        ]
+      }
     },
     {
       "id": "yueyi-coalition",
@@ -181,7 +189,16 @@
           "part": "樂毅列傳",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "临淄",
+            "kind": "place",
+            "id": "linzi"
+          }
+        ]
+      }
     },
     {
       "id": "yueyi-zhao",
@@ -201,7 +218,23 @@
           "part": "卷004",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "燕惠王",
+            "personId": "ji-huiwang"
+          },
+          {
+            "text": "田单",
+            "personId": "tian-dan"
+          },
+          {
+            "text": "骑劫",
+            "personId": "qi-jie"
+          }
+        ]
+      }
     },
     {
       "id": "yueyi-letter",
@@ -214,7 +247,15 @@
           "part": "樂毅列傳",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "燕惠王",
+            "personId": "ji-huiwang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -228,5 +269,44 @@
       "part": "卷004",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "乐羊",
+      "personId": "yue-yang"
+    },
+    {
+      "text": "燕昭王",
+      "personId": "ji-zhi"
+    },
+    {
+      "text": "齐湣王",
+      "personId": "tian-di"
+    },
+    {
+      "text": "赵惠文王",
+      "personId": "zhao-he"
+    },
+    {
+      "text": "田单",
+      "personId": "tian-dan"
+    },
+    {
+      "text": "骑劫",
+      "personId": "qi-jie"
+    },
+    {
+      "text": "燕惠王",
+      "personId": "ji-huiwang"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "临淄",
+        "kind": "place",
+        "id": "linzi"
+      }
+    ]
+  }
 }

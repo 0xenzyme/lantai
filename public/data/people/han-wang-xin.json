@@ -132,7 +132,15 @@
           "part": "卷033·魏豹田儋韩王信传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "张良",
+            "personId": "zhang-liang"
+          }
+        ]
+      }
     },
     {
       "id": "li-wei-han-wang",
@@ -178,7 +186,20 @@
           "part": "卷010",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "项籍",
+            "personId": "xiang-yu"
+          },
+          {
+            "text": "荥阳",
+            "kind": "place",
+            "id": "xingyang"
+          }
+        ]
+      }
     },
     {
       "id": "xi-wang-taiyuan",
@@ -204,7 +225,16 @@
           "part": "卷011",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "晋阳",
+            "kind": "place",
+            "id": "taiyuan"
+          }
+        ]
+      }
     },
     {
       "id": "tongdi-baideng",
@@ -225,7 +255,21 @@
           "part": "卷011",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "晋阳",
+            "kind": "place",
+            "id": "taiyuan"
+          },
+          {
+            "text": "白登之围",
+            "kind": "event",
+            "id": "baideng-zhiwei"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -259,5 +303,43 @@
       "part": "卷012",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "张良",
+      "personId": "zhang-liang"
+    },
+    {
+      "text": "项籍",
+      "personId": "xiang-yu"
+    },
+    {
+      "text": "陈豨",
+      "personId": "chen-xi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "汉中",
+        "kind": "place",
+        "id": "hanzhong"
+      },
+      {
+        "text": "荥阳",
+        "kind": "place",
+        "id": "xingyang"
+      },
+      {
+        "text": "晋阳",
+        "kind": "place",
+        "id": "taiyuan"
+      },
+      {
+        "text": "白登之围",
+        "kind": "event",
+        "id": "baideng-zhiwei"
+      }
+    ]
+  }
 }

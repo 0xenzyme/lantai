@@ -167,7 +167,15 @@
           "part": "卷二百二十七·唐纪四十三",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "卢杞",
+            "personId": "lu-qi"
+          }
+        ]
+      }
     },
     {
       "id": "fengtian-mogu",
@@ -216,7 +224,15 @@
           "part": "卷一百三十八·列传第八十八·赵憬",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "赵憬",
+            "personId": "zhao-jing"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -299,6 +315,28 @@
       "work": "资治通鉴",
       "part": "卷二百三十五·唐纪五十一",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "元载",
+      "personId": "yuan-zai"
+    },
+    {
+      "text": "常衮",
+      "personId": "chang-gun"
+    },
+    {
+      "text": "卢杞",
+      "personId": "lu-qi"
+    },
+    {
+      "text": "浑瑊",
+      "personId": "hun-jian"
+    },
+    {
+      "text": "赵憬",
+      "personId": "zhao-jing"
     }
   ]
 }

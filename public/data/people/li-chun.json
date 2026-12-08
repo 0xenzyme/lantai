@@ -368,7 +368,24 @@
           "part": "宪宗纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "裴度",
+            "personId": "pei-du"
+          },
+          {
+            "text": "李愬",
+            "personId": "li-su"
+          },
+          {
+            "text": "元和中兴",
+            "kind": "event",
+            "id": "yuanhe-zhongxing"
+          }
+        ]
+      }
     },
     {
       "id": "li-chun-zhonghe",
@@ -392,5 +409,61 @@
       "part": "宪宗纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "王叔文",
+      "personId": "wang-shu-wen"
+    },
+    {
+      "text": "柳宗元",
+      "personId": "liu-zong-yuan"
+    },
+    {
+      "text": "刘禹锡",
+      "personId": "liu-yu-xi"
+    },
+    {
+      "text": "韦执谊",
+      "personId": "wei-zhi-yi"
+    },
+    {
+      "text": "杜黄裳",
+      "personId": "du-huang-shang"
+    },
+    {
+      "text": "武元衡",
+      "personId": "wu-yuan-heng"
+    },
+    {
+      "text": "李吉甫",
+      "personId": "li-ji-fu"
+    },
+    {
+      "text": "裴度",
+      "personId": "pei-du"
+    },
+    {
+      "text": "李愬",
+      "personId": "li-su"
+    },
+    {
+      "text": "吴元济",
+      "personId": "wu-yuan-ji"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      },
+      {
+        "text": "元和中兴",
+        "kind": "event",
+        "id": "yuanhe-zhongxing"
+      }
+    ]
+  }
 }

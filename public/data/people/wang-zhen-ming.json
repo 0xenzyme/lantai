@@ -188,7 +188,19 @@
           "part": "卷113·后妃一·诚孝昭皇后",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "杨荣",
+            "personId": "yang-rong"
+          },
+          {
+            "text": "杨士奇",
+            "personId": "yang-shiqi"
+          }
+        ]
+      }
     },
     {
       "id": "wang-zhen-liuqiu",
@@ -208,7 +220,20 @@
           "part": "卷10·英宗前纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "薛瑄",
+            "personId": "xue-xuan"
+          },
+          {
+            "text": "国子监",
+            "kind": "concept",
+            "id": "shuyuan-taixue"
+          }
+        ]
+      }
     },
     {
       "id": "tumu-zhibian",
@@ -227,7 +252,15 @@
           "part": "卷10·英宗前纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "也先",
+            "personId": "ye-xian"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -251,5 +284,32 @@
       "part": "卷113·后妃一·诚孝昭皇后",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "杨士奇",
+      "personId": "yang-shiqi"
+    },
+    {
+      "text": "杨荣",
+      "personId": "yang-rong"
+    },
+    {
+      "text": "薛瑄",
+      "personId": "xue-xuan"
+    },
+    {
+      "text": "也先",
+      "personId": "ye-xian"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "国子监",
+        "kind": "concept",
+        "id": "shuyuan-taixue"
+      }
+    ]
+  }
 }

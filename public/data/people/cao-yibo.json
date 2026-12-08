@@ -71,7 +71,15 @@
           "part": "管蔡世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "孝伯云",
+            "personId": "cao-xiaobo"
+          }
+        ]
+      }
     },
     {
       "id": "liwang-exile",
@@ -125,7 +133,15 @@
           "part": "周紀·厲王",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "幽伯彊",
+            "personId": "cao-youbo"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -153,6 +169,16 @@
       "work": "漢書",
       "part": "古今人表",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "孝伯云",
+      "personId": "cao-xiaobo"
+    },
+    {
+      "text": "幽伯彊",
+      "personId": "cao-youbo"
     }
   ]
 }

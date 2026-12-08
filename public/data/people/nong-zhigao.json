@@ -109,7 +109,20 @@
           "part": "卷十二·本纪第十二·仁宗四",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "狄青",
+            "personId": "di-qing"
+          },
+          {
+            "text": "广州",
+            "kind": "place",
+            "id": "guangzhou"
+          }
+        ]
+      }
     },
     {
       "id": "temo-yanxi-fuzhu",
@@ -153,5 +166,21 @@
       "part": "全篇",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "狄青",
+      "personId": "di-qing"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "广州",
+        "kind": "place",
+        "id": "guangzhou",
+        "occurrence": 2
+      }
+    ]
+  }
 }

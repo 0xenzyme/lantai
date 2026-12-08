@@ -85,7 +85,15 @@
           "part": "蜀书·二主妃子传·后主张皇后",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "敬哀皇后",
+            "personId": "jingai-zhang-hou"
+          }
+        ]
+      }
     },
     {
       "id": "yanxi-cehou",
@@ -124,5 +132,25 @@
       "part": "蜀书·二主妃子传·后主张皇后",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "张飞",
+      "personId": "zhang-fei"
+    },
+    {
+      "text": "敬哀皇后",
+      "personId": "jingai-zhang-hou"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang",
+        "occurrence": 1
+      }
+    ]
+  }
 }

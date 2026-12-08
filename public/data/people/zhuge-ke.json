@@ -243,7 +243,20 @@
           "part": "卷75 魏纪七",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "陆逊",
+            "personId": "lu-xun"
+          },
+          {
+            "text": "武昌",
+            "kind": "place",
+            "id": "wuchang"
+          }
+        ]
+      }
     },
     {
       "id": "taifu-dongxing",
@@ -268,7 +281,15 @@
           "part": "卷75 魏纪七",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "诸葛诞",
+            "personId": "zhuge-dan"
+          }
+        ]
+      }
     },
     {
       "id": "weixin-cheng",
@@ -323,7 +344,19 @@
           "part": "卷76 魏纪八",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "孙峻",
+            "personId": "sun-jun"
+          },
+          {
+            "text": "孙亮",
+            "personId": "sun-liang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -372,5 +405,48 @@
       "part": "卷34·志第二十九 经籍三",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "诸葛瑾",
+      "personId": "zhuge-jin"
+    },
+    {
+      "text": "孙权",
+      "personId": "sun-quan"
+    },
+    {
+      "text": "诸葛亮",
+      "personId": "zhuge-liang"
+    },
+    {
+      "text": "陆逊",
+      "personId": "lu-xun"
+    },
+    {
+      "text": "孙峻",
+      "personId": "sun-jun"
+    },
+    {
+      "text": "吕岱",
+      "personId": "lv-dai"
+    },
+    {
+      "text": "诸葛诞",
+      "personId": "zhuge-dan"
+    },
+    {
+      "text": "孙亮",
+      "personId": "sun-liang"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "武昌",
+        "kind": "place",
+        "id": "wuchang"
+      }
+    ]
+  }
 }

@@ -210,7 +210,16 @@
           "part": "卷四百一十二·孟珙传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "江陵",
+            "kind": "place",
+            "id": "jiangling"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -229,5 +238,39 @@
       "part": "卷一百六十七至卷一百七十一",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "窝阔台",
+      "personId": "wo-kuo-tai"
+    },
+    {
+      "text": "李庭芝",
+      "personId": "li-tingzhi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "宋朝",
+        "kind": "era",
+        "id": "song"
+      },
+      {
+        "text": "江陵",
+        "kind": "place",
+        "id": "jiangling"
+      },
+      {
+        "text": "靖康之变",
+        "kind": "event",
+        "id": "jingkang-zhibian"
+      },
+      {
+        "text": "襄阳",
+        "kind": "place",
+        "id": "xiangyang"
+      }
+    ]
+  }
 }

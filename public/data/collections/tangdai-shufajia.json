@@ -1,4 +1,70 @@
 {
+  "proseLinks": {
+    "body": [
+      {
+        "text": "欧阳询",
+        "personId": "ouyang-xun"
+      },
+      {
+        "text": "虞世南",
+        "personId": "yu-shi-nan"
+      },
+      {
+        "text": "褚遂良",
+        "personId": "chu-sui-liang"
+      },
+      {
+        "text": "颜真卿",
+        "personId": "yan-zhen-qing"
+      },
+      {
+        "text": "柳公权",
+        "personId": "liu-gong-quan"
+      }
+    ],
+    "summary": [
+      {
+        "text": "褚遂良",
+        "personId": "chu-sui-liang"
+      },
+      {
+        "text": "虞世南",
+        "personId": "yu-shi-nan"
+      },
+      {
+        "text": "欧阳询",
+        "personId": "ouyang-xun"
+      },
+      {
+        "text": "柳公权",
+        "personId": "liu-gong-quan"
+      }
+    ],
+    "member:yu-shi-nan": [
+      {
+        "text": "褚遂良",
+        "personId": "chu-sui-liang"
+      },
+      {
+        "text": "欧阳询",
+        "personId": "ouyang-xun"
+      }
+    ],
+    "member:liu-gong-quan": [
+      {
+        "text": "欧阳询",
+        "personId": "ouyang-xun"
+      },
+      {
+        "text": "虞世南",
+        "personId": "yu-shi-nan"
+      },
+      {
+        "text": "褚遂良",
+        "personId": "chu-sui-liang"
+      }
+    ]
+  },
   "id": "tangdai-shufajia",
   "status": "published",
   "name": "唐代书法大家",
@@ -83,7 +149,20 @@
       ],
       "gender": "male",
       "birthPlaceId": "changsha",
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "李渊",
+          "personId": "li-yuan"
+        },
+        {
+          "text": "陈叔达",
+          "personId": "chen-shu-da"
+        }
+      ],
+      "aliases": [
+        "信本"
+      ]
     },
     {
       "id": "yu-shi-nan",
@@ -112,7 +191,16 @@
         "yangzhou",
         "changan"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "房玄龄",
+          "personId": "fang-xuan-ling"
+        }
+      ],
+      "aliases": [
+        "虞世南"
+      ]
     },
     {
       "id": "chu-sui-liang",
@@ -141,7 +229,50 @@
         "tang"
       ],
       "gender": "male",
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "魏征",
+          "personId": "wei-zheng"
+        },
+        {
+          "text": "刘洎",
+          "personId": "liu-ji-xiang"
+        },
+        {
+          "text": "长孙无忌",
+          "personId": "zhangsun-wu-ji"
+        },
+        {
+          "text": "房玄龄",
+          "personId": "fang-xuan-ling"
+        },
+        {
+          "text": "李勣",
+          "personId": "xu-shi-ji"
+        },
+        {
+          "text": "许敬宗",
+          "personId": "xu-jingzong"
+        },
+        {
+          "text": "李义府",
+          "personId": "li-yi-fu"
+        },
+        {
+          "text": "韩瑗",
+          "personId": "han-yuan"
+        },
+        {
+          "text": "来济",
+          "personId": "lai-ji"
+        }
+      ],
+      "aliases": [
+        "褚遂良",
+        "褚登善",
+        "褚河南"
+      ]
     },
     {
       "id": "yan-zhen-qing",
@@ -170,7 +301,31 @@
       "activePlaces": [
         "fengxiang"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "李希烈",
+          "personId": "li-xilie"
+        },
+        {
+          "text": "柳公权",
+          "personId": "liu-gong-quan"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "凤翔",
+            "kind": "place",
+            "id": "fengxiang"
+          }
+        ]
+      },
+      "aliases": [
+        "颜真卿",
+        "颜清臣",
+        "颜鲁公"
+      ]
     },
     {
       "id": "liu-gong-quan",
@@ -194,7 +349,18 @@
         "tang"
       ],
       "gender": "male",
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "颜真卿",
+          "personId": "yan-zhen-qing"
+        }
+      ],
+      "aliases": [
+        "柳公权",
+        "柳诚悬",
+        "柳少师"
+      ]
     }
   ],
   "resolvedRelations": [],

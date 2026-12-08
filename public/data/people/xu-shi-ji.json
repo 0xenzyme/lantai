@@ -233,7 +233,15 @@
           "part": "李勣传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李密",
+            "personId": "li-mi"
+          }
+        ]
+      }
     },
     {
       "id": "dongtujue-zhanzheng",
@@ -247,7 +255,19 @@
           "part": "太宗本纪上、李勣传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李靖",
+            "personId": "li-jing"
+          },
+          {
+            "text": "颉利可汗",
+            "personId": "jie-li"
+          }
+        ]
+      }
     },
     {
       "id": "tang-taizong-zheng-gaogouli",
@@ -288,6 +308,40 @@
       "work": "新唐书",
       "part": "卷93·列传第十八 李勣",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "李密",
+      "personId": "li-mi"
+    },
+    {
+      "text": "李世民",
+      "personId": "li-shimin"
+    },
+    {
+      "text": "李靖",
+      "personId": "li-jing"
+    },
+    {
+      "text": "颉利可汗",
+      "personId": "jie-li"
+    },
+    {
+      "text": "李治",
+      "personId": "li-zhi"
+    },
+    {
+      "text": "褚遂良",
+      "personId": "chu-sui-liang"
+    },
+    {
+      "text": "薛仁贵",
+      "personId": "xue-ren-gui"
+    },
+    {
+      "text": "契苾何力",
+      "personId": "qi-bi-he-li"
     }
   ]
 }

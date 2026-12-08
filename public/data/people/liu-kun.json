@@ -101,7 +101,16 @@
           "part": "刘琨传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "晋阳",
+            "kind": "place",
+            "id": "taiyuan"
+          }
+        ]
+      }
     },
     {
       "id": "jinyang-attack",
@@ -114,7 +123,20 @@
           "part": "刘琨传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘粲",
+            "personId": "liu-can"
+          },
+          {
+            "text": "晋阳",
+            "kind": "place",
+            "id": "taiyuan"
+          }
+        ]
+      }
     },
     {
       "id": "zuti-beifa",
@@ -133,7 +155,15 @@
           "part": "刘琨传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "祖逖",
+            "personId": "zu-ti"
+          }
+        ]
+      }
     },
     {
       "id": "duan-pidi-campaign",
@@ -170,5 +200,34 @@
       "part": "刘琨传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "祖逖",
+      "personId": "zu-ti"
+    },
+    {
+      "text": "刘粲",
+      "personId": "liu-can"
+    },
+    {
+      "text": "石勒",
+      "personId": "shi-le"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan",
+        "occurrence": 1
+      },
+      {
+        "text": "晋阳",
+        "kind": "place",
+        "id": "taiyuan"
+      }
+    ]
+  }
 }

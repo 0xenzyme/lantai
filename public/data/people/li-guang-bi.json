@@ -121,7 +121,15 @@
           "part": "卷110·列传第六十 李光弼",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "史思明",
+            "personId": "shi-si-ming"
+          }
+        ]
+      }
     },
     {
       "id": "henyang-zhan",
@@ -161,5 +169,37 @@
       "part": "卷110·列传第六十 李光弼",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "哥舒翰",
+      "personId": "ge-shu-han"
+    },
+    {
+      "text": "安禄山",
+      "personId": "an-lu-shan"
+    },
+    {
+      "text": "郭子仪",
+      "personId": "guo-zi-yi"
+    },
+    {
+      "text": "史思明",
+      "personId": "shi-si-ming"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "灵武",
+        "kind": "place",
+        "id": "lingwu"
+      },
+      {
+        "text": "徐州",
+        "kind": "place",
+        "id": "xuzhou"
+      }
+    ]
+  }
 }

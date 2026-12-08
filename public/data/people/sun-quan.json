@@ -737,7 +737,27 @@
           "part": "卷63 汉纪五十五",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "张昭",
+            "personId": "zhang-zhao"
+          },
+          {
+            "text": "曹操",
+            "personId": "cao-cao"
+          },
+          {
+            "text": "周瑜",
+            "personId": "zhou-yu"
+          },
+          {
+            "text": "吕范",
+            "personId": "lv-fan"
+          }
+        ]
+      }
     },
     {
       "id": "chibi-po-cao",
@@ -757,7 +777,19 @@
           "part": "卷65 汉纪五十七",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "周瑜",
+            "personId": "zhou-yu"
+          },
+          {
+            "text": "刘备",
+            "personId": "liu-bei"
+          }
+        ]
+      }
     },
     {
       "id": "xi-jingzhou",
@@ -771,7 +803,15 @@
           "part": "吴书·吴主传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "吕蒙",
+            "personId": "lv-meng"
+          }
+        ]
+      }
     },
     {
       "id": "bai-wu-wang",
@@ -790,7 +830,15 @@
           "part": "卷69 魏纪一",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "魏文帝",
+            "personId": "cao-pi"
+          }
+        ]
+      }
     },
     {
       "id": "nanjiao-chengdi",
@@ -804,7 +852,15 @@
           "part": "吴书·吴主传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "长沙桓王",
+            "personId": "sun-ce"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -843,5 +899,82 @@
       "part": "卷75 魏纪七",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "孙坚",
+      "personId": "sun-jian"
+    },
+    {
+      "text": "孙策",
+      "personId": "sun-ce"
+    },
+    {
+      "text": "张昭",
+      "personId": "zhang-zhao"
+    },
+    {
+      "text": "曹操",
+      "personId": "cao-cao"
+    },
+    {
+      "text": "周瑜",
+      "personId": "zhou-yu"
+    },
+    {
+      "text": "吕范",
+      "personId": "lv-fan"
+    },
+    {
+      "text": "鲁肃",
+      "personId": "lu-su"
+    },
+    {
+      "text": "诸葛瑾",
+      "personId": "zhuge-jin"
+    },
+    {
+      "text": "刘备",
+      "personId": "liu-bei"
+    },
+    {
+      "text": "关羽",
+      "personId": "guan-yu"
+    },
+    {
+      "text": "吕蒙",
+      "personId": "lv-meng"
+    },
+    {
+      "text": "陆逊",
+      "personId": "lu-xun"
+    },
+    {
+      "text": "步夫人",
+      "personId": "bu-furen"
+    },
+    {
+      "text": "诸葛恪",
+      "personId": "zhuge-ke"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "襄阳",
+        "kind": "place",
+        "id": "xiangyang"
+      },
+      {
+        "text": "函谷关",
+        "kind": "place",
+        "id": "hanguguan"
+      },
+      {
+        "text": "武昌",
+        "kind": "place",
+        "id": "wuchang"
+      }
+    ]
+  }
 }

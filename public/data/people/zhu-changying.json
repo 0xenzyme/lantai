@@ -143,7 +143,20 @@
           "part": "卷104·诸王世表五",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "张献忠",
+            "personId": "zhang-xianzhong"
+          },
+          {
+            "text": "长沙",
+            "kind": "place",
+            "id": "changsha"
+          }
+        ]
+      }
     },
     {
       "id": "jian-guo-yi-qin",
@@ -177,5 +190,24 @@
       "part": "卷21·神宗本纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "张献忠",
+      "personId": "zhang-xianzhong"
+    },
+    {
+      "text": "永明王",
+      "personId": "zhu-youlang"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "长沙",
+        "kind": "place",
+        "id": "changsha"
+      }
+    ]
+  }
 }

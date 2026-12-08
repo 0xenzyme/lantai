@@ -322,7 +322,7 @@ test('M3 Chrome 核心路径、四档视口、键盘、异常与旧年表回归'
   });
   await page.goto(`${origin}/events/anshi-zhiluan`);
   await ready(page, '.lt-event-page');
-  await page.locator('a[data-entity-id="an-lu-shan"]').click();
+  await page.locator('#event-people').getByRole('link', { name: '安禄山', exact: true }).click();
   await page.goBack();
   await ready(page, '.lt-event-page');
   assert.equal(await page.locator('h1').innerText(), '安史之乱');

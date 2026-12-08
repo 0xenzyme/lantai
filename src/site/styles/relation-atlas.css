@@ -1,0 +1,131 @@
+.lt-atlas {
+  overflow: hidden;
+  border: 1px solid var(--lt-border-subtle);
+  border-radius: 10px;
+  background: var(--lt-paper);
+}
+
+.lt-atlas > svg {
+  width: 100%;
+  display: block;
+  height: 360px;
+  font-family: var(--font-sans);
+  text-anchor: middle;
+}
+
+.lt-atlas-wire,
+.lt-atlas-person {
+  outline: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.lt-atlas-wire,
+.lt-atlas-person[role='button'] {
+  cursor: pointer;
+}
+
+.lt-atlas-stroke {
+  fill: none;
+  stroke: var(--wire);
+  stroke-width: 1.8;
+}
+
+.lt-atlas-hit {
+  fill: none;
+  stroke: transparent;
+  stroke-width: 32;
+  pointer-events: stroke;
+}
+
+.lt-atlas-wire rect {
+  fill: var(--lt-paper);
+  stroke: var(--lt-border-subtle);
+}
+
+.lt-atlas-wire text {
+  font-size: 13px;
+  font-weight: 650;
+  fill: var(--wire);
+  pointer-events: none;
+}
+
+.lt-atlas-wire:is(:focus-visible, [aria-pressed='true']) .lt-atlas-stroke {
+  stroke-width: 3.4;
+}
+
+.lt-atlas-wire:is(:focus-visible, [aria-pressed='true']) rect {
+  stroke: var(--wire);
+  stroke-width: 2;
+}
+
+.lt-atlas-person {
+  touch-action: none;
+  user-select: none;
+}
+
+.lt-atlas-medallion {
+  fill: var(--lt-surface-sunken);
+  stroke: var(--lt-border);
+  stroke-width: 2;
+}
+
+.lt-atlas-nameplate {
+  fill: var(--lt-paper);
+}
+
+.lt-atlas-initial {
+  font-family: var(--font-serif);
+  fill: var(--lt-ink-secondary);
+}
+
+.lt-atlas-name {
+  fill: var(--lt-ink);
+  font-family: var(--font-serif);
+  font-weight: 700;
+}
+
+.lt-atlas-person:focus-visible .lt-atlas-medallion {
+  stroke: var(--lt-focus);
+  stroke-width: 3;
+}
+
+@media (hover: hover) {
+  .lt-atlas-person[role='button']:hover .lt-atlas-medallion {
+    stroke: var(--lt-accent-hover);
+    stroke-width: 3;
+  }
+  .lt-atlas-wire:hover .lt-atlas-stroke {
+    stroke-width: 3;
+  }
+  .lt-atlas-wire:hover rect {
+    stroke: var(--wire);
+  }
+}
+
+.lt-atlas-note {
+  border-top: 1px solid var(--lt-border-subtle);
+  background: var(--lt-surface);
+  color: var(--lt-ink-secondary);
+  padding: 10px 16px;
+  font-size: 14px;
+  line-height: 1.55;
+}
+.lt-atlas-note strong {
+  font: 650 17px var(--font-serif);
+  color: var(--lt-ink);
+}
+.lt-atlas-note span {
+  margin-inline-start: 12px;
+}
+.lt-atlas-note p {
+  margin: 4px 0 0;
+  color: var(--lt-ink);
+}
+.lt-atlas-note button {
+  font: inherit;
+  color: var(--lt-link);
+  background: none;
+  border: none;
+  text-decoration: underline;
+  cursor: pointer;
+}

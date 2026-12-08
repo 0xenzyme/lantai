@@ -169,7 +169,19 @@
           "part": "卷187·唐纪三",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "杜伏威",
+            "personId": "du-fuwei"
+          },
+          {
+            "text": "李子通",
+            "personId": "li-zitong"
+          }
+        ]
+      }
     },
     {
       "id": "fujiang-si",
@@ -189,7 +201,15 @@
           "part": "卷188·唐纪四",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李子通",
+            "personId": "li-zitong"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -217,6 +237,24 @@
       "work": "资治通鉴",
       "part": "卷188·唐纪四",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "宇文化及",
+      "personId": "yu-wen-huaji"
+    },
+    {
+      "text": "杨侗",
+      "personId": "yang-dong"
+    },
+    {
+      "text": "杜伏威",
+      "personId": "du-fuwei"
+    },
+    {
+      "text": "李子通",
+      "personId": "li-zitong"
     }
   ]
 }

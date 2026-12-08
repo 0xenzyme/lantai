@@ -112,7 +112,15 @@
           "part": "段韶传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "尉迟迥",
+            "personId": "yuchi-jiong"
+          }
+        ]
+      }
     },
     {
       "id": "duan-shao-wuping",
@@ -135,5 +143,30 @@
       "part": "段韶传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "高归彦",
+      "personId": "gao-guiyan"
+    },
+    {
+      "text": "尉迟迥",
+      "personId": "yuchi-jiong"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      },
+      {
+        "text": "晋阳",
+        "kind": "place",
+        "id": "taiyuan",
+        "occurrence": 1
+      }
+    ]
+  }
 }

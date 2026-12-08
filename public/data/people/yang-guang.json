@@ -755,7 +755,15 @@
           "part": "卷3·帝纪第三 炀帝纪上",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "杨素",
+            "personId": "yang-su"
+          }
+        ]
+      }
     },
     {
       "id": "dayunhe-kaozhuo",
@@ -769,7 +777,23 @@
           "part": "卷3·帝纪第三 炀帝纪上",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "杨素",
+            "personId": "yang-su"
+          },
+          {
+            "text": "杨达",
+            "personId": "yang-da"
+          },
+          {
+            "text": "宇文恺",
+            "personId": "yu-wen-kai"
+          }
+        ]
+      }
     },
     {
       "id": "sandian-zheng-gaoliuli",
@@ -783,7 +807,23 @@
           "part": "卷4·帝纪第四 炀帝纪下",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "麦铁杖",
+            "personId": "mai-tie-zhang"
+          },
+          {
+            "text": "宇文述",
+            "personId": "yu-wen-shu"
+          },
+          {
+            "text": "杨玄感",
+            "personId": "yang-xuan-gan"
+          }
+        ]
+      }
     },
     {
       "id": "yanmen-zhiwei",
@@ -797,7 +837,15 @@
           "part": "卷4·帝纪第四 炀帝纪下",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "始毕可汗",
+            "personId": "shibi-kehan"
+          }
+        ]
+      }
     },
     {
       "id": "jiangdu-zhibian",
@@ -811,7 +859,15 @@
           "part": "卷4·帝纪第四 炀帝纪下",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "宇文化及",
+            "personId": "yu-wen-huaji"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -840,5 +896,69 @@
       "part": "卷192",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "隋文帝杨坚",
+      "personId": "yang-jian"
+    },
+    {
+      "text": "独孤皇后",
+      "personId": "dugu-huanghou"
+    },
+    {
+      "text": "杨素",
+      "personId": "yang-su"
+    },
+    {
+      "text": "杨达",
+      "personId": "yang-da"
+    },
+    {
+      "text": "宇文恺",
+      "personId": "yu-wen-kai"
+    },
+    {
+      "text": "高颎",
+      "personId": "gao-jiong"
+    },
+    {
+      "text": "贺若弼",
+      "personId": "he-ruo-bi"
+    },
+    {
+      "text": "麦铁杖",
+      "personId": "mai-tie-zhang"
+    },
+    {
+      "text": "宇文述",
+      "personId": "yu-wen-shu"
+    },
+    {
+      "text": "杨玄感",
+      "personId": "yang-xuan-gan"
+    },
+    {
+      "text": "始毕可汗",
+      "personId": "shibi-kehan"
+    },
+    {
+      "text": "宇文化及",
+      "personId": "yu-wen-huaji"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "扬州",
+        "kind": "place",
+        "id": "yangzhou"
+      },
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      }
+    ]
+  }
 }

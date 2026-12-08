@@ -151,7 +151,15 @@
           "part": "世祖纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王琳",
+            "personId": "wang-lin"
+          }
+        ]
+      }
     },
     {
       "id": "chen-qian-zhou-di",
@@ -200,5 +208,28 @@
       "part": "卷169",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "陈武帝",
+      "personId": "chen-ba-xian"
+    },
+    {
+      "text": "王琳",
+      "personId": "wang-lin"
+    },
+    {
+      "text": "侯安都",
+      "personId": "hou-andu"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "侯景之乱",
+        "kind": "event",
+        "id": "houjing-zhi-luan"
+      }
+    ]
+  }
 }

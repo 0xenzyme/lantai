@@ -638,7 +638,15 @@
           "part": "蜀书·先主传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "周瑜",
+            "personId": "zhou-yu"
+          }
+        ]
+      }
     },
     {
       "id": "yizhou-zhizhan",
@@ -652,7 +660,20 @@
           "part": "蜀书·先主传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "法正",
+            "personId": "fa-zheng"
+          },
+          {
+            "text": "成都",
+            "kind": "place",
+            "id": "chengdu"
+          }
+        ]
+      }
     },
     {
       "id": "hanzhong-zhizhan",
@@ -666,7 +687,24 @@
           "part": "蜀书·先主传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "黄忠",
+            "personId": "huang-zhong"
+          },
+          {
+            "text": "夏侯渊",
+            "personId": "xiahou-yuan"
+          },
+          {
+            "text": "汉中",
+            "kind": "place",
+            "id": "hanzhong"
+          }
+        ]
+      }
     },
     {
       "id": "liubei-chengdi",
@@ -680,7 +718,15 @@
           "part": "蜀书·先主传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "诸葛亮",
+            "personId": "zhuge-liang"
+          }
+        ]
+      }
     },
     {
       "id": "yiling-zhizhan",
@@ -713,5 +759,94 @@
       "part": "卷七十",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "公孙瓒",
+      "personId": "gongsun-zan"
+    },
+    {
+      "text": "陶谦",
+      "personId": "tao-qian"
+    },
+    {
+      "text": "刘表",
+      "personId": "liu-biao"
+    },
+    {
+      "text": "诸葛亮",
+      "personId": "zhuge-liang"
+    },
+    {
+      "text": "关羽",
+      "personId": "guan-yu"
+    },
+    {
+      "text": "张飞",
+      "personId": "zhang-fei"
+    },
+    {
+      "text": "赵云",
+      "personId": "zhao-yun"
+    },
+    {
+      "text": "周瑜",
+      "personId": "zhou-yu"
+    },
+    {
+      "text": "刘璋",
+      "personId": "liu-zhang"
+    },
+    {
+      "text": "法正",
+      "personId": "fa-zheng"
+    },
+    {
+      "text": "庞统",
+      "personId": "pang-tong"
+    },
+    {
+      "text": "马超",
+      "personId": "ma-chao"
+    },
+    {
+      "text": "孙权",
+      "personId": "sun-quan"
+    },
+    {
+      "text": "吕蒙",
+      "personId": "lv-meng"
+    },
+    {
+      "text": "黄忠",
+      "personId": "huang-zhong"
+    },
+    {
+      "text": "夏侯渊",
+      "personId": "xiahou-yuan"
+    },
+    {
+      "text": "李严",
+      "personId": "li-yan-shu"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "徐州",
+        "kind": "place",
+        "id": "xuzhou"
+      },
+      {
+        "text": "成都",
+        "kind": "place",
+        "id": "chengdu"
+      },
+      {
+        "text": "汉中",
+        "kind": "place",
+        "id": "hanzhong"
+      }
+    ]
+  }
 }

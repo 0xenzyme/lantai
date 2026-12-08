@@ -61,7 +61,20 @@
           "part": "魏书·董二袁刘传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李傕",
+            "personId": "li-jue"
+          },
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          }
+        ]
+      }
     },
     {
       "id": "hou-jiangjun",
@@ -75,7 +88,15 @@
           "part": "魏书·董二袁刘传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李傕",
+            "personId": "li-jue"
+          }
+        ]
+      }
     },
     {
       "id": "xianggong-changan",
@@ -89,7 +110,16 @@
           "part": "魏书·董二袁刘传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          }
+        ]
+      }
     },
     {
       "id": "jianan2-si",
@@ -119,5 +149,26 @@
       "part": "卷72·李傕郭汜传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "李傕",
+      "personId": "li-jue"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "张掖",
+        "kind": "place",
+        "id": "zhangye"
+      },
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan",
+        "occurrence": 1
+      }
+    ]
+  }
 }

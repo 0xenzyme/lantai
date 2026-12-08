@@ -6,44 +6,14 @@
  *
  * 用法：npm run docs:screenshots
  */
-import { spawn } from 'node:child_process';
 import { mkdirSync } from 'node:fs';
-import { rm } from 'node:fs/promises';
+import { rename, rm } from 'node:fs/promises';
 import { join } from 'node:path';
 import { chromium } from 'playwright';
+import { createServer } from 'vite';
 
 const ROOT = join(import.meta.dirname, '..');
 const OUT = join(ROOT, '.github', 'assets');
-const PORT = 5197;
-const ORIGIN = `http://127.0.0.1:${PORT}`;
-
-function startDevServer() {
-  const server = spawn(
-    process.execPath,
-    [
-      join(ROOT, 'node_modules', 'vite', 'bin', 'vite.js'),
-      '--host',
-      '127.0.0.1',
-      '--port',
-      String(PORT),
-      '--strictPort',
-    ],
-    { cwd: ROOT, stdio: ['ignore', 'pipe', 'pipe'] },
-  );
-  return new Promise((resolve, reject) => {
-    const timer = setTimeout(() => reject(new Error('vite 启动超时')), 30_000);
-    const onData = (chunk) => {
-      if (chunk.toString().includes('Local:')) {
-        clearTimeout(timer);
-        resolve(server);
-      }
-    };
-    server.stdout.on('data', onData);
-    server.stderr.on('data', onData);
-    server.once('exit', () => reject(new Error('vite 提前退出')));
-  });
-}
-
 async function readyTimeline(page) {
   await page.waitForFunction(() => document.body.dataset.timelineReady === 'true');
   await page.waitForTimeout(900);
@@ -74,12 +44,22 @@ async function ensureCanvasContent(page, label) {
 }
 
 mkdirSync(OUT, { recursive: true });
-const server = await startDevServer();
-const browser = await chromium.launch();
+const server = await createServer({ root: ROOT, server: { host: '127.0.0.1', port: 0, open: false } });
+await server.listen();
+const ORIGIN = `http://127.0.0.1:${server.httpServer.address().port}`;
+let browser;
+async function localContext(options) {
+  const context = await browser.newContext(options);
+  await context.route('**/*', (route) =>
+    new URL(route.request().url()).origin === ORIGIN ? route.continue() : route.abort(),
+  );
+  return context;
+}
 try {
+  browser = await chromium.launch();
   // 1. 代表性场景（README 首图）：「诗书与释道」章节 + 李白选中，
   //    人物、战事、历史事件三条泳道齐全，详情卡打开。
-  const desktop = await browser.newContext({ viewport: { width: 1920, height: 1080 }, deviceScaleFactor: 2 });
+  const desktop = await localContext({ viewport: { width: 1920, height: 1080 }, deviceScaleFactor: 2 });
   const page = await desktop.newPage();
   await page.goto(`${ORIGIN}/timeline?topic=tang&view=wen&person=li-bai&from=650&to=830`);
   await readyTimeline(page);
@@ -89,7 +69,7 @@ try {
   await desktop.close();
 
   // 1b. 社交分享卡（og:image / twitter:image）：og 常用 1200x630，单倍缩放控制体积。
-  const og = await browser.newContext({ viewport: { width: 1200, height: 630 }, deviceScaleFactor: 1 });
+  const og = await localContext({ viewport: { width: 1200, height: 630 }, deviceScaleFactor: 1 });
   const ogPage = await og.newPage();
   await ogPage.goto(`${ORIGIN}/timeline?topic=tang&view=wen&person=li-bai&from=650&to=830`);
   await readyTimeline(ogPage);
@@ -99,7 +79,7 @@ try {
   await og.close();
 
   // 2. 全景规模感：唐全览，数百人生平同轴。
-  const detail = await browser.newContext({ viewport: { width: 1920, height: 1080 }, deviceScaleFactor: 2 });
+  const detail = await localContext({ viewport: { width: 1920, height: 1080 }, deviceScaleFactor: 2 });
   const detailPage = await detail.newPage();
   await detailPage.goto(`${ORIGIN}/timeline?topic=tang&from=580&to=980`);
   await readyTimeline(detailPage);
@@ -109,7 +89,7 @@ try {
   await detail.close();
 
   // 3. 移动端：375 宽主路径。
-  const mobile = await browser.newContext({
+  const mobile = await localContext({
     viewport: { width: 390, height: 844 },
     deviceScaleFactor: 2,
     isMobile: true,
@@ -127,7 +107,7 @@ try {
   // 录制中途重载会留白帧，空白时丢弃整个上下文重录。
   let videoFile = null;
   for (let attempt = 1; attempt <= 3 && !videoFile; attempt += 1) {
-    const video = await browser.newContext({
+    const video = await localContext({
       viewport: { width: 1920, height: 1080 },
       deviceScaleFactor: 1,
       recordVideo: { dir: OUT, size: { width: 1920, height: 1080 } },
@@ -161,16 +141,20 @@ try {
     await videoPage.mouse.move(600, 700, { steps: 14 });
     await videoPage.mouse.up();
     await videoPage.waitForTimeout(400);
-    await videoPage.mouse.click(940, 720);
+    await videoPage.locator('#search').fill('李白');
+    await videoPage.locator('#search').press('Enter');
+    await videoPage.locator('#card.show .card-title').filter({ hasText: '李白' }).waitFor();
     await videoPage.waitForTimeout(1200);
     videoFile = videoPage.video();
     await videoPage.close();
     await video.close();
   }
   if (!videoFile) throw new Error('[demo-video] 三次录制均为空白画布');
-  console.log(`video: ${await videoFile.path()}`);
+  const destination = join(OUT, 'timeline-demo.webm');
+  await rename(await videoFile.path(), destination);
+  console.log(`video: ${destination}`);
   console.log('screenshots done');
 } finally {
-  await browser.close();
-  server.kill('SIGTERM');
+  await browser?.close();
+  await server.close();
 }

@@ -217,7 +217,16 @@
           "part": "卷58",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      }
     },
     {
       "id": "guangzong-bingwu",
@@ -242,7 +251,23 @@
           "part": "卷58",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "卢植",
+            "personId": "lu-zhi-192"
+          },
+          {
+            "text": "皇甫嵩",
+            "personId": "huangfu-song"
+          },
+          {
+            "text": "张梁",
+            "personId": "zhang-liang-donghan"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -271,5 +296,44 @@
       "part": "卷58",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "杨赐",
+      "personId": "yang-ci"
+    },
+    {
+      "text": "刘陶",
+      "personId": "liu-tao"
+    },
+    {
+      "text": "卢植",
+      "personId": "lu-zhi-192"
+    },
+    {
+      "text": "皇甫嵩",
+      "personId": "huangfu-song"
+    },
+    {
+      "text": "朱儁",
+      "personId": "zhu-jun"
+    },
+    {
+      "text": "张梁",
+      "personId": "zhang-liang-donghan"
+    },
+    {
+      "text": "张宝",
+      "personId": "zhang-bao"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

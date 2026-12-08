@@ -1,13 +1,24 @@
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 import test from 'node:test';
 
-import { createLibrary, ensureLine, ensurePersonBio } from '../src/app/model';
-import { CONTRACT_VERSION, type EventLineView, type SearchRecord } from '../src/types';
+import { createLibrary, ensureLine, ensurePersonBio, topicForDynasty } from '../src/app/model';
+import { CONTRACT_VERSION, type Catalog, type EraDetail, type EventLineView, type SearchRecord } from '../src/types';
 import { catalog, event, eventLine } from './fixtures';
 
 function json(value: unknown, status = 200): Response {
   return new Response(JSON.stringify(value), { status, headers: { 'Content-Type': 'application/json' } });
 }
+
+test('底部朝代入口与每个断代的编目专题一致，未编专题的年代不借用邻近或并行政权', () => {
+  const index = JSON.parse(readFileSync('public/data/index.json', 'utf8')) as Catalog;
+  const dynasties = index.dynasties!;
+  for (const dynasty of dynasties) {
+    const detail = JSON.parse(readFileSync(`public/data/eras/${dynasty.id}.json`, 'utf8')) as EraDetail;
+    const topic = topicForDynasty({ topics: index.topics, dynasties }, dynasty.id);
+    assert.deepEqual(topic ? [topic.id] : [], detail.topics, dynasty.name);
+  }
+});
 
 test('瘦索引失败回退 people.json，事件线加载后补出事件检索', async () => {
   const personRow: SearchRecord = {
@@ -80,12 +91,12 @@ test('ensurePersonBio 缓存无传记但有生卒说明的详情，且加载失�
   shouldFail = true;
   const failed = await ensurePersonBio(library, 'duan-zhilian');
   assert.deepEqual(failed, { ok: false });
-  assert.equal(library.personNotes.has('duan-zhilian'), false);
+  assert.equal(library.personBio.has('duan-zhilian'), false);
 
   shouldFail = false;
   const first = await ensurePersonBio(library, 'duan-zhilian');
-  assert.deepEqual(first, { ok: true, bio: undefined, notes: ['《大理国史》记其卒年'] });
+  assert.deepEqual(first, { ok: true, bio: undefined, bioLinks: undefined, notes: ['《大理国史》记其卒年'] });
   const second = await ensurePersonBio(library, 'duan-zhilian');
-  assert.deepEqual(second, { ok: true, bio: undefined, notes: ['《大理国史》记其卒年'] });
+  assert.deepEqual(second, { ok: true, bio: undefined, bioLinks: undefined, notes: ['《大理国史》记其卒年'] });
   assert.equal(detailCalls, 2, '失败后允许重拉，成功无正文后二次打开应命中缓存');
 });

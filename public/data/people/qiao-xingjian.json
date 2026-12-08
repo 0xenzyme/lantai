@@ -261,7 +261,15 @@
           "part": "卷二百一十四·表第五·宰辅五",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "郑清之",
+            "personId": "zheng-qingzhi"
+          }
+        ]
+      }
     },
     {
       "id": "jiaxi-pingzhang",
@@ -310,5 +318,41 @@
       "part": "卷二百一十四·表第五·宰辅五",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "吕祖谦",
+      "personId": "lv-zuqian"
+    },
+    {
+      "text": "史弥远",
+      "personId": "shi-miyuan"
+    },
+    {
+      "text": "赵葵",
+      "personId": "zhao-kui"
+    },
+    {
+      "text": "郑清之",
+      "personId": "zheng-qingzhi"
+    },
+    {
+      "text": "李宗勉",
+      "personId": "li-zongmian"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "镇江",
+        "kind": "place",
+        "id": "zhenjiang"
+      },
+      {
+        "text": "襄阳",
+        "kind": "place",
+        "id": "xiangyang"
+      }
+    ]
+  }
 }

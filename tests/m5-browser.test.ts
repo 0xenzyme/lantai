@@ -36,6 +36,18 @@ before(async () => {
 
 after(() => sharedServer?.kill('SIGTERM'));
 
+function launchCollectionBrowser(): Promise<Browser> {
+  return chromium.launch({
+    executablePath:
+      process.env.CHROME_PATH ??
+      (process.platform === 'darwin' && existsSync('/Applications/Google Chrome.app/Contents/MacOS/Google Chrome')
+        ? '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'
+        : undefined),
+    headless: true,
+    args: ['--no-sandbox'],
+  });
+}
+
 async function ready(page: Page, selector = '#site-page[aria-busy="false"]'): Promise<void> {
   await page.waitForSelector(selector, { state: 'visible' });
 }
@@ -171,15 +183,7 @@ test('M5 Chrome 真实儒家传承、来源往返、键盘和响应式', { timeo
       } catch {}
       await new Promise((resolve) => setTimeout(resolve, 200));
     }
-    browser = await chromium.launch({
-      executablePath:
-        process.env.CHROME_PATH ??
-        (process.platform === 'darwin' && existsSync('/Applications/Google Chrome.app/Contents/MacOS/Google Chrome')
-          ? '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'
-          : undefined),
-      headless: true,
-      args: ['--no-sandbox'],
-    });
+    browser = await launchCollectionBrowser();
     const page = await browser.newPage({ viewport: { width: 1440, height: 900 } });
     page.on('pageerror', (error) => errors.push(error.message));
     await page.goto(`${origin}/collections`);
@@ -294,6 +298,7 @@ test('M5 Chrome 真实儒家传承、来源往返、键盘和响应式', { timeo
       '04',
       '05',
     ]);
+    assert.equal(await page.locator('[data-return-fallback]').innerText(), '← 返回搜索结果');
     await page.locator('[data-return-fallback]').click();
     await ready(page, '.lt-search-group');
     assert.match(page.url(), /type=collection/);
@@ -427,15 +432,7 @@ test('M5 Chrome 真实儒家传承、来源往返、键盘和响应式', { timeo
 });
 
 test('M5 Chrome 隔离 fixture 事件、作品、空状态与局部重试', { timeout: 75_000 }, async () => {
-  const browser = await chromium.launch({
-    executablePath:
-      process.env.CHROME_PATH ??
-      (process.platform === 'darwin' && existsSync('/Applications/Google Chrome.app/Contents/MacOS/Google Chrome')
-        ? '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'
-        : undefined),
-    headless: true,
-    args: ['--no-sandbox'],
-  });
+  const browser = await launchCollectionBrowser();
   try {
     const page = await browser.newPage({ viewport: { width: 1440, height: 900 } });
     const { collection, people } = fixtureCollection();
@@ -553,5 +550,155 @@ test('M5 Chrome 隔离 fixture 事件、作品、空状态与局部重试', { ti
     console.log(JSON.stringify({ result: 'passed', layer: 'isolated-fixture', note: 'not real historical content' }));
   } finally {
     await browser.close();
+  }
+});
+
+test('群像别名筛选同步图与列表，点击或触摸连线可读注记，清空恢复阅读', { timeout: 60_000 }, async () => {
+  const browser = await launchCollectionBrowser();
+  try {
+    for (const mobile of [false, true]) {
+      const page = await browser.newPage({
+        viewport: mobile ? { width: 390, height: 844 } : { width: 1440, height: 900 },
+        hasTouch: mobile,
+        isMobile: mobile,
+      });
+      const slug = mobile ? 'han-chu-san-jie' : 'san-su';
+      const id = mobile ? 'liu-bang' : 'su-shi';
+      const alias = mobile ? '沛公' : '东坡居士';
+      const expectedName = mobile ? '汉高祖' : '苏轼';
+      const original = `${origin}/collections/${slug}?tab=relations`;
+      await page.goto(original);
+      await ready(page, '#collection-person-query');
+      const query = page.getByRole('searchbox', { name: '查找人物' });
+      const graph = page.locator('.lt-relation-graph-container');
+      assert.equal(await graph.isVisible(), !mobile);
+      await query.scrollIntoViewIfNeeded();
+      await query.focus();
+      const scrollY = await page.evaluate(() => window.scrollY);
+      await query.fill('查无此名');
+      assert.equal(await page.locator('[data-collection-match-message]').innerText(), '本系列没有匹配的人物。');
+      await page.getByRole('button', { name: mobile ? '关系图' : '关系列表', exact: true }).click();
+      await query.press('Escape');
+      assert.equal(page.url(), original);
+      assert.equal(await graph.isVisible(), !mobile);
+      await query.fill(alias);
+      const choice = page.locator(`[data-collection-member-filter="${id}"]`);
+      assert.ok((await choice.innerText()).includes(alias));
+      if (mobile) await choice.tap();
+      else await query.press('Enter');
+      await page.locator(`.lt-relation-node.is-selected[data-member-id="${id}"]`).waitFor({ state: 'attached' });
+      assert.ok(
+        (await page.locator('.lt-relation-endpoints .is-located').allTextContents()).every(
+          (name) => name === expectedName,
+        ),
+      );
+      assert.ok((await page.locator('.lt-relation-endpoints .is-located').count()) > 0);
+      if (mobile) await page.getByRole('button', { name: '关系图', exact: true }).tap();
+      const edge = page.locator(`.lt-relation-edge[data-relation-source="${id}"]`).first();
+      await edge.focus();
+      const hit = edge.locator('.lt-collection-hit');
+      await hit.scrollIntoViewIfNeeded();
+      const point = await hit.evaluate((el) => {
+        const line = el as unknown as SVGLineElement;
+        return new DOMPoint(
+          (line.x1.baseVal.value + line.x2.baseVal.value) / 2,
+          (line.y1.baseVal.value + line.y2.baseVal.value) / 2,
+        )
+          .matrixTransform(line.getScreenCTM()!)
+          .toJSON();
+      });
+      if (mobile) await page.touchscreen.tap(point.x, point.y);
+      else {
+        await page.mouse.move(point.x, point.y);
+        assert.equal(await hit.evaluate((el, p) => document.elementFromPoint(p.x, p.y) === el, point), true);
+        await page.mouse.click(point.x, point.y);
+      }
+      const note = page.locator('#collection-edge-note article:visible');
+      assert.match(await note.innerText(), mobile ? /汉高祖 → 张良[\s\S]*运筹帷幄/ : /苏轼 与 苏洵[\s\S]*父子/);
+      await note.scrollIntoViewIfNeeded();
+      await noOverflow(page);
+      mkdirSync(screenshotDir, { recursive: true });
+      await page.screenshot({ path: join(screenshotDir, `collection-graph-${mobile ? 'touch' : 'desktop'}.png`) });
+      if (!mobile) {
+        const next = page.locator('.lt-relation-edge').nth(1);
+        await next.focus();
+        await page.keyboard.press('Enter');
+        assert.equal(await next.getAttribute('aria-pressed'), 'true');
+      }
+      await page.getByRole('button', { name: '清空', exact: true }).click();
+      await page.waitForURL(original);
+      await ready(page, '#collection-person-query');
+      assert.equal(await query.inputValue(), '');
+      assert.equal(await graph.isVisible(), !mobile);
+      assert.equal(await page.locator('.lt-relation-node.is-selected').count(), 0);
+      await page.waitForFunction((y) => Math.abs(window.scrollY - y) <= 2, scrollY);
+      await page.close();
+    }
+  } finally {
+    await browser.close();
+  }
+});
+
+test('长群像名录按姓名和别名查找，返回与清空保留原来的阅读位置', { timeout: 60_000 }, async (t) => {
+  const browser = await launchCollectionBrowser();
+  t.after(() => browser.close());
+  for (const mobile of [false, true]) {
+    const page = await browser.newPage({
+      viewport: mobile ? { width: 390, height: 844 } : { width: 1440, height: 900 },
+      hasTouch: mobile,
+      isMobile: mobile,
+      reducedMotion: 'reduce',
+    });
+    const activate = (link: import('playwright').Locator) => (mobile ? link.tap() : link.click());
+    await page.goto(`${origin}/collections/yuntai-ershiba-jiang?tab=members`);
+    const section = page.locator('[data-person-roster="collection"]');
+    const input = section.getByRole('searchbox');
+    const rows = section.locator('[data-roster-name]:visible');
+    const original = section.locator('[data-roster-name]').nth(14);
+    await original.evaluate(async (row) => {
+      await document.fonts.ready;
+      row.scrollIntoView({ block: 'center', behavior: 'instant' });
+    });
+    const getTop = () => original.evaluate((row) => row.getBoundingClientRect().top);
+    const before = await getTop();
+    await activate(input);
+    await input.fill('刘隆');
+    assert.equal(await rows.count(), 1);
+    await input.fill('无人名配得上');
+    assert.equal(await rows.count(), 0);
+    await section.getByText(/没有匹配的人物/).waitFor();
+    await input.fill('刘元伯');
+    const found = rows.getByRole('link', { name: '刘隆', exact: true });
+    assert.equal(await rows.count(), 1);
+    await rows.getByText('别名：刘元伯').waitFor();
+    assert.match(await section.getByRole('status').innerText(), /1 \/ 28/);
+    const detailTop = await found.evaluate((link) => link.getBoundingClientRect().top);
+    const dir = process.env.M5_ROSTER_SCREENSHOTS;
+    if (dir) {
+      mkdirSync(dir, { recursive: true });
+      await page.screenshot({ path: join(dir, `roster-${mobile ? 'mobile' : 'desktop'}.png`) });
+    }
+    await activate(found);
+    await page.waitForURL('**/people/liu-long');
+    await ready(page, '.lt-person-page');
+    if (mobile) await activate(page.locator('button[data-return-fallback]'));
+    else await page.goBack();
+    await found.waitFor();
+    assert.equal(await input.inputValue(), '刘元伯');
+    assert.ok(await found.evaluate((link) => link === document.activeElement));
+    const returned = await found.evaluate((link) => link.getBoundingClientRect().top);
+    assert.ok(Math.abs(returned - detailTop) <= 2, `返回：${detailTop} → ${returned}`);
+    await activate(section.getByRole('button', { name: '清空查找' }));
+    const after = await getTop();
+    assert.equal(await rows.count(), 28);
+    assert.ok(Math.abs(before - after) <= 2, `清空：${before} → ${after}`);
+    await noOverflow(page);
+    t.diagnostic(
+      `${mobile ? '触屏' : '桌面'}·刘隆返回 ${detailTop}→${returned} px；第15位成员清空 ${before}→${after} px`,
+    );
+    await page.goto(`${origin}/collections/san-su?tab=members`);
+    await ready(page, '#collection-members');
+    assert.equal(await page.getByRole('searchbox', { name: '查找名录中的人物' }).count(), 0);
+    await page.close();
   }
 });

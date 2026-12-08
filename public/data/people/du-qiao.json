@@ -183,7 +183,19 @@
           "part": "卷052·汉纪四十四",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李固",
+            "personId": "li-gu"
+          },
+          {
+            "text": "梁冀",
+            "personId": "liang-ji"
+          }
+        ]
+      }
     },
     {
       "id": "taizi-taifu-gaofan",
@@ -224,7 +236,15 @@
           "part": "卷052·汉纪四十四",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "梁冀",
+            "personId": "liang-ji"
+          }
+        ]
+      }
     },
     {
       "id": "benchu-yili-qinghewang",
@@ -239,7 +259,23 @@
           "part": "卷053·汉纪四十五",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李固",
+            "personId": "li-gu"
+          },
+          {
+            "text": "胡广",
+            "personId": "hu-guang"
+          },
+          {
+            "text": "清河王蒜",
+            "personId": "liu-suan"
+          }
+        ]
+      }
     },
     {
       "id": "jianhe-taiwei-siyu",
@@ -259,7 +295,23 @@
           "part": "卷053·汉纪四十五",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "胡广",
+            "personId": "hu-guang"
+          },
+          {
+            "text": "梁冀",
+            "personId": "liang-ji"
+          },
+          {
+            "text": "李固",
+            "personId": "li-gu"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -297,6 +349,32 @@
       "work": "资治通鉴",
       "part": "卷053·汉纪四十五",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "杨震",
+      "personId": "yang-zhen"
+    },
+    {
+      "text": "李固",
+      "personId": "li-gu"
+    },
+    {
+      "text": "梁冀",
+      "personId": "liang-ji"
+    },
+    {
+      "text": "刘炳",
+      "personId": "liu-bing"
+    },
+    {
+      "text": "胡广",
+      "personId": "hu-guang"
+    },
+    {
+      "text": "清河王蒜",
+      "personId": "liu-suan"
     }
   ]
 }

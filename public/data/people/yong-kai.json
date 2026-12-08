@@ -93,7 +93,19 @@
           "part": "卷70·魏纪二",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "孟获",
+            "personId": "meng-huo"
+          },
+          {
+            "text": "高定",
+            "personId": "gao-ding"
+          }
+        ]
+      }
     },
     {
       "id": "nanzheng-zhanshi",
@@ -108,7 +120,15 @@
           "part": "卷70·魏纪二",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "高定",
+            "personId": "gao-ding"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -121,6 +141,16 @@
       "work": "资治通鉴",
       "part": "卷70·魏纪二",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "孟获",
+      "personId": "meng-huo"
+    },
+    {
+      "text": "高定",
+      "personId": "gao-ding"
     }
   ]
 }

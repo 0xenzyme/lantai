@@ -294,7 +294,25 @@
           "part": "卷057·绛侯周勃世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "陈豨",
+            "personId": "chen-xi"
+          },
+          {
+            "text": "汉中",
+            "kind": "place",
+            "id": "hanzhong"
+          },
+          {
+            "text": "代郡",
+            "kind": "place",
+            "id": "daijun"
+          }
+        ]
+      }
     },
     {
       "id": "gaixia-zhizhan",
@@ -308,7 +326,19 @@
           "part": "卷057·绛侯周勃世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "项羽",
+            "personId": "xiang-yu"
+          },
+          {
+            "text": "淮阴侯",
+            "personId": "han-xin"
+          }
+        ]
+      }
     },
     {
       "id": "zhulv-zhiluan",
@@ -322,7 +352,27 @@
           "part": "卷057·绛侯周勃世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "吕禄",
+            "personId": "lv-lu"
+          },
+          {
+            "text": "吕产",
+            "personId": "lv-chan"
+          },
+          {
+            "text": "陈平",
+            "personId": "chen-ping"
+          },
+          {
+            "text": "刘恒",
+            "personId": "liu-heng"
+          }
+        ]
+      }
     },
     {
       "id": "zhou-bo-zu",
@@ -337,7 +387,15 @@
           "part": "卷057·绛侯周勃世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "薄太后",
+            "personId": "bo-ji"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -351,5 +409,54 @@
       "part": "卷040·张陈王周传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "项羽",
+      "personId": "xiang-yu"
+    },
+    {
+      "text": "陈豨",
+      "personId": "chen-xi"
+    },
+    {
+      "text": "吕禄",
+      "personId": "lv-lu"
+    },
+    {
+      "text": "吕产",
+      "personId": "lv-chan"
+    },
+    {
+      "text": "陈平",
+      "personId": "chen-ping"
+    },
+    {
+      "text": "刘恒",
+      "personId": "liu-heng"
+    },
+    {
+      "text": "薄太后",
+      "personId": "bo-ji"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "咸阳",
+        "kind": "place",
+        "id": "xianyang"
+      },
+      {
+        "text": "汉中",
+        "kind": "place",
+        "id": "hanzhong"
+      },
+      {
+        "text": "代郡",
+        "kind": "place",
+        "id": "daijun"
+      }
+    ]
+  }
 }

@@ -274,7 +274,20 @@
           "part": "卷59",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "袁术",
+            "personId": "yuan-shu"
+          },
+          {
+            "text": "襄阳",
+            "kind": "place",
+            "id": "xiangyang"
+          }
+        ]
+      }
     },
     {
       "id": "bai-zhen-nan-jiangjun-jingzhou-mu",
@@ -298,7 +311,20 @@
           "part": "卷60",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李傕",
+            "personId": "li-jue"
+          },
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          }
+        ]
+      }
     },
     {
       "id": "pan-ping-zhang-xian",
@@ -352,7 +378,19 @@
           "part": "卷63",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "袁绍",
+            "personId": "yuan-shao"
+          },
+          {
+            "text": "曹操",
+            "personId": "cao-cao"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -396,5 +434,62 @@
       "part": "卷65",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "张俭",
+      "personId": "zhang-jian"
+    },
+    {
+      "text": "何进",
+      "personId": "he-jin"
+    },
+    {
+      "text": "孙坚",
+      "personId": "sun-jian"
+    },
+    {
+      "text": "袁术",
+      "personId": "yuan-shu"
+    },
+    {
+      "text": "李傕",
+      "personId": "li-jue"
+    },
+    {
+      "text": "张济",
+      "personId": "zhang-ji"
+    },
+    {
+      "text": "曹操",
+      "personId": "cao-cao"
+    },
+    {
+      "text": "袁绍",
+      "personId": "yuan-shao"
+    },
+    {
+      "text": "刘备",
+      "personId": "liu-bei"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "襄阳",
+        "kind": "place",
+        "id": "xiangyang"
+      },
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      },
+      {
+        "text": "官渡",
+        "kind": "place",
+        "id": "guandu"
+      }
+    ]
+  }
 }

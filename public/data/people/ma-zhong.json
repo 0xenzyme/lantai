@@ -134,7 +134,15 @@
           "part": "蜀书·黄李吕马王张传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "诸葛亮",
+            "personId": "zhuge-liang"
+          }
+        ]
+      }
     },
     {
       "id": "liu-zhou-revolt",
@@ -184,7 +192,15 @@
           "part": "蜀书·黄李吕马王张传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "诸葛亮",
+            "personId": "zhuge-liang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -203,5 +219,37 @@
       "part": "蜀书·诸葛亮传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "诸葛亮",
+      "personId": "zhuge-liang"
+    },
+    {
+      "text": "蒋琬",
+      "personId": "jiang-wan"
+    },
+    {
+      "text": "张嶷",
+      "personId": "zhang-yi-ni"
+    },
+    {
+      "text": "费祎",
+      "personId": "fei-yi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "汉中",
+        "kind": "place",
+        "id": "hanzhong"
+      },
+      {
+        "text": "成都",
+        "kind": "place",
+        "id": "chengdu"
+      }
+    ]
+  }
 }

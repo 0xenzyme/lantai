@@ -206,7 +206,15 @@
           "part": "卷207·唐纪二十三",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "唐休璟",
+            "personId": "tang-xiu-jing"
+          }
+        ]
+      }
     },
     {
       "id": "shenlong-zhongshu",
@@ -319,5 +327,36 @@
       "part": "卷211·唐纪二十七",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "苏良嗣",
+      "personId": "su-liangsi"
+    },
+    {
+      "text": "武三思",
+      "personId": "wu-sansi"
+    },
+    {
+      "text": "唐休璟",
+      "personId": "tang-xiu-jing"
+    },
+    {
+      "text": "太平公主",
+      "personId": "tai-ping-gong-zhu"
+    },
+    {
+      "text": "郭元振",
+      "personId": "guo-yuanzhen"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

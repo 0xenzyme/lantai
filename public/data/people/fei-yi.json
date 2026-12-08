@@ -243,7 +243,25 @@
           "part": "蜀书·后主传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "诸葛亮",
+            "personId": "zhuge-liang"
+          },
+          {
+            "text": "诸葛亮南征",
+            "kind": "event",
+            "id": "zhuge-liang-nanzheng"
+          },
+          {
+            "text": "成都",
+            "kind": "place",
+            "id": "chengdu"
+          }
+        ]
+      }
     },
     {
       "id": "become-general",
@@ -267,7 +285,20 @@
           "part": "卷七十四",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "蒋琬",
+            "personId": "jiang-wan"
+          },
+          {
+            "text": "汉中",
+            "kind": "place",
+            "id": "hanzhong"
+          }
+        ]
+      }
     },
     {
       "id": "resist-xingshi",
@@ -286,7 +317,16 @@
           "part": "蜀书·后主传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "成都",
+            "kind": "place",
+            "id": "chengdu"
+          }
+        ]
+      }
     },
     {
       "id": "restrain-jiang-wei",
@@ -305,7 +345,15 @@
           "part": "卷七十五",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "姜维",
+            "personId": "jiang-wei"
+          }
+        ]
+      }
     },
     {
       "id": "killed-at-hanshou",
@@ -335,7 +383,15 @@
           "part": "卷七十六",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "张嶷",
+            "personId": "zhang-yi-ni"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -379,5 +435,70 @@
       "part": "卷七十六",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "董允",
+      "personId": "dong-yun"
+    },
+    {
+      "text": "诸葛亮",
+      "personId": "zhuge-liang"
+    },
+    {
+      "text": "诸葛恪",
+      "personId": "zhuge-ke"
+    },
+    {
+      "text": "孙权",
+      "personId": "sun-quan"
+    },
+    {
+      "text": "魏延",
+      "personId": "wei-yan"
+    },
+    {
+      "text": "蒋琬",
+      "personId": "jiang-wan"
+    },
+    {
+      "text": "曹爽",
+      "personId": "cao-shuang"
+    },
+    {
+      "text": "王平",
+      "personId": "wang-ping"
+    },
+    {
+      "text": "姜维",
+      "personId": "jiang-wei"
+    },
+    {
+      "text": "张嶷",
+      "personId": "zhang-yi-ni"
+    },
+    {
+      "text": "太子璿",
+      "personId": "liu-xuan-shu"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "诸葛亮南征",
+        "kind": "event",
+        "id": "zhuge-liang-nanzheng"
+      },
+      {
+        "text": "汉中",
+        "kind": "place",
+        "id": "hanzhong"
+      },
+      {
+        "text": "成都",
+        "kind": "place",
+        "id": "chengdu"
+      }
+    ]
+  }
 }

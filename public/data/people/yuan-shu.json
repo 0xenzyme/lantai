@@ -233,7 +233,24 @@
           "part": "袁术传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "孙坚",
+            "personId": "sun-jian"
+          },
+          {
+            "text": "刘表",
+            "personId": "liu-biao"
+          },
+          {
+            "text": "襄阳",
+            "kind": "place",
+            "id": "xiangyang"
+          }
+        ]
+      }
     },
     {
       "id": "kuangting-bai-ben-jiuliu",
@@ -248,7 +265,15 @@
           "part": "袁术传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "曹操",
+            "personId": "cao-cao"
+          }
+        ]
+      }
     },
     {
       "id": "xingping-yijian",
@@ -281,7 +306,28 @@
           "part": "卷62 汉纪五十四",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "吕布",
+            "personId": "lv-bu"
+          },
+          {
+            "text": "孙策",
+            "personId": "sun-ce"
+          },
+          {
+            "text": "曹操",
+            "personId": "cao-cao"
+          },
+          {
+            "text": "寿春",
+            "kind": "place",
+            "id": "shouchun"
+          }
+        ]
+      }
     },
     {
       "id": "jiangting-ouxuesi",
@@ -296,7 +342,19 @@
           "part": "袁术传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "袁绍",
+            "personId": "yuan-shao"
+          },
+          {
+            "text": "刘备",
+            "personId": "liu-bei"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -320,5 +378,62 @@
       "part": "卷62 汉纪五十四",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "袁绍",
+      "personId": "yuan-shao"
+    },
+    {
+      "text": "董卓",
+      "personId": "dong-zhuo"
+    },
+    {
+      "text": "孙坚",
+      "personId": "sun-jian"
+    },
+    {
+      "text": "刘表",
+      "personId": "liu-biao"
+    },
+    {
+      "text": "公孙瓒",
+      "personId": "gongsun-zan"
+    },
+    {
+      "text": "曹操",
+      "personId": "cao-cao"
+    },
+    {
+      "text": "孙策",
+      "personId": "sun-ce"
+    },
+    {
+      "text": "吕布",
+      "personId": "lv-bu"
+    },
+    {
+      "text": "刘备",
+      "personId": "liu-bei"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "襄阳",
+        "kind": "place",
+        "id": "xiangyang"
+      },
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      },
+      {
+        "text": "寿春",
+        "kind": "place",
+        "id": "shouchun"
+      }
+    ]
+  }
 }

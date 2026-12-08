@@ -176,7 +176,15 @@
           "part": "卷三百一十九·列传第七十八·曾巩",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "欧阳修",
+            "personId": "ou-yangxiu"
+          }
+        ]
+      }
     },
     {
       "id": "jinshi",
@@ -191,7 +199,15 @@
           "part": "卷三百一十九·列传第七十八·曾巩",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "欧阳修",
+            "personId": "ou-yangxiu"
+          }
+        ]
+      }
     },
     {
       "id": "guan-ge",
@@ -221,7 +237,16 @@
           "part": "卷三百一十九·列传第七十八·曾巩",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "福州",
+            "kind": "place",
+            "id": "fuzhou"
+          }
+        ]
+      }
     },
     {
       "id": "cu-jiangning",
@@ -250,5 +275,33 @@
       "part": "卷十六·本纪第十六·神宗三",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "欧阳修",
+      "personId": "ou-yangxiu"
+    },
+    {
+      "text": "曾布",
+      "personId": "zeng-bu"
+    },
+    {
+      "text": "王安石",
+      "personId": "wang-anshi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "福州",
+        "kind": "place",
+        "id": "fuzhou"
+      },
+      {
+        "text": "唐宋八大家",
+        "kind": "collection",
+        "id": "tang-song-ba-da-jia"
+      }
+    ]
+  }
 }

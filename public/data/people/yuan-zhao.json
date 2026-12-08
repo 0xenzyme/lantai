@@ -66,7 +66,15 @@
           "kind": "classic"
         }
       ],
-      "note": "孝明崩后皇太后临朝，立肃宗从子钊为帝，以距尔朱荣之兵。"
+      "note": "孝明崩后皇太后临朝，立肃宗从子钊为帝，以距尔朱荣之兵。",
+      "proseLinks": {
+        "note": [
+          {
+            "text": "尔朱荣",
+            "personId": "erzhu-rong"
+          }
+        ]
+      }
     },
     {
       "id": "yuan-zhao-yuhai",
@@ -80,7 +88,15 @@
           "kind": "classic"
         }
       ],
-      "note": "四月尔朱荣入洛，庚子皇太后、幼主皆遇害。"
+      "note": "四月尔朱荣入洛，庚子皇太后、幼主皆遇害。",
+      "proseLinks": {
+        "note": [
+          {
+            "text": "尔朱荣",
+            "personId": "erzhu-rong"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -94,5 +110,24 @@
       "part": "卷013·皇后列传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "灵太后",
+      "personId": "hu-taihou"
+    },
+    {
+      "text": "尔朱荣",
+      "personId": "erzhu-rong"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

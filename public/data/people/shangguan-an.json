@@ -156,7 +156,15 @@
           "part": "卷023·汉纪十五",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "霍光",
+            "personId": "huo-guang"
+          }
+        ]
+      }
     },
     {
       "id": "tongmou-yandan",
@@ -171,7 +179,19 @@
           "part": "卷068·霍光金日磾传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "上官桀",
+            "personId": "shangguan-jie"
+          },
+          {
+            "text": "桑弘羊",
+            "personId": "sang-hongyang"
+          }
+        ]
+      }
     },
     {
       "id": "moufan-fuzhu",
@@ -224,6 +244,24 @@
       "work": "资治通鉴",
       "part": "卷023·汉纪十五",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "上官桀",
+      "personId": "shangguan-jie"
+    },
+    {
+      "text": "霍光",
+      "personId": "huo-guang"
+    },
+    {
+      "text": "上官皇后",
+      "personId": "shangguan-hou"
+    },
+    {
+      "text": "桑弘羊",
+      "personId": "sang-hongyang"
     }
   ]
 }

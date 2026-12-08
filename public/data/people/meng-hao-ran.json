@@ -195,7 +195,16 @@
           "part": "卷190下·列传第一百四十下 文苑下·孟浩然",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "襄阳",
+            "kind": "place",
+            "id": "xiangyang"
+          }
+        ]
+      }
     },
     {
       "id": "changan-fushi",
@@ -211,7 +220,20 @@
           "part": "卷203·列传第一百二十八 文艺下·孟浩然",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王维",
+            "personId": "wang-wei"
+          },
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          }
+        ]
+      }
     },
     {
       "id": "bucai-mingzhu-qi",
@@ -227,7 +249,15 @@
           "part": "卷203·列传第一百二十八 文艺下·孟浩然",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王维",
+            "personId": "wang-wei"
+          }
+        ]
+      }
     },
     {
       "id": "luo-bing-xiangyang",
@@ -243,7 +273,20 @@
           "part": "卷203·列传第一百二十八 文艺下·孟浩然",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王昌龄",
+            "personId": "wang-changling"
+          },
+          {
+            "text": "襄阳",
+            "kind": "place",
+            "id": "xiangyang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -262,5 +305,37 @@
       "part": "卷214·唐纪三十 开元二十五年",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "李白",
+      "personId": "li-bai"
+    },
+    {
+      "text": "王维",
+      "personId": "wang-wei"
+    },
+    {
+      "text": "唐玄宗",
+      "personId": "li-long-ji"
+    },
+    {
+      "text": "王昌龄",
+      "personId": "wang-changling"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "襄阳",
+        "kind": "place",
+        "id": "xiangyang"
+      },
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      }
+    ]
+  }
 }

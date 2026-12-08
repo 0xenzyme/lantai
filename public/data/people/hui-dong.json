@@ -124,7 +124,20 @@
           "part": "卷481·儒林传二·惠周惕附子惠栋",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "钱大昕",
+            "personId": "qian-daxin"
+          },
+          {
+            "text": "东晋",
+            "kind": "era",
+            "id": "eastern-jin"
+          }
+        ]
+      }
     },
     {
       "id": "hui-dong-zhaoju-jingming-xingxiu",
@@ -151,7 +164,15 @@
           "part": "卷481·儒林传二·惠周惕附子惠栋",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "江声",
+            "personId": "jiang-sheng"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -160,5 +181,24 @@
       "part": "卷481·儒林传二·惠周惕附子惠栋",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "钱大昕",
+      "personId": "qian-daxin"
+    },
+    {
+      "text": "江声",
+      "personId": "jiang-sheng"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "东晋",
+        "kind": "era",
+        "id": "eastern-jin"
+      }
+    ]
+  }
 }

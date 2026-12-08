@@ -338,7 +338,15 @@
           "part": "卷一百八十五至一百八十七",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李密",
+            "personId": "li-mi"
+          }
+        ]
+      }
     },
     {
       "id": "weixian-jianhao-xu",
@@ -358,7 +366,15 @@
           "part": "卷一百八十五至一百八十七",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "杨浩",
+            "personId": "yang-hao"
+          }
+        ]
+      }
     },
     {
       "id": "liaocheng-baiwang",
@@ -378,7 +394,19 @@
           "part": "卷一百八十五至一百八十七",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "窦建德",
+            "personId": "dou-jian-de"
+          },
+          {
+            "text": "王薄",
+            "personId": "wang-bo"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -402,5 +430,56 @@
       "part": "卷一百八十五至一百八十七",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "宇文述",
+      "personId": "yu-wen-shu"
+    },
+    {
+      "text": "李密",
+      "personId": "li-mi"
+    },
+    {
+      "text": "齐王暕",
+      "personId": "yang-jian-585"
+    },
+    {
+      "text": "宇文协",
+      "personId": "yu-wen-xie"
+    },
+    {
+      "text": "虞世基",
+      "personId": "yu-shi-ji"
+    },
+    {
+      "text": "裴蕴",
+      "personId": "pei-yun"
+    },
+    {
+      "text": "许善心",
+      "personId": "xu-shanxin"
+    },
+    {
+      "text": "沈光",
+      "personId": "shen-guang"
+    },
+    {
+      "text": "窦建德",
+      "personId": "dou-jian-de"
+    },
+    {
+      "text": "王薄",
+      "personId": "wang-bo"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "徐州",
+        "kind": "place",
+        "id": "xuzhou"
+      }
+    ]
+  }
 }

@@ -78,7 +78,15 @@
           "part": "卷100·祖约传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "苏峻",
+            "personId": "su-jun"
+          }
+        ]
+      }
     },
     {
       "id": "zuyue-shichong-326",
@@ -92,7 +100,16 @@
           "part": "卷093·晋纪十五·咸和元年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "寿春",
+            "kind": "place",
+            "id": "shouchun"
+          }
+        ]
+      }
     },
     {
       "id": "zuyue-hui-sujun-327",
@@ -111,7 +128,15 @@
           "part": "卷100·祖约传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "苏峻",
+            "personId": "su-jun"
+          }
+        ]
+      }
     },
     {
       "id": "zuyue-taiwei-328",
@@ -125,7 +150,20 @@
           "part": "卷094·晋纪十六·咸和三年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "苏峻",
+            "personId": "su-jun"
+          },
+          {
+            "text": "寿春",
+            "kind": "place",
+            "id": "shouchun"
+          }
+        ]
+      }
     },
     {
       "id": "zuyue-sizhao-330",
@@ -158,5 +196,33 @@
       "part": "卷100·祖约传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "祖逖",
+      "personId": "zu-ti"
+    },
+    {
+      "text": "苏峻",
+      "personId": "su-jun"
+    },
+    {
+      "text": "石勒",
+      "personId": "shi-le"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "建康",
+        "kind": "place",
+        "id": "nanjing"
+      },
+      {
+        "text": "寿春",
+        "kind": "place",
+        "id": "shouchun"
+      }
+    ]
+  }
 }

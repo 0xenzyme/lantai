@@ -292,7 +292,20 @@
           "part": "卷二百四十三",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "韩弘",
+            "personId": "han-hong"
+          },
+          {
+            "text": "武昌",
+            "kind": "place",
+            "id": "wuchang"
+          }
+        ]
+      }
     },
     {
       "id": "niu-li-dangzheng",
@@ -311,7 +324,15 @@
           "part": "卷一百七十四·列传第九十九·牛僧孺",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李德裕",
+            "personId": "li-de-yu"
+          }
+        ]
+      }
     },
     {
       "id": "guiren-changhe",
@@ -326,7 +347,15 @@
           "part": "卷一百七十二·列传第一百二十二·牛僧孺",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "白居易",
+            "personId": "bai-ju-yi"
+          }
+        ]
+      }
     },
     {
       "id": "huichang-bianzhu",
@@ -346,7 +375,15 @@
           "part": "卷一百七十四·列传第九十九·牛僧孺",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李德裕",
+            "personId": "li-de-yu"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -365,5 +402,40 @@
       "part": "卷二百三十七至二百四十八",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "李吉甫",
+      "personId": "li-ji-fu"
+    },
+    {
+      "text": "唐文宗",
+      "personId": "li-ang"
+    },
+    {
+      "text": "李德裕",
+      "personId": "li-de-yu"
+    },
+    {
+      "text": "白居易",
+      "personId": "bai-ju-yi"
+    },
+    {
+      "text": "刘禹锡",
+      "personId": "liu-yu-xi"
+    },
+    {
+      "text": "唐武宗",
+      "personId": "li-yan"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

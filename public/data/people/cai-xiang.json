@@ -154,7 +154,15 @@
           "part": "卷三百二十·蔡襄传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "欧阳修",
+            "personId": "ou-yangxiu"
+          }
+        ]
+      }
     },
     {
       "id": "cai-xiang-jianyi",
@@ -218,5 +226,38 @@
       "part": "卷六十九·论书",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "欧阳修",
+      "personId": "ou-yangxiu"
+    },
+    {
+      "text": "宋仁宗",
+      "personId": "zhao-zhen"
+    },
+    {
+      "text": "苏轼",
+      "personId": "su-shi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "福州",
+        "kind": "place",
+        "id": "fuzhou"
+      },
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      },
+      {
+        "text": "苏黄米蔡",
+        "kind": "collection",
+        "id": "song-si-jia"
+      }
+    ]
+  }
 }

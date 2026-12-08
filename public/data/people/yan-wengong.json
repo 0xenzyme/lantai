@@ -84,7 +84,15 @@
           "part": "燕召公世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "苏秦",
+            "personId": "su-qin"
+          }
+        ]
+      }
     },
     {
       "id": "yan-wen-qin-marriage",
@@ -135,5 +143,20 @@
       "part": "燕召公世家",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "苏秦",
+      "personId": "su-qin"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "战国时期",
+        "kind": "era",
+        "id": "warring-states"
+      }
+    ]
+  }
 }

@@ -324,7 +324,19 @@
           "part": "卷六十八·汉纪六十",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "司马宣王",
+            "personId": "sima-yi"
+          },
+          {
+            "text": "曹仁",
+            "personId": "cao-ren"
+          }
+        ]
+      }
     },
     {
       "id": "guangling-boats",
@@ -374,7 +386,15 @@
           "part": "卷七十一·魏纪三",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "曹休",
+            "personId": "cao-xiu"
+          }
+        ]
+      }
     },
     {
       "id": "luoshui-and-death",
@@ -394,7 +414,19 @@
           "part": "卷七十五·魏纪七",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "司马宣王",
+            "personId": "sima-yi"
+          },
+          {
+            "text": "曹爽",
+            "personId": "cao-shuang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -462,6 +494,40 @@
       "work": "隋书",
       "part": "卷三十二·经籍一",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "孙权",
+      "personId": "sun-quan"
+    },
+    {
+      "text": "曹操",
+      "personId": "cao-cao"
+    },
+    {
+      "text": "关羽",
+      "personId": "guan-yu"
+    },
+    {
+      "text": "司马宣王",
+      "personId": "sima-yi"
+    },
+    {
+      "text": "夏侯尚",
+      "personId": "xiahou-shang"
+    },
+    {
+      "text": "曹仁",
+      "personId": "cao-ren"
+    },
+    {
+      "text": "曹休",
+      "personId": "cao-xiu"
+    },
+    {
+      "text": "曹爽",
+      "personId": "cao-shuang"
     }
   ]
 }

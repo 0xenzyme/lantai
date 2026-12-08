@@ -111,7 +111,15 @@
           "part": "卷114·载记第十四·苻坚下",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "姚苌",
+            "personId": "yao-chang"
+          }
+        ]
+      }
     },
     {
       "id": "murong-hong-shi-shu-fujian",
@@ -131,7 +139,15 @@
           "part": "卷114·载记第十四·苻坚下",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "慕容冲",
+            "personId": "murong-chong"
+          }
+        ]
+      }
     },
     {
       "id": "murong-hong-bei-gaigai-sha",
@@ -151,7 +167,20 @@
           "part": "卷105·晋纪二十七·太元九年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "姚苌",
+            "personId": "yao-chang"
+          },
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -170,5 +199,37 @@
       "part": "卷114·苻坚载记",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "慕容儁",
+      "personId": "murong-jun"
+    },
+    {
+      "text": "慕容暐",
+      "personId": "murong-wei"
+    },
+    {
+      "text": "慕容冲",
+      "personId": "murong-chong"
+    },
+    {
+      "text": "姚苌",
+      "personId": "yao-chang"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "邺城",
+        "kind": "place",
+        "id": "yecheng"
+      },
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      }
+    ]
+  }
 }

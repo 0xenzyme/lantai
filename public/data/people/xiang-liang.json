@@ -175,7 +175,15 @@
           "part": "卷007·项羽本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "项羽",
+            "personId": "xiang-yu"
+          }
+        ]
+      }
     },
     {
       "id": "du-jiang-bing-jun",
@@ -217,7 +225,19 @@
           "part": "卷031·陈胜项籍传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "秦嘉",
+            "personId": "qin-jia"
+          },
+          {
+            "text": "范增",
+            "personId": "fan-zeng"
+          }
+        ]
+      }
     },
     {
       "id": "dong-e-po-zhanghan",
@@ -238,7 +258,23 @@
           "part": "卷001·高帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "章邯",
+            "personId": "zhang-han"
+          },
+          {
+            "text": "田荣",
+            "personId": "tian-rong"
+          },
+          {
+            "text": "项羽",
+            "personId": "xiang-yu"
+          }
+        ]
+      }
     },
     {
       "id": "dingtao-zhan-si",
@@ -264,7 +300,19 @@
           "part": "卷001·高帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "宋义",
+            "personId": "song-yi"
+          },
+          {
+            "text": "章邯",
+            "personId": "zhang-han"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -297,6 +345,40 @@
       "work": "资治通鉴",
       "part": "卷008·秦纪三",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "项羽",
+      "personId": "xiang-yu"
+    },
+    {
+      "text": "曹咎",
+      "personId": "cao-jiu"
+    },
+    {
+      "text": "司马欣",
+      "personId": "sima-xin"
+    },
+    {
+      "text": "秦嘉",
+      "personId": "qin-jia"
+    },
+    {
+      "text": "范增",
+      "personId": "fan-zeng"
+    },
+    {
+      "text": "章邯",
+      "personId": "zhang-han"
+    },
+    {
+      "text": "田荣",
+      "personId": "tian-rong"
+    },
+    {
+      "text": "宋义",
+      "personId": "song-yi"
     }
   ]
 }

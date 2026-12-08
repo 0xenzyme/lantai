@@ -1,3 +1,4 @@
+export const QUICK_SEARCH_EVENT = 'lantai:quick-search';
 export const SITE_ROUTE_EVENT = 'lantai:route';
 export const TIMELINE_ROUTE_EVENT = 'lantai:timeline';
 

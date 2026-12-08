@@ -174,7 +174,15 @@
           "part": "卷66·汉纪五十八",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘璋",
+            "personId": "liu-zhang"
+          }
+        ]
+      }
     },
     {
       "id": "zuo-jiangjun-changshi",
@@ -200,7 +208,20 @@
           "part": "卷67·汉纪五十九",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "法正",
+            "personId": "fa-zheng"
+          },
+          {
+            "text": "成都",
+            "kind": "place",
+            "id": "chengdu"
+          }
+        ]
+      }
     },
     {
       "id": "han-zhong-wang-taifu",
@@ -221,7 +242,16 @@
           "part": "卷68·汉纪六十",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "成都",
+            "kind": "place",
+            "id": "chengdu"
+          }
+        ]
+      }
     },
     {
       "id": "bai-situ",
@@ -296,5 +326,40 @@
       "part": "经籍四",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "王朗",
+      "personId": "wang-lang"
+    },
+    {
+      "text": "刘璋",
+      "personId": "liu-zhang"
+    },
+    {
+      "text": "刘备",
+      "personId": "liu-bei"
+    },
+    {
+      "text": "法正",
+      "personId": "fa-zheng"
+    },
+    {
+      "text": "诸葛亮",
+      "personId": "zhuge-liang"
+    },
+    {
+      "text": "华歆",
+      "personId": "hua-xin"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "成都",
+        "kind": "place",
+        "id": "chengdu"
+      }
+    ]
+  }
 }

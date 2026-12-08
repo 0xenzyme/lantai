@@ -211,7 +211,15 @@
           "part": "卷109·宰辅年表",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "杨士奇",
+            "personId": "yang-shiqi"
+          }
+        ]
+      }
     },
     {
       "id": "qing-kai-jingyan",
@@ -268,5 +276,36 @@
       "part": "卷8·仁宗本纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "杨荣",
+      "personId": "yang-rong"
+    },
+    {
+      "text": "杨士奇",
+      "personId": "yang-shiqi"
+    },
+    {
+      "text": "张太后",
+      "personId": "zhang-taihu"
+    },
+    {
+      "text": "张辅",
+      "personId": "zhang-fu"
+    },
+    {
+      "text": "王振",
+      "personId": "wang-zhen-ming"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "北京",
+        "kind": "place",
+        "id": "beijing"
+      }
+    ]
+  }
 }

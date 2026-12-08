@@ -106,7 +106,15 @@
           "part": "卷021·汉纪十三",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李广利",
+            "personId": "li-guang-li"
+          }
+        ]
+      }
     },
     {
       "id": "wei-guishan-bei-sha",
@@ -132,7 +140,16 @@
           "part": "卷021·汉纪十三",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "敦煌",
+            "kind": "place",
+            "id": "dunhuang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -161,5 +178,26 @@
       "part": "卷021·汉纪十三",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "李广利",
+      "personId": "li-guang-li"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "西汉",
+        "kind": "era",
+        "id": "western-han"
+      },
+      {
+        "text": "敦煌",
+        "kind": "place",
+        "id": "dunhuang",
+        "occurrence": 1
+      }
+    ]
+  }
 }

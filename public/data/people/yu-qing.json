@@ -115,7 +115,15 @@
           "part": "平原君虞卿列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "孝成王",
+            "personId": "zhao-xiaochengwang"
+          }
+        ]
+      }
     },
     {
       "id": "yuqing-changping",
@@ -171,5 +179,41 @@
       "part": "卷005",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "赵孝成王",
+      "personId": "zhao-xiaochengwang"
+    },
+    {
+      "text": "楼缓",
+      "personId": "lou-huan"
+    },
+    {
+      "text": "平原君",
+      "personId": "zhao-sheng"
+    },
+    {
+      "text": "公孙龙",
+      "personId": "gongsun-long"
+    },
+    {
+      "text": "范雎",
+      "personId": "fan-ju"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "长平之战",
+        "kind": "event",
+        "id": "changping-zhizhan"
+      },
+      {
+        "text": "邯郸之围",
+        "kind": "event",
+        "id": "wei-ba-handan"
+      }
+    ]
+  }
 }

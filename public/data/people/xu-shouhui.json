@@ -97,7 +97,19 @@
           "part": "卷122·韩林儿传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘福通",
+            "personId": "liu-futong"
+          },
+          {
+            "text": "韩山童",
+            "personId": "han-shantong"
+          }
+        ]
+      }
     },
     {
       "id": "yuanmo-qunxiong",
@@ -111,7 +123,19 @@
           "part": "卷123·陈友谅传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "张士诚",
+            "personId": "zhang-shicheng"
+          },
+          {
+            "text": "陈友谅",
+            "personId": "chen-youliang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -119,6 +143,20 @@
       "work": "明史",
       "part": "卷123·陈友谅传",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "陈友谅",
+      "personId": "chen-youliang"
+    },
+    {
+      "text": "张士诚",
+      "personId": "zhang-shicheng"
+    },
+    {
+      "text": "明玉珍",
+      "personId": "ming-yuzhen"
     }
   ]
 }

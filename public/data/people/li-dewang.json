@@ -142,7 +142,20 @@
           "part": "卷134·外国上·夏国",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "成吉思汗",
+            "personId": "tie-mu-zhen"
+          },
+          {
+            "text": "西夏",
+            "kind": "era",
+            "id": "xixia"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -166,5 +179,29 @@
       "part": "卷1·太祖本纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "李遵顼",
+      "personId": "li-zunxu"
+    },
+    {
+      "text": "成吉思汗",
+      "personId": "tie-mu-zhen"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "金朝",
+        "kind": "era",
+        "id": "jin-chao"
+      },
+      {
+        "text": "西夏",
+        "kind": "era",
+        "id": "xixia"
+      }
+    ]
+  }
 }

@@ -142,7 +142,20 @@
           "part": "晉世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "赵鞅",
+            "personId": "zhao-yang"
+          },
+          {
+            "text": "晋阳",
+            "kind": "place",
+            "id": "taiyuan"
+          }
+        ]
+      }
     },
     {
       "id": "huangchi-huiwu",
@@ -190,7 +203,15 @@
           "part": "六國年表",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "晋出公",
+            "personId": "jin-chugong"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -224,5 +245,32 @@
       "part": "卷19·吳語",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "晋顷公",
+      "personId": "jin-qinggong"
+    },
+    {
+      "text": "赵鞅",
+      "personId": "zhao-yang"
+    },
+    {
+      "text": "吴王夫差",
+      "personId": "ji-fucha"
+    },
+    {
+      "text": "晋出公",
+      "personId": "jin-chugong"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "晋阳",
+        "kind": "place",
+        "id": "taiyuan"
+      }
+    ]
+  }
 }

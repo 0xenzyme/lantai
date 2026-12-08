@@ -141,7 +141,15 @@
           "part": "卷102·孙光宪传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "南平文献王",
+            "personId": "gao-conghui"
+          }
+        ]
+      }
     },
     {
       "id": "advises-submission",
@@ -155,7 +163,15 @@
           "part": "卷69·南平世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "高继冲",
+            "personId": "gao-jichong"
+          }
+        ]
+      }
     },
     {
       "id": "governs-huangzhou",
@@ -188,5 +204,33 @@
       "part": "卷69·南平世家",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "高季兴",
+      "personId": "gao-ji-xing"
+    },
+    {
+      "text": "高从诲",
+      "personId": "gao-conghui"
+    },
+    {
+      "text": "高继冲",
+      "personId": "gao-jichong"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "江陵",
+        "kind": "place",
+        "id": "jiangling"
+      },
+      {
+        "text": "宋朝",
+        "kind": "era",
+        "id": "song"
+      }
+    ]
+  }
 }

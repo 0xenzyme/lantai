@@ -71,7 +71,15 @@
           "part": "卷61·吴世家第一",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "杨隆演",
+            "personId": "yang-longyan"
+          }
+        ]
+      }
     },
     {
       "id": "cheng-di",
@@ -143,5 +151,24 @@
       "part": "卷281·后晋纪二",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "杨隆演",
+      "personId": "yang-longyan"
+    },
+    {
+      "text": "徐温",
+      "personId": "xu-wen"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "金陵",
+        "kind": "place",
+        "id": "nanjing"
+      }
+    ]
+  }
 }

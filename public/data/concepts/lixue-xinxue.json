@@ -1,4 +1,64 @@
 {
+  "proseLinks": {
+    "stance:cheng-hao": [
+      {
+        "text": "周敦颐",
+        "personId": "zhou-dunyi"
+      }
+    ],
+    "stance:lu-jiuyuan": [
+      {
+        "text": "朱熹",
+        "personId": "zhu-xi"
+      }
+    ],
+    "stance:han-tuozhou": [
+      {
+        "text": "朱熹",
+        "personId": "zhu-xi"
+      }
+    ],
+    "body": [
+      {
+        "text": "周敦颐",
+        "personId": "zhou-dunyi"
+      },
+      {
+        "text": "朱熹",
+        "personId": "zhu-xi"
+      },
+      {
+        "text": "陆九渊",
+        "personId": "lu-jiuyuan"
+      },
+      {
+        "text": "王守仁",
+        "personId": "wang-shouren"
+      }
+    ],
+    "step:0": [
+      {
+        "text": "周敦颐",
+        "personId": "zhou-dunyi"
+      }
+    ],
+    "step:1": [
+      {
+        "text": "朱熹",
+        "personId": "zhu-xi"
+      },
+      {
+        "text": "陆九渊",
+        "personId": "lu-jiuyuan"
+      }
+    ],
+    "step:2": [
+      {
+        "text": "王守仁",
+        "personId": "wang-shouren"
+      }
+    ]
+  },
   "id": "lixue-xinxue",
   "status": "published",
   "name": "理学与心学",
@@ -334,6 +394,14 @@
   "eventRecords": [],
   "collectionRecords": [
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "朱熹",
+            "personId": "zhu-xi"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "rujia-chuancheng",
       "name": "儒家传承",
@@ -479,6 +547,14 @@
       ]
     },
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "王守仁",
+            "personId": "wang-shouren"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "songming-lixue",
       "name": "宋明理学",

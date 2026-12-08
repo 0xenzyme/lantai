@@ -1,0 +1,143 @@
+.lt-relation-explorer {
+  overflow: hidden;
+  border: 1px solid var(--lt-border-subtle);
+  border-radius: 10px;
+  background: var(--lt-paper);
+}
+
+.lt-explorer-canvas {
+  max-height: min(50dvh, 480px);
+  overflow-y: auto;
+}
+
+.lt-explorer-canvas > svg {
+  display: block;
+  width: 100%;
+  font-family: var(--font-sans);
+}
+
+.lt-explorer-wire,
+.lt-explorer-person {
+  -webkit-tap-highlight-color: transparent;
+}
+
+.lt-explorer-wire {
+  color: var(--wire);
+  cursor: pointer;
+  outline: none;
+}
+
+.lt-explorer-stroke {
+  fill: none;
+  stroke: var(--wire);
+  stroke-width: 2;
+}
+
+.lt-explorer-wire.is-context .lt-explorer-stroke {
+  stroke-width: 1.5;
+  stroke-dasharray: 4 4;
+}
+
+.lt-explorer-wire [data-edge-hit] {
+  fill: none;
+  stroke: transparent;
+  stroke-width: 28;
+  pointer-events: stroke;
+}
+
+.lt-explorer-wire-label rect {
+  fill: var(--lt-paper);
+  stroke: var(--lt-border-subtle);
+}
+
+.lt-explorer-wire-label text {
+  fill: currentColor;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.lt-explorer-wire:is(:hover, :focus-visible, [aria-pressed='true']) .lt-explorer-stroke {
+  stroke-width: 3.5;
+}
+
+.lt-explorer-wire:is(:hover, :focus-visible, [aria-pressed='true']) .lt-explorer-wire-label rect {
+  fill: var(--lt-surface);
+  stroke: var(--wire);
+  stroke-width: 2;
+}
+
+.lt-explorer-person {
+  outline: none;
+  touch-action: none;
+  user-select: none;
+}
+
+.lt-explorer-person[role='button'] {
+  cursor: pointer;
+}
+
+.lt-explorer-person rect {
+  fill: var(--lt-surface);
+  stroke: var(--lt-border);
+  stroke-width: 1.5;
+}
+
+.lt-explorer-person text {
+  fill: var(--lt-ink);
+  font: 600 16px var(--font-serif);
+  pointer-events: none;
+}
+
+.lt-explorer-person[aria-current='true'] {
+  cursor: grab;
+}
+
+.lt-explorer-person[aria-current='true'] rect {
+  fill: var(--lt-wood-raised);
+  stroke: var(--lt-accent);
+  stroke-width: 2;
+}
+
+.lt-explorer-person[aria-current='true'] text {
+  fill: var(--lt-surface);
+}
+
+.lt-explorer-person[role='button']:is(:hover, :focus-visible) rect {
+  stroke: var(--lt-focus);
+  stroke-width: 2;
+}
+
+.lt-explorer-reading,
+.lt-explorer-load:not(:empty) {
+  padding: 10px 14px;
+  border-top: 1px solid var(--lt-border-subtle);
+  background: var(--lt-surface);
+  color: var(--lt-ink-secondary);
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+.lt-explorer-reading strong {
+  color: var(--lt-ink);
+  font-family: var(--font-serif);
+  font-size: 16px;
+}
+
+.lt-explorer-note-type {
+  margin-inline-start: 10px;
+  color: var(--lt-ink-secondary);
+}
+
+.lt-explorer-reading p {
+  margin: 3px 0 0;
+  color: var(--lt-ink);
+}
+
+.lt-explorer-load button {
+  border: 0;
+  background: none;
+  color: var(--lt-link);
+  font: inherit;
+  text-decoration: underline;
+  cursor: pointer;
+}

@@ -232,7 +232,15 @@
           "part": "吴太伯世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "专诸",
+            "personId": "zhuan-zhu"
+          }
+        ]
+      }
     },
     {
       "id": "boju-zhizhan",
@@ -274,5 +282,44 @@
       "part": "卷56（定公十四年傳）",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "吴王僚",
+      "personId": "wu-liao"
+    },
+    {
+      "text": "伍员",
+      "personId": "wu-yuan"
+    },
+    {
+      "text": "专诸",
+      "personId": "zhuan-zhu"
+    },
+    {
+      "text": "伯嚭",
+      "personId": "tai-zai-pi"
+    },
+    {
+      "text": "孙武",
+      "personId": "sun-wu"
+    },
+    {
+      "text": "夫概",
+      "personId": "fu-gai"
+    },
+    {
+      "text": "楚昭王",
+      "personId": "xiong-zhen"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "鸡父之战",
+        "kind": "event",
+        "id": "jifu-zhizhan"
+      }
+    ]
+  }
 }

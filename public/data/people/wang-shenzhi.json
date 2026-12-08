@@ -95,7 +95,16 @@
           "part": "卷90·司空世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "福州",
+            "kind": "place",
+            "id": "fuzhou"
+          }
+        ]
+      }
     },
     {
       "id": "succeeds-wang-chao",
@@ -123,7 +132,16 @@
           "part": "卷90·太祖世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "福州",
+            "kind": "place",
+            "id": "fuzhou"
+          }
+        ]
+      }
     },
     {
       "id": "dies-in-fuzhou",
@@ -137,7 +155,15 @@
           "part": "卷90·太祖世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王延翰",
+            "personId": "wang-yanhan"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -156,5 +182,20 @@
       "part": "卷90·司空世家",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "王延翰",
+      "personId": "wang-yanhan"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "福州",
+        "kind": "place",
+        "id": "fuzhou"
+      }
+    ]
+  }
 }

@@ -90,7 +90,16 @@
           "part": "《张议潮变文》与题记",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "安史之乱",
+            "kind": "event",
+            "id": "anshi-zhiluan"
+          }
+        ]
+      }
     },
     {
       "id": "hexi-qiyi",
@@ -129,7 +138,16 @@
           "part": "卷二百四十九",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          }
+        ]
+      }
     },
     {
       "id": "fuxing-liangzhou",
@@ -145,7 +163,16 @@
           "part": "卷二百五十",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "河西走廊",
+            "kind": "place",
+            "id": "hexi"
+          }
+        ]
+      }
     },
     {
       "id": "ruzhao-changan",
@@ -184,5 +211,40 @@
       "part": "咸通六年《张议潮统军出行图》题记",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "唐宣宗",
+      "personId": "li-chen"
+    },
+    {
+      "text": "唐懿宗",
+      "personId": "li-cui"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "敦煌",
+        "kind": "place",
+        "id": "dunhuang"
+      },
+      {
+        "text": "安史之乱",
+        "kind": "event",
+        "id": "anshi-zhiluan"
+      },
+      {
+        "text": "河西走廊",
+        "kind": "place",
+        "id": "hexi"
+      },
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan",
+        "occurrence": 1
+      }
+    ]
+  }
 }

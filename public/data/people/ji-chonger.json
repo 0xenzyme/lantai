@@ -329,7 +329,15 @@
           "part": "卷14",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "骊姬",
+            "personId": "li-ji"
+          }
+        ]
+      }
     },
     {
       "id": "jin-wengong-qinwang",
@@ -343,7 +351,19 @@
           "part": "晋世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "秦穆公",
+            "personId": "ying-renhao"
+          },
+          {
+            "text": "周襄王",
+            "personId": "ji-zheng"
+          }
+        ]
+      }
     },
     {
       "id": "chengpu-zhizhan",
@@ -357,7 +377,16 @@
           "part": "晋世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "城濮",
+            "kind": "place",
+            "id": "chengpu"
+          }
+        ]
+      }
     },
     {
       "id": "jiantu-zhimeng",
@@ -400,5 +429,64 @@
       "part": "卷16",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "晋献公",
+      "personId": "ji-guizhu"
+    },
+    {
+      "text": "赵衰",
+      "personId": "zhao-shuai"
+    },
+    {
+      "text": "狐偃",
+      "personId": "hu-yan"
+    },
+    {
+      "text": "先轸",
+      "personId": "xian-zhen"
+    },
+    {
+      "text": "骊姬",
+      "personId": "li-ji"
+    },
+    {
+      "text": "申生",
+      "personId": "shen-sheng"
+    },
+    {
+      "text": "晋惠公",
+      "personId": "jin-huigong"
+    },
+    {
+      "text": "曹共公",
+      "personId": "cao-gonggong"
+    },
+    {
+      "text": "楚成王",
+      "personId": "xiong-yun"
+    },
+    {
+      "text": "秦穆公",
+      "personId": "ying-renhao"
+    },
+    {
+      "text": "周襄王",
+      "personId": "ji-zheng"
+    },
+    {
+      "text": "子玉",
+      "personId": "zi-yu"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "城濮",
+        "kind": "place",
+        "id": "chengpu"
+      }
+    ]
+  }
 }

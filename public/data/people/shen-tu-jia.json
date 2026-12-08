@@ -111,7 +111,15 @@
           "part": "卷096·张丞相列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "张苍",
+            "personId": "zhang-cang"
+          }
+        ]
+      }
     },
     {
       "id": "chengxiang",
@@ -127,7 +135,15 @@
           "part": "卷096·张丞相列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "张苍",
+            "personId": "zhang-cang"
+          }
+        ]
+      }
     },
     {
       "id": "xi-zhao-dengtong",
@@ -158,7 +174,15 @@
           "part": "卷096·张丞相列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "晁错",
+            "personId": "chao-cuo"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -171,6 +195,16 @@
       "work": "汉书",
       "part": "卷042·张周赵任申屠传",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "张苍",
+      "personId": "zhang-cang"
+    },
+    {
+      "text": "晁错",
+      "personId": "chao-cuo"
     }
   ]
 }

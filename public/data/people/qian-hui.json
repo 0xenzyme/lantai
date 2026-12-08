@@ -91,7 +91,15 @@
           "part": "卷058·周玘传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王敦",
+            "personId": "wang-dun"
+          }
+        ]
+      }
     },
     {
       "id": "yongjia-four-pingxi",
@@ -131,7 +139,15 @@
           "part": "卷058·周玘传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "周玘",
+            "personId": "zhou-qi"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -145,5 +161,32 @@
       "part": "卷058·周玘传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "陈敏",
+      "personId": "chen-min"
+    },
+    {
+      "text": "东海王",
+      "personId": "sima-yue-donghai"
+    },
+    {
+      "text": "王敦",
+      "personId": "wang-dun"
+    },
+    {
+      "text": "周玘",
+      "personId": "zhou-qi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "建康",
+        "kind": "place",
+        "id": "nanjing"
+      }
+    ]
+  }
 }

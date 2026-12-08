@@ -324,7 +324,15 @@
           "part": "卷9·世宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "隆科多",
+            "personId": "long-ke-duo"
+          }
+        ]
+      }
     },
     {
       "id": "tanding-ruimu",
@@ -357,7 +365,15 @@
           "part": "卷288·鄂尔泰传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "鄂尔泰",
+            "personId": "e-er-tai"
+          }
+        ]
+      }
     },
     {
       "id": "yong-zheng-ding-qinghai",
@@ -371,7 +387,23 @@
           "part": "卷292·高其倬传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "罗卜藏丹津",
+            "personId": "luo-bu-cang-dan-jin"
+          },
+          {
+            "text": "年羹尧",
+            "personId": "nian-gengyao"
+          },
+          {
+            "text": "岳钟琪",
+            "personId": "yue-zhong-qi"
+          }
+        ]
+      }
     },
     {
       "id": "junjichu-sheli",
@@ -385,7 +417,20 @@
           "part": "卷114·职官志",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "张廷玉",
+            "personId": "zhang-tingyu"
+          },
+          {
+            "text": "军机处",
+            "kind": "concept",
+            "id": "junjichu-zouzhe"
+          }
+        ]
+      }
     },
     {
       "id": "yong-zheng-beng",
@@ -399,7 +444,19 @@
           "part": "卷10·高宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "鄂尔泰",
+            "personId": "e-er-tai"
+          },
+          {
+            "text": "张廷玉",
+            "personId": "zhang-tingyu"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -408,5 +465,44 @@
       "part": "世宗本纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "隆科多",
+      "personId": "long-ke-duo"
+    },
+    {
+      "text": "罗卜藏丹津",
+      "personId": "luo-bu-cang-dan-jin"
+    },
+    {
+      "text": "年羹尧",
+      "personId": "nian-gengyao"
+    },
+    {
+      "text": "岳钟琪",
+      "personId": "yue-zhong-qi"
+    },
+    {
+      "text": "鄂尔泰",
+      "personId": "e-er-tai"
+    },
+    {
+      "text": "张廷玉",
+      "personId": "zhang-tingyu"
+    },
+    {
+      "text": "弘历",
+      "personId": "qian-long"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "军机处",
+        "kind": "concept",
+        "id": "junjichu-zouzhe"
+      }
+    ]
+  }
 }

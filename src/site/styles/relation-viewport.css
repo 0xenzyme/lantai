@@ -1,0 +1,140 @@
+.lt-relation-zoom {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  color: var(--lt-ink);
+}
+
+.lt-relation-zoom button {
+  display: inline-grid;
+  min-width: 44px;
+  min-height: 44px;
+  place-items: center;
+  padding: 4px 8px;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--lt-link);
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.lt-relation-zoom button:not(:disabled):hover {
+  background: var(--lt-surface-sunken);
+}
+
+.lt-relation-zoom button:disabled {
+  color: var(--lt-ink-secondary);
+  opacity: 0.5;
+  cursor: default;
+}
+
+.lt-relation-zoom button svg {
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+}
+
+.lt-relation-zoom output {
+  min-width: 4ch;
+  text-align: center;
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+}
+
+[data-relation-viewport].can-pan {
+  cursor: grab;
+  touch-action: none;
+}
+
+[data-relation-viewport].is-moving,
+[data-relation-viewport].is-moving * {
+  cursor: grabbing;
+}
+
+[data-relation-viewport] .lt-graph-node-initial,
+[data-relation-viewport] .lt-graph-node-halo {
+  display: none;
+}
+[data-relation-viewport] .lt-local-graph-node .lt-graph-node-circle {
+  r: 6px;
+  fill: var(--lt-link);
+  stroke: var(--lt-paper);
+  stroke-width: 2;
+}
+[data-relation-viewport] .lt-local-graph-node.is-center .lt-graph-node-circle {
+  r: 12px;
+  fill: var(--lt-ink);
+  stroke: var(--lt-gold, #b38946);
+}
+[data-relation-viewport] .lt-graph-node-name {
+  font: 600 13px var(--font-serif);
+  fill: var(--lt-ink);
+  stroke: var(--lt-surface);
+  stroke-linejoin: round;
+  stroke-width: 4;
+  paint-order: stroke;
+  pointer-events: auto;
+}
+[data-relation-viewport] .is-center .lt-graph-node-name {
+  font-size: 15px;
+}
+[data-relation-viewport] [data-network-wire] {
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+[data-relation-viewport] [data-network-wire]:focus {
+  outline: none;
+}
+[data-relation-viewport] [data-network-wire] > line:first-child {
+  pointer-events: none;
+}
+[data-relation-viewport] .lt-network-direct > line:first-child {
+  stroke-width: 1;
+  stroke-opacity: 0.27;
+}
+[data-relation-viewport] .lt-network-cross > line:first-child {
+  stroke-width: 1.45;
+  stroke-opacity: 0.72;
+}
+[data-relation-viewport] [data-network-wire]:is(:hover, :focus-visible, [aria-pressed='true']) > line:first-child {
+  stroke-width: 3;
+  stroke-opacity: 1;
+}
+[data-relation-viewport] [data-network-wire]:focus-visible > line:first-child {
+  stroke: var(--lt-ink);
+  stroke-width: 4;
+}
+.lt-network-filter-label {
+  align-self: center;
+  margin-inline-end: 4px;
+  font-size: 14px;
+  color: var(--lt-ink-secondary);
+}
+[data-relation-viewport] .lt-network-wire-hit {
+  stroke: transparent;
+  stroke-width: 11;
+  pointer-events: stroke;
+}
+[data-relation-viewport] .lt-network-cross.is-hidden {
+  display: none;
+}
+.lt-network-reading:not(:empty),
+.lt-network-loading:not(:empty) {
+  border-top: 1px solid var(--lt-border-subtle);
+  padding: 10px 14px;
+  color: var(--lt-ink);
+  font-size: 14px;
+  line-height: 1.6;
+}
+.lt-network-reading strong {
+  margin-right: 12px;
+}
+.lt-network-loading button {
+  margin-inline-start: 6px;
+}

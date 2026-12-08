@@ -1,4 +1,60 @@
 {
+  "proseLinks": {
+    "body": [
+      {
+        "text": "李靖",
+        "personId": "li-jing"
+      },
+      {
+        "text": "李勣",
+        "personId": "xu-shi-ji"
+      },
+      {
+        "text": "苏定方",
+        "personId": "su-ding-fang"
+      },
+      {
+        "text": "薛仁贵",
+        "personId": "xue-ren-gui"
+      }
+    ],
+    "summary": [
+      {
+        "text": "李靖",
+        "personId": "li-jing"
+      },
+      {
+        "text": "苏定方",
+        "personId": "su-ding-fang"
+      },
+      {
+        "text": "李勣",
+        "personId": "xu-shi-ji"
+      },
+      {
+        "text": "薛仁贵",
+        "personId": "xue-ren-gui"
+      }
+    ],
+    "member:li-jing": [
+      {
+        "text": "李勣",
+        "personId": "xu-shi-ji"
+      }
+    ],
+    "member:su-ding-fang": [
+      {
+        "text": "李靖",
+        "personId": "li-jing"
+      }
+    ],
+    "member:xue-ren-gui": [
+      {
+        "text": "李勣",
+        "personId": "xu-shi-ji"
+      }
+    ]
+  },
   "id": "tangchu-mingjiang",
   "status": "published",
   "name": "唐初名将",
@@ -106,7 +162,51 @@
       "activePlaces": [
         "dingxiang"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "赵郡王",
+          "personId": "li-xiaogong"
+        },
+        {
+          "text": "天可汗",
+          "personId": "li-shimin"
+        },
+        {
+          "text": "房玄龄",
+          "personId": "fang-xuan-ling"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          },
+          {
+            "text": "夷陵",
+            "kind": "place",
+            "id": "yiling"
+          },
+          {
+            "text": "江陵",
+            "kind": "place",
+            "id": "jiangling",
+            "occurrence": 1
+          },
+          {
+            "text": "定襄",
+            "kind": "place",
+            "id": "dingxiang"
+          }
+        ]
+      },
+      "aliases": [
+        "李靖",
+        "李药师",
+        "卫国公"
+      ]
     },
     {
       "id": "xu-shi-ji",
@@ -138,7 +238,47 @@
         "changan",
         "taiyuan"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "李密",
+          "personId": "li-mi"
+        },
+        {
+          "text": "李世民",
+          "personId": "li-shimin"
+        },
+        {
+          "text": "李靖",
+          "personId": "li-jing"
+        },
+        {
+          "text": "颉利可汗",
+          "personId": "jie-li"
+        },
+        {
+          "text": "李治",
+          "personId": "li-zhi"
+        },
+        {
+          "text": "褚遂良",
+          "personId": "chu-sui-liang"
+        },
+        {
+          "text": "薛仁贵",
+          "personId": "xue-ren-gui"
+        },
+        {
+          "text": "契苾何力",
+          "personId": "qi-bi-he-li"
+        }
+      ],
+      "aliases": [
+        "李勣",
+        "徐世勣",
+        "徐懋功",
+        "英国公"
+      ]
     },
     {
       "id": "su-ding-fang",
@@ -170,7 +310,30 @@
         "luoyang",
         "wuwei"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "李靖",
+          "personId": "li-jing"
+        },
+        {
+          "text": "颉利可汗",
+          "personId": "jie-li"
+        },
+        {
+          "text": "唐高宗",
+          "personId": "li-zhi"
+        },
+        {
+          "text": "沙钵罗可汗",
+          "personId": "a-shi-na-he-lu"
+        }
+      ],
+      "aliases": [
+        "苏定方",
+        "苏烈",
+        "邢国公"
+      ]
     },
     {
       "id": "xue-ren-gui",
@@ -199,7 +362,22 @@
       "activePlaces": [
         "datong"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "唐太宗",
+          "personId": "li-shimin"
+        },
+        {
+          "text": "李勣",
+          "personId": "xu-shi-ji"
+        }
+      ],
+      "aliases": [
+        "薛仁贵",
+        "薛礼",
+        "平阳郡公"
+      ]
     }
   ],
   "resolvedRelations": [
@@ -299,7 +477,30 @@
           "part": "唐初北方战争相关章节",
           "kind": "modern"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "李靖",
+            "personId": "li-jing"
+          },
+          {
+            "text": "颉利可汗",
+            "personId": "jie-li"
+          },
+          {
+            "text": "定襄",
+            "kind": "place",
+            "id": "dingxiang"
+          }
+        ],
+        "result": [
+          {
+            "text": "颉利可汗",
+            "personId": "jie-li"
+          }
+        ]
+      }
     },
     {
       "id": "tang-mie-baiji",
@@ -353,7 +554,20 @@
           "part": "卷二百",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "苏定方",
+            "personId": "su-ding-fang"
+          },
+          {
+            "text": "白江口之战",
+            "kind": "event",
+            "id": "baijiangkou-zhizhan"
+          }
+        ]
+      }
     },
     {
       "id": "tang-mie-gaogouli",
@@ -463,7 +677,29 @@
           "part": "西域传与高宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "苏定方",
+            "personId": "su-ding-fang"
+          },
+          {
+            "text": "阿史那贺鲁",
+            "personId": "a-shi-na-he-lu"
+          }
+        ],
+        "result": [
+          {
+            "text": "苏定方",
+            "personId": "su-ding-fang"
+          },
+          {
+            "text": "阿史那贺鲁",
+            "personId": "a-shi-na-he-lu"
+          }
+        ]
+      }
     }
   ]
 }

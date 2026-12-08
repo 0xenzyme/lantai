@@ -127,7 +127,15 @@
           "part": "诚节传·张须陀",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王薄",
+            "personId": "wang-bo"
+          }
+        ]
+      }
     },
     {
       "id": "qijun-tongshou-taobu-dashi",
@@ -167,7 +175,19 @@
           "part": "诚节传·张须陀",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "翟让",
+            "personId": "zhai-rang"
+          },
+          {
+            "text": "李密",
+            "personId": "li-mi"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -190,6 +210,24 @@
       "work": "资治通鉴",
       "part": "隋纪·大业十二年",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "隋炀帝",
+      "personId": "yang-guang"
+    },
+    {
+      "text": "王薄",
+      "personId": "wang-bo"
+    },
+    {
+      "text": "翟让",
+      "personId": "zhai-rang"
+    },
+    {
+      "text": "李密",
+      "personId": "li-mi"
     }
   ]
 }

@@ -352,7 +352,15 @@
           "part": "卷13 本纪第十三 卫绍王",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "拖雷",
+            "personId": "tuo-lei"
+          }
+        ]
+      }
     },
     {
       "id": "zhongdu-heyi",
@@ -399,7 +407,16 @@
           "part": "太祖本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "西夏",
+            "kind": "era",
+            "id": "xixia"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -453,5 +470,29 @@
       "part": "卷486 列传第二百四十五 外国二 夏国下",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "拖雷",
+      "personId": "tuo-lei"
+    },
+    {
+      "text": "木华黎",
+      "personId": "mu-huali"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "大蒙古国",
+        "kind": "era",
+        "id": "mongol"
+      },
+      {
+        "text": "西夏",
+        "kind": "era",
+        "id": "xixia"
+      }
+    ]
+  }
 }

@@ -1,4 +1,70 @@
 {
+  "proseLinks": {
+    "body": [
+      {
+        "text": "张俊",
+        "personId": "zhang-jun-1086"
+      },
+      {
+        "text": "刘光世",
+        "personId": "liu-guangshi"
+      },
+      {
+        "text": "韩世忠",
+        "personId": "han-shizhong"
+      },
+      {
+        "text": "岳飞",
+        "personId": "yue-fei"
+      }
+    ],
+    "summary": [
+      {
+        "text": "韩世忠",
+        "personId": "han-shizhong"
+      },
+      {
+        "text": "张俊",
+        "personId": "zhang-jun-1086"
+      },
+      {
+        "text": "岳飞",
+        "personId": "yue-fei"
+      },
+      {
+        "text": "刘光世",
+        "personId": "liu-guangshi"
+      }
+    ],
+    "listBasis": [
+      {
+        "text": "岳飞",
+        "personId": "yue-fei"
+      },
+      {
+        "text": "韩世忠",
+        "personId": "han-shizhong"
+      },
+      {
+        "text": "张俊",
+        "personId": "zhang-jun-1086"
+      },
+      {
+        "text": "刘光世",
+        "personId": "liu-guangshi"
+      },
+      {
+        "text": "刘锜",
+        "personId": "liu-qi-1098"
+      }
+    ],
+    "member:liu-qi-1098": [
+      {
+        "text": "刘光世",
+        "personId": "liu-guangshi"
+      }
+    ]
+  },
   "id": "nansong-zhongxing-sijiang",
   "status": "published",
   "name": "南宋中兴四将",
@@ -113,7 +179,49 @@
         "hangzhou",
         "jiangxia"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "宗泽",
+          "personId": "zong-ze"
+        },
+        {
+          "text": "宋高宗",
+          "personId": "zhao-gou"
+        },
+        {
+          "text": "秦桧",
+          "personId": "qin-hui"
+        },
+        {
+          "text": "张俊",
+          "personId": "zhang-jun-1086"
+        },
+        {
+          "text": "韩世忠",
+          "personId": "han-shizhong"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "建康",
+            "kind": "place",
+            "id": "nanjing"
+          },
+          {
+            "text": "收复襄阳",
+            "kind": "event",
+            "id": "xiangyang-shoufu"
+          }
+        ]
+      },
+      "aliases": [
+        "岳飞",
+        "岳鹏举",
+        "岳武穆",
+        "岳少保"
+      ]
     },
     {
       "id": "han-shizhong",
@@ -146,7 +254,64 @@
         "zhenjiang",
         "nanjing"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "方腊",
+          "personId": "fang-la"
+        },
+        {
+          "text": "康王赵构",
+          "personId": "zhao-gou"
+        },
+        {
+          "text": "完颜宗弼",
+          "personId": "wanyan-zongbi"
+        },
+        {
+          "text": "岳飞",
+          "personId": "yue-fei"
+        },
+        {
+          "text": "秦桧",
+          "personId": "qin-hui"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "西夏",
+            "kind": "era",
+            "id": "xixia"
+          },
+          {
+            "text": "方腊起义",
+            "kind": "event",
+            "id": "fang-la-qiyi"
+          },
+          {
+            "text": "临安",
+            "kind": "place",
+            "id": "hangzhou"
+          },
+          {
+            "text": "镇江",
+            "kind": "place",
+            "id": "zhenjiang"
+          },
+          {
+            "text": "建康",
+            "kind": "place",
+            "id": "nanjing"
+          }
+        ]
+      },
+      "aliases": [
+        "韩世忠",
+        "韩良臣",
+        "韩蕲王",
+        "韩忠武"
+      ]
     },
     {
       "id": "zhang-jun-1086",
@@ -182,7 +347,76 @@
         "suzhou",
         "nanjing"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "种师中",
+          "personId": "chong-shizhong"
+        },
+        {
+          "text": "张浚",
+          "personId": "zhang-jun"
+        },
+        {
+          "text": "吕颐浩",
+          "personId": "lv-yihao"
+        },
+        {
+          "text": "刘光世",
+          "personId": "liu-guangshi"
+        },
+        {
+          "text": "韩世忠",
+          "personId": "han-shizhong"
+        },
+        {
+          "text": "岳飞",
+          "personId": "yue-fei"
+        },
+        {
+          "text": "杨沂中",
+          "personId": "yang-cunzhong"
+        },
+        {
+          "text": "刘豫",
+          "personId": "liu-yu-1073"
+        },
+        {
+          "text": "赵鼎",
+          "personId": "zhao-ding"
+        },
+        {
+          "text": "刘锜",
+          "personId": "liu-qi-1098"
+        },
+        {
+          "text": "秦桧",
+          "personId": "qin-hui"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "凤翔",
+            "kind": "place",
+            "id": "fengxiang"
+          },
+          {
+            "text": "汴京",
+            "kind": "place",
+            "id": "kaifeng"
+          },
+          {
+            "text": "金军渡江",
+            "kind": "event",
+            "id": "jinjun-dujiang"
+          }
+        ]
+      },
+      "aliases": [
+        "张俊（清河郡王）",
+        "张伯英"
+      ]
     },
     {
       "id": "liu-guangshi",
@@ -202,7 +436,30 @@
         "jiujiang",
         "nanjing"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "吕颐浩",
+          "personId": "lv-yihao"
+        },
+        {
+          "text": "张俊",
+          "personId": "zhang-jun-1086"
+        },
+        {
+          "text": "刘豫",
+          "personId": "liu-yu-1073"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "汴京",
+            "kind": "place",
+            "id": "kaifeng"
+          }
+        ]
+      }
     }
   ],
   "relatedPeopleRecords": [
@@ -239,7 +496,61 @@
         "yangzhou",
         "hangzhou"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "宋高宗",
+          "personId": "zhao-gou"
+        },
+        {
+          "text": "完颜宗弼",
+          "personId": "wanyan-zongbi"
+        },
+        {
+          "text": "岳飞",
+          "personId": "yue-fei"
+        },
+        {
+          "text": "张俊",
+          "personId": "zhang-jun-1086"
+        },
+        {
+          "text": "杨存中",
+          "personId": "yang-cunzhong"
+        },
+        {
+          "text": "秦桧",
+          "personId": "qin-hui"
+        },
+        {
+          "text": "完颜亮",
+          "personId": "wanyan-liang"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "西夏",
+            "kind": "era",
+            "id": "xixia"
+          },
+          {
+            "text": "镇江",
+            "kind": "place",
+            "id": "zhenjiang"
+          },
+          {
+            "text": "临安",
+            "kind": "place",
+            "id": "hangzhou"
+          }
+        ]
+      },
+      "aliases": [
+        "刘信叔",
+        "武穆公",
+        "吴王"
+      ]
     }
   ],
   "resolvedRelations": [
@@ -316,7 +627,29 @@
           "part": "卷七十七",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "完颜宗弼",
+            "personId": "wanyan-zongbi"
+          },
+          {
+            "text": "韩世忠",
+            "personId": "han-shizhong"
+          },
+          {
+            "text": "临安",
+            "kind": "place",
+            "id": "hangzhou"
+          },
+          {
+            "text": "镇江",
+            "kind": "place",
+            "id": "zhenjiang"
+          }
+        ]
+      }
     },
     {
       "id": "shaoxing-shoubing",
@@ -369,7 +702,23 @@
           "part": "卷124",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "韩世忠",
+            "personId": "han-shizhong"
+          },
+          {
+            "text": "张俊",
+            "personId": "zhang-jun-1086"
+          },
+          {
+            "text": "岳飞",
+            "personId": "yue-fei"
+          }
+        ]
+      }
     },
     {
       "id": "yancheng-zhizhan",
@@ -416,7 +765,26 @@
           "part": "卷123",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "岳飞",
+            "personId": "yue-fei"
+          },
+          {
+            "text": "绍兴和议",
+            "kind": "event",
+            "id": "shaoxing-heyi"
+          }
+        ],
+        "result": [
+          {
+            "text": "岳飞",
+            "personId": "yue-fei"
+          }
+        ]
+      }
     },
     {
       "id": "yuefei-yunsi",
@@ -467,7 +835,25 @@
           "part": "卷四百七十三",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "岳飞",
+            "personId": "yue-fei"
+          },
+          {
+            "text": "秦桧",
+            "personId": "qin-hui"
+          }
+        ],
+        "result": [
+          {
+            "text": "岳飞",
+            "personId": "yue-fei"
+          }
+        ]
+      }
     }
   ]
 }

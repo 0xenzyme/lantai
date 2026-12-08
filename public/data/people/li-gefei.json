@@ -173,7 +173,15 @@
           "part": "卷四百四十四·列传第二百三·文苑六·李格非传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "苏轼",
+            "personId": "su-shi"
+          }
+        ]
+      }
     },
     {
       "id": "li-gefei-shaosheng",
@@ -268,5 +276,28 @@
       "part": "卷八十八",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "苏轼",
+      "personId": "su-shi"
+    },
+    {
+      "text": "赵挺之",
+      "personId": "zhao-tingzhi"
+    },
+    {
+      "text": "易安居士",
+      "personId": "li-qingzhao"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "济南",
+        "kind": "place",
+        "id": "jinan"
+      }
+    ]
+  }
 }

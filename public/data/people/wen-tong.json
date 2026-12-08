@@ -139,7 +139,19 @@
           "part": "卷四百四十三·文同传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "苏轼",
+            "personId": "su-shi"
+          },
+          {
+            "text": "苏辙",
+            "personId": "su-zhe"
+          }
+        ]
+      }
     },
     {
       "id": "wen-tong-shishi",
@@ -154,7 +166,15 @@
           "part": "卷四百四十三·文同传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "苏轼",
+            "personId": "su-shi"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -173,5 +193,24 @@
       "part": "卷十二·墨竹叙论",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "苏轼",
+      "personId": "su-shi"
+    },
+    {
+      "text": "苏辙",
+      "personId": "su-zhe"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "成都",
+        "kind": "place",
+        "id": "chengdu"
+      }
+    ]
+  }
 }

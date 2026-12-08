@@ -102,7 +102,15 @@
           "part": "卷184·隋纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘弘基",
+            "personId": "liu-hongji"
+          }
+        ]
+      }
     },
     {
       "id": "yin-kaishan-xueju",
@@ -191,5 +199,24 @@
       "part": "卷188·唐纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "李渊",
+      "personId": "li-yuan"
+    },
+    {
+      "text": "刘弘基",
+      "personId": "liu-hongji"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "隋朝",
+        "kind": "era",
+        "id": "sui"
+      }
+    ]
+  }
 }

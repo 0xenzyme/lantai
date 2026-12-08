@@ -77,7 +77,15 @@
           "part": "卷475·洪秀全传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李秀成",
+            "personId": "li-xiu-cheng"
+          }
+        ]
+      }
     },
     {
       "id": "htf-huzhou-1864",
@@ -125,5 +133,24 @@
       "part": "卷475·洪秀全传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "洪秀全",
+      "personId": "hong-xiuquan"
+    },
+    {
+      "text": "李秀成",
+      "personId": "li-xiu-cheng"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "南昌",
+        "kind": "place",
+        "id": "nanchang"
+      }
+    ]
+  }
 }

@@ -268,7 +268,15 @@
           "part": "卷九十九·桓玄传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "桓温",
+            "personId": "huan-wen"
+          }
+        ]
+      }
     },
     {
       "id": "xunyang-mengzhu",
@@ -281,7 +289,19 @@
           "part": "卷九十九·桓玄传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王恭",
+            "personId": "wang-gong"
+          },
+          {
+            "text": "殷仲堪",
+            "personId": "yin-zhongkan"
+          }
+        ]
+      }
     },
     {
       "id": "huanxuan-cuanwei",
@@ -300,7 +320,16 @@
           "part": "卷九十九·桓玄传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "江陵",
+            "kind": "place",
+            "id": "jiangling"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -309,5 +338,74 @@
       "part": "桓玄传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "桓温",
+      "personId": "huan-wen"
+    },
+    {
+      "text": "殷仲堪",
+      "personId": "yin-zhongkan"
+    },
+    {
+      "text": "王恭",
+      "personId": "wang-gong"
+    },
+    {
+      "text": "杨佺期",
+      "personId": "yang-quanqi"
+    },
+    {
+      "text": "司马元显",
+      "personId": "sima-yuanxian"
+    },
+    {
+      "text": "刘牢之",
+      "personId": "liu-laozhi"
+    },
+    {
+      "text": "刘敬宣",
+      "personId": "liu-jingxuan"
+    },
+    {
+      "text": "司马道子",
+      "personId": "sima-daozi"
+    },
+    {
+      "text": "晋安帝",
+      "personId": "sima-dezong"
+    },
+    {
+      "text": "刘裕",
+      "personId": "liu-yu"
+    },
+    {
+      "text": "刘毅",
+      "personId": "liu-yi"
+    },
+    {
+      "text": "桓振",
+      "personId": "huan-zhen"
+    },
+    {
+      "text": "桓谦",
+      "personId": "huan-qian"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "建康",
+        "kind": "place",
+        "id": "nanjing"
+      },
+      {
+        "text": "江陵",
+        "kind": "place",
+        "id": "jiangling",
+        "occurrence": 1
+      }
+    ]
+  }
 }

@@ -26,6 +26,13 @@ aliases:
   - 刘启
   - 汉景帝
   - 孝景皇帝
+bioLinks:
+  - text: 窦太后
+    personId: dou-yifang
+  - text: 文帝
+    personId: liu-heng
+  - text: 萧何
+    personId: xiao-he
 sources:
   - work: 史记
     part: 卷011·孝景本纪

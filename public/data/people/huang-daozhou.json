@@ -285,7 +285,15 @@
           "part": "卷24·庄烈帝本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "杨嗣昌",
+            "personId": "yang-sichang"
+          }
+        ]
+      }
     },
     {
       "id": "jie-xuelong-yu-zhangbash",
@@ -340,7 +348,16 @@
           "part": "卷24·庄烈帝本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "大清",
+            "kind": "era",
+            "id": "qing"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -354,5 +371,40 @@
       "part": "卷24·庄烈帝本纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "钱龙锡",
+      "personId": "qian-longxi"
+    },
+    {
+      "text": "周延儒",
+      "personId": "zhou-yanru"
+    },
+    {
+      "text": "温体仁",
+      "personId": "wen-tiren"
+    },
+    {
+      "text": "杨嗣昌",
+      "personId": "yang-sichang"
+    },
+    {
+      "text": "马士英",
+      "personId": "ma-shiying"
+    },
+    {
+      "text": "刘宗周",
+      "personId": "liu-zongzhou"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "大清",
+        "kind": "era",
+        "id": "qing"
+      }
+    ]
+  }
 }

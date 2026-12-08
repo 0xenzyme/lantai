@@ -128,7 +128,21 @@
           "part": "卷064下·严朱吾丘主父徐严终王贾传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "济南",
+            "kind": "place",
+            "id": "jinan"
+          },
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          }
+        ]
+      }
     },
     {
       "id": "bailin-duice",
@@ -159,7 +173,15 @@
           "part": "卷064下·严朱吾丘主父徐严终王贾传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "张汤",
+            "personId": "zhang-tang"
+          }
+        ]
+      }
     },
     {
       "id": "qing-shi-xiongnu",
@@ -190,7 +212,15 @@
           "part": "卷064下·严朱吾丘主父徐严终王贾传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "吕嘉",
+            "personId": "lv-jia"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -204,5 +234,29 @@
       "part": "卷006·武帝纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "张汤",
+      "personId": "zhang-tang"
+    },
+    {
+      "text": "吕嘉",
+      "personId": "lv-jia"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "济南",
+        "kind": "place",
+        "id": "jinan"
+      },
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      }
+    ]
+  }
 }

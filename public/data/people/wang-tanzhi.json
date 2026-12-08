@@ -127,7 +127,15 @@
           "part": "王坦之传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "谢安",
+            "personId": "xie-an"
+          }
+        ]
+      }
     },
     {
       "id": "wang-tanzhi-serve-guangling",
@@ -140,7 +148,15 @@
           "part": "王坦之传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "谢安",
+            "personId": "xie-an"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -164,5 +180,20 @@
       "part": "卷09·宁康三年·王坦之",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "谢安",
+      "personId": "xie-an"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "晋阳",
+        "kind": "place",
+        "id": "taiyuan"
+      }
+    ]
+  }
 }

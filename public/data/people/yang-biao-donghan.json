@@ -216,7 +216,15 @@
           "part": "卷59",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "董卓",
+            "personId": "dong-zhuo"
+          }
+        ]
+      }
     },
     {
       "id": "taiwei-weizhu",
@@ -241,7 +249,15 @@
           "part": "卷61",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "朱儁",
+            "personId": "zhu-jun"
+          }
+        ]
+      }
     },
     {
       "id": "xialu-kaoxun",
@@ -262,7 +278,23 @@
           "part": "卷62",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "曹操",
+            "personId": "cao-cao"
+          },
+          {
+            "text": "袁术",
+            "personId": "yuan-shu"
+          },
+          {
+            "text": "孔融",
+            "personId": "kong-rong"
+          }
+        ]
+      }
     },
     {
       "id": "cizu-weitaivei",
@@ -326,6 +358,36 @@
       "work": "资治通鉴",
       "part": "卷69",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "杨震",
+      "personId": "yang-zhen"
+    },
+    {
+      "text": "杨赐",
+      "personId": "yang-ci"
+    },
+    {
+      "text": "董卓",
+      "personId": "dong-zhuo"
+    },
+    {
+      "text": "朱儁",
+      "personId": "zhu-jun"
+    },
+    {
+      "text": "曹操",
+      "personId": "cao-cao"
+    },
+    {
+      "text": "袁术",
+      "personId": "yuan-shu"
+    },
+    {
+      "text": "孔融",
+      "personId": "kong-rong"
     }
   ]
 }

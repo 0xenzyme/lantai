@@ -301,7 +301,15 @@
           "part": "卷219·唐纪三十五",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李泌",
+            "personId": "li-bi"
+          }
+        ]
+      }
     },
     {
       "id": "bian-binzhou",
@@ -395,5 +403,44 @@
       "part": "卷220·唐纪三十六",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "杨国忠",
+      "personId": "yang-guo-zhong"
+    },
+    {
+      "text": "韦见素",
+      "personId": "wei-jian-su"
+    },
+    {
+      "text": "郭子仪",
+      "personId": "guo-zi-yi"
+    },
+    {
+      "text": "李光弼",
+      "personId": "li-guang-bi"
+    },
+    {
+      "text": "李泌",
+      "personId": "li-bi"
+    },
+    {
+      "text": "崔圆",
+      "personId": "cui-yuan"
+    },
+    {
+      "text": "颜真卿",
+      "personId": "yan-zhen-qing"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "咸阳",
+        "kind": "place",
+        "id": "xianyang"
+      }
+    ]
+  }
 }

@@ -239,7 +239,15 @@
           "part": "卷67·吴越世家·钱元瓘",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "钱元瓘",
+            "personId": "qian-yuanguan"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -263,5 +271,40 @@
       "part": "卷1·武肃王",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "杨行密",
+      "personId": "yang-xingmi"
+    },
+    {
+      "text": "钱元瓘",
+      "personId": "qian-yuanguan"
+    },
+    {
+      "text": "朱温",
+      "personId": "zhu-wen"
+    },
+    {
+      "text": "罗隐",
+      "personId": "luo-yin"
+    },
+    {
+      "text": "后唐明宗",
+      "personId": "li-siyuan"
+    },
+    {
+      "text": "安重诲",
+      "personId": "an-zhonghui"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "临安",
+        "kind": "place",
+        "id": "hangzhou"
+      }
+    ]
+  }
 }

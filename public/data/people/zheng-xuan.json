@@ -384,7 +384,19 @@
           "part": "郑玄列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "卢植",
+            "personId": "lu-zhi-192"
+          },
+          {
+            "text": "马融",
+            "personId": "ma-rong"
+          }
+        ]
+      }
     },
     {
       "id": "danggu-yin-xiu-zhen-he-xiu",
@@ -398,7 +410,15 @@
           "part": "郑玄列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "何休",
+            "personId": "he-xiu"
+          }
+        ]
+      }
     },
     {
       "id": "he-jin-bi-zhao",
@@ -413,7 +433,15 @@
           "part": "郑玄列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "何进",
+            "personId": "he-jin"
+          }
+        ]
+      }
     },
     {
       "id": "jianan-yuan-gaomi",
@@ -443,7 +471,15 @@
           "part": "郑玄列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "袁绍",
+            "personId": "yuan-shao"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -462,5 +498,50 @@
       "part": "郑崇传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "杜密",
+      "personId": "du-mi"
+    },
+    {
+      "text": "卢植",
+      "personId": "lu-zhi-192"
+    },
+    {
+      "text": "马融",
+      "personId": "ma-rong"
+    },
+    {
+      "text": "何休",
+      "personId": "he-xiu"
+    },
+    {
+      "text": "何进",
+      "personId": "he-jin"
+    },
+    {
+      "text": "孔融",
+      "personId": "kong-rong"
+    },
+    {
+      "text": "袁绍",
+      "personId": "yuan-shao"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "徐州",
+        "kind": "place",
+        "id": "xuzhou",
+        "occurrence": 1
+      },
+      {
+        "text": "官渡",
+        "kind": "place",
+        "id": "guandu"
+      }
+    ]
+  }
 }

@@ -556,7 +556,19 @@
           "part": "卷8·本纪第八 玄宗上",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "太平公主",
+            "personId": "tai-ping-gong-zhu"
+          },
+          {
+            "text": "李旦",
+            "personId": "li-dan"
+          }
+        ]
+      }
     },
     {
       "id": "dengji-xiantian",
@@ -570,7 +582,15 @@
           "part": "卷8·本纪第八 玄宗上",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "太平公主",
+            "personId": "tai-ping-gong-zhu"
+          }
+        ]
+      }
     },
     {
       "id": "kaiyuan-zhizhi",
@@ -584,7 +604,23 @@
           "part": "卷8·本纪第八 玄宗上",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "姚崇",
+            "personId": "yao-chong"
+          },
+          {
+            "text": "宋璟",
+            "personId": "song-jing"
+          },
+          {
+            "text": "张说",
+            "personId": "zhang-shuo"
+          }
+        ]
+      }
     },
     {
       "id": "fengshan-taishan",
@@ -613,7 +649,16 @@
           "part": "卷9·本纪第九 玄宗下",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "灵武",
+            "kind": "place",
+            "id": "lingwu"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -627,5 +672,79 @@
       "part": "卷5·本纪第五 玄宗",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "唐睿宗李旦",
+      "personId": "li-dan"
+    },
+    {
+      "text": "太平公主",
+      "personId": "tai-ping-gong-zhu"
+    },
+    {
+      "text": "刘幽求",
+      "personId": "liu-you-qiu"
+    },
+    {
+      "text": "姚崇",
+      "personId": "yao-chong"
+    },
+    {
+      "text": "宋璟",
+      "personId": "song-jing"
+    },
+    {
+      "text": "张说",
+      "personId": "zhang-shuo"
+    },
+    {
+      "text": "杨贵妃",
+      "personId": "yang-yu-huan"
+    },
+    {
+      "text": "李林甫",
+      "personId": "li-lin-fu"
+    },
+    {
+      "text": "杨国忠",
+      "personId": "yang-guo-zhong"
+    },
+    {
+      "text": "高仙芝",
+      "personId": "gao-xian-zhi"
+    },
+    {
+      "text": "哥舒翰",
+      "personId": "ge-shu-han"
+    },
+    {
+      "text": "安禄山",
+      "personId": "an-lu-shan"
+    },
+    {
+      "text": "李亨",
+      "personId": "li-heng"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "先天政变",
+        "kind": "event",
+        "id": "xiantian-zhibian"
+      },
+      {
+        "text": "开元盛世",
+        "kind": "event",
+        "id": "kaiyuan-shengshi"
+      },
+      {
+        "text": "潼关",
+        "kind": "place",
+        "id": "tongguan",
+        "occurrence": 1
+      }
+    ]
+  }
 }

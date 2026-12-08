@@ -144,7 +144,15 @@
           "part": "卷094下·匈奴传下",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "呼屠吾斯",
+            "personId": "zhi-zhi"
+          }
+        ]
+      }
     },
     {
       "id": "chenchen",
@@ -189,7 +197,16 @@
           "part": "卷009·元帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "敦煌",
+            "kind": "place",
+            "id": "dunhuang"
+          }
+        ]
+      }
     },
     {
       "id": "bao-sai",
@@ -219,7 +236,15 @@
           "part": "卷094下·匈奴传下",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王昭君",
+            "personId": "wang-zhaojun"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -238,5 +263,24 @@
       "part": "卷009·元帝纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "呼屠吾斯",
+      "personId": "zhi-zhi"
+    },
+    {
+      "text": "王昭君",
+      "personId": "wang-zhaojun"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "敦煌",
+        "kind": "place",
+        "id": "dunhuang"
+      }
+    ]
+  }
 }

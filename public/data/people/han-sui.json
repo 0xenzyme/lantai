@@ -85,7 +85,15 @@
           "part": "魏书一·武帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "马超",
+            "personId": "ma-chao"
+          }
+        ]
+      }
     },
     {
       "id": "jinzhou-taoben",
@@ -98,7 +106,15 @@
           "part": "魏书六·马腾韩遂",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "马超",
+            "personId": "ma-chao"
+          }
+        ]
+      }
     },
     {
       "id": "zhan-shou",
@@ -142,5 +158,21 @@
       "part": "魏书六·马腾韩遂",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "马腾",
+      "personId": "ma-teng"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "潼关",
+        "kind": "place",
+        "id": "tongguan",
+        "occurrence": 1
+      }
+    ]
+  }
 }

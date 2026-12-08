@@ -162,7 +162,16 @@
           "part": "卷二·太祖本纪二",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "成都",
+            "kind": "place",
+            "id": "chengdu"
+          }
+        ]
+      }
     },
     {
       "id": "kaibao-baixiang",
@@ -241,5 +250,41 @@
       "part": "卷一百七十八·志第一百三十一·食货上六",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "宋太宗",
+      "personId": "zhao-guangyi"
+    },
+    {
+      "text": "赵匡胤",
+      "personId": "zhao-kuangyin"
+    },
+    {
+      "text": "薛居正",
+      "personId": "xue-juzheng"
+    },
+    {
+      "text": "李昉",
+      "personId": "li-fang"
+    },
+    {
+      "text": "卢多逊",
+      "personId": "lu-duoxun"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "宋朝",
+        "kind": "era",
+        "id": "song"
+      },
+      {
+        "text": "成都",
+        "kind": "place",
+        "id": "chengdu"
+      }
+    ]
+  }
 }

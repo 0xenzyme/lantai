@@ -191,7 +191,15 @@
           "part": "魏书·任城陈萧王传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "曹彰",
+            "personId": "cao-zhang"
+          }
+        ]
+      }
     },
     {
       "id": "shangyong-pingjun",
@@ -216,7 +224,19 @@
           "part": "卷069",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "徐晃",
+            "personId": "xu-huang"
+          },
+          {
+            "text": "孟达",
+            "personId": "meng-da"
+          }
+        ]
+      }
     },
     {
       "id": "caopi-fawu",
@@ -245,7 +265,24 @@
           "part": "卷069",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "曹真",
+            "personId": "cao-zhen"
+          },
+          {
+            "text": "诸葛瑾",
+            "personId": "zhuge-jin"
+          },
+          {
+            "text": "江陵",
+            "kind": "place",
+            "id": "jiangling"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -304,5 +341,49 @@
       "part": "卷070",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "夏侯渊",
+      "personId": "xiahou-yuan"
+    },
+    {
+      "text": "曹彰",
+      "personId": "cao-zhang"
+    },
+    {
+      "text": "徐晃",
+      "personId": "xu-huang"
+    },
+    {
+      "text": "孟达",
+      "personId": "meng-da"
+    },
+    {
+      "text": "蒋济",
+      "personId": "jiang-ji"
+    },
+    {
+      "text": "曹真",
+      "personId": "cao-zhen"
+    },
+    {
+      "text": "诸葛瑾",
+      "personId": "zhuge-jin"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      },
+      {
+        "text": "江陵",
+        "kind": "place",
+        "id": "jiangling"
+      }
+    ]
+  }
 }

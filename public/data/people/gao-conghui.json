@@ -94,7 +94,15 @@
           "part": "卷69·南平世家·高从诲",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "高季兴",
+            "personId": "gao-ji-xing"
+          }
+        ]
+      }
     },
     {
       "id": "returns-to-later-tang",
@@ -108,7 +116,15 @@
           "part": "卷69·南平世家·高从诲·归唐",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "后唐明宗",
+            "personId": "li-siyuan"
+          }
+        ]
+      }
     },
     {
       "id": "invested-nanping",
@@ -155,5 +171,28 @@
       "part": "卷101·荆南二·高从诲世家",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "高季兴",
+      "personId": "gao-ji-xing"
+    },
+    {
+      "text": "李嗣源",
+      "personId": "li-siyuan"
+    },
+    {
+      "text": "高保融",
+      "personId": "gao-baorong"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "金陵",
+        "kind": "place",
+        "id": "nanjing"
+      }
+    ]
+  }
 }

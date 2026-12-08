@@ -76,7 +76,15 @@
           "part": "卷289·后汉纪四·乾祐三年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "马希萼",
+            "personId": "ma-xi-e"
+          }
+        ]
+      }
     },
     {
       "id": "is-raised-by-xu-wei",
@@ -96,7 +104,15 @@
           "part": "卷069·楚三·恭孝王世家·保大九年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "马希萼",
+            "personId": "ma-xi-e"
+          }
+        ]
+      }
     },
     {
       "id": "leads-ma-house-clan-east",
@@ -131,7 +147,16 @@
           "part": "卷66·楚世家第六·马希崇归后周",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "扬州",
+            "kind": "place",
+            "id": "yangzhou"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -150,5 +175,39 @@
       "part": "卷66·楚世家第六·马希崇与徐威",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "马希萼",
+      "personId": "ma-xi-e"
+    },
+    {
+      "text": "李璟",
+      "personId": "li-jing-916"
+    },
+    {
+      "text": "柴荣",
+      "personId": "chai-rong"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "长沙",
+        "kind": "place",
+        "id": "changsha",
+        "occurrence": 1
+      },
+      {
+        "text": "金陵",
+        "kind": "place",
+        "id": "nanjing"
+      },
+      {
+        "text": "扬州",
+        "kind": "place",
+        "id": "yangzhou"
+      }
+    ]
+  }
 }

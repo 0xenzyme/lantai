@@ -233,7 +233,19 @@
           "part": "吴书·周瑜鲁肃吕蒙传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "周瑜",
+            "personId": "zhou-yu"
+          },
+          {
+            "text": "曹仁",
+            "personId": "cao-ren"
+          }
+        ]
+      }
     },
     {
       "id": "ke-wan",
@@ -277,7 +289,16 @@
           "part": "卷六十七",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "长沙",
+            "kind": "place",
+            "id": "changsha"
+          }
+        ]
+      }
     },
     {
       "id": "tun-lukou",
@@ -297,7 +318,15 @@
           "part": "卷六十八",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "鲁肃",
+            "personId": "lu-su"
+          }
+        ]
+      }
     },
     {
       "id": "lvmeng-xi-jingzhou",
@@ -321,7 +350,20 @@
           "part": "卷六十八",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "关羽",
+            "personId": "guan-yu"
+          },
+          {
+            "text": "江陵",
+            "kind": "place",
+            "id": "jiangling"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -350,5 +392,78 @@
       "part": "卷六十八",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "孙策",
+      "personId": "sun-ce"
+    },
+    {
+      "text": "张昭",
+      "personId": "zhang-zhao"
+    },
+    {
+      "text": "孙权",
+      "personId": "sun-quan"
+    },
+    {
+      "text": "周瑜",
+      "personId": "zhou-yu"
+    },
+    {
+      "text": "曹仁",
+      "personId": "cao-ren"
+    },
+    {
+      "text": "鲁肃",
+      "personId": "lu-su"
+    },
+    {
+      "text": "张辽",
+      "personId": "zhang-liao"
+    },
+    {
+      "text": "刘备",
+      "personId": "liu-bei"
+    },
+    {
+      "text": "于禁",
+      "personId": "yu-jin"
+    },
+    {
+      "text": "陆逊",
+      "personId": "lu-xun"
+    },
+    {
+      "text": "朱然",
+      "personId": "zhu-ran"
+    },
+    {
+      "text": "潘璋",
+      "personId": "pan-zhang"
+    },
+    {
+      "text": "关羽",
+      "personId": "guan-yu"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "夷陵",
+        "kind": "place",
+        "id": "yiling"
+      },
+      {
+        "text": "长沙",
+        "kind": "place",
+        "id": "changsha"
+      },
+      {
+        "text": "江陵",
+        "kind": "place",
+        "id": "jiangling"
+      }
+    ]
+  }
 }

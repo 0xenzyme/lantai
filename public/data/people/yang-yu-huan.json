@@ -144,7 +144,15 @@
           "part": "卷5·本纪第五",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "杨国忠",
+            "personId": "yang-guo-zhong"
+          }
+        ]
+      }
     },
     {
       "id": "mawei-yisi",
@@ -159,7 +167,16 @@
           "part": "卷51·后妃上·杨贵妃",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "潼关",
+            "kind": "place",
+            "id": "tongguan"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -188,5 +205,24 @@
       "part": "卷51·后妃上·杨贵妃",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "安禄山",
+      "personId": "an-lu-shan"
+    },
+    {
+      "text": "杨国忠",
+      "personId": "yang-guo-zhong"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "潼关",
+        "kind": "place",
+        "id": "tongguan"
+      }
+    ]
+  }
 }

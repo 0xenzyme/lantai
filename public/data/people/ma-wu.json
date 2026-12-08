@@ -217,7 +217,15 @@
           "part": "朱景王杜马刘傅坚马列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "盖延",
+            "personId": "ge-yan"
+          }
+        ]
+      }
     },
     {
       "id": "chuihui-shibai",
@@ -239,7 +247,15 @@
           "part": "汉纪三十三",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王霸",
+            "personId": "wang-ba"
+          }
+        ]
+      }
     },
     {
       "id": "xilong-houju",
@@ -254,7 +270,15 @@
           "part": "朱景王杜马刘傅坚马列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "耿弇",
+            "personId": "geng-yan"
+          }
+        ]
+      }
     },
     {
       "id": "beitun-xiaquyang",
@@ -269,7 +293,16 @@
           "part": "朱景王杜马刘傅坚马列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      }
     },
     {
       "id": "xiqiang-dongxihan",
@@ -291,7 +324,15 @@
           "part": "汉纪三十六",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "窦固",
+            "personId": "dou-gu"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -330,5 +371,54 @@
       "part": "汉纪三十六",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "盖延",
+      "personId": "ge-yan"
+    },
+    {
+      "text": "王霸",
+      "personId": "wang-ba"
+    },
+    {
+      "text": "耿弇",
+      "personId": "geng-yan"
+    },
+    {
+      "text": "邓禹",
+      "personId": "deng-yu"
+    },
+    {
+      "text": "马援",
+      "personId": "ma-yuan"
+    },
+    {
+      "text": "臧宫",
+      "personId": "zang-gong"
+    },
+    {
+      "text": "窦固",
+      "personId": "dou-gu"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "江夏",
+        "kind": "place",
+        "id": "jiangxia"
+      },
+      {
+        "text": "邯郸",
+        "kind": "place",
+        "id": "handan"
+      },
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

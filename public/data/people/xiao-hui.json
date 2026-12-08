@@ -138,7 +138,15 @@
           "part": "卷93·列传第二十三·萧惠",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李元昊",
+            "personId": "li-yuanhao"
+          }
+        ]
+      }
     },
     {
       "id": "zaizheng-xixia",
@@ -180,5 +188,24 @@
       "part": "卷18·本纪第十八·兴宗一",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "萧孝穆",
+      "personId": "xiao-xiaomu"
+    },
+    {
+      "text": "宣懿皇后",
+      "personId": "xiao-guanyin"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "西夏",
+        "kind": "era",
+        "id": "xixia"
+      }
+    ]
+  }
 }

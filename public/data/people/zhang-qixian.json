@@ -228,7 +228,16 @@
           "part": "卷三·本纪第三·太祖三",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      }
     },
     {
       "id": "zhidai-tudengzhai",
@@ -248,7 +257,19 @@
           "part": "卷五·本纪第五·太宗二",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "杨业",
+            "personId": "yang-ye"
+          },
+          {
+            "text": "潘美",
+            "personId": "pan-mei"
+          }
+        ]
+      }
     },
     {
       "id": "chunhua-baixiang",
@@ -270,7 +291,15 @@
           "part": "卷五·本纪第五·太宗二",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李沆",
+            "personId": "li-hang"
+          }
+        ]
+      }
     },
     {
       "id": "jingyuan-jinglue",
@@ -338,6 +367,32 @@
       "work": "宋史",
       "part": "卷二百〇六·志第一百五十九·艺文五",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "杨业",
+      "personId": "yang-ye"
+    },
+    {
+      "text": "潘美",
+      "personId": "pan-mei"
+    },
+    {
+      "text": "李沆",
+      "personId": "li-hang"
+    },
+    {
+      "text": "薛居正",
+      "personId": "xue-juzheng"
+    },
+    {
+      "text": "寇准",
+      "personId": "kou-zhun"
+    },
+    {
+      "text": "种放",
+      "personId": "zhong-fang"
     }
   ]
 }

@@ -2,6 +2,7 @@ import { readFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
+import { bioLinkProblems } from '../src/contract';
 import type { Catalog, Topic } from '../src/types';
 import { dynastyHits } from './compile';
 import { biographyDateGaps, biographySourceGaps } from './editorial/biography-source-gaps';
@@ -270,8 +271,10 @@ export function lintRegistryPerson(
   polityIds: Set<string>,
   path = `pipeline/registry/people/${person.id}.json`,
   placeIds?: Set<string>,
+  publishedPeople?: { has(id: string): boolean },
 ): LintMessage[] {
   const messages = lintPersonSchema(person, path);
+  for (const message of bioLinkProblems(person, publishedPeople)) messages.push({ level: 'error', path, message });
   const categories = Array.isArray(person.categories) ? person.categories : [];
   if (new Set(categories).size !== categories.length) {
     messages.push({ level: 'error', path, message: 'categories 不能有重复值' });
@@ -1611,7 +1614,7 @@ export function lintPipeline(data: PipelineData, compiled: Topic[], catalog?: Ca
         message: `禁止在 pipeline/registry/people/ 新增遗留 JSON；请建档至 content/<topic>/${person.id}.md`,
       });
     }
-    messages.push(...lintRegistryPerson(person, categoryIds, polityIds, path, placeIds));
+    messages.push(...lintRegistryPerson(person, categoryIds, polityIds, path, placeIds, data.people));
     for (const experience of person.experiences ?? []) {
       if (!experience.event) continue;
       const event = data.events.get(experience.event);

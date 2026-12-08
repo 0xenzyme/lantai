@@ -88,7 +88,15 @@
           "part": "桓公十一年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "宋庄公",
+            "personId": "song-zhuanggong"
+          }
+        ]
+      }
     },
     {
       "id": "jizhong-yongjiu",
@@ -107,7 +115,15 @@
           "part": "郑世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "郑厉公",
+            "personId": "zheng-ligong"
+          }
+        ]
+      }
     },
     {
       "id": "jizhong-liying",
@@ -158,6 +174,12 @@
       "work": "史记",
       "part": "郑世家",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "宋庄公",
+      "personId": "song-zhuanggong"
     }
   ]
 }

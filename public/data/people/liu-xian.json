@@ -123,7 +123,19 @@
           "part": "卷212·刘显传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "戚继光",
+            "personId": "qi-jiguang"
+          },
+          {
+            "text": "俞大猷",
+            "personId": "yu-dayou"
+          }
+        ]
+      }
     },
     {
       "id": "jiusishan-dazheng",
@@ -147,5 +159,28 @@
       "part": "卷212·刘显传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "戚继光",
+      "personId": "qi-jiguang"
+    },
+    {
+      "text": "俞大猷",
+      "personId": "yu-dayou"
+    },
+    {
+      "text": "刘綎",
+      "personId": "liu-ting"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "南昌",
+        "kind": "place",
+        "id": "nanchang"
+      }
+    ]
+  }
 }

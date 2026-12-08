@@ -215,7 +215,21 @@
           "part": "卷1上·光武帝纪第一上",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "昆阳",
+            "kind": "place",
+            "id": "kunyang"
+          },
+          {
+            "text": "昆阳之战",
+            "kind": "event",
+            "id": "kunyang-zhizhan"
+          }
+        ]
+      }
     },
     {
       "id": "cong-du-hebei",
@@ -257,7 +271,16 @@
           "part": "卷1上·光武帝纪第一上",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "邯郸",
+            "kind": "place",
+            "id": "handan"
+          }
+        ]
+      }
     },
     {
       "id": "chuihui-zhizhan",
@@ -272,7 +295,15 @@
           "part": "卷20·铫期王霸祭遵列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "马武",
+            "personId": "ma-wu"
+          }
+        ]
+      }
     },
     {
       "id": "bai-shanggu-taishou",
@@ -287,7 +318,20 @@
           "part": "卷20·铫期王霸祭遵列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "杜茂",
+            "personId": "du-mao"
+          },
+          {
+            "text": "平城",
+            "kind": "place",
+            "id": "datong"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -306,5 +350,61 @@
       "part": "卷22·朱景王杜马刘傅坚马列传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "臧宫",
+      "personId": "zang-gong"
+    },
+    {
+      "text": "傅俊",
+      "personId": "fu-jun"
+    },
+    {
+      "text": "马武",
+      "personId": "ma-wu"
+    },
+    {
+      "text": "吴汉",
+      "personId": "wu-han"
+    },
+    {
+      "text": "杜茂",
+      "personId": "du-mao"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "昆阳",
+        "kind": "place",
+        "id": "kunyang"
+      },
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      },
+      {
+        "text": "邯郸",
+        "kind": "place",
+        "id": "handan"
+      },
+      {
+        "text": "函谷关",
+        "kind": "place",
+        "id": "hanguguan"
+      },
+      {
+        "text": "荥阳",
+        "kind": "place",
+        "id": "xingyang"
+      },
+      {
+        "text": "平城",
+        "kind": "place",
+        "id": "datong"
+      }
+    ]
+  }
 }

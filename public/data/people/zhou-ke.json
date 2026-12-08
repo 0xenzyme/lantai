@@ -130,7 +130,24 @@
           "part": "卷001·高帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "魏豹",
+            "personId": "wei-bao"
+          },
+          {
+            "text": "项羽",
+            "personId": "xiang-yu"
+          },
+          {
+            "text": "荥阳",
+            "kind": "place",
+            "id": "xingyang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -164,5 +181,30 @@
       "part": "卷019·百官公卿表",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "魏豹",
+      "personId": "wei-bao"
+    },
+    {
+      "text": "项羽",
+      "personId": "xiang-yu"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "秦朝",
+        "kind": "era",
+        "id": "qin"
+      },
+      {
+        "text": "荥阳",
+        "kind": "place",
+        "id": "xingyang",
+        "occurrence": 1
+      }
+    ]
+  }
 }

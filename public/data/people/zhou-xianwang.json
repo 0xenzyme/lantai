@@ -115,7 +115,15 @@
           "part": "周本紀",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "秦孝公",
+            "personId": "ying-quliang"
+          }
+        ]
+      }
     },
     {
       "id": "zhouxian-hui",
@@ -128,7 +136,15 @@
           "part": "周本紀",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "秦惠王",
+            "personId": "ying-si"
+          }
+        ]
+      }
     },
     {
       "id": "zhouxian-death",
@@ -161,5 +177,28 @@
       "part": "卷002",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "秦献公",
+      "personId": "ying-shixi"
+    },
+    {
+      "text": "秦孝公",
+      "personId": "ying-quliang"
+    },
+    {
+      "text": "秦惠王",
+      "personId": "ying-si"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "马陵",
+        "kind": "place",
+        "id": "maling"
+      }
+    ]
+  }
 }

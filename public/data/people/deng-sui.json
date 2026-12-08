@@ -251,7 +251,15 @@
           "part": "皇后纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "邓骘",
+            "personId": "deng-zhi-121"
+          }
+        ]
+      }
     },
     {
       "id": "zheng-dizi-jiaoxue",
@@ -305,5 +313,28 @@
       "part": "卷50 汉纪四十二",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "邓禹",
+      "personId": "deng-yu"
+    },
+    {
+      "text": "邓骘",
+      "personId": "deng-zhi-121"
+    },
+    {
+      "text": "曹大家",
+      "personId": "ban-zhao"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

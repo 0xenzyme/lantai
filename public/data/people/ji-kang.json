@@ -217,7 +217,15 @@
           "part": "嵇康传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "阮籍",
+            "personId": "ruan-ji"
+          }
+        ]
+      }
     },
     {
       "id": "juejiao",
@@ -271,7 +279,15 @@
           "part": "卷78 魏纪十",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "钟会",
+            "personId": "zhong-hui"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -320,5 +336,28 @@
       "part": "经籍四",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "阮籍",
+      "personId": "ruan-ji"
+    },
+    {
+      "text": "司马昭",
+      "personId": "sima-zhao"
+    },
+    {
+      "text": "钟会",
+      "personId": "zhong-hui"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "竹林七贤",
+        "kind": "collection",
+        "id": "zhulin-qixian"
+      }
+    ]
+  }
 }

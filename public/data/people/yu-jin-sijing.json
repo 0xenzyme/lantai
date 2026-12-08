@@ -97,7 +97,15 @@
           "part": "于谨传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "萧詧",
+            "personId": "xiao-cha"
+          }
+        ]
+      }
     },
     {
       "id": "yu-jin-sijing-mangshan",
@@ -135,5 +143,24 @@
       "part": "于谨传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "萧绎",
+      "personId": "xiao-yi"
+    },
+    {
+      "text": "萧詧",
+      "personId": "xiao-cha"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

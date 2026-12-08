@@ -267,7 +267,15 @@
           "part": "卷196·张璁传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "桂萼",
+            "personId": "gui-e"
+          }
+        ]
+      }
     },
     {
       "id": "ru-ge",
@@ -307,7 +315,16 @@
           "part": "卷110·宰辅年表",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "天津",
+            "kind": "place",
+            "id": "tianjin"
+          }
+        ]
+      }
     },
     {
       "id": "ciming",
@@ -356,5 +373,32 @@
       "part": "卷110·宰辅年表",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "桂萼",
+      "personId": "gui-e"
+    },
+    {
+      "text": "费宏",
+      "personId": "fei-hong"
+    },
+    {
+      "text": "杨一清",
+      "personId": "yang-yiqing"
+    },
+    {
+      "text": "夏言",
+      "personId": "xia-yan"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "天津",
+        "kind": "place",
+        "id": "tianjin"
+      }
+    ]
+  }
 }

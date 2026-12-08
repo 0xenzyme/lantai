@@ -150,7 +150,15 @@
           "part": "呂不韋列傳",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "吕不韦",
+            "personId": "lv-buwei"
+          }
+        ]
+      }
     },
     {
       "id": "qin-zichu-return",
@@ -165,7 +173,15 @@
           "part": "呂不韋列傳",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "吕不韦",
+            "personId": "lv-buwei"
+          }
+        ]
+      }
     },
     {
       "id": "qin-zichu-zhou",
@@ -184,7 +200,19 @@
           "part": "卷006",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "吕不韦",
+            "personId": "lv-buwei"
+          },
+          {
+            "text": "蒙骜",
+            "personId": "meng-ao"
+          }
+        ]
+      }
     },
     {
       "id": "qin-zichu-taiyuan",
@@ -204,7 +232,15 @@
           "part": "卷006",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "蒙骜",
+            "personId": "meng-ao"
+          }
+        ]
+      }
     },
     {
       "id": "qin-zichu-death",
@@ -252,5 +288,44 @@
       "part": "呂不韋列傳",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "秦孝文王",
+      "personId": "ying-zhu"
+    },
+    {
+      "text": "吕不韦",
+      "personId": "lv-buwei"
+    },
+    {
+      "text": "华阳夫人",
+      "personId": "huayang-taihou"
+    },
+    {
+      "text": "蒙骜",
+      "personId": "meng-ao"
+    },
+    {
+      "text": "王龁",
+      "personId": "wang-he"
+    },
+    {
+      "text": "信陵君",
+      "personId": "wei-wuji"
+    },
+    {
+      "text": "秦王政",
+      "personId": "ying-zheng"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "邯郸",
+        "kind": "place",
+        "id": "handan"
+      }
+    ]
+  }
 }

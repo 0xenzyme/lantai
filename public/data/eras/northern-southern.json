@@ -1,4 +1,38 @@
 {
+  "proseLinks": {
+    "summary": [
+      {
+        "text": "刘裕",
+        "personId": "liu-yu"
+      },
+      {
+        "text": "侯景",
+        "personId": "hou-jing"
+      },
+      {
+        "text": "刘裕代晋",
+        "kind": "event",
+        "id": "liu-yu-dai-jin"
+      },
+      {
+        "text": "六镇之乱",
+        "kind": "event",
+        "id": "liuzhen-zhiluan"
+      },
+      {
+        "text": "侯景之乱",
+        "kind": "event",
+        "id": "houjing-zhi-luan"
+      }
+    ],
+    "body": [
+      {
+        "text": "隋朝",
+        "kind": "era",
+        "id": "sui"
+      }
+    ]
+  },
   "id": "northern-southern",
   "name": "南北朝",
   "from": 420,
@@ -221,7 +255,29 @@
           "part": "索虏传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "太武帝拓跋焘",
+            "personId": "tuoba-tao"
+          },
+          {
+            "text": "沮渠牧犍",
+            "personId": "juqu-muqian"
+          },
+          {
+            "text": "姑臧",
+            "kind": "place",
+            "id": "wuwei"
+          },
+          {
+            "text": "十六国",
+            "kind": "era",
+            "id": "shiliuguo"
+          }
+        ]
+      }
     },
     {
       "id": "taihe-gaizhi",
@@ -270,7 +326,31 @@
           "part": "食货志",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "冯太后",
+            "personId": "feng-taihou"
+          },
+          {
+            "text": "李冲",
+            "personId": "li-chong"
+          },
+          {
+            "text": "均田令",
+            "kind": "concept",
+            "id": "juntian-zhi"
+          }
+        ],
+        "result": [
+          {
+            "text": "均田制",
+            "kind": "concept",
+            "id": "juntian-zhi"
+          }
+        ]
+      }
     },
     {
       "id": "xiaowen-qiandu",
@@ -322,7 +402,32 @@
           "part": "任城王澄传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "孝文帝",
+            "personId": "yuan-hong"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ],
+        "result": [
+          {
+            "text": "平城",
+            "kind": "place",
+            "id": "datong"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      }
     },
     {
       "id": "zhongli-zhizhan",
@@ -382,7 +487,23 @@
           "part": "韦叡传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "元英",
+            "personId": "yuan-ying"
+          },
+          {
+            "text": "昌义之",
+            "personId": "chang-yizhi"
+          },
+          {
+            "text": "韦叡",
+            "personId": "wei-rui"
+          }
+        ]
+      }
     },
     {
       "id": "houjing-zhi-luan",
@@ -434,7 +555,43 @@
           "part": "贼臣传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "侯景",
+            "personId": "hou-jing"
+          },
+          {
+            "text": "梁武帝",
+            "personId": "xiao-yan"
+          },
+          {
+            "text": "王僧辩",
+            "personId": "wang-sengbian"
+          },
+          {
+            "text": "陈霸先",
+            "personId": "chen-ba-xian"
+          },
+          {
+            "text": "寿春",
+            "kind": "place",
+            "id": "shouchun"
+          },
+          {
+            "text": "建康",
+            "kind": "place",
+            "id": "nanjing"
+          }
+        ],
+        "result": [
+          {
+            "text": "侯景",
+            "personId": "hou-jing"
+          }
+        ]
+      }
     }
   ],
   "collections": [
@@ -448,6 +605,22 @@
   ],
   "collectionRecords": [
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "谢安",
+            "personId": "xie-an"
+          },
+          {
+            "text": "谢玄",
+            "personId": "xie-xuan"
+          },
+          {
+            "text": "谢道韫",
+            "personId": "xie-daoyun"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "chenjun-xieshi",
       "name": "陈郡谢氏",
@@ -484,6 +657,18 @@
       "featuredMembers": []
     },
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "秦始皇",
+            "personId": "ying-zheng"
+          },
+          {
+            "text": "汉武帝",
+            "personId": "liu-che"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "gaige-huangdi",
       "name": "改革中的皇帝",
@@ -523,6 +708,14 @@
       "featuredMembers": []
     },
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "徐光启",
+            "personId": "xu-guangqi"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "gudai-kexuejia",
       "name": "古代科学家",
@@ -558,6 +751,14 @@
       "featuredMembers": []
     },
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "王祯",
+            "personId": "wang-zhen"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "gudai-nongxuejia",
       "name": "古代农学家",
@@ -584,6 +785,22 @@
       "featuredMembers": []
     },
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "郭守敬",
+            "personId": "guo-shoujing"
+          },
+          {
+            "text": "徐光启",
+            "personId": "xu-guangqi"
+          },
+          {
+            "text": "梅文鼎",
+            "personId": "mei-wending"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "gudai-tianwen-shuxue",
       "name": "古代天文历算家",
@@ -627,6 +844,18 @@
       "featuredMembers": []
     },
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "王敦",
+            "personId": "wang-dun"
+          },
+          {
+            "text": "王导",
+            "personId": "wang-dao"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "langya-wangshi",
       "name": "琅琊王氏",
@@ -669,6 +898,18 @@
       "featuredMembers": []
     },
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "刘裕",
+            "personId": "liu-yu"
+          },
+          {
+            "text": "陈霸先",
+            "personId": "chen-ba-xian"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "nanchao-kaiguo-huangdi",
       "name": "南朝开国皇帝",

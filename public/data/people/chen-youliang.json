@@ -181,7 +181,15 @@
         }
       ],
       "year": 1360,
-      "yearAccuracy": "exact"
+      "yearAccuracy": "exact",
+      "proseLinks": {
+        "note": [
+          {
+            "text": "徐寿辉",
+            "personId": "xu-shouhui"
+          }
+        ]
+      }
     },
     {
       "id": "poyang-zhansha",
@@ -204,5 +212,38 @@
       "part": "卷123·陈友谅传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "徐寿辉",
+      "personId": "xu-shouhui"
+    },
+    {
+      "text": "朱元璋",
+      "personId": "zhu-yuanzhang"
+    },
+    {
+      "text": "张士诚",
+      "personId": "zhang-shicheng"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "南昌",
+        "kind": "place",
+        "id": "nanchang"
+      },
+      {
+        "text": "鄱阳湖",
+        "kind": "place",
+        "id": "poyanghu"
+      },
+      {
+        "text": "元末群雄",
+        "kind": "event",
+        "id": "yuanmo-qunxiong"
+      }
+    ]
+  }
 }

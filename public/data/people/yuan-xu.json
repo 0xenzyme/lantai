@@ -119,7 +119,15 @@
           "part": "肃宗纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "尔朱荣",
+            "personId": "erzhu-rong"
+          }
+        ]
+      }
     },
     {
       "id": "yuan-xu-dengji",
@@ -173,5 +181,24 @@
       "part": "肃宗纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "尔朱荣",
+      "personId": "erzhu-rong"
+    },
+    {
+      "text": "灵太后",
+      "personId": "hu-taihou"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "河阴之变",
+        "kind": "event",
+        "id": "heyin-zhibian"
+      }
+    ]
+  }
 }

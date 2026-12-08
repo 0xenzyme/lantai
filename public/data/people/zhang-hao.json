@@ -92,7 +92,28 @@
           "part": "卷113·苻坚载记上",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "苻坚",
+            "personId": "fu-jian"
+          },
+          {
+            "text": "邓羌",
+            "personId": "deng-qiang"
+          },
+          {
+            "text": "吕光",
+            "personId": "lv-guang"
+          },
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          }
+        ]
+      }
     },
     {
       "id": "jinyang-tunnel-370",
@@ -107,7 +128,16 @@
           "part": "卷102·晋纪二十四·太和五年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "晋阳",
+            "kind": "place",
+            "id": "taiyuan"
+          }
+        ]
+      }
     },
     {
       "id": "luchuan-charge-370",
@@ -122,7 +152,15 @@
           "part": "卷102·晋纪二十四·太和五年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "邓羌",
+            "personId": "deng-qiang"
+          }
+        ]
+      }
     },
     {
       "id": "feishui-front-383",
@@ -142,7 +180,15 @@
           "part": "卷114·苻坚载记下",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "苻坚",
+            "personId": "fu-jian"
+          }
+        ]
+      }
     },
     {
       "id": "jinyang-kingmaker-386",
@@ -162,7 +208,19 @@
           "part": "卷115·苻丕载记",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "苻坚",
+            "personId": "fu-jian"
+          },
+          {
+            "text": "苻丕",
+            "personId": "fu-pi"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -186,5 +244,38 @@
       "part": "卷106·晋纪二十八·太元十一年",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "苻坚",
+      "personId": "fu-jian"
+    },
+    {
+      "text": "邓羌",
+      "personId": "deng-qiang"
+    },
+    {
+      "text": "苻丕",
+      "personId": "fu-pi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      },
+      {
+        "text": "晋阳",
+        "kind": "place",
+        "id": "taiyuan"
+      },
+      {
+        "text": "淝水之战",
+        "kind": "event",
+        "id": "feishui-zhizhan"
+      }
+    ]
+  }
 }

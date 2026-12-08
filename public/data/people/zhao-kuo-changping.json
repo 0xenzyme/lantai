@@ -130,7 +130,15 @@
           "part": "廉頗藺相如列傳",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "赵奢",
+            "personId": "zhao-she"
+          }
+        ]
+      }
     },
     {
       "id": "zhaokuo-replace",
@@ -149,7 +157,15 @@
           "part": "廉頗藺相如列傳",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "廉颇",
+            "personId": "lian-po"
+          }
+        ]
+      }
     },
     {
       "id": "zhaokuo-death",
@@ -201,5 +217,46 @@
       "part": "卷005",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "赵奢",
+      "personId": "zhao-she"
+    },
+    {
+      "text": "廉颇",
+      "personId": "lian-po"
+    },
+    {
+      "text": "蔺相如",
+      "personId": "lin-xiangru"
+    },
+    {
+      "text": "孝成王",
+      "personId": "zhao-xiaochengwang"
+    },
+    {
+      "text": "白起",
+      "personId": "bai-qi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "阏与之战",
+        "kind": "event",
+        "id": "eyu-zhizhan"
+      },
+      {
+        "text": "长平",
+        "kind": "place",
+        "id": "changping"
+      },
+      {
+        "text": "邯郸",
+        "kind": "place",
+        "id": "handan"
+      }
+    ]
+  }
 }

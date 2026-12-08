@@ -229,7 +229,15 @@
           "part": "安禄山传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "张守珪",
+            "personId": "zhang-shougui"
+          }
+        ]
+      }
     },
     {
       "id": "jianling-sanzhen",
@@ -244,7 +252,15 @@
           "part": "安禄山传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "杨贵妃",
+            "personId": "yang-yu-huan"
+          }
+        ]
+      }
     },
     {
       "id": "anshi-zhiluan",
@@ -258,7 +274,21 @@
           "part": "安禄山传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          },
+          {
+            "text": "潼关",
+            "kind": "place",
+            "id": "tongguan"
+          }
+        ]
+      }
     },
     {
       "id": "luoyang-beishi",
@@ -273,7 +303,20 @@
           "part": "安禄山传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "安庆绪",
+            "personId": "an-qing-xu"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -292,5 +335,36 @@
       "part": "卷二百一十四至二百一十九",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "张守珪",
+      "personId": "zhang-shougui"
+    },
+    {
+      "text": "杨贵妃",
+      "personId": "yang-yu-huan"
+    },
+    {
+      "text": "杨国忠",
+      "personId": "yang-guo-zhong"
+    },
+    {
+      "text": "哥舒翰",
+      "personId": "ge-shu-han"
+    },
+    {
+      "text": "安庆绪",
+      "personId": "an-qing-xu"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

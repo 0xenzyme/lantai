@@ -155,7 +155,15 @@
           "part": "卷108·韩长孺列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "梁孝王",
+            "personId": "liu-wu"
+          }
+        ]
+      }
     },
     {
       "id": "liang-shi-jie-huan",
@@ -171,7 +179,15 @@
           "part": "卷108·韩长孺列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "梁孝王",
+            "personId": "liu-wu"
+          }
+        ]
+      }
     },
     {
       "id": "si-hui-furan",
@@ -217,7 +233,19 @@
           "part": "卷108·韩长孺列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "武安侯田蚡",
+            "personId": "tian-fen"
+          },
+          {
+            "text": "王恢",
+            "personId": "wang-hui"
+          }
+        ]
+      }
     },
     {
       "id": "mayi-zhimou",
@@ -231,7 +259,15 @@
           "part": "卷108·韩长孺列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王恢",
+            "personId": "wang-hui"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -244,6 +280,20 @@
       "work": "汉书",
       "part": "卷052·窦田灌韩传",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "梁孝王",
+      "personId": "liu-wu"
+    },
+    {
+      "text": "武安侯田蚡",
+      "personId": "tian-fen"
+    },
+    {
+      "text": "王恢",
+      "personId": "wang-hui"
     }
   ]
 }

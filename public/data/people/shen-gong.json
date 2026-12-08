@@ -175,7 +175,16 @@
           "part": "卷088·儒林传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          }
+        ]
+      }
     },
     {
       "id": "ying-shengong",
@@ -219,7 +228,23 @@
           "part": "卷088·儒林传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "孔安国",
+            "personId": "kong-anguo"
+          },
+          {
+            "text": "瑕丘江公",
+            "personId": "xiaqiu-jianggong"
+          },
+          {
+            "text": "韦贤",
+            "personId": "wei-xian"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -233,5 +258,28 @@
       "part": "卷088·儒林传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "孔安国",
+      "personId": "kong-anguo"
+    },
+    {
+      "text": "瑕丘江公",
+      "personId": "xiaqiu-jianggong"
+    },
+    {
+      "text": "韦贤",
+      "personId": "wei-xian"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      }
+    ]
+  }
 }

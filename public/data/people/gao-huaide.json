@@ -153,7 +153,15 @@
           "part": "卷二百五十·列传第九·高怀德",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "石守信",
+            "personId": "shi-shouxin"
+          }
+        ]
+      }
     },
     {
       "id": "taiyuan-hongshi",
@@ -187,5 +195,29 @@
       "part": "卷三十四·高怀德传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "赵匡胤",
+      "personId": "zhao-kuangyin"
+    },
+    {
+      "text": "石守信",
+      "personId": "shi-shouxin"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "高平之战",
+        "kind": "event",
+        "id": "gaoping-zhizhan"
+      },
+      {
+        "text": "陈桥兵变",
+        "kind": "event",
+        "id": "chenqiao-bingbian"
+      }
+    ]
+  }
 }

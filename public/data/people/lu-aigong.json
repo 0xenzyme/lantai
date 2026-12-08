@@ -98,7 +98,15 @@
           "part": "魯周公世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "孔子",
+            "personId": "kong-zi"
+          }
+        ]
+      }
     },
     {
       "id": "kongzi-zu",
@@ -112,7 +120,15 @@
           "part": "卷60（哀公十六年傳）",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "孔丘",
+            "personId": "kong-zi"
+          }
+        ]
+      }
     },
     {
       "id": "aigong-li-jing",
@@ -180,5 +196,24 @@
       "part": "卷60",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "鲁定公",
+      "personId": "lu-dinggong"
+    },
+    {
+      "text": "孔子",
+      "personId": "kong-zi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "孔子卒",
+        "kind": "event",
+        "id": "kongzi-zu"
+      }
+    ]
+  }
 }

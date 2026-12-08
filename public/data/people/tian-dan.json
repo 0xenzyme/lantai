@@ -177,7 +177,23 @@
           "part": "田單列傳",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "燕昭王",
+            "personId": "ji-zhi"
+          },
+          {
+            "text": "乐毅",
+            "personId": "yue-yi"
+          },
+          {
+            "text": "骑劫",
+            "personId": "qi-jie"
+          }
+        ]
+      }
     },
     {
       "id": "tiandan-jimo",
@@ -191,7 +207,15 @@
           "part": "田單列傳",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "骑劫",
+            "personId": "qi-jie"
+          }
+        ]
+      }
     },
     {
       "id": "tiandan-xiang",
@@ -204,7 +228,20 @@
           "part": "田單列傳",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "齐襄王",
+            "personId": "tian-fa"
+          },
+          {
+            "text": "临淄",
+            "kind": "place",
+            "id": "linzi"
+          }
+        ]
+      }
     },
     {
       "id": "tiandan-qixiang",
@@ -248,5 +285,36 @@
       "part": "卷005",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "乐毅",
+      "personId": "yue-yi"
+    },
+    {
+      "text": "燕昭王",
+      "personId": "ji-zhi"
+    },
+    {
+      "text": "骑劫",
+      "personId": "qi-jie"
+    },
+    {
+      "text": "齐襄王",
+      "personId": "tian-fa"
+    },
+    {
+      "text": "鲁仲连",
+      "personId": "lu-zhonglian"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "临淄",
+        "kind": "place",
+        "id": "linzi"
+      }
+    ]
+  }
 }

@@ -97,7 +97,19 @@
           "part": "卷003",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "燕昭王",
+            "personId": "ji-zhi"
+          },
+          {
+            "text": "乐毅",
+            "personId": "yue-yi"
+          }
+        ]
+      }
     },
     {
       "id": "leyifa-qi",
@@ -111,7 +123,20 @@
           "part": "卷004",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "乐毅",
+            "personId": "yue-yi"
+          },
+          {
+            "text": "临淄",
+            "kind": "place",
+            "id": "linzi"
+          }
+        ]
+      }
     },
     {
       "id": "juxin-zhao",
@@ -136,7 +161,15 @@
           "part": "卷006",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "庞煖",
+            "personId": "pang-nuan"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -170,5 +203,32 @@
       "part": "飾邪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "庞煖",
+      "personId": "pang-nuan"
+    },
+    {
+      "text": "燕昭王",
+      "personId": "ji-zhi"
+    },
+    {
+      "text": "乐毅",
+      "personId": "yue-yi"
+    },
+    {
+      "text": "齐湣王",
+      "personId": "tian-di"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "临淄",
+        "kind": "place",
+        "id": "linzi"
+      }
+    ]
+  }
 }

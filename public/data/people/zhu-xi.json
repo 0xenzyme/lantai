@@ -396,7 +396,16 @@
           "part": "卷四百二十九·朱熹传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "白鹿洞书院",
+            "kind": "concept",
+            "id": "shuyuan-taixue"
+          }
+        ]
+      }
     }
   ],
   "experiences": [
@@ -428,7 +437,24 @@
           "part": "卷四十八·晦翁学案上",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "吕祖谦",
+            "personId": "lv-zuqian"
+          },
+          {
+            "text": "陆九渊",
+            "personId": "lu-jiuyuan"
+          },
+          {
+            "text": "理学与心学",
+            "kind": "concept",
+            "id": "lixue-xinxue"
+          }
+        ]
+      }
     },
     {
       "id": "bailudong-shuyuan",
@@ -443,7 +469,16 @@
           "part": "卷四百二十九·朱熹传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "白鹿洞书院",
+            "kind": "concept",
+            "id": "shuyuan-taixue"
+          }
+        ]
+      }
     },
     {
       "id": "qingyuan-dangjin",
@@ -458,7 +493,15 @@
           "part": "卷四百二十九·朱熹传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "韩侂胄",
+            "personId": "han-tuozhou"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -472,5 +515,40 @@
       "part": "卷四十八至卷四十九·晦翁学案",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "程颐",
+      "personId": "cheng-yi"
+    },
+    {
+      "text": "吕祖谦",
+      "personId": "lv-zuqian"
+    },
+    {
+      "text": "陆九渊",
+      "personId": "lu-jiuyuan"
+    },
+    {
+      "text": "宋宁宗",
+      "personId": "zhao-kuo"
+    },
+    {
+      "text": "赵汝愚",
+      "personId": "zhao-ruyu"
+    },
+    {
+      "text": "韩侂胄",
+      "personId": "han-tuozhou"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "白鹿洞书院",
+        "kind": "concept",
+        "id": "shuyuan-taixue"
+      }
+    ]
+  }
 }

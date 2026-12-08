@@ -141,7 +141,15 @@
           "part": "卷318·阿桂传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "明瑞",
+            "personId": "ming-rui"
+          }
+        ]
+      }
     },
     {
       "id": "a-gui-dingxi-jiangjun",
@@ -169,7 +177,16 @@
           "part": "卷318·阿桂传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "军机处",
+            "kind": "concept",
+            "id": "junjichu-zouzhe"
+          }
+        ]
+      }
     },
     {
       "id": "a-gui-wuyingdian-daxueshi",
@@ -192,5 +209,24 @@
       "part": "阿桂传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "明瑞",
+      "personId": "ming-rui"
+    },
+    {
+      "text": "傅恒",
+      "personId": "fu-heng"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "军机处",
+        "kind": "concept",
+        "id": "junjichu-zouzhe"
+      }
+    ]
+  }
 }

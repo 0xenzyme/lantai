@@ -1,4 +1,5 @@
 import type { EventRecord, EventType, Person, Topic } from '../types';
+import { knownLifeOverlaps } from './period';
 import { EVENT_COLORS, TYPE_NAMES } from './skins';
 import { hasTimelineDate, personFrom, personTo } from './util';
 
@@ -206,6 +207,7 @@ export interface EntityGroups {
 }
 
 export interface CombinedLayoutOptions {
+  knownDatesOnly?: boolean;
   viewId?: string | null;
   domain?: [number, number];
   selectedPersonId?: string;
@@ -215,23 +217,26 @@ export interface CombinedLayoutOptions {
   personResolver?: (id: string) => Person | null;
 }
 
-const WAR_TYPES: EventType[] = ['military', 'rebellion'];
-const HISTORY_TYPES: EventType[] = ['political', 'institutional', 'diplomatic', 'cultural'];
+export function eventLayer(type: EventType): 'war' | 'history' {
+  return type === 'military' || type === 'rebellion' ? 'war' : 'history';
+}
 
-function personOverlapsDomain(person: Person, domain: [number, number] | undefined): boolean {
+function personOverlapsDomain(person: Person, domain: [number, number] | undefined, knownDatesOnly = false): boolean {
   if (!hasTimelineDate(person.birth, person.death)) return false;
+  if (knownDatesOnly && domain) return knownLifeOverlaps(person, ...domain);
   return overlapsDomain(personFrom(person.birth, person.death), personTo(person.birth, person.death), domain);
 }
 
 /** 选中人物可以越过分类筛选，仍受当前章节和时间窗限制。 */
 export function peopleInTimeWindow(
   topic: Topic,
-  { viewId, domain, selectedPersonId }: Pick<CombinedLayoutOptions, 'viewId' | 'domain' | 'selectedPersonId'>,
+  { viewId, domain, selectedPersonId, knownDatesOnly }: CombinedLayoutOptions,
   isCategoryVisible: (lane: string) => boolean,
 ): Person[] {
   return topicPeopleForView(topic, viewId).filter(
     (person) =>
-      (person.id === selectedPersonId || isCategoryVisible(person.lane)) && personOverlapsDomain(person, domain),
+      (person.id === selectedPersonId || isCategoryVisible(person.lane)) &&
+      personOverlapsDomain(person, domain, knownDatesOnly),
   );
 }
 
@@ -256,7 +261,7 @@ function buildCombinedPeopleLayout(
         if (resolved) list.push(resolved);
       }
     }
-    members = list.filter((person) => personOverlapsDomain(person, options.domain));
+    members = list.filter((person) => personOverlapsDomain(person, options.domain, options.knownDatesOnly));
   } else {
     members = peopleInTimeWindow(topic, options, (lane) => showPeople && !hiddenLanes.has(lane));
   }
@@ -311,16 +316,16 @@ export function buildCombinedLayout(
   const layouts: LaneLayout[] = [];
   if (groups.people || options.selectedPersonId !== undefined) {
     const people = buildCombinedPeopleLayout(topic, hiddenLanes, groups.people, pitch, options);
-    if (groups.people || people.items.length > 0) layouts.push(people);
+    if (people.items.length > 0 || (groups.people && !options.knownDatesOnly)) layouts.push(people);
   }
-  const sections: Array<{ key: 'war' | 'history'; name: string; types: EventType[]; color: string }> = [
-    { key: 'war', name: '战事', types: WAR_TYPES, color: EVENT_COLORS.military },
-    { key: 'history', name: '历史事件', types: HISTORY_TYPES, color: EVENT_COLORS.political },
+  const sections: Array<{ key: 'war' | 'history'; name: string; color: string }> = [
+    { key: 'war', name: '战事', color: EVENT_COLORS.military },
+    { key: 'history', name: '历史事件', color: EVENT_COLORS.political },
   ];
   for (const section of sections) {
     if (!groups[section.key]) continue;
     const inSection = events
-      .filter((event) => section.types.includes(event.type))
+      .filter((event) => eventLayer(event.type) === section.key)
       .filter((event) => {
         if (!options.focusIds || options.focusIds.size === 0) return true;
         const matchesPeople = event.people?.some((id) => options.focusIds!.has(id));

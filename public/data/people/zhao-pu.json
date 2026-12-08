@@ -205,7 +205,15 @@
           "part": "卷二百五十六·列传第十五·赵普",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "赵匡胤",
+            "personId": "zhao-kuangyin"
+          }
+        ]
+      }
     },
     {
       "id": "chenqiao-dingce",
@@ -224,7 +232,15 @@
           "part": "卷二百五十六·列传第十五·赵普",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "赵光义",
+            "personId": "zhao-guangyi"
+          }
+        ]
+      }
     },
     {
       "id": "beijiu-shibingquan",
@@ -257,7 +273,15 @@
           "part": "卷二",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "杜太后",
+            "personId": "du-taihou"
+          }
+        ]
+      }
     },
     {
       "id": "jinkui-zaixiang",
@@ -287,7 +311,16 @@
           "part": "卷二百五十六·列传第十五·赵普",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -306,5 +339,40 @@
       "part": "卷二十三·赵普传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "赵匡胤",
+      "personId": "zhao-kuangyin"
+    },
+    {
+      "text": "赵光义",
+      "personId": "zhao-guangyi"
+    },
+    {
+      "text": "石守信",
+      "personId": "shi-shouxin"
+    },
+    {
+      "text": "高怀德",
+      "personId": "gao-huaide"
+    },
+    {
+      "text": "范质",
+      "personId": "fan-zhi"
+    },
+    {
+      "text": "杜太后",
+      "personId": "du-taihou"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

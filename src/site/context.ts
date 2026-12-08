@@ -1,21 +1,33 @@
+import { entityPath, isEntityKind, type EntityKind } from './entity-route';
 import { isTimelinePage, readBrowserLocation } from '../react/location';
 import { dispatchSiteRoute, dispatchTimelineRoute } from '../react/navigation-events';
 
 export interface DetailSource {
   url: string;
   scrollY: number;
+  heading?: string;
+  proseLink?: { index: number; href: string };
+  directoryLink?: { index: number; href: string };
 }
 
-function isEntityPath(path: string): boolean {
-  return /^\/(people|events)\/[^/]+$/.test(path);
+export const readingLinks = '.lt-index-results a[href], [data-reading-links] a[href]';
+
+function rememberPosition(link?: HTMLAnchorElement): DetailSource {
+  const heading = document.querySelector('main h1, .lt-timeline-hero h1')?.textContent?.trim();
+  const position: DetailSource = { url: location.href, scrollY: window.scrollY, heading };
+  if (link?.matches('#site-page a.lt-bio-link')) {
+    const links = Array.from(document.querySelectorAll<HTMLAnchorElement>('#site-page a.lt-bio-link'));
+    position.proseLink = { index: links.indexOf(link), href: link.href };
+  } else if (link?.matches(readingLinks)) {
+    const links = Array.from(document.querySelectorAll<HTMLAnchorElement>(readingLinks));
+    position.directoryLink = { index: links.indexOf(link), href: link.href };
+  }
+  history.replaceState({ ...history.state, lantaiRestore: position }, '', location.href);
+  return position;
 }
 
 export function collectionDetailPath(path: string): boolean {
   return /^\/collections\/[^/]+$/.test(path);
-}
-
-interface CollectionEntry extends DetailSource {
-  collectionId: string;
 }
 
 function collectionDepth(): number {
@@ -23,7 +35,7 @@ function collectionDepth(): number {
   return Number.isSafeInteger(depth) && depth >= 0 ? depth : 0;
 }
 
-export function openSiteUrl(url: string, mode: 'push' | 'replace' = 'push'): void {
+export function openSiteUrl(url: string, mode: 'push' | 'replace' = 'push', link?: HTMLAnchorElement): void {
   const target = new URL(url, location.href);
   if (target.pathname === '/timeline' || target.pathname === '/timeline.html' || target.pathname === '/legacy.html') {
     navigateToTimeline(target.href);
@@ -32,30 +44,43 @@ export function openSiteUrl(url: string, mode: 'push' | 'replace' = 'push'): voi
   const same =
     `${target.pathname}${target.search}${target.hash}` === `${location.pathname}${location.search}${location.hash}`;
   if (same && mode === 'push') return;
-  if (target.pathname === location.pathname && !collectionDetailPath(target.pathname)) mode = 'replace';
-  const source = { url: location.href, scrollY: window.scrollY } satisfies DetailSource;
-  const sameCollection = collectionDetailPath(target.pathname) && target.pathname === location.pathname;
-  const collectionEntry = sameCollection
-    ? ((history.state?.lantaiCollectionEntry ?? history.state?.lantaiSource) as CollectionEntry | undefined)
-    : ({ ...source, collectionId: decodeURIComponent(target.pathname.split('/')[2] ?? '') } satisfies CollectionEntry);
-  if (collectionDetailPath(location.pathname) && !history.state?.lantaiCollectionEntry && history.state?.lantaiSource) {
-    history.replaceState({ ...history.state, lantaiCollectionEntry: history.state.lantaiSource }, '', location.href);
-  }
-  history.replaceState({ ...(history.state ?? {}), lantaiSource: source }, '', location.href);
+  const samePath = target.pathname === location.pathname;
+  const sameCollection = samePath && collectionDetailPath(target.pathname);
+  if (samePath && !sameCollection && target.pathname !== '/search') mode = 'replace';
+
+  const previous = history.state;
+  const source = rememberPosition(link);
   history[mode === 'push' ? 'pushState' : 'replaceState'](
-    target.pathname === location.pathname && !collectionDetailPath(target.pathname)
-      ? { ...(history.state ?? {}), lantaiSource: history.state?.lantaiSource ?? source }
-      : {
-          ...(target.pathname === location.pathname ? (history.state ?? {}) : {}),
-          lantaiRestore: target.pathname === location.pathname ? source : source,
-          lantaiSource: source,
-          ...(sameCollection ? { lantaiCollectionEntry: collectionEntry } : {}),
-          lantaiCollectionDepth: sameCollection ? collectionDepth() + 1 : 0,
-        },
+    {
+      ...(samePath ? previous : {}),
+      lantaiSource: mode === 'push' ? source : previous?.lantaiSource,
+      lantaiRestore: undefined,
+      ...(sameCollection
+        ? {
+            lantaiCollectionEntry: collectionDepth() > 0 ? previous?.lantaiCollectionEntry : previous?.lantaiSource,
+            lantaiCollectionDepth: collectionDepth() + Number(mode === 'push'),
+          }
+        : {}),
+    },
     '',
     target.href,
   );
   dispatchSiteRoute();
+}
+
+export function focusFragment(hash: string): boolean {
+  let id: string;
+  try {
+    id = decodeURIComponent(hash.slice(1));
+  } catch {
+    id = hash.slice(1);
+  }
+  const target = document.getElementById(id);
+  if (!target) return false;
+  if (!target.hasAttribute('tabindex')) target.tabIndex = -1;
+  target.focus({ preventScroll: true });
+  target.scrollIntoView({ block: 'start' });
+  return true;
 }
 
 export function wireSiteLinks(root: ParentNode = document): () => void {
@@ -71,18 +96,25 @@ export function wireSiteLinks(root: ParentNode = document): () => void {
     )
       return;
     const link = (event.target as HTMLElement).closest<HTMLAnchorElement>(
-      'a[data-site-link], a[data-timeline-link], a[href^="/collections/"], a[data-era-id], a[href^="/people?"], a[href^="/events?"], a[href="/places"], a[href^="/places/"], a[href^="/places?"], a[href="/concepts"], a[href^="/concepts/"], a[href^="/concepts?"], a[href="/paths"], a[href^="/paths/"], a[href^="/paths?"], a[href="/year"], a[href^="/year/"], a[href="/compare"], a[href^="/compare?"], a[href="/study"]',
+      '#site-page a[href^="#"], a[data-site-link], a[data-timeline-link], a[href^="/collections/"], a[data-era-id], a[href^="/people?"], a[href^="/events?"], a[href="/places"], a[href^="/places/"], a[href^="/places?"], a[href="/concepts"], a[href^="/concepts/"], a[href^="/concepts?"], a[href="/paths"], a[href^="/paths/"], a[href^="/paths?"], a[href="/year"], a[href^="/year/"], a[href="/compare"], a[href^="/compare?"], a[href="/study"]',
     );
-    if (!link) return;
+    if (!link || (link.hasAttribute('target') && link.getAttribute('target') !== '_self')) return;
     if (link.getAttribute('aria-disabled') === 'true') {
       event.preventDefault();
       return;
     }
-    const url = new URL(link.href);
+    const url = new URL(link.getAttribute('href')!, link.baseURI);
     if (url.origin !== location.origin) return;
     event.preventDefault();
-    if (link.hasAttribute('data-timeline-link')) navigateToTimeline(link.href);
-    else openSiteUrl(link.href);
+    if (link.getAttribute('href')?.startsWith('#')) {
+      // 章节定位是同一篇阅读，不新建一个没有返回来源的历史记录。
+      if (url.href === location.href) focusFragment(url.hash);
+      else {
+        history.replaceState({ ...history.state, lantaiRestore: undefined }, '', url.href);
+        dispatchSiteRoute();
+      }
+    } else if (link.hasAttribute('data-timeline-link')) navigateToTimeline(url.href);
+    else openSiteUrl(url.href, 'push', link);
   };
   const change = (event: Event) => {
     const select = (event.target as HTMLElement).closest<HTMLSelectElement>('select[data-directory-param]');
@@ -100,44 +132,23 @@ export function wireSiteLinks(root: ParentNode = document): () => void {
   };
 }
 
-export function openEntity(kind: 'person' | 'event', id: string): void {
-  const currentSource = { url: location.href, scrollY: window.scrollY } satisfies DetailSource;
-  history.replaceState({ ...(history.state ?? {}), lantaiSource: currentSource }, '', location.href);
-  const timelineSource = isTimelinePage(readBrowserLocation());
-  if (!timelineSource && isEntityPath(location.pathname)) {
-    const source = { url: location.href, scrollY: window.scrollY } satisfies DetailSource;
-    history.replaceState({ ...(history.state ?? {}), lantaiSource: source }, '', location.href);
-    history.pushState(
-      { lantaiDetail: true, lantaiPreviousDetail: source },
-      '',
-      `/${kind === 'person' ? 'people' : 'events'}/${encodeURIComponent(id)}`,
-    );
-    dispatchSiteRoute();
-    return;
-  }
-  const state = {
-    ...(history.state ?? {}),
-    lantaiSource: { url: location.href, scrollY: window.scrollY } satisfies DetailSource,
-  };
-  if (timelineSource) sessionStorage.setItem('lantai-return-url', state.lantaiSource.url);
-  else sessionStorage.removeItem('lantai-return-url');
-  const sourceUrl = `${location.pathname}${location.search}${location.hash}`;
-  history.replaceState(state, '', sourceUrl);
-  history.pushState(
-    { lantaiDetail: true },
-    '',
-    `/${kind === 'person' ? 'people' : 'events'}/${encodeURIComponent(id)}`,
-  );
-  history.replaceState({ ...(history.state ?? {}), lantaiSource: state.lantaiSource }, '', location.href);
+export function openEntity(kind: EntityKind, id: string, link?: HTMLAnchorElement): void {
+  const source = rememberPosition(link);
+  if (isTimelinePage(readBrowserLocation())) sessionStorage.setItem('lantai-return-url', source.url);
+  history.pushState({ lantaiDetail: true, lantaiSource: source }, '', entityPath(kind, id));
   dispatchSiteRoute();
 }
 
 export function wireEntityLinks(root: ParentNode = document): () => void {
   const click = (event: Event) => {
     if (!(event instanceof MouseEvent)) return;
-    const target = (event.target as HTMLElement).closest<HTMLAnchorElement>('a[data-entity-kind][data-entity-id]');
+    const target = (event.target as Element).closest<HTMLAnchorElement | SVGAElement>(
+      'a[data-entity-kind][data-entity-id]',
+    );
+    const browsingContext = target?.getAttribute('target');
     if (
       !target ||
+      (browsingContext && browsingContext !== '_self') ||
       event.defaultPrevented ||
       event.button !== 0 ||
       event.metaKey ||
@@ -148,61 +159,52 @@ export function wireEntityLinks(root: ParentNode = document): () => void {
       return;
     const kind = target.dataset.entityKind;
     const id = target.dataset.entityId;
-    if ((kind !== 'person' && kind !== 'event') || !id) return;
+    if (!isEntityKind(kind) || !id) return;
     event.preventDefault();
-    openEntity(kind, id);
+    openEntity(kind, id, target instanceof HTMLAnchorElement ? target : undefined);
   };
   root.addEventListener('click', click);
   return () => root.removeEventListener('click', click);
 }
 
 export function returnToSource(fallbackUrl: string): void {
-  if (history.state?.lantaiPreviousDetail) {
-    history.back();
+  const depth = collectionDetailPath(location.pathname) ? collectionDepth() : 0;
+  if (depth > 0 && !history.state?.lantaiCollectionEntry) {
+    // 从直达链接进入的群像：先退回首个页签，再走目录兜底。
+    window.addEventListener('popstate', () => openSiteUrl(fallbackUrl, 'replace'), { once: true });
+    history.go(-depth);
     return;
   }
-  const source = (history.state?.lantaiSource ?? null) as DetailSource | null;
-  if (collectionDetailPath(location.pathname)) {
-    const entry = (history.state?.lantaiCollectionEntry ?? null) as CollectionEntry | null;
-    const collectionId = decodeURIComponent(location.pathname.split('/')[2] ?? '');
-    const depth = collectionDepth();
-    if (entry?.url) {
-      if (depth > 0) {
-        window.addEventListener('popstate', () => setTimeout(() => returnToSource(fallbackUrl), 0), { once: true });
-        history.go(-depth);
-        return;
-      }
-      if (entry.collectionId === collectionId || collectionDetailPath(new URL(entry.url).pathname)) {
-        openSiteUrl(fallbackUrl, 'replace');
-      } else {
-        history.back();
-      }
-      return;
-    }
-  }
-  const storedUrl = sessionStorage.getItem('lantai-return-url');
-  const sourcePath = source?.url ? new URL(source.url).pathname : '';
-  if (source?.url && !isEntityPath(sourcePath) && sourcePath !== '/timeline') {
-    history.back();
-    return;
-  }
-  if (source?.url || (!source?.url && storedUrl)) {
-    const sourceUrl = source?.url ?? storedUrl!;
-    const path = new URL(sourceUrl).pathname;
-    if (isEntityPath(path) || (collectionDetailPath(location.pathname) && collectionDetailPath(path))) history.back();
-    else if (path === '/timeline' || (path === '/' && new URL(sourceUrl).hash)) navigateToTimeline(sourceUrl);
-    else {
-      history.replaceState(
-        { ...(history.state ?? {}), lantaiSource: source ?? { url: sourceUrl, scrollY: 0 } },
-        '',
-        location.href,
-      );
-      openSiteUrl(sourceUrl, 'replace');
-    }
+  if (history.state?.lantaiSource || history.state?.lantaiPreviousDetail) {
+    rememberPosition();
+    history.go(-(depth + 1));
     return;
   }
   if (fallbackUrl.startsWith('/timeline')) navigateToTimeline(fallbackUrl);
   else openSiteUrl(fallbackUrl, 'replace');
+}
+
+/** 面包屑始终指向栏目，返回链接则指向这次阅读真正的来处。 */
+export function syncDetailReturn(root: ParentNode): void {
+  const link = root.querySelector<HTMLAnchorElement>('a.lt-detail-return[data-return-fallback]');
+  const source: DetailSource | undefined =
+    collectionDetailPath(location.pathname) && collectionDepth() > 0
+      ? history.state?.lantaiCollectionEntry
+      : history.state?.lantaiSource;
+  if (!link || !source?.url) return;
+  const url = new URL(source.url);
+  if (url.origin !== location.origin) return;
+  const directories: Record<string, string> = {
+    '/': '首页',
+    '/places': '地名目录',
+    '/concepts': '制度与概念目录',
+    '/eras': '断代目录',
+    '/search': '搜索结果',
+  };
+  const path = url.pathname.replace(/\/+$/, '') || '/';
+  const name = isTimelinePage(url) ? '年表' : directories[path] || source.heading || '上一页';
+  link.href = url.href;
+  link.textContent = `← 返回${name}`;
 }
 
 export function directoryFallback(kind: 'person' | 'event'): string {
@@ -215,7 +217,9 @@ export function navigateToTimeline(url: string): void {
     location.assign(target.href);
     return;
   }
-  history.pushState({}, '', target.href);
+  sessionStorage.removeItem('lantai-return-url');
+  const source = rememberPosition();
+  history.pushState({ lantaiSource: source }, '', target.href);
   dispatchSiteRoute();
   dispatchTimelineRoute();
 }
@@ -225,7 +229,17 @@ export function wireReturnLinks(root: ParentNode = document): () => void {
     const target = (event.target as HTMLElement).closest<HTMLElement>(
       'button[data-return-fallback], a[data-return-fallback]',
     );
-    if (!target) return;
+    if (
+      !target ||
+      event.defaultPrevented ||
+      !(event instanceof MouseEvent) ||
+      event.button !== 0 ||
+      event.metaKey ||
+      event.ctrlKey ||
+      event.shiftKey ||
+      event.altKey
+    )
+      return;
     event.preventDefault();
     returnToSource(target.dataset.returnFallback ?? '/timeline');
   };

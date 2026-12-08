@@ -1,3 +1,4 @@
+import type { EventRecord } from '../types';
 import { pageBanner } from './banner';
 import {
   credibilityBadge,
@@ -39,13 +40,37 @@ const CURATED_YEAR_SLICES: readonly CuratedYearSlice[] = [
 
 function yearJumpForm(initialValue = ''): string {
   return `<form class="lt-year-jump-form" action="/year" method="get" role="search" aria-label="年份或年号跳转" data-year-jump-form>
-    <label for="year-jump-input">输入公元年份或年号（例如 755、前221、贞观十七年、天宝十四载）</label>
+    <label for="year-jump-input">${initialValue ? '年份或年号' : '输入公元年份或年号'}</label>
     <div class="lt-year-jump-box">
-      <input id="year-jump-input" name="q" type="search" value="${escapeHtml(initialValue)}" placeholder="755、前221、贞观十七年、天宝十四载……" required />
-      <button class="lt-button" type="submit">跳转那一年</button>
+      <input id="year-jump-input" name="q" type="search" value="${escapeHtml(initialValue)}" placeholder="如 755、前221、天宝十四载" required />
+      <button class="lt-button" type="submit">${initialValue ? '跳转' : '跳转那一年'}</button>
     </div>
     <p class="lt-year-jump-status" data-year-jump-status role="status" aria-live="polite"></p>
   </form>`;
+}
+
+function yearStepLinks(snapshot: YearSnapshot): string {
+  const { prevYear, nextYear, prevEventYear, nextEventYear } = snapshot;
+  const link = (year: number, text: string) => `<a href="/year/${year}" data-site-link>${text}</a>`;
+  const prev = link(prevYear, `← 前一年（${formatYear(prevYear)}）${prevEventYear === prevYear ? ' · 有大事' : ''}`);
+  const next = link(nextYear, `后一年（${formatYear(nextYear)}）${nextEventYear === nextYear ? ' · 有大事' : ''} →`);
+  const milestones = [
+    prevEventYear !== undefined && prevEventYear !== prevYear
+      ? link(prevEventYear, `上一大事年（${formatYear(prevEventYear)}）`)
+      : '',
+    nextEventYear !== undefined && nextEventYear !== nextYear
+      ? link(nextEventYear, `下一大事年（${formatYear(nextEventYear)}）`)
+      : '',
+  ].join('');
+  return `<div class="lt-year-nav-steps"><div class="lt-year-adjacent">${prev}${next}</div>${milestones ? `<div class="lt-year-milestones">${milestones}</div>` : ''}</div>`;
+}
+
+function yearEventGroup(phase: 'started' | 'ongoing', events: EventRecord[]): string {
+  if (!events.length) return '';
+  return `<div class="lt-year-events-column lt-year-${phase}">
+    <h3>${phase === 'started' ? '当年发生' : '持续进行'} <span>${events.length}</span></h3>
+    <div class="lt-year-event-list">${events.map((event) => eventSummary(event, { excerpt: 'sentence' })).join('')}</div>
+  </div>`;
 }
 
 function curatedSliceCard(slice: CuratedYearSlice, library: SiteLibrary): string {
@@ -95,9 +120,7 @@ function renderLivingPersonItem(item: YearLivingPerson, library: SiteLibrary): s
     item.ageAccuracy === 'unknown'
       ? credibilityBadge('disputed', '生年未详')
       : credibilityBadge(item.ageAccuracy as CredibilityTier);
-  const catTags = (person.categories ?? []).map(
-    (id) => `<span class="lt-tag">${escapeHtml(categoryName(library, id))}</span>`,
-  );
+  const catTags = item.categories.map((id) => `<span class="lt-tag">${escapeHtml(categoryName(library, id))}</span>`);
   const polityTags = (person.polity ?? []).map(
     (id) => `<span class="lt-tag lt-year-polity-tag">${escapeHtml(polityName(library, id))}</span>`,
   );
@@ -120,7 +143,7 @@ function renderLivingPersonItem(item: YearLivingPerson, library: SiteLibrary): s
     ${person.title ? `<p class="lt-year-person-title">${escapeHtml(person.title)}</p>` : ''}
     ${catTags.length || polityTags.length ? `<div class="lt-tags">${catTags.join('')}${polityTags.join('')}</div>` : ''}
     <div class="lt-year-person-actions">
-      <a class="lt-year-compare-link" href="/compare?people=${encodeURIComponent(person.id)}" data-site-link>加入对比台 ${icon('arrow-right')}</a>
+      <a class="lt-year-compare-link" href="/compare?people=${encodeURIComponent(person.id)}" data-site-link>以此人开始对比 ${icon('arrow-right')}</a>
     </div>
   </article>`;
 }
@@ -163,12 +186,11 @@ export function yearDirectoryPage(library: SiteLibrary): string {
       ${sectionHeading('精选历史切片', {
         id: 'year-curated-title',
         description: '挑选转折性年份进入共时显微镜，观察同一时刻的历史横截面。',
-        href: '/compare',
-        linkLabel: '前往自由对比台',
       })}
       <div class="lt-year-slices-grid">
         ${CURATED_YEAR_SLICES.map((slice) => curatedSliceCard(slice, library)).join('')}
       </div>
+      <p class="lt-year-section-more"><a href="/compare" data-site-link>想把同一时刻的人物并排细看？前往自由对比台 →</a></p>
     </section>
   </main>`;
 }
@@ -248,7 +270,7 @@ export function yearSnapshotPage(rawYear: string, library: SiteLibrary, search: 
       : '';
 
   const filteredPeople = validCategory
-    ? snapshot.livingPeople.filter((item) => (item.person.primary ?? item.person.categories?.[0]) === rawCategory)
+    ? snapshot.livingPeople.filter((item) => item.categories.includes(rawCategory))
     : snapshot.livingPeople;
 
   const topCompareIds = filteredPeople.slice(0, 4).map((item) => item.person.id);
@@ -270,67 +292,31 @@ export function yearSnapshotPage(rawYear: string, library: SiteLibrary, search: 
     ${pageBanner({
       image: 'events',
       title: `${snapshot.label} · 那一年`,
-      subtitle: `${reignSummary} · ${totalEvents} 条当年及持续事件 · ${snapshot.livingPeople.length} 位在世人物。`,
+      subtitle: `${totalEvents} 条事件 · ${snapshot.livingPeople.length} 位在世人物 · ${reignSummary}`,
       breadcrumb: `<p class="lt-page-banner-breadcrumb"><a href="/" data-site-link>兰台</a> / <a href="/year" data-site-link>那一年</a> / ${escapeHtml(snapshot.label)}</p>`,
-      actions: `<a class="lt-button lt-button-secondary" href="${escapeHtml(nearbyTimelineHref)}" data-timeline-link>${icon('timeline')}<span>前往年代相近时间轴</span></a><button type="button" class="lt-button lt-button-secondary" data-share-card="year" data-share-payload="${escapeHtml(JSON.stringify(yearPayload))}">生成那一年分享卡</button>`,
+      actions: `<a class="lt-button lt-button-secondary" href="${escapeHtml(nearbyTimelineHref)}" data-timeline-link>${icon('timeline')}<span>查看附近年表</span></a><button type="button" class="lt-button lt-button-secondary" data-share-card="year" data-share-payload="${escapeHtml(JSON.stringify(yearPayload))}">生成年份分享卡</button>`,
     })}
     <nav class="lt-year-nav" aria-label="年份切换与快速跳转">
-      <div class="lt-year-nav-steps">
-        <a class="lt-button lt-button-secondary" href="/year/${snapshot.prevYear}" data-site-link>← 前一年（${escapeHtml(formatYear(snapshot.prevYear))}）</a>
-        ${
-          snapshot.prevEventYear !== undefined
-            ? `<a class="lt-button lt-button-secondary" href="/year/${snapshot.prevEventYear}" data-site-link>上一大事年（${escapeHtml(formatYear(snapshot.prevEventYear))}）</a>`
-            : ''
-        }
-        ${
-          snapshot.nextEventYear !== undefined
-            ? `<a class="lt-button lt-button-secondary" href="/year/${snapshot.nextEventYear}" data-site-link>下一大事年（${escapeHtml(formatYear(snapshot.nextEventYear))}）</a>`
-            : ''
-        }
-        <a class="lt-button lt-button-secondary" href="/year/${snapshot.nextYear}" data-site-link>后一年（${escapeHtml(formatYear(snapshot.nextYear))}） →</a>
-      </div>
+      ${yearStepLinks(snapshot)}
       ${yearJumpForm(String(snapshot.year))}
     </nav>
 
+    <section class="lt-section lt-year-events-section" aria-labelledby="year-events-title">
+      <h2 id="year-events-title">当年事件</h2>
+      ${
+        totalEvents
+          ? `<div class="lt-year-events-grid">${yearEventGroup('started', snapshot.started)}${yearEventGroup('ongoing', snapshot.ongoing)}</div>`
+          : '<p class="lt-empty">这一年暂无收录的事件。</p>'
+      }
+    </section>
+
     <section class="lt-section lt-year-reigns-section" aria-labelledby="year-reigns-title">
-      <div class="lt-section-heading">
-        <div>
-          <h2 id="year-reigns-title">当年政权与年号</h2>
-          <p>按站内年号词表匹配该年份在用纪年与在位君主。</p>
-        </div>
-      </div>
+      <h2 id="year-reigns-title">当年政权与年号</h2>
       ${
         snapshot.reigns.length
           ? `<ul class="lt-year-reign-list">${snapshot.reigns.map((reign) => renderReignItem(reign, library)).join('')}</ul>`
           : `<p class="lt-empty">该年暂无已录入的年号纪年（中国年号制度始于前 140 年汉武帝建元元年，或该时期资料尚未补齐）。</p>`
       }
-    </section>
-
-    <section class="lt-section lt-year-events-section" aria-labelledby="year-events-title">
-      <div class="lt-section-heading">
-        <div>
-          <h2 id="year-events-title">当年事件</h2>
-          <p>区分当年爆发或立始的事件与跨年持续进行中的长时段事件。</p>
-        </div>
-      </div>
-      <div class="lt-year-events-grid">
-        <div class="lt-year-events-column">
-          <h3>当年发生 <span>${snapshot.started.length}</span></h3>
-          ${
-            snapshot.started.length
-              ? `<div class="lt-year-event-list">${snapshot.started.map((event) => eventSummary(event)).join('')}</div>`
-              : '<p class="lt-empty">当年暂无起算事件记录。</p>'
-          }
-        </div>
-        <div class="lt-year-events-column">
-          <h3>持续进行 <span>${snapshot.ongoing.length}</span></h3>
-          ${
-            snapshot.ongoing.length
-              ? `<div class="lt-year-event-list">${snapshot.ongoing.map((event) => eventSummary(event)).join('')}</div>`
-              : '<p class="lt-empty">当年暂无跨年持续进行中的事件。</p>'
-          }
-        </div>
-      </div>
     </section>
 
     <section class="lt-section lt-year-people-section" aria-labelledby="year-people-title">
@@ -352,11 +338,11 @@ export function yearSnapshotPage(rawYear: string, library: SiteLibrary, search: 
       ${
         snapshot.categoryStats.length
           ? `<nav class="lt-year-category-chips" aria-label="按身份分类过滤在世人物">
-              <a href="/year/${snapshot.year}" data-site-link ${!validCategory ? 'aria-current="page"' : ''}>全部（${snapshot.livingPeople.length}）</a>
+              <a href="/year/${snapshot.year}#year-people-title" data-site-link ${!validCategory ? 'aria-current="page"' : ''}>全部（${snapshot.livingPeople.length}）</a>
               ${snapshot.categoryStats
                 .map(
                   (stat) =>
-                    `<a href="/year/${snapshot.year}?category=${encodeURIComponent(stat.id)}" data-site-link ${
+                    `<a href="/year/${snapshot.year}?category=${encodeURIComponent(stat.id)}#year-people-title" data-site-link ${
                       validCategory && rawCategory === stat.id ? 'aria-current="page"' : ''
                     }>${escapeHtml(stat.name)}（${stat.count}）</a>`,
                 )
@@ -366,7 +352,7 @@ export function yearSnapshotPage(rawYear: string, library: SiteLibrary, search: 
       }
       ${
         filteredPeople.length
-          ? `<div class="lt-year-people-grid">${filteredPeople.map((item) => renderLivingPersonItem(item, library)).join('')}</div>`
+          ? `<div class="lt-year-people-grid" data-reading-links>${filteredPeople.map((item) => renderLivingPersonItem(item, library)).join('')}</div>`
           : '<p class="lt-empty">该年份暂无生卒明确且可定位的在世人物记录。</p>'
       }
     </section>

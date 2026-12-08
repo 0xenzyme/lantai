@@ -139,7 +139,15 @@
           "part": "卷193·唐纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李靖",
+            "personId": "li-jing"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -173,5 +181,28 @@
       "part": "卷193·唐纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "李勣",
+      "personId": "xu-shi-ji"
+    },
+    {
+      "text": "李世民",
+      "personId": "li-shimin"
+    },
+    {
+      "text": "李靖",
+      "personId": "li-jing"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "玄武门之变",
+        "kind": "event",
+        "id": "xuanwu-zhibian"
+      }
+    ]
+  }
 }

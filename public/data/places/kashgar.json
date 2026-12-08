@@ -83,7 +83,25 @@
           "part": "卷047·永元三年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "班超",
+            "personId": "ban-chao"
+          },
+          {
+            "text": "窦固",
+            "personId": "dou-gu"
+          }
+        ],
+        "result": [
+          {
+            "text": "班超",
+            "personId": "ban-chao"
+          }
+        ]
+      }
     },
     {
       "id": "anxi-duhufu",
@@ -173,7 +191,16 @@
           "note": "霍集占附之，再出師。二十三年，克庫車、沙雅爾、阿克蘇、烏什諸城；明年，收和闐、喀什噶爾、葉爾羌諸城，二酋走死，回部亦平",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "清朝",
+            "kind": "era",
+            "id": "qing"
+          }
+        ]
+      }
     },
     {
       "id": "agubo-zhanzheng",
@@ -224,7 +251,15 @@
           "note": "同治三年，安集延酋阿古柏作亂，陝回白彥虎應之。光緒八年，全部蕩平",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "阿古柏",
+            "personId": "a-gu-bai"
+          }
+        ]
+      }
     }
   ],
   "people": [
@@ -259,6 +294,13 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "eastern-han"
+      ],
+      "aliases": [
+        "仲升",
+        "定远侯"
+      ],
       "roles": [
         "event"
       ],
@@ -290,6 +332,14 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "eastern-han"
+      ],
+      "aliases": [
+        "窦固",
+        "窦孟孙",
+        "显亲侯"
+      ],
       "roles": [
         "event"
       ],
@@ -328,6 +378,16 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "sui",
+        "tang"
+      ],
+      "aliases": [
+        "李世民",
+        "唐太宗",
+        "秦王",
+        "天可汗"
+      ],
       "roles": [
         "event"
       ],
@@ -359,6 +419,13 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "qing"
+      ],
+      "aliases": [
+        "懋亭",
+        "文襄"
+      ],
       "roles": [
         "active"
       ]
@@ -382,6 +449,9 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "qing"
+      ],
       "roles": [
         "active"
       ]
@@ -407,6 +477,12 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "qing"
+      ],
+      "aliases": [
+        "帕夏"
+      ],
       "roles": [
         "event"
       ],
@@ -436,6 +512,12 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "qing"
+      ],
+      "aliases": [
+        "星五"
+      ],
       "roles": [
         "active"
       ]
@@ -446,6 +528,30 @@
   ],
   "collectionRecords": [
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "高适",
+            "personId": "gao-shi"
+          },
+          {
+            "text": "岑参",
+            "personId": "cen-shen"
+          },
+          {
+            "text": "王昌龄",
+            "personId": "wang-changling"
+          },
+          {
+            "text": "崔颢",
+            "personId": "cui-hao-754"
+          },
+          {
+            "text": "王翰",
+            "personId": "wang-han"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "tang-bianzai-shiren",
       "name": "唐代边塞诗人",
@@ -563,6 +669,11 @@
       "eraId": "eastern-han",
       "eraName": "东汉",
       "eventCount": 1
+    },
+    {
+      "eraId": "sui",
+      "eraName": "隋",
+      "eventCount": 0
     },
     {
       "eraId": "tang",

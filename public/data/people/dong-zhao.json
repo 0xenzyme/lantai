@@ -119,7 +119,15 @@
           "part": "魏书·武帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "曹操",
+            "personId": "cao-cao"
+          }
+        ]
+      }
     },
     {
       "id": "he-nan-yin",
@@ -158,7 +166,15 @@
           "part": "魏书·荀彧荀攸贾诩传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "曹操",
+            "personId": "cao-cao"
+          }
+        ]
+      }
     },
     {
       "id": "fan-cheng",
@@ -178,7 +194,15 @@
           "part": "卷六十八",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "曹操",
+            "personId": "cao-cao"
+          }
+        ]
+      }
     },
     {
       "id": "bai-situ",
@@ -263,6 +287,28 @@
       "part": "卷七十三",
       "note": "系青龙四年为公元二三六年，五月乙卯乐平定侯董昭卒。",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "汉献帝",
+      "personId": "liu-xie-xiandi"
+    },
+    {
+      "text": "曹操",
+      "personId": "cao-cao"
+    },
+    {
+      "text": "荀彧",
+      "personId": "xun-yu"
+    },
+    {
+      "text": "曹丕",
+      "personId": "cao-pi"
+    },
+    {
+      "text": "荀攸",
+      "personId": "xun-you"
     }
   ]
 }

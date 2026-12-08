@@ -144,7 +144,15 @@
           "part": "元寿传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "杨素",
+            "personId": "yang-su"
+          }
+        ]
+      }
     },
     {
       "id": "tun-jinshan",
@@ -164,7 +172,15 @@
           "part": "炀帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "段文振",
+            "personId": "duan-wenzhen"
+          }
+        ]
+      }
     },
     {
       "id": "zheng-liaodong",
@@ -199,5 +215,28 @@
       "part": "炀帝纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "杨广",
+      "personId": "yang-guang"
+    },
+    {
+      "text": "杨素",
+      "personId": "yang-su"
+    },
+    {
+      "text": "段文振",
+      "personId": "duan-wenzhen"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

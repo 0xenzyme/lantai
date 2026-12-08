@@ -122,7 +122,20 @@
           "part": "卷114·晋纪三十六·义熙元年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "桓振",
+            "personId": "huan-zhen"
+          },
+          {
+            "text": "襄阳",
+            "kind": "place",
+            "id": "xiangyang"
+          }
+        ]
+      }
     },
     {
       "id": "xiuzhi-beifa-415",
@@ -136,7 +149,15 @@
           "part": "卷117·晋纪三十九·义熙十一年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "司马文思",
+            "personId": "sima-wensi"
+          }
+        ]
+      }
     },
     {
       "id": "xiuzhi-benqin-415",
@@ -170,7 +191,15 @@
           "part": "卷037·谯闵王承附休之",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘裕",
+            "personId": "liu-yu"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -184,5 +213,32 @@
       "part": "卷037·谯闵王承",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "桓玄",
+      "personId": "huan-xuan"
+    },
+    {
+      "text": "司马尚之",
+      "personId": "sima-shangzhi"
+    },
+    {
+      "text": "桓振",
+      "personId": "huan-zhen"
+    },
+    {
+      "text": "刘裕",
+      "personId": "liu-yu"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "襄阳",
+        "kind": "place",
+        "id": "xiangyang"
+      }
+    ]
+  }
 }

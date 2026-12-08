@@ -90,7 +90,16 @@
           "part": "卷063·魏该传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "襄阳",
+            "kind": "place",
+            "id": "xiangyang"
+          }
+        ]
+      }
     },
     {
       "id": "xianhe3-caizhou",
@@ -110,7 +119,19 @@
           "part": "卷063·魏该传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "苏峻",
+            "personId": "su-jun"
+          },
+          {
+            "text": "陶侃",
+            "personId": "tao-kan"
+          }
+        ]
+      }
     },
     {
       "id": "xianhe3-zuyudao",
@@ -144,5 +165,29 @@
       "part": "卷094·晋纪十六·咸和三年",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "苏峻",
+      "personId": "su-jun"
+    },
+    {
+      "text": "陶侃",
+      "personId": "tao-kan"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      },
+      {
+        "text": "苏峻之乱",
+        "kind": "event",
+        "id": "sujun-zhiluan"
+      }
+    ]
+  }
 }

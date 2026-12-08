@@ -180,7 +180,16 @@
           "part": "卷26·赵憙传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "昆阳之战",
+            "kind": "event",
+            "id": "kunyang-zhizhan"
+          }
+        ]
+      }
     },
     {
       "id": "jianwu-27-bai-taiwei",
@@ -254,5 +263,20 @@
       "part": "卷25·鲁恭传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "窦融",
+      "personId": "dou-rong"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "昆阳",
+        "kind": "place",
+        "id": "kunyang"
+      }
+    ]
+  }
 }

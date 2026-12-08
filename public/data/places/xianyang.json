@@ -20,6 +20,25 @@
     "qin",
     "tang"
   ],
+  "proseLinks": {
+    "summary": [
+      {
+        "text": "商鞅",
+        "personId": "shang-yang"
+      },
+      {
+        "text": "商鞅变法",
+        "kind": "event",
+        "id": "shangyang-bianfa"
+      }
+    ],
+    "role:0": [
+      {
+        "text": "秦孝公",
+        "personId": "ying-quliang"
+      }
+    ]
+  },
   "contractVersion": 1,
   "eraRoles": [
     {
@@ -90,7 +109,24 @@
           "part": "卷六十八·商君列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "秦孝公",
+            "personId": "ying-quliang"
+          },
+          {
+            "text": "商鞅",
+            "personId": "shang-yang"
+          },
+          {
+            "text": "咸阳",
+            "kind": "place",
+            "id": "xianyang"
+          }
+        ]
+      }
     },
     {
       "id": "qin-qian-du-xianyang",
@@ -135,7 +171,23 @@
           "part": "商君列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "咸阳",
+            "kind": "place",
+            "id": "xianyang"
+          }
+        ],
+        "result": [
+          {
+            "text": "咸阳",
+            "kind": "place",
+            "id": "xianyang"
+          }
+        ]
+      }
     },
     {
       "id": "huayang-zhizhan",
@@ -184,7 +236,26 @@
           "part": "卷七十三·白起王翦列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "白起",
+            "personId": "bai-qi"
+          },
+          {
+            "text": "咸阳",
+            "kind": "place",
+            "id": "xianyang"
+          }
+        ],
+        "result": [
+          {
+            "text": "白起",
+            "personId": "bai-qi"
+          }
+        ]
+      }
     },
     {
       "id": "lvshi-chunqiu",
@@ -228,7 +299,20 @@
           "note": "呂氏春秋二十六篇",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "吕不韦",
+            "personId": "lv-buwei"
+          },
+          {
+            "text": "咸阳",
+            "kind": "place",
+            "id": "xianyang"
+          }
+        ]
+      }
     },
     {
       "id": "liaoai-zhiluan",
@@ -279,7 +363,28 @@
           "note": "嫪毐實非宦者，常與太后私亂，生子二人，皆匿之……於是秦王下吏治，具得情實",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "秦王政",
+            "personId": "ying-zheng"
+          },
+          {
+            "text": "长信侯",
+            "personId": "lao-ai"
+          },
+          {
+            "text": "昌平君",
+            "personId": "changping-jun"
+          },
+          {
+            "text": "咸阳",
+            "kind": "place",
+            "id": "xianyang"
+          }
+        ]
+      }
     },
     {
       "id": "lvbuwei-baxiang",
@@ -329,7 +434,24 @@
           "note": "乃賜文信侯書曰：「君何功於秦？秦封君河南，食十萬戶。君何親於秦？號稱仲父。其與家屬徙處蜀！」呂不韋自度稍侵，恐誅，乃飲酖而死",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "吕不韦",
+            "personId": "lv-buwei"
+          },
+          {
+            "text": "秦王政",
+            "personId": "ying-zheng"
+          },
+          {
+            "text": "嫪毐之乱",
+            "kind": "event",
+            "id": "liaoai-zhiluan"
+          }
+        ]
+      }
     },
     {
       "id": "jingke-ciqin",
@@ -380,7 +502,15 @@
           "part": "卷六·卷006）",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "燕太子丹",
+            "personId": "taizi-dan"
+          }
+        ]
+      }
     },
     {
       "id": "junxian-zhi",
@@ -434,7 +564,26 @@
           "note": "廷尉議是。分天下為三十六郡，郡置守、尉、監",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "李斯",
+            "personId": "li-si"
+          },
+          {
+            "text": "郡县制",
+            "kind": "concept",
+            "id": "junxian-zhi"
+          }
+        ],
+        "result": [
+          {
+            "text": "李斯",
+            "personId": "li-si"
+          }
+        ]
+      }
     },
     {
       "id": "qin-yitong",
@@ -489,7 +638,15 @@
           "part": "卷七",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "秦王政",
+            "personId": "ying-zheng"
+          }
+        ]
+      }
     },
     {
       "id": "shihuang-cheng-huangdi",
@@ -596,7 +753,16 @@
           "note": "載賈誼《過秦論》：收天下之兵聚之咸陽，銷鋒鑄以為金人十二，以弱天下之民；互證銷兵聚咸陽一節",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "咸阳",
+            "kind": "place",
+            "id": "xianyang"
+          }
+        ]
+      }
     },
     {
       "id": "fen-shu",
@@ -684,7 +850,24 @@
           "note": "諸生傳相告引，乃自除犯禁者四百六十餘人，皆坑之咸陽，使天下知之，以懲後",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "咸阳",
+            "kind": "place",
+            "id": "xianyang",
+            "occurrence": 1
+          }
+        ],
+        "result": [
+          {
+            "text": "咸阳",
+            "kind": "place",
+            "id": "xianyang"
+          }
+        ]
+      }
     },
     {
       "id": "wangyigong-zhibian",
@@ -731,7 +914,31 @@
           "note": "二世出居望夷之宮，趙高詐詔衛士入告山東群盜兵大至，因劫令自殺",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "赵高",
+            "personId": "zhao-gao"
+          },
+          {
+            "text": "咸阳",
+            "kind": "place",
+            "id": "xianyang"
+          }
+        ],
+        "result": [
+          {
+            "text": "赵高",
+            "personId": "zhao-gao"
+          },
+          {
+            "text": "咸阳",
+            "kind": "place",
+            "id": "xianyang"
+          }
+        ]
+      }
     },
     {
       "id": "zhilu-weima",
@@ -778,7 +985,15 @@
           "note": "中丞相趙高欲專秦權，恐群臣不聽，乃先設驗，持鹿獻於二世曰「馬也」，因陰中諸言鹿者以法",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "赵高",
+            "personId": "zhao-gao"
+          }
+        ]
+      }
     },
     {
       "id": "tang-huihe-heqin",
@@ -819,7 +1034,20 @@
           "part": "卷217上·回鹘传上",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "唐肃宗",
+            "personId": "li-heng"
+          },
+          {
+            "text": "咸阳",
+            "kind": "place",
+            "id": "xianyang"
+          }
+        ]
+      }
     }
   ],
   "people": [
@@ -857,6 +1085,14 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "warring-states"
+      ],
+      "aliases": [
+        "孟尝君",
+        "田文",
+        "薛公"
+      ],
       "roles": [
         "active"
       ]
@@ -888,6 +1124,13 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "warring-states"
+      ],
+      "aliases": [
+        "卫鞅",
+        "商君"
+      ],
       "roles": [
         "event",
         "experience",
@@ -924,6 +1167,12 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "warring-states"
+      ],
+      "aliases": [
+        "秦孝公"
+      ],
       "roles": [
         "event",
         "experience",
@@ -958,6 +1207,12 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "warring-states"
+      ],
+      "aliases": [
+        "武安君"
+      ],
       "roles": [
         "event"
       ],
@@ -1001,6 +1256,19 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "warring-states",
+        "qin",
+        "western-han"
+      ],
+      "aliases": [
+        "刘邦",
+        "刘季",
+        "沛公",
+        "汉王",
+        "汉高祖",
+        "高祖"
+      ],
       "roles": [
         "active"
       ]
@@ -1039,6 +1307,16 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "warring-states",
+        "qin",
+        "western-han"
+      ],
+      "aliases": [
+        "张苍",
+        "张丞相",
+        "北平侯"
+      ],
       "roles": [
         "experience",
         "active"
@@ -1075,6 +1353,14 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "warring-states"
+      ],
+      "aliases": [
+        "范雎",
+        "范睢",
+        "张禄"
+      ],
       "roles": [
         "active"
       ]
@@ -1111,6 +1397,14 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "warring-states"
+      ],
+      "aliases": [
+        "吕不韦",
+        "文信侯",
+        "仲父"
+      ],
       "roles": [
         "event",
         "experience",
@@ -1148,6 +1442,12 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "warring-states"
+      ],
+      "aliases": [
+        "昌平君"
+      ],
       "roles": [
         "event",
         "active"
@@ -1181,6 +1481,13 @@
         "gender": "female",
         "lane": ""
       },
+      "eraIds": [
+        "warring-states"
+      ],
+      "aliases": [
+        "太后",
+        "帝太后"
+      ],
       "roles": [
         "experience"
       ],
@@ -1217,6 +1524,13 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "warring-states"
+      ],
+      "aliases": [
+        "春申君",
+        "黄歇"
+      ],
       "roles": [
         "active"
       ]
@@ -1250,6 +1564,13 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "warring-states"
+      ],
+      "aliases": [
+        "长信侯",
+        "嫪毐"
+      ],
       "roles": [
         "event",
         "experience",
@@ -1290,6 +1611,14 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "warring-states",
+        "qin"
+      ],
+      "aliases": [
+        "秦始皇",
+        "秦王政"
+      ],
       "roles": [
         "event",
         "experience",
@@ -1323,6 +1652,12 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "warring-states"
+      ],
+      "aliases": [
+        "太子丹"
+      ],
       "roles": [
         "event",
         "experience"
@@ -1360,6 +1695,14 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "warring-states",
+        "qin"
+      ],
+      "aliases": [
+        "李斯",
+        "李丞相"
+      ],
       "roles": [
         "event",
         "experience",
@@ -1399,6 +1742,14 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "warring-states",
+        "qin"
+      ],
+      "aliases": [
+        "王绾",
+        "丞相绾"
+      ],
       "roles": [
         "active"
       ]
@@ -1428,6 +1779,13 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "qin"
+      ],
+      "aliases": [
+        "扶苏",
+        "公子扶苏"
+      ],
       "roles": [
         "experience"
       ],
@@ -1461,6 +1819,9 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "qin"
+      ],
       "roles": [
         "experience"
       ],
@@ -1497,6 +1858,15 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "qin",
+        "western-han"
+      ],
+      "aliases": [
+        "叔孙通",
+        "叔孙生",
+        "稷嗣君"
+      ],
       "roles": [
         "experience"
       ],
@@ -1533,6 +1903,14 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "qin"
+      ],
+      "aliases": [
+        "去疾",
+        "冯去疾",
+        "右丞相去疾"
+      ],
       "roles": [
         "active"
       ]
@@ -1562,6 +1940,14 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "qin"
+      ],
+      "aliases": [
+        "长史欣",
+        "塞王",
+        "司马欣"
+      ],
       "roles": [
         "experience"
       ],
@@ -1602,6 +1988,16 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "qin",
+        "western-han"
+      ],
+      "aliases": [
+        "萧何",
+        "萧相国",
+        "酂侯",
+        "文终侯"
+      ],
       "roles": [
         "experience",
         "active"
@@ -1637,6 +2033,14 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "warring-states",
+        "qin"
+      ],
+      "aliases": [
+        "秦二世",
+        "胡亥"
+      ],
       "roles": [
         "event",
         "experience",
@@ -1673,6 +2077,13 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "qin"
+      ],
+      "aliases": [
+        "赵高",
+        "安武侯"
+      ],
       "roles": [
         "event",
         "experience"
@@ -1706,6 +2117,13 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "qin"
+      ],
+      "aliases": [
+        "子婴",
+        "秦王子婴"
+      ],
       "roles": [
         "experience"
       ],
@@ -1744,6 +2162,15 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "western-han"
+      ],
+      "aliases": [
+        "英布",
+        "黥布",
+        "九江王",
+        "淮南王"
+      ],
       "roles": [
         "active"
       ]
@@ -1782,6 +2209,15 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "qin",
+        "western-han"
+      ],
+      "aliases": [
+        "曹参",
+        "平阳侯",
+        "曹相国"
+      ],
       "roles": [
         "active"
       ]
@@ -1820,6 +2256,14 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "qin",
+        "western-han"
+      ],
+      "aliases": [
+        "樊哙",
+        "舞阳侯"
+      ],
       "roles": [
         "active"
       ]
@@ -1858,6 +2302,16 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "qin",
+        "western-han"
+      ],
+      "aliases": [
+        "张良",
+        "张子房",
+        "子房",
+        "留侯"
+      ],
       "roles": [
         "active"
       ]
@@ -1888,6 +2342,14 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "northern-southern",
+        "sui"
+      ],
+      "aliases": [
+        "杨勇",
+        "杨睍地伐"
+      ],
       "roles": [
         "experience"
       ],
@@ -1922,6 +2384,14 @@
         "birthPlaceId": "luoyang",
         "lane": ""
       },
+      "eraIds": [
+        "tang"
+      ],
+      "aliases": [
+        "房琯",
+        "次律",
+        "清河郡公"
+      ],
       "roles": [
         "experience"
       ],
@@ -1957,6 +2427,14 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "tang"
+      ],
+      "aliases": [
+        "李亨",
+        "李嗣升",
+        "唐肃宗"
+      ],
       "roles": [
         "event"
       ],
@@ -1996,6 +2474,14 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "tang"
+      ],
+      "aliases": [
+        "陆贽",
+        "陆敬舆",
+        "陆宣公"
+      ],
       "roles": [
         "experience",
         "active"
@@ -2032,6 +2518,11 @@
         ],
         "lane": ""
       },
+      "eraIds": [],
+      "aliases": [
+        "扁鹊",
+        "秦越人"
+      ],
       "roles": [
         "active"
       ]
@@ -2044,6 +2535,18 @@
   ],
   "collectionRecords": [
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "杨坚",
+            "personId": "yang-jian"
+          },
+          {
+            "text": "赵匡胤",
+            "personId": "zhao-kuangyin"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "kai-guo-huang-di",
       "name": "开国皇帝",
@@ -2277,6 +2780,14 @@
       ]
     },
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "荀子",
+            "personId": "xun-zi"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "zhuzi-baijia",
       "name": "诸子百家",
@@ -2370,6 +2881,21 @@
       "eraId": "qin",
       "eraName": "秦",
       "eventCount": 8
+    },
+    {
+      "eraId": "western-han",
+      "eraName": "西汉",
+      "eventCount": 0
+    },
+    {
+      "eraId": "northern-southern",
+      "eraName": "南北朝",
+      "eventCount": 0
+    },
+    {
+      "eraId": "sui",
+      "eraName": "隋",
+      "eventCount": 0
     },
     {
       "eraId": "tang",

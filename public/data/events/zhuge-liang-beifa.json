@@ -87,6 +87,33 @@
       "kind": "classic"
     }
   ],
+  "proseLinks": {
+    "desc": [
+      {
+        "text": "诸葛亮",
+        "personId": "zhuge-liang"
+      },
+      {
+        "text": "司马懿",
+        "personId": "sima-yi"
+      },
+      {
+        "text": "张郃",
+        "personId": "zhang-he"
+      },
+      {
+        "text": "汉中",
+        "kind": "place",
+        "id": "hanzhong"
+      }
+    ],
+    "result": [
+      {
+        "text": "张郃",
+        "personId": "zhang-he"
+      }
+    ]
+  },
   "contractVersion": 1,
   "children": [
     "jieting-zhizhan"

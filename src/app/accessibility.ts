@@ -1,4 +1,4 @@
-import { chipMatchEvent, peopleInCurrentWindow, personDim, visibleEvents } from './render';
+import { matchingWindowItems } from './render';
 import { selectedPersonId, state, type Selection } from './runtime';
 import { TYPE_NAMES } from './skins';
 import { fmtYear } from './util';
@@ -8,45 +8,34 @@ function yearLabel(year: number | undefined): string {
 }
 
 export function visibleEntitySelections(): Array<Selection & { label: string; meta: string }> {
-  if (state.line === 'people') {
-    const selected = selectedPersonId();
-    const people = peopleInCurrentWindow()
-      .filter(
-        (person) =>
-          person.id === selected ||
-          (!personDim(person) && person.birth !== undefined && (person.death ?? person.birth) >= state.domain[0]),
-      )
-      .map((person) => ({
-        kind: 'person' as const,
-        id: person.id,
-        label: person.display || person.name,
-        meta: `${yearLabel(person.birth)}—${yearLabel(person.death)}${person.birthAccuracy === 'approx' || person.deathAccuracy === 'approx' ? ' · 含约略年份' : ''}`,
-      }));
-    const events = visibleEvents()
-      .filter((event) => {
-        const war = event.type === 'military' || event.type === 'rebellion';
-        return (war ? state.groups.war : state.groups.history) && chipMatchEvent(event);
-      })
-      .filter((event) => event.year <= state.domain[1] && (event.endYear ?? event.year) >= state.domain[0])
-      .map((event) => ({
-        kind: 'event' as const,
+  const selected = selectedPersonId();
+  return matchingWindowItems()
+    .filter(
+      (item) =>
+        item.kind === 'event' ||
+        state.chip !== 'all' ||
+        item.id === selected ||
+        state.dynastyId ||
+        (item.person.birth !== undefined && (item.person.death ?? item.person.birth) >= state.domain[0]),
+    )
+    .map((item) => {
+      if (item.kind === 'person') {
+        const { person } = item;
+        return {
+          kind: item.kind,
+          id: person.id,
+          label: person.display || person.name,
+          meta: `${yearLabel(person.birth)}—${yearLabel(person.death)}${person.birthAccuracy === 'approx' || person.deathAccuracy === 'approx' ? ' · 含约略年份' : ''}`,
+        };
+      }
+      const { event } = item;
+      return {
+        kind: item.kind,
         id: event.id,
         label: event.display || event.name,
         meta: `${TYPE_NAMES[event.type]} · ${yearLabel(event.year)}${event.endYear ? `—${yearLabel(event.endYear)}` : ''}`,
-      }));
-    return [...people, ...events];
-  }
-  return visibleEvents()
-    .filter(
-      (event) =>
-        chipMatchEvent(event) && event.year <= state.domain[1] && (event.endYear ?? event.year) >= state.domain[0],
-    )
-    .map((event) => ({
-      kind: 'event',
-      id: event.id,
-      label: event.display || event.name,
-      meta: `${TYPE_NAMES[event.type]} · ${yearLabel(event.year)}${event.endYear ? `—${yearLabel(event.endYear)}` : ''}`,
-    }));
+      };
+    });
 }
 
 let entitySyncTimer = 0;

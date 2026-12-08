@@ -162,7 +162,15 @@
           "part": "卷39·汉纪三十一",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "邓禹",
+            "personId": "deng-yu"
+          }
+        ]
+      }
     },
     {
       "id": "shequan-xiandeng",
@@ -242,7 +250,15 @@
           "part": "卷43·汉纪三十五",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "高密侯",
+            "personId": "deng-yu"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -276,5 +292,37 @@
       "part": "卷43·汉纪三十五",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "邓禹",
+      "personId": "deng-yu"
+    },
+    {
+      "text": "朱祐",
+      "personId": "zhu-you"
+    },
+    {
+      "text": "耿弇",
+      "personId": "geng-yan"
+    },
+    {
+      "text": "寇恂",
+      "personId": "kou-xun"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "邯郸",
+        "kind": "place",
+        "id": "handan"
+      },
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

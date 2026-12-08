@@ -103,7 +103,15 @@
           "part": "卷014",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "卫桓公",
+            "personId": "wei-huangong"
+          }
+        ]
+      }
     },
     {
       "id": "weixuangong-heirs",
@@ -116,7 +124,15 @@
           "part": "卷06",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "宣姜",
+            "personId": "xuan-jiang"
+          }
+        ]
+      }
     },
     {
       "id": "weixuangong-died",
@@ -135,7 +151,15 @@
           "part": "衛康叔世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "卫惠公",
+            "personId": "wei-huigong"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -153,6 +177,28 @@
       "work": "春秋左傳正義",
       "part": "卷06",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "卫庄公",
+      "personId": "wei-zhuanggong"
+    },
+    {
+      "text": "卫桓公",
+      "personId": "wei-huangong"
+    },
+    {
+      "text": "夷姜",
+      "personId": "yi-jiang"
+    },
+    {
+      "text": "宣姜",
+      "personId": "xuan-jiang"
+    },
+    {
+      "text": "卫惠公",
+      "personId": "wei-huigong"
     }
   ]
 }

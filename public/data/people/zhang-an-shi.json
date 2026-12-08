@@ -124,7 +124,15 @@
           "part": "卷059·张汤传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "霍光",
+            "personId": "huo-guang"
+          }
+        ]
+      }
     },
     {
       "id": "dingce-xuan",
@@ -154,7 +162,15 @@
           "part": "卷059·张汤传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "霍光",
+            "personId": "huo-guang"
+          }
+        ]
+      }
     },
     {
       "id": "zhang-an-shi-zu",
@@ -169,7 +185,20 @@
           "part": "卷059·张汤传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "霍光",
+            "personId": "huo-guang"
+          },
+          {
+            "text": "麒麟阁十一功臣",
+            "kind": "collection",
+            "id": "qilinge-shiyi-gongchen"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -177,6 +206,16 @@
       "work": "汉书",
       "part": "卷059·张汤传",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "张汤",
+      "personId": "zhang-tang"
+    },
+    {
+      "text": "霍光",
+      "personId": "huo-guang"
     }
   ]
 }

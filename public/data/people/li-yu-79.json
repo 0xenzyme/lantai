@@ -111,7 +111,15 @@
           "part": "儒林列传下",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "班固",
+            "personId": "ban-gu"
+          }
+        ]
+      }
     },
     {
       "id": "zuo-nan-zuo-shi-yi",
@@ -160,7 +168,15 @@
           "part": "章帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "贾逵",
+            "personId": "jia-kui"
+          }
+        ]
+      }
     },
     {
       "id": "ma-shi-fei-mian-gui",
@@ -203,6 +219,20 @@
       "work": "后汉书",
       "part": "马援列传",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "班固",
+      "personId": "ban-gu"
+    },
+    {
+      "text": "贾逵",
+      "personId": "jia-kui"
+    },
+    {
+      "text": "何休",
+      "personId": "he-xiu"
     }
   ]
 }

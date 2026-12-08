@@ -200,7 +200,15 @@
           "part": "卷二百二十七",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "马燧",
+            "personId": "ma-sui"
+          }
+        ]
+      }
     },
     {
       "id": "fengtian-jiunan",
@@ -219,7 +227,19 @@
           "part": "卷二百二十八",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "朱泚",
+            "personId": "zhu-ci"
+          },
+          {
+            "text": "李怀光",
+            "personId": "li-huaiguang"
+          }
+        ]
+      }
     },
     {
       "id": "fuxing-changan",
@@ -234,7 +254,24 @@
           "part": "卷二百三十一",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李怀光",
+            "personId": "li-huaiguang"
+          },
+          {
+            "text": "浑瑊",
+            "personId": "hun-jian"
+          },
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          }
+        ]
+      }
     },
     {
       "id": "jieliu-baoquan",
@@ -249,7 +286,15 @@
           "part": "卷一百三十三·列传第八十三·李晟",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "张延赏",
+            "personId": "zhang-yan-shang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -268,5 +313,40 @@
       "part": "卷二百二十七至二百三十四",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "唐德宗",
+      "personId": "li-kuo"
+    },
+    {
+      "text": "马燧",
+      "personId": "ma-sui"
+    },
+    {
+      "text": "朱泚",
+      "personId": "zhu-ci"
+    },
+    {
+      "text": "李怀光",
+      "personId": "li-huaiguang"
+    },
+    {
+      "text": "张延赏",
+      "personId": "zhang-yan-shang"
+    },
+    {
+      "text": "李愬",
+      "personId": "li-su"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      }
+    ]
+  }
 }

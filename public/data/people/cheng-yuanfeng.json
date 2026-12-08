@@ -197,7 +197,15 @@
           "part": "卷四百一十八·列传第一百七十七·程元凤传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "丁大全",
+            "personId": "ding-da-quan"
+          }
+        ]
+      }
     },
     {
       "id": "cheng-yuanfeng-xianchun-zaixiang",
@@ -256,5 +264,37 @@
       "part": "卷一百七十九",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "郑清之",
+      "personId": "zheng-qingzhi"
+    },
+    {
+      "text": "吕文德",
+      "personId": "lv-wende"
+    },
+    {
+      "text": "丁大全",
+      "personId": "ding-da-quan"
+    },
+    {
+      "text": "贾似道",
+      "personId": "jia-sidao"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "徽州",
+        "kind": "place",
+        "id": "huizhou"
+      },
+      {
+        "text": "江陵",
+        "kind": "place",
+        "id": "jiangling"
+      }
+    ]
+  }
 }

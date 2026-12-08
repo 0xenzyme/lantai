@@ -463,7 +463,15 @@
           "part": "卷70·魏纪二",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "曹丕",
+            "personId": "cao-pi"
+          }
+        ]
+      }
     },
     {
       "id": "zhuge-liang-beifa",
@@ -482,7 +490,23 @@
           "part": "蜀书·诸葛亮传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "曹真",
+            "personId": "cao-zhen"
+          },
+          {
+            "text": "诸葛亮",
+            "personId": "zhuge-liang"
+          },
+          {
+            "text": "司马懿",
+            "personId": "sima-yi"
+          }
+        ]
+      }
     },
     {
       "id": "luoyang-gongshi",
@@ -521,7 +545,15 @@
           "part": "卷74·魏纪六",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "司马懿",
+            "personId": "sima-yi"
+          }
+        ]
+      }
     },
     {
       "id": "guming",
@@ -546,7 +578,23 @@
           "part": "卷74·魏纪六",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "曹爽",
+            "personId": "cao-shuang"
+          },
+          {
+            "text": "司马懿",
+            "personId": "sima-yi"
+          },
+          {
+            "text": "曹芳",
+            "personId": "cao-fang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -585,5 +633,68 @@
       "part": "卷35·经籍志四",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "曹丕",
+      "personId": "cao-pi"
+    },
+    {
+      "text": "曹真",
+      "personId": "cao-zhen"
+    },
+    {
+      "text": "陈群",
+      "personId": "chen-qun"
+    },
+    {
+      "text": "司马懿",
+      "personId": "sima-yi"
+    },
+    {
+      "text": "孙权",
+      "personId": "sun-quan"
+    },
+    {
+      "text": "诸葛亮",
+      "personId": "zhuge-liang"
+    },
+    {
+      "text": "张郃",
+      "personId": "zhang-he"
+    },
+    {
+      "text": "满宠",
+      "personId": "man-chong"
+    },
+    {
+      "text": "公孙渊",
+      "personId": "gongsun-yuan"
+    },
+    {
+      "text": "刘放",
+      "personId": "liu-fang"
+    },
+    {
+      "text": "孙资",
+      "personId": "sun-zi"
+    },
+    {
+      "text": "曹爽",
+      "personId": "cao-shuang"
+    },
+    {
+      "text": "曹芳",
+      "personId": "cao-fang"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "江夏",
+        "kind": "place",
+        "id": "jiangxia"
+      }
+    ]
+  }
 }

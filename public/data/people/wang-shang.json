@@ -135,7 +135,17 @@
           "part": "卷082·王商史丹傅喜传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan",
+            "occurrence": 1
+          }
+        ]
+      }
     },
     {
       "id": "chengxiang",
@@ -150,7 +160,15 @@
           "part": "卷082·王商史丹傅喜传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "匡衡",
+            "personId": "kuang-heng"
+          }
+        ]
+      }
     },
     {
       "id": "mian-xiang",
@@ -179,5 +197,25 @@
       "part": "卷010·成帝纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "王凤",
+      "personId": "wang-feng"
+    },
+    {
+      "text": "匡衡",
+      "personId": "kuang-heng"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan",
+        "occurrence": 1
+      }
+    ]
+  }
 }

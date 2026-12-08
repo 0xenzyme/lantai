@@ -136,7 +136,16 @@
           "part": "卷四百四十三·梅尧臣传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "国子监",
+            "kind": "concept",
+            "id": "shuyuan-taixue"
+          }
+        ]
+      }
     },
     {
       "id": "mei-yaochen-xintangshu",
@@ -151,7 +160,15 @@
           "part": "卷四百四十三·梅尧臣传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "欧阳修",
+            "personId": "ou-yangxiu"
+          }
+        ]
+      }
     },
     {
       "id": "mei-yaochen-shishi",
@@ -166,7 +183,15 @@
           "part": "卷四百四十三·梅尧臣传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "欧阳修",
+            "personId": "ou-yangxiu"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -185,5 +210,24 @@
       "part": "卷二十八·梅圣俞墓志铭",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "欧阳修",
+      "personId": "ou-yangxiu"
+    },
+    {
+      "text": "苏轼",
+      "personId": "su-shi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "国子监",
+        "kind": "concept",
+        "id": "shuyuan-taixue"
+      }
+    ]
+  }
 }

@@ -95,7 +95,15 @@
           "part": "十二諸侯年表",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "幽伯疆",
+            "personId": "cao-youbo"
+          }
+        ]
+      }
     },
     {
       "id": "daibo-yuannian",
@@ -133,7 +141,15 @@
           "part": "十二諸侯年表",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "惠伯兕",
+            "personId": "cao-huibo"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -156,6 +172,16 @@
       "work": "漢書",
       "part": "古今人表",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "幽伯疆",
+      "personId": "cao-youbo"
+    },
+    {
+      "text": "惠伯兕",
+      "personId": "cao-huibo"
     }
   ]
 }

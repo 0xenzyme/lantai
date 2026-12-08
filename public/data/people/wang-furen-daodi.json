@@ -128,7 +128,17 @@
           "part": "卷097上·外戚传上",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan",
+            "occurrence": 1
+          }
+        ]
+      }
     },
     {
       "id": "taizhong-dexing",
@@ -168,7 +178,19 @@
           "part": "卷024",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "卫太子",
+            "personId": "liu-ju"
+          },
+          {
+            "text": "史良娣",
+            "personId": "shi-liangdi"
+          }
+        ]
+      }
     },
     {
       "id": "yuhai-wugu",
@@ -188,7 +210,15 @@
           "part": "卷024",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "卫太子",
+            "personId": "liu-ju"
+          }
+        ]
+      }
     },
     {
       "id": "zhuizun-daohou",
@@ -213,7 +243,15 @@
           "part": "卷024",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "史良娣",
+            "personId": "shi-liangdi"
+          }
+        ]
+      }
     },
     {
       "id": "qiu-waijia-fenghou",
@@ -233,7 +271,15 @@
           "part": "卷025",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "乐昌侯",
+            "personId": "wang-shang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -267,5 +313,32 @@
       "part": "卷025",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "刘病已",
+      "personId": "liu-xun"
+    },
+    {
+      "text": "卫太子",
+      "personId": "liu-ju"
+    },
+    {
+      "text": "史良娣",
+      "personId": "shi-liangdi"
+    },
+    {
+      "text": "乐昌侯",
+      "personId": "wang-shang"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "巫蛊之祸",
+        "kind": "event",
+        "id": "wugu-zhihuo"
+      }
+    ]
+  }
 }

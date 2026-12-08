@@ -1,0 +1,67 @@
+.lt-person-choice-field {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  border: 1px solid var(--lt-border);
+  border-radius: 6px;
+  background: var(--lt-surface);
+}
+body:not(.timeline-app) .lt-directory-person .lt-person-choice-field input {
+  flex: 1;
+  min-width: 0;
+  width: 100%;
+  min-height: 44px;
+  padding: 8px 10px;
+  border: 0;
+  border-radius: inherit;
+  background: transparent;
+  color: var(--lt-ink);
+  font: inherit;
+  font-size: 16px;
+}
+.lt-person-choice-field button,
+.lt-person-choice-options button {
+  min-height: 44px;
+  border: 0;
+  background: transparent;
+  font: inherit;
+  cursor: pointer;
+}
+.lt-person-choice-field button {
+  flex: none;
+  padding: 0 10px;
+  color: var(--lt-link);
+}
+.lt-person-choice-options {
+  max-height: 224px;
+  overflow: auto;
+  overscroll-behavior: contain;
+  border: 1px solid var(--lt-border);
+  border-radius: 6px;
+  background: var(--lt-surface);
+}
+.lt-person-choice-options button {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 2px 8px;
+  width: 100%;
+  padding: 6px 10px;
+  color: var(--lt-ink);
+  text-align: left;
+}
+.lt-person-choice-options small,
+.lt-person-choice-status {
+  color: var(--lt-ink-secondary);
+  font-size: 13px;
+}
+.lt-person-choice-options [data-active],
+.lt-person-choice-options button:hover {
+  background: var(--lt-surface-sunken);
+}
+.lt-person-choice-status {
+  margin: 6px 0;
+}
+.lt-person-choice-status:empty {
+  margin: 0;
+}

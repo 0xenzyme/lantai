@@ -115,7 +115,15 @@
           "part": "卷037·谯烈王无忌",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "桓温",
+            "personId": "huan-wen"
+          }
+        ]
+      }
     },
     {
       "id": "yonghe6-zu",
@@ -144,5 +152,28 @@
       "part": "卷019·礼上",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "司马承",
+      "personId": "sima-cheng"
+    },
+    {
+      "text": "桓温",
+      "personId": "huan-wen"
+    },
+    {
+      "text": "司马恬",
+      "personId": "sima-tian"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "王敦之乱",
+        "kind": "event",
+        "id": "wangdun-zhiluan"
+      }
+    ]
+  }
 }

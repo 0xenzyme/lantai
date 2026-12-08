@@ -1,4 +1,28 @@
 {
+  "proseLinks": {
+    "stance:lu-jiuyuan": [
+      {
+        "text": "朱熹",
+        "personId": "zhu-xi"
+      }
+    ],
+    "body": [
+      {
+        "text": "朱熹",
+        "personId": "zhu-xi"
+      },
+      {
+        "text": "陆九渊",
+        "personId": "lu-jiuyuan"
+      }
+    ],
+    "step:2": [
+      {
+        "text": "朱熹",
+        "personId": "zhu-xi"
+      }
+    ]
+  },
   "id": "shuyuan-taixue",
   "status": "published",
   "name": "太学、国子监与书院",
@@ -224,7 +248,19 @@
           "part": "卷058·公孙弘卜式儿宽传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "董仲舒",
+            "personId": "dong-zhongshu"
+          },
+          {
+            "text": "公孙弘",
+            "personId": "gongsun-hong"
+          }
+        ]
+      }
     },
     {
       "id": "ehu-zhihui",
@@ -265,7 +301,23 @@
           "part": "卷一百五十四·庆元年间追述广信鹅湖寺讲学",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "吕祖谦",
+            "personId": "lv-zuqian"
+          },
+          {
+            "text": "朱熹",
+            "personId": "zhu-xi"
+          },
+          {
+            "text": "陆九渊",
+            "personId": "lu-jiuyuan"
+          }
+        ]
+      }
     },
     {
       "id": "bailudong-shuyuan",
@@ -304,11 +356,32 @@
           "part": "卷四百一·刘爚传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "朱熹",
+            "personId": "zhu-xi"
+          },
+          {
+            "text": "白鹿洞书院",
+            "kind": "concept",
+            "id": "shuyuan-taixue"
+          }
+        ]
+      }
     }
   ],
   "collectionRecords": [
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "王守仁",
+            "personId": "wang-shouren"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "songming-lixue",
       "name": "宋明理学",

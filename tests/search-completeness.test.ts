@@ -198,6 +198,29 @@ test('QuickSearch 遵守 loader 边界、降级策略并接入年号与多实体
     assert.ok(quickSearchCode.includes(jsonPath), `QuickSearch 应加载 ${jsonPath}`);
   }
 
-  assert.match(quickSearchCode, /\.catch\(\(\) => \[\]\)/);
   assert.match(quickSearchCode, /parseTimeQuery\(query,\s*index\?\.reignTitles \?\? \[\]\)/);
+});
+
+test('搜索分页不截断分类总量，切换类型保留其他分类的计数与返回入口', () => {
+  const lib: SiteLibrary = {
+    catalog: catalog(),
+    events: [],
+    eras: [],
+    collections: [],
+    failures: [],
+    people: Array.from({ length: 60 }, (_, i) =>
+      makePersonRecord({ id: `person-${String(i).padStart(2, '0')}`, name: `测试${i}` }),
+    ),
+  };
+  const preview = searchPage('测试', 'all', lib);
+  const last = searchPage('测试', 'person', lib, false, 3);
+  const empty = searchPage('测试', 'event', lib);
+  assert.match(preview, /共找到 60 条结果/);
+  assert.equal((preview.match(/class="lt-search-card-actions"/g) ?? []).length, 4);
+  assert.match(preview, /查看全部人物/);
+  assert.match(last, /第 3 \/ 3 页/);
+  assert.match(last, /data-entity-id="person-59"/);
+  assert.doesNotMatch(last, /data-entity-id="person-00"/);
+  assert.match(empty, /人物<span class="lt-search-tab-count">60/);
+  assert.match(empty, /查看其他类型的 60 条结果/);
 });

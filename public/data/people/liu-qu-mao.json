@@ -137,7 +137,15 @@
           "part": "卷019·百官公卿表",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "公孙贺",
+            "personId": "gongsun-he"
+          }
+        ]
+      }
     },
     {
       "id": "wugu-zhihuo",
@@ -156,7 +164,19 @@
           "part": "卷006·武帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "戾太子刘据",
+            "personId": "liu-ju"
+          },
+          {
+            "text": "江充",
+            "personId": "jiang-chong"
+          }
+        ]
+      }
     },
     {
       "id": "wei-qiao-mou-li",
@@ -176,7 +196,15 @@
           "part": "卷022",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李广利",
+            "personId": "li-guang-li"
+          }
+        ]
+      }
     },
     {
       "id": "yao-zhan-dong-shi",
@@ -229,6 +257,36 @@
       "work": "资治通鉴",
       "part": "卷022",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "汉武帝",
+      "personId": "liu-che"
+    },
+    {
+      "text": "公孙贺",
+      "personId": "gongsun-he"
+    },
+    {
+      "text": "戾太子刘据",
+      "personId": "liu-ju"
+    },
+    {
+      "text": "江充",
+      "personId": "jiang-chong"
+    },
+    {
+      "text": "李广利",
+      "personId": "li-guang-li"
+    },
+    {
+      "text": "昌邑王刘髆",
+      "personId": "liu-bo"
+    },
+    {
+      "text": "田千秋",
+      "personId": "che-qian-qiu"
     }
   ]
 }

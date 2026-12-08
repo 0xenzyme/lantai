@@ -174,7 +174,15 @@
           "part": "卷068·霍光金日磾传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "霍光",
+            "personId": "huo-guang"
+          }
+        ]
+      }
     },
     {
       "id": "chengxiang",
@@ -189,7 +197,15 @@
           "part": "卷066·公孙刘田王杨蔡陈郑传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "杨敞",
+            "personId": "yang-chang"
+          }
+        ]
+      }
     },
     {
       "id": "guang-yi-lun",
@@ -243,6 +259,20 @@
       "work": "汉书",
       "part": "卷081·匡张孔马传",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "霍光",
+      "personId": "huo-guang"
+    },
+    {
+      "text": "杨敞",
+      "personId": "yang-chang"
+    },
+    {
+      "text": "韦贤",
+      "personId": "wei-xian"
     }
   ]
 }

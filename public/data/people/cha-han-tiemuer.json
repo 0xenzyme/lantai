@@ -101,7 +101,15 @@
           "part": "察罕帖木儿传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘福通",
+            "personId": "liu-futong"
+          }
+        ]
+      }
     },
     {
       "id": "cha-han-yidu",
@@ -125,5 +133,30 @@
       "part": "察罕帖木儿传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "刘福通",
+      "personId": "liu-futong"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "潼关",
+        "kind": "place",
+        "id": "tongguan"
+      },
+      {
+        "text": "汴梁",
+        "kind": "place",
+        "id": "kaifeng"
+      },
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

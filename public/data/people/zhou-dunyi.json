@@ -151,7 +151,19 @@
           "part": "卷四百二十七·周敦颐传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "程颢",
+            "personId": "cheng-hao"
+          },
+          {
+            "text": "程颐",
+            "personId": "cheng-yi"
+          }
+        ]
+      }
     },
     {
       "id": "zhou-dunyi-taiji",
@@ -215,5 +227,24 @@
       "part": "卷四十五至卷六十九",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "程颢",
+      "personId": "cheng-hao"
+    },
+    {
+      "text": "程颐",
+      "personId": "cheng-yi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "南昌",
+        "kind": "place",
+        "id": "nanchang"
+      }
+    ]
+  }
 }

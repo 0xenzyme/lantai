@@ -151,7 +151,16 @@
           "part": "卷一百一十八·列传第六十八·杨炎",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "租庸调",
+            "kind": "concept",
+            "id": "zuyongdiao-liangshui"
+          }
+        ]
+      }
     },
     {
       "id": "baochou-yazhi",
@@ -166,7 +175,15 @@
           "part": "卷二百二十七",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "卢杞",
+            "personId": "lu-qi"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -185,5 +202,34 @@
       "part": "卷二百二十三至二百二十七",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "常衮",
+      "personId": "chang-gun"
+    },
+    {
+      "text": "卢杞",
+      "personId": "lu-qi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "安史之乱",
+        "kind": "event",
+        "id": "anshi-zhiluan"
+      },
+      {
+        "text": "均田制",
+        "kind": "concept",
+        "id": "juntian-zhi"
+      },
+      {
+        "text": "租庸调",
+        "kind": "concept",
+        "id": "zuyongdiao-liangshui"
+      }
+    ]
+  }
 }

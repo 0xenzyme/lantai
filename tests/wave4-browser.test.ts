@@ -171,11 +171,11 @@ test('Wave 4 作品、制度与问题导读切片端到端浏览器回归', { ti
     const initialConceptCards = await page.locator('.lt-concept-card').count();
     assert.equal(initialConceptCards, conceptsData.concepts.length);
 
-    const economyChip = page.locator('nav[aria-label="制度类别"] a', { hasText: '经济赋役' });
+    const economyChip = page.locator('[role="group"][aria-label="制度类别"] a', { hasText: '经济赋役' });
     await economyChip.click();
     await page.waitForURL((url) => url.pathname === '/concepts' && url.searchParams.get('category') === 'economy');
     await ready(page, '.lt-concepts-directory-page');
-    assert.equal(await economyChip.getAttribute('aria-current'), 'page');
+    assert.equal(await economyChip.getAttribute('aria-current'), 'true');
     const economyCards = await page.locator('.lt-concept-card').count();
     assert.ok(economyCards > 0 && economyCards < initialConceptCards);
     assert.ok((await page.locator('.lt-concept-card a[href="/concepts/qingmiao-yifa"]').count()) >= 1);

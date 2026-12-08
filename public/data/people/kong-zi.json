@@ -374,7 +374,15 @@
           "part": "憲問第十四",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "鲁哀公",
+            "personId": "lu-aigong"
+          }
+        ]
+      }
     },
     {
       "id": "xishou-jianlin",
@@ -402,7 +410,15 @@
           "part": "孔子世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "鲁哀公",
+            "personId": "lu-aigong"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -426,5 +442,48 @@
       "part": "藝文志",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "孟懿子",
+      "personId": "mengsun-heji"
+    },
+    {
+      "text": "鲁定公",
+      "personId": "lu-dinggong"
+    },
+    {
+      "text": "齐景公",
+      "personId": "qi-chunqiu-jinggong"
+    },
+    {
+      "text": "季桓子",
+      "personId": "ji-sun-si"
+    },
+    {
+      "text": "子路",
+      "personId": "zi-lu"
+    },
+    {
+      "text": "季康子",
+      "personId": "ji-kang-zi"
+    },
+    {
+      "text": "鲁哀公",
+      "personId": "lu-aigong"
+    },
+    {
+      "text": "子贡",
+      "personId": "zi-gong"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "西狩获麟",
+        "kind": "event",
+        "id": "xishou-huolin"
+      }
+    ]
+  }
 }

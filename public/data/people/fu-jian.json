@@ -308,7 +308,15 @@
           "part": "卷113·载记第十三 苻坚上",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "张天锡",
+            "personId": "zhang-tianxi"
+          }
+        ]
+      }
     },
     {
       "id": "feishui-zhizhan",
@@ -327,7 +335,28 @@
           "part": "卷105·晋纪二十七",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "苻融",
+            "personId": "fu-rong"
+          },
+          {
+            "text": "谢玄",
+            "personId": "xie-xuan"
+          },
+          {
+            "text": "谢琰",
+            "personId": "xie-yan"
+          },
+          {
+            "text": "寿春",
+            "kind": "place",
+            "id": "shouchun"
+          }
+        ]
+      }
     },
     {
       "id": "wangmeng-zuozheng",
@@ -347,7 +376,20 @@
           "part": "卷114·载记第十四 苻坚下",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王猛",
+            "personId": "wang-meng"
+          },
+          {
+            "text": "前秦统一北方",
+            "kind": "event",
+            "id": "qianqin-tongyi-beifang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -380,6 +422,36 @@
       "work": "资治通鉴",
       "part": "卷106·晋纪二十八",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "王猛",
+      "personId": "wang-meng"
+    },
+    {
+      "text": "苻生",
+      "personId": "fu-sheng"
+    },
+    {
+      "text": "邓羌",
+      "personId": "deng-qiang"
+    },
+    {
+      "text": "张天锡",
+      "personId": "zhang-tianxi"
+    },
+    {
+      "text": "苻融",
+      "personId": "fu-rong"
+    },
+    {
+      "text": "道安",
+      "personId": "dao-an"
+    },
+    {
+      "text": "慕容垂",
+      "personId": "murong-chui"
     }
   ]
 }

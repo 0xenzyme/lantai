@@ -85,7 +85,16 @@
           "part": "卷254·唐纪七十",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "潼关",
+            "kind": "place",
+            "id": "tongguan"
+          }
+        ]
+      }
     },
     {
       "id": "jianzhen-weiwang",
@@ -100,7 +109,15 @@
           "part": "卷82·诸帝公主（嗣襄王煴）",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "萧遘",
+            "personId": "xiao-gou"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -134,5 +151,35 @@
       "part": "卷256·唐纪七十二",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "萧遘",
+      "personId": "xiao-gou"
+    },
+    {
+      "text": "王重荣",
+      "personId": "wang-zhongrong"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "咸阳",
+        "kind": "place",
+        "id": "xianyang"
+      },
+      {
+        "text": "凤翔",
+        "kind": "place",
+        "id": "fengxiang",
+        "occurrence": 4
+      },
+      {
+        "text": "黄巢之乱",
+        "kind": "event",
+        "id": "huangchao-zhi-luan"
+      }
+    ]
+  }
 }

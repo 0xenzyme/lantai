@@ -1,4 +1,86 @@
 {
+  "proseLinks": {
+    "body": [
+      {
+        "text": "李渊",
+        "personId": "li-yuan"
+      },
+      {
+        "text": "李世民",
+        "personId": "li-shimin"
+      },
+      {
+        "text": "李隆基",
+        "personId": "li-long-ji"
+      },
+      {
+        "text": "李亨",
+        "personId": "li-heng"
+      },
+      {
+        "text": "宋高宗",
+        "personId": "zhao-gou"
+      },
+      {
+        "text": "玄武门之变",
+        "kind": "event",
+        "id": "xuanwu-zhibian"
+      },
+      {
+        "text": "灵武",
+        "kind": "place",
+        "id": "lingwu"
+      }
+    ],
+    "summary": [
+      {
+        "text": "唐玄宗",
+        "personId": "li-long-ji"
+      }
+    ],
+    "member:li-yuan": [
+      {
+        "text": "玄武门之变",
+        "kind": "event",
+        "id": "xuanwu-zhibian"
+      }
+    ],
+    "member:li-long-ji": [
+      {
+        "text": "灵武",
+        "kind": "place",
+        "id": "lingwu"
+      }
+    ],
+    "member:li-shimin": [
+      {
+        "text": "唐太宗",
+        "personId": "li-shimin"
+      },
+      {
+        "text": "玄武门之变",
+        "kind": "event",
+        "id": "xuanwu-zhibian"
+      }
+    ],
+    "member:li-heng": [
+      {
+        "text": "唐肃宗",
+        "personId": "li-heng"
+      },
+      {
+        "text": "灵武",
+        "kind": "place",
+        "id": "lingwu"
+      }
+    ],
+    "member:zhao-shen": [
+      {
+        "text": "宋孝宗",
+        "personId": "zhao-shen"
+      }
+    ]
+  },
   "id": "taishanghuang",
   "status": "published",
   "name": "太上皇",
@@ -137,7 +219,68 @@
         "taiyuan",
         "changan"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "李建成",
+          "personId": "li-jian-cheng"
+        },
+        {
+          "text": "李世民",
+          "personId": "li-shimin"
+        },
+        {
+          "text": "李孝恭",
+          "personId": "li-xiaogong"
+        },
+        {
+          "text": "窦建德",
+          "personId": "dou-jian-de"
+        },
+        {
+          "text": "王世充",
+          "personId": "wang-shichong"
+        },
+        {
+          "text": "李元吉",
+          "personId": "li-yuan-ji"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "晋阳",
+            "kind": "place",
+            "id": "taiyuan"
+          },
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan",
+            "occurrence": 1
+          },
+          {
+            "text": "均田制",
+            "kind": "concept",
+            "id": "juntian-zhi"
+          },
+          {
+            "text": "租庸调",
+            "kind": "concept",
+            "id": "zuyongdiao-liangshui"
+          },
+          {
+            "text": "玄武门之变",
+            "kind": "event",
+            "id": "xuanwu-zhibian"
+          }
+        ]
+      },
+      "aliases": [
+        "李渊",
+        "李叔德",
+        "唐高祖"
+      ]
     },
     {
       "id": "li-long-ji",
@@ -167,7 +310,86 @@
         "changan",
         "chengdu"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "唐睿宗李旦",
+          "personId": "li-dan"
+        },
+        {
+          "text": "太平公主",
+          "personId": "tai-ping-gong-zhu"
+        },
+        {
+          "text": "刘幽求",
+          "personId": "liu-you-qiu"
+        },
+        {
+          "text": "姚崇",
+          "personId": "yao-chong"
+        },
+        {
+          "text": "宋璟",
+          "personId": "song-jing"
+        },
+        {
+          "text": "张说",
+          "personId": "zhang-shuo"
+        },
+        {
+          "text": "杨贵妃",
+          "personId": "yang-yu-huan"
+        },
+        {
+          "text": "李林甫",
+          "personId": "li-lin-fu"
+        },
+        {
+          "text": "杨国忠",
+          "personId": "yang-guo-zhong"
+        },
+        {
+          "text": "高仙芝",
+          "personId": "gao-xian-zhi"
+        },
+        {
+          "text": "哥舒翰",
+          "personId": "ge-shu-han"
+        },
+        {
+          "text": "安禄山",
+          "personId": "an-lu-shan"
+        },
+        {
+          "text": "李亨",
+          "personId": "li-heng"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "先天政变",
+            "kind": "event",
+            "id": "xiantian-zhibian"
+          },
+          {
+            "text": "开元盛世",
+            "kind": "event",
+            "id": "kaiyuan-shengshi"
+          },
+          {
+            "text": "潼关",
+            "kind": "place",
+            "id": "tongguan",
+            "occurrence": 1
+          }
+        ]
+      },
+      "aliases": [
+        "李隆基",
+        "唐玄宗",
+        "唐明皇"
+      ]
     },
     {
       "id": "zhao-gou",
@@ -205,7 +427,120 @@
         "hangzhou",
         "nanjing"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "宋徽宗",
+          "personId": "zhao-ji"
+        },
+        {
+          "text": "李纲",
+          "personId": "li-gang"
+        },
+        {
+          "text": "黄潜善",
+          "personId": "huang-qianshan"
+        },
+        {
+          "text": "完颜宗弼",
+          "personId": "wanyan-zongbi"
+        },
+        {
+          "text": "韩世忠",
+          "personId": "han-shizhong"
+        },
+        {
+          "text": "张浚",
+          "personId": "zhang-jun"
+        },
+        {
+          "text": "吕颐浩",
+          "personId": "lv-yihao"
+        },
+        {
+          "text": "岳飞",
+          "personId": "yue-fei"
+        },
+        {
+          "text": "刘锜",
+          "personId": "liu-qi-1098"
+        },
+        {
+          "text": "吴玠",
+          "personId": "wu-jie"
+        },
+        {
+          "text": "秦桧",
+          "personId": "qin-hui"
+        },
+        {
+          "text": "张俊",
+          "personId": "zhang-jun-1086"
+        },
+        {
+          "text": "完颜亮",
+          "personId": "wanyan-liang"
+        },
+        {
+          "text": "虞允文",
+          "personId": "yu-yunwen"
+        },
+        {
+          "text": "赵昚",
+          "personId": "zhao-shen"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "汴京",
+            "kind": "place",
+            "id": "kaifeng"
+          },
+          {
+            "text": "商丘",
+            "kind": "place",
+            "id": "shangqiu"
+          },
+          {
+            "text": "扬州",
+            "kind": "place",
+            "id": "yangzhou"
+          },
+          {
+            "text": "镇江",
+            "kind": "place",
+            "id": "zhenjiang"
+          },
+          {
+            "text": "临安",
+            "kind": "place",
+            "id": "hangzhou"
+          },
+          {
+            "text": "定都临安",
+            "kind": "event",
+            "id": "linan-dingdu"
+          },
+          {
+            "text": "襄阳",
+            "kind": "place",
+            "id": "xiangyang"
+          },
+          {
+            "text": "绍兴和议",
+            "kind": "event",
+            "id": "shaoxing-heyi",
+            "occurrence": 1
+          }
+        ]
+      },
+      "aliases": [
+        "赵构",
+        "宋高宗",
+        "康王赵构",
+        "德寿太上皇"
+      ]
     },
     {
       "id": "qian-long",
@@ -238,7 +573,38 @@
         "nanjing",
         "zhenjiang"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "阿桂",
+          "personId": "a-gui"
+        },
+        {
+          "text": "明瑞",
+          "personId": "ming-rui"
+        },
+        {
+          "text": "傅恒",
+          "personId": "fu-heng"
+        },
+        {
+          "text": "刘统勋",
+          "personId": "liu-tongxun"
+        },
+        {
+          "text": "于敏中",
+          "personId": "yu-minzhong"
+        },
+        {
+          "text": "和珅",
+          "personId": "he-shen"
+        }
+      ],
+      "aliases": [
+        "弘历",
+        "清高宗",
+        "乾隆"
+      ]
     }
   ],
   "relatedPeopleRecords": [
@@ -271,7 +637,113 @@
         "luoyang",
         "xingyang"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "唐高祖李渊",
+          "personId": "li-yuan"
+        },
+        {
+          "text": "窦建德",
+          "personId": "dou-jian-de"
+        },
+        {
+          "text": "王世充",
+          "personId": "wang-shichong"
+        },
+        {
+          "text": "李建成",
+          "personId": "li-jian-cheng"
+        },
+        {
+          "text": "李元吉",
+          "personId": "li-yuan-ji"
+        },
+        {
+          "text": "长孙无忌",
+          "personId": "zhangsun-wu-ji"
+        },
+        {
+          "text": "尉迟敬德",
+          "personId": "yu-chi-gong"
+        },
+        {
+          "text": "房玄龄",
+          "personId": "fang-xuan-ling"
+        },
+        {
+          "text": "杜如晦",
+          "personId": "du-ru-hui"
+        },
+        {
+          "text": "颉利可汗",
+          "personId": "jie-li"
+        },
+        {
+          "text": "李靖",
+          "personId": "li-jing"
+        },
+        {
+          "text": "文成公主",
+          "personId": "wen-cheng-gongzhu"
+        },
+        {
+          "text": "松赞干布",
+          "personId": "songzan-ganbu"
+        },
+        {
+          "text": "李承乾",
+          "personId": "li-cheng-qian"
+        },
+        {
+          "text": "李泰",
+          "personId": "li-tai"
+        },
+        {
+          "text": "李治",
+          "personId": "li-zhi"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "晋阳起兵",
+            "kind": "event",
+            "id": "jinyang-qibing"
+          },
+          {
+            "text": "唐朝建立",
+            "kind": "event",
+            "id": "tang-jian-guo"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          },
+          {
+            "text": "玄武门之变",
+            "kind": "event",
+            "id": "xuanwu-zhibian"
+          },
+          {
+            "text": "贞观之治",
+            "kind": "event",
+            "id": "zhenguan-zhizhi"
+          },
+          {
+            "text": "租庸调",
+            "kind": "concept",
+            "id": "zuyongdiao-liangshui"
+          }
+        ]
+      },
+      "aliases": [
+        "李世民",
+        "唐太宗",
+        "秦王",
+        "天可汗"
+      ]
     },
     {
       "id": "li-heng",
@@ -299,7 +771,45 @@
         "lingwu",
         "fengxiang"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "杜鸿渐",
+          "personId": "du-hong-jian"
+        },
+        {
+          "text": "房琯",
+          "personId": "fang-guan"
+        },
+        {
+          "text": "史思明",
+          "personId": "shi-si-ming"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "潼关",
+            "kind": "place",
+            "id": "tongguan"
+          },
+          {
+            "text": "灵武",
+            "kind": "place",
+            "id": "lingwu"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      },
+      "aliases": [
+        "李亨",
+        "李嗣升",
+        "唐肃宗"
+      ]
     },
     {
       "id": "zhao-shen",
@@ -330,7 +840,71 @@
       "activePlaces": [
         "hangzhou"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "宋高宗",
+          "personId": "zhao-gou"
+        },
+        {
+          "text": "岳飞",
+          "personId": "yue-fei"
+        },
+        {
+          "text": "张浚",
+          "personId": "zhang-jun"
+        },
+        {
+          "text": "李显忠",
+          "personId": "li-xianzhong"
+        },
+        {
+          "text": "纥石烈志宁",
+          "personId": "heshilie-zhining"
+        },
+        {
+          "text": "虞允文",
+          "personId": "yu-yunwen"
+        },
+        {
+          "text": "周必大",
+          "personId": "zhou-bida"
+        },
+        {
+          "text": "赵惇",
+          "personId": "zhao-dun"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "靖康之难",
+            "kind": "event",
+            "id": "jingkang-zhibian"
+          },
+          {
+            "text": "采石之战",
+            "kind": "event",
+            "id": "caishi-zhizhan"
+          },
+          {
+            "text": "隆兴北伐",
+            "kind": "event",
+            "id": "longxing-beifa"
+          },
+          {
+            "text": "金朝",
+            "kind": "era",
+            "id": "jin-chao"
+          }
+        ]
+      },
+      "aliases": [
+        "赵伯琮",
+        "赵玮",
+        "宋孝宗",
+        "秀王之子"
+      ]
     },
     {
       "id": "jia-qing",
@@ -356,7 +930,39 @@
       "activePlaces": [
         "beijing"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "杨遇春",
+          "personId": "yang-yu-chun"
+        },
+        {
+          "text": "旻宁",
+          "personId": "dao-guang"
+        },
+        {
+          "text": "林清",
+          "personId": "lin-qing"
+        },
+        {
+          "text": "蔡牵",
+          "personId": "cai-qian"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "军机处",
+            "kind": "concept",
+            "id": "junjichu-zouzhe"
+          }
+        ]
+      },
+      "aliases": [
+        "颙琰",
+        "清仁宗",
+        "嘉庆"
+      ]
     }
   ],
   "resolvedRelations": [
@@ -485,7 +1091,52 @@
           "part": "卷二百一十七至二百二十三",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "安禄山",
+            "personId": "an-lu-shan"
+          },
+          {
+            "text": "哥舒翰",
+            "personId": "ge-shu-han"
+          },
+          {
+            "text": "张巡",
+            "personId": "zhang-xun"
+          },
+          {
+            "text": "史思明",
+            "personId": "shi-si-ming"
+          },
+          {
+            "text": "潼关",
+            "kind": "place",
+            "id": "tongguan"
+          },
+          {
+            "text": "灵武",
+            "kind": "place",
+            "id": "lingwu"
+          },
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          },
+          {
+            "text": "唐朝",
+            "kind": "era",
+            "id": "tang"
+          }
+        ]
+      }
     },
     {
       "id": "mawei-zhibian",
@@ -530,7 +1181,29 @@
           "part": "卷二百一十八",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "杨国忠",
+            "personId": "yang-guo-zhong"
+          },
+          {
+            "text": "杨贵妃",
+            "personId": "yang-yu-huan"
+          }
+        ],
+        "result": [
+          {
+            "text": "杨国忠",
+            "personId": "yang-guo-zhong"
+          },
+          {
+            "text": "杨贵妃",
+            "personId": "yang-yu-huan"
+          }
+        ]
+      }
     },
     {
       "id": "xuanwu-zhibian",
@@ -581,7 +1254,41 @@
           "part": "唐纪七",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "李世民",
+            "personId": "li-shimin"
+          },
+          {
+            "text": "李建成",
+            "personId": "li-jian-cheng"
+          },
+          {
+            "text": "李元吉",
+            "personId": "li-yuan-ji"
+          },
+          {
+            "text": "李渊",
+            "personId": "li-yuan"
+          }
+        ],
+        "result": [
+          {
+            "text": "李建成",
+            "personId": "li-jian-cheng"
+          },
+          {
+            "text": "李元吉",
+            "personId": "li-yuan-ji"
+          },
+          {
+            "text": "李世民",
+            "personId": "li-shimin"
+          }
+        ]
+      }
     }
   ]
 }

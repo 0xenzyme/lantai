@@ -103,7 +103,16 @@
           "part": "卷224上·叛臣上",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "灵武",
+            "kind": "place",
+            "id": "lingwu"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -112,5 +121,24 @@
       "part": "卷224上·叛臣上",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "郭子仪",
+      "personId": "guo-zi-yi"
+    },
+    {
+      "text": "裴遵庆",
+      "personId": "pei-zun-qing"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "灵武",
+        "kind": "place",
+        "id": "lingwu"
+      }
+    ]
+  }
 }

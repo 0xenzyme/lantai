@@ -116,7 +116,16 @@
           "part": "皇后纪·献帝伏皇后",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          }
+        ]
+      }
     },
     {
       "id": "xingping-li-huanghou",
@@ -156,7 +165,15 @@
           "part": "卷61",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "董承",
+            "personId": "dong-cheng"
+          }
+        ]
+      }
     },
     {
       "id": "mishu-yufu-tucao",
@@ -182,7 +199,23 @@
           "part": "卷67",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "董承",
+            "personId": "dong-cheng"
+          },
+          {
+            "text": "董贵人",
+            "personId": "dong-guiren"
+          },
+          {
+            "text": "曹操",
+            "personId": "cao-cao"
+          }
+        ]
+      }
     },
     {
       "id": "shijiu-nian-youbeng",
@@ -236,5 +269,28 @@
       "part": "卷67",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "董承",
+      "personId": "dong-cheng"
+    },
+    {
+      "text": "曹操",
+      "personId": "cao-cao"
+    },
+    {
+      "text": "董贵人",
+      "personId": "dong-guiren"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      }
+    ]
+  }
 }

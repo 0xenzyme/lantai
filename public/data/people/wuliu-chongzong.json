@@ -103,7 +103,15 @@
           "part": "卷030·艺文志",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "京房",
+            "personId": "jing-fang"
+          }
+        ]
+      }
     }
   ],
   "experiences": [
@@ -207,7 +215,16 @@
           "part": "卷088·儒林传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "扬州",
+            "kind": "place",
+            "id": "yangzhou"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -231,5 +248,33 @@
       "part": "卷030·艺文志",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "梁丘贺",
+      "personId": "liangqiu-he"
+    },
+    {
+      "text": "京房",
+      "personId": "jing-fang"
+    },
+    {
+      "text": "梁丘临",
+      "personId": "liangqiu-lin"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "西汉",
+        "kind": "era",
+        "id": "western-han"
+      },
+      {
+        "text": "扬州",
+        "kind": "place",
+        "id": "yangzhou"
+      }
+    ]
+  }
 }

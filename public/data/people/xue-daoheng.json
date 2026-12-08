@@ -195,7 +195,15 @@
           "part": "卷57·列传第二十二 薛道衡",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "高颎",
+            "personId": "gao-jiong"
+          }
+        ]
+      }
     },
     {
       "id": "dangwei-peifanglingbiao",
@@ -208,7 +216,20 @@
           "part": "卷57·列传第二十二 薛道衡",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "苏威",
+            "personId": "su-wei"
+          },
+          {
+            "text": "江陵",
+            "kind": "place",
+            "id": "jiangling"
+          }
+        ]
+      }
     },
     {
       "id": "renshou-xiangzhouzongguan",
@@ -232,7 +253,15 @@
           "part": "卷181·隋纪五",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "杨素",
+            "personId": "yang-su"
+          }
+        ]
+      }
     },
     {
       "id": "daye-wunian-sixing",
@@ -251,7 +280,15 @@
           "part": "卷181·隋纪五",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "裴蕴",
+            "personId": "pei-yun"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -285,5 +322,37 @@
       "part": "卷182·隋纪六",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "高颎",
+      "personId": "gao-jiong"
+    },
+    {
+      "text": "苏威",
+      "personId": "su-wei"
+    },
+    {
+      "text": "杨素",
+      "personId": "yang-su"
+    },
+    {
+      "text": "裴蕴",
+      "personId": "pei-yun"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "扬州",
+        "kind": "place",
+        "id": "yangzhou"
+      },
+      {
+        "text": "江陵",
+        "kind": "place",
+        "id": "jiangling"
+      }
+    ]
+  }
 }

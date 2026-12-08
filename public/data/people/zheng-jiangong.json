@@ -86,7 +86,15 @@
           "part": "襄公十年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "子驷",
+            "personId": "zheng-zi-si"
+          }
+        ]
+      }
     },
     {
       "id": "visits-jin-for-wei-ruler",
@@ -112,7 +120,16 @@
           "part": "鄭世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "夏朝",
+            "kind": "era",
+            "id": "xia"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -130,6 +147,16 @@
       "work": "史記",
       "part": "鄭世家",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "子驷",
+      "personId": "zheng-zi-si"
+    },
+    {
+      "text": "子孔",
+      "personId": "zi-kong"
     }
   ]
 }

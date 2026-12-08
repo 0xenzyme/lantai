@@ -165,5 +165,39 @@
       "part": "卷58·柴绍传附平阳公主",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "李渊",
+      "personId": "li-yuan"
+    },
+    {
+      "text": "李世民",
+      "personId": "li-shimin"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "隋朝",
+        "kind": "era",
+        "id": "sui"
+      },
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      },
+      {
+        "text": "晋阳",
+        "kind": "place",
+        "id": "taiyuan"
+      },
+      {
+        "text": "凌烟阁二十四功臣",
+        "kind": "collection",
+        "id": "lingyange-ershisi-gongchen"
+      }
+    ]
+  }
 }

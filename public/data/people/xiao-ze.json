@@ -216,5 +216,37 @@
       "part": "武帝纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "齐高帝",
+      "personId": "xiao-daocheng"
+    },
+    {
+      "text": "萧昭业",
+      "personId": "xiao-zhaoye"
+    },
+    {
+      "text": "萧鸾",
+      "personId": "xiao-luan"
+    },
+    {
+      "text": "王晏",
+      "personId": "wang-yan-nanqi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "建康",
+        "kind": "place",
+        "id": "nanjing"
+      },
+      {
+        "text": "永明之治",
+        "kind": "event",
+        "id": "yongming-zhizhi"
+      }
+    ]
+  }
 }

@@ -239,7 +239,25 @@
           "note": "寶元元年十二月丙寅「鄜延路言趙元昊反」；寶元二年癸丑「趙元昊表請稱帝、改元」，壬午削官爵、除屬籍",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "李元昊",
+            "personId": "li-yuanhao"
+          },
+          {
+            "text": "西夏",
+            "kind": "era",
+            "id": "xixia"
+          },
+          {
+            "text": "宋夏战争",
+            "kind": "event",
+            "id": "qingli-songxia-zhanzheng"
+          }
+        ]
+      }
     },
     {
       "id": "qingli-songxia-zhanzheng",
@@ -357,7 +375,19 @@
           "part": "卷十一",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "范仲淹",
+            "personId": "fan-zhongyan"
+          },
+          {
+            "text": "富弼",
+            "personId": "fu-bi"
+          }
+        ]
+      }
     },
     {
       "id": "qingli-heyi",
@@ -411,7 +441,23 @@
           "part": "卷四百八十五",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "宋夏战争",
+            "kind": "event",
+            "id": "qingli-songxia-zhanzheng"
+          }
+        ],
+        "result": [
+          {
+            "text": "宋夏战争",
+            "kind": "event",
+            "id": "qingli-songxia-zhanzheng"
+          }
+        ]
+      }
     },
     {
       "id": "xining-bianfa",
@@ -476,7 +522,15 @@
           "part": "卷十七",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "王安石",
+            "personId": "wang-anshi"
+          }
+        ]
+      }
     },
     {
       "id": "yuanyou-genghua",
@@ -531,7 +585,15 @@
           "part": "卷三百三十六",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "司马光",
+            "personId": "sima-guang"
+          }
+        ]
+      }
     }
   ],
   "collections": [],

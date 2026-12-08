@@ -127,5 +127,44 @@
       "part": "卫王本纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "宋度宗",
+      "personId": "zhao-qi"
+    },
+    {
+      "text": "陆秀夫",
+      "personId": "lu-xiufu"
+    },
+    {
+      "text": "张世杰",
+      "personId": "zhang-shijie"
+    },
+    {
+      "text": "张弘范",
+      "personId": "zhang-hongfan"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "临安",
+        "kind": "place",
+        "id": "hangzhou",
+        "occurrence": 2
+      },
+      {
+        "text": "福州",
+        "kind": "place",
+        "id": "fuzhou",
+        "occurrence": 1
+      },
+      {
+        "text": "崖山",
+        "kind": "place",
+        "id": "yashan"
+      }
+    ]
+  }
 }

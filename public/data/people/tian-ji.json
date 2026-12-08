@@ -102,7 +102,15 @@
           "part": "孫子吳起列傳",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "孙膑",
+            "personId": "sun-bin"
+          }
+        ]
+      }
     },
     {
       "id": "tianji-guiling",
@@ -145,7 +153,16 @@
           "part": "田敬仲完世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "马陵",
+            "kind": "place",
+            "id": "maling"
+          }
+        ]
+      }
     },
     {
       "id": "tianji-exile",
@@ -163,7 +180,16 @@
           "part": "卷002",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "马陵",
+            "kind": "place",
+            "id": "maling"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -182,5 +208,33 @@
       "part": "卷002",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "孙膑",
+      "personId": "sun-bin"
+    },
+    {
+      "text": "田婴",
+      "personId": "tian-ying"
+    },
+    {
+      "text": "庞涓",
+      "personId": "pang-juan"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "马陵",
+        "kind": "place",
+        "id": "maling"
+      },
+      {
+        "text": "临淄",
+        "kind": "place",
+        "id": "linzi"
+      }
+    ]
+  }
 }

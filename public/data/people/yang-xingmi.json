@@ -128,7 +128,16 @@
           "part": "卷61·吴世家·杨行密·破孙儒",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "扬州",
+            "kind": "place",
+            "id": "yangzhou"
+          }
+        ]
+      }
     },
     {
       "id": "defends-qingkou",
@@ -171,5 +180,32 @@
       "part": "吴",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "徐温",
+      "personId": "xu-wen"
+    },
+    {
+      "text": "朱温",
+      "personId": "zhu-wen"
+    },
+    {
+      "text": "钱镠",
+      "personId": "qian-liu"
+    },
+    {
+      "text": "杨渥",
+      "personId": "yang-wo"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "扬州",
+        "kind": "place",
+        "id": "yangzhou"
+      }
+    ]
+  }
 }

@@ -267,7 +267,19 @@
           "part": "卷四十九·列传第十四·牛弘",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "许善心",
+            "personId": "xu-shanxin"
+          },
+          {
+            "text": "虞世基",
+            "personId": "yu-shi-ji"
+          }
+        ]
+      }
     },
     {
       "id": "bai-libu-shangshu",
@@ -300,7 +312,15 @@
           "part": "卷四十九·列传第十四·牛弘",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "杨素",
+            "personId": "yang-su"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -318,6 +338,20 @@
       "work": "隋书",
       "part": "卷一·高祖纪上",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "许善心",
+      "personId": "xu-shanxin"
+    },
+    {
+      "text": "虞世基",
+      "personId": "yu-shi-ji"
+    },
+    {
+      "text": "杨素",
+      "personId": "yang-su"
     }
   ]
 }

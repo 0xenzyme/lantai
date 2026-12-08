@@ -102,7 +102,23 @@
           "part": "卷088·儒林传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "施雠",
+            "personId": "shi-chou"
+          },
+          {
+            "text": "孟喜",
+            "personId": "meng-xi"
+          },
+          {
+            "text": "梁丘贺",
+            "personId": "liangqiu-he"
+          }
+        ]
+      }
     },
     {
       "id": "wei-boshi",
@@ -116,7 +132,19 @@
           "part": "卷088·儒林传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "孟喜",
+            "personId": "meng-xi"
+          },
+          {
+            "text": "梁丘贺",
+            "personId": "liangqiu-he"
+          }
+        ]
+      }
     },
     {
       "id": "shou-mengxi",
@@ -144,7 +172,15 @@
           "part": "卷088·儒林传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "梁丘贺",
+            "personId": "liangqiu-he"
+          }
+        ]
+      }
     },
     {
       "id": "zhongyan-duchuan",
@@ -158,7 +194,19 @@
           "part": "卷088·儒林传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "孟喜",
+            "personId": "meng-xi"
+          },
+          {
+            "text": "梁丘贺",
+            "personId": "liangqiu-he"
+          }
+        ]
+      }
     },
     {
       "id": "shou-san-jia",
@@ -172,7 +220,23 @@
           "part": "卷088·儒林传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "施雠",
+            "personId": "shi-chou"
+          },
+          {
+            "text": "孟喜",
+            "personId": "meng-xi"
+          },
+          {
+            "text": "梁丘贺",
+            "personId": "liangqiu-he"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -186,5 +250,37 @@
       "part": "孝成皇帝纪二",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "丁宽",
+      "personId": "ding-kuan"
+    },
+    {
+      "text": "施雠",
+      "personId": "shi-chou"
+    },
+    {
+      "text": "孟喜",
+      "personId": "meng-xi"
+    },
+    {
+      "text": "梁丘贺",
+      "personId": "liangqiu-he"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      },
+      {
+        "text": "西汉",
+        "kind": "era",
+        "id": "western-han"
+      }
+    ]
+  }
 }

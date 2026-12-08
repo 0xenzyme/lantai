@@ -109,7 +109,15 @@
           "part": "卷53·汉纪四十五",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "梁冀",
+            "personId": "liang-ji"
+          }
+        ]
+      }
     },
     {
       "id": "taihou-beng-enshuai",
@@ -135,7 +143,15 @@
           "part": "卷54·汉纪四十六",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "梁冀",
+            "personId": "liang-ji"
+          }
+        ]
+      }
     },
     {
       "id": "beng-zang-yiling",
@@ -161,7 +177,15 @@
           "part": "卷54·汉纪四十六",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "梁冀",
+            "personId": "liang-ji"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -185,5 +209,28 @@
       "part": "卷54·汉纪四十六",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "顺烈梁皇后",
+      "personId": "liang-na"
+    },
+    {
+      "text": "刘志",
+      "personId": "liu-zhi"
+    },
+    {
+      "text": "梁冀",
+      "personId": "liang-ji"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "东汉",
+        "kind": "era",
+        "id": "eastern-han"
+      }
+    ]
+  }
 }

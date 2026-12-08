@@ -107,7 +107,16 @@
           "part": "卷084·屈原贾生列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "长沙",
+            "kind": "place",
+            "id": "changsha"
+          }
+        ]
+      }
     },
     {
       "id": "guo-qin-lun",
@@ -151,7 +160,16 @@
           "part": "卷061·伯夷列傳索隱",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "长沙",
+            "kind": "place",
+            "id": "changsha"
+          }
+        ]
+      }
     }
   ],
   "experiences": [
@@ -245,5 +263,25 @@
       "part": "卷048·贾谊传",
       "kind": "classic"
     }
-  ]
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      },
+      {
+        "text": "长沙",
+        "kind": "place",
+        "id": "changsha",
+        "occurrence": 2
+      },
+      {
+        "text": "西汉",
+        "kind": "era",
+        "id": "western-han"
+      }
+    ]
+  }
 }

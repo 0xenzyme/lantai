@@ -576,7 +576,15 @@
           "part": "卷一·本纪第一·太祖一",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "周恭帝",
+            "personId": "chai-zongxun"
+          }
+        ]
+      }
     },
     {
       "id": "beijiu-shibingquan",
@@ -595,7 +603,23 @@
           "part": "卷二·本纪第二·太祖二",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "赵普",
+            "personId": "zhao-pu"
+          },
+          {
+            "text": "石守信",
+            "personId": "shi-shouxin"
+          },
+          {
+            "text": "高怀德",
+            "personId": "gao-huaide"
+          }
+        ]
+      }
     },
     {
       "id": "beisong-tongyi",
@@ -609,7 +633,28 @@
           "part": "卷二·本纪第二·太祖二",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "潘美",
+            "personId": "pan-mei"
+          },
+          {
+            "text": "曹彬",
+            "personId": "cao-bin"
+          },
+          {
+            "text": "李煜",
+            "personId": "li-yu-937"
+          },
+          {
+            "text": "灭南唐",
+            "kind": "event",
+            "id": "mie-nantang"
+          }
+        ]
+      }
     },
     {
       "id": "wansuidian-baobeng",
@@ -624,7 +669,16 @@
           "part": "卷十七",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -643,5 +697,79 @@
       "part": "卷一至卷二·太祖本纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "周世宗",
+      "personId": "chai-rong"
+    },
+    {
+      "text": "石守信",
+      "personId": "shi-shouxin"
+    },
+    {
+      "text": "柴宗训",
+      "personId": "chai-zongxun"
+    },
+    {
+      "text": "范质",
+      "personId": "fan-zhi"
+    },
+    {
+      "text": "李筠",
+      "personId": "li-yun"
+    },
+    {
+      "text": "李重进",
+      "personId": "li-chongjin"
+    },
+    {
+      "text": "赵普",
+      "personId": "zhao-pu"
+    },
+    {
+      "text": "高怀德",
+      "personId": "gao-huaide"
+    },
+    {
+      "text": "潘美",
+      "personId": "pan-mei"
+    },
+    {
+      "text": "曹彬",
+      "personId": "cao-bin"
+    },
+    {
+      "text": "李煜",
+      "personId": "li-yu-937"
+    },
+    {
+      "text": "赵光义",
+      "personId": "zhao-guangyi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      },
+      {
+        "text": "高平之战",
+        "kind": "event",
+        "id": "gaoping-zhizhan"
+      },
+      {
+        "text": "灭后蜀",
+        "kind": "event",
+        "id": "mie-houshu"
+      },
+      {
+        "text": "灭南唐",
+        "kind": "event",
+        "id": "mie-nantang"
+      }
+    ]
+  }
 }

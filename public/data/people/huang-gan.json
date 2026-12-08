@@ -146,7 +146,15 @@
           "part": "卷四百三十·黄干传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "朱熹",
+            "personId": "zhu-xi"
+          }
+        ]
+      }
     },
     {
       "id": "huang-gan-chuanyi",
@@ -161,7 +169,15 @@
           "part": "卷四百三十·黄干传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "朱熹",
+            "personId": "zhu-xi"
+          }
+        ]
+      }
     },
     {
       "id": "huang-gan-hanyang",
@@ -191,7 +207,16 @@
           "part": "卷四百三十·黄干传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "福州",
+            "kind": "place",
+            "id": "fuzhou"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -210,5 +235,24 @@
       "part": "卷一百四十三至卷一百六十二",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "朱熹",
+      "personId": "zhu-xi"
+    },
+    {
+      "text": "宋宁宗",
+      "personId": "zhao-kuo"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "福州",
+        "kind": "place",
+        "id": "fuzhou"
+      }
+    ]
+  }
 }

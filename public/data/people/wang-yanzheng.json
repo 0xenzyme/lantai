@@ -98,7 +98,16 @@
           "part": "卷092·闽三·天德帝本纪·天德三年建州陷落",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "金陵",
+            "kind": "place",
+            "id": "nanjing"
+          }
+        ]
+      }
     },
     {
       "id": "is-invested-prince-of-guangshan",
@@ -126,5 +135,20 @@
       "part": "卷092·闽三·天德帝本纪·建州",
       "kind": "classic"
     }
-  ]
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "福州",
+        "kind": "place",
+        "id": "fuzhou",
+        "occurrence": 2
+      },
+      {
+        "text": "金陵",
+        "kind": "place",
+        "id": "nanjing"
+      }
+    ]
+  }
 }

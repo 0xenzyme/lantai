@@ -63,7 +63,16 @@
           "part": "卷116·晉紀三十八·義熙十年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "建康",
+            "kind": "place",
+            "id": "nanjing"
+          }
+        ]
+      }
     },
     {
       "id": "wensi-jiangjin-415",
@@ -77,7 +86,16 @@
           "part": "卷117·晉紀三十九·義熙十一年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "江陵",
+            "kind": "place",
+            "id": "jiangling"
+          }
+        ]
+      }
     },
     {
       "id": "wensi-benqin-wei-415",
@@ -130,5 +148,29 @@
       "part": "卷124·宋紀六·元嘉十九年",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "司马休之",
+      "personId": "sima-xiuzhi"
+    },
+    {
+      "text": "司马尚之",
+      "personId": "sima-shangzhi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "建康",
+        "kind": "place",
+        "id": "nanjing"
+      },
+      {
+        "text": "江陵",
+        "kind": "place",
+        "id": "jiangling"
+      }
+    ]
+  }
 }

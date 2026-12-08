@@ -238,7 +238,15 @@
           "part": "常遇春传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "徐达",
+            "personId": "xu-da"
+          }
+        ]
+      }
     },
     {
       "id": "beifa-luoshui-ru-yuandu",
@@ -252,7 +260,15 @@
           "part": "太祖本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "徐达",
+            "personId": "xu-da"
+          }
+        ]
+      }
     },
     {
       "id": "ba-kaiping-zuliuhechuan-bingzu",
@@ -286,5 +302,40 @@
       "part": "太祖本纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "朱元璋",
+      "personId": "zhu-yuanzhang"
+    },
+    {
+      "text": "徐达",
+      "personId": "xu-da"
+    },
+    {
+      "text": "陈友谅",
+      "personId": "chen-youliang"
+    },
+    {
+      "text": "扩廓帖木儿",
+      "personId": "kuokuo-tiemuer-1375"
+    },
+    {
+      "text": "冯胜",
+      "personId": "feng-sheng"
+    },
+    {
+      "text": "李文忠",
+      "personId": "li-wenzhong"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "鄱阳湖",
+        "kind": "place",
+        "id": "poyanghu"
+      }
+    ]
+  }
 }

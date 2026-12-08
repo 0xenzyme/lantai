@@ -147,7 +147,15 @@
           "part": "卷二十四·职官志",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "孙资",
+            "personId": "sun-zi"
+          }
+        ]
+      }
     },
     {
       "id": "fangcheng-hou",
@@ -196,7 +204,19 @@
           "part": "卷七十四·魏纪六",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "司马宣王",
+            "personId": "sima-yi"
+          },
+          {
+            "text": "曹爽",
+            "personId": "cao-shuang"
+          }
+        ]
+      }
     },
     {
       "id": "xunwei-tejin",
@@ -220,7 +240,15 @@
           "part": "卷七十五·魏纪七",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "孙资",
+            "personId": "sun-zi"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -263,6 +291,20 @@
       "work": "晋书",
       "part": "卷二十四·职官志",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "孙资",
+      "personId": "sun-zi"
+    },
+    {
+      "text": "曹爽",
+      "personId": "cao-shuang"
+    },
+    {
+      "text": "司马宣王",
+      "personId": "sima-yi"
     }
   ]
 }

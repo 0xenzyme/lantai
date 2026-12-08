@@ -145,7 +145,16 @@
           "part": "卷100·苏峻传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "永嘉之乱",
+            "kind": "event",
+            "id": "yongjia-zhiluan"
+          }
+        ]
+      }
     },
     {
       "id": "wangdun-second-rebellion",
@@ -158,7 +167,15 @@
           "part": "卷100·苏峻传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "庾亮",
+            "personId": "yu-liang"
+          }
+        ]
+      }
     },
     {
       "id": "sujun-zhiluan",
@@ -191,5 +208,37 @@
       "part": "成帝纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "庾亮",
+      "personId": "yu-liang"
+    },
+    {
+      "text": "祖约",
+      "personId": "zu-yue"
+    },
+    {
+      "text": "温峤",
+      "personId": "wen-qiao"
+    },
+    {
+      "text": "陶侃",
+      "personId": "tao-kan"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "永嘉之乱",
+        "kind": "event",
+        "id": "yongjia-zhiluan"
+      },
+      {
+        "text": "武昌",
+        "kind": "place",
+        "id": "wuchang"
+      }
+    ]
+  }
 }

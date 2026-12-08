@@ -316,7 +316,15 @@
           "part": "卷006·帝纪第六·元帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王导",
+            "personId": "wang-dao"
+          }
+        ]
+      }
     },
     {
       "id": "yiguan-nandu",
@@ -330,7 +338,15 @@
           "part": "卷065·列传第三十五·王导传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王导",
+            "personId": "wang-dao"
+          }
+        ]
+      }
     },
     {
       "id": "zuti-beifa",
@@ -358,7 +374,16 @@
           "part": "卷006·帝纪第六·元帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "建康",
+            "kind": "place",
+            "id": "nanjing"
+          }
+        ]
+      }
     },
     {
       "id": "wangdun-zhiluan",
@@ -377,7 +402,15 @@
           "part": "卷098·列传第六十八·王敦传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王敦",
+            "personId": "wang-dun"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -386,5 +419,33 @@
       "part": "元帝纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "王导",
+      "personId": "wang-dao"
+    },
+    {
+      "text": "王敦",
+      "personId": "wang-dun"
+    },
+    {
+      "text": "杜弢",
+      "personId": "du-tao"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      },
+      {
+        "text": "建康",
+        "kind": "place",
+        "id": "nanjing"
+      }
+    ]
+  }
 }

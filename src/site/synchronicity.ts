@@ -26,6 +26,7 @@ export interface YearReignEntry extends ReignTitle {
 
 export interface YearLivingPerson {
   person: SearchRecord;
+  categories: string[];
   actualAge: number;
   suiAge: number;
   birthAccuracy: Accuracy;
@@ -364,8 +365,10 @@ export function buildYearSnapshot(year: number, library: SiteLibrary): YearSnaps
     const birthAccuracy = person.birthAccuracy ?? 'exact';
     const deathAccuracy = person.deathAccuracy ?? 'exact';
     const age = ageInYear(person.birth, year, birthAccuracy);
+    const categories = [...new Set(person.categories ?? (person.primary ? [person.primary] : []))];
     livingPeople.push({
       person,
+      categories,
       actualAge: age.actual,
       suiAge: age.sui,
       birthAccuracy,
@@ -373,8 +376,7 @@ export function buildYearSnapshot(year: number, library: SiteLibrary): YearSnaps
       ageAccuracy: age.accuracy,
       ageLabel: age.label,
     });
-    const catId = person.primary ?? person.categories?.[0];
-    if (catId) {
+    for (const catId of categories) {
       categoryCounts.set(catId, (categoryCounts.get(catId) ?? 0) + 1);
     }
   }

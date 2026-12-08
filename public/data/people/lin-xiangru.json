@@ -120,7 +120,15 @@
           "part": "卷004",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "廉颇",
+            "personId": "lian-po"
+          }
+        ]
+      }
     },
     {
       "id": "lin-mianchi",
@@ -139,7 +147,15 @@
           "part": "卷004",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "廉颇",
+            "personId": "lian-po"
+          }
+        ]
+      }
     },
     {
       "id": "lin-pingyi",
@@ -158,7 +174,15 @@
           "part": "卷005",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "赵惠文王",
+            "personId": "zhao-he"
+          }
+        ]
+      }
     },
     {
       "id": "lin-changping",
@@ -196,5 +220,32 @@
       "part": "卷005",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "赵惠文王",
+      "personId": "zhao-he"
+    },
+    {
+      "text": "秦昭王",
+      "personId": "ying-ji"
+    },
+    {
+      "text": "廉颇",
+      "personId": "lian-po"
+    },
+    {
+      "text": "赵奢",
+      "personId": "zhao-she"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "长平之战",
+        "kind": "event",
+        "id": "changping-zhizhan"
+      }
+    ]
+  }
 }

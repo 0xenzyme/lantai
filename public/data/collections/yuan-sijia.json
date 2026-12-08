@@ -1,4 +1,108 @@
 {
+  "proseLinks": {
+    "body": [
+      {
+        "text": "倪瓒",
+        "personId": "ni-zan"
+      },
+      {
+        "text": "王蒙",
+        "personId": "wang-meng-1385"
+      },
+      {
+        "text": "赵孟頫",
+        "personId": "zhao-mengfu"
+      },
+      {
+        "text": "黄公望",
+        "personId": "huang-gongwang"
+      },
+      {
+        "text": "吴镇",
+        "personId": "wu-zhen"
+      }
+    ],
+    "summary": [
+      {
+        "text": "黄公望",
+        "personId": "huang-gongwang"
+      },
+      {
+        "text": "吴镇",
+        "personId": "wu-zhen"
+      },
+      {
+        "text": "倪瓒",
+        "personId": "ni-zan"
+      },
+      {
+        "text": "王蒙",
+        "personId": "wang-meng-1385"
+      }
+    ],
+    "listBasis": [
+      {
+        "text": "黄公望",
+        "personId": "huang-gongwang"
+      },
+      {
+        "text": "吴镇",
+        "personId": "wu-zhen"
+      },
+      {
+        "text": "倪瓒",
+        "personId": "ni-zan"
+      },
+      {
+        "text": "王蒙",
+        "personId": "wang-meng-1385"
+      },
+      {
+        "text": "赵孟頫",
+        "personId": "zhao-mengfu"
+      }
+    ],
+    "member:wang-meng-1385": [
+      {
+        "text": "赵孟頫",
+        "personId": "zhao-mengfu"
+      }
+    ],
+    "member:zhao-mengfu": [
+      {
+        "text": "王蒙",
+        "personId": "wang-meng-1385"
+      }
+    ],
+    "history:0": [
+      {
+        "text": "黄公望",
+        "personId": "huang-gongwang"
+      },
+      {
+        "text": "吴镇",
+        "personId": "wu-zhen"
+      },
+      {
+        "text": "倪瓒",
+        "personId": "ni-zan"
+      },
+      {
+        "text": "王蒙",
+        "personId": "wang-meng-1385"
+      }
+    ],
+    "alternate:0": [
+      {
+        "text": "赵孟頫",
+        "personId": "zhao-mengfu"
+      },
+      {
+        "text": "倪瓒",
+        "personId": "ni-zan"
+      }
+    ]
+  },
   "id": "yuan-sijia",
   "status": "published",
   "name": "元四家",
@@ -177,7 +281,30 @@
         "yuan"
       ],
       "gender": "male",
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "吴镇",
+          "personId": "wu-zhen"
+        },
+        {
+          "text": "倪瓒",
+          "personId": "ni-zan"
+        },
+        {
+          "text": "王蒙",
+          "personId": "wang-meng-1385"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "元四家",
+            "kind": "collection",
+            "id": "yuan-sijia"
+          }
+        ]
+      }
     },
     {
       "id": "wu-zhen",
@@ -202,7 +329,26 @@
         "yuan"
       ],
       "gender": "male",
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "黄公望",
+          "personId": "huang-gongwang"
+        },
+        {
+          "text": "倪瓒",
+          "personId": "ni-zan"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "元四家",
+            "kind": "collection",
+            "id": "yuan-sijia"
+          }
+        ]
+      }
     },
     {
       "id": "ni-zan",
@@ -219,7 +365,17 @@
         "yuan"
       ],
       "gender": "male",
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "张士诚",
+          "personId": "zhang-shicheng"
+        },
+        {
+          "text": "杨维桢",
+          "personId": "yang-weizhen"
+        }
+      ]
     },
     {
       "id": "wang-meng-1385",
@@ -235,7 +391,30 @@
         "yuan"
       ],
       "gender": "male",
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "赵孟頫",
+          "personId": "zhao-mengfu"
+        },
+        {
+          "text": "倪瓒",
+          "personId": "ni-zan"
+        },
+        {
+          "text": "黄公望",
+          "personId": "huang-gongwang"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "元四家",
+            "kind": "collection",
+            "id": "yuan-sijia"
+          }
+        ]
+      }
     }
   ],
   "relatedPeopleRecords": [
@@ -266,7 +445,26 @@
       "activePlaces": [
         "jinan"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "程钜夫",
+          "personId": "cheng-jufu"
+        },
+        {
+          "text": "杨载",
+          "personId": "yang-zai"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "济南",
+            "kind": "place",
+            "id": "jinan"
+          }
+        ]
+      }
     }
   ],
   "resolvedRelations": [
@@ -390,7 +588,27 @@
           "note": "五月刘福通以红巾陷颍州",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "刘福通",
+            "personId": "liu-futong"
+          },
+          {
+            "text": "韩山童",
+            "personId": "han-shantong"
+          },
+          {
+            "text": "韩林儿",
+            "personId": "han-liner"
+          },
+          {
+            "text": "徐寿辉",
+            "personId": "xu-shouhui"
+          }
+        ]
+      }
     },
     {
       "id": "hongwu-chengdi",
@@ -440,7 +658,15 @@
           "note": "至正二十八年正月乙亥即皇帝位，定国号曰明，建元洪武",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "朱元璋",
+            "personId": "zhu-yuanzhang"
+          }
+        ]
+      }
     }
   ]
 }

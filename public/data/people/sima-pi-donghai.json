@@ -69,7 +69,15 @@
           "part": "卷059·东海王越传附世子毗",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "石勒",
+            "personId": "shi-le"
+          }
+        ]
+      }
     },
     {
       "id": "yongjia-5-weicang",
@@ -89,7 +97,16 @@
           "part": "卷005·怀帝纪·永嘉五年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -102,6 +119,16 @@
       "work": "晋书",
       "part": "卷005·怀帝纪·永嘉五年",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "东海王",
+      "personId": "sima-yue-donghai"
+    },
+    {
+      "text": "石勒",
+      "personId": "shi-le"
     }
   ]
 }

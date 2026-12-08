@@ -83,7 +83,16 @@
           "part": "卷086·晋纪八·永兴二年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "荥阳",
+            "kind": "place",
+            "id": "xingyang"
+          }
+        ]
+      }
     },
     {
       "id": "po-liu-qiao",
@@ -103,7 +112,16 @@
           "part": "卷086·晋纪八·永兴二年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "荥阳",
+            "kind": "place",
+            "id": "xingyang"
+          }
+        ]
+      }
     },
     {
       "id": "guangxi-1-huantianzi",
@@ -123,7 +141,15 @@
           "part": "卷086·晋纪八·光熙元年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "河间王颙",
+            "personId": "sima-yong"
+          }
+        ]
+      }
     },
     {
       "id": "guangxi-1-baos-hong",
@@ -143,7 +169,16 @@
           "part": "卷086·晋纪八·光熙元年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -157,5 +192,38 @@
       "part": "卷101·刘元海载记",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "河间王司马颙",
+      "personId": "sima-yong"
+    },
+    {
+      "text": "司马模",
+      "personId": "sima-mo"
+    },
+    {
+      "text": "东海王司马越",
+      "personId": "sima-yue-donghai"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      },
+      {
+        "text": "荥阳",
+        "kind": "place",
+        "id": "xingyang"
+      },
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      }
+    ]
+  }
 }

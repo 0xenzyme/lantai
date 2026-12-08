@@ -174,7 +174,20 @@
           "part": "魏书·徐胡二王传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王基",
+            "personId": "wang-ji"
+          },
+          {
+            "text": "江陵",
+            "kind": "place",
+            "id": "jiangling"
+          }
+        ]
+      }
     },
     {
       "id": "huainan-yi",
@@ -188,7 +201,16 @@
           "part": "魏书·徐胡二王传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "江陵",
+            "kind": "place",
+            "id": "jiangling"
+          }
+        ]
+      }
     },
     {
       "id": "sikong-mu",
@@ -222,5 +244,43 @@
       "part": "魏书·高贵乡公纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "王凌",
+      "personId": "wang-ling"
+    },
+    {
+      "text": "司马宣王",
+      "personId": "sima-yi"
+    },
+    {
+      "text": "王基",
+      "personId": "wang-ji"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "晋阳",
+        "kind": "place",
+        "id": "taiyuan"
+      },
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      },
+      {
+        "text": "江陵",
+        "kind": "place",
+        "id": "jiangling"
+      },
+      {
+        "text": "西晋",
+        "kind": "era",
+        "id": "western-jin"
+      }
+    ]
+  }
 }

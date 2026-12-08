@@ -71,7 +71,15 @@
           "part": "陈涉世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "陈胜",
+            "personId": "chen-sheng"
+          }
+        ]
+      }
     },
     {
       "id": "li-xiang-jiang",
@@ -122,5 +130,24 @@
       "part": "陈胜项籍传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "陈胜",
+      "personId": "chen-sheng"
+    },
+    {
+      "text": "吴广",
+      "personId": "wu-guang"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "东汉",
+        "kind": "era",
+        "id": "eastern-han"
+      }
+    ]
+  }
 }

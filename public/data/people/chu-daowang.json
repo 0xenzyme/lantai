@@ -143,7 +143,15 @@
           "part": "卷001",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "吴起",
+            "personId": "wu-qi"
+          }
+        ]
+      }
     },
     {
       "id": "chudaowang-wq",
@@ -162,7 +170,15 @@
           "part": "卷065",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "吴起",
+            "personId": "wu-qi"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -180,6 +196,16 @@
       "work": "資治通鑑",
       "part": "卷001",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "楚声王",
+      "personId": "chu-shengwang"
+    },
+    {
+      "text": "吴起",
+      "personId": "wu-qi"
     }
   ]
 }

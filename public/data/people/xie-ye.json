@@ -74,7 +74,23 @@
           "part": "卷22",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "陈灵公",
+            "personId": "chen-linggong"
+          },
+          {
+            "text": "孔宁",
+            "personId": "kong-ning"
+          },
+          {
+            "text": "仪行父",
+            "personId": "yi-xingfu"
+          }
+        ]
+      }
     },
     {
       "id": "xieye-killed",
@@ -88,7 +104,19 @@
           "part": "卷22",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "孔宁",
+            "personId": "kong-ning"
+          },
+          {
+            "text": "仪行父",
+            "personId": "yi-xingfu"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -96,6 +124,20 @@
       "work": "春秋左傳正義",
       "part": "卷22",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "陈灵公",
+      "personId": "chen-linggong"
+    },
+    {
+      "text": "孔宁",
+      "personId": "kong-ning"
+    },
+    {
+      "text": "仪行父",
+      "personId": "yi-xingfu"
     }
   ]
 }

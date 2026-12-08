@@ -516,7 +516,15 @@
           "part": "神宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李如松",
+            "personId": "li-rusong"
+          }
+        ]
+      }
     },
     {
       "id": "kuangshui-liaoxiang",
@@ -544,7 +552,15 @@
           "part": "神宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "杨应龙",
+            "personId": "yang-yinglong-1600"
+          }
+        ]
+      }
     },
     {
       "id": "saerhu-zhizhan",
@@ -558,7 +574,19 @@
           "part": "神宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "杜松",
+            "personId": "du-song"
+          },
+          {
+            "text": "刘綎",
+            "personId": "liu-ting"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -572,5 +600,52 @@
       "part": "后妃二",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "慈圣皇太后",
+      "personId": "li-taihou-1614"
+    },
+    {
+      "text": "张居正",
+      "personId": "zhang-juzheng"
+    },
+    {
+      "text": "李成梁",
+      "personId": "li-chengliang"
+    },
+    {
+      "text": "李如松",
+      "personId": "li-rusong"
+    },
+    {
+      "text": "杨应龙",
+      "personId": "yang-yinglong-1600"
+    },
+    {
+      "text": "沈一贯",
+      "personId": "shen-yiguan"
+    },
+    {
+      "text": "杜松",
+      "personId": "du-song"
+    },
+    {
+      "text": "刘綎",
+      "personId": "liu-ting"
+    },
+    {
+      "text": "熊廷弼",
+      "personId": "xiong-tingbi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "大清",
+        "kind": "era",
+        "id": "qing"
+      }
+    ]
+  }
 }

@@ -23,6 +23,15 @@
     "xixia",
     "yuan"
   ],
+  "proseLinks": {
+    "role:1": [
+      {
+        "text": "市舶司",
+        "kind": "concept",
+        "id": "caoyun-shibo"
+      }
+    ]
+  },
   "contractVersion": 1,
   "eraRoles": [
     {
@@ -87,7 +96,38 @@
           "note": "载广州、杭明两州及泉州设司，记舶货征取与出海报货给券。",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "广州",
+            "kind": "place",
+            "id": "guangzhou"
+          },
+          {
+            "text": "市舶司",
+            "kind": "concept",
+            "id": "caoyun-shibo"
+          },
+          {
+            "text": "泉州",
+            "kind": "place",
+            "id": "quanzhou"
+          }
+        ],
+        "result": [
+          {
+            "text": "广州",
+            "kind": "place",
+            "id": "guangzhou"
+          },
+          {
+            "text": "泉州",
+            "kind": "place",
+            "id": "quanzhou"
+          }
+        ]
+      }
     }
   ],
   "people": [
@@ -123,6 +163,15 @@
         "birthPlaceId": "quanzhou",
         "lane": ""
       },
+      "eraIds": [
+        "liao",
+        "song",
+        "xixia"
+      ],
+      "aliases": [
+        "曾明仲",
+        "宣靖公"
+      ],
       "roles": [
         "origin"
       ],
@@ -167,6 +216,16 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "liao",
+        "song",
+        "xixia"
+      ],
+      "aliases": [
+        "蔡君谟",
+        "蔡忠惠",
+        "端明先生"
+      ],
       "roles": [
         "experience"
       ],
@@ -208,6 +267,16 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "song",
+        "xixia",
+        "jin-chao"
+      ],
+      "aliases": [
+        "叔子",
+        "文靖",
+        "仪国公"
+      ],
       "roles": [
         "origin"
       ],
@@ -248,6 +317,16 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "song",
+        "xixia",
+        "jin-chao",
+        "mongol"
+      ],
+      "aliases": [
+        "留仲至",
+        "留忠宣"
+      ],
       "roles": [
         "origin"
       ],
@@ -286,6 +365,15 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "liao",
+        "song",
+        "xixia",
+        "jin-chao"
+      ],
+      "aliases": [
+        "应求"
+      ],
       "roles": [
         "experience"
       ],
@@ -312,6 +400,11 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "song",
+        "xixia",
+        "jin-chao"
+      ],
       "roles": [
         "active"
       ]
@@ -344,6 +437,15 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "song",
+        "xixia",
+        "jin-chao",
+        "mongol"
+      ],
+      "aliases": [
+        "公晦"
+      ],
       "roles": [
         "experience"
       ],
@@ -377,6 +479,15 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "song",
+        "mongol",
+        "yuan"
+      ],
+      "aliases": [
+        "赵昰",
+        "宋端宗"
+      ],
       "roles": [
         "experience"
       ],
@@ -403,6 +514,10 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "song",
+        "yuan"
+      ],
       "roles": [
         "active"
       ]
@@ -426,6 +541,9 @@
         "birthPlaceId": "quanzhou",
         "lane": ""
       },
+      "eraIds": [
+        "ming"
+      ],
       "roles": [
         "origin"
       ],
@@ -452,6 +570,9 @@
         "birthPlaceId": "quanzhou",
         "lane": ""
       },
+      "eraIds": [
+        "ming"
+      ],
       "roles": [
         "origin"
       ],
@@ -485,6 +606,9 @@
         "birthPlaceId": "quanzhou",
         "lane": ""
       },
+      "eraIds": [
+        "ming"
+      ],
       "roles": [
         "origin"
       ],
@@ -517,6 +641,9 @@
         "birthPlaceId": "quanzhou",
         "lane": ""
       },
+      "eraIds": [
+        "ming"
+      ],
       "roles": [
         "origin"
       ]
@@ -548,6 +675,10 @@
         "birthPlaceId": "quanzhou",
         "lane": ""
       },
+      "eraIds": [
+        "ming",
+        "qing"
+      ],
       "roles": [
         "origin"
       ],
@@ -572,6 +703,9 @@
         "birthPlaceId": "quanzhou",
         "lane": ""
       },
+      "eraIds": [
+        "qing"
+      ],
       "roles": [
         "origin"
       ]
@@ -598,6 +732,9 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "qing"
+      ],
       "roles": [
         "active"
       ]
@@ -630,6 +767,31 @@
       "eraId": "xixia",
       "eraName": "西夏",
       "eventCount": 1
+    },
+    {
+      "eraId": "jin-chao",
+      "eraName": "金",
+      "eventCount": 0
+    },
+    {
+      "eraId": "mongol",
+      "eraName": "大蒙古国",
+      "eventCount": 0
+    },
+    {
+      "eraId": "yuan",
+      "eraName": "元",
+      "eventCount": 0
+    },
+    {
+      "eraId": "ming",
+      "eraName": "明",
+      "eventCount": 0
+    },
+    {
+      "eraId": "qing",
+      "eraName": "清",
+      "eventCount": 0
     }
   ]
 }

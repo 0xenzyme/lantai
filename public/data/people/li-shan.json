@@ -100,7 +100,15 @@
           "part": "卷504·艺术三·郑燮传附李鱓",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "陈撰",
+            "personId": "chen-zhuan"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -109,5 +117,24 @@
       "part": "卷504·艺术三·郑燮传附李鱓",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "郑燮",
+      "personId": "zheng-xie"
+    },
+    {
+      "text": "陈撰",
+      "personId": "chen-zhuan"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "扬州",
+        "kind": "place",
+        "id": "yangzhou"
+      }
+    ]
+  }
 }

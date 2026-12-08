@@ -243,7 +243,15 @@
           "part": "皇甫嵩朱儁列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "朱儁",
+            "personId": "zhu-jun"
+          }
+        ]
+      }
     },
     {
       "id": "changshe-huoyan",
@@ -263,7 +271,19 @@
           "part": "卷58",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "曹操",
+            "personId": "cao-cao"
+          },
+          {
+            "text": "都乡侯",
+            "personId": "zhao-zhong"
+          }
+        ]
+      }
     },
     {
       "id": "guangzong-xiaquyang",
@@ -283,7 +303,19 @@
           "part": "卷58",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "张梁",
+            "personId": "zhang-liang-donghan"
+          },
+          {
+            "text": "张宝",
+            "personId": "zhang-bao"
+          }
+        ]
+      }
     },
     {
       "id": "chencang-po-wangguo",
@@ -305,7 +337,15 @@
           "part": "卷59",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "董卓",
+            "personId": "dong-zhuo"
+          }
+        ]
+      }
     },
     {
       "id": "jiuzheng-mianzui",
@@ -354,5 +394,60 @@
       "part": "卷60",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "皇甫规",
+      "personId": "huangfu-gui"
+    },
+    {
+      "text": "朱儁",
+      "personId": "zhu-jun"
+    },
+    {
+      "text": "曹操",
+      "personId": "cao-cao"
+    },
+    {
+      "text": "都乡侯",
+      "personId": "zhao-zhong"
+    },
+    {
+      "text": "卢植",
+      "personId": "lu-zhi-192"
+    },
+    {
+      "text": "董卓",
+      "personId": "dong-zhuo"
+    },
+    {
+      "text": "张角",
+      "personId": "zhang-jiao"
+    },
+    {
+      "text": "张梁",
+      "personId": "zhang-liang-donghan"
+    },
+    {
+      "text": "张宝",
+      "personId": "zhang-bao"
+    },
+    {
+      "text": "边章",
+      "personId": "bian-zhang"
+    },
+    {
+      "text": "张让",
+      "personId": "zhang-rang"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      }
+    ]
+  }
 }

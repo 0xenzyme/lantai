@@ -129,7 +129,19 @@
           "part": "卷008·秦纪三",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "项梁",
+            "personId": "xiang-liang"
+          },
+          {
+            "text": "范增",
+            "personId": "fan-zeng"
+          }
+        ]
+      }
     },
     {
       "id": "xi-du-peng-cheng",
@@ -145,7 +157,19 @@
           "part": "卷008·高祖本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "项梁",
+            "personId": "xiang-liang"
+          },
+          {
+            "text": "项羽",
+            "personId": "xiang-yu"
+          }
+        ]
+      }
     },
     {
       "id": "ming-jiang-jiu-zhao",
@@ -166,7 +190,23 @@
           "part": "卷007·项羽本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "宋义",
+            "personId": "song-yi"
+          },
+          {
+            "text": "项羽",
+            "personId": "xiang-yu"
+          },
+          {
+            "text": "范增",
+            "personId": "fan-zeng"
+          }
+        ]
+      }
     },
     {
       "id": "zun-wei-yi-di",
@@ -187,7 +227,15 @@
           "part": "卷031·陈胜项籍传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "项羽",
+            "personId": "xiang-yu"
+          }
+        ]
+      }
     },
     {
       "id": "shi-yu-jiang-zhong",
@@ -208,7 +256,15 @@
           "part": "卷031·陈胜项籍传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "项羽",
+            "personId": "xiang-yu"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -241,6 +297,36 @@
       "work": "资治通鉴",
       "part": "卷009·汉纪一",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "范增",
+      "personId": "fan-zeng"
+    },
+    {
+      "text": "项梁",
+      "personId": "xiang-liang"
+    },
+    {
+      "text": "项羽",
+      "personId": "xiang-yu"
+    },
+    {
+      "text": "章邯",
+      "personId": "zhang-han"
+    },
+    {
+      "text": "宋义",
+      "personId": "song-yi"
+    },
+    {
+      "text": "王离",
+      "personId": "wang-li"
+    },
+    {
+      "text": "刘邦",
+      "personId": "liu-bang"
     }
   ]
 }

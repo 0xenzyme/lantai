@@ -1,4 +1,13 @@
 {
+  "proseLinks": {
+    "summary": [
+      {
+        "text": "黄巾之乱",
+        "kind": "event",
+        "id": "huangjin-zhi-luan"
+      }
+    ]
+  },
   "id": "eastern-han",
   "name": "东汉",
   "from": 25,
@@ -249,7 +258,31 @@
           "note": "六月己未，即皇帝位于鄗，改年爲建武元年，大赦天下，改鄗爲高邑",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "刘秀",
+            "personId": "liu-xiu"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ],
+        "result": [
+          {
+            "text": "刘秀",
+            "personId": "liu-xiu"
+          },
+          {
+            "text": "东汉",
+            "kind": "era",
+            "id": "eastern-han"
+          }
+        ]
+      }
     },
     {
       "id": "yanran-zhizhan",
@@ -301,7 +334,21 @@
           "part": "和帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "窦宪",
+            "personId": "dou-xian"
+          }
+        ],
+        "result": [
+          {
+            "text": "窦宪",
+            "personId": "dou-xian"
+          }
+        ]
+      }
     },
     {
       "id": "cailun-zhizao",
@@ -341,7 +388,26 @@
           "part": "汉纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "蔡伦",
+            "personId": "cai-lun"
+          },
+          {
+            "text": "西汉",
+            "kind": "era",
+            "id": "western-han"
+          }
+        ],
+        "result": [
+          {
+            "text": "蔡伦",
+            "personId": "cai-lun"
+          }
+        ]
+      }
     },
     {
       "id": "danggu-zhi-huo",
@@ -390,7 +456,19 @@
           "note": "冬十月丁亥，中常侍侯覽諷有司奏……皆爲鉤黨，下獄……死者百餘人，妻子徙邊，諸附從者錮及五屬",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "李膺",
+            "personId": "li-ying"
+          },
+          {
+            "text": "陈蕃",
+            "personId": "chen-fan"
+          }
+        ]
+      }
     },
     {
       "id": "huangjin-zhi-luan",
@@ -441,7 +519,30 @@
           "note": "訛言「蒼天已死，黃天當立，歲在甲子，天下大吉」……中平元年，大方馬元義等先收荊、楊數萬人",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "张角",
+            "personId": "zhang-jiao"
+          },
+          {
+            "text": "皇甫嵩",
+            "personId": "huangfu-song"
+          },
+          {
+            "text": "朱儁",
+            "personId": "zhu-jun"
+          }
+        ],
+        "result": [
+          {
+            "text": "东汉",
+            "kind": "era",
+            "id": "eastern-han"
+          }
+        ]
+      }
     }
   ],
   "collections": [
@@ -462,6 +563,30 @@
   ],
   "collectionRecords": [
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "乐进",
+            "personId": "yue-jin"
+          },
+          {
+            "text": "曹操",
+            "personId": "cao-cao"
+          },
+          {
+            "text": "张郃",
+            "personId": "zhang-he"
+          },
+          {
+            "text": "于禁",
+            "personId": "yu-jin"
+          },
+          {
+            "text": "徐晃",
+            "personId": "xu-huang"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "caowei-wuzi-liangjiang",
       "name": "曹魏五子良将",
@@ -506,6 +631,30 @@
       "featuredMembers": []
     },
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "鲁肃",
+            "personId": "lu-su"
+          },
+          {
+            "text": "刘备",
+            "personId": "liu-bei"
+          },
+          {
+            "text": "孙权",
+            "personId": "sun-quan"
+          },
+          {
+            "text": "诸葛亮",
+            "personId": "zhuge-liang"
+          },
+          {
+            "text": "周瑜",
+            "personId": "zhou-yu"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "chibi-zhizhan",
       "name": "赤壁之战",
@@ -555,6 +704,18 @@
       "featuredMembers": []
     },
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "张骞",
+            "personId": "zhang-qian"
+          },
+          {
+            "text": "甘英",
+            "personId": "gan-ying"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "chushi-xiyu",
       "name": "出使西域",
@@ -782,6 +943,30 @@
       ]
     },
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "鲁肃",
+            "personId": "lu-su"
+          },
+          {
+            "text": "孙权",
+            "personId": "sun-quan"
+          },
+          {
+            "text": "周瑜",
+            "personId": "zhou-yu"
+          },
+          {
+            "text": "陆逊",
+            "personId": "lu-xun"
+          },
+          {
+            "text": "吕蒙",
+            "personId": "lv-meng"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "dongwu-mingjiang",
       "name": "东吴名将",
@@ -818,6 +1003,14 @@
       "featuredMembers": []
     },
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "徐光启",
+            "personId": "xu-guangqi"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "gudai-kexuejia",
       "name": "古代科学家",
@@ -853,6 +1046,26 @@
       "featuredMembers": []
     },
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "陈琳",
+            "personId": "chen-lin"
+          },
+          {
+            "text": "阮瑀",
+            "personId": "ruan-yu"
+          },
+          {
+            "text": "应玚",
+            "personId": "ying-yang"
+          },
+          {
+            "text": "曹丕",
+            "personId": "cao-pi"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "jianan-qizi",
       "name": "建安七子",
@@ -899,6 +1112,18 @@
       "featuredMembers": []
     },
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "扁鹊",
+            "personId": "bian-que"
+          },
+          {
+            "text": "李时珍",
+            "personId": "li-shi-zhen"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "lidai-mingyi",
       "name": "历代名医",
@@ -941,6 +1166,22 @@
       "featuredMembers": []
     },
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "班婕妤",
+            "personId": "ban-jieyu"
+          },
+          {
+            "text": "蔡文姬",
+            "personId": "cai-wenji"
+          },
+          {
+            "text": "李清照",
+            "personId": "li-qingzhao"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "lidai-nvshiren",
       "name": "历代女诗人",
@@ -1017,6 +1258,18 @@
       "featuredMembers": []
     },
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "吕雉",
+            "personId": "lv-zhi"
+          },
+          {
+            "text": "慈禧",
+            "personId": "ci-xi"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "linchao-taihou",
       "name": "临朝太后",
@@ -1064,6 +1317,23 @@
       "featuredMembers": []
     },
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "汉献帝",
+            "personId": "liu-xie-xiandi"
+          },
+          {
+            "text": "唐哀帝",
+            "personId": "li-chu"
+          },
+          {
+            "text": "北京",
+            "kind": "place",
+            "id": "beijing"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "modai-huangdi",
       "name": "末代皇帝",
@@ -1101,6 +1371,22 @@
       "featuredMembers": []
     },
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "曹操",
+            "personId": "cao-cao"
+          },
+          {
+            "text": "曹丕",
+            "personId": "cao-pi"
+          },
+          {
+            "text": "曹植",
+            "personId": "cao-zhi"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "san-cao",
       "name": "三曹",
@@ -1253,6 +1539,27 @@
       ]
     },
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "刘备",
+            "personId": "liu-bei"
+          },
+          {
+            "text": "关羽",
+            "personId": "guan-yu"
+          },
+          {
+            "text": "赵云",
+            "personId": "zhao-yun"
+          },
+          {
+            "text": "成都",
+            "kind": "place",
+            "id": "chengdu"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "shuhan-wuhujiang",
       "name": "蜀汉五虎将",
@@ -1303,6 +1610,14 @@
       "featuredMembers": []
     },
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "马成",
+            "personId": "ma-cheng"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "yuntai-ershiba-jiang",
       "name": "云台二十八将",

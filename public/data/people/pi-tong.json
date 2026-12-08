@@ -84,7 +84,15 @@
           "part": "卷2·更始二年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘秀",
+            "personId": "liu-xiu"
+          }
+        ]
+      }
     },
     {
       "id": "liuhebei",
@@ -103,7 +111,20 @@
           "part": "卷2·更始二年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘秀",
+            "personId": "liu-xiu"
+          },
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          }
+        ]
+      }
     },
     {
       "id": "tangyang",
@@ -117,7 +138,15 @@
           "part": "卷21·任李万邳刘耿列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘秀",
+            "personId": "liu-xiu"
+          }
+        ]
+      }
     },
     {
       "id": "zhui-youlai",
@@ -150,7 +179,20 @@
           "part": "卷21·任李万邳刘耿列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘秀",
+            "personId": "liu-xiu"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -189,5 +231,29 @@
       "part": "卷040·汉纪三十二",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "刘秀",
+      "personId": "liu-xiu"
+    },
+    {
+      "text": "任光",
+      "personId": "ren-guang"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "邯郸",
+        "kind": "place",
+        "id": "handan"
+      },
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

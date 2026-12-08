@@ -27,6 +27,7 @@ export const PERSON_MD_KEYS = [
   'title',
   'tags',
   'aliases',
+  'bioLinks',
   'sources',
   'works',
   'experiences',

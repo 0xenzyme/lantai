@@ -107,7 +107,15 @@
           "part": "孝庄纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "尔朱荣",
+            "personId": "erzhu-rong"
+          }
+        ]
+      }
     },
     {
       "id": "yuan-ziyou-dengji",
@@ -136,7 +144,15 @@
           "part": "孝庄纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "尔朱荣",
+            "personId": "erzhu-rong"
+          }
+        ]
+      }
     },
     {
       "id": "yuan-ziyou-jinyang",
@@ -151,7 +167,20 @@
           "part": "孝庄纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "尔朱兆",
+            "personId": "erzhu-zhao"
+          },
+          {
+            "text": "晋阳",
+            "kind": "place",
+            "id": "taiyuan"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -160,5 +189,29 @@
       "part": "孝庄纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "尔朱荣",
+      "personId": "erzhu-rong"
+    },
+    {
+      "text": "灵太后",
+      "personId": "hu-taihou"
+    },
+    {
+      "text": "尔朱兆",
+      "personId": "erzhu-zhao"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "晋阳",
+        "kind": "place",
+        "id": "taiyuan",
+        "occurrence": 1
+      }
+    ]
+  }
 }

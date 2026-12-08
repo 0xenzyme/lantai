@@ -126,7 +126,20 @@
           "part": "蜀书·后主传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "孙权",
+            "personId": "sun-quan"
+          },
+          {
+            "text": "汉中",
+            "kind": "place",
+            "id": "hanzhong"
+          }
+        ]
+      }
     },
     {
       "id": "fuling-taofan",
@@ -170,6 +183,16 @@
       "work": "三国志",
       "part": "蜀书·后主传",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "诸葛亮",
+      "personId": "zhuge-liang"
+    },
+    {
+      "text": "孙权",
+      "personId": "sun-quan"
     }
   ]
 }

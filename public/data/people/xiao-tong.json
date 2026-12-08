@@ -184,7 +184,19 @@
           "part": "昭明太子传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘孝绰",
+            "personId": "liu-xiaochuo"
+          },
+          {
+            "text": "刘勰",
+            "personId": "liu-xie"
+          }
+        ]
+      }
     },
     {
       "id": "xiao-tong-dingchu",
@@ -223,5 +235,36 @@
       "part": "昭明太子传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "丁贵嫔",
+      "personId": "ding-lingguang"
+    },
+    {
+      "text": "刘孝绰",
+      "personId": "liu-xiaochuo"
+    },
+    {
+      "text": "刘勰",
+      "personId": "liu-xie"
+    },
+    {
+      "text": "王筠",
+      "personId": "wang-jun-yun"
+    },
+    {
+      "text": "萧詧",
+      "personId": "xiao-cha"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "襄阳",
+        "kind": "place",
+        "id": "xiangyang"
+      }
+    ]
+  }
 }

@@ -211,7 +211,23 @@
           "part": "卷六十四",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "马腾",
+            "personId": "ma-teng"
+          },
+          {
+            "text": "钟繇",
+            "personId": "zhong-yao"
+          },
+          {
+            "text": "庞德",
+            "personId": "pang-de"
+          }
+        ]
+      }
     },
     {
       "id": "tongguan-zhizhan",
@@ -235,7 +251,20 @@
           "part": "卷六十六",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "韩遂",
+            "personId": "han-sui"
+          },
+          {
+            "text": "潼关",
+            "kind": "place",
+            "id": "tongguan"
+          }
+        ]
+      }
     },
     {
       "id": "jicheng-longyou",
@@ -259,7 +288,15 @@
           "part": "卷六十六",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "张鲁",
+            "personId": "zhang-lu"
+          }
+        ]
+      }
     },
     {
       "id": "chengdu-pingxi",
@@ -284,7 +321,15 @@
           "part": "卷六十七",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘璋",
+            "personId": "liu-zhang"
+          }
+        ]
+      }
     },
     {
       "id": "hanzhong-zuojiangjun",
@@ -304,7 +349,20 @@
           "part": "卷六十八",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘备",
+            "personId": "liu-bei"
+          },
+          {
+            "text": "成都",
+            "kind": "place",
+            "id": "chengdu"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -368,5 +426,58 @@
       "part": "卷六十九",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "马腾",
+      "personId": "ma-teng"
+    },
+    {
+      "text": "韩遂",
+      "personId": "han-sui"
+    },
+    {
+      "text": "钟繇",
+      "personId": "zhong-yao"
+    },
+    {
+      "text": "庞德",
+      "personId": "pang-de"
+    },
+    {
+      "text": "曹操",
+      "personId": "cao-cao"
+    },
+    {
+      "text": "贾诩",
+      "personId": "jia-xu"
+    },
+    {
+      "text": "张鲁",
+      "personId": "zhang-lu"
+    },
+    {
+      "text": "刘璋",
+      "personId": "liu-zhang"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "潼关",
+        "kind": "place",
+        "id": "tongguan"
+      },
+      {
+        "text": "成都",
+        "kind": "place",
+        "id": "chengdu"
+      },
+      {
+        "text": "汉中",
+        "kind": "place",
+        "id": "hanzhong"
+      }
+    ]
+  }
 }

@@ -79,7 +79,15 @@
           "part": "卷085·晋纪七·太安二年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "石冰",
+            "personId": "shi-bing"
+          }
+        ]
+      }
     },
     {
       "id": "yongxing-one-hey-guanglingxiang",
@@ -99,7 +107,24 @@
           "part": "卷058·周玘传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "周玘",
+            "personId": "zhou-qi"
+          },
+          {
+            "text": "石冰",
+            "personId": "shi-bing"
+          },
+          {
+            "text": "建康",
+            "kind": "place",
+            "id": "nanjing"
+          }
+        ]
+      }
     },
     {
       "id": "yongxing-two-liyang-pan",
@@ -139,7 +164,15 @@
           "part": "卷100·陈敏传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "周玘",
+            "personId": "zhou-qi"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -153,5 +186,24 @@
       "part": "卷100·陈敏传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "石冰",
+      "personId": "shi-bing"
+    },
+    {
+      "text": "周玘",
+      "personId": "zhou-qi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "寿春",
+        "kind": "place",
+        "id": "shouchun"
+      }
+    ]
+  }
 }

@@ -171,7 +171,15 @@
           "part": "吴书·张严程阚薛传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "孙权",
+            "personId": "sun-quan"
+          }
+        ]
+      }
     },
     {
       "id": "huan-du",
@@ -184,7 +192,15 @@
           "part": "吴书·张严程阚薛传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "吕岱",
+            "personId": "lv-dai"
+          }
+        ]
+      }
     },
     {
       "id": "huanglong-changshi",
@@ -255,7 +271,15 @@
           "part": "卷74·魏纪六",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "孙权",
+            "personId": "sun-quan"
+          }
+        ]
+      }
     },
     {
       "id": "chiwu-liunian-zu",
@@ -308,6 +332,20 @@
       "work": "资治通鉴",
       "part": "卷74·魏纪六",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "孙权",
+      "personId": "sun-quan"
+    },
+    {
+      "text": "吕岱",
+      "personId": "lv-dai"
+    },
+    {
+      "text": "阚泽",
+      "personId": "kan-ze"
     }
   ]
 }

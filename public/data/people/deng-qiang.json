@@ -104,7 +104,23 @@
           "part": "卷112·载记第十二·苻生",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "姚襄",
+            "personId": "yao-xiang"
+          },
+          {
+            "text": "苻生",
+            "personId": "fu-sheng"
+          },
+          {
+            "text": "苻坚",
+            "personId": "fu-jian"
+          }
+        ]
+      }
     },
     {
       "id": "deng-qiang-fenshang-qinzhanghao",
@@ -124,7 +140,19 @@
           "part": "卷113·载记第十三·苻坚上",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "苻坚",
+            "personId": "fu-jian"
+          },
+          {
+            "text": "张蚝",
+            "personId": "zhang-hao"
+          }
+        ]
+      }
     },
     {
       "id": "deng-qiang-puban-shancheng",
@@ -144,7 +172,15 @@
           "part": "卷113·载记第十三·苻坚上",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王猛",
+            "personId": "wang-meng"
+          }
+        ]
+      }
     },
     {
       "id": "deng-qiang-luchuan-pojun",
@@ -164,7 +200,23 @@
           "part": "卷102·晋纪二十四·太和五年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "苻坚",
+            "personId": "fu-jian"
+          },
+          {
+            "text": "王猛",
+            "personId": "wang-meng"
+          },
+          {
+            "text": "张蚝",
+            "personId": "zhang-hao"
+          }
+        ]
+      }
     },
     {
       "id": "deng-qiang-mie-zhangyu",
@@ -184,7 +236,16 @@
           "part": "卷113·载记第十三·苻坚上",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "成都",
+            "kind": "place",
+            "id": "chengdu"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -193,5 +254,38 @@
       "part": "卷113·苻坚载记上",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "苻坚",
+      "personId": "fu-jian"
+    },
+    {
+      "text": "王猛",
+      "personId": "wang-meng"
+    },
+    {
+      "text": "张蚝",
+      "personId": "zhang-hao"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      },
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      },
+      {
+        "text": "晋阳",
+        "kind": "place",
+        "id": "taiyuan"
+      }
+    ]
+  }
 }

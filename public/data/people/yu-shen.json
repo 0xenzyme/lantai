@@ -123,7 +123,15 @@
           "part": "卷三百五十二·列传第一百一十一·余深传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "蔡京",
+            "personId": "cai-jing"
+          }
+        ]
+      }
     },
     {
       "id": "daguan-zhizheng",
@@ -143,7 +151,15 @@
           "part": "卷二十·徽宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "蔡京",
+            "personId": "cai-jing"
+          }
+        ]
+      }
     },
     {
       "id": "xuanhe-taizai",
@@ -163,7 +179,15 @@
           "part": "卷二十二·徽宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王黼",
+            "personId": "wang-fu"
+          }
+        ]
+      }
     },
     {
       "id": "xuanhe-zhifu-fuzhou",
@@ -227,5 +251,20 @@
       "part": "卷三百五十一·列传第一百一十·林摅传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "蔡京",
+      "personId": "cai-jing"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "福州",
+        "kind": "place",
+        "id": "fuzhou"
+      }
+    ]
+  }
 }

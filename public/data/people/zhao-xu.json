@@ -471,7 +471,15 @@
           "part": "卷十四·神宗纪一",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王安石",
+            "personId": "wang-anshi"
+          }
+        ]
+      }
     },
     {
       "id": "xining-bianfa",
@@ -490,7 +498,23 @@
           "part": "卷十四·神宗纪一",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "韩琦",
+            "personId": "han-qi"
+          },
+          {
+            "text": "司马光",
+            "personId": "sima-guang"
+          },
+          {
+            "text": "王安石",
+            "personId": "wang-anshi"
+          }
+        ]
+      }
     },
     {
       "id": "xihe-kaibian",
@@ -504,7 +528,20 @@
           "part": "卷十五·神宗纪二",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王韶",
+            "personId": "wang-shao"
+          },
+          {
+            "text": "西夏",
+            "kind": "era",
+            "id": "xixia"
+          }
+        ]
+      }
     },
     {
       "id": "zizhi-tongjian",
@@ -518,7 +555,15 @@
           "part": "卷十六·神宗纪三",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "司马光",
+            "personId": "sima-guang"
+          }
+        ]
+      }
     },
     {
       "id": "yuanfeng-songxia-zhanzheng",
@@ -532,7 +577,16 @@
           "part": "卷十六·神宗纪三",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "西夏",
+            "kind": "era",
+            "id": "xixia"
+          }
+        ]
+      }
     },
     {
       "id": "yuanfeng-gaizhi",
@@ -566,5 +620,45 @@
       "part": "卷八·神宗本纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "宋英宗",
+      "personId": "zhao-shu"
+    },
+    {
+      "text": "王安石",
+      "personId": "wang-anshi"
+    },
+    {
+      "text": "韩琦",
+      "personId": "han-qi"
+    },
+    {
+      "text": "司马光",
+      "personId": "sima-guang"
+    },
+    {
+      "text": "王韶",
+      "personId": "wang-shao"
+    },
+    {
+      "text": "赵煦",
+      "personId": "zhao-xu-zhe"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "西夏",
+        "kind": "era",
+        "id": "xixia"
+      },
+      {
+        "text": "三省六部",
+        "kind": "concept",
+        "id": "sansheng-liubu"
+      }
+    ]
+  }
 }

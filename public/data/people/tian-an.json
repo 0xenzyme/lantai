@@ -111,7 +111,15 @@
           "part": "秦始皇本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "项羽",
+            "personId": "xiang-yu"
+          }
+        ]
+      }
     },
     {
       "id": "feng-jibei-wang",
@@ -132,7 +140,27 @@
           "part": "项羽本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "项羽",
+            "personId": "xiang-yu"
+          },
+          {
+            "text": "田市",
+            "personId": "tian-shi"
+          },
+          {
+            "text": "田都",
+            "personId": "tian-du"
+          },
+          {
+            "text": "田荣",
+            "personId": "tian-rong"
+          }
+        ]
+      }
     },
     {
       "id": "tian-rong-sha-an",
@@ -153,7 +181,23 @@
           "part": "项羽本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "田荣",
+            "personId": "tian-rong"
+          },
+          {
+            "text": "田都",
+            "personId": "tian-du"
+          },
+          {
+            "text": "齐王市",
+            "personId": "tian-shi"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -171,6 +215,24 @@
       "work": "资治通鉴",
       "part": "卷009·汉纪一",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "田荣",
+      "personId": "tian-rong"
+    },
+    {
+      "text": "项羽",
+      "personId": "xiang-yu"
+    },
+    {
+      "text": "田市",
+      "personId": "tian-shi"
+    },
+    {
+      "text": "田都",
+      "personId": "tian-du"
     }
   ]
 }

@@ -175,7 +175,20 @@
           "part": "卷120·列传第八·诸王传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李自成",
+            "personId": "li-zicheng"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      }
     },
     {
       "id": "zhu-yousong-xifeng",
@@ -209,7 +222,19 @@
           "part": "卷120·列传第八·诸王传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "史可法",
+            "personId": "shi-kefa"
+          },
+          {
+            "text": "马士英",
+            "personId": "ma-shiying"
+          }
+        ]
+      }
     },
     {
       "id": "zhu-yousong-beizhi",
@@ -263,5 +288,46 @@
       "part": "卷499·孝义传·黄调鼎",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "福恭王",
+      "personId": "zhu-changxun"
+    },
+    {
+      "text": "李自成",
+      "personId": "li-zicheng"
+    },
+    {
+      "text": "马士英",
+      "personId": "ma-shiying"
+    },
+    {
+      "text": "史可法",
+      "personId": "shi-kefa"
+    },
+    {
+      "text": "阮大铖",
+      "personId": "ruan-dacheng"
+    },
+    {
+      "text": "左良玉",
+      "personId": "zuo-liangyu"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      },
+      {
+        "text": "北京",
+        "kind": "place",
+        "id": "beijing",
+        "occurrence": 1
+      }
+    ]
+  }
 }

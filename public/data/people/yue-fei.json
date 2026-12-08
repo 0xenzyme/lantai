@@ -276,7 +276,15 @@
           "part": "卷三百六十五·列传第一百二十四·岳飞",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "宗泽",
+            "personId": "zong-ze"
+          }
+        ]
+      }
     },
     {
       "id": "niutoushan-jiankang",
@@ -291,7 +299,16 @@
           "part": "卷三百六十五·列传第一百二十四·岳飞",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "建康",
+            "kind": "place",
+            "id": "nanjing"
+          }
+        ]
+      }
     },
     {
       "id": "xiangyang-shoufu",
@@ -305,7 +322,16 @@
           "part": "卷七十七至卷八十",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "收复襄阳",
+            "kind": "event",
+            "id": "xiangyang-shoufu"
+          }
+        ]
+      }
     },
     {
       "id": "yancheng-zhizhan",
@@ -319,7 +345,15 @@
           "part": "卷三百六十五·列传第一百二十四·岳飞",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "秦桧",
+            "personId": "qin-hui"
+          }
+        ]
+      }
     },
     {
       "id": "shaoxing-shoubing",
@@ -333,7 +367,15 @@
           "part": "卷三百六十五·列传第一百二十四·岳飞",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "秦桧",
+            "personId": "qin-hui"
+          }
+        ]
+      }
     },
     {
       "id": "yuefei-yunsi",
@@ -347,7 +389,19 @@
           "part": "卷三百六十五·列传第一百二十四·岳飞",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "秦桧",
+            "personId": "qin-hui"
+          },
+          {
+            "text": "韩世忠",
+            "personId": "han-shizhong"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -366,5 +420,41 @@
       "part": "卷九十九至卷一百二十四",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "宗泽",
+      "personId": "zong-ze"
+    },
+    {
+      "text": "宋高宗",
+      "personId": "zhao-gou"
+    },
+    {
+      "text": "秦桧",
+      "personId": "qin-hui"
+    },
+    {
+      "text": "张俊",
+      "personId": "zhang-jun-1086"
+    },
+    {
+      "text": "韩世忠",
+      "personId": "han-shizhong"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "建康",
+        "kind": "place",
+        "id": "nanjing"
+      },
+      {
+        "text": "收复襄阳",
+        "kind": "event",
+        "id": "xiangyang-shoufu"
+      }
+    ]
+  }
 }

@@ -3,7 +3,8 @@ import { dirname, join } from 'node:path';
 import test from 'node:test';
 import { fileURLToPath } from 'node:url';
 
-import { compileAll } from '../pipeline/compile';
+import { compileAll, compilePeopleSearch } from '../pipeline/compile';
+import { bioLinkProblems } from '../src/contract';
 import { lintPipeline } from '../pipeline/lint';
 import { loadPipeline } from '../pipeline/load';
 
@@ -15,7 +16,7 @@ test('真实内容可以加载、编译并通过错误级校验', () => {
   assert.ok(data.people.size > 0, '人物库不能为空');
   assert.ok(data.events.size > 0, '事件库不能为空');
 
-  const { catalog, topics, events, lines, timelinePeople, timelineEvents } = compileAll(data);
+  const { catalog, topics, events, lines, timelinePeople, timelineEvents, personDetails, works } = compileAll(data);
 
   assert.equal(topics.length, data.order.length);
   assert.deepEqual(
@@ -37,15 +38,80 @@ test('真实内容可以加载、编译并通过错误级校验', () => {
     '事件瘦索引 id 必须唯一',
   );
   assert.equal(
-    timelinePeople.some((record) => 'bio' in record),
+    timelinePeople.some((record) => 'bio' in record || 'bioLinks' in record),
     false,
-    '人物瘦索引不得包含 bio',
+    '人物瘦索引不得包含 bio 或 bioLinks',
   );
   assert.equal(
-    topics.some((topic) => topic.people.some((person) => 'bio' in person)),
+    topics.some((topic) => topic.people.some((person) => 'bio' in person || 'bioLinks' in person)),
     false,
     '专题载荷不得包含传记正文，卡片按需读取人物详情',
   );
+  const biographies = new Map(personDetails.map((detail) => [detail.id, detail]));
+  for (const person of biographies.values()) {
+    assert.deepEqual(bioLinkProblems(person, biographies), [], person.id);
+    assert.equal(person.bio, data.people.get(person.id)?.bio, person.id);
+  }
+  // 写同名人、地方、年代和行动时不能跨实体随意替换；较晚的明确地名仍可链接。
+  for (const [id, word] of [
+    ['deng-mengnv', '长安'],
+    ['tao-zhongwen', '大清'],
+    ['ying-ji', '西周'],
+    ['zhou-nanwang', '西周'],
+    ['liu-che', '泰山封禅'],
+    ['yue-fei', '平荆湖'],
+    ['zhao-guangyi', '收复燕云'],
+    ['liu-yao', '赤壁'],
+  ]) {
+    const article = biographies.get(id)!;
+    const fields = [
+      { text: article.bio, links: article.proseLinks?.bio },
+      ...(article.experiences ?? []).map((item) => ({ text: item.note, links: item.proseLinks?.note })),
+    ].filter((field) => field.text?.includes(word));
+    assert.ok(fields.length, id);
+    assert.ok(!fields.some((field) => field.links?.some((link) => link.text === word)), `${id}：${word}`);
+  }
+  const poet = biographies.get('li-bai')!;
+  assert.ok(
+    poet.proseLinks?.bio?.some((link) => 'kind' in link && link.kind === 'event' && link.id === 'anshi-zhiluan'),
+  );
+  assert.ok(
+    events
+      .find((e) => e.id === 'anshi-zhiluan')
+      ?.proseLinks?.desc?.some((link) => 'kind' in link && link.kind === 'place' && link.id === 'changan'),
+  );
+  assert.deepEqual(
+    biographies.get('shi-si-ming')?.proseLinks?.bio?.find((link) => link.text === '长安'),
+    { text: '长安', kind: 'place', id: 'changan', occurrence: 1 },
+  );
+  assert.deepEqual(
+    compilePeopleSearch({ people: biographies }, topics).find((p) => p.id === poet.id)?.proseLinks,
+    poet.proseLinks,
+  );
+  assert.ok(
+    poet.experiences?.some((item) =>
+      item.proseLinks?.note?.some((link) => 'personId' in link && link.personId === 'du-fu'),
+    ),
+  );
+  const poetWork = poet.works?.find((item) =>
+    item.proseLinks?.note?.some((link) => 'personId' in link && link.personId === 'du-fu'),
+  );
+  assert.ok(poetWork);
+  const indexedWork = works.works.find((work) => work.authorId === poet.id && work.id === poetWork.id);
+  assert.deepEqual(indexedWork?.proseLinks, poetWork.proseLinks);
+  const directory = compilePeopleSearch({ people: biographies }, topics);
+  for (const [id, peer] of [
+    ['liu-qi', 'dou-yifang'],
+    ['guan-yu', 'liu-bei'],
+    ['su-shi', 'su-zhe'],
+  ]) {
+    const biography = biographies.get(id)!;
+    assert.ok(
+      biography.bioLinks?.some((link) => link.personId === peer),
+      id,
+    );
+    assert.deepEqual(directory.find((entry) => entry.id === id)?.bioLinks, biography.bioLinks, id);
+  }
   const lineEventIds = new Set(lines.flatMap((line) => line.events.map((event) => event.id)));
   assert.deepEqual(
     new Set(timelineEvents.map((record) => record.id)),

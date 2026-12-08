@@ -155,7 +155,25 @@
           "part": "卷二百五十·列传第九·石守信",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "赵匡胤",
+            "personId": "zhao-kuangyin"
+          },
+          {
+            "text": "高平之战",
+            "kind": "event",
+            "id": "gaoping-zhizhan"
+          },
+          {
+            "text": "寿春",
+            "kind": "place",
+            "id": "shouchun"
+          }
+        ]
+      }
     },
     {
       "id": "chenqiao-pingfan",
@@ -175,7 +193,20 @@
           "part": "卷二百五十·列传第九·石守信",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李重进",
+            "personId": "li-chongjin"
+          },
+          {
+            "text": "扬州",
+            "kind": "place",
+            "id": "yangzhou"
+          }
+        ]
+      }
     },
     {
       "id": "beijiu-shibingquan",
@@ -228,5 +259,42 @@
       "part": "卷二十七·石守信传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "赵匡胤",
+      "personId": "zhao-kuangyin"
+    },
+    {
+      "text": "高怀德",
+      "personId": "gao-huaide"
+    },
+    {
+      "text": "李重进",
+      "personId": "li-chongjin"
+    },
+    {
+      "text": "宋太宗",
+      "personId": "zhao-guangyi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "寿春",
+        "kind": "place",
+        "id": "shouchun"
+      },
+      {
+        "text": "陈桥兵变",
+        "kind": "event",
+        "id": "chenqiao-bingbian"
+      },
+      {
+        "text": "扬州",
+        "kind": "place",
+        "id": "yangzhou"
+      }
+    ]
+  }
 }

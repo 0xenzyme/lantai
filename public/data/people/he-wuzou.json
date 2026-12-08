@@ -151,7 +151,15 @@
           "part": "卷110·表十一·宰辅年表二",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王应熊",
+            "personId": "wang-yingxiong"
+          }
+        ]
+      }
     },
     {
       "id": "dismissed-1635-wen-tiren",
@@ -180,7 +188,15 @@
           "part": "卷110·表十一·宰辅年表二",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "温体仁",
+            "personId": "wen-tiren"
+          }
+        ]
+      }
     },
     {
       "id": "longwu-first-grand-secretary",
@@ -199,7 +215,15 @@
           "part": "卷280·何腾蛟传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "朱聿键",
+            "personId": "zhu-yujian"
+          }
+        ]
+      }
     },
     {
       "id": "shaowu-coalescence-1646",
@@ -219,7 +243,16 @@
           "part": "卷278·陈子壮传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "广州",
+            "kind": "place",
+            "id": "guangzhou"
+          }
+        ]
+      }
     },
     {
       "id": "yongli-second-tenure-ouster",
@@ -244,7 +277,15 @@
           "part": "卷253·王应熊传（附何吾驺）",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "永明王",
+            "personId": "zhu-youlang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -303,5 +344,33 @@
       "part": "卷280·瞿式耜传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "王应熊",
+      "personId": "wang-yingxiong"
+    },
+    {
+      "text": "温体仁",
+      "personId": "wen-tiren"
+    },
+    {
+      "text": "永明王",
+      "personId": "zhu-youlang"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "福州",
+        "kind": "place",
+        "id": "fuzhou"
+      },
+      {
+        "text": "广州",
+        "kind": "place",
+        "id": "guangzhou"
+      }
+    ]
+  }
 }

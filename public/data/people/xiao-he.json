@@ -228,7 +228,15 @@
           "part": "卷092·淮阴侯列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "韩信",
+            "personId": "han-xin"
+          }
+        ]
+      }
     },
     {
       "id": "xiaogui-caosui",
@@ -243,7 +251,15 @@
           "part": "卷053·萧相国世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "曹参",
+            "personId": "cao-can"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -257,5 +273,28 @@
       "part": "卷039·萧何曹参传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "刘邦",
+      "personId": "liu-bang"
+    },
+    {
+      "text": "韩信",
+      "personId": "han-xin"
+    },
+    {
+      "text": "曹参",
+      "personId": "cao-can"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "咸阳",
+        "kind": "place",
+        "id": "xianyang"
+      }
+    ]
+  }
 }

@@ -164,7 +164,15 @@
           "part": "卷112·列传第六十二 李麟",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "杨国忠",
+            "personId": "yang-guo-zhong"
+          }
+        ]
+      }
     },
     {
       "id": "hedong-taishou",
@@ -215,7 +223,33 @@
           "part": "卷219·至德二年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "韦见素",
+            "personId": "wei-jian-su"
+          },
+          {
+            "text": "房琯",
+            "personId": "fang-guan"
+          },
+          {
+            "text": "崔圆",
+            "personId": "cui-yuan"
+          },
+          {
+            "text": "成都",
+            "kind": "place",
+            "id": "chengdu"
+          },
+          {
+            "text": "凤翔",
+            "kind": "place",
+            "id": "fengxiang"
+          }
+        ]
+      }
     },
     {
       "id": "ba-shaofu",
@@ -245,7 +279,24 @@
           "part": "卷220·至德二载",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "苗晋卿",
+            "personId": "miao-jin-qing"
+          },
+          {
+            "text": "崔圆",
+            "personId": "cui-yuan"
+          },
+          {
+            "text": "咸阳",
+            "kind": "place",
+            "id": "xianyang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -289,5 +340,51 @@
       "part": "卷220·至德二载",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "杨国忠",
+      "personId": "yang-guo-zhong"
+    },
+    {
+      "text": "崔圆",
+      "personId": "cui-yuan"
+    },
+    {
+      "text": "韦见素",
+      "personId": "wei-jian-su"
+    },
+    {
+      "text": "房琯",
+      "personId": "fang-guan"
+    },
+    {
+      "text": "苗晋卿",
+      "personId": "miao-jin-qing"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "唐朝",
+        "kind": "era",
+        "id": "tang"
+      },
+      {
+        "text": "成都",
+        "kind": "place",
+        "id": "chengdu"
+      },
+      {
+        "text": "凤翔",
+        "kind": "place",
+        "id": "fengxiang"
+      },
+      {
+        "text": "咸阳",
+        "kind": "place",
+        "id": "xianyang"
+      }
+    ]
+  }
 }

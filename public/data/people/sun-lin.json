@@ -134,7 +134,15 @@
           "part": "吴书·诸葛滕二孙濮阳传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "孙亮",
+            "personId": "sun-liang"
+          }
+        ]
+      }
     },
     {
       "id": "qian-da-jiangjun",
@@ -158,7 +166,15 @@
           "part": "卷七十七·魏纪九",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "孙亮",
+            "personId": "sun-liang"
+          }
+        ]
+      }
     },
     {
       "id": "zhan-zhu-yi",
@@ -183,7 +199,15 @@
           "part": "吴书·诸葛滕二孙濮阳传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "孙亮",
+            "personId": "sun-liang"
+          }
+        ]
+      }
     },
     {
       "id": "fei-liang-li-xiu",
@@ -207,7 +231,19 @@
           "part": "卷七十七·魏纪九",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "孙亮",
+            "personId": "sun-liang"
+          },
+          {
+            "text": "孙休",
+            "personId": "sun-xiu"
+          }
+        ]
+      }
     },
     {
       "id": "lahui-fu-zhu",
@@ -237,7 +273,15 @@
           "part": "卷二十九·五行志下",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "孙休",
+            "personId": "sun-xiu"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -261,5 +305,28 @@
       "part": "卷二十九·五行志下",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "孙亮",
+      "personId": "sun-liang"
+    },
+    {
+      "text": "丁奉",
+      "personId": "ding-feng"
+    },
+    {
+      "text": "孙休",
+      "personId": "sun-xiu"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "武昌",
+        "kind": "place",
+        "id": "wuchang"
+      }
+    ]
+  }
 }

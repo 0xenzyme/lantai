@@ -146,7 +146,15 @@
           "part": "卷017·景武昭宣元成功臣表",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "霍去病",
+            "personId": "huo-qubing"
+          }
+        ]
+      }
     },
     {
       "id": "tun-guiyang",
@@ -181,7 +189,19 @@
           "part": "卷113·南越列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "吕嘉",
+            "personId": "lv-jia"
+          },
+          {
+            "text": "杨仆",
+            "personId": "yang-pu-han"
+          }
+        ]
+      }
     },
     {
       "id": "hui-po-fanyu",
@@ -201,7 +221,19 @@
           "part": "卷006·武帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "杨仆",
+            "personId": "yang-pu-han"
+          },
+          {
+            "text": "吕嘉",
+            "personId": "lv-jia"
+          }
+        ]
+      }
     },
     {
       "id": "zuo-fa-shihou",
@@ -260,7 +292,15 @@
           "part": "卷054·李广苏建传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李陵",
+            "personId": "li-ling"
+          }
+        ]
+      }
     },
     {
       "id": "hui-ershi-chushuofang",
@@ -280,7 +320,15 @@
           "part": "卷094上·匈奴传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李广利",
+            "personId": "li-guang-li"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -334,5 +382,41 @@
       "part": "卷024",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "霍去病",
+      "personId": "huo-qubing"
+    },
+    {
+      "text": "吕嘉",
+      "personId": "lv-jia"
+    },
+    {
+      "text": "杨仆",
+      "personId": "yang-pu-han"
+    },
+    {
+      "text": "李陵",
+      "personId": "li-ling"
+    },
+    {
+      "text": "李广利",
+      "personId": "li-guang-li"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "漠北之战",
+        "kind": "event",
+        "id": "mobei-zhizhan"
+      },
+      {
+        "text": "东汉",
+        "kind": "era",
+        "id": "eastern-han"
+      }
+    ]
+  }
 }

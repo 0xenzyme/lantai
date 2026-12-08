@@ -97,7 +97,15 @@
           "part": "卷007·秦纪二",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李斯",
+            "personId": "li-si"
+          }
+        ]
+      }
     },
     {
       "id": "ershi-keshi",
@@ -111,7 +119,15 @@
           "part": "卷006·秦始皇本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李斯",
+            "personId": "li-si"
+          }
+        ]
+      }
     },
     {
       "id": "jian-zhi-afang",
@@ -130,7 +146,15 @@
           "part": "卷008·秦纪三",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李斯",
+            "personId": "li-si"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -160,5 +184,20 @@
       "part": "卷008·秦纪三",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "李斯",
+      "personId": "li-si"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "咸阳",
+        "kind": "place",
+        "id": "xianyang"
+      }
+    ]
+  }
 }

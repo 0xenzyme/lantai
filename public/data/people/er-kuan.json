@@ -170,7 +170,15 @@
           "part": "卷058·公孙弘卜式儿宽传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "孔安国",
+            "personId": "kong-anguo"
+          }
+        ]
+      }
     },
     {
       "id": "zhangtang-qi-cai",
@@ -186,7 +194,15 @@
           "part": "卷058·公孙弘卜式儿宽传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "张汤",
+            "personId": "zhang-tang"
+          }
+        ]
+      }
     },
     {
       "id": "zuoneishi",
@@ -232,7 +248,15 @@
           "part": "卷058·公孙弘卜式儿宽传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "司马迁",
+            "personId": "sima-qian"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -246,5 +270,32 @@
       "part": "卷029·沟洫志",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "孔安国",
+      "personId": "kong-anguo"
+    },
+    {
+      "text": "张汤",
+      "personId": "zhang-tang"
+    },
+    {
+      "text": "司马迁",
+      "personId": "sima-qian"
+    },
+    {
+      "text": "褚大",
+      "personId": "chu-da"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

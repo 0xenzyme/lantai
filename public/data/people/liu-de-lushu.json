@@ -112,7 +112,15 @@
           "part": "卷008·宣帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "霍光",
+            "personId": "huo-guang"
+          }
+        ]
+      }
     },
     {
       "id": "feng-yangcheng",
@@ -144,7 +152,15 @@
           "part": "卷036·楚元王传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘向",
+            "personId": "liu-xiang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -172,6 +188,16 @@
       "work": "汉书",
       "part": "卷054·李广苏建传",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "霍光",
+      "personId": "huo-guang"
+    },
+    {
+      "text": "刘向",
+      "personId": "liu-xiang"
     }
   ]
 }

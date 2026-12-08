@@ -122,7 +122,19 @@
           "part": "卷八十七·仆散忠义传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "纥石烈志宁",
+            "personId": "heshilie-zhining"
+          },
+          {
+            "text": "张浚",
+            "personId": "zhang-jun"
+          }
+        ]
+      }
     },
     {
       "id": "yuan-suzhou",
@@ -137,7 +149,16 @@
           "part": "卷八十七·仆散忠义传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "汴京",
+            "kind": "place",
+            "id": "kaifeng"
+          }
+        ]
+      }
     },
     {
       "id": "songshi-ruchao",
@@ -165,5 +186,29 @@
       "part": "卷六·世宗纪上",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "纥石烈志宁",
+      "personId": "heshilie-zhining"
+    },
+    {
+      "text": "张浚",
+      "personId": "zhang-jun"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "济南",
+        "kind": "place",
+        "id": "jinan"
+      },
+      {
+        "text": "汴京",
+        "kind": "place",
+        "id": "kaifeng"
+      }
+    ]
+  }
 }

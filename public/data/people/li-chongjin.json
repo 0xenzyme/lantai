@@ -166,7 +166,20 @@
           "part": "卷484·周三臣传·李重进",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "赵匡胤",
+            "personId": "zhao-kuangyin"
+          },
+          {
+            "text": "扬州",
+            "kind": "place",
+            "id": "yangzhou"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -185,5 +198,33 @@
       "part": "卷291·後周紀二·顯德元年",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "柴荣",
+      "personId": "chai-rong"
+    },
+    {
+      "text": "赵匡胤",
+      "personId": "zhao-kuangyin"
+    },
+    {
+      "text": "石守信",
+      "personId": "shi-shouxin"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "高平之战",
+        "kind": "event",
+        "id": "gaoping-zhizhan"
+      },
+      {
+        "text": "扬州",
+        "kind": "place",
+        "id": "yangzhou"
+      }
+    ]
+  }
 }

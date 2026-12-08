@@ -26,6 +26,15 @@
     "jin-chao",
     "mongol"
   ],
+  "proseLinks": {
+    "summary": [
+      {
+        "text": "河西走廊",
+        "kind": "place",
+        "id": "hexi"
+      }
+    ]
+  },
   "contractVersion": 1,
   "eraRoles": [
     {
@@ -90,7 +99,29 @@
           "part": "索虏传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "太武帝拓跋焘",
+            "personId": "tuoba-tao"
+          },
+          {
+            "text": "沮渠牧犍",
+            "personId": "juqu-muqian"
+          },
+          {
+            "text": "姑臧",
+            "kind": "place",
+            "id": "wuwei"
+          },
+          {
+            "text": "十六国",
+            "kind": "era",
+            "id": "shiliuguo"
+          }
+        ]
+      }
     },
     {
       "id": "beiwei-mie-beiliang",
@@ -143,7 +174,35 @@
           "part": "世祖纪下",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "太武帝",
+            "personId": "tuoba-tao"
+          },
+          {
+            "text": "沮渠牧犍",
+            "personId": "juqu-muqian"
+          },
+          {
+            "text": "姑臧",
+            "kind": "place",
+            "id": "wuwei"
+          },
+          {
+            "text": "南北朝",
+            "kind": "era",
+            "id": "northern-southern"
+          }
+        ],
+        "result": [
+          {
+            "text": "沮渠牧犍",
+            "personId": "juqu-muqian"
+          }
+        ]
+      }
     },
     {
       "id": "zhang-yichao-guifu-hexi",
@@ -198,7 +257,25 @@
           "part": "卷二百四十九",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "张议潮",
+            "personId": "zhang-yichao"
+          },
+          {
+            "text": "河西走廊",
+            "kind": "place",
+            "id": "hexi"
+          },
+          {
+            "text": "安史之乱",
+            "kind": "event",
+            "id": "anshi-zhiluan"
+          }
+        ]
+      }
     },
     {
       "id": "mengxia-zhanzheng",
@@ -250,7 +327,31 @@
           "note": "二十一年自将伐夏，二十二年六月李晛降，七月己丑崩于萨里川",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "成吉思汗",
+            "personId": "tie-mu-zhen"
+          },
+          {
+            "text": "西夏",
+            "kind": "era",
+            "id": "xixia"
+          }
+        ],
+        "result": [
+          {
+            "text": "成吉思汗",
+            "personId": "tie-mu-zhen"
+          },
+          {
+            "text": "西夏",
+            "kind": "era",
+            "id": "xixia"
+          }
+        ]
+      }
     }
   ],
   "people": [
@@ -286,6 +387,14 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "western-han"
+      ],
+      "aliases": [
+        "李陵",
+        "李少卿",
+        "李都尉"
+      ],
       "roles": [
         "active"
       ]
@@ -319,6 +428,16 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "eastern-jin",
+        "shiliuguo",
+        "northern-southern"
+      ],
+      "aliases": [
+        "沮渠蒙逊",
+        "北凉王",
+        "武宣王"
+      ],
       "roles": [
         "active"
       ]
@@ -348,6 +467,14 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "shiliuguo",
+        "northern-southern"
+      ],
+      "aliases": [
+        "沮渠牧犍",
+        "河西王"
+      ],
       "roles": [
         "event",
         "experience"
@@ -380,6 +507,16 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "eastern-jin",
+        "shiliuguo",
+        "northern-southern"
+      ],
+      "aliases": [
+        "拓跋焘",
+        "太武帝",
+        "佛狸"
+      ],
       "roles": [
         "event",
         "experience"
@@ -419,6 +556,11 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "northern-southern",
+        "sui",
+        "tang"
+      ],
       "roles": [
         "experience",
         "active"
@@ -459,6 +601,12 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "tang"
+      ],
+      "aliases": [
+        "张义潮"
+      ],
       "roles": [
         "event",
         "experience"
@@ -498,6 +646,18 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "liao",
+        "song",
+        "xixia"
+      ],
+      "aliases": [
+        "嵬名曩霄",
+        "赵元昊",
+        "曩霄",
+        "嵬名吾祖",
+        "兀卒"
+      ],
       "roles": [
         "experience"
       ],
@@ -540,6 +700,17 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "song",
+        "xixia",
+        "jin-chao",
+        "mongol"
+      ],
+      "aliases": [
+        "铁木真",
+        "元太祖",
+        "成吉思汗"
+      ],
       "roles": [
         "event",
         "experience"
@@ -552,6 +723,16 @@
   "collectionRecords": [],
   "eraBreakdown": [
     {
+      "eraId": "western-han",
+      "eraName": "西汉",
+      "eventCount": 0
+    },
+    {
+      "eraId": "eastern-jin",
+      "eraName": "东晋",
+      "eventCount": 0
+    },
+    {
       "eraId": "shiliuguo",
       "eraName": "十六国",
       "eventCount": 2
@@ -562,9 +743,19 @@
       "eventCount": 2
     },
     {
+      "eraId": "sui",
+      "eraName": "隋",
+      "eventCount": 0
+    },
+    {
       "eraId": "tang",
       "eraName": "唐",
       "eventCount": 1
+    },
+    {
+      "eraId": "liao",
+      "eraName": "辽",
+      "eventCount": 0
     },
     {
       "eraId": "song",

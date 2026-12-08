@@ -85,7 +85,15 @@
           "part": "卷一百九十七至一百九十八",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "李勣",
+            "personId": "xu-shi-ji"
+          }
+        ]
+      }
     },
     {
       "id": "mingqing-zhanzheng",
@@ -142,7 +150,15 @@
           "note": "康熙元年四月吴三桂绞杀朱由榔，明亡",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "努尔哈赤",
+            "personId": "nu-er-ha-chi"
+          }
+        ]
+      }
     },
     {
       "id": "shanhaiguan-zhizhan",
@@ -200,7 +216,31 @@
           "note": "崇祯十七年夏四月大清兵破贼于山海关",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "李自成",
+            "personId": "li-zicheng"
+          },
+          {
+            "text": "山海关",
+            "kind": "place",
+            "id": "shanhaiguan"
+          },
+          {
+            "text": "大清",
+            "kind": "era",
+            "id": "qing"
+          }
+        ],
+        "result": [
+          {
+            "text": "李自成",
+            "personId": "li-zicheng"
+          }
+        ]
+      }
     }
   ],
   "people": [
@@ -236,6 +276,16 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "sui",
+        "tang"
+      ],
+      "aliases": [
+        "李世民",
+        "唐太宗",
+        "秦王",
+        "天可汗"
+      ],
       "roles": [
         "event",
         "experience"
@@ -276,6 +326,16 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "sui",
+        "tang"
+      ],
+      "aliases": [
+        "李勣",
+        "徐世勣",
+        "徐懋功",
+        "英国公"
+      ],
       "roles": [
         "event",
         "experience"
@@ -319,6 +379,9 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "ming"
+      ],
       "roles": [
         "active"
       ]
@@ -355,6 +418,9 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "ming"
+      ],
       "roles": [
         "active"
       ]
@@ -391,6 +457,12 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "ming"
+      ],
+      "aliases": [
+        "子理"
+      ],
       "roles": [
         "active"
       ]
@@ -426,6 +498,10 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "ming",
+        "qing"
+      ],
       "roles": [
         "active"
       ]
@@ -455,6 +531,9 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "ming"
+      ],
       "roles": [
         "event",
         "experience"
@@ -490,6 +569,12 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "ming"
+      ],
+      "aliases": [
+        "来清"
+      ],
       "roles": [
         "active"
       ]
@@ -525,6 +610,9 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "ming"
+      ],
       "roles": [
         "experience",
         "active"
@@ -561,6 +649,12 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "ming"
+      ],
+      "aliases": [
+        "稚绳"
+      ],
       "roles": [
         "experience",
         "active"
@@ -594,6 +688,9 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "ming"
+      ],
       "roles": [
         "experience"
       ],
@@ -634,6 +731,10 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "ming",
+        "qing"
+      ],
       "roles": [
         "event",
         "active"
@@ -661,6 +762,9 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "qing"
+      ],
       "roles": [
         "active"
       ]
@@ -671,6 +775,34 @@
   ],
   "collectionRecords": [
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "霍光",
+            "personId": "huo-guang"
+          },
+          {
+            "text": "诸葛亮",
+            "personId": "zhuge-liang"
+          },
+          {
+            "text": "司马懿",
+            "personId": "sima-yi"
+          },
+          {
+            "text": "张居正",
+            "personId": "zhang-juzheng"
+          },
+          {
+            "text": "多尔衮",
+            "personId": "duo-er-gun"
+          },
+          {
+            "text": "鳌拜",
+            "personId": "ao-bai"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "lidai-fuzheng-dachen",
       "name": "历代辅政大臣",
@@ -808,6 +940,11 @@
     }
   ],
   "eraBreakdown": [
+    {
+      "eraId": "sui",
+      "eraName": "隋",
+      "eventCount": 0
+    },
     {
       "eraId": "tang",
       "eraName": "唐",

@@ -1,4 +1,55 @@
 {
+  "proseLinks": {
+    "body": [
+      {
+        "text": "柳永",
+        "personId": "liu-yong"
+      },
+      {
+        "text": "周邦彦",
+        "personId": "zhou-bangyan"
+      },
+      {
+        "text": "苏轼",
+        "personId": "su-shi"
+      },
+      {
+        "text": "李清照",
+        "personId": "li-qingzhao"
+      },
+      {
+        "text": "辛弃疾",
+        "personId": "xin-qiji"
+      },
+      {
+        "text": "姜夔",
+        "personId": "jiang-kui"
+      }
+    ],
+    "summary": [
+      {
+        "text": "柳永",
+        "personId": "liu-yong"
+      },
+      {
+        "text": "周邦彦",
+        "personId": "zhou-bangyan"
+      },
+      {
+        "text": "辛弃疾",
+        "personId": "xin-qiji"
+      },
+      {
+        "text": "姜夔",
+        "personId": "jiang-kui"
+      },
+      {
+        "text": "扬州",
+        "kind": "place",
+        "id": "yangzhou"
+      }
+    ]
+  },
   "id": "songci-mingjia",
   "status": "published",
   "name": "宋词名家",
@@ -125,7 +176,11 @@
       "activePlaces": [
         "kaifeng"
       ],
-      "lane": ""
+      "lane": "",
+      "aliases": [
+        "柳三变",
+        "柳屯田"
+      ]
     },
     {
       "id": "su-shi",
@@ -161,7 +216,69 @@
       "activePlaces": [
         "fengxiang"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "苏洵",
+          "personId": "su-xun"
+        },
+        {
+          "text": "苏辙",
+          "personId": "su-zhe"
+        },
+        {
+          "text": "欧阳修",
+          "personId": "ou-yangxiu"
+        },
+        {
+          "text": "王安石",
+          "personId": "wang-anshi"
+        },
+        {
+          "text": "司马光",
+          "personId": "sima-guang"
+        },
+        {
+          "text": "程颐",
+          "personId": "cheng-yi"
+        },
+        {
+          "text": "章惇",
+          "personId": "zhang-dun"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "熙宁变法",
+            "kind": "event",
+            "id": "xining-bianfa"
+          },
+          {
+            "text": "徐州",
+            "kind": "place",
+            "id": "xuzhou",
+            "occurrence": 1
+          },
+          {
+            "text": "免役法",
+            "kind": "concept",
+            "id": "qingmiao-yifa"
+          },
+          {
+            "text": "宋四家",
+            "kind": "collection",
+            "id": "song-si-jia"
+          }
+        ]
+      },
+      "aliases": [
+        "苏轼",
+        "苏子瞻",
+        "苏东坡",
+        "东坡居士",
+        "苏文忠"
+      ]
     },
     {
       "id": "zhou-bangyan",
@@ -191,7 +308,10 @@
         "kaifeng",
         "nanjing"
       ],
-      "lane": ""
+      "lane": "",
+      "aliases": [
+        "清真居士"
+      ]
     },
     {
       "id": "li-qingzhao",
@@ -226,7 +346,45 @@
         "nanjing",
         "hangzhou"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "李格非",
+          "personId": "li-gefei"
+        },
+        {
+          "text": "苏轼",
+          "personId": "su-shi"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "汴京",
+            "kind": "place",
+            "id": "kaifeng"
+          },
+          {
+            "text": "建康",
+            "kind": "place",
+            "id": "nanjing"
+          },
+          {
+            "text": "宋朝",
+            "kind": "era",
+            "id": "song"
+          },
+          {
+            "text": "临安",
+            "kind": "place",
+            "id": "hangzhou"
+          }
+        ]
+      },
+      "aliases": [
+        "李清照",
+        "易安居士"
+      ]
     },
     {
       "id": "xin-qiji",
@@ -265,7 +423,71 @@
         "fuzhou",
         "zhenjiang"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "陈亮",
+          "personId": "chen-liang"
+        },
+        {
+          "text": "朱熹",
+          "personId": "zhu-xi"
+        },
+        {
+          "text": "陆游",
+          "personId": "lu-you"
+        },
+        {
+          "text": "韩侂胄",
+          "personId": "han-tuozhou"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "济南",
+            "kind": "place",
+            "id": "jinan"
+          },
+          {
+            "text": "建康",
+            "kind": "place",
+            "id": "nanjing"
+          },
+          {
+            "text": "宋朝",
+            "kind": "era",
+            "id": "song"
+          },
+          {
+            "text": "隆兴和议",
+            "kind": "event",
+            "id": "longxing-heyi"
+          },
+          {
+            "text": "长沙",
+            "kind": "place",
+            "id": "changsha"
+          },
+          {
+            "text": "绍兴",
+            "kind": "place",
+            "id": "shaoxing",
+            "occurrence": 1
+          },
+          {
+            "text": "镇江",
+            "kind": "place",
+            "id": "zhenjiang"
+          }
+        ]
+      },
+      "aliases": [
+        "辛弃疾",
+        "辛幼安",
+        "稼轩居士",
+        "辛忠敏"
+      ]
     },
     {
       "id": "jiang-kui",
@@ -301,7 +523,39 @@
         "suzhou",
         "hangzhou"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "石湖居士",
+          "personId": "fan-chengda"
+        },
+        {
+          "text": "辛弃疾",
+          "personId": "xin-qiji"
+        },
+        {
+          "text": "杨万里",
+          "personId": "yang-wanli"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "扬州",
+            "kind": "place",
+            "id": "yangzhou"
+          },
+          {
+            "text": "苏州",
+            "kind": "place",
+            "id": "suzhou"
+          }
+        ]
+      },
+      "aliases": [
+        "姜尧章",
+        "白石道人"
+      ]
     }
   ],
   "resolvedRelations": [],

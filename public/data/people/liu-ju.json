@@ -188,7 +188,15 @@
           "part": "卷063·武五子传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "瑕丘江公",
+            "personId": "xiaqiu-jianggong"
+          }
+        ]
+      }
     },
     {
       "id": "bowang-yuan",
@@ -202,7 +210,15 @@
           "part": "卷063·武五子传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "史良娣",
+            "personId": "shi-liangdi"
+          }
+        ]
+      }
     },
     {
       "id": "wugu-zhi-huo",
@@ -217,7 +233,15 @@
           "part": "卷063·武五子传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "江充",
+            "personId": "jiang-chong"
+          }
+        ]
+      }
     },
     {
       "id": "bingbai-wang",
@@ -232,7 +256,19 @@
           "part": "卷063·武五子传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "江充",
+            "personId": "jiang-chong"
+          },
+          {
+            "text": "刘屈氂",
+            "personId": "liu-qu-mao"
+          }
+        ]
+      }
     },
     {
       "id": "zij-ing",
@@ -247,7 +283,15 @@
           "part": "卷063·武五子传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "江充",
+            "personId": "jiang-chong"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -261,5 +305,41 @@
       "part": "卷006·武帝纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "卫皇后",
+      "personId": "wei-zifu"
+    },
+    {
+      "text": "瑕丘江公",
+      "personId": "xiaqiu-jianggong"
+    },
+    {
+      "text": "史良娣",
+      "personId": "shi-liangdi"
+    },
+    {
+      "text": "江充",
+      "personId": "jiang-chong"
+    },
+    {
+      "text": "刘屈氂",
+      "personId": "liu-qu-mao"
+    },
+    {
+      "text": "车千秋",
+      "personId": "che-qian-qiu"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan",
+        "occurrence": 1
+      }
+    ]
+  }
 }

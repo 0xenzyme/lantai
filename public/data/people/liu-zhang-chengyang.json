@@ -194,7 +194,15 @@
           "part": "卷013·汉纪五",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "吕禄",
+            "personId": "lv-lu"
+          }
+        ]
+      }
     },
     {
       "id": "junfa-xingjiu-gengtiange",
@@ -235,7 +243,19 @@
           "part": "卷009·吕太后本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "吕禄",
+            "personId": "lv-lu"
+          },
+          {
+            "text": "吕产",
+            "personId": "lv-chan"
+          }
+        ]
+      }
     },
     {
       "id": "wei-yang-gong-zhan-lvchan",
@@ -260,7 +280,27 @@
           "part": "卷052·齐悼惠王世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "陈平",
+            "personId": "chen-ping"
+          },
+          {
+            "text": "吕产",
+            "personId": "lv-chan"
+          },
+          {
+            "text": "吕禄",
+            "personId": "lv-lu"
+          },
+          {
+            "text": "周勃",
+            "personId": "zhou-bo"
+          }
+        ]
+      }
     },
     {
       "id": "li-chengyang-wang",
@@ -320,5 +360,37 @@
       "part": "卷013·汉纪五",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "吕禄",
+      "personId": "lv-lu"
+    },
+    {
+      "text": "吕太后",
+      "personId": "lv-zhi"
+    },
+    {
+      "text": "吕产",
+      "personId": "lv-chan"
+    },
+    {
+      "text": "周勃",
+      "personId": "zhou-bo"
+    },
+    {
+      "text": "陈平",
+      "personId": "chen-ping"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan",
+        "occurrence": 1
+      }
+    ]
+  }
 }

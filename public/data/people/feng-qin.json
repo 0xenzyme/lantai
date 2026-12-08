@@ -85,7 +85,15 @@
           "part": "冯勤传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "铫期",
+            "personId": "yao-qi"
+          }
+        ]
+      }
     },
     {
       "id": "shangshu-dianfengshi",
@@ -119,7 +127,15 @@
           "part": "冯勤传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "赵憙",
+            "personId": "zhao-xi"
+          }
+        ]
+      }
     },
     {
       "id": "zhongyuan-1-hong",
@@ -153,5 +169,24 @@
       "part": "光武帝纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "铫期",
+      "personId": "yao-qi"
+    },
+    {
+      "text": "赵憙",
+      "personId": "zhao-xi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "张掖",
+        "kind": "place",
+        "id": "zhangye"
+      }
+    ]
+  }
 }

@@ -277,7 +277,23 @@
           "part": "卷二十三·本纪第二十三·钦宗",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王黼",
+            "personId": "wang-fu"
+          },
+          {
+            "text": "蔡京",
+            "personId": "cai-jing"
+          },
+          {
+            "text": "童贯",
+            "personId": "tong-guan"
+          }
+        ]
+      }
     },
     {
       "id": "jingkang-zhibian",
@@ -291,7 +307,16 @@
           "part": "卷二十三·本纪第二十三·钦宗",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "汴京",
+            "kind": "place",
+            "id": "kaifeng"
+          }
+        ]
+      }
     },
     {
       "id": "bei-qiu-jin-guo",
@@ -359,6 +384,40 @@
       "work": "金史",
       "part": "卷六·本纪第六·世宗纪",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "蔡京",
+      "personId": "cai-jing"
+    },
+    {
+      "text": "童贯",
+      "personId": "tong-guan"
+    },
+    {
+      "text": "王黼",
+      "personId": "wang-fu"
+    },
+    {
+      "text": "李纲",
+      "personId": "li-gang"
+    },
+    {
+      "text": "种师道",
+      "personId": "chong-shidao"
+    },
+    {
+      "text": "王禀",
+      "personId": "wang-bing"
+    },
+    {
+      "text": "斡离不",
+      "personId": "wanyan-zongwang"
+    },
+    {
+      "text": "张邦昌",
+      "personId": "zhang-bangchang"
     }
   ]
 }

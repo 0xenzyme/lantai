@@ -188,7 +188,15 @@
           "part": "卷二百四十三·后妃下·理宗谢皇后",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "谢深甫",
+            "personId": "xie-shenfu"
+          }
+        ]
+      }
     },
     {
       "id": "xie-daoqing-chuitian",
@@ -203,7 +211,19 @@
           "part": "卷二百四十三·谢皇后传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "赵㬎",
+            "personId": "zhao-xian"
+          },
+          {
+            "text": "贾似道",
+            "personId": "jia-sidao"
+          }
+        ]
+      }
     },
     {
       "id": "linan-xiangbiao",
@@ -217,7 +237,15 @@
           "part": "卷二百四十三·谢皇后传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "贾似道",
+            "personId": "jia-sidao"
+          }
+        ]
+      }
     },
     {
       "id": "xie-daoqing-beiqian",
@@ -232,7 +260,16 @@
           "part": "卷二百四十三·谢皇后传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "寿春",
+            "kind": "place",
+            "id": "shouchun"
+          }
+        ]
+      }
     },
     {
       "id": "xie-daoqing-beng",
@@ -247,7 +284,20 @@
           "part": "卷二百四十三·谢皇后传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "文天祥",
+            "personId": "wen-tianxiang"
+          },
+          {
+            "text": "临安",
+            "kind": "place",
+            "id": "hangzhou"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -266,5 +316,42 @@
       "part": "卷一百七十五至卷一百八十六",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "宋理宗赵昀",
+      "personId": "li-zong"
+    },
+    {
+      "text": "谢深甫",
+      "personId": "xie-shenfu"
+    },
+    {
+      "text": "贾似道",
+      "personId": "jia-sidao"
+    },
+    {
+      "text": "赵㬎",
+      "personId": "zhao-xian"
+    },
+    {
+      "text": "文天祥",
+      "personId": "wen-tianxiang"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "临安",
+        "kind": "place",
+        "id": "hangzhou",
+        "occurrence": 1
+      },
+      {
+        "text": "寿春",
+        "kind": "place",
+        "id": "shouchun"
+      }
+    ]
+  }
 }

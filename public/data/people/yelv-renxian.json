@@ -115,7 +115,15 @@
           "part": "卷十九·兴宗纪二",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘六符",
+            "personId": "liu-liufu"
+          }
+        ]
+      }
     },
     {
       "id": "jian-zhi-faxia",
@@ -191,5 +199,29 @@
       "part": "卷二十三·道宗纪三",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "刘六符",
+      "personId": "liu-liufu"
+    },
+    {
+      "text": "耶律乙辛",
+      "personId": "yelv-yixin"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "宋朝",
+        "kind": "era",
+        "id": "song"
+      },
+      {
+        "text": "西夏",
+        "kind": "era",
+        "id": "xixia"
+      }
+    ]
+  }
 }

@@ -129,7 +129,20 @@
           "part": "卷214·后妃传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "肃顺",
+            "personId": "su-shun"
+          },
+          {
+            "text": "军机处",
+            "kind": "concept",
+            "id": "junjichu-zouzhe"
+          }
+        ]
+      }
     },
     {
       "id": "tong-zhi-ke-jiangning",
@@ -171,7 +184,15 @@
           "part": "卷22·穆宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "载湉",
+            "personId": "guang-xu"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -180,5 +201,36 @@
       "part": "穆宗本纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "肃顺",
+      "personId": "su-shun"
+    },
+    {
+      "text": "慈禧",
+      "personId": "ci-xi"
+    },
+    {
+      "text": "洪秀全",
+      "personId": "hong-xiuquan"
+    },
+    {
+      "text": "阿鲁特氏",
+      "personId": "xiao-zhe"
+    },
+    {
+      "text": "载湉",
+      "personId": "guang-xu"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "军机处",
+        "kind": "concept",
+        "id": "junjichu-zouzhe"
+      }
+    ]
+  }
 }

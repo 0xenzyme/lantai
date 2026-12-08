@@ -339,7 +339,20 @@
           "part": "卷97·晋纪十九",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李势",
+            "personId": "li-shi-chenghan"
+          },
+          {
+            "text": "成都",
+            "kind": "place",
+            "id": "chengdu"
+          }
+        ]
+      }
     },
     {
       "id": "huanwen-beifa",
@@ -377,7 +390,15 @@
           "part": "卷103·晋纪二十五",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "郗超",
+            "personId": "chi-chao"
+          }
+        ]
+      }
     },
     {
       "id": "ningkang-hong",
@@ -396,7 +417,15 @@
           "part": "卷103·晋纪二十五",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "谢安",
+            "personId": "xie-an"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -425,5 +454,45 @@
       "part": "卷103·晋纪二十五",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "李势",
+      "personId": "li-shi-chenghan"
+    },
+    {
+      "text": "殷浩",
+      "personId": "yin-hao"
+    },
+    {
+      "text": "袁宏",
+      "personId": "yuan-hong-jin"
+    },
+    {
+      "text": "慕容垂",
+      "personId": "murong-chui"
+    },
+    {
+      "text": "郗超",
+      "personId": "chi-chao"
+    },
+    {
+      "text": "谢安",
+      "personId": "xie-an"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "成都",
+        "kind": "place",
+        "id": "chengdu"
+      },
+      {
+        "text": "江陵",
+        "kind": "place",
+        "id": "jiangling"
+      }
+    ]
+  }
 }

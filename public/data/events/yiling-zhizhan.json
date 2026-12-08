@@ -59,6 +59,43 @@
       "kind": "classic"
     }
   ],
+  "proseLinks": {
+    "desc": [
+      {
+        "text": "刘备",
+        "personId": "liu-bei"
+      },
+      {
+        "text": "陆逊",
+        "personId": "lu-xun"
+      },
+      {
+        "text": "夷陵",
+        "kind": "place",
+        "id": "yiling"
+      },
+      {
+        "text": "白帝城",
+        "kind": "place",
+        "id": "baidicheng"
+      }
+    ],
+    "result": [
+      {
+        "text": "陆逊",
+        "personId": "lu-xun"
+      },
+      {
+        "text": "刘备",
+        "personId": "liu-bei"
+      },
+      {
+        "text": "白帝城",
+        "kind": "place",
+        "id": "baidicheng"
+      }
+    ]
+  },
   "contractVersion": 1,
   "children": [],
   "components": [],

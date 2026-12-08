@@ -198,7 +198,20 @@
           "part": "卷四百四十四·列传第二百〇三·文苑六·黄庭坚",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "苏轼",
+            "personId": "su-shi"
+          },
+          {
+            "text": "国子监",
+            "kind": "concept",
+            "id": "shuyuan-taixue"
+          }
+        ]
+      }
     },
     {
       "id": "yuanyou-jinshi",
@@ -213,7 +226,23 @@
           "part": "卷四百四十四·列传第二百〇三·文苑六·黄庭坚",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "秦观",
+            "personId": "qin-guan"
+          },
+          {
+            "text": "晁补之",
+            "personId": "chao-buzhi"
+          },
+          {
+            "text": "张耒",
+            "personId": "zhang-lei"
+          }
+        ]
+      }
     },
     {
       "id": "shaosheng-bian",
@@ -243,7 +272,15 @@
           "part": "卷四百四十四·列传第二百〇三·文苑六·黄庭坚",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "赵挺之",
+            "personId": "zhao-tingzhi"
+          }
+        ]
+      }
     },
     {
       "id": "cu-yizhou",
@@ -258,7 +295,16 @@
           "part": "卷四百四十四·列传第二百〇三·文苑六·黄庭坚",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "宋四家",
+            "kind": "collection",
+            "id": "song-si-jia"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -272,5 +318,36 @@
       "part": "集部·别集类·山谷集",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "苏轼",
+      "personId": "su-shi"
+    },
+    {
+      "text": "秦观",
+      "personId": "qin-guan"
+    },
+    {
+      "text": "晁补之",
+      "personId": "chao-buzhi"
+    },
+    {
+      "text": "张耒",
+      "personId": "zhang-lei"
+    },
+    {
+      "text": "赵挺之",
+      "personId": "zhao-tingzhi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "国子监",
+        "kind": "concept",
+        "id": "shuyuan-taixue"
+      }
+    ]
+  }
 }

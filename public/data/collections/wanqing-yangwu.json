@@ -1,4 +1,104 @@
 {
+  "proseLinks": {
+    "body": [
+      {
+        "text": "左宗棠",
+        "personId": "zuo-zongtang"
+      },
+      {
+        "text": "沈葆桢",
+        "personId": "shen-baozhen"
+      },
+      {
+        "text": "曾国藩",
+        "personId": "zeng-guofan"
+      },
+      {
+        "text": "李鸿章",
+        "personId": "li-hongzhang"
+      },
+      {
+        "text": "丁日昌",
+        "personId": "ding-richang"
+      },
+      {
+        "text": "张之洞",
+        "personId": "zhang-zhidong"
+      },
+      {
+        "text": "奕䜣",
+        "personId": "yi-xin"
+      },
+      {
+        "text": "郭嵩焘",
+        "personId": "guo-songtao"
+      },
+      {
+        "text": "上海",
+        "kind": "place",
+        "id": "shanghai"
+      }
+    ],
+    "summary": [
+      {
+        "text": "左宗棠",
+        "personId": "zuo-zongtang"
+      },
+      {
+        "text": "沈葆桢",
+        "personId": "shen-baozhen"
+      }
+    ],
+    "listBasis": [
+      {
+        "text": "奕䜣",
+        "personId": "yi-xin"
+      },
+      {
+        "text": "丁日昌",
+        "personId": "ding-richang"
+      },
+      {
+        "text": "郭嵩焘",
+        "personId": "guo-songtao"
+      }
+    ],
+    "member:zeng-guofan": [
+      {
+        "text": "李鸿章",
+        "personId": "li-hongzhang"
+      }
+    ],
+    "member:li-hongzhang": [
+      {
+        "text": "天津",
+        "kind": "place",
+        "id": "tianjin"
+      }
+    ],
+    "member:zuo-zongtang": [
+      {
+        "text": "沈葆桢",
+        "personId": "shen-baozhen"
+      },
+      {
+        "text": "福州",
+        "kind": "place",
+        "id": "fuzhou"
+      }
+    ],
+    "member:ding-richang": [
+      {
+        "text": "李鸿章",
+        "personId": "li-hongzhang"
+      },
+      {
+        "text": "上海",
+        "kind": "place",
+        "id": "shanghai"
+      }
+    ]
+  },
   "id": "wanqing-yangwu",
   "status": "published",
   "name": "晚清洋务重臣",
@@ -97,7 +197,26 @@
         "qing"
       ],
       "gender": "male",
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "文祥",
+          "personId": "wen-xiang"
+        },
+        {
+          "text": "慈禧",
+          "personId": "ci-xi"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "军机处",
+            "kind": "concept",
+            "id": "junjichu-zouzhe"
+          }
+        ]
+      }
     },
     {
       "id": "zeng-guofan",
@@ -128,7 +247,34 @@
         "changsha",
         "jiangxia"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "彭玉麟",
+          "personId": "peng-yu-lin"
+        },
+        {
+          "text": "曾国荃",
+          "personId": "zeng-guoquan"
+        },
+        {
+          "text": "左宗棠",
+          "personId": "zuo-zongtang"
+        },
+        {
+          "text": "李鸿章",
+          "personId": "li-hongzhang"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "长沙",
+            "kind": "place",
+            "id": "changsha"
+          }
+        ]
+      }
     },
     {
       "id": "li-hongzhang",
@@ -158,7 +304,22 @@
         "shanghai",
         "beijing"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "曾国藩",
+          "personId": "zeng-guofan"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "上海",
+            "kind": "place",
+            "id": "shanghai"
+          }
+        ]
+      }
     },
     {
       "id": "zuo-zongtang",
@@ -187,7 +348,40 @@
       "activePlaces": [
         "jiuquan"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "曾国藩",
+          "personId": "zeng-guofan"
+        },
+        {
+          "text": "文祥",
+          "personId": "wen-xiang"
+        },
+        {
+          "text": "刘锦棠",
+          "personId": "liu-jintang"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "长沙",
+            "kind": "place",
+            "id": "changsha"
+          },
+          {
+            "text": "吐鲁番",
+            "kind": "place",
+            "id": "turpan"
+          },
+          {
+            "text": "福州",
+            "kind": "place",
+            "id": "fuzhou"
+          }
+        ]
+      }
     },
     {
       "id": "zhang-zhidong",
@@ -211,7 +405,17 @@
         "qing"
       ],
       "gender": "male",
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "李鸿章",
+          "personId": "li-hongzhang"
+        },
+        {
+          "text": "刘坤一",
+          "personId": "liu-kunyi"
+        }
+      ]
     },
     {
       "id": "shen-baozhen",
@@ -231,7 +435,34 @@
       ],
       "gender": "male",
       "birthPlaceId": "fuzhou",
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "林则徐",
+          "personId": "lin-zexu"
+        },
+        {
+          "text": "曾国藩",
+          "personId": "zeng-guofan"
+        },
+        {
+          "text": "洪仁玕",
+          "personId": "hong-ren-gan"
+        },
+        {
+          "text": "左宗棠",
+          "personId": "zuo-zongtang"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "福州",
+            "kind": "place",
+            "id": "fuzhou"
+          }
+        ]
+      }
     },
     {
       "id": "ding-richang",
@@ -249,7 +480,31 @@
       "activePlaces": [
         "shanghai"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "曾国藩",
+          "personId": "zeng-guofan"
+        },
+        {
+          "text": "李鸿章",
+          "personId": "li-hongzhang"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "上海",
+            "kind": "place",
+            "id": "shanghai"
+          },
+          {
+            "text": "福州",
+            "kind": "place",
+            "id": "fuzhou"
+          }
+        ]
+      }
     },
     {
       "id": "guo-songtao",
@@ -265,7 +520,17 @@
         "qing"
       ],
       "gender": "male",
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "曾国藩",
+          "personId": "zeng-guofan"
+        },
+        {
+          "text": "崇厚",
+          "personId": "chong-hou"
+        }
+      ]
     }
   ],
   "resolvedRelations": [],

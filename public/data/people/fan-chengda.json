@@ -171,7 +171,15 @@
           "part": "卷三百八十六·范成大传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "陆游",
+            "personId": "lu-you"
+          }
+        ]
+      }
     },
     {
       "id": "fan-chengda-shihu",
@@ -207,5 +215,34 @@
       "part": "卷一百三十六至卷一百五十三",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "杨万里",
+      "personId": "yang-wanli"
+    },
+    {
+      "text": "陆游",
+      "personId": "lu-you"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "隆兴和议",
+        "kind": "event",
+        "id": "longxing-heyi"
+      },
+      {
+        "text": "桂林",
+        "kind": "place",
+        "id": "guilin"
+      },
+      {
+        "text": "成都",
+        "kind": "place",
+        "id": "chengdu"
+      }
+    ]
+  }
 }

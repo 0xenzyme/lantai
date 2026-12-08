@@ -230,7 +230,19 @@
           "part": "卷106·列传第五十六 杨国忠",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "鲜于仲通",
+            "personId": "xianyu-zhongtong"
+          },
+          {
+            "text": "李宓",
+            "personId": "li-mi-tang"
+          }
+        ]
+      }
     },
     {
       "id": "ma-wei-beizhan",
@@ -245,7 +257,16 @@
           "part": "卷106·列传第五十六 杨国忠",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "潼关",
+            "kind": "place",
+            "id": "tongguan"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -254,5 +275,36 @@
       "part": "卷106·列传第五十六 杨国忠",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "鲜于仲通",
+      "personId": "xianyu-zhongtong"
+    },
+    {
+      "text": "李宓",
+      "personId": "li-mi-tang"
+    },
+    {
+      "text": "安禄山",
+      "personId": "an-lu-shan"
+    },
+    {
+      "text": "哥舒翰",
+      "personId": "ge-shu-han"
+    },
+    {
+      "text": "杨贵妃",
+      "personId": "yang-yu-huan"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "潼关",
+        "kind": "place",
+        "id": "tongguan"
+      }
+    ]
+  }
 }

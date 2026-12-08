@@ -164,7 +164,15 @@
           "part": "卷145·列传第三十三 姚广孝",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "解缙",
+            "personId": "xie-jin"
+          }
+        ]
+      }
     },
     {
       "id": "dao-yu-lu",
@@ -258,5 +266,28 @@
       "part": "姚广孝传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "高启",
+      "personId": "gao-qi"
+    },
+    {
+      "text": "宋濂",
+      "personId": "song-lian"
+    },
+    {
+      "text": "解缙",
+      "personId": "xie-jin"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "济南",
+        "kind": "place",
+        "id": "jinan"
+      }
+    ]
+  }
 }

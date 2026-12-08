@@ -123,7 +123,20 @@
           "part": "卷11（僖公二年傳）",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "齐桓公",
+            "personId": "jiang-xiaobai"
+          },
+          {
+            "text": "诸侯城楚丘封卫",
+            "kind": "event",
+            "id": "cheng-chuqiu-feng-wei"
+          }
+        ]
+      }
     },
     {
       "id": "wengong-zheng-wei",
@@ -195,6 +208,16 @@
       "work": "春秋左傳正義",
       "part": "卷15（僖公二十五年經）",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "宋桓公",
+      "personId": "song-huangong"
+    },
+    {
+      "text": "齐桓公",
+      "personId": "jiang-xiaobai"
     }
   ]
 }

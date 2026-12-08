@@ -106,7 +106,16 @@
           "part": "卷六十八",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "江陵",
+            "kind": "place",
+            "id": "jiangling"
+          }
+        ]
+      }
     },
     {
       "id": "tao-man",
@@ -137,7 +146,15 @@
           "part": "吴书·贺全吕周钟离传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "吕岱",
+            "personId": "lv-dai"
+          }
+        ]
+      }
     },
     {
       "id": "chiwu-zu",
@@ -200,5 +217,38 @@
       "part": "卷七十四",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "陆逊",
+      "personId": "lu-xun"
+    },
+    {
+      "text": "吕岱",
+      "personId": "lv-dai"
+    },
+    {
+      "text": "刘备",
+      "personId": "liu-bei"
+    },
+    {
+      "text": "孙权",
+      "personId": "sun-quan"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "江陵",
+        "kind": "place",
+        "id": "jiangling"
+      },
+      {
+        "text": "武昌",
+        "kind": "place",
+        "id": "wuchang",
+        "occurrence": 1
+      }
+    ]
+  }
 }

@@ -328,7 +328,15 @@
           "part": "董卓列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "卢植",
+            "personId": "lu-zhi-192"
+          }
+        ]
+      }
     },
     {
       "id": "chencang-zhi-zhan",
@@ -350,7 +358,15 @@
           "part": "卷59",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "皇甫嵩",
+            "personId": "huangfu-song"
+          }
+        ]
+      }
     },
     {
       "id": "dong-zhuo-luan-zheng",
@@ -364,7 +380,29 @@
           "part": "董卓列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "吕布",
+            "personId": "lv-bu"
+          },
+          {
+            "text": "王允",
+            "personId": "wang-yun"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          },
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          }
+        ]
+      }
     },
     {
       "id": "meiwu-wansuiwu",
@@ -408,5 +446,70 @@
       "part": "卷60",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "张奂",
+      "personId": "zhang-huan"
+    },
+    {
+      "text": "卢植",
+      "personId": "lu-zhi-192"
+    },
+    {
+      "text": "边章",
+      "personId": "bian-zhang"
+    },
+    {
+      "text": "皇甫嵩",
+      "personId": "huangfu-song"
+    },
+    {
+      "text": "张温",
+      "personId": "zhang-wen-donghan"
+    },
+    {
+      "text": "何进",
+      "personId": "he-jin"
+    },
+    {
+      "text": "吕布",
+      "personId": "lv-bu"
+    },
+    {
+      "text": "弘农王",
+      "personId": "liu-bian"
+    },
+    {
+      "text": "何太后",
+      "personId": "he-hou-ling"
+    },
+    {
+      "text": "孙坚",
+      "personId": "sun-jian"
+    },
+    {
+      "text": "袁术",
+      "personId": "yuan-shu"
+    },
+    {
+      "text": "王允",
+      "personId": "wang-yun"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      },
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan",
+        "occurrence": 1
+      }
+    ]
+  }
 }

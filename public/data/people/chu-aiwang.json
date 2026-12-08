@@ -89,7 +89,15 @@
           "part": "卷040",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "考烈王",
+            "personId": "chu-kaoliewang"
+          }
+        ]
+      }
     },
     {
       "id": "chuaiwang-li",
@@ -151,5 +159,29 @@
       "part": "卷007",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "楚考烈王",
+      "personId": "chu-kaoliewang"
+    },
+    {
+      "text": "楚幽王",
+      "personId": "chu-youwang"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "寿春",
+        "kind": "place",
+        "id": "shouchun"
+      },
+      {
+        "text": "邯郸",
+        "kind": "place",
+        "id": "handan"
+      }
+    ]
+  }
 }

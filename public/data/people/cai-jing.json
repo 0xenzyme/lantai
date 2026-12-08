@@ -269,7 +269,19 @@
           "part": "卷四百七十二·奸臣二·蔡京传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "章惇",
+            "personId": "zhang-dun"
+          },
+          {
+            "text": "童贯",
+            "personId": "tong-guan"
+          }
+        ]
+      }
     },
     {
       "id": "chongning-dangbi",
@@ -332,5 +344,37 @@
       "part": "卷一百零一·蔡京传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "章惇",
+      "personId": "zhang-dun"
+    },
+    {
+      "text": "童贯",
+      "personId": "tong-guan"
+    },
+    {
+      "text": "宋徽宗",
+      "personId": "zhao-ji"
+    },
+    {
+      "text": "王黼",
+      "personId": "wang-fu"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "免役法",
+        "kind": "concept",
+        "id": "qingmiao-yifa"
+      },
+      {
+        "text": "长沙",
+        "kind": "place",
+        "id": "changsha"
+      }
+    ]
+  }
 }

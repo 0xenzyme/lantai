@@ -150,7 +150,15 @@
           "part": "齊太公世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "鲁桓公",
+            "personId": "lu-huangong"
+          }
+        ]
+      }
     },
     {
       "id": "qi-mie-ji",
@@ -182,7 +190,15 @@
           "part": "卷07（莊公八年經傳）",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "公孙无知",
+            "personId": "gongsun-wuzhi"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -195,6 +211,24 @@
       "work": "春秋左傳正義",
       "part": "卷07（莊公八年經傳）",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "齐釐公",
+      "personId": "qi-chunqiu-ligong"
+    },
+    {
+      "text": "公孙无知",
+      "personId": "gongsun-wuzhi"
+    },
+    {
+      "text": "鲁桓公",
+      "personId": "lu-huangong"
+    },
+    {
+      "text": "公子纠",
+      "personId": "gongzi-jiu"
     }
   ]
 }

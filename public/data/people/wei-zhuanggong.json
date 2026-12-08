@@ -105,7 +105,19 @@
           "part": "衛康叔世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "州吁",
+            "personId": "wei-zhou-yu"
+          },
+          {
+            "text": "石碏",
+            "personId": "shi-que"
+          }
+        ]
+      }
     },
     {
       "id": "weizhuanggong-died",
@@ -119,7 +131,15 @@
           "part": "衛康叔世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "卫桓公",
+            "personId": "wei-huangong"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -137,6 +157,24 @@
       "work": "春秋左傳正義",
       "part": "卷02",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "卫桓公",
+      "personId": "wei-huangong"
+    },
+    {
+      "text": "卫宣公",
+      "personId": "wei-xuangong"
+    },
+    {
+      "text": "州吁",
+      "personId": "wei-zhou-yu"
+    },
+    {
+      "text": "石碏",
+      "personId": "shi-que"
     }
   ]
 }

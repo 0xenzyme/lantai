@@ -65,7 +65,15 @@
           "part": "卷149·刘黑马",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "史天泽",
+            "personId": "shi-tianze"
+          }
+        ]
+      }
     },
     {
       "id": "liu-heima-cheng-du",
@@ -78,7 +86,17 @@
           "part": "卷149·刘黑马",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "成都",
+            "kind": "place",
+            "id": "chengdu",
+            "occurrence": 1
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -87,5 +105,35 @@
       "part": "卷149·刘黑马",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "史天泽",
+      "personId": "shi-tianze"
+    },
+    {
+      "text": "商挺",
+      "personId": "shang-ting"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "凤翔",
+        "kind": "place",
+        "id": "fengxiang"
+      },
+      {
+        "text": "西夏",
+        "kind": "era",
+        "id": "xixia"
+      },
+      {
+        "text": "成都",
+        "kind": "place",
+        "id": "chengdu",
+        "occurrence": 1
+      }
+    ]
+  }
 }

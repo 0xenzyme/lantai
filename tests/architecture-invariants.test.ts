@@ -32,6 +32,18 @@ function stripComments(source: string): string {
   return source.replace(/\/\*[\s\S]*?\*\//g, '').replace(/(^|[^:])\/\/.*$/gm, '$1');
 }
 
+test('目录和人物页的专属样式不再复制到全站样式表', () => {
+  const globalCss = stripComments(readFileSync(join(srcRoot, 'styles.css'), 'utf8'));
+  for (const [file, scope] of [
+    ['directories.css', '.lt-directory-page'],
+    ['person.css', '.lt-person-page'],
+  ]) {
+    const pageCss = readFileSync(join(srcRoot, 'site', 'styles', file), 'utf8');
+    assert.ok(pageCss.includes(scope), `${file} 应提供 ${scope} 页面样式`);
+    assert.ok(!globalCss.includes(scope), `${scope} 规则应在 ${file} 中维护`);
+  }
+});
+
 test('前端数据读取边界：fetch 仅限 src/loader.ts，渲染层不直读 public/data 或 /data/', () => {
   const files = walkFiles(srcRoot, /\.tsx?$/);
   for (const file of files) {
@@ -107,7 +119,6 @@ test('前端 HTML 注入边界：禁止不安全写入 API 且卡片渲染转义
     personById: new Map(),
     topicCache: new Map(),
     personBio: new Map(),
-    personNotes: new Map(),
     personBioLoads: new Map(),
     loadedLines: new Set(),
     lineLoads: new Map(),

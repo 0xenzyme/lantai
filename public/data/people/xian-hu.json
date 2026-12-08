@@ -68,7 +68,15 @@
           "part": "卷23（宣公十二年傳）",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "荀林父",
+            "personId": "xun-linfu"
+          }
+        ]
+      }
     },
     {
       "id": "xianhu-jidu",
@@ -126,5 +134,24 @@
       "part": "卷24（宣公十三年傳）",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "荀林父",
+      "personId": "xun-linfu"
+    },
+    {
+      "text": "荀首",
+      "personId": "xun-shou"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "邲之战",
+        "kind": "event",
+        "id": "bi-zhizhan"
+      }
+    ]
+  }
 }

@@ -1,4 +1,70 @@
 {
+  "proseLinks": {
+    "body": [
+      {
+        "text": "陈琳",
+        "personId": "chen-lin"
+      },
+      {
+        "text": "阮瑀",
+        "personId": "ruan-yu"
+      },
+      {
+        "text": "曹丕",
+        "personId": "cao-pi"
+      },
+      {
+        "text": "应玚",
+        "personId": "ying-yang"
+      },
+      {
+        "text": "徐干",
+        "personId": "xu-gan"
+      }
+    ],
+    "summary": [
+      {
+        "text": "陈琳",
+        "personId": "chen-lin"
+      },
+      {
+        "text": "阮瑀",
+        "personId": "ruan-yu"
+      },
+      {
+        "text": "应玚",
+        "personId": "ying-yang"
+      },
+      {
+        "text": "曹丕",
+        "personId": "cao-pi"
+      }
+    ],
+    "listBasis": [
+      {
+        "text": "曹丕",
+        "personId": "cao-pi"
+      }
+    ],
+    "member:kong-rong": [
+      {
+        "text": "曹丕",
+        "personId": "cao-pi"
+      }
+    ],
+    "member:wang-can": [
+      {
+        "text": "曹丕",
+        "personId": "cao-pi"
+      }
+    ],
+    "member:ruan-yu": [
+      {
+        "text": "陈琳",
+        "personId": "chen-lin"
+      }
+    ]
+  },
   "id": "jianan-qizi",
   "status": "published",
   "name": "建安七子",
@@ -143,7 +209,38 @@
       "activePlaces": [
         "luoyang"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "张俭",
+          "personId": "zhang-jian"
+        },
+        {
+          "text": "何进",
+          "personId": "he-jin"
+        },
+        {
+          "text": "董卓",
+          "personId": "dong-zhuo"
+        },
+        {
+          "text": "郑玄",
+          "personId": "zheng-xuan"
+        },
+        {
+          "text": "蔡邕",
+          "personId": "cai-yong"
+        },
+        {
+          "text": "祢衡",
+          "personId": "mi-heng"
+        }
+      ],
+      "aliases": [
+        "孔融",
+        "孔文举",
+        "孔北海"
+      ]
     },
     {
       "id": "chen-lin",
@@ -171,7 +268,21 @@
       "activePlaces": [
         "luoyang"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "曹操",
+          "personId": "cao-cao"
+        },
+        {
+          "text": "阮瑀",
+          "personId": "ruan-yu"
+        }
+      ],
+      "aliases": [
+        "陈琳",
+        "陈孔璋"
+      ]
     },
     {
       "id": "wang-can",
@@ -202,7 +313,30 @@
         "changan",
         "xiangyang"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "刘表",
+          "personId": "liu-biao"
+        },
+        {
+          "text": "曹操",
+          "personId": "cao-cao"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          }
+        ]
+      },
+      "aliases": [
+        "王粲",
+        "王仲宣"
+      ]
     },
     {
       "id": "xu-gan",
@@ -230,7 +364,22 @@
       "activePlaces": [
         "yecheng"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "王粲",
+          "personId": "wang-can"
+        },
+        {
+          "text": "曹操",
+          "personId": "cao-cao"
+        }
+      ],
+      "aliases": [
+        "徐干",
+        "徐伟长",
+        "徐幹"
+      ]
     },
     {
       "id": "ruan-yu",
@@ -255,7 +404,30 @@
         "wei"
       ],
       "gender": "male",
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "陈琳",
+          "personId": "chen-lin"
+        },
+        {
+          "text": "曹操",
+          "personId": "cao-cao"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          }
+        ]
+      },
+      "aliases": [
+        "阮瑀",
+        "阮元瑜"
+      ]
     },
     {
       "id": "ying-yang",
@@ -283,7 +455,26 @@
       "activePlaces": [
         "yecheng"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "刘桢",
+          "personId": "liu-zhen"
+        },
+        {
+          "text": "曹操",
+          "personId": "cao-cao"
+        },
+        {
+          "text": "曹植",
+          "personId": "cao-zhi"
+        }
+      ],
+      "aliases": [
+        "应玚",
+        "应德琏",
+        "應瑒"
+      ]
     },
     {
       "id": "liu-zhen",
@@ -310,7 +501,25 @@
       "activePlaces": [
         "yecheng"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "应玚",
+          "personId": "ying-yang"
+        },
+        {
+          "text": "曹操",
+          "personId": "cao-cao"
+        },
+        {
+          "text": "曹丕",
+          "personId": "cao-pi"
+        }
+      ],
+      "aliases": [
+        "刘桢",
+        "刘公干"
+      ]
     }
   ],
   "relatedPeopleRecords": [
@@ -346,7 +555,77 @@
         "shouchun",
         "yangzhou"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "曹操",
+          "personId": "cao-cao"
+        },
+        {
+          "text": "曹植",
+          "personId": "cao-zhi"
+        },
+        {
+          "text": "贾诩",
+          "personId": "jia-xu"
+        },
+        {
+          "text": "陈群",
+          "personId": "chen-qun"
+        },
+        {
+          "text": "汉献帝",
+          "personId": "liu-xie-xiandi"
+        },
+        {
+          "text": "孙权",
+          "personId": "sun-quan"
+        },
+        {
+          "text": "曹休",
+          "personId": "cao-xiu"
+        },
+        {
+          "text": "曹仁",
+          "personId": "cao-ren"
+        },
+        {
+          "text": "曹真",
+          "personId": "cao-zhen"
+        },
+        {
+          "text": "王朗",
+          "personId": "wang-lang"
+        },
+        {
+          "text": "曹叡",
+          "personId": "cao-rui"
+        },
+        {
+          "text": "司马懿",
+          "personId": "sima-yi"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "九品官人法",
+            "kind": "concept",
+            "id": "chaju-jiupin"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang",
+            "occurrence": 1
+          }
+        ]
+      },
+      "aliases": [
+        "曹丕",
+        "曹子桓",
+        "魏文帝"
+      ]
     }
   ],
   "resolvedRelations": [

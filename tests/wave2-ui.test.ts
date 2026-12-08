@@ -131,6 +131,12 @@ test('「自由对比台」渲染空态预设、去重上限、生卒生命条�
   assert.match(cmpHtml, /共同直接参与/);
   assert.match(cmpHtml, /共同在世期间大事件/);
   assert.match(cmpHtml, /仅基于站内显式史料关系，无记录不臆造连线/);
+
+  const unknown = comparePage(realLib, '?people=ji-pifang,ji-xie');
+  assert.match(unknown, /全体共同在世区间：生卒记载不全，无法确定/);
+  assert.doesNotMatch(unknown, /无全体同时在世区间/);
+  const disjoint = comparePage(realLib, '?people=ji-pifang,su-shi');
+  assert.match(disjoint, /全体共同在世区间：没有重叠/);
 });
 
 test('全站搜索、人物详情与首页轻入口渲染正确且不改动首页数据包', async () => {
@@ -175,14 +181,14 @@ test('全站搜索、人物详情与首页轻入口渲染正确且不改动首�
   assert.match(timeSearch, /href="\/year\/755"/);
   assert.doesNotMatch(timeSearch, /lt-empty-results/);
 
-  // 人物搜索带群像标签与加入对比台入口；群像支持成员名命中
+  // 人物搜索带群像标签与以此人开始对比入口；群像支持成员名命中
   const personSearch = searchPage('李白', 'all', lib);
   assert.match(personSearch, /href="\/compare\?people=li-bai"/);
   assert.match(personSearch, /盛唐诗坛/);
   const memberCollectionSearch = searchPage('杜甫', 'collection', lib);
   assert.match(memberCollectionSearch, /盛唐诗坛/);
 
-  // 人物详情包含加入对比台
+  // 人物详情包含以此人开始对比
   const detail: PersonDetail = {
     contractVersion: 1,
     id: 'li-bai',

@@ -98,7 +98,15 @@
           "part": "蔡谟传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "庾亮",
+            "personId": "yu-liang"
+          }
+        ]
+      }
     },
     {
       "id": "oppose-shouyang-campaign",
@@ -133,5 +141,20 @@
       "part": "蔡谟传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "庾亮",
+      "personId": "yu-liang"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "苏峻之乱",
+        "kind": "event",
+        "id": "sujun-zhiluan"
+      }
+    ]
+  }
 }

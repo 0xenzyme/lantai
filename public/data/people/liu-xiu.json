@@ -801,7 +801,16 @@
           "part": "卷1上·光武帝纪第一上",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "昆阳",
+            "kind": "place",
+            "id": "kunyang"
+          }
+        ]
+      }
     },
     {
       "id": "chijie-duhe",
@@ -830,7 +839,16 @@
           "part": "卷1上·光武帝纪第一上",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      }
     },
     {
       "id": "yiyang-shou-jiang",
@@ -845,7 +863,15 @@
           "part": "卷1上·光武帝纪第一上",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "冯异",
+            "personId": "feng-yi"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -864,5 +890,74 @@
       "part": "卷10上·光烈阴皇后",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "阴丽华",
+      "personId": "yin-lihua"
+    },
+    {
+      "text": "任光",
+      "personId": "ren-guang"
+    },
+    {
+      "text": "彭宠",
+      "personId": "peng-chong"
+    },
+    {
+      "text": "吴汉",
+      "personId": "wu-han"
+    },
+    {
+      "text": "寇恂",
+      "personId": "kou-xun"
+    },
+    {
+      "text": "邓禹",
+      "personId": "deng-yu"
+    },
+    {
+      "text": "冯异",
+      "personId": "feng-yi"
+    },
+    {
+      "text": "隗嚣",
+      "personId": "kui-xiao"
+    },
+    {
+      "text": "窦融",
+      "personId": "dou-rong"
+    },
+    {
+      "text": "臧宫",
+      "personId": "zang-gong"
+    },
+    {
+      "text": "公孙述",
+      "personId": "gongsun-shu"
+    },
+    {
+      "text": "耿弇",
+      "personId": "geng-yan"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "昆阳",
+        "kind": "place",
+        "id": "kunyang"
+      },
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      },
+      {
+        "text": "邯郸",
+        "kind": "place",
+        "id": "handan"
+      }
+    ]
+  }
 }

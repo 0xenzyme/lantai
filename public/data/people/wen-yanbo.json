@@ -183,7 +183,15 @@
           "part": "卷一百八十至卷一百八十三",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "富弼",
+            "personId": "fu-bi"
+          }
+        ]
+      }
     },
     {
       "id": "xining-zhengxinfa",
@@ -198,7 +206,16 @@
           "part": "卷三百一十三·列传第七十二·文彦博",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      }
     },
     {
       "id": "yuanyou-yuanlao",
@@ -213,7 +230,24 @@
           "part": "卷三百一十三·列传第七十二·文彦博",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "高太后",
+            "personId": "gao-taotao"
+          },
+          {
+            "text": "司马光",
+            "personId": "sima-guang"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -232,5 +266,37 @@
       "part": "卷六十七·文彦博传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "富弼",
+      "personId": "fu-bi"
+    },
+    {
+      "text": "王安石",
+      "personId": "wang-anshi"
+    },
+    {
+      "text": "司马光",
+      "personId": "sima-guang"
+    },
+    {
+      "text": "高太后",
+      "personId": "gao-taotao"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "青苗法",
+        "kind": "concept",
+        "id": "qingmiao-yifa"
+      },
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

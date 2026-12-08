@@ -1,4 +1,90 @@
 {
+  "proseLinks": {
+    "body": [
+      {
+        "text": "法显",
+        "personId": "fa-xian"
+      },
+      {
+        "text": "鉴真",
+        "personId": "jian-zhen"
+      },
+      {
+        "text": "郑和",
+        "personId": "zheng-he"
+      }
+    ],
+    "summary": [
+      {
+        "text": "法显",
+        "personId": "fa-xian"
+      },
+      {
+        "text": "鉴真",
+        "personId": "jian-zhen"
+      },
+      {
+        "text": "郑和",
+        "personId": "zheng-he"
+      }
+    ],
+    "listBasis": [
+      {
+        "text": "法显",
+        "personId": "fa-xian"
+      },
+      {
+        "text": "鉴真",
+        "personId": "jian-zhen"
+      },
+      {
+        "text": "郑和",
+        "personId": "zheng-he"
+      }
+    ],
+    "member:zhu-di": [
+      {
+        "text": "郑和",
+        "personId": "zheng-he"
+      }
+    ],
+    "route:1": [
+      {
+        "text": "法显",
+        "personId": "fa-xian"
+      }
+    ],
+    "route:2": [
+      {
+        "text": "法显",
+        "personId": "fa-xian"
+      }
+    ],
+    "route:3": [
+      {
+        "text": "鉴真",
+        "personId": "jian-zhen"
+      }
+    ],
+    "route:4": [
+      {
+        "text": "鉴真",
+        "personId": "jian-zhen"
+      }
+    ],
+    "route:5": [
+      {
+        "text": "郑和",
+        "personId": "zheng-he"
+      }
+    ],
+    "route:6": [
+      {
+        "text": "郑和",
+        "personId": "zheng-he"
+      }
+    ]
+  },
   "id": "haishang-yuanhang",
   "status": "published",
   "name": "海上远航",
@@ -198,7 +284,19 @@
         "beijing",
         "nanjing"
       ],
-      "lane": ""
+      "lane": "",
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "苏州",
+            "kind": "place",
+            "id": "suzhou"
+          }
+        ]
+      },
+      "aliases": [
+        "三保太监"
+      ]
     },
     {
       "id": "jian-zhen",
@@ -228,7 +326,26 @@
         "yangzhou",
         "changan"
       ],
-      "lane": ""
+      "lane": "",
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan",
+            "occurrence": 1
+          },
+          {
+            "text": "扬州",
+            "kind": "place",
+            "id": "yangzhou"
+          }
+        ]
+      },
+      "aliases": [
+        "鉴真",
+        "过海大师"
+      ]
     },
     {
       "id": "fa-xian",
@@ -262,7 +379,26 @@
         "nanjing",
         "jiangling"
       ],
-      "lane": ""
+      "lane": "",
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan",
+            "occurrence": 1
+          },
+          {
+            "text": "金陵",
+            "kind": "place",
+            "id": "nanjing"
+          }
+        ]
+      },
+      "aliases": [
+        "法显",
+        "沙门法显"
+      ]
     }
   ],
   "relatedPeopleRecords": [
@@ -296,7 +432,59 @@
         "nanjing",
         "mobei"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "朱允炆",
+          "personId": "zhu-yunwen"
+        },
+        {
+          "text": "齐泰",
+          "personId": "qi-tai"
+        },
+        {
+          "text": "黄子澄",
+          "personId": "huang-zicheng"
+        },
+        {
+          "text": "解缙",
+          "personId": "xie-jin"
+        },
+        {
+          "text": "姚广孝",
+          "personId": "yao-guangxiao"
+        },
+        {
+          "text": "郑和",
+          "personId": "zheng-he"
+        },
+        {
+          "text": "方孝孺",
+          "personId": "fang-xiaoru"
+        },
+        {
+          "text": "杨士奇",
+          "personId": "yang-shiqi"
+        },
+        {
+          "text": "夏原吉",
+          "personId": "xia-yuanji"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "北京",
+            "kind": "place",
+            "id": "beijing"
+          },
+          {
+            "text": "漠北",
+            "kind": "place",
+            "id": "mobei"
+          }
+        ]
+      }
     }
   ],
   "resolvedRelations": [
@@ -352,7 +540,26 @@
           "part": "鉴真东渡相关章节",
           "kind": "modern"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "鉴真",
+            "personId": "jian-zhen"
+          },
+          {
+            "text": "平城",
+            "kind": "place",
+            "id": "datong"
+          }
+        ],
+        "result": [
+          {
+            "text": "鉴真",
+            "personId": "jian-zhen"
+          }
+        ]
+      }
     },
     {
       "id": "zhenghe-xiayang",
@@ -402,7 +609,15 @@
           "note": "宣德五年六月再奉命历忽鲁谟斯等十七国而还，传文不写返抵之年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "郑和",
+            "personId": "zheng-he"
+          }
+        ]
+      }
     }
   ]
 }

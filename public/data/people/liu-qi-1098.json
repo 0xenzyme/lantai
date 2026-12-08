@@ -190,7 +190,23 @@
           "part": "卷三百六十六·刘锜传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "张俊",
+            "personId": "zhang-jun-1086"
+          },
+          {
+            "text": "杨存中",
+            "personId": "yang-cunzhong"
+          },
+          {
+            "text": "秦桧",
+            "personId": "qin-hui"
+          }
+        ]
+      }
     },
     {
       "id": "liu-qi-wanren",
@@ -205,7 +221,20 @@
           "part": "卷三百六十六·刘锜传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "完颜亮",
+            "personId": "wanyan-liang"
+          },
+          {
+            "text": "镇江",
+            "kind": "place",
+            "id": "zhenjiang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -229,5 +258,54 @@
       "part": "卷一百二十三至卷一百三十五",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "宋高宗",
+      "personId": "zhao-gou"
+    },
+    {
+      "text": "完颜宗弼",
+      "personId": "wanyan-zongbi"
+    },
+    {
+      "text": "岳飞",
+      "personId": "yue-fei"
+    },
+    {
+      "text": "张俊",
+      "personId": "zhang-jun-1086"
+    },
+    {
+      "text": "杨存中",
+      "personId": "yang-cunzhong"
+    },
+    {
+      "text": "秦桧",
+      "personId": "qin-hui"
+    },
+    {
+      "text": "完颜亮",
+      "personId": "wanyan-liang"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "西夏",
+        "kind": "era",
+        "id": "xixia"
+      },
+      {
+        "text": "镇江",
+        "kind": "place",
+        "id": "zhenjiang"
+      },
+      {
+        "text": "临安",
+        "kind": "place",
+        "id": "hangzhou"
+      }
+    ]
+  }
 }

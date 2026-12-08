@@ -1,4 +1,58 @@
 {
+  "proseLinks": {
+    "body": [
+      {
+        "text": "唐寅",
+        "personId": "tang-yin"
+      },
+      {
+        "text": "祝允明",
+        "personId": "zhu-yunming"
+      },
+      {
+        "text": "徐祯卿",
+        "personId": "xu-zhenqing"
+      },
+      {
+        "text": "文徵明",
+        "personId": "wen-zhengming"
+      }
+    ],
+    "summary": [
+      {
+        "text": "徐祯卿",
+        "personId": "xu-zhenqing"
+      },
+      {
+        "text": "唐寅",
+        "personId": "tang-yin"
+      },
+      {
+        "text": "祝允明",
+        "personId": "zhu-yunming"
+      }
+    ],
+    "listBasis": [
+      {
+        "text": "祝允明",
+        "personId": "zhu-yunming"
+      },
+      {
+        "text": "唐寅",
+        "personId": "tang-yin"
+      },
+      {
+        "text": "文徵明",
+        "personId": "wen-zhengming"
+      }
+    ],
+    "history:0": [
+      {
+        "text": "唐寅",
+        "personId": "tang-yin"
+      }
+    ]
+  },
   "id": "jiangnan-sida-caizi",
   "status": "published",
   "name": "江南四大才子",
@@ -132,7 +186,17 @@
         "beijing",
         "nanchang"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "祝允明",
+          "personId": "zhu-yunming"
+        },
+        {
+          "text": "宁王朱宸濠",
+          "personId": "zhu-chenhao"
+        }
+      ]
     },
     {
       "id": "zhu-yunming",
@@ -153,7 +217,21 @@
         "suzhou",
         "nanjing"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "徐祯卿",
+          "personId": "xu-zhenqing"
+        },
+        {
+          "text": "唐寅",
+          "personId": "tang-yin"
+        },
+        {
+          "text": "文徵明",
+          "personId": "wen-zhengming"
+        }
+      ]
     },
     {
       "id": "wen-zhengming",
@@ -184,7 +262,25 @@
         "suzhou",
         "beijing"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "沈周",
+          "personId": "shen-zhou"
+        },
+        {
+          "text": "祝允明",
+          "personId": "zhu-yunming"
+        },
+        {
+          "text": "唐寅",
+          "personId": "tang-yin"
+        },
+        {
+          "text": "徐祯卿",
+          "personId": "xu-zhenqing"
+        }
+      ]
     },
     {
       "id": "xu-zhenqing",
@@ -214,7 +310,32 @@
         "suzhou",
         "beijing"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "唐寅",
+          "personId": "tang-yin"
+        },
+        {
+          "text": "祝允明",
+          "personId": "zhu-yunming"
+        },
+        {
+          "text": "文徵明",
+          "personId": "wen-zhengming"
+        },
+        {
+          "text": "李梦阳",
+          "personId": "li-mengyang"
+        },
+        {
+          "text": "何景明",
+          "personId": "he-jingming"
+        }
+      ],
+      "aliases": [
+        "昌榖"
+      ]
     }
   ],
   "resolvedRelations": [

@@ -97,7 +97,15 @@
           "part": "卷234·列传二十一·耿仲明",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "孔有德",
+            "personId": "kong-you-de"
+          }
+        ]
+      }
     },
     {
       "id": "gengzhongming-feng-huaishunwang",
@@ -139,7 +147,15 @@
           "part": "卷234·列传二十一·耿仲明",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "多铎",
+            "personId": "duo-duo"
+          }
+        ]
+      }
     },
     {
       "id": "gengzhongming-nanzheng-huguang",
@@ -186,5 +202,28 @@
       "part": "卷4·世祖本纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "孔有德",
+      "personId": "kong-you-de"
+    },
+    {
+      "text": "多铎",
+      "personId": "duo-duo"
+    },
+    {
+      "text": "耿精忠",
+      "personId": "geng-jing-zhong"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "桂林",
+        "kind": "place",
+        "id": "guilin"
+      }
+    ]
+  }
 }

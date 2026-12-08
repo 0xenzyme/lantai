@@ -100,7 +100,15 @@
           "part": "越王句踐世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "文种",
+            "personId": "wen-zhong"
+          }
+        ]
+      }
     },
     {
       "id": "ruwu-weizhi",
@@ -113,7 +121,15 @@
           "part": "越王句踐世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "文种",
+            "personId": "wen-zhong"
+          }
+        ]
+      }
     },
     {
       "id": "huangchi-juebing",
@@ -154,7 +170,15 @@
           "part": "越王句踐世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "文种",
+            "personId": "wen-zhong"
+          }
+        ]
+      }
     },
     {
       "id": "qi-xiang-ciguan",
@@ -219,5 +243,28 @@
       "part": "勾踐陰謀外傳",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "越王勾践",
+      "personId": "si-goujian"
+    },
+    {
+      "text": "文种",
+      "personId": "wen-zhong"
+    },
+    {
+      "text": "吴王夫差",
+      "personId": "ji-fucha"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "越灭吴",
+        "kind": "event",
+        "id": "yue-mie-wu"
+      }
+    ]
+  }
 }

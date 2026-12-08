@@ -111,7 +111,19 @@
           "part": "项羽本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "司马欣",
+            "personId": "sima-xin"
+          },
+          {
+            "text": "章邯",
+            "personId": "zhang-han"
+          }
+        ]
+      }
     },
     {
       "id": "fen-wang-shangjun",
@@ -131,7 +143,23 @@
           "part": "高祖本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "项羽",
+            "personId": "xiang-yu"
+          },
+          {
+            "text": "章邯",
+            "personId": "zhang-han"
+          },
+          {
+            "text": "司马欣",
+            "personId": "sima-xin"
+          }
+        ]
+      }
     },
     {
       "id": "jiang-han-fu-chu",
@@ -152,7 +180,15 @@
           "part": "高帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "申阳",
+            "personId": "shen-yang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -190,6 +226,24 @@
       "work": "资治通鉴",
       "part": "卷9",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "章邯",
+      "personId": "zhang-han"
+    },
+    {
+      "text": "司马欣",
+      "personId": "sima-xin"
+    },
+    {
+      "text": "项羽",
+      "personId": "xiang-yu"
+    },
+    {
+      "text": "申阳",
+      "personId": "shen-yang"
     }
   ]
 }

@@ -147,7 +147,15 @@
           "part": "卷008·宣帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "萧望之",
+            "personId": "xiao-wang-zhi"
+          }
+        ]
+      }
     },
     {
       "id": "zhi-shaofu",
@@ -187,5 +195,20 @@
       "part": "卷008·宣帝纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "萧望之",
+      "personId": "xiao-wang-zhi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "西汉",
+        "kind": "era",
+        "id": "western-han"
+      }
+    ]
+  }
 }

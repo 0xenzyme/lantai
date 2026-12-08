@@ -1,4 +1,175 @@
 {
+  "proseLinks": {
+    "body": [
+      {
+        "text": "邓禹",
+        "personId": "deng-yu"
+      },
+      {
+        "text": "马武",
+        "personId": "ma-wu"
+      },
+      {
+        "text": "马成",
+        "personId": "ma-cheng"
+      },
+      {
+        "text": "杜茂",
+        "personId": "du-mao"
+      }
+    ],
+    "summary": [
+      {
+        "text": "马成",
+        "personId": "ma-cheng"
+      }
+    ],
+    "listBasis": [
+      {
+        "text": "邓禹",
+        "personId": "deng-yu"
+      }
+    ],
+    "member:deng-yu": [
+      {
+        "text": "高密侯",
+        "personId": "deng-yu"
+      }
+    ],
+    "member:ma-cheng": [
+      {
+        "text": "全椒侯",
+        "personId": "ma-cheng"
+      }
+    ],
+    "member:wu-han": [
+      {
+        "text": "广平侯",
+        "personId": "wu-han"
+      }
+    ],
+    "member:wang-liang": [
+      {
+        "text": "阜成侯",
+        "personId": "wang-liang"
+      }
+    ],
+    "member:jia-fu-junwen": [
+      {
+        "text": "胶东侯",
+        "personId": "jia-fu-junwen"
+      }
+    ],
+    "member:chen-jun": [
+      {
+        "text": "祝阿侯",
+        "personId": "chen-jun"
+      }
+    ],
+    "member:geng-yan": [
+      {
+        "text": "好畤侯",
+        "personId": "geng-yan"
+      }
+    ],
+    "member:kou-xun": [
+      {
+        "text": "雍奴侯",
+        "personId": "kou-xun"
+      }
+    ],
+    "member:fu-jun": [
+      {
+        "text": "昆阳侯",
+        "personId": "fu-jun"
+      }
+    ],
+    "member:jian-tan": [
+      {
+        "text": "合肥侯",
+        "personId": "jian-tan"
+      }
+    ],
+    "member:wang-ba": [
+      {
+        "text": "淮陵侯",
+        "personId": "wang-ba"
+      }
+    ],
+    "member:ren-guang": [
+      {
+        "text": "阿陵侯",
+        "personId": "ren-guang"
+      }
+    ],
+    "member:jia-zun": [
+      {
+        "text": "颍阳侯",
+        "personId": "jia-zun"
+      }
+    ],
+    "member:li-zhong": [
+      {
+        "text": "中水侯",
+        "personId": "li-zhong"
+      }
+    ],
+    "member:jing-dan": [
+      {
+        "text": "栎阳侯",
+        "personId": "jing-dan"
+      }
+    ],
+    "member:wan-xiu": [
+      {
+        "text": "槐里侯",
+        "personId": "wan-xiu"
+      }
+    ],
+    "member:ge-yan": [
+      {
+        "text": "安平侯",
+        "personId": "ge-yan"
+      }
+    ],
+    "member:pi-tong": [
+      {
+        "text": "灵寿侯",
+        "personId": "pi-tong"
+      }
+    ],
+    "member:yao-qi": [
+      {
+        "text": "安成侯",
+        "personId": "yao-qi"
+      }
+    ],
+    "member:geng-chun": [
+      {
+        "text": "东光侯",
+        "personId": "geng-chun"
+      }
+    ],
+    "member:zang-gong": [
+      {
+        "text": "朗陵侯",
+        "personId": "zang-gong"
+      }
+    ],
+    "member:ma-wu": [
+      {
+        "text": "杨虚侯",
+        "personId": "ma-wu"
+      }
+    ],
+    "member:liu-xiu": [
+      {
+        "text": "东汉",
+        "kind": "era",
+        "id": "eastern-han"
+      }
+    ]
+  },
   "id": "yuntai-ershiba-jiang",
   "status": "published",
   "name": "云台二十八将",
@@ -236,7 +407,48 @@
         "yecheng",
         "luoyang"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "刘秀",
+          "personId": "liu-xiu"
+        },
+        {
+          "text": "盖延",
+          "personId": "ge-yan"
+        },
+        {
+          "text": "吴汉",
+          "personId": "wu-han"
+        },
+        {
+          "text": "寇恂",
+          "personId": "kou-xun"
+        },
+        {
+          "text": "冯异",
+          "personId": "feng-yi"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan",
+            "occurrence": 1
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      },
+      "aliases": [
+        "邓禹",
+        "高密侯"
+      ]
     },
     {
       "id": "ma-cheng",
@@ -267,7 +479,43 @@
         "taiyuan",
         "yecheng"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "李宪",
+          "personId": "li-xian-donghan"
+        },
+        {
+          "text": "来歙",
+          "personId": "lai-she"
+        },
+        {
+          "text": "马援",
+          "personId": "ma-yuan"
+        },
+        {
+          "text": "朱祐",
+          "personId": "zhu-you"
+        },
+        {
+          "text": "杜茂",
+          "personId": "du-mao"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "寿春",
+            "kind": "place",
+            "id": "shouchun"
+          }
+        ]
+      },
+      "aliases": [
+        "马成",
+        "马君迁",
+        "全椒侯"
+      ]
     },
     {
       "id": "wu-han",
@@ -298,7 +546,67 @@
         "shangqiu",
         "chengdu"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "彭宠",
+          "personId": "peng-chong"
+        },
+        {
+          "text": "邓禹",
+          "personId": "deng-yu"
+        },
+        {
+          "text": "岑彭",
+          "personId": "cen-peng"
+        },
+        {
+          "text": "盖延",
+          "personId": "ge-yan"
+        },
+        {
+          "text": "刘永",
+          "personId": "liu-yong-donghan"
+        },
+        {
+          "text": "隗嚣",
+          "personId": "kui-xiao"
+        },
+        {
+          "text": "公孙述",
+          "personId": "gongsun-shu"
+        },
+        {
+          "text": "马成",
+          "personId": "ma-cheng"
+        },
+        {
+          "text": "马武",
+          "personId": "ma-wu"
+        },
+        {
+          "text": "臧宫",
+          "personId": "zang-gong"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "邯郸",
+            "kind": "place",
+            "id": "handan"
+          },
+          {
+            "text": "成都",
+            "kind": "place",
+            "id": "chengdu"
+          }
+        ]
+      },
+      "aliases": [
+        "吴汉",
+        "广平侯"
+      ]
     },
     {
       "id": "wang-liang",
@@ -330,7 +638,48 @@
         "luoyang",
         "jinan"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "彭宠",
+          "personId": "peng-chong"
+        },
+        {
+          "text": "吴汉",
+          "personId": "wu-han"
+        },
+        {
+          "text": "盖延",
+          "personId": "ge-yan"
+        },
+        {
+          "text": "寇恂",
+          "personId": "kou-xun"
+        },
+        {
+          "text": "杜茂",
+          "personId": "du-mao"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "邯郸",
+            "kind": "place",
+            "id": "handan"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      },
+      "aliases": [
+        "王梁",
+        "王君严",
+        "阜成侯"
+      ]
     },
     {
       "id": "jia-fu-junwen",
@@ -361,7 +710,44 @@
         "beijing",
         "luoyang"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "邓禹",
+          "personId": "deng-yu"
+        },
+        {
+          "text": "朱祐",
+          "personId": "zhu-you"
+        },
+        {
+          "text": "耿弇",
+          "personId": "geng-yan"
+        },
+        {
+          "text": "寇恂",
+          "personId": "kou-xun"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "邯郸",
+            "kind": "place",
+            "id": "handan"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      },
+      "aliases": [
+        "贾复",
+        "贾君文",
+        "胶东侯"
+      ]
     },
     {
       "id": "chen-jun",
@@ -390,7 +776,40 @@
         "xingyang",
         "jinan"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "耿弇",
+          "personId": "geng-yan"
+        },
+        {
+          "text": "吴汉",
+          "personId": "wu-han"
+        },
+        {
+          "text": "杜茂",
+          "personId": "du-mao"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "荥阳",
+            "kind": "place",
+            "id": "xingyang"
+          },
+          {
+            "text": "济南",
+            "kind": "place",
+            "id": "jinan"
+          }
+        ]
+      },
+      "aliases": [
+        "陈俊",
+        "陈子昭",
+        "祝阿侯"
+      ]
     },
     {
       "id": "geng-yan",
@@ -423,7 +842,66 @@
         "jinan",
         "linzi"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "寇恂",
+          "personId": "kou-xun"
+        },
+        {
+          "text": "彭宠",
+          "personId": "peng-chong"
+        },
+        {
+          "text": "景丹",
+          "personId": "jing-dan"
+        },
+        {
+          "text": "吴汉",
+          "personId": "wu-han"
+        },
+        {
+          "text": "陈俊",
+          "personId": "chen-jun"
+        },
+        {
+          "text": "隗嚣",
+          "personId": "kui-xiao"
+        },
+        {
+          "text": "来歙",
+          "personId": "lai-she"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "巨鹿",
+            "kind": "place",
+            "id": "julu"
+          },
+          {
+            "text": "邯郸",
+            "kind": "place",
+            "id": "handan"
+          },
+          {
+            "text": "济南",
+            "kind": "place",
+            "id": "jinan"
+          },
+          {
+            "text": "临淄",
+            "kind": "place",
+            "id": "linzi"
+          }
+        ]
+      },
+      "aliases": [
+        "耿弇",
+        "伯昭",
+        "好畤侯"
+      ]
     },
     {
       "id": "du-mao",
@@ -454,7 +932,52 @@
         "daijun",
         "datong"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "吴汉",
+          "personId": "wu-han"
+        },
+        {
+          "text": "王梁",
+          "personId": "wang-liang"
+        },
+        {
+          "text": "陈俊",
+          "personId": "chen-jun"
+        },
+        {
+          "text": "马武",
+          "personId": "ma-wu"
+        },
+        {
+          "text": "王霸",
+          "personId": "wang-ba"
+        },
+        {
+          "text": "马成",
+          "personId": "ma-cheng"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "晋阳",
+            "kind": "place",
+            "id": "taiyuan"
+          },
+          {
+            "text": "平城",
+            "kind": "place",
+            "id": "datong"
+          }
+        ]
+      },
+      "aliases": [
+        "杜茂",
+        "杜诸公",
+        "参蘧乡侯"
+      ]
     },
     {
       "id": "kou-xun",
@@ -482,7 +1005,47 @@
       "activePlaces": [
         "luoyang"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "耿弇",
+          "personId": "geng-yan"
+        },
+        {
+          "text": "邓禹",
+          "personId": "deng-yu"
+        },
+        {
+          "text": "冯异",
+          "personId": "feng-yi"
+        },
+        {
+          "text": "贾复",
+          "personId": "jia-fu-junwen"
+        },
+        {
+          "text": "杜茂",
+          "personId": "du-mao"
+        },
+        {
+          "text": "隗嚣",
+          "personId": "kui-xiao"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      },
+      "aliases": [
+        "寇恂",
+        "寇子翼",
+        "雍奴侯"
+      ]
     },
     {
       "id": "fu-jun",
@@ -511,7 +1074,48 @@
         "handan",
         "luoyang"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "刘秀",
+          "personId": "liu-xiu"
+        },
+        {
+          "text": "王霸",
+          "personId": "wang-ba"
+        },
+        {
+          "text": "臧宫",
+          "personId": "zang-gong"
+        },
+        {
+          "text": "岑彭",
+          "personId": "cen-peng"
+        },
+        {
+          "text": "贾复",
+          "personId": "jia-fu-junwen"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "邯郸",
+            "kind": "place",
+            "id": "handan"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      },
+      "aliases": [
+        "傅俊",
+        "傅子卫",
+        "昆阳侯"
+      ]
     },
     {
       "id": "cen-peng",
@@ -540,7 +1144,58 @@
         "yecheng",
         "luoyang"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "吴汉",
+          "personId": "wu-han"
+        },
+        {
+          "text": "朱祐",
+          "personId": "zhu-you"
+        },
+        {
+          "text": "贾复",
+          "personId": "jia-fu-junwen"
+        },
+        {
+          "text": "耿弇",
+          "personId": "geng-yan"
+        },
+        {
+          "text": "傅俊",
+          "personId": "fu-jun"
+        },
+        {
+          "text": "臧宫",
+          "personId": "zang-gong"
+        },
+        {
+          "text": "隗嚣",
+          "personId": "kui-xiao"
+        },
+        {
+          "text": "公孙述",
+          "personId": "gongsun-shu"
+        },
+        {
+          "text": "冯异",
+          "personId": "feng-yi"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      },
+      "aliases": [
+        "岑君然",
+        "舞阴侯"
+      ]
     },
     {
       "id": "jian-tan",
@@ -570,7 +1225,55 @@
         "luoyang",
         "yecheng"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "冯异",
+          "personId": "feng-yi"
+        },
+        {
+          "text": "铫期",
+          "personId": "yao-qi"
+        },
+        {
+          "text": "祭遵",
+          "personId": "jia-zun"
+        },
+        {
+          "text": "臧宫",
+          "personId": "zang-gong"
+        },
+        {
+          "text": "王霸",
+          "personId": "wang-ba"
+        },
+        {
+          "text": "耿弇",
+          "personId": "geng-yan"
+        },
+        {
+          "text": "吴汉",
+          "personId": "wu-han"
+        },
+        {
+          "text": "朱祐",
+          "personId": "zhu-you"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      },
+      "aliases": [
+        "坚镡",
+        "坚子伋",
+        "合肥侯"
+      ]
     },
     {
       "id": "feng-yi",
@@ -600,7 +1303,34 @@
         "xingyang",
         "luoyang"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "邓禹",
+          "personId": "deng-yu"
+        },
+        {
+          "text": "寇恂",
+          "personId": "kou-xun"
+        },
+        {
+          "text": "隗嚣",
+          "personId": "kui-xiao"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "邯郸",
+            "kind": "place",
+            "id": "handan"
+          }
+        ]
+      },
+      "aliases": [
+        "冯异",
+        "大树将军"
+      ]
     },
     {
       "id": "wang-ba",
@@ -635,7 +1365,68 @@
         "daijun",
         "datong"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "臧宫",
+          "personId": "zang-gong"
+        },
+        {
+          "text": "傅俊",
+          "personId": "fu-jun"
+        },
+        {
+          "text": "马武",
+          "personId": "ma-wu"
+        },
+        {
+          "text": "吴汉",
+          "personId": "wu-han"
+        },
+        {
+          "text": "杜茂",
+          "personId": "du-mao"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "昆阳",
+            "kind": "place",
+            "id": "kunyang"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          },
+          {
+            "text": "邯郸",
+            "kind": "place",
+            "id": "handan"
+          },
+          {
+            "text": "函谷关",
+            "kind": "place",
+            "id": "hanguguan"
+          },
+          {
+            "text": "荥阳",
+            "kind": "place",
+            "id": "xingyang"
+          },
+          {
+            "text": "平城",
+            "kind": "place",
+            "id": "datong"
+          }
+        ]
+      },
+      "aliases": [
+        "王霸",
+        "王符伯",
+        "淮陵侯"
+      ]
     },
     {
       "id": "zhu-you",
@@ -663,7 +1454,43 @@
         "changan",
         "luoyang"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "坚镡",
+          "personId": "jian-tan"
+        },
+        {
+          "text": "祭遵",
+          "personId": "jia-zun"
+        },
+        {
+          "text": "岑彭",
+          "personId": "cen-peng"
+        },
+        {
+          "text": "吴汉",
+          "personId": "wu-han"
+        },
+        {
+          "text": "臧宫",
+          "personId": "zang-gong"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      },
+      "aliases": [
+        "朱祐",
+        "朱仲先",
+        "鬲侯"
+      ]
     },
     {
       "id": "ren-guang",
@@ -691,7 +1518,43 @@
         "handan",
         "luoyang"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "李忠",
+          "personId": "li-zhong"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "昆阳",
+            "kind": "place",
+            "id": "kunyang"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          },
+          {
+            "text": "巨鹿",
+            "kind": "place",
+            "id": "julu"
+          },
+          {
+            "text": "邯郸",
+            "kind": "place",
+            "id": "handan",
+            "occurrence": 1
+          }
+        ]
+      },
+      "aliases": [
+        "任光",
+        "任伯卿",
+        "阿陵侯"
+      ]
     },
     {
       "id": "jia-zun",
@@ -719,7 +1582,51 @@
       "activePlaces": [
         "changan"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "景丹",
+          "personId": "jing-dan"
+        },
+        {
+          "text": "彭宠",
+          "personId": "peng-chong"
+        },
+        {
+          "text": "耿弇",
+          "personId": "geng-yan"
+        },
+        {
+          "text": "盖延",
+          "personId": "ge-yan"
+        },
+        {
+          "text": "马武",
+          "personId": "ma-wu"
+        },
+        {
+          "text": "隗嚣",
+          "personId": "kui-xiao"
+        },
+        {
+          "text": "冯异",
+          "personId": "feng-yi"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "云台二十八将",
+            "kind": "collection",
+            "id": "yuntai-ershiba-jiang"
+          }
+        ]
+      },
+      "aliases": [
+        "祭遵",
+        "祭弟孙",
+        "颍阳侯"
+      ]
     },
     {
       "id": "li-zhong",
@@ -745,7 +1652,31 @@
         "han"
       ],
       "gender": "male",
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "任光",
+          "personId": "ren-guang"
+        },
+        {
+          "text": "刘秀",
+          "personId": "liu-xiu"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "巨鹿",
+            "kind": "place",
+            "id": "julu"
+          }
+        ]
+      },
+      "aliases": [
+        "李忠",
+        "李仲都",
+        "中水侯"
+      ]
     },
     {
       "id": "jing-dan",
@@ -773,7 +1704,34 @@
         "changan",
         "xingyang"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "耿弇",
+          "personId": "geng-yan"
+        },
+        {
+          "text": "寇恂",
+          "personId": "kou-xun"
+        },
+        {
+          "text": "吴汉",
+          "personId": "wu-han"
+        },
+        {
+          "text": "祭遵",
+          "personId": "jia-zun"
+        },
+        {
+          "text": "朱祐",
+          "personId": "zhu-you"
+        }
+      ],
+      "aliases": [
+        "景丹",
+        "景孙卿",
+        "栎阳侯"
+      ]
     },
     {
       "id": "wan-xiu",
@@ -800,7 +1758,44 @@
       "activePlaces": [
         "handan"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "任光",
+          "personId": "ren-guang"
+        },
+        {
+          "text": "李忠",
+          "personId": "li-zhong"
+        },
+        {
+          "text": "刘秀",
+          "personId": "liu-xiu"
+        },
+        {
+          "text": "坚镡",
+          "personId": "jian-tan"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "邯郸",
+            "kind": "place",
+            "id": "handan"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      },
+      "aliases": [
+        "萬脩",
+        "万君游",
+        "槐里侯"
+      ]
     },
     {
       "id": "ge-yan",
@@ -831,7 +1826,46 @@
         "xuzhou",
         "changan"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "彭宠",
+          "personId": "peng-chong"
+        },
+        {
+          "text": "吴汉",
+          "personId": "wu-han"
+        },
+        {
+          "text": "王梁",
+          "personId": "wang-liang"
+        },
+        {
+          "text": "马武",
+          "personId": "ma-wu"
+        },
+        {
+          "text": "马成",
+          "personId": "ma-cheng"
+        },
+        {
+          "text": "王霸",
+          "personId": "wang-ba"
+        },
+        {
+          "text": "刘永",
+          "personId": "liu-yong-donghan"
+        },
+        {
+          "text": "来歙",
+          "personId": "lai-she"
+        }
+      ],
+      "aliases": [
+        "盖延",
+        "盖巨卿",
+        "安平侯"
+      ]
     },
     {
       "id": "pi-tong",
@@ -858,7 +1892,35 @@
       "activePlaces": [
         "luoyang"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "刘秀",
+          "personId": "liu-xiu"
+        },
+        {
+          "text": "任光",
+          "personId": "ren-guang"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "邯郸",
+            "kind": "place",
+            "id": "handan"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      },
+      "aliases": [
+        "邳伟君",
+        "灵寿侯"
+      ]
     },
     {
       "id": "yao-qi",
@@ -889,7 +1951,36 @@
         "yecheng",
         "luoyang"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "刘秀",
+          "personId": "liu-xiu"
+        },
+        {
+          "text": "邓禹",
+          "personId": "deng-yu"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "邺城",
+            "kind": "place",
+            "id": "yecheng"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      },
+      "aliases": [
+        "铫期",
+        "铫次况",
+        "安成侯"
+      ]
     },
     {
       "id": "liu-zhi-boxian",
@@ -918,7 +2009,48 @@
         "handan",
         "luoyang"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "耿纯",
+          "personId": "geng-chun"
+        },
+        {
+          "text": "坚镡",
+          "personId": "jian-tan"
+        },
+        {
+          "text": "祭遵",
+          "personId": "jia-zun"
+        },
+        {
+          "text": "王霸",
+          "personId": "wang-ba"
+        },
+        {
+          "text": "岑彭",
+          "personId": "cen-peng"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "邯郸",
+            "kind": "place",
+            "id": "handan"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      },
+      "aliases": [
+        "刘植",
+        "刘伯先",
+        "昌城侯"
+      ]
     },
     {
       "id": "geng-chun",
@@ -948,7 +2080,38 @@
         "handan",
         "jinan"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "刘永",
+          "personId": "liu-yong-donghan"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          },
+          {
+            "text": "邯郸",
+            "kind": "place",
+            "id": "handan"
+          },
+          {
+            "text": "济南",
+            "kind": "place",
+            "id": "jinan",
+            "occurrence": 1
+          }
+        ]
+      },
+      "aliases": [
+        "耿纯",
+        "耿伯山",
+        "东光侯"
+      ]
     },
     {
       "id": "zang-gong",
@@ -978,7 +2141,52 @@
         "chengdu",
         "jiangling"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "岑彭",
+          "personId": "cen-peng"
+        },
+        {
+          "text": "耿弇",
+          "personId": "geng-yan"
+        },
+        {
+          "text": "贾复",
+          "personId": "jia-fu-junwen"
+        },
+        {
+          "text": "公孙述",
+          "personId": "gongsun-shu"
+        },
+        {
+          "text": "吴汉",
+          "personId": "wu-han"
+        },
+        {
+          "text": "杨虚侯",
+          "personId": "ma-wu"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "成都",
+            "kind": "place",
+            "id": "chengdu"
+          },
+          {
+            "text": "江陵",
+            "kind": "place",
+            "id": "jiangling"
+          }
+        ]
+      },
+      "aliases": [
+        "臧宫",
+        "臧君翁",
+        "朗陵侯"
+      ]
     },
     {
       "id": "ma-wu",
@@ -1009,7 +2217,61 @@
         "changan",
         "luoyang"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "盖延",
+          "personId": "ge-yan"
+        },
+        {
+          "text": "王霸",
+          "personId": "wang-ba"
+        },
+        {
+          "text": "耿弇",
+          "personId": "geng-yan"
+        },
+        {
+          "text": "邓禹",
+          "personId": "deng-yu"
+        },
+        {
+          "text": "马援",
+          "personId": "ma-yuan"
+        },
+        {
+          "text": "臧宫",
+          "personId": "zang-gong"
+        },
+        {
+          "text": "窦固",
+          "personId": "dou-gu"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "江夏",
+            "kind": "place",
+            "id": "jiangxia"
+          },
+          {
+            "text": "邯郸",
+            "kind": "place",
+            "id": "handan"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      },
+      "aliases": [
+        "马武",
+        "马子张",
+        "杨虚侯"
+      ]
     },
     {
       "id": "liu-long",
@@ -1042,7 +2304,56 @@
         "shangqiu",
         "jiangling"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "冯异",
+          "personId": "feng-yi"
+        },
+        {
+          "text": "吴汉",
+          "personId": "wu-han"
+        },
+        {
+          "text": "盖延",
+          "personId": "ge-yan"
+        },
+        {
+          "text": "李宪",
+          "personId": "li-xian-donghan"
+        },
+        {
+          "text": "马成",
+          "personId": "ma-cheng"
+        },
+        {
+          "text": "岑彭",
+          "personId": "cen-peng"
+        },
+        {
+          "text": "马援",
+          "personId": "ma-yuan"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      },
+      "aliases": [
+        "刘隆",
+        "刘元伯",
+        "慎侯"
+      ]
     }
   ],
   "relatedPeopleRecords": [
@@ -1077,7 +2388,80 @@
         "handan",
         "luoyang"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "阴丽华",
+          "personId": "yin-lihua"
+        },
+        {
+          "text": "任光",
+          "personId": "ren-guang"
+        },
+        {
+          "text": "彭宠",
+          "personId": "peng-chong"
+        },
+        {
+          "text": "吴汉",
+          "personId": "wu-han"
+        },
+        {
+          "text": "寇恂",
+          "personId": "kou-xun"
+        },
+        {
+          "text": "邓禹",
+          "personId": "deng-yu"
+        },
+        {
+          "text": "冯异",
+          "personId": "feng-yi"
+        },
+        {
+          "text": "隗嚣",
+          "personId": "kui-xiao"
+        },
+        {
+          "text": "窦融",
+          "personId": "dou-rong"
+        },
+        {
+          "text": "臧宫",
+          "personId": "zang-gong"
+        },
+        {
+          "text": "公孙述",
+          "personId": "gongsun-shu"
+        },
+        {
+          "text": "耿弇",
+          "personId": "geng-yan"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "昆阳",
+            "kind": "place",
+            "id": "kunyang"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          },
+          {
+            "text": "邯郸",
+            "kind": "place",
+            "id": "handan"
+          }
+        ]
+      },
+      "aliases": [
+        "汉光武帝",
+        "刘秀"
+      ]
     }
   ],
   "resolvedRelations": [
@@ -1188,7 +2572,31 @@
           "note": "六月己未，即皇帝位于鄗，改年爲建武元年，大赦天下，改鄗爲高邑",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "刘秀",
+            "personId": "liu-xiu"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ],
+        "result": [
+          {
+            "text": "刘秀",
+            "personId": "liu-xiu"
+          },
+          {
+            "text": "东汉",
+            "kind": "era",
+            "id": "eastern-han"
+          }
+        ]
+      }
     },
     {
       "id": "kunyang-zhizhan",
@@ -1235,7 +2643,16 @@
           "part": "光武帝纪上",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "昆阳",
+            "kind": "place",
+            "id": "kunyang"
+          }
+        ]
+      }
     }
   ]
 }

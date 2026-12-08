@@ -259,7 +259,27 @@
           "part": "卷80·列传第三十 来济",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "许敬宗",
+            "personId": "xu-jingzong"
+          },
+          {
+            "text": "李义府",
+            "personId": "li-yi-fu"
+          },
+          {
+            "text": "韩瑗",
+            "personId": "han-yuan"
+          },
+          {
+            "text": "褚遂良",
+            "personId": "chu-sui-liang"
+          }
+        ]
+      }
     },
     {
       "id": "mo-yu-zhen",
@@ -338,5 +358,44 @@
       "part": "卷201·唐纪十七",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "高智周",
+      "personId": "gao-zhi-zhou"
+    },
+    {
+      "text": "郝处俊",
+      "personId": "hao-chu-jun"
+    },
+    {
+      "text": "房玄龄",
+      "personId": "fang-xuan-ling"
+    },
+    {
+      "text": "褚遂良",
+      "personId": "chu-sui-liang"
+    },
+    {
+      "text": "许敬宗",
+      "personId": "xu-jingzong"
+    },
+    {
+      "text": "韩瑗",
+      "personId": "han-yuan"
+    },
+    {
+      "text": "李义府",
+      "personId": "li-yi-fu"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "扬州",
+        "kind": "place",
+        "id": "yangzhou"
+      }
+    ]
+  }
 }

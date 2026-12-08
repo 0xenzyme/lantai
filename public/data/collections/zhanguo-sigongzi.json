@@ -1,4 +1,68 @@
 {
+  "proseLinks": {
+    "body": [
+      {
+        "text": "平原君",
+        "personId": "zhao-sheng"
+      },
+      {
+        "text": "信陵君",
+        "personId": "wei-wuji"
+      },
+      {
+        "text": "春申君",
+        "personId": "huang-xie"
+      },
+      {
+        "text": "函谷关",
+        "kind": "place",
+        "id": "hanguguan"
+      },
+      {
+        "text": "邯郸",
+        "kind": "place",
+        "id": "handan"
+      }
+    ],
+    "summary": [
+      {
+        "text": "平原君",
+        "personId": "zhao-sheng"
+      },
+      {
+        "text": "信陵君",
+        "personId": "wei-wuji"
+      }
+    ],
+    "listBasis": [
+      {
+        "text": "平原君",
+        "personId": "zhao-sheng"
+      },
+      {
+        "text": "信陵君",
+        "personId": "wei-wuji"
+      }
+    ],
+    "member:zhao-sheng": [
+      {
+        "text": "平原君",
+        "personId": "zhao-sheng"
+      }
+    ],
+    "member:wei-wuji": [
+      {
+        "text": "信陵君",
+        "personId": "wei-wuji"
+      }
+    ],
+    "member:huang-xie": [
+      {
+        "text": "春申君",
+        "personId": "huang-xie"
+      }
+    ]
+  },
   "id": "zhanguo-sigongzi",
   "status": "published",
   "name": "战国四公子",
@@ -119,7 +183,35 @@
         "xianyang",
         "kaifeng"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "靖郭君",
+          "personId": "tian-ying"
+        },
+        {
+          "text": "苏代",
+          "personId": "su-dai"
+        },
+        {
+          "text": "魏昭王",
+          "personId": "wei-zhaowang"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "函谷关",
+            "kind": "place",
+            "id": "hanguguan"
+          }
+        ]
+      },
+      "aliases": [
+        "孟尝君",
+        "田文",
+        "薛公"
+      ]
     },
     {
       "id": "zhao-sheng",
@@ -146,7 +238,71 @@
       "activePlaces": [
         "handan"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "赵惠文王",
+          "personId": "zhao-he"
+        },
+        {
+          "text": "孝成王",
+          "personId": "zhao-xiaochengwang"
+        },
+        {
+          "text": "赵奢",
+          "personId": "zhao-she"
+        },
+        {
+          "text": "廉颇",
+          "personId": "lian-po"
+        },
+        {
+          "text": "毛遂",
+          "personId": "mao-sui"
+        },
+        {
+          "text": "白起",
+          "personId": "bai-qi"
+        },
+        {
+          "text": "虞卿",
+          "personId": "yu-qing"
+        },
+        {
+          "text": "信陵君",
+          "personId": "wei-wuji"
+        },
+        {
+          "text": "公孙龙",
+          "personId": "gongsun-long"
+        },
+        {
+          "text": "范雎",
+          "personId": "fan-ju"
+        },
+        {
+          "text": "秦昭王",
+          "personId": "ying-ji"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "长平",
+            "kind": "place",
+            "id": "changping"
+          },
+          {
+            "text": "邯郸",
+            "kind": "place",
+            "id": "handan",
+            "occurrence": 1
+          }
+        ]
+      },
+      "aliases": [
+        "平原君"
+      ]
     },
     {
       "id": "wei-wuji",
@@ -177,7 +333,43 @@
         "handan",
         "hanguguan"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "魏安釐王",
+          "personId": "wei-anxiwang"
+        },
+        {
+          "text": "侯嬴",
+          "personId": "hou-ying"
+        },
+        {
+          "text": "平原君",
+          "personId": "zhao-sheng"
+        },
+        {
+          "text": "蒙骜",
+          "personId": "meng-ao"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "邯郸",
+            "kind": "place",
+            "id": "handan"
+          },
+          {
+            "text": "函谷关",
+            "kind": "place",
+            "id": "hanguguan"
+          }
+        ]
+      },
+      "aliases": [
+        "信陵君",
+        "魏无忌"
+      ]
     },
     {
       "id": "huang-xie",
@@ -206,7 +398,48 @@
         "hanguguan",
         "suzhou"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "楚顷襄王",
+          "personId": "chu-qingxiangwang"
+        },
+        {
+          "text": "秦昭王",
+          "personId": "ying-ji"
+        },
+        {
+          "text": "白起",
+          "personId": "bai-qi"
+        },
+        {
+          "text": "楚考烈王",
+          "personId": "chu-kaoliewang"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "邯郸",
+            "kind": "place",
+            "id": "handan"
+          },
+          {
+            "text": "函谷关",
+            "kind": "place",
+            "id": "hanguguan"
+          },
+          {
+            "text": "寿春",
+            "kind": "place",
+            "id": "shouchun"
+          }
+        ]
+      },
+      "aliases": [
+        "春申君",
+        "黄歇"
+      ]
     }
   ],
   "resolvedRelations": [
@@ -278,7 +511,20 @@
           "part": "卷四十三·卷043）",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "春申君",
+            "personId": "huang-xie"
+          },
+          {
+            "text": "函谷关",
+            "kind": "place",
+            "id": "hanguguan"
+          }
+        ]
+      }
     },
     {
       "id": "xinlingjun-hezong",
@@ -336,7 +582,35 @@
           "part": "卷七十七·卷077）",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "蒙骜",
+            "personId": "meng-ao"
+          },
+          {
+            "text": "信陵君",
+            "personId": "wei-wuji"
+          },
+          {
+            "text": "函谷关",
+            "kind": "place",
+            "id": "hanguguan"
+          }
+        ],
+        "result": [
+          {
+            "text": "信陵君",
+            "personId": "wei-wuji"
+          },
+          {
+            "text": "函谷关",
+            "kind": "place",
+            "id": "hanguguan"
+          }
+        ]
+      }
     }
   ]
 }

@@ -187,7 +187,19 @@
           "part": "熹宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "魏忠贤",
+            "personId": "wei-zhongxian"
+          },
+          {
+            "text": "魏广微",
+            "personId": "wei-guangwei"
+          }
+        ]
+      }
     },
     {
       "id": "donglin-dangjin",
@@ -201,7 +213,15 @@
           "part": "熹宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "左光斗",
+            "personId": "zuo-guangdou"
+          }
+        ]
+      }
     },
     {
       "id": "yang-lian-zhaoyu",
@@ -216,7 +236,15 @@
           "part": "杨涟传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "左光斗",
+            "personId": "zuo-guangdou"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -229,6 +257,24 @@
       "work": "明史",
       "part": "熹宗本纪",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "郑贵妃",
+      "personId": "zheng-guifei"
+    },
+    {
+      "text": "左光斗",
+      "personId": "zuo-guangdou"
+    },
+    {
+      "text": "魏忠贤",
+      "personId": "wei-zhongxian"
+    },
+    {
+      "text": "魏广微",
+      "personId": "wei-guangwei"
     }
   ]
 }

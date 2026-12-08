@@ -170,7 +170,20 @@
           "part": "卷三百一十一·吕夷简传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "吕蒙正",
+            "personId": "lv-mengzheng"
+          },
+          {
+            "text": "寿春",
+            "kind": "place",
+            "id": "shouchun"
+          }
+        ]
+      }
     },
     {
       "id": "lv-yijian-baixiang",
@@ -200,7 +213,20 @@
           "part": "卷三百一十一·吕夷简传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "范仲淹",
+            "personId": "fan-zhongyan"
+          },
+          {
+            "text": "西夏",
+            "kind": "era",
+            "id": "xixia"
+          }
+        ]
+      }
     },
     {
       "id": "lv-yijian-shishi",
@@ -234,5 +260,33 @@
       "part": "卷九十八至卷一百五十二",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "吕蒙正",
+      "personId": "lv-mengzheng"
+    },
+    {
+      "text": "宋仁宗",
+      "personId": "zhao-zhen"
+    },
+    {
+      "text": "范仲淹",
+      "personId": "fan-zhongyan"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "寿春",
+        "kind": "place",
+        "id": "shouchun"
+      },
+      {
+        "text": "西夏",
+        "kind": "era",
+        "id": "xixia"
+      }
+    ]
+  }
 }

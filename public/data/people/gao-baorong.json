@@ -97,7 +97,15 @@
           "part": "卷101·荆南二·高保融世家·乾祐元年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "高从诲",
+            "personId": "gao-conghui"
+          }
+        ]
+      }
     },
     {
       "id": "made-nanping-prince",
@@ -131,7 +139,15 @@
           "part": "卷69·南平世家·高保融",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "柴荣",
+            "personId": "chai-rong"
+          }
+        ]
+      }
     },
     {
       "id": "sends-three-tributes",
@@ -169,5 +185,37 @@
       "part": "卷69·南平世家·高保融",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "南平文献王",
+      "personId": "gao-conghui"
+    },
+    {
+      "text": "高保勖",
+      "personId": "gao-baoxu"
+    },
+    {
+      "text": "柴荣",
+      "personId": "chai-rong"
+    },
+    {
+      "text": "高继冲",
+      "personId": "gao-jichong"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "江陵",
+        "kind": "place",
+        "id": "jiangling"
+      },
+      {
+        "text": "宋朝",
+        "kind": "era",
+        "id": "song"
+      }
+    ]
+  }
 }

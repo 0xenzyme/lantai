@@ -93,7 +93,15 @@
           "part": "卷068·霍光金日磾传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "霍光",
+            "personId": "huo-guang"
+          }
+        ]
+      }
     },
     {
       "id": "si-bo-lu",
@@ -125,7 +133,15 @@
           "part": "卷068·霍光金日磾传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "魏相",
+            "personId": "wei-xiang"
+          }
+        ]
+      }
     },
     {
       "id": "yuan-wang",
@@ -184,6 +200,16 @@
       "work": "汉书",
       "part": "卷008·宣帝纪",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "霍光",
+      "personId": "huo-guang"
+    },
+    {
+      "text": "魏相",
+      "personId": "wei-xiang"
     }
   ]
 }

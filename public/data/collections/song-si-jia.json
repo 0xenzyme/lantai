@@ -1,4 +1,78 @@
 {
+  "proseLinks": {
+    "body": [
+      {
+        "text": "蔡襄",
+        "personId": "cai-xiang"
+      }
+    ],
+    "summary": [
+      {
+        "text": "蔡襄",
+        "personId": "cai-xiang"
+      }
+    ],
+    "listBasis": [
+      {
+        "text": "苏轼",
+        "personId": "su-shi"
+      },
+      {
+        "text": "黄庭坚",
+        "personId": "huang-tingjian"
+      },
+      {
+        "text": "米芾",
+        "personId": "mi-fu"
+      },
+      {
+        "text": "蔡襄",
+        "personId": "cai-xiang"
+      },
+      {
+        "text": "蔡京",
+        "personId": "cai-jing"
+      }
+    ],
+    "member:su-shi": [
+      {
+        "text": "黄庭坚",
+        "personId": "huang-tingjian"
+      }
+    ],
+    "history:0": [
+      {
+        "text": "蔡襄",
+        "personId": "cai-xiang"
+      },
+      {
+        "text": "苏轼",
+        "personId": "su-shi"
+      },
+      {
+        "text": "黄庭坚",
+        "personId": "huang-tingjian"
+      },
+      {
+        "text": "米芾",
+        "personId": "mi-fu"
+      }
+    ],
+    "alternate:0": [
+      {
+        "text": "蔡京",
+        "personId": "cai-jing"
+      },
+      {
+        "text": "蔡襄",
+        "personId": "cai-xiang"
+      },
+      {
+        "text": "米芾",
+        "personId": "mi-fu"
+      }
+    ]
+  },
   "id": "song-si-jia",
   "status": "published",
   "name": "宋四家",
@@ -164,7 +238,69 @@
       "activePlaces": [
         "fengxiang"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "苏洵",
+          "personId": "su-xun"
+        },
+        {
+          "text": "苏辙",
+          "personId": "su-zhe"
+        },
+        {
+          "text": "欧阳修",
+          "personId": "ou-yangxiu"
+        },
+        {
+          "text": "王安石",
+          "personId": "wang-anshi"
+        },
+        {
+          "text": "司马光",
+          "personId": "sima-guang"
+        },
+        {
+          "text": "程颐",
+          "personId": "cheng-yi"
+        },
+        {
+          "text": "章惇",
+          "personId": "zhang-dun"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "熙宁变法",
+            "kind": "event",
+            "id": "xining-bianfa"
+          },
+          {
+            "text": "徐州",
+            "kind": "place",
+            "id": "xuzhou",
+            "occurrence": 1
+          },
+          {
+            "text": "免役法",
+            "kind": "concept",
+            "id": "qingmiao-yifa"
+          },
+          {
+            "text": "宋四家",
+            "kind": "collection",
+            "id": "song-si-jia"
+          }
+        ]
+      },
+      "aliases": [
+        "苏轼",
+        "苏子瞻",
+        "苏东坡",
+        "东坡居士",
+        "苏文忠"
+      ]
     },
     {
       "id": "huang-tingjian",
@@ -198,7 +334,44 @@
       "activePlaces": [
         "kaifeng"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "苏轼",
+          "personId": "su-shi"
+        },
+        {
+          "text": "秦观",
+          "personId": "qin-guan"
+        },
+        {
+          "text": "晁补之",
+          "personId": "chao-buzhi"
+        },
+        {
+          "text": "张耒",
+          "personId": "zhang-lei"
+        },
+        {
+          "text": "赵挺之",
+          "personId": "zhao-tingzhi"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "国子监",
+            "kind": "concept",
+            "id": "shuyuan-taixue"
+          }
+        ]
+      },
+      "aliases": [
+        "黄鲁直",
+        "山谷道人",
+        "涪翁",
+        "黄文节"
+      ]
     },
     {
       "id": "mi-fu",
@@ -226,7 +399,20 @@
       "activePlaces": [
         "kaifeng"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "王安石",
+          "personId": "wang-anshi"
+        },
+        {
+          "text": "苏轼",
+          "personId": "su-shi"
+        }
+      ],
+      "aliases": [
+        "米南宫"
+      ]
     },
     {
       "id": "cai-xiang",
@@ -264,7 +450,45 @@
         "fuzhou",
         "hangzhou"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "欧阳修",
+          "personId": "ou-yangxiu"
+        },
+        {
+          "text": "宋仁宗",
+          "personId": "zhao-zhen"
+        },
+        {
+          "text": "苏轼",
+          "personId": "su-shi"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "福州",
+            "kind": "place",
+            "id": "fuzhou"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          },
+          {
+            "text": "苏黄米蔡",
+            "kind": "collection",
+            "id": "song-si-jia"
+          }
+        ]
+      },
+      "aliases": [
+        "蔡君谟",
+        "蔡忠惠",
+        "端明先生"
+      ]
     }
   ],
   "relatedPeopleRecords": [
@@ -301,7 +525,44 @@
         "hangzhou",
         "changsha"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "章惇",
+          "personId": "zhang-dun"
+        },
+        {
+          "text": "童贯",
+          "personId": "tong-guan"
+        },
+        {
+          "text": "宋徽宗",
+          "personId": "zhao-ji"
+        },
+        {
+          "text": "王黼",
+          "personId": "wang-fu"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "免役法",
+            "kind": "concept",
+            "id": "qingmiao-yifa"
+          },
+          {
+            "text": "长沙",
+            "kind": "place",
+            "id": "changsha"
+          }
+        ]
+      },
+      "aliases": [
+        "蔡京",
+        "蔡元长",
+        "蔡太师"
+      ]
     }
   ],
   "resolvedRelations": [

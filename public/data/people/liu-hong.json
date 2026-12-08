@@ -402,7 +402,15 @@
           "part": "卷60下·蔡邕列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "蔡邕",
+            "personId": "cai-yong"
+          }
+        ]
+      }
     },
     {
       "id": "zhuide-fu",
@@ -415,7 +423,15 @@
           "part": "卷10下·皇后纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王美人",
+            "personId": "wang-meiren"
+          }
+        ]
+      }
     },
     {
       "id": "lingyi-song",
@@ -428,7 +444,15 @@
           "part": "卷10下·皇后纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王美人",
+            "personId": "wang-meiren"
+          }
+        ]
+      }
     }
   ],
   "experiences": [
@@ -449,7 +473,15 @@
           "part": "卷69·窦何列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "窦武",
+            "personId": "dou-wu"
+          }
+        ]
+      }
     },
     {
       "id": "xiping-shijing",
@@ -468,7 +500,15 @@
           "part": "卷60下·蔡邕列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "蔡邕",
+            "personId": "cai-yong"
+          }
+        ]
+      }
     },
     {
       "id": "xidi-maiguan",
@@ -501,7 +541,27 @@
           "part": "卷71·皇甫嵩列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "张角",
+            "personId": "zhang-jiao"
+          },
+          {
+            "text": "皇甫嵩",
+            "personId": "huangfu-song"
+          },
+          {
+            "text": "卢植",
+            "personId": "lu-zhi-192"
+          },
+          {
+            "text": "朱儁",
+            "personId": "zhu-jun"
+          }
+        ]
+      }
     },
     {
       "id": "xiyuan-baxiaowei",
@@ -569,5 +629,64 @@
       "part": "卷056·汉纪四十八",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "窦武",
+      "personId": "dou-wu"
+    },
+    {
+      "text": "陈蕃",
+      "personId": "chen-fan"
+    },
+    {
+      "text": "蔡邕",
+      "personId": "cai-yong"
+    },
+    {
+      "text": "张让",
+      "personId": "zhang-rang"
+    },
+    {
+      "text": "赵忠",
+      "personId": "zhao-zhong"
+    },
+    {
+      "text": "王美人",
+      "personId": "wang-meiren"
+    },
+    {
+      "text": "董太后",
+      "personId": "dong-hou-lingdi"
+    },
+    {
+      "text": "张角",
+      "personId": "zhang-jiao"
+    },
+    {
+      "text": "皇甫嵩",
+      "personId": "huangfu-song"
+    },
+    {
+      "text": "何进",
+      "personId": "he-jin"
+    },
+    {
+      "text": "卢植",
+      "personId": "lu-zhi-192"
+    },
+    {
+      "text": "朱儁",
+      "personId": "zhu-jun"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

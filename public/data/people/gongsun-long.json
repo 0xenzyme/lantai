@@ -109,7 +109,15 @@
           "part": "卷003",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "平原君",
+            "personId": "zhao-sheng"
+          }
+        ]
+      }
     },
     {
       "id": "gslong-kongchuan",
@@ -137,7 +145,19 @@
           "part": "卷003",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "平原君",
+            "personId": "zhao-sheng"
+          },
+          {
+            "text": "邹衍",
+            "personId": "zou-yan"
+          }
+        ]
+      }
     },
     {
       "id": "gslong-yanbing",
@@ -163,7 +183,15 @@
           "part": "平原君虞卿列傳",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "平原君",
+            "personId": "zhao-sheng"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -202,5 +230,24 @@
       "part": "六國年表",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "平原君",
+      "personId": "zhao-sheng"
+    },
+    {
+      "text": "邹衍",
+      "personId": "zou-yan"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "邯郸之围",
+        "kind": "event",
+        "id": "wei-ba-handan"
+      }
+    ]
+  }
 }

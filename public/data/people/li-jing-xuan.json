@@ -257,7 +257,19 @@
           "part": "卷81·列传第三十一 李敬玄",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "马周",
+            "personId": "ma-zhou"
+          },
+          {
+            "text": "许敬宗",
+            "personId": "xu-jingzong"
+          }
+        ]
+      }
     },
     {
       "id": "zongzhang-tongpin",
@@ -281,7 +293,15 @@
           "part": "卷5·本纪第五 高宗下",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "张文瓘",
+            "personId": "zhang-wenguan"
+          }
+        ]
+      }
     },
     {
       "id": "yifeng-zhongshu",
@@ -305,7 +325,15 @@
           "part": "卷106·列传第三十一 李敬玄",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘仁轨",
+            "personId": "liu-ren-gui"
+          }
+        ]
+      }
     },
     {
       "id": "qinghai-zhanbai",
@@ -351,7 +379,16 @@
           "part": "卷202·唐纪十八",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "扬州",
+            "kind": "place",
+            "id": "yangzhou"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -400,5 +437,44 @@
       "part": "卷202·唐纪十八",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "马周",
+      "personId": "ma-zhou"
+    },
+    {
+      "text": "许敬宗",
+      "personId": "xu-jingzong"
+    },
+    {
+      "text": "张文瓘",
+      "personId": "zhang-wenguan"
+    },
+    {
+      "text": "裴行俭",
+      "personId": "pei-xing-jian"
+    },
+    {
+      "text": "戴至德",
+      "personId": "dai-zhide"
+    },
+    {
+      "text": "刘仁轨",
+      "personId": "liu-ren-gui"
+    },
+    {
+      "text": "黑齿常之",
+      "personId": "heichi-changzhi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "扬州",
+        "kind": "place",
+        "id": "yangzhou"
+      }
+    ]
+  }
 }

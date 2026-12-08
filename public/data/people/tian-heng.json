@@ -143,7 +143,15 @@
           "part": "项羽本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "田荣",
+            "personId": "tian-rong"
+          }
+        ]
+      }
     },
     {
       "id": "li-tian-guang",
@@ -164,7 +172,15 @@
           "part": "项羽本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "田荣",
+            "personId": "tian-rong"
+          }
+        ]
+      }
     },
     {
       "id": "peng-li-sheng",
@@ -184,7 +200,20 @@
           "part": "卷001·高帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "韩信",
+            "personId": "han-xin"
+          },
+          {
+            "text": "临淄",
+            "kind": "place",
+            "id": "linzi"
+          }
+        ]
+      }
     },
     {
       "id": "zi-li-qi-wang",
@@ -204,7 +233,19 @@
           "part": "卷001·高帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "韩信",
+            "personId": "han-xin"
+          },
+          {
+            "text": "彭越",
+            "personId": "peng-yue"
+          }
+        ]
+      }
     },
     {
       "id": "ru-hai-zi-jing",
@@ -243,5 +284,32 @@
       "part": "卷001·高帝纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "田儋",
+      "personId": "tian-dan-qiwang"
+    },
+    {
+      "text": "田荣",
+      "personId": "tian-rong"
+    },
+    {
+      "text": "韩信",
+      "personId": "han-xin"
+    },
+    {
+      "text": "彭越",
+      "personId": "peng-yue"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "临淄",
+        "kind": "place",
+        "id": "linzi"
+      }
+    ]
+  }
 }

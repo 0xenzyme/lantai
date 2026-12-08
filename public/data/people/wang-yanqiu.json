@@ -110,7 +110,15 @@
           "part": "卷276·后唐纪五·天成三年唐河",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王都",
+            "personId": "wang-du"
+          }
+        ]
+      }
     },
     {
       "id": "takes-dingzhou",
@@ -130,7 +138,15 @@
           "part": "卷46·杂传第三十四·王晏球传末",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王都",
+            "personId": "wang-du"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -149,5 +165,24 @@
       "part": "卷46·杂传第三十四·王晏球",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "李嗣源",
+      "personId": "li-siyuan"
+    },
+    {
+      "text": "王都",
+      "personId": "wang-du"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

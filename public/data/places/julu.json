@@ -19,6 +19,21 @@
     "qin",
     "eastern-han"
   ],
+  "proseLinks": {
+    "summary": [
+      {
+        "text": "项羽",
+        "personId": "xiang-yu"
+      }
+    ],
+    "role:0": [
+      {
+        "text": "巨鹿之战",
+        "kind": "event",
+        "id": "julu-zhizhan"
+      }
+    ]
+  },
   "contractVersion": 1,
   "eraRoles": [
     {
@@ -94,7 +109,37 @@
           "part": "卷007 項羽本紀",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "章邯",
+            "personId": "zhang-han"
+          },
+          {
+            "text": "项羽",
+            "personId": "xiang-yu"
+          },
+          {
+            "text": "王离",
+            "personId": "wang-li"
+          }
+        ],
+        "result": [
+          {
+            "text": "项羽",
+            "personId": "xiang-yu"
+          },
+          {
+            "text": "王离",
+            "personId": "wang-li"
+          },
+          {
+            "text": "章邯",
+            "personId": "zhang-han"
+          }
+        ]
+      }
     },
     {
       "id": "huangjin-zhi-luan",
@@ -145,7 +190,30 @@
           "note": "訛言「蒼天已死，黃天當立，歲在甲子，天下大吉」……中平元年，大方馬元義等先收荊、楊數萬人",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "张角",
+            "personId": "zhang-jiao"
+          },
+          {
+            "text": "皇甫嵩",
+            "personId": "huangfu-song"
+          },
+          {
+            "text": "朱儁",
+            "personId": "zhu-jun"
+          }
+        ],
+        "result": [
+          {
+            "text": "东汉",
+            "kind": "era",
+            "id": "eastern-han"
+          }
+        ]
+      }
     }
   ],
   "people": [
@@ -179,6 +247,14 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "qin"
+      ],
+      "aliases": [
+        "成安君",
+        "代王",
+        "陈馀"
+      ],
       "roles": [
         "experience",
         "active"
@@ -213,6 +289,14 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "qin"
+      ],
+      "aliases": [
+        "燕王广",
+        "辽东王",
+        "韩广"
+      ],
       "roles": [
         "experience"
       ],
@@ -251,6 +335,9 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "qin"
+      ],
       "roles": [
         "experience",
         "active"
@@ -288,6 +375,13 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "qin"
+      ],
+      "aliases": [
+        "王离",
+        "武城侯"
+      ],
       "roles": [
         "event",
         "experience",
@@ -332,6 +426,17 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "warring-states",
+        "qin",
+        "western-han"
+      ],
+      "aliases": [
+        "项羽",
+        "项籍",
+        "项王",
+        "西楚霸王"
+      ],
       "roles": [
         "event",
         "experience",
@@ -370,6 +475,13 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "qin"
+      ],
+      "aliases": [
+        "楚怀王",
+        "义帝"
+      ],
       "roles": [
         "event"
       ],
@@ -401,6 +513,16 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "warring-states",
+        "qin",
+        "western-han"
+      ],
+      "aliases": [
+        "常山王",
+        "赵景王",
+        "张耳"
+      ],
       "roles": [
         "experience",
         "active"
@@ -434,6 +556,13 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "qin"
+      ],
+      "aliases": [
+        "章邯",
+        "雍王"
+      ],
       "roles": [
         "event",
         "experience",
@@ -465,6 +594,14 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "qin"
+      ],
+      "aliases": [
+        "赵王歇",
+        "代王",
+        "赵歇"
+      ],
       "roles": [
         "experience",
         "active"
@@ -506,6 +643,15 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "western-han",
+        "xin",
+        "eastern-han"
+      ],
+      "aliases": [
+        "汉光武帝",
+        "刘秀"
+      ],
       "roles": [
         "active"
       ]
@@ -537,6 +683,14 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "eastern-han"
+      ],
+      "aliases": [
+        "李忠",
+        "李仲都",
+        "中水侯"
+      ],
       "roles": [
         "experience"
       ],
@@ -575,6 +729,14 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "eastern-han"
+      ],
+      "aliases": [
+        "铫期",
+        "铫次况",
+        "安成侯"
+      ],
       "roles": [
         "experience"
       ],
@@ -609,6 +771,13 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "eastern-han"
+      ],
+      "aliases": [
+        "皇甫嵩",
+        "皇甫义真"
+      ],
       "roles": [
         "event",
         "experience"
@@ -646,6 +815,12 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "eastern-han"
+      ],
+      "aliases": [
+        "汉灵帝"
+      ],
       "roles": [
         "event",
         "experience"
@@ -679,6 +854,13 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "eastern-han"
+      ],
+      "aliases": [
+        "张角",
+        "天公将军"
+      ],
       "roles": [
         "event",
         "experience"
@@ -712,6 +894,13 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "eastern-han"
+      ],
+      "aliases": [
+        "张梁",
+        "人公将军"
+      ],
       "roles": [
         "experience"
       ],
@@ -746,6 +935,14 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "eastern-han"
+      ],
+      "aliases": [
+        "朱儁",
+        "朱公伟",
+        "钱塘侯"
+      ],
       "roles": [
         "event",
         "experience"
@@ -758,9 +955,24 @@
   "collectionRecords": [],
   "eraBreakdown": [
     {
+      "eraId": "warring-states",
+      "eraName": "战国",
+      "eventCount": 0
+    },
+    {
       "eraId": "qin",
       "eraName": "秦",
       "eventCount": 1
+    },
+    {
+      "eraId": "western-han",
+      "eraName": "西汉",
+      "eventCount": 0
+    },
+    {
+      "eraId": "xin",
+      "eraName": "新",
+      "eventCount": 0
     },
     {
       "eraId": "eastern-han",

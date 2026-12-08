@@ -132,7 +132,19 @@
           "part": "吴书·贺全吕周钟离传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "陆逊",
+            "personId": "lu-xun"
+          },
+          {
+            "text": "曹休",
+            "personId": "cao-xiu"
+          }
+        ]
+      }
     },
     {
       "id": "chiwu-youdama",
@@ -164,6 +176,20 @@
       "work": "三国志",
       "part": "吴书·吴主传",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "孙权",
+      "personId": "sun-quan"
+    },
+    {
+      "text": "陆逊",
+      "personId": "lu-xun"
+    },
+    {
+      "text": "曹休",
+      "personId": "cao-xiu"
     }
   ]
 }

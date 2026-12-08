@@ -129,7 +129,16 @@
           "part": "卷一百八十五·唐纪一",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "江陵",
+            "kind": "place",
+            "id": "jiangling"
+          }
+        ]
+      }
     },
     {
       "id": "zhusha-dachen",
@@ -199,5 +208,25 @@
       "part": "卷一百八十九·唐纪五",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "林士弘",
+      "personId": "lin-shihong"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "江陵",
+        "kind": "place",
+        "id": "jiangling"
+      },
+      {
+        "text": "长沙",
+        "kind": "place",
+        "id": "changsha"
+      }
+    ]
+  }
 }

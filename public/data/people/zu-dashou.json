@@ -137,7 +137,19 @@
           "part": "卷259·袁崇焕传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "孙承宗",
+            "personId": "sun-chengzong"
+          },
+          {
+            "text": "袁崇焕",
+            "personId": "yuan-chonghuan"
+          }
+        ]
+      }
     },
     {
       "id": "zu-dashou-ningyuan",
@@ -157,7 +169,15 @@
           "part": "卷259·袁崇焕传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "努尔哈赤",
+            "personId": "nu-er-ha-chi"
+          }
+        ]
+      }
     },
     {
       "id": "zu-dashou-dongkui",
@@ -182,7 +202,20 @@
           "part": "卷23·庄烈帝本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "袁崇焕",
+            "personId": "yuan-chonghuan"
+          },
+          {
+            "text": "山海关",
+            "kind": "place",
+            "id": "shanhaiguan"
+          }
+        ]
+      }
     },
     {
       "id": "zu-dashou-dalinghe",
@@ -212,7 +245,15 @@
           "part": "卷234·祖大寿传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "何可纲",
+            "personId": "he-kegang"
+          }
+        ]
+      }
     },
     {
       "id": "zu-dashou-jinzhou",
@@ -271,5 +312,45 @@
       "part": "卷234·祖大寿传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "孙承宗",
+      "personId": "sun-chengzong"
+    },
+    {
+      "text": "袁崇焕",
+      "personId": "yuan-chonghuan"
+    },
+    {
+      "text": "努尔哈赤",
+      "personId": "nu-er-ha-chi"
+    },
+    {
+      "text": "满桂",
+      "personId": "man-gui"
+    },
+    {
+      "text": "皇太极",
+      "personId": "hong-taiji"
+    },
+    {
+      "text": "何可纲",
+      "personId": "he-kegang"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "大清",
+        "kind": "era",
+        "id": "qing"
+      },
+      {
+        "text": "山海关",
+        "kind": "place",
+        "id": "shanhaiguan"
+      }
+    ]
+  }
 }

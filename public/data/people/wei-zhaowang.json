@@ -114,7 +114,15 @@
           "part": "卷004",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "白起",
+            "personId": "bai-qi"
+          }
+        ]
+      }
     },
     {
       "id": "weizhao-hedong",
@@ -152,7 +160,15 @@
           "part": "卷004",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "白起",
+            "personId": "bai-qi"
+          }
+        ]
+      }
     },
     {
       "id": "weizhao-qi",
@@ -186,5 +202,28 @@
       "part": "卷004",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "魏襄王",
+      "personId": "wei-xiangwang"
+    },
+    {
+      "text": "白起",
+      "personId": "bai-qi"
+    },
+    {
+      "text": "安釐王",
+      "personId": "wei-anxiwang"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "临淄",
+        "kind": "place",
+        "id": "linzi"
+      }
+    ]
+  }
 }

@@ -53,7 +53,15 @@
           "part": "秦始皇本紀",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "秦始皇",
+            "personId": "ying-zheng"
+          }
+        ]
+      }
     },
     {
       "id": "teng-han",
@@ -67,7 +75,15 @@
           "part": "秦始皇本紀",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "秦始皇",
+            "personId": "ying-zheng"
+          }
+        ]
+      }
     },
     {
       "id": "teng-han-fall",
@@ -94,6 +110,12 @@
       "work": "史記",
       "part": "秦始皇本紀",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "秦王政",
+      "personId": "ying-zheng"
     }
   ]
 }

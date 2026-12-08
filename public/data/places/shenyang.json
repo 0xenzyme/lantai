@@ -86,7 +86,20 @@
           "note": "天命四年杜松军出抚顺、萨尔浒，四日破三路明兵",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "刘綎",
+            "personId": "liu-ting"
+          },
+          {
+            "text": "大清",
+            "kind": "era",
+            "id": "qing"
+          }
+        ]
+      }
     },
     {
       "id": "daqing-jianguo",
@@ -131,7 +144,27 @@
           "note": "以上功德隆，宜正位號……四月，合疏上尊號，改元崇德。禮成，敘功，詔科爾沁部設扎薩克五",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "皇太极",
+            "personId": "hong-taiji"
+          },
+          {
+            "text": "大清",
+            "kind": "era",
+            "id": "qing"
+          }
+        ],
+        "result": [
+          {
+            "text": "大清",
+            "kind": "era",
+            "id": "qing"
+          }
+        ]
+      }
     },
     {
       "id": "lifanyuan-sheli",
@@ -175,7 +208,15 @@
           "note": "崇德三年六月记始设理藩院，专治蒙古诸部事。",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "皇太极",
+            "personId": "hong-taiji"
+          }
+        ]
+      }
     },
     {
       "id": "dongbei-yizhi",
@@ -264,7 +305,23 @@
           "part": "九一八事变相关章节",
           "kind": "modern"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "沈阳",
+            "kind": "place",
+            "id": "shenyang"
+          }
+        ],
+        "result": [
+          {
+            "text": "沈阳",
+            "kind": "place",
+            "id": "shenyang"
+          }
+        ]
+      }
     }
   ],
   "people": [
@@ -295,6 +352,10 @@
         "birthPlaceId": "shenyang",
         "lane": ""
       },
+      "eraIds": [
+        "ming",
+        "qing"
+      ],
       "roles": [
         "origin"
       ],
@@ -325,6 +386,12 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "ming"
+      ],
+      "aliases": [
+        "刘大刀"
+      ],
       "roles": [
         "event",
         "experience"
@@ -357,6 +424,9 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "ming"
+      ],
       "roles": [
         "event",
         "experience"
@@ -390,6 +460,9 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "ming"
+      ],
       "roles": [
         "event",
         "experience"
@@ -425,6 +498,9 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "ming"
+      ],
       "roles": [
         "event",
         "experience"
@@ -438,6 +514,18 @@
   ],
   "collectionRecords": [
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "杨坚",
+            "personId": "yang-jian"
+          },
+          {
+            "text": "赵匡胤",
+            "personId": "zhao-kuangyin"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "kai-guo-huang-di",
       "name": "开国皇帝",
@@ -676,6 +764,11 @@
       "eraId": "ming",
       "eraName": "明",
       "eventCount": 3
+    },
+    {
+      "eraId": "qing",
+      "eraName": "清",
+      "eventCount": 0
     },
     {
       "eraId": "minguo",

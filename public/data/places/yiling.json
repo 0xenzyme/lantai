@@ -19,6 +19,15 @@
     "warring-states",
     "three-kingdoms"
   ],
+  "proseLinks": {
+    "role:0": [
+      {
+        "text": "夷陵之战",
+        "kind": "event",
+        "id": "yiling-zhizhan"
+      }
+    ]
+  },
   "contractVersion": 1,
   "eraRoles": [
     {
@@ -86,7 +95,31 @@
           "part": "卷四十·楚世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "白起",
+            "personId": "bai-qi"
+          },
+          {
+            "text": "夷陵",
+            "kind": "place",
+            "id": "yiling"
+          }
+        ],
+        "result": [
+          {
+            "text": "白起",
+            "personId": "bai-qi"
+          },
+          {
+            "text": "夷陵",
+            "kind": "place",
+            "id": "yiling"
+          }
+        ]
+      }
     },
     {
       "id": "yiling-zhizhan",
@@ -148,7 +181,44 @@
           "part": "蜀书·先主传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "刘备",
+            "personId": "liu-bei"
+          },
+          {
+            "text": "陆逊",
+            "personId": "lu-xun"
+          },
+          {
+            "text": "夷陵",
+            "kind": "place",
+            "id": "yiling"
+          },
+          {
+            "text": "白帝城",
+            "kind": "place",
+            "id": "baidicheng"
+          }
+        ],
+        "result": [
+          {
+            "text": "陆逊",
+            "personId": "lu-xun"
+          },
+          {
+            "text": "刘备",
+            "personId": "liu-bei"
+          },
+          {
+            "text": "白帝城",
+            "kind": "place",
+            "id": "baidicheng"
+          }
+        ]
+      }
     }
   ],
   "people": [
@@ -178,6 +248,12 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "warring-states"
+      ],
+      "aliases": [
+        "武安君"
+      ],
       "roles": [
         "event",
         "experience"
@@ -215,6 +291,15 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "xin",
+        "eastern-han"
+      ],
+      "aliases": [
+        "傅俊",
+        "傅子卫",
+        "昆阳侯"
+      ],
       "roles": [
         "experience"
       ],
@@ -246,6 +331,13 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "three-kingdoms"
+      ],
+      "aliases": [
+        "黄权",
+        "黄公衡"
+      ],
       "roles": [
         "experience"
       ],
@@ -289,6 +381,15 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "eastern-han",
+        "three-kingdoms"
+      ],
+      "aliases": [
+        "刘备",
+        "刘玄德",
+        "汉昭烈帝"
+      ],
       "roles": [
         "event",
         "experience"
@@ -330,6 +431,14 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "eastern-han",
+        "three-kingdoms"
+      ],
+      "aliases": [
+        "陆逊",
+        "陆伯言"
+      ],
       "roles": [
         "event",
         "experience"
@@ -362,6 +471,14 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "eastern-han",
+        "three-kingdoms"
+      ],
+      "aliases": [
+        "潘璋",
+        "潘文珪"
+      ],
       "roles": [
         "event",
         "experience"
@@ -399,6 +516,14 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "eastern-han",
+        "three-kingdoms"
+      ],
+      "aliases": [
+        "朱然",
+        "朱义封"
+      ],
       "roles": [
         "event",
         "experience"
@@ -435,6 +560,15 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "eastern-han",
+        "three-kingdoms"
+      ],
+      "aliases": [
+        "步骘",
+        "步子山",
+        "歩騭"
+      ],
       "roles": [
         "active"
       ]
@@ -465,6 +599,13 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "three-kingdoms"
+      ],
+      "aliases": [
+        "王基",
+        "王伯舆"
+      ],
       "roles": [
         "experience"
       ],
@@ -503,6 +644,14 @@
         ],
         "lane": ""
       },
+      "eraIds": [
+        "three-kingdoms",
+        "western-jin"
+      ],
+      "aliases": [
+        "陆抗",
+        "陆幼节"
+      ],
       "roles": [
         "experience",
         "active"
@@ -538,6 +687,17 @@
         "gender": "male",
         "lane": ""
       },
+      "eraIds": [
+        "three-kingdoms",
+        "western-jin"
+      ],
+      "aliases": [
+        "孙皓",
+        "孙元宗",
+        "归命侯",
+        "彭祖",
+        "皓宗"
+      ],
       "roles": [
         "experience"
       ],
@@ -550,6 +710,30 @@
   ],
   "collectionRecords": [
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "鲁肃",
+            "personId": "lu-su"
+          },
+          {
+            "text": "孙权",
+            "personId": "sun-quan"
+          },
+          {
+            "text": "周瑜",
+            "personId": "zhou-yu"
+          },
+          {
+            "text": "陆逊",
+            "personId": "lu-xun"
+          },
+          {
+            "text": "吕蒙",
+            "personId": "lv-meng"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "dongwu-mingjiang",
       "name": "东吴名将",
@@ -593,9 +777,24 @@
       "eventCount": 1
     },
     {
+      "eraId": "xin",
+      "eraName": "新",
+      "eventCount": 0
+    },
+    {
+      "eraId": "eastern-han",
+      "eraName": "东汉",
+      "eventCount": 0
+    },
+    {
       "eraId": "three-kingdoms",
       "eraName": "三国",
       "eventCount": 1
+    },
+    {
+      "eraId": "western-jin",
+      "eraName": "西晋",
+      "eventCount": 0
     }
   ]
 }

@@ -153,7 +153,15 @@
           "part": "卷六十四·汉纪五十六",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "马超",
+            "personId": "ma-chao"
+          }
+        ]
+      }
     },
     {
       "id": "weinan-dapo",
@@ -173,7 +181,19 @@
           "part": "卷六十六·汉纪五十八",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "曹操",
+            "personId": "cao-cao"
+          },
+          {
+            "text": "马超",
+            "personId": "ma-chao"
+          }
+        ]
+      }
     },
     {
       "id": "bao-jicheng",
@@ -193,7 +213,15 @@
           "part": "卷六十六·汉纪五十八",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "马超",
+            "personId": "ma-chao"
+          }
+        ]
+      }
     },
     {
       "id": "hanzhong-liyi",
@@ -213,7 +241,19 @@
           "part": "卷六十七·汉纪五十九",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "曹操",
+            "personId": "cao-cao"
+          },
+          {
+            "text": "张鲁",
+            "personId": "zhang-lu"
+          }
+        ]
+      }
     },
     {
       "id": "gong-ba-wan",
@@ -233,7 +273,15 @@
           "part": "卷六十八·汉纪六十",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "曹仁",
+            "personId": "cao-ren"
+          }
+        ]
+      }
     },
     {
       "id": "fancheng-zhizhan",
@@ -252,7 +300,15 @@
           "part": "卷六十八·汉纪六十",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "关羽",
+            "personId": "guan-yu"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -286,5 +342,44 @@
       "part": "卷六十八·汉纪六十",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "曹操",
+      "personId": "cao-cao"
+    },
+    {
+      "text": "钟繇",
+      "personId": "zhong-yao"
+    },
+    {
+      "text": "马超",
+      "personId": "ma-chao"
+    },
+    {
+      "text": "张鲁",
+      "personId": "zhang-lu"
+    },
+    {
+      "text": "曹仁",
+      "personId": "cao-ren"
+    },
+    {
+      "text": "关羽",
+      "personId": "guan-yu"
+    },
+    {
+      "text": "于禁",
+      "personId": "yu-jin"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "汉中",
+        "kind": "place",
+        "id": "hanzhong"
+      }
+    ]
+  }
 }

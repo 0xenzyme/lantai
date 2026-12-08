@@ -112,7 +112,15 @@
           "part": "卷097·晋纪十九·永和二年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "张骏",
+            "personId": "zhang-jun-qianliang"
+          }
+        ]
+      }
     },
     {
       "id": "xieai-zhenwu-346",
@@ -142,7 +150,15 @@
           "part": "卷097·晋纪十九·永和三年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "石虎",
+            "personId": "shi-hu"
+          }
+        ]
+      }
     },
     {
       "id": "shenniao-victory-347",
@@ -157,7 +173,15 @@
           "part": "卷097·晋纪十九·永和三年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "石虎",
+            "personId": "shi-hu"
+          }
+        ]
+      }
     },
     {
       "id": "longli-defeat-353",
@@ -172,7 +196,20 @@
           "part": "卷099·晋纪二十一·永和九年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "石虎",
+            "personId": "shi-hu"
+          },
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -195,6 +232,12 @@
       "work": "十六國春秋",
       "part": "卷07·前凉录",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "张骏",
+      "personId": "zhang-jun-qianliang"
     }
   ]
 }

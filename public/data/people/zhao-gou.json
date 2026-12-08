@@ -556,7 +556,16 @@
           "part": "卷二十四·高宗纪一",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "汴京",
+            "kind": "place",
+            "id": "kaifeng"
+          }
+        ]
+      }
     },
     {
       "id": "jinjun-dujiang",
@@ -570,7 +579,30 @@
           "part": "卷二十五·高宗纪二",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "韩世忠",
+            "personId": "han-shizhong"
+          },
+          {
+            "text": "扬州",
+            "kind": "place",
+            "id": "yangzhou"
+          },
+          {
+            "text": "镇江",
+            "kind": "place",
+            "id": "zhenjiang"
+          },
+          {
+            "text": "临安",
+            "kind": "place",
+            "id": "hangzhou"
+          }
+        ]
+      }
     },
     {
       "id": "linan-dingdu",
@@ -584,7 +616,24 @@
           "part": "卷一百一十八至卷一百一十九",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李纲",
+            "personId": "li-gang"
+          },
+          {
+            "text": "张浚",
+            "personId": "zhang-jun"
+          },
+          {
+            "text": "定都临安",
+            "kind": "event",
+            "id": "linan-dingdu"
+          }
+        ]
+      }
     },
     {
       "id": "shaoxing-shoubing",
@@ -598,7 +647,15 @@
           "part": "卷二十九·高宗纪六",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "秦桧",
+            "personId": "qin-hui"
+          }
+        ]
+      }
     },
     {
       "id": "shaoxing-heyi",
@@ -612,7 +669,20 @@
           "part": "卷二十九·高宗纪六",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "岳飞",
+            "personId": "yue-fei"
+          },
+          {
+            "text": "绍兴和议",
+            "kind": "event",
+            "id": "shaoxing-heyi"
+          }
+        ]
+      }
     },
     {
       "id": "caishi-zhizhan",
@@ -626,7 +696,23 @@
           "part": "卷三十二·高宗纪九",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "虞允文",
+            "personId": "yu-yunwen"
+          },
+          {
+            "text": "完颜亮",
+            "personId": "wanyan-liang"
+          },
+          {
+            "text": "宋孝宗",
+            "personId": "zhao-shen"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -645,5 +731,112 @@
       "part": "卷九十八至卷一百三十六",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "宋徽宗",
+      "personId": "zhao-ji"
+    },
+    {
+      "text": "李纲",
+      "personId": "li-gang"
+    },
+    {
+      "text": "黄潜善",
+      "personId": "huang-qianshan"
+    },
+    {
+      "text": "完颜宗弼",
+      "personId": "wanyan-zongbi"
+    },
+    {
+      "text": "韩世忠",
+      "personId": "han-shizhong"
+    },
+    {
+      "text": "张浚",
+      "personId": "zhang-jun"
+    },
+    {
+      "text": "吕颐浩",
+      "personId": "lv-yihao"
+    },
+    {
+      "text": "岳飞",
+      "personId": "yue-fei"
+    },
+    {
+      "text": "刘锜",
+      "personId": "liu-qi-1098"
+    },
+    {
+      "text": "吴玠",
+      "personId": "wu-jie"
+    },
+    {
+      "text": "秦桧",
+      "personId": "qin-hui"
+    },
+    {
+      "text": "张俊",
+      "personId": "zhang-jun-1086"
+    },
+    {
+      "text": "完颜亮",
+      "personId": "wanyan-liang"
+    },
+    {
+      "text": "虞允文",
+      "personId": "yu-yunwen"
+    },
+    {
+      "text": "赵昚",
+      "personId": "zhao-shen"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "汴京",
+        "kind": "place",
+        "id": "kaifeng"
+      },
+      {
+        "text": "商丘",
+        "kind": "place",
+        "id": "shangqiu"
+      },
+      {
+        "text": "扬州",
+        "kind": "place",
+        "id": "yangzhou"
+      },
+      {
+        "text": "镇江",
+        "kind": "place",
+        "id": "zhenjiang"
+      },
+      {
+        "text": "临安",
+        "kind": "place",
+        "id": "hangzhou"
+      },
+      {
+        "text": "定都临安",
+        "kind": "event",
+        "id": "linan-dingdu"
+      },
+      {
+        "text": "襄阳",
+        "kind": "place",
+        "id": "xiangyang"
+      },
+      {
+        "text": "绍兴和议",
+        "kind": "event",
+        "id": "shaoxing-heyi",
+        "occurrence": 1
+      }
+    ]
+  }
 }

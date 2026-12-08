@@ -203,7 +203,19 @@
           "part": "卷六",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "桓齮",
+            "personId": "huan-yi"
+          },
+          {
+            "text": "杨端和",
+            "personId": "yang-duanhe"
+          }
+        ]
+      }
     },
     {
       "id": "gong-zhao-handan",
@@ -222,7 +234,16 @@
           "part": "卷六",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "邯郸",
+            "kind": "place",
+            "id": "handan"
+          }
+        ]
+      }
     },
     {
       "id": "gong-yan-ba-ji",
@@ -265,7 +286,15 @@
           "part": "卷七",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李信",
+            "personId": "li-xin"
+          }
+        ]
+      }
     },
     {
       "id": "ding-chu-jiangnan",
@@ -309,5 +338,40 @@
       "part": "卷七",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "秦王政",
+      "personId": "ying-zheng"
+    },
+    {
+      "text": "桓齮",
+      "personId": "huan-yi"
+    },
+    {
+      "text": "杨端和",
+      "personId": "yang-duanhe"
+    },
+    {
+      "text": "李牧",
+      "personId": "li-mu"
+    },
+    {
+      "text": "李信",
+      "personId": "li-xin"
+    },
+    {
+      "text": "王贲",
+      "personId": "wang-ben"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "邯郸",
+        "kind": "place",
+        "id": "handan"
+      }
+    ]
+  }
 }

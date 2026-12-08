@@ -201,7 +201,19 @@
           "part": "卷41",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "马成",
+            "personId": "ma-cheng"
+          },
+          {
+            "text": "李宪",
+            "personId": "li-xian-donghan"
+          }
+        ]
+      }
     },
     {
       "id": "shou-nanjun",
@@ -227,7 +239,19 @@
           "part": "卷42",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "岑彭",
+            "personId": "cen-peng"
+          },
+          {
+            "text": "吴汉",
+            "personId": "wu-han"
+          }
+        ]
+      }
     },
     {
       "id": "dutian-xialing",
@@ -269,7 +293,15 @@
           "part": "卷43",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "马援",
+            "personId": "ma-yuan"
+          }
+        ]
+      }
     },
     {
       "id": "xing-dasima",
@@ -349,5 +381,49 @@
       "part": "卷44",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "冯异",
+      "personId": "feng-yi"
+    },
+    {
+      "text": "吴汉",
+      "personId": "wu-han"
+    },
+    {
+      "text": "盖延",
+      "personId": "ge-yan"
+    },
+    {
+      "text": "李宪",
+      "personId": "li-xian-donghan"
+    },
+    {
+      "text": "马成",
+      "personId": "ma-cheng"
+    },
+    {
+      "text": "岑彭",
+      "personId": "cen-peng"
+    },
+    {
+      "text": "马援",
+      "personId": "ma-yuan"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      },
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

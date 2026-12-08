@@ -359,7 +359,15 @@
           "part": "卷八·本纪第八·真宗三",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "寇准",
+            "personId": "kou-zhun"
+          }
+        ]
+      }
     },
     {
       "id": "qianxing-bianyazhou",
@@ -483,5 +491,36 @@
       "part": "卷四十",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "王旦",
+      "personId": "wang-dan"
+    },
+    {
+      "text": "王钦若",
+      "personId": "wang-qinruo"
+    },
+    {
+      "text": "王曾",
+      "personId": "wang-zeng"
+    },
+    {
+      "text": "寇准",
+      "personId": "kou-zhun"
+    },
+    {
+      "text": "李迪",
+      "personId": "li-di"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "苏州",
+        "kind": "place",
+        "id": "suzhou"
+      }
+    ]
+  }
 }

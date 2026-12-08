@@ -112,7 +112,19 @@
           "part": "卷01·周語上",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "鲁武公",
+            "personId": "ji-ao"
+          },
+          {
+            "text": "周宣王",
+            "personId": "ji-jing"
+          }
+        ]
+      }
     },
     {
       "id": "xuanwang-li-xi-taizi",
@@ -130,7 +142,15 @@
           "part": "卷01·周語上",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "周宣王",
+            "personId": "ji-jing"
+          }
+        ]
+      }
     },
     {
       "id": "wugong-zu-xi-li",
@@ -148,7 +168,15 @@
           "part": "周紀",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "鲁武公",
+            "personId": "ji-ao"
+          }
+        ]
+      }
     },
     {
       "id": "boyu-shi-yigong",
@@ -172,7 +200,15 @@
           "part": "卷014·十二諸侯年表",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "伯御",
+            "personId": "bo-yu"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -195,6 +231,20 @@
       "work": "史記三家註",
       "part": "卷014·十二諸侯年表",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "鲁武公",
+      "personId": "ji-ao"
+    },
+    {
+      "text": "周宣王",
+      "personId": "ji-jing"
+    },
+    {
+      "text": "伯御",
+      "personId": "bo-yu"
     }
   ]
 }

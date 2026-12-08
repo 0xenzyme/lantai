@@ -130,7 +130,16 @@
           "part": "吴书·吴主传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "汉中",
+            "kind": "place",
+            "id": "hanzhong"
+          }
+        ]
+      }
     },
     {
       "id": "nanjun-houji",
@@ -143,7 +152,15 @@
           "part": "吴书·宗室传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "吕蒙",
+            "personId": "lv-meng"
+          }
+        ]
+      }
     },
     {
       "id": "jianan-24",
@@ -172,5 +189,33 @@
       "part": "吴书·吴主传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "孙权",
+      "personId": "sun-quan"
+    },
+    {
+      "text": "孙奂",
+      "personId": "sun-huan"
+    },
+    {
+      "text": "吕蒙",
+      "personId": "lv-meng"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "江陵",
+        "kind": "place",
+        "id": "jiangling"
+      },
+      {
+        "text": "汉中",
+        "kind": "place",
+        "id": "hanzhong"
+      }
+    ]
+  }
 }

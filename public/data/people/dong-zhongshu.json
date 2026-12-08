@@ -304,7 +304,15 @@
           "part": "卷056·董仲舒传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "主父偃",
+            "personId": "zhu-fu-yan"
+          }
+        ]
+      }
     },
     {
       "id": "jiaoxi-mian",
@@ -318,7 +326,15 @@
           "part": "卷056·董仲舒传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "公孙弘",
+            "personId": "gongsun-hong"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -336,6 +352,16 @@
       "work": "汉书",
       "part": "卷030·艺文志",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "主父偃",
+      "personId": "zhu-fu-yan"
+    },
+    {
+      "text": "公孙弘",
+      "personId": "gongsun-hong"
     }
   ]
 }

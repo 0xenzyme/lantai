@@ -64,7 +64,15 @@
           "kind": "classic"
         }
       ],
-      "note": "与褚渊、刘勔同受遗诏。"
+      "note": "与褚渊、刘勔同受遗诏。",
+      "proseLinks": {
+        "note": [
+          {
+            "text": "褚渊",
+            "personId": "chu-yuan"
+          }
+        ]
+      }
     },
     {
       "id": "yuan-can-guiyang",
@@ -100,6 +108,16 @@
       "work": "宋书",
       "part": "卷089·袁粲传",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "褚渊",
+      "personId": "chu-yuan"
+    },
+    {
+      "text": "萧道成",
+      "personId": "xiao-daocheng"
     }
   ]
 }

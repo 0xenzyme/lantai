@@ -176,7 +176,15 @@
           "part": "卷68·郭符许列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "陈蕃",
+            "personId": "chen-fan"
+          }
+        ]
+      }
     },
     {
       "id": "zu-yu-jia-hui-zang",
@@ -191,7 +199,15 @@
           "part": "卷68·郭符许列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "蔡邕",
+            "personId": "cai-yong"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -230,5 +246,46 @@
       "part": "卷56·汉纪四十八",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "李膺",
+      "personId": "li-ying"
+    },
+    {
+      "text": "陈蕃",
+      "personId": "chen-fan"
+    },
+    {
+      "text": "王允",
+      "personId": "wang-yun"
+    },
+    {
+      "text": "范滂",
+      "personId": "fan-pang"
+    },
+    {
+      "text": "蔡邕",
+      "personId": "cai-yong"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      },
+      {
+        "text": "党锢之祸",
+        "kind": "event",
+        "id": "danggu-zhi-huo"
+      },
+      {
+        "text": "函谷关",
+        "kind": "place",
+        "id": "hanguguan"
+      }
+    ]
+  }
 }

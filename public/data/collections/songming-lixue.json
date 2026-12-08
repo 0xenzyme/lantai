@@ -1,4 +1,56 @@
 {
+  "proseLinks": {
+    "body": [
+      {
+        "text": "周敦颐",
+        "personId": "zhou-dunyi"
+      },
+      {
+        "text": "程颢",
+        "personId": "cheng-hao"
+      },
+      {
+        "text": "程颐",
+        "personId": "cheng-yi"
+      },
+      {
+        "text": "朱熹",
+        "personId": "zhu-xi"
+      },
+      {
+        "text": "陆九渊",
+        "personId": "lu-jiuyuan"
+      },
+      {
+        "text": "王守仁",
+        "personId": "wang-shouren"
+      }
+    ],
+    "summary": [
+      {
+        "text": "王守仁",
+        "personId": "wang-shouren"
+      }
+    ],
+    "listBasis": [
+      {
+        "text": "王守仁",
+        "personId": "wang-shouren"
+      }
+    ],
+    "member:cheng-hao": [
+      {
+        "text": "周敦颐",
+        "personId": "zhou-dunyi"
+      }
+    ],
+    "member:zhu-xi": [
+      {
+        "text": "陆九渊",
+        "personId": "lu-jiuyuan"
+      }
+    ]
+  },
   "id": "songming-lixue",
   "status": "published",
   "name": "宋明理学",
@@ -125,7 +177,32 @@
         "nanchang",
         "jiujiang"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "程颢",
+          "personId": "cheng-hao"
+        },
+        {
+          "text": "程颐",
+          "personId": "cheng-yi"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "南昌",
+            "kind": "place",
+            "id": "nanchang"
+          }
+        ]
+      },
+      "aliases": [
+        "周茂叔",
+        "周敦实",
+        "濂溪先生",
+        "元公"
+      ]
     },
     {
       "id": "cheng-hao",
@@ -161,7 +238,44 @@
         "kaifeng",
         "luoyang"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "程颐",
+          "personId": "cheng-yi"
+        },
+        {
+          "text": "周敦颐",
+          "personId": "zhou-dunyi"
+        },
+        {
+          "text": "王安石",
+          "personId": "wang-anshi"
+        },
+        {
+          "text": "司马光",
+          "personId": "sima-guang"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          },
+          {
+            "text": "熙宁变法",
+            "kind": "event",
+            "id": "xining-bianfa"
+          }
+        ]
+      },
+      "aliases": [
+        "程伯淳",
+        "明道先生",
+        "程纯公"
+      ]
     },
     {
       "id": "cheng-yi",
@@ -198,7 +312,53 @@
         "jiangling",
         "luoyang"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "程颢",
+          "personId": "cheng-hao"
+        },
+        {
+          "text": "胡瑗",
+          "personId": "hu-yuan"
+        },
+        {
+          "text": "司马光",
+          "personId": "sima-guang"
+        },
+        {
+          "text": "苏轼",
+          "personId": "su-shi"
+        },
+        {
+          "text": "朱熹",
+          "personId": "zhu-xi"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          },
+          {
+            "text": "国子监",
+            "kind": "concept",
+            "id": "shuyuan-taixue"
+          },
+          {
+            "text": "江陵",
+            "kind": "place",
+            "id": "jiangling"
+          }
+        ]
+      },
+      "aliases": [
+        "程正叔",
+        "伊川先生",
+        "程正公"
+      ]
     },
     {
       "id": "zhu-xi",
@@ -233,7 +393,49 @@
         "changsha",
         "hangzhou"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "程颐",
+          "personId": "cheng-yi"
+        },
+        {
+          "text": "吕祖谦",
+          "personId": "lv-zuqian"
+        },
+        {
+          "text": "陆九渊",
+          "personId": "lu-jiuyuan"
+        },
+        {
+          "text": "宋宁宗",
+          "personId": "zhao-kuo"
+        },
+        {
+          "text": "赵汝愚",
+          "personId": "zhao-ruyu"
+        },
+        {
+          "text": "韩侂胄",
+          "personId": "han-tuozhou"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "白鹿洞书院",
+            "kind": "concept",
+            "id": "shuyuan-taixue"
+          }
+        ]
+      },
+      "aliases": [
+        "朱熹",
+        "朱元晦",
+        "朱晦庵",
+        "朱文公",
+        "朱子"
+      ]
     },
     {
       "id": "lu-jiuyuan",
@@ -264,7 +466,37 @@
       "activePlaces": [
         "hangzhou"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "吕祖谦",
+          "personId": "lv-zuqian"
+        },
+        {
+          "text": "朱熹",
+          "personId": "zhu-xi"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "国子监",
+            "kind": "concept",
+            "id": "shuyuan-taixue"
+          },
+          {
+            "text": "陆王心学",
+            "kind": "concept",
+            "id": "lixue-xinxue"
+          }
+        ]
+      },
+      "aliases": [
+        "陆子静",
+        "象山先生",
+        "陆象山",
+        "陆文安"
+      ]
     },
     {
       "id": "wang-shouren",
@@ -299,7 +531,35 @@
         "nanchang",
         "hangzhou"
       ],
-      "lane": ""
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "娄谅",
+          "personId": "lou-liang"
+        },
+        {
+          "text": "刘瑾",
+          "personId": "liu-jin"
+        },
+        {
+          "text": "桂萼",
+          "personId": "gui-e"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "山海关",
+            "kind": "place",
+            "id": "shanhaiguan"
+          },
+          {
+            "text": "南昌",
+            "kind": "place",
+            "id": "nanchang"
+          }
+        ]
+      }
     }
   ],
   "resolvedRelations": [

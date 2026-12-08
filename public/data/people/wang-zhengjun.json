@@ -217,7 +217,15 @@
           "part": "卷098·元后传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王凤",
+            "personId": "wang-feng"
+          }
+        ]
+      }
     },
     {
       "id": "wuhou",
@@ -247,7 +255,19 @@
           "part": "卷098·元后传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王莽",
+            "personId": "wang-mang"
+          },
+          {
+            "text": "刘衎",
+            "personId": "liu-kan"
+          }
+        ]
+      }
     },
     {
       "id": "chuan-guo-xi",
@@ -262,7 +282,19 @@
           "part": "卷098·元后传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王莽",
+            "personId": "wang-mang"
+          },
+          {
+            "text": "孺子婴",
+            "personId": "liu-ying-ruzi"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -270,6 +302,24 @@
       "work": "汉书",
       "part": "卷098·元后传",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "王凤",
+      "personId": "wang-feng"
+    },
+    {
+      "text": "王莽",
+      "personId": "wang-mang"
+    },
+    {
+      "text": "刘衎",
+      "personId": "liu-kan"
+    },
+    {
+      "text": "孺子婴",
+      "personId": "liu-ying-ruzi"
     }
   ]
 }

@@ -339,7 +339,15 @@
           "part": "秦本紀",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "白起",
+            "personId": "bai-qi"
+          }
+        ]
+      }
     },
     {
       "id": "yingji-changping",
@@ -353,7 +361,20 @@
           "part": "秦本紀",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "白起",
+            "personId": "bai-qi"
+          },
+          {
+            "text": "长平",
+            "kind": "place",
+            "id": "changping"
+          }
+        ]
+      }
     },
     {
       "id": "yingji-westzhou",
@@ -380,5 +401,24 @@
       "part": "卷006",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "秦武王",
+      "personId": "ying-dang"
+    },
+    {
+      "text": "白起",
+      "personId": "bai-qi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "长平",
+        "kind": "place",
+        "id": "changping"
+      }
+    ]
+  }
 }

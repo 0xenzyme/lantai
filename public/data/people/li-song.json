@@ -205,7 +205,19 @@
           "part": "卷14·本纪第十四 顺宗",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王伾",
+            "personId": "wang-pi"
+          },
+          {
+            "text": "王叔文",
+            "personId": "wang-shu-wen"
+          }
+        ]
+      }
     },
     {
       "id": "neishan-xianzong",
@@ -219,7 +231,19 @@
           "part": "卷14·本纪第十四 顺宗",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王伾",
+            "personId": "wang-pi"
+          },
+          {
+            "text": "王叔文",
+            "personId": "wang-shu-wen"
+          }
+        ]
+      }
     },
     {
       "id": "yonghe-yuannian-beng",
@@ -242,5 +266,40 @@
       "part": "卷14·本纪第十四 顺宗",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "王叔文",
+      "personId": "wang-shu-wen"
+    },
+    {
+      "text": "王伾",
+      "personId": "wang-pi"
+    },
+    {
+      "text": "韦执谊",
+      "personId": "wei-zhi-yi"
+    },
+    {
+      "text": "李纯",
+      "personId": "li-chun"
+    },
+    {
+      "text": "柳宗元",
+      "personId": "liu-zong-yuan"
+    },
+    {
+      "text": "刘禹锡",
+      "personId": "liu-yu-xi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      }
+    ]
+  }
 }

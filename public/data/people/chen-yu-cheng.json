@@ -130,7 +130,15 @@
           "part": "卷475·洪秀全传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "洪秀全",
+            "personId": "hong-xiuquan"
+          }
+        ]
+      }
     },
     {
       "id": "cyc-yangzhou-1859",
@@ -144,7 +152,16 @@
           "part": "卷475·洪秀全传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "扬州",
+            "kind": "place",
+            "id": "yangzhou"
+          }
+        ]
+      }
     },
     {
       "id": "cyc-yingwang-1859",
@@ -172,7 +189,19 @@
           "part": "卷475·洪秀全传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "洪仁玕",
+            "personId": "hong-ren-gan"
+          },
+          {
+            "text": "多隆阿",
+            "personId": "duo-long-a"
+          }
+        ]
+      }
     },
     {
       "id": "cyc-luzhou-death-1862",
@@ -191,7 +220,19 @@
           "part": "卷475·洪秀全传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "多隆阿",
+            "personId": "duo-long-a"
+          },
+          {
+            "text": "苗沛霖",
+            "personId": "miao-peilin"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -209,6 +250,20 @@
       "work": "清史稿",
       "part": "卷475·洪秀全传附陈玉成",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "洪秀全",
+      "personId": "hong-xiuquan"
+    },
+    {
+      "text": "苗沛霖",
+      "personId": "miao-peilin"
+    },
+    {
+      "text": "多隆阿",
+      "personId": "duo-long-a"
     }
   ]
 }

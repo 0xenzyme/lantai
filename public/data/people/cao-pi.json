@@ -605,7 +605,15 @@
           "part": "卷21·王粲传附吴质注引《魏略》",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘桢",
+            "personId": "liu-zhen"
+          }
+        ]
+      }
     },
     {
       "id": "cao-pi-wei-wen-di-ji",
@@ -659,7 +667,20 @@
           "part": "卷069",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "陈群",
+            "personId": "chen-qun"
+          },
+          {
+            "text": "九品官人法",
+            "kind": "concept",
+            "id": "chaju-jiupin"
+          }
+        ]
+      }
     },
     {
       "id": "caopi-shou-chan",
@@ -678,7 +699,15 @@
           "part": "献帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "汉献帝",
+            "personId": "liu-xie-xiandi"
+          }
+        ]
+      }
     },
     {
       "id": "caopi-fawu",
@@ -702,7 +731,15 @@
           "part": "卷070",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "孙权",
+            "personId": "sun-quan"
+          }
+        ]
+      }
     },
     {
       "id": "bing-zhong-tuo-gu",
@@ -722,7 +759,31 @@
           "part": "魏书·明帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "曹叡",
+            "personId": "cao-rui"
+          },
+          {
+            "text": "曹真",
+            "personId": "cao-zhen"
+          },
+          {
+            "text": "陈群",
+            "personId": "chen-qun"
+          },
+          {
+            "text": "曹休",
+            "personId": "cao-xiu"
+          },
+          {
+            "text": "司马懿",
+            "personId": "sima-yi"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -771,5 +832,70 @@
       "part": "献帝纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "曹操",
+      "personId": "cao-cao"
+    },
+    {
+      "text": "曹植",
+      "personId": "cao-zhi"
+    },
+    {
+      "text": "贾诩",
+      "personId": "jia-xu"
+    },
+    {
+      "text": "陈群",
+      "personId": "chen-qun"
+    },
+    {
+      "text": "汉献帝",
+      "personId": "liu-xie-xiandi"
+    },
+    {
+      "text": "孙权",
+      "personId": "sun-quan"
+    },
+    {
+      "text": "曹休",
+      "personId": "cao-xiu"
+    },
+    {
+      "text": "曹仁",
+      "personId": "cao-ren"
+    },
+    {
+      "text": "曹真",
+      "personId": "cao-zhen"
+    },
+    {
+      "text": "王朗",
+      "personId": "wang-lang"
+    },
+    {
+      "text": "曹叡",
+      "personId": "cao-rui"
+    },
+    {
+      "text": "司马懿",
+      "personId": "sima-yi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "九品官人法",
+        "kind": "concept",
+        "id": "chaju-jiupin"
+      },
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang",
+        "occurrence": 1
+      }
+    ]
+  }
 }

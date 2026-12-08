@@ -222,7 +222,15 @@
           "part": "蜀书·后主传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "郭淮",
+            "personId": "guo-huai"
+          }
+        ]
+      }
     },
     {
       "id": "zhuge-liang-beifa",
@@ -267,7 +275,16 @@
           "part": "卷七十二",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "汉中",
+            "kind": "place",
+            "id": "hanzhong"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -316,5 +333,58 @@
       "part": "卷七十二",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "姜维",
+      "personId": "jiang-wei"
+    },
+    {
+      "text": "诸葛亮",
+      "personId": "zhuge-liang"
+    },
+    {
+      "text": "郭淮",
+      "personId": "guo-huai"
+    },
+    {
+      "text": "蒋琬",
+      "personId": "jiang-wan"
+    },
+    {
+      "text": "司马懿",
+      "personId": "sima-yi"
+    },
+    {
+      "text": "张郃",
+      "personId": "zhang-he"
+    },
+    {
+      "text": "费祎",
+      "personId": "fei-yi"
+    },
+    {
+      "text": "董允",
+      "personId": "dong-yun"
+    },
+    {
+      "text": "王平",
+      "personId": "wang-ping"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "汉中",
+        "kind": "place",
+        "id": "hanzhong",
+        "occurrence": 3
+      },
+      {
+        "text": "潼关",
+        "kind": "place",
+        "id": "tongguan"
+      }
+    ]
+  }
 }

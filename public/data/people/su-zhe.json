@@ -271,7 +271,16 @@
           "part": "卷三百三十九·列传第九十八·苏辙",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "商丘",
+            "kind": "place",
+            "id": "shangqiu"
+          }
+        ]
+      }
     },
     {
       "id": "tiaoli-si",
@@ -286,7 +295,20 @@
           "part": "卷三百三十九·列传第九十八·苏辙",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王安石",
+            "personId": "wang-anshi"
+          },
+          {
+            "text": "青苗法",
+            "kind": "concept",
+            "id": "qingmiao-yifa"
+          }
+        ]
+      }
     },
     {
       "id": "shangshu-youcheng",
@@ -345,5 +367,46 @@
       "part": "卷二十一·本纪第二十一·徽宗三",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "苏洵",
+      "personId": "su-xun"
+    },
+    {
+      "text": "苏轼",
+      "personId": "su-shi"
+    },
+    {
+      "text": "王安石",
+      "personId": "wang-anshi"
+    },
+    {
+      "text": "司马光",
+      "personId": "sima-guang"
+    },
+    {
+      "text": "章惇",
+      "personId": "zhang-dun"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "商丘",
+        "kind": "place",
+        "id": "shangqiu"
+      },
+      {
+        "text": "青苗法",
+        "kind": "concept",
+        "id": "qingmiao-yifa"
+      },
+      {
+        "text": "唐宋八大家",
+        "kind": "collection",
+        "id": "tang-song-ba-da-jia"
+      }
+    ]
+  }
 }

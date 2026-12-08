@@ -152,7 +152,15 @@
           "part": "卷四百三十八·李心传传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李焘",
+            "personId": "li-dao"
+          }
+        ]
+      }
     },
     {
       "id": "li-xinchuan-shiguan",
@@ -201,5 +209,28 @@
       "part": "卷一百六十六至卷一百七十",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "李焘",
+      "personId": "li-dao"
+    },
+    {
+      "text": "宋理宗",
+      "personId": "li-zong"
+    },
+    {
+      "text": "崔与之",
+      "personId": "cui-yuzhi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "靖康之难",
+        "kind": "event",
+        "id": "jingkang-zhibian"
+      }
+    ]
+  }
 }

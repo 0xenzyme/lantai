@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
+import { QUICK_SEARCH_EVENT } from './navigation-events';
 import { trackEvent } from '../analytics';
 import { TYPE_NAMES } from '../app/skins';
 import { fmtYear } from '../app/util';
@@ -14,6 +15,7 @@ import {
 import { CONCEPT_CATEGORY_NAMES } from '../site/concepts';
 import { openEntity, openSiteUrl } from '../site/context';
 import { searchScore } from '../site/discovery-state';
+import { formatLifeRange } from '../site/format';
 import { PLACE_KIND_NAMES } from '../site/places';
 import { parseTimeQuery } from '../site/synchronicity';
 import type {
@@ -45,6 +47,7 @@ interface QuickYearHit {
 type QuickRow = QuickHit | QuickYearHit | 'site';
 
 interface QuickIndex {
+  incomplete: boolean;
   people: TimelinePersonRecord[];
   events: TimelineEventRecord[];
   reignTitles: ReignTitle[];
@@ -62,23 +65,24 @@ const MAX_ENTITY_HITS = 3;
 let indexPromise: Promise<QuickIndex> | null = null;
 
 function loadIndex(): Promise<QuickIndex> {
-  indexPromise ??= Promise.all([
-    loadTimelinePeopleIndex('/data/timeline-people.json').catch(() => []),
-    loadTimelineEventIndex('/data/timeline-events.json').catch(() => []),
-    loadReignTitles('/data/reign-titles.json').catch(() => []),
-    loadCollectionIndex('/data/collections.json').catch(() => []),
-    loadPlaceIndex('/data/places.json').catch(() => []),
-    loadConceptIndex('/data/concepts.json').catch(() => []),
-    loadPathIndex('/data/paths.json').catch(() => []),
-  ]).then(([people, events, reignTitles, collections, places, concepts, paths]) => ({
-    people,
-    events,
-    reignTitles,
-    collections,
-    places,
-    concepts,
-    paths,
-  }));
+  if (indexPromise) return indexPromise;
+  let incomplete = false;
+  const unavailable = (): never[] => {
+    incomplete = true;
+    return [];
+  };
+  indexPromise = Promise.all([
+    loadTimelinePeopleIndex('/data/timeline-people.json').catch(unavailable),
+    loadTimelineEventIndex('/data/timeline-events.json').catch(unavailable),
+    loadReignTitles('/data/reign-titles.json').catch(unavailable),
+    loadCollectionIndex('/data/collections.json').catch(unavailable),
+    loadPlaceIndex('/data/places.json').catch(unavailable),
+    loadConceptIndex('/data/concepts.json').catch(unavailable),
+    loadPathIndex('/data/paths.json').catch(unavailable),
+  ]).then(([people, events, reignTitles, collections, places, concepts, paths]) => {
+    if (incomplete) indexPromise = null;
+    return { people, events, reignTitles, collections, places, concepts, paths, incomplete };
+  });
   return indexPromise;
 }
 
@@ -109,9 +113,7 @@ function searchHits(query: string, index: QuickIndex): QuickHit[] {
       kind: 'person',
       id: record.id,
       title: record.display || record.name,
-      meta: `${record.topicTitle} · ${record.birth != null ? fmtYear(record.birth) : '生年不详'}—${
-        record.death != null ? fmtYear(record.death) : '卒年不详'
-      }`,
+      meta: `${record.topicTitle} · ${formatLifeRange(record)}`,
     }),
   );
   const events = topMatches(
@@ -183,6 +185,7 @@ function searchHits(query: string, index: QuickIndex): QuickHit[] {
  */
 export function QuickSearch() {
   const dialogRef = useRef<HTMLDialogElement>(null);
+  const listRef = useRef<HTMLUListElement>(null);
   const inputRef = useRef<HTMLInputElement>(null);
   const [open, setOpen] = useState(false);
   const [query, setQuery] = useState('');
@@ -210,8 +213,13 @@ export function QuickSearch() {
         setOpen((value) => !value);
       }
     };
+    const openSearch = () => setOpen(true);
     window.addEventListener('keydown', onKey);
-    return () => window.removeEventListener('keydown', onKey);
+    window.addEventListener(QUICK_SEARCH_EVENT, openSearch);
+    return () => {
+      window.removeEventListener('keydown', onKey);
+      window.removeEventListener(QUICK_SEARCH_EVENT, openSearch);
+    };
   }, []);
 
   useEffect(() => {
@@ -221,6 +229,7 @@ export function QuickSearch() {
       if (!dialog.open) dialog.showModal();
       trackEvent('search-open');
       void loadIndex().then(setIndex);
+      inputRef.current?.focus();
       inputRef.current?.select();
     } else {
       dialog.close();
@@ -228,6 +237,12 @@ export function QuickSearch() {
       setSelected(0);
     }
   }, [open]);
+
+  useEffect(() => {
+    if (open && rows.length) {
+      listRef.current?.children[activeIndex]?.scrollIntoView({ block: 'nearest' });
+    }
+  }, [activeIndex, rows.length, open]);
 
   const run = (row: QuickRow): void => {
     trackEvent('search-select', { kind: row === 'site' ? 'site' : row.kind });
@@ -265,7 +280,14 @@ export function QuickSearch() {
         if (event.target === event.currentTarget) setOpen(false);
       }}
       onKeyDown={(event) => {
-        if (event.key === 'ArrowDown') {
+        if (event.nativeEvent.isComposing || event.nativeEvent.keyCode === 229) return;
+        if (event.key === 'Escape') {
+          event.preventDefault();
+          setOpen(false);
+          return;
+        }
+        if (event.target !== inputRef.current) return;
+        if (event.key === 'ArrowDown' && rows.length) {
           event.preventDefault();
           setSelected((value) => Math.min(value + 1, rows.length - 1));
         } else if (event.key === 'ArrowUp') {
@@ -277,26 +299,44 @@ export function QuickSearch() {
         }
       }}
     >
-      <input
-        ref={inputRef}
-        type="search"
-        value={query}
-        placeholder="查找人物、纪事、年份/年号、群像、地名、制度或导读…"
-        aria-label="查找人物、纪事、年份/年号、群像、地名、制度或导读"
-        onChange={(event) => {
-          setQuery(event.target.value);
-          setSelected(0);
-        }}
-      />
-      <ul className="lt-quick-search-list">
+      <div className="lt-quick-search-head">
+        <input
+          ref={inputRef}
+          id="lt-quick-query"
+          enterKeyHint="go"
+          role="combobox"
+          aria-autocomplete="list"
+          aria-expanded={rows.length > 0}
+          aria-controls="lt-quick-results"
+          aria-activedescendant={rows.length ? `lt-quick-option-${activeIndex}` : undefined}
+          type="search"
+          value={query}
+          placeholder="查找人名、事件、地名或年份"
+          aria-label="查找人物、纪事、年份/年号、群像、地名、制度或导读"
+          onChange={(event) => {
+            setQuery(event.target.value);
+            setSelected(0);
+          }}
+        />
+        <button type="button" className="lt-quick-close" onClick={() => setOpen(false)} aria-label="关闭快速查找">
+          关闭
+        </button>
+      </div>
+      <ul ref={listRef} id="lt-quick-results" role="listbox" aria-label="查找结果" className="lt-quick-search-list">
         {rows.map((row, position) => {
           const isSite = row === 'site';
           const active = position === activeIndex;
           return (
-            <li key={isSite ? 'site' : row.kind === 'year' ? `year:${row.year}` : `${row.kind}:${row.id}`}>
+            <li
+              role="presentation"
+              key={isSite ? 'site' : row.kind === 'year' ? `year:${row.year}` : `${row.kind}:${row.id}`}
+            >
               <button
                 type="button"
                 className={active ? 'active' : ''}
+                role="option"
+                id={`lt-quick-option-${position}`}
+                tabIndex={-1}
                 aria-selected={active}
                 onMouseEnter={() => setSelected(position)}
                 onClick={() => run(row)}
@@ -316,11 +356,22 @@ export function QuickSearch() {
             </li>
           );
         })}
-        {needle.length > 0 && index === null && <li className="lt-quick-search-empty">正在载入索引…</li>}
-        {needle.length > 0 && index !== null && hits.length === 0 && yearHits.length === 0 && (
-          <li className="lt-quick-search-empty">没有直接匹配「{needle}」的结果，可回车前往全站搜索</li>
-        )}
       </ul>
+      {needle.length > 0 && index === null && (
+        <p role="status" className="lt-quick-search-empty">
+          正在查找…
+        </p>
+      )}
+      {needle.length > 0 && index !== null && !index.incomplete && hits.length === 0 && yearHits.length === 0 && (
+        <p role="status" className="lt-quick-search-empty">
+          没有直接匹配的条目，可在全站搜索相关内容。
+        </p>
+      )}
+      {index?.incomplete && (
+        <p className="lt-quick-search-empty" role="status">
+          部分条目暂时无法查找。可使用全站搜索，或稍后重新打开。
+        </p>
+      )}
       <p className="lt-quick-search-foot">↑ ↓ 选择 · 回车打开 · Esc 关闭</p>
     </dialog>
   );

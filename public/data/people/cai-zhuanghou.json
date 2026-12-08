@@ -109,5 +109,35 @@
       "part": "卷014-十二諸侯年表",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "蔡缪侯",
+      "personId": "cai-miuhou"
+    },
+    {
+      "text": "蔡文侯",
+      "personId": "cai-wenhou"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "城濮",
+        "kind": "place",
+        "id": "chengpu"
+      },
+      {
+        "text": "城濮之战",
+        "kind": "event",
+        "id": "chengpu-zhizhan"
+      },
+      {
+        "text": "践土之盟",
+        "kind": "event",
+        "id": "jiantu-zhimeng",
+        "occurrence": 1
+      }
+    ]
+  }
 }

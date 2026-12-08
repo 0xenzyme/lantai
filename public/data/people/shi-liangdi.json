@@ -107,7 +107,15 @@
           "part": "卷063·武五子传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "卫太子",
+            "personId": "liu-ju"
+          }
+        ]
+      }
     },
     {
       "id": "wugu-yuhai",
@@ -127,7 +135,20 @@
           "part": "卷097上·外戚传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "卫太子",
+            "personId": "liu-ju"
+          },
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          }
+        ]
+      }
     },
     {
       "id": "zengsun-song-shijia",
@@ -196,5 +217,24 @@
       "part": "卷024",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "卫太子",
+      "personId": "liu-ju"
+    },
+    {
+      "text": "汉宣帝",
+      "personId": "liu-xun"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      }
+    ]
+  }
 }

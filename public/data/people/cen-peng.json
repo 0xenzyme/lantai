@@ -263,7 +263,16 @@
           "part": "卷40·汉纪三十二",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      }
     },
     {
       "id": "qian-zhengnan-dajiangjun",
@@ -283,7 +292,23 @@
           "part": "卷40·汉纪三十二",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "朱祐",
+            "personId": "zhu-you"
+          },
+          {
+            "text": "贾复",
+            "personId": "jia-fu-junwen"
+          },
+          {
+            "text": "耿弇",
+            "personId": "geng-yan"
+          }
+        ]
+      }
     },
     {
       "id": "longxi-wei-xicheng",
@@ -308,7 +333,19 @@
           "part": "卷42·汉纪三十四",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "吴汉",
+            "personId": "wu-han"
+          },
+          {
+            "text": "隗嚣",
+            "personId": "kui-xiao"
+          }
+        ]
+      }
     },
     {
       "id": "po-jingmen-ru-shu",
@@ -333,7 +370,15 @@
           "part": "卷42·汉纪三十四",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "吴汉",
+            "personId": "wu-han"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -377,5 +422,52 @@
       "part": "卷42·汉纪三十四",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "吴汉",
+      "personId": "wu-han"
+    },
+    {
+      "text": "朱祐",
+      "personId": "zhu-you"
+    },
+    {
+      "text": "贾复",
+      "personId": "jia-fu-junwen"
+    },
+    {
+      "text": "耿弇",
+      "personId": "geng-yan"
+    },
+    {
+      "text": "傅俊",
+      "personId": "fu-jun"
+    },
+    {
+      "text": "臧宫",
+      "personId": "zang-gong"
+    },
+    {
+      "text": "隗嚣",
+      "personId": "kui-xiao"
+    },
+    {
+      "text": "公孙述",
+      "personId": "gongsun-shu"
+    },
+    {
+      "text": "冯异",
+      "personId": "feng-yi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

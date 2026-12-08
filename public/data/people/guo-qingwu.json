@@ -103,7 +103,15 @@
           "part": "后妃上",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "章献太后",
+            "personId": "liu-e"
+          }
+        ]
+      }
     },
     {
       "id": "wu-pi-fei-hou",
@@ -123,7 +131,15 @@
           "part": "本纪·仁宗纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "吕夷简",
+            "personId": "lv-yijian"
+          }
+        ]
+      }
     },
     {
       "id": "tai-jian-fu-ge",
@@ -143,7 +159,15 @@
           "part": "本纪·仁宗纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "范仲淹",
+            "personId": "fan-zhongyan"
+          }
+        ]
+      }
     },
     {
       "id": "chu-ju-yaohua",
@@ -196,6 +220,16 @@
       "work": "宋史",
       "part": "本纪·仁宗纪",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "吕夷简",
+      "personId": "lv-yijian"
+    },
+    {
+      "text": "范仲淹",
+      "personId": "fan-zhongyan"
     }
   ]
 }

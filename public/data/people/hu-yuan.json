@@ -130,7 +130,15 @@
           "part": "卷四百三十二·列传第一百九十一·儒林二·胡瑗",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "石介",
+            "personId": "shi-jie"
+          }
+        ]
+      }
     },
     {
       "id": "su-hu-jiaofa",
@@ -145,7 +153,15 @@
           "part": "卷四百三十二·列传第一百九十一·儒林二·胡瑗",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "范仲淹",
+            "personId": "fan-zhongyan"
+          }
+        ]
+      }
     },
     {
       "id": "taixue-zhijiang",
@@ -160,7 +176,20 @@
           "part": "卷四百三十二·列传第一百九十一·儒林二·胡瑗",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "范仲淹",
+            "personId": "fan-zhongyan"
+          },
+          {
+            "text": "国子监",
+            "kind": "concept",
+            "id": "shuyuan-taixue"
+          }
+        ]
+      }
     },
     {
       "id": "tianzhang-shijiang",
@@ -204,5 +233,29 @@
       "part": "经部·易类·周易口义",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "石介",
+      "personId": "shi-jie"
+    },
+    {
+      "text": "范仲淹",
+      "personId": "fan-zhongyan"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "国子监",
+        "kind": "concept",
+        "id": "shuyuan-taixue"
+      },
+      {
+        "text": "程朱理学",
+        "kind": "concept",
+        "id": "lixue-xinxue"
+      }
+    ]
+  }
 }

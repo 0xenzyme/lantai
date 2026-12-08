@@ -1,0 +1,208 @@
+.lt-people-filters {
+  position: relative;
+  z-index: 2;
+  min-width: 0;
+  border-block: 1px solid var(--lt-border);
+  padding: 6px 0;
+}
+.lt-pf-line {
+  display: grid;
+  grid-template-columns: 3.5em minmax(0, 1fr);
+  align-items: baseline;
+  gap: 6px;
+  padding-block: 4px;
+}
+.lt-pf-label {
+  color: var(--lt-ink-secondary);
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+.lt-pf-role {
+  border-top: 1px solid var(--lt-border-subtle);
+}
+.lt-pf-options,
+.lt-pf-quick {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 2px 3px;
+}
+.lt-pf-mobile-period,
+.lt-pf-more-small {
+  display: none;
+}
+.lt-pf-more {
+  margin-inline-start: auto;
+}
+.lt-pf-more > summary {
+  color: var(--lt-link);
+  cursor: pointer;
+  align-items: center;
+  list-style: none;
+  font-weight: 600;
+  gap: 7px;
+}
+.lt-pf-more > summary::-webkit-details-marker {
+  display: none;
+}
+.lt-pf-more[open] > summary .lt-facet-caret {
+  transform: translateY(0.12em) rotate(225deg);
+}
+.lt-pf-panel {
+  position: absolute;
+  z-index: 2;
+  inset: calc(100% - 4px) 0 auto auto;
+  width: min(100%, 620px);
+  padding: 16px;
+  border: 1px solid var(--lt-border);
+  border-radius: 10px;
+  background: var(--lt-surface);
+  box-shadow: 0 8px 28px rgb(52 35 19 / 16%);
+}
+.lt-pf-panel-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 14px;
+}
+.lt-pf-panel-head h3 {
+  margin: 0;
+  font-size: 1.125rem;
+}
+.lt-pf-panel-head > span,
+.lt-pf-panel > p {
+  color: var(--lt-ink-secondary);
+  font-size: 0.875rem;
+}
+.lt-pf-find {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 10px 0 8px;
+  padding-inline: 10px;
+  border: 1px solid var(--lt-border);
+  border-radius: 6px;
+  color: var(--lt-ink-secondary);
+}
+.lt-pf-find:focus-within {
+  outline: 2px solid var(--lt-link);
+}
+.lt-page .lt-people-filters .lt-pf-find input[type='search'] {
+  min-width: 0;
+  width: 100%;
+  border: 0;
+  padding: 8px 0;
+  background: transparent;
+  color: var(--lt-ink);
+  font: inherit;
+}
+.lt-page .lt-people-filters .lt-pf-find input[type='search']:focus {
+  outline: none;
+}
+.lt-pf-all {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 112px), 1fr));
+  gap: 2px 4px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  max-height: min(43vh, 25rem);
+}
+.lt-pf-all .lt-facet-choice {
+  justify-content: space-between;
+}
+.lt-people-filters [hidden] {
+  display: none;
+}
+
+@media (max-width: 767px) {
+  .lt-people-filters {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 8px;
+    padding-block: 9px;
+  }
+  .lt-pf-desktop,
+  .lt-pf-quick,
+  .lt-pf-more-wide {
+    display: none;
+  }
+  .lt-pf-role,
+  .lt-pf-role > .lt-pf-options,
+  .lt-pf-more {
+    display: block;
+    min-width: 0;
+    margin: 0;
+    border: 0;
+    padding: 0;
+  }
+  .lt-pf-mobile-period,
+  .lt-pf-more > summary {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px;
+    min-height: 44px;
+    padding: 5px 9px;
+    border: 1px solid var(--lt-border);
+    border-radius: 6px;
+    background: var(--lt-surface);
+    color: var(--lt-ink);
+    font-size: 0.875rem;
+    line-height: 1.4;
+  }
+  .lt-pf-mobile-period > span,
+  .lt-pf-more-small {
+    color: var(--lt-ink-secondary);
+    font-weight: 400;
+  }
+  .lt-pf-mobile-period {
+    position: relative;
+    justify-content: flex-start;
+  }
+  .lt-pf-mobile-period:focus-within {
+    outline: 2px solid var(--lt-link);
+    outline-offset: 2px;
+  }
+  .lt-pf-mobile-period b {
+    flex: 1;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  .lt-pf-mobile-period select {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    cursor: pointer;
+  }
+  .lt-facet-caret {
+    flex: none;
+  }
+  .lt-pf-more-small {
+    display: flex;
+    align-items: baseline;
+    gap: 6px;
+    overflow: hidden;
+    white-space: nowrap;
+  }
+  .lt-pf-more-small b {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    color: var(--lt-ink);
+  }
+  .lt-pf-more > summary {
+    cursor: pointer;
+  }
+  .lt-pf-panel {
+    inset-inline: 0;
+    inset-block-start: calc(100% - 4px);
+    padding: 12px;
+  }
+  .lt-pf-all .lt-facet-choice {
+    min-height: 42px;
+    align-items: center;
+  }
+}

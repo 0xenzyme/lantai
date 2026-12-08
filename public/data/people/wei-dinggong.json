@@ -91,7 +91,15 @@
           "part": "十二諸侯年表",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "卫穆公",
+            "personId": "wei-mugong"
+          }
+        ]
+      }
     },
     {
       "id": "sun-linfu-flees-to-jin",
@@ -105,7 +113,15 @@
           "part": "成公七年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "孙林父",
+            "personId": "sun-linfu"
+          }
+        ]
+      }
     },
     {
       "id": "restores-sun-linfu",
@@ -119,7 +135,19 @@
           "part": "成公十有四年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "孙林父",
+            "personId": "sun-linfu"
+          },
+          {
+            "text": "定姜",
+            "personId": "ding-jiang"
+          }
+        ]
+      }
     },
     {
       "id": "appoints-kan-and-dies",
@@ -161,6 +189,24 @@
       "work": "史記三家註",
       "part": "十二諸侯年表",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "卫穆公",
+      "personId": "wei-mugong"
+    },
+    {
+      "text": "孙林父",
+      "personId": "sun-linfu"
+    },
+    {
+      "text": "定姜",
+      "personId": "ding-jiang"
+    },
+    {
+      "text": "卫献公",
+      "personId": "wei-xiangong"
     }
   ]
 }

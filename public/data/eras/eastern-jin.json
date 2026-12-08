@@ -1,4 +1,47 @@
 {
+  "proseLinks": {
+    "summary": [
+      {
+        "text": "司马睿",
+        "personId": "sima-rui"
+      },
+      {
+        "text": "刘裕",
+        "personId": "liu-yu"
+      },
+      {
+        "text": "刘裕代晋",
+        "kind": "event",
+        "id": "liu-yu-dai-jin"
+      },
+      {
+        "text": "淝水之战",
+        "kind": "event",
+        "id": "feishui-zhizhan"
+      }
+    ],
+    "body": [
+      {
+        "text": "刘裕",
+        "personId": "liu-yu"
+      },
+      {
+        "text": "十六国",
+        "kind": "era",
+        "id": "shiliuguo"
+      },
+      {
+        "text": "刘裕代晋",
+        "kind": "event",
+        "id": "liu-yu-dai-jin"
+      },
+      {
+        "text": "南北朝",
+        "kind": "era",
+        "id": "northern-southern"
+      }
+    ]
+  },
   "id": "eastern-jin",
   "name": "东晋",
   "from": 317,
@@ -306,7 +349,29 @@
           "part": "卷八十八",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "祖逖",
+            "personId": "zu-ti"
+          },
+          {
+            "text": "石虎",
+            "personId": "shi-hu"
+          },
+          {
+            "text": "石勒",
+            "personId": "shi-le"
+          }
+        ],
+        "result": [
+          {
+            "text": "祖逖",
+            "personId": "zu-ti"
+          }
+        ]
+      }
     },
     {
       "id": "simarui-dengji",
@@ -368,7 +433,49 @@
           "part": "卷六",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "司马睿",
+            "personId": "sima-rui"
+          },
+          {
+            "text": "王导",
+            "personId": "wang-dao"
+          },
+          {
+            "text": "建康",
+            "kind": "place",
+            "id": "nanjing"
+          },
+          {
+            "text": "东晋",
+            "kind": "era",
+            "id": "eastern-jin"
+          }
+        ],
+        "result": [
+          {
+            "text": "司马睿",
+            "personId": "sima-rui"
+          },
+          {
+            "text": "王导",
+            "personId": "wang-dao"
+          },
+          {
+            "text": "西晋",
+            "kind": "era",
+            "id": "western-jin"
+          },
+          {
+            "text": "东晋",
+            "kind": "era",
+            "id": "eastern-jin"
+          }
+        ]
+      }
     },
     {
       "id": "gengxu-tuduan",
@@ -420,7 +527,20 @@
           "part": "卷七十五",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "桓温",
+            "personId": "huan-wen"
+          },
+          {
+            "text": "东晋",
+            "kind": "era",
+            "id": "eastern-jin"
+          }
+        ]
+      }
     },
     {
       "id": "feishui-zhizhan",
@@ -519,7 +639,39 @@
           "part": "卷四",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "苻坚",
+            "personId": "fu-jian"
+          },
+          {
+            "text": "苻融",
+            "personId": "fu-rong"
+          },
+          {
+            "text": "谢玄",
+            "personId": "xie-xuan"
+          },
+          {
+            "text": "刘牢之",
+            "personId": "liu-laozhi"
+          },
+          {
+            "text": "寿春",
+            "kind": "place",
+            "id": "shouchun"
+          }
+        ],
+        "result": [
+          {
+            "text": "东晋",
+            "kind": "era",
+            "id": "eastern-jin"
+          }
+        ]
+      }
     },
     {
       "id": "liu-yu-dai-jin",
@@ -570,7 +722,30 @@
           "part": "宋本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "刘裕",
+            "personId": "liu-yu"
+          },
+          {
+            "text": "晋恭帝",
+            "personId": "sima-dewen"
+          },
+          {
+            "text": "东晋",
+            "kind": "era",
+            "id": "eastern-jin"
+          }
+        ],
+        "result": [
+          {
+            "text": "刘裕",
+            "personId": "liu-yu"
+          }
+        ]
+      }
     }
   ],
   "collections": [
@@ -583,6 +758,22 @@
   ],
   "collectionRecords": [
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "谢安",
+            "personId": "xie-an"
+          },
+          {
+            "text": "谢玄",
+            "personId": "xie-xuan"
+          },
+          {
+            "text": "谢道韫",
+            "personId": "xie-daoyun"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "chenjun-xieshi",
       "name": "陈郡谢氏",
@@ -619,6 +810,22 @@
       "featuredMembers": []
     },
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "法显",
+            "personId": "fa-xian"
+          },
+          {
+            "text": "鉴真",
+            "personId": "jian-zhen"
+          },
+          {
+            "text": "郑和",
+            "personId": "zheng-he"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "haishang-yuanhang",
       "name": "海上远航",
@@ -747,6 +954,18 @@
       ]
     },
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "王敦",
+            "personId": "wang-dun"
+          },
+          {
+            "text": "王导",
+            "personId": "wang-dao"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "langya-wangshi",
       "name": "琅琊王氏",
@@ -789,6 +1008,18 @@
       "featuredMembers": []
     },
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "扁鹊",
+            "personId": "bian-que"
+          },
+          {
+            "text": "李时珍",
+            "personId": "li-shi-zhen"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "lidai-mingyi",
       "name": "历代名医",
@@ -831,6 +1062,22 @@
       "featuredMembers": []
     },
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "班婕妤",
+            "personId": "ban-jieyu"
+          },
+          {
+            "text": "蔡文姬",
+            "personId": "cai-wenji"
+          },
+          {
+            "text": "李清照",
+            "personId": "li-qingzhao"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "lidai-nvshiren",
       "name": "历代女诗人",
@@ -866,6 +1113,22 @@
       "featuredMembers": []
     },
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "法显",
+            "personId": "fa-xian"
+          },
+          {
+            "text": "玄奘",
+            "personId": "xuan-zang"
+          },
+          {
+            "text": "义净",
+            "personId": "yi-jing"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "xixing-qiufa",
       "name": "西行求法高僧",

@@ -144,7 +144,15 @@
           "part": "卷066·公孙刘田王杨蔡陈郑传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "卫太子",
+            "personId": "liu-ju"
+          }
+        ]
+      }
     },
     {
       "id": "chengxiang",
@@ -160,7 +168,15 @@
           "part": "卷066·公孙刘田王杨蔡陈郑传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘屈氂",
+            "personId": "liu-qu-mao"
+          }
+        ]
+      }
     },
     {
       "id": "shangshou-kuanxing",
@@ -191,7 +207,19 @@
           "part": "卷066·公孙刘田王杨蔡陈郑传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "霍光",
+            "personId": "huo-guang"
+          },
+          {
+            "text": "桑弘羊",
+            "personId": "sang-hongyang"
+          }
+        ]
+      }
     },
     {
       "id": "che-chengxiang",
@@ -206,7 +234,16 @@
           "part": "卷066·公孙刘田王杨蔡陈郑传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "盐铁之议",
+            "kind": "concept",
+            "id": "yantie-zhuanmai"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -220,5 +257,32 @@
       "part": "卷007·昭帝纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "卫太子",
+      "personId": "liu-ju"
+    },
+    {
+      "text": "刘屈氂",
+      "personId": "liu-qu-mao"
+    },
+    {
+      "text": "霍光",
+      "personId": "huo-guang"
+    },
+    {
+      "text": "桑弘羊",
+      "personId": "sang-hongyang"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "盐铁之议",
+        "kind": "concept",
+        "id": "yantie-zhuanmai"
+      }
+    ]
+  }
 }

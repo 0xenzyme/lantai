@@ -95,7 +95,15 @@
           "part": "孝静纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "高欢",
+            "personId": "gao-huan"
+          }
+        ]
+      }
     },
     {
       "id": "yuan-shanjian-qianye",
@@ -109,7 +117,15 @@
           "part": "孝静纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "高欢",
+            "personId": "gao-huan"
+          }
+        ]
+      }
     },
     {
       "id": "yuan-shanjian-shanchan",
@@ -146,5 +162,38 @@
       "part": "孝静纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "高欢",
+      "personId": "gao-huan"
+    },
+    {
+      "text": "宇文泰",
+      "personId": "yuwen-tai"
+    },
+    {
+      "text": "高洋",
+      "personId": "gao-yang"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "邺城",
+        "kind": "place",
+        "id": "yecheng"
+      },
+      {
+        "text": "河阴之变",
+        "kind": "event",
+        "id": "heyin-zhibian"
+      },
+      {
+        "text": "晋阳",
+        "kind": "place",
+        "id": "taiyuan"
+      }
+    ]
+  }
 }

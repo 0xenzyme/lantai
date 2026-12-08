@@ -87,7 +87,19 @@
           "part": "卷007",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王翦",
+            "personId": "wang-jian"
+          },
+          {
+            "text": "太子丹",
+            "personId": "taizi-dan"
+          }
+        ]
+      }
     },
     {
       "id": "lixin-chu",
@@ -119,7 +131,19 @@
           "part": "白起王翦列傳",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王翦",
+            "personId": "wang-jian"
+          },
+          {
+            "text": "王贲",
+            "personId": "wang-ben"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -137,6 +161,20 @@
       "work": "資治通鑑",
       "part": "卷007",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "燕太子丹",
+      "personId": "taizi-dan"
+    },
+    {
+      "text": "王翦",
+      "personId": "wang-jian"
+    },
+    {
+      "text": "王贲",
+      "personId": "wang-ben"
     }
   ]
 }

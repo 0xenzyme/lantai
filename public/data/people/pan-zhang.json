@@ -131,7 +131,15 @@
           "part": "吴书·吴主传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "朱然",
+            "personId": "zhu-ran"
+          }
+        ]
+      }
     },
     {
       "id": "yiling-zhizhan",
@@ -145,7 +153,24 @@
           "part": "吴书·程黄韩蒋周陈董甘凌徐潘丁传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘备",
+            "personId": "liu-bei"
+          },
+          {
+            "text": "陆逊",
+            "personId": "lu-xun"
+          },
+          {
+            "text": "夷陵",
+            "kind": "place",
+            "id": "yiling"
+          }
+        ]
+      }
     },
     {
       "id": "nanjun-zhu-wei",
@@ -172,5 +197,32 @@
       "part": "吴书·吴主传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "孙权",
+      "personId": "sun-quan"
+    },
+    {
+      "text": "朱然",
+      "personId": "zhu-ran"
+    },
+    {
+      "text": "刘备",
+      "personId": "liu-bei"
+    },
+    {
+      "text": "陆逊",
+      "personId": "lu-xun"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "夷陵",
+        "kind": "place",
+        "id": "yiling"
+      }
+    ]
+  }
 }

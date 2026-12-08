@@ -122,7 +122,15 @@
           "part": "卷004",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "齐湣王",
+            "personId": "tian-di"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -146,5 +154,20 @@
       "part": "卷004",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "齐湣王",
+      "personId": "tian-di"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "殷商",
+        "kind": "era",
+        "id": "shang"
+      }
+    ]
+  }
 }

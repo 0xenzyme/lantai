@@ -225,7 +225,15 @@
           "part": "卷66·列传第十六 房玄龄",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "褚遂良",
+            "personId": "chu-sui-liang"
+          }
+        ]
+      }
     }
   ],
   "experiences": [
@@ -247,7 +255,15 @@
           "part": "卷184·隋纪八",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李世民",
+            "personId": "li-shimin"
+          }
+        ]
+      }
     },
     {
       "id": "xuanwu-mouhua",
@@ -267,7 +283,15 @@
           "part": "卷2·本纪第二 太宗上",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "长孙无忌",
+            "personId": "zhangsun-wu-ji"
+          }
+        ]
+      }
     },
     {
       "id": "zhenguan-zhizhi",
@@ -286,7 +310,15 @@
           "part": "卷193·唐纪九",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "杜如晦",
+            "personId": "du-ru-hui"
+          }
+        ]
+      }
     },
     {
       "id": "shangbiao-gaogouli",
@@ -330,5 +362,42 @@
       "part": "卷199·唐纪十五",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "李世民",
+      "personId": "li-shimin"
+    },
+    {
+      "text": "杜如晦",
+      "personId": "du-ru-hui"
+    },
+    {
+      "text": "长孙无忌",
+      "personId": "zhangsun-wu-ji"
+    },
+    {
+      "text": "魏征",
+      "personId": "wei-zheng"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "临淄",
+        "kind": "place",
+        "id": "linzi"
+      },
+      {
+        "text": "玄武门之变",
+        "kind": "event",
+        "id": "xuanwu-zhibian"
+      },
+      {
+        "text": "贞观之治",
+        "kind": "event",
+        "id": "zhenguan-zhizhi"
+      }
+    ]
+  }
 }

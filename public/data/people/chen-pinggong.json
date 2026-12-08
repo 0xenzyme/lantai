@@ -89,7 +89,15 @@
           "part": "十二諸侯年表",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "夷公说",
+            "personId": "chen-yigong"
+          }
+        ]
+      }
     },
     {
       "id": "pinggong-ershisan-nian-zu",
@@ -108,7 +116,15 @@
           "part": "十二諸侯年表",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "陈文公",
+            "personId": "chen-wengong"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -126,6 +142,16 @@
       "work": "漢書",
       "part": "古今人表",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "陈夷公",
+      "personId": "chen-yigong"
+    },
+    {
+      "text": "陈文公",
+      "personId": "chen-wengong"
     }
   ]
 }

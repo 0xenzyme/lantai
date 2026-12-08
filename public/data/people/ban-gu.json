@@ -305,7 +305,15 @@
           "part": "卷026",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "窦宪",
+            "personId": "dou-xian"
+          }
+        ]
+      }
     },
     {
       "id": "ban-gu-mingtang-shi",
@@ -361,7 +369,15 @@
           "part": "窦融列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "窦宪",
+            "personId": "dou-xian"
+          }
+        ]
+      }
     },
     {
       "id": "ying-bei-dan-yu-shi",
@@ -382,7 +398,15 @@
           "part": "孝和皇帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "窦宪",
+            "personId": "dou-xian"
+          }
+        ]
+      }
     },
     {
       "id": "xi-yu-si-yu",
@@ -398,7 +422,20 @@
           "part": "班彪列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "窦宪",
+            "personId": "dou-xian"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -422,5 +459,28 @@
       "part": "孝和皇帝纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "刘苍",
+      "personId": "liu-cang"
+    },
+    {
+      "text": "李育",
+      "personId": "li-yu-79"
+    },
+    {
+      "text": "窦宪",
+      "personId": "dou-xian"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

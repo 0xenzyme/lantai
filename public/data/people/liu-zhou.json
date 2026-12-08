@@ -77,7 +77,15 @@
           "part": "卷044·儒林",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "魏收",
+            "personId": "wei-shou"
+          }
+        ]
+      }
     },
     {
       "id": "liu-zhou-tianshui",
@@ -101,5 +109,20 @@
       "part": "卷044·儒林",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "魏收",
+      "personId": "wei-shou"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "南北朝",
+        "kind": "era",
+        "id": "northern-southern"
+      }
+    ]
+  }
 }

@@ -117,7 +117,15 @@
           "part": "卷84·北狄传·突厥",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "启民可汗",
+            "personId": "qimin-kehan"
+          }
+        ]
+      }
     },
     {
       "id": "yanmen-weidi",
@@ -157,7 +165,19 @@
           "part": "卷56·列传第六·梁师都",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘武周",
+            "personId": "liu-wuzhou"
+          },
+          {
+            "text": "梁师都",
+            "personId": "liang-shidu"
+          }
+        ]
+      }
     },
     {
       "id": "duhe-hui-shidu",
@@ -178,7 +198,19 @@
           "part": "卷187·唐纪三",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "梁师都",
+            "personId": "liang-shidu"
+          },
+          {
+            "text": "刘武周",
+            "personId": "liu-wuzhou"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -221,6 +253,24 @@
       "work": "资治通鉴",
       "part": "卷187·唐纪三",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "启民可汗",
+      "personId": "qimin-kehan"
+    },
+    {
+      "text": "裴矩",
+      "personId": "pei-ju"
+    },
+    {
+      "text": "刘武周",
+      "personId": "liu-wuzhou"
+    },
+    {
+      "text": "梁师都",
+      "personId": "liang-shidu"
     }
   ]
 }

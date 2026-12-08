@@ -215,7 +215,15 @@
           "part": "卷三百八十三·虞允文传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "陈康伯",
+            "personId": "chen-kangbo"
+          }
+        ]
+      }
     },
     {
       "id": "caishi-zhizhan",
@@ -229,7 +237,15 @@
           "part": "卷三百八十三·虞允文传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "完颜亮",
+            "personId": "wanyan-liang"
+          }
+        ]
+      }
     },
     {
       "id": "yu-yunwen-zaixiang",
@@ -277,5 +293,33 @@
       "part": "卷一百三十五至卷一百四十三",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "陈康伯",
+      "personId": "chen-kangbo"
+    },
+    {
+      "text": "完颜亮",
+      "personId": "wanyan-liang"
+    },
+    {
+      "text": "宋孝宗",
+      "personId": "zhao-shen"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "金朝",
+        "kind": "era",
+        "id": "jin-chao"
+      },
+      {
+        "text": "成都",
+        "kind": "place",
+        "id": "chengdu"
+      }
+    ]
+  }
 }

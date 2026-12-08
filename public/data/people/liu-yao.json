@@ -184,7 +184,21 @@
           "part": "卷005·帝纪第五·孝怀帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          },
+          {
+            "text": "西晋",
+            "kind": "era",
+            "id": "western-jin"
+          }
+        ]
+      }
     },
     {
       "id": "xijin-miwang",
@@ -198,7 +212,16 @@
           "part": "卷005·帝纪第五·孝愍帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "西晋",
+            "kind": "era",
+            "id": "western-jin"
+          }
+        ]
+      }
     },
     {
       "id": "shile-jian-houzhao",
@@ -212,7 +235,15 @@
           "part": "卷104·载记第四·石勒载记上",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "石勒",
+            "personId": "shi-le"
+          }
+        ]
+      }
     },
     {
       "id": "cheng-di-guangchu",
@@ -227,7 +258,16 @@
           "part": "卷103·载记第十三·刘曜载记",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          }
+        ]
+      }
     },
     {
       "id": "gai-guo-hao-zhao",
@@ -267,7 +307,15 @@
           "part": "卷094·晋纪十六·咸和三年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "石勒",
+            "personId": "shi-le"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -281,5 +329,30 @@
       "part": "卷九十四",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "刘渊",
+      "personId": "liu-yuan"
+    },
+    {
+      "text": "石勒",
+      "personId": "shi-le"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      },
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang",
+        "occurrence": 1
+      }
+    ]
+  }
 }

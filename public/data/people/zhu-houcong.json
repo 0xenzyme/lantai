@@ -472,7 +472,15 @@
           "part": "卷17·世宗本纪一",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "杨廷和",
+            "personId": "yang-tinghe"
+          }
+        ]
+      }
     },
     {
       "id": "dali-yi",
@@ -486,7 +494,19 @@
           "part": "卷17·世宗本纪一",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "张璁",
+            "personId": "zhang-cong"
+          },
+          {
+            "text": "杨慎",
+            "personId": "yang-shen"
+          }
+        ]
+      }
     },
     {
       "id": "chongdao-xuanxiu-gongbian",
@@ -505,7 +525,19 @@
           "part": "卷18·世宗本纪二",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "邵元节",
+            "personId": "shao-yuanjie"
+          },
+          {
+            "text": "陶仲文",
+            "personId": "tao-zhongwen"
+          }
+        ]
+      }
     },
     {
       "id": "gengxu-zhibian",
@@ -533,7 +565,19 @@
           "part": "卷18·世宗本纪二",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "严嵩",
+            "personId": "yan-song"
+          },
+          {
+            "text": "海瑞",
+            "personId": "hai-rui"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -541,6 +585,48 @@
       "work": "明史",
       "part": "世宗本纪",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "杨廷和",
+      "personId": "yang-tinghe"
+    },
+    {
+      "text": "张璁",
+      "personId": "zhang-cong"
+    },
+    {
+      "text": "桂萼",
+      "personId": "gui-e"
+    },
+    {
+      "text": "杨一清",
+      "personId": "yang-yiqing"
+    },
+    {
+      "text": "杨慎",
+      "personId": "yang-shen"
+    },
+    {
+      "text": "邵元节",
+      "personId": "shao-yuanjie"
+    },
+    {
+      "text": "陶仲文",
+      "personId": "tao-zhongwen"
+    },
+    {
+      "text": "夏言",
+      "personId": "xia-yan"
+    },
+    {
+      "text": "严嵩",
+      "personId": "yan-song"
+    },
+    {
+      "text": "海瑞",
+      "personId": "hai-rui"
     }
   ]
 }

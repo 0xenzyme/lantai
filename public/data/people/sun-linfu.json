@@ -118,7 +118,15 @@
           "part": "成公十有四年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "卫定公",
+            "personId": "wei-dinggong"
+          }
+        ]
+      }
     },
     {
       "id": "supports-gongsun-piao",
@@ -132,7 +140,23 @@
           "part": "襄公十有四年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "卫献公",
+            "personId": "wei-xiangong"
+          },
+          {
+            "text": "宁殖",
+            "personId": "ning-zhi"
+          },
+          {
+            "text": "宁喜",
+            "personId": "ning-xi"
+          }
+        ]
+      }
     },
     {
       "id": "rebels-with-qi",
@@ -146,7 +170,15 @@
           "part": "襄公二十有六年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "宁喜",
+            "personId": "ning-xi"
+          }
+        ]
+      }
     },
     {
       "id": "hears-ji-zha",
@@ -198,6 +230,24 @@
       "work": "史記",
       "part": "衛康叔世家",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "卫定公",
+      "personId": "wei-dinggong"
+    },
+    {
+      "text": "卫献公",
+      "personId": "wei-xiangong"
+    },
+    {
+      "text": "宁殖",
+      "personId": "ning-zhi"
+    },
+    {
+      "text": "宁喜",
+      "personId": "ning-xi"
     }
   ]
 }

@@ -90,7 +90,15 @@
           "part": "卷078·孔愉传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "温峤",
+            "personId": "wen-qiao"
+          }
+        ]
+      }
     },
     {
       "id": "kongyu-gurang-333",
@@ -104,7 +112,15 @@
           "part": "卷078·孔愉传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王导",
+            "personId": "wang-dao"
+          }
+        ]
+      }
     },
     {
       "id": "kongyu-jiubei-340",
@@ -142,5 +158,34 @@
       "part": "卷078·孔愉传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "王导",
+      "personId": "wang-dao"
+    },
+    {
+      "text": "温峤",
+      "personId": "wen-qiao"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      },
+      {
+        "text": "扬州",
+        "kind": "place",
+        "id": "yangzhou"
+      },
+      {
+        "text": "苏峻之乱",
+        "kind": "event",
+        "id": "sujun-zhiluan"
+      }
+    ]
+  }
 }

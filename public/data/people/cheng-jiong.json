@@ -215,7 +215,16 @@
           "part": "卷四百三十七·列传第一百九十六·儒林七·程迥",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "绍兴",
+            "kind": "place",
+            "id": "shaoxing"
+          }
+        ]
+      }
     },
     {
       "id": "longxing-jinshi-taixingwei",
@@ -290,7 +299,15 @@
           "part": "卷四百三十七·列传第一百九十六·儒林七·程迥",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "朱熹",
+            "personId": "zhu-xi"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -324,5 +341,24 @@
       "part": "卷四百二十·列传第一百七十九·应㒡",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "喻樗",
+      "personId": "yu-chu"
+    },
+    {
+      "text": "朱熹",
+      "personId": "zhu-xi"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "绍兴",
+        "kind": "place",
+        "id": "shaoxing"
+      }
+    ]
+  }
 }

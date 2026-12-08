@@ -175,7 +175,15 @@
           "part": "卷四百二十七·列传第一百八十六·道学一·程颢",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "周敦颐",
+            "personId": "zhou-dunyi"
+          }
+        ]
+      }
     },
     {
       "id": "jinshi",
@@ -205,7 +213,16 @@
           "part": "卷四百二十七·列传第一百八十六·道学一·程颢",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "青苗法",
+            "kind": "concept",
+            "id": "qingmiao-yifa"
+          }
+        ]
+      }
     },
     {
       "id": "jincheng-ling",
@@ -220,7 +237,20 @@
           "part": "卷四百二十七·列传第一百八十六·道学一·程颢",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "司马光",
+            "personId": "sima-guang"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      }
     },
     {
       "id": "hong-mingdao",
@@ -235,7 +265,16 @@
           "part": "卷四百二十七·列传第一百八十六·道学一·程颢",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -249,5 +288,37 @@
       "part": "子部·儒家类·二程遗书",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "程颐",
+      "personId": "cheng-yi"
+    },
+    {
+      "text": "周敦颐",
+      "personId": "zhou-dunyi"
+    },
+    {
+      "text": "王安石",
+      "personId": "wang-anshi"
+    },
+    {
+      "text": "司马光",
+      "personId": "sima-guang"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      },
+      {
+        "text": "熙宁变法",
+        "kind": "event",
+        "id": "xining-bianfa"
+      }
+    ]
+  }
 }
