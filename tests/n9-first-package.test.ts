@@ -166,12 +166,12 @@ test('N9 年表首包只加载瘦索引且 gzip 合计小于 200KB', { timeout: 
   });
   await page.goto(`${origin}/timeline?${tang}`);
   await page.waitForSelector('body[data-timeline-ready="true"]', { state: 'attached' });
-  // 在此视窗中，隋灭陈位于战事区第一行的 588—589 年处。行高会随布局微调，纵向试几个相邻位置。
+  // 在此视窗中，隋灭陈位于战事区第一行的 588—589 年处。行高与未隐藏泳道数会随内容扩充微调，纵向步进扫描相邻区间。
   const tooltip = page.locator('#tooltip');
   let tip = '';
-  for (const y of [346, 344, 348, 342, 350]) {
+  for (let y = 336; y <= 420; y += 4) {
     await page.locator('#chart').hover({ position: { x: 120, y } });
-    await page.waitForTimeout(300);
+    await page.waitForTimeout(120);
     if (!(await tooltip.isVisible())) continue;
     tip = (await tooltip.innerText()).trim();
     if (tip.startsWith('隋灭陈')) break;
