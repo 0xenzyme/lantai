@@ -247,8 +247,10 @@ for (const touch of [false, true]) {
       await page.evaluate(() => document.fonts.ready.then(() => undefined));
     };
     const copy = async (page: Page, expectedLayers: string) => {
+      // 剪贴板需要前台文档；按钮文案只停留两秒，成功通告保留到下一次操作。
+      await page.bringToFront();
       await activate(page.getByRole('button', { name: '复制链接', exact: true }));
-      await page.getByRole('button', { name: '复制成功', exact: true }).waitFor();
+      await page.locator('#status').filter({ hasText: '年表链接已复制' }).waitFor({ state: 'attached' });
       const shared = new URL(await page.evaluate(() => navigator.clipboard.readText()));
       assert.equal(shared.origin, new URL(origin).origin);
       assert.equal(shared.pathname, '/timeline');
