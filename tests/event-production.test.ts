@@ -1,27 +1,15 @@
 import assert from 'node:assert/strict';
 import { after, afterEach, test } from 'node:test';
-import {
-  cpSync,
-  mkdtempSync,
-  readFileSync,
-  writeFileSync,
-  readdirSync,
-  rmSync,
-  existsSync,
-  symlinkSync,
-  mkdirSync,
-} from 'node:fs';
-import { tmpdir } from 'node:os';
-import { join, resolve } from 'node:path';
+import { readFileSync, writeFileSync, readdirSync, rmSync, existsSync, symlinkSync, mkdirSync } from 'node:fs';
+import { join } from 'node:path';
 
+import { createContentFixture } from './content-fixture';
 import { parseContentBatch, type ContentBatch, type ContentCandidate } from '../pipeline/content-batch';
 import { applyEventBatch, checkEventBatch, preflightEventBatch } from '../pipeline/event-production';
 import { formatEventMarkdown, formatEventIndex, eventIndexRows, readEventMarkdown } from '../pipeline/event-md';
 import type { RegistryEvent } from '../pipeline/types';
 
-const root = mkdtempSync(join(tmpdir(), 'lantai-admission-'));
-cpSync(resolve('pipeline'), join(root, 'pipeline'), { recursive: true });
-cpSync(resolve('content'), join(root, 'content'), { recursive: true });
+const root = createContentFixture('lantai-admission-');
 const originalIndex = readFileSync(join(root, 'content/events.md'), 'utf8');
 afterEach(() => {
   for (const file of readdirSync(join(root, 'content/events'))) {

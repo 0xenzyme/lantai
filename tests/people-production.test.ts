@@ -1,27 +1,15 @@
 import assert from 'node:assert/strict';
 import { after, afterEach, test } from 'node:test';
-import {
-  cpSync,
-  mkdtempSync,
-  readFileSync,
-  writeFileSync,
-  rmSync,
-  existsSync,
-  symlinkSync,
-  mkdirSync,
-  readdirSync,
-} from 'node:fs';
-import { tmpdir } from 'node:os';
-import { join, resolve } from 'node:path';
+import { readFileSync, writeFileSync, rmSync, existsSync, symlinkSync, mkdirSync, readdirSync } from 'node:fs';
+import { join } from 'node:path';
 
+import { createContentFixture } from './content-fixture';
 import { parseContentBatch, type ContentBatch, type ContentCandidate } from '../pipeline/content-batch';
 import { applyPeopleBatch, checkPeopleBatch, preflightPeopleBatch } from '../pipeline/people-production';
 import { formatPersonMarkdown, formatTopicIndex, parsePersonMarkdown, topicIndexRows } from '../pipeline/person-md';
 import type { RegistryPerson } from '../pipeline/types';
 
-const root = mkdtempSync(join(tmpdir(), 'lantai-people-admission-'));
-cpSync(resolve('pipeline'), join(root, 'pipeline'), { recursive: true });
-cpSync(resolve('content'), join(root, 'content'), { recursive: true });
+const root = createContentFixture('lantai-people-admission-');
 
 const LEDGER_PATH = join(root, 'pipeline/topics/qin/candidates.json');
 const TOPIC_JSON_PATH = join(root, 'pipeline/topics/qin/topic.json');

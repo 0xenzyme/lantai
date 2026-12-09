@@ -1,9 +1,9 @@
 import assert from 'node:assert/strict';
 import { after, test } from 'node:test';
-import { cpSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
-import { tmpdir } from 'node:os';
+import { mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 
+import { createContentFixture } from './content-fixture';
 import { cardBio } from '../src/app/cards';
 import { bioParagraphs } from '../src/site/person';
 import { auditPeople } from '../pipeline/audit-people';
@@ -20,9 +20,7 @@ import type { RegistryPerson } from '../pipeline/types';
 import type { Relation } from '../src/types';
 
 // 合成的原典与夹具只测试机制，不表达史实。
-const root = mkdtempSync(join(tmpdir(), 'lantai-people-batch-tools-'));
-cpSync(resolve('pipeline'), join(root, 'pipeline'), { recursive: true });
-cpSync(resolve('content'), join(root, 'content'), { recursive: true });
+const root = createContentFixture('lantai-people-batch-tools-');
 mkdirSync(join(root, 'raw/測試朝/測試書'), { recursive: true });
 writeFileSync(join(root, 'raw/測試朝/測試書/卷一.md'), '測試人者，測試朝人也。\n卒於測試十年，年七十。\n');
 after(() => rmSync(root, { recursive: true, force: true }));
