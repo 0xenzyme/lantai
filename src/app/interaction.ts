@@ -136,6 +136,8 @@ export function canvasPointer(signal: AbortSignal): void {
     },
     { signal },
   );
+  // 画布自行处理平移和缩放。不要让浏览器启动惯性滚动，吞掉拖动后的下一次轻点。
+  dom.canvas.addEventListener('touchmove', (event) => event.preventDefault(), { passive: false, signal });
   dom.canvas.addEventListener('pointerdown', (event) => {
     window.clearTimeout(wheelTimer);
     wheelTimer = 0;
