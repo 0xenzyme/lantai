@@ -3,11 +3,13 @@
   "name": "芮伯万",
   "display": "芮伯万",
   "birthAccuracy": "unknown",
-  "death": -702,
-  "deathAccuracy": "approx",
-  "deathNote": "《春秋左傳正義·桓公十年傳》记载秦人纳芮伯万于芮；《十二诸侯年表》公元前702年行的鲁列为十，故系于鲁桓公十年。前702年是目前可直接系入公元纪年的可考活动上限，非卒年。",
+  "deathAccuracy": "unknown",
   "title": "遭母逐出芮国，后由秦人复纳",
   "bio": "芮伯万是芮国国君。《左传》桓公三年（前709年）记他的母亲芮姜厌恶他宠幸多人，便驱逐他，芮伯万出居魏国。这是本传可考的本人活动，而非他的卒年。\n\n次年，秦军轻视芮国，出兵侵芮却败北。冬天，周王师与秦军围魏，执芮伯万而归。《左传》注说，芮伯出居魏后，芮国另立国君；秦在芮兵手下战败，于是把芮伯带回，准备再拥立他。\n\n桓公十年（前702年），《左传》桓公十年传记载秦人纳芮伯万于芮；《十二诸侯年表》公元前702年行的鲁列为十，与桓公十年相合。桓公九年《左传》又记虢仲、芮伯等伐曲沃，但未具名，不能据此认定该人是芮伯万。在可直接系入公元纪年的材料中，前702年是目前可考活动上限，非卒年。",
+  "categories": [
+    "vassal"
+  ],
+  "primary": "vassal",
   "polity": [
     "rui-guo"
   ],
@@ -21,7 +23,20 @@
       "lane": "lord"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "rui-bowan",
+      "target": "rui-jiang",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "芮姜因儿子芮伯万宠人过多，将他逐出；芮伯万出居于魏。（春秋左传正义卷五·桓公三年）"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "experiences": [
@@ -42,7 +57,15 @@
           "part": "十二諸侯年表",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "芮姜",
+            "personId": "rui-jiang"
+          }
+        ]
+      }
     },
     {
       "id": "captured-at-wei",
@@ -80,7 +103,8 @@
           "part": "十二諸侯年表",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     }
   ],
   "sources": [
@@ -103,6 +127,12 @@
       "work": "史記三家註",
       "part": "十二諸侯年表",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "芮姜",
+      "personId": "rui-jiang"
     }
   ]
 }

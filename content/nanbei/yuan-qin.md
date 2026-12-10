@@ -10,9 +10,7 @@ categories:
   - monarch
 primary: monarch
 birthAccuracy: unknown
-death: 554
-deathAccuracy: approx
-deathNote: 554 为废黜之年，非寿数；史不载生卒。据「三年春正月，安定公宇文泰廢帝而立齊王廓」raw/南北朝/北史/卷005.md:106
+deathAccuracy: unknown
 title: 西魏废帝，为宇文泰所废
 sources:
   - work: 北史
@@ -52,6 +50,7 @@ experiences:
         part: 卷005·魏本纪·废帝钦
         kind: classic
     note: 魏恭帝三年正月，宇文泰废钦而立齐王廓；帝自元烈之诛有怨言，宗室谏不听。
+    personalActivity: true
 ---
 
 元钦，西魏文帝元宝炬长子，母乙皇后。大统十三年正月乙卯立为皇太子，时关中军国实权已归宇文泰；十七年三月文帝崩，太子钦即皇帝位，年号称废帝钦之纪，见《北史·魏本纪》。钦嗣位后无所改作，《周书》与通鉴皆言宇文泰专政，皇帝居位而不能去，郊祀、征伐之称俱假尊名。

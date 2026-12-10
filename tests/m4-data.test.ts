@@ -68,3 +68,25 @@ test('断代 loader 校验 expected id、重复推荐与非法区间', async () 
     });
   await assert.rejects(loadEraDetail('/eras/tang.json', 'tang'), /推荐人物不能重复/);
 });
+
+test('断代目录人数等于可浏览的断代名册，共用专题不重复计为整朝', () => {
+  const index = read<EraSummary[]>('public/data/eras.json');
+  const rosters = new Map<string, Set<string>>();
+  for (const id of ['western-jin', 'eastern-jin', 'shiliuguo', 'mongol']) {
+    const era = read<EraDetail>(`public/data/eras/${id}.json`);
+    const ids = [...era.people, ...(era.otherPeople ?? [])].map((person) => person.id);
+    assert.equal(new Set(ids).size, ids.length, id);
+    assert.equal(ids.length, index.find((entry) => entry.id === id)?.personCount);
+    if (id !== 'mongol') {
+      const topic = read<{ people: { id: string }[] }>('public/data/liangjin.json');
+      assert.equal(era.sharedTopic?.personCount, topic.people.length);
+      assert.ok(ids.length < topic.people.length);
+    }
+    rosters.set(id, new Set(ids));
+  }
+  assert.ok(rosters.get('western-jin')!.has('pan-yue'));
+  assert.ok(!rosters.get('western-jin')!.has('wang-xizhi'));
+  assert.ok(rosters.get('eastern-jin')!.has('wang-xizhi'));
+  assert.ok(rosters.get('shiliuguo')!.has('jiumo-luoshi'));
+  for (const id of ['qiu-chuji', 'wo-kuo-tai', 'meng-ge', 'gui-you']) assert.ok(rosters.get('mongol')!.has(id), id);
+});

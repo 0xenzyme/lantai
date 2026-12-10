@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - xi-guo
+categories:
+  - vassal
+primary: vassal
 birthAccuracy: unknown
-death: -684
-deathAccuracy: approx
-deathNote: 卒年未见确载。取鲁庄公十年（前684年）息侯向楚提议诱蔡为有纪年的人物活动约位，非寿数。庄公十四年（前680年）楚灭息，不能据此推定息侯的生死。
+deathAccuracy: unknown
 title: 息国君主，曾联合楚国对付蔡国
 sources:
   - work: 春秋左傳正義
@@ -46,6 +47,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
   - id: xi-falls-to-chu
     label: 息国被楚灭亡
     year: -680

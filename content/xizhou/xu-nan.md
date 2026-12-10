@@ -30,6 +30,7 @@ sources:
     kind: classic
 experiences:
   - id: xu-nan-li-yijiu
+    personalActivity: true
     label: 与申侯等于申立宜臼
     year: -771
     yearAccuracy: approx

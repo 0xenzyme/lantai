@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - wei-guo
+categories:
+  - vassal
+primary: vassal
 birthAccuracy: unknown
-death: -209
-deathAccuracy: approx
-deathNote: 《史記·衛康叔世家》记君角九年秦并天下、二十一年秦二世废为庶人。秦并天下为前221年，君角二十一年相当于前209年；《六国年表》也在前209年记秦二世废其为庶人，《資治通鑑》系于二世元年。这是废黜年而非卒年。
+deathAccuracy: unknown
 title: 卫国末君，秦二世废为庶人
 sources:
   - work: 史記
@@ -73,6 +74,7 @@ experiences:
       - work: 史記
         part: 衛康叔世家
         kind: classic
+    personalActivity: true
 ---
 
 卫君角是元君之子，卫国末君。元君本是嗣君之弟、魏国之婿，怀君朝魏被囚杀后，由魏国立为卫君；元君的辈分另有异说，集解徐广引班氏云「元君者，怀君之弟」，与世家正文作嗣君之弟不合，两说并存。《卫康叔世家》记元君二十五年卒，子君角立；《六国年表》则以前229年为君角元年，集解引年表又作元君二十三年卒，两说相差二年，故君角即位之年只能作约。史书关于他即位前的经历，只有这一句世系可凭。

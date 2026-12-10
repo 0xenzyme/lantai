@@ -6,11 +6,12 @@ profile: full
 gender: male
 polity:
   - song
+categories:
+  - scholar
+primary: scholar
 birthAccuracy: unknown
 birthPlaceId: yangzhou
-death: 991
-deathAccuracy: approx
-deathNote: 此年为可见活动年（任官年），非卒年、非寿数。淳化二年，庐州女僧道安诬铉奸私事，铉贬静难行军司马（raw/宋/宋史/卷441.md:66）。本传其后「书讫而卒，年七十六」，无卒年。
+deathAccuracy: unknown
 title: 南唐入宋的文字学家
 sources:
   - work: 宋史
@@ -23,6 +24,17 @@ works:
     sources:
       - work: 宋史
         part: 卷二百零六·艺文五
+        kind: classic
+experiences:
+  - id: year-991-record
+    label: 因诬告被贬
+    year: 991
+    yearAccuracy: exact
+    personalActivity: true
+    note: 淳化二年，徐铉被人诬告，贬为静难行军司马。
+    sources:
+      - work: 宋史
+        part: 卷441
         kind: classic
 ---
 

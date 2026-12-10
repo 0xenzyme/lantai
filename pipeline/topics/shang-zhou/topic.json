@@ -1,0 +1,258 @@
+{
+  "meta": {
+    "id": "shang-zhou",
+    "title": "商与周初",
+    "subtitle": "从成汤建国、武丁复兴到周人在东方营建成周",
+    "range": [
+      -1600,
+      -1000
+    ]
+  },
+  "catalog": {
+    "subtitle": "建国、迁殷、克商与成周",
+    "region": "cn",
+    "eras": [
+      "shang-zhou"
+    ],
+    "themes": [
+      "dynasty"
+    ]
+  },
+  "lanes": [
+    {
+      "id": "shang",
+      "name": "商王廷",
+      "color": "#9b623c"
+    },
+    {
+      "id": "zhou",
+      "name": "周王室与功臣",
+      "color": "#3f705e"
+    }
+  ],
+  "people": [
+    {
+      "id": "cheng-tang",
+      "lane": "shang",
+      "order": 1
+    },
+    {
+      "id": "yi-yin",
+      "lane": "shang",
+      "order": 2
+    },
+    {
+      "id": "wu-ding",
+      "lane": "shang",
+      "order": 3
+    },
+    {
+      "id": "fu-shuo",
+      "lane": "shang",
+      "order": 4
+    },
+    {
+      "id": "pan-geng",
+      "lane": "shang",
+      "order": 5
+    },
+    {
+      "id": "xiao-xin-shang",
+      "lane": "shang",
+      "order": 6
+    },
+    {
+      "id": "di-xin",
+      "lane": "shang",
+      "order": 7
+    },
+    {
+      "id": "zhou-wen-wang",
+      "lane": "zhou",
+      "order": 8
+    },
+    {
+      "id": "zhou-wu-wang",
+      "lane": "zhou",
+      "order": 9
+    },
+    {
+      "id": "jiang-shang",
+      "lane": "zhou",
+      "order": 10
+    },
+    {
+      "id": "shao-gong-shi",
+      "lane": "zhou",
+      "order": 11
+    },
+    {
+      "id": "zhou-cheng-wang",
+      "lane": "zhou",
+      "order": 12
+    },
+    {
+      "id": "zhou-gong-dan",
+      "lane": "zhou",
+      "order": 13
+    }
+  ],
+  "relationTypes": [
+    {
+      "id": "kin",
+      "name": "亲族",
+      "color": "#4a9c5d",
+      "dash": null,
+      "directed": false
+    },
+    {
+      "id": "ruler-subject",
+      "name": "君臣",
+      "color": "#8a8f98",
+      "dash": null,
+      "directed": true
+    }
+  ],
+  "relations": [
+    {
+      "source": "zhou-wu-wang",
+      "target": "zhou-gong-dan",
+      "type": "kin",
+      "note": "《史记·鲁周公世家》明记周公旦为武王之弟，克商时随兄至牧野。"
+    },
+    {
+      "source": "pan-geng",
+      "target": "xiao-xin-shang",
+      "type": "kin",
+      "note": "《史记·殷本纪》记小辛是盘庚的弟弟，盘庚死后由小辛继位。"
+    },
+    {
+      "source": "cheng-tang",
+      "target": "yi-yin",
+      "type": "ruler-subject",
+      "note": "《史记·殷本纪》记汤举伊尹任以国政，伐夏时伊尹从汤。"
+    },
+    {
+      "source": "wu-ding",
+      "target": "fu-shuo",
+      "type": "ruler-subject",
+      "note": "《史记·殷本纪》记武丁得傅说于傅险，与语后举以为相。"
+    },
+    {
+      "source": "di-xin",
+      "target": "zhou-wen-wang",
+      "type": "ruler-subject",
+      "note": "《史记·殷本纪》记帝辛以西伯昌为三公，后囚于羑里，获释后仍为西伯。"
+    },
+    {
+      "source": "zhou-wen-wang",
+      "target": "zhou-wu-wang",
+      "type": "kin",
+      "note": "《史记·周本纪》记西伯崩，太子发继位为武王。"
+    },
+    {
+      "source": "zhou-wu-wang",
+      "target": "zhou-cheng-wang",
+      "type": "kin",
+      "note": "《史记·周本纪》记武王崩，太子诵代立为成王。"
+    },
+    {
+      "source": "zhou-cheng-wang",
+      "target": "zhou-gong-dan",
+      "type": "kin",
+      "note": "周公是武王之弟、成王叔父，成王年幼时摄政，长成后归政。"
+    },
+    {
+      "source": "zhou-wu-wang",
+      "target": "jiang-shang",
+      "type": "ruler-subject",
+      "note": "《史记·齐太公世家》记武王以太公为师，牧野克商后封于营丘。"
+    },
+    {
+      "source": "zhou-wu-wang",
+      "target": "shao-gong-shi",
+      "type": "ruler-subject",
+      "note": "《史记·周本纪》记召公奭参与克商后的告神与释箕子，受封北燕。"
+    },
+    {
+      "source": "zhou-cheng-wang",
+      "target": "shao-gong-shi",
+      "type": "ruler-subject",
+      "note": "《尚书·召诰》《顾命》记召公在成王朝相宅营洛，并受命辅佐太子钊。"
+    }
+  ],
+  "events": [],
+  "views": [
+    {
+      "id": "overview",
+      "name": "商与周初全览",
+      "from": -1600,
+      "to": -1000,
+      "focus": "cheng-tang",
+      "brief": "从成汤建国、伊尹辅政读到武丁举傅说，再沿盘庚迁殷、牧野克商与成周营建看商周之变。上古绝对纪年多属重建或异说。"
+    },
+    {
+      "id": "shang-fuxing",
+      "name": "从成汤到武丁",
+      "from": -1600,
+      "to": -1190,
+      "focus": "wu-ding",
+      "people": [
+        "cheng-tang",
+        "yi-yin",
+        "wu-ding",
+        "fu-shuo"
+      ],
+      "events": [
+        "ming-tiao-zhizhan",
+        "wuding-fa-guifang"
+      ],
+      "brief": "建国与复兴都离不开辅政者：伊尹从汤伐夏，傅说由筑城者被举为相。命辞中的政治理想不直接等同于个人政绩。"
+    },
+    {
+      "id": "yinqian",
+      "name": "盘庚迁殷",
+      "from": -1350,
+      "to": -1250,
+      "focus": "pan-geng",
+      "people": [
+        "pan-geng"
+      ],
+      "events": [
+        "pangeng-qiandu"
+      ],
+      "brief": "三篇诰辞留下君臣围绕迁居的争论；迁殷的绝对年代为后人推算。"
+    },
+    {
+      "id": "chengzhou",
+      "name": "从牧野到成周",
+      "from": -1060,
+      "to": -1020,
+      "focus": "zhou-gong-dan",
+      "people": [
+        "zhou-wu-wang",
+        "zhou-cheng-wang",
+        "zhou-gong-dan",
+        "jiang-shang",
+        "shao-gong-shi"
+      ],
+      "events": [
+        "muye-zhizhan",
+        "zhou-fenfeng",
+        "zhou-gong-dong-zheng",
+        "yingjian-chengzhou"
+      ],
+      "brief": "克商后由谁治理东方？从武王、太公与召公的分封，读到成王时周公东征和召公、周公共营洛邑。"
+    }
+  ],
+  "eventIds": [
+    "ming-tiao-zhizhan",
+    "wuding-fa-guifang",
+    "pangeng-qiandu",
+    "muye-zhizhan",
+    "zhou-fenfeng",
+    "zhou-gong-dong-zheng",
+    "yingjian-chengzhou",
+    "chengkang-zhizhi"
+  ]
+}

@@ -18,6 +18,12 @@ placeIds:
 belligerents:
   - zhou
   - shang
+people:
+  - zhou-wu-wang
+  - zhou-gong-dan
+  - di-xin
+  - jiang-shang
+  - shao-gong-shi
 result: 周武王联军大败商军，商王朝终结，周取得天下
 consequences:
   - zhou-fenfeng

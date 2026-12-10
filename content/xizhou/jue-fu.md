@@ -29,6 +29,7 @@ sources:
     kind: classic
 experiences:
   - id: xuanwang-ming-ru-han
+    personalActivity: true
     label: 宣王命蹶父如韩
     year: -824
     yearAccuracy: approx

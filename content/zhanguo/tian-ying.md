@@ -6,10 +6,12 @@ profile: full
 gender: male
 polity:
   - qi
+categories:
+  - chancellor
+  - royal-kin
+primary: chancellor
 birthAccuracy: unknown
-death: -322
-deathAccuracy: approx
-deathNote: 《資治通鑑》卷002系田婴封薛于前322年，后记其卒而不单定年；此为最后可考活动年，非确卒。史记本传作湣王即位三年封薛，依《六国年表》为前321，较《通鑑》晚一年。
+deathAccuracy: unknown
 title: 齐宣王相，封薛
 aliases:
   - 靖郭君
@@ -83,6 +85,7 @@ experiences:
       - work: 資治通鑑
         part: 卷002
         kind: classic
+    personalActivity: true
 ---
 
 田婴是齐威王少子、齐宣王庶弟。《孟尝君列传》说他自威王时任职用事，曾与成侯邹忌、田忌率军救韩伐魏。《六国年表》与《资治通鉴》均将马陵之战系前341年；本传和年表称齐宣王二年，《通鉴》却记齐威王，君名有异。他与田忌、孙膑共同伐魏，在马陵败魏军，虏魏太子申，庞涓死。《田敬仲完世家》记此战后三晋之王皆因田婴朝齐王于博望，盟而去。本传把三人并列于出兵者，未把马陵一役的全部谋略单归田婴。

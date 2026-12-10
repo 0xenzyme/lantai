@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - yuan
+categories:
+  - craft
+primary: craft
 birthAccuracy: unknown
 death: 1312
 deathAccuracy: approx

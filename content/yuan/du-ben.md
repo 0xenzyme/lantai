@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - yuan
+categories:
+  - hermit
+primary: hermit
 birth: 1276
 birthAccuracy: approx
 birthNote: 本传享年75，虚岁上推生年1276，非精确生年。依据「至正十年卒，年七十有五」（raw/元/元史/卷199.md:43）

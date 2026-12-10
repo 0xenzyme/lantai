@@ -6,6 +6,10 @@ profile: full
 gender: male
 polity:
   - qi
+categories:
+  - qingshi
+  - diplomat
+primary: qingshi
 birthAccuracy: unknown
 death: -573
 deathAccuracy: exact

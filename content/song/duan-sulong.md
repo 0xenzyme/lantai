@@ -11,9 +11,7 @@ categories:
   - outsider
 primary: monarch
 birthAccuracy: unknown
-death: 1026
-deathAccuracy: approx
-deathNote: 《南诏野史》记天圣四年（1026）禅位为僧，《滇考》《滇载记》同记素真立于该年，以禅位之年系年，非寿数；卒年原典未载；《滇载记》记素隆天禧二年（1018）即位，在位起讫稍异；生年诸书无载。
+deathAccuracy: unknown
 title: 大理国王，禅位为僧
 tags:
   - 云南
@@ -77,6 +75,7 @@ experiences:
       - work: 滇考
         part: 卷上·大理国
         kind: classic
+    personalActivity: true
   - id: dies-shi-bingyi
     label: 卒，谥秉义
     yearAccuracy: unknown

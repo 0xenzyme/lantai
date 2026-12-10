@@ -263,6 +263,30 @@
       "topicIds": [
         "qing"
       ]
+    },
+    {
+      "source": "dun-su",
+      "target": "yong-zheng",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "《清史稿》卷214：「事世宗潛邸，為側福晉」。年氏在胤禛即位前为侧福晋，即位后册为贵妃。"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "xiao-jing-xian",
+      "target": "yong-zheng",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "《清史稿》卷214：「世宗為皇子，聖祖冊后為嫡福晉」。圣祖为胤禛册乌喇那拉氏为嫡福晋。"
+      ],
+      "topicIds": [
+        "qing"
+      ]
     }
   ],
   "events": [
@@ -279,7 +303,19 @@
       ]
     },
     {
+      "id": "qiaketu-heyue",
+      "roles": [
+        "person"
+      ]
+    },
+    {
       "id": "tanding-ruimu",
+      "roles": [
+        "person"
+      ]
+    },
+    {
+      "id": "tang-ying-duyao",
       "roles": [
         "person"
       ]

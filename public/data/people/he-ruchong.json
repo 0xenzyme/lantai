@@ -30,7 +30,20 @@
       "lane": "chancellor"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "he-ruchong",
+      "target": "wei-guangwei",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "魏广微因何如宠与左光斗同乡友善，在廷推左侍郎时使他夺职闲住。（明史卷251·何如宠传）"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "experiences": [
@@ -111,6 +124,12 @@
       "work": "明史",
       "part": "卷323·列传第二百一十一·琉球传",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "魏广微",
+      "personId": "wei-guangwei"
     }
   ],
   "proseLinks": {

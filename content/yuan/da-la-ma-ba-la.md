@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - yuan
+categories:
+  - royal-kin
+primary: royal-kin
 birth: 1264
 birthAccuracy: approx
 birthNote: 生年为约数（上推），非精确生年。依据「二十八年，始詔出鎮懷州，以侍衞都指揮使梭都、尚書王倚從行」（raw/元/元史/卷115.md:74）

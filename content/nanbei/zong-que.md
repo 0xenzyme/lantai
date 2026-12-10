@@ -10,9 +10,7 @@ categories:
   - general
 primary: general
 birthAccuracy: unknown
-death: 461
-deathAccuracy: approx
-deathNote: 卒年作 461 之后，取活动下限，非寿数。据「卒，贈征西將軍，諡曰肅侯」宋书卷76。
+deathAccuracy: unknown
 activePlaces:
   - yangzhou
 title: 刘宋名将，乘风破浪
@@ -22,6 +20,7 @@ sources:
     kind: classic
 experiences:
   - id: zong-que-linyi
+    personalActivity: true
     label: 元嘉伐林邑
     year: 445
     yearAccuracy: exact
@@ -31,6 +30,7 @@ experiences:
         part: 卷076·宗悫传
         kind: classic
   - id: zong-que-guangling
+    personalActivity: true
     label: 讨竟陵王诞
     year: 459
     yearAccuracy: exact
@@ -40,7 +40,7 @@ experiences:
         part: 卷076·宗悫传
         kind: classic
   - id: zong-que-sishou
-    label: 雍州刺史卒
+    label: 任雍州刺史
     year: 461
     yearAccuracy: approx
     note: 废帝即位授宁蛮校尉、雍州刺史，卒赠征西将军、谥肃侯。

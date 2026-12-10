@@ -7,10 +7,13 @@ gender: male
 polity:
   - qing
   - minbian
+categories:
+  - rebel
+primary: rebel
 birthAccuracy: unknown
 death: 1809
-deathAccuracy: approx
-deathNote: 生卒无确载于本库。清史稿卷350作嘉庆十年（1805）会剿蔡牵、追至小琉球；卒年 1809 为候选台账约略系年，本库引句无明文，非寿数。raw/清/清史稿/卷350.md:52
+deathAccuracy: exact
+deathNote: 《清史稿》卷350记嘉庆十四年王得禄等追击蔡牵，蔡牵裂舟自沉。
 title: 乾嘉间海上武装首领
 sources:
   - work: 清史稿
@@ -46,6 +49,7 @@ experiences:
       - work: 清史稿
         part: 卷16·仁宗本纪
         kind: classic
+    personalActivity: true
 ---
 
 蔡牵是乾嘉年间福建同安的海上武装首领。安南内乱时期，沿海亡命者靠劫掠内洋维持军需，福建水澳、凤尾等地方武装也附入其队伍；安南新阮归附清廷后，原来依托海上势力的艇匪又多并入蔡牵，众至百余艘，他与粤盗朱濆相继成为浙、闽、粤洋面的大股海盗。李长庚与巡抚阮元认为安南夷艇高大，清军旧战舰无法克制，便集资十余万金在福建建造三十艘大型战船，名为霆船，配大炮四百余门，之后连续击败蔡牵等部。

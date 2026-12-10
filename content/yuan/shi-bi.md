@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - yuan
+categories:
+  - general
+primary: general
 birthAccuracy: unknown
 death: 1297
 deathAccuracy: exact

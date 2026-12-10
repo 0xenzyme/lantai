@@ -13,6 +13,8 @@ placeIds:
   - changan
 polity:
   - han
+people:
+  - liu-bang
 result: 刘邦即皇帝位，西汉政权建立
 causes:
   - gaixia-zhizhan

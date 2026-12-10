@@ -10,9 +10,7 @@ categories:
   - qingshi
   - historian
 birthAccuracy: unknown
-death: -773
-deathAccuracy: approx
-deathNote: 卒年不详。韦昭注记郑桓公幽王八年为司徒，《史记·郑世家》称任司徒一岁后问太史伯；《十二诸侯年表》列幽王九年为前773年。前773年只作跨书推得的问策活动约位，不是卒年。
+deathAccuracy: unknown
 title: 周太史，劝郑桓公寄孥虢郐
 tags:
   - 太史
@@ -46,6 +44,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
   - id: lun-zhou-shuai
     label: 论周室衰败与诸侯兴起
     yearAccuracy: unknown

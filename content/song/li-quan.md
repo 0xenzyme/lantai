@@ -21,6 +21,17 @@ sources:
   - work: 宋史
     part: 叛臣传
     kind: classic
+experiences:
+  - id: hongaojun-qiyi
+    label: 红袄军
+    yearAccuracy: unknown
+    event: hongaojun-qiyi
+    note: 山东义军蹂躏金之腹心，金腹背受敌而亡形日著
+    sources:
+      - work: 宋史
+        part: 叛臣传
+        kind: classic
+    personalActivity: true
 ---
 
 李全出自潍州北海农家，兄弟三人，善骑射、能运铁枪，时号“李铁枪”。蒙古兵至山东时，他的母亲与兄长死于兵乱；李全与仲兄李福聚众数千。杨安儿败亡后，安儿妹四娘子收拢残部，号为“姑姑”；李全率众依附杨氏，后来与她成婚。李全又与金将完颜霆交战，仍败，收拢余众据守东海。

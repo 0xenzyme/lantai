@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - ming
+categories:
+  - neo-confucian
+primary: neo-confucian
 birth: 1453
 birthAccuracy: approx
 birthNote: 《明史》卷282本传载正德三年卒、年五十六；按虚岁逆推生年约1453，属推算，故标approx。

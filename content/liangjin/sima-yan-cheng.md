@@ -24,6 +24,17 @@ sources:
   - work: 晋书
     part: 成帝纪
     kind: classic
+experiences:
+  - id: sujun-zhiluan
+    label: 苏峻之乱
+    yearAccuracy: unknown
+    event: sujun-zhiluan
+    note: 苏峻战死，咸和四年二月余党败灭，成帝反正；台城宫阙焚毁，陶侃、郗鉴、温峤论功分镇，庾亮外镇芜湖
+    sources:
+      - work: 晋书
+        part: 成帝纪
+        kind: classic
+    personalActivity: true
 ---
 
 司马衍字世根，是明帝长子。太宁三年（325）三月被立为皇太子；闰月明帝崩，他即位，年仅五岁。九月，庾皇后以皇太后身份临朝称制，王导录尚书事，与中书令庾亮参辅朝政；《资治通鉴》补充，朝廷大事多由庾亮决断。

@@ -11,9 +11,8 @@ categories:
 primary: chancellor
 birthAccuracy: unknown
 birthNote: 生年正史不载。旧唐书本传云「卒于贬所」、新唐书本传云「果贬死」，均不著卒年与享年；原稿以元和七年（812）卒、年四十九倒推生年764，通鉴与两《唐书》皆无此说，故不取精确生年
-death: 805
-deathAccuracy: approx
-deathNote: 卒于崖州贬所，卒年与享年史无明文（旧唐书本传云「卒于贬所」、新唐书本传云「果贬死」，通鉴亦不载）。贬崖州司马（永贞元年十一月）为本人行事最后可考纪年，取805作活动下限，非寿数；旧唐书宪宗纪元和元年（806）八月壬午犹列其名于「纵逢恩赦，不在量移之限」的左降官八人中；旧唐书杜黄裳传云「及执谊谴逐，黄裳终保全之，洎死岭表，请归其丧」，黄裳元和三年（808）九月卒于河中，据之推断执谊卒年在其前，原稿「元和七年（812）病殁，年四十九」无原典依据，已删
+deathAccuracy: unknown
+deathNote: 《旧唐书》记卒于贬所，未系卒年。
 title: 永贞朝宰相，二王八司马之一，贬死崖州
 tags:
   - 唐
@@ -70,7 +69,8 @@ experiences:
         part: 卷一百三十五·列传第八十五·韦执谊
         kind: classic
   - id: bian-yazhou-bisi
-    label: 宦官内禅新政旋覆，八司马贬死天涯绝岛
+    personalActivity: true
+    label: 永贞元年罢相，被贬崖州
     year: 805
     yearAccuracy: exact
     place: 崖州

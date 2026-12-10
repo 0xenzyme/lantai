@@ -7,6 +7,9 @@ gender: male
 polity:
   - yuan
   - minbian
+categories:
+  - warlord
+primary: warlord
 birthAccuracy: unknown
 death: 1376
 deathAccuracy: approx

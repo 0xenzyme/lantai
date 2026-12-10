@@ -6,15 +6,27 @@ profile: full
 gender: male
 polity:
   - song
+categories:
+  - neo-confucian
+primary: neo-confucian
 birthAccuracy: unknown
-death: 1220
-deathAccuracy: approx
-deathNote: 此年为可见活动年（任官年），非卒年、非寿数。登嘉定十三年进士第（raw/宋/宋史/卷438.md:100）。本传迁秘书著作佐郎而卒，无卒年。
+deathAccuracy: unknown
 title: 朱熹门下，经筵说书
 sources:
   - work: 宋史
     part: 儒林传八
     kind: classic
+experiences:
+  - id: year-1220-record
+    label: 中进士
+    year: 1220
+    yearAccuracy: exact
+    personalActivity: true
+    note: 叶味道在嘉定十三年登进士第。
+    sources:
+      - work: 宋史
+        part: 卷438
+        kind: classic
 ---
 
 叶味道初名贺孙，后来以字行，改字知道，温州人。他年轻时专意古学，师从朱熹。参加礼部考试时名列第一；当时伪学禁令仍行，他在学制策中依据程颐之说、不作回避，知举胡纮认为他是伪学之徒而黜落。落第后，叶味道再次到武夷山跟从朱熹。

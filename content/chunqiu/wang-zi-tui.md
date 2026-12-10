@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - zhou
+categories:
+  - royal-kin
+primary: royal-kin
 birthAccuracy: unknown
 death: -673
 deathAccuracy: exact

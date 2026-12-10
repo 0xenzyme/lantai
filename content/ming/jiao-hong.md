@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - ming
+categories:
+  - scholar
+primary: scholar
 birth: 1541
 birthAccuracy: approx
 birthNote: 本传作「萬歷四十八年卒，年八十」`raw/明/明史/卷288.md:78`；万历四十八年为1620，虚岁上推，生年约1541。

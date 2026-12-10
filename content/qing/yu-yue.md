@@ -6,10 +6,15 @@ profile: full
 gender: male
 polity:
   - qing
-birthAccuracy: unknown
-death: 1850
-deathAccuracy: approx
-deathNote: 生卒不详。清史稿卷482作道光三十年（1850）进士，改庶吉士；卒年无载，今以该年为活动下限系年，非寿数。raw/清/清史稿/卷482.md:377
+categories:
+  - classics
+primary: classics
+birth: 1821
+birthAccuracy: approx
+birthNote: 据光绪三十二年（岁首在1906年）与享年八十六，按虚岁逆推约生于1821年。
+death: 1907
+deathAccuracy: exact
+deathNote: 《清史稿》卷482载光绪三十二年卒，年八十六；该年十二月二十三日已在公历1907年。
 activePlaces:
   - suzhou
   - hangzhou
@@ -19,6 +24,21 @@ sources:
   - work: 清史稿
     part: 儒林传三
     kind: classic
+  - work: 杭州廉洁文化资源库
+    part: 俞樾
+    note: 光绪三十二年卒西历年份，https://www.hzxcw.gov.cn/ljwh/content_23690.html
+    kind: modern
+experiences:
+  - id: year-1850-record
+    label: 中进士，改庶吉士
+    year: 1850
+    yearAccuracy: exact
+    personalActivity: true
+    note: 道光三十年，俞樾考中进士，改庶吉士。
+    sources:
+      - work: 清史稿
+        part: 卷482
+        kind: classic
 ---
 
 俞樾，字荫甫，德清人。道光三十年进士，改庶吉士；咸丰二年散馆授编修，五年简放河南学政。他曾奏请郑国公子产从祀文庙、孔子兄长孟皮配享崇德祠，均获允准。咸丰七年，御史曹登庸弹劾他试题割裂，俞樾因而被罢职。此后他侨居苏州，先后主讲苏州紫阳书院、上海求志书院，又在杭州诂经精舍讲学三十余年，执教时间最长；戴望、黄以周、朱一新、施补华、王诒寿等都曾从游，并在当时有声望。

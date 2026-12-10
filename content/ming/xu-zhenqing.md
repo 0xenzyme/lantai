@@ -84,6 +84,7 @@ experiences:
         part: 卷286·文苑二·徐祯卿传
         kind: classic
   - id: hongzhi-jinshi
+    personalActivity: true
     label: 中弘治十八年进士
     year: 1505
     yearAccuracy: exact

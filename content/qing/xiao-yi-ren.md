@@ -6,6 +6,9 @@ profile: full
 gender: female
 polity:
   - qing
+categories:
+  - consort
+primary: consort
 birthAccuracy: unknown
 death: 1689
 deathAccuracy: exact

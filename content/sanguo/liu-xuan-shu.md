@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - shu
+categories:
+  - royal-kin
+primary: royal-kin
 birth: 224
 birthAccuracy: approx
 birthNote: 传云延熙元年正月策立时年十五，逆推生年约224。

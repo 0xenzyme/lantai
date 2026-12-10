@@ -6,15 +6,27 @@ profile: full
 gender: male
 polity:
   - ming
+categories:
+  - neo-confucian
+primary: neo-confucian
 birthAccuracy: unknown
-death: 1508
-deathAccuracy: approx
-deathNote: 本传记正德三年登进士第一（1508），后文只记年六十四卒而未系具体年份；1508只是目前可证的活动下限，不是实际卒年或寿数。
+deathAccuracy: unknown
 title: 关学宗师，泾野先生
 sources:
   - work: 明史
     part: 卷282·列传第一百七十·儒林一·吕柟
     kind: classic
+experiences:
+  - id: year-1508-record
+    label: 中进士第一
+    year: 1508
+    yearAccuracy: exact
+    personalActivity: true
+    note: 吕柟在正德三年中进士第一。
+    sources:
+      - work: 明史
+        part: 卷282·列传第一百七十·儒林一·吕柟
+        kind: classic
 ---
 
 吕柟，字仲木，高陵人，别号泾野，学者称泾野先生。正德三年（1508）进士第一，授修撰。刘瑾因他是同乡，想延揽他，他谢绝；吕柟又因西夏事上疏，请皇帝入宫亲理政事以消弭祸本。刘瑾厌其直，欲加害，他托病离开；刘瑾被诛后，经荐复官。乾清宫发生火灾时，他应诏陈六事，提出除去义子、遣散番僧、收回镇守太监等建议，都是当时少有人敢言的内容。

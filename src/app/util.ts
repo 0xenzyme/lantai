@@ -43,13 +43,13 @@ export function roundRect(ctx: CanvasRenderingContext2D, x: number, y: number, w
   ctx.closePath();
 }
 
-/** 生年缺省时向前推 40 年，卒年缺省时向后推 40 年。与旧渲染器规则一致。 */
+/** 仅有一个可考端点时，年表标一个点，不把未知的一端换算为寿命。 */
 export function personFrom(birth: number | undefined, death: number | undefined): number {
-  return birth != null ? birth : (death ?? 0) - 40;
+  return birth ?? death!;
 }
 
 export function personTo(birth: number | undefined, death: number | undefined): number {
-  return death != null ? death : (birth ?? 0) + 40;
+  return death ?? birth!;
 }
 
 export function hasTimelineDate(birth: number | undefined, death: number | undefined): boolean {

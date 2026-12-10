@@ -6,10 +6,11 @@ profile: full
 gender: female
 polity:
   - chu
+categories:
+  - consort
+primary: consort
 birthAccuracy: unknown
-death: -680
-deathAccuracy: approx
-deathNote: 卒年不明。取《春秋左傳正義》庄公十四年（前680年）楚文王灭息、带息妫回楚为有年份的本人活动约位，非寿数。其后生子及答楚文王，原典未明载各事年份。
+deathAccuracy: unknown
 title: 息侯夫人，入楚后生堵敖与成王
 sources:
   - work: 春秋左傳正義
@@ -50,6 +51,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
   - id: answers-king-wen
     label: 回答楚文王为何不愿说话
     yearAccuracy: unknown

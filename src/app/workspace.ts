@@ -4,7 +4,7 @@
  */
 
 import { zoomBy } from './interaction';
-import { topicForDynasty, topicRange } from './model';
+import { topicForDynasty } from './model';
 import { eventLayer } from './layout';
 import { availableEvents, draw, matchingWindowItems, peopleInCurrentWindow } from './render';
 import { getHooks, state } from './runtime';
@@ -30,7 +30,7 @@ function syncHighlightFeedback(): void {
   const chip = state.chip;
   result.hidden = chip === 'all';
   if (chip === 'all') return;
-  const count = matchingWindowItems().length;
+  const count = new Set(matchingWindowItems().map((item) => item.id)).size;
   const subject = { military: '战事', political: '朝政纪事', cultural: '文化纪事', female: '女性人物' }[chip];
   const layer = chip === 'female' ? 'people' : chip === 'military' ? 'war' : 'history';
   const layerName = { people: '人物', war: '战事', history: '历史事件' }[layer];
@@ -74,27 +74,20 @@ function syncTopicHead(): void {
     } else if (topic?.collectionEvents) {
       scope = `年代定位 · 《${esc(topic.meta.title)}》中的同期人物与事件`;
     } else {
-      scope = '年代定位 · 同期人物与事件，不限政权';
+      scope = '年代定位 · 同期人物与事件，<span class="lt-scope-note">不限政权</span>';
     }
     const html = `<span class="lt-topic-name">${esc(dynasty.name)}</span><span class="lt-topic-years">${fmtYear(dynasty.from)}—${fmtYear(dynasty.to)} 年</span><span class="lt-topic-range">${scope}</span>`;
     if (head.innerHTML !== html) head.innerHTML = html;
     return;
   }
-  const topics = state.library.topics;
-  const index = topics.findIndex((topic) => topic.id === state.topicId);
-  const side = (entry: (typeof topics)[number] | undefined): string => {
-    if (!entry) return '';
-    const range = topicRange(state.library, entry);
-    return `<span class="lt-topic-side"><span>${esc(entry.title)}</span>${range ? `<small>${fmtYear(range[0])} — ${fmtYear(range[1])}</small>` : ''}</span>`;
-  };
   let html: string;
   if (state.line === 'people') {
-    const title = state.topic?.meta.title ?? topics[index]?.title ?? '';
+    const title = state.topic?.meta.title ?? '';
     const range = state.topic?.meta.range;
-    html = `${side(index > 0 ? topics[index - 1] : undefined)}<span class="lt-topic-name">${esc(title)}</span>${side(index >= 0 && index < topics.length - 1 ? topics[index + 1] : undefined)}${range ? `<span class="lt-topic-range">${fmtYear(range[0])} — ${fmtYear(range[1])}</span>` : ''}`;
+    html = `<span class="lt-topic-name">${esc(title)}</span>${range ? `<span class="lt-topic-range">专题范围 ${fmtYear(range[0])}—${fmtYear(range[1])} 年</span>` : ''}`;
   } else {
     const line = state.library.lines[state.line];
-    html = `<span class="lt-topic-name">${esc(line.title)}</span><span class="lt-topic-range">${fmtYear(line.range[0])} — ${fmtYear(line.range[1])}</span>`;
+    html = `<span class="lt-topic-name">${esc(line.title)}</span><span class="lt-topic-range">资料范围 ${fmtYear(line.range[0])}—${fmtYear(line.range[1])} 年</span>`;
   }
   if (head.innerHTML !== html) head.innerHTML = html;
 }
@@ -152,52 +145,48 @@ function setFilterDrawer(open: boolean, focusTarget?: HTMLElement | null): void 
   focusTarget?.focus({ preventScroll: true });
 }
 
-function wireExportActions(onExport: (format: 'png' | 'svg') => void, signal: AbortSignal): void {
-  const formats = document.getElementById('timeline-export-formats')!;
-  const toggle = document.querySelector<HTMLButtonElement>('.lt-export-toggle')!;
-  const actions = toggle.parentElement!;
-  const isOpen = () => toggle.getAttribute('aria-expanded') === 'true';
-  const close = () => toggle.setAttribute('aria-expanded', 'false');
-  toggle.addEventListener('click', () => toggle.setAttribute('aria-expanded', String(!isOpen())), { signal });
-  formats.addEventListener(
+function wireToolbarMenus(onExport: (format: 'png' | 'svg') => void, signal: AbortSignal): void {
+  const menus = document.querySelectorAll<HTMLDetailsElement>('.lt-timeline-menu');
+  for (const menu of menus) {
+    const summary = menu.querySelector('summary')!;
+    menu.addEventListener(
+      'keydown',
+      (event) => {
+        if (event.key !== 'Escape' || !menu.open) return;
+        event.preventDefault();
+        event.stopPropagation();
+        menu.open = false;
+        summary.focus();
+      },
+      { signal },
+    );
+    menu.addEventListener(
+      'focusout',
+      (event) => {
+        if (event.relatedTarget && !menu.contains(event.relatedTarget as Node)) menu.open = false;
+      },
+      { signal },
+    );
+  }
+  document.addEventListener(
+    'pointerdown',
+    (event) => {
+      for (const menu of menus) if (menu.open && !menu.contains(event.target as Node)) menu.open = false;
+    },
+    { signal },
+  );
+  document.getElementById('timeline-export-formats')!.addEventListener(
     'click',
     (event) => {
-      const button = (event.target as HTMLElement).closest<HTMLButtonElement>('[data-export]');
+      const button = (event.target as HTMLElement).closest<HTMLElement>('[data-export]');
       if (!button) return;
-      if (isOpen()) {
-        close();
-        toggle.focus({ preventScroll: true });
-      }
+      const menu = button.closest('details')!;
+      menu.open = false;
+      menu.querySelector('summary')?.focus({ preventScroll: true });
       onExport(button.dataset.export === 'svg' ? 'svg' : 'png');
     },
     { signal },
   );
-  actions.addEventListener(
-    'keydown',
-    (event) => {
-      if (event.key !== 'Escape' || !isOpen()) return;
-      event.preventDefault();
-      event.stopPropagation();
-      close();
-      toggle.focus();
-    },
-    { signal },
-  );
-  actions.addEventListener(
-    'focusout',
-    (event) => {
-      if (!formats.contains(event.relatedTarget as Node | null) && event.relatedTarget !== toggle) close();
-    },
-    { signal },
-  );
-  document.addEventListener(
-    'pointerdown',
-    (event) => {
-      if (!formats.contains(event.target as Node) && !toggle.contains(event.target as Node)) close();
-    },
-    { signal },
-  );
-  matchMedia('(max-width: 767px)').addEventListener('change', close, { signal });
 }
 
 export function wireWorkspace(
@@ -205,7 +194,7 @@ export function wireWorkspace(
   onResetFilters: () => void,
   signal: AbortSignal,
 ): void {
-  wireExportActions(onExport, signal);
+  wireToolbarMenus(onExport, signal);
 
   document.getElementById('zoom-in')?.addEventListener('click', () => {
     zoomBy(1 / 1.4);
@@ -257,16 +246,10 @@ export function wireWorkspace(
       setFilterDrawer(false);
     }
   });
-  let touchOpening = false;
-  filterToggle?.addEventListener('pointerdown', (event) => {
-    touchOpening = event.pointerType === 'touch' || event.pointerType === 'pen';
-  });
   filterToggle?.addEventListener('click', (event) => {
     event.stopPropagation();
     const open = !filterPanel?.classList.contains('open');
-    // 旧 Android WebView 的 click 不带 pointerType；键盘激活的 detail 为 0。
-    const focus = touchOpening && event.detail > 0 ? done : filterPanel?.querySelector<HTMLElement>('#search');
-    setFilterDrawer(open, open ? focus : filterToggle);
+    setFilterDrawer(open, open ? done : filterToggle);
   });
   document.addEventListener(
     'keydown',

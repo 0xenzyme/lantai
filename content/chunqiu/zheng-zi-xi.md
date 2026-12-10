@@ -6,10 +6,12 @@ profile: full
 gender: male
 polity:
   - zheng
+categories:
+  - qingshi
+primary: qingshi
 birthAccuracy: unknown
-death: -544
-deathAccuracy: approx
-deathNote: 卒年不详；《春秋左传正义》鲁襄公二十七年（前546）还记其赋诗，二十九年（前544）裨谌仍以“子西即世”论郑国未来执政次序。前544仅为最晚提及年，不是卒年。
+deathAccuracy: unknown
+deathNote: 他人在鲁襄公二十九年提到子西，不能证明他卒于该年。
 title: 郑卿公孙夏，与子展共理国政
 sources:
   - work: 春秋左傳正義
@@ -35,6 +37,7 @@ sources:
     kind: classic
 experiences:
   - id: pursues-west-palace-rebels
+    personalActivity: true
     label: 西宫之乱中追击杀父之人
     year: -563
     yearAccuracy: exact
@@ -44,6 +47,7 @@ experiences:
         part: 襄公十年
         kind: classic
   - id: joins-attack-on-zikong
+    personalActivity: true
     label: 与子展率国人诛子孔后听政
     year: -554
     yearAccuracy: exact
@@ -53,6 +57,7 @@ experiences:
         part: 襄公十有九年
         kind: classic
   - id: leads-attack-on-chen
+    personalActivity: true
     label: 率郑军伐陈，陈郑成平
     year: -548
     yearAccuracy: exact

@@ -963,6 +963,10 @@
       "bio": "蒙古八邻部人，深沉有智略。至元十一年总二十万大军伐宋，下临安掳谢太后、恭帝北去。元贞元年卒。"
     },
     {
+      "id": "a-li-hai-ya",
+      "lane": "rival"
+    },
+    {
       "id": "zhang-hongfan",
       "lane": "rival"
     },
@@ -1965,6 +1969,26 @@
     {
       "id": "wang-shixian",
       "lane": "rival"
+    },
+    {
+      "id": "zeng-zhao",
+      "lane": "literati"
+    },
+    {
+      "id": "zhang-shuye",
+      "lane": "general"
+    },
+    {
+      "id": "ma-zhijie",
+      "lane": "general"
+    },
+    {
+      "id": "xu-dezhi",
+      "lane": "literati"
+    },
+    {
+      "id": "kong-yanzhou",
+      "lane": "general"
     }
   ],
   "relationTypes": [
@@ -2001,6 +2025,13 @@
       "name": "敌对 · 党争",
       "color": "#922b3a",
       "dash": "6 3",
+      "directed": false
+    },
+    {
+      "id": "contact",
+      "name": "交往",
+      "color": "#517c77",
+      "dash": null,
       "directed": false
     }
   ],
@@ -10282,6 +10313,444 @@
       "target": "yuan-haowen",
       "type": "mentor",
       "note": "元好问下太行渡大河为《箕山》《琴台》等诗，「禮部趙秉文見之，以為近代無此作也。於是名震京師」（金史卷一百二十六元德明传附元好問）"
+    },
+    {
+      "source": "cheng-hao",
+      "target": "liu-xuan-1086",
+      "type": "mentor",
+      "note": "刘绚列《道学传》程氏门人，程颢对人称许他治学可信。（《宋史》卷428）"
+    },
+    {
+      "source": "zhang-zai",
+      "target": "su-bing",
+      "type": "mentor",
+      "note": "苏昺起初从张载受学，后来又从二程卒业。（《宋史》卷428）"
+    },
+    {
+      "source": "su-shi",
+      "target": "li-zhi-1090",
+      "type": "mentor",
+      "note": "李廌到黄州投文求教，苏轼当面评其文章；数年后重见，又为他读稿。（《宋史》卷444）"
+    },
+    {
+      "source": "zhao-shen",
+      "target": "lin-guangchao",
+      "type": "ruler-subject",
+      "note": "宋孝宗临国子监，命林光朝讲《中庸》，亲赐金紫。（《宋史》卷433）"
+    },
+    {
+      "source": "lin-zhiqi",
+      "target": "lv-zuqian",
+      "type": "mentor",
+      "note": "吕祖谦曾从林之奇受学。（《宋史》卷433）"
+    },
+    {
+      "source": "zhao-kuangyin",
+      "target": "liu-han",
+      "type": "ruler-subject",
+      "note": "宋太祖北征时，命医官刘翰随行。（《宋史》卷461）"
+    },
+    {
+      "source": "zhao-guangyi",
+      "target": "liu-kai",
+      "type": "ruler-subject",
+      "note": "柳开上书请赴边军效力，宋太宗恢复他的殿中侍御史官职。（《宋史》卷440）"
+    },
+    {
+      "source": "li-zong",
+      "target": "liu-kezhuang",
+      "type": "ruler-subject",
+      "note": "宋理宗赐刘克庄进士出身，任秘书少监兼国史院编修官。（《宋史》卷43）"
+    },
+    {
+      "source": "liu-mengyan",
+      "target": "wen-tianxiang",
+      "type": "rival",
+      "note": "文天祥被囚于燕，留梦炎以释放后恐再号召江南为由，阻止请释之议。（《宋史》卷418）"
+    },
+    {
+      "source": "liu-qingjing",
+      "target": "zhao-xu-zhe",
+      "type": "kin",
+      "note": "刘氏自御侍、贤妃进为宋哲宗皇后。（《宋史》卷243）"
+    },
+    {
+      "source": "liu-qingzhi",
+      "target": "zhao-fan-po",
+      "type": "mentor",
+      "note": "赵蕃从刘清之受学；刘清之守衡州，赵蕃求监安仁酒库以便卒业。（《宋史》卷445）"
+    },
+    {
+      "source": "liu-zhengyan",
+      "target": "miao-fu",
+      "type": "peer",
+      "note": "苗傅与刘正彦合兵发动兵变，迫宋高宗禅位于赵旉。（《宋史》卷246）"
+    },
+    {
+      "source": "liu-ziyu",
+      "target": "zhang-jun",
+      "type": "peer",
+      "note": "范琼拥兵不肯释兵，张浚与刘子羽密议制伏他；刘子羽在都堂传令范琼到大理寺受审。（《宋史》卷370）"
+    },
+    {
+      "source": "zhao-guangyi",
+      "target": "luo-chuyue",
+      "type": "ruler-subject",
+      "note": "宋太宗召罗处约、王禹偁赴阙，亲定试题，授罗处约著作郎、直史馆。（《宋史》卷440）"
+    },
+    {
+      "source": "yang-shi",
+      "target": "luo-congyan",
+      "type": "mentor",
+      "note": "杨时任萧山令时，罗从彦徒步前往求学。（《宋史》卷428）"
+    },
+    {
+      "source": "meng-zhonghou",
+      "target": "meng-huanghou",
+      "type": "kin",
+      "note": "孟忠厚为隆祐太后兄孟彦弼之子；张邦昌迎太后听政时，太后遣他持书往见康王。（《宋史》卷465）"
+    },
+    {
+      "source": "mi-youren",
+      "target": "mi-fu",
+      "type": "kin",
+      "note": "米友仁为米芾之子，米芾曾向徽宗呈上儿子的《楚山清晓图》。（《宋史》卷444）"
+    },
+    {
+      "source": "moqi-xie",
+      "target": "yue-fei",
+      "type": "rival",
+      "note": "秦桧诬告岳飞下狱，万俟卨以御史中丞审讯此案。（《宋史》卷380）"
+    },
+    {
+      "source": "mu-xiu",
+      "target": "su-shunqin",
+      "type": "contact",
+      "note": "苏舜钦兄弟随以古文著称的穆修游学。（《宋史》卷442）"
+    },
+    {
+      "source": "qian-xi",
+      "target": "li-fang",
+      "type": "contact",
+      "note": "钱熙持文谒李昉，李昉为他在朝廷揄扬，并令儿子李宗谔与他交游。（《宋史》卷440）"
+    },
+    {
+      "source": "quan-jiu",
+      "target": "zhao-qi",
+      "type": "kin",
+      "note": "全氏受聘为皇子妃，度宗即位后立为皇后。（《宋史》卷243）"
+    },
+    {
+      "source": "shen-gai",
+      "target": "tang-situi",
+      "type": "peer",
+      "note": "沈该、汤思退同为宰臣，高宗向两人评说四川治绩。（《宋史》卷380）"
+    },
+    {
+      "source": "zhao-guangyi",
+      "target": "song-bai",
+      "type": "ruler-subject",
+      "note": "宋白在太原献《平晋颂》，宋太宗当夜召他到行宫褒奖，随后授他中书舍人。（《宋史》卷439）"
+    },
+    {
+      "source": "song-huanghou",
+      "target": "zhao-kuangyin",
+      "type": "kin",
+      "note": "孝章宋氏为宋太祖皇后，父亲是左卫上将军宋偓。（《宋史》卷242）"
+    },
+    {
+      "source": "zhao-guangyi",
+      "target": "wan-shi",
+      "type": "ruler-subject",
+      "note": "宋太宗采纳韩伾举荐，征召万适赴阙，特授慎县主簿。（《宋史》卷457）"
+    },
+    {
+      "source": "wang-shenqi",
+      "target": "shi-shouxin",
+      "type": "peer",
+      "note": "李重进起兵，王审琦作为石守信副手领前军讨伐。（《宋史》卷250）"
+    },
+    {
+      "source": "wang-sui",
+      "target": "chen-yaozuo",
+      "type": "peer",
+      "note": "王随与陈尧佐等同执政，议事时多有争执。（《宋史》卷311）"
+    },
+    {
+      "source": "wang-yinglin",
+      "target": "liu-mengyan",
+      "type": "rival",
+      "note": "留梦炎起用同乡徐囊为御史，王应麟封还任命，指其有徇私之嫌。（《宋史》卷438）"
+    },
+    {
+      "source": "wang-zao",
+      "target": "wang-fu",
+      "type": "rival",
+      "note": "汪藻与王黼曾为同舍，素来不合；王黼得势期间，汪藻闲居多年不获用。（《宋史》卷445）"
+    },
+    {
+      "source": "wang-ze",
+      "target": "wen-yanbo",
+      "type": "rival",
+      "note": "讨王则时，文彦博抵城下，官军掘地道攻入其所据的贝州城。（《宋史》卷292）"
+    },
+    {
+      "source": "wei-xianfei",
+      "target": "zhao-gou",
+      "type": "kin",
+      "note": "韦贤妃为宋高宗生母，高宗即位后遥尊她为宣和皇后。（《宋史》卷243）"
+    },
+    {
+      "source": "zhao-guangyi",
+      "target": "wu-shu",
+      "type": "ruler-subject",
+      "note": "吴淑献琴、阮颂，宋太宗赏其博学；吴淑再献《事类赋》，奉诏自加注释。（《宋史》卷441）"
+    },
+    {
+      "source": "xiang-huanghou",
+      "target": "xiang-minzhong",
+      "type": "kin",
+      "note": "神宗向皇后为宰相向敏中的曾孙女。（《宋史》卷243）"
+    },
+    {
+      "source": "xie-huanghou",
+      "target": "zhao-shen",
+      "type": "kin",
+      "note": "谢氏原侍普安郡王，孝宗即位后从婉容进为贵妃，后立为皇后。（《宋史》卷243）"
+    },
+    {
+      "source": "xing-bingyi",
+      "target": "zhao-gou",
+      "type": "kin",
+      "note": "邢氏受聘为康王妃，北迁后高宗为她虚中宫以待。（《宋史》卷243）"
+    },
+    {
+      "source": "hu-yuan",
+      "target": "xu-ji",
+      "type": "mentor",
+      "note": "徐积从胡瑗（字翼之）受学。（《宋史》卷459）"
+    },
+    {
+      "source": "zhao-kuangyin",
+      "target": "xu-xuan",
+      "type": "ruler-subject",
+      "note": "徐铉随李煜入宋，太祖责问他，徐铉以自己原为江南大臣作答；太祖称他为忠臣，命为太子率更令。（《宋史》卷441）"
+    },
+    {
+      "source": "yan-su",
+      "target": "zhang-dexiang",
+      "type": "peer",
+      "note": "燕肃奉诏与章得象、冯元一同详定刻漏。（《宋史》卷298）"
+    },
+    {
+      "source": "yang-cishan",
+      "target": "yang-huanghou",
+      "type": "kin",
+      "note": "杨次山是宁宗恭圣仁烈杨皇后的兄长。（《宋史》卷465）"
+    },
+    {
+      "source": "yang-yao",
+      "target": "yue-fei",
+      "type": "rival",
+      "note": "岳飞奉命招捕杨幺，在洞庭湖用兵平定其部众。（《宋史》卷365）"
+    },
+    {
+      "source": "zhao-guangyi",
+      "target": "yao-xuan",
+      "type": "ruler-subject",
+      "note": "姚铉在内苑应制赋诗，宋太宗嘉赏，次日遣使至其家赐白金。（《宋史》卷441）"
+    },
+    {
+      "source": "zhu-xi",
+      "target": "ye-weidao",
+      "type": "mentor",
+      "note": "叶味道少时专意古学，师事朱熹。（《宋史》卷438）"
+    },
+    {
+      "source": "you-mao",
+      "target": "yu-yunwen",
+      "type": "peer",
+      "note": "虞允文到三馆访求秘书丞人选，众人推举尤袤，虞允文即授以此职。（《宋史》卷389）"
+    },
+    {
+      "source": "zhao-shen",
+      "target": "yuan-shu-1131",
+      "type": "ruler-subject",
+      "note": "孝宗读到袁枢编的《通鉴纪事本末》，赐东宫及沿江诸帅阅读，并召袁枢入对。（《宋史》卷389）"
+    },
+    {
+      "source": "zhang-jian-song",
+      "target": "wang-yue",
+      "type": "peer",
+      "note": "王爚和章鉴分任左右丞相，同时兼任枢密使。（《宋史》卷418）"
+    },
+    {
+      "source": "zhang-jizhi",
+      "target": "jia-sidao",
+      "type": "contact",
+      "note": "张即之写信给淮东制置使贾似道，请其抚恤王惟忠遗孤。（《宋史》卷445）"
+    },
+    {
+      "source": "zhang-nie",
+      "target": "liu-ziyu",
+      "type": "peer",
+      "note": "刘子羽向张浚推荐张嵲，张嵲遂被辟为利州路安抚司干办公事。（《宋史》卷445）"
+    },
+    {
+      "source": "zhu-xi",
+      "target": "zhao-fan-po",
+      "type": "mentor",
+      "note": "赵蕃五十岁时仍向朱熹问学。（《宋史》卷445）"
+    },
+    {
+      "source": "zhao-fu",
+      "target": "zhao-gou",
+      "type": "kin",
+      "note": "赵旉为宋高宗之子，母为潘贤妃。（《宋史》卷246）"
+    },
+    {
+      "source": "zhao-hong",
+      "target": "shi-miyuan",
+      "type": "rival",
+      "note": "赵竑与史弥远不睦，曾指着地图上的琼崖，说要将史弥远放逐到那里。（《宋史》卷246）"
+    },
+    {
+      "source": "zhao-kai-1127",
+      "target": "zhao-ji",
+      "type": "kin",
+      "note": "郓王赵楷为宋徽宗第三子。（《宋史》卷246）"
+    },
+    {
+      "source": "zhao-kai-1180",
+      "target": "zhao-shen",
+      "type": "kin",
+      "note": "赵恺为宋孝宗之子、庄文太子同母弟。（《宋史》卷246）"
+    },
+    {
+      "source": "zhao-qu",
+      "target": "wu-huanghou",
+      "type": "kin",
+      "note": "高宗命吴才人抚养伯玖，赐名赵璩；二人为养母子。（《宋史》卷246）"
+    },
+    {
+      "source": "zhao-yuanxi",
+      "target": "zhao-guangyi",
+      "type": "kin",
+      "note": "赵元僖为宋太宗第二子、楚王赵元佐之弟。（《宋史》卷245）"
+    },
+    {
+      "source": "zhao-yuanzuo",
+      "target": "zhao-guangyi",
+      "type": "kin",
+      "note": "楚王赵元佐为宋太宗长子。（《宋史》卷245）"
+    },
+    {
+      "source": "zhao-zhen-1128",
+      "target": "zhao-ji",
+      "type": "kin",
+      "note": "赵榛为宋徽宗之子，封信王。（《宋史》卷246）"
+    },
+    {
+      "source": "zheng-huanghou",
+      "target": "zhao-ji",
+      "type": "kin",
+      "note": "郑氏原为钦圣殿押班，徽宗在端王邸时已奉命侍奉，后立为皇后。（《宋史》卷243）"
+    },
+    {
+      "source": "zhao-gou",
+      "target": "zheng-qiao",
+      "type": "ruler-subject",
+      "note": "宋高宗曾召郑樵入对，又命他呈进《通志》。（《宋史》卷436）"
+    },
+    {
+      "source": "zhao-gou",
+      "target": "zhu-dunru",
+      "type": "ruler-subject",
+      "note": "朱敦儒应召入对，宋高宗赐进士出身，任秘书省正字。（《宋史》卷445）"
+    },
+    {
+      "source": "zhu-lian",
+      "target": "zhao-huan",
+      "type": "kin",
+      "note": "朱氏被册为赵桓的皇太子妃；钦宗即位，立为皇后。（《宋史》卷243）"
+    },
+    {
+      "source": "lin-bu",
+      "target": "zhao-hen",
+      "type": "contact",
+      "note": "真宗闻林逋之名，赐给粟帛，又嘱地方长官按时慰问；林逋仍居孤山。（《宋史》卷457）"
+    },
+    {
+      "source": "wei-ye",
+      "target": "kou-zhun",
+      "type": "contact",
+      "note": "寇准任陕州地方官时，曾以宾礼接待隐居当地的魏野。（《续资治通鉴》卷29）"
+    },
+    {
+      "source": "ma-ji",
+      "target": "a-li-hai-ya",
+      "type": "rival",
+      "note": "阿里海牙攻广西，马塈据严关、静江抵抗。阿里海牙遣人招降，马塈发弩射使者。（《宋史》卷451）"
+    },
+    {
+      "source": "zhao-guangyi",
+      "target": "zhao-zihua",
+      "type": "ruler-subject",
+      "note": "赵自化被诬泄露禁中语，太宗命王继恩到御史府审讯，查无实据。（《宋史》卷461）"
+    },
+    {
+      "source": "wei-xianfei",
+      "target": "han-shizhong",
+      "type": "contact",
+      "note": "韦太后从北方归来，途经临平，召韩世忠至帘前慰劳。（《宋史》卷243）"
+    },
+    {
+      "source": "zhao-fan-po",
+      "target": "yang-wanli",
+      "type": "contact",
+      "note": "赵蕃任太和主簿时受到杨万里赏识。（《宋史》卷445）"
+    },
+    {
+      "source": "liu-qingzhi",
+      "target": "zhou-bida",
+      "type": "contact",
+      "note": "刘清之病重，周必大前来探视，劝他澄虑；刘清之答道：「无虑可澄。」（《宋史》卷437）"
+    },
+    {
+      "source": "zhao-kuangyin",
+      "target": "wang-shenqi",
+      "type": "ruler-subject",
+      "note": "太祖召王审琦在苑中宴射，赐御马及黄金鞍勒。（《宋史》卷250）"
+    },
+    {
+      "source": "zeng-zhao",
+      "target": "lv-nangong",
+      "type": "contact",
+      "note": "曾肇荐吕南公充师表科，还没来得及授官，吕南公便已去世。（宋史卷四百四十四·吕南公传）"
+    },
+    {
+      "source": "zhang-shuye",
+      "target": "song-jiang",
+      "type": "rival",
+      "note": "宋江趋海州，张叔夜伏兵近城、焚其舟船，擒其副手，宋江投降。（宋史卷三百五十三·张叔夜传）"
+    },
+    {
+      "source": "ma-zhijie",
+      "target": "xu-dong",
+      "type": "contact",
+      "note": "许洞移书责马知节，后因使用公钱，被马知节奏请除名。（宋史卷四百四十一·许洞传）"
+    },
+    {
+      "source": "xu-dezhi",
+      "target": "xu-mengshen",
+      "type": "kin",
+      "note": "徐得之是徐梦莘的弟弟，两人的事迹同见《宋史》本传。（宋史卷四百三十八·徐梦莘传）"
+    },
+    {
+      "source": "kong-yanzhou",
+      "target": "zhong-xiang",
+      "type": "rival",
+      "note": "孔彦舟击败钟相，将其擒获。（宋史卷二十六·高宗纪三）"
     }
   ],
   "events": [

@@ -103,6 +103,18 @@
       "topicIds": [
         "nanbei"
       ]
+    },
+    {
+      "source": "cui-hao",
+      "target": "cui-hong-xuanbo",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "崔浩是崔玄伯之子，承袭父爵。（魏书卷二十四·崔玄伯传）"
+      ],
+      "topicIds": [
+        "nanbei"
+      ]
     }
   ],
   "events": [
@@ -113,7 +125,9 @@
       ]
     }
   ],
-  "collections": [],
+  "collections": [
+    "qinghe-cuishi"
+  ],
   "aliases": [
     "崔浩",
     "崔伯渊"
@@ -185,6 +199,18 @@
       "work": "魏书",
       "part": "崔浩传",
       "kind": "classic"
+    }
+  ],
+  "familyLinks": [
+    {
+      "collectionId": "qinghe-cuishi",
+      "kind": "member"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "崔玄伯",
+      "personId": "cui-hong-xuanbo"
     }
   ]
 }

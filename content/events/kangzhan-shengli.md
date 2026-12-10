@@ -15,6 +15,11 @@ placeNow: 今江苏南京
 polity:
   - minguo
 result: 日本投降，台湾、澎湖列岛归还中国
+causes:
+  - kangri-zhanzheng
+  - taipingyang-zhanzheng
+consequences:
+  - quanmian-neizhan
 aliases:
   - 抗日战争胜利
   - 台湾光复

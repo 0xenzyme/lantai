@@ -7,12 +7,13 @@ function yearLabel(year: number | undefined): string {
   return year === undefined ? '年份不详' : fmtYear(year);
 }
 
-export function visibleEntitySelections(): Array<Selection & { label: string; meta: string }> {
+export function visibleEntitySelections(): Array<Selection & { label: string; meta: string; activityId?: string }> {
   const selected = selectedPersonId();
   return matchingWindowItems()
     .filter(
       (item) =>
         item.kind === 'event' ||
+        item.activity !== undefined ||
         state.chip !== 'all' ||
         item.id === selected ||
         state.dynastyId ||
@@ -20,7 +21,20 @@ export function visibleEntitySelections(): Array<Selection & { label: string; me
     )
     .map((item) => {
       if (item.kind === 'person') {
-        const { person } = item;
+        const { person, activity } = item;
+        if (activity)
+          return {
+            kind: item.kind,
+            id: person.id,
+            activityId: activity.id,
+            label: (person.display || person.name) + ' · ' + activity.label,
+            meta:
+              (activity.yearAccuracy === 'approx' ? '约' : '') +
+              yearLabel(activity.year) +
+              '年' +
+              (activity.yearAccuracy === 'disputed' ? '（纪年有异说）' : '') +
+              ' · 活动',
+          };
         return {
           kind: item.kind,
           id: person.id,
@@ -76,6 +90,7 @@ function renderAccessibleEntities(): void {
     button.type = 'button';
     button.dataset.kind = entity.kind;
     button.dataset.id = entity.id;
+    if (entity.activityId) button.dataset.activity = entity.activityId;
     button.setAttribute(
       'aria-pressed',
       String(state.selected?.kind === entity.kind && state.selected.id === entity.id),
@@ -91,7 +106,10 @@ function renderAccessibleEntities(): void {
   list.replaceChildren(fragment);
   if (focusedKind && focusedId) {
     const equivalent = [...list.querySelectorAll<HTMLButtonElement>('button[data-kind][data-id]')].find(
-      (button) => button.dataset.kind === focusedKind && button.dataset.id === focusedId,
+      (button) =>
+        button.dataset.kind === focusedKind &&
+        button.dataset.id === focusedId &&
+        button.dataset.activity === focused?.dataset.activity,
     );
     equivalent?.focus({ preventScroll: true });
   }

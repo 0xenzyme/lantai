@@ -33,6 +33,7 @@ sources:
     kind: classic
 experiences:
   - id: jin-jiangshi-marry-muhou
+    personalActivity: true
     label: 嫁晋穆侯为夫人
     year: -808
     yearAccuracy: exact

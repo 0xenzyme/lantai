@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - yuan
+categories:
+  - classics
+primary: classics
 birth: 1247
 birthAccuracy: approx
 birthNote: 生年为约数。依据「宋景定甲子，一桂年十八，遂領鄕薦」（raw/元/元史/卷189.md:81）

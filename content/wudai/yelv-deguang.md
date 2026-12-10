@@ -38,10 +38,10 @@ experiences:
       - work: 辽史
         part: 卷3·太宗本纪
         kind: classic
-  - id: ge-yanyun-shi-liu-zhou
+  - id: yanyun-shiliuzhou-gerang
     label: 割燕云十六州
     yearAccuracy: unknown
-    event: ge-yanyun-shi-liu-zhou
+    event: yanyun-shiliuzhou-gerang
     note: 册立石敬瑭，接受幽蓟等十六州。
     sources:
       - work: 辽史

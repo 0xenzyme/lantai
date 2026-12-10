@@ -10,9 +10,7 @@ categories:
   - minister
   - strategist
 birthAccuracy: unknown
-death: -232
-deathAccuracy: approx
-deathNote: 卒年不详。《史记·范雎蔡泽列传》记蔡泽奉秦始皇之命使燕，三年后燕遣太子丹质秦。《六国年表》把太子丹质秦、亡归并列于前232年。前232年保留为使燕相关事迹的时间轴约位；并非蔡泽出使、返秦或去世的确年。
+deathAccuracy: unknown
 title: 燕客入秦，继范雎为相
 tags:
   - 秦国
@@ -38,6 +36,7 @@ experiences:
         part: 范雎蔡澤列傳
         kind: classic
   - id: caize-qin
+    personalActivity: true
     label: 入秦说范雎
     year: -255
     yearAccuracy: exact

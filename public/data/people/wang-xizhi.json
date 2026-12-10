@@ -95,6 +95,30 @@
       "topicIds": [
         "liangjin"
       ]
+    },
+    {
+      "source": "wang-dao",
+      "target": "wang-xizhi",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "王羲之是王导的从子。（晋书卷八十·王羲之传）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "wang-ningzhi",
+      "target": "wang-xizhi",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "会稽内史王凝之是王羲之之子。（晋书卷八十·王羲之传）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
     }
   ],
   "events": [
@@ -213,7 +237,17 @@
       "kind": "classic"
     }
   ],
+  "familyLinks": [
+    {
+      "collectionId": "langya-wangshi",
+      "kind": "member"
+    }
+  ],
   "bioLinks": [
+    {
+      "text": "王导",
+      "personId": "wang-dao"
+    },
     {
       "text": "庾亮",
       "personId": "yu-liang"

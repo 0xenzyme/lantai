@@ -25,6 +25,7 @@ sources:
     kind: classic
 experiences:
   - id: miao-ying-wei-qi
+    personalActivity: true
     label: 缪嬴为妻
     year: -777
     yearAccuracy: approx

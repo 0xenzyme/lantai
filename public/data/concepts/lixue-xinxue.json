@@ -124,6 +124,10 @@
       "note": "王守仁正德元年冬（1506）因救戴铣等被杖谪贵州龙场驿丞，穷荒日绎旧闻，悟圣人之道吾性自足，随后专以致良知教人。"
     }
   ],
+  "events": [
+    "ehu-zhihui",
+    "longchang-wudao"
+  ],
   "collections": [
     "rujia-chuancheng",
     "songming-lixue"
@@ -391,7 +395,107 @@
       "lane": ""
     }
   ],
-  "eventRecords": [],
+  "eventRecords": [
+    {
+      "id": "ehu-zhihui",
+      "name": "鹅湖之会",
+      "display": "鹅湖之会",
+      "kind": "point",
+      "type": "cultural",
+      "catalogs": [
+        "history"
+      ],
+      "importance": 2,
+      "year": 1175,
+      "yearAccuracy": "approx",
+      "yearNote": "本地《宋史·陆九渊传》《续资治通鉴》记朱、陆会于鹅湖而未直系年；传统依《朱子年谱》《象山年谱》系于淳熙二年（1175），本地尚无年谱底本故标 approx。",
+      "place": "信州鹅湖寺",
+      "polity": [
+        "song"
+      ],
+      "people": [
+        "zhu-xi",
+        "lu-jiuyuan",
+        "lv-zuqian"
+      ],
+      "dynasties": [
+        "song",
+        "xixia",
+        "jin-chao"
+      ],
+      "desc": "淳熙二年，吕祖谦约朱熹、陆九龄、陆九渊会于信州鹅湖寺。争论在于教人从何入手：朱熹主张广读而后归约，陆氏兄弟主张先明本心再博览，双方未能相合。",
+      "sources": [
+        {
+          "work": "宋史",
+          "part": "卷四百三十四·陆九渊传",
+          "kind": "classic"
+        },
+        {
+          "work": "续资治通鉴",
+          "part": "卷一百五十四·庆元年间追述广信鹅湖寺讲学",
+          "kind": "classic"
+        }
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "吕祖谦",
+            "personId": "lv-zuqian"
+          },
+          {
+            "text": "朱熹",
+            "personId": "zhu-xi"
+          },
+          {
+            "text": "陆九渊",
+            "personId": "lu-jiuyuan"
+          }
+        ]
+      }
+    },
+    {
+      "id": "longchang-wudao",
+      "name": "龙场悟道",
+      "display": "龙场悟道",
+      "kind": "point",
+      "type": "cultural",
+      "catalogs": [
+        "history"
+      ],
+      "importance": 2,
+      "year": 1508,
+      "yearAccuracy": "exact",
+      "yearNote": "正德三年，王守仁谪贵州龙场驿驿丞，悟「格物致知」之旨。其年在正德戊辰，为1508年；《明史·王守仁传》《年谱》并载之。",
+      "place": "龙场驿",
+      "placeNow": "今贵州修文",
+      "polity": [
+        "ming"
+      ],
+      "people": [
+        "wang-shouren"
+      ],
+      "result": "阳明悟「心即理」，其后倡致良知、知行合一，别立一宗",
+      "aliases": [
+        "王阳明悟道"
+      ],
+      "dynasties": [
+        "ming"
+      ],
+      "desc": "守仁字伯安，学者称阳明，其学凡三变。始也，泛滥词章，遍读考亭之书，思格物以致知，格竹七日而病，疑圣人之道不可以求之物。继而出入于二氏，又以为役于物；及谪龙场，居夷处困，万死千难，忽悟「格物致知」当自求诸心，不当求诸事物，曰「始知圣人之道，吾性自足，向之求理于事物者误也」。于是屏去枝叶，一意本心，其后教人以致良知为标的，以知行合一为工夫，又以无善无恶心之体、有善有恶意之动、知善知恶是良知、为善去恶是格物为四句。阳明之学，排抵旧说，简易直捷，故学者靡然从之，不仅革明中叶之习，而及于东亚诸国。其用兵料敌，亦以良知之发为断，破宸濠、平思田，动合机宜。儒者谓其「真三不朽」者，非溢美也。",
+      "sources": [
+        {
+          "work": "明史",
+          "part": "王守仁传",
+          "kind": "classic"
+        },
+        {
+          "work": "王阳明年谱",
+          "part": "正德三年",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "collectionRecords": [
     {
       "proseLinks": {

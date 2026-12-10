@@ -10,9 +10,7 @@ categories:
   - chancellor
   - official
 primary: chancellor
-birth: 1607
-birthAccuracy: approx
-birthNote: 本传不载生年；万历三十五年殿试第一、卷21所载赐进士及第仅为1607年活动下限，不表示实际出生年。
+birthAccuracy: unknown
 deathAccuracy: unknown
 deathNote: 本传只记唐王召未赴、后相永明王、辞归而卒，未载卒年；不据任官或辞归年月推算。
 title: 崇祯阁臣，后相永明王
@@ -37,6 +35,20 @@ sources:
   - work: 明史
     part: 卷112·表第十三·七卿年表二
     kind: classic
+experiences:
+  - id: year-1607-record
+    label: 殿试第一，赐进士及第
+    year: 1607
+    yearAccuracy: exact
+    personalActivity: true
+    note: 万历三十五年，黄士俊殿试第一，被赐进士及第。
+    sources:
+      - work: 明史
+        part: 卷253·张至发传（附黄士俊）
+        kind: classic
+      - work: 明史
+        part: 卷110·表十一·宰辅年表二
+        kind: classic
 ---
 
 黄士俊是顺德人。万历三十五年（1607）殿试第一；《神宗纪》记当年三月辛巳，赐黄士俊等进士及第、出身有差。本传记他先授翰林院修撰，历官礼部尚书，但未逐年记其早期迁转。卷112《七卿年表》在吏部尚书栏补记崇祯八年乙亥（1635）“黄士俊二月任”，九年丙子（1636）六月“士俊六月入阁”，显示他从礼部尚书任上入阁。庄烈帝本纪同月甲申又记他与孔贞运、贺逢圣一同兼礼部尚书、东阁大学士，预机务；本纪与年表互相印证这一任职节点。

@@ -276,7 +276,8 @@ test('M3 Chrome 核心路径、四档视口、键盘、异常与旧年表回归'
   await legacy.press('#search', 'Enter');
   await ready(legacy, '#card.show');
   await legacy.click('#card-close');
-  await legacy.locator('.lane-chapter').first().click();
+  await legacy.click('#lane-chapters > summary');
+  await legacy.locator('#lane-chapters [data-view]').first().click();
   await legacy.click('#card-close');
   await legacy.goto(`${origin}/#military`);
   await legacy.fill('#search', '香积寺');
@@ -309,6 +310,7 @@ test('M3 Chrome 核心路径、四档视口、键盘、异常与旧年表回归'
   await legacy.click('[data-group="history"]');
   for (const format of ['svg', 'png'] as const) {
     const pending = legacy.waitForEvent('download');
+    await legacy.click('.lt-timeline-actions > summary');
     await legacy.click(`.lt-timeline-hero [data-export="${format}"]`);
     const download = await pending;
     const file = await download.path();

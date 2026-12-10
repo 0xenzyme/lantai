@@ -15,6 +15,8 @@ placeNow: 今湖南长沙
 polity:
   - minguo
 result: 文家市退兵，转向井冈山建立根据地
+causes:
+  - nanchang-qiyi
 aliases:
   - 湘赣边界秋收起义
 sources:

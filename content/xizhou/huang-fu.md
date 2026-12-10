@@ -29,6 +29,7 @@ sources:
     kind: classic
 experiences:
   - id: youwang-ximing
+    personalActivity: true
     label: 幽王锡命皇父
     year: -781
     yearAccuracy: approx
@@ -42,6 +43,7 @@ experiences:
         part: 十二諸侯年表
         kind: classic
   - id: zuodu-xiang
+    personalActivity: true
     label: 作都于向
     year: -777
     yearAccuracy: approx

@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - song
+categories:
+  - general
+primary: general
 birthAccuracy: unknown
 death: 1142
 deathAccuracy: exact

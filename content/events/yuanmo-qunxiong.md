@@ -25,6 +25,10 @@ people:
   - ming-yuzhen
   - chen-youliang
 result: 元室以是亡，而群雄相攻，卒归于朱氏
+causes:
+  - hongjin-qiyi
+consequences:
+  - hongwu-chengdi
 aliases:
   - 元末割据
 sources:

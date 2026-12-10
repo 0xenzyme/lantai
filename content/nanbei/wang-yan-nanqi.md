@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - nan
+categories:
+  - minister
+primary: minister
 birthAccuracy: unknown
 death: 497
 deathAccuracy: exact

@@ -4,8 +4,8 @@ import { getFocusIds, getRelationTheme, getRelatedPeopleMap, RELATION_THEMES } f
 import { setState } from '../src/app/runtime';
 import type { Topic } from '../src/types';
 
-test('关系主题配色覆盖标准五种关系且色彩饱和鲜明', () => {
-  const types = ['ruler-subject', 'mentor', 'kin', 'peer', 'rival'] as const;
+test('关系主题配色覆盖标准关系且色彩饱和鲜明', () => {
+  const types = ['ruler-subject', 'mentor', 'kin', 'peer', 'rival', 'contact'] as const;
   for (const type of types) {
     const theme = getRelationTheme(type);
     assert.ok(theme.stroke.startsWith('#'), `${type} 应有合法色值`);

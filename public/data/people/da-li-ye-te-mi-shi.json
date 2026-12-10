@@ -27,7 +27,20 @@
       "lane": "consort"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "da-li-ye-te-mi-shi",
+      "target": "yi-linzhiban",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "答里也忒迷失至顺三年受册为宁宗皇后。（《元史》卷114）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "experiences": [
@@ -82,6 +95,12 @@
       "work": "元史",
       "part": "后妃一",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "懿璘质班",
+      "personId": "yi-linzhiban"
     }
   ]
 }

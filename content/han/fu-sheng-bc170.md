@@ -12,9 +12,7 @@ categories:
 primary: classics
 birthAccuracy: unknown
 birthNote: 生年不详
-death: -157
-deathAccuracy: approx
-deathNote: 卒年不详。《史记·儒林列传》载文帝欲召伏生，「是时伏生年九十余，老，不能行」，文帝之世无更细年份；取文帝卒年（前 157）为可见活动下限，非寿数。
+deathAccuracy: unknown
 title: 壁藏《尚书》，以晁错传经
 tags:
   - 西汉
@@ -42,15 +40,19 @@ works:
         kind: classic
 experiences:
   - id: bi-cang-shangshu
-    label: 秦博士，壁藏《尚书》，汉定得二十九篇
-    year: -206
+    personalActivity: true
+    label: 秦焚书时壁藏《尚书》
+    year: -213
     yearAccuracy: approx
-    yearNote: 伏生壁藏《尚书》在秦焚书时，汉定后求书，约秦汉之际。
+    yearNote: 《儒林列传》明记伏生在秦焚书时壁藏其书；对照《秦始皇本纪》始皇三十四年焚书令，约在前213年。汉定后求得二十九篇是后事。
     place: 济南
     note: 伏生，济南人，故为秦博士。秦时焚书，伏生壁藏之；其后兵大起，流亡。汉定，伏生求其书，亡数十篇，独得二十九篇，即以教于齐鲁之间。学者由是颇能言《尚书》，诸山东大师无不涉《尚书》以教矣。
     sources:
       - work: 史记
         part: 卷121·儒林列传
+        kind: classic
+      - work: 史记
+        part: 卷006·秦始皇本纪·三十四年
         kind: classic
   - id: jiao-zhang-ouyang
     label: 教济南张生及欧阳生，欧阳生教儿宽
@@ -63,9 +65,8 @@ experiences:
         kind: classic
   - id: chaocuo-shoushu
     label: 文帝诏太常使掌故晁错往受《尚书》
-    year: -165
-    yearAccuracy: approx
-    yearNote: 文帝求能治《尚书》者在文帝之世，伏生年九十余，约前 165 年前后。
+    yearAccuracy: unknown
+    yearNote: 《儒林列传》仅说孝文时晁错往受《尚书》，未记某年。
     place: 济南
     note: 孝文帝时，欲求能治《尚书》者，天下无有，乃闻伏生能治，欲召之。是时伏生年九十余，老，不能行，于是乃诏太常使掌故晁错往受之。伏生老不能正言，言不可晓，使其女传言教错；齐人语多与颍川异，错所不知者凡十二三，略以其意属读而已。
     sources:

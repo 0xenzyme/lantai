@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - yuan
+categories:
+  - historian
+primary: historian
 birth: 1294
 birthAccuracy: approx
 birthNote: 至正十二年卒于军中，年五十九，虚岁上推生年1294，非精确生年。依据「至正二年，拜湖廣行省參知政事」（raw/元/元史/卷183.md:93）

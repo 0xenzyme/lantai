@@ -13,16 +13,22 @@ placeIds:
   - fuzhou
 polity:
   - shiguo
+people:
+  - wang-shenzhi
 result: 王审知受梁封闽王，闽政权成形，宽刑薄赋、保境安民，由海道岁贡中原。
 aliases:
   - 王审知封闽王
   - 闽建国
+  - 闽建立
 sources:
   - work: 资治通鉴
     part: 卷267
     kind: classic
   - work: 新五代史
     part: 卷68
+    kind: classic
+  - work: 十国春秋
+    part: 闽
     kind: classic
 ---
 

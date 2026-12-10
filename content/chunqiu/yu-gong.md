@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - yu-guo
+categories:
+  - vassal
+primary: vassal
 birthAccuracy: unknown
-death: -655
-deathAccuracy: approx
-deathNote: 卒年不详，取前655年晋灭虞、执虞公为活动下限（非寿数）。《左传》未载他被俘后的卒年。
+deathAccuracy: unknown
 title: 虞国君主
 sources:
   - work: 春秋左傳正義
@@ -37,6 +38,7 @@ experiences:
       - work: 春秋左傳正義
         part: 僖公五年
         kind: classic
+    personalActivity: true
 ---
 
 虞公是虞国君主。晋国准备伐虢时，荀息请以屈产之乘、垂棘之璧向虞借道；虞公答应，还希望虞军先发攻虢。宫之奇指出虢、虞相依，若虢亡虞也难保，用“辅车相依，唇亡齿寒”劝阻。虞公没有采纳，晋、虞两军遂一同伐虢，先取下阳。宫之奇把借路视为开启晋军侵虞的危险，而虞公却因接受厚礼，未能从这次请求中看出后患。

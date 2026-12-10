@@ -12,9 +12,7 @@ categories:
 primary: classics
 birthAccuracy: unknown
 birthNote: 生年不详，《汉书》不载其寿数。
-death: -51
-deathAccuracy: approx
-deathNote: 《汉书·儒林传》「为博士，论石渠，至少府」；《宣帝纪》系诏诸儒讲五经同异于甘露三年（前51）。以石渠议年为活动下限，非寿数，卒年无载。（原文：raw/西汉/漢書/卷088-儒林傳.md:71）
+deathAccuracy: unknown
 title: 小夏侯弟子，论石渠至少府
 tags:
   - 西汉
@@ -55,6 +53,7 @@ experiences:
       - work: 汉书
         part: 卷008·宣帝纪
         kind: classic
+    personalActivity: true
   - id: zhi-shaofu
     label: 论石渠后至少府
     yearAccuracy: unknown

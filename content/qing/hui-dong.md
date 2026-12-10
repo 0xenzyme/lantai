@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - qing
+categories:
+  - classics
+primary: classics
 birthAccuracy: unknown
-death: 1750
-deathAccuracy: approx
-deathNote: 生卒不详。清史稿卷481作乾隆十五年（1750）诏举经明行修之士；今以该年为活动下限系年，非寿数。raw/清/清史稿/卷481.md:117
+deathAccuracy: unknown
 title: 清代汉学吴派
 sources:
   - work: 清史稿
@@ -57,6 +58,7 @@ experiences:
       - work: 清史稿
         part: 卷481·儒林传二·惠周惕附子惠栋
         kind: classic
+    personalActivity: true
   - id: hui-dong-zu
     label: 卒年六十二
     yearAccuracy: unknown

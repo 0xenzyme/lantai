@@ -92,3 +92,27 @@ body:not(.timeline-app) .lt-name-roster-field input:focus-visible {
 [data-person-roster] [hidden] {
   display: none;
 }
+
+.lt-member-group {
+  margin-block-start: 28px;
+}
+
+.lt-member-group > h3 {
+  margin: 0;
+  font: 600 20px/1.45 var(--font-serif);
+}
+
+.lt-member-group > .lt-section-note {
+  margin-block: 6px;
+}
+
+.lt-member-group > .lt-collection-member-list {
+  margin-top: 12px;
+}
+
+@media (min-width: 360px) {
+  #collection-roster-list .lt-collection-member-list > li {
+    grid-template-columns: 2.5ch minmax(0, 1fr);
+    column-gap: 12px;
+  }
+}

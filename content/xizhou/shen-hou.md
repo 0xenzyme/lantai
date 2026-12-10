@@ -9,9 +9,7 @@ polity:
 categories:
   - consort
 birthAccuracy: unknown
-death: -771
-deathAccuracy: approx
-deathNote: 卒年不详。《今本竹书纪年》记幽王十一年申侯与诸侯立宜臼于申，约合前771年；此为最后可考活动年，并非确凿卒年。
+deathAccuracy: unknown
 title: 申后之父，平王外祖
 tags:
   - 申国
@@ -63,6 +61,7 @@ experiences:
       - work: 今本竹書紀年
         part: 周紀·幽王
         kind: classic
+    personalActivity: true
 ---
 
 申侯是申后之父，宜臼的外祖。申侯之女为周幽王王后，宜臼原为太子；幽王宠爱褒姒，后来废申后、去宜臼，改立褒姒与伯服。《今本竹书纪年》记宜臼于幽王五年出奔申，到八年伯服才被立为太子；《史记·周本纪》将废后与废太子合叙，没有给出宜臼奔申的年序。申侯因此不只是王室的姻亲，也是太子出奔后所依托的申国君主。有关他的生年与早年事迹，两书都未记载。

@@ -97,6 +97,31 @@ test('「那一年」索引页与切片页渲染年号、事件、分类过滤�
   assert.match(badHtml, /无法识别该年份/);
 });
 
+test('生卒不详的人物只以有据活动出现在相应年份，跨专题不重复，也不计算年龄', () => {
+  const entry: SearchRecord = {
+    id: 'shusun-tong',
+    name: '叔孙通',
+    display: '叔孙通',
+    topicId: 'han',
+    topicTitle: '汉',
+    birthAccuracy: 'unknown',
+    deathAccuracy: 'unknown',
+    activityPoints: [{ id: 'changlegong-chaoyi', year: -200, label: '长乐宫朝仪', yearAccuracy: 'exact' }],
+  };
+  const library: SiteLibrary = {
+    people: [entry, { ...entry, topicId: 'qin' }],
+    events: [],
+    collections: [],
+    eras: [],
+    failures: [],
+  };
+  const year = yearSnapshotPage('-200', library, '');
+  assert.equal(year.split('叔孙通：长乐宫朝仪').length - 1, 1);
+  assert.match(year, /0 位在世人物/);
+  assert.match(year, /href="\/people\/shusun-tong#experience-changlegong-chaoyi"/);
+  assert.doesNotMatch(yearSnapshotPage('-199', library, ''), /叔孙通/);
+});
+
 test('「自由对比台」渲染空态预设、去重上限、生卒生命条、同龄对照与显式关系路径', () => {
   const cat = readJson<Catalog>('public/data/index.json');
   const people = readJson<SearchRecord[]>('public/data/people.json');

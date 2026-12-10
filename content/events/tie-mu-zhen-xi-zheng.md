@@ -25,6 +25,8 @@ commanders:
   - id: su-butai
     side: mongol
 result: 花剌子模亡，蒙古兵锋抵于里海、黑海之北，中亚易主
+causes:
+  - damengguguo-jianguo
 sources:
   - work: 元史
     part: 太祖本纪

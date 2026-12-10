@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - shiguo
+categories:
+  - monarch
+primary: monarch
 birthAccuracy: unknown
 death: 950
 deathAccuracy: exact

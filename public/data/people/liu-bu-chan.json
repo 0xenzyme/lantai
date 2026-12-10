@@ -25,7 +25,32 @@
       "lane": "general"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "ding-baozhen",
+      "target": "liu-bu-chan",
+      "type": "contact",
+      "directed": false,
+      "notes": [
+        "《清史稿》卷460：「以丁寶楨、李鴻章論薦，擢游擊」。丁宝桢与李鸿章荐举刘步蟾，使其得任游击、会办北洋操防。"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "li-hongzhang",
+      "target": "liu-bu-chan",
+      "type": "contact",
+      "directed": false,
+      "notes": [
+        "《清史稿》卷460：「以丁寶楨、李鴻章論薦，擢游擊」。刘步蟾受李鸿章、丁宝桢荐举，参与北洋操防。"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [
@@ -33,6 +58,16 @@
       "work": "清史稿",
       "part": "卷460·刘步蟾传",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "丁宝桢",
+      "personId": "ding-baozhen"
+    },
+    {
+      "text": "李鸿章",
+      "personId": "li-hongzhang"
     }
   ]
 }

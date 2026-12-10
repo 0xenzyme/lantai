@@ -1,4 +1,4 @@
-import type { EventRecord, EventType, Person, Topic } from '../types';
+import type { EventRecord, EventType, Person, PersonActivityPoint, Topic } from '../types';
 import { knownLifeOverlaps } from './period';
 import { EVENT_COLORS, TYPE_NAMES } from './skins';
 import { hasTimelineDate, personFrom, personTo } from './util';
@@ -24,6 +24,7 @@ export interface PersonItem {
   to: number;
   row: number;
   person: Person;
+  activity?: PersonActivityPoint;
   /** 合并人物区仍保留原始专题 lane 色。 */
   color?: string;
 }
@@ -110,29 +111,41 @@ export function topicPeopleForView(topic: Topic, viewId: string | null | undefin
   return topic.people.filter((person) => included.has(person.id));
 }
 
-/** 人物线：独立泳道内按生卒重叠打包行。旧版与测试继续使用此布局。 */
+function personItems(person: Person, color?: string, domain?: [number, number]): PersonItem[] {
+  const base = { kind: 'person' as const, id: person.id, row: 0, person, color };
+  const marks: PersonItem[] = [];
+  if (hasTimelineDate(person.birth, person.death)) {
+    const from = personFrom(person.birth, person.death),
+      to = personTo(person.birth, person.death);
+    if (overlapsDomain(from, to, domain)) marks.push({ ...base, from, to });
+  }
+  for (const activity of person.activityPoints ?? []) {
+    if (overlapsDomain(activity.year, activity.year, domain))
+      marks.push({ ...base, from: activity.year, to: activity.year, activity });
+  }
+  return marks;
+}
+
+function packPeople(items: PersonItem[], largeRows = false): { items: LayoutItem[]; rows: number } {
+  items.sort((a, b) => a.from - b.from || (a.person.order ?? 99) - (b.person.order ?? 99));
+  if (largeRows) return { items: items.map((item, row) => ({ ...item, row })), rows: items.length };
+  return pack(
+    items,
+    (item) => item.from,
+    (item) => item.to,
+    2,
+    (item, row) => ({ ...item, row }),
+  );
+}
+
+/** 每项本人活动独立占一个点；两个点之间的年份不占时间窗或绘制一条线。 */
 export function buildPeopleLayout(topic: Topic, hiddenLanes: Set<string>, pitch: number): LaneLayout[] {
   const layouts: LaneLayout[] = [];
   let y = 0;
   for (const lane of topic.lanes) {
     if (hiddenLanes.has(lane.id)) continue;
-    const members = topic.people
-      .filter((person) => person.lane === lane.id && hasTimelineDate(person.birth, person.death))
-      .sort((a, b) => personFrom(a.birth, a.death) - personFrom(b.birth, b.death) || (a.order ?? 99) - (b.order ?? 99));
-    const packed = pack(
-      members,
-      (person) => personFrom(person.birth, person.death),
-      (person) => personTo(person.birth, person.death),
-      2,
-      (person, row): LayoutItem => ({
-        kind: 'person',
-        id: person.id,
-        from: personFrom(person.birth, person.death),
-        to: personTo(person.birth, person.death),
-        row,
-        person,
-        color: lane.color,
-      }),
+    const packed = packPeople(
+      topic.people.filter((person) => person.lane === lane.id).flatMap((person) => personItems(person, lane.color)),
     );
     const height = laneHeight(packed.rows, pitch);
     layouts.push({
@@ -222,6 +235,7 @@ export function eventLayer(type: EventType): 'war' | 'history' {
 }
 
 function personOverlapsDomain(person: Person, domain: [number, number] | undefined, knownDatesOnly = false): boolean {
+  if (person.activityPoints?.some((point) => overlapsDomain(point.year, point.year, domain))) return true;
   if (!hasTimelineDate(person.birth, person.death)) return false;
   if (knownDatesOnly && domain) return knownLifeOverlaps(person, ...domain);
   return overlapsDomain(personFrom(person.birth, person.death), personTo(person.birth, person.death), domain);
@@ -266,31 +280,14 @@ function buildCombinedPeopleLayout(
     members = peopleInTimeWindow(topic, options, (lane) => showPeople && !hiddenLanes.has(lane));
   }
 
-  members.sort(
-    (a, b) => personFrom(a.birth, a.death) - personFrom(b.birth, b.death) || (a.order ?? 99) - (b.order ?? 99),
-  );
   const laneColors = new Map(topic.lanes.map((lane) => [lane.id, lane.color]));
-  const make = (person: Person, row: number): LayoutItem => ({
-    kind: 'person',
-    id: person.id,
-    from: personFrom(person.birth, person.death),
-    to: personTo(person.birth, person.death),
-    row,
-    person,
-    color: laneColors.get(person.lane),
-  });
-  const packed = options.largeRows
-    ? { items: members.map((person, row) => make(person, row)), rows: members.length }
-    : pack(
-        members,
-        (person) => personFrom(person.birth, person.death),
-        (person) => personTo(person.birth, person.death),
-        2,
-        make,
-      );
+  const packed = packPeople(
+    members.flatMap((person) => personItems(person, laneColors.get(person.lane), options.domain)),
+    options.largeRows,
+  );
   return {
     id: 'people',
-    name: focusIds?.size ? (options.isComparing ? '人物（同屏对比）' : '人物（聚焦关系网）') : '人物（生卒年）',
+    name: focusIds?.size ? (options.isComparing ? '人物（同屏对比）' : '人物（聚焦关系网）') : '人物（生卒与活动）',
     color: topic.lanes[0]?.color ?? EVENT_COLORS.political,
     y: 0,
     height: laneHeight(packed.rows, pitch),

@@ -12,9 +12,7 @@ categories:
 primary: classics
 birthAccuracy: unknown
 birthNote: 生年不详
-death: -10
-deathAccuracy: approx
-deathNote: 卒年不详。《汉书·儒林传》只称其治《易》为郎、至单父令，与高相同时；取成帝元延三年（前 10）为可见活动下限，非寿数。
+deathAccuracy: unknown
 title: 以十翼解经，费氏古文《易》之祖
 tags:
   - 西汉

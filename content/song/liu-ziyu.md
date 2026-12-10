@@ -6,6 +6,10 @@ profile: full
 gender: male
 polity:
   - song
+categories:
+  - strategist
+  - official
+primary: strategist
 birthAccuracy: unknown
 death: 1146
 deathAccuracy: exact

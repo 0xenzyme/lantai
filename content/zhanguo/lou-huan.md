@@ -9,9 +9,7 @@ polity:
 categories:
   - diplomat
 birthAccuracy: unknown
-death: -259
-deathAccuracy: approx
-deathNote: 《資治通鑑》卷005赧王五十六年（前259）記樓緩至趙，參與割地議和，為本人較晚可定位活動年；《史記·平原君虞卿列傳》記其後聞趙從虞卿計而亡去。前259非卒年或壽數。
+deathAccuracy: unknown
 title: 赵人，曾任秦相并议赵秦割地
 sources:
   - work: 資治通鑑
@@ -84,6 +82,7 @@ experiences:
       - work: 史記
         part: 平原君虞卿列傳
         kind: classic
+    personalActivity: true
 ---
 
 楼缓是赵国人，生年不详，以辩说游于诸侯之间。《资治通鉴》论纵横之术风行时，把他与苏代、苏厉、周最并列，同属“务以辩诈相高”的策士。赵武灵王十九年（前307），武灵王召楼缓谋国，提出“吾欲胡服”，楼缓称“善”，是赞同胡服骑射的少数谋臣之一。次年赵王西略胡地、林胡王献马，归来后分遣使者结好邻国，派楼缓入秦，与使韩的仇液、使楚的王贲、使魏的富丁、使齐的赵爵分路而行。

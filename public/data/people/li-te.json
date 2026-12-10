@@ -49,6 +49,14 @@
   "events": [
     {
       "id": "li-te-liumin-qiyi",
+      "activityDate": {
+        "year": 301,
+        "yearAccuracy": "exact",
+        "yearNote": "《华阳国志·李特雄期寿势志》：「自惠帝永寧元年特起事，歲在辛酉」（辛酉＝301）；《晋书·惠帝纪》永宁元年冬十月「流人李特反於蜀」。",
+        "endYear": 303,
+        "endYearAccuracy": "exact",
+        "endYearNote": "太安二年（303）李特攻入成都少城后为罗尚袭杀（《惠帝纪》系于三月），李流、李雄继领其众；304 年李雄取成都称成都王、建立成汉。"
+      },
       "roles": [
         "person"
       ]
@@ -58,6 +66,41 @@
   "aliases": [
     "李特",
     "李玄休"
+  ],
+  "experiences": [
+    {
+      "id": "li-te-liumin-qiyi",
+      "label": "李特流民起义",
+      "yearAccuracy": "unknown",
+      "event": "li-te-liumin-qiyi",
+      "note": "流民武装起兵据广汉、进围成都，约法三章收蜀人心；李特败死后李流、李雄继起，304 年据成都建大成国（成汉），益州脱离西晋",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "李特载记",
+          "kind": "classic"
+        }
+      ],
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李雄",
+            "personId": "li-xiong"
+          },
+          {
+            "text": "成都",
+            "kind": "place",
+            "id": "chengdu"
+          },
+          {
+            "text": "西晋",
+            "kind": "era",
+            "id": "western-jin"
+          }
+        ]
+      }
+    }
   ],
   "sources": [
     {

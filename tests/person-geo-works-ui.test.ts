@@ -93,7 +93,7 @@ test('无地理字段时不渲染地理空区块或空行', () => {
 });
 
 test('人物代表作品类型全部映射为中文标签，不再输出裸英文', () => {
-  const kinds: WorkKind[] = ['book', 'prose', 'poetry', 'calligraphy', 'painting', 'music', 'other'];
+  const kinds: WorkKind[] = ['book', 'prose', 'poetry', 'calligraphy', 'painting', 'music', 'drama', 'other'];
   const lib = baseLibrary();
   const detail = basePerson({
     works: kinds.map((kind, idx) => ({

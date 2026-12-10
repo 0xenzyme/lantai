@@ -94,12 +94,13 @@ test('N12 375×667 移动端主路径可用', { timeout: 120_000 }, async (conte
   await waitForTopic(page, '唐', 'tang');
   await assertNoHorizontalOverflow(page, '初始视图');
 
-  // 1. 触摸打开先看筛选，不唤起软键盘；外接键盘打开则可以直接搜索。
+  // 1. 查找、章节与筛选直接可达。打开筛选不唤起软键盘，关闭后焦点回到入口。
+  await touchBox(page.locator('#search'), '搜索框');
+  await touchBox(page.locator('#lane-chapters > summary'), '当前章节');
   await touchBox(page.locator('#btn-filter-toggle'), '筛选按钮');
   await page.locator('#btn-filter-toggle').tap();
   await page.waitForFunction(() => document.querySelector('#lane-panel')?.classList.contains('open'));
   assert.equal(await page.evaluate(() => document.activeElement?.id), 'btn-filter-close');
-  await touchBox(page.locator('#search'), '搜索框');
   await assertNoHorizontalOverflow(page, '筛选抽屉打开');
 
   const done = page.locator('#btn-filter-close');
@@ -108,9 +109,8 @@ test('N12 375×667 移动端主路径可用', { timeout: 120_000 }, async (conte
   assert.equal(await page.locator('#btn-filter-toggle').getAttribute('aria-expanded'), 'false');
   assert.equal(await page.evaluate(() => document.activeElement?.id), 'btn-filter-toggle');
   await page.keyboard.press('Enter');
-  assert.equal(await page.evaluate(() => document.activeElement?.id), 'search');
+  assert.equal(await page.evaluate(() => document.activeElement?.id), 'btn-filter-close');
   await page.keyboard.press('Escape');
-  await page.locator('#btn-filter-toggle').tap();
   await page.locator('#search').tap();
   assert.equal(await page.evaluate(() => document.activeElement?.id), 'search');
 
@@ -173,12 +173,16 @@ test('320px 年表只留一个导出入口，键盘和触屏都能保存当前�
   const page = await browser.newPage({ viewport: { width: 320, height: 720 }, isMobile: true, hasTouch: true });
   await page.goto(origin + '/timeline?topic=tang');
   await waitForTopic(page, '唐', 'tang');
-  const toggle = page.getByRole('button', { name: '导出', exact: true });
+  const toggle = page.locator('.lt-timeline-actions > summary');
   const formats = page.locator('#timeline-export-formats');
   assert.ok(!(await formats.isVisible()));
   await touchBox(toggle, '导出');
   await toggle.focus();
   await page.keyboard.press('Enter');
+  await page.keyboard.press('Tab');
+  assert.ok(
+    await formats.getByRole('button', { name: '复制链接' }).evaluate((button) => button === document.activeElement),
+  );
   await page.keyboard.press('Tab');
   const png = formats.getByRole('button', { name: '导出 PNG' });
   assert.ok(await png.evaluate((button) => button === document.activeElement));

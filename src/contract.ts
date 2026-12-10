@@ -2,6 +2,8 @@ import {
   CONTRACT_VERSION,
   type Catalog,
   type CollectionDetail,
+  type CollectionMember,
+  type CollectionMemberGroup,
   type CollectionSummary,
   type ConceptCategory,
   type ConceptDetail,
@@ -22,6 +24,7 @@ import {
   type RelationGraphIndex,
   type SourceRef,
   type TimelineEventIndex,
+  type TimelineActivityIndex,
   type TimelinePeopleIndex,
   type Topic,
   type WorkIndex,
@@ -35,7 +38,7 @@ const genders = new Set(['female', 'male', 'unknown']);
 const eventCatalogs = new Set(['military', 'history']);
 const placeKinds = new Set<PlaceKind>(['capital', 'city', 'battlefield', 'pass', 'region']);
 const placePersonRoles = new Set<PlacePersonRole>(['event', 'experience', 'active', 'origin']);
-const workKinds = new Set<WorkKind>(['poetry', 'prose', 'calligraphy', 'painting', 'music', 'book', 'other']);
+const workKinds = new Set<WorkKind>(['poetry', 'prose', 'calligraphy', 'painting', 'music', 'drama', 'book', 'other']);
 const conceptCategories = new Set<ConceptCategory>(['politics', 'economy', 'selection', 'military', 'thought']);
 const readingPathTargetKinds = new Set<ReadingPathTargetKind>([
   'person',
@@ -128,6 +131,29 @@ export function validatePersonDetail(detail: PersonDetail, expectedId?: string):
     !Array.isArray(detail?.collections)
   )
     problems.push('人物详情派生索引无效');
+  if (detail?.familyLinks !== undefined) {
+    if (!Array.isArray(detail.familyLinks) || !detail.familyLinks.length) {
+      problems.push('familyLinks 必须是非空数组');
+    } else {
+      const seen = new Set<string>();
+      for (const link of detail.familyLinks) {
+        if (
+          !link ||
+          typeof link.collectionId !== 'string' ||
+          !Array.isArray(detail.collections) ||
+          !detail.collections.includes(link.collectionId) ||
+          seen.has(link.collectionId)
+        ) {
+          problems.push('familyLinks 的群像引用无效或重复');
+          continue;
+        }
+        seen.add(link.collectionId);
+        if (link.kind !== 'member' && link.kind !== 'related') problems.push('familyLinks 身份无效');
+        if (link.kind === 'related' && (typeof link.role !== 'string' || !link.role.trim()))
+          problems.push('familyLinks 关联人物缺少身份说明');
+      }
+    }
+  }
   problems.push(...sourceProblems(detail?.sources, `人物 ${detail?.id}`));
   if (detail) problems.push(...bioLinkProblems(detail));
   if (detail?.works !== undefined && (!Array.isArray(detail.works) || detail.works.length === 0))
@@ -145,6 +171,21 @@ export function validatePersonDetail(detail: PersonDetail, expectedId?: string):
     const label = `经历 ${experience?.id ?? index}`;
     if (!experience.id || !experience.label?.trim() || !experience.note?.trim())
       problems.push(`${label} 缺 id、label 或 note`);
+    if (
+      experience.personalActivity !== undefined &&
+      (experience.personalActivity !== true ||
+        (experience.event
+          ? !detail.events?.some(
+              (ref) =>
+                ref.id === experience.event &&
+                Number.isInteger(ref.activityDate?.year) &&
+                ref.activityDate?.year !== 0 &&
+                detailAccuracies.has(ref.activityDate?.yearAccuracy ?? '') &&
+                ref.activityDate?.yearAccuracy !== 'unknown',
+            )
+          : experience.year === undefined || experience.yearAccuracy === 'unknown'))
+    )
+      problems.push(`${label} 本人活动标记必须为 true 并有可定位年份`);
     if (!detailAccuracies.has(experience.yearAccuracy)) problems.push(`${label} yearAccuracy 无效`);
     problems.push(...optionalYearProblems(experience, label), ...sourceProblems(experience.sources, label));
     if (
@@ -237,6 +278,24 @@ export function validateCollectionIndex(collections: CollectionSummary[]): strin
   return problems;
 }
 
+export function memberGroupReferenceProblems(members: CollectionMember[], groups: CollectionMemberGroup[]): string[] {
+  const problems: string[] = [];
+  const groupIds = new Set<string>();
+  const used = new Set<string>();
+  for (const group of groups) {
+    if (!group) continue;
+    if (groupIds.has(group.id)) problems.push(`重复成员分组 ${group.id}`);
+    groupIds.add(group.id);
+  }
+  for (const member of members) {
+    if (member?.groupId === undefined) continue;
+    if (!groupIds.has(member.groupId)) problems.push(`成员 ${member.id} 引用不存在的分组 ${member.groupId}`);
+    used.add(member.groupId);
+  }
+  for (const id of groupIds) if (!used.has(id)) problems.push(`成员分组 ${id} 没有成员`);
+  return problems;
+}
+
 export function validateCollectionDetail(detail: CollectionDetail, expectedId?: string): string[] {
   const problems: string[] = [];
   if (!detail || detail.contractVersion !== CONTRACT_VERSION)
@@ -254,6 +313,26 @@ export function validateCollectionDetail(detail: CollectionDetail, expectedId?: 
     problems.push('Collection defaultView 不可用');
   const memberIds = new Set(members.map((member) => member.id));
   if (memberIds.size !== members.length) problems.push('Collection 成员重复');
+  const groups = detail?.memberGroups;
+  if (groups !== undefined && (!Array.isArray(groups) || groups.length === 0)) {
+    problems.push('memberGroups 必须是非空数组');
+  } else {
+    problems.push(...memberGroupReferenceProblems(members, groups ?? []));
+    for (const group of groups ?? []) {
+      if (
+        !group ||
+        typeof group.id !== 'string' ||
+        !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(group.id) ||
+        typeof group.name !== 'string' ||
+        !group.name.trim() ||
+        typeof group.basis !== 'string' ||
+        !group.basis.trim()
+      ) {
+        problems.push('成员分组缺少有效的 id、name 或 basis');
+      }
+      problems.push(...sourceProblems(group?.sources, `成员分组 ${group?.id}`));
+    }
+  }
   const related = detail?.relatedPeople ?? [];
   const records = detail?.relatedPeopleRecords ?? [];
   const relatedIds = new Set(Array.isArray(related) ? related.map((item) => item?.id) : []);
@@ -339,8 +418,20 @@ export function validateEraIndex(eras: EraSummary[]): string[] {
   return problems;
 }
 
+function validRelatedPaths(value: unknown): boolean {
+  return (
+    value === undefined ||
+    (Array.isArray(value) &&
+      value.every(
+        (path) =>
+          path && typeof path.id === 'string' && path.id.trim() && typeof path.title === 'string' && path.title.trim(),
+      ))
+  );
+}
+
 export function validateEraDetail(detail: EraDetail, expectedId?: string): string[] {
   const problems = validateEraIndex([detail]);
+  if (!validRelatedPaths(detail?.relatedPaths)) problems.push('断代相关导读无效');
   if (expectedId !== undefined && detail?.id !== expectedId) problems.push('断代详情 id 不匹配');
   if (!Array.isArray(detail?.people) || !Array.isArray(detail?.events) || !Array.isArray(detail?.collections))
     problems.push('断代推荐或反查索引无效');
@@ -490,6 +581,44 @@ export function validateEventLine(line: EventLineView, expectedId?: string): str
   return problems;
 }
 
+function activityPointProblems(points: Topic['people'][number]['activityPoints'], tag: string): string[] {
+  const problems: string[] = [];
+  if (points !== undefined) {
+    if (
+      !Array.isArray(points) ||
+      !points.length ||
+      points.some(
+        (point) =>
+          !point ||
+          typeof point.id !== 'string' ||
+          !point.id ||
+          typeof point.label !== 'string' ||
+          !point.label.trim() ||
+          !Number.isInteger(point.year) ||
+          point.year === 0 ||
+          !detailAccuracies.has(point.yearAccuracy) ||
+          point.yearAccuracy === 'unknown',
+      )
+    ) {
+      problems.push(`${tag} 活动点须有经历标识、标题、非零年份和相应精度`);
+    }
+  }
+  return problems;
+}
+
+export function validateTimelineActivityIndex(index: TimelineActivityIndex): string[] {
+  if (
+    index?.contractVersion !== CONTRACT_VERSION ||
+    !index.people ||
+    typeof index.people !== 'object' ||
+    Array.isArray(index.people)
+  )
+    return ['人物活动索引结构无效'];
+  return Object.entries(index.people).flatMap(([id, points]) =>
+    id.trim() ? activityPointProblems(points, id) : ['人物活动索引缺少人物 id'],
+  );
+}
+
 /**
  * 年表人物瘦索引。它只服务首屏检索、深链与生卒显示，
  * 因此必须保留 id、姓名、别名、性别、生卒与专题归属，但不含 bio。
@@ -518,6 +647,15 @@ export function validateTimelinePeopleIndex(index: TimelinePeopleIndex): string[
     if (typeof record.topicId !== 'string' || record.topicId.trim() === '') problems.push(`${tag} 缺少 topicId`);
     if (typeof record.topicTitle !== 'string' || record.topicTitle.trim() === '')
       problems.push(`${tag} 缺少 topicTitle`);
+    if (
+      record.activityYears !== undefined &&
+      (!Array.isArray(record.activityYears) ||
+        !record.activityYears.length ||
+        record.activityYears.some((year) => !Number.isInteger(year) || year === 0))
+    ) {
+      problems.push(`${tag} activityYears 应为非零纪年`);
+    }
+    problems.push(...activityPointProblems(record.activityPoints, tag));
     if (!detailAccuracies.has(record.birthAccuracy)) problems.push(`${tag} birthAccuracy 无效`);
     if (!detailAccuracies.has(record.deathAccuracy)) problems.push(`${tag} deathAccuracy 无效`);
     if (record.birth !== undefined && (!Number.isInteger(record.birth) || record.birth === 0))
@@ -722,6 +860,7 @@ export function validatePlaceDetail(detail: PlaceDetail, expectedId?: string): s
   if (detail && typeof detail === 'object') {
     problems.push(...validatePlaceSummaryFields(detail, `地点详情 ${detail.id ?? '(空)'}`));
   }
+  if (!validRelatedPaths(detail?.relatedPaths)) problems.push('地点相关导读无效');
   if (detail?.eraRoles !== undefined) {
     if (
       !Array.isArray(detail.eraRoles) ||
@@ -1022,6 +1161,7 @@ export function validateTopic(topic: Topic, expectedId?: string): string[] {
   const rangeTo = range?.[1];
 
   for (const person of topic.people ?? []) {
+    problems.push(...activityPointProblems(person.activityPoints, person.id));
     const tag = `人物 ${person.id}`;
     if (!laneIds.has(person.lane)) problems.push(`${tag} 引用了不存在的泳道 ${person.lane}`);
     // Compiled topic data can contain a source-limited person with both years unknown.

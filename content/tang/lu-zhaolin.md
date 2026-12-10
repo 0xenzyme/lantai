@@ -127,6 +127,7 @@ experiences:
         part: 卷201·文艺上·王勃附卢照邻
         kind: classic
   - id: guangdefang
+    personalActivity: true
     label: 卧病长安，师事孙思邈
     year: 673
     yearAccuracy: exact

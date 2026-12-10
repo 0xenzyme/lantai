@@ -6,6 +6,9 @@ profile: full
 gender: female
 polity:
   - nan
+categories:
+  - consort
+primary: consort
 birth: 361
 birthAccuracy: approx
 birthNote: 生年无史料直书，由卒年与享年虚岁上推。据「義熙四年正月甲午，殂於東城，時年四十八」宋书卷41。

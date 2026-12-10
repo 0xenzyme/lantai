@@ -12,9 +12,7 @@ categories:
 primary: classics
 birthAccuracy: unknown
 birthNote: 生年不详
-death: -140
-deathAccuracy: approx
-deathNote: 卒年不详。事见文帝、景帝之世；《汉书·儒林传》称武帝时与董仲舒论于上前，取武帝初（建元元年，前 140）为可见活动年，非寿数。
+deathAccuracy: unknown
 title: 韩诗初祖，燕赵言诗所本
 tags:
   - 西汉
@@ -55,9 +53,8 @@ works:
 experiences:
   - id: boshi-changshan
     label: 文帝时为博士，景帝时至常山王太傅
-    year: -170
-    yearAccuracy: approx
-    yearNote: 韩婴为文帝博士、景帝时常山王太傅，约前 170 至前 150 年间。
+    yearAccuracy: unknown
+    yearNote: 《汉书》分别记文帝时任博士、景帝时至常山王太傅，未记两次任职年份。
     place: 长安
     note: 韩婴，燕人也。孝文时为博士，景帝时至常山太傅。婴推诗人之意，而作内、外《传》数万言，其语颇与齐、鲁间殊，然归一也。
     sources:
@@ -75,9 +72,8 @@ experiences:
         kind: classic
   - id: yu-dongzhongshu-lun
     label: 武帝时与董仲舒论于上前，仲舒不能难
-    year: -140
-    yearAccuracy: approx
-    yearNote: 韩婴与董仲舒论于武帝前，取建元初年为约。
+    yearAccuracy: unknown
+    yearNote: 《汉书》记在武帝前论辩，无据专系于建元初。
     place: 长安
     note: 武帝时，婴尝与董仲舒论于上前，其人精悍，处事分明，仲舒不能难也。后其孙商为博士。
     sources:

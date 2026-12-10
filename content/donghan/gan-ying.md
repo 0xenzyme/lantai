@@ -11,9 +11,7 @@ categories:
   - diplomat
 primary: explorer
 birthAccuracy: unknown
-death: 97
-deathAccuracy: approx
-deathNote: 卒年不详。永元九年（97）奉都护班超命使大秦，抵条支、临大海而止，是其行迹可考之年，此外无闻。取永元九年为活动下限，非确凿卒年。
+deathAccuracy: unknown
 title: 奉使大秦，抵条支临西海而还
 tags:
   - 东汉
@@ -44,6 +42,7 @@ experiences:
       - work: 资治通鉴
         part: 卷48
         kind: classic
+    personalActivity: true
   - id: tiaozhi-linhai-erhuan
     label: 临西海，闻险而还
     year: 97
@@ -57,6 +56,7 @@ experiences:
       - work: 资治通鉴
         part: 卷48
         kind: classic
+    personalActivity: true
 ---
 
 甘英，东汉西域使者，籍贯与生卒史无明文，可考的职任是西域都护班超幕下的掾属。永元三年（91），班超定西域，为都护，居龟兹；六年复击破焉耆，五十余国悉纳质内属，条支、安息诸国至于海濒四万里外，皆重译贡献。

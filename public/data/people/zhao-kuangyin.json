@@ -465,6 +465,54 @@
       "topicIds": [
         "song"
       ]
+    },
+    {
+      "source": "zhao-kuangyin",
+      "target": "liu-han",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "宋太祖北征时，命医官刘翰随行。（《宋史》卷461）"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "song-huanghou",
+      "target": "zhao-kuangyin",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "孝章宋氏为宋太祖皇后，父亲是左卫上将军宋偓。（《宋史》卷242）"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "zhao-kuangyin",
+      "target": "xu-xuan",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "徐铉随李煜入宋，太祖责问他，徐铉以自己原为江南大臣作答；太祖称他为忠臣，命为太子率更令。（《宋史》卷441）"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "zhao-kuangyin",
+      "target": "wang-shenqi",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "太祖召王审琦在苑中宴射，赐御马及黄金鞍勒。（《宋史》卷250）"
+      ],
+      "topicIds": [
+        "song"
+      ]
     }
   ],
   "events": [
@@ -706,6 +754,10 @@
     {
       "text": "石守信",
       "personId": "shi-shouxin"
+    },
+    {
+      "text": "王审琦",
+      "personId": "wang-shenqi"
     },
     {
       "text": "柴宗训",

@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - jin
+categories:
+  - warlord
+primary: warlord
 birthAccuracy: unknown
 death: 366
 deathAccuracy: exact

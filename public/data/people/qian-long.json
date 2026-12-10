@@ -341,11 +341,71 @@
       "topicIds": [
         "qing"
       ]
+    },
+    {
+      "source": "qian-long",
+      "target": "lang-shi-ning",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "《清史稿》卷504：「高宗尤賞異。凡名馬、珍禽、琪花、異草，輒命圖之」。高宗屡次命郎世宁为名马、珍禽与草木作画。"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "qian-long",
+      "target": "ren-qiyun",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "《清史稿》卷481：「高宗登基，仍命在書房行走」。高宗即位后命任启运仍在书房供职。"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "long-ke-na-la",
+      "target": "qian-long",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "《清史稿》卷214：「后事高宗潛邸，為側室福晉」。那拉氏在弘历即位前为侧室福晋，后来册为皇后。"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "qian-long",
+      "target": "tang-ying",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "《清史稿·唐英传》记乾隆初唐英调九江关，复监督景德镇窑务。"
+      ],
+      "topicIds": [
+        "qing"
+      ]
     }
   ],
   "events": [
     {
       "id": "daxiaojinchuan-zhizhi",
+      "roles": [
+        "person"
+      ]
+    },
+    {
+      "id": "huiban-jinjing",
+      "roles": [
+        "person"
+      ]
+    },
+    {
+      "id": "huibu-zhanzheng",
       "roles": [
         "person"
       ]
@@ -358,6 +418,12 @@
     },
     {
       "id": "siku-quanshu",
+      "roles": [
+        "person"
+      ]
+    },
+    {
+      "id": "tang-ying-duyao",
       "roles": [
         "person"
       ]

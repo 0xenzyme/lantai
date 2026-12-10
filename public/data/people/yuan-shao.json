@@ -132,8 +132,7 @@
       "type": "kin",
       "directed": false,
       "notes": [
-        "从兄弟，各结党援相图，兄弟反目",
-        "兄弟，旋即反目"
+        "《三国志》正文称袁术为袁绍从弟；裴注引《魏书》另称袁绍是袁逢庶子，出后伯父袁成。两说并存。（三国志卷六·袁绍、袁术传及裴注）"
       ],
       "topicIds": [
         "donghan",
@@ -213,6 +212,18 @@
       ]
     },
     {
+      "source": "yuan-an",
+      "target": "yuan-shao",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "袁安是袁绍的高祖。关于袁绍本生、出后的异说，不影响这一辈分。（三国志卷六·袁绍传及裴注）"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
       "source": "cao-cao",
       "target": "yuan-shao",
       "type": "rival",
@@ -260,6 +271,42 @@
       "topicIds": [
         "sanguo"
       ]
+    },
+    {
+      "source": "gao-gan",
+      "target": "yuan-shao",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "高干为袁绍外甥，领并州牧（《三国志》卷1：「甥高幹領并州牧」）"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "yuan-shao",
+      "target": "yuan-tan",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "袁谭为袁绍长子，袁绍令他领青州。（三国志卷六·袁绍传）"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "yuan-shang",
+      "target": "yuan-shao",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "袁尚是袁绍的幼子。袁绍爱尚，想立他为后，却未明定。（三国志卷六·袁绍传）"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
     }
   ],
   "events": [
@@ -270,7 +317,9 @@
       ]
     }
   ],
-  "collections": [],
+  "collections": [
+    "runan-yuanshi"
+  ],
   "aliases": [
     "袁绍",
     "袁本初"
@@ -327,6 +376,10 @@
           {
             "text": "公孙瓒",
             "personId": "gongsun-zan"
+          },
+          {
+            "text": "高干",
+            "personId": "gao-gan"
           }
         ]
       }
@@ -416,7 +469,17 @@
       "kind": "classic"
     }
   ],
+  "familyLinks": [
+    {
+      "collectionId": "runan-yuanshi",
+      "kind": "member"
+    }
+  ],
   "bioLinks": [
+    {
+      "text": "袁安",
+      "personId": "yuan-an"
+    },
     {
       "text": "赵忠",
       "personId": "zhao-zhong"
@@ -432,6 +495,10 @@
     {
       "text": "公孙瓒",
       "personId": "gongsun-zan"
+    },
+    {
+      "text": "高干",
+      "personId": "gao-gan"
     },
     {
       "text": "曹操",

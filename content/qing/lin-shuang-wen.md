@@ -7,12 +7,18 @@ gender: male
 polity:
   - qing
   - minbian
+categories:
+  - rebel
+primary: rebel
 birthAccuracy: unknown
 death: 1788
-deathAccuracy: approx
-deathNote: 生卒无确载于本库。清史稿卷329作乾隆五十一年（1786）十一月林爽文乱起于彰化；卒年 1788 为候选台账约略系年，本库引句无明文，非寿数。raw/清/清史稿/卷329.md:48
+deathAccuracy: exact
+deathNote: 《清史稿·高宗本纪》乾隆五十三年三月壬申记林爽文伏诛。
 title: 台湾天地会起义首领
 sources:
+  - work: 清史稿
+    part: 卷15
+    kind: classic
   - work: 清史稿
     part: 卷329·柴大纪传
     kind: classic

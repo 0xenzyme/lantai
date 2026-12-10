@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - rui-guo
+categories:
+  - vassal
+primary: vassal
 birthAccuracy: unknown
-death: -702
-deathAccuracy: approx
-deathNote: 《春秋左傳正義·桓公十年傳》记载秦人纳芮伯万于芮；《十二诸侯年表》公元前702年行的鲁列为十，故系于鲁桓公十年。前702年是目前可直接系入公元纪年的可考活动上限，非卒年。
+deathAccuracy: unknown
 title: 遭母逐出芮国，后由秦人复纳
 sources:
   - work: 春秋左傳正義
@@ -61,6 +62,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
 ---
 
 芮伯万是芮国国君。《左传》桓公三年（前709年）记他的母亲芮姜厌恶他宠幸多人，便驱逐他，芮伯万出居魏国。这是本传可考的本人活动，而非他的卒年。

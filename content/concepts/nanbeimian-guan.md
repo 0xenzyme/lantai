@@ -25,6 +25,8 @@ evolution:
     note: 幽州升为南京，朝廷增置御史大夫等官。《百官志》将官分南北系于太宗朝，未记两面官在这一年同时创设。
 events:
   - nanbeimian-guanzhi
+collections:
+  - liao-dihou-yu-nanbeimian
 sources:
   - work: 辽史
     part: 卷七十四·韩延徽传

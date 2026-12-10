@@ -6,15 +6,27 @@ profile: full
 gender: male
 polity:
   - qing
+categories:
+  - neo-confucian
+primary: neo-confucian
 birthAccuracy: unknown
-death: 1679
-deathAccuracy: approx
-deathNote: 生卒不详。清史稿卷480作康熙十八年（1679）荐举博学鸿儒，李颙称疾笃，得予假；卒年无载，今以该年为活动下限系年，非寿数。raw/清/清史稿/卷480.md:75
+deathAccuracy: unknown
 title: 关学大儒，明体适用
 sources:
   - work: 清史稿
     part: 儒林传一
     kind: classic
+experiences:
+  - id: year-1679-record
+    label: 以疾辞博学鸿儒之荐
+    year: 1679
+    yearAccuracy: exact
+    personalActivity: true
+    note: 康熙十八年，李颙获荐应博学鸿儒之举，称病重，朝廷准假。
+    sources:
+      - work: 清史稿
+        part: 卷480
+        kind: classic
 ---
 
 陕西盩厔人，字中孚，又字二曲，学者称二曲先生。出身寒素，安贫自守，以理学倡导关中，关中士子多宗仰其学。父亲李可从原为明朝材官，崇祯十五年随巡抚汪乔年出征张献忠，兵败战死；临行前留下牙齿给妻子，并嘱她教养儿子。李颙年十六丧父，母亲彭氏每日以忠孝节义督促他，他事母至孝，家中贫寒仍自励读书。有人馈赠他礼物，他多次退还；有人以交往礼节和孟子不拒馈赠相劝，李颙答称自己百事不能都学孟子，此事不遵孟子家法也无妨。

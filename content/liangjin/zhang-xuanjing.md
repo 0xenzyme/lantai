@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - shiliuguo
+categories:
+  - monarch
+primary: monarch
 birth: 350
 birthAccuracy: approx
 birthNote: 载记称「潛害玄靚，宣言暴薨，時年十四」（raw/晋/晉書/卷086.md:148），以卒年虚岁上推生年。

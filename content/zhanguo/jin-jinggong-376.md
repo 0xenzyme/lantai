@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - jin-guo
+categories:
+  - vassal
+primary: vassal
 birthAccuracy: unknown
-death: -376
-deathAccuracy: approx
-deathNote: 《資治通鑑》卷001安王二十六年（前376）記「魏、韓、趙共廢晉靖公為家人而分其地」，《六國年表》前377年行記「晉靜公俱酒元年」、前376年行記「魏、韓、趙滅晉，絕無後」，《晉世家》作靜公二年、名倶酒，諸書系年相合。前376是被廢活動年，非死亡年；被廢後下落無考，生卒均不詳。
+deathAccuracy: unknown
 title: 晋末君主，三晋废为家人
 aliases:
   - 俱酒
@@ -52,6 +53,7 @@ experiences:
       - work: 史記三家註
         part: 六國年表
         kind: classic
+    personalActivity: true
 ---
 
 晋静公名俱酒，是晋国的末代君主。《晋世家》记晋孝公十七年卒，子静公俱酒立，并称是岁为齐威王元年；《六国年表》把“晋静公俱酒元年”列于周安王二十五年，即前377年。《资治通鉴》称其为晋靖公，《晋世家》作静公，名称有异而所叙为同一末主。他即位时晋公室只剩虚位，国政与土地早已落入魏、韩、赵三家之手。

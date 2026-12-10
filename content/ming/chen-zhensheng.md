@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - ming
+categories:
+  - neo-confucian
+primary: neo-confucian
 birth: 1411
 birthAccuracy: approx
 birthNote: 本传作“卒于成化十年，年六十四”；成化十年为1474，按虚岁逆推，生年约1411。

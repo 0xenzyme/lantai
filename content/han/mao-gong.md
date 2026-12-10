@@ -10,12 +10,10 @@ categories:
   - classics
   - scholar
 primary: classics
-birth: -155
-birthAccuracy: approx
-birthNote: 生年不详。汉书·儒林传「為河間獻王博士」（raw/西汉/漢書/卷088-儒林傳.md:94）。献王「以孝景前二年立」（raw/西汉/漢書/卷053-景十三王傳.md:19），本库河间献王刘德系前155。取立王之年为可见活动上限，非寿数。汉书此条只称毛公。
-death: -130
-deathAccuracy: approx
-deathNote: 卒年不详。景十三王传「立二十六年薨」（raw/西汉/漢書/卷053-景十三王傳.md:23），本库刘德卒年系前130。取献王薨年为可见活动下限，非寿数。
+birthAccuracy: unknown
+birthNote: 《汉书》称毛公为河间献王博士，未记受职或出生年份。
+deathAccuracy: unknown
+deathNote: 河间献王的薨年不能确定毛公的卒年。
 title: 河间献王博士，毛诗所本
 tags:
   - 西汉
@@ -56,9 +54,8 @@ works:
 experiences:
   - id: wei-xianwang-boshi
     label: 为河间献王博士，掌毛氏诗
-    year: -155
-    yearAccuracy: approx
-    yearNote: 生年不详；献王以孝景前二年（前155）立，取立王之年为可见活动上限，非寿数。
+    yearAccuracy: unknown
+    yearNote: 前155年是河间献王刘德受封之年，《史记》未记毛公受聘、任博士之年。
     place: 河间
     note: 儒林传称毛公「为河间献王博士」；景十三王传记献王「其学举六艺，立毛氏诗、左氏春秋博士」「山东诸儒者从而游」。毛公任毛氏诗博士，职在王国传经；此外仕履《汉书》无载。
     sources:

@@ -12,6 +12,9 @@ placeIds:
   - changan
 polity:
   - bei
+people:
+  - yuwen-jue
+  - yuwen-hu
 result: 宇文觉即天王位，国号周，史称北周，宇文护专政格局随之形成
 aliases:
   - 宇文觉代西魏

@@ -10,9 +10,7 @@ categories:
   - chancellor
   - official
 primary: chancellor
-birth: 1613
-birthAccuracy: approx
-birthNote: 本传不载生年，只云「万历四十一年进士」；此系登第之年（1613），非生年。
+birthAccuracy: unknown
 death: 1646
 deathAccuracy: approx
 deathNote: 本传作京师陷后督川湖云贵，明年奏方略，「又明年十月」孙可望袭破遵义，遁入永宁山中，旋卒于毕节卫；以崇祯十七年（1644）下推二年得 1646，非本传明载。
@@ -26,6 +24,20 @@ sources:
   - work: 明史
     part: 卷110·表十一·宰辅年表二
     kind: classic
+experiences:
+  - id: year-1613-record
+    label: 中进士
+    year: 1613
+    yearAccuracy: exact
+    personalActivity: true
+    note: 王应熊为万历四十一年进士。
+    sources:
+      - work: 明史
+        part: 卷253·王应熊传
+        kind: classic
+      - work: 明史
+        part: 卷110·表十一·宰辅年表二
+        kind: classic
 ---
 
 王应熊，字非熊，巴县人。万历四十一年进士，天启年间历官詹事，因父母丧事归家。崇祯三年（1630）召任礼部右侍郎，次年冬，皇帝遣宦官出守边镇，他上疏指出是群臣不肯任劳任怨，皇帝才不得已借近侍监理；又批评士人不熟悉职掌与典章。史称其言“皆迎帝意”，自此蒙受眷注。他曾酗酒辱骂尚书黄汝良，为给事中冯元飙所劾；黄汝良替他隐瞒，才得以解。崇祯五年进左侍郎后，冯元飙又揭其贪污状，皇帝不予理会。

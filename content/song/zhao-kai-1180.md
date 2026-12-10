@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - song
+categories:
+  - royal-kin
+primary: royal-kin
 birth: 1146
 birthAccuracy: approx
 birthNote: 生年無明載；《宋史·卷246》作「七年，薨於明州，年三十五」（raw/宋/宋史/卷246.md:131），據卒年上推約生於 1146 年，非明記。

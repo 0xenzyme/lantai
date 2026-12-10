@@ -19,6 +19,9 @@ placeNow: 河北定州
 belligerents:
   - wei-zhanguo
   - zhongshan
+people:
+  - wei-wenhou
+  - yue-yang
 result: 乐羊假道赵国三年而拔中山，中山一度亡于魏
 aliases:
   - 乐羊伐中山

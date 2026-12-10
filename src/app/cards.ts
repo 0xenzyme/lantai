@@ -100,6 +100,7 @@ export function renderPersonCard(ctx: CardContext, id: string): string {
   const cached = library.personBio.get(id);
   const biography = person.bio ? person : cached;
   const bio = cardBio(biography?.bio)?.trim();
+  const name = esc(person.display || person.name);
 
   const relationRows = relationsOf(ctx, id)
     .map((relation) => {
@@ -123,30 +124,31 @@ export function renderPersonCard(ctx: CardContext, id: string): string {
   return `
     <div class="card-media card-media-person"><span class="card-portrait" data-person-image="${esc(id)}" data-person-image-size="400" aria-hidden="true">${esc((person.display || person.name).slice(0, 1))}</span></div>
     <div class="card-kicker">${esc(kicker)}</div>
-    <div class="card-title">${esc(person.display || person.name)}</div>
-    ${person.title ? `<div class="card-sub">${esc(person.title)}</div>` : ''}
+    <div class="card-headline"><h2 class="card-title" tabindex="-1">${name}</h2><span class="card-time"><span class="sr-only">生卒：</span>${esc(life)}</span></div>
+    ${person.title ? `<p class="card-sub card-brief">${esc(person.title)}</p>` : `<p class="card-brief card-excerpt" data-bio-excerpt>${esc(bio ?? '')}</p>`}
+    <div id="card-facts">
     ${person.display && person.display !== person.name ? `<div class="card-sub">${esc(person.name)}</div>` : ''}
-    <div class="card-label">生卒</div>
-    <div>${esc(life)}</div>
     <div class="card-meta" data-person-notes="${esc(id)}"${notes.length ? '' : ' hidden'}>${esc(notes.join('；'))}</div>
     ${categories.length > 0 ? `<div class="card-label">分类</div><div>${chips(categories)}</div>` : ''}
     ${polities.length > 0 ? `<div class="card-label">政权</div><div>${chips(polities)}</div>` : ''}
     ${(person.tags ?? []).length > 0 ? `<div class="card-label">标签</div><div>${chips(person.tags ?? [])}</div>` : ''}
-    <div class="card-label">简介</div><div class="card-bio" data-person-bio="${esc(id)}"${bio ? '' : ' data-bio-state="loading"'}>${bio && biography ? linkedBiography(biography, [bio])[0] : '正在读取传记…'}</div>
+    <div class="card-label" data-person-bio-label>简介</div><div class="card-bio" data-person-bio="${esc(id)}"${bio ? '' : ' data-bio-state="loading"'}>${bio && biography ? linkedBiography(biography, [bio])[0] : '正在读取传记…'}</div>
     ${
       relationRows.length > 0
         ? `<div class="card-label-row"><span class="card-label">关系</span><button type="button" class="lt-btn-link-focus" data-action="toggle-focus">${ctx.focusMode ? '退出聚焦' : '仅看关联'}</button></div><div>${relationRows.join('<br>')}</div>`
         : ''
     }
     ${eventRows.length > 0 ? `<div class="card-label">生平事件</div><div>${eventRows.join('<br>')}${moreEvents > 0 ? `<div class="card-meta">另有 ${moreEvents} 条</div>` : ''}</div>` : ''}
+    </div>
     <div class="card-actions">
-      <a class="tool" data-open-detail href="/people/${encodeURIComponent(id)}">查看详情</a>
+      <a class="tool" data-open-detail href="/people/${encodeURIComponent(id)}">查看${name}列传</a>
       <button type="button" class="tool lt-focus-toggle ${ctx.focusMode && !ctx.isCompared ? 'active' : ''}" data-action="toggle-focus">${ctx.focusMode && !ctx.isCompared ? '退出聚焦' : relationRows.length > 0 ? '仅看关联' : '仅看此人'}</button>
       ${
         ctx.selectedPersonId && ctx.selectedPersonId !== id
           ? `<button type="button" class="tool lt-compare-toggle ${ctx.isCompared ? 'active' : ''}" data-action="toggle-compare" data-id="${esc(id)}">${ctx.isCompared ? '✓ 移除对比' : '+ 加入对比'}</button>`
           : ''
       }
+      <button type="button" class="card-disclosure" aria-controls="card-facts" aria-expanded="false">展开资料</button>
     </div>
   `;
 }
@@ -201,8 +203,10 @@ export function renderEventCard(ctx: CardContext, event: EventRecord): string {
   return `
     <div class="card-media"><img src="/media/banners/banner-${event.id === 'anshi-zhiluan' ? 'event-anshi' : 'events'}-768.webp" width="2400" height="800" alt="" aria-hidden="true" loading="lazy" decoding="async" /></div>
     <div class="card-kicker">事件 · ${esc(TYPE_NAMES[event.type])}</div>
-    <div class="card-title">${esc(event.display || event.name)}</div>
-    <div class="card-sub">${esc(time)}　${badges}</div>
+    <div class="card-headline"><h2 class="card-title" tabindex="-1">${esc(event.display || event.name)}</h2><span class="card-time">${esc(time)} 年</span></div>
+    <p class="card-brief card-excerpt">${esc(event.result || event.desc || '')}</p>
+    <div id="card-facts">
+    <div class="card-sub">${badges}</div>
     ${notes.length > 0 ? `<div class="card-meta">${esc(notes.join('；'))}</div>` : ''}
     ${event.place ? `<div class="card-label">地点</div><div>${esc(event.place)}${event.placeNow ? `<div class="card-meta">${esc(event.placeNow)}</div>` : ''}</div>` : ''}
     ${belligerents.length > 0 ? `<div class="card-label">交战方</div><div>${esc(belligerents.join(' ／ '))}</div>` : ''}
@@ -214,8 +218,10 @@ export function renderEventCard(ctx: CardContext, event: EventRecord): string {
     ${(event.aliases ?? []).length > 0 ? `<div class="card-label">别名</div><div>${chips(event.aliases ?? [])}</div>` : ''}
     ${people.length > 0 ? `<div class="card-label">相关人物</div><div>${people.join('、')}</div>` : ''}
     ${sourceHtml ? `<div class="card-label">出处</div>${sourceHtml}` : ''}
+    </div>
     <div class="card-actions">
-      <a class="tool" data-open-detail href="/events/${encodeURIComponent(event.id)}">查看详情</a>
+      <a class="tool" data-open-detail href="/events/${encodeURIComponent(event.id)}">阅读完整纪事</a>
+      <button type="button" class="card-disclosure" aria-controls="card-facts" aria-expanded="false">展开资料</button>
     </div>
   `;
 }

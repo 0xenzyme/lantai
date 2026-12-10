@@ -18,6 +18,8 @@ belligerents:
   - mongol
   - mulayi
   - abo-si
+people:
+  - meng-ge
 result: 木剌夷、阿拔斯俱亡，叙利亚残破，伊利汗国建于波斯
 sources:
   - work: 元史

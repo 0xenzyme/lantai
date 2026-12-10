@@ -114,10 +114,33 @@
       "topicIds": [
         "sanguo"
       ]
+    },
+    {
+      "source": "lu-yu",
+      "target": "lu-zhi-192",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "卢植是卢毓之父；卢钦本传以植为祖、毓为父。（晋书卷四十四·卢钦传）"
+      ],
+      "topicIds": []
+    },
+    {
+      "source": "lu-qin",
+      "target": "lu-yu",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "卢毓是卢钦之父。（晋书卷四十四·卢钦传）"
+      ],
+      "topicIds": []
     }
   ],
   "events": [],
-  "collections": [],
+  "collections": [
+    "fanyang-lushi",
+    "qinghe-cuishi"
+  ],
   "aliases": [
     "卢毓",
     "卢子家"
@@ -373,6 +396,17 @@
       "work": "隋书",
       "part": "卷34·经籍志",
       "kind": "classic"
+    }
+  ],
+  "familyLinks": [
+    {
+      "collectionId": "fanyang-lushi",
+      "kind": "member"
+    },
+    {
+      "collectionId": "qinghe-cuishi",
+      "kind": "related",
+      "role": "范阳卢氏成员，早年受崔琰赏识，后来向魏明帝推荐崔林"
     }
   ],
   "bioLinks": [

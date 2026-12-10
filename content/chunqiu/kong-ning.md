@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - chen
+categories:
+  - qingshi
+primary: qingshi
 birthAccuracy: unknown
-death: -598
-deathAccuracy: approx
-deathNote: 《春秋左傳正義·宣公十一年》记楚伐陈后将公孙宁与仪行父纳回陈；鲁宣公十一年即前598年，是本人可考活动下限，非卒年。原稿前600年只记与灵公通夏姬。
+deathAccuracy: unknown
 title: 陈卿，灵公被弑后奔楚而复归陈
 sources:
   - work: 春秋左傳正義
@@ -49,6 +50,7 @@ experiences:
       - work: 春秋左傳正義
         part: 宣公十一年
         kind: classic
+    personalActivity: true
 ---
 
 宣公九年的记事把孔宁列为陈国卿臣。注文称孔宁与仪行父为「二子，陈卿」。陈灵公与孔宁、仪行父通于夏姬，三人将夏姬的贴身衣藏在衣内，在朝中戏弄。泄冶进谏：「公卿宣淫，民无效焉，且闻不令。君其纳之！」灵公答道：「吾能改矣。」但他把谏言告诉孔宁与仪行父；二人请求杀泄冶，灵公没有禁止。

@@ -32,7 +32,20 @@
       "lane": "general"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "li-cunxu",
+      "target": "an-shenqi",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "安审琦年少时从后唐庄宗，任义直军使（《旧五代史》卷123：「幼以良家子事莊宗為義直軍使」）"
+      ],
+      "topicIds": [
+        "wudai"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "experiences": [
@@ -103,6 +116,12 @@
       "work": "旧五代史",
       "part": "卷123·周书·安审琦传",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "后唐庄宗",
+      "personId": "li-cunxu"
     }
   ]
 }

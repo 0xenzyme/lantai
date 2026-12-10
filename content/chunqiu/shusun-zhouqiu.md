@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - lu
+categories:
+  - qingshi
+primary: qingshi
 birthAccuracy: unknown
-death: -484
-deathAccuracy: approx
-deathNote: 卒年不详。《春秋左傳正義·哀公十一年傳》记艾陵战前吴王问叔孙，其注指为武叔州仇，州仇亲自作答；取前484年为本人活动约位，非寿数。
+deathAccuracy: unknown
 title: 鲁叔孙武叔，围郈、堕郈
 aliases:
   - 叔孙武叔
@@ -60,6 +61,7 @@ experiences:
       - work: 春秋左傳正義
         part: 哀公十一年
         kind: classic
+    personalActivity: true
 ---
 
 叔孙州仇又称武叔，是叔孙不敢之子。叔孙成子生前打算立武叔继承家族，公若藐坚决劝止，成子仍立之而后去世。定公八年（前502年），阳虎挟持鲁君与武叔去攻孟氏，州仇因此卷入鲁国卿族的权力冲突。

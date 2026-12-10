@@ -148,6 +148,18 @@
       "topicIds": [
         "song"
       ]
+    },
+    {
+      "source": "shi-miyuan",
+      "target": "zhao-hong",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "赵竑与史弥远不睦，曾指着地图上的琼崖，说要将史弥远放逐到那里。（《宋史》卷246）"
+      ],
+      "topicIds": [
+        "song"
+      ]
     }
   ],
   "events": [
@@ -251,6 +263,10 @@
       "proseLinks": {
         "note": [
           {
+            "text": "赵竑",
+            "personId": "zhao-hong"
+          },
+          {
             "text": "赵昀",
             "personId": "li-zong"
           }
@@ -296,6 +312,10 @@
     {
       "text": "韩侂胄",
       "personId": "han-tuozhou"
+    },
+    {
+      "text": "赵竑",
+      "personId": "zhao-hong"
     },
     {
       "text": "赵昀",

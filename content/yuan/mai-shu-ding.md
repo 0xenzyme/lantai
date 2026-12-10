@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - yuan
+categories:
+  - minister
+primary: minister
 birthAccuracy: unknown
-death: 1287
-deathAccuracy: approx
-deathNote: 卒年不详，取1287年为活动年（非寿数）。依据「乙未，以麥朮丁為平章政事」（raw/元/元史/卷014.md:46）
+deathAccuracy: unknown
 title: 世祖末中书平章政事
 sources:
   - work: 元史
@@ -29,6 +30,7 @@ experiences:
         part: 卷014·世祖十一
         kind: classic
     yearNote: 取本纪、列传纪年推得公历岁次，非精确月日。
+    personalActivity: true
   - id: mai-shu-ding-mianshu
     label: 久任免署
     yearAccuracy: unknown

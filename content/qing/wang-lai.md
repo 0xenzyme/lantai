@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - qing
+categories:
+  - science
+primary: science
 birth: 1768
 birthAccuracy: exact
 birthPlaceId: huizhou

@@ -17,6 +17,9 @@ placeNow: 丹阳今河南淅川一带（丹水之阳说）；蓝田今陕西省�
 belligerents:
   - qin
   - chu
+people:
+  - xiong-huai
+  - zhang-yi
 result: 秦两败楚军于丹阳、蓝田，楚失汉中，国势由此转衰
 sources:
   - work: 资治通鉴

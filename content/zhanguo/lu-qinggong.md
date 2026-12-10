@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - lu
+categories:
+  - vassal
+primary: vassal
 birthAccuracy: unknown
-death: -249
-deathAccuracy: disputed
-deathNote: 《資治通鑑》卷006莊襄王元年（前249）直記楚滅魯、遷魯頃公於卞；卷005前256年又有夾注異系記魯頃公遷莒。《史記·春申君列傳》記春申君相楚八年為楚北伐滅魯。《史記·魯周公世家》記其被遷為家人並卒於柯，無單獨卒年。以前249為被廢活動位置，兼記前256等異說；均非確定卒年。
+deathAccuracy: unknown
 title: 鲁末主，楚灭鲁后迁为家人
 sources:
   - work: 史記
@@ -57,6 +58,7 @@ experiences:
       - work: 史記三家註
         part: 六國年表
         kind: classic
+    personalActivity: true
   - id: luqing-died-ke
     label: 顷公卒于柯
     yearAccuracy: unknown

@@ -14,6 +14,10 @@ placeNow: 今湖北、河南交界一带
 polity:
   - minguo
 result: 全面内战爆发，国共两党再入战争
+causes:
+  - kangzhan-shengli
+consequences:
+  - sanda-zhanyi
 aliases:
   - 国共内战
   - 第二次国共内战

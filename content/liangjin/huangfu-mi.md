@@ -6,6 +6,10 @@ profile: full
 gender: male
 polity:
   - jin
+categories:
+  - medicine
+  - scholar
+primary: medicine
 birthAccuracy: unknown
 death: 282
 deathAccuracy: exact

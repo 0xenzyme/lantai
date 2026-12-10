@@ -7,6 +7,9 @@ gender: male
 polity:
   - qing
   - minbian
+categories:
+  - rebel
+primary: rebel
 birthAccuracy: unknown
 death: 1868
 deathAccuracy: exact

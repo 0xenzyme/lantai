@@ -462,3 +462,8 @@
 | [wanyan-baisa](song/wanyan-baisa.md) | 完颜白撒 | 完颜白撒 | full |
 | [zhao-bingwen](song/zhao-bingwen.md) | 赵秉文 | 赵秉文 | full |
 | [dang-huaiying](song/dang-huaiying.md) | 党怀英 | 党怀英 | full |
+| [zeng-zhao](song/zeng-zhao.md) | 曾肇 | 曾肇 | brief |
+| [zhang-shuye](song/zhang-shuye.md) | 张叔夜 | 张叔夜 | brief |
+| [ma-zhijie](song/ma-zhijie.md) | 马知节 | 马知节 | brief |
+| [xu-dezhi](song/xu-dezhi.md) | 徐得之 | 徐得之 | brief |
+| [kong-yanzhou](song/kong-yanzhou.md) | 孔彦舟 | 孔彦舟 | brief |

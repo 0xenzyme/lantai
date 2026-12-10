@@ -10,9 +10,7 @@ polity:
 categories:
   - general
 birthAccuracy: unknown
-death: -293
-deathAccuracy: approx
-deathNote: 《史記三家註·六國年表》前293年韓欄記「虜將喜」，《史記·韓世家》記韓釐王三年使公孫喜攻秦而被俘；前293為被俘活動年，非卒年。秦本紀此前稱「魏使公孫喜」，魏、韓歸屬須並記，不由被俘推死。
+deathAccuracy: unknown
 title: 魏、韩军记载中的将领，伊阙被俘
 tags:
   - 伊阙
@@ -65,6 +63,7 @@ experiences:
       - work: 資治通鑑
         part: 卷004
         kind: classic
+    personalActivity: true
   - id: gsxi-wei-cite
     label: 魏世家引其说秦王
     year: -247

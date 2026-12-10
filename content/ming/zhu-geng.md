@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - ming
+categories:
+  - chancellor
+primary: chancellor
 birth: 1535
 birthAccuracy: approx
 birthNote: 《明史》卷219记万历三十四年朱赓年七十二，按虚岁倒推约生于1535年，属推算，故标approx。

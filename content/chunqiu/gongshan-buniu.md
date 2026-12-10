@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - lu
+categories:
+  - qingshi
+primary: qingshi
 birthAccuracy: unknown
-death: -487
-deathAccuracy: approx
-deathNote: 《春秋左傳正義》卷58于鲁哀公八年（前487）记公山不狃劝吴王勿伐鲁并为吴军引路；此前后生卒均不载，前487年只作本人活动下限，非寿数，不是卒年。
+deathAccuracy: unknown
 title: 鲁费宰，据费反鲁
 sources:
   - work: 春秋左傳正義
@@ -50,6 +51,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷58
         kind: classic
+    personalActivity: true
   - id: gongshanbuniu-wu-dao
     label: 为吴军引险道
     year: -487
@@ -59,6 +61,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷58
         kind: classic
+    personalActivity: true
 ---
 
 公山不狃又称子泄，是季氏家臣，任费邑之宰。季平子去世后，阳虎欲以璵璠随葬，仲梁怀不从，主张“改步改玉”；阳虎因此想驱逐仲梁怀，先问不狃。不狃认为仲梁怀把季氏当作主君，劝阳虎不要怨他。后来桓子到费邑，不狃在郊外迎候；桓子敬重他，仲梁怀却轻慢他。不狃因此再问阳虎是否要逐怀。前后两次谈话，一次劝止，一次催促，显出他既维护季氏的主从名分，也会因身受轻慢而改变立场。

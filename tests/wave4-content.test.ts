@@ -278,7 +278,7 @@ test('问题导读切片与 Catalog.homePaths 通过校验、编译并保持首�
   const data = loadPipeline('pipeline');
   assert.equal(lintPaths(data).filter((item) => item.level === 'error').length, 0);
 
-  const expectedPathIds = ['yifa-zhizheng', 'kaiguo-yu-tongyi', 'gongyuan-755-shengtang', 'nangong-sanjie'];
+  const expectedPathIds = ['yifa-zhizheng', 'kaiguo-yu-tongyi', 'gongyuan-755-shengtang', 'yuan-dadu-zhili'];
   const pathIndex = read<ReadingPathIndex>('public/data/paths.json');
   assert.deepEqual(validatePathIndex(pathIndex), []);
   assert.ok(pathIndex.paths.length >= 10);
@@ -304,7 +304,7 @@ test('问题导读切片与 Catalog.homePaths 通过校验、编译并保持首�
     expectedPathIds,
   );
 
-  // 确认年表首包 4 个文件 gzip 合计仍严格小于 210KB（n9-first-package 门禁）
+  // 确认年表首包 4 个文件 gzip 合计仍严格小于 200 KiB（n9-first-package 门禁）
   const firstPackageGzip = execFileSync(
     'gzip',
     [
@@ -316,7 +316,7 @@ test('问题导读切片与 Catalog.homePaths 通过校验、编译并保持首�
     ],
     { maxBuffer: 16 * 1024 * 1024 },
   ).length;
-  assert.ok(firstPackageGzip < 210 * 1024, `首包 gzip ${firstPackageGzip} 应小于 210KB`);
+  assert.ok(firstPackageGzip < 200 * 1024, `首包 gzip ${firstPackageGzip} 应小于 200 KiB`);
 
   // 负向校验：target 引用缺失、year=0、compare 人数不足或缺失
   const badPath: RegistryReadingPath = {

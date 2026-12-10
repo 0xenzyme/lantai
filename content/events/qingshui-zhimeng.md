@@ -12,6 +12,8 @@ yearAccuracy: exact
 place: 平凉川
 polity:
   - tang
+people:
+  - hun-jian
 result: 唐蕃约定停战和好，但吐蕃随后劫持盟使，和约未能稳定执行
 aliases:
   - 清水会盟

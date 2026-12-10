@@ -58,12 +58,37 @@
   "events": [
     {
       "id": "beiyang-shuishi",
+      "activityDate": {
+        "year": 1888,
+        "yearAccuracy": "exact",
+        "yearNote": "光绪十四年，北洋海军成军，以丁汝昌为提督，有舰二十五艘，泊旅顺、威海、大沽。《清德宗实录》与《北洋海军章程》系之。",
+        "endYear": 1895,
+        "endYearAccuracy": "exact",
+        "endYearNote": "甲午之败，海军尽丧，故以1895为军亡之岁。"
+      },
       "roles": [
         "person"
       ]
     }
   ],
   "collections": [],
+  "experiences": [
+    {
+      "id": "beiyang-shuishi",
+      "label": "北洋水师成军",
+      "yearAccuracy": "unknown",
+      "event": "beiyang-shuishi",
+      "note": "南洋、北洋、福建三水师并立，北洋为最盛；甲午一战而覆",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "丁汝昌传",
+          "kind": "classic"
+        }
+      ],
+      "personalActivity": true
+    }
+  ],
   "sources": [
     {
       "work": "清史稿",

@@ -9,9 +9,7 @@ polity:
 categories:
   - general
 birthAccuracy: unknown
-death: -408
-deathAccuracy: approx
-deathNote: 《史记·魏世家》记魏文侯十七年伐中山；同篇二十二年三晋列诸侯，与《资治通鉴》周威烈王二十三年（前403）同事相校，十七年为前408。该年为乐羊参与的伐中山活动锚，非卒年；《乐毅列传》仅载死葬灵寿。
+deathAccuracy: unknown
 title: 魏文侯将，攻取中山
 sources:
   - work: 史记
@@ -60,6 +58,7 @@ experiences:
       - work: 史记
         part: 樗里子甘茂列传
         kind: classic
+    personalActivity: true
   - id: yue-yang-bangshu
     label: 凯旋示谤书
     yearAccuracy: unknown

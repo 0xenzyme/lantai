@@ -39,10 +39,36 @@
       "topicIds": [
         "sanguo"
       ]
+    },
+    {
+      "source": "yuan-shang",
+      "target": "yuan-shao",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "袁尚是袁绍的幼子。袁绍爱尚，想立他为后，却未明定。（三国志卷六·袁绍传）"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "yuan-shang",
+      "target": "yuan-tan",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "袁谭是袁尚的兄长，二人均为袁绍之子。（三国志卷六·袁绍传附谭、尚）"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
     }
   ],
   "events": [],
-  "collections": [],
+  "collections": [
+    "runan-yuanshi"
+  ],
   "aliases": [
     "袁尚"
   ],
@@ -105,7 +131,17 @@
       "kind": "classic"
     }
   ],
+  "familyLinks": [
+    {
+      "collectionId": "runan-yuanshi",
+      "kind": "member"
+    }
+  ],
   "bioLinks": [
+    {
+      "text": "袁绍",
+      "personId": "yuan-shao"
+    },
     {
       "text": "袁谭",
       "personId": "yuan-tan"

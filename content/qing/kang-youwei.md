@@ -40,6 +40,24 @@ works:
       - work: 清史稿
         part: 卷473·康有为
         kind: classic
+experiences:
+  - id: wuxu-bianfa
+    label: 戊戌变法
+    yearAccuracy: unknown
+    event: wuxu-bianfa
+    note: 诏定国是，复垂帘训政
+    sources: &a1
+      - work: 清史稿
+        part: 康有为传
+        kind: classic
+    personalActivity: true
+  - id: zhang-xun-fubi
+    label: 张勋复辟
+    yearAccuracy: unknown
+    event: zhang-xun-fubi
+    note: 复辟十二日而败，溥仪再废，府院之争收场
+    sources: *a1
+    personalActivity: true
 ---
 
 今文经学家，公车上书、倡变法，戊戌年辅光绪行新政，失败后流亡。清史稿卷473称康有为原名祖诒，字广厦、号更生，广东南海人；光绪二十一年进士，授工部主事。少从朱次琦游，博通经史，好公羊家言，提出孔子改制，倡孔子纪年、尊孔保教，先聚徒讲学。入都上万言书议变法，给事中余联沅以“惑世诬民，非圣无法”弹劾，请焚其书。中日议款时，他集合各省公车上书，请拒和、迁都、变法，未能送达；其后另上书，由都察院代递，德宗阅后命录存留览。他又请誓群臣定国是、开制度局议新制，相关议项交总理衙门讨论。

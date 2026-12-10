@@ -1,0 +1,48 @@
+{
+  "id": "rui-jiang",
+  "name": "芮姜",
+  "display": "芮姜",
+  "birthAccuracy": "unknown",
+  "deathAccuracy": "unknown",
+  "title": "芮伯万之母，因儿子多宠人将他逐出芮国",
+  "categories": [
+    "royal-kin"
+  ],
+  "primary": "royal-kin",
+  "polity": [
+    "rui-guo"
+  ],
+  "gender": "female",
+  "contractVersion": 1,
+  "profile": "brief",
+  "topics": [
+    {
+      "id": "chunqiu",
+      "title": "春秋",
+      "lane": "lord"
+    }
+  ],
+  "relations": [
+    {
+      "source": "rui-bowan",
+      "target": "rui-jiang",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "芮姜因儿子芮伯万宠人过多，将他逐出；芮伯万出居于魏。（春秋左传正义卷五·桓公三年）"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    }
+  ],
+  "events": [],
+  "collections": [],
+  "sources": [
+    {
+      "work": "春秋左传正义",
+      "part": "卷五·桓公三年",
+      "kind": "classic"
+    }
+  ]
+}

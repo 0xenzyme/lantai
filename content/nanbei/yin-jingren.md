@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - nan
+categories:
+  - minister
+primary: minister
 birth: 390
 birthAccuracy: approx
 birthNote: 生年无史料直书，由卒年与享年虚岁上推。据「十七年，義康出藩，誅湛等…景仁尋卒」raw/南朝/宋書/卷63.md:74

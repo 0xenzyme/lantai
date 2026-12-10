@@ -1,0 +1,73 @@
+{
+  "id": "zheng-zhong-dasinong",
+  "name": "郑众",
+  "display": "郑众",
+  "birthAccuracy": "unknown",
+  "death": 83,
+  "deathAccuracy": "exact",
+  "deathNote": "建初八年卒于任上，见《后汉书·郑兴传》附众。",
+  "title": "字仲师，随父郑兴治《左传》的东汉大司农",
+  "categories": [
+    "classics"
+  ],
+  "primary": "classics",
+  "polity": [
+    "han"
+  ],
+  "gender": "male",
+  "contractVersion": 1,
+  "profile": "brief",
+  "topics": [
+    {
+      "id": "donghan",
+      "title": "东汉",
+      "lane": "scholar"
+    }
+  ],
+  "relations": [
+    {
+      "source": "zheng-xing",
+      "target": "zheng-zhong-dasinong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "郑众十二岁开始跟随父亲郑兴学《左氏春秋》，后任大司农。（后汉书卷三十六·郑兴传附众）"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "zheng-mao",
+      "target": "zheng-zhong-dasinong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "郑袤的高祖是汉大司农郑众。（晋书卷四十四·郑袤传）"
+      ],
+      "topicIds": []
+    }
+  ],
+  "events": [],
+  "collections": [
+    "xingyang-zhengshi"
+  ],
+  "sources": [
+    {
+      "work": "后汉书",
+      "part": "卷三十六·郑兴传附子众",
+      "kind": "classic"
+    },
+    {
+      "work": "晋书",
+      "part": "卷四十四·郑袤传",
+      "kind": "classic"
+    }
+  ],
+  "familyLinks": [
+    {
+      "collectionId": "xingyang-zhengshi",
+      "kind": "member"
+    }
+  ]
+}

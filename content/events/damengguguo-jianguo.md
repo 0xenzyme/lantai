@@ -18,6 +18,9 @@ polity:
 people:
   - tie-mu-zhen
 result: 铁木真称成吉思皇帝，蒙古汗权建立
+consequences:
+  - tie-mu-zhen-xi-zheng
+  - mengxia-zhanzheng
 aliases:
   - 太祖元年
   - 青吉斯称帝

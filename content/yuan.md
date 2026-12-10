@@ -219,3 +219,10 @@
 | [ta-cha-er](yuan/ta-cha-er.md) | 塔察儿 | 塔察儿 | full |
 | [shan-si](yuan/shan-si.md) | 赡思 | 赡思 | full |
 | [wang-meng-1385](yuan/wang-meng-1385.md) | 王蒙 | 王蒙 | full |
+| [wu-shi-chen-li](yuan/wu-shi-chen-li.md) | 吴氏（陈栎祖母） | 吴氏（陈栎祖母） | brief |
+| [cheng-duanli](yuan/cheng-duanli.md) | 程端礼 | 程端礼 | brief |
+| [quan-yuezhu](yuan/quan-yuezhu.md) | 全岳柱 | 全岳柱 | brief |
+| [hu-fangping](yuan/hu-fangping.md) | 胡方平 | 胡方平 | brief |
+| [zhao-fang-chunqiu](yuan/zhao-fang-chunqiu.md) | 赵汸 | 赵汸 | brief |
+| [zheng-guangzu](yuan/zheng-guangzu.md) | 郑光祖 | 郑光祖 | full |
+| [zhong-sicheng](yuan/zhong-sicheng.md) | 钟嗣成 | 钟嗣成 | brief |

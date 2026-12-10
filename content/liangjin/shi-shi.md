@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - shiliuguo
+categories:
+  - monarch
+primary: monarch
 birthAccuracy: unknown
 death: 349
 deathAccuracy: exact
@@ -16,6 +19,9 @@ sources:
     kind: classic
   - work: 晋书
     part: 载记第七·石世
+    kind: classic
+  - work: 资治通鉴
+    part: 卷98·晋纪二十·石虎立储
     kind: classic
 experiences:
   - id: shi-shi-siwei-liushi-linchao
@@ -47,6 +53,8 @@ experiences:
 ---
 
 石虎之少子，母刘氏，刘曜之女。
+
+石世被立为太子时只有十岁。在石虎看来，年幼恰是他可以立的理由。石虎对群臣说，先前的儿子到了二十岁便想弑父，如今这个孩子十岁，等他长到二十，自己已经老了。石虎先同张举、李农商定，再让公卿联名上书，请立石世。名单上却少了一人：大司农曹莫不愿署名。张豺奉命去问，曹莫叩头答，天下是重器，不能交给幼主，所以不敢签。石虎没有说曹莫不忠，反而承认他是忠臣，只说他不懂自己的心意。储位就这样定了下来，石世之母刘氏也随之被立为后。
 
 石世嗣位后，刘氏临朝，张豺升任丞相。张豺请求以石遵、石鉴为左右丞相以安其心，刘氏准许；但张豺与张举又谋诛李农，张举因与李农交好，将阴谋告知李农。李农带百余骑逃往广宗，数万乞活人家随之保于上白，刘氏命张举等率宿卫精兵围困。鄴中群盗也趁乱大起，互相劫掠。
 

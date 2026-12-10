@@ -43,6 +43,8 @@ events:
   - dayunhe-kaozhuo
   - shibosi-sheli
   - yuan-haiyun-caoliang
+collections:
+  - haishang-yuanhang
 sources:
   - work: 隋书
     part: 卷三·炀帝纪上

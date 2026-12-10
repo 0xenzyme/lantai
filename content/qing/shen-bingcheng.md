@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - qing
+categories:
+  - official
+primary: official
 birthAccuracy: unknown
 deathAccuracy: unknown
 deathNote: 卷200光绪十七年记「沈秉成卸」，仅作活动时点；卷204光绪二十年仍列安徽巡抚并记四月免职，故1891不是卒年。所查卷篇未载确切卒年。raw/清/清史稿/卷200.md:60; 卷204·光绪二十年。

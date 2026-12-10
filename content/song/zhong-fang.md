@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - song
+categories:
+  - hermit
+primary: hermit
 birthAccuracy: unknown
 death: 1015
 deathAccuracy: exact

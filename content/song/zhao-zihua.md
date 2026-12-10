@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - song
+categories:
+  - medicine
+primary: medicine
 birthAccuracy: unknown
 death: 1005
 deathAccuracy: exact

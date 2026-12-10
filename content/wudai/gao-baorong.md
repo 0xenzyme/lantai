@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - shiguo
+categories:
+  - monarch
+primary: monarch
 birth: 920
 birthAccuracy: approx
 birthNote: 《新五代史》卷69与《十国春秋》卷101均记建隆元年（960）卒，年四十一，按虚岁约推为 920 年。

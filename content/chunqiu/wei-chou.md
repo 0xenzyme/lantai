@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - jin-guo
+categories:
+  - qingshi
+primary: qingshi
 birthAccuracy: unknown
-death: -632
-deathAccuracy: approx
-deathNote: 卒年不详，取《春秋左傳正義》僖公二十八年（前632年）魏犨在曹受伤、获释为活动下限，非寿数。宣公十五年传于辅氏之役追叙魏犨病故，不能用该役推定卒年。
+deathAccuracy: unknown
 title: 晋大夫魏武子，曾任晋文公戎右
 sources:
   - work: 春秋左傳正義
@@ -75,6 +76,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
 ---
 
 魏犨又称魏武子，是晋大夫。孔颖达疏称他为受封魏邑的毕万之孙。晋公子重耳逃到狄地时，魏犨与狐偃、赵衰、颠颉、司空季子等同行，是重耳出亡时少数被传文点名的随从之一。《史记》记重耳还国成为晋文公后，命魏犨承袭魏氏封邑，列为大夫，治魏邑。

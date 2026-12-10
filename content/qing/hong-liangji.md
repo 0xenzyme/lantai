@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - qing
+categories:
+  - scholar
+primary: scholar
 birth: 1746
 birthAccuracy: approx
 birthNote: 生年无载于本传。清史稿卷356作乾隆五十五年（1790）成一甲第二名进士，「年已四十有五」；由该年与年岁逆推，生年约 1746，非确数。raw/清/清史稿/卷356.md:18

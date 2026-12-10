@@ -82,6 +82,7 @@ export function collectionTimelineTopic(collection: CollectionDetail): Topic & {
 export const RELATION_TYPE_NAMES: Record<string, string> = {
   mentor: '师承',
   peer: '同辈',
+  contact: '交往',
   rival: '对手',
   kin: '亲属',
   'ruler-subject': '君臣',

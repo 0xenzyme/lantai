@@ -45,6 +45,9 @@
     "taihe-gaizhi",
     "zuyongdiao-zhidu"
   ],
+  "collections": [
+    "gaige-huangdi"
+  ],
   "sources": [
     {
       "work": "魏书",
@@ -125,6 +128,9 @@
         "li-chong"
       ],
       "result": "俸禄制、均田制、三长制相继确立，中古田制与户籍体系定型",
+      "consequences": [
+        "sanchang-juntian"
+      ],
       "aliases": [
         "冯太后改革",
         "均田制",
@@ -221,5 +227,57 @@
       ]
     }
   ],
-  "collectionRecords": []
+  "collectionRecords": [
+    {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "秦始皇",
+            "personId": "ying-zheng"
+          },
+          {
+            "text": "汉武帝",
+            "personId": "liu-che"
+          }
+        ]
+      },
+      "contractVersion": 1,
+      "id": "gaige-huangdi",
+      "name": "改革中的皇帝",
+      "category": "politics",
+      "summary": "同是防止封国坐大，秦始皇不肯再立诸侯王，汉武帝却让更多王子受封。北魏和北宋的两次改制，则可从一户人家领多少田、要不要亲身服役读起。",
+      "featuredOrder": 47,
+      "listType": "curated",
+      "dynasties": [
+        "qin",
+        "western-han",
+        "northern-southern",
+        "song"
+      ],
+      "memberSearchTerms": [
+        "嬴政",
+        "秦王政",
+        "秦始皇",
+        "刘彻",
+        "汉武帝",
+        "孝武皇帝",
+        "世宗",
+        "元宏",
+        "孝文帝元宏",
+        "拓跋宏",
+        "孝文帝",
+        "赵顼",
+        "宋神宗",
+        "赵仲鍼"
+      ],
+      "memberIds": [
+        "ying-zheng",
+        "liu-che",
+        "yuan-hong",
+        "zhao-xu"
+      ],
+      "memberCount": 4,
+      "featuredMembers": []
+    }
+  ]
 }

@@ -35,6 +35,17 @@ works:
       - work: 清史稿
         part: 卷146·艺文二
         kind: classic
+experiences:
+  - id: jiangnan-zhizaoju
+    label: 江南制造总局
+    yearAccuracy: unknown
+    event: jiangnan-zhizaoju
+    note: 枪炮、轮船之局立于上海，洋务之业自此重实
+    sources:
+      - work: 清史稿
+        part: 曾国藩传
+        kind: classic
+    personalActivity: true
 ---
 
 湖南湘乡人，道光十八年中进士，历任检讨、侍读、内阁学士、礼部侍郎，并署理兵部。太常寺卿唐鉴在京讲学时，曾国藩与倭仁、吴廷栋、何桂珍从其治义理之学；他也兼习词章、考据，留心天下人才。这种经学训练与其后治军、行政的经历并存于本传记述中。

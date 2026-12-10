@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - chen
+categories:
+  - vassal
+primary: vassal
 birthAccuracy: unknown
 death: -648
 deathAccuracy: exact

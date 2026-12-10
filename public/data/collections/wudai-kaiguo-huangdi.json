@@ -191,11 +191,11 @@
   ],
   "events": [
     "zhu-wen-dai-tang",
-    "houtang-mie-liang",
+    "houdang-mie-houliang",
     "houjin-jianli",
     "qidan-mie-houjin",
-    "houhan-jianli",
-    "houzhou-jianli"
+    "liu-zhiyuan-jian-han",
+    "guo-wei-jian-zhou"
   ],
   "dynasties": [
     "tang",
@@ -217,7 +217,7 @@
     },
     {
       "label": "923年：李存勖称帝，同年灭梁",
-      "event": "houtang-mie-liang",
+      "event": "houdang-mie-houliang",
       "view": "events"
     },
     {
@@ -227,12 +227,12 @@
     },
     {
       "label": "947年：刘知远太原即位，仍称天福十二年",
-      "event": "houhan-jianli",
+      "event": "liu-zhiyuan-jian-han",
       "view": "events"
     },
     {
       "label": "951年：郭威澶州黄旗加体",
-      "event": "houzhou-jianli",
+      "event": "guo-wei-jian-zhou",
       "view": "events"
     }
   ],
@@ -834,68 +834,194 @@
   ],
   "eventRecords": [
     {
-      "id": "houhan-jianli",
-      "name": "后汉建立",
-      "display": "后汉建立",
+      "id": "guo-wei-jian-zhou",
+      "name": "郭威建周",
+      "display": "郭威建周",
       "kind": "point",
       "type": "political",
       "catalogs": [
         "history"
       ],
-      "importance": 2,
-      "year": 947,
+      "importance": 3,
+      "year": 951,
       "yearAccuracy": "exact",
-      "yearNote": "旧五代史卷99：天福十二年二月\"辛未，帝于太原宫受册，即皇帝位\"；通鉴卷286同（\"辛未，刘知远即皇帝位……乃更称天福十二年\"）；辽史卷4亦记\"辛未，河东节度使北平王刘知远自立为帝，国号汉\"。六月车驾入汴（旧五代史卷100）。仍用后晋天福年号以收中原人心，为政治面要点。",
+      "yearNote": "《资治通鉴》卷290与《旧五代史》卷110均载广顺元年（951）正月丁卯郭威即位。刘承祐遇弑与澶州兵变发生于950年，是建周前情。",
+      "place": "汴州",
       "placeIds": [
-        "taiyuan",
         "kaifeng"
       ],
       "polity": [
-        "wudai",
-        "liao"
+        "hou-zhou"
       ],
       "people": [
-        "liu-zhiyuan",
-        "yelv-deguang"
+        "guo-wei",
+        "chai-rong",
+        "feng-dao"
       ],
-      "result": "刘知远乘契丹北返称帝于晋阳、旋入汴，五代第四朝建立，国号汉、仍称天福十二年。",
+      "result": "郭威在汴州即皇帝位，改国号为周，后汉终结。",
+      "consequences": [
+        "beihan-jianli"
+      ],
       "aliases": [
-        "刘知远称帝",
-        "后汉建国"
+        "wudai-951",
+        "后周建立",
+        "郭威称帝",
+        "黄旗加身",
+        "后周建国"
       ],
       "dynasties": [
         "wudai",
         "liao"
       ],
-      "desc": "947 年二月辛未，刘知远乘契丹北返，在太原宫受册即皇帝位，国号汉，不称晋开运四年而改称天福十二年。六月车驾入汴，五代第四朝建立，仍用天福年号以收中原人心。",
+      "desc": "乾祐三年（950）十一月，汉隐帝刘承祐诛杀杨邠、史弘肇、王章，下密诏杀郭威。李业等又命刘铢杀郭威家人。郭威从邺都举兵南下，后汉军在刘子陂战败，刘承祐在汴州城外遇弑。郭威入汴后请李太后迎刘赟即位。十二月，郭威在澶州被将士披以黄旗、拥戴南返；刘赟未及即位便被废，郭威受命监国。951 年正月丁卯，李太后授监国符宝，郭威在汴州即皇帝位，国号周，改元广顺。",
       "sources": [
         {
-          "work": "旧五代史",
-          "part": "卷99",
+          "work": "资治通鉴",
+          "part": "卷289·后汉纪四·乾祐三年",
           "kind": "classic"
         },
         {
           "work": "资治通鉴",
-          "part": "卷286",
+          "part": "卷290·后周纪一·广顺元年",
+          "kind": "classic"
+        },
+        {
+          "work": "旧五代史",
+          "part": "卷110·周书一·太祖纪一",
           "kind": "classic"
         }
       ],
       "proseLinks": {
         "desc": [
           {
-            "text": "刘知远",
-            "personId": "liu-zhiyuan"
+            "text": "郭威",
+            "personId": "guo-wei"
           }
         ],
         "result": [
           {
-            "text": "刘知远",
-            "personId": "liu-zhiyuan"
+            "text": "郭威",
+            "personId": "guo-wei"
+          }
+        ]
+      }
+    },
+    {
+      "id": "houdang-mie-houliang",
+      "name": "后唐灭后梁",
+      "display": "后唐灭后梁",
+      "kind": "point",
+      "type": "military",
+      "catalogs": [
+        "military",
+        "history"
+      ],
+      "scale": "campaign",
+      "importance": 3,
+      "year": 923,
+      "yearAccuracy": "exact",
+      "yearNote": "袭取郓州：资治通鉴卷272、旧五代史卷29同系同光元年闰四月壬寅—癸卯（923）。灭梁：旧五代史卷30系十月辛未朔、壬申大军自杨刘济河、癸酉至郓州、甲戌破中都擒王彦章；通鉴卷272载戊寅（初八）梁末帝朱友贞自尽、己卯（初九）旦李嗣源入大梁、庄宗入梁门。全役在同光元年（923）之内，campaign 不设 endYear。",
+      "place": "郓州—汴州",
+      "placeNow": "山东东平—河南开封",
+      "placeIds": [
+        "kaifeng"
+      ],
+      "belligerents": [
+        "hou-liang",
+        "hou-tang"
+      ],
+      "commanders": [
+        {
+          "id": "li-cunxu",
+          "side": "hou-tang"
+        },
+        {
+          "id": "li-siyuan",
+          "side": "hou-tang"
+        }
+      ],
+      "people": [
+        "zhu-zhen"
+      ],
+      "result": "闰四月李嗣源袭取郓州楔入梁腹地；十月唐军自郓州兼程直趋大梁，中都破王彦章，戊寅夜梁末帝朱友贞自尽，己卯李嗣源先入汴，后梁亡；李存勖旋定都洛阳。",
+      "parent": "liangjin-zhanzheng",
+      "causes": [
+        "weibo-zhibian"
+      ],
+      "aliases": [
+        "汴州之战",
+        "同光灭梁",
+        "郓州-汴州之役",
+        "wudai-923",
+        "李存勖灭梁"
+      ],
+      "dynasties": [
+        "wudai",
+        "liao"
+      ],
+      "desc": "同光元年（923）四月己巳，晋王李存勖在魏州即皇帝位，国号大唐，改元同光。闰四月壬寅，李嗣源率精兵袭取郓州，楔入梁腹地；十月唐军自杨刘济河，甲戌破中都擒王彦章，兼程直趋大梁，戊寅夜梁末帝朱友贞自尽，己卯旦李嗣源先入汴州，后梁灭亡。庄宗旋定都洛阳。这是五代第一次政权更替，黄河流域主导权自此归于后唐。",
+      "sources": [
+        {
+          "work": "资治通鉴",
+          "part": "卷二七二 后唐纪一 同光元年",
+          "note": "四月己巳帝即皇帝位于魏州，国号大唐；十月壬申帝以大军自杨刘济河，己卯旦李嗣源军至大梁攻封丘门，王瓒开门出降",
+          "kind": "classic"
+        },
+        {
+          "work": "旧五代史",
+          "part": "卷二九 唐书·庄宗纪三 同光元年",
+          "note": "闰月壬寅命嗣源率步骑五千箝枚自河趋郓，是夜阴雨至城下，郓人不觉，乘城而入，郓州平",
+          "kind": "classic"
+        },
+        {
+          "work": "旧五代史",
+          "part": "卷三十 唐书·庄宗纪四 同光元年",
+          "note": "十月辛未朔壬申帝御大军自杨刘济河，癸酉至郓州，甲戌攻中都（时王彦章守中都）",
+          "kind": "classic"
+        },
+        {
+          "work": "新五代史",
+          "part": "唐本纪",
+          "kind": "classic"
+        }
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "李存勖",
+            "personId": "li-cunxu"
           },
           {
-            "text": "晋阳",
+            "text": "李嗣源",
+            "personId": "li-siyuan"
+          },
+          {
+            "text": "朱友贞",
+            "personId": "zhu-zhen"
+          },
+          {
+            "text": "洛阳",
             "kind": "place",
-            "id": "taiyuan"
+            "id": "luoyang"
+          }
+        ],
+        "result": [
+          {
+            "text": "李嗣源",
+            "personId": "li-siyuan"
+          },
+          {
+            "text": "朱友贞",
+            "personId": "zhu-zhen"
+          },
+          {
+            "text": "李存勖",
+            "personId": "li-cunxu"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
           }
         ]
       }
@@ -976,152 +1102,74 @@
       }
     },
     {
-      "id": "houtang-mie-liang",
-      "name": "后唐灭梁",
-      "display": "后唐灭梁",
-      "kind": "point",
-      "type": "military",
-      "catalogs": [
-        "military",
-        "history"
-      ],
-      "scale": "campaign",
-      "importance": 3,
-      "year": 923,
-      "yearAccuracy": "exact",
-      "yearNote": "通鉴系同光元年四月存勖即皇帝位于魏州，十月袭汴州，朱友贞死；公历并在923。同年事，不写 endYear。",
-      "place": "汴州",
-      "placeNow": "今河南开封",
-      "placeIds": [
-        "kaifeng"
-      ],
-      "belligerents": [
-        "hou-tang",
-        "hou-liang"
-      ],
-      "commanders": [
-        {
-          "id": "li-cunxu",
-          "side": "hou-tang"
-        }
-      ],
-      "people": [
-        "zhu-zhen"
-      ],
-      "result": "汴州陷，朱友贞死，后梁亡；李存勖定汴，国号唐，改元同光。",
-      "parent": "liangjin-zhanzheng",
-      "aliases": [
-        "wudai-923",
-        "李存勖灭梁"
-      ],
-      "dynasties": [
-        "wudai",
-        "liao"
-      ],
-      "desc": "同光元年四月，李存勖即皇帝位于魏州，国号唐。梁以段凝悉锐阵于河上，汴州空虚；存勖用李嗣源策，轻骑倍道袭汴。十月，汴城开，朱友贞使皇甫麟杀己，后梁亡。存勖入汴，河东之业至此极。沙陀李氏自晋而唐，据中原之号，五代第一朝易主。",
-      "sources": [
-        {
-          "work": "资治通鉴",
-          "part": "后唐纪·同光元年",
-          "kind": "classic"
-        },
-        {
-          "work": "旧五代史",
-          "part": "庄宗本纪",
-          "kind": "classic"
-        },
-        {
-          "work": "新五代史",
-          "part": "唐本纪",
-          "kind": "classic"
-        }
-      ],
-      "proseLinks": {
-        "desc": [
-          {
-            "text": "李存勖",
-            "personId": "li-cunxu"
-          },
-          {
-            "text": "朱友贞",
-            "personId": "zhu-zhen"
-          }
-        ],
-        "result": [
-          {
-            "text": "朱友贞",
-            "personId": "zhu-zhen"
-          },
-          {
-            "text": "李存勖",
-            "personId": "li-cunxu"
-          }
-        ]
-      }
-    },
-    {
-      "id": "houzhou-jianli",
-      "name": "后周建立",
-      "display": "后周建立",
+      "id": "liu-zhiyuan-jian-han",
+      "name": "刘知远建汉",
+      "display": "刘知远建汉",
       "kind": "point",
       "type": "political",
       "catalogs": [
         "history"
       ],
       "importance": 3,
-      "year": 951,
+      "year": 947,
       "yearAccuracy": "exact",
-      "yearNote": "《资治通鉴》卷290与《旧五代史》卷110均载广顺元年（951）正月丁卯郭威即位。刘承祐遇弑与澶州兵变发生于950年，是建周前情。",
+      "yearNote": "通鉴系天福十二年二月知远即皇帝位于太原，六月入汴，改元乾祐；公历并在947。",
+      "place": "太原",
       "placeIds": [
+        "taiyuan",
         "kaifeng"
       ],
       "polity": [
-        "wudai"
+        "hou-han",
+        "liao"
       ],
       "people": [
-        "guo-wei",
-        "chai-rong",
-        "feng-dao"
+        "liu-zhiyuan",
+        "liu-chengyou",
+        "yelv-deguang"
       ],
-      "result": "郭威代汉建周；即位后免收斗余、称耗，并改易后汉部分严刑。",
+      "result": "刘知远即位于太原，寻入汴，国号汉；五代第四朝立。",
+      "causes": [
+        "qidan-mie-houjin"
+      ],
       "aliases": [
-        "郭威称帝",
-        "黄旗加身",
-        "后周建国"
+        "后汉建立",
+        "刘知远称帝",
+        "后汉建国"
       ],
       "dynasties": [
         "wudai",
         "liao"
       ],
-      "desc": "950 年十一月，汉隐帝刘承祐诛杨邠、史弘肇、王章，密诏杀郭威。郭威以诛除君侧近臣为名从邺都起兵南下，刘承祐兵败遇弑。十二月，郭威渡河到澶州；癸丑早晨，将士裂黄旗披在郭威身上，拥他南返。951 年正月丁卯，李太后授监国符宝，郭威即皇帝位，国号周，改元广顺。他即位后禁止仓库收取斗余、称耗，并改易后汉部分严刑。",
+      "desc": "契丹入汴，河东节度使刘知远奉表称臣，阳为恭顺，阴养威重。德光北还，知远二月即皇帝位于太原，不复称契丹之号，用晋天福之朔。六月入汴，诛许王李从益，改元乾祐，国号汉。汉承晋之后，据有中原；知远不期年而殂，隐帝冲幼，大臣坐戮，汉祚四年而移于周。",
       "sources": [
         {
           "work": "资治通鉴",
-          "part": "卷289·后汉纪四·乾祐三年",
-          "kind": "classic"
-        },
-        {
-          "work": "资治通鉴",
-          "part": "卷290·后周纪一·广顺元年",
+          "part": "后汉纪·天福十二年",
           "kind": "classic"
         },
         {
           "work": "旧五代史",
-          "part": "卷110·周书一·太祖纪一",
+          "part": "汉高祖本纪",
+          "kind": "classic"
+        },
+        {
+          "work": "辽史",
+          "part": "卷4",
           "kind": "classic"
         }
       ],
       "proseLinks": {
         "desc": [
           {
-            "text": "郭威",
-            "personId": "guo-wei"
+            "text": "刘知远",
+            "personId": "liu-zhiyuan"
           }
         ],
         "result": [
           {
-            "text": "郭威",
-            "personId": "guo-wei"
+            "text": "刘知远",
+            "personId": "liu-zhiyuan"
           }
         ]
       }
@@ -1252,6 +1300,9 @@
       "causes": [
         "baima-yi-zhi-huo",
         "huangchao-zhi-luan"
+      ],
+      "consequences": [
+        "liangjin-zhanzheng"
       ],
       "aliases": [
         "唐亡",

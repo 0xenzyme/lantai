@@ -9,9 +9,7 @@ polity:
 categories:
   - general
 birthAccuracy: unknown
-death: -270
-deathAccuracy: approx
-deathNote: 《资治通鉴》卷五于周赧王四十五年（前270）记赵奢破秦军阏与、封马服君；此为本人活动锚，不是卒年。《史记》仅说长平之战时赵奢已死。
+deathAccuracy: unknown
 title: 赵将，破秦军阏与，封马服君
 aliases:
   - 马服君
@@ -57,6 +55,7 @@ experiences:
       - work: 资治通鉴
         part: 卷005
         kind: classic
+    personalActivity: true
   - id: zhao-she-mafu
     label: 受封马服君
     year: -270
@@ -66,6 +65,7 @@ experiences:
       - work: 资治通鉴
         part: 卷005
         kind: classic
+    personalActivity: true
 ---
 
 赵奢出身不明，早年为赵国田部吏，掌管收取租税。平原君家不肯出租，赵奢以法治之，杀了平原君家九名用事者。平原君大怒，将要杀他；赵奢进言："君于赵为贵公子，今纵君家而不奉公则法削，法削则国弱，国弱则诸侯加兵，诸侯加兵是无赵也，君安得有此富乎？"又说贵族奉公守法方能上下平、国家强。平原君认为他是贤才，把他推荐给赵王。赵王让他治理国赋，《史记》称"国赋大平，民富而府库实"。《资治通鉴》把此事系于周赧王四十四年，即前271年。《赵世家》另有一条纪年更早的记载：赵惠文王十九年，赵奢率兵攻齐麦丘，取之；此事《通鉴》未载。

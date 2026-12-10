@@ -10,9 +10,7 @@ categories:
   - astronomy
 primary: astronomy
 birthAccuracy: unknown
-death: 1051
-deathAccuracy: approx
-deathNote: 1051 为皇祐中期活动锚点：皇祐中同造《司辰星漏历》（raw/宋/宋史/卷462.md:30），非确卒年、非寿数。本传「卒，无子」不系卒年，其后又与周琮同管勾司天监，卒年原典不载。旧值 1023 系天圣元年八月崇天历成年（raw/宋/宋史/卷071.md:94）误系为卒年，改从最后可系活动年取皇祐中期约值。
+deathAccuracy: unknown
 title: 北宋造崇天历的历官
 tags:
   - 宋
@@ -85,6 +83,7 @@ experiences:
       - work: 宋史
         part: 卷七十五·志第28·律历八
         kind: classic
+    personalActivity: true
 ---
 
 楚衍，开封阼城人。少年时已「通四声字母」，同里柳曜师事之，里中人遂以「先生」目之。他长于算学，于《九章》、《缉古》、《缀术》、《海岛》诸算经「尤得其妙」，又明相法及《聿斯经》，善推步、阴阳、星历之数，「间语休咎无不中」。

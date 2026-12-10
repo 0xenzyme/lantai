@@ -23,6 +23,8 @@ people:
   - jin-mi-di
   - shangguan-jie
 result: 霍光受遗诏辅少主，昭帝八岁即位，大司马大将军辅政体制确立
+causes:
+  - wugu-zhihuo
 consequences:
   - yantie-huiyi
   - huoguang-fei-changyiwang

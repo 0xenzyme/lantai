@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - qing
+categories:
+  - painting
+primary: painting
 birth: 1637
 birthAccuracy: approx
 birthNote: 清史稿卷504载恽格康熙二十九年卒、年五十四；按虚岁倒推约生于崇祯十年（1637），原典不载生年，故标approx。raw/清/清史稿/卷504.md:84

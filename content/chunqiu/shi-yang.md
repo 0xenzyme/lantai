@@ -10,9 +10,7 @@ categories:
   - minister
 primary: minister
 birthAccuracy: unknown
-death: -502
-deathAccuracy: approx
-deathNote: 生卒不详；前502年为鲁定公八年士鞅论宋使乐祁及随晋师救鲁的活动约位，非卒年。《春秋左传正义》卷55载其行动。
+deathAccuracy: unknown
 title: 执晋政、处置鲁宋事务的范献子
 sources:
   - work: 春秋左傳正義
@@ -76,6 +74,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷55
         kind: classic
+    personalActivity: true
 ---
 
 士鞅是晋国范氏大夫，称范献子，为范宣子之子。《左传》所记栾盈之乱中，他奉命迎魏舒，借同车之机迫魏舒转向晋君，使魏氏不随栾氏。《史记·晋世家》另从晋平公的角度记载范献子阻止平公自杀，并率其徒击退栾盈。两书着眼不同，但都把他写作平定这场内乱的重要人物。迎魏舒时，士鞅先点明其父与诸大夫在君侧，再请同车相随；他的处置既利用了当下阵势，也促成魏舒改从晋君。

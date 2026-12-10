@@ -24,6 +24,17 @@ sources:
   - work: 晋书
     part: 明帝纪
     kind: classic
+experiences:
+  - id: wangdun-zhiluan
+    label: 王敦之乱
+    yearAccuracy: unknown
+    event: wangdun-zhiluan
+    note: 王敦两度犯阙，明帝太宁二年讨平，敦党悉平；皇权与门阀方镇以武力再平衡
+    sources:
+      - work: 晋书
+        part: 明帝纪
+        kind: classic
+    personalActivity: true
 ---
 
 司马绍字道畿，是晋元帝司马睿的长子，幼时聪慧，深受父亲宠爱。《晋书》记载，他年幼时曾坐在元帝膝前，遇长安使者来，元帝问太阳与长安谁远；绍先说长安近，翌日又回答太阳近，因为抬头能见太阳，却看不到长安。元帝因此更加看重他。绍在建兴初任东中郎将，镇守广陵；元帝称晋王后立他为晋王太子，登帝位后又立为皇太子。绍孝顺、善待贤士，也有文武才略、喜好文章，王导、温峤、桓彝、阮放等名臣都亲近他。

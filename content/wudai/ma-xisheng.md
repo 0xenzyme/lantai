@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - shiguo
+categories:
+  - monarch
+primary: monarch
 birth: 899
 birthAccuracy: approx
 birthNote: 《新五代史》卷66、《十国春秋》卷068均记马希声与马希范同日出生；希范卒于开运四年（947），年四十九，按虚岁约推二人生于 899 年。

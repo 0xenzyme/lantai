@@ -16,6 +16,7 @@ import type {
 } from '../src/types';
 import type {
   CandidateFile,
+  CrossTopicKin,
   CategoryFile,
   DynastyTerm,
   PipelineData,
@@ -274,6 +275,9 @@ export function loadPipeline(
     draftPaths,
     draftPathPaths,
     topics,
+    crossTopicKin: existsSync(join(root, 'registry', 'cross-topic-kin.json'))
+      ? readJson<CrossTopicKin[]>(join(root, 'registry', 'cross-topic-kin.json'))
+      : [],
     candidates,
   };
 }

@@ -6,6 +6,9 @@ profile: full
 gender: female
 polity:
   - qing
+categories:
+  - consort
+primary: consort
 birth: 1641
 birthAccuracy: approx
 birthNote: 清史稿卷214载康熙五十六年（1717）十一月太后崩，「年七十七」；由卒年与年岁逆推，生年约 1641，非确数。raw/清/清史稿/卷214.md:179

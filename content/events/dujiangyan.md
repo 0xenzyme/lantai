@@ -13,6 +13,9 @@ placeIds:
   - chengdu
 polity:
   - qin
+people:
+  - li-bing
+  - ying-ji
 aliases:
   - 离碓
   - 穿二江

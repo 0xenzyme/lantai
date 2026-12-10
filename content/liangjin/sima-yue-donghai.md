@@ -22,6 +22,17 @@ sources:
   - work: 晋书
     part: 东海王越传
     kind: classic
+experiences:
+  - id: yongjia-zhiluan
+    label: 永嘉之乱
+    yearAccuracy: unknown
+    event: yongjia-zhiluan
+    note: 洛阳陷落焚掠，晋怀帝被俘送平阳，中原腹地崩溃，西晋朝廷名存实亡，衣冠南渡由此而起
+    sources:
+      - work: 晋书
+        part: 东海王越传
+        kind: classic
+    personalActivity: true
 ---
 
 司马越字元超，是高密王司马泰次子。少年已有声誉，为人谦虚，保持布衣之操，受到朝廷内外敬重。早年以世子任骑都尉，曾侍讲东宫，后来历任散骑侍郎、左卫将军、侍中、司空等职；讨伐杨骏有功，封侯后进封东海王。成都王颖攻长沙王乂时，宫中将领夜里擒获乂，逼越主持免去乂官职；事后越称病让位，仍被留任尚书令。

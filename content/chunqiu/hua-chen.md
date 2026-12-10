@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - song-guo
+categories:
+  - qingshi
+primary: qingshi
 birthAccuracy: unknown
-death: -556
-deathAccuracy: approx
-deathNote: 生卒不详；以前556年出奔陈为末见可系年活动，非寿数。
+deathAccuracy: unknown
 title: 宋卿，乱宗室出奔陈
 sources:
   - work: 春秋左傳正義
@@ -28,6 +29,7 @@ experiences:
       - work: 春秋左傳正義
         part: 襄公十七年
         kind: classic
+    personalActivity: true
   - id: huachen-bencheng
     label: 出奔陈国
     year: -556
@@ -37,6 +39,7 @@ experiences:
       - work: 春秋左傳正義
         part: 襄公十七年
         kind: classic
+    personalActivity: true
 ---
 
 《左传》记华臣的家世时，称他为华阅之弟，并说皋比是华阅之子；据此，华臣是皋比的叔父。襄公九年春宋灾时，传文记华臣受命“具正徒”，杜注称他是华元之子、任司徒。这条记载早于襄公十七年华臣奔陈，不能证明他出奔后曾归宋或继续任官。关于他的出身和仕履，现存记事分散，不能补成连续经历。

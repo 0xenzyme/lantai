@@ -80,7 +80,7 @@ experiences:
         kind: classic
   - id: zhou-zhong-shu
     label: 后周任太师、中书令
-    event: houzhou-jianli
+    event: guo-wei-jian-zhou
     yearAccuracy: unknown
     note: 迎立刘赟一事中途遇变，郭威建周后仍重用冯道。
     sources:

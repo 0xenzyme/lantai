@@ -1,0 +1,686 @@
+{
+  "proseLinks": {
+    "body": [
+      {
+        "text": "王允",
+        "personId": "wang-yun"
+      },
+      {
+        "text": "王凌",
+        "personId": "wang-ling"
+      },
+      {
+        "text": "王浑",
+        "personId": "wang-hun"
+      },
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      }
+    ],
+    "summary": [
+      {
+        "text": "王允",
+        "personId": "wang-yun"
+      },
+      {
+        "text": "王凌",
+        "personId": "wang-ling"
+      },
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      }
+    ],
+    "listBasis": [
+      {
+        "text": "王允",
+        "personId": "wang-yun"
+      }
+    ],
+    "member:wang-yun": [
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      }
+    ],
+    "member:wang-ling": [
+      {
+        "text": "王允",
+        "personId": "wang-yun"
+      }
+    ]
+  },
+  "id": "taiyuan-wangshi",
+  "status": "published",
+  "name": "太原王氏",
+  "category": "era",
+  "listType": "curated",
+  "listBasis": "依《后汉书》《三国志》《晋书》所记籍贯与亲属，分列祁县的王允叔侄与晋阳的王昶父子；两家之间还留有一段同郡交游的记载。",
+  "summary": "长安城破，王允不肯随吕布离去，年少的侄子王凌却翻城逃回太原。后来王凌与晋阳人王昶齐名，王昶年纪小，待他如兄。",
+  "tags": [
+    "世家大族"
+  ],
+  "featuredOrder": 81,
+  "memberGroups": [
+    {
+      "id": "qi-wangshi",
+      "name": "祁县王氏",
+      "basis": "《后汉书》记王允为太原祁人；《三国志》也以太原祁人记王凌，明言司徒王允是他的叔父。",
+      "sources": [
+        {
+          "work": "后汉书",
+          "part": "卷六十六·王允列传",
+          "kind": "classic"
+        },
+        {
+          "work": "三国志",
+          "part": "卷二十八·魏书·王凌传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "jinyang-wangshi",
+      "name": "晋阳王氏",
+      "basis": "《三国志》记王昶为太原晋阳人，录其家诫之前列出儿子王浑的名与字。《晋书》王浑本传也明记其父为王昶。",
+      "sources": [
+        {
+          "work": "三国志",
+          "part": "卷二十七·魏书·王昶传",
+          "kind": "classic"
+        },
+        {
+          "work": "晋书",
+          "part": "卷四十二·王浑传",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
+  "members": [
+    {
+      "id": "wang-yun",
+      "order": 1,
+      "groupId": "qi-wangshi",
+      "role": "与吕布合谋诛董卓，长安失守后留在献帝身边"
+    },
+    {
+      "id": "wang-ling",
+      "order": 2,
+      "groupId": "qi-wangshi",
+      "role": "王允之侄，随兄逃回乡里；仕魏后曾谋立楚王曹彪"
+    },
+    {
+      "id": "wang-chang",
+      "order": 3,
+      "groupId": "jinyang-wangshi",
+      "role": "为子侄取名、取字，又写家书解释自己为何看重谦逊笃实"
+    },
+    {
+      "id": "wang-hun",
+      "order": 4,
+      "groupId": "jinyang-wangshi",
+      "role": "王昶之子，晋伐吴时遣军击破吴丞相张悌"
+    }
+  ],
+  "relations": [
+    {
+      "source": "wang-chang",
+      "target": "wang-ling",
+      "type": "peer"
+    },
+    {
+      "source": "wang-yun",
+      "target": "wang-ling",
+      "type": "kin"
+    },
+    {
+      "source": "wang-chang",
+      "target": "wang-hun",
+      "type": "kin"
+    }
+  ],
+  "events": [
+    "dong-zhuo-luan-zheng",
+    "jin-mie-wu-zhizhan"
+  ],
+  "dynasties": [
+    "eastern-han",
+    "three-kingdoms",
+    "western-jin"
+  ],
+  "views": [
+    "overview",
+    "members",
+    "timeline",
+    "relations",
+    "events",
+    "works"
+  ],
+  "defaultView": "overview",
+  "sources": [
+    {
+      "work": "后汉书",
+      "part": "卷六十六·王允列传",
+      "kind": "classic"
+    },
+    {
+      "work": "三国志",
+      "part": "卷二十七·魏书·王昶传；卷二十八·魏书·王凌传",
+      "kind": "classic"
+    },
+    {
+      "work": "晋书",
+      "part": "卷四十二·王浑传",
+      "kind": "classic"
+    }
+  ],
+  "body": "李傕、郭汜攻入长安，吕布在青琐门外停马，问王允要不要一道走。王允想到天子年幼，无人可倚，决定留下；他的两个侄子王晨、王凌越城得脱，回到太原祁县。多年后王凌做了魏将，又因皇位归属作了一次选择：他打算迎立楚王曹彪，自己的儿子却劝他不要带头行废立之事。\n\n王凌在太原还有一位同郡友人。晋阳的王昶比他年轻，《三国志》说王昶「兄事之」，说的是待他如兄的礼数。至于王昶如何教自家的晚辈，他亲自写信说明：给侄子王默取字处静，给儿子王浑取字玄冲，都是盼他们懂得谦让。后来王浑参与晋灭吴，麾下击破了张悌；先入石头城、受孙皓投降的却是王濬。王浑自以为功在前，为受降一事同王濬争了起来。",
+  "contractVersion": 1,
+  "people": [
+    {
+      "id": "wang-yun",
+      "name": "王允",
+      "display": "王允",
+      "birth": 137,
+      "birthAccuracy": "approx",
+      "death": 192,
+      "deathAccuracy": "exact",
+      "birthNote": "后汉书本传载初平三年（192）被害「允时年五十六」，据此逆推生年约当 137；本传又载年十九为郡吏讨小黄门赵津，资治通鉴卷55系其事于延熹九年（166），逆推生年则约当 148，与本传享年相矛盾。生年两处推算不合，取享年逆推之数，标 approx。",
+      "deathNote": "李傕、郭汜攻围长安，城陷后傕收允与宋翼、王宏并杀之，本传称「允时年五十六」；资治通鉴卷60系于初平三年六月甲子。卒年作 192，标 exact。",
+      "title": "司徒，谋诛董卓，录尚书事",
+      "bio": "王允字子师，太原祁人，世代仕于州郡，为一郡冠盖。他少好大节，有志于立功，常习诵经传，朝夕试驰射；同郡郭林宗见而奇之，说「王生一日千里，王佐才也」，遂与他定交。年十九为郡吏，小黄门赵津贪横放恣，为一县巨患，允讨捕杀之；津兄弟谄事宦官，因缘谮诉，桓帝震怒，太守刘瓚下狱死，允送丧还平原，终毕三年方归。后太守王球召少无名行的路佛补吏，允犯颜固争，球怒收允欲杀之，刺史邓盛闻而驰传辟为别驾从事，允由是知名。三公并辟，以司徒高第为侍御史。\n\n中平元年黄巾起，允特选拜豫州刺史，辟荀爽、孔融等为从事，上除禁党；讨击黄巾别帅大破之，与皇甫嵩、朱儁等受降数十万。他于贼中得张让宾客与黄巾交通的书疏，具发其奸，灵帝责怒张让而竟不能罪之，让怀怨以事中允，明年遂传下狱。司徒杨赐遣客劝他自裁，允厉声说「吾为人臣，获罪于君，当伏大辟以谢天下，岂有乳药求死乎」，投杯而起，出就槛车；大将军何进、太尉袁隗、司徒杨赐共上疏论救，得以减死论。是冬大赦而允独不在宥，至明年乃得解释，惧不免，变易名姓，转侧河内、陈留间。及灵帝崩，乃奔丧京师；何进谋诛宦官，召允与谋事，请为从事中郎，转河南尹。献帝即位，拜太仆，再迁守尚书令。\n\n初平元年，允代杨彪为司徒，守尚书令如故。董卓迁都关中，他悉收敛兰台、石室图书秘纬要者以从，既至长安分别条上，又集汉朝旧事所当施用者一皆奏之，经籍具存，允有力焉。时董卓尚留洛阳，朝政大小悉委于允，通鉴称其「外相弥缝，内谋王室」，天子及朝中皆倚之。允见卓祸毒方深，篡逆已兆，密与司隶校尉黄琬、尚书郑公业等谋共诛之，又上杨瓒行左将军事、士孙瑞为南阳太守，将兵出武关道，以讨袁术为名。初平三年春连雨六十余日，允与士孙瑞、杨瓒登台请霁，复结前谋，遂潜结卓将吕布使为内应；四月帝疾新愈，大会未央殿，吕布刺杀董卓。献帝纪载司徒王允录尚书事，总朝政。\n\n卓既歼灭，允自谓无复患难，每乏温润之色，杖正持重，不循权宜之计，群下不甚附之。他初议赦卓部曲而复自疑，吕布数劝不从；蔡邕在允坐闻卓死而叹，允即收付廷尉，邕遂死狱中。凉州人讹言当悉被诛，转相恐动，卓部曲将李傕、郭汜遂合谋为乱，攻围长安。城陷，吕布招允同去，允答「若蒙社稷之灵，上安国家，吾之愿也；如其不获，则奉身以死之。朝廷幼少，恃我而已，临难苟免，吾不忍也」，不肯去；李傕先征左冯翊宋翼、右扶风王宏入朝，乃收允及翼、宏并杀之，允时年五十六，宗族十余人皆见诛害。天子感恸，莫敢收尸，故吏平陵令赵戬弃官营丧。后迁都于许，帝思允忠节，改殡吊祭送还本郡，封其孙黑为安乐亭侯。范晔论其「推董卓而引其权，伺其间而敝其罪」，知者本于忠义之诚；赞曰「子师图难，晦心倾节。功全元丑，身残余孽」。",
+      "tags": [
+        "东汉"
+      ],
+      "categories": [
+        "chancellor",
+        "scholar-official",
+        "falling"
+      ],
+      "primary": "chancellor",
+      "polity": [
+        "han"
+      ],
+      "gender": "male",
+      "activePlaces": [
+        "changan"
+      ],
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "郭林宗",
+          "personId": "guo-tai"
+        },
+        {
+          "text": "张让",
+          "personId": "zhang-rang"
+        },
+        {
+          "text": "杨赐",
+          "personId": "yang-ci"
+        },
+        {
+          "text": "何进",
+          "personId": "he-jin"
+        },
+        {
+          "text": "杨彪",
+          "personId": "yang-biao-donghan"
+        },
+        {
+          "text": "董卓",
+          "personId": "dong-zhuo"
+        },
+        {
+          "text": "吕布",
+          "personId": "lv-bu"
+        },
+        {
+          "text": "蔡邕",
+          "personId": "cai-yong"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          }
+        ]
+      },
+      "aliases": [
+        "王允",
+        "王子师"
+      ]
+    },
+    {
+      "id": "wang-ling",
+      "name": "王凌",
+      "display": "王凌",
+      "birthAccuracy": "unknown",
+      "death": 251,
+      "deathAccuracy": "exact",
+      "deathNote": "淮南兵败，凌至项，饮药死，承嘉平三年叙事系年。",
+      "title": "魏太尉，淮南一叛主谋",
+      "bio": "王凌字彦云，太原祁人，为司徒王允之侄。允诛董卓遇害，凌与兄晨逾城得脱，亡命乡里；举孝廉历任，太祖辟为丞相掾属。文帝时与张辽等至广陵讨权，临江逆击吕范等船队有功，封宜城亭侯；后又从曹休征吴，于夹石力战决围使休得免难。正始初任征东将军、假节都督扬州诸军，继而迁司空；司马懿诛曹爽后，又进太尉、假节钺。徙扬、豫刺史，旌先贤、搜逸士，与司马朗、贾逵友善，所在得军民欢心。\n\n正始二年全琮数万众寇芍陂，凌率诸军逆讨，力战连日贼退，进封南乡侯，迁车骑将军、仪同三司，后督扬州为征东将军。嘉平元年司马懿诛曹爽，进凌为太尉假节钺；凌外甥令狐愚为兖州刺史，舅甥并典淮南重兵。二人密谋以齐王不堪辅政、楚王彪长而有才，欲迎立彪都许昌。\n\n嘉平三年事泄，司马宣王潜军東讨，凌自知势穷乘船迎降，至丘头面缚；奉命还印绶后被步騎送还，至项饮药而死。相连者夷三族，王凌死后朝廷发凌、愚冢，剖棺并在近市暴尸三日；楚王彪亦赐死。王凌节烈而志大有违时，为淮南三叛之始。\n\n裴注引《汉晋春秋》记凌曾把迎立楚王的打算告诉儿子王广，王广劝他“废立大事，勿为祸先”，凌没有听从。另据裴注引《魏略》，凌在丘头获赦后仍乘小船趋见司马懿，责问何不以书信相召；司马懿答称宁可负旧交，不负国家。凌又索棺钉察其意，获给后被送往项地，夜间与属吏诀别。父子劝阻与丘头会面分属不同注书，陈寿本传仅记凌至项饮药而死。",
+      "tags": [
+        "三国",
+        "曹魏"
+      ],
+      "categories": [
+        "official",
+        "rebel"
+      ],
+      "primary": "official",
+      "polity": [
+        "wei"
+      ],
+      "gender": "male",
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "王允",
+          "personId": "wang-yun"
+        },
+        {
+          "text": "司马懿",
+          "personId": "sima-yi"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "淮南三叛",
+            "kind": "event",
+            "id": "huainan-sanpan"
+          }
+        ]
+      },
+      "aliases": [
+        "王凌",
+        "王彦云"
+      ]
+    },
+    {
+      "id": "wang-chang",
+      "name": "王昶",
+      "display": "王昶",
+      "birthAccuracy": "unknown",
+      "death": 259,
+      "deathAccuracy": "exact",
+      "deathNote": "本传明书甘露四年（259年）薨，谥穆侯。《高贵乡公纪》夏六月司空王昶薨，不书日。",
+      "title": "魏司空、征南大将，著治论",
+      "bio": "太原晋阳人，字文舒。少与同郡王凌俱知名；凌年长，他兄事之。文帝在东宫，他为太子文学，迁中庶子。文帝践阼，徙散骑侍郎，为洛阳典农；时都畿树木成林，他斫开荒莱，劝垦特多。迁兖州刺史。明帝即位，加扬烈将军，赐爵关内侯。他在外任而心系朝廷，以为魏承秦汉之弊，法制苛碎，不改国典以准先王之风而望治化复兴不可得，乃著《治论》二十余篇，又著兵书十余篇言奇正之用，青龙中奏上。他为兄子与子取名皆依谦实，遂作《家诫》长训，戒子弟名利、毁誉与同流，并以马援、孔子诸语为方。\n\n青龙四年，诏举有才智文章、谋虑渊深而能雍修公忠者；太尉司马宣王以他应选。正始中转徐州，封武观亭侯，迁征南将军，假节都督荆、豫诸军事。他认为国有常众而战无常胜，屯宛去襄阳三百余里，兵散船远，表徙治新野，习水军于二州，广农垦殖，仓谷盈积。嘉平初，太傅司马宣王诛曹爽后博问大臣得失，他陈治略五事，诏书褒赞，并使撰百官考课事。他就选黜陟之体而谈考课原理，大指如此。\n\n嘉平二年，他奏言孙权流放良臣、适庶分争，可乘衅；又谓白帝夷陵间数郡在北，可袭取。乃遣新城太守州泰袭巫、秭归、房陵，刺史王基诣夷陵，他自诣江陵；两岸引竹絙为桥渡水击吴，施绩遁入城，追斩数百级。他欲致敌于平地合战，设伏以待，绩果真追军，与战克之，斩其将钟离茂、许旻，收铠甲珍宝而还。于是迁征南大将军、仪同三司，进封京陵侯。毌丘俭、文钦作乱，他引兵拒儉、钦有功，封二子亭侯、关内侯，进骠骑将军。诸葛诞反时，他据夹石逼江陵，牵制施绩、全熙不得东；诞诛后诏嘉奖其西兵劝东征之势，增邑并前四千七百户。\n\n迁司空，持节、都督如故。《高贵乡公纪》秋八月以骠骑将军王昶为司空。甘露四年薨，谥穆侯。子浑嗣，后在西晋官至司徒。同卷评曰：王昶开济识度，与王基等同掌方任、垂称著绩，可谓国之良臣。杜恕表曾与王昶并列「信有兼才，高官重任」，韩观亦同称。",
+      "tags": [
+        "三国",
+        "曹魏"
+      ],
+      "categories": [
+        "general",
+        "official"
+      ],
+      "primary": "general",
+      "polity": [
+        "wei"
+      ],
+      "gender": "male",
+      "birthPlaceId": "taiyuan",
+      "activePlaces": [
+        "luoyang",
+        "jiangling"
+      ],
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "王凌",
+          "personId": "wang-ling"
+        },
+        {
+          "text": "司马宣王",
+          "personId": "sima-yi"
+        },
+        {
+          "text": "王基",
+          "personId": "wang-ji"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "晋阳",
+            "kind": "place",
+            "id": "taiyuan"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          },
+          {
+            "text": "江陵",
+            "kind": "place",
+            "id": "jiangling"
+          },
+          {
+            "text": "西晋",
+            "kind": "era",
+            "id": "western-jin"
+          }
+        ]
+      },
+      "aliases": [
+        "王昶",
+        "王文舒"
+      ]
+    },
+    {
+      "id": "wang-hun",
+      "name": "王浑",
+      "display": "王浑",
+      "birth": 223,
+      "birthAccuracy": "approx",
+      "death": 297,
+      "deathAccuracy": "exact",
+      "birthNote": "元康七年（297）薨，年七十五，虚岁上推生年。",
+      "title": "灭吴之将，与王濬争功",
+      "bio": "王浑字玄冲，太原晋阳人，父王昶为魏司空。王浑沉雅有器量，袭京陵侯爵，曾任曹爽掾；曹爽被诛，他按例免官。后来出任怀令、参文帝安东军务，历迁散骑黄门侍郎、散骑常侍。咸熙年间任越骑校尉，武帝受禅后加扬烈将军、迁徐州刺史；当地荒年饥馑，王浑开仓赈济，百姓赖以度饥，泰始初加封一千八百户。后任东中郎将、监淮北诸军，镇守许昌，多次陈述治政利弊并获采纳。\n\n转任征虏将军、监豫州诸军、假节并领豫州刺史后，王浑与吴接境，推行威信，屡有吴军归降。吴将薛莹、鲁淑号称十万，鲁淑向弋阳，薛莹向新息；州兵多在休整，所余兵力只有一旅。王浑浮淮潜渡，出其不意，击破薛、鲁二军。升安东将军、都督扬州诸军事后，他驻寿阳；吴军在皖城大规模屯田，他派扬州刺史应绰攻破各屯，焚毁粮食、稻苗和船只，随后在东疆陈兵，察看地形险易、敌城与攻取形势。\n\n伐吴时，王浑率军出横江，派陈慎、张乔等攻寻阳瀨乡，击败吴军并俘获将领；又派李纯取高望城，破吴将俞恭。陈代、朱明投降，吴丞相张悌、大将军孙震率数万之众指向城阳，王浑令孙畴、周浚迎击，阵斩二将，斩获七千八百人，吴人大震。吴司徒何植、建威将军孙晏随后送印节降王浑。王濬攻破石头、孙皓请降后，王浑次日才渡江入建邺；《晋书》记他自认为先据江上、击破孙皓中军，却因未能先入建业而落在王濬之后，频奏王濬罪状，时人讥之。朝廷仍表彰其逼迫孙皓、击破张悌等功，增封八千户、进爵为公。\n\n王浑出任征东大将军镇寿阳后，抚慰吴地新附者，江东士人多悦服；后入朝为尚书左仆射、司徒，录尚书事。他曾上书反对齐王攸出藩，主张留朝辅政，但皇帝未采纳。楚王玮企图杀汝南王亮等人时，王浑称病归家，带家兵千余人闭门自守，玮不敢相逼。王浑又为惠帝提出改进朝会、询问郡国风俗与政事的建议，皇帝采纳后令他录尚书事。元康七年（297）薨，年七十五，谥元；次子王济少有逸才，杜预称他有马癖。",
+      "tags": [
+        "晋",
+        "西晋",
+        "太原王氏"
+      ],
+      "categories": [
+        "general",
+        "official"
+      ],
+      "primary": "general",
+      "polity": [
+        "jin"
+      ],
+      "gender": "male",
+      "birthPlaceId": "taiyuan",
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "王濬",
+          "personId": "wang-jun"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "晋阳",
+            "kind": "place",
+            "id": "taiyuan"
+          }
+        ]
+      },
+      "aliases": [
+        "王浑",
+        "王玄冲"
+      ]
+    }
+  ],
+  "resolvedRelations": [
+    {
+      "source": "wang-chang",
+      "target": "wang-ling",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "同郡少年，兄事年长之王凌"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "wang-ling",
+      "target": "wang-yun",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "汉司徒王允是王凌的叔父。王允被杀后，王凌与兄长越城逃归。（三国志卷二十八·王凌传）"
+      ],
+      "topicIds": []
+    },
+    {
+      "source": "wang-chang",
+      "target": "wang-hun",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "魏司空王昶是王浑之父。（晋书卷四十二·王浑传）"
+      ],
+      "topicIds": []
+    }
+  ],
+  "eventRecords": [
+    {
+      "id": "dong-zhuo-luan-zheng",
+      "name": "董卓乱政与迁都",
+      "display": "董卓乱政与迁都",
+      "kind": "span",
+      "type": "political",
+      "catalogs": [
+        "history"
+      ],
+      "importance": 3,
+      "year": 189,
+      "yearAccuracy": "exact",
+      "endYear": 192,
+      "endYearAccuracy": "exact",
+      "placeIds": [
+        "luoyang",
+        "changan"
+      ],
+      "polity": [
+        "han"
+      ],
+      "people": [
+        "he-jin",
+        "dong-zhuo",
+        "liu-bian",
+        "liu-xie-xiandi",
+        "wang-yun",
+        "lv-bu"
+      ],
+      "result": "董卓废立并迁都长安，洛阳焚毁，汉末军阀政治公开化",
+      "causes": [
+        "huangjin-zhi-luan"
+      ],
+      "consequences": [
+        "caocao-feng-tianzi"
+      ],
+      "aliases": [
+        "dh-dongzhuo"
+      ],
+      "dynasties": [
+        "eastern-han"
+      ],
+      "desc": "189年何进召外兵诛宦官而死，董卓率军入洛阳，废少帝、立献帝并迁都长安。192年王允、吕布诛董卓，但中央权威已被军阀争夺取代。",
+      "sources": [
+        {
+          "work": "后汉书",
+          "part": "董卓列传",
+          "kind": "classic"
+        },
+        {
+          "work": "三国志",
+          "part": "卷六·魏書·董二袁劉傳（董卓傳）",
+          "note": "初平元年二月，乃徙天子都長安。焚燒洛陽宮室，悉發掘陵墓，取寶物",
+          "kind": "classic"
+        }
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "何进",
+            "personId": "he-jin"
+          },
+          {
+            "text": "董卓",
+            "personId": "dong-zhuo"
+          },
+          {
+            "text": "王允",
+            "personId": "wang-yun"
+          },
+          {
+            "text": "吕布",
+            "personId": "lv-bu"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          },
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          }
+        ],
+        "result": [
+          {
+            "text": "董卓",
+            "personId": "dong-zhuo"
+          },
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      }
+    },
+    {
+      "id": "jin-mie-wu-zhizhan",
+      "name": "晋灭吴之战",
+      "display": "晋灭吴之战",
+      "kind": "span",
+      "type": "military",
+      "catalogs": [
+        "military",
+        "history"
+      ],
+      "scale": "war",
+      "importance": 3,
+      "year": 279,
+      "yearAccuracy": "exact",
+      "yearNote": "《晋书·武帝纪》：咸宁五年十一月大举伐吴，遣六路大军二十余万；十一月约当公历 279 年 12 月前后（通史口径作 279 年 11 月出令）。",
+      "endYear": 280,
+      "endYearAccuracy": "exact",
+      "endYearNote": "太康元年三月壬寅（280 年 5 月 1 日）王濬舟师入建邺石头，孙皓面缚舆榇出降，吴亡，改元太康大赦。",
+      "placeIds": [
+        "jiangling",
+        "wuchang",
+        "nanjing"
+      ],
+      "belligerents": [
+        "jin",
+        "wu"
+      ],
+      "commanders": [
+        {
+          "id": "wang-jun",
+          "side": "jin"
+        },
+        {
+          "id": "du-yu",
+          "side": "jin"
+        },
+        {
+          "id": "jia-chong",
+          "side": "jin"
+        }
+      ],
+      "people": [
+        "wang-jun",
+        "du-yu",
+        "jia-chong",
+        "zhang-hua",
+        "wang-rong"
+      ],
+      "result": "六路并进，王濬水军先入石头受降，孙皓出降，吴亡；三国鼎立终结，汉末以来近百年的分裂重归统一",
+      "consequences": [
+        "taikang-zhizhi"
+      ],
+      "aliases": [
+        "西晋灭吴",
+        "六路伐吴",
+        "太康平吴"
+      ],
+      "tags": [
+        "war",
+        "unification",
+        "naval"
+      ],
+      "dynasties": [
+        "three-kingdoms",
+        "western-jin"
+      ],
+      "desc": "咸宁五年十一月（279），晋武帝发六路大军二十余万伐吴，太尉贾充总统诸军。灭吴之谋肇自羊祜：其都督荆州时上疏力请伐吴，病笃入朝面陈方略，举杜预自代，卒于咸宁四年（278），未及亲见大举。太康元年（280）杜预克江陵、平定上流，王濬率巴蜀楼船破铁锁顺流而下，取夏口武昌直逼建邺；三月壬寅王濬舟师入石头，孙皓面缚舆榇出降，吴亡。自汉末董卓之乱以来的分裂至此重归统一。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷三十四·列传第四",
+          "kind": "classic"
+        },
+        {
+          "work": "晋书",
+          "part": "卷三·帝纪第三",
+          "kind": "classic"
+        },
+        {
+          "work": "晋书",
+          "part": "卷四十二·列传第十二",
+          "kind": "classic"
+        }
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "贾充",
+            "personId": "jia-chong"
+          },
+          {
+            "text": "杜预",
+            "personId": "du-yu"
+          },
+          {
+            "text": "王濬",
+            "personId": "wang-jun"
+          },
+          {
+            "text": "江陵",
+            "kind": "place",
+            "id": "jiangling"
+          },
+          {
+            "text": "武昌",
+            "kind": "place",
+            "id": "wuchang"
+          }
+        ],
+        "result": [
+          {
+            "text": "王濬",
+            "personId": "wang-jun"
+          }
+        ]
+      }
+    }
+  ]
+}

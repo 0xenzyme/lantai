@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - wei-guo
+categories:
+  - qingshi
+primary: qingshi
 birthAccuracy: unknown
-death: -544
-deathAccuracy: approx
-deathNote: 卒年不详；前544年是《春秋左傳正義·襄公二十有九年》所记孙文子听季札评语后的活动年，非寿数。
+deathAccuracy: unknown
 title: 卫卿，以戚叛而附晋
 aliases:
   - 孙文子
@@ -75,6 +76,7 @@ experiences:
       - work: 春秋左傳正義
         part: 襄公二十有九年
         kind: classic
+    personalActivity: true
 ---
 
 孙林父是卫国宗卿后嗣，父为孙良夫，又称孙文子。卫定公不喜他，鲁成公七年他出奔晋国；七年后，晋国送他归卫，定姜以他是先君宗卿之后、又有晋国支持为由劝定公接见。她还说违逆大国之请恐怕亡国，应安民而宽宥宗卿；卫侯最终见他并恢复其位。这次归来依靠晋国斡旋，并非卫君主动召回。

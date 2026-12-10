@@ -16,6 +16,8 @@ polity:
 people:
   - yong-zheng
 result: 军机大臣之设始于此
+causes:
+  - zouzhe-zhidu
 aliases:
   - 设立军机大臣
 sources:

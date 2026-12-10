@@ -14,8 +14,11 @@ export function formatLifeRange(input: {
   death?: number;
   deathAccuracy: Accuracy;
 }): string {
-  const birth = input.birth === undefined ? '生年不详' : formatYear(input.birth, input.birthAccuracy, false);
-  const death = input.death === undefined ? '卒年不详' : formatYear(input.death, input.deathAccuracy, false);
+  if (input.birth === undefined && input.death === undefined) return '生卒年不详';
+  if (input.birth === undefined) return `生年不详，卒于${formatYear(input.death!, input.deathAccuracy)}`;
+  if (input.death === undefined) return `生于${formatYear(input.birth, input.birthAccuracy)}，卒年不详`;
+  const birth = formatYear(input.birth, input.birthAccuracy, false);
+  const death = formatYear(input.death, input.deathAccuracy, false);
   return `${birth}—${death} 年`;
 }
 

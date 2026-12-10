@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - ming
+categories:
+  - royal-kin
+primary: royal-kin
 birthAccuracy: unknown
 death: 1644
 deathAccuracy: disputed

@@ -15,6 +15,8 @@ placeNow: 今江苏省苏州以南至浙江省杭州、绍兴一带（江东）
 belligerents:
   - chu
   - yue
+people:
+  - yue-wuqiang
 result: 楚败越、杀越王无彊，尽取越地，越国自此离散
 sources:
   - work: 史记

@@ -29,6 +29,45 @@ sources:
   - work: 宋书
     part: 武帝纪
     kind: classic
+experiences:
+  - id: sunen-luxun-qiyi
+    label: 孙恩卢循起义
+    yearAccuracy: unknown
+    event: sunen-luxun-qiyi
+    note: 历时十二年之乱终被镇压，三吴残破；刘裕以北府兵屡破孙恩卢循，威权骤升，为日后代晋奠基
+    sources: &a1
+      - work: 宋书
+        part: 武帝纪
+        kind: classic
+    personalActivity: true
+  - id: liuyu-mie-nanyan
+    label: 刘裕灭南燕之战
+    yearAccuracy: unknown
+    event: liuyu-mie-nanyan
+    note: 南燕灭亡，青齐入晋
+    sources: *a1
+    personalActivity: true
+  - id: liuyu-mie-houqin
+    label: 刘裕灭后秦之战
+    yearAccuracy: unknown
+    event: liuyu-mie-houqin
+    note: 后秦灭亡，姚泓被执送建康；次年关中旋失于赫连勃勃，刘裕威望大增，为其代晋张本
+    sources: *a1
+    personalActivity: true
+  - id: huanxuan-cuanwei
+    label: 桓玄篡位
+    yearAccuracy: unknown
+    event: huanxuan-cuanwei
+    note: 桓楚旋灭（自篡至败八旬），安帝反正，朝权尽归刘裕，为晋宋易代之始
+    sources: *a1
+    personalActivity: true
+  - id: liu-yu-dai-jin
+    label: 刘裕代晋
+    yearAccuracy: unknown
+    event: liu-yu-dai-jin
+    note: 刘裕受禅称帝，国号宋，南朝开始
+    sources: *a1
+    personalActivity: true
 ---
 
 刘裕字德舆，小名寄奴，籍贯彭城绥舆里。其家境贫寒，父亲刘翘侨居京口；少年时曾贩履、种地、捕鱼，后来入军府。《宋书》记他有大志，侍奉继母以孝谨闻名。晋哀帝兴宁元年（363），刘裕出生。成年后，他先任孙无终司马。孙恩起兵后，刘牢之征他参府军事，由此进入刘牢之军府。

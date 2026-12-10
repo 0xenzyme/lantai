@@ -38,6 +38,7 @@ sources:
     kind: modern
 experiences:
   - id: guo-jizibai-campaign
+    personalActivity: true
     label: 伐猃狁于洛之阳
     year: -816
     yearAccuracy: disputed
@@ -51,6 +52,7 @@ experiences:
         part: 《虢季子白盘的年代及相关历史问题考述》
         kind: modern
   - id: guo-jizibai-awarded
+    personalActivity: true
     label: 献俘受飨并获王赐
     year: -816
     yearAccuracy: disputed

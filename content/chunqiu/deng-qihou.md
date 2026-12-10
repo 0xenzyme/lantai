@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - deng-guo
+categories:
+  - vassal
+primary: vassal
 birthAccuracy: unknown
-death: -688
-deathAccuracy: approx
-deathNote: 鲁庄公六年（前688）《春秋左傳正義》卷07记楚文王伐申过邓、邓祁侯设享并拒绝三甥之议；仅为本人活动下限，非寿数，也不是卒年。
+deathAccuracy: unknown
 title: 邓侯，不纳三甥谏
 sources:
   - work: 春秋左傳正義
@@ -28,6 +29,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷07
         kind: classic
+    personalActivity: true
   - id: denghou-ju-jian
     label: 拒三甥请杀楚王
     year: -688
@@ -37,6 +39,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷07
         kind: classic
+    personalActivity: true
 ---
 
 邓祁侯在现存叙事中只以邓侯身份出现，早年与即位经过均未见记载。《左传》记楚文王伐申经过邓国，邓祁侯称楚王是自己的外甥，留楚王在邓并设享款待；注文说祁为谥号，甥指姊妹之子。《史记·楚世家》也记楚文王伐申过邓，称邓人认为楚王“易取”，邓侯不许，并引服虔说邓为曼姓。两书叙事详略不同：《左传》详写设享后的劝谏，《史记》只留下邓侯不许的简语，不能据此补写他的身世；两书都没有交代他的生卒纪年。

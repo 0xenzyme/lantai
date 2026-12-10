@@ -9,9 +9,7 @@ polity:
 categories:
   - diplomat
 birthAccuracy: unknown
-death: -260
-deathAccuracy: approx
-deathNote: 《資治通鑑》卷005赧王五十五年（前260）記藺相如諫趙王勿以趙括代廉頗，為本人可定位的較晚活動年。前260非其卒年或壽數。
+deathAccuracy: unknown
 title: 赵上卿，完璧归赵与渑池抗秦
 sources:
   - work: 史記
@@ -72,6 +70,7 @@ experiences:
       - work: 資治通鑑
         part: 卷005
         kind: classic
+    personalActivity: true
 ---
 
 蔺相如，赵国人，出身低微，原为宦者令缪贤的舍人。缪贤曾因罪打算逃往燕国，相如劝阻他：赵强燕弱，缪贤受赵王宠幸，燕王不敢收留，必将他捆绑送回赵国，不如肉袒伏斧质请罪。缪贤听从其计，得赵王赦免，由此认定相如是勇士、有智谋。赵惠文王时，赵国得到楚国的和氏璧，秦昭王致书赵王，愿以十五城换璧。赵王与大将军廉颇等大臣商议，予秦恐徒受其欺，不予又患秦兵来攻，计议未定，缪贤举荐蔺相如出使。

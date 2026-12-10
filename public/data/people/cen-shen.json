@@ -31,7 +31,20 @@
       "lane": "literati"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "cen-shen",
+      "target": "du-fu",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "杜甫曾与裴荐等人联名举荐岑参任谏职。岑参后来寄诗给任左拾遗的杜甫，写两人一同入朝、分署任事：“联步趋丹陛，分曹限紫微。”（《杜工部集》卷二十《为遗补荐岑参状》；《全唐诗》卷200《寄左省杜拾遗》）"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    }
+  ],
   "events": [],
   "collections": [
     "shengtang-shiren",
@@ -133,6 +146,12 @@
       "work": "新唐书",
       "part": "卷42·志第三十二 地理六",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "杜甫",
+      "personId": "du-fu"
     }
   ],
   "proseLinks": {

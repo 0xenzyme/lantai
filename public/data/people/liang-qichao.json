@@ -52,12 +52,24 @@
   "events": [
     {
       "id": "huguo-zhanzheng",
+      "activityDate": {
+        "year": 1915,
+        "yearAccuracy": "exact",
+        "yearNote": "1915年12月25日云南宣布独立、护国军兴兵，1916年6月6日袁世凯死后战事告结。",
+        "endYear": 1916,
+        "endYearAccuracy": "exact"
+      },
       "roles": [
         "person"
       ]
     },
     {
       "id": "wuxu-bianfa",
+      "activityDate": {
+        "year": 1898,
+        "yearAccuracy": "exact",
+        "yearNote": "光绪二十四年诏定国是，八月皇太后复垂帘于便殿训政。"
+      },
       "roles": [
         "person"
       ]
@@ -65,6 +77,46 @@
   ],
   "collections": [
     "wuxu-bianfa"
+  ],
+  "experiences": [
+    {
+      "id": "wuxu-bianfa",
+      "label": "戊戌变法",
+      "yearAccuracy": "unknown",
+      "event": "wuxu-bianfa",
+      "note": "诏定国是，复垂帘训政",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "梁启超传",
+          "kind": "classic"
+        }
+      ],
+      "personalActivity": true
+    },
+    {
+      "id": "huguo-zhanzheng",
+      "label": "护国战争",
+      "yearAccuracy": "unknown",
+      "event": "huguo-zhanzheng",
+      "note": "洪宪帝制撤销，袁世凯死，帝制再遭失败",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "梁启超传",
+          "kind": "classic"
+        }
+      ],
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "袁世凯",
+            "personId": "yuan-shikai"
+          }
+        ]
+      }
+    }
   ],
   "sources": [
     {

@@ -12,6 +12,10 @@
   "tags": [
     "元"
   ],
+  "categories": [
+    "neo-confucian"
+  ],
+  "primary": "neo-confucian",
   "polity": [
     "yuan"
   ],
@@ -25,7 +29,32 @@
       "lane": "literati"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "wu-shi-chen-li",
+      "target": "chen-li",
+      "type": "mentor",
+      "directed": true,
+      "notes": [
+        "陈栎三岁时，祖母吴氏亲口教他《孝经》《论语》，他随即能背诵。（元史卷一百八十九·陈栎传）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
+    },
+    {
+      "source": "chen-li",
+      "target": "wu-shi-chen-li",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "吴氏是陈栎的祖母，本传未记她的名字。（元史卷一百八十九·陈栎传）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "experiences": [

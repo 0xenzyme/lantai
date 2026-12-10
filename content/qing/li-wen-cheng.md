@@ -7,10 +7,13 @@ gender: male
 polity:
   - qing
   - minbian
+categories:
+  - rebel
+primary: rebel
 birthAccuracy: unknown
 death: 1813
-deathAccuracy: approx
-deathNote: 生卒无考。清史稿卷367作嘉庆十八年（1813）河南天理会教匪李文成等倡乱、陷滑县；今以该事件年为活动下限系年，非寿数。raw/清/清史稿/卷367.md:44
+deathAccuracy: exact
+deathNote: 《清史稿》卷367记嘉庆十八年，李文成退入辉县司寨，被追破后自焚而死。
 title: 天理会教首
 sources:
   - work: 清史稿
@@ -26,6 +29,7 @@ experiences:
       - work: 清史稿
         part: 卷16·仁宗本纪
         kind: classic
+    personalActivity: true
   - id: lwc-daokou-1813
     label: 道口贼巢被克，滑城被围
     year: 1813
@@ -35,6 +39,7 @@ experiences:
       - work: 清史稿
         part: 卷16·仁宗本纪
         kind: classic
+    personalActivity: true
   - id: lwc-sizhai-death-1813
     label: 司寨自焚死（歼毙）
     year: 1813
@@ -44,6 +49,7 @@ experiences:
       - work: 清史稿
         part: 卷16·仁宗本纪
         kind: classic
+    personalActivity: true
 ---
 
 河南滑县人，天理会教首。嘉庆十八年九月谋起事，与伏京城的林清约定十五日内外同时发动。滑县知县强克捷先获悉其谋，初六日将李文成捕获，笞断其胫，与二十四名党羽一同拘系。到了当夜，李的党众牛亮臣等劫狱将他救出，攻杀告发此事的吏员及其家属、据城而叛；强克捷与家属亦死难。李文成先被捕、后获救的经过，表明滑县事变早于原定的十五日约期，不能简写成他按约与林清同时发难。

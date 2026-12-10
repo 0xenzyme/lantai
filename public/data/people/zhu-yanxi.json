@@ -29,7 +29,20 @@
       "lane": "chancellor"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "gu-bingqian",
+      "target": "zhu-yanxi",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "朱延禧与顾秉谦等入阁共参机务。（明史卷306·顾秉谦魏广微传）"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [
@@ -57,6 +70,12 @@
       "work": "明史",
       "part": "卷306·顾秉谦、魏广微传",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "顾秉谦",
+      "personId": "gu-bingqian"
     }
   ]
 }

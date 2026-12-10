@@ -2,6 +2,14 @@
   "proseLinks": {
     "summary": [
       {
+        "text": "商汤",
+        "personId": "cheng-tang"
+      },
+      {
+        "text": "帝辛",
+        "personId": "di-xin"
+      },
+      {
         "text": "牧野",
         "kind": "place",
         "id": "muye"
@@ -9,14 +17,8 @@
     ],
     "body": [
       {
-        "text": "鸣条之战",
-        "kind": "event",
-        "id": "ming-tiao-zhizhan"
-      },
-      {
-        "text": "牧野之战",
-        "kind": "event",
-        "id": "muye-zhizhan"
+        "text": "盘庚",
+        "personId": "pan-geng"
       }
     ]
   },
@@ -31,18 +33,70 @@
   ],
   "summary": "从商汤灭夏到帝辛亡于牧野，商王朝约当公元前 1600—前 1046 年；甲骨文与殷墟考古使商成为最早有当时文字可考的王朝。",
   "group": "pre-qin",
-  "personCount": 0,
+  "personCount": 7,
   "eventCount": 5,
-  "body": "本页按现有收录组织商代阅读。人物专题暂未开设，事件以鸣条之战、盘庚迁殷、武丁伐鬼方与牧野之战为线索；断代取约前 1600—前 1046 年，叙述以传世文献与殷墟考古材料相合的部分为准。",
+  "body": "《尚书》写盘庚劝众人迁居，《史记》写他渡河回到先王故居。安阳殷墟的宫殿宗庙基址和王陵，则留下晚商王都的实物证据。读迁殷这件事，可以分别追问：古书怎样讲述这次迁徙，遗址又能说明什么？",
   "capitals": [
     {
       "name": "殷",
-      "note": "盘庚迁殷后的固定都城，在今河南安阳。"
+      "note": "晚商王都遗址在今河南安阳。"
     }
   ],
   "founderRecords": [],
-  "topics": [],
-  "people": [],
+  "topics": [
+    "shang-zhou"
+  ],
+  "sharedTopic": {
+    "id": "shang-zhou",
+    "title": "商与周初",
+    "personCount": 13
+  },
+  "otherPeople": [
+    {
+      "id": "cheng-tang",
+      "display": "商汤"
+    },
+    {
+      "id": "yi-yin",
+      "display": "伊尹"
+    },
+    {
+      "id": "wu-ding",
+      "display": "商王武丁"
+    },
+    {
+      "id": "fu-shuo",
+      "display": "傅说"
+    },
+    {
+      "id": "xiao-xin-shang",
+      "display": "小辛"
+    },
+    {
+      "id": "di-xin",
+      "display": "商纣王帝辛"
+    }
+  ],
+  "people": [
+    {
+      "id": "pan-geng",
+      "name": "盘庚",
+      "display": "盘庚",
+      "birthAccuracy": "unknown",
+      "deathAccuracy": "unknown",
+      "title": "商王，率众迁殷",
+      "bio": "盘庚接过王位时，商人已经迁过几次都。《史记·殷本纪》记他是阳甲之弟，阳甲死后由弟弟继位。司马迁把这次兄弟相继置于一段王位争夺之后：在他笔下，自中丁以来，王子争立，诸侯不再来朝。盘庚因迁殷而得名于后世，不过当时摆在他面前的头一件难事，是住在旧地的人不肯搬走。\n\n《尚书》留下以盘庚命名的上、中、下三篇。上篇写众人不愿迁居，盘庚召集在位的人到王庭，责问他们为何不当面进言，却向百姓散布使人害怕的话。盘庚把先王也曾更换居处这件事拿来反问：如今守着旧邑不动，如何断定这就是遵从先王？他又说，人喜欢同有旧交的人共事，器物却以新为宜。迁到新邑，并不等于把追随王室已久的人一并抛开。这样看来，争执既关乎土地，也关乎旧臣到了新地方还能不能保住原有的位置。\n\n中篇把场景移到渡河迁民之际。盘庚向众人追述他们的祖先怎样与先王共同劳作，又借同舟渡水作比：船上的人若不肯一道渡河，所要承受的也并非一人之患。他一面允诺不忘有功的人，一面威吓那些阻挠迁徙的人；把三篇合起来读，便不会把迁都是王命所定误读成人人情愿。到了下篇，地点已经变了：人们安顿下来，盘庚转向邦伯、师长和办事的官员，要求他们顾及众人的生计，不要一味聚敛货宝。迁徙何以必要，与到达以后怎样使人安居，是两次不同的讲话要解决的问题。\n\n迁往何地，几部书留下的说法并不完全相同。《尚书》称殷，《今本竹书纪年》记自奄迁于北蒙，称为殷，又把迁徙与次年营建殷邑分开。《史记》说盘庚渡河向南，复居成汤故地。这些记载都把迁居当作他在位的大事，却不足以拼出一条没有争议的路线。安阳殷墟能证明晚商曾有王都，不会因此给盘庚的迁徙自动添上一个确年。约前一三〇〇年是年表给这次活动安排的位置，不是盘庚的生年或卒年。《殷本纪》还记盘庚死后由弟弟小辛继位，这条先后关系也不等于知道他死于哪一年。",
+      "categories": [
+        "monarch"
+      ],
+      "primary": "monarch",
+      "polity": [
+        "shang"
+      ],
+      "gender": "male",
+      "lane": ""
+    }
+  ],
   "events": [
     {
       "id": "ming-tiao-zhizhan",
@@ -65,6 +119,10 @@
         "shang",
         "xia"
       ],
+      "people": [
+        "cheng-tang",
+        "yi-yin"
+      ],
       "result": "商汤败夏桀于鸣条，桀遭放逐，夏亡商建",
       "aliases": [
         "商汤伐夏",
@@ -86,7 +144,21 @@
           "part": "商汤伐夏段",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "商汤",
+            "personId": "cheng-tang"
+          }
+        ],
+        "result": [
+          {
+            "text": "商汤",
+            "personId": "cheng-tang"
+          }
+        ]
+      }
     },
     {
       "id": "pangeng-qiandu",
@@ -100,13 +172,16 @@
       "importance": 3,
       "year": -1300,
       "yearAccuracy": "approx",
-      "yearNote": "夏商周断代工程年表推定盘庚迁殷约前1300；《今本竹书纪年》系于盘庚十四年「自奄迁于北蒙曰殷」，两者互证，绝对年仍为约值。",
+      "yearNote": "约前1300年取夏商周断代工程年表。《今本竹书纪年》把迁都记在盘庚十四年，这是按王的在位年数记时，不能据此单独换算出公元前的确切年份。",
       "place": "殷（北蒙）",
       "placeNow": "今河南安阳小屯村一带（殷墟）",
       "polity": [
         "shang"
       ],
-      "result": "商都此后长期稳定于殷，不复徙都；殷墟成为商代后期考古与年代框架的基点。",
+      "people": [
+        "pan-geng"
+      ],
+      "result": "殷成为晚商长期使用的都城；今安阳殷墟留有宫殿宗庙基址与王陵。",
       "aliases": [
         "盘庚迁都",
         "自奄迁殷"
@@ -114,7 +189,7 @@
       "dynasties": [
         "shang"
       ],
-      "desc": "盘庚自奄迁都于北蒙，改称殷，商都此后长期稳定于此。商由此进入后期，殷墟成为商代考古与年代框架的基点。迁都路线文献不一：《竹书纪年》记自奄迁北蒙，《史记·殷本纪》记涉河南治亳；迁殷的绝对年取断代工程约值前1300。",
+      "desc": "《尚书·盘庚上》说盘庚迁往殷，众人不愿迁居，盘庚便以先王也曾迁都来劝说他们。至于从哪里迁到哪里，《今本竹书纪年》记盘庚自奄迁往北蒙，称为殷，次年营建殷邑；《史记·殷本纪》则说他渡河向南，回到成汤故居亳。安阳殷墟保存了晚商王都的遗存，迁都本身的确切年份仍难确定。",
       "sources": [
         {
           "work": "今本竹書紀年疏證",
@@ -134,6 +209,11 @@
         {
           "work": "夏商周断代工程",
           "part": "夏商周年表",
+          "kind": "modern"
+        },
+        {
+          "work": "联合国教科文组织世界遗产中心",
+          "part": "殷墟（Yin Xu），世界遗产名录第 1114 号",
           "kind": "modern"
         }
       ]
@@ -159,6 +239,9 @@
         "shang",
         "guifang"
       ],
+      "people": [
+        "wu-ding"
+      ],
       "result": "商军经三年苦战克鬼方；武丁期商势力达于极盛，为商代规模最大的对外用兵之一。",
       "aliases": [
         "高宗伐鬼方"
@@ -178,7 +261,21 @@
           "part": "夏商周年表",
           "kind": "modern"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "武丁",
+            "personId": "wu-ding"
+          }
+        ],
+        "result": [
+          {
+            "text": "武丁",
+            "personId": "wu-ding"
+          }
+        ]
+      }
     },
     {
       "id": "muye-zhizhan",
@@ -203,6 +300,13 @@
       "belligerents": [
         "zhou",
         "shang"
+      ],
+      "people": [
+        "zhou-wu-wang",
+        "zhou-gong-dan",
+        "di-xin",
+        "jiang-shang",
+        "shao-gong-shi"
       ],
       "result": "周武王联军大败商军，商王朝终结，周取得天下",
       "consequences": [
@@ -232,80 +336,28 @@
       "proseLinks": {
         "desc": [
           {
+            "text": "周武王",
+            "personId": "zhou-wu-wang"
+          },
+          {
             "text": "牧野",
             "kind": "place",
             "id": "muye"
           }
-        ]
-      }
-    },
-    {
-      "id": "zhou-fenfeng",
-      "name": "周初分封",
-      "display": "周初分封",
-      "kind": "point",
-      "type": "institutional",
-      "catalogs": [
-        "history"
-      ],
-      "importance": 3,
-      "year": -1046,
-      "yearAccuracy": "disputed",
-      "yearNote": "《史记·周本纪》载武王克商后封诸侯。克商年主流断代工程取前1046，另有前1045、前1044及前1027等方案（与牧野之战条同口径）。武王初封与周公东征后再封是两个阶段，各国始封具体年史无明文，故系于克商之年。",
-      "placeIds": [
-        "qufu",
-        "linzi"
-      ],
-      "polity": [
-        "zhou"
-      ],
-      "result": "封尚父于齐、周公旦于鲁、召公奭于燕等；封邦建国制度确立，「封建亲戚，以蕃屏周」的权力结构成型。",
-      "causes": [
-        "muye-zhizhan"
-      ],
-      "aliases": [
-        "封邦建国",
-        "大分封",
-        "武王封诸侯"
-      ],
-      "dynasties": [
-        "shang",
-        "western-zhou"
-      ],
-      "desc": "武王克商后封诸侯、班赐宗彝，尚父封于营丘为齐，周公旦封于曲阜为鲁，召公奭封于燕，叔鲜、叔度分别封于管、蔡。封邦建国由此确立，以亲戚功臣藩屏周室。武王初封与周公东征后再封是两个阶段，各国始封的具体年史无明文；克商年取断代工程前1046，旧说并存。",
-      "sources": [
-        {
-          "work": "史記",
-          "part": "卷004 周本紀",
-          "kind": "classic"
-        },
-        {
-          "work": "夏商周断代工程",
-          "part": "夏商周年表",
-          "kind": "modern"
-        }
-      ],
-      "proseLinks": {
-        "desc": [
-          {
-            "text": "曲阜",
-            "kind": "place",
-            "id": "qufu"
-          },
-          {
-            "text": "封邦建国",
-            "kind": "concept",
-            "id": "fenfeng-zongfa"
-          }
         ],
         "result": [
           {
-            "text": "封邦建国",
-            "kind": "concept",
-            "id": "fenfeng-zongfa"
+            "text": "周武王",
+            "personId": "zhou-wu-wang"
           }
         ]
       }
+    }
+  ],
+  "relatedPaths": [
+    {
+      "id": "pangeng-qianyin",
+      "title": "盘庚迁殷，可以确定到哪一年？"
     }
   ],
   "collections": [],
@@ -320,6 +372,11 @@
       "work": "尚书",
       "part": "盘庚",
       "kind": "classic"
+    },
+    {
+      "work": "联合国教科文组织世界遗产中心",
+      "part": "殷墟（Yin Xu），世界遗产名录第 1114 号",
+      "kind": "modern"
     }
   ]
 }

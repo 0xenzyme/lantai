@@ -85,10 +85,11 @@ experiences:
         part: 卷049·向秀传
         kind: classic
   - id: ru-luo
+    personalActivity: true
     label: 文帝问箕山之志，答以巢许未达尧心
-    year: 262
+    year: 263
     yearAccuracy: approx
-    yearNote: 本传系于「康既被诛」应计入洛之行；嵇康之死《资治通鉴》卷078系于魏景元三年（262），取为约年。
+    yearNote: 《晋书·向秀传》将问答与作赋置于嵇康死后赴洛的同一趟行程。嵇康在262年被杀，司马昭在265年去世；据此约在262至265年之间，取263年表示，非确年。
     note: 司马昭问：闻有箕山之志，何以在此？秀答以为巢许狷介之士，未达尧心，岂足多慕，帝甚悦。
     sources:
       - work: 晋书
@@ -97,15 +98,28 @@ experiences:
       - work: 资治通鉴
         part: 卷078·魏纪十
         kind: classic
+      - work: 晋书
+        part: 卷002·文帝纪·咸熙二年
+        kind: classic
+      - work: 资治通鉴
+        part: 卷078·魏纪·景元三年
+        kind: classic
   - id: si-jiu
+    personalActivity: true
     label: 应郡命入洛，过故居作赋
-    year: 262
+    year: 263
     yearAccuracy: approx
-    yearNote: 本传系于「康既被诛」之后；嵇康之死《资治通鉴》卷078系于魏景元三年（262），取为约年。
+    yearNote: 《晋书·向秀传》将问答与作赋置于嵇康死后赴洛的同一趟行程。嵇康在262年被杀，司马昭在265年去世；据此约在262至265年之间，取263年表示，非确年。
     note: 嵇康遇害后，向秀应本郡上计之役入洛；途经旧庐，听邻人笛声，作《思旧赋》悼念嵇康、吕安。
     sources:
       - work: 晋书
         part: 卷049·向秀传
+        kind: classic
+      - work: 晋书
+        part: 卷002·文帝纪·咸熙二年
+        kind: classic
+      - work: 资治通鉴
+        part: 卷078·魏纪·景元三年
         kind: classic
   - id: san-qi
     label: 历任散骑侍郎、黄门侍郎、散骑常侍

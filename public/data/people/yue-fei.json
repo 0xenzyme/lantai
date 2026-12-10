@@ -225,6 +225,30 @@
       "topicIds": [
         "song"
       ]
+    },
+    {
+      "source": "moqi-xie",
+      "target": "yue-fei",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "秦桧诬告岳飞下狱，万俟卨以御史中丞审讯此案。（《宋史》卷380）"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "yang-yao",
+      "target": "yue-fei",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "岳飞奉命招捕杨幺，在洞庭湖用兵平定其部众。（《宋史》卷365）"
+      ],
+      "topicIds": [
+        "song"
+      ]
     }
   ],
   "events": [
@@ -302,6 +326,10 @@
       ],
       "proseLinks": {
         "note": [
+          {
+            "text": "杨幺",
+            "personId": "yang-yao"
+          },
           {
             "text": "建康",
             "kind": "place",
@@ -397,6 +425,10 @@
             "personId": "qin-hui"
           },
           {
+            "text": "万俟卨",
+            "personId": "moqi-xie"
+          },
+          {
             "text": "韩世忠",
             "personId": "han-shizhong"
           }
@@ -427,12 +459,20 @@
       "personId": "zong-ze"
     },
     {
+      "text": "杨幺",
+      "personId": "yang-yao"
+    },
+    {
       "text": "宋高宗",
       "personId": "zhao-gou"
     },
     {
       "text": "秦桧",
       "personId": "qin-hui"
+    },
+    {
+      "text": "万俟卨",
+      "personId": "moqi-xie"
     },
     {
       "text": "张俊",

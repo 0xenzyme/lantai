@@ -48,6 +48,9 @@
     "zouzhe-zhidu",
     "junjichu-sheli"
   ],
+  "collections": [
+    "kangyongqian-sanchao"
+  ],
   "sources": [
     {
       "work": "清史稿",
@@ -168,6 +171,9 @@
         "yong-zheng"
       ],
       "result": "督抚以密折陈报要事，与例行题本分用，朱批原折须缴还",
+      "consequences": [
+        "junjichu-sheli"
+      ],
       "dynasties": [
         "qing"
       ],
@@ -216,6 +222,9 @@
         "yong-zheng"
       ],
       "result": "军机大臣之设始于此",
+      "causes": [
+        "zouzhe-zhidu"
+      ],
       "aliases": [
         "设立军机大臣"
       ],
@@ -239,5 +248,36 @@
       ]
     }
   ],
-  "collectionRecords": []
+  "collectionRecords": [
+    {
+      "contractVersion": 1,
+      "id": "kangyongqian-sanchao",
+      "name": "康雍乾三朝",
+      "category": "politics",
+      "summary": "康熙撤藩后，云南传来吴三桂起兵的消息；雍正面对西北军务，在宫中设了军机房；到乾隆朝，两路进军伊犁的命令又从京师发出。",
+      "featuredOrder": 46,
+      "listType": "curated",
+      "dynasties": [
+        "qing"
+      ],
+      "memberSearchTerms": [
+        "玄烨",
+        "康熙",
+        "清圣祖",
+        "胤禛",
+        "雍正",
+        "清世宗",
+        "弘历",
+        "乾隆",
+        "清高宗"
+      ],
+      "memberIds": [
+        "kang-xi",
+        "yong-zheng",
+        "qian-long"
+      ],
+      "memberCount": 3,
+      "featuredMembers": []
+    }
+  ]
 }

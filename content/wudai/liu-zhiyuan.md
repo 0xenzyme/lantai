@@ -46,7 +46,7 @@ experiences:
         kind: classic
   - id: tai-yuan-cheng-di
     label: 太原受册即位
-    event: houhan-jianli
+    event: liu-zhiyuan-jian-han
     yearAccuracy: unknown
     note: 后晋出帝北迁以后，刘知远在太原即位，改称天福十二年。
     sources:

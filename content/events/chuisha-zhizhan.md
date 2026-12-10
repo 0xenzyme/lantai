@@ -19,6 +19,8 @@ belligerents:
   - wei-zhanguo
   - qin
   - chu
+people:
+  - kuang-zhang
 result: 齐韩魏联兵破楚于垂沙，唐昧战死，楚国内乱
 sources:
   - work: 资治通鉴

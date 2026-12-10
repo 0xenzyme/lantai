@@ -6,10 +6,13 @@ profile: full
 gender: male
 polity:
   - jin
+categories:
+  - hermit
+  - consort-kin
+primary: hermit
 birthAccuracy: unknown
-death: 357
-deathAccuracy: approx
-deathNote: 本传记何准年四十七卒；昇平元年（357）追赠金紫光禄大夫（raw/晋/晉書/卷093.md:57），此追赠年是卒年的可见上限；确切卒年无载，非寿数。
+deathAccuracy: unknown
+deathNote: 《晋书》载年四十七卒。升平元年是追赠年，不是死亡年。
 title: 穆章皇后之父，隐德不仕
 sources:
   - work: 晋书

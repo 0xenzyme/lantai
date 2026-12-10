@@ -67,10 +67,22 @@
       "topicIds": [
         "donghan"
       ]
+    },
+    {
+      "source": "xun-yu",
+      "target": "xun-yue",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "荀彧是荀悦的从弟，两人曾在禁中为献帝讲学。（后汉书卷六十二·荀淑传附荀悦）"
+      ],
+      "topicIds": []
     }
   ],
   "events": [],
-  "collections": [],
+  "collections": [
+    "yingchuan-xunshi"
+  ],
   "aliases": [
     "荀仲豫"
   ],
@@ -132,7 +144,15 @@
           "part": "卷62 荀韩钟陈列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "荀彧",
+            "personId": "xun-yu"
+          }
+        ]
+      }
     },
     {
       "id": "bi-cao-cao-fu",
@@ -178,6 +198,10 @@
       ],
       "proseLinks": {
         "note": [
+          {
+            "text": "荀彧",
+            "personId": "xun-yu"
+          },
           {
             "text": "孔融",
             "personId": "kong-rong"
@@ -263,7 +287,17 @@
       "kind": "classic"
     }
   ],
+  "familyLinks": [
+    {
+      "collectionId": "yingchuan-xunshi",
+      "kind": "member"
+    }
+  ],
   "bioLinks": [
+    {
+      "text": "荀彧",
+      "personId": "xun-yu"
+    },
     {
       "text": "曹操",
       "personId": "cao-cao"

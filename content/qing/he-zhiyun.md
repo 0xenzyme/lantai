@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - qing
+categories:
+  - classics
+primary: classics
 birth: 1775
 birthAccuracy: approx
 birthNote: 清史稿卷482载道光元年（1821）卒、年四十七；依虚岁由卒年逆推，约生于1775，非原文直载。raw/清/清史稿/卷482.md:81

@@ -73,12 +73,22 @@
   "events": [
     {
       "id": "liu-yuan-jian-han",
+      "activityDate": {
+        "year": 304,
+        "yearAccuracy": "exact",
+        "yearNote": "永兴元年（304）。《晋书·刘元海载记》：「永興元年，元海乃為壇於南郊，僭即漢王位……年號元熙」；《惠帝纪》系于冬十一月，《十六国春秋》作十月，月份小异而年份无异。国号汉，史家后称汉赵/前赵（319 年刘曜徙都长安改号赵），polity 按 brief 用 shiliuguo。"
+      },
       "roles": [
         "person"
       ]
     },
     {
       "id": "yongjia-zhiluan",
+      "activityDate": {
+        "year": 311,
+        "yearAccuracy": "exact",
+        "yearNote": "永嘉五年六月丁酉（311 年 7 月中旬）刘曜、王弥入京师洛阳，怀帝出逃被追及、蒙尘平阳。"
+      },
       "roles": [
         "person",
         "commander"
@@ -89,6 +99,84 @@
   "aliases": [
     "王弥",
     "王飞豹"
+  ],
+  "experiences": [
+    {
+      "id": "liu-yuan-jian-han",
+      "label": "刘渊建汉",
+      "yearAccuracy": "unknown",
+      "event": "liu-yuan-jian-han",
+      "note": "匈奴刘渊据离石、左国城称汉王，建国号汉（史称汉赵/前赵），成为此后覆灭西晋的主力，十六国之局自此开启",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "王弥传",
+          "kind": "classic"
+        },
+        {
+          "work": "资治通鉴",
+          "part": "卷八十七",
+          "kind": "classic"
+        }
+      ],
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘渊",
+            "personId": "liu-yuan"
+          },
+          {
+            "text": "西晋",
+            "kind": "era",
+            "id": "western-jin"
+          },
+          {
+            "text": "十六国",
+            "kind": "era",
+            "id": "shiliuguo"
+          }
+        ]
+      }
+    },
+    {
+      "id": "yongjia-zhiluan",
+      "label": "永嘉之乱",
+      "yearAccuracy": "unknown",
+      "event": "yongjia-zhiluan",
+      "note": "洛阳陷落焚掠，晋怀帝被俘送平阳，中原腹地崩溃，西晋朝廷名存实亡，衣冠南渡由此而起",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "王弥传",
+          "kind": "classic"
+        },
+        {
+          "work": "资治通鉴",
+          "part": "卷八十七",
+          "kind": "classic"
+        }
+      ],
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "晋怀帝",
+            "personId": "sima-chi"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          },
+          {
+            "text": "西晋",
+            "kind": "era",
+            "id": "western-jin"
+          }
+        ]
+      }
+    }
   ],
   "sources": [
     {

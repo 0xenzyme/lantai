@@ -20,6 +20,8 @@ result: 李渊在长安即帝位，隋唐政权完成更替
 causes:
   - jinyang-qibing
   - jiangdu-zhibian
+consequences:
+  - hulao-zhizhan
 aliases:
   - tang-gai
 sources:

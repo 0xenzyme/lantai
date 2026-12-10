@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - wei-guo
+categories:
+  - qingshi
+primary: qingshi
 birthAccuracy: unknown
-death: -495
-deathAccuracy: approx
-deathNote: 卒年不详。《史记·孔子世家》记孔子在鲁定公去世前后寓居卫国蘧伯玉家；以约前495年作本人交往的活动约位，非寿数。另一次寓居未记具体年份。
+deathAccuracy: unknown
 title: 卫大夫，两次不参与卫君出入
 aliases:
   - 蘧瑗
@@ -76,6 +77,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
 ---
 
 蘧伯玉名瑗，是春秋时的卫国大夫。鲁襄公十四年（前559年），孙林父与卫献公失和。他准备发难，来见蘧伯玉，以君主暴虐、恐伤社稷为由问他怎么办。蘧伯玉答说，国事由君主掌管，臣子哪敢侵犯；即使换人，也不知道能否变好。他随即从最近的关口离开。杜预注把他的反问解释为：逐君改立，不知能否更好。

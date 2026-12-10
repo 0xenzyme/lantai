@@ -9,9 +9,7 @@ polity:
 categories:
   - general
 birthAccuracy: unknown
-death: -275
-deathAccuracy: approx
-deathNote: 《資治通鑑》卷004周赧王四十年（前275）直記「韓暴鳶救魏」，《六國年表》同年韓欄亦記其事，為可定位的本人後期活動年；原典不載卒年，前275僅作活動下限，非死亡年或壽數。
+deathAccuracy: unknown
 title: 韩国将领，救魏败于穰侯
 tags:
   - 韩国
@@ -55,6 +53,7 @@ experiences:
       - work: 史記三家註
         part: 卷015·六國年表
         kind: classic
+    personalActivity: true
 ---
 
 暴鸢是战国中后期的韩国将领。他的生年、籍贯、家世与早年仕历，现存原典都没有记载，其名只在两次战事中见于史文。《史记·秦本纪》记「韩使暴鸢」，《索隐》注为「韩将姓名」；《穰侯列传》集解引徐广说「韩将暴鸢」。《穰侯列传》正文虽在救魏一役称他为「魏将暴鸢」，那是就他驰援魏国的战场位置而言，《六国年表》在韩釐王二十一年栏下直书「暴鸢救魏，为秦所败，走开封」，他的韩国将领身份由此可以论定。

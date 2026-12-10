@@ -6,10 +6,12 @@ profile: full
 gender: male
 polity:
   - song-guo
+categories:
+  - qingshi
+  - diplomat
+primary: qingshi
 birthAccuracy: unknown
-death: -571
-deathAccuracy: approx
-deathNote: 卒年不详。前571年襄公二年戚地会盟和城虎牢仍列宋华元，此为末见活动约位，不是卒年。
+deathAccuracy: unknown
 title: 宋右师，促成晋楚弭兵
 sources:
   - work: 春秋左傳正義
@@ -73,6 +75,7 @@ experiences:
       - work: 春秋左傳正義
         part: 襄公二年
         kind: classic
+    personalActivity: true
 ---
 
 大棘之战中，身为宋国卿、曾任右师的华元率宋军迎战郑军。战前他杀羊犒士，御者羊斟没有分到羊羹，怀恨而在交战时驾车投向郑军，宋师败绩，华元被俘。传文让羊斟直言：“畴昔之羊，子为政；今日之事，我为政。”又将败因归于羊斟“以其私憾，败国殄民”。宋人以百乘兵车、百驷文马赎他；赎物才送到一半，华元便逃归，入城前先在门外通报。

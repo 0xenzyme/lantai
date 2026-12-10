@@ -28,7 +28,20 @@
       "lane": "kin"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "a-nan-da",
+      "target": "mang-ge-la",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "《宗室世系表》在安西王忙哥剌位下列阿难答，父子相承。（《元史》卷107）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "experiences": [
@@ -48,6 +61,10 @@
       ],
       "proseLinks": {
         "note": [
+          {
+            "text": "忙哥剌",
+            "personId": "mang-ge-la"
+          },
           {
             "text": "长安",
             "kind": "place",
@@ -96,6 +113,12 @@
       "work": "元史",
       "part": "卷22·武宗本纪",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "忙哥剌",
+      "personId": "mang-ge-la"
     }
   ],
   "proseLinks": {

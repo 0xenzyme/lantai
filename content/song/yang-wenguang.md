@@ -51,6 +51,7 @@ experiences:
         part: 卷46·宋纪·庆历三年
         kind: classic
   - id: di-qing-nanzheng
+    personalActivity: true
     label: 从狄青南征
     year: 1053
     yearAccuracy: exact

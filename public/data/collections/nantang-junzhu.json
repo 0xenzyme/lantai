@@ -107,6 +107,13 @@
       "type": "kin"
     }
   ],
+  "events": [
+    "libian-dai-wu",
+    "nantang-mie-min",
+    "nantang-mie-chu",
+    "shizong-zheng-nantang",
+    "mie-nantang"
+  ],
   "dynasties": [
     "wudai",
     "song"
@@ -115,7 +122,8 @@
     "overview",
     "members",
     "timeline",
-    "relations"
+    "relations",
+    "events"
   ],
   "defaultView": "overview",
   "sources": [
@@ -376,5 +384,324 @@
       ]
     }
   ],
-  "eventRecords": []
+  "eventRecords": [
+    {
+      "id": "libian-dai-wu",
+      "name": "南唐代吴",
+      "display": "南唐代吴",
+      "kind": "point",
+      "type": "political",
+      "catalogs": [
+        "history"
+      ],
+      "importance": 2,
+      "year": 937,
+      "yearAccuracy": "exact",
+      "yearNote": "通鉴卷281系天福二年（937）十月：\"甲申，齐王诰即皇帝位于金陵……改元升元，国号唐\"，奉杨溥为高尚思玄弘古让皇；新五代史卷62作受禅时\"国号齐\"，至天福四年（939）复姓李氏改国号曰唐。事件系年两书一致（十月甲申），国号细节两书有别，desc 需并存表述（主流称南唐）。",
+      "placeIds": [
+        "nanjing"
+      ],
+      "polity": [
+        "nantang"
+      ],
+      "people": [
+        "li-bian"
+      ],
+      "result": "李昪受杨溥禅让称帝于金陵，杨吴亡、南唐立，江南政权更替完成。",
+      "aliases": [
+        "李昪受禅",
+        "南唐建立",
+        "吴唐禅代",
+        "李昪代吴"
+      ],
+      "dynasties": [
+        "wudai",
+        "liao"
+      ],
+      "desc": "937 年十月甲申，徐知诰受杨溥禅让，即皇帝位于金陵，改元升元，奉杨溥为高尚思玄弘古让皇。受禅时国号两书有别：通鉴书\"国号唐\"，新五代史书\"国号齐\"；939 年徐知诰复姓李氏、改名昪，改国号曰唐，即南唐。杨吴亡，江南政权更替完成。",
+      "sources": [
+        {
+          "work": "资治通鉴",
+          "part": "卷281",
+          "kind": "classic"
+        },
+        {
+          "work": "新五代史",
+          "part": "卷62",
+          "kind": "classic"
+        },
+        {
+          "work": "十国春秋",
+          "part": "南唐",
+          "kind": "classic"
+        }
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "徐知诰",
+            "personId": "li-bian"
+          },
+          {
+            "text": "金陵",
+            "kind": "place",
+            "id": "nanjing"
+          }
+        ],
+        "result": [
+          {
+            "text": "李昪",
+            "personId": "li-bian"
+          },
+          {
+            "text": "金陵",
+            "kind": "place",
+            "id": "nanjing"
+          }
+        ]
+      }
+    },
+    {
+      "id": "mie-nantang",
+      "name": "灭南唐",
+      "display": "灭南唐",
+      "kind": "span",
+      "type": "military",
+      "catalogs": [
+        "military",
+        "history"
+      ],
+      "scale": "campaign",
+      "importance": 2,
+      "year": 974,
+      "yearAccuracy": "exact",
+      "yearNote": "开宝七年九月癸亥命曹彬伐江南，该月在 974-09-19 至 974-10-17，癸亥是 974-10-06。开宝八年十一月乙未克昇州。十一月己巳朔是 975-12-06，乙未是第二十七日，为 976-01-01。下一朔戊戌是 976-01-04。开宝八年常被标成 975，终点取克城日的公历年，故 endYearAccuracy 为 disputed。推算用今人历表，不是原典里的公历。",
+      "endYear": 976,
+      "endYearAccuracy": "disputed",
+      "endYearNote": "开宝八年十一月乙未克昇州，合朔推算约在公历 976 年初；开宝八年常被标成 975。",
+      "place": "昇州",
+      "placeIds": [
+        "nanjing"
+      ],
+      "belligerents": [
+        "song",
+        "nantang"
+      ],
+      "people": [
+        "zhao-kuangyin",
+        "cao-bin",
+        "pan-mei",
+        "li-yu-937"
+      ],
+      "result": "曹彬克昇州，俘李煜，南唐亡。宋得十九州、三军、一百八十县。",
+      "parent": "beisong-tongyi",
+      "aliases": [
+        "宋平江南",
+        "伐江南",
+        "wudai-975"
+      ],
+      "dynasties": [
+        "liao",
+        "song"
+      ],
+      "desc": "开宝七年九月曹彬伐江南，开宝八年十一月乙未克昇州，俘李煜，南唐亡。宋得十九州、三军、一百八十县。江南并入宋。",
+      "sources": [
+        {
+          "work": "宋史",
+          "part": "卷3",
+          "kind": "classic"
+        }
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "曹彬",
+            "personId": "cao-bin"
+          },
+          {
+            "text": "李煜",
+            "personId": "li-yu-937"
+          }
+        ],
+        "result": [
+          {
+            "text": "曹彬",
+            "personId": "cao-bin"
+          },
+          {
+            "text": "李煜",
+            "personId": "li-yu-937"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nantang-mie-chu",
+      "name": "南唐灭楚",
+      "display": "南唐灭楚",
+      "kind": "point",
+      "type": "military",
+      "catalogs": [
+        "military",
+        "history"
+      ],
+      "scale": "campaign",
+      "importance": 2,
+      "year": 951,
+      "yearAccuracy": "exact",
+      "yearNote": "通鉴系后周广顺元年、南唐保大九年，边镐入长沙，马希崇降；公历951。",
+      "place": "长沙",
+      "placeIds": [
+        "changsha"
+      ],
+      "belligerents": [
+        "nantang",
+        "machu"
+      ],
+      "people": [
+        "li-jing-916"
+      ],
+      "result": "边镐取长沙，马希崇降，马楚亡；湖南旋为武平诸将所据。",
+      "dynasties": [
+        "wudai",
+        "liao"
+      ],
+      "desc": "南唐保大九年，马楚兄弟相攻，国中大乱。南唐遣边镐提兵入湖南，马希崇降，马楚亡。楚自马殷保境息民、以茶马之利富强，至是瓦解于诸子之内斗。未几，湖南为刘言、王逵所据，复为武平军，南唐不能有其地。",
+      "sources": [
+        {
+          "work": "资治通鉴",
+          "part": "后周纪·广顺元年",
+          "kind": "classic"
+        },
+        {
+          "work": "十国春秋",
+          "part": "楚",
+          "kind": "classic"
+        }
+      ],
+      "proseLinks": {
+        "result": [
+          {
+            "text": "长沙",
+            "kind": "place",
+            "id": "changsha"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nantang-mie-min",
+      "name": "南唐灭闽",
+      "display": "南唐灭闽",
+      "kind": "point",
+      "type": "military",
+      "catalogs": [
+        "military",
+        "history"
+      ],
+      "scale": "campaign",
+      "importance": 2,
+      "year": 945,
+      "yearAccuracy": "exact",
+      "yearNote": "通鉴系后晋开运二年、南唐保大三年，唐师取建州，王延政降；公历945。",
+      "place": "建州",
+      "placeNow": "今福建建瓯",
+      "belligerents": [
+        "nantang",
+        "min"
+      ],
+      "people": [
+        "li-jing-916"
+      ],
+      "result": "王延政降，闽亡；建、汀、泉、漳入南唐，福州寻附吴越。",
+      "dynasties": [
+        "wudai",
+        "liao"
+      ],
+      "desc": "南唐保大三年，闽之诸王自相屠，建州王延政与福王延羲交兵不已。南唐乘其敝，遣将攻建州，延政降，闽亡。建、汀、泉、漳之地入于南唐，福州寻附吴越。王氏据闽数十年，瓦解于骨肉之内乱。",
+      "sources": [
+        {
+          "work": "资治通鉴",
+          "part": "后晋纪·开运二年",
+          "kind": "classic"
+        },
+        {
+          "work": "十国春秋",
+          "part": "闽",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "shizong-zheng-nantang",
+      "name": "周世宗三征南唐",
+      "display": "世宗征南唐",
+      "kind": "span",
+      "type": "military",
+      "catalogs": [
+        "military",
+        "history"
+      ],
+      "scale": "war",
+      "importance": 3,
+      "year": 955,
+      "yearAccuracy": "exact",
+      "yearNote": "起显德二年（955）十一月始伐淮南，止显德五年（958）春李璟献江北之地、去帝号。淮上之役首尾三年，历四次用师。",
+      "endYear": 958,
+      "endYearAccuracy": "exact",
+      "placeIds": [
+        "shouchun",
+        "yangzhou"
+      ],
+      "belligerents": [
+        "hou-zhou",
+        "nantang"
+      ],
+      "people": [
+        "chai-rong",
+        "li-jing-916",
+        "zhao-kuangyin"
+      ],
+      "result": "周师三驾淮上，寿州降、紫金山丧师，南唐去帝号称国主，尽献江北十四州。",
+      "aliases": [
+        "wudai-958",
+        "周世宗征淮南",
+        "淮南之役"
+      ],
+      "dynasties": [
+        "wudai",
+        "liao"
+      ],
+      "desc": "显德二年十一月，周世宗行先南后北之略，以李谷督军攻寿州，始伐淮南。三年，世宗亲征再驾，赵匡胤以奇兵取滁州、清流关。刘仁赡守寿州，周岁不能下。四年，世宗三驾，破紫金山，刘仁赡以州降。五年春，南唐奉表，去帝号，称国主，奉周正朔，尽献寿、庐、濠、楚、和、滁、扬、泰、泗、海、光、黄、舒、蕲十四州。周得淮南之饶，国用以富；南唐江淮尽失，不敢复言问北。",
+      "sources": [
+        {
+          "work": "资治通鉴",
+          "part": "后周纪·显德二年、五年",
+          "kind": "classic"
+        },
+        {
+          "work": "旧五代史",
+          "part": "世宗本纪",
+          "kind": "classic"
+        },
+        {
+          "work": "十国春秋",
+          "part": "南唐",
+          "kind": "classic"
+        }
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "周世宗",
+            "personId": "chai-rong"
+          },
+          {
+            "text": "赵匡胤",
+            "personId": "zhao-kuangyin"
+          }
+        ]
+      }
+    }
+  ]
 }

@@ -76,6 +76,18 @@
       "topicIds": [
         "yuan"
       ]
+    },
+    {
+      "source": "bu-lu-han",
+      "target": "ha-la-ha-sun",
+      "type": "contact",
+      "directed": false,
+      "notes": [
+        "成宗患病时卜鲁罕皇后处决政事，信任相臣哈剌哈孙。（《元史》卷114）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
     }
   ],
   "events": [],
@@ -124,7 +136,15 @@
           "part": "哈剌哈孙传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "卜鲁罕",
+            "personId": "bu-lu-han"
+          }
+        ]
+      }
     }
   ],
   "sources": [

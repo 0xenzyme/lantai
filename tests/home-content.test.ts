@@ -155,7 +155,7 @@ test('首页路由不再请求完整事件线，只取目录、群像与断代',
   assert.ok(!requests.includes('/data/military.json'));
 });
 
-test('首页使用整幅 Hero 背景并输出轻量实体脉络节点', () => {
+test('首页保留题图与年表入口，精选条目将成员和年代放在对应标题旁', () => {
   const selected = event({ id: 'selected', display: '<编辑 & "事件">', year: 300 });
   const featuredPerson = person({ id: 'person-a', display: '<人物 & 甲>' });
   const html = homePage({
@@ -187,23 +187,14 @@ test('首页使用整幅 Hero 背景并输出轻量实体脉络节点', () => {
   assert.match(html, /<h1 id="home-title" tabindex="-1">纵横千年，人物相望<\/h1>/);
   assert.match(html, /<div class="lt-home-search-box">/);
   assert.match(html, /<button class="lt-home-search-submit" type="submit" aria-label="搜索">/);
-  assert.match(html, /<nav class="lt-home-hero-threads" aria-label="人物与事件脉络">/);
-  assert.equal((html.match(/class="lt-home-hero-thread-node lt-home-hero-thread-node-/g) ?? []).length, 3);
+  assert.match(html, /href="\/timeline" data-timeline-link/);
+  assert.match(html, /href="\/collections\/series" data-site-link>&lt;群像 &amp; &quot;系列&quot;&gt;/);
+  assert.match(html, /data-entity-kind="person" data-entity-id="person-a">&lt;人物 &amp; 甲&gt;/);
   assert.match(
     html,
-    /<a class="lt-home-hero-thread-node lt-home-hero-thread-node-person" href="\/people\/person-a" data-entity-kind="person" data-entity-id="person-a"><small>人物<\/small><strong>&lt;人物 &amp; 甲&gt;<\/strong><span>精选人物<\/span><\/a>/,
+    /data-entity-kind="event" data-entity-id="selected">&lt;编辑 &amp; &quot;事件&quot;&gt;<\/a><\/h4><p class="lt-data">300 年/,
   );
-  assert.match(
-    html,
-    /<a class="lt-home-hero-thread-node lt-home-hero-thread-node-event" href="\/events\/selected" data-entity-kind="event" data-entity-id="selected"><small>事件<\/small><strong>&lt;编辑 &amp; &quot;事件&quot;&gt;<\/strong>/,
-  );
-  assert.match(
-    html,
-    /<a class="lt-home-hero-thread-node lt-home-hero-thread-node-collection" href="\/collections\/series" data-site-link><small>群像<\/small><strong>&lt;群像 &amp; &quot;系列&quot;&gt;<\/strong><span>编辑精选<\/span><\/a>/,
-  );
-  assert.doesNotMatch(html, /<aside class="lt-home-visual"/);
-  assert.doesNotMatch(html, /<h2[^>]*>人物与事件脉络<\/h2>/);
-  assert.doesNotMatch(html, /未选事件/);
+  assert.equal(html.match(/href="\/events\/selected"/g)?.length, 1);
   assert.match(html, /精选群像/);
   assert.match(html, /推荐朝代/);
 });

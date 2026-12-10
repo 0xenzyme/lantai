@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - shiliuguo
+categories:
+  - monarch
+primary: monarch
 birth: 278
 birthAccuracy: approx
 birthNote: 本传不载生年；按太宁三年（325）卒、年四十八上推约278年（虚岁）；《资治通鉴》另记前一年卒，故仍作约数，不标精确。

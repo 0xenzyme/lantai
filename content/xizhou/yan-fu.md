@@ -38,6 +38,7 @@ experiences:
         part: 赵世家
         kind: classic
   - id: qianmu-hu-wang
+    personalActivity: true
     label: 千亩之战脱宣王
     year: -789
     yearAccuracy: approx

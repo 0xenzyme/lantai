@@ -15,6 +15,8 @@ placeIds:
   - jiangxia
 polity:
   - qing
+people:
+  - rui-cheng
 result: 遂陷武昌
 causes:
   - baolu-yundong

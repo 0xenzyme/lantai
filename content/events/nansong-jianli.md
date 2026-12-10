@@ -21,6 +21,8 @@ people:
 result: 赵构即位于南京应天府，改元建炎，宋政权在南方延续。
 causes:
   - jingkang-zhibian
+consequences:
+  - jinjun-dujiang
 aliases:
   - 赵构即位
   - 建炎即位

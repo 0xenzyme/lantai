@@ -55,7 +55,7 @@ export function reportContemporaries(root: string, options: ContemporariesOption
     throw new Error(`人物 ${options.personId} 不在专题 ${options.topicId} 里`);
 
   const related = new Map<string, string[]>();
-  for (const merged of mergeTopicRelations(data.topics).relations) {
+  for (const merged of mergeTopicRelations(data.topics, data.crossTopicKin).relations) {
     if (merged.source === options.personId || merged.target === options.personId) {
       const other = merged.source === options.personId ? merged.target : merged.source;
       const list = related.get(other) ?? [];

@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - jin-guo
+categories:
+  - qingshi
+primary: qingshi
 birthAccuracy: unknown
-death: -573
-deathAccuracy: approx
-deathNote: 生卒不详；《史记·晋世家》记晋悼公元年前573年栾书与中行偃弑晋厉公，前573年是已知活动下限，不是卒年。
+deathAccuracy: unknown
 title: 晋卿，鄢陵之战后参与弑厉公
 sources:
   - work: 史記
@@ -58,6 +59,7 @@ experiences:
       - work: 史記
         part: 晉世家
         kind: classic
+    personalActivity: true
 ---
 
 栾书是晋国卿大夫。晋景公三年，楚国围郑，晋国派荀林父率军救郑，栾书与郤克、韩厥等同为军佐。晋军在邲与楚交战而败，《史记》没有把这次失利归于栾书独自指挥。景公十一年，齐国攻取鲁地，晋国派郤克、栾书、韩厥率兵车八百乘，与鲁、卫军共同伐齐，在鞍地击败齐军。由军佐到参与对齐联军，他的军事地位有了更明确的记载。

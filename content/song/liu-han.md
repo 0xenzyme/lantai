@@ -6,15 +6,27 @@ profile: full
 gender: male
 polity:
   - song
+categories:
+  - medicine
+primary: medicine
 birthAccuracy: unknown
-death: 990
-deathAccuracy: approx
-deathNote: 此年为可见活动年（任官年），非卒年、非寿数。淳化元年复为医官使，本传继书卒、年七十二，未别标卒年（raw/宋/宋史/卷461.md:93）。
+deathAccuracy: unknown
 title: 宋初详定唐本草者
 sources:
   - work: 宋史
     part: 方技上
     kind: classic
+experiences:
+  - id: year-990-record
+    label: 复为医官使
+    year: 990
+    yearAccuracy: exact
+    personalActivity: true
+    note: 《宋史》记刘翰在淳化元年复任医官使。
+    sources:
+      - work: 宋史
+        part: 卷461
+        kind: classic
 ---
 
 刘翰出身沧州临津，家世习医，最初在护国军任节度巡官。后周显德初，他进献《经用方书》《论候》《今体治世集》三种著作，分别三十、十、二十卷。周世宗嘉许其学，任他为翰林医官，并将所献书籍交史馆收藏；此后又加卫尉寺主簿。这段仕进以医术和著述为起点，使他进入宫廷医疗与编书体系。

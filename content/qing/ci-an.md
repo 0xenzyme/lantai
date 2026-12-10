@@ -29,6 +29,20 @@ sources:
   - work: 清史稿
     part: 卷214·孝钦显皇后传
     kind: classic
+experiences:
+  - id: xinyou-zhengbian
+    label: 辛酉政变
+    yearAccuracy: unknown
+    event: xinyou-zhengbian
+    note: 肃顺处斩，垂帘听政
+    sources:
+      - work: 清史稿
+        part: 卷214·孝贞显皇后传
+        kind: classic
+      - work: 清史稿
+        part: 卷214·孝钦显皇后传
+        kind: classic
+    personalActivity: true
 ---
 
 慈安本姓钮祜禄氏，是广西右江道穆扬阿之女。她入侍咸丰帝潜邸后，咸丰二年先封贞嫔，不久进贞贵妃，后来立为皇后。咸丰十年，她随文宗幸热河；次年七月文宗崩、穆宗即位，她与孝钦并尊皇太后。诏旨分别称她“母后皇太后”、称慈禧“圣母皇太后”，以示两宫名分。十一月朔，两宫同御养心殿，开始垂帘听政。

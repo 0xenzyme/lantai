@@ -6,6 +6,7 @@ import {
   entityLink,
   eventDates,
   eventType,
+  relatedReading,
   sectionHeading,
   studyBookmarkButton,
 } from './components';
@@ -357,6 +358,7 @@ export function renderPlaceDetail(place: PlaceDetail, library: SiteLibrary, sear
       ${renderMapSection(place, library.places ?? [])}
       ${renderEraRoles(place, library)}
       ${renderEventsSection(place, activeEra)}
+      ${relatedReading(place.relatedPaths)}
       ${renderPlaceRoster(people, place, era?.eraName)}
       ${renderCollectionsSection(place, library)}
     </div>

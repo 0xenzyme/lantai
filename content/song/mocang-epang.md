@@ -40,6 +40,7 @@ experiences:
         part: 卷485·夏国上
         kind: classic
   - id: quyehe-zhengdi
+    personalActivity: true
     label: 屈野河边争，忽里堆战败后仍拒议疆
     year: 1057
     yearAccuracy: exact

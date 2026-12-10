@@ -107,6 +107,8 @@ route:
     placeId: guangzhou
     placeName: 番禺
     modernName: 今广东广州
+    year: 671
+    yearAccuracy: exact
     label: 义净在番禺登舟
     note: 义净仰慕法显和玄奘的求法经历，在番禺与有志同行者相聚。临到登船，众人退却，他仍决定出海。
     personIds:
@@ -115,6 +117,8 @@ route:
     placeId: luoyang
     placeName: 洛阳上东门
     modernName: 今河南洛阳
+    year: 695
+    yearAccuracy: exact
     label: 义净携梵本归洛阳
     note: 义净回到洛阳时，带回经、律、论的梵本，武后在上东门外相迎。他另撰《大唐西域求法高僧传》，把其他求法僧的经历也保留下来。
     personIds:
@@ -153,7 +157,7 @@ sources:
     note: 玄奘在天竺与尸罗逸多问答；书目另载义净所撰僧传。
     kind: classic
   - work: 宋高僧传
-    part: 卷一《唐京兆大荐福寺义净传》（本地典籍库仅存卷十四、卷三十，缺卷一正文，另核两《唐书》及卷三十智宣传）
+    part: 卷一《唐京兆大荐福寺义净传》
     note: 义净所慕的前人、番禺登舶及还至河洛。
     kind: classic
 ---

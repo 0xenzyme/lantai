@@ -49,6 +49,8 @@ steps:
       id: feikeju
       label: 看废科举奏疏怎样谈学堂
 next:
+  - label: 看唐朝怎样给大族重排等第
+    href: /paths/tang-shizu-dengdi
   - label: 沿科举制的年表看唐宋怎样改科目
     href: /concepts/keju-zhi
   - label: 重读范仲淹登第后的仕途

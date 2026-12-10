@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - xiongnu
+categories:
+  - monarch
+primary: monarch
 birthAccuracy: unknown
 death: -85
 deathAccuracy: exact

@@ -9,12 +9,8 @@ polity:
 categories:
   - craft
 primary: craft
-birth: 970
-birthAccuracy: approx
-birthNote: 生年据庆历中在世推算；原典未载生年，970 为约数。
-death: 1051
-deathAccuracy: approx
-deathNote: 卒年据《梦溪笔谈》「昇死，其印为余群从所得，至今保藏」系于皇祐三年前后；原典未记卒年，1051 为约数。
+birthAccuracy: unknown
+deathAccuracy: unknown
 title: 活字印刷术的发明者
 tags:
   - 宋

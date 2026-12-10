@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - zheng
+categories:
+  - vassal
+primary: vassal
 birthAccuracy: unknown
-death: -375
-deathAccuracy: approx
-deathNote: 生卒不详。前375年为郑君乙在位末的约位，非卒年。《郑世家》载其二十一年韩哀侯灭郑；《六国年表》前375年记康公二十年郑亡，在位年数不同。
+deathAccuracy: unknown
 title: 郑国末主
 aliases:
   - 郑康公
@@ -28,6 +29,7 @@ sources:
     kind: classic
 experiences:
   - id: enthroned-after-xugong
+    personalActivity: true
     label: 繻公被杀后受立
     year: -395
     yearAccuracy: approx

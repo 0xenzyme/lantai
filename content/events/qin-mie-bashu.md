@@ -17,6 +17,10 @@ belligerents:
   - qin
   - shu-guo
   - ba-guo
+people:
+  - ying-si
+  - sima-cuo
+  - zhang-yi
 result: 蜀入秦为郡县，秦控江源，得蜀以饶、得其地以并楚
 aliases:
   - 司马错伐蜀

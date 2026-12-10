@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - cai
+categories:
+  - qingshi
+primary: qingshi
 birthAccuracy: unknown
-death: -527
-deathAccuracy: approx
-deathNote: 卒年不詳，取《春秋左傳正義》卷47昭公十五年「夏，蔡朝吳出奔鄭」對應的前527年作活動下限，非壽數。
+deathAccuracy: unknown
 title: 蔡大夫，助蔡复国后奔郑
 sources:
   - work: 春秋左傳正義

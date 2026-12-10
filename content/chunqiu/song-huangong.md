@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - song-guo
+categories:
+  - vassal
+primary: vassal
 birthAccuracy: unknown
 death: -651
 deathAccuracy: exact

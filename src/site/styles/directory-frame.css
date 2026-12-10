@@ -325,6 +325,9 @@ span.lt-facet-choice[aria-disabled] small {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 8px;
   }
+  .lt-collections-directory-page [data-index-facet='tag'] {
+    grid-column: 1 / -1;
+  }
   :is(.lt-collections-directory-page, .lt-places-directory-page, .lt-concepts-directory-page)
     .lt-index-facet
     + .lt-index-facet {

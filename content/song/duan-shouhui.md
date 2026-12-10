@@ -10,9 +10,7 @@ categories:
   - monarch
 primary: monarch
 birthAccuracy: unknown
-death: 1081
-deathAccuracy: approx
-deathNote: 因疑惧禅位为僧，以禅位之年（公元 1081）系年，非寿数；生年无载。《南诏野史》记庚申元丰三年（1080）即位、计在位一年；《滇载记》《滇考》则记立二年，正明以元丰五年（1082）立，两说并存。
+deathAccuracy: unknown
 title: 大理国王，疑惧禅位
 tags:
   - 大理
@@ -52,6 +50,7 @@ experiences:
       - work: 滇考
         part: 卷上
         kind: classic
+    personalActivity: true
   - id: tianbian-chanwei-weiseng
     label: 因天变疑惧，禅位正明为僧
     year: 1081
@@ -68,6 +67,7 @@ experiences:
       - work: 滇载记
         part: 全篇
         kind: classic
+    personalActivity: true
 ---
 
 所核三种大理记载没有说明段寿辉即位前的经历，只称其与前王有亲属关系：《南诏野史》称前王为廉义，并作寿辉为其侄；《滇载记》《滇考》作连义之从子，原典未详其世系，无法解释称谓差异。原典也未交代寿辉早年、出身或入仕。登位前的政变记载有数目差异：杨义贞弑段廉义并自立后，《南诏野史》《滇考》记其篡位四月，《滇载记》作凡四年。

@@ -28,12 +28,29 @@
   "profile": "full",
   "topics": [
     {
+      "id": "song",
+      "title": "宋",
+      "lane": "rival"
+    },
+    {
       "id": "yuan",
       "title": "元",
       "lane": "general"
     }
   ],
   "relations": [
+    {
+      "source": "a-li-hai-ya",
+      "target": "ma-ji",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "阿里海牙攻广西，马塈据严关、静江抵抗。阿里海牙遣人招降，马塈发弩射使者。（《宋史》卷451）"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
     {
       "source": "a-li-hai-ya",
       "target": "bo-yan",
@@ -132,7 +149,15 @@
           "part": "阿里海牙传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "马塈",
+            "personId": "ma-ji"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -140,6 +165,12 @@
       "work": "元史",
       "part": "阿里海牙传",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "马塈",
+      "personId": "ma-ji"
     }
   ],
   "proseLinks": {

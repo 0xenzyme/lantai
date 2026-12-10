@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - zheng
+categories:
+  - qingshi
+primary: qingshi
 birthAccuracy: unknown
-death: -482
-deathAccuracy: approx
-deathNote: 生卒不详；以《左传》哀公十三年取宋师于嵒（前482）为末见活动年，非寿数。
+deathAccuracy: unknown
 title: 郑卿，嵒之役
 sources:
   - work: 春秋左傳正義
@@ -49,6 +50,7 @@ experiences:
       - work: 春秋左傳正義
         part: 哀公十三年
         kind: classic
+    personalActivity: true
 ---
 
 哀公二年传称“郑子姚”，杜注指子姚为罕达；哀公九年传称“郑武子賸”，杜注释“賸”为罕达。定公十五年杜注称罕达为子齹之子，哀公二年经注称其为子皮之孙。定公十五年传记他率师败宋师于老丘；同条杜注以宋公子地奔郑解释郑伐宋、欲取地安置之举，并指向哀公十二年。此役显示郑宋边境冲突也牵连来奔者的安置。

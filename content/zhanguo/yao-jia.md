@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - qin
+categories:
+  - diplomat
+primary: diplomat
 birthAccuracy: unknown
-death: -233
-deathAccuracy: approx
-deathNote: 《史記·老子韓非列傳》仅记韩非使秦时姚贾与李斯共毁韩非；《秦始皇本紀》系韩非使秦及死于秦王政十四年，约前233年。此为最后可考活动年，非姚贾卒年。
+deathAccuracy: unknown
 title: 秦臣，与李斯共毁韩非
 sources:
   - work: 史記
@@ -38,6 +39,7 @@ experiences:
       - work: 史記
         part: 秦始皇本紀
         kind: classic
+    personalActivity: true
   - id: yao-jia-shangqing
     label: 《战国策》异文记秦王封千户、任上卿
     yearAccuracy: unknown

@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - jin-guo
+categories:
+  - vassal
+primary: vassal
 birthAccuracy: unknown
 death: -716
 deathAccuracy: exact

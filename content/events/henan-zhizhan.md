@@ -24,6 +24,8 @@ people:
 result: 汉取河南地，置朔方、五原郡，因河为固
 causes:
   - mayi-zhimou
+consequences:
+  - hexi-zhizhan
 aliases:
   - 卫青收复河南地
   - 取河南地置朔方

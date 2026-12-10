@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - qing
+categories:
+  - astronomy
+primary: astronomy
 birth: 1633
 birthAccuracy: exact
 death: 1721

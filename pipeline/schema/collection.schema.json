@@ -18,6 +18,21 @@
     "tags": { "type": "array", "minItems": 1, "items": { "type": "string", "minLength": 1 } },
     "featuredOrder": { "type": "integer" },
     "cover": { "$ref": "#/$defs/media" },
+    "memberGroups": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "name", "basis", "sources"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" },
+          "name": { "type": "string", "minLength": 1 },
+          "basis": { "type": "string", "minLength": 1 },
+          "sources": { "$ref": "#/$defs/sources" }
+        }
+      }
+    },
     "members": {
       "type": "array",
       "minItems": 2,
@@ -28,6 +43,7 @@
         "properties": {
           "id": { "type": "string", "minLength": 1 },
           "order": { "type": "integer" },
+          "groupId": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" },
           "featured": { "type": "boolean" },
           "role": { "type": "string", "minLength": 1 }
         }

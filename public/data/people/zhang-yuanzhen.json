@@ -1,0 +1,48 @@
+{
+  "id": "zhang-yuanzhen",
+  "name": "张元祯",
+  "display": "张元祯",
+  "birthAccuracy": "unknown",
+  "deathAccuracy": "unknown",
+  "title": "字廷祥，南昌人，留陈真晟夜谈",
+  "categories": [
+    "scholar-official"
+  ],
+  "primary": "scholar-official",
+  "polity": [
+    "ming"
+  ],
+  "gender": "male",
+  "contractVersion": 1,
+  "profile": "brief",
+  "topics": [
+    {
+      "id": "ming",
+      "title": "明",
+      "lane": "literati"
+    }
+  ],
+  "relations": [
+    {
+      "source": "chen-zhensheng",
+      "target": "zhang-yuanzhen",
+      "type": "contact",
+      "directed": false,
+      "notes": [
+        "陈真晟途经南昌，张元祯留他住宿，两人交谈，元祯很推服他的学问。（明史卷二百八十二·陈真晟传）"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    }
+  ],
+  "events": [],
+  "collections": [],
+  "sources": [
+    {
+      "work": "明史",
+      "part": "卷一百八十四·张元祯传；卷二百八十二·陈真晟传",
+      "kind": "classic"
+    }
+  ]
+}

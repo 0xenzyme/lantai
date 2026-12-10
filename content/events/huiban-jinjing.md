@@ -13,6 +13,8 @@ place: 北京
 placeNow: 今北京
 polity:
   - qing
+people:
+  - qian-long
 result: 徽班合西皮、二簧为一，与汉调相合，为京剧之滥觞
 aliases:
   - 四大徽班进京
@@ -20,6 +22,10 @@ aliases:
 sources:
   - work: 扬州画舫录
     part: 卷五
+    kind: classic
+  - work: 清史稿
+    part: 卷十五《高宗本纪六》
+    note: 记乾隆五十五年八旬万寿与庆典；徽班入都祝厘仍据《扬州画舫录》
     kind: classic
 ---
 

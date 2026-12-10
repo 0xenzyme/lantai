@@ -38,6 +38,7 @@ experiences:
         part: 楚世家
         kind: classic
   - id: bi-nan-yu-pu
+    personalActivity: true
     label: 逃难于濮
     year: -822
     yearAccuracy: disputed

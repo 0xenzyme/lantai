@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - song
+categories:
+  - chancellor
+primary: chancellor
 birthAccuracy: unknown
 death: 1275
 deathAccuracy: exact

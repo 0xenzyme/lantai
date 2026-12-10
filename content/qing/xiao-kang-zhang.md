@@ -6,6 +6,9 @@ profile: full
 gender: female
 polity:
   - qing
+categories:
+  - consort
+primary: consort
 birth: 1640
 birthAccuracy: approx
 birthNote: 清史稿卷214载康熙二年（1663）二月庚戌崩，「年二十四」；由卒年与年岁逆推，生年约 1640，非确数。raw/清/清史稿/卷214.md:184

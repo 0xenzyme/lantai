@@ -12,9 +12,8 @@ categories:
 primary: chancellor
 birthAccuracy: unknown
 birthNote: 本传不载生年；崇祯十一年六月入阁为仕途节点，不是出生年。
-death: 1644
-deathAccuracy: approx
-deathNote: 本传作崇祯十四年五月致仕，「国变后，卒于家」；卒年无载，以甲申（1644）为可见下限，非寿数。
+deathAccuracy: unknown
+deathNote: 《明史》只记其国变后卒于家。
 title: 崇祯末首辅
 tags:
   - 明
@@ -27,6 +26,7 @@ sources:
     kind: classic
 experiences:
   - id: wanli-47-jinshi
+    personalActivity: true
     label: 万历四十七年中进士，授开封府推官
     year: 1619
     yearAccuracy: exact
@@ -36,6 +36,7 @@ experiences:
         part: 卷253·程国祥传（附范复粹）
         kind: classic
   - id: chongzhen-1-mao-wenlong-debate
+    personalActivity: true
     label: 崇祯元年反对移置毛文龙
     year: 1628
     yearAccuracy: exact
@@ -45,6 +46,7 @@ experiences:
         part: 卷253·程国祥传（附范复粹）
         kind: classic
   - id: chongzhen-11-entry-cabinet
+    personalActivity: true
     label: 崇祯十一年六月入阁参机务
     year: 1638
     yearAccuracy: exact
@@ -57,6 +59,7 @@ experiences:
         part: 卷253·程国祥传（附范复粹）
         kind: classic
   - id: chongzhen-14-retirement
+    personalActivity: true
     label: 崇祯十四年五月致仕
     year: 1641
     yearAccuracy: exact

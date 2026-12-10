@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - jin-guo
+categories:
+  - qingshi
+primary: qingshi
 birthAccuracy: unknown
-death: -578
-deathAccuracy: approx
-deathNote: 卒年不详，取前578年鲁成公十三年任晋中军佐为活动下限（非寿数）；《左传》未记其卒年。
+deathAccuracy: unknown
 title: 晋卿，中行伯
 sources:
   - work: 春秋左傳正義
@@ -49,6 +50,7 @@ experiences:
       - work: 春秋左傳正義
         part: 成公十三年
         kind: classic
+    personalActivity: true
 ---
 
 荀庚是荀林父之子，称中行伯，是晋国中行氏的卿。鲁成公二年晋齐交战时，荀庚任上军将，士燮为上军佐。战后晋军获胜，士燮向晋君说明自己只是代上军主帅行事，称：“庚所命也，克之制也，燮何力之有焉。”杜注解释荀庚当时没有亲自出战，士燮代行；士燮把战功归于荀庚的命令和郤克的节制，呈现晋军将帅的协同关系。

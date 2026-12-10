@@ -156,6 +156,30 @@
       "topicIds": [
         "liangjin"
       ]
+    },
+    {
+      "source": "wang-dun",
+      "target": "wang-rong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "王敦为王戎的族弟，来访时王戎常托病不见。（晋书卷四十三·王戎传）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "wang-dun",
+      "target": "wang-yan",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "王衍使族弟王敦出镇青州，以为家族外援。（晋书卷四十三·王衍传）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
     }
   ],
   "events": [
@@ -242,6 +266,12 @@
       "work": "晋书",
       "part": "王敦传",
       "kind": "classic"
+    }
+  ],
+  "familyLinks": [
+    {
+      "collectionId": "langya-wangshi",
+      "kind": "member"
     }
   ],
   "bioLinks": [

@@ -10,9 +10,7 @@ categories:
   - monarch
 primary: monarch
 birthAccuracy: unknown
-death: 403
-deathAccuracy: approx
-deathNote: 《资治通鉴》卷113《晋纪三十五》将吕隆请迎秦军、东迁系于元兴二年（403）；这只是投降迁居的活动下限，非个人卒年或寿数。《晋书》卷122以安帝元兴三年记后凉灭亡，只说吕隆“其后”因与子弼谋反被诛，未载个人卒年（raw/晋/晉書/卷122.md:103-105；raw/通代/資治通鑑/卷113.md:23,49）。
+deathAccuracy: unknown
 activePlaces:
   - wuwei
 title: 后凉末主，降于后秦
@@ -23,6 +21,21 @@ sources:
   - work: 晋书
     part: 载记第二十二·吕隆
     kind: classic
+experiences:
+  - id: year-403-record
+    label: 归后秦，东迁
+    year: 403
+    yearAccuracy: disputed
+    yearNote: 《资治通鉴》系元兴二年，《晋书》载记则系于元兴三年。
+    personalActivity: true
+    note: 晋元兴二年，吕隆请迎后秦军队，离开姑臧东迁。
+    sources:
+      - work: 晉書
+        part: 卷122
+        kind: classic
+      - work: 資治通鑑
+        part: 卷113
+        kind: classic
 ---
 
 吕隆字永基，是吕光之弟吕宝的儿子，容貌出众、善骑射。吕光末年，他先任北部护军，逐渐升至显职，已有声望。吕超杀死吕纂后让位于他，吕隆起初迟疑，最终于元兴元年即天王位，改元神鼎，追尊父亲吕宝为文皇帝并任命弟吕超掌握军政。

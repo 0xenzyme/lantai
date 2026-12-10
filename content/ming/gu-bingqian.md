@@ -13,9 +13,7 @@ primary: chancellor
 birth: 1550
 birthAccuracy: approx
 birthNote: 本传不载生年，崇祯二年下云「秉谦年八十」，以虚岁上推生年 1550，非本传明载。
-death: 1629
-deathAccuracy: approx
-deathNote: 本传作崇祯二年昆山民变焚掠其家，仓皇窜渔舟得免，乃「寄居他县以死」，卒年无载；以崇祯二年（1629）为可见下限，非寿数。
+deathAccuracy: unknown
 title: 阉党首辅，逆案论徒
 tags:
   - 明
@@ -68,6 +66,7 @@ experiences:
       - work: 明史
         part: 卷306·阉党传·顾秉谦
         kind: classic
+    personalActivity: true
 ---
 
 顾秉谦，昆山人。万历二十三年（1595）进士，改庶吉士，累官礼部右侍郎，并教习庶吉士。天启元年（1621）升礼部尚书、掌詹事府事。魏忠贤在天启二年掌权后，顾与魏广微率先依附；本传叙次年春顾与魏广微、朱国祯、朱延禧俱入参机务；宰辅年表另记顾于正月兼东阁大学士入。两种记法对入阁年月的表述不同，不能据本传推定四人同月入阁。

@@ -11,9 +11,7 @@ categories:
   - general
 primary: vassal
 birthAccuracy: unknown
-death: -206
-deathAccuracy: approx
-deathNote: 生年不详，原典不载。卒年亦无明文：《项羽本纪》《田儋列传》均记田荣迎击田都而「田都走楚」，此后不再交代其下落；《高祖本纪》另作「杀田都而反楚」，与两篇不合。亡走与被杀两说同在汉元年（前206），故取该年为约略下限：汉元年是最后可考之年，非寿数，不据此断定他已死于此年。
+deathAccuracy: unknown
 activePlaces:
   - julu
   - linzi
@@ -71,6 +69,7 @@ experiences:
       - work: 资治通鉴
         part: 卷009·汉纪一
         kind: classic
+    personalActivity: true
   - id: wang-zou-chu
     label: 田荣反齐，迎击田都，都亡走楚
     year: -206
@@ -87,6 +86,7 @@ experiences:
       - work: 资治通鉴
         part: 卷009·汉纪一
         kind: classic
+    personalActivity: true
 ---
 
 田都是齐国将领，原属田荣一系。秦军围赵于钜鹿，楚遣军北上救赵，《资治通鉴》卷八把这件事系于二世皇帝三年（前207）冬十月：「冬，十月，齐将田都畔田荣，助楚救赵。」《史记·田儋列传》记同一事，只作「齐将田都从共救赵」。此前项梁约齐、赵共击章邯，田荣提出「使楚杀田假，赵杀田角、田閒，閒肯出兵」，楚怀王以田假穷而归我、杀之不义，不肯从，田荣遂终不出兵。田都却背离田荣，随楚军救赵。

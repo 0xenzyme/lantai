@@ -25,7 +25,20 @@
       "lane": "chancellor"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "suo-ni",
+      "target": "xiao-cheng-ren",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "《清史稿》卷214：「赫舍里氏，輔政大臣、一等大臣索尼孫」。索尼为赫舍里皇后的祖父。"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [
@@ -33,6 +46,12 @@
       "work": "清史稿",
       "part": "卷249·索尼传",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "赫舍里氏",
+      "personId": "xiao-cheng-ren"
     }
   ]
 }

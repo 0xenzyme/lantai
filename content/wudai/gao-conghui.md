@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - shiguo
+categories:
+  - monarch
+primary: monarch
 birth: 891
 birthAccuracy: approx
 birthNote: 《新五代史》卷69、《十国春秋》卷101均记乾祐元年（948）卒，年五十八，按虚岁约推为 891 年。

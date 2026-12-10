@@ -51,6 +51,12 @@ next:
     href: /events/qingli-heyi
   - label: 从兴庆追到 1227 年夏主出降
     href: /places/xingqing
+  - label: 辽：从契丹建国到金辽战争
+    href: /eras/liao
+  - label: 西夏：从元昊称帝到中兴府失守
+    href: /eras/xixia
+  - label: 金：从猛安谋克到迁都中都
+    href: /eras/jin-chao
 sources:
   - work: 辽史
     part: 卷四十五·百官志一、卷十四·圣宗纪、卷七十一·后妃传

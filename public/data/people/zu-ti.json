@@ -95,6 +95,14 @@
   "events": [
     {
       "id": "zuti-beifa",
+      "activityDate": {
+        "year": 313,
+        "yearAccuracy": "exact",
+        "yearNote": "建兴元年（313）祖逖拜奋威将军、豫州刺史，率部曲百余家渡江，中流击楫而誓。《晋书·祖逖传》未系年，起兵年份据《资治通鉴》卷八十八建兴元年（已核 wikisource 原文），中国纪年口径。",
+        "endYear": 321,
+        "endYearAccuracy": "exact",
+        "endYearNote": "大兴四年（321）九月壬寅，镇西将军、豫州刺史祖逖卒（《晋书·元帝纪》）；本传云'俄卒于雍丘，时年五十六'，北伐随之中止。"
+      },
       "roles": [
         "person",
         "commander"
@@ -105,6 +113,23 @@
   "aliases": [
     "祖逖",
     "祖士稚"
+  ],
+  "experiences": [
+    {
+      "id": "zuti-beifa",
+      "label": "祖逖北伐",
+      "yearAccuracy": "unknown",
+      "event": "zuti-beifa",
+      "note": "黄河以南尽为晋土，与后赵隔河对峙；祖逖卒后成果尽失",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "祖逖传",
+          "kind": "classic"
+        }
+      ],
+      "personalActivity": true
+    }
   ],
   "sources": [
     {

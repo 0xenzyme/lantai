@@ -14,6 +14,10 @@ place: 汴京
 placeNow: 今河南开封
 polity:
   - jin-chao
+  - mongol
+people:
+  - wanyan-xun
+  - tie-mu-zhen
 result: 金宣宗弃中都迁汴，河北尽失，金之存亡系于河南一隅
 causes:
   - mengjin-zhanzheng

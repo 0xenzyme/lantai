@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - beiqi
+categories:
+  - confucian
+primary: confucian
 birth: 516
 birthAccuracy: approx
 birthNote: 生年无史料直书，由卒年与享年虚岁上推。卒年取天统中段 567，年五十二上推得 516。若取天统元年 565，则得 514，与「中」不合，不取。据「天統中，卒於家，年五十二」raw/北朝/北齊書/卷44.md:62

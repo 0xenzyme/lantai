@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - zhou
+categories:
+  - qingshi
+primary: qingshi
 birthAccuracy: unknown
 death: -492
 deathAccuracy: exact

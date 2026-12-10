@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - yuan
+categories:
+  - minister
+primary: minister
 birthAccuracy: unknown
-death: 1356
-deathAccuracy: approx
-deathNote: 卒年不详，取1356年为活动年（非寿数）。依据「命中書平章政事帖里帖木兒提調國子監」（raw/元/元史/卷044.md:48）
+deathAccuracy: unknown
 title: 顺帝朝中书平章
 sources:
   - work: 元史
@@ -20,6 +21,7 @@ sources:
     kind: classic
 experiences:
   - id: tie-li-tie-mu-er-zhaoyu
+    personalActivity: true
     label: 奉旨招谕方国珍
     year: 1354
     yearAccuracy: exact

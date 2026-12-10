@@ -11,9 +11,7 @@ categories:
   - outsider
 primary: monarch
 birthAccuracy: unknown
-death: 1041
-deathAccuracy: approx
-deathNote: 以在位终止年（公元 1041）系年，非寿数：庆历元年素兴立，素真之位止于此年；《滇考》《滇载记》记素真卒、伪谥圣德，《南诏野史》则记禅位为僧，结局两说并存；生年诸书无载。
+deathAccuracy: unknown
 title: 大理国王，传孙素兴
 tags:
   - 云南
@@ -38,6 +36,7 @@ experiences:
         part: 卷上·大理国·素真
         kind: classic
   - id: succeeds-su-long
+    personalActivity: true
     label: 素隆禅位，传国素真
     year: 1026
     yearAccuracy: exact

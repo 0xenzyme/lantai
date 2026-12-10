@@ -18,6 +18,8 @@ placeIds:
 belligerents:
   - zhao
   - qin
+people:
+  - zhao-she
 result: 赵奢疾趋救阏与大破秦军，破秦军不可胜的神话
 aliases:
   - 前270年一说

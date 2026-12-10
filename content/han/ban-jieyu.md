@@ -43,6 +43,7 @@ experiences:
         part: 卷097下·外戚传下
         kind: classic
   - id: bian-zhuzu
+    personalActivity: true
     label: 答祝诅之问
     year: -18
     yearAccuracy: exact

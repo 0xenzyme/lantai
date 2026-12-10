@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - chu
+categories:
+  - qingshi
+primary: qingshi
 birthAccuracy: unknown
-death: -506
-deathAccuracy: approx
-deathNote: 实际卒年不载；春秋左傳正義·卷54定公四年记柏举战败后「楚囊瓦出奔鄭」，故以前506年为末见活动年，不是卒年。
+deathAccuracy: unknown
 title: 楚令尹，柏举败后奔郑
 sources:
   - work: 春秋左傳正義
@@ -47,6 +48,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷54
         kind: classic
+    personalActivity: true
 ---
 
 昭公二十六年传文未交代囊瓦的早年，却记他已为楚令尹。楚平王去世后，囊瓦欲立子西。他提出太子壬年幼、其母非嫡，并称王子建曾聘太子壬之母；谈到子西时，他另指出子西年长好善。子西认为此议会扰乱嫡嗣、损害外援，并直言若因此乱国，就应杀令尹。囊瓦畏惧，最终拥立昭王。传文没有留下他的出身叙述，却显示他在楚王继承安排中拥有足以提出人选的权位；这次退让也说明他的政治决断会受朝中反对意见制约。

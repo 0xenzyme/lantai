@@ -16,6 +16,10 @@ placeNow: 今河南省宜阳县西（韩城镇一带）
 belligerents:
   - qin
   - han-guo
+people:
+  - ying-dang
+  - gan-mao
+  - chuli-zi
 result: 秦拔宜阳，打通东出中原的门户
 aliases:
   - 前308年一说

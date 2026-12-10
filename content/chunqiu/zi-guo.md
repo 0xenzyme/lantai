@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - zheng
+categories:
+  - qingshi
+primary: qingshi
 birthAccuracy: unknown
 death: -563
 deathAccuracy: exact

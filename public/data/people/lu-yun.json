@@ -97,10 +97,22 @@
       "topicIds": [
         "liangjin"
       ]
+    },
+    {
+      "source": "lu-kang",
+      "target": "lu-yun",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "陆云是陆抗之子，与兄长陆机等分领父兵。（三国志卷五十八·陆抗传）"
+      ],
+      "topicIds": []
     }
   ],
   "events": [],
-  "collections": [],
+  "collections": [
+    "wujun-lushi"
+  ],
   "aliases": [
     "陆云",
     "陆士龙"
@@ -262,6 +274,12 @@
       "work": "隋书",
       "part": "卷035·经籍志·集部",
       "kind": "classic"
+    }
+  ],
+  "familyLinks": [
+    {
+      "collectionId": "wujun-lushi",
+      "kind": "member"
     }
   ],
   "bioLinks": [

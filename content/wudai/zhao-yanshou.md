@@ -6,6 +6,10 @@ profile: full
 gender: male
 polity:
   - wudai
+categories:
+  - general
+  - official
+primary: general
 birthAccuracy: unknown
 death: 948
 deathAccuracy: disputed

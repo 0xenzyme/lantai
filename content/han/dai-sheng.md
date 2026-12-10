@@ -11,9 +11,7 @@ categories:
   - scholar
 primary: classics
 birthAccuracy: unknown
-death: -51
-deathAccuracy: approx
-deathNote: 《汉书·儒林传》「聖號小戴，以博士論石渠，至九江太守」系于甘露中石渠阁议（约前51）；以该年为活动下限，非寿数，卒年无载。（原文：raw/西汉/漢書/卷088-儒林傳.md:99）
+deathAccuracy: unknown
 title: 小戴，石渠议礼，小戴礼开宗
 tags:
   - 西汉
@@ -76,6 +74,7 @@ experiences:
       - work: 汉书
         part: 卷008·宣帝纪
         kind: classic
+    personalActivity: true
   - id: jiujiang-shouwei
     label: 任九江太守，何武为扬州刺史廉得其罪，惧而自免
     yearAccuracy: unknown

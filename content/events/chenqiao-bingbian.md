@@ -23,6 +23,7 @@ people:
 result: 后周恭帝禅位，赵匡胤称帝，国号宋。
 consequences:
   - beijiu-shibingquan
+  - beisong-tongyi
 aliases:
   - 陈桥驿兵变
   - 建宋

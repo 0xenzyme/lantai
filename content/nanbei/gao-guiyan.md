@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - bei
+categories:
+  - royal-kin
+primary: royal-kin
 birthAccuracy: unknown
 death: 562
 deathAccuracy: exact

@@ -14,18 +14,13 @@
   "proseLinks": {
     "body": [
       {
-        "text": "甘之战",
-        "kind": "event",
-        "id": "gan-zhizhan"
-      },
-      {
         "text": "鸣条之战",
         "kind": "event",
         "id": "ming-tiao-zhizhan"
       }
     ]
   },
-  "body": "本页按现有收录组织夏代阅读。人物专题暂未开设，事件以夏朝建立、甘之战与鸣条之战等节点为线索；断代取约前 2070—前 1600 年，叙述以文献记载与考古研究能够互证的部分为限，不作过度铺陈。",
+  "body": "读夏代可以从鸣条之战回望。《史记·夏本纪》把桀出逃、被放逐、汤即位依次写下，却没有给这些事标出公元纪年。把鸣条放在时间轴上时，要分清古书留下的先后和现代年表给出的约年。",
   "founderRecords": [],
   "topics": [],
   "people": [],
@@ -135,6 +130,10 @@
         "shang",
         "xia"
       ],
+      "people": [
+        "cheng-tang",
+        "yi-yin"
+      ],
       "result": "商汤败夏桀于鸣条，桀遭放逐，夏亡商建",
       "aliases": [
         "商汤伐夏",
@@ -156,7 +155,27 @@
           "part": "商汤伐夏段",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "商汤",
+            "personId": "cheng-tang"
+          }
+        ],
+        "result": [
+          {
+            "text": "商汤",
+            "personId": "cheng-tang"
+          }
+        ]
+      }
+    }
+  ],
+  "relatedPaths": [
+    {
+      "id": "pangeng-qianyin",
+      "title": "盘庚迁殷，可以确定到哪一年？"
     }
   ],
   "collections": [],

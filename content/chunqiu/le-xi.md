@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - song-guo
+categories:
+  - qingshi
+primary: qingshi
 birthAccuracy: unknown
-death: -544
-deathAccuracy: approx
-deathNote: 卒年不详；取鲁襄公二十九年（前544）宋饥时仍行赈贷的较晚活动作约位，非寿数。《左传正义》卷39载「司城氏貸而不書」。
+deathAccuracy: unknown
 title: 宋司城，拒玉赈饥
 sources:
   - work: 春秋左傳正義
@@ -59,6 +60,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷39
         kind: classic
+    personalActivity: true
 ---
 
 《左传》以司城子罕记乐喜。襄公六年，宋华弱与乐轡少时相狎，长大后相互戏弄、诽谤。子荡怒，以弓梏华弱于朝，宋平公遂逐华弱。华弱来奔后，子罕指出子荡“专戮于朝”，主张“亦逐子荡”，并说“同罪异罚，非刑也”。子荡射子罕之门，子罕仍“善之如初”。

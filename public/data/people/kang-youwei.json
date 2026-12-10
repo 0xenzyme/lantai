@@ -75,12 +75,22 @@
   "events": [
     {
       "id": "wuxu-bianfa",
+      "activityDate": {
+        "year": 1898,
+        "yearAccuracy": "exact",
+        "yearNote": "光绪二十四年诏定国是，八月皇太后复垂帘于便殿训政。"
+      },
       "roles": [
         "person"
       ]
     },
     {
       "id": "zhang-xun-fubi",
+      "activityDate": {
+        "year": 1917,
+        "yearAccuracy": "exact",
+        "yearNote": "1917年7月1日张勋等拥溥仪复位，改民国六年为宣统九年，7月12日复辟失败。"
+      },
       "roles": [
         "person"
       ]
@@ -113,6 +123,46 @@
           "kind": "classic"
         }
       ]
+    }
+  ],
+  "experiences": [
+    {
+      "id": "wuxu-bianfa",
+      "label": "戊戌变法",
+      "yearAccuracy": "unknown",
+      "event": "wuxu-bianfa",
+      "note": "诏定国是，复垂帘训政",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "康有为传",
+          "kind": "classic"
+        }
+      ],
+      "personalActivity": true
+    },
+    {
+      "id": "zhang-xun-fubi",
+      "label": "张勋复辟",
+      "yearAccuracy": "unknown",
+      "event": "zhang-xun-fubi",
+      "note": "复辟十二日而败，溥仪再废，府院之争收场",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "康有为传",
+          "kind": "classic"
+        }
+      ],
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "溥仪",
+            "personId": "xuan-tong"
+          }
+        ]
+      }
     }
   ],
   "sources": [

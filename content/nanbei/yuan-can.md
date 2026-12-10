@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - nan
+categories:
+  - minister
+primary: minister
 birth: 420
 birthAccuracy: approx
 birthNote: 生年无史料直书，由卒年与享年虚岁上推。据「昇明元年…僧靜直前斬之…粲死時，年五十八」raw/南朝/宋書/卷89.md:33

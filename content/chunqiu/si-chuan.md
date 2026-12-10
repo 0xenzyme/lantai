@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - zheng
+categories:
+  - qingshi
+primary: qingshi
 birthAccuracy: unknown
-death: -501
-deathAccuracy: approx
-deathNote: 卒年不详。《春秋左傳正義·定公九年》载驷歂杀邓析、仍用其《竹刑》，取前501年为本人活动约位，非寿数。
+deathAccuracy: unknown
 title: 郑大夫子然，继子大叔执政
 aliases:
   - 子然
@@ -51,6 +52,7 @@ experiences:
       - work: 荀子
         part: 宥坐篇
         kind: classic
+    personalActivity: true
 ---
 
 驷歂是郑国大夫，字子然。杜预注说他是驷乞之子。鲁定公八年（前502年），《左传》记郑国的驷歂接替子大叔执政。此后有关他本人施政的主要记载，是邓析与《竹刑》一事。

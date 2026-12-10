@@ -12,9 +12,7 @@ categories:
 primary: scholar
 birthAccuracy: unknown
 birthPlaceId: kaifeng
-death: -237
-deathAccuracy: approx
-deathNote: 生卒无明文。《史记·秦始皇本纪》记大梁人尉缭来说秦王政，事在公元前237年。取-237为活动年，非寿数。
+deathAccuracy: unknown
 title: 尉缭子，以兵术说秦王
 tags:
   - 秦
@@ -56,6 +54,7 @@ experiences:
       - work: 史记
         part: 卷006·秦始皇本纪
         kind: classic
+    personalActivity: true
   - id: wang-qu-gu-zhi
     label: 察秦王少恩亡去，秦王固止以为国尉
     year: -237
@@ -66,6 +65,7 @@ experiences:
       - work: 史记
         part: 卷006·秦始皇本纪
         kind: classic
+    personalActivity: true
 ---
 
 尉缭，大梁人。史书不载其家世，只称其为布衣。秦王政十年，秦方大索逐客，李斯上书谏止，逐客令乃罢；就在这一年，大梁人尉缭来到秦国，说秦王：以秦之强，诸侯譬如郡县之君，所虑者只是诸侯合从、翕而出不意，这正是智伯、夫差、湣王所以亡的缘故。愿大王毋爱财物，赂其豪臣，以乱其谋，不过亡三十万金，则诸侯可尽。

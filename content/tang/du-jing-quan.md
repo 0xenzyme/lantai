@@ -10,9 +10,7 @@ categories:
   - chancellor
 primary: chancellor
 birthAccuracy: unknown
-death: 698
-deathAccuracy: approx
-deathNote: 两唐书只记出为并州长史，道病卒，不载卒年。698取新唐书本纪圣历元年七月辛未罢相这一年作展示锚点，不是原典记载的卒年。资治通鉴记同年七月罢为秋官尚书。
+deathAccuracy: unknown
 title: 两度为相，出并州道病卒
 tags:
   - 唐
@@ -79,6 +77,7 @@ experiences:
         part: 卷204·唐纪二十
         kind: classic
   - id: yanzai-ru-xiang
+    personalActivity: true
     label: 延载元年入相，证圣元年贬出
     year: 694
     yearAccuracy: exact
@@ -102,6 +101,7 @@ experiences:
         part: 卷205·唐纪二十一
         kind: classic
   - id: hebei-xie-cong
+    personalActivity: true
     label: 请原河北胁从
     year: 697
     yearAccuracy: exact

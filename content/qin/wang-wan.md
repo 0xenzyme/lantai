@@ -11,9 +11,7 @@ categories:
   - minister
 primary: chancellor
 birthAccuracy: unknown
-death: -219
-deathAccuracy: approx
-deathNote: 生卒不详。《史记·秦始皇本纪》始皇二十六年有「丞相绾等言」「请立诸子」，二十八年琅邪刻石列从臣仍有「丞相王绾」，故取前219年为活动下限，非寿数。三十四年咸阳宫议封建，本纪已称「丞相李斯曰」，王绾之名不复见，卒年无考。
+deathAccuracy: unknown
 activePlaces:
   - xianyang
 title: 秦丞相，议帝号，请立诸子
@@ -58,6 +56,7 @@ experiences:
       - work: 史记
         part: 秦始皇本纪
         kind: classic
+    personalActivity: true
 ---
 
 王绾的籍贯与早年仕历，《史记》没有留下记载。他第一次露面，已在始皇二十六年（前221）秦王初并天下、令丞相御史议帝号之时。本纪称「丞相绾、御史大夫劫、廷尉斯等皆曰」，王绾列名在李斯之前，可见秦灭六国之际他已位居丞相，是始皇朝开国政务的主持者之一。

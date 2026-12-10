@@ -773,6 +773,10 @@
       "lane": "end"
     },
     {
+      "id": "lu-dongzan",
+      "lane": "end"
+    },
+    {
       "id": "zhang-jian-zhi",
       "lane": "chancellor"
     },
@@ -949,6 +953,10 @@
       "lane": "end"
     },
     {
+      "id": "pi-luoge",
+      "lane": "end"
+    },
+    {
       "id": "ge-luofeng",
       "lane": "end"
     },
@@ -990,10 +998,6 @@
     },
     {
       "id": "pi-jia-kehan",
-      "lane": "end"
-    },
-    {
-      "id": "pi-luoge",
       "lane": "end"
     },
     {
@@ -1263,6 +1267,14 @@
     {
       "id": "wang-han",
       "lane": "literati"
+    },
+    {
+      "id": "sikong-tu",
+      "lane": "literati"
+    },
+    {
+      "id": "cui-xinggong",
+      "lane": "literati"
     }
   ],
   "relationTypes": [
@@ -1299,6 +1311,13 @@
       "name": "敌对",
       "color": "#922b3a",
       "dash": "6 3",
+      "directed": false
+    },
+    {
+      "id": "contact",
+      "name": "交往",
+      "color": "#517c77",
+      "dash": null,
       "directed": false
     }
   ],
@@ -7225,6 +7244,54 @@
       "target": "li-zhi",
       "type": "ruler-subject",
       "note": "受先朝顾命，谏立武后，致笏殿陛叩头流血，贬死爱州"
+    },
+    {
+      "source": "yi-jing",
+      "target": "wu-zetian",
+      "type": "contact",
+      "note": "义净带梵本还至河洛，武后亲迎于上东门外，敕安置于佛授记寺；后为所译经典制序。（宋高僧传卷一·义净传）"
+    },
+    {
+      "source": "du-fu",
+      "target": "cen-shen",
+      "type": "peer",
+      "note": "杜甫曾与裴荐等人联名举荐岑参任谏职。岑参后来寄诗给任左拾遗的杜甫，写两人一同入朝、分署任事：“联步趋丹陛，分曹限紫微。”（《杜工部集》卷二十《为遗补荐岑参状》；《全唐诗》卷200《寄左省杜拾遗》）"
+    },
+    {
+      "source": "zhang-shuo",
+      "target": "wang-han",
+      "type": "contact",
+      "note": "张说任并州长官时礼遇王翰，辅政后召他为秘书正字，继而擢用。（新唐书卷202·王翰传）"
+    },
+    {
+      "source": "zhang-jiazhen",
+      "target": "wang-han",
+      "type": "contact",
+      "note": "并州长史张嘉贞厚待王翰，王翰在席间自歌起舞劝酒。（新唐书卷202·王翰传）"
+    },
+    {
+      "source": "li-xuan",
+      "target": "sikong-tu",
+      "type": "ruler-subject",
+      "note": "唐僖宗驻凤翔时，司空图到行在受授知制诰，后迁中书舍人。（新唐书卷194·司空图传）"
+    },
+    {
+      "source": "cui-xinggong",
+      "target": "cui-xuanwei",
+      "type": "kin",
+      "note": "崔行功是崔玄暐的叔父，玄暐自幼为他所器重。（旧唐书卷九十一·崔玄暐传）"
+    },
+    {
+      "source": "cui-xinggong",
+      "target": "cui-sun",
+      "type": "kin",
+      "note": "崔损的高祖是崔行功。（旧唐书卷一百三十六·崔损传）"
+    },
+    {
+      "source": "songzan-ganbu",
+      "target": "lu-dongzan",
+      "type": "ruler-subject",
+      "note": "《新唐书·吐蕃传》记松赞干布遣大论禄东赞入唐请婚，赞普去世后禄东赞相其国。"
     }
   ],
   "events": [

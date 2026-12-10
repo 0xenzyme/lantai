@@ -29,6 +29,24 @@ sources:
   - work: 明史
     part: 流贼传
     kind: classic
+experiences:
+  - id: jiashen-zhibian
+    label: 甲申之变
+    yearAccuracy: unknown
+    event: jiashen-zhibian
+    note: 崇祯死于万岁山，北京的明朝朝廷结束
+    sources: &a1
+      - work: 明史
+        part: 流贼传
+        kind: classic
+    personalActivity: true
+  - id: shanhaiguan-zhizhan
+    label: 山海关之战
+    yearAccuracy: unknown
+    event: shanhaiguan-zhizhan
+    note: 大顺军溃，李自成弃北京西走
+    sources: *a1
+    personalActivity: true
 ---
 
 李自成是米脂人，世居怀远堡李继迁寨。《明史》还记其父守忠无子，曾到华山祷告，梦见神说“以破军星为若子”，随后生下自成；这是本传记录的家族传说。自成幼年替艾氏牧羊，成年后充银川驿卒，善骑射，却也数犯法，曾被知县晏子宾捕获，脱身后以屠户谋生。崇祯元年陕西大饥、延绥缺饷，固原兵劫州库，陕西多地武装相继起事。

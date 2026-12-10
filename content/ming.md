@@ -261,3 +261,6 @@
 | [zhou-shunchang](ming/zhou-shunchang.md) | 周顺昌 | 周顺昌 | full |
 | [yuan-zongdao](ming/yuan-zongdao.md) | 袁宗道 | 袁宗道 | full |
 | [yuan-zhongdao](ming/yuan-zhongdao.md) | 袁中道 | 袁中道 | full |
+| [guo-sheng-zhifu](ming/guo-sheng-zhifu.md) | 郭晟 | 郭晟 | brief |
+| [zhang-yuanzhen](ming/zhang-yuanzhen.md) | 张元祯 | 张元祯 | brief |
+| [tuo-luo-gan](ming/tuo-luo-gan.md) | 脱罗干 | 脱罗干 | brief |

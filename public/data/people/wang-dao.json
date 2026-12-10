@@ -168,6 +168,18 @@
       "topicIds": [
         "liangjin"
       ]
+    },
+    {
+      "source": "wang-dao",
+      "target": "wang-xizhi",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "王羲之是王导的从子。（晋书卷八十·王羲之传）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
     }
   ],
   "events": [
@@ -300,6 +312,12 @@
       "work": "晋书",
       "part": "卷七·成帝纪",
       "kind": "classic"
+    }
+  ],
+  "familyLinks": [
+    {
+      "collectionId": "langya-wangshi",
+      "kind": "member"
     }
   ],
   "bioLinks": [

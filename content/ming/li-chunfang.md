@@ -12,9 +12,7 @@ categories:
 primary: chancellor
 birthAccuracy: unknown
 birthNote: 《明史》本传只记嘉靖二十六年举进士第一，不载生年；1547是登第年，不作出生年。
-death: 1571
-deathAccuracy: approx
-deathNote: 《明史》本传只记归里后父母歿数年乃卒，年七十五；卷110宰辅年表记隆庆五年五月致仕。1571仅作最后可考活动下限、非卒年，不据享年倒推生年。
+deathAccuracy: unknown
 title: 状元首辅，青词宰相
 tags:
   - 明
@@ -25,6 +23,20 @@ sources:
   - work: 明史
     part: 卷110·表十一·宰辅年表二
     kind: classic
+experiences:
+  - id: year-1571-record
+    label: 致仕归里
+    year: 1571
+    yearAccuracy: exact
+    personalActivity: true
+    note: 《明史·宰辅年表》把李春芳致仕系于隆庆五年五月。
+    sources:
+      - work: 明史
+        part: 卷193·李春芳传
+        kind: classic
+      - work: 明史
+        part: 卷110·表十一·宰辅年表二
+        kind: classic
 ---
 
 李春芳字子实，扬州兴化人，嘉靖二十六年殿试第一，授修撰。后被选入西苑撰青词，深受世宗眷遇，与严讷一同越级升为翰林学士；不久迁太常少卿、拜礼部右侍郎，兼学士并仍直西苑；佐理部务后升左侍郎、转吏部，代严讷为礼部尚书。宗室日益繁衍、岁禄难以接济时，他考订旧例，汇成《宗藩条例》，为吉凶大礼和岁时赏赐定下制度。世宗嘉许其书，不久又加他为太子太保。

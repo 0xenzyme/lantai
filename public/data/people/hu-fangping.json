@@ -1,0 +1,60 @@
+{
+  "id": "hu-fangping",
+  "name": "胡方平",
+  "display": "胡方平",
+  "birthAccuracy": "unknown",
+  "deathAccuracy": "unknown",
+  "title": "胡一桂之父，著《易学启蒙通释》，将易学传给儿子",
+  "categories": [
+    "classics"
+  ],
+  "primary": "classics",
+  "polity": [
+    "yuan"
+  ],
+  "gender": "male",
+  "contractVersion": 1,
+  "profile": "brief",
+  "topics": [
+    {
+      "id": "yuan",
+      "title": "元",
+      "lane": "literati"
+    }
+  ],
+  "relations": [
+    {
+      "source": "hu-fangping",
+      "target": "hu-yigui",
+      "type": "mentor",
+      "directed": true,
+      "notes": [
+        "胡方平得沈贵宝、董梦程之学，胡一桂的易学直接受自父亲方平。（元史卷一百八十九·胡一桂传）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
+    },
+    {
+      "source": "hu-fangping",
+      "target": "hu-yigui",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "胡方平是胡一桂的父亲。（元史卷一百八十九·胡一桂传）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
+    }
+  ],
+  "events": [],
+  "collections": [],
+  "sources": [
+    {
+      "work": "元史",
+      "part": "卷一百八十九·胡一桂传",
+      "kind": "classic"
+    }
+  ]
+}

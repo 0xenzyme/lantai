@@ -21,6 +21,27 @@ sources:
   - work: 清史稿
     part: 卷525·藩部八·西藏
     kind: classic
+experiences:
+  - id: gaerdan-zhanzheng
+    label: 噶尔丹之役
+    yearAccuracy: unknown
+    event: gaerdan-zhanzheng
+    note: 噶尔丹仰药死
+    sources: &a1
+      - work: 清史稿
+        part: 卷7·圣祖本纪二
+        kind: classic
+      - work: 清史稿
+        part: 卷525·藩部八·西藏
+        kind: classic
+    personalActivity: true
+  - id: zhaomoduo-zhizhan
+    label: 昭莫多之战
+    yearAccuracy: unknown
+    event: zhaomoduo-zhizhan
+    note: 大败噶尔丹于昭莫多
+    sources: *a1
+    personalActivity: true
 ---
 
 《清史稿·藩部传》将噶尔丹列为厄鲁特四部之一，记他曾入藏为喇嘛、与第巴桑结亲近；返部后篡取汗位，自称受达赖封为准噶尔博硕克图汗。康熙朝为喀尔喀两汗调解时，桑结派他以“西勒图”身份赴盟坛；哲卜尊丹巴亦奉诏莅盟坛，与噶尔丹西勒图抗礼。噶尔丹其后因族弟在争执中被土谢图汗杀害，以报仇为名袭击喀尔喀部落。

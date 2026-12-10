@@ -13,9 +13,7 @@ categories:
   - classics
 primary: neo-confucian
 birthAccuracy: unknown
-death: 1534
-deathAccuracy: approx
-deathNote: 本传云「年九十五卒」而不系年，卒年不可考。`raw/明/明史/卷51.md` 载「十三年，南京太廟災。禮部尚書湛若水請權將南京太廟香火併於南京奉先殿」，事在嘉靖十三年（1534），为其可系年的最晚活动。此为活动下限，非寿数。
+deathAccuracy: unknown
 activePlaces:
   - nanjing
 title: 与王守仁并倡圣学，官至南京礼部尚书
@@ -89,6 +87,7 @@ experiences:
       - work: 明史
         part: 卷51·礼志五
         kind: classic
+    personalActivity: true
   - id: li-ren-nanjing-sanbushangshu
     label: 历南京吏礼兵三部尚书
     yearAccuracy: unknown

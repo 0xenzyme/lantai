@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - qin
+categories:
+  - general
+primary: general
 birthAccuracy: unknown
 death: -244
 deathAccuracy: exact

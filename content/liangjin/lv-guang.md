@@ -30,6 +30,17 @@ sources:
   - work: 晋书
     part: 吕光载记
     kind: classic
+experiences:
+  - id: houliang-jianli
+    label: 吕光建后凉
+    yearAccuracy: unknown
+    event: houliang-jianli
+    note: 吕光西征归据姑臧建后凉，河西安定，与前后秦分立
+    sources:
+      - work: 晋书
+        part: 吕光载记
+        kind: classic
+    personalActivity: true
 ---
 
 吕光字世明，略阳氐人，父吕婆楼辅佐苻坚，官至太尉。史载他十岁时与童伴演习战阵，被推为首领；成年后沉毅凝重、宽简有度，王猛称他不同常人，举荐他出仕，吕光历任美阳令、鹰扬将军。随王猛征张平时，他在铜壁刺中张平养子蠔，威名显著；苻双在秦州反叛，吕光与王鉴讨伐，持重待苟兴粮尽而退，随后击败苟兴。其后他随王猛灭慕容暐，封都亭侯。

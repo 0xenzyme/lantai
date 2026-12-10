@@ -24,7 +24,44 @@
       "lane": "general"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "nie-shi-cheng",
+      "target": "song-qing",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "《清史稿》卷467：「與宋慶、董福祥、袁世凱並為統帥」。北洋武卫军成立，聂士成与宋庆等分统诸军；此前宋庆接统诸军时也曾遣聂士成守虎山。"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "liu-ming-chuan",
+      "target": "nie-shi-cheng",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "《清史稿》卷467：「從劉銘傳分援江、浙、閩、皖」。聂士成入淮军后随刘铭传出援四省。"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "nie-shi-cheng",
+      "target": "rong-lu",
+      "type": "contact",
+      "directed": false,
+      "notes": [
+        "《清史稿》卷467：「榮祿慮激變，馳書慰解之，士成覆書曰」。荣禄致书聂士成，聂复信陈说对拳乱的判断。"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "aliases": [
@@ -36,6 +73,20 @@
       "work": "清史稿",
       "part": "卷467·聂士成传",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "刘铭传",
+      "personId": "liu-ming-chuan"
+    },
+    {
+      "text": "宋庆",
+      "personId": "song-qing"
+    },
+    {
+      "text": "荣禄",
+      "personId": "rong-lu"
     }
   ],
   "proseLinks": {

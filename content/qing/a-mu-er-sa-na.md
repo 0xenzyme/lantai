@@ -6,10 +6,12 @@ profile: full
 gender: male
 polity:
   - mongol
+categories:
+  - warlord
+primary: warlord
 birthAccuracy: unknown
-death: 1758
-deathAccuracy: approx
-deathNote: 生年无考。清史稿卷153作乾隆二十三年（1758）春正月俄人献叛人阿睦尔撒纳尸；尸至之年为活动下限，非寿数。raw/清/清史稿/卷153.md:38
+deathAccuracy: unknown
+deathNote: 乾隆二十三年俄方送验遗体，不能以验尸之年定卒年。
 title: 准噶尔叛附首领
 sources:
   - work: 清史稿
@@ -17,6 +19,7 @@ sources:
     kind: classic
 experiences:
   - id: a-mu-er-sa-na-xiangqing-1754
+    personalActivity: true
     label: 率部众来降封亲王
     year: 1754
     yearAccuracy: exact
@@ -26,6 +29,7 @@ experiences:
         part: 卷11·高宗本纪
         kind: classic
   - id: a-mu-er-sa-na-zheng-dawaqi-1755
+    personalActivity: true
     label: 将六千人先行征达瓦齐
     year: 1755
     yearAccuracy: exact
@@ -38,6 +42,7 @@ experiences:
         part: 卷312·班第传
         kind: classic
   - id: a-mu-er-sa-na-pan-wulonggu-1755
+    personalActivity: true
     label: 觊总统四部叛于乌陇古
     year: 1755
     yearAccuracy: exact

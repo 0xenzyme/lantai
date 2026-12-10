@@ -120,6 +120,7 @@ experiences:
         part: 卷095·艺术传·鸠摩罗什
         kind: classic
   - id: gui-ci
+    personalActivity: true
     label: 苻坚遣吕光西伐龟兹，罗什被获
     year: 384
     yearAccuracy: exact
@@ -168,6 +169,7 @@ experiences:
         part: 卷112·晋纪三十四
         kind: classic
   - id: jiangjing
+    personalActivity: true
     label: 为姚兴及群臣讲经
     year: 405
     yearAccuracy: exact

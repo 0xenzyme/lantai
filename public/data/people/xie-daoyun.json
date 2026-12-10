@@ -57,12 +57,38 @@
       "topicIds": [
         "liangjin"
       ]
+    },
+    {
+      "source": "xie-daoyun",
+      "target": "xie-xuan",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "谢道韫与谢玄均为谢奕子女。道韫曾当面问谢玄为什么学业没有长进。（晋书卷七十九·谢玄传、卷九十六·王凝之妻谢氏传）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "wang-ningzhi",
+      "target": "xie-daoyun",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "王凝之与谢道韫是夫妻。孙恩攻会稽时，凝之遇害，道韫持刀出门自卫。（晋书卷九十六·列女传）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
     }
   ],
   "events": [],
   "collections": [
     "lidai-nvshiren",
-    "chenjun-xieshi"
+    "langya-wangshi",
+    "chenjun-xieshi",
+    "lidai-nvzuozhe"
   ],
   "works": [
     {
@@ -76,7 +102,15 @@
           "part": "卷35·经籍志·别集",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王凝之",
+            "personId": "wang-ningzhi"
+          }
+        ]
+      }
     }
   ],
   "experiences": [
@@ -103,6 +137,7 @@
     },
     {
       "id": "kuaiji-huwai",
+      "personalActivity": true,
       "label": "会稽陷落，护下外孙",
       "year": 399,
       "yearAccuracy": "exact",
@@ -118,7 +153,15 @@
           "part": "卷10·安帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王凝之",
+            "personId": "wang-ningzhi"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -133,10 +176,29 @@
       "kind": "classic"
     }
   ],
+  "familyLinks": [
+    {
+      "collectionId": "langya-wangshi",
+      "kind": "related",
+      "role": "姻亲：王凝之之妻"
+    },
+    {
+      "collectionId": "chenjun-xieshi",
+      "kind": "member"
+    }
+  ],
   "bioLinks": [
     {
       "text": "谢安",
       "personId": "xie-an"
+    },
+    {
+      "text": "王凝之",
+      "personId": "wang-ningzhi"
+    },
+    {
+      "text": "谢玄",
+      "personId": "xie-xuan"
     },
     {
       "text": "王献之",

@@ -30,6 +30,8 @@ relations:
   - source: yang-lian
     target: zuo-guangdou
     type: peer
+events:
+  - donglin-dangjin
 dynasties:
   - ming
 views:
@@ -37,6 +39,7 @@ views:
   - members
   - timeline
   - relations
+  - events
 defaultView: overview
 sources:
   - work: 明史

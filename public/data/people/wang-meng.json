@@ -96,6 +96,14 @@
   "events": [
     {
       "id": "huanwen-beifa",
+      "activityDate": {
+        "year": 354,
+        "yearAccuracy": "exact",
+        "yearNote": "永和十年（354）二月己丑桓温帅师伐关中（《晋书·穆帝纪》），为三次北伐之始。中国纪年口径。",
+        "endYear": 369,
+        "endYearAccuracy": "exact",
+        "endYearNote": "太和四年（369）第三次北伐：夏四月庚戌出师伐慕容暐，九月戊子至枋头、丙申焚舟而归，辛丑慕容垂追败温后军于襄邑（《晋书·海西公纪》）。"
+      },
       "roles": [
         "person"
       ]
@@ -105,6 +113,36 @@
   "aliases": [
     "王猛",
     "王景略"
+  ],
+  "experiences": [
+    {
+      "id": "huanwen-beifa",
+      "label": "桓温北伐",
+      "yearAccuracy": "unknown",
+      "event": "huanwen-beifa",
+      "note": "三次皆未定中原：354年入关中粮尽退，356年一度收复洛阳（旋复失），369年枋头大败；桓温威望受挫后转谋废立",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "王猛载记",
+          "kind": "classic"
+        }
+      ],
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "桓温",
+            "personId": "huan-wen"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      }
+    }
   ],
   "sources": [
     {

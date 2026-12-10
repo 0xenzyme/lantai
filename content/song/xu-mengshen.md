@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - song
+categories:
+  - historian
+primary: historian
 birthAccuracy: unknown
 death: 1205
 deathAccuracy: exact

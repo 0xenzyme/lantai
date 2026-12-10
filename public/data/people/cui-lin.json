@@ -114,10 +114,23 @@
       "topicIds": [
         "sanguo"
       ]
+    },
+    {
+      "source": "cui-hong-xuanbo",
+      "target": "cui-lin",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "崔宏（崔玄伯）是魏司空崔林的六世孙。（魏书卷二十四·崔玄伯传）"
+      ],
+      "topicIds": []
     }
   ],
   "events": [],
-  "collections": [],
+  "collections": [
+    "fanyang-lushi",
+    "qinghe-cuishi"
+  ],
   "aliases": [
     "崔林",
     "崔德儒"
@@ -276,6 +289,17 @@
       "work": "资治通鉴",
       "part": "卷七十四·魏纪六",
       "kind": "classic"
+    }
+  ],
+  "familyLinks": [
+    {
+      "collectionId": "fanyang-lushi",
+      "kind": "related",
+      "role": "清河崔氏成员，卢毓向魏明帝举荐的司徒人选之一"
+    },
+    {
+      "collectionId": "qinghe-cuishi",
+      "kind": "member"
     }
   ],
   "bioLinks": [

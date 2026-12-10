@@ -12,6 +12,10 @@
   "tags": [
     "元"
   ],
+  "categories": [
+    "consort"
+  ],
+  "primary": "consort",
   "polity": [
     "yuan"
   ],
@@ -25,7 +29,20 @@
       "lane": "consort"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "bo-yan-hu-du",
+      "target": "shun-di",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "伯颜忽都在至元三年受册为顺帝皇后。（《元史》卷114）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "experiences": [

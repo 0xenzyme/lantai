@@ -12,9 +12,7 @@ categories:
 primary: classics
 birthAccuracy: unknown
 birthNote: 生年不详
-death: -141
-deathAccuracy: approx
-deathNote: 卒年不详。《史记·儒林列传》仅称「孝景时为博士，以老归教授」；景帝卒年（前 141）为可见活动下限，非寿数。
+deathAccuracy: unknown
 title: 公羊春秋，齐人所宗
 tags:
   - 西汉
@@ -35,9 +33,8 @@ sources:
 experiences:
   - id: boshi
     label: 治《公羊春秋》，为景帝博士
-    year: -150
-    yearAccuracy: approx
-    yearNote: 胡毋生为景帝博士在景帝之世，约前 150 年前后。
+    yearAccuracy: unknown
+    yearNote: 《汉书》只记胡毋生为景帝博士，未系年。
     place: 长安
     note: 胡毋生字子都，齐人也。治《公羊春秋》，为景帝博士。
     sources:
@@ -55,9 +52,8 @@ experiences:
         kind: classic
   - id: guijiao-yuqi
     label: 年老归教于齐，齐言《春秋》者宗事之
-    year: -145
-    yearAccuracy: approx
-    yearNote: 胡毋生年老归教于齐，在景帝中后期。
+    yearAccuracy: unknown
+    yearNote: 《汉书》仅记年老归齐授徒，未说在景帝中后期。
     place: 齐
     note: 胡毋生年老，归教于齐，齐之言《春秋》者宗事之，公孙弘亦颇受焉。而董生为江都相，自有传。
     sources:

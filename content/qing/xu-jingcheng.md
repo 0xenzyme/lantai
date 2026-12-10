@@ -6,10 +6,14 @@ profile: full
 gender: male
 polity:
   - qing
+categories:
+  - diplomat
+  - official
+primary: diplomat
 birthAccuracy: unknown
 death: 1900
-deathAccuracy: approx
-deathNote: 本传不载生卒年。清史稿卷466仅作「二十三年，调充德国使臣」，二十三年指光绪二十三年（1897）；卒年 1900 为候选台账约略系年（庚子之变），本库引句无明文，非寿数。raw/清/清史稿/卷466.md:28
+deathAccuracy: exact
+deathNote: 《清史稿》卷466记庚子年联军迫近京畿时，许景澄以主和获罪，被处死。
 title: 晚清外交使臣，庚子殉难
 sources:
   - work: 清史稿

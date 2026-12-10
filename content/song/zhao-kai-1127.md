@@ -6,15 +6,27 @@ profile: full
 gender: male
 polity:
   - song
+categories:
+  - royal-kin
+primary: royal-kin
 birthAccuracy: unknown
-death: 1127
-deathAccuracy: approx
-deathNote: 卒年無明載；《續資治通鑑》卷97記靖康二年（1127）趙楷在青城齋宮並隨諸皇子被金人帶出（raw/通代/續資治通鑑/卷097.md:394），以1127年為活動下限、非卒年。
+deathAccuracy: unknown
 title: 徽宗三子郓王楷
 sources:
   - work: 宋史
     part: 宗室三
     kind: classic
+experiences:
+  - id: year-1127-record
+    label: 随诸皇子被金军带出
+    year: 1127
+    yearAccuracy: exact
+    personalActivity: true
+    note: 靖康二年，赵楷在青城斋宫，后与诸皇子一同被金人带出。
+    sources:
+      - work: 續資治通鑑
+        part: 卷097
+        kind: classic
 ---
 
 《宋史》卷246称赵楷为徽宗第三子，《续资治通鉴》卷93则称第二子；本传记其初名焕。卷243《王贵妃传》记，母亲王氏原为押班，徽宗即位后封平昌郡君，后进位至贵妃，并生郓王楷；王氏于政和七年九月薨，谥懿肃。起初封魏国公，后来进封高密郡王、嘉王，历任奉宁、镇安、镇东、武宁、保平、荆南、宁江、剑南西川、镇南、河东、宁海等十一镇节度使。

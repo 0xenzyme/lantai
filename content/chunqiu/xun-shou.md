@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - jin-guo
+categories:
+  - qingshi
+primary: qingshi
 birthAccuracy: unknown
-death: -585
-deathAccuracy: approx
-deathNote: 卒年不详，取鲁成公六年（前585）劝止晋军深入蔡地为活动下限（非寿数）；《左传》未记其卒年。
+deathAccuracy: unknown
 title: 晋卿，知庄子
 sources:
   - work: 春秋左傳正義
@@ -52,6 +53,7 @@ experiences:
       - work: 春秋左傳正義
         part: 成公六年
         kind: classic
+    personalActivity: true
   - id: visits-qi-to-fetch-bride
     label: 如齐迎女
     year: -586

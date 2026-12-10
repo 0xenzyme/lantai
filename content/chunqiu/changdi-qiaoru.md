@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - di
+categories:
+  - vassal
+primary: vassal
 birthAccuracy: unknown
 death: -616
 deathAccuracy: exact

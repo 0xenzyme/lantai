@@ -1,0 +1,81 @@
+{
+  "id": "wang-ningzhi",
+  "name": "王凝之",
+  "display": "王凝之",
+  "birthAccuracy": "unknown",
+  "death": 399,
+  "deathAccuracy": "exact",
+  "deathNote": "《资治通鉴》卷一百一十一隆安三年载，孙恩攻会稽，王凝之遇害。",
+  "title": "会稽内史，王羲之子、谢道韫之夫",
+  "categories": [
+    "official"
+  ],
+  "primary": "official",
+  "polity": [
+    "jin"
+  ],
+  "gender": "male",
+  "contractVersion": 1,
+  "profile": "brief",
+  "topics": [
+    {
+      "id": "liangjin",
+      "title": "两晋 · 十六国",
+      "lane": "dongjin"
+    }
+  ],
+  "relations": [
+    {
+      "source": "wang-ningzhi",
+      "target": "wang-xizhi",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "会稽内史王凝之是王羲之之子。（晋书卷八十·王羲之传）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "wang-ningzhi",
+      "target": "xie-daoyun",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "王凝之与谢道韫是夫妻。孙恩攻会稽时，凝之遇害，道韫持刀出门自卫。（晋书卷九十六·列女传）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    }
+  ],
+  "events": [],
+  "collections": [
+    "langya-wangshi",
+    "chenjun-xieshi"
+  ],
+  "sources": [
+    {
+      "work": "晋书",
+      "part": "卷八十·王羲之传附凝之；卷九十六·列女传",
+      "kind": "classic"
+    },
+    {
+      "work": "资治通鉴",
+      "part": "卷一百一十一·晋安帝隆安三年",
+      "kind": "classic"
+    }
+  ],
+  "familyLinks": [
+    {
+      "collectionId": "langya-wangshi",
+      "kind": "member"
+    },
+    {
+      "collectionId": "chenjun-xieshi",
+      "kind": "related",
+      "role": "姻亲，谢道韫之夫、王羲之之子"
+    }
+  ]
+}

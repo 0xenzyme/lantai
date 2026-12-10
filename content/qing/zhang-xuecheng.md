@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - qing
+categories:
+  - historian
+primary: historian
 birthAccuracy: unknown
 birthPlaceId: shaoxing
 deathAccuracy: unknown
@@ -31,6 +34,7 @@ works:
         kind: classic
 experiences:
   - id: zhang-xuecheng-jinshi
+    personalActivity: true
     label: 乾隆四十三年进士
     year: 1778
     yearAccuracy: exact

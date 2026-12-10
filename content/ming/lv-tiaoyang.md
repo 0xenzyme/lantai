@@ -10,12 +10,8 @@ categories:
   - chancellor
   - official
 primary: chancellor
-birth: 1572
-birthAccuracy: approx
-birthNote: 《明史》无其专传，生卒皆不载；宰辅年表系隆庆六年六月以礼部尚书兼文渊阁大学士入，本纪系六月壬午，此为入阁之年（1572），非生年。
-death: 1578
-deathAccuracy: approx
-deathNote: 本纪系万历六年秋七月乙卯致仕，宰辅年表同月书「以病回籍」，此后《明史》不见其行事；以该年（1578）为活动下限，非寿数。
+birthAccuracy: unknown
+deathAccuracy: unknown
 title: 万历初年内阁次辅
 tags:
   - 明
@@ -52,6 +48,7 @@ experiences:
       - work: 明史
         part: 卷112·七卿年表二
         kind: classic
+    personalActivity: true
   - id: lv-tiaoyang-jiaxian-1572-1578
     label: 历晋宫保至少傅、建极殿大学士
     year: 1572
@@ -93,6 +90,7 @@ experiences:
       - work: 明史
         part: 卷110·宰辅年表二
         kind: classic
+    personalActivity: true
   - id: lv-tiaoyang-xiezhen-1578
     label: 居正还朝后谢政，七月致仕回籍
     year: 1578
@@ -109,6 +107,7 @@ experiences:
       - work: 明史
         part: 卷219·马自强传
         kind: classic
+    personalActivity: true
 ---
 
 《明史》没有吕调阳的专传，他的行事散见于神宗本纪、宰辅年表和张居正、于慎行、马自强诸传。隆庆六年（1572）四月，吕调阳出任礼部尚书。五月穆宗驾崩，六月神宗即位，罢首辅高拱，张居正代为首辅；大学士高仪随即病卒，壬午日，以礼部尚书吕调阳兼文渊阁大学士，预机务；八月，晋太子少保、武英殿大学士。此后六年，他在阁中的位次仅次于居正。

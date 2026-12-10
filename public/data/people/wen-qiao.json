@@ -135,12 +135,28 @@
   "events": [
     {
       "id": "sujun-zhiluan",
+      "activityDate": {
+        "year": 327,
+        "yearAccuracy": "exact",
+        "yearNote": "《晋书·成帝纪》：咸和二年（327）十一月，豫州刺史祖约、历阳太守苏峻等反。year 取中国纪年 327（咸和二年）。",
+        "endYear": 329,
+        "endYearAccuracy": "exact",
+        "endYearNote": "咸和四年（329）二月丙戌，诸军攻石头，苏逸大败，滕含奉成帝于温峤舟；丁亥大赦，乱平；三月陶侃为太尉、郗鉴为司空、温峤为骠骑将军，庾亮出镇芜湖。"
+      },
       "roles": [
         "person"
       ]
     },
     {
       "id": "wangdun-zhiluan",
+      "activityDate": {
+        "year": 322,
+        "yearAccuracy": "exact",
+        "yearNote": "《晋书·元帝纪》：永昌元年正月戊辰，大将军王敦举兵于武昌，以诛刘隗为名，龙骧将军沈充帅众应之。year 取中国纪年 322（永昌元年）。",
+        "endYear": 324,
+        "endYearAccuracy": "exact",
+        "endYearNote": "太宁二年（324）七月壬申朔，敦遣兄含及钱凤、周抚、邓岳等水陆五万至于南岸；越城之战王师大破之，王敦愤惋而死；丙申贼烧营宵遁，丁酉帝还宫大赦，分遣诸将追其党与悉平。"
+      },
       "roles": [
         "person"
       ]
@@ -149,6 +165,72 @@
   "collections": [],
   "aliases": [
     "温峤"
+  ],
+  "experiences": [
+    {
+      "id": "wangdun-zhiluan",
+      "label": "王敦之乱",
+      "yearAccuracy": "unknown",
+      "event": "wangdun-zhiluan",
+      "note": "王敦两度犯阙，明帝太宁二年讨平，敦党悉平；皇权与门阀方镇以武力再平衡",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "温峤传",
+          "kind": "classic"
+        },
+        {
+          "work": "晋书",
+          "part": "成帝纪",
+          "kind": "classic"
+        }
+      ],
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王敦",
+            "personId": "wang-dun"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sujun-zhiluan",
+      "label": "苏峻之乱",
+      "yearAccuracy": "unknown",
+      "event": "sujun-zhiluan",
+      "note": "苏峻战死，咸和四年二月余党败灭，成帝反正；台城宫阙焚毁，陶侃、郗鉴、温峤论功分镇，庾亮外镇芜湖",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "温峤传",
+          "kind": "classic"
+        },
+        {
+          "work": "晋书",
+          "part": "成帝纪",
+          "kind": "classic"
+        }
+      ],
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "苏峻",
+            "personId": "su-jun"
+          },
+          {
+            "text": "陶侃",
+            "personId": "tao-kan"
+          },
+          {
+            "text": "庾亮",
+            "personId": "yu-liang"
+          }
+        ]
+      }
+    }
   ],
   "sources": [
     {

@@ -18,7 +18,7 @@ import { escapeHtml } from './escape';
 import { formatYear } from './format';
 import { icon } from './icons';
 import type { CollectionShareCardPayload, ComparisonShareCardPayload } from './share-cards';
-import type { CollectionDetail, CollectionRouteStep, CollectionView, Person, PersonWork } from '../types';
+import type { CollectionDetail, CollectionRouteStep, CollectionView, Person, PersonWork, WorkKind } from '../types';
 import {
   availableCollectionViews,
   COLLECTION_VIEW_NAMES,
@@ -38,12 +38,13 @@ import {
   type CollectionWorksResult,
 } from './collection-views';
 
-export const WORK_KIND_NAMES: Record<string, string> = {
+export const WORK_KIND_NAMES: Record<WorkKind, string> = {
   poetry: '诗歌',
   prose: '文章',
   calligraphy: '书法',
   painting: '绘画',
   music: '音乐',
+  drama: '戏曲',
   book: '著述',
   other: '其他',
 };
@@ -65,12 +66,30 @@ function collectionLifeDates(person: Person): string {
 }
 
 function memberList(collection: CollectionDetail, members: CollectionMemberRecord[], searchable = false): string {
-  return `<ol class="lt-collection-member-list" data-reading-links${searchable ? ' id="collection-roster-list"' : ''}>${members
+  return `<ol class="lt-collection-member-list">${members
     .map(
       ({ person, order, role, featured }) =>
         `<li id="collection-member-${encodeURIComponent(person.id)}" data-member-id="${escapeHtml(person.id)}"${searchable ? ` data-roster-name="${escapeHtml(person.name)}" data-roster-aliases="${escapeHtml(JSON.stringify(person.aliases ?? []))}"` : ''}><span class="lt-data">${String(order).padStart(2, '0')}</span><div><div class="lt-member-heading">${personLink(collection, person.id)}${featured ? '<span class="lt-tag">代表成员</span>' : ''}</div>${searchable ? '<p class="lt-roster-match" hidden></p>' : ''}<span class="lt-data">${collectionLifeDates(person)}</span>${role ? `<p>${linkedProse(collection, `member:${person.id}`, role)}</p>` : ''}${person.title ? `<p class="lt-section-note">${escapeHtml(person.title)}</p>` : ''}${accuracyNote(person.birthAccuracy, person.birthNote, '生')}${accuracyNote(person.deathAccuracy, person.deathNote, '卒')}</div></li>`,
     )
     .join('')}</ol>`;
+}
+
+function memberRoster(collection: CollectionDetail, members: CollectionMemberRecord[], searchable: boolean): string {
+  if (!collection.memberGroups?.length) return memberList(collection, members, searchable);
+
+  const groups = collection.memberGroups.map((group) => {
+    const people = members.filter((member) => member.groupId === group.id);
+    return `<section class="lt-member-group" data-roster-group aria-label="${escapeHtml(group.name)}">
+      <h3>${escapeHtml(group.name)}</h3><p class="lt-section-note">${escapeHtml(group.basis)}</p>${expandableSources(group.sources)}
+      ${memberList(collection, people, searchable)}</section>`;
+  });
+  const others = members.filter((member) => !member.groupId);
+  if (others.length) {
+    groups.push(
+      `<section class="lt-member-group" data-roster-group aria-label="其他成员"><h3>其他成员</h3>${memberList(collection, others, searchable)}</section>`,
+    );
+  }
+  return groups.join('');
 }
 
 function featuredMemberList(collection: CollectionDetail, members: CollectionMemberRecord[]): string {
@@ -282,12 +301,12 @@ function timelineChart(collection: CollectionDetail, members: CollectionMemberRe
 function timeline(collection: CollectionDetail): string {
   const timelineUrl = collectionTimelineUrl(collection);
   const members = timelineMembers(collection);
-  return `<section class="lt-section" aria-labelledby="collection-timeline"><div class="lt-section-heading"><h2 id="collection-timeline">人物年表</h2>${timelineUrl ? `<a class="lt-button" href="${timelineUrl}" data-timeline-link>在完整年表中查看 →</a>` : ''}</div><p class="lt-section-note">按生年排列；缺生年时使用已有卒年定位。约略、异说和不详保留原有精度。</p>${timelineChart(collection, members.dated)}${members.undated.length ? `<section class="lt-undated-members"><h3>年份待考</h3><p class="lt-section-note">以下成员没有可定位的生卒年，不绘制生命线。</p>${memberList(collection, members.undated)}</section>` : ''}</section>`;
+  return `<section class="lt-section" aria-labelledby="collection-timeline"><div class="lt-section-heading"><h2 id="collection-timeline">人物年表</h2>${timelineUrl ? `<a class="lt-button" href="${timelineUrl}" data-timeline-link>在完整年表中查看 →</a>` : ''}</div><p class="lt-section-note">按生年排列；缺生年时使用已有卒年定位。约略、异说和不详保留原有精度。</p>${timelineChart(collection, members.dated)}${members.undated.length ? `<section class="lt-undated-members" data-reading-links><h3>年份待考</h3><p class="lt-section-note">以下成员没有可定位的生卒年，不绘制生命线。</p>${memberList(collection, members.undated)}</section>` : ''}</section>`;
 }
 
 function relationEvidence(relation: CollectionDetail['resolvedRelations'][number], library: SiteLibrary): string {
   const sources = relation.topicIds.map((id) => library.catalog?.topics.find((topic) => topic.id === id)?.title ?? id);
-  return `${relation.since !== undefined ? `<span class="lt-data">${formatYear(relation.since)}</span>` : ''}${relation.notes.map((note) => `<p>${escapeHtml(note)}</p>`).join('')}<small>来源专题：${sources.map(escapeHtml).join('、')}</small>`;
+  return `${relation.since !== undefined ? `<span class="lt-data">${formatYear(relation.since)}</span>` : ''}${relation.notes.map((note) => `<p>${escapeHtml(note)}</p>`).join('')}${sources.length ? `<small>来源专题：${sources.map(escapeHtml).join('、')}</small>` : ''}`;
 }
 
 function relationList(collection: CollectionDetail, state: CollectionViewState, library: SiteLibrary): string {
@@ -711,7 +730,7 @@ export function renderCollectionDetail(
     members: () => {
       const members = orderedCollectionMembers(collection);
       const searchable = members.length >= 10;
-      return `<section class="lt-section" aria-labelledby="collection-members"${searchable ? ' data-person-roster="collection"' : ''}><h2 id="collection-members">系列人物 <span class="lt-data">${members.length} 位</span></h2>${listBasis(collection)}<p class="lt-section-note">按编辑阅读顺序排列；成员顺序不表示连续师承或影响关系。</p>${searchable ? rosterSearchBar('collection-roster-list', '群像成员名录', '成员', members.length) : ''}${memberList(collection, members, searchable)}</section>${relatedPeopleSection(collection)}`;
+      return `<section class="lt-section" aria-labelledby="collection-members"${searchable ? ' data-person-roster="collection"' : ''}><h2 id="collection-members">系列人物 <span class="lt-data">${members.length} 位</span></h2>${listBasis(collection)}${collection.memberGroups?.length ? '' : '<p class="lt-section-note">按编辑阅读顺序排列；成员顺序不表示连续师承或影响关系。</p>'}${searchable ? rosterSearchBar('collection-roster-list', '群像成员名录', '成员', members.length) : ''}<div id="collection-roster-list" data-reading-links>${memberRoster(collection, members, searchable)}</div></section>${relatedPeopleSection(collection)}`;
     },
     timeline: () => timeline(collection),
     relations: () => relations(collection, state, library),

@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - yuan
+categories:
+  - warlord
+primary: warlord
 birthAccuracy: unknown
 death: 1368
 deathAccuracy: approx

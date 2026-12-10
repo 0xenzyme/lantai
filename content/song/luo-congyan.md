@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - song
+categories:
+  - neo-confucian
+primary: neo-confucian
 birthAccuracy: unknown
-death: 1127
-deathAccuracy: approx
-deathNote: 此年为可见活动年（活动年），非卒年、非寿数。靖康中拟献《遵尧录》（raw/宋/宋史/卷428.md:115）。本传「绍兴中卒」，无年次。靖康中系二年。
+deathAccuracy: unknown
 title: 杨时高弟，豫章先生
 sources:
   - work: 宋史

@@ -12,9 +12,7 @@ categories:
 primary: classics
 birthAccuracy: unknown
 birthNote: 生年不详。武帝初以贤良征时「固已九十余」，据此上推约生于前 230 年前后。
-death: -140
-deathAccuracy: approx
-deathNote: 卒年不详。《史记·儒林列传》：「今上初即位，复以贤良征固……罢归之。时固已九十余矣。」建元元年（前 140）为被征之年，非卒年。
+deathAccuracy: unknown
 title: 齐诗博士，刺豕而守正
 tags:
   - 西汉
@@ -75,6 +73,7 @@ experiences:
       - work: 史记
         part: 卷121·儒林列传
         kind: classic
+    personalActivity: true
   - id: jie-gongsunhong
     label: 诫公孙弘「务正学以言，无曲学以阿世」
     year: -140
@@ -85,6 +84,7 @@ experiences:
       - work: 史记
         part: 卷121·儒林列传
         kind: classic
+    personalActivity: true
 ---
 
 辕固生，齐人也。以治《诗》，孝景时为博士。与黄生争论景帝前：黄生曰「汤武非受命，乃弑也」；辕固生曰：「不然。夫桀纣虐乱，天下之心皆归汤武，汤武与天下之心而诛桀纣，桀纣之民不为之使而归汤武，汤武不得已而立，非受命为何？」黄生以「冠虽敝必加于首，履虽新必关于足」明上下之分；辕固生曰：「必若所云，是高帝代秦即天子之位，非邪？」于是景帝曰：「食肉不食马肝，不为不知味；言学者无言汤武受命，不为愚。」遂罢。是后学者莫敢明受命放杀者。

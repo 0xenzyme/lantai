@@ -12,6 +12,8 @@ placeIds:
   - changan
 polity:
   - tang
+people:
+  - li-ang
 result: 文宗诛宦官计划失败，宦官控制禁军与朝政进一步巩固
 aliases:
   - 甘露之变

@@ -10,12 +10,8 @@ categories:
   - chancellor
   - official
 primary: chancellor
-birth: 1619
-birthAccuracy: approx
-birthNote: 本传不载生年，只云「万历四十七年进士」；此系登第之年（1619），非生年。
-death: 1639
-deathAccuracy: approx
-deathNote: 本传作崇祯十二年去位后「久之，卒于家」；年表十二年二月罢，以该年（1639）为活动下限，非寿数。
+birthAccuracy: unknown
+deathAccuracy: unknown
 title: 崇祯首辅，督师无功
 tags:
   - 明
@@ -29,6 +25,33 @@ sources:
   - work: 明史
     part: 卷23·庄烈帝一
     kind: classic
+experiences:
+  - id: year-1619-record
+    label: 中进士
+    year: 1619
+    yearAccuracy: exact
+    personalActivity: true
+    note: 《明史》记刘宇亮为万历四十七年进士。
+    sources:
+      - work: 明史
+        part: 卷253·张至发传（附刘宇亮）
+        kind: classic
+      - work: 明史
+        part: 卷110·表十一·宰辅年表二
+        kind: classic
+  - id: year-1639-record
+    label: 罢官去位
+    year: 1639
+    yearAccuracy: exact
+    personalActivity: true
+    note: 崇祯十二年二月，刘宇亮罢官；本传记他回家很久以后才去世。
+    sources:
+      - work: 明史
+        part: 卷253·张至发传（附刘宇亮）
+        kind: classic
+      - work: 明史
+        part: 卷110·表十一·宰辅年表二
+        kind: classic
 ---
 
 刘宇亮是绵竹人，万历四十七年（1619）进士，累迁吏部右侍郎。崇祯十年（1637）八月，他升礼部尚书，与傅冠、薛国观同入内阁。史传记其翰林时善击剑、不嗜书，馆阁纂修、直讲、典试均未参与；又称座主钱士升援引他、他排斥同乡王应熊以张扬名声。这些是本传对其品行和升迁的评论。次年六月孔贞运罢归后，他接任首辅。

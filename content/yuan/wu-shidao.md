@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - yuan
+categories:
+  - confucian
+primary: confucian
 birthAccuracy: unknown
-death: 1321
-deathAccuracy: approx
-deathNote: 卒年不详（终于家不系年），取至治元年（1321）登第为活动年，非寿数。依据「登至治元年進士第」（raw/元/元史/卷190.md:124）
+deathAccuracy: unknown
 title: 婺州儒者，明经决狱
 sources:
   - work: 元史
@@ -25,6 +26,7 @@ experiences:
       - work: 元史
         part: 儒学二·吴师道
         kind: classic
+    personalActivity: true
   - id: wu-shidao-gaoyou
     label: 授高邮县丞
     yearAccuracy: unknown

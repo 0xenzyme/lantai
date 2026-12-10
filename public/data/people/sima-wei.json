@@ -61,6 +61,14 @@
   "events": [
     {
       "id": "baxia-zhiluan",
+      "activityDate": {
+        "year": 291,
+        "yearAccuracy": "exact",
+        "yearNote": "《晋书·惠帝纪》：元康元年三月辛卯诛太傅杨骏、贾后矫诏废皇太后，六月矫诏使楚王玮杀汝南王亮、卫瓘后旋诛玮——诸王干政自此始，通史通作 291 年起。",
+        "endYear": 306,
+        "endYearAccuracy": "exact",
+        "endYearNote": "终于光熙元年：东海王越迎惠帝还洛、录尚书事掌政，十一月庚午惠帝崩于显阳殿（儒略历 307-01-08，「或云司马越之鸩」），立怀帝，乱平。endYear 按中国纪年取 306（光熙元年）。"
+      },
       "roles": [
         "person"
       ]
@@ -71,6 +79,50 @@
     "司马玮",
     "楚王玮",
     "司马彦度"
+  ],
+  "experiences": [
+    {
+      "id": "baxia-zhiluan",
+      "label": "八王之乱",
+      "yearAccuracy": "unknown",
+      "event": "baxia-zhiluan",
+      "note": "前后十六年诸王与贾后连环相攻，赵王伦一度篡位；东海王越最终胜出但西晋中央与宗室武力耗竭，直接开启五胡入局与永嘉之乱",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "楚王玮传",
+          "kind": "classic"
+        },
+        {
+          "work": "晋书",
+          "part": "惠帝纪",
+          "kind": "classic"
+        }
+      ],
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "赵王伦",
+            "personId": "sima-lun"
+          },
+          {
+            "text": "东海王",
+            "personId": "sima-yue-donghai"
+          },
+          {
+            "text": "西晋",
+            "kind": "era",
+            "id": "western-jin"
+          },
+          {
+            "text": "永嘉之乱",
+            "kind": "event",
+            "id": "yongjia-zhiluan"
+          }
+        ]
+      }
+    }
   ],
   "sources": [
     {

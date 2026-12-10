@@ -6,10 +6,12 @@ profile: full
 gender: male
 polity:
   - song-guo
+categories:
+  - qingshi
+  - diplomat
+primary: qingshi
 birthAccuracy: unknown
-death: -536
-deathAccuracy: approx
-deathNote: 卒年无载，前536为鲁昭公六年《左传》仍见宋左师向戌活动的下限，仅作活动约位，非确卒年。
+deathAccuracy: unknown
 title: 宋左师，倡弭兵之会
 sources:
   - work: 春秋左傳正義
@@ -64,6 +66,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷43
         kind: classic
+    personalActivity: true
 ---
 
 向戌是宋国左师。鲁襄公十五年（前558年），宋公派他到鲁国聘问，鲁方又与他在刘地结盟。经文记来聘，传文又补充此行是为续旧盟；这次使鲁是传文中较早的明确活动。现存记载没有说明他的生年，也未交代他何时任左师。

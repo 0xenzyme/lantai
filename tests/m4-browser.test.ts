@@ -1,9 +1,10 @@
 import assert from 'node:assert/strict';
 import { spawn, type ChildProcess } from 'node:child_process';
-import { existsSync, mkdirSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import test, { after, before, type TestContext } from 'node:test';
 import { chromium, type Browser, type Locator } from 'playwright';
+import type { RelationGraphIndex } from '../src/types';
 
 const origin = process.env.M4_TEST_ORIGIN ?? 'http://127.0.0.1:5194';
 const screenshotDir = join(process.cwd(), '.impeccable', 'review');
@@ -61,6 +62,39 @@ async function openBrowser(context: TestContext): Promise<Browser> {
   return browser;
 }
 
+test('首页精选不裁切可点标题，短屏同时展示带成员的群像和带年份的纪事', async (t) => {
+  const browser = await openBrowser(t);
+  for (const viewport of [
+    { width: 1440, height: 900 },
+    { width: 393, height: 684 },
+  ]) {
+    const page = await browser.newPage({ viewport, isMobile: viewport.width < 500, hasTouch: viewport.width < 500 });
+    await page.goto(origin);
+    await ready(page);
+    const collection = page.locator('.lt-home-collection-list li').first();
+    const event = page.locator('.lt-home-event-list li').first();
+    assert.match(await collection.innerText(), /萧何、张良、韩信/);
+    assert.match(await event.innerText(), /前 221 年/);
+    for (const item of [collection, event]) {
+      const rect = await item.boundingBox();
+      assert.ok(rect && rect.y >= 0 && rect.y + rect.height <= viewport.height);
+    }
+    const links = page.locator('.lt-home-records h4 a, .lt-home-era-link');
+    assert.equal(await links.count(), 11);
+    for (const link of await links.all()) {
+      // 只滚动文档；scrollIntoView 还会滚动 overflow:hidden 的祖先，掩盖被裁切的标题。
+      const clickable = await link.evaluate((a) => {
+        const top = a.getBoundingClientRect().top + scrollY;
+        window.scrollTo({ top: top - innerHeight / 2, behavior: 'instant' });
+        const r = a.getBoundingClientRect();
+        return document.elementFromPoint(r.x + r.width / 2, r.y + r.height / 2)?.closest('a') === a;
+      });
+      assert.ok(clickable, `精选标题无法点击：${await link.innerText()}`);
+    }
+    await page.close();
+  }
+});
+
 test('M4 Chrome 内容发现、返回、四档视口、异常与年表回归', { timeout: 150_000 }, async (context) => {
   mkdirSync(screenshotDir, { recursive: true });
   const browser = await openBrowser(context);
@@ -71,7 +105,7 @@ test('M4 Chrome 内容发现、返回、四档视口、异常与年表回归', {
   await page.goto(`${origin}/`);
   await ready(page, '.lt-home');
   assert.match(await page.locator('.lt-home-hero').innerText(), /纵横千年，人物相望/);
-  assert.equal(await page.locator('.lt-era-recommendations .lt-era-card').count(), 4);
+  assert.equal(await page.locator('.lt-home-era-list a[data-era-id]').count(), 4);
   assert.equal(await page.locator('main').count(), 1);
   const headerSearch = page.getByRole('search', { name: '顶栏搜索' });
   await headerSearch.getByRole('searchbox').fill('李白');
@@ -308,7 +342,7 @@ test('M4 Chrome 内容发现、返回、四档视口、异常与年表回归', {
   await page.locator('[data-retry="eras"]').click();
   await page.unroute('**/data/eras.json');
   await page.locator('[data-retry="eras"]').click();
-  await ready(page, '.lt-era-recommendations .lt-era-card');
+  await ready(page, '.lt-home-era-list a[data-era-id]');
   await page.route('**/data/people.json', (route) => route.fulfill({ status: 500, body: 'failed' }));
   await page.goto(`${origin}/people`);
   await page.waitForFunction(() => document.querySelector('.lt-state-page')?.textContent?.includes('暂时无法加载页面'));
@@ -681,6 +715,11 @@ for (const mobile of [false, true]) {
 }
 
 test('跨朝代人物大图：多重关系、单一关系和稠密网在桌面与触屏都可读', async (t) => {
+  const { edges } = JSON.parse(readFileSync('public/data/relations-graph.json', 'utf8')) as RelationGraphIndex;
+  const direct = edges.filter((edge) => edge.source === 'cao-cao' || edge.target === 'cao-cao');
+  const neighbors = new Set(direct.map((edge) => (edge.source === 'cao-cao' ? edge.target : edge.source)));
+  const neighborEdges = edges.filter((edge) => neighbors.has(edge.source) && neighbors.has(edge.target));
+  assert.ok(neighbors.size >= 80 && neighborEdges.length >= 200, '曹操应覆盖八十位以上关联人物和至少两百条邻人关系');
   const browser = await openBrowser(t);
   for (const mobile of [false, true]) {
     const page = await browser.newPage({
@@ -758,11 +797,13 @@ test('跨朝代人物大图：多重关系、单一关系和稠密网在桌面�
       await search.fill('大燕皇帝');
     }
 
-    await open('cao-cao', '曹操', 82);
-    await dialog.getByText('82 位关联人物 · 84 条直接关系 · 201 条人物间关系').waitFor();
-    assert.equal(await net.locator('[data-node-id]').count(), 83);
+    await open('cao-cao', '曹操', neighbors.size);
+    await dialog
+      .getByText(`${neighbors.size} 位关联人物 · ${direct.length} 条直接关系 · ${neighborEdges.length} 条人物间关系`)
+      .waitFor();
+    assert.equal(await net.locator('[data-node-id]').count(), neighbors.size + 1);
     await noOverflow(page);
-    await page.goto(`${origin}/people/a-gu-bai`);
+    await page.goto(`${origin}/people/bi-sheng`);
     await ready(page);
     assert.equal(await expand.count(), 0);
     assert.deepEqual(errors, []);
@@ -927,6 +968,7 @@ test('人物简介内链：从刘启读西汉窦太后，再回到原年表', as
 
     await page.goto(origin + source);
     const bio = page.locator('#card.show [data-person-bio="liu-qi"]');
+    if (mobile) await activate(page.getByRole('button', { name: '展开资料' }));
     const mother = bio.getByRole('link', { name: '窦太后', exact: true });
     await mother.waitFor();
     const snippet = await bio.innerText();
@@ -945,7 +987,7 @@ test('人物简介内链：从刘启读西汉窦太后，再回到原年表', as
     assert.match(snippet, /与匈奴约和亲/);
     assert.equal(await bio.getByRole('link').filter({ hasText: '匈奴' }).count(), 0);
     const timelineUrl = page.url();
-    await mother.scrollIntoViewIfNeeded();
+    await mother.evaluate((link) => link.scrollIntoView({ block: 'center', behavior: 'instant' }));
     if (!mobile) await mother.focus();
     const cardTop = await page.locator('#card-body').evaluate((card) => card.scrollTop);
     assert.ok(cardTop > 0, '从卡片中段进入列传');
@@ -1118,7 +1160,7 @@ test('纪事与群像：按唐代组合筛选，详情返回同一结果和阅�
     });
     for (const [kind, key, id, name, count] of [
       ['events', 'type', 'rebellion', '安史之乱', '4'],
-      ['collections', 'category', 'literature', '盛唐诗人', '5'],
+      ['collections', 'category', 'literature', '盛唐诗人', '6'],
     ]) {
       await page.goto(`${origin}/${kind}`);
       for (const [facet, value] of [

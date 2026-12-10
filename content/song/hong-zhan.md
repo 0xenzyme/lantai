@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - song
+categories:
+  - official
+primary: official
 birthAccuracy: unknown
 birthPlaceId: nanjing
 death: 1003

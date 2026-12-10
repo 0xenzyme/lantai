@@ -9,9 +9,7 @@ polity:
 categories:
   - official
 birthAccuracy: unknown
-death: -685
-deathAccuracy: approx
-deathNote: 卒年不详。前685年是有明确纪年的本人活动下限（非寿数）：《左传》庄公九年记鲍叔率师向鲁请讨公子纠，并受管仲、至堂阜解缚。旧录前644年无本人活动证据。
+deathAccuracy: unknown
 title: 齐桓公从亡之臣，力荐管仲
 tags:
   - 齐国
@@ -66,6 +64,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
   - id: baoshuya-xiu-qizheng
     label: 与管仲等协修齐国政事
     yearAccuracy: unknown

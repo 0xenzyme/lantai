@@ -67,6 +67,18 @@
       "topicIds": [
         "nanbei"
       ]
+    },
+    {
+      "source": "li-bao-dunhuang",
+      "target": "li-chong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "李冲是北魏敦煌公李宝的幼子。（魏书卷三十九·李宝传、卷五十三·李冲传）"
+      ],
+      "topicIds": [
+        "nanbei"
+      ]
     }
   ],
   "events": [
@@ -83,7 +95,9 @@
       ]
     }
   ],
-  "collections": [],
+  "collections": [
+    "longxi-lishi"
+  ],
   "aliases": [
     "李冲",
     "李思顺"
@@ -162,6 +176,12 @@
       "work": "魏书",
       "part": "李冲传",
       "kind": "classic"
+    }
+  ],
+  "familyLinks": [
+    {
+      "collectionId": "longxi-lishi",
+      "kind": "member"
     }
   ],
   "bioLinks": [

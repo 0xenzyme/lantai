@@ -24,6 +24,8 @@ people:
 result: 定留五百条十二卷，刑网简要，唐律直承此制
 causes:
   - yang-jian-dai-zhou
+consequences:
+  - yonghui-lvshu
 aliases:
   - 开皇新律
 sources:

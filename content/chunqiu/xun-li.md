@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - jin-guo
+categories:
+  - qingshi
+primary: qingshi
 birthAccuracy: unknown
-death: -496
-deathAccuracy: approx
-deathNote: 卒年不详，取前496年鲁定公十四年逼赵氏处置董安于、随后与赵鞅盟为活动下限（非寿数）。旧前497下限只涵盖上一年范、中行之争。
+deathAccuracy: unknown
 title: 晋卿，知文子
 sources:
   - work: 春秋左傳正義
@@ -43,6 +44,7 @@ experiences:
       - work: 春秋左傳正義
         part: 定公十四年
         kind: classic
+    personalActivity: true
 ---
 
 荀跞又作荀栎，称知文子，是晋国知氏之卿。鲁定公十三年，范皋夷因不被范吉射宠信而欲在范氏作乱；梁婴父则受知文子宠信，荀跞想让他成为卿。传文还记韩简子与中行文子相恶、魏襄子与范昭子也不和。卿族之间的多重冲突使晋国政争升为军事争端。

@@ -6,10 +6,13 @@ profile: full
 gender: male
 polity:
   - tang
+categories:
+  - general
+primary: general
 birthAccuracy: unknown
 death: 765
 deathAccuracy: approx
-deathNote: 永泰元年（765）诱合诸蕃入寇，以该年系卒，非寿数明载。 — raw/唐/新唐書/卷224上.md:47
+deathNote: 《新唐书》卷224上将仆固怀恩病死灵武记在永泰元年引兵南下的叙事之中。
 title: 朔方名将，晚节引蕃
 sources:
   - work: 新唐书
@@ -36,6 +39,7 @@ experiences:
       - work: 新唐书
         part: 卷224上·叛臣上
         kind: classic
+    personalActivity: true
 ---
 
 仆固怀恩为铁勒仆骨部人，世袭金微都督。新唐书追叙其家世：铁勒九姓归唐后，祖辈受授金微都督，父乙李啜，怀恩承袭其职。他善战、熟悉边地军情，安禄山起兵后随朔方节度使郭子仪征讨，在云中击贼，又败薛忠义；此后与李光弼等转战河北。肃宗在灵武时，他随子仪赴难，遇同罗叛乱，儿子玢一度被俘归来，怀恩为整肃军令而将其斩杀，部众遂殊死作战，击破敌军。他又奉诏与敦煌王承寀出使回纥请援，回纥应命。

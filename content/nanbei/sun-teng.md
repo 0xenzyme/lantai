@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - bei
+categories:
+  - official
+primary: official
 birth: 481
 birthAccuracy: approx
 birthNote: 生年无史料直书，由卒年与享年虚岁上推。据「武定六年四月薨，時年六十八」raw/北朝/北齊書/卷18.md:24

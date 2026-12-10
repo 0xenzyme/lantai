@@ -164,10 +164,21 @@ export interface TopicDraft {
   relationTypes: RelationType[];
   relations: Relation[];
   events: TimelineEvent[];
+  /** 从统一纪事库选入专题；events 仅保留已冻结的旧内联记录。 */
+  eventIds?: string[];
   views: View[];
 }
 
+/** 分属不同时间轴的亲缘；不为担任关系端点而虚增任何专题的成员。 */
+export interface CrossTopicKin {
+  source: string;
+  target: string;
+  note: string;
+  citation: string;
+}
+
 export interface PipelineData {
+  crossTopicKin?: CrossTopicKin[];
   order: string[];
   regions: VocabFile[];
   eras: VocabFile[];

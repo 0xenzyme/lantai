@@ -18,6 +18,10 @@ placeIds:
   - yangzhou
 polity:
   - jin-chao
+  - song
+  - mongol
+people:
+  - li-quan
 result: 山东义军蹂躏金之腹心，金腹背受敌而亡形日著
 sources:
   - work: 金史

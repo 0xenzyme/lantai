@@ -1,0 +1,57 @@
+{
+  "id": "ma-zhijie",
+  "name": "马知节",
+  "display": "马知节",
+  "birth": 955,
+  "birthAccuracy": "approx",
+  "death": 1019,
+  "deathAccuracy": "exact",
+  "birthNote": "《续资治通鉴》系卒于1019年，《宋史》本传记年六十五，按虚岁逆推约生于955年。",
+  "deathNote": "《续资治通鉴》卷三十四系卒于宋真宗天禧三年八月。",
+  "title": "北宋将领，知州时因许洞用公钱奏除其名",
+  "categories": [
+    "general"
+  ],
+  "primary": "general",
+  "polity": [
+    "song"
+  ],
+  "gender": "male",
+  "contractVersion": 1,
+  "profile": "brief",
+  "topics": [
+    {
+      "id": "song",
+      "title": "宋",
+      "lane": "general"
+    }
+  ],
+  "relations": [
+    {
+      "source": "ma-zhijie",
+      "target": "xu-dong",
+      "type": "contact",
+      "directed": false,
+      "notes": [
+        "许洞移书责马知节，后因使用公钱，被马知节奏请除名。（宋史卷四百四十一·许洞传）"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    }
+  ],
+  "events": [],
+  "collections": [],
+  "sources": [
+    {
+      "work": "续资治通鉴",
+      "part": "卷三十四·真宗天禧三年",
+      "kind": "classic"
+    },
+    {
+      "work": "宋史",
+      "part": "卷二百七十八·马知节传；卷四百四十一·许洞传",
+      "kind": "classic"
+    }
+  ]
+}

@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - song
+categories:
+  - scholar
+primary: scholar
 birthAccuracy: unknown
-death: 1241
-deathAccuracy: approx
-deathNote: 此年为可见活动年（任官年），非卒年、非寿数。淳祐元年举进士（raw/宋/宋史/卷438.md:113）。本传「后二十年卒」所距之召命无年号，不推卒年。
+deathAccuracy: unknown
 activePlaces:
   - huizhou
 title: 著困学纪闻，识拔文天祥
@@ -31,6 +32,17 @@ works:
     sources:
       - work: 宋史
         part: 卷四百三十八·王应麟传
+        kind: classic
+experiences:
+  - id: year-1241-record
+    label: 中进士
+    year: 1241
+    yearAccuracy: exact
+    personalActivity: true
+    note: 《宋史》记王应麟在淳祐元年考中进士。
+    sources:
+      - work: 宋史
+        part: 卷438
         kind: classic
 ---
 

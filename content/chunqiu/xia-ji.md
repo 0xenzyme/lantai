@@ -6,10 +6,11 @@ profile: full
 gender: female
 polity:
   - chen
+categories:
+  - royal-kin
+primary: royal-kin
 birthAccuracy: unknown
-death: -589
-deathAccuracy: approx
-deathNote: 卒年不详。取《春秋左傳正義》成公二年传与《十二诸侯年表》记夏姬随巫臣奔晋的前589年为本人活动约位，非寿数。
+deathAccuracy: unknown
 title: 陈大夫御叔之妻，后随巫臣入晋
 sources:
   - work: 春秋左傳正義
@@ -57,6 +58,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
 ---
 
 夏姬是郑穆公的女儿，嫁给陈国大夫御叔，生子夏征舒。鲁宣公九年（前600年），《左传》记陈灵公与孔宁、仪行父私通夏姬，三人把她的贴身衣物带到朝上相戏。次年，陈灵公在夏氏家饮酒，又当着孔宁、仪行父的面取笑夏征舒像谁。夏征舒随后射杀陈灵公，陈国宫廷的私生活争议由此演成弑君事件。

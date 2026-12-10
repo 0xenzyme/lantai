@@ -20,6 +20,17 @@ sources:
   - work: 清史稿
     part: 关天培传
     kind: classic
+experiences:
+  - id: yapian-zhanzheng
+    label: 鸦片战争
+    yearAccuracy: unknown
+    event: yapian-zhanzheng
+    note: 英人陷定海，白门条约成
+    sources:
+      - work: 清史稿
+        part: 关天培传
+        kind: classic
+    personalActivity: true
 ---
 
 关天培，字滋圃，江苏山阳人，由行伍历升水师副将、苏松镇总兵。道光六年，他督护一百四十余艘海运船抵天津，获优叙；七年擢苏松镇总兵，十三年署江南提督，十四年调任广东水师提督。英船屡入内河，前任提督李增阶因疏防被黜，关天培到任后亲自巡察海口险要，修整虎门、南山、横档炮台，铸造六千斤重炮四十座，并请拨操练、犒赏经费。十八年英人马他伦借查商务来澳，递交文书不合制度，关天培拒绝受理；禁烟后，他与邓廷桢一起缉查烟贩。

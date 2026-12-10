@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - qing
+categories:
+  - classics
+primary: classics
 birth: 1763
 birthAccuracy: exact
 birthPlaceId: yangzhou

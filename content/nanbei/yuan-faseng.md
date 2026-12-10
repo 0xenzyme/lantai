@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - bei
+categories:
+  - royal-kin
+primary: royal-kin
 birth: 454
 birthAccuracy: approx
 birthNote: 生年无史料直书，由卒年与享年虚岁上推。据「大同二年…薨，時年八十三」raw/南朝/梁書/卷39.md:20

@@ -10,9 +10,8 @@ categories:
   - agronomy
 primary: agronomy
 birthAccuracy: unknown
-death: 544
-deathAccuracy: approx
-deathNote: 生卒史无明文。《齐民要术》撰于北魏末，确年无考，通作 533—544 年间成书；思勰自署高阳太守，此后行迹不复可见。取成书上限 544 年作活动下限，非寿数。
+deathAccuracy: unknown
+deathNote: 《齐民要术》成书于北魏末，不能以成书年代定卒年。
 title: 高阳太守，撰《齐民要术》十卷九十二篇
 tags:
   - 南北朝
@@ -40,8 +39,8 @@ works:
         kind: classic
 experiences:
   - id: jia-si-xie-qimin
-    label: 齐民要术成书
     event: qimin-yaoshu
+    label: 齐民要术成书
     yearAccuracy: unknown
     note: 自序称博采经传歌谣，十卷九十二篇，起耕农终醯醢。
     sources:
@@ -50,9 +49,8 @@ experiences:
         kind: classic
   - id: jia-si-xie-office
     label: 任高阳太守
-    year: 536
-    yearAccuracy: approx
-    yearNote: 高阳太守仅见自序署衔，未见除授年月，取北魏分裂前后推此年。
+    yearAccuracy: unknown
+    yearNote: 《齐民要术》序题署后魏高阳太守，仅能证明曾任其职；没有授官年月。
     note: 序署官职，里贯史无明文，以授官推北魏末居高阳任。
     sources:
       - work: 齐民要术

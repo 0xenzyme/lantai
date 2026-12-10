@@ -46,11 +46,11 @@ relations:
     type: ruler-subject
 events:
   - zhu-wen-dai-tang
-  - houtang-mie-liang
+  - houdang-mie-houliang
   - houjin-jianli
   - qidan-mie-houjin
-  - houhan-jianli
-  - houzhou-jianli
+  - liu-zhiyuan-jian-han
+  - guo-wei-jian-zhou
 dynasties:
   - tang
   - wudai
@@ -66,16 +66,16 @@ path:
     event: zhu-wen-dai-tang
     view: events
   - label: 923年：李存勖称帝，同年灭梁
-    event: houtang-mie-liang
+    event: houdang-mie-houliang
     view: events
   - label: 石敬瑭：契丹册立与儿皇帝
     person: shi-jingtang
     view: members
   - label: 947年：刘知远太原即位，仍称天福十二年
-    event: houhan-jianli
+    event: liu-zhiyuan-jian-han
     view: events
   - label: 951年：郭威澶州黄旗加体
-    event: houzhou-jianli
+    event: guo-wei-jian-zhou
     view: events
 comparisons:
   - topic: 开国者与追尊者：五代帝系里谁算“开国之祖”

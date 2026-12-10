@@ -28,6 +28,8 @@ people:
   - dou-jian-de
   - wang-shichong
 result: 窦建德被擒，王世充随后降唐，唐取得中原统一的决定性优势
+causes:
+  - tang-jian-guo
 sources:
   - work: 旧唐书
     part: 太宗本纪

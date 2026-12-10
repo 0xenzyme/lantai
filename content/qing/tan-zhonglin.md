@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - qing
+categories:
+  - official
+primary: official
 birthAccuracy: unknown
 deathAccuracy: unknown
 deathNote: 卷137光绪二十三年记谭钟麟筹建广西边防炮台，是任事时点；卷200光绪二十五年仍记其奉召入京，故1897不是卒年。所查卷篇未载确切卒年。raw/清/清史稿/卷137.md:84; 卷200·光绪二十五年。

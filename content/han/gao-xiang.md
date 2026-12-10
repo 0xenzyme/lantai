@@ -12,9 +12,7 @@ categories:
 primary: classics
 birthAccuracy: unknown
 birthNote: 生年不详
-death: -10
-deathAccuracy: approx
-deathNote: 卒年不详。《汉书·儒林传》只称其治《易》与费直同时；其子高康于王莽居摄元年（6）被斩，高相当卒于此年前，取成帝元延三年（前 10）为约，非寿数。
+deathAccuracy: unknown
 title: 高氏《易》开宗，专说阴阳灾异，自言出丁将军
 tags:
   - 西汉

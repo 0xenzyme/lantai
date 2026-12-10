@@ -69,10 +69,22 @@
       "topicIds": [
         "liangjin"
       ]
+    },
+    {
+      "source": "li-bao-dunhuang",
+      "target": "li-gao",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "李宝是李暠的孙子，其父为李翻。（魏书卷三十九·李宝传）"
+      ],
+      "topicIds": []
     }
   ],
   "events": [],
-  "collections": [],
+  "collections": [
+    "longxi-lishi"
+  ],
   "aliases": [
     "李暠",
     "李玄盛",
@@ -98,6 +110,12 @@
       "work": "资治通鉴",
       "part": "卷118·晋纪四十",
       "kind": "classic"
+    }
+  ],
+  "familyLinks": [
+    {
+      "collectionId": "longxi-lishi",
+      "kind": "member"
     }
   ],
   "bioLinks": [

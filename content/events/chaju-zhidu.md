@@ -18,6 +18,8 @@ people:
   - dong-zhongshu
   - gongsun-hong
 result: 郡国岁举孝廉各一人，选官权自任子与赀选收归刺史郡守，察举为两汉取士常科
+causes:
+  - bachu-baijia
 aliases:
   - 岁举孝廉
   - 举孝廉

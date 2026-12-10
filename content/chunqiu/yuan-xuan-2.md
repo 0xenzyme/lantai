@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - chen
+categories:
+  - qingshi
+primary: qingshi
 birthAccuracy: unknown
-death: -625
-deathAccuracy: approx
-deathNote: 卒年不详。《春秋左传正义》鲁文公二年（前625）记陈辕选参加伐秦，以该年作活动下限，非寿数。
+deathAccuracy: unknown
 title: 陈辕氏大夫，参加合兵伐秦
 sources:
   - work: 春秋左傳正義
@@ -28,6 +29,7 @@ experiences:
       - work: 春秋左傳正義
         part: 文公二年
         kind: classic
+    personalActivity: true
 ---
 
 辕选是陈国大夫，现存记载在鲁文公二年以“陈辕选”列名。杜注谈到陈大夫辕涛涂时说“袁，陈大夫氏也”，并指出原典中多写作“辕”；辕选与辕涛涂可见于同一陈国氏族，但原典没有交代两人的亲属关系，不能据同氏补出父子或兄弟世系。

@@ -63,6 +63,11 @@
   "events": [
     {
       "id": "wuxu-bianfa",
+      "activityDate": {
+        "year": 1898,
+        "yearAccuracy": "exact",
+        "yearNote": "光绪二十四年诏定国是，八月皇太后复垂帘于便殿训政。"
+      },
       "roles": [
         "person"
       ]
@@ -95,6 +100,23 @@
           "kind": "classic"
         }
       ]
+    }
+  ],
+  "experiences": [
+    {
+      "id": "wuxu-bianfa",
+      "label": "戊戌变法",
+      "yearAccuracy": "unknown",
+      "event": "wuxu-bianfa",
+      "note": "诏定国是，复垂帘训政",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "谭嗣同传",
+          "kind": "classic"
+        }
+      ],
+      "personalActivity": true
     }
   ],
   "sources": [

@@ -12,9 +12,7 @@ categories:
 primary: classics
 birthAccuracy: unknown
 birthNote: 生年不详
-death: -140
-deathAccuracy: approx
-deathNote: 卒年不详。《汉书·儒林传》仅载其为田何弟子、授杨何；杨何元光中（前 134—前 129）征为太中大夫，王同当卒于此前，取建元元年（前 140）为约，非寿数。
+deathAccuracy: unknown
 title: 田何首传弟子，杨何之师
 tags:
   - 西汉

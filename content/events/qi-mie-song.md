@@ -18,6 +18,8 @@ placeIds:
 belligerents:
   - qi
   - song-guo
+people:
+  - tian-di
 result: 齐灭宋并其地，势极盛而「桀宋」之名招致诸侯共愤
 consequences:
   - leyifa-qi

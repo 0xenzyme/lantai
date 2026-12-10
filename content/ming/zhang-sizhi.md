@@ -10,9 +10,7 @@ categories:
   - chancellor
   - official
 primary: chancellor
-birth: 1622
-birthAccuracy: approx
-birthNote: 天启二年为登进士第之年，作为可考活动下限；非生年、非寿数。
+birthAccuracy: unknown
 deathAccuracy: unknown
 deathNote: 《明史》卷253记其崇祯十五年六月致仕，后降清，未载卒年。
 title: 崇祯末阁臣
@@ -31,6 +29,20 @@ sources:
   - work: 清史稿
     part: 卷237·列传第二十四·夏成德传
     kind: classic
+experiences:
+  - id: year-1622-record
+    label: 中进士
+    year: 1622
+    yearAccuracy: exact
+    personalActivity: true
+    note: 张四知在天启二年登进士第。
+    sources:
+      - work: 明史
+        part: 卷253·列传第一百四十一·程国祥传（附张四知）
+        kind: classic
+      - work: 明史
+        part: 卷110·表十一·宰辅年表二
+        kind: classic
 ---
 
 张四知是费县人，天启二年进士，由庶吉士授检讨，崇祯中历任礼部右侍郎。崇祯十一年六月廷推阁臣时，他忽然进入候选；给事中张淳随即指称他任祭酒时贪污。四知在皇帝面前力辩，愤而诉称自己孤立、被廷臣嫉恨，皇帝一度动摇。薛国观为他极力援助，使这场弹劾没有立即截断他的仕途。

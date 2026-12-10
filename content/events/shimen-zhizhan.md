@@ -15,6 +15,8 @@ placeNow: 陕西白水、澄城一带(洛水以东河西地,考证有异说,存�
 belligerents:
   - qin
   - wei-zhanguo
+people:
+  - ying-shixi
 result: 秦败三晋之师于石门，斩首六万，周天子遣使称贺
 aliases:
   - 秦败三晋于石门

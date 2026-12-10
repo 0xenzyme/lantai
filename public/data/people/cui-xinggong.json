@@ -1,0 +1,70 @@
+{
+  "id": "cui-xinggong",
+  "name": "崔行功",
+  "display": "崔行功",
+  "birthAccuracy": "unknown",
+  "death": 674,
+  "deathAccuracy": "exact",
+  "deathNote": "上元元年卒，见《旧唐书·崔行功传》。",
+  "title": "唐秘书少监，崔玄暐的叔父",
+  "categories": [
+    "official"
+  ],
+  "primary": "official",
+  "polity": [
+    "tang"
+  ],
+  "gender": "male",
+  "contractVersion": 1,
+  "profile": "brief",
+  "topics": [
+    {
+      "id": "tang",
+      "title": "唐",
+      "lane": "literati"
+    }
+  ],
+  "relations": [
+    {
+      "source": "cui-xinggong",
+      "target": "cui-xuanwei",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "崔行功是崔玄暐的叔父，玄暐自幼为他所器重。（旧唐书卷九十一·崔玄暐传）"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    },
+    {
+      "source": "cui-sun",
+      "target": "cui-xinggong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "崔损的高祖是崔行功。（旧唐书卷一百三十六·崔损传）"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    }
+  ],
+  "events": [],
+  "collections": [
+    "boling-cuishi"
+  ],
+  "sources": [
+    {
+      "work": "旧唐书",
+      "part": "卷一百九十上·崔行功传；卷九十一·崔玄暐传",
+      "kind": "classic"
+    }
+  ],
+  "familyLinks": [
+    {
+      "collectionId": "boling-cuishi",
+      "kind": "member"
+    }
+  ]
+}

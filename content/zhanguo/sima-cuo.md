@@ -9,9 +9,7 @@ polity:
 categories:
   - general
 birthAccuracy: unknown
-death: -280
-deathAccuracy: approx
-deathNote: 《史記·秦本紀》昭襄王二十七年兩記司馬錯攻楚、發隴西軍經蜀取黔中；前280年是較晚本人活動年，不是卒年。原稿前291年僅據十六年左更錯取軹鄧，未及二十七年明載司馬錯。
+deathAccuracy: unknown
 title: 秦将，主张伐蜀并取楚黔中
 sources:
   - work: 史記
@@ -54,6 +52,7 @@ experiences:
       - work: 史記
         part: 秦本紀
         kind: classic
+    personalActivity: true
 ---
 
 司马错的生年与早年行事，史书没有记载；可知的是秦惠文王时他已是秦国之将，与张仪同殿议事。当时巴、蜀相互攻伐，都向秦国告急，惠王想伐蜀，又顾虑道路险阻、韩国来侵，犹豫未决。《史记·张仪列传》记「司马错与张仪争论于惠王之前」：张仪主张伐韩，说下兵三川、据九鼎、挟天子以令于天下才是王业，而蜀「敝兵劳众不足以成名，得其地不足以为利」；司马错则主张先伐蜀。

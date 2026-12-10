@@ -1,0 +1,54 @@
+{
+  "id": "kong-yanzhou",
+  "name": "孔彦舟",
+  "display": "孔彦舟",
+  "birthAccuracy": "unknown",
+  "deathAccuracy": "unknown",
+  "title": "奉宋廷之命讨钟相，将其擒获",
+  "categories": [
+    "general"
+  ],
+  "primary": "general",
+  "polity": [
+    "song",
+    "jin-chao"
+  ],
+  "gender": "male",
+  "contractVersion": 1,
+  "profile": "brief",
+  "topics": [
+    {
+      "id": "song",
+      "title": "宋",
+      "lane": "general"
+    }
+  ],
+  "relations": [
+    {
+      "source": "kong-yanzhou",
+      "target": "zhong-xiang",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "孔彦舟击败钟相，将其擒获。（宋史卷二十六·高宗纪三）"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    }
+  ],
+  "events": [],
+  "collections": [],
+  "sources": [
+    {
+      "work": "金史",
+      "part": "卷七十九·孔彦舟传",
+      "kind": "classic"
+    },
+    {
+      "work": "宋史",
+      "part": "卷二十六·高宗纪三",
+      "kind": "classic"
+    }
+  ]
+}

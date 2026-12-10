@@ -6,6 +6,9 @@ profile: full
 gender: female
 polity:
   - nan
+categories:
+  - consort
+primary: consort
 birthAccuracy: unknown
 death: 481
 deathAccuracy: exact

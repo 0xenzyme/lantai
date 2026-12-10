@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - yuan
+categories:
+  - confucian
+primary: confucian
 birth: 1254
 birthAccuracy: approx
 birthNote: 本传享年78，虚岁上推生年1254，非精确生年。依据「至順二年卒，年七十八」（raw/元/元史/卷189.md:122）

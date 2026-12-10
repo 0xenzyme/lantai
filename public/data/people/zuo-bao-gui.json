@@ -24,7 +24,20 @@
       "lane": "general"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "ma-yukun",
+      "target": "zuo-bao-gui",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "《清史稿》卷460：「衛汝貴、馬玉昆、丰紳阿各率所部往御之」。清军入援朝鲜，马玉昆等各率所部，与左宝贵同守平壤。"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "aliases": [
@@ -36,6 +49,12 @@
       "work": "清史稿",
       "part": "卷460·左宝贵传",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "马玉昆",
+      "personId": "ma-yukun"
     }
   ],
   "proseLinks": {

@@ -6,6 +6,9 @@ profile: full
 gender: female
 polity:
   - beiqi
+categories:
+  - consort
+primary: consort
 birthAccuracy: unknown
 death: 573
 deathAccuracy: approx

@@ -17,6 +17,8 @@ belligerents:
   - minguo
   - riben
 result: 北大营失守，沈阳陷落，东北沦陷始于此夜
+consequences:
+  - kangri-zhanzheng
 aliases:
   - 沈阳事变
 sources:

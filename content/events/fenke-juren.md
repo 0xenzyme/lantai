@@ -14,6 +14,8 @@ polity:
 people:
   - yang-jian
 result: 以二科举人，选官不再全凭门第，为科举制可考发端
+causes:
+  - keju-kaishi
 aliases:
   - 二科举人
   - 科举制发端

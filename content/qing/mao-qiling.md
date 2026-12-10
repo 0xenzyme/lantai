@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - qing
+categories:
+  - scholar
+primary: scholar
 birthAccuracy: unknown
 death: 1713
 deathAccuracy: exact

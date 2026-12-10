@@ -14,16 +14,20 @@ endYear: 784
 endYearAccuracy: approx
 endYearNote: 784 年奉天危局缓解并收复长安，作为事件收束年份
 place: 泾原、长安、奉天
+placeIds:
+  - changan
 polity:
   - tang
 people:
   - li-kuo
   - hun-jian
   - li-sheng
+  - zhu-ci
 result: 泾原军入长安并拥立朱泚，唐德宗出奔奉天；援军解围后唐廷暂时恢复关中控制
 aliases:
   - 泾原兵变
   - 奉天之难
+  - 朱泚之乱
 sources:
   - work: 旧唐书
     part: 卷十二·德宗本纪
@@ -32,6 +36,9 @@ sources:
   - work: 新唐书
     part: 卷七·德宗本纪
     note: 记朱泚据长安、围奉天及李晟等平乱
+    kind: classic
+  - work: 资治通鉴
+    part: 卷二百二十八至二百三十
     kind: classic
 ---
 

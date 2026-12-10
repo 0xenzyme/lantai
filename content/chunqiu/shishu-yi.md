@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - wei-guo
+categories:
+  - qingshi
+primary: qingshi
 birthAccuracy: unknown
-death: -544
-deathAccuracy: approx
-deathNote: 卒年不详。《春秋左傳正義·襄公二十有九年》记卫大叔文子与郑子大叔论城杞；前544年是本人活动约位，非寿数。
+deathAccuracy: unknown
 title: 卫大叔文子，献公复位后任卿
 aliases:
   - 大叔文子
@@ -69,6 +70,7 @@ experiences:
       - work: 春秋左傳正義
         part: 襄公二十有九年
         kind: classic
+    personalActivity: true
 ---
 
 大叔仪是卫国大夫，又称大叔文子。鲁襄公十四年（前559年），孙林父等逐卫献公出国，鲁国派厚成叔慰问卫国。卫人让大叔仪代表群臣答复，言群臣无能而获罪，却感谢鲁国仍顾念旧盟、前来慰问。厚成叔回鲁复命后判断，卫国内有大叔仪留守，献公同母弟子鲜随行在外，内外有人支撑，献公或能复国。传文以他的答辞呈现他承担的卫国外交职事。

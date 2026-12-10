@@ -1,0 +1,76 @@
+{
+  "id": "zhong-sicheng",
+  "name": "钟嗣成",
+  "display": "钟嗣成",
+  "birthAccuracy": "unknown",
+  "deathAccuracy": "unknown",
+  "birthNote": "《录鬼簿》未载编者生年。",
+  "deathNote": "《录鬼簿》未载编者卒年。",
+  "title": "记下相识曲家的《录鬼簿》作者",
+  "categories": [
+    "drama"
+  ],
+  "primary": "drama",
+  "polity": [
+    "yuan"
+  ],
+  "gender": "male",
+  "contractVersion": 1,
+  "profile": "brief",
+  "topics": [
+    {
+      "id": "yuan",
+      "title": "元",
+      "lane": "literati"
+    }
+  ],
+  "relations": [
+    {
+      "source": "zheng-guangzu",
+      "target": "zhong-sicheng",
+      "type": "contact",
+      "directed": false,
+      "notes": [
+        "钟嗣成《录鬼簿》卷下列郑光祖于亲自相识的已故曲家中，并记其在杭州的职事及身后事。"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
+    }
+  ],
+  "events": [],
+  "collections": [
+    "yuanqu-sidajia"
+  ],
+  "works": [
+    {
+      "id": "zhong-sicheng-luguibu",
+      "title": "录鬼簿",
+      "kind": "book",
+      "note": "分列前辈曲家和亲见相识的作者；郑光祖见卷下相知者。",
+      "sources": [
+        {
+          "work": "录鬼簿",
+          "part": "卷上、卷下·余相知者",
+          "kind": "classic"
+        }
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "郑光祖",
+            "personId": "zheng-guangzu"
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "work": "录鬼簿",
+      "part": "楝亭本卷下·钟嗣成编、余相知者·郑光祖",
+      "note": "https://ctext.org/wiki.pl?chapter=813210",
+      "kind": "classic"
+    }
+  ]
+}

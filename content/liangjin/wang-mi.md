@@ -30,6 +30,27 @@ sources:
   - work: 资治通鉴
     part: 卷八十七
     kind: classic
+experiences:
+  - id: liu-yuan-jian-han
+    label: 刘渊建汉
+    yearAccuracy: unknown
+    event: liu-yuan-jian-han
+    note: 匈奴刘渊据离石、左国城称汉王，建国号汉（史称汉赵/前赵），成为此后覆灭西晋的主力，十六国之局自此开启
+    sources: &a1
+      - work: 晋书
+        part: 王弥传
+        kind: classic
+      - work: 资治通鉴
+        part: 卷八十七
+        kind: classic
+    personalActivity: true
+  - id: yongjia-zhiluan
+    label: 永嘉之乱
+    yearAccuracy: unknown
+    event: yongjia-zhiluan
+    note: 洛阳陷落焚掠，晋怀帝被俘送平阳，中原腹地崩溃，西晋朝廷名存实亡，衣冠南渡由此而起
+    sources: *a1
+    personalActivity: true
 ---
 
 王弥是东莱人，家世二千石，祖父王颀曾任魏玄菟、汝南太守。王弥博涉书记，年轻时游侠京师；隐者董仲道见他后预言，若天下骚乱，他不会成为士大夫。惠帝末，刘柏根在东莱起兵，王弥率家僮跟从，任长史；刘柏根死后，他重新聚众，却被苟纯击败，逃入长广山为群盗。王弥有权略、善弓马，青土称他“飞豹”。

@@ -33,6 +33,8 @@ relations:
   - source: yuan-zongdao
     target: yuan-zhongdao
     type: kin
+dynasties:
+  - ming
 views:
   - overview
   - members

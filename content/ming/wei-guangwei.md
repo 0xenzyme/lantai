@@ -10,9 +10,7 @@ categories:
   - chancellor
   - official
 primary: chancellor
-birth: 1604
-birthAccuracy: approx
-birthNote: 本传不载生年，只云「万历三十二年进士」；此系登第之年（1604），非生年。
+birthAccuracy: unknown
 death: 1627
 deathAccuracy: approx
 deathNote: 本传作天启五年八月许之去，「居二年，卒于家」；下推二年得 1627，非本传明载。
@@ -45,6 +43,7 @@ experiences:
       - work: 明史
         part: 卷306·阉党传·顾秉谦（附魏广微）
         kind: classic
+    personalActivity: true
   - id: bai-libu-shangshu-ru-ge
     label: 拜礼部尚书兼东阁大学士，入阁预机务
     year: 1623

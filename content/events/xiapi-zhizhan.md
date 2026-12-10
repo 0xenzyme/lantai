@@ -29,6 +29,8 @@ people:
   - guan-yu
   - zhang-liao
 result: 曹操决泗沂灌城围下邳月余，吕布部将缚陈宫出降，吕布登白门楼出降被缢杀；曹操并徐州、收张辽，关羽被俘归曹
+consequences:
+  - guandu-zhizhan
 aliases:
   - 白门楼
   - 曹操擒吕布

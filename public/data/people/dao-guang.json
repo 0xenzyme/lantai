@@ -148,6 +148,42 @@
       "topicIds": [
         "qing"
       ]
+    },
+    {
+      "source": "dao-guang",
+      "target": "xiao-mu-cheng",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "《清史稿》卷214：「宣宗為皇子，嘉慶元年，仁宗冊后為嫡福晉」。钮祜禄氏为宣宗嫡福晋，宣宗即位后追谥。"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "dao-guang",
+      "target": "xiao-shen-cheng",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "《清史稿》卷214：「宣宗為皇子，嫡福晉薨，仁宗冊后繼嫡福晉」。宣宗为皇子时娶佟佳氏为嫡福晋，后立为皇后。"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "dao-guang",
+      "target": "xiao-shu-rui",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "《清史稿》卷214：「四十七年八月甲戌，宣宗生」。喜塔腊氏为宣宗生母。"
+      ],
+      "topicIds": [
+        "qing"
+      ]
     }
   ],
   "events": [
@@ -277,6 +313,10 @@
     }
   ],
   "bioLinks": [
+    {
+      "text": "孝淑睿皇后",
+      "personId": "xiao-shu-rui"
+    },
     {
       "text": "林则徐",
       "personId": "lin-zexu"

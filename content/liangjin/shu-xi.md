@@ -6,10 +6,12 @@ profile: full
 gender: male
 polity:
   - jin
+categories:
+  - scholar
+  - poetry
+primary: scholar
 birthAccuracy: unknown
-death: 300
-deathAccuracy: approx
-deathNote: 《晋书》卷004将赵王伦矫诏自为相国系于永康元年（300），卷051《束皙传》只记辞疾罢归、年四十卒而无公元系年；故300年为可核活动下限，不是卒年或寿数，实际卒年不详。
+deathAccuracy: unknown
 title: 校汲冢书，补亡诗作者
 sources:
   - work: 晋书
@@ -79,6 +81,7 @@ experiences:
       - work: 晋书
         part: 卷004·惠帝纪·永康元年
         kind: classic
+    personalActivity: true
 ---
 
 束皙字广微，阳平元城人，汉太子太傅疏广之后。王莽末年，疏广曾孙孟达避乱迁居沙鹿山南，后来去掉“疏”字下部而改姓束。束皙与兄束璆都以博学知名，曾游学国学，博士曹志称他好学不倦、无人能及。后来他被察举孝廉、举为茂才，却都没有接受；因兄长婚姻与石鉴不合，州郡一度不敢征辟，束氏兄弟延迟得调。

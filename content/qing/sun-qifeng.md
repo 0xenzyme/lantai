@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - qing
+categories:
+  - neo-confucian
+primary: neo-confucian
 birthAccuracy: unknown
 death: 1675
 deathAccuracy: exact

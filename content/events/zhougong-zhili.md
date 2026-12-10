@@ -15,6 +15,8 @@ placeIds:
   - luoyang
 polity:
   - zhou
+people:
+  - zhou-gong-dan
 sources:
   - work: 逸周書
     part: 卷六·明堂

@@ -25,6 +25,8 @@ commanders:
   - id: nu-er-ha-chi
     side: qing
 result: 永历帝被杀，清史稿写明亡
+consequences:
+  - saerhu-zhizhan
 aliases:
   - 辽东战争
 sources:

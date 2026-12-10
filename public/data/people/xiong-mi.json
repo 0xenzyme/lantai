@@ -26,7 +26,20 @@
       "lane": "lord"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "xiong-mi",
+      "target": "xiong-tong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "熊通是蚡冒之弟，杀蚡冒之子而自立（《史记》卷40·楚世家：「蚡冒弟熊通弒蚡冒子而代立」）"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "aliases": [
@@ -60,7 +73,15 @@
           "part": "卷040",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "熊通",
+            "personId": "xiong-tong"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -83,6 +104,12 @@
       "work": "春秋左傳正義",
       "part": "卷23",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "熊通",
+      "personId": "xiong-tong"
     }
   ]
 }

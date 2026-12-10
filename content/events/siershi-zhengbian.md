@@ -14,6 +14,8 @@ placeNow: 今上海
 polity:
   - minguo
 result: 上海清党，南京国民政府成立
+consequences:
+  - nanchang-qiyi
 aliases:
   - 四一二事件
   - 清党

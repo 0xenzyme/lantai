@@ -6,10 +6,12 @@ profile: full
 gender: male
 polity:
   - shiliuguo
+categories:
+  - royal-kin
+  - general
+primary: royal-kin
 birthAccuracy: unknown
-death: 370
-deathAccuracy: approx
-deathNote: 慕容暐载记载潞川之败「評師大敗，死者五萬餘人，評等單騎遁還」（raw/晋/晉書/卷111.md:67）；事在太和五年（370），此系执政卒败之年，非寿数。
+deathAccuracy: unknown
 title: 前燕太傅，潞川丧师
 sources:
   - work: 晋书
@@ -17,6 +19,9 @@ sources:
     kind: classic
   - work: 晋书
     part: 卷113·载记第十三·苻坚上
+    kind: classic
+  - work: 资治通鉴
+    part: 卷102·晋纪二十四·申绍论燕政
     kind: classic
 experiences:
   - id: murong-ping-taifu-fuzheng
@@ -68,9 +73,12 @@ experiences:
       - work: 资治通鉴
         part: 卷102·晋纪二十四·太和五年
         kind: classic
+    personalActivity: true
 ---
 
 前燕太傅慕容评与慕容恪共同辅政。燕境水旱时，评与恪一同上表交还相印、请求退居；暐不愿舍弃先帝托付的辅臣，认为关右氐族与江、吴晋军仍是外患，几次挽留，评等才不再坚持。
+
+慕容评的问题也不只发生在临战之际。他当太傅、可足浑氏干预国政时，朝廷受人贿赂，任官不再以才能为准。尚书左丞申绍向燕主追究连年败兵的原因，没有首先责备士卒怯战，却从郡太守、县令说起：有的武人原在行伍，有的贵戚从小享受富贵，未经州郡选拔、朝廷历练，便要处置地方事务；征税和派役又不公平，出征的人和留乡的人都困窘，谁还肯卖命？申绍提出要裁并冗官、照顾军户，赏有功者，罚有罪者。他所批评的取舍标准，正是慕容评在朝掌权时的事。
 
 前秦内部一度发生变乱，苻謏据陕降燕，燕廷有人主张趁机向关中推进。慕容评认为前秦虽有危局，仍非轻易可取；传文又指出，他收受苻坚的间货，因而阻止了这一方案。此后前燕和晋军、前秦持续交兵，官吏任用也因母后干政与权臣贪黩而遭非议。慕容垂曾请求将有战功的孙盖等越级授职，慕容评压下此议，垂屡次争论未果；可足浑氏又不喜慕容垂，两人遂谋杀他，慕容垂因惧而奔秦。
 

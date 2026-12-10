@@ -12,9 +12,7 @@ categories:
 primary: classics
 birthAccuracy: unknown
 birthNote: 生年不详
-death: -60
-deathAccuracy: approx
-deathNote: 卒年不详。《汉书·儒林传》载宣帝时博士缺，众人荐孟喜，宣帝闻其改师法而不用；取此年为可见活动下限，非寿数。
+deathAccuracy: unknown
 title: 孟氏《易》开宗，以候阴阳灾变自饰
 tags:
   - 西汉

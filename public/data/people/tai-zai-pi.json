@@ -8,6 +8,10 @@
   "deathNote": "史记·吴太伯世家「越王滅吳，誅太宰嚭，以爲不忠」（前473）。谮杀伍子胥的吴太宰。",
   "title": "吴太宰，谮杀子胥",
   "bio": "伯嚭是楚大夫伯州犁之孙。楚廷诛郤宛、伯州犁后，他奔吴，吴国任他为大夫。阖闾三年，伯嚭与伍子胥同随吴军伐楚，攻取舒。《吴太伯世家》记此役“杀吴亡将二公子”，《伍子胥列传》则记“禽故吴反二将军”；两篇对战后处置的记载有异。吴军原欲继续进郢，孙武以“民劳，未可，且待之”劝阖闾暂停，阖闾遂率军归国。出身楚臣之家而投身吴国，使他后来既参与伐楚，也在吴廷掌权。\n\n吴破楚入郢后，伯嚭与伍子胥鞭楚平王尸，史书记为报父仇。阖闾去世，夫差继位，夫差元年任伯嚭为太宰。夫差二年伐越，越王勾践败退会稽，遣大夫种奉厚币向太宰嚭求和，愿举国为臣妾。伍子胥劝夫差不要放过越国，夫差不听，采纳伯嚭的计策与越讲和。\n\n夫差七年北伐齐，吴军到缯，夫差向鲁哀公征取百牢；季康子派子贡以周礼说太宰嚭，此事才停止。之后越王勾践率众助吴、向伯嚭献重宝。伍子胥列传写伯嚭屡受越贿，日夜替越言；世家较简，只记越王率众朝吴并厚献，吴王喜、子胥忧。两篇把太宰与越的往来写得详略不同，但都见子胥反对吴先攻齐。\n\n在吴越关系及朝政上，伯嚭与伍子胥逐渐相忤；伍子胥奉命使齐前把儿子托付给齐鲍氏，伯嚭借此进谗，称子胥心怀怨望、外倚诸侯。夫差信之，赐属鏤剑令子胥死。夫差十四年会诸侯于黄池，盟后欲伐宋，太宰嚭以“可胜而不能居也”劝他回国。其时越军入吴，夫差后来遣使厚币与越讲和；二十三年越灭吴后，越王诛太宰嚭。《吴太伯世家》称其不忠，《伍子胥列传》又以“外受重贿，与己比周”说明他的结局。",
+  "categories": [
+    "qingshi"
+  ],
+  "primary": "qingshi",
   "polity": [
     "wu-guo"
   ],
@@ -50,30 +54,142 @@
   "events": [
     {
       "id": "fujiao-zhizhan",
+      "activityDate": {
+        "year": -494,
+        "yearAccuracy": "exact",
+        "yearNote": "《左傳·哀公元年》「吳王夫差敗越於夫椒，報槜李也，遂入越」；《史記·越王句踐世家》句踐三年（前494）「敗之夫椒…保棲於會稽」。哀公元年＝前494。"
+      },
       "roles": [
         "person"
       ]
     },
     {
       "id": "huangchi-zhihui",
+      "activityDate": {
+        "year": -482,
+        "yearAccuracy": "exact",
+        "yearNote": "左传哀公十三年（前482）「秋，七月，辛丑，盟，吳晉爭先」；史记两世家皆系定公三十年/夫差十四年，年份一致。惟争先结果三说：左传「乃先晉人」、吴太伯世家「乃長晉定公」、晋世家「卒長吳」（国语吴语作吴公先歃）。年份为唯一主锚，争先细节不立锚。"
+      },
       "roles": [
         "person"
       ]
     },
     {
       "id": "wuyue-zhanzheng",
+      "activityDate": {
+        "year": -496,
+        "yearAccuracy": "exact",
+        "yearNote": "以槜李之战（定公十四年＝前496，勾践新立与阖闾第一次正面交战）为起点；终点越灭吴（哀公二十二年＝前473）。区间内节点：夫椒（前494）、黄池之年越袭吴都（前482）、笠泽（前478）、围吴三年（约前475—前473）。",
+        "endYear": -473,
+        "endYearAccuracy": "exact",
+        "endYearNote": "《春秋·哀公二十二年》「冬，十一月，丁卯，越滅吳」；史記吳太伯世家夫差二十三年十一月丁卯越敗吳——两系一致。"
+      },
       "roles": [
         "person"
       ]
     },
     {
       "id": "yue-mie-wu",
+      "activityDate": {
+        "year": -473,
+        "yearAccuracy": "exact",
+        "yearNote": "《春秋·哀公二十二年》「冬，十一月，丁卯，越滅吳」；《左傳》請使吳王居甬東、乃縊；《史記·吳太伯世家》夫差二十三年十一月丁卯越敗吳、遂自剄死——经传两系一致，争议小。围城战起于约前475（越世家「留圍之三年」）。"
+      },
       "roles": [
         "person"
       ]
     }
   ],
   "collections": [],
+  "experiences": [
+    {
+      "id": "wuyue-zhanzheng",
+      "label": "吴越争霸",
+      "yearAccuracy": "unknown",
+      "event": "wuyue-zhanzheng",
+      "note": "越灭吴，夫差自缢，勾践北上会齐晋、号称霸王，东南格局倒转",
+      "sources": [
+        {
+          "work": "史记",
+          "part": "吴太伯世家",
+          "kind": "classic"
+        }
+      ],
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "越灭吴",
+            "kind": "event",
+            "id": "yue-mie-wu"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fujiao-zhizhan",
+      "label": "夫椒之战",
+      "yearAccuracy": "unknown",
+      "event": "fujiao-zhizhan",
+      "note": "吴大败越师，勾践以五千人保栖会稽，行成入吴为臣",
+      "sources": [
+        {
+          "work": "史记",
+          "part": "吴太伯世家",
+          "kind": "classic"
+        }
+      ],
+      "personalActivity": true
+    },
+    {
+      "id": "huangchi-zhihui",
+      "label": "黄池之会",
+      "yearAccuracy": "unknown",
+      "event": "huangchi-zhihui",
+      "note": "黄池之会，详见公共纪事。",
+      "sources": [
+        {
+          "work": "史记",
+          "part": "吴太伯世家",
+          "kind": "classic"
+        }
+      ],
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "黄池之会",
+            "kind": "event",
+            "id": "huangchi-zhihui"
+          }
+        ]
+      }
+    },
+    {
+      "id": "yue-mie-wu",
+      "label": "越灭吴",
+      "yearAccuracy": "unknown",
+      "event": "yue-mie-wu",
+      "note": "越破吴都，夫差自缢，吴亡；勾践会诸侯于徐州、受周命为伯",
+      "sources": [
+        {
+          "work": "史记",
+          "part": "吴太伯世家",
+          "kind": "classic"
+        }
+      ],
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "徐州",
+            "kind": "place",
+            "id": "xuzhou"
+          }
+        ]
+      }
+    }
+  ],
   "sources": [
     {
       "work": "史记",

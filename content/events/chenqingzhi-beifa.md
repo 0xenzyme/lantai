@@ -17,6 +17,10 @@ placeNow: 今河南洛阳
 belligerents:
   - nan
   - bei
+people:
+  - chen-qingzhi
+  - xiao-yan
+  - yuan-hao
 result: 一度送元颢入洛阳，旋为尔朱荣军所败，庆之间道南还
 causes:
   - heyin-zhibian

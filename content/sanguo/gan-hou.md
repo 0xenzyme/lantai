@@ -40,20 +40,34 @@ experiences:
         part: 蜀书·二主妃子传·先主甘皇后
         kind: classic
   - id: jingzhou-chanhou
+    personalActivity: true
     label: 随先主于荆州产后主
-    yearAccuracy: unknown
+    year: 207
+    yearAccuracy: approx
+    yearNote: 《后主传》记章武三年（223）刘禅即位时年十七，按虚岁回推约207年；《甘皇后传》明载其在荆州生刘禅。
     note: 本传云随先主于荆州，产后主。不记月岁。
     sources:
       - work: 三国志
         part: 蜀书·二主妃子传·先主甘皇后
         kind: classic
+      - work: 三国志
+        part: 卷33·蜀书·后主传
+        kind: classic
   - id: dangyang-changban
-    label: 当阳长阪弃后，赖赵云得免
+    event: changban-zhizhan
+    personalActivity: true
+    label: 在当阳长坂遇险，随赵云脱身
     yearAccuracy: unknown
-    note: 曹公军追及先主于当阳长阪，困偪弃后及后主，赖赵云保护得免于难。本传不另纪年，与先主传当阳叙事相合而不单立公历。
+    note: 《甘皇后传》与《赵云传》均记赵云保护甘夫人得免，《先主传》把当阳长坂之败系于建安十三年。
     sources:
       - work: 三国志
         part: 蜀书·二主妃子传·先主甘皇后
+        kind: classic
+      - work: 三国志
+        part: 卷32·蜀书·先主传
+        kind: classic
+      - work: 三国志
+        part: 卷36·蜀书·关张马黄赵传·赵云
         kind: classic
   - id: zhangwu-zhuizun
     label: 章武二年追谥迁葬

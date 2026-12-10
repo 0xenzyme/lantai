@@ -6,10 +6,13 @@ profile: full
 gender: female
 polity:
   - yuan
+categories:
+  - consort
+primary: consort
 birthAccuracy: unknown
 death: 1307
 deathAccuracy: approx
-deathNote: 卒年不详，取1307年为活动年（非寿数）。依据「大德十一年帝崩，武宗立，廢后，徙東安州，尋賜死」（raw/元/元史/卷106.md）
+deathNote: 《元史》记大德十一年成宗崩，卜鲁罕被废，徙东安州，寻赐死。
 title: 成宗皇后，谋立被废
 tags:
   - 元
@@ -51,6 +54,7 @@ experiences:
       - work: 元史
         part: 后妃二
         kind: classic
+    personalActivity: true
 ---
 
 卜鲁罕皇后，伯岳吾氏，驸马脱里思之女，元贞初立为皇后，大德三年十月授册宝。成宗晚年多疾，后居中用事，而能信任宰相哈剌哈孙，部决庶政，时人称大德之治平允，多出于后。京师万宁寺塑秘密佛像形丑怪，后以手帕蒙覆其面，寻传旨毁之；省院台臣奏上尊号，帝不许，后车驾幸上都后方自奏请，帝以久病国政多废斥之，事寝。

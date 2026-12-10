@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - qing
+categories:
+  - official
+primary: official
 birthAccuracy: unknown
 death: 1902
 deathAccuracy: exact

@@ -6,10 +6,12 @@ profile: full
 gender: male
 polity:
   - song
+categories:
+  - hermit
+primary: hermit
 birthAccuracy: unknown
-death: 1116
-deathAccuracy: approx
-deathNote: 此年为可见活动年（活动年），非卒年、非寿数。本传先书卒、年七十六，政和六年赐谥「节孝处士」（raw/宋/宋史/卷459.md:144）。此年为赐谥年，其人已卒。台账作 1086，与政和六年不合，不采。
+deathAccuracy: unknown
+deathNote: 《宋史》记年七十六卒，政和六年是其身后追赠之年。
 title: 节孝处士徐仲车
 sources:
   - work: 宋史

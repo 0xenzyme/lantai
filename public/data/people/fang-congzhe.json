@@ -65,6 +65,18 @@
       "topicIds": [
         "ming"
       ]
+    },
+    {
+      "source": "fang-congzhe",
+      "target": "wu-daonan",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "吴道南与方从哲共同争论吕贵督造的内降旨意，追问疏从何处进呈。（明史卷217·吴道南传）"
+      ],
+      "topicIds": [
+        "ming"
+      ]
     }
   ],
   "events": [],
@@ -101,7 +113,15 @@
           "part": "卷110·表十一·宰辅年表二",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "吴道南",
+            "personId": "wu-daonan"
+          }
+        ]
+      }
     },
     {
       "id": "wanli-46-fushun-crisis",
@@ -142,6 +162,12 @@
       "work": "明史",
       "part": "卷110·表十一·宰辅年表二",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "吴道南",
+      "personId": "wu-daonan"
     }
   ]
 }

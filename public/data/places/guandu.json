@@ -82,6 +82,9 @@
         }
       ],
       "result": "曹操以少胜多击败袁绍，北方统一趋势形成",
+      "causes": [
+        "xiapi-zhizhan"
+      ],
       "consequences": [
         "caocao-jianweiguo"
       ],
@@ -453,7 +456,9 @@
   ],
   "collections": [
     "san-cao",
-    "caowei-wuzi-liangjiang"
+    "caowei-wuzi-liangjiang",
+    "runan-yuanshi",
+    "yingchuan-xunshi"
   ],
   "collectionRecords": [
     {
@@ -690,6 +695,121 @@
         "xu-huang"
       ],
       "memberCount": 5,
+      "featuredMembers": []
+    },
+    {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "袁安",
+            "personId": "yuan-an"
+          },
+          {
+            "text": "袁谭",
+            "personId": "yuan-tan"
+          },
+          {
+            "text": "袁尚",
+            "personId": "yuan-shang"
+          },
+          {
+            "text": "官渡",
+            "kind": "place",
+            "id": "guandu"
+          }
+        ]
+      },
+      "contractVersion": 1,
+      "id": "runan-yuanshi",
+      "name": "汝南袁氏",
+      "category": "era",
+      "summary": "袁安到楚郡上任，头一件事是进监狱查案。从他起，袁家连续四代有人位居三公。到了袁谭、袁尚兄弟争位，哥哥被弟弟围急了，竟向父亲在官渡的对手求救。",
+      "tags": [
+        "世家大族"
+      ],
+      "featuredOrder": 84,
+      "listType": "curated",
+      "dynasties": [
+        "eastern-han"
+      ],
+      "memberSearchTerms": [
+        "袁安",
+        "袁邵公",
+        "袁绍",
+        "袁本初",
+        "袁术",
+        "袁公路",
+        "袁谭",
+        "袁尚"
+      ],
+      "memberIds": [
+        "yuan-an",
+        "yuan-shao",
+        "yuan-shu",
+        "yuan-tan",
+        "yuan-shang"
+      ],
+      "memberCount": 5,
+      "featuredMembers": []
+    },
+    {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "荀悦",
+            "personId": "xun-yue"
+          },
+          {
+            "text": "荀彧",
+            "personId": "xun-yu"
+          },
+          {
+            "text": "荀攸",
+            "personId": "xun-you"
+          },
+          {
+            "text": "西晋",
+            "kind": "era",
+            "id": "western-jin"
+          }
+        ]
+      },
+      "contractVersion": 1,
+      "id": "yingchuan-xunshi",
+      "name": "颍川荀氏",
+      "category": "era",
+      "summary": "荀悦奉诏把《汉书》改写成年代分明的《汉纪》，荀彧则把族中善谋的荀攸荐给曹操。到了西晋，荀家后人又要改旧礼、整理古墓里出土的竹书。",
+      "tags": [
+        "世家大族"
+      ],
+      "featuredOrder": 85,
+      "listType": "curated",
+      "dynasties": [
+        "eastern-han",
+        "three-kingdoms",
+        "western-jin"
+      ],
+      "memberSearchTerms": [
+        "荀爽",
+        "荀悦",
+        "荀仲豫",
+        "荀彧",
+        "荀文若",
+        "荀令君",
+        "荀攸",
+        "荀公达",
+        "荀顗",
+        "荀勖"
+      ],
+      "memberIds": [
+        "xun-shuang",
+        "xun-yue",
+        "xun-yu",
+        "xun-you",
+        "xun-yi",
+        "xun-xu"
+      ],
+      "memberCount": 6,
       "featuredMembers": []
     }
   ],

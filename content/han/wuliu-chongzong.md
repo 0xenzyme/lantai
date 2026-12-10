@@ -12,9 +12,7 @@ categories:
 primary: classics
 birthAccuracy: unknown
 birthNote: 生年不详
-death: -34
-deathAccuracy: exact
-deathNote: 卒年不详。《汉书·百官公卿表》建昭元年「尚书令五鹿充宗为少府，五年贬为玄菟太守」；建昭五年即前 34 年，取此为可见活动下限，非寿数。
+deathAccuracy: unknown
 title: 梁丘《易》名家，官至少府，朱云折其角
 tags:
   - 西汉
@@ -105,6 +103,7 @@ experiences:
       - work: 汉书
         part: 卷019·百官公卿表
         kind: classic
+    personalActivity: true
   - id: shou-sunzhang
     label: 授士孙张、邓彭祖、衡咸，梁丘有士孙邓衡之学
     yearAccuracy: unknown

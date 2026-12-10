@@ -88,7 +88,7 @@ test('隐藏泳道不参与布局，空泳道仍保留行标题', () => {
   );
 });
 
-test('缺生卒年时按前后 40 年补齐', () => {
+test('只知道生年或卒年时只标记有据年份', () => {
   const lanes = buildPeopleLayout(
     topic({
       lanes: [{ id: 'lane-a', name: '甲', color: '#111111' }],
@@ -104,8 +104,8 @@ test('缺生卒年时按前后 40 年补齐', () => {
   assert.deepEqual(
     items.map((item) => [item.id, item.from, item.to]),
     [
-      ['birth-only', -100, -60],
-      ['death-only', 60, 100],
+      ['birth-only', -100, -100],
+      ['death-only', 100, 100],
     ],
   );
 });
@@ -119,6 +119,35 @@ test('生卒均不可考的人物不绘制到时间轴上', () => {
     domain: [-200, 200],
   });
   assert.deepEqual(combined[0].items, []);
+});
+
+test('仅有活动的人按原年份画独立点，点间的窗口不出现生命线', () => {
+  const figure = person({
+    id: 'shusun-tong',
+    birthAccuracy: 'unknown',
+    deathAccuracy: 'unknown',
+    activityPoints: [
+      { id: 'qin', year: -209, yearAccuracy: 'approx', label: '秦二世问诸生' },
+      { id: 'chaoyi', year: -200, yearAccuracy: 'exact', label: '长乐宫行朝仪' },
+    ],
+  });
+  const sample = topic({ people: [figure] });
+  const groups = { people: true, history: false, war: false };
+  for (const largeRows of [true, false]) {
+    const entries = buildCombinedLayout(sample, [], new Set(), groups, PITCH, { domain: [-212, -195], largeRows })[0]
+      .items;
+    assert.deepEqual(
+      entries.map((i) => [i.from, i.to]),
+      [
+        [-209, -209],
+        [-200, -200],
+      ],
+    );
+    assert.deepEqual(
+      buildCombinedLayout(sample, [], new Set(), groups, PITCH, { domain: [-208, -201], largeRows })[0].items,
+      [],
+    );
+  }
 });
 
 test('barTop 在行距内垂直居中', () => {
@@ -229,7 +258,7 @@ test('合并布局按章节和时间窗过滤，并保留三类顶级分区', ()
     lanes[0].items.map((item) => item.id),
     ['inside'],
   );
-  assert.equal(lanes[0].name, '人物（生卒年）');
+  assert.equal(lanes[0].name, '人物（生卒与活动）');
   assert.equal(lanes[0].items[0].kind, 'person');
   assert.equal(lanes[0].items[0].color, '#111111');
   assert.deepEqual(

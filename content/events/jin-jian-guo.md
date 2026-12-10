@@ -22,6 +22,7 @@ people:
 result: 曹魏禅让，司马炎即皇帝位，国号晋，改元泰始，定都洛阳；西晋开始
 causes:
   - huainan-sanpan
+  - wei-mie-shu-zhizhan
 tags:
   - dynasty-change
   - abdication

@@ -10,12 +10,8 @@ categories:
   - chancellor
   - official
 primary: chancellor
-birth: 1626
-birthAccuracy: approx
-birthNote: 本传不载生卒；天启六年七月入阁之年（1626）只作活动下限，非生年，亦非寿数。
-death: 1629
-deathAccuracy: approx
-deathNote: 本传云庄烈帝诘逆案，以「瑞图为忠贤书碑」坐赎徒为民，卒年无载，以崇祯二年（1629）为可见下限，非寿数。
+birthAccuracy: unknown
+deathAccuracy: unknown
 title: 天启末阁臣，善书，坐逆案论徒
 tags:
   - 明
@@ -54,6 +50,7 @@ experiences:
       - work: 明史
         part: 卷306·阉党传·张瑞图
         kind: classic
+    personalActivity: true
   - id: zhang-ruitu-zhishi-1628
     label: 言官交纠，同日致仕
     year: 1628
@@ -75,6 +72,7 @@ experiences:
       - work: 明史
         part: 卷306·阉党传·张瑞图
         kind: classic
+    personalActivity: true
 ---
 
 张瑞图，福建晋江人。万历三十五年（1607）成进士，殿试第三，与殿试第二的平湖施凤来同授编修，又同积官少詹事兼礼部侍郎。其会试对策竟言“古之用人者，初不设君子小人之名，分别起于仲尼”，《明史》直斥其悖妄。

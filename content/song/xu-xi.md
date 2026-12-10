@@ -6,15 +6,27 @@ profile: full
 gender: male
 polity:
   - song
+categories:
+  - medicine
+primary: medicine
 birthAccuracy: unknown
-death: 1034
-deathAccuracy: approx
-deathNote: 此年为可见活动年（活动年），非卒年、非寿数。景祐元年针愈仁宗（raw/宋/宋史/卷462.md:47）。本传其后「至殿中省尚药奉御，卒」，无卒年。台账「1034 后」不收成卒年。
+deathAccuracy: unknown
 title: 针愈仁宗的翰林医官
 sources:
   - work: 宋史
     part: 方技下
     kind: classic
+experiences:
+  - id: year-1034-record
+    label: 针治宋仁宗
+    year: 1034
+    yearAccuracy: exact
+    personalActivity: true
+    note: 景祐元年，许希为宋仁宗施针，仁宗病愈。
+    sources:
+      - work: 宋史
+        part: 卷462
+        kind: classic
 ---
 
 许希是开封人，以行医为业，补为翰林医学。景祐元年，仁宗病重，侍医多次进药无效，宫中上下担忧。冀国大长公主推荐许希，他诊断后主张针刺心下包络之间，认为可以很快治愈。

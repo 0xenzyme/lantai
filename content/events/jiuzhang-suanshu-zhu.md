@@ -11,6 +11,8 @@ year: 263
 yearAccuracy: exact
 polity:
   - wei
+people:
+  - liu-hui
 sources:
   - work: 晋书
     part: 卷十六·律历志

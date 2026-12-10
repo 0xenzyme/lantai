@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - jin
+categories:
+  - consort-kin
+primary: consort-kin
 birthAccuracy: unknown
 death: 303
 deathAccuracy: approx

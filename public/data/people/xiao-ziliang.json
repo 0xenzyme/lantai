@@ -77,10 +77,36 @@
       "topicIds": [
         "nanbei"
       ]
+    },
+    {
+      "source": "wang-rong-yuanchang",
+      "target": "xiao-ziliang",
+      "type": "contact",
+      "directed": false,
+      "notes": [
+        "竟陵王萧子良赏识王融，两人相交；子良在东府募人时任融为军主（《南齐书》卷47：「子良特相友好，情分殊常」）"
+      ],
+      "topicIds": [
+        "nanbei"
+      ]
+    },
+    {
+      "source": "xiao-daocheng",
+      "target": "xiao-ziliang",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "萧子良是齐武帝萧赜次子、齐高帝萧道成之孙。（南齐书卷三·武帝纪、卷四十·竟陵文宣王子良传）"
+      ],
+      "topicIds": [
+        "nanbei"
+      ]
     }
   ],
   "events": [],
-  "collections": [],
+  "collections": [
+    "lanling-xiaoshi"
+  ],
   "aliases": [
     "萧子良",
     "竟陵王",
@@ -151,6 +177,12 @@
       "kind": "classic"
     }
   ],
+  "familyLinks": [
+    {
+      "collectionId": "lanling-xiaoshi",
+      "kind": "member"
+    }
+  ],
   "bioLinks": [
     {
       "text": "沈约",
@@ -159,6 +191,10 @@
     {
       "text": "谢朓",
       "personId": "xie-tiao"
+    },
+    {
+      "text": "王融",
+      "personId": "wang-rong-yuanchang"
     }
   ]
 }

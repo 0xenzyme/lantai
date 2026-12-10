@@ -6,10 +6,13 @@ profile: full
 gender: male
 polity:
   - huibu
+categories:
+  - warlord
+primary: warlord
 birthAccuracy: unknown
 death: 1759
-deathAccuracy: approx
-deathNote: 生年无考。清史稿卷529作乾隆二十四年（1759）八月回酋博罗尼都、霍集占兄弟败奔巴达克山；奔亡之年为活动下限，非寿数。raw/清/清史稿/卷529.md:101
+deathAccuracy: exact
+deathNote: 《清史稿》卷529记乾隆二十四年，博罗尼都与霍集占在巴达克山被杀。
 title: 大和卓，回部叛酋
 sources:
   - work: 清史稿
@@ -46,6 +49,7 @@ experiences:
       - work: 清史稿
         part: 卷12·高宗本纪
         kind: classic
+    personalActivity: true
   - id: bo-luo-ni-du-badakeshan-1759
     label: 败奔巴达克山被缚杀
     year: 1759
@@ -58,6 +62,7 @@ experiences:
       - work: 清史稿
         part: 卷313·兆惠传
         kind: classic
+    personalActivity: true
 ---
 
 博罗尼都是回部和卓。兆惠传称其名为“布拉呢敦”，并将他与小和卓木霍集占并列，称两人分据叶尔羌、喀什噶尔而乱；巴达克山篇则称二人为兄弟。卷313所述战事中，布拉呢敦镇守喀什噶尔一方，霍集占则活动于叶尔羌，两人各据一城，彼此呼应。

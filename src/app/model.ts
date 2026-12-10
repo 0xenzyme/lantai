@@ -5,6 +5,7 @@ import {
   loadLine,
   loadPersonDetail,
   loadSearchIndex,
+  loadTimelineActivityIndex,
   loadTimelineEventIndex,
   loadTimelinePeopleIndex,
   loadTopic,
@@ -37,6 +38,7 @@ function dataUrl(file: string): string {
  * 首屏只加载目录、人物瘦索引和事件瘦索引；军事 / 历史两条完整事件线按需加载。
  */
 export interface Library {
+  activityLoad?: Promise<void>;
   catalog: Catalog;
   topics: CatalogEntry[];
   lines: Record<TimeLineId, EventLineViewLike>;
@@ -94,6 +96,9 @@ function toTimelinePerson(record: SearchRecord): TimelinePersonRecord {
     aliases: record.aliases,
     tags: record.tags,
     gender: record.gender,
+    ...((record.birth === undefined || record.death === undefined) && record.activityPoints?.length
+      ? { activityPoints: record.activityPoints }
+      : {}),
     birth: record.birth,
     death: record.death,
     birthAccuracy: record.birthAccuracy ?? 'unknown',
@@ -135,6 +140,26 @@ async function loadPeopleIndexSafely(): Promise<TimelinePersonRecord[]> {
     console.warn('[年表人物瘦索引加载失败，回退 people.json]', error);
     return fallbackPeopleIndex();
   }
+}
+
+/** 跨专题年代窗口和人物比较共用的活动明细。平常查看专题不下载。 */
+export function ensureTimelineActivities(library: Library): Promise<void> {
+  return (library.activityLoad ??= (async () => {
+    const activities = await loadTimelineActivityIndex(dataUrl('timeline-activities.json'));
+    for (const person of library.people) {
+      const years = person.activityYears;
+      if (!years) continue;
+      const points = activities[person.id];
+      if (!points || points.length !== years.length || points.some((p, i) => p.year !== years[i]))
+        throw new Error(`${person.id} 人物活动与年表索引不一致`);
+    }
+    for (const person of library.people) {
+      if (person.activityYears) person.activityPoints = activities[person.id];
+    }
+  })().catch((error) => {
+    delete library.activityLoad;
+    throw error;
+  }));
 }
 
 async function loadEventIndexSafely(): Promise<TimelineEventRecord[]> {
@@ -374,8 +399,9 @@ export function findTopicEntry(library: Library, topicId: string): CatalogEntry 
   return library.topics.find((topic) => topic.id === topicId) ?? null;
 }
 
-/** 专题按时代编目；两晋与十六国在朝代导航中使用更细的节点。 */
+/** 合编专题与朝代导航的对应；西周入口仍使用其独立专题。 */
 const ERA_DYNASTIES: Record<string, string[]> = {
+  'shang-zhou': ['shang'],
   jin: ['western-jin', 'eastern-jin'],
   'sixteen-kingdoms': ['shiliuguo'],
 };

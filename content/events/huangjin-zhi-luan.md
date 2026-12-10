@@ -23,6 +23,8 @@ people:
   - zhu-jun
   - liu-hong
 result: 大规模民变被镇压，但州郡兵权扩张并加速东汉解体
+consequences:
+  - dong-zhuo-luan-zheng
 aliases:
   - dh-huangjin
 sources:

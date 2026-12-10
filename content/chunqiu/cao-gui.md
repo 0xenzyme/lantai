@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - lu
+categories:
+  - strategist
+primary: strategist
 birthAccuracy: unknown
-death: -671
-deathAccuracy: approx
-deathNote: 《春秋左傳正義》卷09鲁庄公二十三年（前671）传又记曹刿谏庄公赴齐观社；前671年是本人活动下限，也是卒年下限，非寿数、非实际卒年。实际卒年不详。
+deathAccuracy: unknown
 title: 鲁人，长勺之战论战
 sources:
   - work: 春秋左傳正義
@@ -44,6 +45,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷09
         kind: classic
+    personalActivity: true
 ---
 
 曹刿是鲁人。鲁庄公十年春，齐师伐鲁，庄公将战，曹刿请求入见。乡人以“肉食者谋之，又何间焉”相劝，他答“肉食者鄙，未能远谋”，坚持进见。曹刿问“何以战”，庄公随后陈述衣食、祭祀与狱讼三项依据；这一问答把战事引向君主怎样对待民众，而不只论军力。

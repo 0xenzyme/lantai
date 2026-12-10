@@ -127,33 +127,26 @@ test('传记内链保留正文原文，通过已发布 ID 消歧并拒绝错链'
   );
 });
 
-test('已独立登记史料不足的人物可保留未知生卒年', () => {
+test('有据可辨的简表和详表都可以不写生卒年，无须人物特例', () => {
   const person: RegistryPerson = {
-    id: 'zhu-yanxi',
-    name: '朱延禧',
-    display: '朱延禧',
-    profile: 'full',
+    id: 'undated-official',
+    name: '甲',
+    display: '甲',
+    profile: 'brief',
     gender: 'male',
     polity: ['ming'],
-    categories: ['chancellor'],
-    primary: 'chancellor',
     birthAccuracy: 'unknown',
     deathAccuracy: 'unknown',
-    sources: [{ work: '明史', part: '卷110·宰辅年表', kind: 'classic' }],
-    bio: '可核的任职经历。',
+    sources: [{ work: '明史', part: '宰辅年表', kind: 'classic' }],
   };
-  const checkedGap = lintRegistryPerson(person, new Set(['chancellor']), new Set(['ming']));
-  assert.equal(
-    checkedGap.some((message) => message.message === '生卒年全为空'),
-    false,
-  );
-
-  const unregistered = lintRegistryPerson(
-    { ...person, id: 'unregistered-unknown-years' },
-    new Set(['chancellor']),
-    new Set(['ming']),
-  );
-  assert.ok(unregistered.some((message) => message.message === '生卒年全为空'));
+  for (const item of [person, { ...person, profile: 'full' as const, bio: '有据可查的任职事迹。' }]) {
+    assert.deepEqual(
+      lintRegistryPerson(item, new Set(), new Set(['ming'])).filter((m) => m.level === 'error'),
+      [],
+    );
+  }
+  const databaseOnly = { ...person, sources: [{ work: '人物索引', kind: 'database' as const }] };
+  assert.ok(lintRegistryPerson(databaseOnly, new Set(), new Set(['ming'])).some((m) => m.message.includes('人物身份')));
 });
 
 test('体检看板按分类词表回退主分类，并标出已升级人物', () => {

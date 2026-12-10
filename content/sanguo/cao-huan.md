@@ -62,10 +62,10 @@ experiences:
       - work: 资治通鉴
         part: 卷七十七·魏纪九
         kind: classic
-  - id: zhonghui-dengai-mieshu
+  - id: wei-mie-shu-zhizhan
     label: 钟会、邓艾灭蜀
     yearAccuracy: unknown
-    event: zhonghui-dengai-mieshu
+    event: wei-mie-shu-zhizhan
     note: 曹奂在位时，魏廷下诏命邓艾、钟会等伐蜀。刘禅向邓艾投降，蜀汉灭亡。
     sources:
       - work: 三国志

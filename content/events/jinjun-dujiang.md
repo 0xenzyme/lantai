@@ -27,6 +27,8 @@ people:
   - han-shizhong
   - zhang-jun-1086
 result: 金军渡江追至海上，未能俘获高宗；韩世忠邀击失败后，金军焚建康北归。南宋政权留在江南。
+causes:
+  - nansong-jianli
 aliases:
   - 建炎渡江
 sources:

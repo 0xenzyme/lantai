@@ -1,6 +1,7 @@
 import type {
   Accuracy,
   ProseLink,
+  ReadingPathRef,
   LinkedProse,
   CollectionSummary,
   EraSummary,
@@ -32,6 +33,14 @@ export function sectionHeading(title: string, options: SectionHeadingOptions = {
     ? `<a href="${escapeHtml(options.href)}" data-site-link>${escapeHtml(options.linkLabel ?? '查看全部')} ${icon(options.iconId ?? 'arrow-up-right')}</a>`
     : '';
   return `<div class="${escapeHtml(options.className ?? 'lt-section-heading')}"><div><h${level}${headingId}>${escapeHtml(title)}</h${level}>${options.description ? `<p>${escapeHtml(options.description)}</p>` : ''}</div>${action}</div>`;
+}
+
+export function relatedReading(paths?: ReadingPathRef[]): string {
+  if (!paths?.length) return '';
+  const items = paths.map(
+    ({ id, title }) => `<li><a href="/paths/${encodeURIComponent(id)}" data-site-link>${escapeHtml(title)}</a></li>`,
+  );
+  return `<section class="lt-section"><h2>相关导读</h2><ul class="lt-linked-list">${items.join('')}</ul></section>`;
 }
 
 export function entityLink(kind: EntityKind, id: string, label: string, className = ''): string {

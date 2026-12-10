@@ -28,6 +28,7 @@ sources:
     kind: classic
 experiences:
   - id: xuanwang-fa-jingman
+    personalActivity: true
     label: 帅师伐荆蛮
     year: -823
     yearAccuracy: approx

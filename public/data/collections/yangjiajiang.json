@@ -114,6 +114,10 @@
       "type": "peer"
     }
   ],
+  "events": [
+    "yang-ye-yanmenguan-po-liao",
+    "yongxi-beifa"
+  ],
   "dynasties": [
     "song"
   ],
@@ -121,7 +125,8 @@
     "overview",
     "members",
     "timeline",
-    "relations"
+    "relations",
+    "events"
   ],
   "defaultView": "overview",
   "comparisons": [
@@ -478,5 +483,160 @@
       ]
     }
   ],
-  "eventRecords": []
+  "eventRecords": [
+    {
+      "id": "yang-ye-yanmenguan-po-liao",
+      "name": "杨业雁门关破辽",
+      "display": "杨业雁门关破辽",
+      "kind": "point",
+      "type": "military",
+      "catalogs": [
+        "military",
+        "history"
+      ],
+      "scale": "battle",
+      "importance": 2,
+      "year": 980,
+      "yearAccuracy": "exact",
+      "place": "雁门关",
+      "placeNow": "今山西代县北",
+      "placeIds": [
+        "yanmenguan"
+      ],
+      "belligerents": [
+        "song",
+        "liao"
+      ],
+      "commanders": [
+        {
+          "id": "pan-mei",
+          "side": "song"
+        },
+        {
+          "id": "yang-ye",
+          "side": "song"
+        }
+      ],
+      "result": "宋军击退入关辽军，擒获都指挥使李重诲",
+      "dynasties": [
+        "liao",
+        "song"
+      ],
+      "desc": "太平兴国五年，辽军进入雁门，杨业率骑兵赶到关北，从辽军背后进击。三月，代州上报潘美所部在雁门获胜：辽驸马萧咄李战死，都指挥使李重诲被俘。杨业因战功升任云州观察使。",
+      "sources": [
+        {
+          "work": "宋史",
+          "part": "卷4·太宗本纪一",
+          "note": "代州言，宣徽南院使潘美敗契丹之師於雁門",
+          "kind": "classic"
+        },
+        {
+          "work": "宋史",
+          "part": "卷272·杨业传",
+          "note": "由小陘至雁門北口，南向背擊之，契丹大敗",
+          "kind": "classic"
+        }
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "杨业",
+            "personId": "yang-ye"
+          },
+          {
+            "text": "潘美",
+            "personId": "pan-mei"
+          }
+        ]
+      }
+    },
+    {
+      "id": "yongxi-beifa",
+      "name": "雍熙北伐",
+      "display": "雍熙北伐",
+      "kind": "point",
+      "type": "military",
+      "catalogs": [
+        "military",
+        "history"
+      ],
+      "scale": "campaign",
+      "importance": 2,
+      "year": 986,
+      "yearAccuracy": "exact",
+      "yearNote": "雍熙三年正月庚寅出师，二月潘美、杨业出雁门，五月庚午岐沟关溃败，同月杨业被擒。都在986。同年结束，不写 endYear。辽史记杨继业死于七月，不改年。",
+      "place": "幽州",
+      "placeIds": [
+        "beijing"
+      ],
+      "belligerents": [
+        "song",
+        "liao"
+      ],
+      "people": [
+        "zhao-guangyi",
+        "cao-bin",
+        "pan-mei",
+        "yang-ye",
+        "yelv-xiuge"
+      ],
+      "result": "曹彬东路大败于岐沟关。潘美一路所得云、应等州不守，杨业被擒死。宋再次未能取得燕蓟。",
+      "causes": [
+        "yanyun-shiliuzhou-gerang"
+      ],
+      "consequences": [
+        "qigouguan-zhizhan"
+      ],
+      "aliases": [
+        "雍熙三年北伐"
+      ],
+      "dynasties": [
+        "liao",
+        "song"
+      ],
+      "desc": "雍熙三年正月，宋军三路并进，东路溃于岐沟关，五月庚午曹彬之师大败，收众夜渡拒马河，退屯易州。潘美一路所得云、应等州不守，杨业被擒死。宋再次未能取得燕蓟，收复燕云的进攻路线中断。",
+      "sources": [
+        {
+          "work": "宋史",
+          "part": "卷5",
+          "kind": "classic"
+        },
+        {
+          "work": "辽史",
+          "part": "卷11",
+          "kind": "classic"
+        }
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "曹彬",
+            "personId": "cao-bin"
+          },
+          {
+            "text": "潘美",
+            "personId": "pan-mei"
+          },
+          {
+            "text": "杨业",
+            "personId": "yang-ye"
+          }
+        ],
+        "result": [
+          {
+            "text": "曹彬",
+            "personId": "cao-bin"
+          },
+          {
+            "text": "潘美",
+            "personId": "pan-mei"
+          },
+          {
+            "text": "杨业",
+            "personId": "yang-ye"
+          }
+        ]
+      }
+    }
+  ]
 }

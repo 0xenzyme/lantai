@@ -17,8 +17,8 @@
   ],
   "summary": "从唐高祖建国到唐亡，人物生命与政治、军事和文化事件在 618—907 年的时间坐标中交织。",
   "group": "sui-tang-wudai",
-  "personCount": 302,
-  "eventCount": 64,
+  "personCount": 305,
+  "eventCount": 65,
   "body": "本页按现有收录组织唐代阅读。关键人物来自唐代专题的编辑选取，重要事件按朝代区间与显式推荐确定；人物叙事归属、事件时点政权与朝代筛选分别保留各自语义。",
   "capitals": [
     {
@@ -666,15 +666,25 @@
       }
     }
   ],
+  "relatedPaths": [
+    {
+      "id": "gongyuan-755-shengtang",
+      "title": "公元 755 年的盛唐"
+    }
+  ],
   "collections": [
+    "boling-cuishi",
     "chutang-sijie",
     "gudai-tianwen-shuxue",
     "haishang-yuanhang",
+    "hedong-peishi",
     "heqin-gongzhu",
     "kai-guo-huang-di",
     "lidai-jianchen",
     "lidai-mingyi",
+    "lidai-nvzuozhe",
     "lingyange-ershisi-gongchen",
+    "longxi-lishi",
     "modai-huangdi",
     "shengtang-shiren",
     "taishanghuang",
@@ -683,10 +693,57 @@
     "tangchu-mingjiang",
     "tangdai-shufajia",
     "wudai-kaiguo-huangdi",
+    "xingyang-zhengshi",
     "xixing-qiufa",
+    "zhaojun-lishi",
     "zhen-guan-ming-chen"
   ],
   "collectionRecords": [
+    {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "崔玄暐",
+            "personId": "cui-xuanwei"
+          }
+        ]
+      },
+      "contractVersion": 1,
+      "id": "boling-cuishi",
+      "name": "博陵崔氏",
+      "category": "era",
+      "summary": "儿子做官后送财物回家，做母亲的该不该高兴？崔玄暐的母亲卢氏先问钱是怎么来的。后来崔玄暐管选官，任内一直不肯受人请托。",
+      "tags": [
+        "世家大族"
+      ],
+      "featuredOrder": 92,
+      "listType": "curated",
+      "dynasties": [
+        "eastern-han",
+        "northern-southern",
+        "tang"
+      ],
+      "memberSearchTerms": [
+        "崔寔",
+        "崔子真",
+        "崔暹",
+        "崔季伦",
+        "崔行功",
+        "崔玄暐",
+        "崔晔",
+        "博陵郡王",
+        "崔损"
+      ],
+      "memberIds": [
+        "cui-shi",
+        "cui-xian",
+        "cui-xinggong",
+        "cui-xuanwei",
+        "cui-sun"
+      ],
+      "memberCount": 5,
+      "featuredMembers": []
+    },
     {
       "proseLinks": {
         "summary": [
@@ -945,6 +1002,48 @@
           "lane": ""
         }
       ]
+    },
+    {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "裴行俭",
+            "personId": "pei-xing-jian"
+          },
+          {
+            "text": "裴光庭",
+            "personId": "pei-guangting"
+          }
+        ]
+      },
+      "contractVersion": 1,
+      "id": "hedong-peishi",
+      "name": "河东裴氏",
+      "category": "era",
+      "summary": "裴行俭掌管选官时制订长名榜，儿子裴光庭后来把父亲的办法往前推了一步：候选人须按资历依次升迁。久候的人叫好，想破格取才的人却有另一笔账。",
+      "tags": [
+        "世家大族"
+      ],
+      "featuredOrder": 94,
+      "listType": "curated",
+      "dynasties": [
+        "western-jin",
+        "tang"
+      ],
+      "memberSearchTerms": [
+        "裴秀",
+        "裴頠",
+        "裴行俭",
+        "裴光庭"
+      ],
+      "memberIds": [
+        "pei-xiu",
+        "pei-wei",
+        "pei-xing-jian",
+        "pei-guangting"
+      ],
+      "memberCount": 4,
+      "featuredMembers": []
     },
     {
       "proseLinks": {
@@ -1441,6 +1540,151 @@
       "proseLinks": {
         "summary": [
           {
+            "text": "班昭",
+            "personId": "ban-zhao"
+          },
+          {
+            "text": "蔡文姬",
+            "personId": "cai-wenji"
+          },
+          {
+            "text": "李清照",
+            "personId": "li-qingzhao"
+          }
+        ]
+      },
+      "contractVersion": 1,
+      "id": "lidai-nvzuozhe",
+      "name": "历代女性作者",
+      "category": "literature",
+      "summary": "班昭续史又作《女诫》，蔡文姬把乱离写入诗，李清照既有词作也有《词论》。从宫廷、家集到个人文集，十位女性留下的文字并不属于同一种文体。",
+      "tags": [
+        "女性史",
+        "女性著述",
+        "作品导读"
+      ],
+      "featuredOrder": 66,
+      "listType": "curated",
+      "dynasties": [
+        "western-han",
+        "eastern-han",
+        "eastern-jin",
+        "tang",
+        "sui",
+        "song",
+        "ming"
+      ],
+      "memberSearchTerms": [
+        "班婕妤",
+        "班昭",
+        "曹大家",
+        "惠班",
+        "蔡琰",
+        "蔡文姬",
+        "谢道韫",
+        "武曌",
+        "武则天",
+        "武媚娘",
+        "则天皇后",
+        "圣神皇帝",
+        "上官婉儿",
+        "上官昭容",
+        "萧皇后",
+        "炀帝萧皇后",
+        "萧后",
+        "萧氏",
+        "马皇后",
+        "明德马皇后",
+        "李清照",
+        "易安居士",
+        "徐皇后",
+        "仁孝徐皇后"
+      ],
+      "memberIds": [
+        "ban-jieyu",
+        "ban-zhao",
+        "cai-wenji",
+        "xie-daoyun",
+        "wu-zetian",
+        "shangguan-wan-er",
+        "xiao-huanghou",
+        "ma-hou-mingde",
+        "li-qingzhao",
+        "xu-huanghou"
+      ],
+      "memberCount": 10,
+      "featuredMembers": [
+        {
+          "id": "ban-zhao",
+          "name": "班昭",
+          "display": "班昭",
+          "birth": 45,
+          "birthAccuracy": "approx",
+          "death": 117,
+          "deathAccuracy": "approx",
+          "birthNote": "《后汉书》不载生年，据兄班固生年与出嫁年推算约在建武末年，今从公元 45 年前后。",
+          "deathNote": "卒年诸书不一，约在安帝永初、元初之间（公元 110—120 年），今从约 117 年；本传仅言「年七十余卒」，时皇太后素服举哀，知在邓太后临朝（106—121）之世，故系约年。",
+          "title": "续成《汉书》，作《女诫》",
+          "bio": "班昭是扶风安陵人，班彪之女，名昭，字惠班，一名姬，班固、班超都是她的同产兄。她博学高才，年十四嫁同郡曹世叔，「执箕帚于曹氏」四十余年；世叔早卒，她孀居守节，「有节行法度」。永元四年（92），窦宪坐密谋不轨被诛，班固受宾客牵连，被洛阳令种兢捕系，死在狱中，时年六十一，所修《汉书》的八表与天文志未及完成。\n\n和帝下诏，命班昭入东观藏书阁，踵而成之，续完八表与天文志。其时《汉书》始出，多未能通者，同郡马融伏于阁下，从昭受读；后来朝廷又诏马融之兄马续继昭成之。和帝数召她入宫，令皇后与诸贵人以师礼事之，号曰「大家」；每有贡献异物，辄诏大家作赋颂。\n\n永元十二年（100），班超年老思土，上疏乞归，昭亦上书为之请，说他「衰老被病，头发无黑，两手不仁」，「妾诚伤超以壮年竭忠孝于沙漠，疲老则便捐死于旷野」。书奏，帝感其言，乃征超还，超于永元十四年（102）八月抵洛阳。及邓太后临朝，昭与闻政事；太后自入宫掖，从她受经书，兼天文、算数。以出入之勤，特封其子曹成为关内侯，官至齐相。永初中，太后兄大将军邓骘以母忧上书乞身，太后不欲许，以问昭；昭上疏引夷齐去国、太伯违邠故事，谓「推让之名不可再得」，太后从而许之，骘等各还里第。\n\n晚年她久病不起，为诸女作《女诫》七篇，有助内训，篇目自卑弱、夫妇、敬慎、妇行、专心、曲从至和叔妹，自序云「战战兢兢，常惧黜辱」。马融善之，令妻女习焉；女妹曹丰生亦有才惠，为书以难之，辞有可观。年七十余，班昭去世，皇太后素服举哀，使者监护丧事；所著赋、颂、铭、诔、问、注、哀辞、书、论、上疏、遗令，凡十六篇，由子妇丁氏撰集，又作《大家赞》。她受诏续史、入宫为师、参议政事，列女传为她立传，记的不是节烈，而是博学与学行。",
+          "tags": [
+            "东汉",
+            "女学者"
+          ],
+          "categories": [
+            "historian",
+            "literature"
+          ],
+          "primary": "historian",
+          "polity": [
+            "han"
+          ],
+          "gender": "female",
+          "activePlaces": [
+            "luoyang"
+          ],
+          "lane": ""
+        },
+        {
+          "id": "li-qingzhao",
+          "name": "李清照",
+          "display": "李清照",
+          "birth": 1084,
+          "birthAccuracy": "exact",
+          "death": 1155,
+          "deathAccuracy": "exact",
+          "title": "易安居士，千古第一才女与婉约词宗",
+          "bio": "李清照号易安居士，齐州章丘人。父李格非为苏门后四学士之一、礼部员外郎，母王氏出自状元宰相王拱辰家族，家学渊源深厚。李清照自幼天资卓绝，能诗善文，早年《如梦令》「争渡，争渡，惊起一滩鸥鹭」便已传诵京师。建中靖国元年（1101）十八岁时与太学生、金石学家赵明诚成婚，夫妻志同道合，衣食节俭以购求古代碑刻拓本与法书名画，在汴京相国寺搜罗奇珍。北宋末年，李清照撰写《词论》，系统评点柳永、苏轼、晏殊、欧阳修诸家得失，明确提出“词别是一家”之纲领，主张词须协音律、重铺叙、崇典雅，奠定宋代婉约词学理论基石。\n\n崇宁党祸起，李格非与赵挺之分属新旧党，明诚与清照遂自崇宁末年退居青州（今山东青州）故里，号其室曰“归来堂”。其后十余年间，夫妻闭门整理天下金石碑刻二千卷，夜夜烹茶对校，指书史事，成千古名著《金石录》三十卷。此一时期李清照生活安恬优裕，重阳节作《醉花阴·薄雾浓云愁永昼》寄明诚，「莫道不销魂，帘卷西风，人比黄花瘦」令明诚叹服自愧不如。\n\n靖康二年（1127）金兵南侵陷汴京，青州战火燃起，李清照急将十五车书画文物载船渡淮南逃，归来堂十余屋藏书化为灰烬。建炎三年（1129）明诚赴湖州任上，途中病逝于建康（南京）。孤苦无依之李清照携带残余文物随高宗朝廷奔走台州、温州、越州、杭州，文物在兵乱与偷盗中散失殆尽。绍兴二年（1132）其短暂再嫁张汝舟而遭骗婚欺虐，乃毅然自首告发张汝舟妄增举数入官罪，甘受九日牢狱之苦而获离婚，展现出宋代女子罕见之刚烈气节。绍兴四年写就血泪名文《金石录后序》。\n\n南渡之后，国破家亡之巨痛令李清照词风由前期清丽明快一变为沉哀凄绝。过乌江时题五言绝句「生当作人杰，死亦为鬼雄。至今思项羽，不肯过江东」，借古讽今痛斥南宋朝廷怯懦南逃。晚年流寓临安、金华一带，写出千古绝唱《声声慢·寻寻觅觅》，以「寻寻觅觅，冷冷清清，凄凄惨惨戚戚」连用十四个叠字开篇，将身世之哀与家国之痛化为凄婉苍凉的宋词绝响。约绍兴二十五年（1155）病卒于临安，享年七十二，世尊为“千古第一才女”与婉约词宗。",
+          "tags": [
+            "宋",
+            "南宋",
+            "婉约派",
+            "词论",
+            "才女",
+            "金石录"
+          ],
+          "categories": [
+            "poetry",
+            "literature"
+          ],
+          "primary": "poetry",
+          "polity": [
+            "song"
+          ],
+          "gender": "female",
+          "birthPlaceId": "jinan",
+          "activePlaces": [
+            "kaifeng",
+            "nanjing",
+            "hangzhou"
+          ],
+          "lane": ""
+        }
+      ]
+    },
+    {
+      "proseLinks": {
+        "summary": [
+          {
             "text": "唐太宗",
             "personId": "li-shimin"
           },
@@ -1579,6 +1823,65 @@
         "qin-qiong"
       ],
       "memberCount": 24,
+      "featuredMembers": []
+    },
+    {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "李歆",
+            "personId": "li-xin-xiliang"
+          },
+          {
+            "text": "李冲",
+            "personId": "li-chong"
+          },
+          {
+            "text": "敦煌",
+            "kind": "place",
+            "id": "dunhuang"
+          }
+        ]
+      },
+      "contractVersion": 1,
+      "id": "longxi-lishi",
+      "name": "陇西李氏",
+      "category": "era",
+      "summary": "李歆兵败后，侄子李宝辗转回到敦煌，遣弟奉表归魏。到了李宝的儿子李冲手里，要办的已不是如何收复一座城，而是怎样让朝廷知道一座城里究竟有多少户人家。",
+      "tags": [
+        "世家大族"
+      ],
+      "featuredOrder": 82,
+      "listType": "curated",
+      "dynasties": [
+        "shiliuguo",
+        "northern-southern",
+        "tang"
+      ],
+      "memberSearchTerms": [
+        "李暠",
+        "李玄盛",
+        "凉武昭王",
+        "李歆",
+        "李宝",
+        "李冲",
+        "李思顺",
+        "李延寔",
+        "李揆",
+        "端卿",
+        "李逢吉",
+        "李虚舟"
+      ],
+      "memberIds": [
+        "li-gao",
+        "li-xin-xiliang",
+        "li-bao-dunhuang",
+        "li-chong",
+        "li-yanshi",
+        "li-kui",
+        "li-feng-ji"
+      ],
+      "memberCount": 7,
       "featuredMembers": []
     },
     {
@@ -2417,6 +2720,60 @@
       "proseLinks": {
         "summary": [
           {
+            "text": "郑覃",
+            "personId": "zheng-tan"
+          },
+          {
+            "text": "郑畋",
+            "personId": "zheng-tian"
+          },
+          {
+            "text": "荥阳",
+            "kind": "place",
+            "id": "xingyang"
+          }
+        ]
+      },
+      "contractVersion": 1,
+      "id": "xingyang-zhengshi",
+      "name": "荥阳郑氏",
+      "category": "era",
+      "summary": "郑覃嫌进士重文辞，劝唐文宗废去这一科。可在荥阳郑氏另一家，郑畋十八岁就中了进士，往上数，父亲、祖父、曾祖父也都走过这条路。",
+      "tags": [
+        "世家大族"
+      ],
+      "featuredOrder": 93,
+      "listType": "curated",
+      "dynasties": [
+        "eastern-han",
+        "three-kingdoms",
+        "western-jin",
+        "tang"
+      ],
+      "memberSearchTerms": [
+        "郑兴",
+        "郑少赣",
+        "郑众",
+        "郑袤",
+        "郑余庆",
+        "郑覃",
+        "郑畋"
+      ],
+      "memberIds": [
+        "zheng-xing",
+        "zheng-zhong-dasinong",
+        "zheng-mao",
+        "zheng-yu-qing",
+        "zheng-tan",
+        "zheng-tian"
+      ],
+      "memberCount": 6,
+      "featuredMembers": []
+    },
+    {
+      "proseLinks": {
+        "summary": [
+          {
             "text": "法显",
             "personId": "fa-xian"
           },
@@ -2527,12 +2884,14 @@
           "id": "yi-jing",
           "name": "义净",
           "display": "义净",
-          "birthAccuracy": "unknown",
-          "deathAccuracy": "unknown",
-          "birthNote": "两《唐书》书目仅署撰者，《宋高僧传·智宣传》亦未述义净生年或享年。",
-          "deathNote": "两《唐书》所录书目及《宋高僧传·智宣传》均未记义净卒年。",
+          "birth": 635,
+          "birthAccuracy": "approx",
+          "death": 713,
+          "deathAccuracy": "exact",
+          "birthNote": "《宋高僧传》卷一载先天二年（713）卒，春秋七十九；按虚岁逆推约635年，与同传咸亨二年（671）年三十七相合。",
+          "deathNote": "《宋高僧传》卷一义净本传明记先天二年卒。",
           "title": "记述西行求法僧人的唐代沙门",
-          "bio": "释义净撰有《大唐西域求法高僧传》。同列在唐朝书目里的，有慧皎的《高僧传》，也有道宣的《续高僧传》；义净以「西域求法」标举自己所记的一群人。《旧唐书》将此书列为二卷，署「释义净撰」，条目紧接在两条《续高僧传》之后，那一栏里还有宝唱的《比丘尼传》、裴子野的《名僧录》、僧祐的《萨婆多部传》和陶弘景的《草堂法师传》。《新唐书》保存了带「大唐」的全题，仍作二卷，排在大唐贞观内典录之后、法琳辩正论之前，整栏都是释氏著述。到《宋史·艺文志》，书题缩作《求法高僧传》，先后两条著录，卷数一作二卷、一作三卷，已自不同。\n\n在泉州僧人智宣的传记里，义净以另一种方式留名。传文说智宣壮岁慕法，「学义净之为人」，轻生誓死，想游西域、礼佛八塔，并求此方尚未流传的经法；唐末结伴渡流沙，所到之处怀古寻师，聚拢梵书经夹。开平元年五月中，他到达当时的东京，进献辟支佛骨与梵书。写传者交代其志向所自，特意点出义净；这段记载留下的是义净对后来求法者的影响。\n\n几部书目都只署「义净」「释义净」，没有俗姓、籍贯，也没有生卒年。他的僧人身份由「释」「僧」的署名可知；两部唐史的书目把《西域求法高僧传》与历代僧传并作一类，等于在目录里承认了它是僧传传统的续编。至于他本人的行迹——出家的寺院、西行的路线、归来的年份——本地原典都没有留下记载。",
+          "bio": "释义净撰有《大唐西域求法高僧传》。同列在唐朝书目里的，有慧皎的《高僧传》，也有道宣的《续高僧传》；义净以「西域求法」标举自己所记的一群人。《旧唐书》将此书列为二卷，署「释义净撰」，条目紧接在两条《续高僧传》之后，那一栏里还有宝唱的《比丘尼传》、裴子野的《名僧录》、僧祐的《萨婆多部传》和陶弘景的《草堂法师传》。《新唐书》保存了带「大唐」的全题，仍作二卷，排在大唐贞观内典录之后、法琳辩正论之前，整栏都是释氏著述。到《宋史·艺文志》，书题缩作《求法高僧传》，先后两条著录，卷数一作二卷、一作三卷，已自不同。\n\n在泉州僧人智宣的传记里，义净以另一种方式留名。传文说智宣壮岁慕法，「学义净之为人」，轻生誓死，想游西域、礼佛八塔，并求此方尚未流传的经法；唐末结伴渡流沙，所到之处怀古寻师，聚拢梵书经夹。开平元年五月中，他到达当时的东京，进献辟支佛骨与梵书。写传者交代其志向所自，特意点出义净；这段记载留下的是义净对后来求法者的影响。\n\n义净字文明，俗姓张，范阳人。十五岁时，他已向往法显、玄奘的西行事业。咸亨二年，他到了番禺，原先相约同往的有数十人，临到登船，其余的人都退了，他仍然成行。《宋高僧传》记他在外二十五年，历三十余国。证圣元年仲夏，他带着近四百部梵本回到洛阳，武后亲自到上东门外迎接，命他住在佛授记寺。他起初与实叉难陀合译《华严经》，后来主持译经，有人核对梵文，有人笔受，有人证义，最后缮写进呈。武后撰序，置于经首。先天二年义净去世，本传记享年七十九。",
           "tags": [
             "佛教",
             "西域求法",
@@ -2549,6 +2908,54 @@
           "lane": ""
         }
       ]
+    },
+    {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "李吉甫",
+            "personId": "li-ji-fu"
+          },
+          {
+            "text": "李绛",
+            "personId": "li-jiang"
+          },
+          {
+            "text": "李德裕",
+            "personId": "li-de-yu"
+          }
+        ]
+      },
+      "contractVersion": 1,
+      "id": "zhaojun-lishi",
+      "name": "赵郡李氏",
+      "category": "era",
+      "summary": "李吉甫和李绛都是赵郡李氏，也都是唐宪宗的宰相，却常常当廷争论。李吉甫自己的儿子李德裕则趁父亲在相位时避开台省，从外地幕府做起。",
+      "tags": [
+        "世家大族"
+      ],
+      "featuredOrder": 95,
+      "listType": "curated",
+      "dynasties": [
+        "tang"
+      ],
+      "memberSearchTerms": [
+        "李吉甫",
+        "李弘宪",
+        "赵国公",
+        "安邑李丞相",
+        "李德裕",
+        "李文饶",
+        "卫国公",
+        "李绛"
+      ],
+      "memberIds": [
+        "li-ji-fu",
+        "li-de-yu",
+        "li-jiang"
+      ],
+      "memberCount": 3,
+      "featuredMembers": []
     },
     {
       "proseLinks": {

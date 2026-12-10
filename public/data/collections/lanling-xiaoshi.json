@@ -1,0 +1,592 @@
+{
+  "proseLinks": {
+    "body": [
+      {
+        "text": "萧道成",
+        "personId": "xiao-daocheng"
+      },
+      {
+        "text": "萧衍",
+        "personId": "xiao-yan"
+      },
+      {
+        "text": "萧子良",
+        "personId": "xiao-ziliang"
+      },
+      {
+        "text": "萧统",
+        "personId": "xiao-tong"
+      }
+    ],
+    "summary": [
+      {
+        "text": "萧子良",
+        "personId": "xiao-ziliang"
+      },
+      {
+        "text": "萧衍",
+        "personId": "xiao-yan"
+      },
+      {
+        "text": "萧统",
+        "personId": "xiao-tong"
+      }
+    ],
+    "listBasis": [
+      {
+        "text": "齐高帝萧道成",
+        "personId": "xiao-daocheng"
+      },
+      {
+        "text": "萧子良",
+        "personId": "xiao-ziliang"
+      },
+      {
+        "text": "梁武帝萧衍",
+        "personId": "xiao-yan"
+      },
+      {
+        "text": "萧统",
+        "personId": "xiao-tong"
+      }
+    ],
+    "member:xiao-daocheng": [
+      {
+        "text": "萧子良",
+        "personId": "xiao-ziliang"
+      }
+    ],
+    "member:xiao-tong": [
+      {
+        "text": "梁武帝",
+        "personId": "xiao-yan"
+      }
+    ]
+  },
+  "id": "lanling-xiaoshi",
+  "status": "published",
+  "name": "兰陵萧氏",
+  "category": "era",
+  "listType": "curated",
+  "listBasis": "选取齐高帝萧道成与孙子萧子良、梁武帝萧衍与长子萧统；齐、梁两支的交游，可从竟陵王的西邸读起。",
+  "summary": "萧子良在西邸招集文士，座中有沈约、谢朓，也有后来建立梁朝的萧衍。到萧衍长子萧统做太子时，文人又聚到东宫，与这位《文选》的编者一起论书。",
+  "tags": [
+    "世家大族"
+  ],
+  "featuredOrder": 89,
+  "memberGroups": [
+    {
+      "id": "qi-xiaoshi",
+      "name": "南齐萧氏",
+      "basis": "萧道成的长子萧赜是齐武帝，竟陵王萧子良是萧赜次子。",
+      "sources": [
+        {
+          "work": "南齐书",
+          "part": "卷三·武帝纪；卷四十·竟陵文宣王子良传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "liang-xiaoshi",
+      "name": "南梁萧氏",
+      "basis": "《梁书》称萧衍之父萧顺之为齐高帝族弟，昭明太子萧统是萧衍长子。",
+      "sources": [
+        {
+          "work": "梁书",
+          "part": "卷一·武帝纪上；卷八·昭明太子传",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
+  "members": [
+    {
+      "id": "xiao-daocheng",
+      "order": 1,
+      "groupId": "qi-xiaoshi",
+      "role": "受宋禅建立南齐，竟陵王萧子良的祖父"
+    },
+    {
+      "id": "xiao-ziliang",
+      "order": 2,
+      "groupId": "qi-xiaoshi",
+      "role": "齐武帝次子，在西邸招集文士，又集学士摘抄经书百家"
+    },
+    {
+      "id": "xiao-yan",
+      "order": 3,
+      "groupId": "liang-xiaoshi",
+      "role": "萧顺之之子，曾与沈约、谢朓同游西邸，后来代齐建梁"
+    },
+    {
+      "id": "xiao-tong",
+      "order": 4,
+      "groupId": "liang-xiaoshi",
+      "role": "梁武帝长子，常在东宫与学士论书，编《文选》三十卷"
+    }
+  ],
+  "relations": [
+    {
+      "source": "xiao-daocheng",
+      "target": "xiao-yan",
+      "type": "kin"
+    },
+    {
+      "source": "xiao-tong",
+      "target": "xiao-yan",
+      "type": "kin"
+    },
+    {
+      "source": "xiao-daocheng",
+      "target": "xiao-ziliang",
+      "type": "kin"
+    }
+  ],
+  "events": [
+    "xiao-daocheng-dai-song",
+    "xiao-yan-dai-qi"
+  ],
+  "dynasties": [
+    "northern-southern"
+  ],
+  "views": [
+    "overview",
+    "members",
+    "timeline",
+    "relations",
+    "events",
+    "works"
+  ],
+  "defaultView": "overview",
+  "sources": [
+    {
+      "work": "南齐书",
+      "part": "卷一、卷二·高帝纪；卷三·武帝纪；卷四十·竟陵文宣王子良传",
+      "kind": "classic"
+    },
+    {
+      "work": "梁书",
+      "part": "卷一、卷二·武帝纪；卷八·昭明太子传",
+      "kind": "classic"
+    }
+  ],
+  "body": "萧道成受宋禅时在南郊设坛，后来萧衍代齐，也在南郊登坛。两位开国之君同姓，萧衍的父亲却是萧顺之，《梁书》称他为齐高帝的族弟。两支萧氏相遇的地方，还有齐高帝之孙萧子良的西邸。萧子良在那里建了古斋，收藏古人的器物衣冠，又延请文士。彼时尚未称帝的萧衍和沈约、谢朓等人同游西邸，合称「八友」。\n\n萧子良移居鸡笼山后，召集学士摘抄《五经》和诸子百家，编成《四部要略》。到了梁朝，萧衍的长子萧统也在东宫招纳学士，宫里藏书近三万卷。他常同学士讨论古今篇籍，选录五言佳作成《文章英华》，又编成三十卷《文选》。",
+  "contractVersion": 1,
+  "people": [
+    {
+      "id": "xiao-daocheng",
+      "name": "萧道成",
+      "display": "齐高帝萧道成",
+      "birth": 427,
+      "birthAccuracy": "exact",
+      "death": 482,
+      "deathAccuracy": "exact",
+      "title": "代宋建齐，尚节俭而国祚短",
+      "bio": "东海兰陵人，萧何二十四世孙，父承之以军功见重于宋。太祖以元嘉四年丁卯岁生，姿表英异，龙颙钟声，鳞文遍体。儒士雷次宗立学于鸡笼山，太祖年十三受业，治礼及左氏春秋。后以军功累迁：征沔北蛮、伐索虏，至盱眙与虏遇战败绩，事宁还京师；又领偏军征仇池，拔談堤城，闻文帝崩乃烧城还南郑，袭爵晋兴县五等男。明帝时平东诸贼，一日破贼十二垒，迁骁骑将军、封西阳县侯。泰始三年镇淮阴，遣军主高道庆以数百张弩浮舰淮中遥射城外虏，虏骑相引避之，遂解角城之围；又讨索儿于石梁、葛冢，贼马自相践踏而死，索儿走向钟离。明帝常嫌太祖非人臣相，遣吴喜北使，令留军破釜，自持银壶酒封赐太祖；太祖戎衣出门迎，即酌饮之，帝意乃悦。\n\n元徽二年五月桂阳王休范自寻阳举兵逼建康，太祖力主「请顿新亭以当其锋；征北可以见甲守白下」，元帝从之。太祖亲赴新亭督战，单人单车白服临阵；休范以长斧斫陈显达，而建宁殿宿卫杨运发强弩遏锋，未时张敬儿斩休范首，太祖遣队主陈灵宝送首还台，乱遂平。其后废杀苍梧王，迎立顺帝，与袁粲、褚渊、刘勔共掌机要。升明二年正月沈攸之攻郢城不克，众溃自经，传首京邑，太祖旋镇东府，假黄钺西讨之事遂定，又诛黄回。\n\n升明三年进位相国、封齐公，同年辛卯宋帝禅位，下诏称天人之望有归，太祖乃即皇帝位，国号齐，改元建元，大赦改元。\n\n在位务行节俭：大明泰始以来相承奢侈，百姓成俗，太祖辅政时已罢御府、省二尚方诸饰玩，至是又上表禁民间华伪杂物凡十七条，务欲移风易俗。又减皇后东侧兵仗鼓吹，撤斋饰依宋明帝泰始故事，意者在整饬虚费、重本务实。建元四年三月壬戌太祖崩，太子即位，谥庙号高帝。齐祚仅二十余年，然江左政权由此完成自刘宋以来的又一次禅代。",
+      "tags": [
+        "南朝",
+        "南齐"
+      ],
+      "categories": [
+        "monarch",
+        "founding"
+      ],
+      "primary": "monarch",
+      "polity": [
+        "nan"
+      ],
+      "gender": "male",
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "陈显达",
+          "personId": "chen-xianda"
+        },
+        {
+          "text": "苍梧王",
+          "personId": "liu-yu-cangwu"
+        },
+        {
+          "text": "袁粲",
+          "personId": "yuan-can"
+        },
+        {
+          "text": "褚渊",
+          "personId": "chu-yuan"
+        },
+        {
+          "text": "沈攸之",
+          "personId": "shen-youzhi"
+        }
+      ],
+      "aliases": [
+        "萧道成",
+        "萧绍伯",
+        "齐高帝"
+      ]
+    },
+    {
+      "id": "xiao-ziliang",
+      "name": "萧子良",
+      "display": "萧子良",
+      "birthAccuracy": "unknown",
+      "death": 494,
+      "deathAccuracy": "exact",
+      "deathNote": "「帝常慮子良有異志，及薨，甚悅」（南齐书·竟陵文宣王子良传），系隆昌元年。",
+      "title": "竟陵文宣王，开西邸聚文学之士，鸡笼山下开讲",
+      "bio": "萧子良字云英，齐世祖第二子，封竟陵郡王。少有清尚，礼才好士，居不疑之地，倾意宾客，天下才学多游集其西邸；于鸡笼山开馆讲学，夏客至则设瓜饮甘果，士子辞翰皆教撰录，沈约、谢朓、王融等称竟陵八友。\n\n昇明中曾上疏陈台使督逋之弊，历数其贪险害民诸事，请停遣使而密责州郡，太祖纳之，封邑千五百户。国事多艰时，子良又密疏请蠲逋租、宽狱、节土木，皆切于永明末水旱疲民之弊；会穆妃薨去官，又为丹阳尹开仓赈贫，徙鸡笼山邸集学士抄《五经》。\n\n与文惠太子善，劝射雉、持斋谈佛；邯郸超因谏射雉见诛后，世祖久欲畋猎，子良复上启以慈悲、时政为言，帝虽不盡纳而深宠其诚。西邸宾客与《四部要略》千卷，遂成齐梁文学之枢纽。\n\n永明末领尚书令、扬州，营子良第于鸡笼山，集诸王秀才抄书谈玄，僧俗来往称盛。高宗辅政遗诏本令子良与鸾同辅，子良素仁厚不乐世务，遂推高宗；事定后太孙养于子良妃所，恩若亲子，而嗣位之后反深忌之，大行出太极殿乃屯兵防之。\n\n隆昌元年加殊礼，寻疾笃，薨时年仅三十五；世祖常虑其有异志，及薨甚悦。追赠典礼甚隆，葬祖硎，与文献王、文惠太子墓相望，遂成齐陵一项成帙。追赠殊礼如太宰，葬祖硎，曾谓「北瞻吾叔，前望吾兄」，与文献王嶷、文惠太子相位望。子良以文艺开齐梁文风一脉，其政迹则在于赈贷、谏猎与舍人为善，名越岁月。",
+      "tags": [
+        "南北朝",
+        "南齐"
+      ],
+      "categories": [
+        "royal-kin"
+      ],
+      "primary": "royal-kin",
+      "polity": [
+        "nan"
+      ],
+      "gender": "male",
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "沈约",
+          "personId": "shen-yue"
+        },
+        {
+          "text": "谢朓",
+          "personId": "xie-tiao"
+        },
+        {
+          "text": "王融",
+          "personId": "wang-rong-yuanchang"
+        }
+      ],
+      "aliases": [
+        "萧子良",
+        "竟陵王",
+        "竟陵文宣王"
+      ]
+    },
+    {
+      "id": "xiao-yan",
+      "name": "萧衍",
+      "display": "梁武帝萧衍",
+      "birth": 464,
+      "birthAccuracy": "exact",
+      "death": 549,
+      "deathAccuracy": "exact",
+      "title": "梁武帝，在位四十八年，饿死台城",
+      "bio": "萧衍字叔达，小字练儿，南兰陵中都里人，汉相国萧何之后。父萧顺之是齐高帝族弟，参预佐命，封临湘县侯。衍以宋孝武大明八年甲辰岁生于秣陵县同夏里三桥宅，生而有奇异，两胯骈骨，顶上隆起，右手有文曰\"武\"。及长博学多通，好筹略，有文武才干。起家巴陵王南中郎法曹行参军，迁卫将军王俭东阁祭酒。王俭一见深相器异，谓庐江何宪曰：\"此萧郎三十内当作侍中，出此则贵不可言。\"竟陵王子良开西邸招文学，衍与沈约、谢朓、王融、萧琛、范云、任昉、陆倕并游，号曰八友；王融每谓所亲：\"宰制天下，必在此人。\"\n\n隆昌初明帝辅政，起衍为宁朔将军镇寿春。建武二年魏寇司州，衍为冠军将军赴援，夜上贤首山，自外进战，魏军表里受敌，弃围退走。四年魏帝自率大众寇雍州，衍赴襄阳；明年邓城之役，崔慧景先退，诸军大败，衍独帅众距战，全师而归，授雍州刺史。东昏即位，六贵更直内省，衍谓张弘策：\"政出多门，乱其阶矣。《诗》云：'一国三公，吾谁适从？'况今有六，而可得乎！\"永元二年冬兄懿被害，衍以十一月乙巳建牙襄阳，集甲士万余、马千余、船三千艘，移檄勤王。用兵以攻心为上，驰两空函使萧颖胄斩刘山阳，荆州归附；进逼郢城，加湖破吴子阳，收降陈伯之，沿流而下，新亭、朱雀诸军望风溃散。十二月丙寅，张稷、王珍国斩东昏，送首义师。中兴二年齐帝禅位，天监元年四月丙寅，衍即皇帝位于南郊，国号梁。\n\n天监二年上《梁律》二十卷、《令》三十卷、《科》四十卷；修饰国学，立五馆，置《五经》博士，立孔子庙。何佟之、贺瑒等覆述制旨，撰五礼一千余卷，家知礼节；大同中又立士林馆，四方趋学向风。衍少而笃学，虽万机多务，卷不辍手，燃烛侧光；造《制旨孝经义》《周易讲疏》凡二百余卷，又造《通史》六百卷。晚年笃信佛法，大通元年三月幸同泰寺舍身，还宫赦天下；中大通元年九月再幸同泰寺设无遮大会舍身，公卿以下以钱一亿万奉赎，讲经听众常万余人。日止一食，膳无鲜腴，不饮酒，不听音声，一冠三载，一被二年。然仁爱不断，愆犯多所纵舍，政刑弛紊。太清元年魏司徒侯景求以十三州内属，衍纳之，封河南王；寒山一战败绩，祸机已成。\n\n太清二年八月戊戌侯景举兵反；十月自横江济于采石，临贺王萧正德率众附贼。十一月景陷东府城，邵陵王萧纶入援败于湖头。三年三月丁卯宫城陷，外援军并退散。四月己酉，衍以所求不供，忧愤寝疾；五月丙辰崩于净居殿，时年八十六，追尊武皇帝，庙号高祖。南史载其疾久口苦，索蜜不得，再曰：\"荷，荷！\"遂崩，通鉴所记略同。史臣称其英武睿哲，义起樊、邓，兴文学、治五礼，文物之盛江左独美；然耄年委事群幸，朱异之徒政以贿成，卒使滔天羯寇承间掩袭，宫室为烬。一身兼开创之英与亡国之鉴，南朝盛衰，于此见之。",
+      "tags": [
+        "南朝",
+        "萧梁"
+      ],
+      "categories": [
+        "monarch",
+        "falling"
+      ],
+      "primary": "monarch",
+      "polity": [
+        "nan"
+      ],
+      "gender": "male",
+      "birthPlaceId": "nanjing",
+      "activePlaces": [
+        "xiangyang",
+        "shouchun"
+      ],
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "齐高帝",
+          "personId": "xiao-daocheng"
+        },
+        {
+          "text": "巴陵王",
+          "personId": "xiao-baorong"
+        },
+        {
+          "text": "沈约",
+          "personId": "shen-yue"
+        },
+        {
+          "text": "范云",
+          "personId": "fan-yun"
+        },
+        {
+          "text": "任昉",
+          "personId": "ren-fang"
+        },
+        {
+          "text": "萧颖胄",
+          "personId": "xiao-yingzhou"
+        },
+        {
+          "text": "陈伯之",
+          "personId": "chen-bozhi"
+        },
+        {
+          "text": "侯景",
+          "personId": "hou-jing"
+        },
+        {
+          "text": "临贺王",
+          "personId": "xiao-zhengde"
+        },
+        {
+          "text": "邵陵王",
+          "personId": "xiao-lun"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "寿春",
+            "kind": "place",
+            "id": "shouchun"
+          },
+          {
+            "text": "襄阳",
+            "kind": "place",
+            "id": "xiangyang"
+          }
+        ]
+      },
+      "aliases": [
+        "萧衍",
+        "萧叔达",
+        "梁武帝"
+      ]
+    },
+    {
+      "id": "xiao-tong",
+      "name": "萧统",
+      "display": "昭明太子萧统",
+      "birth": 501,
+      "birthAccuracy": "exact",
+      "death": 531,
+      "deathAccuracy": "exact",
+      "title": "昭明太子，编《文选》三十卷",
+      "bio": "萧统字德施，高祖长子，母丁贵嫔。齐中兴元年九月生于襄阳。天监元年十一月立为皇太子。生而聪睿，三岁受《孝经》《论语》，五岁遍读五经。性仁孝，出居东宫后常思恋不悦，高祖每五日一朝，多留永福省。\n\n太子美姿貌，读书数行并下，赋诗至十数韵。高祖弘佛，太子亦崇三宝，于宫内别立慧义殿集会名僧，自立二谛、法身诸义，甘露降殿，咸以为至德所感。自加元服后省万机，奏事有谬辄当面辨析，未尝弹纠一人，多所全宥，平断法狱天下称仁。性爱山水，于玄圃穿筑亭馆；尝泛舟后池，侯轨称宜奏女乐，太子咏思《招隐》而不答，出宫二十余年不畜声乐。引纳才学之士，刘孝绰、刘勰等并奉命商榷古今，东宫藏书近三万卷，文学之盛晋宋以来所未有。\n\n七年贵嫔有疾，太子侍疾衣不解带；及薨，水浆不入口，腰带减削过半，高祖屡敕强食而仅进麦粥。普通中大军北讨、京師谷贵，太子菲衣减膳，遣左右周行闾巷振赐贫冻；又以户口未实，重于劳扰。\n\n统集先代诗文为《文选》三十卷，区分体类，后世总集多祖其意。始兴王憺薨，太子疑东宫礼绝旁亲，命刘孝绰等议丧乐之制，奏请称慕悲悼，付典书遵用；八年又于寿安殿讲《孝经》通大义，高祖亲临释奠国学。太子孝谨，每未五鼓守开城门，虽燕居内殿一坐一起恒向西南面臺，宿召则危坐达旦。\n\n中大通二年上疏，以比岁东境失收、丁壮疏少，谏发吴兴三郡民工开漕大渎，陈蚕农之妨与草窃之虞，高祖优诏喻之而止役。三年春寝疾，恐贻父忧，敕左右勿奏，及笃犹曰「云何令至尊知我如此恶」，四月乙巳薨于东宫，年三十一，谥昭明，葬安宁陵。\n\n高祖临哭尽哀，诏王筠为哀册。统身后诸王袭封亦曾博引东宫仪制，哀太子故弟哀怀、愍怀等皆在梁末宗藩流传。后萧詧追尊宣帝、统为昭明皇帝，其在南朝文化史上的地位，尤在于是书与东宫学士之地。",
+      "tags": [
+        "南朝",
+        "萧梁"
+      ],
+      "categories": [
+        "royal-kin",
+        "literature"
+      ],
+      "primary": "literature",
+      "polity": [
+        "nan"
+      ],
+      "gender": "male",
+      "birthPlaceId": "xiangyang",
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "丁贵嫔",
+          "personId": "ding-lingguang"
+        },
+        {
+          "text": "刘孝绰",
+          "personId": "liu-xiaochuo"
+        },
+        {
+          "text": "刘勰",
+          "personId": "liu-xie"
+        },
+        {
+          "text": "王筠",
+          "personId": "wang-jun-yun"
+        },
+        {
+          "text": "萧詧",
+          "personId": "xiao-cha"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "襄阳",
+            "kind": "place",
+            "id": "xiangyang"
+          }
+        ]
+      },
+      "aliases": [
+        "萧统",
+        "萧德施",
+        "昭明太子"
+      ]
+    }
+  ],
+  "resolvedRelations": [
+    {
+      "source": "xiao-daocheng",
+      "target": "xiao-yan",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "萧衍之父萧顺之是齐高帝萧道成的族弟；萧衍不是萧道成之子。（梁书卷一·武帝纪上）"
+      ],
+      "topicIds": [
+        "nanbei"
+      ]
+    },
+    {
+      "source": "xiao-tong",
+      "target": "xiao-yan",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "父子，昭明太子编《文选》"
+      ],
+      "topicIds": [
+        "nanbei"
+      ]
+    },
+    {
+      "source": "xiao-daocheng",
+      "target": "xiao-ziliang",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "萧子良是齐武帝萧赜次子、齐高帝萧道成之孙。（南齐书卷三·武帝纪、卷四十·竟陵文宣王子良传）"
+      ],
+      "topicIds": [
+        "nanbei"
+      ]
+    }
+  ],
+  "eventRecords": [
+    {
+      "id": "xiao-daocheng-dai-song",
+      "name": "萧道成代宋",
+      "display": "萧道成代宋",
+      "kind": "point",
+      "type": "political",
+      "catalogs": [
+        "history"
+      ],
+      "importance": 2,
+      "year": 479,
+      "yearAccuracy": "exact",
+      "placeIds": [
+        "nanjing"
+      ],
+      "polity": [
+        "nan"
+      ],
+      "people": [
+        "xiao-daocheng"
+      ],
+      "result": "萧道成受禅称帝，国号齐，刘宋亡",
+      "aliases": [
+        "萧道成建齐",
+        "齐代宋"
+      ],
+      "dynasties": [
+        "northern-southern"
+      ],
+      "desc": "宋末宗室自相残杀，萧道成以中领军辅政，先后废杀后废帝、顺帝而代之。479 年（建元元年）四月受宋禅即皇帝位于南郊，国号齐。刘宋立国六十年而亡，南朝更替的禅让剧本自此定型。",
+      "sources": [
+        {
+          "work": "南齐书",
+          "part": "高帝纪",
+          "kind": "classic"
+        },
+        {
+          "work": "南史",
+          "part": "齐本纪上",
+          "kind": "classic"
+        }
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "萧道成",
+            "personId": "xiao-daocheng"
+          }
+        ],
+        "result": [
+          {
+            "text": "萧道成",
+            "personId": "xiao-daocheng"
+          }
+        ]
+      }
+    },
+    {
+      "id": "xiao-yan-dai-qi",
+      "name": "萧衍代齐建梁",
+      "display": "萧衍代齐建梁",
+      "kind": "point",
+      "type": "political",
+      "catalogs": [
+        "history"
+      ],
+      "importance": 3,
+      "year": 502,
+      "yearAccuracy": "exact",
+      "placeIds": [
+        "xiangyang",
+        "nanjing"
+      ],
+      "polity": [
+        "nan"
+      ],
+      "people": [
+        "xiao-yan",
+        "shen-yue"
+      ],
+      "result": "萧衍受禅称帝，国号梁，梁武帝时代开启",
+      "aliases": [
+        "萧衍建梁",
+        "梁代齐",
+        "nb-xiao"
+      ],
+      "dynasties": [
+        "northern-southern"
+      ],
+      "desc": "齐明帝身后宗室相残，永元中东昏侯肆虐，雍州刺史萧衍自襄阳起兵，501 年破建康杀东昏侯，502 年（天监元年）四月受齐禅即皇帝位，国号梁。沈约、范云佐命草禅代之礼。梁武帝在位近五十年，南朝文物制度至此极盛。",
+      "sources": [
+        {
+          "work": "梁书",
+          "part": "武帝纪",
+          "kind": "classic"
+        },
+        {
+          "work": "南史",
+          "part": "梁本纪",
+          "kind": "classic"
+        }
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "萧衍",
+            "personId": "xiao-yan"
+          },
+          {
+            "text": "沈约",
+            "personId": "shen-yue"
+          },
+          {
+            "text": "襄阳",
+            "kind": "place",
+            "id": "xiangyang"
+          }
+        ],
+        "result": [
+          {
+            "text": "萧衍",
+            "personId": "xiao-yan"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -144,6 +144,14 @@
   "events": [
     {
       "id": "jin-mie-wu-zhizhan",
+      "activityDate": {
+        "year": 279,
+        "yearAccuracy": "exact",
+        "yearNote": "《晋书·武帝纪》：咸宁五年十一月大举伐吴，遣六路大军二十余万；十一月约当公历 279 年 12 月前后（通史口径作 279 年 11 月出令）。",
+        "endYear": 280,
+        "endYearAccuracy": "exact",
+        "endYearNote": "太康元年三月壬寅（280 年 5 月 1 日）王濬舟师入建邺石头，孙皓面缚舆榇出降，吴亡，改元太康大赦。"
+      },
       "roles": [
         "person"
       ]
@@ -180,6 +188,36 @@
           "kind": "classic"
         }
       ]
+    }
+  ],
+  "experiences": [
+    {
+      "id": "jin-mie-wu-zhizhan",
+      "label": "晋灭吴之战",
+      "yearAccuracy": "unknown",
+      "event": "jin-mie-wu-zhizhan",
+      "note": "六路并进，王濬水军先入石头受降，孙皓出降，吴亡；三国鼎立终结，汉末以来近百年的分裂重归统一",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷036·张华传",
+          "kind": "classic"
+        },
+        {
+          "work": "晋书",
+          "part": "卷004·惠帝纪·永康元年",
+          "kind": "classic"
+        }
+      ],
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王濬",
+            "personId": "wang-jun"
+          }
+        ]
+      }
     }
   ],
   "sources": [

@@ -226,6 +226,18 @@
       "topicIds": [
         "wudai"
       ]
+    },
+    {
+      "source": "li-cunxu",
+      "target": "an-shenqi",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "安审琦年少时从后唐庄宗，任义直军使（《旧五代史》卷123：「幼以良家子事莊宗為義直軍使」）"
+      ],
+      "topicIds": [
+        "wudai"
+      ]
     }
   ],
   "events": [
@@ -237,12 +249,6 @@
     },
     {
       "id": "houdang-mie-houliang",
-      "roles": [
-        "commander"
-      ]
-    },
-    {
-      "id": "houtang-mie-liang",
       "roles": [
         "commander"
       ]
@@ -275,6 +281,12 @@
       "id": "wangdu-zhizhan",
       "roles": [
         "commander"
+      ]
+    },
+    {
+      "id": "weibo-zhibian",
+      "roles": [
+        "person"
       ]
     },
     {
@@ -341,7 +353,7 @@
     {
       "id": "mie-liang",
       "label": "称帝后袭灭后梁",
-      "event": "houtang-mie-liang",
+      "event": "houdang-mie-houliang",
       "yearAccuracy": "unknown",
       "note": "在魏州称帝，国号唐，同年取道郓州袭灭后梁。",
       "sources": [

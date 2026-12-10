@@ -6,6 +6,9 @@ profile: full
 gender: female
 polity:
   - yuan
+categories:
+  - consort
+primary: consort
 birthAccuracy: unknown
 death: 1322
 deathAccuracy: exact

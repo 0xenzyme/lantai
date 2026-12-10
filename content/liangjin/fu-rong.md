@@ -33,6 +33,23 @@ sources:
   - work: 晋书
     part: 卷114·苻坚下
     kind: classic
+experiences:
+  - id: feishui-zhizhan
+    label: 淝水之战
+    yearAccuracy: unknown
+    event: feishui-zhizhan
+    note: 东晋以少胜多，前秦瓦解、北方复乱，南北对峙延续至刘宋代晋
+    sources:
+      - work: 晋书
+        part: 苻融载记
+        kind: classic
+      - work: 晋书
+        part: 孝武帝纪
+        kind: classic
+      - work: 晋书
+        part: 卷114·苻坚下
+        kind: classic
+    personalActivity: true
 ---
 
 苻融字博休，是苻坚季弟。苻健时封他为安乐王，苻融上疏辞让，苻健赞许其不慕荣禄，未予强授；苻生爱其器貌，让他侍从左右。苻坚僭号后拜融为侍中，不久任中军将军。苻融聪辩明慧、下笔成章，谈玄论道时，道安也不能超过他；他耳闻则诵、过目不忘，时人比之王粲，曾作《浮图赋》，登高、临丧时都能迅速成篇。本传称他未弱冠便有台辅之望。

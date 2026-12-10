@@ -37,6 +37,7 @@ sources:
     kind: classic
 experiences:
   - id: yanyi-fanshu
+    personalActivity: true
     label: 奉命演绎蕃书，成十二卷
     year: 1036
     yearAccuracy: exact
@@ -51,6 +52,7 @@ experiences:
         kind: classic
     place: 兴州
   - id: zhu-fanxue
+    personalActivity: true
     label: 在兴州主持蕃学
     year: 1037
     yearAccuracy: exact

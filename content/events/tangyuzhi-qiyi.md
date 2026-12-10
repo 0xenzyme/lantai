@@ -17,6 +17,8 @@ place: 富阳
 placeNow: 今浙江杭州富阳区
 polity:
   - nan
+people:
+  - xiao-ze
 result: 起事旋败，南齐于永明八年（490）宣布却籍无效、停检籍
 aliases:
   - 唐㝢之起义

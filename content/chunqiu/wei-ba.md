@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - chu
+categories:
+  - qingshi
+primary: qingshi
 birthAccuracy: unknown
-death: -536
-deathAccuracy: approx
-deathNote: 卒年不详；《春秋左傳正義》卷43昭公六年經（前536）尚记薳罢帅师伐吴。前536仅作本人活动约位，不是寿数或卒年。
+deathAccuracy: unknown
 title: 楚令尹，字子荡
 sources:
   - work: 春秋左傳正義
@@ -52,6 +53,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷43
         kind: classic
+    personalActivity: true
 ---
 
 薳罢，字子荡，是楚国大臣。《左传》襄公二十七年记他赴晋莅盟，这是楚国回报晋国荀盈的来盟。晋侯设宴，他将离席时赋《既醉》，诗中以“既醉以酒，既饱以德”赞美主人。叔向赞许他承命敏捷，并预言他将掌政，还把他将来掌政与能事君、养民相连。这次出使是薳罢任令尹之前可见的外交活动。

@@ -12,9 +12,7 @@ categories:
 primary: scholar
 birthAccuracy: unknown
 birthPlaceId: kaifeng
-death: 36
-deathAccuracy: approx
-deathNote: 卒年不著。本传系事至建武九年（33）「使监征南、积弩营于津乡」；建武十一年（35）征南将军岑彭遇刺后「兴领其营，遂与大司马吴汉俱击公孙述」（岑彭传系遇刺于十一年，通鉴卷42同年）；光武帝纪系「述被创，夜死」于建武十二年十一月（36），本传「述死，诏兴留屯成都」；其后坐左转莲勺令、会以事免，去莲勺后遂不复仕，客授阌乡，卒于家，皆不著年。取建武十二年（36）为最后可系年活动系年，非寿数。原稿取建武九年（33），早于本传明载的十一年领营与十二年留屯，故校正。
+deathAccuracy: unknown
 activePlaces:
   - chengdu
 title: 《左氏》学先师，郑贾之学
@@ -124,6 +122,19 @@ experiences:
     sources:
       - work: 后汉书
         part: 卷36·郑范陈贾张列传
+        kind: classic
+  - id: year-36-record
+    label: 奉诏留屯成都
+    year: 36
+    yearAccuracy: exact
+    personalActivity: true
+    note: 建武十二年，公孙述败亡后，光武帝命郑兴留屯成都。
+    sources:
+      - work: 后汉书
+        part: 卷36·郑范陈贾张列传
+        kind: classic
+      - work: 后汉书
+        part: 卷17·冯岑贾列传
         kind: classic
 ---
 

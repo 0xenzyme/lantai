@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - lu
+categories:
+  - qingshi
+primary: qingshi
 birthAccuracy: unknown
-death: -532
-deathAccuracy: approx
-deathNote: 卒年不详。《春秋左传正义》鲁昭公十年（前532）记臧武仲仍在齐国，闻鲁以俘人祭亳社而评论，取该年作本人活动下限，非寿数。
+deathAccuracy: unknown
 title: 鲁大夫臧武仲，后奔齐
 sources:
   - work: 春秋左傳正義
@@ -61,6 +62,7 @@ experiences:
       - work: 春秋左傳正義
         part: 昭公十年
         kind: classic
+    personalActivity: true
 ---
 
 臧孙纥又称臧武仲，是鲁臧宣叔的儿子。《左传》追记，父亲先娶于铸，生臧贾、臧为；又娶一位妻子，生纥。纥在公宫长大，穆姜喜爱他，故立为臧宣叔的继承者。这段家世交代了他为何在臧氏中继位，也说明其成长与鲁国公宫关系密切。

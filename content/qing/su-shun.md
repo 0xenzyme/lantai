@@ -22,6 +22,17 @@ sources:
   - work: 清史稿
     part: 肃顺传
     kind: classic
+experiences:
+  - id: xinyou-zhengbian
+    label: 辛酉政变
+    yearAccuracy: unknown
+    event: xinyou-zhengbian
+    note: 肃顺处斩，垂帘听政
+    sources:
+      - work: 清史稿
+        part: 肃顺传
+        kind: classic
+    personalActivity: true
 ---
 
 肃顺，爱新觉罗氏，字雨亭，宗室，郑亲王乌尔恭阿第六子；乌尔恭阿为郑亲王济尔哈朗后裔。道光年间肃顺考封三等辅国将军，授散秩大臣、奉宸苑卿。文宗即位后，他升内阁学士，兼副都统、护军统领、銮仪使；咸丰四年任御前侍卫，随后历工部、礼部、户部侍郎。咸丰七年升左都御史、理藩院尚书，八年再任礼部尚书、户部尚书，并参与户部钞票、大钱、官钱总局等财务事宜。大学士年表记载，咸丰十年十二月他以户部尚书协办大学士。

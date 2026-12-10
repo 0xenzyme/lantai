@@ -12,9 +12,7 @@ categories:
 primary: chancellor
 birthAccuracy: unknown
 birthNote: 生年不详
-death: -30
-deathAccuracy: approx
-deathNote: 建昭三年（前 36）代韦玄成为丞相，建始三年（前 30）坐专地盗土免为庶人，「终于家」；取免相之年为活动下限，非寿数。
+deathAccuracy: unknown
 title: 说《诗》解人颐，元成间丞相
 tags:
   - 西汉
@@ -93,6 +91,7 @@ experiences:
       - work: 汉书
         part: 卷081·匡张孔马传
         kind: classic
+    personalActivity: true
 ---
 
 匡衡，字稚圭，东海承人。父世农夫，至衡好学，家贫，庸作以供资用，尤精力过绝人。诸儒为之语曰：「无说《诗》，匡鼎来；匡语《诗》，解人颐。」衡射策甲科，以不应令除为太常掌故，调补平原文学。学者多上书荐衡经明，当世少双；事下太子太傅萧望之、少府梁丘贺问，衡对《诗》诸大义，其对深美。望之奏衡经学精习，说有师道，可观览。宣帝不甚用儒，遣衡归官；而皇太子见衡对，私善之。

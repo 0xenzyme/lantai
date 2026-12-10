@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - ming
+categories:
+  - calligraphy
+primary: calligraphy
 birthAccuracy: unknown
 birthPlaceId: suzhou
 death: 1526

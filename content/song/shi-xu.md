@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - song
+categories:
+  - astronomy
+primary: astronomy
 birthAccuracy: unknown
 death: 1010
 deathAccuracy: exact

@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - jin
+categories:
+  - strategist
+primary: strategist
 birthAccuracy: unknown
 death: 377
 deathAccuracy: exact

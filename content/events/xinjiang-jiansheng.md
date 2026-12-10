@@ -11,6 +11,9 @@ yearAccuracy: disputed
 yearNote: 德宗本纪光绪十年新疆改建行省。地理志作光绪九年建行省。
 polity:
   - qing
+people:
+  - guang-xu
+  - liu-jintang
 result: 新疆改建行省
 causes:
   - agubo-zhanzheng

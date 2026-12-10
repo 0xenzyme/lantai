@@ -1,0 +1,71 @@
+{
+  "id": "cui-hong-xuanbo",
+  "name": "崔宏",
+  "display": "崔宏",
+  "birthAccuracy": "unknown",
+  "death": 418,
+  "deathAccuracy": "exact",
+  "deathNote": "泰常三年病卒，见《魏书·崔玄伯传》。",
+  "title": "字玄伯，魏书避庙讳以字立传，崔浩之父",
+  "categories": [
+    "official"
+  ],
+  "primary": "official",
+  "polity": [
+    "bei"
+  ],
+  "gender": "male",
+  "contractVersion": 1,
+  "profile": "brief",
+  "topics": [
+    {
+      "id": "nanbei",
+      "title": "南北朝",
+      "lane": "bei"
+    }
+  ],
+  "relations": [
+    {
+      "source": "cui-hao",
+      "target": "cui-hong-xuanbo",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "崔浩是崔玄伯之子，承袭父爵。（魏书卷二十四·崔玄伯传）"
+      ],
+      "topicIds": [
+        "nanbei"
+      ]
+    },
+    {
+      "source": "cui-hong-xuanbo",
+      "target": "cui-lin",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "崔宏（崔玄伯）是魏司空崔林的六世孙。（魏书卷二十四·崔玄伯传）"
+      ],
+      "topicIds": []
+    }
+  ],
+  "events": [],
+  "collections": [
+    "qinghe-cuishi"
+  ],
+  "aliases": [
+    "崔玄伯"
+  ],
+  "sources": [
+    {
+      "work": "魏书",
+      "part": "卷二十四·崔玄伯传",
+      "kind": "classic"
+    }
+  ],
+  "familyLinks": [
+    {
+      "collectionId": "qinghe-cuishi",
+      "kind": "member"
+    }
+  ]
+}

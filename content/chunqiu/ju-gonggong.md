@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - ju-guo
+categories:
+  - vassal
+primary: vassal
 birthAccuracy: unknown
-death: -519
-deathAccuracy: approx
-deathNote: 《春秋左傳正義·昭公二十三年》记庚舆被国人驱逐、「遂來奔」，鲁昭公二十三年即前519年，是共公可证活动下限，不是卒年。旧前523年仅记其因齐师攻城出走，后仍在位。
+deathAccuracy: unknown
 title: 莒君庚舆，两度出走，终为国人所逐
 sources:
   - work: 春秋左傳正義
@@ -49,6 +50,7 @@ experiences:
       - work: 春秋左傳正義
         part: 昭公二十三年
         kind: classic
+    personalActivity: true
 ---
 
 莒共公庚舆的早年、年龄和在位前经历，现存传文未载；可确知的起点，是昭公十四年著丘公去世后的继承危机。传文称著丘公之子郊公不为父亲之死哀戚，国人不顺，想改立著丘公之弟庚舆。莒大夫蒲余侯茲夫厌恶公子意恢而支持庚舆；郊公则厌恶公子铎、亲近意恢。公子铎与蒲余侯谋划杀意恢、逐郊公、迎庚舆。庚舆的入主不是安稳承袭，而是国人意向与莒大夫、公子之间冲突交织下的政治结果。

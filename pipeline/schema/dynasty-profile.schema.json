@@ -41,6 +41,8 @@
     "group": {
       "enum": ["pre-qin", "qin-han", "weijin-nanbei", "sui-tang-wudai", "song-liao-jin-yuan", "ming-qing", "minguo"]
     },
+    "peopleLane": { "type": "string", "minLength": 1 },
+    "additionalPeople": { "type": "array", "minItems": 1, "items": { "type": "string", "minLength": 1 } },
     "featuredPeople": { "type": "array", "minItems": 1, "items": { "type": "string", "minLength": 1 } },
     "featuredEvents": { "type": "array", "minItems": 1, "items": { "type": "string", "minLength": 1 } },
     "collections": { "type": "array", "minItems": 1, "items": { "type": "string", "minLength": 1 } },

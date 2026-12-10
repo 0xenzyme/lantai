@@ -46,7 +46,7 @@
     },
     {
       "id": "lord",
-      "name": "诸侯",
+      "name": "诸侯与家属",
       "color": "#3f7d52"
     }
   ],
@@ -1982,6 +1982,18 @@
     {
       "id": "zi-si",
       "lane": "shi"
+    },
+    {
+      "id": "rui-jiang",
+      "lane": "lord"
+    },
+    {
+      "id": "ju-taizi-pu",
+      "lane": "lord"
+    },
+    {
+      "id": "shen-gong-wuchen",
+      "lane": "minister"
     }
   ],
   "relationTypes": [
@@ -2018,6 +2030,13 @@
       "name": "敌对",
       "color": "#922b3a",
       "dash": "6 3",
+      "directed": false
+    },
+    {
+      "id": "contact",
+      "name": "交往",
+      "color": "#517c77",
+      "dash": null,
       "directed": false
     }
   ],
@@ -5828,6 +5847,252 @@
       "target": "zi-si",
       "type": "mentor",
       "note": "传统道统所记"
+    },
+    {
+      "source": "ji-guizhu",
+      "target": "guo-gongchou",
+      "type": "rival",
+      "note": "晋献公借道伐虢，虢亡后虢公丑出奔京师（《春秋左传正义》卷11：「晉侯復假道於虞以伐虢」）"
+    },
+    {
+      "source": "qiguo-mingong",
+      "target": "qiguo-yingong",
+      "type": "kin",
+      "note": "杞湣公之父釐公是杞隐公之弟，隐公为湣公伯父（《史记》卷36·陳杞世家：「隱公弟遂弒隱公自立，是為釐公。釐公十九年卒，子湣公維立」）"
+    },
+    {
+      "source": "jiang-xiaobai",
+      "target": "tan-zi",
+      "type": "rival",
+      "note": "齐桓公归国时谭不往贺，齐师随后灭谭，谭子出奔（《春秋左传正义》卷7：「齊師滅譚，譚無禮也。譚子奔莒」）"
+    },
+    {
+      "source": "wei-daigong",
+      "target": "xu-mugong",
+      "type": "kin",
+      "note": "许穆公夫人和卫戴公同母，两君为姻亲（《春秋左传正义》卷10：「生齊子、戴公、文公、宋桓夫人、許穆夫人」）"
+    },
+    {
+      "source": "kong-zi",
+      "target": "zai-yu",
+      "type": "mentor",
+      "note": "宰予受业于孔子，曾向他问三年之丧（《史记》卷67·仲尼弟子列傳：「宰予字子我。利口辯辭。既受業」）"
+    },
+    {
+      "source": "cao-boyang",
+      "target": "cao-daogong",
+      "type": "kin",
+      "note": "曹悼公的弟弟野是声公，声公的弟弟露是靖公；伯阳是靖公之子，悼公为其伯父（《史记》卷35·管蔡世家：「聲公弟露弒隱公代立，是為靖公。靖公四年卒，子伯陽立」）"
+    },
+    {
+      "source": "song-zhuanggong",
+      "target": "gongsun-gu",
+      "type": "kin",
+      "note": "杜预注公孙固为宋庄公之孙（《春秋左传正义》卷15：「公孫固，宋莊公孫」）"
+    },
+    {
+      "source": "zi-zifu",
+      "target": "gongsun-gu",
+      "type": "ruler-subject",
+      "note": "宋襄公拟与楚交战，大司马公孙固当面劝止（《春秋左传正义》卷14：「宋公將戰，大司馬固諫曰」）"
+    },
+    {
+      "source": "ju-libigong",
+      "target": "ju-zhuqiugong",
+      "type": "kin",
+      "note": "去疾是莒犁比公之子；卷四十一注释去疾为著丘公（《春秋左传正义》卷40：「莒犁比公生去疾及展輿」）"
+    },
+    {
+      "source": "jin-pinggong",
+      "target": "ju-libigong",
+      "type": "rival",
+      "note": "因莒侵鲁，晋平公在溴梁拘执莒犁比公（《春秋左传正义》卷33：「執邾宣公、莒犁比公」）"
+    },
+    {
+      "source": "jin-pinggong",
+      "target": "zhu-xuangong",
+      "type": "rival",
+      "note": "因邾伐鲁，晋平公在溴梁拘执邾宣公（《春秋左传正义》卷33：「執邾宣公、莒犁比公」）"
+    },
+    {
+      "source": "le-da-xin",
+      "target": "le-qi",
+      "type": "peer",
+      "note": "华、向之乱后，宋任乐祁为司马、乐大心为右师（《春秋左传正义》卷50：「樂祁為司馬」）"
+    },
+    {
+      "source": "liang-bo",
+      "target": "jin-huigong",
+      "type": "kin",
+      "note": "晋惠公流亡梁国时，梁伯将女儿嫁给他（《春秋左传正义》卷13：「惠公之在梁也，梁伯妻之」）"
+    },
+    {
+      "source": "ji-gui",
+      "target": "lingzhou-jiu",
+      "type": "ruler-subject",
+      "note": "周景王与乐官伶州鸠讨论铸钟及何谓声和（《国语》卷3·周語下：「王謂伶州鳩曰」）"
+    },
+    {
+      "source": "qin-huangong",
+      "target": "qin-yi-huan",
+      "type": "ruler-subject",
+      "note": "晋景公患病向秦国求医，秦桓公派医缓前往诊治（《春秋左传正义》卷26：「秦伯使醫緩為之」）"
+    },
+    {
+      "source": "sheng-zi",
+      "target": "qu-jian",
+      "type": "contact",
+      "note": "声子对楚令尹子木（屈建）陈说伍举流亡缘故，促成召还（《春秋左传正义》卷37：「聲子曰：「今又有甚於此。椒舉娶於申公子牟」）"
+    },
+    {
+      "source": "teng-chenggong",
+      "target": "lu-xianggong",
+      "type": "contact",
+      "note": "鲁襄公五年，滕成公首次入鲁朝见襄公（《春秋左传正义》卷30：「滕成公來朝，始朝公也」）"
+    },
+    {
+      "source": "xiong-wei",
+      "target": "wei-ba",
+      "type": "ruler-subject",
+      "note": "楚灵王即位时，薳罢出任令尹（《春秋左传正义》卷41：「楚靈王即位，薳罷為令尹」）"
+    },
+    {
+      "source": "xiong-mi",
+      "target": "xiong-tong",
+      "type": "kin",
+      "note": "熊通是蚡冒之弟，杀蚡冒之子而自立（《史记》卷40·楚世家：「蚡冒弟熊通弒蚡冒子而代立」）"
+    },
+    {
+      "source": "xu-linggong",
+      "target": "zheng-daogong",
+      "type": "rival",
+      "note": "许灵公向楚控诉郑悼公，悼公赴楚争讼而败（《春秋左传正义》卷26：「許靈公愬鄭伯於楚」）"
+    },
+    {
+      "source": "xu-zhaogong",
+      "target": "xu-linggong",
+      "type": "kin",
+      "note": "《正义》辨许灵公宁为许昭公锡我之子（《春秋左传正义》卷37：「甯即錫我之子」）"
+    },
+    {
+      "source": "you-su",
+      "target": "xu-nansi",
+      "type": "rival",
+      "note": "郑大夫游速率军灭许，执许男斯归郑（《春秋左传正义》卷55：「鄭游速帥師滅許，以許男斯歸」）"
+    },
+    {
+      "source": "xiong-yun",
+      "target": "xu-xigong",
+      "type": "rival",
+      "note": "许僖公面缚向楚成王请降，楚成王亲解其缚（《春秋左传正义》卷42：「許僖公如是，王親釋其縛」）"
+    },
+    {
+      "source": "jin-jinggong",
+      "target": "xun-geng",
+      "type": "ruler-subject",
+      "note": "晋景公派荀庚赴鲁聘问（《春秋左传正义》卷26：「晉侯使荀庚來聘」）"
+    },
+    {
+      "source": "jin-dinggong",
+      "target": "xun-li",
+      "type": "ruler-subject",
+      "note": "荀跞向晋定公陈说不能只逐赵鞅，随后奉公讨范氏、中行氏（《春秋左传正义》卷56：「荀躒言於晉侯曰」）"
+    },
+    {
+      "source": "jiang-xiaobai",
+      "target": "yuan-taotu",
+      "type": "rival",
+      "note": "辕涛涂为诸侯军回师道路献议，齐桓公以为受误，拘执涛涂（《春秋左传正义》卷11：「執轅濤塗。秋，伐陳，討不忠也」）"
+    },
+    {
+      "source": "zhao-yang",
+      "target": "zhao-wuxu",
+      "type": "kin",
+      "note": "赵简子召见其子无恤；简子卒后，无恤继立为赵襄子（《史记》卷43·趙世家：「簡子召子毋卹」）"
+    },
+    {
+      "source": "zhao-shuai",
+      "target": "zhao-yingqi",
+      "type": "kin",
+      "note": "赵婴齐为赵衰之子，与赵同、赵括同母（《史记》卷43·趙世家：「趙衰妻亦生趙同、趙括、趙嬰齊」）"
+    },
+    {
+      "source": "zhu-daogong",
+      "target": "lu-xianggong",
+      "type": "contact",
+      "note": "鲁襄公二十八年，邾悼公到鲁朝见襄公（《春秋左传正义》卷38：「邾子來朝」）"
+    },
+    {
+      "source": "lu-yingong",
+      "target": "zhu-yifu",
+      "type": "contact",
+      "note": "鲁隐公与邾仪父亲自在蔑地结盟（《春秋左传正义》卷1：「公及邾儀父盟于蔑」）"
+    },
+    {
+      "source": "meng-xi-zi",
+      "target": "zhu-zhuanggong",
+      "type": "contact",
+      "note": "鲁孟僖子与邾庄公在祲祥订盟修好（《春秋左传正义》卷45：「孟僖子會邾莊公，盟於祲祥」）"
+    },
+    {
+      "source": "zi-chong",
+      "target": "zi-fan",
+      "type": "peer",
+      "note": "楚师在邲之战前布阵，子重统左军、子反统右军（《春秋左传正义》卷23：「子重將左，子反將右」）"
+    },
+    {
+      "source": "mi-lv",
+      "target": "zi-geng",
+      "type": "kin",
+      "note": "子庚即楚庄王之子公子午（《春秋左传正义》卷31：「子庚，莊王子午也」）"
+    },
+    {
+      "source": "mi-lv",
+      "target": "zi-nang",
+      "type": "kin",
+      "note": "子囊即楚庄王之子公子贞（《春秋左传正义》卷27：「子囊，莊王子公子貞」）"
+    },
+    {
+      "source": "zi-guo",
+      "target": "zi-chan",
+      "type": "kin",
+      "note": "郑公子发即子国，子产之父（《春秋左传正义》卷30：「發，子產父」）"
+    },
+    {
+      "source": "zheng-miugong",
+      "target": "zi-han",
+      "type": "kin",
+      "note": "郑公子喜字子罕，为郑穆公之子（《春秋左传正义》卷28：「喜，穆公子子罕也」）"
+    },
+    {
+      "source": "xiong-yun",
+      "target": "zi-shang",
+      "type": "ruler-subject",
+      "note": "楚成王想立商臣为太子，向令尹子上问计（《春秋左传正义》卷17：「楚子將以商臣為大子，訪諸令尹子上」）"
+    },
+    {
+      "source": "dou-bo-bi",
+      "target": "zi-wen",
+      "type": "kin",
+      "note": "斗伯比与䢵子之女生子文，后为楚令尹（《春秋左传正义》卷21：「淫於䢵子之女，生子文焉」）"
+    },
+    {
+      "source": "rui-jiang",
+      "target": "rui-bowan",
+      "type": "kin",
+      "note": "芮姜因儿子芮伯万宠人过多，将他逐出；芮伯万出居于魏。（春秋左传正义卷五·桓公三年）"
+    },
+    {
+      "source": "ju-jigong",
+      "target": "ju-taizi-pu",
+      "type": "kin",
+      "note": "莒纪公宠爱季佗，废黜太子仆。仆借助国人弑父，携宝玉奔鲁。（春秋左传正义卷二十·文公十八年）"
+    },
+    {
+      "source": "shen-gong-wuchen",
+      "target": "ju-quqiugong",
+      "type": "contact",
+      "note": "巫臣出使吴国，路过莒，与渠丘公同立城池旁。他说城墙已坏，提醒渠丘公别以为地方偏远就无人图谋。（春秋左传正义卷二十六·成公八年）"
     }
   ],
   "events": [

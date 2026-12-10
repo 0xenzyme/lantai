@@ -10,16 +10,23 @@ year: 951
 yearAccuracy: exact
 yearNote: 《资治通鉴》卷290与《旧五代史》卷110均载广顺元年（951）正月丁卯郭威即位。刘承祐遇弑与澶州兵变发生于950年，是建周前情。
 place: 汴州
+placeIds:
+  - kaifeng
 polity:
   - hou-zhou
 people:
   - guo-wei
+  - chai-rong
+  - feng-dao
 result: 郭威在汴州即皇帝位，改国号为周，后汉终结。
 consequences:
   - beihan-jianli
 aliases:
   - wudai-951
   - 后周建立
+  - 郭威称帝
+  - 黄旗加身
+  - 后周建国
 sources:
   - work: 资治通鉴
     part: 卷289·后汉纪四·乾祐三年

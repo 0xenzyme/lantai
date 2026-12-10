@@ -262,6 +262,15 @@ export function yearSnapshotPage(rawYear: string, library: SiteLibrary, search: 
 
   const snapshot = buildYearSnapshot(parsed, library);
   const query = new URLSearchParams(search);
+  const activities = [...new Map(library.people.map((person) => [person.id, person])).values()].flatMap((person) =>
+    (person.activityPoints ?? [])
+      .filter((point) => point.year === parsed)
+      .map((point) => {
+        const when =
+          point.yearAccuracy === 'approx' ? '（约年）' : point.yearAccuracy === 'disputed' ? '（系年有异说）' : '';
+        return `<li><a href="/people/${encodeURIComponent(person.id)}#experience-${encodeURIComponent(point.id)}" data-site-link>${escapeHtml(person.display || person.name)}：${escapeHtml(point.label)}${when}</a></li>`;
+      }),
+  );
   const rawCategory = query.get('category')?.trim() ?? '';
   const validCategory = rawCategory && snapshot.categoryStats.some((stat) => stat.id === rawCategory);
   const invalidCategoryNotice =
@@ -318,6 +327,8 @@ export function yearSnapshotPage(rawYear: string, library: SiteLibrary, search: 
           : `<p class="lt-empty">该年暂无已录入的年号纪年（中国年号制度始于前 140 年汉武帝建元元年，或该时期资料尚未补齐）。</p>`
       }
     </section>
+
+    ${activities.length ? `<section class="lt-section" aria-labelledby="year-activities"><h2 id="year-activities">当年见于记载的人物活动</h2><ul>${activities.join('')}</ul></section>` : ''}
 
     <section class="lt-section lt-year-people-section" aria-labelledby="year-people-title">
       <div class="lt-section-heading">

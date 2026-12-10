@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - shiliuguo
+categories:
+  - warlord
+primary: warlord
 birthAccuracy: unknown
 death: 357
 deathAccuracy: exact

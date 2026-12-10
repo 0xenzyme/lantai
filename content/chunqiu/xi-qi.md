@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - jin-guo
+categories:
+  - royal-kin
+primary: royal-kin
 birthAccuracy: unknown
 death: -651
 deathAccuracy: exact

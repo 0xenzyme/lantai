@@ -45,6 +45,7 @@ experiences:
         part: 周紀·宣王二十九年
         kind: classic
   - id: receive-royal-command
+    personalActivity: true
     label: 受宣王锡命
     year: -813
     yearAccuracy: approx

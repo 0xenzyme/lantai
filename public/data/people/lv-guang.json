@@ -113,6 +113,11 @@
   "events": [
     {
       "id": "houliang-jianli",
+      "activityDate": {
+        "year": 386,
+        "yearAccuracy": "exact",
+        "yearNote": "太元十一年（386）吕光闻苻坚败亡（385 年姚苌缢坚于新平），引军东归据姑臧，自称凉州牧，改元太安，为后凉立国之始；389 年（太元十四）称三河王，396 年即天王位、国号大凉。通说以 386—403 为后凉。"
+      },
       "roles": [
         "person"
       ]
@@ -122,6 +127,32 @@
   "aliases": [
     "吕光",
     "吕世明"
+  ],
+  "experiences": [
+    {
+      "id": "houliang-jianli",
+      "label": "吕光建后凉",
+      "yearAccuracy": "unknown",
+      "event": "houliang-jianli",
+      "note": "吕光西征归据姑臧建后凉，河西安定，与前后秦分立",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "吕光载记",
+          "kind": "classic"
+        }
+      ],
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "姑臧",
+            "kind": "place",
+            "id": "wuwei"
+          }
+        ]
+      }
+    }
   ],
   "sources": [
     {

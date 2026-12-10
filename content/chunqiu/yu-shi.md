@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - song-guo
+categories:
+  - qingshi
+primary: qingshi
 birthAccuracy: unknown
-death: -572
-deathAccuracy: approx
-deathNote: 卒年不详。《春秋左传正义》鲁襄公元年（前572）记彭城降晋，鱼石等被置于瓠丘。该年是活动下限，非寿数。
+deathAccuracy: unknown
 activePlaces:
   - xuzhou
 title: 宋国左师，奔楚后复入彭城
@@ -51,6 +52,7 @@ experiences:
       - work: 春秋左傳正義
         part: 襄公元年
         kind: classic
+    personalActivity: true
 ---
 
 鱼石是宋国桓族大夫。杜预注说他是公子目夷的曾孙。前576年，宋共公葬后，华元为右师，鱼石为左师。司马荡泽杀公子肥，华元自责不能匡正，出奔晋国。鱼石认为华元有功，国人支持他；若任他离去，桓族反而可能不能自保。鱼石判断，华元归国且受国人支持，未必会彻底讨灭桓族；向戌等人仍在，也使桓氏不至于一族尽亡。他在河边拦住华元，答应让华元回国讨荡氏。

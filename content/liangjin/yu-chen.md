@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - jin
+categories:
+  - consort-kin
+primary: consort-kin
 birthAccuracy: unknown
-death: 310
-deathAccuracy: approx
-deathNote: 本传只载永嘉初（约307—310）任建威将军、过江为会稽太守（raw/晋/晉書/卷093.md:38），这是可核的活动下限；卒年无载，不能把任官年当作卒年或寿数。
+deathAccuracy: unknown
 title: 东晋外戚，明穆皇后父
 sources:
   - work: 晋书
@@ -23,10 +24,11 @@ sources:
     kind: classic
 experiences:
   - id: yuchen-jianwei-308
-    label: 永嘉初为建威将军守会稽
+    personalActivity: true
+    label: 永嘉初任建威将军
     year: 308
     yearAccuracy: approx
-    yearNote: 本传作「永嘉初」（永嘉元年为307，约307-310），未系年，approx。
+    yearNote: 《晋书》记永嘉初任建威将军，约在307至310年，取308年示初年。过江后出守会稽，本传未另记年。
     note: 琛永嘉初为建威将军，过江为会稽太守；任虞预为主簿，从其减徭薄赋、宽刑省役、约束迎送人船之议并施行，庾亮少时亦随父在会稽。
     sources:
       - work: 晋书
@@ -40,9 +42,8 @@ experiences:
         kind: classic
   - id: yuchen-junzijiu-315
     label: 征丞相军谘祭酒卒官
-    year: 315
-    yearAccuracy: approx
-    yearNote: 本传未系年；司马睿立丞相府约在建兴末建武初（315-317前后），姑approx系于315，不以定卒年。
+    yearAccuracy: unknown
+    yearNote: 《晋书》记受征为军谘祭酒、卒官，均未系年。不能以丞相府的设置推为庾琛受征之年。
     note: 琛征为丞相军谘祭酒，卒于官；以后父追赠左将军，妻毌丘氏追封鄉君，子亮陈先志不受。
     sources:
       - work: 晋书

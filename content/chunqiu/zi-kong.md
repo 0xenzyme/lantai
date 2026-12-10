@@ -6,6 +6,10 @@ profile: full
 gender: male
 polity:
   - zheng
+categories:
+  - royal-kin
+  - qingshi
+primary: royal-kin
 birthAccuracy: unknown
 death: -554
 deathAccuracy: exact

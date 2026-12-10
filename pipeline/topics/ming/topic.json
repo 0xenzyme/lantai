@@ -1107,6 +1107,22 @@
     {
       "id": "yuan-zhongdao",
       "lane": "literati"
+    },
+    {
+      "id": "sun-qifeng",
+      "lane": "literati"
+    },
+    {
+      "id": "guo-sheng-zhifu",
+      "lane": "chancellor"
+    },
+    {
+      "id": "zhang-yuanzhen",
+      "lane": "literati"
+    },
+    {
+      "id": "tuo-luo-gan",
+      "lane": "end"
     }
   ],
   "relationTypes": [
@@ -1143,6 +1159,13 @@
       "name": "敌对 · 党争",
       "color": "#922b3a",
       "dash": "6 3",
+      "directed": false
+    },
+    {
+      "id": "contact",
+      "name": "交往",
+      "color": "#517c77",
+      "dash": null,
       "directed": false
     }
   ],
@@ -5947,6 +5970,138 @@
       "target": "zhu-houcong",
       "type": "ruler-subject",
       "note": "上治安疏直谏世宗，市一棺诀妻子待罪于朝"
+    },
+    {
+      "source": "zhu-yanxi",
+      "target": "gu-bingqian",
+      "type": "peer",
+      "note": "朱延禧与顾秉谦等入阁共参机务。（明史卷306·顾秉谦魏广微传）"
+    },
+    {
+      "source": "zhu-youlang",
+      "target": "huang-shijun",
+      "type": "ruler-subject",
+      "note": "永明王召黄士俊与何吾驺入辅。何吾驺去后，黄士俊与严起恒留阁。（明史卷279·严起恒传）"
+    },
+    {
+      "source": "liu-yuliang",
+      "target": "wang-yingxiong",
+      "type": "rival",
+      "note": "刘宇亮在馆阁时力排同乡王应熊，以张声誉。（明史卷253·张至发传附刘宇亮）"
+    },
+    {
+      "source": "qian-xiangkun",
+      "target": "ye-xianggao",
+      "type": "peer",
+      "note": "给事中因言织造事将受杖，钱象坤请叶向高在讲筵面奏，使其免杖。（明史卷251·何如宠传附钱象坤）"
+    },
+    {
+      "source": "wu-daonan",
+      "target": "fang-congzhe",
+      "type": "peer",
+      "note": "吴道南与方从哲共同争论吕贵督造的内降旨意，追问疏从何处进呈。（明史卷217·吴道南传）"
+    },
+    {
+      "source": "zhu-youjian",
+      "target": "wu-zongda",
+      "type": "ruler-subject",
+      "note": "崇祯三年六月，庄烈帝命吴宗达以礼部尚书兼东阁大学士，预机务。（明史卷23·庄烈帝本纪一）"
+    },
+    {
+      "source": "zhou-daodeng",
+      "target": "wei-zhongxian",
+      "type": "rival",
+      "note": "天启五年秋廷推礼部尚书时，魏忠贤削周道登籍。（明史卷251·李标传附周道登）"
+    },
+    {
+      "source": "cai-qing",
+      "target": "zhu-chenhao",
+      "type": "rival",
+      "note": "宁王令属官先朝王再谒文庙，蔡清坚持礼序；王生日令诸司朝服，蔡清又以非礼拒从。（明史卷282·蔡清传）"
+    },
+    {
+      "source": "li-xi",
+      "target": "yu-dayou",
+      "type": "peer",
+      "note": "李锡与俞大猷合兵夹击曾一本，在柘林澳遇敌，三战皆捷。（明史卷212·李锡传）"
+    },
+    {
+      "source": "luo-qinshun",
+      "target": "liu-jin",
+      "type": "rival",
+      "note": "罗钦顺奉亲归，请求终养，刘瑾发怒将他夺职为民。（明史卷282·罗钦顺传）"
+    },
+    {
+      "source": "hu-zongxian",
+      "target": "mao-kun",
+      "type": "peer",
+      "note": "倭事急，胡宗宪延茅坤入幕，与他筹划兵事，并奏请授其福建副使。（明史卷287·茅坤传）"
+    },
+    {
+      "source": "shen-li",
+      "target": "zhu-geng",
+      "type": "peer",
+      "note": "沈鲤与朱赓、沈一贯共献守成、遣使、权宜三论，针对矿税，由朱赓执笔。（明史卷219·朱赓传）"
+    },
+    {
+      "source": "wu-yubi",
+      "target": "chen-xianzhang",
+      "type": "mentor",
+      "note": "本传将陈献章与胡居仁、娄谅并列为吴与弼最著名的门人。（明史卷282·吴与弼传）"
+    },
+    {
+      "source": "yuan-wei",
+      "target": "xu-jie",
+      "type": "peer",
+      "note": "袁炜与徐阶同任《承天大志》总裁。袁炜改动诸学士来稿，死后徐阶又加改订。（明史卷193·严讷传附袁炜）"
+    },
+    {
+      "source": "zhai-luan",
+      "target": "yan-song",
+      "type": "rival",
+      "note": "严嵩不容翟銮，遇翟氏二子同举进士，嘱给事中王交、王尧日弹劾科场有弊。（明史卷193·翟銮传）"
+    },
+    {
+      "source": "he-ruchong",
+      "target": "wei-guangwei",
+      "type": "rival",
+      "note": "魏广微因何如宠与左光斗同乡友善，在廷推左侍郎时使他夺职闲住。（明史卷251·何如宠传）"
+    },
+    {
+      "source": "kong-zhenyun",
+      "target": "wen-tiren",
+      "type": "rival",
+      "note": "温体仁要重治复社，孔贞运趁温告假从宽结案，招致温指责。（明史卷253·张至发传附孔贞运）"
+    },
+    {
+      "source": "yuan-zongdao",
+      "target": "zhu-changluo",
+      "type": "mentor",
+      "note": "袁宗道曾任光宗讲官。泰昌时追录讲官，宗道获赠礼部右侍郎。（明史卷288·袁宏道传附宗道）"
+    },
+    {
+      "source": "sun-qifeng",
+      "target": "sun-chengzong",
+      "type": "contact",
+      "note": "天启年间左光斗等人被捕，孙奇逢写信给大学士孙承宗，请他赶紧上疏营救。孙承宗打算入朝面陈，未及成行，左光斗等已死于狱中。（《清史稿》卷480·孙奇逢传）"
+    },
+    {
+      "source": "guo-sheng-zhifu",
+      "target": "cao-duan",
+      "type": "contact",
+      "note": "郭晟向曹端请教怎样为政，听完他关于公与廉的答复，郑重拜受。（明史卷二百八十二·曹端传）"
+    },
+    {
+      "source": "zhang-yuanzhen",
+      "target": "chen-zhensheng",
+      "type": "contact",
+      "note": "陈真晟途经南昌，张元祯留他住宿，两人交谈，元祯很推服他的学问。（明史卷二百八十二·陈真晟传）"
+    },
+    {
+      "source": "tuo-luo-gan",
+      "target": "huo-shai-1495",
+      "type": "kin",
+      "note": "火筛是脱罗干之子。（明史卷三百二十七·鞑靼传）"
     }
   ],
   "events": [

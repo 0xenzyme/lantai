@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - zheng
+categories:
+  - vassal
+primary: vassal
 birthAccuracy: unknown
 death: -694
 deathAccuracy: exact

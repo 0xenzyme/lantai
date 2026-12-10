@@ -13,9 +13,7 @@ categories:
 primary: neo-confucian
 birthAccuracy: unknown
 birthNote: 本传不载生年，唯云「卒年七十九」而不系年，无从推定（raw/明/明史/卷283.md:69）。
-death: 1526
-deathAccuracy: approx
-deathNote: 本传作「嘉靖五年舉會試」`raw/明/明史/卷283.md:67`；嘉靖五年为1526，此为活动年，非寿数。传末又载穆宗立复官、神宗嗣位复进一阶，「卒年七十九」不系年，则卒当在万历初。
+deathAccuracy: unknown
 title: 阳明高第，绪山先生
 tags:
   - 明
@@ -65,6 +63,7 @@ experiences:
       - work: 明史
         part: 卷283·儒林传二·钱德洪
         kind: classic
+    personalActivity: true
   - id: ben-sang-xin-sang
     label: 奔师丧，筑场终心丧
     year: 1528

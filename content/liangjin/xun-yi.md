@@ -6,6 +6,11 @@ profile: full
 gender: male
 polity:
   - jin
+categories:
+  - minister
+  - classics
+  - gentry
+primary: minister
 birthAccuracy: unknown
 death: 274
 deathAccuracy: exact

@@ -32,12 +32,17 @@ members:
   - id: guo-songtao
     order: 8
     role: 由总理衙门出任驻英使臣，兼使法国
+events:
+  - zongliyamen-sheli
+  - jiangnan-zhizaoju
+  - beiyang-shuishi
 dynasties:
   - qing
 views:
   - overview
   - members
   - timeline
+  - events
 defaultView: overview
 sources:
   - work: 清史稿

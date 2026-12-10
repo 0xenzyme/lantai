@@ -38,6 +38,8 @@ evolution:
     note: 朝廷令各道核定边军人数，准从征人、客户中招募壮丁长期守边，并增给田宅。
 events:
   - fubing-chuangzhi
+collections:
+  - tangchu-mingjiang
 sources:
   - work: 周书
     part: 卷十六·列传第八·柱国、大将军叙

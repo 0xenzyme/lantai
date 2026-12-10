@@ -12,9 +12,8 @@ categories:
 primary: classics
 birthAccuracy: unknown
 birthNote: 生年不详
-death: -43
-deathAccuracy: approx
-deathNote: 卒年不详。《汉书·京房传》称其「卒于小黄」；京房初元四年（前 43）以孝廉为郎，其学已成，取此年为焦延寿可见活动下限，非寿数。
+deathAccuracy: unknown
+deathNote: 《汉书》记焦延寿卒于小黄，未载年份。
 title: 小黄令，以卦直日占灾变，京房之师
 tags:
   - 西汉

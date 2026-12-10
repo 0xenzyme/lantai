@@ -1,0 +1,48 @@
+{
+  "id": "tuo-luo-gan",
+  "name": "脱罗干",
+  "display": "脱罗干",
+  "birthAccuracy": "unknown",
+  "deathAccuracy": "unknown",
+  "title": "火筛之父，曾与亦思马因谋杀癿加思兰",
+  "categories": [
+    "warlord"
+  ],
+  "primary": "warlord",
+  "polity": [
+    "mongol"
+  ],
+  "gender": "male",
+  "contractVersion": 1,
+  "profile": "brief",
+  "topics": [
+    {
+      "id": "ming",
+      "title": "明",
+      "lane": "end"
+    }
+  ],
+  "relations": [
+    {
+      "source": "huo-shai-1495",
+      "target": "tuo-luo-gan",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "火筛是脱罗干之子。（明史卷三百二十七·鞑靼传）"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    }
+  ],
+  "events": [],
+  "collections": [],
+  "sources": [
+    {
+      "work": "明史",
+      "part": "卷三百二十七·鞑靼传",
+      "kind": "classic"
+    }
+  ]
+}

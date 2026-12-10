@@ -217,6 +217,12 @@
       "roles": [
         "person"
       ]
+    },
+    {
+      "id": "yonghui-lvshu",
+      "roles": [
+        "person"
+      ]
     }
   ],
   "collections": [
@@ -320,7 +326,16 @@
           "part": "刑法志",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "律令格式",
+            "kind": "concept",
+            "id": "tanglv-lingge"
+          }
+        ]
+      }
     },
     {
       "id": "fei-wang-li-wu",
@@ -388,6 +403,10 @@
       "personId": "chu-sui-liang"
     },
     {
+      "text": "李勣",
+      "personId": "xu-shi-ji"
+    },
+    {
       "text": "韩瑗",
       "personId": "han-yuan"
     },
@@ -411,6 +430,11 @@
         "text": "隋朝",
         "kind": "era",
         "id": "sui"
+      },
+      {
+        "text": "律令格式",
+        "kind": "concept",
+        "id": "tanglv-lingge"
       },
       {
         "text": "废王立武",

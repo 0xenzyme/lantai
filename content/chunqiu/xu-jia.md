@@ -6,10 +6,12 @@ profile: full
 gender: male
 polity:
   - jin-guo
+categories:
+  - general
+  - qingshi
+primary: general
 birthAccuracy: unknown
-death: -608
-deathAccuracy: approx
-deathNote: 卒年不详。《春秋左傳正義》宣公元年经传记晋放胥甲父于卫，取前608年作本人活动约位，非寿数。
+deathAccuracy: unknown
 title: 晋国下军副将，后来被放逐到卫国
 sources:
   - work: 春秋左傳正義
@@ -46,6 +48,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
 ---
 
 胥甲是晋国大夫，宣公元年经称胥甲父；杜预注称他是胥臣之子。鲁文公十二年，晋、秦两军在河曲对峙，胥甲辅佐下军。秦军将退，晋将臾骈主张进逼；胥甲与赵穿在军门劝阻，认为对方尚在险地，且己方死伤还未收回，不应乘机攻击。

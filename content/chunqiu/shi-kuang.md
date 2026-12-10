@@ -7,12 +7,11 @@ gender: male
 polity:
   - jin-guo
 categories:
+  - music
   - scholar-official
-primary: scholar-official
+primary: music
 birthAccuracy: unknown
-death: -534
-deathAccuracy: approx
-deathNote: 生卒无明文。《春秋左傳正義·昭公八年》仍记师旷回答晋侯，前534年仅为最后可考活动约位，非寿数；旧稿前559年下限与其后事迹矛盾。
+deathAccuracy: unknown
 title: 晋之乐师，以道事君
 tags:
   - 春秋
@@ -71,6 +70,7 @@ experiences:
       - work: 春秋左傳正義
         part: 昭公八年
         kind: classic
+    personalActivity: true
   - id: shi-kuang-bell
     label: 指出平公大钟不调
     yearAccuracy: unknown

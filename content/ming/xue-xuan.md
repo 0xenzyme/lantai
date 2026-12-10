@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - ming
+categories:
+  - neo-confucian
+primary: neo-confucian
 birth: 1393
 birthAccuracy: approx
 birthNote: 本传作「天順八年六月卒，年七十有二」`raw/明/明史/卷282.md:53`；天顺八年为1464，虚岁上推，生年约1393。

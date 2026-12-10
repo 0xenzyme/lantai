@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - wu-guo
+categories:
+  - assassin
+primary: assassin
 birthAccuracy: unknown
 death: -515
 deathAccuracy: exact

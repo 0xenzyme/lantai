@@ -10,9 +10,7 @@ categories:
   - general
 primary: general
 birthAccuracy: unknown
-death: 1161
-deathAccuracy: approx
-deathNote: 《宋史·卷32》載紹興三十一年（1161）十月丙寅「李寶遇金舟師於膠西縣陳家島，大敗之」（raw/宋/宋史/卷032.md:36）；以該年為活動錨點，非壽數。
+deathAccuracy: unknown
 title: 胶西破金舟师的海将
 tags:
   - 宋
@@ -83,6 +81,7 @@ experiences:
       - work: 宋史
         part: 高宗本纪九
         kind: classic
+    personalActivity: true
   - id: tangdao-haizhan-1161
     label: 胶西陈家岛焚金舟师
     year: 1161
@@ -96,6 +95,7 @@ experiences:
       - work: 宋史
         part: 卷三百七十·列传第一百二十九·李宝
         kind: classic
+    personalActivity: true
 ---
 
 李宝，河北人，生年不详。早年陷于金境，脱身自海道南归。绍兴十年（1140）金人南犯，他统领忠义军马在兴仁府境上与金人接战，杀数百人，获马甚众，《续资治通鉴》特书「宝，岳飞所遣也」。次年他以统制河北军马戍海州，岳飞召其至山阳，慰劳甚悉，遣他由海路入山东牵制，焚登州及文登县而还。

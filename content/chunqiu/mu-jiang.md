@@ -6,6 +6,9 @@ profile: full
 gender: female
 polity:
   - lu
+categories:
+  - consort
+primary: consort
 birthAccuracy: unknown
 death: -564
 deathAccuracy: exact

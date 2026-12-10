@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - wei-guo
+categories:
+  - qingshi
+primary: qingshi
 birthAccuracy: unknown
-death: -484
-deathAccuracy: approx
-deathNote: 卒年不详，取《史记·卫康叔世家》卫出公九年前484年孔文子问兵于孔子，为可系年的本人活动下限，非寿数；《左传》伐晋在鲁哀公元年而非旧稿所记三年。
+deathAccuracy: unknown
 title: 卫大夫孔文子，曾领兵伐鲜虞、晋
 sources:
   - work: 春秋左傳正義
@@ -55,6 +56,7 @@ experiences:
       - work: 史記
         part: 卷037
         kind: classic
+    personalActivity: true
 ---
 
 孔圉是卫国大夫，谥文，传称孔文子。现存记载没有连续交代他的早年与仕途起点；《左传》记他娶卫太子蒯聩之姊，生孔悝，并在注中称这位姊妹为孔伯姬。《史记·卫康叔世家》也记孔圉文子娶太子蒯聩之姊、生悝。两书相合，能确认其婚姻与父子关系，不能据后来的军事活动补写他的出身或从仕经过。

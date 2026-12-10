@@ -21,6 +21,17 @@ sources:
   - work: 清史稿
     part: 张之洞传
     kind: classic
+experiences:
+  - id: feikeju
+    label: 废科举
+    yearAccuracy: unknown
+    event: feikeju
+    note: 历千余年之科举，自是停罢；士之进身，一归于学堂
+    sources:
+      - work: 清史稿
+        part: 张之洞传
+        kind: classic
+    personalActivity: true
 ---
 
 洋务后期重臣，办汉阳铁厂、新式学堂，倡“中学为体、西学为用”。清史稿卷437本传记张之洞字香涛，直隶南皮人，少年博览，十六岁乡试第一，同治二年中进士，授编修；后任浙江乡试副考官、湖北与四川学政。光绪初年，他针对俄国与崇厚所订伊犁新约连续上疏，要求治崇厚之罪、改约，又谈设防练兵；传文把这类言事和当时“清流”风气相连，这是编者概括，不是正式官称。

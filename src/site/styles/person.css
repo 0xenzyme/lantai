@@ -216,6 +216,41 @@
   color: var(--lt-link);
 }
 
+.lt-person-family-links {
+  grid-column: 1 / -1;
+  margin: 0 0 12px;
+  padding: 0;
+  list-style: none;
+}
+
+.lt-person-family-links a {
+  display: grid;
+  align-content: center;
+  min-height: 44px;
+  padding-block: 4px;
+  overflow-wrap: anywhere;
+  text-decoration: none;
+}
+
+.lt-person-family-links a > span {
+  color: var(--lt-link);
+  font-family: var(--font-serif);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.lt-person-family-links small {
+  color: var(--lt-ink-secondary);
+  font-size: 14px;
+}
+
+.lt-person-family-links .lt-icon {
+  width: 14px;
+  height: 14px;
+  vertical-align: middle;
+}
+
 .lt-person-page .lt-person-timeline-button {
   width: 100%;
   gap: 8px;

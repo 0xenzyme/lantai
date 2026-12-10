@@ -35,6 +35,7 @@ experiences:
         part: 吴书·妃嫔传
         kind: classic
   - id: jiwei-cehou
+    personalActivity: true
     label: 元兴元年十月立后尊牧
     year: 264
     yearAccuracy: exact
@@ -48,6 +49,7 @@ experiences:
         part: 吴书·三嗣主传·孙皓
         kind: classic
   - id: tianji-qianluo
+    personalActivity: true
     label: 天纪四年迁洛阳
     year: 280
     yearAccuracy: exact

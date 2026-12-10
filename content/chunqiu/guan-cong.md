@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - chu
+categories:
+  - qingshi
+primary: qingshi
 birthAccuracy: unknown
-death: -529
-deathAccuracy: approx
-deathNote: 《春秋左傳正義》卷46昭公十三年（前529）记观从鼓动子干、劝诛弃疾，并受楚平王任卜尹；前529年仅作本人活动下限，非寿数，不是卒年。
+deathAccuracy: unknown
 title: 楚卜尹，参与灵王之乱
 sources:
   - work: 春秋左傳正義
@@ -25,6 +26,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷46
         kind: classic
+    personalActivity: true
   - id: guancong-gxi
     label: 使乾谿师离灵王
     year: -529
@@ -34,6 +36,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷46
         kind: classic
+    personalActivity: true
   - id: guancong-jian
     label: 劝子干防弃疾
     year: -529
@@ -43,6 +46,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷46
         kind: classic
+    personalActivity: true
   - id: guancong-buyin
     label: 受任卜尹
     year: -529
@@ -52,6 +56,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷46
         kind: classic
+    personalActivity: true
 ---
 
 观从是观起之子。观起死后，他留在蔡国，侍奉朝吴。昭公十三年，观从说蔡国若不复封就会永远失去国祚，主动提出试行一计。他假托蔡公之命召来楚公子子干、子晳；二人到了郊外，他才说明蔡公并不知情，又强迫二人结盟。这场策动以蔡国复国为名，实为聚集反对楚灵王的人。

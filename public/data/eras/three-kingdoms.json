@@ -37,8 +37,8 @@
   ],
   "summary": "从曹丕代汉到孙皓降晋，魏蜀吴三分天下于公元 220—280 年；屯田、九品中正与连年征战并存，天下最终归于西晋。",
   "group": "weijin-nanbei",
-  "personCount": 188,
-  "eventCount": 27,
+  "personCount": 189,
+  "eventCount": 26,
   "body": "本页按现有收录组织三国阅读。人物来自三国专题的编辑选取，魏蜀吴三方君臣并见；事件按朝代区间与显式推荐确定，司马炎代魏以后归入西晋。",
   "capitals": [
     {
@@ -752,11 +752,18 @@
   "collections": [
     "caowei-wuzi-liangjiang",
     "dongwu-mingjiang",
+    "fanyang-lushi",
+    "hongnong-yangshi",
     "lidai-fuzheng-dachen",
+    "qinghe-cuishi",
     "san-cao",
     "sanguo-kaiguo-huangdi",
     "shuhan-sixiang",
     "shuhan-wuhujiang",
+    "taiyuan-wangshi",
+    "wujun-lushi",
+    "xingyang-zhengshi",
+    "yingchuan-xunshi",
     "zhulin-qixian"
   ],
   "collectionRecords": [
@@ -886,6 +893,107 @@
         "lu-xun"
       ],
       "memberCount": 4,
+      "featuredMembers": []
+    },
+    {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "卢植",
+            "personId": "lu-zhi-192"
+          },
+          {
+            "text": "卢毓",
+            "personId": "lu-yu"
+          }
+        ]
+      },
+      "contractVersion": 1,
+      "id": "fanyang-lushi",
+      "name": "范阳卢氏",
+      "category": "era",
+      "summary": "卢植围住张角，却因朝廷听信一面之词，被囚车押回。到儿子卢毓为魏明帝选人时，他给皇帝出了个主意：名声可以听，官员做成了什么事，更得查。",
+      "tags": [
+        "世家大族"
+      ],
+      "featuredOrder": 90,
+      "listType": "curated",
+      "dynasties": [
+        "eastern-han",
+        "three-kingdoms",
+        "western-jin"
+      ],
+      "memberSearchTerms": [
+        "卢植",
+        "卢子干",
+        "卢毓",
+        "卢子家",
+        "卢钦",
+        "崔林",
+        "崔德儒"
+      ],
+      "memberIds": [
+        "lu-zhi-192",
+        "lu-yu",
+        "lu-qin"
+      ],
+      "memberCount": 3,
+      "featuredMembers": []
+    },
+    {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "杨震",
+            "personId": "yang-zhen"
+          },
+          {
+            "text": "杨修",
+            "personId": "yang-xiu"
+          },
+          {
+            "text": "杨彪",
+            "personId": "yang-biao-donghan"
+          }
+        ]
+      },
+      "contractVersion": 1,
+      "id": "hongnong-yangshi",
+      "name": "弘农杨氏",
+      "category": "era",
+      "summary": "杨震不肯给子孙置办产业，愿他们往后能被人称为清白官吏的后代。四代以后，杨修死于曹操之手，父亲杨彪在曹操面前说起的却是老牛舔犊。",
+      "tags": [
+        "世家大族"
+      ],
+      "featuredOrder": 83,
+      "listType": "curated",
+      "dynasties": [
+        "eastern-han",
+        "three-kingdoms"
+      ],
+      "memberSearchTerms": [
+        "杨震",
+        "杨伯起",
+        "杨秉",
+        "杨叔节",
+        "杨赐",
+        "杨伯献",
+        "文烈侯",
+        "杨彪",
+        "杨文先",
+        "杨修",
+        "杨德祖",
+        "袁术",
+        "袁公路"
+      ],
+      "memberIds": [
+        "yang-zhen",
+        "yang-bing",
+        "yang-ci",
+        "yang-biao-donghan",
+        "yang-xiu"
+      ],
+      "memberCount": 5,
       "featuredMembers": []
     },
     {
@@ -1051,6 +1159,55 @@
           "lane": ""
         }
       ]
+    },
+    {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "崔琰",
+            "personId": "cui-yan"
+          },
+          {
+            "text": "崔林",
+            "personId": "cui-lin"
+          }
+        ]
+      },
+      "contractVersion": 1,
+      "id": "qinghe-cuishi",
+      "name": "清河崔氏",
+      "category": "era",
+      "summary": "曹操翻过冀州户籍，算出可得三十万兵。崔琰想到的却是原野上尚未收埋的死者。当面提醒曹操的人，也是族中最早看好崔林的人。",
+      "tags": [
+        "世家大族"
+      ],
+      "featuredOrder": 91,
+      "listType": "curated",
+      "dynasties": [
+        "eastern-han",
+        "three-kingdoms",
+        "northern-southern"
+      ],
+      "memberSearchTerms": [
+        "崔琰",
+        "崔季珪",
+        "崔林",
+        "崔德儒",
+        "崔宏",
+        "崔玄伯",
+        "崔浩",
+        "崔伯渊",
+        "卢毓",
+        "卢子家"
+      ],
+      "memberIds": [
+        "cui-yan",
+        "cui-lin",
+        "cui-hong-xuanbo",
+        "cui-hao"
+      ],
+      "memberCount": 4,
+      "featuredMembers": []
     },
     {
       "proseLinks": {
@@ -1418,6 +1575,231 @@
         "huang-zhong"
       ],
       "memberCount": 5,
+      "featuredMembers": []
+    },
+    {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "王允",
+            "personId": "wang-yun"
+          },
+          {
+            "text": "王凌",
+            "personId": "wang-ling"
+          },
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          }
+        ]
+      },
+      "contractVersion": 1,
+      "id": "taiyuan-wangshi",
+      "name": "太原王氏",
+      "category": "era",
+      "summary": "长安城破，王允不肯随吕布离去，年少的侄子王凌却翻城逃回太原。后来王凌与晋阳人王昶齐名，王昶年纪小，待他如兄。",
+      "tags": [
+        "世家大族"
+      ],
+      "featuredOrder": 81,
+      "listType": "curated",
+      "dynasties": [
+        "eastern-han",
+        "three-kingdoms",
+        "western-jin"
+      ],
+      "memberSearchTerms": [
+        "王允",
+        "王子师",
+        "王凌",
+        "王彦云",
+        "王昶",
+        "王文舒",
+        "王浑",
+        "王玄冲"
+      ],
+      "memberIds": [
+        "wang-yun",
+        "wang-ling",
+        "wang-chang",
+        "wang-hun"
+      ],
+      "memberCount": 4,
+      "featuredMembers": []
+    },
+    {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "陆机",
+            "personId": "lu-ji"
+          },
+          {
+            "text": "陆逊",
+            "personId": "lu-xun"
+          },
+          {
+            "text": "陆抗",
+            "personId": "lu-kang"
+          },
+          {
+            "text": "陆云",
+            "personId": "lu-yun"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      },
+      "contractVersion": 1,
+      "id": "wujun-lushi",
+      "name": "吴郡陆氏",
+      "category": "era",
+      "summary": "在洛阳，有人当众问陆机，陆逊、陆抗跟他到底有多亲。陆机料定对方明知故问，弟弟陆云却说，两地相隔这么远，他也许当真不知道。",
+      "tags": [
+        "世家大族"
+      ],
+      "featuredOrder": 86,
+      "listType": "curated",
+      "dynasties": [
+        "three-kingdoms",
+        "western-jin"
+      ],
+      "memberSearchTerms": [
+        "陆逊",
+        "陆伯言",
+        "陆抗",
+        "陆幼节",
+        "陆机",
+        "陆士衡",
+        "陆云",
+        "陆士龙"
+      ],
+      "memberIds": [
+        "lu-xun",
+        "lu-kang",
+        "lu-ji",
+        "lu-yun"
+      ],
+      "memberCount": 4,
+      "featuredMembers": []
+    },
+    {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "郑覃",
+            "personId": "zheng-tan"
+          },
+          {
+            "text": "郑畋",
+            "personId": "zheng-tian"
+          },
+          {
+            "text": "荥阳",
+            "kind": "place",
+            "id": "xingyang"
+          }
+        ]
+      },
+      "contractVersion": 1,
+      "id": "xingyang-zhengshi",
+      "name": "荥阳郑氏",
+      "category": "era",
+      "summary": "郑覃嫌进士重文辞，劝唐文宗废去这一科。可在荥阳郑氏另一家，郑畋十八岁就中了进士，往上数，父亲、祖父、曾祖父也都走过这条路。",
+      "tags": [
+        "世家大族"
+      ],
+      "featuredOrder": 93,
+      "listType": "curated",
+      "dynasties": [
+        "eastern-han",
+        "three-kingdoms",
+        "western-jin",
+        "tang"
+      ],
+      "memberSearchTerms": [
+        "郑兴",
+        "郑少赣",
+        "郑众",
+        "郑袤",
+        "郑余庆",
+        "郑覃",
+        "郑畋"
+      ],
+      "memberIds": [
+        "zheng-xing",
+        "zheng-zhong-dasinong",
+        "zheng-mao",
+        "zheng-yu-qing",
+        "zheng-tan",
+        "zheng-tian"
+      ],
+      "memberCount": 6,
+      "featuredMembers": []
+    },
+    {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "荀悦",
+            "personId": "xun-yue"
+          },
+          {
+            "text": "荀彧",
+            "personId": "xun-yu"
+          },
+          {
+            "text": "荀攸",
+            "personId": "xun-you"
+          },
+          {
+            "text": "西晋",
+            "kind": "era",
+            "id": "western-jin"
+          }
+        ]
+      },
+      "contractVersion": 1,
+      "id": "yingchuan-xunshi",
+      "name": "颍川荀氏",
+      "category": "era",
+      "summary": "荀悦奉诏把《汉书》改写成年代分明的《汉纪》，荀彧则把族中善谋的荀攸荐给曹操。到了西晋，荀家后人又要改旧礼、整理古墓里出土的竹书。",
+      "tags": [
+        "世家大族"
+      ],
+      "featuredOrder": 85,
+      "listType": "curated",
+      "dynasties": [
+        "eastern-han",
+        "three-kingdoms",
+        "western-jin"
+      ],
+      "memberSearchTerms": [
+        "荀爽",
+        "荀悦",
+        "荀仲豫",
+        "荀彧",
+        "荀文若",
+        "荀令君",
+        "荀攸",
+        "荀公达",
+        "荀顗",
+        "荀勖"
+      ],
+      "memberIds": [
+        "xun-shuang",
+        "xun-yue",
+        "xun-yu",
+        "xun-you",
+        "xun-yi",
+        "xun-xu"
+      ],
+      "memberCount": 6,
       "featuredMembers": []
     },
     {

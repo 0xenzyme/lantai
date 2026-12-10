@@ -26,6 +26,38 @@ sources:
   - work: 清史稿
     part: 李鸿章传
     kind: classic
+experiences:
+  - id: jiangnan-zhizaoju
+    label: 江南制造总局
+    yearAccuracy: unknown
+    event: jiangnan-zhizaoju
+    note: 枪炮、轮船之局立于上海，洋务之业自此重实
+    sources: &a1
+      - work: 清史稿
+        part: 李鸿章传
+        kind: classic
+    personalActivity: true
+  - id: beiyang-shuishi
+    label: 北洋水师成军
+    yearAccuracy: unknown
+    event: beiyang-shuishi
+    note: 南洋、北洋、福建三水师并立，北洋为最盛；甲午一战而覆
+    sources: *a1
+    personalActivity: true
+  - id: maguan-heyue
+    label: 马关条约
+    yearAccuracy: unknown
+    event: maguan-heyue
+    note: 马关和约成
+    sources: *a1
+    personalActivity: true
+  - id: xinchou-heyue
+    label: 十二款和约
+    yearAccuracy: unknown
+    event: xinchou-heyue
+    note: 和约十二款成
+    sources: *a1
+    personalActivity: true
 ---
 
 曾国藩门生，编淮军、办洋务、建北洋水师，周旋列强，签诸条约负重谤。卷411本传记李鸿章字少荃、安徽合肥人，道光二十七年进士，授编修，早年从曾国藩游而讲求经世之学；同治元年奉命召募淮勇七千，率旧部及曾、湘军将领赴上海，形成淮军，旋署江苏巡抚。其后本传以篇幅详细记录他在军事、海防、通商与边界交涉中的任事，并多次注明奏请、委任和战事结果各自不同。

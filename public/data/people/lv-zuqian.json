@@ -82,11 +82,28 @@
       "topicIds": [
         "song"
       ]
+    },
+    {
+      "source": "lin-zhiqi",
+      "target": "lv-zuqian",
+      "type": "mentor",
+      "directed": true,
+      "notes": [
+        "吕祖谦曾从林之奇受学。（《宋史》卷433）"
+      ],
+      "topicIds": [
+        "song"
+      ]
     }
   ],
   "events": [
     {
       "id": "ehu-zhihui",
+      "activityDate": {
+        "year": 1175,
+        "yearAccuracy": "approx",
+        "yearNote": "本地《宋史·陆九渊传》《续资治通鉴》记朱、陆会于鹅湖而未直系年；传统依《朱子年谱》《象山年谱》系于淳熙二年（1175），本地尚无年谱底本故标 approx。"
+      },
       "roles": [
         "person"
       ]
@@ -123,6 +140,32 @@
       ]
     }
   ],
+  "experiences": [
+    {
+      "id": "ehu-zhihui",
+      "label": "鹅湖之会",
+      "yearAccuracy": "unknown",
+      "event": "ehu-zhihui",
+      "note": "鹅湖之会，详见公共纪事。",
+      "sources": [
+        {
+          "work": "宋史",
+          "part": "吕祖谦传",
+          "kind": "classic"
+        }
+      ],
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "鹅湖之会",
+            "kind": "event",
+            "id": "ehu-zhihui"
+          }
+        ]
+      }
+    }
+  ],
   "sources": [
     {
       "work": "宋史",
@@ -131,6 +174,10 @@
     }
   ],
   "bioLinks": [
+    {
+      "text": "林之奇",
+      "personId": "lin-zhiqi"
+    },
     {
       "text": "张栻",
       "personId": "zhang-shi"

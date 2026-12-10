@@ -4,7 +4,8 @@ import test from 'node:test';
 import { fileURLToPath } from 'node:url';
 
 import { compileAll, compilePeopleSearch } from '../pipeline/compile';
-import { bioLinkProblems } from '../src/contract';
+import { bioLinkProblems, validatePersonDetail } from '../src/contract';
+import { datedPersonExperiences } from '../src/activity-dates';
 import { lintPipeline } from '../pipeline/lint';
 import { loadPipeline } from '../pipeline/load';
 
@@ -100,6 +101,24 @@ test('真实内容可以加载、编译并通过错误级校验', () => {
   const indexedWork = works.works.find((work) => work.authorId === poet.id && work.id === poetWork.id);
   assert.deepEqual(indexedWork?.proseLinks, poetWork.proseLinks);
   const directory = compilePeopleSearch({ people: biographies }, topics);
+  const pan = biographies.get('pan-geng')!;
+  const move = events.find((item) => item.id === 'pangeng-qiandu')!;
+  const originalExperience = pan.experiences?.find((item) => item.event === move.id)!;
+  assert.equal(originalExperience.year, undefined, '编辑只引用公共事件，不抄事件年');
+  assert.deepEqual(validatePersonDetail(pan), []);
+  const moveExperience = datedPersonExperiences(pan).find((item) => item.id === originalExperience.id)!;
+  assert.equal(moveExperience.year, move.year);
+  assert.equal(moveExperience.yearAccuracy, move.yearAccuracy);
+  assert.equal(moveExperience.yearNote, move.yearNote);
+  const indexed = directory
+    .find((record) => record.id === pan.id)
+    ?.activityPoints?.find((point) => point.id === moveExperience.id);
+  assert.equal(indexed?.year, move.year);
+  assert.equal(indexed?.yearAccuracy, move.yearAccuracy);
+  assert.equal(
+    datedPersonExperiences({ ...pan, experiences: [{ ...originalExperience, personalActivity: undefined }] })[0].year,
+    undefined,
+  );
   for (const [id, peer] of [
     ['liu-qi', 'dou-yifang'],
     ['guan-yu', 'liu-bei'],

@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - wei-guo
+categories:
+  - vassal
+primary: vassal
 birthAccuracy: unknown
 death: -287
 deathAccuracy: disputed

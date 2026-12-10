@@ -12,9 +12,8 @@ categories:
   - official
 primary: classics
 birthAccuracy: unknown
-death: 1174
-deathAccuracy: approx
-deathNote: 本传但云「卒官」，不载卒年。本传所著书单有《淳熙杂志》，淳熙纪元始于1174年，据以逆推此年为在世下限，非卒年、非寿数。
+deathAccuracy: unknown
+deathNote: 《淳熙杂稿》只能说明其活动年代，本传仅记卒于官。
 title: 南宋经学家
 tags:
   - 宋
@@ -120,6 +119,7 @@ experiences:
     sources:
       - *a1
   - id: longxing-jinshi-taixingwei
+    personalActivity: true
     label: 登隆兴元年进士第，授扬州泰兴尉
     year: 1163
     yearAccuracy: exact

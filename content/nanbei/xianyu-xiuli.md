@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - bei
+categories:
+  - rebel
+primary: rebel
 birthAccuracy: unknown
 death: 526
 deathAccuracy: exact

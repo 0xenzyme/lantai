@@ -13,6 +13,8 @@ place: 建康
 placeNow: 今江苏南京
 polity:
   - jin
+people:
+  - chang-qu
 result: 中国现存最早的地方志，纪地、纪传、纪事三体并用，开创史书分门立类之法
 tags:
   - 史学

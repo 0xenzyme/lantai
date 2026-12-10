@@ -115,6 +115,36 @@
       "topicIds": [
         "sanguo"
       ]
+    },
+    {
+      "source": "xun-yu",
+      "target": "xun-yue",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "荀彧是荀悦的从弟，两人曾在禁中为献帝讲学。（后汉书卷六十二·荀淑传附荀悦）"
+      ],
+      "topicIds": []
+    },
+    {
+      "source": "xun-yi",
+      "target": "xun-yu",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "荀顗是荀彧第六子。（晋书卷三十九·荀顗传）"
+      ],
+      "topicIds": []
+    },
+    {
+      "source": "xun-shuang",
+      "target": "xun-yu",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "荀爽是荀彧的叔父。（三国志卷十·荀彧传）"
+      ],
+      "topicIds": []
     }
   ],
   "events": [
@@ -125,7 +155,9 @@
       ]
     }
   ],
-  "collections": [],
+  "collections": [
+    "yingchuan-xunshi"
+  ],
   "aliases": [
     "荀彧",
     "荀文若",
@@ -253,7 +285,17 @@
       "kind": "classic"
     }
   ],
+  "familyLinks": [
+    {
+      "collectionId": "yingchuan-xunshi",
+      "kind": "member"
+    }
+  ],
   "bioLinks": [
+    {
+      "text": "荀爽",
+      "personId": "xun-shuang"
+    },
     {
       "text": "曹操",
       "personId": "cao-cao"

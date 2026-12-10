@@ -37,9 +37,12 @@ const MODAL_BACKGROUND = [
   '.lt-dynasty-band',
 ];
 
-/** 移动预览是对话框：背景不可交互，桌面固定栏不改变页面可操作性。 */
+/** 摘要与画布并排阅读；只有展开的手机资料面板是对话框。 */
 export function syncCardModal(): void {
-  const modal = window.innerWidth < 768 && dom.card.classList.contains('show');
+  const modal =
+    window.innerWidth < 768 &&
+    dom.card.classList.contains('show') &&
+    (dom.card.classList.contains('is-expanded') || document.body.classList.contains('timeline-legacy'));
   if (modal) {
     document.getElementById('lane-panel')?.classList.remove('open');
     dom.card.setAttribute('role', 'dialog');
@@ -49,8 +52,20 @@ export function syncCardModal(): void {
     dom.card.removeAttribute('aria-modal');
   }
   document.querySelectorAll<HTMLElement>(MODAL_BACKGROUND.join(',')).forEach((element) => {
+    if (element.id === 'lane-panel' && !modal) return; // 抽屉自行管理关闭时的 inert。
     element.inert = modal;
   });
+}
+
+export function setCardExpanded(expanded: boolean): void {
+  dom.card.classList.toggle('is-expanded', expanded);
+  const toggle = dom.cardActions.querySelector<HTMLButtonElement>('.card-disclosure');
+  if (toggle) {
+    toggle.setAttribute('aria-expanded', String(expanded));
+    toggle.textContent = expanded ? '收起资料' : '展开资料';
+  }
+  dom.cardBody.scrollTop = 0;
+  syncCardModal();
 }
 
 export function trapCardFocus(event: KeyboardEvent): void {
@@ -102,7 +117,14 @@ async function fillCardBio(id: string): Promise<void> {
   if (target?.dataset.bioState === 'loading') {
     const first = cardBio(result.bio)?.trim();
     target.removeAttribute('data-bio-state');
-    target.innerHTML = first ? linkedBiography(result, [first])[0] : '传记尚未整理。';
+    if (first) target.innerHTML = linkedBiography(result, [first])[0];
+    else {
+      target.hidden = true;
+      const label = dom.cardBody.querySelector<HTMLElement>('[data-person-bio-label]');
+      if (label) label.hidden = true;
+    }
+    const excerpt = dom.cardBody.querySelector('[data-bio-excerpt]');
+    if (excerpt) excerpt.textContent = first ?? '';
   }
 }
 
@@ -113,6 +135,7 @@ export function rememberCardLink(link: HTMLAnchorElement): void {
     linkIndex: Array.from(dom.cardBody.querySelectorAll('a.lt-bio-link')).indexOf(link),
     bodyTop: dom.cardBody.scrollTop,
     cardTop: dom.card.scrollTop,
+    expanded: dom.card.classList.contains('is-expanded'),
   };
   history.replaceState({ ...history.state, lantaiCardReading: reading }, '');
 }
@@ -127,8 +150,12 @@ function restoreCardLink(selection: Selection): void {
     state.selected.id !== selection.id
   )
     return;
-  const link = dom.cardBody.querySelectorAll<HTMLAnchorElement>('a.lt-bio-link')[reading.linkIndex];
+  const link =
+    reading.linkIndex < 0
+      ? dom.cardActions.querySelector<HTMLAnchorElement>('[data-open-detail]')
+      : dom.cardBody.querySelectorAll<HTMLAnchorElement>('a.lt-bio-link')[reading.linkIndex];
   if (!link || link.getAttribute('href') !== reading.href) return;
+  if (reading.expanded && window.innerWidth < 768) setCardExpanded(true);
   dom.card.scrollTop = reading.cardTop;
   dom.cardBody.scrollTop = reading.bodyTop;
   link.focus({ preventScroll: true });
@@ -137,6 +164,11 @@ function restoreCardLink(selection: Selection): void {
 }
 
 export function showCard(selection: Selection): void {
+  const key = `${selection.kind}:${selection.id}`;
+  const expanded =
+    dom.card.classList.contains('show') && dom.card.dataset.entry === key && dom.card.classList.contains('is-expanded');
+  dom.card.dataset.entry = key;
+  if (window.innerWidth < 768) document.getElementById('lane-panel')?.classList.remove('open');
   const trigger = document.activeElement instanceof HTMLElement ? document.activeElement : null;
   dom.card.dataset.triggerId = trigger?.dataset.id ?? '';
   dom.card.dataset.triggerKind = trigger?.dataset.kind ?? '';
@@ -157,8 +189,7 @@ export function showCard(selection: Selection): void {
   dom.card.classList.add('show');
   mountPortraits(dom.cardBody);
   getHooks().syncTimelineUrl();
-  syncCardModal();
-  dom.card.querySelector<HTMLElement>('.card-title')?.setAttribute('tabindex', '-1');
+  setCardExpanded(expanded);
   dom.card.querySelector<HTMLElement>('.card-title')?.focus({ preventScroll: true });
   if (selection.kind === 'event') restoreCardLink(selection);
   const detailButton = dom.cardActions.querySelector<HTMLAnchorElement>('[data-open-detail]');
@@ -174,7 +205,7 @@ export function hideCard(): void {
   const trigger = document.querySelector<HTMLElement>(
     `#timeline-entity-list button[data-kind="${triggerKind}"][data-id="${triggerId}"]`,
   );
-  dom.card.classList.remove('show');
+  dom.card.classList.remove('show', 'is-expanded');
   dom.cardBody.innerHTML = '';
   dom.cardActions.replaceChildren();
   syncCardModal();
@@ -195,7 +226,7 @@ export function hideCard(): void {
 }
 
 export function hideCardSilent(): void {
-  dom.card.classList.remove('show');
+  dom.card.classList.remove('show', 'is-expanded');
   dom.cardBody.innerHTML = '';
   dom.cardActions.replaceChildren();
   syncCardModal();
@@ -258,16 +289,17 @@ export function buildLanePanel(): void {
   });
 
   const views = state.line === 'people' ? (state.topic?.views ?? []) : [];
-  dom.laneChapters.innerHTML =
-    views.length === 0
-      ? ''
-      : `<div class="lane-panel-head"><span>章节</span></div>` +
-        views
-          .map(
-            (view) =>
-              `<button type="button" class="lane-chapter" data-view="${esc(view.id)}" ${view.id === state.viewId ? 'aria-current="true"' : ''}>${esc(view.name)}</button>`,
-          )
-          .join('');
+  const chapters = dom.laneChapters;
+  const currentView = views.find((view) => view.id === state.viewId);
+  chapters.hidden = views.length === 0;
+  if (chapters.hidden) chapters.open = false;
+  chapters.querySelector('[data-current-chapter]')!.textContent = currentView?.name ?? '选择章节';
+  chapters.querySelector('.lt-timeline-menu-items')!.innerHTML = views
+    .map(
+      (view) =>
+        `<button type="button" data-view="${esc(view.id)}"${view === currentView ? ' aria-current="true"' : ''}>${esc(view.name)}</button>`,
+    )
+    .join('');
 }
 
 /** 泳道勾选按当前内容线隔离，避免人物泳道 id 与事件类型 id 互相影响。 */

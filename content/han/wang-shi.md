@@ -12,9 +12,7 @@ categories:
 primary: classics
 birthAccuracy: unknown
 birthNote: 生年不详
-death: -74
-deathAccuracy: approx
-deathNote: 卒年不详。《汉书·儒林传》叙其系狱事于昭帝崩、昌邑王废之后，《资治通鉴》卷024系于元平元年（前 74）；其后弟子共荐，征为博士，已而谢病免归，终于家，卒年皆无载。取前 74 年为可见活动下限，非寿数。
+deathAccuracy: unknown
 title: 昌邑王师，以诗三百谏
 tags:
   - 西汉
@@ -61,6 +59,7 @@ experiences:
       - work: 资治通鉴
         part: 卷024
         kind: classic
+    personalActivity: true
   - id: jian-zheng-boshi
     label: 弟子显于博士选，共荐征为博士
     yearAccuracy: unknown

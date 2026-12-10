@@ -10,9 +10,7 @@ categories:
   - agronomy
 primary: agronomy
 birthAccuracy: unknown
-death: -246
-deathAccuracy: approx
-deathNote: 生卒不详。前246年是活动约位，非寿数；《资治通鉴》把韩遣郑国到秦兴渠记在秦王政元年。《史记·河渠书》未系年，也未记渠道完工之年。
+deathAccuracy: unknown
 title: 入秦修渠的韩国水工
 tags:
   - 战国
@@ -46,6 +44,7 @@ experiences:
       - work: 資治通鑑
         part: 卷006
         kind: classic
+    personalActivity: true
   - id: persuade-qin-to-finish-canal
     label: 来秦用意暴露后说服秦廷继续修渠
     yearAccuracy: unknown

@@ -6,10 +6,11 @@ profile: full
 gender: female
 polity:
   - chu
+categories:
+  - consort
+primary: consort
 birthAccuracy: unknown
-death: -690
-deathAccuracy: approx
-deathNote: 鲁庄公四年（前690）《春秋左傳正義》卷07记楚武王出征前向夫人邓曼告心动；此前后生卒均不载。此数值只作本人活动下限，非寿数，不是卒年。
+deathAccuracy: unknown
 title: 楚武王夫人
 sources:
   - work: 春秋左傳正義
@@ -28,6 +29,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷07
         kind: classic
+    personalActivity: true
   - id: dengman-duan-wang
     label: 论武王出征
     year: -690
@@ -37,6 +39,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷07
         kind: classic
+    personalActivity: true
 ---
 
 关于邓曼的生平，现存经传所见很有限。《春秋左传正义》桓公十三年传的注释称她为“楚武王夫人”；同书庄公四年传还记她另一段与出征相关的判断。《史记三家注》司马相如列传在赋文“郑女曼姬”下保存如淳一说，认为曼姬是楚武王夫人邓曼；这只是赋文人物的旧注，不能据此将赋中游猎、服饰场景当作她的实录。经传并未交代她的家世、出生、婚嫁经过或晚年，以下只能围绕两处明确对话叙述。

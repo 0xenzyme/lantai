@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - zheng
+categories:
+  - official
+primary: official
 birthAccuracy: unknown
 death: -712
 deathAccuracy: exact

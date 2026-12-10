@@ -6,12 +6,15 @@ profile: full
 gender: male
 polity:
   - qing
+categories:
+  - general
+primary: general
 birth: 1833
 birthAccuracy: approx
-birthNote: 本传不载生年。生年 1833 为候选台账约略系年，本库无明文可徵，标 approx。raw/清/清史稿/卷409.md:110
+birthNote: 《清史稿》本传记享年38岁，据卒年与虚岁逆推。
 death: 1870
-deathAccuracy: approx
-deathNote: 本传不载寿数。清史稿卷409作同治九年（1870）正月剿贼于秦渠南；今以该年为活动下限系年，非寿数。raw/清/清史稿/卷409.md:110
+deathAccuracy: exact
+deathNote: 《清史稿》卷409记同治九年正月刘松山在秦渠南中枪，因伤而卒，年三十八。
 title: 老湘军名将
 sources:
   - work: 清史稿

@@ -26,7 +26,20 @@
       "lane": "chancellor"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "li-hongzao",
+      "target": "tong-zhi",
+      "type": "mentor",
+      "directed": true,
+      "notes": [
+        "《清史稿》卷436：「傅穆宗十餘年，盡心啟沃」。李鸿藻教穆宗读书十余年。"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

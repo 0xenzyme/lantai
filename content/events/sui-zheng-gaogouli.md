@@ -33,6 +33,7 @@ aliases:
   - 三征高句丽
   - 辽东之役
   - 隋高句丽战争
+  - 萨水之败
 sources:
   - work: 隋書
     part: 卷四 煬帝紀下
@@ -42,6 +43,9 @@ sources:
     kind: classic
   - work: 隋書
     part: 卷六一 宇文述傳
+    kind: classic
+  - work: 隋书
+    part: 来护儿传
     kind: classic
 ---
 

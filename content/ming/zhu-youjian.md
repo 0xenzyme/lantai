@@ -39,6 +39,32 @@ sources:
   - work: 清史稿
     part: 卷4·世祖本纪一
     kind: classic
+experiences:
+  - id: jiashen-zhibian
+    label: 甲申之变
+    yearAccuracy: unknown
+    event: jiashen-zhibian
+    note: 崇祯死于万岁山，北京的明朝朝廷结束
+    sources:
+      - work: 明史
+        part: 卷23·本纪第二十三·庄烈帝本纪
+        kind: classic
+      - work: 明史
+        part: 卷24·本纪第二十四·崇祯十五年至十六年
+        kind: classic
+      - work: 明史
+        part: 卷24·本纪第二十四·崇祯十七年
+        kind: classic
+      - work: 明史
+        part: 卷259·列传第一百四十七·袁崇焕传
+        kind: classic
+      - work: 明史
+        part: 卷309·列传第一百九十七·流贼传·李自成
+        kind: classic
+      - work: 清史稿
+        part: 卷4·世祖本纪一
+        kind: classic
+    personalActivity: true
 ---
 
 朱由检是光宗第五子，万历三十八年十二月出生，生母刘贤妃早逝；天启二年封信王，六年十一月迁出信邸。熹宗病重时召他入宫受遗命，熹宗去世后朱由检即位，并宣布次年改为崇祯元年。由藩王骤然承统，他即位后先以处置魏忠贤集团和收束宫廷权力打开局面。

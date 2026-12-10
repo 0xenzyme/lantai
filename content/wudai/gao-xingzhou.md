@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - wudai
+categories:
+  - general
+primary: general
 birth: 885
 birthAccuracy: approx
 birthNote: 《旧五代史》卷123记广顺二年（952）卒，年六十八，按虚岁约推为 885 年。

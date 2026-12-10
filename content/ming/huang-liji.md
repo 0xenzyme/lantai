@@ -12,9 +12,7 @@ categories:
 primary: chancellor
 birthAccuracy: unknown
 birthNote: 本传不载生年；万历三十二年仅为进士年份，不能据此作生年。
-death: 1629
-deathAccuracy: approx
-deathNote: 年表天启七年十一月致仕；本传又云定逆案时「立极、凤来、景辰落职闲住」，卒年无载，以崇祯二年（1629）为可见下限，非寿数。
+deathAccuracy: unknown
 title: 天启末首辅，逆案落职
 tags:
   - 明
@@ -73,6 +71,19 @@ experiences:
     sources:
       - work: 明史
         part: 卷23·庄烈帝本纪
+        kind: classic
+      - work: 明史
+        part: 卷110·表十一·宰辅年表二
+        kind: classic
+  - id: year-1629-record
+    label: 坐逆案落职
+    year: 1629
+    yearAccuracy: exact
+    personalActivity: true
+    note: 崇祯二年议定逆案，黄立极落职闲住。
+    sources:
+      - work: 明史
+        part: 卷306·阉党传·黄立极
         kind: classic
       - work: 明史
         part: 卷110·表十一·宰辅年表二

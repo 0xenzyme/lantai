@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - chu
+categories:
+  - qingshi
+primary: qingshi
 birthAccuracy: unknown
-death: -699
-deathAccuracy: approx
-deathNote: 《春秋左傳正義》卷06于鲁桓公十三年（前699）记斗伯比送屈瑕伐罗并向楚子请济师；此年只作本人活动下限，非寿数，不是卒年。
+deathAccuracy: unknown
 title: 楚大夫，谏楚武王
 sources:
   - work: 春秋左傳正義
@@ -46,6 +47,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷06
         kind: classic
+    personalActivity: true
 ---
 
 《左传》称斗伯比为楚大夫，也是令尹子文之父。传文从楚武王经营汉东的决策写起，随后几次围绕随国局势和楚军出征的进言，构成他留下的主要事迹。他观察的不只是战场强弱，也包括诸侯能否相协、随君是否信任其臣，以及将领是否自恃。由这些判断可以看到，斗伯比善于从政治关系和军中纪律推测战局，也懂得把握进退。

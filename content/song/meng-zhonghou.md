@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - song
+categories:
+  - consort-kin
+primary: consort-kin
 birthAccuracy: unknown
 death: 1157
 deathAccuracy: exact

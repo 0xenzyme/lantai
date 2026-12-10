@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - chu
+categories:
+  - qingshi
+primary: qingshi
 birthAccuracy: unknown
-death: -479
-deathAccuracy: approx
-deathNote: 《春秋左傳正義·哀公十六年》记叶公平白公之乱后兼令尹、司马并退于叶；《十二诸侯年表》系平乱于前479年，这是本人最后可考活动年，并非卒年。
+deathAccuracy: unknown
 title: 叶公子高，平白公之乱
 sources:
   - work: 春秋左傳正義
@@ -45,6 +46,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
   - id: yields-offices
     label: 兼令尹、司马后让职
     year: -479
@@ -57,6 +59,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
 ---
 
 沈诸梁是楚大夫沈尹戍之子，号叶公子高。《左传》在鲁定公五年记其弟后臧随母留在吴国，楚国安定后，后臧不等母亲便先返回楚国；叶公因此始终不肯正眼看他。这段家事呈现叶公对后臧不顾母亲的反感，也早于他平定白公之乱的晚年事迹。原典没有记下他的生年和最初任职经历。

@@ -6,6 +6,10 @@ profile: full
 gender: male
 polity:
   - chu
+categories:
+  - royal-kin
+  - qingshi
+primary: royal-kin
 birthAccuracy: unknown
 death: -529
 deathAccuracy: exact

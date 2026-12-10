@@ -15,6 +15,8 @@ place: 杏城
 placeNow: 今陕西黄陵
 polity:
   - bei
+people:
+  - tuoba-tao
 result: 446 年起事被魏军镇压，太武帝随之下诏灭佛
 consequences:
   - taiwu-miefo

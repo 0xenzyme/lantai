@@ -6,15 +6,27 @@ profile: full
 gender: male
 polity:
   - song
+categories:
+  - rebel
+primary: rebel
 birthAccuracy: unknown
-death: 1121
-deathAccuracy: approx
-deathNote: 此年为可见活动年（活动年），非卒年、非寿数。宣和三年二月「淮南盗宋江等犯淮阳军……命知州张叔夜招降之」（raw/宋/宋史/卷022.md:73），本纪未书卒年。
+deathAccuracy: unknown
 title: 淮南盗，为张叔夜招降
 sources:
   - work: 宋史
     part: 徽宗本纪四
     kind: classic
+experiences:
+  - id: year-1121-record
+    label: 犯淮阳军，朝廷命张叔夜招降
+    year: 1121
+    yearAccuracy: exact
+    personalActivity: true
+    note: 宣和三年二月，宋江等进犯淮阳军，朝廷命张叔夜招降。
+    sources:
+      - work: 宋史
+        part: 卷022
+        kind: classic
 ---
 
 现存史料没有记载宋江的籍贯、家世、早年经历或生年；关于他的可考叙事集中在宣和年间的盗事。《宋史·徽宗本纪》把宋江等称作淮南盗，记宣和三年二月他们犯淮阳军，朝廷遣将讨捕；队伍随后又犯京东、河北，进入楚州、海州界，朝廷命知州张叔夜招降。正史本纪留下的是行踪与处置，没有说明其聚众的起因。

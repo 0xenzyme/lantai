@@ -10,12 +10,8 @@ categories:
   - chancellor
   - official
 primary: chancellor
-birth: 1619
-birthAccuracy: approx
-birthNote: 本传不载生年，只云「万历四十七年进士」；此系登第之年（1619），非生年。
-death: 1649
-deathAccuracy: approx
-deathNote: 本传不载卒年。据卷279严起恒传、卷280瞿式耜传，顺治六年（1649）正月朱天麟被逐后王仍召何吾驺与黄士俊入辅，未几又为金堡等排去，其后引疾辞去、卒于家，可见下限为顺治六年（1649）；此系活动下限，非寿数。
+birthAccuracy: unknown
+deathAccuracy: unknown
 title: 崇祯阁臣，后为隆武首辅
 tags:
   - 明
@@ -63,6 +59,7 @@ experiences:
       - work: 明史
         part: 卷253·王应熊传（附何吾驺）
         kind: classic
+    personalActivity: true
   - id: enter-grand-secretariat-1633
     label: 崇祯六年十一月入阁预机务
     year: 1633
@@ -133,6 +130,19 @@ experiences:
         kind: classic
       - work: 明史
         part: 卷253·王应熊传（附何吾驺）
+        kind: classic
+  - id: year-1649-record
+    label: 受召入辅
+    year: 1649
+    yearAccuracy: exact
+    personalActivity: true
+    note: 顺治六年正月，朱天麟被逐后，何吾驺与黄士俊一同受召入辅。
+    sources:
+      - work: 明史
+        part: 卷253·王应熊传（附何吾驺）
+        kind: classic
+      - work: 明史
+        part: 卷110·表十一·宰辅年表二
         kind: classic
 ---
 

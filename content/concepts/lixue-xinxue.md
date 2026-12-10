@@ -39,6 +39,9 @@ evolution:
     yearAccuracy: approx
     label: 龙场悟道与阳明心学
     note: 王守仁正德元年冬（1506）因救戴铣等被杖谪贵州龙场驿丞，穷荒日绎旧闻，悟圣人之道吾性自足，随后专以致良知教人。
+events:
+  - ehu-zhihui
+  - longchang-wudao
 collections:
   - rujia-chuancheng
   - songming-lixue

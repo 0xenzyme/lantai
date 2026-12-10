@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - qin
+categories:
+  - strategist
+primary: strategist
 birthAccuracy: unknown
-death: -623
-deathAccuracy: approx
-deathNote: 卒年不详，取前623年秦穆公三十七年「秦用由余謀伐戎王」为计策被采用的活动下限（非寿数）。《秦本纪》记穆公三十九年卒，换算前621，故三十七年为前623；不以秦国西戎之役断言由余本人出战。
+deathAccuracy: unknown
 title: 秦国谋士，由戎入秦
 sources:
   - work: 史記
@@ -44,6 +45,7 @@ experiences:
       - work: 史記
         part: 秦本紀
         kind: classic
+    personalActivity: true
 ---
 
 由余的先祖是晋人，后来迁入戎中；《秦本纪》说戎王听闻秦穆公贤，才派能说晋语的由余出使观秦。秦穆公让他观看宫室与积聚，并问中原、戎地的治国之道。原文把此行写作戎王遣使观秦，并非由余主动求仕。由余批评宫室营造耗费心神、劳苦百姓，秦穆公因这番话继续问他治理之术。

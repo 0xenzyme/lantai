@@ -2,7 +2,13 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import test from 'node:test';
 
-import { createLibrary, ensureLine, ensurePersonBio, topicForDynasty } from '../src/app/model';
+import {
+  createLibrary,
+  ensureLine,
+  ensurePersonBio,
+  ensureTimelineActivities,
+  topicForDynasty,
+} from '../src/app/model';
 import { CONTRACT_VERSION, type Catalog, type EraDetail, type EventLineView, type SearchRecord } from '../src/types';
 import { catalog, event, eventLine } from './fixtures';
 
@@ -99,4 +105,48 @@ test('ensurePersonBio 缓存无传记但有生卒说明的详情，且加载失�
   const second = await ensurePersonBio(library, 'duan-zhilian');
   assert.deepEqual(second, { ok: true, bio: undefined, bioLinks: undefined, notes: ['《大理国史》记其卒年'] });
   assert.equal(detailCalls, 2, '失败后允许重拉，成功无正文后二次打开应命中缓存');
+});
+
+test('跨专题才取活动明细，坏年份可重试，同年两次亲历各有可回访标识', async () => {
+  const points = [
+    { id: 'first', label: '第一次活动', year: -200, yearAccuracy: 'approx' },
+    { id: 'second', label: '第二次活动', year: -200, yearAccuracy: 'exact' },
+  ];
+  let requests = 0;
+  globalThis.fetch = async (input) => {
+    const url = String(input);
+    if (url.endsWith('timeline-activities.json')) {
+      requests++;
+      return json({
+        contractVersion: CONTRACT_VERSION,
+        people: { person: requests === 1 ? [{ ...points[0], year: -201 }, points[1]] : points },
+      });
+    }
+    if (url.endsWith('timeline-people.json'))
+      return json({
+        contractVersion: CONTRACT_VERSION,
+        people: [
+          {
+            id: 'person',
+            name: '某',
+            display: '某',
+            topicId: 'han',
+            topicTitle: '汉',
+            birthAccuracy: 'unknown',
+            deathAccuracy: 'unknown',
+            activityYears: [-200, -200],
+          },
+        ],
+      });
+    if (url.endsWith('timeline-events.json')) return json({ contractVersion: CONTRACT_VERSION, events: [] });
+    return json(catalog());
+  };
+  const library = await createLibrary();
+  assert.equal(requests, 0);
+  await assert.rejects(ensureTimelineActivities(library), /人物活动与年表索引不一致/);
+  const person = library.personById.get('person')!;
+  assert.equal(person.activityPoints, undefined);
+  await Promise.all([ensureTimelineActivities(library), ensureTimelineActivities(library)]);
+  assert.equal(requests, 2);
+  assert.deepEqual(person.activityPoints, points);
 });

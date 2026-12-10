@@ -11,9 +11,7 @@ categories:
   - general
 primary: diplomat
 birthAccuracy: unknown
-death: -310
-deathAccuracy: approx
-deathNote: 卒年不详。《史记·张仪列传》记张仪死后公孙衍入相秦，《资治通鉴》系张仪卒于前310年；据此可知公孙衍至少活到前310年。时间轴以前310年作保守约位，并非入相、最后一次活动或卒年的确年。
+deathAccuracy: unknown
 title: 犀首，魏秦间纵横游说者
 tags:
   - 魏国
@@ -42,6 +40,7 @@ sources:
     kind: classic
 experiences:
   - id: gsyan-daliangzao
+    personalActivity: true
     label: 在秦任大良造
     year: -333
     yearAccuracy: exact
@@ -70,6 +69,7 @@ experiences:
         part: 張儀列傳
         kind: classic
   - id: gsyan-anzheng
+    personalActivity: true
     label: 曲沃之役退走岸门
     year: -314
     yearAccuracy: exact

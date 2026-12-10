@@ -28,7 +28,32 @@
       "lane": "qunxiong"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "gao-gan",
+      "target": "yuan-shao",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "高干为袁绍外甥，领并州牧（《三国志》卷1：「甥高幹領并州牧」）"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "cao-cao",
+      "target": "gao-gan",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "高干先降曹操，后据壶关反叛，曹操率军征讨（《三国志》卷1：「十一年春正月，公征幹」）"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "aliases": [
@@ -46,7 +71,15 @@
           "part": "魏书一·武帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "袁绍",
+            "personId": "yuan-shao"
+          }
+        ]
+      }
     },
     {
       "id": "jiang-jiang",
@@ -106,6 +139,16 @@
       "work": "资治通鉴",
       "part": "卷64·汉纪五十三",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "袁绍",
+      "personId": "yuan-shao"
+    },
+    {
+      "text": "曹操",
+      "personId": "cao-cao"
     }
   ]
 }

@@ -34,7 +34,32 @@
       "lane": "khitan"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "feng-dao",
+      "target": "han-yanhui",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "韩延徽与冯道同在幽州祗候院任事（《辽史》卷74：「同馮道祗候院」）"
+      ],
+      "topicIds": [
+        "wudai"
+      ]
+    },
+    {
+      "source": "yelv-abaoji",
+      "target": "han-yanhui",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "耶律阿保机召见韩延徽，命他参与军谋（《辽史》卷74：「太祖召與語，合上意，立命參軍事」）"
+      ],
+      "topicIds": [
+        "wudai"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "aliases": [
@@ -106,6 +131,12 @@
       "work": "辽史",
       "part": "卷2·太祖本纪下",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "冯道",
+      "personId": "feng-dao"
     }
   ]
 }

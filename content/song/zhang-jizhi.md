@@ -6,15 +6,27 @@ profile: full
 gender: male
 polity:
   - song
+categories:
+  - calligraphy
+primary: calligraphy
 birthAccuracy: unknown
-death: 1260
-deathAccuracy: approx
-deathNote: 此年为可见活动年（活动年），非卒年、非寿数。景定元年为王惟忠倡义，给还首领（raw/宋/宋史/卷445.md:124）。同段宝祐四年（1256）已闲居移书。本传无卒年。台账只系 1256，回行见 1260 仍在。
+deathAccuracy: unknown
 title: 以书名闻的张即之
 sources:
   - work: 宋史
     part: 文苑七
     kind: classic
+experiences:
+  - id: year-1260-record
+    label: 为王惟忠倡义
+    year: 1260
+    yearAccuracy: exact
+    personalActivity: true
+    note: 景定元年，张即之为王惟忠申诉，请求归还其首级。
+    sources:
+      - work: 宋史
+        part: 卷445
+        kind: classic
 ---
 
 张即之字温夫，是参知政事张孝伯之子，以父恩授承务郎。父、母丧后服除，他先后担任平江府粮料院监官、临安府楼店务监官、龙山税官、宁国府城下酒麴务官；其间还签书荆门军、江阴军判官厅公事，任乌程丞，并历任两浙转运司主管文字、检点赡军激赏酒库主管文字、监尚书六部门及淮南东路提举常平司主管文字。后来他历任军器监丞、司农寺丞、扬州通判并改任镇江、嘉兴，知嘉兴尚未赴任便因言官弹劾罢职，最终请求宫观、告老，授直秘阁致仕。

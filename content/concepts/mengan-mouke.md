@@ -30,6 +30,8 @@ evolution:
     note: 每谋克以三百户为上限，每七至十谋克可置一猛安，不再一律按十谋克编足。
 events:
   - mengan-mouke-zhi
+collections:
+  - jin-chu-kaiguo-nanzheng
 sources:
   - work: 金史
     part: 卷二·太祖纪

@@ -6,10 +6,12 @@ profile: full
 gender: male
 polity:
   - yuan
+categories:
+  - explorer
+  - diplomat
+primary: explorer
 birthAccuracy: unknown
-death: 1265
-deathAccuracy: approx
-deathNote: 卒年不详，取1265年为活动年（非寿数）。依据「至元二年，入備宿衞。九年，奉世祖命使海外八羅孛國」（raw/元/元史/卷131.md:129）
+deathAccuracy: unknown
 title: 畏兀儿使臣，屡使绝域
 sources:
   - work: 元史
@@ -43,6 +45,16 @@ experiences:
     sources:
       - work: 元史
         part: 亦黑迷失传
+        kind: classic
+  - id: year-1265-record
+    label: 入备宿卫
+    year: 1265
+    yearAccuracy: exact
+    personalActivity: true
+    note: 至元二年，亦黑迷失入充宿卫。出使八罗孛国是至元九年的事。
+    sources:
+      - work: 元史
+        part: 卷131
         kind: classic
 ---
 

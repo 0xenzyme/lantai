@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - wu-guo
+categories:
+  - qingshi
+primary: qingshi
 birthAccuracy: unknown
 death: -473
 deathAccuracy: exact
@@ -15,6 +18,38 @@ sources:
   - work: 史记
     part: 吴太伯世家
     kind: classic
+experiences:
+  - id: wuyue-zhanzheng
+    label: 吴越争霸
+    yearAccuracy: unknown
+    event: wuyue-zhanzheng
+    note: 越灭吴，夫差自缢，勾践北上会齐晋、号称霸王，东南格局倒转
+    sources: &a1
+      - work: 史记
+        part: 吴太伯世家
+        kind: classic
+    personalActivity: true
+  - id: fujiao-zhizhan
+    label: 夫椒之战
+    yearAccuracy: unknown
+    event: fujiao-zhizhan
+    note: 吴大败越师，勾践以五千人保栖会稽，行成入吴为臣
+    sources: *a1
+    personalActivity: true
+  - id: huangchi-zhihui
+    label: 黄池之会
+    yearAccuracy: unknown
+    event: huangchi-zhihui
+    note: 黄池之会，详见公共纪事。
+    sources: *a1
+    personalActivity: true
+  - id: yue-mie-wu
+    label: 越灭吴
+    yearAccuracy: unknown
+    event: yue-mie-wu
+    note: 越破吴都，夫差自缢，吴亡；勾践会诸侯于徐州、受周命为伯
+    sources: *a1
+    personalActivity: true
 ---
 
 伯嚭是楚大夫伯州犁之孙。楚廷诛郤宛、伯州犁后，他奔吴，吴国任他为大夫。阖闾三年，伯嚭与伍子胥同随吴军伐楚，攻取舒。《吴太伯世家》记此役“杀吴亡将二公子”，《伍子胥列传》则记“禽故吴反二将军”；两篇对战后处置的记载有异。吴军原欲继续进郢，孙武以“民劳，未可，且待之”劝阖闾暂停，阖闾遂率军归国。出身楚臣之家而投身吴国，使他后来既参与伐楚，也在吴廷掌权。

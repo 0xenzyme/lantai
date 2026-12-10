@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - song
+categories:
+  - military-theory
+primary: military-theory
 birthAccuracy: unknown
 birthPlaceId: suzhou
 death: 1011

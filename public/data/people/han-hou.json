@@ -63,6 +63,18 @@
       "topicIds": [
         "xizhou"
       ]
+    },
+    {
+      "source": "han-hou",
+      "target": "xian-fu",
+      "type": "contact",
+      "directed": false,
+      "notes": [
+        "韩侯出行宿于屠，显父备酒为他饯行（《诗经》韓奕：「顯父餞之，清酒百壺」）"
+      ],
+      "topicIds": [
+        "xizhou"
+      ]
     }
   ],
   "events": [],
@@ -86,6 +98,7 @@
     },
     {
       "id": "han-hou-laichao",
+      "personalActivity": true,
       "label": "宣王四年来朝",
       "year": -824,
       "yearAccuracy": "approx",
@@ -148,6 +161,10 @@
     {
       "text": "蹶父",
       "personId": "jue-fu"
+    },
+    {
+      "text": "显父",
+      "personId": "xian-fu"
     },
     {
       "text": "韩姞",

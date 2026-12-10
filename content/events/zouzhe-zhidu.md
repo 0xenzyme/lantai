@@ -20,6 +20,8 @@ people:
   - kang-xi
   - yong-zheng
 result: 督抚以密折陈报要事，与例行题本分用，朱批原折须缴还
+consequences:
+  - junjichu-sheli
 sources:
   - work: 清史稿
     part: 卷八·圣祖本纪

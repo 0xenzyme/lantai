@@ -21,6 +21,8 @@ people:
   - wu-zetian
   - li-xian
 result: 张柬之等逼武则天传位中宗，复国号唐，武周终止
+causes:
+  - wuzhou-jianli
 aliases:
   - 神龙革命
 sources:

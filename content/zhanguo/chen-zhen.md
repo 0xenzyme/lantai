@@ -10,9 +10,7 @@ polity:
 categories:
   - strategist
 birthAccuracy: unknown
-death: -313
-deathAccuracy: approx
-deathNote: 《資治通鑑》卷003赧王二年（前313）記楚王受張儀商於六百里之約時陳軫獨吊並進諫，是本人可定位活動年；本傳未記卒年。前313僅為活動下限，非死亡年或壽數。
+deathAccuracy: unknown
 title: 先事秦后事楚，识破张仪商于之计
 tags:
   - 秦国
@@ -69,6 +67,7 @@ experiences:
       - work: 資治通鑑
         part: 卷003
         kind: classic
+    personalActivity: true
   - id: chen-yiqu
     label: 劝秦王厚赂义渠君
     yearAccuracy: unknown

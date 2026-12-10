@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - ming
+categories:
+  - chancellor
+primary: chancellor
 birthAccuracy: unknown
 death: 1493
 deathAccuracy: approx

@@ -141,12 +141,50 @@
     },
     {
       "id": "zhangxianzhong-daxi",
+      "activityDate": {
+        "year": 1644,
+        "yearAccuracy": "exact",
+        "yearNote": "崇祯十六年献忠取成都，僭号大西王，建元大顺；顺治三年（1646）败死于西充凤凰山。通以据成都之1644年为其政权之始。",
+        "endYear": 1646,
+        "endYearAccuracy": "exact"
+      },
       "roles": [
         "person"
       ]
     }
   ],
   "collections": [],
+  "experiences": [
+    {
+      "id": "zhangxianzhong-daxi",
+      "label": "张献忠与大西政权",
+      "yearAccuracy": "unknown",
+      "event": "zhangxianzhong-daxi",
+      "note": "献忠据成都称制，三年而灭；蜀地残破，一时为甚",
+      "sources": [
+        {
+          "work": "明史",
+          "part": "流贼传",
+          "kind": "classic"
+        },
+        {
+          "work": "清史稿",
+          "part": "卷4·世祖本纪一",
+          "kind": "classic"
+        }
+      ],
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "成都",
+            "kind": "place",
+            "id": "chengdu"
+          }
+        ]
+      }
+    }
+  ],
   "sources": [
     {
       "work": "明史",

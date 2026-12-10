@@ -133,6 +133,14 @@
   "events": [
     {
       "id": "huanxuan-cuanwei",
+      "activityDate": {
+        "year": 403,
+        "yearAccuracy": "exact",
+        "yearNote": "《晋书·安帝纪》：元兴二年十一月壬午玄迁帝于永安宫，十二月壬辰玄篡位、以帝为平固王；《桓玄传》载登坛改元永始、国号楚（传中有「建國于楚」「大楚之祭」语）。十二月壬辰折算儒略历为 404-01-01，跨公历年界；year 按切片统一口径取中国纪年（元兴二年）403。桓楚不在 polity 词表，polity 用 [\"jin\"] 并在此说明。",
+        "endYear": 404,
+        "endYearAccuracy": "exact",
+        "endYearNote": "元兴三年（404）二月乙卯，刘裕帅刘毅、何无忌等举义兵于京口，斩桓修、桓弘；三月玄众溃西逃；五月壬午督护冯迁斩桓玄于貊盘洲，乘舆反正于江陵。桓楚自篡至败凡八旬。"
+      },
       "roles": [
         "person"
       ]
@@ -142,6 +150,36 @@
   "aliases": [
     "刘毅",
     "刘希乐"
+  ],
+  "experiences": [
+    {
+      "id": "huanxuan-cuanwei",
+      "label": "桓玄篡位",
+      "yearAccuracy": "unknown",
+      "event": "huanxuan-cuanwei",
+      "note": "桓楚旋灭（自篡至败八旬），安帝反正，朝权尽归刘裕，为晋宋易代之始",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "刘毅传",
+          "kind": "classic"
+        },
+        {
+          "work": "晋书",
+          "part": "安帝纪",
+          "kind": "classic"
+        }
+      ],
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘裕",
+            "personId": "liu-yu"
+          }
+        ]
+      }
+    }
   ],
   "sources": [
     {

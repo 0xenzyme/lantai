@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - ming
+categories:
+  - neo-confucian
+primary: neo-confucian
 birthAccuracy: unknown
-death: 1493
-deathAccuracy: approx
-deathNote: 本传记弘治六年进士及第（1493），后文只记年八十三卒而未系具体年份；1493只是目前可证的活动下限，不是实际卒年或寿数。
+deathAccuracy: unknown
 activePlaces:
   - nanjing
 title: 困知笃学的整庵先生
@@ -24,6 +25,17 @@ works:
     sources:
       - work: 明史
         part: 卷98·艺文三
+        kind: classic
+experiences:
+  - id: year-1493-record
+    label: 中进士
+    year: 1493
+    yearAccuracy: exact
+    personalActivity: true
+    note: 罗钦顺在弘治六年进士及第。
+    sources:
+      - work: 明史
+        part: 卷282·列传第一百七十·儒林一·罗钦顺
         kind: classic
 ---
 

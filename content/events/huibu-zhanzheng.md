@@ -18,6 +18,9 @@ placeIds:
 belligerents:
   - qing
   - huibu
+people:
+  - qian-long
+  - huo-ji-zhan
 result: 回部亦平
 causes:
   - zhungeer-zhanzheng

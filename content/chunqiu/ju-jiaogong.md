@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - ju-guo
+categories:
+  - vassal
+primary: vassal
 birthAccuracy: unknown
-death: -519
-deathAccuracy: approx
-deathNote: 《春秋左傳正義·昭公二十三年》记「齊人納郊公」；鲁昭公二十三年即前519年，为郊公可证活动下限，并非卒年。旧稿前528年为初次被逐之年，不能作最后活动年。
+deathAccuracy: unknown
 title: 莒君，初遭放逐，后由齐纳回莒
 sources:
   - work: 春秋左傳正義
@@ -37,6 +38,7 @@ experiences:
       - work: 春秋左傳正義
         part: 昭公二十三年
         kind: classic
+    personalActivity: true
 ---
 
 郊公是著丘公之子。关于他的早年和即位经过，左传没有详载；传文所见的处境，始于著丘公死后。鲁昭公十四年八月，著丘公去世，郊公“不戚”。国人不顺，转而想立著丘公之弟庚舆。郊公仍居君位，却已失去国人的支持，这成为他随后出奔的直接背景。

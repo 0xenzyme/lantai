@@ -6,10 +6,13 @@ profile: full
 gender: male
 polity:
   - huibu
+categories:
+  - warlord
+primary: warlord
 birthAccuracy: unknown
 death: 1759
-deathAccuracy: approx
-deathNote: 生年无考。清史稿卷529作乾隆二十四年（1759）将军兆惠追捕霍集占兄弟；奔亡之年为活动下限，非寿数。raw/清/清史稿/卷529.md:48
+deathAccuracy: exact
+deathNote: 《清史稿》卷529记乾隆二十四年，霍集占与博罗尼都在巴达克山被杀。
 title: 小和卓，回部叛酋
 sources:
   - work: 清史稿
@@ -49,6 +52,7 @@ experiences:
       - work: 清史稿
         part: 卷313·兆惠传
         kind: classic
+    personalActivity: true
   - id: huo-ji-zhan-badakeshan-1759
     label: 巴达克山被擒杀献首
     year: 1759
@@ -58,6 +62,7 @@ experiences:
       - work: 清史稿
         part: 卷529·属国四·巴达克山
         kind: classic
+    personalActivity: true
 ---
 
 霍集占是小和卓木，与博罗尼都为兄弟；兆惠传称两人分据叶尔羌、喀什噶尔，成为回部战事的首领。乾隆二十三年六月，雅尔哈善围攻库车，他率军驰援，入城守御后又逃回叶尔羌。雅尔哈善被罢后，兆惠督军攻阿克苏并逼近叶尔羌；霍集占三次出战失败，退守叶尔羌而不再出城。

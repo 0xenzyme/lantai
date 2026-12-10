@@ -6,6 +6,9 @@ profile: full
 gender: female
 polity:
   - nan
+categories:
+  - consort
+primary: consort
 birth: 405
 birthAccuracy: approx
 birthNote: 生年无史料直书，由卒年与享年虚岁上推。据「元嘉十七年，疾篤…崩于顯陽殿，時年三十六」raw/南朝/宋書/卷41.md:207

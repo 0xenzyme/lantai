@@ -46,6 +46,7 @@ experiences:
         part: 卷96·列女传·王凝之妻谢道韫
         kind: classic
   - id: kuaiji-huwai
+    personalActivity: true
     label: 会稽陷落，护下外孙
     year: 399
     yearAccuracy: exact

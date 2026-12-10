@@ -9,9 +9,7 @@ polity:
 categories:
   - general
 birthAccuracy: unknown
-death: -264
-deathAccuracy: approx
-deathNote: 《資治通鑑·卷005》赧王五十一年（前264）直記「田單為齊相」，是本人末見可定位活動年。原典不載卒年；前264年只作活動下限，非壽數、非死亡年。
+deathAccuracy: unknown
 activePlaces:
   - linzi
 title: 即墨守将，以火牛破燕复齐
@@ -78,6 +76,7 @@ experiences:
       - work: 資治通鑑
         part: 卷005
         kind: classic
+    personalActivity: true
 ---
 
 田单是齐国田氏疏族。齐湣王时，他任临淄市掾，不为人所知。燕使乐毅伐破齐国，湣王出奔莒城，燕师长驱，田单退走安平，让宗人尽断车轴末端、加装铁笼。不久燕军攻破安平，齐人争路逃亡，车轴相碰、车坏被虏，唯独田单宗人因铁笼得脱，东保即墨。此时燕军已尽降齐城，独有莒、即墨不下；即墨大夫出战败死，城中人相与推举田单，说“安平之战，田单宗人以铁笼得全，习兵”，立以为将军，以即墨抗燕。他的兵权出自守城军民的推举，而非齐廷旧职。

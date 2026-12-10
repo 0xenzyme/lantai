@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - jin
+categories:
+  - rebel
+primary: rebel
 birthAccuracy: unknown
 death: 310
 deathAccuracy: exact

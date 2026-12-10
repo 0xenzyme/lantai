@@ -6,10 +6,14 @@ profile: full
 gender: male
 polity:
   - qing
+categories:
+  - diplomat
+  - official
+primary: diplomat
 birthAccuracy: unknown
 death: 1900
 deathAccuracy: approx
-deathNote: 本传不载生卒年。清史稿卷442作「荫桓论斩戍所。二十七年，复故官」，二十七年指光绪二十七年（1901）；卒年 1900 为候选台账约略系年，本库引句无明文，非寿数。raw/清/清史稿/卷442.md:76
+deathNote: 《清史稿》卷442记戊戌后越二年，拳乱发，张荫桓在戍所被杀；光绪二十七年恢复原官已是身后事。
 title: 晚清外交官，庚子戍所殉
 sources:
   - work: 清史稿

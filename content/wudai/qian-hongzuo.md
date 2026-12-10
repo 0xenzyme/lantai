@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - shiguo
+categories:
+  - monarch
+primary: monarch
 birth: 928
 birthAccuracy: exact
 birthNote: 《十国春秋》卷080记宝正三年（928）七月，许氏生弘佐于功臣堂。

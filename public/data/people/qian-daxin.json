@@ -76,6 +76,30 @@
       "topicIds": [
         "qing"
       ]
+    },
+    {
+      "source": "chu-yinliang",
+      "target": "qian-daxin",
+      "type": "contact",
+      "directed": false,
+      "notes": [
+        "《清史稿》卷481：「與吳烺、褚寅亮同習梅氏算術」。钱大昕为中书时与吴烺、褚寅亮一同研习梅氏算术。"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "qian-daxin",
+      "target": "zhu-junsheng",
+      "type": "mentor",
+      "directed": true,
+      "notes": [
+        "《清史稿》卷481：「從錢大昕遊」。朱骏声跟随钱大昕问学。"
+      ],
+      "topicIds": [
+        "qing"
+      ]
     }
   ],
   "events": [],
@@ -124,7 +148,15 @@
           "part": "卷481·儒林传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "褚寅亮",
+            "personId": "chu-yinliang"
+          }
+        ]
+      }
     },
     {
       "id": "qian-daxin-jinshi-bianxiu",
@@ -188,6 +220,12 @@
       "work": "清史稿",
       "part": "卷481·儒林传·钱大昕",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "褚寅亮",
+      "personId": "chu-yinliang"
     }
   ]
 }

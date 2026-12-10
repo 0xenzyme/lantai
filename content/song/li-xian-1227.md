@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - xixia
+categories:
+  - monarch
+primary: monarch
 birthAccuracy: unknown
 death: 1227
 deathAccuracy: exact

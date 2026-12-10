@@ -11,6 +11,8 @@ yearAccuracy: exact
 yearNote: 左传昭公二十九年（前513）冬「晉趙鞅、荀寅帥師城汝濱，遂賦晉國一鼓鐵，以鑄刑鼎，著范宣子所為刑書焉」，仲尼曰「晉其亡乎！失其度矣」；维基百科（引左传）同系前513。
 polity:
   - jin-guo
+people:
+  - zhao-yang
 aliases:
   - 赵鞅荀寅铸刑鼎
   - 著范宣子刑书

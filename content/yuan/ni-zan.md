@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - yuan
+categories:
+  - painting
+primary: painting
 birth: 1301
 birthAccuracy: approx
 birthNote: 本传享年74，虚岁上推生年1301，非精确生年。依据「洪武七年卒，年七十四」（raw/明/明史/卷298.md:22）

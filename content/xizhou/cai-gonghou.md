@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - cai
+categories:
+  - vassal
+primary: vassal
 birthAccuracy: unknown
 death: -760
 deathAccuracy: approx

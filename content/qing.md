@@ -289,3 +289,11 @@
 | [luo-pin](qing/luo-pin.md) | 罗聘 | 罗聘 | full |
 | [gao-fenghan](qing/gao-fenghan.md) | 高凤翰 | 高凤翰 | full |
 | [chen-zhuan](qing/chen-zhuan.md) | 陈撰 | 陈撰 | full |
+| [huang-shen](qing/huang-shen.md) | 黄慎 | 黄慎 | full |
+| [li-fangying](qing/li-fangying.md) | 李方膺 | 李方膺 | full |
+| [gao-xiang-qing](qing/gao-xiang-qing.md) | 高翔 | 高翔 | full |
+| [wang-shishen](qing/wang-shishen.md) | 汪士慎 | 汪士慎 | full |
+| [shangguan-zhou](qing/shangguan-zhou.md) | 上官周 | 上官周 | brief |
+| [wang-hui-1717](qing/wang-hui-1717.md) | 王翚 | 王翚 | full |
+| [chen-lvhe](qing/chen-lvhe.md) | 陈履和 | 陈履和 | brief |
+| [tang-ying](qing/tang-ying.md) | 唐英 | 唐英 | full |

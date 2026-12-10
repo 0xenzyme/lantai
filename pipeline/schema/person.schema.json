@@ -53,7 +53,7 @@
         "properties": {
           "id": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" },
           "title": { "type": "string", "minLength": 1 },
-          "kind": { "enum": ["poetry", "prose", "calligraphy", "painting", "music", "book", "other"] },
+          "kind": { "enum": ["poetry", "prose", "calligraphy", "painting", "music", "drama", "book", "other"] },
           "year": { "type": "integer" },
           "yearAccuracy": { "enum": ["exact", "approx", "disputed", "unknown"] },
           "yearNote": { "type": "string", "minLength": 1 },
@@ -70,6 +70,7 @@
         "additionalProperties": false,
         "required": ["id", "label", "yearAccuracy", "note", "sources"],
         "properties": {
+          "personalActivity": { "const": true },
           "id": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" },
           "label": { "type": "string", "minLength": 1 },
           "year": { "type": "integer" },

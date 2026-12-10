@@ -1111,6 +1111,14 @@
     {
       "id": "li-shun-beiwei",
       "lane": "bei"
+    },
+    {
+      "id": "li-bao-dunhuang",
+      "lane": "bei"
+    },
+    {
+      "id": "cui-hong-xuanbo",
+      "lane": "bei"
     }
   ],
   "relationTypes": [
@@ -1147,6 +1155,13 @@
       "name": "敌对",
       "color": "#922b3a",
       "dash": "6 3",
+      "directed": false
+    },
+    {
+      "id": "contact",
+      "name": "交往",
+      "color": "#517c77",
+      "dash": null,
       "directed": false
     }
   ],
@@ -1209,7 +1224,7 @@
       "source": "xiao-daocheng",
       "target": "xiao-yan",
       "type": "kin",
-      "note": "同出兰陵萧氏，一建齐一建梁"
+      "note": "萧衍之父萧顺之是齐高帝萧道成的族弟；萧衍不是萧道成之子。（梁书卷一·武帝纪上）"
     },
     {
       "source": "xiao-yan",
@@ -4108,6 +4123,30 @@
       "target": "shen-qingzhi",
       "type": "peer",
       "note": "讨广陵隶沈庆之麾下"
+    },
+    {
+      "source": "wang-rong-yuanchang",
+      "target": "xiao-ziliang",
+      "type": "contact",
+      "note": "竟陵王萧子良赏识王融，两人相交；子良在东府募人时任融为军主（《南齐书》卷47：「子良特相友好，情分殊常」）"
+    },
+    {
+      "source": "xiao-daocheng",
+      "target": "xiao-ziliang",
+      "type": "kin",
+      "note": "萧子良是齐武帝萧赜次子、齐高帝萧道成之孙。（南齐书卷三·武帝纪、卷四十·竟陵文宣王子良传）"
+    },
+    {
+      "source": "li-bao-dunhuang",
+      "target": "li-chong",
+      "type": "kin",
+      "note": "李冲是北魏敦煌公李宝的幼子。（魏书卷三十九·李宝传、卷五十三·李冲传）"
+    },
+    {
+      "source": "cui-hong-xuanbo",
+      "target": "cui-hao",
+      "type": "kin",
+      "note": "崔浩是崔玄伯之子，承袭父爵。（魏书卷二十四·崔玄伯传）"
     }
   ],
   "events": [

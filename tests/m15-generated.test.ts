@@ -25,13 +25,13 @@ function read<T>(path: string): T {
 
 test('所有生成详情与 Collection 产物通过运行时 contract', () => {
   const personIds = readdirSync('public/data/people').filter((name) => name.endsWith('.json'));
-  assert.equal(personIds.length, 3630);
+  assert.equal(personIds.length, 3678);
   for (const name of personIds) {
     const id = name.slice(0, -'.json'.length);
     assert.deepEqual(validatePersonDetail(read<PersonDetail>(`public/data/people/${name}`), id), [], id);
   }
   const eventIds = readdirSync('public/data/events').filter((name) => name.endsWith('.json'));
-  assert.equal(eventIds.length, 762);
+  assert.equal(eventIds.length, 755);
   for (const name of eventIds) {
     const id = name.slice(0, -'.json'.length);
     assert.deepEqual(validateEventDetail(read<EventDetail>(`public/data/events/${name}`), id), [], id);

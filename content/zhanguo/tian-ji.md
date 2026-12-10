@@ -10,9 +10,7 @@ categories:
   - general
 primary: general
 birthAccuracy: unknown
-death: -333
-deathAccuracy: approx
-deathNote: 《資治通鑑》卷002于前341年马陵、田忌奔楚后，系前333年齐王召复，为末见活动；《史記·田敬仲完世家》则将召复置于救韩、马陵之前。前333仅作《通鑑》活动上限，非实际卒年或寿数。
+deathAccuracy: unknown
 activePlaces:
   - maling
   - linzi
@@ -72,7 +70,7 @@ experiences:
         kind: classic
   - id: tianji-exile
     label: 受谗奔楚，后召复
-    yearAccuracy: unknown
+    yearAccuracy: approx
     note: 《田敬仲完世家》记田忌出奔，后召复，未记出奔去向；《通鉴》将马陵、奔楚系于前341年，召复系于前333年。《田敬仲完世家》则先记召复，后记马陵。
     sources:
       - work: 史記
@@ -81,6 +79,9 @@ experiences:
       - work: 資治通鑑
         part: 卷002
         kind: classic
+    year: -333
+    yearNote: 据所引史籍的纪事先后系年。
+    personalActivity: true
 ---
 
 田忌是齐国将领，齐威王时为大将。孙膑在魏受刑后逃至齐国，田忌以客礼相待。田忌常与齐国诸公子赛马，与齐威王及诸公子下注千金；孙膑看出双方马足不相上下，而马分上、中、下三等，便教田忌以下等马对对方上等马、以上等马对中等马、以中等马对下等马。三场赛完，田忌一负两胜，卒得王千金。田忌于是把孙膑推荐给齐威王，威王向他问兵法，以孙膑为师。

@@ -6,6 +6,10 @@ profile: full
 gender: male
 polity:
   - song
+categories:
+  - diplomat
+  - historian
+primary: diplomat
 birthAccuracy: unknown
 death: 1014
 deathAccuracy: exact

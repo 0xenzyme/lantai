@@ -46,6 +46,20 @@ works:
       - work: 晋书
         part: 卷36·张华传
         kind: classic
+experiences:
+  - id: jin-mie-wu-zhizhan
+    label: 晋灭吴之战
+    yearAccuracy: unknown
+    event: jin-mie-wu-zhizhan
+    note: 六路并进，王濬水军先入石头受降，孙皓出降，吴亡；三国鼎立终结，汉末以来近百年的分裂重归统一
+    sources:
+      - work: 晋书
+        part: 卷036·张华传
+        kind: classic
+      - work: 晋书
+        part: 卷004·惠帝纪·永康元年
+        kind: classic
+    personalActivity: true
 ---
 
 张华字茂先，范阳方城人，父张平曾任魏渔阳郡守。幼年失父，家贫牧羊；卢钦见而器重他，刘放也赏其才，以女妻之。张华学业博洽、文辞温丽，图纬方技无不详览，未成名时作《鹪鹩赋》寄意。阮籍读赋后称他有王佐之才，自此声名始著。张华后来著《博物志》十篇，文章亦流传于世。鲜于嗣荐他为太常博士，卢钦又向文帝推荐；张华先任河南尹丞而未赴，继任佐著作郎、长史、兼中书郎，奏议多获施行。晋受禅后，他任黄门侍郎，封关内侯。

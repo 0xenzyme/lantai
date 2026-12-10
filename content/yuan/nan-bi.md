@@ -6,10 +6,11 @@ profile: full
 gender: female
 polity:
   - yuan
+categories:
+  - consort
+primary: consort
 birthAccuracy: unknown
-death: 1283
-deathAccuracy: approx
-deathNote: 卒年不详，取1283年为活动年（非寿数）。依据「至元二十年，纳为皇后，继守正宫」（raw/元/元史/卷114.md:43）
+deathAccuracy: unknown
 title: 世祖继后，预闻朝政
 sources:
   - work: 元史
@@ -26,6 +27,7 @@ experiences:
         part: 卷114·后妃一
         kind: classic
     yearNote: 取本纪、列传纪年推得公历岁次，非精确月日。
+    personalActivity: true
   - id: nan-bi-zheng
     label: 预闻朝政
     yearAccuracy: unknown

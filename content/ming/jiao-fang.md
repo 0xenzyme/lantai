@@ -11,9 +11,7 @@ categories:
   - official
 primary: chancellor
 birthAccuracy: unknown
-death: 1510
-deathAccuracy: approx
-deathNote: 《明史》卷306本传不载卒年。卷109宰辅年表记正德五年五月致仕，证明焦芳至1510年仍在世；本候选保留1510为最后可考活动下限，death为approx轴锚而非确切卒年或寿数。
+deathAccuracy: unknown
 title: 刘瑾乱政的阁臣之首
 tags:
   - 明
@@ -87,6 +85,7 @@ experiences:
       - work: 明史
         part: 卷109·宰辅年表一
         kind: classic
+    personalActivity: true
 ---
 
 焦芳，泌阳人，天顺八年（1464）进士。大学士李贤以同乡引他为庶吉士，授编修、进侍讲。考满当迁学士，有人讥万安：「不学如芳，亦学士乎？」芳疑为彭华间己，扬言要在长安道刺华；彭华惧而告万安，芳遂进侍讲学士。翰林重文采，独芳粗陋无学、阴狠好议讪。尹旻罢后，芳与尹龙相比，谪桂阳州同知；知出彭华、万安之意，恨之次骨。

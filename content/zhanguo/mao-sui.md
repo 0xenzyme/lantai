@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - zhao
+categories:
+  - diplomat
+primary: diplomat
 birthAccuracy: unknown
-death: -258
-deathAccuracy: approx
-deathNote: 《資治通鑑》卷005赧王五十七年（前258）記毛遂自薦隨平原君赴楚，為本人可定位活動年；《史記·平原君虞卿列傳》記其在楚促成合從。前258非卒年或壽數。
+deathAccuracy: unknown
 title: 平原君门客，自荐赴楚促合从
 sources:
   - work: 史記
@@ -31,6 +32,7 @@ experiences:
       - work: 資治通鑑
         part: 卷005
         kind: classic
+    personalActivity: true
   - id: maosui-dingzong
     label: 按剑劫楚王歃血定从
     year: -258
@@ -43,6 +45,7 @@ experiences:
       - work: 資治通鑑
         part: 卷005
         kind: classic
+    personalActivity: true
   - id: maosui-shangke
     label: 归赵列为上客
     year: -258
@@ -55,6 +58,7 @@ experiences:
       - work: 資治通鑑
         part: 卷005
         kind: classic
+    personalActivity: true
 ---
 
 前258年，秦兵急围邯郸，赵王使平原君赵胜求救于楚。平原君合从之约，要从食客门下选出二十人偕行，「士不外索」，而得十九人，余无可取。门下毛遂上前自赞，愿以己备员而行。平原君问他处门下几年，答曰「三年于此矣」，遂以锥处囊中、其末立见相比，说他左右未有所称诵，劝他留下。毛遂对曰：「臣乃今日请处囊中耳。使遂蚤得处囊中，乃颖脱而出，非特其末见而已。」平原君竟与毛遂偕，十九人相与目笑之而未废也。

@@ -18,6 +18,22 @@
           "id": { "type": "string", "minLength": 1 },
           "name": { "type": "string", "minLength": 1 },
           "display": { "type": "string", "minLength": 1 },
+          "activityYears": { "type": "array", "minItems": 1, "items": { "type": "integer", "not": { "const": 0 } } },
+          "activityPoints": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["id", "label", "year", "yearAccuracy"],
+              "properties": {
+                "id": { "type": "string", "minLength": 1 },
+                "label": { "type": "string", "minLength": 1 },
+                "year": { "type": "integer", "not": { "const": 0 } },
+                "yearAccuracy": { "enum": ["exact", "approx", "disputed"] }
+              }
+            }
+          },
           "aliases": { "type": "array", "items": { "type": "string", "minLength": 1 } },
           "tags": { "type": "array", "items": { "type": "string", "minLength": 1 } },
           "gender": { "enum": ["female", "male", "unknown"] },

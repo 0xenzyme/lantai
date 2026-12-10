@@ -10,9 +10,7 @@ categories:
   - neo-confucian
 primary: neo-confucian
 birthAccuracy: unknown
-death: 1214
-deathAccuracy: approx
-deathNote: 此年为可见活动年（任官年），非卒年、非寿数。嘉定七年廷对擢第三；是岁五月赐礼部进士袁甫以下五百四人及第（《续资治通鉴》卷一百六十）。本传「其亡也，天子闵之」，不载卒年。
+deathAccuracy: unknown
 title: 朱熹弟子，廷对第三
 tags:
   - 宋
@@ -50,6 +48,7 @@ experiences:
       - work: 续资治通鉴
         part: 卷一百六十·嘉定七年
         kind: classic
+    personalActivity: true
   - id: heyi-guozi-lu
     label: 秩满不肯通书庙堂，逾年始除国子录
     yearAccuracy: unknown

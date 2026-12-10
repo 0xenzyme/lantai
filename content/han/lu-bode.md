@@ -11,9 +11,7 @@ categories:
 primary: general
 birthAccuracy: unknown
 birthNote: 生年不详，两书本传均不载寿数；最早见于纪年者为元狩四年（前119）以右北平太守从骠骑将军击匈奴。
-death: -97
-deathAccuracy: approx
-deathNote: 最后见于记载为天汉四年（前97）强弩都尉路博德将步兵万余人与贰师会，出朔方（《汉书·武帝纪》《匈奴传》）；本传但云「为强弩都尉，屯居延，卒」，卒年无载。以该年为活动下限，非寿数。
+deathAccuracy: unknown
 activePlaces:
   - mobei
   - guangzhou
@@ -165,6 +163,7 @@ experiences:
       - work: 汉书
         part: 卷094上·匈奴传
         kind: classic
+    personalActivity: true
 ---
 
 路博德是西河平州人，《史记》本传只称平州人。武帝时他以右北平太守从骠骑将军霍去病击匈奴。元狩四年（前119）漠北之战，霍去病出代、右北平千余里，路博德属骠骑将军，不失期，从至梼余山，斩首捕虏二千七百级（《汉书》本传作二千八百级），同年六月丁卯以千六百户封侯。侯号两书相异：《史记》作符离侯，《汉书》作邳离侯。

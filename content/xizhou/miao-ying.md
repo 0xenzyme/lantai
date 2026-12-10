@@ -28,6 +28,7 @@ sources:
     kind: classic
 experiences:
   - id: wei-feng-wang-qi
+    personalActivity: true
     label: 成为丰王之妻
     year: -777
     yearAccuracy: approx

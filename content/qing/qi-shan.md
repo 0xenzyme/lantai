@@ -6,6 +6,10 @@ profile: full
 gender: male
 polity:
   - qing
+categories:
+  - diplomat
+  - official
+primary: diplomat
 birthAccuracy: unknown
 death: 1854
 deathAccuracy: exact

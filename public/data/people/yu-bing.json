@@ -79,10 +79,24 @@
       "topicIds": [
         "liangjin"
       ]
+    },
+    {
+      "source": "yu-bing",
+      "target": "yu-liang",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "庾冰是庾亮之弟。（晋书卷七十三·庾亮传附庾冰）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
     }
   ],
   "events": [],
-  "collections": [],
+  "collections": [
+    "yingchuan-yushi"
+  ],
   "aliases": [
     "庾冰"
   ],
@@ -103,7 +117,17 @@
       "kind": "classic"
     }
   ],
+  "familyLinks": [
+    {
+      "collectionId": "yingchuan-yushi",
+      "kind": "member"
+    }
+  ],
   "bioLinks": [
+    {
+      "text": "庾亮",
+      "personId": "yu-liang"
+    },
     {
       "text": "庾翼",
       "personId": "yu-yi"

@@ -138,6 +138,30 @@
       "topicIds": [
         "yuan"
       ]
+    },
+    {
+      "source": "a-na-shi-shi-li",
+      "target": "ying-zong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "阿纳失失里为元仁宗皇后、元英宗生母。（《元史》卷114）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
+    },
+    {
+      "source": "ying-zong",
+      "target": "a-san",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "英宗将阿散从中书左丞相改任岭北行省平章政事，次以拜住为中书左丞相。（《元史》卷27）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
     }
   ],
   "events": [
@@ -240,6 +264,10 @@
     {
       "text": "拜住",
       "personId": "bai-zhu"
+    },
+    {
+      "text": "阿散",
+      "personId": "a-san"
     },
     {
       "text": "铁木迭儿",

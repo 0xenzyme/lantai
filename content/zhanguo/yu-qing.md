@@ -6,10 +6,12 @@ profile: full
 gender: male
 polity:
   - zhao
+categories:
+  - qingshi
+  - diplomat
+primary: qingshi
 birthAccuracy: unknown
-death: -259
-deathAccuracy: approx
-deathNote: 《资治通鉴》卷五周赧王五十六年（前259）载虞卿议割地求和、弃相印携魏齐出赵；前259是本人活动年，不是卒年。
+deathAccuracy: unknown
 activePlaces:
   - kaifeng
 title: 赵上卿，反对割地事秦
@@ -56,6 +58,7 @@ experiences:
         part: 卷005
         kind: classic
     year: -259
+    personalActivity: true
   - id: yuqing-exile
     label: 弃相印救魏齐
     yearAccuracy: exact
@@ -65,6 +68,7 @@ experiences:
         part: 卷005
         kind: classic
     year: -259
+    personalActivity: true
 ---
 
 虞卿是战国后期的游说之士，生年与籍贯均不见于记载。《史记》记他脚穿草鞋、肩扛雨伞去见赵孝成王，一见便获赐黄金百镒、白璧一双，再见即拜为赵上卿，因此被称为虞卿。他没有家族与仕历可以依凭，地位完全来自对赵王的直接进言。

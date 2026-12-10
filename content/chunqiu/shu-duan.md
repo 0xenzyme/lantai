@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - zheng
+categories:
+  - royal-kin
+primary: royal-kin
 birthAccuracy: unknown
-death: -722
-deathAccuracy: approx
-deathNote: 卒年不详。《春秋左傳正義·隱公元年》记五月辛丑共叔段出奔共，《十二诸侯年表》系前722年，取此为本人活动约位，非寿数。隐公十一年庄公所言弟在四方，只追述双方失和，未记共叔段卒年。
+deathAccuracy: unknown
 title: 郑庄公之弟，京败后出奔共
 aliases:
   - 京城大叔
@@ -52,6 +53,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
 ---
 
 段是郑武公与武姜的儿子，也是郑庄公的弟弟。武姜偏爱段，曾替他求立为太子；武公未从。庄公继位后，武姜又为段请得京邑，段居于京，称京城大叔。《史记》将封京记在庄公元年，对应前743年。祭仲看到京邑超过诸侯封邑的城制上限，劝庄公早作安排；庄公因武姜作主而未立即干预。

@@ -179,23 +179,77 @@
       "topicIds": [
         "qing"
       ]
+    },
+    {
+      "source": "li-hongzhang",
+      "target": "liu-bu-chan",
+      "type": "contact",
+      "directed": false,
+      "notes": [
+        "《清史稿》卷460：「以丁寶楨、李鴻章論薦，擢游擊」。刘步蟾受李鸿章、丁宝桢荐举，参与北洋操防。"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "li-hongzhang",
+      "target": "zhou-fu",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "《清史稿》卷449：「初侍李鴻章司文牘，累保道員」。周馥早年为李鸿章掌文牍，屡获保举。"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "li-hongzhang",
+      "target": "yu-yue",
+      "type": "contact",
+      "directed": false,
+      "notes": [
+        "《清史稿》卷482：「同時如大學士曾國籓、李鴻章，尚書彭玉麟、徐樹銘、潘祖廕，咸傾心納交」。李鸿章与俞樾相交。"
+      ],
+      "topicIds": [
+        "qing"
+      ]
     }
   ],
   "events": [
     {
       "id": "beiyang-shuishi",
+      "activityDate": {
+        "year": 1888,
+        "yearAccuracy": "exact",
+        "yearNote": "光绪十四年，北洋海军成军，以丁汝昌为提督，有舰二十五艘，泊旅顺、威海、大沽。《清德宗实录》与《北洋海军章程》系之。",
+        "endYear": 1895,
+        "endYearAccuracy": "exact",
+        "endYearNote": "甲午之败，海军尽丧，故以1895为军亡之岁。"
+      },
       "roles": [
         "person"
       ]
     },
     {
       "id": "jiangnan-zhizaoju",
+      "activityDate": {
+        "year": 1865,
+        "yearAccuracy": "exact",
+        "yearNote": "同治四年五月，两江总督曾国藩、江苏巡抚李鸿章建于上海虹口，旋移于城南；为中国官办军械之始。见《清穆宗实录》及李鸿章奏疏。"
+      },
       "roles": [
         "person"
       ]
     },
     {
       "id": "maguan-heyue",
+      "activityDate": {
+        "year": 1895,
+        "yearAccuracy": "exact",
+        "yearNote": "光绪二十一年马关会议，和约成。"
+      },
       "roles": [
         "person"
       ]
@@ -208,6 +262,11 @@
     },
     {
       "id": "xinchou-heyue",
+      "activityDate": {
+        "year": 1901,
+        "yearAccuracy": "exact",
+        "yearNote": "光绪二十七年，与十一国公使议订和约十二款成。"
+      },
       "roles": [
         "person"
       ]
@@ -215,6 +274,77 @@
   ],
   "collections": [
     "wanqing-yangwu"
+  ],
+  "experiences": [
+    {
+      "id": "jiangnan-zhizaoju",
+      "label": "江南制造总局",
+      "yearAccuracy": "unknown",
+      "event": "jiangnan-zhizaoju",
+      "note": "枪炮、轮船之局立于上海，洋务之业自此重实",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "李鸿章传",
+          "kind": "classic"
+        }
+      ],
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "上海",
+            "kind": "place",
+            "id": "shanghai"
+          }
+        ]
+      }
+    },
+    {
+      "id": "beiyang-shuishi",
+      "label": "北洋水师成军",
+      "yearAccuracy": "unknown",
+      "event": "beiyang-shuishi",
+      "note": "南洋、北洋、福建三水师并立，北洋为最盛；甲午一战而覆",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "李鸿章传",
+          "kind": "classic"
+        }
+      ],
+      "personalActivity": true
+    },
+    {
+      "id": "maguan-heyue",
+      "label": "马关条约",
+      "yearAccuracy": "unknown",
+      "event": "maguan-heyue",
+      "note": "马关和约成",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "李鸿章传",
+          "kind": "classic"
+        }
+      ],
+      "personalActivity": true
+    },
+    {
+      "id": "xinchou-heyue",
+      "label": "十二款和约",
+      "yearAccuracy": "unknown",
+      "event": "xinchou-heyue",
+      "note": "和约十二款成",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "李鸿章传",
+          "kind": "classic"
+        }
+      ],
+      "personalActivity": true
+    }
   ],
   "sources": [
     {

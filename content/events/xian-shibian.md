@@ -14,6 +14,8 @@ placeNow: 今陕西西安
 polity:
   - minguo
 result: 事变和平解决，第二次国共合作形成
+consequences:
+  - kangri-zhanzheng
 aliases:
   - 双十二事变
   - 西安兵谏

@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - lu
+categories:
+  - astronomy
+primary: astronomy
 birthAccuracy: unknown
-death: -518
-deathAccuracy: approx
-deathNote: 卒年不详。《左传》鲁昭公二十四年（前518）载梓慎就日食作占，以此年为活动下限，非寿数。
+deathAccuracy: unknown
 title: 鲁大夫，曾为鲁君望气
 sources:
   - work: 春秋左傳正義
@@ -58,6 +59,7 @@ experiences:
       - work: 春秋左傳正義
         part: 昭公二十有四年
         kind: classic
+    personalActivity: true
 ---
 
 梓慎是鲁国大夫，《左传》多记他的观察与占候。前545年春，鲁国没有结冰，梓慎据此讨论岁星失次，推测宋、郑可能发生饥荒。他把春日气候与岁星所在并列为征兆，并说岁星本当在星纪却已进入玄枵；他又称“龙”是宋、郑的星宿，因而把失常天象解释为两国民众将耗、将饥。传文次年记郑、宋皆饥，郑国给民众粟米，宋平公也出粮赈贷；占候与其后的灾情因此相连，但传文没有说天象造成饥荒。

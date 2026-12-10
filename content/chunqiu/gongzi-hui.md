@@ -6,10 +6,12 @@ profile: full
 gender: male
 polity:
   - lu
+categories:
+  - royal-kin
+  - qingshi
+primary: royal-kin
 birthAccuracy: unknown
-death: -709
-deathAccuracy: approx
-deathNote: 《春秋左傳正義》卷05桓公三年（前709）记公子翚赴齐迎女；前709年仅作本人活动下限，非寿数，不是卒年。
+deathAccuracy: unknown
 title: 鲁羽父，参与隐桓易位
 sources:
   - work: 春秋左傳正義
@@ -49,6 +51,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷05
         kind: classic
+    personalActivity: true
 ---
 
 公子翚又称羽父，是鲁国大夫。隐公四年诸侯再伐郑时，羽父请率军会战，隐公不许；羽父坚持请求后仍自行出师，所以经文书作“翚帅师”，左传说明这是对他专命行事的批评。原典没有交代他在这次伐郑中的具体战果，但这段记录显示，他已有率军出动的影响力，同时也敢于越过君命。

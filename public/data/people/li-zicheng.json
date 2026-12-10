@@ -185,6 +185,11 @@
   "events": [
     {
       "id": "jiashen-zhibian",
+      "activityDate": {
+        "year": 1644,
+        "yearAccuracy": "exact",
+        "yearNote": "崇祯十七年三月丁未。"
+      },
       "roles": [
         "commander"
       ]
@@ -197,12 +202,67 @@
     },
     {
       "id": "shanhaiguan-zhizhan",
+      "activityDate": {
+        "year": 1644,
+        "yearAccuracy": "exact",
+        "yearNote": "顺治元年四月己卯。"
+      },
       "roles": [
         "commander"
       ]
     }
   ],
   "collections": [],
+  "experiences": [
+    {
+      "id": "jiashen-zhibian",
+      "label": "甲申之变",
+      "yearAccuracy": "unknown",
+      "event": "jiashen-zhibian",
+      "note": "崇祯死于万岁山，北京的明朝朝廷结束",
+      "sources": [
+        {
+          "work": "明史",
+          "part": "流贼传",
+          "kind": "classic"
+        }
+      ],
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "北京",
+            "kind": "place",
+            "id": "beijing"
+          }
+        ]
+      }
+    },
+    {
+      "id": "shanhaiguan-zhizhan",
+      "label": "山海关之战",
+      "yearAccuracy": "unknown",
+      "event": "shanhaiguan-zhizhan",
+      "note": "大顺军溃，李自成弃北京西走",
+      "sources": [
+        {
+          "work": "明史",
+          "part": "流贼传",
+          "kind": "classic"
+        }
+      ],
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "北京",
+            "kind": "place",
+            "id": "beijing"
+          }
+        ]
+      }
+    }
+  ],
   "sources": [
     {
       "work": "明史",

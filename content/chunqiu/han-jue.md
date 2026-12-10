@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - jin-guo
+categories:
+  - qingshi
+primary: qingshi
 birthAccuracy: unknown
-death: -566
-deathAccuracy: approx
-deathNote: 生卒不详；以《左传》襄公七年告老为末见活动年（前566），非寿数。
+deathAccuracy: unknown
 title: 晋卿，韩献子
 sources:
   - work: 史记
@@ -48,6 +49,7 @@ experiences:
       - work: 春秋左傳正義
         part: 襄公七年
         kind: classic
+    personalActivity: true
 ---
 
 韩厥出自晋国韩氏。《史记·韩世家》追叙，韩氏先世与周同姓，姓姬；其后裔事晋，受封于韩原，称韩武子。韩武子后三世，传中始见韩厥，并记他从封姓为韩氏。《韩世家》对韩厥的直接传事由晋景公三年赵氏危机写起，未载其生年。

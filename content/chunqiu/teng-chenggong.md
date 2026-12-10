@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - teng-guo
+categories:
+  - vassal
+primary: vassal
 birthAccuracy: unknown
 death: -539
 deathAccuracy: exact

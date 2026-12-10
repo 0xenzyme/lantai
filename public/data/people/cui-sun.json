@@ -77,10 +77,24 @@
       "topicIds": [
         "tang"
       ]
+    },
+    {
+      "source": "cui-sun",
+      "target": "cui-xinggong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "崔损的高祖是崔行功。（旧唐书卷一百三十六·崔损传）"
+      ],
+      "topicIds": [
+        "tang"
+      ]
     }
   ],
   "events": [],
-  "collections": [],
+  "collections": [
+    "boling-cuishi"
+  ],
   "aliases": [
     "崔损"
   ],
@@ -284,6 +298,12 @@
       "work": "资治通鉴",
       "part": "卷236·唐纪五十二",
       "kind": "classic"
+    }
+  ],
+  "familyLinks": [
+    {
+      "collectionId": "boling-cuishi",
+      "kind": "member"
     }
   ],
   "bioLinks": [

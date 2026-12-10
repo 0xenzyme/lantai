@@ -72,10 +72,10 @@ experiences:
       - work: 隋书
         part: 卷3·帝纪第三 炀帝纪上
         kind: classic
-  - id: sandian-zheng-gaoliuli
+  - id: sui-zheng-gaogouli
     label: 三征高句丽
     yearAccuracy: unknown
-    event: sandian-zheng-gaoliuli
+    event: sui-zheng-gaogouli
     note: 大业八年正月大军集涿郡，总一百一十三万三千八百，号二百万；麦铁杖战死，七月宇文述等败绩萨水，九军并陷。九年再征，杨玄感反于黎阳，班师讨平之。十年三征，高丽遣使请降，囚送斛斯政。
     sources:
       - work: 隋书

@@ -6,6 +6,9 @@ profile: full
 gender: female
 polity:
   - song
+categories:
+  - consort
+primary: consort
 birth: 1080
 birthAccuracy: approx
 birthNote: 生年無明載；台账作約 1080，據卒年上推，非本傳明記（raw/宋/宋史/卷243.md:104）。

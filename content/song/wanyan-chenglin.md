@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - jin-chao
+categories:
+  - monarch
+primary: monarch
 birthAccuracy: unknown
 death: 1234
 deathAccuracy: exact

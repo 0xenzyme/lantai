@@ -167,6 +167,16 @@
       "topicIds": [
         "donghan"
       ]
+    },
+    {
+      "source": "wang-ling",
+      "target": "wang-yun",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "汉司徒王允是王凌的叔父。王允被杀后，王凌与兄长越城逃归。（三国志卷二十八·王凌传）"
+      ],
+      "topicIds": []
     }
   ],
   "events": [
@@ -177,7 +187,9 @@
       ]
     }
   ],
-  "collections": [],
+  "collections": [
+    "taiyuan-wangshi"
+  ],
   "aliases": [
     "王允",
     "王子师"
@@ -369,6 +381,12 @@
       "work": "资治通鉴",
       "part": "卷60",
       "kind": "classic"
+    }
+  ],
+  "familyLinks": [
+    {
+      "collectionId": "taiyuan-wangshi",
+      "kind": "member"
     }
   ],
   "bioLinks": [

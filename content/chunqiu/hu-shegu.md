@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - jin-guo
+categories:
+  - qingshi
+primary: qingshi
 birthAccuracy: unknown
-death: -614
-deathAccuracy: approx
-deathNote: 《左传》文公十三年仍记贾季在狄，且讨论召回；依《十二诸侯年表》对应前614年，作活动上限，非卒年。
+deathAccuracy: unknown
 title: 晋卿，贾季
 sources:
   - work: 春秋左傳正義
@@ -53,6 +54,19 @@ experiences:
         kind: classic
       - work: 史記三家註
         part: 十二諸侯年表
+        kind: classic
+  - id: bce-614-record
+    label: 流亡狄国
+    year: -614
+    yearAccuracy: exact
+    personalActivity: true
+    note: 鲁文公十三年，晋人商议召回贾季；此时他还居于狄。
+    sources:
+      - work: 春秋左傳正義
+        part: 文公六年
+        kind: classic
+      - work: 春秋左傳正義
+        part: 文公七年
         kind: classic
 ---
 

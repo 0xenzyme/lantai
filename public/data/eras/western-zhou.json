@@ -6,18 +6,17 @@
   "contractVersion": 1,
   "summary": "从武王克商到幽王死于犬戎，西周约当公元前 1046—前 771 年；分封、宗法与礼乐构成此后八百年政治秩序的底版。",
   "group": "pre-qin",
-  "personCount": 146,
+  "personCount": 148,
   "eventCount": 15,
   "proseLinks": {
     "body": [
       {
-        "text": "共和行政",
-        "kind": "event",
-        "id": "gonghe-xingzheng"
+        "text": "周公旦",
+        "personId": "zhou-gong-dan"
       }
     ]
   },
-  "body": "本页按现有收录组织西周阅读。人物来自西周专题的编辑选取，以共和行政前后的王室与列国人物为主；事件按朝代区间与显式推荐确定，幽王覆亡为止，平王东迁以后归入春秋。",
+  "body": "西周开头可以从一对兄弟读起：武王伐商、分封宗亲，周公旦留下辅政，又奉成王命平定东方、营建成周。共和纪年以降，厉王出奔、宣王继位、幽王覆亡串起西周晚期；平王东迁以后进入春秋。",
   "capitals": [
     {
       "name": "镐京",
@@ -32,7 +31,613 @@
   "topics": [
     "xizhou"
   ],
+  "otherPeople": [
+    {
+      "id": "ji-pifang",
+      "display": "周孝王"
+    },
+    {
+      "id": "ji-xie",
+      "display": "周夷王"
+    },
+    {
+      "id": "ji-yijiu",
+      "display": "周平王"
+    },
+    {
+      "id": "zhou-dinggong",
+      "display": "周定公"
+    },
+    {
+      "id": "rui-liangfu",
+      "display": "芮良夫"
+    },
+    {
+      "id": "zhong-shanfu",
+      "display": "仲山甫"
+    },
+    {
+      "id": "yin-jifu",
+      "display": "尹吉甫"
+    },
+    {
+      "id": "guo-shifu",
+      "display": "虢石父"
+    },
+    {
+      "id": "bo-yangfu",
+      "display": "伯阳父"
+    },
+    {
+      "id": "bao-si",
+      "display": "褒姒"
+    },
+    {
+      "id": "shen-hou",
+      "display": "申侯"
+    },
+    {
+      "id": "ji-you",
+      "display": "郑桓公"
+    },
+    {
+      "id": "bao-gong",
+      "display": "暴公"
+    },
+    {
+      "id": "bao-xu",
+      "display": "褒姁"
+    },
+    {
+      "id": "bo-shi",
+      "display": "伯士"
+    },
+    {
+      "id": "bo-yu",
+      "display": "伯御"
+    },
+    {
+      "id": "cai-lihou",
+      "display": "蔡厉侯"
+    },
+    {
+      "id": "cai-wuhou",
+      "display": "蔡武侯"
+    },
+    {
+      "id": "cai-xihou",
+      "display": "蔡釐侯"
+    },
+    {
+      "id": "cai-yihou",
+      "display": "蔡夷侯"
+    },
+    {
+      "id": "cao-daibo",
+      "display": "曹戴伯"
+    },
+    {
+      "id": "cao-huibo",
+      "display": "曹惠伯"
+    },
+    {
+      "id": "cao-yibo",
+      "display": "曹夷伯"
+    },
+    {
+      "id": "cao-youbo",
+      "display": "曹幽伯"
+    },
+    {
+      "id": "chen-pinggong",
+      "display": "陈平公"
+    },
+    {
+      "id": "chen-shengong",
+      "display": "陈慎公"
+    },
+    {
+      "id": "chen-wugong",
+      "display": "陈武公"
+    },
+    {
+      "id": "chen-xigong",
+      "display": "陈釐公"
+    },
+    {
+      "id": "chen-yigong",
+      "display": "陈夷公"
+    },
+    {
+      "id": "chen-yougong",
+      "display": "陈幽公"
+    },
+    {
+      "id": "cheng-bo-xiufu",
+      "display": "程伯休父"
+    },
+    {
+      "id": "du-bo",
+      "display": "杜伯"
+    },
+    {
+      "id": "fan-bo",
+      "display": "凡伯"
+    },
+    {
+      "id": "fan-situ",
+      "display": "番司徒"
+    },
+    {
+      "id": "fang-shu",
+      "display": "方叔"
+    },
+    {
+      "id": "feng-wang",
+      "display": "丰王"
+    },
+    {
+      "id": "gong-bo-he",
+      "display": "共伯和"
+    },
+    {
+      "id": "guo-changfu",
+      "display": "虢公长父"
+    },
+    {
+      "id": "guo-han",
+      "display": "虢公翰"
+    },
+    {
+      "id": "guo-shu",
+      "display": "东虢虢叔"
+    },
+    {
+      "id": "guo-wengong",
+      "display": "虢文公"
+    },
+    {
+      "id": "han-hou",
+      "display": "韩侯"
+    },
+    {
+      "id": "han-ji",
+      "display": "韩姞"
+    },
+    {
+      "id": "huang-fu",
+      "display": "皇父"
+    },
+    {
+      "id": "ji-ao",
+      "display": "鲁武公"
+    },
+    {
+      "id": "ji-bi",
+      "display": "鲁真公"
+    },
+    {
+      "id": "ji-bofu",
+      "display": "伯服"
+    },
+    {
+      "id": "ji-cheng",
+      "display": "鲁孝公"
+    },
+    {
+      "id": "ji-chengshi",
+      "display": "曲沃桓叔"
+    },
+    {
+      "id": "ji-chou",
+      "display": "晋文侯"
+    },
+    {
+      "id": "ji-ju",
+      "display": "鲁献公"
+    },
+    {
+      "id": "ji-jutuo",
+      "display": "郑武公"
+    },
+    {
+      "id": "ji-kuo",
+      "display": "鲁括"
+    },
+    {
+      "id": "ji-xi",
+      "display": "鲁懿公"
+    },
+    {
+      "id": "ji-yijiu-jinghou",
+      "display": "晋靖侯"
+    },
+    {
+      "id": "ji-yuchen",
+      "display": "携王"
+    },
+    {
+      "id": "jia-bo",
+      "display": "家伯"
+    },
+    {
+      "id": "jia-fu",
+      "display": "家父"
+    },
+    {
+      "id": "jin-jiangshi",
+      "display": "晋穆侯夫人"
+    },
+    {
+      "id": "jin-muhou",
+      "display": "晋穆侯"
+    },
+    {
+      "id": "jin-shangshu",
+      "display": "晋殇叔"
+    },
+    {
+      "id": "jin-xianhou",
+      "display": "晋献侯"
+    },
+    {
+      "id": "jin-xihou",
+      "display": "晋釐侯"
+    },
+    {
+      "id": "ju-shishi",
+      "display": "楀师氏"
+    },
+    {
+      "id": "jue-fu",
+      "display": "蹶父"
+    },
+    {
+      "id": "jue-quma",
+      "display": "蹶趣马"
+    },
+    {
+      "id": "kuai-zhong",
+      "display": "郐仲"
+    },
+    {
+      "id": "miao-ying",
+      "display": "缪嬴"
+    },
+    {
+      "id": "mou-qugong",
+      "display": "杞谋娶公"
+    },
+    {
+      "id": "nan-zhong",
+      "display": "南仲"
+    },
+    {
+      "id": "qi-chenggong",
+      "display": "齐成公"
+    },
+    {
+      "id": "qi-degong",
+      "display": "杞德公"
+    },
+    {
+      "id": "qi-gonggong",
+      "display": "杞共公"
+    },
+    {
+      "id": "qi-hugong",
+      "display": "齐胡公"
+    },
+    {
+      "id": "qi-jinggong",
+      "display": "杞靖公"
+    },
+    {
+      "id": "qi-ligong",
+      "display": "齐厉公"
+    },
+    {
+      "id": "qi-wengong",
+      "display": "齐文公"
+    },
+    {
+      "id": "qi-wugong-qi",
+      "display": "杞武公"
+    },
+    {
+      "id": "qi-wugong",
+      "display": "齐武公"
+    },
+    {
+      "id": "qi-xiangong",
+      "display": "齐献公"
+    },
+    {
+      "id": "qi-zhuanggong",
+      "display": "齐庄公"
+    },
+    {
+      "id": "qin-shifu",
+      "display": "秦世父"
+    },
+    {
+      "id": "qin-xianggong",
+      "display": "秦襄公"
+    },
+    {
+      "id": "qin-zhong",
+      "display": "秦仲"
+    },
+    {
+      "id": "qin-zhuanggong",
+      "display": "秦庄公"
+    },
+    {
+      "id": "reng-shu",
+      "display": "仍叔"
+    },
+    {
+      "id": "rong-yigong",
+      "display": "荣夷公"
+    },
+    {
+      "id": "shen-bo",
+      "display": "申伯"
+    },
+    {
+      "id": "shen-hou-nv",
+      "display": "申后"
+    },
+    {
+      "id": "shi-bo",
+      "display": "史伯"
+    },
+    {
+      "id": "shi-fu",
+      "display": "师服"
+    },
+    {
+      "id": "shi-yin",
+      "display": "师尹"
+    },
+    {
+      "id": "shu-dai",
+      "display": "赵叔带"
+    },
+    {
+      "id": "shu-kan",
+      "display": "楚叔堪"
+    },
+    {
+      "id": "si-ren-mengzi",
+      "display": "寺人孟子"
+    },
+    {
+      "id": "song-aigong",
+      "display": "宋哀公"
+    },
+    {
+      "id": "song-daigong",
+      "display": "宋戴公"
+    },
+    {
+      "id": "song-huigong",
+      "display": "宋惠公"
+    },
+    {
+      "id": "song-xigong",
+      "display": "宋釐公"
+    },
+    {
+      "id": "su-gong",
+      "display": "苏公"
+    },
+    {
+      "id": "wei-gongbo",
+      "display": "卫共伯"
+    },
+    {
+      "id": "wei-he",
+      "display": "卫武公"
+    },
+    {
+      "id": "wei-qinghou",
+      "display": "卫顷侯"
+    },
+    {
+      "id": "wei-xihou",
+      "display": "卫釐侯"
+    },
+    {
+      "id": "xi-shu",
+      "display": "隰叔"
+    },
+    {
+      "id": "xian-fu",
+      "display": "显父"
+    },
+    {
+      "id": "xiong-e",
+      "display": "楚熊咢"
+    },
+    {
+      "id": "xiong-hong",
+      "display": "楚鄂王"
+    },
+    {
+      "id": "xiong-kang",
+      "display": "楚句亶王"
+    },
+    {
+      "id": "xiong-qu",
+      "display": "楚熊渠"
+    },
+    {
+      "id": "xiong-shuang",
+      "display": "楚熊霜"
+    },
+    {
+      "id": "xiong-xun",
+      "display": "楚熊徇"
+    },
+    {
+      "id": "xiong-yan-yan",
+      "display": "楚熊延"
+    },
+    {
+      "id": "xiong-yan",
+      "display": "楚熊严"
+    },
+    {
+      "id": "xiong-yi",
+      "display": "楚若敖"
+    },
+    {
+      "id": "xiong-yong",
+      "display": "楚熊勇"
+    },
+    {
+      "id": "xiong-zhici",
+      "display": "楚越章王"
+    },
+    {
+      "id": "xu-nan",
+      "display": "许男"
+    },
+    {
+      "id": "yan-fu",
+      "display": "赵奄父"
+    },
+    {
+      "id": "yan-huihou",
+      "display": "燕惠侯"
+    },
+    {
+      "id": "yan-qinghou",
+      "display": "燕顷侯"
+    },
+    {
+      "id": "yan-xihou",
+      "display": "燕釐侯"
+    },
+    {
+      "id": "zhang-zhong",
+      "display": "张仲"
+    },
+    {
+      "id": "zhong-xue",
+      "display": "楚仲雪"
+    },
+    {
+      "id": "zhong-yun",
+      "display": "仲允"
+    },
+    {
+      "id": "zou-zi",
+      "display": "棸子"
+    },
+    {
+      "id": "qin-ying",
+      "display": "秦嬴"
+    },
+    {
+      "id": "lu-ligong",
+      "display": "鲁厉公"
+    },
+    {
+      "id": "song-ligong",
+      "display": "宋厉公"
+    },
+    {
+      "id": "wei-zhenbo",
+      "display": "卫贞伯"
+    },
+    {
+      "id": "guo-jizibai",
+      "display": "虢季子白"
+    },
+    {
+      "id": "e-hou-yufang",
+      "display": "鄂侯驭方"
+    },
+    {
+      "id": "cai-daihou",
+      "display": "蔡戴侯"
+    },
+    {
+      "id": "cai-gonghou",
+      "display": "蔡共侯"
+    },
+    {
+      "id": "cao-mugong",
+      "display": "曹缪公"
+    },
+    {
+      "id": "cao-xiaobo",
+      "display": "曹孝伯"
+    },
+    {
+      "id": "chen-wengong",
+      "display": "陈文公"
+    },
+    {
+      "id": "gong-bo",
+      "display": "公伯"
+    },
+    {
+      "id": "qi-aigong",
+      "display": "齐哀公"
+    },
+    {
+      "id": "qin-hou",
+      "display": "秦侯"
+    },
+    {
+      "id": "song-wugong",
+      "display": "宋武公"
+    },
+    {
+      "id": "yan-aihou",
+      "display": "燕哀侯"
+    }
+  ],
   "people": [
+    {
+      "id": "zhou-wu-wang",
+      "name": "周武王",
+      "display": "周武王",
+      "birthAccuracy": "unknown",
+      "deathAccuracy": "unknown",
+      "title": "克商后分封诸侯的周王",
+      "bio": "周武王名发，是周文王之子。按《史记·周本纪》，文王迁居丰邑后去世，太子发继位，太公望为师，弟弟周公旦辅政，召公等人在左右。后来武王率师向东，车上仍载着父亲的木主，以太子自称。《周本纪》特意保留了这一幕：发虽已为王，却把这次出师说成是承接父亲没有完成的事。\n\n从周人的根据地向东进兵，并非一出发便打到牧野。司马迁在牧野之前，先写武王到盟津观兵：诸侯前来会合，主张商纣可伐，武王却带军队回去了。再一次召集诸侯，才越过黄河，向商都进发。把两次渡河分开，也就能读懂《周本纪》为什么既写诸侯愿意跟从，又写武王一度不肯出战。司马迁给这些事排了先后，但他记的王年不能不经推算就写成公元前年份。\n\n至商郊牧野，《尚书·牧誓》从甲子日清晨写起。誓辞里，王先向来自西方友邦的君长、军官以及各部众讲话，申说出师的缘由，再向队伍发出约束。《周本纪》接下来叙商军溃败、商王死于鹿台。关于牧野战事，这两部书所回答的问题不同：一篇让人听到周人在出战以前怎样向盟友说明自己的行动，一篇则把这一仗写成商周交替的节点。通行年表常把它系于前一〇四六年，另有其他推算；誓辞所保存的干支日并不能单独确定这一公元年。\n\n武王入商以后，并未让原来的王族从此消失。《周本纪》记他让商王之子禄父统辖部分殷民，又让自己的弟弟管叔、蔡叔辅佐；随后释放囚禁中的箕子，命人发放鹿台积财、钜桥积粟，封比干之墓。对商人，有赈济、褒表，也有监临。对同来克商的人，武王则以分封安排他们的位置：太公望封于营丘，周公旦封于曲阜，召公奭封于燕。受封不等于马上离开王侧，周公便留下来继续辅政。\n\n《周本纪》还写武王回到周地后夜里不能入睡，向来问候的周公说起如何安定刚刚征服的地方。武王死后，太子诵即位，是为成王。先前由他安排来安定殷地的几位宗亲，接下来却参与了叛乱。由武王的分封读到周公东征，所见的是同一安排的前后两段：克商决定谁取得天下，并未一次解决谁能守住东方。",
+      "categories": [
+        "monarch"
+      ],
+      "primary": "monarch",
+      "polity": [
+        "zhou"
+      ],
+      "gender": "male",
+      "lane": ""
+    },
+    {
+      "id": "zhou-gong-dan",
+      "name": "周公旦",
+      "display": "周公旦",
+      "birthAccuracy": "unknown",
+      "deathAccuracy": "unknown",
+      "title": "辅佐武王、摄政东征的周公",
+      "bio": "周公名旦，周文王之子，周武王之弟，成王的叔父。三种亲属身份，也对应着他在周初三代王室中的位置。《史记·鲁周公世家》从文王在世时写起，到武王即位，才把旦放进一连串可以辨认的政事中：武王到盟津，周公随行；武王至牧野，他在军中辅佐；克商以后，在告祭的场合，他又站在武王身边。武王把曲阜封给周公，周公却没有赴封地，而是留在王侧。后来到鲁国的是他的儿子伯禽。\n\n武王患病时，周公向先王祷告，愿以自己代替兄长受疾，这是《尚书·金縢》记忆周公的一种方式。篇名所指的，是收存祷辞的匮。读这篇文字，关键不在于能否为武王定出发病的公元年份，而在于周公所做的事为何一度不为人知，又为何在后来涉及他是否忠于王室的争论中被重新提起。《鲁周公世家》同样把这一段放在武王生前，与下文武王死后围绕摄政的疑虑相接。\n\n成王年幼，周公出而摄行政事。管叔等人传播周公将不利于成王的说法，周公则向太公望、召公奭说明，若不暂时代为执政，最担心的是刚归附的诸侯离开。周公的难处正在这里：他们父兄一代凭宗亲之力建立诸侯国，现在提出质疑的，也正是握有地方权力的宗亲。《史记》接着记管叔、蔡叔、武庚与东方势力起兵，周公奉成王之命东征。战后，管叔与武庚被杀，蔡叔被放逐；殷人的安置重新调整，康叔受封于卫，微子受封于宋以奉殷祀。东征之所以重要，不仅在周人重新获胜，也在殷地由谁统治已与武王初封时不同。\n\n要在东方长期经营，还须有能容纳王室政事的城邑。按《鲁周公世家》，召公先往洛地相土，周公随后前往营建成周，卜问居处。记载用成王的王年来安排这些步骤；换算成公元纪年则取决于采用哪一套周初年表。成王长成，周公归还政权，重新站到群臣的位置上。《世家》最后写到他与伯禽讨论鲁国为何迟迟才来报政：伯禽说自己力图改变当地习俗礼制，齐国的太公却主张从其旧俗、简其礼。父子这一场问答，把读者从王室的大事带回封国的日常：受了封以后，地方究竟该怎样治理，并没有一个现成的相同答案。",
+      "categories": [
+        "regent"
+      ],
+      "primary": "regent",
+      "polity": [
+        "zhou"
+      ],
+      "gender": "male",
+      "lane": ""
+    },
     {
       "id": "ji-hu",
       "name": "姬胡",
@@ -61,9 +666,7 @@
       "name": "召虎",
       "display": "召穆公",
       "birthAccuracy": "unknown",
-      "death": -822,
-      "deathAccuracy": "approx",
-      "deathNote": "卒年不详。《今本竹书纪年》记宣王六年召穆公伐淮夷；前822年仅为见于史事的活动下限，非确凿卒年。",
+      "deathAccuracy": "unknown",
       "title": "召公奭之后，历经厉王与宣王的卿士",
       "bio": "召虎又称召穆公，是厉王、宣王之际的周室卿士。《诗经·江汉》以“召公是似”称其继承召公之业，但没有记他的生年。厉王使卫巫监视批评王政的人，告发便杀。召公先说“民不堪命矣”，又以治水须疏导作比，劝厉王让公卿、列士、庶人及近臣都能传达意见。厉王没有听从。后来国人不敢言，只能在道路上以目相视；再过三年，众人起事，厉王出奔于彘。《诗经·民劳》序也称此诗为召穆公刺厉王，但诗序的作者归属不等于可以据此确定作诗年月。\n\n厉王出奔后，太子静藏在召公家。国人围召公家搜太子，召公以自己的儿子代替，太子得以脱身。《今本竹书纪年》直书国人围王宫、杀召穆公之子；两书叙事细节不同，共同指向召氏之子死于这场动乱。《史记》又记召公、周公二相行政，号为“共和”；厉王死后，两人立太子静为宣王。《今本竹书纪年》另有共伯和摄政、后来归国的记载。共和执政者的说法不能简单合并，召虎参与护太子及宣王即位的叙事则分别见于这些材料。\n\n宣王即位后，《史记》记周、召二相继续辅政，修复旧政。《今本竹书纪年》在宣王元年也记周定公、召穆公辅政；其宣王六年条又记召穆公率师伐淮夷，王归后赐命。《诗经·江汉》从另一角度写这次军事行动：王命召虎在江汉一带经营疆土，召虎完成使命后获赐圭瓒、秬鬯及山土田，并拜谢王命。诗篇写的是王命、征行与受赏，不足以还原每场战斗的路线和经过。\n\n《史记》把他置于厉王失政、共和与宣王修政的连续叙事中；《江汉》则留下宣王朝受命出征的声音。前者着重他在王位危机中护持太子，后者着重他对王命的回应。两类材料合看，可见召虎既参与宗周内部的政权延续，也在宣王朝承担对淮夷的军事任务。原典没有记载他的卒年；宣王六年只是目前有年次的活动下限，不能当成确凿寿数。",
       "tags": [
@@ -121,27 +724,6 @@
       ],
       "gender": "male",
       "lane": ""
-    },
-    {
-      "id": "ji-yijiu",
-      "name": "姬宜臼",
-      "display": "周平王",
-      "birthAccuracy": "unknown",
-      "death": -720,
-      "deathAccuracy": "exact",
-      "title": "东周第一位天子",
-      "bio": "姬宜臼是周幽王与申侯之女所生的太子，生年不见记载。《今本竹书纪年》记宜臼于幽王五年出奔申国，伯服于幽王八年立为太子；《史记·周本纪》记幽王宠爱褒姒、想废申后与宜臼，改立褒姒母子，却未载宜臼出奔的时间。现存两书不能据此断定先废后奔的年序。废立之争使申侯与幽王决裂，也使宜臼的继位不再只是王室内部的传承。\n\n申侯联合鄫与犬戎攻幽王，幽王在骊山下遇害。此后《史记》记诸侯依申侯共立宜臼，以续周祀；《今本竹书纪年》则具体记申侯、鲁侯、许男、郑子在申拥立宜臼，同时虢公翰在携另立王子余臣。两书记述详略不同，但都显示平王即位与诸侯支持密不可分。平王为避戎患，东迁雒邑。《今本竹书纪年》记其元年晋、卫、郑、秦诸侯以师随王入成周；《国语》后来也以晋文侯、郑武公共同辅佐平王为旧事。\n\n东迁之际，秦襄公率兵护送平王。平王封秦襄公为诸侯，赐岐以西之地，秦自此得以列于诸侯。《今本竹书纪年》另记迁都次年赐秦、晋邠岐之田，第三年命郑伯为司徒；其赐地对象和范围与《史记·秦本纪》的措辞并不完全相同。《史记·周本纪》概括平王时周室衰微，齐、楚、秦、晋逐渐壮大，政事转由方伯主持。王室仍能封爵和发命，但东迁与受封都依赖诸侯兵力；这种天子名位与实际力量之间的距离，成为东周政治的起点。\n\n平王在位时，郑武公及郑庄公先后担任王室卿士。至其末年，平王想把部分政事交给虢公，郑庄公不满，平王虽否认此意，周郑仍交换人质：王子狐留郑，郑公子忽留周。平王于鲁隐公三年三月去世，太子泄父已先亡，遂由孙林继位，是为周桓王。平王身后，周人准备把政事交给虢公；郑祭足随即率兵取温之麦、成周之禾，周郑交恶。东迁保住了周的王统，却未能阻止诸侯与王室的权力关系继续改变。",
-      "tags": [
-        "平王东迁"
-      ],
-      "categories": [
-        "monarch"
-      ],
-      "polity": [
-        "zhou"
-      ],
-      "gender": "male",
-      "lane": ""
     }
   ],
   "events": [
@@ -168,6 +750,13 @@
       "belligerents": [
         "zhou",
         "shang"
+      ],
+      "people": [
+        "zhou-wu-wang",
+        "zhou-gong-dan",
+        "di-xin",
+        "jiang-shang",
+        "shao-gong-shi"
       ],
       "result": "周武王联军大败商军，商王朝终结，周取得天下",
       "consequences": [
@@ -197,9 +786,19 @@
       "proseLinks": {
         "desc": [
           {
+            "text": "周武王",
+            "personId": "zhou-wu-wang"
+          },
+          {
             "text": "牧野",
             "kind": "place",
             "id": "muye"
+          }
+        ],
+        "result": [
+          {
+            "text": "周武王",
+            "personId": "zhou-wu-wang"
           }
         ]
       }
@@ -223,6 +822,12 @@
       ],
       "polity": [
         "zhou"
+      ],
+      "people": [
+        "zhou-wu-wang",
+        "zhou-gong-dan",
+        "jiang-shang",
+        "shao-gong-shi"
       ],
       "result": "封尚父于齐、周公旦于鲁、召公奭于燕等；封邦建国制度确立，「封建亲戚，以蕃屏周」的权力结构成型。",
       "causes": [
@@ -253,6 +858,14 @@
       "proseLinks": {
         "desc": [
           {
+            "text": "周公旦",
+            "personId": "zhou-gong-dan"
+          },
+          {
+            "text": "召公奭",
+            "personId": "shao-gong-shi"
+          },
+          {
             "text": "曲阜",
             "kind": "place",
             "id": "qufu"
@@ -264,6 +877,14 @@
           }
         ],
         "result": [
+          {
+            "text": "周公旦",
+            "personId": "zhou-gong-dan"
+          },
+          {
+            "text": "召公奭",
+            "personId": "shao-gong-shi"
+          },
           {
             "text": "封邦建国",
             "kind": "concept",
@@ -294,6 +915,10 @@
       "belligerents": [
         "zhou",
         "shang"
+      ],
+      "people": [
+        "zhou-gong-dan",
+        "zhou-cheng-wang"
       ],
       "result": "周公东征平定管蔡、武庚之乱，商遗民秩序重整、周室统治巩固",
       "consequences": [
@@ -343,6 +968,11 @@
       "polity": [
         "zhou"
       ],
+      "people": [
+        "gong-bo-he",
+        "shao-hu",
+        "zhou-dinggong"
+      ],
       "causes": [
         "guoren-baodong"
       ],
@@ -365,7 +995,15 @@
           "part": "共和与宣王即位段",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "共伯和",
+            "personId": "gong-bo-he"
+          }
+        ]
+      }
     },
     {
       "id": "quanrong-gong-youwang",

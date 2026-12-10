@@ -45,6 +45,7 @@ sources:
     kind: classic
 experiences:
   - id: zhangsun-shunde-taiyuan
+    personalActivity: true
     label: 与刘弘基在太原募兵
     year: 617
     yearAccuracy: exact
@@ -58,6 +59,7 @@ experiences:
         part: 卷183·隋纪
         kind: classic
   - id: zhangsun-shunde-taolin
+    personalActivity: true
     label: 桃林追及隋将屈突通
     year: 617
     yearAccuracy: exact

@@ -149,8 +149,7 @@
       "type": "kin",
       "directed": false,
       "notes": [
-        "从兄弟，各结党援相图，兄弟反目",
-        "兄弟，旋即反目"
+        "《三国志》正文称袁术为袁绍从弟；裴注引《魏书》另称袁绍是袁逢庶子，出后伯父袁成。两说并存。（三国志卷六·袁绍、袁术传及裴注）"
       ],
       "topicIds": [
         "donghan",
@@ -194,6 +193,18 @@
       ]
     },
     {
+      "source": "yuan-an",
+      "target": "yuan-shu",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "袁安之子为京，京生汤，汤生逢，袁术是袁逢之子，为袁安玄孙。（后汉书卷四十五·袁安传、卷七十五·袁术传）"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
       "source": "liu-bei",
       "target": "yuan-shu",
       "type": "rival",
@@ -214,7 +225,10 @@
       ]
     }
   ],
-  "collections": [],
+  "collections": [
+    "hongnong-yangshi",
+    "runan-yuanshi"
+  ],
   "aliases": [
     "袁术",
     "袁公路"
@@ -377,6 +391,17 @@
       "work": "资治通鉴",
       "part": "卷62 汉纪五十四",
       "kind": "classic"
+    }
+  ],
+  "familyLinks": [
+    {
+      "collectionId": "hongnong-yangshi",
+      "kind": "related",
+      "role": "杨修的舅父；《后汉书》记曹操对杨修有所顾忌，也因为这层亲缘"
+    },
+    {
+      "collectionId": "runan-yuanshi",
+      "kind": "member"
     }
   ],
   "bioLinks": [

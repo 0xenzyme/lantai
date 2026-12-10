@@ -6,10 +6,12 @@ profile: full
 gender: male
 polity:
   - zheng
+categories:
+  - qingshi
+  - diplomat
+primary: qingshi
 birthAccuracy: unknown
-death: -526
-deathAccuracy: approx
-deathNote: 《春秋左傳正義》卷47昭公十六年（前526）记郑子羽与子大叔劝子产答应晋使求玉环；前526年仅作本人活动下限，非寿数，不是卒年。
+deathAccuracy: unknown
 title: 郑行人，善外交辞令
 sources:
   - work: 春秋左傳正義
@@ -82,6 +84,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷47
         kind: classic
+    personalActivity: true
 ---
 
 公孙挥在郑国任行人，也称子羽。襄公二十四年，他奉郑命出使晋国聘问；正义注称“挥，子羽也”，明确二名所指为同一人。这个记录直接显示其官职和使命；现存传文未交代他的出生、家世，也没有说明他何时开始任行人。

@@ -97,6 +97,18 @@
       "topicIds": [
         "liangjin"
       ]
+    },
+    {
+      "source": "wang-dun",
+      "target": "wang-rong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "王敦为王戎的族弟，来访时王戎常托病不见。（晋书卷四十三·王戎传）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
     }
   ],
   "events": [
@@ -162,6 +174,12 @@
       "work": "晋书",
       "part": "王戎传",
       "kind": "classic"
+    }
+  ],
+  "familyLinks": [
+    {
+      "collectionId": "langya-wangshi",
+      "kind": "member"
     }
   ],
   "proseLinks": {

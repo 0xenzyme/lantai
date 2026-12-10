@@ -6,6 +6,9 @@ profile: full
 gender: female
 polity:
   - jin
+categories:
+  - consort
+primary: consort
 birthAccuracy: unknown
 death: 390
 deathAccuracy: exact

@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - yuan
+categories:
+  - painting
+primary: painting
 birthAccuracy: unknown
 death: 1385
 deathAccuracy: approx

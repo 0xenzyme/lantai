@@ -6,10 +6,12 @@ profile: full
 gender: male
 polity:
   - zheng
+categories:
+  - royal-kin
+  - qingshi
+primary: royal-kin
 birthAccuracy: unknown
-death: -722
-deathAccuracy: approx
-deathNote: 《春秋左傳正義》卷01隐公元年（前722）记公子吕两次向郑庄公劝谏；前722年仅作本人活动下限，非寿数，不是卒年。
+deathAccuracy: unknown
 title: 郑子封，谏庄公处段
 sources:
   - work: 春秋左傳正義
@@ -25,6 +27,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷01
         kind: classic
+    personalActivity: true
   - id: gongzilv-zai
     label: 再劝防叔段坐大
     year: -722
@@ -34,6 +37,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷01
         kind: classic
+    personalActivity: true
 ---
 
 公子吕是郑国大夫，又称子封。隐公元年，叔段命西、北边邑两属自己。此前郑庄公的母亲偏爱叔段，曾想立他为太子；庄公即位后，她替叔段请求制邑未果，转而请京，庄公便让叔段居住在京。公子吕指出，一国不能承受两重隶属，国君应当如何处置？他请郑庄公作出决断：若要把国交给叔段，他愿转而服事叔段；若不交，就应除去叔段，以免百姓另生心思。庄公没有立即动手，只说叔段会自取其祸。

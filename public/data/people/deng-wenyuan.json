@@ -12,6 +12,11 @@
   "tags": [
     "元"
   ],
+  "categories": [
+    "official",
+    "calligraphy"
+  ],
+  "primary": "official",
   "polity": [
     "yuan"
   ],
@@ -28,7 +33,20 @@
       "lane": "literati"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "deng-wenyuan",
+      "target": "duo-er-zhi",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "朵儿只与邓文原同官，邓文原等年长同僚均器重他。（《元史》卷139）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "works": [

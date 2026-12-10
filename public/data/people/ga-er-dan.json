@@ -90,6 +90,13 @@
   "events": [
     {
       "id": "gaerdan-zhanzheng",
+      "activityDate": {
+        "year": 1690,
+        "yearAccuracy": "exact",
+        "yearNote": "康熙二十九年征厄鲁特，三十六年噶尔丹仰药死。",
+        "endYear": 1697,
+        "endYearAccuracy": "exact"
+      },
       "roles": [
         "person",
         "commander"
@@ -97,6 +104,11 @@
     },
     {
       "id": "zhaomoduo-zhizhan",
+      "activityDate": {
+        "year": 1696,
+        "yearAccuracy": "exact",
+        "yearNote": "康熙三十五大败噶尔丹于昭莫多。"
+      },
       "roles": [
         "person",
         "commander"
@@ -104,6 +116,48 @@
     }
   ],
   "collections": [],
+  "experiences": [
+    {
+      "id": "gaerdan-zhanzheng",
+      "label": "噶尔丹之役",
+      "yearAccuracy": "unknown",
+      "event": "gaerdan-zhanzheng",
+      "note": "噶尔丹仰药死",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷7·圣祖本纪二",
+          "kind": "classic"
+        },
+        {
+          "work": "清史稿",
+          "part": "卷525·藩部八·西藏",
+          "kind": "classic"
+        }
+      ],
+      "personalActivity": true
+    },
+    {
+      "id": "zhaomoduo-zhizhan",
+      "label": "昭莫多之战",
+      "yearAccuracy": "unknown",
+      "event": "zhaomoduo-zhizhan",
+      "note": "大败噶尔丹于昭莫多",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷7·圣祖本纪二",
+          "kind": "classic"
+        },
+        {
+          "work": "清史稿",
+          "part": "卷525·藩部八·西藏",
+          "kind": "classic"
+        }
+      ],
+      "personalActivity": true
+    }
+  ],
   "sources": [
     {
       "work": "清史稿",

@@ -12,9 +12,7 @@ categories:
 primary: classics
 birthAccuracy: unknown
 birthNote: 生年不详
-death: -59
-deathAccuracy: approx
-deathNote: 卒年不详。《汉书·百官公卿表》神爵三年「光禄大夫梁丘贺为少府」，《儒林传》称其「年老终官」；取神爵三年（前 59）为可见活动下限，非确切卒年。
+deathAccuracy: unknown
 activePlaces:
   - changan
 title: 筮昭庙之变，为梁丘《易》先师
@@ -76,7 +74,7 @@ experiences:
         part: 卷088·儒林传
         kind: classic
   - id: wei-shaofu
-    label: 神爵三年为少府，年老终官
+    label: 神爵三年任少府
     year: -59
     yearAccuracy: exact
     place: 长安
@@ -88,6 +86,7 @@ experiences:
       - work: 汉书
         part: 卷019·百官公卿表
         kind: classic
+    personalActivity: true
   - id: zheng-mengxi
     label: 疏通证明孟喜诈言田王孙独传之事
     yearAccuracy: unknown

@@ -10,9 +10,7 @@ categories:
   - chancellor
 primary: chancellor
 birthAccuracy: unknown
-death: 1528
-deathAccuracy: approx
-deathNote: 本传作「《明倫大典》成，落職閑住，久之卒。隆慶初復官，謚文定」`raw/明/明史/卷190.md:80`；《明伦大典》成于嘉靖七年（1528）六月，见世宗本纪`raw/明/明史/卷17.md`。卒年无考，以嘉靖七年（1528）冕落职闲住为可见活动下限，非寿数。
+deathAccuracy: unknown
 title: 大礼议中执议不回的内阁首辅
 tags:
   - 明
@@ -77,6 +75,19 @@ experiences:
         kind: classic
       - work: 明史
         part: 卷17·世宗本纪
+        kind: classic
+  - id: year-1528-record
+    label: 《明伦大典》成后落职闲住
+    year: 1528
+    yearAccuracy: exact
+    personalActivity: true
+    note: 嘉靖七年《明伦大典》成，蒋冕被削职闲住。《明史》说他久之才去世。
+    sources:
+      - work: 明史
+        part: 卷190
+        kind: classic
+      - work: 明史
+        part: 卷17
         kind: classic
 ---
 

@@ -73,12 +73,34 @@
   "events": [
     {
       "id": "taiwan-pingding",
+      "activityDate": {
+        "year": 1683,
+        "yearAccuracy": "exact",
+        "yearNote": "康熙二十二年郑克塽迎降，台湾平。"
+      },
       "roles": [
         "person"
       ]
     }
   ],
   "collections": [],
+  "experiences": [
+    {
+      "id": "taiwan-pingding",
+      "label": "清平台湾",
+      "yearAccuracy": "unknown",
+      "event": "taiwan-pingding",
+      "note": "郑克塽迎降，台湾平",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "施琅传",
+          "kind": "classic"
+        }
+      ],
+      "personalActivity": true
+    }
+  ],
   "sources": [
     {
       "work": "清史稿",

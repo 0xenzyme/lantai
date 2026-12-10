@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - wudai
+categories:
+  - general
+primary: general
 birth: 873
 birthAccuracy: disputed
 birthNote: 从《旧五代史》卷43、卷64系卒年为 932，卷64记年六十，按虚岁约推 873；《新五代史》卷46作年六十二，按 932 年约推则为 871。

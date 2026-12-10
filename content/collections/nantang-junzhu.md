@@ -24,6 +24,12 @@ relations:
   - source: li-jing-916
     target: li-yu-937
     type: kin
+events:
+  - libian-dai-wu
+  - nantang-mie-min
+  - nantang-mie-chu
+  - shizong-zheng-nantang
+  - mie-nantang
 dynasties:
   - wudai
   - song
@@ -32,6 +38,7 @@ views:
   - members
   - timeline
   - relations
+  - events
 defaultView: overview
 sources:
   - work: 新五代史

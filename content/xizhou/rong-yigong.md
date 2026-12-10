@@ -31,6 +31,7 @@ sources:
     kind: classic
 experiences:
   - id: liwang-jin-rong
+    personalActivity: true
     label: 据《竹书纪年》受命为卿士
     year: -853
     yearAccuracy: approx

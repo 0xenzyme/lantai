@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - zheng
+categories:
+  - legalism
+primary: legalism
 birthAccuracy: unknown
 death: -501
 deathAccuracy: exact

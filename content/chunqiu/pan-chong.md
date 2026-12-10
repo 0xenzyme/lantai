@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - chu
+categories:
+  - qingshi
+primary: qingshi
 birthAccuracy: unknown
-death: -626
-deathAccuracy: approx
-deathNote: 卒年不详，取前626年为活动下限（非寿数）。依据春秋左傳正義·卷17文公元年记穆王赐潘崇太子之室、任大师；前626年是活动下限，非实际卒年。
+deathAccuracy: unknown
 title: 楚穆王之师
 sources:
   - work: 春秋左傳正義
@@ -33,6 +34,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷17
         kind: classic
+    personalActivity: true
 ---
 
 左传先交代，楚成王起初有意立商臣为太子，曾问令尹子上。子上以君年尚少、宠爱的儿子又多为由，认为更换太子会引起动乱；他还说商臣“蜂目而豺声，忍人也，不可立也”。成王没有听从。后来成王又想改立王子职，商臣得知后尚不能确认消息，便向潘崇询问办法。这个次序说明，潘崇最先面对的是太子对废立传闻的疑问，而非已经发动的宫廷行动。

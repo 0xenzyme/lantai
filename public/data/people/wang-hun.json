@@ -57,10 +57,22 @@
       "topicIds": [
         "liangjin"
       ]
+    },
+    {
+      "source": "wang-chang",
+      "target": "wang-hun",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "魏司空王昶是王浑之父。（晋书卷四十二·王浑传）"
+      ],
+      "topicIds": []
     }
   ],
   "events": [],
-  "collections": [],
+  "collections": [
+    "taiyuan-wangshi"
+  ],
   "aliases": [
     "王浑",
     "王玄冲"
@@ -131,6 +143,12 @@
       "work": "晋书",
       "part": "王浑传",
       "kind": "classic"
+    }
+  ],
+  "familyLinks": [
+    {
+      "collectionId": "taiyuan-wangshi",
+      "kind": "member"
     }
   ],
   "bioLinks": [

@@ -11,9 +11,7 @@ categories:
   - chancellor
 primary: chancellor
 birthAccuracy: unknown
-death: 1101
-deathAccuracy: approx
-deathNote: 此年为可见活动下限，非卒年、非寿数。本传末系寿隆七年（1101）道宗崩受顾命加于越、录乙辛党人诸事，其后风疾失音致仕，薨年八十；卒年原典不载，故以前后纪年约取1101。
+deathAccuracy: unknown
 activePlaces:
   - shangjing-liao
 title: 射杀涅鲁古、受顾命而宽贳乙辛党的北院枢密使
@@ -70,6 +68,7 @@ experiences:
       - work: 辽史
         part: 卷96·列传第二十六·耶律阿思
         kind: classic
+    personalActivity: true
 ---
 
 耶律阿思字撒班。清宁初，补祗候郎君，以善射掌猎事，进渤海近侍详稳。清宁九年（1063）七月，上猎太子山，敦睦宫使耶律良以重元父子反状密告太后，帝始戒严；重元拥兵犯帷宫，耶律仁先环车为营拒战，涅鲁古中矢堕马（卷96仁先传），阿思传谓阿思与护卫苏射杀涅鲁古，赐号靖乱功臣，徙契丹行宫都部署；史臣论曰「德与阿思杀涅鲁古，皆有讨贼之力焉」，平重元之难，阿思与有力焉，此其进身之资也。

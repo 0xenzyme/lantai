@@ -6,6 +6,10 @@ profile: full
 gender: male
 polity:
   - qing
+categories:
+  - diplomat
+  - official
+primary: diplomat
 birth: 1827
 birthAccuracy: approx
 birthNote: 清史稿卷446作「十九年，卒，年六十有七」；十九年指光绪十九年（1893），由卒年与年岁逆推，生年约 1827，非确数。raw/清/清史稿/卷446.md:40

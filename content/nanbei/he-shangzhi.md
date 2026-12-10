@@ -6,6 +6,10 @@ profile: full
 gender: male
 polity:
   - nan
+categories:
+  - metaphysics
+  - minister
+primary: metaphysics
 birth: 382
 birthAccuracy: approx
 birthNote: 生年无史料直书，由卒年与享年虚岁上推。据「四年，疾篤…薨于位，時年七十九」raw/南朝/宋書/卷66.md:52

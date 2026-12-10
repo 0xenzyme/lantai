@@ -204,11 +204,40 @@
       "topicIds": [
         "qing"
       ]
+    },
+    {
+      "source": "zeng-guofan",
+      "target": "zeng-jize",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "《清史稿》卷446：「大學士國藩子」。曾纪泽是曾国藩之子。"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "yu-yue",
+      "target": "zeng-guofan",
+      "type": "contact",
+      "directed": false,
+      "notes": [
+        "《清史稿》卷482：「同時如大學士曾國籓、李鴻章，尚書彭玉麟、徐樹銘、潘祖廕，咸傾心納交」。俞樾与曾国藩相交。"
+      ],
+      "topicIds": [
+        "qing"
+      ]
     }
   ],
   "events": [
     {
       "id": "jiangnan-zhizaoju",
+      "activityDate": {
+        "year": 1865,
+        "yearAccuracy": "exact",
+        "yearNote": "同治四年五月，两江总督曾国藩、江苏巡抚李鸿章建于上海虹口，旋移于城南；为中国官办军械之始。见《清穆宗实录》及李鸿章奏疏。"
+      },
       "roles": [
         "person"
       ]
@@ -235,6 +264,32 @@
           "kind": "classic"
         }
       ]
+    }
+  ],
+  "experiences": [
+    {
+      "id": "jiangnan-zhizaoju",
+      "label": "江南制造总局",
+      "yearAccuracy": "unknown",
+      "event": "jiangnan-zhizaoju",
+      "note": "枪炮、轮船之局立于上海，洋务之业自此重实",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "曾国藩传",
+          "kind": "classic"
+        }
+      ],
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "上海",
+            "kind": "place",
+            "id": "shanghai"
+          }
+        ]
+      }
     }
   ],
   "sources": [

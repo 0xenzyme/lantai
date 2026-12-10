@@ -53,6 +53,7 @@ experiences:
         part: 滑稽列傳
         kind: classic
   - id: chunyu-zhao
+    personalActivity: true
     label: 齐威王八年赴赵请兵
     year: -371
     yearAccuracy: approx

@@ -35,6 +35,7 @@ experiences:
         part: 秦本纪
         kind: classic
   - id: quanqiu-beilu
+    personalActivity: true
     label: 犬丘出战被俘
     year: -776
     yearAccuracy: approx

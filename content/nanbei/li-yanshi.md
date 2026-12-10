@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - bei
+categories:
+  - consort-kin
+primary: consort-kin
 birthAccuracy: unknown
 death: 530
 deathAccuracy: approx

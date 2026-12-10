@@ -31,7 +31,20 @@
       "lane": "wen"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "wang-rong-yuanchang",
+      "target": "xiao-ziliang",
+      "type": "contact",
+      "directed": false,
+      "notes": [
+        "竟陵王萧子良赏识王融，两人相交；子良在东府募人时任融为军主（《南齐书》卷47：「子良特相友好，情分殊常」）"
+      ],
+      "topicIds": [
+        "nanbei"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "aliases": [
@@ -65,7 +78,15 @@
           "part": "王融传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "萧子良",
+            "personId": "xiao-ziliang"
+          }
+        ]
+      }
     },
     {
       "id": "wang-rong-beifa",
@@ -113,6 +134,12 @@
       "work": "南齐书",
       "part": "王融传",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "萧子良",
+      "personId": "xiao-ziliang"
     }
   ]
 }

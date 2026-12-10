@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - nan
+categories:
+  - calligraphy
+primary: calligraphy
 birth: 426
 birthAccuracy: approx
 birthNote: 生年无史料直书，由卒年与享年虚岁上推。据「永明三年，薨…僧虔時年六十」raw/南朝/南齊書/卷33.md:46

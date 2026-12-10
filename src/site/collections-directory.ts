@@ -1,4 +1,4 @@
-import type { CollectionSummary } from '../types';
+import { FAMILY_COLLECTION_TAG, type CollectionSummary } from '../types';
 import { COLLECTION_LIST_TYPE_NAMES } from './collection-views';
 import { entityLink, linkedProse } from './components';
 import { collectionCategoryName, type SiteLibrary } from './data';
@@ -36,6 +36,7 @@ export function collectionsDirectory(library: SiteLibrary, search: string): stri
     {
       category: { values: categories.map((category) => category.id) },
       dynasty: { values: library.eras.map((era) => era.id) },
+      tag: { values: ['family'] },
       sort: { values: ['featured', 'era', 'name'] },
       view: { values: ['grid', 'list'] },
     },
@@ -43,10 +44,14 @@ export function collectionsDirectory(library: SiteLibrary, search: string): stri
   );
   const category = state.values.category as string | undefined;
   const dynasty = state.values.dynasty as string | undefined;
+  const familyOnly = state.values.tag === 'family';
   const eraStarts = new Map(library.eras.map((era) => [era.id, era.from]));
   const matches = library.collections
     .map((collection) => ({
       collection,
+      inTheme: !category || collection.category === category,
+      inPeriod: !dynasty || collection.dynasties?.includes(dynasty),
+      isFamily: collection.tags?.includes(FAMILY_COLLECTION_TAG),
       score: collectionSearchScore(
         state.q,
         [collection.name, ...(collection.aliases ?? [])],
@@ -58,8 +63,10 @@ export function collectionsDirectory(library: SiteLibrary, search: string): stri
     .filter(({ score }) => score >= 0);
 
   // 同维度是替换而不是叠加：每个选项的数字都取自切换到它后会得到的系列。
-  const inTheme = matches.filter(({ collection }) => !category || collection.category === category);
-  const inPeriod = matches.filter(({ collection }) => !dynasty || collection.dynasties?.includes(dynasty));
+  const tagged = familyOnly ? matches.filter((item) => item.isFamily) : matches;
+  const inTheme = tagged.filter((item) => item.inTheme);
+  const inPeriod = tagged.filter((item) => item.inPeriod);
+  const acrossTags = matches.filter((item) => item.inTheme && item.inPeriod);
   const eraCounts = new Map<string, number>();
   for (const { collection } of inTheme) {
     for (const era of collection.dynasties ?? []) eraCounts.set(era, (eraCounts.get(era) ?? 0) + 1);
@@ -93,10 +100,20 @@ export function collectionsDirectory(library: SiteLibrary, search: string): stri
         { id: '', label: '全部主题', count: inPeriod.length },
         ...categories.map((item) => ({ id: item.id, label: item.name, count: themeCounts.get(item.id) ?? 0 })),
       ],
+    }) +
+    directoryFacetRow({
+      path: '/collections',
+      key: 'tag',
+      label: '标签',
+      state,
+      choices: [
+        { id: '', label: '不限', count: acrossTags.length },
+        { id: 'family', label: FAMILY_COLLECTION_TAG, count: acrossTags.filter((item) => item.isFamily).length },
+      ],
     });
 
   const collections = inPeriod
-    .filter(({ collection }) => !category || collection.category === category)
+    .filter((item) => item.inTheme)
     .sort((a, b) => {
       if (a.score !== b.score) return a.score - b.score;
       if (state.sort === 'featured')
@@ -126,6 +143,7 @@ export function collectionsDirectory(library: SiteLibrary, search: string): stri
     active: [
       library.eras.find((era) => era.id === dynasty)?.name,
       categories.find((item) => item.id === category)?.name,
+      familyOnly && FAMILY_COLLECTION_TAG,
       state.q && `“${state.q}”`,
     ].filter((item): item is string => Boolean(item)),
     count: collections.length,

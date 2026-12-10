@@ -102,6 +102,16 @@
       "topicIds": [
         "sanguo"
       ]
+    },
+    {
+      "source": "wang-ling",
+      "target": "wang-yun",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "汉司徒王允是王凌的叔父。王允被杀后，王凌与兄长越城逃归。（三国志卷二十八·王凌传）"
+      ],
+      "topicIds": []
     }
   ],
   "events": [
@@ -112,7 +122,9 @@
       ]
     }
   ],
-  "collections": [],
+  "collections": [
+    "taiyuan-wangshi"
+  ],
   "aliases": [
     "王凌",
     "王彦云"
@@ -206,7 +218,17 @@
       "kind": "classic"
     }
   ],
+  "familyLinks": [
+    {
+      "collectionId": "taiyuan-wangshi",
+      "kind": "member"
+    }
+  ],
   "bioLinks": [
+    {
+      "text": "王允",
+      "personId": "wang-yun"
+    },
     {
       "text": "司马懿",
       "personId": "sima-yi"

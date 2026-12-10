@@ -9,9 +9,7 @@ polity:
 categories:
   - qingshi
 birthAccuracy: unknown
-death: -822
-deathAccuracy: approx
-deathNote: 卒年不详。《今本竹书纪年》记宣王六年召穆公伐淮夷；前822年仅为见于史事的活动下限，非确凿卒年。
+deathAccuracy: unknown
 title: 召公奭之后，历经厉王与宣王的卿士
 tags:
   - 共和
@@ -62,7 +60,7 @@ experiences:
         kind: classic
   - id: huaiyi-zhengfa
     label: 受命平淮夷
-    yearAccuracy: unknown
+    yearAccuracy: approx
     note: 《今本竹书纪年》系于宣王六年；《江汉》载王命召虎、赏赐与召虎拜谢。
     sources:
       - work: 今本竹書紀年
@@ -71,6 +69,9 @@ experiences:
       - work: 詩經
         part: 大雅·江汉
         kind: classic
+    year: -822
+    yearNote: 据所引史籍的纪事先后系年。
+    personalActivity: true
 ---
 
 召虎又称召穆公，是厉王、宣王之际的周室卿士。《诗经·江汉》以“召公是似”称其继承召公之业，但没有记他的生年。厉王使卫巫监视批评王政的人，告发便杀。召公先说“民不堪命矣”，又以治水须疏导作比，劝厉王让公卿、列士、庶人及近臣都能传达意见。厉王没有听从。后来国人不敢言，只能在道路上以目相视；再过三年，众人起事，厉王出奔于彘。《诗经·民劳》序也称此诗为召穆公刺厉王，但诗序的作者归属不等于可以据此确定作诗年月。

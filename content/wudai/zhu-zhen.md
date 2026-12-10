@@ -71,7 +71,7 @@ experiences:
         kind: classic
   - id: end-of-liang
     label: 死于汴州
-    event: houtang-mie-liang
+    event: houdang-mie-houliang
     yearAccuracy: unknown
     note: 中都失守后，段凝未及回援。后唐军将至汴州，朱瑱命皇甫麟杀己。
     sources:

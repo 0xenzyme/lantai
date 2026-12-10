@@ -1,35 +1,33 @@
-import type { CollectionSummary, EraSummary, EventRecord, Person, PersonDetail, ReadingPathSummary } from '../types';
+import type { CollectionSummary, EraSummary, EventRecord, PersonDetail, ReadingPathSummary } from '../types';
 import { bannerPicture } from './banner';
-import { collectionCategoryName, type SiteLibrary } from './data';
+import type { SiteLibrary } from './data';
 import { escapeHtml } from './escape';
-import {
-  linkedProse,
-  collectionFeature,
-  eraSummary,
-  eventDates,
-  eventSummary,
-  eventType,
-  sectionHeading,
-} from './components';
+import { entityLink, eventDates, linkedProse, sectionHeading } from './components';
+import { formatYear } from './format';
 import { icon } from './icons';
 
-function homeCollectionCard(library: SiteLibrary, collection: CollectionSummary): string {
-  const category = collectionCategoryName(library, collection.category);
-  return `<div class="lt-home-collection-card" data-home-collection-id="${escapeHtml(collection.id)}">${collectionFeature(
-    collection,
-    {
-      className: 'lt-home-collection-item',
-      categoryLabel: category,
-    },
-  )}</div>`;
+function homeCollectionRow(collection: CollectionSummary): string {
+  const members = collection.featuredMembers
+    .slice(0, 3)
+    .map((person) => entityLink('person', person.id, person.display || person.name));
+  const names = members.length
+    ? members.join('、') + (members.length < collection.memberCount ? ' 等' : '')
+    : `${collection.memberCount} 位成员`;
+  return `<li data-home-collection-id="${escapeHtml(collection.id)}"><h4><a href="/collections/${encodeURIComponent(collection.id)}" data-site-link>${escapeHtml(collection.name)}</a></h4>
+    <p class="lt-home-members">${names}</p></li>`;
 }
 
-function homeEventCard(event: EventRecord): string {
-  return `<li class="lt-home-event-item"><span class="lt-home-event-kind">${eventType(event)}</span>${eventSummary(event, { className: 'lt-home-event-summary', showType: false })}<span class="lt-home-item-arrow" aria-hidden="true">${icon('arrow-up-right')}</span></li>`;
+function homeEventRow(event: EventRecord): string {
+  return `<li><h4>${entityLink('event', event.id, event.display || event.name)}</h4><p class="lt-data">${escapeHtml(eventDates(event))}</p></li>`;
 }
 
-function homeEraCard(era: EraSummary): string {
-  return `<li class="lt-era-card lt-home-era-card">${eraSummary(era, { className: 'lt-home-era-summary' })}</li>`;
+function homeEraRow(era: EraSummary): string {
+  const years = `${formatYear(era.from, 'exact', false)}—${formatYear(era.to)}`;
+  return `<li><a class="lt-home-era-link" href="/eras/${encodeURIComponent(era.id)}" data-site-link data-era-id="${escapeHtml(era.id)}"><strong>${escapeHtml(era.name)}</strong> <span class="lt-data">${escapeHtml(years)}</span></a></li>`;
+}
+
+function homeGroup(title: string, id: string, href: string, label: string, body: string): string {
+  return `<section class="lt-home-featured-group" aria-labelledby="${id}"><h3 id="${id}"><a href="${href}" data-site-link aria-label="${title}，${label}">${title} ${icon('arrow-right')}</a></h3>${body}</section>`;
 }
 
 function homePathCard(path: ReadingPathSummary): string {
@@ -63,16 +61,6 @@ function homeState(message: string, retryKey?: string): string {
   return `<div class="lt-home-state" role="status"><p>${escapeHtml(message)}</p>${retryKey ? `<button class="lt-home-retry" type="button" data-retry="${escapeHtml(retryKey)}">重试</button>` : ''}</div>`;
 }
 
-function uniquePeople(collections: CollectionSummary[], pathPeople: PersonDetail[]): Array<Person | PersonDetail> {
-  const people = [...pathPeople, ...collections.flatMap((collection) => collection.featuredMembers)];
-  const seen = new Set<string>();
-  return people.filter((person) => {
-    if (seen.has(person.id)) return false;
-    seen.add(person.id);
-    return true;
-  });
-}
-
 function homeClosing(collections: CollectionSummary[], pathPeople: PersonDetail[]): string {
   const collection = collections[0];
   const person = pathPeople.find(
@@ -88,22 +76,6 @@ function homeClosing(collections: CollectionSummary[], pathPeople: PersonDetail[
   const personName = person.display || person.name;
 
   return `<section class="lt-home-closing" aria-labelledby="home-path-title"><div><h2 id="home-path-title">从一个人，走进一段历史。</h2><p>沿人物、群像和年表，阅读相互连接的历史。</p></div><nav class="lt-home-path" aria-label="推荐探索路径"><a href="/people/${encodeURIComponent(person.id)}" data-site-link>${escapeHtml(personName)}列传</a><span aria-hidden="true">→</span><a href="/collections/${encodeURIComponent(collection.id)}" data-site-link>${escapeHtml(collection.name)}</a><span aria-hidden="true">→</span><a href="${timelineUrl}" data-timeline-link>在年表中定位 ${icon('arrow-right')}</a></nav></section>`;
-}
-
-function homeHeroThread(
-  label: string,
-  kind: 'person' | 'event' | 'collection',
-  id: string | undefined,
-  name: string,
-  detail: string,
-): string {
-  const className = `lt-home-hero-thread-node lt-home-hero-thread-node-${kind}`;
-  const content = `<small>${escapeHtml(label)}</small><strong>${escapeHtml(name)}</strong><span>${escapeHtml(detail)}</span>`;
-  if (!id) return '';
-  if (kind === 'collection') {
-    return `<a class="${className}" href="/collections/${encodeURIComponent(id)}" data-site-link>${content}</a>`;
-  }
-  return `<a class="${className}" href="/${kind === 'person' ? 'people' : 'events'}/${encodeURIComponent(id)}" data-entity-kind="${kind}" data-entity-id="${escapeHtml(id)}">${content}</a>`;
 }
 
 export function homePage(library: SiteLibrary, pathPeople: PersonDetail[] = []): string {
@@ -124,13 +96,8 @@ export function homePage(library: SiteLibrary, pathPeople: PersonDetail[] = []):
     const collection = library.collections.find((item) => item.id === id);
     return collection ? [collection] : [];
   });
-  const featuredPeople = uniquePeople(recommendedCollections, pathPeople).slice(0, 3);
   const featuredEvents = library.catalog?.homeEvents ?? [];
   const failed = (id: string) => library.failures.includes(id);
-  const heroPerson = featuredPeople[0];
-  const heroCollection = recommendedCollections[0];
-  const heroEvent = featuredEvents[0];
-
   return `<main id="main-content" tabindex="-1" class="lt-home">
     <section class="lt-home-hero" aria-labelledby="home-title">
       <div class="lt-home-hero-media">${bannerPicture('home-portraits')}</div>
@@ -138,26 +105,21 @@ export function homePage(library: SiteLibrary, pathPeople: PersonDetail[] = []):
         <div class="lt-home-hero-copy">
           <h1 id="home-title" tabindex="-1">纵横千年，人物相望</h1>
           <p class="lt-home-hero-lede">在同一张年表上，看见谁与谁生活在同一个时代。</p>
-          <form class="lt-home-search" action="/search" method="get" role="search" aria-label="首页搜索" data-native-form>
+          <div class="lt-home-hero-actions"><form class="lt-home-search" action="/search" method="get" role="search" aria-label="首页搜索" data-native-form>
             <label class="sr-only" for="home-query">全站搜索</label>
             <div class="lt-home-search-box">${icon('search')}<input id="home-query" type="search" name="q" placeholder="搜人物、事件、年份、地名、制度……" required /><input type="hidden" name="type" value="all" /><button class="lt-home-search-submit" type="submit" aria-label="搜索">${icon('arrow-right')}</button></div>
           </form>
-          <a class="lt-home-timeline-link" href="/timeline" data-timeline-link><span>进入年表</span>${icon('arrow-right')}</a>
+          <a class="lt-home-timeline-link" href="/timeline" data-timeline-link><span>进入年表</span>${icon('arrow-right')}</a></div>
         </div>
-        <nav class="lt-home-hero-threads" aria-label="人物与事件脉络">
-          ${homeHeroThread('人物', 'person', heroPerson?.id, heroPerson ? heroPerson.display || heroPerson.name : '人物数据', heroPerson ? '精选人物' : '等待数据')}
-          ${homeHeroThread('事件', 'event', heroEvent?.id, heroEvent ? heroEvent.display || heroEvent.name : '事件线', heroEvent ? eventDates(heroEvent) : '等待数据')}
-          ${homeHeroThread('群像', 'collection', heroCollection?.id, heroCollection?.name ?? '策展群像', heroCollection ? '编辑精选' : '等待数据')}
-        </nav>
       </div>
     </section>
     <div class="lt-home-content">
       <section class="lt-home-featured lt-home-recommendations" aria-labelledby="home-featured-title">
-        ${sectionHeading('兰台精选', { id: 'home-featured-title', className: 'lt-home-section-heading' })}
+        <h2 id="home-featured-title" class="sr-only">兰台精选</h2>
         <div class="lt-home-featured-grid">
-          <section class="lt-home-recommendations lt-home-featured-group" aria-labelledby="home-collections-title">${sectionHeading('精选群像', { id: 'home-collections-title', level: 3, className: 'lt-home-group-heading', href: '/collections', linkLabel: '查看全部' })}${failed('collections') ? homeState('精选群像暂时无法加载。', 'collections') : recommendedCollections.length ? `<div class="lt-home-collection-list">${recommendedCollections.map((collection) => homeCollectionCard(library, collection)).join('')}</div>` : homeState('当前没有编辑精选群像。')}</section>
-          <section class="lt-home-recommendations lt-home-featured-group" aria-labelledby="home-events-title">${sectionHeading('本期纪事', { id: 'home-events-title', level: 3, className: 'lt-home-group-heading', href: '/events', linkLabel: '浏览纪事' })}${featuredEvents.length ? `<ul class="lt-home-event-list">${featuredEvents.map(homeEventCard).join('')}</ul>` : homeState('纪事资料尚未载入。')}</section>
-          <section class="lt-home-recommendations lt-home-featured-group" aria-labelledby="home-eras-title">${sectionHeading('推荐朝代', { id: 'home-eras-title', level: 3, className: 'lt-home-group-heading', href: '/eras', linkLabel: '浏览断代' })}${failed('eras') ? homeState('推荐朝代暂时无法加载。', 'eras') : recommendedEras.length ? `<ul class="lt-era-recommendations lt-home-era-list">${recommendedEras.map(homeEraCard).join('')}</ul>` : homeState('朝代资料尚未整理。')}</section>
+          ${homeGroup('精选群像', 'home-collections-title', '/collections', '浏览群像目录', failed('collections') ? homeState('精选群像暂时无法加载。', 'collections') : recommendedCollections.length ? `<ul class="lt-home-records lt-home-collection-list">${recommendedCollections.map(homeCollectionRow).join('')}</ul>` : homeState('当前没有编辑精选群像。'))}
+          ${homeGroup('本期纪事', 'home-events-title', '/events', '浏览纪事目录', featuredEvents.length ? `<ul class="lt-home-records lt-home-event-list">${featuredEvents.map(homeEventRow).join('')}</ul>` : homeState('纪事资料尚未载入。'))}
+          ${homeGroup('推荐朝代', 'home-eras-title', '/eras', '浏览断代目录', failed('eras') ? homeState('推荐朝代暂时无法加载。', 'eras') : recommendedEras.length ? `<ul class="lt-home-records lt-home-era-list">${recommendedEras.map(homeEraRow).join('')}</ul>` : homeState('朝代资料尚未整理。'))}
         </div>
       </section>
       ${homePathsSection(library.catalog?.homePaths ?? [])}

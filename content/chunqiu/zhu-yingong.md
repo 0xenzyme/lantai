@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - zhu-guo
+categories:
+  - vassal
+primary: vassal
 birthAccuracy: unknown
-death: -471
-deathAccuracy: approx
-deathNote: 卒年不详。《左传》鲁哀公二十四年（前471）记越人扣押邾君，另立公子何；取此年作活动下限，非寿数。
+deathAccuracy: unknown
 title: 邾隐公，奔越归邾，后再被执
 sources:
   - work: 春秋左傳正義
@@ -79,6 +80,7 @@ experiences:
       - work: 春秋左傳正義
         part: 哀公二十有四年
         kind: classic
+    personalActivity: true
 ---
 
 邾隐公名益。鲁定公十五年（前495年），他到鲁国朝见。子贡观察两位君主递接玉礼，记邾君执玉较高、仪容仰起，鲁定公受玉较低、仪容俯下。注疏据此议论双方气势的盛衰；这是传文留下的朝聘礼节记录，并未直接预告两国后来的战争。

@@ -134,6 +134,11 @@
     },
     {
       "id": "yongjia-zhiluan",
+      "activityDate": {
+        "year": 311,
+        "yearAccuracy": "exact",
+        "yearNote": "永嘉五年六月丁酉（311 年 7 月中旬）刘曜、王弥入京师洛阳，怀帝出逃被追及、蒙尘平阳。"
+      },
       "roles": [
         "person"
       ]
@@ -143,6 +148,41 @@
   "aliases": [
     "司马越",
     "东海王"
+  ],
+  "experiences": [
+    {
+      "id": "yongjia-zhiluan",
+      "label": "永嘉之乱",
+      "yearAccuracy": "unknown",
+      "event": "yongjia-zhiluan",
+      "note": "洛阳陷落焚掠，晋怀帝被俘送平阳，中原腹地崩溃，西晋朝廷名存实亡，衣冠南渡由此而起",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "东海王越传",
+          "kind": "classic"
+        }
+      ],
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "晋怀帝",
+            "personId": "sima-chi"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          },
+          {
+            "text": "西晋",
+            "kind": "era",
+            "id": "western-jin"
+          }
+        ]
+      }
+    }
   ],
   "sources": [
     {

@@ -57,9 +57,8 @@ experiences:
         kind: classic
   - id: lei-qi
     label: 追姑婢累骑而还
-    year: 262
-    yearAccuracy: approx
-    yearNote: 本事无确年；《资治通鉴》卷078将竹林七贤叙事系于魏景元三年（262）前后，取为约年。
+    yearAccuracy: unknown
+    yearNote: 《通鉴》将七贤事迹合叙在景元三年，未为阮咸追姑婢另系年份。
     note: 阮咸素幸姑之婢女；姑携婢迁走，他当着客人借马追赶，与婢共骑而还。
     sources:
       - work: 资治通鉴
@@ -74,6 +73,7 @@ experiences:
         part: 卷049·阮籍传附阮咸
         kind: classic
   - id: bian-lv
+    personalActivity: true
     label: 因新律声高与荀勖意见不合
     year: 274
     yearAccuracy: approx
@@ -91,9 +91,8 @@ experiences:
         kind: classic
   - id: shi-ping
     label: 出为始平太守（相）
-    year: 274
-    yearAccuracy: approx
-    yearNote: 《乐志》叙于荀勖造新律笛之后，本传未系年；约当泰始十年（274）前后。
+    yearAccuracy: unknown
+    yearNote: 《晋书》记荀勖因议律而将阮咸外调；任官在议律之后，未记年份。
     note: 本传称荀勖自以论音律远不及咸、疾之，出补始平太守；《乐志》称勖以为异己，出咸为始平相。
     sources:
       - work: 晋书

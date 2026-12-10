@@ -39,10 +39,36 @@
       "topicIds": [
         "sanguo"
       ]
+    },
+    {
+      "source": "yuan-shao",
+      "target": "yuan-tan",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "袁谭为袁绍长子，袁绍令他领青州。（三国志卷六·袁绍传）"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "yuan-shang",
+      "target": "yuan-tan",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "袁谭是袁尚的兄长，二人均为袁绍之子。（三国志卷六·袁绍传附谭、尚）"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
     }
   ],
   "events": [],
-  "collections": [],
+  "collections": [
+    "runan-yuanshi"
+  ],
   "aliases": [
     "袁谭"
   ],
@@ -118,7 +144,17 @@
       "kind": "classic"
     }
   ],
+  "familyLinks": [
+    {
+      "collectionId": "runan-yuanshi",
+      "kind": "member"
+    }
+  ],
   "bioLinks": [
+    {
+      "text": "袁绍",
+      "personId": "yuan-shao"
+    },
     {
       "text": "袁尚",
       "personId": "yuan-shang"

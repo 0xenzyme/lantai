@@ -11,9 +11,7 @@ categories:
   - diplomat
 primary: diplomat
 birthAccuracy: unknown
-death: -630
-deathAccuracy: approx
-deathNote: 生卒年无明文。《春秋左传正义》鲁僖公三十年（前630）记烛之武出城说秦穆公，以该年作活动下限，非寿数。
+deathAccuracy: unknown
 title: 烛之武，夜出围城说秦退兵
 tags:
   - 春秋
@@ -41,6 +39,7 @@ experiences:
       - work: 史記
         part: 鄭世家
         kind: classic
+    personalActivity: true
 ---
 
 烛之武是郑国大夫。鲁僖公三十年（前630年），晋文公与秦穆公合兵围郑，佚之狐向郑文公举荐烛之武。烛之武起初以年老推辞，指出自己壮年时未获任用；郑文公承认未能早用他，又说郑国若亡，对烛之武也没有好处。烛之武接受出使，夜间从城上缒下，去见秦穆公。

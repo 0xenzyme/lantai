@@ -125,6 +125,7 @@ test('N11 朝代/专题只有一个可见切换入口', { timeout: 120_000 }, as
   await page.goto(`${origin}/timeline?topic=tang&view=overview`);
   await waitForTopic(page, '唐', 'tang');
   const chapter = page.locator('#lane-chapters [data-view="tianbao"]');
+  await page.locator('#lane-chapters > summary').click();
   await chapter.waitFor({ state: 'visible' });
   const before = new URL(page.url());
   await chapter.click();
@@ -168,12 +169,9 @@ test('N11 朝代/专题只有一个可见切换入口', { timeout: 120_000 }, as
 
 async function drawnLabels(page: Page): Promise<string[][]> {
   // SVG 与屏幕画布走同一个 renderScene。比较实际文字、刻度和纵向位移，可捕捉 URL 看似相同的取整误差。
-  const exportToggle = page.getByRole('button', { name: '导出', exact: true });
-  if (await exportToggle.isVisible()) await exportToggle.click();
-  const [download] = await Promise.all([
-    page.waitForEvent('download'),
-    page.getByRole('button', { name: '导出 SVG', exact: true }).click(),
-  ]);
+  const svgExport = page.getByRole('button', { name: '导出 SVG', exact: true });
+  if (!(await svgExport.isVisible())) await page.locator('.lt-timeline-actions > summary').click();
+  const [download] = await Promise.all([page.waitForEvent('download'), svgExport.click()]);
   const path = await download.path();
   assert.ok(path);
   return page.evaluate(
@@ -220,7 +218,8 @@ for (const touch of [false, true]) {
     const browser = await chromium.launch(launchOptions());
     t.after(() => browser.close());
     const options = {
-      viewport: touch ? { width: 390, height: 844 } : { width: 1440, height: 900 },
+      // 天宝章节在高屏已能整章显示；用笔记本高度验证非零的纵向阅读位置。
+      viewport: touch ? { width: 390, height: 844 } : { width: 1440, height: 720 },
       isMobile: touch,
       hasTouch: touch,
       permissions: ['clipboard-read', 'clipboard-write'],
@@ -249,6 +248,7 @@ for (const touch of [false, true]) {
     const copy = async (page: Page, expectedLayers: string) => {
       // 剪贴板需要前台文档；按钮文案只停留两秒，成功通告保留到下一次操作。
       await page.bringToFront();
+      await activate(page.locator('.lt-timeline-actions > summary'));
       await activate(page.getByRole('button', { name: '复制链接', exact: true }));
       await page.locator('#status').filter({ hasText: '年表链接已复制' }).waitFor({ state: 'attached' });
       const shared = new URL(await page.evaluate(() => navigator.clipboard.readText()));
@@ -260,7 +260,7 @@ for (const touch of [false, true]) {
 
     const sender = await browser.newPage(options);
     await open(sender, `${origin}/timeline?topic=tang&view=overview`);
-    if (touch) await activate(sender.locator('#btn-filter-toggle'));
+    await activate(sender.locator('#lane-chapters > summary'));
     await activate(sender.locator(chapter));
     await activate(sender.locator('#card-close'));
     assert.equal(await sender.locator(chapter).getAttribute('aria-current'), 'true');
@@ -305,19 +305,13 @@ for (const touch of [false, true]) {
       mkdirSync(screenshotDir, { recursive: true });
       if (touch) {
         await receiver.screenshot({ path: join(screenshotDir, 'mobile-chart.png'), animations: 'disabled' });
-        await activate(receiver.locator('#btn-filter-toggle'));
-        await receiver
-          .locator('#lane-panel')
-          .evaluate((panel) =>
-            Promise.all(panel.getAnimations().map((animation) => animation.finished)).then(() => undefined),
-          );
-        await receiver.locator(chapter).evaluate((current) => current.scrollIntoView({ block: 'nearest' }));
+        await activate(receiver.locator('#lane-chapters > summary'));
       }
       await receiver.screenshot({
         path: join(screenshotDir, touch ? 'mobile.png' : 'desktop.png'),
         animations: 'disabled',
       });
-      if (touch) await activate(receiver.locator('#btn-filter-close'));
+      if (touch) await activate(receiver.locator('#lane-chapters > summary'));
     }
     assert.deepEqual(await drawnLabels(receiver), drawing);
     t.diagnostic(
@@ -363,6 +357,67 @@ for (const touch of [false, true]) {
   });
 }
 
+test('朝政高亮保留选中的戴圣或战事，取消选择后恢复原高亮', { timeout: 60_000 }, async (t) => {
+  const server = devServer();
+  t.after(() => server?.kill('SIGTERM'));
+  await waitForServer();
+  const browser = await chromium.launch(launchOptions());
+  t.after(() => browser.close());
+  const page = await browser.newPage({ viewport: { width: 1446, height: 993 } });
+  await page.addInitScript(() => {
+    // 记录实际 Canvas 的绘制：每条生命线或事件节点先填色，随后绘制姓名或标题。
+    const context = CanvasRenderingContext2D.prototype;
+    const { fill, fillText } = context;
+    const marks: Record<string, { bar: number; text: number }> = {};
+    let bar = 1;
+    context.fill = function (...args: [CanvasFillRule?] | [Path2D, CanvasFillRule?]) {
+      if (this.canvas.id === 'chart') bar = this.globalAlpha;
+      return Reflect.apply(fill, this, args);
+    };
+    context.fillText = function (text, x, y, ...rest) {
+      if (this.canvas.id === 'chart' && ['戴圣（小戴）', '东方朔', '张骞通西域', '七国之乱'].includes(text)) {
+        marks[text] = { bar, text: this.globalAlpha };
+        this.canvas.dataset.paint = JSON.stringify(marks);
+      }
+      return fillText.call(this, text, x, y, ...rest);
+    };
+  });
+  const query = new URLSearchParams({
+    topic: 'han',
+    view: 'overview',
+    line: 'people',
+    person: 'dai-sheng',
+    from: '-161',
+    to: '19',
+    chip: 'political',
+    hide: 'lane:general,lane:xiongnu,lane:opposite,lane:xinmang,lane:emperor,lane:consort,lane:kin,lane:chancellor',
+    layers: 'people,war,history',
+    scroll: '0',
+  });
+  await page.goto(`${origin}/timeline?${query}`, { waitUntil: 'domcontentloaded' });
+  await page.locator('#card.show').getByRole('heading', { name: '戴圣（小戴）' }).waitFor();
+  const readMarks = async (): Promise<Record<string, { bar: number; text: number }>> =>
+    JSON.parse((await page.locator('#chart').getAttribute('data-paint'))!);
+
+  const selected = await readMarks();
+  assert.deepEqual(selected['戴圣（小戴）'], { bar: 1, text: 1 }, '选中人物的色条与姓名不能被朝政高亮淡化');
+  assert.ok(selected['东方朔'].bar < 1, '未选人物的色条仍服从朝政高亮');
+  assert.equal(selected['张骞通西域'].bar, 1);
+  assert.match(await page.locator('#highlight-result').innerText(), /18 条朝政纪事/);
+
+  await page.locator('#card-close').click();
+  const cleared = await readMarks();
+  assert.ok(cleared['戴圣（小戴）'].bar < 1);
+  assert.equal(cleared['戴圣（小戴）'].text, 1, '取消选择后仍可读到人名，供读者继续挑选');
+  assert.equal(cleared['张骞通西域'].bar, 1);
+  assert.equal(await page.locator('#chips [data-filter="political"]').getAttribute('aria-pressed'), 'true');
+
+  await page.locator('#search').fill('七国之乱');
+  await page.locator('#search-results [data-action="select"][data-id="qiguo-zhi-luan"]').click();
+  await page.locator('#card.show').getByRole('heading', { name: '七国之乱' }).waitFor();
+  assert.deepEqual((await readMarks())['七国之乱'], { bar: 1, text: 1 }, '不属于朝政的选中事件也应清晰');
+});
+
 for (const touch of [false, true]) {
   const device = touch ? '手机触屏' : '桌面';
   test(`年表高亮与断代入口 · ${device}`, { timeout: 75_000 }, async (t) => {
@@ -381,7 +436,8 @@ for (const touch of [false, true]) {
     };
     const chip = (id: string) => page.locator(`#chips [data-filter="${id}"]`);
     const result = page.locator('#highlight-result');
-    await openTimeline('topic=han&view=hanchu&from=-175&to=-142&strip=1');
+    // 此窗包含七国之乱和窦太后可考的卒年，不依赖推测的生年。
+    await openTimeline('topic=han&view=hanchu&from=-175&to=-135&strip=1');
     await activate(chip('military'));
     assert.equal(await chip('military').getAttribute('aria-pressed'), 'true');
     assert.equal(await result.innerText(), '当前视窗高亮 1 条战事。');
@@ -450,7 +506,7 @@ for (const touch of [false, true]) {
     await waitForTopic(page, '汉代', 'han');
     const cases = [
       { id: 'xia', event: 'gan-zhizhan' },
-      { id: 'shang', event: 'pangeng-qiandu' },
+      { id: 'shang', topic: 'shang-zhou', event: 'pangeng-qiandu', person: 'pan-geng' },
       { id: 'liao', event: 'qidan-jianguo', person: 'yelv-abaoji' },
       { id: 'xixia', event: 'haoshuichuan-zhizhan', person: 'li-yuanhao' },
       { id: 'jin-chao', event: 'jingkang-zhibian', person: 'wanyan-aguda' },
@@ -488,7 +544,13 @@ for (const touch of [false, true]) {
       for (const year of years) assert.ok(displayedYears.includes(year), `${dynasty.name}：${displayedYears}`);
       assert.equal(await page.locator('#dynasty-track [aria-current="true"]').getAttribute('data-dynasty'), item.id);
       const scope = await head.locator('.lt-topic-range').innerText();
-      let sourcePeople: Pick<Topic['people'][number], 'id' | 'birth' | 'death'>[] = peopleIndex.people;
+      let sourcePeople: {
+        id: string;
+        birth?: number;
+        death?: number;
+        activityYears?: number[];
+        activityPoints?: { year: number }[];
+      }[] = peopleIndex.people;
       if (item.topic) {
         const entry = catalog.topics.find((t) => t.id === item.topic)!;
         const topic: Topic = JSON.parse(readFileSync(join('public/data', entry.file), 'utf8'));
@@ -496,32 +558,37 @@ for (const touch of [false, true]) {
         assert.match(scope, /专题/);
         if (topic.meta.title !== dynasty.name) assert.ok(scope.includes(topic.meta.title), scope);
         assert.ok(
-          topic.meta.range.every((y) => scope.includes(String(y))),
+          topic.meta.range.every((y) => scope.includes(y < 0 ? '前' + -y : String(y))),
           scope,
         );
         assert.equal(await page.locator('#lane-chapters [data-view="overview"]').count(), 1);
       } else {
         assert.match(scope, /年代定位/);
         assert.equal(await page.locator('#lane-chapters [data-view]').count(), 0);
+        assert.equal(await page.locator('#lane-chapters').isVisible(), false);
         assert.deepEqual(requestedTopics, [], '只定位年代时不得另取相近人物专题');
       }
       const peopleIds = await list
         .locator('[data-kind="person"]')
         .evaluateAll((rows) => rows.map((row) => row.getAttribute('data-id')).sort());
-      const expectedPeople = sourcePeople.filter((p) => {
+      const expectedPeople = sourcePeople.flatMap((p) => {
         const from = p.birth ?? p.death;
         const to = p.death ?? p.birth;
-        return from !== undefined && to !== undefined && from <= dynasty.to && to >= dynasty.from;
+        const marks = from !== undefined && to !== undefined && from <= dynasty.to && to >= dynasty.from ? [p.id] : [];
+        for (const year of p.activityYears ?? p.activityPoints?.map((point) => point.year) ?? []) {
+          if (year >= dynasty.from && year <= dynasty.to) marks.push(p.id);
+        }
+        return marks;
       });
-      assert.deepEqual(peopleIds, expectedPeople.map((p) => p.id).sort(), '人物按标明的资料来源及可考年份列出');
-      if (item.person) assert.equal(await list.locator(`[data-kind="person"][data-id="${item.person}"]`).count(), 1);
+      assert.deepEqual(peopleIds, expectedPeople.sort(), '可考生卒与窗口内每项本人活动均可独立定位');
+      if (item.person) assert.ok(peopleIds.includes(item.person));
       // 辽、宋并存。年代定位应能读到同期的王安石，不表示他归属于辽。
       if (item.id === 'liao') assert.equal(await list.locator('[data-kind="person"][data-id="wang-anshi"]').count(), 1);
       const eventIds = await list
         .locator('[data-kind="event"]')
         .evaluateAll((buttons) => buttons.map((button) => button.getAttribute('data-id')).sort());
       assert.deepEqual(eventIds, expectedEvents);
-      const people = peopleIds.length;
+      const people = new Set(peopleIds).size;
       assert.equal(
         await page.locator('[data-group-count="people"]').textContent(),
         `（${people}）`,

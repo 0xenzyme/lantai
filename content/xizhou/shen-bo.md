@@ -33,6 +33,7 @@ sources:
     kind: classic
 experiences:
   - id: shen-bo-receives-command
+    personalActivity: true
     label: 受宣王锡命
     year: -821
     yearAccuracy: exact

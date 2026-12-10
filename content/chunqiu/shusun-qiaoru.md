@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - lu
+categories:
+  - qingshi
+primary: qingshi
 birthAccuracy: unknown
-death: -575
-deathAccuracy: approx
-deathNote: 卒年不详。《春秋左傳正義·成公十有六年》记十月侨如奔齐，后又奔卫但未另记年份；取前575年出奔为本人可定位的活动约位，非寿数，也不是最后出现。
+deathAccuracy: unknown
 title: 鲁叔孙宣伯，奔齐后奔卫
 aliases:
   - 叔孙宣伯
@@ -42,6 +43,7 @@ experiences:
       - work: 春秋左傳正義
         part: 成公十有六年
         kind: classic
+    personalActivity: true
 ---
 
 叔孙侨如又称叔孙宣伯，是叔孙得臣之子、叔孙豹之兄。成公二年（前589年）秋，他率军围棘；《左传》说鲁国取回汶阳田后，棘邑仍不服，故命其围城。传注称侨如为叔孙得臣之子，另一处明言叔孙豹是其弟。现存记载能确认他在鲁国公室和叔孙氏中的位置，却没有交代他的生年或入仕年份。

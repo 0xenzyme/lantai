@@ -16,6 +16,10 @@ placeIds:
   - changan
 polity:
   - zhou
+people:
+  - gong-bo-he
+  - shao-hu
+  - zhou-dinggong
 causes:
   - guoren-baodong
 aliases:

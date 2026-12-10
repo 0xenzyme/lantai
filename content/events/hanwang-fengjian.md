@@ -19,6 +19,9 @@ placeIds:
 polity:
   - chu-han
   - han
+people:
+  - xiang-yu
+  - liu-bang
 result: 项羽分封十八诸侯，刘邦受封汉王，秦亡后的楚汉争衡由此展开
 causes:
   - julu-zhizhan

@@ -30,7 +30,20 @@
       "lane": "literati"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "mi-fu",
+      "target": "mi-youren",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "米友仁为米芾之子，米芾曾向徽宗呈上儿子的《楚山清晓图》。（《宋史》卷444）"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "aliases": [
@@ -49,7 +62,15 @@
           "part": "卷四百四十四·米芾传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "米芾",
+            "personId": "mi-fu"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -57,6 +78,12 @@
       "work": "宋史",
       "part": "米友仁传",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "米芾",
+      "personId": "mi-fu"
     }
   ]
 }

@@ -6,12 +6,15 @@ profile: full
 gender: male
 polity:
   - qing
+categories:
+  - general
+primary: general
 birth: 1844
 birthAccuracy: approx
-birthNote: 本传不载生年。生年 1844 为候选台账约略系年，本库无明文可徵，标 approx。raw/清/清史稿/卷454.md:38
+birthNote: 《清史稿》本传记享年51岁，据卒年与虚岁逆推。
 death: 1894
 deathAccuracy: approx
-deathNote: 本传不载寿数。清史稿卷454作光绪二十年（1894）晋锡一等男；今以该年为活动下限系年，非寿数。raw/清/清史稿/卷454.md:38
+deathNote: 《清史稿》卷454记光绪二十年应召未行而病，未几卒，年五十一。
 title: 收复新疆的首任巡抚
 sources:
   - work: 清史稿

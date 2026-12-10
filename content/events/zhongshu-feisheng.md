@@ -17,6 +17,8 @@ people:
   - zhu-yuanzhang
   - hu-wei-yong
 result: 罢中书省，废丞相，改五军都督府
+causes:
+  - hongwu-chengdi
 aliases:
   - 胡惟庸案
   - 废丞相

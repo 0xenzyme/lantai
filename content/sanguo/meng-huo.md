@@ -26,6 +26,7 @@ sources:
     kind: classic
 experiences:
   - id: shan-yi
+    personalActivity: true
     label: 应雍闿扇夷
     year: 223
     yearAccuracy: exact

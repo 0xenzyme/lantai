@@ -17,6 +17,8 @@ belligerents:
   - minguo
   - riben
 result: 卢沟桥事变爆发，全面抗战开始
+consequences:
+  - kangri-zhanzheng
 aliases:
   - 卢沟桥事变
 sources:

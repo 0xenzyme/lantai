@@ -20,6 +20,8 @@ belligerents:
   - minguo
   - jiefangjun
 result: 国民党军主力被歼，长江以北大局已定
+causes:
+  - quanmian-neizhan
 consequences:
   - dujiang-zhanyi
 aliases:

@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - jin-guo
+categories:
+  - qingshi
+primary: qingshi
 birthAccuracy: unknown
-death: -549
-deathAccuracy: approx
-deathNote: 生卒不详。取《春秋左傳正義·襄公二十四年》所记范宣子为政为最后明确活动锚点，前549年仅作活动下限，非寿数。旧稿前565年下限与其后事迹矛盾。
+deathAccuracy: unknown
 title: 晋国范宣子，曾主持国政
 sources:
   - work: 春秋左傳正義
@@ -67,6 +68,7 @@ experiences:
       - work: 春秋左傳正義
         part: 襄公二十四年
         kind: classic
+    personalActivity: true
 ---
 
 士匄又称范宣子，是晋国范氏人物。襄公八年，晋侯派他聘问鲁国；翌年他佐荀罃将中军。襄公十年，他与荀偃参与攻偪阳，两人请求伐城并建议封宋向戌。荀罃认为城小而固，胜之不武，若不能取胜反会受嘲笑；二人坚持后，晋军围城。围城七日未克，士匄与荀偃又请撤退，荀罃责其最初倡议攻城、如今求退；随后荀偃、士匄亲率士卒攻城，冒着矢石。襄公二十四年，他以范宣子身份接待鲁使穆叔。这些记录显示他从出使鲁国到参与晋国军政，并在后来主持国政。

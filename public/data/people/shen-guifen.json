@@ -26,7 +26,20 @@
       "lane": "chancellor"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "tong-zhi",
+      "target": "shen-guifen",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "《清史稿》卷436：「疏陳現辦情形，上韙之，頒行各省，著為令」。同治年间沈桂芬奏请禁止栽种罂粟，朝廷认可并通令各省。"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [

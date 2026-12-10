@@ -9,9 +9,7 @@ polity:
 categories:
   - official
 birthAccuracy: unknown
-death: -630
-deathAccuracy: approx
-deathNote: 卒年不详。前630年为有明确纪年的本人活动下限（非寿数）：《左传》僖公三十年记秦军解郑围后，狐偃请击秦军。旧取前628年晋文公卒年不能证明狐偃仍在世。《史记》晋襄公六年卒者作「咎季子犯」，《左传》同年作臼季，杜注指胥臣，不能据此定狐偃卒年。
+deathAccuracy: unknown
 activePlaces:
   - chengpu
 title: 晋文公之舅，流亡归国与城濮战事的谋臣
@@ -106,6 +104,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
 ---
 
 狐偃是晋公子重耳之舅，又称子犯、舅犯。《史记·晋世家》将他列在重耳早年的从者中；《左传》僖公二十三年记他随重耳流亡，晋怀公命从亡者归国时，他与兄弟狐毛仍留在重耳身边，父亲狐突因不肯召回二子而被杀。重耳在齐国安居，狐偃与赵衰商议离齐；齐姜得知后又同狐偃谋划，灌醉重耳并载他启程。重耳醒来持戈追逐狐偃，终究继续西行。狐偃的作用在于推动重耳离开安逸之地，继续寻求归晋，而不是独自决定此事。

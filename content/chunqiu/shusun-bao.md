@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - lu
+categories:
+  - qingshi
+primary: qingshi
 birthAccuracy: unknown
 death: -538
 deathAccuracy: exact

@@ -33,6 +33,8 @@ evolution:
 events:
   - zouzhe-zhidu
   - junjichu-sheli
+collections:
+  - kangyongqian-sanchao
 sources:
   - work: 清史稿
     part: 卷八·圣祖本纪

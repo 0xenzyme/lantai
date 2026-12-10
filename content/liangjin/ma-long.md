@@ -6,10 +6,12 @@ profile: full
 gender: male
 polity:
   - jin
+categories:
+  - general
+primary: general
 birthAccuracy: unknown
-death: 300
-deathAccuracy: approx
-deathNote: 卷057载太熙初封奉高县侯、加东羌校尉后「积十余年」，其后仍有活动并复职，最终卒于官；卷004与通鉴卷082校定太熙初约为290。约300年后仅作可考活动及卒年下限，非实际卒年或寿数，实卒年不详。
+deathAccuracy: unknown
+deathNote: 《晋书》记镇守陇右十余年后复职，卒于官，未记卒年。
 title: 募勇士复凉州之将
 sources:
   - work: 晋书
@@ -23,6 +25,7 @@ sources:
     kind: classic
 experiences:
   - id: xianning-four-xinyang-bai
+    personalActivity: true
     label: 咸宁四年先陈杨欣必败、河西断绝
     year: 278
     yearAccuracy: exact
@@ -36,6 +39,7 @@ experiences:
         part: 卷080·晋纪二·咸宁四年
         kind: classic
   - id: xianning-five-muyong
+    personalActivity: true
     label: 咸宁五年正月请命募勇士三千五百
     year: 279
     yearAccuracy: exact
@@ -49,6 +53,7 @@ experiences:
         part: 卷080·晋纪二·咸宁五年
         kind: classic
   - id: xianning-five-zhan-shunjineng
+    personalActivity: true
     label: 咸宁五年十二月斩树机能平凉州
     year: 279
     yearAccuracy: exact

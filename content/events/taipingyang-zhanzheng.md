@@ -19,6 +19,8 @@ belligerents:
   - yingjili
   - riben
 result: 中国对日宣战，抗战与世界反法西斯战争连成一线
+consequences:
+  - kangzhan-shengli
 aliases:
   - 太平洋战争爆发
   - 中华民国对日宣战

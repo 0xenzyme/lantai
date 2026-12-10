@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - song-guo
+categories:
+  - qingshi
+primary: qingshi
 birthAccuracy: unknown
-death: -556
-deathAccuracy: approx
-deathNote: 生卒不详；以《左传》襄公十七年筑台（前556）为唯一可系年的个人活动，非寿数。
+deathAccuracy: unknown
 title: 宋太宰，筑台妨农功
 sources:
   - work: 春秋左傳正義
@@ -25,6 +26,7 @@ experiences:
       - work: 春秋左傳正義
         part: 襄公十七年
         kind: classic
+    personalActivity: true
 ---
 
 皇国父是宋平公时的太宰。《左传》襄公十七年记他为平公筑台，工程妨碍农功。传注指出当时正值收敛季节；司城子罕请求等农事结束后再动工，平公没有答应。于是筑台工程继续进行，役夫不得不在收获时节承担工程。

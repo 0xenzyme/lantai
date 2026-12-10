@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - qing
+categories:
+  - scholar
+primary: scholar
 birthAccuracy: unknown
 birthPlaceId: beijing
 deathAccuracy: unknown
@@ -16,6 +19,7 @@ sources:
     kind: classic
 experiences:
   - id: zhu-yun-cheng-jinshi
+    personalActivity: true
     label: 乾隆甲戌成进士
     year: 1754
     yearAccuracy: exact
@@ -25,6 +29,7 @@ experiences:
         part: 卷485·文苑传二·朱筠
         kind: classic
   - id: zhu-yun-dian-fujian-xiangshi
+    personalActivity: true
     label: 典福建乡试
     year: 1770
     yearAccuracy: exact
@@ -34,6 +39,7 @@ experiences:
         part: 卷485·文苑传二·朱筠
         kind: classic
   - id: zhu-yun-du-anhui-xuezheng
+    personalActivity: true
     label: 督安徽学政
     year: 1771
     yearAccuracy: exact

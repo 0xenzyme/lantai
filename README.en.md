@@ -4,7 +4,7 @@
 [![License: MIT](https://img.shields.io/badge/Code-MIT-blue)](LICENSE)
 [![Content: CC BY-SA 4.0](https://img.shields.io/badge/Content-CC%20BY--SA%204.0-orange)](LICENSE-CONTENT.md)
 
-**3,630 historical figures · 762 events · 71 thematic collections · 80 historical cities · 2070 BCE — 1949 CE**, aligned on a single zoomable, searchable timeline.
+**3,678 historical figures · 755 events · 91 thematic collections · 80 historical cities · 2070 BCE — 1949 CE**, aligned on a single zoomable, searchable timeline.
 Lifelines of people sit next to wars, institutions, cities, and classical works — drag Li Bai next to the An Lushan Rebellion and history becomes a web.
 
 > **Try it live: <https://lantai.0xenzyme.dev>**
@@ -16,9 +16,9 @@ Lifelines of people sit next to wars, institutions, cities, and classical works 
 
 - **Panoramic timeline canvas**: people and events share one axis; selecting any entry drops a gold year line across everything alive at that moment. Density upgrades automatically as you zoom, and every viewport, chapter, and selection is a shareable deep link.
 - **"That Year" & Comparison Desk**: jump to any BCE/CE year or reign title (570 reign titles indexed) to see concurrent rulers, ongoing events, and living figures with exact ages; compare 2–8 figures side by side with lifespan overlaps, same-age milestones, shared events, and shortest verified relation paths.
-- **71 thematic collections & history-vs-folklore notes**: curated cohorts across politics, warfare, literature, and travel routes, labeled by provenance (`roster` / `traditional` / `curated`), with side-by-side "standard history vs. romance/variant" comparisons, timelines, and works views.
+- **91 thematic collections & history-vs-folklore notes**: curated cohorts across politics, prominent families, warfare, literature, and travel routes, labeled by provenance (`roster` / `traditional` / `curated`), with side-by-side "standard history vs. romance/variant" comparisons, timelines, and works views.
 - **"One City, A Thousand Years"**: 80 structured historical places linking ancient and modern names, chronologically aggregating each city's major events and notable figures.
-- **Institutions, guided paths & intent search**: 24 institutional concepts, 16 structured reading paths, 1,464 works, and 8,888 verified relation edges, surfaced via ⌘K intent search across years, reign titles, ancient/modern places, concepts, and people.
+- **Institutions, guided paths & intent search**: 29 institutional concepts, 21 structured reading paths, 1,496 works, and 9,224 verified relation edges, surfaced via ⌘K intent search across years, reign titles, ancient/modern places, concepts, and people.
 - **Local-first Study & high-density share cards**: browser-local bookmarks, saved comparisons, and reading progress (`localStorage` with JSON import/export and graceful incognito fallback); export timelines as PNG / true vector SVG plus 4 high-density share cards (That Year, Comparison, Collection map, History-vs-variant).
 - **Four-tier dating confidence & primary-source verification**: every life and event date preserves `exact` / `approx` / `disputed` / `unknown` provenance with notes verified against classical chronicles.
 
@@ -30,7 +30,7 @@ Lifelines of people sit next to wars, institutions, cities, and classical works 
 
 - **Canvas timeline engine**: [d3-zoom](https://d3js.org/d3-zoom) gestures with a custom lane layout; 4,000+ entries stay smooth across four millennia.
 - **Canvas accessibility**: a DOM entity list stays in sync with the viewport for keyboard and screen-reader traversal; the primary mobile path works at 375px width with 44px touch targets.
-- **Lean boot & static prerendering**: the boot path loads lean indexes and fetches details on demand; build-time prerendering outputs all index pages, 26 eras, 80 places, 24 concepts, 71 collections, 16 guided paths, and `sitemap.xml`.
+- **Lean boot & static prerendering**: the boot path loads lean indexes and fetches details on demand; build-time prerendering outputs all index pages, 26 eras, 80 places, 29 concepts, 91 collections, 21 guided paths, and `sitemap.xml`.
 - **Light and static**: zero server, zero database, zero external fonts or third-party scripts; `dist/` self-hosts on any static server with full CSP. Light (rice-paper) and dark archival themes share one token map.
 - **Content as code**: people, events, collections, concepts, and paths live in Markdown with JSON Schema validation, chronological/relation lint gates, and CI alongside application code.
 

@@ -11,9 +11,7 @@ categories:
   - strategist
 primary: strategist
 birthAccuracy: unknown
-death: -628
-deathAccuracy: approx
-deathNote: 《春秋左傳正義》僖公三十二年记蹇叔谏袭郑、哭送秦师；该年为前628年，只作可系年的活动约位，非卒年或寿数。秦穆公三十三年殽败后追念其言，不证明蹇叔当年仍在世。
+deathAccuracy: unknown
 title: 秦大夫，谏袭郑并预警殽险
 tags:
   - 春秋
@@ -52,6 +50,7 @@ experiences:
       - work: 史記
         part: 秦本紀
         kind: classic
+    personalActivity: true
   - id: jianshu-songshi
     label: 哭送秦师，预警殽险
     year: -628
@@ -64,6 +63,7 @@ experiences:
       - work: 史記
         part: 秦本紀
         kind: classic
+    personalActivity: true
 ---
 
 蹇叔的早年经历，主要由百里奚的自述保存。《史记·秦本纪》记百里奚困于齐、在铚地乞食时，蹇叔收留了他。此后百里奚想事齐君无知、求用于周王子颓，又在虞君手下任事时，蹇叔都曾劝他止步。百里奚说，自己听从前两次劝告而脱险；但他贪恋虞君之禄，没有听从最后一次劝告，终于遇上虞国之难。穆公听取百里奚的举荐，以厚币迎蹇叔入秦，任为上大夫。史书没有记下蹇叔的生年，也没有提供他入秦的绝对纪年。

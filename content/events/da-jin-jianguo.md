@@ -20,6 +20,9 @@ people:
 result: 完颜阿骨打称帝，国号大金，女真由部落联盟立为王朝
 causes:
   - chuhedian-zhizhan
+  - mengan-mouke-zhi
+consequences:
+  - hushibugang-zhizhan
 sources:
   - work: 金史
     part: 太祖本纪

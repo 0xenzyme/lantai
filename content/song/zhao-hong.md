@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - song
+categories:
+  - royal-kin
+primary: royal-kin
 birthAccuracy: unknown
 death: 1225
 deathAccuracy: exact

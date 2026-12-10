@@ -10,9 +10,7 @@ categories:
   - chancellor
   - official
 primary: chancellor
-birth: 1630
-birthAccuracy: approx
-birthNote: 《明史》无其专传，生卒皆不载；年表崇祯三年六月以礼部尚书兼东阁大学士入，此系入阁之年（1630），非生年。
+birthAccuracy: unknown
 deathAccuracy: unknown
 deathNote: 年表不著其罢免之年，他传所及止于崇祯间在阁，卒年无考。
 title: 崇祯阁臣
@@ -37,6 +35,20 @@ sources:
   - work: 明史
     part: 卷258·黄绍杰传（附李世祺）
     kind: classic
+experiences:
+  - id: year-1630-record
+    label: 以礼部尚书入阁
+    year: 1630
+    yearAccuracy: exact
+    personalActivity: true
+    note: 崇祯三年六月，吴宗达以礼部尚书兼东阁大学士入阁。
+    sources:
+      - work: 明史
+        part: 卷110·表十一·宰辅年表二
+        kind: classic
+      - work: 明史
+        part: 卷251·列传第一百三十九·成基命传
+        kind: classic
 ---
 
 《明史》没有为吴宗达另立列传，现存叙事主要见于宰辅年表、成基命传及张玮传；他的籍贯、科第和入仕前经历皆未说明。《吴中行传》附记他是吴中行的从子，并称其后来官至少傅、建极殿大学士；这一家世材料没有延伸到他的幼年或科举。可确认的仕履从崇祯三年（1630）六月开始，因此不把入阁年份当作出生年，也不补写未见于本地原典的早年经历。

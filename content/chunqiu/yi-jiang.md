@@ -6,6 +6,9 @@ profile: full
 gender: female
 polity:
   - wei-guo
+categories:
+  - consort
+primary: consort
 birthAccuracy: unknown
 death: -696
 deathAccuracy: approx

@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - qing
+categories:
+  - official
+primary: official
 birthAccuracy: unknown
 deathAccuracy: unknown
 deathNote: 卷128宣统元年记张人骏将导淮列案交议，是任事时点；卷25宣统三年记江宁失陷后张人骏走上海，故1909不是卒年。所查卷篇未载确切卒年。raw/清/清史稿/卷128.md:58; 卷25·宣统三年。

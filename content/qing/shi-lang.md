@@ -23,6 +23,17 @@ sources:
   - work: 清史稿
     part: 施琅传
     kind: classic
+experiences:
+  - id: taiwan-pingding
+    label: 清平台湾
+    yearAccuracy: unknown
+    event: taiwan-pingding
+    note: 郑克塽迎降，台湾平
+    sources:
+      - work: 清史稿
+        part: 施琅传
+        kind: classic
+    personalActivity: true
 ---
 
 施琅，字琢公，福建晋江人，早年为明总兵郑芝龙部下左冲锋。顺治三年清军平定福建，他随郑芝龙降清，继而从征广东，参与平定顺德、东莞、三水、新宁等县。郑芝龙入京后，其子郑成功盘踞海岛，招施琅归附而遭拒，遂将施琅拘执并系其家属。施琅设法脱身，父施大宣、弟施显及子侄却被郑成功杀害。顺治十三年，他随定远大将军世子济度在福州击败郑成功，授同安副将；顺治十六年郑成功据台湾，施琅升任同安总兵。

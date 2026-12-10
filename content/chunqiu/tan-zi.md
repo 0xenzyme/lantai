@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - tan-guo
+categories:
+  - vassal
+primary: vassal
 birthAccuracy: unknown
-death: -684
-deathAccuracy: approx
-deathNote: 春秋左传·庄公十年（前684）「冬，齊師滅譚，譚無禮也。譚子奔莒」（raw/春秋/春秋左傳正義/卷07.md:569）。活动年，非寿数。齐灭谭，谭子奔莒，经传不书卒。
+deathAccuracy: unknown
 title: 谭子，齐灭谭
 sources:
   - work: 春秋左傳正義
@@ -25,6 +26,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷07
         kind: classic
+    personalActivity: true
   - id: tanzi-benju
     label: 奔莒
     year: -684
@@ -34,6 +36,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷07
         kind: classic
+    personalActivity: true
 ---
 
 谭子为谭国之君，个人名和生年不详。庄公十年传先追记齐侯出奔时经过谭国，谭人没有以礼相待；齐侯复入齐后，诸侯都来祝贺，谭子又未到。传把这两次失礼与下一年齐师灭谭的缘由相连。

@@ -1,0 +1,49 @@
+{
+  "id": "shen-gong-wuchen",
+  "name": "申公巫臣",
+  "display": "申公巫臣",
+  "birthAccuracy": "unknown",
+  "deathAccuracy": "unknown",
+  "title": "原为楚申公，后奉晋侯命出使吴国，途经莒国议城防",
+  "categories": [
+    "official"
+  ],
+  "primary": "official",
+  "polity": [
+    "chu",
+    "jin-guo"
+  ],
+  "gender": "male",
+  "contractVersion": 1,
+  "profile": "brief",
+  "topics": [
+    {
+      "id": "chunqiu",
+      "title": "春秋",
+      "lane": "minister"
+    }
+  ],
+  "relations": [
+    {
+      "source": "ju-quqiugong",
+      "target": "shen-gong-wuchen",
+      "type": "contact",
+      "directed": false,
+      "notes": [
+        "巫臣出使吴国，路过莒，与渠丘公同立城池旁。他说城墙已坏，提醒渠丘公别以为地方偏远就无人图谋。（春秋左传正义卷二十六·成公八年）"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    }
+  ],
+  "events": [],
+  "collections": [],
+  "sources": [
+    {
+      "work": "春秋左传正义",
+      "part": "卷二十六·成公八年",
+      "kind": "classic"
+    }
+  ]
+}

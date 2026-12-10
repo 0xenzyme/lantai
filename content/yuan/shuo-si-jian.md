@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - yuan
+categories:
+  - chancellor
+primary: chancellor
 birthAccuracy: unknown
 death: 1364
 deathAccuracy: exact

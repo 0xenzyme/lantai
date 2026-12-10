@@ -10,9 +10,7 @@ categories:
   - consort
 primary: consort
 birthAccuracy: unknown
-death: -473
-deathAccuracy: approx
-deathNote: 生卒无明文，史不立于传。西施之事系于吴越之役：越句践既困于会稽，乃以美女遗吴；吴亡在公元前473年，故取其亡为活动下限，非寿数。
+deathAccuracy: unknown
 title: 越之美人，吴之所以亡
 tags:
   - 春秋

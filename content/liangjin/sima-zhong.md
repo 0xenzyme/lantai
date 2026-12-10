@@ -26,6 +26,17 @@ sources:
   - work: 晋书
     part: 惠帝纪
     kind: classic
+experiences:
+  - id: baxia-zhiluan
+    label: 八王之乱
+    yearAccuracy: unknown
+    event: baxia-zhiluan
+    note: 前后十六年诸王与贾后连环相攻，赵王伦一度篡位；东海王越最终胜出但西晋中央与宗室武力耗竭，直接开启五胡入局与永嘉之乱
+    sources:
+      - work: 晋书
+        part: 惠帝纪
+        kind: classic
+    personalActivity: true
 ---
 
 司马衷字正度，是武帝第二子。泰始三年（267），年九岁即被立为皇太子。武帝曾召东宫官属，让太子裁决尚书事，衷不能答；贾妃令左右代答，张泓指出不应引古义、应直据事理，遂拟草令太子亲书，武帝看后大悦，太子之位因此暂安。朝臣原已怀疑他不堪政事，武帝也心有疑虑；这场试问虽暂保储位，却没有消除朝廷对太子治政能力的担心。

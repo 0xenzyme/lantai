@@ -133,7 +133,7 @@ export interface TimelineDom {
   chips: HTMLElement;
   lanePanel: HTMLElement;
   laneList: HTMLElement;
-  laneChapters: HTMLElement;
+  laneChapters: HTMLDetailsElement;
   stripToggle: HTMLButtonElement;
   search: HTMLInputElement;
   searchResults: HTMLElement;
@@ -168,7 +168,7 @@ export function initializeRuntimeDom(root: ParentNode): void {
     chips: get<HTMLElement>('#chips'),
     lanePanel: get<HTMLElement>('#lane-panel'),
     laneList: get<HTMLElement>('#lane-list'),
-    laneChapters: get<HTMLElement>('#lane-chapters'),
+    laneChapters: get<HTMLDetailsElement>('#lane-chapters'),
     stripToggle: get<HTMLButtonElement>('#btn-strip'),
     search: get<HTMLInputElement>('#search'),
     searchResults: get<HTMLElement>('#search-results'),

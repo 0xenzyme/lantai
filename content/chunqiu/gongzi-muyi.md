@@ -6,10 +6,12 @@ profile: full
 gender: male
 polity:
   - song-guo
+categories:
+  - royal-kin
+  - qingshi
+primary: royal-kin
 birthAccuracy: unknown
-death: -638
-deathAccuracy: approx
-deathNote: 《春秋左傳正義》卷14僖公二十二年（前638）记子鱼在泓战前、战后进言；前638年仅作本人活动下限，非寿数，不是卒年。
+deathAccuracy: unknown
 title: 宋左师子鱼，谏战泓水
 sources:
   - work: 春秋左傳正義
@@ -49,6 +51,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷14
         kind: classic
+    personalActivity: true
 ---
 
 公子目夷又称子鱼，是宋襄公的庶兄。宋公病重时，太子兹父曾请父亲改立目夷，理由是目夷年长且仁厚。目夷辞让，说能够把国让出才是大仁，自己比不上；由庶子继位也不合礼序。他随即退走。宋襄公即位后仍任他为左师，听取政事；《左传》称宋国因此得到治理，并记鱼氏世代担任左师。

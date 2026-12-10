@@ -24,18 +24,27 @@ sources:
   - work: 錄鬼簿
     part: 前辈已死名公才人
     kind: classic
+  - work: 四友斋丛说
+    part: 卷三十七·词曲
+    kind: classic
+  - work: 元曲选
+    part: 破幽梦孤雁汉宫秋·第四折
+    kind: classic
 works:
   - id: hangongqiu
     title: 汉宫秋
-    kind: other
+    kind: drama
     note: 《录鬼簿》作《汉宫秋》，又题孤雁汉宫秋。
     sources:
       - work: 錄鬼簿
         part: 前辈已死名公才人
         kind: classic
+      - work: 元曲选
+        part: 破幽梦孤雁汉宫秋·第四折
+        kind: classic
   - id: jianfubei
     title: 荐福碑
-    kind: other
+    kind: drama
     note: 书目又题半夜雷轰荐福碑、三封书谒扬州牧。
     sources:
       - work: 錄鬼簿
@@ -43,7 +52,7 @@ works:
         kind: classic
   - id: qingshanlei
     title: 青衫泪
-    kind: other
+    kind: drama
     note: 又题江州司马青衫泪。
     sources:
       - work: 錄鬼簿
@@ -51,7 +60,7 @@ works:
         kind: classic
   - id: yueyanglou
     title: 岳阳楼
-    kind: other
+    kind: drama
     note: 又题吕洞宾三醉岳阳楼。
     sources:
       - work: 錄鬼簿
@@ -59,7 +68,7 @@ works:
         kind: classic
   - id: renfengzi
     title: 马丹阳三度任风子
-    kind: other
+    kind: drama
     note: 书目又题马丹阳。
     sources:
       - work: 錄鬼簿
@@ -67,7 +76,7 @@ works:
         kind: classic
   - id: ma-zhiyuan-taxue-xunmei
     title: 踏雪寻梅
-    kind: other
+    kind: drama
     note: 杂剧，题目有“冻吟诗踏雪寻梅”句。
     sources:
       - work: 錄鬼簿
@@ -75,7 +84,7 @@ works:
         kind: classic
   - id: ma-zhiyuan-suihanting
     title: 岁寒亭
-    kind: other
+    kind: drama
     note: 杂剧，列在《踏雪寻梅》之后。
     sources:
       - work: 錄鬼簿
@@ -83,7 +92,7 @@ works:
         kind: classic
   - id: ma-zhiyuan-chentuan-gaowo
     title: 陈抟高卧
-    kind: other
+    kind: drama
     note: 杂剧，又题“西华山陈抟高卧”。
     sources:
       - work: 錄鬼簿
@@ -91,7 +100,7 @@ works:
         kind: classic
   - id: ma-zhiyuan-wuru-taoyuan
     title: 误入桃源
-    kind: other
+    kind: drama
     note: 杂剧，题目点出晋时刘、阮二人，底本“误”作“悮”。
     sources:
       - work: 錄鬼簿
@@ -99,7 +108,7 @@ works:
         kind: classic
   - id: ma-zhiyuan-jiudesong
     title: 酒德颂
-    kind: other
+    kind: drama
     note: 杂剧，又题“刘伯伦酒德颂”。
     sources:
       - work: 錄鬼簿
@@ -107,7 +116,7 @@ works:
         kind: classic
   - id: ma-zhiyuan-qifuren
     title: 戚夫人
-    kind: other
+    kind: drama
     note: 杂剧，题目作“吕太后人彘戚夫人”，吊词也提到此剧。
     sources:
       - work: 錄鬼簿
@@ -115,7 +124,7 @@ works:
         kind: classic
   - id: ma-zhiyuan-zhaihouzhong
     title: 斋后钟
-    kind: other
+    kind: drama
     note: 杂剧，题目有“吕蒙正风雪斋后钟”句。
     sources:
       - work: 錄鬼簿
@@ -123,7 +132,7 @@ works:
         kind: classic
   - id: ma-zhiyuan-menghaoran
     title: 孟浩然
-    kind: other
+    kind: drama
     note: 杂剧，剧目和吊词均记此名。
     sources:
       - work: 錄鬼簿
@@ -163,4 +172,4 @@ experiences:
 
 同条又列杂剧名目极伙：除《汉宫秋》（孤雁汉宫秋）、《荐福碑》（半夜雷轰荐福碑）外，尚有《踏雪寻梅》《岁寒亭》《陈抟高卧》（西华山陈抟高卧）、《马丹阳三度任风子》《误入桃源》（晋刘阮误入桃源）、《酒德颂》（刘伯伦酒德颂）、《戚夫人》（吕太后人彘戚夫人）、《斋后钟》（寇莱公主案三考卷吕蒙正风雪斋后钟）、《青衫泪》（江州司马青衫泪）、《孟浩然》《岳阳楼》（吕洞宾三醉岳阳楼）等，或附本事标题，足证其为多产杂剧作者；今人多取其宫调故事见于坊本者与吊词所举名曰传世主篇。
 
-散曲方面，小令《天净沙·秋思》最为人所诵，与杂剧并传；若仅据《录鬼簿》本条，则事迹与篇目记载集中在官历、曲坛声名与杂剧存目。吊词所举四剧与同条分列的十余剧名相互印证，后世称述曲家者多据此条及补传。其人与北曲大兴、杂剧极盛的时代相先后，与关、王、白共为后世界说元曲之典范作者。
+散曲方面，小令《天净沙·秋思》最为人所诵，与杂剧并传；若仅据《录鬼簿》本条，则事迹与篇目记载集中在官历、曲坛声名与杂剧存目。吊词所举四剧与同条分列的十余剧名相互印证，后世称述曲家者多据此条及补传。明代何良俊《四友斋丛说》列马致远、郑光祖、关汉卿、白朴为四大家，这份品评名单与吊词中的并称并不相同。

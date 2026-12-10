@@ -30,6 +30,7 @@ sources:
     kind: classic
 experiences:
   - id: xinye-jianzhuge
+    personalActivity: true
     label: 新野举诸葛亮
     year: 207
     yearAccuracy: exact
@@ -43,6 +44,7 @@ experiences:
         part: 卷65·汉纪五·建安十二年
         kind: classic
   - id: changban-biebei
+    personalActivity: true
     label: 长坂失母北归
     year: 208
     yearAccuracy: exact

@@ -72,6 +72,18 @@
       "topicIds": [
         "tang"
       ]
+    },
+    {
+      "source": "songzan-ganbu",
+      "target": "lu-dongzan",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "《新唐书·吐蕃传》记松赞干布遣大论禄东赞入唐请婚，赞普去世后禄东赞相其国。"
+      ],
+      "topicIds": [
+        "tang"
+      ]
     }
   ],
   "events": [
@@ -212,6 +224,10 @@
     {
       "text": "唐太宗",
       "personId": "li-shimin"
+    },
+    {
+      "text": "禄东赞",
+      "personId": "lu-dongzan"
     },
     {
       "text": "李道宗",

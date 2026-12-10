@@ -25,10 +25,13 @@ people:
 result: 曹操控制汉献帝并迁都许，取得奉天子以令不臣的政治主动权
 causes:
   - dong-zhuo-luan-zheng
+consequences:
+  - caowei-tuntian
 aliases:
   - 挟天子以令诸侯
   - 迎天子都许
   - 迁都许
+  - 曹操迎献帝迁都许
 sources:
   - work: 三国志
     part: 魏书·武帝纪

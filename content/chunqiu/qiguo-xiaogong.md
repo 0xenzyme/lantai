@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - qi-guo
+categories:
+  - vassal
+primary: vassal
 birthAccuracy: unknown
 death: -550
 deathAccuracy: exact

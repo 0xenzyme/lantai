@@ -21,6 +21,7 @@ causes:
 consequences:
   - kaihuang-lv
   - sansheng-liubu
+  - sui-mie-chen
 aliases:
   - 杨坚代周称帝
   - 隋代北周

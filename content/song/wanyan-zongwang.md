@@ -21,6 +21,17 @@ sources:
   - work: 金史
     part: 宗望传
     kind: classic
+experiences:
+  - id: jingkang-zhibian
+    label: 靖康之变
+    yearAccuracy: unknown
+    event: jingkang-zhibian
+    note: 金军两路攻入，开封陷落，徽钦二帝北迁，北宋灭亡。
+    sources:
+      - work: 金史
+        part: 宗望传
+        kind: classic
+    personalActivity: true
 ---
 
 完颜宗望本名斡鲁补，又作斡离不，是太祖第二子，常随太祖征伐。宗翰得知辽主在鸳鸯濼畋猎后，遣耨碗温都等报告都统杲进兵袭击；宗望判断擒获劫掠降户的辽兵可以查明辽主虚实，宗望与宗弼率百骑先行。骑兵疲乏后，宗望只与马和尚继续追击，并留一骑催后军；两人击败辽兵，生擒五人。后来金军在石辇驿追及辽主，赶到的金兵才千人，辽军有二万五千余。余睹认为人马疲惫，不宜接战；宗望主张乘势进攻，否则日落后辽主逃走便难再追，随即迎战，辽军溃散。

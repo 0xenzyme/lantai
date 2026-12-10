@@ -6,15 +6,27 @@ profile: full
 gender: male
 polity:
   - song
+categories:
+  - neo-confucian
+primary: neo-confucian
 birthAccuracy: unknown
-death: 1157
-deathAccuracy: approx
-deathNote: 此年为可见活动年（任官年），非卒年、非寿数。登绍兴二十七年进士第（raw/宋/宋史/卷437.md:40）。本传病革遂卒，无卒年。
+deathAccuracy: unknown
 title: 孝宗朝儒臣，谪居讲学
 sources:
   - work: 宋史
     part: 儒林传七
     kind: classic
+experiences:
+  - id: year-1157-record
+    label: 中进士
+    year: 1157
+    yearAccuracy: exact
+    personalActivity: true
+    note: 《宋史》把刘清之登进士第系于绍兴二十七年。
+    sources:
+      - work: 宋史
+        part: 卷437
+        kind: classic
 ---
 
 刘清之字子澄，临江人，早年受业于兄长刘靖之，家贫而笃学，博览经书。绍兴二十七年登进士第后，他调任袁州宜春县主簿，尚未赴任便遭父丧；服除后改任建德县主簿。他曾请州府让百姓自行核实户籍，使赋役较为均平、争讼减少。任万安县丞时，江西大旱，他步行乡野核查灾情。面对州府拟只在近郊减价出粟，他指出远乡老弱难以赴州，建议将全境划为八区，由有粮之家分区赈济、官府主持，救荒办法得到实际执行。

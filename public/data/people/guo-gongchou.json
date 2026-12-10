@@ -3,11 +3,13 @@
   "name": "虢公丑",
   "display": "虢公丑",
   "birthAccuracy": "unknown",
-  "death": -655,
-  "deathAccuracy": "approx",
-  "deathNote": "《春秋左傳正義》卷11僖公五年（前655）直记「晉滅虢，虢公醜奔京師」；前655年仅作本人活动下限，非寿数，不是卒年。",
+  "deathAccuracy": "unknown",
   "title": "虢君，国亡奔周",
   "bio": "《左传》称虢公丑为虢公。僖公二年，他在桑田击败戎人。晋国卜官卜偃据此判断虢国必亡：虢国失去下阳后没有警惕，反而把战功当作凭恃；他又判断虢公会轻视晋国、不安抚本国百姓，预言虢国撑不过五年。这个预言把桑田战胜与虢公最终失国联系起来。\n\n僖公五年，晋侯再次向虞国借道攻虢，先围虢国都城上阳。晋军灭虢后，虢公丑逃往周王室所在的京师；晋军回师时驻扎在虞国，又乘机袭灭虞国。传文记下虢公丑的逃亡，却没有交代他到京师后的处境。\n\n现存原典没有记虢公丑的生卒。前655年是虢国灭亡、虢公丑出奔的活动锚点，不是卒年。",
+  "categories": [
+    "vassal"
+  ],
+  "primary": "vassal",
   "polity": [
     "guo-guo"
   ],
@@ -21,7 +23,20 @@
       "lane": "lord"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "guo-gongchou",
+      "target": "ji-guizhu",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "晋献公借道伐虢，虢亡后虢公丑出奔京师（《春秋左传正义》卷11：「晉侯復假道於虞以伐虢」）"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "experiences": [
@@ -37,7 +52,8 @@
           "part": "卷11",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     }
   ],
   "sources": [

@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - qi
+categories:
+  - historian
+primary: historian
 birthAccuracy: unknown
 death: -548
 deathAccuracy: exact

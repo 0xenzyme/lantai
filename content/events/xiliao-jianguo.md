@@ -14,6 +14,8 @@ place: 叶密立
 placeNow: 今新疆塔城地区一带
 polity:
   - liao
+people:
+  - yelv-dashi
 result: 耶律大石称帝于中亚，辽祚西延九十余年
 sources:
   - work: 辽史

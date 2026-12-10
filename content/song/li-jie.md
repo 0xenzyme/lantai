@@ -10,9 +10,7 @@ categories:
   - craft
 birthAccuracy: unknown
 birthNote: 宋史不为李诫立传，续资治通鉴全书亦无其名，生年无可系，留空作 unknown；原稿作 1035 年，本地原典无据，不取。
-death: 1102
-deathAccuracy: approx
-deathNote: 宋史无李诫传，续资治通鉴全书亦无其名，卒年无载。崇宁元年（1102）命将作少监李诫营建辟雍外学，此后原典更无纪事，此年为活动下限，非寿数；原稿作大观四年（1110）卒，本地原典无据，不取，bio 以「一说」存记。
+deathAccuracy: unknown
 title: 《营造法式》的编修者
 tags:
   - 宋
@@ -83,6 +81,7 @@ experiences:
       - work: 续资治通鉴
         part: 卷八十八
         kind: classic
+    personalActivity: true
 ---
 
 李诫在《宋史》无传，生平仅散见选举、职官、艺文诸志，字号、籍贯与家世俱无可考。他自将作监主事累迁至监丞，主持城壁宫室营缮十余年——将作监掌宫室、城郭、桥梁、舟车营缮之事；崇宁元年（1102），《宋史》所见他已官将作少监。

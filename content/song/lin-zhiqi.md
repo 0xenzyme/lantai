@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - song
+categories:
+  - classics
+primary: classics
 birthAccuracy: unknown
 death: 1176
 deathAccuracy: exact

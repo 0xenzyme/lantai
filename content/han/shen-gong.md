@@ -12,9 +12,7 @@ categories:
 primary: classics
 birthAccuracy: unknown
 birthNote: 生年不详。高祖过鲁时以弟子从师入见，时已从浮丘伯受《诗》，生年当在秦末。
-death: -140
-deathAccuracy: approx
-deathNote: 卒年不详。《史记·儒林列传》：「申公亦疾免以归，数年卒。」武帝初迎申公在建元元年（前 140），此为被征之年，非卒年。
+deathAccuracy: unknown
 activePlaces:
   - changan
 title: 鲁诗初祖，为楚王戊傅
@@ -73,6 +71,7 @@ experiences:
       - work: 史记
         part: 卷121·儒林列传
         kind: classic
+    personalActivity: true
   - id: mingtang-fei
     label: 窦太后不说儒术，废明堂事，申公病免归
     year: -139

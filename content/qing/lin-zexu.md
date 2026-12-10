@@ -39,6 +39,17 @@ works:
       - work: 清史稿
         part: 卷146·艺文二
         kind: classic
+experiences:
+  - id: yapian-zhanzheng
+    label: 鸦片战争
+    yearAccuracy: unknown
+    event: yapian-zhanzheng
+    note: 英人陷定海，白门条约成
+    sources:
+      - work: 清史稿
+        part: 林则徐传
+        kind: classic
+    personalActivity: true
 ---
 
 林则徐，字少穆，福建侯官人，嘉庆十六年中进士，选庶吉士、授编修，历典江西、云南乡试并任御史。外任杭嘉湖道时修海塘、兴水利；道光二年起授淮海道，后来历江苏按察使、布政使。道光十一年任河东河道总督，亲赴各厅勘验河工，指出秸料是河工大弊，并建议按地制宜使用碎石辅埽。十二年调江苏巡抚，江南连年饥荒，他奏免拖欠赋税、筹办抚恤与积谷，又清理官员交代、审结京控积案。

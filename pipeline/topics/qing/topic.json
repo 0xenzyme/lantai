@@ -1203,6 +1203,38 @@
     {
       "id": "chen-zhuan",
       "lane": "literati"
+    },
+    {
+      "id": "huang-shen",
+      "lane": "literati"
+    },
+    {
+      "id": "li-fangying",
+      "lane": "literati"
+    },
+    {
+      "id": "gao-xiang-qing",
+      "lane": "literati"
+    },
+    {
+      "id": "wang-shishen",
+      "lane": "literati"
+    },
+    {
+      "id": "shangguan-zhou",
+      "lane": "literati"
+    },
+    {
+      "id": "wang-hui-1717",
+      "lane": "literati"
+    },
+    {
+      "id": "chen-lvhe",
+      "lane": "literati"
+    },
+    {
+      "id": "tang-ying",
+      "lane": "literati"
     }
   ],
   "relationTypes": [
@@ -1239,6 +1271,13 @@
       "name": "敌对 · 党争",
       "color": "#922b3a",
       "dash": "6 3",
+      "directed": false
+    },
+    {
+      "id": "contact",
+      "name": "交往",
+      "color": "#517c77",
+      "dash": null,
       "directed": false
     }
   ],
@@ -3657,46 +3696,544 @@
       "note": "雍正元年世宗谕年羹尧声讨罗卜藏丹津，区别胁从首恶；二年青海平定后丹津遁走准噶尔，青海始靖（卷9·世宗本纪，卷522·青海额鲁特）"
     },
     {
-      "source": "luo-pin",
-      "target": "jin-nong",
+      "source": "jin-nong",
+      "target": "luo-pin",
       "type": "mentor",
-      "note": "清史稿卷504：从农游，称高足弟子；歿后罗聘搜辑金农杂文编为集"
-    },
-    {
-      "source": "li-shan",
-      "target": "chen-zhuan",
-      "type": "peer",
-      "note": "清史稿卷504：与鱓齐名，写梅尤雋逸"
+      "note": "《清史稿》卷504·罗聘：「從農遊，稱高足弟子」。罗聘从金农学画，并在金农身后搜辑老师的杂文。"
     },
     {
       "source": "li-shan",
       "target": "zheng-xie",
-      "type": "peer",
-      "note": "清史稿卷504：燮同县李鱓，附于郑燮传后"
+      "type": "contact",
+      "note": "故宫博物院藏李鱓《芭蕉竹石图》轴有郑燮题款：「板桥居士弟郑夑拜手为复堂先生题画」。郑燮《题画石》还记他曾寄一幅石图给李鱓。"
     },
     {
       "source": "jin-nong",
       "target": "zheng-xie",
-      "type": "peer",
-      "note": "清史稿卷504：扬州游士所聚名流竞逐，尤著者为高凤翰、郑燮、金农、罗聘等并列"
+      "type": "contact",
+      "note": "郑燮《与金农书二》称「承示新詞數闋」，署「板橋弟燮書寄壽門老哥展」。金农把自己所填新词寄给郑燮，郑燮回信相评。"
     },
     {
       "source": "gao-fenghan",
       "target": "zheng-xie",
-      "type": "peer",
-      "note": "清史稿卷504：扬州名流尤著者名单，高凤翰居首"
-    },
-    {
-      "source": "gao-fenghan",
-      "target": "jin-nong",
-      "type": "peer",
-      "note": "清史稿卷504：扬州名流尤著者名单并称"
+      "type": "contact",
+      "note": "郑燮《题画石》记寄画给友人：「一幅寄膠州高鳳翰西園氏」。他在朝城画了三幅石图，高凤翰、图清格、李鱓各得一幅。"
     },
     {
       "source": "luo-pin",
       "target": "zheng-xie",
+      "type": "contact",
+      "note": "郑燮《石壁丛兰》轴款称「累爾夫妻直到老」，并记「為兩峰羅四兄尊嫂方夫人三十初度」。郑燮以画为方婉仪贺寿，题诗向她与丈夫罗聘一同致意。"
+    },
+    {
+      "source": "he-zhiyun",
+      "target": "chen-shouqi",
+      "type": "contact",
+      "note": "《清史稿》卷482：「治運與壽祺友」。何治运与陈寿祺相友，陈寿祺以失去问学的朋友为憾。"
+    },
+    {
+      "source": "he-zhiyun",
+      "target": "ruan-yuan",
+      "type": "contact",
+      "note": "《清史稿》卷482：「粵督阮元嘗聘纂廣東通志」。阮元聘何治运参与编纂《广东通志》。"
+    },
+    {
+      "source": "qian-long",
+      "target": "lang-shi-ning",
+      "type": "ruler-subject",
+      "note": "《清史稿》卷504：「高宗尤賞異。凡名馬、珍禽、琪花、異草，輒命圖之」。高宗屡次命郎世宁为名马、珍禽与草木作画。"
+    },
+    {
+      "source": "li-hongzao",
+      "target": "tong-zhi",
+      "type": "mentor",
+      "note": "《清史稿》卷436：「傅穆宗十餘年，盡心啟沃」。李鸿藻教穆宗读书十余年。"
+    },
+    {
+      "source": "tong-zhi",
+      "target": "shen-guifen",
+      "type": "ruler-subject",
+      "note": "《清史稿》卷436：「疏陳現辦情形，上韙之，頒行各省，著為令」。同治年间沈桂芬奏请禁止栽种罂粟，朝廷认可并通令各省。"
+    },
+    {
+      "source": "zuo-zongtang",
+      "target": "a-gu-bai",
+      "type": "rival",
+      "note": "《清史稿》卷412：「及宗棠平帕夏」。传中称阿古柏为帕夏，记左宗棠主张出兵收复其所据之地，并总领西征。"
+    },
+    {
+      "source": "ding-baozhen",
+      "target": "liu-bu-chan",
+      "type": "contact",
+      "note": "《清史稿》卷460：「以丁寶楨、李鴻章論薦，擢游擊」。丁宝桢与李鸿章荐举刘步蟾，使其得任游击、会办北洋操防。"
+    },
+    {
+      "source": "li-hongzhang",
+      "target": "liu-bu-chan",
+      "type": "contact",
+      "note": "《清史稿》卷460：「以丁寶楨、李鴻章論薦，擢游擊」。刘步蟾受李鸿章、丁宝桢荐举，参与北洋操防。"
+    },
+    {
+      "source": "nie-shi-cheng",
+      "target": "song-qing",
       "type": "peer",
-      "note": "清史稿卷504：扬州名流尤著者名单并称"
+      "note": "《清史稿》卷467：「與宋慶、董福祥、袁世凱並為統帥」。北洋武卫军成立，聂士成与宋庆等分统诸军；此前宋庆接统诸军时也曾遣聂士成守虎山。"
+    },
+    {
+      "source": "nie-shi-cheng",
+      "target": "liu-ming-chuan",
+      "type": "peer",
+      "note": "《清史稿》卷467：「從劉銘傳分援江、浙、閩、皖」。聂士成入淮军后随刘铭传出援四省。"
+    },
+    {
+      "source": "zuo-bao-gui",
+      "target": "ma-yukun",
+      "type": "peer",
+      "note": "《清史稿》卷460：「衛汝貴、馬玉昆、丰紳阿各率所部往御之」。清军入援朝鲜，马玉昆等各率所部，与左宝贵同守平壤。"
+    },
+    {
+      "source": "rong-lu",
+      "target": "nie-shi-cheng",
+      "type": "contact",
+      "note": "《清史稿》卷467：「榮祿慮激變，馳書慰解之，士成覆書曰」。荣禄致书聂士成，聂复信陈说对拳乱的判断。"
+    },
+    {
+      "source": "a-ji-ge",
+      "target": "nu-er-ha-chi",
+      "type": "kin",
+      "note": "《清史稿》卷217：「太祖第十二子」。阿济格为努尔哈赤第十二子。"
+    },
+    {
+      "source": "bao-chao",
+      "target": "liu-ming-chuan",
+      "type": "peer",
+      "note": "《清史稿》卷409：「與淮軍將劉銘傳約期於安陸永隆河夾擊」。鲍超与刘铭传约定在永隆河夹击捻军。"
+    },
+    {
+      "source": "cen-yuying",
+      "target": "luo-bingzhang",
+      "type": "contact",
+      "note": "《清史稿》卷419：「毓英上書駱秉章」。岑毓英致书骆秉章，陈说三省会剿号令不一，请独率滇军。"
+    },
+    {
+      "source": "qian-daxin",
+      "target": "chu-yinliang",
+      "type": "contact",
+      "note": "《清史稿》卷481：「與吳烺、褚寅亮同習梅氏算術」。钱大昕为中书时与吴烺、褚寅亮一同研习梅氏算术。"
+    },
+    {
+      "source": "ding-jie",
+      "target": "lu-wenchao",
+      "type": "contact",
+      "note": "《清史稿》卷481：「遂與朱筠、戴震、盧文弨、金榜、程瑤田等相講習」。丁杰入京佐校四库书籍，与卢文弨等讲习。"
+    },
+    {
+      "source": "dun-su",
+      "target": "yong-zheng",
+      "type": "kin",
+      "note": "《清史稿》卷214：「事世宗潛邸，為側福晉」。年氏在胤禛即位前为侧福晋，即位后册为贵妃。"
+    },
+    {
+      "source": "dun-su",
+      "target": "nian-gengyao",
+      "type": "kin",
+      "note": "《清史稿》卷214：「妃兄羹堯得罪死」。年羹尧为敦肃皇贵妃年氏的兄长。"
+    },
+    {
+      "source": "hu-peihui",
+      "target": "hu-chenggong",
+      "type": "contact",
+      "note": "《清史稿》卷482：「篤友誼，郝懿行、胡承珙遺書，皆賴培翬次第付梓」。胡培翚笃于友谊，胡承珙去世后由他陆续刊刻遗著。"
+    },
+    {
+      "source": "ling-tingkan",
+      "target": "hu-peihui",
+      "type": "mentor",
+      "note": "《清史稿》卷482：「又學於歙凌廷堪」。胡培翚从凌廷堪治礼。"
+    },
+    {
+      "source": "kang-xi",
+      "target": "hu-wei",
+      "type": "ruler-subject",
+      "note": "《清史稿》卷481：「聖祖嘉獎，御書「耆年篤學」四大字賜之」。胡渭进呈《禹贡锥指》，康熙帝赐书嘉奖。"
+    },
+    {
+      "source": "hui-zhouti",
+      "target": "hui-dong",
+      "type": "kin",
+      "note": "《清史稿》卷481：「惠周惕（子士奇 孫棟」。惠士奇为惠周惕之子，惠栋为士奇之子。"
+    },
+    {
+      "source": "kang-xi",
+      "target": "li-yong",
+      "type": "ruler-subject",
+      "note": "《清史稿》卷480：「聖祖西巡，召顒見」。康熙帝西巡时召见李颙；李颙年老，遣子代为陈情、进书。"
+    },
+    {
+      "source": "ling-shu",
+      "target": "ruan-yuan",
+      "type": "contact",
+      "note": "《清史稿》卷482：「及入都，爲儀徴阮元校輯經郛」。凌曙入京后，为阮元校辑《经郛》。"
+    },
+    {
+      "source": "liu-dian",
+      "target": "luo-zenan",
+      "type": "contact",
+      "note": "《清史稿》卷454：「與羅澤南友善，以學相期許」。刘典与罗泽南相交，以学问互相期许。"
+    },
+    {
+      "source": "ma-yukun",
+      "target": "song-qing",
+      "type": "peer",
+      "note": "《清史稿》卷461：「以武童從宋慶攻捻」。马玉昆从宋庆作战，后来宋庆还曾派他领兵护卫粮运。"
+    },
+    {
+      "source": "niu-jian",
+      "target": "chen-huacheng",
+      "type": "peer",
+      "note": "《清史稿》卷372：「化成心如鐵石，士卒用命，民情固結入告」。吴淞守御时陈化成向牛鉴陈述战守，牛鉴奏报朝廷。"
+    },
+    {
+      "source": "qian-long",
+      "target": "ren-qiyun",
+      "type": "ruler-subject",
+      "note": "《清史稿》卷481：「高宗登基，仍命在書房行走」。高宗即位后命任启运仍在书房供职。"
+    },
+    {
+      "source": "rui-cheng",
+      "target": "qi-shan",
+      "type": "kin",
+      "note": "《清史稿》卷471：「大學士琦善孫」。瑞澂是琦善的孙子。"
+    },
+    {
+      "source": "liu-fenglu",
+      "target": "song-xiangfeng",
+      "type": "kin",
+      "note": "《清史稿》卷482：「劉甥可師、宋甥可友」。刘逢禄、宋翔凤同为庄述祖的外甥，是表兄弟。"
+    },
+    {
+      "source": "tan-zhonglin",
+      "target": "liu-dian",
+      "type": "contact",
+      "note": "《清史稿》卷454：「力言司左軍後路非典莫屬」。谭钟麟主管西征军饷时举荐刘典主持后路。"
+    },
+    {
+      "source": "liu-dian",
+      "target": "wang-debang",
+      "type": "peer",
+      "note": "《清史稿》卷459：「合劉典軍為西路軍」。王德榜率军驰援，所部与刘典军合为西路军。"
+    },
+    {
+      "source": "wei-changhui",
+      "target": "yang-xiu-qing",
+      "type": "rival",
+      "note": "《清史稿》卷475：「昌輝出不意，拔佩刀刺之，洞胸而死」。韦昌辉、杨秀清原在桂平相结；后来韦昌辉杀杨秀清。"
+    },
+    {
+      "source": "zhu-yun",
+      "target": "wu-yi",
+      "type": "mentor",
+      "note": "《清史稿》卷481：「已，復從大興朱筠遊，益為博通之學」。武亿从朱筠游学。"
+    },
+    {
+      "source": "xiao-cheng-ren",
+      "target": "suo-ni",
+      "type": "kin",
+      "note": "《清史稿》卷214：「赫舍里氏，輔政大臣、一等大臣索尼孫」。索尼为赫舍里皇后的祖父。"
+    },
+    {
+      "source": "xiao-cheng-ren",
+      "target": "yun-reng",
+      "type": "kin",
+      "note": "《清史稿》卷214：「生皇二子允礽，即於是日崩」。赫舍里皇后生皇子允礽。"
+    },
+    {
+      "source": "xiao-de-xian",
+      "target": "xian-feng",
+      "type": "kin",
+      "note": "《清史稿》卷214：「文宗為皇子，道光二十七年，宣宗冊后為嫡福晉」。萨克达氏为奕詝嫡福晋，奕詝即位后追册。"
+    },
+    {
+      "source": "xiao-hui-zhang",
+      "target": "fu-lin",
+      "type": "kin",
+      "note": "《清史稿》卷214：「順治十一年五月，聘為妃，六月，冊為后」。顺治帝册博尔济吉特氏为后。"
+    },
+    {
+      "source": "xiao-jing-cheng",
+      "target": "xian-feng",
+      "type": "kin",
+      "note": "《清史稿》卷214：「文宗方十歲，妃撫育有恩」。文宗生母去世后，孝静成皇后抚育年幼的文宗。"
+    },
+    {
+      "source": "xiao-jing-xian",
+      "target": "yong-zheng",
+      "type": "kin",
+      "note": "《清史稿》卷214：「世宗為皇子，聖祖冊后為嫡福晉」。圣祖为胤禛册乌喇那拉氏为嫡福晋。"
+    },
+    {
+      "source": "xiao-kang-zhang",
+      "target": "fu-lin",
+      "type": "kin",
+      "note": "《清史稿》卷214：「后初入宮，為世祖妃」。佟佳氏入宫为世祖妃。"
+    },
+    {
+      "source": "xiao-mu-cheng",
+      "target": "dao-guang",
+      "type": "kin",
+      "note": "《清史稿》卷214：「宣宗為皇子，嘉慶元年，仁宗冊后為嫡福晉」。钮祜禄氏为宣宗嫡福晋，宣宗即位后追谥。"
+    },
+    {
+      "source": "xiao-shen-cheng",
+      "target": "dao-guang",
+      "type": "kin",
+      "note": "《清史稿》卷214：「宣宗為皇子，嫡福晉薨，仁宗冊后繼嫡福晉」。宣宗为皇子时娶佟佳氏为嫡福晋，后立为皇后。"
+    },
+    {
+      "source": "xiao-shu-rui",
+      "target": "dao-guang",
+      "type": "kin",
+      "note": "《清史稿》卷214：「四十七年八月甲戌，宣宗生」。喜塔腊氏为宣宗生母。"
+    },
+    {
+      "source": "xiao-xian-qing",
+      "target": "fu-lin",
+      "type": "kin",
+      "note": "《清史稿》卷214：「順治十三年八月，立為賢妃」。顺治帝先立董鄂氏为贤妃，同年进皇贵妃。"
+    },
+    {
+      "source": "xiao-yi-chun",
+      "target": "jia-qing",
+      "type": "kin",
+      "note": "《清史稿》卷214：「乾隆二十五年十月丁丑，仁宗生」。令贵妃魏佳氏生仁宗颙琰。"
+    },
+    {
+      "source": "xiao-yi-ren",
+      "target": "xiao-kang-zhang",
+      "type": "kin",
+      "note": "《清史稿》卷214：「孝康章皇后侄女也」。两位佟佳氏皇后是姑侄。"
+    },
+    {
+      "source": "xiao-zhao-ren",
+      "target": "e-bi-long",
+      "type": "kin",
+      "note": "《清史稿》卷214：「鈕祜祿氏，一等公遏必隆女」。孝昭仁皇后是遏必隆之女。"
+    },
+    {
+      "source": "xu-jingcheng",
+      "target": "wen-xiang",
+      "type": "contact",
+      "note": "《清史稿》卷466：「文祥以使才薦」。文祥认为许景澄有出使之才，荐举他。"
+    },
+    {
+      "source": "yan-fu-qing",
+      "target": "guo-songtao",
+      "type": "contact",
+      "note": "《清史稿》卷486：「時引與論析中西學術同異」。严复留英期间，郭嵩焘常邀他谈论中西学术异同。"
+    },
+    {
+      "source": "yiketangga",
+      "target": "zhang-luo-xing",
+      "type": "rival",
+      "note": "《清史稿》卷461：「敗張洛行於大回村、濉溪口」。依克唐阿与张洛行战于大回村、濉溪口。"
+    },
+    {
+      "source": "liu-taigong",
+      "target": "zang-yong",
+      "type": "mentor",
+      "note": "《清史稿》卷481：「武進臧庸常以說經之文請益，台拱善之」。臧庸持说经文章请教刘台拱，长期受其教诲与接济。"
+    },
+    {
+      "source": "zeng-jize",
+      "target": "zeng-guofan",
+      "type": "kin",
+      "note": "《清史稿》卷446：「大學士國藩子」。曾纪泽是曾国藩之子。"
+    },
+    {
+      "source": "zhang-yinhuan",
+      "target": "ding-baozhen",
+      "type": "contact",
+      "note": "《清史稿》卷442：「丁寶楨先後器異之，數薦至道員」。张荫桓任职山东时受丁宝桢等赏识、举荐。"
+    },
+    {
+      "source": "zhen-fei",
+      "target": "guang-xu",
+      "type": "kin",
+      "note": "《清史稿》卷214：「同選，為珍嬪。進珍妃」。他他拉氏与姐姐同入德宗后宫，封珍嫔，后晋珍妃。"
+    },
+    {
+      "source": "li-hongzhang",
+      "target": "zhou-fu",
+      "type": "peer",
+      "note": "《清史稿》卷449：「初侍李鴻章司文牘，累保道員」。周馥早年为李鸿章掌文牍，屡获保举。"
+    },
+    {
+      "source": "qian-daxin",
+      "target": "zhu-junsheng",
+      "type": "mentor",
+      "note": "《清史稿》卷481：「從錢大昕遊」。朱骏声跟随钱大昕问学。"
+    },
+    {
+      "source": "mao-qiling",
+      "target": "chen-zhuan",
+      "type": "mentor",
+      "note": "《清史稿》卷485：「撰，字楞山，毛奇齡弟子」。《文苑传》明确陈撰为毛奇龄弟子。"
+    },
+    {
+      "source": "long-ke-na-la",
+      "target": "qian-long",
+      "type": "kin",
+      "note": "《清史稿》卷214：「后事高宗潛邸，為側室福晉」。那拉氏在弘历即位前为侧室福晋，后来册为皇后。"
+    },
+    {
+      "source": "weng-fanggang",
+      "target": "ding-jie",
+      "type": "contact",
+      "note": "《清史稿》卷481：「杰嘗與翁方綱補正朱彝尊經義考序年月」。丁杰与翁方纲合作考订朱彝尊《经义考》所录序文的年月。"
+    },
+    {
+      "source": "yu-yue",
+      "target": "zeng-guofan",
+      "type": "contact",
+      "note": "《清史稿》卷482：「同時如大學士曾國籓、李鴻章，尚書彭玉麟、徐樹銘、潘祖廕，咸傾心納交」。俞樾与曾国藩相交。"
+    },
+    {
+      "source": "yu-yue",
+      "target": "li-hongzhang",
+      "type": "contact",
+      "note": "《清史稿》卷482：「同時如大學士曾國籓、李鴻章，尚書彭玉麟、徐樹銘、潘祖廕，咸傾心納交」。李鸿章与俞樾相交。"
+    },
+    {
+      "source": "fu-lin",
+      "target": "wu-yeuye",
+      "type": "ruler-subject",
+      "note": "《清史稿》卷484：「順治九年，用兩江總督馬國柱薦，詔至京」。世祖采纳两江总督的举荐，诏吴伟业入京；吴伟业后来出任秘书院侍讲。"
+    },
+    {
+      "source": "guang-xu",
+      "target": "hong-jun",
+      "type": "ruler-subject",
+      "note": "《清史稿》卷446：「攜之歸，命直總理各國事務衙門」。洪钧出使回国后，奉命入直总理各国事务衙门。"
+    },
+    {
+      "source": "guang-xu",
+      "target": "duan-fang",
+      "type": "ruler-subject",
+      "note": "《清史稿》卷469：「逾歲，召入覲。擢閩浙總督，未之官，詔赴東西各國考政治」。端方奉召入觐，受命出国考察各国政制；回国后呈上所著《欧美政治要义》。"
+    },
+    {
+      "source": "zhang-renjun",
+      "target": "rui-cheng",
+      "type": "peer",
+      "note": "《清史稿》卷25：「趙爾巽會陳夔龍、張人駿、瑞澂、李經羲與憲政編查館大臣商訂外省官制」。张人骏、瑞澂等共同参与商订外省官制。"
+    },
+    {
+      "source": "guang-xu",
+      "target": "shen-bingcheng",
+      "type": "ruler-subject",
+      "note": "《清史稿》卷129：「沈秉成、松椿言：「淮南堰圩廳所管之洪澤湖」。光绪十七年沈秉成与松椿合奏洪泽湖水工办法，本卷在所陈之后明记「均詔如所請」。"
+    },
+    {
+      "source": "li-e",
+      "target": "jin-nong",
+      "type": "contact",
+      "note": "厉鹗《樊榭山房集》卷三：「金壽門過訪以詩卷索拙序茶話良久殊慰寒寂」。金农字寿门，曾携诗卷拜访厉鹗，求序并与他饮茶长谈。"
+    },
+    {
+      "source": "li-e",
+      "target": "chen-zhuan",
+      "type": "contact",
+      "note": "厉鹗《樊榭山房集》卷二：「湖上秋隂同陳楞山符幼魯施竹田張東扶作」。厉鹗与陈撰（字楞山）等在湖上同游赋诗。"
+    },
+    {
+      "source": "sun-yirang",
+      "target": "yu-yue",
+      "type": "contact",
+      "note": "俞樾《墨子闲诂序》：「以余嘗從事於此，間序於余」。孙诒让著成《墨子闲诂》，请治过墨学的俞樾作序；俞樾署光绪二十一年夏。"
+    },
+    {
+      "source": "sun-zhizu",
+      "target": "ruan-yuan",
+      "type": "contact",
+      "note": "孙星衍《孙志祖传》（《读书脞录续编》卷四附）：「阮撫部元敦請主講紫陽書院」。阮元延请孙志祖主讲紫阳书院，孙志祖应聘。"
+    },
+    {
+      "source": "sun-zhizu",
+      "target": "li-e",
+      "type": "contact",
+      "note": "孙星衍《孙志祖传》（《读书脞录续编》卷四附）：「全氏祖望、厲氏鶚、杭氏世駿皆器異之，與往來質難焉」。厉鹗赏识孙志祖，二人往来问学。"
+    },
+    {
+      "source": "gui-fu",
+      "target": "weng-fanggang",
+      "type": "contact",
+      "note": "翁方纲《复初斋诗集》卷十九：「未谷屬爲摹文衡山眺遠二字」。桂馥（未谷）请翁方纲摹写文徵明的“眺远”二字，翁以诗记此事。"
+    },
+    {
+      "source": "jin-nong",
+      "target": "gao-xiang-qing",
+      "type": "contact",
+      "note": "金农《冬心画梅题记》称高西唐与汪巢林为广陵二友，分别品评高翔的疏枝与汪士慎的繁枝。"
+    },
+    {
+      "source": "jin-nong",
+      "target": "wang-shishen",
+      "type": "contact",
+      "note": "金农《冬心画梅题记》以汪巢林为广陵二友之一；《画竹题记》另记为巢林作墨竹。"
+    },
+    {
+      "source": "wang-shishen",
+      "target": "gao-xiang-qing",
+      "type": "contact",
+      "note": "汪士慎《墨梅图》卷末诗记草堂聚会，小注点名西唐出示铁佛寺诗。"
+    },
+    {
+      "source": "li-fangying",
+      "target": "li-shan",
+      "type": "peer",
+      "note": "郑燮题乾隆丁卯合作花卉轴记：汪士慎画梅，李鱓（复堂）补佛手、石菖蒲，李方膺（晴江）添月季。"
+    },
+    {
+      "source": "li-fangying",
+      "target": "wang-shishen",
+      "type": "peer",
+      "note": "《郑板桥集》题合作花卉图轴记丁卯秋汪士慎画梅、晴江添月季。"
+    },
+    {
+      "source": "wang-shishen",
+      "target": "li-shan",
+      "type": "peer",
+      "note": "《郑板桥集》题合作花卉图轴记汪士慎画梅，李鱓在其上补画佛手、石菖蒲。"
+    },
+    {
+      "source": "li-fangying",
+      "target": "zheng-xie",
+      "type": "contact",
+      "note": "郑燮在汪士慎、李鱓、李方膺合作花卉图上题诗，亲记晴江添月季。"
+    },
+    {
+      "source": "shangguan-zhou",
+      "target": "huang-shen",
+      "type": "mentor",
+      "note": "李斗《扬州画舫录》卷二记黄慎师从上官周，早年学工笔人物。"
+    },
+    {
+      "source": "wang-hui-1717",
+      "target": "yun-shouping",
+      "type": "contact",
+      "note": "《清史稿》卷504记恽格与王翚相交、评其山水，恽格死后，王翚为之办丧。"
+    },
+    {
+      "source": "cui-shu",
+      "target": "chen-lvhe",
+      "type": "mentor",
+      "note": "陈履和《崔东壁先生行略》自述在京师旅舍获读《考信录》后“请师事焉”；《三代考信录陈序》以受业门人署款。"
+    },
+    {
+      "source": "qian-long",
+      "target": "tang-ying",
+      "type": "ruler-subject",
+      "note": "《清史稿·唐英传》记乾隆初唐英调九江关，复监督景德镇窑务。"
     }
   ],
   "events": [

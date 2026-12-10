@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - qing
+categories:
+  - classics
+primary: classics
 birth: 1670
 birthAccuracy: exact
 death: 1744

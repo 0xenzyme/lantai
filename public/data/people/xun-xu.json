@@ -65,10 +65,22 @@
       "topicIds": [
         "liangjin"
       ]
+    },
+    {
+      "source": "xun-shuang",
+      "target": "xun-xu",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "荀勖是汉司空荀爽的曾孙。（晋书卷三十九·荀勖传）"
+      ],
+      "topicIds": []
     }
   ],
   "events": [],
-  "collections": [],
+  "collections": [
+    "yingchuan-xunshi"
+  ],
   "aliases": [
     "荀勖"
   ],
@@ -156,7 +168,17 @@
       "kind": "classic"
     }
   ],
+  "familyLinks": [
+    {
+      "collectionId": "yingchuan-xunshi",
+      "kind": "member"
+    }
+  ],
   "bioLinks": [
+    {
+      "text": "荀爽",
+      "personId": "xun-shuang"
+    },
     {
       "text": "张华",
       "personId": "zhang-hua"

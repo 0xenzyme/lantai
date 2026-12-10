@@ -183,3 +183,4 @@
 | [yong-kai](sanguo/yong-kai.md) | 雍闿 | 雍闿 | full |
 | [meng-huo](sanguo/meng-huo.md) | 孟获 | 孟获 | full |
 | [gao-ding](sanguo/gao-ding.md) | 高定 | 高定 | full |
+| [liu-hui](sanguo/liu-hui.md) | 刘徽 | 刘徽 | full |

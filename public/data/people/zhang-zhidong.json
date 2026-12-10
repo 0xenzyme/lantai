@@ -58,6 +58,11 @@
   "events": [
     {
       "id": "feikeju",
+      "activityDate": {
+        "year": 1905,
+        "yearAccuracy": "exact",
+        "yearNote": "光绪三十一年，袁世凯、张之洞等奏请立停科举以广学校，诏自丙午科始停止乡会试。见《清德宗实录》。"
+      },
       "roles": [
         "person"
       ]
@@ -65,6 +70,23 @@
   ],
   "collections": [
     "wanqing-yangwu"
+  ],
+  "experiences": [
+    {
+      "id": "feikeju",
+      "label": "废科举",
+      "yearAccuracy": "unknown",
+      "event": "feikeju",
+      "note": "历千余年之科举，自是停罢；士之进身，一归于学堂",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "张之洞传",
+          "kind": "classic"
+        }
+      ],
+      "personalActivity": true
+    }
   ],
   "sources": [
     {

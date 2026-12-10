@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - yu-guo
+categories:
+  - qingshi
+primary: qingshi
 birthAccuracy: unknown
-death: -655
-deathAccuracy: approx
-deathNote: 《春秋左傳正義》卷11僖公五年（前655）记宫之奇再谏假道且「以其族行」；前655年仅作本人活动下限，非寿数，不是卒年。
+deathAccuracy: unknown
 title: 虞大夫，谏晋假道
 sources:
   - work: 春秋左傳正義
@@ -34,6 +35,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷11
         kind: classic
+    personalActivity: true
   - id: gongzhiqi-qu
     label: 携族离虞
     year: -655
@@ -43,6 +45,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷11
         kind: classic
+    personalActivity: true
 ---
 
 宫之奇是虞国大夫。僖公二年，晋侯请求借道攻虢，虞公答应，并想先攻虢；宫之奇进谏未获采纳。晋里克、荀息率晋师会合虞师，攻灭虢的下阳。第一次假道已经让晋军借虞国道路打击虢，宫之奇的担忧因而有了现实根据，但虞公仍没有改变对晋国的判断。

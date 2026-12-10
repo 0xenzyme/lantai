@@ -30,6 +30,20 @@ sources:
   - work: 晋书
     part: 惠帝纪
     kind: classic
+experiences:
+  - id: baxia-zhiluan
+    label: 八王之乱
+    yearAccuracy: unknown
+    event: baxia-zhiluan
+    note: 前后十六年诸王与贾后连环相攻，赵王伦一度篡位；东海王越最终胜出但西晋中央与宗室武力耗竭，直接开启五胡入局与永嘉之乱
+    sources:
+      - work: 晋书
+        part: 汝南王亮传
+        kind: classic
+      - work: 晋书
+        part: 惠帝纪
+        kind: classic
+    personalActivity: true
 ---
 
 汝南文成王亮，字子翼，是宣帝第四子。年轻时清明敏锐，史书称他“少清警有才用”。他先在魏廷任散骑侍郎、万岁亭侯，后任东中郎将；讨伐诸葛诞时失利免官，不久复任左将军、监豫州诸军。晋武帝践祚后，他受封扶风郡王，督关中、雍州、凉州诸军事。秦州刺史胡烈被羌人所害，亮遣刘旂、敬琰赴救而未进；他承担节度失误之责，为刘旂求免死罪，自己被贬为平西将军。后徙封汝南，出镇豫州。

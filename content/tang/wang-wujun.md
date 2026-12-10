@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - tang
+categories:
+  - warlord
+primary: warlord
 birthAccuracy: unknown
 death: 801
 deathAccuracy: approx

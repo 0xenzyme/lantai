@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - zheng
+categories:
+  - qingshi
+primary: qingshi
 birthAccuracy: unknown
-death: -540
-deathAccuracy: approx
-deathNote: 卒年不详，取前540年《左传》鲁昭公二年记印段赴晋吊少姜为活动下限（非寿数）；旧前544仅为赴周会葬之年。
+deathAccuracy: unknown
 title: 郑卿，七穆印氏的伯石
 sources:
   - work: 春秋左傳正義
@@ -67,6 +68,7 @@ experiences:
       - work: 春秋左傳正義
         part: 昭公二年
         kind: classic
+    personalActivity: true
 ---
 
 鲁襄公二十七年，郑伯在垂陇宴请赵孟。赵孟说七子随行是君主厚待他的表现，并请诸大夫赋诗以观其志；印段赋《蟋蟀》，诗中说“无以大康，职思其居；好乐无荒，良士瞿瞿”，劝人好乐而不荒废本分。赵孟称他“保家之主”，又说“吾有望矣”。杜注解释此评价来自能戒惧、不荒乐。宴后，传文记文子与叔向讨论郑国诸族的兴衰。文子称印氏“乐而不荒”，认为其好乐而不荒、能安民且不淫用民，因而可能较晚衰亡。

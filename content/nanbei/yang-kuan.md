@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - bei
+categories:
+  - official
+primary: official
 birthAccuracy: unknown
 death: 561
 deathAccuracy: exact

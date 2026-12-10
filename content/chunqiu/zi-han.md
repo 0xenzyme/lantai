@@ -6,10 +6,12 @@ profile: full
 gender: male
 polity:
   - zheng
+categories:
+  - royal-kin
+  - qingshi
+primary: royal-kin
 birthAccuracy: unknown
-death: -570
-deathAccuracy: approx
-deathNote: 卒年不详。《春秋左传正义》鲁襄公七年追述郑僖公元年（杜注对应鲁襄公三年、前570），子丰欲向晋诉废郑僖公，子罕制止；前570为最晚本人活动年，并非卒年。
+deathAccuracy: unknown
 title: 郑穆公子罕，郑成公卒后当国
 sources:
   - work: 春秋左傳正義
@@ -66,6 +68,19 @@ experiences:
     sources:
       - work: 春秋左傳正義
         part: 襄公二年
+        kind: classic
+  - id: bce-570-record
+    label: 制止子丰图废郑僖公
+    year: -570
+    yearAccuracy: exact
+    personalActivity: true
+    note: 郑僖公元年，子丰打算向晋国请废郑君，子罕加以制止。《左传》在鲁襄公七年追述其事。
+    sources:
+      - work: 春秋左傳正義
+        part: 成公九年
+        kind: classic
+      - work: 春秋左傳正義
+        part: 成公十年
         kind: classic
 ---
 

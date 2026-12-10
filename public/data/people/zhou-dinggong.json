@@ -53,7 +53,14 @@
       ]
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "id": "gonghe-xingzheng",
+      "roles": [
+        "person"
+      ]
+    }
+  ],
   "collections": [],
   "experiences": [
     {
@@ -107,6 +114,7 @@
     },
     {
       "id": "xuanwang-fuzheng",
+      "personalActivity": true,
       "label": "宣王初年辅政",
       "year": -827,
       "yearAccuracy": "approx",
@@ -152,6 +160,19 @@
     {
       "text": "召穆公",
       "personId": "shao-hu"
+    },
+    {
+      "text": "共伯和",
+      "personId": "gong-bo-he"
     }
-  ]
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "共和行政",
+        "kind": "event",
+        "id": "gonghe-xingzheng"
+      }
+    ]
+  }
 }

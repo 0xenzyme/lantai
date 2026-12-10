@@ -143,6 +143,54 @@
       "topicIds": [
         "qing"
       ]
+    },
+    {
+      "source": "guang-xu",
+      "target": "zhen-fei",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "《清史稿》卷214：「同選，為珍嬪。進珍妃」。他他拉氏与姐姐同入德宗后宫，封珍嫔，后晋珍妃。"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "guang-xu",
+      "target": "hong-jun",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "《清史稿》卷446：「攜之歸，命直總理各國事務衙門」。洪钧出使回国后，奉命入直总理各国事务衙门。"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "guang-xu",
+      "target": "duan-fang",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "《清史稿》卷469：「逾歲，召入覲。擢閩浙總督，未之官，詔赴東西各國考政治」。端方奉召入觐，受命出国考察各国政制；回国后呈上所著《欧美政治要义》。"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "guang-xu",
+      "target": "shen-bingcheng",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "《清史稿》卷129：「沈秉成、松椿言：「淮南堰圩廳所管之洪澤湖」。光绪十七年沈秉成与松椿合奏洪泽湖水工办法，本卷在所陈之后明记「均詔如所請」。"
+      ],
+      "topicIds": [
+        "qing"
+      ]
     }
   ],
   "events": [
@@ -184,6 +232,12 @@
     },
     {
       "id": "xinchou-heyue",
+      "roles": [
+        "person"
+      ]
+    },
+    {
+      "id": "xinjiang-jiansheng",
       "roles": [
         "person"
       ]

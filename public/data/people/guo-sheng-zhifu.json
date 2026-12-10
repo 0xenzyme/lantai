@@ -1,0 +1,48 @@
+{
+  "id": "guo-sheng-zhifu",
+  "name": "郭晟",
+  "display": "郭晟",
+  "birthAccuracy": "unknown",
+  "deathAccuracy": "unknown",
+  "title": "向霍州学正曹端请教治政的知府",
+  "categories": [
+    "official"
+  ],
+  "primary": "official",
+  "polity": [
+    "ming"
+  ],
+  "gender": "male",
+  "contractVersion": 1,
+  "profile": "brief",
+  "topics": [
+    {
+      "id": "ming",
+      "title": "明",
+      "lane": "chancellor"
+    }
+  ],
+  "relations": [
+    {
+      "source": "cao-duan",
+      "target": "guo-sheng-zhifu",
+      "type": "contact",
+      "directed": false,
+      "notes": [
+        "郭晟向曹端请教怎样为政，听完他关于公与廉的答复，郑重拜受。（明史卷二百八十二·曹端传）"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    }
+  ],
+  "events": [],
+  "collections": [],
+  "sources": [
+    {
+      "work": "明史",
+      "part": "卷二百八十二·曹端传",
+      "kind": "classic"
+    }
+  ]
+}

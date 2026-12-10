@@ -24,55 +24,69 @@ export function TimelinePage() {
       <div id="site-header-mount" data-timeline-only>
         <SiteHeader section="timeline" />
       </div>
+      <a
+        className="lt-skip-link"
+        href="#timeline-tools"
+        data-timeline-only
+        onClick={(event) => {
+          event.preventDefault();
+          document.getElementById('search')?.focus();
+        }}
+      >
+        跳到年表工具
+      </a>
       <header className="lt-timeline-hero" data-timeline-only>
-        <img
-          className="lt-page-banner-art"
-          src="/media/banners/banner-timeline-1440.webp"
-          srcSet="/media/banners/banner-timeline-768.webp 768w, /media/banners/banner-timeline-1440.webp 1440w, /media/banners/banner-timeline-2000.webp 2000w"
-          sizes="100vw"
-          width="2400"
-          height="800"
-          alt=""
-          aria-hidden="true"
-          fetchPriority="high"
-          decoding="async"
-        />
-        <div className="lt-timeline-hero-inner">
-          <div className="lt-timeline-hero-text">
-            <h1>年表</h1>
-            <p>中国历史年表 · 以人物、战事、事件贯通时代脉络</p>
+        <div className="lt-timeline-heading">
+          <h1>年表</h1>
+          <div id="topic-head" aria-live="polite" />
+        </div>
+        <div className="lt-timeline-tools" id="timeline-tools">
+          <div className="search lt-timeline-search" id="timeline-search-box">
+            <label className="sr-only" htmlFor="search">
+              搜索人物或事件
+            </label>
+            <input
+              className="search-input"
+              id="search"
+              type="search"
+              placeholder="查找人物或事件…"
+              autoComplete="off"
+              aria-controls="search-results"
+            />
+            <div className="search-results" id="search-results" role="group" aria-label="年表搜索结果" hidden />
           </div>
-          <div className="lt-timeline-hero-actions">
-            <button type="button" className="lt-hero-button lt-timeline-copy" data-timeline-copy disabled>
+          <details id="lane-chapters" className="lt-timeline-menu" hidden>
+            <summary>
+              <span className="sr-only">章节：</span>
+              <span data-current-chapter />
+            </summary>
+            <div className="lt-timeline-menu-items" role="group" aria-label="选择章节" />
+          </details>
+          <button
+            type="button"
+            className="lt-filter-toggle"
+            id="btn-filter-toggle"
+            aria-label="打开分类与筛选"
+            aria-controls="lane-panel"
+            aria-expanded="false"
+          >
+            筛选
+          </button>
+        </div>
+        <details className="lt-timeline-actions lt-timeline-menu">
+          <summary>分享与导出</summary>
+          <div className="lt-timeline-menu-items" id="timeline-export-formats" role="group" aria-label="年表分享与导出">
+            <button type="button" data-timeline-copy disabled>
               复制链接
             </button>
-            <button
-              type="button"
-              className="lt-hero-button lt-export-toggle"
-              aria-controls="timeline-export-formats"
-              aria-expanded="false"
-            >
-              导出
-              <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-                <path
-                  d="m4 6 4 4 4-4"
-                  stroke="currentColor"
-                  strokeWidth="1.5"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                />
-              </svg>
+            <button type="button" data-export="png">
+              导出 PNG
             </button>
-            <div className="lt-export-formats" id="timeline-export-formats" role="group" aria-label="导出年表">
-              <button type="button" className="lt-hero-button" data-export="png">
-                导出 PNG
-              </button>
-              <button type="button" className="lt-hero-button" data-export="svg">
-                导出 SVG
-              </button>
-            </div>
+            <button type="button" data-export="svg">
+              导出 SVG
+            </button>
           </div>
-        </div>
+        </details>
       </header>
       <dialog className="lt-header-dialog lt-timeline-share-dialog" aria-labelledby="timeline-share-title">
         <div className="lt-header-dialog-head">
@@ -86,19 +100,6 @@ export function TimelinePage() {
         <label htmlFor="timeline-share-url">请手动复制下方链接。</label>
         <input id="timeline-share-url" type="text" readOnly spellCheck={false} />
       </dialog>
-      <a
-        className="lt-skip-link"
-        href="#timeline-tools"
-        data-timeline-only
-        onClick={(event) => {
-          event.preventDefault();
-          const toggle = document.getElementById('btn-filter-toggle');
-          if (toggle?.getClientRects().length) toggle.focus();
-          else document.getElementById('search')?.focus();
-        }}
-      >
-        跳到年表工具
-      </a>
       <div className="lt-workspace" data-timeline-only>
         <aside className="lt-timeline-filters" id="lane-panel" aria-label="年表分类与筛选">
           <div className="lt-filter-drawer-head">
@@ -107,23 +108,9 @@ export function TimelinePage() {
               完成
             </button>
           </div>
-          <div id="timeline-tools">
-            <div className="search lt-timeline-search" id="timeline-search-box">
-              <label className="sr-only" htmlFor="search">
-                搜索人物或事件
-              </label>
-              <input
-                className="search-input"
-                id="search"
-                type="search"
-                placeholder="查找人物或事件…"
-                autoComplete="off"
-                aria-controls="search-results"
-              />
-              <div className="search-results" id="search-results" role="group" aria-label="年表搜索结果" hidden />
-            </div>
+          <div>
             <section className="lt-filter-group" aria-labelledby="filter-groups-title">
-              <h2 id="filter-groups-title">分类</h2>
+              <h2 id="filter-groups-title">图层</h2>
               <label className="lt-filter-check">
                 <input type="checkbox" data-group="people" defaultChecked /> <span>人物</span>
                 <span className="lt-filter-count" data-group-count="people" />
@@ -138,7 +125,7 @@ export function TimelinePage() {
               </label>
             </section>
             <section className="lt-filter-group" aria-labelledby="filter-lanes-title">
-              <h2 id="filter-lanes-title">显示分类</h2>
+              <h2 id="filter-lanes-title">显示类别</h2>
               <div className="lane-panel-head">
                 <button type="button" id="lanes-all">
                   全选
@@ -170,7 +157,6 @@ export function TimelinePage() {
               </div>
               <p id="highlight-result" role="status" hidden />
             </div>
-            <div id="lane-chapters" />
             <button
               type="button"
               className="lt-filter-reset"
@@ -182,19 +168,6 @@ export function TimelinePage() {
           </div>
         </aside>
         <main id="main-content" className="lt-timeline-center" tabIndex={-1}>
-          <div className="lt-dynasty-head">
-            <button
-              type="button"
-              className="lt-filter-toggle"
-              id="btn-filter-toggle"
-              aria-label="打开分类与筛选"
-              aria-controls="lane-panel"
-              aria-expanded="false"
-            >
-              筛选
-            </button>
-            <div className="lt-dynasty-head-text" id="topic-head" aria-live="polite" />
-          </div>
           <div className="lt-timeline-load-notice" id="timeline-load-notice" hidden>
             <span role="status" />
             <button type="button">重试</button>
@@ -247,6 +220,10 @@ export function TimelinePage() {
               <span className="lt-legend-item">
                 <i className="lt-legend-life" />
                 人物生平
+              </span>
+              <span className="lt-legend-item">
+                <i className="lt-legend-activity" />
+                人物活动
               </span>
               <span className="lt-legend-item">
                 <i className="lt-legend-war" />

@@ -30,6 +30,20 @@ sources:
   - work: 晋书
     part: 安帝纪
     kind: classic
+experiences:
+  - id: huanxuan-cuanwei
+    label: 桓玄篡位
+    yearAccuracy: unknown
+    event: huanxuan-cuanwei
+    note: 桓楚旋灭（自篡至败八旬），安帝反正，朝权尽归刘裕，为晋宋易代之始
+    sources:
+      - work: 晋书
+        part: 刘毅传
+        kind: classic
+      - work: 晋书
+        part: 安帝纪
+        kind: classic
+    personalActivity: true
 ---
 
 刘毅字希乐，彭城沛人，少有大志，不经营家产，先任州从事，后为桓弘中兵参军。桓玄篡位后，他与刘裕、何无忌、魏咏之等举义兵，攻斩桓修、桓弘。刘裕率军至竹里，义军在江乘斩吴甫之，进至罗落桥又斩皇甫敷；至蒋山时，刘裕使羸弱登山、多张旗帜疑敌，与刘毅分队突击桓谦军，桓谦部众溃散。桓玄西走后，刘毅任冠军将军、青州刺史，与何无忌、刘道规追击，在峥嵘洲乘风纵火，大败桓玄军。

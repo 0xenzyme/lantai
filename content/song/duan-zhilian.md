@@ -6,10 +6,11 @@ profile: brief
 gender: male
 polity:
   - dali
+categories:
+  - monarch
+primary: monarch
 birthAccuracy: unknown
-death: 1204
-deathAccuracy: approx
-deathNote: 以在位终止年（公元 1204）系年，非寿数；生年无载。
+deathAccuracy: unknown
 sources:
   - work: 南诏野史
     part: 大理国

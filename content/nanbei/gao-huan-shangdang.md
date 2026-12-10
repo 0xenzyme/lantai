@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - bei
+categories:
+  - royal-kin
+primary: royal-kin
 birth: 533
 birthAccuracy: approx
 birthNote: 生年无史料直书，由卒年与享年虚岁上推。据「歲餘，與浚同見殺，時年二十六」raw/北朝/北齊書/卷10.md:41

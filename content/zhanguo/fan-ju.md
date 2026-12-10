@@ -11,9 +11,7 @@ categories:
   - diplomat
 primary: chancellor
 birthAccuracy: unknown
-death: -255
-deathAccuracy: approx
-deathNote: 《史記》卷079《范雎蔡澤列傳》从秦昭王四十三年起记“後五年”长平、“後二歲”王稽获罪，随后范雎荐蔡泽并免相；《資治通鑑》卷006昭襄王五十二年即前255年记王稽获罪、蔡泽入秦及范雎免相；前255年为末见活动年，非寿数，不是卒年。
+deathAccuracy: unknown
 activePlaces:
   - xianyang
 title: 秦相应侯，主张远交近攻
@@ -90,6 +88,7 @@ experiences:
       - work: 資治通鑑
         part: 卷006
         kind: classic
+    personalActivity: true
 ---
 
 范雎是魏人，字叔，《史记》原文作“范睢”，后世也常写范雎。他早年游说诸侯，因家贫无以自资，先事魏中大夫须贾。须贾为魏昭王使齐，范雎随从，齐襄王闻其辩口，私赐金十斤及牛酒，须贾疑他泄露魏国阴事，归国后告知魏相魏齐。魏齐命舍人笞击，折胁摺齿，范雎佯死，被卷以箦、置之厕中，醉客轮番溺之。他求守者放出，郑安平携他逃亡伏匿，更名张禄。时秦谒者王稽使魏，郑安平荐之，王稽知其为贤，车载入秦；至湖遇穰侯，匿车中避过。入咸阳后秦王不信，只供草具之食，待命岁余。

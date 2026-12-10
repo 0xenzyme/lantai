@@ -6,6 +6,9 @@ profile: full
 gender: female
 polity:
   - qing
+categories:
+  - consort
+primary: consort
 birth: 1812
 birthAccuracy: approx
 birthNote: 清史稿卷214载咸丰五年（1855）崩，「年四十四」；由卒年与年岁逆推，生年约 1812，非确数。raw/清/清史稿/卷214.md:390

@@ -108,6 +108,18 @@
       "topicIds": [
         "tang"
       ]
+    },
+    {
+      "source": "cui-xinggong",
+      "target": "cui-xuanwei",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "崔行功是崔玄暐的叔父，玄暐自幼为他所器重。（旧唐书卷九十一·崔玄暐传）"
+      ],
+      "topicIds": [
+        "tang"
+      ]
     }
   ],
   "events": [
@@ -118,7 +130,9 @@
       ]
     }
   ],
-  "collections": [],
+  "collections": [
+    "boling-cuishi"
+  ],
   "aliases": [
     "崔晔",
     "崔玄暐",
@@ -224,6 +238,12 @@
       "work": "资治通鉴",
       "part": "卷二百、卷二百一、二百零七至二百零八",
       "kind": "classic"
+    }
+  ],
+  "familyLinks": [
+    {
+      "collectionId": "boling-cuishi",
+      "kind": "member"
     }
   ],
   "bioLinks": [

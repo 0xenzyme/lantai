@@ -26,7 +26,32 @@
       "lane": "consort"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "suo-ni",
+      "target": "xiao-cheng-ren",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "《清史稿》卷214：「赫舍里氏，輔政大臣、一等大臣索尼孫」。索尼为赫舍里皇后的祖父。"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "xiao-cheng-ren",
+      "target": "yun-reng",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "《清史稿》卷214：「生皇二子允礽，即於是日崩」。赫舍里皇后生皇子允礽。"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "aliases": [
@@ -38,6 +63,16 @@
       "work": "清史稿",
       "part": "卷214·后妃传·孝诚仁皇后",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "索尼",
+      "personId": "suo-ni"
+    },
+    {
+      "text": "允礽",
+      "personId": "yun-reng"
     }
   ]
 }

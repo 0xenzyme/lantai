@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - shiliuguo
+categories:
+  - monarch
+primary: monarch
 birthAccuracy: unknown
 death: 335
 deathAccuracy: disputed

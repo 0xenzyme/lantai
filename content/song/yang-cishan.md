@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - song
+categories:
+  - consort-kin
+primary: consort-kin
 birth: 1139
 birthAccuracy: approx
 birthNote: 生年無明載；《宋史·卷465》作「嘉定十二年，卒，年八十一」（raw/宋/宋史/卷465.md:108），據此上推約生於 1139 年，非明記。

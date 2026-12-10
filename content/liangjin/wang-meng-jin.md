@@ -6,10 +6,12 @@ profile: full
 gender: male
 polity:
   - jin
+categories:
+  - metaphysics
+  - consort-kin
+primary: metaphysics
 birthAccuracy: unknown
-death: 345
-deathAccuracy: approx
-deathNote: 《晋书》本传仅记年三十九卒而不系公元年；《资治通鉴》卷097记永和元年（345）仍以王濛为谈客，故345年为在世活动下限，不是卒年或寿数，实际卒年不详。
+deathAccuracy: unknown
 title: 东晋谈宗，外戚王濛
 sources:
   - work: 资治通鉴
@@ -55,6 +57,7 @@ experiences:
       - work: 晋书
         part: 卷093·外戚·王濛
         kind: classic
+    personalActivity: true
   - id: linzang-zhuren
     label: 病笃叹「如此人曾不得四十」，卒年三十九
     yearAccuracy: unknown
@@ -71,4 +74,4 @@ experiences:
 
 简文帝做会稽王时，曾与孙绰品评名士，孙绰评价王濛温润恬和、言理简明。简文帝辅政后更加亲近他，与刘惔一同称为“入室之宾”，王濛转任司徒左长史。他晚年请求出任东阳太守没有获准；病重时得知简文帝后来后悔未任用他，便讥称会稽王终究“痴”。
 
-王濛病势日重时，曾在灯下把玩麈尾并感叹自己恐怕活不过四十岁；本传记其年三十九卒。刘惔将犀杷与麈尾放入棺中并痛哭良久。谢安也称赞王濛虽言语不多，却有美好的声韵。《资治通鉴》永和元年（345）仍记会稽王昱以刘惔、王濛为谈客，因此本稿以345年为在世活动下限，而非卒年或寿数；实际卒年不详。
+王濛病势日重时，曾在灯下把玩麈尾并感叹自己恐怕活不过四十岁；本传记其年三十九卒。刘惔将犀杷与麈尾放入棺中并痛哭良久。谢安也称赞王濛虽言语不多，却有美好的声韵。《资治通鉴》永和元年（345）仍记会稽王昱以刘惔、王濛为谈客，王濛的卒年未详。

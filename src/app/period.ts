@@ -12,7 +12,11 @@ export function knownLifeOverlaps(person: { birth?: number; death?: number }, fr
 /** 布局复用专题的绘制输入；年代窗口本身不加入专题目录，也没有专属章节。 */
 export function periodTimeline(dynasty: DynastyTerm, index: TimelinePersonRecord[]): Topic {
   const people = index
-    .filter((record) => knownLifeOverlaps(record, dynasty.from, dynasty.to))
+    .filter(
+      (record) =>
+        knownLifeOverlaps(record, dynasty.from, dynasty.to) ||
+        record.activityPoints?.some((point) => point.year >= dynasty.from && point.year <= dynasty.to),
+    )
     .map((record) => ({ ...record, lane: 'contemporaries' }));
   return {
     contractVersion: CONTRACT_VERSION,

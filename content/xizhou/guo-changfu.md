@@ -29,6 +29,7 @@ sources:
     kind: classic
 experiences:
   - id: fa-huaiyi-buke
+    personalActivity: true
     label: 奉命伐淮夷不克
     year: -851
     yearAccuracy: approx

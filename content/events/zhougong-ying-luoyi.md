@@ -16,6 +16,8 @@ placeIds:
   - luoyang
 polity:
   - zhou
+people:
+  - zhou-gong-dan
 result: 洛邑成，曰成周；周人始有东都，居天下之中以朝诸侯
 aliases:
   - 成周之建

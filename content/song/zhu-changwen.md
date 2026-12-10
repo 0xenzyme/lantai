@@ -6,6 +6,10 @@ profile: full
 gender: male
 polity:
   - song
+categories:
+  - scholar
+  - calligraphy
+primary: scholar
 birthAccuracy: unknown
 death: 1098
 deathAccuracy: approx

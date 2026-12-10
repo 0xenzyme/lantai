@@ -26,6 +26,7 @@ import {
 import {
   createLibrary,
   ensureEventLines,
+  ensureTimelineActivities,
   ensureLine,
   findTopicEntry,
   loadTopicData,
@@ -46,6 +47,7 @@ import {
   runSearch,
   setAllLanes,
   showCard,
+  setCardExpanded,
   rememberCardLink,
   syncCardModal,
   syncStripToggle,
@@ -116,6 +118,8 @@ let restoringTimeline = false;
 let lastDpr = currentDpr();
 let frameId = 0;
 let resizeObserver: ResizeObserver | null = null;
+// 用搜索框获焦前的视窗识别软键盘；不在普通缩放或分享链接恢复时重定位。
+let searchReveal: { selection: Selection; width: number; height: number } | null = null;
 
 // ---------- 启动 ----------
 
@@ -129,6 +133,7 @@ export async function boot(root: ParentNode, signal: AbortSignal): Promise<void>
       cancelAnimationFrame(frameId);
       resizeObserver?.disconnect();
       resizeObserver = null;
+      searchReveal = null;
       topicRequest++;
       lineViewLoads.clear();
       setLoadingTopic(false);
@@ -230,6 +235,7 @@ export async function boot(root: ParentNode, signal: AbortSignal): Promise<void>
 
 async function applyTimelineState(timeline: TimelineState | null, fromHash = false): Promise<void> {
   if (!timeline) return;
+  searchReveal = null;
   // /timeline#… 也接受旧哈希；没有查询设置时，保留哈希刚恢复的选择与视窗。
   if (fromHash && Object.keys(timeline).length === 0) {
     syncTimelineUrl();
@@ -287,7 +293,7 @@ async function applyTimelineState(timeline: TimelineState | null, fromHash = fal
     rebuildLayout();
     if (timeline.scroll === undefined && timeline.person) {
       const person = state.topic?.people.find((item) => item.id === timeline.person);
-      if (person && !personCategoryVisible(person.lane)) scrollTo('person', person.id);
+      if (person) scrollTo('person', person.id);
     }
     draw();
   } finally {
@@ -362,6 +368,23 @@ function rebuildLayout(): void {
           state.compareShowRelations || state.comparedPersonIds.size === 0,
         )
       : null;
+  if (
+    focusIds &&
+    [...focusIds].some((id) => {
+      if (state.topic?.people.some((person) => person.id === id)) return false;
+      const record = state.library.personById.get(id);
+      return record?.activityYears?.length && !record.activityPoints;
+    }) &&
+    !state.library.activityLoad
+  ) {
+    void ensureTimelineActivities(state.library).then(
+      () => {
+        rebuildLayout();
+        draw();
+      },
+      () => setLoadNotice('未能载入人物活动。', rebuildLayout),
+    );
+  }
   const build = (pitch: number): LaneLayout[] => {
     if (state.line === 'people') {
       return state.topic
@@ -381,6 +404,7 @@ function rebuildLayout(): void {
                 name: record.name,
                 display: record.display,
                 lane: record.topicId,
+                activityPoints: record.activityPoints,
                 gender: record.gender,
                 birth: record.birth,
                 death: record.death,
@@ -611,10 +635,24 @@ async function openDynasty(
     if (entry && state.line !== 'people') setLine('people', false);
   } else {
     // 定位不等待专题，也使前一次未完成的专题加载失效。
-    topicRequest++;
+    const request = ++topicRequest;
     setLoadingTopic(false);
     setLoadNotice();
     if (state.line === 'people') {
+      if (
+        state.library.people.some(
+          (person) =>
+            !person.activityPoints && person.activityYears?.some((year) => year >= dynasty.from && year <= dynasty.to),
+        )
+      ) {
+        try {
+          await ensureTimelineActivities(state.library);
+        } catch {
+          if (request === topicRequest) setLoadNotice('未能载入该年代的人物活动。', retry);
+          return false;
+        }
+        if (request !== topicRequest) return false;
+      }
       state.topic = periodTimeline(dynasty, state.library.people);
       state.topicId = null;
     }
@@ -706,10 +744,8 @@ async function selectAndReveal(selection: Selection, sync = true, keepDomain = f
       }
       if (!keepDomain && !restoringTimeline && hasTimelineDate(person.birth, person.death)) {
         centerDomain((personFrom(person.birth, person.death) + personTo(person.birth, person.death)) / 2, 180);
-      }
-      if (!restoringTimeline) {
-        rebuildLayout();
-        scrollTo('person', person.id);
+      } else if (!keepDomain && !restoringTimeline && person.activityPoints?.length) {
+        centerDomain(person.activityPoints[0].year, 100);
       }
     }
     const temporarilyShown = person && !personCategoryVisible(person.lane);
@@ -728,13 +764,18 @@ async function selectAndReveal(selection: Selection, sync = true, keepDomain = f
       return;
     }
     if (!keepDomain && !restoringTimeline) centerDomain(event.year, 180);
-    if (state.line !== 'people' && !restoringTimeline) scrollTo('event', event.id);
     announce(`事件：${event.display || event.name}`);
     if (sync && state.line !== 'people') {
       writeLineHash(state.line, 'event', event.id, 'push');
     }
   }
   showCard(selection);
+  // 手机摘要占用独立的一行，以打开摘要后的真实画布高度定位条目。
+  if (dom.stage.clientHeight !== H || dom.stage.clientWidth !== W) resizeChart();
+  rebuildLayout();
+  if (!restoringTimeline && (selection.kind === 'person' || state.line !== 'people')) {
+    scrollTo(selection.kind, selection.id);
+  }
   syncFocusPill();
   syncTimelineUrl();
   draw();
@@ -972,6 +1013,15 @@ function wireEvents(signal: AbortSignal): void {
   document.querySelector('#timeline-entity-list')?.addEventListener('click', (event) => {
     const button = (event.target as HTMLElement).closest<HTMLButtonElement>('button[data-kind][data-id]');
     if (!button) return;
+    if (button.dataset.activity) {
+      location.assign(
+        '/people/' +
+          encodeURIComponent(button.dataset.id!) +
+          '#experience-' +
+          encodeURIComponent(button.dataset.activity),
+      );
+      return;
+    }
     void selectAndReveal({ kind: button.dataset.kind as 'person' | 'event', id: button.dataset.id! });
   });
   document.querySelectorAll<HTMLElement>('.line-btn').forEach((button) => {
@@ -1000,9 +1050,11 @@ function wireEvents(signal: AbortSignal): void {
   });
   dom.laneChapters.addEventListener('click', (event) => {
     const target = (event.target as HTMLElement).closest<HTMLElement>('[data-view]');
-    if (!target || !state.topic) return;
-    const view = state.topic.views.find((item) => item.id === target.dataset.view);
+    if (!target) return;
+    const view = state.topic?.views.find((item) => item.id === target.dataset.view);
     if (!view) return;
+    dom.laneChapters.open = false;
+    dom.laneChapters.querySelector('summary')?.focus({ preventScroll: true });
     dom.lanePanel.classList.remove('open');
     state.dynastyId = null;
     state.viewId = view.id;
@@ -1020,6 +1072,11 @@ function wireEvents(signal: AbortSignal): void {
   document.getElementById('card-close')?.addEventListener('click', hideCard);
   dom.card.addEventListener('keydown', trapCardFocus);
   dom.card.addEventListener('click', (event) => {
+    const disclosure = (event.target as HTMLElement).closest<HTMLButtonElement>('.card-disclosure');
+    if (disclosure) {
+      setCardExpanded(disclosure.getAttribute('aria-expanded') !== 'true');
+      return;
+    }
     const toggle = (event.target as HTMLElement).closest<HTMLElement>('[data-action="toggle-focus"]');
     if (toggle) {
       event.preventDefault();
@@ -1040,7 +1097,7 @@ function wireEvents(signal: AbortSignal): void {
       if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
       event.preventDefault();
       event.stopPropagation();
-      if (detail.classList.contains('lt-bio-link')) rememberCardLink(detail);
+      rememberCardLink(detail);
       openTimelineEntity(detail.dataset.entityKind, detail.dataset.entityId);
       return;
     }
@@ -1087,6 +1144,27 @@ function wireEvents(signal: AbortSignal): void {
     draw();
     syncTimelineUrl();
   });
+  let searchWidth = 0;
+  let searchHeight = 0;
+  dom.search.addEventListener('focus', () => {
+    searchWidth = window.innerWidth;
+    searchHeight = window.innerHeight;
+  });
+  const chooseSearchResult = (selection: Selection) => {
+    if (window.innerWidth === searchWidth && window.innerHeight < searchHeight) {
+      searchReveal = { selection, width: searchWidth, height: searchHeight };
+    }
+    dom.searchResults.hidden = true;
+    dom.search.value = '';
+    dom.search.blur();
+    void selectAndReveal(selection);
+  };
+  const cancelSearchReveal = () => {
+    searchReveal = null;
+  };
+  for (const type of ['pointerdown', 'wheel', 'keydown']) {
+    document.addEventListener(type, cancelSearchReveal, { capture: true, passive: true, signal });
+  }
   dom.search.addEventListener('input', () => renderSearchResults(dom.search.value));
   dom.search.addEventListener('keydown', (event) => {
     if (event.isComposing) return;
@@ -1106,9 +1184,7 @@ function wireEvents(signal: AbortSignal): void {
     if (event.key !== 'Enter') return;
     const hits = runSearch(dom.search.value);
     if (hits.length > 0) {
-      dom.searchResults.hidden = true;
-      dom.search.value = '';
-      void selectAndReveal({ kind: hits[0].kind, id: hits[0].id });
+      chooseSearchResult({ kind: hits[0].kind, id: hits[0].id });
     } else {
       flashHint(`没有找到「${dom.search.value.trim()}」`);
     }
@@ -1125,16 +1201,12 @@ function wireEvents(signal: AbortSignal): void {
     }
     const hit = (event.target as HTMLElement).closest<HTMLElement>('[data-action="select"]');
     if (hit?.dataset.kind && hit.dataset.id) {
-      dom.searchResults.hidden = true;
-      dom.search.value = '';
-      void selectAndReveal({ kind: hit.dataset.kind as 'person' | 'event', id: hit.dataset.id });
+      chooseSearchResult({ kind: hit.dataset.kind as 'person' | 'event', id: hit.dataset.id });
       return;
     }
     const legacyHit = (event.target as HTMLElement).closest<HTMLElement>('.search-hit');
     if (legacyHit?.dataset.kind && legacyHit.dataset.id) {
-      dom.searchResults.hidden = true;
-      dom.search.value = '';
-      void selectAndReveal({ kind: legacyHit.dataset.kind as 'person' | 'event', id: legacyHit.dataset.id });
+      chooseSearchResult({ kind: legacyHit.dataset.kind as 'person' | 'event', id: legacyHit.dataset.id });
     }
   });
   document.addEventListener(
@@ -1336,6 +1408,18 @@ function resize(): void {
   ensureDomain();
   syncCardModal();
   rebuildLayout();
+  if (searchReveal && (window.innerWidth !== searchReveal.width || window.innerHeight >= searchReveal.height)) {
+    const { selection, width } = searchReveal;
+    searchReveal = null;
+    if (
+      window.innerWidth === width &&
+      selection === state.selected &&
+      (selection.kind === 'person' || state.line !== 'people')
+    ) {
+      scrollTo(selection.kind, selection.id);
+      syncTimelineUrl();
+    }
+  }
   draw();
 }
 

@@ -12,9 +12,7 @@ categories:
 primary: official
 birthAccuracy: unknown
 birthNote: 生年不详
-death: -110
-deathAccuracy: approx
-deathNote: 卒年不详。《汉书·公孙弘卜式儿宽传》：「及御史大夫缺，征褚大……至洛阳，闻儿宽为之，褚大笑。」被征之年史无明文；《汉书·百官公卿表》系儿宽拜御史大夫于元封元年（前 110），取此年为褚大见于记载的最后活动年，非寿数。
+deathAccuracy: unknown
 title: 通五经为梁相，议封禅不及儿宽
 tags:
   - 西汉
@@ -99,6 +97,7 @@ experiences:
       - work: 汉书
         part: 卷019·百官公卿表
         kind: classic
+    personalActivity: true
 ---
 
 褚大是兰陵人，董仲舒弟子，治《春秋》。《史记·儒林列传》记董仲舒门下最有成就的弟子：「仲舒弟子遂者：兰陵褚大，广川殷忠，温吕步舒。」《汉书·儒林传》同记：「弟子遂之者，兰陵褚大、东平赢公、广川段仲、温吕步舒。」两书都把褚大列在首位。他通五经，为博士，是武帝立五经博士之后，以经术进身的一代儒生。

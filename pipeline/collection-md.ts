@@ -26,6 +26,7 @@ export const COLLECTION_MD_KEYS = [
   'tags',
   'featuredOrder',
   'cover',
+  'memberGroups',
   'members',
   'relatedPeople',
   'relations',
@@ -140,10 +141,12 @@ export function parseCollectionMarkdown(text: string, path: string): CollectionM
     }
   }
   if (parsed.sources !== undefined) checkSources(parsed.sources, 'sources');
-  if (Array.isArray(parsed.comparisons)) {
-    for (const [index, comparison] of parsed.comparisons.entries()) {
-      if (isRecord(comparison) && comparison.sources !== undefined)
-        checkSources(comparison.sources, `comparisons[${index}].sources`);
+  for (const key of ['memberGroups', 'comparisons']) {
+    const items = parsed[key];
+    if (Array.isArray(items)) {
+      for (const [index, item] of items.entries()) {
+        if (isRecord(item) && item.sources !== undefined) checkSources(item.sources, `${key}[${index}].sources`);
+      }
     }
   }
   const collection = parsed as unknown as RegistryCollection;

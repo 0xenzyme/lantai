@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - ming
+categories:
+  - general
+primary: general
 birthAccuracy: unknown
 birthNote: 《明史》本传不载生年，仅云万历中历官延绥参将；生年无从确指，留空存 unknown。
 death: 1629

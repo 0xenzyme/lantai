@@ -32,6 +32,7 @@ sources:
     kind: classic
 experiences:
   - id: sui-wugong-chao-zhou
+    personalActivity: true
     label: 随父鲁武公朝周
     year: -817
     yearAccuracy: approx

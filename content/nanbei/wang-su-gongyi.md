@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - bei
+categories:
+  - official
+primary: official
 birth: 464
 birthAccuracy: approx
 birthNote: 生年无史料直书，由卒年与享年虚岁上推。据「景明二年薨於壽春，年三十八」raw/北朝/魏書/卷63.md:37

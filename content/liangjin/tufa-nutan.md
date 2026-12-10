@@ -10,9 +10,7 @@ categories:
   - monarch
 primary: monarch
 birthAccuracy: unknown
-death: 414
-deathAccuracy: approx
-deathNote: 义熙十年（414）乐都陷后傉檀归熾磐、受封左南公，是可考的活动下限，非个人卒年或寿数；《晋书》仅记受封后“岁余”被鸩、时年五十一，未载具体卒年（raw/通代/資治通鑑/卷116.md:212,256-260；raw/晋/晉書/卷126.md:105）。
+deathAccuracy: unknown
 title: 南凉景王，归西秦被鸩
 sources:
   - work: 晋书
@@ -78,6 +76,7 @@ experiences:
       - work: 晋书
         part: 载记第二十六·秃发傉檀
         kind: classic
+    personalActivity: true
 ---
 
 秃发傉檀少有机警才略，父亲认为诸兄不及，想将家业交给他。利鹿孤即位后，军国事务多委傉檀处理；利鹿孤病重，遗命由他继承。傉檀于元兴元年称凉王，迁都乐都，改元弘昌，开始亲自主持南凉政务。

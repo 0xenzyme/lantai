@@ -26,6 +26,8 @@ people:
   - zhu-yijun
 result: 明军三路溃败
 parent: mingqing-zhanzheng
+causes:
+  - mingqing-zhanzheng
 aliases:
   - 萨尔浒
 sources:

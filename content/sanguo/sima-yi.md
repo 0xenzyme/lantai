@@ -75,10 +75,10 @@ experiences:
       - work: 三国志
         part: 蜀书·诸葛亮传
         kind: classic
-  - id: simayi-ping-liaodong
+  - id: wei-mie-yan
     label: 讨公孙渊，平辽东
     yearAccuracy: unknown
-    event: simayi-ping-liaodong
+    event: wei-mie-yan
     note: 景初元年渊自立为燕王。二年正月诏太尉帅众讨辽东。秋八月癸丑后丙寅围襄平，传渊首于京都。通鉴亦系八月城溃斩渊。晋书称男子年十五已上七千余人皆杀之。
     sources:
       - work: 三国志

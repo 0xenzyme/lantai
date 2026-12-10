@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - chu
+categories:
+  - royal-kin
+primary: royal-kin
 birthAccuracy: unknown
 death: -479
 deathAccuracy: exact

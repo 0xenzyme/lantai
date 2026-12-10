@@ -162,17 +162,29 @@
       "topicIds": [
         "wudai"
       ]
+    },
+    {
+      "source": "feng-dao",
+      "target": "han-yanhui",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "韩延徽与冯道同在幽州祗候院任事（《辽史》卷74：「同馮道祗候院」）"
+      ],
+      "topicIds": [
+        "wudai"
+      ]
     }
   ],
   "events": [
     {
-      "id": "guozijian-jiujing",
+      "id": "guo-wei-jian-zhou",
       "roles": [
         "person"
       ]
     },
     {
-      "id": "houzhou-jianli",
+      "id": "guozijian-jiujing",
       "roles": [
         "person"
       ]
@@ -272,7 +284,7 @@
     {
       "id": "zhou-zhong-shu",
       "label": "后周任太师、中书令",
-      "event": "houzhou-jianli",
+      "event": "guo-wei-jian-zhou",
       "yearAccuracy": "unknown",
       "note": "迎立刘赟一事中途遇变，郭威建周后仍重用冯道。",
       "sources": [
@@ -389,11 +401,6 @@
         "text": "国子监",
         "kind": "concept",
         "id": "shuyuan-taixue"
-      },
-      {
-        "text": "后周建立",
-        "kind": "event",
-        "id": "houzhou-jianli"
       }
     ]
   }

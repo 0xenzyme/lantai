@@ -18,6 +18,10 @@ people:
 result: 定国号曰明，建元洪武
 causes:
   - panyanghu-zhizhan
+  - yuanmo-qunxiong
+consequences:
+  - weisuo-huangce
+  - zhongshu-feisheng
 aliases:
   - 朱元璋称帝
   - 建国号明

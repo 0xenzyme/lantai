@@ -1,0 +1,53 @@
+{
+  "id": "zhao-fang-chunqiu",
+  "name": "赵汸",
+  "display": "赵汸",
+  "birthAccuracy": "unknown",
+  "deathAccuracy": "unknown",
+  "title": "字子常，休宁人，从黄泽学《春秋》",
+  "categories": [
+    "classics"
+  ],
+  "primary": "classics",
+  "polity": [
+    "yuan"
+  ],
+  "gender": "male",
+  "contractVersion": 1,
+  "profile": "brief",
+  "topics": [
+    {
+      "id": "yuan",
+      "title": "元",
+      "lane": "literati"
+    }
+  ],
+  "relations": [
+    {
+      "source": "huang-ze",
+      "target": "zhao-fang-chunqiu",
+      "type": "mentor",
+      "directed": true,
+      "notes": [
+        "赵汸是黄泽的高足，诸门人中尤得其《春秋》之学。（元史卷一百八十九·黄泽传）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
+    }
+  ],
+  "events": [],
+  "collections": [],
+  "sources": [
+    {
+      "work": "元史",
+      "part": "卷一百八十九·黄泽传",
+      "kind": "classic"
+    },
+    {
+      "work": "明史",
+      "part": "卷二百八十二·赵汸传",
+      "kind": "classic"
+    }
+  ]
+}

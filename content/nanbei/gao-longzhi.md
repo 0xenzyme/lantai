@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - bei
+categories:
+  - official
+primary: official
 birth: 494
 birthAccuracy: approx
 birthNote: 生年无史料直书，由卒年与享年虚岁上推。据「天保五年，禁止尚书省…因从驾，死于路中，年六十一」raw/北朝/北齊書/卷18.md:35

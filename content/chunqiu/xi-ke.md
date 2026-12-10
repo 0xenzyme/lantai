@@ -11,9 +11,7 @@ categories:
   - diplomat
 primary: diplomat
 birthAccuracy: unknown
-death: -588
-deathAccuracy: approx
-deathNote: 卒年不详。《春秋左傳正義》成公三年（前588年）经传记郤克与卫孙良夫伐廧咎如，传又记他在齐侯朝晋时发言，取该年为活动约位。次年栾书接掌中军，并不是郤克卒年的明证。
+deathAccuracy: unknown
 title: 晋国执政，率军救鲁卫并在鞌击败齐军
 tags:
   - 春秋
@@ -90,6 +88,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
 ---
 
 郤克是晋国大夫，谥献。《春秋左传正义》引《世本》，说他是郤缺的儿子。鲁宣公十二年（前597年），晋国发兵救郑，郤克任士会的副手，参与邲之战。

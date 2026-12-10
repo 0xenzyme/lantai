@@ -16,6 +16,8 @@ placeNow: 地望异说，多谓今晋陕高原北部至河套一带
 belligerents:
   - shang
   - guifang
+people:
+  - wu-ding
 result: 商军经三年苦战克鬼方；武丁期商势力达于极盛，为商代规模最大的对外用兵之一。
 aliases:
   - 高宗伐鬼方

@@ -13,6 +13,8 @@ place: 恰克图
 polity:
   - qing
   - eluosi
+people:
+  - yong-zheng
 result: 清俄划定喀尔喀北部边界，并把恰克图定为互市地点。
 sources:
   - work: 清史稿

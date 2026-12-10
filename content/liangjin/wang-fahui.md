@@ -6,6 +6,9 @@ profile: full
 gender: female
 polity:
   - jin
+categories:
+  - consort
+primary: consort
 birth: 360
 birthAccuracy: approx
 birthNote: 载记称「太元五年崩，年二十一」（raw/晋/晉書/卷032.md:95），以卒年虚岁上推生年。

@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - cao-guo
+categories:
+  - qingshi
+primary: qingshi
 birthAccuracy: unknown
-death: -637
-deathAccuracy: approx
-deathNote: 生卒年不详。《十二诸侯年表》在前637年曹共公十六年明记僖负羁私下善待重耳，取此年为本人活动约位，非寿数。前632年史料另记其族受保护与宅第被焚，未说他本人当时在场或遇害。
+deathAccuracy: unknown
 title: 曹国大夫，曾私下款待重耳
 sources:
   - work: 史記
@@ -43,6 +44,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
   - id: household-spared-in-decree
     label: 晋文公下令不许侵扰僖负羁家
     year: -632

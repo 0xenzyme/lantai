@@ -54,10 +54,22 @@
       "topicIds": [
         "sanguo"
       ]
+    },
+    {
+      "source": "yang-biao-donghan",
+      "target": "yang-xiu",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "杨修是杨彪之子。曹操杀杨修后，杨彪以老牛舐犊自述丧子之痛。（后汉书卷五十四·杨震传附杨彪）"
+      ],
+      "topicIds": []
     }
   ],
   "events": [],
-  "collections": [],
+  "collections": [
+    "hongnong-yangshi"
+  ],
   "aliases": [
     "杨修",
     "杨德祖"
@@ -141,7 +153,17 @@
       "kind": "classic"
     }
   ],
+  "familyLinks": [
+    {
+      "collectionId": "hongnong-yangshi",
+      "kind": "member"
+    }
+  ],
   "bioLinks": [
+    {
+      "text": "杨彪",
+      "personId": "yang-biao-donghan"
+    },
     {
       "text": "陈思王",
       "personId": "cao-zhi"

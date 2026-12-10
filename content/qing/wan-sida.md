@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - qing
+categories:
+  - classics
+primary: classics
 birthAccuracy: unknown
 birthPlaceId: ningbo
 death: 1683

@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - ju-guo
+categories:
+  - vassal
+primary: vassal
 birthAccuracy: unknown
 death: -609
 deathAccuracy: exact

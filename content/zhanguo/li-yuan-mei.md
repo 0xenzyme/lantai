@@ -9,9 +9,7 @@ polity:
 categories:
   - consort
 birthAccuracy: unknown
-death: -238
-deathAccuracy: approx
-deathNote: 生卒不详，前238为活动年锚点（非寿数）。该年考烈王卒、李园杀春申君，她时任考烈王后，其子继位为楚幽王，《資治通鑑》卷006系于始皇帝九年；此后史书不再记其行事，卒年无载。
+deathAccuracy: unknown
 title: 楚考烈王后，楚幽王之母
 sources:
   - work: 史記

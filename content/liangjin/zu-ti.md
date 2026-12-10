@@ -25,6 +25,17 @@ sources:
   - work: 晋书
     part: 祖逖传
     kind: classic
+experiences:
+  - id: zuti-beifa
+    label: 祖逖北伐
+    yearAccuracy: unknown
+    event: zuti-beifa
+    note: 黄河以南尽为晋土，与后赵隔河对峙；祖逖卒后成果尽失
+    sources:
+      - work: 晋书
+        part: 祖逖传
+        kind: classic
+    personalActivity: true
 ---
 
 祖逖字士稚，范阳遒人，出自世代任二千石、北州旧族之家。少年时父亲早逝，他生性豁达不拘礼节，十四五岁还不识字，兄长常为他担心；但他轻财好侠，常借兄长名义散谷帛周济贫乏，乡里因而看重他。后来他广读书籍、通涉古今，受阳平征辟为孝廉、司隶再举秀才，均未应命。他与刘琨同任司州主簿，情谊深厚，同被而寝；夜闻荒鸡，祖逖说：“此非恶声也。”便起舞。两人论天下时，还相约若四海鼎沸、豪杰并起，便彼此避让、各自在中原建功。

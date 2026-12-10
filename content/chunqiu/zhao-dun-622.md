@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - jin-guo
+categories:
+  - qingshi
+primary: qingshi
 birthAccuracy: unknown
-death: -603
-deathAccuracy: approx
-deathNote: 以《春秋》鲁宣公六年（前603）赵盾与卫孙免侵陈为活动下限，非寿数。《左传》鲁宣公八年记郤缺为政，不能据此定赵盾卒年；《史记·赵世家》仅记其卒于晋景公时。
+deathAccuracy: unknown
 title: 晋正卿赵宣子
 sources:
   - work: 春秋左傳正義
@@ -98,6 +99,7 @@ experiences:
       - work: 春秋左傳正義
         part: 宣公六年
         kind: classic
+    personalActivity: true
 ---
 
 赵盾为赵衰与叔隗之子。赵姬曾请求迎赵盾和他的母亲回晋，后来认为赵盾有才，向晋文公请求立他为赵衰的嫡子。《左传》记鲁文公六年晋国调整军职，先以狐射姑将中军、赵盾佐之；阳处父改变将佐次序，赵盾升任中军将，开始执政。他厘定罪刑，整理积案，使用券契判事，恢复缺置的常职，又选用久未任职的人才。《晋世家》将赵盾接替赵衰执政系于晋襄公六年，较《左传》所记早一年。

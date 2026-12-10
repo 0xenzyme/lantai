@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - song
+categories:
+  - rebel
+primary: rebel
 birthAccuracy: unknown
 death: 1207
 deathAccuracy: exact

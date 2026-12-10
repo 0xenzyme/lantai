@@ -6,10 +6,11 @@ profile: full
 gender: female
 polity:
   - song-guo
+categories:
+  - consort
+primary: consort
 birthAccuracy: unknown
-death: -611
-deathAccuracy: approx
-deathNote: 《春秋左傳正義》卷20文公十六年記夫人王姬使帥甸殺宋昭公，系前611年本人活動下限，非壽數；卒年無載。
+deathAccuracy: unknown
 title: 宋襄公夫人，卷入昭公之乱
 sources:
   - work: 史記
@@ -40,6 +41,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷20
         kind: classic
+    personalActivity: true
 ---
 
 宋襄夫人是宋襄公夫人，传文称她为周襄王之姊、王姬；注释称她是宋昭公的适祖母，昭公曾对她失礼。左传与史记都以“襄夫人”或“王姬”称她；她留下的事迹主要发生在昭公统治末期的宋国宫廷与卿族斗争中。

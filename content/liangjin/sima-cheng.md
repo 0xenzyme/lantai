@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - jin
+categories:
+  - royal-kin
+primary: royal-kin
 birth: 264
 birthAccuracy: approx
 birthNote: 载记称「刺史王暠承敦旨於道中害之，時年五十九」（raw/晋/晉書/卷037.md:193），以卒年虚岁上推生年。

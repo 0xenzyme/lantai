@@ -6,10 +6,11 @@ profile: full
 gender: female
 polity:
   - wei-guo
+categories:
+  - consort
+primary: consort
 birthAccuracy: unknown
-death: -495
-deathAccuracy: approx
-deathNote: 实际卒年不载；史記·孔子世家记孔子见南子并同卫灵公夫妇出游，其年鲁定公卒（前495），故以前495年为活动下限，非卒年。
+deathAccuracy: unknown
 title: 卫灵公夫人
 sources:
   - work: 春秋左傳正義
@@ -46,6 +47,7 @@ experiences:
       - work: 史記
         part: 孔子世家
         kind: classic
+    personalActivity: true
 ---
 
 南子是宋国女子，成为卫灵公夫人。左传杜注称卫侯曾为她召来宋朝，并说明南子是宋女、宋朝是宋公子，旧与南子相通于宋；另一处注释又把公叔戌所欲逐去的“夫人之党”说成宋朝之徒。这些材料显示她与宋国旧交相连，身边人物也卷入卫国君臣争端。传文将召宋朝一事提在定公十四年，但《左传正义》定公十三、十四年疏均指出召宋朝发生在此前，实际召年未详。

@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - cao-guo
+categories:
+  - vassal
+primary: vassal
 birthAccuracy: unknown
 death: -515
 deathAccuracy: exact

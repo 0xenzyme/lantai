@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - qi
+categories:
+  - historian
+primary: historian
 birthAccuracy: unknown
-death: -548
-deathAccuracy: approx
-deathNote: 卒年不详，取前548年为活动下限（非寿数）。依据春秋左傳正義·卷36襄公二十五年「南史氏聞大史盡死，執簡以往」；前548年是活动下限，并非卒年。
+deathAccuracy: unknown
 title: 齐史官，执简以往
 sources:
   - work: 春秋左傳正義
@@ -25,6 +26,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷36
         kind: classic
+    personalActivity: true
 ---
 
 南史氏是齐国史官，传文没有记下他的姓名、家世或后续仕履。齐庄公被崔杼弑杀后，崔杼立景公并为其相。齐大史在史简上写“崔杼弑其君”，崔杼杀了他。

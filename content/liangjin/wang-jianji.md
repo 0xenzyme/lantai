@@ -6,10 +6,12 @@ profile: full
 gender: female
 polity:
   - jin
+categories:
+  - consort
+primary: consort
 birthAccuracy: unknown
-death: 348
-deathAccuracy: approx
-deathNote: 本传作永和四年（348）与诸姬俱被幽废，后以忧薨（raw/晋/晉書/卷032.md:81）；幽废之年为可见下限，非寿数。
+deathAccuracy: unknown
+deathNote: 《晋书》记永和四年被幽废，后来忧死，未另系卒年。
 title: 东晋顺皇后，幽废忧薨
 sources:
   - work: 晋书
@@ -34,7 +36,8 @@ experiences:
         part: 卷064·简文三子
         kind: classic
   - id: yonghe4-youfei
-    label: 永和四年母子俱被幽废，以忧薨
+    personalActivity: true
+    label: 与诸姬一同被幽废
     year: 348
     yearAccuracy: exact
     yearNote: 《晋书》卷032简文顺王皇后传「永和四年，母子並失帝意，俱被幽廢，后遂以憂薨」。

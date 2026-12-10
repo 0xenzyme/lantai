@@ -31,7 +31,20 @@
       "lane": "literati"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "han-wo",
+      "target": "zhu-wen",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "朱全忠曾当面向昭宗斥责韩偓，后至中书欲杀之，被劝止（《新唐书》卷183：「全忠至中書，欲召偓殺之」）"
+      ],
+      "topicIds": [
+        "wudai"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "works": [
@@ -141,6 +154,12 @@
       "work": "十国春秋",
       "part": "卷95·韩偓传",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "朱全忠",
+      "personId": "zhu-wen"
     }
   ],
   "proseLinks": {

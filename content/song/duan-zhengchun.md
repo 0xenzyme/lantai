@@ -11,9 +11,7 @@ categories:
   - outsider
 primary: monarch
 birthAccuracy: unknown
-death: 1108
-deathAccuracy: approx
-deathNote: 《南诏野史》记徽宗戊子大观二年（1108）禅位为僧，《滇考》记大观二年子正严嗣，以禅位之年系年，非寿数；《滇考》明记其避为僧后卒，《滇载记》作立十三年，稍异；生年诸书无载。
+deathAccuracy: unknown
 title: 后理国第一主，谥中宗文安皇帝
 tags:
   - 云南
@@ -97,6 +95,7 @@ experiences:
       - work: 滇载记
         part: 大理国·段氏
         kind: classic
+    personalActivity: true
 ---
 
 段正淳是段正明之弟，大理国主段思廉之孙。他复位以前的事迹，诸书没有单独记载，世系里只以「正明之弟」的身份出现。绍圣元年（1094），段正明「为君不振，人心归高氏」，群臣请立鄯阐侯高升泰，正明禅位为僧，段氏中绝；高升泰受禅自立，改国号大中国。正淳的生年，诸书无载。

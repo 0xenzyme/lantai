@@ -8,6 +8,7 @@ import {
   loadEventDetail,
   loadLine,
   loadPersonDetail,
+  loadTimelineActivityIndex,
   loadTimelineEventIndex,
   loadTimelinePeopleIndex,
 } from '../src/loader';
@@ -185,6 +186,17 @@ test('年表瘦索引过滤坏记录并拒绝错误版本', async () => {
   await assert.rejects(loadTimelinePeopleIndex('/data/timeline-people.json'), /结构无效/);
   mockJson({ contractVersion: CONTRACT_VERSION + 1, events: [] });
   await assert.rejects(loadTimelineEventIndex('/data/timeline-events.json'), /结构无效/);
+});
+
+test('活动明细索引在读取时校验每条经历的年份与精度', async () => {
+  const point = { id: 'appointment', label: '拜官', year: 700, yearAccuracy: 'exact' };
+  const url = '/data/timeline-activities.json';
+  mockJson({ contractVersion: CONTRACT_VERSION, people: { person: [point] } });
+  assert.deepEqual(await loadTimelineActivityIndex(url), { person: [point] });
+  mockJson({ contractVersion: CONTRACT_VERSION, people: { person: [{ ...point, yearAccuracy: 'unknown' }] } });
+  await assert.rejects(loadTimelineActivityIndex(url), /活动点须有经历标识、标题、非零年份和相应精度/);
+  mockJson({ contractVersion: CONTRACT_VERSION, people: [] });
+  await assert.rejects(loadTimelineActivityIndex(url), /人物活动索引结构无效/);
 });
 
 test('malformed Collection 运行时输入返回问题而不是抛 TypeError', () => {

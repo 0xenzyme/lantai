@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - wei-guo
+categories:
+  - qingshi
+primary: qingshi
 birthAccuracy: unknown
-death: -515
-deathAccuracy: approx
-deathNote: 《春秋左傳正義》卷52鲁昭公二十七年经列卫北宫喜参加扈会；前515年是本人会盟的活动下限，非寿数，非卒年。实际卒年不详。
+deathAccuracy: unknown
 title: 卫大夫，彭水盟后赐谥贞子
 sources:
   - work: 春秋左傳正義
@@ -38,6 +39,19 @@ experiences:
     yearAccuracy: unknown
     note: 卫侯回国后，与北宫喜在彭水之上盟誓。
     sources:
+      - work: 春秋左傳正義
+        part: 卷49
+        kind: classic
+  - id: bce-515-record
+    label: 参加扈地会盟
+    year: -515
+    yearAccuracy: exact
+    personalActivity: true
+    note: 鲁昭公二十七年，《春秋》将卫国北宫喜列在扈地会盟者中。
+    sources:
+      - work: 春秋左傳正義
+        part: 卷45
+        kind: classic
       - work: 春秋左傳正義
         part: 卷49
         kind: classic

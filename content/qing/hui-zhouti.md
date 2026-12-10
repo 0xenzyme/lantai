@@ -6,16 +6,28 @@ profile: full
 gender: male
 polity:
   - qing
+categories:
+  - classics
+primary: classics
 birthAccuracy: unknown
 birthPlaceId: suzhou
-death: 1691
-deathAccuracy: approx
-deathNote: 生卒不详。清史稿卷481作康熙三十年（1691）成进士，选翰林院庶吉士；卒年无载，今以该年为活动下限系年，非寿数。raw/清/清史稿/卷481.md:105
+deathAccuracy: unknown
 title: 惠氏经学创始者
 sources:
   - work: 清史稿
     part: 儒林传二
     kind: classic
+experiences:
+  - id: year-1691-record
+    label: 中进士，选庶吉士
+    year: 1691
+    yearAccuracy: exact
+    personalActivity: true
+    note: 惠周惕在康熙三十年考中进士，选为翰林院庶吉士。
+    sources:
+      - work: 清史稿
+        part: 卷481
+        kind: classic
 ---
 
 惠周惕字元龙，原名恕，吴县人。父亲惠有声以九经教授乡里，与徐枋友善；周惕少年时从徐枋游学，后来又受业于汪琬。康熙十八年，他被举为博学鸿儒科人选，正逢丁忧，未参加考试；康熙三十年中进士，选翰林院庶吉士，散馆后改任密云知县。传记称他在任有善政，最后卒于官，并未记下其卒年。

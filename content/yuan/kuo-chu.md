@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - yuan
+categories:
+  - royal-kin
+primary: royal-kin
 birthAccuracy: unknown
 death: 1236
 deathAccuracy: exact

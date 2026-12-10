@@ -11,9 +11,7 @@ categories:
   - outsider
 primary: monarch
 birthAccuracy: unknown
-death: 1147
-deathAccuracy: approx
-deathNote: 《南诏野史》《滇考》同记绍兴十七年（1147）禅位为僧，以禅位之年系年，非寿数；在位三十九年（野史）与四十年（《滇考》《滇载记》）两说；生年诸书无载。
+deathAccuracy: unknown
 title: 政和入贡的大理国王
 tags:
   - 云南
@@ -92,6 +90,7 @@ experiences:
       - work: 滇载记
         part: 大理国·段氏
         kind: classic
+    personalActivity: true
 ---
 
 段正严是大理段氏后理国国王，宋徽宗大观二年（1108）继父段正淳而立：《南诏野史》记正淳禅位为僧，「子和誉立」，《滇考》记「子正严嗣」，《滇载记》记「传子正严」。他的名讳诸书不一：《宋史》作段和誉，野史注「又名正严」，《滇考》在册封条下注「和誉疑即正严也」，两名实为一人。即位次年改元日新，此后历文治、永嘉、保天、广运，《滇载记》则作改元四，无文治。政和元年（1111）地大震，损十六寺，三十七部叛，相国高泰明讨平之，遣第四子高明清居鄯阐镇守。

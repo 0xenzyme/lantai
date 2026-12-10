@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - qing
+categories:
+  - scholar
+primary: scholar
 birth: 1737
 birthAccuracy: exact
 birthPlaceId: hangzhou

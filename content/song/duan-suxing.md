@@ -11,9 +11,7 @@ categories:
   - outsider
 primary: monarch
 birthAccuracy: unknown
-death: 1044
-deathAccuracy: approx
-deathNote: 《南诏野史》《滇载记》记庆历四年（1044）为国人所废，以废立之年系年，非寿数；《滇考》记在位五年，废年稍异；废后卒年与生年诸书无载。
+deathAccuracy: unknown
 title: 大理国王，为国人所废
 tags:
   - 云南
@@ -101,6 +99,7 @@ experiences:
       - work: 滇考
         part: 卷上·大理国·素興
         kind: classic
+    personalActivity: true
 ---
 
 现存地方记述没有给出段素兴的生年、父名或即位前具体事迹；《滇考》虽称他“年幼好佚游”，却未叙述具体经历。关于王位承继，《南诏野史》说素真禅位为僧、在位十五年后由孙素兴继立；《滇考》也记素真在位十五年而卒，其子早卒，故由孙继位。《滇载记》则写素贞死后传位于素兴，保留前王名字的异写。三书都将素兴即位系于宋仁宗庆历元年；关于改元，《南诏野史》说翌年改圣明、再改天明，《滇载记》称改元二、列圣明与天明而未系年，《滇考》则把改元圣明系在庆历元年。

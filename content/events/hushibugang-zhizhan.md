@@ -22,6 +22,8 @@ commanders:
     side: liao
 result: 辽亲征军溃败，金军缴获御帐、车辇等辎重。
 parent: jin-liao-zhanzheng
+causes:
+  - da-jin-jianguo
 aliases:
   - 护步答冈之战
 sources:

@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - zhu-guo
+categories:
+  - vassal
+primary: vassal
 birthAccuracy: unknown
 death: -678
 deathAccuracy: exact

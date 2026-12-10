@@ -9,9 +9,7 @@ polity:
 categories:
   - qingshi
 birthAccuracy: unknown
-death: -745
-deathAccuracy: approx
-deathNote: 卒年不详。左传桓公二年传记昭侯封成师于曲沃，随后记师服再论本末；史记三家注十二诸侯年表将昭侯元年系于前745年。此前745年仅作活动下限，非寿数。
+deathAccuracy: unknown
 title: 晋大夫，论嫡庶与曲沃分封
 tags:
   - 晋
@@ -42,12 +40,15 @@ experiences:
         kind: classic
   - id: quwo-fengchengshi
     label: 论成师受封曲沃
-    yearAccuracy: unknown
+    yearAccuracy: approx
     note: 昭侯封成师于曲沃后，师服再论本大末小的封建秩序，指出晋国以诸侯身份另建一国的隐患。
     sources:
       - work: 春秋左傳正義
         part: 卷04·桓公二年傳
         kind: classic
+    year: -745
+    yearNote: 据所引史籍的纪事先后系年。
+    personalActivity: true
 ---
 
 师服是晋国大夫，生年、卒年和家世都没有可靠记载。《史记·晋世家》第一次写到他，是晋穆侯为两个儿子命名之时。穆侯伐条后生太子仇，伐千亩后生少子成师。师服从名字所含的意义入手，认为太子的仇字与少子的成师之名相反，嫡庶次序由此显出不安的征兆。他的担忧不是两次战事的胜负，而是继承秩序能否稳定。

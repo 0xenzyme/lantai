@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - ming
+categories:
+  - rebel
+primary: rebel
 birthAccuracy: unknown
 death: 1629
 deathAccuracy: exact

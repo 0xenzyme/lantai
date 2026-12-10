@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - wei-guo
+categories:
+  - qingshi
+primary: qingshi
 birthAccuracy: unknown
-death: -480
-deathAccuracy: approx
-deathNote: 卒年不详。《春秋左传正义》卷58记卫庄公复大叔疾并使处巢，约在前480至前478年；取前480年作复归活动约位，非寿数。
+deathAccuracy: unknown
 title: 卫大叔氏，夺妻而出
 sources:
   - work: 春秋左傳正義
@@ -35,6 +36,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷58
         kind: classic
+    personalActivity: true
 ---
 
 太叔疾是卫大叔氏的悼子。《左传》哀公十一年追叙其父大叔懿子留晋公子憖饮酒，娶其女而生悼子，注明确指悼子即大叔疾。传文没有给疾出生的年份，父系叙述也不宜代作他的年表。杜预注释大叔懿子是大叔仪之孙，进一步把疾放在卫大叔氏的宗族世系中。悼子即位后，传文还记其甥夏戊任大夫。

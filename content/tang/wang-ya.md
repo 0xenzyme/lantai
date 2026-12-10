@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - tang
+categories:
+  - chancellor
+primary: chancellor
 birthAccuracy: unknown
 death: 835
 deathAccuracy: exact

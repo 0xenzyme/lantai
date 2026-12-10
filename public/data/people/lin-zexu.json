@@ -110,6 +110,13 @@
   "events": [
     {
       "id": "yapian-zhanzheng",
+      "activityDate": {
+        "year": 1840,
+        "yearAccuracy": "exact",
+        "yearNote": "道光二十年英人陷定海，二十二年白门条约。",
+        "endYear": 1842,
+        "endYearAccuracy": "exact"
+      },
       "roles": [
         "person",
         "commander"
@@ -143,6 +150,32 @@
           "kind": "classic"
         }
       ]
+    }
+  ],
+  "experiences": [
+    {
+      "id": "yapian-zhanzheng",
+      "label": "鸦片战争",
+      "yearAccuracy": "unknown",
+      "event": "yapian-zhanzheng",
+      "note": "英人陷定海，白门条约成",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "林则徐传",
+          "kind": "classic"
+        }
+      ],
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "白门条约",
+            "kind": "event",
+            "id": "baimen-heyue"
+          }
+        ]
+      }
     }
   ],
   "sources": [

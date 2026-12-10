@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - yuan
+categories:
+  - classics
+primary: classics
 birthAccuracy: unknown
 death: 1322
 deathAccuracy: approx

@@ -10,22 +10,32 @@ year: 947
 yearAccuracy: exact
 yearNote: 通鉴系天福十二年二月知远即皇帝位于太原，六月入汴，改元乾祐；公历并在947。
 place: 太原
+placeIds:
+  - taiyuan
+  - kaifeng
 polity:
   - hou-han
+  - liao
 people:
   - liu-zhiyuan
   - liu-chengyou
+  - yelv-deguang
 result: 刘知远即位于太原，寻入汴，国号汉；五代第四朝立。
 causes:
   - qidan-mie-houjin
 aliases:
   - 后汉建立
+  - 刘知远称帝
+  - 后汉建国
 sources:
   - work: 资治通鉴
     part: 后汉纪·天福十二年
     kind: classic
   - work: 旧五代史
     part: 汉高祖本纪
+    kind: classic
+  - work: 辽史
+    part: 卷4
     kind: classic
 ---
 

@@ -79,6 +79,12 @@
         "text": "谢玄",
         "personId": "xie-xuan"
       }
+    ],
+    "member:wang-ningzhi": [
+      {
+        "text": "谢道韫",
+        "personId": "xie-daoyun"
+      }
     ]
   },
   "id": "chenjun-xieshi",
@@ -88,6 +94,9 @@
   "listType": "curated",
   "listBasis": "从陈郡阳夏谢氏选取东晋至南齐五人，以谢安与子侄的问答、淝水战事及谢灵运、谢朓的诗文串联各代。",
   "summary": "谢安问子侄为什么盼自家子弟成材，谢玄拿庭前的芝兰玉树作答。可在谢道韫眼里，谢玄的学问也有停步的时候，她当面问他究竟是为什么。",
+  "tags": [
+    "世家大族"
+  ],
   "featuredOrder": 59,
   "members": [
     {
@@ -116,7 +125,18 @@
       "role": "长于五言诗，离开荆州时作诗寄给随王府中旧人"
     }
   ],
+  "relatedPeople": [
+    {
+      "id": "wang-ningzhi",
+      "role": "姻亲，谢道韫之夫、王羲之之子"
+    }
+  ],
   "relations": [
+    {
+      "source": "wang-ningzhi",
+      "target": "xie-daoyun",
+      "type": "kin"
+    },
     {
       "source": "xie-an",
       "target": "xie-xuan",
@@ -125,6 +145,16 @@
     {
       "source": "xie-an",
       "target": "xie-daoyun",
+      "type": "kin"
+    },
+    {
+      "source": "xie-xuan",
+      "target": "xie-lingyun",
+      "type": "kin"
+    },
+    {
+      "source": "xie-daoyun",
+      "target": "xie-xuan",
       "type": "kin"
     }
   ],
@@ -345,6 +375,14 @@
           "personId": "xie-an"
         },
         {
+          "text": "王凝之",
+          "personId": "wang-ningzhi"
+        },
+        {
+          "text": "谢玄",
+          "personId": "xie-xuan"
+        },
+        {
           "text": "王献之",
           "personId": "wang-xianzhi"
         }
@@ -383,6 +421,12 @@
       ],
       "gender": "male",
       "lane": "",
+      "bioLinks": [
+        {
+          "text": "谢玄",
+          "personId": "xie-xuan"
+        }
+      ],
       "proseLinks": {
         "bio": [
           {
@@ -440,6 +484,27 @@
       ]
     }
   ],
+  "relatedPeopleRecords": [
+    {
+      "id": "wang-ningzhi",
+      "name": "王凝之",
+      "display": "王凝之",
+      "birthAccuracy": "unknown",
+      "death": 399,
+      "deathAccuracy": "exact",
+      "deathNote": "《资治通鉴》卷一百一十一隆安三年载，孙恩攻会稽，王凝之遇害。",
+      "title": "会稽内史，王羲之子、谢道韫之夫",
+      "categories": [
+        "official"
+      ],
+      "primary": "official",
+      "polity": [
+        "jin"
+      ],
+      "gender": "male",
+      "lane": ""
+    }
+  ],
   "resolvedRelations": [
     {
       "source": "xie-an",
@@ -464,6 +529,40 @@
       "topicIds": [
         "liangjin"
       ]
+    },
+    {
+      "source": "xie-daoyun",
+      "target": "xie-xuan",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "谢道韫与谢玄均为谢奕子女。道韫曾当面问谢玄为什么学业没有长进。（晋书卷七十九·谢玄传、卷九十六·王凝之妻谢氏传）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "wang-ningzhi",
+      "target": "xie-daoyun",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "王凝之与谢道韫是夫妻。孙恩攻会稽时，凝之遇害，道韫持刀出门自卫。（晋书卷九十六·列女传）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "xie-lingyun",
+      "target": "xie-xuan",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "谢玄是谢灵运的祖父。（宋书卷六十七·谢灵运传）"
+      ],
+      "topicIds": []
     }
   ],
   "eventRecords": [

@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - yuan
+categories:
+  - royal-kin
+primary: royal-kin
 birth: 1286
 birthAccuracy: approx
 birthNote: 生年为约数（上推），非精确生年。依据「二十八年，大明兵逼京師，順帝北奔，詔以帖木兒不花監國」（raw/元/元史/卷117.md:76）

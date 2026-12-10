@@ -6,10 +6,13 @@ profile: full
 gender: male
 polity:
   - qin
+categories:
+  - vassal
+primary: vassal
 birthAccuracy: unknown
 death: -202
 deathAccuracy: approx
-deathNote: 生年原典不载。卒年见汉五年冬：史记韩信卢绾列传「乃使盧綰別將，與劉賈擊臨江王共尉，破之」；高祖本纪「令盧綰、劉賈圍之，不下。數月而降，殺之雒陽」；荆燕世家「共尉已死，以臨江為南郡」；汉书高帝纪「遣盧綰、劉賈擊虜尉」。击虏与送至雒阳后被杀可相衔接。汉五年当前 202，此年为破灭之年，是活动下限，非寿数。
+deathNote: 《史记·高祖本纪》记临江王共尉在围城数月后投降，被杀于雒阳。列传将攻临江系于汉五年，故作约年。
 title: 临江王，共敖之子
 sources:
   - work: 史记

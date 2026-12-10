@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - shiliuguo
+categories:
+  - monarch
+primary: monarch
 birthAccuracy: unknown
-death: 403
-deathAccuracy: approx
-deathNote: 元兴二年桓玄用为护羌校尉（raw/晋/晉書/卷086.md:165）；此系任官之年，非卒年，亦非寿数。
+deathAccuracy: unknown
 title: 前凉末主，出降于苻坚
 sources:
   - work: 晋书
@@ -24,6 +25,17 @@ sources:
   - work: 十六國春秋
     part: 卷07·前凉录
     kind: classic
+experiences:
+  - id: year-403-record
+    label: 受桓玄任为护羌校尉
+    year: 403
+    yearAccuracy: exact
+    personalActivity: true
+    note: 晋元兴二年，桓玄任张天锡为护羌校尉。
+    sources:
+      - work: 晉書
+        part: 卷086
+        kind: classic
 ---
 
 张天锡字纯嘏，是张骏少子，小名独活；起初字公纯嘏，入朝时有人笑其字有三字，他因此自行改字。张玄靓死后，国人立天锡为大将军、校尉、凉州牧、西平公。天锡是前凉末主，不能与后来后凉君主混为一人；他即位时自号大将军、校尉、凉州牧、西平公，张邕死后改建兴四十九年、奉升平之号。他遣司马纶骞奉章请命，并送御史俞归还京；太和初，晋廷诏授其大将军、大都督、督陇右关中诸军事、护羌校尉、凉州刺史、西平公。本传称天锡在位十三年，前凉自张轨至天锡凡九世、七十六年。

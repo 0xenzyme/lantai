@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - shiliuguo
+categories:
+  - monarch
+primary: monarch
 birth: 373
 birthAccuracy: approx
 birthNote: 载记称「時年二十九，在位三年」（raw/晋/晉書/卷124.md:64），以卒年虚岁上推生年。

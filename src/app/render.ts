@@ -19,6 +19,7 @@ import {
   peopleInTimeWindow,
   type LaneLayout,
   type LayoutItem,
+  type PersonItem,
 } from './layout';
 import { EVENT_COLORS, paletteFor, ribbonBand, type Palette } from './skins';
 import {
@@ -64,6 +65,10 @@ export function peopleSpan(topic: Topic): [number, number] {
   }
   let [lo, hi] = topic.meta.range;
   for (const person of topic.people) {
+    for (const point of person.activityPoints ?? []) {
+      lo = Math.min(lo, point.year);
+      hi = Math.max(hi, point.year);
+    }
     if (!hasTimelineDate(person.birth, person.death)) continue;
     lo = Math.min(lo, personFrom(person.birth, person.death));
     hi = Math.max(hi, personTo(person.birth, person.death));
@@ -175,6 +180,7 @@ export const RELATION_THEMES: Record<string, RelationTheme> = {
   'ruler-subject': { stroke: '#24527a', labelBg: '#eaf2f8', text: '#1b3e64' },
   mentor: { stroke: '#0d766e', labelBg: '#e6f7f5', text: '#08504a' },
   kin: { stroke: '#2e7d32', labelBg: '#edf7ed', text: '#1b5e20' },
+  contact: { stroke: '#517c77', labelBg: '#edf5f3', text: '#32534f' },
   peer: { stroke: '#5e4b8b', labelBg: '#f3effa', text: '#43347c' },
   rival: { stroke: '#b91c1c', labelBg: '#fef2f2', text: '#991b1b' },
 };
@@ -375,6 +381,7 @@ function drawLanes(c: CanvasRenderingContext2D, width: number, height: number): 
 
   const selectedPersonId = state.line === 'people' && state.selected?.kind === 'person' ? state.selected.id : null;
   const relatedMap = selectedPersonId ? getRelatedPeopleMap(selectedPersonId) : new Map<string, RelatedPersonInfo>();
+  let selectedRow: { item: PersonItem; lane: LaneLayout; placement: Placement } | undefined;
 
   for (const lane of layouts) {
     const topLevelGroup = state.line === 'people' && ['people', 'war', 'history'].includes(lane.id);
@@ -391,13 +398,19 @@ function drawLanes(c: CanvasRenderingContext2D, width: number, height: number): 
     const placements = labelPlacements(c, lane);
     for (const item of lane.items) {
       const yTop = itemTop(lane, item);
-      const placement = placements.get(item.id) ?? 'none';
+      const placement = placements.get(entryRect(item).key) ?? 'none';
       if (item.kind === 'event') drawEventBar(c, item, lane, yTop, placement);
+      else if (item.id === selectedPersonId && !item.activity) selectedRow = { item, lane, placement };
       else drawPersonBar(c, item, lane, yTop, placement, relatedMap);
     }
   }
 
   if (selectedPersonId) drawRelations(c, selectedPersonId, relatedMap);
+  // 关系线和「同僚」等注记可能穿过本人的姓名，选中行放在它们前面。
+  if (selectedRow) {
+    const { item, lane, placement } = selectedRow;
+    drawPersonBar(c, item, lane, itemTop(lane, item), placement, relatedMap);
+  }
 
   c.restore();
 }
@@ -444,6 +457,16 @@ export function entryRect(item: LayoutItem): {
   canInside: boolean;
 } {
   if (item.kind === 'person') {
+    if (item.activity) {
+      const x = xOf(item.from);
+      return {
+        key: item.id + ':' + item.activity.id,
+        x0: x - 5,
+        x1: x + 5,
+        label: item.person.display || item.person.name,
+        canInside: false,
+      };
+    }
     const x0 = xOf(item.from);
     const x1 = Math.max(x0 + 3, xOf(item.to));
     return { key: item.id, x0, x1, label: item.person.display || item.person.name, canInside: true };
@@ -539,7 +562,8 @@ function drawEventBar(
     (selectedPersonId && event.people?.includes(selectedPersonId)) ||
     (comparedIds && event.people?.some((id) => comparedIds.has(id))),
   );
-  const dim = !chipMatchEvent(event) || (state.chip === 'all' && Boolean(selectedPersonId) && !isLinkedToPerson);
+  const dim =
+    !selected && (!chipMatchEvent(event) || (state.chip === 'all' && Boolean(selectedPersonId) && !isLinkedToPerson));
   c.globalAlpha = dim ? 0.18 : 1;
 
   if (event.kind === 'span') {
@@ -640,56 +664,58 @@ function drawEventBar(
   c.globalAlpha = 1;
 }
 
+function personEmphasis(person: Person, relatedMap: Map<string, RelatedPersonInfo>) {
+  const selected = state.selected?.kind === 'person' && state.selected.id === person.id;
+  const isCompared = state.line === 'people' && Boolean(state.comparedPersonIds?.has(person.id));
+  const relatedInfo = relatedMap.get(person.id);
+  const outsideSelection =
+    state.chip === 'all' && state.line === 'people' && state.selected?.kind === 'person' && !relatedInfo;
+  const dim = !selected && !isCompared && (personDim(person) || outsideSelection);
+  // 用时间条的强弱区分主题；姓名仍可读，方便在图上继续选择。
+  return { selected, isCompared, relatedInfo, dim, contextLabel: dim && !state.focusMode };
+}
+
 function drawPersonBar(
   c: CanvasRenderingContext2D,
   item: Extract<LayoutItem, { kind: 'person' }>,
   lane: LaneLayout,
   yTop: number,
   placement: Placement,
-  relatedMap?: Map<string, RelatedPersonInfo>,
+  relatedMap: Map<string, RelatedPersonInfo>,
 ): void {
   const person = item.person;
+  if (item.activity) {
+    const rect = entryRect(item),
+      x = xOf(item.from),
+      y = yTop + BAR_H / 2;
+    c.save();
+    const { dim, contextLabel, selected } = personEmphasis(person, relatedMap);
+    c.globalAlpha = dim ? 0.25 : 1;
+    c.strokeStyle = selected ? skinPalette().accent : (item.color ?? laneColor(lane));
+    c.lineWidth = selected ? 2.5 : 2;
+    c.fillStyle = skinPalette().paper;
+    c.beginPath();
+    c.arc(x, y, 4.5, 0, Math.PI * 2);
+    c.fill();
+    c.stroke();
+    if (contextLabel) c.globalAlpha = 1;
+    drawLabel(c, rect.label, placement, rect.x0, rect.x1, yTop, dim && !contextLabel, skinPalette().ink);
+    c.restore();
+    return;
+  }
   if (lane.presentation === 'large') {
     drawPersonLifeRow(c, item, lane, yTop, relatedMap);
     return;
   }
   const C = skinPalette();
-  const hasBirth = person.birth != null;
-  const hasDeath = person.death != null;
   const x0 = xOf(personFrom(person.birth, person.death));
   const x1 = xOf(personTo(person.birth, person.death));
   const width = Math.max(3, x1 - x0);
-  const selected = state.selected?.kind === 'person' && state.selected.id === person.id;
-  const isCompared = state.line === 'people' && Boolean(state.comparedPersonIds?.has(person.id));
-  const relatedInfo =
-    state.line === 'people' && state.selected?.kind === 'person'
-      ? (relatedMap ?? getRelatedPeopleMap(state.selected.id)).get(person.id)
-      : undefined;
-  const related = Boolean(relatedInfo);
-
-  const filterDim = personDim(person);
-  const selectionActive = state.line === 'people' && state.selected?.kind === 'person';
-  const dim = filterDim || (state.chip === 'all' && selectionActive && !selected && !related && !isCompared);
+  const { selected, isCompared, relatedInfo, dim, contextLabel } = personEmphasis(person, relatedMap);
   const color = item.color ?? laneColor(lane);
 
   c.globalAlpha = dim ? 0.18 : 1;
-  if (!hasBirth || !hasDeath) {
-    const gradient = c.createLinearGradient(x0, 0, x0 + width, 0);
-    // 保留未知端的渐隐，但不把白色姓名压在接近纸色的背景上。
-    const fade = placement === 'inside' ? Math.min(0.45, 5 / width) : 0.45;
-    if (!hasBirth) {
-      gradient.addColorStop(0, 'rgba(0,0,0,0)');
-      gradient.addColorStop(fade, color);
-      gradient.addColorStop(1, color);
-    } else {
-      gradient.addColorStop(0, color);
-      gradient.addColorStop(1 - fade, color);
-      gradient.addColorStop(1, 'rgba(0,0,0,0)');
-    }
-    c.fillStyle = gradient;
-  } else {
-    c.fillStyle = color;
-  }
+  c.fillStyle = color;
   c.beginPath();
   roundRect(c, x0, yTop, width, BAR_H, 3);
   c.fill();
@@ -714,7 +740,18 @@ function drawPersonBar(
     c.setLineDash([]);
   }
 
-  drawLabel(c, person.display || person.name, placement, x0, x0 + width, yTop, dim, contrastLabel(color));
+  if (contextLabel) c.globalAlpha = 1;
+  drawLabel(
+    c,
+    person.display || person.name,
+    placement,
+    x0,
+    x0 + width,
+    yTop,
+    dim && !contextLabel,
+    contextLabel ? C.ink : contrastLabel(color),
+  );
+  if (contextLabel) c.globalAlpha = 0.18;
 
   if (selected) {
     c.save();
@@ -726,7 +763,7 @@ function drawPersonBar(
     roundRect(c, x0 - 2.5, yTop - 2.5, width + 5, BAR_H + 5, 5);
     c.stroke();
     c.restore();
-  } else if (related && relatedInfo) {
+  } else if (relatedInfo) {
     c.save();
     c.strokeStyle = relatedInfo.theme.stroke;
     c.lineWidth = 2;
@@ -756,7 +793,7 @@ function drawPersonLifeRow(
   item: Extract<LayoutItem, { kind: 'person' }>,
   lane: LaneLayout,
   yTop: number,
-  relatedMap?: Map<string, RelatedPersonInfo>,
+  relatedMap: Map<string, RelatedPersonInfo>,
 ): void {
   const person = item.person;
   const C = skinPalette();
@@ -764,17 +801,7 @@ function drawPersonLifeRow(
   const x0 = Math.max(plotPadding(), xOf(personFrom(person.birth, person.death)));
   const x1 = Math.min(W - PAD_X, Math.max(x0 + 3, xOf(personTo(person.birth, person.death))));
   const midY = yTop + BAR_H / 2;
-  const selected = state.selected?.kind === 'person' && state.selected.id === person.id;
-  const isCompared = state.line === 'people' && Boolean(state.comparedPersonIds?.has(person.id));
-  const relatedInfo =
-    state.line === 'people' && state.selected?.kind === 'person'
-      ? (relatedMap ?? getRelatedPeopleMap(state.selected.id)).get(person.id)
-      : undefined;
-  const related = Boolean(relatedInfo);
-
-  const filterDim = personDim(person);
-  const selectionActive = state.line === 'people' && state.selected?.kind === 'person';
-  const dim = filterDim || (state.chip === 'all' && selectionActive && !selected && !related && !isCompared);
+  const { selected, isCompared, relatedInfo, dim, contextLabel } = personEmphasis(person, relatedMap);
 
   const compact = W < 640;
   const gutter = plotPadding();
@@ -792,7 +819,7 @@ function drawPersonLifeRow(
     c.strokeStyle = '#cf9b53';
     c.lineWidth = 2;
     c.stroke();
-  } else if (related && relatedInfo) {
+  } else if (relatedInfo) {
     c.fillStyle = 'rgba(207, 155, 83, 0.06)';
     c.beginPath();
     roundRect(c, 8, rowTop + 3, W - 16, lane.pitch - 6, 8);
@@ -840,14 +867,15 @@ function drawPersonLifeRow(
   c.arc(avatarX, midY, avatarRadius, 0, Math.PI * 2);
   c.fillStyle = C.paper;
   c.fill();
-  c.strokeStyle = selected ? '#cf9b53' : related && relatedInfo ? relatedInfo.theme.stroke : color;
-  c.lineWidth = selected || related ? 2.5 : 1.5;
+  c.strokeStyle = selected ? '#cf9b53' : (relatedInfo?.theme.stroke ?? color);
+  c.lineWidth = selected || relatedInfo ? 2.5 : 1.5;
   c.stroke();
   c.fillStyle = color;
   c.font = `600 ${compact ? 16 : 20}px ${FONT_SERIF}`;
   c.textAlign = 'center';
   c.fillText((person.display || person.name).slice(0, 1), avatarX, midY + (compact ? 5 : 7));
 
+  if (contextLabel) c.globalAlpha = 1;
   c.textAlign = 'left';
   c.fillStyle = C.ink;
   c.font = `600 ${compact ? 14 : 20}px ${FONT_SERIF}`;
@@ -858,6 +886,7 @@ function drawPersonLifeRow(
   const death = lifeEdgeLabel(person.death, person.deathAccuracy, '卒年不详');
   c.fillText(fitCanvasText(c, `${birth} — ${death}`, gutter - labelX - 8), labelX, midY + 17);
 
+  if (contextLabel) c.globalAlpha = 0.18;
   drawPersonEventMarkers(c, person, midY, gutter);
   c.globalAlpha = 1;
   c.textAlign = 'left';

@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - song-guo
+categories:
+  - thinker
+primary: thinker
 birthAccuracy: unknown
-death: -329
-deathAccuracy: approx
-deathNote: 生卒不详，取前329年为活动上限（非寿数）。《史记》未系聘相之年，但把楚威王遣使厚币迎庄周之事记在楚威王名下，此事必在威王卒年（本库前329）之前，故取为该事活动上限，不读作庄周卒年。史记只称蒙人，未写宋；词表无蒙，暂标宋国。
+deathAccuracy: unknown
 title: 蒙漆园吏，以寓言著书
 aliases:
   - 庄周

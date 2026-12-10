@@ -10,9 +10,7 @@ categories:
   - minister
   - craft
 primary: minister
-birth: 1297
-birthAccuracy: approx
-birthNote: 本传不载生年，据登第与任官之年推得，约一二九七年。
+birthAccuracy: unknown
 death: 1353
 deathAccuracy: approx
 deathNote: 本传系其卒于至正十三年。

@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - nan
+categories:
+  - royal-kin
+primary: royal-kin
 birthAccuracy: unknown
 death: 505
 deathAccuracy: exact

@@ -269,3 +269,5 @@
 | [liu-zhou](nanbei/liu-zhou.md) | 刘昼 | 刘昼 | full |
 | [yin-keng](nanbei/yin-keng.md) | 阴铿 | 阴铿 | full |
 | [li-shun-beiwei](nanbei/li-shun-beiwei.md) | 李顺 | 李顺（北魏） | full |
+| [li-bao-dunhuang](nanbei/li-bao-dunhuang.md) | 李宝 | 李宝 | brief |
+| [cui-hong-xuanbo](nanbei/cui-hong-xuanbo.md) | 崔宏 | 崔宏 | brief |

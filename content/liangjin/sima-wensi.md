@@ -6,9 +6,10 @@ profile: full
 gender: male
 polity:
   - jin
-birth: 414
-birthAccuracy: approx
-birthNote: 义熙十年（414）已见其在建康，仅作活动下限，非生年。
+categories:
+  - royal-kin
+primary: royal-kin
+birthAccuracy: unknown
 deathAccuracy: unknown
 deathNote: 《晋书》卷037称文思败死、谯国除；《资治通鉴》卷118记其降魏，卷119记受封郁林公，卷124仍记督军南趋襄阳，卒年及最后结局不详。
 title: 东晋谯郡王，入魏后封郁林公
@@ -41,6 +42,7 @@ experiences:
       - work: 資治通鑑
         part: 卷116·晉紀三十八·義熙十年
         kind: classic
+    personalActivity: true
   - id: wensi-jiangjin-415
     label: 江津统四万众拒刘裕
     year: 415

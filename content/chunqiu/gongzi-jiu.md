@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - qi
+categories:
+  - royal-kin
+primary: royal-kin
 birthAccuracy: unknown
 death: -685
 deathAccuracy: exact

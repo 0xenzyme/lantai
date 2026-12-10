@@ -95,10 +95,10 @@ experiences:
       - work: 资治通鉴
         part: 卷73·魏纪五
         kind: classic
-  - id: simayi-ping-liaodong
+  - id: wei-mie-yan
     label: 遣司马懿讨辽东
     yearAccuracy: unknown
-    event: simayi-ping-liaodong
+    event: wei-mie-yan
     note: 曹叡决定发兵四万。攻势因大雨延误时，有人建议撤兵，他仍信任司马懿能够取胜。
     sources:
       - work: 三国志

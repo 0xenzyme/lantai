@@ -6,15 +6,27 @@ profile: full
 gender: male
 polity:
   - song
+categories:
+  - neo-confucian
+primary: neo-confucian
 birthAccuracy: unknown
-death: 1101
-deathAccuracy: approx
-deathNote: 此年为可见活动年（任官年），非卒年、非寿数。建中靖国初官京师，召对忤旨去（raw/宋/宋史/卷428.md:23）。本传无卒年。建中靖国仅一年。
+deathAccuracy: unknown
 title: 程门四先生之一
 sources:
   - work: 宋史
     part: 道学传二
     kind: classic
+experiences:
+  - id: year-1101-record
+    label: 建中靖国初在京召对
+    year: 1101
+    yearAccuracy: exact
+    personalActivity: true
+    note: 建中靖国初，谢良佐在京任官，召对忤旨后去职。
+    sources:
+      - work: 宋史
+        part: 卷428
+        kind: classic
 ---
 
 谢良佐字显道，寿春上蔡人。他与游酢、吕大临、杨时同在程颐门下，号称“四先生”。登进士第后，建中靖国初在京师为官；召对时忤旨离去，后来监西京竹木场，又因言语获罪，系入诏狱，最终废为民。

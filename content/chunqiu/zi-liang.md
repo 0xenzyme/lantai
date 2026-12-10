@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - zheng
+categories:
+  - royal-kin
+primary: royal-kin
 birthAccuracy: unknown
-death: -584
-deathAccuracy: approx
-deathNote: 卒年不详。《春秋左传正义》鲁成公七年（前584）仍记郑子良陪郑成公赴晋拜师，故以前584为最晚本人活动年，并非卒年。
+deathAccuracy: unknown
 title: 郑穆公子去疾，让位襄公后出质楚国
 sources:
   - work: 春秋左傳正義
@@ -66,6 +67,7 @@ experiences:
       - work: 春秋左傳正義
         part: 成公七年
         kind: classic
+    personalActivity: true
 ---
 
 郑子良名去疾，是郑穆公庶子，与郑襄公同出穆公。鲁宣公四年，郑灵公被弑，郑人欲立子良。子良辞让，称若论继位次序，公子坚年长，郑遂立坚为襄公。襄公起初想逐出穆氏兄弟，只留下子良；子良坚持若穆氏应留便全部留下，不应独留自己。襄公因此保留诸兄弟，皆任大夫。这次推让既保全了宗族，也没有使子良以穆公旧序要求继位。

@@ -57,11 +57,11 @@ experiences:
       - work: 三国志
         part: 魏书·二公孙陶四张传
         kind: classic
-  - id: simayi-ping-liaodong
+  - id: wei-mie-yan
     label: 景初二年襄平覆灭
     yearAccuracy: unknown
-    yearNote: 本传卷8“二年春”系景初二年；本经历引用的公共事件 simayi-ping-liaodong 已按事件年238定年，此处不重复填写 year。
-    event: simayi-ping-liaodong
+    yearNote: 本传卷8“二年春”系景初二年；本经历引用的公共事件 wei-mie-yan 已按事件年238定年，此处不重复填写 year。
+    event: wei-mie-yan
     note: 司马懿围襄平，粮尽人相食，渊父子突围被杀，辽东四郡入魏。
     sources:
       - work: 三国志

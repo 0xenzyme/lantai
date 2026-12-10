@@ -13,6 +13,9 @@ place: 咸阳
 placeNow: 今陕西咸阳
 polity:
   - qin
+people:
+  - ying-zheng
+  - ying-fusu
 result: 坑诸生四百六十余人于咸阳，诽谤者之禁益严
 aliases:
   - 坑术士

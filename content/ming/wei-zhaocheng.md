@@ -10,9 +10,7 @@ categories:
   - chancellor
   - official
 primary: chancellor
-birth: 1639
-birthAccuracy: approx
-birthNote: 《明史》不载其生年。以入阁之年崇祯十二年五月甲子（1639）作 approx，系活动下限锚点，非寿数。
+birthAccuracy: unknown
 deathAccuracy: unknown
 deathNote: 崇祯十五年三月丁丑（1642）致仕，本纪明书「魏照乘致仕」，宰辅年表作「炤乘三月罢」，皆非卒年；此后史无事迹之载，卒年无考。
 title: 崇祯朝阁臣
@@ -50,6 +48,7 @@ experiences:
       - work: 明史
         part: 卷253·程国祥传（附张四知）
         kind: classic
+    personalActivity: true
   - id: nizhi-huangdaozhou
     label: 拟旨责滥荐，致黄道周下狱
     year: 1640

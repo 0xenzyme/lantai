@@ -12,9 +12,7 @@ categories:
 primary: classics
 birthAccuracy: unknown
 birthNote: 生年不详
-death: 6
-deathAccuracy: approx
-deathNote: 卒年不详。《汉书·儒林传》称其「平中能传之」，平中为其字；《后汉书·儒林传》作王横。若《沟洫志》王莽时大司空掾王横即其人，则活动至新莽，取居摄元年（6）为约，非寿数。
+deathAccuracy: unknown
 title: 费直弟子，传费氏古文《易》与古文《尚书》
 tags:
   - 西汉

@@ -11,9 +11,7 @@ categories:
   - official
 primary: neo-confucian
 birthAccuracy: unknown
-death: 1196
-deathAccuracy: approx
-deathNote: 此年为可见活动年（任官年），非卒年、非寿数。庆元二年进士第（raw/宋/宋史/卷436.md:108）。本传至九江得疾卒、年四十八，无卒年。
+deathAccuracy: unknown
 title: 振饥江东的提举常平
 tags:
   - 宋
@@ -53,6 +51,7 @@ experiences:
       - work: 宋史
         part: 儒林传六
         kind: classic
+    personalActivity: true
   - id: li-daochuan-wuxi
     label: 闻吴曦反，遗书杨辅论其必败，以义折曦党之胁，弃官归
     year: 1207

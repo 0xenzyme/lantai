@@ -10,9 +10,7 @@ categories:
   - chancellor
   - official
 primary: chancellor
-birth: 1610
-birthAccuracy: approx
-birthNote: 本传不载生年；1610年为万历三十八年登第年，只作活动下限，非出生年，亦非寿数。
+birthAccuracy: unknown
 death: 1640
 deathAccuracy: exact
 deathNote: 本传作「十三年六月卒于官」；《庄烈帝纪》系于六月庚午，《宰辅年表》十三年亦书「国用六月卒」，即崇祯十三年（1640）。
@@ -70,6 +68,19 @@ experiences:
     note: 六月卒于官，赠太保，谥文恪。
     sources:
       - *a1
+      - work: 明史
+        part: 卷110·表十一·宰辅年表二
+        kind: classic
+  - id: year-1610-record
+    label: 万历三十八年中进士
+    year: 1610
+    yearAccuracy: exact
+    personalActivity: true
+    note: 蔡国用在万历三十八年考中进士。
+    sources:
+      - work: 明史
+        part: 卷253·列传第一百四十一·程国祥传（附蔡国用）
+        kind: classic
       - work: 明史
         part: 卷110·表十一·宰辅年表二
         kind: classic

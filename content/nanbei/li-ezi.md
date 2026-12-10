@@ -6,6 +6,9 @@ profile: full
 gender: female
 polity:
   - beizhou
+categories:
+  - consort
+primary: consort
 birth: 536
 birthAccuracy: approx
 birthNote: 生年无史料直书，由卒年与享年虚岁上推。据「八年殂，年五十三，以尼禮葬于京城南」raw/北朝/周書/卷09.md:39

@@ -13,9 +13,7 @@ categories:
 primary: literature
 birthAccuracy: unknown
 birthNote: 两《唐书》仅记幼举神童，未记出生年份或享年。
-death: 692
-deathAccuracy: approx
-deathNote: 《旧唐书》记如意元年（692）七月献赋，继叙赴盈川任「无何卒官」。以最后一次明确纪年作约数，卒在献赋之后，不能断为同年。
+deathAccuracy: unknown
 activePlaces:
   - luoyang
 title: 崇文馆学士、盈川县令
@@ -123,6 +121,7 @@ experiences:
         part: 卷201·文艺上·王勃附杨炯
         kind: classic
   - id: yingchuan-ling
+    personalActivity: true
     label: 在洛阳献《盂兰盆赋》
     year: 692
     yearAccuracy: exact

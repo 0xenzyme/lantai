@@ -29,6 +29,7 @@ export function wirePersonRoster(root: HTMLElement, signal: AbortSignal): void {
   const count = bar.querySelector<HTMLElement>('[role="status"]')!;
   const empty = section.querySelector<HTMLElement>('.lt-name-roster-empty')!;
   const grid = section.querySelector<HTMLElement>('[data-reading-links]')!;
+  const groups = grid.querySelectorAll<HTMLElement>('[data-roster-group]');
   const heading = section.querySelector<HTMLElement>('h2')!;
   const compare =
     section.dataset.personRoster === 'place'
@@ -79,6 +80,9 @@ export function wirePersonRoster(root: HTMLElement, signal: AbortSignal): void {
       card.match.hidden = !match?.label;
       card.match.textContent = match?.label ?? '';
       if (match) matches.push(card.id);
+    }
+    for (const group of groups) {
+      group.hidden = !group.querySelector('[data-roster-name]:not([hidden])');
     }
     clear.hidden = !input.value;
     empty.hidden = matches.length > 0;

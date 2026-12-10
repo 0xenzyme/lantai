@@ -184,7 +184,7 @@ function commandNew(topicId: string | undefined, id: string | undefined): void {
   writeFileSync(markdown, formatPersonMarkdown(person));
   rewriteTopicIndex(topic);
   console.log(`已写 content/${topic.id}/${id}.md`);
-  console.log('这是简表骨架。改 name、display、gender、polity 和出处，并补上至少一个年份。模板里的占位不能编译上轴。');
+  console.log('请填写人物姓名、身份、叙事归属和可核出处。生卒无据时保留 unknown；有年可考的本人活动写入经历。');
 }
 
 export function runPeopleCommand(argv: string[]): void {

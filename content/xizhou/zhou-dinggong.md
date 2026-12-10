@@ -57,6 +57,7 @@ experiences:
         part: 周紀·厲王二十六年
         kind: classic
   - id: xuanwang-fuzheng
+    personalActivity: true
     label: 宣王初年辅政
     year: -827
     yearAccuracy: approx

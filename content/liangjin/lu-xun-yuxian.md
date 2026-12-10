@@ -31,6 +31,23 @@ sources:
   - work: 宋书
     part: 卷1·武帝上
     kind: classic
+experiences:
+  - id: sunen-luxun-qiyi
+    label: 孙恩卢循起义
+    yearAccuracy: unknown
+    event: sunen-luxun-qiyi
+    note: 历时十二年之乱终被镇压，三吴残破；刘裕以北府兵屡破孙恩卢循，威权骤升，为日后代晋奠基
+    sources:
+      - work: 晋书
+        part: 卢循传
+        kind: classic
+      - work: 晋书
+        part: 安帝纪
+        kind: classic
+      - work: 宋书
+        part: 卷1·武帝上
+        kind: classic
+    personalActivity: true
 ---
 
 卢循字於先，小名元龙，是卢谌曾孙。史书称他双眸明亮、瞳子四转，善草书、隶书和弈棋；他娶孙恩之妹。孙恩起事时，卢循与他通谋，但孙恩性情酷忍，卢循屡次劝止，因而不少人士得以保全。孙恩死后，余众推卢循为主。桓玄欲暂安东土，授他永嘉太守；《宋书》记他虽受命，仍寇暴不已。

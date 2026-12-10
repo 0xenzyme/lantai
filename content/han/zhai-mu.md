@@ -12,9 +12,7 @@ categories:
 primary: classics
 birthAccuracy: unknown
 birthNote: 生年不详
-death: -50
-deathAccuracy: approx
-deathNote: 卒年不详。《汉书·儒林传》称孟喜授白光、翟牧，「皆为博士」；其活动约在宣帝之世，取甘露四年（前 50）为约，非寿数。
+deathAccuracy: unknown
 title: 孟喜弟子，孟氏《易》博士，沛人
 tags:
   - 西汉

@@ -15,6 +15,7 @@ import {
   validatePlaceIndex,
   validateReignTitleIndex,
   validateRelationGraphIndex,
+  validateTimelineActivityIndex,
   validateTimelineEventIndex,
   validateTimelinePeopleIndex,
   validateTopic,
@@ -47,6 +48,7 @@ import {
   type RelationGraphEdge,
   type RelationGraphIndex,
   type SearchRecord,
+  type TimelineActivityIndex,
   type TimelineEventIndex,
   type TimelineEventRecord,
   type TimelinePeopleIndex,
@@ -212,6 +214,16 @@ export async function loadTimelinePeopleIndex(url: string): Promise<TimelinePers
     rows.push(record);
   }
   return rows;
+}
+
+/** 跨专题作图所需活动明细；普通专题自身已包含这些点。 */
+export async function loadTimelineActivityIndex(url: string): Promise<TimelineActivityIndex['people']> {
+  const res = await fetch(url);
+  if (!res.ok) throw new Error(`人物活动索引加载失败：${res.status} ${res.statusText} — ${url}`);
+  const index = (await res.json()) as TimelineActivityIndex;
+  const problems = validateTimelineActivityIndex(index);
+  if (problems.length) throw new Error(`人物活动索引校验失败：${problems.join('；')}`);
+  return index.people;
 }
 
 /** 年表事件瘦索引：坏记录过滤后仍保留其余事件，完整事件线稍后按需加载。 */

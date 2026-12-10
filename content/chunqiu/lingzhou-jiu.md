@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - zhou
+categories:
+  - music
+primary: music
 birthAccuracy: unknown
-death: -521
-deathAccuracy: approx
-deathNote: 卒年不详；鲁昭公二十一年前521年景王钟成，伶州鸠当面答王、事后论其病，为本人活动下限，非寿数。
+deathAccuracy: unknown
 title: 周景王乐官，论钟律与政和
 sources:
   - work: 國語
@@ -39,6 +40,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷50
         kind: classic
+    personalActivity: true
 ---
 
 伶州鸠是周景王时的司乐官。《国语》没有交代他的家世和早年，现存记载把他放在周景王铸钟一事中：景王二十三年准备铸无射大钟，不听单穆公劝谏，转而询问伶州鸠。伶州鸠先说“臣之守官弗及也。”随后列举琴瑟、钟、石、匏竹、革木各自合宜的发声尺度，说明乐器声部有轻重清浊，不能逾越音律的范围。

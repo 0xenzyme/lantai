@@ -6,6 +6,9 @@ profile: full
 gender: female
 polity:
   - tang
+categories:
+  - consort
+primary: consort
 birthAccuracy: unknown
 death: 905
 deathAccuracy: approx

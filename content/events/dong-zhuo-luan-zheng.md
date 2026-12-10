@@ -23,6 +23,8 @@ people:
   - wang-yun
   - lv-bu
 result: 董卓废立并迁都长安，洛阳焚毁，汉末军阀政治公开化
+causes:
+  - huangjin-zhi-luan
 consequences:
   - caocao-feng-tianzi
 aliases:

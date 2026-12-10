@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - wei-guo
+categories:
+  - political-actor
+primary: political-actor
 birthAccuracy: unknown
 death: -719
 deathAccuracy: exact

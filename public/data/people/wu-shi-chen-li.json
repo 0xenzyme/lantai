@@ -1,0 +1,60 @@
+{
+  "id": "wu-shi-chen-li",
+  "name": "吴氏（陈栎祖母）",
+  "display": "吴氏（陈栎祖母）",
+  "birthAccuracy": "unknown",
+  "deathAccuracy": "unknown",
+  "title": "陈栎的祖母，在孙儿三岁时口授《孝经》《论语》",
+  "categories": [
+    "classics"
+  ],
+  "primary": "classics",
+  "polity": [
+    "song"
+  ],
+  "gender": "female",
+  "contractVersion": 1,
+  "profile": "brief",
+  "topics": [
+    {
+      "id": "yuan",
+      "title": "元",
+      "lane": "literati"
+    }
+  ],
+  "relations": [
+    {
+      "source": "wu-shi-chen-li",
+      "target": "chen-li",
+      "type": "mentor",
+      "directed": true,
+      "notes": [
+        "陈栎三岁时，祖母吴氏亲口教他《孝经》《论语》，他随即能背诵。（元史卷一百八十九·陈栎传）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
+    },
+    {
+      "source": "chen-li",
+      "target": "wu-shi-chen-li",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "吴氏是陈栎的祖母，本传未记她的名字。（元史卷一百八十九·陈栎传）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
+    }
+  ],
+  "events": [],
+  "collections": [],
+  "sources": [
+    {
+      "work": "元史",
+      "part": "卷一百八十九·陈栎传",
+      "kind": "classic"
+    }
+  ]
+}

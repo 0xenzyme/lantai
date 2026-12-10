@@ -472,3 +472,6 @@
 | [sima-rangju](chunqiu/sima-rangju.md) | 司马穰苴 | 司马穰苴 | full |
 | [zhao-wuxu](chunqiu/zhao-wuxu.md) | 赵无恤 | 赵襄子 | full |
 | [zeng-zi](chunqiu/zeng-zi.md) | 曾参 | 曾子 | full |
+| [rui-jiang](chunqiu/rui-jiang.md) | 芮姜 | 芮姜 | brief |
+| [ju-taizi-pu](chunqiu/ju-taizi-pu.md) | 莒太子仆 | 莒太子仆 | brief |
+| [shen-gong-wuchen](chunqiu/shen-gong-wuchen.md) | 申公巫臣 | 申公巫臣 | brief |

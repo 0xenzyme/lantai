@@ -10,9 +10,7 @@ categories:
   - chancellor
   - official
 primary: chancellor
-birth: 1601
-birthAccuracy: approx
-birthNote: 本传不载生年；万历二十九年进士（1601）仅为最迟可证的活动下限，不是出生年，也不按登第年龄推算寿数。
+birthAccuracy: unknown
 birthPlaceId: shaoxing
 death: 1641
 deathAccuracy: approx
@@ -30,6 +28,20 @@ sources:
   - work: 明史
     part: 卷23·庄烈帝一
     kind: classic
+experiences:
+  - id: year-1601-record
+    label: 中进士
+    year: 1601
+    yearAccuracy: exact
+    personalActivity: true
+    note: 《明史》记钱象坤为万历二十九年进士。
+    sources:
+      - work: 明史
+        part: 卷251·何如宠传（附钱象坤）
+        kind: classic
+      - work: 明史
+        part: 卷110·表十一·宰辅年表二
+        kind: classic
 ---
 
 钱象坤字弘载，会稽人。万历二十九年（1601）进士，改庶吉士，授检讨，后任谕德、庶子。泰昌元年（1620）任少詹事、直讲筵；讲毕见中官王安与执政议事，便退出。王安使人相邀，他仍坚决不入。天启年间，给事中因织造问题言及宦官，皇帝下诏施杖，阁臣营救未果。钱象坤在讲筵面奏叶向高，最终使被责者免杖；又因立枷法惨酷而向皇帝陈说，史传称不少人因此获宽释，随后升礼部右侍郎兼太子宾客。

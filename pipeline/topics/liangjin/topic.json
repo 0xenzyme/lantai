@@ -1081,6 +1081,14 @@
     {
       "id": "wang-xianzhi",
       "lane": "wen"
+    },
+    {
+      "id": "wang-ningzhi",
+      "lane": "dongjin"
+    },
+    {
+      "id": "chang-qu",
+      "lane": "wen"
     }
   ],
   "relationTypes": [
@@ -4438,6 +4446,54 @@
       "target": "sima-dewen",
       "type": "kin",
       "note": "母子；陈归女生恭帝，太元十五年薨追崇皇太后（《晋书》卷032安德陈太后传）"
+    },
+    {
+      "source": "xie-daoyun",
+      "target": "xie-xuan",
+      "type": "kin",
+      "note": "谢道韫与谢玄均为谢奕子女。道韫曾当面问谢玄为什么学业没有长进。（晋书卷七十九·谢玄传、卷九十六·王凝之妻谢氏传）"
+    },
+    {
+      "source": "wang-rong",
+      "target": "wang-dun",
+      "type": "kin",
+      "note": "王敦为王戎的族弟，来访时王戎常托病不见。（晋书卷四十三·王戎传）"
+    },
+    {
+      "source": "wang-yan",
+      "target": "wang-dun",
+      "type": "kin",
+      "note": "王衍使族弟王敦出镇青州，以为家族外援。（晋书卷四十三·王衍传）"
+    },
+    {
+      "source": "wang-dao",
+      "target": "wang-xizhi",
+      "type": "kin",
+      "note": "王羲之是王导的从子。（晋书卷八十·王羲之传）"
+    },
+    {
+      "source": "wang-xizhi",
+      "target": "wang-ningzhi",
+      "type": "kin",
+      "note": "会稽内史王凝之是王羲之之子。（晋书卷八十·王羲之传）"
+    },
+    {
+      "source": "wang-ningzhi",
+      "target": "xie-daoyun",
+      "type": "kin",
+      "note": "王凝之与谢道韫是夫妻。孙恩攻会稽时，凝之遇害，道韫持刀出门自卫。（晋书卷九十六·列女传）"
+    },
+    {
+      "source": "yu-liang",
+      "target": "yu-bing",
+      "type": "kin",
+      "note": "庾冰是庾亮之弟。（晋书卷七十三·庾亮传附庾冰）"
+    },
+    {
+      "source": "li-shi-chenghan",
+      "target": "chang-qu",
+      "type": "ruler-subject",
+      "note": "《晋书·李势载记》记常璩为成汉散骑常侍，桓温兵临成都时参与劝李势出降。"
     }
   ],
   "events": [

@@ -13,6 +13,8 @@ place: 魏州
 placeNow: 河北省大名县
 polity:
   - wudai
+people:
+  - li-cunxu
 result: 杨师厚死后梁分魏博为两镇，银枪效节军作乱，贺德伦举镇降晋；六月晋王入魏州兼领天雄军，梁晋均势逆转。
 consequences:
   - houdang-mie-houliang

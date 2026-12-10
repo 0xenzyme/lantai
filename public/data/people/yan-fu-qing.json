@@ -28,7 +28,20 @@
       "lane": "literati"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "guo-songtao",
+      "target": "yan-fu-qing",
+      "type": "contact",
+      "directed": false,
+      "notes": [
+        "《清史稿》卷486：「時引與論析中西學術同異」。严复留英期间，郭嵩焘常邀他谈论中西学术异同。"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "aliases": [
@@ -69,6 +82,12 @@
       "work": "清史稿",
       "part": "卷486·文苑传·严复",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "郭嵩焘",
+      "personId": "guo-songtao"
     }
   ]
 }

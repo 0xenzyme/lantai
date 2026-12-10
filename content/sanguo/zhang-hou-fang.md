@@ -25,6 +25,7 @@ sources:
     kind: classic
 experiences:
   - id: jiaping4-lihou
+    personalActivity: true
     label: 嘉平四年立为皇后
     year: 252
     yearAccuracy: exact
@@ -35,6 +36,7 @@ experiences:
         part: 魏书·三少帝纪
         kind: classic
   - id: jiaping6-feihou
+    personalActivity: true
     label: 嘉平六年废后
     year: 254
     yearAccuracy: exact

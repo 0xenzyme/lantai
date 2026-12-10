@@ -32,6 +32,8 @@ evolution:
 events:
   - taihe-gaizhi
   - zuyongdiao-zhidu
+collections:
+  - gaige-huangdi
 sources:
   - work: 魏书
     part: 卷七上·高祖纪上、卷一百一十·食货志

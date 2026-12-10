@@ -27,6 +27,17 @@ sources:
   - work: 晋书
     part: 李特载记
     kind: classic
+experiences:
+  - id: li-te-liumin-qiyi
+    label: 李特流民起义
+    yearAccuracy: unknown
+    event: li-te-liumin-qiyi
+    note: 流民武装起兵据广汉、进围成都，约法三章收蜀人心；李特败死后李流、李雄继起，304 年据成都建大成国（成汉），益州脱离西晋
+    sources:
+      - work: 晋书
+        part: 李特载记
+        kind: classic
+    personalActivity: true
 ---
 
 李特字玄休，巴西宕渠人。其先为廪君后裔，魏武帝克汉中后，其祖率五百余家归附，迁居略阳，北地称其为巴氐；父慕任东羌猎将。李特少仕州郡，身长八尺，善骑射，沉毅有度。元康年间齐万年起兵，关西扰乱、连岁大饥，百姓流徙就食，李特随流民入蜀，至剑阁时顾望险阻，慨叹刘禅据险而降，同行者因此惊异。

@@ -10,9 +10,7 @@ categories:
   - consort
 primary: consort
 birthAccuracy: unknown
-death: -771
-deathAccuracy: approx
-deathNote: 前771年仅为被俘的最后活动年，不是卒年。《史记·周本纪》与《今本竹书纪年》均未记她的死期。
+deathAccuracy: unknown
 title: 周幽王后，伯服之母
 tags:
   - 褒姒

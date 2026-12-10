@@ -26,6 +26,7 @@ async function waitForCard(page: Page): Promise<void> {
 
 async function exportFile(page: Page, format: 'png' | 'svg'): Promise<{ name: string; bytes: number; header: string }> {
   const pending = page.waitForEvent('download');
+  await page.click('.lt-timeline-actions > summary');
   await page.click(`.lt-timeline-hero [data-export="${format}"]`);
   const download = (await pending) as unknown as {
     suggestedFilename(): string;
@@ -97,7 +98,8 @@ test('现有 Chrome 应用兼容：深链、切换、章节、搜索、面板、
     assert.match((await page.locator('#card-body').textContent()) ?? '', /李白/);
     await page.click('#card-close');
 
-    const chapter = page.locator('.lane-chapter').first();
+    await page.click('#lane-chapters > summary');
+    const chapter = page.locator('#lane-chapters [data-view]').first();
     await chapter.click();
     await waitForCard(page);
     await page.click('#card-close');

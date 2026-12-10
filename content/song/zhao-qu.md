@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - song
+categories:
+  - royal-kin
+primary: royal-kin
 birth: 1130
 birthAccuracy: approx
 birthNote: 生年無明載；《宋史·卷246》作「高宗崩，奔赴得疾，逾年而薨，年五十九」（raw/宋/宋史/卷246.md:104），據卒年上推約生於 1130 年，非明記。

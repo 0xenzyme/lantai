@@ -14,6 +14,9 @@ endYearAccuracy: exact
 place: 西川、梓州、成都
 polity:
   - tang
+people:
+  - li-chun
+  - du-huang-shang
 result: 唐军收复东川、鹿头关和成都，刘辟被擒杀，剑南西川重新受朝廷控制
 aliases:
   - 刘辟反

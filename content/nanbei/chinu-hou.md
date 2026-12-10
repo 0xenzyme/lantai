@@ -6,6 +6,9 @@ profile: full
 gender: female
 polity:
   - beizhou
+categories:
+  - consort
+primary: consort
 birthAccuracy: unknown
 death: 574
 deathAccuracy: exact

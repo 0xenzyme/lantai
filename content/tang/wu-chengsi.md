@@ -6,6 +6,10 @@ profile: full
 gender: male
 polity:
   - tang
+categories:
+  - consort-kin
+  - royal-kin
+primary: consort-kin
 birthAccuracy: unknown
 death: 698
 deathAccuracy: disputed

@@ -33,6 +33,8 @@ evolution:
 events:
   - zuyongdiao-zhidu
   - liangshui-fa
+collections:
+  - zhen-guan-ming-chen
 sources:
   - work: 旧唐书
     part: 卷四十八·食货志上、卷一百一十八·杨炎传

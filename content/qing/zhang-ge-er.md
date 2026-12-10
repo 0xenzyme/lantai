@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - huibu
+categories:
+  - warlord
+primary: warlord
 birthAccuracy: unknown
 death: 1828
 deathAccuracy: exact

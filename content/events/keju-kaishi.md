@@ -16,6 +16,8 @@ polity:
 people:
   - yang-jian
 result: 诸州岁贡与二科举人并行，选官权自中正收归中央
+consequences:
+  - fenke-juren
 aliases:
   - 科举之始
   - 分科举人

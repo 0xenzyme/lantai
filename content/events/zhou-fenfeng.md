@@ -14,6 +14,11 @@ placeIds:
   - linzi
 polity:
   - zhou
+people:
+  - zhou-wu-wang
+  - zhou-gong-dan
+  - jiang-shang
+  - shao-gong-shi
 result: 封尚父于齐、周公旦于鲁、召公奭于燕等；封邦建国制度确立，「封建亲戚，以蕃屏周」的权力结构成型。
 causes:
   - muye-zhizhan

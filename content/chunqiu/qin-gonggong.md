@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - qin
+categories:
+  - vassal
+primary: vassal
 birthAccuracy: unknown
 death: -604
 deathAccuracy: exact

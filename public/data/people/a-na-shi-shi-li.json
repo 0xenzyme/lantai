@@ -11,6 +11,10 @@
   "tags": [
     "元"
   ],
+  "categories": [
+    "consort"
+  ],
+  "primary": "consort",
   "polity": [
     "yuan"
   ],
@@ -24,7 +28,32 @@
       "lane": "consort"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "a-na-shi-shi-li",
+      "target": "ying-zong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "阿纳失失里为元仁宗皇后、元英宗生母。（《元史》卷114）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
+    },
+    {
+      "source": "a-na-shi-shi-li",
+      "target": "ren-zong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "阿纳失失里为仁宗皇后，皇庆二年受册。（《元史》卷114）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "experiences": [

@@ -1,0 +1,80 @@
+{
+  "id": "li-bao-dunhuang",
+  "name": "李宝",
+  "display": "李宝",
+  "birth": 407,
+  "birthAccuracy": "approx",
+  "death": 459,
+  "deathAccuracy": "exact",
+  "birthNote": "据本传卒年及所载享年按虚岁逆推，约生于407年。",
+  "deathNote": "太安五年薨，年五十三，见《魏书·李宝传》。",
+  "title": "字怀素，北魏敦煌公，李冲之父",
+  "categories": [
+    "gentry"
+  ],
+  "primary": "gentry",
+  "polity": [
+    "bei"
+  ],
+  "gender": "male",
+  "contractVersion": 1,
+  "profile": "brief",
+  "topics": [
+    {
+      "id": "nanbei",
+      "title": "南北朝",
+      "lane": "bei"
+    }
+  ],
+  "relations": [
+    {
+      "source": "li-bao-dunhuang",
+      "target": "li-chong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "李冲是北魏敦煌公李宝的幼子。（魏书卷三十九·李宝传、卷五十三·李冲传）"
+      ],
+      "topicIds": [
+        "nanbei"
+      ]
+    },
+    {
+      "source": "li-bao-dunhuang",
+      "target": "li-xin-xiliang",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "西凉李歆是李宝的伯父。（魏书卷三十九·李宝传）"
+      ],
+      "topicIds": []
+    },
+    {
+      "source": "li-bao-dunhuang",
+      "target": "li-gao",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "李宝是李暠的孙子，其父为李翻。（魏书卷三十九·李宝传）"
+      ],
+      "topicIds": []
+    }
+  ],
+  "events": [],
+  "collections": [
+    "longxi-lishi"
+  ],
+  "sources": [
+    {
+      "work": "魏书",
+      "part": "卷三十九·李宝传",
+      "kind": "classic"
+    }
+  ],
+  "familyLinks": [
+    {
+      "collectionId": "longxi-lishi",
+      "kind": "member"
+    }
+  ]
+}

@@ -43,6 +43,7 @@ experiences:
         part: 卷004·周本纪
         kind: classic
   - id: feili-taizi
+    personalActivity: true
     label: 《晋语一》追述参与废立
     year: -774
     yearAccuracy: approx

@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - song-guo
+categories:
+  - qingshi
+primary: qingshi
 birthAccuracy: unknown
 death: -710
 deathAccuracy: exact

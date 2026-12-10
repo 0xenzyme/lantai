@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - huihu
+categories:
+  - monarch
+primary: monarch
 birthAccuracy: unknown
-death: 742
-deathAccuracy: approx
-deathNote: 天宝初助拔悉蜜击走乌苏可汗，本传未系确年；以该活动年为锚，非寿数。 — raw/唐/新唐書/卷217上.md:35
+deathAccuracy: unknown
 title: 回纥可汗，尽得匈奴故地
 sources:
   - work: 新唐书
@@ -17,24 +18,29 @@ sources:
     kind: classic
 experiences:
   - id: tianbao-chu-zuosu
+    personalActivity: true
     label: 助拔悉蜜击走乌苏可汗
     year: 742
     yearAccuracy: approx
-    yearNote: 天宝初，本传无另载卒年，death 与 experience 同以该段叙事为锚。
+    yearNote: 《新唐书·回鹘传》系回纥助拔悉蜜击走乌苏于天宝初；742年为天宝元年，仅作初年的约数。
     note: 天宝初与葛逻禄自称左右叶护，助拔悉蜜击走乌苏可汗。
     sources:
       - work: 新唐书
         part: 卷217上·回鹘上
         kind: classic
   - id: huai-ren-kehan
-    label: 自称怀仁可汗
+    personalActivity: true
+    label: 自立为可汗，受唐册为怀仁可汗
     year: 744
-    yearAccuracy: approx
-    yearNote: 本传「后三年」袭破拔悉蜜，相对天宝初年推算。
-    note: 袭破拔悉蜜，斩颉跌伊施可汗，唐册为骨咄禄毗伽阙怀仁可汗。
+    yearAccuracy: exact
+    yearNote: 《资治通鉴》系裴罗自立为骨咄禄毗伽阙可汗、受唐册为怀仁可汗于天宝三载（744）。
+    note: 裴罗击破拔悉蜜后自立，遣使入唐，唐玄宗册拜为怀仁可汗。
     sources:
       - work: 新唐书
         part: 卷217上·回鹘上
+        kind: classic
+      - work: 资治通鉴
+        part: 卷215·唐纪·天宝三载
         kind: classic
 ---
 
@@ -43,5 +49,7 @@ experiences:
 三年后，裴罗袭破拔悉蜜，斩颉跌伊施可汗，遣使陈报，自称骨咄禄毗伽阙可汗。唐廷先封他奉义王，随后正式册为骨咄禄毗伽阙怀仁可汗。册命在前殿列仗，由中书令在内案授册，使者奉节出行；本传称册可汗大抵采用此礼。唐廷授其突厥故地作为牧地，裴罗的牙帐迁在乌德山、昆河之间，南距西城一千七百里，北至碛口三百里。
 
 次年，裴罗又攻杀突厥白眉可汗，派顿啜罗达干入朝献功，唐授他左骁卫员外大将军。回纥后来兼并拔悉蜜、葛逻禄等部，合为十一部，设置都督；作战时常以两支客部为先锋。裴罗的疆域向东极室韦、西抵金山、南控大漠，史称尽得古匈奴地。
+
+裴罗统治的部众在唐朝文书里有几种数法。《新唐书》列九姓，药罗葛是可汗本姓，胡咄葛、葛萨等各在数内；仆骨、同罗等虽同属北方大部，却不因此就算进这份九姓名单。后来归并的拔悉蜜和葛逻禄各保有本部，都设都督，合旧部才称十一部。在同一个可汗名下，九姓与新入的两部没有立即失去各自名号。唐朝封裴罗为怀仁可汗，也不仅是赐他一个唐官：册书由中书令在殿上交给使者，出皇城后使者改乘马，持幡节前往汗庭；左右骁卫的官号则是另一次献功所得。
 
 裴罗死后，儿子磨延啜继位，号葛勒可汗，继续派使者入朝。裴罗既通过军事联盟击退乌苏可汗，又接连攻破拔悉蜜、突厥白眉可汗；其扩张使回纥势力越出薛延陀旧地，并掌握突厥故地。

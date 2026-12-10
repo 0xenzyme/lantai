@@ -184,3 +184,5 @@
 | [wan-xiu](donghan/wan-xiu.md) | 万修 | 万修 | full |
 | [pi-tong](donghan/pi-tong.md) | 邳彤 | 邳彤 | full |
 | [cai-wenji](donghan/cai-wenji.md) | 蔡琰 | 蔡文姬 | full |
+| [zheng-zhong-dasinong](donghan/zheng-zhong-dasinong.md) | 郑众 | 郑众 | brief |
+| [xun-shuang](donghan/xun-shuang.md) | 荀爽 | 荀爽 | brief |

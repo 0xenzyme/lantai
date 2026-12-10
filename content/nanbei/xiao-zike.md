@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - nan
+categories:
+  - royal-kin
+primary: royal-kin
 birth: 478
 birthAccuracy: approx
 birthNote: 生年无史料直书，由卒年与享年虚岁上推。据「三年，卒于郡舍，時年五十二」raw/南朝/梁書/卷35.md:28

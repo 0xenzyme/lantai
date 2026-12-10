@@ -47,6 +47,7 @@ experiences:
         part: 周本紀
         kind: classic
   - id: rui-liangfu-warns-officials
+    personalActivity: true
     label: 在朝廷告诫百官
     year: -846
     yearAccuracy: approx

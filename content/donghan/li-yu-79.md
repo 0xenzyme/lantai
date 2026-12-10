@@ -11,9 +11,7 @@ categories:
   - classics
 primary: scholar
 birthAccuracy: unknown
-death: 79
-deathAccuracy: approx
-deathNote: 卒年不详。传云「四年，诏与诸儒论《五经》于白虎观」raw/东汉/後漢書/卷79下.md:147，其后「卒于官」不著年；取建初四年（79）为活动系年，非寿数。
+deathAccuracy: unknown
 title: 白虎观《公羊》义难贾逵
 tags:
   - 东汉
@@ -82,6 +80,7 @@ experiences:
       - work: 后汉书
         part: 章帝纪
         kind: classic
+    personalActivity: true
   - id: ma-shi-fei-mian-gui
     label: 坐马氏废免归，后复征侍中
     year: 83

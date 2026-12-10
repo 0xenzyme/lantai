@@ -20,6 +20,8 @@ people:
   - yuan-hong
   - li-chong
 result: 俸禄制、均田制、三长制相继确立，中古田制与户籍体系定型
+consequences:
+  - sanchang-juntian
 aliases:
   - 冯太后改革
   - 均田制

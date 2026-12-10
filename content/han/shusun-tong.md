@@ -10,12 +10,8 @@ categories:
   - confucian
   - official
 primary: confucian
-birth: -209
-birthAccuracy: approx
-birthNote: 生年不详。史记载其秦时以文学征、待诏博士，「数岁，陈胜起山东」，陈胜起于前 209 年；此为可见活动上限，非寿数。
-death: -195
-deathAccuracy: approx
-deathNote: 卒年不详。高祖崩于前 195 年，惠帝即位后徙通为太常、定宗庙仪法，此后仍见其名；此为可见活动下限，非寿数。
+birthAccuracy: unknown
+deathAccuracy: unknown
 title: 汉初儒宗，定朝仪宗庙之礼
 tags:
   - 汉初
@@ -35,6 +31,7 @@ sources:
     kind: classic
 experiences:
   - id: qin-er-shi
+    personalActivity: true
     label: 秦二世时待诏博士，谀言群盗而亡去
     year: -209
     yearAccuracy: approx
@@ -46,6 +43,7 @@ experiences:
         part: 卷099·刘敬叔孙通列传
         kind: classic
   - id: jiang-han
+    personalActivity: true
     label: 汉二年降汉，拜博士，号稷嗣君
     year: -205
     yearAccuracy: exact
@@ -56,6 +54,7 @@ experiences:
         part: 卷099·刘敬叔孙通列传
         kind: classic
   - id: qi-chaoyi
+    personalActivity: true
     label: 征鲁诸生三十余人，为绵蕞野外习朝仪
     year: -201
     yearAccuracy: approx
@@ -67,6 +66,7 @@ experiences:
         part: 卷099·刘敬叔孙通列传
         kind: classic
   - id: changlegong-chaoyi
+    personalActivity: true
     label: 汉七年长乐宫成，诸侯群臣朝十月
     year: -200
     yearAccuracy: exact
@@ -77,7 +77,8 @@ experiences:
         part: 卷099·刘敬叔孙通列传
         kind: classic
   - id: jian-yi-taizi
-    label: 为太子太傅，以颈血争不易太子
+    personalActivity: true
+    label: 劝谏高祖，不易太子
     year: -195
     yearAccuracy: exact
     place: 长安

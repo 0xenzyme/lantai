@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - zheng
+categories:
+  - qingshi
+primary: qingshi
 birthAccuracy: unknown
-death: -500
-deathAccuracy: approx
-deathNote: 卒年不详，取前500年《春秋》鲁定公十年会于安甫为活动下限（非寿数）。旧前504下限仅据灭许，早于安甫之会。
+deathAccuracy: unknown
 title: 郑大夫，率师灭许
 sources:
   - work: 春秋左傳正義
@@ -40,6 +41,7 @@ experiences:
       - work: 春秋左傳正義
         part: 定公十年
         kind: classic
+    personalActivity: true
 ---
 
 游速是郑国大夫，杜注称他为子大叔之子，这是现存材料所给的家世线索。鲁定公六年经文记癸亥日郑军由游速率领，攻灭许国并带许男斯归郑；传文只用“郑灭许，因楚败也”说明郑国出兵所乘的局势。经传写明统帅、结果和时局背景，却没有记录游速的早年官历、用兵谋划或与许男斯的交涉，不宜把国家的决策说成他的个人主张。

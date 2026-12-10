@@ -6,6 +6,10 @@ profile: full
 gender: male
 polity:
   - jin
+categories:
+  - hermit
+  - craft
+primary: hermit
 birthAccuracy: unknown
 death: 395
 deathAccuracy: exact

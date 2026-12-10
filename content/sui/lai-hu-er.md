@@ -60,10 +60,10 @@ experiences:
       - work: 资治通鉴
         part: 卷一百七十七至一百八十五
         kind: classic
-  - id: sandian-zheng-gaoliuli
+  - id: sui-zheng-gaogouli
     label: 三征高句丽水军统帅
     yearAccuracy: unknown
-    event: sandian-zheng-gaoliuli
+    event: sui-zheng-gaogouli
     note: 八年率楼船指沧海，入自浿水，去平壤六十里大破高丽，破其郛郭；十年度海至卑奢城再破之，力主径围平壤，被诏旋师。
     sources:
       - work: 隋书

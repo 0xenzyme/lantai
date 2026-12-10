@@ -15,6 +15,10 @@ placeIds:
   - luoyang
 polity:
   - zhou
+people:
+  - zhou-gong-dan
+  - zhou-cheng-wang
+  - shao-gong-shi
 result: 周在东方建成新都并迁殷顽民，两京体制与经营东方的治理格局确立。
 causes:
   - zhou-gong-dong-zheng

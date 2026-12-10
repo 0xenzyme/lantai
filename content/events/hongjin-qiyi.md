@@ -19,6 +19,8 @@ people:
   - han-liner
   - xu-shouhui
 result: 红巾起兵，元对中原的控制开始瓦解
+consequences:
+  - yuanmo-qunxiong
 aliases:
   - 刘福通起兵
   - 红军

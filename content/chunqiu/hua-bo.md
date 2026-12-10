@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - hua-guo
+categories:
+  - vassal
+primary: vassal
 birthAccuracy: unknown
-death: -678
-deathAccuracy: approx
-deathNote: 生卒不详；庄公十六年（前678）与诸侯同盟于幽，为唯一可系年的个人活动，非寿数。
+deathAccuracy: unknown
 title: 滑国国君，幽之盟与会者
 sources:
   - work: 春秋左傳正義
@@ -25,6 +26,7 @@ experiences:
       - work: 春秋左傳正義
         part: 莊公十六年
         kind: classic
+    personalActivity: true
 ---
 
 滑伯是滑国国君。《春秋》庄公十六年冬记齐侯、宋公、陈侯、卫侯、郑伯、许男、滑伯、滕子同盟于幽。滑伯以爵称列在诸侯之间，可以确定他参与这次会盟。

@@ -6,11 +6,12 @@ profile: full
 gender: male
 polity:
   - ming
+categories:
+  - neo-confucian
+primary: neo-confucian
 birthAccuracy: unknown
 birthPlaceId: shaoxing
-death: 1526
-deathAccuracy: approx
-deathNote: 本传作「嘉靖五年舉進士」`raw/明/明史/卷283.md:89`；嘉靖五年为1526。生卒不系年。此为活动年，非寿数。
+deathAccuracy: unknown
 title: 王门高弟，足迹遍东南讲学
 sources:
   - work: 明史
@@ -22,6 +23,17 @@ sources:
   - work: 明史
     part: 卷227·李材传
     kind: classic
+experiences:
+  - id: year-1526-record
+    label: 中进士
+    year: 1526
+    yearAccuracy: exact
+    personalActivity: true
+    note: 王畿在嘉靖五年登进士第。
+    sources:
+      - work: 明史
+        part: 卷283
+        kind: classic
 ---
 
 王畿，字汝中，山阴人。弱冠举于乡，性情跌宕自喜。后来从王守仁受学，听其言论觉得无所滞碍，王守仁十分欣赏他。嘉靖五年（1526）举进士，与钱德洪未就廷对而归。王守仁出征思恩、田州时，留王畿与钱德洪主持书院。

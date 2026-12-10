@@ -1,0 +1,73 @@
+{
+  "id": "xun-shuang",
+  "name": "荀爽",
+  "display": "荀爽",
+  "birth": 128,
+  "birthAccuracy": "approx",
+  "death": 190,
+  "deathAccuracy": "exact",
+  "birthNote": "据本传卒年及所载享年按虚岁逆推，约生于128年。",
+  "deathNote": "《后汉书》卷九《献帝纪》初平元年五月记司空荀爽薨；本传记年六十三。",
+  "title": "字慈明，汉末司空，荀彧的叔父",
+  "categories": [
+    "classics"
+  ],
+  "primary": "classics",
+  "polity": [
+    "han"
+  ],
+  "gender": "male",
+  "contractVersion": 1,
+  "profile": "brief",
+  "topics": [
+    {
+      "id": "donghan",
+      "title": "东汉",
+      "lane": "scholar"
+    }
+  ],
+  "relations": [
+    {
+      "source": "xun-shuang",
+      "target": "xun-yu",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "荀爽是荀彧的叔父。（三国志卷十·荀彧传）"
+      ],
+      "topicIds": []
+    },
+    {
+      "source": "xun-shuang",
+      "target": "xun-xu",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "荀勖是汉司空荀爽的曾孙。（晋书卷三十九·荀勖传）"
+      ],
+      "topicIds": []
+    }
+  ],
+  "events": [],
+  "collections": [
+    "yingchuan-xunshi"
+  ],
+  "sources": [
+    {
+      "work": "后汉书",
+      "part": "卷六十二·荀淑传附荀爽",
+      "kind": "classic"
+    },
+    {
+      "work": "三国志",
+      "part": "卷十·荀彧传",
+      "kind": "classic"
+    }
+  ],
+  "familyLinks": [
+    {
+      "collectionId": "yingchuan-xunshi",
+      "kind": "member"
+    }
+  ]
+}

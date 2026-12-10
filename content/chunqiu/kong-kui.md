@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - wei-guo
+categories:
+  - qingshi
+primary: qingshi
 birthAccuracy: unknown
-death: -479
-deathAccuracy: approx
-deathNote: 《春秋左傳正義·哀公十六年》记卫后庄公设宴遣孔悝、孔悝出奔宋；鲁哀公十六年即前479年，仅为可证的活动下限，不是卒年。原稿前480年是哀公十五年被劫盟约位，后年仍见其行动。
+deathAccuracy: unknown
 title: 卫卿，蒯聩复国时被迫盟，后出奔宋
 sources:
   - work: 春秋左傳正義
@@ -46,6 +47,7 @@ experiences:
       - work: 春秋左傳正義
         part: 哀公十六年
         kind: classic
+    personalActivity: true
 ---
 
 孔悝出自卫国孔氏，家世见于鲁哀公十五年传文的追叙：孔圉娶太子蒯聩之姊，生孔悝；孔文子去世后，家臣浑良夫与孔悝母亲伯姬相通。蒯聩当时的所在，左传作戚，《史记·卫康叔世家》作宿；伯姬让浑良夫去见他。蒯聩许诺，若能回国，便让浑良夫服冕乘轩，并免他三次死罪；双方盟誓后，传文记“为请于伯姬”，杜注解释为“良夫为大夫请”。传文没有说孔悝是否知晓这次密谋，不能把伯姬与家臣的安排算作他的行动。

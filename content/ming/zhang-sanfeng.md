@@ -12,9 +12,8 @@ categories:
 primary: hermit
 birthAccuracy: unknown
 birthNote: 本传不载生年：「或言三丰金时人，元初与刘秉忠同师，后学道于鹿邑之太清宫，然皆不可考」；传末「终莫测其存亡也」，生卒俱无可系年。
-death: 1391
-deathAccuracy: approx
-deathNote: 本传作「洪武二十四年遣使觅之」`raw/明/明史/卷299.md:49`；洪武二十四年为1391。传末复书「终莫测其存亡也」。此为朝廷遣使觅人之事件年，非寿数，仅作活动锚点。
+deathAccuracy: unknown
+deathNote: 洪武二十四年是明太祖遣使寻访之年，不能据此断定张三丰当年在世。
 title: 明初异人，踪迹莫测的道士
 tags:
   - 明

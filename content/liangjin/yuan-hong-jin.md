@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - jin
+categories:
+  - historian
+primary: historian
 birthAccuracy: unknown
 death: 376
 deathAccuracy: approx

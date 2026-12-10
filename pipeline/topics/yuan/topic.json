@@ -934,6 +934,34 @@
     {
       "id": "wang-meng-1385",
       "lane": "literati"
+    },
+    {
+      "id": "wu-shi-chen-li",
+      "lane": "literati"
+    },
+    {
+      "id": "cheng-duanli",
+      "lane": "literati"
+    },
+    {
+      "id": "quan-yuezhu",
+      "lane": "chancellor"
+    },
+    {
+      "id": "hu-fangping",
+      "lane": "literati"
+    },
+    {
+      "id": "zhao-fang-chunqiu",
+      "lane": "literati"
+    },
+    {
+      "id": "zheng-guangzu",
+      "lane": "literati"
+    },
+    {
+      "id": "zhong-sicheng",
+      "lane": "literati"
     }
   ],
   "relationTypes": [
@@ -970,6 +998,13 @@
       "name": "敌对 · 党争",
       "color": "#922b3a",
       "dash": "6 3",
+      "directed": false
+    },
+    {
+      "id": "contact",
+      "name": "交往",
+      "color": "#517c77",
+      "dash": null,
       "directed": false
     }
   ],
@@ -2703,6 +2738,330 @@
       "target": "wang-meng-1385",
       "type": "peer",
       "note": "元季山水四家并称，一简一繁各擅其场"
+    },
+    {
+      "source": "a-la-han",
+      "target": "bo-yan",
+      "type": "peer",
+      "note": "伯颜与阿术在襄阳会师后，遣阿剌罕率军攻郢、复诸州。（《元史》卷129）"
+    },
+    {
+      "source": "a-lu-hui-tiemuer",
+      "target": "wo-kuo-tai",
+      "type": "kin",
+      "note": "阿鲁辉帖木儿是窝阔台第七子灭里一支的后裔，后来承袭封爵。（《元史》卷206）"
+    },
+    {
+      "source": "a-lu-hun-sa-li",
+      "target": "sang-ge",
+      "type": "peer",
+      "note": "设尚书省时桑哥用事，朝廷命阿鲁浑萨理同他一起处理政务，阿鲁浑萨理辞而不获准。（《元史》卷130）"
+    },
+    {
+      "source": "a-lu-tu",
+      "target": "bie-er-qie-bu-hua",
+      "type": "peer",
+      "note": "阿鲁图为右丞相、别儿怯不花为左丞相，两人随驾常同车出入。（《元史》卷139）"
+    },
+    {
+      "source": "a-na-shi-shi-li",
+      "target": "ying-zong",
+      "type": "kin",
+      "note": "阿纳失失里为元仁宗皇后、元英宗生母。（《元史》卷114）"
+    },
+    {
+      "source": "a-nan-da",
+      "target": "mang-ge-la",
+      "type": "kin",
+      "note": "《宗室世系表》在安西王忙哥剌位下列阿难答，父子相承。（《元史》卷107）"
+    },
+    {
+      "source": "ying-zong",
+      "target": "a-san",
+      "type": "ruler-subject",
+      "note": "英宗将阿散从中书左丞相改任岭北行省平章政事，次以拜住为中书左丞相。（《元史》卷27）"
+    },
+    {
+      "source": "a-ta-hai",
+      "target": "bo-yan",
+      "type": "peer",
+      "note": "阿塔海率兵渡江，与伯颜所领军队会合，参与南征。（《元史》卷129）"
+    },
+    {
+      "source": "aiyou-shilidala",
+      "target": "qi-huanghou",
+      "type": "kin",
+      "note": "爱猷识理达腊为顺帝皇太子，生母为奇皇后。（《元史》卷114）"
+    },
+    {
+      "source": "ba-bu-han",
+      "target": "yesun-temur",
+      "type": "kin",
+      "note": "八不罕为泰定帝皇后，泰定元年受册。（《元史》卷114）"
+    },
+    {
+      "source": "ba-bu-sha",
+      "target": "yi-linzhiban",
+      "type": "kin",
+      "note": "八不沙在明宗即位前便侍其邸，生宁宗懿璘质班。（《元史》卷114）"
+    },
+    {
+      "source": "bo-sa-li",
+      "target": "tai-ping",
+      "type": "peer",
+      "note": "伯撒里受议任相时，向顺帝提出须与太平共事；顺帝密令他将太平留下。（《元史》卷140）"
+    },
+    {
+      "source": "bo-yan-hu-du",
+      "target": "shun-di",
+      "type": "kin",
+      "note": "伯颜忽都在至元三年受册为顺帝皇后。（《元史》卷114）"
+    },
+    {
+      "source": "bu-da-shi-li",
+      "target": "tu-tiemuer",
+      "type": "kin",
+      "note": "卜答失里为文宗皇后，文宗居建业时她已随行。（《元史》卷114）"
+    },
+    {
+      "source": "bu-da-shi-li",
+      "target": "ba-bu-sha",
+      "type": "rival",
+      "note": "文宗皇后卜答失里与宦者拜住合谋杀明宗皇后八不沙。（《元史》卷114）"
+    },
+    {
+      "source": "bu-lu-han",
+      "target": "cheng-zong",
+      "type": "kin",
+      "note": "卜鲁罕为成宗皇后；成宗多病，她在宫中处理政务。（《元史》卷114）"
+    },
+    {
+      "source": "hu-bi-lie",
+      "target": "chen-fu",
+      "type": "ruler-subject",
+      "note": "世祖命梁曾再使安南，陈孚任副使，陛辞时获赐五品服、金符。（《元史》卷190）"
+    },
+    {
+      "source": "da-la-ma-ba-la",
+      "target": "zhen-jin",
+      "type": "kin",
+      "note": "答剌麻八剌为裕宗真金第二子，生于燕王邸。（《元史》卷115）"
+    },
+    {
+      "source": "da-li-ye-te-mi-shi",
+      "target": "yi-linzhiban",
+      "type": "kin",
+      "note": "答里也忒迷失至顺三年受册为宁宗皇后。（《元史》卷114）"
+    },
+    {
+      "source": "da-shi-ba-du-lu",
+      "target": "bo-luo-tie-mu-er",
+      "type": "kin",
+      "note": "孛罗帖木儿为答失八都鲁之子，父亲受赏时他被任命为云南行省理问。（《元史》卷142）"
+    },
+    {
+      "source": "da-shi-tie-mu-er",
+      "target": "tie-mu-er-ta-shi",
+      "type": "kin",
+      "note": "达识帖睦迩幼年与兄长铁木儿塔识同入国学。（《元史》卷140）"
+    },
+    {
+      "source": "dai-biaoyuan",
+      "target": "yuan-jue",
+      "type": "mentor",
+      "note": "袁桷为戴表元门人，文章体裁、议论皆取法于师。（《元史》卷190）"
+    },
+    {
+      "source": "deng-wenyuan",
+      "target": "duo-er-zhi",
+      "type": "peer",
+      "note": "朵儿只与邓文原同官，邓文原等年长同僚均器重他。（《元史》卷139）"
+    },
+    {
+      "source": "du-ben",
+      "target": "tuo-tuo",
+      "type": "contact",
+      "note": "脱脱以隐士推荐杜本，朝廷遣使征聘；杜本至杭州辞行，写信向脱脱陈述自己的看法。（《元史》卷199）"
+    },
+    {
+      "source": "du-ying",
+      "target": "hu-bi-lie",
+      "type": "contact",
+      "note": "世祖南征至相地时召见杜瑛，问计于他，杜瑛从法、兵、食三事作答。（《元史》卷199）"
+    },
+    {
+      "source": "duo-er-zhi",
+      "target": "mu-huali",
+      "type": "kin",
+      "note": "朵儿只为木华黎六世孙，出自国王一支。（《元史》卷139）"
+    },
+    {
+      "source": "fan-peng",
+      "target": "yu-ji",
+      "type": "contact",
+      "note": "范梈与虞集相交甚厚，《元史》将他附入虞集传。（《元史》卷181）"
+    },
+    {
+      "source": "hu-bi-lie",
+      "target": "ha-bo",
+      "type": "ruler-subject",
+      "note": "世祖命平章政事哈伯等向中书省、枢密院和御史台传谕，整饬用人之弊。（《元史》卷10）"
+    },
+    {
+      "source": "shun-di",
+      "target": "ha-ma",
+      "type": "ruler-subject",
+      "note": "哈麻与弟雪雪同入宿卫，受顺帝宠信。（《元史》卷205）"
+    },
+    {
+      "source": "hu-bi-lie",
+      "target": "hu-changru",
+      "type": "ruler-subject",
+      "note": "至元二十五年应诏赴京，胡长孺在内殿受召见，拜集贤修撰。（《元史》卷190）"
+    },
+    {
+      "source": "hu-bi-lie",
+      "target": "hu-du-cha-er",
+      "type": "ruler-subject",
+      "note": "世祖命忽都察儿（本纪作忽都答儿）持诏招谕高丽裴仲孙。（《元史》卷7）"
+    },
+    {
+      "source": "hu-bi-lie",
+      "target": "hu-lu-bu-hua",
+      "type": "ruler-subject",
+      "note": "世祖初设中书省，授忽鲁不花等人丞相之职。（《元史》卷176）"
+    },
+    {
+      "source": "kuan-che-pu-hua",
+      "target": "hu-bi-lie",
+      "type": "kin",
+      "note": "宽彻普化为世祖忽必烈之孙、镇南王脱欢之子。（《元史》卷117）"
+    },
+    {
+      "source": "kuo-chu",
+      "target": "wo-kuo-tai",
+      "type": "kin",
+      "note": "阔出（本纪作曲出）为太宗皇子，奉命与胡土虎伐宋。（《元史》卷2）"
+    },
+    {
+      "source": "lao-di-sha",
+      "target": "bo-luo-tie-mu-er",
+      "type": "peer",
+      "note": "老的沙与孛罗帖木儿同入大都，制止孛罗帖木儿追袭皇太子。（《元史》卷46）"
+    },
+    {
+      "source": "li-ting",
+      "target": "bo-yan",
+      "type": "peer",
+      "note": "李庭从伯颜攻宋，受伤气绝，伯颜命剖水牛腹施救，李庭苏醒。（《元史》卷162）"
+    },
+    {
+      "source": "mang-ge-la",
+      "target": "hu-bi-lie",
+      "type": "kin",
+      "note": "忙哥剌为世祖之子，列《宗室世系表》世祖位下，封安西王。（《元史》卷107）"
+    },
+    {
+      "source": "mang-wu-tai",
+      "target": "bo-yan",
+      "type": "peer",
+      "note": "忙兀台跟随伯颜、阿术南征，又奉伯颜之命往谕鄂州守臣。（《元史》卷131）"
+    },
+    {
+      "source": "na-mu-han",
+      "target": "hu-bi-lie",
+      "type": "kin",
+      "note": "世祖封第四子那木罕为北安王，命镇北边。（《元史》卷29）"
+    },
+    {
+      "source": "nao-nao",
+      "target": "bu-humu",
+      "type": "kin",
+      "note": "巎巎为不忽木之子，幼年在国学读书，也承父兄家学。（《元史》卷143）"
+    },
+    {
+      "source": "hu-bi-lie",
+      "target": "a-li-bie",
+      "type": "ruler-subject",
+      "note": "世祖至元元年，《宰相年表》将阿里别与张启元同列于中书右丞栏。（《元史》卷112）"
+    },
+    {
+      "source": "a-na-shi-shi-li",
+      "target": "ren-zong",
+      "type": "kin",
+      "note": "阿纳失失里为仁宗皇后，皇庆二年受册。（《元史》卷114）"
+    },
+    {
+      "source": "ba-bu-sha",
+      "target": "he-shila",
+      "type": "kin",
+      "note": "八不沙为明宗皇后，早在明宗即位之前已侍其王邸。（《元史》卷114）"
+    },
+    {
+      "source": "da-shi-ba-du-lu",
+      "target": "tai-bu-hua",
+      "type": "peer",
+      "note": "答失八都鲁奉诏与太不花合军，进讨安丰。（《元史》卷142）"
+    },
+    {
+      "source": "kuan-che-pu-hua",
+      "target": "bo-yan-quanchen",
+      "type": "rival",
+      "note": "太师伯颜矫诏召宽彻普化入京，将他贬逐；脱脱为相后宽彻普化得以还镇。（《元史》卷117）"
+    },
+    {
+      "source": "bu-lu-han",
+      "target": "ha-la-ha-sun",
+      "type": "contact",
+      "note": "成宗患病时卜鲁罕皇后处决政事，信任相臣哈剌哈孙。（《元史》卷114）"
+    },
+    {
+      "source": "wu-shi-chen-li",
+      "target": "chen-li",
+      "type": "mentor",
+      "note": "陈栎三岁时，祖母吴氏亲口教他《孝经》《论语》，他随即能背诵。（元史卷一百八十九·陈栎传）"
+    },
+    {
+      "source": "wu-shi-chen-li",
+      "target": "chen-li",
+      "type": "kin",
+      "note": "吴氏是陈栎的祖母，本传未记她的名字。（元史卷一百八十九·陈栎传）"
+    },
+    {
+      "source": "cheng-duanli",
+      "target": "cheng-duanxue",
+      "type": "kin",
+      "note": "程端礼与程端学是亲兄弟，端礼为兄。（元史卷一百九十·韩性传附程端礼、程端学）"
+    },
+    {
+      "source": "quan-yuezhu",
+      "target": "he-zhong",
+      "type": "contact",
+      "note": "至顺二年，全岳柱延聘何中为龙兴郡学师。（元史卷一百九十九·何中传）"
+    },
+    {
+      "source": "hu-fangping",
+      "target": "hu-yigui",
+      "type": "mentor",
+      "note": "胡方平得沈贵宝、董梦程之学，胡一桂的易学直接受自父亲方平。（元史卷一百八十九·胡一桂传）"
+    },
+    {
+      "source": "hu-fangping",
+      "target": "hu-yigui",
+      "type": "kin",
+      "note": "胡方平是胡一桂的父亲。（元史卷一百八十九·胡一桂传）"
+    },
+    {
+      "source": "huang-ze",
+      "target": "zhao-fang-chunqiu",
+      "type": "mentor",
+      "note": "赵汸是黄泽的高足，诸门人中尤得其《春秋》之学。（元史卷一百八十九·黄泽传）"
+    },
+    {
+      "source": "zhong-sicheng",
+      "target": "zheng-guangzu",
+      "type": "contact",
+      "note": "钟嗣成《录鬼簿》卷下列郑光祖于亲自相识的已故曲家中，并记其在杭州的职事及身后事。"
     }
   ],
   "events": [

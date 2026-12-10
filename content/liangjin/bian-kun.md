@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - jin
+categories:
+  - official
+primary: official
 birthAccuracy: unknown
 death: 328
 deathAccuracy: exact

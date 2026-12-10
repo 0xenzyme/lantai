@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - yuan
+categories:
+  - official
+primary: official
 birthAccuracy: unknown
-death: 1288
-deathAccuracy: approx
-deathNote: 卒年不详，取至元二十五年（1288）诏下求贤为活动年，非寿数。依据「至元二十五年，詔下求賢」（raw/元/元史/卷190.md:20）
+deathAccuracy: unknown
 title: 永康廉吏，断谳如神
 sources:
   - work: 元史
@@ -17,18 +18,22 @@ sources:
     kind: classic
 experiences:
   - id: hu-changru-qiu-xian
-    label: 诏下求贤
+    personalActivity: true
+    label: 应荐赴京，待诏集贤院
     year: 1288
-    yearAccuracy: approx
-    yearNote: 至元二十五年。
-    note: 强起拜集贤修撰，改教授扬州。
+    yearAccuracy: exact
+    yearNote: 《元史》明记至元二十五年（1288）诏求贤，胡长孺赴京待诏；授集贤修撰在后。
+    note: 有司力请其出，胡长孺至京师待诏集贤院；随后召见，拜集贤修撰。
     sources:
       - work: 元史
         part: 儒学二·胡长孺
         kind: classic
   - id: hu-changru-zhen-huang
-    label: 浙东赈荒
-    yearAccuracy: unknown
+    personalActivity: true
+    label: 将赈款余钱尽散给饥民
+    year: 1308
+    yearAccuracy: exact
+    yearNote: 《元史》先记大德丁未（1307）浙东歉收，次年戊申（1308）再无麦收；发钱救饥记于戊申。
     note: 大德丁未、戊申岁饥，尽散宣慰所赈余钱于民。
     sources:
       - work: 元史

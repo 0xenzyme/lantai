@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - song
+categories:
+  - neo-confucian
+primary: neo-confucian
 birthAccuracy: unknown
 death: 1237
 deathAccuracy: exact

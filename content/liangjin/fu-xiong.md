@@ -11,9 +11,7 @@ categories:
   - general
 primary: chancellor
 birthAccuracy: unknown
-death: 354
-deathAccuracy: approx
-deathNote: 《晋书》卷008《穆帝纪》系苻雄与桓温战于白鹿原于永和十年六月（354）；卷112本传记苻雄与桓沖战并破司马勋，但未系月日。354仅作最后可考活动年份下限，非个人卒年或寿数；本传只记苻健闻其卒后哭至欧血，未系卒年。
+deathAccuracy: unknown
 title: 前秦丞相，苻坚之父
 sources:
   - work: 晋书
@@ -25,6 +23,20 @@ sources:
   - work: 晋书
     part: 卷008·穆帝纪·永和十年
     kind: classic
+experiences:
+  - id: year-354-record
+    label: 在白鹿原与晋军交战
+    year: 354
+    yearAccuracy: exact
+    personalActivity: true
+    note: 《晋书·穆帝纪》记永和十年六月苻雄与桓温战于白鹿原；苻雄本传则将所对的晋将记作桓冲。
+    sources:
+      - work: 晋书
+        part: 卷112·载记·苻洪附子雄
+        kind: classic
+      - work: 晋书
+        part: 卷112·苻健
+        kind: classic
 ---
 
 苻雄字元才，是苻洪最小的儿子。少时善读兵书，多谋略，乐于施予、延揽士人，并熟习弓马、有治理政务的能力。石季龙以麻秋镇枹罕，冉闵之乱时麻秋归邺，苻洪遣苻雄击获麻秋，并任他为军师将军。苻健建立前秦时，苻雄以佐命功臣参与军政；他权势很重，仍以谦恭奉法自持，苻健常拿周公旦相比，认为他如自己身边的周公。

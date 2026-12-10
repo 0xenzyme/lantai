@@ -24,7 +24,32 @@
       "lane": "consort"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "dun-su",
+      "target": "yong-zheng",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "《清史稿》卷214：「事世宗潛邸，為側福晉」。年氏在胤禛即位前为侧福晋，即位后册为贵妃。"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "dun-su",
+      "target": "nian-gengyao",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "《清史稿》卷214：「妃兄羹堯得罪死」。年羹尧为敦肃皇贵妃年氏的兄长。"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "aliases": [

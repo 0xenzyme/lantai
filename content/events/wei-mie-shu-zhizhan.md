@@ -33,14 +33,21 @@ people:
   - deng-ai
   - jiang-wei
   - liu-shan
+  - cao-huan
   - qiao-zhou
 result: 钟会与姜维相持剑阁不克，邓艾偷渡阴平破诸葛瞻于绵竹、兵临成都，刘禅听谯周议出降，蜀汉亡
+consequences:
+  - jin-jian-guo
 aliases:
   - 钟会邓艾伐蜀
   - 魏灭汉之战
+  - 钟会、邓艾灭蜀
 sources:
   - work: 三国志
     part: 魏书·王毌丘诸葛邓钟传
+    kind: classic
+  - work: 三国志
+    part: 蜀书·后主传
     kind: classic
   - work: 资治通鉴
     part: 卷七十八

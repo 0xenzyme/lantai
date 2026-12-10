@@ -95,12 +95,44 @@
   "events": [
     {
       "id": "sanfan-zhiluan",
+      "activityDate": {
+        "year": 1673,
+        "yearAccuracy": "exact",
+        "yearNote": "康熙十二年十二月吴三桂反。",
+        "endYear": 1681,
+        "endYearAccuracy": "exact"
+      },
       "roles": [
         "person"
       ]
     }
   ],
   "collections": [],
+  "experiences": [
+    {
+      "id": "sanfan-zhiluan",
+      "label": "三藩之乱",
+      "yearAccuracy": "unknown",
+      "event": "sanfan-zhiluan",
+      "note": "吴三桂反，康熙二十年云南平",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "耿精忠传",
+          "kind": "classic"
+        }
+      ],
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "吴三桂",
+            "personId": "wu-sangui"
+          }
+        ]
+      }
+    }
+  ],
   "sources": [
     {
       "work": "清史稿",

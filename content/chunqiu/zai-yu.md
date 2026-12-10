@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - lu
+categories:
+  - confucian
+primary: confucian
 birthAccuracy: unknown
 death: -481
 deathAccuracy: approx

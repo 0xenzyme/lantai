@@ -11,9 +11,7 @@ categories:
   - outsider
 primary: monarch
 birthAccuracy: unknown
-death: 1172
-deathAccuracy: approx
-deathNote: 《南诏野史》《滇考》同记乾道八年（1172）禅位为僧，子智兴立，《滇载记》记智兴以乾道八年立；以禅位之年系年，非寿数；生年无载。
+deathAccuracy: unknown
 title: 大理国王，智兴之父
 tags:
   - 云南
@@ -85,6 +83,7 @@ experiences:
       - work: 滇考
         part: 卷上·大理国
         kind: classic
+    personalActivity: true
 ---
 
 段正兴又名易长，是段正严之子。《南诏野史》记正严在位三十九年后，因诸子内争外叛禅位为僧，正兴继立；《滇载记》《滇考》则记正严在位四十年，并将正兴嗣位系于绍兴十七年（1147）。三种记载对正严在位年数差一年，但都把正兴的继位放在绍兴十七年。原典没有正兴的生年、成长或即位前经历；能确认的是父子继承关系和继位节点，不能据此补写早年事迹。

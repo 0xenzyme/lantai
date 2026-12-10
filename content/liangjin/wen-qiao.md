@@ -29,6 +29,27 @@ sources:
   - work: 晋书
     part: 成帝纪
     kind: classic
+experiences:
+  - id: wangdun-zhiluan
+    label: 王敦之乱
+    yearAccuracy: unknown
+    event: wangdun-zhiluan
+    note: 王敦两度犯阙，明帝太宁二年讨平，敦党悉平；皇权与门阀方镇以武力再平衡
+    sources: &a1
+      - work: 晋书
+        part: 温峤传
+        kind: classic
+      - work: 晋书
+        part: 成帝纪
+        kind: classic
+    personalActivity: true
+  - id: sujun-zhiluan
+    label: 苏峻之乱
+    yearAccuracy: unknown
+    event: sujun-zhiluan
+    note: 苏峻战死，咸和四年二月余党败灭，成帝反正；台城宫阙焚毁，陶侃、郗鉴、温峤论功分镇，庾亮外镇芜湖
+    sources: *a1
+    personalActivity: true
 ---
 
 温峤字太真，为司徒温羡弟之子，父亲温憺曾任河东太守。他少时聪敏博学，十七岁时州郡征召皆未应命；后来任司隶都官从事，举奏颇有声望却聚敛财物的庾敳，令京都肃然。刘琨的妻子是温峤的从母，受刘琨礼遇，先后任参军、从事中郎、上党太守，随军讨石勒，屡有战功。晋室南渡、元帝初镇江左时，刘琨遣他奉表劝进；温峤向元帝陈述刘琨忠诚与晋祚未绝，受到器重，并与王导、周顗、谢鲲、庾亮等相善。

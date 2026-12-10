@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - song
+categories:
+  - chancellor
+primary: chancellor
 birth: 1083
 birthAccuracy: approx
 birthNote: 生年无明载。《宋史·卷474》卒，年七十五（raw/宋/宋史/卷474.md:27），本纪绍兴二十七年三月辛卯万俟禼卒（raw/宋/宋史/卷031.md:127），虚岁上推约生于 1083，非明记。

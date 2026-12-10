@@ -14,6 +14,9 @@ place: 凉州
 placeNow: 今甘肃武威
 polity:
   - mongol
+people:
+  - kuo-duan
+  - ba-si-ba
 result: 萨迦班智达与阔端议定归附之约，吐蕃纳入蒙古治下，政教格局由此立基
 sources:
   - work: 萨迦世系史

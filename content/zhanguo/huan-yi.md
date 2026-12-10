@@ -9,9 +9,7 @@ polity:
 categories:
   - general
 birthAccuracy: unknown
-death: -233
-deathAccuracy: approx
-deathNote: 《資治通鑑》卷006始皇帝十四年（前233）直記桓齮伐趙並在宜安受李牧擊敗；《史記·秦始皇本紀》亦記十四年桓齮定平陽、武城。前233僅為本人末見活動年，原典不載卒年或壽數。
+deathAccuracy: unknown
 title: 秦将，攻赵平阳、宜安
 tags:
   - 秦国
@@ -66,6 +64,7 @@ experiences:
       - work: 資治通鑑
         part: 卷006
         kind: classic
+    personalActivity: true
 ---
 
 桓齮生年、乡里史书均不载。秦王政十年（前237年），相国吕不韦坐嫪毐案免，桓齮于此时被任为将军。《秦始皇本纪》在吕不韦免相之后紧记"桓齮为将军"，他登上秦军前线将领之位，正当秦国政令由相府收归王室的转折点，自此成为秦王政攻伐赵、燕诸战中的主力将领之一。

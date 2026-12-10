@@ -18,6 +18,7 @@ import { checkCollectionGaps } from '../pipeline/collections-cli';
 import { EVENT_TEMPLATE, formatEventIndex, formatEventMarkdown, parseEventMarkdown } from '../pipeline/event-md';
 import { formatPersonMarkdown, parsePersonMarkdown } from '../pipeline/person-md';
 import { loadPipeline } from '../pipeline/load';
+import { validateCollectionDetail, validatePersonDetail } from '../src/contract';
 import { lintEventMarkdownFiles } from '../pipeline/events-cli';
 import {
   lintCollections,
@@ -29,7 +30,7 @@ import {
   mergeTopicRelations,
 } from '../pipeline/lint';
 import type { PipelineData, RegistryEvent, RegistryPerson, TopicDraft } from '../pipeline/types';
-import type { RegistryCollection } from '../src/types';
+import { FAMILY_COLLECTION_TAG, type RegistryCollection } from '../src/types';
 
 const source = { work: '史记', part: '孔子世家', kind: 'classic' as const };
 
@@ -597,6 +598,74 @@ test('Collection 扩展字段往返，并分别编译正式成员和关联人物
   }
 });
 
+test('世家分组保留可选成员归组；人物可同时是本族成员及另一家的姻亲', () => {
+  const listed = collection({
+    tags: [FAMILY_COLLECTION_TAG],
+    memberGroups: [{ id: 'branch', name: '一支', basis: '本传记载。', sources: [source] }],
+    members: [
+      { id: 'test-person', order: 1, groupId: 'branch' },
+      { id: 'other-person', order: 2 },
+    ],
+  });
+  const linked = collection({
+    id: 'another-family',
+    tags: [FAMILY_COLLECTION_TAG],
+    members: [
+      { id: 'other-person', order: 1 },
+      { id: 'third-person', order: 2 },
+    ],
+    relatedPeople: [{ id: 'test-person', role: '姻亲' }],
+  });
+  const ordinary = collection({ id: 'ordinary' });
+  const library = data({
+    collections: new Map([listed, linked, ordinary].map((item) => [item.id, item])),
+    people: new Map(['test-person', 'other-person', 'third-person', 'outside'].map((id) => [id, person({ id })])),
+  });
+  const parsed = parseCollectionMarkdown(formatCollectionMarkdown(listed), 'test-series.md');
+  assert.deepEqual(parsed.messages, []);
+  assert.deepEqual(parsed.collection, listed);
+  assert.deepEqual(lintCollections(library), []);
+  const [detail] = compileCollectionDetails(library, []);
+  assert.deepEqual(detail.memberGroups, listed.memberGroups);
+  assert.deepEqual(validateCollectionDetail(detail), []);
+  const [, summary] = compileCollectionSummaries(library);
+  assert.deepEqual(summary.memberIds, ['other-person', 'third-person']);
+  assert.equal(summary.memberCount, 2);
+  const people = compilePersonDetails(library, []);
+  const both = people.find((p) => p.id === 'test-person')!;
+  assert.deepEqual(both.collections, ['another-family', 'ordinary', 'test-series']);
+  assert.deepEqual(both.familyLinks, [
+    { collectionId: linked.id, kind: 'related', role: '姻亲' },
+    { collectionId: listed.id, kind: 'member' },
+  ]);
+  assert.deepEqual(validatePersonDetail(both), []);
+  assert.ok(
+    validatePersonDetail({ ...both, familyLinks: [{ collectionId: linked.id, kind: 'related', role: '' }] }).length,
+  );
+  assert.equal(people.find((p) => p.id === 'outside')?.familyLinks, undefined);
+});
+
+test('重复、空置或未声明的成员分组不能通过登记和详情校验', () => {
+  const group = { id: 'empty', name: '一支', basis: '本传记载。', sources: [source] };
+  const input = collection({
+    memberGroups: [group, group],
+    members: [
+      { id: 'test-person', order: 1, groupId: 'absent' },
+      { id: 'other-person', order: 2 },
+    ],
+  });
+  const library = data({
+    collections: new Map([[input.id, input]]),
+    people: new Map(input.members.map(({ id }) => [id, person({ id })])),
+  });
+  const [detail] = compileCollectionDetails(library, []);
+  for (const problems of [lintCollections(library).map((m) => m.message), validateCollectionDetail(detail)]) {
+    assert.ok(problems.includes('重复成员分组 empty'));
+    assert.ok(problems.includes('成员 test-person 引用不存在的分组 absent'));
+    assert.ok(problems.includes('成员分组 empty 没有成员'));
+  }
+});
+
 test('旧 Collection 不输出未声明的扩展字段或空搜索词', () => {
   const input = collection({ name: '测试人物', aliases: ['测试'] });
   const library = data({
@@ -717,6 +786,41 @@ test('关系主键按方向区分，note 合并且冲突定义报错', () => {
   assert.equal(mergeTopicRelations([directed, missing]).relations[0].since, 730);
 });
 
+test('跨专题亲缘保留出处，不创造专题席位；群像可以反向引用', () => {
+  const parentTopic = { ...topic([]), people: [{ id: 'test-person', lane: 'first' }] };
+  const childTopic = {
+    ...topic([]),
+    meta: { ...topic([]).meta, id: 'later' },
+    people: [{ id: 'other-person', lane: 'second' }],
+  };
+  const topics = [parentTopic, childTopic];
+  const kin = { source: 'test-person', target: 'other-person', note: '前者为后者之父。', citation: '某书·某传' };
+  const result = mergeTopicRelations(topics, [kin]);
+  assert.deepEqual(result.messages, []);
+  assert.deepEqual(result.relations[0].notes, ['前者为后者之父。（某书·某传）']);
+  assert.deepEqual(result.relations[0].topicIds, []);
+  assert.equal(result.relations[0].directed, false);
+  const input = collection({ relations: [{ source: kin.target, target: kin.source, type: 'kin' }] });
+  const people = new Map([person(), person({ id: 'other-person' })].map((p) => [p.id, p]));
+  assert.equal(
+    lintCollections(data({ topics, people, crossTopicKin: [kin], collections: new Map([[input.id, input]]) })).some(
+      (entry) => entry.message.includes('无法解析'),
+    ),
+    false,
+  );
+  assert.match(
+    mergeTopicRelations(topics, [kin, { ...kin, source: kin.target, target: kin.source }]).messages[0].message,
+    /重复/,
+  );
+  assert.match(mergeTopicRelations(topics, [{ ...kin, citation: '' }]).messages[0].message, /出处/);
+  assert.match(mergeTopicRelations(topics, [{ ...kin, target: 'missing' }]).messages[0].message, /已登记/);
+  assert.match(
+    mergeTopicRelations([{ ...parentTopic, people: [...parentTopic.people, ...childTopic.people] }], [kin]).messages[0]
+      .message,
+    /共同专题/,
+  );
+});
+
 test('Collection directed 关系拒绝反向引用，不静默改写方向', () => {
   const directed = topic([{ source: 'test-person', target: 'other-person', type: 'mentor', note: '明确授受' }]);
   const people = new Map([person(), person({ id: 'other-person' })].map((item) => [item.id, item]));
@@ -782,6 +886,25 @@ test('无专题时代按政权时间窗与建国者去重排序，排除跨朝�
       death: undefined,
       deathAccuracy: 'unknown',
     }),
+    person({
+      id: 'active',
+      polity: ['mongol'],
+      birth: undefined,
+      death: undefined,
+      birthAccuracy: 'unknown',
+      deathAccuracy: 'unknown',
+      experiences: [
+        {
+          id: 'participate',
+          label: '亲历会战',
+          personalActivity: true,
+          event: 'battle',
+          yearAccuracy: 'unknown',
+          note: '亲历会战',
+          sources: [source],
+        },
+      ],
+    }),
     person({ id: 'outside', polity: ['test'] }),
   ];
   const draft = topic([]);
@@ -800,14 +923,15 @@ test('无专题时代按政权时间窗与建国者去重排序，排除跨朝�
       ],
     ]),
     people: new Map(people.map((p) => [p.id, p])),
+    events: new Map([['battle', event()]]),
     topics: [draft],
   });
   const [mongol, withTopic, empty] = compileEraDetails(library, [compileTopic(library, 'test')], []);
   assert.deepEqual(
     mongol.people.map((p) => p.id),
-    ['founder', 'earliest', 'also-founder', 'undated'],
+    ['founder', 'earliest', 'also-founder', 'active', 'undated'],
   );
-  assert.equal(mongol.personCount, 4);
+  assert.equal(mongol.personCount, 5);
   assert.deepEqual(
     withTopic.people.map((p) => p.id),
     ['founder'],

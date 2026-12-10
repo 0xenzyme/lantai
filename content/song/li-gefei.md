@@ -12,9 +12,7 @@ categories:
 primary: literature
 birthAccuracy: unknown
 birthNote: 本传不载生年，卒云「年六十一」而卒年不可系年，故不逆推生年。
-death: 1102
-deathAccuracy: approx
-deathNote: 本传「以党籍罢，卒，年六十一」，无卒年。《宋史·徽宗纪》崇宁元年九月己亥籍元祐及元符末党人百有二十人刻石端礼门，《续资治通鉴》卷八十八同，坐党籍罢当在是时，以罢年为活动下限，非寿数。原稿系绍圣元年（1094），然本传其后尚有校书郎、礼部员外郎诸任，故移。
+deathAccuracy: unknown
 title: 以文章受知苏轼，撰洛阳名园记，李清照之父
 tags:
   - 北宋
@@ -142,6 +140,7 @@ experiences:
       - work: 續資治通鑑
         part: 卷八十八
         kind: classic
+    personalActivity: true
 ---
 
 李格非，字文叔，济南人。史书称他幼时“俊警异甚”。当时有司以诗赋取士，他却用意经学，著《礼记说》至数十万言，遂登进士第。初调冀州司户参军，试学官，为郓州教授。郡守见他贫，欲使兼他官；格非只答“谢不可”，史传没有另载其故。

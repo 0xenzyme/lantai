@@ -12,6 +12,9 @@ yearAccuracy: exact
 yearNote: 辽史道宗本纪系咸雍九年（1063）秋，涅鲁古伏诛，重元出走死。
 polity:
   - liao
+people:
+  - yelv-hongji
+  - yelv-renxian
 result: 皇太叔重元父子作乱败死，契丹宗室逼主之谋自是而绝
 tags:
   - civil-war

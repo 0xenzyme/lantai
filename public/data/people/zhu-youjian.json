@@ -419,11 +419,28 @@
       "topicIds": [
         "ming"
       ]
+    },
+    {
+      "source": "zhu-youjian",
+      "target": "wu-zongda",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "崇祯三年六月，庄烈帝命吴宗达以礼部尚书兼东阁大学士，预机务。（明史卷23·庄烈帝本纪一）"
+      ],
+      "topicIds": [
+        "ming"
+      ]
     }
   ],
   "events": [
     {
       "id": "jiashen-zhibian",
+      "activityDate": {
+        "year": 1644,
+        "yearAccuracy": "exact",
+        "yearNote": "崇祯十七年三月丁未。"
+      },
       "roles": [
         "commander"
       ]
@@ -431,6 +448,57 @@
   ],
   "collections": [
     "modai-huangdi"
+  ],
+  "experiences": [
+    {
+      "id": "jiashen-zhibian",
+      "label": "甲申之变",
+      "yearAccuracy": "unknown",
+      "event": "jiashen-zhibian",
+      "note": "崇祯死于万岁山，北京的明朝朝廷结束",
+      "sources": [
+        {
+          "work": "明史",
+          "part": "卷23·本纪第二十三·庄烈帝本纪",
+          "kind": "classic"
+        },
+        {
+          "work": "明史",
+          "part": "卷24·本纪第二十四·崇祯十五年至十六年",
+          "kind": "classic"
+        },
+        {
+          "work": "明史",
+          "part": "卷24·本纪第二十四·崇祯十七年",
+          "kind": "classic"
+        },
+        {
+          "work": "明史",
+          "part": "卷259·列传第一百四十七·袁崇焕传",
+          "kind": "classic"
+        },
+        {
+          "work": "明史",
+          "part": "卷309·列传第一百九十七·流贼传·李自成",
+          "kind": "classic"
+        },
+        {
+          "work": "清史稿",
+          "part": "卷4·世祖本纪一",
+          "kind": "classic"
+        }
+      ],
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "北京",
+            "kind": "place",
+            "id": "beijing"
+          }
+        ]
+      }
+    }
   ],
   "sources": [
     {

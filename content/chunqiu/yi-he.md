@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - qin
+categories:
+  - medicine
+primary: medicine
 birthAccuracy: unknown
-death: -541
-deathAccuracy: approx
-deathNote: 卒年不详。以《春秋左传正义》鲁昭公元年（前541）出诊事作活动下限，非寿数。
+deathAccuracy: unknown
 title: 秦医，论六气
 sources:
   - work: 春秋左傳正義
@@ -31,6 +32,7 @@ experiences:
       - work: 國語
         part: 晉語八·醫和視平公疾
         kind: classic
+    personalActivity: true
   - id: discusses-illness-with-zhao-wu
     label: 与赵文子讨论君主的病与辅政之责
     year: -541
@@ -43,6 +45,7 @@ experiences:
       - work: 國語
         part: 晉語八·醫和視平公疾
         kind: classic
+    personalActivity: true
 ---
 
 医和是秦国的医生。前541年，晋平公患病，晋国向秦国求医，秦景公派医和诊视。《左传》记他判断病势不可治，称病“近女室，疾如蛊”。他解释这不是鬼祟或饮食所致，而是“惑以丧志”，把病情和君主生活失节、心志迷乱联系起来。

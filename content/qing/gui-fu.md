@@ -6,16 +6,28 @@ profile: full
 gender: male
 polity:
   - qing
+categories:
+  - classics
+primary: classics
 birthAccuracy: unknown
 birthPlaceId: qufu
-death: 1790
-deathAccuracy: approx
-deathNote: 生卒不详。清史稿卷481作乾隆五十五年（1790）进士，选云南永平县知县，卒于官；今以该年为活动下限系年，非寿数。raw/清/清史稿/卷481.md:449
+deathAccuracy: unknown
 title: 说文义证作者
 sources:
   - work: 清史稿
     part: 卷481·儒林传二·桂馥
     kind: classic
+experiences:
+  - id: year-1790-record
+    label: 中进士，选永平县知县
+    year: 1790
+    yearAccuracy: exact
+    personalActivity: true
+    note: 乾隆五十五年考中进士，选任云南永平县知县。
+    sources:
+      - work: 清史稿
+        part: 卷481
+        kind: classic
 ---
 
 桂馥，字冬卉，曲阜人。乾隆五十五年进士，选云南永平县知县，卒于官。本传说他博涉群书，尤潜心小学、精通声义；他认为“不通经不足致用，训诂不明不足通经”，将经学与小学训诂相贯通。

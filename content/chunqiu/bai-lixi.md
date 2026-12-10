@@ -9,9 +9,7 @@ polity:
 categories:
   - official
 birthAccuracy: unknown
-death: -621
-deathAccuracy: approx
-deathNote: 卒年不详。相秦穆公，与穆公相始终的记载居多，取穆公卒年为活动下限。
+deathAccuracy: unknown
 title: 秦穆公大夫，五羖大夫
 tags:
   - 秦国
@@ -22,6 +20,17 @@ sources:
   - work: 史记
     part: 秦本纪
     kind: classic
+experiences:
+  - id: jin-mie-guoyu
+    label: 假道伐虢
+    yearAccuracy: unknown
+    event: jin-mie-guoyu
+    note: 晋灭虢还师袭灭虞，虢虞俱亡，晋控崤函、拓地至黄河北岸
+    sources:
+      - work: 史记
+        part: 秦本纪
+        kind: classic
+    personalActivity: true
 ---
 
 百里奚早年的仕履辗转。《史记·秦本纪》记他曾困于齐，在铚地乞食；蹇叔收留后，他一度想事齐君无知，后赴周，以养牛求仕于周王子穨。穨将任用他时，蹇叔又劝他离去，百里奚因此避过祸患。后来他在虞为大夫，蹇叔也劝他不要贪恋虞君之禄；百里奚自承想留取爵禄，没有听从，终于随虞君被晋俘获。

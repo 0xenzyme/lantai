@@ -92,7 +92,7 @@ export function auditPeople(
   filterTopic?: string,
   options: { includePeople?: boolean } = {},
 ): AuditReport {
-  const mergedRelations = mergeTopicRelations(data.topics).relations;
+  const mergedRelations = mergeTopicRelations(data.topics, data.crossTopicKin).relations;
 
   // 1. 统计各人物在各专题中的出现
   const personTopics = new Map<string, string[]>();

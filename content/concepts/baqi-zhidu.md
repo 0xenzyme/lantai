@@ -32,6 +32,8 @@ evolution:
     note: 汉军先分左右二旗，又分为四旗，到此时编足八旗。
 events:
   - baqi-zhidu-queli
+collections:
+  - kai-guo-huang-di
 sources:
   - work: 清史稿
     part: 卷一·太祖本纪

@@ -1,0 +1,52 @@
+{
+  "id": "zhang-shuye",
+  "name": "张叔夜",
+  "display": "张叔夜",
+  "birth": 1065,
+  "birthAccuracy": "approx",
+  "death": 1127,
+  "deathAccuracy": "exact",
+  "birthNote": "据本传卒年及所载享年按虚岁逆推，约生于1065年。",
+  "deathNote": "本传记靖康城陷后被押北行，卒于过界河次日，年六十三。",
+  "title": "海州知州，设伏招降宋江",
+  "categories": [
+    "official"
+  ],
+  "primary": "official",
+  "polity": [
+    "song"
+  ],
+  "gender": "male",
+  "contractVersion": 1,
+  "profile": "brief",
+  "topics": [
+    {
+      "id": "song",
+      "title": "宋",
+      "lane": "general"
+    }
+  ],
+  "relations": [
+    {
+      "source": "song-jiang",
+      "target": "zhang-shuye",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "宋江趋海州，张叔夜伏兵近城、焚其舟船，擒其副手，宋江投降。（宋史卷三百五十三·张叔夜传）"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    }
+  ],
+  "events": [],
+  "collections": [],
+  "sources": [
+    {
+      "work": "宋史",
+      "part": "卷三百五十三·张叔夜传；卷二十二·徽宗纪",
+      "kind": "classic"
+    }
+  ]
+}

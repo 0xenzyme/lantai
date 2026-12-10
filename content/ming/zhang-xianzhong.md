@@ -31,6 +31,20 @@ sources:
   - work: 清史稿
     part: 卷4·世祖本纪一
     kind: classic
+experiences:
+  - id: zhangxianzhong-daxi
+    label: 张献忠与大西政权
+    yearAccuracy: unknown
+    event: zhangxianzhong-daxi
+    note: 献忠据成都称制，三年而灭；蜀地残破，一时为甚
+    sources:
+      - work: 明史
+        part: 流贼传
+        kind: classic
+      - work: 清史稿
+        part: 卷4·世祖本纪一
+        kind: classic
+    personalActivity: true
 ---
 
 张献忠为延安卫柳树涧人，《明史》称他与李自成同岁，但没有给出公历年份。年轻时他在延绥镇当兵，犯法当斩，主将陈洪范因其相貌替他向总兵王威求情；获释后逃离军伍。崇祯三年，陕西贼起，王嘉胤据府谷、陷河曲，张献忠以米脂十八寨响应王嘉胤，自称“八大王”。次年王自用聚三十六营，献忠与高迎祥、罗汝才、马守应等为渠帅。其后陕西、河南、湖广、四川及江北数千里受兵，献忠与李自成势力相抗、各营或分或合，声势渐盛。

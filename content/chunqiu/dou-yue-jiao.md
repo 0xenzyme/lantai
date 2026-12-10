@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - chu
+categories:
+  - qingshi
+primary: qingshi
 birthAccuracy: unknown
-death: -605
-deathAccuracy: approx
-deathNote: 《春秋左傳正義》卷21于鲁宣公四年（前605）记斗越椒率若敖氏与楚庄王战，随后若敖氏被灭；传文未明说其个人死日，此年只作本人活动下限，非寿数。
+deathAccuracy: unknown
 title: 楚令尹，若敖氏之乱首领
 sources:
   - work: 春秋左傳正義
@@ -37,6 +38,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷21
         kind: classic
+    personalActivity: true
   - id: douyuejiao-gaohu
     label: 皋浒之战
     year: -605
@@ -46,6 +48,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷21
         kind: classic
+    personalActivity: true
 ---
 
 斗越椒在传文中也称斗椒、子越，皋浒之战时称伯棼。他是楚司马子良之子，属于若敖氏；子文是子良之兄，因而是他的伯父。子良生下越椒后，子文根据他的形貌与声气，断言他“熊虎之状而豺狼之声”，若不除掉，若敖氏将被灭，并以“狼子野心”作比。子良没有答应。子文临终时又召集族人，提醒他们等越椒掌政就要尽快离开；他还哀叹若敖氏的鬼魂将挨饿。子文在越椒出生后和临终前两度提出家族将因他受祸，留下了这场冲突的预警。

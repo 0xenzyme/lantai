@@ -9,6 +9,10 @@
   "birthNote": "清史稿卷482载道光元年（1821）卒、年四十七；依虚岁由卒年逆推，约生于1775，非原文直载。raw/清/清史稿/卷482.md:81",
   "title": "嘉庆朝汉学家",
   "bio": "字支海，福建闽县人。嘉庆十二年举人。洽闻强识，笃志汉学。阮元督粤，聘纂《广东通志》。游浙，巡抚陈若霖为刻其《经解》及论辨文字四卷，名《何氏学》。道光元年卒，年四十七。",
+  "categories": [
+    "classics"
+  ],
+  "primary": "classics",
   "polity": [
     "qing"
   ],
@@ -22,7 +26,32 @@
       "lane": "literati"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "chen-shouqi",
+      "target": "he-zhiyun",
+      "type": "contact",
+      "directed": false,
+      "notes": [
+        "《清史稿》卷482：「治運與壽祺友」。何治运与陈寿祺相友，陈寿祺以失去问学的朋友为憾。"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "he-zhiyun",
+      "target": "ruan-yuan",
+      "type": "contact",
+      "directed": false,
+      "notes": [
+        "《清史稿》卷482：「粵督阮元嘗聘纂廣東通志」。阮元聘何治运参与编纂《广东通志》。"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [
@@ -30,6 +59,12 @@
       "work": "清史稿",
       "part": "卷482·儒林传三·陈寿祺附何治运",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "阮元",
+      "personId": "ruan-yuan"
     }
   ]
 }

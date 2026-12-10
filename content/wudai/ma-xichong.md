@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - shiguo
+categories:
+  - monarch
+primary: monarch
 birth: 912
 birthAccuracy: approx
 birthNote: 《十国春秋》卷069引《青箱杂记》解石谶，称马希崇生于壬申；按他在 947 年已任军职、956 年仍在世，姑系 912 年，来源为杂记，非本传确年。

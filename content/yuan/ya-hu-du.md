@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - yuan
+categories:
+  - royal-kin
+primary: royal-kin
 birthAccuracy: unknown
-death: 1307
-deathAccuracy: approx
-deathNote: 卒年不详，取1307年为活动年（非寿数）。依据「牙忽都，至元二十一年封，大德十一年進封楚王」（raw/元/元史/卷108.md:509）
+deathAccuracy: unknown
 title: 睿宗庶裔，楚王忠谨
 tags:
   - 元
@@ -31,12 +32,15 @@ experiences:
         kind: classic
   - id: ya-hu-chu-wang
     label: 进封楚王
-    yearAccuracy: unknown
+    yearAccuracy: approx
     note: 武宗即位进封。
     sources:
       - work: 元史
         part: 列传第五·牙忽都
         kind: classic
+    year: 1307
+    yearNote: 据至元二十一年的记载系年。
+    personalActivity: true
 ---
 
 祖父拨绰，睿宗庶子也。牙忽都年十三，世祖命袭祖父统军。至元十二年从北安王北征，失列吉遣人诱胁之，牙忽都不从；后为脱帖木儿生致、失列吉拘系，困辱备至，潜结赤斤帖木儿乱阵得脱，见帝须发尽白，帝闵之厚赏。

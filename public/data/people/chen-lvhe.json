@@ -1,0 +1,76 @@
+{
+  "id": "chen-lvhe",
+  "name": "陈履和",
+  "display": "陈履和",
+  "birthAccuracy": "unknown",
+  "death": 1825,
+  "deathAccuracy": "exact",
+  "birthNote": "所据序、行略不载本人生年。",
+  "deathNote": "萧元桂于道光六年丙戌（1826）作序，记陈履和前一年乙酉卒于东阳。",
+  "title": "为老师崔述校刊遗书的石屏门人",
+  "categories": [
+    "historian"
+  ],
+  "primary": "historian",
+  "polity": [
+    "qing"
+  ],
+  "gender": "male",
+  "contractVersion": 1,
+  "profile": "brief",
+  "topics": [
+    {
+      "id": "qing",
+      "title": "清",
+      "lane": "literati"
+    }
+  ],
+  "relations": [
+    {
+      "source": "cui-shu",
+      "target": "chen-lvhe",
+      "type": "mentor",
+      "directed": true,
+      "notes": [
+        "陈履和《崔东壁先生行略》自述在京师旅舍获读《考信录》后“请师事焉”；《三代考信录陈序》以受业门人署款。"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    }
+  ],
+  "events": [],
+  "collections": [],
+  "experiences": [
+    {
+      "id": "chen-lvhe-baishi",
+      "label": "在京师拜崔述为师",
+      "year": 1792,
+      "yearAccuracy": "exact",
+      "note": "自序记乾隆壬子岁在京师受业；行略说明他在旅舍读到崔述的考信录，执弟子礼，两月有余。",
+      "sources": [
+        {
+          "work": "崔东壁遗书",
+          "part": "三代考信录陈序、崔东壁先生行略",
+          "kind": "classic"
+        }
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "崔述",
+            "personId": "cui-shu"
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "work": "崔东壁遗书",
+      "part": "三代考信录陈序、崔东壁先生行略、萧元桂序",
+      "note": "国图藏本影印：https://commons.wikimedia.org/wiki/File:NLC511-13052647-71926_崔東壁遺書.pdf",
+      "kind": "classic"
+    }
+  ]
+}

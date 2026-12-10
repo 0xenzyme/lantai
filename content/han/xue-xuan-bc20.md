@@ -12,9 +12,7 @@ categories:
 primary: chancellor
 birthAccuracy: unknown
 birthNote: 生年不详
-death: -20
-deathAccuracy: approx
-deathNote: 《汉书·薛宣朱博传》鸿嘉元年（前 20）册免，「君为丞相，出入六年」；后复征复爵，坐善淳于长罢，卒于家，卒年无确载。取免相之年为活动下限，非寿数。
+deathAccuracy: unknown
 activePlaces:
   - changan
 title: 东海循吏，以文法至丞相
@@ -85,6 +83,7 @@ experiences:
       - work: 汉书
         part: 卷083·薛宣朱博传
         kind: classic
+    personalActivity: true
 ---
 
 薛宣，字赣君，东海郯人。少为廷尉书佐都船狱史。后以大司农斗食属察廉，补不其丞。琅邪太守赵贡行县，见宣，甚说其能，从宣历行属县，还至府，令妻子与相见，戒曰：「赣君至丞相，我两子亦中丞相史。」察宣廉，迁乐浪都尉丞；幽州刺史举茂材，为宛句令。大将军王凤闻其能，荐宣为长安令，治果有名，以明习文法诏补御史中丞。

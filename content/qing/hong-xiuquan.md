@@ -25,6 +25,17 @@ sources:
   - work: 清史稿
     part: 洪秀全传
     kind: classic
+experiences:
+  - id: taiping-qiyi
+    label: 金田起事
+    yearAccuracy: unknown
+    event: taiping-qiyi
+    note: 克复江宁，江南平
+    sources:
+      - work: 清史稿
+        part: 洪秀全传
+        kind: classic
+    personalActivity: true
 ---
 
 洪秀全，广东花县人。科举失意后，他以演卜往来粤、湘，师事朱九畴所倡的上帝会；朱九畴死后，会众推他为教主。官府搜捕时，他赴香港入耶稣教，旋与冯云山前往广西桂平传教。

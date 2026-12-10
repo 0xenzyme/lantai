@@ -10,6 +10,10 @@
   "tags": [
     "元"
   ],
+  "categories": [
+    "consort"
+  ],
+  "primary": "consort",
   "polity": [
     "yuan"
   ],
@@ -23,7 +27,44 @@
       "lane": "consort"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "ba-bu-sha",
+      "target": "yi-linzhiban",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "八不沙在明宗即位前便侍其邸，生宁宗懿璘质班。（《元史》卷114）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
+    },
+    {
+      "source": "ba-bu-sha",
+      "target": "bu-da-shi-li",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "文宗皇后卜答失里与宦者拜住合谋杀明宗皇后八不沙。（《元史》卷114）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
+    },
+    {
+      "source": "ba-bu-sha",
+      "target": "he-shila",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "八不沙为明宗皇后，早在明宗即位之前已侍其王邸。（《元史》卷114）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "experiences": [
@@ -40,7 +81,15 @@
           "part": "后妃一",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "懿璘质班",
+            "personId": "yi-linzhiban"
+          }
+        ]
+      }
     },
     {
       "id": "ning-hui-si",
@@ -70,7 +119,15 @@
           "part": "后妃一",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "卜答失里",
+            "personId": "bu-da-shi-li"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -78,6 +135,16 @@
       "work": "元史",
       "part": "后妃一",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "懿璘质班",
+      "personId": "yi-linzhiban"
+    },
+    {
+      "text": "卜答失里",
+      "personId": "bu-da-shi-li"
     }
   ]
 }

@@ -6,10 +6,12 @@ profile: full
 gender: female
 polity:
   - yuan
+categories:
+  - consort
+primary: consort
 birthAccuracy: unknown
-death: 1309
-deathAccuracy: approx
-deathNote: 卒年不详，取1309年为活动年（非寿数）。依据「大德三年十月，立為后」（raw/元/元史/卷114.md:46）
+deathAccuracy: unknown
+deathNote: 《元史·后妃传》记后世追尊祔庙，未记其卒年。
 title: 成宗元妃，追尊皇后
 sources:
   - work: 元史
@@ -17,6 +19,7 @@ sources:
     kind: classic
 experiences:
   - id: shi-lian-da-li-empress
+    personalActivity: true
     label: 立为成宗皇后
     year: 1299
     yearAccuracy: exact

@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - shiguo
+categories:
+  - monarch
+primary: monarch
 birth: 887
 birthAccuracy: exact
 birthNote: 《十国春秋》卷079记光启三年（887）十一月生于杭州东院；《新五代史》卷67记卒于天福六年、年五十五，与该生年相合。

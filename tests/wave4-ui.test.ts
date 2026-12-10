@@ -74,11 +74,26 @@ test('制度与概念目录页 (/concepts) 支持搜索精确优先、类别/朝
   assert.match(selectionOnly, /\/concepts\/keju-zhi/);
   assert.doesNotMatch(selectionOnly, /\/concepts\/qingmiao-yifa/);
 
-  // 排序：events vs name
-  const byName = conceptsDirectory(lib, '?sort=name');
-  assert.ok(byName.indexOf('/concepts/junxian-zhi') >= 0);
-  const byEvents = conceptsDirectory(lib, '?sort=events');
-  assert.ok(byEvents.indexOf('/concepts/junxian-zhi') < byEvents.indexOf('/concepts/lixue-xinxue'));
+  // 从实际展示的卡片验证排序；具体概念关联的事件会随内容增补。
+  const records = new Map(conceptIndex.concepts.map((concept) => [concept.id, concept]));
+  const displayed = (sort: 'name' | 'events') =>
+    [...conceptsDirectory(lib, `?sort=${sort}`).matchAll(/<h3><a href="\/concepts\/([^"]+)"/g)].map(([, id]) => {
+      const concept = records.get(id);
+      assert.ok(concept, `概念卡片应指向目录中的条目：${id}`);
+      return concept;
+    });
+  const names = displayed('name').map((concept) => concept.name);
+  assert.ok(names.length > 1);
+  assert.deepEqual(
+    names,
+    [...names].sort((a, b) => a.localeCompare(b, 'zh-CN')),
+  );
+  const eventCounts = displayed('events').map((concept) => concept.eventCount);
+  assert.ok(new Set(eventCounts).size > 1);
+  assert.deepEqual(
+    eventCounts,
+    [...eventCounts].sort((a, b) => b - a),
+  );
 });
 
 test('制度与概念详情页 (/concepts/:id) 渲染双栏人物对照、跨朝演变、关联事件群像、XSS 转义与兜底重试', async () => {

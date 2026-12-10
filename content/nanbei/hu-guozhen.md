@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - bei
+categories:
+  - consort-kin
+primary: consort-kin
 birth: 439
 birthAccuracy: approx
 birthNote: 生年无史料直书，由卒年与享年虚岁上推。据「神龟元年四月…十二日薨，年八十」raw/北朝/魏書/卷83下.md:59

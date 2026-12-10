@@ -40,6 +40,18 @@
       "topicIds": [
         "qing"
       ]
+    },
+    {
+      "source": "chen-huacheng",
+      "target": "niu-jian",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "《清史稿》卷372：「化成心如鐵石，士卒用命，民情固結入告」。吴淞守御时陈化成向牛鉴陈述战守，牛鉴奏报朝廷。"
+      ],
+      "topicIds": [
+        "qing"
+      ]
     }
   ],
   "events": [],
@@ -49,6 +61,12 @@
       "work": "清史稿",
       "part": "陈化成传",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "牛鉴",
+      "personId": "niu-jian"
     }
   ]
 }

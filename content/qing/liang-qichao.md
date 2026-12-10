@@ -26,6 +26,24 @@ sources:
   - work: 清史稿
     part: 梁启超传
     kind: classic
+experiences:
+  - id: wuxu-bianfa
+    label: 戊戌变法
+    yearAccuracy: unknown
+    event: wuxu-bianfa
+    note: 诏定国是，复垂帘训政
+    sources: &a1
+      - work: 清史稿
+        part: 梁启超传
+        kind: classic
+    personalActivity: true
+  - id: huguo-zhanzheng
+    label: 护国战争
+    yearAccuracy: unknown
+    event: huguo-zhanzheng
+    note: 洪宪帝制撤销，袁世凯死，帝制再遭失败
+    sources: *a1
+    personalActivity: true
 ---
 
 康有为弟子，主笔《时务报》，鼓吹维新；后倡新民说，为近代思想巨子。清史稿关于梁启超的记载散见编年和同代人列传，能直接串联的主要是受荐、参与新学以及政变后被列入拘捕对象等片段。卷464《李端棻传》回叙李端棻典试广东时赏识梁的才华，并以从妹妻之；本传称李端棻自此颇采纳梁的议论，常谈东西各国制度。这记的是李端棻对梁的赏识和两人交往，不足以推出梁的全部学术观点都由李端棻影响。

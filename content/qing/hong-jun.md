@@ -6,6 +6,10 @@ profile: full
 gender: male
 polity:
   - qing
+categories:
+  - diplomat
+  - official
+primary: diplomat
 birthAccuracy: unknown
 birthPlaceId: suzhou
 death: 1893

@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - lu
+categories:
+  - royal-kin
+primary: royal-kin
 birthAccuracy: unknown
 death: -662
 deathAccuracy: exact

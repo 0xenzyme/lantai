@@ -10,9 +10,7 @@ categories:
   - consort
   - regent
 birthAccuracy: unknown
-death: -265
-deathAccuracy: approx
-deathNote: 《史记·赵世家》孝成王元年记太后用事、长安君质齐；前265年为本人活动年，非卒年。
+deathAccuracy: unknown
 title: 赵孝成王母，摄政应齐质子之请
 tags:
   - 赵国
@@ -28,12 +26,15 @@ sources:
 experiences:
   - id: zhaoweihou-regent
     label: 孝成王新立时用事
-    yearAccuracy: unknown
+    yearAccuracy: approx
     note: 元年秦伐赵拔三城，王新立，太后主持国政。
     sources:
       - work: 史记
         part: 赵世家
         kind: classic
+    year: -265
+    yearNote: 据所引史籍的纪事先后系年。
+    personalActivity: true
   - id: zhaoweihou-juzhi
     label: 拒长安君质齐之议
     yearAccuracy: unknown

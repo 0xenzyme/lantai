@@ -6,10 +6,11 @@ profile: full
 gender: female
 polity:
   - wei-guo
+categories:
+  - consort
+primary: consort
 birthAccuracy: unknown
-death: -559
-deathAccuracy: approx
-deathNote: 《春秋左傳正義》卷32于鲁襄公十四年（前559）记定姜评卫献公出奔；前559年只作本人活动下限，非寿数，不是卒年。生卒均无明载。
+deathAccuracy: unknown
 title: 卫定公夫人
 sources:
   - work: 春秋左傳正義
@@ -49,6 +50,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷32
         kind: classic
+    personalActivity: true
 ---
 
 《左传》所见的定姜，主要在卫国几次君位与国政危机中发言。成公十四年，卫定公从晋国归来后，面对晋国派郤犨送回孙林父，想要推辞。传注称定姜是卫定公夫人。她先指出孙林父是“先君宗卿之嗣”，再提醒定公晋国已经为此请命，拒绝可能招来亡国之祸。她承认“虽恶之”，却认为不如接纳孙林父，以“安民而宥宗卿，不亦可乎？”定公与孙林父相见，恢复了他的地位。她着眼的不是替孙林父辩护，而是将宗卿继承身份和晋国之请放进卫国利害中权衡。

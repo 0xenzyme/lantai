@@ -6,6 +6,7 @@ export const RELATION_TYPE_NAMES: Record<string, string> = {
   'ruler-subject': '君臣',
   kin: '亲族',
   peer: '同僚',
+  contact: '交往',
   rival: '敌对',
   mentor: '师承',
 };
@@ -14,6 +15,7 @@ export const RELATION_COLORS: Record<string, { stroke: string; bg: string; text:
   'ruler-subject': { stroke: '#24527a', bg: '#eaf2f8', text: '#1b3e64' },
   mentor: { stroke: '#0d766e', bg: '#e6f7f5', text: '#08504a' },
   kin: { stroke: '#2e7d32', bg: '#edf7ed', text: '#1b5e20' },
+  contact: { stroke: '#517c77', bg: '#edf5f3', text: '#32534f' },
   peer: { stroke: '#5e4b8b', bg: '#f3effa', text: '#43347c' },
   rival: { stroke: '#b91c1c', bg: '#fef2f2', text: '#991b1b' },
 };
@@ -88,8 +90,10 @@ export function simulateLocalGraphLayout(
 
   if (!isDense) {
     // 少量节点（如李白）：单圈均匀排布，留足弹簧拉力
+    // 仅一两位关联人物时横排，避免纵向窄图按列宽放大到一屏以外。
+    const startAngle = otherNodes.length <= 2 ? 0 : -Math.PI / 2;
     otherNodes.forEach((node, i) => {
-      const angle = (i / Math.max(1, otherNodes.length)) * Math.PI * 2 - Math.PI / 2;
+      const angle = startAngle + (i / otherNodes.length) * Math.PI * 2;
       const dist = Math.min(width * 0.35, height * 0.35);
       node.x = cx + Math.cos(angle) * dist;
       node.y = cy + Math.sin(angle) * dist;

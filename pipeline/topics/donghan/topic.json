@@ -775,6 +775,14 @@
     {
       "id": "cai-wenji",
       "lane": "scholar"
+    },
+    {
+      "id": "zheng-zhong-dasinong",
+      "lane": "scholar"
+    },
+    {
+      "id": "xun-shuang",
+      "lane": "scholar"
     }
   ],
   "relationTypes": [
@@ -2231,7 +2239,7 @@
       "source": "yuan-shao",
       "target": "yuan-shu",
       "type": "kin",
-      "note": "从兄弟，各结党援相图，兄弟反目"
+      "note": "《三国志》正文称袁术为袁绍从弟；裴注引《魏书》另称袁绍是袁逢庶子，出后伯父袁成。两说并存。（三国志卷六·袁绍、袁术传及裴注）"
     },
     {
       "source": "sun-ce",
@@ -5433,6 +5441,24 @@
       "target": "ren-guang",
       "type": "peer",
       "note": "王郎兵起河北郡县莫不奉迎，唯和成、信都二郡坚守不下，共成世祖中兴之基"
+    },
+    {
+      "source": "zheng-xing",
+      "target": "zheng-zhong-dasinong",
+      "type": "kin",
+      "note": "郑众十二岁开始跟随父亲郑兴学《左氏春秋》，后任大司农。（后汉书卷三十六·郑兴传附众）"
+    },
+    {
+      "source": "yuan-an",
+      "target": "yuan-shao",
+      "type": "kin",
+      "note": "袁安是袁绍的高祖。关于袁绍本生、出后的异说，不影响这一辈分。（三国志卷六·袁绍传及裴注）"
+    },
+    {
+      "source": "yuan-an",
+      "target": "yuan-shu",
+      "type": "kin",
+      "note": "袁安之子为京，京生汤，汤生逢，袁术是袁逢之子，为袁安玄孙。（后汉书卷四十五·袁安传、卷七十五·袁术传）"
     }
   ],
   "events": [

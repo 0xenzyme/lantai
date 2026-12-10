@@ -173,18 +173,62 @@
   "events": [
     {
       "id": "sanfan-zhiluan",
+      "activityDate": {
+        "year": 1673,
+        "yearAccuracy": "exact",
+        "yearNote": "康熙十二年十二月吴三桂反。",
+        "endYear": 1681,
+        "endYearAccuracy": "exact"
+      },
       "roles": [
         "person"
       ]
     },
     {
       "id": "yongli-zhongjie",
+      "activityDate": {
+        "year": 1662,
+        "yearAccuracy": "exact",
+        "yearNote": "顺治十八年十二月执献，康熙元年四月被杀。卷6把十二月记在康熙元年标题之前。两事的公历都在 1662。不用 1661。"
+      },
       "roles": [
         "commander"
       ]
     }
   ],
   "collections": [],
+  "experiences": [
+    {
+      "id": "yongli-zhongjie",
+      "label": "永历政权终结",
+      "yearAccuracy": "unknown",
+      "event": "yongli-zhongjie",
+      "note": "永历帝被绞杀，清史稿写明亡",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "吴三桂传",
+          "kind": "classic"
+        }
+      ],
+      "personalActivity": true
+    },
+    {
+      "id": "sanfan-zhiluan",
+      "label": "三藩之乱",
+      "yearAccuracy": "unknown",
+      "event": "sanfan-zhiluan",
+      "note": "吴三桂反，康熙二十年云南平",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "吴三桂传",
+          "kind": "classic"
+        }
+      ],
+      "personalActivity": true
+    }
+  ],
   "sources": [
     {
       "work": "清史稿",

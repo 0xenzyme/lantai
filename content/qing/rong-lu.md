@@ -21,6 +21,20 @@ sources:
   - work: 清史稿
     part: 卷177·军机大臣年表
     kind: classic
+experiences:
+  - id: yihetuan-qiyi
+    label: 义和拳会
+    yearAccuracy: unknown
+    event: yihetuan-qiyi
+    note: 义和拳会起于山东
+    sources:
+      - work: 清史稿
+        part: 卷437·荣禄传
+        kind: classic
+      - work: 清史稿
+        part: 卷177·军机大臣年表
+        kind: classic
+    personalActivity: true
 ---
 
 瓜尔佳氏，满洲正白旗人。光绪中历户部尚书、协办大学士，直军机。戊戌后受知于慈禧，节制北洋诸军。拳乱既定，以文华殿大学士卒，谥文忠。清史稿本传补记荣禄字仲华，祖父塔斯哈、父长寿均见忠义传；他以荫生授工部主事，逐步升员外郎，出任直隶候补道。同治初设神机营，他获五品京堂衔，充翼长并兼专操大臣，后任左翼总兵。经文祥推荐改任工部侍郎，转户部，又兼总管内务府大臣。穆宗去世、德宗即位时，荣禄向恭亲王进言，请求颁诏等嗣皇帝有子后承继穆宗；本传接着说后来才确定以绍统者为嗣，写的是他参与提出此议，并非他独自决定继承安排。

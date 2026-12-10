@@ -19,6 +19,8 @@ people:
   - wanyan-aguda
   - wanyan-yong
 result: 猛安、谋克由领兵称号变为按户编组、兼管征兵的常设组织
+consequences:
+  - da-jin-jianguo
 sources:
   - work: 金史
     part: 卷二·太祖纪

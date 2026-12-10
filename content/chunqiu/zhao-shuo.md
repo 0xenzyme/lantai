@@ -6,12 +6,17 @@ profile: full
 gender: male
 polity:
   - jin-guo
+categories:
+  - general
+  - qingshi
+primary: general
 birthAccuracy: unknown
-death: -597
-deathAccuracy: approx
-deathNote: 卒年未定，前597年邲之战任晋下军将是可证活动下限，非寿数。《左传》成公二年已由栾书代任下军将，疏据此推赵朔此前已卒；《史记·赵世家》则记其与赵同、赵括同死于下宫，不能据异说定前583年卒。
+deathAccuracy: unknown
 title: 晋下军将，赵庄子
 sources:
+  - work: 春秋左傳正義
+    part: 卷二十二·宣公八年、卷二十三·宣公十二年
+    kind: classic
   - work: 春秋左傳正義
     part: 宣公十二年
     kind: classic
@@ -37,6 +42,7 @@ experiences:
       - work: 春秋左傳正義
         part: 宣公十二年
         kind: classic
+    personalActivity: true
   - id: zhao-shuo-death-accounts
     label: 赵氏家难的异说
     yearAccuracy: unknown
@@ -51,6 +57,8 @@ experiences:
 ---
 
 赵朔是赵盾之子，号赵庄子。鲁宣公十二年晋军救郑，与楚军在邲交战；《左传》列赵朔为晋下军将，栾书为其佐。晋军在是否渡河、是否与楚交战上发生争论，赵朔是军中一名将领，而非全军主帅。他还称赞栾书的主张，认为栾书日后能使晋国强盛。
+
+在邲战之前，《左传》宣公八年已经有赵朔入军的记载。当时执政的是郤缺，胥克因病被撤，接替他做下军副将的正是赵朔。因此，赵朔在邲统率下军，并非初入行伍。临战时劝晋人进攻的还有郑国使者。栾书提醒众人，郑已经与楚盟誓，郑公子也已入楚为质；若晋军取胜，郑可以归晋，若晋战败，郑仍可归楚。赵括、赵同听了，仍认为既已出师，当然要迎敌。赵朔却当众赞同自己的副将。争论的双方都有赵氏族人，不能把一家人的态度合说成主战或主和。
 
 赵朔的身后事有互相抵牾的记载。《史记·赵世家》叙屠岸贾追治赵盾之事，韩厥曾劝赵朔逃走；赵朔不肯，只请韩厥保全赵氏祭祀。其后屠岸贾攻赵氏于下宫，赵朔与赵同、赵括、赵婴齐同被杀。这个叙事把赵朔之死放在晋景公三年。
 

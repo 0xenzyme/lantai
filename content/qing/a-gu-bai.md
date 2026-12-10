@@ -23,6 +23,20 @@ sources:
   - work: 清史稿
     part: 卷412·左宗棠传
     kind: classic
+experiences:
+  - id: agubo-zhanzheng
+    label: 阿古柏之乱
+    yearAccuracy: unknown
+    event: agubo-zhanzheng
+    note: 光绪八年全部荡平
+    sources:
+      - work: 清史稿
+        part: 卷454·刘锦棠传
+        kind: classic
+      - work: 清史稿
+        part: 卷412·左宗棠传
+        kind: classic
+    personalActivity: true
 ---
 
 《清史稿》卷412称他为帕夏，本是安集延部的和硕伯克；安集延旧属敖罕，即浩罕。帕夏畏惧俄国逼迫而越境，据有喀什噶尔，逐步蚕食南疆八城，又攻败乌鲁木齐所据的回部势力。

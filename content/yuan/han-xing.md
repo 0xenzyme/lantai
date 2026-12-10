@@ -6,10 +6,12 @@ profile: full
 gender: male
 polity:
   - yuan
+categories:
+  - confucian
+primary: confucian
 birthAccuracy: unknown
-death: 1329
-deathAccuracy: approx
-deathNote: 卒年不详，取1329年为活动年（非寿数）。依据「天曆中，趙世延以性名上聞」（raw/元/元史/卷190.md:116）
+deathAccuracy: unknown
+deathNote: 《元史》记天历中赵世延荐举韩性，不能据荐举或身后赐谥推定卒年。
 title: 绍兴大儒，赐谥庄节
 sources:
   - work: 元史
@@ -17,8 +19,11 @@ sources:
     kind: classic
 experiences:
   - id: han-xing-ju-xiang
-    label: 领乡荐
-    yearAccuracy: unknown
+    personalActivity: true
+    label: 延祐初答诸生问，论科举取士之学
+    year: 1314
+    yearAccuracy: approx
+    yearNote: 《元史》系应诸生问于延祐初，以元年（1314）示初年，未记问答确年。
     note: 延祐初诏以科举取士，学者多以文法为请，性阐朱熹私议与场屋作文之辨。
     sources:
       - work: 元史
@@ -34,9 +39,8 @@ experiences:
         kind: classic
   - id: han-xing-zhuang-jie
     label: 赐谥庄节
-    year: 1329
-    yearAccuracy: approx
-    yearNote: 葬于沂州嘉峪关，年七十六，赠谥庄节。
+    yearAccuracy: unknown
+    yearNote: 《元史》记天历中赵世延以其名上闻；韩性去世后始得谥，赐谥未系年。
     note: 卒后赐谥庄节先生。
     sources:
       - work: 元史

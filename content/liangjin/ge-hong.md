@@ -11,9 +11,7 @@ categories:
   - medicine
 primary: daoism
 birthAccuracy: unknown
-death: 326
-deathAccuracy: approx
-deathNote: 卷072记「咸和初」司徒王导召葛洪任州主簿；卷007及通鉴卷093将咸和元年系于326。约326仅作本人可考活动下限，非卒年或寿数；本传只记年八十一卒，实际卒年不详。
+deathAccuracy: unknown
 title: 句漏令，抱朴子，炼丹与医药
 tags:
   - 东晋
@@ -47,6 +45,21 @@ works:
     sources:
       - work: 晋书
         part: 卷72·葛洪传
+        kind: classic
+experiences:
+  - id: year-326-record
+    label: 王导召为州主簿
+    year: 326
+    yearAccuracy: approx
+    yearNote: 本传只说咸和初，约系于咸和元年。
+    personalActivity: true
+    note: 东晋咸和初年，司徒王导召葛洪任州主簿。
+    sources:
+      - work: 晋书
+        part: 卷072·葛洪传
+        kind: classic
+      - work: 晋书
+        part: 卷007·成帝纪·咸和元年
         kind: classic
 ---
 

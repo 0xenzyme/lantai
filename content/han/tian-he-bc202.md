@@ -12,9 +12,7 @@ categories:
 primary: classics
 birthAccuracy: unknown
 birthNote: 生年不详
-death: -202
-deathAccuracy: approx
-deathNote: 卒年不详。《汉书·儒林传》仅称「汉兴，田何以齐田徙杜陵」；汉兴取高祖五年（前 202）为可见活动年，非寿数。
+deathAccuracy: unknown
 title: 易学宗师，号杜田生
 tags:
   - 西汉
@@ -54,15 +52,22 @@ experiences:
         part: 卷088·儒林传
         kind: classic
   - id: xi-duling
+    personalActivity: true
     label: 汉兴以齐田徙杜陵，号杜田生
-    year: -202
+    year: -198
     yearAccuracy: approx
-    yearNote: 田何徙杜陵在汉兴之初，取高祖五年为约。
+    yearNote: 《汉书·儒林传》记田何以齐田徙杜陵；《史记·高祖本纪》《通鉴》记高祖九年（前198）迁齐田氏等大族。不见迁徙名册列田何，依同族迁徙推约年。
     place: 杜陵
     note: 汉兴，田何以齐田徙杜陵，号杜田生。
     sources:
       - work: 汉书
         part: 卷088·儒林传
+        kind: classic
+      - work: 史记
+        part: 卷008·高祖本纪·高祖九年
+        kind: classic
+      - work: 资治通鉴
+        part: 卷012·汉纪·高帝九年
         kind: classic
   - id: shou-tu
     label: 授王同、周王孙、丁宽、服生，皆著《易传》

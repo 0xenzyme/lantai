@@ -9,9 +9,7 @@ polity:
 categories:
   - vassal
 birthAccuracy: unknown
-death: -515
-deathAccuracy: approx
-deathNote: 卒年不详；昭公二十七年（前515）延州来季子使晋、王僚被弑后返吴，是可确认为季札的末见活动，非寿数。哀公十年延州来季子救陈是否仍为本人，注疏存异说。
+deathAccuracy: unknown
 title: 吴季札，让国而观周乐
 tags:
   - 春秋
@@ -61,6 +59,7 @@ experiences:
       - work: 春秋左傳正義
         part: 昭公二十七年
         kind: classic
+    personalActivity: true
 ---
 
 季札是吴王寿梦的小儿子，也是诸樊、余祭、余昧之弟。《史记·吴太伯世家》记寿梦想立他为继承人，季札辞让，诸樊于是先即位。诸兄弟相继执政，意在最终把王位交给季札；余昧去世后，季札仍避位，吴人立余昧之子僚。季札因此以让国著称，而没有成为吴王。

@@ -25,6 +25,10 @@ commanders:
   - id: tie-mu-zhen
     side: mongol
 result: 西夏灭亡，成吉思汗崩于萨里川
+causes:
+  - damengguguo-jianguo
+consequences:
+  - menggu-mie-xia
 aliases:
   - 蒙古攻西夏
 sources:

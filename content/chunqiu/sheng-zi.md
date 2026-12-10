@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - cai
+categories:
+  - qingshi
+primary: qingshi
 birthAccuracy: unknown
-death: -546
-deathAccuracy: approx
-deathNote: 《春秋左傳正義·襄公二十六年》先记声子与伍举相遇，正义疏说明次年才说楚令尹子木；前546年为最后可考活动年，不是卒年。
+deathAccuracy: unknown
 title: 蔡公孙归生，劝楚召还伍举
 sources:
   - work: 春秋左傳正義
@@ -41,6 +42,7 @@ experiences:
       - work: 春秋左傳正義
         part: 襄公二十六年
         kind: classic
+    personalActivity: true
   - id: persuades-zi-mu
     label: 劝楚令尹召还伍举
     year: -546
@@ -53,6 +55,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
 ---
 
 声子即蔡公孙归生，《左传》注称他是蔡太师子朝之子；其父与伍参相友，声子与伍举相善。传文没有交代声子的生卒或早年仕历，较连贯的事迹集中在他帮助伍举回楚及出使晋国的过程。

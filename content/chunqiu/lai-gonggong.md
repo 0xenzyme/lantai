@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - lai-guo
+categories:
+  - vassal
+primary: vassal
 birthAccuracy: unknown
-death: -567
-deathAccuracy: approx
-deathNote: 《春秋左傳正義》卷30鲁襄公六年（前567）明记莱共公浮柔奔棠；取这一年作较晚活动约位，非卒年。经传未记其卒。
+deathAccuracy: unknown
 title: 莱君，齐灭莱奔棠
 sources:
   - work: 春秋左傳正義
@@ -25,6 +26,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷30
         kind: classic
+    personalActivity: true
   - id: lai-relocated-ni
     label: 棠城失守后被迁郳
     year: -567
@@ -34,6 +36,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷30
         kind: classic
+    personalActivity: true
 ---
 
 莱共公名浮柔，是齐军灭莱前的莱君。《左传》鲁襄公六年传记四月“晏弱城東陽，而遂圍萊”。注疏说明，东阳城在襄公二年已筑，至襄公五年四月晏弱又托言治城并乘机围莱；初筑与后来围攻并非同一时期。

@@ -6,6 +6,9 @@ profile: full
 gender: female
 polity:
   - song
+categories:
+  - consort
+primary: consort
 birthAccuracy: unknown
 death: 1102
 deathAccuracy: approx

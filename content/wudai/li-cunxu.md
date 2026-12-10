@@ -56,7 +56,7 @@ experiences:
         kind: classic
   - id: mie-liang
     label: 称帝后袭灭后梁
-    event: houtang-mie-liang
+    event: houdang-mie-houliang
     yearAccuracy: unknown
     note: 在魏州称帝，国号唐，同年取道郓州袭灭后梁。
     sources:

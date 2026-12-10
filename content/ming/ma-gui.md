@@ -10,9 +10,7 @@ categories:
   - general
 primary: general
 birthAccuracy: unknown
-death: 1612
-deathAccuracy: approx
-deathNote: 《明史·麻贵传》载万历四十年（1612）「其夏，貴引病乞罷，詔乘傳歸」，卷239·张臣传（附承荫）系「是歲，遼東總兵官麻貴罷」于四十年，可互证；其后「及歿」本传不系年，以 1612 为活动下限，非寿数。
+deathAccuracy: unknown
 title: 东李西麻：宣力东西的万历名将
 tags:
   - 明
@@ -83,6 +81,19 @@ experiences:
     sources:
       - work: 明史
         part: 卷238·麻贵传
+        kind: classic
+  - id: year-1612-record
+    label: 引病乞罢，乘传归
+    year: 1612
+    yearAccuracy: exact
+    personalActivity: true
+    note: 万历四十年夏，麻贵引病请罢，奉诏乘传还乡。
+    sources:
+      - work: 明史
+        part: 卷238·麻贵传
+        kind: classic
+      - work: 明史
+        part: 卷20·神宗本纪
         kind: classic
 ---
 

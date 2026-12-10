@@ -26,12 +26,16 @@ commanders:
 people:
   - sima-yi
   - gongsun-yuan
+  - cao-rui
 result: 司马懿百日行军、强雨围城，八月城破斩公孙渊父子，诛公卿以下七千余；辽东带方乐浪玄菟四郡皆平
 aliases:
   - 司马懿平辽东
   - 司马懿讨公孙渊
   - 襄平之战
 sources:
+  - work: 晋书
+    part: 宣帝纪
+    kind: classic
   - work: 三国志
     part: 魏书·公孙渊传
     kind: classic

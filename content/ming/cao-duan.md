@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - ming
+categories:
+  - neo-confucian
+primary: neo-confucian
 birth: 1376
 birthAccuracy: approx
 birthNote: 本传作「宣德九年卒官，年五十九」`raw/明/明史/卷282.md:95`；宣德九年为1434，虚岁上推，生年约1376。

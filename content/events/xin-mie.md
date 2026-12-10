@@ -13,6 +13,8 @@ placeIds:
 polity:
   - xin
   - han
+people:
+  - wang-mang
 result: 更始军攻入长安，王莽被杀，新朝覆亡
 causes:
   - kunyang-zhizhan

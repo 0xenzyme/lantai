@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - yuan
+categories:
+  - minister
+primary: minister
 birthAccuracy: unknown
 death: 1279
 deathAccuracy: exact

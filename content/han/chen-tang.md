@@ -12,9 +12,7 @@ categories:
 primary: general
 birthAccuracy: unknown
 birthNote: 生年不详
-death: -36
-deathAccuracy: approx
-deathNote: 卒年不详。建昭三年（前 36）矫制发兵斩郅支首，是其行迹可考之年；成帝时仍见其应召问乌孙事，卒年不可考。取建昭三年为活动下限，非确凿卒年。
+deathAccuracy: unknown
 activePlaces:
   - changan
   - dunhuang
@@ -64,6 +62,7 @@ experiences:
       - work: 汉书
         part: 卷070·傅常郑甘陈段传
         kind: classic
+    personalActivity: true
   - id: zhan-zhizhi
     label: 攻郅支城于都赖水，斩其首
     year: -36
@@ -74,6 +73,7 @@ experiences:
       - work: 汉书
         part: 卷070·傅常郑甘陈段传
         kind: classic
+    personalActivity: true
   - id: mingfan-qianghan
     label: 上疏「明犯强汉者虽远必诛」，封关内侯
     year: -35

@@ -28,6 +28,7 @@ consequences:
 aliases:
   - 割让燕云十六州
   - 燕云十六州割让
+  - 割燕云十六州
 sources:
   - work: 资治通鉴
     part: 卷280

@@ -263,3 +263,5 @@
 | [jiumo-luoshi](liangjin/jiumo-luoshi.md) | 鸠摩罗什 | 鸠摩罗什 | full |
 | [xie-daoyun](liangjin/xie-daoyun.md) | 谢道韫 | 谢道韫 | full |
 | [wang-xianzhi](liangjin/wang-xianzhi.md) | 王献之 | 王献之 | full |
+| [wang-ningzhi](liangjin/wang-ningzhi.md) | 王凝之 | 王凝之 | brief |
+| [chang-qu](liangjin/chang-qu.md) | 常璩 | 常璩 | full |

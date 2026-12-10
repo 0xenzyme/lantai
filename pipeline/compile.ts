@@ -1,5 +1,8 @@
+import { personActivityPoints } from './person-activity';
+import { datedPersonExperiences } from '../src/activity-dates';
 import {
   CONTRACT_VERSION,
+  FAMILY_COLLECTION_TAG,
   type Catalog,
   type CatalogLine,
   type DynastyTerm,
@@ -10,6 +13,7 @@ import {
   type EventDetail,
   type Person,
   type PersonDetail,
+  type PersonFamilyLink,
   type PlaceDetail,
   type PlaceIndex,
   type PlacePersonRef,
@@ -30,6 +34,7 @@ import {
   type ReadingPathIndex,
   type ReadingPathSummary,
   type SearchRecord,
+  type TimelineEvent,
   type TimelineEventIndex,
   type TimelineEventRecord,
   type TimelinePeopleIndex,
@@ -55,6 +60,7 @@ import { catalogueMentionIndex } from './person-mentions';
 import { pageMentionIndex } from './page-mentions';
 import { proseAnnotator } from './prose-links';
 import { buildSegments } from './segments';
+import { dynastyTopics, eraPersonIds } from './era-people';
 import type { PersonOverlay, PipelineData, RegistryEvent, RegistryPerson } from './types';
 import { profileOf, mergeTopicRelations, resolveCollectionRelationKey } from './lint';
 
@@ -164,7 +170,12 @@ export function compileTopic(data: PipelineData, topicId: string): Topic {
   const people = draft.people.map((overlay) => {
     const registry = data.people.get(overlay.id);
     if (!registry) throw new Error(`专题 ${topicId} 引用了未登记人物 ${overlay.id}`);
-    return mergePerson(registry, overlay, ranks);
+    const person = mergePerson(registry, overlay, ranks);
+    if (registry.birth === undefined || registry.death === undefined) {
+      const points = personActivityPoints(registry, data);
+      if (points?.length) person.activityPoints = points;
+    }
+    return person;
   });
 
   return {
@@ -174,7 +185,28 @@ export function compileTopic(data: PipelineData, topicId: string): Topic {
     people,
     relationTypes: draft.relationTypes,
     relations: draft.relations,
-    events: draft.events,
+    events: [
+      ...draft.events,
+      ...(draft.eventIds ?? []).map((id): TimelineEvent => {
+        const event = data.events.get(id);
+        if (!event || event.status === 'draft') throw new Error(`专题 ${topicId} 引用了未刊纪事 ${id}`);
+        const peopleIds = new Set([
+          ...(event.people ?? []),
+          ...(event.commanders ?? []).map((commander) => commander.id),
+        ]);
+        const dateLabel =
+          event.yearAccuracy === 'approx' ? '（约年）' : event.yearAccuracy === 'disputed' ? '（纪年有异说）' : '';
+        return {
+          id,
+          name: (event.display ?? event.name) + dateLabel,
+          kind: event.endYear === undefined ? 'point' : 'span',
+          year: event.year,
+          ...(event.endYear === undefined ? {} : { endYear: event.endYear }),
+          people: people.filter((person) => peopleIds.has(person.id)).map((person) => person.id),
+          desc: event.desc,
+        };
+      }),
+    ],
     views: draft.views,
   };
 }
@@ -260,51 +292,8 @@ const DYNASTY_GROUPS: Record<string, EraSummary['group']> = {
   minguo: 'minguo',
 };
 
-function dynastyTopics(data: PipelineData, dynastyId: string): string[] {
-  const profileTopics = data.dynastyProfiles.get(dynastyId)?.topics ?? [];
-  return data.topics
-    .filter((topic) => profileTopics.includes(topic.meta.id) || topic.catalog.eras.includes(dynastyId))
-    .map((topic) => topic.meta.id);
-}
-
-function personMatchesEraWindow(person: RegistryPerson, dynasty: { from: number; to: number }): boolean {
-  if (person.birth !== undefined && person.death !== undefined) {
-    return person.birth <= dynasty.to && person.death >= dynasty.from;
-  }
-  if (person.death !== undefined) {
-    return person.death >= dynasty.from && person.death <= dynasty.to + 40;
-  }
-  if (person.birth !== undefined) {
-    return person.birth <= dynasty.to && person.birth >= dynasty.from - 80;
-  }
-  return false;
-}
-
 function eraPeople(data: PipelineData, topics: Topic[], dynastyId: string): Person[] {
-  const topicIds = new Set(dynastyTopics(data, dynastyId));
-  if (topicIds.size === 0) {
-    const dynasty = data.dynasties.find((item) => item.id === dynastyId);
-    const founderIds = new Set(data.dynastyProfiles.get(dynastyId)?.founders?.map((founder) => founder.id));
-    return [...data.people.values()]
-      .filter(
-        (person) =>
-          founderIds.has(person.id) ||
-          (Boolean(person.polity?.includes(dynastyId)) && (!dynasty || personMatchesEraWindow(person, dynasty))),
-      )
-      .sort((left, right) => (left.birth ?? Infinity) - (right.birth ?? Infinity) || left.id.localeCompare(right.id))
-      .map(personCard);
-  }
-  const seen = new Set<string>();
-  const people: Person[] = [];
-  for (const topic of topics) {
-    if (!topicIds.has(topic.meta.id)) continue;
-    for (const person of topic.people) {
-      if (seen.has(person.id)) continue;
-      seen.add(person.id);
-      people.push(personCard(data.people.get(person.id)!));
-    }
-  }
-  return people;
+  return eraPersonIds(data, topics, dynastyId).map((id) => personCard(data.people.get(id)!));
 }
 
 export function compileEraSummaries(data: PipelineData, topics: Topic[], events: EventRecord[]): EraSummary[] {
@@ -329,6 +318,18 @@ export function compileEraSummaries(data: PipelineData, topics: Topic[], events:
   });
 }
 
+function relatedReadingPaths(data: PipelineData, kind: 'eras' | 'places', id: string) {
+  const href = `/${kind}/${id}`;
+  const refs = [...(data.paths?.values() ?? [])]
+    .filter(
+      (path) =>
+        path.next?.some((link) => link.href.split(/[?#]/, 1)[0] === href) ||
+        (kind === 'places' && path.steps.some(({ target }) => target.kind === 'place' && target.id === id)),
+    )
+    .map(({ id, title }) => ({ id, title }));
+  return refs.length ? { relatedPaths: refs } : {};
+}
+
 export function compileEraDetails(data: PipelineData, topics: Topic[], events: EventRecord[]): EraDetail[] {
   const annotate = proseAnnotator(data);
   const summaries = new Map(compileEraSummaries(data, topics, events).map((summary) => [summary.id, summary]));
@@ -347,6 +348,13 @@ export function compileEraDetails(data: PipelineData, topics: Topic[], events: E
           })
         : allPeople.slice(0, 6)
     ).slice(0, 6);
+    const sharedTopic = profile?.peopleLane ? topics.find((topic) => topic.meta.id === profile.topics?.[0]) : undefined;
+    const otherPeople =
+      profile?.peopleLane || profile?.additionalPeople
+        ? allPeople
+            .filter((person) => !people.some((featured) => featured.id === person.id))
+            .map(({ id, display }) => ({ id, display }))
+        : undefined;
     const eraEvents = (
       profile?.featuredEvents?.length
         ? profile.featuredEvents.flatMap((id) => {
@@ -390,8 +398,13 @@ export function compileEraDetails(data: PipelineData, topics: Topic[], events: E
         return person ? [personCard(person)] : [];
       }),
       topics: dynastyTopics(data, dynasty.id),
+      sharedTopic: sharedTopic
+        ? { id: sharedTopic.meta.id, title: sharedTopic.meta.title, personCount: sharedTopic.people.length }
+        : undefined,
+      otherPeople,
       people,
       events: eraEvents,
+      ...relatedReadingPaths(data, 'eras', dynasty.id),
       collections: collectionIds,
       collectionRecords: collectionSummaries.filter((collection) => collectionIds.includes(collection.id)),
       cover: profile?.cover,
@@ -587,7 +600,13 @@ export function compilePeopleIndex(topics: Topic[]): SearchRecord[] {
 }
 
 export function compilePeopleSearch(
-  data: { people: ReadonlyMap<string, Pick<PersonDetail, 'bio' | 'bioLinks' | 'proseLinks' | 'aliases'>> },
+  data: {
+    people: ReadonlyMap<
+      string,
+      Pick<PersonDetail, 'bio' | 'bioLinks' | 'proseLinks' | 'aliases' | 'experiences'> &
+        Partial<Pick<PersonDetail, 'events'>>
+    >;
+  },
   topics: Topic[],
 ): SearchRecord[] {
   const rows = compilePeopleIndex(topics);
@@ -595,6 +614,10 @@ export function compilePeopleSearch(
     const registry = data.people.get(row.id);
     if (!registry) continue;
     if (registry.aliases?.length) row.aliases = registry.aliases;
+    const points = datedPersonExperiences(registry).flatMap(({ id, label, year, yearAccuracy, personalActivity }) =>
+      personalActivity && year !== undefined && yearAccuracy !== 'unknown' ? [{ id, label, year, yearAccuracy }] : [],
+    );
+    if (points?.length) row.activityPoints = points;
     if (registry.bio) row.bio = registry.bio;
     if (registry.bioLinks?.length) row.bioLinks = registry.bioLinks;
     if (registry.proseLinks?.bio) row.proseLinks = { bio: registry.proseLinks.bio };
@@ -647,6 +670,7 @@ export function compileTimelinePeopleIndex(data: PipelineData, topics: Topic[]):
         const tags = uniqueNames(person.tags, [person.name, person.display, topic.meta.title]);
         if (tags.length > 0) row.tags = tags;
       }
+      if (person.activityPoints?.length) row.activityYears = person.activityPoints.map((point) => point.year);
       if (person.gender && person.gender !== 'unknown') row.gender = person.gender;
       if (person.birth !== undefined) row.birth = person.birth;
       if (person.death !== undefined) row.death = person.death;
@@ -734,7 +758,7 @@ function collectionIds(data: PipelineData, predicate: (collection: RegistryColle
 }
 
 export function compilePersonDetails(data: PipelineData, events: EventRecord[]): PersonDetail[] {
-  const mergedRelations = mergeTopicRelations(data.topics).relations;
+  const mergedRelations = mergeTopicRelations(data.topics, data.crossTopicKin).relations;
   const mentions = catalogueMentionIndex(data);
   const pages = pageMentionIndex(data);
   const participants = new Map(
@@ -746,6 +770,9 @@ export function compilePersonDetails(data: PipelineData, events: EventRecord[]):
   return [...data.people.values()]
     .sort((left, right) => left.id.localeCompare(right.id))
     .map((registry) => {
+      const activityEvents = new Set(
+        registry.experiences?.flatMap((item) => (item.personalActivity && item.event ? [item.event] : [])),
+      );
       const detail: PersonDetail = {
         ...personBase(registry),
         contractVersion: CONTRACT_VERSION,
@@ -777,6 +804,18 @@ export function compilePersonDetails(data: PipelineData, events: EventRecord[]):
           )
           .map((event) => ({
             id: event.id,
+            ...(activityEvents.has(event.id)
+              ? {
+                  activityDate: {
+                    year: event.year,
+                    yearAccuracy: event.yearAccuracy,
+                    yearNote: event.yearNote,
+                    endYear: event.endYear,
+                    endYearAccuracy: event.endYearAccuracy,
+                    endYearNote: event.endYearNote,
+                  },
+                }
+              : {}),
             roles: [
               ...((event.people ?? []).includes(registry.id) ? (['person'] as const) : []),
               ...((event.commanders ?? []).some((commander) => commander.id === registry.id)
@@ -795,6 +834,16 @@ export function compilePersonDetails(data: PipelineData, events: EventRecord[]):
         experiences: registry.experiences,
         sources: registry.sources,
       };
+      const familyLinks: PersonFamilyLink[] = [];
+      for (const collectionId of detail.collections) {
+        const collection = data.collections.get(collectionId)!;
+        if (!collection.tags?.includes(FAMILY_COLLECTION_TAG)) continue;
+        const related = collection.relatedPeople?.find((item) => item.id === registry.id);
+        familyLinks.push(
+          related ? { collectionId, kind: 'related', role: related.role } : { collectionId, kind: 'member' },
+        );
+      }
+      if (familyLinks.length) detail.familyLinks = familyLinks;
       const peers = new Set(detail.relations.map((edge) => (edge.source === detail.id ? edge.target : edge.source)));
       const source = {
         kind: 'person' as const,
@@ -913,8 +962,12 @@ export function compileCollectionDetails(
       ...(registry.aliases?.length && { aliases: registry.aliases }),
     };
   };
-  const relations = mergeTopicRelations(data.topics).relations;
+  const relations = mergeTopicRelations(data.topics, data.crossTopicKin).relations;
+  const relationByKey = new Map(relations.map((relation) => [relation.key, relation]));
   return [...data.collections.values()].map((collection) => {
+    const selectedRelations = new Set(
+      (collection.relations ?? []).map((ref) => resolveCollectionRelationKey(relationByKey, ref)),
+    );
     for (const member of collection.members) {
       if (!data.people.has(member.id)) throw new Error(`Collection ${collection.id} 的成员不存在 ${member.id}`);
     }
@@ -955,9 +1008,7 @@ export function compileCollectionDetails(
       }),
       resolvedRelations: relations
         .filter((relation) => allPeopleIds.has(relation.source) && allPeopleIds.has(relation.target))
-        .filter((relation) =>
-          (collection.relations ?? []).some((ref) => resolveCollectionRelationKey(data.topics, ref) === relation.key),
-        )
+        .filter((relation) => selectedRelations.has(relation.key))
         .map((relation) => ({
           source: relation.source,
           target: relation.target,
@@ -1231,6 +1282,7 @@ function buildPlaceDetails(data: PipelineData, events: EventRecord[]): PlaceDeta
       contractVersion: CONTRACT_VERSION,
       ...(place.eraRoles?.length ? { eraRoles: place.eraRoles } : {}),
       eventRecords: placeEvents,
+      ...relatedReadingPaths(data, 'places', place.id),
       people,
       collections,
       collectionRecords,
@@ -1253,6 +1305,7 @@ export function compilePlaceIndex(data: PipelineData, events: EventRecord[]): Pl
         collections: _co,
         collectionRecords: _cr,
         eraBreakdown: _eb,
+        relatedPaths: _rp,
         ...summary
       }) => ({ ...summary, ...(_pl?.summary && { proseLinks: { summary: _pl.summary } }) }),
     ),
@@ -1271,7 +1324,7 @@ export function compileReignTitles(data: PipelineData): ReignTitleIndex {
 }
 
 export function compileRelationsGraph(data: PipelineData): RelationGraphIndex {
-  const merged = mergeTopicRelations(data.topics).relations;
+  const merged = mergeTopicRelations(data.topics, data.crossTopicKin).relations;
   const edges: RelationGraphEdge[] = merged
     .map((relation) => {
       const edge: RelationGraphEdge = {

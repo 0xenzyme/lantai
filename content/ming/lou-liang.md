@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - ming
+categories:
+  - neo-confucian
+primary: neo-confucian
 birthAccuracy: unknown
-death: 1453
-deathAccuracy: approx
-deathNote: 《明史》只载景泰四年举于乡，即1453年；这是目前可证的活动下限，不是实际卒年或寿数，卒年不详。
+deathAccuracy: unknown
 title: 崇仁学派传人，王阳明业师
 sources:
   - work: 明史
@@ -18,6 +19,20 @@ sources:
   - work: 明史
     part: 卷195·列传第八十三·王守仁
     kind: classic
+experiences:
+  - id: year-1453-record
+    label: 举于乡
+    year: 1453
+    yearAccuracy: exact
+    personalActivity: true
+    note: 娄谅在景泰四年乡试中举。
+    sources:
+      - work: 明史
+        part: 卷283·列传第一百七十一·儒林二·娄谅
+        kind: classic
+      - work: 明史
+        part: 卷195·列传第八十三·王守仁
+        kind: classic
 ---
 
 娄谅，字克贞，上饶人。少年时立志探究儒家绝学，听说吴与弼在临川讲学，便前往从学。有一天，吴与弼正在治地，叫他到田间观看，说明学者也须亲历细务。娄谅原本豪迈，受到提醒后改变做派，连扫除这样的工作也亲自做。景泰四年（1453），他中乡试；天顺末年被选为成都训导，不久辞官归家，闭门著书。

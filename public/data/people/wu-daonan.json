@@ -30,7 +30,20 @@
       "lane": "chancellor"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "fang-congzhe",
+      "target": "wu-daonan",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "吴道南与方从哲共同争论吕贵督造的内降旨意，追问疏从何处进呈。（明史卷217·吴道南传）"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "sources": [
@@ -43,6 +56,12 @@
       "work": "明史",
       "part": "卷110·表十一·宰辅年表二",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "方从哲",
+      "personId": "fang-congzhe"
     }
   ],
   "proseLinks": {

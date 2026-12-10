@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - shiliuguo
+categories:
+  - monarch
+primary: monarch
 birthAccuracy: unknown
 death: 350
 deathAccuracy: exact
@@ -16,6 +19,9 @@ sources:
     kind: classic
   - work: 晋书
     part: 载记第七·石鉴
+    kind: classic
+  - work: 晋书
+    part: 卷106·石季龙载记上
     kind: classic
 experiences:
   - id: shi-jian-houzhao-shi-zun-er-li
@@ -68,6 +74,8 @@ experiences:
         part: 卷008·穆帝纪
         kind: classic
 ---
+
+石鉴还没有成为后赵君主时，曾以义阳公身份镇守关中。他在那里征发劳役、收取赋税都很重。朋友李松甚至劝他挑出文武官员中头发长的人，拔下他们的头发做冠缨，剩下的给宫人用。事情传到父亲石虎那里，并不是一封笼统的告状：长史拿了收来的头发作凭据。石虎大怒，派自己的右仆射张离入关，出任雍州刺史，实地查验。查证属实以后，石鉴被召回邺城，李松下廷尉治罪，石苞接替镇守长安。日后卷入邺城宫变的石苞、李松，早在这桩关中旧事里就与他发生过直接的牵连。
 
 石虎之子。永和五年十一月，石遵死后，石鉴即位并大赦，以石闵为大将军、封武德王，以李农为大司马并录尚书事，另任郎闿、刘群、卢谌等掌管朝廷各职。
 

@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - ming
+categories:
+  - neo-confucian
+primary: neo-confucian
 birthAccuracy: unknown
 birthNote: 本传天顺元年自言「今年且六十八」，又作「成化五年卒，年七十九」`raw/明/明史/卷282.md:101`。两数上推差一岁（1390或1391），不收成一个整数。
 death: 1469

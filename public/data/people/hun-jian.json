@@ -89,6 +89,12 @@
       "roles": [
         "person"
       ]
+    },
+    {
+      "id": "qingshui-zhimeng",
+      "roles": [
+        "person"
+      ]
     }
   ],
   "collections": [],
@@ -123,7 +129,16 @@
           "part": "卷134·列传第八十四 浑瑊",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "泾原兵变",
+            "kind": "event",
+            "id": "jingyuan-zhibian"
+          }
+        ]
+      }
     },
     {
       "id": "pingliang-jiemeng",
@@ -149,6 +164,12 @@
       "kind": "classic"
     }
   ],
+  "bioLinks": [
+    {
+      "text": "朱泚",
+      "personId": "zhu-ci"
+    }
+  ],
   "proseLinks": {
     "bio": [
       {
@@ -156,6 +177,11 @@
         "kind": "place",
         "id": "lingwu",
         "occurrence": 1
+      },
+      {
+        "text": "泾原兵变",
+        "kind": "event",
+        "id": "jingyuan-zhibian"
       },
       {
         "text": "平凉会盟",

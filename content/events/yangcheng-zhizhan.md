@@ -5,6 +5,7 @@ name: 阳城之战
 type: military
 catalogs:
   - military
+  - history
 scale: battle
 importance: 2
 year: 945
@@ -13,23 +14,30 @@ yearNote: 开运二年三月（通鉴卷284：三月诸军自定州北上，晋�
 place: 阳城（白团卫村）
 placeNow: 河北保定清苑一带
 belligerents:
-  - wudai
+  - hou-jin
   - liao
 commanders:
   - id: du-chongwei
-    side: wudai
+    side: hou-jin
   - id: yelv-deguang
     side: liao
+people:
+  - du-chongwei
+  - yelv-deguang
 result: 晋军趁大风逆击，大破契丹，耶律德光弃车乘橐驼北走。
 parent: qidan-fa-houjin
 aliases:
   - 白团卫村之战
+  - 白团卫之战
 sources:
   - work: 资治通鉴
     part: 卷284
     kind: classic
   - work: 辽史
     part: 卷4
+    kind: classic
+  - work: 旧五代史
+    part: 李守贞传
     kind: classic
 ---
 

@@ -12,9 +12,7 @@ categories:
 primary: metaphysics
 birthAccuracy: unknown
 birthNote: 生年不详。《史记》记梁惠王曾亲自郊迎邹衍，已早于旧录的前305年，故不沿用旧生年约值。
-death: -298
-deathAccuracy: approx
-deathNote: 卒年不详。前298年是活动约位，非寿数。《资治通鉴》在这一年封平原君的条下附记邹衍过赵论辩；没有另记论辩本年的纪日，不能据此系确定卒年。
+deathAccuracy: unknown
 activePlaces:
   - linzi
 title: 稷下学者，论述五德终始
@@ -69,9 +67,8 @@ experiences:
         kind: classic
   - id: debate-on-argument-in-zhao
     label: 在赵向平原君席间谈论辨说
-    year: -298
-    yearAccuracy: approx
-    yearNote: 《资治通鉴》将此事附在前298年赵王封平原君条下，没有另列辩论发生的年份。
+    yearAccuracy: unknown
+    yearNote: 《通鉴》卷三将谈论辨说附叙于平原君受封之后，未系会面年份。
     note: 平原君请邹衍与公孙龙辩白马非马。邹衍不接受辩题，转而说明辨说应明意而非迷惑听众。
     sources:
       - work: 資治通鑑

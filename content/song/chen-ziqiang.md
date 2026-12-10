@@ -12,9 +12,7 @@ primary: chancellor
 birthAccuracy: unknown
 birthNote: 生年原典不载，本传仅记淳熙五年（1178）登进士第，入仕前事迹无考。
 birthPlaceId: fuzhou
-death: 1208
-deathAccuracy: approx
-deathNote: 此年为原典可见活动下限（嘉定元年四月戊午再责复州团练副使、雷州安置、籍其家），非卒年、非寿数；死在贬窜之后，本传唯云「后死于广州」，卒年原典不载。
+deathAccuracy: unknown
 title: 攀附侂胄的右丞相
 tags:
   - 宋
@@ -109,7 +107,7 @@ experiences:
         part: 卷三百九十四·列传第一百五十三·陈自强传
         kind: classic
   - id: chen-ziqiang-leizhou
-    label: 嘉定元年再责雷州安置籍其家，后死于广州
+    label: 贬雷州安置，籍没家产
     year: 1208
     yearAccuracy: exact
     place: 雷州
@@ -121,6 +119,7 @@ experiences:
       - work: 宋史
         part: 卷三百九十四·列传第一百五十三·陈自强传
         kind: classic
+    personalActivity: true
 ---
 
 陈自强字勉之，福州闽县人。淳熙五年（1178）登进士第，此后久沉选调，庆元二年（1196）入都待铨时仍是一名待缺选人。他自以尝为韩侂胄童子师，欲见侂胄而无以自通，恰逢僦居主人出入侂胄家，为其通意。一日侂胄召自强，比至则从官毕集，侂胄设褥于堂，向自强再拜，次召从官同坐，徐曰「陈先生老儒，汩没可念。」明日从官交荐其才，除太学录，迁博士，数月转国子博士，又迁秘书郎，入馆半载，擢右正言、谏议大夫、御史中丞。

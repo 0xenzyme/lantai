@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - jin-guo
+categories:
+  - consort-kin
+primary: consort-kin
 birthAccuracy: unknown
-death: -645
-deathAccuracy: approx
-deathNote: 《春秋左傳正義》卷13僖公十五年（前645）记虢射为韩简车右迎秦伯；前645年仅作本人活动下限，非寿数，不是卒年。
+deathAccuracy: unknown
 title: 晋惠公舅，韩原之战车右
 sources:
   - work: 春秋左傳正義
@@ -46,6 +47,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷13
         kind: classic
+    personalActivity: true
 ---
 
 虢射是晋惠公的舅父，在晋军中两次任车右。前653年采桑之战，晋里克领兵、梁由靡御车，虢射参与击败狄人。战后梁由靡主张追击，里克担心引来更多狄人，虢射则认为不追会显得软弱，预言狄人次年将再来；次年狄人果然伐晋，传文说明这是报采桑之役，也印证虢射的判断。

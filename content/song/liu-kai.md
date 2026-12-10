@@ -6,18 +6,35 @@ profile: full
 gender: male
 polity:
   - song
+categories:
+  - literature
+primary: literature
 birthAccuracy: unknown
-death: 973
-deathAccuracy: approx
-deathNote: 此年为可见活动年（任官年），非卒年、非寿数。开宝六年举进士（raw/宋/宋史/卷440.md:54）。本传「四年，徙沧州，道病首疡卒，年五十四」，其上承年号不明，不收为卒年。
+deathAccuracy: unknown
 title: 北宋古文先路，名肩愈
 sources:
   - work: 宋史
+    part: 卷440
+    kind: classic
+  - work: 宋史
     part: 文苑二
     kind: classic
+experiences:
+  - id: year-973-record
+    label: 中进士
+    year: 973
+    yearAccuracy: exact
+    personalActivity: true
+    note: 柳开在开宝六年参加进士科，中第。
+    sources:
+      - work: 宋史
+        part: 卷440
+        kind: classic
 ---
 
 柳开字仲涂，大名人。十三岁时，家中夜遇盗贼，众人惊惧不敢动，他持剑追逐，斩断盗贼两足指。及长就学，柳开喜好讨论经义，仰慕韩愈、柳宗元的文章，曾改名肩愈、字绍先，后来又以“能开圣道之涂也”解释自己的名字，并自号东郊野夫、补亡先生。范杲尤其看重他的文章，时人以“柳、范”并称。柳开尚气自任，交游多为当时豪俊。
+
+他也曾给自己作传。除“东郊野夫”外，又自号“补亡先生”，为这两个称呼各写一传，以表达自己的志向。改名字，是要从韩、柳两位前人想到自己想走的路；把别号写成传，则让他在获得官职以前，已经能以作者的身份给自己留下两个面貌。
 
 开宝六年，柳开考中进士，补任宋州司寇参军，以审理狱讼称职，继而任本州录事参军。太平兴国年间，他升右赞善大夫；太原战事中，负责督运楚、泗八州粮食，后来先知常州，后徙润州，召还后知贝州。雍熙二年，他与监军争执而被贬为上蔡县令。北征期间，他再次承担运粮事务，行至涿州时遇契丹部队假意求降，柳开劝米信趁机急攻；米信迟疑未从。两日后敌军再次挑战，宋军侦知对方正等待从幽州补充箭矢，印证了他的判断。
 

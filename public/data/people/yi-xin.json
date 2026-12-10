@@ -72,12 +72,21 @@
   "events": [
     {
       "id": "beijing-heyue",
+      "activityDate": {
+        "year": 1860,
+        "yearAccuracy": "exact"
+      },
       "roles": [
         "person"
       ]
     },
     {
       "id": "xinyou-zhengbian",
+      "activityDate": {
+        "year": 1861,
+        "yearAccuracy": "exact",
+        "yearNote": "咸丰十一年肃顺处斩，养心殿垂帘听政。"
+      },
       "roles": [
         "person"
       ]
@@ -90,6 +99,11 @@
     },
     {
       "id": "zongliyamen-sheli",
+      "activityDate": {
+        "year": 1860,
+        "yearAccuracy": "exact",
+        "yearNote": "咸丰十年冬设总理各国事务衙门。传记在十二月，仍属咸丰十年。"
+      },
       "roles": [
         "person"
       ]
@@ -97,6 +111,61 @@
   ],
   "collections": [
     "wanqing-yangwu"
+  ],
+  "experiences": [
+    {
+      "id": "beijing-heyue",
+      "label": "北京条约签订",
+      "yearAccuracy": "unknown",
+      "event": "beijing-heyue",
+      "note": "天津开埠，清廷割九龙司部分土地予英国，又依中俄续约失去乌苏里江以东至海之地。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "恭亲王奕䜣传",
+          "kind": "classic"
+        }
+      ],
+      "personalActivity": true
+    },
+    {
+      "id": "zongliyamen-sheli",
+      "label": "总理衙门设立",
+      "yearAccuracy": "unknown",
+      "event": "zongliyamen-sheli",
+      "note": "设总理各国事务衙门",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "恭亲王奕䜣传",
+          "kind": "classic"
+        }
+      ],
+      "personalActivity": true
+    },
+    {
+      "id": "xinyou-zhengbian",
+      "label": "辛酉政变",
+      "yearAccuracy": "unknown",
+      "event": "xinyou-zhengbian",
+      "note": "肃顺处斩，垂帘听政",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "恭亲王奕䜣传",
+          "kind": "classic"
+        }
+      ],
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "肃顺",
+            "personId": "su-shun"
+          }
+        ]
+      }
+    }
   ],
   "sources": [
     {

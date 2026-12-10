@@ -17,6 +17,9 @@ placeIds:
 belligerents:
   - xin
   - minbian
+people:
+  - liu-xiu
+  - wang-mang
 result: 新军主力溃败，更始政权取得战略主动，新朝覆亡已不可逆转
 causes:
   - lulin-chimei-qiyi

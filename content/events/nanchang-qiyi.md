@@ -15,6 +15,10 @@ placeNow: 今江西南昌
 polity:
   - minguo
 result: 起义军占南昌后南下，转入游击与根据地建设
+causes:
+  - siershi-zhengbian
+consequences:
+  - qiushou-qiyi
 aliases:
   - 八一南昌起义
   - 南昌暴动

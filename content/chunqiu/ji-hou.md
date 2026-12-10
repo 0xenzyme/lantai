@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - ji-guo
+categories:
+  - vassal
+primary: vassal
 birthAccuracy: unknown
-death: -690
-deathAccuracy: approx
-deathNote: 生卒不详；庄公四年（前690）大去其国为末见可系年活动，非卒年。《左传》注只说去国而死，未系死年。
+deathAccuracy: unknown
 title: 纪侯，齐逼而去国
 sources:
   - work: 春秋左傳正義
@@ -48,6 +49,7 @@ experiences:
       - work: 春秋左傳正義
         part: 莊公四年
         kind: classic
+    personalActivity: true
 ---
 
 桓公六年，纪侯先与鲁公会于成，传称纪人来鲁咨询齐难；冬又亲自来朝，请王命以求与齐议和，鲁公答称办不到。注文解释，纪国微弱，不能自行通达天子，因而想借鲁转请王命。春会、冬朝，两次交涉都围绕齐国压力展开；纪侯希望借助鲁国和王室斡旋，但此次求命未果，纪国仍难摆脱齐国的威胁。

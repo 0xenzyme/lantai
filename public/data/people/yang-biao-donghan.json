@@ -170,10 +170,22 @@
       "topicIds": [
         "donghan"
       ]
+    },
+    {
+      "source": "yang-biao-donghan",
+      "target": "yang-xiu",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "杨修是杨彪之子。曹操杀杨修后，杨彪以老牛舐犊自述丧子之痛。（后汉书卷五十四·杨震传附杨彪）"
+      ],
+      "topicIds": []
     }
   ],
   "events": [],
-  "collections": [],
+  "collections": [
+    "hongnong-yangshi"
+  ],
   "aliases": [
     "杨文先"
   ],
@@ -358,6 +370,12 @@
       "work": "资治通鉴",
       "part": "卷69",
       "kind": "classic"
+    }
+  ],
+  "familyLinks": [
+    {
+      "collectionId": "hongnong-yangshi",
+      "kind": "member"
     }
   ],
   "bioLinks": [

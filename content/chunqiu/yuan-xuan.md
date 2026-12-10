@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - wei-guo
+categories:
+  - qingshi
+primary: qingshi
 birthAccuracy: unknown
 death: -630
 deathAccuracy: exact

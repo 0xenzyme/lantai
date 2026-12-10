@@ -1,0 +1,48 @@
+{
+  "id": "quan-yuezhu",
+  "name": "全岳柱",
+  "display": "全岳柱",
+  "birthAccuracy": "unknown",
+  "deathAccuracy": "unknown",
+  "title": "江西行省平章，聘何中主讲龙兴郡学",
+  "categories": [
+    "official"
+  ],
+  "primary": "official",
+  "polity": [
+    "yuan"
+  ],
+  "gender": "male",
+  "contractVersion": 1,
+  "profile": "brief",
+  "topics": [
+    {
+      "id": "yuan",
+      "title": "元",
+      "lane": "chancellor"
+    }
+  ],
+  "relations": [
+    {
+      "source": "he-zhong",
+      "target": "quan-yuezhu",
+      "type": "contact",
+      "directed": false,
+      "notes": [
+        "至顺二年，全岳柱延聘何中为龙兴郡学师。（元史卷一百九十九·何中传）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
+    }
+  ],
+  "events": [],
+  "collections": [],
+  "sources": [
+    {
+      "work": "元史",
+      "part": "卷一百九十九·何中传",
+      "kind": "classic"
+    }
+  ]
+}

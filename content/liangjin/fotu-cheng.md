@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - shiliuguo
+categories:
+  - buddhism
+primary: buddhism
 birthAccuracy: unknown
 death: 348
 deathAccuracy: exact

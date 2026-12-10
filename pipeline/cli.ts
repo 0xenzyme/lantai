@@ -136,6 +136,19 @@ function main(): void {
     ['index.json', catalog],
     ['people.json', compilePeopleSearch({ people: biographies }, topics)],
     ['timeline-people.json', { contractVersion: catalog.contractVersion, people: timelinePeople }],
+    [
+      'timeline-activities.json',
+      {
+        contractVersion: catalog.contractVersion,
+        people: Object.fromEntries(
+          topics.flatMap((topic) =>
+            topic.people.flatMap((person) =>
+              person.activityPoints?.length ? [[person.id, person.activityPoints] as const] : [],
+            ),
+          ),
+        ),
+      },
+    ],
     ['timeline-events.json', { contractVersion: catalog.contractVersion, events: timelineEvents }],
     ['collections.json', compileCollectionSummaries(data)],
     ['eras.json', compileEraSummaries(data, topics, events)],

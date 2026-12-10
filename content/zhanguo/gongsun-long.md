@@ -9,9 +9,7 @@ polity:
 categories:
   - scholar
 birthAccuracy: unknown
-death: -257
-deathAccuracy: approx
-deathNote: 《資治通鑑》卷003赧王十七年（前298）直記公孫龍為平原君客、辯堅白，是本人可定位活動年；《史記·平原君虞卿列傳》另記其在邯鄲解圍後諫請封，無卒年。平原君後來在信陵君救邯鄲後仍受其勸說；《六國年表》將救邯鄲列前257，故以約前257作較晚活動位置，非死亡年或壽數。
+deathAccuracy: unknown
 title: 赵平原君客，辨坚白同异
 tags:
   - 赵国
@@ -57,6 +55,7 @@ works:
         kind: classic
 experiences:
   - id: gslong-guest
+    personalActivity: true
     label: 任平原君客，辩坚白
     year: -298
     yearAccuracy: exact

@@ -210,10 +210,22 @@
       "topicIds": [
         "donghan"
       ]
+    },
+    {
+      "source": "lu-yu",
+      "target": "lu-zhi-192",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "卢植是卢毓之父；卢钦本传以植为祖、毓为父。（晋书卷四十四·卢钦传）"
+      ],
+      "topicIds": []
     }
   ],
   "events": [],
-  "collections": [],
+  "collections": [
+    "fanyang-lushi"
+  ],
   "aliases": [
     "卢植",
     "卢子干"
@@ -395,6 +407,12 @@
       "work": "隋书",
       "part": "卷32·经籍志",
       "kind": "classic"
+    }
+  ],
+  "familyLinks": [
+    {
+      "collectionId": "fanyang-lushi",
+      "kind": "member"
     }
   ],
   "bioLinks": [

@@ -96,10 +96,32 @@
       "topicIds": [
         "sanguo"
       ]
+    },
+    {
+      "source": "lu-ji",
+      "target": "lu-kang",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "陆机是陆抗之子；陆抗去世后，陆机与兄弟分领父兵。（三国志卷五十八·陆抗传；晋书卷五十四·陆机传）"
+      ],
+      "topicIds": []
+    },
+    {
+      "source": "lu-kang",
+      "target": "lu-yun",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "陆云是陆抗之子，与兄长陆机等分领父兵。（三国志卷五十八·陆抗传）"
+      ],
+      "topicIds": []
     }
   ],
   "events": [],
-  "collections": [],
+  "collections": [
+    "wujun-lushi"
+  ],
   "aliases": [
     "陆抗",
     "陆幼节"
@@ -280,6 +302,12 @@
       "part": "卷八十",
       "note": "泰始九年为大司马、荆州牧，泰始十年卒，年下注明公元二七三、二七四年。",
       "kind": "classic"
+    }
+  ],
+  "familyLinks": [
+    {
+      "collectionId": "wujun-lushi",
+      "kind": "member"
     }
   ],
   "bioLinks": [

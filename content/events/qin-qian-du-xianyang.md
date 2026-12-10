@@ -15,6 +15,9 @@ placeIds:
   - xianyang
 polity:
   - qin
+people:
+  - ying-quliang
+  - shang-yang
 result: 秦都自栎阳徙咸阳，据泾渭之会以临山东
 causes:
   - shangyang-bianfa

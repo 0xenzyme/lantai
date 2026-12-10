@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - shiguo
+categories:
+  - monarch
+primary: monarch
 birth: 928
 birthAccuracy: approx
 birthNote: 《十国春秋》卷080记居东府约二十年卒、年四十四；据卷081广顺元年（951）迁东府，约系 971 年卒，再按虚岁约推生年 928。

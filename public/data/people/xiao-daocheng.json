@@ -37,7 +37,7 @@
       "type": "kin",
       "directed": false,
       "notes": [
-        "同出兰陵萧氏，一建齐一建梁"
+        "萧衍之父萧顺之是齐高帝萧道成的族弟；萧衍不是萧道成之子。（梁书卷一·武帝纪上）"
       ],
       "topicIds": [
         "nanbei"
@@ -222,6 +222,18 @@
       "topicIds": [
         "nanbei"
       ]
+    },
+    {
+      "source": "xiao-daocheng",
+      "target": "xiao-ziliang",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "萧子良是齐武帝萧赜次子、齐高帝萧道成之孙。（南齐书卷三·武帝纪、卷四十·竟陵文宣王子良传）"
+      ],
+      "topicIds": [
+        "nanbei"
+      ]
     }
   ],
   "events": [
@@ -233,6 +245,7 @@
     }
   ],
   "collections": [
+    "lanling-xiaoshi",
     "nanchao-kaiguo-huangdi"
   ],
   "aliases": [
@@ -306,6 +319,12 @@
       "work": "南齐书",
       "part": "高帝纪",
       "kind": "classic"
+    }
+  ],
+  "familyLinks": [
+    {
+      "collectionId": "lanling-xiaoshi",
+      "kind": "member"
     }
   ],
   "bioLinks": [

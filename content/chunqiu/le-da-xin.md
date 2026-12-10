@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - song-guo
+categories:
+  - qingshi
+primary: qingshi
 birthAccuracy: unknown
-death: -499
-deathAccuracy: approx
-deathNote: 《春秋左傳正義》卷56鲁定公十一年（前499）记乐大心从宋公弟辰等据萧，取较晚本人活动作约位，非卒年。
+deathAccuracy: unknown
 title: 宋右师，奔曹据萧
 sources:
   - work: 春秋左傳正義
@@ -60,6 +61,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷56
         kind: classic
+    personalActivity: true
 ---
 
 乐大心是宋国大夫，传文以“右师”称他。宋国华、向之乱后，华亥等人出奔楚；宋公重新安排卿职，任乐祁为司马、仲几为左师、乐大心为右师，并以安定国人为目的。

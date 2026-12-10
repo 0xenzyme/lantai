@@ -23,6 +23,31 @@ sources:
   - work: 清史稿
     part: 恭亲王奕䜣传
     kind: classic
+experiences:
+  - id: beijing-heyue
+    label: 北京条约签订
+    yearAccuracy: unknown
+    event: beijing-heyue
+    note: 天津开埠，清廷割九龙司部分土地予英国，又依中俄续约失去乌苏里江以东至海之地。
+    sources: &a1
+      - work: 清史稿
+        part: 恭亲王奕䜣传
+        kind: classic
+    personalActivity: true
+  - id: zongliyamen-sheli
+    label: 总理衙门设立
+    yearAccuracy: unknown
+    event: zongliyamen-sheli
+    note: 设总理各国事务衙门
+    sources: *a1
+    personalActivity: true
+  - id: xinyou-zhengbian
+    label: 辛酉政变
+    yearAccuracy: unknown
+    event: xinyou-zhengbian
+    note: 肃顺处斩，垂帘听政
+    sources: *a1
+    personalActivity: true
 ---
 
 奕䜣为道光帝第六子，与咸丰帝同在书房习武；《清史稿》记二人共同制枪法二十八势、刀法十八势，道光赐名并赐白虹刀。咸丰即位后封他为恭亲王，咸丰二年分府，仍留内廷行走；咸丰四年迭授都统、右宗正、宗令；五年七月孝静成皇后崩后，本传记文宗责其礼仪疏略，罢军机大臣、宗令、都统；七年复授都统、九年再任内大臣。

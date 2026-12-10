@@ -28,7 +28,20 @@
       "lane": "consort"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "xiang-huanghou",
+      "target": "xiang-minzhong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "神宗向皇后为宰相向敏中的曾孙女。（《宋史》卷243）"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "aliases": [
@@ -39,6 +52,12 @@
       "work": "宋史",
       "part": "后妃传·钦圣宪肃向皇后",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "向敏中",
+      "personId": "xiang-minzhong"
     }
   ]
 }

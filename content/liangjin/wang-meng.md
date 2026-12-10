@@ -26,6 +26,17 @@ sources:
   - work: 晋书
     part: 王猛载记
     kind: classic
+experiences:
+  - id: huanwen-beifa
+    label: 桓温北伐
+    yearAccuracy: unknown
+    event: huanwen-beifa
+    note: 三次皆未定中原：354年入关中粮尽退，356年一度收复洛阳（旋复失），369年枋头大败；桓温威望受挫后转谋废立
+    sources:
+      - work: 晋书
+        part: 王猛载记
+        kind: classic
+    personalActivity: true
 ---
 
 王猛字景略，北海剧人，家于魏郡。少时贫寒，以卖畚为业，博学好兵书，性情严毅，浮华之士多轻笑他。王猛不以为意。徐统见而奇之，召他为功曹；王猛不应召，遂隐居华阴山，等待辅佐明主的时机。桓温入关时，王猛披褐前往相见，捫虱而谈当世；桓温问关中豪杰为何不来，他指出桓温已近长安却未渡灞水，百姓还看不清其心意。桓温默然，赠车马并授高官督护；王猛请教山中师长后没有随行，师长反问他：“卿与桓温岂并世哉！”

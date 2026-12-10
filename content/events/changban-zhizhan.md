@@ -28,6 +28,7 @@ people:
   - liu-bei
   - zhao-yun
   - zhang-fei
+  - gan-hou
 result: 曹操五千精骑一日一夜三百里追及刘备，备弃妻子与数十骑走；张飞二十骑据水断桥拒后，赵云保甘夫人刘禅得免
 consequences:
   - chibi-zhizhan
@@ -40,6 +41,9 @@ sources:
     kind: classic
   - work: 三国志
     part: 蜀书·关张马黄赵传
+    kind: classic
+  - work: 三国志
+    part: 蜀书·二主妃子传·先主甘皇后
     kind: classic
 ---
 

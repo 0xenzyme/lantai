@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - qin
+categories:
+  - vassal
+primary: vassal
 birthAccuracy: unknown
-death: -205
-deathAccuracy: approx
-deathNote: 生卒不详。史记：项羽分立瑕丘申阳为河南王，都洛阳（高祖本纪:69）；汉二年「塞王欣、翟王翳、河南王申陽皆降」（高祖本纪:77）。汉二年当前 205，此年为降汉之年，是活动年下限，非寿数。
+deathAccuracy: unknown
 activePlaces:
   - luoyang
 title: 张耳嬖臣，河南王
@@ -64,6 +65,7 @@ experiences:
       - work: 资治通鉴
         part: 卷009
         kind: classic
+    personalActivity: true
 ---
 
 申阳是瑕丘人，做张耳的嬖臣。秦二世三年，他下河南，引兵从项羽，迎楚军于河上。《史记·项羽本纪》记他的来历只有一句：「瑕丘申阳者，张耳嬖臣也。」《汉书·陈胜项籍传》称他为「瑕丘公申阳」，文字与史记略同，也说他先下河南、迎楚河上。两书都不为他立传，他的行事散见于项羽分封与高帝纪的记载。汉元年二月，项羽分天下王诸侯，以申阳先下河南、迎楚河上之功，立为河南王，都洛阳。《史记·高祖本纪》在诸王名单里称他为「楚将瑕丘申阳」，《汉书·异姓诸侯王表》也在他始王的名下记「故楚将」。他先是张耳亲近的人，继而自己平定河南，在河上迎接楚军，带兵从项羽；诸王表所记「楚将」，指受封以前的军中身份，并非说他一开始就出自项氏军中。

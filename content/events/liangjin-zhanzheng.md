@@ -25,6 +25,8 @@ people:
   - zhu-wen
   - zhu-zhen
 result: 梁晋夹河十余年，柏乡决胜负；923年汴州陷，后梁亡，河东入定中原。
+causes:
+  - zhu-wen-dai-tang
 sources:
   - work: 资治通鉴
     part: 后梁纪·开平二年、后唐纪·同光元年

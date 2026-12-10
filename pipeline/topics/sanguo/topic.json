@@ -792,6 +792,10 @@
     {
       "id": "gao-ding",
       "lane": "qunxiong"
+    },
+    {
+      "id": "liu-hui",
+      "lane": "caowei"
     }
   ],
   "relationTypes": [
@@ -1028,7 +1032,7 @@
       "source": "yuan-shao",
       "target": "yuan-shu",
       "type": "kin",
-      "note": "兄弟，旋即反目"
+      "note": "《三国志》正文称袁术为袁绍从弟；裴注引《魏书》另称袁绍是袁逢庶子，出后伯父袁成。两说并存。（三国志卷六·袁绍、袁术传及裴注）"
     },
     {
       "source": "ji-kang",
@@ -4997,6 +5001,36 @@
       "target": "cao-fang",
       "type": "ruler-subject",
       "note": "晋书宣帝纪：与大将军曹爽并受遗诏辅少主齐王"
+    },
+    {
+      "source": "yuan-shao",
+      "target": "gao-gan",
+      "type": "kin",
+      "note": "高干为袁绍外甥，领并州牧（《三国志》卷1：「甥高幹領并州牧」）"
+    },
+    {
+      "source": "cao-cao",
+      "target": "gao-gan",
+      "type": "rival",
+      "note": "高干先降曹操，后据壶关反叛，曹操率军征讨（《三国志》卷1：「十一年春正月，公征幹」）"
+    },
+    {
+      "source": "yuan-shao",
+      "target": "yuan-tan",
+      "type": "kin",
+      "note": "袁谭为袁绍长子，袁绍令他领青州。（三国志卷六·袁绍传）"
+    },
+    {
+      "source": "yuan-shao",
+      "target": "yuan-shang",
+      "type": "kin",
+      "note": "袁尚是袁绍的幼子。袁绍爱尚，想立他为后，却未明定。（三国志卷六·袁绍传）"
+    },
+    {
+      "source": "yuan-tan",
+      "target": "yuan-shang",
+      "type": "kin",
+      "note": "袁谭是袁尚的兄长，二人均为袁绍之子。（三国志卷六·袁绍传附谭、尚）"
     }
   ],
   "events": [

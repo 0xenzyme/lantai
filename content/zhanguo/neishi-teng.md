@@ -9,9 +9,7 @@ polity:
 categories:
   - general
 birthAccuracy: unknown
-death: -230
-deathAccuracy: approx
-deathNote: 《史記·秦始皇本紀》記秦王政十七年內史騰攻韓、得韓王安並置潁川郡；前230年是本人可考活動年，不是卒年。
+deathAccuracy: unknown
 title: 秦内史，攻韩俘韩王安
 sources:
   - work: 史記
@@ -36,6 +34,7 @@ experiences:
       - work: 史記
         part: 秦始皇本紀
         kind: classic
+    personalActivity: true
   - id: teng-han-fall
     label: 韩亡，六国首灭
     year: -230

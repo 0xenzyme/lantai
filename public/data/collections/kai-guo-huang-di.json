@@ -718,6 +718,10 @@
           "personId": "shi-shouxin"
         },
         {
+          "text": "王审琦",
+          "personId": "wang-shenqi"
+        },
+        {
           "text": "柴宗训",
           "personId": "chai-zongxun"
         },
@@ -1299,6 +1303,9 @@
         "zhao-guangyi"
       ],
       "result": "荆湖、后蜀、南汉、南唐和北汉先后并入宋，十国的割据局面结束。",
+      "causes": [
+        "chenqiao-bingbian"
+      ],
       "aliases": [
         "宋灭诸国",
         "宋平列国"
@@ -1360,7 +1367,8 @@
       ],
       "result": "后周恭帝禅位，赵匡胤称帝，国号宋。",
       "consequences": [
-        "beijiu-shibingquan"
+        "beijiu-shibingquan",
+        "beisong-tongyi"
       ],
       "aliases": [
         "陈桥驿兵变",
@@ -1449,6 +1457,10 @@
         "tie-mu-zhen"
       ],
       "result": "铁木真称成吉思皇帝，蒙古汗权建立",
+      "consequences": [
+        "tie-mu-zhen-xi-zheng",
+        "mengxia-zhanzheng"
+      ],
       "aliases": [
         "太祖元年",
         "青吉斯称帝"
@@ -1656,6 +1668,9 @@
       "polity": [
         "han"
       ],
+      "people": [
+        "liu-bang"
+      ],
       "result": "刘邦即皇帝位，西汉政权建立",
       "causes": [
         "gaixia-zhizhan"
@@ -1679,6 +1694,10 @@
       "proseLinks": {
         "desc": [
           {
+            "text": "刘邦",
+            "personId": "liu-bang"
+          },
+          {
             "text": "垓下之战",
             "kind": "event",
             "id": "gaixia-zhizhan"
@@ -1690,6 +1709,10 @@
           }
         ],
         "result": [
+          {
+            "text": "刘邦",
+            "personId": "liu-bang"
+          },
           {
             "text": "西汉",
             "kind": "era",
@@ -1722,7 +1745,12 @@
       ],
       "result": "定国号曰明，建元洪武",
       "causes": [
-        "panyanghu-zhizhan"
+        "panyanghu-zhizhan",
+        "yuanmo-qunxiong"
+      ],
+      "consequences": [
+        "weisuo-huangce",
+        "zhongshu-feisheng"
       ],
       "aliases": [
         "朱元璋称帝",
@@ -1979,6 +2007,9 @@
         "yang-su"
       ],
       "result": "韩擒虎入建康，陈后主被擒，陈亡，南北重归一统",
+      "causes": [
+        "yang-jian-dai-zhou"
+      ],
       "aliases": [
         "灭陈一统",
         "后主亡陈",
@@ -2079,6 +2110,9 @@
         "jinyang-qibing",
         "jiangdu-zhibian"
       ],
+      "consequences": [
+        "hulao-zhizhan"
+      ],
       "aliases": [
         "tang-gai"
       ],
@@ -2157,7 +2191,8 @@
       ],
       "consequences": [
         "kaihuang-lv",
-        "sansheng-liubu"
+        "sansheng-liubu",
+        "sui-mie-chen"
       ],
       "aliases": [
         "杨坚代周称帝",

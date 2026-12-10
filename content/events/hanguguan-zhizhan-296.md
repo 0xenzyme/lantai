@@ -23,6 +23,8 @@ belligerents:
   - zhao
   - song-guo
   - qin
+people:
+  - mengchang-jun
 result: 齐魏韩联军攻入函谷关，秦求和归还韩魏河外之地
 sources:
   - work: 资治通鉴

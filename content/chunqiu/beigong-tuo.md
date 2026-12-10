@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - wei-guo
+categories:
+  - qingshi
+primary: qingshi
 birthAccuracy: unknown
-death: -531
-deathAccuracy: approx
-deathNote: 《春秋左傳正義》卷45鲁昭公十一年（前531）经仍列卫北宫佗参加厥憖之会；前531年是本人活动下限，也是卒年下限，非寿数、非实际卒年。实际卒年不详。
+deathAccuracy: unknown
 title: 卫大夫，北宫文子
 sources:
   - work: 春秋左傳正義
@@ -44,6 +45,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷45
         kind: classic
+    personalActivity: true
 ---
 
 北宫佗是卫国大夫，称北宫文子。襄公三十年，他以卫国代表身份参加澶渊诸侯大夫之会，商议宋国火灾后的救济。会后诸大夫没有按议归还财物，《左传》把会者整体未履行承诺视为失信；传文没有单独说明北宫佗是否归还。

@@ -12,9 +12,7 @@ categories:
 primary: classics
 birthAccuracy: unknown
 birthNote: 生年不详
-death: -60
-deathAccuracy: approx
-deathNote: 卒年不详。《汉书·儒林传》称赵宾「后宾死，莫能持其说」，其活动与孟喜同时；取宣帝神爵二年（前 60）为约，非寿数。
+deathAccuracy: unknown
 title: 蜀人治《易》，饰《易》文，以「箕子明夷」立异说
 tags:
   - 西汉

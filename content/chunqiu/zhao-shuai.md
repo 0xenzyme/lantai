@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - jin-guo
+categories:
+  - qingshi
+primary: qingshi
 birthAccuracy: unknown
 death: -622
 deathAccuracy: exact

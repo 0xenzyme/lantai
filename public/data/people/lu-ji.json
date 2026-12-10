@@ -60,10 +60,22 @@
       "topicIds": [
         "liangjin"
       ]
+    },
+    {
+      "source": "lu-ji",
+      "target": "lu-kang",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "陆机是陆抗之子；陆抗去世后，陆机与兄弟分领父兵。（三国志卷五十八·陆抗传；晋书卷五十四·陆机传）"
+      ],
+      "topicIds": []
     }
   ],
   "events": [],
-  "collections": [],
+  "collections": [
+    "wujun-lushi"
+  ],
   "aliases": [
     "陆机",
     "陆士衡"
@@ -100,7 +112,17 @@
       "kind": "classic"
     }
   ],
+  "familyLinks": [
+    {
+      "collectionId": "wujun-lushi",
+      "kind": "member"
+    }
+  ],
   "bioLinks": [
+    {
+      "text": "陆抗",
+      "personId": "lu-kang"
+    },
     {
       "text": "陆云",
       "personId": "lu-yun"

@@ -34,7 +34,20 @@
       "lane": "literati"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "yan-su",
+      "target": "zhang-dexiang",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "燕肃奉诏与章得象、冯元一同详定刻漏。（《宋史》卷298）"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "works": [
@@ -83,6 +96,12 @@
       "work": "宋史",
       "part": "燕肃传",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "章得象",
+      "personId": "zhang-dexiang"
     }
   ],
   "proseLinks": {

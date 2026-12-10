@@ -58,6 +58,7 @@ works:
         kind: classic
 experiences:
   - id: yiwen-leiju-bianzhuan
+    personalActivity: true
     label: 奉诏合撰《艺文类聚》
     year: 624
     yearAccuracy: exact

@@ -24,7 +24,20 @@
       "lane": "minister"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "han-hou",
+      "target": "xian-fu",
+      "type": "contact",
+      "directed": false,
+      "notes": [
+        "韩侯出行宿于屠，显父备酒为他饯行（《诗经》韓奕：「顯父餞之，清酒百壺」）"
+      ],
+      "topicIds": [
+        "xizhou"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "aliases": [

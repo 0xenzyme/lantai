@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - nan
+categories:
+  - scholar
+primary: scholar
 birth: 462
 birthAccuracy: approx
 birthNote: 生年无史料直书，由卒年与享年虚岁上推。据「普通二年，卒，時年六十」raw/南朝/梁書/卷50.md:39

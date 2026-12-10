@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - liang-guo
+categories:
+  - vassal
+primary: vassal
 birthAccuracy: unknown
-death: -642
-deathAccuracy: approx
-deathNote: 卒年不详；取鲁僖公十八年前642年左传记「梁伯益其國」为本人可系年的活动下限，非寿数。僖公十九年梁亡不等于梁伯卒。
+deathAccuracy: unknown
 title: 梁国国君，营造城邑而失国
 sources:
   - work: 春秋左傳正義
@@ -33,6 +34,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷13
         kind: classic
+    personalActivity: true
 ---
 
 《左传》保存的梁伯事迹集中在鲁僖公十七至十九年的梁国叙事中。传文在鲁僖公十七年的叙事中追述这桩婚事；原文没有给婚事另系年份，只说晋惠公在梁国期间，梁伯把女儿嫁给他。传文称这位女子为梁嬴，说她怀孕过期后，卜招父和儿子为此占卜；卜招父之子占称将生一男一女，男为人臣、女为人妾，于是男孩名圉、女孩名妾。后来子圉向西到秦国做人质，妾也在秦国为宦女。传文把生育预言与两人的后续经历相接：圉后来为质，妾则成为宦女，预言与他们在秦国的身份相应。

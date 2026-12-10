@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - lu
+categories:
+  - confucian
+primary: confucian
 birth: -536
 birthAccuracy: approx
 birthNote: 《史记·仲尼弟子列传》称闵损比孔子年轻十五岁，《孔子世家》系孔子生于鲁襄公二十二年（前551）；上推约前536年，非独立生年纪事。

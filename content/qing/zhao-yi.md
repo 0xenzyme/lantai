@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - qing
+categories:
+  - historian
+primary: historian
 birthAccuracy: unknown
 death: 1810
 deathAccuracy: approx

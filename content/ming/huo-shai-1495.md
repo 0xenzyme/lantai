@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - mongol
+categories:
+  - warlord
+primary: warlord
 birthAccuracy: unknown
-death: 1504
-deathAccuracy: approx
-deathNote: 《明史》对火筛的系年记载止于弘治十七年（1504）六月「火篩入大同，指揮鄭瑀力戰死」`raw/明/明史/卷15.md:364`，此后不见其名。卒年不载，此为活动下限，非寿数。
+deathAccuracy: unknown
 title: 蒙古部长，东西边患
 sources:
   - work: 明史
@@ -17,6 +18,7 @@ sources:
     kind: classic
 experiences:
   - id: huo-shai-rise-1495
+    personalActivity: true
     label: 入套驻牧，与小王子相倚日强，三入辽东
     year: 1495
     yearAccuracy: exact
@@ -27,6 +29,7 @@ experiences:
         part: 卷327·外国八·鞑靼
         kind: classic
   - id: huo-shai-datong-1500
+    personalActivity: true
     label: 连寇大同，败王杲，为张俊所却
     year: 1500
     yearAccuracy: exact
@@ -53,6 +56,7 @@ experiences:
         part: 卷173·朱晖传
         kind: classic
   - id: huo-shai-datong-1504
+    personalActivity: true
     label: 入大同，指挥郑瑀力战死，明史系年至此
     year: 1504
     yearAccuracy: exact

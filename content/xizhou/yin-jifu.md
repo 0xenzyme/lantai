@@ -9,9 +9,7 @@ polity:
 categories:
   - qingshi
 birthAccuracy: unknown
-death: -823
-deathAccuracy: approx
-deathNote: 卒年不详。仅据《今本竹书纪年》宣王五年帅师伐猃狁，取前823年为活动年锚点，非确切卒年。
+deathAccuracy: unknown
 title: 宣王时帅师伐猃狁
 tags:
   - 伐猃狁

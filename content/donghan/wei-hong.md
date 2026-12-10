@@ -11,9 +11,7 @@ categories:
   - classics
 primary: scholar
 birthAccuracy: unknown
-death: 57
-deathAccuracy: approx
-deathNote: 卒年不详。传云「少与河南郑兴俱好古学」「光武以为议郎」raw/东汉/後漢書/卷79下.md:83；光武之世当 25—57，取末年（57）为可见活动上限系年，非寿数。
+deathAccuracy: unknown
 title: 东汉古文经学家，《毛诗序》《汉旧仪》作者
 tags:
   - 东汉

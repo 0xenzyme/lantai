@@ -12,9 +12,7 @@ categories:
 primary: classics
 birthAccuracy: unknown
 birthNote: 生年不详
-death: -51
-deathAccuracy: approx
-deathNote: 卒年不详。《汉书·儒林传》载甘露中与《五经》诸儒杂论同异于石渠阁；甘露三年为前 51 年，取此年为可见活动年，非寿数。
+deathAccuracy: unknown
 title: 田王孙弟子，施氏《易》开宗
 tags:
   - 西汉
@@ -88,6 +86,7 @@ experiences:
       - work: 汉书
         part: 卷088·儒林传
         kind: classic
+    personalActivity: true
   - id: shou-zhangyu
     label: 授张禹、鲁伯，施家有张、彭之学
     yearAccuracy: unknown

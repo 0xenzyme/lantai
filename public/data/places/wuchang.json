@@ -1030,7 +1030,8 @@
         "张茂先"
       ],
       "roles": [
-        "event"
+        "event",
+        "experience"
       ],
       "sampleNote": "晋灭吴之战",
       "sampleYear": 279
@@ -1117,7 +1118,8 @@
         "晋明帝"
       ],
       "roles": [
-        "event"
+        "event",
+        "experience"
       ],
       "sampleNote": "王敦之乱",
       "sampleYear": 322
@@ -1258,6 +1260,7 @@
       ],
       "roles": [
         "event",
+        "experience",
         "active"
       ],
       "sampleNote": "王敦之乱",
@@ -1266,7 +1269,9 @@
   ],
   "collections": [
     "sanguo-kaiguo-huangdi",
-    "langya-wangshi"
+    "langya-wangshi",
+    "taiyuan-wangshi",
+    "wujun-lushi"
   ],
   "collectionRecords": [
     {
@@ -1350,6 +1355,9 @@
       "name": "琅琊王氏",
       "category": "era",
       "summary": "王敦与王导曾一同辅佐司马睿。等王敦举兵，王导却要带子弟到朝廷待罪。两人同属一门，临事的选择却差点牵连全家。",
+      "tags": [
+        "世家大族"
+      ],
       "featuredOrder": 58,
       "listType": "curated",
       "dynasties": [
@@ -1367,12 +1375,16 @@
         "王羲之",
         "王逸少",
         "王右军",
+        "王凝之",
         "王献之",
         "子敬",
         "大令",
+        "王神爱",
+        "安僖王皇后",
         "王俭",
         "王仲宝",
-        "南昌文宪公"
+        "南昌文宪公",
+        "谢道韫"
       ],
       "memberIds": [
         "wang-rong",
@@ -1380,10 +1392,123 @@
         "wang-dao",
         "wang-dun",
         "wang-xizhi",
+        "wang-ningzhi",
         "wang-xianzhi",
+        "wang-shenai",
         "wang-jian-nanchang"
       ],
-      "memberCount": 7,
+      "memberCount": 9,
+      "featuredMembers": []
+    },
+    {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "王允",
+            "personId": "wang-yun"
+          },
+          {
+            "text": "王凌",
+            "personId": "wang-ling"
+          },
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          }
+        ]
+      },
+      "contractVersion": 1,
+      "id": "taiyuan-wangshi",
+      "name": "太原王氏",
+      "category": "era",
+      "summary": "长安城破，王允不肯随吕布离去，年少的侄子王凌却翻城逃回太原。后来王凌与晋阳人王昶齐名，王昶年纪小，待他如兄。",
+      "tags": [
+        "世家大族"
+      ],
+      "featuredOrder": 81,
+      "listType": "curated",
+      "dynasties": [
+        "eastern-han",
+        "three-kingdoms",
+        "western-jin"
+      ],
+      "memberSearchTerms": [
+        "王允",
+        "王子师",
+        "王凌",
+        "王彦云",
+        "王昶",
+        "王文舒",
+        "王浑",
+        "王玄冲"
+      ],
+      "memberIds": [
+        "wang-yun",
+        "wang-ling",
+        "wang-chang",
+        "wang-hun"
+      ],
+      "memberCount": 4,
+      "featuredMembers": []
+    },
+    {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "陆机",
+            "personId": "lu-ji"
+          },
+          {
+            "text": "陆逊",
+            "personId": "lu-xun"
+          },
+          {
+            "text": "陆抗",
+            "personId": "lu-kang"
+          },
+          {
+            "text": "陆云",
+            "personId": "lu-yun"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      },
+      "contractVersion": 1,
+      "id": "wujun-lushi",
+      "name": "吴郡陆氏",
+      "category": "era",
+      "summary": "在洛阳，有人当众问陆机，陆逊、陆抗跟他到底有多亲。陆机料定对方明知故问，弟弟陆云却说，两地相隔这么远，他也许当真不知道。",
+      "tags": [
+        "世家大族"
+      ],
+      "featuredOrder": 86,
+      "listType": "curated",
+      "dynasties": [
+        "three-kingdoms",
+        "western-jin"
+      ],
+      "memberSearchTerms": [
+        "陆逊",
+        "陆伯言",
+        "陆抗",
+        "陆幼节",
+        "陆机",
+        "陆士衡",
+        "陆云",
+        "陆士龙"
+      ],
+      "memberIds": [
+        "lu-xun",
+        "lu-kang",
+        "lu-ji",
+        "lu-yun"
+      ],
+      "memberCount": 4,
       "featuredMembers": []
     }
   ],

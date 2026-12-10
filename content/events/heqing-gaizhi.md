@@ -13,6 +13,8 @@ placeIds:
   - taiyuan
 polity:
   - bei
+people:
+  - gao-zhan
 result: 《北齐律》颁行，为隋《开皇律》与唐律的直接蓝本
 aliases:
   - 北齐律颁行

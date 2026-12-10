@@ -22,6 +22,8 @@ people:
   - tie-mu-zhen
 result: 夏主出降，西夏灭亡。
 parent: mengxia-zhanzheng
+causes:
+  - mengxia-zhanzheng
 sources:
   - work: 元史
     part: 卷001·太祖紀

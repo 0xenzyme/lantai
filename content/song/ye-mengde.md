@@ -6,6 +6,10 @@ profile: full
 gender: male
 polity:
   - song
+categories:
+  - literature
+  - poetry
+primary: literature
 birthAccuracy: unknown
 birthPlaceId: suzhou
 death: 1148

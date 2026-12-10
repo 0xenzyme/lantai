@@ -6,15 +6,28 @@ profile: full
 gender: male
 polity:
   - ming
+categories:
+  - neo-confucian
+  - science
+primary: neo-confucian
 birthAccuracy: unknown
-death: 1529
-deathAccuracy: approx
-deathNote: 本传记嘉靖八年举进士第一（1529），后文仅记隆庆初卒而未系年；1529只是目前可证的活动下限，不是实际卒年或寿数。
+deathAccuracy: unknown
 title: 嘉靖状元，绘广舆图
 sources:
   - work: 明史
     part: 卷283·列传第一百七十一·儒林二·罗洪先
     kind: classic
+experiences:
+  - id: year-1529-record
+    label: 中进士第一
+    year: 1529
+    yearAccuracy: exact
+    personalActivity: true
+    note: 嘉靖八年，罗洪先中进士第一。
+    sources:
+      - work: 明史
+        part: 卷283·列传第一百七十一·儒林二·罗洪先
+        kind: classic
 ---
 
 罗洪先字达夫，吉水人。父罗循进士出身，曾任兵部武选郎中，后历知镇江、淮安二府，并任徐州兵备副使。罗循考选武职时，罢去二十余名出自刘瑾门下的指挥管事；刘瑾为此怒骂尚书王敞。王敞惧，催促他改奏，罗循故意拖延，数日后刘瑾败亡，王敞才向他致谢。洪先幼年仰慕罗伦，十五岁读王守仁《传习录》而喜爱，想前往受业未获父亲同意，随后从同邑李中学习。

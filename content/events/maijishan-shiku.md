@@ -14,6 +14,8 @@ place: 麦积山
 placeNow: 今甘肃天水东南麦积山
 polity:
   - shiliuguo
+people:
+  - yao-xing
 result: 秦州崖面自此开龛造像，与敦煌、云冈并起于北朝前期，为中国四大石窟之一
 aliases:
   - 麦积山

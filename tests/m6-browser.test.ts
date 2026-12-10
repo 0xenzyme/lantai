@@ -472,9 +472,16 @@ test('M6 production 年表移动焦点闭环与筛选抽屉', { timeout: 90_000 
   });
   await waitForServer();
   browser = await chromium.launch(launchOptions());
-  const page = await browser.newPage({ viewport: { width: 390, height: 844 } });
+  const page = await browser.newPage({ viewport: { width: 393, height: 684 } });
   await page.goto(`${origin}/timeline?topic=tang&view=tianbao&person=li-bai&from=710&to=770`);
   await ready(page, '.timeline-app #card.show');
+  assert.equal(await page.locator('#card').getAttribute('aria-modal'), null);
+  assert.equal(await page.locator('#chart').evaluate((canvas) => !canvas.closest('[inert]')), true);
+  const chart = await page.locator('#chart').boundingBox();
+  const summary = await page.locator('#card').boundingBox();
+  assert.ok(chart && summary && chart.height >= 140 && chart.y + chart.height <= summary.y, '短屏摘要与可读的年表同屏');
+  await page.getByRole('link', { name: '查看李白列传' }).waitFor();
+  await page.getByRole('button', { name: '展开资料' }).click();
   assert.equal(await page.locator('#card').getAttribute('aria-modal'), 'true');
   for (let index = 0; index < 4; index += 1) {
     await page.keyboard.press('Tab');
@@ -492,7 +499,7 @@ test('M6 production 年表移动焦点闭环与筛选抽屉', { timeout: 90_000 
   await page.locator('#btn-filter-toggle').click();
   assert.equal(await page.locator('#lane-panel').evaluate((panel) => (panel as HTMLElement).inert), false);
   assert.equal(await page.locator('#btn-filter-toggle').getAttribute('aria-expanded'), 'true');
-  assert.equal(await page.evaluate(() => document.activeElement?.id), 'search');
+  assert.equal(await page.evaluate(() => document.activeElement?.id), 'btn-filter-close');
   await page.keyboard.press('Escape');
   assert.equal(await page.locator('#lane-panel').getAttribute('aria-hidden'), 'true');
   assert.equal(await page.evaluate(() => document.activeElement?.id), 'btn-filter-toggle');
@@ -512,6 +519,79 @@ test('M6 production 年表移动焦点闭环与筛选抽屉', { timeout: 90_000 
   assert.equal(await page.locator('#lt-site-menu').isHidden(), true);
   assert.equal(await page.evaluate(() => document.activeElement?.hasAttribute('data-site-menu')), true);
   await page.close();
+});
+
+test('移动年表在搜索键盘收起后显示选中行，尊重手动拖动和分享位置', { timeout: 60_000 }, async (context) => {
+  const server = previewServer();
+  let browser: Browser | undefined;
+  context.after(async () => {
+    await browser?.close();
+    server?.kill('SIGTERM');
+  });
+  await waitForServer();
+  browser = await chromium.launch(launchOptions());
+  const full = { width: 393, height: 684 };
+  const typing = { width: 393, height: 500 };
+  const page = await browser.newPage({ viewport: full, isMobile: true, hasTouch: true });
+  await page.addInitScript(() => {
+    const fillText = CanvasRenderingContext2D.prototype.fillText;
+    CanvasRenderingContext2D.prototype.fillText = function (text, x, y, ...rest) {
+      if (this.canvas.id === 'chart' && text === '李白') {
+        const transform = this.getTransform();
+        this.canvas.dataset.labelY = String(
+          ((transform.d * y + transform.f) * this.canvas.clientHeight) / this.canvas.height,
+        );
+      }
+      return fillText.call(this, text, x, y, ...rest);
+    };
+  });
+  const chart = page.locator('#chart');
+  const searchWhileShort = async () => {
+    await page.goto(`${origin}/timeline?topic=han`);
+    await page.locator('body[data-timeline-ready="true"]').waitFor({ state: 'attached' });
+    await page.locator('#search').tap();
+    await page.setViewportSize(typing);
+    await page.locator('#search').fill('李白');
+    await page.locator('#search-results [data-action="select"][data-id="li-bai"]').tap();
+    await page.getByRole('link', { name: '查看李白列传' }).waitFor();
+  };
+  const restoreHeight = async () => {
+    await page.setViewportSize(full);
+    await page.waitForFunction(() => (document.querySelector('#chart')?.clientHeight ?? 0) >= 160);
+    await page.evaluate(
+      () => new Promise<void>((resolve) => requestAnimationFrame(() => requestAnimationFrame(() => resolve()))),
+    );
+  };
+  const scroll = () => Number(new URL(page.url()).searchParams.get('scroll'));
+  await searchWhileShort();
+  await restoreHeight();
+  const onCanvas = await chart.evaluate(
+    (c: HTMLCanvasElement) => Number(c.dataset.labelY) > 55 && Number(c.dataset.labelY) < c.clientHeight - 8,
+  );
+  assert.ok(onCanvas, '李白的名字要画在刻度下方、摘要上方');
+
+  await searchWhileShort();
+  const box = await chart.boundingBox();
+  assert.ok(box && box.height > 15);
+  const beforeDrag = scroll();
+  await page.mouse.move(box.x + 80, box.y + box.height - 3);
+  await page.mouse.down();
+  await page.mouse.move(box.x + 80, box.y + 3, { steps: 5 });
+  await page.mouse.up();
+  await page.waitForFunction(
+    (before) => Number(new URL(location.href).searchParams.get('scroll')) !== before,
+    beforeDrag,
+  );
+  const afterDrag = scroll();
+  await restoreHeight();
+  assert.equal(scroll(), afterDrag, '后续拖动优先于搜索定位');
+
+  const shared = page.url();
+  await page.setViewportSize(typing);
+  await page.goto(shared);
+  await page.getByRole('link', { name: '查看李白列传' }).waitFor();
+  await restoreHeight();
+  assert.equal(scroll(), afterDrag, '分享视窗恢复原来的阅读位置');
 });
 
 test('M6 production 年表实体焦点与选中行定位', { timeout: 90_000 }, async (context) => {

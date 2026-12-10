@@ -86,6 +86,18 @@
     },
     {
       "source": "yelv-abaoji",
+      "target": "han-yanhui",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "耶律阿保机召见韩延徽，命他参与军谋（《辽史》卷74：「太祖召與語，合上意，立命參軍事」）"
+      ],
+      "topicIds": [
+        "wudai"
+      ]
+    },
+    {
+      "source": "yelv-abaoji",
       "target": "yelv-bei",
       "type": "kin",
       "directed": false,
@@ -175,7 +187,9 @@
       ]
     }
   ],
-  "collections": [],
+  "collections": [
+    "liao-dihou-yu-nanbeimian"
+  ],
   "experiences": [
     {
       "id": "yelv-abaoji-yunzhou",
@@ -268,6 +282,10 @@
     {
       "text": "周德威",
       "personId": "zhou-dewei"
+    },
+    {
+      "text": "韩延徽",
+      "personId": "han-yanhui"
     },
     {
       "text": "耶律倍",

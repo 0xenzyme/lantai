@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - qing
+categories:
+  - classics
+primary: classics
 birth: 1848
 birthAccuracy: approx
 birthNote: 清史稿卷482载宣统元年（1909）礼制馆征、未几卒，「年六十二」；由卒年与年岁逆推，生年约 1848，非确数。raw/清/清史稿/卷482.md:407

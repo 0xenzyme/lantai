@@ -50,6 +50,30 @@
       "topicIds": [
         "qing"
       ]
+    },
+    {
+      "source": "liu-ming-chuan",
+      "target": "nie-shi-cheng",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "《清史稿》卷467：「從劉銘傳分援江、浙、閩、皖」。聂士成入淮军后随刘铭传出援四省。"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "bao-chao",
+      "target": "liu-ming-chuan",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "《清史稿》卷409：「與淮軍將劉銘傳約期於安陸永隆河夾擊」。鲍超与刘铭传约定在永隆河夹击捻军。"
+      ],
+      "topicIds": [
+        "qing"
+      ]
     }
   ],
   "events": [],
@@ -118,6 +142,10 @@
           {
             "text": "曾国藩",
             "personId": "zeng-guofan"
+          },
+          {
+            "text": "鲍超",
+            "personId": "bao-chao"
           }
         ]
       }

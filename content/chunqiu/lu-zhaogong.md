@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - lu
+categories:
+  - vassal
+primary: vassal
 birthAccuracy: unknown
 death: -510
 deathAccuracy: exact

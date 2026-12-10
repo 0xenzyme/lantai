@@ -171,25 +171,6 @@
   ],
   "events": [
     {
-      "id": "baituanwei-zhizhan",
-      "roles": [
-        "person",
-        "commander"
-      ]
-    },
-    {
-      "id": "ge-yanyun-shi-liu-zhou",
-      "roles": [
-        "person"
-      ]
-    },
-    {
-      "id": "houhan-jianli",
-      "roles": [
-        "person"
-      ]
-    },
-    {
       "id": "houjin-jianli",
       "roles": [
         "person"
@@ -205,6 +186,12 @@
       "id": "jinyang-zhiwei",
       "roles": [
         "commander"
+      ]
+    },
+    {
+      "id": "liu-zhiyuan-jian-han",
+      "roles": [
+        "person"
       ]
     },
     {
@@ -246,6 +233,7 @@
     {
       "id": "yangcheng-zhizhan",
       "roles": [
+        "person",
         "commander"
       ]
     },
@@ -256,7 +244,9 @@
       ]
     }
   ],
-  "collections": [],
+  "collections": [
+    "liao-dihou-yu-nanbeimian"
+  ],
   "experiences": [
     {
       "id": "yelv-deguang-succession",
@@ -282,10 +272,10 @@
       }
     },
     {
-      "id": "ge-yanyun-shi-liu-zhou",
+      "id": "yanyun-shiliuzhou-gerang",
       "label": "割燕云十六州",
       "yearAccuracy": "unknown",
-      "event": "ge-yanyun-shi-liu-zhou",
+      "event": "yanyun-shiliuzhou-gerang",
       "note": "册立石敬瑭，接受幽蓟等十六州。",
       "sources": [
         {

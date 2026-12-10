@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - tanz-guo
+categories:
+  - vassal
+primary: vassal
 birthAccuracy: unknown
-death: -525
-deathAccuracy: approx
-deathNote: 《春秋左传正义》卷48记昭公十七年「秋，郯子來朝」，前525年为此人活动约位，非寿数；哀公十年的同号郯子相距四十年，不能确证为同一人。
+deathAccuracy: unknown
 title: 郯子，孔子问官
 sources:
   - work: 春秋左傳正義
@@ -25,6 +26,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷48
         kind: classic
+    personalActivity: true
   - id: tanzzi-kongzi-wenxue
     label: 孔子来学
     year: -525

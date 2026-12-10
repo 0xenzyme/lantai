@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - jin
+categories:
+  - literature
+primary: literature
 birthAccuracy: unknown
-death: 362
-deathAccuracy: approx
-deathNote: 通鉴系于隆和元年（362）上疏（raw/通代/資治通鑑/卷101.md:110）；卒年无载，此系活动年，非寿数。
+deathAccuracy: unknown
 title: 东晋文宗，天台山赋作者
 sources:
   - work: 资治通鉴
@@ -18,9 +19,25 @@ sources:
   - work: 晋书
     part: 卷056·孙楚传附孙绰
     kind: classic
+  - work: 晋书
+    part: 卷56·孙楚传附孙绰
+    kind: classic
+experiences:
+  - id: year-362-record
+    label: 隆和元年上疏
+    year: 362
+    yearAccuracy: exact
+    personalActivity: true
+    note: 《资治通鉴》把孙绰上疏一事系于隆和元年。
+    sources:
+      - work: 資治通鑑
+        part: 卷101
+        kind: classic
 ---
 
 孙绰字兴公，太原中都人，是孙楚之孙。少年时与高阳许询都怀有高尚志趣，在会稽居住并游赏山水十余年，写《遂初赋》寄托其意。他与许询同为一时名流，却各有声名取舍：有人爱许询高迈，有人重孙绰才藻；孙绰自认许询高情远致难以企及，但在吟咏上许询应当推他居前。所居斋前有松，他常亲自守护，并以枫柳虽粗壮却不堪栋梁作答。
+
+他尤其推重张衡《二京赋》、左思《三都赋》，以“五经之鼓吹”相许。
 
 孙绰作《天台山赋》，辞采精工，初成便请范荣期掷地试听，自己预言会有金石之声；范荣期以“恐此金石非中宫商”戏答，孙绰每逢佳句又说“应是我辈语”。他后来历任庾亮参军、章安令、太学博士、尚书郎，殷浩任扬州刺史时请他作建威长史；会稽内史王羲之又引为右军长史，继而任永嘉太守、散骑常侍并领著作郎。文士以他为当时翘楚，桓温、王导、郗鉴、庾氏诸公去世，往往要由他撰写碑文后才刻石。
 

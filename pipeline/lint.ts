@@ -1,13 +1,14 @@
+import { dynastyTopics, eraPersonIds } from './era-people';
 import { readFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-import { bioLinkProblems } from '../src/contract';
+import { bioLinkProblems, memberGroupReferenceProblems } from '../src/contract';
 import type { Catalog, Topic } from '../src/types';
 import { dynastyHits } from './compile';
-import { biographyDateGaps, biographySourceGaps } from './editorial/biography-source-gaps';
 import type {
   CandidateEntry,
+  CrossTopicKin,
   DynastyTerm,
   LintMessage,
   PipelineData,
@@ -188,6 +189,13 @@ function lintPersonExtensions(person: RegistryPerson, path: string): LintMessage
     if (!experience.label?.trim() || !experience.note?.trim()) {
       messages.push({ level: 'error', path: experiencePath, message: '经历必须有 label 与 note' });
     }
+    if (
+      experience.personalActivity &&
+      ((!experience.event && (experience.year === undefined || experience.yearAccuracy === 'unknown')) ||
+        !hasReliableSource(experience.sources))
+    ) {
+      messages.push({ level: 'error', path: experiencePath, message: '纪年页的本人活动必须有纪年和可核出处' });
+    }
     messages.push(...lintOptionalYear(experience, experiencePath, true));
     messages.push(...lintSources(experience.sources, experiencePath, 'sources'));
   }
@@ -313,14 +321,8 @@ export function lintRegistryPerson(
   if (!person.sources || person.sources.length === 0) {
     messages.push({ level: 'error', path, message: '缺少出处' });
   }
-  // 已登记史料不足或仅缺生卒日期且生卒俱不可考者可同时留空；其他人物至少要有一端的时间锚点。
-  if (
-    person.birth === undefined &&
-    person.death === undefined &&
-    !biographySourceGaps.has(person.id) &&
-    !biographyDateGaps.has(person.id)
-  ) {
-    messages.push({ level: 'error', path, message: '生卒年全为空' });
+  if (person.birth === undefined && person.death === undefined && !hasReliableSource(person.sources)) {
+    messages.push({ level: 'error', path, message: '生卒俱不详时，人物身份须有 classic 或 modern 出处支撑' });
   }
   if (person.birth === undefined && person.birthAccuracy !== 'unknown') {
     messages.push({ level: 'error', path, message: '缺生年时 birthAccuracy 应为 unknown' });
@@ -1037,7 +1039,10 @@ function relationMerge(topic: TopicDraft, relation: TopicDraft['relations'][numb
   };
 }
 
-export function mergeTopicRelations(topics: TopicDraft[]): { relations: RelationMerge[]; messages: LintMessage[] } {
+export function mergeTopicRelations(
+  topics: TopicDraft[],
+  crossTopicKin: CrossTopicKin[] = [],
+): { relations: RelationMerge[]; messages: LintMessage[] } {
   const merges = new Map<string, RelationMerge>();
   const messages: LintMessage[] = [];
   for (const topic of topics) {
@@ -1060,6 +1065,48 @@ export function mergeTopicRelations(topics: TopicDraft[]): { relations: Relation
       if (!existing.topicIds.includes(topic.meta.id)) existing.topicIds.push(topic.meta.id);
     }
   }
+  const path = 'registry/cross-topic-kin.json';
+  const people = new Set(topics.flatMap((topic) => topic.people.map((person) => person.id)));
+  if (!Array.isArray(crossTopicKin)) {
+    messages.push({ level: 'error', path, message: '跨专题亲缘须为数组' });
+  } else {
+    for (const entry of crossTopicKin) {
+      if (!entry || !people.has(entry.source) || !people.has(entry.target) || entry.source === entry.target) {
+        messages.push({ level: 'error', path, message: '亲缘的两端须为不同的已登记人物' });
+        continue;
+      }
+      if (
+        typeof entry.note !== 'string' ||
+        !entry.note.trim() ||
+        typeof entry.citation !== 'string' ||
+        !entry.citation.trim()
+      ) {
+        messages.push({ level: 'error', path, message: `亲缘 ${entry.source} / ${entry.target} 须写明关系与出处` });
+        continue;
+      }
+      const [source, target] = [entry.source, entry.target].sort();
+      const key = [source, target, 'kin'].join('\0');
+      if (merges.has(key)) {
+        messages.push({ level: 'error', path, message: `亲缘重复：${source} / ${target}` });
+        continue;
+      }
+      if (
+        topics.some((topic) => topic.people.some((p) => p.id === source) && topic.people.some((p) => p.id === target))
+      ) {
+        messages.push({ level: 'error', path, message: `亲缘 ${source} / ${target} 有共同专题，应在该专题登记` });
+        continue;
+      }
+      merges.set(key, {
+        key,
+        source,
+        target,
+        type: 'kin',
+        directed: false,
+        topicIds: [],
+        notes: [`${entry.note}（${entry.citation}）`],
+      });
+    }
+  }
   return { relations: [...merges.values()], messages };
 }
 
@@ -1068,9 +1115,9 @@ export function lintCollections(data: PipelineData): LintMessage[] {
   const categoryIds = vocabSet(data.collectionCategories);
   const dynastyIds = vocabSet(data.dynasties);
   const placeIds = vocabSet(data.places ?? []);
-  const merged = mergeTopicRelations(data.topics);
+  const merged = mergeTopicRelations(data.topics, data.crossTopicKin);
   const conflicts = new Set(merged.messages.map((message) => message.path));
-  const relationKeys = new Set(merged.relations.map((relation) => relation.key));
+  const relationByKey = new Map(merged.relations.map((relation) => [relation.key, relation]));
   const seenAliases = new Map<string, string>();
   const collections = [...data.collections.values(), ...data.draftCollections.values()];
   for (const collection of collections) {
@@ -1087,6 +1134,15 @@ export function lintCollections(data: PipelineData): LintMessage[] {
     messages.push(...lintCollectionSchema(collection, path));
     messages.push(...lintSources(collection.sources, path, 'sources'));
     const publishedText = [collection.name, collection.summary, collection.body, collection.listBasis];
+    const groups = Array.isArray(collection.memberGroups) ? collection.memberGroups : [];
+    const members = Array.isArray(collection.members) ? collection.members : [];
+    for (const message of memberGroupReferenceProblems(members, groups))
+      messages.push({ level: 'error', path, message });
+    for (const [index, group] of groups.entries()) {
+      if (!group) continue;
+      publishedText.push(group.name, group.basis);
+      messages.push(...lintSources(group.sources, path, `memberGroups[${index}].sources`));
+    }
     if (Array.isArray(collection.comparisons)) {
       for (const [index, comparison] of collection.comparisons.entries()) {
         if (!comparison) continue;
@@ -1108,7 +1164,7 @@ export function lintCollections(data: PipelineData): LintMessage[] {
     }
     const memberIds = new Set<string>();
     const orders = new Set<number>();
-    for (const member of Array.isArray(collection.members) ? collection.members : []) {
+    for (const member of members) {
       if (memberIds.has(member.id)) messages.push({ level: 'error', path, message: `重复成员 ${member.id}` });
       if (orders.has(member.order)) messages.push({ level: 'error', path, message: `重复成员顺序 ${member.order}` });
       memberIds.add(member.id);
@@ -1133,9 +1189,9 @@ export function lintCollections(data: PipelineData): LintMessage[] {
           message: `关系 ${relation.source}→${relation.target} 的端点必须是成员或关联人物`,
         });
       }
-      const key = resolveCollectionRelationKey(data.topics, relation);
+      const key = resolveCollectionRelationKey(relationByKey, relation);
       const relationPath = key?.replaceAll('\0', '/');
-      if (!key || !relationKeys.has(key) || (relationPath !== undefined && conflicts.has(relationPath))) {
+      if (!key || (relationPath !== undefined && conflicts.has(`relations/${relationPath}`))) {
         messages.push({
           level: 'error',
           path,
@@ -1426,7 +1482,7 @@ export function lintDiscovery(data: PipelineData): LintMessage[] {
     const path = data.dynastyProfilePaths.get(profile.id) ?? `pipeline/dynasties/${profile.id}.json`;
     messages.push(...lintDynastyProfileSchema(profile, path), ...lintSources(profile.sources, path, 'sources'));
     if (!dynastyIds.has(profile.id)) messages.push({ level: 'error', path, message: `朝代区间不存在 ${profile.id}` });
-    for (const field of ['topics', 'featuredPeople', 'featuredEvents', 'collections'] as const) {
+    for (const field of ['topics', 'additionalPeople', 'featuredPeople', 'featuredEvents', 'collections'] as const) {
       if (new Set(profile[field] ?? []).size !== (profile[field] ?? []).length)
         messages.push({ level: 'error', path, message: `${field} 不能有重复引用` });
     }
@@ -1434,15 +1490,22 @@ export function lintDiscovery(data: PipelineData): LintMessage[] {
       if (!topicIds.has(id)) messages.push({ level: 'error', path, message: `年表专题不存在 ${id}` });
     for (const id of profile.founders ?? [])
       if (!knownPeople.has(id.id)) messages.push({ level: 'error', path, message: `建立者不存在 ${id.id}` });
-    const eligiblePeople = new Set(
-      data.topics
-        .filter((topic) => (profile.topics ?? []).includes(topic.meta.id) || topic.catalog.eras.includes(profile.id))
-        .flatMap((topic) => topic.people.map((person) => person.id)),
-    );
+    const profileTopicIds = dynastyTopics(data, profile.id);
+    const profileTopics = data.topics.filter((topic) => profileTopicIds.includes(topic.meta.id));
+    if (
+      profile.peopleLane &&
+      (profileTopics.length !== 1 ||
+        profileTopics[0].meta.id !== profile.topics?.[0] ||
+        !profileTopics[0].lanes.some((lane) => lane.id === profile.peopleLane))
+    )
+      messages.push({ level: 'error', path, message: `断代泳道须来自唯一的指定专题：${profile.peopleLane}` });
+    for (const id of profile.additionalPeople ?? [])
+      if (!knownPeople.has(id)) messages.push({ level: 'error', path, message: `断代人物不存在 ${id}` });
+    const eligiblePeople = new Set(eraPersonIds(data, data.topics, profile.id));
     for (const id of profile.featuredPeople ?? []) {
       if (!knownPeople.has(id)) messages.push({ level: 'error', path, message: `推荐人物不存在 ${id}` });
       else if (!eligiblePeople.has(id))
-        messages.push({ level: 'error', path, message: `推荐人物不在对应专题，需要显式 topics 编排 ${id}` });
+        messages.push({ level: 'error', path, message: `推荐人物不在断代名册中 ${id}` });
     }
     for (const id of profile.featuredEvents ?? []) {
       if (!data.events.has(id)) messages.push({ level: 'error', path, message: `推荐事件不存在 ${id}` });
@@ -1471,22 +1534,14 @@ export function lintDiscovery(data: PipelineData): LintMessage[] {
 }
 
 export function resolveCollectionRelationKey(
-  topics: TopicDraft[],
+  relations: ReadonlyMap<string, RelationMerge>,
   ref: { source: string; target: string; type: string },
 ): string | undefined {
-  const candidates = topics.flatMap((topic) =>
-    topic.relations
-      .filter((relation) => relation.type === ref.type)
-      .filter((relation) => {
-        const directed = topic.relationTypes.find((type) => type.id === relation.type)?.directed ?? false;
-        return directed
-          ? relation.source === ref.source && relation.target === ref.target
-          : (relation.source === ref.source && relation.target === ref.target) ||
-              (relation.source === ref.target && relation.target === ref.source);
-      })
-      .map((relation) => relationMerge(topic, relation)),
-  );
-  return candidates[0]?.key;
+  const forward = [ref.source, ref.target, ref.type].join('\0');
+  if (relations.has(forward)) return forward;
+  const reverse = [ref.target, ref.source, ref.type].join('\0');
+  const other = relations.get(reverse);
+  return other && !other.directed ? reverse : undefined;
 }
 
 function lintCandidates(data: PipelineData): LintMessage[] {
@@ -1738,7 +1793,7 @@ export function lintPipeline(data: PipelineData, compiled: Topic[], catalog?: Ca
   messages.push(...lintConcepts(data));
   messages.push(...lintPaths(data));
   messages.push(...lintDiscovery(data));
-  for (const message of mergeTopicRelations(data.topics).messages) {
+  for (const message of mergeTopicRelations(data.topics, data.crossTopicKin).messages) {
     if (message.message.includes('directed')) {
       messages.push(message);
       continue;

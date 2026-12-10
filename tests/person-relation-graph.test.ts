@@ -124,9 +124,9 @@ test('杜甫局部图谱正确提取盛唐文人圈与政治圈多维关系网�
 
   assert.equal(nodes[0].id, 'du-fu');
   assert.equal(nodes[0].isCenter, true);
-  // 杜甫包含 10 条显式关联边
-  assert.equal(nodes.length, 11); // 1 中心 + 10 关联
-  assert.equal(edges.length, 10);
+  assert.equal(nodes.length, 12); // 杜甫与 11 位直接关联的人物
+  assert.equal(edges.length, 11);
+  assert.ok(edges.some((edge) => edge.type === 'peer' && [edge.source, edge.target].includes('cen-shen')));
 
   const targetIds = new Set(nodes.map((n) => n.id));
   assert.ok(targetIds.has('li-bai'));

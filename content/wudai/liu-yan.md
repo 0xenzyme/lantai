@@ -42,9 +42,9 @@ experiences:
       - work: 新五代史
         part: 卷65·南汉世家·刘龑
         kind: classic
-  - id: nanhan-jianli
+  - id: liuyan-chengdi
     label: 岭南称帝
-    event: nanhan-jianli
+    event: liuyan-chengdi
     yearAccuracy: unknown
     note: 后梁贞明三年即帝位，先号大越，次年改国号为汉。
     sources:

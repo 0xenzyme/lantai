@@ -6,6 +6,8 @@ category: era
 listType: curated
 listBasis: 从陈郡阳夏谢氏选取东晋至南齐五人，以谢安与子侄的问答、淝水战事及谢灵运、谢朓的诗文串联各代。
 summary: 谢安问子侄为什么盼自家子弟成材，谢玄拿庭前的芝兰玉树作答。可在谢道韫眼里，谢玄的学问也有停步的时候，她当面问他究竟是为什么。
+tags:
+  - 世家大族
 featuredOrder: 59
 members:
   - id: xie-an
@@ -23,12 +25,24 @@ members:
   - id: xie-tiao
     order: 5
     role: 长于五言诗，离开荆州时作诗寄给随王府中旧人
+relatedPeople:
+  - id: wang-ningzhi
+    role: 姻亲，谢道韫之夫、王羲之之子
 relations:
+  - source: wang-ningzhi
+    target: xie-daoyun
+    type: kin
   - source: xie-an
     target: xie-xuan
     type: kin
   - source: xie-an
     target: xie-daoyun
+    type: kin
+  - source: xie-xuan
+    target: xie-lingyun
+    type: kin
+  - source: xie-daoyun
+    target: xie-xuan
     type: kin
 events:
   - feishui-zhizhan

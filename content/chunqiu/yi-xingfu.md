@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - chen
+categories:
+  - qingshi
+primary: qingshi
 birthAccuracy: unknown
-death: -598
-deathAccuracy: approx
-deathNote: 卒年不详。《春秋》鲁宣公十一年（前598）记楚子纳仪行父于陈，此年为活动下限，非寿数。
+deathAccuracy: unknown
 title: 陈卿，灵公之嬖
 sources:
   - work: 春秋左傳正義
@@ -52,6 +53,7 @@ experiences:
       - work: 春秋左傳正義
         part: 宣公十有一年
         kind: classic
+    personalActivity: true
 ---
 
 仪行父是陈灵公的卿，与孔宁同为灵公亲近之臣。鲁宣公九年，陈灵公与孔宁、仪行父都与夏姬私通，还把她的贴身衣服带到朝廷上取笑。泄冶进谏，认为君卿如此行事不能给百姓做榜样，劝灵公收起衣服。灵公把谏言告诉孔宁和仪行父，两人请求杀泄冶；灵公没有阻止，泄冶因此被杀。仪行父在这件事中既是受谏者，也是推动处死谏臣的人。

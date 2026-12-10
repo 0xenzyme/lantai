@@ -31,6 +31,33 @@ sources:
   - work: 明史
     part: 卷11·景泰本纪
     kind: classic
+experiences:
+  - id: tumu-zhibian
+    label: 土木之变
+    yearAccuracy: unknown
+    event: tumu-zhibian
+    note: 明军大溃，英宗被俘
+    sources: &a1
+      - work: 明史
+        part: 卷328·列传第二百十六·瓦剌传
+        kind: classic
+      - work: 明史
+        part: 卷327·列传第二百十五·韃靼传
+        kind: classic
+      - work: 明史
+        part: 卷10·英宗本纪
+        kind: classic
+      - work: 明史
+        part: 卷11·景泰本纪
+        kind: classic
+    personalActivity: true
+  - id: beijing-baowei
+    label: 北京保卫战
+    yearAccuracy: unknown
+    event: beijing-baowei
+    note: 也先退走，北京未破
+    sources: *a1
+    personalActivity: true
 ---
 
 也先为瓦剌首领脱懽之子。脱懽死后，也先继位为太师淮王，北部诸部多服属于他；脱脱不花虽有可汗名号，已不能制约也先。瓦剌来使人数随势力增长，明廷旧例规定使团不超过五十人，正统年间已增至每岁二千余人。使团常有杀掠、索求难得物品的行为，也先又与哈密、兀良哈等势力周旋，边将屡次上报，朝廷因而加强边防戒备。

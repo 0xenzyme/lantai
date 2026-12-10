@@ -179,6 +179,7 @@
 | [yi-xing](tang/yi-xing.md) | 张遂 | 一行 | full |
 | [yan-li-ben](tang/yan-li-ben.md) | 阎立本 | 阎立本 | full |
 | [songzan-ganbu](tang/songzan-ganbu.md) | 松赞干布 | 松赞干布 | full |
+| [lu-dongzan](tang/lu-dongzan.md) | 禄东赞 | 吐蕃大相禄东赞 | full |
 | [zhang-jian-zhi](tang/zhang-jian-zhi.md) | 张柬之 | 张柬之 | full |
 | [wen-cheng-gongzhu](tang/wen-cheng-gongzhu.md) | 文成公主 | 文成公主 | full |
 | [da-zu-rong](tang/da-zu-rong.md) | 大祚荣 | 大祚荣 | full |
@@ -223,6 +224,7 @@
 | [wang-zhongrong](tang/wang-zhongrong.md) | 王重荣 | 王重荣 | full |
 | [zhang-shougui](tang/zhang-shougui.md) | 张守珪 | 张守珪 | full |
 | [chi-dai-zhudan](tang/chi-dai-zhudan.md) | 尺带珠丹 | 尺带珠丹 | full |
+| [pi-luoge](tang/pi-luoge.md) | 皮逻阁 | 南诏王皮逻阁 | full |
 | [ge-luofeng](tang/ge-luofeng.md) | 阁罗凤 | 阁罗凤 | full |
 | [gu-li-pei-luo](tang/gu-li-pei-luo.md) | 骨力裴罗 | 骨力裴罗 | full |
 | [li-huaiguang](tang/li-huaiguang.md) | 李怀光 | 李怀光 | full |
@@ -234,7 +236,6 @@
 | [mo-chuo](tang/mo-chuo.md) | 默啜可汗 | 默啜可汗 | full |
 | [mou-yu-kehan](tang/mou-yu-kehan.md) | 牟羽可汗 | 牟羽可汗 | full |
 | [pi-jia-kehan](tang/pi-jia-kehan.md) | 毗伽可汗 | 毗伽可汗 | full |
-| [pi-luoge](tang/pi-luoge.md) | 皮逻阁 | 皮逻阁 | full |
 | [tian-yue](tang/tian-yue.md) | 田悦 | 田悦 | full |
 | [wang-wujun](tang/wang-wujun.md) | 王武俊 | 王武俊 | full |
 | [yi-mouxun](tang/yi-mouxun.md) | 异牟寻 | 异牟寻 | full |
@@ -302,3 +303,4 @@
 | [ouyang-xun](tang/ouyang-xun.md) | 欧阳询 | 欧阳询 | full |
 | [cui-hao-754](tang/cui-hao-754.md) | 崔颢 | 崔颢 | full |
 | [wang-han](tang/wang-han.md) | 王翰 | 王翰 | full |
+| [cui-xinggong](tang/cui-xinggong.md) | 崔行功 | 崔行功 | brief |

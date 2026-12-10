@@ -6,10 +6,12 @@ profile: full
 gender: male
 polity:
   - jin-guo
+categories:
+  - general
+  - qingshi
+primary: general
 birthAccuracy: unknown
-death: -554
-deathAccuracy: approx
-deathNote: 《左传正义》襄公十九年记栾盈已接任下军佐，注称「栾黡死」；栾黡卒于此年以前，具体年份未载。原登记前575年与后续在世活动相矛盾，改用前554年作年表约数。
+deathAccuracy: unknown
 title: 晋卿、下军将，栾书之子
 sources:
   - work: 春秋左傳正義
@@ -47,6 +49,7 @@ sources:
     kind: classic
 experiences:
   - id: luanyan-qishi
+    personalActivity: true
     label: 出使鲁国乞师
     year: -575
     yearAccuracy: exact
@@ -56,6 +59,7 @@ experiences:
         part: 成公十六年
         kind: classic
   - id: luanyan-xiajun
+    personalActivity: true
     label: 任晋下军将
     year: -560
     yearAccuracy: exact
@@ -65,6 +69,7 @@ experiences:
         part: 襄公十三年
         kind: classic
   - id: luanyan-faqin
+    personalActivity: true
     label: 伐秦时违中军令
     year: -559
     yearAccuracy: exact
@@ -82,3 +87,5 @@ experiences:
 栾黡行事强硬，在晋楚对峙、郑国可能转向楚国时，他反对晋军退兵，认为召集诸侯后退避楚师有损晋国声望。更严重的冲突出现在襄公十四年伐秦。中军将荀偃命诸军瞻其马首而进，栾黡公开回应自己欲东归，带下军离开。下军佐魏绛表示服从本军主将，随军撤退。荀偃后来承认号令有失；此事也成为中行氏与栾氏积怨的原因之一。
 
 《左传》后来借秦人之口评论栾黡骄虐，预言栾氏的矛盾会在其子栾盈一代爆发。襄公十九年，栾盈已代父任下军佐，注称栾黡已死；襄公二十一年关于栾盈出奔的记载，又回顾栾黡曾迫使范鞅出奔秦，显示他留下的家族旧怨仍在延续。原典没有确记栾黡卒年，前554年只作晚于其襄公十四年活动、且不晚于栾盈接任的约数。
+
+栾黡与范氏交恶的导火线，是弟弟栾针死在秦阵。下军随栾黡东归时，栾针却认为这次出兵本为报前耻，自己在国君的兵车上任职，不能就这样无功而还。他和士鞅一道驱车突入秦师，栾针战死，士鞅独自回来。栾黡便向士鞅的父亲追究，说弟弟本不想去，是士鞅叫他去的；若晋君不逐走士鞅，他就要亲手杀人。士鞅只得奔秦。《左传》分别记下栾针出战前给的理由和栾黡事后的指责，两段话出自不同的人。

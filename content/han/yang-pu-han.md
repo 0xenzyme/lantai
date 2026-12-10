@@ -11,9 +11,7 @@ categories:
 primary: general
 birthAccuracy: unknown
 birthNote: 生年无载。本传自以千夫为吏、使督盗贼关东起皆不系年，迁主爵都尉、拜楼船将军亦无系年可资逆推寿数，生年留空。
-death: -107
-deathAccuracy: approx
-deathNote: 本传（《汉书·酷吏传》）但云「還，免為庶人，病死」，不系年；《武帝纪》元封三年（前108）「樓船將軍楊僕坐失亡多免為庶民」，《景武昭宣元成功臣表》系削爵赎刑于元封四年（前107）「坐為將軍擊朝鮮畏懦，入竹二萬箇，贖完為城旦」。以元封四年为活动下限，非寿数，卒年无载。原稿曾据元封三年免为庶民系 -108（approx），今据《功臣表》元封四年纪事后移活动下限一年，仍 approx。
+deathAccuracy: unknown
 activePlaces:
   - guangzhou
 title: 武帝朝楼船将军，以酷吏显，平南越封将梁侯
@@ -85,6 +83,7 @@ experiences:
         part: 酷吏传·卷090
         kind: classic
   - id: yuanfeng-chu-louchuan
+    personalActivity: true
     label: 元鼎五年拜楼船将军，出豫章下横浦
     year: -112
     yearAccuracy: exact
@@ -104,6 +103,7 @@ experiences:
         part: 卷020
         kind: classic
   - id: hui-po-fanyu-fenghou
+    personalActivity: true
     label: 元鼎六年会攻番禺，纵火烧城，封将梁侯
     year: -111
     yearAccuracy: exact
@@ -123,6 +123,7 @@ experiences:
         part: 卷020
         kind: classic
   - id: chishu-shuwu-po-dongyue
+    personalActivity: true
     label: 赐书数五过，与王温舒俱破东越
     year: -111
     yearAccuracy: exact
@@ -139,6 +140,7 @@ experiences:
         part: 卷020
         kind: classic
   - id: fubo-wangxian
+    personalActivity: true
     label: 元封二年浮渤海击朝鲜，先至王险败走
     year: -109
     yearAccuracy: exact
@@ -158,6 +160,7 @@ experiences:
         part: 卷021
         kind: classic
   - id: zuo-shiwang-shuchu
+    personalActivity: true
     label: 朝鲜平，坐失亡多赎为庶人
     year: -108
     yearAccuracy: exact

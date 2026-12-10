@@ -7,14 +7,20 @@ gender: male
 polity:
   - qing
   - minbian
+categories:
+  - rebel
+primary: rebel
 birthAccuracy: unknown
 death: 1774
-deathAccuracy: approx
-deathNote: 生卒无考。清史稿卷358作乾隆三十九年（1774）王伦倡乱于临清；今以该事件年为活动下限系年，非寿数。raw/清/清史稿/卷358.md:42
+deathAccuracy: exact
+deathNote: 《清史稿·高宗本纪》乾隆三十九年记临清平、王伦自焚而死。
 title: 清水教首，起事临清
 sources:
   - work: 清史稿
     part: 卷358·乌大经传
+    kind: classic
+  - work: 清史稿
+    part: 卷13·高宗本纪
     kind: classic
 experiences:
   - id: wlq-uprising-1774
@@ -29,6 +35,7 @@ experiences:
       - work: 清史稿
         part: 卷324·周元理传
         kind: classic
+    personalActivity: true
   - id: wlq-linqing-siege-1774
     label: 围临清屯闸口
     year: 1774
@@ -38,6 +45,7 @@ experiences:
       - work: 清史稿
         part: 卷13·高宗本纪
         kind: classic
+    personalActivity: true
   - id: wlq-death-1774
     label: 临清败平，自焚死
     year: 1774
@@ -47,6 +55,7 @@ experiences:
       - work: 清史稿
         part: 卷13·高宗本纪
         kind: classic
+    personalActivity: true
 ---
 
 山东寿张人，清水教首。乾隆三十九年八月，王伦聚众起事，攻破寿张、堂邑、阳谷，进犯东昌及临清。他夺取粮船搭成浮桥，企图渡过运河；朝廷认为畿南相连，命地方守住要害。巡抚袁理迅速赶赴故城，令布政使杨景素、总兵万朝兴、副将玛尔清阿率兵一千二百驻临清西岸，阻截叛军。

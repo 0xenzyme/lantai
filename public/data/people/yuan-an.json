@@ -114,10 +114,36 @@
       "topicIds": [
         "donghan"
       ]
+    },
+    {
+      "source": "yuan-an",
+      "target": "yuan-shao",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "袁安是袁绍的高祖。关于袁绍本生、出后的异说，不影响这一辈分。（三国志卷六·袁绍传及裴注）"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "yuan-an",
+      "target": "yuan-shu",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "袁安之子为京，京生汤，汤生逢，袁术是袁逢之子，为袁安玄孙。（后汉书卷四十五·袁安传、卷七十五·袁术传）"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
     }
   ],
   "events": [],
-  "collections": [],
+  "collections": [
+    "runan-yuanshi"
+  ],
   "aliases": [
     "袁安",
     "袁邵公"
@@ -257,6 +283,12 @@
       "work": "资治通鉴",
       "part": "卷048·汉纪四十",
       "kind": "classic"
+    }
+  ],
+  "familyLinks": [
+    {
+      "collectionId": "runan-yuanshi",
+      "kind": "member"
     }
   ],
   "bioLinks": [

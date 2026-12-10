@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - zheng
+categories:
+  - astronomy
+primary: astronomy
 birthAccuracy: unknown
-death: -524
-deathAccuracy: approx
-deathNote: 实际卒年不见于传；春秋左傳正義·卷48昭公十八年记郑国火灾后裨灶仍进言，故以前524年作为活动下限，非寿数。
+deathAccuracy: unknown
 title: 郑国星占者
 sources:
   - work: 春秋左傳正義
@@ -46,6 +47,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷48
         kind: classic
+    personalActivity: true
 ---
 
 裨灶见于郑国的天象与灾异记事。昭公九年，陈国遭灾后，他向子产预言陈将于五年后复封、复封五十二年后亡。子产追问缘由，裨灶以陈属水、火为水妃的说法作答，并解释复封与终亡的推算时限。这次占断从眼前灾异推及诸侯国兴亡，也留下子产当面追问根据的问答。昭公十年，有星出于婺女，他向执政子产预言晋君将于七月戊子去世，并以岁星和星次解释其判断。传文随后记晋平公戊子卒，将占辞与应验相接。裨灶又以逢公之死与戊子、婺女星次的旧事作比，说明自己为何据此推断晋君将死。占辞把星次和日子连在一起，说明本条着重记录他的推断方式；它仍不足以反推裨灶的家世或任官起点。

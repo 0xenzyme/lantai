@@ -31,6 +31,7 @@ sources:
     kind: classic
 experiences:
   - id: xi-shu-ben-jin
+    personalActivity: true
     label: 出奔晋
     year: -785
     yearAccuracy: approx

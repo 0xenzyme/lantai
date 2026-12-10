@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - sui-guo
+categories:
+  - vassal
+primary: vassal
 birthAccuracy: unknown
-death: -494
-deathAccuracy: approx
-deathNote: 卒年不详；前494年是《春秋左傳正義·哀公元年》所记随侯参与围蔡的活动年，非寿数。
+deathAccuracy: unknown
 title: 前494年参与围蔡的随国国君
 sources:
   - work: 春秋左傳正義
@@ -25,6 +26,7 @@ experiences:
       - work: 春秋左傳正義
         part: 哀公元年
         kind: classic
+    personalActivity: true
 ---
 
 鲁哀公元年（前494年），《春秋》经文列楚子、陈侯、随侯、许男围蔡。杜注称“随世服于楚，不通中国”，说明随国长期受楚控制。

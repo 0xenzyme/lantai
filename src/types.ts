@@ -30,7 +30,15 @@ export interface LinkedProse {
   proseLinks?: Record<string, ProseLink[]>;
 }
 
+export interface PersonActivityPoint {
+  id: string;
+  label: string;
+  year: number;
+  yearAccuracy: Accuracy;
+}
+
 export interface Person extends LinkedProse {
+  activityPoints?: PersonActivityPoint[];
   id: string;
   name: string;
   display: string;
@@ -67,7 +75,7 @@ export interface SourceRef {
   kind?: 'classic' | 'modern' | 'database';
 }
 
-export type WorkKind = 'poetry' | 'prose' | 'calligraphy' | 'painting' | 'music' | 'book' | 'other';
+export type WorkKind = 'poetry' | 'prose' | 'calligraphy' | 'painting' | 'music' | 'drama' | 'book' | 'other';
 
 export interface PersonWork extends LinkedProse {
   id: string;
@@ -81,6 +89,8 @@ export interface PersonWork extends LinkedProse {
 }
 
 export interface PersonExperience extends LinkedProse {
+  /** 有明文可定位到当年的本人活动；追谥、后人记述不标。 */
+  personalActivity?: true;
   id: string;
   label: string;
   year?: number;
@@ -103,6 +113,11 @@ export interface EventPartRef {
 
 export interface PersonEventRef {
   id: string;
+  /** 只为本人经历实际引用的事件投影纪年；编辑源仍只有公共事件一份。 */
+  activityDate?: Pick<
+    EventRecord,
+    'year' | 'yearAccuracy' | 'yearNote' | 'endYear' | 'endYearAccuracy' | 'endYearNote'
+  >;
   roles: Array<'person' | 'commander'>;
 }
 
@@ -111,6 +126,9 @@ export interface PersonRelation extends Relation {
   notes: string[];
   topicIds: string[];
 }
+
+export type PersonFamilyLink =
+  { collectionId: string; kind: 'member' } | { collectionId: string; kind: 'related'; role: string };
 
 export interface PersonDetail extends LinkedProse {
   contractVersion: number;
@@ -139,12 +157,15 @@ export interface PersonDetail extends LinkedProse {
   relations: PersonRelation[];
   events: PersonEventRef[];
   collections: string[];
+  familyLinks?: PersonFamilyLink[];
   works?: PersonWork[];
   experiences?: PersonExperience[];
   sources: SourceRef[];
 }
 
 export type CollectionView = 'overview' | 'members' | 'timeline' | 'relations' | 'events' | 'works' | 'route';
+
+export const FAMILY_COLLECTION_TAG = '世家大族';
 
 export interface CollectionRouteStep {
   order: number;
@@ -181,8 +202,16 @@ export interface CollectionComparison {
 export interface CollectionMember {
   id: string;
   order: number;
+  groupId?: string;
   featured?: boolean;
   role?: string;
+}
+
+export interface CollectionMemberGroup {
+  id: string;
+  name: string;
+  basis: string;
+  sources: SourceRef[];
 }
 
 export interface CollectionRelationRef {
@@ -211,6 +240,7 @@ export interface RegistryCollection {
   tags?: string[];
   featuredOrder?: number;
   cover?: MediaRef;
+  memberGroups?: CollectionMemberGroup[];
   members: CollectionMember[];
   relatedPeople?: CollectionRelatedPerson[];
   relations?: CollectionRelationRef[];
@@ -244,6 +274,10 @@ export interface DynastyProfile {
   founders?: Array<{ id: string; note?: string }>;
   topics?: string[];
   group: DynastyGroup;
+  /** 单一共用专题中属于本断代的泳道。 */
+  peopleLane?: string;
+  /** 跨泳道或跨专题收录的人物。 */
+  additionalPeople?: string[];
   featuredPeople?: string[];
   featuredEvents?: string[];
   collections?: string[];
@@ -261,10 +295,13 @@ export interface EraSummary extends DynastyTerm, LinkedProse {
 }
 
 export interface EraDetail extends EraSummary, LinkedProse {
+  relatedPaths?: ReadingPathRef[];
   body?: string;
   note?: string;
   capitals?: DynastyProfile['capitals'];
   founderRecords: Person[];
+  otherPeople?: Pick<Person, 'id' | 'display'>[];
+  sharedTopic?: { id: string; title: string; personCount: number };
   topics: string[];
   people: Person[];
   events: EventRecord[];
@@ -524,6 +561,7 @@ export interface TopicFilters {
 
 /** 跨专题搜索用的瘦索引，由管线编译，不含简介。人物与事件共用，用 kind 区分。 */
 export interface SearchRecord extends LinkedProse {
+  activityPoints?: PersonActivityPoint[];
   id: string;
   name: string;
   display: string;
@@ -557,6 +595,9 @@ export interface SearchRecord extends LinkedProse {
  * 不含 bio、title、categories、polity；专题正文仍由 loadTopic 按需加载。
  */
 export interface TimelinePersonRecord {
+  /** 首包仅放每次亲历活动的纪年；需要跨专题作图时再读取题名、标识与精度。 */
+  activityYears?: number[];
+  activityPoints?: PersonActivityPoint[];
   id: string;
   name: string;
   display: string;
@@ -586,6 +627,11 @@ export interface TimelineEventRecord {
   importance: EventImportance;
   /** 事件实际进入的目录，用于按需加载对应事件线。 */
   catalogs: EventCatalog[];
+}
+
+export interface TimelineActivityIndex {
+  contractVersion: typeof CONTRACT_VERSION;
+  people: Record<string, PersonActivityPoint[]>;
 }
 
 export interface TimelinePeopleIndex {
@@ -674,6 +720,7 @@ export interface PlacePersonRef {
 }
 
 export interface PlaceDetail extends PlaceSummary, LinkedProse {
+  relatedPaths?: ReadingPathRef[];
   contractVersion: number;
   eraRoles?: PlaceEraRole[];
   eventRecords: EventRecord[];
@@ -811,6 +858,8 @@ export interface ReadingPathSummary extends LinkedProse {
   readingMinutes: number;
   stepCount: number;
 }
+
+export type ReadingPathRef = Pick<ReadingPathSummary, 'id' | 'title'>;
 
 export interface ReadingPathDetail extends RegistryReadingPath, LinkedProse {
   contractVersion: number;

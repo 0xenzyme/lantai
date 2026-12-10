@@ -1011,6 +1011,9 @@
       "polity": [
         "han"
       ],
+      "people": [
+        "liu-bang"
+      ],
       "result": "刘邦即皇帝位，西汉政权建立",
       "causes": [
         "gaixia-zhizhan"
@@ -1034,6 +1037,10 @@
       "proseLinks": {
         "desc": [
           {
+            "text": "刘邦",
+            "personId": "liu-bang"
+          },
+          {
             "text": "垓下之战",
             "kind": "event",
             "id": "gaixia-zhizhan"
@@ -1045,6 +1052,10 @@
           }
         ],
         "result": [
+          {
+            "text": "刘邦",
+            "personId": "liu-bang"
+          },
           {
             "text": "西汉",
             "kind": "era",
@@ -1077,6 +1088,10 @@
         "chu-han",
         "han"
       ],
+      "people": [
+        "xiang-yu",
+        "liu-bang"
+      ],
       "result": "项羽分封十八诸侯，刘邦受封汉王，秦亡后的楚汉争衡由此展开",
       "causes": [
         "julu-zhizhan",
@@ -1100,9 +1115,27 @@
       "proseLinks": {
         "desc": [
           {
+            "text": "项羽",
+            "personId": "xiang-yu"
+          },
+          {
+            "text": "刘邦",
+            "personId": "liu-bang"
+          },
+          {
             "text": "汉中",
             "kind": "place",
             "id": "hanzhong"
+          }
+        ],
+        "result": [
+          {
+            "text": "项羽",
+            "personId": "xiang-yu"
+          },
+          {
+            "text": "刘邦",
+            "personId": "liu-bang"
           }
         ]
       }

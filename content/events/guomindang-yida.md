@@ -14,6 +14,8 @@ placeNow: 今广东广州
 polity:
   - minguo
 result: 国民党改组，第一次国共合作形成
+consequences:
+  - beifa-zhanzheng
 aliases:
   - 第一次国共合作
   - 国民党改组

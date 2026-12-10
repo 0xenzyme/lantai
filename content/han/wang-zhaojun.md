@@ -38,6 +38,7 @@ sources:
     kind: classic
 experiences:
   - id: chusai
+    personalActivity: true
     label: 出塞为呼韩邪单于阏氏
     year: -33
     yearAccuracy: exact

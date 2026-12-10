@@ -10,9 +10,7 @@ categories:
   - chancellor
   - official
 primary: chancellor
-birth: 1598
-birthAccuracy: approx
-birthNote: 万历二十六年为登进士第之年，作为可考活动下限；非生年、非寿数。
+birthAccuracy: unknown
 death: 1634
 deathAccuracy: approx
 deathNote: 本传作罢归后「阅五年而卒」，不著卒年；本传叙事在崇祯二年（1629）被劾罢归，下推五年得 1634，非本传明载。
@@ -29,6 +27,20 @@ sources:
   - work: 明史
     part: 卷110·表十一·宰辅年表二
     kind: classic
+experiences:
+  - id: year-1598-record
+    label: 中进士
+    year: 1598
+    yearAccuracy: exact
+    personalActivity: true
+    note: 周道登在万历二十六年登进士第。
+    sources:
+      - work: 明史
+        part: 卷251·列传第一百三十九·李标传（附周道登）
+        kind: classic
+      - work: 明史
+        part: 卷251·列传第一百三十九·钱龙锡传
+        kind: classic
 ---
 
 周道登是吴江人，万历二十六年进士，由庶吉士历迁少詹事。天启年间任礼部左侍郎，史书只概述他“颇有所争执”，未列出争议细目；后来他因病归里。天启五年秋，朝廷廷推礼部尚书，魏忠贤将他削籍，使他的仕途一度中止。庄烈帝即位后认为旧阁臣多为魏忠贤所用，不足倚重，命廷臣推举十人；皇帝仿古枚卜，将姓名贮金瓯、焚香抽选，先得钱龙锡、李标、来宗道、杨景辰四人。辅臣因天下多故请求增员，周道登与刘鸿训才被补选。他由此在崇祯初重新入阁，拜礼部尚书兼东阁大学士。

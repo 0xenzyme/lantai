@@ -89,10 +89,22 @@
       "topicIds": [
         "donghan"
       ]
+    },
+    {
+      "source": "cui-shi",
+      "target": "cui-xian",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "《北齐书》记崔暹为汉尚书崔寔之后，未指明相隔几代。（北齐书卷三十·崔暹传）"
+      ],
+      "topicIds": []
     }
   ],
   "events": [],
-  "collections": [],
+  "collections": [
+    "boling-cuishi"
+  ],
   "aliases": [
     "崔子真"
   ],
@@ -267,6 +279,12 @@
       "work": "资治通鉴",
       "part": "卷54·汉纪四十六",
       "kind": "classic"
+    }
+  ],
+  "familyLinks": [
+    {
+      "collectionId": "boling-cuishi",
+      "kind": "member"
     }
   ],
   "bioLinks": [

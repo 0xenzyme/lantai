@@ -24,6 +24,7 @@ sources:
     kind: classic
 experiences:
   - id: jianxing-guiren
+    personalActivity: true
     label: 建兴十五年入为贵人
     year: 237
     yearAccuracy: exact
@@ -34,6 +35,7 @@ experiences:
         part: 蜀书·二主妃子传·后主张皇后
         kind: classic
   - id: yanxi-cehou
+    personalActivity: true
     label: 延熙元年策立为皇后
     year: 238
     yearAccuracy: exact
@@ -44,6 +46,7 @@ experiences:
         part: 蜀书·二主妃子传·后主张皇后
         kind: classic
   - id: xianxi-qianluo
+    personalActivity: true
     label: 咸熙元年随后主迁洛阳
     year: 264
     yearAccuracy: exact

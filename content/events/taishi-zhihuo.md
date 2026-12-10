@@ -17,6 +17,9 @@ placeNow: 今江苏徐州
 belligerents:
   - nan
   - bei
+people:
+  - shen-youzhi
+  - xue-andu
 result: 宋失淮北四州及豫州淮西，南北防线由黄河退至淮河
 aliases:
   - 宋失淮北

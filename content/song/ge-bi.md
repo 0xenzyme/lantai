@@ -12,9 +12,7 @@ categories:
 primary: chancellor
 birthAccuracy: unknown
 birthNote: 本传不载生年；传末「薨，年六十六」而卒年原典未系年，两端皆无纪年，不可逆推（raw/宋/宋史/卷385.md:27）。
-death: 1193
-deathAccuracy: approx
-deathNote: 此年为可见活动年（拜相年），非卒年、非寿数。绍熙四年三月辛巳，葛邲自知枢密院事迁特进，除右丞相（raw/宋/宋史/卷213.md:82）。绍熙五年正月癸未罢右相（raw/宋/宋史/卷036.md:150），宁宗即位后犹判绍兴府、改判福州，卒年原典不详，本传但云「薨，年六十六」（raw/宋/宋史/卷385.md:27）。
+deathAccuracy: unknown
 activePlaces:
   - shaoxing
 title: 绍熙拜相的儒臣
@@ -110,6 +108,7 @@ experiences:
       - work: 宋史
         part: 列传第一百四十四
         kind: classic
+    personalActivity: true
   - id: ba-xiang-jiankang
     label: 绍熙五年正月罢相，判建康府
     year: 1194

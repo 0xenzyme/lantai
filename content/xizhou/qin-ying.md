@@ -11,9 +11,7 @@ categories:
   - founding
 primary: vassal
 birthAccuracy: unknown
-death: -863
-deathAccuracy: approx
-deathNote: 卒年不详。今本《竹书纪年》孝王八年“初牧於汧、渭”，《今本竹书纪年疏证》据《秦本纪》对读为非子主马。按今本孝王九年陟、夷王元年继立、夷王八年陟、厉王十三年摄政与年表共和元年前841年相接，倒推孝王八年约前863年；此为非子活动锚点，非卒年或寿数。今本九年陟与疏证所引孝王在位十五年的异说不同，未混为同一纪年链。
+deathAccuracy: unknown
 title: 非子，周孝王封秦的嬴氏先祖
 tags:
   - 西周
@@ -46,6 +44,7 @@ experiences:
         part: 秦本纪
         kind: classic
   - id: qin-ying-zhu-ma
+    personalActivity: true
     label: 为周孝王主马
     year: -863
     yearAccuracy: approx

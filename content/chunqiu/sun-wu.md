@@ -9,9 +9,7 @@ polity:
 categories:
   - military-theory
 birthAccuracy: unknown
-death: -506
-deathAccuracy: approx
-deathNote: 卒年不详。前506年为有明确纪年的本人活动下限（非寿数）：《吴太伯世家》记阖闾九年与伍子胥、孙武共议伐楚，《十二诸侯年表》对应前506年。
+deathAccuracy: unknown
 title: 吴将，《孙子兵法》作者
 tags:
   - 吴国
@@ -60,6 +58,7 @@ experiences:
         part: 孫子吳起列傳
         kind: classic
   - id: sunwu-advise-delay
+    personalActivity: true
     label: 劝阖闾暂缓进郢
     year: -512
     yearAccuracy: exact

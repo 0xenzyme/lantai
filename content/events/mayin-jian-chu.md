@@ -20,6 +20,7 @@ aliases:
   - 马殷封楚王
   - 楚国建立
   - 马殷建国
+  - 马楚建立
 sources:
   - work: 资治通鉴
     part: 卷266
@@ -29,6 +30,9 @@ sources:
     kind: classic
   - work: 资治通鉴
     part: 卷275
+    kind: classic
+  - work: 十国春秋
+    part: 楚
     kind: classic
 ---
 

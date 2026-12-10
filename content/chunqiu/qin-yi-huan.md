@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - qin
+categories:
+  - medicine
+primary: medicine
 birthAccuracy: unknown
-death: -581
-deathAccuracy: approx
-deathNote: 卒年不详；前581年仅作医缓赴晋诊病的可证活动约位。《春秋左傳正義·成公十年》记秦伯使医缓治晋侯，未记医缓之死。
+deathAccuracy: unknown
 title: 秦国医师，赴晋诊景公之疾
 sources:
   - work: 春秋左傳正義
@@ -25,6 +26,7 @@ experiences:
       - work: 春秋左傳正義
         part: 成公十年
         kind: classic
+    personalActivity: true
   - id: diagnoses-illness
     label: 判晋侯之疾不可治
     year: -581
@@ -34,6 +36,7 @@ experiences:
       - work: 春秋左傳正義
         part: 成公十年
         kind: classic
+    personalActivity: true
 ---
 
 医缓在《春秋左传正义》的记载中，出现在晋侯病重求医的叙事里。经文说“公疾病，求医于秦，秦伯使医缓为之”：晋侯病后向秦国求医，秦伯派医缓去诊治。篇章没有从他的家世、学医经历或任职经历写起，只记他受命出诊；因此，能确认的身份限于秦国一名医者，不能据这段话补写其师承、官秩或长期职掌。这个出场方式也使医缓的故事从别国求医开始，而不是以其个人履历展开。

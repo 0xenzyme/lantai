@@ -68,6 +68,18 @@
       "topicIds": [
         "liangjin"
       ]
+    },
+    {
+      "source": "wang-dun",
+      "target": "wang-yan",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "王衍使族弟王敦出镇青州，以为家族外援。（晋书卷四十三·王衍传）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
     }
   ],
   "events": [],
@@ -115,7 +127,15 @@
           "part": "王衍传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王敦",
+            "personId": "wang-dun"
+          }
+        ]
+      }
     },
     {
       "id": "wang-yan-captured-by-shi-le",
@@ -151,10 +171,20 @@
       "kind": "classic"
     }
   ],
+  "familyLinks": [
+    {
+      "collectionId": "langya-wangshi",
+      "kind": "member"
+    }
+  ],
   "bioLinks": [
     {
       "text": "王戎",
       "personId": "wang-rong"
+    },
+    {
+      "text": "王敦",
+      "personId": "wang-dun"
     },
     {
       "text": "石勒",

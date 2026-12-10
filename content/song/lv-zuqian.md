@@ -40,6 +40,17 @@ works:
       - work: 宋史
         part: 卷二百零二·艺文一
         kind: classic
+experiences:
+  - id: ehu-zhihui
+    label: 鹅湖之会
+    yearAccuracy: unknown
+    event: ehu-zhihui
+    note: 鹅湖之会，详见公共纪事。
+    sources:
+      - work: 宋史
+        part: 吕祖谦传
+        kind: classic
+    personalActivity: true
 ---
 
 吕祖谦字伯恭，是尚书右丞吕好问之孙。吕氏自祖辈起居于婺州，家中承续中原文献之学。他早年从林之奇、汪应辰、胡宪学习，后来又与张栻、朱熹交游，讲求经义和学术问题日益精深。祖谦读过陆九渊的文章，虽未见其人，却能在礼部试卷中认出陆九渊的文字；揭榜后果然相符，时人佩服他的鉴识。他著有《东莱博议》，与经史讲学一同成为后世认识其学术面貌的线索。

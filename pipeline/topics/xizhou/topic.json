@@ -662,6 +662,13 @@
       "color": "#922b3a",
       "dash": "6 3",
       "directed": false
+    },
+    {
+      "id": "contact",
+      "name": "交往",
+      "color": "#517c77",
+      "dash": null,
+      "directed": false
     }
   ],
   "relations": [
@@ -1765,6 +1772,12 @@
       "target": "song-xigong",
       "type": "kin",
       "note": "父子；厉公卒后子举继位"
+    },
+    {
+      "source": "xian-fu",
+      "target": "han-hou",
+      "type": "contact",
+      "note": "韩侯出行宿于屠，显父备酒为他饯行（《诗经》韓奕：「顯父餞之，清酒百壺」）"
     }
   ],
   "events": [

@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - ming
+categories:
+  - chancellor
+primary: chancellor
 birth: 1478
 birthAccuracy: approx
 birthNote: 本传记嘉靖二十三年科举案后「逾三年卒，年七十」`raw/明/明史/卷193.md:43-45`；按约1547年卒及虚岁逆推，生年约1478，原典未载，故标approx。

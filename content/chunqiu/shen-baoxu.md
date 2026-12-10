@@ -10,9 +10,7 @@ categories:
   - minister
 primary: minister
 birthAccuracy: unknown
-death: -505
-deathAccuracy: approx
-deathNote: 《春秋左傳正義·定公五年》记申包胥率秦师至楚并辞昭王赏，对应前505年，是最后可考的本人活动年，不是卒年。
+deathAccuracy: unknown
 title: 哭秦庭乞师，楚复国后辞赏
 tags:
   - 春秋
@@ -64,6 +62,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
   - id: declined-reward
     label: 昭王复国后辞赏
     year: -505
@@ -76,6 +75,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
 ---
 
 《左传》称申包胥为楚大夫，与伍员交好。伍员离楚时发誓报复楚国，包胥答说，伍员若能“复楚”，自己也要“兴楚”。定公四年的传文将这段旧事与吴军入郢并叙，却没有标出两人对话的确年；不能把它直接系在吴军入郢之时。

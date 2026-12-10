@@ -29,6 +29,24 @@ sources:
   - work: 清史稿
     part: 吴三桂传
     kind: classic
+experiences:
+  - id: yongli-zhongjie
+    label: 永历政权终结
+    yearAccuracy: unknown
+    event: yongli-zhongjie
+    note: 永历帝被绞杀，清史稿写明亡
+    sources: &a1
+      - work: 清史稿
+        part: 吴三桂传
+        kind: classic
+    personalActivity: true
+  - id: sanfan-zhiluan
+    label: 三藩之乱
+    yearAccuracy: unknown
+    event: sanfan-zhiluan
+    note: 吴三桂反，康熙二十年云南平
+    sources: *a1
+    personalActivity: true
 ---
 
 吴三桂字长伯，江南高邮人，籍辽东。父吴襄在明崇祯初任锦州总兵；三桂以武举承父荫，先授都督指挥，父因失机下狱后，他被擢为总兵、守宁远。松山之战明军失利，他夜间引兵撤走；松山陷落后，他被降三级，收拢部队仍守宁远。

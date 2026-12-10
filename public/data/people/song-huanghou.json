@@ -29,7 +29,20 @@
       "lane": "consort"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "song-huanghou",
+      "target": "zhao-kuangyin",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "孝章宋氏为宋太祖皇后，父亲是左卫上将军宋偓。（《宋史》卷242）"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "aliases": [

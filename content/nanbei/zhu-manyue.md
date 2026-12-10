@@ -6,6 +6,9 @@ profile: full
 gender: female
 polity:
   - beizhou
+categories:
+  - consort
+primary: consort
 birth: 547
 birthAccuracy: approx
 birthNote: 生年无史料直书，由卒年与享年虚岁上推。据开皇六年殂年四十。

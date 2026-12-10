@@ -28,6 +28,9 @@ relations:
   - source: pan-mei
     target: yang-ye
     type: peer
+events:
+  - yang-ye-yanmenguan-po-liao
+  - yongxi-beifa
 dynasties:
   - song
 views:
@@ -35,6 +38,7 @@ views:
   - members
   - timeline
   - relations
+  - events
 defaultView: overview
 comparisons:
   - topic: 六郎和文广之间，隔着一代人吗？

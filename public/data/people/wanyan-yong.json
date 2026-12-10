@@ -216,6 +216,14 @@
     },
     {
       "id": "shizong-dading-zhizhi",
+      "activityDate": {
+        "year": 1161,
+        "yearAccuracy": "exact",
+        "yearNote": "大定元年（1161），世宗即位。",
+        "endYear": 1189,
+        "endYearAccuracy": "exact",
+        "endYearNote": "《金史·世宗纪下》记大定二十九年正月世宗崩。"
+      },
       "roles": [
         "person"
       ]
@@ -225,6 +233,37 @@
   "aliases": [
     "金世宗",
     "完颜乌禄"
+  ],
+  "experiences": [
+    {
+      "id": "shizong-dading-zhizhi",
+      "label": "金世宗大定之治",
+      "yearAccuracy": "unknown",
+      "event": "shizong-dading-zhizhi",
+      "note": "金世宗大定之治，详见公共纪事。",
+      "sources": [
+        {
+          "work": "金史",
+          "part": "世宗本纪",
+          "kind": "classic"
+        },
+        {
+          "work": "金史",
+          "part": "完颜雍传",
+          "kind": "classic"
+        }
+      ],
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "金世宗大定之治",
+            "kind": "event",
+            "id": "shizong-dading-zhizhi"
+          }
+        ]
+      }
+    }
   ],
   "sources": [
     {

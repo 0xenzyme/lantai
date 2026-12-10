@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - chu
+categories:
+  - qingshi
+primary: qingshi
 birthAccuracy: unknown
 death: -551
 deathAccuracy: exact

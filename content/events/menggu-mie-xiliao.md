@@ -17,6 +17,8 @@ placeNow: 今新疆塔什库尔干一带（巴达哈伤山地）
 belligerents:
   - mongol
   - liao
+people:
+  - tie-mu-zhen
 result: 屈出律被擒杀，西辽境土尽归蒙古，大蒙古国与花剌子模接壤
 sources:
   - work: 元史

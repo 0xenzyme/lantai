@@ -11,9 +11,7 @@ categories:
   - minister
 primary: chancellor
 birthAccuracy: unknown
-death: 1114
-deathAccuracy: approx
-deathNote: 此年为可见活动下限，非卒年、非寿数。拜参知政事在天庆三年十二月甲寅（卷27，1113），本传「逾年，天祚手书『宣马宣徽』四字诏之……遂拜南院枢密使」，当1114年；其后久之请老致仕而卒，谥文献，卒年原典不载。
+deathAccuracy: unknown
 activePlaces:
   - beijing
   - shangjing-liao
@@ -65,6 +63,7 @@ experiences:
       - work: 辽史
         part: 卷105·列传第三十五·能吏·马人望
         kind: classic
+    personalActivity: true
   - id: zhishi-zhu-wenxian
     label: 请老致仕，谥文献
     yearAccuracy: unknown

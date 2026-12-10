@@ -31,6 +31,20 @@ sources:
   - work: 晋书
     part: 惠帝纪
     kind: classic
+experiences:
+  - id: baxia-zhiluan
+    label: 八王之乱
+    yearAccuracy: unknown
+    event: baxia-zhiluan
+    note: 前后十六年诸王与贾后连环相攻，赵王伦一度篡位；东海王越最终胜出但西晋中央与宗室武力耗竭，直接开启五胡入局与永嘉之乱
+    sources:
+      - work: 晋书
+        part: 楚王玮传
+        kind: classic
+      - work: 晋书
+        part: 惠帝纪
+        kind: classic
+    personalActivity: true
 ---
 
 楚隐王玮，字彦度，是武帝第五子。初封始平王，历任屯骑校尉；太康末徙封楚国，出镇荆州，任都督荆州诸军事、平南将军，后转镇南将军。武帝去世后，玮入朝任卫将军、领北军中候，兼侍中、行太子少傅。讨杨骏有功；杨骏被诛时，他屯兵司马门。玮由外镇入朝，兼有宗室身份与禁军职权。

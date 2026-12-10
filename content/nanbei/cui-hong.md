@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - bei
+categories:
+  - historian
+primary: historian
 birthAccuracy: unknown
 death: 522
 deathAccuracy: disputed

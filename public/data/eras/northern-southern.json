@@ -43,7 +43,7 @@
   ],
   "summary": "从刘裕代晋到隋灭陈，南北朝历公元 420—589 年；北魏改制、六镇之乱与侯景之乱交错，南北由对峙走向重归统一。",
   "group": "weijin-nanbei",
-  "personCount": 269,
+  "personCount": 271,
   "eventCount": 69,
   "body": "本页按现有收录组织南北朝阅读。人物来自南朝北朝专题的编辑选取，南北帝王、权将与文人学者并见；事件按朝代区间与显式推荐确定，隋灭陈以后归入隋朝。",
   "capitals": [
@@ -306,6 +306,9 @@
         "li-chong"
       ],
       "result": "俸禄制、均田制、三长制相继确立，中古田制与户籍体系定型",
+      "consequences": [
+        "sanchang-juntian"
+      ],
       "aliases": [
         "冯太后改革",
         "均田制",
@@ -594,16 +597,71 @@
       }
     }
   ],
+  "relatedPaths": [
+    {
+      "id": "xiaowendi-qiandu-luoyang",
+      "title": "拓跋宏迁都洛阳改了什么？"
+    }
+  ],
   "collections": [
+    "boling-cuishi",
     "chenjun-xieshi",
     "gaige-huangdi",
     "gudai-kexuejia",
     "gudai-nongxuejia",
     "gudai-tianwen-shuxue",
     "langya-wangshi",
-    "nanchao-kaiguo-huangdi"
+    "lanling-xiaoshi",
+    "longxi-lishi",
+    "nanchao-kaiguo-huangdi",
+    "qinghe-cuishi"
   ],
   "collectionRecords": [
+    {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "崔玄暐",
+            "personId": "cui-xuanwei"
+          }
+        ]
+      },
+      "contractVersion": 1,
+      "id": "boling-cuishi",
+      "name": "博陵崔氏",
+      "category": "era",
+      "summary": "儿子做官后送财物回家，做母亲的该不该高兴？崔玄暐的母亲卢氏先问钱是怎么来的。后来崔玄暐管选官，任内一直不肯受人请托。",
+      "tags": [
+        "世家大族"
+      ],
+      "featuredOrder": 92,
+      "listType": "curated",
+      "dynasties": [
+        "eastern-han",
+        "northern-southern",
+        "tang"
+      ],
+      "memberSearchTerms": [
+        "崔寔",
+        "崔子真",
+        "崔暹",
+        "崔季伦",
+        "崔行功",
+        "崔玄暐",
+        "崔晔",
+        "博陵郡王",
+        "崔损"
+      ],
+      "memberIds": [
+        "cui-shi",
+        "cui-xian",
+        "cui-xinggong",
+        "cui-xuanwei",
+        "cui-sun"
+      ],
+      "memberCount": 5,
+      "featuredMembers": []
+    },
     {
       "proseLinks": {
         "summary": [
@@ -626,6 +684,9 @@
       "name": "陈郡谢氏",
       "category": "era",
       "summary": "谢安问子侄为什么盼自家子弟成材，谢玄拿庭前的芝兰玉树作答。可在谢道韫眼里，谢玄的学问也有停步的时候，她当面问他究竟是为什么。",
+      "tags": [
+        "世家大族"
+      ],
       "featuredOrder": 59,
       "listType": "curated",
       "dynasties": [
@@ -644,7 +705,8 @@
         "康乐公",
         "谢朓",
         "谢玄晖",
-        "谢宣城"
+        "谢宣城",
+        "王凝之"
       ],
       "memberIds": [
         "xie-an",
@@ -861,6 +923,9 @@
       "name": "琅琊王氏",
       "category": "era",
       "summary": "王敦与王导曾一同辅佐司马睿。等王敦举兵，王导却要带子弟到朝廷待罪。两人同属一门，临事的选择却差点牵连全家。",
+      "tags": [
+        "世家大族"
+      ],
       "featuredOrder": 58,
       "listType": "curated",
       "dynasties": [
@@ -878,12 +943,16 @@
         "王羲之",
         "王逸少",
         "王右军",
+        "王凝之",
         "王献之",
         "子敬",
         "大令",
+        "王神爱",
+        "安僖王皇后",
         "王俭",
         "王仲宝",
-        "南昌文宪公"
+        "南昌文宪公",
+        "谢道韫"
       ],
       "memberIds": [
         "wang-rong",
@@ -891,8 +960,125 @@
         "wang-dao",
         "wang-dun",
         "wang-xizhi",
+        "wang-ningzhi",
         "wang-xianzhi",
+        "wang-shenai",
         "wang-jian-nanchang"
+      ],
+      "memberCount": 9,
+      "featuredMembers": []
+    },
+    {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "萧子良",
+            "personId": "xiao-ziliang"
+          },
+          {
+            "text": "萧衍",
+            "personId": "xiao-yan"
+          },
+          {
+            "text": "萧统",
+            "personId": "xiao-tong"
+          }
+        ]
+      },
+      "contractVersion": 1,
+      "id": "lanling-xiaoshi",
+      "name": "兰陵萧氏",
+      "category": "era",
+      "summary": "萧子良在西邸招集文士，座中有沈约、谢朓，也有后来建立梁朝的萧衍。到萧衍长子萧统做太子时，文人又聚到东宫，与这位《文选》的编者一起论书。",
+      "tags": [
+        "世家大族"
+      ],
+      "featuredOrder": 89,
+      "listType": "curated",
+      "dynasties": [
+        "northern-southern"
+      ],
+      "memberSearchTerms": [
+        "萧道成",
+        "齐高帝萧道成",
+        "萧绍伯",
+        "齐高帝",
+        "萧子良",
+        "竟陵王",
+        "竟陵文宣王",
+        "萧衍",
+        "梁武帝萧衍",
+        "萧叔达",
+        "梁武帝",
+        "萧统",
+        "昭明太子萧统",
+        "萧德施",
+        "昭明太子"
+      ],
+      "memberIds": [
+        "xiao-daocheng",
+        "xiao-ziliang",
+        "xiao-yan",
+        "xiao-tong"
+      ],
+      "memberCount": 4,
+      "featuredMembers": []
+    },
+    {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "李歆",
+            "personId": "li-xin-xiliang"
+          },
+          {
+            "text": "李冲",
+            "personId": "li-chong"
+          },
+          {
+            "text": "敦煌",
+            "kind": "place",
+            "id": "dunhuang"
+          }
+        ]
+      },
+      "contractVersion": 1,
+      "id": "longxi-lishi",
+      "name": "陇西李氏",
+      "category": "era",
+      "summary": "李歆兵败后，侄子李宝辗转回到敦煌，遣弟奉表归魏。到了李宝的儿子李冲手里，要办的已不是如何收复一座城，而是怎样让朝廷知道一座城里究竟有多少户人家。",
+      "tags": [
+        "世家大族"
+      ],
+      "featuredOrder": 82,
+      "listType": "curated",
+      "dynasties": [
+        "shiliuguo",
+        "northern-southern",
+        "tang"
+      ],
+      "memberSearchTerms": [
+        "李暠",
+        "李玄盛",
+        "凉武昭王",
+        "李歆",
+        "李宝",
+        "李冲",
+        "李思顺",
+        "李延寔",
+        "李揆",
+        "端卿",
+        "李逢吉",
+        "李虚舟"
+      ],
+      "memberIds": [
+        "li-gao",
+        "li-xin-xiliang",
+        "li-bao-dunhuang",
+        "li-chong",
+        "li-yanshi",
+        "li-kui",
+        "li-feng-ji"
       ],
       "memberCount": 7,
       "featuredMembers": []
@@ -979,6 +1165,55 @@
           "lane": ""
         }
       ]
+    },
+    {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "崔琰",
+            "personId": "cui-yan"
+          },
+          {
+            "text": "崔林",
+            "personId": "cui-lin"
+          }
+        ]
+      },
+      "contractVersion": 1,
+      "id": "qinghe-cuishi",
+      "name": "清河崔氏",
+      "category": "era",
+      "summary": "曹操翻过冀州户籍，算出可得三十万兵。崔琰想到的却是原野上尚未收埋的死者。当面提醒曹操的人，也是族中最早看好崔林的人。",
+      "tags": [
+        "世家大族"
+      ],
+      "featuredOrder": 91,
+      "listType": "curated",
+      "dynasties": [
+        "eastern-han",
+        "three-kingdoms",
+        "northern-southern"
+      ],
+      "memberSearchTerms": [
+        "崔琰",
+        "崔季珪",
+        "崔林",
+        "崔德儒",
+        "崔宏",
+        "崔玄伯",
+        "崔浩",
+        "崔伯渊",
+        "卢毓",
+        "卢子家"
+      ],
+      "memberIds": [
+        "cui-yan",
+        "cui-lin",
+        "cui-hong-xuanbo",
+        "cui-hao"
+      ],
+      "memberCount": 4,
+      "featuredMembers": []
     }
   ],
   "sources": [

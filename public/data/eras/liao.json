@@ -10,6 +10,18 @@
         "kind": "concept",
         "id": "nanbeimian-guan"
       }
+    ],
+    "body": [
+      {
+        "text": "契丹建国",
+        "kind": "event",
+        "id": "qidan-jianguo"
+      },
+      {
+        "text": "金辽战争",
+        "kind": "event",
+        "id": "jin-liao-zhanzheng"
+      }
     ]
   },
   "id": "liao",
@@ -24,8 +36,8 @@
   "summary": "从耶律阿保机建契丹到天祚帝亡国，辽历公元 916—1125 年；与五代北宋对峙，以五京与南北面官制治理农牧两类社会。",
   "group": "song-liao-jin-yuan",
   "personCount": 36,
-  "eventCount": 100,
-  "body": "辽暂未单设独立人物专题，本页按政权归属从站内人物库汇总关键人物，并收录建国者。事件按朝代区间自动选录，涵盖契丹建国、灭后晋、澶渊定盟与辽金战争；断代取公元 916—1125 年，与五代、北宋的时间轴互相交叠。",
+  "eventCount": 93,
+  "body": "契丹建国以后，先后灭渤海、灭后晋。到了澶渊，辽与宋没有互称君臣，而以亲属称谓和岁币约定边界两侧的秩序。从阿骨打起兵的金辽战争再回看这份盟约，辽的南邻与东北对手走的是两条不同的路。",
   "capitals": [
     {
       "name": "上京临潢府",
@@ -235,71 +247,6 @@
   ],
   "events": [
     {
-      "id": "liangjin-zhanzheng",
-      "name": "梁晋战争",
-      "display": "梁晋",
-      "kind": "span",
-      "type": "military",
-      "catalogs": [
-        "military",
-        "history"
-      ],
-      "scale": "war",
-      "importance": 3,
-      "year": 908,
-      "yearAccuracy": "exact",
-      "yearNote": "起开平二年（908）李克用卒、李存勖嗣晋王，梁晋交兵；止同光元年（923）汴州陷落。907年朱温代唐后河东已与梁绝，通鉴以908年为战端。",
-      "endYear": 923,
-      "endYearAccuracy": "exact",
-      "placeIds": [
-        "taiyuan",
-        "kaifeng"
-      ],
-      "belligerents": [
-        "hou-tang",
-        "hou-liang"
-      ],
-      "people": [
-        "li-cunxu",
-        "zhu-wen",
-        "zhu-zhen"
-      ],
-      "result": "梁晋夹河十余年，柏乡决胜负；923年汴州陷，后梁亡，河东入定中原。",
-      "dynasties": [
-        "wudai",
-        "liao"
-      ],
-      "desc": "开平二年，李克用卒，李存勖嗣晋王，梁晋兵连不解。朱温据汴洛，挟中原之众；存勖保太原，以沙陀骑逐燕。柏乡一战，梁军歼于河北，攻守势易。夹河之守十余年，存勖称帝魏州，袭汴州，朱友贞死，梁亡。河东政权自晋而唐，得河北、并、汴、洛之地，五代第一大战由此定。",
-      "sources": [
-        {
-          "work": "资治通鉴",
-          "part": "后梁纪·开平二年、后唐纪·同光元年",
-          "kind": "classic"
-        },
-        {
-          "work": "旧五代史",
-          "part": "庄宗本纪",
-          "kind": "classic"
-        }
-      ],
-      "proseLinks": {
-        "desc": [
-          {
-            "text": "李存勖",
-            "personId": "li-cunxu"
-          },
-          {
-            "text": "朱温",
-            "personId": "zhu-wen"
-          },
-          {
-            "text": "朱友贞",
-            "personId": "zhu-zhen"
-          }
-        ]
-      }
-    },
-    {
       "id": "qidan-jianguo",
       "name": "契丹建国",
       "display": "契丹建国",
@@ -355,9 +302,9 @@
       }
     },
     {
-      "id": "houdang-mie-houliang",
-      "name": "后唐灭后梁",
-      "display": "后唐灭后梁",
+      "id": "qidan-mie-bohai",
+      "name": "契丹灭渤海",
+      "display": "契丹灭渤海",
       "kind": "point",
       "type": "military",
       "catalogs": [
@@ -365,112 +312,65 @@
         "history"
       ],
       "scale": "campaign",
-      "importance": 3,
-      "year": 923,
+      "importance": 2,
+      "year": 926,
       "yearAccuracy": "exact",
-      "yearNote": "袭取郓州：资治通鉴卷272、旧五代史卷29同系同光元年闰四月壬寅—癸卯（923）。灭梁：旧五代史卷30系十月辛未朔、壬申大军自杨刘济河、癸酉至郓州、甲戌破中都擒王彦章；通鉴卷272载戊寅（初八）梁末帝朱友贞自尽、己卯（初九）旦李嗣源入大梁、庄宗入梁门。全役在同光元年（923）之内，campaign 不设 endYear。",
-      "place": "郓州—汴州",
-      "placeNow": "山东东平—河南开封",
+      "yearNote": "辽史太祖本纪系天显元年正月围忽汗城，二月渤海降，七月阿保机道卒；公历并在926。",
+      "place": "忽汗城",
+      "placeNow": "今黑龙江宁安",
       "placeIds": [
-        "kaifeng"
+        "nanjing"
       ],
       "belligerents": [
-        "hou-liang",
-        "hou-tang"
+        "liao",
+        "bohai"
       ],
       "commanders": [
         {
-          "id": "li-cunxu",
-          "side": "hou-tang"
-        },
-        {
-          "id": "li-siyuan",
-          "side": "hou-tang"
+          "id": "yelv-abaoji",
+          "side": "liao"
         }
       ],
       "people": [
-        "zhu-zhen"
+        "yelv-deguang"
       ],
-      "result": "闰四月李嗣源袭取郓州楔入梁腹地；十月唐军自郓州兼程直趋大梁，中都破王彦章，戊寅夜梁末帝朱友贞自尽，己卯李嗣源先入汴，后梁亡；李存勖旋定都洛阳。",
-      "causes": [
-        "weibo-zhibian"
-      ],
-      "aliases": [
-        "汴州之战",
-        "同光灭梁",
-        "郓州-汴州之役"
-      ],
+      "result": "渤海降，阿保机置东丹国；还次夫余，道卒，契丹转入德光之世。",
       "dynasties": [
         "wudai",
         "liao"
       ],
-      "desc": "同光元年（923）四月己巳，晋王李存勖在魏州即皇帝位，国号大唐，改元同光。闰四月壬寅，李嗣源率精兵袭取郓州，楔入梁腹地；十月唐军自杨刘济河，甲戌破中都擒王彦章，兼程直趋大梁，戊寅夜梁末帝朱友贞自尽，己卯旦李嗣源先入汴州，后梁灭亡。庄宗旋定都洛阳。这是五代第一次政权更替，黄河流域主导权自此归于后唐。",
+      "desc": "天显元年正月，耶律阿保机亲征渤海，围忽汗城，渤海王大諲譔降。阿保机以渤海地为东丹国，以太子倍王东丹。还军，七月卒于夫余。德光继立；同岁后唐庄宗死于兴教门之变，北疆与中原同时易主。",
       "sources": [
         {
+          "work": "辽史",
+          "part": "太祖本纪",
+          "kind": "classic"
+        },
+        {
           "work": "资治通鉴",
-          "part": "卷二七二 后唐纪一 同光元年",
-          "note": "四月己巳帝即皇帝位于魏州，国号大唐；十月壬申帝以大军自杨刘济河，己卯旦李嗣源军至大梁攻封丘门，王瓒开门出降",
-          "kind": "classic"
-        },
-        {
-          "work": "旧五代史",
-          "part": "卷二九 唐书·庄宗纪三 同光元年",
-          "note": "闰月壬寅命嗣源率步骑五千箝枚自河趋郓，是夜阴雨至城下，郓人不觉，乘城而入，郓州平",
-          "kind": "classic"
-        },
-        {
-          "work": "旧五代史",
-          "part": "卷三十 唐书·庄宗纪四 同光元年",
-          "note": "十月辛未朔壬申帝御大军自杨刘济河，癸酉至郓州，甲戌攻中都（时王彦章守中都）",
+          "part": "后唐纪·天成元年",
           "kind": "classic"
         }
       ],
       "proseLinks": {
         "desc": [
           {
-            "text": "李存勖",
-            "personId": "li-cunxu"
+            "text": "耶律阿保机",
+            "personId": "yelv-abaoji"
           },
           {
-            "text": "李嗣源",
-            "personId": "li-siyuan"
-          },
-          {
-            "text": "朱友贞",
-            "personId": "zhu-zhen"
-          },
-          {
-            "text": "洛阳",
-            "kind": "place",
-            "id": "luoyang"
-          }
-        ],
-        "result": [
-          {
-            "text": "李嗣源",
-            "personId": "li-siyuan"
-          },
-          {
-            "text": "朱友贞",
-            "personId": "zhu-zhen"
-          },
-          {
-            "text": "李存勖",
-            "personId": "li-cunxu"
-          },
-          {
-            "text": "洛阳",
-            "kind": "place",
-            "id": "luoyang"
+            "text": "兴教门之变",
+            "kind": "event",
+            "id": "xingjiaomen-zhibian"
           }
         ]
       }
     },
     {
-      "id": "houtang-mie-liang",
-      "name": "后唐灭梁",
-      "display": "后唐灭梁",
-      "kind": "point",
+      "id": "qidan-mie-houjin",
+      "name": "契丹灭后晋",
+      "display": "契丹灭晋",
+      "kind": "span",
       "type": "military",
       "catalogs": [
         "military",
@@ -478,212 +378,59 @@
       ],
       "scale": "campaign",
       "importance": 3,
-      "year": 923,
+      "year": 946,
       "yearAccuracy": "exact",
-      "yearNote": "通鉴系同光元年四月存勖即皇帝位于魏州，十月袭汴州，朱友贞死；公历并在923。同年事，不写 endYear。",
+      "yearNote": "通鉴系开运三年（946）契丹大举南伐，杜重威全军降；明年正月入汴，废晋主。跨946、947两年。",
+      "endYear": 947,
+      "endYearAccuracy": "exact",
       "place": "汴州",
       "placeNow": "今河南开封",
       "placeIds": [
         "kaifeng"
       ],
       "belligerents": [
-        "hou-tang",
-        "hou-liang"
+        "liao",
+        "hou-jin"
       ],
       "commanders": [
         {
-          "id": "li-cunxu",
-          "side": "hou-tang"
+          "id": "yelv-deguang",
+          "side": "liao"
+        },
+        {
+          "id": "du-chongwei",
+          "side": "hou-jin"
         }
       ],
       "people": [
-        "zhu-zhen"
+        "shi-chonggui",
+        "liu-zhiyuan"
       ],
-      "result": "汴州陷，朱友贞死，后梁亡；李存勖定汴，国号唐，改元同光。",
-      "parent": "liangjin-zhanzheng",
-      "aliases": [
-        "wudai-923",
-        "李存勖灭梁"
+      "result": "杜重威全军降，德光入汴废晋主，改号大辽；北还，卒于杀胡林。",
+      "causes": [
+        "hutuo-zhizhan"
       ],
-      "dynasties": [
-        "wudai",
-        "liao"
-      ],
-      "desc": "同光元年四月，李存勖即皇帝位于魏州，国号唐。梁以段凝悉锐阵于河上，汴州空虚；存勖用李嗣源策，轻骑倍道袭汴。十月，汴城开，朱友贞使皇甫麟杀己，后梁亡。存勖入汴，河东之业至此极。沙陀李氏自晋而唐，据中原之号，五代第一朝易主。",
-      "sources": [
-        {
-          "work": "资治通鉴",
-          "part": "后唐纪·同光元年",
-          "kind": "classic"
-        },
-        {
-          "work": "旧五代史",
-          "part": "庄宗本纪",
-          "kind": "classic"
-        },
-        {
-          "work": "新五代史",
-          "part": "唐本纪",
-          "kind": "classic"
-        }
-      ],
-      "proseLinks": {
-        "desc": [
-          {
-            "text": "李存勖",
-            "personId": "li-cunxu"
-          },
-          {
-            "text": "朱友贞",
-            "personId": "zhu-zhen"
-          }
-        ],
-        "result": [
-          {
-            "text": "朱友贞",
-            "personId": "zhu-zhen"
-          },
-          {
-            "text": "李存勖",
-            "personId": "li-cunxu"
-          }
-        ]
-      }
-    },
-    {
-      "id": "houtang-mie-qianshu",
-      "name": "后唐灭前蜀",
-      "display": "后唐灭前蜀",
-      "kind": "point",
-      "type": "military",
-      "catalogs": [
-        "military",
-        "history"
-      ],
-      "scale": "campaign",
-      "importance": 3,
-      "year": 925,
-      "yearAccuracy": "exact",
-      "yearNote": "资治通鉴卷273系议伐蜀于同光三年九月丁酉（925），庚子以魏王继岌充西川四面行营都统、郭崇韬充东北面行营都招讨；旧五代史卷33：十月戊寅西征之师入大散关，十一月丙辰蜀主王衍出降，丁巳大军入成都，自兴师凡七十五日。出降时日两书所记均在同光三年内，campaign 取 year 925，不设 endYear。",
-      "place": "成都",
-      "placeNow": "四川省成都市",
-      "placeIds": [
-        "chengdu"
-      ],
-      "belligerents": [
-        "hou-tang",
-        "qianshu"
-      ],
-      "commanders": [
-        {
-          "id": "guo-chongtao",
-          "side": "hou-tang"
-        }
-      ],
-      "people": [
-        "li-cunxu",
-        "guo-chongtao",
-        "meng-zhixiang"
-      ],
-      "result": "王衍出降、大军入成都凡七十五日，前蜀亡，后唐疆域至此达于极盛；战后孟知祥为西川节度使镇蜀，埋下后蜀之基",
       "consequences": [
-        "houshu-jianli"
+        "liu-zhiyuan-jian-han"
       ],
       "aliases": [
-        "同光伐蜀",
-        "郭崇韬伐蜀",
-        "houdang-mie-qianshu"
+        "wudai-947",
+        "契丹入汴"
       ],
       "dynasties": [
         "wudai",
         "liao"
       ],
-      "desc": "同光三年（925）九月丁酉，后唐庄宗与宰相议伐蜀，以皇子魏王李继岌充西川四面行营都统、郭崇韬充东北面行营都招讨制置等使；十月戊寅西征之师入大散关，十一月丙辰蜀主王衍出降，丁巳大军入成都，法令严峻，市不易肆，自兴师凡七十五日，前蜀亡，后唐疆域至此达于极盛。旋遣中使尽杀王衍宗族于秦川驿；灭蜀功赏之争激化庄宗末年内乱。战后以孟知祥为西川节度使镇蜀，埋下后蜀之基。",
+      "desc": "开运三年，晋出帝耻于称孙不称臣，契丹三伐，至是三举大入。晋以杜重威将大军御之，壁于恒州，为契丹所绝粮道，军中饥疲。重威怯不敢决，日与亲信饮博；偏将请战，皆抑而下之。十二月，重威与众降，河北州县望风款附。明年正月，耶律德光入汴，俘出帝，废其国，改元大同，建国号大辽。德光不习中原之治，纵兵剽掠，京畿萧然；四月北还，卒于杀胡林。河东刘知远因虚入汴，汉祚代之而兴。",
       "sources": [
         {
           "work": "资治通鉴",
-          "part": "卷273",
-          "kind": "classic"
-        },
-        {
-          "work": "资治通鉴",
-          "part": "卷274",
+          "part": "后晋纪·开运三年",
           "kind": "classic"
         },
         {
           "work": "旧五代史",
-          "part": "卷33",
-          "kind": "classic"
-        }
-      ],
-      "proseLinks": {
-        "desc": [
-          {
-            "text": "后唐庄宗",
-            "personId": "li-cunxu"
-          },
-          {
-            "text": "郭崇韬",
-            "personId": "guo-chongtao"
-          },
-          {
-            "text": "孟知祥",
-            "personId": "meng-zhixiang"
-          },
-          {
-            "text": "成都",
-            "kind": "place",
-            "id": "chengdu"
-          }
-        ],
-        "result": [
-          {
-            "text": "孟知祥",
-            "personId": "meng-zhixiang"
-          },
-          {
-            "text": "成都",
-            "kind": "place",
-            "id": "chengdu"
-          }
-        ]
-      }
-    },
-    {
-      "id": "ge-yanyun-shi-liu-zhou",
-      "name": "割燕云十六州",
-      "display": "割燕云十六州",
-      "kind": "point",
-      "type": "diplomatic",
-      "catalogs": [
-        "history"
-      ],
-      "importance": 3,
-      "year": 936,
-      "yearAccuracy": "exact",
-      "yearNote": "通鉴系清泰三年十一月契丹主册敬瑭为帝，约割卢龙、雁门以北；诸州实际入辽至会同初年方竣。",
-      "placeIds": [
-        "beijing",
-        "datong"
-      ],
-      "polity": [
-        "hou-jin",
-        "liao"
-      ],
-      "people": [
-        "shi-jingtang",
-        "yelv-deguang"
-      ],
-      "result": "卢龙、雁门以北十六州入契丹，河北失险，中原北门洞开。",
-      "dynasties": [
-        "wudai",
-        "liao"
-      ],
-      "desc": "清泰三年十一月，契丹主耶律德光册石敬瑭为晋皇帝，敬瑭约割卢龙道及雁门以北诸州，岁输帛三十万匹。所割即燕云十六州：幽、蓟、瀛、莫、涿、檀、顺、新、妫、儒、武、蔚、应、寰、朔、云。其地负山带河，限以长城，蔽河朔而当戎冲；既入契丹，河北列郡无复藩篱。石敬瑭以一身之利易中原二百年之患，宋初志在收复而不能，高梁河、岐沟之役皆承其弊。",
-      "sources": [
-        {
-          "work": "资治通鉴",
-          "part": "后唐纪·清泰三年",
+          "part": "少帝本纪",
           "kind": "classic"
         },
         {
@@ -695,19 +442,265 @@
       "proseLinks": {
         "desc": [
           {
+            "text": "晋出帝",
+            "personId": "shi-chonggui"
+          },
+          {
+            "text": "杜重威",
+            "personId": "du-chongwei"
+          },
+          {
             "text": "耶律德光",
             "personId": "yelv-deguang"
           },
           {
-            "text": "石敬瑭",
-            "personId": "shi-jingtang"
+            "text": "刘知远",
+            "personId": "liu-zhiyuan"
+          }
+        ],
+        "result": [
+          {
+            "text": "杜重威",
+            "personId": "du-chongwei"
           }
         ]
       }
+    },
+    {
+      "id": "chanyuan-zhimeng",
+      "name": "澶渊之盟",
+      "display": "澶渊之盟",
+      "kind": "point",
+      "type": "diplomatic",
+      "catalogs": [
+        "history"
+      ],
+      "importance": 3,
+      "year": 1005,
+      "yearAccuracy": "disputed",
+      "yearNote": "辽史、宋史、续资治通鉴都把讲和写在统和二十二年、景德元年十二月。十二月庚辰朔是 1005-01-13。下一朔是正月庚戌，在 1005-02-12。丙戌遣使、戊子许岁币、乙未誓书至、辛丑录誓书都在这个月，即 1005 年 1 月下旬至 2 月上旬。景德元年常被标成 1004，所以 yearAccuracy 取 disputed。景德二年正月庚戌朔的大赦是和后的赦，不是盟日。推算用今人历表，不是原典里的公历。",
+      "place": "澶州",
+      "polity": [
+        "song",
+        "liao"
+      ],
+      "people": [
+        "zhao-hen",
+        "kou-zhun",
+        "xiao-chuo",
+        "yelv-longxu"
+      ],
+      "result": "宋岁输银十万两、绢二十万匹，宋帝称辽太后为叔母。辽许和并解严，澶州城下的战事停止。",
+      "consequences": [
+        "qingli-zengbi"
+      ],
+      "aliases": [
+        "澶渊之盟约",
+        "景德和议",
+        "song-chanzhou"
+      ],
+      "dynasties": [
+        "liao",
+        "song"
+      ],
+      "desc": "统和二十二年十二月，宋请和，岁输银十万两、绢二十万匹，宋帝称辽太后为叔母。辽许和并解严，澶州城下的战事停止。宋辽由攻战改成岁币与名分都写明的和约。",
+      "sources": [
+        {
+          "work": "辽史",
+          "part": "卷14",
+          "kind": "classic"
+        },
+        {
+          "work": "宋史",
+          "part": "卷7",
+          "kind": "classic"
+        },
+        {
+          "work": "续资治通鉴",
+          "part": "卷25",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "jin-liao-zhanzheng",
+      "name": "金辽战争",
+      "display": "金辽",
+      "kind": "span",
+      "type": "military",
+      "catalogs": [
+        "military",
+        "history"
+      ],
+      "scale": "war",
+      "importance": 3,
+      "year": 1114,
+      "yearAccuracy": "exact",
+      "yearNote": "辽史天祚皇帝纪系天庆四年（1114）出河店之败，为金人首胜；金史太祖本纪系收国元年（1115）建国以前女真已数胜辽军。起年取首战之 1114。",
+      "endYear": 1125,
+      "endYearAccuracy": "exact",
+      "placeIds": [
+        "beijing",
+        "datong"
+      ],
+      "belligerents": [
+        "liao",
+        "jin-chao"
+      ],
+      "commanders": [
+        {
+          "id": "wanyan-aguda",
+          "side": "jin-chao"
+        }
+      ],
+      "result": "辽五京尽失，天祚帝被俘，辽亡；金全有辽故壤，与宋以燕云为界",
+      "consequences": [
+        "haishang-zhi-meng"
+      ],
+      "dynasties": [
+        "liao",
+        "song",
+        "xixia",
+        "jin-chao"
+      ],
+      "desc": "天庆四年（1114），女真阿骨打起兵，辽军再溃于出河店，东北诸部尽叛。收国元年（1115）阿骨打称帝建国，辽人不能制；金师岁岁深入，辽五京次第陷落，天祚西奔不暇；保大五年（1125），天祚为金军所获，辽亡。契丹二百余年之基一朝摧塌，燕云、辽东尽归金，东亚对峙之势由辽宋之争转为宋金之争，其局至此重定。",
+      "sources": [
+        {
+          "work": "金史",
+          "part": "太祖本纪",
+          "kind": "classic"
+        },
+        {
+          "work": "辽史",
+          "part": "天祚皇帝纪",
+          "kind": "classic"
+        }
+      ]
     }
   ],
-  "collections": [],
-  "collectionRecords": [],
+  "relatedPaths": [
+    {
+      "id": "liao-song-xia-jin",
+      "title": "辽宋夏金之间，谁向谁称臣？"
+    }
+  ],
+  "collections": [
+    "liao-dihou-yu-nanbeimian"
+  ],
+  "collectionRecords": [
+    {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "萧绰",
+            "personId": "xiao-chuo"
+          },
+          {
+            "text": "韩德让",
+            "personId": "han-derang"
+          },
+          {
+            "text": "北面官",
+            "kind": "concept",
+            "id": "nanbeimian-guan"
+          }
+        ]
+      },
+      "contractVersion": 1,
+      "id": "liao-dihou-yu-nanbeimian",
+      "name": "辽代帝后与南北面官",
+      "category": "politics",
+      "summary": "阿保机建契丹国，德光时南北面官逐渐定型。到圣宗年幼时，萧绰与韩德让面对的既有宫中摄政，也有南境战事和澶渊和议。",
+      "tags": [
+        "辽",
+        "南北面官",
+        "承天太后"
+      ],
+      "featuredOrder": 63,
+      "listType": "curated",
+      "dynasties": [
+        "liao",
+        "song"
+      ],
+      "memberSearchTerms": [
+        "耶律阿保机",
+        "辽太祖",
+        "耶律德光",
+        "辽太宗",
+        "萧绰",
+        "萧太后",
+        "承天皇太后",
+        "燕燕",
+        "韩德让",
+        "韩德昌",
+        "耶律德昌",
+        "耶律隆运"
+      ],
+      "memberIds": [
+        "yelv-abaoji",
+        "yelv-deguang",
+        "xiao-chuo",
+        "han-derang"
+      ],
+      "memberCount": 4,
+      "featuredMembers": [
+        {
+          "id": "yelv-abaoji",
+          "name": "耶律阿保机",
+          "display": "辽太祖",
+          "birth": 872,
+          "birthAccuracy": "exact",
+          "death": 926,
+          "deathAccuracy": "exact",
+          "title": "契丹之君，并八部而建辽基",
+          "bio": "耶律阿保机是契丹迭剌部耶律氏，唐咸通十三年出生。辽史记他早年率部征伐室韦、奚等邻近族群，天复元年被遥辇氏可汗任为本部夷离堇，掌管征讨。刘仁恭据幽州时，契丹与边地势力反复攻守；阿保机借幽州逃入契丹的汉人，仿唐州县筑城、安排耕作。契丹八部本有推举大人的惯例，新五代史记诸部要求他按时交出旗鼓；阿保机取得汉城治理权，后来以盐池宴会诱集各部首领，伏兵诛之，权力不再轮替。\n\n唐天祐二年，李克用遣使求盟，阿保机率骑兵会于云州，与李克用交换袍马、约为兄弟。此后他与后梁互派使节；《新五代史》说他背离共同伐梁的约定，转而与梁联络。契丹也不断向南进取。阿保机攻蔚州、新州，借卢文进的部队进围幽州，守将周德威坚守，晋军来援后契丹撤围。他后来应王处直之子王郁之请再度南下，攻涿州、趋定州，却在望都一带遭晋军抵抗，遇大雪与缺粮而退。这些战事扩大了契丹对中原北境的影响，也显出南征的补给风险。\n\n阿保机的统治由部落首领逐步转向皇权。辽史记他在即位之初设坛告天，神册元年又在龙化州受尊号、建元。他使韩延徽等汉人参与谋划，建城邑、置官职；神册五年制成契丹大字，颁行于国中。周边室韦、奚、霫等部相继服属，他一面吸收汉地制度，一面保持契丹的军政与狩猎传统。后梁和后唐都须面对这个日益集中的北方政权，阿保机亦利用诸朝争战的机会扩张势力。\n\n天显元年前夕，阿保机亲征渤海，围扶余府、忽汗城，渤海王大諲譔降。他将渤海故地改置东丹，以长子耶律倍统领。班师途中，阿保机在扶余府病重，于天显元年七月去世，辽史记其年五十五。皇后述律氏随即临朝处理军国，次子耶律德光后来继位。阿保机留下的不是一次边地征服，而是由诸部联盟、汉人城邑与新设官制共同支撑的王朝框架；渤海的并入则把这个框架推向东北。",
+          "tags": [
+            "契丹",
+            "辽"
+          ],
+          "categories": [
+            "monarch",
+            "founding",
+            "outsider"
+          ],
+          "polity": [
+            "liao"
+          ],
+          "gender": "male",
+          "lane": ""
+        },
+        {
+          "id": "xiao-chuo",
+          "name": "萧绰",
+          "display": "萧绰",
+          "birth": 953,
+          "birthAccuracy": "approx",
+          "death": 1009,
+          "deathAccuracy": "exact",
+          "birthNote": "《辽史》后妃传与景宗、圣宗两纪不载生年，亦无享年可据；953 为后世通行推算值，本地原典无从核证，故由 exact 降为 approx。",
+          "deathNote": "本传「二十七年崩」；《辽史·圣宗纪》统和二十七年十二月辛卯皇太后崩于行宫，壬辰遣使报哀于宋、夏、高丽；统和二十七年当公元 1009 年。",
+          "title": "承天太后，澶渊之役的辽方主帅",
+          "bio": "萧绰讳绰，小字燕燕，北府宰相思温之女。史称她自幼聪慧，思温曾观察诸女扫地，只有她打扫得干净，喜道：「此女必能成家。」保宁元年（969）景宗即位，选为贵妃，寻册为皇后，生圣宗耶律隆绪。保宁八年（976）二月，景宗谕示史馆学士，书皇后言亦称「朕」暨「予」，著为定式。\n\n乾亨四年（982）九月景宗崩，十二岁的圣宗即位于柩前，皇后奉遗诏摄政，诏谕诸道。她哭着自问：「母寡子弱，族属雄强，边防未靖，奈何？」耶律斜轸、韩德让进言：「信任臣等，何虑之有！」此后她与斜轸、德让参决大政，委于越休哥以南边事，统和元年（983）上尊号曰承天皇太后。韩德让总宿卫事，「太后益宠任之」，官至大丞相，总二枢府事；统和十二年（994）他表请任贤去邪，太后喜曰：「进贤辅政，真大臣之职。」刑法志又称她称制时「留心听断，尝劝帝宜宽法律」，圣宗成年后益习国事，锐意于治。\n\n统和四年（986），宋太宗发三路大军北伐：曹彬、米信出雄州道，田重进出飞狐道，潘美、杨继业出雁门道，岐沟、涿州、固安、新城皆陷。太后与圣宗驻兵驼罗口发兵应援，五月辽师与曹彬、米信战于歧沟关，大败宋军，追至拒马河，溺死者不可胜纪；七月耶律斜轸擒宋将杨继业，这位号称「杨无敌」的名将疮发不食，三日而死。统和二十二年（1004），太后与圣宗大举南伐，十一月军次澶渊，萧挞凛中伏弩死，太后为之恸哭辍朝五日；十二月宋遣使请和，愿以太后为叔母，岁输银十万两、绢二十万匹，她应允定盟，是为澶渊之盟。\n\n统和二十四年（1006），加上尊号曰睿德神略应运启化承天皇太后。二十七年（1009）十一月圣宗行柴册礼，十二月皇太后不豫，崩于行宫，遣使报哀于宋、夏、高丽；初谥圣神宣献皇后，重熙二十一年（1052）更今谥。本传定评她「明达治道，闻善必从，故群臣咸竭其忠」，又「习知军政」，澶渊之役「亲御戎军，指麾三军，赏罚信明，将士用命」；圣宗成为辽之盛主，「后教训为多」。论赞举应天奋击室韦、「承天之御戎澶渊」与仁懿亲破重元并论，谓「古所未有」。",
+          "tags": [
+            "辽",
+            "承天太后",
+            "澶渊之盟"
+          ],
+          "categories": [
+            "outsider",
+            "consort",
+            "regent"
+          ],
+          "primary": "regent",
+          "polity": [
+            "liao"
+          ],
+          "gender": "female",
+          "lane": ""
+        }
+      ]
+    }
+  ],
   "sources": [
     {
       "work": "辽史",

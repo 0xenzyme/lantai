@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - yuan
+categories:
+  - craft
+primary: craft
 birth: 1183
 birthAccuracy: approx
 birthNote: 岁庚子卒，年五十八。庚子为1240，虚岁上推生年1183，非精确生年。依据「金貞祐間，應募為兵，以驍勇稱」（raw/元/元史/卷203.md:67）

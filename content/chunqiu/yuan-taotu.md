@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - chen
+categories:
+  - qingshi
+primary: qingshi
 birthAccuracy: unknown
-death: -631
-deathAccuracy: approx
-deathNote: 卒年不详。《春秋左传正义》鲁僖公二十九年（前631）记陈辕涛涂参与翟泉会盟，以该年作可考活动下限，非寿数。旧前656只记齐国执他，并非最后事迹。
+deathAccuracy: unknown
 title: 陈大夫，又称辕宣仲
 aliases:
   - 辕宣仲
@@ -57,6 +58,7 @@ experiences:
       - work: 春秋左傳正義
         part: 僖公二十有九年
         kind: classic
+    personalActivity: true
 ---
 
 辕涛涂是陈国大夫，《左传》又称他为辕宣仲。前656年，齐桓公率诸侯军经陈、郑之间，辕涛涂对郑申侯说，军队若走这条路，两国将承担供给粮食、草鞋等费用。他建议转向东方示威，再循海路返回；申侯起初赞同，辕涛涂便把建议告知齐侯。

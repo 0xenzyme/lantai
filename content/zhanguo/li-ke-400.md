@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - wei-zhanguo
+categories:
+  - strategist
+primary: strategist
 birthAccuracy: unknown
-death: -400
-deathAccuracy: disputed
-deathNote: 《魏世家》把李克卜相置於魏文侯二十五年與二十六年之間，按《六國年表》約前400至前399；但年表另於前405年魏文侯二十年直記「卜相，李克、翟璜爭」，兩系相抵。以前400作有異說的活動位置，非卒年；《通鑑》前403年吳起問答為回敘，不能作李克確年。
+deathAccuracy: unknown
 title: 魏文侯谋臣，以五视论相、继治中山
 sources:
   - work: 史記
@@ -76,6 +77,7 @@ experiences:
       - work: 史記三家註
         part: 六國年表
         kind: classic
+    personalActivity: true
   - id: like-zhongshan
     label: 继乐羊治理中山
     yearAccuracy: unknown

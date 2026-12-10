@@ -11,9 +11,7 @@ categories:
 birth: -520
 birthAccuracy: approx
 birthNote: 《史記·仲尼弟子列傳》記端木賜少孔子三十一歲；《史記·孔子世家》及《十二諸侯年表》記孔子生於魯襄公二十二年前551，推得端木賜約生前520，非本人直接生年。
-death: -469
-deathAccuracy: approx
-deathNote: 卒年不详。《春秋左传正义》鲁哀公二十六年（前469）记卫出公向子贡询问能否归国，取前469年为最后可考活动约位，非寿数。
+deathAccuracy: unknown
 title: 孔门言语弟子，周说列国救鲁
 aliases:
   - 端木赐
@@ -75,6 +73,7 @@ experiences:
     sources:
       - work: 春秋左傳正義
         part: 哀公二十有六年
+    personalActivity: true
 ---
 
 端木赐是卫人，字子贡，孔子弟子。《史记·仲尼弟子列传》说他比孔子年轻三十一岁，列于“言语”一科。孔子生于鲁襄公二十二年，年表对应前551，由年龄差推得子贡约生前520；这是约数，不是子贡出生的直接纪年。后来他既是孔门弟子，也为鲁国出使。

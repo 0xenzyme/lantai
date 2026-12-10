@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - lu
+categories:
+  - qingshi
+primary: qingshi
 birthAccuracy: unknown
-death: -715
-deathAccuracy: approx
-deathNote: 卒年不详。《春秋左传正义》鲁隐公八年（前715）记众仲奉命答齐使，又答隐公问族，以此年为活动下限，非寿数。
+deathAccuracy: unknown
 title: 鲁大夫，论用兵、舞佾与命氏
 sources:
   - work: 春秋左傳正義
@@ -49,6 +50,7 @@ experiences:
       - work: 春秋左傳正義
         part: 隱公八年
         kind: classic
+    personalActivity: true
   - id: explains-clan-naming
     label: 答族名之问，鲁命无骇之族为展氏
     year: -715
@@ -58,6 +60,7 @@ experiences:
       - work: 春秋左傳正義
         part: 隱公八年
         kind: classic
+    personalActivity: true
 ---
 
 众仲是鲁隐公时的大夫。鲁隐公四年，卫州吁弑君后恃兵伐郑，隐公问众仲他能否得成。众仲把州吁的困境归于依赖兵力又残虐百姓，指出恃兵会使众人离叛，过度刑杀会使亲近者离心。他以兵如火为喻，劝说不知止战者终将反受其害。秋季宋国来鲁求师，隐公拒绝出兵；《左传》正义明言这是听从众仲之言。

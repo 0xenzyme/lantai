@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - yuan
+categories:
+  - scholar
+primary: scholar
 birthAccuracy: unknown
 death: 1332
 deathAccuracy: exact

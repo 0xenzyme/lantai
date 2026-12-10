@@ -28,6 +28,7 @@ sources:
     kind: classic
 experiences:
   - id: campaign-yong
+    personalActivity: true
     label: 伐庸至鄂
     year: -855
     yearAccuracy: approx

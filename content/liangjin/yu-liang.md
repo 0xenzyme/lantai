@@ -27,6 +27,17 @@ sources:
   - work: 晋书
     part: 庾亮传
     kind: classic
+experiences:
+  - id: sujun-zhiluan
+    label: 苏峻之乱
+    yearAccuracy: unknown
+    event: sujun-zhiluan
+    note: 苏峻战死，咸和四年二月余党败灭，成帝反正；台城宫阙焚毁，陶侃、郗鉴、温峤论功分镇，庾亮外镇芜湖
+    sources:
+      - work: 晋书
+        part: 庾亮传
+        kind: classic
+    personalActivity: true
 ---
 
 庾亮字元规，是明穆皇后之兄。少年时仪容俊秀、善于谈论，喜好《庄子》《老子》；十六岁受东海王越征辟而不就，随父居会稽。元帝镇东时征他为西曹掾，后来任中书郎、领著作、侍讲东宫，所作论释多获称许。他反对以申韩刑名之术教太子，认为其刻薄伤化，太子接受了他的意见。元帝派他赴王敦处商议事务，王敦赞其才具，表荐为中领军。

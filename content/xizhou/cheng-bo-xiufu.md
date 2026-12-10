@@ -33,6 +33,7 @@ sources:
     kind: classic
 experiences:
   - id: sima-xiufu-shouming
+    personalActivity: true
     label: 以司马休父之名受命
     year: -826
     yearAccuracy: exact
@@ -45,6 +46,7 @@ experiences:
         part: 十二諸侯年表
         kind: classic
   - id: cong-wang-fa-xurong
+    personalActivity: true
     label: 从王伐徐戎
     year: -822
     yearAccuracy: exact

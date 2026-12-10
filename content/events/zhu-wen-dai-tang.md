@@ -19,6 +19,8 @@ result: 唐哀帝禅位，朱温建立后梁，唐朝灭亡
 causes:
   - baima-yi-zhi-huo
   - huangchao-zhi-luan
+consequences:
+  - liangjin-zhanzheng
 aliases:
   - 唐亡
   - 后梁代唐

@@ -166,26 +166,87 @@
       "topicIds": [
         "liangjin"
       ]
+    },
+    {
+      "source": "yu-bing",
+      "target": "yu-liang",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "庾冰是庾亮之弟。（晋书卷七十三·庾亮传附庾冰）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
     }
   ],
   "events": [
     {
       "id": "sujun-zhiluan",
+      "activityDate": {
+        "year": 327,
+        "yearAccuracy": "exact",
+        "yearNote": "《晋书·成帝纪》：咸和二年（327）十一月，豫州刺史祖约、历阳太守苏峻等反。year 取中国纪年 327（咸和二年）。",
+        "endYear": 329,
+        "endYearAccuracy": "exact",
+        "endYearNote": "咸和四年（329）二月丙戌，诸军攻石头，苏逸大败，滕含奉成帝于温峤舟；丁亥大赦，乱平；三月陶侃为太尉、郗鉴为司空、温峤为骠骑将军，庾亮出镇芜湖。"
+      },
       "roles": [
         "person"
       ]
     }
   ],
-  "collections": [],
+  "collections": [
+    "yingchuan-yushi"
+  ],
   "aliases": [
     "庾亮",
     "庾元规"
+  ],
+  "experiences": [
+    {
+      "id": "sujun-zhiluan",
+      "label": "苏峻之乱",
+      "yearAccuracy": "unknown",
+      "event": "sujun-zhiluan",
+      "note": "苏峻战死，咸和四年二月余党败灭，成帝反正；台城宫阙焚毁，陶侃、郗鉴、温峤论功分镇，庾亮外镇芜湖",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "庾亮传",
+          "kind": "classic"
+        }
+      ],
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "苏峻",
+            "personId": "su-jun"
+          },
+          {
+            "text": "陶侃",
+            "personId": "tao-kan"
+          },
+          {
+            "text": "温峤",
+            "personId": "wen-qiao"
+          }
+        ]
+      }
+    }
   ],
   "sources": [
     {
       "work": "晋书",
       "part": "庾亮传",
       "kind": "classic"
+    }
+  ],
+  "familyLinks": [
+    {
+      "collectionId": "yingchuan-yushi",
+      "kind": "member"
     }
   ],
   "bioLinks": [

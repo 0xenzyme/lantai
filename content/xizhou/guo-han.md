@@ -29,6 +29,7 @@ sources:
     kind: classic
 experiences:
   - id: li-wangzi-yuchen
+    personalActivity: true
     label: 于携立王子余臣
     year: -771
     yearAccuracy: approx

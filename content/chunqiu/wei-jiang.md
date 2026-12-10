@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - jin-guo
+categories:
+  - qingshi
+primary: qingshi
 birthAccuracy: unknown
-death: -555
-deathAccuracy: approx
-deathNote: 本人活动约位（非寿数），卒年不详；《春秋左傳正義》卷33襄公十八年（前555）仍记魏绛与栾盈率下军克邿。
+deathAccuracy: unknown
 title: 晋卿，和戎魏子
 sources:
   - work: 春秋左傳正義
@@ -81,6 +82,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷33
         kind: classic
+    personalActivity: true
 ---
 
 魏绛是晋国大夫，又称魏庄子。鲁襄公三年，晋悼公的弟弟杨干在曲梁扰乱军列，魏绛按军法戮其御者。悼公起初发怒；魏绛陈述自己和杨干皆有罪，请归司寇受刑。悼公随即认错，说“寡人有弟，弗能教训”，并称魏绛能以刑佐民，命他佐新军。传文突出的是军纪，不是魏绛与君弟的私怨。

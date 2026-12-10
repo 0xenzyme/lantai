@@ -6,10 +6,13 @@ profile: full
 gender: male
 polity:
   - bei
+categories:
+  - royal-kin
+primary: royal-kin
 birthAccuracy: unknown
 death: 558
-deathAccuracy: approx
-deathNote: 卒年承上下文定为活动下限，非寿数。据「八年來朝…於是薪火亂投，燒殺之」raw/北朝/北齊書/卷10.md:20
+deathAccuracy: exact
+deathNote: 《北史》卷七在天保九年明记「是歲，殺永安王浚、上黨王渙」。
 title: 永安王，谏死地牢
 tags:
   - 南北朝
@@ -20,6 +23,9 @@ aliases:
 sources:
   - work: 北齐书
     part: 卷010·高祖十一王·永安简平王
+    kind: classic
+  - work: 北史
+    part: 卷007·齐本纪中
     kind: classic
 experiences:
   - id: gao-jun-qingzhou
@@ -40,6 +46,7 @@ experiences:
       - work: 北齐书
         part: 卷010·高祖十一王·永安简平王
         kind: classic
+    personalActivity: true
 ---
 
 永安简平王高浚字定乐，神武第三子。神武纳浚母之月即有娠，产浚后疑非己类，不甚爱之；而浚早慧，后更得宠。年八岁问博士卢景裕「祭神如神在」之义，对答敏捷，令景裕不能应。及长颇嬉戏不节，曾因属请受纳受杖罚、拘禁府狱，后稍折节读书。元象中封永安郡公，豪爽有力，善骑射，为文襄所爱。文宣性懦，每参文襄时或涕泣，浚责帝左右何不拭鼻，由是被衔。

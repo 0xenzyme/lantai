@@ -10,12 +10,8 @@ categories:
   - chancellor
   - official
 primary: chancellor
-birth: 1626
-birthAccuracy: approx
-birthNote: 本传不载生卒；天启六年七月入阁之年（1626）只作活动下限，非生年，亦非寿数。
-death: 1629
-deathAccuracy: approx
-deathNote: 本传云定逆案时「立极、凤来、景辰落职闲住」，卒年无载，以崇祯二年（1629）为可见下限，非寿数。
+birthAccuracy: unknown
+deathAccuracy: unknown
 title: 天启末阁臣，代立极为首辅，逆案落职
 tags:
   - 明
@@ -58,6 +54,7 @@ experiences:
       - work: 明史
         part: 卷110·表十一·宰辅年表二
         kind: classic
+    personalActivity: true
   - id: shoufu-shuyue
     label: 代立极为首辅，数月而去
     year: 1627
@@ -87,6 +84,7 @@ experiences:
       - work: 明史
         part: 卷23·庄烈帝本纪
         kind: classic
+    personalActivity: true
 ---
 
 施凤来，平湖人。万历三十五年（1607）进士，殿试第二，与同科晋江人张瑞图（第三）同授翰林院编修，其后又同积官至少詹事兼礼部侍郎。《明史》将他列入阉党传，家世行谊几无记述，只下了一句考语：“素无节概，以和柔媚于世。”

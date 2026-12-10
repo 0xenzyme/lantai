@@ -98,18 +98,90 @@
   "events": [
     {
       "id": "beijing-baowei",
+      "activityDate": {
+        "year": 1449,
+        "yearAccuracy": "exact",
+        "yearNote": "正统十四年十月戊午至壬戌。与土木同年，不写 endYear。"
+      },
       "roles": [
         "commander"
       ]
     },
     {
       "id": "tumu-zhibian",
+      "activityDate": {
+        "year": 1449,
+        "yearAccuracy": "exact",
+        "yearNote": "正统十四年八月壬戌。次土木之日两卷异：卷十作「辛酉次土木被围，壬戌师溃」，卷三百四作「壬戌始次土木」；师溃同在壬戌，事件年 1449 不受影响。"
+      },
       "roles": [
         "commander"
       ]
     }
   ],
   "collections": [],
+  "experiences": [
+    {
+      "id": "tumu-zhibian",
+      "label": "土木之变",
+      "yearAccuracy": "unknown",
+      "event": "tumu-zhibian",
+      "note": "明军大溃，英宗被俘",
+      "sources": [
+        {
+          "work": "明史",
+          "part": "卷328·列传第二百十六·瓦剌传",
+          "kind": "classic"
+        },
+        {
+          "work": "明史",
+          "part": "卷327·列传第二百十五·韃靼传",
+          "kind": "classic"
+        },
+        {
+          "work": "明史",
+          "part": "卷10·英宗本纪",
+          "kind": "classic"
+        },
+        {
+          "work": "明史",
+          "part": "卷11·景泰本纪",
+          "kind": "classic"
+        }
+      ],
+      "personalActivity": true
+    },
+    {
+      "id": "beijing-baowei",
+      "label": "北京保卫战",
+      "yearAccuracy": "unknown",
+      "event": "beijing-baowei",
+      "note": "也先退走，北京未破",
+      "sources": [
+        {
+          "work": "明史",
+          "part": "卷328·列传第二百十六·瓦剌传",
+          "kind": "classic"
+        },
+        {
+          "work": "明史",
+          "part": "卷327·列传第二百十五·韃靼传",
+          "kind": "classic"
+        },
+        {
+          "work": "明史",
+          "part": "卷10·英宗本纪",
+          "kind": "classic"
+        },
+        {
+          "work": "明史",
+          "part": "卷11·景泰本纪",
+          "kind": "classic"
+        }
+      ],
+      "personalActivity": true
+    }
+  ],
   "sources": [
     {
       "work": "明史",

@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - jin
+categories:
+  - royal-kin
+primary: royal-kin
 birthAccuracy: unknown
-death: 417
-deathAccuracy: approx
-deathNote: 本传仅能将卒年系于417年平姚泓之后，具体年份未详；此处以417年为最早纪年锚点约记。卷010义熙十一年（415）所记仅为出奔姚泓之年，非卒年。
+deathAccuracy: unknown
 title: 东晋荆州刺史，奔后秦道死
 sources:
   - work: 晋书
@@ -20,6 +21,7 @@ sources:
     kind: classic
 experiences:
   - id: xiuzhi-liyang-402
+    personalActivity: true
     label: 历阳婴城拒桓玄
     year: 402
     yearAccuracy: exact
@@ -32,6 +34,7 @@ experiences:
         part: 卷112·晋纪三十四·元兴元年
         kind: classic
   - id: xiuzhi-jingling-405
+    personalActivity: true
     label: 桓振袭江陵败奔襄阳
     year: 405
     yearAccuracy: exact
@@ -44,6 +47,7 @@ experiences:
         part: 卷114·晋纪三十六·义熙元年
         kind: classic
   - id: xiuzhi-beifa-415
+    personalActivity: true
     label: 刘裕西讨兵溃江陵
     year: 415
     yearAccuracy: exact
@@ -53,6 +57,7 @@ experiences:
         part: 卷117·晋纪三十九·义熙十一年
         kind: classic
   - id: xiuzhi-benqin-415
+    personalActivity: true
     label: 与鲁宗之等俱奔后秦
     year: 415
     yearAccuracy: exact
@@ -62,7 +67,7 @@ experiences:
         part: 卷117·晋纪三十九·义熙十一年
         kind: classic
   - id: xiuzhi-daosi-417
-    label: 降魏寻卒
+    label: 降魏
     year: 417
     yearAccuracy: approx
     yearNote: 通鉴卷118系其降魏于义熙十三年（417），云「休之寻卒于魏」，未载卒月，故标approx。

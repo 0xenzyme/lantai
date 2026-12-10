@@ -6,6 +6,9 @@ profile: full
 gender: female
 polity:
   - yuan
+categories:
+  - consort
+primary: consort
 birth: 1324
 birthAccuracy: approx
 birthNote: 本传享年四十二，虚岁上推生年1324，非精确生年。依据《元史·后妃一》至正二十五年八月崩。

@@ -18,6 +18,8 @@ people:
   - feng-taihou
   - li-chong
 result: 露田按人口授还，邻、里、党三长按户编籍，使隐附豪强的民户纳入赋役
+causes:
+  - taihe-gaizhi
 sources:
   - work: 魏书
     part: 卷一百一十·食货志

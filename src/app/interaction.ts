@@ -5,7 +5,7 @@
 
 import type { EventRecord } from '../types';
 import { AXIS_H, LANE_TITLE_H, itemHeight, itemTop, type EventItem, type PersonItem } from './layout';
-import { FONT_SANS, clamp } from './util';
+import { FONT_SANS, clamp, fmtYear } from './util';
 import {
   draw,
   entryRect,
@@ -25,7 +25,7 @@ import { ctx, dom, getHooks, layouts, motion, state, W } from './runtime';
 
 // ---------- 命中测试 ----------
 
-type CanvasHit = Pick<PersonItem, 'kind' | 'id'> | Pick<EventItem, 'kind' | 'id' | 'event'>;
+type CanvasHit = Pick<PersonItem, 'kind' | 'id' | 'activity'> | Pick<EventItem, 'kind' | 'id' | 'event'>;
 
 export function hitTest(px: number, py: number): CanvasHit | null {
   if (state.line === 'people' && state.stripOpen && py > AXIS_H + 4 && py < hdrH()) {
@@ -52,7 +52,7 @@ export function hitTest(px: number, py: number): CanvasHit | null {
     const placements = labelPlacements(ctx, lane);
     for (const item of lane.items) {
       const yTop = itemTop(lane, item);
-      if (item.kind === 'person' && lane.presentation === 'large') {
+      if (item.kind === 'person' && !item.activity && lane.presentation === 'large') {
         const rowTop = lane.y + LANE_TITLE_H + item.row * lane.pitch;
         if (contentY >= rowTop && contentY <= rowTop + lane.pitch) return { kind: item.kind, id: item.id };
         continue;
@@ -62,7 +62,7 @@ export function hitTest(px: number, py: number): CanvasHit | null {
       const rect = entryRect(item);
       ctx.font = `12px ${FONT_SANS}`;
       const labelWidth = ctx.measureText(rect.label).width;
-      const placement = placements.get(item.id) ?? 'none';
+      const placement = placements.get(rect.key) ?? 'none';
       let x0 = rect.x0 - 2;
       let x1 = rect.x1 + 2;
       if (placement === 'right') x1 += 5 + labelWidth + 2;
@@ -85,7 +85,19 @@ export function hover(event: PointerEvent): void {
     tooltip.hidden = true;
     return;
   }
-  const text = hit.kind === 'person' ? personTooltip(hit.id) : eventTooltip(hit.event);
+  const text =
+    hit.kind === 'person'
+      ? hit.activity
+        ? (state.library.personById.get(hit.id)?.display ?? hit.id) +
+          ' · ' +
+          (hit.activity.yearAccuracy === 'approx' ? '约' : '') +
+          fmtYear(hit.activity.year) +
+          '年' +
+          (hit.activity.yearAccuracy === 'disputed' ? '（纪年有异说）' : '') +
+          ' · ' +
+          hit.activity.label
+        : personTooltip(hit.id)
+      : eventTooltip(hit.event);
   tooltip.textContent = text;
   tooltip.hidden = false;
   tooltip.style.left = `${event.clientX + 12}px`;
@@ -238,7 +250,9 @@ export function canvasPointer(signal: AbortSignal): void {
     const rect = dom.canvas.getBoundingClientRect();
     const hit = hitTest(event.clientX - rect.left, event.clientY - rect.top);
     const selected = state.selected;
-    if (!hit || (hit.kind === selected?.kind && hit.id === selected.id)) hideCard();
+    if (hit?.kind === 'person' && hit.activity)
+      location.assign('/people/' + encodeURIComponent(hit.id) + '#experience-' + encodeURIComponent(hit.activity.id));
+    else if (!hit || (hit.kind === selected?.kind && hit.id === selected.id)) hideCard();
     else void getHooks().selectAndReveal({ kind: hit.kind, id: hit.id });
   });
   dom.canvas.addEventListener('pointercancel', (event) => {

@@ -29,7 +29,20 @@
       "lane": "chancellor"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "guo-chongtao",
+      "target": "li-yu-895",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "伐蜀军中郭崇韬问计于都统判官李愚，听取其主张速进的意见（《新五代史》卷54：「招討使郭崇韜以決於愚」）"
+      ],
+      "topicIds": [
+        "wudai"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "experiences": [
@@ -59,7 +72,15 @@
           "part": "卷54·杂传第四十二·李愚",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "郭崇韬",
+            "personId": "guo-chongtao"
+          }
+        ]
+      }
     },
     {
       "id": "mingzong-chengxiang",
@@ -105,6 +126,12 @@
       "work": "资治通鉴",
       "part": "卷277·后唐纪六·长兴二年",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "郭崇韬",
+      "personId": "guo-chongtao"
     }
   ],
   "proseLinks": {

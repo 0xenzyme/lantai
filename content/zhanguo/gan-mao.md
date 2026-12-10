@@ -10,9 +10,7 @@ categories:
   - minister
   - general
 birthAccuracy: unknown
-death: -306
-deathAccuracy: approx
-deathNote: 《資治通鑑》卷003赧王九年（前306）記甘茂伐魏蒲阪受讒後奔齊；《史記·樗里子甘茂列傳》另記其後使楚、終卒魏而無卒年，前306僅作可定位活動下限，非死亡年。
+deathAccuracy: unknown
 title: 秦武王左丞相，攻取宜阳
 tags:
   - 秦国
@@ -59,6 +57,7 @@ experiences:
       - work: 資治通鑑
         part: 卷003
         kind: classic
+    personalActivity: true
   - id: ganmao-late
     label: 齐楚之间，终卒魏
     yearAccuracy: unknown

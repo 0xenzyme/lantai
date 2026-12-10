@@ -38,6 +38,7 @@ experiences:
         part: 大雅·韩奕
         kind: classic
   - id: han-hou-laichao
+    personalActivity: true
     label: 宣王四年来朝
     year: -824
     yearAccuracy: approx

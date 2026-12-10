@@ -33,6 +33,20 @@ sources:
   - work: 金史
     part: 完颜雍传
     kind: classic
+experiences:
+  - id: shizong-dading-zhizhi
+    label: 金世宗大定之治
+    yearAccuracy: unknown
+    event: shizong-dading-zhizhi
+    note: 金世宗大定之治，详见公共纪事。
+    sources:
+      - work: 金史
+        part: 世宗本纪
+        kind: classic
+      - work: 金史
+        part: 完颜雍传
+        kind: classic
+    personalActivity: true
 ---
 
 世宗讳雍，是太祖阿骨打之孙、宗辅（睿宗）之子，母为贞懿皇后李氏。《金史》记他生于上京，时为天辅七年癸卯；他仁孝沉静，善骑射，国人推为第一。皇统年间，他因宗室身份授光禄大夫、封葛王并任兵部尚书，随后历任会宁牧、大宗正事、中京与燕京留守、济南尹和西京留守。贞元三年，他由西京留守改任东京留守，进封赵王；正隆二年降封郑国公后进封卫国，三年再任留守，徙封曹国。长期外任，使他熟悉多地吏治；《金史》本纪赞原文称：“世宗久典外郡，明祸乱之故，知吏治之得失。”

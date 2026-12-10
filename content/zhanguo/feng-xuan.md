@@ -9,9 +9,7 @@ polity:
 categories:
   - strategist
 birthAccuracy: unknown
-death: -298
-deathAccuracy: approx
-deathNote: 生卒不详。本传未载冯谖绝对纪年；其焚券与游说复相诸事，紧接孟尝君入秦为相之前。史记·秦本纪系孟尝君相秦于秦昭王九年（前298），田敬仲完世家系于齐湣王二十五年（前299），两链差一年。取前298为其活动年（非寿数）。史记作冯驩。
+deathAccuracy: unknown
 title: 孟尝君上客，焚券市义
 tags:
   - 齐国

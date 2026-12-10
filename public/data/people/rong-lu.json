@@ -25,16 +25,65 @@
       "lane": "chancellor"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "nie-shi-cheng",
+      "target": "rong-lu",
+      "type": "contact",
+      "directed": false,
+      "notes": [
+        "《清史稿》卷467：「榮祿慮激變，馳書慰解之，士成覆書曰」。荣禄致书聂士成，聂复信陈说对拳乱的判断。"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    }
+  ],
   "events": [
     {
       "id": "yihetuan-qiyi",
+      "activityDate": {
+        "year": 1900,
+        "yearAccuracy": "exact",
+        "yearNote": "光绪二十六年拳匪起山东，号义和拳会。"
+      },
       "roles": [
         "person"
       ]
     }
   ],
   "collections": [],
+  "experiences": [
+    {
+      "id": "yihetuan-qiyi",
+      "label": "义和拳会",
+      "yearAccuracy": "unknown",
+      "event": "yihetuan-qiyi",
+      "note": "义和拳会起于山东",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷437·荣禄传",
+          "kind": "classic"
+        },
+        {
+          "work": "清史稿",
+          "part": "卷177·军机大臣年表",
+          "kind": "classic"
+        }
+      ],
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "义和拳会",
+            "kind": "event",
+            "id": "yihetuan-qiyi"
+          }
+        ]
+      }
+    }
+  ],
   "sources": [
     {
       "work": "清史稿",
@@ -51,6 +100,10 @@
     {
       "text": "袁世凯",
       "personId": "yuan-shikai"
+    },
+    {
+      "text": "聂士成",
+      "personId": "nie-shi-cheng"
     }
   ]
 }

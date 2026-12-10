@@ -9,9 +9,7 @@ polity:
 categories:
   - general
 birthAccuracy: unknown
-death: -223
-deathAccuracy: approx
-deathNote: 《史記·蒙恬列傳》記始皇二十四年蒙武攻楚虜楚王，《史記三家註·六國年表》前223年秦欄直記王翦、蒙武破楚虜負芻。前223為本人活動年，非卒年或壽數。
+deathAccuracy: unknown
 title: 秦将，随王翦攻楚并俘楚王
 sources:
   - work: 史記
@@ -78,6 +76,7 @@ experiences:
       - work: 資治通鑑
         part: 卷007
         kind: classic
+    personalActivity: true
 ---
 
 蒙武出自蒙氏。《蒙恬列传》追述，蒙氏先祖为齐人，其父蒙骜自齐入秦，事秦昭王，官至上卿；庄襄王元年蒙骜为秦将伐韩，取成皋、荥阳，设置三川郡，此后连年统兵攻赵、攻韩、攻魏，至始皇七年去世。蒙骜之子为蒙武，蒙武之子为蒙恬。《史记·秦本纪》另记秦昭王二十二年蒙武伐齐，河东设为九县，《六国年表》同年秦栏亦记"蒙武击齐"，这是蒙武最早可考的军事活动，距他晚年攻楚已逾六十年。

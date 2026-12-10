@@ -6,10 +6,11 @@ profile: full
 gender: male
 polity:
   - chu
+categories:
+  - qingshi
+primary: qingshi
 birthAccuracy: unknown
-death: -613
-deathAccuracy: approx
-deathNote: 卒年不详。《春秋左傳正義》卷19文公十四年记子孔与潘崇伐群舒，且郢乱中有人谋杀子孔而未成功；前613年是本地原典可确认的活动上限，非寿数。
+deathAccuracy: unknown
 title: 楚令尹，字子孔
 sources:
   - work: 春秋左傳正義
@@ -43,6 +44,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷19
         kind: classic
+    personalActivity: true
 ---
 
 《左传》文公十二年记楚令尹大孙伯去世，成嘉继任令尹；杜注称成嘉是若敖曾孙，字子孔。传文记下两任令尹的先后交接，却没有说明他们是兄弟，因此这里只据原文叙述任职顺序。

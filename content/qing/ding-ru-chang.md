@@ -21,6 +21,17 @@ sources:
   - work: 清史稿
     part: 丁汝昌传
     kind: classic
+experiences:
+  - id: beiyang-shuishi
+    label: 北洋水师成军
+    yearAccuracy: unknown
+    event: beiyang-shuishi
+    note: 南洋、北洋、福建三水师并立，北洋为最盛；甲午一战而覆
+    sources:
+      - work: 清史稿
+        part: 丁汝昌传
+        kind: classic
+    personalActivity: true
 ---
 
 丁汝昌，字禹廷，安徽庐江人。早年隶长江水师，随刘铭传征捻，积功至参将；捻平后获协勇巴图鲁号、晋提督。光绪初年留北洋差序，赴英国购买兵舰，继而考察法国、德国的营垒、厂局，归国后综理水师。光绪八年，朝鲜与美国议通商，他偕道员马建忠渡海监约；随后朝军哗变、焚烧日本使署，他率济远、扬威两舰赴仁川、汉城护商，并统七舰援济，入王京与吴长庆、马建忠同见李应罡，将其执归。次年授天津镇总兵；越南南定陷落时，又乘舰赴江平、钦州白龙尾巡海口，获黄马褂。

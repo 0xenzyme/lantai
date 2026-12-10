@@ -20,6 +20,10 @@ belligerents:
 commanders:
   - id: huo-qubing
 result: 汉军击破河西匈奴诸部，浑邪王率部归降，汉取得经营河西走廊的基础
+causes:
+  - henan-zhizhan
+consequences:
+  - mobei-zhizhan
 sources:
   - work: 史记
     part: 卫将军骠骑列传

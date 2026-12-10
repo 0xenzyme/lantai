@@ -6,15 +6,27 @@ profile: full
 gender: male
 polity:
   - qing
+categories:
+  - classics
+primary: classics
 birthAccuracy: unknown
-death: 1770
-deathAccuracy: approx
-deathNote: 生卒不详。清史稿卷481作中乾隆三十五年（1770）举人；卒年无载，今以该年为活动下限系年，非寿数。raw/清/清史稿/卷481.md:283
+deathAccuracy: unknown
 title: 宝应学者，精三礼小学
 sources:
   - work: 清史稿
     part: 儒林传二
     kind: classic
+experiences:
+  - id: year-1770-record
+    label: 中举人
+    year: 1770
+    yearAccuracy: exact
+    personalActivity: true
+    note: 乾隆三十五年，刘台拱考中举人。
+    sources:
+      - work: 清史稿
+        part: 卷481
+        kind: classic
 ---
 
 刘台拱字端临，江苏宝应人。幼年性至孝，六岁丧母，哀痛如成人；侍奉继母钟氏也如同亲母。九岁时作《颜子颂》，文章已见气象，观者称他为神童。乾隆三十五年中举，屡次参加礼部考试而未能登第。

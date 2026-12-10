@@ -6,6 +6,9 @@ profile: full
 gender: male
 polity:
   - chen
+categories:
+  - qingshi
+primary: qingshi
 birthAccuracy: unknown
 death: -598
 deathAccuracy: exact

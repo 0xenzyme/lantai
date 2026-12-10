@@ -28,7 +28,20 @@
       "lane": "chancellor"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "a-lu-hun-sa-li",
+      "target": "sang-ge",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "设尚书省时桑哥用事，朝廷命阿鲁浑萨理同他一起处理政务，阿鲁浑萨理辞而不获准。（《元史》卷130）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
+    }
+  ],
   "events": [],
   "collections": [],
   "experiences": [
@@ -60,7 +73,15 @@
           "part": "卷130·列传第十八",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "桑哥",
+            "personId": "sang-ge"
+          }
+        ]
+      }
     },
     {
       "id": "dacde-shisi",
@@ -83,6 +104,12 @@
       "work": "元史",
       "part": "卷130·列传第十八",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "桑哥",
+      "personId": "sang-ge"
     }
   ],
   "proseLinks": {

@@ -6,10 +6,11 @@ profile: full
 gender: female
 polity:
   - zheng
+categories:
+  - consort
+primary: consort
 birthAccuracy: unknown
-death: -722
-deathAccuracy: approx
-deathNote: 卒年不详。取鲁隐公元年（前722年）共叔段出奔、武姜被迁城颍为有明确纪年的活动约位，非寿数。其后母子重会，两书没有明载年份。
+deathAccuracy: unknown
 title: 郑武公夫人，郑庄公与共叔段之母
 sources:
   - work: 春秋左傳正義
@@ -42,6 +43,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
   - id: reunites-with-zheng-zhuang-gong
     label: 与郑庄公在隧道相见
     yearAccuracy: unknown

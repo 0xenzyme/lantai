@@ -169,7 +169,7 @@ test('Wave 4 作品、制度与问题导读切片端到端浏览器回归', { ti
     };
     assert.ok(conceptsData.concepts.length >= 16);
     const initialConceptCards = await page.locator('.lt-concept-card').count();
-    assert.equal(initialConceptCards, conceptsData.concepts.length);
+    assert.equal(initialConceptCards, Math.min(24, conceptsData.concepts.length));
 
     const economyChip = page.locator('[role="group"][aria-label="制度类别"] a', { hasText: '经济赋役' });
     await economyChip.click();
