@@ -1,12 +1,19 @@
 import { loadSiteLibrary, retrySiteData } from './data';
-import { graphEdgeEndpoints, RELATION_COLORS, RELATION_TYPE_NAMES } from './person-relation-graph';
+import {
+  graphEdgeEndpoints,
+  relationNetworkFrame,
+  RELATION_COLORS,
+  RELATION_TYPE_NAMES,
+} from './person-relation-graph';
 import { layoutRelationNetwork } from './person-relation-network-layout';
-import './styles/relation-viewport.css';
 
 const scales = [1, 1.5, 2, 3];
 const clamp = (value: number, low: number, high: number) => Math.min(high, Math.max(low, value));
 
-/** 大图共享原来的总览 SVG。位移作用在节点外层，关闭时撤回，不改小图的布局。 */
+/**
+ * 关系网的视口：把首屏画好的直接关系图接成交互图——连线可点、节点可拖、可缩放，
+ * 再补上人物之间的横向连线。位移作用在节点外层，首屏的坐标始终是原位。
+ */
 export function mountRelationViewport(
   svg: SVGSVGElement,
   toolbar: HTMLElement,
@@ -15,30 +22,24 @@ export function mountRelationViewport(
 ) {
   const controller = new AbortController();
   const { signal } = controller;
-  const original = svg.getAttribute('viewBox')!;
-  const narrow = window.matchMedia('(max-width: 639px)').matches;
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
   const nodes = [...svg.querySelectorAll<SVGGElement>('[data-node-id]')].map((g) => {
     const circle = g.querySelector<SVGCircleElement>('.lt-graph-node-circle')!;
+    const label = g.querySelector<SVGTextElement>('.lt-graph-node-name')!;
     const x = circle.cx.baseVal.value;
     const y = circle.cy.baseVal.value;
     const fixed = g.classList.contains('is-center');
-    const radius = fixed ? 12 : 6;
-    const label = g.querySelector<SVGTextElement>('.lt-graph-node-name')!;
-    const labelY = label.getAttribute('y')!;
-    label.setAttribute('y', String(y + radius + 15));
     const anchor = g.querySelector('a');
     anchor?.setAttribute('role', 'button');
     return {
       g,
       anchor,
       label,
-      labelY,
       id: g.dataset.nodeId!,
       halfWidth: Math.max(13, label.textContent!.length * (fixed ? 7.5 : 6.5)),
       x,
       y,
-      radius,
+      radius: circle.r.baseVal.value,
       homeX: x,
       homeY: y,
       restX: x,
@@ -48,24 +49,16 @@ export function mountRelationViewport(
       fixed,
     };
   });
-  const sparse = nodes.length <= 5;
-  const full = new DOMRect(
-    0,
-    0,
-    narrow ? 380 : sparse ? 660 : 900,
-    nodes.length === 2 ? 200 : sparse ? 335 : narrow ? 545 : 505,
-  );
-  const box = DOMRect.fromRect(full);
   type Node = (typeof nodes)[number];
   const byId = new Map(nodes.map((n) => [n.g.dataset.nodeId!, n]));
   const center = nodes.find((n) => n.fixed)!;
   const attrs = ['x1', 'y1', 'x2', 'y2'];
   const NS = 'http://www.w3.org/2000/svg';
   const group = svg.querySelector<SVGGElement>('.lt-edges-group')!;
-  const wrapper = svg.closest('.lt-local-relation-graph-wrapper')!;
-  const stat = wrapper.querySelector<HTMLElement>('.lt-graph-stat')!;
-  const originalStat = stat.innerHTML;
-  const filters = wrapper.querySelector<HTMLElement>('.lt-graph-filters');
+  const svgBox = svg.closest<HTMLElement>('.lt-local-graph-svg-box')!;
+  const holder = svgBox.parentElement!;
+  const stat = holder.querySelector<HTMLElement>('.lt-graph-stat')!;
+  const filters = holder.querySelector<HTMLElement>('.lt-graph-filters');
   const filterLabel = document.createElement('span');
   filterLabel.className = 'lt-network-filter-label';
   filterLabel.id = 'lt-network-direct-filter-label';
@@ -90,6 +83,7 @@ export function mountRelationViewport(
       note,
       lateral: false,
       line,
+      arrow: line.hasAttribute('marker-end'),
       coords: attrs.map((key) => line.getAttribute(key)!),
       source: byId.get(edge.dataset.source!)!,
       target: byId.get(edge.dataset.target!)!,
@@ -109,7 +103,6 @@ export function mountRelationViewport(
     g.setAttribute('tabindex', '0');
     g.setAttribute('aria-label', title);
     g.dataset.networkWire = '';
-    if (!wire.lateral) g.classList.add('lt-network-direct');
     noteByEdge.set(g, note);
   }
   function readWire(g?: SVGGElement) {
@@ -133,6 +126,24 @@ export function mountRelationViewport(
       wire.g.classList.toggle('is-hidden', !visible);
     }
     if (selectedWire?.classList.contains('is-hidden')) readWire();
+  }
+
+  // 画幅跟着容器宽度走。首屏渲染时量不到容器，先按默认画幅排；这里按实际宽度重排一次，
+  // 之后窗口尺寸变了再排。图收起时量不到宽度，等它重新出现。
+  let canvas = relationNetworkFrame(nodes.length, 0);
+  const full = new DOMRect(0, 0, canvas.width, canvas.height);
+  const view = DOMRect.fromRect(full);
+  function fit() {
+    const available = holder.clientWidth;
+    if (available < 60) return false;
+    const next = relationNetworkFrame(nodes.length, available);
+    // 手机地址栏收放、滚动条出没带来的几像素变化不值得重排。
+    if (Math.abs(next.width - canvas.width) < 4 && next.height === canvas.height) return false;
+    canvas = next;
+    full.width = canvas.width;
+    full.height = canvas.height;
+    svgBox.style.setProperty('--lt-network-width', `${canvas.boxWidth}px`);
+    return true;
   }
   function setPositions() {
     const points = layoutRelationNetwork(
@@ -178,9 +189,10 @@ export function mountRelationViewport(
         (p) => (p.source === e.source && p.target === e.target) || (p.source === e.target && p.target === e.source),
       );
       const offset = (pair.indexOf(e) - (pair.length - 1) / 2) * 7 * (pair[0].source === e.source ? 1 : -1);
-      const wire = {
+      const wire: Wire = {
         g,
         line,
+        arrow: line.hasAttribute('marker-end'),
         source,
         target,
         offset,
@@ -226,32 +238,33 @@ export function mountRelationViewport(
   </div>`;
   const out = toolbar.querySelector<HTMLButtonElement>('[data-zoom="out"]')!;
   const zoomIn = toolbar.querySelector<HTMLButtonElement>('[data-zoom="in"]')!;
-  const fit = toolbar.querySelector<HTMLButtonElement>('[data-zoom="fit"]')!;
+  const fitButton = toolbar.querySelector<HTMLButtonElement>('[data-zoom="fit"]')!;
   const proportion = toolbar.querySelector('output')!;
   let zoom = 0;
   function paintCamera(x: number, y: number) {
-    box.x = clamp(x, full.x, full.right - box.width);
-    box.y = clamp(y, full.y, full.bottom - box.height);
-    svg.setAttribute('viewBox', `${box.x} ${box.y} ${box.width} ${box.height}`);
+    // 图收起时还没量到画幅，保留首屏的取景，等它出现后再定。
+    if (!full.width) return;
+    view.x = clamp(x, full.x, full.right - view.width);
+    view.y = clamp(y, full.y, full.bottom - view.height);
+    svg.setAttribute('viewBox', `${view.x} ${view.y} ${view.width} ${view.height}`);
   }
   function setZoom(index: number) {
-    const cx = box.x + box.width / 2;
-    const cy = box.y + box.height / 2;
+    const cx = view.x + view.width / 2;
+    const cy = view.y + view.height / 2;
     zoom = index;
-    box.width = full.width / scales[index];
-    box.height = full.height / scales[index];
-    paintCamera(cx - box.width / 2, cy - box.height / 2);
+    view.width = full.width / scales[index];
+    view.height = full.height / scales[index];
+    paintCamera(cx - view.width / 2, cy - view.height / 2);
     proportion.value = `${Math.round(scales[index] * 100)}%`;
-    out.disabled = fit.disabled = index === 0;
+    out.disabled = fitButton.disabled = index === 0;
     zoomIn.disabled = index === scales.length - 1;
     svg.classList.toggle('can-pan', index !== 0);
   }
   out.addEventListener('click', () => setZoom(zoom - 1), { signal });
   zoomIn.addEventListener('click', () => setZoom(zoom + 1), { signal });
-  fit.addEventListener('click', () => setZoom(0), { signal });
+  fitButton.addEventListener('click', () => setZoom(0), { signal });
   svg.dataset.relationViewport = '';
   svg.setAttribute('tabindex', '0');
-  setZoom(0);
 
   let drag:
     | {
@@ -282,7 +295,7 @@ export function mountRelationViewport(
       settling ||= !snap;
     }
     for (const edge of edges) {
-      const coords = graphEdgeEndpoints(edge.source, edge.target, edge.offset);
+      const coords = graphEdgeEndpoints(edge.source, edge.target, edge.offset, edge.arrow);
       attrs.forEach((name, i) => {
         edge.line.setAttribute(name, coords[i].toFixed(1));
         edge.hit.setAttribute(name, coords[i].toFixed(1));
@@ -304,8 +317,8 @@ export function mountRelationViewport(
         pointer: event.pointerId,
         sx: event.clientX,
         sy: event.clientY,
-        x: item?.x ?? box.x,
-        y: item?.y ?? box.y,
+        x: item?.x ?? view.x,
+        y: item?.y ?? view.y,
         mx: 1 / ctm.a,
         my: 1 / ctm.d,
         moved: false,
@@ -340,8 +353,8 @@ export function mountRelationViewport(
         if (n === item || n.fixed || n.g.classList.contains('is-hidden')) continue;
         // 一阶邻居跟随拖动；无连接的人只在两枚标签真正相撞时让位。
         const strength = neighbors.get(item.id)!.has(n.id) ? 0.24 : 0;
-        const restX = n.restX + (item.goalX - item.restX) * strength;
-        const restY = n.restY + (item.goalY - item.restY) * strength;
+        const restX = n.restX + (item.goalX - n.restX) * strength;
+        const restY = n.restY + (item.goalY - n.restY) * strength;
         const nx = restX - item.goalX,
           ny = restY - item.goalY;
         const distance = Math.hypot(nx, ny);
@@ -403,7 +416,7 @@ export function mountRelationViewport(
         event.preventDefault();
         const dx = Number(event.key === 'ArrowRight') - Number(event.key === 'ArrowLeft');
         const dy = Number(event.key === 'ArrowDown') - Number(event.key === 'ArrowUp');
-        paintCamera(box.x + (dx * box.width) / 5, box.y + (dy * box.height) / 5);
+        paintCamera(view.x + (dx * view.width) / 5, view.y + (dy * view.height) / 5);
       }
     },
     { signal },
@@ -411,7 +424,14 @@ export function mountRelationViewport(
 
   for (const edge of edges) setupWire(edge);
   stat.textContent = `${nodes.length - 1} 位关联人物 · ${directCount} 条直接关系`;
-  setPositions();
+  if (fit()) setPositions();
+  setZoom(0);
+  const resize = new ResizeObserver(() => {
+    if (!fit()) return;
+    setPositions();
+    setZoom(zoom);
+  });
+  resize.observe(holder);
   if (nodes.length > 2) {
     loadMessage.textContent = '正在读取人物之间的关系…';
     void loadCrossLinks();
@@ -421,32 +441,7 @@ export function mountRelationViewport(
     destroy() {
       controller.abort();
       cancelAnimationFrame(frame);
-      for (const n of nodes) {
-        n.g.removeAttribute('transform');
-        n.label.setAttribute('y', n.labelY);
-        n.anchor?.removeAttribute('role');
-      }
-      for (const edge of edges) {
-        if (edge.lateral) {
-          edge.g.remove();
-          continue;
-        }
-        attrs.forEach((key, i) => edge.line.setAttribute(key, edge.coords[i]));
-        edge.hit.remove();
-        for (const key of ['role', 'tabindex', 'aria-label', 'aria-pressed', 'data-network-wire'])
-          edge.g.removeAttribute(key);
-        edge.g.classList.remove('lt-network-direct');
-      }
-      stat.innerHTML = originalStat;
-      filters?.removeAttribute('aria-labelledby');
-      filterLabel.remove();
-      reading.remove();
-      loadMessage.remove();
-      svg.classList.remove('can-pan', 'is-moving');
-      delete svg.dataset.relationViewport;
-      svg.removeAttribute('tabindex');
-      svg.setAttribute('viewBox', original);
-      toolbar.replaceChildren();
+      resize.disconnect();
     },
   };
 }

@@ -166,15 +166,17 @@ test('M4 Chrome 内容发现、返回、四档视口、异常与年表回归', {
   await page.locator('.lt-era-tabs a').filter({ hasText: '关键人物' }).click();
   await page.locator('a[data-entity-id="li-bai"]').first().click();
   await ready(page, '.lt-person-page');
-  // 关系面板默认显示关系图；列表视图才用「与 / ← / →」表述方向。
+  // 关系只有几条的人物先给列表，列表视图用「与 / ← / →」表述方向。
   assert.match(await page.locator('.lt-person-relations-panel').innerText(), /杜甫/);
-  const expandGraph = page.locator('[data-graph-action="expand-modal"]');
-  await expandGraph.click();
-  await page.getByRole('dialog', { name: '人物关系大图' }).waitFor();
-  await page.keyboard.press('Escape');
-  await page.locator('.lt-person-graph-dialog').waitFor({ state: 'detached' });
-  assert.equal(await expandGraph.evaluate((button) => button === document.activeElement), true);
+  assert.equal(await page.locator('[data-person-relation-mode="list"]').getAttribute('aria-pressed'), 'true');
+  await page.locator('[data-person-relation-mode="graph"]').click();
+  // 图上点人物是原地看他和这个人的关系，不跳去列传；去列传走聚焦图下列表里的链接。
   await page.locator('.lt-local-graph-node[data-node-id="du-fu"] circle').first().click();
+  await page
+    .locator('.lt-person-relations-panel [data-relation-explorer] [data-explorer-person="du-fu"][aria-current="true"]')
+    .waitFor();
+  assert.match(page.url(), /\/people\/li-bai/);
+  await page.locator('.lt-explore-list-heading a[data-entity-id="du-fu"]').click();
   await page.waitForURL('**/people/du-fu');
   await ready(page, '.lt-person-page');
   await page.locator('[data-return-fallback]').click();
@@ -218,7 +220,7 @@ test('M4 Chrome 内容发现、返回、四档视口、异常与年表回归', {
   await ready(page, '.lt-person-card');
   await page.locator('.lt-person-card h3 a[data-entity-id="li-bai"]').click();
   await ready(page, '.lt-person-page');
-  // 关系面板默认显示关系图；切到列表后沿关系链接跳到杜甫。
+  // 关系只有几条的人物默认用列表；沿关系链接跳到杜甫。
   await page.locator('[data-person-relation-mode="list"]').click();
   await page.locator('.lt-relation-list a[data-entity-id="du-fu"]').first().click();
   await ready(page, '.lt-person-page');
@@ -264,9 +266,11 @@ test('M4 Chrome 内容发现、返回、四档视口、异常与年表回归', {
   assert.equal(await page.locator('.lt-search-group').count(), 1);
 
   await page.goto(`${origin}/eras/tang?tab=events`);
-  await ready(page, '.lt-era-page');
-  assert.match(await page.locator('.lt-event-directory-card').first().innerText(), /朝代\s*唐/);
-  assert.doesNotMatch(await page.locator('.lt-event-directory-card').first().innerText(), /朝代\s*tang/);
+  await ready(page, '.lt-era-page .lt-event-rows');
+  // 重要事件里的人物写成姓名：断代页不加载人物库，姓名随断代详情一起下发。
+  const eraEvents = await page.locator('.lt-era-page .lt-event-rows').innerText();
+  assert.match(eraEvents, /相关人物 唐太宗李世民/);
+  assert.doesNotMatch(eraEvents, /li-shi-min|li-yuan/);
   await page.goto(`${origin}/eras?q=%E5%94%90`);
   await ready(page, '[data-era-id="tang"]');
   await page.locator('[data-era-id="tang"]').click();
@@ -394,6 +398,19 @@ test('M4 Chrome 内容发现、返回、四档视口、异常与年表回归', {
   assert.deepEqual(errors, []);
 });
 
+/** 等关系图的交互层挂上、人物之间的连线读完。 */
+async function relationNetworkReady(page: import('playwright').Page): Promise<Locator> {
+  const network = page.locator('.lt-person-relations-panel svg[data-relation-viewport]');
+  await network.waitFor();
+  await page.waitForFunction(() => {
+    const loading = document.querySelector('.lt-person-relations-panel .lt-network-loading');
+    return !loading || !loading.textContent.trim();
+  });
+  // 横向连线到位后节点还会滑一小段，等它停稳再取坐标。
+  await page.waitForTimeout(450);
+  return network;
+}
+
 for (const mobile of [false, true]) {
   test(`人物关系查找：${mobile ? '手机' : '桌面'}定位同一人的节点和关系，清空回原阅读位置`, async (t) => {
     const browser = await openBrowser(t);
@@ -413,25 +430,18 @@ for (const mobile of [false, true]) {
     const graph = panel.getByRole('button', { name: '关系图', exact: true });
     const list = panel.getByRole('button', { name: '列表', exact: true });
     const family = panel.locator('[data-graph-filter="kin"]');
+    const peer = panel.locator('[data-graph-filter="peer"]');
     const all = panel.locator('[data-graph-filter="all"]');
-    const node = panel.locator('[data-node-id].is-located');
     const rows = panel.locator('li[data-relation-person].is-located');
-    const edges = panel.locator('.lt-local-graph-edge.is-located');
     const overview = panel.locator('svg.lt-local-graph-svg');
+    const explorer = panel.locator('[data-relation-explorer]');
+    await relationNetworkReady(page);
     const activate = (locator: Locator) => (mobile ? locator.tap() : locator.click());
     const screenshot = async (state: string) => {
       const dir = process.env.M4_SCREENSHOT_DIR;
       if (!dir) return;
       mkdirSync(dir, { recursive: true });
       const path = join(dir, `relations-${mobile ? 'mobile' : 'desktop'}-${state}.png`);
-      if (state === 'graph') {
-        await panel.evaluate((section) => {
-          const finder = section.querySelector<HTMLElement>('[data-relation-finder]')!;
-          const figure = section.querySelector('.lt-local-graph-svg-box')!;
-          const belowFinder = parseFloat(getComputedStyle(finder).top) + finder.offsetHeight + 8;
-          window.scrollBy({ top: figure.getBoundingClientRect().top - belowFinder, behavior: 'instant' });
-        });
-      }
       await page.screenshot({ path });
     };
     async function choose(query: string, display: string) {
@@ -445,6 +455,7 @@ for (const mobile of [false, true]) {
       }
     }
     async function tapWire(wire: Locator) {
+      await wire.scrollIntoViewIfNeeded();
       const hit = await wire.evaluate((edge) => {
         const path = edge.querySelector<SVGGeometryElement>('path, line')!;
         const matrix = path.getScreenCTM()!;
@@ -459,8 +470,10 @@ for (const mobile of [false, true]) {
       if (mobile) await page.touchscreen.tap(hit.x, hit.y);
       else await page.mouse.click(hit.x, hit.y);
     }
+    // 图上看图时，所选的人在聚焦图里；图和列表是同一份关系的两种读法。
     async function located(id: string, types: string[]) {
-      assert.deepEqual(await node.evaluateAll((items) => items.map((item) => item.getAttribute('data-node-id'))), [id]);
+      if ((await graph.getAttribute('aria-pressed')) === 'true')
+        assert.equal(await explorer.locator(`[data-explorer-person="${id}"][aria-current="true"]`).count(), 1);
       assert.deepEqual(
         await rows.evaluateAll((items) => items.map((item) => item.getAttribute('data-relation-person'))),
         types.map(() => id),
@@ -470,17 +483,20 @@ for (const mobile of [false, true]) {
         types,
       );
       assert.deepEqual(
-        await edges.evaluateAll(
-          (items, id) =>
-            items
-              .map((edge) => {
-                if ([edge.getAttribute('data-source'), edge.getAttribute('data-target')].includes(id))
-                  return edge.getAttribute('data-edge-type');
-                return '端点错误';
-              })
-              .sort(),
-          id,
-        ),
+        await overview
+          .locator('[data-edge-type]')
+          .evaluateAll(
+            (items, id) =>
+              items
+                .flatMap((edge) =>
+                  !edge.classList.contains('is-hidden') &&
+                  [edge.getAttribute('data-source'), edge.getAttribute('data-target')].includes(id)
+                    ? edge.getAttribute('data-edge-type')!
+                    : [],
+                )
+                .sort(),
+            id,
+          ),
         types,
       );
       assert.equal(new URL(page.url()).pathname, '/people/li-long-ji', '定位不应跳到列传');
@@ -494,7 +510,7 @@ for (const mobile of [false, true]) {
     assert.match(await panel.locator('[data-relation-status]').innerText(), /没|未|0/);
     await box.fill('杨玉环');
     await box.dispatchEvent('keydown', { key: 'Enter', isComposing: true });
-    assert.equal(await node.count(), 0);
+    assert.equal(await explorer.locator('[aria-current="true"]').count(), 0);
     await choose('杨玉环', '杨贵妃');
     await located('yang-yu-huan', ['kin', 'ruler-subject']);
     assert.equal(await rows.filter({ visible: true }).count(), 2);
@@ -504,7 +520,7 @@ for (const mobile of [false, true]) {
     await activate(list);
     assert.equal(await panel.locator('li[data-relation-person]:visible').count(), 1);
     await activate(graph);
-    await activate(panel.locator('[data-graph-filter="peer"]'));
+    await activate(peer);
     assert.equal(await box.inputValue(), '杨玉环');
     assert.match(await panel.locator('[data-relation-status]').innerText(), /杨贵妃没有「同僚」关系/);
     assert.equal(await rows.count(), 0);
@@ -538,117 +554,99 @@ for (const mobile of [false, true]) {
     await activate(panel.locator('[data-relation-switch]'));
     assert.equal(await graph.getAttribute('aria-pressed'), 'true');
     assert.equal(await all.getAttribute('aria-pressed'), 'true');
-    assert.ok(await node.isVisible());
-    assert.equal(await rows.count(), 1);
+    assert.ok(await explorer.isVisible());
+    assert.equal(await rows.filter({ visible: true }).count(), 1);
     if (mobile) await clear.tap();
     else await clear.press('Enter');
     assert.equal(await list.getAttribute('aria-pressed'), 'true');
     assert.equal(await family.getAttribute('aria-pressed'), 'true');
-    assert.equal(await node.count(), 0);
+    assert.equal(await overview.isVisible(), false, '列表视图里不画图');
     assert.equal(await rows.count(), 0);
-    assert.equal(await edges.count(), 0);
     const after = await rowTop();
     assert.ok(Math.abs(after - before) <= 2, `武惠妃条目：${before} → ${after}px`);
     await screenshot('restored');
 
-    // 即使小图只看亲族，大图也先打开完整人物网络。
+    // 总览画在页内，只有一种关系图：点线读注记，专题图沿用同一份关系索引。
     await activate(graph);
-    const expand = panel.locator('[data-graph-action="expand-modal"]');
+    await activate(all);
     const originalBox = await overview.getAttribute('viewBox');
     assert.equal(await overview.locator('[data-edge-type]').count(), 38);
-    await expand.scrollIntoViewIfNeeded();
-    const chapterY = await page.evaluate(() => window.scrollY);
-    await activate(expand);
-    const dialog = page.getByRole('dialog', { name: '人物关系大图' });
-    await dialog.getByRole('combobox', { name: '查找关系人物' }).waitFor();
-    const adoption = /(?=.*安禄山)(?=.*杨贵妃)(?=.*亲族)/;
-    const adoptionNote = '禄山拜贵妃为义母，极尽谄媚进出禁中无阻';
-    const scopes = dialog.getByRole('group', { name: '关系网范围' });
+    const scopes = panel.getByRole('group', { name: '关系网范围' });
     const everyone = scopes.getByRole('button', { name: /全部人物/ });
     const court = scopes.getByRole('button', { name: '宫廷与边镇' });
     const poetry = scopes.getByRole('button', { name: '诗人交游' });
+    const adoption = /(?=.*安禄山)(?=.*杨贵妃)(?=.*亲族)/;
+    const adoptionNote = '禄山拜贵妃为义母，极尽谄媚进出禁中无阻';
     async function expectFullNetwork() {
       await everyone.waitFor();
       assert.deepEqual(await scopes.getByRole('button').allInnerTexts(), ['全部人物 37', '宫廷与边镇', '诗人交游']);
       assert.equal(await everyone.getAttribute('aria-pressed'), 'true');
-      assert.equal(await all.getAttribute('aria-pressed'), 'true');
-      assert.equal(await box.inputValue(), '');
       assert.ok(await overview.isVisible());
       await overview.getByRole('button', { name: adoption }).waitFor();
       assert.equal(await overview.locator('[data-node-id]:not(.is-center):not(.is-hidden)').count(), 37);
     }
-    async function closeDialog() {
-      if (mobile) await activate(dialog.getByRole('button', { name: '关闭大图' }));
-      else await page.keyboard.press('Escape');
-      await page.locator('dialog.lt-person-graph-dialog').waitFor({ state: 'detached' });
-    }
     await expectFullNetwork();
-    await screenshot('opening');
+    await screenshot('overview');
     await activate(court);
-    const openingEdge = dialog.getByRole('button', { name: adoption });
+    const openingEdge = panel.getByRole('button', { name: adoption });
     await openingEdge.waitFor();
     assert.equal(await overview.isVisible(), false);
     for (const type of ['亲族', '君臣']) {
       assert.ok(
-        await dialog.getByRole('button', { name: new RegExp(`(?=.*李隆基)(?=.*杨贵妃)(?=.*${type})`) }).isVisible(),
+        await panel.getByRole('button', { name: new RegExp(`(?=.*李隆基)(?=.*杨贵妃)(?=.*${type})`) }).isVisible(),
       );
     }
     await tapWire(openingEdge);
-    await dialog.getByText(adoptionNote, { exact: true }).waitFor();
+    await panel.locator('.lt-atlas-note').getByText(adoptionNote, { exact: true }).waitFor();
     await screenshot('court-note');
-    await closeDialog();
-    assert.equal(await family.getAttribute('aria-pressed'), 'true', '关闭后恢复小图原来的亲族筛选');
-    await activate(expand);
+    await activate(everyone);
     await expectFullNetwork();
     await activate(poetry);
-    const poets = dialog.getByRole('button', { name: /(?=.*李白)(?=.*杜甫)(?=.*同僚)/ });
+    const poets = panel.getByRole('button', { name: /(?=.*李白)(?=.*杜甫)(?=.*同僚)/ });
     await poets.waitFor();
     await tapWire(poets);
-    const poetryNote = dialog.getByText('杜甫少与李白齐名，时号李杜，尝从白及高适过汴州登吹台', { exact: true });
+    const poetryNote = panel
+      .locator('.lt-atlas-note')
+      .getByText('杜甫少与李白齐名，时号李杜，尝从白及高适过汴州登吹台', {
+        exact: true,
+      });
     await poetryNote.waitFor();
-    const poetryTop = await dialog.evaluate((element) => element.scrollTop);
+    await page.evaluate(() => window.scrollBy({ top: 160, behavior: 'instant' }));
+    const poetryTop = await page.evaluate(() => window.scrollY);
     await activate(box);
     await choose('杨太真', '杨贵妃');
     await located('yang-yu-huan', ['kin', 'ruler-subject']);
     await activate(clear);
     await poetryNote.waitFor();
     assert.ok(await poets.isVisible());
-    assert.equal(await dialog.evaluate((element) => element.scrollTop), poetryTop, '回到搜索前的诗人交游图和阅读位置');
+    assert.equal(await poetry.getAttribute('aria-pressed'), 'true', '清空后回到搜索前的专题');
+    assert.ok(
+      Math.abs((await page.evaluate(() => window.scrollY)) - poetryTop) <= 2,
+      '回到搜索前的诗人交游图和阅读位置',
+    );
     await noOverflow(page);
 
-    // 从任一专题退出再打开，都回到全部人物；大图自己的筛选、缩放则在清空搜索时保留。
-    await closeDialog();
-    await activate(expand);
+    // 从专题回到全部人物；图上调整过的取景在查找、清空之后保留。
+    await activate(everyone);
     await expectFullNetwork();
     await activate(family);
-    await activate(dialog.getByRole('button', { name: '放大关系图', exact: true }));
+    await activate(panel.getByRole('button', { name: '放大关系图', exact: true }));
     const zoomedBox = await overview.getAttribute('viewBox');
-    assert.notEqual(zoomedBox, originalBox, '先在大图调整取景，再从当前视图查找');
-    const readListInDialog = mobile || (await dialog.evaluate((el) => el.scrollHeight <= el.clientHeight));
-    if (readListInDialog) await activate(list);
-    const dialogTop = await dialog.evaluate((el) => {
-      el.scrollTop = Math.min(160, el.scrollHeight - el.clientHeight);
-      return el.scrollTop;
-    });
-    assert.ok(dialogTop > 0, '在大图内实际滚动后查找');
+    assert.notEqual(zoomedBox, originalBox, '先在图上调整取景，再从当前视图查找');
+    await page.evaluate(() => window.scrollBy({ top: 120, behavior: 'instant' }));
+    const readingTop = await page.evaluate(() => window.scrollY);
     await activate(box);
     await choose('杨太真', '杨贵妃');
     await located('yang-yu-huan', ['kin']);
     assert.equal(await family.getAttribute('aria-pressed'), 'true');
-    if (readListInDialog) await activate(panel.locator('[data-relation-switch]'));
-    await activate(all);
-    await located('yang-yu-huan', ['kin', 'ruler-subject']);
-    await activate(family);
-    await located('yang-yu-huan', ['kin']);
     assert.equal(await box.inputValue(), '杨太真');
     assert.deepEqual(
-      await dialog
+      await explorer
         .locator('[data-explorer-edge]')
         .evaluateAll((edges) => [...new Set(edges.map((edge) => edge.getAttribute('data-type')))]),
       ['kin'],
     );
     await activate(all);
-    const explorer = dialog.locator('[data-relation-explorer]');
     const empress = explorer.locator('[data-explorer-person="yang-yu-huan"][aria-current="true"]');
     await empress.waitFor();
     assert.equal(await empress.count(), 1, '两条直接关系共用一个杨贵妃节点');
@@ -686,35 +684,24 @@ for (const mobile of [false, true]) {
     await noOverflow(page);
     await screenshot('detail');
     await activate(clear);
-    assert.ok(await dialog.isVisible());
+    assert.ok(await overview.isVisible());
     assert.equal(await family.getAttribute('aria-pressed'), 'true');
-    assert.equal(await overview.getAttribute('viewBox'), zoomedBox, '清空应保留大图原取景');
+    assert.equal(await overview.getAttribute('viewBox'), zoomedBox, '清空应保留图上原取景');
     assert.equal(await kinship.isVisible(), false);
-    const restoredDialogTop = await dialog.evaluate((el) => el.scrollTop);
-    assert.ok(Math.abs(restoredDialogTop - dialogTop) <= 2, `大图滚动：${dialogTop} → ${restoredDialogTop}`);
-    if (readListInDialog) {
-      assert.equal(await list.getAttribute('aria-pressed'), 'true');
-      await activate(graph);
-    }
-    await closeDialog();
-    assert.equal(await overview.getAttribute('viewBox'), originalBox, '大图取景不能传到小图');
-    assert.equal(await overview.locator('[data-edge-type]').count(), 38, '小图仍只画直接关系');
-    assert.equal(await panel.locator('[data-explorer-edge]').count(), 0);
-    assert.ok(await expand.evaluate((el) => el === document.activeElement));
-    assert.ok(Math.abs((await page.evaluate(() => window.scrollY)) - chapterY) <= 2);
+    assert.ok(Math.abs((await page.evaluate(() => window.scrollY)) - readingTop) <= 2, '清空后回到图上的阅读位置');
+    assert.ok(await graph.evaluate((el) => el === document.activeElement), '清空后焦点回到视图切换');
+    assert.equal(await overview.locator('[data-edge-type]').count(), 38, '总览只画直接关系');
+    assert.equal(await explorer.isVisible(), false);
     await choose('杨太真', '杨贵妃');
-    await activate(expand);
-    await expectFullNetwork();
-    await closeDialog();
     assert.equal(await box.inputValue(), '杨太真');
     await located('yang-yu-huan', ['kin']);
     t.diagnostic(
-      `杨贵妃：亲族、君臣；已点选与安禄山的义母注记；武惠妃距视口顶 ${before} → ${after}px；大图滚动 ${dialogTop} → ${restoredDialogTop}px`,
+      `杨贵妃：亲族、君臣；已点选与安禄山的义母注记；武惠妃距视口顶 ${before} → ${after}px；页面滚动 ${readingTop}px`,
     );
   });
 }
 
-test('跨朝代人物大图：多重关系、单一关系和稠密网在桌面与触屏都可读', async (t) => {
+test('跨朝代人物关系图：多重关系、单一关系和稠密网在桌面与触屏都可读', async (t) => {
   const { edges } = JSON.parse(readFileSync('public/data/relations-graph.json', 'utf8')) as RelationGraphIndex;
   const direct = edges.filter((edge) => edge.source === 'cao-cao' || edge.target === 'cao-cao');
   const neighbors = new Set(direct.map((edge) => (edge.source === 'cao-cao' ? edge.target : edge.source)));
@@ -731,30 +718,38 @@ test('跨朝代人物大图：多重关系、单一关系和稠密网在桌面�
     const activate = (item: Locator) => (mobile ? item.tap() : item.click());
     const errors: string[] = [];
     page.on('pageerror', (error) => errors.push(error.message));
-    const dialog = page.getByRole('dialog', { name: '人物关系大图' });
-    const net = dialog.locator('[data-relation-viewport]');
-    const expand = page.getByRole('button', { name: '展开大图' });
-    async function open(id: string, name: string, count: number) {
+    const panel = page.locator('.lt-person-relations-panel');
+    const net = panel.locator('[data-relation-viewport]');
+    const search = panel.getByRole('combobox', { name: '查找关系人物' });
+    // 关系少的人物默认给列表：进图前先切到「关系图」。
+    async function open(id: string) {
       await page.goto(`${origin}/people/${id}#person-relations`);
-      await activate(expand);
-      await net.waitFor();
-      assert.equal(await dialog.locator('#person-relations span').textContent(), `${name}的人物关系网`);
-      const scopes = dialog.getByRole('group', { name: '关系网范围' }).getByRole('button');
-      assert.deepEqual(await scopes.allInnerTexts(), [`全部人物 ${count}`]);
-      assert.equal(await scopes.getAttribute('aria-pressed'), 'true');
-      return dialog.getByRole('combobox', { name: '查找关系人物' });
+      await ready(page);
+      const mode = panel.locator('[data-person-relation-mode="graph"]');
+      if ((await mode.getAttribute('aria-pressed')) !== 'true') await activate(mode);
+      await relationNetworkReady(page);
     }
-    const search = await open('guan-yu', '关羽', 17);
+    await open('guan-yu');
     await net.locator('.lt-network-cross').first().waitFor();
-    await activate(dialog.getByRole('button', { name: '放大关系图', exact: true }));
+    assert.equal(await panel.getByRole('group', { name: '关系网范围' }).count(), 0, '没有编排专题的人物不放范围页签');
+    assert.deepEqual(await coveredNames(page), [], '图放得下全部姓名');
+    // 画幅跟着容器走：姓名在桌面上约 16px，在手机上约 12px。
+    const nameSize = await net
+      .locator('[data-node-id]:not(.is-center) .lt-graph-node-name')
+      .first()
+      .evaluate(
+        (el) =>
+          Math.round(parseFloat(getComputedStyle(el).fontSize) * (el as SVGTextElement).getScreenCTM()!.a * 10) / 10,
+      );
+    assert.ok(nameSize >= 12 && nameSize <= 16, `姓名实际字号 ${nameSize}px`);
+    await activate(panel.getByRole('button', { name: '放大关系图', exact: true }));
     const zoom = await net.getAttribute('viewBox');
-    await activate(search);
     await search.fill('刘玄德');
-    await activate(dialog.getByRole('option', { name: /刘备/ }));
-    const focus = dialog.locator('[data-relation-explorer]');
+    await activate(panel.getByRole('option', { name: /刘备/ }));
+    const focus = panel.locator('[data-relation-explorer]');
     await focus.locator('[data-explorer-person="liu-bei"][aria-current="true"]').waitFor();
-    assert.equal(await dialog.locator('li[data-relation-person="liu-bei"][aria-current="true"]:visible').count(), 2);
-    assert.match(await dialog.locator('.lt-explore-list-heading').innerText(), /与关羽的关系/);
+    assert.equal(await panel.locator('li[data-relation-person="liu-bei"][aria-current="true"]:visible').count(), 2);
+    assert.match(await panel.locator('.lt-explore-list-heading').innerText(), /与关羽的关系/);
     for (const type of ['亲族', '君臣']) {
       const edge = focus.getByRole('button', { name: new RegExp(`(?=.*关羽)(?=.*刘备)(?=.*${type})`) });
       assert.ok(await edge.isVisible());
@@ -762,15 +757,17 @@ test('跨朝代人物大图：多重关系、单一关系和稠密网在桌面�
     const cross = focus.getByRole('button', { name: /(?=.*刘备)(?=.*张飞)(?=.*君臣)/ });
     await activate(cross.locator('text'));
     assert.match(await focus.locator('[data-explorer-note]').innerText(), /少与关羽俱事，任至车骑/);
-    await activate(dialog.getByRole('button', { name: '清空查找' }));
-    assert.equal(await net.getAttribute('viewBox'), zoom);
-    await activate(dialog.getByRole('button', { name: '关闭大图' }));
-    await activate(expand);
-    await net.waitFor();
-    assert.equal(await dialog.locator('output[aria-label="缩放比例"]').textContent(), '100%');
+    await activate(panel.getByRole('button', { name: '清空查找', exact: true }));
+    assert.equal(await net.getAttribute('viewBox'), zoom, '清空查找保留取景');
+    assert.deepEqual(await coveredNames(page), [], '放大后姓名仍然相安无事');
 
-    await open('a-nige', '阿尼哥', 1);
-    assert.equal(await dialog.locator('.lt-graph-filters').count(), 0);
+    await open('a-nige');
+    assert.equal(
+      await panel.locator('output[aria-label="缩放比例"]').textContent(),
+      '100%',
+      '换一位人物，取景从 100% 开始',
+    );
+    assert.equal(await panel.locator('.lt-graph-filters').count(), 0);
     assert.equal(await net.locator('[data-network-wire]').count(), 1);
     await net.scrollIntoViewIfNeeded();
     const point = await net.locator('.lt-network-wire-hit').evaluate((el) => {
@@ -780,45 +777,96 @@ test('跨朝代人物大图：多重关系、单一关系和稠密网在桌面�
     });
     if (mobile) await page.touchscreen.tap(point.x, point.y);
     else await page.mouse.click(point.x, point.y);
-    assert.match(await dialog.locator('.lt-network-reading').innerText(), /监建大都白塔/);
+    assert.match(await panel.locator('.lt-network-reading').innerText(), /监建大都白塔/);
 
-    await page.goto(`${origin}/people/an-qing-xu#person-relations`);
-    await activate(expand);
-    await net.waitFor();
+    await open('an-qing-xu');
     await search.fill('大燕皇帝');
     for (const [id, display] of [
       ['an-lu-shan', '安禄山'],
       ['shi-si-ming', '史思明'],
     ]) {
-      await activate(dialog.getByRole('option', { name: new RegExp(display) }));
-      await dialog.locator(`[data-explorer-person="${id}"][aria-current="true"]`).waitFor();
-      assert.ok(await dialog.locator(`li[data-relation-person="${id}"][aria-current="true"]`).count());
-      await activate(dialog.getByRole('button', { name: '清空查找' }));
+      await activate(panel.getByRole('option', { name: new RegExp(display) }));
+      await panel.locator(`[data-explorer-person="${id}"][aria-current="true"]`).waitFor();
+      assert.ok(await panel.locator(`li[data-relation-person="${id}"][aria-current="true"]`).count());
+      await activate(panel.getByRole('button', { name: '清空查找', exact: true }));
       await search.fill('大燕皇帝');
     }
 
-    await open('cao-cao', '曹操', neighbors.size);
-    await dialog
+    await open('cao-cao');
+    await panel
       .getByText(`${neighbors.size} 位关联人物 · ${direct.length} 条直接关系 · ${neighborEdges.length} 条人物间关系`)
       .waitFor();
     assert.equal(await net.locator('[data-node-id]').count(), neighbors.size + 1);
     await noOverflow(page);
+    assert.deepEqual(await coveredNames(page), [], '人物最多的图也要放得下全部姓名');
     await page.goto(`${origin}/people/bi-sheng`);
     await ready(page);
-    assert.equal(await expand.count(), 0);
+    assert.equal(await page.locator('.lt-person-relations-panel').count(), 0);
     assert.deepEqual(errors, []);
     await page.close();
   }
 });
 
-test('大图总览：鼠标停在直接线、横向线和交叠处，始终命中同一条线', async (t) => {
+/**
+ * 总览图里相压的姓名：姓名彼此不压，也不压到别人的圆点上。
+ * 判断写在循环里，不另起函数：浏览器里没有打包器的函数名包装。
+ */
+async function coveredNames(page: import('playwright').Page): Promise<string[]> {
+  return page.evaluate(() => {
+    const svg = document.querySelector('.lt-person-relations-panel svg[data-relation-viewport]');
+    if (!svg) return ['没有关系图'];
+    const nodes = [...svg.querySelectorAll<SVGGElement>('[data-node-id]:not(.is-hidden)')];
+    const labels = nodes.map((g) => g.querySelector('.lt-graph-node-name')!.getBoundingClientRect());
+    const dots = nodes.map((g) => g.querySelector('.lt-graph-node-circle')!.getBoundingClientRect());
+    const covered: string[] = [];
+    for (let i = 0; i < labels.length; i++) {
+      const a = labels[i]!;
+      for (let j = 0; j < labels.length + dots.length; j++) {
+        if (j === i || j - labels.length === i) continue;
+        const b = j < labels.length ? labels[j]! : dots[j - labels.length]!;
+        if (a.left < b.right - 1 && b.left < a.right - 1 && a.top < b.bottom - 1 && b.top < a.bottom - 1)
+          covered.push(
+            `${nodes[i]!.dataset.nodeId} 压住 ${nodes[j % labels.length]!.dataset.nodeId}${j < labels.length ? ' 的姓名' : ' 的圆点'}`,
+          );
+      }
+    }
+    return covered;
+  });
+}
+
+test('关系索引等图临近视口才下载，同一会话里换人物不再下载', async (t) => {
+  const browser = await openBrowser(t);
+  const page = await browser.newPage({ viewport: { width: 1440, height: 520 } });
+  const downloads: string[] = [];
+  page.on('request', (request) => {
+    if (request.url().includes('relations-graph.json')) downloads.push(request.url());
+  });
+  await page.goto(`${origin}/people/cao-cao`);
+  await ready(page);
+  await page.waitForTimeout(600);
+  assert.equal(downloads.length, 0, '停在页首不看图时不下载全站关系索引');
+  await page.locator('.lt-person-relations-panel svg.lt-local-graph-svg').scrollIntoViewIfNeeded();
+  await relationNetworkReady(page);
+  assert.equal(downloads.length, 1);
+  await page.locator('[data-person-relation-mode="list"]').click();
+  await page.locator('.lt-person-relation-list a[data-entity-id="chen-gong"]').first().click();
+  await page.waitForURL('**/people/chen-gong');
+  await ready(page);
+  await page.locator('[data-person-relation-mode="graph"]').click();
+  await relationNetworkReady(page);
+  assert.equal(downloads.length, 1, '索引已在内存里，换一位人物不再下载');
+});
+
+test('关系总览：鼠标停在直接线、横向线和交叠处，始终命中同一条线', async (t) => {
   const browser = await openBrowser(t);
   const page = await browser.newPage({ viewport: { width: 1440, height: 900 }, reducedMotion: 'no-preference' });
   await page.goto(`${origin}/people/li-long-ji#person-relations`);
-  await page.getByRole('button', { name: '展开大图' }).click();
-  const graph = page.locator('dialog svg[data-relation-viewport]');
+  await ready(page);
+  const graph = page.locator('.lt-person-relations-panel svg[data-relation-viewport]');
+  await graph.waitFor();
   const adopted = /(?=.*安禄山)(?=.*杨贵妃)(?=.*亲族)/;
   await graph.getByRole('button', { name: adopted }).waitFor();
+  await page.waitForTimeout(500);
   for (const subject of ['直接线', '横向线', '交叠处']) {
     await page.mouse.move(0, 0);
     const point = await graph.evaluate((svg, subject) => {
@@ -876,7 +924,7 @@ test('大图总览：鼠标停在直接线、横向线和交叠处，始终命�
     assert.ok(stable, `${subject}：${point.name} 的 hover 与透明命中宽度应保持稳定`);
     await page.mouse.click(point.x, point.y);
     assert.equal(await wire.getAttribute('aria-pressed'), 'true');
-    const note = page.locator('dialog .lt-network-reading');
+    const note = page.locator('.lt-person-relations-panel .lt-network-reading');
     assert.equal(await note.locator('strong').innerText(), point.name);
     if (subject === '横向线') assert.match(await note.innerText(), /禄山拜贵妃为义母/);
   }

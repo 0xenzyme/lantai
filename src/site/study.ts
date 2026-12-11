@@ -79,13 +79,13 @@ export function studyPage(library: SiteLibrary): string {
       `<button type="button" class="lt-study-filter-btn${kind === 'all' ? ' is-active' : ''}" data-study-filter="${kind}" aria-pressed="${kind === 'all' ? 'true' : 'false'}"${title ? ` title="${escapeHtml(title)}"` : ''}>${escapeHtml(label)}</button>`,
   ).join('');
 
-  return `<main class="lt-page lt-study-page" id="main-content" tabindex="-1" data-study-page>
+  return `<main class="lt-page lt-study-page lt-detail-page" id="main-content" tabindex="-1" data-study-page>
     ${pageBanner({
       image: 'study',
       title: '我的书房',
       subtitle: '重读收藏的篇目，继续上次的人物对比。',
       breadcrumb: `<p class="lt-page-banner-breadcrumb"><a href="/" data-site-link>兰台</a> / 我的书房</p>`,
-      tone: 'paper',
+      compact: true,
     })}
 
     <aside class="lt-notice lt-study-storage-notice" role="status" data-study-storage-notice hidden>
@@ -118,28 +118,25 @@ export function studyPage(library: SiteLibrary): string {
     </section>
 
     <section class="lt-section lt-detail-card lt-study-footprints-section" aria-labelledby="study-footprints-title" data-study-footprints ${footprintTotalAttrs}>
-      ${sectionHeading('探索足迹', {
-        id: 'study-footprints-title',
-        description: '各栏目已浏览的篇目，同一篇只计一次。',
-      })}
+      <h2 id="study-footprints-title">探索足迹</h2>
       <div class="lt-study-footprints-grid">${footprintCards}</div>
     </section>
 
     <section class="lt-section lt-detail-card lt-study-danger-zone" aria-labelledby="study-clear-title">
-      ${sectionHeading('书房备份', {
-        id: 'study-clear-title',
-        description: '书房保存在当前浏览器。更换设备前可导出备份；导入会合并收藏、对比和足迹。',
-      })}
-      <div class="lt-study-banner-actions">
-        <button type="button" class="lt-button" data-study-export>导出 JSON 备份</button>
-        <button type="button" class="lt-button lt-button-secondary" data-study-import-trigger>导入备份</button>
-        <input type="file" accept="application/json,.json" data-study-import-file hidden />
+      <div class="lt-section-heading">
+        <h2 id="study-clear-title">书房备份</h2>
+        <div class="lt-study-banner-actions">
+          <button type="button" class="lt-button lt-button-secondary" data-study-export>导出 JSON 备份</button>
+          <button type="button" class="lt-button lt-button-secondary" data-study-import-trigger>导入备份</button>
+          <input type="file" accept="application/json,.json" data-study-import-file hidden />
+          <span class="lt-study-clear-actions">
+            <button type="button" class="lt-study-text-action lt-study-clear-btn" data-study-clear data-confirm-armed="false">清空本地书房</button>
+            <button type="button" class="lt-study-text-action" data-study-clear-cancel hidden>取消</button>
+          </span>
+        </div>
       </div>
+      <p class="lt-section-note">导出的文件可在另一台设备导入；导入会并入现有的收藏、对比和足迹。</p>
       <p class="lt-study-feedback" role="status" aria-live="polite" data-study-feedback></p>
-      <div class="lt-study-clear-actions">
-        <button type="button" class="lt-button lt-button-secondary lt-study-clear-btn" data-study-clear data-confirm-armed="false">清空本地书房</button>
-        <button type="button" class="lt-button lt-button-secondary" data-study-clear-cancel hidden>取消</button>
-      </div>
     </section>
   </main>`;
 }

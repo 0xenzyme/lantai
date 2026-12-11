@@ -19,6 +19,7 @@ import { loadTopicData, type Library } from '../src/app/model';
 import { collectionTimelineTopic } from '../src/collection-timeline';
 import { renderCollectionDetail } from '../src/site/collection';
 import { loadCollectionPeople, retrySiteData, type SiteLibrary } from '../src/site/data';
+import { SPARSE_RELATIONS } from '../src/site/person-relation-graph';
 
 const realCollection = JSON.parse(
   readFileSync('public/data/collections/rujia-chuancheng.json', 'utf8'),
@@ -115,7 +116,7 @@ test('Wave 1-4 及 Phase 2 已发布群像；刘邦是汉初三杰的关系入�
   const overview = renderCollectionDetail(han, library, resolveCollectionView(han, ''));
   assert.match(
     overview,
-    /class="lt-path-view" href="\/collections\/han-chu-san-jie\?tab=relations&member=liu-bang&relation=graph#collection-view"/,
+    /class="lt-path-view" href="\/collections\/han-chu-san-jie\?tab=relations&member=liu-bang&relation=list#collection-view"/,
   );
 });
 
@@ -156,7 +157,7 @@ test('M5 tab/defaultView/member 由 Collection 契约驱动，非法参数明确
   assert.equal(resolveCollectionView(realCollection, '?tab=route').tab, 'overview');
 });
 
-test('M5 关系图包含孤立成员但不生成额外关系，移动默认可读列表', () => {
+test('M5 关系图包含孤立成员但不生成额外关系；几条关系默认用列表读，关系多才先看图', () => {
   const state = resolveCollectionView(realCollection, '?tab=relations&member=meng-zi', 'list');
   const html = renderCollectionDetail(realCollection, library, state);
   assert.equal((html.match(/class="lt-relation-node[ "]/g) ?? []).length, 5);
@@ -165,6 +166,95 @@ test('M5 关系图包含孤立成员但不生成额外关系，移动默认可�
   assert.match(html, /该成员没有系列内直接关系/);
   assert.match(html, /lt-relation-graph-container" hidden/);
   assert.doesNotMatch(html, /孟子 → 朱熹|朱熹 → 孟子/);
+  // 与列传页同一口径：关系不多时宽屏也先用列表读；地址里写明了呈现方式就照地址，窄屏一律先读列表。
+  const dense: CollectionDetail = {
+    ...realCollection,
+    resolvedRelations: [
+      ...realCollection.resolvedRelations,
+      ...['yan-hui', 'zeng-zi', 'meng-zi', 'zhu-xi'].flatMap((target) =>
+        (['kin', 'peer', 'contact'] as const).map((type) => ({
+          source: 'kong-zi',
+          target,
+          type,
+          directed: type === 'kin',
+          notes: [],
+          topicIds: [],
+        })),
+      ),
+    ],
+  };
+  assert.ok(dense.resolvedRelations.length > SPARSE_RELATIONS);
+  assert.equal(resolveCollectionView(dense, '?tab=relations').relationMode, 'graph');
+  assert.equal(resolveCollectionView(dense, '?tab=relations', 'list').relationMode, 'list');
+  assert.equal(resolveCollectionView(dense, '?tab=relations&relation=list').relationMode, 'list');
+  assert.equal(resolveCollectionView(realCollection, '?tab=relations&relation=graph').relationMode, 'graph');
+});
+
+test('M5 关系图与列传页同一种画法：圆点加姓名、连线按类型着色、图下读注记', () => {
+  const dense: CollectionDetail = {
+    ...realCollection,
+    resolvedRelations: [
+      ...realCollection.resolvedRelations,
+      ...['yan-hui', 'zeng-zi', 'meng-zi', 'zhu-xi'].flatMap((target) =>
+        (['kin', 'peer', 'contact'] as const).map((type) => ({
+          source: 'kong-zi',
+          target,
+          type,
+          directed: type === 'kin',
+          notes: [`与${target}的注记`],
+          topicIds: [],
+        })),
+      ),
+    ],
+  };
+  const html = renderCollectionDetail(dense, library, resolveCollectionView(dense, '?tab=relations'));
+  assert.equal((html.match(/class="lt-relation-node /g) ?? []).length, 5);
+  assert.equal((html.match(/class="lt-relation-edge /g) ?? []).length, dense.resolvedRelations.length);
+  // 圆点与姓名，不再是方框。
+  assert.equal((html.match(/class="lt-graph-node-circle"/g) ?? []).length, 5);
+  assert.doesNotMatch(html, /<rect/);
+  // 连线按关系类型着色，箭头也按类型各备一份。
+  for (const color of ['#0d766e', '#2e7d32', '#5e4b8b', '#517c77']) assert.ok(html.includes(`stroke="${color}"`));
+  assert.match(html, /id="collection-relation-arrow-kin"/);
+  // 关系多的图给分类筛选，叫法与列传页一致。
+  assert.match(html, /data-graph-filter="all" aria-pressed="true">全部 <span class="lt-pill-count">14<\/span>/);
+  assert.match(html, /data-graph-filter="kin"/);
+  assert.match(html, /亲族 <span class="lt-pill-count">4<\/span>/);
+  assert.match(html, /同僚 <span class="lt-pill-count">4<\/span>/);
+  assert.doesNotMatch(html, /同辈|对手/);
+  // 统计、缩放工具条、图下的注记与提示。
+  assert.match(html, /<strong>5<\/strong> 位人物 · <strong>14<\/strong> 条关系/);
+  assert.match(html, /<div class="lt-explore-viewport-tools" data-collection-zoom><\/div>/);
+  assert.match(html, /<template data-collection-edge-note="2">/);
+  assert.match(html, /点人物筛选关系，点线读注记。/);
+  assert.doesNotMatch(html, /仅显示系列显式收录的关系|不从成员顺序或共同时代推断/);
+  // 图与列表是同一份关系的两种读法，一次只留一种。
+  assert.match(html, /lt-relation-graph-container">/);
+  assert.match(html, /lt-relation-list-container" hidden>/);
+  const list = renderCollectionDetail(dense, library, resolveCollectionView(dense, '?tab=relations&relation=list'));
+  assert.match(list, /lt-relation-graph-container" hidden/);
+  assert.match(list, /lt-relation-list-container"><div class="lt-local-graph-header lt-list-graph-header">/);
+  assert.doesNotMatch(list, /仅显示系列显式收录的关系/);
+  // 同一对人物的多条关系各走一条平行线。
+  const lanes = [
+    ...html.matchAll(
+      /data-relation-source="kong-zi" data-relation-target="yan-hui"[^>]*data-edge-offset="(-?[\d.]+)"/g,
+    ),
+  ].map((match) => Number(match[1]));
+  assert.equal(lanes.length, 4);
+  assert.equal(new Set(lanes).size, lanes.length);
+  // 选中一位人物：这个人站到画幅中央，其余无关的连线退后。
+  const focused = renderCollectionDetail(
+    dense,
+    library,
+    resolveCollectionView(dense, '?tab=relations&member=kong-zi&relation=graph'),
+  );
+  assert.match(focused, /class="lt-relation-node lt-local-graph-node is-selected is-center"/);
+  // 与选中的人直接相连的连线留在前景，其余退后。
+  assert.match(focused, /class="lt-relation-edge lt-local-graph-edge is-selected"/);
+  assert.equal((focused.match(/class="lt-relation-node lt-local-graph-node is-adjacent"/g) ?? []).length, 4);
+  assert.match(focused, /data-member-id="kong-zi" data-node-id="kong-zi"/);
+  assert.match(focused, /<g class="lt-edges-group" data-focus>/);
 });
 
 test('M5 成员详情并行加载且缓存成功结果，失败可单独重试', async (context) => {
@@ -315,4 +405,45 @@ test('名单与异说按出处分区；关联人物可从路径进入关系图�
     ['guide'],
   );
   assert.deepEqual(topic.events[0].people, ['guide', 'kong-zi']);
+});
+
+test('分组成员留在编辑顺序的原位，组名出现在该组首位成员处', () => {
+  const wangshi = JSON.parse(readFileSync('public/data/collections/langya-wangshi.json', 'utf8')) as CollectionDetail;
+  assert.ok(wangshi.memberGroups?.length);
+  const roster = renderCollectionDetail(wangshi, library, resolveCollectionView(wangshi, '?tab=members'));
+  const beforeRelated = roster.split('id="collection-related-people"')[0];
+  assert.deepEqual(
+    [...beforeRelated.matchAll(/data-member-id="([^"]+)"[^>]*><span class="lt-data">(\d+)</g)].map(
+      ([, id, order]) => `${order}:${id}`,
+    ),
+    [
+      '01:wang-rong',
+      '02:wang-yan',
+      '03:wang-dao',
+      '04:wang-dun',
+      '05:wang-xizhi',
+      '06:wang-ningzhi',
+      '07:wang-xianzhi',
+      '08:wang-shenai',
+      '09:wang-jian-nanchang',
+    ],
+  );
+  const groupAt = beforeRelated.indexOf('<h3>王羲之的儿孙</h3>');
+  assert.ok(groupAt > beforeRelated.indexOf('data-member-id="wang-dun"'));
+  assert.ok(groupAt < beforeRelated.indexOf('data-member-id="wang-xizhi"'));
+  assert.ok(beforeRelated.indexOf('<h3>其他成员</h3>') > groupAt);
+});
+
+test('群像页头与列表行同样列出时期和世家标签，不包胶囊', () => {
+  const wangshi = JSON.parse(readFileSync('public/data/collections/langya-wangshi.json', 'utf8')) as CollectionDetail;
+  const html = renderCollectionDetail(wangshi, library, resolveCollectionView(wangshi, ''));
+  assert.match(html, /9 位成员/);
+  assert.match(
+    html,
+    /<a href="\/collections\?dynasty=western-jin" data-site-link>西晋<\/a>、<a href="\/collections\?dynasty=eastern-jin" data-site-link>东晋<\/a>/,
+  );
+  assert.match(html, /<a href="\/collections\?tag=family" data-site-link>世家大族<\/a>/);
+  assert.match(html, /<p class="lt-collection-meta">/);
+  assert.doesNotMatch(html, /class="lt-tag"/);
+  assert.match(html, /查看全部 9 位人物/);
 });

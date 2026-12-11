@@ -253,7 +253,8 @@ test('Wave 5 我的书房、本地持久化、降级处理与 4 类分享卡端�
     // 截图 1：/study 填有收藏与对比组合的「我的书房」桌面全窗截图
     await maybeCaptureScreenshot(page, 'wave5-study.png');
 
-    const openCompareLink = comparisonList.locator('a.lt-button[href^="/compare?people="]').first();
+    // 对比组合一行一条：标题就是打开对比的链接。
+    const openCompareLink = comparisonList.locator('a[href^="/compare?people="]').first();
     await openCompareLink.click();
     await page.waitForURL(
       (url) => url.pathname === '/compare' && url.searchParams.get('people') === 'su-shi,wang-anshi',

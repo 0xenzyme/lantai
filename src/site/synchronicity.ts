@@ -264,6 +264,25 @@ export function parseChineseNumber(raw: string): number | undefined {
 const YEAR_QUERY_RE = /^(公元前|前|-|公元)?\s*(\d+)\s*年?$/;
 const REIGN_REST_RE = /^(元|[0-9]+|[零〇一二两三四五六七八九十廿卅百]+)\s*([年载])?$/;
 
+const CN_DIGITS = ['零', '一', '二', '三', '四', '五', '六', '七', '八', '九'];
+
+/** 年号年数的汉字写法：元、二、十四、二十一；超出两位数时退回阿拉伯数字。 */
+export function formatChineseNumber(value: number): string {
+  if (!Number.isInteger(value) || value < 1) return String(value);
+  if (value === 1) return '元';
+  if (value < 10) return CN_DIGITS[value];
+  if (value >= 100) return String(value);
+  const tens = Math.floor(value / 10);
+  const ones = value % 10;
+  return `${tens > 1 ? CN_DIGITS[tens] : ''}十${ones ? CN_DIGITS[ones] : ''}`;
+}
+
+/** 年号年的完整写法：贞观元年、天宝十四载、至德二载；词表标了 zaiFrom 的年份起改称「载」。 */
+export function formatReignYear(reign: Pick<ReignTitle, 'name' | 'zaiFrom'>, reignYear: number): string {
+  const unit = reign.zaiFrom !== undefined && reignYear >= reign.zaiFrom ? '载' : '年';
+  return `${reign.name}${formatChineseNumber(reignYear)}${unit}`;
+}
+
 /** 解析公元年份或「年号 + 年数」的自然意图查询；明确拒绝公元 0 年，支持同名年号歧义。 */
 export function parseTimeQuery(query: string, reignTitles: readonly ReignTitle[] = []): ParsedTimeMatch[] {
   const trimmed = query.trim();
@@ -304,11 +323,9 @@ export function parseTimeQuery(query: string, reignTitles: readonly ReignTitle[]
     if (reignYear === undefined || reignYear < 1) continue;
     const year = shiftYear(rt.from, reignYear - 1);
     if (year < rt.from || year > rt.to) continue;
-    const yearText = reignYear === 1 ? '元' : String(reignYear);
-    const unitText = restMatch[2] ?? '年';
     results.push({
       year,
-      label: `${rt.rulerName} ${rt.name}${yearText}${unitText}（${formatYear(year)}）`,
+      label: `${rt.rulerName} ${formatReignYear(rt, reignYear)}（${formatYear(year)}）`,
       reignTitle: rt,
       reignYear,
     });
@@ -326,20 +343,35 @@ function uniquePeopleMap(library: SiteLibrary): Map<string, SearchRecord> {
   return map;
 }
 
+function eventParticipants(event: EventRecord): Set<string> {
+  const ids = new Set<string>(event.people ?? []);
+  for (const commander of event.commanders ?? []) {
+    ids.add(commander.id);
+  }
+  return ids;
+}
+
+/** 某年的在位年号：在位者现身于当年事件的排前面（如刘备称帝对应章武而非黄初），其余按起年。 */
+function reignsOfYear(
+  year: number,
+  titles: readonly ReignTitle[],
+  events: readonly EventRecord[] = [],
+): YearReignEntry[] {
+  const actors = new Set(events.flatMap((event) => [...eventParticipants(event)]));
+  const rank = (reign: YearReignEntry) => (reign.rulerId && actors.has(reign.rulerId) ? 0 : 1);
+  return titles
+    .filter((rt) => rt.from <= year && year <= rt.to)
+    .map((rt) => ({ ...rt, reignYear: yearSpan(rt.from, year) + 1 }))
+    .sort((left, right) => rank(left) - rank(right) || left.from - right.from || left.id.localeCompare(right.id));
+}
+
 /** 生成指定年份的「那一年」共时切片。 */
 export function buildYearSnapshot(year: number, library: SiteLibrary): YearSnapshot {
   assertValidYear(year);
 
-  const reigns: YearReignEntry[] = (library.reignTitles ?? [])
-    .filter((rt) => rt.from <= year && year <= rt.to)
-    .map((rt) => ({
-      ...rt,
-      reignYear: yearSpan(rt.from, year) + 1,
-    }))
-    .sort((left, right) => left.from - right.from || left.id.localeCompare(right.id));
-
   const allEvents = eventRecords(library);
   const started = allEvents.filter((event) => event.year === year);
+  const reigns = reignsOfYear(year, library.reignTitles ?? [], started);
   const ongoing = allEvents.filter(
     (event) => event.year < year && event.endYear !== undefined && year <= event.endYear,
   );
@@ -406,20 +438,77 @@ export function buildYearSnapshot(year: number, library: SiteLibrary): YearSnaps
   };
 }
 
+/** 本站事件覆盖的年份范围；超出范围的输入在跳转前就提示，不进空白切片。 */
+export function eventYearRange(library: SiteLibrary): { from: number; to: number } | undefined {
+  let from: number | undefined;
+  let to: number | undefined;
+  for (const event of eventRecords(library)) {
+    if (from === undefined || event.year < from) from = event.year;
+    if (to === undefined || event.year > to) to = event.year;
+  }
+  return from !== undefined && to !== undefined ? { from, to } : undefined;
+}
+
+/** 三星级是编辑推荐的里程碑事件，带它的年份在索引里单独成行。 */
+export const MILESTONE_IMPORTANCE = 3;
+
+export interface YearIndexEntry {
+  year: number;
+  reigns: YearReignEntry[];
+  /** 当年的事件里有在位者现身；并立几个年号时，只有这种年份才在索引行里标年号。 */
+  reignMatched: boolean;
+  events: EventRecord[];
+  milestone: boolean;
+}
+
+export interface YearIndexGroup {
+  id: string;
+  label: string;
+  years: YearIndexEntry[];
+}
+
+/** 年份所在的世纪序号：公元 701—800 年是 8，前 300—前 201 年是 -3；没有第 0 世纪。 */
+function centuryOfYear(year: number): number {
+  const ordinal = toOrdinalYear(year);
+  return ordinal >= 0 ? Math.floor(ordinal / 100) + 1 : -Math.ceil(-ordinal / 100);
+}
+
+/** 「那一年」索引：把有事件的年份按世纪归并，供索引页逐行浏览；世纪由早到晚，世纪内按年份升序。 */
+export function buildYearIndex(library: SiteLibrary): YearIndexGroup[] {
+  const eventsByYear = new Map<number, EventRecord[]>();
+  for (const event of eventRecords(library)) {
+    eventsByYear.set(event.year, [...(eventsByYear.get(event.year) ?? []), event]);
+  }
+  const titles = library.reignTitles ?? [];
+  const groups = new Map<number, YearIndexEntry[]>();
+  for (const [year, events] of eventsByYear) {
+    const reigns = reignsOfYear(year, titles, events);
+    const actors = new Set(events.flatMap((event) => [...eventParticipants(event)]));
+    const entry: YearIndexEntry = {
+      year,
+      reigns,
+      reignMatched: reigns.some((reign) => reign.rulerId && actors.has(reign.rulerId)),
+      events,
+      milestone: events.some((event) => event.importance >= MILESTONE_IMPORTANCE),
+    };
+    const century = centuryOfYear(year);
+    groups.set(century, [...(groups.get(century) ?? []), entry]);
+  }
+  return [...groups]
+    .sort(([left], [right]) => left - right)
+    .map(([century, years]) => ({
+      id: century > 0 ? `ce-${century}` : `bce-${-century}`,
+      label: century > 0 ? `公元 ${century} 世纪` : `公元前 ${-century} 世纪`,
+      years: years.sort((left, right) => left.year - right.year),
+    }));
+}
+
 function computeOverlap(aBirth: number, aDeath: number, bBirth: number, bDeath: number): LifeOverlapInterval | null {
   const from = Math.max(aBirth, bBirth);
   const to = Math.min(aDeath, bDeath);
   if (from > to) return null;
   const span = yearSpan(from, to);
   return { from, to, span, inclusiveYears: span + 1 };
-}
-
-function eventParticipants(event: EventRecord): Set<string> {
-  const ids = new Set<string>(event.people ?? []);
-  for (const commander of event.commanders ?? []) {
-    ids.add(commander.id);
-  }
-  return ids;
 }
 
 interface GraphNeighbor {

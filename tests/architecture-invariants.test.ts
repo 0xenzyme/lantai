@@ -32,11 +32,14 @@ function stripComments(source: string): string {
   return source.replace(/\/\*[\s\S]*?\*\//g, '').replace(/(^|[^:])\/\/.*$/gm, '$1');
 }
 
-test('目录和人物页的专属样式不再复制到全站样式表', () => {
+test('详情页的专属样式不再复制到全站样式表', () => {
   const globalCss = stripComments(readFileSync(join(srcRoot, 'styles.css'), 'utf8'));
   for (const [file, scope] of [
     ['directories.css', '.lt-directory-page'],
     ['person.css', '.lt-person-page'],
+    ['details.css', '.lt-detail-page'],
+    ['event.css', '.lt-event-page'],
+    ['search.css', '.lt-search-page'],
   ]) {
     const pageCss = readFileSync(join(srcRoot, 'site', 'styles', file), 'utf8');
     assert.ok(pageCss.includes(scope), `${file} 应提供 ${scope} 页面样式`);

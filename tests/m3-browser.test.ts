@@ -82,9 +82,11 @@ test('M3 Chrome 核心路径、四档视口、键盘、异常与旧年表回归'
   // 两《唐书》不载李白生卒年，勘误后按约略年份显示。
   assert.match(personText, /约 701—约 762 年/);
   assert.match(personText, /约 742 年/);
-  assert.match(personText, /尚无直接关联事件/);
-  // 传记本身可以提到安史之乱；没有显式关联该人物的公共事件不得进入事件面板。
-  assert.doesNotMatch(await page.locator('section[aria-labelledby="person-events"]').innerText(), /安史之乱/);
+  // 没有显式关联的公共事件就不渲染时代事件分区，也不留空状态卡片。
+  assert.equal(await page.locator('section[aria-labelledby="person-events"]').count(), 0);
+  assert.doesNotMatch(personText, /尚无直接关联事件/);
+  // 传记本身可以提到安史之乱；它不得被当作该人物的事件带进页面结构。
+  assert.equal(await page.getByRole('heading', { name: '时代事件' }).count(), 0);
   assert.doesNotMatch(personText, /蜀道难[\s\S]{0,50}创作于/);
   // 展开约 742 年那一条经历，说明应写天宝初。
   const yearNote = page
@@ -212,7 +214,9 @@ test('M3 Chrome 核心路径、四档视口、键盘、异常与旧年表回归'
   await page.goto(`${origin}/people/li-bai`);
   await ready(page, '.lt-person-page');
   assert.match(await page.locator('.lt-person-page').innerText(), /绵州昌隆人/, '人物页正文已渲染');
-  assert.equal(await page.locator('.lt-person-monogram').innerText(), '李');
+  // 小像位只放画像，不再留单字方章；页头信息行照常显示。
+  assert.equal((await page.locator('.lt-person-monogram').innerText()).trim(), '');
+  assert.match(await page.locator('.lt-detail-meta').innerText(), /约 701—约 762 年/);
   await page.unroute('**/data/collections.json');
   await page.unroute('**/media/people/li-bai.webp');
 

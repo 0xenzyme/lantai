@@ -139,6 +139,10 @@ export function renderPlaceMap(places: PlaceSummary[], currentId?: string): { ht
     )
     .join('');
 
-  const html = `<figure class="lt-place-map" aria-labelledby="place-map-caption"><div class="lt-place-map-frame"><svg viewBox="0 0 ${VIEW_W} ${VIEW_H}" role="group" aria-label="历史地名空间形势示意图，按现代经纬排布"><path class="lt-place-map-land" d="${CHINA_OUTLINE_PATH}" />${gridLines()}${points}</svg></div><figcaption id="place-map-caption"><span class="lt-place-map-legend">${legend}</span><span class="lt-place-map-note">底图为现代国家轮廓示意；点位按现代经纬度排布，仅表示空间相对关系，不表示历史疆域。</span></figcaption></figure>`;
+  // 目录页的图题保持原样；详情页只留一句，不再附口径说明。
+  const note = currentId
+    ? '现代经纬度示意'
+    : '底图为现代国家轮廓示意；点位按现代经纬度排布，仅表示空间相对关系，不表示历史疆域。';
+  const html = `<figure class="lt-place-map" aria-labelledby="place-map-caption"><div class="lt-place-map-frame"><svg viewBox="0 0 ${VIEW_W} ${VIEW_H}" role="group" aria-label="历史地名空间形势示意图，按现代经纬排布"><path class="lt-place-map-land" d="${CHINA_OUTLINE_PATH}" />${gridLines()}${points}</svg></div><figcaption id="place-map-caption"><span class="lt-place-map-legend">${legend}</span><span class="lt-place-map-note">${note}</span></figcaption></figure>`;
   return { html, nearby };
 }

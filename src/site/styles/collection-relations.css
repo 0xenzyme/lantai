@@ -1,27 +1,33 @@
+/* 查找框和呈现方式并作一行工具栏，不再各占一行。 */
+.lt-collection-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 16px;
+  margin: 0 0 4px;
+}
 .lt-collection-find {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   gap: 8px 12px;
-  margin: 16px 0 10px;
+  margin: 0;
 }
 .lt-collection-find label {
   font-weight: 650;
 }
 .lt-collection-find input {
-  min-width: 8rem;
-  width: 15rem;
+  min-width: 128px;
+  width: 224px;
   max-width: 100%;
-  min-height: 44px;
-  padding: 8px 12px;
+  min-height: 36px;
+  padding: 4px 10px;
   border: 1px solid var(--lt-border);
   border-radius: 7px;
   color: var(--lt-ink);
   background: var(--lt-surface);
   font: inherit;
-}
-.lt-collection-find + .lt-relation-members {
-  margin: 0 0 16px;
 }
 .lt-relation-members small {
   color: var(--lt-ink-secondary);
@@ -29,56 +35,116 @@
 [data-collection-relations] [hidden] {
   display: none;
 }
-[data-collection-relations] .lt-relation-graph {
-  overflow: auto;
-  max-height: min(68vh, 740px);
-  overscroll-behavior-x: contain;
-  margin: 16px 0;
-  border-radius: 4px;
+
+/* 关系图与列传页同一种画法：圆点加姓名，连线按关系类型着色。 */
+[data-collection-relations] .lt-local-relation-graph-wrapper {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 8px 0 12px;
 }
-[data-collection-relations] .lt-relation-graph svg {
-  width: max(100%, var(--collection-graph-width));
-  height: var(--collection-graph-height);
+
+[data-collection-relations] .lt-local-graph-header {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  color: var(--lt-ink-secondary);
+  font-size: 13px;
 }
-.lt-relation-node[role='button'],
-.lt-relation-edge[role='button'] {
+
+/* 几条关系不设筛选，图例只说明连线的颜色，不占一整行按钮的高度。 */
+.lt-graph-legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 24px;
+  color: var(--lt-ink-secondary);
+  font-size: 14px;
+}
+
+[data-collection-relations] .lt-relation-node[role='button'],
+[data-collection-relations] .lt-relation-edge[role='button'] {
   -webkit-tap-highlight-color: transparent;
   cursor: pointer;
   outline: none;
 }
-.lt-relation-edge .lt-collection-stroke {
+
+/* 这里的人物不可拖动，手指落在图上仍是滚动页面。 */
+[data-collection-relations] .lt-local-graph-node {
+  cursor: pointer;
+  touch-action: auto;
+}
+[data-collection-relations] .lt-relation-edge .lt-collection-stroke {
   pointer-events: none;
 }
-.lt-relation-edge line.lt-collection-hit,
-.lt-relation-edge.is-selected line.lt-collection-hit {
+[data-collection-relations] .lt-relation-edge line.lt-collection-hit {
   stroke: transparent;
-  stroke-width: 24px;
+  stroke-width: 11px;
   pointer-events: stroke;
 }
-.lt-relation-edge:is(:hover, :focus-visible, [aria-pressed='true']) .lt-collection-stroke {
-  stroke: var(--lt-link);
-  stroke-width: 4px;
+
+/* 群像里的关系线少，画得比列传页的关系网实一些，连线的类型颜色才认得出。 */
+[data-collection-relations] .lt-relation-edge > .lt-collection-stroke {
+  stroke-width: 1.25;
+  stroke-opacity: 0.66;
 }
+[data-collection-relations]
+  .lt-relation-edge:is(:hover, :focus-visible, [aria-pressed='true'])
+  > .lt-collection-stroke {
+  stroke-width: 2.5;
+  stroke-opacity: 1;
+}
+
+/* 关联人物不是本系列成员：空心圆点。 */
+[data-collection-relations] .lt-relation-node[data-person-role='related']:not(.is-center) .lt-graph-node-circle,
+[data-collection-relations] .lt-relation-node[data-person-role='related']:not(.is-center):hover .lt-graph-node-circle {
+  fill: var(--lt-paper);
+  stroke: var(--lt-link);
+}
+
+/* 选中一位人物后，与这个人无直接关系的连线和人物退后。 */
+[data-collection-relations] .lt-edges-group[data-focus] .lt-relation-edge:not(.is-selected),
+[data-collection-relations]
+  .lt-edges-group[data-focus]
+  ~ .lt-nodes-group
+  .lt-relation-node:not(.is-center):not(.is-adjacent) {
+  opacity: 0.22;
+}
+[data-collection-relations] .lt-edges-group[data-focus] .lt-relation-edge.is-selected > .lt-collection-stroke {
+  stroke-opacity: 0.9;
+}
+
+[data-collection-relations] svg [role='button']:focus-visible {
+  outline: none;
+}
+[data-collection-relations] .lt-relation-node:focus-visible .lt-graph-node-circle {
+  stroke: var(--lt-focus);
+  stroke-width: 3;
+}
+[data-collection-relations] .lt-relation-node:focus-visible .lt-graph-node-name {
+  fill: var(--lt-link);
+}
+[data-collection-relations] .lt-relation-edge:focus-visible .lt-collection-stroke {
+  stroke: var(--lt-ink);
+  stroke-width: 4;
+  stroke-opacity: 1;
+}
+
+/* 图下读注记的那一行：年份与出处专题接在注记后面。 */
+#collection-edge-note .lt-data,
+#collection-edge-note small {
+  margin-inline-start: 12px;
+}
+#collection-edge-note small {
+  color: var(--lt-ink-secondary);
+}
+
 .lt-relation-endpoints .is-located {
   background: var(--lt-surface-sunken);
   color: var(--lt-link);
   font-weight: 750;
   text-decoration-thickness: 2px;
-}
-#collection-edge-note article {
-  margin: 0 0 16px;
-  padding: 12px 16px;
-  border-inline-start: 3px solid var(--lt-link);
-  background: var(--lt-surface-sunken);
-}
-#collection-edge-note p {
-  margin: 4px 0;
-}
-#collection-edge-note small {
-  color: var(--lt-ink-secondary);
-}
-#collection-edge-note .lt-data {
-  margin-inline-start: 8px;
 }
 @media (max-width: 767px) {
   .lt-collection-find label {
@@ -91,34 +157,4 @@
   .lt-collection-find input {
     flex: 1;
   }
-}
-[data-collection-relations] .lt-relation-node rect {
-  fill: var(--lt-paper);
-  stroke: var(--lt-bronze-text);
-  stroke-width: 1.5px;
-}
-[data-collection-relations] .lt-relation-node[data-person-role='related'] rect {
-  stroke-dasharray: 4 3;
-}
-[data-collection-relations] .lt-relation-node.is-selected rect {
-  fill: var(--lt-accent);
-  stroke: var(--lt-accent);
-  stroke-width: 3px;
-}
-[data-collection-relations] .lt-relation-node.is-selected text {
-  fill: var(--lt-on-accent);
-}
-[data-collection-relations] .lt-relation-node:hover rect {
-  stroke-width: 3px;
-}
-[data-collection-relations] svg [role='button']:focus-visible {
-  outline: none;
-}
-[data-collection-relations] .lt-relation-node:focus-visible rect,
-[data-collection-relations] .lt-relation-edge:focus-visible .lt-collection-stroke {
-  stroke: var(--lt-focus);
-  stroke-width: 4px;
-}
-[data-collection-relations] .lt-collection-relation-list > li {
-  padding: 16px 20px;
 }

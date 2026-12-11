@@ -149,6 +149,31 @@ export function accuracyNote(accuracy: Accuracy | undefined, note: string | unde
   return `<details class="lt-year-note"><summary>${escapeHtml(label)}年份说明${badge ? ` ${badge}` : ''}</summary><p>${escapeHtml(note)}</p></details>`;
 }
 
+export interface AccuracyNotePart {
+  label: string;
+  accuracy?: Accuracy;
+  note?: string;
+}
+
+/** 精度档位并作一行：档位常显，有注记时整行是展开项，注记跟在档位后面；没有可标档位时返回空串。 */
+export function accuracyLine(parts: AccuracyNotePart[], className = ''): string {
+  const ends = parts.filter(
+    (part): part is AccuracyNotePart & { accuracy: CredibilityTier } => !!part.accuracy && part.accuracy !== 'unknown',
+  );
+  if (!ends.length) return '';
+  const labels = ends
+    .map(({ label, accuracy }) => `${escapeHtml(label)}${credibilityBadge(accuracy)}`)
+    .join('<span class="lt-accuracy-sep" aria-hidden="true">·</span>');
+  const notes = ends.flatMap(({ label, note }) =>
+    note ? `<p>${escapeHtml(label ? `${label}：${note}` : note)}</p>` : '',
+  );
+  return notes
+    ? `<details class="lt-year-note${className ? ` ${className}` : ''}"><summary>${labels}</summary>${notes}</details>`
+    : className
+      ? `<span class="${className}">${labels}</span>`
+      : labels;
+}
+
 export function eventType(event: EventRecord): string {
   return `<span class="lt-event-type" data-event-type="${escapeHtml(event.type)}"><span aria-hidden="true" class="lt-event-shape"></span>${escapeHtml(TYPE_NAMES[event.type])}</span>`;
 }
@@ -211,6 +236,64 @@ export interface StudyBookmarkButtonOptions {
   title: string;
   href: string;
   subtitle?: string;
+}
+
+/** 详情页头下的一行信息：各段用间隔点分开，不再包胶囊；年份说明展开后的注记另成一块，落在这一行下面。 */
+export function detailMeta(parts: string[], notes = ''): string {
+  return `<div class="lt-detail-meta"><span class="lt-meta-line">${parts.filter(Boolean).join('<span class="lt-meta-sep" aria-hidden="true">·</span>')}</span>${notes}</div>`;
+}
+
+export interface MetaYearNote {
+  /** 跟在年份后面的档位词；有注记时是展开项的标题，没有注记时只是文字。 */
+  toggle: string;
+  /** 展开后落到信息行下面的注记；没有注记时为空串。 */
+  notes: string;
+}
+
+/** 信息行里的年份精度：档位留在行内，注记不塞进行内的展开项，否则信息行会被截成两行。 */
+export function metaYearNote(parts: AccuracyNotePart[], className = ''): MetaYearNote {
+  const ends = parts.filter(
+    (part): part is AccuracyNotePart & { accuracy: CredibilityTier } => !!part.accuracy && part.accuracy !== 'unknown',
+  );
+  const labels = ends
+    .map(({ label, accuracy }) => `${escapeHtml(label)}${credibilityBadge(accuracy)}`)
+    .join('<span class="lt-accuracy-sep" aria-hidden="true">·</span>');
+  const notes = parts.flatMap(({ label, note }) =>
+    note ? [`<p>${escapeHtml(label ? `${label}：${note}` : note)}</p>`] : [],
+  );
+  if (!notes.length) return { toggle: labels, notes: '' };
+  // 精度未知却留有说明的一端没有档位词可点，标题写作「生年份说明」。
+  const summary = labels || `${escapeHtml(parts.find((part) => part.note)?.label ?? '')}年份说明`;
+  return {
+    toggle: `<details class="lt-year-note${className ? ` ${className}` : ''}"><summary>${summary}</summary></details>`,
+    notes: `<div class="lt-meta-notes">${notes.join('')}</div>`,
+  };
+}
+
+const YEAR_END_LABEL = { birth: '生年', death: '卒年' } as const;
+
+/** 生卒精度并作一行：档位直接可见，注记收进同一个展开项。 */
+export function lifeAccuracy(
+  person: Pick<Person, 'birthAccuracy' | 'deathAccuracy' | 'birthNote' | 'deathNote'>,
+): string {
+  return accuracyLine(
+    (['birth', 'death'] as const).map((field) => ({
+      label: YEAR_END_LABEL[field],
+      accuracy: field === 'birth' ? person.birthAccuracy : person.deathAccuracy,
+      note: field === 'birth' ? person.birthNote : person.deathNote,
+    })),
+  );
+}
+
+/** 起止年份的精度并作一行，放在信息行的年份后面；单年事件只标起始。 */
+export function eventYearNote(
+  event: Pick<EventRecord, 'year' | 'yearAccuracy' | 'yearNote' | 'endYear' | 'endYearAccuracy' | 'endYearNote'>,
+): MetaYearNote {
+  const span = event.endYear !== undefined && event.endYear !== event.year;
+  return metaYearNote([
+    { label: span ? '起始' : '', accuracy: event.yearAccuracy, note: event.yearNote },
+    ...(span ? [{ label: '结束', accuracy: event.endYearAccuracy, note: event.endYearNote }] : []),
+  ]);
 }
 
 export function studyBookmarkButton(options: StudyBookmarkButtonOptions): string {

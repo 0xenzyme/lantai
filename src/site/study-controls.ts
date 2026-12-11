@@ -147,12 +147,18 @@ function createEmptyParagraph(text: string, linkHref?: string, linkText?: string
   return p;
 }
 
+function buildTextAction(label: string): HTMLButtonElement {
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.className = 'lt-study-text-action';
+  button.textContent = label;
+  return button;
+}
+
+/** 一组对比一行：组合名链到对比台，后面是人数与保存日期，移除靠右。 */
 function buildComparisonItem(comp: SavedComparison): HTMLLIElement {
   const li = document.createElement('li');
   li.className = 'lt-study-comparison-card';
-
-  const copy = document.createElement('div');
-  copy.className = 'lt-study-comparison-copy';
 
   const titleLink = document.createElement('a');
   titleLink.className = 'lt-study-comparison-title';
@@ -163,55 +169,39 @@ function buildComparisonItem(comp: SavedComparison): HTMLLIElement {
 
   const meta = document.createElement('p');
   meta.className = 'lt-data lt-study-comparison-meta';
-  meta.textContent = `${comp.people.length} 位人物 · ${comp.labels.join('、')} · 保存于 ${formatSavedDate(comp.savedAt)}`;
-
-  copy.append(titleLink, meta);
+  meta.textContent = `${comp.people.length} 位人物 · 保存于 ${formatSavedDate(comp.savedAt)}`;
 
   const actions = document.createElement('div');
   actions.className = 'lt-study-item-actions';
-
-  const openLink = document.createElement('a');
-  openLink.className = 'lt-button lt-button-secondary';
-  openLink.href = compareHref;
-  openLink.setAttribute('data-site-link', '');
-  openLink.textContent = '打开对比';
-
-  const removeBtn = document.createElement('button');
-  removeBtn.type = 'button';
-  removeBtn.className = 'lt-button lt-button-secondary lt-study-remove-btn';
+  const removeBtn = buildTextAction('移除');
   removeBtn.setAttribute('data-study-remove-compare', comp.id);
-  removeBtn.textContent = '移除';
 
-  actions.append(openLink, removeBtn);
-  li.append(copy, actions);
+  li.append(titleLink, meta, actions);
+  actions.append(removeBtn);
   return li;
 }
 
+/** 一条收藏一行：类型、标题与副题、收藏日期，取消收藏靠右。 */
 function buildBookmarkItem(item: StudyBookmark): HTMLLIElement {
   const li = document.createElement('li');
   li.className = 'lt-study-bookmark-card';
 
+  const kind = document.createElement('span');
+  kind.className = 'lt-study-bookmark-kind';
+  kind.textContent = KIND_LABELS[item.kind];
+
   const copy = document.createElement('div');
   copy.className = 'lt-study-bookmark-copy';
-
-  const head = document.createElement('div');
-  head.className = 'lt-study-bookmark-head';
-
-  const badge = document.createElement('span');
-  badge.className = 'lt-tag';
-  badge.textContent = KIND_LABELS[item.kind];
 
   const link = document.createElement('a');
   link.className = 'lt-study-bookmark-title';
   link.href = item.href;
   link.setAttribute('data-site-link', '');
   link.textContent = item.title;
-
-  head.append(badge, link);
-  copy.append(head);
+  copy.append(link);
 
   if (item.subtitle) {
-    const sub = document.createElement('p');
+    const sub = document.createElement('span');
     sub.className = 'lt-study-bookmark-subtitle';
     sub.textContent = item.subtitle;
     copy.append(sub);
@@ -220,21 +210,16 @@ function buildBookmarkItem(item: StudyBookmark): HTMLLIElement {
   const date = document.createElement('span');
   date.className = 'lt-data lt-study-bookmark-date';
   date.textContent = `收藏于 ${formatSavedDate(item.savedAt)}`;
-  copy.append(date);
 
   const actions = document.createElement('div');
   actions.className = 'lt-study-item-actions';
-
-  const removeBtn = document.createElement('button');
-  removeBtn.type = 'button';
-  removeBtn.className = 'lt-button lt-button-secondary lt-study-remove-btn';
+  const removeBtn = buildTextAction('取消收藏');
   removeBtn.setAttribute('data-study-remove-bookmark', '');
   removeBtn.setAttribute('data-bookmark-kind', item.kind);
   removeBtn.setAttribute('data-bookmark-id', item.id);
-  removeBtn.textContent = '取消收藏';
-
   actions.append(removeBtn);
-  li.append(copy, actions);
+
+  li.append(kind, copy, date, actions);
   return li;
 }
 

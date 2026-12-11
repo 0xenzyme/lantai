@@ -1,21 +1,21 @@
 import type { CollectionSummary, EventRecord, PlaceDetail, PlaceKind, PlaceSummary } from '../types';
 import { pageBanner } from './banner';
 import {
-  linkedProse,
-  accuracyNote,
-  entityLink,
+  credibilityBadge,
+  detailMeta,
   eventDates,
-  eventType,
+  linkedProse,
   relatedReading,
   sectionHeading,
   studyBookmarkButton,
 } from './components';
-import { collectionCategoryName, loadPlace, type SiteLibrary } from './data';
+import { collectionEntry } from './collections-directory';
+import { loadPlace, type SiteLibrary } from './data';
+import { eventRow } from './detail-rows';
 import { directoryFacetRow, directoryFrame } from './directory-frame';
 import { pageRange, parseDirectoryQuery, searchScore } from './discovery-state';
 import { referenceDirectoryEntry } from './reference-directory';
 import { escapeHtml } from './escape';
-import { icon } from './icons';
 import { renderPlaceMap } from './place-map';
 import { renderPlaceRoster } from './place-roster';
 
@@ -195,52 +195,41 @@ function renderMapSection(place: PlaceDetail, places: PlaceSummary[]): string {
         `<a href="/places/${encodeURIComponent(item.id)}" data-site-link>${escapeHtml(item.name)}<span class="lt-data">${escapeHtml(item.modernName)}</span></a>`,
     )
     .join('');
-  return `<section class="lt-section lt-detail-card lt-place-map-section" aria-labelledby="place-map-title">
-    ${sectionHeading('空间形势', {
-      id: 'place-map-title',
-      description: '以现代经纬度示意全站地名与当前地的相对位置；相邻地名可继续跳转。',
-    })}
-    ${html}
-    ${nearbyLinks ? `<div class="lt-place-nearby"><span class="lt-place-nearby-label">邻近地名：</span>${nearbyLinks}</div>` : ''}
-  </section>`;
+  return `<section class="lt-section lt-place-map-section" aria-labelledby="place-map-title"><h2 id="place-map-title">空间形势</h2>${html}${nearbyLinks ? `<p class="lt-place-nearby"><span>邻近地名</span> ${nearbyLinks}</p>` : ''}</section>`;
 }
 
 function renderEraRoles(place: PlaceDetail, library: SiteLibrary): string {
   const roles = place.eraRoles ?? [];
-  return `<section class="lt-section lt-detail-card lt-place-roles-section" aria-labelledby="place-roles-title">
-    ${sectionHeading('历代角色与简介', { id: 'place-roles-title' })}
-    <p class="lt-prose">${linkedProse(place, 'summary', place.summary)}</p>
-    ${
-      roles.length
-        ? `<ol class="lt-place-era-roles">${roles
-            .map(
-              (item, i) =>
-                `<li><a class="lt-tag" href="/eras/${encodeURIComponent(item.era)}" data-site-link data-era-id="${escapeHtml(item.era)}">${escapeHtml(dynastyLabel(library, item.era))}</a><span>${linkedProse(place, `role:${i}`, item.label)}</span></li>`,
-            )
-            .join('')}</ol>`
-        : ''
-    }
-  </section>`;
+  return `<section class="lt-section lt-place-roles-section" aria-labelledby="place-roles-title"><h2 id="place-roles-title">历代角色</h2>${
+    roles.length
+      ? `<p class="lt-place-era-roles">${roles
+          .map(
+            (item, i) =>
+              `<span><a href="/eras/${encodeURIComponent(item.era)}" data-site-link data-era-id="${escapeHtml(item.era)}">${escapeHtml(dynastyLabel(library, item.era))}</a>${linkedProse(place, `role:${i}`, item.label)}</span>`,
+          )
+          .join('<span class="lt-meta-sep" aria-hidden="true">·</span>')}</p>`
+      : '<p class="lt-section-note">尚未整理历代角色。</p>'
+  }</section>`;
 }
 
 function renderEventItem(event: EventRecord): string {
-  const firstParagraph = event.desc?.split('\n')[0]?.trim();
   const yearHref = event.year !== 0 ? `/year/${event.year}` : '/year';
-  return `<li class="lt-place-event-item">
-    <div class="lt-place-event-year-col">
-      <a class="lt-place-year-link" href="${yearHref}" data-site-link>${escapeHtml(eventDates(event))}</a>
-    </div>
-    <div class="lt-place-event-body">
-      <div class="lt-place-event-heading">
-        ${entityLink('event', event.id, event.display || event.name, 'lt-place-event-title')}
-        ${eventType(event)}
-        ${event.place ? `<span class="lt-data lt-place-event-spot">${escapeHtml(event.place)}</span>` : ''}
-      </div>
-      ${accuracyNote(event.yearAccuracy, event.yearNote)}
-      ${firstParagraph ? `<p class="lt-place-event-desc">${linkedProse(event, 'desc', firstParagraph)}</p>` : ''}
-      ${event.result ? `<p class="lt-place-event-result"><strong>结果：</strong>${linkedProse(event, 'result', event.result)}</p>` : ''}
-    </div>
-  </li>`;
+  const dates = escapeHtml(eventDates(event));
+  const dateHtml =
+    yearHref === '/year'
+      ? `<span>${dates}</span>`
+      : `<a class="lt-place-year-link" href="${yearHref}" data-site-link>${dates}</a>`;
+  // 年份档位跟在年代下面，有注记时档位本身就是展开项。
+  const badge = event.yearAccuracy && event.yearAccuracy !== 'unknown' ? credibilityBadge(event.yearAccuracy) : '';
+  const note = !event.yearNote
+    ? badge
+    : `<details class="lt-year-note"><summary>${badge || '年份说明'}</summary><p>${escapeHtml(event.yearNote)}</p></details>`;
+  return `<li class="lt-place-event-item">${eventRow(event, {
+    dateHtml: `${dateHtml}${note ? `<span class="lt-place-event-accuracy">${note}</span>` : ''}`,
+    titleClass: 'lt-place-event-title',
+    excerpt: true,
+    result: true,
+  })}</li>`;
 }
 
 const PLACE_EVENTS_PAGE_SIZE = 20;
@@ -257,32 +246,41 @@ function renderEventsSection(place: PlaceDetail, activeEra: string): string {
   for (const ref of place.people) {
     for (const id of ref.eraIds ?? []) peopleCounts.set(id, (peopleCounts.get(id) ?? 0) + 1);
   }
+  const choice = (href: string, label: string, count: string, current: boolean) =>
+    `<a class="lt-facet-choice" href="${href}" data-site-link${current ? ' aria-current="page"' : ''}><span>${escapeHtml(label)}</span> <small>${escapeHtml(count)}</small></a>`;
+  const base = `/places/${encodeURIComponent(place.id)}`;
   const chips =
     place.eraBreakdown.length > 0
-      ? `<nav class="lt-collection-chips lt-place-era-chips" aria-label="按时期筛选事件与人物">
-          <a href="/places/${encodeURIComponent(place.id)}#place-events-title" data-site-link ${!activeEra ? 'aria-current="page"' : ''}>全部时期 <span class="lt-chip-count">${place.eventRecords.length} 条 · ${place.people.length} 人</span></a>
-          ${place.eraBreakdown
-            .map(
-              (item) =>
-                `<a href="/places/${encodeURIComponent(place.id)}?era=${encodeURIComponent(item.eraId)}#place-events-title" data-site-link ${activeEra === item.eraId ? 'aria-current="page"' : ''}>${escapeHtml(item.eraName)} <span class="lt-chip-count">${item.eventCount} 条 · ${peopleCounts.get(item.eraId) ?? 0} 人</span></a>`,
-            )
-            .join('')}
-        </nav>`
+      ? `<nav class="lt-place-era-chips" aria-label="按时期筛选事件与人物">${choice(
+          `${base}#place-events-title`,
+          '全部时期',
+          `${place.eventRecords.length} 条 · ${place.people.length} 人`,
+          !activeEra,
+        )}${place.eraBreakdown
+          .map((item) =>
+            choice(
+              `${base}?era=${encodeURIComponent(item.eraId)}#place-events-title`,
+              item.eraName,
+              `${item.eventCount} 条 · ${peopleCounts.get(item.eraId) ?? 0} 人`,
+              activeEra === item.eraId,
+            ),
+          )
+          .join('')}</nav>`
       : '';
-  return `<section class="lt-section lt-detail-card lt-place-events-section" data-reading-links aria-labelledby="place-events-title">
+  const rows = (events: EventRecord[]) =>
+    `<ol class="lt-event-rows lt-place-event-timeline">${events.map(renderEventItem).join('')}</ol>`;
+  return `<section class="lt-section lt-place-events-section" data-reading-links aria-labelledby="place-events-title">
     ${sectionHeading('一城千年事件脉络', {
       id: 'place-events-title',
-      description: place.eraBreakdown.length ? '按时期查看在此发生的事件，以及名录中同时代的人物。' : undefined,
       href: place.people.length ? '#place-people-title' : undefined,
       linkLabel: activeEra ? '查看同期人物' : '查看人物名录',
-      iconId: 'arrow-right',
     })}
     ${chips}
     ${
       filtered.length
-        ? `<ol class="lt-place-event-timeline">${filtered.slice(0, PLACE_EVENTS_PAGE_SIZE).map(renderEventItem).join('')}</ol>${
+        ? `${rows(filtered.slice(0, PLACE_EVENTS_PAGE_SIZE))}${
             filtered.length > PLACE_EVENTS_PAGE_SIZE
-              ? `<details class="lt-chips-more lt-place-events-more" data-disclosure="more-events"><summary>展开其余 ${filtered.length - PLACE_EVENTS_PAGE_SIZE} 条事件</summary><ol class="lt-place-event-timeline">${filtered.slice(PLACE_EVENTS_PAGE_SIZE).map(renderEventItem).join('')}</ol></details>`
+              ? `<details class="lt-place-events-more" data-disclosure="more-events"><summary>展开其余 ${filtered.length - PLACE_EVENTS_PAGE_SIZE} 条事件</summary>${rows(filtered.slice(PLACE_EVENTS_PAGE_SIZE))}</details>`
               : ''
           }`
         : '<p class="lt-empty">当前筛选下暂未收录关联事件。</p>'
@@ -290,32 +288,22 @@ function renderEventsSection(place: PlaceDetail, activeEra: string): string {
   </section>`;
 }
 
-function renderCollectionCard(collection: CollectionSummary, library: SiteLibrary): string {
-  const category = collectionCategoryName(library, collection.category);
-  const views = (collection as CollectionSummary & { views?: string[] }).views;
-  const hasRoute = Array.isArray(views) && views.includes('route');
-  return `<article class="lt-place-collection-card">
-    <div class="lt-tags"><span class="lt-tag">${escapeHtml(category)}</span><span class="lt-data">${collection.memberCount} 位人物</span></div>
-    <h3><a href="/collections/${encodeURIComponent(collection.id)}" data-site-link>${escapeHtml(collection.name)}</a></h3>
-    <p>${linkedProse(collection, 'summary', collection.summary)}</p>
-    <div class="lt-place-collection-actions">
-      <a href="/collections/${encodeURIComponent(collection.id)}" data-site-link>进入群像 ${icon('arrow-up-right')}</a>
-      ${hasRoute ? `<a href="/collections/${encodeURIComponent(collection.id)}?tab=route" data-site-link>直达历史路线 ${icon('arrow-right')}</a>` : ''}
-    </div>
-  </article>`;
-}
-
 function renderCollectionsSection(place: PlaceDetail, library: SiteLibrary): string {
   if (!place.collectionRecords.length) return '';
-  return `<section class="lt-section lt-detail-card lt-place-collections-section" aria-labelledby="place-collections-title">
-    ${sectionHeading('相关群像', {
-      id: 'place-collections-title',
-      description: '包含此地历史路线节点或关联事件的专题群像。',
-    })}
-    <div class="lt-place-collections-grid">${place.collectionRecords
-      .map((collection) => renderCollectionCard(collection, library))
-      .join('')}</div>
-  </section>`;
+  return `<section class="lt-section lt-place-collections-section" aria-labelledby="place-collections-title"><h2 id="place-collections-title">相关群像</h2><div class="lt-collection-roster lt-collection-roster-list"><div class="lt-collection-roster-columns" aria-hidden="true"><span>群像</span><span>主题与时代</span><span>简介</span></div>${place.collectionRecords
+    .map((collection) => {
+      const views = (collection as CollectionSummary & { views?: string[] }).views;
+      const route = Array.isArray(views) && views.includes('route');
+      return collectionEntry(
+        collection,
+        library,
+        undefined,
+        route
+          ? `<a href="/collections/${encodeURIComponent(collection.id)}?tab=route" data-site-link>历史路线</a>`
+          : '',
+      );
+    })
+    .join('')}</div></section>`;
 }
 
 export function renderPlaceDetail(place: PlaceDetail, library: SiteLibrary, search: string): string {
@@ -324,44 +312,42 @@ export function renderPlaceDetail(place: PlaceDetail, library: SiteLibrary, sear
   const activeEra = era?.eraId ?? '';
   const people = era ? place.people.filter((ref) => ref.eraIds?.includes(era.eraId)) : place.people;
   const invalidEra = requestedEra !== null && requestedEra !== '' && !activeEra;
-  const aliasesLine = place.aliases.length
-    ? `<p class="lt-place-hero-aliases"><span>历史别名：</span>${place.aliases.map(escapeHtml).join('、')}</p>`
-    : '';
+  const eraLabel = era ? `${era.eraName} · ` : '';
   const hero = pageBanner({
     image: 'places',
     title: place.name,
-    subtitle: place.modernName,
+    subtitle: place.summary,
+    subtitleLinks: place.proseLinks?.summary,
     breadcrumb: `<div class="lt-detail-breadcrumb"><a class="lt-detail-return" href="/places" data-return-fallback="/places">← 返回地名目录</a><nav aria-label="面包屑"><ol><li><a href="/" data-site-link>首页</a></li><li><a href="/places" data-site-link>一城千年</a></li><li aria-current="page">${escapeHtml(place.name)}</li></ol></nav></div>`,
-    body: `<div class="lt-place-hero-meta">
-      <div class="lt-tags">
-        <span class="lt-tag">${escapeHtml(PLACE_KIND_NAMES[place.kind])}</span>
-        <span class="lt-tag">${escapeHtml(place.region)}</span>
-        <a class="lt-tag lt-place-stat-tag" href="#place-events-title">${era ? escapeHtml(era.eraName) + ' · ' : ''}${era?.eventCount ?? place.eventCount} 条事件</a>
-        <a class="lt-tag lt-place-stat-tag lt-place-roster-jump" href="#place-people-title">${era ? escapeHtml(era.eraName) + ' · ' : ''}${people.length} 位人物 ${icon('arrow-right')}</a>
-      </div>
-      ${aliasesLine}
-      <div class="lt-study-hero-actions">${studyBookmarkButton({
-        kind: 'place',
-        id: place.id,
-        title: place.name,
-        href: `/places/${encodeURIComponent(place.id)}`,
-        subtitle: [place.modernName, PLACE_KIND_NAMES[place.kind]].filter(Boolean).join(' · '),
-      })}</div>
-    </div>`,
-    tone: 'paper',
+    body: detailMeta([
+      escapeHtml(place.modernName),
+      escapeHtml(PLACE_KIND_NAMES[place.kind]),
+      escapeHtml(place.region),
+      `<a href="#place-events-title" data-site-link>${escapeHtml(eraLabel)}${era?.eventCount ?? place.eventCount} 条事件</a>`,
+      `<a class="lt-place-roster-jump" href="#place-people-title" data-site-link>${escapeHtml(eraLabel)}${people.length} 位人物</a>`,
+      place.aliases.length
+        ? `<span class="lt-place-hero-aliases">历史别名 ${place.aliases.map(escapeHtml).join('、')}</span>`
+        : '',
+    ]),
+    actions: studyBookmarkButton({
+      kind: 'place',
+      id: place.id,
+      title: place.name,
+      href: `/places/${encodeURIComponent(place.id)}`,
+      subtitle: [place.modernName, PLACE_KIND_NAMES[place.kind]].filter(Boolean).join(' · '),
+    }),
+    compact: true,
   });
 
-  return `<main class="lt-page lt-place-detail-page" id="main-content" tabindex="-1" data-study-footprint-bucket="places" data-study-footprint-id="${escapeHtml(place.id)}">
+  return `<main class="lt-page lt-place-detail-page lt-detail-page" id="main-content" tabindex="-1" data-study-footprint-bucket="places" data-study-footprint-id="${escapeHtml(place.id)}">
     ${invalidEra ? '<aside class="lt-notice" role="status">无法识别指定的时期参数，已显示全部时期。</aside>' : ''}
-    <div class="lt-place-hero lt-detail-hero">${hero}</div>
-    <div class="lt-place-detail-stack">
-      ${renderMapSection(place, library.places ?? [])}
-      ${renderEraRoles(place, library)}
-      ${renderEventsSection(place, activeEra)}
-      ${relatedReading(place.relatedPaths)}
-      ${renderPlaceRoster(people, place, era?.eraName)}
-      ${renderCollectionsSection(place, library)}
-    </div>
+    <div class="lt-place-hero">${hero}</div>
+    ${renderMapSection(place, library.places ?? [])}
+    ${renderEraRoles(place, library)}
+    ${renderEventsSection(place, activeEra)}
+    ${relatedReading(place.relatedPaths)}
+    ${renderPlaceRoster(people, place, era?.eraName)}
+    ${renderCollectionsSection(place, library)}
   </main>`;
 }
 

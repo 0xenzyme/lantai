@@ -21,13 +21,6 @@
   color: #9e3b33 !important;
 }
 
-.lt-person-page .lt-study-bookmark-btn {
-  width: 100%;
-  margin-top: 8px;
-  text-align: center;
-}
-
-.lt-event-page .lt-event-banner-actions,
 .lt-year-snapshot-page .lt-page-banner-actions {
   flex-wrap: wrap;
 }
@@ -42,10 +35,9 @@
   line-height: 1.5;
 }
 
+/* 列传的收藏按钮在横幅操作区，提示换到按钮下一行。 */
 .lt-person-page .lt-study-inline-note {
-  justify-content: center;
   width: 100%;
-  margin-top: 6px;
 }
 
 .lt-study-inline-note a {
@@ -79,15 +71,27 @@
 
 /* ---------- /study 页面整体与反馈 ---------- */
 
-.lt-study-page {
-  display: grid;
-  gap: 24px;
+/* 书房：各分区平铺，足迹、收藏、对比都是一个条目一行。 */
+.lt-study-page .lt-page-banner-art {
+  object-position: right center;
 }
 
+.lt-study-page > .lt-notice {
+  margin: 16px 0;
+}
+
+.lt-study-page .lt-study-banner-actions > .lt-button {
+  min-height: 38px;
+  padding: 6px 14px;
+}
+
+/* 备份按钮与分区标题同排，窄屏才独占一行。 */
 .lt-study-banner-actions {
   display: flex;
+  flex: 1 1 auto;
   flex-wrap: wrap;
-  gap: 10px;
+  align-items: center;
+  gap: 10px 12px;
 }
 
 .lt-study-storage-notice {
@@ -112,34 +116,31 @@
 
 /* ---------- 1. 探索足迹总览 ---------- */
 
+/* 足迹：五个栏目排成一行，窄屏折行；每个栏目的名称与计数在上，进度条在下。 */
 .lt-study-footprints-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 14px;
-  margin-top: 16px;
+  grid-template-columns: repeat(auto-fit, minmax(196px, 1fr));
+  gap: 14px 28px;
+  margin-top: 4px;
 }
 
 .lt-study-footprint-card {
   display: grid;
+  gap: 8px;
   min-width: 0;
-  gap: 10px;
-  padding: 16px;
-  border: 1px solid var(--lt-border-subtle);
-  border-radius: 10px;
-  background: var(--lt-paper);
 }
 
 .lt-study-footprint-head {
   display: flex;
+  flex-wrap: wrap;
   align-items: baseline;
   justify-content: space-between;
-  gap: 8px;
+  gap: 0 12px;
 }
 
 .lt-study-footprint-head h3 {
   margin: 0;
-  font-family: var(--font-serif);
-  font-size: 18px;
+  font: 700 17px/1.5 var(--font-serif);
 }
 
 .lt-study-footprint-head h3 a {
@@ -161,73 +162,66 @@
 }
 
 .lt-study-footprint-count {
-  color: #9e3b33;
+  color: var(--lt-ink-secondary);
   font-size: 14px;
-  font-weight: 700;
+  font-variant-numeric: tabular-nums;
   white-space: nowrap;
-}
-
-.lt-study-footprint-start {
-  min-height: 36px;
 }
 
 .lt-study-progress-track {
   overflow: hidden;
-  height: 8px;
-  border-radius: 999px;
+  height: 4px;
+  border-radius: 2px;
   background: var(--lt-surface-sunken);
 }
 
 .lt-study-progress-fill {
   height: 100%;
-  border-radius: 999px;
-  background: linear-gradient(90deg, #9e3b33, var(--lt-accent));
+  border-radius: 2px;
+  background: var(--lt-accent);
   transition: width 220ms ease;
 }
 
-/* ---------- 2. 已保存对比轴 & 3. 收藏夹 ---------- */
+/* ---------- 2. 已保存对比 & 3. 收藏夹：一条一行 ---------- */
 
 .lt-study-comparison-list,
 .lt-study-bookmark-list {
-  margin-top: 16px;
+  margin-top: 4px;
 }
 
 .lt-study-comparison-items,
 .lt-study-bookmark-items {
   display: grid;
-  gap: 12px;
   margin: 0;
   padding: 0;
+  border-top: 1px solid var(--lt-border-subtle);
   list-style: none;
 }
 
-.lt-study-comparison-card,
-.lt-study-bookmark-card {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px 18px;
-  padding: 16px;
-  border: 1px solid var(--lt-border-subtle);
-  border-radius: 10px;
-  background: var(--lt-paper);
+.lt-study-comparison-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) max-content max-content;
+  grid-template-areas: 'title meta actions';
+  align-items: baseline;
+  gap: 0 16px;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--lt-border-subtle);
 }
 
-.lt-study-comparison-copy,
-.lt-study-bookmark-copy {
+.lt-study-bookmark-card {
   display: grid;
-  min-width: 0;
-  flex: 1 1 280px;
-  gap: 6px;
+  grid-template-columns: 5em minmax(0, 1fr) max-content max-content;
+  grid-template-areas: 'kind copy date actions';
+  align-items: baseline;
+  gap: 0 16px;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--lt-border-subtle);
 }
 
 .lt-study-comparison-title,
 .lt-study-bookmark-title {
   color: var(--lt-ink);
-  font-family: var(--font-serif);
-  font-size: 19px;
-  font-weight: 700;
+  font: 700 17px/1.5 var(--font-serif);
   text-decoration: none;
   overflow-wrap: anywhere;
 }
@@ -238,80 +232,112 @@
   text-decoration: underline;
 }
 
-.lt-study-bookmark-head {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 8px 10px;
+.lt-study-comparison-title {
+  grid-area: title;
 }
 
-.lt-study-comparison-meta,
+.lt-study-comparison-meta {
+  grid-area: meta;
+  white-space: nowrap;
+}
+
+.lt-study-bookmark-kind {
+  grid-area: kind;
+  color: var(--lt-ink-secondary);
+  font-size: 14px;
+}
+
+.lt-study-bookmark-copy {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 2px 10px;
+  grid-area: copy;
+  min-width: 0;
+}
+
 .lt-study-bookmark-subtitle,
 .lt-study-bookmark-date {
   margin: 0;
   color: var(--lt-ink-secondary);
-  font-size: 13px;
+  font-size: 14px;
   line-height: 1.55;
   overflow-wrap: anywhere;
+}
+
+.lt-study-bookmark-date {
+  grid-area: date;
+  white-space: nowrap;
 }
 
 .lt-study-item-actions {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 8px;
+  gap: 0 16px;
+  grid-area: actions;
 }
 
-.lt-study-remove-btn {
-  min-height: 36px;
-  padding: 6px 12px;
-  font-size: 13px;
+/* 移除、取消收藏是文字按钮，一行里不出现成列的方框。 */
+.lt-study-text-action {
+  display: inline-flex;
+  align-items: center;
+  min-height: 32px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--lt-link);
+  font: inherit;
+  font-size: 14px;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.lt-study-text-action:hover {
+  color: var(--lt-accent-hover);
 }
 
 .lt-study-bookmark-count {
-  margin-left: 8px;
+  margin-left: 6px;
   color: var(--lt-ink-secondary);
   font-family: var(--font-sans);
   font-size: 14px;
-  font-weight: 500;
+  font-weight: 400;
 }
 
+/* 类型筛选：文字按钮，当前项加深，不包胶囊。 */
 .lt-study-filter-bar {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
-  margin-top: 14px;
+  gap: 2px 3px;
+  margin-top: 4px;
 }
 
 .lt-study-filter-btn {
   display: inline-flex;
-  align-items: center;
-  min-height: 36px;
-  padding: 6px 14px;
-  border: 1px solid var(--lt-border);
-  border-radius: 999px;
-  background: var(--lt-paper);
-  color: var(--lt-ink-secondary);
+  align-items: baseline;
+  min-height: 31px;
+  padding: 5px 8px;
+  border: 0;
+  border-radius: 5px;
+  background: none;
+  color: var(--lt-ink);
   font: inherit;
-  font-size: 13.5px;
-  font-weight: 600;
+  font-size: 14px;
   cursor: pointer;
-  transition:
-    border-color 140ms ease,
-    background-color 140ms ease,
-    color 140ms ease;
 }
 
 .lt-study-filter-btn:hover {
-  border-color: var(--lt-accent-hover);
-  color: var(--lt-ink);
+  background: var(--lt-surface-sunken);
 }
 
 .lt-study-filter-btn[aria-pressed='true'],
 .lt-study-filter-btn.is-active {
-  border-color: #9e3b33;
-  background: #9e3b33;
-  color: #fcf9f2;
+  background: var(--lt-wood);
+  color: var(--lt-wood-text);
+  font-weight: 650;
 }
 
 .lt-study-empty a {
@@ -321,21 +347,22 @@
 
 /* ---------- 4. 清空本地书房安全区 ---------- */
 
-.lt-study-danger-zone {
-  border-style: solid;
-}
-
+/* 清空与备份同排，隔开一段距离；点过一次后变红要求再点一次确认。 */
 .lt-study-clear-actions {
-  display: flex;
+  display: inline-flex;
   flex-wrap: wrap;
-  gap: 10px;
-  margin-top: 14px;
+  align-items: center;
+  gap: 0 16px;
+  margin-inline-start: auto;
 }
 
 .lt-study-clear-btn[data-confirm-armed='true'] {
-  border-color: var(--lt-error);
-  background: var(--lt-error);
-  color: #fcf9f2 !important;
+  color: var(--lt-error);
+  font-weight: 700;
+}
+
+.lt-study-clear-btn[data-confirm-armed='true']:hover {
+  color: var(--lt-error);
 }
 
 /* ---------- 分享卡预览与导出 <dialog> ---------- */
@@ -420,13 +447,30 @@
 /* ---------- 响应式断点 ---------- */
 
 @media (max-width: 720px) {
-  .lt-study-footprints-grid {
-    grid-template-columns: minmax(0, 1fr);
+  /* 窄屏上收藏折成两行：类型与标题在上，日期与取消收藏在下。 */
+  .lt-study-bookmark-card {
+    grid-template-columns: max-content minmax(0, 1fr) max-content;
+    grid-template-areas:
+      'kind copy copy'
+      '. date actions';
+    row-gap: 2px;
   }
 
-  .lt-study-comparison-card,
-  .lt-study-bookmark-card {
-    padding: 14px;
+  .lt-study-comparison-card {
+    grid-template-columns: minmax(0, 1fr) max-content;
+    grid-template-areas:
+      'title actions'
+      'meta actions';
+    row-gap: 2px;
+  }
+
+  .lt-study-banner-actions {
+    flex-basis: 100%;
+  }
+
+  .lt-study-clear-actions {
+    flex-basis: 100%;
+    margin-inline-start: 0;
   }
 
   .lt-share-dialog {

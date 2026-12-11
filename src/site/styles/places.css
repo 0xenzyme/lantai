@@ -1,303 +1,130 @@
-/* Wave 3: 空间与地缘脉络（一城千年目录与详情、群像历史路线 SVG、搜索与事件空间入口） */
+/* Wave 3: 空间与地缘脉络（一城千年目录与详情、群像历史路线 SVG） */
 
-/* ---------- 首页共时/空间三栏入口 ---------- */
+/* ---------- 「一城千年」详情页 (/places/:id)：页头收纳今地与别称，事件与人物逐条成行 ---------- */
 
-/* ---------- 搜索「一城千年」直达面板 ---------- */
-
-.lt-search-place-jump {
-  margin-top: 20px;
-  padding: 20px;
-  border: 1px solid var(--lt-border);
-  border-radius: 12px;
-  background: var(--lt-surface);
+.lt-place-detail-page > .lt-notice {
+  margin: 16px 0;
 }
 
-.lt-search-place-jump h2 {
-  display: flex;
-  align-items: baseline;
-  gap: 8px;
-  margin: 0 0 14px;
-  font-size: 20px;
+.lt-place-detail-page .lt-page-banner-art {
+  object-position: right center;
 }
 
-.lt-search-place-jump h2 span {
+.lt-place-detail-page .lt-place-hero-aliases {
   color: var(--lt-ink-secondary);
-  font-family: var(--font-sans);
-  font-size: 14px;
 }
 
-.lt-search-place-jump-list {
-  display: grid;
-  gap: 12px;
+/* 历代角色：朝代链接与角色文字连成一段。 */
+.lt-place-era-roles {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.9;
 }
 
-.lt-search-place-jump-card {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px 20px;
-  padding: 14px 16px;
-  border: 1px solid var(--lt-border-subtle);
-  border-radius: 10px;
-  background: var(--lt-paper);
-}
-
-.lt-search-place-jump-copy {
-  display: grid;
-  min-width: 0;
-  gap: 6px;
-}
-
-.lt-search-place-jump-head {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 8px;
-}
-
-.lt-search-place-jump-title {
-  color: var(--lt-ink);
-  font-family: var(--font-serif);
-  font-size: 19px;
-  font-weight: 700;
+.lt-place-era-roles a {
+  color: var(--lt-link);
+  font-weight: 600;
   text-decoration: none;
 }
 
-.lt-search-place-jump-title:hover {
-  color: var(--lt-link);
+.lt-place-era-roles a:hover {
   text-decoration: underline;
 }
 
-.lt-search-place-jump-copy .lt-data {
-  margin: 0;
-  color: var(--lt-ink-secondary);
-}
-
-/* ---------- 事件详情地点跳转链接 ---------- */
-
-.lt-event-place-links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin-top: 8px;
-}
-
-.lt-event-place-link {
-  display: inline-flex;
-  align-items: center;
-  min-height: 30px;
-  padding: 2px 10px;
-  border: 1px solid var(--lt-accent);
-  border-radius: 999px;
-  background: color-mix(in srgb, var(--lt-accent) 12%, var(--lt-surface));
-  color: var(--lt-link);
-  font-size: 13px;
-  font-weight: 600;
-  text-decoration: none;
-}
-
-.lt-event-place-link:hover {
-  border-color: var(--lt-accent-hover);
-  background: color-mix(in srgb, var(--lt-accent) 22%, var(--lt-surface));
-}
-
-.lt-chip-count {
-  margin-left: 4px;
-  color: var(--lt-ink-secondary);
-  font-size: 12px;
-  font-weight: 400;
-}
-
-/* ---------- 「一城千年」详情页 (/places/:id) ---------- */
-
-.lt-place-detail-page > .lt-notice {
-  margin-bottom: 16px;
-}
-
-.lt-place-hero.lt-detail-hero {
-  overflow: hidden;
-  margin: 0 0 28px;
-  border: 1px solid var(--lt-border);
-  border-radius: 12px;
-  background: var(--lt-surface);
-  box-shadow: 0 8px 24px rgb(53 37 25 / 5%);
-}
-
-.lt-place-hero.lt-detail-hero .lt-page-banner {
-  margin: 0;
-  border: 0;
-  background: var(--lt-surface);
-}
-
-.lt-place-hero-meta {
-  display: grid;
-  gap: 10px;
-}
-
-.lt-place-stat-tag {
-  border-color: var(--lt-accent);
-  background: color-mix(in srgb, var(--lt-accent) 12%, var(--lt-surface));
-  color: var(--lt-ink);
-}
-
-.lt-place-hero-aliases {
-  margin: 0;
-  color: var(--lt-ink-secondary);
-  font-size: 14px;
-  line-height: 1.6;
-}
-
-.lt-place-hero-aliases span {
-  color: var(--lt-ink);
-  font-weight: 600;
-}
-
-.lt-place-detail-stack {
-  display: grid;
-  gap: 24px;
-}
-
-.lt-place-era-roles {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 10px;
-  margin: 16px 0 0;
-  padding: 0;
-  list-style: none;
-}
-
-.lt-place-era-roles li {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 8px;
-  padding: 10px 12px;
-  border: 1px solid var(--lt-border-subtle);
-  border-radius: 8px;
-  background: var(--lt-paper);
-}
-
-.lt-place-era-roles li > .lt-tag {
-  text-decoration: none;
-}
-
-.lt-place-era-roles li span {
-  color: var(--lt-ink);
-  font-size: 14px;
-  font-weight: 600;
-}
-
+/* 时期筛选：文字按钮带计数，当前项加深。 */
 .lt-place-era-chips {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
-  margin: 12px 0 20px;
+  gap: 2px 3px;
+  margin: 4px 0 8px;
 }
 
-.lt-place-era-chips a {
-  display: inline-flex;
-  align-items: center;
-  min-height: 36px;
-  padding: 6px 12px;
-  border: 1px solid var(--lt-border);
-  border-radius: 999px;
-  background: var(--lt-paper);
-  color: var(--lt-ink);
-  font-size: 13px;
-  text-decoration: none;
+.lt-place-nearby {
+  margin: 8px 0 0;
+  color: var(--lt-ink-secondary);
+  font-size: 14px;
+  line-height: 1.8;
 }
 
-.lt-place-era-chips a:hover {
-  border-color: var(--lt-accent-hover);
-  background: var(--lt-surface-sunken);
+.lt-place-nearby > span {
+  margin-inline-end: 5px;
 }
 
-.lt-place-era-chips a[aria-current='page'] {
-  border-color: var(--lt-accent);
-  background: color-mix(in srgb, var(--lt-accent) 22%, var(--lt-surface));
-  font-weight: 700;
+.lt-place-nearby a {
+  margin-inline-end: 12px;
+  color: var(--lt-link);
 }
 
-.lt-place-event-timeline {
-  display: grid;
-  gap: 14px;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
-.lt-place-event-item {
-  display: grid;
-  grid-template-columns: 150px minmax(0, 1fr);
-  gap: 12px 18px;
-  padding: 16px;
-  border: 1px solid var(--lt-border-subtle);
-  border-radius: 10px;
-  background: var(--lt-paper);
-}
-
-.lt-place-event-year-col {
-  padding-top: 2px;
+.lt-place-nearby .lt-data {
+  margin-inline-start: 6px;
 }
 
 .lt-place-year-link {
-  display: inline-flex;
-  align-items: center;
-  padding: 4px 10px;
-  border: 1px solid var(--lt-border);
-  border-radius: 6px;
-  background: var(--lt-surface);
   color: var(--lt-link);
-  font-size: 13px;
-  font-weight: 700;
+  font-weight: 600;
   text-decoration: none;
 }
 
 .lt-place-year-link:hover {
-  border-color: var(--lt-accent);
   text-decoration: underline;
 }
 
-.lt-place-event-body {
-  display: grid;
-  min-width: 0;
-  gap: 8px;
+/* 跨年事件的年代较长，年代一栏放宽；年份档位与说明叠在年代下面。 */
+.lt-place-events-section {
+  --lt-event-date-track: 176px;
 }
 
-.lt-place-event-heading {
+.lt-place-events-section .lt-event-row-date {
   display: flex;
   flex-wrap: wrap;
-  align-items: center;
-  gap: 8px 12px;
+  align-items: baseline;
+  gap: 2px 8px;
+  white-space: normal;
 }
 
-.lt-place-event-title {
-  font-family: var(--font-serif);
-  font-size: 18px;
-  font-weight: 700;
-}
-
-.lt-place-event-spot {
+.lt-place-event-accuracy {
+  display: inline-flex;
+  align-items: baseline;
   color: var(--lt-ink-secondary);
-}
-
-.lt-place-event-desc,
-.lt-place-event-result {
-  margin: 0;
-  color: var(--lt-ink);
   font-size: 14px;
-  line-height: 1.65;
+  font-weight: 400;
 }
 
-.lt-place-event-result {
+.lt-place-event-accuracy .lt-credibility-badge {
   color: var(--lt-ink-secondary);
 }
 
-.lt-place-roster-jump .lt-icon {
-  width: 14px;
-  height: 14px;
-  transform: rotate(90deg);
+.lt-place-event-accuracy .lt-year-note {
+  display: inline;
+  margin: 0;
+}
+
+.lt-place-event-accuracy .lt-year-note > summary {
+  display: inline;
+  min-height: 0;
+  padding: 0;
+  color: var(--lt-link);
+  cursor: pointer;
+}
+
+.lt-place-event-accuracy .lt-year-note > p {
+  flex-basis: 100%;
+  margin: 4px 0 0;
+  padding: 8px 12px;
+}
+
+/* 详情页的地图保持 760×560 的投影比例，整幅宽度收在九百像素内；目录页的整幅地图不变。 */
+.lt-place-detail-page .lt-place-map {
+  max-width: 920px;
+}
+
+.lt-place-events-more > summary {
+  display: inline-block;
+  min-height: 36px;
+  padding: 6px 0;
+  color: var(--lt-link);
+  font-size: 14px;
+  cursor: pointer;
 }
 
 #place-events-title,
@@ -305,132 +132,83 @@
   scroll-margin-top: calc(var(--lt-site-header-height) + 12px);
 }
 
-.lt-place-people-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 14px;
-  margin-top: 14px;
+/* 人物逐条成行：姓名与生卒、身份、在此的年份与事由、对比入口。 */
+.lt-place-people-rows {
+  margin-top: 8px;
+  border-block: 1px solid var(--lt-border-subtle);
 }
 
+.lt-place-people-columns,
 .lt-place-person-card {
-  display: flex;
-  min-width: 0;
-  flex-direction: column;
-  gap: 8px;
-  padding: 16px;
-  border: 1px solid var(--lt-border-subtle);
-  border-radius: 10px;
-  background: var(--lt-paper);
+  display: grid;
+  grid-template-columns: minmax(180px, 250px) minmax(0, 1.7fr) minmax(0, 1.5fr) max-content;
+  column-gap: 24px;
+  align-items: baseline;
+  padding: 8px 12px;
 }
 
-.lt-place-person-head {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: flex-start;
-  justify-content: space-between;
-  gap: 8px;
-}
-
-.lt-place-person-head h3 {
-  margin: 0;
-  font-family: var(--font-serif);
-  font-size: 18px;
-}
-
-.lt-place-person-head .lt-data {
-  margin: 3px 0 0;
-  color: var(--lt-ink-secondary);
-}
-
-.lt-place-person-title,
-.lt-place-person-sample {
-  margin: 0;
+.lt-place-people-columns {
+  padding-block: 7px;
+  background: var(--lt-surface-sunken);
   color: var(--lt-ink-secondary);
   font-size: 13px;
-  line-height: 1.55;
+  font-weight: 600;
+}
+
+.lt-place-person-card + .lt-place-person-card {
+  border-top: 1px solid var(--lt-border-subtle);
+}
+
+.lt-place-person-card > * {
+  min-width: 0;
+  margin: 0;
+}
+
+.lt-place-person-who {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 10px;
+}
+
+.lt-place-person-who h3 {
+  flex: 1 0 100%;
+  margin: 0;
+  font: 700 18px/1.5 var(--font-serif);
+}
+
+.lt-place-person-who > .lt-data {
+  color: var(--lt-ink-secondary);
+}
+
+.lt-place-person-note {
+  font-size: 15px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.lt-place-person-roles {
+  margin-inline-end: 10px;
+  color: var(--lt-ink);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.lt-place-person-sample {
+  color: var(--lt-ink-secondary);
+  font-size: 14px;
+  line-height: 1.5;
 }
 
 .lt-place-sample-year {
   color: var(--lt-link);
   font-weight: 600;
-  text-decoration: none;
-}
-
-.lt-place-sample-year:hover {
-  text-decoration: underline;
-}
-
-.lt-place-person-actions {
-  margin-top: auto;
-  padding-top: 6px;
 }
 
 .lt-place-compare-link {
-  display: inline-flex;
-  align-items: center;
-  gap: 4px;
   color: var(--lt-link);
-  font-size: 13px;
-  font-weight: 600;
-  text-decoration: none;
-}
-
-.lt-place-compare-link:hover {
-  text-decoration: underline;
-}
-
-.lt-place-collections-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 14px;
-  margin-top: 14px;
-}
-
-.lt-place-collection-card {
-  display: flex;
-  min-width: 0;
-  flex-direction: column;
-  gap: 8px;
-  padding: 16px;
-  border: 1px solid var(--lt-border-subtle);
-  border-radius: 10px;
-  background: var(--lt-paper);
-}
-
-.lt-place-collection-card h3 {
-  margin: 0;
-  font-family: var(--font-serif);
-  font-size: 18px;
-}
-
-.lt-place-collection-card h3 a {
-  color: var(--lt-ink);
-  text-decoration: none;
-}
-
-.lt-place-collection-card p {
-  margin: 0;
-  color: var(--lt-ink-secondary);
   font-size: 14px;
-  line-height: 1.6;
-}
-
-.lt-place-collection-actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 12px;
-  margin-top: auto;
-  padding-top: 6px;
-}
-
-.lt-place-collection-actions a {
-  display: inline-flex;
-  align-items: center;
-  gap: 4px;
-  color: var(--lt-link);
-  font-size: 13px;
-  font-weight: 600;
-  text-decoration: none;
+  white-space: nowrap;
 }
 
 /* ---------- 群像「历史路线」SVG 与节点视图 ---------- */
@@ -628,15 +406,29 @@
   }
 }
 
-@media (max-width: 768px) {
-  .lt-home-synchronicity-bar,
-  .lt-place-people-grid,
-  .lt-place-collections-grid {
+@media (max-width: 820px) {
+  .lt-home-synchronicity-bar {
     grid-template-columns: minmax(0, 1fr);
   }
 
-  .lt-place-event-item {
-    grid-template-columns: minmax(0, 1fr);
+  .lt-place-people-columns {
+    display: none;
+  }
+
+  .lt-place-person-card {
+    grid-template-columns: minmax(0, 1fr) max-content;
+    gap: 2px 12px;
+    padding: 10px 3px;
+  }
+
+  .lt-place-person-who,
+  .lt-place-person-sample {
+    grid-column: 1;
+  }
+
+  .lt-place-person-note,
+  .lt-place-compare-link {
+    grid-column: 1 / -1;
   }
 }
 

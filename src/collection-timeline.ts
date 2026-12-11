@@ -1,3 +1,4 @@
+import { RELATION_TYPE_NAMES } from './relation-types';
 import type { CollectionDetail, EventRecord, Topic } from './types';
 
 /** 群像视图携带已选事件；朝代专题仍使用全站事件线。 */
@@ -79,11 +80,4 @@ export function collectionTimelineTopic(collection: CollectionDetail): Topic & {
   };
 }
 
-export const RELATION_TYPE_NAMES: Record<string, string> = {
-  mentor: '师承',
-  peer: '同辈',
-  contact: '交往',
-  rival: '对手',
-  kin: '亲属',
-  'ruler-subject': '君臣',
-};
+export { RELATION_TYPE_NAMES } from './relation-types';

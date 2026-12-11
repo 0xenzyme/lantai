@@ -1,7 +1,7 @@
 import { rosterSearchBar } from './person-roster';
 import { pageBanner } from './banner';
 import {
-  linkedBiography,
+  accuracyLine,
   linkedProse,
   accuracyNote,
   credibilityBadge,
@@ -14,11 +14,33 @@ import {
   studyBookmarkButton,
 } from './components';
 import { collectionCategoryName, loadCollection, loadCollectionPeople, polityName, type SiteLibrary } from './data';
+import {
+  graphEdgeEndpoints,
+  NETWORK_RADIUS,
+  provisionalNetworkContainer,
+  RELATION_COLORS,
+  SPARSE_RELATIONS,
+} from './person-relation-graph';
+import {
+  collectionGraphFrame,
+  type CollectionGraphNode,
+  layoutCollectionGraph,
+  relationOffsets,
+} from './collection-relation-graph';
 import { escapeHtml } from './escape';
 import { formatYear } from './format';
-import { icon } from './icons';
 import type { CollectionShareCardPayload, ComparisonShareCardPayload } from './share-cards';
-import type { CollectionDetail, CollectionRouteStep, CollectionView, Person, PersonWork, WorkKind } from '../types';
+import {
+  FAMILY_COLLECTION_TAG,
+  type CollectionDetail,
+  type CollectionPerson,
+  type CollectionRouteStep,
+  type CollectionView,
+  type DynastyTerm,
+  type Person,
+  type PersonWork,
+  type WorkKind,
+} from '../types';
 import {
   availableCollectionViews,
   COLLECTION_VIEW_NAMES,
@@ -65,40 +87,61 @@ function collectionLifeDates(person: Person): string {
   return person.birth === undefined && person.death === undefined ? '生卒年不详' : lifeDates(person);
 }
 
+type YearEnd = 'birth' | 'death';
+
+const YEAR_END_LABEL: Record<YearEnd, string> = { birth: '生年', death: '卒年' };
+
+/** 生卒精度并作一行：档位直接可见，注记收进同一个展开项，不再每个成员占两行。 */
+function memberYearNote(person: CollectionPerson): string {
+  return accuracyLine(
+    (['birth', 'death'] as const).map((field) => ({
+      label: YEAR_END_LABEL[field],
+      accuracy: field === 'birth' ? person.birthAccuracy : person.deathAccuracy,
+      note: field === 'birth' ? person.birthNote : person.deathNote,
+    })),
+    'lt-member-year-note',
+  );
+}
+
 function memberList(collection: CollectionDetail, members: CollectionMemberRecord[], searchable = false): string {
   return `<ol class="lt-collection-member-list">${members
-    .map(
-      ({ person, order, role, featured }) =>
-        `<li id="collection-member-${encodeURIComponent(person.id)}" data-member-id="${escapeHtml(person.id)}"${searchable ? ` data-roster-name="${escapeHtml(person.name)}" data-roster-aliases="${escapeHtml(JSON.stringify(person.aliases ?? []))}"` : ''}><span class="lt-data">${String(order).padStart(2, '0')}</span><div><div class="lt-member-heading">${personLink(collection, person.id)}${featured ? '<span class="lt-tag">代表成员</span>' : ''}</div>${searchable ? '<p class="lt-roster-match" hidden></p>' : ''}<span class="lt-data">${collectionLifeDates(person)}</span>${role ? `<p>${linkedProse(collection, `member:${person.id}`, role)}</p>` : ''}${person.title ? `<p class="lt-section-note">${escapeHtml(person.title)}</p>` : ''}${accuracyNote(person.birthAccuracy, person.birthNote, '生')}${accuracyNote(person.deathAccuracy, person.deathNote, '卒')}</div></li>`,
-    )
+    .map(({ person, order, role, featured }) => {
+      const roster = searchable
+        ? ` data-roster-name="${escapeHtml(person.name)}" data-roster-aliases="${escapeHtml(JSON.stringify(person.aliases ?? []))}"`
+        : '';
+      return `<li id="collection-member-${encodeURIComponent(person.id)}" data-member-id="${escapeHtml(person.id)}"${roster}><span class="lt-data">${String(order).padStart(2, '0')}</span><div class="lt-member-identity"><div class="lt-member-heading">${personLink(collection, person.id)}${featured ? '<span class="lt-member-mark">代表</span>' : ''}</div><span class="lt-data">${collectionLifeDates(person)}</span>${memberYearNote(person)}${searchable ? '<p class="lt-roster-match" hidden></p>' : ''}</div><div class="lt-member-notes">${role ? `<p>${linkedProse(collection, `member:${person.id}`, role)}</p>` : ''}${person.title ? `<p class="lt-section-note">${escapeHtml(person.title)}</p>` : ''}</div></li>`;
+    })
     .join('')}</ol>`;
 }
 
 function memberRoster(collection: CollectionDetail, members: CollectionMemberRecord[], searchable: boolean): string {
-  if (!collection.memberGroups?.length) return memberList(collection, members, searchable);
+  const groups = collection.memberGroups ?? [];
+  if (!groups.length) return memberList(collection, members, searchable);
 
-  const groups = collection.memberGroups.map((group) => {
-    const people = members.filter((member) => member.groupId === group.id);
-    return `<section class="lt-member-group" data-roster-group aria-label="${escapeHtml(group.name)}">
+  // 按编辑顺序逐段渲染：组名出现在该组首位成员处，未分组成员留在原位，序号不会前后倒置。
+  let named = false;
+  let html = '';
+  let run: CollectionMemberRecord[] = [];
+  const flush = () => {
+    if (!run.length) return;
+    const group = groups.find((item) => item.id === run[0].groupId);
+    const list = memberList(collection, run, searchable);
+    if (group) {
+      named = true;
+      html += `<section class="lt-member-group" data-roster-group aria-label="${escapeHtml(group.name)}">
       <h3>${escapeHtml(group.name)}</h3><p class="lt-section-note">${escapeHtml(group.basis)}</p>${expandableSources(group.sources)}
-      ${memberList(collection, people, searchable)}</section>`;
-  });
-  const others = members.filter((member) => !member.groupId);
-  if (others.length) {
-    groups.push(
-      `<section class="lt-member-group" data-roster-group aria-label="其他成员"><h3>其他成员</h3>${memberList(collection, others, searchable)}</section>`,
-    );
+      ${list}</section>`;
+    } else if (named) {
+      html += `<section class="lt-member-group" data-roster-group aria-label="其他成员"><h3>其他成员</h3>${list}</section>`;
+    } else html += list;
+    run = [];
+  };
+  for (const member of members) {
+    if (run.length && member.groupId !== run[0].groupId) flush();
+    run.push(member);
   }
-  return groups.join('');
-}
-
-function featuredMemberList(collection: CollectionDetail, members: CollectionMemberRecord[]): string {
-  return `<ol class="lt-collection-member-list lt-collection-featured-list">${members
-    .map(({ person, role }) => {
-      const monogram = Array.from((person.name || person.display).trim())[0] ?? person.display.slice(0, 1);
-      return `<li id="collection-member-${encodeURIComponent(person.id)}" data-member-id="${escapeHtml(person.id)}"><span class="lt-collection-member-seal" data-person-image="${escapeHtml(person.id)}" data-person-image-size="400" aria-hidden="true">${escapeHtml(monogram)}</span><div class="lt-collection-featured-body"><div class="lt-member-heading">${personLink(collection, person.id)}</div><span class="lt-data">${collectionLifeDates(person)}</span>${role ? `<p class="lt-collection-member-role">${linkedProse(collection, `member:${person.id}`, role)}</p>` : person.bio ? `<p class="lt-collection-member-role">${linkedBiography(person, [person.bio])[0]}</p>` : ''}${person.title ? `<p class="lt-section-note">${escapeHtml(person.title)}</p>` : ''}${accuracyNote(person.birthAccuracy, person.birthNote, '生')}${accuracyNote(person.deathAccuracy, person.deathNote, '卒')}</div></li>`;
-    })
-    .join('')}</ol>`;
+  flush();
+  return html;
 }
 
 function listBasis(collection: CollectionDetail): string {
@@ -112,7 +155,7 @@ function relatedPeopleSection(collection: CollectionDetail): string {
   return `<section class="lt-section lt-detail-card lt-related-people" aria-labelledby="collection-related-people"><h2 id="collection-related-people">关联人物（不计入正式名单）</h2><ul>${related
     .map(
       ({ person, role }) =>
-        `<li id="collection-member-${encodeURIComponent(person.id)}"><div class="lt-member-heading">${personLink(collection, person.id)}<span class="lt-data">${escapeHtml(collectionLifeDates(person))}</span></div><p>${linkedProse(collection, `member:${person.id}`, role)}</p>${accuracyNote(person.birthAccuracy, person.birthNote, '生')}${accuracyNote(person.deathAccuracy, person.deathNote, '卒')}</li>`,
+        `<li id="collection-member-${encodeURIComponent(person.id)}"><div class="lt-member-identity"><div class="lt-member-heading">${personLink(collection, person.id)}</div><span class="lt-data">${escapeHtml(collectionLifeDates(person))}</span>${memberYearNote(person)}</div><p>${linkedProse(collection, `member:${person.id}`, role)}</p></li>`,
     )
     .join('')}</ul></section>`;
 }
@@ -146,23 +189,25 @@ function comparisonsSection(collection: CollectionDetail): string {
     .join('')}</section>`;
 }
 
+/** 概览右栏：相关纪事与完整年表入口；两者都没有时不渲染。 */
 function collectionEventSummary(collection: CollectionDetail): string {
-  if (!collection.eventRecords.length) return '';
-  return `<section class="lt-section lt-detail-card" aria-labelledby="collection-related-events"><h2 id="collection-related-events">相关纪事</h2><ol class="lt-collection-related-event-list">${collection.eventRecords
+  const events = collection.eventRecords
     .slice()
-    .sort((left, right) => left.year - right.year || left.id.localeCompare(right.id))
-    .map(
-      (event) =>
-        `<li>${entityLink('event', event.id, event.display || event.name)}<span class="lt-data">${eventDates(event)}</span></li>`,
-    )
-    .join('')}</ol></section>`;
+    .sort((left, right) => left.year - right.year || left.id.localeCompare(right.id));
+  const timelineUrl = collectionTimelineUrl(collection);
+  if (!events.length && !timelineUrl) return '';
+  return `<section class="lt-section" aria-labelledby="collection-related-events"><div class="lt-section-heading"><h2 id="collection-related-events">${events.length ? '相关纪事' : '人物年表'}</h2>${timelineUrl ? `<a href="${timelineUrl}" data-timeline-link>在年表中查看 →</a>` : ''}</div>${events.length ? `<ol class="lt-collection-related-event-list">${events.map((event) => `<li>${entityLink('event', event.id, event.display || event.name)}<span class="lt-data">${eventDates(event)}</span></li>`).join('')}</ol>` : '<p class="lt-section-note">尚未收录相关纪事。</p>'}</section>`;
 }
 
-function collectionOverviewAction(collection: CollectionDetail): string {
-  const url = collectionTimelineUrl(collection);
-  return url
-    ? `<a class="lt-button lt-detail-primary lt-collection-overview-timeline" href="${url}" data-timeline-link>${icon('timeline')}<span>在年表中查看</span>${icon('arrow-right')}</a>`
-    : '<p class="lt-section-note">成员缺少可定位的年份，暂时无法进入对应年表。</p>';
+/** 相关时期的名称；目录、朝代表、政体名依次兜底，详情页不比列表行少信息。 */
+function collectionPeriods(collection: CollectionDetail, library: SiteLibrary): Array<{ id: string; name: string }> {
+  return (collection.dynasties ?? []).map((id) => ({
+    id,
+    name:
+      library.catalog?.dynasties?.find((item) => item.id === id)?.name ??
+      library.eras.find((item) => item.id === id)?.name ??
+      polityName(library, id),
+  }));
 }
 
 function buildCollectionSharePayload(collection: CollectionDetail, library: SiteLibrary): CollectionShareCardPayload {
@@ -236,16 +281,38 @@ function collectionHero(collection: CollectionDetail, library: SiteLibrary): str
     subtitle: `${category} · ${collection.members.length} 位成员`,
   });
   const shareBtn = `<button type="button" class="lt-button lt-button-secondary" data-share-card="collection" data-share-payload="${escapeHtml(JSON.stringify(sharePayload))}">生成群像图谱卡</button>`;
+  // 时期与列表行同一口径：三个以内全列并可回到同期的群像，更多时只列前两个。
+  const periods = collectionPeriods(collection, library);
+  const periodText =
+    periods.length > 3
+      ? `${periods
+          .slice(0, 2)
+          .map((item) => item.name)
+          .join('、')}等 ${periods.length} 个时期`
+      : periods
+          .map(
+            (item) =>
+              `<a href="/collections?dynasty=${encodeURIComponent(item.id)}" data-site-link>${escapeHtml(item.name)}</a>`,
+          )
+          .join('、');
+  const tags = (collection.tags ?? [])
+    .map((tag) =>
+      tag === FAMILY_COLLECTION_TAG
+        ? `<a href="/collections?tag=family" data-site-link>${escapeHtml(tag)}</a>`
+        : escapeHtml(tag),
+    )
+    .join('、');
+  const meta = [`${collection.members.length} 位成员`, periodText, tags]
+    .filter(Boolean)
+    .join('<span class="lt-meta-sep" aria-hidden="true">·</span>');
   return pageBanner({
     image: 'collections',
     title: collection.name,
     subtitle: collection.summary,
     subtitleLinks: collection.proseLinks?.summary,
     breadcrumb: `<div class="lt-detail-breadcrumb"><a class="lt-detail-return" href="/collections" data-return-fallback="/collections">← 返回群像</a><nav aria-label="面包屑"><ol><li><a href="/collections" data-site-link>群像</a></li><li><a href="/collections?category=${encodeURIComponent(collection.category)}" data-site-link>${escapeHtml(category)}</a></li><li aria-current="page">${escapeHtml(collection.name)}</li></ol></nav></div>`,
-    body: `<div class="lt-detail-hero-meta"><p class="lt-data">${collection.members.length} 位成员${collection.dynasties?.length ? ` · ${collection.dynasties.length} 个相关时期` : ''}</p><div class="lt-tags"><span class="lt-tag">${escapeHtml(category)}</span>${(collection.tags ?? []).map((tag) => `<span class="lt-tag">${escapeHtml(tag)}</span>`).join('')}</div>${listBasis(collection)}<div class="lt-study-hero-actions">${bookmarkBtn}${shareBtn}</div></div>`,
-    actions: collection.cover
-      ? `<img class="lt-collection-detail-cover" src="${escapeHtml(collection.cover.src)}" alt="${escapeHtml(collection.cover.alt)}" width="320" height="180" data-collection-cover /><span class="lt-collection-mark lt-collection-cover-fallback" data-collection-cover-fallback aria-hidden="true" hidden>${escapeHtml(category.slice(0, 1))}</span>`
-      : undefined,
+    body: `<p class="lt-collection-meta">${meta}</p>`,
+    actions: `${bookmarkBtn}${shareBtn}`,
   });
 }
 
@@ -261,18 +328,46 @@ function pathSteps(collection: CollectionDetail, state: CollectionViewState): st
 }
 
 function overview(collection: CollectionDetail, state: CollectionViewState): string {
-  return `<div class="lt-collection-layout lt-collection-overview"><div class="lt-collection-main"><section class="lt-section lt-detail-card" aria-labelledby="collection-introduction"><h2 id="collection-introduction">系列简介</h2><p class="lt-prose">${linkedProse(collection, collection.body === undefined ? 'summary' : 'body', collection.body ?? collection.summary)}</p></section><section class="lt-section lt-detail-card" aria-labelledby="collection-featured"><div class="lt-section-heading"><h2 id="collection-featured">代表人物</h2><a href="${collectionUrl(collection, { tab: 'members' })}" data-site-link>查看全部 ${collection.members.length} 位人物 →</a></div>${featuredMemberList(collection, featuredCollectionMembers(collection))}</section>${relatedPeopleSection(collection)}${comparisonsSection(collection)}</div><aside class="lt-collection-aside">${collection.path?.length ? `<section class="lt-section lt-detail-card" aria-labelledby="collection-path"><h2 id="collection-path">探索路径</h2><p class="lt-section-note">按编辑路径阅读；步骤顺序不表示人物之间的直接关系。</p>${pathSteps(collection, state)}</section>` : ''}${collectionEventSummary(collection)}<div class="lt-collection-overview-action">${collectionOverviewAction(collection)}</div><section class="lt-section lt-detail-card" aria-labelledby="collection-sources"><h2 id="collection-sources">策展出处</h2><p class="lt-section-note">出处支撑本系列的策展说明与成员范围。</p>${sourceList(collection.sources)}</section></aside></div>`;
+  const members = orderedCollectionMembers(collection);
+  // 标了 featured 的只列代表；没标的直接列前八位，不必再进页签才见得到主要成员。
+  const flagged = members.filter((member) => member.featured);
+  const picks = (flagged.length ? flagged : members).slice(0, 8);
+  const path = collection.path?.length
+    ? `<section class="lt-section lt-detail-card" aria-labelledby="collection-path"><h2 id="collection-path">探索路径</h2>${pathSteps(collection, state)}</section>`
+    : '';
+  const events = collectionEventSummary(collection);
+  return `<div class="lt-collection-overview"><div class="lt-collection-lead${path || events ? ' lt-collection-lead-split' : ''}"><section class="lt-section" aria-labelledby="collection-introduction"><h2 id="collection-introduction" class="sr-only">系列简介</h2><p class="lt-prose">${linkedProse(collection, collection.body === undefined ? 'summary' : 'body', collection.body ?? collection.summary)}</p></section><div class="lt-collection-aside">${path}${events}</div></div><section class="lt-section" aria-labelledby="collection-featured"><div class="lt-section-heading"><h2 id="collection-featured">${flagged.length ? '代表人物' : '人物'}</h2>${picks.length < members.length ? `<a href="${collectionUrl(collection, { tab: 'members' })}" data-site-link>查看全部 ${members.length} 位人物 →</a>` : ''}</div>${memberList(collection, picks)}</section>${relatedPeopleSection(collection)}${comparisonsSection(collection)}<section class="lt-section lt-detail-card" aria-labelledby="collection-sources"><h2 id="collection-sources">${collection.listType || collection.listBasis ? '选录与出处' : '出处'}</h2>${listBasis(collection)}${sourceList(collection.sources)}</section></div>`;
 }
 
+/** 取整十或整百的刻度并落在生卒范围内，不出 226、294 这类四等分出来的年份。 */
 function timelineTicks(from: number, to: number): number[] {
-  return Array.from({ length: 5 }, (_, index) => Math.round(from + ((to - from) * index) / 4));
+  if (!(to > from)) return [from];
+  const target = (to - from) / 6;
+  const magnitude = 10 ** Math.floor(Math.log10(target));
+  const step = [10, 20, 25, 50, 100]
+    .map((multiplier) => (multiplier * magnitude) / 10)
+    .find((candidate) => Number.isInteger(candidate) && candidate >= target)!;
+  const ticks: number[] = [];
+  for (let year = Math.ceil(from / step) * step; year <= to; year += step) if (year !== 0) ticks.push(year);
+  return ticks.length >= 2 ? ticks : [from, to];
 }
 
-function timelineChart(collection: CollectionDetail, members: CollectionMemberRecord[]): string {
+function timelineChart(collection: CollectionDetail, members: CollectionMemberRecord[], library: SiteLibrary): string {
   const bounds = collectionTimelineBounds(collection);
   if (!bounds) return '<p class="lt-empty">成员缺少可定位的年份。</p>';
-  const position = (year: number) => ((year - bounds.from) / (bounds.to - bounds.from)) * 100;
-  return `<figure class="lt-member-timeline" aria-labelledby="member-timeline-caption"><figcaption id="member-timeline-caption">以${collection.relatedPeopleRecords?.length ? '成员与关联人物' : '全体成员'}的实际生卒年为范围；线段长度不表示关系或影响程度。</figcaption><div class="lt-timeline-chart" aria-hidden="true"><div class="lt-timeline-axis">${timelineTicks(
+  const position = (year: number) => ((year - bounds.from) / (bounds.to - bounds.from || 1)) * 100;
+  // 朝代底带和本系列纪事只画在生卒范围以内，生命线才和它们对得上。
+  // 朝代索引是可选数据、可能晚一步才到，年份区间优先取随目录一起到的朝代表。
+  const eras = (collection.dynasties ?? [])
+    .map((id) => library.catalog?.dynasties?.find((era) => era.id === id) ?? library.eras.find((era) => era.id === id))
+    .filter((era): era is DynastyTerm => Boolean(era))
+    .map((era) => ({ name: era.name, from: Math.max(era.from, bounds.from), to: Math.min(era.to, bounds.to) }))
+    .filter((era) => era.to > era.from);
+  const marks = collection.eventRecords
+    .filter((event) => event.year !== undefined)
+    .slice()
+    .sort((left, right) => left.year! - right.year!);
+  return `<figure class="lt-member-timeline" aria-labelledby="member-timeline-caption"><figcaption id="member-timeline-caption">生卒年跨 ${formatYear(bounds.from, 'exact', false)}—${formatYear(bounds.to, 'exact', false)} 年；虚线框为约略，点线框为异说。</figcaption><div class="lt-timeline-chart${marks.length ? ' lt-timeline-chart-with-events' : ''}" aria-hidden="true"><div class="lt-timeline-eras">${eras.map((era) => `<span style="left:${position(era.from)}%;width:${position(era.to) - position(era.from)}%">${escapeHtml(era.name)}</span>`).join('')}</div><div class="lt-timeline-axis">${timelineTicks(
     bounds.from,
     bounds.to,
   )
@@ -290,23 +385,31 @@ function timelineChart(collection: CollectionDetail, members: CollectionMemberRe
           : 'exact';
       return `<li><span class="lt-timeline-name">${escapeHtml(person.display || person.name)}</span><div class="lt-timeline-track"><span class="lt-timeline-life" data-accuracy="${accuracy}" style="left:${left}%;width:${width}%"></span></div></li>`;
     })
-    .join('')}</ol></div><ol class="lt-collection-chronology">${members
+    .join(
+      '',
+    )}</ol><div class="lt-timeline-events">${marks.map((event, index) => `<span style="left:${position(event.year!)}%"><b class="lt-timeline-pin">${index + 1}</b></span>`).join('')}</div></div>${marks.length ? `<ul class="lt-timeline-legend">${marks.map((event, index) => `<li><b class="lt-timeline-pin">${index + 1}</b>${entityLink('event', event.id, event.display || event.name)}<span class="lt-data">${eventDates(event)}</span></li>`).join('')}</ul>` : ''}<ol class="lt-collection-chronology">${members
     .map(
       ({ person }) =>
-        `<li id="collection-member-${encodeURIComponent(person.id)}" data-member-id="${escapeHtml(person.id)}"><div>${personLink(collection, person.id)}<span class="lt-data">${collectionLifeDates(person)}</span></div>${accuracyNote(person.birthAccuracy, person.birthNote, '生')}${accuracyNote(person.deathAccuracy, person.deathNote, '卒')}</li>`,
+        `<li id="collection-member-${encodeURIComponent(person.id)}" data-member-id="${escapeHtml(person.id)}"><div>${personLink(collection, person.id)}<span class="lt-data">${collectionLifeDates(person)}</span></div>${memberYearNote(person)}</li>`,
     )
     .join('')}</ol></figure>`;
 }
 
-function timeline(collection: CollectionDetail): string {
+function timeline(collection: CollectionDetail, library: SiteLibrary): string {
   const timelineUrl = collectionTimelineUrl(collection);
   const members = timelineMembers(collection);
-  return `<section class="lt-section" aria-labelledby="collection-timeline"><div class="lt-section-heading"><h2 id="collection-timeline">人物年表</h2>${timelineUrl ? `<a class="lt-button" href="${timelineUrl}" data-timeline-link>在完整年表中查看 →</a>` : ''}</div><p class="lt-section-note">按生年排列；缺生年时使用已有卒年定位。约略、异说和不详保留原有精度。</p>${timelineChart(collection, members.dated)}${members.undated.length ? `<section class="lt-undated-members" data-reading-links><h3>年份待考</h3><p class="lt-section-note">以下成员没有可定位的生卒年，不绘制生命线。</p>${memberList(collection, members.undated)}</section>` : ''}</section>`;
+  return `<section class="lt-section" aria-labelledby="collection-timeline"><h2 id="collection-timeline" class="sr-only">人物年表</h2>${timelineUrl ? `<p class="lt-tab-actions"><a href="${timelineUrl}" data-timeline-link>在完整年表中查看 →</a></p>` : ''}${timelineChart(collection, members.dated, library)}${members.undated.length ? `<section class="lt-undated-members" data-reading-links><h3>年份待考</h3>${memberList(collection, members.undated)}</section>` : ''}</section>`;
 }
 
-function relationEvidence(relation: CollectionDetail['resolvedRelations'][number], library: SiteLibrary): string {
-  const sources = relation.topicIds.map((id) => library.catalog?.topics.find((topic) => topic.id === id)?.title ?? id);
-  return `${relation.since !== undefined ? `<span class="lt-data">${formatYear(relation.since)}</span>` : ''}${relation.notes.map((note) => `<p>${escapeHtml(note)}</p>`).join('')}${sources.length ? `<small>来源专题：${sources.map(escapeHtml).join('、')}</small>` : ''}`;
+/** 点线后在图下读的注记：两个人名与类型打头，年份、注记、出处专题接在后面。 */
+function relationReading(
+  relation: CollectionDetail['resolvedRelations'][number],
+  library: SiteLibrary,
+  nameOf: (id: string) => string,
+): string {
+  const topics = relation.topicIds.map((id) => library.catalog?.topics.find((topic) => topic.id === id)?.title ?? id);
+  const title = `${nameOf(relation.source)}${relation.directed ? ' → ' : ' 与 '}${nameOf(relation.target)} · ${RELATION_TYPE_NAMES[relation.type] ?? relation.type}`;
+  return `<strong>${escapeHtml(title)}</strong>${relation.since !== undefined ? `<span class="lt-data">${formatYear(relation.since)}</span>` : ''}${relation.notes.length ? `<span>${relation.notes.map(escapeHtml).join('；')}</span>` : ''}${topics.length ? `<small>来源专题：${topics.map(escapeHtml).join('、')}</small>` : ''}`;
 }
 
 function relationList(collection: CollectionDetail, state: CollectionViewState, library: SiteLibrary): string {
@@ -315,122 +418,145 @@ function relationList(collection: CollectionDetail, state: CollectionViewState, 
         (relation) => relation.source === state.member || relation.target === state.member,
       )
     : collection.resolvedRelations;
-  return relations.length
-    ? `<ul class="lt-relation-list lt-collection-relation-list">${relations
-        .map((relation) => {
-          const direction = relation.directed
-            ? `${personName(collection, relation.source)?.display ?? relation.source} → ${personName(collection, relation.target)?.display ?? relation.target}`
-            : `${personName(collection, relation.source)?.display ?? relation.source} 与 ${personName(collection, relation.target)?.display ?? relation.target}`;
-          return `<li data-relation-source="${escapeHtml(relation.source)}" data-relation-target="${escapeHtml(relation.target)}"><div class="lt-relation-endpoints">${personLink(collection, relation.source, state.member === relation.source ? 'is-located' : '')}${relation.directed ? '<span aria-label="指向">→</span>' : '<span>与</span>'}${personLink(collection, relation.target, state.member === relation.target ? 'is-located' : '')}</div><p><strong>${RELATION_TYPE_NAMES[relation.type] ?? escapeHtml(relation.type)}</strong> · ${escapeHtml(direction)}</p>${relationEvidence(relation, library)}</li>`;
-        })
-        .join('')}</ul>`
-    : `<div class="lt-empty-results"><h3>${collection.relatedPeople?.some((item) => item.id === state.member) ? '该关联人物' : '该成员'}没有系列内直接关系</h3><p>仅显示系列显式收录的关系，不从成员顺序或共同时代推断。</p><button class="lt-button" type="button" data-collection-member-filter="" data-collection-url="${collectionUrl(collection, { ...state, member: undefined })}">查看全部关系</button></div>`;
-}
-
-interface RelationPosition {
-  id: string;
-  x: number;
-  y: number;
-}
-
-function nodeHalfWidth(collection: CollectionDetail, id: string): number {
-  return Math.max(32, personName(collection, id)!.display.length * 8.5 + 12);
-}
-
-function relationPositions(collection: CollectionDetail) {
-  const remaining = new Set([...collection.members, ...(collection.relatedPeople ?? [])].map((item) => item.id));
-  const groups: string[][] = [];
-  while (remaining.size) {
-    const group = [remaining.values().next().value as string];
-    remaining.delete(group[0]);
-    for (const id of group) {
-      for (const { source, target } of collection.resolvedRelations) {
-        const other = source === id ? target : target === id ? source : undefined;
-        if (other && remaining.delete(other)) group.push(other);
-      }
-    }
-    groups.push(group);
+  if (!relations.length) {
+    const related = collection.relatedPeople?.some((item) => item.id === state.member);
+    return `<div class="lt-empty-results"><h3>该${related ? '关联人物' : '成员'}没有系列内直接关系</h3><button class="lt-button" type="button" data-collection-member-filter="" data-collection-url="${collectionUrl(collection, { ...state, member: undefined })}">查看全部关系</button></div>`;
   }
-  groups.sort((a, b) => b.length - a.length);
-  const positions: RelationPosition[] = [];
-  let x = 0,
-    y = 0,
-    rowHeight = 0,
-    width = 0;
-  for (const group of groups) {
-    const padding = Math.max(...group.map((id) => nodeHalfWidth(collection, id))) + 16;
-    const degrees = new Map(
-      group.map((id) => [id, collection.resolvedRelations.filter((r) => r.source === id || r.target === id).length]),
-    );
-    const hub =
-      group.length >= 4
-        ? group.reduce((leader, id) => (degrees.get(id)! > degrees.get(leader)! ? id : leader))
-        : undefined;
-    const central = hub && degrees.get(hub)! >= 3 ? hub : undefined;
-    const rim = group.filter((id) => id !== central);
-    const radius =
-      group.length === 1
-        ? 0
-        : group.length === 2
-          ? padding + 36
-          : Math.max(104, padding * 2 + 16, (rim.length * (padding * 2 + 28)) / (2 * Math.PI));
-    const cellWidth = (radius + padding) * 2;
-    const cellHeight = (group.length <= 2 ? 0 : radius * 2) + 76;
-    if (x > 0 && x + cellWidth > 740) {
-      x = 0;
-      y += rowHeight;
-      rowHeight = 0;
-    }
-    const centerX = x + padding + radius;
-    const centerY = y + cellHeight / 2;
-    if (central) positions.push({ id: central, x: centerX, y: centerY });
-    rim.forEach((id, index) => {
-      const angle = (index / rim.length) * 2 * Math.PI + (rim.length === 2 ? Math.PI : -Math.PI / 2);
-      positions.push({ id, x: centerX + Math.cos(angle) * radius, y: centerY + Math.sin(angle) * radius });
-    });
-    x += cellWidth;
-    width = Math.max(width, x);
-    rowHeight = Math.max(rowHeight, cellHeight);
-  }
-  return { positions, width: Math.ceil(width), height: Math.ceil(y + rowHeight) };
+  // 两个人名在行首已连着读，不再复述「甲 → 乙」；注记的出处专题合并成表尾一行。
+  const topics = [
+    ...new Set(
+      relations.flatMap((relation) =>
+        relation.topicIds.map((id) => library.catalog?.topics.find((topic) => topic.id === id)?.title ?? id),
+      ),
+    ),
+  ];
+  return `<ul class="lt-relation-list lt-collection-relation-list">${relations
+    .map((relation) => {
+      const located = (id: string) => (state.member === id ? 'is-located' : '');
+      const notes = [
+        ...relation.notes.map(escapeHtml),
+        ...(relation.since !== undefined ? [formatYear(relation.since)] : []),
+      ];
+      return `<li data-relation-source="${escapeHtml(relation.source)}" data-relation-target="${escapeHtml(relation.target)}"><div class="lt-relation-endpoints">${personLink(collection, relation.source, located(relation.source))}${relation.directed ? '<span aria-label="指向">→</span>' : '<span>与</span>'}${personLink(collection, relation.target, located(relation.target))}</div><p><strong>${RELATION_TYPE_NAMES[relation.type] ?? escapeHtml(relation.type)}</strong>${notes.length ? `<span>${notes.join('，')}</span>` : ''}</p></li>`;
+    })
+    .join(
+      '',
+    )}</ul>${topics.length ? `<p class="lt-section-note">注记出处专题：${topics.map(escapeHtml).join('、')}</p>` : ''}`;
 }
 
+/** 关系图与列传页是同一种画法：圆点加姓名，连线按关系类型着色；选中的成员站在中央。 */
 function relationGraph(collection: CollectionDetail, state: CollectionViewState, library: SiteLibrary): string {
-  const { positions, width, height } = relationPositions(collection);
-  const position = new Map(positions.map((item) => [item.id, item]));
-  const edges = collection.resolvedRelations
+  const nodes: CollectionGraphNode[] = [
+    ...orderedCollectionMembers(collection),
+    ...collectionRelatedPeople(collection),
+  ].map(({ id, person }) => ({ id, display: person.display || person.name, isCenter: state.member === id }));
+  const nodeById = new Map(nodes.map((node) => [node.id, node]));
+  const relations = collection.resolvedRelations.filter(
+    (relation) => nodeById.has(relation.source) && nodeById.has(relation.target),
+  );
+  const nameOf = (id: string) => nodeById.get(id)!.display;
+  const radiusOf = (id: string) => (nodeById.get(id)!.isCenter ? NETWORK_RADIUS.center : NETWORK_RADIUS.other);
+  const offsets = relationOffsets(relations, radiusOf);
+  const frame = collectionGraphFrame(nodes.length, provisionalNetworkContainer());
+  const points = layoutCollectionGraph(nodes, relations, frame.width, frame.height);
+  const spot = new Map(nodes.map((node, index) => [node.id, points[index]]));
+  const geometry = (id: string) => ({ ...spot.get(id)!, radius: radiusOf(id) });
+
+  const types = new Map<string, number>();
+  const nodeTypes = new Map<string, Set<string>>();
+  const adjacent = new Set<string>();
+  for (const relation of relations) {
+    types.set(relation.type, (types.get(relation.type) ?? 0) + 1);
+    for (const [one, other] of [
+      [relation.source, relation.target],
+      [relation.target, relation.source],
+    ]) {
+      const known = nodeTypes.get(one) ?? new Set<string>();
+      known.add(relation.type);
+      nodeTypes.set(one, known);
+      if (one === state.member) adjacent.add(other);
+    }
+  }
+  const typeEntries = [...types.entries()].sort((a, b) => b[1] - a[1]);
+
+  const markers = typeEntries
+    .map(([type]) => {
+      const color = RELATION_COLORS[type];
+      return color
+        ? `<marker id="collection-relation-arrow-${escapeHtml(type)}" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="${color.stroke}"></path></marker>`
+        : '';
+    })
+    .join('');
+
+  // 同一对人物的多条关系各走一条平行线。
+  const edges = relations
     .map((relation, index) => {
-      const from = position.get(relation.source)!;
-      const to = position.get(relation.target)!;
-      const deltaX = to.x - from.x;
-      const deltaY = to.y - from.y;
-      const length = Math.hypot(deltaX, deltaY);
-      const scale = (id: string) =>
-        Math.min(nodeHalfWidth(collection, id) / Math.abs(deltaX), 22 / Math.abs(deltaY)) + 3 / length;
-      const start = scale(from.id);
-      const end = scale(to.id);
-      const stroke = `x1="${from.x + deltaX * start}" y1="${from.y + deltaY * start}" x2="${to.x - deltaX * end}" y2="${to.y - deltaY * end}"`;
+      const [x1, y1, x2, y2] = graphEdgeEndpoints(
+        geometry(relation.source),
+        geometry(relation.target),
+        offsets[index],
+        relation.directed,
+      );
+      const coords = `x1="${x1.toFixed(1)}" y1="${y1.toFixed(1)}" x2="${x2.toFixed(1)}" y2="${y2.toFixed(1)}"`;
+      const color = RELATION_COLORS[relation.type]?.stroke ?? '#5e4b8b';
+      const label = `${nameOf(relation.source)}${relation.directed ? ' → ' : ' 与 '}${nameOf(relation.target)} · ${RELATION_TYPE_NAMES[relation.type] ?? relation.type}`;
       const selected = state.member === relation.source || state.member === relation.target;
-      const label = `${personName(collection, relation.source)!.display}${relation.directed ? ' → ' : ' 与 '}${personName(collection, relation.target)!.display} · ${RELATION_TYPE_NAMES[relation.type] ?? relation.type}`;
-      return `<g class="lt-relation-edge${selected ? ' is-selected' : ''}" data-relation-source="${escapeHtml(relation.source)}" data-relation-target="${escapeHtml(relation.target)}" data-collection-edge="${index}" role="button" tabindex="0" aria-label="${escapeHtml(label)}" aria-pressed="false" aria-controls="collection-edge-note"><line class="lt-collection-stroke" ${stroke}${relation.directed ? ' marker-end="url(#collection-relation-arrow)"' : ''}></line><line class="lt-collection-hit" ${stroke}></line><title>${escapeHtml(label)}</title></g>`;
+      const notes = relation.notes.map(escapeHtml).join('；');
+      return `<g class="lt-relation-edge lt-local-graph-edge${selected ? ' is-selected' : ''}" data-relation-source="${escapeHtml(relation.source)}" data-relation-target="${escapeHtml(relation.target)}" data-edge-type="${escapeHtml(relation.type)}" data-edge-offset="${offsets[index].toFixed(2)}" data-collection-edge="${index}" data-network-wire role="button" tabindex="0" aria-label="${escapeHtml(label)}" aria-pressed="false" aria-controls="collection-edge-note"><line class="lt-collection-stroke" ${coords} stroke="${color}" stroke-linecap="round"${relation.directed && RELATION_COLORS[relation.type] ? ` marker-end="url(#collection-relation-arrow-${escapeHtml(relation.type)})"` : ''}></line><line class="lt-collection-hit lt-network-wire-hit" ${coords}></line><title>${escapeHtml(label)}${notes ? `：${notes}` : ''}</title></g>`;
     })
     .join('');
-  const nodes = positions
-    .map(({ id, x, y }) => {
-      const person = personName(collection, id)!;
-      const half = nodeHalfWidth(collection, id);
-      return `<g class="lt-relation-node${state.member === id ? ' is-selected' : ''}" data-member-id="${escapeHtml(id)}"${collection.relatedPeople?.some((item) => item.id === id) ? ' data-person-role="related"' : ''} role="button" tabindex="0" aria-label="查看${escapeHtml(person.display)}的关系" aria-pressed="${state.member === id}"><rect x="${x - half}" y="${y - 22}" width="${half * 2}" height="44" rx="16"></rect><text class="lt-relation-node-name" x="${x}" y="${y + 6}" text-anchor="middle">${escapeHtml(person.display)}</text></g>`;
+
+  const renderedNodes = nodes
+    .map((node) => {
+      const { x, y, radius } = geometry(node.id);
+      const left = x.toFixed(1);
+      const classes = [
+        'lt-relation-node',
+        'lt-local-graph-node',
+        ...(node.isCenter ? ['is-selected', 'is-center'] : []),
+        ...(adjacent.has(node.id) ? ['is-adjacent'] : []),
+      ].join(' ');
+      const role = collection.relatedPeople?.some((item) => item.id === node.id) ? ' data-person-role="related"' : '';
+      return `<g class="${classes}" data-member-id="${escapeHtml(node.id)}"${role} data-node-id="${escapeHtml(node.id)}" data-node-types="${escapeHtml([...(nodeTypes.get(node.id) ?? [])].join(' '))}" role="button" tabindex="0" aria-label="查看${escapeHtml(node.display)}的关系" aria-pressed="${node.isCenter}"><circle class="lt-graph-node-circle" cx="${left}" cy="${y.toFixed(1)}" r="${radius}"></circle><text class="lt-graph-node-name" x="${left}" y="${(y + radius + 15).toFixed(1)}" text-anchor="middle">${escapeHtml(node.display)}</text></g>`;
     })
     .join('');
-  const notes = collection.resolvedRelations
+
+  // 关系多的图给分类筛选；几条关系的图只留图例，说明连线的颜色。
+  const filterable = relations.length > SPARSE_RELATIONS;
+  const legend = typeEntries
+    .map(([type, count]) => {
+      const color = RELATION_COLORS[type]?.stroke ?? '#5e4b8b';
+      const text = `<span class="lt-pill-dot" style="background-color: ${color}"></span>${escapeHtml(RELATION_TYPE_NAMES[type] ?? type)} <span class="lt-pill-count">${count}</span>`;
+      return filterable
+        ? `<button type="button" class="lt-graph-filter-pill" data-graph-filter="${escapeHtml(type)}" aria-pressed="false">${text}</button>`
+        : `<span class="lt-graph-legend-item">${text}</span>`;
+    })
+    .join('');
+  const filters =
+    types.size && filterable
+      ? `<div class="lt-graph-filters" role="group" aria-label="关系类型">${`<button type="button" class="lt-graph-filter-pill is-active" data-graph-filter="all" aria-pressed="true">全部 <span class="lt-pill-count">${relations.length}</span></button>`}${legend}</div>`
+      : types.size
+        ? `<div class="lt-graph-filters lt-graph-legend">${legend}</div>`
+        : '';
+
+  const readings = relations
     .map(
       (relation, index) =>
-        `<article data-collection-edge-note="${index}" hidden><strong>${escapeHtml(personName(collection, relation.source)!.display)}${relation.directed ? ' → ' : ' 与 '}${escapeHtml(personName(collection, relation.target)!.display)} · ${escapeHtml(RELATION_TYPE_NAMES[relation.type] ?? relation.type)}</strong>${relationEvidence(relation, library)}</article>`,
+        `<template data-collection-edge-note="${index}">${relationReading(relation, library, nameOf)}</template>`,
     )
     .join('');
-  return `<div class="lt-relation-graph" style="--collection-graph-width:${width}px;--collection-graph-height:${height}px"><svg viewBox="0 0 ${width} ${height}" role="group" aria-labelledby="collection-relation-title collection-relation-description"><title id="collection-relation-title">系列内显式人物关系</title><desc id="collection-relation-description">选择人物筛选关系，选择连线阅读关系注记。</desc><defs><marker id="collection-relation-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z"></path></marker></defs>${edges}${nodes}</svg></div><div id="collection-edge-note" aria-live="polite">${notes}</div>`;
+
+  return `<div class="lt-local-relation-graph-wrapper">
+      <div class="lt-local-graph-header">
+        <div class="lt-graph-header-top"><span class="lt-graph-stat"><strong>${nodes.length}</strong> 位人物 · <strong>${relations.length}</strong> 条关系</span><div class="lt-explore-viewport-tools" data-collection-zoom></div></div>${filters}
+      </div>
+      <div class="lt-local-graph-svg-box" style="--lt-network-width:${frame.boxWidth}px"><svg viewBox="0 0 ${frame.width} ${frame.height}" class="lt-local-graph-svg" role="group" aria-labelledby="collection-relation-title collection-relation-description"><title id="collection-relation-title">系列内人物关系</title><desc id="collection-relation-description">选择人物筛选关系，选择连线阅读关系注记。</desc><defs>${markers}</defs><g class="lt-edges-group"${state.member ? ' data-focus' : ''}>${edges}</g><g class="lt-nodes-group">${renderedNodes}</g></svg></div>
+      <div id="collection-edge-note" class="lt-network-reading" aria-live="polite"></div>${readings}
+      <p class="lt-graph-hint">点人物筛选关系，点线读注记。</p>
+  </div>`;
 }
 
+/** 图与列表是同一份关系的两种读法：宽屏先看图，窄屏先读列表。 */
 function relations(collection: CollectionDetail, state: CollectionViewState, library: SiteLibrary): string {
   const choices = [...orderedCollectionMembers(collection), ...collectionRelatedPeople(collection)]
     .map(
@@ -438,11 +564,17 @@ function relations(collection: CollectionDetail, state: CollectionViewState, lib
         `<button type="button" data-collection-member-filter="${escapeHtml(id)}" data-collection-url="${collectionUrl(collection, { ...state, member: id })}#collection-view" aria-pressed="${state.member === id}" data-person-name="${escapeHtml(person.name)}" data-person-display="${escapeHtml(person.display)}" data-person-aliases="${escapeHtml(JSON.stringify(person.aliases ?? []))}"${state.member === id ? ' class="is-selected"' : ''}>${escapeHtml(person.display || person.name)}<small data-match-label hidden></small></button>`,
     )
     .join('');
-  return `<section class="lt-section" aria-labelledby="collection-relations" data-collection-relations><div class="lt-section-heading"><h2 id="collection-relations">人物关系</h2><div class="lt-segmented" aria-label="关系呈现方式"><button type="button" data-collection-view-mode="graph" aria-pressed="${state.relationMode === 'graph'}">关系图</button><button type="button" data-collection-view-mode="list" aria-pressed="${state.relationMode === 'list'}">关系列表</button></div></div><p class="lt-section-note">只收录本系列注明的直接关系。选择图中连线可读注记。</p><div class="lt-collection-find"><label for="collection-person-query">查找人物</label><input id="collection-person-query" type="search" placeholder="输入姓名或别名" autocomplete="off"><button type="button" class="lt-button lt-button-secondary" data-collection-search-clear hidden>清空</button></div><div class="lt-relation-members" aria-label="${collection.relatedPeople?.length ? '按人物筛选关系' : '按成员筛选关系'}"><button type="button" data-collection-member-filter="" data-collection-url="${collectionUrl(collection, { ...state, member: undefined })}#collection-view" aria-pressed="${!state.member}"${!state.member ? ' class="is-selected"' : ''}>${collection.relatedPeople?.length ? '全部人物' : '全部成员'}</button>${choices}</div><p class="lt-section-note" data-collection-match-message aria-live="polite" hidden></p>${state.member ? `<p class="lt-relation-selection">${collection.relatedPeople?.length ? '当前人物' : '当前成员'}：<strong>${escapeHtml(personName(collection, state.member)?.display ?? state.member)}</strong></p>` : ''}<div class="lt-relation-graph-container"${state.relationMode === 'list' ? ' hidden' : ''}>${relationGraph(collection, state, library)}</div>${relationList(collection, state, library)}</section>`;
+  const list = state.relationMode === 'list';
+  const people = [...orderedCollectionMembers(collection), ...collectionRelatedPeople(collection)];
+  const stat = `<span class="lt-graph-stat"><strong>${people.length}</strong> 位人物 · <strong>${collection.resolvedRelations.length}</strong> 条关系</span>`;
+  const current = state.member
+    ? `<p class="lt-relation-selection">${collection.relatedPeople?.some((item) => item.id === state.member) ? '当前关联人物' : '当前成员'}：<strong>${escapeHtml(personName(collection, state.member)?.display ?? state.member)}</strong></p>`
+    : '';
+  return `<section class="lt-section" aria-labelledby="collection-relations" data-collection-relations><h2 id="collection-relations" class="sr-only">人物关系</h2><div class="lt-collection-toolbar"><div class="lt-collection-find"><label for="collection-person-query">查找人物</label><input id="collection-person-query" type="search" placeholder="输入姓名或别名" autocomplete="off"><button type="button" class="lt-button lt-button-secondary" data-collection-search-clear hidden>清空</button></div><div class="lt-segmented" aria-label="关系呈现方式"><button type="button" data-collection-view-mode="graph" aria-pressed="${!list}">关系图</button><button type="button" data-collection-view-mode="list" aria-pressed="${list}">关系列表</button></div></div><div class="lt-relation-members" aria-label="${collection.relatedPeople?.length ? '按人物筛选关系' : '按成员筛选关系'}"><button type="button" data-collection-member-filter="" data-collection-url="${collectionUrl(collection, { ...state, member: undefined })}#collection-view" aria-pressed="${!state.member}"${!state.member ? ' class="is-selected"' : ''}>${collection.relatedPeople?.length ? '全部人物' : '全部成员'}</button>${choices}</div><p class="lt-section-note" data-collection-match-message aria-live="polite" hidden></p><div class="lt-relation-graph-container"${list ? ' hidden' : ''}>${relationGraph(collection, state, library)}</div><div class="lt-relation-list-container"${list ? '' : ' hidden'}><div class="lt-local-graph-header lt-list-graph-header"><div class="lt-graph-header-top">${stat}</div></div>${current}${relationList(collection, state, library)}</div></section>`;
 }
 
 function events(collection: CollectionDetail): string {
-  return `<section class="lt-section" aria-labelledby="collection-events"><h2 id="collection-events">相关纪事</h2><p class="lt-section-note">只显示系列显式收录的事件，不从成员生卒年或共同朝代自动补充。</p><ol class="lt-collection-event-list">${collection.eventRecords
+  return `<section class="lt-section" aria-labelledby="collection-events"><h2 id="collection-events" class="sr-only">相关纪事</h2><ol class="lt-collection-event-list">${collection.eventRecords
     .slice()
     .sort((left, right) => left.year - right.year || left.id.localeCompare(right.id))
     .map(
@@ -453,7 +585,8 @@ function events(collection: CollectionDetail): string {
 }
 
 function workItem(work: PersonWork): string {
-  return `<article class="lt-collection-work"><div class="lt-work-heading"><h3>${escapeHtml(work.title)}</h3>${work.kind ? `<span class="lt-tag">${escapeHtml(WORK_KIND_NAMES[work.kind] ?? work.kind)}</span>` : ''}</div><p class="lt-data">${work.year === undefined ? '创作年未记录' : formatYear(work.year, work.yearAccuracy)}</p>${work.note ? `<p>${linkedProse(work, 'note', work.note)}</p>` : ''}${accuracyNote(work.yearAccuracy, work.yearNote, '创作')}${expandableSources(work.sources)}</article>`;
+  // 作品排成一行：标题与体裁、创作年与精度、说明与出处各占一栏。
+  return `<article class="lt-collection-work"><div class="lt-work-heading"><h3>${escapeHtml(work.title)}</h3>${work.kind ? `<span class="lt-tag">${escapeHtml(WORK_KIND_NAMES[work.kind] ?? work.kind)}</span>` : ''}</div><div class="lt-work-meta"><span class="lt-data">${work.year === undefined ? '创作年未记录' : formatYear(work.year, work.yearAccuracy)}</span>${accuracyNote(work.yearAccuracy, work.yearNote, '创作')}</div><div class="lt-work-body">${work.note ? `<p>${linkedProse(work, 'note', work.note)}</p>` : ''}${expandableSources(work.sources)}</div></article>`;
 }
 
 function works(collection: CollectionDetail, result: CollectionWorksResult): string {
@@ -494,16 +627,15 @@ function works(collection: CollectionDetail, result: CollectionWorksResult): str
         `<section class="lt-collection-work-group" id="collection-member-${encodeURIComponent(id)}" aria-labelledby="collection-work-${escapeHtml(id)}"><div class="lt-collection-work-group-head"><div><h3 id="collection-work-${escapeHtml(id)}">${personLink(collection, id)}</h3><span class="lt-data">${escapeHtml(collectionLifeDates(person))}</span></div><span class="lt-tag">${memberWorks.length} 篇/部</span></div>${role ? `<p class="lt-section-note">${linkedProse(collection, `member:${person.id}`, role)}</p>` : ''}<div class="lt-collection-work-list">${memberWorks.map(workItem).join('')}</div></section>`,
     )
     .join('');
+  // 未整理的成员并作一句，不再逐个重复同一句提示。
   const unlisted =
     totalWorks > 0 && withoutWorks.length > 0
-      ? `<aside class="lt-collection-work-unlisted" aria-label="尚未整理作品条目"><h3>尚未整理作品条目</h3><ul>${withoutWorks
-          .map(({ id }) => `<li>${personLink(collection, id)}<span>尚未整理作品条目</span></li>`)
-          .join('')}</ul></aside>`
+      ? `<aside class="lt-collection-work-unlisted" aria-label="尚未整理作品条目"><p>尚未整理作品条目：${withoutWorks.map(({ id }) => personLink(collection, id)).join('、')}</p></aside>`
       : '';
   const failures = result.failedIds.length
     ? `<div class="lt-module-error" role="status"><h3>部分人物作品暂时无法加载</h3><p>未能读取：${result.failedIds.map((id) => escapeHtml(personName(collection, id)?.display ?? id)).join('、')}。其他人物作品仍可浏览。</p><button class="lt-button" type="button" data-collection-retry="works">重试作品</button></div>`
     : '';
-  return `<section class="lt-section" aria-labelledby="collection-works"><h2 id="collection-works">成员作品</h2><p class="lt-section-note">按成员编辑顺序聚合已整理作品；没有创作年时明确保留缺省。</p>${failures}${summaryBar}${groups || (!result.failedIds.length ? '<p class="lt-empty">成员作品尚未整理。</p>' : '')}${unlisted}</section>`;
+  return `<section class="lt-section" aria-labelledby="collection-works"><h2 id="collection-works" class="sr-only">成员作品</h2>${failures}${summaryBar}${groups || (!result.failedIds.length ? '<p class="lt-empty">成员作品尚未整理。</p>' : '')}${unlisted}</section>`;
 }
 
 interface ProjectedRouteNode {
@@ -730,15 +862,24 @@ export function renderCollectionDetail(
     members: () => {
       const members = orderedCollectionMembers(collection);
       const searchable = members.length >= 10;
-      return `<section class="lt-section" aria-labelledby="collection-members"${searchable ? ' data-person-roster="collection"' : ''}><h2 id="collection-members">系列人物 <span class="lt-data">${members.length} 位</span></h2>${listBasis(collection)}${collection.memberGroups?.length ? '' : '<p class="lt-section-note">按编辑阅读顺序排列；成员顺序不表示连续师承或影响关系。</p>'}${searchable ? rosterSearchBar('collection-roster-list', '群像成员名录', '成员', members.length) : ''}<div id="collection-roster-list" data-reading-links>${memberRoster(collection, members, searchable)}</div></section>${relatedPeopleSection(collection)}`;
+      return `<section class="lt-section" aria-labelledby="collection-members"${searchable ? ' data-person-roster="collection"' : ''}><h2 id="collection-members" class="sr-only">系列人物</h2>${listBasis(collection)}${searchable ? rosterSearchBar('collection-roster-list', '群像成员名录', '成员', members.length) : ''}<div id="collection-roster-list" data-reading-links>${memberRoster(collection, members, searchable)}</div></section>${relatedPeopleSection(collection)}`;
     },
-    timeline: () => timeline(collection),
+    timeline: () => timeline(collection, library),
     relations: () => relations(collection, state, library),
     events: () => events(collection),
     works: () => works(collection, worksResult ?? { people: [], failedIds: [] }),
     route: () => routeView(collection, library),
   };
-  return `<main class="lt-page lt-collection-page" id="main-content" tabindex="-1" data-study-footprint-bucket="collections" data-study-footprint-id="${escapeHtml(collection.id)}">${state.invalid.length ? `<aside class="lt-notice" role="status">无法识别页内参数：${state.invalid.map(escapeHtml).join('、')}。已保留系列内容，并使用可用视图。</aside>` : ''}<div class="lt-collection-hero lt-detail-hero">${collectionHero(collection, library)}<div class="lt-era-tabs lt-collection-tabs" role="tablist" aria-label="系列内容" data-collection-tabs>${views.map((view) => `<a id="collection-tab-${view}" role="tab" href="${collectionUrl(collection, { tab: view })}" data-site-link data-collection-tab="${view}" aria-controls="collection-view" aria-selected="${state.tab === view}" tabindex="${state.tab === view ? '0' : '-1'}">${COLLECTION_VIEW_NAMES[view]}</a>`).join('')}</div></div><div class="lt-collection-view" id="collection-view" role="tabpanel" aria-labelledby="collection-tab-${state.tab}" tabindex="-1">${content[state.tab]()}</div></main>`;
+  const notice = state.invalid.length
+    ? `<aside class="lt-notice" role="status">无法识别页内参数：${state.invalid.map(escapeHtml).join('、')}。已保留系列内容，并使用可用视图。</aside>`
+    : '';
+  const tabs = views
+    .map(
+      (view) =>
+        `<a id="collection-tab-${view}" role="tab" href="${collectionUrl(collection, { tab: view })}" data-site-link data-collection-tab="${view}" aria-controls="collection-view" aria-selected="${state.tab === view}" tabindex="${state.tab === view ? '0' : '-1'}">${COLLECTION_VIEW_NAMES[view]}</a>`,
+    )
+    .join('');
+  return `<main class="lt-page lt-collection-page" id="main-content" tabindex="-1" data-study-footprint-bucket="collections" data-study-footprint-id="${escapeHtml(collection.id)}">${collectionHero(collection, library)}${notice}<div class="lt-era-tabs lt-collection-tabs" role="tablist" aria-label="系列内容" data-collection-tabs>${tabs}</div><div class="lt-collection-view" id="collection-view" role="tabpanel" aria-labelledby="collection-tab-${state.tab}" tabindex="-1">${content[state.tab]()}</div></main>`;
 }
 
 export async function collectionPage(

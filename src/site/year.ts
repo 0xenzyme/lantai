@@ -1,21 +1,19 @@
 import type { EventRecord } from '../types';
 import { pageBanner } from './banner';
-import {
-  credibilityBadge,
-  entityLink,
-  eventSummary,
-  lifeDates,
-  sectionHeading,
-  type CredibilityTier,
-} from './components';
+import { credibilityBadge, entityLink, eventSummary, lifeDates, sectionHeading } from './components';
 import { categoryName, polityName, type SiteLibrary } from './data';
 import { escapeHtml } from './escape';
 import { formatEventRange, formatYear } from './format';
 import { icon } from './icons';
 import type { YearShareCardPayload } from './share-cards';
 import {
+  buildYearIndex,
   buildYearSnapshot,
+  eventYearRange,
+  formatReignYear,
   shiftYear,
+  type YearIndexEntry,
+  type YearIndexGroup,
   type YearLivingPerson,
   type YearReignEntry,
   type YearSnapshot,
@@ -29,18 +27,20 @@ interface CuratedYearSlice {
 
 const CURATED_YEAR_SLICES: readonly CuratedYearSlice[] = [
   { year: -221, title: '秦统一六国', note: '嬴政称始皇帝，分天下为三十六郡，书同文、车同轨。' },
-  { year: 208, title: '建安十三年 · 赤壁之战', note: '曹操南下荆州，孙刘联军于赤壁拒曹，三国格局渐成。' },
-  { year: 627, title: '贞观元年', note: '唐太宗李世民即位改元，贞观之治由此发端。' },
-  { year: 755, title: '天宝十四载 · 安史之乱', note: '范阳节度使安禄山起兵，李白、杜甫、颜真卿同世亲历盛衰转折。' },
-  { year: 1069, title: '熙宁二年 · 熙宁变法', note: '宋神宗任用王安石行新法，苏轼、司马光等名臣同朝激辩。' },
-  { year: 1279, title: '至元十六年 / 祥兴二年 · 崖山海战', note: '元军与南宋军决战崖山，南宋倾覆而天下一统。' },
-  { year: 1368, title: '洪武元年 · 明代建立', note: '朱元璋于应天府即帝位建元洪武，徐达北伐攻克大都。' },
-  { year: 1840, title: '道光二十年 · 鸦片战争', note: '林则徐虎门销烟后战事起，中国近代史由此转折。' },
+  { year: 208, title: '赤壁之战', note: '曹操南下荆州，孙刘联军于赤壁拒曹，三国格局渐成。' },
+  { year: 627, title: '贞观之治发端', note: '唐太宗李世民即位改元，贞观之治由此发端。' },
+  { year: 755, title: '安史之乱', note: '范阳节度使安禄山起兵，李白、杜甫、颜真卿同世亲历盛衰转折。' },
+  { year: 1069, title: '熙宁变法', note: '宋神宗任用王安石行新法，苏轼、司马光等名臣同朝激辩。' },
+  { year: 1279, title: '崖山海战', note: '元军与南宋军决战崖山，南宋倾覆而天下一统。' },
+  { year: 1368, title: '明代建立', note: '朱元璋于应天府即帝位建元洪武，徐达北伐攻克大都。' },
+  { year: 1840, title: '鸦片战争', note: '林则徐虎门销烟后战事起，中国近代史由此转折。' },
 ];
 
-function yearJumpForm(initialValue = ''): string {
-  return `<form class="lt-year-jump-form" action="/year" method="get" role="search" aria-label="年份或年号跳转" data-year-jump-form>
-    <label for="year-jump-input">${initialValue ? '年份或年号' : '输入公元年份或年号'}</label>
+/** 跳转表单；带上收录范围，超出范围的输入在提交时就地提示，不进空白切片。 */
+function yearJumpForm(initialValue = '', range?: { from: number; to: number }): string {
+  const rangeAttr = range ? ` data-year-range="${range.from},${range.to}"` : '';
+  return `<form class="lt-year-jump-form" action="/year" method="get" role="search" aria-label="年份或年号跳转" data-year-jump-form${rangeAttr}>
+    <label for="year-jump-input">年份或年号</label>
     <div class="lt-year-jump-box">
       <input id="year-jump-input" name="q" type="search" value="${escapeHtml(initialValue)}" placeholder="如 755、前221、天宝十四载" required />
       <button class="lt-button" type="submit">${initialValue ? '跳转' : '跳转那一年'}</button>
@@ -73,26 +73,48 @@ function yearEventGroup(phase: 'started' | 'ongoing', events: EventRecord[]): st
   </div>`;
 }
 
-function curatedSliceCard(slice: CuratedYearSlice, library: SiteLibrary): string {
+/** 精选切片一年一行：年份与年号、事件与一句说明、当年规模；年号由词表推出，不再写进标题。 */
+function curatedSliceRow(slice: CuratedYearSlice, library: SiteLibrary): string {
   const snapshot = buildYearSnapshot(slice.year, library);
   const eventCount = snapshot.started.length + snapshot.ongoing.length;
-  const reignText = snapshot.reigns
+  const reign = snapshot.reigns
     .slice(0, 2)
-    .map((r) => `${r.name}第${r.reignYear}年`)
+    .map((entry) => formatReignYear(entry, entry.reignYear))
     .join(' · ');
-  return `<article class="lt-year-slice-card">
-    <a href="/year/${slice.year}" data-site-link>
-      <div class="lt-year-slice-head">
-        <span class="lt-year-slice-year">${escapeHtml(snapshot.label)}</span>
-        ${reignText ? `<span class="lt-tag">${escapeHtml(reignText)}</span>` : ''}
-      </div>
-      <h3>${escapeHtml(slice.title)}</h3>
-      <p>${escapeHtml(slice.note)}</p>
-      <p class="lt-data lt-year-slice-meta">${eventCount} 条当年/持续事件 · ${snapshot.livingPeople.length} 位在世人物</p>
-    </a>
-  </article>`;
+  return `<li><a href="/year/${slice.year}" data-site-link><span class="lt-year-slice-year">${escapeHtml(snapshot.label)}${reign ? `<small>${escapeHtml(reign)}</small>` : ''}</span><span class="lt-year-slice-copy"><strong>${escapeHtml(slice.title)}</strong><span>${escapeHtml(slice.note)}</span></span><span class="lt-year-slice-meta">${eventCount} 条事件 · ${snapshot.livingPeople.length} 位在世人物</span></a></li>`;
 }
 
+/** 大事年一行一年：年份链接、当年年号（并立年号里能对上事件的那一个）、当年开始的事件。 */
+function yearIndexRow(entry: YearIndexEntry): string {
+  const names = entry.events.slice(0, 3);
+  const more = entry.events.length - names.length;
+  // 并立几个年号而事件又与在位者对不上时，宁可不标，免得张冠李戴。
+  const reign =
+    entry.reigns.length === 1 || entry.reignMatched ? formatReignYear(entry.reigns[0], entry.reigns[0].reignYear) : '';
+  return `<li class="lt-year-index-row"><a class="lt-year-index-year" href="/year/${entry.year}" data-site-link>${escapeHtml(formatYear(entry.year))}</a><span class="lt-year-index-body"><span class="lt-year-index-reign">${escapeHtml(reign)}</span><span class="lt-year-index-events">${names.map((event) => entityLink('event', event.id, event.display || event.name)).join('、')}${more > 0 ? `<span class="lt-data">共 ${entry.events.length} 条</span>` : ''}</span></span></li>`;
+}
+
+/**
+ * 一个世纪一组：带三星事件的年份成行，其余有事件的年份以链接附在组末，悬停可见事件名。
+ * 分组默认收起，宽屏由页面脚本全部展开成一页长卷。
+ */
+function yearIndexGroup(group: YearIndexGroup): string {
+  const featured = group.years.filter((entry) => entry.milestone);
+  const rest = group.years.filter((entry) => !entry.milestone);
+  const restLinks = rest
+    .map((entry) => {
+      const names = entry.events.map((event) => event.display || event.name).join('、');
+      return `<a href="/year/${entry.year}" data-site-link title="${escapeHtml(`${formatYear(entry.year)}：${names}`)}">${escapeHtml(formatYear(entry.year))}</a>`;
+    })
+    .join('<span class="lt-year-index-sep" aria-hidden="true">、</span>');
+  return `<details class="lt-year-index-group">
+    <summary><h3 id="year-index-${group.id}">${escapeHtml(group.label)}</h3><span class="lt-data">${group.years.length} 年</span></summary>
+    ${featured.length ? `<ul class="lt-year-index-list">${featured.map(yearIndexRow).join('')}</ul>` : ''}
+    ${rest.length ? `<p class="lt-year-index-rest"><span>另有</span>${restLinks}</p>` : ''}
+  </details>`;
+}
+
+/** 政权年号一行一条：天宝十四载 · 唐 · 在位者 · 年号起止；有考订注记时另起一行。 */
 function renderReignItem(reign: YearReignEntry, library: SiteLibrary): string {
   const polity = polityName(library, reign.polity);
   const ruler = reign.rulerId
@@ -100,55 +122,41 @@ function renderReignItem(reign: YearReignEntry, library: SiteLibrary): string {
     : `<span class="lt-year-reign-ruler">${escapeHtml(reign.rulerName)}</span>`;
   const range = `${formatYear(reign.from, 'exact', false)}—${formatYear(reign.to, 'exact', false)} 年`;
   return `<li class="lt-year-reign-item">
-    <div class="lt-year-reign-main">
-      <span class="lt-tag">${escapeHtml(polity)}</span>
-      <strong class="lt-year-reign-title">${escapeHtml(reign.name)} 第 ${reign.reignYear} 年${reign.reignYear === 1 ? '（元年）' : ''}</strong>
-      <span class="lt-year-reign-sep" aria-hidden="true">·</span>
-      ${ruler}
-    </div>
-    <div class="lt-year-reign-meta">
-      <span class="lt-data">年号起止：${escapeHtml(range)}</span>
-      ${reign.note ? `<p class="lt-year-reign-note">${escapeHtml(reign.note)}</p>` : ''}
-    </div>
+    <strong class="lt-year-reign-title">${escapeHtml(formatReignYear(reign, reign.reignYear))}</strong>
+    <span class="lt-year-reign-polity">${escapeHtml(polity)}</span>
+    ${ruler}
+    <span class="lt-data lt-year-reign-meta">年号起止：${escapeHtml(range)}</span>
+    ${reign.note ? `<p class="lt-year-reign-note">${escapeHtml(reign.note)}</p>` : ''}
   </li>`;
 }
 
+/** 在世人物一人一行：姓名、当年年龄与精度、生卒、头衔与身份、对比入口；身份是文字，不包标签。 */
 function renderLivingPersonItem(item: YearLivingPerson, library: SiteLibrary): string {
   const { person } = item;
   const name = person.display || person.name;
-  const badge =
-    item.ageAccuracy === 'unknown'
-      ? credibilityBadge('disputed', '生年未详')
-      : credibilityBadge(item.ageAccuracy as CredibilityTier);
-  const catTags = item.categories.map((id) => `<span class="lt-tag">${escapeHtml(categoryName(library, id))}</span>`);
-  const polityTags = (person.polity ?? []).map(
-    (id) => `<span class="lt-tag lt-year-polity-tag">${escapeHtml(polityName(library, id))}</span>`,
-  );
+  // 年龄写法里已经写明「生年异说」「生年未详」的，不再重复挂档位。
+  const badge = item.ageAccuracy === 'approx' || item.ageAccuracy === 'exact' ? credibilityBadge(item.ageAccuracy) : '';
+  const identity = [
+    ...item.categories.map((id) => categoryName(library, id)),
+    ...(person.polity ?? []).map((id) => polityName(library, id)),
+  ].join(' · ');
   return `<article class="lt-year-person-card">
-    <div class="lt-year-person-head">
-      <div>
-        <h3>${entityLink('person', person.id, name)}</h3>
-        <p class="lt-data lt-year-person-life">${lifeDates({
-          birth: person.birth,
-          birthAccuracy: item.birthAccuracy,
-          death: person.death,
-          deathAccuracy: item.deathAccuracy,
-        })}</p>
-      </div>
-      <div class="lt-year-person-age">
-        <span class="lt-year-age-pill">${escapeHtml(item.ageLabel)}</span>
-        ${badge}
-      </div>
-    </div>
-    ${person.title ? `<p class="lt-year-person-title">${escapeHtml(person.title)}</p>` : ''}
-    ${catTags.length || polityTags.length ? `<div class="lt-tags">${catTags.join('')}${polityTags.join('')}</div>` : ''}
-    <div class="lt-year-person-actions">
-      <a class="lt-year-compare-link" href="/compare?people=${encodeURIComponent(person.id)}" data-site-link>以此人开始对比 ${icon('arrow-right')}</a>
-    </div>
+    <h3 class="lt-year-person-name">${entityLink('person', person.id, name)}</h3>
+    <span class="lt-year-person-age">${escapeHtml(item.ageLabel)}${badge}</span>
+    <span class="lt-data lt-year-person-life">${escapeHtml(
+      lifeDates({
+        birth: person.birth,
+        birthAccuracy: item.birthAccuracy,
+        death: person.death,
+        deathAccuracy: item.deathAccuracy,
+      }),
+    )}</span>
+    <span class="lt-year-person-copy">${person.title ? `<span class="lt-year-person-title">${escapeHtml(person.title)}</span>` : ''}${identity ? `<span class="lt-year-person-identity">${escapeHtml(identity)}</span>` : ''}</span>
+    <a class="lt-year-compare-link" href="/compare?people=${encodeURIComponent(person.id)}" data-site-link>以此人开始对比 ${icon('arrow-right')}</a>
   </article>`;
 }
 
-function invalidYearPage(rawYear: string): string {
+function invalidYearPage(rawYear: string, range?: { from: number; to: number }): string {
   const isZero = rawYear.trim() === '0';
   return `<main class="lt-page lt-year-page lt-year-invalid" id="main-content" tabindex="-1">
     ${pageBanner({
@@ -158,7 +166,7 @@ function invalidYearPage(rawYear: string): string {
         ? '历史纪年从公元前 1 年直接衔接公元 1 年，中间不存在公元 0 年。'
         : `路由参数「${rawYear}」不是有效的非零整数年份。`,
       breadcrumb: `<p class="lt-page-banner-breadcrumb"><a href="/" data-site-link>兰台</a> / <a href="/year" data-site-link>那一年</a> / 年份无效</p>`,
-      body: yearJumpForm(),
+      actions: yearJumpForm('', range),
     })}
     <section class="lt-section lt-year-invalid-guide">
       <h2>重新选择年份</h2>
@@ -173,25 +181,28 @@ function invalidYearPage(rawYear: string): string {
 }
 
 export function yearDirectoryPage(library: SiteLibrary): string {
+  const groups = buildYearIndex(library);
+  const yearCount = groups.reduce((sum, group) => sum + group.years.length, 0);
   return `<main class="lt-page lt-year-page lt-year-directory-page" id="main-content" tabindex="-1">
     ${pageBanner({
       image: 'events',
-      title: '那一年 · 历史共时切片',
-      subtitle:
-        '输入任意公元年份或帝王年号，横切同一历史瞬间：当朝政权年号、当年发生与持续中的大事、以及同世在世人物与年龄。',
+      title: '那一年',
+      subtitle: '输入公元年份或年号，看当朝年号、当年大事与在世人物。',
       breadcrumb: `<p class="lt-page-banner-breadcrumb"><a href="/" data-site-link>兰台</a> / 那一年</p>`,
-      body: yearJumpForm(),
+      actions: yearJumpForm('', eventYearRange(library)),
     })}
-    <section class="lt-section" aria-labelledby="year-curated-title">
-      ${sectionHeading('精选历史切片', {
-        id: 'year-curated-title',
-        description: '挑选转折性年份进入共时显微镜，观察同一时刻的历史横截面。',
-      })}
-      <div class="lt-year-slices-grid">
-        ${CURATED_YEAR_SLICES.map((slice) => curatedSliceCard(slice, library)).join('')}
-      </div>
-      <p class="lt-year-section-more"><a href="/compare" data-site-link>想把同一时刻的人物并排细看？前往自由对比台 →</a></p>
+    <section class="lt-section lt-year-curated" aria-labelledby="year-curated-title">
+      ${sectionHeading('精选切片', { id: 'year-curated-title' })}
+      <ol class="lt-year-slice-list">${CURATED_YEAR_SLICES.map((slice) => curatedSliceRow(slice, library)).join('')}</ol>
     </section>
+    <section class="lt-section lt-year-index" aria-labelledby="year-index-title">
+      ${sectionHeading('大事年', {
+        id: 'year-index-title',
+        description: `带三星事件的年份单独成行，其余有事件的年份附在各世纪末尾；共 ${yearCount} 个年份有事件收录。`,
+      })}
+      <div class="lt-year-index-columns" data-year-index>${groups.map(yearIndexGroup).join('')}</div>
+    </section>
+    <p class="lt-year-section-more"><a href="/compare" data-site-link>同一年的人物并排比较，前往对比台 →</a></p>
   </main>`;
 }
 
@@ -203,12 +214,11 @@ function buildYearSharePayload(
 ): YearShareCardPayload {
   const yearLabel = snapshot.label.startsWith('前') ? `公元${snapshot.label}` : `公元 ${snapshot.label}`;
   const reignTitles = snapshot.reigns.map(
-    (r) =>
-      `${polityName(library, r.polity)} · ${r.name}${r.reignYear === 1 ? '元年' : `第 ${r.reignYear} 年`}（${r.rulerName}）`,
+    (r) => `${polityName(library, r.polity)} · ${formatReignYear(r, r.reignYear)}（${r.rulerName}）`,
   );
   const allEvents = [...snapshot.started, ...snapshot.ongoing];
   const events = allEvents.slice(0, 4).map((ev) => {
-    const phase = ev.year === snapshot.year ? '当年立始' : `跨年持续（${formatEventRange(ev)}）`;
+    const phase = ev.year === snapshot.year ? '当年发生' : `跨年持续（${formatEventRange(ev)}）`;
     const meta = [phase, ev.place, ev.desc?.split('\n')[0]?.trim()].filter(Boolean).join(' · ');
     return {
       title: ev.display || ev.name,
@@ -256,11 +266,19 @@ function buildYearSharePayload(
 export function yearSnapshotPage(rawYear: string, library: SiteLibrary, search: string): string {
   const trimmed = rawYear.trim();
   const parsed = /^-?\d+$/.test(trimmed) ? Number(trimmed) : Number.NaN;
+  const range = eventYearRange(library);
   if (!Number.isSafeInteger(parsed) || parsed === 0) {
-    return invalidYearPage(rawYear);
+    return invalidYearPage(rawYear, range);
   }
 
   const snapshot = buildYearSnapshot(parsed, library);
+  // 超出事件收录范围的年份不报错，但要说清楚这是空白切片，并指向最近的大事年。
+  const outOfRange = range !== undefined && (parsed < range.from || parsed > range.to);
+  const nearestEventYear = snapshot.nextEventYear ?? snapshot.prevEventYear;
+  const rangeNotice =
+    outOfRange && range
+      ? `<aside class="lt-notice lt-year-range-notice" role="status">${escapeHtml(formatYear(parsed))}在本站事件收录范围（${escapeHtml(formatYear(range.from))}—${escapeHtml(formatYear(range.to))}）之外，没有这一年的切片。${nearestEventYear !== undefined ? `最近的大事年是 <a href="/year/${nearestEventYear}" data-site-link>${formatYear(nearestEventYear)}</a>。` : ''}</aside>`
+      : '';
   const query = new URLSearchParams(search);
   const activities = [...new Map(library.people.map((person) => [person.id, person])).values()].flatMap((person) =>
     (person.activityPoints ?? [])
@@ -297,18 +315,32 @@ export function yearSnapshotPage(rawYear: string, library: SiteLibrary, search: 
     : `/year/${snapshot.year}`;
   const yearPayload = buildYearSharePayload(snapshot, filteredPeople, library, sharePath);
 
-  return `<main class="lt-page lt-year-page lt-year-snapshot-page" id="main-content" tabindex="-1">
-    ${pageBanner({
-      image: 'events',
-      title: `${snapshot.label} · 那一年`,
-      subtitle: `${totalEvents} 条事件 · ${snapshot.livingPeople.length} 位在世人物 · ${reignSummary}`,
-      breadcrumb: `<p class="lt-page-banner-breadcrumb"><a href="/" data-site-link>兰台</a> / <a href="/year" data-site-link>那一年</a> / ${escapeHtml(snapshot.label)}</p>`,
-      actions: `<a class="lt-button lt-button-secondary" href="${escapeHtml(nearbyTimelineHref)}" data-timeline-link>${icon('timeline')}<span>查看附近年表</span></a><button type="button" class="lt-button lt-button-secondary" data-share-card="year" data-share-payload="${escapeHtml(JSON.stringify(yearPayload))}">生成年份分享卡</button>`,
-    })}
-    <nav class="lt-year-nav" aria-label="年份切换与快速跳转">
+  const banner = pageBanner({
+    image: 'events',
+    title: `${snapshot.label} · 那一年`,
+    subtitle: `${totalEvents} 条事件 · ${snapshot.livingPeople.length} 位在世人物 · ${reignSummary}`,
+    breadcrumb: `<p class="lt-page-banner-breadcrumb"><a href="/" data-site-link>兰台</a> / <a href="/year" data-site-link>那一年</a> / ${escapeHtml(snapshot.label)}</p>`,
+    // 收录范围外的年份没有可分享的切片，也谈不上「附近」的年表。
+    actions: outOfRange
+      ? ''
+      : `<a class="lt-button lt-button-secondary" href="${escapeHtml(nearbyTimelineHref)}" data-timeline-link>${icon('timeline')}<span>查看附近年表</span></a><button type="button" class="lt-button lt-button-secondary" data-share-card="year" data-share-payload="${escapeHtml(JSON.stringify(yearPayload))}">生成年份分享卡</button>`,
+  });
+  const nav = `<nav class="lt-year-nav" aria-label="年份切换与快速跳转">
       ${yearStepLinks(snapshot)}
-      ${yearJumpForm(String(snapshot.year))}
-    </nav>
+      ${yearJumpForm(String(snapshot.year), range)}
+    </nav>`;
+  // 超出收录范围就只留横幅、年份切换和一句说明，不再铺三个空分区。
+  if (outOfRange) {
+    return `<main class="lt-page lt-year-page lt-year-snapshot-page" id="main-content" tabindex="-1">
+    ${banner}
+    ${nav}
+    ${rangeNotice}
+  </main>`;
+  }
+
+  return `<main class="lt-page lt-year-page lt-year-snapshot-page" id="main-content" tabindex="-1">
+    ${banner}
+    ${nav}
 
     <section class="lt-section lt-year-events-section" aria-labelledby="year-events-title">
       <h2 id="year-events-title">当年事件</h2>
@@ -334,16 +366,13 @@ export function yearSnapshotPage(rawYear: string, library: SiteLibrary, search: 
       <div class="lt-section-heading">
         <div>
           <h2 id="year-people-title">当年在世人物 <span>${filteredPeople.length}</span></h2>
-          <p>按实岁从长到幼排列；实岁与虚岁均依生年精度标注。</p>
+          <p>按实岁从长到幼排列；年龄精度随生年标注。</p>
         </div>
-        <div class="lt-year-people-head-actions">
-          ${
-            compareTopHref
-              ? `<a class="lt-button" href="${escapeHtml(compareTopHref)}" data-site-link>在对比台对比前 ${topCompareIds.length} 人 ${icon('arrow-right')}</a>`
-              : ''
-          }
-          <a class="lt-button lt-button-secondary" href="${escapeHtml(nearbyTimelineHref)}" data-timeline-link>前往年代相近时间轴</a>
-        </div>
+        ${
+          compareTopHref
+            ? `<a class="lt-year-compare-top" href="${escapeHtml(compareTopHref)}" data-site-link>在对比台对比前 ${topCompareIds.length} 人 ${icon('arrow-right')}</a>`
+            : ''
+        }
       </div>
       ${invalidCategoryNotice}
       ${

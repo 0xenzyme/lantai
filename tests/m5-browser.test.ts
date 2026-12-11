@@ -225,9 +225,11 @@ test('M5 Chrome 真实儒家传承、来源往返、键盘和响应式', { timeo
     assert.equal(await page.locator('.lt-collection-relation-list > li').count(), 2);
     assert.equal(await page.locator('.lt-relation-node').count(), 5);
     assert.equal(await page.locator('.lt-relation-edge line[marker-end]').count(), 2);
-    assert.match(await page.locator('.lt-collection-relation-list').innerText(), /孔子 → 颜回/);
-    assert.match(await page.locator('.lt-collection-relation-list').innerText(), /孔子 → 曾子/);
-    assert.doesNotMatch(await page.locator('.lt-collection-relation-list').innerText(), /孟子 → 朱熹/);
+    // 关系行左端的两个人名连着读，列表里不再复述一遍「甲 → 乙」。
+    const endpoints = await page.locator('.lt-relation-endpoints').allTextContents();
+    assert.ok(endpoints.includes('孔子→颜回'));
+    assert.ok(endpoints.includes('孔子→曾子'));
+    assert.ok(!endpoints.some((text) => /孟子→朱熹|朱熹→孟子/.test(text)));
     await page.locator('[data-collection-view-mode="list"]').click();
     assert.equal(await page.locator('.lt-relation-graph-container').isHidden(), true);
     assert.match(page.url(), /relation=list/);
@@ -503,7 +505,7 @@ test('M5 Chrome 隔离 fixture 事件、作品、空状态与局部重试', { ti
     await ready(page, '.lt-relation-list');
     assert.equal(await page.locator('.lt-relation-node').count(), 5);
     assert.equal(await page.locator('.lt-relation-edge').count(), 2);
-    assert.match(await page.locator('.lt-relation-list').innerText(), /丙 与 丁/);
+    assert.ok((await page.locator('.lt-relation-endpoints').allTextContents()).includes('丙与丁'));
     await page.locator('[data-collection-member-filter="fixture-e"]').click();
     await ready(page, '.lt-empty-results');
     assert.match(await page.locator('.lt-empty-results').innerText(), /该成员没有系列内直接关系/);
@@ -566,7 +568,8 @@ test('群像别名筛选同步图与列表，点击或触摸连线可读注记�
       const id = mobile ? 'liu-bang' : 'su-shi';
       const alias = mobile ? '沛公' : '东坡居士';
       const expectedName = mobile ? '汉高祖' : '苏轼';
-      const original = `${origin}/collections/${slug}?tab=relations`;
+      // 几条关系默认先用列表读；桌面端这里测的是图，显式打开关系图。
+      const original = `${origin}/collections/${slug}?tab=relations${mobile ? '' : '&relation=graph'}`;
       await page.goto(original);
       await ready(page, '#collection-person-query');
       const query = page.getByRole('searchbox', { name: '查找人物' });
@@ -613,7 +616,7 @@ test('群像别名筛选同步图与列表，点击或触摸连线可读注记�
         assert.equal(await hit.evaluate((el, p) => document.elementFromPoint(p.x, p.y) === el, point), true);
         await page.mouse.click(point.x, point.y);
       }
-      const note = page.locator('#collection-edge-note article:visible');
+      const note = page.locator('#collection-edge-note');
       assert.match(await note.innerText(), mobile ? /汉高祖 → 张良[\s\S]*运筹帷幄/ : /苏轼 与 苏洵[\s\S]*父子/);
       await note.scrollIntoViewIfNeeded();
       await noOverflow(page);
@@ -681,7 +684,7 @@ test('长群像名录按姓名和别名查找，返回与清空保留原来的�
     await activate(found);
     await page.waitForURL('**/people/liu-long');
     await ready(page, '.lt-person-page');
-    if (mobile) await activate(page.locator('button[data-return-fallback]'));
+    if (mobile) await activate(page.locator('[data-return-fallback]'));
     else await page.goBack();
     await found.waitFor();
     assert.equal(await input.inputValue(), '刘元伯');

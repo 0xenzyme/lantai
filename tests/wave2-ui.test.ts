@@ -3,6 +3,7 @@ import { readFileSync } from 'node:fs';
 import test from 'node:test';
 
 import { comparePage } from '../src/site/compare';
+import { buildYearIndex, eventYearRange } from '../src/site/synchronicity';
 import { retrySiteData, type SiteLibrary } from '../src/site/data';
 import { homePage } from '../src/site/home';
 import { loadSitePage, sitePageTitle, siteSectionFor } from '../src/site/page-loader';
@@ -80,7 +81,8 @@ test('「那一年」索引页与切片页渲染年号、事件、分类过滤�
 
   const snapHtml = yearSnapshotPage('755', lib, '?category=poetry');
   assert.match(snapHtml, /755 年 · 那一年/);
-  assert.match(snapHtml, /天宝 第 14 年/);
+  // 夹具里的年号没有 zaiFrom，按「年」写；数字用汉字。
+  assert.match(snapHtml, /天宝十四年/);
   assert.match(snapHtml, /href="\/people\/li-longji"/);
   assert.match(snapHtml, /href="\/year\/754"/);
   assert.match(snapHtml, /href="\/year\/756"/);
@@ -155,7 +157,6 @@ test('「自由对比台」渲染空态预设、去重上限、生卒生命条�
   assert.match(cmpHtml, /同龄对照表/);
   assert.match(cmpHtml, /共同直接参与/);
   assert.match(cmpHtml, /共同在世期间大事件/);
-  assert.match(cmpHtml, /仅基于站内显式史料关系，无记录不臆造连线/);
 
   const unknown = comparePage(realLib, '?people=ji-pifang,ji-xie');
   assert.match(unknown, /全体共同在世区间：生卒记载不全，无法确定/);
@@ -294,4 +295,111 @@ test('全站搜索、人物详情与首页轻入口渲染正确且不改动首�
     globalThis.fetch = originalFetch;
     retrySiteData();
   }
+});
+
+test('年份索引按世纪归并：没有第 0 世纪，三星事件的年份成行，并立年号只标能对上事件的那一个', () => {
+  const reign = (
+    id: string,
+    name: string,
+    polity: string,
+    rulerName: string,
+    rulerId: string,
+    from: number,
+    to: number,
+  ) => ({
+    id,
+    name,
+    polity,
+    rulerName,
+    rulerId,
+    from,
+    to,
+  });
+  const lib: SiteLibrary = {
+    catalog: catalog({
+      categories: [{ id: 'monarch', name: '帝王', rank: 1 }],
+      polities: [
+        { id: 'shu', name: '蜀汉' },
+        { id: 'wei', name: '魏' },
+      ],
+    }),
+    people: [],
+    events: [
+      eventLine({
+        events: [
+          event({ id: 'a', year: -101, importance: 3 }),
+          event({ id: 'b', year: 1, importance: 2 }),
+          event({ id: 'c', year: 100, importance: 2 }),
+          event({ id: 'd', year: 101, importance: 3 }),
+          event({ id: 'e', year: 200, importance: 2 }),
+          event({ id: 'f', year: 201, importance: 2 }),
+        ],
+      }),
+    ],
+    collections: [],
+    eras: [],
+    failures: [],
+  };
+
+  // 前 101 年归前 2 世纪，1—100 年是 1 世纪，101 年起是 2 世纪。
+  assert.deepEqual(
+    buildYearIndex(lib).map((group) => [group.label, group.years.map((entry) => entry.year)]),
+    [
+      ['公元前 2 世纪', [-101]],
+      ['公元 1 世纪', [1, 100]],
+      ['公元 2 世纪', [101, 200]],
+      ['公元 3 世纪', [201]],
+    ],
+  );
+  assert.deepEqual(eventYearRange(lib), { from: -101, to: 201 });
+
+  const split: SiteLibrary = {
+    ...lib,
+    events: [
+      ...lib.events,
+      eventLine({
+        events: [
+          event({ id: 'liu-bei-chengdi', year: 221, importance: 3, people: ['liu-bei'] }),
+          event({ id: 'wuren', year: 223, importance: 3 }),
+        ],
+      }),
+    ],
+    reignTitles: [
+      reign('wei-huangchu', '黄初', 'wei', '曹丕', 'cao-pi', 220, 226),
+      reign('shu-zhangwu', '章武', 'shu', '刘备', 'liu-bei', 221, 223),
+    ],
+  };
+  const third = buildYearIndex(split).find((group) => group.label === '公元 3 世纪')!;
+  assert.deepEqual(
+    third.years.map((entry) => [entry.year, entry.milestone, entry.reignMatched, entry.reigns[0]?.name]),
+    [
+      [201, false, false, undefined],
+      [221, true, true, '章武'],
+      [223, true, false, '黄初'],
+    ],
+    '刘备现身当年事件，章武排到黄初前面；223 年对不上在位者，只保留起年最早的顺序',
+  );
+
+  const html = yearDirectoryPage(split);
+  assert.match(html, /data-year-range="-101,223"/);
+  assert.match(html, /data-year-index/);
+  // 世纪分组是默认收起的折叠项，宽屏由脚本展开。
+  assert.equal((html.match(/<details class="lt-year-index-group">/g) ?? []).length, 4);
+  assert.doesNotMatch(html, /<details class="lt-year-index-group" open/);
+  assert.match(
+    html,
+    /href="\/year\/221"[^>]*>221 年<\/a><span class="lt-year-index-body"><span class="lt-year-index-reign">章武元年<\/span>/,
+  );
+  assert.match(
+    html,
+    /href="\/year\/223"[^>]*>223 年<\/a><span class="lt-year-index-body"><span class="lt-year-index-reign"><\/span>/,
+    '并立年号对不上事件时不标，免得张冠李戴',
+  );
+  assert.match(html, /<p class="lt-year-index-rest"><span>另有<\/span><a href="\/year\/201"/);
+
+  // 超出事件收录范围的年份给出说明，不静默留白。
+  const far = yearSnapshotPage('99999', split, '');
+  assert.match(far, /data-year-range="-101,223"/);
+  assert.match(far, /99999 年在本站事件收录范围（前 101 年—223 年）之外/);
+  assert.doesNotMatch(yearSnapshotPage('150', split, ''), /在本站事件收录范围/);
 });

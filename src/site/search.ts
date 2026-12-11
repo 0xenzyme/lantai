@@ -8,10 +8,12 @@ import type {
   SearchRecord,
   WorkSearchRecord,
 } from '../types';
+import { TYPE_NAMES } from '../app/skins';
 import { WORK_KIND_NAMES } from './collection';
+import { COLLECTION_LIST_TYPE_NAMES } from './collection-views';
 import { linkedProse, entityLink, eventDates, lifeDates, linkedBiography } from './components';
 import { CONCEPT_CATEGORY_NAMES } from './concepts';
-import { categoryName, eventRecords, type SiteLibrary } from './data';
+import { collectionCategoryName, categoryName, eventRecords, type SiteLibrary } from './data';
 import { collectionSearchScore, pagination, searchScore } from './discovery-state';
 import { escapeHtml } from './escape';
 import { formatYear } from './format';
@@ -174,6 +176,21 @@ export function searchPage(
     Number.isSafeInteger(requestedPage) && requestedPage > 0 ? requestedPage : 1,
     Math.max(1, Math.ceil(count / perPage)),
   );
+  /** 一条结果一行：名称与副题、事实、简介各占一栏；没有内容的栏留空，三栏始终对齐。 */
+  const resultRow = ({
+    title,
+    sub,
+    facts = '',
+    intro = '',
+    className = '',
+  }: {
+    title: string;
+    sub?: string;
+    facts?: string;
+    intro?: string;
+    className?: string;
+  }): string =>
+    `<article class="lt-search-row${className ? ` ${className}` : ''}"><div class="lt-search-row-title"><h3>${title}</h3>${sub ? `<p class="lt-data">${sub}</p>` : ''}</div><div class="lt-search-row-facts">${facts}</div><div class="lt-search-row-intro">${intro}</div></article>`;
   const group = <T>(id: SearchKind, title: string, items: T[], card: (item: T) => string): string => {
     if (!items.length || (type !== 'all' && type !== id)) return '';
     const previewSize = 4;
@@ -184,48 +201,124 @@ export function searchPage(
         : '';
     return `<section class="lt-section lt-search-group"><div class="lt-search-group-head"><h2>${title} <span>${items.length}</span></h2>${more}</div><div class="lt-search-results">${visible.map(card).join('')}</div></section>`;
   };
+  const jumpPanel = (className: string, titleId: string, title: string, count: number, rows: string) =>
+    `<section class="lt-section lt-search-group ${className}" aria-labelledby="${titleId}"><div class="lt-search-group-head"><h2 id="${titleId}">${title} <span>${count}</span></h2></div><div class="lt-search-results">${rows}</div></section>`;
   const timeJumpPanel =
     type === 'all' && timeMatches.length
-      ? `<section class="lt-section lt-search-time-jump" aria-labelledby="search-time-jump-title"><h2 id="search-time-jump-title">直达那一年 <span>${timeMatches.length}</span></h2><div class="lt-search-time-jump-list">${timeMatches
-          .map((match) => {
-            const reignRange = match.reignTitle
-              ? `${match.reignTitle.polity ? '' : ''}${formatYear(match.reignTitle.from, 'exact', false)}—${formatYear(match.reignTitle.to)}`
-              : '';
-            const note = match.reignTitle?.note ? ` · ${match.reignTitle.note}` : '';
-            return `<article class="lt-search-time-jump-card"><div class="lt-search-time-jump-copy"><a class="lt-search-time-jump-title" href="/year/${match.year}" data-site-link>${escapeHtml(match.label)}</a><p class="lt-data">${match.reignTitle ? escapeHtml(`年号起止：${reignRange}${note}`) : escapeHtml(`查看 ${formatYear(match.year)} 的政权年号、当年大事与在世人物`)}</p></div><a class="lt-button" href="/year/${match.year}" data-site-link><span>查看 ${escapeHtml(formatYear(match.year))}</span>${icon('arrow-right')}</a></article>`;
-          })
-          .join('')}</div></section>`
+      ? jumpPanel(
+          'lt-search-time-jump',
+          'search-time-jump-title',
+          '直达那一年',
+          timeMatches.length,
+          timeMatches
+            .map((match) => {
+              const reignRange = match.reignTitle
+                ? `${match.reignTitle.polity ? '' : ''}${formatYear(match.reignTitle.from, 'exact', false)}—${formatYear(match.reignTitle.to)}`
+                : '';
+              const note = match.reignTitle?.note ? ` · ${match.reignTitle.note}` : '';
+              return resultRow({
+                title: `<a class="lt-search-time-jump-title" href="/year/${match.year}" data-site-link>${escapeHtml(match.label)}</a>`,
+                sub: match.label === formatYear(match.year) ? '' : escapeHtml(formatYear(match.year)),
+                intro: `<p class="lt-data">${match.reignTitle ? escapeHtml(`年号起止：${reignRange}${note}`) : escapeHtml(`查看 ${formatYear(match.year)} 的政权年号、当年大事与在世人物`)}</p>`,
+              });
+            })
+            .join(''),
+        )
       : '';
   const conceptJumpPanel = conceptJumpMatches.length
-    ? `<section class="lt-section lt-search-concept-jump" aria-labelledby="search-concept-jump-title"><h2 id="search-concept-jump-title">制度切片直达 <span>${conceptJumpMatches.length}</span></h2><div class="lt-search-concept-jump-list">${conceptJumpMatches
-        .map(
-          (concept) =>
-            `<article class="lt-search-concept-jump-card"><div class="lt-search-concept-jump-copy"><div class="lt-search-concept-jump-head"><a class="lt-search-concept-jump-title" href="/concepts/${encodeURIComponent(concept.id)}" data-site-link>${escapeHtml(concept.name)}</a><span class="lt-tag">${escapeHtml(CONCEPT_CATEGORY_NAMES[concept.category])}</span></div><p class="lt-data">${concept.aliases?.length ? `别名：${concept.aliases.slice(0, 4).map(escapeHtml).join('、')} · ` : ''}${concept.proponentCount + concept.opponentCount} 位代表人物 · ${concept.eventCount} 条关联事件</p><p class="lt-search-concept-jump-summary">${linkedProse(concept, 'summary', concept.summary)}</p></div><a class="lt-button" href="/concepts/${encodeURIComponent(concept.id)}" data-site-link><span>查看制度脉络</span>${icon('arrow-right')}</a></article>`,
-        )
-        .join('')}</div></section>`
+    ? jumpPanel(
+        'lt-search-concept-jump',
+        'search-concept-jump-title',
+        '制度切片直达',
+        conceptJumpMatches.length,
+        conceptJumpMatches
+          .map((concept) =>
+            resultRow({
+              title: `<a class="lt-search-concept-jump-title" href="/concepts/${encodeURIComponent(concept.id)}" data-site-link>${escapeHtml(concept.name)}</a>`,
+              sub: escapeHtml(CONCEPT_CATEGORY_NAMES[concept.category]),
+              facts: `<p>${[
+                concept.aliases?.length ? `别名：${concept.aliases.slice(0, 4).map(escapeHtml).join('、')}` : '',
+                `${concept.proponentCount + concept.opponentCount} 位代表人物 · ${concept.eventCount} 条关联事件`,
+              ]
+                .filter(Boolean)
+                .join('<br />')}</p>`,
+              intro: `<p>${linkedProse(concept, 'summary', concept.summary)}</p>`,
+            }),
+          )
+          .join(''),
+      )
     : '';
   const placeJumpPanel = placeJumpMatches.length
-    ? `<section class="lt-section lt-search-place-jump" aria-labelledby="search-place-jump-title"><h2 id="search-place-jump-title">一城千年直达 <span>${placeJumpMatches.length}</span></h2><div class="lt-search-place-jump-list">${placeJumpMatches
-        .map(
-          (place) =>
-            `<article class="lt-search-place-jump-card"><div class="lt-search-place-jump-copy"><div class="lt-search-place-jump-head"><a class="lt-search-place-jump-title" href="/places/${encodeURIComponent(place.id)}" data-site-link>${escapeHtml(place.name)}</a><span class="lt-tag">${escapeHtml(PLACE_KIND_NAMES[place.kind])}</span><span class="lt-tag">${escapeHtml(place.region)}</span></div><p class="lt-data">${escapeHtml(place.modernName)}${place.aliases.length ? ` · 别名：${place.aliases.slice(0, 4).map(escapeHtml).join('、')}` : ''} · ${place.eventCount} 条事件 · ${place.personCount} 位人物</p></div><a class="lt-button" href="/places/${encodeURIComponent(place.id)}" data-site-link><span>查看一城千年</span>${icon('arrow-right')}</a></article>`,
-        )
-        .join('')}</div></section>`
+    ? jumpPanel(
+        'lt-search-place-jump',
+        'search-place-jump-title',
+        '一城千年直达',
+        placeJumpMatches.length,
+        placeJumpMatches
+          .map((place) =>
+            resultRow({
+              title: `<a class="lt-search-place-jump-title" href="/places/${encodeURIComponent(place.id)}" data-site-link>${escapeHtml(place.name)}</a>`,
+              sub: escapeHtml([place.modernName, PLACE_KIND_NAMES[place.kind], place.region].join(' · ')),
+              facts: `<p>${place.aliases.length ? `别名：${place.aliases.slice(0, 4).map(escapeHtml).join('、')}<br />` : ''}${place.eventCount} 条事件 · ${place.personCount} 位人物</p>`,
+            }),
+          )
+          .join(''),
+      )
     : '';
+  const linkList = (label: string, links: string[]) =>
+    links.length ? `<p class="lt-search-row-links"><span>${label}</span> ${links.join('、')}</p>` : '';
   const renderPersonCard = (person: SearchRecord) => {
     const matchedCollections = library.collections.filter(
       (collection) =>
         collection.memberIds?.includes(person.id) ??
         collection.featuredMembers.some((member) => member.id === person.id),
     );
-    return `<article>${entityLink('person', person.id, person.display || person.name)}<p class="lt-data">${lifeDates({ birth: person.birth, birthAccuracy: person.birthAccuracy ?? 'unknown', death: person.death, deathAccuracy: person.deathAccuracy ?? 'unknown' })}</p><p>${person.title !== undefined ? escapeHtml(person.title) : linkedBiography(person, [person.bio ?? ''])[0]}</p>${matchedCollections.length ? `<div class="lt-search-card-collections">${matchedCollections.map((collection) => `<a class="lt-tag" href="/collections/${encodeURIComponent(collection.id)}" data-site-link>${escapeHtml(collection.name)}</a>`).join('')}</div>` : ''}<div class="lt-search-card-actions"><a class="lt-search-compare-link" href="/compare?people=${encodeURIComponent(person.id)}" data-site-link>以此人开始对比 ${icon('arrow-right')}</a></div></article>`;
+    return resultRow({
+      title: entityLink('person', person.id, person.display || person.name),
+      sub: escapeHtml(
+        lifeDates({
+          birth: person.birth,
+          birthAccuracy: person.birthAccuracy ?? 'unknown',
+          death: person.death,
+          deathAccuracy: person.deathAccuracy ?? 'unknown',
+        }),
+      ),
+      facts: `<p>${person.title !== undefined ? escapeHtml(person.title) : linkedBiography(person, [person.bio ?? ''])[0]}</p>`,
+      intro: `${linkList(
+        '群像',
+        matchedCollections.map(
+          (collection) =>
+            `<a href="/collections/${encodeURIComponent(collection.id)}" data-site-link>${escapeHtml(collection.name)}</a>`,
+        ),
+      )}<div class="lt-search-card-actions"><a class="lt-search-compare-link" href="/compare?people=${encodeURIComponent(person.id)}" data-site-link>以此人开始对比 ${icon('arrow-right')}</a></div>`,
+    });
   };
   const renderPlaceCard = (place: PlaceSummary) =>
-    `<article><a href="/places/${encodeURIComponent(place.id)}" data-site-link><h3>${escapeHtml(place.name)}</h3></a><p class="lt-data">${escapeHtml(place.modernName)} · ${escapeHtml(PLACE_KIND_NAMES[place.kind])} · ${escapeHtml(place.region)}</p>${place.aliases.length ? `<p class="lt-data">别名：${place.aliases.map(escapeHtml).join('、')}</p>` : ''}<p>${linkedProse(place, 'summary', place.summary)}</p><p class="lt-data">${place.eventCount} 条事件 · ${place.personCount} 位人物</p></article>`;
+    resultRow({
+      title: `<a href="/places/${encodeURIComponent(place.id)}" data-site-link>${escapeHtml(place.name)}</a>`,
+      sub: escapeHtml(`${place.modernName} · ${PLACE_KIND_NAMES[place.kind]} · ${place.region}`),
+      facts: `<p>${place.aliases.length ? `别名：${place.aliases.map(escapeHtml).join('、')}<br />` : ''}${place.eventCount} 条事件 · ${place.personCount} 位人物</p>`,
+      intro: `<p>${linkedProse(place, 'summary', place.summary)}</p>`,
+    });
   const renderConceptCard = (concept: ConceptSummary) =>
-    `<article><a href="/concepts/${encodeURIComponent(concept.id)}" data-site-link><h3>${escapeHtml(concept.name)}</h3></a><p class="lt-data">${escapeHtml(CONCEPT_CATEGORY_NAMES[concept.category])}${concept.aliases?.length ? ` · 别名：${concept.aliases.map(escapeHtml).join('、')}` : ''}</p><p>${linkedProse(concept, 'summary', concept.summary)}</p><p class="lt-data">${concept.proponentCount + concept.opponentCount} 位代表人物 · ${concept.eventCount} 条关联事件</p></article>`;
+    resultRow({
+      title: `<a href="/concepts/${encodeURIComponent(concept.id)}" data-site-link>${escapeHtml(concept.name)}</a>`,
+      sub: escapeHtml(CONCEPT_CATEGORY_NAMES[concept.category]),
+      facts: `<p>${[
+        concept.aliases?.length ? `别名：${concept.aliases.map(escapeHtml).join('、')}` : '',
+        `${concept.proponentCount + concept.opponentCount} 位代表人物 · ${concept.eventCount} 条关联事件`,
+      ]
+        .filter(Boolean)
+        .join('<br />')}</p>`,
+      intro: `<p>${linkedProse(concept, 'summary', concept.summary)}</p>`,
+    });
   const renderPathCard = (path: ReadingPathSummary) =>
-    `<article><a href="/paths/${encodeURIComponent(path.id)}" data-site-link><h3>${escapeHtml(path.title)}</h3></a><p class="lt-data">${escapeHtml(path.question)}</p><p>${linkedProse(path, 'summary', path.summary)}</p><p class="lt-data">${path.stepCount} 步导读 · 约 ${path.readingMinutes} 分钟</p></article>`;
+    resultRow({
+      title: `<a href="/paths/${encodeURIComponent(path.id)}" data-site-link>${escapeHtml(path.title)}</a>`,
+      sub: escapeHtml(`${path.stepCount} 步导读 · 约 ${path.readingMinutes} 分钟`),
+      facts: `<p>${escapeHtml(path.question)}</p>`,
+      intro: `<p>${linkedProse(path, 'summary', path.summary)}</p>`,
+    });
   const collectionsById = new Map(library.collections.map((collection) => [collection.id, collection]));
   const renderWorkCard = (work: WorkSearchRecord) => {
     const kindLabel = work.kind ? (WORK_KIND_NAMES[work.kind] ?? work.kind) : '';
@@ -235,39 +328,51 @@ export function searchPage(
       .filter((collection): collection is CollectionSummary =>
         Boolean(collection && collectionHasWorksView(collection)),
       );
-    return `<article class="lt-search-work-card"><div class="lt-search-work-head"><h3>${escapeHtml(work.title)}</h3>${kindLabel ? `<span class="lt-tag">${escapeHtml(kindLabel)}</span>` : ''}</div><p class="lt-data">作者：${entityLink('person', work.authorId, work.authorName)} · ${escapeHtml(yearLabel)}</p>${work.note ? `<p>${linkedProse(work, 'note', work.note)}</p>` : ''}${
-      worksCollections.length
-        ? `<div class="lt-search-card-collections">${worksCollections
-            .map(
-              (collection) =>
-                `<a class="lt-tag" href="/collections/${encodeURIComponent(collection.id)}?tab=works" data-site-link>${escapeHtml(collection.name)} · 作品导读</a>`,
-            )
-            .join('')}</div>`
-        : ''
-    }</article>`;
+    return resultRow({
+      className: 'lt-search-work-card',
+      title: escapeHtml(work.title),
+      sub: `作者：${entityLink('person', work.authorId, work.authorName)} · ${escapeHtml(yearLabel)}`,
+      facts: kindLabel ? `<p>${escapeHtml(kindLabel)}</p>` : '',
+      intro: `${work.note ? `<p>${linkedProse(work, 'note', work.note)}</p>` : ''}${linkList(
+        '作品导读',
+        worksCollections.map(
+          (collection) =>
+            `<a href="/collections/${encodeURIComponent(collection.id)}?tab=works" data-site-link>${escapeHtml(collection.name)} · 作品导读</a>`,
+        ),
+      )}`,
+    });
   };
   const groups = [
     group('person', '人物', people, renderPersonCard),
-    group(
-      'event',
-      '事件',
-      events,
-      (event) =>
-        `<article>${entityLink('event', event.id, event.display || event.name)}<p class="lt-data">${eventDates(event)}</p><p>${linkedProse(event, 'desc', event.desc ?? '')}</p></article>`,
+    group('event', '事件', events, (event) =>
+      resultRow({
+        title: entityLink('event', event.id, event.display || event.name),
+        sub: escapeHtml(eventDates(event)),
+        facts: `<p>${escapeHtml([TYPE_NAMES[event.type], event.place].filter(Boolean).join(' · '))}</p>`,
+        intro: `<p>${linkedProse(event, 'desc', event.desc?.split('\n')[0] ?? '')}</p>`,
+      }),
     ),
-    group(
-      'collection',
-      '群像',
-      collections,
-      (collection) =>
-        `<article><a href="/collections/${encodeURIComponent(collection.id)}" data-site-link><h3>${escapeHtml(collection.name)}</h3></a><p>${linkedProse(collection, 'summary', collection.summary)}</p><p class="lt-data">${collection.memberCount} 位系列人物</p></article>`,
+    group('collection', '群像', collections, (collection) =>
+      resultRow({
+        title: `<a href="/collections/${encodeURIComponent(collection.id)}" data-site-link>${escapeHtml(collection.name)}</a>`,
+        sub: escapeHtml(`${collection.memberCount} 位成员`),
+        facts: `<p>${escapeHtml(
+          [
+            collectionCategoryName(library, collection.category),
+            collection.listType ? COLLECTION_LIST_TYPE_NAMES[collection.listType] : '',
+          ]
+            .filter(Boolean)
+            .join(' · '),
+        )}</p>`,
+        intro: `<p>${linkedProse(collection, 'summary', collection.summary)}</p>`,
+      }),
     ),
-    group(
-      'dynasty',
-      '朝代',
-      eras,
-      (era) =>
-        `<article><a href="/eras/${encodeURIComponent(era.id)}" data-era-id="${escapeHtml(era.id)}"><h3>${escapeHtml(era.name)}</h3></a><p class="lt-data">${formatYear(era.from, 'exact', false)}—${formatYear(era.to)}</p><p>${linkedProse(era, 'summary', era.summary ?? '时代资料尚未整理。')}</p></article>`,
+    group('dynasty', '朝代', eras, (era) =>
+      resultRow({
+        title: `<a href="/eras/${encodeURIComponent(era.id)}" data-era-id="${escapeHtml(era.id)}">${escapeHtml(era.name)}</a>`,
+        sub: escapeHtml(`${formatYear(era.from, 'exact', false)}—${formatYear(era.to)}`),
+        intro: `<p>${linkedProse(era, 'summary', era.summary ?? '时代资料尚未整理。')}</p>`,
+      }),
     ),
     group('place', '地名', places, renderPlaceCard),
     group('concept', '制度与概念', concepts, renderConceptCard),
@@ -286,7 +391,7 @@ export function searchPage(
             : '<p>试试姓名、别名，或用年份查找同时代的人和事。</p><a class="lt-button" href="/search" data-site-link>重新搜索</a>'
         }</section>`
       : '';
-  return `<main class="lt-page" id="main-content" tabindex="-1">${invalidType ? '<aside class="lt-notice" role="status">已忽略无法识别的搜索类型，当前显示全部结果。</aside>' : ''}<div class="lt-search-heading"><h1 tabindex="-1">搜索</h1><form action="/search" method="get" role="search" data-native-form><label class="sr-only" for="search-page-query">全站搜索</label><div><input id="search-page-query" type="search" name="q" value="${escapeHtml(query)}" placeholder="输入人名、事件、地名或年份" required /><input type="hidden" name="type" value="${type}" /><button type="submit" class="lt-button">搜索</button></div></form></div><nav class="lt-search-tabs" aria-label="搜索结果类型">${tabs
+  return `<main class="lt-page lt-search-page" id="main-content" tabindex="-1">${invalidType ? '<aside class="lt-notice" role="status">已忽略无法识别的搜索类型，当前显示全部结果。</aside>' : ''}<div class="lt-search-heading"><h1 tabindex="-1">搜索</h1><form action="/search" method="get" role="search" data-native-form><label class="sr-only" for="search-page-query">全站搜索</label><div><input id="search-page-query" type="search" name="q" value="${escapeHtml(query)}" placeholder="输入人名、事件、地名或年份" required /><input type="hidden" name="type" value="${type}" /><button type="submit" class="lt-button">搜索</button></div></form></div><nav class="lt-search-tabs" aria-label="搜索结果类型">${tabs
     .map(([id, label]) => {
       const n = tabCounts[id];
       return `<a href="/search?q=${encodeURIComponent(query)}&type=${id}" data-site-link ${type === id ? 'aria-current="page"' : ''}${needle && n === 0 && id !== 'all' ? ' class="lt-search-tab-empty"' : ''}${tabHints[id] ? ` title="${tabHints[id]}"` : ''}>${label}${needle ? `<span class="lt-search-tab-count">${n}</span>` : ''}</a>`;
@@ -306,6 +411,6 @@ export function searchPage(
               `<a class="lt-search-example" href="/search?q=${encodeURIComponent(q)}" data-site-link>${escapeHtml(label)}</a>`,
           )
           .join('')}</div>`
-      : `<p aria-live="polite">「${escapeHtml(query)}」共找到 ${count} 条结果。${type !== 'all' && count > perPage ? `第 ${page} / ${Math.ceil(count / perPage)} 页。` : ''}</p>${empty}${timeJumpPanel}${conceptJumpPanel}${placeJumpPanel}${groups}${pager}`
+      : `<p class="lt-search-status" aria-live="polite">「${escapeHtml(query)}」共找到 ${count} 条结果。${type !== 'all' && count > perPage ? `第 ${page} / ${Math.ceil(count / perPage)} 页。` : ''}</p>${empty}${timeJumpPanel}${conceptJumpPanel}${placeJumpPanel}${groups}${pager}`
   }</main>`;
 }

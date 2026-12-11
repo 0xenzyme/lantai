@@ -759,6 +759,9 @@ export function validateReignTitleIndex(index: ReignTitleIndex): string[] {
     if (item.note !== undefined && (typeof item.note !== 'string' || item.note.trim() === '')) {
       problems.push(`${tag} note 无效`);
     }
+    if (item.zaiFrom !== undefined && (!Number.isInteger(item.zaiFrom) || item.zaiFrom < 1)) {
+      problems.push(`${tag} zaiFrom 无效（应为不小于 1 的年号年数）`);
+    }
   }
   return problems;
 }

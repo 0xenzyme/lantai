@@ -1,3 +1,4 @@
+import { mountCollectionGraph } from './collection-relation-canvas';
 import { openSiteUrl } from './context';
 import { matchPersonName } from './person-name-match';
 
@@ -7,8 +8,6 @@ interface ReadingPosition {
   mode: ViewMode;
   url: string;
   scrollY: number;
-  graphLeft: number;
-  graphTop: number;
   edge?: string;
 }
 
@@ -18,12 +17,11 @@ export function wireCollectionRelations(root: HTMLElement, signal: AbortSignal):
   const input = panel.querySelector<HTMLInputElement>('#collection-person-query')!;
   const clear = panel.querySelector<HTMLButtonElement>('[data-collection-search-clear]')!;
   const status = panel.querySelector<HTMLElement>('[data-collection-match-message]')!;
-  const graph = panel.querySelector<HTMLElement>('.lt-relation-graph')!;
-  const graphContainer = panel.querySelector<HTMLElement>('.lt-relation-graph-container')!;
+  const graph = panel.querySelector<HTMLElement>('.lt-relation-graph-container')!;
+  const list = panel.querySelector<HTMLElement>('.lt-relation-list-container')!;
   const modes = [...panel.querySelectorAll<HTMLButtonElement>('[data-collection-view-mode]')];
   const memberButtons = [...panel.querySelectorAll<HTMLButtonElement>('[data-collection-member-filter]')];
-  const edges = [...graph.querySelectorAll<SVGGElement>('[data-collection-edge]')];
-  const notes = [...panel.querySelectorAll<HTMLElement>('[data-collection-edge-note]')];
+  const canvas = mountCollectionGraph(graph, signal);
   const choices = [
     ...panel.querySelectorAll<HTMLButtonElement>('.lt-relation-members [data-collection-member-filter]'),
   ];
@@ -43,19 +41,19 @@ export function wireCollectionRelations(root: HTMLElement, signal: AbortSignal):
 
   function inspect(id?: string) {
     inspected = id;
-    for (const edge of edges) edge.setAttribute('aria-pressed', String(edge.dataset.collectionEdge === id));
-    for (const note of notes) note.hidden = note.dataset.collectionEdgeNote !== id;
+    canvas?.read(id);
   }
 
   function applyMode(mode: ViewMode) {
-    graphContainer.hidden = mode === 'list';
+    graph.hidden = mode === 'list';
+    list.hidden = mode === 'graph';
     for (const button of modes) button.setAttribute('aria-pressed', String(button.dataset.collectionViewMode === mode));
     for (const button of memberButtons) {
       const url = new URL(button.dataset.collectionUrl!, location.href);
       url.searchParams.set('relation', mode);
       button.dataset.collectionUrl = url.pathname + url.search + url.hash;
     }
-    if (mode === 'graph') centerSelectedNode();
+    if (mode === 'graph') canvas?.reflow();
   }
 
   function selectMode(mode: ViewMode) {
@@ -78,19 +76,15 @@ export function wireCollectionRelations(root: HTMLElement, signal: AbortSignal):
 
   function position(): ReadingPosition {
     return {
-      mode: graphContainer.hidden ? 'list' : 'graph',
+      mode: graph.hidden ? 'list' : 'graph',
       url: location.href,
       scrollY: window.scrollY,
-      graphLeft: graph.scrollLeft,
-      graphTop: graph.scrollTop,
       edge: inspected,
     };
   }
 
   function restore(position: ReadingPosition) {
     inspect(position.edge);
-    graph.scrollLeft = position.graphLeft;
-    graph.scrollTop = position.graphTop;
     input.focus({ preventScroll: true });
     window.scrollTo({ top: position.scrollY, behavior: 'instant' });
   }
@@ -159,17 +153,7 @@ export function wireCollectionRelations(root: HTMLElement, signal: AbortSignal):
     const query = input.value;
     const url = new URL(target, location.href).href;
     if (url !== location.href) openSiteUrl(url, 'replace');
-    else centerSelectedNode();
     history.replaceState({ ...history.state, lantaiCollectionSearch: { url, query, origin } }, '');
-  }
-
-  function centerSelectedNode() {
-    const selected = graph.querySelector('.lt-relation-node.is-selected');
-    if (!selected || !graph.clientWidth) return;
-    const node = selected.getBoundingClientRect();
-    const frame = graph.getBoundingClientRect();
-    graph.scrollLeft += node.left + node.width / 2 - frame.left - graph.clientWidth / 2;
-    graph.scrollTop += node.top + node.height / 2 - frame.top - graph.clientHeight / 2;
   }
 
   function activate(target: Element): boolean {
@@ -181,7 +165,7 @@ export function wireCollectionRelations(root: HTMLElement, signal: AbortSignal):
     const edge = target.closest<SVGGElement>('[data-collection-edge]');
     if (edge) {
       inspect(edge.dataset.collectionEdge);
-      notes.find((note) => !note.hidden)?.scrollIntoView({ block: 'nearest', behavior: 'instant' });
+      canvas?.reveal();
       return true;
     }
     const node = target.closest<SVGGElement>('.lt-relation-node');
@@ -199,7 +183,11 @@ export function wireCollectionRelations(root: HTMLElement, signal: AbortSignal):
       if (!(event.target instanceof Element)) return;
       const mode = event.target.closest<HTMLButtonElement>('[data-collection-view-mode]')?.dataset.collectionViewMode;
       if (mode === 'graph' || mode === 'list') selectMode(mode);
-      else activate(event.target);
+      else {
+        const filter = event.target.closest<HTMLButtonElement>('[data-graph-filter]')?.dataset.graphFilter;
+        if (filter) canvas?.setFilter(filter);
+        else activate(event.target);
+      }
     },
     { signal },
   );
@@ -255,7 +243,6 @@ export function wireCollectionRelations(root: HTMLElement, signal: AbortSignal):
     origin = saved.origin;
     filter();
   }
-  centerSelectedNode();
   const returning = history.state?.lantaiCollectionSearchReturn;
   if (returning?.url === location.href) {
     restore(returning);

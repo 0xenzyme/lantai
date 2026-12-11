@@ -109,10 +109,3 @@ body:not(.timeline-app) .lt-name-roster-field input:focus-visible {
 .lt-member-group > .lt-collection-member-list {
   margin-top: 12px;
 }
-
-@media (min-width: 360px) {
-  #collection-roster-list .lt-collection-member-list > li {
-    grid-template-columns: 2.5ch minmax(0, 1fr);
-    column-gap: 12px;
-  }
-}

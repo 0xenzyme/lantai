@@ -906,6 +906,17 @@ export function lintReignTitles(data: PipelineData): LintMessage[] {
     if (Number.isInteger(entry.from) && Number.isInteger(entry.to) && entry.from > entry.to) {
       messages.push({ level: 'error', path, message: `${entry.id || index} 的 from 晚于 to` });
     }
+    if (entry.zaiFrom !== undefined) {
+      // 「载」从年号内的某一年开始，不能早于元年，也不能晚于末年。
+      const span = Number.isInteger(entry.from) && Number.isInteger(entry.to) ? entry.to - entry.from + 1 : 0;
+      if (!Number.isInteger(entry.zaiFrom) || entry.zaiFrom < 1 || entry.zaiFrom > span) {
+        messages.push({
+          level: 'error',
+          path,
+          message: `${entry.id || index} 的 zaiFrom ${String(entry.zaiFrom)} 应是 1 到 ${span} 之间的年号年数`,
+        });
+      }
+    }
     if (typeof entry.polity === 'string' && entry.polity.length > 0 && !polityIds.has(entry.polity)) {
       messages.push({ level: 'error', path, message: `${entry.id || index} 的 polity ${entry.polity} 不在词表中` });
     }

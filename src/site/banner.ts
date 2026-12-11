@@ -40,6 +40,8 @@ export interface PageBannerOptions {
   actions?: string;
   /** paper = 淡墨图 + 深墨标题（目录页）；wood = 深色图 + 米白标题（年表、详情）。 */
   tone?: 'paper' | 'wood';
+  /** 详情页的收紧排法：面包屑、标题、导语、信息行各占一行，高度与群像详情一致。 */
+  compact?: boolean;
 }
 
 export function pageBanner({
@@ -51,6 +53,7 @@ export function pageBanner({
   body,
   actions,
   tone = 'paper',
+  compact = false,
 }: PageBannerOptions): string {
-  return `<header class="lt-page-banner lt-page-banner-${tone}">${bannerPicture(image)}<div class="lt-page-banner-inner"><div class="lt-page-banner-text">${breadcrumb ?? ''}<h1 tabindex="-1">${escapeHtml(title)}</h1>${subtitle ? `<p class="lt-page-banner-subtitle">${linkedParagraphs([subtitle], subtitleLinks)[0]}</p>` : ''}</div>${actions ? `<div class="lt-page-banner-actions">${actions}</div>` : ''}</div>${body ? `<div class="lt-page-banner-body">${body}</div>` : ''}</header>`;
+  return `<header class="lt-page-banner lt-page-banner-${tone}${compact ? ' lt-page-banner-compact' : ''}">${bannerPicture(image)}<div class="lt-page-banner-inner"><div class="lt-page-banner-text">${breadcrumb ?? ''}<h1 tabindex="-1">${escapeHtml(title)}</h1>${subtitle ? `<p class="lt-page-banner-subtitle">${linkedParagraphs([subtitle], subtitleLinks)[0]}</p>` : ''}</div>${actions ? `<div class="lt-page-banner-actions">${actions}</div>` : ''}</div>${body ? `<div class="lt-page-banner-body">${body}</div>` : ''}</header>`;
 }

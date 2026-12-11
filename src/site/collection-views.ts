@@ -1,4 +1,5 @@
 import { collectionTimelineBounds } from '../collection-timeline';
+import { SPARSE_RELATIONS } from './person-relation-graph';
 export { collectionTimelineBounds, RELATION_TYPE_NAMES } from '../collection-timeline';
 import type {
   CollectionDetail,
@@ -85,10 +86,17 @@ export function resolveCollectionView(
     (collection.members.some((item) => item.id === member) ||
       collection.relatedPeople?.some((item) => item.id === member));
   const relationMode = query.get('relation');
+  // 几条关系直接用列表读，与列传页同一口径；关系多才先看图。窄屏一律先读列表。
+  const sparse = collection.resolvedRelations.length <= SPARSE_RELATIONS;
   return {
     tab,
     member: validMember ? member : undefined,
-    relationMode: relationMode === 'list' || relationMode === 'graph' ? relationMode : defaultRelationMode,
+    relationMode:
+      relationMode === 'list' || relationMode === 'graph'
+        ? relationMode
+        : sparse || defaultRelationMode === 'list'
+          ? 'list'
+          : 'graph',
     invalid: [
       ...(requested !== null && requested !== tab ? ['tab'] : []),
       ...(member !== null && !validMember ? ['member'] : []),

@@ -93,7 +93,7 @@ test(
       await ready(page, '.lt-year-snapshot-page');
       assert.match(await page.locator('h1').innerText(), /755 年 · 那一年/);
       const reigns755 = await page.locator('.lt-year-reigns-section').innerText();
-      assert.match(reigns755, /天宝 第 14 年/);
+      assert.match(reigns755, /天宝十四载/);
       assert.match(reigns755, /天宝三年改年为载/);
       const events755 = await page.locator('.lt-year-events-section').innerText();
       assert.match(events755, /安史之乱/);
@@ -171,7 +171,7 @@ test(
       await page.waitForURL((url) => url.pathname === '/year/643');
       await ready(page, '.lt-year-snapshot-page');
       assert.match(await page.locator('h1').innerText(), /643 年 · 那一年/);
-      assert.match(await page.locator('.lt-year-reigns-section').innerText(), /贞观 第 17 年/);
+      assert.match(await page.locator('.lt-year-reigns-section').innerText(), /贞观十七年/);
 
       // 公元前年份 /year/-221 与 -1 -> 1 跨公元零年、/year/0 友好引导
       await page.goto(`${origin}/year/-221`);
@@ -351,10 +351,17 @@ test('753 年切片：首屏可读事件正文，并能打开事件、换年和�
     await activate(form.getByRole('button'));
     await form.getByRole('status').filter({ hasText: '不存在公元 0 年' }).waitFor();
     await noOverflow(page);
+    // 超出收录范围的年份就地提示，停在当前这一页，不进空白切片。
+    const stayingAt = new URL(page.url()).pathname;
+    await input.fill('99999');
+    await activate(form.getByRole('button'));
+    await form.getByRole('status').filter({ hasText: '超出本站事件收录范围' }).waitFor();
+    assert.equal(new URL(page.url()).pathname, stayingAt);
+    await noOverflow(page);
     await input.fill('贞观十七年');
     await activate(form.getByRole('button'));
     await page.waitForURL((url) => url.pathname === '/year/643');
-    await page.locator('.lt-year-reigns-section').getByText('贞观 第 17 年', { exact: true }).waitFor();
+    await page.locator('.lt-year-reigns-section').getByText('贞观十七年', { exact: true }).waitFor();
     await page.close();
   }
 });
@@ -418,5 +425,41 @@ test('手机八人对比：横向滑到第八人仍能读年龄，两组事件�
     assert.equal(await toggle.innerText(), `收起 ${count - 3} 项`);
     await toggle.tap();
     assert.equal(await visible.count(), 3);
+  }
+});
+
+test('「那一年」索引：精选与大事年逐条成行，世纪分组宽屏展开、窄屏点开', async (t) => {
+  const browser = await launchChrome();
+  t.after(() => browser.close());
+  for (const mobile of [false, true]) {
+    const page = await browser.newPage({
+      viewport: mobile ? { width: 390, height: 844 } : { width: 1366, height: 768 },
+      isMobile: mobile,
+      hasTouch: mobile,
+    });
+    const activate = (locator: ReturnType<Page['locator']>) => (mobile ? locator.tap() : locator.click());
+    await page.goto(`${origin}/year`);
+    await ready(page, '.lt-year-directory-page');
+    const slices = page.locator('.lt-year-slice-list');
+    assert.match(await slices.innerText(), /755 年\s*天宝十四载\s+安史之乱/);
+    assert.equal(await slices.locator('a[href="/year/755"]').count(), 1);
+    assert.match(await slices.innerText(), /3 条事件 · 45 位在世人物/);
+    assert.doesNotMatch(await slices.innerText(), /共时显微镜|历史横截面/);
+    assert.equal(await page.locator('.lt-year-slice-list .lt-tag').count(), 0, '年号不再包胶囊');
+
+    const centuries = page.locator('[data-year-index] > details');
+    const total = await centuries.count();
+    assert.ok(total > 20);
+    assert.equal(
+      await page.locator('[data-year-index] > details[open]').count(),
+      mobile ? 0 : total,
+      mobile ? '窄屏默认全部收起' : '宽屏展开成一页长卷',
+    );
+    const tang = centuries.filter({ hasText: '公元 8 世纪' });
+    if (mobile) await activate(tang.locator('summary'));
+    await tang.locator('a[href="/year/755"]').waitFor();
+    assert.match(await tang.innerText(), /755 年\s*天宝十四载\s*安史之乱/);
+    await noOverflow(page);
+    await page.close();
   }
 });

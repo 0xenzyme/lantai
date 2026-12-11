@@ -1,6 +1,6 @@
 import { escapeHtml } from './escape';
 import { RELATION_TYPE_NAMES } from './person-relation-graph';
-import type { mountRelationDialog } from './person-relation-dialog';
+import type { mountRelationNetwork } from './person-relation-network';
 import { matchPersonName } from './person-name-match';
 
 type Mode = 'graph' | 'list';
@@ -8,7 +8,6 @@ interface ReadingPosition {
   mode: Mode;
   filter: string;
   scrollY: number;
-  dialogTop?: number;
   rowIndex?: number;
   rowTop?: number;
 }
@@ -19,29 +18,6 @@ interface Candidate {
   name: string;
   aliases: string[];
   rows: HTMLLIElement[];
-}
-
-// 只改变取景范围，不重排节点；读者拖动过的布局也能原样返回。
-function locatedViewBox(center: SVGGElement, target: SVGGElement, full: DOMRect): string {
-  const bounds = [center, target].map((node) => {
-    const circle = node.querySelector<SVGCircleElement>('.lt-graph-node-circle')!;
-    const x = circle.cx.baseVal.value;
-    const y = circle.cy.baseVal.value;
-    const r = circle.r.baseVal.value;
-    const labelWidth = node.querySelector('.lt-graph-node-name')!.textContent!.length * 10;
-    const half = Math.max(r, labelWidth);
-    const above = node.classList.contains('label-above');
-    return { left: x - half, right: x + half, top: y - r - (above ? 24 : 0), bottom: y + r + (above ? 0 : 20) };
-  });
-  const x = Math.min(...bounds.map((b) => b.left));
-  const y = Math.min(...bounds.map((b) => b.top));
-  const w = Math.max(...bounds.map((b) => b.right)) - x;
-  const h = Math.max(...bounds.map((b) => b.bottom)) - y;
-  const width = Math.min(full.width, Math.max(full.width * 0.7, w + 44));
-  const height = Math.min(full.height, Math.max(full.height * 0.62, h + 40));
-  const left = Math.max(full.left, Math.min(x - (width - w) / 2, full.right - width));
-  const top = Math.max(full.top, Math.min(y - (height - h) / 2, full.bottom - height));
-  return `${left} ${top} ${width} ${height}`;
 }
 
 export function wirePersonRelationFinder(root: HTMLElement, signal: AbortSignal): void {
@@ -56,18 +32,15 @@ export function wirePersonRelationFinder(root: HTMLElement, signal: AbortSignal)
   const graph = panel.querySelector<HTMLElement>('.lt-person-relation-graph-container')!;
   const list = panel.querySelector<HTMLElement>('.lt-person-relation-list-container')!;
   const svg = graph.querySelector<SVGSVGElement>('.lt-local-graph-svg')!;
-  const graphWrapper = graph.querySelector<HTMLElement>('.lt-local-relation-graph-wrapper')!;
-  const originalBox = svg.getAttribute('viewBox')!;
-  const fullFrame = DOMRect.fromRect(svg.viewBox.baseVal);
-  const nodes = [...svg.querySelectorAll<SVGGElement>('[data-node-id]')];
   const center = svg.querySelector<SVGGElement>('.is-center')!;
+  const nodes = [...svg.querySelectorAll<SVGGElement>('[data-node-id]')];
   const edges = [...svg.querySelectorAll<SVGGElement>('[data-edge-type]')];
   const rows = [...list.querySelectorAll<HTMLLIElement>('li[data-relation-person]')];
   const modes = [...panel.querySelectorAll<HTMLButtonElement>('[data-person-relation-mode]')];
   const filters = [...graph.querySelectorAll<HTMLButtonElement>('[data-graph-filter]')];
   const filterGroup = graph.querySelector<HTMLElement>('.lt-graph-filters');
   const filterHome = graph.querySelector<HTMLElement>('.lt-local-graph-header')!;
-  const expand = graph.querySelector<HTMLButtonElement>('[data-graph-action="expand-modal"]')!;
+  const sparse = panel.hasAttribute('data-relation-sparse');
   const people = new Map<string, Candidate>();
   for (const row of rows) {
     const { relationPerson: id, personName: name, personDisplay: display, personAliases: aliases } = row.dataset;
@@ -76,23 +49,53 @@ export function wirePersonRelationFinder(root: HTMLElement, signal: AbortSignal)
     else people.set(id!, { id: id!, name: name!, display: display!, aliases: JSON.parse(aliases!), rows: [row] });
   }
 
-  let mode: Mode = 'graph';
+  // 初始视图由页面标记决定：几条关系直接给列表，关系多才先看图。
+  let mode: Mode = graph.hidden ? 'list' : 'graph';
   let filter = 'all';
   let selected: Candidate | undefined;
-  let raised: { node: SVGGElement; next: ChildNode | null } | undefined;
   let origin: ReadingPosition | undefined;
   let beforeFocus: ReadingPosition | undefined;
   let active = -1;
-  let dialog: HTMLDialogElement | undefined;
-  let exploration: ReturnType<typeof mountRelationDialog> | undefined;
-  let networkNotice: HTMLParagraphElement | undefined;
-  let entry: { mode: Mode; filter: string; query: string; selected?: Candidate; origin?: ReadingPosition } | undefined;
-  let outsideScroll = 0;
+  let network: ReturnType<typeof mountRelationNetwork> | undefined;
+  let loading: Promise<void> | undefined;
+  let failure: HTMLParagraphElement | undefined;
   let composing = false;
   const pageKey = location.pathname;
+
+  // 交互层和全站关系索引都等图临近视口再取：不看图的读者不必下载它。
+  function ensureNetwork(): Promise<void> {
+    loading ??= import('./person-relation-network')
+      .then(({ mountRelationNetwork }) => {
+        if (signal.aborted) return;
+        failure?.remove();
+        failure = undefined;
+        network = mountRelationNetwork(panel!, svg, chooseFromGraph, signal);
+        renderView();
+        // 图还没挂上就选了人：等聚焦图画出来，再把键盘焦点从切换按钮挪过去。
+        if (mode === 'graph' && finder.contains(document.activeElement))
+          panel!
+            .querySelector<SVGElement>('[data-explorer-person][aria-current="true"]')
+            ?.focus({ preventScroll: true });
+      })
+      .catch((error) => {
+        loading = undefined;
+        if (signal.aborted) return;
+        console.warn('[人物关系图]', error);
+        failure ??= document.createElement('p');
+        failure.className = 'lt-network-loading';
+        failure.setAttribute('role', 'status');
+        failure.textContent = '人物关系图未能载入。';
+        const retry = document.createElement('button');
+        retry.type = 'button';
+        retry.textContent = '重试';
+        retry.addEventListener('click', () => void ensureNetwork(), { once: true });
+        failure.append(retry);
+        if (!failure.isConnected) svg.closest('.lt-local-graph-svg-box')!.after(failure);
+      });
+    return loading;
+  }
+
   function save() {
-    // 大图的临时取景不改写列传的阅读记录。
-    if (entry) return;
     history.replaceState(
       {
         ...history.state,
@@ -104,25 +107,19 @@ export function wirePersonRelationFinder(root: HTMLElement, signal: AbortSignal)
 
   function position(): ReadingPosition {
     const barBottom = finder.getBoundingClientRect().bottom;
-    const bottom = dialog?.getBoundingClientRect().bottom ?? window.innerHeight;
     const rowIndex =
       mode === 'list'
         ? rows.findIndex((row) => {
             const top = row.getBoundingClientRect().top;
-            return !row.hidden && top >= barBottom && top < bottom;
+            return !row.hidden && top >= barBottom && top < window.innerHeight;
           })
         : -1;
     return {
       mode,
       filter,
-      scrollY: dialog ? outsideScroll : window.scrollY,
-      dialogTop: dialog?.scrollTop,
+      scrollY: window.scrollY,
       ...(rowIndex >= 0 && { rowIndex, rowTop: rows[rowIndex].getBoundingClientRect().top }),
     };
-  }
-
-  function scrollBy(delta: number) {
-    (dialog ?? window).scrollBy({ top: delta, behavior: 'instant' });
   }
 
   function matchesType(row: HTMLLIElement) {
@@ -134,6 +131,8 @@ export function wirePersonRelationFinder(root: HTMLElement, signal: AbortSignal)
     const matching = selected?.rows.filter(matchesType) ?? [];
     const noMatch = !!selected && !matching.length;
     panel!.classList.toggle('lt-relation-no-match', noMatch);
+    // 几条关系在列表里一眼看完，不放查找框；切到图，或已有选中的人要清除时才需要它。
+    panel!.toggleAttribute('data-relation-sparse', sparse && mode !== 'graph' && !selected);
     if (filterGroup) {
       if (mode === 'list' && filterGroup.parentElement !== list) list.prepend(filterGroup);
       else if (mode === 'graph' && filterGroup.parentElement !== filterHome) filterHome.append(filterGroup);
@@ -159,43 +158,14 @@ export function wirePersonRelationFinder(root: HTMLElement, signal: AbortSignal)
       if (on) row.setAttribute('aria-current', 'true');
       else row.removeAttribute('aria-current');
     }
-    let target: SVGGElement | undefined;
+    // 分类筛选在总览里只留对应类型的直接关系；横向连线由交互层按同一规则收起。
     for (const node of nodes) {
-      const on = !noMatch && node.dataset.nodeId === id;
-      node.classList.toggle('is-located', on);
       node.classList.toggle(
         'is-hidden',
         node !== center && filter !== 'all' && !node.dataset.nodeTypes!.split(' ').includes(filter),
       );
-      if (on) {
-        target = node;
-        node.setAttribute('aria-current', 'true');
-      } else node.removeAttribute('aria-current');
     }
-    for (const edge of edges) {
-      const visible = filter === 'all' || edge.dataset.edgeType === filter;
-      edge.classList.toggle(
-        'is-located',
-        visible && !!id && (edge.dataset.source === id || edge.dataset.target === id),
-      );
-      edge.classList.toggle('is-hidden', !visible);
-    }
-    if (raised && raised.node !== target) {
-      raised.node.parentNode!.insertBefore(raised.node, raised.next);
-      raised.node.classList.remove('label-above');
-      raised = undefined;
-    }
-    if (target) {
-      // SVG 后绘制的节点在上层；清空时放回原顺序，键盘遍历也随之恢复。
-      if (!raised) {
-        raised = { node: target, next: target.nextSibling };
-        target.parentNode!.appendChild(target);
-      }
-      const cy = (node: SVGGElement) => node.querySelector<SVGCircleElement>('.lt-graph-node-circle')!.cy.baseVal.value;
-      target.classList.toggle('label-above', cy(target) < cy(center));
-    }
-    svg.classList.toggle('has-location', !!target);
-    if (!exploration) svg.setAttribute('viewBox', target ? locatedViewBox(center, target, fullFrame) : originalBox);
+    for (const edge of edges) edge.classList.toggle('is-hidden', filter !== 'all' && edge.dataset.edgeType !== filter);
     clear.hidden = !input.value;
     switchView.hidden = !selected || noMatch;
     switchView.textContent = mode === 'graph' ? '在列表中查看' : '在图中查看';
@@ -204,7 +174,7 @@ export function wirePersonRelationFinder(root: HTMLElement, signal: AbortSignal)
         ? `${selected.display}没有「${RELATION_TYPE_NAMES[filter] ?? filter}」关系。选「全部」查看其余关系。`
         : `${selected.display} · ${matching.length} 条关系`
       : '';
-    exploration?.update(id, mode, filter);
+    network?.update(id, mode, filter);
   }
 
   function dismissOptions() {
@@ -241,16 +211,15 @@ export function wirePersonRelationFinder(root: HTMLElement, signal: AbortSignal)
   function revealSelection() {
     if (!selected) return;
     if (mode === 'graph') {
-      const anchor = panel!.querySelector<HTMLElement>('#person-relations')!;
-      if (dialog) dialog.scrollTo({ top: 0, behavior: 'instant' });
-      else anchor.scrollIntoView({ block: 'start', behavior: 'instant' });
+      panel!.querySelector<HTMLElement>('#person-relations')!.scrollIntoView({ block: 'start', behavior: 'instant' });
     } else {
       const row = selected.rows.find(matchesType);
       if (!row) return;
-      const stickyTop = dialog
-        ? dialog.getBoundingClientRect().top + dialog.clientTop
-        : parseFloat(getComputedStyle(finder).top);
-      scrollBy(row.getBoundingClientRect().top - stickyTop - finder.offsetHeight - 8);
+      const stickyTop = parseFloat(getComputedStyle(finder).top);
+      window.scrollBy({
+        top: row.getBoundingClientRect().top - stickyTop - finder.offsetHeight - 8,
+        behavior: 'instant',
+      });
     }
   }
 
@@ -263,8 +232,7 @@ export function wirePersonRelationFinder(root: HTMLElement, signal: AbortSignal)
     const link =
       mode === 'list'
         ? selected.rows.find(matchesType)?.querySelector<HTMLElement>('a')
-        : (panel!.querySelector<SVGElement>('[data-explorer-person][aria-current="true"]') ??
-          svg.querySelector<SVGAElement>('.is-located a'));
+        : panel!.querySelector<SVGElement>('[data-explorer-person][aria-current="true"]');
     (link ?? switchView).focus({ preventScroll: true });
     revealSelection();
     save();
@@ -286,15 +254,13 @@ export function wirePersonRelationFinder(root: HTMLElement, signal: AbortSignal)
     if (reading) ({ mode, filter } = reading);
     renderView();
     if (reading) {
-      if (dialog && reading.dialogTop === undefined) closeLarge(false);
-      const sameSurface = Boolean(dialog) === (reading.dialogTop !== undefined);
-      const row = sameSurface && reading.rowIndex !== undefined ? rows[reading.rowIndex] : undefined;
+      const row = reading.rowIndex !== undefined ? rows[reading.rowIndex] : undefined;
       if (resume) {
         const control = modes.find((b) => b.dataset.personRelationMode === mode)!;
         (row?.querySelector<HTMLElement>('a') ?? control).focus({ preventScroll: true });
       }
-      if (row && reading.rowTop !== undefined) scrollBy(row.getBoundingClientRect().top - reading.rowTop);
-      else if (dialog) dialog.scrollTo({ top: reading.dialogTop, behavior: 'instant' });
+      if (row && reading.rowTop !== undefined)
+        window.scrollBy({ top: row.getBoundingClientRect().top - reading.rowTop, behavior: 'instant' });
       else window.scrollTo({ top: reading.scrollY, behavior: 'instant' });
     }
     save();
@@ -322,116 +288,45 @@ export function wirePersonRelationFinder(root: HTMLElement, signal: AbortSignal)
     renderView();
     revealSelection();
     save();
+    if (mode === 'graph') void ensureNetwork();
   }
 
-  // 让大图使用原面板：查找、关系类型和拖动后的节点位置不会分裂成两份状态。
-  let placeholder: HTMLDivElement | undefined;
-  function finishClose(restoreEntry = true) {
-    if (!dialog || !placeholder) return;
-    exploration?.destroy();
-    exploration = undefined;
-    networkNotice?.remove();
-    networkNotice = undefined;
-    graphWrapper.hidden = false;
-    placeholder.replaceWith(panel!);
-    dialog = undefined;
-    placeholder = undefined;
-    expand.hidden = false;
-    if (entry) {
-      if (restoreEntry) {
-        ({ mode, filter, selected, origin } = entry);
-        input.value = entry.query;
-      }
-      entry = undefined;
-      beforeFocus = undefined;
-      dismissOptions();
-      renderView();
-    }
-    const returnTo = mode === 'graph' ? expand : modes.find((b) => b.dataset.personRelationMode === 'list')!;
-    returnTo.focus({ preventScroll: true });
-    window.scrollTo({ top: outsideScroll, behavior: 'instant' });
-  }
-  function closeLarge(restoreEntry = true) {
-    dialog?.close();
-    finishClose(restoreEntry);
-  }
+  signal.addEventListener('abort', () => network?.destroy(), { once: true });
 
-  async function enableExploration(opened: HTMLDialogElement) {
-    const notice = (networkNotice ??= document.createElement('p'));
-    notice.setAttribute('role', 'status');
-    notice.textContent = '正在载入人物关系网…';
-    graphWrapper.before(notice);
-    graphWrapper.hidden = true;
-    try {
-      const { mountRelationDialog } = await import('./person-relation-dialog');
-      if (signal.aborted || dialog !== opened) return;
-      svg.setAttribute('viewBox', originalBox);
-      exploration = mountRelationDialog(panel!, svg, chooseFromGraph);
-      renderView();
-      notice.remove();
-      networkNotice = undefined;
-    } catch (error) {
-      if (signal.aborted || dialog !== opened) return;
-      console.warn('[人物关系大图]', error);
-      notice.textContent = '未能载入人物关系网。';
-      const retry = document.createElement('button');
-      retry.type = 'button';
-      retry.className = 'lt-btn-expand-graph';
-      retry.textContent = '重新载入';
-      retry.addEventListener('click', () => void enableExploration(opened), { once: true });
-      notice.append(retry);
-    }
-  }
-  function openLarge() {
-    outsideScroll = window.scrollY;
-    placeholder = document.createElement('div');
-    placeholder.style.height = panel!.offsetHeight + 'px';
-    panel!.before(placeholder);
-    dialog = document.createElement('dialog');
-    dialog.className = 'lt-person-graph-dialog';
-    dialog.setAttribute('aria-label', '人物关系大图');
-    const close = document.createElement('button');
-    close.type = 'button';
-    close.className = 'lt-btn-expand-graph lt-graph-dialog-close';
-    close.textContent = '关闭大图';
-    close.addEventListener('click', () => closeLarge(), { once: true });
-    expand.hidden = true;
-    placeholder.append(dialog);
-    dialog.append(close, panel!);
-    const opened = dialog;
-    dialog.addEventListener(
-      'close',
-      () => {
-        if (dialog === opened) finishClose();
+  // 图露出前 120px 就挂交互层，等它进入视口时连线多半已经补好；图收起时不会触发，切到图再取。
+  if (typeof IntersectionObserver === 'function') {
+    const approaching = new IntersectionObserver(
+      (entries) => {
+        if (!entries.some((entry) => entry.isIntersecting)) return;
+        approaching.disconnect();
+        void ensureNetwork();
       },
-      { once: true, signal },
+      { rootMargin: '120px 0px' },
     );
-    dialog.showModal();
-    close.focus({ preventScroll: true });
-    entry = { mode, filter, query: input.value, selected, origin };
-    mode = 'graph';
-    filter = 'all';
-    input.value = '';
-    selected = undefined;
-    origin = undefined;
-    beforeFocus = undefined;
-    dismissOptions();
-    renderView();
-    dialog.classList.add('lt-explore-dialog');
-    void enableExploration(dialog);
-  }
-  signal.addEventListener('abort', () => exploration?.destroy(), { once: true });
+    approaching.observe(graph);
+    signal.addEventListener('abort', () => approaching.disconnect(), { once: true });
+  } else void ensureNetwork();
 
   panel.addEventListener(
     'click',
     (event) => {
       const button = (event.target as Element).closest<HTMLButtonElement>('button');
-      if (!button) return;
+      if (!button) {
+        // 交互层还没挂上就点了人物：先挂上，再原地看这个人的关系，不跳去他的列传。
+        const node = (event.target as Element).closest<SVGGElement>('.lt-local-graph-node:not(.is-center)');
+        if (node && !network) {
+          event.preventDefault();
+          const id = node.dataset.nodeId!;
+          void ensureNetwork().then(() => chooseFromGraph(id));
+        }
+        return;
+      }
       if (button === clear) clearSearch(true);
       else if (button === switchView) changeMode(mode === 'graph' ? 'list' : 'graph');
-      else if (button === expand) openLarge();
-      else if (button.dataset.relationOption) choose(button.dataset.relationOption);
-      else if (button.dataset.personRelationMode) changeMode(button.dataset.personRelationMode as Mode);
+      else if (button.dataset.relationOption) {
+        if (mode === 'graph') void ensureNetwork();
+        choose(button.dataset.relationOption);
+      } else if (button.dataset.personRelationMode) changeMode(button.dataset.personRelationMode as Mode);
       else if (button.dataset.graphFilter) {
         filter = button.dataset.graphFilter;
         dismissOptions();

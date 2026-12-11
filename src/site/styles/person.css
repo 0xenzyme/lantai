@@ -1,34 +1,4 @@
-/* 人物身份卡与列传正文。 */
-.lt-person-title {
-  max-width: 760px;
-  color: var(--lt-ink-secondary);
-}
-.lt-person-identity {
-  display: grid;
-  grid-template-columns: 240px minmax(0, 1fr);
-  gap: 40px;
-  align-items: center;
-  margin-bottom: 40px;
-  padding: 32px;
-  border-top: 1px solid var(--lt-border);
-  border-bottom: 1px solid var(--lt-border);
-  background: var(--lt-surface-sunken);
-}
-
-.lt-person-monogram {
-  position: relative;
-  overflow: hidden;
-  display: grid;
-  width: 208px;
-  height: 240px;
-  place-items: center;
-  border: 1px solid var(--lt-border);
-  border-radius: 12px;
-  background: var(--lt-paper);
-  color: var(--lt-link);
-  font-family: var(--font-serif);
-  font-size: 96px;
-}
+/* 人物列传：横幅收纳身份信息，生平与出处分两栏，关系、经历、作品逐条成行。 */
 
 .lt-experience-list {
   margin: 0;
@@ -36,198 +6,143 @@
   list-style: none;
 }
 
-.lt-experience-list > li {
+/* ---------- 页头：标题、操作与一行身份信息；排法与其余详情页共用（details.css 的紧凑页头） ---------- */
+
+.lt-person-meta {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+/* 小像是头像位：有画像才出现，没有画像不留单字方章。 */
+.lt-person-page .lt-person-monogram {
   display: grid;
-  grid-template-columns: 120px minmax(0, 1fr);
-  gap: 20px;
-  padding: 20px 0;
-  border-top: 1px solid var(--lt-border-subtle);
-}
-
-.lt-experience-list h3,
-.lt-experience-list p {
-  margin-top: 0;
-}
-
-@media (max-width: 767px) {
-  .lt-person-identity {
-    grid-template-columns: 96px minmax(0, 1fr);
-    gap: 16px;
-    margin-inline: -16px;
-    padding: 20px 16px;
-  }
-
-  .lt-person-monogram {
-    width: 96px;
-    height: 120px;
-    font-size: 48px;
-  }
-
-  .lt-person-name,
-  .lt-person-title {
-    margin-block: 4px;
-  }
-
-  .lt-experience-list > li {
-    grid-template-columns: 88px minmax(0, 1fr);
-    gap: 12px;
-  }
-}
-
-.lt-person-page {
-  --lt-person-panel-gap: 20px;
-}
-
-.lt-person-page .lt-page-banner {
-  margin-bottom: 24px;
-  background: var(--lt-paper);
-}
-
-.lt-person-page .lt-page-banner-inner {
-  min-height: 184px;
-  padding-top: 32px;
-  padding-bottom: 28px;
-}
-
-.lt-person-page .lt-page-banner-text {
-  min-width: 0;
-}
-
-.lt-person-page .lt-page-banner-text h1 {
-  overflow-wrap: anywhere;
-}
-
-.lt-person-page .lt-page-banner-subtitle {
-  line-height: 1.7;
-}
-
-.lt-person-page .lt-person-breadcrumb {
-  flex-wrap: wrap;
-  gap: 4px 12px;
-  min-height: 0;
-  margin: 0 0 12px;
-}
-
-.lt-person-page .lt-person-breadcrumb .lt-return {
+  overflow: hidden;
+  width: 56px;
+  height: 70px;
   flex: none;
-  padding: 4px 0;
-  color: var(--lt-link);
+  place-items: center;
+  border-radius: 6px;
+  background: var(--lt-surface-sunken);
 }
 
-.lt-person-page .lt-person-breadcrumb-separator {
+.lt-person-page .lt-person-monogram:not(:has(img)) {
+  display: none;
+}
+
+.lt-person-page .lt-person-meta > .lt-detail-meta {
+  min-width: 0;
+  flex: 1 1 auto;
+}
+
+/* 生卒精度的档位词与信息行同为小字；展开后注记各占一整行。 */
+.lt-person-page .lt-person-life-note > summary {
   color: var(--lt-ink-secondary);
 }
 
-.lt-person-page .lt-person-breadcrumb nav {
-  min-width: 0;
+/* 籍贯与活动地也是一行文字链接，顿号分隔，不包胶囊。 */
+.lt-person-place-link {
+  color: var(--lt-link);
 }
 
-.lt-person-page .lt-person-breadcrumb ol {
-  flex-wrap: wrap;
-  row-gap: 4px;
+.lt-person-place-link:hover {
+  text-decoration: underline;
 }
 
-.lt-person-page .lt-person-breadcrumb li {
-  min-width: 0;
-  overflow-wrap: anywhere;
-}
-
-.lt-person-page .lt-detail-grid {
-  grid-template-columns: 216px minmax(340px, 1fr) minmax(440px, 1.22fr);
-  gap: var(--lt-person-panel-gap);
+/* ---------- 版式：生平在左、出处在右，其余分区通栏 ---------- */
+.lt-person-page .lt-person-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(272px, 320px);
+  gap: 0 48px;
   align-items: start;
 }
 
-.lt-person-page .lt-detail-main,
-.lt-person-page .lt-detail-aside {
-  min-width: 0;
-  max-width: none;
-}
-
-.lt-person-page .lt-detail-main,
-.lt-person-page .lt-detail-aside {
-  display: grid;
-  gap: var(--lt-person-panel-gap);
-}
-
-.lt-person-page .lt-person-identity,
-.lt-person-page .lt-person-panel {
+.lt-person-page .lt-person-layout > .lt-section {
   min-width: 0;
   margin: 0;
-  padding: 20px;
-  border: 1px solid var(--lt-border);
-  border-radius: 12px;
-  background: var(--lt-surface);
+  padding: 20px 0 24px;
+  border-top: 1px solid var(--lt-border-subtle);
+  border-bottom: 0;
 }
 
-.lt-person-page .lt-person-identity {
-  display: flex;
-  align-items: stretch;
-  flex-direction: column;
+.lt-person-page .lt-person-bio-panel {
+  grid-column: 1;
+  grid-row: 1;
+  padding-top: 8px;
+  border-top: 0;
+}
+
+.lt-person-page .lt-person-layout > .lt-section:not(.lt-person-bio-panel) {
+  grid-column: 1 / -1;
+}
+
+.lt-person-page .lt-person-aside {
+  display: grid;
+  min-width: 0;
+  max-width: none;
+  grid-column: 2;
+  grid-row: 1;
   gap: 0;
 }
 
-.lt-person-page .lt-person-monogram {
-  width: min(100%, 208px);
-  height: 240px;
-  flex: none;
-  margin: 0 auto 16px;
-  border-color: var(--lt-border);
-  background: linear-gradient(180deg, var(--lt-surface), var(--lt-paper));
-  color: var(--lt-link);
-  font-size: 96px;
+.lt-person-page .lt-person-aside > .lt-section {
+  padding: 12px 0 16px;
+  border-top: 0;
 }
 
-.lt-person-page .lt-person-portrait {
-  background: var(--lt-paper);
+.lt-person-page .lt-person-aside > .lt-section + .lt-section {
+  border-top: 1px solid var(--lt-border-subtle);
 }
 
-.lt-person-page .lt-identity-copy {
-  min-width: 0;
-}
-
-.lt-person-page .lt-life-dates {
-  margin: 0;
-  color: var(--lt-ink);
-  font-family: var(--font-serif);
-  font-size: 22px;
-  font-weight: 700;
-  line-height: 1.45;
-  text-align: center;
-}
-
-.lt-person-page .lt-identity-copy > .lt-year-note {
-  margin: 8px 0 0;
-}
-
-.lt-person-page .lt-tags {
-  justify-content: center;
-  margin: 16px 0;
-}
-
-.lt-person-page .lt-tag {
-  border: 1px solid var(--lt-border-subtle);
-  background: var(--lt-surface-sunken);
-  color: var(--lt-ink);
-}
-
-.lt-person-page .lt-person-era-tag {
-  border-color: var(--lt-border);
-  color: var(--lt-link);
-}
-
-.lt-person-family-links {
+/* 没有生平正文时右栏回到通栏，不留一栏空白。 */
+.lt-person-page .lt-person-layout.lt-person-layout-flat > .lt-person-aside {
   grid-column: 1 / -1;
-  margin: 0 0 12px;
+  grid-row: auto;
+}
+
+.lt-person-page .lt-section > h2,
+.lt-person-page .lt-section-heading h2 {
+  margin: 0 0 8px;
+  padding: 0;
+  scroll-margin-top: calc(var(--lt-site-header-height) + 12px);
+  color: var(--lt-ink);
+  font-size: 20px;
+  line-height: 1.5;
+}
+
+.lt-person-page .lt-section-heading {
+  margin-bottom: 4px;
+}
+
+.lt-person-page .lt-prose {
+  max-width: none;
+  overflow-wrap: anywhere;
+  line-height: 1.75;
+}
+
+.lt-person-page .lt-person-bio {
+  display: grid;
+  gap: 12px;
+}
+
+/* ---------- 右栏：世家、群像、出处 ---------- */
+.lt-person-family-links {
+  margin: 0;
   padding: 0;
   list-style: none;
 }
 
+.lt-person-family-links li + li {
+  border-top: 1px solid var(--lt-border-subtle);
+}
+
+/* 族名与身份挨着读；这一栏落到通栏时身份不会被甩到最右边。 */
 .lt-person-family-links a {
-  display: grid;
-  align-content: center;
-  min-height: 44px;
-  padding-block: 4px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 2px 12px;
+  padding: 8px 0;
   overflow-wrap: anywhere;
   text-decoration: none;
 }
@@ -251,289 +166,37 @@
   vertical-align: middle;
 }
 
-.lt-person-page .lt-person-timeline-button {
-  width: 100%;
-  gap: 8px;
-  border-color: var(--lt-accent-hover);
-  text-align: center;
-}
-
-.lt-person-page .lt-person-timeline-button .lt-icon {
-  width: 18px;
-  height: 18px;
-  flex: none;
-}
-
-.lt-person-page .lt-person-facts {
-  margin: 20px 0 0;
-  border-top: 1px solid var(--lt-border-subtle);
-}
-
-.lt-person-page .lt-person-facts > div {
-  display: grid;
-  grid-template-columns: 52px minmax(0, 1fr);
-  gap: 12px;
+.lt-person-page .lt-person-collection-list > li {
+  min-width: 0;
   padding: 10px 0;
-  border-bottom: 1px solid var(--lt-border-subtle);
-}
-
-.lt-person-page .lt-person-facts > div:last-child {
-  padding-bottom: 0;
-  border-bottom: 0;
-}
-
-.lt-person-page .lt-person-facts dt {
-  color: var(--lt-ink-secondary);
-  font-size: 14px;
-}
-
-.lt-person-page .lt-person-facts dd {
-  min-width: 0;
-  margin: 0;
   overflow-wrap: anywhere;
 }
 
-.lt-person-page .lt-person-panel > h2 {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  margin: 0 0 16px;
-  padding-bottom: 12px;
-  border-bottom: 1px solid var(--lt-border-subtle);
-  color: var(--lt-ink);
-  font-size: 22px;
-}
-
-.lt-person-page .lt-person-panel > h2 .lt-icon {
-  flex: none;
-  color: var(--lt-link);
-}
-
-.lt-person-page .lt-prose {
-  max-width: none;
-  overflow-wrap: anywhere;
-  line-height: 1.9;
-}
-
-.lt-person-page .lt-person-bio {
-  display: grid;
-  gap: 12px;
-}
-
-.lt-person-page .lt-person-experience-list {
-  display: grid;
-  gap: 12px;
-}
-
-.lt-person-page .lt-person-experience-list > li {
-  grid-template-columns: 112px minmax(0, 1fr);
-  gap: 16px;
-  min-width: 0;
-  padding: 16px;
-  border: 1px solid var(--lt-border-subtle);
-  border-radius: 8px;
-  background: var(--lt-paper);
-}
-
-.lt-person-page .lt-experience-year {
-  color: var(--lt-link);
-  font-family: var(--font-serif);
-  font-size: 16px;
-  font-weight: 700;
-  line-height: 1.6;
-}
-
-.lt-person-page .lt-person-experience-copy {
-  min-width: 0;
-}
-
-.lt-person-page .lt-person-experience-copy h3 {
-  margin: 0 0 8px;
-  font-size: 19px;
-}
-
-.lt-person-page .lt-person-experience-copy p {
-  overflow-wrap: anywhere;
-}
-
-.lt-person-page .lt-person-experience-place {
-  margin: 0 0 8px;
-  color: var(--lt-ink-secondary);
-}
-
-.lt-person-page .lt-person-experience-note {
-  margin: 0;
-}
-
-.lt-person-page .lt-person-event-link {
-  display: inline-flex;
-  align-items: center;
-  min-height: 44px;
-}
-
-.lt-person-page .lt-person-undated-title {
-  margin: 24px 0 12px;
-  color: var(--lt-ink-secondary);
-  font-family: var(--font-sans);
-  font-size: 15px;
-}
-
-.lt-person-page .lt-person-work-list {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 0;
-}
-
-.lt-person-page .lt-person-work-list article {
-  min-width: 0;
-  padding: 0;
-  border: 0;
-  border-radius: 0;
-  background: transparent;
-}
-
-.lt-person-page .lt-person-work-list article + article {
-  margin-top: 16px;
-  padding-top: 16px;
-  border-top: 1px solid var(--lt-border-subtle);
-}
-
-.lt-person-page .lt-person-work-heading {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 8px 12px;
-}
-
-.lt-person-page .lt-person-work-heading h3 {
-  margin: 0;
-}
-
-.lt-person-page .lt-person-work-chip {
-  display: inline-flex;
-  align-items: center;
-  min-height: 36px;
-  padding: 6px 14px;
-  border: 1px solid var(--lt-border);
-  border-radius: 999px;
-  background: var(--lt-surface-sunken);
-  color: var(--lt-link);
-  font-family: var(--font-serif);
-  font-size: 18px;
-  font-weight: 700;
-  overflow-wrap: anywhere;
-}
-
-.lt-person-page .lt-person-work-heading > .lt-data {
-  color: var(--lt-ink-secondary);
-}
-
-.lt-person-page .lt-person-work-list article > p {
-  margin: 12px 0 0;
-  overflow-wrap: anywhere;
-}
-
-.lt-person-page .lt-person-relation-list > li,
-.lt-person-page .lt-person-collection-list > li,
-.lt-person-page .lt-person-event-list > li {
-  min-width: 0;
-  padding: 16px 0;
-  overflow-wrap: anywhere;
-}
-
-.lt-person-page .lt-person-relation-list > li:first-child,
-.lt-person-page .lt-person-collection-list > li:first-child,
-.lt-person-page .lt-person-event-list > li:first-child {
+.lt-person-page .lt-person-collection-list > li:first-child {
   padding-top: 0;
-  border-top: 0;
 }
 
-.lt-person-page .lt-person-relation-list > li:last-child,
-.lt-person-page .lt-person-collection-list > li:last-child,
-.lt-person-page .lt-person-event-list > li:last-child {
+.lt-person-page .lt-person-collection-list > li:last-child {
   padding-bottom: 0;
-}
-
-.lt-person-page .lt-person-relation-heading {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  min-width: 0;
-}
-
-.lt-person-page .lt-person-relation-monogram {
-  display: grid;
-  width: 52px;
-  height: 52px;
-  flex: none;
-  place-items: center;
-  border: 1px solid var(--lt-border);
-  border-radius: 50%;
-  background: var(--lt-paper);
-  color: var(--lt-link);
-  font-family: var(--font-serif);
-  font-size: 26px;
-}
-
-.lt-person-page .lt-person-relation-copy {
-  min-width: 0;
-}
-
-.lt-person-page .lt-person-relation-name {
-  font-family: var(--font-serif);
-  font-size: 20px;
-  font-weight: 700;
-}
-
-.lt-person-page .lt-relation-type,
-.lt-person-page .lt-person-relation-list small {
-  color: var(--lt-ink-secondary);
-  line-height: 1.6;
-}
-
-.lt-person-page .lt-person-relation-since {
-  display: block;
-  margin-top: 8px;
-  color: var(--lt-ink-secondary);
-}
-
-.lt-person-page .lt-person-relation-note {
-  margin: 12px 0 8px;
 }
 
 .lt-person-page .lt-person-collection-list a {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  min-height: 44px;
 }
 
 .lt-person-page .lt-person-collection-list a .lt-icon {
-  width: 18px;
-  height: 18px;
+  width: 16px;
+  height: 16px;
   flex: none;
 }
 
-.lt-person-page .lt-person-collection-list p,
-.lt-person-page .lt-person-event-list p {
-  margin: 8px 0 0;
+.lt-person-page .lt-person-collection-list p {
+  margin: 4px 0 0;
   color: var(--lt-ink-secondary);
   font-size: 14px;
-}
-
-.lt-person-page .lt-person-event-list .lt-data {
-  display: block;
-  margin: 4px 0 0;
-}
-
-.lt-person-page .lt-empty {
-  margin: 0;
-}
-
-.lt-person-page .lt-year-note p {
-  overflow-wrap: anywhere;
-  border: 1px solid var(--lt-border-subtle);
-  border-radius: 8px;
+  line-height: 1.6;
 }
 
 .lt-person-page .lt-sources {
@@ -552,233 +215,429 @@
   color: var(--lt-link);
 }
 
-.lt-person-page .lt-source-details .lt-sources {
-  padding: 12px;
-  border: 1px solid var(--lt-border-subtle);
-  border-radius: 8px;
-  background: var(--lt-surface);
+/* ---------- 个人经历：一年一事一行 ---------- */
+.lt-person-page .lt-person-experience-list {
+  display: grid;
 }
 
-@media (max-width: 1199px) {
-  .lt-person-page .lt-detail-grid {
-    grid-template-columns: 220px minmax(0, 1fr);
-  }
-
-  .lt-person-page .lt-detail-aside {
-    grid-column: 1 / -1;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  .lt-person-page .lt-person-monogram {
-    width: min(100%, 180px);
-    height: 216px;
-    font-size: 80px;
-  }
+.lt-person-page .lt-person-experience-list > li {
+  display: grid;
+  grid-template-columns: 148px minmax(180px, 260px) minmax(0, 1fr);
+  gap: 4px 24px;
+  align-items: baseline;
+  min-width: 0;
+  padding: 12px 0;
+  border-top: 1px solid var(--lt-border-subtle);
 }
 
-@media (max-width: 959px) {
-  .lt-person-page .lt-detail-grid {
-    grid-template-columns: minmax(0, 1fr);
-  }
-
-  .lt-person-page .lt-person-identity {
-    display: grid;
-    grid-template-columns: 160px minmax(0, 1fr);
-    gap: 24px;
-    align-items: start;
-  }
-
-  .lt-person-page .lt-person-monogram {
-    width: 160px;
-    height: 200px;
-    margin: 0;
-    font-size: 72px;
-  }
-
-  .lt-person-page .lt-detail-aside {
-    grid-column: auto;
-  }
+.lt-person-page .lt-person-experience-list > li:first-child {
+  padding-top: 4px;
+  border-top: 0;
 }
 
-@media (max-width: 720px) {
-  .lt-person-page .lt-page-banner-inner {
-    min-height: 176px;
-    padding-top: 24px;
-    padding-bottom: 20px;
-  }
-
-  .lt-person-page .lt-person-breadcrumb {
-    margin-bottom: 8px;
-  }
+.lt-person-page .lt-experience-year,
+.lt-person-page .lt-person-experience-heading,
+.lt-person-page .lt-person-experience-copy {
+  grid-row: 1;
+  min-width: 0;
 }
 
-@media (max-width: 639px) {
-  .lt-person-page {
-    --lt-person-panel-gap: 16px;
-  }
-
-  .lt-person-page .lt-person-identity {
-    display: flex;
-    gap: 0;
-    padding: 16px;
-  }
-
-  .lt-person-page .lt-person-monogram {
-    width: 144px;
-    height: 176px;
-    margin: 0 auto 16px;
-    font-size: 64px;
-  }
-
-  .lt-person-page .lt-person-panel {
-    padding: 16px;
-  }
-
-  .lt-person-page .lt-detail-aside {
-    grid-template-columns: minmax(0, 1fr);
-  }
-
-  .lt-person-page .lt-person-experience-list > li {
-    grid-template-columns: minmax(0, 1fr);
-    gap: 8px;
-    padding: 14px;
-  }
-
-  .lt-person-page .lt-person-work-heading {
-    align-items: flex-start;
-  }
-
-  .lt-person-page .lt-person-work-chip {
-    max-width: 100%;
-  }
+.lt-person-page .lt-experience-year {
+  grid-column: 1;
+  margin: 0;
+  color: var(--lt-link);
+  font-size: 15px;
+  line-height: 1.6;
 }
 
-@media (max-width: 359px) {
-  .lt-person-page .lt-person-breadcrumb-separator {
-    display: none;
-  }
-
-  .lt-person-page .lt-person-breadcrumb nav {
-    flex-basis: 100%;
-  }
-
-  .lt-person-page .lt-person-relation-monogram {
-    width: 44px;
-    height: 44px;
-    font-size: 22px;
-  }
+/* 年份后的档位词就是展开项；展开后年份留在原位，注记通栏。 */
+.lt-person-page .lt-experience-year > summary {
+  min-height: 0;
+  padding: 0;
+  color: inherit;
 }
 
-/* 局部人物关系图谱 (Local Graph) 与工作台宽栏设计 */
-.lt-person-page .lt-person-relations-panel .lt-section-heading {
-  display: flex;
-  justify-content: space-between;
+.lt-person-page .lt-experience-year > summary > .lt-credibility-badge {
+  margin-left: 8px;
+  color: var(--lt-ink-secondary);
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.lt-person-page .lt-experience-year[open] {
+  display: contents;
+}
+
+.lt-person-page .lt-experience-year[open] > summary {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.lt-person-page .lt-experience-year > p {
+  grid-column: 1 / -1;
+  grid-row: 2;
+  margin: 8px 0 0;
+  padding: 8px 12px;
+  border-radius: 6px;
+  background: var(--lt-surface-sunken);
+  color: var(--lt-ink);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.lt-person-page .lt-person-experience-heading {
+  grid-column: 2;
+}
+
+.lt-person-page .lt-person-experience-heading h3 {
+  margin: 0;
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+/* 标题就是事件名时，标题本身是事件链接。 */
+.lt-person-page .lt-person-experience-heading h3 a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.lt-person-page .lt-person-experience-heading h3 a:hover {
+  color: var(--lt-link);
+  text-decoration: underline;
+}
+
+.lt-person-page .lt-person-experience-place {
+  margin: 2px 0 0;
+  color: var(--lt-ink-secondary);
+}
+
+.lt-person-page .lt-person-event-link {
+  display: inline-flex;
   align-items: center;
-  gap: 12px;
-  margin-bottom: 16px;
+  margin-top: 4px;
+  font-size: 14px;
 }
 
+/* 事由与「查看出处」同排，放不下时出处换行；展开后通栏。 */
+.lt-person-page .lt-person-experience-copy {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  grid-column: 3;
+  min-width: 0;
+  gap: 4px 16px;
+}
+
+.lt-person-page .lt-person-experience-copy > [open],
+.lt-person-page .lt-person-work-body > [open] {
+  flex-basis: 100%;
+}
+
+.lt-person-page .lt-person-experience-copy p {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.lt-person-page .lt-person-undated-title {
+  margin: 20px 0 4px;
+  color: var(--lt-ink-secondary);
+  font-size: 15px;
+}
+
+/* 「年份说明」「查看出处」收成一行，不再各占 44px。 */
+.lt-person-page .lt-person-experience-copy > .lt-year-note,
+.lt-person-page .lt-person-experience-copy > .lt-source-details,
+.lt-person-page .lt-person-work-body > .lt-source-details {
+  margin: 0;
+  font-size: 14px;
+}
+
+.lt-person-page .lt-person-experience-copy > .lt-source-details > summary,
+.lt-person-page .lt-person-work-body > .lt-source-details > summary,
+.lt-person-page .lt-person-experience-copy > .lt-year-note > summary {
+  min-height: 28px;
+  padding: 4px 0;
+  color: var(--lt-ink-secondary);
+}
+
+.lt-person-page .lt-person-experience-copy > .lt-year-note > p {
+  margin-top: 8px;
+  padding: 8px 12px;
+  border-radius: 6px;
+  background: var(--lt-surface-sunken);
+}
+
+.lt-person-page .lt-person-experience-copy > .lt-source-details .lt-sources,
+.lt-person-page .lt-person-work-body > .lt-source-details .lt-sources {
+  margin-top: 8px;
+  padding: 8px 12px;
+  border-radius: 6px;
+  background: var(--lt-surface-sunken);
+}
+
+/* ---------- 代表作品：一件一行 ---------- */
+.lt-person-page .lt-person-work-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0;
+}
+
+.lt-person-page .lt-person-work-list article {
+  display: grid;
+  grid-template-columns: minmax(200px, 300px) 160px minmax(0, 1fr);
+  gap: 4px 24px;
+  align-items: baseline;
+  min-width: 0;
+  padding: 12px 0;
+  border: 0;
+  border-top: 1px solid var(--lt-border-subtle);
+  border-radius: 0;
+  background: transparent;
+}
+
+.lt-person-page .lt-person-work-list article:first-child {
+  padding-top: 4px;
+  border-top: 0;
+}
+
+.lt-person-page .lt-person-work-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: flex-start;
+  grid-column: 1;
+  grid-row: 1;
+  gap: 4px 10px;
+  min-width: 0;
+}
+
+.lt-person-page .lt-person-work-heading h3 {
+  margin: 0;
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+.lt-person-page .lt-person-work-kind {
+  color: var(--lt-ink-secondary);
+  font-size: 14px;
+}
+
+.lt-person-page .lt-person-work-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  grid-column: 2;
+  grid-row: 1;
+  gap: 2px 8px;
+  min-width: 0;
+  color: var(--lt-ink-secondary);
+}
+
+.lt-person-page .lt-person-work-meta > .lt-credibility-badge {
+  font-size: 14px;
+  font-weight: 400;
+}
+
+/* 有注记时档位就是展开项；展开后年份留在原位，注记通栏。 */
+.lt-person-page .lt-person-work-meta > summary {
+  min-height: 0;
+  padding: 0;
+  color: inherit;
+}
+
+.lt-person-page .lt-person-work-meta[open] {
+  display: contents;
+}
+
+.lt-person-page .lt-person-work-meta[open] > summary {
+  grid-column: 2;
+  grid-row: 1;
+}
+
+.lt-person-page .lt-person-work-meta > p {
+  grid-column: 1 / -1;
+  grid-row: 2;
+  margin: 8px 0 0;
+  padding: 8px 12px;
+  border-radius: 6px;
+  background: var(--lt-surface-sunken);
+  color: var(--lt-ink);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* 没有年份的作品不留空栏，说明紧接书名。 */
+.lt-person-page .lt-person-work-no-year > .lt-person-work-body {
+  grid-column: 2 / -1;
+}
+
+.lt-person-page .lt-person-work-body {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  grid-column: 3;
+  grid-row: 1;
+  min-width: 0;
+  gap: 4px 16px;
+}
+
+.lt-person-page .lt-person-work-body > p {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+/* ---------- 重要关系 ---------- */
+/* 关系图只有一种样子：圆点加姓名的直接关系网。首屏由页面渲染画出直接关系，
+   查找框等图临近视口再挂交互层（缩放、拖动、点线读注记）并补人物之间的横向连线。 */
 .lt-person-page .lt-local-relation-graph-wrapper {
+  position: relative;
   display: flex;
   flex-direction: column;
   gap: 12px;
-  position: relative;
 }
 
 .lt-person-page .lt-local-graph-header {
   display: flex;
   flex-direction: column;
   gap: 10px;
-  font-size: 13px;
   color: var(--lt-ink-secondary);
+  font-size: 13px;
+}
+
+.lt-list-graph-header {
+  padding: 8px 0;
+  border-bottom: 1px solid var(--lt-border-subtle);
+}
+
+/* 图可见时统计写在图头，列表里那一份收起。 */
+.lt-person-relation-graph-container:not([hidden]) ~ .lt-person-relation-list-container .lt-list-graph-header {
+  display: none;
 }
 
 .lt-graph-header-top {
   display: flex;
+  flex-wrap: wrap;
   justify-content: space-between;
   align-items: center;
-  gap: 12px;
+  gap: 0 12px;
 }
 
-.lt-btn-expand-graph {
-  display: inline-flex;
-  align-items: center;
-  gap: 4px;
-  padding: 4px 10px;
-  border: 1px solid var(--lt-border-subtle);
-  border-radius: 6px;
-  background: var(--lt-surface);
-  color: var(--lt-link);
-  font-size: 12px;
-  font-weight: 600;
-  cursor: pointer;
-  transition: all 0.15s ease;
-}
-
-.lt-btn-expand-graph:hover {
-  background: var(--lt-surface-hover);
-  border-color: var(--lt-link);
-}
-
-/* 分类过滤药丸 */
+/* 分类筛选是与列表页同类的文字按钮：只留对应连线颜色的圆点，不包胶囊。 */
 .lt-graph-filters {
   display: flex;
   flex-wrap: wrap;
-  gap: 6px;
+  gap: 2px 18px;
 }
 
 .lt-graph-filter-pill {
   display: inline-flex;
   align-items: center;
-  gap: 5px;
-  padding: 4px 10px;
-  border: 1px solid var(--lt-border-subtle);
-  border-radius: 999px;
-  background: var(--lt-surface-sunken);
-  color: var(--lt-ink);
-  font-size: 12px;
+  gap: 6px;
+  min-height: 36px;
+  padding: 2px 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--lt-ink-secondary);
+  font: inherit;
+  font-size: 14px;
   font-weight: 500;
   cursor: pointer;
-  transition: all 0.15s ease;
   user-select: none;
 }
 
 .lt-graph-filter-pill:hover {
-  background: var(--lt-surface-hover);
-  border-color: var(--lt-border);
+  color: var(--lt-link);
 }
 
 .lt-graph-filter-pill.is-active {
-  background: var(--lt-link);
-  border-color: var(--lt-link);
-  color: #fff;
-  font-weight: 600;
+  background: transparent;
+  border-color: transparent;
+  color: var(--lt-ink);
+  font-weight: 650;
 }
 
 .lt-pill-dot {
+  display: inline-block;
   width: 7px;
   height: 7px;
   border-radius: 50%;
-  display: inline-block;
-}
-
-.lt-graph-filter-pill.is-active .lt-pill-dot {
-  background-color: #fff !important;
 }
 
 .lt-pill-count {
-  font-size: 11px;
-  opacity: 0.85;
+  color: var(--lt-ink-secondary);
+  font-size: 13px;
 }
 
+/* 这一组筛选挑的是与中心人物的直接关系；横向连线另算。 */
+.lt-network-filter-label {
+  align-self: center;
+  margin-inline-end: 4px;
+  font-size: 14px;
+  color: var(--lt-ink-secondary);
+}
+
+/* 窄屏放不下时缩放工具另起一行，靠右。 */
+.lt-explore-viewport-tools {
+  flex: none;
+  margin-inline-start: auto;
+}
+
+.lt-relation-zoom {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  color: var(--lt-ink);
+}
+
+.lt-relation-zoom button {
+  display: inline-grid;
+  min-width: 44px;
+  min-height: 44px;
+  place-items: center;
+  padding: 4px 8px;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--lt-link);
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.lt-relation-zoom button:not(:disabled):hover {
+  background: var(--lt-surface-sunken);
+}
+
+.lt-relation-zoom button:disabled {
+  color: var(--lt-ink-secondary);
+  opacity: 0.5;
+  cursor: default;
+}
+
+.lt-relation-zoom button svg {
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+}
+
+.lt-relation-zoom output {
+  min-width: 4ch;
+  text-align: center;
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+}
+
+/* 图的宽度跟着容器走：画幅按 --lt-network-width 换算，容器更宽时两侧留白居中。 */
 .lt-local-graph-svg-box {
-  width: 100%;
-  border-radius: 10px;
-  border: 1px solid var(--lt-border-subtle);
-  background: var(--lt-surface);
+  width: min(100%, var(--lt-network-width, 1120px));
+  margin-inline: auto;
   overflow: hidden;
-  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.04);
-  touch-action: none;
+  touch-action: auto;
 }
 
 .lt-local-graph-svg {
@@ -788,133 +647,41 @@
   user-select: none;
 }
 
-/* 大图还会附加一条透明的命中线，视觉反馈只作用于绘制关系的第一条线。 */
-.lt-local-graph-edge > line:first-child {
-  transition:
-    stroke-width 0.2s,
-    stroke-opacity 0.2s;
-  stroke-opacity: 0.85;
+/* 放大后拖动的是取景框；没放大时手指落在图上仍用来滚动页面。 */
+.lt-local-graph-svg.can-pan {
+  cursor: grab;
+  touch-action: none;
 }
 
-.lt-local-graph-edge:hover > line:first-child {
-  stroke-width: 3.5;
-  stroke-opacity: 1;
-}
-
-.lt-local-graph-edge.is-hidden {
-  display: none;
+.lt-local-graph-svg.is-moving,
+.lt-local-graph-svg.is-moving * {
+  cursor: grabbing;
 }
 
 .lt-local-graph-node {
   cursor: grab;
-  transition: opacity 0.2s ease;
-}
-
-.lt-local-graph-node.is-dragging {
-  cursor: grabbing;
+  touch-action: none;
 }
 
 .lt-local-graph-node.is-hidden {
   display: none;
 }
 
-.lt-local-graph-node circle.lt-graph-node-circle {
-  fill: var(--lt-paper);
-  stroke: var(--lt-border);
-  stroke-width: 1.5;
-  transition:
-    fill 0.15s,
-    stroke 0.15s;
-}
-
-.lt-local-graph-node.is-center circle.lt-graph-node-circle {
-  fill: var(--lt-surface-sunken);
-  stroke: var(--lt-link);
-  stroke-width: 2.5;
-}
-
-.lt-local-graph-node circle.lt-graph-node-halo {
-  fill: none;
-  stroke: var(--lt-link);
-  stroke-width: 1.5;
-  stroke-dasharray: 3 3;
-  opacity: 0.6;
-}
-
-.lt-local-graph-node:hover circle.lt-graph-node-circle {
-  fill: var(--lt-surface-hover);
-  stroke: var(--lt-link);
-  stroke-width: 2.5;
-}
-
-.lt-graph-node-initial {
+.lt-local-graph-node .lt-graph-node-circle {
+  r: 6px;
   fill: var(--lt-link);
-  font-family: var(--font-serif);
-  font-weight: 600;
-  pointer-events: none;
-  user-select: none;
+  stroke: var(--lt-paper);
+  stroke-width: 2;
 }
 
-.lt-local-graph-node.is-center .lt-graph-node-initial {
-  font-weight: 700;
-}
-
-.lt-graph-node-name {
+.lt-local-graph-node.is-center .lt-graph-node-circle {
+  r: 12px;
   fill: var(--lt-ink);
-  font-weight: 600;
-  pointer-events: none;
-  user-select: none;
+  stroke: var(--lt-gold, #b38946);
 }
 
-.lt-local-graph-node.is-center .lt-graph-node-name {
-  font-weight: 700;
-  fill: var(--lt-link);
-}
-
-.lt-graph-hint {
-  font-size: 12px;
-  color: var(--lt-ink-secondary);
-  margin: 0;
-  line-height: 1.5;
-}
-
-/* 全屏大图模式 (Expanded View) */
-.lt-local-relation-graph-wrapper.is-expanded-view {
-  position: fixed;
-  top: 24px;
-  left: 24px;
-  right: 24px;
-  bottom: 24px;
-  z-index: 1000;
-  background: var(--lt-surface);
-  border: 1px solid var(--lt-border);
-  border-radius: 14px;
-  box-shadow: 0 16px 48px rgba(0, 0, 0, 0.24);
-  padding: 24px;
-  display: flex;
-  flex-direction: column;
-}
-
-.lt-local-relation-graph-wrapper.is-expanded-view .lt-local-graph-svg-box {
-  flex: 1;
-  min-height: 0;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.lt-local-relation-graph-wrapper.is-expanded-view .lt-local-graph-svg {
-  width: 100%;
-  height: 100%;
-  max-height: 80vh;
-}
-
-.lt-person-page .lt-local-graph-svg-box {
-  touch-action: auto;
-}
-
-.lt-person-page .lt-local-graph-node {
-  touch-action: none;
+.lt-local-graph-node:not(.is-center):hover .lt-graph-node-circle {
+  stroke: var(--lt-ink);
 }
 
 body:not(.timeline-app) .lt-person-page .lt-local-graph-node a:focus-visible {
@@ -926,123 +693,102 @@ body:not(.timeline-app) .lt-person-page .lt-local-graph-node a:focus-visible {
   stroke-width: 3;
 }
 
-.lt-person-graph-dialog {
-  width: min(1120px, calc(100% - 24px));
-  max-width: none;
-  max-height: calc(100dvh - 24px);
-  margin: auto;
-  padding: clamp(16px, 3vw, 32px);
-  overflow: auto;
-  border: 1px solid var(--lt-border);
-  border-radius: 12px;
-  background: var(--lt-surface);
+.lt-graph-node-name {
+  font: 600 13px var(--font-serif);
+  fill: var(--lt-ink);
+  stroke: var(--lt-surface);
+  stroke-linejoin: round;
+  stroke-width: 4;
+  paint-order: stroke;
+  pointer-events: auto;
+  user-select: none;
+}
+
+.lt-local-graph-node.is-center .lt-graph-node-name {
+  font-size: 15px;
+}
+
+/* 关系线首屏只是一条细线；挂上交互层后可点，悬停、键盘聚焦、读过注记时加粗显色。 */
+.lt-local-graph-edge > line:first-child,
+.lt-network-cross > line:first-child {
+  stroke-width: 1;
+  stroke-opacity: 0.27;
+  stroke-linecap: round;
+  pointer-events: none;
+  transition:
+    stroke-width 0.2s,
+    stroke-opacity 0.2s;
+}
+
+.lt-network-cross > line:first-child {
+  stroke-width: 1.45;
+  stroke-opacity: 0.72;
+}
+
+.lt-local-graph-edge.is-hidden,
+.lt-network-cross.is-hidden {
+  display: none;
+}
+
+[data-network-wire] {
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+[data-network-wire]:focus {
+  outline: none;
+}
+
+[data-network-wire]:is(:hover, :focus-visible, [aria-pressed='true']) > line:first-child {
+  stroke-width: 3;
+  stroke-opacity: 1;
+}
+
+[data-network-wire]:focus-visible > line:first-child {
+  stroke: var(--lt-ink);
+  stroke-width: 4;
+}
+
+.lt-network-wire-hit {
+  stroke: transparent;
+  stroke-width: 11;
+  pointer-events: stroke;
+}
+
+/* 点线后在线下方读注记；横向连线读取期间只占一行。 */
+.lt-network-reading:not(:empty),
+.lt-network-loading:not(:empty) {
+  border-top: 1px solid var(--lt-border-subtle);
+  padding: 10px 14px;
   color: var(--lt-ink);
+  font-size: 14px;
+  line-height: 1.6;
 }
 
-.lt-person-graph-dialog::backdrop {
-  background: rgb(30 20 14 / 65%);
+.lt-network-reading strong {
+  margin-right: 12px;
 }
 
-.lt-person-page .lt-person-graph-dialog .lt-local-graph-svg {
-  height: auto;
-  max-height: min(64dvh, 640px);
-}
-
-.lt-person-graph-dialog .lt-btn-expand-graph {
-  min-height: 44px;
-}
-
-.lt-person-page .lt-identity-actions {
-  display: grid;
-  gap: 8px;
-}
-
-.lt-person-page .lt-identity-actions > .lt-button {
-  width: 100%;
-  margin: 0;
-}
-
-.lt-person-page .lt-person-facts-disclosure > summary {
-  padding-block: 12px;
+.lt-network-loading button {
+  margin-inline-start: 6px;
+  padding: 0;
+  border: 0;
+  background: none;
   color: var(--lt-link);
-  font-weight: 600;
+  font: inherit;
+  text-decoration: underline;
   cursor: pointer;
 }
 
-@media (min-width: 768px) {
-  .lt-person-page .lt-person-facts-disclosure[open] > summary {
-    display: none;
-  }
-}
-
-@media (max-width: 959px) {
-  .lt-person-page .lt-person-layout {
-    display: grid;
-  }
-
-  .lt-person-page .lt-identity-actions,
-  .lt-person-page .lt-person-facts-disclosure {
-    grid-column: 1 / -1;
-  }
-}
-
-@media (max-width: 639px) {
-  .lt-person-page .lt-person-identity {
-    display: grid;
-    grid-template-columns: 74px minmax(0, 1fr);
-    align-items: start;
-    gap: 12px 16px;
-  }
-
-  .lt-person-page .lt-person-monogram {
-    width: 74px;
-    height: 96px;
-    margin: 0;
-    font-size: 42px;
-  }
-
-  .lt-person-page .lt-life-dates {
-    text-align: start;
-    font-size: 20px;
-  }
-
-  .lt-person-page .lt-identity-copy .lt-tags {
-    justify-content: flex-start;
-    margin: 8px 0 0;
-  }
-
-  .lt-person-page .lt-identity-actions {
-    grid-template-columns: 1fr 1fr;
-  }
-
-  .lt-person-page .lt-identity-actions > :first-child {
-    grid-column: 1 / -1;
-  }
-
-  .lt-person-page .lt-person-facts-disclosure {
-    border-top: 1px solid var(--lt-border-subtle);
-  }
+.lt-graph-hint {
+  margin: 0;
+  color: var(--lt-ink-secondary);
+  font-size: 12px;
+  line-height: 1.5;
 }
 
 .lt-person-relations-panel [hidden] {
   display: none;
-}
-
-.lt-person-relation-jump {
-  display: inline-flex;
-  align-items: center;
-  gap: 3px;
-  min-height: 36px;
-  color: var(--lt-link);
-  font-size: 14px;
-  text-decoration: underline;
-  text-underline-offset: 3px;
-}
-
-.lt-person-relation-jump .lt-icon {
-  width: 14px;
-  height: 14px;
-  transform: rotate(90deg);
 }
 
 #person-relations {
@@ -1055,6 +801,16 @@ body:not(.timeline-app) .lt-person-page .lt-local-graph-node a:focus-visible {
   top: var(--lt-site-header-height);
   padding-block: 6px 10px;
   background: var(--lt-surface);
+}
+
+/* 几条关系一眼看完，页内不放查找框；切到图或要清除选中的人时才出现。 */
+.lt-person-page .lt-person-relations-panel[data-relation-sparse] > .lt-relation-finder {
+  display: none;
+}
+
+/* 页内的查找框只占一条，不横跨整栏。 */
+.lt-person-page .lt-person-relations-panel > .lt-relation-finder .lt-relation-finder-field {
+  max-width: 360px;
 }
 
 .lt-relation-finder-field {
@@ -1196,138 +952,312 @@ body:not(.timeline-app) .lt-person-relations-panel .lt-relation-finder-field inp
   margin-block: 0 12px;
 }
 
+/* 所选的人与本传人物没有当前类型的关系：图收起，只在查找框下说明。 */
 .lt-relation-no-match :is(.lt-local-graph-svg-box, .lt-relation-explorer, .lt-graph-hint) {
   display: none;
 }
 
-.lt-local-graph-svg.has-location,
-.lt-person-page .lt-person-graph-dialog .lt-local-graph-svg.has-location {
-  max-height: min(42svh, 380px);
+/* 关系列表一人一行：左栏姓名与关系，右栏年份与注记；不留头像位。 */
+.lt-person-page .lt-person-relation-list > li {
+  display: grid;
+  grid-template-columns: minmax(200px, 280px) minmax(0, 1fr);
+  gap: 2px 24px;
+  align-items: baseline;
+  min-width: 0;
+  padding: 10px 0;
+  overflow-wrap: anywhere;
+  border-top: 1px solid var(--lt-border-subtle);
 }
 
-.lt-person-relations-panel .lt-btn-expand-graph {
-  flex-shrink: 0;
-  min-height: 36px;
-  white-space: nowrap;
+.lt-person-page .lt-person-relation-list > li:first-child {
+  padding-top: 4px;
+  border-top: 0;
 }
 
-.lt-local-graph-svg.has-location .lt-local-graph-node:not(.is-center, .is-located) {
-  opacity: 0.38;
+.lt-person-page .lt-person-relation-list > li > :not(.lt-person-relation-heading) {
+  grid-column: 2;
 }
 
-.lt-local-graph-svg.has-location .lt-local-graph-edge:not(.is-located) {
-  opacity: 0.16;
+/* 查到或点选的人只在左侧标一道线，文字不挪位。 */
+.lt-person-page .lt-person-relation-list > li.is-located {
+  margin-inline-start: -15px;
+  padding-inline-start: 12px;
+  border-inline-start: 3px solid var(--lt-link);
 }
 
-.lt-local-graph-edge.is-located > line:first-child {
-  stroke-width: 3.5;
-  stroke-opacity: 1;
+.lt-person-page .lt-person-relation-heading {
+  grid-column: 1;
+  min-width: 0;
 }
 
-.lt-local-graph-node.is-located circle.lt-graph-node-circle {
-  fill: var(--lt-link);
-  stroke: var(--lt-wood);
-  stroke-width: 3;
+/* 姓名与关系同排，放不下时关系落到姓名下面。 */
+.lt-person-page .lt-person-relation-copy {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 10px;
+  min-width: 0;
 }
 
-.lt-local-graph-node.is-located .lt-graph-node-initial {
-  fill: var(--lt-surface);
-  font-weight: 700;
+.lt-person-page .lt-person-relation-name {
+  font-size: 18px;
+  line-height: 1.5;
 }
 
-.lt-local-graph-node.is-located .lt-graph-node-name {
-  fill: var(--lt-ink);
-  stroke: var(--lt-surface);
-  stroke-width: 5;
-  paint-order: stroke;
-  stroke-linejoin: round;
-  font-size: 16px;
-  font-weight: 700;
+.lt-person-page .lt-relation-type,
+.lt-person-page .lt-person-relation-list small {
+  display: inline;
+  color: var(--lt-ink-secondary);
+  line-height: 1.5;
 }
 
-.lt-local-graph-node.is-located.label-above .lt-graph-node-name {
-  transform: translateY(var(--lt-label-lift));
+.lt-person-page .lt-person-relation-since {
+  margin-inline-end: 10px;
+  color: var(--lt-ink-secondary);
 }
 
-.lt-local-relation-graph-wrapper:has(.has-location) > .lt-graph-hint {
+.lt-person-page .lt-person-relation-note {
+  margin: 0;
+  line-height: 1.6;
+}
+
+/* 专题图只给编排过场景的人物：范围是一排文字页签。 */
+.lt-network-scopes {
+  display: flex;
+  gap: clamp(12px, 2vw, 26px);
+  align-items: center;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+  border-bottom: 1px solid var(--lt-border-subtle);
+}
+
+.lt-network-scopes button {
+  appearance: none;
+  margin: 0 0 -1px;
+  padding: 4px 0;
+  min-height: 44px;
+  border: none;
+  border-bottom: 3px solid transparent;
+  background: transparent;
+  color: var(--lt-ink-secondary);
+  cursor: pointer;
+  font: 600 15px var(--font-sans);
+}
+
+.lt-network-scopes button:hover,
+.lt-network-scopes button[aria-pressed='true'] {
+  color: var(--lt-ink);
+}
+
+.lt-network-scopes button[aria-pressed='true'] {
+  border-bottom-color: var(--lt-link);
+}
+
+.lt-network-scopes button span {
+  color: var(--lt-ink-secondary);
+  font-size: 0.86em;
+  font-variant-numeric: tabular-nums;
+}
+
+/* 图上点了人物：聚焦图画所选的人与本传人物、第三者的关系，右侧列表只列他与本传人物的关系。 */
+.lt-explore-focused .lt-graph-header-top {
   display: none;
 }
 
-.lt-person-relation-graph-container:not([hidden]) + .lt-person-relation-list-container {
-  margin-top: 12px;
+/* 聚焦图下面自带一句读法提示，总览的那句收起。 */
+.lt-explore-focused .lt-graph-hint {
+  display: none;
 }
 
-.lt-person-relation-graph-container:not([hidden]) + .lt-person-relation-list-container .lt-person-relation-list {
-  display: grid;
-  gap: 8px;
+.lt-explore-list-heading:not([hidden]) {
+  margin: 0 0 12px;
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 4px 10px;
+  font-size: 20px;
 }
 
-.lt-person-page .lt-person-relation-list > li.is-located {
-  padding: 14px;
-  border: 2px solid var(--lt-link);
-  border-radius: 8px;
-  background: var(--lt-paper);
+.lt-explore-list-heading span {
+  color: var(--lt-ink-secondary);
+  font: 14px var(--font-sans);
 }
 
-/* 大图复用同一面板；关闭按钮与标题共行，长列表中仍可触达。 */
-.lt-person-graph-dialog[open] {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
+/* 右侧那一列只有所选的人与本传人物的关系：类型在上、注记在下，不再标出所选的人。 */
+.lt-person-page .lt-explore-focused .lt-person-relation-list > li.is-located {
+  display: block;
+  margin-inline-start: 0;
+  padding: 10px 0;
+  border-inline-start: 0;
 }
 
-.lt-person-graph-dialog .lt-person-relations-panel,
-.lt-person-graph-dialog .lt-graph-dialog-close {
-  grid-area: 1 / 1;
+.lt-explore-focused .lt-person-relation-heading :is(.lt-person-relation-name, .lt-relation-direction) {
+  display: none;
 }
 
-.lt-person-graph-dialog .lt-person-relations-panel {
-  padding: 0;
-  border: 0;
-  background: transparent;
+.lt-explore-focused .lt-person-relation-copy .lt-relation-type {
+  margin: 0;
+  color: var(--lt-ink);
+  font-weight: 650;
 }
 
-.lt-person-graph-dialog .lt-graph-dialog-close {
-  position: sticky;
-  z-index: 6;
-  top: 6px;
-  align-self: start;
-  justify-self: end;
-  min-width: 72px;
-  justify-content: center;
-  font-size: 14px;
+/* 宽屏上整段都是年份待考时不留空着的年份栏：标题与地点在左，事由与出处占其余宽度。 */
+@media (min-width: 768px) {
+  .lt-person-page .lt-person-experience-list-undated > li {
+    grid-template-columns: minmax(180px, 260px) minmax(0, 1fr);
+  }
+
+  .lt-person-page .lt-person-experience-list-undated > li > .lt-person-experience-heading {
+    grid-column: 1;
+  }
+
+  .lt-person-page .lt-person-experience-list-undated > li > .lt-person-experience-copy {
+    grid-column: 2;
+  }
 }
 
-.lt-person-page .lt-person-graph-dialog .lt-section-heading {
-  min-height: 44px;
-  margin-inline-end: 82px;
+/* 没有生平正文时，页头下面的第一个分区不画顶线，与纪事、群像详情一致。 */
+.lt-person-page .lt-person-layout-flat > .lt-section:first-child {
+  padding-top: 8px;
+  border-top: 0;
 }
 
-.lt-person-graph-dialog .lt-relation-finder {
-  top: 0;
-  margin-inline-end: 82px;
+/* 没有生平正文时右栏落到正文后面，它的第一个分区前补一条细线。 */
+.lt-person-page .lt-person-layout-flat > .lt-person-aside {
+  border-top: 1px solid var(--lt-border-subtle);
 }
 
-@media (max-width: 639px) {
-  .lt-person-page .lt-person-graph-dialog .lt-section-heading {
+/* ---------- 响应式 ---------- */
+@media (max-width: 1000px) {
+  .lt-person-page .lt-person-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .lt-person-page .lt-person-bio-panel,
+  .lt-person-page .lt-person-aside,
+  .lt-person-page .lt-person-layout > .lt-section:not(.lt-person-bio-panel),
+  .lt-person-page .lt-person-layout.lt-person-layout-flat > .lt-person-aside {
+    grid-column: 1;
+    grid-row: auto;
+  }
+
+  /* 右栏落到正文后面，它的第一个分区前补一条细线。 */
+  .lt-person-page .lt-person-aside {
+    border-top: 1px solid var(--lt-border-subtle);
+  }
+
+  .lt-person-page .lt-person-bio-panel .lt-prose {
+    max-width: 38em;
+  }
+}
+
+@media (max-width: 767px) {
+  /* 手机横幅：标题、身份信息、操作自上而下，操作收成一行，放不开再换行。 */
+  .lt-person-page .lt-page-banner {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .lt-person-page .lt-page-banner-inner {
+    display: contents;
+  }
+
+  .lt-person-page .lt-page-banner-text,
+  .lt-person-page .lt-page-banner-actions {
+    position: relative;
+    z-index: 2;
+  }
+
+  .lt-person-page .lt-page-banner-text {
+    order: 1;
+    padding: 20px var(--lt-page-pad) 0;
+  }
+
+  .lt-person-page .lt-page-banner-body {
+    order: 2;
+  }
+
+  .lt-person-page .lt-page-banner-actions {
     flex-wrap: wrap;
-    gap: 6px 10px;
+    gap: 8px;
+    order: 3;
+    padding: 4px var(--lt-page-pad) 14px;
   }
 
-  .lt-person-graph-dialog .lt-segmented button {
-    padding-inline: 10px;
-    font-size: 14px;
+  .lt-person-page .lt-page-banner-actions > .lt-button {
+    min-height: 40px;
+    padding: 8px;
+    gap: 6px;
   }
 
-  .lt-person-relations-panel .lt-btn-expand-graph {
-    min-height: 44px;
+  /* 三个操作按钮在手机上只留文字，收成一行；放不开再换行。 */
+  .lt-person-page .lt-page-banner-actions > .lt-button > .lt-icon {
+    display: none;
+  }
+
+  .lt-person-page .lt-person-monogram {
+    width: 44px;
+    height: 56px;
+  }
+
+  .lt-person-meta {
+    gap: 12px;
+  }
+
+  .lt-person-page .lt-person-work-list article,
+  .lt-person-page .lt-person-experience-list > li,
+  .lt-person-page .lt-person-relation-list > li {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 4px;
+  }
+
+  .lt-person-page .lt-person-experience-list > li,
+  .lt-person-page .lt-person-work-list article {
+    padding: 12px 0;
+  }
+
+  .lt-person-page .lt-experience-year,
+  .lt-person-page .lt-person-experience-heading,
+  .lt-person-page .lt-person-experience-copy,
+  .lt-person-page .lt-person-work-heading,
+  .lt-person-page .lt-person-work-meta,
+  .lt-person-page .lt-person-work-meta[open] > summary,
+  .lt-person-page .lt-person-work-meta > p,
+  .lt-person-page .lt-person-work-body,
+  .lt-person-page .lt-person-work-no-year > .lt-person-work-body,
+  .lt-person-page .lt-experience-year[open] > summary,
+  .lt-person-page .lt-experience-year > p,
+  .lt-person-page .lt-person-relation-list > li > :not(.lt-person-relation-heading) {
+    grid-column: 1;
+    grid-row: auto;
+  }
+}
+
+/* 宽屏上聚焦某个人物：聚焦图在左，他与本传人物的关系在右。 */
+@media (min-width: 880px) {
+  .lt-person-page .lt-person-relations-panel.lt-explore-focused {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(240px, 27%);
+    align-items: start;
+    gap: 0 24px;
+  }
+
+  .lt-person-page .lt-explore-focused > .lt-section-heading,
+  .lt-person-page .lt-explore-focused > .lt-relation-finder {
+    grid-column: 1 / -1;
+  }
+
+  .lt-person-page .lt-explore-focused > .lt-person-relation-list-container {
+    margin: 0;
+    padding-inline-start: 20px;
+    border-inline-start: 1px solid var(--lt-border-subtle);
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  /* 在恢复阅读位置的同一帧使用最终几何尺寸，尤其是大图内的滚动列表。 */
+  /* 在恢复阅读位置的同一帧使用最终几何尺寸。 */
   .lt-person-relations-panel,
-  .lt-person-relations-panel *,
-  .lt-person-graph-dialog {
+  .lt-person-relations-panel * {
     transition: none !important;
   }
 }

@@ -14,6 +14,8 @@ import {
   ageInYear,
   buildComparison,
   buildYearSnapshot,
+  formatChineseNumber,
+  formatReignYear,
   MAX_COMPARE_PEOPLE,
   parseChineseNumber,
   parseTimeQuery,
@@ -605,6 +607,41 @@ test('reign-titles 与 relations-graph 编译产物、契约校验与按需加�
   assert.match(rtErrors, /polity ghost 不在词表中/);
   assert.match(rtErrors, /rulerId missing 不在人物库中/);
 
+  // 「载」从年号内的某一年开始，不能早于元年，也不能晚于末年。
+  const zaiPipeline = makePipelineData({
+    people: new Map([['li-long-ji', makePerson({ id: 'li-long-ji' })]]),
+    reignTitles: [
+      {
+        id: 'tang-tianbao',
+        name: '天宝',
+        polity: 'tang',
+        rulerName: '唐玄宗',
+        rulerId: 'li-long-ji',
+        from: 742,
+        to: 756,
+        zaiFrom: 3,
+      },
+      { id: 'late', name: '甲', polity: 'tang', rulerName: '无', from: 742, to: 756, zaiFrom: 30 },
+    ],
+  });
+  const zaiErrors = lintReignTitles(zaiPipeline)
+    .map((m) => m.message)
+    .join('\n');
+  assert.match(zaiErrors, /late 的 zaiFrom 30 应是 1 到 15 之间/);
+  assert.deepEqual(
+    lintReignTitles({ ...zaiPipeline, reignTitles: zaiPipeline.reignTitles?.slice(0, 1) }).filter((m) =>
+      m.message.includes('zaiFrom'),
+    ),
+    [],
+  );
+  assert.match(
+    validateReignTitleIndex({
+      contractVersion: CONTRACT_VERSION,
+      reignTitles: [{ id: 'bad', name: '乙', polity: 'tang', rulerName: '无', from: 742, to: 756, zaiFrom: 0 }],
+    }).join('\n'),
+    /zaiFrom 无效/,
+  );
+
   // compileAll 同时产出 reignTitles 与 relationsGraph
   const topic: TopicDraft = {
     meta: { id: 'tang', title: '唐', subtitle: '唐代', range: [618, 907] },
@@ -739,4 +776,43 @@ test('事件 causes / consequences 向后兼容往返与引用校验', () => {
   assert.match(errors, /causes 不能有重复引用/);
   assert.match(errors, /causes 引用的事件不存在或未发布：ghost-event/);
   assert.match(errors, /consequences 引用的事件不存在或未发布：draft-event/);
+});
+
+test('年号纪年写成汉字：天宝三载起、至德称「载」，其余称「年」', () => {
+  for (const [value, text] of [
+    [1, '元'],
+    [2, '二'],
+    [10, '十'],
+    [14, '十四'],
+    [20, '二十'],
+    [21, '二十一'],
+    [61, '六十一'],
+  ] as const) {
+    assert.equal(formatChineseNumber(value), text);
+  }
+
+  // 舊唐書卷九「天寶三載…三載正月…改年為載」；通鑑卷二百二十乾元元年「復以載為年」。
+  const titles = readJson<ReignTitleIndex>('public/data/reign-titles.json').reignTitles;
+  const byId = (id: string) => titles.find((title) => title.id === id)!;
+  assert.equal(formatReignYear(byId('tang-tianbao'), 1), '天宝元年');
+  assert.equal(formatReignYear(byId('tang-tianbao'), 2), '天宝二年');
+  assert.equal(formatReignYear(byId('tang-tianbao'), 3), '天宝三载');
+  assert.equal(formatReignYear(byId('tang-tianbao'), 14), '天宝十四载');
+  assert.equal(formatReignYear(byId('tang-zhide'), 1), '至德元载');
+  assert.equal(formatReignYear(byId('tang-zhide'), 2), '至德二载');
+  assert.equal(formatReignYear(byId('tang-qianyuan'), 1), '乾元元年');
+  assert.equal(
+    formatReignYear(
+      titles.find((title) => title.name === '贞观')!,
+      17,
+    ),
+    '贞观十七年',
+  );
+  // 没标 zaiFrom 的年号一律称「年」，哪怕年数很大。
+  assert.equal(formatReignYear({ name: '开元' }, 15), '开元十五年');
+
+  // 跳转识别沿用规范写法：写成「天宝十四年」也落到同一年，提示语用「载」。
+  assert.match(parseTimeQuery('天宝十四载', titles)[0].label, /唐玄宗李隆基 天宝十四载（755 年）$/);
+  assert.equal(parseTimeQuery('天宝14年', titles)[0].year, 755);
+  assert.match(parseTimeQuery('天宝14年', titles)[0].label, /天宝十四载（755 年）$/);
 });

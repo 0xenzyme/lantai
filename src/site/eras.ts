@@ -1,9 +1,10 @@
 import type { DynastyGroup, EraDetail, EraSummary } from '../types';
 import { timelinePath } from '../timeline-state';
 import { pageBanner } from './banner';
-import { linkedProse, entityLink, eventDates, lifeDates, relatedReading, sourceList } from './components';
-import { collectionCategoryName, loadEra, type SiteLibrary } from './data';
-import { collectionCard, personDirectoryCard, eventDirectoryCard } from './directory-cards';
+import { detailMeta, linkedProse, entityLink, relatedReading, sourceList } from './components';
+import { loadEra, personName, type SiteLibrary } from './data';
+import { collectionEntry } from './collections-directory';
+import { eventRow, personRows, relatedPeople } from './detail-rows';
 import { directoryFacetRow, directoryFrame } from './directory-frame';
 import { formatYear } from './format';
 import { parseTimeQuery } from './synchronicity';
@@ -133,91 +134,99 @@ const TABS = [
   ['collections', '相关群像'],
 ] as const;
 
-function personMonogram(person: EraDetail['people'][number]): string {
-  return Array.from((person.name || person.display).trim())[0] ?? person.display.slice(0, 1);
-}
-
 function eraHero(era: EraDetail): string {
-  const capitals = era.capitals?.map((capital) => escapeHtml(capital.name)).join('、');
-  const founders = era.founderRecords.map((person) => escapeHtml(person.display || person.name)).join('、');
-  const tags = [
-    `<span class="lt-tag">${escapeHtml(GROUPS[era.group] ?? era.group)}</span>`,
-    capitals ? `<span class="lt-tag">都城：${capitals}</span>` : '',
-    founders ? `<span class="lt-tag">建立者：${founders}</span>` : '',
-  ].join('');
+  const capitals = (era.capitals ?? [])
+    .map((capital) => `${escapeHtml(capital.name)}${capital.note ? `（${escapeHtml(capital.note)}）` : ''}`)
+    .join('、');
+  const founders = era.founderRecords
+    .map((person) => entityLink('person', person.id, person.display || person.name))
+    .join('、');
   return pageBanner({
     image: 'eras',
     title: era.name,
-    breadcrumb: `<div class="lt-detail-breadcrumb"><a class="lt-detail-return" href="/eras" data-return-fallback="/eras">← 返回断代目录</a><nav aria-label="面包屑"><ol><li><a href="/eras" data-site-link>断代</a></li><li aria-current="page">${escapeHtml(era.name)}</li></ol></nav></div>`,
-    body: `<div class="lt-era-hero-copy"><p class="lt-detail-era-dates">${eraRange(era)} · 历时约 ${era.to - era.from} 年</p><p class="lt-page-banner-subtitle">${linkedProse(era, 'summary', era.summary ?? '时代资料尚未整理。')}</p><div class="lt-tags">${tags}</div></div>`,
-    actions: `<a class="lt-detail-hero-timeline" href="${eraTimelineUrl(era)}" data-timeline-link>${eraTimelineAction(era)} ${icon('arrow-up-right')}</a>`,
+    subtitle: era.summary,
+    subtitleLinks: era.proseLinks?.summary,
+    breadcrumb: `<div class="lt-detail-breadcrumb"><a class="lt-detail-return" href="/eras" data-return-fallback="/eras">← 返回断代目录</a><nav aria-label="面包屑"><ol><li><a href="/" data-site-link>首页</a></li><li><a href="/eras" data-site-link>断代</a></li><li aria-current="page">${escapeHtml(era.name)}</li></ol></nav></div>`,
+    body: detailMeta([
+      `<span>${eraRange(era)} · 历时约 ${era.to - era.from} 年</span>`,
+      escapeHtml(GROUPS[era.group] ?? era.group),
+      capitals ? `都城 ${capitals}` : '',
+      founders ? `建立者 ${founders}` : '',
+    ]),
+    actions: `<a class="lt-button lt-button-secondary" href="${eraTimelineUrl(era)}" data-timeline-link>${icon('timeline')}<span>${eraTimelineAction(era)}</span></a>`,
+    compact: true,
   });
 }
 
-function eraAxis(era: EraDetail): string {
-  const events = era.events.slice().sort((left, right) => left.year - right.year || left.id.localeCompare(right.id));
-  return `<ol class="lt-era-axis">${events
-    .map(
-      (event) =>
-        `<li><a class="lt-era-axis-link" href="/events/${encodeURIComponent(event.id)}" data-entity-kind="event" data-entity-id="${escapeHtml(event.id)}"><span class="lt-era-axis-node" aria-hidden="true"></span><span class="lt-era-axis-year">${eventDates(event)}</span><span class="lt-era-axis-name">${escapeHtml(event.display || event.name)}</span></a></li>`,
-    )
+/** 断代详情不加载人物库：事件相关人物的姓名取随详情下发的人物表，查不到的编号不输出。 */
+function eventPersonNames(era: EraDetail, library: SiteLibrary): (id: string) => string | undefined {
+  const known = new Map<string, string>();
+  for (const person of era.eventPeople ?? []) known.set(person.id, person.display);
+  for (const person of era.people) known.set(person.id, person.display || person.name);
+  for (const person of era.founderRecords) known.set(person.id, person.display || person.name);
+  for (const person of era.otherPeople ?? []) known.set(person.id, person.display);
+  return (id) => {
+    const name = known.get(id);
+    if (name) return name;
+    const found = personName(library, id);
+    return found === id ? undefined : found;
+  };
+}
+
+function eraEventRows(era: EraDetail, library: SiteLibrary): string {
+  const nameOf = eventPersonNames(era, library);
+  return `<ol class="lt-event-rows">${era.events
+    .map((event) => {
+      const ids = [...new Set([...(event.people ?? []), ...(event.commanders ?? []).map((commander) => commander.id)])];
+      return `<li>${eventRow(event, { people: relatedPeople(ids, nameOf) })}</li>`;
+    })
     .join('')}</ol>`;
 }
 
-function eraFacts(era: EraDetail): string {
-  // banner 已承载朝代分组、起止与历时，facts 只保留带出处与链接的深化字段。
-  return `<dl class="lt-facts">${era.founderRecords.length ? `<div><dt>建立者</dt><dd>${era.founderRecords.map((person) => `<span class="lt-era-fact-value">${entityLink('person', person.id, person.display || person.name)}<small>${lifeDates(person)}</small></span>`).join('')}</dd></div>` : ''}${era.capitals?.length ? `<div><dt>都城</dt><dd>${era.capitals.map((capital) => `<span class="lt-era-fact-value">${escapeHtml(capital.name)}${capital.note ? `<small>${escapeHtml(capital.note)}</small>` : ''}</span>`).join('')}</dd></div>` : ''}</dl>`;
+/** 更多人物的入口：先指向本页的人物页签，没有页签可列时退到专题列传。 */
+function peopleMoreLink(era: EraDetail, tabLabel: string): string {
+  const topic = era.sharedTopic;
+  const href = era.otherPeople
+    ? `/eras/${encodeURIComponent(era.id)}?tab=people`
+    : topic
+      ? `/people?dynasty=${encodeURIComponent(topic.id)}&sort=birth&view=grid`
+      : era.topics[0]
+        ? `/people?dynasty=${encodeURIComponent(era.topics[0])}&sort=birth&view=grid`
+        : '';
+  if (!href) return '';
+  const label = era.otherPeople
+    ? tabLabel
+    : topic
+      ? `浏览「${topic.title}」专题全部 ${topic.personCount} 位人物 →`
+      : '查看本时期列传 →';
+  return `<a class="lt-era-more" href="${escapeHtml(href)}" data-site-link>${escapeHtml(label)}</a>`;
 }
 
-function eraRosterLink(era: EraDetail): string {
-  if (era.otherPeople)
-    return `<a class="lt-era-people-more" href="/eras/${encodeURIComponent(era.id)}?tab=people" data-site-link>查看${escapeHtml(era.name)}全部 ${era.personCount} 位人物 →</a>`;
-  const topic = era.topics[0];
-  return topic
-    ? `<a class="lt-era-people-more" href="/people?dynasty=${encodeURIComponent(topic)}&sort=birth&view=grid" data-site-link>查看本时期列传 →</a>`
-    : '';
+function eraPeople(era: EraDetail): string {
+  return era.people.length ? personRows(era.people) : '<p class="lt-section-note">尚无收录人物。</p>';
 }
 
-function eraOverview(era: EraDetail): string {
-  const people = era.people.length
-    ? `<div class="lt-era-people">${era.people
-        .map(
-          (person) =>
-            `<article><span class="lt-era-person-seal" data-person-image="${escapeHtml(person.id)}" data-person-image-size="400" aria-hidden="true">${escapeHtml(personMonogram(person))}</span>${entityLink('person', person.id, person.display || person.name)}</article>`,
-        )
-        .join('')}</div>`
-    : '<p>尚无对应专题人物。</p>';
-  const events = era.events.length
-    ? `<ol class="lt-era-event-list">${era.events
-        .map(
-          (event) =>
-            `<li>${entityLink('event', event.id, event.display || event.name)}<span class="lt-data">${eventDates(event)}</span></li>`,
-        )
-        .join('')}</ol>`
-    : '<p>尚无区间内事件。</p>';
-  return `<div class="lt-era-overview"><div class="lt-era-main"><section class="lt-section lt-era-summary-card" aria-labelledby="era-overview-title"><h2 id="era-overview-title">朝代概览</h2><div class="lt-era-summary-content"><p class="lt-prose">${linkedProse(era, 'body', era.body ?? '时代资料尚未整理。')}</p>${eraFacts(era)}</div>${era.note ? `<details class="lt-year-note"><summary>朝代区间说明</summary><p>${linkedProse(era, 'note', era.note)}</p></details>` : ''}</section>${relatedReading(era.relatedPaths)}${era.events.length ? `<section class="lt-section lt-era-axis-card" aria-labelledby="era-axis-title"><div class="lt-section-heading"><h2 id="era-axis-title">朝代年表</h2><a href="${eraTimelineUrl(era)}" data-timeline-link>${eraTimelineAction(era)} →</a></div><p class="lt-section-note">精选事件按起始年排列；节点链接至事件详情。</p>${eraAxis(era)}</section>` : ''}${era.sources.length ? `<section class="lt-section lt-era-sources-card"><h2>资料出处</h2>${sourceList(era.sources)}</section>` : ''}</div><aside class="lt-era-aside"><section class="lt-section lt-era-people-card" aria-labelledby="era-people-title"><h2 id="era-people-title">关键人物</h2>${people}${eraRosterLink(era)}</section><section class="lt-section lt-era-events-card" aria-labelledby="era-events-title"><h2 id="era-events-title">重要事件</h2>${events}</section></aside></div>`;
+function eraOverview(era: EraDetail, library: SiteLibrary): string {
+  const eventsMore = `<a href="/events?dynasty=${encodeURIComponent(era.id)}&sort=year&view=list" data-site-link>浏览本时期纪事 →</a>`;
+  return `<div class="lt-era-overview">
+    <section class="lt-section" aria-labelledby="era-overview-title"><h2 id="era-overview-title" class="sr-only">朝代概览</h2><p class="lt-prose">${linkedProse(era, 'body', era.body ?? '时代资料尚未整理。')}</p>${era.note ? `<details class="lt-year-note"><summary>朝代区间说明</summary><p>${linkedProse(era, 'note', era.note)}</p></details>` : ''}</section>
+    <section class="lt-section" aria-labelledby="era-people-title"><div class="lt-section-heading"><h2 id="era-people-title">关键人物</h2>${peopleMoreLink(era, `查看${era.name}全部 ${era.personCount} 位人物 →`)}</div>${eraPeople(era)}</section>
+    ${era.events.length ? `<section class="lt-section" aria-labelledby="era-events-title"><div class="lt-section-heading"><h2 id="era-events-title">重要事件</h2>${eventsMore}</div>${eraEventRows(era, library)}</section>` : ''}
+    ${relatedReading(era.relatedPaths)}
+    ${era.sources.length ? `<section class="lt-section" aria-labelledby="era-sources-title"><h2 id="era-sources-title">资料出处</h2>${sourceList(era.sources)}</section>` : ''}
+  </div>`;
 }
 
 function eraTab(era: EraDetail, tab: string, library: SiteLibrary): string {
   if (tab === 'timeline')
-    return `<section class="lt-section lt-era-tab-section"><h2>朝代年表</h2><p class="lt-section-note">精选事件按起始年排列；完整缩放、平移和人物生命线在年表中查看。</p><a class="lt-button" href="${eraTimelineUrl(era)}" data-timeline-link>${eraTimelineAction(era)}</a><ol class="lt-era-timeline">${era.events.map((event) => `<li><span class="lt-data">${eventDates(event)}</span><div>${entityLink('event', event.id, event.display || event.name)}<p>${linkedProse(event, 'desc', event.desc?.split('\n')[0] ?? '')}</p></div></li>`).join('') || '<li>尚无区间内事件。</li>'}</ol></section>`;
-  if (tab === 'people') {
-    const others = era.otherPeople?.length
-      ? `<h3>更多${escapeHtml(era.name)}人物</h3><div class="lt-era-roster">${era.otherPeople.map((person) => entityLink('person', person.id, person.display)).join('')}</div>`
-      : '';
-    const topic = era.sharedTopic;
-    const more = topic
-      ? `<a class="lt-era-people-more" href="/people?dynasty=${encodeURIComponent(topic.id)}&sort=birth&view=grid" data-site-link>浏览「${escapeHtml(topic.title)}」专题全部 ${topic.personCount} 位人物 →</a>`
-      : era.otherPeople
-        ? ''
-        : eraRosterLink(era);
-    return `<section class="lt-section lt-era-tab-section"><h2>关键人物</h2><div class="lt-person-directory">${era.people.map((person) => personDirectoryCard({ ...person, topicId: era.topics[0] ?? '', topicTitle: '' }, library)).join('') || '<p>尚无对应专题人物。</p>'}</div>${others}${more}</section>`;
-  }
+    return `<section class="lt-section" aria-labelledby="era-timeline-title"><div class="lt-section-heading"><h2 id="era-timeline-title">朝代年表</h2><a href="${eraTimelineUrl(era)}" data-timeline-link>${eraTimelineAction(era)} →</a></div>${eraEventRows(era, library)}</section>`;
+  if (tab === 'people')
+    return `<section class="lt-section" aria-labelledby="era-tab-people-title"><div class="lt-section-heading"><h2 id="era-tab-people-title">关键人物</h2>${era.sharedTopic ? peopleMoreLink(era, '') : ''}</div>${eraPeople(era)}${era.otherPeople?.length ? `<h3 class="lt-era-roster-title">更多${escapeHtml(era.name)}人物</h3><p class="lt-era-roster">${era.otherPeople.map((person) => entityLink('person', person.id, person.display)).join('')}</p>` : ''}${era.otherPeople ? '' : peopleMoreLink(era, '')}</section>`;
   if (tab === 'events')
-    return `<section class="lt-section lt-era-tab-section"><h2>重要事件</h2><p class="lt-section-note">按编辑推荐与年份选取。朝代标签只表示区间相交。</p><div class="lt-event-directory">${era.events.map((event) => eventDirectoryCard(event, library, 'list')).join('') || '<p>尚无区间内事件。</p>'}</div><a href="/events?dynasty=${encodeURIComponent(era.id)}&sort=year&view=list" data-site-link>浏览本时期纪事 →</a></section>`;
+    return `<section class="lt-section" aria-labelledby="era-tab-events-title"><div class="lt-section-heading"><h2 id="era-tab-events-title">重要事件</h2><a href="/events?dynasty=${encodeURIComponent(era.id)}&sort=year&view=list" data-site-link>浏览本时期纪事 →</a></div>${eraEventRows(era, library)}</section>`;
   if (tab === 'collections')
-    return `<section class="lt-section lt-era-tab-section"><h2>相关群像</h2><p class="lt-section-note">只显示显式朝代引用，不按共同人物自动生成。</p><div class="lt-collection-directory">${era.collectionRecords.map((collection) => collectionCard(collection, collectionCategoryName(library, collection.category))).join('') || '<p>尚无直接相关系列。</p>'}</div></section>`;
-  return eraOverview(era);
+    return `<section class="lt-section" aria-labelledby="era-tab-collections-title"><h2 id="era-tab-collections-title">相关群像</h2>${era.collectionRecords.length ? `<div class="lt-collection-roster lt-collection-roster-list"><div class="lt-collection-roster-columns" aria-hidden="true"><span>群像</span><span>主题与时代</span><span>简介</span></div>${era.collectionRecords.map((collection) => collectionEntry(collection, library, era.id)).join('')}</div>` : '<p class="lt-section-note">尚无直接相关系列。</p>'}</section>`;
+  return eraOverview(era, library);
 }
 
 function renderEraDetail(
@@ -237,7 +246,7 @@ function renderEraDetail(
   const active = availableTabs.some(([id]) => id === tab) ? tab : 'overview';
   const invalidTab = requested !== null && (requested !== tab || tab !== active);
   if (invalidTab) replaceUrl?.(`/eras/${encodeURIComponent(era.id)}`);
-  return `<main class="lt-page lt-era-page" id="main-content" tabindex="-1" data-study-footprint-bucket="eras" data-study-footprint-id="${escapeHtml(era.id)}">${invalidNotice({ ...state, invalid: invalidTab ? ['tab'] : [] })}<div class="lt-era-hero lt-detail-hero">${eraHero(era)}<nav class="lt-era-tabs" aria-label="朝代内容">${availableTabs.map(([id, label]) => `<a href="/eras/${encodeURIComponent(era.id)}${id === 'overview' ? '' : `?tab=${id}`}" data-site-link ${active === id ? 'aria-current="page"' : ''}>${label}</a>`).join('')}</nav></div>${eraTab(era, active, library)}</main>`;
+  return `<main class="lt-page lt-era-page lt-detail-page" id="main-content" tabindex="-1" data-study-footprint-bucket="eras" data-study-footprint-id="${escapeHtml(era.id)}"><div class="lt-era-hero">${eraHero(era)}</div>${invalidNotice({ ...state, invalid: invalidTab ? ['tab'] : [] })}<nav class="lt-era-tabs" aria-label="朝代内容">${availableTabs.map(([id, label]) => `<a href="/eras/${encodeURIComponent(era.id)}${id === 'overview' ? '' : `?tab=${id}`}" data-site-link ${active === id ? 'aria-current="page"' : ''}>${label}</a>`).join('')}</nav>${eraTab(era, active, library)}</main>`;
 }
 
 export async function eraPage(

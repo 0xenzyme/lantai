@@ -1,5 +1,4 @@
 import type {
-  CollectionSummary,
   ConceptCategory,
   ConceptDetail,
   ConceptEvolutionStep,
@@ -10,26 +9,24 @@ import type {
 } from '../types';
 import { pageBanner } from './banner';
 import {
+  credibilityBadge,
+  detailMeta,
+  entityLink,
+  lifeDates,
   linkedParagraphs,
   linkedProse,
-  accuracyNote,
-  credibilityBadge,
-  entityLink,
-  eventDates,
-  eventType,
-  lifeDates,
-  sectionHeading,
   sourceList,
   studyBookmarkButton,
   type CredibilityTier,
 } from './components';
-import { collectionCategoryName, loadConcept, type SiteLibrary } from './data';
+import { collectionEntry } from './collections-directory';
+import { loadConcept, type SiteLibrary } from './data';
+import { eventRow } from './detail-rows';
 import { directoryFacetRow, directoryFrame } from './directory-frame';
 import { pageRange, parseDirectoryQuery, searchScore } from './discovery-state';
 import { referenceDirectoryEntry } from './reference-directory';
 import { escapeHtml } from './escape';
 import { formatYear } from './format';
-import { icon } from './icons';
 
 export const CONCEPT_CATEGORY_NAMES: Record<ConceptCategory, string> = {
   politics: '政治制度',
@@ -209,7 +206,7 @@ function renderStanceItem(concept: ConceptDetail, item: ConceptPersonRole, perso
   const dates = person ? lifeDates(person) : '';
   return `<li class="lt-concept-stance-item">
     <div class="lt-concept-stance-head">
-      ${person ? entityLink('person', person.id, name, 'lt-concept-person-link') : entityLink('person', item.id, name, 'lt-concept-person-link')}
+      ${entityLink('person', item.id, name, 'lt-concept-person-link')}
       ${dates ? `<span class="lt-data">${escapeHtml(dates)}</span>` : ''}
     </div>
     <p class="lt-concept-stance-role">${linkedProse(concept, `stance:${item.id}`, item.role)}</p>
@@ -223,36 +220,20 @@ function renderStanceSection(concept: ConceptDetail): string {
   const peopleMap = new Map<string, Person>(
     [...concept.proponentRecords, ...concept.opponentRecords].map((person) => [person.id, person]),
   );
-  return `<section class="lt-section lt-detail-card lt-concept-stance-section" aria-labelledby="concept-stance-title">
-    ${sectionHeading('提出与推行 vs 反对与修正', {
-      id: 'concept-stance-title',
-      description: '对照主持推行者与批评修正者的实际主张，避免以单一党派标签概括制度得失。',
-    })}
-    <div class="lt-concept-stance-grid">
-      <section class="lt-concept-stance-col is-proponent" aria-labelledby="concept-proponents-title">
-        <div class="lt-concept-stance-col-head">
-          <h3 id="concept-proponents-title">提出与推行</h3>
-          <span class="lt-data">${proponents.length} 人</span>
-        </div>
-        ${
-          proponents.length
-            ? `<ul class="lt-concept-stance-list">${proponents.map((item) => renderStanceItem(concept, item, peopleMap.get(item.id))).join('')}</ul>`
-            : '<p class="lt-empty">本条目暂未单列提出或推行人物。</p>'
-        }
-      </section>
-      <section class="lt-concept-stance-col is-opponent" aria-labelledby="concept-opponents-title">
-        <div class="lt-concept-stance-col-head">
-          <h3 id="concept-opponents-title">反对与修正</h3>
-          <span class="lt-data">${opponents.length} 人</span>
-        </div>
-        ${
-          opponents.length
-            ? `<ul class="lt-concept-stance-list">${opponents.map((item) => renderStanceItem(concept, item, peopleMap.get(item.id))).join('')}</ul>`
-            : '<p class="lt-empty">史籍记载本制度以沿革推行为主，暂无集中反对阵营记录。</p>'
-        }
-      </section>
-    </div>
-  </section>`;
+  const column = (side: 'proponent' | 'opponent', title: string, items: ConceptPersonRole[], empty: string) =>
+    `<section class="lt-concept-stance-col is-${side}" aria-labelledby="concept-${side}s-title"><h3 id="concept-${side}s-title">${title}<span class="lt-data">${items.length} 人</span></h3>${
+      items.length
+        ? `<ul class="lt-concept-stance-list">${items.map((item) => renderStanceItem(concept, item, peopleMap.get(item.id))).join('')}</ul>`
+        : `<p class="lt-empty">${empty}</p>`
+    }</section>`;
+  return `<section class="lt-section lt-concept-stance-section" aria-labelledby="concept-stance-title"><h2 id="concept-stance-title">提出与推行 vs 反对与修正</h2><div class="lt-concept-stance-grid">${[
+    ['proponent', '提出与推行', proponents, '尚无提出或推行的人物。'],
+    ['opponent', '反对与修正', opponents, '尚无反对或修正的人物。'],
+  ]
+    .map(([side, title, items, empty]) =>
+      column(side as 'proponent' | 'opponent', title as string, items as ConceptPersonRole[], empty as string),
+    )
+    .join('')}</div></section>`;
 }
 
 function evolutionCredibilityTier(step: ConceptEvolutionStep): CredibilityTier | null {
@@ -265,50 +246,26 @@ function evolutionCredibilityTier(step: ConceptEvolutionStep): CredibilityTier |
 function renderEvolutionSection(concept: ConceptDetail): string {
   const steps = concept.evolution ?? [];
   if (!steps.length) return '';
-  return `<section class="lt-section lt-detail-card lt-concept-evolution-section" aria-labelledby="concept-evolution-title">
-    ${sectionHeading('跨朝演变脉络', {
-      id: 'concept-evolution-title',
-      description: '按历史时期呈示制度定型、转折与废兴节点；带年份节点可进入「那一年」共时切片。',
-    })}
-    <ol class="lt-concept-evolution-list">
-      ${steps
-        .map((step, i) => {
-          const yearHtml =
-            step.year !== undefined && step.year !== 0
-              ? `<a class="lt-concept-year-link" href="/year/${step.year}" data-site-link>${escapeHtml(formatYear(step.year, step.yearAccuracy ?? 'exact'))}</a>`
-              : step.year === 0
-                ? `<span class="lt-data">${escapeHtml(formatYear(step.year, step.yearAccuracy ?? 'exact'))}</span>`
-                : '';
-          const tier = evolutionCredibilityTier(step);
-          const badgeHtml = tier ? credibilityBadge(tier) : '';
-          return `<li class="lt-concept-evolution-item">
-            <div class="lt-concept-evolution-meta">
-              <span class="lt-concept-evolution-era">${escapeHtml(step.era)}</span>
-              ${yearHtml}
-              ${badgeHtml}
-            </div>
-            <div class="lt-concept-evolution-body">
-              <h3>${escapeHtml(step.label)}</h3>
-              <p>${linkedProse(concept, `step:${i}`, step.note)}</p>
-            </div>
-          </li>`;
-        })
-        .join('')}
-    </ol>
-  </section>`;
+  return `<section class="lt-section lt-concept-evolution-section" aria-labelledby="concept-evolution-title"><h2 id="concept-evolution-title">跨朝演变脉络</h2><ol class="lt-concept-evolution-list">${steps
+    .map((step, i) => {
+      const year = (value: number) => escapeHtml(formatYear(value, step.yearAccuracy ?? 'exact'));
+      const yearHtml =
+        step.year !== undefined && step.year !== 0
+          ? `<a class="lt-concept-year-link" href="/year/${step.year}" data-site-link>${year(step.year)}</a>`
+          : step.year === 0
+            ? `<span class="lt-data">${year(0)}</span>`
+            : '';
+      const tier = evolutionCredibilityTier(step);
+      return `<li class="lt-concept-evolution-item">
+        <div class="lt-concept-evolution-meta"><span class="lt-concept-evolution-era">${escapeHtml(step.era)}</span>${yearHtml}${tier ? credibilityBadge(tier) : ''}</div>
+        <div class="lt-concept-evolution-body"><h3>${escapeHtml(step.label)}</h3><p>${linkedProse(concept, `step:${i}`, step.note)}</p></div>
+      </li>`;
+    })
+    .join('')}</ol></section>`;
 }
 
 function renderConceptEventItem(event: EventRecord): string {
-  const firstParagraph = event.desc?.split('\n')[0]?.trim();
-  return `<li class="lt-concept-event-item">
-    <div class="lt-concept-event-head">
-      ${entityLink('event', event.id, event.display || event.name)}
-      ${eventType(event)}
-      <span class="lt-data">${escapeHtml(eventDates(event))}</span>
-    </div>
-    ${accuracyNote(event.yearAccuracy, event.yearNote)}
-    ${firstParagraph ? `<p class="lt-concept-event-desc">${linkedProse(event, 'desc', firstParagraph)}</p>` : ''}
-  </li>`;
+  return `<li class="lt-concept-event-item">${eventRow(event, { excerpt: true })}</li>`;
 }
 
 function renderConceptEventsSection(concept: ConceptDetail): string {
@@ -318,71 +275,42 @@ function renderConceptEventsSection(concept: ConceptDetail): string {
     .sort(
       (left, right) => left.year - right.year || right.importance - left.importance || left.id.localeCompare(right.id),
     );
-  return `<section class="lt-section lt-detail-card lt-concept-events-section" aria-labelledby="concept-events-title">
-    ${sectionHeading('关联事件', {
-      id: 'concept-events-title',
-      description: '与本制度设立、争论或废罢直接相关的历史纪事。',
-    })}
-    <ol class="lt-concept-events-list">${sorted.map(renderConceptEventItem).join('')}</ol>
-  </section>`;
-}
-
-function renderCollectionCard(collection: CollectionSummary, library: SiteLibrary): string {
-  const category = collectionCategoryName(library, collection.category);
-  return `<article class="lt-place-collection-card">
-    <div class="lt-tags"><span class="lt-tag">${escapeHtml(category)}</span><span class="lt-data">${collection.memberCount} 位人物</span></div>
-    <h3><a href="/collections/${encodeURIComponent(collection.id)}" data-site-link>${escapeHtml(collection.name)}</a></h3>
-    <p>${linkedProse(collection, 'summary', collection.summary)}</p>
-    <div class="lt-place-collection-actions">
-      <a href="/collections/${encodeURIComponent(collection.id)}" data-site-link>进入群像 ${icon('arrow-up-right')}</a>
-    </div>
-  </article>`;
+  return `<section class="lt-section lt-concept-events-section" aria-labelledby="concept-events-title"><h2 id="concept-events-title">关联事件</h2><ol class="lt-event-rows">${sorted.map(renderConceptEventItem).join('')}</ol></section>`;
 }
 
 function renderConceptCollectionsSection(concept: ConceptDetail, library: SiteLibrary): string {
   if (!concept.collectionRecords.length) return '';
-  return `<section class="lt-section lt-detail-card lt-concept-collections-section" aria-labelledby="concept-collections-title">
-    ${sectionHeading('关联群像', {
-      id: 'concept-collections-title',
-      description: '与本制度或学术脉络相关的专题人物群像。',
-    })}
-    <div class="lt-place-collections-grid">${concept.collectionRecords
-      .map((collection) => renderCollectionCard(collection, library))
-      .join('')}</div>
-  </section>`;
+  return `<section class="lt-section lt-concept-collections-section" aria-labelledby="concept-collections-title"><h2 id="concept-collections-title">关联群像</h2><div class="lt-collection-roster lt-collection-roster-list"><div class="lt-collection-roster-columns" aria-hidden="true"><span>群像</span><span>主题与时代</span><span>简介</span></div>${concept.collectionRecords.map((collection) => collectionEntry(collection, library)).join('')}</div></section>`;
 }
 
 export function renderConceptDetail(concept: ConceptDetail, library: SiteLibrary): string {
-  const aliasesLine = concept.aliases?.length
-    ? `<p class="lt-concept-hero-aliases"><span>别名 / 通称：</span>${concept.aliases.map(escapeHtml).join('、')}</p>`
-    : '';
-  const dynastyTags = concept.dynasties
+  const dynastyLinks = concept.dynasties
     .map(
       (id) =>
-        `<a class="lt-tag" href="/eras/${encodeURIComponent(id)}" data-site-link data-era-id="${escapeHtml(id)}">${escapeHtml(dynastyLabel(library, id))}</a>`,
+        `<a href="/concepts?dynasty=${encodeURIComponent(id)}" data-site-link>${escapeHtml(dynastyLabel(library, id))}</a>`,
     )
-    .join('');
+    .join('、');
   const hero = pageBanner({
     image: 'concepts',
     title: concept.name,
     subtitle: concept.summary,
     subtitleLinks: concept.proseLinks?.summary,
     breadcrumb: `<div class="lt-detail-breadcrumb"><a class="lt-detail-return" href="/concepts" data-return-fallback="/concepts">← 返回制度与概念目录</a><nav aria-label="面包屑"><ol><li><a href="/" data-site-link>首页</a></li><li><a href="/concepts" data-site-link>制度与概念</a></li><li aria-current="page">${escapeHtml(concept.name)}</li></ol></nav></div>`,
-    body: `<div class="lt-concept-hero-meta">
-      <div class="lt-tags">
-        <span class="lt-tag">${escapeHtml(CONCEPT_CATEGORY_NAMES[concept.category])}</span>
-        ${dynastyTags}
-      </div>
-      ${aliasesLine}
-      <div class="lt-study-hero-actions">${studyBookmarkButton({
-        kind: 'concept',
-        id: concept.id,
-        title: concept.name,
-        href: `/concepts/${encodeURIComponent(concept.id)}`,
-        subtitle: [CONCEPT_CATEGORY_NAMES[concept.category], concept.summary].filter(Boolean).join(' · '),
-      })}</div>
-    </div>`,
-    tone: 'paper',
+    body: detailMeta([
+      `<a href="/concepts?category=${encodeURIComponent(concept.category)}" data-site-link>${escapeHtml(CONCEPT_CATEGORY_NAMES[concept.category])}</a>`,
+      dynastyLinks,
+      concept.aliases?.length
+        ? `<span class="lt-concept-hero-aliases">别名 ${concept.aliases.map(escapeHtml).join('、')}</span>`
+        : '',
+    ]),
+    actions: studyBookmarkButton({
+      kind: 'concept',
+      id: concept.id,
+      title: concept.name,
+      href: `/concepts/${encodeURIComponent(concept.id)}`,
+      subtitle: [CONCEPT_CATEGORY_NAMES[concept.category], concept.summary].filter(Boolean).join(' · '),
+    }),
+    compact: true,
   });
 
   const bodyParagraphs = (concept.body ?? '')
@@ -390,29 +318,24 @@ export function renderConceptDetail(concept: ConceptDetail, library: SiteLibrary
     .map((text) => text.trim())
     .filter(Boolean);
   const bodySection = bodyParagraphs.length
-    ? `<section class="lt-section lt-detail-card lt-concept-body-section" aria-labelledby="concept-body-title">
-        ${sectionHeading('制度概要与核心机制', { id: 'concept-body-title' })}
-        <div class="lt-concept-prose">${linkedParagraphs(bodyParagraphs, concept.proseLinks?.body)
-          .map((p) => `<p class="lt-prose">${p}</p>`)
-          .join('')}</div>
-      </section>`
+    ? `<section class="lt-section lt-concept-body-section" aria-labelledby="concept-body-title"><h2 id="concept-body-title">制度概要与核心机制</h2>${linkedParagraphs(
+        bodyParagraphs,
+        concept.proseLinks?.body,
+      )
+        .map((paragraph) => `<p class="lt-prose">${paragraph}</p>`)
+        .join('')}</section>`
     : '';
 
-  const sourcesSection = `<section class="lt-section lt-detail-card lt-concept-sources-section" aria-labelledby="concept-sources-title">
-    ${sectionHeading('正史出处', { id: 'concept-sources-title' })}
-    ${sourceList(concept.sources)}
-  </section>`;
+  const sourcesSection = `<section class="lt-section lt-concept-sources-section" aria-labelledby="concept-sources-title"><h2 id="concept-sources-title">正史出处</h2>${sourceList(concept.sources)}</section>`;
 
-  return `<main class="lt-page lt-concept-detail-page" id="main-content" tabindex="-1" data-study-footprint-bucket="concepts" data-study-footprint-id="${escapeHtml(concept.id)}">
-    <div class="lt-concept-hero lt-detail-hero">${hero}</div>
-    <div class="lt-concept-detail-stack">
-      ${bodySection}
-      ${renderStanceSection(concept)}
-      ${renderEvolutionSection(concept)}
-      ${renderConceptEventsSection(concept)}
-      ${renderConceptCollectionsSection(concept, library)}
-      ${sourcesSection}
-    </div>
+  return `<main class="lt-page lt-concept-detail-page lt-detail-page" id="main-content" tabindex="-1" data-study-footprint-bucket="concepts" data-study-footprint-id="${escapeHtml(concept.id)}">
+    <div class="lt-concept-hero">${hero}</div>
+    ${bodySection}
+    ${renderStanceSection(concept)}
+    ${renderEvolutionSection(concept)}
+    ${renderConceptEventsSection(concept)}
+    ${renderConceptCollectionsSection(concept, library)}
+    ${sourcesSection}
   </main>`;
 }
 

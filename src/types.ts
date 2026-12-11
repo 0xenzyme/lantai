@@ -305,6 +305,8 @@ export interface EraDetail extends EraSummary, LinkedProse {
   topics: string[];
   people: Person[];
   events: EventRecord[];
+  /** 推荐事件相关人物的姓名；详情页不加载人物库，旧版数据可缺省。 */
+  eventPeople?: Pick<Person, 'id' | 'display'>[];
   collections: string[];
   collectionRecords: CollectionSummary[];
   cover?: MediaRef;
@@ -653,6 +655,8 @@ export interface ReignTitle {
   from: number;
   to: number;
   note?: string;
+  /** 从这一年起（按年号纪年计，含）改称「载」，如天宝三载；缺省一律称「年」。 */
+  zaiFrom?: number;
 }
 
 export interface ReignTitleIndex {

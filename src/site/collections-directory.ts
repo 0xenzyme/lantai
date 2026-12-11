@@ -6,7 +6,13 @@ import { directoryFacetRow, directoryFrame } from './directory-frame';
 import { collectionSearchScore, pageRange, parseDirectoryQuery } from './discovery-state';
 import { escapeHtml } from './escape';
 
-function collectionEntry(collection: CollectionSummary, library: SiteLibrary, selectedEra?: string): string {
+/** 群像一行：名称与人数、主题与时代、简介。断代详情的群像页签与目录页共用。 */
+export function collectionEntry(
+  collection: CollectionSummary,
+  library: SiteLibrary,
+  selectedEra?: string,
+  links?: string,
+): string {
   const periods = library.eras.filter((era) => collection.dynasties?.includes(era.id));
   // 长时段群像先交代所选时代，避免选了唐而只读到“秦、西汉等”。
   const matched = selectedEra && periods.find((era) => era.id === selectedEra);
@@ -25,7 +31,7 @@ function collectionEntry(collection: CollectionSummary, library: SiteLibrary, se
   return `<article class="lt-collection-card lt-collection-entry">
     <div class="lt-collection-entry-title"><h3><a class="lt-card-primary" href="/collections/${encodeURIComponent(collection.id)}" data-site-link>${escapeHtml(collection.name)}</a></h3><p>${collection.memberCount} 位成员${collection.listType ? ` · ${escapeHtml(COLLECTION_LIST_TYPE_NAMES[collection.listType])}` : ''}</p></div>
     <div class="lt-collection-entry-meta"><span>${escapeHtml(collectionCategoryName(library, collection.category))}</span>${eraLabel ? `<span>${escapeHtml(eraLabel)}</span>` : ''}</div>
-    <div class="lt-collection-entry-intro"><p>${linkedProse(collection, 'summary', collection.summary)}</p>${members.length ? `<p class="lt-collection-entry-members"><span>代表人物</span> ${members.map((member) => entityLink('person', member.id, member.display || member.name)).join('、')}</p>` : ''}</div>
+    <div class="lt-collection-entry-intro"><p>${linkedProse(collection, 'summary', collection.summary)}</p>${members.length ? `<p class="lt-collection-entry-members"><span>代表人物</span> ${members.map((member) => entityLink('person', member.id, member.display || member.name)).join('、')}</p>` : ''}${links ? `<p class="lt-collection-entry-members">${links}</p>` : ''}</div>
   </article>`;
 }
 

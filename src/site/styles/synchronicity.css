@@ -1,34 +1,26 @@
 /* Wave 2: 共时显微镜（那一年、自由对比台、自然意图搜索与轻入口） */
 
-/* ---------- 首页共时轻入口 ---------- */
+/* ---------- 首页探索入口：名称与说明各一行，不包卡片 ---------- */
 
 .lt-home-synchronicity-bar {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 16px;
-  margin-bottom: 32px;
+  gap: 0 32px;
 }
 
 .lt-home-synchronicity-link {
-  display: flex;
+  display: block;
   min-width: 0;
-  min-height: 64px;
-  align-items: center;
-  gap: 14px;
-  padding: 14px 18px;
-  border: 1px solid var(--lt-border);
-  border-radius: 10px;
-  background: var(--lt-surface);
+  padding: 8px 0;
   color: var(--lt-ink);
   text-decoration: none;
-  transition:
-    border-color 140ms ease,
-    background-color 140ms ease;
 }
 
-.lt-home-synchronicity-link:hover {
-  border-color: var(--lt-accent-hover);
-  background: var(--lt-surface-sunken);
+.lt-home-synchronicity-link:hover .lt-home-synchronicity-copy strong,
+.lt-home-synchronicity-link:focus-visible .lt-home-synchronicity-copy strong {
+  color: var(--lt-link);
+  text-decoration: underline;
+  text-underline-offset: 4px;
 }
 
 .lt-home-synchronicity-link:focus-visible {
@@ -36,157 +28,62 @@
   outline-offset: 2px;
 }
 
-.lt-home-synchronicity-link > .lt-icon {
-  flex: none;
-  color: var(--lt-link);
-}
-
-.lt-home-synchronicity-link > .lt-icon:last-child {
-  margin-left: auto;
-}
-
 .lt-home-synchronicity-copy {
   display: grid;
   min-width: 0;
-  gap: 2px;
+  gap: 1px;
 }
 
 .lt-home-synchronicity-copy strong {
   color: var(--lt-ink);
   font-family: var(--font-serif);
   font-size: 17px;
-  line-height: 1.35;
+  line-height: 1.4;
 }
 
 .lt-home-synchronicity-copy small {
   color: var(--lt-ink-secondary);
-  font-size: 13px;
+  font-size: 14px;
   line-height: 1.5;
   overflow-wrap: anywhere;
-}
-
-/* ---------- 人物详情「加入对比台」按钮 ---------- */
-
-.lt-person-page .lt-person-compare-button {
-  width: 100%;
-  gap: 8px;
-  margin-top: 8px;
-  text-align: center;
-}
-
-.lt-person-page .lt-person-compare-button .lt-icon {
-  width: 16px;
-  height: 16px;
-  flex: none;
-}
-
-/* ---------- 全站搜索：直达那一年与人物卡片增强 ---------- */
-
-.lt-search-time-jump {
-  margin-top: 24px;
-  padding: 20px;
-  border: 1px solid var(--lt-accent);
-  border-radius: 12px;
-  background: color-mix(in srgb, var(--lt-accent) 10%, var(--lt-surface));
-}
-
-.lt-search-time-jump h2 {
-  display: flex;
-  align-items: baseline;
-  gap: 8px;
-  margin: 0 0 14px;
-  font-size: 20px;
-}
-
-.lt-search-time-jump h2 span {
-  color: var(--lt-ink-secondary);
-  font-family: var(--font-sans);
-  font-size: 14px;
-}
-
-.lt-search-time-jump-list {
-  display: grid;
-  gap: 12px;
-}
-
-.lt-search-time-jump-card {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px 20px;
-  padding: 14px 16px;
-  border: 1px solid var(--lt-border-subtle);
-  border-radius: 10px;
-  background: var(--lt-surface);
-}
-
-.lt-search-time-jump-copy {
-  min-width: 0;
-  flex: 1 1 240px;
-}
-
-.lt-search-time-jump-title {
-  font-family: var(--font-serif);
-  font-size: 19px;
-  font-weight: 700;
-}
-
-.lt-search-time-jump-copy p {
-  margin: 4px 0 0;
-  color: var(--lt-ink-secondary);
-}
-
-.lt-search-time-jump-card .lt-button {
-  gap: 6px;
-}
-
-.lt-search-card-collections {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 6px;
-  margin-top: 10px;
-}
-
-.lt-search-card-collections .lt-tag {
-  text-decoration: none;
-  color: var(--lt-link);
-  border: 1px solid var(--lt-border-subtle);
-}
-
-.lt-search-card-actions {
-  margin-top: 10px;
-}
-
-.lt-search-compare-link {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  min-height: 36px;
-  font-size: 14px;
-  font-weight: 500;
-}
-
-.lt-search-compare-link .lt-icon {
-  width: 15px;
-  height: 15px;
 }
 
 /* ---------- 「那一年」页面 ---------- */
 
 .lt-year-page .lt-page-banner {
+  margin-bottom: 0;
+}
+
+.lt-year-directory-page .lt-page-banner {
   margin-bottom: 24px;
+}
+
+/* 索引页：标题与一句说明靠左，跳转表单靠右同排，整块横幅收在两百像素上下。 */
+.lt-year-directory-page .lt-page-banner-inner {
+  align-items: flex-end;
+  padding: 32px var(--lt-page-pad) 24px;
+}
+
+.lt-year-directory-page .lt-page-banner-subtitle {
+  margin-top: 6px;
+}
+
+.lt-year-directory-page .lt-page-banner-actions {
+  display: block;
 }
 
 .lt-year-jump-form {
   display: grid;
-  gap: 6px;
-  max-width: 560px;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  gap: 4px 10px;
+  width: min(100%, 420px);
 }
 
 .lt-year-jump-form label {
   color: var(--lt-ink-secondary);
-  font-size: 13px;
+  font-size: 14px;
+  white-space: nowrap;
 }
 
 .lt-year-jump-box {
@@ -223,74 +120,214 @@
   position: absolute;
 }
 
-.lt-year-slices-grid {
+/* 索引页底部的一句引导只是文字链接。 */
+.lt-year-section-more {
+  margin: 16px 0 0;
+}
+
+.lt-year-section-more a {
+  color: var(--lt-link);
+}
+
+/* ---------- 索引页：精选切片一年一行 ---------- */
+
+.lt-year-slice-list {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
 }
 
-.lt-year-slice-card {
-  min-width: 0;
-  border: 1px solid var(--lt-border-subtle);
-  border-radius: 12px;
-  background: var(--lt-surface);
-  transition:
-    border-color 140ms ease,
-    background-color 140ms ease;
+.lt-year-slice-list > li {
+  border-top: 1px solid var(--lt-border-subtle);
 }
 
-.lt-year-slice-card:hover {
-  border-color: var(--lt-accent-hover);
-  background: var(--lt-surface-sunken);
+.lt-year-slice-list > li:first-child {
+  border-top: 0;
 }
 
-.lt-year-slice-card > a {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-  height: 100%;
-  padding: 18px;
+.lt-year-slice-list a {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr) auto;
+  align-items: baseline;
+  gap: 4px 24px;
+  padding: 10px 0;
   color: var(--lt-ink);
   text-decoration: none;
 }
 
-.lt-year-slice-head {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 8px;
-}
-
 .lt-year-slice-year {
-  color: var(--lt-link);
+  color: var(--lt-ink);
   font-family: var(--font-serif);
-  font-size: 20px;
+  font-size: 18px;
   font-weight: 700;
   font-variant-numeric: tabular-nums;
+  white-space: nowrap;
 }
 
-.lt-year-slice-card h3 {
-  margin: 0;
-  font-size: 17px;
-}
-
-.lt-year-slice-card p {
-  margin: 0;
+.lt-year-slice-year small {
+  margin-left: 10px;
   color: var(--lt-ink-secondary);
-  line-height: 1.55;
-  overflow-wrap: anywhere;
+  font-family: var(--font-sans);
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.lt-year-slice-copy {
+  min-width: 0;
+  line-height: 1.6;
+}
+
+.lt-year-slice-copy strong {
+  font-size: 16px;
+}
+
+.lt-year-slice-copy > span {
+  margin-left: 10px;
+  color: var(--lt-ink-secondary);
 }
 
 .lt-year-slice-meta {
-  margin-top: auto !important;
-  padding-top: 8px;
-  border-top: 1px solid var(--lt-border-subtle);
+  color: var(--lt-ink-secondary);
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.lt-year-slice-list a:hover .lt-year-slice-year,
+.lt-year-slice-list a:hover strong {
+  color: var(--lt-link);
+  text-decoration: underline;
+}
+
+/* ---------- 索引页：大事年按世纪分组，多栏排布 ---------- */
+
+.lt-year-index-columns {
+  column-count: 3;
+  column-gap: 44px;
+}
+
+.lt-year-index-group {
+  padding-bottom: 8px;
+  break-inside: avoid;
+}
+
+.lt-year-index-group > summary {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 36px;
+  padding: 6px 0;
+  border-bottom: 1px solid var(--lt-border-subtle);
+  color: var(--lt-ink-secondary);
+  font-size: 14px;
+  list-style: none;
+  cursor: pointer;
+}
+
+.lt-year-index-group > summary::-webkit-details-marker {
+  display: none;
+}
+
+.lt-year-index-group > summary::before {
+  margin-right: 6px;
+  color: var(--lt-link);
+  content: '▸';
+}
+
+.lt-year-index-group[open] > summary::before {
+  color: var(--lt-ink);
+  content: '▾';
+}
+
+.lt-year-index-group > summary h3 {
+  flex: 1;
+  margin: 0;
+  color: var(--lt-ink-secondary);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.lt-year-index-group > summary:focus-visible {
+  outline: 2px solid var(--lt-focus);
+  outline-offset: 2px;
+}
+
+.lt-year-index-list {
+  display: grid;
+  margin: 0;
+  padding: 4px 0 0;
+  list-style: none;
+}
+
+.lt-year-index-row {
+  display: grid;
+  grid-template-columns: 84px minmax(0, 1fr);
+  align-items: baseline;
+  gap: 0 10px;
+  padding: 3px 0;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.lt-year-index-year {
+  color: var(--lt-ink);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  text-decoration: none;
+}
+
+.lt-year-index-year:hover {
+  color: var(--lt-link);
+  text-decoration: underline;
+}
+
+.lt-year-index-body {
+  min-width: 0;
+}
+
+.lt-year-index-reign {
+  margin-right: 8px;
   color: var(--lt-ink-secondary);
 }
 
-.lt-year-snapshot-page .lt-page-banner {
-  margin-bottom: 0;
+.lt-year-index-reign:empty {
+  display: none;
 }
+
+/* 事件名整词换行，不在名字中间断开。 */
+.lt-year-index-events a {
+  display: inline-block;
+  max-width: 100%;
+}
+
+.lt-year-index-events .lt-data {
+  margin-left: 6px;
+}
+
+.lt-year-index-rest {
+  margin: 6px 0 0;
+  color: var(--lt-ink-secondary);
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.lt-year-index-rest > span:first-child {
+  margin-right: 6px;
+}
+
+.lt-year-index-rest a {
+  color: var(--lt-ink);
+  text-decoration: none;
+}
+
+.lt-year-index-rest a:hover {
+  color: var(--lt-link);
+  text-decoration: underline;
+}
+
+/* ---------- 切片页 ---------- */
 
 .lt-year-snapshot-page .lt-page-banner-inner {
   width: 100%;
@@ -310,24 +347,30 @@
 .lt-year-nav {
   display: flex;
   flex-wrap: wrap;
-  align-items: baseline;
+  align-items: center;
   justify-content: space-between;
-  gap: 8px 20px;
-  margin-bottom: 24px;
+  gap: 8px 24px;
+  margin-bottom: 20px;
   padding: 10px 0;
   border-bottom: 1px solid var(--lt-border);
+}
+
+.lt-year-range-notice {
+  margin-bottom: 24px;
+  line-height: 1.7;
 }
 
 .lt-year-nav-steps,
 .lt-year-adjacent,
 .lt-year-milestones {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
 }
 
+/* 步进链接整条换行，文字不在按钮里折成两行。 */
 .lt-year-nav-steps {
-  flex-wrap: wrap;
-  gap: 0 20px;
+  gap: 0 16px;
 }
 
 .lt-year-nav-steps a {
@@ -335,19 +378,21 @@
   align-items: center;
   justify-content: center;
   min-height: 44px;
-  padding: 5px 10px;
+  padding: 5px 12px;
   font-size: 14px;
   text-align: center;
+  white-space: nowrap;
 }
 
 .lt-year-adjacent {
+  flex: none;
   border: 1px solid var(--lt-border);
   border-radius: 8px;
   background: var(--lt-surface);
 }
 
 .lt-year-adjacent a {
-  flex: 1;
+  flex: none;
   color: var(--lt-ink);
   font-weight: 600;
   text-decoration: none;
@@ -357,51 +402,43 @@
   border-inline-start: 1px solid var(--lt-border-subtle);
 }
 
+.lt-year-milestones a {
+  color: var(--lt-ink-secondary);
+  text-decoration: none;
+}
+
 .lt-year-nav-steps a:hover {
   color: var(--lt-link);
   text-decoration: underline;
 }
 
-.lt-year-nav .lt-year-jump-form {
-  display: grid;
-  grid-template-columns: auto minmax(0, 1fr);
-  align-items: center;
-  gap: 4px 10px;
-  width: min(100%, 304px);
-}
-
-.lt-year-nav .lt-year-jump-form label {
-  font-size: 14px;
-}
-
 .lt-year-snapshot-page .lt-year-events-section > h2,
 .lt-year-snapshot-page .lt-year-reigns-section > h2 {
-  margin: 0 0 12px;
+  margin: 0 0 8px;
   padding: 0;
 }
 
+/* ---------- 切片页：政权年号一行一条 ---------- */
+
 .lt-year-reign-list {
   display: grid;
-  gap: 12px;
   margin: 0;
   padding: 0;
   list-style: none;
 }
 
 .lt-year-reign-item {
-  display: grid;
-  gap: 6px;
-  padding: 14px 16px;
-  border: 1px solid var(--lt-border-subtle);
-  border-radius: 10px;
-  background: var(--lt-surface);
-}
-
-.lt-year-reign-main {
   display: flex;
   flex-wrap: wrap;
-  align-items: center;
-  gap: 8px 10px;
+  align-items: baseline;
+  gap: 2px 12px;
+  padding: 10px 0;
+  border-top: 1px solid var(--lt-border-subtle);
+}
+
+.lt-year-reign-item:first-child {
+  border-top: 0;
+  padding-top: 0;
 }
 
 .lt-year-reign-title {
@@ -409,18 +446,24 @@
   font-size: 18px;
 }
 
+.lt-year-reign-polity,
+.lt-year-reign-meta {
+  color: var(--lt-ink-secondary);
+}
+
 .lt-year-reign-ruler {
   font-weight: 600;
 }
 
-.lt-year-reign-meta {
+.lt-year-reign-note {
+  flex-basis: 100%;
+  margin: 2px 0 0;
   color: var(--lt-ink-secondary);
-  font-size: 13px;
+  font-size: 14px;
+  line-height: 1.6;
 }
 
-.lt-year-reign-note {
-  margin: 4px 0 0;
-}
+/* ---------- 切片页：当年事件，标题、时间地点、首句逐条成行 ---------- */
 
 .lt-year-events-grid {
   display: grid;
@@ -440,92 +483,60 @@
   display: flex;
   align-items: baseline;
   gap: 8px;
-  margin: 0 0 12px;
-  padding-bottom: 8px;
+  margin: 0;
+  padding-bottom: 6px;
   border-bottom: 1px solid var(--lt-border-subtle);
 }
 
 .lt-year-events-column > h3 span {
   color: var(--lt-ink-secondary);
   font-family: var(--font-sans);
-  font-size: 13px;
+  font-size: 14px;
+  font-weight: 400;
 }
 
 .lt-year-event-list {
   display: grid;
-  gap: 14px;
 }
 
+/* 当年发生与持续进行同一套行式：不包卡片，靠细线分隔。 */
 .lt-year-event-list .lt-event-summary {
-  padding: 14px 16px;
-  border: 1px solid var(--lt-border-subtle);
-  border-radius: 10px;
-  background: var(--lt-surface);
-}
-
-.lt-year-event-list .lt-event-summary h3 {
-  margin: 0 0 6px;
-}
-
-.lt-year-event-list .lt-event-summary-facts {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px 14px;
-  align-items: center;
-  margin-bottom: 6px;
-  font-size: 13px;
-}
-
-.lt-year-event-list .lt-event-summary p {
-  margin: 0;
-  color: var(--lt-ink-secondary);
-  line-height: 1.6;
-}
-
-.lt-year-started .lt-event-summary h3 {
-  font-size: 21px;
-}
-
-.lt-year-ongoing .lt-year-event-list {
-  gap: 0;
-}
-
-.lt-year-ongoing .lt-event-summary {
   display: flex;
   flex-wrap: wrap;
   align-items: baseline;
   gap: 4px 14px;
   max-width: none;
-  padding: 12px 0;
+  padding: 10px 0;
   border: 0;
+  border-top: 1px solid var(--lt-border-subtle);
   border-radius: 0;
   background: none;
 }
 
-.lt-year-ongoing .lt-event-summary:first-child {
-  padding-top: 0;
+.lt-year-event-list .lt-event-summary:first-child {
+  padding-top: 8px;
 }
 
-.lt-year-ongoing .lt-event-summary + .lt-event-summary {
-  border-top: 1px solid var(--lt-border-subtle);
-}
-
-.lt-year-ongoing .lt-event-summary h3,
-.lt-year-ongoing .lt-event-summary-facts {
+.lt-year-event-list .lt-event-summary h3,
+.lt-year-event-list .lt-event-summary-facts {
   margin: 0;
 }
 
-.lt-year-ongoing .lt-event-summary p {
-  flex: 0 0 100%;
+.lt-year-started .lt-event-summary h3 {
+  font-size: 18px;
 }
 
+.lt-year-event-list .lt-event-summary p {
+  flex: 0 0 100%;
+  margin: 0;
+  color: var(--lt-ink-secondary);
+  line-height: 1.6;
+}
+
+/* ---------- 切片页：在世人物一人一行 ---------- */
+
 .lt-year-people-section .lt-section-heading {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: flex-end;
-  justify-content: space-between;
-  gap: 16px;
-  margin-bottom: 16px;
+  margin-bottom: 8px;
 }
 
 .lt-year-people-section .lt-section-heading h2 span {
@@ -534,125 +545,116 @@
   font-size: 14px;
 }
 
-.lt-year-people-head-actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-}
-
-.lt-year-people-head-actions .lt-button {
+.lt-year-people-section .lt-section-heading > a {
+  display: inline-flex;
+  align-items: center;
   gap: 6px;
+  font-size: 14px;
 }
 
+/* 身份分类是一行文字链接，当前项加粗带下划线，不包胶囊。 */
 .lt-year-category-chips {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
-  margin-bottom: 20px;
+  align-items: baseline;
+  gap: 2px 18px;
+  margin-bottom: 4px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--lt-border-subtle);
 }
 
 .lt-year-category-chips a {
   display: inline-flex;
-  align-items: center;
+  align-items: baseline;
   min-height: 36px;
-  padding: 6px 14px;
-  border: 1px solid var(--lt-border);
-  border-radius: 999px;
-  background: var(--lt-surface);
-  color: var(--lt-ink);
+  padding: 4px 0;
+  color: var(--lt-ink-secondary);
   font-size: 14px;
   text-decoration: none;
 }
 
-.lt-year-category-chips a[aria-current='page'] {
-  border-color: var(--lt-accent-hover);
-  background: color-mix(in srgb, var(--lt-accent) 20%, var(--lt-surface));
+.lt-year-category-chips a:hover {
   color: var(--lt-link);
-  font-weight: 700;
+  text-decoration: underline;
+}
+
+.lt-year-category-chips a[aria-current='page'] {
+  color: var(--lt-ink);
+  font-weight: 650;
+  text-decoration: underline;
+  text-underline-offset: 4px;
 }
 
 .lt-year-people-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 16px;
+  grid-template-columns: minmax(0, 1fr);
 }
 
 .lt-year-person-card {
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
+  display: grid;
+  grid-template-columns: minmax(140px, 200px) minmax(190px, 240px) 170px minmax(0, 1fr) auto;
+  align-items: baseline;
+  gap: 2px 20px;
   min-width: 0;
-  padding: 16px 18px;
-  border: 1px solid var(--lt-border-subtle);
-  border-radius: 12px;
-  background: var(--lt-surface);
+  padding: 9px 0;
+  border-top: 1px solid var(--lt-border-subtle);
 }
 
-.lt-year-person-head {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: flex-start;
-  justify-content: space-between;
-  gap: 10px;
+.lt-year-person-card:first-child {
+  border-top: 0;
 }
 
-.lt-year-person-head h3 {
+.lt-year-person-name {
   margin: 0;
-  font-size: 19px;
-}
-
-.lt-year-person-life {
-  margin: 2px 0 0;
-  color: var(--lt-ink-secondary);
+  font-size: 17px;
+  line-height: 1.5;
 }
 
 .lt-year-person-age {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 6px;
-}
-
-.lt-year-age-pill {
-  display: inline-flex;
-  align-items: center;
-  padding: 3px 10px;
-  border-radius: 999px;
-  background: var(--lt-surface-sunken);
   color: var(--lt-ink);
-  font-size: 13px;
-  font-weight: 600;
+  font-size: 15px;
   font-variant-numeric: tabular-nums;
 }
 
-.lt-year-person-title {
-  margin: 0;
+.lt-year-person-age > .lt-credibility-badge {
+  margin-left: 6px;
+  white-space: nowrap;
   color: var(--lt-ink-secondary);
-  line-height: 1.5;
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.lt-year-person-life {
+  color: var(--lt-ink-secondary);
+}
+
+.lt-year-person-copy {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 2px 12px;
+  min-width: 0;
+  color: var(--lt-ink-secondary);
+  line-height: 1.55;
+}
+
+.lt-year-person-title,
+.lt-year-person-identity {
+  min-width: 0;
   overflow-wrap: anywhere;
 }
 
-.lt-year-person-card .lt-tags {
-  margin: 0;
-}
-
-.lt-year-polity-tag {
-  border: 1px solid var(--lt-border);
-  color: var(--lt-link);
-}
-
-.lt-year-person-actions {
-  margin-top: auto;
-  padding-top: 8px;
-  border-top: 1px solid var(--lt-border-subtle);
+.lt-year-person-identity {
+  white-space: nowrap;
 }
 
 .lt-year-compare-link {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
+  gap: 4px;
   font-size: 14px;
-  font-weight: 500;
+  font-weight: 400;
+  white-space: nowrap;
 }
 
 .lt-year-compare-link .lt-icon {
@@ -663,24 +665,55 @@
 /* ---------- 「自由对比台」页面 ---------- */
 
 .lt-compare-page .lt-page-banner {
-  margin-bottom: 24px;
+  margin-bottom: 0;
 }
 
+.lt-compare-page .lt-page-banner-art {
+  object-position: right center;
+}
+
+/* 选人区平铺：标题与输入框同一行，已选人物排在其后。 */
 .lt-compare-toolbar {
   display: grid;
-  gap: 18px;
-  padding: 20px;
-  border: 1px solid var(--lt-border);
-  border-radius: 12px;
-  background: var(--lt-surface);
+  gap: 8px;
+  margin: 0;
+  padding: 14px 0 12px;
+  border: 0;
+  border-bottom: 1px solid var(--lt-border-subtle);
+  border-radius: 0;
+  background: none;
+}
+
+.lt-compare-toolbar-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 24px;
 }
 
 .lt-compare-toolbar-head h2 {
-  margin: 0 0 4px;
+  margin: 0;
+  font-size: 20px;
 }
 
-.lt-compare-toolbar-head .lt-section-note {
-  margin: 0;
+.lt-compare-text-action {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+  padding: 0 2px;
+  border: 0;
+  background: none;
+  color: var(--lt-link);
+  font: inherit;
+  font-size: 14px;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+
+.lt-compare-text-action:hover {
+  color: var(--lt-accent-hover);
 }
 
 .lt-compare-toolbar-actions {
@@ -696,16 +729,13 @@
   font-weight: 600;
 }
 
+/* 添加人物的输入框与标题同排，靠右；候选与提示在输入框下方。 */
 .lt-compare-picker {
   position: relative;
   display: grid;
-  gap: 6px;
-  max-width: 600px;
-}
-
-.lt-compare-picker label {
-  color: var(--lt-ink-secondary);
-  font-size: 13px;
+  flex: 1 1 320px;
+  max-width: 480px;
+  gap: 4px 10px;
 }
 
 .lt-compare-picker-box {
@@ -717,11 +747,11 @@
 .lt-compare-picker-box input {
   flex: 1 1 240px;
   min-width: 0;
-  min-height: 44px;
-  padding: 8px 12px;
+  min-height: 40px;
+  padding: 6px 12px;
   border: 1px solid var(--lt-border);
-  border-radius: 8px;
-  background: var(--lt-paper);
+  border-radius: 6px;
+  background: var(--lt-surface);
   color: var(--lt-ink);
   font: inherit;
 }
@@ -795,43 +825,46 @@
   display: none;
 }
 
+/* 已选人物一条一行：姓名、身份、生卒，移除入口靠右。 */
 .lt-compare-chips {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
+  display: grid;
   margin: 0;
   padding: 0;
   list-style: none;
 }
 
 .lt-compare-chip {
-  display: flex;
-  align-items: center;
-  gap: 12px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) max-content;
+  align-items: baseline;
+  gap: 0 16px;
   min-width: 0;
-  padding: 10px 14px;
-  border: 1px solid var(--lt-border);
-  border-radius: 10px;
-  background: var(--lt-paper);
+  padding: 8px 0;
+  border: 0;
+  border-top: 1px solid var(--lt-border-subtle);
+  border-radius: 0;
+  background: none;
+}
+
+.lt-compare-chip-fact {
+  color: var(--lt-ink-secondary);
+  font-size: 14px;
 }
 
 .lt-compare-chip-copy {
-  display: grid;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 8px;
   min-width: 0;
-  gap: 2px;
 }
 
 .lt-compare-chip-head {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 6px;
+  display: contents;
 }
 
 .lt-compare-chip-name {
-  font-family: var(--font-serif);
-  font-size: 16px;
-  font-weight: 700;
+  font: 700 18px/1.5 var(--font-serif);
 }
 
 .lt-compare-chip-life {
@@ -839,65 +872,72 @@
 }
 
 .lt-compare-chip-remove {
-  min-height: 32px;
-  padding: 4px 10px;
-  border: 1px solid var(--lt-border);
-  border-radius: 6px;
-  background: var(--lt-surface);
-  color: var(--lt-ink-secondary);
+  min-height: 28px;
+  padding: 2px 0;
+  border: 0;
+  background: none;
+  color: var(--lt-link);
   font: inherit;
-  font-size: 13px;
+  font-size: 14px;
+  text-decoration: underline;
+  text-underline-offset: 3px;
   cursor: pointer;
 }
 
 .lt-compare-chip-remove:hover {
-  border-color: var(--lt-error);
   color: var(--lt-error);
 }
 
+/* 经典组合一条一行：组合、看点、入口。 */
 .lt-compare-presets-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 16px;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0;
+  margin-top: 4px;
+  border-top: 1px solid var(--lt-border-subtle);
 }
 
 .lt-compare-preset-card {
   min-width: 0;
-  border: 1px solid var(--lt-border-subtle);
-  border-radius: 12px;
-  background: var(--lt-surface);
-}
-
-.lt-compare-preset-card:hover {
-  border-color: var(--lt-accent-hover);
-  background: var(--lt-surface-sunken);
+  border: 0;
+  border-bottom: 1px solid var(--lt-border-subtle);
+  border-radius: 0;
+  background: none;
 }
 
 .lt-compare-preset-card > a {
   display: grid;
-  gap: 8px;
-  height: 100%;
-  padding: 20px;
+  grid-template-columns: minmax(220px, 300px) minmax(0, 1fr) max-content;
+  align-items: baseline;
+  gap: 0 24px;
+  padding: 10px 0;
   color: var(--lt-ink);
   text-decoration: none;
 }
 
 .lt-compare-preset-card h3 {
   margin: 0;
-  font-size: 20px;
+  font: 700 18px/1.5 var(--font-serif);
 }
 
 .lt-compare-preset-card p {
   margin: 0;
   color: var(--lt-ink-secondary);
+  font-size: 15px;
+}
+
+.lt-compare-preset-card > a:hover h3 {
+  color: var(--lt-link);
+  text-decoration: underline;
+  text-underline-offset: 4px;
 }
 
 .lt-compare-preset-cta {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  margin-top: 4px;
   color: var(--lt-link);
+  font-size: 14px;
   font-weight: 600;
 }
 
@@ -911,16 +951,8 @@
   flex-wrap: wrap;
   align-items: center;
   gap: 8px 16px;
-  margin-bottom: 18px;
-  padding: 14px 16px;
-  border: 1px solid var(--lt-border);
-  border-radius: 10px;
-  background: var(--lt-surface);
-}
-
-.lt-compare-overlap-summary.is-overlapping {
-  border-color: var(--lt-accent);
-  background: color-mix(in srgb, var(--lt-accent) 12%, var(--lt-surface));
+  margin-bottom: 12px;
+  padding: 8px 0;
 }
 
 .lt-compare-overlap-summary a {
@@ -936,33 +968,26 @@
   height: 15px;
 }
 
-.lt-compare-sections {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0 1.25rem;
-  margin-block: 16px;
-  border-block: 1px solid var(--lt-border-subtle);
-}
-
 .lt-compare-page h2[id],
 #year-people-title {
   scroll-margin-top: 84px;
 }
 
-.lt-compare-sections a {
-  display: inline-flex;
-  align-items: center;
-  min-height: 44px;
-  color: var(--lt-link);
-  font-weight: 600;
+.lt-compare-page > .lt-section:first-of-type {
+  padding-top: 8px;
+  border-top: 0;
 }
 
+.lt-compare-page .lt-anchor-nav {
+  padding-top: 8px;
+}
+
+.lt-compare-page .lt-anchor-nav + .lt-section {
+  padding-top: 12px;
+}
 .lt-compare-lifeline-chart {
   --lt-axis-inset: 240px;
-  padding: 18px;
-  border: 1px solid var(--lt-border-subtle);
-  border-radius: 12px;
-  background: var(--lt-surface);
+  padding: 4px 0 0;
 }
 
 .lt-compare-axis {
@@ -993,7 +1018,11 @@
 .lt-compare-lifeline-rows {
   position: relative;
   display: grid;
-  gap: 14px;
+  gap: 0;
+}
+
+.lt-compare-lifeline-row + .lt-compare-lifeline-row {
+  border-top: 1px solid var(--lt-border-subtle);
 }
 
 .lt-compare-overlap-area {
@@ -1065,25 +1094,21 @@
   box-shadow: inset 0 1px 0 rgb(255 245 220 / 40%);
 }
 
+/* 生卒不全与两两重叠都是图下的平铺行，不包卡片。 */
 .lt-compare-incomplete,
 .lt-compare-pairwise {
-  margin-top: 18px;
-  padding: 16px 18px;
-  border: 1px solid var(--lt-border-subtle);
-  border-radius: 10px;
-  background: var(--lt-surface);
+  margin-top: 16px;
 }
 
 .lt-compare-incomplete h3,
 .lt-compare-pairwise h3 {
-  margin: 0 0 10px;
+  margin: 0;
   font-size: 16px;
 }
 
 .lt-compare-incomplete ul,
 .lt-compare-pairwise ul {
   display: grid;
-  gap: 8px;
   margin: 0;
   padding: 0;
   list-style: none;
@@ -1094,14 +1119,18 @@
   flex-wrap: wrap;
   align-items: baseline;
   justify-content: space-between;
-  gap: 8px;
-  padding-top: 8px;
+  gap: 0 16px;
+  padding: 8px 0;
   border-top: 1px solid var(--lt-border-subtle);
 }
 
-.lt-compare-pairwise li:first-child {
-  padding-top: 0;
-  border-top: 0;
+.lt-compare-incomplete li {
+  padding: 6px 0;
+  border-top: 1px solid var(--lt-border-subtle);
+}
+
+.lt-compare-pairwise li strong {
+  font-variant-numeric: tabular-nums;
 }
 
 .lt-compare-table-wrap {
@@ -1109,9 +1138,6 @@
   max-width: 100%;
   overflow-x: auto;
   scroll-padding-inline-start: var(--lt-age-column);
-  border: 1px solid var(--lt-border-subtle);
-  border-radius: 12px;
-  background: var(--lt-surface);
 }
 
 .lt-compare-table {
@@ -1122,11 +1148,15 @@
 
 .lt-compare-table th,
 .lt-compare-table td {
-  padding: 12px 14px;
+  padding: 10px 14px;
   border-bottom: 1px solid var(--lt-border-subtle);
-  border-right: 1px solid var(--lt-border-subtle);
   vertical-align: top;
   text-align: left;
+}
+
+.lt-compare-table th + th,
+.lt-compare-table td + td {
+  border-left: 1px solid var(--lt-border-subtle);
 }
 
 .lt-compare-table th:last-child,
@@ -1140,7 +1170,7 @@
 }
 
 .lt-compare-table thead th {
-  background: var(--lt-surface-sunken);
+  border-bottom-color: var(--lt-border);
   font-family: var(--font-serif);
   font-size: 16px;
 }
@@ -1159,7 +1189,7 @@
 }
 
 .lt-compare-table tbody th {
-  background: var(--lt-surface);
+  background: var(--lt-paper);
   color: var(--lt-ink-secondary);
   font-weight: 700;
   white-space: nowrap;
@@ -1170,14 +1200,19 @@
   font-variant-numeric: tabular-nums;
 }
 
+/* 当年大事排成一行文字链接，顿号分隔；余项在同一行展开。 */
 .lt-compare-milestone-events {
-  margin: 6px 0 0;
-  padding-left: 16px;
-  font-size: 13px;
+  margin: 2px 0 0;
+  line-height: 1.7;
 }
 
-.lt-compare-milestone-events li {
-  margin-bottom: 3px;
+.lt-compare-milestone-events .lt-meta-sep {
+  margin-inline: 2px;
+  color: var(--lt-ink-secondary);
+}
+
+.lt-compare-milestone-head .lt-muted {
+  margin-inline-start: 8px;
 }
 
 .lt-compare-events-grid {
@@ -1259,97 +1294,123 @@
   margin: 4px 0 0;
 }
 
+/* 关系路径一条一对人物：首行是人名、类型与跳数，注记跟在后面。 */
 .lt-compare-relations-grid {
   display: grid;
-  gap: 14px;
+  border-top: 1px solid var(--lt-border-subtle);
 }
 
 .lt-compare-relation-card {
   display: grid;
-  gap: 10px;
-  padding: 16px 18px;
-  border: 1px solid var(--lt-border-subtle);
-  border-radius: 12px;
-  background: var(--lt-surface);
+  gap: 2px;
+  min-width: 0;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--lt-border-subtle);
 }
 
-.lt-compare-relation-card.is-connected {
-  border-color: var(--lt-border);
+.lt-compare-relation-head {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr) max-content;
+  align-items: baseline;
+  gap: 0 16px;
 }
 
 .lt-compare-relation-pair {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 8px;
-  font-family: var(--font-serif);
-  font-size: 17px;
-  font-weight: 700;
-}
-
-.lt-compare-hop-badge {
-  margin-left: auto;
-  border: 1px solid var(--lt-accent);
-  color: var(--lt-link);
-}
-
-.lt-compare-relation-chain {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 8px;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
-.lt-compare-chain-node a {
   display: inline-flex;
-  align-items: center;
-  padding: 4px 10px;
-  border: 1px solid var(--lt-border);
-  border-radius: 999px;
-  background: var(--lt-paper);
-  font-weight: 600;
-  text-decoration: none;
+  align-items: baseline;
+  gap: 6px;
+  font: 700 17px/1.5 var(--font-serif);
 }
 
-.lt-compare-chain-edge {
-  display: inline-grid;
-  gap: 2px;
-  padding: 4px 10px;
-  border-radius: 8px;
-  background: var(--lt-surface-sunken);
-  font-size: 13px;
+.lt-compare-relation-type {
+  color: var(--lt-ink-secondary);
 }
 
-.lt-compare-chain-edge small {
+.lt-compare-relation-hop {
+  white-space: nowrap;
+}
+
+.lt-compare-relation-note {
+  margin: 0;
+  line-height: 1.6;
+}
+
+.lt-compare-relation-card.is-disconnected .lt-compare-relation-hop {
   color: var(--lt-ink-secondary);
 }
 
 /* ---------- 响应式断点 ---------- */
 
 @media (max-width: 1080px) {
-  .lt-year-slices-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+  .lt-year-index-columns {
+    column-count: 2;
   }
 }
 
 @media (max-width: 768px) {
   .lt-home-synchronicity-bar,
   .lt-year-events-grid,
-  .lt-year-people-grid,
   .lt-compare-presets-grid,
   .lt-compare-events-grid {
     grid-template-columns: minmax(0, 1fr);
+  }
+
+  .lt-year-slice-list a {
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 4px 12px;
+  }
+
+  /* 手机上索引只排一栏；切片与人物行式收成上下两段。 */
+  .lt-year-index-columns {
+    column-count: 1;
+  }
+
+  .lt-year-slice-year small {
+    display: block;
+    margin-left: 0;
+  }
+
+  .lt-year-slice-meta {
+    grid-column: 2;
+    grid-row: 1;
+    white-space: nowrap;
+  }
+
+  .lt-year-slice-copy {
+    grid-column: 1 / -1;
+    grid-row: 2;
+  }
+
+  .lt-year-person-card {
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 2px 12px;
+  }
+
+  .lt-year-person-age,
+  .lt-year-compare-link {
+    text-align: right;
+  }
+
+  .lt-year-person-copy {
+    grid-column: 1 / -1;
   }
 
   .lt-compare-lifeline-chart {
     --lt-axis-inset: 0px;
   }
 
+  /* 手机上四条锚点正好一行，去掉「本页内容」免得折行。 */
+  .lt-compare-page .lt-anchor-nav > strong {
+    display: none;
+  }
+
   .lt-compare-lifeline-label {
-    background: var(--lt-surface);
+    background: var(--lt-paper);
+  }
+
+  .lt-compare-lifeline-row + .lt-compare-lifeline-row {
+    margin-top: 12px;
+    padding-top: 12px;
   }
 
   .lt-compare-lifeline-row {
@@ -1359,6 +1420,20 @@
 }
 
 @media (max-width: 720px) {
+  .lt-year-directory-page .lt-page-banner-inner {
+    align-items: flex-start;
+    padding: 24px var(--lt-page-pad) 16px;
+  }
+
+  .lt-year-directory-page .lt-page-banner-actions {
+    width: 100%;
+    margin-top: 10px;
+  }
+
+  .lt-year-directory-page .lt-year-jump-form {
+    width: 100%;
+  }
+
   .lt-year-snapshot-page .lt-page-banner-inner {
     gap: 8px;
     padding-block: 14px 10px;
@@ -1375,7 +1450,8 @@
 
 @media (max-width: 560px) {
   .lt-year-nav .lt-year-jump-form,
-  .lt-year-nav-steps {
+  .lt-year-nav-steps,
+  .lt-year-adjacent {
     width: 100%;
     max-width: none;
   }
@@ -1385,12 +1461,28 @@
     gap: 0;
   }
 
+  /* 前一年、后一年上下各占一行，文字仍不折行。 */
+  .lt-year-adjacent {
+    display: grid;
+  }
+
+  .lt-year-adjacent a {
+    min-height: 40px;
+    padding-inline: 8px;
+  }
+
+  .lt-year-adjacent a + a {
+    border-inline-start: 0;
+    border-top: 1px solid var(--lt-border-subtle);
+  }
+
   .lt-year-milestones a {
     flex: 1;
   }
 
-  .lt-year-slices-grid {
-    grid-template-columns: minmax(0, 1fr);
+  .lt-compare-picker {
+    flex-basis: 100%;
+    max-width: none;
   }
 
   .lt-compare-picker-box {
@@ -1399,5 +1491,42 @@
 
   .lt-compare-picker-box input {
     flex: 1 1 0;
+  }
+
+  /* 经典组合在窄屏折成两行：组合名、看点各占一行，入口靠右居中。 */
+  .lt-compare-preset-card > a {
+    grid-template-columns: minmax(0, 1fr) max-content;
+    grid-template-areas:
+      'title cta'
+      'sub cta';
+    gap: 2px 12px;
+  }
+
+  .lt-compare-preset-card h3 {
+    grid-area: title;
+  }
+
+  .lt-compare-preset-card p {
+    grid-area: sub;
+  }
+
+  .lt-compare-preset-cta {
+    grid-area: cta;
+    align-self: center;
+  }
+
+  .lt-compare-relation-head {
+    grid-template-columns: minmax(0, 1fr) max-content;
+    row-gap: 0;
+  }
+
+  .lt-compare-relation-type {
+    grid-column: 1;
+    grid-row: 2;
+  }
+
+  .lt-compare-relation-hop {
+    grid-column: 2;
+    grid-row: 1;
   }
 }

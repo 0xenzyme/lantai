@@ -2,8 +2,8 @@ import { bannerPicture } from './banner';
 import { directoryUrl, invalidNotice, pagination, type DirectoryQuery } from './discovery-state';
 import { escapeHtml } from './escape';
 
-type DirectoryKind = 'events' | 'collections' | 'people' | 'places' | 'concepts' | 'eras';
-type DirectoryPath = '/events' | '/collections' | '/places' | '/concepts' | '/eras';
+type DirectoryKind = 'events' | 'collections' | 'people' | 'places' | 'concepts' | 'eras' | 'paths';
+type DirectoryPath = '/events' | '/collections' | '/places' | '/concepts' | '/eras' | '/paths';
 
 interface FacetRow {
   path: DirectoryPath;
@@ -82,7 +82,7 @@ function noResults({ kind, state, count, perPage, title }: DirectoryFrame, reset
             : ['dynasty', '查看全部时期']
           : undefined;
   const href = remove ? directoryUrl('/' + kind, state, { [remove[0]]: undefined, page: undefined }) : resetHref;
-  const noun = kind === 'places' ? '历史地名' : kind === 'eras' ? '朝代或时期' : title;
+  const noun = kind === 'places' ? '历史地名' : kind === 'eras' ? '朝代或时期' : kind === 'paths' ? '问题切片' : title;
   return `<section class="lt-empty-results"><h2>${kind === 'people' ? '没有符合条件的人物' : `没有符合当前条件的${noun}`}</h2><a class="lt-button" href="${escapeHtml(href)}" data-site-link>${remove?.[1] ?? '清除条件'}</a></section>`;
 }
 

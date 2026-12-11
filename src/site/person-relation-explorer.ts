@@ -84,7 +84,7 @@ export function mountRelationExplorer(panel: HTMLElement, onChoose: (id: string)
   let drag: { id: string; pointer: number; start: Point; moved: boolean; positions: Map<string, Point> } | undefined;
   let suppressClick = false;
 
-  // 只在打开大图后补横向关系；即使加载失败，原人物页给出的直接关系仍然能读。
+  // 横向关系取自关系索引；即使加载失败，页面上给出的直接关系仍然能读。
   async function loadIndex() {
     status.textContent = '正在读取人物之间的关系…';
     try {

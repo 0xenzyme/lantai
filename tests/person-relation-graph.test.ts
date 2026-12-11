@@ -3,13 +3,9 @@ import { readFileSync } from 'node:fs';
 import test from 'node:test';
 import type { Catalog, PersonDetail } from '../src/types';
 import type { SiteLibrary } from '../src/site/data';
-import {
-  extractLocalGraph,
-  renderPersonLocalGraph,
-  simulateLocalGraphLayout,
-  type LocalGraphNode,
-  type LocalGraphEdge,
-} from '../src/site/person-relation-graph';
+import { extractLocalGraph, relationNetworkFrame, renderPersonLocalGraph } from '../src/site/person-relation-graph';
+import { layoutRelationNetwork } from '../src/site/person-relation-network-layout';
+import { renderPersonDetail } from '../src/site/person';
 
 const liBai = JSON.parse(readFileSync('public/data/people/li-bai.json', 'utf8')) as PersonDetail;
 const liLongJi = JSON.parse(readFileSync('public/data/people/li-long-ji.json', 'utf8')) as PersonDetail;
@@ -24,78 +20,40 @@ const library: SiteLibrary = {
   failures: [],
 };
 
-test('力导向布局模拟器能正确收敛并在合法画布区间内排布', () => {
-  const nodes: LocalGraphNode[] = [
-    {
-      id: 'center',
-      name: '中心',
-      display: '中心人物',
-      isCenter: true,
-      tier: 0,
-      types: [],
-      x: 0,
-      y: 0,
-      vx: 0,
-      vy: 0,
-      radius: 28,
-    },
-    {
-      id: 'a',
-      name: '甲',
-      display: '人物甲',
-      isCenter: false,
-      tier: 1,
-      types: ['peer'],
-      x: 0,
-      y: 0,
-      vx: 0,
-      vy: 0,
-      radius: 22,
-    },
-    {
-      id: 'b',
-      name: '乙',
-      display: '人物乙',
-      isCenter: false,
-      tier: 1,
-      types: ['peer'],
-      x: 0,
-      y: 0,
-      vx: 0,
-      vy: 0,
-      radius: 22,
-    },
-    {
-      id: 'c',
-      name: '丙',
-      display: '人物丙',
-      isCenter: false,
-      tier: 1,
-      types: ['peer'],
-      x: 0,
-      y: 0,
-      vx: 0,
-      vy: 0,
-      radius: 22,
-    },
-  ];
-  const edges: LocalGraphEdge[] = [
-    { source: 'center', target: 'a', type: 'peer', directed: false, notes: [] },
-    { source: 'center', target: 'b', type: 'peer', directed: false, notes: [] },
-    { source: 'center', target: 'c', type: 'peer', directed: false, notes: [] },
-  ];
+test('关系网画幅跟着容器走：宽屏姓名约 16px，窄容器降到约 12px，人物多的窄图加高', () => {
+  const wide = relationNetworkFrame(38, 1120);
+  assert.deepEqual([wide.width, wide.height, wide.boxWidth], [933, 505, 1120]);
+  const laptop = relationNetworkFrame(38, 900);
+  assert.equal(laptop.boxWidth, 900);
+  assert.ok(Math.abs(laptop.boxWidth / laptop.width - 0.964) < 0.002, '容器变窄时按比例缩小姓名');
+  assert.equal(
+    relationNetworkFrame(38, 600).boxWidth / relationNetworkFrame(38, 600).width < 0.955,
+    true,
+    '最窄也保持约 12px',
+  );
+  const phone = relationNetworkFrame(38, 358);
+  assert.deepEqual([phone.width, phone.height, phone.boxWidth], [377, 590, 358]);
+  const crowded = relationNetworkFrame(84, 358);
+  assert.equal(crowded.height, 705);
+  assert.ok(crowded.height > phone.height, '人物更多的窄图要更高');
+  const few = relationNetworkFrame(3, 1120);
+  assert.deepEqual([few.width, few.height, few.boxWidth], [660, 335, 792], '人物少时不铺满整行');
+  assert.deepEqual([relationNetworkFrame(2, 358).height, relationNetworkFrame(2, 1120).height], [200, 200]);
+});
 
-  simulateLocalGraphLayout(nodes, edges, 760, 480, 180);
-
-  // 验证中心节点在中央
-  assert.equal(nodes[0].x, 380);
-  assert.equal(nodes[0].y, 240);
-
-  // 验证所有节点坐标合法且在画布边界内
-  for (const n of nodes) {
-    assert.ok(Number.isFinite(n.x) && Number.isFinite(n.y), `坐标非有限数字: ${n.id}`);
-    assert.ok(n.x >= 20 && n.x <= 740, `节点 x 超出边距: ${n.x}`);
-    assert.ok(n.y >= 20 && n.y <= 460, `节点 y 超出边距: ${n.y}`);
+test('关系网布局把所有人物留在画幅内', () => {
+  const { nodes } = extractLocalGraph(liLongJi, library);
+  const frame = relationNetworkFrame(nodes.length, 358);
+  const points = layoutRelationNetwork(
+    nodes.map((node) => ({ id: node.id, halfWidth: node.display.length * 6.5, fixed: node.isCenter })),
+    [],
+    frame.width,
+    frame.height,
+  );
+  for (const [index, node] of nodes.entries()) {
+    const { x, y } = points[index];
+    assert.ok(Number.isFinite(x) && Number.isFinite(y), `坐标非有限数字: ${node.id}`);
+    assert.ok(x >= 0 && x <= frame.width && y >= 0 && y <= frame.height, `${node.id} 超出画幅: ${x}, ${y}`);
   }
 });
 
@@ -141,37 +99,52 @@ test('杜甫局部图谱正确提取盛唐文人圈与政治圈多维关系网�
   assert.ok(targetIds.has('guo-zi-yi'));
 });
 
-test('李隆基高密度图谱触发内外双圈分层且生成分类过滤药丸', () => {
+test('李隆基关系网：节点记全关系类型，关系多的图给分类筛选', () => {
   const { nodes, edges } = extractLocalGraph(liLongJi, library);
 
   assert.equal(nodes[0].id, 'li-long-ji');
+  assert.equal(nodes[0].isCenter, true);
+  assert.equal(nodes[0].types.length, 4, '中心人物记全涉及的关系类型');
   assert.equal(nodes.length, 38); // 1 中心 + 37 关联人物（随专题关系编译增量更新）
   assert.equal(edges.length, 38);
 
-  // 验证新增人物节点在李隆基关系网中
   assert.ok(nodes.some((n) => n.id === 'gao-xian-zhi'));
   assert.ok(nodes.some((n) => n.id === 'ge-shu-han'));
   assert.ok(nodes.some((n) => n.id === 'gao-shi'));
   assert.ok(nodes.some((n) => n.id === 'meng-hao-ran'));
+  const yang = nodes.find((n) => n.id === 'yang-yu-huan')!;
+  assert.deepEqual(yang.types, ['kin', 'ruler-subject'], '同一人的多种关系记在同一个节点上');
 
-  // 验证高密度下亲族(kin)被分配在内圈(tier 1)
-  const yang = nodes.find((n) => n.id === 'yang-yu-huan');
-  assert.ok(yang);
-  assert.equal(yang.tier, 1);
-
-  // 验证大臣(ruler-subject)大部分被分配在外圈(tier 2)
-  const yao = nodes.find((n) => n.id === 'yao-chong');
-  assert.ok(yao);
-  assert.equal(yao.tier, 2);
-
-  // 验证 HTML 渲染包含药丸过滤与大图展开按钮
+  // 验证 HTML 渲染包含分类筛选
   const html = renderPersonLocalGraph(liLongJi, library);
   assert.ok(html.includes('data-graph-filter="ruler-subject"'));
   assert.ok(html.includes('data-graph-filter="kin"'));
-  assert.ok(html.includes('data-graph-action="expand-modal"'));
 });
 
-test('李隆基与杨贵妃的亲族和君臣关系分两条连线绘制', () => {
+test('关系图只有一种呈现：页内没有展开大图的入口，关系少的默认用列表', () => {
+  const page = renderPersonDetail(liLongJi, library);
+  const panel = page.match(
+    /<section class="lt-section lt-person-panel lt-person-relations-panel"[\s\S]*?<\/section>/,
+  )?.[0];
+  assert.ok(panel, '关系分区应带标题');
+  assert.match(
+    panel,
+    /<h2 id="person-relations"><span>重要关系<\/span><\/h2><div class="lt-segmented" aria-label="关系呈现方式">/,
+  );
+  assert.match(panel, /data-person-relation-mode="graph" aria-pressed="true"/);
+  assert.match(panel, /<svg viewBox="0 0 933 505" class="lt-local-graph-svg"/, '关系多的先看图，图直接画在页内');
+  assert.doesNotMatch(page, /expand-modal|展开大图|lt-person-graph-dialog|lt-graph-node-initial|lt-graph-node-halo/);
+
+  // 李白只有几条关系：先给列表，不给分类筛选，也不在页内放查找框。
+  const sparse = renderPersonDetail(liBai, library);
+  assert.match(sparse, /lt-person-relations-panel" aria-labelledby="person-relations" data-relation-sparse>/);
+  assert.match(sparse, /data-person-relation-mode="list" aria-pressed="true"/);
+  assert.doesNotMatch(sparse, /data-graph-filter=/);
+  const hidden = sparse.match(/<div class="lt-person-relation-graph-container" hidden>/);
+  assert.ok(hidden, '关系少的图收起，切到「关系图」再看');
+});
+
+test('李隆基与杨贵妃的亲族和君臣关系分两条平行线绘制', () => {
   const html = renderPersonLocalGraph(liLongJi, library);
   const pair = [
     ...html.matchAll(
@@ -185,6 +158,34 @@ test('李隆基与杨贵妃的亲族和君臣关系分两条连线绘制', () =>
   assert.doesNotMatch(pair.find((line) => line[1] === 'kin')![0], /marker-end=/);
 });
 
+test('关系网首屏：圆点加姓名、直接关系细线、不随线宽变的箭头与关系注记', () => {
+  const html = renderPersonLocalGraph(liBai, library);
+  const liLongJiGraph = renderPersonLocalGraph(liLongJi, library);
+
+  assert.match(html, /<div class="lt-local-graph-svg-box" style="--lt-network-width:1080px">/);
+  assert.ok(html.includes('data-node-id="li-bai"'));
+  assert.ok(html.includes('data-node-id="du-fu"'));
+  assert.ok(html.includes('data-node-id="gao-shi"'));
+  assert.match(
+    liLongJiGraph,
+    /<g class="lt-local-graph-node is-center" data-center-name="[^"]+" data-node-id="li-long-ji"[^>]*><circle cx="[^"]+" cy="[^"]+" r="12" class="lt-graph-node-circle"><\/circle><text/,
+  );
+  assert.match(liLongJiGraph, /<circle cx="[^"]+" cy="[^"]+" r="12" class="lt-graph-node-circle"><\/circle><text/);
+  assert.match(html, /<circle cx="[^"]+" cy="[^"]+" r="6" class="lt-graph-node-circle"><\/circle><text/);
+  assert.match(html, /class="lt-graph-node-name" text-anchor="middle">杜甫<\/text>/);
+  assert.ok(html.includes('markerUnits="userSpaceOnUse"'));
+  assert.ok(html.includes('local-graph-arrow-ruler-subject'));
+  assert.match(html, /class="lt-local-graph-edge lt-network-direct"[^>]*><line [^>]*><\/line><title>同僚：/);
+  assert.ok(html.includes('天宝初召见金銮殿'));
+  assert.ok(html.includes('杜甫传载尝从白及高适过汴州，酒酣登吹台，慷慨怀古'));
+  assert.match(html, /<p class="lt-graph-hint">点人物查看关系，点线读注记。<\/p>/);
+  // 节点仍是去列传的链接：交互层挂上前点人物照常进入列传，挂上后改为原地看关系。
+  assert.match(
+    html,
+    /<g class="lt-local-graph-node" data-node-id="du-fu"[^>]*><a href="\/people\/du-fu" data-entity-kind="person" data-entity-id="du-fu" aria-label="杜甫">/,
+  );
+});
+
 test('局部关系图谱渲染输出合规的 SVG、箭头定义与节点结构', () => {
   const html = renderPersonLocalGraph(liBai, library);
 
@@ -192,12 +193,11 @@ test('局部关系图谱渲染输出合规的 SVG、箭头定义与节点结构'
     .match(/<svg viewBox="([^"]+)" class="lt-local-graph-svg"/)?.[1]
     .split(' ')
     .map(Number);
-  assert.ok(bounds && bounds[2] > 0 && bounds[2] < 760, '稀疏图按人物实际分布收紧横向留白');
-  assert.ok(bounds[3] > 0 && bounds[3] < 480);
-  assert.ok(html.includes('data-node-id="li-bai"'));
-  assert.ok(html.includes('data-node-id="du-fu"'));
-  assert.ok(html.includes('data-node-id="gao-shi"'));
-  assert.ok(html.includes('local-graph-arrow-ruler-subject'));
-  assert.ok(html.includes('天宝初召见金銮殿'));
-  assert.ok(html.includes('杜甫传载尝从白及高适过汴州，酒酣登吹台，慷慨怀古'));
+  assert.deepEqual(bounds, [0, 0, 933, 505]);
+  for (const [, cx, cy] of html.matchAll(/<circle cx="([^"]+)" cy="([^"]+)" r="/g)) {
+    assert.ok(
+      Number(cx) >= 0 && Number(cx) <= 933 && Number(cy) >= 0 && Number(cy) <= 505,
+      `圆点超出画幅: ${cx}, ${cy}`,
+    );
+  }
 });

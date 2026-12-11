@@ -13,6 +13,7 @@
     "rulerId": { "type": "string", "minLength": 1, "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" },
     "from": { "type": "integer" },
     "to": { "type": "integer" },
-    "note": { "type": "string", "minLength": 1 }
+    "note": { "type": "string", "minLength": 1 },
+    "zaiFrom": { "type": "integer", "minimum": 1, "description": "从这一年起（含）改称「载」" }
   }
 }

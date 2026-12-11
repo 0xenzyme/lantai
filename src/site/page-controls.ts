@@ -5,9 +5,9 @@ import { wireCollectionRelations } from './collection-relation-controls';
 import { wirePersonRoster } from './person-roster';
 import { wirePersonRelationFinder } from './person-relation-finder';
 import { loadSiteLibrary } from './data';
+import { formatYear } from './format';
 import { wireDirectoryPersonPickers } from './directory-person-picker';
 import { searchScore } from './discovery-state';
-import { graphEdgeEndpoints } from './person-relation-graph';
 import { lifeDates } from './components';
 import { wireStudyAndShareControls } from './study-controls';
 import { MAX_COMPARE_PEOPLE, parseTimeQuery } from './synchronicity';
@@ -93,7 +93,6 @@ export function wirePageControls(root: HTMLElement, people: SearchRecord[]): () 
   wireCollectionRelations(root, signal);
   wirePersonRoster(root, signal);
   wirePersonRelationFinder(root, signal);
-  wirePersonGraphInteractions(root, signal);
   wireSynchronicityControls(root, signal);
   wireStudyAndShareControls(root, signal);
   wireEventAnchorSpy(root, signal);
@@ -110,6 +109,15 @@ function wireEventAnchorSpy(root: HTMLElement, signal: AbortSignal): void {
     .filter((pair): pair is { anchor: HTMLAnchorElement; target: HTMLElement } => pair.target !== null);
   if (pairs.length === 0) return;
   const mobileLabel = root.querySelector<HTMLElement>('.lt-event-mobile-nav summary strong');
+  const mobileNav = root.querySelector<HTMLDetailsElement>('.lt-event-mobile-nav');
+  // 窄屏选了分区就收起折叠项，不让它盖住刚跳到的内容。
+  mobileNav?.addEventListener(
+    'click',
+    (event) => {
+      if ((event.target as Element).closest('a.lt-event-anchor')) mobileNav.open = false;
+    },
+    { signal },
+  );
   let frame = 0;
   const update = (): void => {
     frame = 0;
@@ -134,134 +142,6 @@ function wireEventAnchorSpy(root: HTMLElement, signal: AbortSignal): void {
   window.addEventListener('resize', onScroll, { signal });
   signal.addEventListener('abort', () => cancelAnimationFrame(frame), { once: true });
   update();
-}
-
-function wirePersonGraphInteractions(root: HTMLElement, signal: AbortSignal): void {
-  let activeNode: SVGGElement | null = null;
-  let activeSvg: SVGSVGElement | null = null;
-  let activePointer: number | null = null;
-  let dragging = false;
-  let startPointer = { x: 0, y: 0 };
-  let startCenter = { x: 0, y: 0 };
-  let relatedEdges: Array<{
-    line: SVGLineElement;
-    source: SVGCircleElement;
-    target: SVGCircleElement;
-    offset: number;
-  }> = [];
-
-  root.addEventListener(
-    'pointerdown',
-    (event) => {
-      if (event.button !== 0 || !event.isPrimary) return;
-      const nodeEl = (event.target as HTMLElement).closest<SVGGElement>('.lt-local-graph-node');
-      if (!nodeEl) return;
-      const svg = nodeEl.closest<SVGSVGElement>('svg.lt-local-graph-svg');
-      if (!svg || svg.hasAttribute('data-relation-viewport')) return;
-
-      const circle = nodeEl.querySelector('circle.lt-graph-node-circle');
-      if (!circle) return;
-
-      activeNode = nodeEl;
-      activeSvg = svg;
-      const nodeId = nodeEl.dataset.nodeId;
-      activePointer = event.pointerId;
-      dragging = false;
-
-      const cx = parseFloat(circle.getAttribute('cx') || '0');
-      const cy = parseFloat(circle.getAttribute('cy') || '0');
-      startCenter = { x: cx, y: cy };
-      startPointer = { x: event.clientX, y: event.clientY };
-
-      relatedEdges = [];
-      svg.querySelectorAll<SVGGElement>('.lt-local-graph-edge').forEach((edge) => {
-        const line = edge.querySelector('line');
-        if (!line) return;
-        if (edge.dataset.source !== nodeId && edge.dataset.target !== nodeId) return;
-        const circleFor = (id: string) =>
-          svg.querySelector<SVGCircleElement>(`[data-node-id="${CSS.escape(id)}"] .lt-graph-node-circle`)!;
-        relatedEdges.push({
-          line,
-          source: circleFor(edge.dataset.source!),
-          target: circleFor(edge.dataset.target!),
-          offset: Number(edge.dataset.edgeOffset ?? 0),
-        });
-      });
-    },
-    { signal },
-  );
-
-  root.addEventListener(
-    'pointermove',
-    (event) => {
-      if (!activeNode || !activeSvg || event.pointerId !== activePointer) return;
-      const deltaX = event.clientX - startPointer.x;
-      const deltaY = event.clientY - startPointer.y;
-      if (!dragging) {
-        if (Math.hypot(deltaX, deltaY) < 5) return;
-        dragging = true;
-        activeNode.setPointerCapture(event.pointerId);
-        activeNode.classList.add('is-dragging');
-      }
-      const transform = activeSvg.getScreenCTM();
-      if (!transform) return;
-      const { x: dx, y: dy } = new DOMPoint(deltaX, deltaY, 0, 0).matrixTransform(transform.inverse());
-      const bounds = activeSvg.viewBox.baseVal;
-      const radius = activeNode.querySelector<SVGCircleElement>('circle.lt-graph-node-circle')!.r.baseVal.value;
-      const newX = Math.max(bounds.x + radius, Math.min(bounds.x + bounds.width - radius, startCenter.x + dx));
-      const newY = Math.max(bounds.y + radius, Math.min(bounds.y + bounds.height - radius - 18, startCenter.y + dy));
-
-      activeNode.querySelectorAll('circle').forEach((c) => {
-        c.setAttribute('cx', newX.toFixed(1));
-        c.setAttribute('cy', newY.toFixed(1));
-      });
-      const initialText = activeNode.querySelector('text.lt-graph-node-initial');
-      if (initialText) {
-        initialText.setAttribute('x', newX.toFixed(1));
-        const isCenter = activeNode.classList.contains('is-center');
-        initialText.setAttribute('y', (newY + (isCenter ? 6 : 5)).toFixed(1));
-      }
-      const nameText = activeNode.querySelector('text.lt-graph-node-name');
-      if (nameText) {
-        nameText.setAttribute('x', newX.toFixed(1));
-        nameText.setAttribute('y', (newY + radius + 14).toFixed(1));
-      }
-
-      relatedEdges.forEach(({ line, source, target, offset }) => {
-        const geometry = (circle: SVGCircleElement) => ({
-          x: circle.cx.baseVal.value,
-          y: circle.cy.baseVal.value,
-          radius: circle.r.baseVal.value,
-        });
-        const [x1, y1, x2, y2] = graphEdgeEndpoints(geometry(source), geometry(target), offset);
-        line.setAttribute('x1', x1.toFixed(1));
-        line.setAttribute('y1', y1.toFixed(1));
-        line.setAttribute('x2', x2.toFixed(1));
-        line.setAttribute('y2', y2.toFixed(1));
-      });
-    },
-    { signal },
-  );
-
-  const endDrag = (event: PointerEvent) => {
-    if (activeNode && event.pointerId === activePointer) {
-      activeNode.classList.remove('is-dragging');
-      activeNode = null;
-      activePointer = null;
-      activeSvg = null;
-      relatedEdges = [];
-    }
-  };
-
-  root.addEventListener('pointerup', endDrag, { signal });
-  root.addEventListener('pointercancel', endDrag, { signal });
-  root.addEventListener(
-    'lostpointercapture',
-    (event) => {
-      if (event.target === activeNode) endDrag(event);
-    },
-    { signal },
-  );
 }
 
 function readCurrentCompareIds(root: HTMLElement): string[] {
@@ -326,6 +206,16 @@ function updateComparePeople(ids: readonly string[]): void {
 }
 
 function wireSynchronicityControls(root: HTMLElement, signal: AbortSignal): void {
+  // 「那一年」索引按世纪分组、默认收起；宽屏展开成一页长卷，窄屏点标题再展开。
+  const centuries = root.querySelectorAll<HTMLDetailsElement>('[data-year-index] > details');
+  if (centuries.length) {
+    const wide = matchMedia('(min-width: 769px)');
+    const fold = () => {
+      for (const century of centuries) century.open = wide.matches;
+    };
+    fold();
+    wide.addEventListener('change', fold, { signal });
+  }
   if (compareFocusDestination === location.pathname + location.search) {
     const focusTarget =
       root.querySelector<HTMLElement>('[data-compare-input]:not(:disabled)') ??
@@ -353,6 +243,14 @@ function wireSynchronicityControls(root: HTMLElement, signal: AbortSignal): void
         if (signal.aborted) return;
         const matches = parseTimeQuery(raw, library.reignTitles ?? []);
         if (matches.length === 1) {
+          // 页面标了收录范围时，超出范围的年份就地提示，不进一张空白切片。
+          const [from, to] = (form.dataset.yearRange ?? '').split(',').map(Number);
+          if (Number.isInteger(from) && Number.isInteger(to) && (matches[0].year < from || matches[0].year > to)) {
+            if (status) {
+              status.textContent = `${formatYear(matches[0].year)} 超出本站事件收录范围（${formatYear(from)}—${formatYear(to)}），请输入这一范围内的年份或年号。`;
+            }
+            return;
+          }
           openSiteUrl(`/year/${matches[0].year}`);
           return;
         }

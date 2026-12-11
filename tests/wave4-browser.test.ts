@@ -113,7 +113,8 @@ test('Wave 4 作品、制度与问题导读切片端到端浏览器回归', { ti
     }
 
     await page.locator('.lt-home-paths').waitFor({ state: 'visible' });
-    assert.equal(await page.locator('.lt-home-paths .lt-home-path-card').count(), 4);
+    // 首页的问题切片与目录页同一种行式条目。
+    assert.equal(await page.locator('.lt-home-paths .lt-path-entry').count(), 4);
     const homeConceptsLink = page.locator('.lt-home-synchronicity-bar a[href="/concepts"][data-site-link]');
     const homePathsLink = page.locator('.lt-home-synchronicity-bar a[href="/paths"][data-site-link]');
     await homeConceptsLink.waitFor({ state: 'visible' });
@@ -121,7 +122,7 @@ test('Wave 4 作品、制度与问题导读切片端到端浏览器回归', { ti
     assert.match(await homeConceptsLink.innerText(), /制度与概念/);
     assert.match(await homePathsLink.innerText(), /问题切片/);
 
-    const firstHomePathLink = page.locator('.lt-home-paths .lt-home-path-card h3 a').first();
+    const firstHomePathLink = page.locator('.lt-home-paths .lt-path-entry h3 a').first();
     const firstHomePathHref = await firstHomePathLink.getAttribute('href');
     assert.ok(firstHomePathHref && firstHomePathHref.startsWith('/paths/'));
     await firstHomePathLink.click();
@@ -136,7 +137,7 @@ test('Wave 4 作品、制度与问题导读切片端到端浏览器回归', { ti
       paths: unknown[];
     };
     assert.ok(pathsData.paths.length >= 10);
-    assert.equal(await page.locator('.lt-path-card').count(), pathsData.paths.length);
+    assert.equal(await page.locator('.lt-path-entry').count(), pathsData.paths.length);
 
     await page.goto(`${origin}/paths/yifa-zhizheng`);
     await ready(page, '.lt-path-detail-page');

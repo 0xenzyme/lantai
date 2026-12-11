@@ -379,6 +379,18 @@ export function compileEraDetails(data: PipelineData, topics: Topic[], events: E
           .map((collection) => collection.id),
       ]),
     ];
+    // 断代详情页不加载人物库，事件相关人物的姓名随详情一起下发，页面上才不会露出编号。
+    const eventPeople = [
+      ...new Set(
+        eraEvents.flatMap((event) => [
+          ...(event.people ?? []),
+          ...(event.commanders ?? []).map((commander) => commander.id),
+        ]),
+      ),
+    ].flatMap((id) => {
+      const person = data.people.get(id);
+      return person ? [{ id, display: person.display || person.name }] : [];
+    });
     return {
       ...summaries.get(dynasty.id)!,
       ...annotate(
@@ -404,6 +416,7 @@ export function compileEraDetails(data: PipelineData, topics: Topic[], events: E
       otherPeople,
       people,
       events: eraEvents,
+      eventPeople,
       ...relatedReadingPaths(data, 'eras', dynasty.id),
       collections: collectionIds,
       collectionRecords: collectionSummaries.filter((collection) => collectionIds.includes(collection.id)),

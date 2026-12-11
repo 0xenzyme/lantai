@@ -1,16 +1,9 @@
 import type { ReadingPathDetail, ReadingPathStep, ReadingPathStepTarget, ReadingPathSummary } from '../types';
 import { pageBanner } from './banner';
-import { linkedParagraphs, linkedProse, sectionHeading, sourceList, studyBookmarkButton } from './components';
+import { detailMeta, linkedParagraphs, linkedProse, sourceList, studyBookmarkButton } from './components';
 import { loadPath, type SiteLibrary } from './data';
-import {
-  directoryUrl,
-  filterSummary,
-  invalidNotice,
-  pageRange,
-  pagination,
-  parseDirectoryQuery,
-  searchScore,
-} from './discovery-state';
+import { directoryFacetRow, directoryFrame } from './directory-frame';
+import { pageRange, parseDirectoryQuery, searchScore } from './discovery-state';
 import { escapeHtml } from './escape';
 import { icon } from './icons';
 
@@ -37,40 +30,38 @@ function comparePaths(left: ReadingPathSummary, right: ReadingPathSummary, sort:
   );
 }
 
-function pathDirectoryCard(path: ReadingPathSummary, view: string): string {
+/** 一条导读一行：标题下跟篇幅与标签，切入问题、内容概要各占一栏；卡片视图下折成一栏。目录页与首页共用。 */
+export function pathEntry(path: ReadingPathSummary): string {
   const href = `/paths/${encodeURIComponent(path.id)}`;
-  const tags = (path.tags ?? []).map((tag) => `<span class="lt-tag">${escapeHtml(tag)}</span>`).join('');
-  return `<article class="lt-path-card ${view === 'list' ? 'lt-path-card-row' : ''}">
-    <div class="lt-path-card-head">
-      <div class="lt-tags">
-        <span class="lt-tag lt-path-meta-tag">${path.stepCount} 步导读</span>
-        <span class="lt-tag lt-path-meta-tag">约 ${path.readingMinutes} 分钟</span>
-        ${tags}
-      </div>
-    </div>
-    <p class="lt-path-card-question">${escapeHtml(path.question)}</p>
-    <h3><a href="${href}" data-site-link>${escapeHtml(path.title)}</a></h3>
-    <p class="lt-card-summary">${linkedProse(path, 'summary', path.summary)}</p>
-    <footer class="lt-directory-card-footer lt-path-card-footer">
-      <a href="${href}" data-site-link>开始导读 ${icon('arrow-right')}</a>
-    </footer>
+  const tags = (path.tags ?? []).join('、');
+  return `<article class="lt-path-entry">
+    <div class="lt-path-entry-title"><h3><a href="${href}" data-site-link>${escapeHtml(path.title)}</a></h3><p>${path.stepCount} 步导读 · 约 ${path.readingMinutes} 分钟${tags ? ` · ${escapeHtml(tags)}` : ''}</p></div>
+    <p class="lt-path-entry-question">${escapeHtml(path.question)}</p>
+    <p class="lt-path-entry-intro">${linkedProse(path, 'summary', path.summary)}</p>
   </article>`;
 }
 
 export function pathsDirectory(library: SiteLibrary, search: string): string {
   const paths = library.paths ?? [];
+  const stepOptions = [...new Set(paths.map((path) => path.stepCount))].sort((left, right) => left - right);
   const state = parseDirectoryQuery(
     search,
     {
+      steps: { values: stepOptions.map(String) },
       sort: { values: ['featured', 'minutes', 'name'] },
       view: { values: ['grid', 'list'] },
     },
-    { sort: 'featured', view: 'grid' },
+    { sort: 'featured', view: 'list' },
   );
-
-  const filtered = paths
-    .map((path) => ({ path, score: state.q ? pathSearchScore(path, state.q) : 0 }))
-    .filter(({ score }) => score >= 0)
+  const steps = state.values.steps ? Number(state.values.steps) : undefined;
+  const searched = paths
+    .map((path) => ({ path, score: pathSearchScore(path, state.q) }))
+    .filter(({ score }) => score >= 0);
+  // 步数的计数取自已命中关键词的导读：换了关键词，各档的数字跟着变。
+  const stepCounts = new Map<number, number>();
+  for (const { path } of searched) stepCounts.set(path.stepCount, (stepCounts.get(path.stepCount) ?? 0) + 1);
+  const filtered = searched
+    .filter(({ path }) => !steps || path.stepCount === steps)
     .sort((left, right) => {
       if (state.q && left.score !== right.score) return left.score - right.score;
       return comparePaths(left.path, right.path, state.sort);
@@ -80,56 +71,39 @@ export function pathsDirectory(library: SiteLibrary, search: string): string {
   const perPage = 24;
   const { start, end } = pageRange(filtered.length, state, perPage);
   const pageItems = filtered.slice(start, end);
-  const summary = filterSummary(state);
-  const sortOptions: Array<[string, string]> = [
-    ['featured', '编辑推荐'],
-    ['minutes', '阅读时长'],
-    ['name', '标题排序'],
-  ];
-
-  const searchFormHtml = `<form class="lt-directory-search" action="/paths" method="get" role="search" data-native-form>
-    <label for="directory-query">检索问题切片</label>
-    <div>
-      <input id="directory-query" name="q" type="search" value="${escapeHtml(state.q)}" placeholder="搜索历史问题、人物、制度或时代关键词……" />
-      <input type="hidden" name="sort" value="${escapeHtml(state.sort)}" />
-      <input type="hidden" name="view" value="${escapeHtml(state.view)}" />
-      <button type="submit" class="lt-button">检索</button>
-    </div>
-  </form>`;
-
-  const emptyState =
-    filtered.length === 0
-      ? `<section class="lt-empty-results"><h2>没有符合当前条件的问题切片</h2><p>可以清除关键词查看全部导读路径。</p><a class="lt-button" href="/paths" data-site-link>重置筛选</a></section>`
-      : pageItems.length === 0
-        ? `<section class="lt-empty-results"><h2>这一页没有结果</h2><p>当前共有 ${filtered.length} 条问题切片，请求的第 ${state.page} 页超出范围。</p><a class="lt-button" href="${escapeHtml(directoryUrl('/paths', state, { page: 1 }))}" data-site-link>回到第 1 页</a></section>`
-        : '';
-
-  return `<main class="lt-page lt-directory-page lt-paths-directory-page" id="main-content" tabindex="-1">
-    ${pageBanner({
-      image: 'paths',
-      title: '问题切片导读',
-      subtitle: '以一个具体的历史问题切入，沿着 3 至 5 个相互勾连的节点串联列传、纪事、共时切片与制度脉络。',
-      breadcrumb: `<p class="lt-page-banner-breadcrumb"><a href="/" data-site-link>兰台</a> / 问题切片</p>`,
-      body: searchFormHtml,
-    })}
-    ${invalidNotice(state)}
-    <div class="lt-directory-toolbar">
-      <p aria-live="polite"><strong>${filtered.length}</strong> 条问题切片${summary ? ` · ${summary}` : ''}</p>
-      <label>排序<select data-directory-param="sort">${sortOptions
-        .map(
-          ([value, label]) =>
-            `<option value="${escapeHtml(value)}" ${state.sort === value ? 'selected' : ''}>${escapeHtml(label)}</option>`,
-        )
-        .join('')}</select></label>
-      <label>视图<select data-directory-param="view">
-        <option value="grid" ${state.view === 'grid' ? 'selected' : ''}>卡片</option>
-        <option value="list" ${state.view === 'list' ? 'selected' : ''}>列表</option>
-      </select></label>
-      <a href="/paths" data-site-link>重置</a>
-    </div>
-    ${emptyState || `<h2 class="sr-only">检索结果</h2><div class="lt-paths-grid ${state.view === 'list' ? 'is-list' : ''}">${pageItems.map((path) => pathDirectoryCard(path, state.view)).join('')}</div>`}
-    ${pagination('/paths', state, filtered.length, perPage)}
-  </main>`;
+  const grid = state.view === 'grid';
+  const results = pageItems.length
+    ? `<div class="lt-path-roster ${grid ? 'lt-path-roster-grid' : 'lt-path-roster-list'}">${grid ? '' : '<div class="lt-path-roster-columns" aria-hidden="true"><span>问题切片</span><span>切入问题</span><span>内容概要</span></div>'}${pageItems.map(pathEntry).join('')}</div>`
+    : '';
+  return directoryFrame({
+    kind: 'paths',
+    title: '问题切片导读',
+    caption: `${paths.length} 条问题切片 · 每条 3 至 5 步`,
+    placeholder: '搜索历史问题、人物、制度或时代关键词',
+    state,
+    filters: directoryFacetRow({
+      path: '/paths',
+      key: 'steps',
+      label: '步数',
+      state,
+      compact: true,
+      choices: [
+        { id: '', label: '全部', count: searched.length },
+        ...stepOptions.map((count) => ({ id: String(count), label: `${count} 步`, count: stepCounts.get(count) ?? 0 })),
+      ],
+    }),
+    active: [steps ? `${steps} 步` : '', state.q && `“${state.q}”`].filter((label): label is string => Boolean(label)),
+    count: filtered.length,
+    unit: '条问题切片',
+    sortOptions: [
+      ['featured', '编辑推荐'],
+      ['minutes', '阅读时长'],
+      ['name', '标题排序'],
+    ],
+    listLabel: '导读',
+    results,
+    perPage,
+  });
 }
 
 const TARGET_KIND_LABELS: Record<ReadingPathStepTarget['kind'], string> = {
@@ -147,11 +121,11 @@ function stepTargetLink(target: ReadingPathStepTarget): string {
   const kindLabel = TARGET_KIND_LABELS[target.kind];
   if (target.kind === 'person') {
     const id = target.id ?? '';
-    return `<a class="lt-button lt-path-step-target" href="/people/${encodeURIComponent(id)}" data-entity-kind="person" data-entity-id="${escapeHtml(id)}"><span>${label}</span>${icon('arrow-right')}</a>`;
+    return `<a class="lt-path-step-target" href="/people/${encodeURIComponent(id)}" data-entity-kind="person" data-entity-id="${escapeHtml(id)}"><span>${label}</span>${icon('arrow-right')}</a>`;
   }
   if (target.kind === 'event') {
     const id = target.id ?? '';
-    return `<a class="lt-button lt-path-step-target" href="/events/${encodeURIComponent(id)}" data-entity-kind="event" data-entity-id="${escapeHtml(id)}"><span>${label}</span>${icon('arrow-right')}</a>`;
+    return `<a class="lt-path-step-target" href="/events/${encodeURIComponent(id)}" data-entity-kind="event" data-entity-id="${escapeHtml(id)}"><span>${label}</span>${icon('arrow-right')}</a>`;
   }
   let href = '/';
   if (target.kind === 'year') {
@@ -166,7 +140,7 @@ function stepTargetLink(target: ReadingPathStepTarget): string {
     const people = (target.people ?? []).filter(Boolean).map((id) => encodeURIComponent(id));
     href = people.length ? `/compare?people=${people.join(',')}` : '/compare';
   }
-  return `<a class="lt-button lt-path-step-target" href="${href}" data-site-link aria-label="${escapeHtml(`${kindLabel}：${target.label}`)}"><span>${label}</span>${icon('arrow-right')}</a>`;
+  return `<a class="lt-path-step-target" href="${href}" data-site-link aria-label="${escapeHtml(`${kindLabel}：${target.label}`)}"><span>${label}</span>${icon('arrow-right')}</a>`;
 }
 
 function renderPathStep(step: ReadingPathStep, path: ReadingPathDetail): string {
@@ -174,44 +148,33 @@ function renderPathStep(step: ReadingPathStep, path: ReadingPathDetail): string 
     ? `<blockquote class="lt-path-quote"><p>${escapeHtml(step.quote)}</p>${step.quoteSource ? `<cite>${escapeHtml(step.quoteSource)}</cite>` : ''}</blockquote>`
     : '';
   return `<li class="lt-path-step-card" id="path-step-${step.order}" data-step-order="${step.order}">
-    <div class="lt-path-step-rail">
-      <span class="lt-path-step-order" aria-hidden="true">${String(step.order).padStart(2, '0')}</span>
-      <span class="lt-tag lt-path-step-kind">${escapeHtml(TARGET_KIND_LABELS[step.target.kind])}</span>
-    </div>
+    <p class="lt-path-step-rail"><span class="lt-path-step-order" aria-hidden="true">${String(step.order).padStart(2, '0')}</span><span class="lt-path-step-kind">${escapeHtml(TARGET_KIND_LABELS[step.target.kind])}</span></p>
     <div class="lt-path-step-body">
       <h3>${escapeHtml(step.title)}</h3>
       <p class="lt-path-step-summary">${linkedProse(path, `step:${step.order}`, step.summary)}</p>
       ${quoteHtml}
-      <div class="lt-path-step-actions">
-        ${stepTargetLink(step.target)}
-      </div>
+      <p class="lt-path-step-actions">${stepTargetLink(step.target)}</p>
     </div>
   </li>`;
 }
 
 export function renderPathDetail(path: ReadingPathDetail, _library: SiteLibrary): string {
   const steps = path.steps.slice().sort((left, right) => left.order - right.order);
-  const tags = (path.tags ?? []).map((tag) => `<span class="lt-tag">${escapeHtml(tag)}</span>`).join('');
+  const tags = (path.tags ?? []).join('、');
   const hero = pageBanner({
     image: 'paths',
     title: path.title,
     subtitle: path.question,
     breadcrumb: `<div class="lt-detail-breadcrumb"><a class="lt-detail-return" href="/paths" data-return-fallback="/paths">← 返回问题切片</a><nav aria-label="面包屑"><ol><li><a href="/" data-site-link>首页</a></li><li><a href="/paths" data-site-link>问题切片</a></li><li aria-current="page">${escapeHtml(path.title)}</li></ol></nav></div>`,
-    body: `<div class="lt-path-hero-meta">
-      <div class="lt-tags">
-        <span class="lt-tag">${steps.length} 步导读</span>
-        <span class="lt-tag">约 ${path.readingMinutes} 分钟阅读</span>
-        ${tags}
-      </div>
-      <div class="lt-study-hero-actions">${studyBookmarkButton({
-        kind: 'path',
-        id: path.id,
-        title: path.title,
-        href: `/paths/${encodeURIComponent(path.id)}`,
-        subtitle: path.question,
-      })}</div>
-    </div>`,
-    tone: 'paper',
+    body: detailMeta([`${steps.length} 步导读`, `约 ${path.readingMinutes} 分钟`, tags]),
+    actions: studyBookmarkButton({
+      kind: 'path',
+      id: path.id,
+      title: path.title,
+      href: `/paths/${encodeURIComponent(path.id)}`,
+      subtitle: path.question,
+    }),
+    compact: true,
   });
 
   const bodyParagraphs = (path.body ?? '')
@@ -219,67 +182,24 @@ export function renderPathDetail(path: ReadingPathDetail, _library: SiteLibrary)
     .map((text) => text.trim())
     .filter(Boolean);
 
-  const overviewSection = `<section class="lt-section lt-detail-card lt-path-overview-section" aria-labelledby="path-overview-title">
-    ${sectionHeading('导读概览', { id: 'path-overview-title' })}
-    <p class="lt-prose lt-path-lead">${linkedProse(path, 'summary', path.summary)}</p>
-    ${linkedParagraphs(bodyParagraphs, path.proseLinks?.body)
+  return `<main class="lt-page lt-path-detail-page lt-detail-page" id="main-content" tabindex="-1" data-study-footprint-bucket="paths" data-study-footprint-id="${escapeHtml(path.id)}">
+    <div class="lt-path-hero">${hero}</div>
+    <section class="lt-section lt-path-overview-section" aria-labelledby="path-overview-title"><h2 id="path-overview-title" class="sr-only">导读概览</h2><p class="lt-prose lt-path-lead">${linkedProse(path, 'summary', path.summary)}</p>${linkedParagraphs(
+      bodyParagraphs,
+      path.proseLinks?.body,
+    )
       .map((paragraph) => `<p class="lt-prose">${paragraph}</p>`)
-      .join('')}
-  </section>`;
-
-  const tocSection = steps.length
-    ? `<nav class="lt-section lt-detail-card lt-path-toc" aria-label="导读步骤进度">
-        ${sectionHeading('导读路线目录', {
-          id: 'path-toc-title',
-          description: `共 ${steps.length} 步，点击可快速定位对应节点。`,
-        })}
-        <ol class="lt-path-toc-list">
-          ${steps
-            .map(
-              (step) =>
-                `<li><a href="#path-step-${step.order}"><span class="lt-path-toc-order">${String(step.order).padStart(2, '0')}</span><span>${escapeHtml(step.title)}</span></a></li>`,
-            )
-            .join('')}
-        </ol>
-      </nav>`
-    : '';
-
-  const stepsSection = `<section class="lt-section lt-path-steps-section" aria-labelledby="path-steps-title">
-    ${sectionHeading('分步精读', { id: 'path-steps-title' })}
-    <ol class="lt-path-steps">${steps.map((step) => renderPathStep(step, path)).join('')}</ol>
-  </section>`;
-
-  const nextSection = path.next?.length
-    ? `<section class="lt-section lt-detail-card lt-path-next-section" aria-labelledby="path-next-title">
-        ${sectionHeading('延伸阅读', {
-          id: 'path-next-title',
-          description: '继续沿着时间切片、相关纪事或人物对照展开延伸阅读。',
-        })}
-        <div class="lt-path-next-list">
-          ${path.next
-            .map(
-              (item) =>
-                `<a class="lt-path-next-link" href="${escapeHtml(item.href)}" data-site-link><span>${escapeHtml(item.label)}</span>${icon('arrow-up-right')}</a>`,
-            )
-            .join('')}
-        </div>
-      </section>`
-    : '';
-
-  const sourcesSection = `<section class="lt-section lt-detail-card lt-path-sources-section" aria-labelledby="path-sources-title">
-    ${sectionHeading('正史出处', { id: 'path-sources-title' })}
-    ${sourceList(path.sources)}
-  </section>`;
-
-  return `<main class="lt-page lt-path-detail-page" id="main-content" tabindex="-1" data-study-footprint-bucket="paths" data-study-footprint-id="${escapeHtml(path.id)}">
-    <div class="lt-path-hero lt-detail-hero">${hero}</div>
-    <div class="lt-path-detail-stack">
-      ${overviewSection}
-      ${tocSection}
-      ${stepsSection}
-      ${nextSection}
-      ${sourcesSection}
-    </div>
+      .join('')}</section>
+    <section class="lt-section lt-path-steps-section" aria-labelledby="path-steps-title"><h2 id="path-steps-title">分步精读</h2><nav class="lt-path-toc" aria-label="导读步骤进度"><span class="lt-path-toc-label">路线</span><ol class="lt-path-toc-list">${steps
+      .map(
+        (step) =>
+          `<li><a href="#path-step-${step.order}"><span class="lt-path-toc-order">${String(step.order).padStart(2, '0')}</span><span>${escapeHtml(step.title)}</span></a></li>`,
+      )
+      .join(
+        '',
+      )}</ol></nav><ol class="lt-path-steps">${steps.map((step) => renderPathStep(step, path)).join('')}</ol></section>
+    ${path.next?.length ? `<section class="lt-section lt-path-next-section" aria-labelledby="path-next-title"><h2 id="path-next-title">延伸阅读</h2><p class="lt-path-next-list">${path.next.map((item) => `<a class="lt-path-next-link" href="${escapeHtml(item.href)}" data-site-link><span>${escapeHtml(item.label)}</span>${icon('arrow-up-right')}</a>`).join('')}</p></section>` : ''}
+    <section class="lt-section lt-path-sources-section" aria-labelledby="path-sources-title"><h2 id="path-sources-title">正史出处</h2>${sourceList(path.sources)}</section>
   </main>`;
 }
 
