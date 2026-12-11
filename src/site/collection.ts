@@ -356,7 +356,8 @@ function timelineChart(collection: CollectionDetail, members: CollectionMemberRe
   const bounds = collectionTimelineBounds(collection);
   if (!bounds) return '<p class="lt-empty">成员缺少可定位的年份。</p>';
   const position = (year: number) => ((year - bounds.from) / (bounds.to - bounds.from || 1)) * 100;
-  // 朝代底带和本系列纪事只画在生卒范围以内，生命线才和它们对得上。
+  // 朝代底带和本系列纪事只画在生卒范围以内，生命线才和它们对得上；
+  // 范围外的纪事不设图钉也不进图例，仍在「相关纪事」里列出。
   // 朝代索引是可选数据、可能晚一步才到，年份区间优先取随目录一起到的朝代表。
   const eras = (collection.dynasties ?? [])
     .map((id) => library.catalog?.dynasties?.find((era) => era.id === id) ?? library.eras.find((era) => era.id === id))
@@ -364,7 +365,7 @@ function timelineChart(collection: CollectionDetail, members: CollectionMemberRe
     .map((era) => ({ name: era.name, from: Math.max(era.from, bounds.from), to: Math.min(era.to, bounds.to) }))
     .filter((era) => era.to > era.from);
   const marks = collection.eventRecords
-    .filter((event) => event.year !== undefined)
+    .filter((event) => event.year !== undefined && event.year >= bounds.from && event.year <= bounds.to)
     .slice()
     .sort((left, right) => left.year! - right.year!);
   return `<figure class="lt-member-timeline" aria-labelledby="member-timeline-caption"><figcaption id="member-timeline-caption">生卒年跨 ${formatYear(bounds.from, 'exact', false)}—${formatYear(bounds.to, 'exact', false)} 年；虚线框为约略，点线框为异说。</figcaption><div class="lt-timeline-chart${marks.length ? ' lt-timeline-chart-with-events' : ''}" aria-hidden="true"><div class="lt-timeline-eras">${eras.map((era) => `<span style="left:${position(era.from)}%;width:${position(era.to) - position(era.from)}%">${escapeHtml(era.name)}</span>`).join('')}</div><div class="lt-timeline-axis">${timelineTicks(

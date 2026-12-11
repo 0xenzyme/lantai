@@ -140,6 +140,54 @@ test('M5 跨时代范围覆盖朱熹并保留未知、BCE 和日期精度', () =
   assert.doesNotMatch(html, /from=-560|to=-90/);
 });
 
+test('群像年表的纪事图钉只取生卒范围以内的事件，图例与图钉一一对应', () => {
+  // 这个群像的生卒范围是前 604—1253 年（含留白）。范围外的纪事画不进图里，不设图钉、不进图例。
+  const spread: CollectionDetail = {
+    ...realCollection,
+    eventRecords: [
+      event({ id: 'after-range', year: 1300 }),
+      event({ id: 'before-range', year: -700 }),
+      event({ id: 'inside-range', year: 0 }),
+    ],
+  };
+  const html = renderCollectionDetail(spread, library, resolveCollectionView(spread, '?tab=timeline'));
+  const pinned = /<div class="lt-timeline-events">([\s\S]*?)<\/div><\/div>/.exec(html)?.[1] ?? '';
+  assert.equal((pinned.match(/<span style="left:/g) ?? []).length, 1);
+  const legend = /<ul class="lt-timeline-legend">([\s\S]*?)<\/ul>/.exec(html)?.[1] ?? '';
+  assert.equal((legend.match(/<li>/g) ?? []).length, 1);
+  assert.match(legend, /inside-range/);
+  assert.doesNotMatch(legend, /before-range|after-range/);
+  // 范围外的纪事仍在「相关纪事」里列出。
+  const listed = renderCollectionDetail(spread, library, resolveCollectionView(spread, '?tab=events'));
+  for (const id of ['before-range', 'inside-range', 'after-range']) assert.ok(listed.includes(`>${id}</a>`));
+});
+
+test('已发布群像的纪事图钉都落在生卒范围以内', () => {
+  const index = JSON.parse(readFileSync('public/data/collections.json', 'utf8')) as Array<{ id: string }>;
+  let pins = 0;
+  for (const entry of index) {
+    const id = entry.id;
+    const collection = JSON.parse(readFileSync(`public/data/collections/${id}.json`, 'utf8')) as CollectionDetail;
+    const html = renderCollectionDetail(collection, library, resolveCollectionView(collection, '?tab=timeline'));
+    const pinned = /<div class="lt-timeline-events">([\s\S]*?)<\/div><\/div>/.exec(html)?.[1] ?? '';
+    const lefts = [...pinned.matchAll(/left:(-?[\d.]+)%/g)].map((match) => Number(match[1]));
+    for (const left of lefts) assert.ok(left >= 0 && left <= 100, `${id} 的纪事图钉落在图外：${left}%`);
+    const legend = /<ul class="lt-timeline-legend">([\s\S]*?)<\/ul>/.exec(html)?.[1] ?? '';
+    assert.equal((legend.match(/<li>/g) ?? []).length, lefts.length, `${id} 的图例与图钉不对应`);
+    pins += lefts.length;
+  }
+  // 古代农学家的《齐民要术》（544）远在成员生卒 1271—1633 年之外，其余纪事照常画出。
+  const agronomists = JSON.parse(
+    readFileSync('public/data/collections/gudai-nongxuejia.json', 'utf8'),
+  ) as CollectionDetail;
+  assert.ok(agronomists.eventRecords.some((record) => record.year === 544));
+  const html = renderCollectionDetail(agronomists, library, resolveCollectionView(agronomists, '?tab=timeline'));
+  const legend = /<ul class="lt-timeline-legend">([\s\S]*?)<\/ul>/.exec(html)?.[1] ?? '';
+  assert.doesNotMatch(legend, /齐民要术/);
+  assert.match(legend, /农政全书/);
+  assert.ok(pins > 0);
+});
+
 test('M5 tab/defaultView/member 由 Collection 契约驱动，非法参数明确回退', () => {
   const state = resolveCollectionView(realCollection, '?tab=bad&member=bad&relation=bad');
   assert.equal(state.tab, 'overview');
