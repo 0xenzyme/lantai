@@ -10,7 +10,7 @@ scale: war
 importance: 3
 year: 279
 yearAccuracy: exact
-yearNote: 《晋书·武帝纪》：咸宁五年十一月大举伐吴，遣六路大军二十余万；十一月约当公历 279 年 12 月前后（通史口径作 279 年 11 月出令）。
+yearNote: 《晋书·武帝纪》：咸宁五年十一月大举伐吴，遣六路大军二十余万；十一月约当公历 279 年 12 月前后（通史作 279 年 11 月出令）。
 endYear: 280
 endYearAccuracy: exact
 endYearNote: 太康元年三月壬寅（280 年 5 月 1 日）王濬舟师入建邺石头，孙皓面缚舆榇出降，吴亡，改元太康大赦。

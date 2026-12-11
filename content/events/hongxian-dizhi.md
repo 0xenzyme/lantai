@@ -8,7 +8,7 @@ catalogs:
 importance: 3
 year: 1915
 yearAccuracy: exact
-yearNote: 1915年12月袁世凯下令以1916年为洪宪元年，1916年3月22日取消帝制；称帝与取消帝制的具体日期为通史口径，《中国大百科全书》条目元数据仅见1915年
+yearNote: 1915年12月袁世凯下令以1916年为洪宪元年，1916年3月22日取消帝制；具体日期从通史，《中国大百科全书》条目仅记 1915 年。
 endYear: 1916
 endYearAccuracy: exact
 placeIds:

@@ -8,7 +8,7 @@ catalogs:
 importance: 3
 year: 1260
 yearAccuracy: exact
-yearNote: 中统元年（1260）世祖立十路宣抚司（元史·世祖纪：乙未，立十路宣抚司，史天泽为河南宣抚使），行省之制权舆于此；至元间诸行中书省寖成定制，通以世祖后期约1280年为定型之世（endYear approx）。
+yearNote: 中统元年（1260）世祖立十路宣抚司（元史·世祖纪：乙未，立十路宣抚司，史天泽为河南宣抚使），行省之制权舆于此；至元间诸行中书省寖成定制，通以世祖后期约1280年为定型之世。
 endYear: 1280
 endYearAccuracy: approx
 endYearNote: 至元间行中书省由权设而定制，通以世祖后期约1280年为定型之世，系约数。

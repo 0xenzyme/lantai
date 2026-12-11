@@ -9,7 +9,7 @@ catalogs:
 importance: 2
 year: 1287
 yearAccuracy: exact
-yearNote: 至元二十四年夏四月起兵。世祖自将讨平见于成宗本纪对这一年的追述。续资作纳颜。合丹后事不并入。
+yearNote: 至元二十四年夏四月起兵。世祖自将讨平见于成宗本纪对这一年的追述。续资作纳颜。
 placeIds:
   - beijing
 polity:
@@ -38,4 +38,4 @@ sources:
     kind: modern
 ---
 
-至元二十四年四月，诸王乃颜反，世祖自将讨平。此后合丹再叛，不并入本条。续资把乃颜译作纳颜。
+至元二十四年四月，诸王乃颜反，世祖自将讨平。续资把乃颜译作纳颜。

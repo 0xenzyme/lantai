@@ -8,7 +8,7 @@ catalogs:
 importance: 3
 year: 1368
 yearAccuracy: exact
-yearNote: 至正二十八年、洪武元年正月乙亥。续资标题写一三六八年。八月徐达入大都已发布为 dadu-xianluo，不并入本条。
+yearNote: 至正二十八年、洪武元年正月乙亥。续资标题写一三六八年。八月徐达入大都，另见「大都陷落」。
 placeIds:
   - nanjing
 polity:
@@ -36,4 +36,4 @@ sources:
     kind: classic
 ---
 
-至正二十八年正月乙亥，朱元璋即皇帝位，定国号曰明，建元洪武。明朝从这一天开始。大都陷落另有已发布条目，不并入本条。
+至正二十八年正月乙亥，朱元璋即皇帝位，定国号曰明，建元洪武。明朝从这一天开始。

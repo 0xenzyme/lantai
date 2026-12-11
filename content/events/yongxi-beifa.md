@@ -10,7 +10,7 @@ scale: campaign
 importance: 2
 year: 986
 yearAccuracy: exact
-yearNote: 雍熙三年正月庚寅出师，二月潘美、杨业出雁门，五月庚午岐沟关溃败，同月杨业被擒。都在986。同年结束，不写 endYear。辽史记杨继业死于七月，不改年。
+yearNote: 雍熙三年正月庚寅出师，二月潘美、杨业出雁门，五月庚午岐沟关溃败，同月杨业被擒。都在986。辽史记杨继业死于七月。
 place: 幽州
 belligerents:
   - song

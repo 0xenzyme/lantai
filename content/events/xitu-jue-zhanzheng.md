@@ -11,7 +11,7 @@ scale: war
 importance: 3
 year: 655
 yearAccuracy: approx
-yearNote: 战争始于 655 年前后，决定性击败阿史那贺鲁在 657 年；此处以战争起点建档，单场决战可另行拆录。
+yearNote: 战争始于 655 年前后，决定性击败阿史那贺鲁在 657 年。
 endYear: 657
 endYearAccuracy: exact
 belligerents:
@@ -35,4 +35,4 @@ sources:
     kind: classic
 ---
 
-655 至 657 年前后，唐持续对西突厥用兵，最终由苏定方击败并俘获阿史那贺鲁，西域局势被重新组织。战争起点按约略年份记录，决定性胜利取 657 年；不把单次追击另列为重复实体。
+655 至 657 年前后，唐持续对西突厥用兵，最终由苏定方击败并俘获阿史那贺鲁，西域局势被重新组织。

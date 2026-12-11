@@ -9,7 +9,7 @@ catalogs:
 importance: 2
 year: 1214
 yearAccuracy: exact
-yearNote: 金史宣宗本纪系贞祐二年（1214）五月迁都汴京；明年五月中都陷于蒙古。本实体取迁都之年。
+yearNote: 金史宣宗本纪系贞祐二年（1214）五月迁都汴京；明年五月中都陷于蒙古。
 place: 汴京
 placeNow: 今河南开封
 polity:

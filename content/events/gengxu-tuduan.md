@@ -8,7 +8,7 @@ catalogs:
 importance: 3
 year: 364
 yearAccuracy: exact
-yearNote: 《晋书·哀帝纪》：兴宁二年（364）三月庚戌朔，大阅户人，严法禁，称为庚戌制。year 取中国纪年 364（兴宁二年）。
+yearNote: 《晋书·哀帝纪》：兴宁二年（364）三月庚戌朔，大阅户人，严法禁，称为庚戌制。年份按中国纪年计，为 364 年（兴宁二年）。
 place: 东晋全境（侨州郡县所在）
 placeNow: 东晋辖境（长江中下游为主）
 polity:

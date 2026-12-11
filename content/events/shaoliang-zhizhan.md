@@ -9,7 +9,7 @@ scale: battle
 importance: 1
 year: -362
 yearAccuracy: exact
-yearNote: 秦本纪献公二十三年『與魏晉戰少梁,虜其將公孫痤』(本地已核);魏世家惠王九年『與秦戰少梁,虜我將公孫痤,取龐』(本地已核);两系年换算同为前362,互证 exact。
+yearNote: 秦本纪献公二十三年『與魏晉戰少梁,虜其將公孫痤』;魏世家惠王九年『與秦戰少梁,虜我將公孫痤,取龐』;两系年换算同为前362,两书互证。
 place: 少梁
 placeNow: 陕西韩城西南
 belligerents:

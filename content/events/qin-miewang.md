@@ -9,7 +9,7 @@ catalogs:
 importance: 3
 year: -207
 yearAccuracy: exact
-yearNote: 子婴出降，《史记》纪月为汉元年十月（秦历岁首），约当公历前207年末；旧史系年或作前206年，本条取通行的秦亡年前207。
+yearNote: 子婴出降，《史记》纪月为汉元年十月（秦历岁首），约当公历前207年末；旧史系年或作前206年，此处取通行的秦亡年前207。
 place: 轵道（霸上附近）
 placeNow: 今陕西省西安市东北
 polity:

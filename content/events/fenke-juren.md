@@ -8,7 +8,7 @@ catalogs:
 importance: 2
 year: 598
 yearAccuracy: exact
-yearNote: 以开皇十八年（598）二科举人诏为锚，据《隋書》卷二 高祖紀下；开皇七年（587）已制诸州岁贡三人，据《隋書》卷一 高祖紀上。
+yearNote: 起于开皇十八年（598）二科举人诏，据《隋書》卷二 高祖紀下；开皇七年（587）已制诸州岁贡三人，据《隋書》卷一 高祖紀上。
 polity:
   - sui
 people:

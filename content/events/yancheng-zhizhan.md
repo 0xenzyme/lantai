@@ -10,7 +10,7 @@ scale: battle
 importance: 2
 year: 1140
 yearAccuracy: exact
-yearNote: 绍兴十年七月己酉。同月壬戌班师。battle 不写 endYear。不与十二月赐死合成一条。
+yearNote: 绍兴十年七月己酉。同月壬戌班师。
 place: 郾城
 belligerents:
   - song

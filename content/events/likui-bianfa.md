@@ -11,7 +11,7 @@ yearAccuracy: approx
 yearNote: 变法起讫史无明文：学界通说以魏文侯即位（前445）任用李悝为起点，约前400渐次定型；《史记·平準書》作「魏用李克，盡地力，為彊君」，李克/李悝名称之辨是学术公案。《法经》为成文法典之祖。
 endYear: -400
 endYearAccuracy: approx
-endYearNote: 终年据：变法起讫史无明文：学界通说以魏文侯即位（前445）任用李悝为起点，约前400渐次定型；《史记·平準書》作「魏用李克，盡地
+endYearNote: 变法起讫史无明文，学界通说约前400年渐次定型。
 polity:
   - wei-zhanguo
 people:

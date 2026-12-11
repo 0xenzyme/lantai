@@ -10,7 +10,7 @@ scale: campaign
 importance: 2
 year: 955
 yearAccuracy: exact
-yearNote: 显德二年五月戊辰朔王景自散关趣秦州（通鉴卷292），闰九月黄花谷破蜀兵、秦阶成相继降，十一月戊申克凤州，四州皆下；首尾均在显德二年，公历亦在955年内，故不写 endYear。
+yearNote: 显德二年五月戊辰朔王景自散关趣秦州（通鉴卷292），闰九月黄花谷破蜀兵、秦阶成相继降，十一月戊申克凤州，四州皆下；首尾均在显德二年，公历亦在955年内。
 place: 秦州
 placeNow: 甘肃天水
 belligerents:

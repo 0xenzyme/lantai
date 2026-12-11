@@ -10,7 +10,7 @@ scale: war
 importance: 3
 year: 588
 yearAccuracy: exact
-yearNote: 开皇八年（588）十月誓师多路南下，九年（589）正月贺若弼、韩擒虎渡江入建康；旧专题条目以 589 年为锚。
+yearNote: 开皇八年（588）十月誓师多路南下，九年（589）正月贺若弼、韩擒虎渡江入建康。
 endYear: 589
 endYearAccuracy: exact
 placeIds:

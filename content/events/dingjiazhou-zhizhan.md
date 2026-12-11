@@ -10,7 +10,7 @@ scale: battle
 importance: 2
 year: 1275
 yearAccuracy: exact
-yearNote: 德祐元年二月庚申。battle 不写 endYear。已在1271年改国号之后。
+yearNote: 德祐元年二月庚申。
 place: 丁家洲
 belligerents:
   - song

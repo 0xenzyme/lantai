@@ -8,7 +8,7 @@ catalogs:
 importance: 2
 year: 978
 yearAccuracy: exact
-yearNote: 太平兴国三年五月乙酉钱俶献两浙。五月在978年。点事件，不写 endYear。
+yearNote: 太平兴国三年五月乙酉钱俶献两浙。五月在978年。
 place: 杭州
 polity:
   - song

@@ -8,7 +8,7 @@ catalogs:
 importance: 3
 year: 1142
 yearAccuracy: exact
-yearNote: 宋绍兴十一年十二月二十九日，即公历 1142 年 1 月。绍兴和议立盟在十一年十一月，赐死在其后之除夕，不并作 1141。
+yearNote: 宋绍兴十一年十二月二十九日，即公历 1142 年 1 月。绍兴和议立盟在十一年十一月，赐死在其后之除夕。
 place: 临安
 placeNow: 今浙江杭州
 polity:

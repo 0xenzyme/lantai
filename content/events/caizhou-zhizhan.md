@@ -10,7 +10,7 @@ scale: battle
 importance: 3
 year: 1234
 yearAccuracy: exact
-yearNote: 孟珙以兵粮来助在金天兴二年十一月。城破在天兴三年正月。本条取城破年。
+yearNote: 孟珙以兵粮来助在金天兴二年十一月。城破在天兴三年正月，系于城破之年。
 place: 蔡州
 belligerents:
   - mongol

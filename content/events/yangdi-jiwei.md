@@ -8,7 +8,7 @@ catalogs:
 importance: 2
 year: 604
 yearAccuracy: exact
-yearNote: 仁寿四年七月，文帝崩于大宝殿，杨广即皇帝位；七月折公历为 604 年 8 月。旧说作同年十一月，误，轴年以七月即位为准。
+yearNote: 仁寿四年七月，文帝崩于大宝殿，杨广即皇帝位；七月折公历为 604 年 8 月。旧说作同年十一月，误；年份以七月即位为准。
 polity:
   - sui
 people:

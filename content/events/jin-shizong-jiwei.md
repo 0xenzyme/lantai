@@ -9,7 +9,7 @@ catalogs:
 importance: 2
 year: 1161
 yearAccuracy: exact
-yearNote: 金史世宗本纪系正隆六年（1161）十月即位于辽阳，改元大定；十二月入中都。完颜亮之被弑在同年十一月，本实体记即位一端。
+yearNote: 金史世宗本纪系正隆六年（1161）十月即位于辽阳，改元大定；十二月入中都。完颜亮之被弑在同年十一月。
 polity:
   - jin-chao
 people:

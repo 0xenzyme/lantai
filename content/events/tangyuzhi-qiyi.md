@@ -9,10 +9,10 @@ catalogs:
 importance: 1
 year: 485
 yearAccuracy: approx
-yearNote: 《南齐书·武帝纪》系于永明四年（486）正月“反”；卷四四《豫章文献王传》称三年冬（485）已聚党起事，取 485 为起。
+yearNote: 《南齐书·武帝纪》系于永明四年（486）正月“反”；卷四四《豫章文献王传》称三年冬（485）已聚党起事，起点取 485 年。
 endYear: 486
 endYearAccuracy: approx
-endYearNote: 败亡年份同上口径（486）。
+endYearNote: 败亡在永明四年（486）。
 place: 富阳
 placeNow: 今浙江杭州富阳区
 polity:

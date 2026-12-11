@@ -8,7 +8,7 @@ catalogs:
 importance: 2
 year: 1571
 yearAccuracy: exact
-yearNote: 隆庆五年三月己丑。把汉那吉降在前一年冬，不单独立条。
+yearNote: 隆庆五年三月己丑。把汉那吉降在前一年冬。
 placeIds:
   - beijing
 polity:
@@ -32,4 +32,4 @@ sources:
     kind: classic
 ---
 
-隆庆五年三月己丑，封俺答为顺义王。鞑靼传记诏封顺义王。把汉那吉来降不单独立条。俺答是蒙古部酋，政权用 mongol，不写作元朝。
+隆庆五年三月己丑，封俺答为顺义王。鞑靼传记诏封顺义王。俺答是蒙古部酋。

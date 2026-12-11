@@ -9,7 +9,7 @@ catalogs:
 importance: 2
 year: 1639
 yearAccuracy: approx
-yearNote: 本地《明史》本传记徐光启卒后其子徐骥进书、命有司刊布，未单系刊年；崇祯十二年（1639）据陈子龙整理平露堂刻本传统刊行年标约略。
+yearNote: 《明史》本传记徐光启卒后其子徐骥进书、命有司刊布，未单系刊年；崇祯十二年（1639）据陈子龙整理平露堂刻本的传统刊行年。
 placeIds:
   - shanghai
 polity:
