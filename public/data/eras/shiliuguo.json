@@ -13,9 +13,36 @@
     ],
     "body": [
       {
-        "text": "南北朝",
+        "text": "刘渊",
+        "personId": "liu-yuan"
+      },
+      {
+        "text": "石勒",
+        "personId": "shi-le"
+      },
+      {
+        "text": "苻坚",
+        "personId": "fu-jian"
+      },
+      {
+        "text": "永嘉之乱",
+        "kind": "event",
+        "id": "yongjia-zhiluan"
+      },
+      {
+        "text": "西晋",
         "kind": "era",
-        "id": "northern-southern"
+        "id": "western-jin"
+      },
+      {
+        "text": "淝水",
+        "kind": "place",
+        "id": "feishui"
+      },
+      {
+        "text": "东晋",
+        "kind": "era",
+        "id": "eastern-jin"
       }
     ]
   },
@@ -31,7 +58,7 @@
   "group": "weijin-nanbei",
   "personCount": 78,
   "eventCount": 41,
-  "body": "本页按现有收录组织十六国阅读。人物来自两晋十六国专题的编辑选取，胡族君主与汉人士臣并见；事件按朝代区间与显式推荐确定，北魏统一北方以后归入南北朝。",
+  "body": "匈奴人刘渊起兵，建国号汉；永嘉之乱，洛阳、长安相继陷落，西晋覆亡。此后石勒的后赵、慕容氏的燕、苻坚的前秦先后称雄北方；苻坚在淝水败于东晋，北方再度分裂。到北魏兵临姑臧、北凉出降，十六国的局面收场。",
   "founderRecords": [
     {
       "id": "liu-yuan",
@@ -1133,7 +1160,7 @@
     },
     {
       "work": "资治通鉴",
-      "part": "晋纪",
+      "part": "晋纪、宋纪",
       "kind": "classic"
     }
   ]

@@ -17,13 +17,63 @@
     ],
     "body": [
       {
-        "text": "司马炎",
-        "personId": "sima-yan"
+        "text": "曹操",
+        "personId": "cao-cao"
       },
       {
-        "text": "西晋",
-        "kind": "era",
-        "id": "western-jin"
+        "text": "袁绍",
+        "personId": "yuan-shao"
+      },
+      {
+        "text": "孙权",
+        "personId": "sun-quan"
+      },
+      {
+        "text": "刘备",
+        "personId": "liu-bei"
+      },
+      {
+        "text": "曹丕",
+        "personId": "cao-pi"
+      },
+      {
+        "text": "诸葛亮",
+        "personId": "zhuge-liang"
+      },
+      {
+        "text": "刘禅",
+        "personId": "liu-shan"
+      },
+      {
+        "text": "司马懿",
+        "personId": "sima-yi"
+      },
+      {
+        "text": "曹爽",
+        "personId": "cao-shuang"
+      },
+      {
+        "text": "邓艾",
+        "personId": "deng-ai"
+      },
+      {
+        "text": "钟会",
+        "personId": "zhong-hui"
+      },
+      {
+        "text": "官渡",
+        "kind": "place",
+        "id": "guandu"
+      },
+      {
+        "text": "夷陵之战",
+        "kind": "event",
+        "id": "yiling-zhizhan"
+      },
+      {
+        "text": "高平陵之变",
+        "kind": "event",
+        "id": "gaopingling-zhibian"
       }
     ]
   },
@@ -39,7 +89,7 @@
   "group": "weijin-nanbei",
   "personCount": 189,
   "eventCount": 26,
-  "body": "本页按现有收录组织三国阅读。人物来自三国专题的编辑选取，魏蜀吴三方君臣并见；事件按朝代区间与显式推荐确定，司马炎代魏以后归入西晋。",
+  "body": "曹操在官渡击败袁绍，却在赤壁败于孙权、刘备的联军，三分之势由此形成。曹丕、刘备、孙权先后称帝；夷陵之战后，诸葛亮辅佐刘禅，出兵祁山北伐。高平陵之变，司马懿奏免曹爽；此后邓艾、钟会伐蜀，刘禅出降。",
   "capitals": [
     {
       "name": "洛阳",
@@ -1943,7 +1993,7 @@
   "sources": [
     {
       "work": "三国志",
-      "part": "魏书文帝纪、蜀书先主传、吴书吴主传",
+      "part": "魏书武帝纪、文帝纪、三少帝纪，蜀书先主传、诸葛亮传，吴书吴主传",
       "kind": "classic"
     }
   ]

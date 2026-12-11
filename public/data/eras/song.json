@@ -6,6 +6,34 @@
         "kind": "event",
         "id": "chenqiao-bingbian"
       }
+    ],
+    "body": [
+      {
+        "text": "赵匡胤",
+        "personId": "zhao-kuangyin"
+      },
+      {
+        "text": "王安石",
+        "personId": "wang-anshi"
+      },
+      {
+        "text": "司马光",
+        "personId": "sima-guang"
+      },
+      {
+        "text": "岳飞",
+        "personId": "yue-fei"
+      },
+      {
+        "text": "陈桥兵变",
+        "kind": "event",
+        "id": "chenqiao-bingbian"
+      },
+      {
+        "text": "靖康之变",
+        "kind": "event",
+        "id": "jingkang-zhibian"
+      }
     ]
   },
   "id": "song",
@@ -20,7 +48,7 @@
   "group": "song-liao-jin-yuan",
   "personCount": 480,
   "eventCount": 117,
-  "body": "本页按现有收录组织宋代阅读。人物来自宋代专题的编辑选取，帝后、士大夫与将帅文人并见；事件按朝代区间与显式推荐确定，靖康前后分属北宋南宋，厓山以后归入元。",
+  "body": "陈桥兵变，赵匡胤代周建宋；澶渊议和，以岁币三十万成约，河北罢兵。王安石得政、推行新法，司马光上疏极言其利害。靖康之变后宋室南渡，岳飞北伐到朱仙镇，奉诏班师；崖山一战，南宋落幕。",
   "capitals": [
     {
       "name": "东京开封府",
@@ -3129,7 +3157,7 @@
   "sources": [
     {
       "work": "宋史",
-      "part": "太祖纪、地理志",
+      "part": "太祖纪、高宗纪、寇准传、王安石传、司马光传、岳飞传、地理志",
       "kind": "classic"
     },
     {

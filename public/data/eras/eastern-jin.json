@@ -22,23 +22,38 @@
     ],
     "body": [
       {
+        "text": "司马睿",
+        "personId": "sima-rui"
+      },
+      {
+        "text": "王导",
+        "personId": "wang-dao"
+      },
+      {
+        "text": "祖逖",
+        "personId": "zu-ti"
+      },
+      {
+        "text": "桓温",
+        "personId": "huan-wen"
+      },
+      {
+        "text": "谢玄",
+        "personId": "xie-xuan"
+      },
+      {
         "text": "刘裕",
         "personId": "liu-yu"
       },
       {
-        "text": "十六国",
+        "text": "西晋",
         "kind": "era",
-        "id": "shiliuguo"
+        "id": "western-jin"
       },
       {
-        "text": "刘裕代晋",
-        "kind": "event",
-        "id": "liu-yu-dai-jin"
-      },
-      {
-        "text": "南北朝",
-        "kind": "era",
-        "id": "northern-southern"
+        "text": "建康",
+        "kind": "place",
+        "id": "nanjing"
       }
     ]
   },
@@ -51,7 +66,7 @@
   "group": "weijin-nanbei",
   "personCount": 109,
   "eventCount": 28,
-  "body": "本页按现有收录组织东晋阅读。人物来自两晋十六国专题的编辑选取，门阀士族与北伐将帅在列；事件按朝代区间与显式推荐确定，刘裕代晋以后归入南北朝。",
+  "body": "西晋倾覆以后，司马睿在建康即位，靠王导等士族支撑，时人说是「王与马，共天下」。祖逖、桓温相继北伐，都没能恢复中原；淝水一战，谢玄等击溃了苻坚的大军。到恭帝禅位，东晋为刘裕所代。",
   "capitals": [
     {
       "name": "建康",
@@ -1995,7 +2010,7 @@
   "sources": [
     {
       "work": "晋书",
-      "part": "元帝纪、恭帝纪",
+      "part": "元帝纪、穆帝纪、恭帝纪、王敦传、祖逖传、桓温传",
       "kind": "classic"
     },
     {

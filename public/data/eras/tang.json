@@ -5,6 +5,43 @@
         "text": "唐高祖",
         "personId": "li-yuan"
       }
+    ],
+    "body": [
+      {
+        "text": "李渊",
+        "personId": "li-yuan"
+      },
+      {
+        "text": "李世民",
+        "personId": "li-shimin"
+      },
+      {
+        "text": "颉利可汗",
+        "personId": "jie-li"
+      },
+      {
+        "text": "武则天",
+        "personId": "wu-zetian"
+      },
+      {
+        "text": "黄巢",
+        "personId": "huang-chao"
+      },
+      {
+        "text": "玄武门之变",
+        "kind": "event",
+        "id": "xuanwu-zhibian"
+      },
+      {
+        "text": "开元盛世",
+        "kind": "event",
+        "id": "kaiyuan-shengshi"
+      },
+      {
+        "text": "安史之乱",
+        "kind": "event",
+        "id": "anshi-zhiluan"
+      }
     ]
   },
   "id": "tang",
@@ -19,7 +56,7 @@
   "group": "sui-tang-wudai",
   "personCount": 305,
   "eventCount": 65,
-  "body": "本页按现有收录组织唐代阅读。关键人物来自唐代专题的编辑选取，重要事件按朝代区间与显式推荐确定；人物叙事归属、事件时点政权与朝代筛选分别保留各自语义。",
+  "body": "李渊从太原起兵，受隋禅称帝建唐；玄武门之变后李世民即位，贞观年间擒颉利可汗，被西北诸蕃尊为天可汗。武则天改国号为周，中宗时恢复唐号。开元盛世之后，安史之乱使唐朝由盛转衰；到黄巢起兵，唐朝的灭亡已经不远。",
   "capitals": [
     {
       "name": "长安",
@@ -3235,7 +3272,7 @@
   "sources": [
     {
       "work": "旧唐书",
-      "part": "高祖纪、地理志",
+      "part": "高祖纪、太宗纪、则天皇后纪、中宗纪、玄宗纪、僖宗纪、地理志",
       "kind": "classic"
     },
     {

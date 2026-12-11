@@ -12,8 +12,42 @@
     ],
     "body": [
       {
-        "text": "王莽",
-        "personId": "wang-mang"
+        "text": "刘邦",
+        "personId": "liu-bang"
+      },
+      {
+        "text": "项羽",
+        "personId": "xiang-yu"
+      },
+      {
+        "text": "汉武帝",
+        "personId": "liu-che"
+      },
+      {
+        "text": "卫青",
+        "personId": "wei-qing"
+      },
+      {
+        "text": "霍去病",
+        "personId": "huo-qubing"
+      },
+      {
+        "text": "张骞",
+        "personId": "zhang-qian"
+      },
+      {
+        "text": "司马迁",
+        "personId": "sima-qian"
+      },
+      {
+        "text": "垓下",
+        "kind": "place",
+        "id": "gaixia"
+      },
+      {
+        "text": "罢黜百家",
+        "kind": "concept",
+        "id": "zunru-jingxue"
       }
     ]
   },
@@ -29,7 +63,7 @@
   "group": "qin-han",
   "personCount": 219,
   "eventCount": 32,
-  "body": "本页按现有收录组织西汉阅读。人物来自西汉专题，帝王外戚、将相名臣与经师并见；事件按朝代区间与显式推荐确定，王莽代汉以后归入新朝。",
+  "body": "刘邦在垓下击败项羽，即皇帝位，汉初扫除烦苛、与民休息；景帝时七国反叛，旋即讨平。汉武帝罢黜百家、表章六经，又派卫青、霍去病连年出击匈奴，张骞出使西域；司马迁的《史记》就写于这个时代。",
   "capitals": [
     {
       "name": "长安",
@@ -2305,7 +2339,7 @@
   "sources": [
     {
       "work": "汉书",
-      "part": "高帝纪、武帝纪",
+      "part": "高帝纪、景帝纪、武帝纪、卫青霍去病传、张骞李广利传、司马迁传",
       "kind": "classic"
     },
     {

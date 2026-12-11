@@ -14,14 +14,43 @@
     ],
     "body": [
       {
-        "text": "甲申之变",
-        "kind": "event",
-        "id": "jiashen-zhibian"
+        "text": "朱元璋",
+        "personId": "zhu-yuanzhang"
       },
       {
-        "text": "清朝",
-        "kind": "era",
-        "id": "qing"
+        "text": "朱棣",
+        "personId": "zhu-di"
+      },
+      {
+        "text": "郑和",
+        "personId": "zheng-he"
+      },
+      {
+        "text": "于谦",
+        "personId": "yu-qian"
+      },
+      {
+        "text": "王守仁",
+        "personId": "wang-shouren"
+      },
+      {
+        "text": "张居正",
+        "personId": "zhang-juzheng"
+      },
+      {
+        "text": "靖难之役",
+        "kind": "event",
+        "id": "jingnan-zhiyi"
+      },
+      {
+        "text": "郑和下西洋",
+        "kind": "event",
+        "id": "zhenghe-xiayang"
+      },
+      {
+        "text": "土木之变",
+        "kind": "event",
+        "id": "tumu-zhibian"
       }
     ]
   },
@@ -38,7 +67,7 @@
   "group": "ming-qing",
   "personCount": 267,
   "eventCount": 49,
-  "body": "本页按现有收录组织明代阅读。人物来自明代专题的编辑选取，帝系、开国功臣与士大夫并见；事件按朝代区间与显式推荐确定，甲申之变以后归入清朝。",
+  "body": "朱元璋在应天称帝建明，罢中书省、废丞相；靖难之役后朱棣即位，迁都北京，又派郑和下西洋。土木之变后于谦反对南迁；王守仁起兵讨平宁王宸濠，张居正当政，立考成法责吏治。最后崇祯帝死于万岁山。",
   "capitals": [
     {
       "name": "南京",
@@ -2128,7 +2157,7 @@
   "sources": [
     {
       "work": "明史",
-      "part": "太祖纪、成祖纪",
+      "part": "太祖纪、成祖纪、英宗纪、庄烈帝纪、王守仁传、张居正传",
       "kind": "classic"
     }
   ]
