@@ -711,6 +711,7 @@
 | [xinyou-zhengbian](events/xinyou-zhengbian.md) | 辛酉政变 | 辛酉政变 | political | 1861 |
 | [agubo-zhanzheng](events/agubo-zhanzheng.md) | 阿古柏之乱 | 阿古柏之乱 | military | 1864 |
 | [jiangnan-zhizaoju](events/jiangnan-zhizaoju.md) | 江南制造总局 | 江南制造总局 | institutional | 1865 |
+| [haifang-saifang-zhizheng](events/haifang-saifang-zhizheng.md) | 海防塞防之争 | 海防塞防之争 | political | 1874 |
 | [yili-heyue](events/yili-heyue.md) | 伊犁改订条约 | 伊犁改订条约 | diplomatic | 1881 |
 | [xinjiang-jiansheng](events/xinjiang-jiansheng.md) | 新疆建省 | 新疆建省 | institutional | 1884 |
 | [beiyang-shuishi](events/beiyang-shuishi.md) | 北洋水师成军 | 北洋水师成军 | institutional | 1888 |
