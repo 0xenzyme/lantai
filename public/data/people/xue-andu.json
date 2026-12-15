@@ -39,6 +39,16 @@
       "topicIds": [
         "nanbei"
       ]
+    },
+    {
+      "source": "xue-andu",
+      "target": "xue-ren-gui",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "薛仁贵是河东薛氏南祖房之后，北魏薛安都的六世孙。（旧唐书卷八十三·薛仁贵传）"
+      ],
+      "topicIds": []
     }
   ],
   "events": [
@@ -49,7 +59,9 @@
       ]
     }
   ],
-  "collections": [],
+  "collections": [
+    "hedong-xueshi"
+  ],
   "experiences": [
     {
       "id": "xue-andu-pengcheng",
@@ -105,6 +117,12 @@
       "work": "魏书",
       "part": "卷61·薛安都传·遣子为质与彭城易手",
       "kind": "classic"
+    }
+  ],
+  "familyLinks": [
+    {
+      "collectionId": "hedong-xueshi",
+      "kind": "member"
     }
   ]
 }

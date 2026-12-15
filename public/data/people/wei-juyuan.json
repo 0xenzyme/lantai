@@ -48,10 +48,36 @@
       "topicIds": [
         "tang"
       ]
+    },
+    {
+      "source": "wei-an-shi",
+      "target": "wei-juyuan",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "韦安石与韦巨源为近属"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    },
+    {
+      "source": "wei-huang-hou",
+      "target": "wei-juyuan",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "韦巨源与韦后结为三等亲"
+      ],
+      "topicIds": [
+        "tang"
+      ]
     }
   ],
   "events": [],
-  "collections": [],
+  "collections": [
+    "jingzhao-weishi"
+  ],
   "experiences": [
     {
       "id": "jinglong-3-wei-juyuan-nanjiao",
@@ -79,7 +105,15 @@
           "part": "卷92·列传第四十二",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "韦庶人",
+            "personId": "wei-huang-hou"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -99,7 +133,17 @@
       "kind": "classic"
     }
   ],
+  "familyLinks": [
+    {
+      "collectionId": "jingzhao-weishi",
+      "kind": "member"
+    }
+  ],
   "bioLinks": [
+    {
+      "text": "韦安石",
+      "personId": "wei-an-shi"
+    },
     {
       "text": "唐休璟",
       "personId": "tang-xiu-jing"
