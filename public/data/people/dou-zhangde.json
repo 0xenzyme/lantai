@@ -69,6 +69,18 @@
       ]
     },
     {
+      "source": "dou-rong",
+      "target": "dou-zhangde",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "曾孙。本传称大司空窦融曾孙"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
       "source": "dou-zhangde",
       "target": "yuan-an",
       "type": "ruler-subject",
@@ -154,7 +166,9 @@
     }
   ],
   "events": [],
-  "collections": [],
+  "collections": [
+    "fufeng-doushi"
+  ],
   "aliases": [
     "窦皇后",
     "章德窦皇后",
@@ -309,7 +323,17 @@
       "kind": "classic"
     }
   ],
+  "familyLinks": [
+    {
+      "collectionId": "fufeng-doushi",
+      "kind": "member"
+    }
+  ],
   "bioLinks": [
+    {
+      "text": "窦融",
+      "personId": "dou-rong"
+    },
     {
       "text": "张酺",
       "personId": "zhang-pu"

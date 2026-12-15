@@ -41,7 +41,7 @@
       "type": "kin",
       "directed": false,
       "notes": [
-        "祖孙，宋武开基、文皇元嘉"
+        "父子。本传称武帝第三子"
       ],
       "topicIds": [
         "nanbei"
@@ -416,7 +416,9 @@
       ]
     }
   ],
-  "collections": [],
+  "collections": [
+    "pengcheng-liushi"
+  ],
   "aliases": [
     "刘义隆",
     "宋文帝"
@@ -527,6 +529,12 @@
       "work": "宋书",
       "part": "文帝纪",
       "kind": "classic"
+    }
+  ],
+  "familyLinks": [
+    {
+      "collectionId": "pengcheng-liushi",
+      "kind": "member"
     }
   ],
   "bioLinks": [

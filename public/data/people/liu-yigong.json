@@ -31,6 +31,18 @@
   ],
   "relations": [
     {
+      "source": "liu-yigong",
+      "target": "liu-yu",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "父子。本传称武帝之子"
+      ],
+      "topicIds": [
+        "nanbei"
+      ]
+    },
+    {
       "source": "liu-dan-jingling",
       "target": "liu-yigong",
       "type": "peer",
@@ -80,7 +92,9 @@
     }
   ],
   "events": [],
-  "collections": [],
+  "collections": [
+    "pengcheng-liushi"
+  ],
   "aliases": [
     "刘义恭",
     "江夏王",
@@ -121,6 +135,12 @@
       "work": "宋书",
       "part": "江夏文献王义恭传",
       "kind": "classic"
+    }
+  ],
+  "familyLinks": [
+    {
+      "collectionId": "pengcheng-liushi",
+      "kind": "member"
     }
   ]
 }

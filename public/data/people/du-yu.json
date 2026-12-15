@@ -46,6 +46,18 @@
       ]
     },
     {
+      "source": "du-lingyang",
+      "target": "du-yu",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "杜陵阳是镇南将军杜预的曾孙，父杜乂"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
       "source": "du-yu",
       "target": "jia-chong",
       "type": "peer",
@@ -68,6 +80,16 @@
       "topicIds": [
         "liangjin"
       ]
+    },
+    {
+      "source": "du-mu",
+      "target": "du-yu",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "杜牧本传称其为西晋名将杜预之后，未写明相隔几代。（旧唐书卷一百四十七·杜牧传）"
+      ],
+      "topicIds": []
     }
   ],
   "events": [
@@ -79,7 +101,9 @@
       ]
     }
   ],
-  "collections": [],
+  "collections": [
+    "jingzhao-dushi"
+  ],
   "aliases": [
     "杜预",
     "杜元凯"
@@ -214,6 +238,12 @@
       "work": "晋书",
       "part": "杜预传",
       "kind": "classic"
+    }
+  ],
+  "familyLinks": [
+    {
+      "collectionId": "jingzhao-dushi",
+      "kind": "member"
     }
   ],
   "bioLinks": [
