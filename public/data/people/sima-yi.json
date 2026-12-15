@@ -371,6 +371,26 @@
       "topicIds": [
         "sanguo"
       ]
+    },
+    {
+      "source": "sima-fu",
+      "target": "sima-yi",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "司马孚是司马懿的次弟。（晋书卷三十七·安平献王孚传）"
+      ],
+      "topicIds": []
+    },
+    {
+      "source": "sima-rui",
+      "target": "sima-yi",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "司马睿是司马懿的曾孙，琅邪恭王司马觐之子。（晋书卷六·元帝纪）"
+      ],
+      "topicIds": []
     }
   ],
   "events": [
@@ -408,6 +428,7 @@
     }
   ],
   "collections": [
+    "henei-simashi",
     "lidai-fuzheng-dachen"
   ],
   "aliases": [
@@ -622,6 +643,12 @@
       "work": "资治通鉴",
       "part": "卷七十五",
       "kind": "classic"
+    }
+  ],
+  "familyLinks": [
+    {
+      "collectionId": "henei-simashi",
+      "kind": "member"
     }
   ],
   "bioLinks": [

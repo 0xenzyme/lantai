@@ -231,7 +231,44 @@
       "type": "kin",
       "directed": false,
       "notes": [
-        "祖孙，宋武开基、文皇元嘉"
+        "父子。本传称武帝第三子"
+      ],
+      "topicIds": [
+        "nanbei"
+      ]
+    },
+    {
+      "source": "liu-yifu",
+      "target": "liu-yu",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "父子。本传称武帝长子",
+        "父子。少帝纪称义符为武帝长子"
+      ],
+      "topicIds": [
+        "nanbei"
+      ]
+    },
+    {
+      "source": "liu-yikang",
+      "target": "liu-yu",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "父子。本传称宋武帝第四子"
+      ],
+      "topicIds": [
+        "nanbei"
+      ]
+    },
+    {
+      "source": "liu-yigong",
+      "target": "liu-yu",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "父子。本传称武帝之子"
       ],
       "topicIds": [
         "nanbei"
@@ -280,18 +317,6 @@
       "directed": false,
       "notes": [
         "裕克长安留义真守，屈孑俟裕去后伐之，南北争关中之敌"
-      ],
-      "topicIds": [
-        "nanbei"
-      ]
-    },
-    {
-      "source": "liu-yifu",
-      "target": "liu-yu",
-      "type": "kin",
-      "directed": false,
-      "notes": [
-        "父子。少帝纪称义符为武帝长子"
       ],
       "topicIds": [
         "nanbei"
@@ -405,6 +430,7 @@
     }
   ],
   "collections": [
+    "pengcheng-liushi",
     "nanchao-kaiguo-huangdi"
   ],
   "aliases": [
@@ -519,6 +545,12 @@
       "work": "宋书",
       "part": "武帝纪",
       "kind": "classic"
+    }
+  ],
+  "familyLinks": [
+    {
+      "collectionId": "pengcheng-liushi",
+      "kind": "member"
     }
   ],
   "bioLinks": [

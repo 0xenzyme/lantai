@@ -32,6 +32,18 @@
   "relations": [
     {
       "source": "liu-yikang",
+      "target": "liu-yu",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "父子。本传称宋武帝第四子"
+      ],
+      "topicIds": [
+        "nanbei"
+      ]
+    },
+    {
+      "source": "liu-yikang",
       "target": "tan-daoji",
       "type": "rival",
       "directed": false,
@@ -75,7 +87,9 @@
       ]
     }
   ],
-  "collections": [],
+  "collections": [
+    "pengcheng-liushi"
+  ],
   "aliases": [
     "刘义康",
     "彭城王"
@@ -142,7 +156,17 @@
       "kind": "classic"
     }
   ],
+  "familyLinks": [
+    {
+      "collectionId": "pengcheng-liushi",
+      "kind": "member"
+    }
+  ],
   "bioLinks": [
+    {
+      "text": "宋武帝",
+      "personId": "liu-yu"
+    },
     {
       "text": "范晔",
       "personId": "fan-ye"

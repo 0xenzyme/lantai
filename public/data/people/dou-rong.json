@@ -102,7 +102,19 @@
       "type": "kin",
       "directed": false,
       "notes": [
-        "扶风窦氏族人，汉末复以外戚辅政"
+        "玄孙。本传称安丰戴侯窦融玄孙"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "dou-rong",
+      "target": "dou-zhangde",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "曾孙。本传称大司空窦融曾孙"
       ],
       "topicIds": [
         "donghan"
@@ -122,7 +134,9 @@
     }
   ],
   "events": [],
-  "collections": [],
+  "collections": [
+    "fufeng-doushi"
+  ],
   "aliases": [
     "窦融",
     "窦周公",
@@ -266,6 +280,12 @@
       "work": "资治通鉴",
       "part": "卷42 汉纪三十四",
       "kind": "classic"
+    }
+  ],
+  "familyLinks": [
+    {
+      "collectionId": "fufeng-doushi",
+      "kind": "member"
     }
   ],
   "bioLinks": [

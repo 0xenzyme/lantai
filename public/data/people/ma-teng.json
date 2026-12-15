@@ -53,10 +53,22 @@
       "topicIds": [
         "sanguo"
       ]
+    },
+    {
+      "source": "ma-teng",
+      "target": "ma-yuan",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "马腾本传称马援之后，没有写隔几代。（后汉书卷七十二·董卓传）"
+      ],
+      "topicIds": []
     }
   ],
   "events": [],
-  "collections": [],
+  "collections": [
+    "fufeng-mashi"
+  ],
   "aliases": [
     "马腾"
   ],
@@ -176,7 +188,17 @@
       "kind": "classic"
     }
   ],
+  "familyLinks": [
+    {
+      "collectionId": "fufeng-mashi",
+      "kind": "member"
+    }
+  ],
   "bioLinks": [
+    {
+      "text": "马援",
+      "personId": "ma-yuan"
+    },
     {
       "text": "韩遂",
       "personId": "han-sui"
