@@ -35,6 +35,19 @@
   "relations": [
     {
       "source": "liu-yifu",
+      "target": "liu-yu",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "父子。本传称武帝长子",
+        "父子。少帝纪称义符为武帝长子"
+      ],
+      "topicIds": [
+        "nanbei"
+      ]
+    },
+    {
+      "source": "liu-yifu",
       "target": "liu-yiqing",
       "type": "kin",
       "directed": false,
@@ -44,22 +57,12 @@
       "topicIds": [
         "nanbei"
       ]
-    },
-    {
-      "source": "liu-yifu",
-      "target": "liu-yu",
-      "type": "kin",
-      "directed": false,
-      "notes": [
-        "父子。少帝纪称义符为武帝长子"
-      ],
-      "topicIds": [
-        "nanbei"
-      ]
     }
   ],
   "events": [],
-  "collections": [],
+  "collections": [
+    "pengcheng-liushi"
+  ],
   "aliases": [
     "刘义符",
     "营阳王",
@@ -117,6 +120,12 @@
       "work": "宋书",
       "part": "少帝纪",
       "kind": "classic"
+    }
+  ],
+  "familyLinks": [
+    {
+      "collectionId": "pengcheng-liushi",
+      "kind": "member"
     }
   ]
 }
