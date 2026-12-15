@@ -91,6 +91,7 @@
 | [yangzhou-baguai](collections/yangzhou-baguai.md) | 扬州八怪 | literature | 8 |
 | [yingchuan-xunshi](collections/yingchuan-xunshi.md) | 颍川荀氏 | era | 6 |
 | [yingchuan-yushi](collections/yingchuan-yushi.md) | 颍川庾氏 | era | 4 |
+| [yingchuan-zhongshi](collections/yingchuan-zhongshi.md) | 颍川钟氏 | era | 3 |
 | [yuan-sijia](collections/yuan-sijia.md) | 元四家 | literature | 4 |
 | [yuanqu-sidajia](collections/yuanqu-sidajia.md) | 元曲四大家 | literature | 4 |
 | [yuntai-ershiba-jiang](collections/yuntai-ershiba-jiang.md) | 云台二十八将 | military | 28 |
