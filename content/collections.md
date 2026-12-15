@@ -5,6 +5,7 @@
 | id | 名称 | 分类 | 成员数 |
 | --- | --- | --- | --- |
 | [beisong-xinjiu-dangzheng](collections/beisong-xinjiu-dangzheng.md) | 北宋新旧党争 | politics | 11 |
+| [bohai-gaoshi](collections/bohai-gaoshi.md) | 渤海高氏 | era | 11 |
 | [boling-cuishi](collections/boling-cuishi.md) | 博陵崔氏 | era | 5 |
 | [caowei-wuzi-liangjiang](collections/caowei-wuzi-liangjiang.md) | 曹魏五子良将 | military | 5 |
 | [chenjun-xieshi](collections/chenjun-xieshi.md) | 陈郡谢氏 | era | 5 |
