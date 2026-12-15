@@ -54,6 +54,19 @@
   "relations": [
     {
       "source": "cao-cao",
+      "target": "cao-jie",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "中女。本传称曹操的中女",
+        "操之中女，建安十八年与姊妹同入宫为夫人"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "cao-cao",
       "target": "mi-heng",
       "type": "rival",
       "directed": false,
@@ -268,18 +281,6 @@
       "directed": true,
       "notes": [
         "初辟镇东将军曹操府，迁黄门侍郎"
-      ],
-      "topicIds": [
-        "donghan"
-      ]
-    },
-    {
-      "source": "cao-cao",
-      "target": "cao-jie",
-      "type": "kin",
-      "directed": false,
-      "notes": [
-        "操之中女，建安十八年与姊妹同入宫为夫人"
       ],
       "topicIds": [
         "donghan"
@@ -936,6 +937,18 @@
     },
     {
       "source": "cao-cao",
+      "target": "cao-zhang",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "父子。本传称曹操之子"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "cao-cao",
       "target": "zhen-hou",
       "type": "kin",
       "directed": false,
@@ -1159,7 +1172,8 @@
     "san-cao",
     "chibi-zhizhan",
     "caowei-wuzi-liangjiang",
-    "sanguo-kaiguo-huangdi"
+    "sanguo-kaiguo-huangdi",
+    "peiguo-caoshi"
   ],
   "aliases": [
     "曹操",
@@ -1300,6 +1314,12 @@
       "work": "三国志",
       "part": "魏书·武帝纪",
       "kind": "classic"
+    }
+  ],
+  "familyLinks": [
+    {
+      "collectionId": "peiguo-caoshi",
+      "kind": "member"
     }
   ],
   "bioLinks": [
