@@ -9,6 +9,7 @@
 | [boling-cuishi](collections/boling-cuishi.md) | 博陵崔氏 | era | 5 |
 | [caowei-wuzi-liangjiang](collections/caowei-wuzi-liangjiang.md) | 曹魏五子良将 | military | 5 |
 | [chenjun-xieshi](collections/chenjun-xieshi.md) | 陈郡谢氏 | era | 5 |
+| [chenliu-caishi](collections/chenliu-caishi.md) | 陈留蔡氏 | era | 4 |
 | [chibi-zhizhan](collections/chibi-zhizhan.md) | 赤壁之战 | military | 6 |
 | [chunqiu-wuba](collections/chunqiu-wuba.md) | 春秋五霸 | politics | 5 |
 | [chushi-xiyu](collections/chushi-xiyu.md) | 出使西域 | era | 6 |
