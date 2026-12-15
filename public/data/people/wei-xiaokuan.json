@@ -62,10 +62,22 @@
       "topicIds": [
         "nanbei"
       ]
+    },
+    {
+      "source": "wei-an-shi",
+      "target": "wei-xiaokuan",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "韦安石是周大司空、郧国公韦孝宽的曾孙。（旧唐书卷九十二·韦安石传）"
+      ],
+      "topicIds": []
     }
   ],
   "events": [],
-  "collections": [],
+  "collections": [
+    "jingzhao-weishi"
+  ],
   "experiences": [
     {
       "id": "wei-xiaokuan-yubi",
@@ -130,6 +142,12 @@
       "work": "周书",
       "part": "卷31·韦孝宽传·植槐记道与玉壁互市",
       "kind": "classic"
+    }
+  ],
+  "familyLinks": [
+    {
+      "collectionId": "jingzhao-weishi",
+      "kind": "member"
     }
   ],
   "bioLinks": [

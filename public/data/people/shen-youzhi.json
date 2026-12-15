@@ -41,6 +41,18 @@
       "topicIds": [
         "nanbei"
       ]
+    },
+    {
+      "source": "shen-qingzhi",
+      "target": "shen-youzhi",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "沈攸之是沈庆之的从父兄子"
+      ],
+      "topicIds": [
+        "nanbei"
+      ]
     }
   ],
   "events": [
@@ -51,7 +63,9 @@
       ]
     }
   ],
-  "collections": [],
+  "collections": [
+    "wuxing-shenshi"
+  ],
   "aliases": [
     "沈攸之",
     "沈仲达",
@@ -112,7 +126,17 @@
       "kind": "classic"
     }
   ],
+  "familyLinks": [
+    {
+      "collectionId": "wuxing-shenshi",
+      "kind": "member"
+    }
+  ],
   "bioLinks": [
+    {
+      "text": "沈庆之",
+      "personId": "shen-qingzhi"
+    },
     {
       "text": "萧道成",
       "personId": "xiao-daocheng"
