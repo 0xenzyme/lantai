@@ -70,6 +70,7 @@
 | [song-si-jia](collections/song-si-jia.md) | 宋四家 | literature | 4 |
 | [songci-mingjia](collections/songci-mingjia.md) | 宋词名家 | literature | 6 |
 | [songming-lixue](collections/songming-lixue.md) | 宋明理学 | thought | 6 |
+| [taishan-yangshi](collections/taishan-yangshi.md) | 泰山羊氏 | era | 4 |
 | [taishanghuang](collections/taishanghuang.md) | 太上皇 | politics | 4 |
 | [taiyuan-wangshi](collections/taiyuan-wangshi.md) | 太原王氏 | era | 4 |
 | [tang-bianzai-shiren](collections/tang-bianzai-shiren.md) | 唐代边塞诗人 | literature | 5 |
