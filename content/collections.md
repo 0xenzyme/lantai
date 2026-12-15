@@ -81,6 +81,7 @@
 | [xingyang-zhengshi](collections/xingyang-zhengshi.md) | 荥阳郑氏 | era | 6 |
 | [xixia-junzhu-songxia](collections/xixia-junzhu-songxia.md) | 西夏君主与宋夏和战 | politics | 3 |
 | [xixing-qiufa](collections/xixing-qiufa.md) | 西行求法高僧 | thought | 3 |
+| [yangdi-chushi](collections/yangdi-chushi.md) | 阳翟褚氏 | era | 4 |
 | [yangjiajiang](collections/yangjiajiang.md) | 杨家将 | literature | 3 |
 | [yangzhou-baguai](collections/yangzhou-baguai.md) | 扬州八怪 | literature | 8 |
 | [yingchuan-xunshi](collections/yingchuan-xunshi.md) | 颍川荀氏 | era | 6 |
