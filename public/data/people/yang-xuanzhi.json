@@ -39,6 +39,18 @@
       ]
     },
     {
+      "source": "yang-xianrong",
+      "target": "yang-xuanzhi",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "羊献容是羊玄之的女儿"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
       "source": "sima-yi-changsha",
       "target": "yang-xuanzhi",
       "type": "peer",
@@ -64,7 +76,9 @@
     }
   ],
   "events": [],
-  "collections": [],
+  "collections": [
+    "taishan-yangshi"
+  ],
   "experiences": [
     {
       "id": "yongkang-nuli-houfu",
@@ -163,7 +177,17 @@
       "kind": "classic"
     }
   ],
+  "familyLinks": [
+    {
+      "collectionId": "taishan-yangshi",
+      "kind": "member"
+    }
+  ],
   "bioLinks": [
+    {
+      "text": "羊献容",
+      "personId": "yang-xianrong"
+    },
     {
       "text": "成都王司马颖",
       "personId": "sima-ying"

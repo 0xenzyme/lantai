@@ -42,10 +42,24 @@
       "topicIds": [
         "liangjin"
       ]
+    },
+    {
+      "source": "du-lingyang",
+      "target": "du-yu",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "杜陵阳是镇南将军杜预的曾孙，父杜乂"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
     }
   ],
   "events": [],
-  "collections": [],
+  "collections": [
+    "jingzhao-dushi"
+  ],
   "aliases": [
     "杜陵阳",
     "成恭皇后",
@@ -66,6 +80,18 @@
       "work": "晋书",
       "part": "卷093·外戚传·杜乂",
       "kind": "classic"
+    }
+  ],
+  "familyLinks": [
+    {
+      "collectionId": "jingzhao-dushi",
+      "kind": "member"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "杜预",
+      "personId": "du-yu"
     }
   ]
 }

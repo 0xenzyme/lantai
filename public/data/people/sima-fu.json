@@ -61,10 +61,22 @@
       "topicIds": [
         "liangjin"
       ]
+    },
+    {
+      "source": "sima-fu",
+      "target": "sima-yi",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "司马孚是司马懿的次弟。（晋书卷三十七·安平献王孚传）"
+      ],
+      "topicIds": []
     }
   ],
   "events": [],
-  "collections": [],
+  "collections": [
+    "henei-simashi"
+  ],
   "experiences": [
     {
       "id": "gaoping-tun-simamen",
@@ -167,6 +179,18 @@
       "work": "晋书",
       "part": "卷001·宣帝紀",
       "kind": "classic"
+    }
+  ],
+  "familyLinks": [
+    {
+      "collectionId": "henei-simashi",
+      "kind": "member"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "司马懿",
+      "personId": "sima-yi"
     }
   ]
 }
