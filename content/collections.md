@@ -16,6 +16,7 @@
 | [dongwu-mingjiang](collections/dongwu-mingjiang.md) | 东吴名将 | military | 4 |
 | [fanyang-lushi](collections/fanyang-lushi.md) | 范阳卢氏 | era | 3 |
 | [fengpei-jituan](collections/fengpei-jituan.md) | 丰沛集团 | era | 8 |
+| [fufeng-doushi](collections/fufeng-doushi.md) | 扶风窦氏 | era | 6 |
 | [gaige-huangdi](collections/gaige-huangdi.md) | 改革中的皇帝 | politics | 4 |
 | [gongan-sanyuan](collections/gongan-sanyuan.md) | 公安三袁 | literature | 3 |
 | [gudai-kexuejia](collections/gudai-kexuejia.md) | 古代科学家 | thought | 5 |
