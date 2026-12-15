@@ -62,10 +62,24 @@
       "topicIds": [
         "liangjin"
       ]
+    },
+    {
+      "source": "yang-xianrong",
+      "target": "yang-xuanzhi",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "羊献容是羊玄之的女儿"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
     }
   ],
   "events": [],
-  "collections": [],
+  "collections": [
+    "taishan-yangshi"
+  ],
   "experiences": [
     {
       "id": "likuang-1-lihou",
@@ -85,7 +99,15 @@
           "part": "卷031·惠羊皇后",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "羊玄之",
+            "personId": "yang-xuanzhi"
+          }
+        ]
+      }
     },
     {
       "id": "yongan-1-feihou",
@@ -111,6 +133,10 @@
           {
             "text": "成都王颖",
             "personId": "sima-ying"
+          },
+          {
+            "text": "羊玄之",
+            "personId": "yang-xuanzhi"
           }
         ]
       }
@@ -199,7 +225,17 @@
       "kind": "classic"
     }
   ],
+  "familyLinks": [
+    {
+      "collectionId": "taishan-yangshi",
+      "kind": "member"
+    }
+  ],
   "bioLinks": [
+    {
+      "text": "羊玄之",
+      "personId": "yang-xuanzhi"
+    },
     {
       "text": "成都王司马颖",
       "personId": "sima-ying"

@@ -58,6 +58,18 @@
     },
     {
       "source": "shen-qingzhi",
+      "target": "shen-youzhi",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "沈攸之是沈庆之的从父兄子"
+      ],
+      "topicIds": [
+        "nanbei"
+      ]
+    },
+    {
+      "source": "shen-qingzhi",
       "target": "zong-que",
       "type": "peer",
       "directed": false,
@@ -70,7 +82,9 @@
     }
   ],
   "events": [],
-  "collections": [],
+  "collections": [
+    "wuxing-shenshi"
+  ],
   "aliases": [
     "沈庆之",
     "沈弘先",
@@ -119,7 +133,15 @@
           "part": "沈庆之传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "沈攸之",
+            "personId": "shen-youzhi"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -127,6 +149,18 @@
       "work": "宋书",
       "part": "沈庆之传",
       "kind": "classic"
+    }
+  ],
+  "familyLinks": [
+    {
+      "collectionId": "wuxing-shenshi",
+      "kind": "member"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "沈攸之",
+      "personId": "shen-youzhi"
     }
   ]
 }

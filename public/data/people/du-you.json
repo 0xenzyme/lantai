@@ -48,6 +48,18 @@
       ]
     },
     {
+      "source": "du-mu",
+      "target": "du-you",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "杜牧是宰相杜佑之孙"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    },
+    {
       "source": "du-you",
       "target": "gao-ying",
       "type": "peer",
@@ -109,7 +121,9 @@
     }
   ],
   "events": [],
-  "collections": [],
+  "collections": [
+    "jingzhao-dushi"
+  ],
   "aliases": [
     "杜佑"
   ],
@@ -209,6 +223,12 @@
       "work": "旧唐书",
       "part": "卷15·本纪第十五",
       "kind": "classic"
+    }
+  ],
+  "familyLinks": [
+    {
+      "collectionId": "jingzhao-dushi",
+      "kind": "member"
     }
   ],
   "bioLinks": [

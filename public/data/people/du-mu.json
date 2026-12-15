@@ -53,6 +53,18 @@
       ]
     },
     {
+      "source": "du-mu",
+      "target": "du-you",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "杜牧是宰相杜佑之孙"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    },
+    {
       "source": "niu-seng-ru",
       "target": "du-mu",
       "type": "ruler-subject",
@@ -99,10 +111,22 @@
       "topicIds": [
         "tang"
       ]
+    },
+    {
+      "source": "du-mu",
+      "target": "du-yu",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "杜牧本传称其为西晋名将杜预之后，未写明相隔几代。（旧唐书卷一百四十七·杜牧传）"
+      ],
+      "topicIds": []
     }
   ],
   "events": [],
-  "collections": [],
+  "collections": [
+    "jingzhao-dushi"
+  ],
   "aliases": [
     "杜牧",
     "杜牧之",
@@ -324,7 +348,17 @@
       "kind": "classic"
     }
   ],
+  "familyLinks": [
+    {
+      "collectionId": "jingzhao-dushi",
+      "kind": "member"
+    }
+  ],
   "bioLinks": [
+    {
+      "text": "杜预",
+      "personId": "du-yu"
+    },
     {
       "text": "杜佑",
       "personId": "du-you"
