@@ -34,6 +34,7 @@
 | [kai-guo-huang-di](collections/kai-guo-huang-di.md) | 开国皇帝 | politics | 10 |
 | [kangyongqian-sanchao](collections/kangyongqian-sanchao.md) | 康雍乾三朝 | politics | 3 |
 | [langya-wangshi](collections/langya-wangshi.md) | 琅琊王氏 | era | 9 |
+| [langya-zhugeshi](collections/langya-zhugeshi.md) | 琅邪诸葛氏 | era | 6 |
 | [lanling-xiaoshi](collections/lanling-xiaoshi.md) | 兰陵萧氏 | era | 4 |
 | [liao-dihou-yu-nanbeimian](collections/liao-dihou-yu-nanbeimian.md) | 辽代帝后与南北面官 | politics | 4 |
 | [lidai-fuzheng-dachen](collections/lidai-fuzheng-dachen.md) | 历代辅政大臣 | politics | 6 |
