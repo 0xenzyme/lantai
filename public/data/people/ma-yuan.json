@@ -58,6 +58,18 @@
       ]
     },
     {
+      "source": "ma-rong",
+      "target": "ma-yuan",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "马融是马援兄马余之孙，父马严"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
       "source": "ma-wu",
       "target": "ma-yuan",
       "type": "peer",
@@ -152,6 +164,16 @@
       "topicIds": [
         "donghan"
       ]
+    },
+    {
+      "source": "ma-teng",
+      "target": "ma-yuan",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "马腾本传称马援之后，没有写隔几代。（后汉书卷七十二·董卓传）"
+      ],
+      "topicIds": []
     }
   ],
   "events": [
@@ -162,7 +184,9 @@
       ]
     }
   ],
-  "collections": [],
+  "collections": [
+    "fufeng-mashi"
+  ],
   "aliases": [
     "马援",
     "伏波将军"
@@ -265,6 +289,12 @@
       "work": "资治通鉴",
       "part": "汉纪三十六",
       "kind": "classic"
+    }
+  ],
+  "familyLinks": [
+    {
+      "collectionId": "fufeng-mashi",
+      "kind": "member"
     }
   ],
   "bioLinks": [
