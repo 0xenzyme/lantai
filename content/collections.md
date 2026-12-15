@@ -29,6 +29,7 @@
 | [jianan-qizi](collections/jianan-qizi.md) | 建安七子 | literature | 7 |
 | [jiangnan-sida-caizi](collections/jiangnan-sida-caizi.md) | 江南四大才子 | literature | 4 |
 | [jin-chu-kaiguo-nanzheng](collections/jin-chu-kaiguo-nanzheng.md) | 金初开国与南征 | military | 5 |
+| [jingzhao-weishi](collections/jingzhao-weishi.md) | 京兆韦氏 | era | 8 |
 | [kai-guo-huang-di](collections/kai-guo-huang-di.md) | 开国皇帝 | politics | 10 |
 | [kangyongqian-sanchao](collections/kangyongqian-sanchao.md) | 康雍乾三朝 | politics | 3 |
 | [langya-wangshi](collections/langya-wangshi.md) | 琅琊王氏 | era | 9 |

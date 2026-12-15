@@ -42,6 +42,18 @@
       ]
     },
     {
+      "source": "wei-huang-hou",
+      "target": "wei-juyuan",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "韦巨源与韦后结为三等亲"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    },
+    {
       "source": "shangguan-wan-er",
       "target": "wei-huang-hou",
       "type": "peer",
@@ -86,7 +98,9 @@
       ]
     }
   ],
-  "collections": [],
+  "collections": [
+    "jingzhao-weishi"
+  ],
   "aliases": [
     "韦皇后",
     "韦庶人"
@@ -147,6 +161,12 @@
       "work": "旧唐书",
       "part": "卷51·后妃上 韦庶人",
       "kind": "classic"
+    }
+  ],
+  "familyLinks": [
+    {
+      "collectionId": "jingzhao-weishi",
+      "kind": "member"
     }
   ],
   "bioLinks": [
