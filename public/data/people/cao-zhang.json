@@ -34,6 +34,18 @@
   ],
   "relations": [
     {
+      "source": "cao-cao",
+      "target": "cao-zhang",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "父子。本传称曹操之子"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
       "source": "cao-zhang",
       "target": "cao-zhi",
       "type": "kin",
@@ -83,7 +95,9 @@
     }
   ],
   "events": [],
-  "collections": [],
+  "collections": [
+    "peiguo-caoshi"
+  ],
   "aliases": [
     "曹彰",
     "黄须儿"
@@ -138,6 +152,18 @@
       "work": "三国志",
       "part": "魏书·任城陈萧王传",
       "kind": "classic"
+    }
+  ],
+  "familyLinks": [
+    {
+      "collectionId": "peiguo-caoshi",
+      "kind": "member"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "曹操",
+      "personId": "cao-cao"
     }
   ],
   "proseLinks": {
