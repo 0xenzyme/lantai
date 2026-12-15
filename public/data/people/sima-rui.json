@@ -264,6 +264,16 @@
       "topicIds": [
         "liangjin"
       ]
+    },
+    {
+      "source": "sima-rui",
+      "target": "sima-yi",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "司马睿是司马懿的曾孙，琅邪恭王司马觐之子。（晋书卷六·元帝纪）"
+      ],
+      "topicIds": []
     }
   ],
   "events": [
@@ -292,7 +302,9 @@
       ]
     }
   ],
-  "collections": [],
+  "collections": [
+    "henei-simashi"
+  ],
   "aliases": [
     "司马睿",
     "晋元帝"
@@ -420,7 +432,17 @@
       "kind": "classic"
     }
   ],
+  "familyLinks": [
+    {
+      "collectionId": "henei-simashi",
+      "kind": "member"
+    }
+  ],
   "bioLinks": [
+    {
+      "text": "司马懿",
+      "personId": "sima-yi"
+    },
     {
       "text": "王导",
       "personId": "wang-dao"

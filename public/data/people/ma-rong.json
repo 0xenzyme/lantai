@@ -48,6 +48,18 @@
       ]
     },
     {
+      "source": "ma-rong",
+      "target": "ma-yuan",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "马融是马援兄马余之孙，父马严"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
       "source": "liu-bao",
       "target": "ma-rong",
       "type": "ruler-subject",
@@ -157,7 +169,9 @@
     }
   ],
   "events": [],
-  "collections": [],
+  "collections": [
+    "fufeng-mashi"
+  ],
   "aliases": [
     "马融",
     "马季长"
@@ -435,7 +449,17 @@
       "kind": "classic"
     }
   ],
+  "familyLinks": [
+    {
+      "collectionId": "fufeng-mashi",
+      "kind": "member"
+    }
+  ],
   "bioLinks": [
+    {
+      "text": "马援",
+      "personId": "ma-yuan"
+    },
     {
       "text": "邓骘",
       "personId": "deng-zhi-121"

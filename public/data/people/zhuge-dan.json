@@ -138,6 +138,16 @@
       "topicIds": [
         "sanguo"
       ]
+    },
+    {
+      "source": "zhuge-dan",
+      "target": "zhuge-hui",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "诸葛恢的祖父是诸葛诞，父亲是诸葛靓。（晋书卷七十七·诸葛恢传）"
+      ],
+      "topicIds": []
     }
   ],
   "events": [
@@ -148,7 +158,9 @@
       ]
     }
   ],
-  "collections": [],
+  "collections": [
+    "langya-zhugeshi"
+  ],
   "aliases": [
     "诸葛诞",
     "诸葛公休"
@@ -225,6 +237,12 @@
       "work": "三国志",
       "part": "魏书·王毌丘诸葛邓钟传",
       "kind": "classic"
+    }
+  ],
+  "familyLinks": [
+    {
+      "collectionId": "langya-zhugeshi",
+      "kind": "member"
     }
   ],
   "bioLinks": [
