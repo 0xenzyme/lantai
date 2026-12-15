@@ -76,6 +76,7 @@
 | [wenjing-zhizhi](collections/wenjing-zhizhi.md) | 文景之治 | politics | 5 |
 | [wudai-kaiguo-huangdi](collections/wudai-kaiguo-huangdi.md) | 五代开国皇帝 | politics | 5 |
 | [wujun-lushi](collections/wujun-lushi.md) | 吴郡陆氏 | era | 4 |
+| [wuxing-shenshi](collections/wuxing-shenshi.md) | 吴兴沈氏 | era | 6 |
 | [wuxu-bianfa](collections/wuxu-bianfa.md) | 戊戌变法 | politics | 5 |
 | [xi-han-ming-jiang](collections/xi-han-ming-jiang.md) | 西汉名将 | military | 3 |
 | [xingyang-zhengshi](collections/xingyang-zhengshi.md) | 荥阳郑氏 | era | 6 |
