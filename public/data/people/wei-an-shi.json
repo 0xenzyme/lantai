@@ -57,6 +57,18 @@
       ]
     },
     {
+      "source": "wei-an-shi",
+      "target": "wei-juyuan",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "韦安石与韦巨源为近属"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    },
+    {
       "source": "wu-zetian",
       "target": "wei-an-shi",
       "type": "ruler-subject",
@@ -151,10 +163,22 @@
       "topicIds": [
         "tang"
       ]
+    },
+    {
+      "source": "wei-an-shi",
+      "target": "wei-xiaokuan",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "韦安石是周大司空、郧国公韦孝宽的曾孙。（旧唐书卷九十二·韦安石传）"
+      ],
+      "topicIds": []
     }
   ],
   "events": [],
-  "collections": [],
+  "collections": [
+    "jingzhao-weishi"
+  ],
   "aliases": [
     "韦安石"
   ],
@@ -326,6 +350,12 @@
       "work": "资治通鉴",
       "part": "卷211·唐纪二十七",
       "kind": "classic"
+    }
+  ],
+  "familyLinks": [
+    {
+      "collectionId": "jingzhao-weishi",
+      "kind": "member"
     }
   ],
   "bioLinks": [

@@ -24,14 +24,18 @@
 | [haishang-yuanhang](collections/haishang-yuanhang.md) | 海上远航 | era | 3 |
 | [han-chu-san-jie](collections/han-chu-san-jie.md) | 汉初三杰 | era | 3 |
 | [hedong-peishi](collections/hedong-peishi.md) | 河东裴氏 | era | 4 |
+| [hedong-xueshi](collections/hedong-xueshi.md) | 河东薛氏 | era | 6 |
 | [heqin-gongzhu](collections/heqin-gongzhu.md) | 和亲公主 | politics | 4 |
 | [hongnong-yangshi](collections/hongnong-yangshi.md) | 弘农杨氏 | era | 5 |
 | [jianan-qizi](collections/jianan-qizi.md) | 建安七子 | literature | 7 |
 | [jiangnan-sida-caizi](collections/jiangnan-sida-caizi.md) | 江南四大才子 | literature | 4 |
 | [jin-chu-kaiguo-nanzheng](collections/jin-chu-kaiguo-nanzheng.md) | 金初开国与南征 | military | 5 |
+| [jingzhao-dushi](collections/jingzhao-dushi.md) | 京兆杜氏 | era | 6 |
+| [jingzhao-weishi](collections/jingzhao-weishi.md) | 京兆韦氏 | era | 8 |
 | [kai-guo-huang-di](collections/kai-guo-huang-di.md) | 开国皇帝 | politics | 10 |
 | [kangyongqian-sanchao](collections/kangyongqian-sanchao.md) | 康雍乾三朝 | politics | 3 |
 | [langya-wangshi](collections/langya-wangshi.md) | 琅琊王氏 | era | 9 |
+| [langya-zhugeshi](collections/langya-zhugeshi.md) | 琅邪诸葛氏 | era | 6 |
 | [lanling-xiaoshi](collections/lanling-xiaoshi.md) | 兰陵萧氏 | era | 4 |
 | [liao-dihou-yu-nanbeimian](collections/liao-dihou-yu-nanbeimian.md) | 辽代帝后与南北面官 | politics | 4 |
 | [lidai-fuzheng-dachen](collections/lidai-fuzheng-dachen.md) | 历代辅政大臣 | politics | 6 |
@@ -77,6 +81,7 @@
 | [wenjing-zhizhi](collections/wenjing-zhizhi.md) | 文景之治 | politics | 5 |
 | [wudai-kaiguo-huangdi](collections/wudai-kaiguo-huangdi.md) | 五代开国皇帝 | politics | 5 |
 | [wujun-lushi](collections/wujun-lushi.md) | 吴郡陆氏 | era | 4 |
+| [wuxing-shenshi](collections/wuxing-shenshi.md) | 吴兴沈氏 | era | 6 |
 | [wuxu-bianfa](collections/wuxu-bianfa.md) | 戊戌变法 | politics | 5 |
 | [xi-han-ming-jiang](collections/xi-han-ming-jiang.md) | 西汉名将 | military | 3 |
 | [xingyang-zhengshi](collections/xingyang-zhengshi.md) | 荥阳郑氏 | era | 6 |
