@@ -24,6 +24,7 @@
 | [haishang-yuanhang](collections/haishang-yuanhang.md) | 海上远航 | era | 3 |
 | [han-chu-san-jie](collections/han-chu-san-jie.md) | 汉初三杰 | era | 3 |
 | [hedong-peishi](collections/hedong-peishi.md) | 河东裴氏 | era | 4 |
+| [henei-simashi](collections/henei-simashi.md) | 河内司马氏 | era | 7 |
 | [heqin-gongzhu](collections/heqin-gongzhu.md) | 和亲公主 | politics | 4 |
 | [hongnong-yangshi](collections/hongnong-yangshi.md) | 弘农杨氏 | era | 5 |
 | [jianan-qizi](collections/jianan-qizi.md) | 建安七子 | literature | 7 |
