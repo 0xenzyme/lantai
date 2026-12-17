@@ -19,7 +19,7 @@
   ],
   "summary": "六朝古都与明初、民国首都，依长江天险为东南政局枢轴。",
   "eventCount": 56,
-  "personCount": 173,
+  "personCount": 174,
   "dynasties": [
     "three-kingdoms",
     "western-jin",
@@ -10495,6 +10495,49 @@
     },
     {
       "person": {
+        "id": "zhang-jing",
+        "name": "张经",
+        "display": "张经",
+        "birthAccuracy": "unknown",
+        "death": 1555,
+        "deathAccuracy": "exact",
+        "deathNote": "《明史》卷205本传记嘉靖三十四年（1555）五月逮经，其年十月与巡抚李天宠俱斩；卷18《世宗本纪二》系三十四年冬十月庚寅杀张经。",
+        "title": "嘉靖东南抗倭总督，王江泾大捷后蒙冤被杀",
+        "bio": "张经，字廷彝，侯官人，初冒蔡姓，久之乃复。正德十二年（1517）进士，除嘉兴知县。嘉靖四年召为吏科给事中，历户科都给事中，数有论劾。擢太仆少卿，历右副都御史，协理院事。\n\n嘉靖十六年，张经进兵部右侍郎，总督两广军务。断藤峡贼侯公丁据弩滩为乱，张经与御史邹尧臣等定计，以军事委副使翁万达，诱执公丁；又分遣左右军进讨罗运山，俘其众四百五十，招降二千九百有奇，捷闻进左侍郎、加秩一级。寻与毛伯温定计抚定安南，再进右都御史；平思恩九土司及琼州黎，进兵部尚书。后以母忧归，服阕起三边总督，因给事中刘起宗言其在两广克饷银而寝命。\n\n嘉靖三十二年，张经起为南京户部尚书，就改兵部。三十三年五月，朝议以倭寇猖獗设总督大臣，命经不解部务，总督江南、江北、浙江、山东、福建、湖广诸军，便宜行事，并征两广狼土兵听用；十一月，改右都御史兼兵部右侍郎，专办讨贼。时倭寇二万余据柘林、川沙洼，张经鉴于江、浙、山东兵屡败，决意待狼土兵集齐再行捣巢。三十四年三月，田州瓦氏兵、东兰诸兵先至，张经分别隶于俞大猷、邹继芳、汤克宽，分屯金山卫、闵港、乍浦，掎贼三面以待永顺、保靖兵之集。\n\n会侍郎赵文华以祭海至，与浙江巡按胡宗宪相附，屡催张经进兵。张经持重，欲待永、保兵至夹攻以求万全，不听文华。文华遂密疏劾经糜饷殃民、畏贼失机，严嵩附和其说，世宗大怒，于三十四年五月下诏逮经。方文华拜疏时，永、保兵已至，当日即有石塘湾之捷；五月初一，倭突嘉兴，张经遣卢镗、俞大猷、汤克宽合战于王江泾，斩贼首一千九百余级，焚溺死者甚众，为自军兴以来战功第一。然世宗深信严嵩之言，谓文华、宗宪合谋进剿而经冒功，廷杖论救之给事中李用敬等。张经逮至京师，自陈任总督半载前后俘斩五千，乞赐原宥，帝终不纳，论死系狱。嘉靖三十四年（1555）十月，张经与浙江巡抚李天宠俱斩，天下冤之。隆庆初，复官，谥襄湣。",
+        "tags": [
+          "明",
+          "抗倭"
+        ],
+        "categories": [
+          "minister",
+          "general"
+        ],
+        "primary": "minister",
+        "polity": [
+          "ming"
+        ],
+        "gender": "male",
+        "activePlaces": [
+          "fuzhou",
+          "nanjing",
+          "hangzhou",
+          "suzhou"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "ming"
+      ],
+      "aliases": [
+        "廷彝",
+        "蔡经"
+      ],
+      "roles": [
+        "active"
+      ]
+    },
+    {
+      "person": {
         "id": "ye-xianggao",
         "name": "叶向高",
         "display": "叶向高",
@@ -11428,6 +11471,18 @@
           {
             "text": "赵匡胤",
             "personId": "zhao-kuangyin"
+          },
+          {
+            "text": "耶律阿保机",
+            "personId": "yelv-abaoji"
+          },
+          {
+            "text": "完颜阿骨打",
+            "personId": "wanyan-aguda"
+          },
+          {
+            "text": "李元昊",
+            "personId": "li-yuanhao"
           }
         ]
       },
@@ -11435,15 +11490,22 @@
       "id": "kai-guo-huang-di",
       "name": "开国皇帝",
       "category": "politics",
-      "summary": "杨坚建隋在先，灭陈在后；赵匡胤建宋，北汉则到宋太宗时才归降。从十位君主的经历看，开国、定国号与统一各在何时发生。",
+      "summary": "杨坚建隋在先，灭陈在后；赵匡胤建宋，北汉则到宋太宗时才归降；耶律阿保机、完颜阿骨打、李元昊则在边疆另立国号。从十九位君主的经历看，开国、定国号与统一各在何时发生。",
       "featuredOrder": 3,
       "listType": "curated",
       "dynasties": [
         "qin",
         "western-han",
+        "eastern-han",
+        "western-jin",
+        "eastern-jin",
+        "northern-southern",
         "sui",
         "tang",
+        "liao",
         "song",
+        "xixia",
+        "jin-chao",
         "mongol",
         "yuan",
         "ming",
@@ -11459,6 +11521,19 @@
         "沛公",
         "汉王",
         "高祖",
+        "刘秀",
+        "汉光武帝",
+        "司马炎",
+        "晋武帝司马炎",
+        "司马安世",
+        "晋武帝",
+        "司马睿",
+        "晋元帝司马睿",
+        "晋元帝",
+        "拓跋珪",
+        "道武帝拓跋珪",
+        "拓跋涉珪",
+        "道武帝",
         "杨坚",
         "隋文帝杨坚",
         "杨那罗延",
@@ -11467,9 +11542,24 @@
         "唐高祖李渊",
         "李叔德",
         "唐高祖",
+        "耶律阿保机",
+        "辽太祖",
         "赵匡胤",
         "宋太祖",
         "赵香孩",
+        "李元昊",
+        "嵬名曩霄",
+        "赵元昊",
+        "曩霄",
+        "嵬名吾祖",
+        "兀卒",
+        "完颜阿骨打",
+        "金太祖",
+        "完颜旻",
+        "赵构",
+        "宋高宗",
+        "康王赵构",
+        "德寿太上皇",
         "铁木真",
         "元太祖",
         "成吉思汗",
@@ -11479,21 +11569,33 @@
         "朱元璋",
         "明太祖朱元璋",
         "努尔哈赤",
-        "皇太极"
+        "皇太极",
+        "福临",
+        "顺治",
+        "清世祖"
       ],
       "memberIds": [
         "ying-zheng",
         "liu-bang",
+        "liu-xiu",
+        "sima-yan",
+        "sima-rui",
+        "tuoba-gui",
         "yang-jian",
         "li-yuan",
+        "yelv-abaoji",
         "zhao-kuangyin",
+        "li-yuanhao",
+        "wanyan-aguda",
+        "zhao-gou",
         "tie-mu-zhen",
         "hu-bi-lie",
         "zhu-yuanzhang",
         "nu-er-ha-chi",
-        "hong-taiji"
+        "hong-taiji",
+        "fu-lin"
       ],
-      "memberCount": 10,
+      "memberCount": 19,
       "featuredMembers": [
         {
           "id": "ying-zheng",
@@ -11869,8 +11971,24 @@
       "proseLinks": {
         "summary": [
           {
-            "text": "徐光启",
-            "personId": "xu-guangqi"
+            "text": "蔡伦",
+            "personId": "cai-lun"
+          },
+          {
+            "text": "张衡",
+            "personId": "zhang-heng"
+          },
+          {
+            "text": "毕昇",
+            "personId": "bi-sheng"
+          },
+          {
+            "text": "苏颂",
+            "personId": "su-song"
+          },
+          {
+            "text": "郭守敬",
+            "personId": "guo-shoujing"
           }
         ]
       },
@@ -11878,34 +11996,74 @@
       "id": "gudai-kexuejia",
       "name": "古代科学家",
       "category": "thought",
-      "summary": "地动仪落了铜丸，京师却无人觉得地动，该信哪一边？从史书所记的陇西驿报，到徐光启面对的一次日食失算，五个事例各有可以核对的凭据。",
+      "summary": "涵盖天文历算、造纸印刷、农学地理、医药本草与建筑工艺的十八位古代实践者：从墨家器械、蔡伦造纸、张衡地动仪，到毕昇活字、苏颂仪象台、郭守敬制器与明代《本草纲目》《天工开物》，展现古代科技实证与记录的传统。",
       "featuredOrder": 45,
       "listType": "curated",
       "dynasties": [
+        "warring-states",
         "eastern-han",
+        "three-kingdoms",
         "northern-southern",
+        "tang",
         "song",
         "yuan",
         "ming"
       ],
       "memberSearchTerms": [
+        "墨翟",
+        "墨子",
+        "子墨子",
+        "蔡伦",
+        "敬仲",
+        "蔡侯",
         "张衡",
         "张平子",
+        "刘徽",
         "祖冲之",
         "祖文远",
+        "郦道元",
+        "郦善长",
+        "贾思勰",
+        "张遂",
+        "一行",
+        "僧一行",
+        "毕昇",
+        "苏颂",
+        "苏子容",
         "沈括",
         "沈存中",
+        "李诫",
         "郭守敬",
-        "徐光启"
+        "李时珍",
+        "东璧",
+        "朱载堉",
+        "徐光启",
+        "徐霞客",
+        "徐弘祖",
+        "振之",
+        "宋应星"
       ],
       "memberIds": [
+        "mo-zi",
+        "cai-lun",
         "zhang-heng",
+        "liu-hui",
         "zu-chongzhi",
+        "li-daoyuan",
+        "jia-si-xie",
+        "yi-xing",
+        "bi-sheng",
+        "su-song",
         "shen-kuo",
+        "li-jie",
         "guo-shoujing",
-        "xu-guangqi"
+        "li-shi-zhen",
+        "zhu-zaiyu",
+        "xu-guangqi",
+        "xu-xiake",
+        "song-yingxing"
       ],
-      "memberCount": 5,
+      "memberCount": 18,
       "featuredMembers": []
     },
     {
@@ -11960,12 +12118,42 @@
       "proseLinks": {
         "summary": [
           {
-            "text": "王敦",
-            "personId": "wang-dun"
+            "text": "王羲之",
+            "personId": "wang-xizhi"
           },
           {
-            "text": "王导",
-            "personId": "wang-dao"
+            "text": "王昙首",
+            "personId": "wang-tanshou"
+          },
+          {
+            "text": "王僧虔",
+            "personId": "wang-sengqian"
+          },
+          {
+            "text": "王俭",
+            "personId": "wang-jian-nanchang"
+          },
+          {
+            "text": "王融",
+            "personId": "wang-rong-yuanchang"
+          },
+          {
+            "text": "王筠",
+            "personId": "wang-jun-yun"
+          },
+          {
+            "text": "王肃",
+            "personId": "wang-su-gongyi"
+          },
+          {
+            "text": "西晋",
+            "kind": "era",
+            "id": "western-jin"
+          },
+          {
+            "text": "东晋",
+            "kind": "era",
+            "id": "eastern-jin"
           }
         ]
       },
@@ -11973,7 +12161,7 @@
       "id": "langya-wangshi",
       "name": "琅琊王氏",
       "category": "era",
-      "summary": "王敦与王导曾一同辅佐司马睿。等王敦举兵，王导却要带子弟到朝廷待罪。两人同属一门，临事的选择却差点牵连全家。",
+      "summary": "琅琊临沂王氏从西晋清谈与东晋「王与马，共天下」起家，既出王羲之父子书圣一脉，又在南朝宋齐梁延续为王昙首、王僧虔、王俭、王融、王筠等清望世家，更有王肃北奔北魏参与孝文帝礼制改革。",
       "tags": [
         "世家大族"
       ],
@@ -12000,9 +12188,18 @@
         "大令",
         "王神爱",
         "安僖王皇后",
+        "王昙首",
+        "王僧虔",
         "王俭",
         "王仲宝",
         "南昌文宪公",
+        "王晏",
+        "王肃",
+        "王融",
+        "王元长",
+        "王筠",
+        "王元礼",
+        "一字子慎",
         "谢道韫"
       ],
       "memberIds": [
@@ -12014,17 +12211,43 @@
         "wang-ningzhi",
         "wang-xianzhi",
         "wang-shenai",
-        "wang-jian-nanchang"
+        "wang-tanshou",
+        "wang-sengqian",
+        "wang-jian-nanchang",
+        "wang-yan-nanqi",
+        "wang-su-gongyi",
+        "wang-rong-yuanchang",
+        "wang-jun-yun"
       ],
-      "memberCount": 9,
+      "memberCount": 15,
       "featuredMembers": []
     },
     {
       "proseLinks": {
         "summary": [
           {
+            "text": "张衡",
+            "personId": "zhang-heng"
+          },
+          {
+            "text": "刘徽",
+            "personId": "liu-hui"
+          },
+          {
+            "text": "祖冲之",
+            "personId": "zu-chongzhi"
+          },
+          {
+            "text": "李冶",
+            "personId": "li-ye-yuan"
+          },
+          {
             "text": "郭守敬",
             "personId": "guo-shoujing"
+          },
+          {
+            "text": "朱载堉",
+            "personId": "zhu-zaiyu"
           },
           {
             "text": "徐光启",
@@ -12033,6 +12256,10 @@
           {
             "text": "梅文鼎",
             "personId": "mei-wending"
+          },
+          {
+            "text": "李善兰",
+            "personId": "li-shanlan"
           }
         ]
       },
@@ -12040,10 +12267,12 @@
       "id": "gudai-tianwen-shuxue",
       "name": "古代天文历算家",
       "category": "thought",
-      "summary": "元代修历，郭守敬先问测天的仪器准不准。到了明清，同一部《授时历》又有两种读法：徐光启从一次日食失算看出历法该修了，梅文鼎却从历经里读出值得逐条补注的算法。",
+      "summary": "从张衡浑天仪、刘徽割圆术与祖冲之密率，到李冶天元术、郭守敬制器修历，再到明清朱载堉、徐光启、梅文鼎与李善兰对传统历算与西算的会通，读中国古代天文数学的演进。",
       "featuredOrder": 62,
       "listType": "curated",
       "dynasties": [
+        "eastern-han",
+        "three-kingdoms",
         "northern-southern",
         "tang",
         "song",
@@ -12052,6 +12281,9 @@
         "qing"
       ],
       "memberSearchTerms": [
+        "张衡",
+        "张平子",
+        "刘徽",
         "祖冲之",
         "祖文远",
         "张遂",
@@ -12059,7 +12291,9 @@
         "僧一行",
         "沈括",
         "沈存中",
+        "李冶",
         "郭守敬",
+        "朱载堉",
         "徐光启",
         "梅文鼎",
         "李善兰",
@@ -12067,15 +12301,19 @@
         "秋纫"
       ],
       "memberIds": [
+        "zhang-heng",
+        "liu-hui",
         "zu-chongzhi",
         "yi-xing",
         "shen-kuo",
+        "li-ye-yuan",
         "guo-shoujing",
+        "zhu-zaiyu",
         "xu-guangqi",
         "mei-wending",
         "li-shanlan"
       ],
-      "memberCount": 7,
+      "memberCount": 11,
       "featuredMembers": []
     },
     {
@@ -12086,13 +12324,28 @@
             "personId": "wang-yun"
           },
           {
-            "text": "王凌",
-            "personId": "wang-ling"
+            "text": "王思政",
+            "personId": "wang-sizheng"
           },
           {
-            "text": "长安",
-            "kind": "place",
-            "id": "changan"
+            "text": "王缙",
+            "personId": "wang-jin"
+          },
+          {
+            "text": "王涯",
+            "personId": "wang-ya"
+          },
+          {
+            "text": "王忠嗣",
+            "personId": "wang-zhong-si"
+          },
+          {
+            "text": "王翰",
+            "personId": "wang-han"
+          },
+          {
+            "text": "王维",
+            "personId": "wang-wei"
           }
         ]
       },
@@ -12100,7 +12353,7 @@
       "id": "taiyuan-wangshi",
       "name": "太原王氏",
       "category": "era",
-      "summary": "长安城破，王允不肯随吕布离去，年少的侄子王凌却翻城逃回太原。后来王凌与晋阳人王昶齐名，王昶年纪小，待他如兄。",
+      "summary": "太原王氏以祁县、晋阳二支最为著称：汉晋间有王允叔侄与王昶父子，西魏有死守颍川的王思政；入唐以后，太原王氏更迭出宰相王珪、王缙、王涯，名将王忠嗣，以及诗人王翰、王维。",
       "tags": [
         "世家大族"
       ],
@@ -12109,7 +12362,9 @@
       "dynasties": [
         "eastern-han",
         "three-kingdoms",
-        "western-jin"
+        "western-jin",
+        "northern-southern",
+        "tang"
       ],
       "memberSearchTerms": [
         "王允",
@@ -12119,24 +12374,39 @@
         "王昶",
         "王文舒",
         "王浑",
-        "王玄冲"
+        "王玄冲",
+        "王思政",
+        "王珪",
+        "叔玠",
+        "永宁懿公",
+        "王翰",
+        "王维",
+        "王摩诘",
+        "王右丞",
+        "诗佛",
+        "王忠嗣",
+        "王缙",
+        "王涯"
       ],
       "memberIds": [
         "wang-yun",
         "wang-ling",
         "wang-chang",
-        "wang-hun"
+        "wang-hun",
+        "wang-sizheng",
+        "wang-gui",
+        "wang-han",
+        "wang-wei",
+        "wang-zhong-si",
+        "wang-jin",
+        "wang-ya"
       ],
-      "memberCount": 4,
+      "memberCount": 11,
       "featuredMembers": []
     },
     {
       "proseLinks": {
         "summary": [
-          {
-            "text": "陆机",
-            "personId": "lu-ji"
-          },
           {
             "text": "陆逊",
             "personId": "lu-xun"
@@ -12146,13 +12416,26 @@
             "personId": "lu-kang"
           },
           {
+            "text": "陆机",
+            "personId": "lu-ji"
+          },
+          {
             "text": "陆云",
             "personId": "lu-yun"
+          },
+          {
+            "text": "陆晔",
+            "personId": "lu-ye"
           },
           {
             "text": "洛阳",
             "kind": "place",
             "id": "luoyang"
+          },
+          {
+            "text": "东晋",
+            "kind": "era",
+            "id": "eastern-jin"
           }
         ]
       },
@@ -12160,7 +12443,7 @@
       "id": "wujun-lushi",
       "name": "吴郡陆氏",
       "category": "era",
-      "summary": "在洛阳，有人当众问陆机，陆逊、陆抗跟他到底有多亲。陆机料定对方明知故问，弟弟陆云却说，两地相隔这么远，他也许当真不知道。",
+      "summary": "吴郡陆氏在东吴由陆逊、陆抗父子镇守荆襄，吴亡后陆机、陆云兄弟入洛阳以文章闻名；从弟陆晔则仕于东晋，历事元、明、成三帝，延续江东冠族声望。",
       "tags": [
         "世家大族"
       ],
@@ -12168,7 +12451,8 @@
       "listType": "curated",
       "dynasties": [
         "three-kingdoms",
-        "western-jin"
+        "western-jin",
+        "eastern-jin"
       ],
       "memberSearchTerms": [
         "陆逊",
@@ -12178,15 +12462,17 @@
         "陆机",
         "陆士衡",
         "陆云",
-        "陆士龙"
+        "陆士龙",
+        "陆晔"
       ],
       "memberIds": [
         "lu-xun",
         "lu-kang",
         "lu-ji",
-        "lu-yun"
+        "lu-yun",
+        "lu-ye"
       ],
-      "memberCount": 4,
+      "memberCount": 5,
       "featuredMembers": []
     },
     {
@@ -12199,6 +12485,23 @@
           {
             "text": "庾亮",
             "personId": "yu-liang"
+          },
+          {
+            "text": "庾冰",
+            "personId": "yu-bing"
+          },
+          {
+            "text": "庾翼",
+            "personId": "yu-yi"
+          },
+          {
+            "text": "庾道怜",
+            "personId": "yu-daolian"
+          },
+          {
+            "text": "东晋",
+            "kind": "era",
+            "id": "eastern-jin"
           }
         ]
       },
@@ -12206,7 +12509,7 @@
       "id": "yingchuan-yushi",
       "name": "颍川庾氏",
       "category": "era",
-      "summary": "大臣几次求为太后父母追赠名号，庾文君都没有答应。可在成帝年幼的朝廷里，奏事要呈给她，诏令由她的兄长庾亮掌管，庾家早已身在政局中央。",
+      "summary": "东晋成帝年幼即位，颍川鄢陵庾文君以皇太后临朝，兄长庾亮、庾冰、庾翼相继执掌中枢与荆襄重镇；次代更有庾冰之女庾道怜入主中宫，成为晋废帝皇后。",
       "tags": [
         "世家大族"
       ],
@@ -12224,6 +12527,9 @@
         "庾冰",
         "庾翼",
         "庾稚恭",
+        "庾道怜",
+        "废帝孝庾皇后",
+        "孝皇后",
         "桓温",
         "桓元子"
       ],
@@ -12231,17 +12537,26 @@
         "yu-wenjun",
         "yu-liang",
         "yu-bing",
-        "yu-yi"
+        "yu-yi",
+        "yu-daolian"
       ],
-      "memberCount": 4,
+      "memberCount": 5,
       "featuredMembers": []
     },
     {
       "proseLinks": {
         "summary": [
           {
+            "text": "桓荣",
+            "personId": "huan-rong"
+          },
+          {
             "text": "桓温",
             "personId": "huan-wen"
+          },
+          {
+            "text": "桓豁",
+            "personId": "huan-huo"
           },
           {
             "text": "桓冲",
@@ -12250,6 +12565,16 @@
           {
             "text": "桓玄",
             "personId": "huan-xuan"
+          },
+          {
+            "text": "东汉",
+            "kind": "era",
+            "id": "eastern-han"
+          },
+          {
+            "text": "东晋",
+            "kind": "era",
+            "id": "eastern-jin"
           }
         ]
       },
@@ -12257,16 +12582,19 @@
       "id": "qiaoguo-huanshi",
       "name": "谯国桓氏",
       "category": "era",
-      "summary": "桓温身后，官属来向他的弟弟桓冲辞行。桓冲摸着年仅七岁的侄子桓玄的头，告诉他，这些都是你家的旧吏。孩子当场落泪，叔侄日后对待晋室却大不相同。",
+      "summary": "谯国龙亢桓氏的渊源可上溯至东汉授《欧阳尚书》的帝师桓荣。九世以后，桓彝诸子桓温、桓豁、桓冲在东晋相继执掌荆襄重兵，桓冲主动辞扬州以安朝廷，桓温之子桓玄却走上了逼禅篡晋之路。",
       "tags": [
         "世家大族"
       ],
       "featuredOrder": 88,
       "listType": "curated",
       "dynasties": [
+        "eastern-han",
         "eastern-jin"
       ],
       "memberSearchTerms": [
+        "桓荣",
+        "桓春卿",
         "桓温",
         "桓元子",
         "桓豁",
@@ -12279,28 +12607,45 @@
         "庾稚恭"
       ],
       "memberIds": [
+        "huan-rong",
         "huan-wen",
         "huan-huo",
         "huan-chong",
         "huan-xuan"
       ],
-      "memberCount": 4,
+      "memberCount": 5,
       "featuredMembers": []
     },
     {
       "proseLinks": {
         "summary": [
           {
+            "text": "萧思话",
+            "personId": "xiao-sihua"
+          },
+          {
             "text": "萧子良",
             "personId": "xiao-ziliang"
           },
           {
-            "text": "萧衍",
-            "personId": "xiao-yan"
-          },
-          {
             "text": "萧统",
             "personId": "xiao-tong"
+          },
+          {
+            "text": "萧詧",
+            "personId": "xiao-cha"
+          },
+          {
+            "text": "萧瑀",
+            "personId": "xiao-yu"
+          },
+          {
+            "text": "萧倣",
+            "personId": "xiao-fang"
+          },
+          {
+            "text": "萧遘",
+            "personId": "xiao-gou"
           }
         ]
       },
@@ -12308,16 +12653,19 @@
       "id": "lanling-xiaoshi",
       "name": "兰陵萧氏",
       "category": "era",
-      "summary": "萧子良在西邸招集文士，座中有沈约、谢朓，也有后来建立梁朝的萧衍。到萧衍长子萧统做太子时，文人又聚到东宫，与这位《文选》的编者一起论书。",
+      "summary": "兰陵萧氏自刘宋皇舅房萧思话起显赫江左，齐、梁两代相继建国，萧子良西邸与萧统东宫各聚一代文士；梁亡之后，后梁萧詧一脉入隋仕唐，仍迭出萧瑀、萧倣、萧遘等宰相。",
       "tags": [
         "世家大族"
       ],
       "featuredOrder": 89,
       "listType": "curated",
       "dynasties": [
-        "northern-southern"
+        "northern-southern",
+        "sui",
+        "tang"
       ],
       "memberSearchTerms": [
+        "萧思话",
         "萧道成",
         "齐高帝萧道成",
         "萧绍伯",
@@ -12325,6 +12673,7 @@
         "萧子良",
         "竟陵王",
         "竟陵文宣王",
+        "萧颖胄",
         "萧衍",
         "梁武帝萧衍",
         "萧叔达",
@@ -12332,15 +12681,27 @@
         "萧统",
         "昭明太子萧统",
         "萧德施",
-        "昭明太子"
+        "昭明太子",
+        "萧詧",
+        "萧理孙",
+        "后梁宣帝",
+        "萧瑀",
+        "萧倣",
+        "萧遘"
       ],
       "memberIds": [
+        "xiao-sihua",
         "xiao-daocheng",
         "xiao-ziliang",
+        "xiao-yingzhou",
         "xiao-yan",
-        "xiao-tong"
+        "xiao-tong",
+        "xiao-cha",
+        "xiao-yu",
+        "xiao-fang",
+        "xiao-gou"
       ],
-      "memberCount": 4,
+      "memberCount": 10,
       "featuredMembers": []
     },
     {

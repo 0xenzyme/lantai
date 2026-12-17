@@ -2569,6 +2569,18 @@
           {
             "text": "赵匡胤",
             "personId": "zhao-kuangyin"
+          },
+          {
+            "text": "耶律阿保机",
+            "personId": "yelv-abaoji"
+          },
+          {
+            "text": "完颜阿骨打",
+            "personId": "wanyan-aguda"
+          },
+          {
+            "text": "李元昊",
+            "personId": "li-yuanhao"
           }
         ]
       },
@@ -2576,15 +2588,22 @@
       "id": "kai-guo-huang-di",
       "name": "开国皇帝",
       "category": "politics",
-      "summary": "杨坚建隋在先，灭陈在后；赵匡胤建宋，北汉则到宋太宗时才归降。从十位君主的经历看，开国、定国号与统一各在何时发生。",
+      "summary": "杨坚建隋在先，灭陈在后；赵匡胤建宋，北汉则到宋太宗时才归降；耶律阿保机、完颜阿骨打、李元昊则在边疆另立国号。从十九位君主的经历看，开国、定国号与统一各在何时发生。",
       "featuredOrder": 3,
       "listType": "curated",
       "dynasties": [
         "qin",
         "western-han",
+        "eastern-han",
+        "western-jin",
+        "eastern-jin",
+        "northern-southern",
         "sui",
         "tang",
+        "liao",
         "song",
+        "xixia",
+        "jin-chao",
         "mongol",
         "yuan",
         "ming",
@@ -2600,6 +2619,19 @@
         "沛公",
         "汉王",
         "高祖",
+        "刘秀",
+        "汉光武帝",
+        "司马炎",
+        "晋武帝司马炎",
+        "司马安世",
+        "晋武帝",
+        "司马睿",
+        "晋元帝司马睿",
+        "晋元帝",
+        "拓跋珪",
+        "道武帝拓跋珪",
+        "拓跋涉珪",
+        "道武帝",
         "杨坚",
         "隋文帝杨坚",
         "杨那罗延",
@@ -2608,9 +2640,24 @@
         "唐高祖李渊",
         "李叔德",
         "唐高祖",
+        "耶律阿保机",
+        "辽太祖",
         "赵匡胤",
         "宋太祖",
         "赵香孩",
+        "李元昊",
+        "嵬名曩霄",
+        "赵元昊",
+        "曩霄",
+        "嵬名吾祖",
+        "兀卒",
+        "完颜阿骨打",
+        "金太祖",
+        "完颜旻",
+        "赵构",
+        "宋高宗",
+        "康王赵构",
+        "德寿太上皇",
         "铁木真",
         "元太祖",
         "成吉思汗",
@@ -2620,21 +2667,33 @@
         "朱元璋",
         "明太祖朱元璋",
         "努尔哈赤",
-        "皇太极"
+        "皇太极",
+        "福临",
+        "顺治",
+        "清世祖"
       ],
       "memberIds": [
         "ying-zheng",
         "liu-bang",
+        "liu-xiu",
+        "sima-yan",
+        "sima-rui",
+        "tuoba-gui",
         "yang-jian",
         "li-yuan",
+        "yelv-abaoji",
         "zhao-kuangyin",
+        "li-yuanhao",
+        "wanyan-aguda",
+        "zhao-gou",
         "tie-mu-zhen",
         "hu-bi-lie",
         "zhu-yuanzhang",
         "nu-er-ha-chi",
-        "hong-taiji"
+        "hong-taiji",
+        "fu-lin"
       ],
-      "memberCount": 10,
+      "memberCount": 19,
       "featuredMembers": [
         {
           "id": "ying-zheng",
@@ -2805,19 +2864,11 @@
       ]
     },
     {
-      "proseLinks": {
-        "summary": [
-          {
-            "text": "荀子",
-            "personId": "xun-zi"
-          }
-        ]
-      },
       "contractVersion": 1,
       "id": "zhuzi-baijia",
       "name": "诸子百家",
       "category": "thought",
-      "summary": "看见孩子快掉进井里，人为什么会心惊？孟子从这一念追问仁的起点。荀子却从另一件小事问起：人饿了想吃饭，见到长辈却知道先让，这份礼让是从哪里学来的？",
+      "summary": "涵盖儒、墨、道、法、兵、名、阴阳、纵横与杂家的十九位先秦思想家：从管晏治齐、老孔问礼与孔墨分途，到孟荀性善性恶之辩与法家、兵家、纵横家并起，共同构成春秋战国百家争鸣的图景。",
       "tags": [
         "先秦思想",
         "性善与性恶",
@@ -2827,40 +2878,111 @@
       "listType": "curated",
       "dynasties": [
         "spring-autumn",
-        "warring-states"
+        "warring-states",
+        "qin"
       ],
       "memberSearchTerms": [
+        "管夷吾",
+        "管仲",
+        "晏婴",
+        "老子",
+        "李耳",
+        "老聃",
         "孔丘",
         "孔子",
+        "孙武",
+        "孙子",
         "墨翟",
         "墨子",
         "子墨子",
+        "公孙鞅",
+        "商鞅",
+        "卫鞅",
+        "商君",
+        "申不害",
+        "申子",
+        "孙膑",
         "孟轲",
         "孟子",
         "庄子",
         "庄周",
+        "慎到",
+        "张仪",
+        "苏秦",
+        "邹衍",
+        "邹子",
+        "谈天衍",
+        "公孙龙",
         "荀况",
         "荀子",
+        "吕不韦",
+        "文信侯",
+        "仲父",
         "韩非",
         "韩非子"
       ],
       "memberIds": [
+        "guan-zhong",
+        "yan-ying",
+        "lao-zi",
         "kong-zi",
+        "sun-wu",
         "mo-zi",
+        "shang-yang",
+        "shen-buhai",
+        "sun-bin",
         "meng-zi",
         "zhuang-zhou",
+        "shen-dao",
+        "zhang-yi",
+        "su-qin",
+        "zou-yan",
+        "gongsun-long",
         "xun-zi",
+        "lv-buwei",
         "han-fei"
       ],
-      "memberCount": 6,
+      "memberCount": 19,
       "featuredMembers": []
     },
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "李悝",
+            "personId": "li-kui-wei"
+          },
+          {
+            "text": "吴起",
+            "personId": "wu-qi"
+          },
+          {
+            "text": "商鞅",
+            "personId": "shang-yang"
+          },
+          {
+            "text": "申不害",
+            "personId": "shen-buhai"
+          },
+          {
+            "text": "赵武灵王",
+            "personId": "zhao-yong"
+          },
+          {
+            "text": "乐毅",
+            "personId": "yue-yi"
+          },
+          {
+            "text": "李斯",
+            "personId": "li-si"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "zhanguo-bianfajia",
       "name": "战国变法家",
       "category": "thought",
-      "summary": "丰年谷贱，魏国怎样让农人不至于白忙？楚国想养兵，可以从哪里省下用度？到了秦国，宗室子弟还能不能单凭出身享有特权？",
+      "summary": "战国至秦统一前推动各国制度转型的七位变革者：从李悝尽地力、吴起削公族、商鞅行农战军功与申不害严刑名，到赵武灵王胡服骑射、乐毅强燕破齐，直至李斯助秦废分封、行郡县。",
       "tags": [
         "战国",
         "变法",
@@ -2870,7 +2992,8 @@
       "featuredOrder": 40,
       "listType": "curated",
       "dynasties": [
-        "warring-states"
+        "warring-states",
+        "qin"
       ],
       "memberSearchTerms": [
         "李悝",
@@ -2880,6 +3003,13 @@
         "商鞅",
         "卫鞅",
         "商君",
+        "申不害",
+        "申子",
+        "赵雍",
+        "赵武灵王",
+        "乐毅",
+        "李斯",
+        "李丞相",
         "魏文侯",
         "文侯（魏）",
         "楚悼王",
@@ -2890,9 +3020,13 @@
       "memberIds": [
         "li-kui-wei",
         "wu-qi",
-        "shang-yang"
+        "shang-yang",
+        "shen-buhai",
+        "zhao-yong",
+        "yue-yi",
+        "li-si"
       ],
-      "memberCount": 3,
+      "memberCount": 7,
       "featuredMembers": []
     }
   ],

@@ -1342,12 +1342,42 @@
       "proseLinks": {
         "summary": [
           {
-            "text": "王敦",
-            "personId": "wang-dun"
+            "text": "王羲之",
+            "personId": "wang-xizhi"
           },
           {
-            "text": "王导",
-            "personId": "wang-dao"
+            "text": "王昙首",
+            "personId": "wang-tanshou"
+          },
+          {
+            "text": "王僧虔",
+            "personId": "wang-sengqian"
+          },
+          {
+            "text": "王俭",
+            "personId": "wang-jian-nanchang"
+          },
+          {
+            "text": "王融",
+            "personId": "wang-rong-yuanchang"
+          },
+          {
+            "text": "王筠",
+            "personId": "wang-jun-yun"
+          },
+          {
+            "text": "王肃",
+            "personId": "wang-su-gongyi"
+          },
+          {
+            "text": "西晋",
+            "kind": "era",
+            "id": "western-jin"
+          },
+          {
+            "text": "东晋",
+            "kind": "era",
+            "id": "eastern-jin"
           }
         ]
       },
@@ -1355,7 +1385,7 @@
       "id": "langya-wangshi",
       "name": "琅琊王氏",
       "category": "era",
-      "summary": "王敦与王导曾一同辅佐司马睿。等王敦举兵，王导却要带子弟到朝廷待罪。两人同属一门，临事的选择却差点牵连全家。",
+      "summary": "琅琊临沂王氏从西晋清谈与东晋「王与马，共天下」起家，既出王羲之父子书圣一脉，又在南朝宋齐梁延续为王昙首、王僧虔、王俭、王融、王筠等清望世家，更有王肃北奔北魏参与孝文帝礼制改革。",
       "tags": [
         "世家大族"
       ],
@@ -1382,9 +1412,18 @@
         "大令",
         "王神爱",
         "安僖王皇后",
+        "王昙首",
+        "王僧虔",
         "王俭",
         "王仲宝",
         "南昌文宪公",
+        "王晏",
+        "王肃",
+        "王融",
+        "王元长",
+        "王筠",
+        "王元礼",
+        "一字子慎",
         "谢道韫"
       ],
       "memberIds": [
@@ -1396,9 +1435,15 @@
         "wang-ningzhi",
         "wang-xianzhi",
         "wang-shenai",
-        "wang-jian-nanchang"
+        "wang-tanshou",
+        "wang-sengqian",
+        "wang-jian-nanchang",
+        "wang-yan-nanqi",
+        "wang-su-gongyi",
+        "wang-rong-yuanchang",
+        "wang-jun-yun"
       ],
-      "memberCount": 9,
+      "memberCount": 15,
       "featuredMembers": []
     },
     {
@@ -1409,13 +1454,28 @@
             "personId": "wang-yun"
           },
           {
-            "text": "王凌",
-            "personId": "wang-ling"
+            "text": "王思政",
+            "personId": "wang-sizheng"
           },
           {
-            "text": "长安",
-            "kind": "place",
-            "id": "changan"
+            "text": "王缙",
+            "personId": "wang-jin"
+          },
+          {
+            "text": "王涯",
+            "personId": "wang-ya"
+          },
+          {
+            "text": "王忠嗣",
+            "personId": "wang-zhong-si"
+          },
+          {
+            "text": "王翰",
+            "personId": "wang-han"
+          },
+          {
+            "text": "王维",
+            "personId": "wang-wei"
           }
         ]
       },
@@ -1423,7 +1483,7 @@
       "id": "taiyuan-wangshi",
       "name": "太原王氏",
       "category": "era",
-      "summary": "长安城破，王允不肯随吕布离去，年少的侄子王凌却翻城逃回太原。后来王凌与晋阳人王昶齐名，王昶年纪小，待他如兄。",
+      "summary": "太原王氏以祁县、晋阳二支最为著称：汉晋间有王允叔侄与王昶父子，西魏有死守颍川的王思政；入唐以后，太原王氏更迭出宰相王珪、王缙、王涯，名将王忠嗣，以及诗人王翰、王维。",
       "tags": [
         "世家大族"
       ],
@@ -1432,7 +1492,9 @@
       "dynasties": [
         "eastern-han",
         "three-kingdoms",
-        "western-jin"
+        "western-jin",
+        "northern-southern",
+        "tang"
       ],
       "memberSearchTerms": [
         "王允",
@@ -1442,24 +1504,39 @@
         "王昶",
         "王文舒",
         "王浑",
-        "王玄冲"
+        "王玄冲",
+        "王思政",
+        "王珪",
+        "叔玠",
+        "永宁懿公",
+        "王翰",
+        "王维",
+        "王摩诘",
+        "王右丞",
+        "诗佛",
+        "王忠嗣",
+        "王缙",
+        "王涯"
       ],
       "memberIds": [
         "wang-yun",
         "wang-ling",
         "wang-chang",
-        "wang-hun"
+        "wang-hun",
+        "wang-sizheng",
+        "wang-gui",
+        "wang-han",
+        "wang-wei",
+        "wang-zhong-si",
+        "wang-jin",
+        "wang-ya"
       ],
-      "memberCount": 4,
+      "memberCount": 11,
       "featuredMembers": []
     },
     {
       "proseLinks": {
         "summary": [
-          {
-            "text": "陆机",
-            "personId": "lu-ji"
-          },
           {
             "text": "陆逊",
             "personId": "lu-xun"
@@ -1469,13 +1546,26 @@
             "personId": "lu-kang"
           },
           {
+            "text": "陆机",
+            "personId": "lu-ji"
+          },
+          {
             "text": "陆云",
             "personId": "lu-yun"
+          },
+          {
+            "text": "陆晔",
+            "personId": "lu-ye"
           },
           {
             "text": "洛阳",
             "kind": "place",
             "id": "luoyang"
+          },
+          {
+            "text": "东晋",
+            "kind": "era",
+            "id": "eastern-jin"
           }
         ]
       },
@@ -1483,7 +1573,7 @@
       "id": "wujun-lushi",
       "name": "吴郡陆氏",
       "category": "era",
-      "summary": "在洛阳，有人当众问陆机，陆逊、陆抗跟他到底有多亲。陆机料定对方明知故问，弟弟陆云却说，两地相隔这么远，他也许当真不知道。",
+      "summary": "吴郡陆氏在东吴由陆逊、陆抗父子镇守荆襄，吴亡后陆机、陆云兄弟入洛阳以文章闻名；从弟陆晔则仕于东晋，历事元、明、成三帝，延续江东冠族声望。",
       "tags": [
         "世家大族"
       ],
@@ -1491,7 +1581,8 @@
       "listType": "curated",
       "dynasties": [
         "three-kingdoms",
-        "western-jin"
+        "western-jin",
+        "eastern-jin"
       ],
       "memberSearchTerms": [
         "陆逊",
@@ -1501,15 +1592,17 @@
         "陆机",
         "陆士衡",
         "陆云",
-        "陆士龙"
+        "陆士龙",
+        "陆晔"
       ],
       "memberIds": [
         "lu-xun",
         "lu-kang",
         "lu-ji",
-        "lu-yun"
+        "lu-yun",
+        "lu-ye"
       ],
-      "memberCount": 4,
+      "memberCount": 5,
       "featuredMembers": []
     },
     {

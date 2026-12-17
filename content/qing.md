@@ -297,3 +297,9 @@
 | [wang-hui-1717](qing/wang-hui-1717.md) | 王翚 | 王翚 | full |
 | [chen-lvhe](qing/chen-lvhe.md) | 陈履和 | 陈履和 | brief |
 | [tang-ying](qing/tang-ying.md) | 唐英 | 唐英 | full |
+| [jin-fu](qing/jin-fu.md) | 靳辅 | 靳辅 | full |
+| [yang-shenxiu](qing/yang-shenxiu.md) | 杨深秀 | 杨深秀 | full |
+| [yang-rui](qing/yang-rui.md) | 杨锐 | 杨锐 | full |
+| [liu-guangdi](qing/liu-guangdi.md) | 刘光第 | 刘光第 | full |
+| [lin-xu](qing/lin-xu.md) | 林旭 | 林旭 | full |
+| [kang-guangren](qing/kang-guangren.md) | 康广仁 | 康广仁 | full |

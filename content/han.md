@@ -211,3 +211,5 @@
 | [wang-zhaojun](han/wang-zhaojun.md) | 王嫱 | 王昭君 | full |
 | [jieyou-gongzhu](han/jieyou-gongzhu.md) | 刘解忧 | 解忧公主 | full |
 | [ban-jieyu](han/ban-jieyu.md) | 班婕妤 | 班婕妤 | full |
+| [ji-an](han/ji-an.md) | 汲黯 | 汲黯 | full |
+| [liu-xijun](han/liu-xijun.md) | 刘细君 | 刘细君 | full |

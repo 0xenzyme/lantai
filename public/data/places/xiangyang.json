@@ -3817,21 +3817,28 @@
       "proseLinks": {
         "summary": [
           {
-            "text": "刘备",
-            "personId": "liu-bei"
-          },
-          {
             "text": "关羽",
             "personId": "guan-yu"
+          },
+          {
+            "text": "张飞",
+            "personId": "zhang-fei"
           },
           {
             "text": "赵云",
             "personId": "zhao-yun"
           },
           {
-            "text": "成都",
-            "kind": "place",
-            "id": "chengdu"
+            "text": "马超",
+            "personId": "ma-chao"
+          },
+          {
+            "text": "黄忠",
+            "personId": "huang-zhong"
+          },
+          {
+            "text": "刘备",
+            "personId": "liu-bei"
           }
         ]
       },
@@ -3843,7 +3850,7 @@
         "五虎大将"
       ],
       "category": "military",
-      "summary": "刘备进位汉中王时，关羽受拜前将军。若翻到同卷的赵云传，却要回到成都平定之时，才读到他受任翊军将军的一笔。",
+      "summary": "《三国志》同卷合传的蜀汉五位核心将领：关羽、张飞、赵云、马超与黄忠。五人或自起兵追随刘备，或归附于益州、汉中战局，撑起蜀汉立国初期的主要战力。",
       "tags": [
         "蜀汉",
         "三国演义",
@@ -3888,24 +3895,56 @@
       "proseLinks": {
         "summary": [
           {
-            "text": "鲁肃",
-            "personId": "lu-su"
+            "text": "曹操",
+            "personId": "cao-cao"
+          },
+          {
+            "text": "贾诩",
+            "personId": "jia-xu"
           },
           {
             "text": "刘备",
             "personId": "liu-bei"
           },
           {
-            "text": "孙权",
-            "personId": "sun-quan"
+            "text": "张飞",
+            "personId": "zhang-fei"
+          },
+          {
+            "text": "赵云",
+            "personId": "zhao-yun"
+          },
+          {
+            "text": "关羽",
+            "personId": "guan-yu"
+          },
+          {
+            "text": "张昭",
+            "personId": "zhang-zhao"
+          },
+          {
+            "text": "周瑜",
+            "personId": "zhou-yu"
+          },
+          {
+            "text": "鲁肃",
+            "personId": "lu-su"
           },
           {
             "text": "诸葛亮",
             "personId": "zhuge-liang"
           },
           {
-            "text": "周瑜",
-            "personId": "zhou-yu"
+            "text": "程普",
+            "personId": "cheng-pu"
+          },
+          {
+            "text": "黄盖",
+            "personId": "huang-gai"
+          },
+          {
+            "text": "甘宁",
+            "personId": "gan-ning"
           }
         ]
       },
@@ -3913,7 +3952,7 @@
       "id": "chibi-zhizhan",
       "name": "赤壁之战",
       "category": "military",
-      "summary": "鲁肃在长坂劝刘备与孙权并力，诸葛亮到柴桑求援。孙权决定出兵之后，才有周瑜与刘备在江上的合击。",
+      "summary": "曹操得荆州后未纳贾诩先抚民之议而顺江东下；刘备在当阳长坂赖张飞断桥、赵云护幼主、关羽舟师接应脱险；江东朝堂上张昭主迎而周瑜、鲁肃主战，诸葛亮出使柴桑促成孙刘合兵，周瑜与程普分任左右督、黄盖建策火攻、甘宁破敌并取夷陵，终成赤壁一战。",
       "tags": [
         "汉末",
         "孙刘联盟",
@@ -3929,56 +3968,91 @@
         "魏武帝曹操",
         "曹孟德",
         "魏武帝",
+        "贾诩",
+        "贾文和",
         "孙权",
         "吴大帝孙权",
         "孙仲谋",
         "吴大帝",
+        "张昭",
+        "张子布",
+        "鲁肃",
+        "鲁子敬",
+        "周瑜",
+        "周公瑾",
+        "周郎",
+        "程普",
+        "程德谋",
+        "德谋",
+        "程公",
+        "黄盖",
+        "黄公覆",
+        "公覆",
+        "甘宁",
+        "甘兴霸",
+        "兴霸",
         "刘备",
         "汉昭烈帝刘备",
         "刘玄德",
         "汉昭烈帝",
-        "周瑜",
-        "周公瑾",
-        "周郎",
-        "鲁肃",
-        "鲁子敬",
         "诸葛亮",
         "诸葛孔明",
-        "武侯"
+        "武侯",
+        "关羽",
+        "关云长",
+        "关公",
+        "张飞",
+        "张益德",
+        "赵云",
+        "赵子龙",
+        "赵顺平"
       ],
       "memberIds": [
         "cao-cao",
+        "jia-xu",
         "sun-quan",
-        "liu-bei",
-        "zhou-yu",
+        "zhang-zhao",
         "lu-su",
-        "zhuge-liang"
+        "zhou-yu",
+        "cheng-pu",
+        "huang-gai",
+        "gan-ning",
+        "liu-bei",
+        "zhuge-liang",
+        "guan-yu",
+        "zhang-fei",
+        "zhao-yun"
       ],
-      "memberCount": 6,
+      "memberCount": 14,
       "featuredMembers": []
     },
     {
       "proseLinks": {
         "summary": [
           {
+            "text": "张辽",
+            "personId": "zhang-liao"
+          },
+          {
             "text": "乐进",
             "personId": "yue-jin"
-          },
-          {
-            "text": "曹操",
-            "personId": "cao-cao"
-          },
-          {
-            "text": "张郃",
-            "personId": "zhang-he"
           },
           {
             "text": "于禁",
             "personId": "yu-jin"
           },
           {
+            "text": "张郃",
+            "personId": "zhang-he"
+          },
+          {
             "text": "徐晃",
             "personId": "xu-huang"
+          },
+          {
+            "text": "官渡",
+            "kind": "place",
+            "id": "guandu"
           }
         ]
       },
@@ -3986,7 +4060,7 @@
       "id": "caowei-wuzi-liangjiang",
       "name": "曹魏五子良将",
       "category": "military",
-      "summary": "官渡战场上，乐进为曹操力战，张郃却是从袁绍军中来降。到了樊城，于禁与徐晃同为援军，结局又截然不同。",
+      "summary": "《三国志》同卷合传的曹魏五位外姓核心将领：张辽、乐进、于禁、张郃与徐晃。五人或起于曹军旧部，或自袁绍、吕布等军归附，历经官渡、合肥、樊城与街亭诸役，构成曹魏军功骨干。",
       "tags": [
         "汉末",
         "曹魏",
@@ -4029,16 +4103,32 @@
       "proseLinks": {
         "summary": [
           {
+            "text": "萧思话",
+            "personId": "xiao-sihua"
+          },
+          {
             "text": "萧子良",
             "personId": "xiao-ziliang"
           },
           {
-            "text": "萧衍",
-            "personId": "xiao-yan"
-          },
-          {
             "text": "萧统",
             "personId": "xiao-tong"
+          },
+          {
+            "text": "萧詧",
+            "personId": "xiao-cha"
+          },
+          {
+            "text": "萧瑀",
+            "personId": "xiao-yu"
+          },
+          {
+            "text": "萧倣",
+            "personId": "xiao-fang"
+          },
+          {
+            "text": "萧遘",
+            "personId": "xiao-gou"
           }
         ]
       },
@@ -4046,16 +4136,19 @@
       "id": "lanling-xiaoshi",
       "name": "兰陵萧氏",
       "category": "era",
-      "summary": "萧子良在西邸招集文士，座中有沈约、谢朓，也有后来建立梁朝的萧衍。到萧衍长子萧统做太子时，文人又聚到东宫，与这位《文选》的编者一起论书。",
+      "summary": "兰陵萧氏自刘宋皇舅房萧思话起显赫江左，齐、梁两代相继建国，萧子良西邸与萧统东宫各聚一代文士；梁亡之后，后梁萧詧一脉入隋仕唐，仍迭出萧瑀、萧倣、萧遘等宰相。",
       "tags": [
         "世家大族"
       ],
       "featuredOrder": 89,
       "listType": "curated",
       "dynasties": [
-        "northern-southern"
+        "northern-southern",
+        "sui",
+        "tang"
       ],
       "memberSearchTerms": [
+        "萧思话",
         "萧道成",
         "齐高帝萧道成",
         "萧绍伯",
@@ -4063,6 +4156,7 @@
         "萧子良",
         "竟陵王",
         "竟陵文宣王",
+        "萧颖胄",
         "萧衍",
         "梁武帝萧衍",
         "萧叔达",
@@ -4070,15 +4164,27 @@
         "萧统",
         "昭明太子萧统",
         "萧德施",
-        "昭明太子"
+        "昭明太子",
+        "萧詧",
+        "萧理孙",
+        "后梁宣帝",
+        "萧瑀",
+        "萧倣",
+        "萧遘"
       ],
       "memberIds": [
+        "xiao-sihua",
         "xiao-daocheng",
         "xiao-ziliang",
+        "xiao-yingzhou",
         "xiao-yan",
-        "xiao-tong"
+        "xiao-tong",
+        "xiao-cha",
+        "xiao-yu",
+        "xiao-fang",
+        "xiao-gou"
       ],
-      "memberCount": 4,
+      "memberCount": 10,
       "featuredMembers": []
     },
     {

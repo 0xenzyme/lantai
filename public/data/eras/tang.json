@@ -54,7 +54,7 @@
   ],
   "summary": "从唐高祖建国到唐亡，人物生命与政治、军事和文化事件在 618—907 年的时间坐标中交织。",
   "group": "sui-tang-wudai",
-  "personCount": 305,
+  "personCount": 310,
   "eventCount": 65,
   "body": "李渊从太原起兵，受隋禅称帝建唐；玄武门之变后李世民即位，贞观年间擒颉利可汗，被西北诸蕃尊为天可汗。武则天改国号为周，中宗时恢复唐号。开元盛世之后，安史之乱使唐朝由盛转衰；到黄巢起兵，唐朝的灭亡已经不远。",
   "capitals": [
@@ -803,23 +803,34 @@
     "bohai-gaoshi",
     "boling-cuishi",
     "chutang-sijie",
+    "fanyang-lushi",
+    "gudai-kexuejia",
     "gudai-tianwen-shuxue",
     "haishang-yuanhang",
     "hedong-peishi",
     "hedong-xueshi",
     "heqin-gongzhu",
+    "hongnong-yangshi",
     "jingzhao-dushi",
     "jingzhao-weishi",
     "kai-guo-huang-di",
+    "lanling-xiaoshi",
+    "lidai-fuzheng-dachen",
     "lidai-jianchen",
     "lidai-mingyi",
+    "lidai-nvshiren",
     "lidai-nvzuozhe",
+    "lidai-shijia",
+    "lidai-zhishui",
     "lingyange-ershisi-gongchen",
     "longxi-lishi",
     "modai-huangdi",
     "pengcheng-liushi",
+    "qinghe-cuishi",
+    "rujia-chuancheng",
     "shengtang-shiren",
     "taishanghuang",
+    "taiyuan-wangshi",
     "tang-bianzai-shiren",
     "tang-song-ba-da-jia",
     "tangchu-mingjiang",
@@ -926,8 +937,33 @@
       "proseLinks": {
         "summary": [
           {
+            "text": "崔寔",
+            "personId": "cui-shi"
+          },
+          {
+            "text": "崔暹",
+            "personId": "cui-xian"
+          },
+          {
+            "text": "崔敦礼",
+            "personId": "cui-dunli"
+          },
+          {
             "text": "崔玄暐",
             "personId": "cui-xuanwei"
+          },
+          {
+            "text": "崔行功",
+            "personId": "cui-xinggong"
+          },
+          {
+            "text": "崔损",
+            "personId": "cui-sun"
+          },
+          {
+            "text": "东汉",
+            "kind": "era",
+            "id": "eastern-han"
           }
         ]
       },
@@ -935,7 +971,7 @@
       "id": "boling-cuishi",
       "name": "博陵崔氏",
       "category": "era",
-      "summary": "儿子做官后送财物回家，做母亲的该不该高兴？崔玄暐的母亲卢氏先问钱是怎么来的。后来崔玄暐管选官，任内一直不肯受人请托。",
+      "summary": "博陵崔氏自东汉教民纺织的崔寔与北齐敢弹权贵的崔暹起，至唐代更屡登台阁：既有魏末徙居关中、使幽州不屈的宰相崔敦礼，也有秉持家训不受请托的崔玄暐与崔行功、崔损一脉。",
       "tags": [
         "世家大族"
       ],
@@ -951,6 +987,7 @@
         "崔子真",
         "崔暹",
         "崔季伦",
+        "崔敦礼",
         "崔行功",
         "崔玄暐",
         "崔晔",
@@ -960,11 +997,12 @@
       "memberIds": [
         "cui-shi",
         "cui-xian",
+        "cui-dunli",
         "cui-xinggong",
         "cui-xuanwei",
         "cui-sun"
       ],
-      "memberCount": 5,
+      "memberCount": 6,
       "featuredMembers": []
     },
     {
@@ -995,7 +1033,7 @@
         "王杨卢骆"
       ],
       "category": "literature",
-      "summary": "王勃在省父途中写《采莲赋》，杨炯向武则天献《盂兰盆赋》，卢照邻病中作《释疾文》，骆宾王以《帝京篇》得名。四人以文词并称，杨炯自己却对名字的先后有话要说。",
+      "summary": "初唐以文词齐名、并称「王杨卢骆」的四位文学家：王勃、杨炯、卢照邻与骆宾王。四人突破宫廷应制诗文的局促格局，拓展五律与歌行题材，开启盛唐诗歌气象之先声。",
       "featuredOrder": 33,
       "listType": "traditional",
       "dynasties": [
@@ -1027,8 +1065,206 @@
       "proseLinks": {
         "summary": [
           {
+            "text": "卢植",
+            "personId": "lu-zhi-192"
+          },
+          {
+            "text": "卢毓",
+            "personId": "lu-yu"
+          },
+          {
+            "text": "卢钦",
+            "personId": "lu-qin"
+          },
+          {
+            "text": "卢照邻",
+            "personId": "lu-zhaolin"
+          },
+          {
+            "text": "卢怀慎",
+            "personId": "lu-huaishen"
+          },
+          {
+            "text": "卢迈",
+            "personId": "lu-mai"
+          },
+          {
+            "text": "东汉",
+            "kind": "era",
+            "id": "eastern-han"
+          },
+          {
+            "text": "西晋",
+            "kind": "era",
+            "id": "western-jin"
+          }
+        ]
+      },
+      "contractVersion": 1,
+      "id": "fanyang-lushi",
+      "name": "范阳卢氏",
+      "category": "era",
+      "summary": "范阳卢氏自东汉大儒名将卢植起，经曹魏、西晋卢毓、卢钦父子相继掌选，至唐代又出「初唐四杰」卢照邻及清廉谦谨的宰相卢怀慎、卢迈，家风一脉相承。",
+      "tags": [
+        "世家大族"
+      ],
+      "featuredOrder": 90,
+      "listType": "curated",
+      "dynasties": [
+        "eastern-han",
+        "three-kingdoms",
+        "western-jin",
+        "tang"
+      ],
+      "memberSearchTerms": [
+        "卢植",
+        "卢子干",
+        "卢毓",
+        "卢子家",
+        "卢钦",
+        "卢照邻",
+        "卢升之",
+        "卢怀慎",
+        "卢迈",
+        "崔林",
+        "崔德儒"
+      ],
+      "memberIds": [
+        "lu-zhi-192",
+        "lu-yu",
+        "lu-qin",
+        "lu-zhaolin",
+        "lu-huaishen",
+        "lu-mai"
+      ],
+      "memberCount": 6,
+      "featuredMembers": []
+    },
+    {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "蔡伦",
+            "personId": "cai-lun"
+          },
+          {
+            "text": "张衡",
+            "personId": "zhang-heng"
+          },
+          {
+            "text": "毕昇",
+            "personId": "bi-sheng"
+          },
+          {
+            "text": "苏颂",
+            "personId": "su-song"
+          },
+          {
             "text": "郭守敬",
             "personId": "guo-shoujing"
+          }
+        ]
+      },
+      "contractVersion": 1,
+      "id": "gudai-kexuejia",
+      "name": "古代科学家",
+      "category": "thought",
+      "summary": "涵盖天文历算、造纸印刷、农学地理、医药本草与建筑工艺的十八位古代实践者：从墨家器械、蔡伦造纸、张衡地动仪，到毕昇活字、苏颂仪象台、郭守敬制器与明代《本草纲目》《天工开物》，展现古代科技实证与记录的传统。",
+      "featuredOrder": 45,
+      "listType": "curated",
+      "dynasties": [
+        "warring-states",
+        "eastern-han",
+        "three-kingdoms",
+        "northern-southern",
+        "tang",
+        "song",
+        "yuan",
+        "ming"
+      ],
+      "memberSearchTerms": [
+        "墨翟",
+        "墨子",
+        "子墨子",
+        "蔡伦",
+        "敬仲",
+        "蔡侯",
+        "张衡",
+        "张平子",
+        "刘徽",
+        "祖冲之",
+        "祖文远",
+        "郦道元",
+        "郦善长",
+        "贾思勰",
+        "张遂",
+        "一行",
+        "僧一行",
+        "毕昇",
+        "苏颂",
+        "苏子容",
+        "沈括",
+        "沈存中",
+        "李诫",
+        "郭守敬",
+        "李时珍",
+        "东璧",
+        "朱载堉",
+        "徐光启",
+        "徐霞客",
+        "徐弘祖",
+        "振之",
+        "宋应星"
+      ],
+      "memberIds": [
+        "mo-zi",
+        "cai-lun",
+        "zhang-heng",
+        "liu-hui",
+        "zu-chongzhi",
+        "li-daoyuan",
+        "jia-si-xie",
+        "yi-xing",
+        "bi-sheng",
+        "su-song",
+        "shen-kuo",
+        "li-jie",
+        "guo-shoujing",
+        "li-shi-zhen",
+        "zhu-zaiyu",
+        "xu-guangqi",
+        "xu-xiake",
+        "song-yingxing"
+      ],
+      "memberCount": 18,
+      "featuredMembers": []
+    },
+    {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "张衡",
+            "personId": "zhang-heng"
+          },
+          {
+            "text": "刘徽",
+            "personId": "liu-hui"
+          },
+          {
+            "text": "祖冲之",
+            "personId": "zu-chongzhi"
+          },
+          {
+            "text": "李冶",
+            "personId": "li-ye-yuan"
+          },
+          {
+            "text": "郭守敬",
+            "personId": "guo-shoujing"
+          },
+          {
+            "text": "朱载堉",
+            "personId": "zhu-zaiyu"
           },
           {
             "text": "徐光启",
@@ -1037,6 +1273,10 @@
           {
             "text": "梅文鼎",
             "personId": "mei-wending"
+          },
+          {
+            "text": "李善兰",
+            "personId": "li-shanlan"
           }
         ]
       },
@@ -1044,10 +1284,12 @@
       "id": "gudai-tianwen-shuxue",
       "name": "古代天文历算家",
       "category": "thought",
-      "summary": "元代修历，郭守敬先问测天的仪器准不准。到了明清，同一部《授时历》又有两种读法：徐光启从一次日食失算看出历法该修了，梅文鼎却从历经里读出值得逐条补注的算法。",
+      "summary": "从张衡浑天仪、刘徽割圆术与祖冲之密率，到李冶天元术、郭守敬制器修历，再到明清朱载堉、徐光启、梅文鼎与李善兰对传统历算与西算的会通，读中国古代天文数学的演进。",
       "featuredOrder": 62,
       "listType": "curated",
       "dynasties": [
+        "eastern-han",
+        "three-kingdoms",
         "northern-southern",
         "tang",
         "song",
@@ -1056,6 +1298,9 @@
         "qing"
       ],
       "memberSearchTerms": [
+        "张衡",
+        "张平子",
+        "刘徽",
         "祖冲之",
         "祖文远",
         "张遂",
@@ -1063,7 +1308,9 @@
         "僧一行",
         "沈括",
         "沈存中",
+        "李冶",
         "郭守敬",
+        "朱载堉",
         "徐光启",
         "梅文鼎",
         "李善兰",
@@ -1071,15 +1318,19 @@
         "秋纫"
       ],
       "memberIds": [
+        "zhang-heng",
+        "liu-hui",
         "zu-chongzhi",
         "yi-xing",
         "shen-kuo",
+        "li-ye-yuan",
         "guo-shoujing",
+        "zhu-zaiyu",
         "xu-guangqi",
         "mei-wending",
         "li-shanlan"
       ],
-      "memberCount": 7,
+      "memberCount": 11,
       "featuredMembers": []
     },
     {
@@ -1088,6 +1339,10 @@
           {
             "text": "法显",
             "personId": "fa-xian"
+          },
+          {
+            "text": "义净",
+            "personId": "yi-jing"
           },
           {
             "text": "鉴真",
@@ -1103,7 +1358,7 @@
       "id": "haishang-yuanhang",
       "name": "海上远航",
       "category": "era",
-      "summary": "同是出海，法显在师子国搭上东行商船，鉴真在广陵买舟携经，郑和的船队则从刘家河先到福建，再向占城扬帆。",
+      "summary": "同是出海，法显在师子国搭上东行商船，义净自番禺独航二十五年携梵本归洛阳，鉴真在广陵买舟携经东渡，郑和的船队则从刘家河先到福建，再向占城扬帆。",
       "featuredOrder": 35,
       "listType": "curated",
       "dynasties": [
@@ -1112,84 +1367,25 @@
         "ming"
       ],
       "memberSearchTerms": [
-        "郑和",
-        "三保太监",
-        "鉴真",
-        "过海大师",
         "法显",
         "沙门法显",
+        "义净",
+        "释义净",
+        "鉴真",
+        "过海大师",
+        "郑和",
+        "三保太监",
         "朱棣",
         "明成祖朱棣"
       ],
       "memberIds": [
-        "zheng-he",
+        "fa-xian",
+        "yi-jing",
         "jian-zhen",
-        "fa-xian"
+        "zheng-he"
       ],
-      "memberCount": 3,
+      "memberCount": 4,
       "featuredMembers": [
-        {
-          "id": "zheng-he",
-          "name": "郑和",
-          "display": "郑和",
-          "birth": 1371,
-          "birthAccuracy": "approx",
-          "death": 1433,
-          "deathAccuracy": "approx",
-          "birthNote": "《明史·宦官传》本传不载生年，仅言其世称三保太监、初事燕王于藩邸。1371为原稿既有的现代通行推算值，非原典明载，按生卒规则降为approx，年份本身保留。",
-          "deathNote": "本传不载卒年，仅言“和亦老且死”，亦无享年可据以逆推。1433（宣德八年）为原稿既有的现代通行卒年推算值，非原典明载，故降为approx，年份本身保留。",
-          "title": "三保太监，七下西洋",
-          "bio": "郑和是云南人，本传没有记下他的家世与生卒年，世称“三保太监”；旧稿称云南回族，族属《明史》未载，此说存档备考。他初事燕王于藩邸，从燕王起兵有功，累擢太监。成祖疑惠帝亡命海外，欲踪迹之，《胡濙传》又记“帝分遣内臣郑和数辈浮海下西洋”以求其踪；通使西洋的另一层用意，是成祖“欲耀兵异域，示中国富强”。\n\n永乐三年六月，他和王景弘等奉命通使西洋，将士卒二万七千八百余人，多赍金币；造大舶，修四十四丈、广十八丈者六十二，自苏州刘家河泛海至福建，复自五虎门扬帆，首达占城，以次遍历诸番国，宣天子诏，给赐其君长，不服则以武慑之。五年九月还朝，诸国使者随和朝见。旧港故三佛齐地，酋长陈祖义剽掠商旅，诈降而潜谋邀劫，和大败其众，擒祖义，献俘，戮于都市。六年九月再往锡兰山，国王亚烈苦柰儿诱和至国中，索金币，发兵劫舟；和觇贼大众既出、国内空虚，率所统二千余人出不意攻破其城，生擒亚烈苦柰儿及其妻子官属，九年六月献俘于朝，帝赦不诛，释归国。十年十一月复命往使，至苏门答剌，前伪王子苏干剌怒赐不及己，率兵邀击官军，和力战，追擒之喃渤利，以十三年七月还朝。\n\n十四年冬，满剌加、古里等十九国咸遣使朝贡，和复偕往赐其君长，十七年七月还；十九年春复往，明年八月还。二十二年正月，旧港酋长施济孙请袭宣慰使职，和赍敕印往赐，比还而成祖已晏驾。仁宗即位，罢西洋宝船；洪熙元年二月，命和以下番诸军守备南京，“南京设守备，自和始也”。宣德五年六月，宣宗以践阼岁久、诸番国远者犹未朝贡，和与景弘复奉命出使，历忽鲁谟斯等十七国，又分遣侪辈自古里往天方，往返经岁，市奇珍异宝及麒麟、狮子、驼鸡以归。\n\n和经事三朝，先后七奉使，所历占城、爪哇、真腊、旧港、暹罗、古里、满剌加、苏门答剌、锡兰山、柯枝、忽鲁谟斯、榜葛剌、天方、木骨都束、麻林等国，凡三十余国。所取无名宝物不可胜计，而中国耗废亦不赀。自宣德以还，远方时有至者，要不如永乐时，而和亦老且死。自和以后，凡将命海表者莫不盛称和以夸外番，俗传“三保太监下西洋”，为明初盛事。当成祖时，锐意通四夷，奉使多用中贵：西洋则和、景弘，西域则李达，迤北则海童，而西番则率使侯显。",
-          "tags": [
-            "明",
-            "航海"
-          ],
-          "categories": [
-            "eunuch",
-            "general",
-            "explorer"
-          ],
-          "primary": "explorer",
-          "polity": [
-            "ming"
-          ],
-          "gender": "male",
-          "activePlaces": [
-            "beijing",
-            "nanjing"
-          ],
-          "lane": ""
-        },
-        {
-          "id": "jian-zhen",
-          "name": "鉴真",
-          "display": "鉴真",
-          "birth": 687,
-          "birthAccuracy": "approx",
-          "death": 763,
-          "deathAccuracy": "exact",
-          "birthNote": "本传只载广德元年（763）卒、春秋七十七，按虚岁逆推约为687年。",
-          "title": "扬州大明寺僧，东渡日本传戒",
-          "bio": "鉴真俗姓淳于，广陵江阳县人。童年聪敏，仪度宏阔，随父入大云寺见像而起出家之志，获父亲应允后依智满禅师受教。长安元年，朝廷诏天下度僧，他在本寺出家；神龙元年从道岸律师受菩萨戒，景龙元年赴长安，次年三月二十八日在实际寺从荆州恒景律师受具足戒。\n\n此后鉴真游学两京，师从名家，数年通晓三藏教法；他处事勤于研求，不以学问自矜。返淮海后，他以戒律化导僧众，成为当地宗首。\n\n开元年间，日本僧荣叡、普照到扬州募求传法。两人说日本虽有佛法，却没有传法人，譬如暗室求物而无灯不能见；他们恳请鉴真舍此方利乐，前往担任海东导师。鉴真察其勤恳，默许东行。他招募思托等十四僧，购舟携经律离开广陵；天宝二载六月出海，才离岸便遇恶风，舟人以为将覆没。此后他仍坚持传法东行。\n\n相次抵日本后，鉴真被迎入城中大寺安置。他先在卢遮那殿前为国王授菩萨戒，继为夫人与王子等授戒；其后为十名有德本土沙门传戒，并度沙弥澄修等四百人，所用仪式为白四羯磨法。王子舍宅造寺号招提，施水田一百顷。鉴真长敷律藏，受教者多，日本尊他为大和尚、传戒律之始祖。天平宝字七年五月五日，他无疾坐亡，享年七十七；唐代宗纪年为广德元年。僧思托另著《东征传》详述此行。",
-          "tags": [
-            "唐",
-            "东渡"
-          ],
-          "categories": [
-            "buddhism"
-          ],
-          "primary": "buddhism",
-          "polity": [
-            "tang"
-          ],
-          "gender": "male",
-          "birthPlaceId": "yangzhou",
-          "activePlaces": [
-            "yangzhou",
-            "changan"
-          ],
-          "lane": ""
-        },
         {
           "id": "fa-xian",
           "name": "法显",
@@ -1223,6 +1419,95 @@
             "jiangling"
           ],
           "lane": ""
+        },
+        {
+          "id": "yi-jing",
+          "name": "义净",
+          "display": "义净",
+          "birth": 635,
+          "birthAccuracy": "approx",
+          "death": 713,
+          "deathAccuracy": "exact",
+          "birthNote": "《宋高僧传》卷一载先天二年（713）卒，春秋七十九；按虚岁逆推约635年，与同传咸亨二年（671）年三十七相合。",
+          "deathNote": "《宋高僧传》卷一义净本传明记先天二年卒。",
+          "title": "记述西行求法僧人的唐代沙门",
+          "bio": "释义净撰有《大唐西域求法高僧传》。同列在唐朝书目里的，有慧皎的《高僧传》，也有道宣的《续高僧传》；义净以「西域求法」标举自己所记的一群人。《旧唐书》将此书列为二卷，署「释义净撰」，条目紧接在两条《续高僧传》之后，那一栏里还有宝唱的《比丘尼传》、裴子野的《名僧录》、僧祐的《萨婆多部传》和陶弘景的《草堂法师传》。《新唐书》保存了带「大唐」的全题，仍作二卷，排在大唐贞观内典录之后、法琳辩正论之前，整栏都是释氏著述。到《宋史·艺文志》，书题缩作《求法高僧传》，先后两条著录，卷数一作二卷、一作三卷，已自不同。\n\n在泉州僧人智宣的传记里，义净以另一种方式留名。传文说智宣壮岁慕法，「学义净之为人」，轻生誓死，想游西域、礼佛八塔，并求此方尚未流传的经法；唐末结伴渡流沙，所到之处怀古寻师，聚拢梵书经夹。开平元年五月中，他到达当时的东京，进献辟支佛骨与梵书。写传者交代其志向所自，特意点出义净；这段记载留下的是义净对后来求法者的影响。\n\n义净字文明，俗姓张，范阳人。十五岁时，他已向往法显、玄奘的西行事业。咸亨二年，他到了番禺，原先相约同往的有数十人，临到登船，其余的人都退了，他仍然成行。《宋高僧传》记他在外二十五年，历三十余国。证圣元年仲夏，他带着近四百部梵本回到洛阳，武后亲自到上东门外迎接，命他住在佛授记寺。他起初与实叉难陀合译《华严经》，后来主持译经，有人核对梵文，有人笔受，有人证义，最后缮写进呈。武后撰序，置于经首。先天二年义净去世，本传记享年七十九。",
+          "tags": [
+            "佛教",
+            "西域求法",
+            "僧传"
+          ],
+          "categories": [
+            "buddhism"
+          ],
+          "primary": "buddhism",
+          "polity": [
+            "tang"
+          ],
+          "gender": "male",
+          "lane": ""
+        },
+        {
+          "id": "jian-zhen",
+          "name": "鉴真",
+          "display": "鉴真",
+          "birth": 687,
+          "birthAccuracy": "approx",
+          "death": 763,
+          "deathAccuracy": "exact",
+          "birthNote": "本传只载广德元年（763）卒、春秋七十七，按虚岁逆推约为687年。",
+          "title": "扬州大明寺僧，东渡日本传戒",
+          "bio": "鉴真俗姓淳于，广陵江阳县人。童年聪敏，仪度宏阔，随父入大云寺见像而起出家之志，获父亲应允后依智满禅师受教。长安元年，朝廷诏天下度僧，他在本寺出家；神龙元年从道岸律师受菩萨戒，景龙元年赴长安，次年三月二十八日在实际寺从荆州恒景律师受具足戒。\n\n此后鉴真游学两京，师从名家，数年通晓三藏教法；他处事勤于研求，不以学问自矜。返淮海后，他以戒律化导僧众，成为当地宗首。\n\n开元年间，日本僧荣叡、普照到扬州募求传法。两人说日本虽有佛法，却没有传法人，譬如暗室求物而无灯不能见；他们恳请鉴真舍此方利乐，前往担任海东导师。鉴真察其勤恳，默许东行。他招募思托等十四僧，购舟携经律离开广陵；天宝二载六月出海，才离岸便遇恶风，舟人以为将覆没。此后他仍坚持传法东行。\n\n相次抵日本后，鉴真被迎入城中大寺安置。他先在卢遮那殿前为国王授菩萨戒，继为夫人与王子等授戒；其后为十名有德本土沙门传戒，并度沙弥澄修等四百人，所用仪式为白四羯磨法。王子舍宅造寺号招提，施水田一百顷。鉴真长敷律藏，受教者多，日本尊他为大和尚、传戒律之始祖。天平宝字七年五月五日，他无疾坐亡，享年七十七；唐代宗纪年为广德元年。僧思托另著《东征传》详述此行。",
+          "tags": [
+            "唐",
+            "东渡"
+          ],
+          "categories": [
+            "buddhism"
+          ],
+          "primary": "buddhism",
+          "polity": [
+            "tang"
+          ],
+          "gender": "male",
+          "birthPlaceId": "yangzhou",
+          "activePlaces": [
+            "yangzhou",
+            "changan"
+          ],
+          "lane": ""
+        },
+        {
+          "id": "zheng-he",
+          "name": "郑和",
+          "display": "郑和",
+          "birth": 1371,
+          "birthAccuracy": "approx",
+          "death": 1433,
+          "deathAccuracy": "approx",
+          "birthNote": "《明史·宦官传》本传不载生年，仅言其世称三保太监、初事燕王于藩邸。1371为原稿既有的现代通行推算值，非原典明载，按生卒规则降为approx，年份本身保留。",
+          "deathNote": "本传不载卒年，仅言“和亦老且死”，亦无享年可据以逆推。1433（宣德八年）为原稿既有的现代通行卒年推算值，非原典明载，故降为approx，年份本身保留。",
+          "title": "三保太监，七下西洋",
+          "bio": "郑和是云南人，本传没有记下他的家世与生卒年，世称“三保太监”；旧稿称云南回族，族属《明史》未载，此说存档备考。他初事燕王于藩邸，从燕王起兵有功，累擢太监。成祖疑惠帝亡命海外，欲踪迹之，《胡濙传》又记“帝分遣内臣郑和数辈浮海下西洋”以求其踪；通使西洋的另一层用意，是成祖“欲耀兵异域，示中国富强”。\n\n永乐三年六月，他和王景弘等奉命通使西洋，将士卒二万七千八百余人，多赍金币；造大舶，修四十四丈、广十八丈者六十二，自苏州刘家河泛海至福建，复自五虎门扬帆，首达占城，以次遍历诸番国，宣天子诏，给赐其君长，不服则以武慑之。五年九月还朝，诸国使者随和朝见。旧港故三佛齐地，酋长陈祖义剽掠商旅，诈降而潜谋邀劫，和大败其众，擒祖义，献俘，戮于都市。六年九月再往锡兰山，国王亚烈苦柰儿诱和至国中，索金币，发兵劫舟；和觇贼大众既出、国内空虚，率所统二千余人出不意攻破其城，生擒亚烈苦柰儿及其妻子官属，九年六月献俘于朝，帝赦不诛，释归国。十年十一月复命往使，至苏门答剌，前伪王子苏干剌怒赐不及己，率兵邀击官军，和力战，追擒之喃渤利，以十三年七月还朝。\n\n十四年冬，满剌加、古里等十九国咸遣使朝贡，和复偕往赐其君长，十七年七月还；十九年春复往，明年八月还。二十二年正月，旧港酋长施济孙请袭宣慰使职，和赍敕印往赐，比还而成祖已晏驾。仁宗即位，罢西洋宝船；洪熙元年二月，命和以下番诸军守备南京，“南京设守备，自和始也”。宣德五年六月，宣宗以践阼岁久、诸番国远者犹未朝贡，和与景弘复奉命出使，历忽鲁谟斯等十七国，又分遣侪辈自古里往天方，往返经岁，市奇珍异宝及麒麟、狮子、驼鸡以归。\n\n和经事三朝，先后七奉使，所历占城、爪哇、真腊、旧港、暹罗、古里、满剌加、苏门答剌、锡兰山、柯枝、忽鲁谟斯、榜葛剌、天方、木骨都束、麻林等国，凡三十余国。所取无名宝物不可胜计，而中国耗废亦不赀。自宣德以还，远方时有至者，要不如永乐时，而和亦老且死。自和以后，凡将命海表者莫不盛称和以夸外番，俗传“三保太监下西洋”，为明初盛事。当成祖时，锐意通四夷，奉使多用中贵：西洋则和、景弘，西域则李达，迤北则海童，而西番则率使侯显。",
+          "tags": [
+            "明",
+            "航海"
+          ],
+          "categories": [
+            "eunuch",
+            "general",
+            "explorer"
+          ],
+          "primary": "explorer",
+          "polity": [
+            "ming"
+          ],
+          "gender": "male",
+          "activePlaces": [
+            "beijing",
+            "nanjing"
+          ],
+          "lane": ""
         }
       ]
     },
@@ -1230,12 +1515,37 @@
       "proseLinks": {
         "summary": [
           {
+            "text": "裴秀",
+            "personId": "pei-xiu"
+          },
+          {
+            "text": "裴頠",
+            "personId": "pei-wei"
+          },
+          {
             "text": "裴行俭",
             "personId": "pei-xing-jian"
           },
           {
+            "text": "裴炎",
+            "personId": "pei-yan"
+          },
+          {
             "text": "裴光庭",
             "personId": "pei-guangting"
+          },
+          {
+            "text": "裴遵庆",
+            "personId": "pei-zun-qing"
+          },
+          {
+            "text": "裴度",
+            "personId": "pei-du"
+          },
+          {
+            "text": "西晋",
+            "kind": "era",
+            "id": "western-jin"
           }
         ]
       },
@@ -1243,7 +1553,7 @@
       "id": "hedong-peishi",
       "name": "河东裴氏",
       "category": "era",
-      "summary": "裴行俭掌管选官时制订长名榜，儿子裴光庭后来把父亲的办法往前推了一步：候选人须按资历依次升迁。久候的人叫好，想破格取才的人却有另一笔账。",
+      "summary": "河东闻喜裴氏自西晋裴秀、裴頠父子以制图与清论著称，历经南朝史学与边镇将领、隋代经略西域与枢要文吏，至唐代更连出裴行俭、裴炎、裴光庭、裴遵庆、裴度等名臣宰相。",
       "tags": [
         "世家大族"
       ],
@@ -1251,21 +1561,48 @@
       "listType": "curated",
       "dynasties": [
         "western-jin",
+        "eastern-jin",
+        "northern-southern",
+        "sui",
         "tang"
       ],
       "memberSearchTerms": [
         "裴秀",
         "裴頠",
+        "裴松之",
+        "裴世期",
+        "裴叔业",
+        "裴邃",
+        "裴渊明",
+        "裴烈侯",
+        "裴矩",
+        "裴蕴",
         "裴行俭",
-        "裴光庭"
+        "裴炎",
+        "裴子隆",
+        "裴光庭",
+        "裴遵庆",
+        "裴少良",
+        "裴度",
+        "裴中立",
+        "裴晋公",
+        "晋国公"
       ],
       "memberIds": [
         "pei-xiu",
         "pei-wei",
+        "pei-songzhi",
+        "pei-shuye",
+        "pei-sui",
+        "pei-ju",
+        "pei-yun",
         "pei-xing-jian",
-        "pei-guangting"
+        "pei-yan",
+        "pei-guangting",
+        "pei-zun-qing",
+        "pei-du"
       ],
-      "memberCount": 4,
+      "memberCount": 12,
       "featuredMembers": []
     },
     {
@@ -1335,6 +1672,10 @@
       "proseLinks": {
         "summary": [
           {
+            "text": "刘细君",
+            "personId": "liu-xijun"
+          },
+          {
             "text": "金城公主",
             "personId": "jincheng-gongzhu"
           }
@@ -1344,7 +1685,7 @@
       "id": "heqin-gongzhu",
       "name": "和亲公主",
       "category": "politics",
-      "summary": "解忧与昭君都曾上书求归。一人晚年由汉廷迎回长安，一人奉命留在匈奴。唐蕃两次结亲，史书还记下了河源的迎亲礼、始平的送别宴，以及金城公主多年后提出的边界之议。",
+      "summary": "刘细君远嫁乌孙悲愁作歌，奉诏从俗改嫁；继往的解忧与出塞的昭君都曾上书求归，一人晚年由汉廷迎回长安，一人奉命留在匈奴。唐蕃两次结亲，史书还记下了河源的迎亲礼、始平的送别宴，以及金城公主多年后提出的边界之议。",
       "featuredOrder": 57,
       "listType": "curated",
       "dynasties": [
@@ -1352,6 +1693,10 @@
         "tang"
       ],
       "memberSearchTerms": [
+        "刘细君",
+        "细君公主",
+        "江都公主",
+        "乌孙公主",
         "刘解忧",
         "解忧公主",
         "楚主",
@@ -1364,12 +1709,130 @@
         "金城公主"
       ],
       "memberIds": [
+        "liu-xijun",
         "jieyou-gongzhu",
         "wang-zhaojun",
         "wen-cheng-gongzhu",
         "jincheng-gongzhu"
       ],
-      "memberCount": 4,
+      "memberCount": 5,
+      "featuredMembers": []
+    },
+    {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "杨敞",
+            "personId": "yang-chang"
+          },
+          {
+            "text": "杨震",
+            "personId": "yang-zhen"
+          },
+          {
+            "text": "杨彪",
+            "personId": "yang-biao-donghan"
+          },
+          {
+            "text": "西汉",
+            "kind": "era",
+            "id": "western-han"
+          },
+          {
+            "text": "东汉",
+            "kind": "era",
+            "id": "eastern-han"
+          },
+          {
+            "text": "西晋",
+            "kind": "era",
+            "id": "western-jin"
+          }
+        ]
+      },
+      "contractVersion": 1,
+      "id": "hongnong-yangshi",
+      "name": "弘农杨氏",
+      "category": "era",
+      "summary": "弘农华阴杨氏自西汉丞相杨敞起，经东汉杨震至杨彪四世太尉，再延续为西晋外戚、北朝与隋代勋贵帝室，直至唐宋之际犹出宰相与名士，绵延千年。",
+      "tags": [
+        "世家大族"
+      ],
+      "featuredOrder": 83,
+      "listType": "curated",
+      "dynasties": [
+        "western-han",
+        "eastern-han",
+        "three-kingdoms",
+        "western-jin",
+        "northern-southern",
+        "sui",
+        "tang",
+        "wudai"
+      ],
+      "memberSearchTerms": [
+        "杨敞",
+        "杨震",
+        "杨伯起",
+        "杨秉",
+        "杨叔节",
+        "杨赐",
+        "杨伯献",
+        "文烈侯",
+        "杨彪",
+        "杨文先",
+        "杨修",
+        "杨德祖",
+        "杨艳",
+        "武元杨皇后",
+        "武元皇后",
+        "杨骏",
+        "杨文长",
+        "杨忠",
+        "杨揜于",
+        "隋桓公",
+        "杨愔",
+        "杨遵彦",
+        "杨坚",
+        "隋文帝杨坚",
+        "杨那罗延",
+        "隋文帝",
+        "杨素",
+        "杨处道",
+        "越国公",
+        "楚景武公",
+        "杨玄感",
+        "楚国公",
+        "杨恭仁",
+        "杨炯",
+        "杨盈川",
+        "杨嗣复",
+        "杨凝式",
+        "杨少师",
+        "杨虚白",
+        "袁术",
+        "袁公路"
+      ],
+      "memberIds": [
+        "yang-chang",
+        "yang-zhen",
+        "yang-bing",
+        "yang-ci",
+        "yang-biao-donghan",
+        "yang-xiu",
+        "yang-yan-jin",
+        "yang-jun",
+        "yang-zhong",
+        "yang-yin",
+        "yang-jian",
+        "yang-su",
+        "yang-xuan-gan",
+        "yang-gong-ren",
+        "yang-jiong",
+        "yang-si-fu",
+        "yang-ningshi"
+      ],
+      "memberCount": 17,
       "featuredMembers": []
     },
     {
@@ -1534,6 +1997,18 @@
           {
             "text": "赵匡胤",
             "personId": "zhao-kuangyin"
+          },
+          {
+            "text": "耶律阿保机",
+            "personId": "yelv-abaoji"
+          },
+          {
+            "text": "完颜阿骨打",
+            "personId": "wanyan-aguda"
+          },
+          {
+            "text": "李元昊",
+            "personId": "li-yuanhao"
           }
         ]
       },
@@ -1541,15 +2016,22 @@
       "id": "kai-guo-huang-di",
       "name": "开国皇帝",
       "category": "politics",
-      "summary": "杨坚建隋在先，灭陈在后；赵匡胤建宋，北汉则到宋太宗时才归降。从十位君主的经历看，开国、定国号与统一各在何时发生。",
+      "summary": "杨坚建隋在先，灭陈在后；赵匡胤建宋，北汉则到宋太宗时才归降；耶律阿保机、完颜阿骨打、李元昊则在边疆另立国号。从十九位君主的经历看，开国、定国号与统一各在何时发生。",
       "featuredOrder": 3,
       "listType": "curated",
       "dynasties": [
         "qin",
         "western-han",
+        "eastern-han",
+        "western-jin",
+        "eastern-jin",
+        "northern-southern",
         "sui",
         "tang",
+        "liao",
         "song",
+        "xixia",
+        "jin-chao",
         "mongol",
         "yuan",
         "ming",
@@ -1565,6 +2047,19 @@
         "沛公",
         "汉王",
         "高祖",
+        "刘秀",
+        "汉光武帝",
+        "司马炎",
+        "晋武帝司马炎",
+        "司马安世",
+        "晋武帝",
+        "司马睿",
+        "晋元帝司马睿",
+        "晋元帝",
+        "拓跋珪",
+        "道武帝拓跋珪",
+        "拓跋涉珪",
+        "道武帝",
         "杨坚",
         "隋文帝杨坚",
         "杨那罗延",
@@ -1573,9 +2068,24 @@
         "唐高祖李渊",
         "李叔德",
         "唐高祖",
+        "耶律阿保机",
+        "辽太祖",
         "赵匡胤",
         "宋太祖",
         "赵香孩",
+        "李元昊",
+        "嵬名曩霄",
+        "赵元昊",
+        "曩霄",
+        "嵬名吾祖",
+        "兀卒",
+        "完颜阿骨打",
+        "金太祖",
+        "完颜旻",
+        "赵构",
+        "宋高宗",
+        "康王赵构",
+        "德寿太上皇",
         "铁木真",
         "元太祖",
         "成吉思汗",
@@ -1585,21 +2095,33 @@
         "朱元璋",
         "明太祖朱元璋",
         "努尔哈赤",
-        "皇太极"
+        "皇太极",
+        "福临",
+        "顺治",
+        "清世祖"
       ],
       "memberIds": [
         "ying-zheng",
         "liu-bang",
+        "liu-xiu",
+        "sima-yan",
+        "sima-rui",
+        "tuoba-gui",
         "yang-jian",
         "li-yuan",
+        "yelv-abaoji",
         "zhao-kuangyin",
+        "li-yuanhao",
+        "wanyan-aguda",
+        "zhao-gou",
         "tie-mu-zhen",
         "hu-bi-lie",
         "zhu-yuanzhang",
         "nu-er-ha-chi",
-        "hong-taiji"
+        "hong-taiji",
+        "fu-lin"
       ],
-      "memberCount": 10,
+      "memberCount": 19,
       "featuredMembers": [
         {
           "id": "ying-zheng",
@@ -1773,6 +2295,315 @@
       "proseLinks": {
         "summary": [
           {
+            "text": "萧思话",
+            "personId": "xiao-sihua"
+          },
+          {
+            "text": "萧子良",
+            "personId": "xiao-ziliang"
+          },
+          {
+            "text": "萧统",
+            "personId": "xiao-tong"
+          },
+          {
+            "text": "萧詧",
+            "personId": "xiao-cha"
+          },
+          {
+            "text": "萧瑀",
+            "personId": "xiao-yu"
+          },
+          {
+            "text": "萧倣",
+            "personId": "xiao-fang"
+          },
+          {
+            "text": "萧遘",
+            "personId": "xiao-gou"
+          }
+        ]
+      },
+      "contractVersion": 1,
+      "id": "lanling-xiaoshi",
+      "name": "兰陵萧氏",
+      "category": "era",
+      "summary": "兰陵萧氏自刘宋皇舅房萧思话起显赫江左，齐、梁两代相继建国，萧子良西邸与萧统东宫各聚一代文士；梁亡之后，后梁萧詧一脉入隋仕唐，仍迭出萧瑀、萧倣、萧遘等宰相。",
+      "tags": [
+        "世家大族"
+      ],
+      "featuredOrder": 89,
+      "listType": "curated",
+      "dynasties": [
+        "northern-southern",
+        "sui",
+        "tang"
+      ],
+      "memberSearchTerms": [
+        "萧思话",
+        "萧道成",
+        "齐高帝萧道成",
+        "萧绍伯",
+        "齐高帝",
+        "萧子良",
+        "竟陵王",
+        "竟陵文宣王",
+        "萧颖胄",
+        "萧衍",
+        "梁武帝萧衍",
+        "萧叔达",
+        "梁武帝",
+        "萧统",
+        "昭明太子萧统",
+        "萧德施",
+        "昭明太子",
+        "萧詧",
+        "萧理孙",
+        "后梁宣帝",
+        "萧瑀",
+        "萧倣",
+        "萧遘"
+      ],
+      "memberIds": [
+        "xiao-sihua",
+        "xiao-daocheng",
+        "xiao-ziliang",
+        "xiao-yingzhou",
+        "xiao-yan",
+        "xiao-tong",
+        "xiao-cha",
+        "xiao-yu",
+        "xiao-fang",
+        "xiao-gou"
+      ],
+      "memberCount": 10,
+      "featuredMembers": []
+    },
+    {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "伊尹",
+            "personId": "yi-yin"
+          },
+          {
+            "text": "霍光",
+            "personId": "huo-guang"
+          },
+          {
+            "text": "诸葛亮",
+            "personId": "zhuge-liang"
+          },
+          {
+            "text": "司马懿",
+            "personId": "sima-yi"
+          },
+          {
+            "text": "王导",
+            "personId": "wang-dao"
+          },
+          {
+            "text": "谢安",
+            "personId": "xie-an"
+          },
+          {
+            "text": "宇文护",
+            "personId": "yuwen-hu"
+          },
+          {
+            "text": "东晋",
+            "kind": "era",
+            "id": "eastern-jin"
+          }
+        ]
+      },
+      "contractVersion": 1,
+      "id": "lidai-fuzheng-dachen",
+      "name": "历代辅政大臣",
+      "category": "politics",
+      "summary": "从伊尹放太甲、周公摄政，到霍光废立、诸葛亮鞠躬尽瘁、司马懿翻盘、王导谢安维系东晋、宇文护三立三弑、清初摄政与四辅政，辅政的结局反复把“权臣”与“忠臣”的边界写得模糊。",
+      "tags": [
+        "辅政",
+        "顾命",
+        "权臣"
+      ],
+      "listType": "curated",
+      "dynasties": [
+        "shang",
+        "western-zhou",
+        "western-han",
+        "xin",
+        "three-kingdoms",
+        "eastern-jin",
+        "northern-southern",
+        "tang",
+        "yuan",
+        "ming",
+        "qing"
+      ],
+      "memberSearchTerms": [
+        "伊尹",
+        "阿衡",
+        "伊挚",
+        "周公旦",
+        "霍光",
+        "霍大将军",
+        "霍子孟",
+        "博陆侯",
+        "王莽",
+        "王巨君",
+        "新莽",
+        "诸葛亮",
+        "诸葛孔明",
+        "武侯",
+        "司马懿",
+        "司马仲达",
+        "司马宣王",
+        "晋宣帝",
+        "王导",
+        "王茂弘",
+        "谢安",
+        "谢安石",
+        "谢太傅",
+        "宇文护",
+        "晋荡公",
+        "小字萨保",
+        "长孙无忌",
+        "长孙辅机",
+        "赵国公",
+        "脱脱",
+        "杨士奇",
+        "张居正",
+        "张叔大",
+        "多尔衮",
+        "索尼",
+        "苏克萨哈",
+        "遏必隆",
+        "鳌拜",
+        "奕䜣",
+        "刘弗陵",
+        "汉昭帝",
+        "孝昭皇帝",
+        "刘询",
+        "汉宣帝",
+        "刘病已",
+        "孝宣皇帝",
+        "刘禅",
+        "后主刘禅",
+        "刘公嗣",
+        "安乐公",
+        "曹芳",
+        "魏少帝曹芳",
+        "曹兰卿",
+        "齐王",
+        "朱翊钧",
+        "明神宗朱翊钧",
+        "福临",
+        "顺治",
+        "清世祖",
+        "玄烨",
+        "康熙",
+        "清圣祖"
+      ],
+      "memberIds": [
+        "yi-yin",
+        "zhou-gong-dan",
+        "huo-guang",
+        "wang-mang",
+        "zhuge-liang",
+        "sima-yi",
+        "wang-dao",
+        "xie-an",
+        "yuwen-hu",
+        "zhangsun-wu-ji",
+        "tuo-tuo",
+        "yang-shiqi",
+        "zhang-juzheng",
+        "duo-er-gun",
+        "suo-ni",
+        "su-ke-sa-ha",
+        "e-bi-long",
+        "ao-bai",
+        "yi-xin"
+      ],
+      "memberCount": 19,
+      "featuredMembers": [
+        {
+          "id": "huo-guang",
+          "name": "霍光",
+          "display": "霍大将军",
+          "birthAccuracy": "unknown",
+          "death": -68,
+          "deathAccuracy": "exact",
+          "birthNote": "生年不详",
+          "title": "西汉大司马大将军，受遗诏辅昭帝，废昌邑王",
+          "bio": "霍光，字子孟，票骑将军霍去病异母弟，河东平阳人。父霍中孺以县吏给事平阳侯家，与侍者卫少儿私通而生去病；吏毕归家，娶妇生光。光十余岁，去病将之西至长安，任为郎，稍迁诸曹侍中。去病死后，光为奉车都尉、光禄大夫，出则奉车，入侍左右，出入禁闼二十余年，小心谨慎，未尝有过，甚见亲信。光为人沉静详审，长财七尺三寸，白皙，疏眉目，美须髯。\n\n后元二年，武帝病笃，光涕泣问曰：「如有不讳，谁当嗣者？」上曰：「立少子，君行周公之事。」乃以光为大司马大将军，金日磾为车骑将军，上官桀为左将军，桑弘羊为御史大夫，皆拜卧内床下，受遗诏辅少主。明日武帝崩，太子即位，是为孝昭皇帝，年八岁，政事壹决于光。光初辅幼主，政自己出，天下想闻其风采。殿中尝有怪，一夜群臣相惊，光召尚符玺郎，郎不肯授光，光甚谊之，众庶莫不多光。光每出入下殿门，止进有常处，郎仆射窃识视之，不失尺寸。\n\n元凤元年，上官桀、桑弘羊与燕王旦、盖主谋反，诈令人为燕王上书告光。昭帝年十四，觉其诈，曰：「大将军忠臣，先帝所属以辅朕身，敢有毁者坐之。」桀等惧，谋益急，事发，光尽诛桀、安、弘羊、外人宗族，燕王、盖主皆自杀。光威震海内。昭帝既冠，委任光，讫十三年，百姓充实，四夷宾服。\n\n元平元年昭帝崩，无嗣。光迎昌邑王贺，即位二十七日，以行淫乱废之，诛昌邑群臣二百余人；乃立武帝曾孙病已，是为宣帝。光归政，宣帝谦让不受，诸事皆先关白光。光秉政前后二十年，地节二年薨，谥宣成侯。后霍显毒杀许后事泄，霍禹等谋反，霍氏族诛，相连坐者数千家。班固曰：「受襁褓之托，任汉室之寄……拥昭立宣，光为师保，虽周公、阿衡，何以加此！然光不学亡术，暗于大理……死财三年，宗族诛夷，哀哉！」",
+          "tags": [
+            "西汉",
+            "托孤",
+            "辅政",
+            "废昌邑王",
+            "霍氏族诛"
+          ],
+          "categories": [
+            "regent",
+            "official"
+          ],
+          "primary": "regent",
+          "polity": [
+            "han"
+          ],
+          "gender": "male",
+          "activePlaces": [
+            "changan"
+          ],
+          "lane": ""
+        },
+        {
+          "id": "zhuge-liang",
+          "name": "诸葛亮",
+          "display": "诸葛亮",
+          "birth": 181,
+          "birthAccuracy": "approx",
+          "death": 234,
+          "deathAccuracy": "exact",
+          "birthNote": "本传不书生年。建兴十二年八月卒于军，时年五十四。诸葛瞻传附注建兴十二年即公元234年，后主传载秋八月卒于渭滨，通鉴系青龙二年（西元二三四年）。以卒年与享年逆推，虚岁当生于公元181年。陈寿进集表又称使孙权时年二十七；裴注谓刘备以建安十三年败、遣亮使吴，通鉴建安十三年即西元二〇八年，以此逆推约当182年，与享年相差一岁。故从本传享年取181，标 approx。",
+          "deathNote": "本传载其年八月疾病，卒于军，其年为建兴十二年。后主传载秋八月亮卒渭滨。通鉴青龙二年（西元二三四年）八月记是月亮卒于军中。陈寿表称青龙二年秋病卒。诸葛瞻传附注建兴十二年即公元234年。卒年由年号与通鉴纪年写明，故标 exact。",
+          "title": "蜀汉丞相，永安受托，卒于五丈原",
+          "bio": "诸葛亮字孔明，琅邪阳都人，汉司隶校尉诸葛丰之后。父圭，字君贡，汉末为太山郡丞。亮早孤，从父玄将亮及弟均之官。玄卒，躬耕陇亩，好为《梁父吟》。注引《汉晋春秋》，亮家于南阳之邓县，在襄阳城西二十里，号曰隆中。每自比管仲、乐毅，时人莫之许，惟崔州平、徐庶谓为信然。徐庶谓先主曰：「诸葛孔明者，卧龙也。」先主凡三往，乃见。亮以为曹操挟天子令诸侯，不可争锋；孙权据江东，可援不可图；跨有荆、益，则霸业可成，汉室可兴。先主曰：「善！」关羽、张飞不悦，先主解之曰：「孤之有孔明，犹鱼之有水也。」本传不书三顾之年。裴注谓相遇在建安十三年败军之前一年；《资治通鉴》于建安十二年（西元二〇七年）下以「初」追叙，故约系此年。\n\n先主至于夏口，亮曰：「事急矣，请奉命求救于孙将军。」权遣周瑜、程普、鲁肃等水军三万，随亮诣先主，并力拒曹公。曹公败于赤壁，引军归邺。先主遂收江南，以亮为军师中郎将，督零陵、桂阳、长沙三郡。建安十六年，亮与关羽镇荆州。先主自葭萌还攻刘璋，亮与张飞、赵云等率众溯江，与先主共围成都。成都平，为军师将军。先主外出，亮常镇守成都。二十六年，先主即帝位，策亮为丞相，录尚书事，假节。张飞卒后，领司隶校尉。\n\n章武三年春，先主于永安病笃，召亮属以后事，曰：「君才十倍曹丕，必能安国，终定大事。若嗣子可辅，辅之；如其不才，君可自取。」亮涕泣曰：「臣敢竭股肱之力，效忠贞之节，继之以死！」又敕后主：「汝与丞相从事，事之如父。」李严并受遗诏辅少主。建兴元年（223）封武乡侯，开府治事，顷之领益州牧，政事无巨细咸决于亮。南中叛乱，以新遭大丧未便加兵，遣使聘吴。三年春南征，其秋悉平；后主传称三月南征四郡，十二月还成都。五年北驻汉中，临发上疏，中有「三顾臣于草庐之中」。六年春扬声由斜谷道取眉，赵云、邓芝为疑军，据箕谷，亮身攻祁山，南安、天水、安定三郡应之。马谡街亭违节度，为张郃所破。亮拔西县千余家还汉中，戮谡，请自贬三等，为右将军，行丞相事。\n\n冬，出散关围陈仓，粮尽还，斩追将王双。七年遣陈式攻武都、阴平，亮至建威，郭淮退，遂平二郡，诏复丞相。九年复出祁山，以木牛运，粮尽退，射杀张郃。十二年春由斜谷出，以流马运，据武功五丈原，与司马宣王对于渭南，分兵屯田。相持百余日，其年八月疾病，卒于军，时年五十四。后主传称秋八月卒渭滨。通鉴青龙二年（西元二三四年）八月记「是月，亮卒于军中」。宣王曰：「天下奇才也！」遗命葬汉中定军山，谥忠武侯。自表成都有桑八百株、薄田十五顷，「不使内有余帛，外有赢财」。损益连弩，木牛流马皆出其意，作八阵图。陈寿编其言教书奏为二十四篇。评以识治之良才，管、萧之亚匹，而应变将略非其所长。",
+          "tags": [
+            "三国",
+            "蜀汉"
+          ],
+          "categories": [
+            "chancellor",
+            "general",
+            "strategist"
+          ],
+          "primary": "chancellor",
+          "polity": [
+            "shu"
+          ],
+          "gender": "male",
+          "activePlaces": [
+            "xiangyang",
+            "jiangling",
+            "chengdu",
+            "baidicheng",
+            "hanzhong"
+          ],
+          "lane": ""
+        }
+      ]
+    },
+    {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "汲黯",
+            "personId": "ji-an"
+          },
+          {
             "text": "魏征",
             "personId": "wei-zheng"
           },
@@ -1781,8 +2612,20 @@
             "personId": "chu-sui-liang"
           },
           {
+            "text": "张九龄",
+            "personId": "zhang-jiuling"
+          },
+          {
+            "text": "韩愈",
+            "personId": "han-yu"
+          },
+          {
             "text": "海瑞",
             "personId": "hai-rui"
+          },
+          {
+            "text": "杨涟",
+            "personId": "yang-lian"
           }
         ]
       },
@@ -1790,7 +2633,7 @@
       "id": "lidai-jianchen",
       "name": "历代谏臣",
       "category": "politics",
-      "summary": "谏的代价各不相同：魏征死后太宗砸碑又复立，褚遂良被贬死爱州，海瑞买好棺材等皇帝发怒。本篇逐条读六次进谏的原文与君主的回应。",
+      "summary": "谏的代价各不相同：汲黯直斥武帝内多欲，魏征死后太宗叹亡一镜，褚遂良贬死爱州，张九龄力谏牛仙客与安禄山而罢相，韩愈谏迎佛骨远谪潮州，海瑞买好棺材待罪，杨涟劾阉惨死诏狱。本篇并读历代十五位谏臣的进言与君主回应。",
       "tags": [
         "谏臣",
         "直谏",
@@ -1798,31 +2641,62 @@
       ],
       "listType": "curated",
       "dynasties": [
+        "spring-autumn",
         "warring-states",
+        "western-han",
         "tang",
         "song",
         "ming"
       ],
       "memberSearchTerms": [
+        "晏婴",
         "屈平",
         "屈原",
         "正则",
+        "汲黯",
+        "汲长孺",
         "魏征",
         "魏玄成",
         "郑国公",
+        "马周",
+        "马宾王",
         "褚遂良",
         "褚登善",
         "褚河南",
+        "张九龄",
+        "张子寿",
+        "子寿",
+        "张博物",
+        "曲江公",
+        "陆贽",
+        "陆敬舆",
+        "陆宣公",
+        "韩愈",
+        "韩退之",
+        "韩昌黎",
+        "韩文公",
+        "昌黎先生",
+        "寇准",
+        "寇平仲",
+        "寇莱公",
+        "寇忠愍",
+        "范仲淹",
+        "范希文",
+        "范文正",
         "包拯",
         "包希仁",
         "包待制",
         "包孝肃",
         "包青天",
-        "寇准",
-        "寇平仲",
-        "寇莱公",
-        "寇忠愍",
+        "欧阳修",
+        "欧阳永叔",
+        "醉翁",
+        "六一居士",
+        "欧阳文忠",
         "海瑞",
+        "杨涟",
+        "文孺",
+        "大洪",
         "熊槐",
         "楚怀王",
         "李世民",
@@ -1848,14 +2722,23 @@
         "明世宗朱厚熜"
       ],
       "memberIds": [
+        "yan-ying",
         "qu-yuan",
+        "ji-an",
         "wei-zheng",
+        "ma-zhou",
         "chu-sui-liang",
-        "bao-zheng",
+        "zhang-jiuling",
+        "lu-zhi",
+        "han-yu",
         "kou-zhun",
-        "hai-rui"
+        "fan-zhongyan",
+        "bao-zheng",
+        "ou-yangxiu",
+        "hai-rui",
+        "yang-lian"
       ],
-      "memberCount": 6,
+      "memberCount": 15,
       "featuredMembers": [
         {
           "id": "wei-zheng",
@@ -1928,8 +2811,38 @@
             "personId": "bian-que"
           },
           {
+            "text": "华佗",
+            "personId": "hua-tuo"
+          },
+          {
+            "text": "皇甫谧",
+            "personId": "huangfu-mi"
+          },
+          {
+            "text": "葛洪",
+            "personId": "ge-hong"
+          },
+          {
+            "text": "陶弘景",
+            "personId": "tao-hongjing"
+          },
+          {
+            "text": "孙思邈",
+            "personId": "sun-si-miao"
+          },
+          {
             "text": "李时珍",
             "personId": "li-shi-zhen"
+          },
+          {
+            "text": "东汉",
+            "kind": "era",
+            "id": "eastern-han"
+          },
+          {
+            "text": "南北朝",
+            "kind": "era",
+            "id": "northern-southern"
           }
         ]
       },
@@ -1937,7 +2850,7 @@
       "id": "lidai-mingyi",
       "name": "历代名医",
       "category": "thought",
-      "summary": "虢太子醒来，人们说扁鹊能使死人复生，扁鹊却说太子原本未死。到了李时珍手里，要辨清的换成了药名：两种药合占一条，一种药又分列几处，读者该信哪一条？",
+      "summary": "从先秦诊脉辨证的扁鹊、东汉创五禽戏的华佗，到魏晋南北朝撰《甲乙经》的皇甫谧、著药方的葛洪与注本草的陶弘景，再到唐代孙思邈《千金方》与明代李时珍《本草纲目》，呈现中国古代临床医术与本草典籍的传承。",
       "featuredOrder": 60,
       "listType": "curated",
       "dynasties": [
@@ -1945,6 +2858,7 @@
         "eastern-han",
         "western-jin",
         "eastern-jin",
+        "northern-southern",
         "tang",
         "ming"
       ],
@@ -1957,6 +2871,9 @@
         "葛洪",
         "葛稚川",
         "抱朴子",
+        "陶弘景",
+        "陶通明",
+        "华阳隐居",
         "孙思邈",
         "孙真人",
         "药王",
@@ -1968,8 +2885,72 @@
         "hua-tuo",
         "huangfu-mi",
         "ge-hong",
+        "tao-hongjing",
         "sun-si-miao",
         "li-shi-zhen"
+      ],
+      "memberCount": 7,
+      "featuredMembers": []
+    },
+    {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "班婕妤",
+            "personId": "ban-jieyu"
+          },
+          {
+            "text": "蔡文姬",
+            "personId": "cai-wenji"
+          },
+          {
+            "text": "谢道韫",
+            "personId": "xie-daoyun"
+          },
+          {
+            "text": "上官婉儿",
+            "personId": "shangguan-wan-er"
+          },
+          {
+            "text": "李清照",
+            "personId": "li-qingzhao"
+          }
+        ]
+      },
+      "contractVersion": 1,
+      "id": "lidai-nvshiren",
+      "name": "历代女诗人",
+      "category": "literature",
+      "summary": "班婕妤写长信宫的庭草，蔡文姬把孩子临别的问话写进诗里。从谢道韫咏雪、唐代上官婉儿掌诏命并留文集二十卷，读到宋代李清照在《宋史》中分列文集与词集。",
+      "featuredOrder": 56,
+      "listType": "curated",
+      "dynasties": [
+        "western-han",
+        "eastern-han",
+        "eastern-jin",
+        "tang",
+        "song"
+      ],
+      "memberSearchTerms": [
+        "班婕妤",
+        "班昭",
+        "曹大家",
+        "惠班",
+        "蔡琰",
+        "蔡文姬",
+        "谢道韫",
+        "上官婉儿",
+        "上官昭容",
+        "李清照",
+        "易安居士"
+      ],
+      "memberIds": [
+        "ban-jieyu",
+        "ban-zhao",
+        "cai-wenji",
+        "xie-daoyun",
+        "shangguan-wan-er",
+        "li-qingzhao"
       ],
       "memberCount": 6,
       "featuredMembers": []
@@ -2123,6 +3104,227 @@
       "proseLinks": {
         "summary": [
           {
+            "text": "左丘明",
+            "personId": "zuo-qiuming"
+          }
+        ]
+      },
+      "contractVersion": 1,
+      "id": "lidai-shijia",
+      "name": "历代史家",
+      "category": "thought",
+      "summary": "写多少个朝代、用纪传还是编年、重典章还是重考辨，是历代史家反复面对的选择。从左丘明《左氏春秋》与《史记》《汉书》，到《史通》《通典》《资治通鉴》，再至官修诸史与乾嘉史学，读中国史学体例的演变。",
+      "featuredOrder": 44,
+      "listType": "curated",
+      "dynasties": [
+        "spring-autumn",
+        "western-han",
+        "eastern-han",
+        "western-jin",
+        "northern-southern",
+        "tang",
+        "song",
+        "yuan",
+        "ming",
+        "qing"
+      ],
+      "memberSearchTerms": [
+        "左丘明",
+        "左丘",
+        "司马迁",
+        "太史公",
+        "子长",
+        "司马子长",
+        "刘向",
+        "刘更生",
+        "刘子政",
+        "班固",
+        "孟坚",
+        "班昭",
+        "曹大家",
+        "惠班",
+        "陈寿",
+        "陈承祚",
+        "范晔",
+        "范蔚宗",
+        "沈约",
+        "沈休文",
+        "魏收",
+        "魏伯起",
+        "魏佛助",
+        "刘知几",
+        "刘子玄",
+        "子玄",
+        "杜佑",
+        "欧阳修",
+        "欧阳永叔",
+        "醉翁",
+        "六一居士",
+        "欧阳文忠",
+        "司马光",
+        "司马君实",
+        "司马温公",
+        "司马文正",
+        "郑樵",
+        "夹漈先生",
+        "脱脱",
+        "宋濂",
+        "全祖望",
+        "钱大昕",
+        "晓徵",
+        "竹汀",
+        "辛楣",
+        "赵翼",
+        "章学诚"
+      ],
+      "memberIds": [
+        "zuo-qiuming",
+        "sima-qian",
+        "liu-xiang",
+        "ban-gu",
+        "ban-zhao",
+        "chen-shou",
+        "fan-ye",
+        "shen-yue",
+        "wei-shou",
+        "liu-zhiji",
+        "du-you",
+        "ou-yangxiu",
+        "sima-guang",
+        "zheng-qiao",
+        "tuo-tuo",
+        "song-lian",
+        "quan-zuwang",
+        "qian-daxin",
+        "zhao-yi",
+        "zhang-xuecheng"
+      ],
+      "memberCount": 20,
+      "featuredMembers": []
+    },
+    {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "西门豹",
+            "personId": "ximen-bao"
+          },
+          {
+            "text": "李冰",
+            "personId": "li-bing"
+          },
+          {
+            "text": "郑国",
+            "personId": "zheng-guo"
+          },
+          {
+            "text": "王景",
+            "personId": "wang-jing"
+          },
+          {
+            "text": "白居易",
+            "personId": "bai-ju-yi"
+          },
+          {
+            "text": "范仲淹",
+            "personId": "fan-zhongyan"
+          },
+          {
+            "text": "苏轼",
+            "personId": "su-shi"
+          },
+          {
+            "text": "贾鲁",
+            "personId": "jia-lu"
+          },
+          {
+            "text": "潘季驯",
+            "personId": "pan-jixun"
+          },
+          {
+            "text": "靳辅",
+            "personId": "jin-fu"
+          },
+          {
+            "text": "林则徐",
+            "personId": "lin-zexu"
+          },
+          {
+            "text": "东汉",
+            "kind": "era",
+            "id": "eastern-han"
+          },
+          {
+            "text": "徐州",
+            "kind": "place",
+            "id": "xuzhou"
+          }
+        ]
+      },
+      "contractVersion": 1,
+      "id": "lidai-zhishui",
+      "name": "历代治水名臣",
+      "category": "politics",
+      "summary": "西门豹引漳溉邺，李冰与郑国兴修都江堰、郑国渠，东汉王景修治黄河汴渠；白居易疏浚西湖与六井、范仲淹筑捍海堰、苏轼筑堤守徐州；到了黄河决口，贾鲁回河故道，潘季驯借淮刷沙，靳辅开中河治黄淮，林则徐查验河工。因水势定方略，各见其法。",
+      "featuredOrder": 55,
+      "listType": "curated",
+      "dynasties": [
+        "warring-states",
+        "eastern-han",
+        "tang",
+        "song",
+        "yuan",
+        "ming",
+        "qing"
+      ],
+      "memberSearchTerms": [
+        "西门豹",
+        "李冰",
+        "郑国",
+        "王景",
+        "王仲通",
+        "白居易",
+        "白乐天",
+        "白香山",
+        "香山居士",
+        "诗魔",
+        "范仲淹",
+        "范希文",
+        "范文正",
+        "苏轼",
+        "苏子瞻",
+        "苏东坡",
+        "东坡居士",
+        "苏文忠",
+        "郭守敬",
+        "贾鲁",
+        "潘季驯",
+        "时良",
+        "靳辅",
+        "紫垣",
+        "林则徐"
+      ],
+      "memberIds": [
+        "ximen-bao",
+        "li-bing",
+        "zheng-guo",
+        "wang-jing",
+        "bai-ju-yi",
+        "fan-zhongyan",
+        "su-shi",
+        "guo-shoujing",
+        "jia-lu",
+        "pan-jixun",
+        "jin-fu",
+        "lin-zexu"
+      ],
+      "memberCount": 12,
+      "featuredMembers": []
+    },
+    {
+      "proseLinks": {
+        "summary": [
+          {
             "text": "唐太宗",
             "personId": "li-shimin"
           },
@@ -2135,6 +3337,10 @@
             "personId": "qin-qiong"
           },
           {
+            "text": "房玄龄",
+            "personId": "fang-xuan-ling"
+          },
+          {
             "text": "杜如晦",
             "personId": "du-ru-hui"
           },
@@ -2143,8 +3349,12 @@
             "personId": "wei-zheng"
           },
           {
-            "text": "房玄龄",
-            "personId": "fang-xuan-ling"
+            "text": "李靖",
+            "personId": "li-jing"
+          },
+          {
+            "text": "尉迟恭",
+            "personId": "yu-chi-gong"
           }
         ]
       },
@@ -2152,7 +3362,7 @@
       "id": "lingyange-ershisi-gongchen",
       "name": "凌烟阁二十四功臣",
       "category": "era",
-      "summary": "贞观十七年，唐太宗命画二十四位功臣，诏书从长孙无忌写到秦叔宝。已经去世的杜如晦、魏征，与仍在朝的房玄龄一同入画。",
+      "summary": "唐太宗贞观十七年命图画于凌烟阁的二十四位开国与治世功臣，依诏书次序起于长孙无忌、终于秦叔宝，囊括房玄龄、杜如晦、魏征、李靖、尉迟恭等文武重臣。",
       "featuredOrder": 32,
       "listType": "roster",
       "dynasties": [
@@ -2267,17 +3477,42 @@
       "proseLinks": {
         "summary": [
           {
-            "text": "李歆",
-            "personId": "li-xin-xiliang"
+            "text": "李广",
+            "personId": "li-guang"
+          },
+          {
+            "text": "李陵",
+            "personId": "li-ling"
+          },
+          {
+            "text": "李暠",
+            "personId": "li-gao"
           },
           {
             "text": "李冲",
             "personId": "li-chong"
           },
           {
-            "text": "敦煌",
-            "kind": "place",
-            "id": "dunhuang"
+            "text": "李渊",
+            "personId": "li-yuan"
+          },
+          {
+            "text": "李揆",
+            "personId": "li-kui"
+          },
+          {
+            "text": "李逢吉",
+            "personId": "li-feng-ji"
+          },
+          {
+            "text": "西汉",
+            "kind": "era",
+            "id": "western-han"
+          },
+          {
+            "text": "十六国",
+            "kind": "era",
+            "id": "shiliuguo"
           }
         ]
       },
@@ -2285,18 +3520,25 @@
       "id": "longxi-lishi",
       "name": "陇西李氏",
       "category": "era",
-      "summary": "李歆兵败后，侄子李宝辗转回到敦煌，遣弟奉表归魏。到了李宝的儿子李冲手里，要办的已不是如何收复一座城，而是怎样让朝廷知道一座城里究竟有多少户人家。",
+      "summary": "陇西成纪李氏自西汉飞将军李广、李陵起扬名西北，十六国时李暠在河西建立西凉，孙李宝、曾孙李冲归北魏并主持三长制编户；至隋唐之际，自承西凉后裔的李渊开唐建国，姑臧大房的李揆、李逢吉亦入主政事堂。",
       "tags": [
         "世家大族"
       ],
       "featuredOrder": 82,
       "listType": "curated",
       "dynasties": [
+        "western-han",
         "shiliuguo",
         "northern-southern",
         "tang"
       ],
       "memberSearchTerms": [
+        "李广",
+        "飞将军",
+        "李将军",
+        "李陵",
+        "李都尉",
+        "李少卿",
         "李暠",
         "李玄盛",
         "凉武昭王",
@@ -2305,26 +3547,37 @@
         "李冲",
         "李思顺",
         "李延寔",
+        "李渊",
+        "唐高祖李渊",
+        "李叔德",
+        "唐高祖",
         "李揆",
         "端卿",
         "李逢吉",
         "李虚舟"
       ],
       "memberIds": [
+        "li-guang",
+        "li-ling",
         "li-gao",
         "li-xin-xiliang",
         "li-bao-dunhuang",
         "li-chong",
         "li-yanshi",
+        "li-yuan",
         "li-kui",
         "li-feng-ji"
       ],
-      "memberCount": 7,
+      "memberCount": 10,
       "featuredMembers": []
     },
     {
       "proseLinks": {
         "summary": [
+          {
+            "text": "秦二世",
+            "personId": "ying-huhai"
+          },
           {
             "text": "汉献帝",
             "personId": "liu-xie-xiandi"
@@ -2334,9 +3587,8 @@
             "personId": "li-chu"
           },
           {
-            "text": "北京",
-            "kind": "place",
-            "id": "beijing"
+            "text": "晋恭帝",
+            "personId": "sima-dewen"
           }
         ]
       },
@@ -2344,36 +3596,94 @@
       "id": "modai-huangdi",
       "name": "末代皇帝",
       "category": "politics",
-      "summary": "汉献帝交出玺绶后还能用天子车服祭祀，唐哀帝受封为王却很快被杀。北京城破时没有禅位诏书，清帝退位时有诏书，却没有下一位皇帝接位。",
+      "summary": "秦二世自杀、子婴降沛公，汉献帝禅位后还能用天子车服祭祀，唐哀帝、晋恭帝禅位后旋即遇害。崖山蹈海、北遁漠北、煤山自缢与清帝退位诏书，写尽帝位终止的不同方式。",
       "featuredOrder": 48,
       "listType": "curated",
       "dynasties": [
+        "qin",
         "eastern-han",
+        "three-kingdoms",
+        "eastern-jin",
+        "northern-southern",
+        "sui",
         "tang",
+        "song",
+        "yuan",
         "ming",
         "qing"
       ],
       "memberSearchTerms": [
+        "嬴胡亥",
+        "秦二世",
+        "胡亥",
+        "嬴子婴",
+        "秦王子婴",
+        "子婴",
         "刘协",
         "汉献帝",
+        "刘禅",
+        "后主刘禅",
+        "刘公嗣",
+        "安乐公",
+        "曹奂",
+        "魏元帝曹奂",
+        "曹景明",
+        "陈留王",
+        "曹璜",
+        "孙皓",
+        "吴末帝孙皓",
+        "孙元宗",
+        "归命侯",
+        "彭祖",
+        "皓宗",
+        "司马德文",
+        "晋恭帝",
+        "陈叔宝",
+        "陈后主陈叔宝",
+        "陈后主",
+        "陈元秀",
+        "杨广",
+        "隋炀帝杨广",
+        "杨英",
+        "阿𡡉",
+        "隋炀帝",
         "李柷",
         "唐哀帝李柷",
         "李祚",
         "唐哀帝",
         "济阴王",
+        "赵昺",
+        "宋卫王赵昺",
+        "宋卫王",
+        "妥懽帖睦尔",
+        "元顺帝妥懽帖睦尔",
         "朱由检",
         "明思宗朱由检",
+        "朱由榔",
+        "永历帝朱由榔",
+        "永明王",
         "溥仪",
         "宣统",
         "清逊帝"
       ],
       "memberIds": [
+        "ying-huhai",
+        "ying-ziying",
         "liu-xie-xiandi",
+        "liu-shan",
+        "cao-huan",
+        "sun-hao",
+        "sima-dewen",
+        "chen-shubao",
+        "yang-guang",
         "li-chu",
+        "zhao-bing",
+        "shun-di",
         "zhu-youjian",
+        "zhu-youlang",
         "xuan-tong"
       ],
-      "memberCount": 4,
+      "memberCount": 15,
       "featuredMembers": []
     },
     {
@@ -2482,12 +3792,347 @@
       "proseLinks": {
         "summary": [
           {
-            "text": "杜甫",
-            "personId": "du-fu"
+            "text": "崔琰",
+            "personId": "cui-yan"
+          },
+          {
+            "text": "崔林",
+            "personId": "cui-lin"
+          },
+          {
+            "text": "崔玄伯",
+            "personId": "cui-hong-xuanbo"
+          },
+          {
+            "text": "崔浩",
+            "personId": "cui-hao"
+          },
+          {
+            "text": "崔光",
+            "personId": "cui-guang"
+          },
+          {
+            "text": "崔圆",
+            "personId": "cui-yuan"
+          },
+          {
+            "text": "崔群",
+            "personId": "cui-qun"
+          },
+          {
+            "text": "崔昭纬",
+            "personId": "cui-zhaowei"
+          }
+        ]
+      },
+      "contractVersion": 1,
+      "id": "qinghe-cuishi",
+      "name": "清河崔氏",
+      "category": "era",
+      "summary": "清河崔氏自汉魏之际崔琰、崔林起，北魏有掌文诰的崔玄伯、修国史致祸的崔浩与历事三朝的文宗崔光；入唐以后，清河诸房仍连出宰相崔圆、崔群与唐末专权的崔昭纬。",
+      "tags": [
+        "世家大族"
+      ],
+      "featuredOrder": 91,
+      "listType": "curated",
+      "dynasties": [
+        "eastern-han",
+        "three-kingdoms",
+        "northern-southern",
+        "tang"
+      ],
+      "memberSearchTerms": [
+        "崔琰",
+        "崔季珪",
+        "崔林",
+        "崔德儒",
+        "崔宏",
+        "崔玄伯",
+        "崔浩",
+        "崔伯渊",
+        "崔光",
+        "崔孝伯",
+        "崔长仁",
+        "崔圆",
+        "有裕",
+        "崔群",
+        "崔敦诗",
+        "崔昭纬",
+        "卢毓",
+        "卢子家"
+      ],
+      "memberIds": [
+        "cui-yan",
+        "cui-lin",
+        "cui-hong-xuanbo",
+        "cui-hao",
+        "cui-guang",
+        "cui-yuan",
+        "cui-qun",
+        "cui-zhaowei"
+      ],
+      "memberCount": 8,
+      "featuredMembers": []
+    },
+    {
+      "contractVersion": 1,
+      "id": "rujia-chuancheng",
+      "name": "儒家传承",
+      "category": "thought",
+      "summary": "从孔门弟子分科传习经典，经孟荀与汉唐经学、宋明理气心性之辨，直至明清实学与乾嘉考据，沿三十位人物读儒学的传授与诠释。",
+      "tags": [
+        "儒学",
+        "经典"
+      ],
+      "featuredOrder": 1,
+      "cover": {
+        "src": "/media/collections/rujia-chuancheng-960.webp",
+        "alt": "孔门讲学水墨意象插画（AI 生成）",
+        "credit": "AI 生成插画（现代插画，非历史图像）"
+      },
+      "listType": "curated",
+      "dynasties": [
+        "spring-autumn",
+        "warring-states",
+        "western-han",
+        "eastern-han",
+        "tang",
+        "song",
+        "ming",
+        "qing"
+      ],
+      "memberSearchTerms": [
+        "孔丘",
+        "孔子",
+        "闵损",
+        "闵子骞",
+        "子骞",
+        "冉有",
+        "冉求",
+        "子有",
+        "颜回",
+        "颜渊",
+        "子渊",
+        "冉雍",
+        "仲弓",
+        "子贡",
+        "端木赐",
+        "仲由",
+        "子路",
+        "宰予",
+        "宰我",
+        "子我",
+        "有若",
+        "子夏",
+        "卜商",
+        "言偃",
+        "子游",
+        "曾参",
+        "曾子",
+        "颛孙师",
+        "子张",
+        "孔伋",
+        "子思",
+        "孟轲",
+        "孟子",
+        "荀况",
+        "荀子",
+        "董仲舒",
+        "董子",
+        "董胶西",
+        "郑玄",
+        "郑康成",
+        "韩愈",
+        "韩退之",
+        "韩昌黎",
+        "韩文公",
+        "昌黎先生",
+        "周敦颐",
+        "周茂叔",
+        "周敦实",
+        "濂溪先生",
+        "元公",
+        "张载",
+        "张子厚",
+        "横渠先生",
+        "张明公",
+        "程颢",
+        "程伯淳",
+        "明道先生",
+        "程纯公",
+        "程颐",
+        "程正叔",
+        "伊川先生",
+        "程正公",
+        "朱熹",
+        "朱元晦",
+        "朱晦庵",
+        "朱文公",
+        "朱子",
+        "陆九渊",
+        "陆子静",
+        "象山先生",
+        "陆象山",
+        "陆文安",
+        "王守仁",
+        "王阳明",
+        "黄宗羲",
+        "顾炎武",
+        "王夫之",
+        "戴震",
+        "东原",
+        "慎修"
+      ],
+      "memberIds": [
+        "kong-zi",
+        "min-sun",
+        "ran-you",
+        "yan-hui",
+        "ran-yong",
+        "zi-gong",
+        "zi-lu",
+        "zai-yu",
+        "you-ruo",
+        "zi-xia",
+        "yan-yan",
+        "zeng-zi",
+        "zhuansun-shi",
+        "zi-si",
+        "meng-zi",
+        "xun-zi",
+        "dong-zhongshu",
+        "zheng-xuan",
+        "han-yu",
+        "zhou-dunyi",
+        "zhang-zai",
+        "cheng-hao",
+        "cheng-yi",
+        "zhu-xi",
+        "lu-jiuyuan",
+        "wang-shouren",
+        "huang-zongxi",
+        "gu-yanwu",
+        "wang-fuzhi",
+        "dai-zhen"
+      ],
+      "memberCount": 30,
+      "featuredMembers": [
+        {
+          "id": "kong-zi",
+          "name": "孔丘",
+          "display": "孔子",
+          "birth": -551,
+          "birthAccuracy": "disputed",
+          "death": -479,
+          "deathAccuracy": "exact",
+          "birthNote": "《史记·孔子世家》作鲁襄公二十二年，传统换算为前551年；《史記三家註》索隐引《公羊传》作襄公二十一年十一月庚子，认为纪年差一岁。保留前551年作为一说，标为有争议。",
+          "deathNote": "《史记·孔子世家》明载鲁哀公十六年四月己丑卒；鲁哀公十六年换算为前479年。",
+          "title": "鲁国司寇，儒家宗师",
+          "bio": "孔丘，字仲尼，生于鲁昌平乡陬邑。司马迁系其生于鲁襄公二十二年；《史记》索隐引《公羊传》作襄公二十一年十一月庚子，两种纪年不合，今以传统的前551年记其生年而标为有争议。他出身孔氏，父叔梁纥早卒。少时家贫，曾任季氏史，掌量度，又为司职吏，照看牲畜。孟僖子临终嘱子孟懿子向他学礼；孔丘赴周问礼后，来学的弟子渐多。鲁国内臣专权时，他一度不仕，退而修习诗、书、礼、乐，以讲学聚徒。\n\n鲁定公起用孔丘为中都宰，继任司空、大司寇。定公十年，齐、鲁会于夹谷，他摄相礼之职，劝鲁君备武官随行，又当场反对齐人以武舞、俳优扰乱两君的会礼。齐景公事后归还所侵鲁田。《史记》又记他主张削去三桓私邑的城防：郈、费得以拆毁，成邑未能攻下。这些施政触动鲁国大夫的利益，也未使君臣长期任用他。后来齐国送女乐、文马入鲁，季桓子受之，数日不听政，郊祭后又不分祭肉给大夫；孔丘于是离鲁。\n\n离鲁后，他辗转卫、宋、陈、蔡。途经匡时，匡人误认他为阳虎，拘留五日；在宋，司马桓魋威胁他与弟子；在陈、蔡之间又遇困厄。他仍与弟子论政、讲学，在卫答子路以正名为从政之先，在叶答叶公以招徕远人、亲附近人为政之要。鲁国季康子后来迎他回国，《史记》记其离鲁十四年而返。哀公与季康子向他问政，但鲁国终于未再用他；这段经历让其政治理想更多地留在师徒问答与传授之中。\n\n晚年在鲁，孔丘整理《诗》《书》与礼乐材料，以诗、书、礼、乐教授弟子。《史记》还记他依鲁史修《春秋》，以褒贬表达对诸侯政治的判断；这属司马迁对其著述的记载，不等于今本每一字都可断定出自孔丘。鲁哀公十四年西狩获麟，他见麟而叹其道将穷。同年齐陈成子弑君，《论语》载他沐浴入朝，请哀公讨伐，哀公令他告三桓，三桓不从。鲁哀公十六年，他卒于鲁。弟子为他服丧，子贡又守墓六年；门人记录的问答在他身后辑为《论语》，并非他的自著。司马迁称其身后为学者所宗，汉代《艺文志》亦以他为儒家宗师。",
+          "tags": [
+            "儒家",
+            "六经",
+            "论语"
+          ],
+          "categories": [
+            "scholar-official",
+            "confucian"
+          ],
+          "polity": [
+            "lu"
+          ],
+          "gender": "male",
+          "activePlaces": [
+            "qufu"
+          ],
+          "lane": ""
+        },
+        {
+          "id": "meng-zi",
+          "name": "孟轲",
+          "display": "孟子",
+          "birth": -372,
+          "birthAccuracy": "approx",
+          "death": -289,
+          "deathAccuracy": "approx",
+          "birthNote": "生年不见本传；前372年沿用旧稿推定约数，不能视为确年。",
+          "deathNote": "本传不载卒年；前289年沿用旧稿推定约数，不能视为确年。",
+          "title": "邹人，游说仁政的儒者",
+          "bio": "孟轲是邹人。《史记·孟子荀卿列传》说他「受业子思之门人」，学成后先游事齐宣王；《资治通鉴》则记「孟子师子思」，并载他曾问子思牧民之道何先，两书所记师承详略不一。他的生年与卒年两书都不载，旧稿所系前372年生、前289年卒只是后世推算的约数，本稿沿用而标明约数，不视为确年。\n\n孟子早年与滕国有往还。《孟子》记滕文公为世子时将之楚、过宋见孟子，「孟子道性善，言必称尧、舜」；滕定公薨，世子使然友两次至邹问丧礼，孟子答以三年之丧，世子遂定行之。滕文公又问为国，孟子答「民事不可缓也」，论恒产恒心、庠序之教与井地经界，把他所说的仁政落实为一国的具体制度设计。滕是小国，这些问答显示他在邹、滕一带已以师长身份论政，尚未登上大国之廷。\n\n他游事齐宣王，曾为卿于齐，出吊于滕。齐人伐燕取胜，宣王问取与不取，孟子答「取之而燕民悦，则取之」，诸侯将谋救燕时又劝王「置君而后去之」，齐不能用其言。孟子致为臣而归，宣王就见挽留，他日又欲「中国而授孟子室，养弟子以万钟」，孟子以龙断之喻辞之；去齐之日三宿而后出昼，仍冀王改悟而追之。《资治通鉴》将孟轲见魏惠王系于显王三十三年（前336年）：惠王问「亦有以利吾国乎」，孟子对曰「君何必曰利，仁义而已矣」。《史记·魏世家》亦记邹衍、淳于髡、孟轲皆至梁，惠王卑礼厚币以招贤者。《史记》本传说梁惠王「不果所言」，以他的说法为「迂远而阔于事情」；孟子又见梁襄王，出而语人「望之不似人君」。当时秦用商君富国强兵，楚、魏用吴起，齐用孙子、田忌之徒，天下方务合纵连横、以攻伐为贤，而孟轲述唐虞三代之德，所以所如不合。\n\n游说不遇之后，孟轲退而与万章之徒序《诗》《书》、述仲尼之意，作《孟子》七篇。《孟子》书中，他以「人性之善也，犹水之就下也」立性善之旨，以「民为贵，社稷次之，君为轻」排列政治轻重，这些文字保存了他与战国功利政治的辩论。后世尊他为「亚圣」，那是后起的称号，不是他生前的身份；本传所记，只是一位道既通而「所如者不合」的儒者。",
+          "tags": [
+            "性善",
+            "仁政",
+            "亚圣"
+          ],
+          "categories": [
+            "scholar",
+            "confucian"
+          ],
+          "polity": [
+            "zhu-guo"
+          ],
+          "gender": "male",
+          "activePlaces": [
+            "kaifeng",
+            "linzi"
+          ],
+          "lane": ""
+        },
+        {
+          "id": "zhu-xi",
+          "name": "朱熹",
+          "display": "朱熹",
+          "birth": 1130,
+          "birthAccuracy": "exact",
+          "death": 1200,
+          "deathAccuracy": "exact",
+          "title": "晦庵，程朱理学集大成者",
+          "bio": "朱熹字元晦，号晦庵，徽州婺源人，生于福建尤溪。父朱松为政和进士，临终托孤于刘子羽，朱熹幼年聪颖，五岁通《孝经》。绍兴十八年（1148）年仅十九岁即中进士第，初任泉州同安县主簿，兴修县学、清查田赋。二十四岁起先后赴延平拜二程三传弟子李侗（李延平）为师，深研格物穷理之说，彻底融会周敦颐、张载、程颢、程颐北宋五子哲学思想，由此立志以继承孔孟道统为己任。孝宗朝虽多次辞召不仕，仅以祠禄官潜心著述讲学，声望日隆。\n\n淳熙二年（1175）在吕祖谦主持下，朱熹与心学大师陆九渊兄弟会聚于信州（今江西铅山）鹅湖寺，就“格物致知”与“发明本心”展开数日激烈论辩，双方虽和而不同（“朱陆异同”），却开启宋代儒学最高水平之学术对话。淳熙六年（1179）朱熹出知南康军，荒政赈灾之余，倾力兴复庐山白鹿洞书院，亲撰《白鹿洞书院揭示》（学规），明确“博学、审问、慎思、明辨、笃行”为学之序，确立后世中国古代书院教育之共同宪章。其后任提举浙东常平茶盐，严劾台州知州唐仲友，大力推行社仓法救荒。\n\n朱熹在哲学上以“理气论”为核心，主张“理在气先”、“理一分殊”，在修养论上提出“格物致知”、“存天理，灭人欲”。其耗时数十年心血，将《大学》《中庸》自《礼记》抽出，与《论语》《孟子》合编为《四书》，并逐字逐句撰成《四书章句集注》，于绍熙元年（1190）在漳州刊刻。元仁宗以后，《四书章句集注》正式成为中国科举取士唯一法定标准教本，影响东亚思想文化长达七百年之久。\n\n绍熙五年（1194）宋宁宗即位，赵汝愚荐朱熹入朝拜焕章阁待制兼侍讲。朱熹于经筵之上正色直陈“正心诚意”并隐然弹劾外戚韩侂胄干政，仅四十六日即遭韩侂胄唆使宁宗御批罢归。庆元二年（1196）韩侂胄兴起“庆元党禁”，定赵汝愚、朱熹等五十九人为“伪学逆党”，将理学打为“伪学”。面对门人星散、官府严禁，年近七旬之朱熹依然在建阳考亭竹林精舍坚持讲学并修订《大学》诚意章直至绝笔。庆元六年（1200）三月九日病逝于考亭，享年七十一岁。嘉定二年朝廷平反赐谥“文”，后世尊称朱文公、朱子，配享孔庙十哲之外的“十二哲”之列。",
+          "tags": [
+            "宋",
+            "南宋",
+            "理学",
+            "程朱理学",
+            "四书章句集注",
+            "鹅湖之会",
+            "庆元党禁"
+          ],
+          "categories": [
+            "neo-confucian",
+            "classics"
+          ],
+          "primary": "neo-confucian",
+          "polity": [
+            "song"
+          ],
+          "gender": "male",
+          "activePlaces": [
+            "jiujiang",
+            "changsha",
+            "hangzhou"
+          ],
+          "lane": ""
+        }
+      ]
+    },
+    {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "贺知章",
+            "personId": "he-zhizhang"
           },
           {
             "text": "李白",
             "personId": "li-bai"
+          },
+          {
+            "text": "张九龄",
+            "personId": "zhang-jiuling"
+          },
+          {
+            "text": "杜甫",
+            "personId": "du-fu"
           },
           {
             "text": "高适",
@@ -2500,6 +4145,22 @@
           {
             "text": "孟浩然",
             "personId": "meng-hao-ran"
+          },
+          {
+            "text": "王翰",
+            "personId": "wang-han"
+          },
+          {
+            "text": "崔颢",
+            "personId": "cui-hao-754"
+          },
+          {
+            "text": "王昌龄",
+            "personId": "wang-changling"
+          },
+          {
+            "text": "岑参",
+            "personId": "cen-shen"
           }
         ]
       },
@@ -2507,7 +4168,7 @@
       "id": "shengtang-shiren",
       "name": "盛唐诗人",
       "category": "literature",
-      "summary": "杜甫曾与李白、高适在汴州登台怀古，王维则把孟浩然的像画在郢州刺史亭。循着这两处交游，再读安史乱中李白与高适各自接到的征召。",
+      "summary": "贺知章叹李白为“谪仙人”，张九龄以开元名相领一代诗风；杜甫曾与李白、高适在汴州登台怀古，王维把孟浩然的像画在郢州刺史亭，开元天宝间又有王翰、崔颢、王昌龄与岑参各自成篇。循着盛世交游，再读安史乱中诗人的去向。",
       "tags": [
         "唐诗",
         "开元",
@@ -2520,50 +4181,78 @@
         "tang"
       ],
       "memberSearchTerms": [
+        "贺知章",
+        "贺季真",
+        "季真",
+        "四明狂客",
+        "秘书外监",
+        "张九龄",
+        "张子寿",
+        "子寿",
+        "张博物",
+        "曲江公",
+        "孟浩然",
+        "孟襄阳",
+        "鹿门处士",
+        "王翰",
+        "王维",
+        "王摩诘",
+        "王右丞",
+        "诗佛",
         "李白",
         "李太白",
         "李青莲",
         "诗仙",
         "青莲居士",
+        "高适",
+        "高达夫",
+        "高常侍",
+        "渤海公",
         "杜甫",
         "杜子美",
         "杜少陵",
         "杜工部",
         "诗圣",
-        "王维",
-        "王摩诘",
-        "王右丞",
-        "诗佛",
-        "孟浩然",
-        "孟襄阳",
-        "鹿门处士",
-        "高适",
-        "高达夫",
-        "高常侍",
-        "渤海公",
-        "岑参",
+        "崔颢",
         "王昌龄",
         "王少伯",
-        "王江宁"
+        "王江宁",
+        "岑参"
       ],
       "memberIds": [
-        "li-bai",
-        "du-fu",
-        "wang-wei",
+        "he-zhizhang",
+        "zhang-jiuling",
         "meng-hao-ran",
+        "wang-han",
+        "wang-wei",
+        "li-bai",
         "gao-shi",
-        "cen-shen",
-        "wang-changling"
+        "du-fu",
+        "cui-hao-754",
+        "wang-changling",
+        "cen-shen"
       ],
-      "memberCount": 7,
+      "memberCount": 11,
       "featuredMembers": []
     },
     {
       "proseLinks": {
         "summary": [
           {
-            "text": "唐玄宗",
-            "personId": "li-long-ji"
+            "text": "高湛",
+            "personId": "gao-zhan"
+          },
+          {
+            "text": "宇文赟",
+            "personId": "yuwen-yun"
+          },
+          {
+            "text": "唐高祖",
+            "personId": "li-yuan"
+          },
+          {
+            "text": "宋徽宗",
+            "personId": "zhao-ji"
           }
         ]
       },
@@ -2571,27 +4260,50 @@
       "id": "taishanghuang",
       "name": "太上皇",
       "category": "politics",
-      "summary": "唐玄宗在蜀中得知太子已即位，定下军国大事由新帝先处置、再报自己知晓的次序。乾隆亲自择日传位，却要新帝遇到军国重务仍奏请他裁决。",
+      "summary": "北齐高湛、北周宇文赟传位幼子仍握实权；唐高祖、玄宗因变故退位，睿宗主动禅让；宋徽宗避敌仓促内禅，高宗与孝宗先后退居德寿、重华宫；明英宗被俘遥尊又复辟，乾隆授玺后仍亲裁军国重务。",
       "featuredOrder": 49,
       "listType": "curated",
       "dynasties": [
+        "northern-southern",
         "tang",
         "song",
+        "ming",
         "qing"
       ],
       "memberSearchTerms": [
+        "高湛",
+        "武成帝高湛",
+        "武成帝",
+        "宇文赟",
+        "周宣帝宇文赟",
+        "周宣帝",
         "李渊",
         "唐高祖李渊",
         "李叔德",
         "唐高祖",
+        "李旦",
+        "唐睿宗李旦",
+        "李旭轮",
+        "唐睿宗",
         "李隆基",
         "唐玄宗李隆基",
         "唐玄宗",
         "唐明皇",
+        "赵佶",
+        "宋徽宗",
+        "宣和皇帝",
+        "教主道君皇帝",
         "赵构",
         "宋高宗",
         "康王赵构",
         "德寿太上皇",
+        "赵昚",
+        "赵伯琮",
+        "赵玮",
+        "宋孝宗",
+        "秀王之子",
+        "朱祁镇",
+        "明英宗朱祁镇",
         "弘历",
         "乾隆",
         "清高宗",
@@ -2604,22 +4316,111 @@
         "唐肃宗李亨",
         "李嗣升",
         "唐肃宗",
-        "赵昚",
-        "赵伯琮",
-        "赵玮",
-        "宋孝宗",
-        "秀王之子",
         "颙琰",
         "嘉庆",
         "清仁宗"
       ],
       "memberIds": [
+        "gao-zhan",
+        "yuwen-yun",
         "li-yuan",
+        "li-dan",
         "li-long-ji",
+        "zhao-ji",
         "zhao-gou",
+        "zhao-shen",
+        "zhu-qizhen",
         "qian-long"
       ],
-      "memberCount": 4,
+      "memberCount": 10,
+      "featuredMembers": []
+    },
+    {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "王允",
+            "personId": "wang-yun"
+          },
+          {
+            "text": "王思政",
+            "personId": "wang-sizheng"
+          },
+          {
+            "text": "王缙",
+            "personId": "wang-jin"
+          },
+          {
+            "text": "王涯",
+            "personId": "wang-ya"
+          },
+          {
+            "text": "王忠嗣",
+            "personId": "wang-zhong-si"
+          },
+          {
+            "text": "王翰",
+            "personId": "wang-han"
+          },
+          {
+            "text": "王维",
+            "personId": "wang-wei"
+          }
+        ]
+      },
+      "contractVersion": 1,
+      "id": "taiyuan-wangshi",
+      "name": "太原王氏",
+      "category": "era",
+      "summary": "太原王氏以祁县、晋阳二支最为著称：汉晋间有王允叔侄与王昶父子，西魏有死守颍川的王思政；入唐以后，太原王氏更迭出宰相王珪、王缙、王涯，名将王忠嗣，以及诗人王翰、王维。",
+      "tags": [
+        "世家大族"
+      ],
+      "featuredOrder": 81,
+      "listType": "curated",
+      "dynasties": [
+        "eastern-han",
+        "three-kingdoms",
+        "western-jin",
+        "northern-southern",
+        "tang"
+      ],
+      "memberSearchTerms": [
+        "王允",
+        "王子师",
+        "王凌",
+        "王彦云",
+        "王昶",
+        "王文舒",
+        "王浑",
+        "王玄冲",
+        "王思政",
+        "王珪",
+        "叔玠",
+        "永宁懿公",
+        "王翰",
+        "王维",
+        "王摩诘",
+        "王右丞",
+        "诗佛",
+        "王忠嗣",
+        "王缙",
+        "王涯"
+      ],
+      "memberIds": [
+        "wang-yun",
+        "wang-ling",
+        "wang-chang",
+        "wang-hun",
+        "wang-sizheng",
+        "wang-gui",
+        "wang-han",
+        "wang-wei",
+        "wang-zhong-si",
+        "wang-jin",
+        "wang-ya"
+      ],
+      "memberCount": 11,
       "featuredMembers": []
     },
     {
@@ -3031,20 +4832,56 @@
       "proseLinks": {
         "summary": [
           {
+            "text": "李孝恭",
+            "personId": "li-xiaogong"
+          },
+          {
+            "text": "秦琼",
+            "personId": "qin-qiong"
+          },
+          {
+            "text": "尉迟恭",
+            "personId": "yu-chi-gong"
+          },
+          {
+            "text": "程知节",
+            "personId": "cheng-zhijie"
+          },
+          {
             "text": "李靖",
             "personId": "li-jing"
+          },
+          {
+            "text": "徐世勣",
+            "personId": "xu-shi-ji"
+          },
+          {
+            "text": "李道宗",
+            "personId": "li-dao-zong"
+          },
+          {
+            "text": "侯君集",
+            "personId": "hou-jun-ji"
+          },
+          {
+            "text": "阿史那社尔",
+            "personId": "a-shi-na-she-er"
+          },
+          {
+            "text": "契苾何力",
+            "personId": "qi-bi-he-li"
           },
           {
             "text": "苏定方",
             "personId": "su-ding-fang"
           },
           {
-            "text": "李勣",
-            "personId": "xu-shi-ji"
-          },
-          {
             "text": "薛仁贵",
             "personId": "xue-ren-gui"
+          },
+          {
+            "text": "裴行俭",
+            "personId": "pei-xing-jian"
           }
         ]
       },
@@ -3052,13 +4889,28 @@
       "id": "tangchu-mingjiang",
       "name": "唐初名将",
       "category": "military",
-      "summary": "李靖出击东突厥时，苏定方领前锋，李勣守住碛口。到高宗朝，苏定方已能独当一路，薛仁贵也在攻下扶余城后与李勣会师。",
+      "summary": "从李孝恭下江陵、秦琼与尉迟恭、程知节随太宗平群雄，到李靖、徐世勣、李道宗、侯君集及阿史那社尔、契苾何力拓边四方，再到高宗朝苏定方、薛仁贵、裴行俭独当一面，十三将勾勒出唐初数十年的军事版图。",
       "featuredOrder": 42,
       "listType": "curated",
       "dynasties": [
         "tang"
       ],
       "memberSearchTerms": [
+        "李孝恭",
+        "赵郡王",
+        "河间郡王",
+        "河间元王",
+        "秦琼",
+        "秦叔宝",
+        "胡国公",
+        "尉迟恭",
+        "尉迟敬德",
+        "尉迟融",
+        "鄂国公",
+        "程知节",
+        "程咬金",
+        "宿国公",
+        "卢国公",
         "李靖",
         "李药师",
         "卫国公",
@@ -3066,36 +4918,66 @@
         "李勣",
         "徐懋功",
         "英国公",
+        "李道宗",
+        "侯君集",
+        "阿史那社尔",
+        "契苾何力",
         "苏定方",
         "苏烈",
         "邢国公",
         "薛仁贵",
         "薛礼",
-        "平阳郡公"
+        "平阳郡公",
+        "裴行俭"
       ],
       "memberIds": [
+        "li-xiaogong",
+        "qin-qiong",
+        "yu-chi-gong",
+        "cheng-zhijie",
         "li-jing",
         "xu-shi-ji",
+        "li-dao-zong",
+        "hou-jun-ji",
+        "a-shi-na-she-er",
+        "qi-bi-he-li",
         "su-ding-fang",
-        "xue-ren-gui"
+        "xue-ren-gui",
+        "pei-xing-jian"
       ],
-      "memberCount": 4,
+      "memberCount": 13,
       "featuredMembers": []
     },
     {
       "proseLinks": {
         "summary": [
           {
-            "text": "褚遂良",
-            "personId": "chu-sui-liang"
+            "text": "欧阳询",
+            "personId": "ouyang-xun"
           },
           {
             "text": "虞世南",
             "personId": "yu-shi-nan"
           },
           {
-            "text": "欧阳询",
-            "personId": "ouyang-xun"
+            "text": "褚遂良",
+            "personId": "chu-sui-liang"
+          },
+          {
+            "text": "薛稷",
+            "personId": "xue-ji"
+          },
+          {
+            "text": "贺知章",
+            "personId": "he-zhizhang"
+          },
+          {
+            "text": "张旭",
+            "personId": "zhang-xu-tang"
+          },
+          {
+            "text": "颜真卿",
+            "personId": "yan-zhen-qing"
           },
           {
             "text": "柳公权",
@@ -3107,7 +4989,7 @@
       "id": "tangdai-shufajia",
       "name": "唐代书法大家",
       "category": "literature",
-      "summary": "褚遂良问虞世南，自己的字比欧阳询如何。虞世南没有挑哪一笔好看，却问他能不能像欧阳询那样，换了纸笔也能写得随心。到了柳公权笔下，三人的笔法竟同见于一方经碑。",
+      "summary": "初唐欧阳询、虞世南、褚遂良、薛稷承王羲之余绪而各立门户；盛唐贺知章善草隶、张旭以狂草称「张颠」并传法颜真卿；至颜真卿与柳公权，楷法气象再变，兼融前贤笔意。",
       "featuredOrder": 63,
       "listType": "curated",
       "dynasties": [
@@ -3120,6 +5002,16 @@
         "褚遂良",
         "褚登善",
         "褚河南",
+        "薛稷",
+        "薛嗣通",
+        "嗣通",
+        "贺知章",
+        "贺季真",
+        "季真",
+        "四明狂客",
+        "秘书外监",
+        "张旭",
+        "张颠",
         "颜真卿",
         "颜清臣",
         "颜鲁公",
@@ -3131,10 +5023,13 @@
         "ouyang-xun",
         "yu-shi-nan",
         "chu-sui-liang",
+        "xue-ji",
+        "he-zhizhang",
+        "zhang-xu-tang",
         "yan-zhen-qing",
         "liu-gong-quan"
       ],
-      "memberCount": 5,
+      "memberCount": 8,
       "featuredMembers": []
     },
     {
@@ -3260,6 +5155,26 @@
       "proseLinks": {
         "summary": [
           {
+            "text": "郑兴",
+            "personId": "zheng-xing"
+          },
+          {
+            "text": "郑众",
+            "personId": "zheng-zhong-dasinong"
+          },
+          {
+            "text": "郑袤",
+            "personId": "zheng-mao"
+          },
+          {
+            "text": "郑阿春",
+            "personId": "zheng-achun"
+          },
+          {
+            "text": "郑余庆",
+            "personId": "zheng-yu-qing"
+          },
+          {
             "text": "郑覃",
             "personId": "zheng-tan"
           },
@@ -3268,9 +5183,25 @@
             "personId": "zheng-tian"
           },
           {
+            "text": "东汉",
+            "kind": "era",
+            "id": "eastern-han"
+          },
+          {
+            "text": "西晋",
+            "kind": "era",
+            "id": "western-jin"
+          },
+          {
+            "text": "东晋",
+            "kind": "era",
+            "id": "eastern-jin"
+          },
+          {
             "text": "荥阳",
             "kind": "place",
-            "id": "xingyang"
+            "id": "xingyang",
+            "occurrence": 1
           }
         ]
       },
@@ -3278,7 +5209,7 @@
       "id": "xingyang-zhengshi",
       "name": "荥阳郑氏",
       "category": "era",
-      "summary": "郑覃嫌进士重文辞，劝唐文宗废去这一科。可在荥阳郑氏另一家，郑畋十八岁就中了进士，往上数，父亲、祖父、曾祖父也都走过这条路。",
+      "summary": "荥阳郑氏自东汉开封郑兴、郑众父子传习《左传》起家，西晋有郑袤兴学、东晋有出自荥阳冠族的简文宣太后郑阿春；入唐以后，北祖郑余庆、郑覃致力太学与石经，郑畋一家则四世登进士第。",
       "tags": [
         "世家大族"
       ],
@@ -3288,6 +5219,7 @@
         "eastern-han",
         "three-kingdoms",
         "western-jin",
+        "eastern-jin",
         "tang"
       ],
       "memberSearchTerms": [
@@ -3295,6 +5227,7 @@
         "郑少赣",
         "郑众",
         "郑袤",
+        "郑阿春",
         "郑余庆",
         "郑覃",
         "郑畋"
@@ -3303,11 +5236,12 @@
         "zheng-xing",
         "zheng-zhong-dasinong",
         "zheng-mao",
+        "zheng-achun",
         "zheng-yu-qing",
         "zheng-tan",
         "zheng-tian"
       ],
-      "memberCount": 6,
+      "memberCount": 7,
       "featuredMembers": []
     },
     {
@@ -3453,16 +5387,20 @@
       "proseLinks": {
         "summary": [
           {
+            "text": "李敬玄",
+            "personId": "li-jing-xuan"
+          },
+          {
             "text": "李吉甫",
             "personId": "li-ji-fu"
           },
           {
-            "text": "李绛",
-            "personId": "li-jiang"
-          },
-          {
             "text": "李德裕",
             "personId": "li-de-yu"
+          },
+          {
+            "text": "李绛",
+            "personId": "li-jiang"
           }
         ]
       },
@@ -3470,31 +5408,38 @@
       "id": "zhaojun-lishi",
       "name": "赵郡李氏",
       "category": "era",
-      "summary": "李吉甫和李绛都是赵郡李氏，也都是唐宪宗的宰相，却常常当廷争论。李吉甫自己的儿子李德裕则趁父亲在相位时避开台省，从外地幕府做起。",
+      "summary": "赵郡李氏自北魏平棘人李顺出使凉州、参谋军国起显于北朝；入唐以后，高宗朝有典选有序的宰相李敬玄，中晚唐更有西祖李吉甫、李德裕父子与东祖李绛同居宰辅、各持政见。",
       "tags": [
         "世家大族"
       ],
       "featuredOrder": 95,
       "listType": "curated",
       "dynasties": [
+        "northern-southern",
         "tang"
       ],
       "memberSearchTerms": [
+        "李顺",
+        "李顺（北魏）",
+        "李德正",
+        "李敬玄",
+        "赵国公",
         "李吉甫",
         "李弘宪",
-        "赵国公",
         "安邑李丞相",
+        "李绛",
         "李德裕",
         "李文饶",
-        "卫国公",
-        "李绛"
+        "卫国公"
       ],
       "memberIds": [
+        "li-shun-beiwei",
+        "li-jing-xuan",
         "li-ji-fu",
-        "li-de-yu",
-        "li-jiang"
+        "li-jiang",
+        "li-de-yu"
       ],
-      "memberCount": 3,
+      "memberCount": 5,
       "featuredMembers": []
     },
     {
@@ -3513,8 +5458,28 @@
             "personId": "wei-zheng"
           },
           {
-            "text": "长孙无忌",
-            "personId": "zhangsun-wu-ji"
+            "text": "马周",
+            "personId": "ma-zhou"
+          },
+          {
+            "text": "戴胄",
+            "personId": "dai-zhou"
+          },
+          {
+            "text": "李靖",
+            "personId": "li-jing"
+          },
+          {
+            "text": "虞世南",
+            "personId": "yu-shi-nan"
+          },
+          {
+            "text": "岑文本",
+            "personId": "cen-wenben"
+          },
+          {
+            "text": "褚遂良",
+            "personId": "chu-sui-liang"
           }
         ]
       },
@@ -3522,7 +5487,7 @@
       "id": "zhen-guan-ming-chen",
       "name": "贞观名臣",
       "category": "politics",
-      "summary": "房玄龄与杜如晦共定典章，魏征向太宗直陈得失，长孙无忌劝太宗保留进言的途径。从四人的奏对与政事读贞观朝廷。",
+      "summary": "房玄龄与杜如晦共定典章，魏征、王珪、马周直陈得失，戴胄犯颜执法，李靖经略边疆，虞世南、岑文本、褚遂良掌文翰与中枢。从十四位大臣的奏对与政事读贞观朝廷。",
       "featuredOrder": 6,
       "listType": "curated",
       "dynasties": [
@@ -3541,6 +5506,28 @@
         "长孙无忌",
         "长孙辅机",
         "赵国公",
+        "高士廉",
+        "高俭",
+        "申文献公",
+        "萧瑀",
+        "王珪",
+        "叔玠",
+        "永宁懿公",
+        "温彦博",
+        "大临",
+        "虞国公",
+        "戴胄",
+        "虞世南",
+        "李靖",
+        "李药师",
+        "卫国公",
+        "岑文本",
+        "景仁",
+        "马周",
+        "马宾王",
+        "褚遂良",
+        "褚登善",
+        "褚河南",
         "李世民",
         "唐太宗李世民",
         "唐太宗",
@@ -3551,9 +5538,19 @@
         "fang-xuan-ling",
         "du-ru-hui",
         "wei-zheng",
-        "zhangsun-wu-ji"
+        "zhangsun-wu-ji",
+        "gao-shilian",
+        "xiao-yu",
+        "wang-gui",
+        "wen-yanbo-tang",
+        "dai-zhou",
+        "yu-shi-nan",
+        "li-jing",
+        "cen-wenben",
+        "ma-zhou",
+        "chu-sui-liang"
       ],
-      "memberCount": 4,
+      "memberCount": 14,
       "featuredMembers": [
         {
           "id": "fang-xuan-ling",

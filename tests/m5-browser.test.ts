@@ -223,7 +223,7 @@ test('M5 Chrome 真实儒家传承、来源往返、键盘和响应式', { timeo
     assert.equal(await page.evaluate(() => document.activeElement?.id), 'collection-view');
     assert.match(page.url(), /tab=relations&member=kong-zi/);
     assert.equal(await page.locator('.lt-collection-relation-list > li').count(), 2);
-    assert.equal(await page.locator('.lt-relation-node').count(), 5);
+    assert.equal(await page.locator('.lt-relation-node').count(), 30);
     assert.equal(await page.locator('.lt-relation-edge line[marker-end]').count(), 2);
     // 关系行左端的两个人名连着读，列表里不再复述一遍「甲 → 乙」。
     const endpoints = await page.locator('.lt-relation-endpoints').allTextContents();
@@ -245,7 +245,7 @@ test('M5 Chrome 真实儒家传承、来源往返、键盘和响应式', { timeo
     await page.locator('[data-collection-tab="timeline"]').click();
     await ready(page, '.lt-member-timeline');
     const timelineHref = await page.locator('.lt-collection-view [data-timeline-link]').getAttribute('href');
-    assert.match(timelineHref ?? '', /from=-604&to=1253/);
+    assert.match(timelineHref ?? '', /from=-621&to=1847/);
     assert.doesNotMatch(timelineHref ?? '', /-560|-90/);
     const chronology = await page.locator('.lt-collection-chronology').innerText();
     for (const name of ['孔子', '颜回', '曾子', '孟子', '朱熹']) assert.match(chronology, new RegExp(name));
@@ -255,10 +255,10 @@ test('M5 Chrome 真实儒家传承、来源往返、键盘和响应式', { timeo
     await page.locator('.lt-collection-view [data-timeline-link]').click();
     await page.waitForSelector('.timeline-app #chart');
     await page.waitForFunction(() => document.querySelector('#topic-head .lt-topic-name')?.textContent === '儒家传承');
-    assert.equal(await page.locator('[data-group-count="people"]').first().textContent(), '（5）');
+    assert.equal(await page.locator('[data-group-count="people"]').first().textContent(), '（29）');
     assert.equal(await page.locator('[data-dynasty][aria-current="true"]').count(), 0);
     assert.match(page.url(), /collection=rujia-chuancheng/);
-    assert.match(page.url(), /from=-604&to=1253/);
+    assert.match(page.url(), /from=-621&to=1847/);
     await page.goBack();
     await ready(page, '.lt-member-timeline');
     const timelineScrollTarget = await page
@@ -292,14 +292,11 @@ test('M5 Chrome 真实儒家传承、来源往返、键盘和响应式', { timeo
     assert.equal(await page.evaluate(() => document.activeElement?.tagName), 'H1');
     await page.locator('[data-collection-tab="members"]').click();
     await ready(page, '.lt-collection-member-list');
-    assert.equal(await page.locator('.lt-collection-member-list > li').count(), 5);
-    assert.deepEqual(await page.locator('.lt-collection-member-list > li > .lt-data').allTextContents(), [
-      '01',
-      '02',
-      '03',
-      '04',
-      '05',
-    ]);
+    assert.equal(await page.locator('.lt-collection-member-list > li').count(), 30);
+    assert.deepEqual(
+      await page.locator('.lt-collection-member-list > li > .lt-data').allTextContents(),
+      Array.from({ length: 30 }, (_, index) => String(index + 1).padStart(2, '0')),
+    );
     assert.equal(await page.locator('[data-return-fallback]').innerText(), '← 返回搜索结果');
     await page.locator('[data-return-fallback]').click();
     await ready(page, '.lt-search-group');

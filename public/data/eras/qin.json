@@ -582,7 +582,10 @@
     "fengpei-jituan",
     "gaige-huangdi",
     "han-chu-san-jie",
-    "kai-guo-huang-di"
+    "kai-guo-huang-di",
+    "modai-huangdi",
+    "zhanguo-bianfajia",
+    "zhuzi-baijia"
   ],
   "collectionRecords": [
     {
@@ -601,13 +604,16 @@
             "personId": "liu-bang"
           },
           {
-            "text": "灌婴",
-            "personId": "guan-ying"
+            "text": "吕雉",
+            "personId": "lv-zhi"
           },
           {
-            "text": "秦朝",
-            "kind": "era",
-            "id": "qin"
+            "text": "审食其",
+            "personId": "shen-shiju"
+          },
+          {
+            "text": "灌婴",
+            "personId": "guan-ying"
           }
         ]
       },
@@ -619,7 +625,7 @@
         "丰沛故人"
       ],
       "category": "era",
-      "summary": "萧何进咸阳先收秦朝的律令图书，夏侯婴在败退的车上救回刘邦的儿女，灌婴领骑兵追到东城。从旧县吏到贩缯人，他们各凭什么在汉军中立足？",
+      "summary": "萧何进咸阳先收秦律令图书，夏侯婴在败退车上救回刘邦儿女，吕雉与审食其从沛县家室与舍人一路入主汉廷，灌婴则领骑兵追至东城。十人合读，可见丰沛核心圈如何从县吏、乡党与姻亲演化为汉初权枢。",
       "tags": [
         "秦末",
         "楚汉之争",
@@ -638,6 +644,10 @@
         "沛公",
         "汉王",
         "高祖",
+        "吕雉",
+        "吕后",
+        "高后",
+        "吕太后",
         "萧何",
         "萧相国",
         "酂侯",
@@ -657,21 +667,26 @@
         "燕王绾",
         "长安侯",
         "东胡卢王",
+        "审食其",
+        "辟阳侯审食其",
+        "辟阳侯",
         "灌婴",
         "颍阴侯",
         "灌将军"
       ],
       "memberIds": [
         "liu-bang",
+        "lv-zhi",
         "xiao-he",
         "cao-can",
         "fan-kuai",
         "xiahou-ying",
         "zhou-bo",
         "lu-wan",
+        "shen-shiju",
         "guan-ying"
       ],
-      "memberCount": 8,
+      "memberCount": 10,
       "featuredMembers": []
     },
     {
@@ -684,6 +699,15 @@
           {
             "text": "汉武帝",
             "personId": "liu-che"
+          },
+          {
+            "text": "王莽",
+            "personId": "wang-mang"
+          },
+          {
+            "text": "戊戌变法",
+            "kind": "event",
+            "id": "wuxu-bianfa"
           }
         ]
       },
@@ -691,14 +715,18 @@
       "id": "gaige-huangdi",
       "name": "改革中的皇帝",
       "category": "politics",
-      "summary": "同是防止封国坐大，秦始皇不肯再立诸侯王，汉武帝却让更多王子受封。北魏和北宋的两次改制，则可从一户人家领多少田、要不要亲身服役读起。",
+      "summary": "同是防止封国坐大，秦始皇废分封，汉武帝行推恩；王莽托古改制招致动荡，北魏均田、隋定三省科举、后周整军均税、北宋募役、雍正摊丁入亩与光绪戊戌变法，则把改制的成败写进了赋役与中枢权力之间。",
       "featuredOrder": 47,
       "listType": "curated",
       "dynasties": [
         "qin",
         "western-han",
+        "xin",
         "northern-southern",
-        "song"
+        "sui",
+        "wudai",
+        "song",
+        "qing"
       ],
       "memberSearchTerms": [
         "嬴政",
@@ -708,21 +736,42 @@
         "汉武帝",
         "孝武皇帝",
         "世宗",
+        "王莽",
+        "王巨君",
+        "新莽",
         "元宏",
         "孝文帝元宏",
         "拓跋宏",
         "孝文帝",
+        "杨坚",
+        "隋文帝杨坚",
+        "杨那罗延",
+        "隋文帝",
+        "柴荣",
+        "周世宗",
+        "郭荣",
         "赵顼",
         "宋神宗",
-        "赵仲鍼"
+        "赵仲鍼",
+        "胤禛",
+        "雍正",
+        "清世宗",
+        "载湉",
+        "光绪",
+        "清德宗"
       ],
       "memberIds": [
         "ying-zheng",
         "liu-che",
+        "wang-mang",
         "yuan-hong",
-        "zhao-xu"
+        "yang-jian",
+        "chai-rong",
+        "zhao-xu",
+        "yong-zheng",
+        "guang-xu"
       ],
-      "memberCount": 4,
+      "memberCount": 9,
       "featuredMembers": []
     },
     {
@@ -908,6 +957,18 @@
           {
             "text": "赵匡胤",
             "personId": "zhao-kuangyin"
+          },
+          {
+            "text": "耶律阿保机",
+            "personId": "yelv-abaoji"
+          },
+          {
+            "text": "完颜阿骨打",
+            "personId": "wanyan-aguda"
+          },
+          {
+            "text": "李元昊",
+            "personId": "li-yuanhao"
           }
         ]
       },
@@ -915,15 +976,22 @@
       "id": "kai-guo-huang-di",
       "name": "开国皇帝",
       "category": "politics",
-      "summary": "杨坚建隋在先，灭陈在后；赵匡胤建宋，北汉则到宋太宗时才归降。从十位君主的经历看，开国、定国号与统一各在何时发生。",
+      "summary": "杨坚建隋在先，灭陈在后；赵匡胤建宋，北汉则到宋太宗时才归降；耶律阿保机、完颜阿骨打、李元昊则在边疆另立国号。从十九位君主的经历看，开国、定国号与统一各在何时发生。",
       "featuredOrder": 3,
       "listType": "curated",
       "dynasties": [
         "qin",
         "western-han",
+        "eastern-han",
+        "western-jin",
+        "eastern-jin",
+        "northern-southern",
         "sui",
         "tang",
+        "liao",
         "song",
+        "xixia",
+        "jin-chao",
         "mongol",
         "yuan",
         "ming",
@@ -939,6 +1007,19 @@
         "沛公",
         "汉王",
         "高祖",
+        "刘秀",
+        "汉光武帝",
+        "司马炎",
+        "晋武帝司马炎",
+        "司马安世",
+        "晋武帝",
+        "司马睿",
+        "晋元帝司马睿",
+        "晋元帝",
+        "拓跋珪",
+        "道武帝拓跋珪",
+        "拓跋涉珪",
+        "道武帝",
         "杨坚",
         "隋文帝杨坚",
         "杨那罗延",
@@ -947,9 +1028,24 @@
         "唐高祖李渊",
         "李叔德",
         "唐高祖",
+        "耶律阿保机",
+        "辽太祖",
         "赵匡胤",
         "宋太祖",
         "赵香孩",
+        "李元昊",
+        "嵬名曩霄",
+        "赵元昊",
+        "曩霄",
+        "嵬名吾祖",
+        "兀卒",
+        "完颜阿骨打",
+        "金太祖",
+        "完颜旻",
+        "赵构",
+        "宋高宗",
+        "康王赵构",
+        "德寿太上皇",
         "铁木真",
         "元太祖",
         "成吉思汗",
@@ -959,21 +1055,33 @@
         "朱元璋",
         "明太祖朱元璋",
         "努尔哈赤",
-        "皇太极"
+        "皇太极",
+        "福临",
+        "顺治",
+        "清世祖"
       ],
       "memberIds": [
         "ying-zheng",
         "liu-bang",
+        "liu-xiu",
+        "sima-yan",
+        "sima-rui",
+        "tuoba-gui",
         "yang-jian",
         "li-yuan",
+        "yelv-abaoji",
         "zhao-kuangyin",
+        "li-yuanhao",
+        "wanyan-aguda",
+        "zhao-gou",
         "tie-mu-zhen",
         "hu-bi-lie",
         "zhu-yuanzhang",
         "nu-er-ha-chi",
-        "hong-taiji"
+        "hong-taiji",
+        "fu-lin"
       ],
-      "memberCount": 10,
+      "memberCount": 19,
       "featuredMembers": [
         {
           "id": "ying-zheng",
@@ -1142,6 +1250,287 @@
           "lane": ""
         }
       ]
+    },
+    {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "秦二世",
+            "personId": "ying-huhai"
+          },
+          {
+            "text": "汉献帝",
+            "personId": "liu-xie-xiandi"
+          },
+          {
+            "text": "唐哀帝",
+            "personId": "li-chu"
+          },
+          {
+            "text": "晋恭帝",
+            "personId": "sima-dewen"
+          }
+        ]
+      },
+      "contractVersion": 1,
+      "id": "modai-huangdi",
+      "name": "末代皇帝",
+      "category": "politics",
+      "summary": "秦二世自杀、子婴降沛公，汉献帝禅位后还能用天子车服祭祀，唐哀帝、晋恭帝禅位后旋即遇害。崖山蹈海、北遁漠北、煤山自缢与清帝退位诏书，写尽帝位终止的不同方式。",
+      "featuredOrder": 48,
+      "listType": "curated",
+      "dynasties": [
+        "qin",
+        "eastern-han",
+        "three-kingdoms",
+        "eastern-jin",
+        "northern-southern",
+        "sui",
+        "tang",
+        "song",
+        "yuan",
+        "ming",
+        "qing"
+      ],
+      "memberSearchTerms": [
+        "嬴胡亥",
+        "秦二世",
+        "胡亥",
+        "嬴子婴",
+        "秦王子婴",
+        "子婴",
+        "刘协",
+        "汉献帝",
+        "刘禅",
+        "后主刘禅",
+        "刘公嗣",
+        "安乐公",
+        "曹奂",
+        "魏元帝曹奂",
+        "曹景明",
+        "陈留王",
+        "曹璜",
+        "孙皓",
+        "吴末帝孙皓",
+        "孙元宗",
+        "归命侯",
+        "彭祖",
+        "皓宗",
+        "司马德文",
+        "晋恭帝",
+        "陈叔宝",
+        "陈后主陈叔宝",
+        "陈后主",
+        "陈元秀",
+        "杨广",
+        "隋炀帝杨广",
+        "杨英",
+        "阿𡡉",
+        "隋炀帝",
+        "李柷",
+        "唐哀帝李柷",
+        "李祚",
+        "唐哀帝",
+        "济阴王",
+        "赵昺",
+        "宋卫王赵昺",
+        "宋卫王",
+        "妥懽帖睦尔",
+        "元顺帝妥懽帖睦尔",
+        "朱由检",
+        "明思宗朱由检",
+        "朱由榔",
+        "永历帝朱由榔",
+        "永明王",
+        "溥仪",
+        "宣统",
+        "清逊帝"
+      ],
+      "memberIds": [
+        "ying-huhai",
+        "ying-ziying",
+        "liu-xie-xiandi",
+        "liu-shan",
+        "cao-huan",
+        "sun-hao",
+        "sima-dewen",
+        "chen-shubao",
+        "yang-guang",
+        "li-chu",
+        "zhao-bing",
+        "shun-di",
+        "zhu-youjian",
+        "zhu-youlang",
+        "xuan-tong"
+      ],
+      "memberCount": 15,
+      "featuredMembers": []
+    },
+    {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "李悝",
+            "personId": "li-kui-wei"
+          },
+          {
+            "text": "吴起",
+            "personId": "wu-qi"
+          },
+          {
+            "text": "商鞅",
+            "personId": "shang-yang"
+          },
+          {
+            "text": "申不害",
+            "personId": "shen-buhai"
+          },
+          {
+            "text": "赵武灵王",
+            "personId": "zhao-yong"
+          },
+          {
+            "text": "乐毅",
+            "personId": "yue-yi"
+          },
+          {
+            "text": "李斯",
+            "personId": "li-si"
+          }
+        ]
+      },
+      "contractVersion": 1,
+      "id": "zhanguo-bianfajia",
+      "name": "战国变法家",
+      "category": "thought",
+      "summary": "战国至秦统一前推动各国制度转型的七位变革者：从李悝尽地力、吴起削公族、商鞅行农战军功与申不害严刑名，到赵武灵王胡服骑射、乐毅强燕破齐，直至李斯助秦废分封、行郡县。",
+      "tags": [
+        "战国",
+        "变法",
+        "农政",
+        "军功"
+      ],
+      "featuredOrder": 40,
+      "listType": "curated",
+      "dynasties": [
+        "warring-states",
+        "qin"
+      ],
+      "memberSearchTerms": [
+        "李悝",
+        "李克",
+        "吴起",
+        "公孙鞅",
+        "商鞅",
+        "卫鞅",
+        "商君",
+        "申不害",
+        "申子",
+        "赵雍",
+        "赵武灵王",
+        "乐毅",
+        "李斯",
+        "李丞相",
+        "魏文侯",
+        "文侯（魏）",
+        "楚悼王",
+        "悼王（楚）",
+        "嬴渠梁",
+        "秦孝公"
+      ],
+      "memberIds": [
+        "li-kui-wei",
+        "wu-qi",
+        "shang-yang",
+        "shen-buhai",
+        "zhao-yong",
+        "yue-yi",
+        "li-si"
+      ],
+      "memberCount": 7,
+      "featuredMembers": []
+    },
+    {
+      "contractVersion": 1,
+      "id": "zhuzi-baijia",
+      "name": "诸子百家",
+      "category": "thought",
+      "summary": "涵盖儒、墨、道、法、兵、名、阴阳、纵横与杂家的十九位先秦思想家：从管晏治齐、老孔问礼与孔墨分途，到孟荀性善性恶之辩与法家、兵家、纵横家并起，共同构成春秋战国百家争鸣的图景。",
+      "tags": [
+        "先秦思想",
+        "性善与性恶",
+        "儒墨之辩"
+      ],
+      "featuredOrder": 27,
+      "listType": "curated",
+      "dynasties": [
+        "spring-autumn",
+        "warring-states",
+        "qin"
+      ],
+      "memberSearchTerms": [
+        "管夷吾",
+        "管仲",
+        "晏婴",
+        "老子",
+        "李耳",
+        "老聃",
+        "孔丘",
+        "孔子",
+        "孙武",
+        "孙子",
+        "墨翟",
+        "墨子",
+        "子墨子",
+        "公孙鞅",
+        "商鞅",
+        "卫鞅",
+        "商君",
+        "申不害",
+        "申子",
+        "孙膑",
+        "孟轲",
+        "孟子",
+        "庄子",
+        "庄周",
+        "慎到",
+        "张仪",
+        "苏秦",
+        "邹衍",
+        "邹子",
+        "谈天衍",
+        "公孙龙",
+        "荀况",
+        "荀子",
+        "吕不韦",
+        "文信侯",
+        "仲父",
+        "韩非",
+        "韩非子"
+      ],
+      "memberIds": [
+        "guan-zhong",
+        "yan-ying",
+        "lao-zi",
+        "kong-zi",
+        "sun-wu",
+        "mo-zi",
+        "shang-yang",
+        "shen-buhai",
+        "sun-bin",
+        "meng-zi",
+        "zhuang-zhou",
+        "shen-dao",
+        "zhang-yi",
+        "su-qin",
+        "zou-yan",
+        "gongsun-long",
+        "xun-zi",
+        "lv-buwei",
+        "han-fei"
+      ],
+      "memberCount": 19,
+      "featuredMembers": []
     }
   ],
   "sources": [

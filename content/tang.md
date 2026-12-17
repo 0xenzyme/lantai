@@ -304,3 +304,8 @@
 | [cui-hao-754](tang/cui-hao-754.md) | 崔颢 | 崔颢 | full |
 | [wang-han](tang/wang-han.md) | 王翰 | 王翰 | full |
 | [cui-xinggong](tang/cui-xinggong.md) | 崔行功 | 崔行功 | brief |
+| [zhang-jiuling](tang/zhang-jiuling.md) | 张九龄 | 张九龄 | full |
+| [liu-zhiji](tang/liu-zhiji.md) | 刘知几 | 刘知几 | full |
+| [xue-ji](tang/xue-ji.md) | 薛稷 | 薛稷 | full |
+| [he-zhizhang](tang/he-zhizhang.md) | 贺知章 | 贺知章 | full |
+| [zhang-xu-tang](tang/zhang-xu-tang.md) | 张旭 | 张旭 | full |
