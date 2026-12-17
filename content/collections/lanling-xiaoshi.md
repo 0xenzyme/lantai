@@ -4,8 +4,8 @@ status: published
 name: 兰陵萧氏
 category: era
 listType: curated
-listBasis: 选取齐高帝萧道成与孙子萧子良、梁武帝萧衍与长子萧统；齐、梁两支的交游，可从竟陵王的西邸读起。
-summary: 萧子良在西邸招集文士，座中有沈约、谢朓，也有后来建立梁朝的萧衍。到萧衍长子萧统做太子时，文人又聚到东宫，与这位《文选》的编者一起论书。
+listBasis: 依《宋书》《南齐书》《梁书》《周书》及两《唐书》，收录南朝至唐代兰陵萧氏十人：从刘宋皇舅房萧思话、南齐萧道成祖孙与萧颖胄、南梁萧衍父子与西梁萧詧，延伸至隋唐齐梁房宰相萧瑀、萧倣、萧遘。
+summary: 兰陵萧氏自刘宋皇舅房萧思话起显赫江左，齐、梁两代相继建国，萧子良西邸与萧统东宫各聚一代文士；梁亡之后，后梁萧詧一脉入隋仕唐，仍迭出萧瑀、萧倣、萧遘等宰相。
 tags:
   - 世家大族
 featuredOrder: 89
@@ -25,22 +25,40 @@ memberGroups:
         part: 卷一·武帝纪上；卷八·昭明太子传
         kind: classic
 members:
-  - id: xiao-daocheng
+  - id: xiao-sihua
     order: 1
+    role: 南兰陵人，刘宋孝懿皇后之侄，历十二州刺史、善书弹琴的方镇名臣
+  - id: xiao-daocheng
+    order: 2
     groupId: qi-xiaoshi
     role: 受宋禅建立南齐，竟陵王萧子良的祖父
   - id: xiao-ziliang
-    order: 2
+    order: 3
     groupId: qi-xiaoshi
     role: 齐武帝次子，在西邸招集文士，又集学士摘抄经书百家
+  - id: xiao-yingzhou
+    order: 4
+    role: 南兰陵人，萧赤斧之子，齐末在江陵举兵拥立和帝、与萧衍相应
   - id: xiao-yan
-    order: 3
+    order: 5
     groupId: liang-xiaoshi
     role: 萧顺之之子，曾与沈约、谢朓同游西邸，后来代齐建梁
   - id: xiao-tong
-    order: 4
+    order: 6
     groupId: liang-xiaoshi
     role: 梁武帝长子，常在东宫与学士论书，编《文选》三十卷
+  - id: xiao-cha
+    order: 7
+    role: 梁武帝之孙、昭明太子萧统第三子，依附西魏在江陵称帝，为西梁宣帝
+  - id: xiao-yu
+    order: 8
+    role: 萧詧之孙、梁明帝之子，入隋仕唐，贞观朝拜相并屡以刚直见称
+  - id: xiao-fang
+    order: 9
+    role: 兰陵萧氏齐梁房，萧俛从父弟，懿宗朝封还制书、僖宗朝入相
+  - id: xiao-gou
+    order: 10
+    role: 兰陵人，玄宗相萧嵩四代孙，僖宗朝拜相，终遭田令孜构陷遇害
 relations:
   - source: xiao-daocheng
     target: xiao-yan
@@ -56,6 +74,8 @@ events:
   - xiao-yan-dai-qi
 dynasties:
   - northern-southern
+  - sui
+  - tang
 views:
   - overview
   - members
@@ -65,14 +85,26 @@ views:
   - works
 defaultView: overview
 sources:
+  - work: 宋书
+    part: 卷七十八·萧思话传
+    kind: classic
   - work: 南齐书
-    part: 卷一、卷二·高帝纪；卷三·武帝纪；卷四十·竟陵文宣王子良传
+    part: 卷一、卷二·高帝纪；卷三·武帝纪；卷三十八·萧赤斧传附萧颖胄；卷四十·竟陵文宣王子良传
     kind: classic
   - work: 梁书
     part: 卷一、卷二·武帝纪；卷八·昭明太子传
     kind: classic
+  - work: 周书
+    part: 卷四十八·萧詧传
+    kind: classic
+  - work: 旧唐书
+    part: 卷六十三·萧瑀传；卷一百七十二·萧倣传；卷一百七十九·萧遘传
+    kind: classic
+  - work: 新唐书
+    part: 卷七十一下·宰相世系表·萧氏
+    kind: classic
 ---
 
-萧道成受宋禅时在南郊设坛，后来萧衍代齐，也在南郊登坛。两位开国之君同姓，萧衍的父亲却是萧顺之，《梁书》称他为齐高帝的族弟。两支萧氏相遇的地方，还有齐高帝之孙萧子良的西邸。萧子良在那里建了古斋，收藏古人的器物衣冠，又延请文士。彼时尚未称帝的萧衍和沈约、谢朓等人同游西邸，合称「八友」。
+兰陵萧氏在南朝初已凭外戚与军功崛起：刘宋孝懿皇后之侄萧思话历任十二州刺史，善书弹琴，开一族风雅与方镇并重之先。此后萧道成受宋禅建立南齐，族弟萧顺之之子萧衍又在齐末与江陵举兵的萧颖胄遥相呼应，最终代齐建梁。齐、梁两支的交游，更体现在萧子良的西邸与萧统的东宫——前者聚沈约、谢朓与尚未称帝的萧衍合称「八友」，后者藏书近三万卷、编成《文选》三十卷。
 
-萧子良移居鸡笼山后，召集学士摘抄《五经》和诸子百家，编成《四部要略》。到了梁朝，萧衍的长子萧统也在东宫招纳学士，宫里藏书近三万卷。他常同学士讨论古今篇籍，选录五言佳作成《文章英华》，又编成三十卷《文选》。
+梁朝末年，昭明太子第三子萧詧依附西魏在江陵称帝，存续西梁一脉。梁亡北迁之后，兰陵萧氏并未断绝：萧詧之孙萧瑀历仕隋唐、成为贞观名相；至晚唐，齐梁房仍接连走出封还制书的萧倣与萧嵩四代孙萧遘，见证了这一南朝皇族跨越四百年的仕宦绵延。

@@ -264,3 +264,7 @@
 | [guo-sheng-zhifu](ming/guo-sheng-zhifu.md) | 郭晟 | 郭晟 | brief |
 | [zhang-yuanzhen](ming/zhang-yuanzhen.md) | 张元祯 | 张元祯 | brief |
 | [tuo-luo-gan](ming/tuo-luo-gan.md) | 脱罗干 | 脱罗干 | brief |
+| [zhu-wan](ming/zhu-wan.md) | 朱纨 | 朱纨 | full |
+| [zhang-jing](ming/zhang-jing.md) | 张经 | 张经 | full |
+| [zhao-nanxing](ming/zhao-nanxing.md) | 赵南星 | 赵南星 | full |
+| [wei-dazhong](ming/wei-dazhong.md) | 魏大中 | 魏大中 | full |

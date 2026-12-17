@@ -4,34 +4,46 @@ status: published
 name: 出使西域
 category: era
 listType: curated
-listBasis: 选取两汉奉使西域的六人，按历次出使的先后，串读通使、护送、用兵和探路的地点。
-summary: 张骞要找的是月氏，甘英奉命去的是大秦。前者到了目的地却未能结盟，后者到了海边便折返。两人之间的几代使者，又各有各的使命。
+listBasis: 选取自两汉至隋、蒙元间奉使、经营或西行西域的十位代表人物，按先后顺序串读通使、设官都护、用兵探路、掌市撰图与万里赴召的不同西域行迹。
+summary: 从张骞凿空、郑吉首任西域都护、班超与甘英远至疏勒与条支，到隋代裴矩在张掖访录西域撰《西域图记》，再到丘处机历时四载西行雪山觐见成吉思汗，十人呈现出中原与西域往来的多元形态。
 featuredOrder: 34
 members:
   - id: zhang-qian
     order: 1
     featured: true
-    role: 应募出使月氏，由大宛人引路西行
-  - id: ban-chao
+    role: 应募出使月氏，由大宛人引路西行，凿空西域
+  - id: fu-jiezi
     order: 2
     featured: true
-    role: 奉使鄯善，经于窴抵疏勒
-  - id: gan-ying
+    role: 曾出使大宛，后再赴楼兰刺杀楼兰王
+  - id: chang-hui
     order: 3
     featured: true
-    role: 奉班超之命出使大秦，行至条支
-  - id: chen-tang
+    role: 出使乌孙，向汉廷转达乌孙出兵夹击匈奴之议
+  - id: zheng-ji
     order: 4
-    featured: true
-    role: 与甘延寿领兵至都赖水畔的郅支城
-  - id: fu-jiezi
+    role: 屯田渠黎破车师、迎日逐王降汉，任首任西域都护治乌垒城
+  - id: chen-tang
     order: 5
     featured: true
-    role: 曾出使大宛，后再赴楼兰
-  - id: chang-hui
+    role: 与甘延寿领兵至都赖水畔的郅支城，斩郅支单于
+  - id: duan-hui-zong
     order: 6
+    role: 两任西域都护，以三十弩深入乌孙诛番丘，卒于乌孙任上
+  - id: ban-chao
+    order: 7
     featured: true
-    role: 出使乌孙，向汉廷转达乌孙出兵之议
+    role: 奉使鄯善，经于窴抵疏勒，经营西域三十余年
+  - id: gan-ying
+    order: 8
+    featured: true
+    role: 奉班超之命出使大秦，行至条支临西海而还
+  - id: pei-ju
+    order: 9
+    role: 隋炀帝时掌张掖关市，访录西域四十四国撰《西域图记》
+  - id: qiu-chuji
+    order: 10
+    role: 应成吉思汗之召率弟子西行四载至雪山，进言止杀爱民
 relatedPeople:
   - id: liu-che
     role: 汉武帝招募能出使月氏的人，选中张骞
@@ -49,6 +61,8 @@ events:
 dynasties:
   - western-han
   - eastern-han
+  - sui
+  - mongol
 views:
   - overview
   - members
@@ -132,7 +146,7 @@ sources:
     kind: classic
   - work: 汉书
     part: 卷七十《傅常郑甘陈段传》、卷九十六上《西域传上》
-    note: 傅介子两次经楼兰、常惠使乌孙与陈汤兵至都赖水。
+    note: 傅介子经楼兰、常惠使乌孙、郑吉首置西域都护、陈汤兵至都赖水、段会宗两任都护安辑乌孙。
     kind: classic
   - work: 资治通鉴
     part: 卷十八元朔三年、卷二十一元封三年
@@ -142,6 +156,18 @@ sources:
     part: 卷四十七《班梁列传》、卷八十八《西域传》
     note: 班超抵疏勒、甘英临海而还。
     kind: classic
+  - work: 隋书
+    part: 卷六十七《裴矩传》
+    note: 掌张掖交市、撰《西域图记》三卷合四十四国。
+    kind: classic
+  - work: 元史
+    part: 卷二百零二《释老传》
+    note: 丘处机应成吉思汗之召西行四载至雪山进言。
+    kind: classic
 ---
 
 张骞从匈奴逃出后，大宛人为他找了向导和翻译，经康居送他到大月氏。路走通了，月氏却已在新地安居，不愿回头攻打匈奴。到常惠出使乌孙时，情形恰好相反：这一次是乌孙借汉使来往的机会，主动向长安提出两面出兵。
+
+汉廷对西域的经略也由临时通使演进为常设官府：傅介子刺楼兰、常惠护乌孙尚以使者行事，至郑吉破车师、迎日逐王并兼护南北二道，始置西域都护、治乌垒城；其后陈汤万里诛郅支，段会宗两任都护、以三十弩深入乌孙定乱，东汉又有班超重开西域、遣甘英探路大秦至条支而还。
+
+两汉之后，西域往来并未断绝。隋大业年间，裴矩在张掖掌关市，访求西域四十四国山川风俗撰成《西域图记》；蒙元初年，全真掌教丘处机应成吉思汗之召，率弟子西行四载抵达雪山，以止杀爱民相劝。十人的行迹横跨千余年，串联起使者、都护、文臣与方外之士的西行图景。

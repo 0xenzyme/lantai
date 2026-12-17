@@ -475,3 +475,9 @@
 | [rui-jiang](chunqiu/rui-jiang.md) | 芮姜 | 芮姜 | brief |
 | [ju-taizi-pu](chunqiu/ju-taizi-pu.md) | 莒太子仆 | 莒太子仆 | brief |
 | [shen-gong-wuchen](chunqiu/shen-gong-wuchen.md) | 申公巫臣 | 申公巫臣 | brief |
+| [lao-zi](chunqiu/lao-zi.md) | 老子 | 老子 | full |
+| [zuo-qiuming](chunqiu/zuo-qiuming.md) | 左丘明 | 左丘明 | full |
+| [min-sun](chunqiu/min-sun.md) | 闵损 | 闵损 | full |
+| [ran-yong](chunqiu/ran-yong.md) | 冉雍 | 冉雍 | full |
+| [yan-yan](chunqiu/yan-yan.md) | 言偃 | 言偃 | full |
+| [zhuansun-shi](chunqiu/zhuansun-shi.md) | 颛孙师 | 颛孙师 | full |

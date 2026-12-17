@@ -5,7 +5,7 @@ name: 三苏
 category: literature
 listType: traditional
 listBasis: 眉山苏洵与二子苏轼、苏辙的合称。《宋史·艺文志》著录《三苏文集》，三人各自也有别集。
-summary: 父子同赴京师，靠欧阳修荐文结识新读者。兄弟分开后，苏辙写诗怀念同题过的墙壁，苏轼在中秋词里惦记弟弟。
+summary: 北宋眉山苏洵与二子苏轼、苏辙父子三人的合称。三人以策论散文齐名京师、同列唐宋八大家，苏轼更兼长诗词书画，在北宋文坛与党争政局中留下深远影响。
 featuredOrder: 13
 members:
   - id: su-xun

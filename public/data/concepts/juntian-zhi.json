@@ -238,6 +238,15 @@
           {
             "text": "汉武帝",
             "personId": "liu-che"
+          },
+          {
+            "text": "王莽",
+            "personId": "wang-mang"
+          },
+          {
+            "text": "戊戌变法",
+            "kind": "event",
+            "id": "wuxu-bianfa"
           }
         ]
       },
@@ -245,14 +254,18 @@
       "id": "gaige-huangdi",
       "name": "改革中的皇帝",
       "category": "politics",
-      "summary": "同是防止封国坐大，秦始皇不肯再立诸侯王，汉武帝却让更多王子受封。北魏和北宋的两次改制，则可从一户人家领多少田、要不要亲身服役读起。",
+      "summary": "同是防止封国坐大，秦始皇废分封，汉武帝行推恩；王莽托古改制招致动荡，北魏均田、隋定三省科举、后周整军均税、北宋募役、雍正摊丁入亩与光绪戊戌变法，则把改制的成败写进了赋役与中枢权力之间。",
       "featuredOrder": 47,
       "listType": "curated",
       "dynasties": [
         "qin",
         "western-han",
+        "xin",
         "northern-southern",
-        "song"
+        "sui",
+        "wudai",
+        "song",
+        "qing"
       ],
       "memberSearchTerms": [
         "嬴政",
@@ -262,21 +275,42 @@
         "汉武帝",
         "孝武皇帝",
         "世宗",
+        "王莽",
+        "王巨君",
+        "新莽",
         "元宏",
         "孝文帝元宏",
         "拓跋宏",
         "孝文帝",
+        "杨坚",
+        "隋文帝杨坚",
+        "杨那罗延",
+        "隋文帝",
+        "柴荣",
+        "周世宗",
+        "郭荣",
         "赵顼",
         "宋神宗",
-        "赵仲鍼"
+        "赵仲鍼",
+        "胤禛",
+        "雍正",
+        "清世宗",
+        "载湉",
+        "光绪",
+        "清德宗"
       ],
       "memberIds": [
         "ying-zheng",
         "liu-che",
+        "wang-mang",
         "yuan-hong",
-        "zhao-xu"
+        "yang-jian",
+        "chai-rong",
+        "zhao-xu",
+        "yong-zheng",
+        "guang-xu"
       ],
-      "memberCount": 4,
+      "memberCount": 9,
       "featuredMembers": []
     }
   ]

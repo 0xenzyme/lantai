@@ -213,7 +213,7 @@ test('M4 Chrome 内容发现、返回、四档视口、异常与年表回归', {
 
   await page.goto(`${origin}/people?dynasty=zhanguo&sort=birth&view=grid`);
   await ready(page, '.lt-person-card');
-  assert.match((await page.locator('#people-results-summary').textContent()) ?? '', /162 位人物/);
+  assert.match((await page.locator('#people-results-summary').textContent()) ?? '', /163 位人物/);
   await page.locator('.lt-person-card h3 a[data-entity-kind="person"]').first().click();
   await ready(page, '.lt-person-page');
   await page.goto(`${origin}/people?dynasty=tang&category=poetry&view=grid`);
@@ -258,7 +258,7 @@ test('M4 Chrome 内容发现、返回、四档视口、异常与年表回归', {
 
   await page.goto(`${origin}/collections/rujia-chuancheng?tab=members`);
   await ready(page, '.lt-collection-member-list');
-  assert.equal(await page.locator('.lt-collection-member-list li').count(), 5);
+  assert.equal(await page.locator('.lt-collection-member-list li').count(), 30);
   assert.match(await page.locator('.lt-collection-member-list').innerText(), /朱熹/);
   assert.doesNotMatch(await page.locator('.lt-collection-member-list').innerText(), /连续师承谱系。孔子→/);
   await page.goto(`${origin}/search?q=%E5%84%92%E5%AE%B6%E4%BC%A0%E6%89%BF&type=collection`);
@@ -1208,7 +1208,7 @@ test('纪事与群像：按唐代组合筛选，详情返回同一结果和阅�
     });
     for (const [kind, key, id, name, count] of [
       ['events', 'type', 'rebellion', '安史之乱', '4'],
-      ['collections', 'category', 'literature', '盛唐诗人', '6'],
+      ['collections', 'category', 'literature', '盛唐诗人', '7'],
     ]) {
       await page.goto(`${origin}/${kind}`);
       for (const [facet, value] of [

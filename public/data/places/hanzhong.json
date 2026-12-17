@@ -3045,21 +3045,28 @@
       "proseLinks": {
         "summary": [
           {
-            "text": "刘备",
-            "personId": "liu-bei"
-          },
-          {
             "text": "关羽",
             "personId": "guan-yu"
+          },
+          {
+            "text": "张飞",
+            "personId": "zhang-fei"
           },
           {
             "text": "赵云",
             "personId": "zhao-yun"
           },
           {
-            "text": "成都",
-            "kind": "place",
-            "id": "chengdu"
+            "text": "马超",
+            "personId": "ma-chao"
+          },
+          {
+            "text": "黄忠",
+            "personId": "huang-zhong"
+          },
+          {
+            "text": "刘备",
+            "personId": "liu-bei"
           }
         ]
       },
@@ -3071,7 +3078,7 @@
         "五虎大将"
       ],
       "category": "military",
-      "summary": "刘备进位汉中王时，关羽受拜前将军。若翻到同卷的赵云传，却要回到成都平定之时，才读到他受任翊军将军的一笔。",
+      "summary": "《三国志》同卷合传的蜀汉五位核心将领：关羽、张飞、赵云、马超与黄忠。五人或自起兵追随刘备，或归附于益州、汉中战局，撑起蜀汉立国初期的主要战力。",
       "tags": [
         "蜀汉",
         "三国演义",
@@ -3116,24 +3123,29 @@
       "proseLinks": {
         "summary": [
           {
+            "text": "张辽",
+            "personId": "zhang-liao"
+          },
+          {
             "text": "乐进",
             "personId": "yue-jin"
-          },
-          {
-            "text": "曹操",
-            "personId": "cao-cao"
-          },
-          {
-            "text": "张郃",
-            "personId": "zhang-he"
           },
           {
             "text": "于禁",
             "personId": "yu-jin"
           },
           {
+            "text": "张郃",
+            "personId": "zhang-he"
+          },
+          {
             "text": "徐晃",
             "personId": "xu-huang"
+          },
+          {
+            "text": "官渡",
+            "kind": "place",
+            "id": "guandu"
           }
         ]
       },
@@ -3141,7 +3153,7 @@
       "id": "caowei-wuzi-liangjiang",
       "name": "曹魏五子良将",
       "category": "military",
-      "summary": "官渡战场上，乐进为曹操力战，张郃却是从袁绍军中来降。到了樊城，于禁与徐晃同为援军，结局又截然不同。",
+      "summary": "《三国志》同卷合传的曹魏五位外姓核心将领：张辽、乐进、于禁、张郃与徐晃。五人或起于曹军旧部，或自袁绍、吕布等军归附，历经官渡、合肥、樊城与街亭诸役，构成曹魏军功骨干。",
       "tags": [
         "汉末",
         "曹魏",
@@ -3196,13 +3208,16 @@
             "personId": "liu-bang"
           },
           {
-            "text": "灌婴",
-            "personId": "guan-ying"
+            "text": "吕雉",
+            "personId": "lv-zhi"
           },
           {
-            "text": "秦朝",
-            "kind": "era",
-            "id": "qin"
+            "text": "审食其",
+            "personId": "shen-shiju"
+          },
+          {
+            "text": "灌婴",
+            "personId": "guan-ying"
           }
         ]
       },
@@ -3214,7 +3229,7 @@
         "丰沛故人"
       ],
       "category": "era",
-      "summary": "萧何进咸阳先收秦朝的律令图书，夏侯婴在败退的车上救回刘邦的儿女，灌婴领骑兵追到东城。从旧县吏到贩缯人，他们各凭什么在汉军中立足？",
+      "summary": "萧何进咸阳先收秦律令图书，夏侯婴在败退车上救回刘邦儿女，吕雉与审食其从沛县家室与舍人一路入主汉廷，灌婴则领骑兵追至东城。十人合读，可见丰沛核心圈如何从县吏、乡党与姻亲演化为汉初权枢。",
       "tags": [
         "秦末",
         "楚汉之争",
@@ -3233,6 +3248,10 @@
         "沛公",
         "汉王",
         "高祖",
+        "吕雉",
+        "吕后",
+        "高后",
+        "吕太后",
         "萧何",
         "萧相国",
         "酂侯",
@@ -3252,21 +3271,26 @@
         "燕王绾",
         "长安侯",
         "东胡卢王",
+        "审食其",
+        "辟阳侯审食其",
+        "辟阳侯",
         "灌婴",
         "颍阴侯",
         "灌将军"
       ],
       "memberIds": [
         "liu-bang",
+        "lv-zhi",
         "xiao-he",
         "cao-can",
         "fan-kuai",
         "xiahou-ying",
         "zhou-bo",
         "lu-wan",
+        "shen-shiju",
         "guan-ying"
       ],
-      "memberCount": 8,
+      "memberCount": 10,
       "featuredMembers": []
     },
     {
@@ -3281,12 +3305,12 @@
             "personId": "jiang-wan"
           },
           {
-            "text": "董允",
-            "personId": "dong-yun"
-          },
-          {
             "text": "费祎",
             "personId": "fei-yi"
+          },
+          {
+            "text": "董允",
+            "personId": "dong-yun"
           }
         ]
       },
@@ -3297,7 +3321,7 @@
         "蜀汉四英"
       ],
       "category": "politics",
-      "summary": "诸葛亮出兵时，蒋琬在后方筹措兵粮，董允在宫中进谏。后来费祎任大将军，董允又以侍中守尚书令，做了他的副手。",
+      "summary": "蜀汉先后执掌国政的四位重臣：诸葛亮、蒋琬、费祎与董允。从诸葛亮辅政北伐，到蒋琬、费祎继任统筹军政、董允居中匡谏，四人接力维系蜀汉中前期的朝政稳定。",
       "tags": [
         "蜀汉",
         "辅政"

@@ -2683,6 +2683,15 @@
           {
             "text": "汉武帝",
             "personId": "liu-che"
+          },
+          {
+            "text": "王莽",
+            "personId": "wang-mang"
+          },
+          {
+            "text": "戊戌变法",
+            "kind": "event",
+            "id": "wuxu-bianfa"
           }
         ]
       },
@@ -2690,14 +2699,18 @@
       "id": "gaige-huangdi",
       "name": "改革中的皇帝",
       "category": "politics",
-      "summary": "同是防止封国坐大，秦始皇不肯再立诸侯王，汉武帝却让更多王子受封。北魏和北宋的两次改制，则可从一户人家领多少田、要不要亲身服役读起。",
+      "summary": "同是防止封国坐大，秦始皇废分封，汉武帝行推恩；王莽托古改制招致动荡，北魏均田、隋定三省科举、后周整军均税、北宋募役、雍正摊丁入亩与光绪戊戌变法，则把改制的成败写进了赋役与中枢权力之间。",
       "featuredOrder": 47,
       "listType": "curated",
       "dynasties": [
         "qin",
         "western-han",
+        "xin",
         "northern-southern",
-        "song"
+        "sui",
+        "wudai",
+        "song",
+        "qing"
       ],
       "memberSearchTerms": [
         "嬴政",
@@ -2707,29 +2720,58 @@
         "汉武帝",
         "孝武皇帝",
         "世宗",
+        "王莽",
+        "王巨君",
+        "新莽",
         "元宏",
         "孝文帝元宏",
         "拓跋宏",
         "孝文帝",
+        "杨坚",
+        "隋文帝杨坚",
+        "杨那罗延",
+        "隋文帝",
+        "柴荣",
+        "周世宗",
+        "郭荣",
         "赵顼",
         "宋神宗",
-        "赵仲鍼"
+        "赵仲鍼",
+        "胤禛",
+        "雍正",
+        "清世宗",
+        "载湉",
+        "光绪",
+        "清德宗"
       ],
       "memberIds": [
         "ying-zheng",
         "liu-che",
+        "wang-mang",
         "yuan-hong",
-        "zhao-xu"
+        "yang-jian",
+        "chai-rong",
+        "zhao-xu",
+        "yong-zheng",
+        "guang-xu"
       ],
-      "memberCount": 4,
+      "memberCount": 9,
       "featuredMembers": []
     },
     {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "完颜昌",
+            "personId": "wanyan-chang"
+          }
+        ]
+      },
       "contractVersion": 1,
       "id": "jin-chu-kaiguo-nanzheng",
       "name": "金初开国与南征",
       "category": "military",
-      "summary": "阿骨打以猛安谋克编户起兵，金太宗继之灭辽。宗翰、宗望走向汴京，宗弼的南征与议和则已在南宋时期，开国与南征不能压缩成同一年。",
+      "summary": "阿骨打以猛安谋克起兵建金，金太宗继之灭辽伐宋；斜也、宗干、希尹总领军政、定官制创女直大字，娄室擒辽主战富平，宗翰与宗望直逼汴京，完颜昌经略山东主和还地，宗弼则主南征与绍兴议和。",
       "tags": [
         "金",
         "女真",
@@ -2746,11 +2788,23 @@
         "金太祖",
         "完颜旻",
         "完颜晟",
+        "完颜斜也",
+        "完颜杲",
+        "斜也",
+        "完颜宗干",
+        "斡本",
+        "完颜希尹",
+        "谷神",
+        "完颜娄室",
+        "斡里衍",
         "完颜宗翰",
         "粘罕",
         "粘没喝",
         "完颜宗望",
         "斡离不",
+        "完颜昌",
+        "挞懒",
+        "挞懶",
         "完颜宗弼",
         "兀术",
         "斡啜",
@@ -2761,11 +2815,16 @@
       "memberIds": [
         "wanyan-aguda",
         "wanyan-sheng",
+        "wanyan-xieye",
+        "wanyan-zonggan",
+        "wanyan-xiyin",
+        "wanyan-loushi",
         "wanyan-zonghan",
         "wanyan-zongwang",
+        "wanyan-chang",
         "wanyan-zongbi"
       ],
-      "memberCount": 5,
+      "memberCount": 10,
       "featuredMembers": [
         {
           "id": "wanyan-aguda",
@@ -2839,6 +2898,30 @@
           {
             "text": "崔林",
             "personId": "cui-lin"
+          },
+          {
+            "text": "崔玄伯",
+            "personId": "cui-hong-xuanbo"
+          },
+          {
+            "text": "崔浩",
+            "personId": "cui-hao"
+          },
+          {
+            "text": "崔光",
+            "personId": "cui-guang"
+          },
+          {
+            "text": "崔圆",
+            "personId": "cui-yuan"
+          },
+          {
+            "text": "崔群",
+            "personId": "cui-qun"
+          },
+          {
+            "text": "崔昭纬",
+            "personId": "cui-zhaowei"
           }
         ]
       },
@@ -2846,7 +2929,7 @@
       "id": "qinghe-cuishi",
       "name": "清河崔氏",
       "category": "era",
-      "summary": "曹操翻过冀州户籍，算出可得三十万兵。崔琰想到的却是原野上尚未收埋的死者。当面提醒曹操的人，也是族中最早看好崔林的人。",
+      "summary": "清河崔氏自汉魏之际崔琰、崔林起，北魏有掌文诰的崔玄伯、修国史致祸的崔浩与历事三朝的文宗崔光；入唐以后，清河诸房仍连出宰相崔圆、崔群与唐末专权的崔昭纬。",
       "tags": [
         "世家大族"
       ],
@@ -2855,7 +2938,8 @@
       "dynasties": [
         "eastern-han",
         "three-kingdoms",
-        "northern-southern"
+        "northern-southern",
+        "tang"
       ],
       "memberSearchTerms": [
         "崔琰",
@@ -2866,6 +2950,14 @@
         "崔玄伯",
         "崔浩",
         "崔伯渊",
+        "崔光",
+        "崔孝伯",
+        "崔长仁",
+        "崔圆",
+        "有裕",
+        "崔群",
+        "崔敦诗",
+        "崔昭纬",
         "卢毓",
         "卢子家"
       ],
@@ -2873,9 +2965,13 @@
         "cui-yan",
         "cui-lin",
         "cui-hong-xuanbo",
-        "cui-hao"
+        "cui-hao",
+        "cui-guang",
+        "cui-yuan",
+        "cui-qun",
+        "cui-zhaowei"
       ],
-      "memberCount": 4,
+      "memberCount": 8,
       "featuredMembers": []
     }
   ],

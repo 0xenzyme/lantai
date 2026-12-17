@@ -160,3 +160,4 @@
 | [zi-si](zhanguo/zi-si.md) | 孔伋 | 子思 | full |
 | [mo-zi](zhanguo/mo-zi.md) | 墨翟 | 墨子 | full |
 | [bian-que](zhanguo/bian-que.md) | 秦越人 | 扁鹊 | full |
+| [ximen-bao](zhanguo/ximen-bao.md) | 西门豹 | 西门豹 | full |

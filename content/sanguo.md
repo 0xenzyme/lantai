@@ -184,3 +184,6 @@
 | [meng-huo](sanguo/meng-huo.md) | 孟获 | 孟获 | full |
 | [gao-ding](sanguo/gao-ding.md) | 高定 | 高定 | full |
 | [liu-hui](sanguo/liu-hui.md) | 刘徽 | 刘徽 | full |
+| [cheng-pu](sanguo/cheng-pu.md) | 程普 | 程普 | full |
+| [huang-gai](sanguo/huang-gai.md) | 黄盖 | 黄盖 | full |
+| [gan-ning](sanguo/gan-ning.md) | 甘宁 | 甘宁 | full |

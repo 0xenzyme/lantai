@@ -5,7 +5,7 @@ name: 建安七子
 category: literature
 listType: traditional
 listBasis: 依曹丕《典论·论文》列举的七人及次序。曹丕是评论者。
-summary: 陈琳的檄文要人表态，阮瑀的书信要人回心，应玚的宴集诗要答主人。曹丕把七人并提，却按他们各自拿手的文体来读。
+summary: 曹丕《典论·论文》并举的汉末七位文士：孔融、陈琳、王粲、徐干、阮瑀、应玚与刘桢。七人汇集邺下或仕于曹氏幕府，以辞赋、檄文、书信与五言诗共同塑造建安风骨。
 featuredOrder: 12
 members:
   - id: kong-rong

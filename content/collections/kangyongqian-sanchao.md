@@ -5,7 +5,7 @@ name: 康雍乾三朝
 category: politics
 listType: curated
 listBasis: 按祖孙三代的继位次序，选取撤藩、议界与西北军务，看战事怎样改变朝廷处理政务的办法。
-summary: 康熙撤藩后，云南传来吴三桂起兵的消息；雍正面对西北军务，在宫中设了军机房；到乾隆朝，两路进军伊犁的命令又从京师发出。
+summary: 清代康熙、雍正、乾隆祖孙三代君主，历经平定三藩、涉俄议界、设军机处与进兵伊犁等军国大事，将清朝疆域开拓与皇权中枢集权推至顶峰。
 featuredOrder: 46
 members:
   - id: kang-xi

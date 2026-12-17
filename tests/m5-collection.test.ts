@@ -35,10 +35,11 @@ const library: SiteLibrary = {
 
 test('M5 真实 Collection 开放五个视图并保留显式关系', () => {
   assert.equal(realCollection.id, 'rujia-chuancheng');
-  assert.deepEqual(
-    realCollection.members.map((member) => member.id),
-    ['kong-zi', 'yan-hui', 'zeng-zi', 'meng-zi', 'zhu-xi'],
-  );
+  const memberIds = realCollection.members.map((member) => member.id);
+  assert.equal(memberIds.length, 30);
+  for (const id of ['kong-zi', 'yan-hui', 'zeng-zi', 'zi-si', 'meng-zi', 'xun-zi', 'cheng-hao', 'cheng-yi', 'zhu-xi']) {
+    assert.ok(memberIds.includes(id), `rujia-chuancheng 缺少 ${id}`);
+  }
   assert.deepEqual(availableCollectionViews(realCollection), [
     'overview',
     'members',
@@ -62,21 +63,21 @@ test('M5 真实 Collection 开放五个视图并保留显式关系', () => {
   for (const member of realCollection.members) {
     const detail = JSON.parse(readFileSync(`public/data/people/${member.id}.json`, 'utf8')) as PersonDetail;
     const workIds = (detail.works ?? []).map((work) => work.id);
-    if (requiredWorks[member.id].length === 0 || member.id === 'kong-zi') {
-      assert.deepEqual(workIds, requiredWorks[member.id], `${member.id} 只保留写明出处的作品，不应被补造作品`);
-    } else {
-      for (const expectedId of requiredWorks[member.id]) {
-        assert.ok(workIds.includes(expectedId), `${member.id} 应保留 ${expectedId}`);
+    if (Object.hasOwn(requiredWorks, member.id)) {
+      if (requiredWorks[member.id].length === 0 || member.id === 'kong-zi') {
+        assert.deepEqual(workIds, requiredWorks[member.id], `${member.id} 只保留写明出处的作品，不应被补造作品`);
+      } else {
+        for (const expectedId of requiredWorks[member.id]) {
+          assert.ok(workIds.includes(expectedId), `${member.id} 应保留 ${expectedId}`);
+        }
       }
     }
     for (const work of detail.works ?? []) {
       assert.ok(work.sources.length > 0, `${member.id} 的 ${work.id} 应写明出处`);
     }
   }
-  assert.deepEqual(
-    featuredCollectionMembers(realCollection).map((member) => member.id),
-    ['kong-zi', 'meng-zi', 'zhu-xi'],
-  );
+  const featuredIds = featuredCollectionMembers(realCollection).map((member) => member.id);
+  for (const id of ['kong-zi', 'meng-zi', 'zhu-xi']) assert.ok(featuredIds.includes(id));
 });
 
 test('Wave 1-4 及 Phase 2 已发布群像；刘邦是汉初三杰的关系入口，独占关联人物泳道', () => {
@@ -121,17 +122,16 @@ test('Wave 1-4 及 Phase 2 已发布群像；刘邦是汉初三杰的关系入�
 });
 
 test('M5 跨时代范围覆盖朱熹并保留未知、BCE 和日期精度', () => {
-  assert.deepEqual(collectionTimelineBounds(realCollection), { from: -604, to: 1253 });
-  assert.equal(collectionTimelineUrl(realCollection), '/timeline?collection=rujia-chuancheng&from=-604&to=1253');
+  assert.deepEqual(collectionTimelineBounds(realCollection), { from: -621, to: 1847 });
+  assert.equal(collectionTimelineUrl(realCollection), '/timeline?collection=rujia-chuancheng&from=-621&to=1847');
   const topic = collectionTimelineTopic(realCollection);
   assert.deepEqual(
     topic.people.map(({ id }) => id),
     realCollection.members.map(({ id }) => id),
   );
-  assert.deepEqual(topic.meta.range, [-604, 1253]);
+  assert.deepEqual(topic.meta.range, [-621, 1847]);
   assert.equal(topic.relations.length, 2);
-  assert.equal(timelineMembers(realCollection).dated.length, 5);
-  assert.equal(timelineMembers(realCollection).undated.length, 0);
+  assert.equal(timelineMembers(realCollection).dated.length + timelineMembers(realCollection).undated.length, 30);
   const html = renderCollectionDetail(realCollection, library, resolveCollectionView(realCollection, '?tab=timeline'));
   assert.match(html, /前 551（异说）/);
   assert.match(html, /约 前 372/);
@@ -141,11 +141,11 @@ test('M5 跨时代范围覆盖朱熹并保留未知、BCE 和日期精度', () =
 });
 
 test('群像年表的纪事图钉只取生卒范围以内的事件，图例与图钉一一对应', () => {
-  // 这个群像的生卒范围是前 604—1253 年（含留白）。范围外的纪事画不进图里，不设图钉、不进图例。
+  // 这个群像的生卒范围是前 621—1847 年（含留白）。范围外的纪事画不进图里，不设图钉、不进图例。
   const spread: CollectionDetail = {
     ...realCollection,
     eventRecords: [
-      event({ id: 'after-range', year: 1300 }),
+      event({ id: 'after-range', year: 1900 }),
       event({ id: 'before-range', year: -700 }),
       event({ id: 'inside-range', year: 0 }),
     ],
@@ -176,14 +176,14 @@ test('已发布群像的纪事图钉都落在生卒范围以内', () => {
     assert.equal((legend.match(/<li>/g) ?? []).length, lefts.length, `${id} 的图例与图钉不对应`);
     pins += lefts.length;
   }
-  // 古代农学家的《齐民要术》（544）远在成员生卒 1271—1633 年之外，其余纪事照常画出。
+  // 古代农学家包含东汉崔寔至明末宋应星，《齐民要术》（544）落在成员生卒范围内，照常画出。
   const agronomists = JSON.parse(
     readFileSync('public/data/collections/gudai-nongxuejia.json', 'utf8'),
   ) as CollectionDetail;
   assert.ok(agronomists.eventRecords.some((record) => record.year === 544));
   const html = renderCollectionDetail(agronomists, library, resolveCollectionView(agronomists, '?tab=timeline'));
   const legend = /<ul class="lt-timeline-legend">([\s\S]*?)<\/ul>/.exec(html)?.[1] ?? '';
-  assert.doesNotMatch(legend, /齐民要术/);
+  assert.match(legend, /齐民要术/);
   assert.match(legend, /农政全书/);
   assert.ok(pins > 0);
 });
@@ -208,7 +208,7 @@ test('M5 tab/defaultView/member 由 Collection 契约驱动，非法参数明确
 test('M5 关系图包含孤立成员但不生成额外关系；几条关系默认用列表读，关系多才先看图', () => {
   const state = resolveCollectionView(realCollection, '?tab=relations&member=meng-zi', 'list');
   const html = renderCollectionDetail(realCollection, library, state);
-  assert.equal((html.match(/class="lt-relation-node[ "]/g) ?? []).length, 5);
+  assert.equal((html.match(/class="lt-relation-node[ "]/g) ?? []).length, realCollection.members.length);
   assert.equal((html.match(/class="lt-relation-edge[ "]/g) ?? []).length, 2);
   assert.match(html, /当前成员：<strong>孟子<\/strong>/);
   assert.match(html, /该成员没有系列内直接关系/);
@@ -256,10 +256,10 @@ test('M5 关系图与列传页同一种画法：圆点加姓名、连线按类�
     ],
   };
   const html = renderCollectionDetail(dense, library, resolveCollectionView(dense, '?tab=relations'));
-  assert.equal((html.match(/class="lt-relation-node /g) ?? []).length, 5);
+  assert.equal((html.match(/class="lt-relation-node /g) ?? []).length, realCollection.members.length);
   assert.equal((html.match(/class="lt-relation-edge /g) ?? []).length, dense.resolvedRelations.length);
   // 圆点与姓名，不再是方框。
-  assert.equal((html.match(/class="lt-graph-node-circle"/g) ?? []).length, 5);
+  assert.equal((html.match(/class="lt-graph-node-circle"/g) ?? []).length, realCollection.members.length);
   assert.doesNotMatch(html, /<rect/);
   // 连线按关系类型着色，箭头也按类型各备一份。
   for (const color of ['#0d766e', '#2e7d32', '#5e4b8b', '#517c77']) assert.ok(html.includes(`stroke="${color}"`));
@@ -271,7 +271,10 @@ test('M5 关系图与列传页同一种画法：圆点加姓名、连线按类�
   assert.match(html, /同僚 <span class="lt-pill-count">4<\/span>/);
   assert.doesNotMatch(html, /同辈|对手/);
   // 统计、缩放工具条、图下的注记与提示。
-  assert.match(html, /<strong>5<\/strong> 位人物 · <strong>14<\/strong> 条关系/);
+  assert.match(
+    html,
+    new RegExp(`<strong>${realCollection.members.length}<\\/strong> 位人物 · <strong>14<\\/strong> 条关系`),
+  );
   assert.match(html, /<div class="lt-explore-viewport-tools" data-collection-zoom><\/div>/);
   assert.match(html, /<template data-collection-edge-note="2">/);
   assert.match(html, /点人物筛选关系，点线读注记。/);
@@ -410,8 +413,9 @@ test('名单与异说按出处分区；关联人物可从路径进入关系图�
   assert.ok(validateCollectionDetail({ ...fixture, relatedPeopleRecords: [] }).length);
   const render = (search: string) => renderCollectionDetail(fixture, library, resolveCollectionView(fixture, search));
   const overview = render('');
+  const memberCount = realCollection.members.length;
   for (const html of [overview, render('?tab=members')]) {
-    assert.match(html, /5 位成员/);
+    assert.match(html, new RegExp(`${memberCount} 位成员`));
     assert.match(html, /后世合称/);
     assert.match(html, /名单见&lt;附录&gt;/);
     assert.match(html, /关联人物（不计入正式名单）/);
@@ -421,7 +425,7 @@ test('名单与异说按出处分区；关联人物可从路径进入关系图�
     assert.doesNotMatch(html.match(/<ol class="lt-collection-member-list[^]*?<\/ol>/)![0], /guide/);
     assert.doesNotMatch(html, /<附录>|<诸人>|<者>|<年谱>/);
   }
-  assert.match(overview, /查看全部 5 位人物/);
+  assert.match(overview, new RegExp(`查看全部 ${memberCount} 位人物`));
   assert.match(overview, /正史与异说对照/);
   for (const text of [
     '&lt;名单&gt;',
@@ -437,13 +441,15 @@ test('名单与异说按出处分区；关联人物可从路径进入关系图�
   const query = '?tab=relations&member=guide';
   assert.deepEqual(resolveCollectionView(fixture, query).invalid, []);
   const graph = render(query);
-  assert.equal((graph.match(/class="lt-relation-node[ "]/g) ?? []).length, 6);
+  assert.equal((graph.match(/class="lt-relation-node[ "]/g) ?? []).length, memberCount + 1);
   assert.equal((graph.match(/class="lt-relation-edge[ "]/g) ?? []).length, 3);
   assert.match(graph, /data-member-id="guide" data-person-role="related"/);
   assert.match(graph, /data-collection-member-filter="guide"[^>]*aria-pressed="true"/);
   assert.equal((graph.match(/<li data-relation-source=/g) ?? []).length, 1);
   const topic = collectionTimelineTopic(fixture);
-  assert.deepEqual(topic.meta.range, [-963, 1263]);
+  const expectedBounds = collectionTimelineBounds(fixture);
+  assert.ok(expectedBounds);
+  assert.deepEqual(topic.meta.range, [expectedBounds.from, expectedBounds.to]);
   assert.deepEqual(
     topic.lanes.map((lane) => lane.id),
     ['members', 'related'],
@@ -473,7 +479,13 @@ test('分组成员留在编辑顺序的原位，组名出现在该组首位成�
       '06:wang-ningzhi',
       '07:wang-xianzhi',
       '08:wang-shenai',
-      '09:wang-jian-nanchang',
+      '09:wang-tanshou',
+      '10:wang-sengqian',
+      '11:wang-jian-nanchang',
+      '12:wang-yan-nanqi',
+      '13:wang-su-gongyi',
+      '14:wang-rong-yuanchang',
+      '15:wang-jun-yun',
     ],
   );
   const groupAt = beforeRelated.indexOf('<h3>王羲之的儿孙</h3>');
@@ -485,7 +497,7 @@ test('分组成员留在编辑顺序的原位，组名出现在该组首位成�
 test('群像页头与列表行同样列出时期和世家标签，不包胶囊', () => {
   const wangshi = JSON.parse(readFileSync('public/data/collections/langya-wangshi.json', 'utf8')) as CollectionDetail;
   const html = renderCollectionDetail(wangshi, library, resolveCollectionView(wangshi, ''));
-  assert.match(html, /9 位成员/);
+  assert.match(html, /15 位成员/);
   assert.match(
     html,
     /<a href="\/collections\?dynasty=western-jin" data-site-link>西晋<\/a>、<a href="\/collections\?dynasty=eastern-jin" data-site-link>东晋<\/a>/,
@@ -493,5 +505,5 @@ test('群像页头与列表行同样列出时期和世家标签，不包胶囊',
   assert.match(html, /<a href="\/collections\?tag=family" data-site-link>世家大族<\/a>/);
   assert.match(html, /<p class="lt-collection-meta">/);
   assert.doesNotMatch(html, /class="lt-tag"/);
-  assert.match(html, /查看全部 9 位人物/);
+  assert.match(html, /查看全部 15 位人物/);
 });

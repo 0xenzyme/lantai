@@ -92,11 +92,25 @@ test('儒家 Collection 跨专题含朱熹，成员反查和显式关系正确',
     assert.ok(indexIds.includes(id), `collections.json 缺少 ${id}`);
   }
   const collection = await loadCollectionDetail('public/data/collections/rujia-chuancheng.json', 'rujia-chuancheng');
-  assert.deepEqual(
-    collection.members.map((member) => member.id),
-    ['kong-zi', 'yan-hui', 'zeng-zi', 'meng-zi', 'zhu-xi'],
-  );
-  assert.equal(collection.people.length, 5);
+  const memberIds = collection.members.map((member) => member.id);
+  for (const id of [
+    'kong-zi',
+    'yan-hui',
+    'zeng-zi',
+    'zi-si',
+    'meng-zi',
+    'xun-zi',
+    'dong-zhongshu',
+    'cheng-hao',
+    'cheng-yi',
+    'zhu-xi',
+    'wang-shouren',
+    'gu-yanwu',
+    'wang-fuzhi',
+  ]) {
+    assert.ok(memberIds.includes(id), `rujia-chuancheng 缺少 ${id}`);
+  }
+  assert.equal(collection.people.length, 30);
   assert.deepEqual(
     collection.resolvedRelations.map((relation) => `${relation.source}/${relation.target}`),
     ['kong-zi/yan-hui', 'kong-zi/zeng-zi'],
