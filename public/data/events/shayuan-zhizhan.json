@@ -14,6 +14,9 @@
   "yearAccuracy": "exact",
   "place": "沙苑",
   "placeNow": "今陕西大荔南",
+  "placeIds": [
+    "shayuan"
+  ],
   "belligerents": [
     "dongwei",
     "xiwei"
@@ -61,6 +64,11 @@
       {
         "text": "宇文泰",
         "personId": "yuwen-tai"
+      },
+      {
+        "text": "沙苑",
+        "kind": "place",
+        "id": "shayuan"
       }
     ]
   },

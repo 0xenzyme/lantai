@@ -83,6 +83,7 @@ experiences:
       - work: 后汉书
         part: 卷62 荀韩钟陈列传
         kind: classic
+    personalActivity: true
   - id: bi-cao-cao-fu
     label: 辟镇东将军曹操府
     year: 196
@@ -96,6 +97,7 @@ experiences:
       - work: 资治通鉴
         part: 卷62
         kind: classic
+    personalActivity: true
   - id: shijiang-jinzhong
     label: 与荀彧孔融侍讲禁中
     year: 196
@@ -106,6 +108,7 @@ experiences:
       - work: 后汉书
         part: 卷62 荀韩钟陈列传
         kind: classic
+    personalActivity: true
   - id: shang-shenjian
     label: 献《申鉴》五篇
     year: 205
@@ -119,6 +122,7 @@ experiences:
       - work: 後漢紀
         part: 卷29 孝献皇帝纪
         kind: classic
+    personalActivity: true
   - id: zhuan-hanji
     label: 奉诏撰《汉纪》三十篇
     year: 205
@@ -132,6 +136,7 @@ experiences:
       - work: 後漢紀
         part: 卷29 孝献皇帝纪
         kind: classic
+    personalActivity: true
 ---
 
 荀悦字仲豫，颍川颍阴人，荀淑之孙、荀俭之子，俭早卒。荀淑是荀卿十一世孙，有子八人，皆有名称，时人谓之「八龙」；荀氏旧里名西豪，颍阴令苑康以为荀氏亦有八子，改其里曰高阳里。荀悦年十二能说《春秋》，家贫无书，每之人间，所见篇牍，一览多能诵记；性沉静，美姿容，尤好著述。灵帝时阉官用权，士多退身穷处，他托疾隐居，时人莫之识，虽从弟荀彧特称敬焉。

@@ -357,6 +357,15 @@
       "type": "kin"
     }
   ],
+  "events": [
+    "kaihuang-lv",
+    "keju-kaishi",
+    "renshou-gongbian",
+    "sui-mie-chen",
+    "yang-jian-dai-zhou",
+    "yang-xuangan-zhiluan",
+    "yingjian-dongdu"
+  ],
   "dynasties": [
     "western-han",
     "eastern-han",
@@ -372,6 +381,7 @@
     "members",
     "timeline",
     "relations",
+    "events",
     "works"
   ],
   "defaultView": "overview",
@@ -949,6 +959,15 @@
           "personId": "yang-xiu-618"
         }
       ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "仁寿宫",
+            "kind": "place",
+            "id": "renshou-gong"
+          }
+        ]
+      },
       "aliases": [
         "杨坚",
         "杨那罗延",
@@ -1045,6 +1064,11 @@
             "text": "泉州",
             "kind": "place",
             "id": "quanzhou"
+          },
+          {
+            "text": "仁寿宫",
+            "kind": "place",
+            "id": "renshou-gong"
           }
         ]
       },
@@ -1405,5 +1429,556 @@
       "topicIds": []
     }
   ],
-  "eventRecords": []
+  "eventRecords": [
+    {
+      "id": "kaihuang-lv",
+      "name": "开皇律",
+      "display": "开皇律",
+      "kind": "span",
+      "type": "institutional",
+      "catalogs": [
+        "history"
+      ],
+      "importance": 3,
+      "year": 581,
+      "yearAccuracy": "exact",
+      "yearNote": "开皇元年（581）诏高颎、杨素等更定新律；三年（583）再定，成十二卷五百条定本，两端均有《隋書》卷二五 刑法志系年。",
+      "endYear": 583,
+      "endYearAccuracy": "exact",
+      "endYearNote": "开皇三年定本十二卷五百条，据《隋書》卷二五 刑法志系年。",
+      "placeIds": [
+        "changan"
+      ],
+      "polity": [
+        "sui"
+      ],
+      "people": [
+        "yang-jian",
+        "gao-jiong",
+        "yang-su",
+        "niu-hong"
+      ],
+      "result": "定留五百条十二卷，刑网简要，唐律直承此制",
+      "causes": [
+        "yang-jian-dai-zhou"
+      ],
+      "consequences": [
+        "yonghui-lvshu"
+      ],
+      "aliases": [
+        "开皇新律"
+      ],
+      "dynasties": [
+        "northern-southern",
+        "sui"
+      ],
+      "desc": "开皇元年（581），隋诏高颎、杨素等更定新律，蠲除前代枭首轘裂之法，置十恶之条；三年（583）又敕苏威、牛弘等再定，定留五百条、十二卷，刑网简要。开皇律为唐律的直接蓝本，隋唐刑制自此定型。",
+      "sources": [
+        {
+          "work": "隋書",
+          "part": "卷二五 刑法志",
+          "note": "开皇元年更定新律、三年再定留五百条十二卷",
+          "kind": "classic"
+        },
+        {
+          "work": "隋書",
+          "part": "卷一·帝紀第一·高祖紀上",
+          "note": "（開皇元年）冬十月乙酉……戊子，行新律",
+          "kind": "classic"
+        }
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "高颎",
+            "personId": "gao-jiong"
+          },
+          {
+            "text": "杨素",
+            "personId": "yang-su"
+          },
+          {
+            "text": "牛弘",
+            "personId": "niu-hong"
+          }
+        ]
+      }
+    },
+    {
+      "id": "keju-kaishi",
+      "name": "隋文帝设科举",
+      "display": "隋文帝设科举",
+      "kind": "point",
+      "type": "institutional",
+      "catalogs": [
+        "history"
+      ],
+      "importance": 3,
+      "year": 587,
+      "yearAccuracy": "disputed",
+      "yearNote": "隋书·高祖纪载开皇七年（587）正月制诸州岁贡三人，为分科举人的通行起点。进士科之设另有大业元年（605）、大业三年（607）诸说，唐以后始成定制。年份取开皇七年。",
+      "placeIds": [
+        "changan"
+      ],
+      "polity": [
+        "sui"
+      ],
+      "people": [
+        "yang-jian"
+      ],
+      "result": "诸州岁贡与二科举人并行，选官权自中正收归中央",
+      "consequences": [
+        "fenke-juren"
+      ],
+      "aliases": [
+        "科举之始",
+        "分科举人"
+      ],
+      "dynasties": [
+        "northern-southern",
+        "sui"
+      ],
+      "desc": "开皇年间隋文帝罢九品中正之弊，开皇七年（587）制诸州岁贡三人，其后又诏京官五品以上及总管、刺史以志行修谨、清平干济二科举人。此举把选官权从州郡中正收归中央，以科目考试取代门第品评。隋制本身仍属初创，科目与常举之法并无定式；唐以后进士、明经诸科渐盛，科举遂成此后一千三百年选官的主干。",
+      "sources": [
+        {
+          "work": "隋书",
+          "part": "高祖纪",
+          "kind": "classic"
+        },
+        {
+          "work": "通典",
+          "part": "选举",
+          "kind": "classic"
+        }
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "隋文帝",
+            "personId": "yang-jian"
+          }
+        ]
+      }
+    },
+    {
+      "id": "renshou-gongbian",
+      "name": "仁寿宫变",
+      "display": "仁寿宫变",
+      "kind": "point",
+      "type": "political",
+      "catalogs": [
+        "history"
+      ],
+      "importance": 3,
+      "year": 604,
+      "yearAccuracy": "exact",
+      "yearNote": "仁寿四年（604）七月丁未隋文帝崩于仁寿宫大宝殿，本纪纪年确凿。",
+      "place": "仁寿宫",
+      "placeNow": "今陕西麟游",
+      "placeIds": [
+        "renshou-gong"
+      ],
+      "polity": [
+        "sui"
+      ],
+      "people": [
+        "yang-guang",
+        "yang-jian",
+        "yang-su"
+      ],
+      "result": "文帝崩于仁寿宫，杨广继位，弑逆之说留疑",
+      "aliases": [
+        "仁寿宫之变",
+        "隋文帝之死"
+      ],
+      "dynasties": [
+        "sui"
+      ],
+      "desc": "仁寿四年（604）七月，文帝卧疾仁寿宫，甲辰与百僚辞诀，丁未崩于大宝殿。《隋書》后妃传记文帝寝疾时太子杨广逼幸宣华夫人，又遣隋臣张衡入寝殿，俄而帝崩而未发丧；《隋書》未明言弑逆，《资治通鉴》卷一八〇采《大业略记》等另有弑逆之说，异说并存。杨广继位，是为炀帝。",
+      "sources": [
+        {
+          "work": "隋書",
+          "part": "卷二 高祖紀下",
+          "kind": "classic"
+        },
+        {
+          "work": "隋書",
+          "part": "卷三六 后妃傳",
+          "kind": "classic"
+        }
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "杨广",
+            "personId": "yang-guang"
+          },
+          {
+            "text": "仁寿宫",
+            "kind": "place",
+            "id": "renshou-gong"
+          }
+        ],
+        "result": [
+          {
+            "text": "杨广",
+            "personId": "yang-guang"
+          },
+          {
+            "text": "仁寿宫",
+            "kind": "place",
+            "id": "renshou-gong"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sui-mie-chen",
+      "name": "隋灭陈",
+      "display": "隋灭陈",
+      "kind": "span",
+      "type": "military",
+      "catalogs": [
+        "military",
+        "history"
+      ],
+      "scale": "war",
+      "importance": 3,
+      "year": 588,
+      "yearAccuracy": "exact",
+      "yearNote": "开皇八年（588）十月誓师多路南下，九年（589）正月贺若弼、韩擒虎渡江入建康。",
+      "endYear": 589,
+      "endYearAccuracy": "exact",
+      "placeIds": [
+        "yangzhou",
+        "zhenjiang",
+        "nanjing"
+      ],
+      "belligerents": [
+        "sui",
+        "nan"
+      ],
+      "commanders": [
+        {
+          "id": "he-ruo-bi",
+          "side": "sui"
+        },
+        {
+          "id": "han-qinhu",
+          "side": "sui"
+        },
+        {
+          "id": "yang-su",
+          "side": "sui"
+        }
+      ],
+      "people": [
+        "yang-jian",
+        "chen-shubao",
+        "he-ruo-bi",
+        "han-qinhu",
+        "yang-su"
+      ],
+      "result": "韩擒虎入建康，陈后主被擒，陈亡，南北重归一统",
+      "causes": [
+        "yang-jian-dai-zhou"
+      ],
+      "aliases": [
+        "灭陈一统",
+        "后主亡陈",
+        "sui-pingchen",
+        "nb-chenwang"
+      ],
+      "dynasties": [
+        "northern-southern",
+        "sui"
+      ],
+      "desc": "开皇八年（588）十月隋文帝以晋王杨广为元帅、杨素等为行军元帅，五路并进誓师伐陈；九年正月贺若弼自广陵、韩擒虎自横江同时渡江，陈军缘江诸戍望风尽走。韩擒虎率轻骑自朱雀航入建康，陈后主与张贵妃等匿于景阳井，被隋军引出擒获。陈亡，自西晋末近三百年的分裂终告结束。",
+      "sources": [
+        {
+          "work": "南史",
+          "part": "陈本纪下",
+          "kind": "classic"
+        },
+        {
+          "work": "陈书",
+          "part": "后主纪",
+          "kind": "classic"
+        }
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "隋文帝",
+            "personId": "yang-jian"
+          },
+          {
+            "text": "杨素",
+            "personId": "yang-su"
+          },
+          {
+            "text": "贺若弼",
+            "personId": "he-ruo-bi"
+          },
+          {
+            "text": "韩擒虎",
+            "personId": "han-qinhu"
+          },
+          {
+            "text": "陈后主",
+            "personId": "chen-shubao"
+          },
+          {
+            "text": "建康",
+            "kind": "place",
+            "id": "nanjing"
+          },
+          {
+            "text": "西晋",
+            "kind": "era",
+            "id": "western-jin"
+          }
+        ],
+        "result": [
+          {
+            "text": "韩擒虎",
+            "personId": "han-qinhu"
+          },
+          {
+            "text": "陈后主",
+            "personId": "chen-shubao"
+          },
+          {
+            "text": "建康",
+            "kind": "place",
+            "id": "nanjing"
+          }
+        ]
+      }
+    },
+    {
+      "id": "yang-jian-dai-zhou",
+      "name": "杨坚代周",
+      "display": "杨坚代周",
+      "kind": "point",
+      "type": "political",
+      "catalogs": [
+        "history"
+      ],
+      "importance": 3,
+      "year": 581,
+      "yearAccuracy": "exact",
+      "placeIds": [
+        "changan"
+      ],
+      "polity": [
+        "sui"
+      ],
+      "people": [
+        "yang-jian",
+        "yuwen-chan"
+      ],
+      "result": "杨坚受禅称帝，国号隋，北周亡，大一统重启",
+      "causes": [
+        "yuchijiong-zhiluan"
+      ],
+      "consequences": [
+        "kaihuang-lv",
+        "sansheng-liubu",
+        "sui-mie-chen"
+      ],
+      "aliases": [
+        "杨坚代周称帝",
+        "隋代北周",
+        "sui-jian"
+      ],
+      "dynasties": [
+        "northern-southern",
+        "sui"
+      ],
+      "desc": "580 年周宣帝崩，外戚杨坚以左大丞相辅政，平定尉迟迥等三方之乱；581 年（开皇元年）二月，周静帝宇文阐下诏禅位，杨坚即皇帝位于临光殿，国号隋，改元开皇。北周亡而隋立，结束北方分裂后的统一战争由此展开。",
+      "sources": [
+        {
+          "work": "北史",
+          "part": "隋本纪上",
+          "kind": "classic"
+        },
+        {
+          "work": "隋书",
+          "part": "高祖纪",
+          "kind": "classic"
+        }
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "杨坚",
+            "personId": "yang-jian"
+          },
+          {
+            "text": "周静帝宇文阐",
+            "personId": "yuwen-chan"
+          },
+          {
+            "text": "三方之乱",
+            "kind": "event",
+            "id": "yuchijiong-zhiluan"
+          }
+        ],
+        "result": [
+          {
+            "text": "杨坚",
+            "personId": "yang-jian"
+          }
+        ]
+      }
+    },
+    {
+      "id": "yang-xuangan-zhiluan",
+      "name": "杨玄感之乱",
+      "display": "杨玄感之乱",
+      "kind": "point",
+      "type": "rebellion",
+      "catalogs": [
+        "military",
+        "history"
+      ],
+      "importance": 2,
+      "year": 613,
+      "yearAccuracy": "exact",
+      "place": "黎阳",
+      "placeNow": "今河南浚县东北",
+      "placeIds": [
+        "luoyang"
+      ],
+      "polity": [
+        "sui"
+      ],
+      "people": [
+        "yang-xuan-gan",
+        "yang-guang",
+        "yu-wen-shu"
+      ],
+      "result": "杨玄感兵败被杀，统治集团公开发难自此人始",
+      "causes": [
+        "sui-zheng-gaogouli"
+      ],
+      "aliases": [
+        "杨玄感起兵",
+        "黎阳之变"
+      ],
+      "dynasties": [
+        "sui"
+      ],
+      "desc": "大业九年（613）炀帝再征高句丽，礼部尚书杨玄感以督运粮草为名据黎阳举兵，从者日众，进围东都洛阳不下。炀帝回师，宇文述、屈突通等合击，玄感西走，败死于葭芦戍。起兵仅两月而败，却是关陇贵族集团公开发难之始，中原自此进入群雄竞起之局。",
+      "sources": [
+        {
+          "work": "隋书",
+          "part": "杨玄感传",
+          "kind": "classic"
+        },
+        {
+          "work": "隋书",
+          "part": "炀帝纪下",
+          "kind": "classic"
+        }
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "杨玄感",
+            "personId": "yang-xuan-gan"
+          },
+          {
+            "text": "宇文述",
+            "personId": "yu-wen-shu"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ],
+        "result": [
+          {
+            "text": "杨玄感",
+            "personId": "yang-xuan-gan"
+          }
+        ]
+      }
+    },
+    {
+      "id": "yingjian-dongdu",
+      "name": "营建东都洛阳",
+      "display": "营建东都洛阳",
+      "kind": "span",
+      "type": "political",
+      "catalogs": [
+        "history"
+      ],
+      "importance": 2,
+      "year": 605,
+      "yearAccuracy": "exact",
+      "yearNote": "大业元年（605）三月丁未诏营建东京，据《隋書》卷三 煬帝紀上。",
+      "endYear": 606,
+      "endYearAccuracy": "exact",
+      "endYearNote": "大业二年（606）正月辛酉东京成，据《隋書》卷三 煬帝紀上。",
+      "place": "东京洛阳",
+      "placeNow": "今河南洛阳",
+      "placeIds": [
+        "luoyang"
+      ],
+      "polity": [
+        "sui"
+      ],
+      "people": [
+        "yang-guang",
+        "yang-su",
+        "yang-da",
+        "yu-wen-kai"
+      ],
+      "result": "东京成，隋行两都制，政治重心东移",
+      "causes": [
+        "yangdi-jiwei"
+      ],
+      "aliases": [
+        "营建东京",
+        "建东都"
+      ],
+      "dynasties": [
+        "sui"
+      ],
+      "desc": "大业元年（605）三月丁未，炀帝诏尚书令杨素、纳言杨达、将作大匠宇文恺营建东京，并徙天下富商大贾数万家于东京；二年（606）正月辛酉东京成。隋行两都制，政治重心东移。大业五年改东京为东都。",
+      "sources": [
+        {
+          "work": "隋書",
+          "part": "卷三 煬帝紀上",
+          "note": "大业元年三月丁未诏营建东京、二年正月辛酉东京成",
+          "kind": "classic"
+        },
+        {
+          "work": "資治通鑑",
+          "part": "卷180",
+          "note": "三月丁未詔楊素與納言楊達、將作大匠宇文愷營建東京，徙諸州富商大賈數萬戶以實之",
+          "kind": "classic"
+        }
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "杨素",
+            "personId": "yang-su"
+          },
+          {
+            "text": "杨达",
+            "personId": "yang-da"
+          },
+          {
+            "text": "宇文恺",
+            "personId": "yu-wen-kai"
+          }
+        ]
+      }
+    }
+  ]
 }

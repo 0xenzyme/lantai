@@ -38,6 +38,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷09
         kind: classic
+    personalActivity: true
   - id: shiwei-office
     label: 任大司空并城绛
     year: -668
@@ -47,6 +48,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷09
         kind: classic
+    personalActivity: true
   - id: shiwei-shensheng
     label: 劝太子申生出走
     year: -661

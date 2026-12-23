@@ -33,6 +33,7 @@ experiences:
       - work: 明史
         part: 卷212·刘显传
         kind: classic
+    personalActivity: true
   - id: yuanmin-fuxing
     label: 镇广东援闽，复兴化
     year: 1562
@@ -43,6 +44,7 @@ experiences:
       - work: 明史
         part: 卷212·刘显传
         kind: classic
+    personalActivity: true
   - id: jiusishan-dazheng
     label: 大征都掌蛮九丝山
     year: 1573
@@ -53,6 +55,7 @@ experiences:
       - work: 明史
         part: 卷212·刘显传
         kind: classic
+    personalActivity: true
 ---
 
 刘显，南昌人，「生而膂力绝伦」，稍通文义。家贫落魄，一度走入丛祠想要自尽，「神护之不死」，遂间行入蜀，做童子师糊口，后冒籍为武生。嘉靖三十四年（1555）宜宾苗乱，巡抚张臬往讨，刘显从军陷阵，手格杀五十余人，擒首恶三人，诸军继进，贼众尽平，自此知名，得官副千户，输赀为指挥佥事。

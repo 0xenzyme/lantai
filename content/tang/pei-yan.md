@@ -83,6 +83,7 @@ experiences:
         part: 卷117·列传第四十二 裴炎
         kind: classic
       - *a1
+    personalActivity: true
   - id: zhan-funian
     label: 奏斩阿史那伏念
     year: 681
@@ -97,6 +98,7 @@ experiences:
         kind: classic
       - *a3
       - *a1
+    personalActivity: true
   - id: shou-yi
     label: 受遗诏，迁中书令
     year: 683
@@ -116,6 +118,7 @@ experiences:
         work: 资治通鉴
         part: 卷203·唐纪十九
         kind: classic
+    personalActivity: true
   - id: fei-zhongzong
     label: 勒兵废中宗
     year: 684
@@ -127,6 +130,7 @@ experiences:
       - *a5
       - *a3
       - *a6
+    personalActivity: true
   - id: zhan-duting
     label: 斩于都亭驿
     year: 684
@@ -137,6 +141,7 @@ experiences:
       - *a5
       - *a4
       - *a6
+    personalActivity: true
 ---
 
 裴炎，字子隆，绛州闻喜人。少补弘文生，每遇休假，诸生多出游，炎独不废业。在馆垂十载，尤晓《春秋左氏传》及《汉书》，擢明经第，为濮州司仓参军。新书称其历御史、起居舍人，浸迁黄门侍郎。调露二年四月戊辰，与崔知温、王德真并同中书门下三品。通鉴系永隆元年，八月乙丑始改元永隆。通鉴又载，诏与薛元超、高智周杂鞫太子贤，于东宫马坊搜得皂甲数百领，甲子废贤为庶人。次年闰七月丁未为侍中。旧纪十月乙丑始改永隆二年为开耀，通鉴标题已作开耀元年。十月丙寅，斩阿史那伏念、阿史德温傅等五十四人于都市。炎疾行俭之功，通鉴载其奏曰：「伏念为副将张虔勖、程务挺所逼，又回纥等自碛北南向逼之，穷窘而降耳。」行俭叹曰：「浑、浚争功，古今所耻。但恐杀降，无复来者。」因称疾不出。

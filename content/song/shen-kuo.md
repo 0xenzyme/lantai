@@ -82,6 +82,7 @@ experiences:
       - work: 宋史
         part: 卷十五
         kind: classic
+    personalActivity: true
   - id: shiliao-huangwei
     label: 报聘契丹议黄嵬地，六会不夺，还著《使契丹图》
     year: 1075
@@ -95,6 +96,7 @@ experiences:
       - work: 宋史
         part: 卷十五
         kind: classic
+    personalActivity: true
   - id: yuanfeng-songxia-zhanzheng
     label: 元丰宋夏战争
     yearAccuracy: unknown
@@ -130,6 +132,7 @@ experiences:
       - work: 宋史
         part: 卷三百三十一·列传第九十
         kind: classic
+    personalActivity: true
 ---
 
 沈括字存中，杭州钱塘人，以父任为沭阳主簿。沭阳县依沭水，故迹漫为污泽，括新其二坊，疏水为百渠九堰，以播节原委，得上田七十顷，初显治水之才。后擢进士第，编校昭文书籍，为馆阁校勘。郊祀三岁一举，故事有司按籍而行，吏沿以干利，乘舆一器而百工侍役者六七十辈。括考礼沿革，为书曰《南郊式》，诏令点检事务，执新式从事，所省万计，神宗称善。

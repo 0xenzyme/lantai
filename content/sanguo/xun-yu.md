@@ -47,6 +47,7 @@ experiences:
       - work: 资治通鉴
         part: 卷六十
         kind: classic
+    personalActivity: true
   - id: defend-juancheng
     label: 留守鄄城
     year: 194
@@ -60,6 +61,7 @@ experiences:
       - work: 三国志
         part: 魏书·程郭董刘蒋刘传
         kind: classic
+    personalActivity: true
   - id: advise-welcoming-emperor
     label: 劝迎汉献帝
     yearAccuracy: unknown
@@ -82,6 +84,7 @@ experiences:
       - work: 资治通鉴
         part: 卷六十六
         kind: classic
+    personalActivity: true
 ---
 
 荀彧字文若，颍川颍阴人，出身当地士族。祖父荀淑在汉顺帝、桓帝时已有名望，父亲荀绲任济南相，叔父荀爽官至司空。荀彧年轻时，何颙见他而称其有辅佐君主之才。永汉元年，他举孝廉，任守宫令。董卓之乱中，他求任地方官，获授亢父令后弃官归乡。他料到颍川易受兵乱，劝乡人迁避，自己率族人随韩馥派来的骑兵迁往冀州。袁绍已取代韩馥，以上宾相待。荀彧判断袁绍难成大事，初平二年离开袁绍，投奔驻东郡的曹操。曹操以他为司马，喜称“吾之子房也。”

@@ -97,6 +97,7 @@ views:
   - timeline
   - relations
   - events
+  - works
 defaultView: overview
 path:
   - label: 太宗听政：哪些大臣参与议政

@@ -33,6 +33,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷02
         kind: classic
+    personalActivity: true
   - id: shique-chen-plan
     label: 借陈国拘捕州吁与石厚
     year: -719

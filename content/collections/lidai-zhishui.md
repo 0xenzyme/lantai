@@ -44,6 +44,11 @@ members:
   - id: lin-zexu
     order: 12
     role: 任河东河道总督，查验河工用料，奏请因地制宜以碎石辅助埽工
+events:
+  - dujiangyan
+  - huitong-tonghui-he
+  - qingli-xinzheng
+  - yapian-zhanzheng
 dynasties:
   - warring-states
   - eastern-han
@@ -56,6 +61,8 @@ views:
   - overview
   - members
   - timeline
+  - events
+  - works
 defaultView: overview
 sources:
   - work: 史记

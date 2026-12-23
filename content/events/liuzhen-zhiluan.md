@@ -14,6 +14,8 @@ endYear: 525
 endYearAccuracy: exact
 place: 沃野镇
 placeNow: 今内蒙古五原北
+placeIds:
+  - woye-zhen
 polity:
   - bei
 people:

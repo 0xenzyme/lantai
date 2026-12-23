@@ -158,6 +158,7 @@ experiences:
       - work: 资治通鉴
         part: 卷189·唐纪五
         kind: classic
+    personalActivity: true
   - id: zhou-shi-feng-zi
     label: 周史成，封江陵县子
     year: 636
@@ -170,6 +171,7 @@ experiences:
       - work: 新唐书
         part: 卷102·列传第二十七 令狐德棻
         kind: classic
+    personalActivity: true
   - id: zhuan-zhi-jimi
     label: 迁中书侍郎，专知机密
     year: 642
@@ -182,6 +184,7 @@ experiences:
       - work: 新唐书
         part: 宰相表上
         kind: classic
+    personalActivity: true
   - id: bai-zhongshu-ling
     label: 拜中书令
     year: 644
@@ -195,6 +198,7 @@ experiences:
       - work: 资治通鉴
         part: 卷197·唐纪十三
         kind: classic
+    personalActivity: true
   - id: zu-yu-youzhou
     label: 从征辽东，卒于幽州
     year: 645

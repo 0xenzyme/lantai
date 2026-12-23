@@ -41,6 +41,7 @@ experiences:
       - work: 明史
         part: 卷176·列传第六十四·李贤传
         kind: classic
+    personalActivity: true
   - id: hu-cong-beizheng
     label: 扈从北征师覆脱还
     year: 1449
@@ -54,6 +55,7 @@ experiences:
       - work: 明史
         part: 卷11·本纪第十一·景帝
         kind: classic
+    personalActivity: true
   - id: zhengben-shice
     label: 上正本十策
     year: 1451
@@ -63,6 +65,7 @@ experiences:
       - work: 明史
         part: 卷176·列传第六十四·李贤传
         kind: classic
+    personalActivity: true
   - id: ru-ge-yuwu
     label: 复位后入阁预机务
     year: 1457
@@ -75,6 +78,7 @@ experiences:
       - work: 明史
         part: 卷12·本纪第十二·英宗后纪
         kind: classic
+    personalActivity: true
   - id: caoqin-zhibian
     label: 曹钦之变遇险
     year: 1461
@@ -87,6 +91,7 @@ experiences:
       - work: 明史
         part: 卷12·本纪第十二·英宗后纪
         kind: classic
+    personalActivity: true
 ---
 
 李贤，字原德，邓州人。举乡试第一，宣德八年成进士，奉命察蝗灾于河津，授验封主事，少师杨士奇欲一见，他竟不往。正统初上言塞外降人居京师者盈万、一降人月俸当京官十七员半，请「宜渐出之外，省冗费，且消患未萌」，帝不能用；又言诰敕限以九年则「无以劝臣下」，请仍三年便，从之。迁考功郎中，改文选，扈从北征，师覆脱还。

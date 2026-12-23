@@ -105,6 +105,7 @@ experiences:
       - work: 明史
         part: 卷一百九十五·列传第八十三·王守仁
         kind: classic
+    personalActivity: true
   - id: feng-xinjianbo
     label: 封新建伯
     year: 1521
@@ -114,6 +115,7 @@ experiences:
       - work: 明史
         part: 卷十七·本纪第十七·世宗一
         kind: classic
+    personalActivity: true
   - id: ningwang-zhiluan
     label: 宁王之乱
     yearAccuracy: unknown
@@ -132,6 +134,7 @@ experiences:
       - work: 明史
         part: 卷十七·本纪第十七·世宗一
         kind: classic
+    personalActivity: true
 ---
 
 王守仁，字伯安，余姚人。父华，成化十七年进士第一，授修撰，弘治中累官学士、少詹事，在讲幄最久。守仁娠十四月而生，祖母梦神人自云中送儿下，因名云；五岁不能言，异人拊之，更名守仁，乃言。年十五，访客居庸、山海关，纵观山川形胜。弱冠举乡试，学大进，顾益好言兵，且善射。年十七，谒上饶娄谅，与论朱子格物大指；还家日端坐，讲读五经。登弘治十二年进士，使治前威宁伯王越葬；还而朝议方急西北边，条八事上之，寻授刑部主事，起补兵部主事。

@@ -39,6 +39,7 @@ experiences:
       - work: 明史
         part: 卷306·阉党传·黄立极
         kind: classic
+    personalActivity: true
   - id: tianqi-5-entry-cabinet
     label: 天启五年八月入阁参机务
     year: 1625
@@ -51,6 +52,7 @@ experiences:
       - work: 明史
         part: 卷110·表十一·宰辅年表二
         kind: classic
+    personalActivity: true
   - id: tianqi-6-chief-minister
     label: 天启六年升首辅并连进官阶
     year: 1626
@@ -63,6 +65,7 @@ experiences:
       - work: 明史
         part: 卷110·表十一·宰辅年表二
         kind: classic
+    personalActivity: true
   - id: tianqi-7-resignation
     label: 天启七年十一月致仕
     year: 1627
@@ -75,6 +78,7 @@ experiences:
       - work: 明史
         part: 卷110·表十一·宰辅年表二
         kind: classic
+    personalActivity: true
   - id: year-1629-record
     label: 坐逆案落职
     year: 1629

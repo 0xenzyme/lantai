@@ -35,6 +35,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷30
         kind: classic
+    personalActivity: true
   - id: lexi-jade
     label: 拒受宋人所献之玉
     yearAccuracy: unknown

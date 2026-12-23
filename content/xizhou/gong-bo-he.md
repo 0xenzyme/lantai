@@ -52,6 +52,7 @@ experiences:
       - work: 史記三家註
         part: 卷014·十二諸侯年表
         kind: classic
+    personalActivity: true
   - id: gui-qi-guo
     label: 归国
     year: -828

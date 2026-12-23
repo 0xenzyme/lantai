@@ -114,6 +114,7 @@ views:
   - timeline
   - relations
   - events
+  - works
 defaultView: overview
 path:
   - label: 杨坚受禅：隋代北周

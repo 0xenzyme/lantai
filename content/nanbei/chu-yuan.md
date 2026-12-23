@@ -38,6 +38,7 @@ experiences:
       - work: 南齐书
         part: 褚渊传
         kind: classic
+    personalActivity: true
   - id: chu-yuan-yuanhui
     label: 平桂阳王休范
     year: 474
@@ -47,6 +48,7 @@ experiences:
       - work: 南齐书
         part: 褚渊传
         kind: classic
+    personalActivity: true
   - id: chu-yuan-shanzen
     label: 传玺禅齐
     year: 479
@@ -56,6 +58,7 @@ experiences:
       - work: 南齐书
         part: 褚渊传
         kind: classic
+    personalActivity: true
   - id: chu-yuan-jianyuan
     label: 建元四年卒
     year: 482

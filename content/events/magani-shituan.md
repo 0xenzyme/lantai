@@ -12,6 +12,8 @@ yearAccuracy: exact
 yearNote: 乾隆五十八年，英王乔治第三遣使马戛尔尼来华，觐见于热河，请通商、驻使、予海岛，皆不许。见《清史稿·邦交志》。
 place: 热河
 placeNow: 今河北承德
+placeIds:
+  - rehe
 polity:
   - qing
 people:

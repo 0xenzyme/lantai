@@ -47,6 +47,7 @@ experiences:
       - work: 元史
         part: 吴澄传
         kind: classic
+    personalActivity: true
   - id: wu-cheng-hanlin
     label: 超迁翰林学士
     year: 1320
@@ -57,6 +58,7 @@ experiences:
       - work: 元史
         part: 吴澄传
         kind: classic
+    personalActivity: true
   - id: wu-cheng-jingyan
     label: 泰定经筵讲官
     year: 1324
@@ -66,6 +68,7 @@ experiences:
       - work: 元史
         part: 吴澄传
         kind: classic
+    personalActivity: true
 ---
 
 字幼清，抚州崇仁人。三岁颖悟，五岁日受千余言，夜读书至旦；既长，于经传皆习通之，知用力圣贤之学，尝举进士不中。至元十三年，盗贼蜂起，著《孝经章句》，校定诸经及《礼记》；程钜夫奉诏求贤江南，起澄至京师，未几以母老辞归。元贞初游龙兴，左丞董士选延之于家，亲执馈食，曰：「吴先生，天下士也。」荐澄有道，擢应奉翰林文字，澄即日南归；除江西儒学副提举，居三月以疾去。

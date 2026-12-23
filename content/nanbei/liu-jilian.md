@@ -29,6 +29,7 @@ experiences:
       - work: 梁书
         part: 卷020·刘季连传
         kind: classic
+    personalActivity: true
   - id: liu-jilian-xiangfu
     label: 肉袒降邓元起
     year: 502
@@ -39,6 +40,7 @@ experiences:
       - work: 梁书
         part: 卷020·刘季连传
         kind: classic
+    personalActivity: true
 ---
 
 刘季连字惠续，彭城人，宋高祖族弟刘考思考之后。有名誉，早历清官，齐高帝受禅时将诛宋室近属，太宰褚渊固请得免。建元中官至尚书左丞，永明初历江夏内史、平南长沙内史、广陵太守，入为给事黄门侍郎、太子中庶子。明帝倚重宗室，季连密陈萧遥欣异迹，帝心德之，永元末出为益州刺史。

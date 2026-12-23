@@ -50,6 +50,7 @@ experiences:
       - work: 辽史
         part: 卷八十三·列传第十三·耶律休哥
         kind: classic
+    personalActivity: true
   - id: wajiaoguan-zhizhan
     label: 瓦桥关斩将，师还拜于越
     year: 980
@@ -60,6 +61,7 @@ experiences:
       - work: 辽史
         part: 卷八十三·列传第十三·耶律休哥
         kind: classic
+    personalActivity: true
   - id: zong-nanmian-junwu
     label: 总南面军务，均戍劝农
     year: 982
@@ -73,6 +75,7 @@ experiences:
       - work: 辽史
         part: 卷十·本纪第十·圣宗一
         kind: classic
+    personalActivity: true
   - id: yongxi-beifa
     label: 雍熙北伐·岐沟关大破曹彬
     yearAccuracy: unknown

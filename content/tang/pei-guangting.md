@@ -58,6 +58,7 @@ experiences:
       - work: 新唐书
         part: 卷108·列传第三十三 裴行俭（子光庭）
         kind: classic
+    personalActivity: true
   - id: xun-zige-baixiang
     label: 开元十七年拜相
     year: 729
@@ -67,6 +68,7 @@ experiences:
       - work: 旧唐书
         part: 卷8·本纪第八 玄宗上
         kind: classic
+    personalActivity: true
 ---
 
 裴光庭字连城，父亲是曾主持选官的裴行俭。他幼年丧父，母亲库狄氏被武后召入宫中担任御正，颇受亲待，光庭后来官至太常丞。他是武三思的女婿，又因这层姻亲受牵连，贬为郢州司马。开元年间，他升任兵部郎中、鸿胪少卿。光庭寡言，不大与人交往，刚到要职时颇有人不服；等看到他把公务料理得井井有条，议论才变了。

@@ -41,6 +41,7 @@ experiences:
       - work: 汉书
         part: 卷083·薛宣朱博传
         kind: classic
+    personalActivity: true
   - id: shangshu-cishi
     label: 为御史中丞，上疏言刺史苛政
     year: -32
@@ -52,6 +53,7 @@ experiences:
       - work: 汉书
         part: 卷083·薛宣朱博传
         kind: classic
+    personalActivity: true
   - id: zuofengyi
     label: 守左冯翊，手书让高陵令、移书责栎阳令
     year: -26
@@ -63,6 +65,7 @@ experiences:
       - work: 汉书
         part: 卷083·薛宣朱博传
         kind: classic
+    personalActivity: true
   - id: chengxiang
     label: 代张禹为丞相，封高阳侯
     year: -20
@@ -73,6 +76,7 @@ experiences:
       - work: 汉书
         part: 卷083·薛宣朱博传
         kind: classic
+    personalActivity: true
   - id: ce-mian
     label: 广汉群盗、邛成太后丧事不办，册免
     year: -20

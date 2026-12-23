@@ -51,6 +51,7 @@ experiences:
       - work: 宋史
         part: 卷三百六十四·列传第一百二十三·韩世忠
         kind: classic
+    personalActivity: true
   - id: ping-miaoliu
     label: 建炎三年驰赴杭州平定苗刘兵变，护驾高宗复位赐号忠勇
     year: 1129
@@ -61,6 +62,7 @@ experiences:
       - work: 宋史
         part: 卷三百六十四·列传第一百二十三·韩世忠
         kind: classic
+    personalActivity: true
   - id: jinjun-dujiang
     label: 建炎三年金兀术渡江破临安，世忠整军江防准备截击归师
     yearAccuracy: unknown

@@ -40,6 +40,7 @@ experiences:
       - work: 明史
         part: 卷20·神宗本纪
         kind: classic
+    personalActivity: true
   - id: yansui-jitao-1594
     label: 镇延绥破河套
     year: 1594
@@ -55,6 +56,7 @@ experiences:
       - work: 明史
         part: 卷20·神宗本纪
         kind: classic
+    personalActivity: true
   - id: chaoxian-yuwo-1597
     label: 第二次援朝御倭
     year: 1597
@@ -70,6 +72,7 @@ experiences:
       - work: 明史
         part: 卷21·神宗本纪
         kind: classic
+    personalActivity: true
   - id: zhen-liaodong-1610
     label: 镇辽东破炒花
     year: 1610
@@ -82,6 +85,7 @@ experiences:
       - work: 明史
         part: 卷238·麻贵传
         kind: classic
+    personalActivity: true
   - id: year-1612-record
     label: 引病乞罢，乘传归
     year: 1612

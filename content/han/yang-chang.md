@@ -62,6 +62,7 @@ experiences:
       - work: 汉书
         part: 卷019·百官公卿表
         kind: classic
+    personalActivity: true
   - id: shangguan-fanmou
     label: 上官桀反谋告至，不辄言不得侯
     year: -80
@@ -75,6 +76,7 @@ experiences:
       - work: 资治通鉴
         part: 卷023
         kind: classic
+    personalActivity: true
   - id: dai-wangxin-weixiang
     label: 元凤六年代王訢为丞相，封安平侯
     year: -75
@@ -88,6 +90,7 @@ experiences:
       - work: 汉书
         part: 卷018·外戚恩泽侯表
         kind: classic
+    personalActivity: true
   - id: dingce-feili
     label: 定策废昌邑王，立宣帝
     year: -74
@@ -101,6 +104,7 @@ experiences:
       - work: 汉书
         part: 卷068·霍光金日磾传
         kind: classic
+    personalActivity: true
 ---
 
 杨敞是华阴人，生年不详。武帝末年，霍光受遗诏辅少主，昭帝年八岁，「政事壹决于光」。杨敞给事大将军莫府，为军司马，本传记「霍光爱厚之」。他从军司马逐步升迁，稍迁至大司农；《百官公卿表》系其由大将军司马擢任大司农于始元六年（前81年），居职四年，是从霍光幕府里做到九卿的僚属。

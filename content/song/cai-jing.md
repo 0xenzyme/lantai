@@ -67,6 +67,7 @@ experiences:
       - work: 宋史
         part: 卷四百七十二·奸臣二·蔡京传
         kind: classic
+    personalActivity: true
   - id: chongning-dangbi
     label: 崇宁元年拜相四度当国十七年，立元祐党人碑大兴花石纲
     year: 1102
@@ -77,6 +78,7 @@ experiences:
       - work: 续资治通鉴
         part: 卷八十七至卷九十一
         kind: classic
+    personalActivity: true
   - id: haishang-zhi-meng
     label: 参预海上之盟联金灭辽，贪婪耗竭国本助推北宋倾覆
     yearAccuracy: unknown
@@ -96,6 +98,7 @@ experiences:
       - work: 宋史
         part: 卷四百七十二·奸臣二·蔡京传
         kind: classic
+    personalActivity: true
 ---
 
 蔡京字元长，兴化仙游人。熙宁三年（1070）进士及第，累官知开封府、龙图阁待制。蔡京极工心计，长于逢迎投机。元祐初司马光废免役法，诸州官吏观望犹豫，蔡京知开封府独能在五日之内将开封诸县悉数改回差役法，因此深受司马光赞赏；及绍圣年间哲宗亲政恢复新法，蔡京又摇身一变为新党急先锋，极力附会章惇、蔡卞，重纂《神宗实录》，罗织元祐旧臣罪名。建中靖国元年因台谏弹劾出知定州、杭州，其时童贯奉徽宗之命赴杭访求书画奇珍，蔡京竭力交结童贯并自托书法珍玩，由是深得徽宗青睐。

@@ -13,6 +13,8 @@ yearAccuracy: exact
 yearNote: 通鉴系显德元年三月，周世宗亲征，战于高平；公历954。
 place: 高平
 placeNow: 今山西高平
+placeIds:
+  - gaoping
 belligerents:
   - hou-zhou
   - beihan

@@ -70,7 +70,8 @@
           "part": "后妃二",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "da-de-ce-feng",
@@ -86,6 +87,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -129,5 +131,15 @@
       "text": "哈剌哈孙",
       "personId": "ha-la-ha-sun"
     }
-  ]
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "上都",
+        "kind": "place",
+        "id": "shangdu-yuan",
+        "occurrence": 1
+      }
+    ]
+  }
 }

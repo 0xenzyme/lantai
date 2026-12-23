@@ -55,6 +55,7 @@ experiences:
       - work: 资治通鉴
         part: 卷57
         kind: classic
+    personalActivity: true
   - id: zhengdu-zheng
     label: 廷争迁都，坐免拜光禄大夫
     year: 190
@@ -68,6 +69,7 @@ experiences:
       - work: 资治通鉴
         part: 卷59
         kind: classic
+    personalActivity: true
   - id: taiwei-weizhu
     label: 兴平拜太尉，李郭乱中尽节卫主
     year: 194
@@ -84,6 +86,7 @@ experiences:
       - work: 资治通鉴
         part: 卷61
         kind: classic
+    personalActivity: true
   - id: xialu-kaoxun
     label: 坐袁术婚姻下狱，满宠考讯得免
     year: 197
@@ -98,6 +101,7 @@ experiences:
       - work: 资治通鉴
         part: 卷62
         kind: classic
+    personalActivity: true
   - id: cizu-weitaivei
     label: 拒魏文帝太尉之拜
     year: 221
@@ -112,6 +116,7 @@ experiences:
       - work: 资治通鉴
         part: 卷69
         kind: classic
+    personalActivity: true
 ---
 
 杨彪字文先，弘农华阴人，曾祖杨震、祖父杨秉、父杨赐，自震至彪四世太尉，德业相继，与袁氏俱为东京名族。他少传家学，初举孝廉，州举茂才，辟公府，皆不应；熹平中以博习旧闻，公车征拜议郎，迁侍中、京兆尹。

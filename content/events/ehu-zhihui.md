@@ -10,6 +10,8 @@ year: 1175
 yearAccuracy: approx
 yearNote: 《宋史·陆九渊传》《续资治通鉴》记朱、陆会于鹅湖而未直系年；年份依《朱子年谱》《象山年谱》，系于淳熙二年（1175）。
 place: 信州鹅湖寺
+placeIds:
+  - ehusi
 polity:
   - song
 people:

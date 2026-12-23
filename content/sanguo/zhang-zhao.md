@@ -60,6 +60,7 @@ experiences:
       - work: 三国志
         part: 吴书·周瑜鲁肃吕蒙传
         kind: classic
+    personalActivity: true
   - id: ying-cao
     label: 议迎曹操，其后遇于赤壁
     year: 208
@@ -72,6 +73,7 @@ experiences:
       - work: 资治通鉴
         part: 卷65 汉纪五十七
         kind: classic
+    personalActivity: true
   - id: sunquan-chengdi
     label: 称尊号后拜辅吴将军
     yearAccuracy: unknown
@@ -96,6 +98,7 @@ experiences:
       - work: 资治通鉴
         part: 卷72 魏纪四
         kind: classic
+    personalActivity: true
 ---
 
 张昭字子布，彭城人。少好学，善隶书，从白侯子安受《左氏春秋》，博览众书。弱冠察孝廉不就。刺史陶谦举茂才，不应，谦以为轻己，遂见拘执，赵昱倾身营救得免。汉末大乱，徐方士民避难扬土，昭南渡江。孙策创业，命为长史、抚军中郎将，文武之事一以委昭。策闻北方书疏专归美于昭，欢笑曰："昔管仲相齐，一则仲父，二则仲父，而桓公为霸者宗。今子布贤，我能用之，其功名独不在我乎!"

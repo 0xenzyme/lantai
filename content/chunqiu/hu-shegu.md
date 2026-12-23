@@ -43,6 +43,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
   - id: hushegu-bendi
     label: 出奔狄
     year: -621
@@ -55,6 +56,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
   - id: bce-614-record
     label: 流亡狄国
     year: -614

@@ -33,6 +33,7 @@ experiences:
       - work: 旧唐书
         part: 卷62·列传第十二 杨恭仁
         kind: classic
+    personalActivity: true
   - id: wude-nayan
     label: 遥授纳言
     year: 622
@@ -43,6 +44,7 @@ experiences:
       - work: 旧唐书
         part: 卷62·列传第十二 杨恭仁
         kind: classic
+    personalActivity: true
   - id: zhenguan-yongzhou
     label: 贞观五年雍州牧
     year: 631
@@ -52,6 +54,7 @@ experiences:
       - work: 旧唐书
         part: 卷62·列传第十二 杨恭仁
         kind: classic
+    personalActivity: true
   - id: zhenguan-13-death
     label: 特进归第卒
     year: 639

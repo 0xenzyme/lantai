@@ -13,6 +13,8 @@ yearAccuracy: exact
 yearNote: 1938年3月下旬起第五战区在台儿庄迎击濑谷支队，4月7日取得胜利。
 place: 台儿庄
 placeNow: 今山东枣庄台儿庄区
+placeIds:
+  - taierzhuang
 belligerents:
   - minguo
   - riben

@@ -34,6 +34,7 @@ experiences:
       - work: 资治通鉴
         part: 卷087·晋纪九·永嘉五年
         kind: classic
+    personalActivity: true
   - id: zhughui-huiji-313
     label: 承制调会稽太守
     year: 313
@@ -44,6 +45,7 @@ experiences:
       - work: 晋书
         part: 卷077·诸葛恢传
         kind: classic
+    personalActivity: true
   - id: zhughui-zhengdiyi-318
     label: 会稽治绩为诸郡之首
     year: 318
@@ -54,6 +56,7 @@ experiences:
       - work: 晋书
         part: 卷077·诸葛恢传
         kind: classic
+    personalActivity: true
   - id: zhughui-zu-345
     label: 永和元年卒谥敬
     year: 345

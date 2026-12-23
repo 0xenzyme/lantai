@@ -64,6 +64,7 @@ experiences:
       - work: 晋书
         part: 山涛传
         kind: classic
+    personalActivity: true
   - id: escort-chenliu-king-to-ye
     label: 护送陈留王赴邺
     year: 265
@@ -77,6 +78,7 @@ experiences:
       - work: 晋书
         part: 武帝纪
         kind: classic
+    personalActivity: true
   - id: serve-as-jizhou-governor
     label: 出任冀州刺史，访求荐举人才
     yearAccuracy: unknown

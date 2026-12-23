@@ -51,6 +51,7 @@ experiences:
       - work: 资治通鉴
         part: 卷184·隋纪
         kind: classic
+    personalActivity: true
   - id: duan-zhixuan-qinfu
     label: 拒受金帛，随秦王入玄武门
     year: 626
@@ -64,6 +65,7 @@ experiences:
       - work: 资治通鉴
         part: 卷191·唐纪
         kind: classic
+    personalActivity: true
   - id: duan-zhixuan-junmen
     label: 持敕使者夜至，闭营待晓
     year: 636
@@ -76,6 +78,7 @@ experiences:
       - work: 资治通鉴
         part: 卷194·唐纪
         kind: classic
+    personalActivity: true
 ---
 
 段志玄是齐州临淄人，父亲段偃师在太原郡任司法书佐。《新唐书》记他年轻时数次犯法，太原少年畏其勇力，李世民也在那时认识了他。后来父子同从李渊起兵，段偃师官至郢州刺史，段志玄募得千余人，从右领大都督府军头做起。攻霍邑、下绛郡、取永丰仓，他都在前锋。刘文静在潼关遭隋将桑显和夜袭，营垒将溃，段志玄率二十骑还击。流矢射中脚，他怕军心动摇，没有声张，仍数次冲入敌阵，刘文静得以收兵再战。隋军败退，屈突通想东奔洛阳，他又与诸将追到稠桑，俘获屈突通，以功获授乐游府将职。

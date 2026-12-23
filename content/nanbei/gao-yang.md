@@ -39,6 +39,7 @@ experiences:
       - work: 北齐书
         part: 文宣纪
         kind: classic
+    personalActivity: true
   - id: beiqi-jianli
     label: 北齐建国
     yearAccuracy: unknown
@@ -58,6 +59,7 @@ experiences:
       - work: 北齐书
         part: 文宣纪
         kind: classic
+    personalActivity: true
   - id: tianbao-beng
     label: 崩于晋阳
     year: 559

@@ -19,6 +19,9 @@ proponents:
     role: 知南康军时奏请恢复白鹿洞书院，为学生订立学规
   - id: lu-jiuyuan
     role: 与朱熹同到白鹿洞，为听讲者讲解君子与小人的义利之别
+opponents:
+  - id: zhang-juzheng
+    role: 万历七年正月诏毁天下书院，时居正当国，以讲学为扰而禁之
 evolution:
   - era: 西汉元朔五年
     year: -124
@@ -46,6 +49,9 @@ sources:
     kind: classic
   - work: 宋史
     part: 卷四百一·刘爚传、卷四百二十九·朱熹传、卷四百三十四·陆九渊传
+    kind: classic
+  - work: 明史
+    part: 卷二十·神宗纪
     kind: classic
 ---
 

@@ -113,6 +113,7 @@ views:
   - timeline
   - relations
   - events
+  - works
 defaultView: overview
 path:
   - label: 熙宁立法：役为什么改由钱来交

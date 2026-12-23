@@ -45,6 +45,7 @@ experiences:
       - work: 資治通鑑
         part: 卷003
         kind: classic
+    personalActivity: true
   - id: ganmao-qi
     label: 受谗离秦奔齐
     year: -306

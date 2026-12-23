@@ -37,6 +37,7 @@ experiences:
       - work: 春秋左傳正義
         part: 僖公四年
         kind: classic
+    personalActivity: true
   - id: accuses-shenhou
     label: 向郑伯谮申侯欲据虎牢叛国
     year: -655

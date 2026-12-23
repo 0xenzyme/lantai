@@ -58,6 +58,7 @@ experiences:
       - work: 史记
         part: 卷009·吕太后本纪
         kind: classic
+    personalActivity: true
   - id: renzhi
     label: 鸩杀赵王，断戚夫人为「人彘」
     year: -194
@@ -68,6 +69,7 @@ experiences:
       - work: 史记
         part: 卷009·吕太后本纪
         kind: classic
+    personalActivity: true
   - id: linchao-chengzhi
     label: 惠帝崩，临朝称制，王诸吕
     year: -188

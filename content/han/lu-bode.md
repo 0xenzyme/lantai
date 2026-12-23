@@ -76,6 +76,7 @@ experiences:
       - work: 汉书
         part: 卷017·景武昭宣元成功臣表
         kind: classic
+    personalActivity: true
   - id: tun-guiyang
     label: 元鼎四年以卫尉将兵屯桂阳
     year: -113
@@ -86,6 +87,7 @@ experiences:
       - work: 史记
         part: 卷113·南越列传
         kind: classic
+    personalActivity: true
   - id: fubo-chuguiyang
     label: 元鼎五年拜伏波将军，出桂阳下湟水
     year: -112
@@ -99,6 +101,7 @@ experiences:
       - work: 史记
         part: 卷113·南越列传
         kind: classic
+    personalActivity: true
   - id: hui-po-fanyu
     label: 元鼎六年会攻番禺，招降定越
     year: -111
@@ -112,6 +115,7 @@ experiences:
       - work: 汉书
         part: 卷006·武帝纪
         kind: classic
+    personalActivity: true
   - id: zuo-fa-shihou
     label: 太初元年坐法失侯
     year: -104
@@ -124,6 +128,7 @@ experiences:
       - work: 史记
         part: 卷020·建元以来侯者年表
         kind: classic
+    personalActivity: true
   - id: zhu-juyan
     label: 为强弩都尉，筑居延泽上
     year: -102
@@ -140,6 +145,7 @@ experiences:
       - work: 资治通鉴
         part: 卷021
         kind: classic
+    personalActivity: true
   - id: ban-dao-ying-ling
     label: 天汉二年诏半道迎李陵军
     year: -99
@@ -150,6 +156,7 @@ experiences:
       - work: 汉书
         part: 卷054·李广苏建传
         kind: classic
+    personalActivity: true
   - id: hui-ershi-chushuofang
     label: 天汉四年将步兵万余人与贰师会
     year: -97

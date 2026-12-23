@@ -46,6 +46,7 @@ experiences:
       - work: 史记
         part: 卷095·樊郦滕灌列传
         kind: classic
+    personalActivity: true
   - id: xiashu-longju
     label: 属韩信破齐历下，斩龙且
     year: -204
@@ -56,6 +57,7 @@ experiences:
       - work: 史记
         part: 卷095·樊郦滕灌列传
         kind: classic
+    personalActivity: true
   - id: zhuixiang-yu
     label: 别追项籍至东城，五人共斩项籍
     year: -202
@@ -66,6 +68,7 @@ experiences:
       - work: 史记
         part: 卷095·樊郦滕灌列传
         kind: classic
+    personalActivity: true
   - id: zhulv-zhiluan
     label: 屯兵荥阳风齐王，与周勃共诛诸吕
     yearAccuracy: unknown

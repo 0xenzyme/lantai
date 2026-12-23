@@ -43,6 +43,7 @@ experiences:
       - work: 元史
         part: 卷190·儒学二·戴表元
         kind: classic
+    personalActivity: true
   - id: si-yuan-ji
     label: 卒著剡源集
     year: 1310

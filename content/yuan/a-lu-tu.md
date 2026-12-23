@@ -32,6 +32,7 @@ experiences:
       - work: 元史
         part: 卷139·阿鲁图传
         kind: classic
+    personalActivity: true
   - id: bie-er-qie-bi-hai
     label: 为御史劾罢相位
     year: 1346
@@ -42,6 +43,7 @@ experiences:
       - work: 元史
         part: 卷139·阿鲁图传
         kind: classic
+    personalActivity: true
   - id: shou-helin-bian
     label: 起太傅守和林边
     year: 1351

@@ -34,6 +34,7 @@ experiences:
       - work: 旧唐书
         part: 卷178·列传第一百二十八 郑畋
         kind: classic
+    personalActivity: true
   - id: qianfu-xiang
     label: 乾符拜相
     year: 878
@@ -43,6 +44,7 @@ experiences:
       - work: 旧唐书
         part: 卷178·列传第一百二十八 郑畋
         kind: classic
+    personalActivity: true
   - id: zhonghe-2-baxiang
     label: 中和罢相
     year: 882
@@ -52,6 +54,7 @@ experiences:
       - work: 旧唐书
         part: 卷178·列传第一百二十八 郑畋
         kind: classic
+    personalActivity: true
 ---
 
 郑畋字台文，出身荥阳郑氏，父亲郑亚以文章知名。郑畋十八岁登进士第，先任汴宋节度推官，后授秘书省校书郎；二十二岁又以书判入高等。父亲出任桂州时，他离开原定的渭南尉与直史馆职位，随父赴任。其后朝中因李德裕、令狐绹两派消长而频繁排斥对方故旧，郑畋也长期不得与士人同列。咸通年间，他经刘瞻辟用，重新进入朝廷，数次升迁，参与知制诰，逐渐以文章和政务能力见用。

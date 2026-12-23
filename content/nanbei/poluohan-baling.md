@@ -26,6 +26,7 @@ experiences:
       - work: 魏书
         part: 卷009·肃宗纪
         kind: classic
+    personalActivity: true
   - id: poluohan-ying
     label: 六镇民响应蜂起
     yearAccuracy: unknown

@@ -62,6 +62,7 @@ experiences:
       - work: 資治通鑑
         part: 卷005
         kind: classic
+    personalActivity: true
   - id: fanju-chou
     label: 释须贾而索魏齐头
     year: -259
@@ -75,6 +76,7 @@ experiences:
       - work: 資治通鑑
         part: 卷005
         kind: classic
+    personalActivity: true
   - id: fanju-mian
     label: 荐蔡泽并辞相
     year: -255

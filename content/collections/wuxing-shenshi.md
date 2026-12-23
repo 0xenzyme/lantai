@@ -66,6 +66,9 @@ relations:
   - source: shen-qingzhi
     target: shen-youzhi
     type: kin
+events:
+  - taishi-zhihuo
+  - xiao-yan-dai-qi
 dynasties:
   - northern-southern
   - sui
@@ -74,6 +77,7 @@ views:
   - members
   - timeline
   - relations
+  - events
   - works
 defaultView: overview
 sources:

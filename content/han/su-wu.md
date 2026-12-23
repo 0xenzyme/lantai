@@ -44,6 +44,7 @@ experiences:
       - work: 汉书
         part: 卷054·李广苏建传
         kind: classic
+    personalActivity: true
   - id: beihai-muyang
     label: 被扣留，牧羊北海，杖汉节
     yearAccuracy: unknown
@@ -64,6 +65,7 @@ experiences:
       - work: 汉书
         part: 卷054·李广苏建传
         kind: classic
+    personalActivity: true
   - id: guihan
     label: 始元六年归汉，拜典属国
     year: -81
@@ -74,6 +76,7 @@ experiences:
       - work: 汉书
         part: 卷054·李广苏建传
         kind: classic
+    personalActivity: true
   - id: qilinge
     label: 甘露三年图形麒麟阁
     year: -51
@@ -84,6 +87,7 @@ experiences:
       - work: 汉书
         part: 卷054·李广苏建传
         kind: classic
+    personalActivity: true
 ---
 
 苏武，字子卿，杜陵人，平陵侯苏建之子。少以父任，兄弟并为郎，稍迁至栘中厩监。时汉连伐胡，数通使相窥观，匈奴留汉使郭吉、路充国等，前后十余辈；匈奴使来，汉亦留之以相当。天汉元年，且鞮侯单于初立，尽归汉使路充国等。武帝嘉其义，乃遣武以中郎将使持节送匈奴使留在汉者，因厚赂单于，答其善意。武与副中郎将张胜及假吏常惠等募士斥候百余人俱。

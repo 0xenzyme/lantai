@@ -81,6 +81,7 @@ experiences:
       - work: 资治通鉴
         part: 卷二百三十八·唐纪五十四
         kind: classic
+    personalActivity: true
   - id: baixiang
     label: 拜中书侍郎、同中书门下平章事
     year: 817
@@ -99,6 +100,7 @@ experiences:
       - work: 资治通鉴
         part: 卷二百四十·唐纪五十六
         kind: classic
+    personalActivity: true
   - id: hunan
     label: 出为潭州刺史、湖南观察使
     year: 819
@@ -115,6 +117,7 @@ experiences:
       - work: 资治通鉴
         part: 卷二百四十一·唐纪五十七
         kind: classic
+    personalActivity: true
   - id: xuzhou
     label: 为副使王智兴所逐
     year: 822
@@ -128,6 +131,7 @@ experiences:
       - work: 资治通鉴
         part: 卷二百四十二·唐纪五十八
         kind: classic
+    personalActivity: true
 ---
 
 崔群，字敦诗。旧唐书称清河武城人，山东著姓；新唐书作贝州武城人。年十九登进士第，又制策登科。传末记年未冠举进士，陆贽知举，梁肃曰：「崔群虽少年，他日必至公辅。」新唐书称陆贽主贡举，梁肃荐其有公辅才，擢甲科，又举贤良方正。授秘书省校书郎，累迁右补阙。元和初召为翰林学士，历中书舍人。资治通鉴系元和七年四月丙辰，以库部郎中、翰林学士为中书舍人，学士如故。宪宗降旨：「自今后学士进状，并取崔群连署，然后进来。」群三疏论奏，坚不奉诏。

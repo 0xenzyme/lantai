@@ -37,6 +37,7 @@ experiences:
       - work: 宋书
         part: 沈庆之传
         kind: classic
+    personalActivity: true
   - id: shen-qingzhi-guangling
     label: 讨广陵刘诞
     year: 459
@@ -48,6 +49,7 @@ experiences:
       - work: 宋书
         part: 沈庆之传
         kind: classic
+    personalActivity: true
   - id: shen-qingzhi-sisi
     label: 景和赐死
     year: 465

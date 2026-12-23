@@ -33,6 +33,7 @@ experiences:
       - work: 魏书
         part: 皇后传·宣武灵皇后
         kind: classic
+    personalActivity: true
   - id: hu-taihou-yuancha
     label: 幽于北宫
     year: 525
@@ -43,6 +44,7 @@ experiences:
       - work: 魏书
         part: 皇后传·宣武灵皇后
         kind: classic
+    personalActivity: true
   - id: hu-taihou-heyin
     label: 河阴之变
     event: heyin-zhibian

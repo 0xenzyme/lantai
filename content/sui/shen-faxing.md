@@ -52,6 +52,7 @@ experiences:
       - work: 新唐书
         part: 卷87·沈法兴传
         kind: classic
+    personalActivity: true
   - id: xisha-ludaode
     label: 会盟袭杀路道德，据有江表十余郡
     year: 618
@@ -63,6 +64,7 @@ experiences:
       - work: 旧唐书
         part: 卷56·沈法兴传
         kind: classic
+    personalActivity: true
   - id: cheng-liang-yankang
     label: 自称梁王，都毗陵，改元延康
     year: 619
@@ -79,6 +81,7 @@ experiences:
       - work: 新唐书
         part: 卷87·沈法兴传
         kind: classic
+    personalActivity: true
   - id: sanmian-shou-di
     label: 三面受敌，遣子纶救陈棱于江都
     year: 619
@@ -93,6 +96,7 @@ experiences:
       - work: 资治通鉴
         part: 卷187·唐纪三
         kind: classic
+    personalActivity: true
   - id: fujiang-si
     label: 庱亭败死蒋元超，吴郡兵败赴江死
     year: 620
@@ -106,6 +110,7 @@ experiences:
       - work: 资治通鉴
         part: 卷188·唐纪四
         kind: classic
+    personalActivity: true
 ---
 
 沈法兴是湖州武康人，世为郡中著姓，宗族数千家，为远近所服。父沈恪，仕陈官至特进、广州刺史。沈法兴在隋大业末任吴兴郡守。东阳贼帅楼世干起兵围郡城，炀帝命令他与太仆丞元祐领兵讨伐。

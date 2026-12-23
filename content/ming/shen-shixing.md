@@ -49,6 +49,7 @@ experiences:
         work: 明史
         part: 卷218·申时行传
         kind: classic
+    personalActivity: true
   - id: joins-grand-secretariat-1578
     label: 以吏部左侍郎入阁预机务
     year: 1578
@@ -57,6 +58,7 @@ experiences:
     note: 以吏部左侍郎兼东阁大学士入预机务，进礼部尚书兼文渊阁，累进少傅兼太子太傅、吏部尚书、建极殿。
     sources:
       - *a1
+    personalActivity: true
   - id: succeeds-siwei-shoufu-1583
     label: 代张四维为首辅
     year: 1583
@@ -73,6 +75,7 @@ experiences:
     note: 张有德请具册立仪注，时行方在告而次辅许国首列其名，密疏自白，为罗大纮、黄正宾交劾，邹德泳疏复上，力求罢，诏驰驿归。
     sources:
       - *a1
+    personalActivity: true
   - id: dies-at-80-1614
     label: 存问诏至而卒
     year: 1614

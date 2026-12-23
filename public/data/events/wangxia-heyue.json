@@ -11,6 +11,9 @@
   "year": 1844,
   "yearAccuracy": "exact",
   "place": "澳门望厦",
+  "placeIds": [
+    "aomen"
+  ],
   "polity": [
     "qing",
     "meilijian"
@@ -48,6 +51,11 @@
       {
         "text": "耆英",
         "personId": "qi-ying"
+      },
+      {
+        "text": "澳门",
+        "kind": "place",
+        "id": "aomen"
       }
     ]
   },

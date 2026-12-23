@@ -4,6 +4,11 @@
       {
         "text": "完颜阿骨打",
         "personId": "wanyan-aguda"
+      },
+      {
+        "text": "蔡州",
+        "kind": "place",
+        "id": "caizhou"
       }
     ],
     "body": [
@@ -16,6 +21,11 @@
         "text": "绍兴和议",
         "kind": "event",
         "id": "shaoxing-heyi"
+      },
+      {
+        "text": "蔡州",
+        "kind": "place",
+        "id": "caizhou"
       }
     ]
   },
@@ -582,6 +592,9 @@
       "yearAccuracy": "exact",
       "yearNote": "孟珙以兵粮来助在金天兴二年十一月。城破在天兴三年正月，系于城破之年。",
       "place": "蔡州",
+      "placeIds": [
+        "caizhou"
+      ],
       "belligerents": [
         "mongol",
         "jin-chao"

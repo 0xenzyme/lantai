@@ -12,6 +12,8 @@ year: 197
 yearAccuracy: exact
 place: 宛城
 placeNow: 今河南南阳
+placeIds:
+  - wancheng
 belligerents:
   - wei
   - han

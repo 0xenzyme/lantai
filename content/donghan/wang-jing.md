@@ -42,6 +42,7 @@ experiences:
       - work: 後漢書
         part: 循吏列傳
         kind: classic
+    personalActivity: true
   - id: wangjing-xuzhou-jinrenlun
     label: 迁徐州刺史，作《金人论》颂洛邑之美
     year: 82
@@ -51,6 +52,7 @@ experiences:
       - work: 後漢書
         part: 循吏列傳
         kind: classic
+    personalActivity: true
   - id: wangjing-lujiang-shaobei
     label: 迁庐江太守，修复芍陂并推广牛耕蚕织
     year: 83
@@ -60,6 +62,7 @@ experiences:
       - work: 後漢書
         part: 循吏列傳
         kind: classic
+    personalActivity: true
 ---
 
 王景字仲通，乐浪讲邯人，《后汉书·循吏列传》未载其生卒确年。其八世祖王仲本为琅邪不其人，好道术天文，汉初济北王刘兴居谋反时惧祸，浮海东奔乐浪山中定居。父王闳为郡三老，建武六年（30年）与郡吏共杀割据叛将王调、迎光武帝所遣太守王遵，独辞列侯之爵，受征赴京途中病卒。

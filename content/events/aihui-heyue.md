@@ -9,6 +9,8 @@ importance: 3
 year: 1858
 yearAccuracy: exact
 place: 瑷珲
+placeIds:
+  - aihui
 polity:
   - qing
   - eluosi

@@ -41,6 +41,7 @@ experiences:
       - work: 春秋左傳正義
         part: 定公十有五年
         kind: classic
+    personalActivity: true
   - id: captured-by-lu
     label: 鲁军入邾，被俘后囚于负瑕
     year: -488
@@ -50,6 +51,7 @@ experiences:
       - work: 春秋左傳正義
         part: 哀公七年
         kind: classic
+    personalActivity: true
   - id: detained-by-wu
     label: 归邾后再被吴国囚禁
     year: -487
@@ -59,6 +61,7 @@ experiences:
       - work: 春秋左傳正義
         part: 哀公八年
         kind: classic
+    personalActivity: true
   - id: returns-to-zhu-with-yue-support
     label: 自齐奔越，越人送还邾国
     year: -473
@@ -71,6 +74,7 @@ experiences:
       - work: 春秋左傳正義
         part: 哀公二十有二年
         kind: classic
+    personalActivity: true
   - id: detained-by-yue
     label: 被越国扣押，公子何被立
     year: -471

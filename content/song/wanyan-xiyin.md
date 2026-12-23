@@ -69,6 +69,7 @@ experiences:
       - work: 金史
         part: 卷二·太祖纪
         kind: classic
+    personalActivity: true
   - id: xiyin-jianjun
     label: 以元帅右监军伐宋
     year: 1125
@@ -81,6 +82,7 @@ experiences:
       - work: 金史
         part: 卷三·太宗纪
         kind: classic
+    personalActivity: true
   - id: xiyin-dingchu
     label: 入朝议立合剌为储嗣
     year: 1132
@@ -94,6 +96,7 @@ experiences:
       - work: 金史
         part: 卷四·熙宗纪
         kind: classic
+    personalActivity: true
   - id: xiyin-fuxiang
     label: 复任左丞相，封陈王
     year: 1139
@@ -103,6 +106,7 @@ experiences:
       - work: 金史
         part: 卷七十三·希尹传
         kind: classic
+    personalActivity: true
   - id: xiyin-quanlutong
     label: 权西南、西北两路都统
     yearAccuracy: unknown

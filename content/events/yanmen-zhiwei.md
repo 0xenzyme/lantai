@@ -12,6 +12,8 @@ year: 615
 yearAccuracy: exact
 place: 雁门
 placeNow: 今山西代县
+placeIds:
+  - yanmenguan
 belligerents:
   - sui
   - tujue

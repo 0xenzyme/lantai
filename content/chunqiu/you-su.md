@@ -32,6 +32,7 @@ experiences:
       - work: 春秋左傳正義
         part: 定公六年
         kind: classic
+    personalActivity: true
   - id: attends-anfu-meeting
     label: 会齐侯、卫侯于安甫
     year: -500

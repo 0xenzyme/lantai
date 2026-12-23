@@ -61,6 +61,7 @@ experiences:
       - work: 清史稿
         part: 卷6·圣祖本纪
         kind: classic
+    personalActivity: true
   - id: kang-xi-zhi-aobai
     label: 智擒辅臣鳌拜
     year: 1669
@@ -70,6 +71,7 @@ experiences:
       - work: 清史稿
         part: 卷6·圣祖本纪
         kind: classic
+    personalActivity: true
   - id: sanfan-zhiluan
     label: 平三藩之乱
     yearAccuracy: unknown

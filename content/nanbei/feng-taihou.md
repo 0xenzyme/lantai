@@ -41,6 +41,7 @@ experiences:
       - work: 魏书
         part: 皇后列传·文成文明皇后冯氏
         kind: classic
+    personalActivity: true
   - id: chenming-zaichao
     label: 再奉太皇太后临朝
     year: 476
@@ -50,6 +51,7 @@ experiences:
       - work: 魏书
         part: 皇后列传·文成文明皇后冯氏
         kind: classic
+    personalActivity: true
   - id: taihe-gaizhi
     label: 太和改制
     yearAccuracy: unknown

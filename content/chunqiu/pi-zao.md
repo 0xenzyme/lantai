@@ -29,6 +29,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷45
         kind: classic
+    personalActivity: true
   - id: pizhao-siguohuo
     label: 预言四国同日火
     year: -525
@@ -38,6 +39,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷48
         kind: classic
+    personalActivity: true
   - id: pizhao-fuhuo
     label: 再请禳火
     year: -524

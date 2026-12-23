@@ -43,6 +43,7 @@ experiences:
       - work: 宋史
         part: 夏国传上
         kind: classic
+    personalActivity: true
   - id: jingde-shoufeng-xipingwang
     label: 受宋册为定难军节度使、西平王
     year: 1006
@@ -55,6 +56,7 @@ experiences:
       - work: 宋史
         part: 卷七·本纪第七·真宗二
         kind: classic
+    personalActivity: true
   - id: tianxi-liangdian
     label: 拒辽主亲攻凉甸，帅众逆拒败之
     year: 1020
@@ -64,6 +66,7 @@ experiences:
       - work: 宋史
         part: 夏国传上
         kind: classic
+    personalActivity: true
   - id: cheng-huaiyuan-xingzhou
     label: 城怀远镇为兴州，奠都城之基
     year: 1023
@@ -77,6 +80,7 @@ experiences:
       - work: 宋史
         part: 卷二百五十八·列传第十七·曹玮
         kind: classic
+    personalActivity: true
   - id: tiansheng-ganzhou
     label: 遣元昊攻拔甘州，拓地河西
     year: 1028
@@ -86,6 +90,7 @@ experiences:
       - work: 宋史
         part: 夏国传上
         kind: classic
+    personalActivity: true
 ---
 
 李德明小字阿移，李继迁之子，母野利氏。景德元年（1004）正月二日继迁中流矢死，年四十二，德明即位于柩前，时年二十三。宋边臣以其初立乞诏抚之，德明遣牙将王旻奉表归顺，连岁表归顺。曹玮奏言继迁擅河南地二十年，今国危子弱，愿假精兵出其不意擒德明送阙下，真宗方以恩致德明，不许；其后西延家等数大族请拔帐自归，曹玮说「德明野心，不急折其翮，后必扬去」，即日率兵薄大都山，受降者内徙，德明不敢拒。

@@ -32,6 +32,7 @@ experiences:
       - work: 春秋左傳正義
         part: 定公十五年
         kind: classic
+    personalActivity: true
   - id: handa-tiezhi
     label: 铁之战败于晋
     year: -493
@@ -41,6 +42,7 @@ experiences:
       - work: 春秋左傳正義
         part: 哀公二年
         kind: classic
+    personalActivity: true
   - id: handa-yanzhi
     label: 嵒之役取宋师
     year: -482

@@ -68,6 +68,7 @@ experiences:
       - work: 资治通鉴
         part: 卷六十三
         kind: classic
+    personalActivity: true
   - id: ju-cao-zhao-yu
     label: 拒迎降，追召周瑜
     year: 208
@@ -83,6 +84,7 @@ experiences:
       - work: 资治通鉴
         part: 卷六十五
         kind: classic
+    personalActivity: true
   - id: dai-yu-jie-di
     label: 代瑜领兵，主借荆州
     year: 210
@@ -98,6 +100,7 @@ experiences:
       - work: 资治通鉴
         part: 卷六十六
         kind: classic
+    personalActivity: true
   - id: xiangshui-huajie
     label: 益阳相会，湘水划界
     yearAccuracy: unknown

@@ -44,6 +44,7 @@ experiences:
       - work: 史記
         part: 卷039
         kind: classic
+    personalActivity: true
   - id: shiyang-lu
     label: 阻鲁昭公复位
     year: -515
@@ -56,6 +57,7 @@ experiences:
       - work: 史記
         part: 卷039
         kind: classic
+    personalActivity: true
   - id: shiyang-jin-policy
     label: 继魏舒主晋政
     year: -509

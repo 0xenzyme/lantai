@@ -50,6 +50,7 @@ experiences:
       - work: 资治通鉴
         part: 卷059
         kind: classic
+    personalActivity: true
   - id: dongping-juliang
     label: 东平范聚粮
     year: 194
@@ -63,6 +64,7 @@ experiences:
       - work: 三国志
         part: 魏书·武帝纪
         kind: classic
+    personalActivity: true
   - id: liubiao-zhengbie
     label: 别征刘表别将
     yearAccuracy: unknown
@@ -84,6 +86,7 @@ experiences:
       - work: 资治通鉴
         part: 卷070
         kind: classic
+    personalActivity: true
 ---
 
 曹洪字子廉，曹操从弟。曹操起义兵讨董卓，至荥阳，为卓将徐荣所败；太祖失马，贼追甚急，洪下马以马授太祖，太祖辞让，洪曰「天下可无洪，不可无君」。二人步从至汴水，水深得船而济，还奔谯。洪将家兵千余人，就扬州刺史陈温募兵，得庐江上甲二千人，东至丹杨复得数千人，与太祖会龙亢。《武帝纪》亦载荥阳汴水战不利，从弟洪以马与太祖，得夜遁，与《资治通鉴》初平元年事相合。

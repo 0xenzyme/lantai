@@ -74,6 +74,7 @@ experiences:
       - work: 資治通鑑
         part: 卷003
         kind: classic
+    personalActivity: true
   - id: kuangzhang-fa-chu
     label: 与魏韩联军攻楚取唐眛
     year: -301

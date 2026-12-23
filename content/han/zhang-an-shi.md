@@ -50,6 +50,7 @@ experiences:
       - work: 汉书
         part: 卷059·张汤传
         kind: classic
+    personalActivity: true
   - id: dingce-xuan
     label: 与霍光废昌邑王，迎立宣帝
     year: -74
@@ -60,6 +61,7 @@ experiences:
       - work: 汉书
         part: 卷059·张汤传
         kind: classic
+    personalActivity: true
   - id: da-sima
     label: 拜大司马车骑将军，领尚书事
     year: -68
@@ -70,6 +72,7 @@ experiences:
       - work: 汉书
         part: 卷059·张汤传
         kind: classic
+    personalActivity: true
   - id: zhang-an-shi-zu
     label: 元康四年薨，麒麟阁功臣之首
     year: -62

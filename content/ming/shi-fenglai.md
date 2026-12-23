@@ -42,6 +42,7 @@ experiences:
       - work: 明史
         part: 卷306·阉党传·施凤来
         kind: classic
+    personalActivity: true
   - id: tianqi-6-ruge
     label: 以礼部尚书兼东阁大学士入阁
     year: 1626
@@ -72,6 +73,7 @@ experiences:
       - work: 明史
         part: 卷110·表十一·宰辅年表二
         kind: classic
+    personalActivity: true
   - id: ni-an-luozhi
     label: 钦定逆案落职闲住
     year: 1629

@@ -118,6 +118,7 @@ experiences:
     note: 家于沙随，靖康之乱徙绍兴之余姚；孤贫飘泊，二十余始知读书，考德问业于钱塘士大夫。
     sources:
       - *a1
+    personalActivity: true
   - id: longxing-jinshi-taixingwei
     personalActivity: true
     label: 登隆兴元年进士第，授扬州泰兴尉

@@ -76,6 +76,7 @@ experiences:
       - work: 晋书
         part: 卷057·马隆传
         kind: classic
+    personalActivity: true
   - id: daguan-shigu
     label: 积十余年镇陇右，卒于官
     year: 300

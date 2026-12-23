@@ -172,6 +172,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -234,7 +235,16 @@
           "kind": "classic"
         }
       ],
-      "personalActivity": true
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "乌孙",
+            "kind": "place",
+            "id": "wusun"
+          }
+        ]
+      }
     },
     {
       "id": "mingfan-qianghan",
@@ -251,6 +261,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -309,6 +320,12 @@
         "text": "长安",
         "kind": "place",
         "id": "changan"
+      },
+      {
+        "text": "乌孙",
+        "kind": "place",
+        "id": "wusun",
+        "occurrence": 3
       }
     ]
   }

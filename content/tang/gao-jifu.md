@@ -121,6 +121,7 @@ experiences:
       - work: 资治通鉴
         part: 卷197·贞观十七年
         kind: classic
+    personalActivity: true
   - id: dingzhou-jiwu
     label: 定州与诸臣同掌机务
     year: 645
@@ -134,6 +135,7 @@ experiences:
       - work: 资治通鉴
         part: 卷197·贞观十九年
         kind: classic
+    personalActivity: true
   - id: jian-zhongshu
     label: 兼中书令、检校吏部尚书
     year: 649
@@ -159,6 +161,7 @@ experiences:
       - work: 资治通鉴
         part: 卷199·永徽二年
         kind: classic
+    personalActivity: true
 ---
 
 高季辅，德州蓚人。新唐书称其名冯，字季辅，以字行。祖表为魏安德太守，父衡为隋万年令。少好学，兼习武艺，居母丧以孝闻。兄元道仕隋为汲令。武德初，县人翻城从贼，元道被害。季辅率其党出斗，擒杀其兄者，斩首祭墓。群盗归附，众至数千。归唐之前，旧唐书李勣传记其初得黎阳仓，就仓者数十万人，魏征、高季辅、杜正伦、郭孝恪皆游其所，勣引之卧内，谈谑忘倦。后与武陟人李厚德率众来降，授陟州总管府户曹参军。通鉴于武德元年书其余将佐来降，未书李厚德与户曹。

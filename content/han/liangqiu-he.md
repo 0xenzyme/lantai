@@ -73,6 +73,7 @@ experiences:
       - work: 汉书
         part: 卷088·儒林传
         kind: classic
+    personalActivity: true
   - id: wei-shaofu
     label: 神爵三年任少府
     year: -59

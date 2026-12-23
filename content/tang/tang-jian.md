@@ -49,6 +49,7 @@ experiences:
       - work: 资治通鉴
         part: 卷188·唐纪
         kind: classic
+    personalActivity: true
   - id: tang-jian-jieli
     label: 奉使颉利营，兵至脱身
     year: 630
@@ -61,6 +62,7 @@ experiences:
       - work: 资治通鉴
         part: 卷193·唐纪
         kind: classic
+    personalActivity: true
   - id: tang-jian-luoyang
     label: 洛阳苑中谏太宗罢猎
     year: 637
@@ -74,6 +76,7 @@ experiences:
       - work: 资治通鉴
         part: 卷195·唐纪
         kind: classic
+    personalActivity: true
 ---
 
 唐俭字茂约，并州晋阳人。他父亲与李渊曾一同统领禁卫，唐俭也在太原与李世民交好。见隋末形势日乱，他劝李世民及早举事；李渊召他来问，他主张开府库、招豪杰，向北联络边部，渡过黄河，先取得秦、雍之地。李渊当时只表示，天下离乱，于私要自保，于公当救人，自己还要细想。起兵后，唐俭任大将军府记室参军，后随军入长安，封晋昌郡公。

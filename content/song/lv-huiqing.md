@@ -76,6 +76,7 @@ experiences:
       - work: 宋史
         part: 卷471·吕惠卿传
         kind: classic
+    personalActivity: true
   - id: canzhi-zhengshi
     label: 拜参知政事
     year: 1074
@@ -85,6 +86,7 @@ experiences:
       - work: 宋史
         part: 卷211·宰辅表二
         kind: classic
+    personalActivity: true
   - id: zhi-chenzhou
     label: 罢执政，出知陈州
     year: 1075
@@ -97,6 +99,7 @@ experiences:
       - work: 宋史
         part: 卷471·吕惠卿传
         kind: classic
+    personalActivity: true
   - id: shaanbei-chengzhai
     label: 再知延州，修米脂诸砦
     yearAccuracy: unknown
@@ -114,6 +117,7 @@ experiences:
       - work: 宋史
         part: 卷471·吕惠卿传
         kind: classic
+    personalActivity: true
   - id: juxingbo-xiji
     label: 哲宗初遣兵入西界
     year: 1085
@@ -126,6 +130,7 @@ experiences:
       - work: 宋史
         part: 卷471·吕惠卿传
         kind: classic
+    personalActivity: true
   - id: zhi-hangzhou
     label: 起知杭州
     year: 1106
@@ -135,6 +140,7 @@ experiences:
       - work: 宋史
         part: 卷471·吕惠卿传
         kind: classic
+    personalActivity: true
 ---
 
 吕惠卿，字吉甫，泉州晋江人。父亲吕璹做过漳浦令，见县处山林蔽翳之间，百姓苦于瘴雾蛇虎之害，教民焚燎而耕，祸害渐止，官终光禄卿。惠卿进士出身，任真州推官，秩满入都时见王安石，两人谈论经义，意多相合，遂定交。王安石对神宗说，惠卿之贤岂止是今人，虽前世儒者也未必比得上。熙宁二年（1069），朝廷设置制置三司条例司，王安石荐惠卿任检详文字，事无大小必与他商议，建请奏章都出自他手。《宋史·曾布传》记曾布与惠卿共同参与创立青苗、助役、保甲、农田诸法。惠卿又判司农寺，后来与王雱同修《三经新义》。司马光曾谏神宗，说惠卿憸巧非佳士，用心不正，又贻书安石，称谄谀之士一旦失势，必将卖公自售；安石不以为然。

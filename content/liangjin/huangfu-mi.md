@@ -37,6 +37,7 @@ experiences:
       - work: 晋书
         part: 卷051·皇甫谧
         kind: classic
+    personalActivity: true
   - id: taishi
     label: 泰始受禅，同命之士毕至，谧独以疾不至
     year: 265
@@ -47,6 +48,7 @@ experiences:
       - work: 晋书
         part: 卷051·皇甫谧
         kind: classic
+    personalActivity: true
   - id: jie-shu
     label: 自表就帝借书，帝送一车
     yearAccuracy: unknown
@@ -65,6 +67,7 @@ experiences:
       - work: 晋书
         part: 卷051·皇甫谧
         kind: classic
+    personalActivity: true
   - id: zu
     label: 作《笃终》制薄葬；太康三年卒
     year: 282

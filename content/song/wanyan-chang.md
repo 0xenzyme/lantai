@@ -49,6 +49,7 @@ experiences:
       - work: 金史
         part: 卷七十七·列传第十五·昌传
         kind: classic
+    personalActivity: true
   - id: chang-po-song-yuqi
     label: 天会四年复伐宋，破宋兵于杞，克拱州下亳州
     year: 1126
@@ -61,6 +62,7 @@ experiences:
       - work: 金史
         part: 卷三·本纪第三·太宗纪
         kind: classic
+    personalActivity: true
   - id: chang-shandong-liuyu
     label: 徇地山东，刘豫以济南府降，镇抚东平
     year: 1129
@@ -73,6 +75,7 @@ experiences:
       - work: 金史
         part: 卷七十七·列传第十五·刘豫传
         kind: classic
+    personalActivity: true
   - id: chang-huadi-yusong
     label: 倡议以河南、陕西地与宋
     year: 1138
@@ -85,6 +88,7 @@ experiences:
       - work: 金史
         part: 卷四·本纪第四·熙宗纪
         kind: classic
+    personalActivity: true
   - id: chang-zhu-qizhou
     label: 谋反事泄，南走追杀于祁州
     year: 1139
@@ -97,6 +101,7 @@ experiences:
       - work: 金史
         part: 卷四·本纪第四·熙宗纪
         kind: classic
+    personalActivity: true
 ---
 
 完颜昌，本名挞懒，金穆宗盈歌之子，太祖从弟，金初经略奚地、山东方面的大将。宗翰袭辽主于鸳鸯泺，辽都统马哥奔捣里，挞懒收其群牧；宗翰使挞懒追击之，不及，获辽枢密使得里底及其子磨哥、那野以还。太祖自将袭辽主于大鱼泺，留辎重于草泺，使挞懒、牙卯守之。奚路兵官浑黜不能安辑其众，遂以挞懒为奚六路军帅镇之。久之，讨劾山速古部奚人，奚人据险战，杀且尽，速古、啜里、铁尼十三砦皆平。其后抚定奚部及分南路边界，表请设官镇守，太祖曰「依东京渤海列置千户、谋克」；又请以遥辇九营为九猛安，上以夺邻有功使挞懒领四猛安。挞懒与刘彦宗举萧公翊为兴中尹，郡府各以契丹、汉官摄治，上皆从之。

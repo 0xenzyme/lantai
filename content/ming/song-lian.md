@@ -89,6 +89,7 @@ experiences:
       - work: 明史
         part: 卷128·列传第十六 宋濂
         kind: classic
+    personalActivity: true
   - id: zongcai-xiu-yuanshi
     label: 充总裁官修《元史》
     year: 1369
@@ -101,6 +102,7 @@ experiences:
       - work: 明史
         part: 卷128·列传第十六 宋濂
         kind: classic
+    personalActivity: true
   - id: jin-chengzhi-zhishi
     label: 进学士承旨，明年致仕
     year: 1376
@@ -114,6 +116,7 @@ experiences:
       - work: 明史
         part: 卷128·列传第十六 宋濂
         kind: classic
+    personalActivity: true
   - id: shen-maozhou
     label: 长孙慎坐胡惟庸党，安置茂州
     year: 1380
@@ -124,6 +127,7 @@ experiences:
       - work: 明史
         part: 卷128·列传第十六 宋濂
         kind: classic
+    personalActivity: true
   - id: zuyukui
     label: 谪迁道中卒于夔
     year: 1381

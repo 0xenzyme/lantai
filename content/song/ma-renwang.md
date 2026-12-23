@@ -41,6 +41,7 @@ experiences:
       - work: 辽史
         part: 卷105·列传第三十五·能吏·马人望
         kind: classic
+    personalActivity: true
   - id: canzhi-zhengshi
     label: 天庆三年十二月拜参知政事
     year: 1113
@@ -53,6 +54,7 @@ experiences:
       - work: 辽史
         part: 卷105·列传第三十五·能吏·马人望
         kind: classic
+    personalActivity: true
   - id: bai-nanyuan-shumishi
     label: 天祚手书宣马宣徽，拜南院枢密使
     year: 1114

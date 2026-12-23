@@ -50,6 +50,7 @@ experiences:
       - work: 史记
         part: 项羽本纪
         kind: classic
+    personalActivity: true
   - id: fen-wang-shangjun
     label: 项羽立为翟王，王上郡
     year: -206
@@ -63,6 +64,7 @@ experiences:
       - work: 史记
         part: 高祖本纪
         kind: classic
+    personalActivity: true
   - id: jiang-han-fu-chu
     label: 以翟地降汉，彭城战后复降楚
     year: -205

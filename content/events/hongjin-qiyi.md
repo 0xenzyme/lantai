@@ -11,6 +11,8 @@ year: 1351
 yearAccuracy: exact
 yearNote: 至正十一年五月起于颍州。徐寿辉同年十月称天完。
 place: 颍州
+placeIds:
+  - yingzhou
 polity:
   - yuan
 people:

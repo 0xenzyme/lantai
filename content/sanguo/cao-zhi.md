@@ -154,6 +154,7 @@ experiences:
       - work: 资治通鉴
         part: 卷六十六·汉纪五十八
         kind: classic
+    personalActivity: true
   - id: wei-taizi
     label: 建安二十二年丕为魏太子
     year: 217
@@ -169,6 +170,7 @@ experiences:
       - work: 资治通鉴
         part: 卷六十八·汉纪六十
         kind: classic
+    personalActivity: true
   - id: zui-bu-shou-ming
     label: 建安二十四年醉不能受命
     year: 219
@@ -181,6 +183,7 @@ experiences:
       - work: 资治通鉴
         part: 卷六十八·汉纪六十
         kind: classic
+    personalActivity: true
   - id: anxiang-hou
     label: 黄初二年贬安乡侯
     year: 221
@@ -193,6 +196,7 @@ experiences:
       - work: 资治通鉴
         part: 卷六十九·魏纪一
         kind: classic
+    personalActivity: true
   - id: chen-wang-hong
     label: 太和六年封陈王，十一月庚寅薨
     year: 232

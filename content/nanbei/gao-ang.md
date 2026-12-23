@@ -39,6 +39,7 @@ experiences:
       - work: 北齐书
         part: 高昂传
         kind: classic
+    personalActivity: true
   - id: gao-ang-qianfeng
     label: 武帝西奔为前驱
     year: 532
@@ -49,6 +50,7 @@ experiences:
       - work: 北齐书
         part: 高昂传
         kind: classic
+    personalActivity: true
   - id: heqiao-zhizhan
     label: 河桥之战
     yearAccuracy: unknown

@@ -51,6 +51,7 @@ experiences:
       - work: 汉书
         part: 卷088·儒林传
         kind: classic
+    personalActivity: true
   - id: xi-duling
     personalActivity: true
     label: 汉兴以齐田徙杜陵，号杜田生

@@ -43,6 +43,7 @@ experiences:
       - work: 春秋左傳正義
         part: 襄公十有四年
         kind: classic
+    personalActivity: true
   - id: remonstrance-on-restoration
     label: 献公复位责问，大叔仪出关
     year: -547
@@ -52,6 +53,7 @@ experiences:
       - work: 春秋左傳正義
         part: 襄公二十有六年
         kind: classic
+    personalActivity: true
   - id: recommended-as-minister
     label: 免余让卿，献公任大叔仪为卿
     year: -546
@@ -61,6 +63,7 @@ experiences:
       - work: 春秋左傳正義
         part: 襄公二十有七年
         kind: classic
+    personalActivity: true
   - id: debates-fortifying-qi
     label: 与郑子大叔谈论晋为杞筑城
     year: -544

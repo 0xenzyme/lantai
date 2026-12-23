@@ -42,6 +42,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
   - id: sent-to-qin-for-prince-yong
     label: 与士会奉命赴秦迎公子雍
     year: -621
@@ -57,6 +58,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
   - id: flees-to-qin-after-linghu
     label: 晋改立灵公，先蔑出奔秦国
     year: -620

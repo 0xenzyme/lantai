@@ -67,6 +67,7 @@ experiences:
       - work: 滇考
         part: 卷上·大理国·素真
         kind: classic
+    personalActivity: true
   - id: reign-end-suxing-succeeds
     label: 卒（一作禅位为僧），孙素兴嗣立
     year: 1041

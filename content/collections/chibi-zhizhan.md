@@ -81,6 +81,7 @@ views:
   - timeline
   - relations
   - events
+  - works
 defaultView: overview
 sources:
   - work: 三国志

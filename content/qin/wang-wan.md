@@ -37,6 +37,7 @@ experiences:
       - work: 史记
         part: 秦始皇本纪
         kind: classic
+    personalActivity: true
   - id: qing-li-zhuzi
     label: 请立诸子，为李斯郡县之议所驳
     year: -221
@@ -46,6 +47,7 @@ experiences:
       - work: 史记
         part: 秦始皇本纪
         kind: classic
+    personalActivity: true
   - id: langya-congxing
     label: 始皇东巡，以丞相从行琅邪刻石
     year: -219

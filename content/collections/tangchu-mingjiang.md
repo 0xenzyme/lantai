@@ -70,6 +70,7 @@ views:
   - timeline
   - relations
   - events
+  - works
 defaultView: overview
 sources:
   - work: 旧唐书

@@ -140,6 +140,7 @@ experiences:
       - work: 旧唐书
         part: 王维传
         kind: classic
+    personalActivity: true
   - id: chusa-liangzhou
     label: 出塞河西监察节度，孤烟落日写塞上雄奇
     year: 737
@@ -151,6 +152,7 @@ experiences:
       - work: 旧唐书
         part: 王维传
         kind: classic
+    personalActivity: true
   - id: ningbi-chi-shi
     label: 沦陷长安幽禁普施寺，赋凝碧池诗明心节
     year: 756
@@ -161,6 +163,7 @@ experiences:
       - work: 旧唐书
         part: 王维传
         kind: classic
+    personalActivity: true
   - id: wangchuan-chanji
     label: 归隐辋川优游禅林，进尚书右丞令终
     year: 758
@@ -172,6 +175,7 @@ experiences:
       - work: 旧唐书
         part: 王维传
         kind: classic
+    personalActivity: true
 ---
 
 河东蒲州人，祖籍太原祁县，字摩诘。王维出身河东王氏望族，生而聪慧异常，九岁即工辞章，兼擅草隶书法与琵琶弦乐。十五岁游历京师，以卓越之文华才气震动公卿士大夫，宁王、薛王皆待之如师友。相传王维早年得岐王引荐，在玉真公主席前弹奏一曲《郁轮袍》，音律清婉哀怨，满座为之动容，遂于开元九年（721）状元及第，释褐授太乐丞。然未几因手下乐工私舞黄狮子受累贬济州司仓参军，初涉仕途即遭挫折，遂渐萌出世超然之志。

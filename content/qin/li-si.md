@@ -68,6 +68,7 @@ experiences:
       - work: 史记
         part: 卷087·李斯列传
         kind: classic
+    personalActivity: true
   - id: junxian-zhi
     label: 废分封，行郡县
     yearAccuracy: unknown
@@ -101,6 +102,7 @@ experiences:
       - work: 史记
         part: 卷088·蒙恬列传
         kind: classic
+    personalActivity: true
   - id: ju-wuxing
     label: 二世二年具五刑，腰斩咸阳
     year: -208
@@ -110,6 +112,7 @@ experiences:
       - work: 史记
         part: 卷087·李斯列传
         kind: classic
+    personalActivity: true
 ---
 
 李斯是楚上蔡人，年少时为郡小吏。他在吏舍厕所中见鼠食不洁之物，近人犬则数惊恐；入仓又见鼠食积粟、居大庑之下而无人犬之忧，于是叹道：「人之贤不肖譬如鼠矣，在所自处耳！」因此从荀卿学帝王之术。学成后，他判断楚王不足事、六国皆弱而无可建功，决意西入秦，临行对荀卿说「得时无怠」，以为万乘争时、布衣驰骛正当其时。他到秦时正值庄襄王卒，求为秦相文信侯吕不韦舍人，吕不韦贤之，任以为郎，李斯因以得见秦王。

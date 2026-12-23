@@ -12,6 +12,8 @@ year: 1140
 yearAccuracy: exact
 yearNote: 绍兴十年五月壬寅围城，六月壬子大败，乙卯围解。
 place: 顺昌
+placeIds:
+  - yingzhou
 belligerents:
   - song
   - jin-chao

@@ -37,6 +37,7 @@ experiences:
       - work: 資治通鑑
         part: 卷004
         kind: classic
+    personalActivity: true
   - id: lu-reject-qin
     label: 在邯郸反对尊秦为帝
     year: -258
@@ -49,6 +50,7 @@ experiences:
       - work: 資治通鑑
         part: 卷005
         kind: classic
+    personalActivity: true
   - id: lu-liaocheng
     label: 书谕聊城燕将后隐海上
     year: -250

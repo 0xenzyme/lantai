@@ -111,6 +111,7 @@ experiences:
       - work: 新唐书
         part: 卷201·列传第一百二十六 文艺上 杜甫
         kind: classic
+    personalActivity: true
   - id: geshu-mufu
     label: 入哥舒翰河西幕府，纵笔燕塞作燕歌行
     year: 754
@@ -128,6 +129,7 @@ experiences:
       - work: 旧唐书
         part: 卷38·志第十八 地理一
         kind: classic
+    personalActivity: true
   - id: tongguan-bishi
     label: 潼关陷落驰奔行在，直陈实情拜谏议大夫
     year: 756
@@ -141,6 +143,7 @@ experiences:
       - work: 资治通鉴
         part: 卷二百一十八
         kind: classic
+    personalActivity: true
   - id: jiannan-fangbo
     label: 统兵出镇剑南节度，有唐诗人封侯第一
     year: 761

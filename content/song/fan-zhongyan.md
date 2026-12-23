@@ -73,6 +73,7 @@ experiences:
       - work: 宋史
         part: 卷三百一十四·列传第七十三·范仲淹
         kind: classic
+    personalActivity: true
   - id: baiguantu-bianzhe
     label: 景祐三年进百官图指陈时弊，坐落职贬知饶州一黜愈光
     year: 1036
@@ -83,6 +84,7 @@ experiences:
       - work: 续资治通鉴长编
         part: 卷一百一十八
         kind: classic
+    personalActivity: true
   - id: qingli-songxia-zhanzheng
     label: 康定庆历间帅陕西知延州，修城兴屯使西贼破胆不敢犯
     yearAccuracy: unknown
@@ -120,6 +122,7 @@ experiences:
       - work: 宋史
         part: 卷三百一十四·列传第七十三·范仲淹
         kind: classic
+    personalActivity: true
 ---
 
 范仲淹字希文，吴县（祖籍邠州）人。两岁而孤，母谢氏贫无所依，改嫁长山朱氏。仲淹少年知家世，辞母赴应天府书院苦读，每日煮粟米二升，待凝固后以刀画四块，早晚取二块拌断齑咸菜食之，三年不解衣就寝。大中祥符八年（1015）进士及第，始迎母归养。初仕任秘阁校理，天圣年间因谏刘太后还政忤旨出通判河中府；明道年间因反对废郭皇后再次遭贬；景祐三年（1036）知开封府，向仁宗进献《百官图》指陈宰相吕夷简用人私弊，又因“越职言事”落职贬知饶州。屡遭贬黜而志节愈坚，士林公推为清流领袖，誉之“一黜愈光”。

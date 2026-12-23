@@ -40,6 +40,7 @@ experiences:
       - work: 资治通鉴
         part: 卷114·晋纪三十六·义熙二年
         kind: classic
+    personalActivity: true
   - id: yangwu-defeat-407
     label: 阳武败于赫连勃勃，徙民致乱
     year: 407
@@ -53,6 +54,7 @@ experiences:
       - work: 晋书
         part: 载记第二十六·秃发傉檀
         kind: classic
+    personalActivity: true
   - id: qiongquan-defeat-410
     label: 穷泉大败于沮渠蒙逊
     year: 410
@@ -63,6 +65,7 @@ experiences:
       - work: 资治通鉴
         part: 卷115·晋纪三十七·义熙六年
         kind: classic
+    personalActivity: true
   - id: ledou-fall-414
     label: 西征乙弗，乐都陷于炽磐
     year: 414

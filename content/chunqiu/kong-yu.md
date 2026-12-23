@@ -38,6 +38,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷54
         kind: classic
+    personalActivity: true
   - id: kongyu-jin
     label: 与齐、鲜虞伐晋
     year: -494
@@ -47,6 +48,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷57
         kind: classic
+    personalActivity: true
   - id: kongyu-kongzi
     label: 向孔子问兵
     year: -484

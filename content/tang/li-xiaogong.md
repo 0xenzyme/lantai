@@ -52,6 +52,7 @@ experiences:
       - work: 资治通鉴
         part: 卷189·唐纪
         kind: classic
+    personalActivity: true
   - id: li-xiaogong-liangshan
     label: 统军攻破梁山诸营
     year: 624
@@ -65,6 +66,7 @@ experiences:
       - work: 资治通鉴
         part: 卷190·唐纪
         kind: classic
+    personalActivity: true
   - id: li-xiaogong-hejian
     label: 由赵郡王改封河间郡王
     year: 637
@@ -77,6 +79,7 @@ experiences:
       - work: 旧唐书
         part: 卷3·太宗本纪下
         kind: classic
+    personalActivity: true
 ---
 
 李孝恭是唐宗室，襄武王李琛之弟。李渊占领长安后，派他从金州入巴蜀招抚诸州，先后有三十余州归附。击破朱粲后，诸将要杀俘，他认为东面还有许多城镇未下，若使人知道投降也不能活，往后便无人肯降，因而释放俘虏。

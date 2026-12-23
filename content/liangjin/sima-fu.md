@@ -31,6 +31,7 @@ experiences:
       - work: 晋书
         part: 卷037·安平献王孚
         kind: classic
+    personalActivity: true
   - id: yuzhuge-ge-xincheng
     label: 督诸军二十万御诸葛恪围新城
     year: 253
@@ -44,6 +45,7 @@ experiences:
       - work: 晋书
         part: 卷037·安平献王孚
         kind: classic
+    personalActivity: true
   - id: taoxi-xizhen-guanzhong
     label: 西镇关中统诸军御姜维
     year: 255
@@ -57,6 +59,7 @@ experiences:
       - work: 资治通鉴
         part: 卷076·魏纪八·正元二年
         kind: classic
+    personalActivity: true
   - id: zhen-gaoxiang-gong
     label: 枕高贵乡公尸于股痛哭
     year: 260
@@ -70,6 +73,7 @@ experiences:
       - work: 资治通鉴
         part: 卷077·魏纪九·甘露五年
         kind: classic
+    personalActivity: true
   - id: taishi-8-hong
     label: 泰始八年薨，遗令素棺单椁
     year: 272

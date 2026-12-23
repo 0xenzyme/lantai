@@ -46,6 +46,7 @@ experiences:
       - work: 史记
         part: 卷095·樊郦滕灌列传
         kind: classic
+    personalActivity: true
   - id: hongmen-yan
     label: 鸿门持盾闯帐，斥项羽救沛公
     yearAccuracy: unknown
@@ -65,6 +66,7 @@ experiences:
       - work: 史记
         part: 卷095·樊郦滕灌列传
         kind: classic
+    personalActivity: true
   - id: pai-ta-jian
     label: 高祖病中排闼直入，谏不见群臣
     year: -196
@@ -75,6 +77,7 @@ experiences:
       - work: 史记
         part: 卷095·樊郦滕灌列传
         kind: classic
+    personalActivity: true
   - id: fan-kuai-zu
     label: 高祖使陈平斩哙，吕后释之，惠帝六年卒
     year: -189

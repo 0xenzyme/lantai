@@ -86,6 +86,7 @@ experiences:
       - work: 宋史
         part: 卷四百零一·辛弃疾传
         kind: classic
+    personalActivity: true
   - id: meiqin-shilun
     label: 隆兴乾道间进《美芹十论》《九议》，极言北伐抗金方略
     year: 1165
@@ -96,6 +97,7 @@ experiences:
       - work: 宋史
         part: 卷四百零一·辛弃疾传
         kind: classic
+    personalActivity: true
   - id: chuangjian-feihujun
     label: 淳熙七年任湖南安抚使创建飞虎军，威震湖湘旋遭忌弹劾
     year: 1180
@@ -106,6 +108,7 @@ experiences:
       - work: 宋史
         part: 卷四百零一·辛弃疾传
         kind: classic
+    personalActivity: true
   - id: daihu-piaoquan
     label: 退居上饶带湖与铅山瓢泉近二十年，写就大批稼轩名篇
     year: 1181
@@ -116,6 +119,7 @@ experiences:
       - work: 宋史
         part: 卷四百零一·辛弃疾传
         kind: classic
+    personalActivity: true
   - id: zhenjiang-hongshi
     label: 嘉泰开禧间起知镇江府备战北伐，开禧三年大呼杀贼而逝
     year: 1204
@@ -126,6 +130,7 @@ experiences:
       - work: 宋史
         part: 卷四百零一·辛弃疾传
         kind: classic
+    personalActivity: true
 ---
 
 辛弃疾字幼安，齐州历城人。出生时山东已沦为金土，祖父辛赞虽仕金而常导以恢复之志，令其遍览山川形势。绍兴三十一年（1161）金主完颜亮南侵，年仅二十二岁之辛弃疾聚集两千余义士起兵抗金，归附济南耿京义军任掌书记。次年，辛弃疾奉命南下联络宋廷归附，途中闻叛将张安国杀耿京降金，弃疾大怒，率领五十名精锐骑兵直闯五万金军大营，于众将饮宴之中生擒张安国，策马昼夜狂奔千里押至建康行在斩首，南宋朝野莫不震骇其胆略。

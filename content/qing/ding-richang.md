@@ -30,6 +30,7 @@ experiences:
       - work: 清史稿
         part: 卷448·丁日昌传
         kind: classic
+    personalActivity: true
   - id: ding-richang-susong-taidao
     label: 江宁既下除苏松太道、调两淮盐运使
     year: 1864
@@ -40,6 +41,7 @@ experiences:
       - work: 清史稿
         part: 卷448·丁日昌传
         kind: classic
+    personalActivity: true
   - id: ding-richang-jiangsu-xunfu
     label: 擢江苏布政使授巡抚、整饬庶政
     year: 1867
@@ -49,6 +51,7 @@ experiences:
       - work: 清史稿
         part: 卷448·丁日昌传
         kind: classic
+    personalActivity: true
   - id: ding-richang-tiaoshang-liushi
     label: 条上六事、遭忧归
     year: 1869
@@ -58,6 +61,7 @@ experiences:
       - work: 清史稿
         part: 卷448·丁日昌传
         kind: classic
+    personalActivity: true
   - id: ding-richang-fujian-xunfu-chuanzheng
     label: 起授福建巡抚兼督船政、力疾渡台
     year: 1875
@@ -67,6 +71,7 @@ experiences:
       - work: 清史稿
         part: 卷448·丁日昌传
         kind: classic
+    personalActivity: true
   - id: ding-richang-wushishan-jiaoan
     label: 赴福州理乌石山教案
     year: 1878
@@ -76,6 +81,7 @@ experiences:
       - work: 清史稿
         part: 卷448·丁日昌传
         kind: classic
+    personalActivity: true
 ---
 
 丁日昌，字禹生，广东丰顺人，以廪贡生办理乡团，多次击退潮州寇乱，后被选为琼州府学训导。因战功叙任知县，补江西万安，善于审断案件；后因吉安失守而被罢免。他进入曾国藩幕府后复官，李鸿章在上海治军时命他主持机器局，积功升至知府。江宁攻克后，他任苏松太道，李鸿章倚重他处理外交；遇到棘手事务，他常从容应对。随后调两淮盐运使，整顿私盐、纠察贪吏、疏通运道，盐课收入很快增加。

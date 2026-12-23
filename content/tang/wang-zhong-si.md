@@ -36,6 +36,7 @@ experiences:
       - work: 旧唐书
         part: 王忠嗣传
         kind: classic
+    personalActivity: true
   - id: wang-zhong-si-sizhen
     label: 佩四将印总控边镇
     year: 746
@@ -46,6 +47,7 @@ experiences:
       - work: 旧唐书
         part: 王忠嗣传
         kind: classic
+    personalActivity: true
   - id: wang-zhong-si-shibao
     label: 疏谏石堡城用兵
     year: 747
@@ -56,6 +58,7 @@ experiences:
       - work: 旧唐书
         part: 王忠嗣传
         kind: classic
+    personalActivity: true
 ---
 
 王忠嗣，太原祁人，家居华州郑县。父亲王海宾任太子右卫率，以骁勇闻名；开元二年对吐蕃作战，王海宾在渭州西界武阶驿苦战获胜；诸将嫉妒其功、按兵不救，他以众寡不敌战死于武阶驿。玄宗闻讯怜惜，诏赠左金吾大将军。九岁的王忠嗣原名训，因父亲死于王事获起复并赐名，长期养在禁中，与肃宗相伴长大。玄宗曾与他论兵，认为他应对出众，预言他日后必为良将。

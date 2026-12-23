@@ -31,6 +31,7 @@ experiences:
       - work: 晋书
         part: 卷051·列传第二十一·束皙
         kind: classic
+    personalActivity: true
   - id: nong-yi
     label: 上议广农，论三魏牧地与徙还西州
     yearAccuracy: unknown
@@ -52,6 +53,7 @@ experiences:
       - work: 晋书
         part: 卷004·惠帝纪·元康元年
         kind: classic
+    personalActivity: true
   - id: ke-dou
     label: 辨嵩山科斗文竹简
     yearAccuracy: unknown

@@ -34,6 +34,7 @@ experiences:
       - work: 元史
         part: 后妃二
         kind: classic
+    personalActivity: true
   - id: da-de-ce-feng
     label: 大德授册宝
     year: 1299
@@ -44,6 +45,7 @@ experiences:
       - work: 元史
         part: 后妃二
         kind: classic
+    personalActivity: true
   - id: fei-hou-dong-an
     label: 谋立失败废居赐死
     year: 1307

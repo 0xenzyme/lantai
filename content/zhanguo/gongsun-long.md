@@ -73,6 +73,7 @@ experiences:
       - work: 資治通鑑
         part: 卷003
         kind: classic
+    personalActivity: true
   - id: gslong-baima
     label: 邹衍过赵论白马非马，公孙龙遂绌
     year: -298
@@ -82,6 +83,7 @@ experiences:
       - work: 資治通鑑
         part: 卷003
         kind: classic
+    personalActivity: true
   - id: gslong-yanbing
     label: 对赵惠王论偃兵须有实
     yearAccuracy: unknown

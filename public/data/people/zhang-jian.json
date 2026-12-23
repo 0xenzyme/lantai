@@ -190,7 +190,16 @@
           "part": "卷67 党锢列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "许下",
+            "kind": "place",
+            "id": "xuxia"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -232,5 +241,19 @@
       "text": "刘表",
       "personId": "liu-biao"
     }
-  ]
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "高平",
+        "kind": "place",
+        "id": "gaoping"
+      },
+      {
+        "text": "许下",
+        "kind": "place",
+        "id": "xuxia"
+      }
+    ]
+  }
 }

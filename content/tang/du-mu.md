@@ -113,6 +113,7 @@ experiences:
       - work: 资治通鉴
         part: 卷二百四十三
         kind: classic
+    personalActivity: true
   - id: niusengru-huainan
     label: 辟淮南节度使掌书记，十年扬州梦
     year: 833
@@ -127,6 +128,7 @@ experiences:
       - work: 资治通鉴
         part: 卷二百四十四
         kind: classic
+    personalActivity: true
   - id: zui-yan-bingfa
     label: 上宰相书献策平泽潞，先已著《罪言》注《孙子》
     year: 843
@@ -143,6 +145,7 @@ experiences:
       - work: 资治通鉴
         part: 卷二百四十四
         kind: classic
+    personalActivity: true
   - id: zhongshu-sheren
     label: 迁中书舍人，病重焚稿卒于长安
     year: 852

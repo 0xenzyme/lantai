@@ -92,6 +92,7 @@ experiences:
       - work: 资治通鉴
         part: 卷二百二十四·唐纪四十
         kind: classic
+    personalActivity: true
   - id: hezhong-huiguang
     label: 兴元元年劝怀光归款，次年出狱
     year: 784
@@ -110,6 +111,7 @@ experiences:
       - work: 资治通鉴
         part: 卷二百三十二·唐纪四十八
         kind: classic
+    personalActivity: true
   - id: zhenyuan-gongju
     label: 贞元十四年掌贡，擢白居易甲科
     year: 798
@@ -128,6 +130,7 @@ experiences:
       - work: 旧唐书
         part: 列传第九十八·权德舆
         kind: classic
+    personalActivity: true
   - id: zhenyuan-baixiang
     label: 贞元十九年冬拜中书侍郎同平章事
     year: 803
@@ -146,6 +149,7 @@ experiences:
       - work: 新唐书
         part: 卷七·本纪第七·德宗顺宗
         kind: classic
+    personalActivity: true
   - id: yongzhen-chuhua
     label: 永贞元年七月罢相，十月出华州
     year: 805
@@ -161,6 +165,7 @@ experiences:
       - work: 资治通鉴
         part: 卷二百三十六·唐纪五十二
         kind: classic
+    personalActivity: true
 ---
 
 高郢字公楚，其先渤海蓚人。新唐书称自渤海徙卫州，遂为卫州人。九岁通《春秋》，工属文，著《语默赋》，诸儒称之。天宝末盗据京邑，父伯祥为好畤尉，将加极刑。本传称郢年十五，被发解衣请代，贼党义而俱释；新唐书则云尚幼，并贷之。新唐书又称宝应初及进士第。大历二年，鱼朝恩奏以庄为章敬寺。郢白衣上书，有「无寺犹可，无人其可乎？」之语，又云「陛下若节用爱人，当与夏后齐美」，不纳。后登茂才异行科，授华阴尉。以鲁不合用天子礼乐，引《公羊传》著《鲁议》，授咸阳尉。

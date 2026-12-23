@@ -39,6 +39,7 @@ experiences:
       - work: 宋书
         part: 卷063·沈演之传
         kind: classic
+    personalActivity: true
   - id: shen-yanzhi-zhongling
     label: 诏为中领军
     year: 444
@@ -48,6 +49,7 @@ experiences:
       - work: 宋书
         part: 卷063·沈演之传
         kind: classic
+    personalActivity: true
 ---
 
 沈演之字台真，吴兴武康人，家世为将，曾祖勁守金墉殉节，父叔任平蜀守涪有声名。演之年十一为刘柳所称，袭爵吉阳县侯，历嘉兴、钱唐令有政绩；丁母忧后起为司徒左西掾。元嘉中水饥，文帝遣演之与江邃巡行拯卹，开仓赈民，刑狱疑枉皆制遣之。

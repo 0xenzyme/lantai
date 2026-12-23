@@ -86,6 +86,7 @@ experiences:
       - work: 宋史
         part: 卷四百一十八·文天祥传
         kind: classic
+    personalActivity: true
   - id: wen-tianxiang-qibing
     label: 德祐元年散尽家资起兵勤王，率万人赴临安保卫社稷
     year: 1275
@@ -96,6 +97,7 @@ experiences:
       - work: 宋史
         part: 卷四百一十八·文天祥传
         kind: classic
+    personalActivity: true
   - id: linan-xiangbiao
     label: 德祐二年以右丞相兼枢密使奉命出使元营，抗辩不屈被扣
     yearAccuracy: unknown
@@ -124,6 +126,7 @@ experiences:
       - work: 宋史
         part: 卷四百一十八·文天祥传
         kind: classic
+    personalActivity: true
 ---
 
 文天祥，字宋瑞，一字履善，号文山，吉州庐陵（今江西吉安）人。宝祐四年（1256）登进士第，年仅二十岁。殿试策论时，天祥面对内忧外患直陈时弊，文辞洋洒万余言，不假草稿，主考官王应麟赞其「论事慷慨，忠君爱国之心坚如铁石」，理宗皇帝亲擢为第一，高中状元。初授承事郎、签书宁海军节度判官，历任刑部郎官、知瑞州、江西提刑等职。开庆元年（1259）蒙哥大举南侵，宦官董宋臣劝理宗迁都避难，天祥即刻上疏请斩董宋臣以安人心，后因触忤权相贾似道，屡遭排挤贬斥，然其刚介抗直、忧国忧民之气度已名动天下。

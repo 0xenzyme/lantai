@@ -13,6 +13,9 @@ dynasties:
 proponents:
   - id: zhu-yuanzhang
     role: 洪武初定内外卫所世兵之制，十四年诏天下编造赋役黄册与里甲
+opponents:
+  - id: qi-jiguang
+    role: 至浙见卫所军不习战，请召募金华、义乌兵三千人教以击刺法，由是一军特精，以募兵代卫所旧卒
 evolution:
   - era: 明洪武初年至十四年
     year: 1381
@@ -29,6 +32,9 @@ sources:
     kind: classic
   - work: 明史
     part: 卷七十七·食货志一·户口
+    kind: classic
+  - work: 明史
+    part: 卷二百十二·戚继光传
     kind: classic
 ---
 

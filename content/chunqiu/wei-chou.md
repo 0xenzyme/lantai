@@ -64,6 +64,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
   - id: relieved-of-chariot-duty-after-cao
     label: 伐曹后被撤换
     year: -632

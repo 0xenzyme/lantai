@@ -124,6 +124,7 @@ experiences:
       - work: 资治通鉴
         part: 卷191·唐纪七
         kind: classic
+    personalActivity: true
   - id: anzhou-yizhou
     label: 贬安州大都督，后转益州长史
     year: 627
@@ -143,6 +144,7 @@ experiences:
       - work: 新唐书
         part: 卷61·表第一 宰相上
         kind: classic
+    personalActivity: true
   - id: puye-shizu
     label: 奏上《氏族志》，拜尚书右仆射
     year: 638
@@ -161,6 +163,7 @@ experiences:
       - work: 资治通鉴
         part: 卷195·唐纪十一
         kind: classic
+    personalActivity: true
   - id: lingyan-tongpin
     label: 图形凌烟阁，解仆射仍知政事
     year: 643
@@ -180,6 +183,7 @@ experiences:
       - work: 资治通鉴
         part: 卷197·唐纪十三
         kind: classic
+    personalActivity: true
   - id: dingzhou-taifu
     label: 定州摄太子太傅，同掌机务
     year: 645
@@ -196,6 +200,7 @@ experiences:
       - work: 资治通鉴
         part: 卷197·唐纪十三
         kind: classic
+    personalActivity: true
 ---
 
 高俭，字士廉，渤海蓨人，新唐书本传称以字显。祖岳，北齐侍中、左仆射、太尉、清河王。父励，字敬德，北齐乐安王、尚书左仆射，隋洮州刺史。旧唐书本传记大业中为治礼郎，新唐书本传记仁寿中举文才甲科，补治礼郎。妹适隋右骁卫将军长孙晟，生无忌及女。晟卒，迎妹及甥于家，以晟女妻太宗，即文德皇后。斛斯政奔高丽，坐与交游谪朱鸢主簿，留妻鲜于氏侍母。丘和署为交趾司法书佐。钦州宁长真攻和，和欲出门迎之，士廉进说曰「长真兵势虽多，悬军远至，内离外蹙，不能持久。且城中胜兵，足以当之，奈何而欲受人所制？」和命为行军司马，逆击破之。

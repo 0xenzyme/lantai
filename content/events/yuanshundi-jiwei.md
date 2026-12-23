@@ -11,6 +11,8 @@ yearAccuracy: exact
 yearNote: 至顺四年六月，明宗子妥懽帖睦尔即位于上都，改元元统。《元史·顺帝本纪》系之明确。
 place: 上都
 placeNow: 今内蒙古锡林郭勒盟境内
+placeIds:
+  - shangdu-yuan
 polity:
   - yuan
 people:

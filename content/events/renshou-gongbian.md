@@ -11,6 +11,8 @@ yearAccuracy: exact
 yearNote: 仁寿四年（604）七月丁未隋文帝崩于仁寿宫大宝殿，本纪纪年确凿。
 place: 仁寿宫
 placeNow: 今陕西麟游
+placeIds:
+  - renshou-gong
 polity:
   - sui
 people:

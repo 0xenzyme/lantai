@@ -40,6 +40,7 @@ experiences:
       - work: 后汉书
         part: 马援列传
         kind: classic
+    personalActivity: true
   - id: longxi-taishou
     label: 陇西太守，平先零羌
     year: 35
@@ -50,6 +51,7 @@ experiences:
       - work: 后汉书
         part: 马援列传
         kind: classic
+    personalActivity: true
   - id: mayuan-jiaozhi
     label: 马援南征交趾
     yearAccuracy: unknown
@@ -71,6 +73,7 @@ experiences:
       - work: 后汉书
         part: 马援列传
         kind: classic
+    personalActivity: true
   - id: wuxi-zhanyi
     label: 请征五溪，卒于壶头
     year: 48

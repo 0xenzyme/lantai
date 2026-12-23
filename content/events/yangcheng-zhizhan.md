@@ -13,6 +13,8 @@ yearAccuracy: exact
 yearNote: 开运二年三月（通鉴卷284：三月诸军自定州北上，晋军至阳城，庚申契丹大至；癸亥晋军至白团卫村决战），公历945年3月。白团卫村在阳城境内，两名一役；辽史·太宗纪卷4亦系三月（己未追至阳城，癸亥围白团卫村）。
 place: 阳城（白团卫村）
 placeNow: 河北保定清苑一带
+placeIds:
+  - yangcheng-baituan
 belligerents:
   - hou-jin
   - liao

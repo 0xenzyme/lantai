@@ -59,6 +59,7 @@ experiences:
       - work: 后汉书
         part: 孝章帝纪
         kind: classic
+    personalActivity: true
   - id: fei-shu-xian-liang
     label: 作飞书陷梁竦
     year: 83
@@ -72,6 +73,7 @@ experiences:
       - work: 资治通鉴
         part: 卷46 汉纪三十八
         kind: classic
+    personalActivity: true
   - id: lin-chao
     label: 尊为皇太后，临朝
     year: 88
@@ -85,6 +87,7 @@ experiences:
       - work: 后汉书
         part: 孝和帝纪
         kind: classic
+    personalActivity: true
   - id: zhu-xian
     label: 窦宪坐诛，外戚倾覆
     year: 92
@@ -101,6 +104,7 @@ experiences:
       - work: 后汉书
         part: 窦融列传
         kind: classic
+    personalActivity: true
   - id: beng-zang-jingling
     label: 太后崩，议贬尊号
     year: 97

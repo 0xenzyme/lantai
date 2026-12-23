@@ -37,6 +37,7 @@ experiences:
       - work: 清史稿
         part: 卷350·邱良功传
         kind: classic
+    personalActivity: true
   - id: cq-heishuiyang-1809
     label: 渔山黑水洋合击，裂船自沉
     year: 1809

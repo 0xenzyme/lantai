@@ -106,6 +106,7 @@ experiences:
       - work: 资治通鉴
         part: 卷197·唐纪十三
         kind: classic
+    personalActivity: true
   - id: cuiwei-guming
     label: 翠微宫受顾命，草遗诏
     year: 649
@@ -119,6 +120,7 @@ experiences:
       - work: 资治通鉴
         part: 卷199·唐纪十五
         kind: classic
+    personalActivity: true
   - id: bian-tanzhou
     label: 谏立武后，左迁潭州都督
     year: 655
@@ -132,6 +134,7 @@ experiences:
       - work: 资治通鉴
         part: 卷199·唐纪十五
         kind: classic
+    personalActivity: true
   - id: aizhou-zu
     label: 贬爱州刺史，明年卒官
     year: 657

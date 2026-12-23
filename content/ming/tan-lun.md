@@ -57,6 +57,7 @@ experiences:
       - work: 明史
         part: 卷222·谭纶传
         kind: classic
+    personalActivity: true
   - id: tan-lun-zhedong
     label: 海道副使败倭浙东
     year: 1559
@@ -70,6 +71,7 @@ experiences:
       - work: 明史
         part: 卷222·谭纶传
         kind: classic
+    personalActivity: true
   - id: tan-lun-pinghai
     label: 督师复平海卫、仙游
     year: 1563
@@ -83,6 +85,7 @@ experiences:
       - work: 明史
         part: 卷212·戚继光传
         kind: classic
+    personalActivity: true
   - id: tan-lun-jizhen
     label: 督蓟辽保定，整饬边备
     year: 1567
@@ -93,6 +96,7 @@ experiences:
       - work: 明史
         part: 卷222·谭纶传
         kind: classic
+    personalActivity: true
   - id: tan-lun-death
     label: 万历五年卒于官
     year: 1577

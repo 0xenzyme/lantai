@@ -41,6 +41,7 @@ experiences:
       - work: 史记
         part: 卷121·儒林列传
         kind: classic
+    personalActivity: true
   - id: ci-shi
     label: 窦太后召问《老子》，固曰「家人言耳」，入圈刺豕
     year: -148
@@ -52,6 +53,7 @@ experiences:
       - work: 史记
         part: 卷121·儒林列传
         kind: classic
+    personalActivity: true
   - id: qinghe-fu
     label: 拜清河王太傅，久之病免
     year: -146
@@ -63,6 +65,7 @@ experiences:
       - work: 史记
         part: 卷121·儒林列传
         kind: classic
+    personalActivity: true
   - id: xianliang-zheng
     label: 武帝初以贤良征，诸儒毁其老，罢归
     year: -140

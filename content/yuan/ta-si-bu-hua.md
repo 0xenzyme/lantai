@@ -30,6 +30,7 @@ experiences:
       - work: 元史
         part: 卷022
         kind: classic
+    personalActivity: true
   - id: ta-si-bu-hua-chancellor
     label: 进中书右丞相
     year: 1308

@@ -29,6 +29,7 @@ experiences:
       - work: 新唐书
         part: 卷224上·叛臣上
         kind: classic
+    personalActivity: true
   - id: yongtai-rebellion
     label: 永泰诱蕃入寇卒
     year: 765

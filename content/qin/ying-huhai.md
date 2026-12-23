@@ -43,6 +43,7 @@ experiences:
       - work: 史记
         part: 李斯列传
         kind: classic
+    personalActivity: true
   - id: shaqiu-jiaozhao
     label: 沙丘矫诏，立为太子
     year: -210
@@ -56,6 +57,7 @@ experiences:
       - work: 史记
         part: 李斯列传
         kind: classic
+    personalActivity: true
   - id: yuanian-dongxun
     label: 元年东行郡县，尽刻始皇刻石
     year: -209
@@ -66,6 +68,7 @@ experiences:
       - work: 史记
         part: 秦始皇本纪
         kind: classic
+    personalActivity: true
   - id: zhu-dachen-gongzi
     label: 诛大臣诸公子，复作阿房
     year: -209
@@ -79,6 +82,7 @@ experiences:
       - work: 史记
         part: 李斯列传
         kind: classic
+    personalActivity: true
   - id: wangyigong-zhibian
     label: 望夷宫之变
     yearAccuracy: unknown

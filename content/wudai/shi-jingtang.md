@@ -42,6 +42,7 @@ experiences:
       - work: 新五代史
         part: 卷8·晋本纪·高祖
         kind: classic
+    personalActivity: true
   - id: xian-qu-bian-zhou
     label: 为李嗣源先取汴州
     year: 926
@@ -52,6 +53,7 @@ experiences:
       - work: 新五代史
         part: 卷8·晋本纪·高祖
         kind: classic
+    personalActivity: true
   - id: tai-yuan-qi-bing
     label: 拒绝徙镇，晋阳起兵
     event: jinyang-zhiwei
@@ -92,6 +94,7 @@ experiences:
       - work: 资治通鉴
         part: 卷282·后晋纪·天福六年十二月
         kind: classic
+    personalActivity: true
 ---
 
 石敬瑭生在太原，父亲已在李克用等人的军中任职。他早年受李嗣源赏识，娶其女，久在李嗣源帐下。后唐尚未建立时，李存勖与梁军争河北，在清平突遇梁将刘鄩，列阵未成，石敬瑭以十余骑横槊突击，把人马接回。胡柳作战时，晋军前锋周德威战死，他又随李嗣源反击梁兵。在这一阶段，石敬瑭主要以骑将立功。他和日后君临后唐的李嗣源之间，也由此形成婚姻与军职两层联系。

@@ -39,6 +39,7 @@ experiences:
       - work: 宋书
         part: 少帝纪
         kind: classic
+    personalActivity: true
   - id: liu-yifu-feidi
     label: 景平废立
     year: 424
@@ -49,6 +50,7 @@ experiences:
       - work: 宋书
         part: 少帝纪
         kind: classic
+    personalActivity: true
   - id: liu-yifu-jinchang
     label: 金昌遇弑
     year: 424

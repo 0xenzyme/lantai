@@ -64,6 +64,7 @@ experiences:
       - work: 资治通鉴
         part: 卷六十三
         kind: classic
+    personalActivity: true
   - id: xiangshui-huajie
     label: 益阳相拒
     yearAccuracy: unknown
@@ -92,6 +93,7 @@ experiences:
       - work: 资治通鉴
         part: 卷六十八
         kind: classic
+    personalActivity: true
   - id: fancheng-zhizhan
     label: 樊城攻曹仁
     yearAccuracy: unknown

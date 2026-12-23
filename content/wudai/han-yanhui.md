@@ -48,6 +48,7 @@ experiences:
       - work: 辽史
         part: 卷2·太祖本纪下
         kind: classic
+    personalActivity: true
   - id: hedong-celi
     label: 为河东使者定册礼
     year: 951
@@ -57,6 +58,7 @@ experiences:
       - work: 辽史
         part: 卷74·韩延徽传
         kind: classic
+    personalActivity: true
   - id: yingli-gaozhong
     label: 致仕后卒，归葬幽州
     year: 959

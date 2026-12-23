@@ -72,6 +72,7 @@ experiences:
       - work: 史記
         part: 晉世家
         kind: classic
+    personalActivity: true
   - id: escapes-duke-lings-ambush
     label: 晋灵公设伏，赵盾脱身
     year: -607
@@ -81,6 +82,7 @@ experiences:
       - work: 春秋左傳正義
         part: 宣公二年
         kind: classic
+    personalActivity: true
   - id: returns-after-duke-lings-death
     label: 灵公遇弑后返晋，遣赵穿迎立成公
     year: -607

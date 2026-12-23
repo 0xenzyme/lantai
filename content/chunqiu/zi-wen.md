@@ -32,6 +32,7 @@ experiences:
       - work: 春秋左傳正義
         part: 莊公三十年
         kind: classic
+    personalActivity: true
   - id: drills-army-at-kui
     label: 在睽练兵而未施刑
     year: -633

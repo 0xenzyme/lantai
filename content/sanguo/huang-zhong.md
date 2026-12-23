@@ -78,6 +78,7 @@ experiences:
       - work: 资治通鉴
         part: 卷六十六
         kind: classic
+    personalActivity: true
   - id: taolu
     label: 拜讨虏将军
     year: 214
@@ -91,6 +92,7 @@ experiences:
       - work: 资治通鉴
         part: 卷六十七
         kind: classic
+    personalActivity: true
   - id: hanzhong-zhizhan
     label: 定军山斩夏侯渊
     yearAccuracy: unknown
@@ -122,6 +124,7 @@ experiences:
       - work: 资治通鉴
         part: 卷六十八
         kind: classic
+    personalActivity: true
 ---
 
 黄忠字汉升，南阳人。荆州牧刘表以为中郎将，与表从子磐共守长沙攸县。及曹公克荆州，假行裨将军，仍就故任，统属长沙守韩玄。先主南定诸郡，忠遂委质，随从入蜀。本传不载生年。

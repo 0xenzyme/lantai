@@ -45,6 +45,7 @@ experiences:
       - work: 资治通鉴
         part: 卷一百八十一至一百八十四
         kind: classic
+    personalActivity: true
   - id: liaodong-shouzheng
     label: 首征辽东沃沮道，败绩平壤，白石山破围
     year: 612
@@ -58,6 +59,7 @@ experiences:
       - work: 资治通鉴
         part: 卷一百八十一至一百八十四
         kind: classic
+    personalActivity: true
   - id: dongbei-dashi-huaiyuan
     label: 东北道大使行燕郡太守，镇怀远
     year: 613
@@ -69,6 +71,7 @@ experiences:
       - work: 隋书
         part: 卷六十五·列传第三十 薛世雄
         kind: classic
+    personalActivity: true
   - id: zuoyuwei-dajiangjun-liushou
     label: 迁左御卫大将军，领涿郡留守
     year: 614
@@ -80,6 +83,7 @@ experiences:
       - work: 隋书
         part: 卷六十五·列传第三十 薛世雄
         kind: classic
+    personalActivity: true
   - id: hejian-dabai
     label: 讨李密军次河间，遭窦建德夜袭，惭恚发病卒
     year: 617

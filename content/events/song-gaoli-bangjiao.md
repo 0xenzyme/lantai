@@ -10,6 +10,8 @@ importance: 2
 year: 1071
 yearAccuracy: exact
 place: 登州
+placeIds:
+  - dengzhou
 polity:
   - song
   - gaoli

@@ -62,6 +62,7 @@ experiences:
       - work: 后汉书
         part: 宦者列传·蔡伦
         kind: classic
+    personalActivity: true
   - id: shangfang-jianzuo
     label: 永元九年监作秘剑器械
     year: 97
@@ -72,6 +73,7 @@ experiences:
       - work: 后汉书
         part: 宦者列传·蔡伦
         kind: classic
+    personalActivity: true
   - id: cailun-zhizao
     label: 奏上蔡侯纸
     event: cailun-zhizao
@@ -106,6 +108,7 @@ experiences:
       - work: 后汉书
         part: 宦者列传·蔡伦
         kind: classic
+    personalActivity: true
   - id: jian-guang-zhi-si
     label: 建光元年饮药死
     year: 121
@@ -119,6 +122,7 @@ experiences:
       - work: 资治通鉴
         part: 卷050·汉纪四十二
         kind: classic
+    personalActivity: true
 ---
 
 蔡伦字敬仲，桂阳人。永平末年，他「始给事宫掖」，建初年间任小黄门，和帝即位后转中常侍，「豫参帷幄」。他「有才学，尽心敦慎，数犯严颜，匡弼得失」，每逢休沐，「辄闭门绝宾，暴体田野」。建初七年（82），章帝废太子刘庆为清河王，窦皇后谋陷庆母宋贵人，遂出宋贵人姊妹置丙舍，「使小黄门蔡伦案之」，二贵人皆饮药自杀。「伦初受窦后讽旨」，这桩冤案成了他多年后招祸的根由。

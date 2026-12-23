@@ -54,6 +54,7 @@ experiences:
       - work: 资治通鉴
         part: 卷045·汉纪三十七
         kind: classic
+    personalActivity: true
   - id: qian-taipu
     label: 迁太仆
     year: 83
@@ -64,6 +65,7 @@ experiences:
       - work: 后汉书
         part: 卷45·袁安传
         kind: classic
+    personalActivity: true
   - id: wei-sangong
     label: 拜司空，进司徒
     year: 86
@@ -77,6 +79,7 @@ experiences:
       - work: 后汉书
         part: 卷45·袁安传
         kind: classic
+    personalActivity: true
   - id: jian-beizheng
     label: 谏止窦宪北征
     year: 89
@@ -90,6 +93,7 @@ experiences:
       - work: 后汉书
         part: 卷45·袁安传
         kind: classic
+    personalActivity: true
   - id: fengshi-beidanyu
     label: 独上封事争立北单于
     year: 91
@@ -103,6 +107,7 @@ experiences:
       - work: 资治通鉴
         part: 卷047·汉纪三十九
         kind: classic
+    personalActivity: true
 ---
 
 袁安字邵公，汝南汝阳人。祖父袁良习孟氏《易》，平帝时举明经，为太子舍人，建武初官至成武令。安少传良学，为人严重有威，见敬于州里。初为县功曹，奉檄诣从事，从事托他致书于令，安辞不肯受：「公事自有邮驿，私请则非功曹所持。」从事惧然而止。后举孝廉，除阴平长、任城令，所在吏人畏而爱之。

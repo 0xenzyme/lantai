@@ -37,6 +37,7 @@ experiences:
       - work: 资治通鉴
         part: 卷110·晋纪三十二·隆安二年
         kind: classic
+    personalActivity: true
   - id: yuanxing1-yijiang
     label: 奉父命诣桓玄请降，玄败后奔慕容超
     year: 402
@@ -50,6 +51,7 @@ experiences:
       - work: 资治通鉴
         part: 卷112·晋纪三十四·元兴元年
         kind: classic
+    personalActivity: true
   - id: yuanxing3-huangui
     label: 闻桓玄败自燕来归，拜晋陵太守，迁江州刺史
     year: 404
@@ -63,6 +65,7 @@ experiences:
       - work: 资治通鉴
         part: 卷113·晋纪三十五·元兴三年
         kind: classic
+    personalActivity: true
   - id: yixi3-fashu
     label: 督征蜀军事伐谯纵，黄虎败还坐免官
     year: 407
@@ -76,6 +79,7 @@ experiences:
       - work: 资治通鉴
         part: 卷114·晋纪三十六·义熙三年
         kind: classic
+    personalActivity: true
   - id: yixi11-yuhai
     label: 从讨卢循后镇冀州，为司马道赐所害
     year: 415
@@ -89,6 +93,7 @@ experiences:
       - work: 资治通鉴
         part: 卷117·晋纪三十九·义熙十一年
         kind: classic
+    personalActivity: true
 ---
 
 刘敬宣字万寿，彭城人。《宋书》记他小时候跟着父亲刘牢之住在军府。刘牢之当时是辅国将军桓序的参军，桓序镇守芜湖。敬宣八岁丧母，日夜啼哭；四月八日看见众人灌佛，他也取下头上的金镜，想为亡母尽一份心，边做边哭，竟不能自止。桓序看见，回头对刘牢之说，这孩子在家是孝子，往后也会是国家的忠臣。等到成年，敬宣最早的官职是王恭的前军参军，又在会稽世子司马元显的征虏府供职。他后来随父出征以前，已先后在这两个将军幕府里做过事。

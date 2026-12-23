@@ -63,6 +63,7 @@ experiences:
       - work: 资治通鉴
         part: 卷184·隋纪
         kind: classic
+    personalActivity: true
   - id: yin-kaishan-xueju
     label: 违持久之令，兵败除名
     year: 618
@@ -79,6 +80,7 @@ experiences:
       - work: 资治通鉴
         part: 卷186·唐纪
         kind: classic
+    personalActivity: true
   - id: yin-kaishan-meiliang
     label: 与秦叔宝邀击于美良川
     year: 619
@@ -92,6 +94,7 @@ experiences:
       - work: 资治通鉴
         part: 卷188·唐纪
         kind: classic
+    personalActivity: true
 ---
 
 殷峤字开山，以字行。祖父殷不害在陈朝任司农卿，父亲殷僧首在隋朝任秘书丞，陈亡后家族迁入关中，居鄠县。殷开山擅长尺牍，仕隋任太谷长。李渊起兵，召他入大将军府为掾，让他参与机密谋议。他曾随李建成攻取西河。大军在霍邑遇隋将宋老生，前后各部还未到齐，李渊曾特意派殷开山去催后军。秦王经略渭北，用他为长史；关中各部互不相属，殷开山奉命前往招抚，随后与刘弘基渡渭，屯长安故城，击破从金光门出战的隋军。当时唐军从扶风集结而来，共有六万人。京城平定，殷开山封陈郡公，进丞相府任掾，随后任吏部侍郎。

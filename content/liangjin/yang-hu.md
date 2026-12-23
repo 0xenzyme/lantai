@@ -39,6 +39,7 @@ experiences:
       - work: 晋书
         part: 卷034·列传第四·羊祜传
         kind: classic
+    personalActivity: true
   - id: xiling-zhi-bian
     label: 西陵之役救步阐不克，坐贬平南将军
     year: 272
@@ -52,6 +53,7 @@ experiences:
       - work: 晋书
         part: 卷034·列传第四·羊祜传
         kind: classic
+    personalActivity: true
   - id: zheng-nan-da-jiangjun
     label: 进征南大将军，开府仪同三司
     year: 276
@@ -65,6 +67,7 @@ experiences:
       - work: 晋书
         part: 卷034·列传第四·羊祜传
         kind: classic
+    personalActivity: true
   - id: mianchen-fawu-er-zu
     label: 病入朝面陈伐吴，举杜预自代而卒
     year: 278

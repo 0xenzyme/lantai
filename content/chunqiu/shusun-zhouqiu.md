@@ -43,6 +43,7 @@ experiences:
       - work: 春秋左傳正義
         part: 定公十年
         kind: classic
+    personalActivity: true
   - id: razes-hou
     label: 率军拆毁郈城
     year: -498
@@ -52,6 +53,7 @@ experiences:
       - work: 春秋左傳正義
         part: 定公十有二年
         kind: classic
+    personalActivity: true
   - id: fighting-at-ailing
     label: 参与艾陵之战
     year: -484

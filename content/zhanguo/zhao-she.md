@@ -46,6 +46,7 @@ experiences:
       - work: 资治通鉴
         part: 卷005
         kind: classic
+    personalActivity: true
   - id: zhao-she-yanyu
     label: 破秦军阏与
     year: -270

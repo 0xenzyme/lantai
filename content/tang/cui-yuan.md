@@ -105,6 +105,7 @@ experiences:
       - work: 资治通鉴
         part: 卷二百十八
         kind: classic
+    personalActivity: true
   - id: zhongshu-ling
     label: 十月还京十二月拜中书令
     year: 757
@@ -122,6 +123,7 @@ experiences:
       - work: 资治通鉴
         part: 卷二百十九
         kind: classic
+    personalActivity: true
   - id: qiyong-dongdu
     label: 相州兵溃弃东都南奔
     year: 759
@@ -139,6 +141,7 @@ experiences:
       - work: 资治通鉴
         part: 卷二百二十一
         kind: classic
+    personalActivity: true
   - id: huainan-jiedu
     label: 出为淮南节度观察使
     year: 761
@@ -162,6 +165,7 @@ experiences:
       - work: 资治通鉴
         part: 卷二百二十四
         kind: classic
+    personalActivity: true
 ---
 
 崔圆，字有裕。旧唐书称清河东武城人，后魏左仆射亮之后；新唐书称贝州武城人，后魏尚书左仆射亮八世孙。父景晊，官至大理评事。圆少孤贫，志尚闳博，好读兵书，有经济宇宙之心；新唐书称志向卓迈，喜学兵家。开元中，诏搜访遗逸，以钤谋射策甲科，授执戟。自负文艺，获武职，颇不得意。京兆尹萧炅荐为会昌丞，累迁司勋员外郎。新唐书则记甲科后历京兆府参军，再由萧炅迁会昌丞。

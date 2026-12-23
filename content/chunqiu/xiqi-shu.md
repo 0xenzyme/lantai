@@ -41,6 +41,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
   - id: represents-qin-at-lu
     label: 出使鲁国，通报秦国将伐晋
     year: -615

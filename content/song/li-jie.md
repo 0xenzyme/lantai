@@ -68,6 +68,7 @@ experiences:
       - work: 宋史
         part: 卷207·艺文志
         kind: classic
+    personalActivity: true
   - id: jian-biyong
     label: 崇宁元年营建辟雍
     year: 1102

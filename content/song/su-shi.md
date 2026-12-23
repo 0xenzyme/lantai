@@ -86,6 +86,7 @@ experiences:
       - work: 宋史
         part: 卷三百三十八·列传第九十七·苏轼
         kind: classic
+    personalActivity: true
   - id: wai-ren-hangzhou
     label: 熙宁议新法不合王安石请外放，通判杭州知密州徐州湖州
     year: 1071
@@ -96,6 +97,7 @@ experiences:
       - work: 宋史
         part: 卷三百三十八·列传第九十七·苏轼
         kind: classic
+    personalActivity: true
   - id: wutai-shian
     label: 元丰二年因乌台诗案下狱百日险丧生，贬黄州躬耕东坡
     year: 1079
@@ -106,6 +108,7 @@ experiences:
       - work: 续资治通鉴长编
         part: 卷二百九十九至卷三百
         kind: classic
+    personalActivity: true
   - id: yuanyou-sudi
     label: 元祐召还翰林学士争免役法，再知杭州疏浚西湖筑苏堤
     year: 1086
@@ -116,6 +119,7 @@ experiences:
       - work: 宋史
         part: 卷三百三十八·列传第九十七·苏轼
         kind: classic
+    personalActivity: true
   - id: huizhou-danzhou
     label: 绍圣党祸再起贬惠州及海南儋州，北归病逝常州谥文忠
     year: 1094
@@ -126,6 +130,7 @@ experiences:
       - work: 宋史
         part: 卷三百三十八·列传第九十七·苏轼
         kind: classic
+    personalActivity: true
 ---
 
 苏轼字子瞻，眉州眉山人，父苏洵、弟苏辙皆以文章名世，并称“三苏”。嘉祐二年（1057）苏轼赴京参加礼部贡举，主考官欧阳修读其《刑赏忠厚之至论》大为惊绝，叹曰「读轼书，不觉汗出，快哉快哉！老夫当避此人，放出一头地」。嘉祐六年制科入三等（宋代百年罕见之高等），名动海内。治平年间还朝直史馆，神宗初王安石推行熙宁变法，苏轼上书痛陈变法急躁扰民之弊，不合于新党，遂自请外放，历任杭州通判、密州、徐州、湖州知州，在徐州筑堤抗洪，在密州作《水调歌头·明月几时有》，尽显才情与恤民之心。

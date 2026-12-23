@@ -40,6 +40,7 @@ experiences:
       - work: 辽史
         part: 卷96·列传第二十六·耶律阿思
         kind: classic
+    personalActivity: true
   - id: beiyuan-dawang
     label: 大安初为北院大王，封漆水郡王
     year: 1085
@@ -50,6 +51,7 @@ experiences:
       - work: 辽史
         part: 卷96·列传第二十六·耶律阿思
         kind: classic
+    personalActivity: true
   - id: beiyuan-shumishi
     label: 寿隆元年为北院枢密使，监修国史
     year: 1095
@@ -59,6 +61,7 @@ experiences:
       - work: 辽史
         part: 卷96·列传第二十六·耶律阿思
         kind: classic
+    personalActivity: true
   - id: shou-guming-jia-yuyue
     label: 道宗崩受顾命加于越，宽贳乙辛党
     year: 1101

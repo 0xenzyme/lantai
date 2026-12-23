@@ -75,6 +75,7 @@ views:
   - members
   - timeline
   - events
+  - works
 defaultView: overview
 sources:
   - work: 史记

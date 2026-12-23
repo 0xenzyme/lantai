@@ -12,6 +12,8 @@ year: 1134
 yearAccuracy: exact
 yearNote: 绍兴四年三月辛亥朔取胜。二月辛丑金军已犯关。四月复凤、秦、陇是胜后的收复。
 place: 仙人关
+placeIds:
+  - xianrenguan
 belligerents:
   - song
   - jin-chao

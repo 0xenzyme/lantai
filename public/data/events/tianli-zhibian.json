@@ -14,7 +14,8 @@
   "endYearAccuracy": "exact",
   "place": "大都、上都",
   "placeIds": [
-    "beijing"
+    "beijing",
+    "shangdu-yuan"
   ],
   "polity": [
     "yuan"
@@ -53,6 +54,11 @@
         "personId": "yan-tiemuer"
       },
       {
+        "text": "上都",
+        "kind": "place",
+        "id": "shangdu-yuan"
+      },
+      {
         "text": "元朝",
         "kind": "era",
         "id": "yuan"
@@ -62,6 +68,11 @@
       {
         "text": "燕铁木儿",
         "personId": "yan-tiemuer"
+      },
+      {
+        "text": "上都",
+        "kind": "place",
+        "id": "shangdu-yuan"
       }
     ]
   },

@@ -37,6 +37,7 @@ experiences:
       - work: 资治通鉴
         part: 卷006
         kind: classic
+    personalActivity: true
   - id: yue-cheng-xinliang
     label: 与庆舍破秦信梁军
     year: -256
@@ -47,6 +48,7 @@ experiences:
       - work: 史记
         part: 赵世家
         kind: classic
+    personalActivity: true
   - id: yue-cheng-wuxiang
     label: 封武襄君假相围燕
     year: -249
@@ -60,6 +62,7 @@ experiences:
       - work: 史记
         part: 乐毅列传
         kind: classic
+    personalActivity: true
   - id: yue-cheng-replace
     label: 代廉颇将而被攻走
     year: -245

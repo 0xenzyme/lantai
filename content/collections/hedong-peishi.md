@@ -72,6 +72,10 @@ relations:
   - source: pei-guangting
     target: pei-xing-jian
     type: kin
+events:
+  - pei-songzhi-zhu-sanguozhi
+  - yuanhe-huaixi
+  - yuanhe-zhongxing
 dynasties:
   - western-jin
   - eastern-jin
@@ -83,6 +87,7 @@ views:
   - members
   - timeline
   - relations
+  - events
   - works
 defaultView: overview
 sources:

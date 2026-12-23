@@ -60,6 +60,7 @@ experiences:
       - work: 资治通鉴
         part: 卷39
         kind: classic
+    personalActivity: true
   - id: fazhou-tuqi
     label: 持节发幽州突骑，斩苗曾
     year: 24
@@ -74,6 +75,7 @@ experiences:
       - work: 资治通鉴
         part: 卷39
         kind: classic
+    personalActivity: true
   - id: bai-dasima
     label: 光武即位，拜大司马
     year: 25
@@ -91,6 +93,7 @@ experiences:
       - work: 资治通鉴
         part: 卷40
         kind: classic
+    personalActivity: true
   - id: po-chengdu
     label: 伐蜀破成都，高午刺述
     year: 36
@@ -105,6 +108,7 @@ experiences:
       - work: 资治通鉴
         part: 卷43
         kind: classic
+    personalActivity: true
   - id: bingdu-shizhonghou
     label: 病笃而薨，谥忠侯
     year: 44

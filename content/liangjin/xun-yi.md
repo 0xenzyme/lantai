@@ -33,6 +33,7 @@ experiences:
       - work: 资治通鉴
         part: 卷076·魏纪八·正元二年
         kind: classic
+    personalActivity: true
   - id: yanxi-sikong-dingli
     label: 咸熙中迁司空奉命撰定晋礼
     year: 264
@@ -46,6 +47,7 @@ experiences:
       - work: 资治通鉴
         part: 卷078·魏纪十·景元四年
         kind: classic
+    personalActivity: true
   - id: taishi-yuan-linhuai-gong
     label: 泰始元年受禅进爵临淮公
     year: 265
@@ -59,6 +61,7 @@ experiences:
       - work: 晋书
         part: 卷039·荀顗传
         kind: classic
+    personalActivity: true
   - id: taishi-three-situ
     label: 泰始三年九月拜司徒
     year: 267
@@ -72,6 +75,7 @@ experiences:
       - work: 晋书
         part: 卷039·荀顗传
         kind: classic
+    personalActivity: true
   - id: taishi-ten-si
     label: 泰始十年四月薨于太尉
     year: 274

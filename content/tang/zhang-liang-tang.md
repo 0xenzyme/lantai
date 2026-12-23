@@ -38,6 +38,7 @@ experiences:
       - work: 旧唐书
         part: 卷69·列传第十九 张亮
         kind: classic
+    personalActivity: true
   - id: zhenguan-xingbu
     label: 迁刑部尚书参豫朝政
     year: 644
@@ -47,6 +48,7 @@ experiences:
       - work: 旧唐书
         part: 卷69·列传第十九 张亮
         kind: classic
+    personalActivity: true
   - id: zhenguan-20-zhan
     label: 贞观二十年斩
     year: 646
@@ -56,6 +58,7 @@ experiences:
       - work: 旧唐书
         part: 卷69·列传第十九 张亮
         kind: classic
+    personalActivity: true
   - id: canghai-dudao
     label: 征辽沧海道行军
     year: 645
@@ -65,6 +68,7 @@ experiences:
       - work: 旧唐书
         part: 卷69·列传第十九 张亮
         kind: classic
+    personalActivity: true
 ---
 
 张亮是郑州荥阳人，家境寒微，以农为业。大业末年李密进取荥、汴，张亮跟随未获任用；后因告发军中谋反者，被署为骠骑将军，隶属徐勣。徐勣以黎阳归唐时，他赞成此举，授郑州刺史，却因王世充攻陷郑州未能赴任，逃入共城山泽。后来房玄龄、李勣因其有智谋而推荐他，太宗引为秦王府车骑将军，渐加顾遇，委以心腹。

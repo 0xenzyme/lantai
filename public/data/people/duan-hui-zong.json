@@ -83,7 +83,8 @@
           "part": "卷070·傅常郑甘陈段传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "fu-wei-duhu",
@@ -99,7 +100,8 @@
           "part": "卷070·傅常郑甘陈段传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "anji-wusun",
@@ -115,7 +117,8 @@
           "part": "卷070·傅常郑甘陈段传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "zhu-fanqiu",
@@ -131,7 +134,17 @@
           "part": "卷070·傅常郑甘陈段传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "乌孙",
+            "kind": "place",
+            "id": "wusun"
+          }
+        ]
+      }
     },
     {
       "id": "si-yu-wusun",
@@ -147,7 +160,17 @@
           "part": "卷070·傅常郑甘陈段传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "乌孙",
+            "kind": "place",
+            "id": "wusun"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -156,5 +179,15 @@
       "part": "卷070·傅常郑甘陈段传",
       "kind": "classic"
     }
-  ]
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "乌孙",
+        "kind": "place",
+        "id": "wusun",
+        "occurrence": 1
+      }
+    ]
+  }
 }

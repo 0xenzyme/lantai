@@ -51,6 +51,7 @@ experiences:
       - work: 宋史
         part: 卷十四·神宗本纪一
         kind: classic
+    personalActivity: true
   - id: jinzhu-luowu
     label: 熙宁四年从韩绛出无定川败夏兵，进筑啰兀城
     year: 1071
@@ -64,6 +65,7 @@ experiences:
       - work: 宋史
         part: 卷十五·神宗本纪二
         kind: classic
+    personalActivity: true
   - id: minzhou-poqiang
     label: 熙宁九年复起知岷州，讨诛叛羌并于铁城击败鬼章
     year: 1076
@@ -77,6 +79,7 @@ experiences:
       - work: 宋史
         part: 卷十五·神宗本纪二
         kind: classic
+    personalActivity: true
   - id: mizhi-wudingchuan
     label: 元丰四年五路伐夏攻米脂，无定川设伏大破八万援军
     year: 1081
@@ -90,6 +93,7 @@ experiences:
       - work: 宋史
         part: 卷十六·神宗本纪三
         kind: classic
+    personalActivity: true
   - id: hengshance-yanzhou
     label: 元丰五年献策先城银州据横山，永乐陷后知延州病卒
     year: 1082

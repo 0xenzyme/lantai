@@ -41,6 +41,7 @@ experiences:
       - work: 春秋左傳正義
         part: 昭公十有八年
         kind: classic
+    personalActivity: true
   - id: observes-from-great-court-storehouse
     label: 四国火灾时登大庭氏之库望气
     year: -524
@@ -50,6 +51,7 @@ experiences:
       - work: 春秋左傳正義
         part: 昭公十有八年
         kind: classic
+    personalActivity: true
   - id: forecasts-flood-after-eclipse
     label: 见日食后占为将水
     year: -518

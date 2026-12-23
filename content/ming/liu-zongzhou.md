@@ -85,6 +85,7 @@ experiences:
       - work: 明史
         part: 卷二百五十五·列传第一百四十三·刘宗周
         kind: classic
+    personalActivity: true
   - id: shunfu-fuyin
     label: 崇祯初尹顺天
     year: 1628
@@ -94,6 +95,7 @@ experiences:
       - work: 明史
         part: 卷二百五十五·列传第一百四十三·刘宗周
         kind: classic
+    personalActivity: true
   - id: zhengren-shuyuan
     label: 筑证人书院讲学
     yearAccuracy: unknown
@@ -111,6 +113,7 @@ experiences:
       - work: 明史
         part: 卷二百五十五·列传第一百四十三·刘宗周
         kind: classic
+    personalActivity: true
   - id: jueshi-xunguo
     label: 绝食殉节
     year: 1645

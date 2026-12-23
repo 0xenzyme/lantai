@@ -33,6 +33,7 @@ experiences:
       - work: 旧唐书
         part: 卷63·列传第十三
         kind: classic
+    personalActivity: true
   - id: zhenguan-17-lingyan
     label: 图形凌烟阁
     year: 643
@@ -42,6 +43,7 @@ experiences:
       - work: 旧唐书
         part: 卷63·列传第十三
         kind: classic
+    personalActivity: true
   - id: zhenguan-21-shangzhou
     label: 出牧商州
     year: 647
@@ -51,6 +53,7 @@ experiences:
       - work: 旧唐书
         part: 卷63·列传第十三
         kind: classic
+    personalActivity: true
 ---
 
 萧瑀字时文，出身梁朝皇室，九岁受封新安郡王，年少时以孝行闻名。他入隋后历任尚衣奉御、左翊卫鹰扬郎将、内史侍郎，也曾因姐姐是隋炀帝晋王妃而进入长安。萧瑀喜好佛学，勤读典籍，曾针对刘孝标《辩命论》作《非辩命论》，讨论人的禀赋、命数与吉凶祸福。隋炀帝被突厥围困雁门时，他建议派使者联络义成公主，并将军中用兵重点转向突厥；炀帝采纳建议，围困随后解除。后来炀帝准备再征高句丽，因萧瑀曾议论战事而将他贬为河池郡守。萧瑀到任后招募勇士平定山贼，又迎击薛举部众，使郡境恢复安定。

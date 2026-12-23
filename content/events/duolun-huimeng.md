@@ -12,6 +12,8 @@ yearAccuracy: exact
 yearNote: 康熙三十年五月，圣祖于多伦诺尔受喀尔喀三部朝觐，封爵定界。《清圣祖实录》与《亲征朔漠方略》系之。
 place: 多伦诺尔
 placeNow: 今内蒙古多伦县北
+placeIds:
+  - duolun
 polity:
   - qing
 people:

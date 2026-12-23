@@ -48,6 +48,7 @@ experiences:
       - work: 宋史
         part: 夏国传上
         kind: classic
+    personalActivity: true
   - id: yousha-caoguangshi-xiyinzhou
     label: 诈降诱杀曹光实，袭据银州
     year: 985
@@ -58,6 +59,7 @@ experiences:
       - work: 宋史
         part: 夏国传上
         kind: classic
+    personalActivity: true
   - id: liaohun-feng-xiawang
     label: 辽以义成公主妻之，册为夏国王
     year: 986
@@ -73,6 +75,7 @@ experiences:
       - work: 辽史
         part: 卷一百一十五·列传第四十五·二国外记·西夏
         kind: classic
+    personalActivity: true
   - id: puluohuo-wulu-jintao
     label: 浦洛河劫粮，太宗五路进讨
     year: 996
@@ -83,6 +86,7 @@ experiences:
       - work: 宋史
         part: 夏国传上
         kind: classic
+    personalActivity: true
   - id: xianlingzhou-jian-xipingfu
     label: 攻陷灵州，建为西平府
     year: 1002
@@ -93,6 +97,7 @@ experiences:
       - work: 宋史
         part: 夏国传上
         kind: classic
+    personalActivity: true
 ---
 
 李继迁是夏州党项拓跋氏之后，李继捧的族弟。高祖思忠随堂兄思恭讨黄巢，战没渭桥，唐僖宗追赠宥州刺史；曾祖仁颜仕唐为银州防御使，祖彝景、父光俨相继嗣于晋、周。建隆四年（963），继迁生于银州无定河，生而有齿；开宝七年（974），授定难军管内都知蕃落使。太平兴国七年（982），继捧率族人入朝，宋使召缌麻亲赴阙，继迁时年二十，诈言乳母死，出葬于郊，与党数十人奔入地斤泽。

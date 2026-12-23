@@ -280,7 +280,8 @@
     "overview",
     "members",
     "timeline",
-    "events"
+    "events",
+    "works"
   ],
   "defaultView": "overview",
   "sources": [
@@ -1011,6 +1012,11 @@
             "id": "yangzhou"
           },
           {
+            "text": "仁寿宫",
+            "kind": "place",
+            "id": "renshou-gong"
+          },
+          {
             "text": "长安",
             "kind": "place",
             "id": "changan"
@@ -1185,7 +1191,22 @@
           "text": "察罕帖木儿",
           "personId": "cha-han-tiemuer"
         }
-      ]
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "上都",
+            "kind": "place",
+            "id": "shangdu-yuan"
+          },
+          {
+            "text": "颍州",
+            "kind": "place",
+            "id": "yingzhou",
+            "occurrence": 1
+          }
+        ]
+      }
     },
     {
       "id": "zhu-youjian",

@@ -1,0 +1,267 @@
+{
+  "id": "yubi",
+  "name": "玉壁",
+  "modernName": "今山西稷山西南",
+  "aliases": [],
+  "region": "河东",
+  "kind": "battlefield",
+  "coords": [
+    110.98,
+    35.6
+  ],
+  "summary": "西魏玉壁城，韦孝宽据守，高欢攻城不克而退。",
+  "eventCount": 1,
+  "personCount": 1,
+  "dynasties": [
+    "northern-southern"
+  ],
+  "proseLinks": {
+    "summary": [
+      {
+        "text": "高欢",
+        "personId": "gao-huan"
+      }
+    ],
+    "role:0": [
+      {
+        "text": "玉壁之战",
+        "kind": "event",
+        "id": "yubi-zhizhan"
+      }
+    ]
+  },
+  "contractVersion": 1,
+  "eraRoles": [
+    {
+      "era": "northern-southern",
+      "label": "玉壁之战战场"
+    }
+  ],
+  "eventRecords": [
+    {
+      "id": "yubi-zhizhan",
+      "name": "玉壁之战",
+      "display": "玉壁之战",
+      "kind": "point",
+      "type": "military",
+      "catalogs": [
+        "military",
+        "history"
+      ],
+      "scale": "battle",
+      "importance": 2,
+      "year": 546,
+      "yearAccuracy": "exact",
+      "place": "玉壁",
+      "placeNow": "今山西稷山西南",
+      "placeIds": [
+        "yubi"
+      ],
+      "belligerents": [
+        "dongwei",
+        "xiwei"
+      ],
+      "commanders": [
+        {
+          "id": "gao-huan",
+          "side": "dongwei"
+        }
+      ],
+      "people": [
+        "gao-huan"
+      ],
+      "result": "东魏顿兵五十日不克，士卒死者七万，高欢旋发病而卒",
+      "aliases": [
+        "韦孝宽守玉壁"
+      ],
+      "dynasties": [
+        "northern-southern"
+      ],
+      "desc": "武定四年高欢倾山东之众西攻玉壁，昼夜攻城，起土山、凿地道、造冲车火攻无所不用，西魏韦孝宽随机拒守五十余日，东魏士卒战及病死者七万，高欢智困力殚，发病退兵，次年正月卒于晋阳。东西魏的战略相持由此定型，高欢身后再无西向之力。",
+      "sources": [
+        {
+          "work": "周书",
+          "part": "文帝纪下",
+          "kind": "classic"
+        },
+        {
+          "work": "北齐书",
+          "part": "神武纪下",
+          "kind": "classic"
+        }
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "高欢",
+            "personId": "gao-huan"
+          },
+          {
+            "text": "玉壁",
+            "kind": "place",
+            "id": "yubi"
+          },
+          {
+            "text": "晋阳",
+            "kind": "place",
+            "id": "taiyuan"
+          }
+        ],
+        "result": [
+          {
+            "text": "高欢",
+            "personId": "gao-huan"
+          }
+        ]
+      }
+    }
+  ],
+  "people": [
+    {
+      "person": {
+        "id": "gao-huan",
+        "name": "高欢",
+        "display": "高欢",
+        "birth": 496,
+        "birthAccuracy": "exact",
+        "death": 547,
+        "deathAccuracy": "exact",
+        "title": "东魏权臣，北齐之基，玉壁折戟",
+        "bio": "高欢字贺六浑，渤海蓨人，六世祖隐仕慕容氏，皇考树世居怀朔镇。欢生而深沉大度，轻财重士，为豪侠所宗；初为镇队，后事尒朱荣，屡建言清帝侧、霸业可成，深得信任，晋州大聚货赂以结兆部诸将。孝庄诛荣后，欢阴谋离贰，以六镇降卒缔造武装，信都建义，韩陵一战破兆，入邺立孝武，再破天光、度律，奠定东魏根基。\n\n此后欢修晋阳宫府为大丞相府，挟天子以令群臣，迁孝静于邺，自拥实权，与宇文泰东西对峙。军旅号令严整，知人善任，沙苑、邙山诸役与西魏互胜互败；外交上抚阿至罗、费也头等部，内诛高乾兄弟以固专断。侯景恃功飞扬，欢察其难驭而预留慕容绍宗，顾命诸子仍以鲜卑旧将腹心辅政。邺下立旌旗、晋阳练甲兵，东魏号令实出一门。\n\n武定四年，欢西伐围韦孝宽于玉壁，起土山、凿地道，又连夜移汾水，孝宽出铁面、夺土山反攻；顿军五旬不下，士卒死者七万人，聚为一冢。军中有星坠营、众驴齐鸣，欢本已染疾，乃舆疾班师，并表解中外都督，西魏扬言中流弩。欢闻之勉起见诸贵，使斛律金作《敕勒歌》，哀感涕下。玉壁虽挫锐气，未伤欢根本权柄，河漳之间仍听命晋阳。\n\n武定五年正月，欢崩于晋阳，年五十二，秘不发丧。顾命世子澄与段韶等守邺、辅政，仍以斛律金、厙狄干为腹心。子澄、洋相继秉政，终受禅建齐，追尊神武皇帝。史载其性周给、赏罚明察，起自镇兵而入中枢，以邙洛、玉壁之兵燹成就两代北齐之业，亦留下东西分裂格局下权臣政治的典型路径。欢尝镇晋阳而低仰洛阳，以汉礼饰魏朝，开府仪同与大将英名，后世追崇帝号，正见其由卒伍入权枢、化乱治之一的轨迹。其用兵则驭六镇降附为宗，禁约部曲者待以恩信，谓「宋公仁厚，不可与之争长短」，关中诸将亦惮其纪律，故东魏虽与西魏对峙，终保河漳为争霸之本。",
+        "tags": [
+          "北朝",
+          "东魏",
+          "北齐之基"
+        ],
+        "categories": [
+          "regent",
+          "official",
+          "general"
+        ],
+        "primary": "regent",
+        "polity": [
+          "bei"
+        ],
+        "gender": "male",
+        "lane": ""
+      },
+      "eraIds": [
+        "northern-southern"
+      ],
+      "aliases": [
+        "高欢",
+        "高贺六浑",
+        "齐神武帝"
+      ],
+      "roles": [
+        "event",
+        "experience"
+      ],
+      "sampleNote": "围玉壁无功而还",
+      "sampleYear": 546
+    }
+  ],
+  "collections": [
+    "bohai-gaoshi"
+  ],
+  "collectionRecords": [
+    {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "高欢",
+            "personId": "gao-huan"
+          },
+          {
+            "text": "高澄",
+            "personId": "gao-cheng"
+          },
+          {
+            "text": "高洋",
+            "personId": "gao-yang"
+          },
+          {
+            "text": "高昂",
+            "personId": "gao-ang"
+          },
+          {
+            "text": "高肇",
+            "personId": "gao-zhao"
+          },
+          {
+            "text": "高颎",
+            "personId": "gao-jiong"
+          }
+        ]
+      },
+      "contractVersion": 1,
+      "id": "bohai-gaoshi",
+      "name": "渤海高氏",
+      "category": "era",
+      "summary": "高欢本传点名两个儿子：世子高澄，还有高洋。高昂也是勃海蓨人，却是高乾的弟弟。高肇、高颎的郡望都写着「自云」。",
+      "tags": [
+        "世家大族"
+      ],
+      "featuredOrder": 103,
+      "listType": "curated",
+      "dynasties": [
+        "northern-southern",
+        "sui",
+        "tang"
+      ],
+      "memberSearchTerms": [
+        "高欢",
+        "高贺六浑",
+        "齐神武帝",
+        "高澄",
+        "高子惠",
+        "文襄帝",
+        "高洋",
+        "文宣帝高洋",
+        "文宣帝",
+        "高昂",
+        "高昂曹",
+        "敖曹",
+        "高昂字敖曹",
+        "高肇",
+        "高颎",
+        "高昭玄",
+        "高允",
+        "高伯恭",
+        "高士廉",
+        "高俭",
+        "申文献公",
+        "高适",
+        "高达夫",
+        "高常侍",
+        "渤海公",
+        "高季辅",
+        "高冯",
+        "高郢",
+        "公楚"
+      ],
+      "memberIds": [
+        "gao-huan",
+        "gao-cheng",
+        "gao-yang",
+        "gao-ang",
+        "gao-zhao",
+        "gao-jiong",
+        "gao-yun",
+        "gao-shilian",
+        "gao-shi",
+        "gao-jifu",
+        "gao-ying"
+      ],
+      "memberCount": 11,
+      "featuredMembers": []
+    }
+  ],
+  "eraBreakdown": [
+    {
+      "eraId": "northern-southern",
+      "eraName": "南北朝",
+      "eventCount": 1
+    }
+  ]
+}

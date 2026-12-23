@@ -31,6 +31,7 @@ experiences:
       - work: 清史稿
         part: 卷1·太祖本纪
         kind: classic
+    personalActivity: true
   - id: baqi-zhidu-queli
     label: 增四镶旗定八旗兵制
     yearAccuracy: unknown
@@ -76,6 +77,7 @@ experiences:
       - work: 清史稿
         part: 卷1·太祖本纪
         kind: classic
+    personalActivity: true
 ---
 
 《清史稿》记努尔哈赤为显祖塔克世长子，母喜塔喇氏，己未年（1559）生。显祖之父为景祖觉昌安。邻部古勒城主阿太受明总兵李成梁攻打时，景祖携子孙前往，阿太开城后，景祖觉昌安和显祖塔克世都死于乱兵。努尔哈赤与弟弟舒尔哈齐陷于兵间，李成梁之妻因其相貌出众，暗中放他归来；途中遇见额亦都，额亦都率九名随从来从。归后他只有十三副甲胄。

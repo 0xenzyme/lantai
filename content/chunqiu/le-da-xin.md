@@ -43,6 +43,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷55
         kind: classic
+    personalActivity: true
   - id: ledaxin-flee-xiao
     label: 出奔曹国
     year: -500

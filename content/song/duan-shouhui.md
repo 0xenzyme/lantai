@@ -37,6 +37,7 @@ experiences:
       - work: 滇考
         part: 卷上
         kind: classic
+    personalActivity: true
   - id: shangming-gaoshi-bingzheng
     label: 改元上明，政柄归高氏
     year: 1081

@@ -46,6 +46,7 @@ experiences:
       - work: 史记
         part: 卷057·绛侯周勃世家
         kind: classic
+    personalActivity: true
   - id: qiguo-zhi-luan
     label: 以太尉东击吴楚，绝粮道三月破平
     yearAccuracy: unknown
@@ -65,6 +66,7 @@ experiences:
       - work: 史记
         part: 卷057·绛侯周勃世家
         kind: classic
+    personalActivity: true
   - id: xia-yu
     label: 下廷尉，不食五日呕血死
     year: -143
@@ -75,6 +77,7 @@ experiences:
       - work: 史记
         part: 卷057·绛侯周勃世家
         kind: classic
+    personalActivity: true
 ---
 
 周亚夫，绛侯周勃之子。初为河内守，许负相之，曰「君后三岁而侯，侯八岁为将相，持国秉，贵重矣，于人臣无两；其后九岁而君饿死」。居三岁，其兄绛侯胜之有罪，文帝择绛侯子贤者，皆推亚夫，乃封亚夫为条侯，续绛侯后。

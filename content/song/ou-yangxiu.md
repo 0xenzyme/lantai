@@ -88,6 +88,7 @@ experiences:
       - work: 宋史
         part: 卷三百一十九·列传第七十八·欧阳修
         kind: classic
+    personalActivity: true
   - id: qingli-xinzheng
     label: 庆历三年知谏院助范仲淹行新政，上《朋党论》旋贬滁州
     yearAccuracy: unknown
@@ -110,6 +111,7 @@ experiences:
       - work: 宋史
         part: 卷三百一十九·列传第七十八·欧阳修
         kind: classic
+    personalActivity: true
   - id: canzheng-liuyi
     label: 嘉祐六年拜参知政事辅赞韩琦，主修新唐书后归隐颍州
     year: 1061
@@ -120,6 +122,7 @@ experiences:
       - work: 宋史
         part: 卷三百一十九·列传第七十八·欧阳修
         kind: classic
+    personalActivity: true
 ---
 
 欧阳修字永叔，吉州庐陵人，生于绵州。四岁而孤，母郑氏守节贫居，以荻画地教修学书。天圣八年（1030）连捷监试、省试第一，登进士甲科，出任西京（洛阳）留守推官。在洛阳期间与尹洙、梅尧臣结交唱和，共同倡言复古文、斥西昆体浮靡空洞之风，为北宋古文运动筑基。景祐三年范仲淹因进《百官图》遭贬，修上书痛斥司谏高若讷畏缩附权，自请同贬夷陵县令，自此正直名重天下。

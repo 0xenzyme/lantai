@@ -59,6 +59,7 @@ experiences:
       - work: 后汉书
         part: 皇后纪
         kind: classic
+    personalActivity: true
   - id: lin-chao
     label: 尊为皇太后，临朝称制
     year: 105
@@ -69,6 +70,7 @@ experiences:
       - work: 后汉书
         part: 皇后纪
         kind: classic
+    personalActivity: true
   - id: ding-ce-andi
     label: 定策立安帝
     year: 106
@@ -82,6 +84,7 @@ experiences:
       - work: 后汉书
         part: 皇后纪
         kind: classic
+    personalActivity: true
   - id: zheng-dizi-jiaoxue
     label: 诏开邸第教学
     year: 119
@@ -92,6 +95,7 @@ experiences:
       - work: 后汉书
         part: 皇后纪
         kind: classic
+    personalActivity: true
 ---
 
 邓绥，太傅邓禹之孙女，父训官护羌校尉，母阴氏为光烈皇后从弟女。五岁太傅夫人亲为剪发，误伤其额，忍痛不言，恐伤老人之意；六岁能史书，十二通诗、《论语》，昼修妇业，暮诵经典，家人号曰「诸生」。永元四年当以选入，会父训卒，昼夜号泣，终三年不食盐菜；七年复选入宫，八年冬入掖庭为贵人，时年十六。恭肃小心，承事阴后夙夜战兢，衣与阴后同色者即时解易，和帝深嘉爱焉。永元十四年夏，阴后以巫蛊事废，至冬立为皇后，辞让者三，然后即位，手书表谢，深陈德薄；方国贡献竞求珍丽之物悉令禁绝，岁时但供纸墨而已。帝欲官爵邓氏辄哀请谦让，故兄骘终帝世不过虎贲中郎将。

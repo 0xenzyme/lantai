@@ -14,6 +14,9 @@
   "yearAccuracy": "exact",
   "place": "大非川",
   "placeNow": "今青海西南部一带",
+  "placeIds": [
+    "dafeichuan"
+  ],
   "belligerents": [
     "tang",
     "tubo"
@@ -44,6 +47,15 @@
       "kind": "modern"
     }
   ],
+  "proseLinks": {
+    "desc": [
+      {
+        "text": "大非川",
+        "kind": "place",
+        "id": "dafeichuan"
+      }
+    ]
+  },
   "contractVersion": 1,
   "children": [],
   "components": [],
@@ -78,5 +90,7 @@
       "lane": ""
     }
   ],
-  "collections": []
+  "collections": [
+    "hedong-xueshi"
+  ]
 }

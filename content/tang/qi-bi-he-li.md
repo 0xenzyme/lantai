@@ -43,6 +43,7 @@ experiences:
       - work: 旧唐书
         part: 卷一百零九·列传第五十九·契苾何力
         kind: classic
+    personalActivity: true
   - id: guaer-mingzhi
     label: 归省部落遭叛胁迫，断左耳誓死不负唐室
     year: 642
@@ -56,6 +57,7 @@ experiences:
       - work: 旧唐书
         part: 卷一百零九·列传第五十九·契苾何力
         kind: classic
+    personalActivity: true
   - id: longshuo-yalvshui
     label: 拜辽东道行军大总管，乘冰渡鸭绿水大破高丽
     year: 661
@@ -69,6 +71,7 @@ experiences:
       - work: 资治通鉴
         part: 卷二百
         kind: classic
+    personalActivity: true
   - id: pingding-liaodong
     label: 统辽东诸军合围平壤，大破重镇覆灭高句丽
     yearAccuracy: unknown

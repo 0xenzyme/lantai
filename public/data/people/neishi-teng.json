@@ -52,6 +52,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -101,7 +102,8 @@
           "part": "卷六",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     }
   ],
   "sources": [
@@ -116,5 +118,14 @@
       "text": "秦王政",
       "personId": "ying-zheng"
     }
-  ]
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "颍州",
+        "kind": "place",
+        "id": "yingzhou"
+      }
+    ]
+  }
 }

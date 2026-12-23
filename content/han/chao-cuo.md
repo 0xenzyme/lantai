@@ -82,6 +82,7 @@ experiences:
       - work: 史记
         part: 卷101·袁盎晁错列传
         kind: classic
+    personalActivity: true
   - id: qiguo-zhi-luan
     label: 七国以诛晁错为名起兵
     yearAccuracy: unknown
@@ -102,6 +103,7 @@ experiences:
       - work: 史记
         part: 卷101·袁盎晁错列传
         kind: classic
+    personalActivity: true
 ---
 
 晁错，颍川人。学申商刑名于轵张恢先所，与洛阳宋孟及刘礼同师。以文学为太常掌故。错为人峭直刻深。文帝时，天下无治尚书者，独闻济南伏生故秦博士，治尚书，年九十余，老不可征，乃诏太常使人往受之。太常遣错受尚书伏生所。还，因上便宜事，以书称说，诏以为太子舍人、门大夫、家令。以其辩得幸太子，太子家号曰「智囊」。

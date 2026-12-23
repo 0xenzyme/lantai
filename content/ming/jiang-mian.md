@@ -40,6 +40,7 @@ experiences:
       - work: 明史
         part: 卷190·蒋冕传
         kind: classic
+    personalActivity: true
   - id: zhengde-shiyi-ruge
     label: 正德十一年八月以礼部尚书入阁预机务
     year: 1516
@@ -52,6 +53,7 @@ experiences:
       - work: 明史
         part: 卷109·宰辅年表
         kind: classic
+    personalActivity: true
   - id: zhengde-shiliu-xiejiangbin-dingce
     label: 武宗崩，协诛江彬，定策迎立世宗
     year: 1521
@@ -76,6 +78,7 @@ experiences:
       - work: 明史
         part: 卷17·世宗本纪
         kind: classic
+    personalActivity: true
   - id: year-1528-record
     label: 《明伦大典》成后落职闲住
     year: 1528

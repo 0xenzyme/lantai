@@ -49,6 +49,7 @@ experiences:
       - work: 詩經
         part: 大雅·烝民
         kind: classic
+    personalActivity: true
   - id: jian-liaomin
     label: 谏宣王料民
     yearAccuracy: unknown

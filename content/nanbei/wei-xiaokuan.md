@@ -33,6 +33,7 @@ experiences:
         part: 卷031·韦孝宽传
         kind: classic
     note: 高欢尽攻城术，孝宽俱破之，欢愤懑发疾而还。
+    personalActivity: true
   - id: wei-xiaokuan-pingnan
     label: 行军元帅平淮南
     year: 579
@@ -43,6 +44,7 @@ experiences:
         part: 卷031·韦孝宽传
         kind: classic
     note: 寿阳等城并拔，江北悉平。
+    personalActivity: true
   - id: wei-xiaokuan-yuchi
     label: 东伐平定尉迟迥
     year: 580
@@ -52,6 +54,7 @@ experiences:
         part: 卷031·韦孝宽传
         kind: classic
     note: 尉迟迥兵败自杀，关东悉平。
+    personalActivity: true
 ---
 
 京兆杜陵人，字孝宽，世为三辅著姓，沉敏和正，涉猎经史。弱冠应阙请为西征军前驱，从长孙承业西讨有功；杨侃镇潼关引为司马并以女妻之。永安后历析阳太守，与独孤信新野并镇，吏民号为「联璧」；文帝克潼关，授弘农郡守，从擒窦泰，又援颍川义军破东魏任祥。

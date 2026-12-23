@@ -27,6 +27,7 @@ experiences:
       - work: 元史
         part: 太宗纪
         kind: classic
+    personalActivity: true
   - id: ruchengdu
     label: 率军入成都
     year: 1236
@@ -37,6 +38,7 @@ experiences:
       - work: 元史
         part: 太宗纪
         kind: classic
+    personalActivity: true
   - id: year-1239-record
     label: 率军自西川返
     year: 1239

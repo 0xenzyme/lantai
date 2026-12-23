@@ -324,6 +324,18 @@
       "roles": [
         "commander"
       ]
+    },
+    {
+      "id": "xuanwang-jiwei",
+      "roles": [
+        "person"
+      ]
+    },
+    {
+      "id": "xuanwang-qianmu",
+      "roles": [
+        "person"
+      ]
     }
   ],
   "collections": [],
@@ -459,5 +471,19 @@
       "text": "伯御",
       "personId": "bo-yu"
     }
-  ]
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "宣王即位",
+        "kind": "event",
+        "id": "xuanwang-jiwei"
+      },
+      {
+        "text": "千亩之战",
+        "kind": "event",
+        "id": "xuanwang-qianmu"
+      }
+    ]
+  }
 }

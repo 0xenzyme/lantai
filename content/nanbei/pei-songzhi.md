@@ -51,6 +51,7 @@ experiences:
       - work: 宋书
         part: 裴松之传
         kind: classic
+    personalActivity: true
   - id: pei-songzhi-zhu-sanguo
     label: 注《三国志》成
     event: pei-songzhi-zhu-sanguozhi
@@ -71,6 +72,7 @@ experiences:
       - work: 宋书
         part: 裴松之传
         kind: classic
+    personalActivity: true
 ---
 
 裴松之字世期，河东闻喜人。祖昧为光禄大夫，父珪历员外郎。松之年八岁即通《论语》《毛诗》，博览坟籍，立身简素。弱冠拜殿中将军。义熙初为吴兴故鄣令，在任有绩，入为尚书祠部郎。

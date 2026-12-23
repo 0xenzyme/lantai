@@ -47,6 +47,7 @@ experiences:
       - work: 金史
         part: 卷七十六·杲传
         kind: classic
+    personalActivity: true
   - id: xieye-zhongjing
     label: 率轻兵取辽中京
     year: 1122
@@ -57,6 +58,7 @@ experiences:
       - work: 金史
         part: 卷七十六·杲传
         kind: classic
+    personalActivity: true
   - id: xieye-xijing
     label: 复取西京，请太祖临军
     year: 1122
@@ -67,6 +69,7 @@ experiences:
       - work: 金史
         part: 卷七十六·杲传
         kind: classic
+    personalActivity: true
   - id: xieye-duyuanshuai
     label: 在京师兼领都元帅
     year: 1125
@@ -80,6 +83,7 @@ experiences:
       - work: 金史
         part: 卷三·太宗纪
         kind: classic
+    personalActivity: true
   - id: xieye-zhuifeng
     label: 追封辽越国王，谥智烈
     year: 1143

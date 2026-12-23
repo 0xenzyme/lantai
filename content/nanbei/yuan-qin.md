@@ -32,6 +32,7 @@ experiences:
         part: 卷005·魏本纪·废帝钦
         kind: classic
     note: 大统十三年乙卯立为皇太子。
+    personalActivity: true
   - id: yuan-qin-ji
     label: 嗣位为帝
     year: 551
@@ -41,6 +42,7 @@ experiences:
         part: 文帝下
         kind: classic
     note: 大统十七年三月庚戌文帝崩，太子钦嗣位。
+    personalActivity: true
   - id: yuan-qin-fei
     label: 泰废而立廓
     year: 554

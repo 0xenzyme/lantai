@@ -69,6 +69,7 @@ experiences:
       - work: 资治通鉴
         part: 卷63·汉纪五十五
         kind: classic
+    personalActivity: true
   - id: biezheng-gaogan
     label: 别征高干入上党
     year: 205
@@ -86,6 +87,7 @@ experiences:
       - work: 资治通鉴
         part: 卷64·汉纪五十六
         kind: classic
+    personalActivity: true
   - id: zhechong-jiangjun
     label: 建安十一年拜折冲将军
     year: 206
@@ -99,6 +101,7 @@ experiences:
       - work: 资治通鉴
         part: 卷65·汉纪五十七
         kind: classic
+    personalActivity: true
   - id: xiaoyaojin-zhizhan
     label: 逍遥津之战
     yearAccuracy: unknown

@@ -13,6 +13,8 @@ yearAccuracy: exact
 yearNote: 《春秋·僖公十五年》「十有一月壬戌，晉侯及秦伯戰于韓，獲晉侯」；《史記·秦本紀》繆公十五年（前645）九月壬戌合戰韓地、《晉世家》惠公六年同。經系十一月、傳與史記系九月，月分記法有差而同年。
 place: 韓（韩原）
 placeNow: 今山西河津、万荣之间（一说今陕西韩城境）
+placeIds:
+  - hanyuan
 belligerents:
   - jin-guo
   - qin

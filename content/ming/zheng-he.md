@@ -50,6 +50,7 @@ experiences:
       - work: 明史
         part: 宦官传
         kind: classic
+    personalActivity: true
   - id: sumendala-qinsuganla
     label: 三使西洋，追擒苏干剌
     year: 1412
@@ -60,6 +61,7 @@ experiences:
       - work: 明史
         part: 宦官传
         kind: classic
+    personalActivity: true
   - id: shoubei-nanjing
     label: 仁宗命守备南京
     year: 1425
@@ -70,6 +72,7 @@ experiences:
       - work: 明史
         part: 宦官传
         kind: classic
+    personalActivity: true
   - id: xuande-fushiming
     label: 宣德五年复奉使西洋
     year: 1430
@@ -80,6 +83,7 @@ experiences:
       - work: 明史
         part: 宦官传
         kind: classic
+    personalActivity: true
 ---
 
 郑和是云南人，本传没有记下他的家世与生卒年，世称“三保太监”；旧稿称云南回族，族属《明史》未载，此说存档备考。他初事燕王于藩邸，从燕王起兵有功，累擢太监。成祖疑惠帝亡命海外，欲踪迹之，《胡濙传》又记“帝分遣内臣郑和数辈浮海下西洋”以求其踪；通使西洋的另一层用意，是成祖“欲耀兵异域，示中国富强”。

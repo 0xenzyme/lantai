@@ -123,7 +123,8 @@
     "members",
     "timeline",
     "relations",
-    "events"
+    "events",
+    "works"
   ],
   "defaultView": "overview",
   "sources": [
@@ -278,6 +279,12 @@
             "text": "唐朝",
             "kind": "era",
             "id": "tang"
+          },
+          {
+            "text": "建州",
+            "kind": "place",
+            "id": "jianzhou-fujian",
+            "occurrence": 1
           },
           {
             "text": "福州",
@@ -606,6 +613,9 @@
       "yearNote": "通鉴系后晋开运二年、南唐保大三年，唐师取建州，王延政降；公历945。",
       "place": "建州",
       "placeNow": "今福建建瓯",
+      "placeIds": [
+        "jianzhou-fujian"
+      ],
       "belligerents": [
         "nantang",
         "min"
@@ -630,7 +640,17 @@
           "part": "闽",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "建州",
+            "kind": "place",
+            "id": "jianzhou-fujian",
+            "occurrence": 1
+          }
+        ]
+      }
     },
     {
       "id": "shizong-zheng-nantang",

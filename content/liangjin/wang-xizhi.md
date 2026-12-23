@@ -72,6 +72,7 @@ experiences:
       - work: 晋书
         part: 卷080·列传第五十·王羲之传
         kind: classic
+    personalActivity: true
   - id: shimu-qu-jun
     label: 称病去郡，于父母墓前自誓
     year: 355
@@ -82,6 +83,7 @@ experiences:
       - work: 晋书
         part: 卷080·列传第五十·王羲之传
         kind: classic
+    personalActivity: true
 ---
 
 王羲之字逸少，是司徒王导的从子，幼年不善言谈。十三岁拜见周顗，周顗察觉他不同寻常，让他先尝当时珍重的牛心炙，他由此渐有名声。成年后他以辩才、骨鲠著称，尤其擅长隶书，论者形容其笔势飘若浮云、矫若惊龙。郗鉴请王导替女儿择婿，王氏子弟听说来客都矜持自重，只有羲之在东床坦腹而食，郗鉴遂选他为婿。

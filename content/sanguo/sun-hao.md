@@ -49,6 +49,7 @@ experiences:
       - work: 三国志
         part: 吴书·三嗣主传
         kind: classic
+    personalActivity: true
   - id: bi-zhu-hou
     label: 甘露元年逼杀景后朱氏
     year: 265
@@ -58,6 +59,7 @@ experiences:
       - work: 三国志
         part: 吴书·三嗣主传
         kind: classic
+    personalActivity: true
   - id: qu-bu-chan
     label: 遣陆抗围取降晋步阐
     year: 272
@@ -68,6 +70,7 @@ experiences:
       - work: 三国志
         part: 吴书·三嗣主传
         kind: classic
+    personalActivity: true
   - id: jiang-jin
     label: 天纪四年降晋，封归命侯
     year: 280
@@ -83,6 +86,7 @@ experiences:
       - work: 资治通鉴
         part: 卷81·晋纪三
         kind: classic
+    personalActivity: true
   - id: zu-luoyang
     label: 卒于洛阳
     year: 283

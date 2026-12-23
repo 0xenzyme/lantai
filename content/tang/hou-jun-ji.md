@@ -34,6 +34,7 @@ experiences:
       - work: 旧唐书
         part: 卷69·列传第十九 侯君集
         kind: classic
+    personalActivity: true
   - id: gaochang-ping
     label: 灭高昌
     year: 640
@@ -43,6 +44,7 @@ experiences:
       - work: 旧唐书
         part: 卷69·列传第十九 侯君集
         kind: classic
+    personalActivity: true
   - id: zhenguan-17-zhu
     label: 贞观十七年被斩
     year: 643
@@ -52,6 +54,7 @@ experiences:
       - work: 旧唐书
         part: 卷69·列传第十九 侯君集
         kind: classic
+    personalActivity: true
 ---
 
 侯君集，豳州三水人，性矫饰、好矜夸，早年习弓矢而未成其艺，遂以武勇自任。太宗在藩时引他入幕，侯君集数随征伐，历任左虞侯、车骑将军。玄武门之变中，他参与谋划颇多；太宗即位后任左卫将军，以功进封潞国公、受食邑千户，继任右卫大将军。贞观四年，他迁兵部尚书并参议朝政；虽出自行伍，原本少学，得任用后才开始读书，后来典选举、定考课，出将入相均有时誉。

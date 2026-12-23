@@ -48,6 +48,7 @@ experiences:
       - work: 明史
         part: 卷148·杨士奇传
         kind: classic
+    personalActivity: true
   - id: yongle-ru-neige
     label: 成祖即位入直文渊阁
     year: 1402
@@ -61,6 +62,7 @@ experiences:
       - work: 明史
         part: 卷109·宰辅年表
         kind: classic
+    personalActivity: true
   - id: yongle-fu-chuzi
     label: 辅太子监国，两系锦衣卫狱
     year: 1414
@@ -70,6 +72,7 @@ experiences:
       - work: 明史
         part: 卷148·杨士奇传
         kind: classic
+    personalActivity: true
   - id: renzong-baixiang
     label: 仁宗朝拜华盖殿大学士
     year: 1424
@@ -79,6 +82,7 @@ experiences:
       - work: 明史
         part: 卷148·杨士奇传
         kind: classic
+    personalActivity: true
   - id: zhengtong-shaoshi
     label: 正统进少师，乞致仕不允
     year: 1439
@@ -88,6 +92,7 @@ experiences:
       - work: 明史
         part: 卷148·杨士奇传
         kind: classic
+    personalActivity: true
 ---
 
 杨士奇名寓，以字行，泰和人。早孤，随母适罗氏，已而复宗；家贫力学，授徒自给，多游湖湘间，馆江夏最久。建文初，朝廷集诸儒修《太祖实录》，王叔英复以史才荐之，遂召入翰林充编纂官；吏部尚书张紞得士奇策，曰：「此非经生言也。」奏第一，授吴王府审理副。成祖即位，改编修，简入内阁典机务，数月进侍讲。

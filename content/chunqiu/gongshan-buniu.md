@@ -32,6 +32,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷55
         kind: classic
+    personalActivity: true
   - id: gongshanbuniu-fei-fan
     label: 率费人袭鲁
     year: -498

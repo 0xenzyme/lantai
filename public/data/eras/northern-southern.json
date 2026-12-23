@@ -78,7 +78,7 @@
   "summary": "从刘裕代晋到隋灭陈，南北朝历公元 420—589 年；北魏改制、六镇之乱与侯景之乱交错，南北由对峙走向重归统一。",
   "group": "weijin-nanbei",
   "personCount": 271,
-  "eventCount": 69,
+  "eventCount": 76,
   "body": "南朝宋、齐、梁、陈相继，北魏太武帝拓跋焘灭北凉、统一北方，与南朝对峙。冯太后与孝文帝先后改制，推行均田，迁都洛阳，改皇族之姓为元。梁武帝萧衍晚年遭侯景之乱，忧愤而崩；周武帝宇文邕攻入邺城，灭掉北齐，北方重归一统。",
   "capitals": [
     {
@@ -482,6 +482,9 @@
       "yearAccuracy": "exact",
       "place": "钟离",
       "placeNow": "今安徽凤阳东北",
+      "placeIds": [
+        "zhongli"
+      ],
       "belligerents": [
         "nan",
         "bei"
@@ -538,6 +541,11 @@
           {
             "text": "韦叡",
             "personId": "wei-rui"
+          },
+          {
+            "text": "钟离",
+            "kind": "place",
+            "id": "zhongli"
           }
         ]
       }
@@ -991,6 +999,11 @@
           {
             "text": "蔡祐",
             "personId": "cai-you"
+          },
+          {
+            "text": "高平",
+            "kind": "place",
+            "id": "gaoping"
           }
         ]
       },

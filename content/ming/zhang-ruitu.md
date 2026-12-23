@@ -63,6 +63,7 @@ experiences:
       - work: 明史
         part: 卷23·庄烈帝纪
         kind: classic
+    personalActivity: true
   - id: zhang-ruitu-nian-1629
     label: 坐逆案论徒，赎徒为民
     year: 1629

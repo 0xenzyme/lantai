@@ -61,6 +61,7 @@ experiences:
       - work: 明史
         part: 卷110·宰辅年表二
         kind: classic
+    personalActivity: true
   - id: lv-tiaoyang-gejian-1577
     label: 居正夺情，格于慎行等同官谏疏
     year: 1577
@@ -74,6 +75,7 @@ experiences:
       - work: 明史
         part: 卷217·于慎行传
         kind: classic
+    personalActivity: true
   - id: lv-tiaoyang-guizang-1578
     label: 居正归葬，大事驰报江陵听裁，内惭坚卧
     year: 1578

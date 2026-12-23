@@ -83,6 +83,7 @@ experiences:
       - work: 旧唐书
         part: 卷81·列传第三十一 李敬玄
         kind: classic
+    personalActivity: true
   - id: zongzhang-tongpin
     label: 总章二年同东西台三品
     year: 669
@@ -98,6 +99,7 @@ experiences:
       - work: 旧唐书
         part: 卷5·本纪第五 高宗下
         kind: classic
+    personalActivity: true
   - id: yifeng-zhongshu
     label: 仪凤元年拜中书令
     year: 676
@@ -113,6 +115,7 @@ experiences:
       - work: 新唐书
         part: 卷106·列传第三十一 李敬玄
         kind: classic
+    personalActivity: true
   - id: qinghai-zhanbai
     label: 青海之战败绩
     year: 678
@@ -126,6 +129,7 @@ experiences:
       - work: 旧唐书
         part: 卷5·本纪第五 高宗下
         kind: classic
+    personalActivity: true
   - id: bian-hengzhou
     label: 贬衡州刺史
     year: 680
@@ -143,6 +147,7 @@ experiences:
       - work: 资治通鉴
         part: 卷202·唐纪十八
         kind: classic
+    personalActivity: true
 ---
 
 李敬玄，亳州谯人，父孝节为谷州长史。敬玄博览群书，特善五礼。贞观末，高宗在东宫，马周启荐，召入崇贤馆兼预侍读，借御书读之。马周及许敬宗等皆推荐延誉。乾封初，历迁西台舍人、弘文馆学士。总章二年二月辛酉，通鉴记以右肃机、检校太子中护李敬玄为西台侍郎，与张文瓘同日同东西台三品。本传记兼太子右中护、检校司列少常伯。宰相表载咸亨元年四月己酉敬玄以丧免，七月戊子起复。本纪书起复本职。新唐书本纪书四月己酉罢。

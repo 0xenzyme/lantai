@@ -44,6 +44,11 @@ members:
   - id: xu-huanghou
     order: 10
     role: 撰《内训》《劝善书》，作品与明代宫廷教育相连
+events:
+  - fei-wang-li-wu
+  - hanshu-chengshu
+  - shenlong-zhibian
+  - wuzhou-jianli
 dynasties:
   - western-han
   - eastern-han
@@ -56,6 +61,7 @@ views:
   - overview
   - members
   - timeline
+  - events
   - works
 defaultView: overview
 path:

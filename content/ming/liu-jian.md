@@ -39,6 +39,7 @@ experiences:
       - work: 明史
         part: 刘健传
         kind: classic
+    personalActivity: true
   - id: hongzhi-shiyi-shoufu
     label: 进少傅，代徐溥为首辅
     year: 1498
@@ -48,6 +49,7 @@ experiences:
       - work: 明史
         part: 刘健传
         kind: classic
+    personalActivity: true
   - id: hongzhi-shiba-guming
     label: 乾清宫受孝宗顾命
     year: 1505
@@ -60,6 +62,7 @@ experiences:
       - work: 明史
         part: 孝宗本纪
         kind: classic
+    personalActivity: true
   - id: zhengde-yuannian-zhishi
     label: 连章请诛八党不克，同日致仕
     year: 1506
@@ -72,6 +75,7 @@ experiences:
       - work: 明史
         part: 武宗本纪
         kind: classic
+    personalActivity: true
   - id: zhengde-jianxiang-bangshou
     label: 奸党榜列名之首，寻削籍夺诰命
     year: 1507
@@ -84,6 +88,7 @@ experiences:
       - work: 明史
         part: 武宗本纪
         kind: classic
+    personalActivity: true
 ---
 
 刘健，字希贤，洛阳人。父亲刘亮，任三原教谕，有学行。他年少时端庄持重，与同邑阎禹锡、白良辅交游，得河东薛瑄之传。天顺四年（1460）举进士，改庶吉士，授编修。谢绝交游，键户读书，人以木强目之，然熟习典故，怀经世之志。成化初受命预修《英宗实录》，书成进修撰，三迁至少詹事，充东宫讲官，受知于孝宗。

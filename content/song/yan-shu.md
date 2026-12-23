@@ -63,6 +63,7 @@ experiences:
       - work: 宋史
         part: 卷三百一十一·晏殊传
         kind: classic
+    personalActivity: true
   - id: yan-shu-yingtian
     label: 居父母丧知应天府大兴府学，延聘范仲淹执教开启书院鼎盛
     year: 1027
@@ -73,6 +74,7 @@ experiences:
       - work: 宋史
         part: 卷三百一十一·晏殊传
         kind: classic
+    personalActivity: true
   - id: yan-shu-baixiang
     label: 庆历三年拜同平章事兼枢密使，提拔欧韩诸贤诏令天下兴学
     year: 1043
@@ -83,6 +85,7 @@ experiences:
       - work: 宋史
         part: 卷三百一十一·晏殊传
         kind: classic
+    personalActivity: true
   - id: yan-shu-wanren
     label: 晚年出知陈州许州，至和二年病卒仁宗临奠赠司空谥元献
     year: 1055

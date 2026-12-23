@@ -30,6 +30,7 @@ experiences:
       - work: 元史
         part: 也速传
         kind: classic
+    personalActivity: true
   - id: ye-su-shandong
     label: 复滕兖州县
     yearAccuracy: unknown
@@ -48,6 +49,7 @@ experiences:
       - work: 元史
         part: 也速传
         kind: classic
+    personalActivity: true
   - id: ye-su-mozhou
     label: 御大明兵于莫州
     year: 1368
@@ -58,6 +60,7 @@ experiences:
       - work: 元史
         part: 也速传
         kind: classic
+    personalActivity: true
   - id: year-1367-record
     label: 奉诏分省山东
     year: 1367

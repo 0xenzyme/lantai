@@ -75,6 +75,7 @@ views:
   - timeline
   - relations
   - events
+  - works
 defaultView: overview
 path:
   - label: 鸿门宴：樊哙持盾入帐

@@ -13,6 +13,8 @@ yearAccuracy: exact
 yearNote: 元光二年（前 133 年）六月，本纪纪年直接可查。
 place: 马邑
 placeNow: 今山西朔州
+placeIds:
+  - mayi
 belligerents:
   - han
   - xiongnu

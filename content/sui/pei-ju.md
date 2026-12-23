@@ -89,6 +89,7 @@ experiences:
       - work: 隋书
         part: 卷67·列传第三十二 裴矩
         kind: classic
+    personalActivity: true
   - id: xiyu-tuji-zhangye
     label: 掌张掖关市上《西域图记》
     year: 607
@@ -102,6 +103,7 @@ experiences:
       - work: 隋书
         part: 卷67·列传第三十二 裴矩
         kind: classic
+    personalActivity: true
   - id: limian-tujue-yanmen
     label: 离间突厥致雁门之围
     year: 615
@@ -112,6 +114,7 @@ experiences:
       - work: 隋书
         part: 卷67·列传第三十二 裴矩
         kind: classic
+    personalActivity: true
   - id: doujiande-zhaoyi
     label: 佐窦建德掌选定朝仪
     year: 619
@@ -124,6 +127,7 @@ experiences:
       - work: 隋书
         part: 卷67·列传第三十二 裴矩
         kind: classic
+    personalActivity: true
   - id: tingjian-shibui
     label: 廷谏太宗罢试贿之诛
     year: 626
@@ -137,6 +141,7 @@ experiences:
       - work: 旧唐书
         part: 卷63·列传第十三 裴矩
         kind: classic
+    personalActivity: true
 ---
 
 裴矩，字弘大，河东闻喜人。父讷之仕齐为太子舍人。矩襁褓而孤，为伯父裴让之所鞠，及长好学，有智数。让之勉之曰：「观汝神识，足成才士，欲求宦达，当资干世之务。」仕北齐为高平王文学，齐亡不得调。杨坚为定州总管召补记室，受禅迁给事郎。伐陈之役领元帅记室，陈平后晋王广令矩与高颎收陈图籍。

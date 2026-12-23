@@ -72,6 +72,7 @@ experiences:
       - work: 宋史
         part: 卷四百二十九·朱熹传
         kind: classic
+    personalActivity: true
   - id: ehu-zhihui
     label: 淳熙二年与陆九渊兄弟会于信州鹅湖寺，朱陆异同开启儒学对话
     year: 1175
@@ -82,6 +83,7 @@ experiences:
       - work: 宋元学案
         part: 卷四十八·晦翁学案上
         kind: classic
+    personalActivity: true
   - id: bailudong-shuyuan
     label: 淳熙六年知南康军兴复白鹿洞书院，刊行《四书章句集注》
     year: 1179
@@ -92,6 +94,7 @@ experiences:
       - work: 宋史
         part: 卷四百二十九·朱熹传
         kind: classic
+    personalActivity: true
   - id: qingyuan-dangjin
     label: 宁宗朝侍讲四十六日遭韩侂胄罢归，庆元党禁斥为伪学犹著述
     year: 1196
@@ -102,6 +105,7 @@ experiences:
       - work: 宋史
         part: 卷四百二十九·朱熹传
         kind: classic
+    personalActivity: true
 ---
 
 朱熹字元晦，号晦庵，徽州婺源人，生于福建尤溪。父朱松为政和进士，临终托孤于刘子羽，朱熹幼年聪颖，五岁通《孝经》。绍兴十八年（1148）年仅十九岁即中进士第，初任泉州同安县主簿，兴修县学、清查田赋。二十四岁起先后赴延平拜二程三传弟子李侗（李延平）为师，深研格物穷理之说，彻底融会周敦颐、张载、程颢、程颐北宋五子哲学思想，由此立志以继承孔孟道统为己任。孝宗朝虽多次辞召不仕，仅以祠禄官潜心著述讲学，声望日隆。

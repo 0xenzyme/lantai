@@ -72,6 +72,7 @@ experiences:
       - work: 资治通鉴
         part: 卷020·孝武皇帝中之下
         kind: classic
+    personalActivity: true
   - id: ren-liang-xiang
     label: 出为梁相
     yearAccuracy: unknown

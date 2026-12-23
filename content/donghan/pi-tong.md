@@ -68,6 +68,7 @@ experiences:
       - work: 后汉纪
         part: 卷2·更始二年
         kind: classic
+    personalActivity: true
   - id: tangyang
     label: 先遣属吏说开堂阳城
     year: 24
@@ -77,6 +78,7 @@ experiences:
       - work: 后汉书
         part: 卷21·任李万邳刘耿列传
         kind: classic
+    personalActivity: true
   - id: zhui-youlai
     label: 名列十三将军追击尤来等部
     year: 24
@@ -89,6 +91,7 @@ experiences:
       - work: 资治通鉴
         part: 卷040·汉纪三十二
         kind: classic
+    personalActivity: true
   - id: taichang
     label: 封灵寿侯，入洛阳拜太常
     year: 25
@@ -98,6 +101,7 @@ experiences:
       - work: 后汉书
         part: 卷21·任李万邳刘耿列传
         kind: classic
+    personalActivity: true
 ---
 
 邳彤字伟君，信都人，父亲邳吉任辽西太守。王莽时，析钜鹿郡置和成郡，以邳彤为郡卒正（《后汉书》注引《东观记》，卒正职如太守）。刘秀巡行河北，到了下曲阳，邳彤举城归附，刘秀让他继续以太守身份治理当地，留止数日。王郎在邯郸起兵，派将领出略郡县，所到之县莫不奉迎，和成与信都却没有交出去。邳彤得知刘秀从蓟南下，已失去部队，便派五官掾张万、督邮尹绥选调精骑二千余匹，沿路接应，自己也赶到信都会合。

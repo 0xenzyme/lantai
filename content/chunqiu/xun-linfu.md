@@ -61,6 +61,7 @@ experiences:
       - work: 史記
         part: 晉世家
         kind: classic
+    personalActivity: true
   - id: defeats-red-di-at-quliang
     label: 曲梁败赤狄
     year: -594

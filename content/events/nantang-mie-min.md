@@ -13,6 +13,8 @@ yearAccuracy: exact
 yearNote: 通鉴系后晋开运二年、南唐保大三年，唐师取建州，王延政降；公历945。
 place: 建州
 placeNow: 今福建建瓯
+placeIds:
+  - jianzhou-fujian
 belligerents:
   - nantang
   - min

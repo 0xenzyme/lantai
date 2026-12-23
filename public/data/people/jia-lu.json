@@ -56,7 +56,14 @@
       ]
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "id": "jialu-zhihe",
+      "roles": [
+        "person"
+      ]
+    }
+  ],
   "collections": [
     "lidai-zhishui"
   ],
@@ -74,7 +81,8 @@
           "part": "贾鲁传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "taizhou-hongjin-jun",
@@ -89,7 +97,8 @@
           "part": "贾鲁传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "duchuanzao-sanshi",
@@ -104,7 +113,8 @@
           "part": "贾鲁传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     }
   ],
   "sources": [
@@ -113,5 +123,14 @@
       "part": "贾鲁传",
       "kind": "classic"
     }
-  ]
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "高平",
+        "kind": "place",
+        "id": "gaoping"
+      }
+    ]
+  }
 }

@@ -66,6 +66,7 @@ experiences:
       - work: 宋史
         part: 卷四百二十七·邵雍传
         kind: classic
+    personalActivity: true
   - id: shao-yong-luoyang
     label: 移居洛阳天津桥南安居乐道，富弼司马光辈买园筑安乐窝
     year: 1055
@@ -76,6 +77,7 @@ experiences:
       - work: 宋史
         part: 卷四百二十七·邵雍传
         kind: classic
+    personalActivity: true
   - id: shao-yong-huangji
     label: 著《皇极经世书》推究天地运化，以元会运世贯通古今治乱
     year: 1065
@@ -86,6 +88,7 @@ experiences:
       - work: 宋史
         part: 卷四百二十七·邵雍传
         kind: classic
+    personalActivity: true
   - id: shao-yong-wanren
     label: 朝廷数加除命坚辞不就，熙宁十年病卒程颢为志谥号康节
     year: 1077

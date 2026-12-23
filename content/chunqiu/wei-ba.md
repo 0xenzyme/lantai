@@ -35,6 +35,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷38
         kind: classic
+    personalActivity: true
   - id: weiba-pinglu
     label: 奉使聘鲁
     year: -543
@@ -44,6 +45,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷40
         kind: classic
+    personalActivity: true
   - id: weiba-fawu
     label: 率师伐吴
     year: -536

@@ -47,6 +47,7 @@ experiences:
       - work: 明史
         part: 卷176·列传第六十四 商辂
         kind: classic
+    personalActivity: true
   - id: jingwang-jianguo-ru-ge
     label: 郕王监国，入阁预机务
     year: 1449
@@ -60,6 +61,7 @@ experiences:
       - work: 明史
         part: 卷11·景帝本纪
         kind: classic
+    personalActivity: true
   - id: duomen-xialing-chiwei
     label: 夺门后下狱，斥为民
     year: 1457
@@ -73,6 +75,7 @@ experiences:
       - work: 明史
         part: 卷11·景帝本纪
         kind: classic
+    personalActivity: true
   - id: chenghua-furu
     label: 成化三年以故官复入阁
     year: 1467
@@ -82,6 +85,7 @@ experiences:
       - work: 明史
         part: 卷176·列传第六十四 商辂
         kind: classic
+    personalActivity: true
   - id: hezhi-wangzhi-zhishi
     label: 率同官劾汪直，罢西厂，致仕归
     year: 1477
@@ -95,6 +99,7 @@ experiences:
       - work: 明史
         part: 卷14·宪宗本纪
         kind: classic
+    personalActivity: true
 ---
 
 商辂，字弘载，淳安人。乡试举第一，正统十年（1445）会试、殿试皆第一，终明之世，三试第一者惟他一人。除修撰，寻与刘俨等十人进学东阁；丰姿瑰伟，英宗亲简为展书官。

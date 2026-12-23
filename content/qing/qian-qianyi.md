@@ -40,6 +40,7 @@ experiences:
       - work: 清史稿
         part: 卷484·文苑传
         kind: classic
+    personalActivity: true
   - id: qian-qianyi-nanjing-yingjiang
     label: 南京以城迎降豫亲王多铎
     year: 1645
@@ -52,6 +53,7 @@ experiences:
       - work: 清史稿
         part: 卷484·文苑传
         kind: classic
+    personalActivity: true
   - id: qian-qianyi-mingshiguan
     label: 以礼部侍郎管秘书院事、副明史馆
     year: 1646
@@ -64,6 +66,7 @@ experiences:
       - work: 清史稿
         part: 卷4·世祖本纪
         kind: classic
+    personalActivity: true
   - id: qian-qianyi-huangyuqi-an
     label: 黄毓祺案逮讯得放还
     year: 1648

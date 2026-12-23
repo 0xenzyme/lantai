@@ -55,6 +55,7 @@ experiences:
       - work: 资治通鉴
         part: 卷三十九·汉纪三十一
         kind: classic
+    personalActivity: true
   - id: xindu-pianjiang
     label: 信都隶邓禹麾下，独拜偏将军
     year: 24
@@ -69,6 +70,7 @@ experiences:
       - work: 资治通鉴
         part: 卷三十九·汉纪三十一
         kind: classic
+    personalActivity: true
   - id: julux-xiandeng
     label: 钜鹿先登手杀五十余人，拜虎牙大将军
     year: 24
@@ -83,6 +85,7 @@ experiences:
       - work: 资治通鉴
         part: 卷三十九·汉纪三十一
         kind: classic
+    personalActivity: true
   - id: weijun-wei-xin
     label: 行魏郡太守，破卓京、义释李熊
     year: 26
@@ -97,6 +100,7 @@ experiences:
       - work: 资治通鉴
         part: 卷四十·汉纪三十二
         kind: classic
+    personalActivity: true
   - id: luoyang-jian-weixing
     label: 拜太中大夫还朝，谏止帝微行
     year: 29
@@ -107,6 +111,7 @@ experiences:
       - work: 后汉书
         part: 铫期王霸祭遵列传
         kind: classic
+    personalActivity: true
 ---
 
 铫期，字次况，颍川郏人。身长八尺二寸，容貌绝异，矜严有威。父铫猛任桂阳太守，卒于任上；期为父服丧三年，乡里称之。刘秀徇地颍川，闻期志义，召署贼曹掾，期自是追随左右，从徇蓟，遂从平河北。

@@ -45,6 +45,7 @@ experiences:
       - work: 隋书
         part: 高祖纪下
         kind: classic
+    personalActivity: true
   - id: zheng-taichang-kuolehu
     label: 征太常少卿，奏括乐家子弟为乐户
     year: 605
@@ -55,6 +56,7 @@ experiences:
       - work: 隋书
         part: 裴蕴传
         kind: classic
+    personalActivity: true
   - id: maoyue-yushidafu
     label: 条奏貌阅进丁，擢御史大夫参掌机密
     year: 609
@@ -64,6 +66,7 @@ experiences:
       - work: 隋书
         part: 裴蕴传
         kind: classic
+    personalActivity: true
   - id: tui-an-xuangan
     label: 峻法推按杨玄感党与，所戮数万
     year: 613
@@ -76,6 +79,7 @@ experiences:
       - work: 隋书
         part: 炀帝纪下
         kind: classic
+    personalActivity: true
   - id: jiangdu-nan
     label: 江都之难，谋收化及不成，遂见害
     year: 618
@@ -89,6 +93,7 @@ experiences:
       - work: 隋书
         part: 恭帝纪
         kind: classic
+    personalActivity: true
 ---
 
 裴蕴是河东闻喜人。祖父裴之平在梁任卫将军，父亲裴忌在陈任都官尚书，与吴明彻同没于周，赐爵江夏郡公，在隋十余年而卒。裴蕴性明辩，有吏干，在陈历任直阁将军、兴宁令。因父亲在北，他暗中向隋高祖奉表，请求充作内应。

@@ -45,6 +45,7 @@ experiences:
       - work: 汉书
         part: 卷054·李广苏建传
         kind: classic
+    personalActivity: true
   - id: shi-wusun
     label: 本始二年奉使乌孙，持节护其兵
     year: -72
@@ -55,6 +56,7 @@ experiences:
       - work: 汉书
         part: 卷070·傅常郑甘陈段传
         kind: classic
+    personalActivity: true
   - id: youguli-ting
     label: 从乌孙入右谷蠡庭，获三万九千级
     year: -71
@@ -66,6 +68,7 @@ experiences:
       - work: 汉书
         part: 卷070·傅常郑甘陈段传
         kind: classic
+    personalActivity: true
   - id: gong-qiuci
     label: 发三国兵攻龟兹，斩姑翼而还
     year: -70
@@ -77,6 +80,7 @@ experiences:
       - work: 汉书
         part: 卷070·傅常郑甘陈段传
         kind: classic
+    personalActivity: true
   - id: you-jiangjun
     label: 代苏武为典属国，官至右将军
     year: -52
@@ -88,6 +92,7 @@ experiences:
       - work: 汉书
         part: 卷070·傅常郑甘陈段传
         kind: classic
+    personalActivity: true
 ---
 
 常惠，太原人。少时家贫，自奋应募，随栘中监苏武使匈奴，并见拘留十余年，昭帝时乃还。昭帝即位数年，匈奴与汉和亲，汉求苏武等，匈奴诡言武死；后汉使复至匈奴，常惠请其守者与俱，得夜见汉使，教使者谓单于言「天子射上林中，得雁，足有系帛书，言武等在荒泽中」，单于惊谢，武等遂得归。汉嘉惠勤劳，拜为光禄大夫。是时乌孙公主上书言匈奴发骑田车师，车师与匈奴为一，共侵乌孙，唯天子救之。

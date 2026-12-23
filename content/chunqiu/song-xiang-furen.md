@@ -32,6 +32,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷18
         kind: classic
+    personalActivity: true
   - id: xiangfuren-shaojun
     label: 使帅甸杀昭公
     year: -611

@@ -27,6 +27,7 @@ experiences:
       - work: 清史稿
         part: 卷413·刘坤一传
         kind: classic
+    personalActivity: true
   - id: liu-kunyi-dai-jiang-qijun
     label: 代统刘长佑军复抚州建昌
     year: 1858
@@ -36,6 +37,7 @@ experiences:
       - work: 清史稿
         part: 卷413·刘坤一传
         kind: classic
+    personalActivity: true
   - id: liu-kunyi-qin-huangdingfeng
     label: 广西布政使擒黄鼎凤
     year: 1864
@@ -45,6 +47,7 @@ experiences:
       - work: 清史稿
         part: 卷413·刘坤一传
         kind: classic
+    personalActivity: true
   - id: liu-kunyi-jiangxi-xunfu
     label: 剿平思恩南宁土匪、擢江西巡抚
     year: 1865
@@ -54,6 +57,7 @@ experiences:
       - work: 清史稿
         part: 卷413·刘坤一传
         kind: classic
+    personalActivity: true
   - id: liu-kunyi-jiawu-du-shi
     label: 甲午受命钦差大臣督关内外防剿
     year: 1894
@@ -63,6 +67,7 @@ experiences:
       - work: 清史稿
         part: 卷413·刘坤一传
         kind: classic
+    personalActivity: true
   - id: liu-kunyi-dongnan-hubao
     label: 倡议东南互保、联衔请变法
     year: 1900

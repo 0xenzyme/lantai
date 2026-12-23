@@ -43,6 +43,7 @@ views:
   - timeline
   - relations
   - events
+  - works
   - route
 defaultView: overview
 path:

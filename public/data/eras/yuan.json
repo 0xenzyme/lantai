@@ -58,7 +58,7 @@
   "summary": "从建国号大元到顺帝北走大漠，元朝历公元 1271—1368 年；行省制度、南北海运与中外交流并存，末期农民战争将其推回草原。",
   "group": "song-liao-jin-yuan",
   "personCount": 225,
-  "eventCount": 28,
+  "eventCount": 37,
   "body": "铁木真在斡难河之源即皇帝位，后来忽必烈建国号大元，定都大都；崖山一战，南宋覆亡。刘秉忠筑上都、中都城，奏定国号、官制，郭守敬等修成《授时历》，行省制度也在这一时期定型。红巾起义以后，明军攻入大都，元顺帝连夜北奔，退回北方草原。",
   "capitals": [
     {
@@ -492,6 +492,9 @@
       "yearAccuracy": "exact",
       "yearNote": "至正十一年五月起于颍州。徐寿辉同年十月称天完。",
       "place": "颍州",
+      "placeIds": [
+        "yingzhou"
+      ],
       "polity": [
         "yuan"
       ],
@@ -544,6 +547,11 @@
           {
             "text": "徐寿辉",
             "personId": "xu-shouhui"
+          },
+          {
+            "text": "颍州",
+            "kind": "place",
+            "id": "yingzhou"
           }
         ]
       }

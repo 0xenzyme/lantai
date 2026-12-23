@@ -118,6 +118,11 @@
           {
             "text": "乌伯都剌",
             "personId": "wu-bo-du-la"
+          },
+          {
+            "text": "上都",
+            "kind": "place",
+            "id": "shangdu-yuan"
           }
         ]
       }
@@ -135,7 +140,17 @@
           "part": "燕铁木儿传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "上都",
+            "kind": "place",
+            "id": "shangdu-yuan",
+            "occurrence": 1
+          }
+        ]
+      }
     },
     {
       "id": "yan-tiemuer-huxi",
@@ -205,5 +220,14 @@
       "text": "妥懽帖睦尔",
       "personId": "shun-di"
     }
-  ]
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "上都",
+        "kind": "place",
+        "id": "shangdu-yuan"
+      }
+    ]
+  }
 }

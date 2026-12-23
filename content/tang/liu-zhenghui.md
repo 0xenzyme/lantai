@@ -53,6 +53,7 @@ experiences:
       - work: 资治通鉴
         part: 卷183·隋纪
         kind: classic
+    personalActivity: true
   - id: liu-zhenghui-taiyuan
     label: 太原失守，身陷敌营仍密报军情
     year: 619
@@ -66,6 +67,7 @@ experiences:
       - work: 资治通鉴
         part: 卷187·唐纪
         kind: classic
+    personalActivity: true
   - id: liu-zhenghui-peixiang
     label: 以渝襄公配享高祖庙庭
     year: 640
@@ -78,6 +80,7 @@ experiences:
       - work: 旧唐书
         part: 卷3·太宗本纪下
         kind: classic
+    personalActivity: true
 ---
 
 刘政会是滑州胙城人，隋大业年间在太原鹰扬府任司马，率部隶属留守李渊。李世民与刘文静谋起兵，担心副留守王威、高君雅先动手，便让刘政会写下密状。据《资治通鉴》，状中指控他们暗引突厥入寇。那时已经有人向李渊报告，两名副留守想趁到晋祠祈雨时对他下手。李渊与两位副留守同坐视事时，刘文静引他入庭呈状。李渊示意王威等人接状，刘政会当面拒绝，说所告的正是副留守，只能由唐公亲看。高君雅听出状中所指，挽起衣袖大声抗辩，说真正要造反的人想杀了自己。李世民事先已经布兵于街巷，刘文静等随即将两人下狱。数日后突厥骑兵果然到了晋阳城外，城中人越发相信密状所言，王威、高君雅也在这时被杀。

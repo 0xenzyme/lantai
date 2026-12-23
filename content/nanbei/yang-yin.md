@@ -37,6 +37,7 @@ experiences:
       - work: 北齐书
         part: 杨愔传
         kind: classic
+    personalActivity: true
   - id: yang-yin-xuanxiao
     label: 典选二十载
     year: 550
@@ -47,6 +48,7 @@ experiences:
       - work: 北齐书
         part: 杨愔传
         kind: classic
+    personalActivity: true
   - id: yang-yin-qianming
     label: 乾明伏诛
     year: 560
@@ -57,6 +59,7 @@ experiences:
       - work: 北齐书
         part: 杨愔传
         kind: classic
+    personalActivity: true
 ---
 
 杨愔字遵彦，弘农华阴人，魏司空杨津之子。幼年丧母，至舅源子恭所诵《诗》至《渭阳》辄号泣，被目以静裕有家风。魏末丧乱，没葛荣，诈喑吐血得脱；永安间扈孝庄北归，劝阻从父侃南奔，有名节之断。莊帝诛尔朱后，随津之镇并州；孝庄幽崩，道遇杨宽见执，至相州求自缢，得高昂兄弟收纳，流落累载。

@@ -29,6 +29,7 @@ experiences:
       - work: 春秋左傳正義
         part: 昭公十四年
         kind: classic
+    personalActivity: true
   - id: ju-jiao-return
     label: 由齐纳回莒国
     year: -519

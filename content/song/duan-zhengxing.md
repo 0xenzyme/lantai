@@ -42,6 +42,7 @@ experiences:
       - work: 滇考
         part: 卷上·大理国
         kind: classic
+    personalActivity: true
   - id: era-yongzhen
     label: 改元永贞
     year: 1148
@@ -57,6 +58,7 @@ experiences:
       - work: 滇考
         part: 卷上·大理国
         kind: classic
+    personalActivity: true
   - id: gao-liangcheng-retires
     label: 高量成让相位退居威楚
     yearAccuracy: unknown

@@ -82,6 +82,7 @@ experiences:
       - work: 三国志
         part: 魏书·武帝纪
         kind: classic
+    personalActivity: true
   - id: send-horses-guandu
     label: 官渡送马
     year: 200
@@ -98,6 +99,7 @@ experiences:
       - work: 资治通鉴
         part: 卷六十三
         kind: classic
+    personalActivity: true
   - id: defeat-guo-yuan
     label: 汾水击斩郭援
     year: 202
@@ -111,6 +113,7 @@ experiences:
       - work: 资治通鉴
         part: 卷六十四
         kind: classic
+    personalActivity: true
   - id: become-xiangguo
     label: 迁魏相国
     year: 216
@@ -129,6 +132,7 @@ experiences:
       - work: 资治通鉴
         part: 卷六十八
         kind: classic
+    personalActivity: true
   - id: death-taihe
     label: 太和四年薨
     year: 230

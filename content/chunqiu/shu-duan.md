@@ -41,6 +41,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
   - id: defeated-and-flees-to-gong
     label: 京叛、鄢被攻，出奔共
     year: -722

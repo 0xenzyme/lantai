@@ -73,6 +73,7 @@ experiences:
       - work: 新唐书
         part: 卷98·列传第二十三 王珪
         kind: classic
+    personalActivity: true
   - id: zhao-jianyi
     label: 建成死后召为谏议大夫
     year: 626
@@ -103,6 +104,7 @@ experiences:
       - work: 旧唐书
         part: 卷70·列传第二十 王珪
         kind: classic
+    personalActivity: true
   - id: qian-tongzhou
     label: 坐泄漏禁中语，左迁同州刺史
     year: 633
@@ -122,6 +124,7 @@ experiences:
       - work: 旧唐书
         part: 卷3·本纪第三 太宗下
         kind: classic
+    personalActivity: true
   - id: wei-wang-shi
     label: 为魏王泰师
     year: 637
@@ -134,6 +137,7 @@ experiences:
       - work: 旧唐书
         part: 卷70·列传第二十 王珪
         kind: classic
+    personalActivity: true
 ---
 
 王珪，字叔玠。旧传称太原祁人，在魏为乌丸氏，曾祖神念自魏奔梁，复姓王氏，祖僧辩为梁太尉、尚书令，父顗为北齐乐陵太守。新传云世居郿。旧传季叔颇曰：「门户所寄，唯在此儿耳。」新传作季父颇而无此语。旧传云开皇末为奉礼郎；新传云开皇十三年召入秘书内省，雠定群书，为太常治礼郎。颇坐汉王谅反被诛，珪亡命南山十余岁。隐居与房玄龄、杜如晦善。母李令与所游偕来。玄龄等过其家，李曰：「二客公辅才，汝贵不疑。」

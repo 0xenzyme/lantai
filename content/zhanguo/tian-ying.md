@@ -41,6 +41,7 @@ experiences:
       - work: 資治通鑑
         part: 卷002
         kind: classic
+    personalActivity: true
   - id: tian-ying-envoy
     label: 使于韩、魏并参与盟会
     year: -336
@@ -54,6 +55,7 @@ experiences:
       - work: 史記三家註
         part: 六國年表
         kind: classic
+    personalActivity: true
   - id: tian-ying-minister
     label: 任齐宣王相十一年
     year: -334
@@ -69,6 +71,7 @@ experiences:
       - work: 資治通鑑
         part: 卷002
         kind: classic
+    personalActivity: true
   - id: tian-ying-xue
     label: 封于薛
     year: -322

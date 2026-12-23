@@ -15,6 +15,9 @@
   "yearNote": "通鉴卷67系建安二十年八月：孙权率众十万围合肥，张辽李典乐进七千守军拒之，夜募八百人冲垒；三国志·吴书·吴主传「權與淩統、甘寧等在津北爲魏將張遼所襲」。同年内之事。",
   "place": "逍遥津（合肥城东）",
   "placeNow": "今安徽合肥旧城东北（逍遥津公园一带）",
+  "placeIds": [
+    "xiaoyaojin"
+  ],
   "belligerents": [
     "wei",
     "wu"
@@ -72,6 +75,11 @@
       {
         "text": "乐进",
         "personId": "yue-jin"
+      },
+      {
+        "text": "逍遥津",
+        "kind": "place",
+        "id": "xiaoyaojin"
       }
     ],
     "result": [
@@ -82,6 +90,11 @@
       {
         "text": "孙权",
         "personId": "sun-quan"
+      },
+      {
+        "text": "逍遥津",
+        "kind": "place",
+        "id": "xiaoyaojin"
       }
     ]
   },

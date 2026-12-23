@@ -72,6 +72,7 @@ experiences:
       - work: 资治通鉴
         part: 卷三十九·汉纪三十一
         kind: classic
+    personalActivity: true
   - id: bie-po-daqiang
     label: 拜偏将军从平河北，别破大枪于卢奴
     year: 25
@@ -89,6 +90,7 @@ experiences:
       - work: 资治通鉴
         part: 卷四十·汉纪三十二
         kind: classic
+    personalActivity: true
   - id: chen-kai-shangdongmen
     label: 晨开上东门，大战武库下
     year: 25
@@ -105,6 +107,7 @@ experiences:
       - work: 资治通鉴
         part: 卷四十·汉纪三十二
         kind: classic
+    personalActivity: true
   - id: yedeng-wancheng
     label: 夜登宛城，孤绝守南阳
     year: 26
@@ -121,6 +124,7 @@ experiences:
       - work: 资治通鉴
         part: 卷四十·汉纪三十二
         kind: classic
+    personalActivity: true
   - id: zuocao-dingfeng-hefei
     label: 帝征南阳后拜左曹，定封合肥侯
     year: 30
@@ -134,6 +138,7 @@ experiences:
       - work: 资治通鉴
         part: 卷四十一·汉纪三十三
         kind: classic
+    personalActivity: true
 ---
 
 坚镡字子伋，颍川襄城人，郡县吏出身。世祖讨河北，或有人举荐，因得召见，光武「以其吏能，署主簿」。袁宏《后汉纪》记冯异、铫期、坚镡、祭遵、臧宫、王霸皆以掾吏从至河北，他是光武在河北倚用的颍川吏员之一。其后拜偏将军，从平河北，别击破大枪于卢奴；建武元年萧王北击尤来、大枪、五幡于元氏，镡名列耿弇传所载十三将军，追贼至潞东、平谷，再战斩首万三千余级，穷追至右北平无终、土垠之间而还。

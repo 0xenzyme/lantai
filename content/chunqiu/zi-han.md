@@ -51,6 +51,7 @@ experiences:
       - work: 春秋左傳正義
         part: 成公十年
         kind: classic
+    personalActivity: true
   - id: retakes-xinshi
     label: 楚侵郑时攻楚取新石
     year: -576
@@ -60,6 +61,7 @@ experiences:
       - work: 春秋左傳正義
         part: 成公十有五年
         kind: classic
+    personalActivity: true
   - id: governs-after-chenggong
     label: 郑成公去世后当国
     year: -571

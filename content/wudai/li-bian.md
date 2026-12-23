@@ -59,6 +59,7 @@ experiences:
       - work: 新五代史
         part: 卷62·南唐世家第二·李昪
         kind: classic
+    personalActivity: true
   - id: refuses-attack-wuyue
     label: 拒绝趁火攻吴越
     year: 942
@@ -68,6 +69,7 @@ experiences:
       - work: 新五代史
         part: 卷62·南唐世家第二·李昪
         kind: classic
+    personalActivity: true
 ---
 
 李昪字正伦，徐州人。唐末动乱中，他年少失去父亲，流寓濠、泗之间。杨行密攻取濠州后收养了他，却因杨氏诸子不能相容，将他交给徐温抚养。李昪因此冒徐姓，名知诰。成年后，他在吴国统领楼船军，驻兵金陵，又因协助攻取宣州而任升州刺史。江淮初定，各州多由武人掌政，以征赋备战为急；他却接纳儒者，勤俭治州，宽缓施政。徐温见升州府库充实、城防整饬，将他改任润州刺史。

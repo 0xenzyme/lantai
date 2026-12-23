@@ -46,6 +46,7 @@ experiences:
       - work: 宋史
         part: 卷三百六十九·列传第一百二十八·张俊传
         kind: classic
+    personalActivity: true
   - id: miao-liu-qinwang
     label: 建炎三年苗刘之变，拒矫诏引兵赴平江勤王
     year: 1129
@@ -59,6 +60,7 @@ experiences:
       - work: 宋史
         part: 卷二十五·本纪第二十五·高宗二
         kind: classic
+    personalActivity: true
   - id: jinjun-dujiang
     label: 金军渡江，留驻明州两败金兵
     yearAccuracy: unknown
@@ -78,6 +80,7 @@ experiences:
       - work: 宋史
         part: 卷三百六十九·列传第一百二十八·张俊传
         kind: classic
+    personalActivity: true
   - id: shaoxing-shoubing
     label: 绍兴十一年拜枢密使，首请纳所统兵
     yearAccuracy: unknown

@@ -131,6 +131,7 @@ views:
   - timeline
   - relations
   - events
+  - works
 defaultView: overview
 path:
   - label: 武帝托孤：霍光辅政的起点

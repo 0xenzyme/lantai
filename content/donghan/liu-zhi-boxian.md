@@ -59,6 +59,7 @@ experiences:
       - work: 后汉书
         part: 卷1上·光武帝纪第一上
         kind: classic
+    personalActivity: true
   - id: shuo-jiang-liuyang
     label: 单车说降真定王刘扬十余万众
     year: 24
@@ -73,6 +74,7 @@ experiences:
       - work: 资治通鉴
         part: 卷039·汉纪三十一
         kind: classic
+    personalActivity: true
   - id: wei-luoyang
     label: 以骁骑将军围洛阳数月
     year: 25
@@ -84,6 +86,7 @@ experiences:
       - work: 后汉书
         part: 卷17·冯岑贾列传
         kind: classic
+    personalActivity: true
   - id: ji-mixian-zhanmo
     label: 讨密县贼战殁，更封昌城侯
     year: 26
@@ -98,6 +101,7 @@ experiences:
       - work: 后汉书
         part: 卷1上·光武帝纪第一上
         kind: classic
+    personalActivity: true
 ---
 
 刘植字伯先，巨鹿昌城人。王郎诈称成帝子子舆起兵邯郸，河北郡国多应之；植与弟喜、从兄歆率宗族宾客，聚兵数千人据昌城。更始二年（24），王郎移檄购光武，世祖自蓟晨夜南驰；昌城人刘植与宋子人耿纯「各率宗亲子弟，据其县邑，以奉光武」，植闻世祖从蓟还，乃开门迎之，拜骁骑将军，喜、歆为偏将军，皆为列侯。

@@ -33,6 +33,7 @@ experiences:
       - work: 清史稿
         part: 卷249·列传三十六·鳌拜
         kind: classic
+    personalActivity: true
   - id: aobai-jinzhou-xianzhen
     label: 崇德六年围锦州先陷阵、擢巴牙喇纛章京
     year: 1641
@@ -42,6 +43,7 @@ experiences:
       - work: 清史稿
         part: 卷249·列传三十六·鳌拜
         kind: classic
+    personalActivity: true
   - id: aobai-zhangxianzhong
     label: 从阿济格征湖广、阵斩张献忠
     year: 1645
@@ -51,6 +53,7 @@ experiences:
       - work: 清史稿
         part: 卷249·列传三十六·鳌拜
         kind: classic
+    personalActivity: true
   - id: aobai-shou-guming-fuzheng
     label: 顺治十八年受顾命辅政
     year: 1661
@@ -60,6 +63,7 @@ experiences:
       - work: 清史稿
         part: 卷249·列传三十六·鳌拜
         kind: classic
+    personalActivity: true
   - id: aobai-huandi-jiaozhi-qishi
     label: 圈地之争矫旨弃市三大臣
     year: 1666
@@ -72,6 +76,7 @@ experiences:
       - work: 清史稿
         part: 卷249·列传三十六·鳌拜
         kind: classic
+    personalActivity: true
   - id: aobai-beiqin-jinbi
     label: 康熙八年下诏逮治、列罪三十禁锢死
     year: 1669
@@ -84,6 +89,7 @@ experiences:
       - work: 清史稿
         part: 卷6·本纪六·圣祖本纪一
         kind: classic
+    personalActivity: true
 ---
 
 鳌拜为瓜尔佳氏，满洲镶黄旗人，卫齐第三子。早年以巴牙喇壮达从征，天聪八年授牛录章京世职、任甲喇额真。崇德二年他作为前锋渡海攻克皮岛，因功晋三等梅勒章京并获“巴图鲁”称号；六年随济尔哈朗围锦州，洪承畴援军抵达时先陷阵，史稿称五战皆捷、追击擒斩甚众，后升巴牙喇纛章京。崇德八年，他随阿巴泰击败明守关将、进逼燕京并略山东，凯旋又击败明总督范志完与吴三桂部，因功晋三等昂邦章京。顺治元年定燕京后，世祖考核功绩，因鳌拜忠勤而进其品级。

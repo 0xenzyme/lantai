@@ -55,6 +55,7 @@ experiences:
       - work: 宋史
         part: 卷三百一十一·吕夷简传
         kind: classic
+    personalActivity: true
   - id: lv-yijian-baixiang
     label: 乾兴元年拜同平章事进中书侍郎，周旋太后临朝保护仁宗幼主
     year: 1022
@@ -65,6 +66,7 @@ experiences:
       - work: 宋史
         part: 卷三百一十一·吕夷简传
         kind: classic
+    personalActivity: true
   - id: lv-yijian-dingbian
     label: 康定初西夏叛扰，不计前嫌荐引范仲淹韩琦宣抚陕西御边
     year: 1040
@@ -75,6 +77,7 @@ experiences:
       - work: 宋史
         part: 卷三百一十一·吕夷简传
         kind: classic
+    personalActivity: true
   - id: lv-yijian-shishi
     label: 庆历三年以太尉致仕进封许国公，四年薨逝赠太师谥文靖
     year: 1044

@@ -33,6 +33,7 @@ experiences:
       - work: 北史
         part: 卷005·恭帝
         kind: classic
+    personalActivity: true
   - id: tuoba-kuo-zhouli
     label: 初行周礼建六官
     year: 556
@@ -43,6 +44,7 @@ experiences:
       - work: 北史
         part: 卷005·恭帝
         kind: classic
+    personalActivity: true
   - id: tuoba-kuo-shanwei
     label: 逊位于宇文觉
     year: 557

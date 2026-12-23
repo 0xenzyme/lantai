@@ -65,6 +65,7 @@ experiences:
       - work: 资治通鉴
         part: 卷55 汉纪四十七
         kind: classic
+    personalActivity: true
   - id: zun-huangtaihou
     label: 尊为皇太后，临朝
     year: 167
@@ -78,6 +79,7 @@ experiences:
       - work: 资治通鉴
         part: 卷56 汉纪四十八
         kind: classic
+    personalActivity: true
   - id: ding-ce-lingdi
     label: 临朝定策立灵帝
     year: 168
@@ -94,6 +96,7 @@ experiences:
       - work: 资治通鉴
         part: 卷56 汉纪四十八
         kind: classic
+    personalActivity: true
   - id: qian-nangong-yuntai
     label: 政变后被迁南宫云台
     year: 168
@@ -110,6 +113,7 @@ experiences:
       - work: 资治通鉴
         part: 卷56 汉纪四十八
         kind: classic
+    personalActivity: true
   - id: beng-xuanling
     label: 感疾崩，合葬宣陵
     year: 172

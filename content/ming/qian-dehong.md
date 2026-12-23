@@ -52,6 +52,7 @@ experiences:
       - work: 明史
         part: 卷195·王守仁传
         kind: classic
+    personalActivity: true
   - id: huishi-jing-gui
     label: 举会试径归，十一年始成进士
     year: 1526
@@ -73,6 +74,7 @@ experiences:
       - work: 明史
         part: 卷283·儒林传二·钱德洪
         kind: classic
+    personalActivity: true
   - id: guo-xun-yu
     label: 郭勋狱忤旨，两下诏狱
     yearAccuracy: unknown

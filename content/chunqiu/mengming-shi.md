@@ -38,6 +38,7 @@ experiences:
       - work: 春秋左傳正義
         part: 僖公三十二年
         kind: classic
+    personalActivity: true
   - id: mengming-xiaobai
     label: 殽败被俘获释
     year: -627
@@ -47,6 +48,7 @@ experiences:
       - work: 春秋左傳正義
         part: 僖公三十三年
         kind: classic
+    personalActivity: true
   - id: mengming-pengya
     label: 彭衙再败后修政
     year: -625
@@ -56,6 +58,7 @@ experiences:
       - work: 春秋左傳正義
         part: 文公二年
         kind: classic
+    personalActivity: true
   - id: mengming-wangguan
     label: 秦取王官并封殽尸
     year: -624

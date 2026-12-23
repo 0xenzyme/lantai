@@ -14,6 +14,8 @@ yearNote: 康熙二十四年（1685）五月甲申彭春攻雅克萨、额里克
 endYear: 1686
 endYearAccuracy: exact
 place: 雅克萨
+placeIds:
+  - yaksa
 belligerents:
   - qing
   - eluosi

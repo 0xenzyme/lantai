@@ -54,6 +54,7 @@ experiences:
       - work: 宋史
         part: 卷三百一十三·列传第七十二·文彦博
         kind: classic
+    personalActivity: true
   - id: zhihe-bingxiang
     label: 至和二年与富弼同日拜相，仁宗重病之际镇定宿卫安稳社稷
     year: 1055
@@ -64,6 +65,7 @@ experiences:
       - work: 续资治通鉴长编
         part: 卷一百八十至卷一百八十三
         kind: classic
+    personalActivity: true
   - id: xining-zhengxinfa
     label: 熙宁间以枢密使极论青苗市易不便，不合王安石出判河阳
     year: 1069
@@ -74,6 +76,7 @@ experiences:
       - work: 宋史
         part: 卷三百一十三·列传第七十二·文彦博
         kind: classic
+    personalActivity: true
   - id: yuanyou-yuanlao
     label: 元祐初年近八十复起平章军国重事，历仕四朝九十二岁薨
     year: 1086

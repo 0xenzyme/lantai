@@ -30,6 +30,7 @@ experiences:
       - work: 旧唐书
         part: 卷169·列传第一百十九
         kind: classic
+    personalActivity: true
   - id: taihe-9-ganlu-wang-ya
     label: 甘露之变腰斩
     year: 835
@@ -39,6 +40,7 @@ experiences:
       - work: 旧唐书
         part: 卷169·列传第一百十九
         kind: classic
+    personalActivity: true
 ---
 
 王涯字广津，太原人，贞元八年进士擢第，又登宏辞科。早年任蓝田尉，后来入翰林，历右拾遗、左补阙、起居舍人等职。元和三年，他因宰相李吉甫不满而罢翰林学士，先降为都官员外郎，再贬虢州司马；此后又入朝任吏部、兵部职务，并知制诰。元和十一年，他拜中书侍郎、同平章事，十三年罢相。其官位在入仕与贬黜之间反复，仕途并非一路升迁。

@@ -48,6 +48,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
   - id: weijiang-ronge
     label: 受命和戎
     year: -569
@@ -57,6 +58,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷29
         kind: classic
+    personalActivity: true
   - id: weijiang-music
     label: 获晋侯赐乐
     year: -562
@@ -73,6 +75,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
   - id: weijiang-attack-shi
     label: 下军攻克邿
     year: -555

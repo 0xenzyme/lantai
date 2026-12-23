@@ -32,6 +32,7 @@ experiences:
       - work: 元史
         part: 脱脱传
         kind: classic
+    personalActivity: true
   - id: tuotuo-gengxin
     label: 拜相更化
     year: 1341
@@ -41,6 +42,7 @@ experiences:
       - work: 元史
         part: 脱脱传
         kind: classic
+    personalActivity: true
   - id: tuotuo-sanshi
     label: 总裁三史
     year: 1343
@@ -50,6 +52,7 @@ experiences:
       - work: 元史
         part: 脱脱传
         kind: classic
+    personalActivity: true
   - id: tuotuo-hongjin
     label: 镇抚红巾
     year: 1352
@@ -60,6 +63,7 @@ experiences:
       - work: 元史
         part: 脱脱传
         kind: classic
+    personalActivity: true
   - id: tuotuo-death
     label: 流窜见鸩
     year: 1355
@@ -69,6 +73,7 @@ experiences:
       - work: 元史
         part: 脱脱传
         kind: classic
+    personalActivity: true
 ---
 
 脱脱字大用，马札儿台长子，生而岐嶷异于常儿；就学时师浦江吴直方，自言愿服古人嘉言善行终身，不必终日危坐读书。稍长膂力过人，年十五为皇太子怯怜口怯薛官，天历二年入觐，文宗见之悦曰此子后必可大用。历迁内宰司丞、忠翊侍卫亲军都指挥使、同知枢密院事；至元元年平唐其势余党，四年晋御史大夫，大振纲纪，扈从还京谏帝勿畋于保安，帝纳其言。

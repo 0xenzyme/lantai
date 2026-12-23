@@ -64,6 +64,7 @@ experiences:
       - work: 资治通鉴
         part: 卷53·汉纪四十五
         kind: classic
+    personalActivity: true
   - id: zhu-zhenglu
     label: 著《政论》
     year: 151
@@ -77,6 +78,7 @@ experiences:
       - work: 资治通鉴
         part: 卷53·汉纪四十五
         kind: classic
+    personalActivity: true
   - id: chu-wei-wuyuan-taishou
     label: 出为五原太守
     yearAccuracy: unknown
@@ -100,6 +102,7 @@ experiences:
       - work: 资治通鉴
         part: 卷54·汉纪四十六
         kind: classic
+    personalActivity: true
   - id: jian-bai-liaodong-taishou
     label: 荐拜辽东太守，道遭母丧
     yearAccuracy: unknown

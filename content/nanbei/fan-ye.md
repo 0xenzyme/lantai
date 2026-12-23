@@ -60,6 +60,7 @@ experiences:
       - work: 宋书
         part: 范晔传
         kind: classic
+    personalActivity: true
   - id: fan-ye-houshu
     label: 后汉书成
     event: houshu-chengshu
@@ -79,6 +80,7 @@ experiences:
       - work: 宋书
         part: 范晔传
         kind: classic
+    personalActivity: true
 ---
 
 范晔字蔚宗，顺阳人，车骑将军范泰少子。母如厕产之，额为砖所伤，因以砖为小字；出继从伯范弘之，袭武兴县侯。幼好学，博涉经史，善属文，又晓音律隶书。年十七不赴州辟，入仕历相国掾、彭城王义康府参军，后入尚书、秘书，再迁吏部郎，际会元嘉朝实学名士之时。

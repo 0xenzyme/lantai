@@ -16,6 +16,9 @@
   "endYear": 1642,
   "endYearAccuracy": "exact",
   "place": "松山",
+  "placeIds": [
+    "songshan-jinzhou"
+  ],
   "belligerents": [
     "ming",
     "qing"
@@ -63,12 +66,22 @@
       {
         "text": "洪承畴",
         "personId": "hong-chengchou"
+      },
+      {
+        "text": "松山",
+        "kind": "place",
+        "id": "songshan-jinzhou"
       }
     ],
     "result": [
       {
         "text": "洪承畴",
         "personId": "hong-chengchou"
+      },
+      {
+        "text": "松山",
+        "kind": "place",
+        "id": "songshan-jinzhou"
       }
     ]
   },

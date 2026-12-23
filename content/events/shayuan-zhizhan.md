@@ -12,6 +12,8 @@ year: 537
 yearAccuracy: exact
 place: 沙苑
 placeNow: 今陕西大荔南
+placeIds:
+  - shayuan
 belligerents:
   - dongwei
   - xiwei

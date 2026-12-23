@@ -127,6 +127,7 @@ experiences:
         work: 明史
         part: 卷103·表第四·诸王世表四（郑藩）
         kind: classic
+    personalActivity: true
   - id: wanli-19-rang-yi-mengjin
     label: 父薨让爵，疏归盟津一房
     year: 1591
@@ -144,6 +145,7 @@ experiences:
     note: 正月上疏请宗室皆得儒服就试，毋论中外职，中式者视才品器使，诏允行。
     sources:
       - *a2
+    personalActivity: true
   - id: wanli-23-jin-lisuan-lelyu-shu
     label: 进圣寿万年历、律历融通与乐律书
     year: 1595
@@ -152,6 +154,7 @@ experiences:
     sources:
       - *a2
       - *a1
+    personalActivity: true
 ---
 
 朱载堉是郑恭王朱厚烷的嫡长子，郑藩封地在怀庆。嘉靖二十五年（1546）他受封郑世子。世宗崇信斋醮，诸王争遣使进香，厚烷独不遣；二十七年七月厚烷上书请帝修德讲学，进《居敬》《穷理》《克己》《存诚》四箴，语切直，触怒世宗。二十九年宗人朱祐橏乘机告变，厚烷削爵，禁锢凤阳。载堉笃学有至性，痛父非罪见系，在宫门外筑土室，席槁独处十九年；隆庆元年（1567）厚烷复爵还邸，他才归宫。

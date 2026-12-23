@@ -59,6 +59,7 @@ experiences:
       - work: 资治通鉴
         part: 卷59
         kind: classic
+    personalActivity: true
   - id: ling-jizhou-mu
     label: 夺冀州，领冀州牧
     year: 191
@@ -71,6 +72,7 @@ experiences:
       - work: 资治通鉴
         part: 卷60
         kind: classic
+    personalActivity: true
   - id: mie-gongsun-zan-ding-youzhou
     label: 击破公孙瓒，遂定幽土
     year: 199
@@ -87,6 +89,7 @@ experiences:
       - work: 后汉书
         part: 袁绍刘表列传
         kind: classic
+    personalActivity: true
   - id: guandu-zhizhan
     label: 官渡之战
     yearAccuracy: unknown

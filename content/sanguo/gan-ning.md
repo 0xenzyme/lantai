@@ -38,6 +38,7 @@ experiences:
       - work: 三國志
         part: 卷55·甘寧傳
         kind: classic
+    personalActivity: true
   - id: ganning-yiling
     label: 破曹于乌林并径取夷陵坚守待援
     year: 208
@@ -50,6 +51,7 @@ experiences:
       - work: 三國志
         part: 卷54·周瑜傳
         kind: classic
+    personalActivity: true
   - id: ganning-wancheng
     label: 任升城督破皖城，拜折冲将军
     year: 214
@@ -62,6 +64,7 @@ experiences:
       - work: 三國志
         part: 卷54·呂蒙傳
         kind: classic
+    personalActivity: true
   - id: ganning-yiyang
     label: 随鲁肃镇益阳，夜以千兵拒关羽
     yearAccuracy: unknown
@@ -87,6 +90,7 @@ experiences:
       - work: 三國志
         part: 卷55·甘寧傳
         kind: classic
+    personalActivity: true
 ---
 
 甘宁，字兴霸，巴郡临江人。《三国志·甘宁传》裴注引《吴书》称其先本南阳人，客居巴郡，甘宁曾为郡吏、举计掾、补蜀郡丞，不久弃官归家。他少有气力，好游侠，招聚轻薄少年为渠帅，挟持弓弩，身负羽毦、腰带铜铃，乡民闻铃声即知甘宁将至；出入水陆侍从皆衣文绣，行止豪奢，对礼遇己者倾心交欢，否则纵部下掠其资财。如此二十余年后，甘宁止息攻劫，颇读诸子，率部往依刘表，居南阳而不见进用，又转投江夏太守黄祖，仍被视同凡庸。其间孙权攻黄祖，甘宁断后善射，射杀吴将凌操，黄祖得免而仍不加礼遇。赖黄祖都督苏飞屡荐并助其出任邾长，甘宁得以招合旧部数百人，乘隙东归孙吴。

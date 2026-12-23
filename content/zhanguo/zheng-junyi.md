@@ -54,6 +54,7 @@ experiences:
       - work: 史記三家註
         part: 六國年表
         kind: classic
+    personalActivity: true
   - id: fall-of-yangcheng
     label: 韩取阳城
     year: -385
@@ -69,6 +70,7 @@ experiences:
       - work: 史記三家註
         part: 六國年表
         kind: classic
+    personalActivity: true
   - id: ends-with-loss-of-zheng
     label: 在位末郑国被韩吞并
     year: -375

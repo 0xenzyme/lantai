@@ -61,6 +61,7 @@ experiences:
       - work: 汉书
         part: 卷088·儒林传
         kind: classic
+    personalActivity: true
   - id: ying-shengong
     label: 弟子王臧、赵绾请立明堂，武帝安车蒲轮迎申公
     year: -140
@@ -82,6 +83,7 @@ experiences:
       - work: 汉书
         part: 卷088·儒林传
         kind: classic
+    personalActivity: true
   - id: dizi-zhubo
     label: 弟子为博士十余人，鲁诗有韦氏学
     yearAccuracy: unknown

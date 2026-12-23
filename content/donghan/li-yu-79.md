@@ -66,6 +66,7 @@ experiences:
       - work: 后汉书
         part: 儒林列传下
         kind: classic
+    personalActivity: true
   - id: baihu-guan-nan-jia-kui
     label: 白虎观以《公羊》义难贾逵
     year: 79
@@ -94,6 +95,7 @@ experiences:
       - work: 后汉书
         part: 马援列传
         kind: classic
+    personalActivity: true
 ---
 
 扶风漆人，字元春，少习《公羊春秋》，沉思专精，博览书传，知名太学，深为班固所重，固奏记荐于东平王苍，由是京师贵戚争往交之。州郡请召，育到，辄辞病去。

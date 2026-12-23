@@ -62,6 +62,7 @@ experiences:
       - work: 资治通鉴
         part: 卷264·唐纪八十
         kind: classic
+    personalActivity: true
   - id: jizuo
     label: 柩前即皇帝位
     year: 904
@@ -74,6 +75,7 @@ experiences:
       - work: 资治通鉴
         part: 卷265·唐纪八十一
         kind: classic
+    personalActivity: true
   - id: baima-yi-zhi-huo
     label: 白马驿之祸
     yearAccuracy: unknown
@@ -105,6 +107,7 @@ experiences:
       - work: 资治通鉴
         part: 卷266·后梁纪一
         kind: classic
+    personalActivity: true
 ---
 
 李柷是唐昭宗第九子，母为积善太后何氏。景福元年九月三日生于大内。乾宁四年封辉王，名为祚。旧唐书系于二月，新唐书与资治通鉴系于十月甲子。天复三年二月，昭宗欲以皇子为诸道兵马元帅，以朱全忠为副。崔胤请用辉王祚。昭宗说：「濮王长。」崔胤承朱全忠密旨，利其冲幼，固请。李柷拜开府仪同三司，充诸道兵马元帅，朱全忠充副元帅。新唐书称诸道兵马都元帅。

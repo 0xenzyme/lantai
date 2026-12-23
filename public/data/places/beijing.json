@@ -17,8 +17,8 @@
     39.9042
   ],
   "summary": "燕蓟古镇，自辽南京、金中都、元大都至明清京师，长期为北方军事与帝国中心。",
-  "eventCount": 77,
-  "personCount": 205,
+  "eventCount": 85,
+  "personCount": 207,
   "dynasties": [
     "warring-states",
     "qin",
@@ -1174,6 +1174,11 @@
           {
             "text": "杨业",
             "personId": "yang-ye"
+          },
+          {
+            "text": "岐沟关",
+            "kind": "place",
+            "id": "qigouguan"
           }
         ],
         "result": [
@@ -1188,6 +1193,11 @@
           {
             "text": "杨业",
             "personId": "yang-ye"
+          },
+          {
+            "text": "岐沟关",
+            "kind": "place",
+            "id": "qigouguan"
           }
         ]
       }
@@ -1245,7 +1255,16 @@
           "part": "天祚皇帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "出河店",
+            "kind": "place",
+            "id": "chuhedian"
+          }
+        ]
+      }
     },
     {
       "id": "shou-yanyun",
@@ -1617,6 +1636,11 @@
             "personId": "tie-mu-zhen"
           },
           {
+            "text": "野狐岭",
+            "kind": "place",
+            "id": "yehuling"
+          },
+          {
             "text": "汴京",
             "kind": "place",
             "id": "kaifeng"
@@ -1625,6 +1649,11 @@
             "text": "三峰山之战",
             "kind": "event",
             "id": "sanfengshan-zhizhan"
+          },
+          {
+            "text": "蔡州",
+            "kind": "place",
+            "id": "caizhou"
           }
         ]
       }
@@ -1873,6 +1902,11 @@
           {
             "text": "忽必烈",
             "personId": "hu-bi-lie"
+          },
+          {
+            "text": "上都",
+            "kind": "place",
+            "id": "shangdu-yuan"
           },
           {
             "text": "泉州",
@@ -2169,6 +2203,72 @@
       }
     },
     {
+      "id": "shizu-beng-chengzong-jiwei",
+      "name": "忽必烈崩、成宗即位",
+      "display": "忽必烈崩",
+      "kind": "point",
+      "type": "political",
+      "catalogs": [
+        "history"
+      ],
+      "importance": 3,
+      "year": 1294,
+      "yearAccuracy": "exact",
+      "yearNote": "《元史·世祖本纪》记至元三十一年正月癸酉帝崩于紫檀殿，夏四月皇孙至上都即皇帝位；即1294年。",
+      "place": "大都",
+      "placeNow": "今北京",
+      "placeIds": [
+        "beijing"
+      ],
+      "polity": [
+        "yuan"
+      ],
+      "people": [
+        "hu-bi-lie",
+        "cheng-zong"
+      ],
+      "result": "世祖崩于紫檀殿，在位三十五年，寿八十；皇孙铁穆耳至上都即皇帝位，是为成宗。",
+      "aliases": [
+        "忽必烈去世"
+      ],
+      "dynasties": [
+        "yuan"
+      ],
+      "desc": "至元三十一年春正月，帝不豫，免朝贺。庚午帝大渐，癸酉崩于紫檀殿，在位三十五年，寿八十。亲王诸大臣发使告哀于皇孙；夏四月，皇孙至上都，甲午即皇帝位，是为成宗。",
+      "sources": [
+        {
+          "work": "元史",
+          "part": "卷017 世祖本紀",
+          "kind": "classic"
+        },
+        {
+          "work": "元史",
+          "part": "卷018 成宗本紀",
+          "kind": "classic"
+        }
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "上都",
+            "kind": "place",
+            "id": "shangdu-yuan"
+          }
+        ],
+        "result": [
+          {
+            "text": "铁穆耳",
+            "personId": "cheng-zong"
+          },
+          {
+            "text": "上都",
+            "kind": "place",
+            "id": "shangdu-yuan"
+          }
+        ]
+      }
+    },
+    {
       "id": "yuanqu-zaju",
       "name": "元曲与杂剧兴盛",
       "display": "元曲大兴",
@@ -2237,6 +2337,48 @@
       }
     },
     {
+      "id": "dayitongzhi-jincheng",
+      "name": "《大元一统志》进呈",
+      "display": "《大元一统志》进呈",
+      "kind": "point",
+      "type": "cultural",
+      "catalogs": [
+        "history"
+      ],
+      "importance": 2,
+      "year": 1303,
+      "yearAccuracy": "exact",
+      "yearNote": "《元史·成宗本纪》记大德七年戊申小兰禧、岳铉等进大一统志；大德七年即1303年。",
+      "place": "大都",
+      "placeNow": "今北京",
+      "placeIds": [
+        "beijing"
+      ],
+      "polity": [
+        "yuan"
+      ],
+      "result": "小兰禧、岳铉等进《大一统志》，赐赉有差。",
+      "aliases": [
+        "大元一统志成书"
+      ],
+      "dynasties": [
+        "yuan"
+      ],
+      "desc": "大德七年，小兰禧、岳铉等进《大一统志》，成宗赐赉有差。此书集元代地理志书之大成，顺帝时仍有续修。",
+      "sources": [
+        {
+          "work": "元史",
+          "part": "卷021 成宗本紀",
+          "kind": "classic"
+        },
+        {
+          "work": "元史",
+          "part": "卷059 地理志",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
       "id": "yanyou-fuke",
       "name": "延祐复科举",
       "display": "复科举",
@@ -2282,6 +2424,66 @@
       ]
     },
     {
+      "id": "renzong-beng-yingzong-jiwei",
+      "name": "仁宗崩、英宗即位",
+      "display": "仁宗崩",
+      "kind": "point",
+      "type": "political",
+      "catalogs": [
+        "history"
+      ],
+      "importance": 2,
+      "year": 1320,
+      "yearAccuracy": "exact",
+      "yearNote": "《元史·仁宗本纪》记延祐七年正月帝崩；《英宗本纪》记同年三月即皇帝位。延祐七年即1320年。",
+      "place": "大都",
+      "placeNow": "今北京",
+      "placeIds": [
+        "beijing"
+      ],
+      "polity": [
+        "yuan"
+      ],
+      "people": [
+        "ren-zong",
+        "ying-zong"
+      ],
+      "result": "仁宗崩，皇太子硕德八剌即皇帝位，是为英宗。",
+      "aliases": [
+        "英宗即位"
+      ],
+      "dynasties": [
+        "yuan"
+      ],
+      "desc": "延祐七年春正月，仁宗崩于大都光天宫。皇太子硕德八剌即皇帝位，是为英宗。",
+      "sources": [
+        {
+          "work": "元史",
+          "part": "卷026 仁宗本紀",
+          "kind": "classic"
+        },
+        {
+          "work": "元史",
+          "part": "卷027 英宗本紀",
+          "kind": "classic"
+        }
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "硕德八剌",
+            "personId": "ying-zong"
+          }
+        ],
+        "result": [
+          {
+            "text": "硕德八剌",
+            "personId": "ying-zong"
+          }
+        ]
+      }
+    },
+    {
       "id": "tianli-zhibian",
       "name": "天历之变与两都之战",
       "display": "天历之变",
@@ -2297,7 +2499,8 @@
       "endYearAccuracy": "exact",
       "place": "大都、上都",
       "placeIds": [
-        "beijing"
+        "beijing",
+        "shangdu-yuan"
       ],
       "polity": [
         "yuan"
@@ -2336,6 +2539,11 @@
             "personId": "yan-tiemuer"
           },
           {
+            "text": "上都",
+            "kind": "place",
+            "id": "shangdu-yuan"
+          },
+          {
             "text": "元朝",
             "kind": "era",
             "id": "yuan"
@@ -2345,9 +2553,60 @@
           {
             "text": "燕铁木儿",
             "personId": "yan-tiemuer"
+          },
+          {
+            "text": "上都",
+            "kind": "place",
+            "id": "shangdu-yuan"
           }
         ]
       }
+    },
+    {
+      "id": "jingshi-dadian-zuanxiu",
+      "name": "《经世大典》纂修",
+      "display": "《经世大典》纂修",
+      "kind": "point",
+      "type": "cultural",
+      "catalogs": [
+        "history"
+      ],
+      "importance": 2,
+      "year": 1329,
+      "yearAccuracy": "exact",
+      "yearNote": "《元史·文宗本纪》天历二年记敕采辑本朝典故著为经世大典，至顺元年命赵世延等领纂修事；天历二年即1329年。",
+      "place": "大都",
+      "placeNow": "今北京",
+      "placeIds": [
+        "beijing"
+      ],
+      "polity": [
+        "yuan"
+      ],
+      "people": [
+        "tu-tiemuer"
+      ],
+      "result": "敕翰林国史院同奎章阁学士采辑本朝典故，准唐宋会要，著为《经世大典》；次年命赵世延、赵世安领纂修事。",
+      "aliases": [
+        "经世大典",
+        "皇朝经世大典"
+      ],
+      "dynasties": [
+        "yuan"
+      ],
+      "desc": "天历二年，敕翰林国史院官同奎章阁学士采辑本朝典故，准唐宋会要，著为《经世大典》。至顺元年春正月，命赵世延、赵世安领纂修《经世大典》事。",
+      "sources": [
+        {
+          "work": "元史",
+          "part": "卷033 文宗本紀",
+          "kind": "classic"
+        },
+        {
+          "work": "元史",
+          "part": "卷034 文宗本紀",
+          "kind": "classic"
+        }
+      ]
     },
     {
       "id": "chaofa-baihuai",
@@ -3095,7 +3354,8 @@
       "placeIds": [
         "nanchang",
         "nanjing",
-        "beijing"
+        "beijing",
+        "aomen"
       ],
       "polity": [
         "ming"
@@ -3135,6 +3395,11 @@
           {
             "text": "徐光启",
             "personId": "xu-guangqi"
+          },
+          {
+            "text": "澳门",
+            "kind": "place",
+            "id": "aomen"
           },
           {
             "text": "南昌",
@@ -3474,6 +3739,97 @@
       }
     },
     {
+      "id": "peiwen-yunfu",
+      "name": "《佩文韵府》敕撰",
+      "display": "《佩文韵府》敕撰",
+      "kind": "point",
+      "type": "cultural",
+      "catalogs": [
+        "history"
+      ],
+      "importance": 2,
+      "year": 1704,
+      "yearAccuracy": "exact",
+      "yearNote": "《清史稿·艺文志》记《佩文韵府》四百四十三卷，康熙四十三年张玉书等奉敕撰；康熙四十三年即1704年。",
+      "place": "北京",
+      "placeNow": "今北京",
+      "placeIds": [
+        "beijing"
+      ],
+      "polity": [
+        "qing"
+      ],
+      "people": [
+        "zhang-yushu"
+      ],
+      "result": "张玉书等奉敕撰《佩文韵府》四百四十三卷。",
+      "aliases": [
+        "佩文韵府开编"
+      ],
+      "dynasties": [
+        "qing"
+      ],
+      "desc": "康熙四十三年，张玉书等奉敕撰《佩文韵府》四百四十三卷，后又有《佩文韵府拾遗》一百十二卷。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷147 藝文志",
+          "kind": "classic"
+        }
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "张玉书",
+            "personId": "zhang-yushu"
+          }
+        ],
+        "result": [
+          {
+            "text": "张玉书",
+            "personId": "zhang-yushu"
+          }
+        ]
+      }
+    },
+    {
+      "id": "quantangshi",
+      "name": "《全唐诗》敕编",
+      "display": "《全唐诗》敕编",
+      "kind": "point",
+      "type": "cultural",
+      "catalogs": [
+        "history"
+      ],
+      "importance": 2,
+      "year": 1707,
+      "yearAccuracy": "exact",
+      "yearNote": "《清史稿·艺文志》记《全唐诗》九百卷，康熙四十六年彭定求等奉敕编；康熙四十六年即1707年。",
+      "place": "北京",
+      "placeNow": "今北京",
+      "placeIds": [
+        "beijing"
+      ],
+      "polity": [
+        "qing"
+      ],
+      "result": "彭定求等奉敕编《全唐诗》九百卷。",
+      "aliases": [
+        "全唐诗成书"
+      ],
+      "dynasties": [
+        "qing"
+      ],
+      "desc": "康熙四十六年，彭定求等奉敕编《全唐诗》九百卷。康熙五十二年，圣祖又御选《唐诗》三十二卷，附录一卷。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷148 藝文志",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
       "id": "kangxi-zidian",
       "name": "《康熙字典》修成",
       "display": "康熙字典",
@@ -3627,6 +3983,85 @@
           "work": "清史稿",
           "part": "卷二百九十三·蔡珽传",
           "note": "雍正六年，蔡珽因私存三件朱批奏折未缴进被劾。",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "zishi-jinghua",
+      "name": "《子史精华》敕撰",
+      "display": "《子史精华》敕撰",
+      "kind": "point",
+      "type": "cultural",
+      "catalogs": [
+        "history"
+      ],
+      "importance": 2,
+      "year": 1721,
+      "yearAccuracy": "exact",
+      "yearNote": "《清史稿·艺文志》记《子史精华》一百六卷，康熙六十年吴士玉等奉敕撰；康熙六十年即1721年。",
+      "place": "北京",
+      "placeNow": "今北京",
+      "placeIds": [
+        "beijing"
+      ],
+      "polity": [
+        "qing"
+      ],
+      "result": "吴士玉等奉敕撰《子史精华》一百六卷。",
+      "aliases": [
+        "子史精华开编"
+      ],
+      "dynasties": [
+        "qing"
+      ],
+      "desc": "康熙六十年，吴士玉等奉敕撰《子史精华》一百六卷。此前康熙五十八年，吴士玉等已奉敕撰《分类字锦》六十四卷。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷147 藝文志",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "gujin-tushu-jicheng",
+      "name": "《古今图书集成》敕撰",
+      "display": "《古今图书集成》敕撰",
+      "kind": "point",
+      "type": "cultural",
+      "catalogs": [
+        "history"
+      ],
+      "importance": 2,
+      "year": 1725,
+      "yearAccuracy": "exact",
+      "yearNote": "《清史稿·艺文志》记《古今图书集成》一万卷，雍正三年蒋廷锡等奉敕撰；雍正三年即1725年。",
+      "place": "北京",
+      "placeNow": "今北京",
+      "placeIds": [
+        "beijing"
+      ],
+      "polity": [
+        "qing"
+      ],
+      "result": "蒋廷锡等奉敕撰《古今图书集成》一万卷。",
+      "aliases": [
+        "古今图书集成开编"
+      ],
+      "dynasties": [
+        "qing"
+      ],
+      "desc": "雍正三年，蒋廷锡等奉敕撰《古今图书集成》一万卷。乾隆三十九年四月，舒赫德、于敏中各赏《古今图书集成》一部。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷147 藝文志",
+          "kind": "classic"
+        },
+        {
+          "work": "清史稿",
+          "part": "卷174 大臣年表",
           "kind": "classic"
         }
       ]
@@ -9860,6 +10295,41 @@
     },
     {
       "person": {
+        "id": "cheng-zong",
+        "name": "铁穆耳",
+        "display": "元成宗铁穆耳",
+        "birth": 1265,
+        "birthAccuracy": "exact",
+        "death": 1307,
+        "deathAccuracy": "exact",
+        "title": "守成之君",
+        "bio": "铁穆耳，元成宗，世祖之孙、裕宗真金第三子，母徽仁裕圣皇后弘吉烈氏；本纪载至元二年九月庚子生。至元二十四年诸王乃颜叛，世祖亲征平之，其后合丹复叛，命帝往征，合丹败亡。三十年六月乙巳受皇太子宝，抚军北边。三十一年春世祖崩，夏四月帝至上都，受玉玺于皇太后手，四月十四日即皇帝位于大安阁，诏称先皇帝典章文物大备，惟慎奉行世祖成法罔敢失坠，大赦天下，除大都、上都差税一年，减丁地税粮十分之三，蠲官逋与逃亡户差税。\n\n即位后诏称惟慎奉行世祖成法罔敢失坠，以右丞相完泽、平章不忽木主持政务，专令中书拟奏除拜，屡蠲逋欠、赈饥戢盗。江浙臣言蠲田租特及田主、佃民输租如故，帝从之令佃民所输亦如所蠲之数。元贞、大德间诏罢不急营造、汰冗官，弛酒禁、减驿负担；北边命诸王出伯、月儿鲁等镇戍转饷。大德间又诏存恤征黎蛮、爪哇等军；安南世子遣使上表慰国哀，又上书谢宽贳恩，并献方物。大德五年命普陀僧一山赍诏使日本，称欲成先帝遣僧通好遗意，谕以惇好息民。曾遣刘深等征八百媳妇，至八年二月罢征，收刘深等官符印券。\n\n大德三年皇太后崩；不忽木卒，贫无以葬，赐钞五百锭。八年六月立皇子德寿为皇太子，十二月皇太子薨。九年哈剌哈孙答剌罕为右丞相、知枢密院事，帝谕省枢台臣用人非与答剌罕共议者悉罢。十年封皇姪海山为怀宁王。连年水旱蝗灾，多诏免租赈粮，亦屡遣军讨云南诸叛。\n\n大德十一年春帝大渐，正月免朝贺；前年十二月帝有疾，禁天下屠宰四十二日。正月癸酉崩于玉德殿，在位十三年，寿四十二，葬起辇谷。是年九月上谥钦明广孝皇帝，庙号成宗。史论其承天下混一之后垂拱而治，可谓善于守成；惟末年连岁寝疾，国事内则决于宫壼、外则委于宰臣，赖去世祖未远、成宪具在而不致废坠。",
+        "tags": [
+          "元"
+        ],
+        "categories": [
+          "monarch"
+        ],
+        "primary": "monarch",
+        "polity": [
+          "yuan"
+        ],
+        "gender": "male",
+        "lane": ""
+      },
+      "eraIds": [
+        "song",
+        "mongol",
+        "yuan"
+      ],
+      "roles": [
+        "event"
+      ],
+      "sampleNote": "忽必烈崩",
+      "sampleYear": 1294
+    },
+    {
+      "person": {
         "id": "bai-pu",
         "name": "白朴",
         "display": "白朴",
@@ -10049,45 +10519,6 @@
     },
     {
       "person": {
-        "id": "tu-tiemuer",
-        "name": "图帖睦尔",
-        "display": "元文宗图帖睦尔",
-        "birth": 1304,
-        "birthAccuracy": "exact",
-        "death": 1332,
-        "deathAccuracy": "exact",
-        "title": "两都之战即位，倡文治",
-        "bio": "图帖睦尔为文宗圣明元孝皇帝，武宗次子，明宗之弟，母曰文献昭圣皇后唐兀氏。《文宗本纪》记大德三年武宗总兵北边时，帝以八年春正月癸亥生。武宗入继后仁宗立英宗为皇太子，武宗长子明宗出居朔漠。英宗即位后帝先居海南，泰定帝召还于琼州，止潭州，后封怀王并出居建康。\n\n致和元年泰定帝崩于上都，燕铁木儿掌大都枢密符印，八月甲午于兴圣宫起兵，执乌伯都剌等，遣明里董阿迎帝于江陵。九月庚申帝至京师入居大内；群臣屡请正位，帝固辞，明著俟大兄之意。壬申帝即位于大明殿，大赦，以致和元年为天历元年。上都梁王王禅等举兵犯畿甸，王禅游兵至大口时帝出齐化门视师，燕铁木儿手战白浮之野、撒敦追袭昌平；帝使丞相专领军旅。冬十月辛丑齐王月鲁帖木儿围上都，倒剌沙奉皇帝宝出降，王禅遁；京师戮倒剌沙、磔尸，王禅亦赐死，两都之路复通。\n\n天历二年正月庚辰遣使奉迎皇兄明宗于漠北，辛酉命燕铁木儿奉皇帝宝北行；甲寅立奎章阁学士院，秩正三品。皇兄明宗即位于和宁之北，立帝为皇太子，仍置詹事院。帝北迎于大口、上都诸地，八月明宗崩于王忽察都，帝旋复即皇帝位。诏谕立奎章阁学士，日以祖宗明训、古昔治乱得失陈说于前；又御制《奎章阁记》，命赵世延、虞集等修《经世大典》，燕铁木儿监修。至顺元年五月受尊号钦天统圣至德诚功大文孝皇帝，改元至顺。\n\n在位屡发钞粮赈陕西、江浙、辽阳诸路饥民，天历二年陕西诸路饥民百二十三万余口，行省请赈，帝多从之；又议科举会试旧制与儒学教授。亦因云南、四川、广西军乱迭调诸省兵。佞佛作事、赏赐勋旧之费，本纪多载臣僚论其冗滥。至顺三年八月己酉帝崩于上都，皇后导扬末命，传位于明宗之子；本纪又记其寿二十有九，在位五年，葬起辇谷，庙号文宗，谥圣明元孝。",
-        "tags": [
-          "元"
-        ],
-        "categories": [
-          "monarch"
-        ],
-        "primary": "monarch",
-        "polity": [
-          "yuan"
-        ],
-        "gender": "male",
-        "activePlaces": [
-          "nanjing",
-          "beijing"
-        ],
-        "lane": ""
-      },
-      "eraIds": [
-        "yuan"
-      ],
-      "aliases": [
-        "图帖睦尔",
-        "元文宗"
-      ],
-      "roles": [
-        "active"
-      ]
-    },
-    {
-      "person": {
         "id": "ren-zong",
         "name": "爱育黎拔力八达",
         "display": "元仁宗爱育黎拔力八达",
@@ -10119,6 +10550,39 @@
       ],
       "sampleNote": "延祐复科举",
       "sampleYear": 1313
+    },
+    {
+      "person": {
+        "id": "ying-zong",
+        "name": "硕德八剌",
+        "display": "元英宗硕德八剌",
+        "birth": 1303,
+        "birthAccuracy": "exact",
+        "death": 1323,
+        "deathAccuracy": "exact",
+        "title": "南坡遇弑",
+        "bio": "硕德八剌，元英宗，仁宗嫡子，母庄懿慈圣皇后弘吉剌氏；本纪以大德七年二月甲子生。仁宗欲立为太子，帝入谒太后固辞，请以长兄即位、己则辅之，太后不许。延祐三年十二月立为皇太子，开府置官属；监察御史段辅、詹事郭贯等首请近贤择师，帝嘉纳之。六年受玉册，诏百司庶务必先启太子而后奏闻；帝谓中书臣曰“至尊委我以天下事，日夜寅畏”，诫其洗心涤虑、恪勤乃职。七年春仁宗崩，帝哀毁过礼，素服寝于地，日歠一粥；三月庚寅即皇帝位于大明殿。\n\n即位后诏以明年为至治元年，减天下租赋，开燕南、山东河泊之禁，并命诸臣各献便宜。帝信用中书平章政事拜住，先后诛阿散、黑驴、贺伯颜等结太后为奸者；铁木迭儿虽由太后命为丞相，帝屡拒其诛赵世延之请，又斥徽政院请更朝官，言先帝旧臣不宜轻动。至治元年帝亲祀太庙，廷臣请赦，帝曰“恩可常施，赦不可屡下”；张养浩谏止元夕张灯，帝遽命罢之。二年拜住拜右丞相，总宗仁蒙古侍卫；三年春格例成定，凡二千五百三十九条，名为《大元通制》，颁行天下。拜住荐赵居信、吴澄等老儒，帝召入翰林，并申禁诸臣毋隔越中书擅奏除拜。至治二年铁木迭儿卒，次年春敕天下毁其所立碑，追夺官爵；帝又拒西僧乞释囚，言“恶人屡赦，反害善良”。五月帝御大安阁，见太祖、世祖遗衣皆以缣素木绵为之，嗟叹良久，谓侍臣曰：“祖宗创业艰难，服用俭约乃如此，朕焉敢顷刻忘之！”三年夏下诏行助役法，遣使考视税籍，以田入代役。\n\n至治三年八月，车驾南还，驻跸南坡。是夕御史大夫铁失等与诸王按梯不花等谋逆，杀丞相拜住，遂弑帝于行幄；年二十一，从葬诸帝陵。泰定元年上尊谥睿圣文孝皇帝，庙号英宗。史论其性刚明：地震则减膳彻乐，斥近臣谄贺；又戒群臣居高位当图报，犯法必刑无赦。然果于刑戮，奸党畏诛，终构南坡之变。",
+        "tags": [
+          "元"
+        ],
+        "categories": [
+          "monarch"
+        ],
+        "primary": "monarch",
+        "polity": [
+          "yuan"
+        ],
+        "gender": "male",
+        "lane": ""
+      },
+      "eraIds": [
+        "yuan"
+      ],
+      "roles": [
+        "event"
+      ],
+      "sampleNote": "仁宗崩",
+      "sampleYear": 1320
     },
     {
       "person": {
@@ -10157,6 +10621,48 @@
       ],
       "sampleNote": "天历之变",
       "sampleYear": 1328
+    },
+    {
+      "person": {
+        "id": "tu-tiemuer",
+        "name": "图帖睦尔",
+        "display": "元文宗图帖睦尔",
+        "birth": 1304,
+        "birthAccuracy": "exact",
+        "death": 1332,
+        "deathAccuracy": "exact",
+        "title": "两都之战即位，倡文治",
+        "bio": "图帖睦尔为文宗圣明元孝皇帝，武宗次子，明宗之弟，母曰文献昭圣皇后唐兀氏。《文宗本纪》记大德三年武宗总兵北边时，帝以八年春正月癸亥生。武宗入继后仁宗立英宗为皇太子，武宗长子明宗出居朔漠。英宗即位后帝先居海南，泰定帝召还于琼州，止潭州，后封怀王并出居建康。\n\n致和元年泰定帝崩于上都，燕铁木儿掌大都枢密符印，八月甲午于兴圣宫起兵，执乌伯都剌等，遣明里董阿迎帝于江陵。九月庚申帝至京师入居大内；群臣屡请正位，帝固辞，明著俟大兄之意。壬申帝即位于大明殿，大赦，以致和元年为天历元年。上都梁王王禅等举兵犯畿甸，王禅游兵至大口时帝出齐化门视师，燕铁木儿手战白浮之野、撒敦追袭昌平；帝使丞相专领军旅。冬十月辛丑齐王月鲁帖木儿围上都，倒剌沙奉皇帝宝出降，王禅遁；京师戮倒剌沙、磔尸，王禅亦赐死，两都之路复通。\n\n天历二年正月庚辰遣使奉迎皇兄明宗于漠北，辛酉命燕铁木儿奉皇帝宝北行；甲寅立奎章阁学士院，秩正三品。皇兄明宗即位于和宁之北，立帝为皇太子，仍置詹事院。帝北迎于大口、上都诸地，八月明宗崩于王忽察都，帝旋复即皇帝位。诏谕立奎章阁学士，日以祖宗明训、古昔治乱得失陈说于前；又御制《奎章阁记》，命赵世延、虞集等修《经世大典》，燕铁木儿监修。至顺元年五月受尊号钦天统圣至德诚功大文孝皇帝，改元至顺。\n\n在位屡发钞粮赈陕西、江浙、辽阳诸路饥民，天历二年陕西诸路饥民百二十三万余口，行省请赈，帝多从之；又议科举会试旧制与儒学教授。亦因云南、四川、广西军乱迭调诸省兵。佞佛作事、赏赐勋旧之费，本纪多载臣僚论其冗滥。至顺三年八月己酉帝崩于上都，皇后导扬末命，传位于明宗之子；本纪又记其寿二十有九，在位五年，葬起辇谷，庙号文宗，谥圣明元孝。",
+        "tags": [
+          "元"
+        ],
+        "categories": [
+          "monarch"
+        ],
+        "primary": "monarch",
+        "polity": [
+          "yuan"
+        ],
+        "gender": "male",
+        "activePlaces": [
+          "nanjing",
+          "beijing"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "yuan"
+      ],
+      "aliases": [
+        "图帖睦尔",
+        "元文宗"
+      ],
+      "roles": [
+        "event",
+        "active"
+      ],
+      "sampleNote": "《经世大典》纂修",
+      "sampleYear": 1329
     },
     {
       "person": {
@@ -13812,6 +14318,7 @@
     "wuxu-bianfa",
     "wanqing-yangwu",
     "donglin-renwu",
+    "lidai-zhishui",
     "lidai-mingyi",
     "gudai-tianwen-shuxue",
     "liao-dihou-yu-nanbeimian",
@@ -15292,6 +15799,125 @@
       "proseLinks": {
         "summary": [
           {
+            "text": "西门豹",
+            "personId": "ximen-bao"
+          },
+          {
+            "text": "李冰",
+            "personId": "li-bing"
+          },
+          {
+            "text": "郑国",
+            "personId": "zheng-guo"
+          },
+          {
+            "text": "王景",
+            "personId": "wang-jing"
+          },
+          {
+            "text": "白居易",
+            "personId": "bai-ju-yi"
+          },
+          {
+            "text": "范仲淹",
+            "personId": "fan-zhongyan"
+          },
+          {
+            "text": "苏轼",
+            "personId": "su-shi"
+          },
+          {
+            "text": "贾鲁",
+            "personId": "jia-lu"
+          },
+          {
+            "text": "潘季驯",
+            "personId": "pan-jixun"
+          },
+          {
+            "text": "靳辅",
+            "personId": "jin-fu"
+          },
+          {
+            "text": "林则徐",
+            "personId": "lin-zexu"
+          },
+          {
+            "text": "东汉",
+            "kind": "era",
+            "id": "eastern-han"
+          },
+          {
+            "text": "徐州",
+            "kind": "place",
+            "id": "xuzhou"
+          }
+        ]
+      },
+      "contractVersion": 1,
+      "id": "lidai-zhishui",
+      "name": "历代治水名臣",
+      "category": "politics",
+      "summary": "西门豹引漳溉邺，李冰与郑国兴修都江堰、郑国渠，东汉王景修治黄河汴渠；白居易疏浚西湖与六井、范仲淹筑捍海堰、苏轼筑堤守徐州；到了黄河决口，贾鲁回河故道，潘季驯借淮刷沙，靳辅开中河治黄淮，林则徐查验河工。因水势定方略，各见其法。",
+      "featuredOrder": 55,
+      "listType": "curated",
+      "dynasties": [
+        "warring-states",
+        "eastern-han",
+        "tang",
+        "song",
+        "yuan",
+        "ming",
+        "qing"
+      ],
+      "memberSearchTerms": [
+        "西门豹",
+        "李冰",
+        "郑国",
+        "王景",
+        "王仲通",
+        "白居易",
+        "白乐天",
+        "白香山",
+        "香山居士",
+        "诗魔",
+        "范仲淹",
+        "范希文",
+        "范文正",
+        "苏轼",
+        "苏子瞻",
+        "苏东坡",
+        "东坡居士",
+        "苏文忠",
+        "郭守敬",
+        "贾鲁",
+        "潘季驯",
+        "时良",
+        "靳辅",
+        "紫垣",
+        "林则徐"
+      ],
+      "memberIds": [
+        "ximen-bao",
+        "li-bing",
+        "zheng-guo",
+        "wang-jing",
+        "bai-ju-yi",
+        "fan-zhongyan",
+        "su-shi",
+        "guo-shoujing",
+        "jia-lu",
+        "pan-jixun",
+        "jin-fu",
+        "lin-zexu"
+      ],
+      "memberCount": 12,
+      "featuredMembers": []
+    },
+    {
+      "proseLinks": {
+        "summary": [
+          {
             "text": "扁鹊",
             "personId": "bian-que"
           },
@@ -16084,7 +16710,7 @@
     {
       "eraId": "yuan",
       "eraName": "元",
-      "eventCount": 12
+      "eventCount": 16
     },
     {
       "eraId": "ming",
@@ -16094,7 +16720,7 @@
     {
       "eraId": "qing",
       "eraName": "清",
-      "eventCount": 22
+      "eventCount": 26
     },
     {
       "eraId": "minguo",

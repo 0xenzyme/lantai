@@ -47,6 +47,7 @@ experiences:
       - work: 史记
         part: 卷106·吴王濞列传
         kind: classic
+    personalActivity: true
   - id: zhu-qian-zhu-yan
     label: 即山铸钱、煮海为盐，国用富饶
     yearAccuracy: unknown
@@ -75,6 +76,7 @@ experiences:
       - work: 史记
         part: 卷106·吴王濞列传
         kind: classic
+    personalActivity: true
   - id: bai-si-dantu
     label: 粮绝兵溃，走丹徒为东越所杀
     year: -154
@@ -85,6 +87,7 @@ experiences:
       - work: 史记
         part: 卷106·吴王濞列传
         kind: classic
+    personalActivity: true
 ---
 
 刘濞，高帝兄刘仲之子。高帝十一年秋，淮南王英布反，高帝自将往诛之；刘仲子沛侯濞年二十，有气力，以骑将从破布军蕲西。荆王刘贾为布所杀，无后；上患吴、会稽轻悍，无壮王以填之，乃立濞于沛为吴王，王三郡五十三城。已拜受印，高帝召濞相之，曰「若状有反相」，因拊其背曰：「汉后五十年东南有乱者，岂若邪？然天下同姓为一家也，慎无反！」濞顿首曰不敢。

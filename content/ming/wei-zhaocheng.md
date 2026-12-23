@@ -60,6 +60,7 @@ experiences:
       - work: 明史
         part: 卷255·列传第一百四十三·黄道周传
         kind: classic
+    personalActivity: true
   - id: yinji-zhishi
     label: 言路交劾，引疾致仕
     year: 1642
@@ -76,6 +77,7 @@ experiences:
       - work: 明史
         part: 卷253·程国祥传（附张四知）
         kind: classic
+    personalActivity: true
 ---
 
 魏照乘，河南滑县人，生卒皆不见于《明史》，事附《程国祥传》张四知事后。天启年间官吏部都给事中，崇祯十一年历官兵部侍郎，已由言官进入军政要职。

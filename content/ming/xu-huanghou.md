@@ -51,6 +51,7 @@ experiences:
       - work: 明史
         part: 后妃传
         kind: classic
+    personalActivity: true
   - id: zhu-shou-beiping
     label: 激励军民守北平
     year: 1399
@@ -64,6 +65,7 @@ experiences:
       - work: 明史
         part: 恭闵帝本纪
         kind: classic
+    personalActivity: true
   - id: li-huanghou
     label: 正位中宫
     year: 1402
@@ -76,6 +78,7 @@ experiences:
       - work: 明史
         part: 成祖本纪
         kind: classic
+    personalActivity: true
   - id: beng-yongle-wunian
     label: 崩逝与长陵
     year: 1407

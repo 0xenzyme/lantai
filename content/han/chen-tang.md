@@ -43,6 +43,7 @@ experiences:
       - work: 汉书
         part: 卷070·傅常郑甘陈段传
         kind: classic
+    personalActivity: true
   - id: qiu-shi-waiguo
     label: 复以荐为郎，数求使外国
     yearAccuracy: unknown
@@ -85,6 +86,7 @@ experiences:
       - work: 汉书
         part: 卷070·傅常郑甘陈段传
         kind: classic
+    personalActivity: true
 ---
 
 陈汤，字子公，山阳瑕丘人。少好书，博达善属文；家贫丐贷无节，不为州里所称。西至长安求官，得太官献食丞。富平侯张勃与汤交，高其能；初元二年诏列侯举茂材，勃举汤。汤待迁，父死不奔丧，司隶奏汤无循行，勃选举故不以实，坐削户二百；汤下狱论。后复以荐为郎，数求使外国，久之迁西域副校尉，与甘延寿俱出。

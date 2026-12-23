@@ -12,6 +12,8 @@ year: 546
 yearAccuracy: exact
 place: 玉壁
 placeNow: 今山西稷山西南
+placeIds:
+  - yubi
 belligerents:
   - dongwei
   - xiwei

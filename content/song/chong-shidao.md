@@ -59,6 +59,7 @@ experiences:
       - work: 宋史
         part: 卷八十七·地理志三
         kind: classic
+    personalActivity: true
   - id: baigou-jianfayan
     label: 从童贯北伐燕京力谏分邻之非，白沟退保雄州后被贬致仕
     year: 1122
@@ -72,6 +73,7 @@ experiences:
       - work: 宋史
         part: 卷二十二·徽宗本纪四
         kind: classic
+    personalActivity: true
   - id: jingkang-zhibian
     label: 靖康初督西军疾驰勤王逼退金营，献持久歼敌策遭朝议掣肘
     yearAccuracy: unknown

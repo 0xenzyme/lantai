@@ -12,6 +12,8 @@ year: 1130
 yearAccuracy: exact
 yearNote: 建炎四年九月癸亥。关陇六路尽陷写在次年六月，是战败的后果。
 place: 富平
+placeIds:
+  - fuping
 belligerents:
   - song
   - jin-chao

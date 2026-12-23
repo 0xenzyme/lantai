@@ -49,6 +49,7 @@ experiences:
         part: 卷005
         kind: classic
     year: -260
+    personalActivity: true
   - id: yuqing-six
     label: 拒割六县求和
     yearAccuracy: exact

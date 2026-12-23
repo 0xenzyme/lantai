@@ -9,6 +9,8 @@ importance: 3
 year: 1615
 yearAccuracy: exact
 place: 赫图阿拉
+placeIds:
+  - hetuala
 polity:
   - qing
 people:

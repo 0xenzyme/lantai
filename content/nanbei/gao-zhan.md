@@ -38,6 +38,7 @@ experiences:
       - work: 北齐书
         part: 武成纪
         kind: classic
+    personalActivity: true
   - id: gao-zhan-jicheng
     label: 大宁即位
     year: 561
@@ -48,6 +49,7 @@ experiences:
       - work: 北齐书
         part: 武成纪
         kind: classic
+    personalActivity: true
   - id: gao-zhan-heqing-zhou
     label: 河清御周
     year: 565
@@ -58,6 +60,7 @@ experiences:
       - work: 北齐书
         part: 武成纪
         kind: classic
+    personalActivity: true
   - id: gao-zhan-chuanwei
     label: 禅位天统
     year: 565
@@ -68,6 +71,7 @@ experiences:
       - work: 北齐书
         part: 武成纪
         kind: classic
+    personalActivity: true
 ---
 
 世祖武成皇帝讳湛，神武第九子，孝昭同母弟。仪表瑰杰，神武尤所钟爱。神武方招怀荒远，为帝聘蠕蠕女号邻和公主；帝时年八岁，冠服端严，神情闲远，华戎叹异。元象中封长广郡公，天保初进爵为王，拜尚书令，寻兼司徒，迁太尉。乾明初杨愔等密相疏忌，以帝为大司马、领并州刺史；帝既与孝昭谋诛诸执政，迁太傅、录尚书事、领京畿大都督。皇建初进位右丞相，孝昭幸晋阳，帝以懿亲居守邺城，政事咸见委托。

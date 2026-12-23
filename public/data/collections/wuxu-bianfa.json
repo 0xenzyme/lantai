@@ -250,7 +250,8 @@
     "members",
     "timeline",
     "relations",
-    "events"
+    "events",
+    "works"
   ],
   "defaultView": "overview",
   "sources": [
@@ -880,7 +881,17 @@
           "text": "载沣",
           "personId": "zai-feng"
         }
-      ]
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "热河",
+            "kind": "place",
+            "id": "rehe",
+            "occurrence": 1
+          }
+        ]
+      }
     }
   ],
   "resolvedRelations": [

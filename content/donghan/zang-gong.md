@@ -56,6 +56,7 @@ experiences:
       - work: 后汉书
         part: 吴盖陈臧列传
         kind: classic
+    personalActivity: true
   - id: luyue-shenshui-po-yancen
     label: 屯骆越锯门限安越人，沈水大破延岑
     year: 35
@@ -69,6 +70,7 @@ experiences:
       - work: 后汉书
         part: 光武帝纪
         kind: classic
+    personalActivity: true
   - id: xianmen-mie-gongsun-shu
     label: 进军咸门，与吴汉并灭公孙述，拜广汉太守
     year: 36
@@ -82,6 +84,7 @@ experiences:
       - work: 后汉书
         part: 光武帝纪
         kind: classic
+    personalActivity: true
   - id: shangshu-qing-ji-xiongnu
     label: 与马武上书请击匈奴，诏报不如息人
     year: 51
@@ -91,6 +94,7 @@ experiences:
       - work: 后汉书
         part: 吴盖陈臧列传
         kind: classic
+    personalActivity: true
 ---
 
 臧宫字君翁，颍川郏人。少为县亭长、游徼，后率宾客入下江兵中为校尉，因从光武征战，诸将多称其勇。光武察宫勤力少言，甚亲纳之；及至河北，以为偏将军，从破群贼，数陷陈却敌。光武即位，以为侍中、骑都尉，建武二年封成安侯；明年将突骑与征虏将军祭遵击更始将左防、韦颜于涅阳、郦，悉降之。建武三年，从岑彭与耿弇、贾复等追邓奉于小长安；车驾引还，又从岑彭南击秦丰。五年将兵徇江夏，击代乡、钟武、竹里皆下之，帝使太中大夫持节拜宫为辅威将军；七年更封期思侯，击梁郡、济阴皆平之。

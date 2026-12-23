@@ -33,6 +33,7 @@ experiences:
       - work: 清史稿
         part: 卷2·太宗本纪
         kind: classic
+    personalActivity: true
   - id: hong-taiji-qinzheng-yanjing
     label: 亲征明军逼燕京
     year: 1629
@@ -42,6 +43,7 @@ experiences:
       - work: 清史稿
         part: 卷2·太宗本纪
         kind: classic
+    personalActivity: true
   - id: daqing-jianguo
     label: 改元崇德定国号大清
     yearAccuracy: unknown

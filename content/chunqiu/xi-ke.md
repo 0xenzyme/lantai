@@ -52,6 +52,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
   - id: faces-mockery-on-mission-to-qi
     label: 出使齐国受辱，回晋请战
     year: -592
@@ -64,6 +65,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
   - id: leads-jin-at-an
     label: 率晋中军救鲁卫，在鞌击败齐军
     year: -589
@@ -76,6 +78,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
   - id: speaks-during-qi-visit
     label: 齐侯朝晋时提起旧辱
     year: -588

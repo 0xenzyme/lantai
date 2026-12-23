@@ -47,6 +47,7 @@ experiences:
       - work: 旧唐书
         part: 后妃传·上官昭容
         kind: classic
+    personalActivity: true
   - id: tanglong-executed
     label: 景龙四年斩于旗下
     year: 710
@@ -56,6 +57,7 @@ experiences:
       - work: 旧唐书
         part: 后妃传·上官昭容
         kind: classic
+    personalActivity: true
 ---
 
 上官婉儿是陕州陕人，祖父上官仪任西台侍郎，父亲上官庭芝与祖父同被处死时，她尚在襁褓，随母亲郑氏没入掖庭。成长于宫中，她以文词和吏事见长；武则天时曾忤旨当诛，武后惜其才，只黥其面而免死。圣历以后，百司表奏多交她参决，她由宫人逐步进入制诰和政务运作的中心。传记把黥面、免死和参决表奏连在一处，呈现她如何从刑罚后的幸存者转成宫廷文书与政务的参与者。

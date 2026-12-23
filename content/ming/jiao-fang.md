@@ -41,6 +41,7 @@ experiences:
       - work: 明史
         part: 卷306·阉党传·焦芳
         kind: classic
+    personalActivity: true
   - id: bo-guiyang-zhou
     label: 谪桂阳州同知
     yearAccuracy: unknown
@@ -61,6 +62,7 @@ experiences:
       - work: 明史
         part: 卷111·七卿年表一
         kind: classic
+    personalActivity: true
   - id: ru-ge-zhengde-yiyuan
     label: 正德元年十月入阁辅政
     year: 1506
@@ -73,6 +75,7 @@ experiences:
       - work: 明史
         part: 卷109·宰辅年表一
         kind: classic
+    personalActivity: true
   - id: zhishi-zhengde-wunian
     label: 正德五年五月致仕
     year: 1510

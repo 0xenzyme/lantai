@@ -44,6 +44,7 @@ experiences:
       - work: 旧唐书
         part: 卷五十五·列传第五·薛举附薛仁杲
         kind: classic
+    personalActivity: true
   - id: litaizi-po-tangbi
     label: 立为太子围克秦州，袭破唐弼并其众
     year: 617
@@ -57,6 +58,7 @@ experiences:
       - work: 新唐书
         part: 卷八十六·列传第十一·薛举附薛仁杲
         kind: classic
+    personalActivity: true
   - id: fulifeng-zhibai
     label: 攻扶风为秦王所破，追奔至陇坻
     year: 617
@@ -70,6 +72,7 @@ experiences:
       - work: 资治通鉴
         part: 卷一百八十四
         kind: classic
+    personalActivity: true
   - id: jili-zhezhi
     label: 薛举病卒，继立折墌城连攻唐境
     year: 618
@@ -96,6 +99,7 @@ experiences:
       - work: 旧唐书
         part: 卷五十五·列传第五·薛举附薛仁杲
         kind: classic
+    personalActivity: true
 ---
 
 薛仁杲是薛举长子，《资治通鉴》作薛仁果。多力善骑射，军中号为万人敌，然所至多杀人，纳其妻妾：获庾信之子庾立，怒其不降，磔于猛火之上，渐割以啖军士；拔秦州后，悉召富人倒悬之，以醋灌鼻，或杙其下窍，以求金宝。大业十三年（617）四月，薛举与仁杲及同党十三人于座中劫金城令郝瑗发兵，囚郡县官，开仓赈施，自称西秦霸王，改元秦兴，以仁杲为齐公。薛举选精锐二千人袭隋将皇甫绾，遂克枹罕，岷山羌酋钟利俗以众二万归之，兵势大振，进仁杲为齐王、东道行军元帅，宗罗睺副之，数日间尽有陇西之地，众至十三万。

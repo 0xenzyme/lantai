@@ -60,6 +60,7 @@ views:
   - timeline
   - relations
   - events
+  - works
 defaultView: overview
 path:
   - label: 永安托孤：刘备把后主托付给谁

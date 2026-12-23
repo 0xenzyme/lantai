@@ -97,6 +97,7 @@ experiences:
       - work: 旧唐书
         part: 卷61·列传第十一 温大雅附弟彦博
         kind: classic
+    personalActivity: true
   - id: taigu-beizhi
     label: 太谷之战被突厥所执
     year: 625
@@ -113,6 +114,7 @@ experiences:
       - work: 旧唐书
         part: 卷1·本纪第一 高祖
         kind: classic
+    personalActivity: true
   - id: zheng-huan-chao
     label: 征还授雍州治中
     year: 626
@@ -126,6 +128,7 @@ experiences:
       - work: 旧唐书
         part: 卷61·列传第十一 温大雅附弟彦博
         kind: classic
+    personalActivity: true
   - id: zhongshu-anbian
     label: 拜中书令并议安置突厥降众
     year: 630
@@ -138,6 +141,7 @@ experiences:
       - work: 资治通鉴
         part: 卷193·唐纪九
         kind: classic
+    personalActivity: true
   - id: pushe-hong
     label: 迁右仆射，次年六月薨
     year: 636

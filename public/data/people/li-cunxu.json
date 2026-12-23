@@ -322,6 +322,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -348,7 +349,8 @@
           "part": "卷5·唐本纪·庄宗",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "mie-liang",
@@ -362,7 +364,16 @@
           "part": "卷5·唐本纪·庄宗",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "魏州",
+            "kind": "place",
+            "id": "weizhou"
+          }
+        ]
+      }
     },
     {
       "id": "ping-shu",
@@ -470,6 +481,17 @@
         "text": "晋阳",
         "kind": "place",
         "id": "taiyuan"
+      },
+      {
+        "text": "潞州",
+        "kind": "place",
+        "id": "luzhou"
+      },
+      {
+        "text": "魏州",
+        "kind": "place",
+        "id": "weizhou",
+        "occurrence": 1
       },
       {
         "text": "洛阳",

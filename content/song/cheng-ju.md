@@ -74,6 +74,7 @@ experiences:
       - work: 宋史
         part: 卷四百四十五·列传第二百〇四·文苑七·程俱
         kind: classic
+    personalActivity: true
   - id: jianyan-xiuzhou
     label: 建炎中为太常少卿、知秀州，车驾临幸赐对
     year: 1127
@@ -85,6 +86,7 @@ experiences:
       - work: 宋史
         part: 卷四百四十五·列传第二百〇四·文苑七·程俱
         kind: classic
+    personalActivity: true
   - id: jinbing-huating
     label: 金兵南渡据临安，率官属弃城保华亭
     year: 1129
@@ -99,6 +101,7 @@ experiences:
       - work: 续资治通鉴
         part: 卷一百〇六·宋纪一百〇六
         kind: classic
+    personalActivity: true
   - id: shaoxing-mishuzhang
     label: 绍兴初召为秘书少监，撰《麟台故事》，擢中书舍人兼侍讲
     year: 1132
@@ -113,6 +116,7 @@ experiences:
       - work: 续资治通鉴
         part: 卷一百一十·宋纪一百一十
         kind: classic
+    personalActivity: true
   - id: qinhui-jianshi
     label: 晚病风痹，秦桧荐领史事，力辞不至
     year: 1138

@@ -40,6 +40,7 @@ experiences:
       - work: 汉书
         part: 卷074·魏相丙吉传
         kind: classic
+    personalActivity: true
   - id: ju-shi-zhe
     label: 闭门拒使者，全护皇曾孙
     year: -87
@@ -50,6 +51,7 @@ experiences:
       - work: 汉书
         part: 卷074·魏相丙吉传
         kind: classic
+    personalActivity: true
   - id: jian-cengsun
     label: 奏记霍光，荐皇曾孙嗣位
     year: -74
@@ -60,6 +62,7 @@ experiences:
       - work: 汉书
         part: 卷074·魏相丙吉传
         kind: classic
+    personalActivity: true
   - id: feng-boyang
     label: 绝口不道前恩，封博阳侯
     year: -66
@@ -71,6 +74,7 @@ experiences:
       - work: 汉书
         part: 卷074·魏相丙吉传
         kind: classic
+    personalActivity: true
   - id: chengxiang
     label: 代魏相为丞相，宽大好礼让
     year: -59
@@ -81,6 +85,7 @@ experiences:
       - work: 汉书
         part: 卷074·魏相丙吉传
         kind: classic
+    personalActivity: true
 ---
 
 丙吉，字少卿，鲁国人。治律令，为鲁狱史，积功劳，稍迁至廷尉右监；坐法失官，归为州从事。武帝末，巫蛊事起，吉以故廷尉监征，诏治巫蛊郡邸狱。时宣帝生数月，以皇曾孙坐卫太子事系，吉见而怜之；又心知太子无事实，重哀曾孙无辜，吉择谨厚女徒，令保养曾孙，置闲燥处。吉治巫蛊事，连岁不决。

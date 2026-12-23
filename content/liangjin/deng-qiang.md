@@ -33,6 +33,7 @@ experiences:
       - work: 晋书
         part: 卷112·载记第十二·苻生
         kind: classic
+    personalActivity: true
   - id: deng-qiang-fenshang-qinzhanghao
     label: 前锋据汾上，阵擒张蚝
     year: 358
@@ -46,6 +47,7 @@ experiences:
       - work: 晋书
         part: 卷113·载记第十三·苻坚上
         kind: classic
+    personalActivity: true
   - id: deng-qiang-puban-shancheng
     label: 与王猛攻蒲阪，会攻陕城获苻廋
     year: 368
@@ -59,6 +61,7 @@ experiences:
       - work: 晋书
         part: 卷113·载记第十三·苻坚上
         kind: classic
+    personalActivity: true
   - id: deng-qiang-luchuan-pojun
     label: 潞川驰入评军，破燕灭前燕
     year: 370
@@ -86,6 +89,7 @@ experiences:
       - work: 晋书
         part: 卷113·载记第十三·苻坚上
         kind: classic
+    personalActivity: true
 ---
 
 邓羌在苻坚朝先以执法、军职见称。王猛整饬关中时，羌任中丞，史称其性鲠直不挠，与王猛协规齐志；数旬之间，贵戚强豪被诛二十余人，百僚震肃。此后苻坚又以他统兵平定屠各张罔，记载中从执法官到将领的转变，显示羌的任用不止于一时征战。

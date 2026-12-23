@@ -46,6 +46,7 @@ experiences:
       - work: 春秋左傳正義
         part: 襄公十有四年
         kind: classic
+    personalActivity: true
   - id: declines-ning-restoration
     label: 不参与迎卫献公复位
     year: -547
@@ -55,6 +56,7 @@ experiences:
       - work: 春秋左傳正義
         part: 襄公二十有六年
         kind: classic
+    personalActivity: true
   - id: jizha-praises-boyu
     label: 季札访卫，称许蘧瑗等人
     year: -544
@@ -64,6 +66,7 @@ experiences:
       - work: 春秋左傳正義
         part: 襄公二十有九年
         kind: classic
+    personalActivity: true
   - id: confucius-lodges-in-wei
     label: 孔子返卫，寓于蘧伯玉家
     year: -495

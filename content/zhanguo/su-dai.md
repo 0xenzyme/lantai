@@ -51,6 +51,7 @@ experiences:
       - work: 資治通鑑
         part: 卷004
         kind: classic
+    personalActivity: true
   - id: sudai-yan
     label: 劝燕昭王谋伐齐
     yearAccuracy: unknown

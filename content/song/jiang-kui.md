@@ -81,6 +81,7 @@ experiences:
       - work: 宋史
         part: 卷四百四十二·姜夔传
         kind: classic
+    personalActivity: true
   - id: jiang-kui-shihu
     label: 淳熙十四年访范成大于石湖，自度暗香疏影二曲
     year: 1187
@@ -91,6 +92,7 @@ experiences:
       - work: 宋史
         part: 卷四百四十二·姜夔传
         kind: classic
+    personalActivity: true
   - id: jiang-kui-qinzheng
     label: 庆元三年诣阙上大乐议与琴瑟考古图，穷困卒于西湖
     year: 1197

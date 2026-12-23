@@ -53,6 +53,7 @@ experiences:
       - work: 资治通鉴
         part: 卷39 汉纪三十一
         kind: classic
+    personalActivity: true
   - id: chifu-bai-dasikong
     label: 以《赤伏符》拜大司空，封武强侯
     year: 25
@@ -67,6 +68,7 @@ experiences:
       - work: 资治通鉴
         part: 卷40 汉纪三十二
         kind: classic
+    personalActivity: true
   - id: tanzhiang-weiming-jianche
     label: 击檀乡两违诏敕，槛车征还遇赦
     year: 26
@@ -81,6 +83,7 @@ experiences:
       - work: 资治通鉴
         part: 卷40 汉纪三十二
         kind: classic
+    personalActivity: true
   - id: jiutaocheng-shanyang-taishou
     label: 救桃城破庞萌，拜山阳太守
     year: 29
@@ -92,6 +95,7 @@ experiences:
       - work: 后汉书
         part: 卷22·朱景王杜马刘傅坚马列传
         kind: classic
+    personalActivity: true
   - id: quhui-bu-cheng-qian-jinan
     label: 开渠不成坐劾，徙济南太守
     year: 31
@@ -103,6 +107,7 @@ experiences:
       - work: 后汉书
         part: 卷22·朱景王杜马刘傅坚马列传
         kind: classic
+    personalActivity: true
 ---
 
 王梁字君严，渔阳要阳人，郡吏出身。更始二年（24），渔阳太守彭宠署他守狐奴令；吴汉、盖延与他共劝彭宠发兵南附光武，王梁遂与盖延、吴汉将兵南及光武于广阿，与景丹、寇恂、耿弇等同拜偏将军，各还领其兵。既拔邯郸、诛王郎，赐爵关内侯。从平河北，拜野王令，南拒洛阳、北守天井关，与河内太守寇恂共保河内，朱鲔等不敢出兵，世祖把这份守御之功记在王梁名下。

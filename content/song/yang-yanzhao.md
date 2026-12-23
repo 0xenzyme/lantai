@@ -45,6 +45,7 @@ experiences:
       - work: 宋史
         part: 卷272·杨业传
         kind: classic
+    personalActivity: true
   - id: suicheng
     label: 守遂城，升莫州刺史
     year: 999
@@ -54,6 +55,7 @@ experiences:
       - work: 宋史
         part: 卷272·杨业传附子延昭
         kind: classic
+    personalActivity: true
   - id: baozhou-shili
     label: 与杨嗣援保州失利
     year: 1002
@@ -63,6 +65,7 @@ experiences:
       - work: 宋史
         part: 卷272·杨业传附子延昭
         kind: classic
+    personalActivity: true
   - id: yangshan-fuji
     label: 羊山设伏，函首以献
     yearAccuracy: unknown
@@ -80,6 +83,7 @@ experiences:
       - work: 宋史
         part: 卷272·杨业传附子延昭
         kind: classic
+    personalActivity: true
   - id: chanyuan-shangshu
     label: 澶渊对峙时上书
     year: 1004
@@ -89,6 +93,7 @@ experiences:
       - work: 宋史
         part: 卷272·杨业传附子延昭
         kind: classic
+    personalActivity: true
   - id: gaoyangguan
     label: 迁高阳关副都部署
     year: 1005
@@ -98,6 +103,7 @@ experiences:
       - work: 宋史
         part: 卷272·杨业传附子延昭
         kind: classic
+    personalActivity: true
 ---
 
 杨延昭本名延朗，后改延昭，是杨业之子。他幼时沉默寡言，儿时嬉戏多是布置军阵，杨业曾说「此儿类我」，每次出征必带他同行。太平兴国中补供奉官。父亲攻应、朔二州时，延昭为其军先锋，在朔州城下被流矢贯臂，接战更急。杨业死后，朝廷录其子延朗为崇仪副使。此后他以崇仪副使出知景州，时江、淮凶歉，又奉命为江淮南都巡检使，改崇仪使、知定远军，徙保州缘边都巡检使。

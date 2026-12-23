@@ -42,6 +42,7 @@ experiences:
       - work: 旧唐书
         part: 卷68·列传第十八 尉迟敬德
         kind: classic
+    personalActivity: true
   - id: jieyi-duijue
     label: 寡释敬德于军，单骑夺马证忠
     year: 621
@@ -52,6 +53,7 @@ experiences:
       - work: 旧唐书
         part: 卷68·列传第十八 尉迟敬德
         kind: classic
+    personalActivity: true
   - id: lingyange
     label: 图形凌烟阁，贞观功臣
     year: 643
@@ -62,6 +64,7 @@ experiences:
       - work: 旧唐书
         part: 卷68·列传第十八 尉迟敬德
         kind: classic
+    personalActivity: true
 ---
 
 尉迟敬德是朔州善阳人，大业末从军讨贼，以武勇闻名，累授朝散大夫。刘武周起兵后，他任偏将，随宋金刚南侵，攻陷晋、澮二州；又深入夏县接应吕崇茂，击破永安王李孝基，擒获独孤怀恩、唐俭。武德三年，太宗在柏壁讨刘武周，敬德奉命与宋金刚迎战于介休。宋金刚败走后，敬德收拢余众守城，经劝降后与寻相举城归附。

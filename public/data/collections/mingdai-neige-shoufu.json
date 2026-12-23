@@ -364,7 +364,8 @@
     "members",
     "timeline",
     "relations",
-    "events"
+    "events",
+    "works"
   ],
   "defaultView": "overview",
   "sources": [
@@ -1044,6 +1045,11 @@
       "proseLinks": {
         "bio": [
           {
+            "text": "新郑",
+            "kind": "place",
+            "id": "xinzheng"
+          },
+          {
             "text": "国子监",
             "kind": "concept",
             "id": "shuyuan-taixue"
@@ -1292,7 +1298,16 @@
           "text": "温体仁",
           "personId": "wen-tiren"
         }
-      ]
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "登州",
+            "kind": "place",
+            "id": "dengzhou"
+          }
+        ]
+      }
     }
   ],
   "resolvedRelations": [

@@ -81,6 +81,7 @@ experiences:
       - work: 资治通鉴
         part: 卷六十四
         kind: classic
+    personalActivity: true
   - id: tongguan-zhizhan
     label: 潼关之战
     yearAccuracy: unknown
@@ -127,6 +128,7 @@ experiences:
       - work: 资治通鉴
         part: 卷六十七
         kind: classic
+    personalActivity: true
   - id: hanzhong-zuojiangjun
     label: 拜左将军
     year: 219
@@ -140,6 +142,7 @@ experiences:
       - work: 资治通鉴
         part: 卷六十八
         kind: classic
+    personalActivity: true
 ---
 
 马超字孟起，右扶风茂陵人，马腾之子。灵帝末，马腾与边章、韩遂等起事于西州。初平三年，韩遂、马腾率众到长安。汉朝以韩遂为镇西将军，遣还金城，马腾为征西将军，屯郿。后来马腾袭击长安，战败，退回凉州。司隶校尉钟繇镇守关中，写信给韩遂、马腾陈说祸福。马腾派马超随钟繇到平阳讨伐郭援、高干，部将庞德亲斩郭援。其后马腾与韩遂不和，请求回到京畿。朝廷征马腾为卫尉，以马超为偏将军，封都亭侯，领父亲的部曲。曹操曾征辟马超，马超不就。马腾入京宿卫，家属都到邺，只有马超留下。

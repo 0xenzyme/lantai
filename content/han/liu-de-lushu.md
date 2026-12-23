@@ -61,6 +61,7 @@ experiences:
       - work: 汉书
         part: 卷008·宣帝纪
         kind: classic
+    personalActivity: true
   - id: feng-yangcheng
     label: 以宗正封阳城侯
     year: -66
@@ -73,6 +74,7 @@ experiences:
       - work: 汉书
         part: 卷036·楚元王传
         kind: classic
+    personalActivity: true
   - id: song-zi
     label: 为子刘向上书申诉
     yearAccuracy: unknown

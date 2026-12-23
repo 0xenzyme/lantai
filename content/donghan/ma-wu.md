@@ -60,6 +60,7 @@ experiences:
       - work: 后汉书
         part: 朱景王杜马刘傅坚马列传
         kind: classic
+    personalActivity: true
   - id: chuihui-shibai
     label: 垂惠之挫，王霸闭营相持
     year: 28
@@ -75,6 +76,7 @@ experiences:
       - work: 资治通鉴
         part: 汉纪三十三
         kind: classic
+    personalActivity: true
   - id: xilong-houju
     label: 陇上拒后，全军得还
     year: 30
@@ -85,6 +87,7 @@ experiences:
       - work: 后汉书
         part: 朱景王杜马刘傅坚马列传
         kind: classic
+    personalActivity: true
   - id: beitun-xiaquyang
     label: 北屯下曲阳备匈奴
     year: 37
@@ -95,6 +98,7 @@ experiences:
       - work: 后汉书
         part: 朱景王杜马刘傅坚马列传
         kind: classic
+    personalActivity: true
   - id: xiqiang-dongxihan
     label: 复拜捕虏将军，破羌东西邯
     year: 57
@@ -110,6 +114,7 @@ experiences:
       - work: 资治通鉴
         part: 汉纪三十六
         kind: classic
+    personalActivity: true
 ---
 
 马武字子张，南阳湖阳人。少时避仇，客居江夏。王莽末，竟陵、西阳三老起兵于郡界，武往从之，后入绿林中，遂与汉军合。《资治通鉴》记绿林初起，亡命者马武与王常、成丹等皆往从之；疾疫分散后随王匡、王凤北入南阳，号新市兵。更始立，以武为侍郎，与世祖破王寻等，拜振威将军，与尚书令谢躬共攻王郎。

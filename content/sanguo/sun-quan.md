@@ -64,6 +64,7 @@ experiences:
       - work: 资治通鉴
         part: 卷63 汉纪五十五
         kind: classic
+    personalActivity: true
   - id: chibi-po-cao
     label: 赤壁破曹操
     year: 208
@@ -77,6 +78,7 @@ experiences:
       - work: 资治通鉴
         part: 卷65 汉纪五十七
         kind: classic
+    personalActivity: true
   - id: xi-jingzhou
     label: 征关羽，定荆州
     yearAccuracy: unknown
@@ -98,6 +100,7 @@ experiences:
       - work: 资治通鉴
         part: 卷69 魏纪一
         kind: classic
+    personalActivity: true
   - id: nanjiao-chengdi
     label: 南郊即皇帝位
     yearAccuracy: unknown

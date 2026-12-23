@@ -50,6 +50,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
   - id: returns-with-qin-army
     label: 随秦师救楚
     year: -505

@@ -35,6 +35,7 @@ experiences:
       - work: 资治通鉴
         part: 卷101·晋纪二十三·太和元年
         kind: classic
+    personalActivity: true
   - id: huanhuo-wan-367
     label: 攻宛擒赵盘
     year: 367
@@ -44,6 +45,7 @@ experiences:
       - work: 资治通鉴
         part: 卷101·晋纪二十三·太和二年
         kind: classic
+    personalActivity: true
   - id: huanhuo-zhengxi-373
     label: 温卒后迁征西将军督五州
     year: 373
@@ -65,6 +67,7 @@ experiences:
       - work: 资治通鉴
         part: 卷104·晋纪二十六·太元二年
         kind: classic
+    personalActivity: true
   - id: huanhuo-zu-377
     label: 太元二年卒赠司空
     year: 377

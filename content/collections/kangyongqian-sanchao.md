@@ -28,6 +28,7 @@ views:
   - members
   - timeline
   - events
+  - works
 defaultView: overview
 sources:
   - work: 清史稿

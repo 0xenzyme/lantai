@@ -32,6 +32,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷40
         kind: classic
+    personalActivity: true
   - id: shizhao-palace
     label: 质疑虒祁宫受贺
     year: -534
@@ -41,6 +42,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷44
         kind: classic
+    personalActivity: true
   - id: shizhao-chen
     label: 答晋侯陈国未遽亡
     year: -534
@@ -50,6 +52,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷44
         kind: classic
+    personalActivity: true
   - id: shizhao-lu
     label: 推测鲁昭公将出奔
     year: -531

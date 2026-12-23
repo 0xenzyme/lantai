@@ -147,7 +147,16 @@
           "part": "卷三百六十六·吴玠传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "和尚原",
+            "kind": "place",
+            "id": "heshangyuan"
+          }
+        ]
+      }
     },
     {
       "id": "heshangyuan-zhizhan",
@@ -183,7 +192,16 @@
           "part": "卷三百六十六·吴玠传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "仙人关",
+            "kind": "place",
+            "id": "xianrenguan"
+          }
+        ]
+      }
     },
     {
       "id": "wu-jie-xuanfu",
@@ -198,7 +216,16 @@
           "part": "卷三百六十六·吴玠传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "仙人关",
+            "kind": "place",
+            "id": "xianrenguan"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -245,14 +272,29 @@
         "id": "jingkang-zhibian"
       },
       {
+        "text": "富平",
+        "kind": "place",
+        "id": "fuping"
+      },
+      {
         "text": "凤翔",
         "kind": "place",
         "id": "fengxiang"
       },
       {
+        "text": "和尚原",
+        "kind": "place",
+        "id": "heshangyuan"
+      },
+      {
         "text": "汉中",
         "kind": "place",
         "id": "hanzhong"
+      },
+      {
+        "text": "仙人关",
+        "kind": "place",
+        "id": "xianrenguan"
       }
     ]
   }

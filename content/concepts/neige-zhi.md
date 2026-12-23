@@ -14,6 +14,9 @@ proponents:
     role: 洪武十三年罢中书省废丞相，十五年置殿阁大学士备顾问，并诏后世毋得复立丞相
   - id: zhang-juzheng
     role: 万历初任首辅十年，行考成法督责六部抚按，使内阁权力达于极盛
+opponents:
+  - id: yong-zheng
+    role: 设军机处，命亲王大臣综理军机、咨决大计，内阁票拟渐成例行；宣统三年改军机处为内阁，旧内阁遂裁
 evolution:
   - era: 明洪武十三年—十五年
     year: 1380
@@ -40,6 +43,9 @@ sources:
     kind: classic
   - work: 明史
     part: 卷二百一十三·张居正传
+    kind: classic
+  - work: 清史稿
+    part: 卷十·高宗本纪
     kind: classic
 ---
 

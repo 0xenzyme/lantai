@@ -31,6 +31,7 @@ experiences:
       - work: 史記
         part: 燕召公世家
         kind: classic
+    personalActivity: true
   - id: pang-zui
     label: 率诸侯联军攻秦蕞
     year: -241

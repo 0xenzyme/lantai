@@ -36,6 +36,7 @@ experiences:
       - work: 元史
         part: 卷112·宰相年表一
         kind: classic
+    personalActivity: true
   - id: hu-lu-bu-hua-duan-shi
     label: 兼都断事官
     year: 1262

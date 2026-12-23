@@ -49,6 +49,7 @@ experiences:
       - work: 后汉书
         part: 卷1上·光武帝纪第一上
         kind: classic
+    personalActivity: true
   - id: kunyang-dapo
     label: 昆阳之战大破莽军主力
     year: 23
@@ -59,6 +60,7 @@ experiences:
       - work: 后汉书
         part: 卷1上·光武帝纪第一上
         kind: classic
+    personalActivity: true
   - id: chijie-duhe
     label: 持节北度河，镇慰河北
     year: 23
@@ -69,6 +71,7 @@ experiences:
       - work: 后汉书
         part: 卷1上·光武帝纪第一上
         kind: classic
+    personalActivity: true
   - id: guangwu-dengji
     label: 鄗南称帝，建元建武，定都洛阳
     yearAccuracy: unknown
@@ -88,6 +91,7 @@ experiences:
       - work: 后汉书
         part: 卷1上·光武帝纪第一上
         kind: classic
+    personalActivity: true
 ---
 
 刘秀字文叔，南阳蔡阳人，汉高祖九世孙，出自景帝子长沙定王刘发。父钦为南顿令，九岁而孤养于叔父良；性勤稼穑，兄伯升好侠养士，常非笑他事田业，比高祖兄仲。天凤年间他到长安受《尚书》，尝叹「仕宦当作执金吾，娶妻当得阴丽华」。地皇三年南阳大饥，他避吏新野卖谷于宛；李通以图谶「刘氏复起，李氏为辅」说之，念莽败已兆，遂与定谋，十月起兵于宛，时年二十八，旋还舂陵与伯升俱起。

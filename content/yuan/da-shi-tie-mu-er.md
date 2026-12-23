@@ -44,6 +44,7 @@ experiences:
       - work: 元史
         part: 卷140·达识帖睦迩
         kind: classic
+    personalActivity: true
   - id: qian-ju-jia-xing
     label: 徙嘉兴饮药死
     year: 1364
@@ -54,6 +55,7 @@ experiences:
       - work: 元史
         part: 卷140·达识帖睦迩
         kind: classic
+    personalActivity: true
 ---
 
 字九成，国王脱脱子铁木儿塔识之弟。幼与国子诸生读经理史，善书；历治书侍御史、枢密院同知、中书右丞、翰林承旨、大司农、江浙与湖广行省平章，尝招谕方国珍、讨南阳与沅靖徭贼。至正十五年入为中书平章，旋出为江浙行省左丞相，兼知行枢密院事，许以便宜行事；时江淮盗势日盛，南北阻隔，达识帖睦迩独治方面，而任用非人，肆通贿赂，卖官鬻爵，部郡多陷，谤议纷然。

@@ -51,6 +51,7 @@ experiences:
       - work: 清史稿
         part: 卷507·畴人二·李善兰
         kind: classic
+    personalActivity: true
   - id: li-shanlan-yi-daiweiji-shiji
     label: 合译代微积拾级
     yearAccuracy: unknown
@@ -76,6 +77,7 @@ experiences:
       - work: 清史稿
         part: 卷507·畴人二·李善兰
         kind: classic
+    personalActivity: true
   - id: li-shanlan-zu
     label: 卒于官年垂七十
     year: 1884

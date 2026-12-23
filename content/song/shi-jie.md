@@ -57,6 +57,7 @@ experiences:
       - work: 宋史
         part: 卷四百三十二·列传第一百九十一·儒林二·石介
         kind: classic
+    personalActivity: true
   - id: culai-jiangxue
     label: 丁父母忧耕徂徕山下，以易经教授门徒学者号徂徕先生
     year: 1038
@@ -67,6 +68,7 @@ experiences:
       - work: 宋史
         part: 卷四百三十二·列传第一百九十一·儒林二·石介
         kind: classic
+    personalActivity: true
   - id: taixue-zhijiang
     label: 庆历二年范仲淹荐为国子监直讲，登坛讲席太学翕然
     year: 1042
@@ -77,6 +79,7 @@ experiences:
       - work: 宋史
         part: 卷四百三十二·列传第一百九十一·儒林二·石介
         kind: classic
+    personalActivity: true
   - id: sheng-de-shi
     label: 庆历三年作庆历圣德诗颂范韩富杜，为权贵深疾
     year: 1043
@@ -87,6 +90,7 @@ experiences:
       - work: 宋史
         part: 卷四百三十二·列传第一百九十一·儒林二·石介
         kind: classic
+    personalActivity: true
   - id: cu-puzhou
     label: 庆历五年新政罢贬通判濮州，未赴卒于家享年四十一
     year: 1045

@@ -82,6 +82,7 @@ experiences:
       - work: 金石录后序
         part: 全文
         kind: classic
+    personalActivity: true
   - id: guilaitang-jinshilu
     label: 崇宁末随夫屏居青州归来堂十余载，共校金石并著《词论》
     year: 1108
@@ -92,6 +93,7 @@ experiences:
       - work: 金石录后序
         part: 全文
         kind: classic
+    personalActivity: true
   - id: nan-du-sangou
     label: 靖康南渡载十五车文物奔走江宁，建炎三年赵明诚病卒建康
     year: 1127
@@ -112,6 +114,7 @@ experiences:
       - work: 金石录后序
         part: 全文
         kind: classic
+    personalActivity: true
 ---
 
 李清照号易安居士，齐州章丘人。父李格非为苏门后四学士之一、礼部员外郎，母王氏出自状元宰相王拱辰家族，家学渊源深厚。李清照自幼天资卓绝，能诗善文，早年《如梦令》「争渡，争渡，惊起一滩鸥鹭」便已传诵京师。建中靖国元年（1101）十八岁时与太学生、金石学家赵明诚成婚，夫妻志同道合，衣食节俭以购求古代碑刻拓本与法书名画，在汴京相国寺搜罗奇珍。北宋末年，李清照撰写《词论》，系统评点柳永、苏轼、晏殊、欧阳修诸家得失，明确提出“词别是一家”之纲领，主张词须协音律、重铺叙、崇典雅，奠定宋代婉约词学理论基石。

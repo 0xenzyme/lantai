@@ -54,6 +54,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -75,7 +76,8 @@
           "part": "卷13",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "gongzimuyi-hong",
@@ -115,5 +117,14 @@
       "text": "宋襄公",
       "personId": "zi-zifu"
     }
-  ]
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "泓水",
+        "kind": "place",
+        "id": "hongshui"
+      }
+    ]
+  }
 }

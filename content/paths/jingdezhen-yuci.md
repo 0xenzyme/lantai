@@ -8,6 +8,7 @@ tags:
   - 景德镇
   - 手工业
   - 明清
+featuredOrder: 21
 readingMinutes: 5
 steps:
   - order: 1

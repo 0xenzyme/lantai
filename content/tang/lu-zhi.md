@@ -101,6 +101,7 @@ experiences:
       - work: 旧唐书
         part: 卷一百三十九·列传第八十九·陆贽
         kind: classic
+    personalActivity: true
   - id: yijun-dongwei
     label: 宣慰怀光，请李晟移军东渭桥
     year: 784
@@ -114,6 +115,7 @@ experiences:
       - work: 资治通鉴
         part: 卷二百三十·唐纪四十六
         kind: classic
+    personalActivity: true
   - id: bingbu-zhiju
     label: 罢学士，正拜兵部侍郎知贡举
     year: 791
@@ -126,6 +128,7 @@ experiences:
       - work: 资治通鉴
         part: 卷二百三十三·唐纪四十九
         kind: classic
+    personalActivity: true
   - id: baixiang
     label: 与赵憬并拜中书侍郎、同平章事
     year: 792
@@ -138,6 +141,7 @@ experiences:
       - work: 旧唐书
         part: 卷一百三十九·列传第八十九·陆贽
         kind: classic
+    personalActivity: true
   - id: zhongzhou-bieji
     label: 贬忠州别驾，追诏未至而卒
     year: 795

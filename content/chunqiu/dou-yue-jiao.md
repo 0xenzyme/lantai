@@ -29,6 +29,7 @@ experiences:
       - work: 史記三家註
         part: 卷014
         kind: classic
+    personalActivity: true
   - id: douyuejiao-gong-wang
     label: 率若敖氏攻王
     year: -605

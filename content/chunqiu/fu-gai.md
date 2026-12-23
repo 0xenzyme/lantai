@@ -33,6 +33,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷54
         kind: classic
+    personalActivity: true
   - id: fugai-qingfa
     label: 献半渡而击之策
     year: -506
@@ -42,6 +43,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷54
         kind: classic
+    personalActivity: true
   - id: fugai-zili
     label: 自立为吴王后奔楚
     year: -505

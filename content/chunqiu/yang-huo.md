@@ -58,6 +58,7 @@ experiences:
       - work: 春秋左傳正義
         part: 定公八年
         kind: classic
+    personalActivity: true
   - id: flees-via-qi-to-jin
     label: 奔齐后逃入晋国，投靠赵氏
     year: -501
@@ -67,6 +68,7 @@ experiences:
       - work: 春秋左傳正義
         part: 定公九年
         kind: classic
+    personalActivity: true
   - id: assists-zhao-at-qi
     label: 助赵鞅送卫太子至戚，并为御郑出谋
     year: -493

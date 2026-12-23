@@ -128,7 +128,8 @@
           "part": "卷七十六·列传第十四·太宗诸子·杲传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "zonggan-guolun-bojile",
@@ -147,7 +148,8 @@
           "part": "卷三·本纪第三·太宗纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "zonggan-dingli-xizong",
@@ -166,7 +168,8 @@
           "part": "卷七十六·列传第十四·太宗诸子·宗幹传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "zonggan-fa-zongpan",
@@ -185,7 +188,8 @@
           "part": "卷七十六·列传第十四·太宗诸子·宗幹传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "zonggan-hongtong",
@@ -204,7 +208,16 @@
           "part": "卷四·本纪第四·熙宗纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "野狐岭",
+            "kind": "place",
+            "id": "yehuling"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -240,6 +253,11 @@
         "text": "金朝",
         "kind": "era",
         "id": "jin-chao"
+      },
+      {
+        "text": "野狐岭",
+        "kind": "place",
+        "id": "yehuling"
       }
     ]
   }

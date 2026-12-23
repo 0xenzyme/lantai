@@ -45,6 +45,7 @@ experiences:
       - work: 汉书
         part: 卷061·张骞李广利传
         kind: classic
+    personalActivity: true
   - id: fa-wan-fenghou
     label: 再伐大宛，取善马，封海西侯
     year: -101
@@ -55,6 +56,7 @@ experiences:
       - work: 汉书
         part: 卷061·张骞李广利传
         kind: classic
+    personalActivity: true
   - id: chuwu-yuan
     label: 征和三年将七万骑出五原击匈奴
     year: -90
@@ -65,6 +67,7 @@ experiences:
       - work: 汉书
         part: 卷094上·匈奴传
         kind: classic
+    personalActivity: true
   - id: bai-jiang
     label: 燕然山兵败，降匈奴
     year: -90
@@ -75,6 +78,7 @@ experiences:
       - work: 汉书
         part: 卷094上·匈奴传
         kind: classic
+    personalActivity: true
   - id: tu-yi-si
     label: 卫律害其宠，单于屠贰师以祠
     year: -88
@@ -86,6 +90,7 @@ experiences:
       - work: 汉书
         part: 卷094上·匈奴传
         kind: classic
+    personalActivity: true
 ---
 
 李广利，女弟李夫人有宠于上，产昌邑哀王。太初元年，以广利为贰师将军，发属国六千骑及郡国恶少年数万人以往，期至贰师城取善马，故号「贰师将军」。故浩侯王恢使道军。既西过盐水，当道小国各坚城守，不肯给食，攻之不能下；比至郁成，士财有数千，皆饥罢。攻郁成城，郁成距之，所杀伤甚众。广利与左右计曰：「至郁成尚不能举，况至其王都乎？」引而还，往来二岁，至敦煌，士不过什一二。使使上书言道远多乏食、人少不足以拔宛，愿且罢兵、益发而复往；天子大怒，使使遮玉门关曰「军有敢入，斩之」，贰师恐，因留屯敦煌。

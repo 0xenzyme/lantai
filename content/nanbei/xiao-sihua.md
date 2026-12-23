@@ -37,6 +37,7 @@ experiences:
         part: 萧思话传
         kind: classic
     note: 元嘉十年督梁南秦二州，承之破氐杨难当，汉中平。
+    personalActivity: true
   - id: xiao-sihua-qiyi
     label: 彭城起兵
     year: 453
@@ -46,6 +47,7 @@ experiences:
         part: 萧思话传
         kind: classic
     note: 元凶弑立，率部曲还彭城起义应世祖。
+    personalActivity: true
   - id: xiao-sihua-queao
     label: 围碻磝还师
     year: 452
@@ -55,6 +57,7 @@ experiences:
         part: 萧思话传
         kind: classic
     note: 元嘉二十九年围碻磝十八日，不拔解围。
+    personalActivity: true
 ---
 
 萧思话，南兰陵人，孝懿皇后弟子，父源之为徐兖刺史。年十余岁时博诞游荡，后折节向学，善书史、弹琴、骑射，高祖一见便以国器许之。元嘉中历青州、梁南秦等镇，都督用兵，凡历州十二，杖节监都督九焉。

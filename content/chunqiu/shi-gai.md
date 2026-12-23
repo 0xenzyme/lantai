@@ -39,6 +39,7 @@ experiences:
       - work: 春秋左傳正義
         part: 襄公八年
         kind: classic
+    personalActivity: true
   - id: shi-gai-biyang
     label: 与荀偃攻偪阳
     year: -563
@@ -49,6 +50,7 @@ experiences:
       - work: 春秋左傳正義
         part: 襄公十年
         kind: classic
+    personalActivity: true
   - id: shi-gai-luan
     label: 栾盈返绛作乱
     year: -550
@@ -59,6 +61,7 @@ experiences:
       - work: 春秋左傳正義
         part: 襄公二十三年
         kind: classic
+    personalActivity: true
   - id: shi-gai-zichan
     label: 子产致书批评重币
     year: -549

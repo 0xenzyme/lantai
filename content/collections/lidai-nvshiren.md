@@ -26,6 +26,8 @@ members:
   - id: li-qingzhao
     order: 6
     role: 自号易安居士，《宋史》分别著录其文集和词集
+events:
+  - hanshu-chengshu
 dynasties:
   - western-han
   - eastern-han
@@ -36,6 +38,7 @@ views:
   - overview
   - members
   - timeline
+  - events
   - works
 defaultView: overview
 sources:

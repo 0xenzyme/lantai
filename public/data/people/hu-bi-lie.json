@@ -889,6 +889,12 @@
       ]
     },
     {
+      "id": "shizu-beng-chengzong-jiwei",
+      "roles": [
+        "person"
+      ]
+    },
+    {
       "id": "shoushi-li",
       "roles": [
         "person"
@@ -1008,7 +1014,16 @@
           "part": "世祖本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "上都",
+            "kind": "place",
+            "id": "shangdu-yuan"
+          }
+        ]
+      }
     },
     {
       "id": "qinzheng-naiyan",
@@ -1180,9 +1195,20 @@
         "occurrence": 2
       },
       {
+        "text": "丁家洲",
+        "kind": "place",
+        "id": "dingjiazhou"
+      },
+      {
         "text": "临安",
         "kind": "place",
         "id": "hangzhou"
+      },
+      {
+        "text": "上都",
+        "kind": "place",
+        "id": "shangdu-yuan",
+        "occurrence": 1
       }
     ]
   }

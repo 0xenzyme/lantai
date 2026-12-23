@@ -84,6 +84,7 @@ experiences:
       - work: 宋史
         part: 卷三百二十·蔡襄传
         kind: classic
+    personalActivity: true
   - id: cai-xiang-jianyi
     label: 庆历三年授知谏院直言敢谏，仁宗叹其忠节亲书「忠」字以赐
     year: 1043
@@ -94,6 +95,7 @@ experiences:
       - work: 宋史
         part: 卷三百二十·蔡襄传
         kind: classic
+    personalActivity: true
   - id: cai-xiang-luoyangqiao
     label: 皇祐至嘉祐间知泉州，主持修造跨海万安桥（洛阳桥）
     year: 1053
@@ -104,6 +106,7 @@ experiences:
       - work: 宋史
         part: 卷三百二十·蔡襄传
         kind: classic
+    personalActivity: true
   - id: cai-xiang-shishi
     label: 治平四年端明殿学士知杭州卒，谥忠惠追赠少师
     year: 1067

@@ -38,6 +38,7 @@ experiences:
       - work: 史記
         part: 陳杞世家
         kind: classic
+    personalActivity: true
   - id: returns-to-zheng
     label: 楚王准她返郑
     yearAccuracy: unknown

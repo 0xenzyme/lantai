@@ -58,6 +58,7 @@ experiences:
       - work: 资治通鉴
         part: 卷023·汉纪十五
         kind: classic
+    personalActivity: true
   - id: ci-loulan-wang
     label: 计刺楼兰王安归，悬首北阙，封义阳侯
     year: -77
@@ -74,6 +75,7 @@ experiences:
       - work: 汉书
         part: 卷007·昭帝纪
         kind: classic
+    personalActivity: true
   - id: yuankang-hong
     label: 封侯十三年，元康元年薨，嗣子有罪国除
     year: -65

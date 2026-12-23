@@ -96,6 +96,12 @@
       "role": "撰《内训》《劝善书》，作品与明代宫廷教育相连"
     }
   ],
+  "events": [
+    "fei-wang-li-wu",
+    "hanshu-chengshu",
+    "shenlong-zhibian",
+    "wuzhou-jianli"
+  ],
   "dynasties": [
     "western-han",
     "eastern-han",
@@ -109,6 +115,7 @@
     "overview",
     "members",
     "timeline",
+    "events",
     "works"
   ],
   "defaultView": "overview",
@@ -687,5 +694,288 @@
     }
   ],
   "resolvedRelations": [],
-  "eventRecords": []
+  "eventRecords": [
+    {
+      "id": "fei-wang-li-wu",
+      "name": "废王立武",
+      "display": "废王立武",
+      "kind": "point",
+      "type": "political",
+      "catalogs": [
+        "history"
+      ],
+      "importance": 2,
+      "year": 655,
+      "yearAccuracy": "exact",
+      "placeIds": [
+        "changan"
+      ],
+      "polity": [
+        "tang"
+      ],
+      "people": [
+        "li-zhi",
+        "wu-zetian",
+        "zhangsun-wu-ji"
+      ],
+      "result": "武昭仪立为皇后，长孙无忌等顾命大臣失势",
+      "consequences": [
+        "wuzhou-jianli"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "desc": "永徽六年（655）高宗废王皇后，立武昭仪为皇后。武后入主中宫后清除长孙无忌、褚遂良等顾命大臣，关陇元老重臣失势，高宗朝权力结构重组。册立本身是后宫名分之争，实际后果是相权重构，为武后临朝称帝铺路。",
+      "sources": [
+        {
+          "work": "旧唐书",
+          "part": "高宗本纪、后妃传、长孙无忌传",
+          "kind": "classic"
+        },
+        {
+          "work": "资治通鉴",
+          "part": "卷二百",
+          "kind": "classic"
+        }
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "长孙无忌",
+            "personId": "zhangsun-wu-ji"
+          }
+        ],
+        "result": [
+          {
+            "text": "长孙无忌",
+            "personId": "zhangsun-wu-ji"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hanshu-chengshu",
+      "name": "班固撰《汉书》、班昭等续成",
+      "display": "班昭续汉书",
+      "kind": "point",
+      "type": "cultural",
+      "catalogs": [
+        "history"
+      ],
+      "importance": 3,
+      "year": 92,
+      "yearAccuracy": "exact",
+      "yearNote": "《资治通鉴》将诏班昭续书系于永元四年班固卒后；此年为续修节点，全书定稿之年未详。",
+      "placeIds": [
+        "luoyang"
+      ],
+      "polity": [
+        "han"
+      ],
+      "people": [
+        "ban-gu",
+        "ban-zhao",
+        "liu-zhao"
+      ],
+      "dynasties": [
+        "eastern-han"
+      ],
+      "desc": "班固承父业撰《汉书》，以纪、表、志、传记西汉一代，至章帝建初年间已大体成篇。永元四年班固卒，八表与《天文志》尚未完成；和帝命班昭入东观据藏书续修，马续又奉诏接续其业。",
+      "sources": [
+        {
+          "work": "后汉书",
+          "part": "卷四十上·班彪列传",
+          "kind": "classic"
+        },
+        {
+          "work": "后汉书",
+          "part": "卷八十四·列女传·班昭",
+          "kind": "classic"
+        },
+        {
+          "work": "资治通鉴",
+          "part": "卷四十八·汉纪四十",
+          "kind": "classic"
+        }
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "班固",
+            "personId": "ban-gu"
+          },
+          {
+            "text": "班昭",
+            "personId": "ban-zhao"
+          },
+          {
+            "text": "西汉",
+            "kind": "era",
+            "id": "western-han"
+          }
+        ]
+      }
+    },
+    {
+      "id": "shenlong-zhibian",
+      "name": "神龙政变",
+      "display": "神龙政变",
+      "kind": "point",
+      "type": "political",
+      "catalogs": [
+        "history"
+      ],
+      "importance": 3,
+      "year": 705,
+      "yearAccuracy": "exact",
+      "placeIds": [
+        "luoyang"
+      ],
+      "polity": [
+        "tang"
+      ],
+      "people": [
+        "zhang-jian-zhi",
+        "cui-xuanwei",
+        "jing-hui",
+        "huan-yanfan",
+        "yuan-shuji",
+        "wu-zetian",
+        "li-xian"
+      ],
+      "result": "张柬之等逼武则天传位中宗，复国号唐，武周终止",
+      "causes": [
+        "wuzhou-jianli"
+      ],
+      "aliases": [
+        "神龙革命"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "desc": "705 年（神龙元年）正月，张柬之、崔玄暐、敬晖、桓彦范、袁恕己等大臣率羽林军入宫，逼武则天传位于太子李显，复国号为唐，武周政权终止；武则天同年崩于上阳宫。政变以逼宫方式完成政权更迭，未经大规模交战。政变后朝政转入中宗、韦后与相王集团的再分配，其后续由唐隆政变接续。",
+      "sources": [
+        {
+          "work": "旧唐书",
+          "part": "则天皇后本纪、中宗本纪",
+          "kind": "classic"
+        },
+        {
+          "work": "资治通鉴",
+          "part": "卷二百七",
+          "kind": "classic"
+        }
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "张柬之",
+            "personId": "zhang-jian-zhi"
+          },
+          {
+            "text": "崔玄暐",
+            "personId": "cui-xuanwei"
+          },
+          {
+            "text": "敬晖",
+            "personId": "jing-hui"
+          },
+          {
+            "text": "桓彦范",
+            "personId": "huan-yanfan"
+          },
+          {
+            "text": "袁恕己",
+            "personId": "yuan-shuji"
+          },
+          {
+            "text": "武则天",
+            "personId": "wu-zetian"
+          },
+          {
+            "text": "李显",
+            "personId": "li-xian"
+          },
+          {
+            "text": "唐隆政变",
+            "kind": "event",
+            "id": "tanglong-zhibian"
+          }
+        ],
+        "result": [
+          {
+            "text": "张柬之",
+            "personId": "zhang-jian-zhi"
+          },
+          {
+            "text": "武则天",
+            "personId": "wu-zetian"
+          }
+        ]
+      }
+    },
+    {
+      "id": "wuzhou-jianli",
+      "name": "武周建立",
+      "display": "武周建立",
+      "kind": "point",
+      "type": "political",
+      "catalogs": [
+        "history"
+      ],
+      "importance": 3,
+      "year": 690,
+      "yearAccuracy": "exact",
+      "placeIds": [
+        "luoyang"
+      ],
+      "polity": [
+        "zhou"
+      ],
+      "people": [
+        "wu-zetian",
+        "li-dan"
+      ],
+      "result": "武则天称帝并改国号为周，唐李氏王朝的连续性暂时中断",
+      "causes": [
+        "fei-wang-li-wu"
+      ],
+      "consequences": [
+        "shenlong-zhibian"
+      ],
+      "aliases": [
+        "tang-wu"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "desc": "690 年，武则天受禅称帝，改国号为周，史称武周。",
+      "sources": [
+        {
+          "work": "旧唐书",
+          "part": "则天皇后本纪",
+          "kind": "classic"
+        },
+        {
+          "work": "新唐书",
+          "part": "则天皇后本纪",
+          "kind": "classic"
+        }
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "武则天",
+            "personId": "wu-zetian"
+          }
+        ],
+        "result": [
+          {
+            "text": "武则天",
+            "personId": "wu-zetian"
+          }
+        ]
+      }
+    }
+  ]
 }

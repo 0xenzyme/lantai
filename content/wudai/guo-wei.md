@@ -45,6 +45,7 @@ experiences:
       - work: 旧五代史
         part: 卷110·周书·太祖纪一
         kind: classic
+    personalActivity: true
   - id: san-zhen
     label: 督军攻克河中
     event: sanpan-zhiluan
@@ -64,6 +65,7 @@ experiences:
       - work: 新五代史
         part: 卷11·周本纪·太祖
         kind: classic
+    personalActivity: true
   - id: jian-zhou
     label: 广顺初称帝建周
     event: guo-wei-jian-zhou

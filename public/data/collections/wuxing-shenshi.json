@@ -173,6 +173,10 @@
       "type": "kin"
     }
   ],
+  "events": [
+    "taishi-zhihuo",
+    "xiao-yan-dai-qi"
+  ],
   "dynasties": [
     "northern-southern",
     "sui"
@@ -182,6 +186,7 @@
     "members",
     "timeline",
     "relations",
+    "events",
     "works"
   ],
   "defaultView": "overview",
@@ -479,5 +484,138 @@
       ]
     }
   ],
-  "eventRecords": []
+  "eventRecords": [
+    {
+      "id": "taishi-zhihuo",
+      "name": "泰始之祸",
+      "display": "泰始之祸",
+      "kind": "span",
+      "type": "military",
+      "catalogs": [
+        "military",
+        "history"
+      ],
+      "scale": "campaign",
+      "importance": 2,
+      "year": 466,
+      "yearAccuracy": "exact",
+      "endYear": 469,
+      "endYearAccuracy": "exact",
+      "place": "彭城",
+      "placeNow": "今江苏徐州",
+      "placeIds": [
+        "xuzhou"
+      ],
+      "belligerents": [
+        "nan",
+        "bei"
+      ],
+      "people": [
+        "shen-youzhi",
+        "xue-andu"
+      ],
+      "result": "宋失淮北四州及豫州淮西，南北防线由黄河退至淮河",
+      "aliases": [
+        "宋失淮北",
+        "泰始失淮北"
+      ],
+      "dynasties": [
+        "northern-southern"
+      ],
+      "desc": "466 年（泰始二年）晋安王刘子勋之乱平定后，徐州刺史薛安都惧诛，举彭城引魏军入援，张永、沈攸之北伐军惨败；此后数年魏军南下，469 年青州东阳陷落，淮北徐、兖、青、冀四州及豫州淮西尽入于魏。刘宋疆域自黄河一线退守淮河，南朝再无恢复之势。",
+      "sources": [
+        {
+          "work": "宋书",
+          "part": "明帝纪",
+          "kind": "classic"
+        },
+        {
+          "work": "宋书",
+          "part": "薛安都传",
+          "kind": "classic"
+        }
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "薛安都",
+            "personId": "xue-andu"
+          },
+          {
+            "text": "沈攸之",
+            "personId": "shen-youzhi"
+          }
+        ]
+      }
+    },
+    {
+      "id": "xiao-yan-dai-qi",
+      "name": "萧衍代齐建梁",
+      "display": "萧衍代齐建梁",
+      "kind": "point",
+      "type": "political",
+      "catalogs": [
+        "history"
+      ],
+      "importance": 3,
+      "year": 502,
+      "yearAccuracy": "exact",
+      "placeIds": [
+        "xiangyang",
+        "nanjing"
+      ],
+      "polity": [
+        "nan"
+      ],
+      "people": [
+        "xiao-yan",
+        "shen-yue"
+      ],
+      "result": "萧衍受禅称帝，国号梁，梁武帝时代开启",
+      "aliases": [
+        "萧衍建梁",
+        "梁代齐",
+        "nb-xiao"
+      ],
+      "dynasties": [
+        "northern-southern"
+      ],
+      "desc": "齐明帝身后宗室相残，永元中东昏侯肆虐，雍州刺史萧衍自襄阳起兵，501 年破建康杀东昏侯，502 年（天监元年）四月受齐禅即皇帝位，国号梁。沈约、范云佐命草禅代之礼。梁武帝在位近五十年，南朝文物制度至此极盛。",
+      "sources": [
+        {
+          "work": "梁书",
+          "part": "武帝纪",
+          "kind": "classic"
+        },
+        {
+          "work": "南史",
+          "part": "梁本纪",
+          "kind": "classic"
+        }
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "萧衍",
+            "personId": "xiao-yan"
+          },
+          {
+            "text": "沈约",
+            "personId": "shen-yue"
+          },
+          {
+            "text": "襄阳",
+            "kind": "place",
+            "id": "xiangyang"
+          }
+        ],
+        "result": [
+          {
+            "text": "萧衍",
+            "personId": "xiao-yan"
+          }
+        ]
+      }
+    }
+  ]
 }

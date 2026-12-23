@@ -70,6 +70,7 @@ experiences:
       - work: 宋史
         part: 卷四百三十八·列传第一百九十七·儒林八·黄震
         kind: classic
+    personalActivity: true
   - id: xianchun-lundui
     label: 咸淳二年轮对言四弊，出通判广德军
     year: 1266
@@ -82,6 +83,7 @@ experiences:
       - work: 续资治通鉴
         part: 卷一百七十八
         kind: classic
+    personalActivity: true
   - id: guangde-shecang
     label: 通判广德军，买田代社仓息，禁祠山庙淫祀
     year: 1266
@@ -92,6 +94,7 @@ experiences:
       - work: 宋史
         part: 卷四百三十八·列传第一百九十七·儒林八·黄震
         kind: classic
+    personalActivity: true
   - id: fuzhou-jiuhuang
     label: 咸淳七年知抚州振荒，惩闭廪不发的饶立
     year: 1271
@@ -105,6 +108,7 @@ experiences:
       - work: 宋史
         part: 卷四十六·度宗本纪
         kind: classic
+    personalActivity: true
   - id: deyou-zhaobai
     label: 德祐元年见召为监察御史不果，拒兼福王府长史
     year: 1275

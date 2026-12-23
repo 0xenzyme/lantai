@@ -142,6 +142,7 @@ experiences:
       - work: 後漢紀
         part: 孝和皇帝纪
         kind: classic
+    personalActivity: true
   - id: xi-yu-si-yu
     label: 坐宪党系狱而死
     year: 92
@@ -153,6 +154,7 @@ experiences:
       - work: 后汉书
         part: 班彪列传
         kind: classic
+    personalActivity: true
 ---
 
 班固字孟坚，扶风安陵人，班彪之子。他年九岁能属文诵诗赋，及长"博贯载籍，九流百家之言，无不穷究"，所学无常师，不为章句，举大义而已，性宽和，不以才能高人。永平初，东平王刘苍以至戚为骠骑将军辅政，开东合延英雄，班固始弱冠，上奏记荐举桓梁、晋冯、李育等六人，刘苍纳之。父彪卒，他归乡里，以父亲所续前史未详，潜精研思，欲就其业。

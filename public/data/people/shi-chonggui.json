@@ -176,7 +176,16 @@
           "part": "卷17·晋家人传第五",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "建州",
+            "kind": "place",
+            "id": "jianzhou-fujian"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -209,5 +218,24 @@
       "text": "杜重威",
       "personId": "du-chongwei"
     }
-  ]
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "澶州",
+        "kind": "place",
+        "id": "chanzhou"
+      },
+      {
+        "text": "阳城",
+        "kind": "place",
+        "id": "yangcheng-baituan"
+      },
+      {
+        "text": "建州",
+        "kind": "place",
+        "id": "jianzhou-fujian"
+      }
+    ]
+  }
 }

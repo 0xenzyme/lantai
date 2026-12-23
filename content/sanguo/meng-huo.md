@@ -49,6 +49,7 @@ experiences:
       - work: 资治通鉴
         part: 卷70·魏纪二·黄初六年
         kind: classic
+    personalActivity: true
   - id: qu-dian-ping
     label: 南中平定留用
     year: 225
@@ -59,6 +60,7 @@ experiences:
       - work: 资治通鉴
         part: 卷70·魏纪二
         kind: classic
+    personalActivity: true
 ---
 
 孟獲的事蹟沒有獨立本傳。陳壽《諸葛亮傳》正文只記建興三年亮率眾南征、同年秋天全部平定，並稱此次出軍取得軍資，使蜀國富饒；孟獲本人被俘、七縱七擒等細節，見裴注引《漢晉春秋》，不在陳壽正文。《資治通鑑》卷70稱孟獲為益州郡人，記雍闓使他誘扇諸夷、諸夷皆從；裴注引《漢晉春秋》則稱諸葛亮聞孟獲為夷、漢所服後，募生致之。因而他不是憑空出現的叛軍首領，而是原已能動員當地夷、漢群體的渠帥。

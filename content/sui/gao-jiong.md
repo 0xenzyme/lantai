@@ -51,6 +51,7 @@ experiences:
       - work: 隋书
         part: 卷41·列传第六 高颎
         kind: classic
+    personalActivity: true
   - id: kaihuang-lv
     label: 奉诏更定开皇新律
     yearAccuracy: unknown
@@ -72,6 +73,7 @@ experiences:
       - work: 资治通鉴
         part: 卷177·隋纪一
         kind: classic
+    personalActivity: true
   - id: chuming-weimin
     label: 坐免除名为民
     year: 599
@@ -84,6 +86,7 @@ experiences:
       - work: 隋书
         part: 卷41·列传第六 高颎
         kind: classic
+    personalActivity: true
   - id: daye-sanzhu
     label: 大业三年坐谤被诛
     year: 607

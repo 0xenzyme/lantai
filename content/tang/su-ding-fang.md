@@ -49,6 +49,7 @@ experiences:
       - work: 资治通鉴
         part: 卷193·唐纪九
         kind: classic
+    personalActivity: true
   - id: xitu-jue-zhanzheng
     label: 挂帅伊丽道大破贺鲁，唐灭西突厥
     yearAccuracy: unknown
@@ -95,6 +96,7 @@ experiences:
       - work: 资治通鉴
         part: 卷200·唐纪十六
         kind: classic
+    personalActivity: true
 ---
 
 冀州武邑人，本名烈，字定方，以字行。苏定方骁悍多力，胆气绝伦。隋末中原板荡，年仅十五岁即随父战，数先登陷阵。父死，定方代领其众，破贼首张金称于郡南，手斩金称，又破杨公卿于郡西，追奔二十余里，乡党赖之。后从窦建德、刘黑闼为偏将，骁勇冠绝三军。大唐削平窦、刘割据，定方归乡隐居数年。太宗贞观初年朝廷录其才武，起拜匡道府折冲都尉。

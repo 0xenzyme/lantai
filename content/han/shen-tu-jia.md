@@ -44,6 +44,7 @@ experiences:
       - work: 史记
         part: 卷096·张丞相列传
         kind: classic
+    personalActivity: true
   - id: guanneihou
     label: 文帝元年赐爵关内侯，迁御史大夫
     year: -179
@@ -54,6 +55,7 @@ experiences:
       - work: 史记
         part: 卷096·张丞相列传
         kind: classic
+    personalActivity: true
   - id: chengxiang
     label: 张苍免相，继为丞相，封故安侯
     year: -162
@@ -65,6 +67,7 @@ experiences:
       - work: 史记
         part: 卷096·张丞相列传
         kind: classic
+    personalActivity: true
   - id: xi-zhao-dengtong
     label: 檄召邓通诣丞相府，责以朝廷之礼
     year: -160
@@ -76,6 +79,7 @@ experiences:
       - work: 史记
         part: 卷096·张丞相列传
         kind: classic
+    personalActivity: true
   - id: qing-zhu-chao-cuo
     label: 奏请诛晁错不得，呕血而死
     year: -155
@@ -86,6 +90,7 @@ experiences:
       - work: 史记
         part: 卷096·张丞相列传
         kind: classic
+    personalActivity: true
 ---
 
 申屠嘉，梁人，以材官蹶张从高帝击项籍，迁为队率；从击黥布军，为都尉。孝惠时，为淮阳守。孝文帝元年，举故吏士二千石从高皇帝者，悉以为关内侯，食邑二十四人，而申屠嘉食邑五百户。张苍已为丞相，嘉迁为御史大夫。

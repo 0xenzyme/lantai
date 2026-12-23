@@ -59,6 +59,7 @@ experiences:
       - work: 續資治通鑑
         part: 卷八十二
         kind: classic
+    personalActivity: true
   - id: shaosheng-cheng-pingxia
     label: 知渭州城葫芦河川，筑平夏城、灵平砦
     year: 1097
@@ -72,6 +73,7 @@ experiences:
       - work: 續資治通鑑
         part: 卷八十五
         kind: classic
+    personalActivity: true
   - id: yuanfu-pingxia-zhiyi
     label: 平夏城围城之解与夜袭执夏将
     year: 1098
@@ -88,6 +90,7 @@ experiences:
       - work: 宋史
         part: 卷四百八十六·列传第二百四十五·外国二·夏国下
         kind: classic
+    personalActivity: true
   - id: jianzhong-tongzhi-shumi
     label: 建中靖国入见，留拜同知枢密院事
     year: 1101
@@ -101,6 +104,7 @@ experiences:
       - work: 宋史
         part: 卷二百一十二·表第三·宰辅三
         kind: classic
+    personalActivity: true
   - id: chongning-ba-zheng-zu
     label: 崇宁元年以老罢政，未几卒
     year: 1102

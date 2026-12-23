@@ -13,6 +13,8 @@ yearAccuracy: exact
 yearNote: 资治通鉴卷266系于开平二年五月辛未朔（908），晋王伏兵三垂冈下、诘旦大雾进兵直抵夹寨；旧五代史卷27庄宗纪同（五月辛未朔，直抵夹城）。两书系年一致。
 place: 潞州（上党）夹寨
 placeNow: 山西省长治市
+placeIds:
+  - luzhou
 belligerents:
   - hou-liang
   - hou-tang

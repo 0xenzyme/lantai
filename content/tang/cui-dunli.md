@@ -32,6 +32,7 @@ experiences:
       - work: 旧唐书
         part: 崔敦礼传
         kind: classic
+    personalActivity: true
   - id: cui-dunli-huhe
     label: 安抚回纥铁勒
     year: 646
@@ -43,6 +44,7 @@ experiences:
       - work: 旧唐书
         part: 崔敦礼传
         kind: classic
+    personalActivity: true
   - id: cui-dunli-zaixiang
     label: 永徽拜侍中
     year: 653
@@ -53,6 +55,7 @@ experiences:
       - work: 旧唐书
         part: 崔敦礼传
         kind: classic
+    personalActivity: true
 ---
 
 崔敦礼出身雍州咸阳崔氏，祖父仲方曾任隋礼部尚书，其家本居博陵，魏末迁往关中。敦礼原名元礼，高祖为他改名。他颇涉文史，重节义，敬慕苏武。武德年间任通事舍人。武德九年奉太宗之命赴幽州召庐江王李瑗；李瑗起兵后将他拘执，盘问朝廷消息，敦礼始终不肯泄露。太宗听闻后称许其胆识，擢为左卫郎将，并赐良马、黄金杂物。

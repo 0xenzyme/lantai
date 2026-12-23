@@ -46,6 +46,7 @@ experiences:
       - work: 新唐書
         part: 卷132·劉子玄傳
         kind: classic
+    personalActivity: true
   - id: liuzhiji-wubuke
     label: 兼修国史，奏记萧至忠陈史馆“五不可”
     yearAccuracy: unknown
@@ -80,6 +81,7 @@ experiences:
       - work: 新唐書
         part: 卷132·劉子玄傳
         kind: classic
+    personalActivity: true
   - id: liuzhiji-anzhou
     label: 论经注是非，坐长子贶事贬安州别驾卒
     year: 721

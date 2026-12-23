@@ -48,6 +48,7 @@ experiences:
       - work: 续资治通鉴
         part: 卷一百二十三
         kind: classic
+    personalActivity: true
   - id: haidao-qianzhi-1141
     label: 统制河北军马戍海州，海道入山东牵制
     year: 1141
@@ -58,6 +59,7 @@ experiences:
       - work: 续资治通鉴
         part: 卷一百二十四
         kind: classic
+    personalActivity: true
   - id: zhexi-fuzongguan-1160
     label: 授浙西副总管，提督海船驻平江
     year: 1160
@@ -71,6 +73,7 @@ experiences:
       - work: 续资治通鉴
         part: 卷一百三十三
         kind: classic
+    personalActivity: true
   - id: haizhou-jiwei-1161
     label: 舟师入海州解围，与魏胜击却金人
     year: 1161

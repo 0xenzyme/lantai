@@ -30,6 +30,7 @@ experiences:
       - work: 元史
         part: 顺帝八
         kind: classic
+    personalActivity: true
   - id: yxbh-liaoyang
     label: 统领探马赤军征辽阳
     year: 1359
@@ -51,6 +52,7 @@ experiences:
       - work: 元史
         part: 顺帝八
         kind: classic
+    personalActivity: true
 ---
 
 也先不花是元顺帝末年的中书宰执之一，事迹散见于《元史·顺帝本纪》诸条，并无独立列传；其与同名前朝的怯烈氏旧臣并非一人，本专题所录者，乃至正年间方得昇用、周旋于山东宣抚与辽阳军征之间的政治人物。

@@ -35,6 +35,7 @@ experiences:
       - work: 梁书
         part: 卷020·陈伯之传
         kind: classic
+    personalActivity: true
   - id: chen-bozhi-guishu
     label: 寿阳拥八千归
     year: 505

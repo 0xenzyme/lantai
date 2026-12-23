@@ -10,7 +10,7 @@
   "summary": "从始皇称帝到子婴出降，秦朝在公元前 221—前 207 年间完成统一又急速崩解；郡县、文字与度量衡的整合奠定此后两千年帝制框架。",
   "group": "qin-han",
   "personCount": 69,
-  "eventCount": 14,
+  "eventCount": 19,
   "proseLinks": {
     "body": [
       {
@@ -32,6 +32,11 @@
       {
         "text": "刘邦",
         "personId": "liu-bang"
+      },
+      {
+        "text": "大泽乡",
+        "kind": "place",
+        "id": "dazexiang"
       }
     ]
   },
@@ -423,6 +428,9 @@
       "yearAccuracy": "exact",
       "place": "大泽乡",
       "placeNow": "今安徽宿州东南",
+      "placeIds": [
+        "dazexiang"
+      ],
       "polity": [
         "qin"
       ],
@@ -462,6 +470,11 @@
           {
             "text": "吴广",
             "personId": "wu-guang"
+          },
+          {
+            "text": "大泽乡",
+            "kind": "place",
+            "id": "dazexiang"
           }
         ]
       }

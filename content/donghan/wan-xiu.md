@@ -43,6 +43,7 @@ experiences:
       - work: 后汉书
         part: 卷21·任李万邳刘耿列传
         kind: classic
+    personalActivity: true
   - id: ping-hebei
     label: 邯郸破后拜右将军
     year: 24
@@ -52,6 +53,7 @@ experiences:
       - work: 后汉书
         part: 卷21·任李万邳刘耿列传
         kind: classic
+    personalActivity: true
   - id: wei-luoyang
     label: 以右将军围洛阳
     year: 25
@@ -61,6 +63,7 @@ experiences:
       - work: 后汉书
         part: 卷17·岑彭贾复列传
         kind: classic
+    personalActivity: true
   - id: nanyang
     label: 与坚镡同征南阳
     year: 26
@@ -73,6 +76,7 @@ experiences:
       - work: 后汉书
         part: 卷22·朱景王杜马刘傅坚马列传
         kind: classic
+    personalActivity: true
 ---
 
 万修字君游，扶风茂陵人，《后汉书》作「萬脩」。更始时，他是信都县令。同在一城任事的，还有信都太守任光与都尉李忠。王郎在邯郸起兵，河北郡县多已归附，信都官署也收到了他的檄文。任光拒不受命，万修和李忠、功曹阮况、五官掾郭唐等与他同心守城。任光把持檄来府的廷掾斩于市中，以此晓示百姓，又发精兵四千守卫信都，城中却并无必能独守的把握。

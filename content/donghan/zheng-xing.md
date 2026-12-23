@@ -56,6 +56,7 @@ experiences:
       - work: 后汉书
         part: 卷36·郑范陈贾张列传
         kind: classic
+    personalActivity: true
   - id: xigui-jian-kuixiao
     label: 西归隗嚣称疾不起，两谏止僭号
     yearAccuracy: unknown
@@ -94,6 +95,7 @@ experiences:
       - work: 资治通鉴
         part: 卷42·汉纪三十四
         kind: classic
+    personalActivity: true
   - id: jianwu-jianjun-jinxiang
     label: 监征南积弩营于津乡，彭遇刺领其营，与吴汉击述
     year: 33
@@ -114,6 +116,7 @@ experiences:
       - work: 资治通鉴
         part: 卷42·汉纪三十四
         kind: classic
+    personalActivity: true
   - id: zuoqian-lianshao-bushi
     label: 坐私买奴婢左转莲勺令，免官后不复仕，卒于家
     yearAccuracy: unknown

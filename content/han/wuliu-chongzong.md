@@ -73,6 +73,7 @@ experiences:
       - work: 汉书
         part: 卷019·百官公卿表
         kind: classic
+    personalActivity: true
   - id: zhu-yun-lun
     label: 与诸易家论《梁丘易》，为朱云所折
     yearAccuracy: unknown
@@ -93,6 +94,7 @@ experiences:
       - work: 汉书
         part: 卷075·眭两夏侯京翼李传
         kind: classic
+    personalActivity: true
   - id: bian-xuanwu
     label: 建昭五年贬为玄菟太守
     year: -34

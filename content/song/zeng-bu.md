@@ -86,6 +86,7 @@ experiences:
       - work: 宋史
         part: 卷四百七十一·列传第二百三十·奸臣一·曾布传
         kind: classic
+    personalActivity: true
   - id: zeng-bu-xining-shiyi
     label: 熙宁七年论市易掊克之虐，忤吕惠卿去位
     year: 1074
@@ -96,6 +97,7 @@ experiences:
       - work: 宋史
         part: 卷四百七十一·列传第二百三十·奸臣一·曾布传
         kind: classic
+    personalActivity: true
   - id: zeng-bu-yuanfu-baixiang
     label: 元符三年拜尚书右仆射，建中靖国独当国
     year: 1100
@@ -108,6 +110,7 @@ experiences:
       - work: 宋史
         part: 卷四百七十一·列传第二百三十·奸臣一·曾布传
         kind: classic
+    personalActivity: true
   - id: shaosheng-shaoshu
     label: 绍圣绍述
     yearAccuracy: unknown

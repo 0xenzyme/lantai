@@ -93,6 +93,7 @@ experiences:
       - work: 旧唐书
         part: 卷113·列传第六十三 裴遵庆
         kind: classic
+    personalActivity: true
   - id: xuanwei-fenzhou
     label: 广德元年至汾州宣慰仆固怀恩
     year: 763
@@ -106,6 +107,7 @@ experiences:
       - work: 旧唐书
         part: 卷121·列传第七十一 仆固怀恩
         kind: classic
+    personalActivity: true
   - id: ba-zhengshi
     label: 广德元年十二月罢相，改太子少傅
     year: 763
@@ -119,6 +121,7 @@ experiences:
       - work: 资治通鉴
         part: 卷223·唐纪三十九
         kind: classic
+    personalActivity: true
   - id: fu-zhi-xuan
     label: 大历四年为右仆射，复知选事
     year: 769
@@ -131,6 +134,7 @@ experiences:
       - work: 新唐书
         part: 卷140·列传第六十五 裴遵庆
         kind: classic
+    personalActivity: true
 ---
 
 裴遵庆，绛州闻喜人，字少良。旧传称他代袭冠冕，为河东著族，自幼强学，博涉载籍，谨身晦迹，不干当世之务。两书记起家不同：旧传称以门荫累授潞府司法参军，时年已老，未为人所知，随调吏部，授大理寺丞；新传称年既长，始以仕家推荫为兴宁陵丞，调大理丞。边将萧克济督役苛暴，役者有丑言，有司以大逆论。遵庆说：“财不足聚人，力不足加众，焉能反？”由此全救数十族。他迁司门员外、吏部员外郎，专判南曹。天宝中选人每年动盈万数，他精核文簿，详而不滞，当时称为吏事第一。

@@ -87,6 +87,7 @@ experiences:
       - work: 资治通鉴
         part: 卷六十七·汉纪五十九
         kind: classic
+    personalActivity: true
   - id: liufu-zhangshi
     label: 统留府事，迁长史抚军将军
     year: 227
@@ -104,6 +105,7 @@ experiences:
       - work: 资治通鉴
         part: 卷七十一·魏纪三
         kind: classic
+    personalActivity: true
   - id: shangshu-dajiangjun
     label: 为尚书令，进大将军录尚书事
     year: 234
@@ -124,6 +126,7 @@ experiences:
       - work: 资治通鉴
         part: 卷七十三·魏纪五
         kind: classic
+    personalActivity: true
   - id: tun-hanzhong
     label: 出屯汉中，进大司马
     year: 238
@@ -139,6 +142,7 @@ experiences:
       - work: 资治通鉴
         part: 卷七十四·魏纪六
         kind: classic
+    personalActivity: true
   - id: huan-fu-zu
     label: 自汉中还住涪，延熙九年卒
     year: 243

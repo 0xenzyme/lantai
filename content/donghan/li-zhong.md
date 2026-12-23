@@ -47,6 +47,7 @@ experiences:
       - work: 资治通鉴
         part: 卷039·汉纪三十一
         kind: classic
+    personalActivity: true
   - id: julu-shachongdi
     label: 围巨鹿，格杀马宠之弟以明无二心
     year: 24
@@ -58,6 +59,7 @@ experiences:
       - work: 后汉书
         part: 任李万邳刘耿列传
         kind: classic
+    personalActivity: true
   - id: feng-zhong-shui-hou
     label: 更封中水侯，征拜五官中郎将
     year: 26
@@ -67,6 +69,7 @@ experiences:
       - work: 后汉书
         part: 任李万邳刘耿列传
         kind: classic
+    personalActivity: true
   - id: danyang-qixuexiao
     label: 迁丹阳太守，起学校，三公奏课为天下第一
     year: 30
@@ -79,6 +82,7 @@ experiences:
       - work: 后汉书
         part: 任李万邳刘耿列传
         kind: classic
+    personalActivity: true
 ---
 
 李忠字仲都，东莱黄人。父亲官至高密都尉，他在元始年间凭父职任郎，署中同列数十人，唯独他以好礼修整见称。王莽时出任新博属长，郡中上下都敬信他。更始称帝，遣使者巡行郡国，就地拜他为都尉。

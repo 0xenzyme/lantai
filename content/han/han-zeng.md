@@ -86,6 +86,7 @@ experiences:
       - work: 汉书
         part: 卷068·霍光传
         kind: classic
+    personalActivity: true
   - id: ji-wudu-di
     label: 领兵击武都反氐
     year: -80
@@ -101,6 +102,7 @@ experiences:
       - work: 资治通鉴
         part: 卷023·汉纪十五
         kind: classic
+    personalActivity: true
   - id: chu-yunzhong
     label: 领骑兵从云中出塞
     year: -71
@@ -119,6 +121,7 @@ experiences:
       - work: 资治通鉴
         part: 卷024·汉纪十六
         kind: classic
+    personalActivity: true
   - id: ju-fengfengshi
     label: 举冯奉世出使西域
     year: -65
@@ -131,6 +134,7 @@ experiences:
       - work: 资治通鉴
         part: 卷025·汉纪十七
         kind: classic
+    personalActivity: true
   - id: ling-shangshu
     label: 领尚书事
     year: -61
@@ -140,6 +144,7 @@ experiences:
       - work: 汉书
         part: 卷033·魏豹田儋韩王信传
         kind: classic
+    personalActivity: true
   - id: wen-ji-wangzhi
     label: 与萧望之议匈奴乱事
     yearAccuracy: unknown

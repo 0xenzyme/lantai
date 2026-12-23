@@ -13,6 +13,8 @@ year: 670
 yearAccuracy: exact
 place: 大非川
 placeNow: 今青海西南部一带
+placeIds:
+  - dafeichuan
 belligerents:
   - tang
   - tubo

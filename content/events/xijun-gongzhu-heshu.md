@@ -10,6 +10,8 @@ year: -105
 yearAccuracy: approx
 yearNote: 《汉书》只记在元封年间，此从《资治通鉴》卷二十一系于元封六年（前105）。
 place: 乌孙
+placeIds:
+  - wusun
 polity:
   - han
 people:

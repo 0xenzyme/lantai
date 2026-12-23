@@ -3,1056 +3,3483 @@
     "id": "changan",
     "name": "长安",
     "modernName": "今陕西西安",
-    "aliases": ["西安", "大兴城", "镐京", "京兆"],
+    "aliases": [
+      "西安",
+      "大兴城",
+      "镐京",
+      "京兆"
+    ],
     "region": "关中",
     "kind": "capital",
-    "coords": [108.9402, 34.3416],
+    "coords": [
+      108.9402,
+      34.3416
+    ],
     "summary": "周秦汉隋唐等十三朝古都所在，关中平原核心与丝绸之路东端起点。",
     "eraRoles": [
-      { "era": "western-zhou", "label": "丰镐宗周都城" },
-      { "era": "western-han", "label": "西汉京师长安" },
-      { "era": "sui", "label": "隋大兴城" },
-      { "era": "tang", "label": "唐长安城" }
+      {
+        "era": "western-zhou",
+        "label": "丰镐宗周都城"
+      },
+      {
+        "era": "western-han",
+        "label": "西汉京师长安"
+      },
+      {
+        "era": "sui",
+        "label": "隋大兴城"
+      },
+      {
+        "era": "tang",
+        "label": "唐长安城"
+      }
     ]
   },
   {
     "id": "luoyang",
     "name": "洛阳",
     "modernName": "今河南洛阳",
-    "aliases": ["洛邑", "成周", "神都", "河南府", "洛下"],
+    "aliases": [
+      "洛邑",
+      "成周",
+      "神都",
+      "河南府",
+      "洛下"
+    ],
     "region": "中原",
     "kind": "capital",
-    "coords": [112.454, 34.6197],
+    "coords": [
+      112.454,
+      34.6197
+    ],
     "summary": "夏商周至东汉魏晋北魏隋唐的东都与中原礼制中心，居河洛之中。",
     "eraRoles": [
-      { "era": "western-zhou", "label": "成周洛邑" },
-      { "era": "eastern-han", "label": "东汉都城" },
-      { "era": "western-jin", "label": "西晋都城" },
-      { "era": "northern-southern", "label": "北魏孝文帝迁洛" },
-      { "era": "tang", "label": "东都神都" }
+      {
+        "era": "western-zhou",
+        "label": "成周洛邑"
+      },
+      {
+        "era": "eastern-han",
+        "label": "东汉都城"
+      },
+      {
+        "era": "western-jin",
+        "label": "西晋都城"
+      },
+      {
+        "era": "northern-southern",
+        "label": "北魏孝文帝迁洛"
+      },
+      {
+        "era": "tang",
+        "label": "东都神都"
+      }
     ]
   },
   {
     "id": "kaifeng",
     "name": "汴京",
     "modernName": "今河南开封",
-    "aliases": ["开封", "汴州", "汴梁", "大梁", "陈留"],
+    "aliases": [
+      "开封",
+      "汴州",
+      "汴梁",
+      "大梁",
+      "陈留"
+    ],
     "region": "中原",
     "kind": "capital",
-    "coords": [114.3076, 34.7972],
+    "coords": [
+      114.3076,
+      34.7972
+    ],
     "summary": "战国魏大梁、五代梁晋汉周及北宋都城，凭大运河水运成为中世都会重心。",
     "eraRoles": [
-      { "era": "warring-states", "label": "魏国大梁" },
-      { "era": "wudai", "label": "汴州京邑" },
-      { "era": "song", "label": "北宋东京开封府" }
+      {
+        "era": "warring-states",
+        "label": "魏国大梁"
+      },
+      {
+        "era": "wudai",
+        "label": "汴州京邑"
+      },
+      {
+        "era": "song",
+        "label": "北宋东京开封府"
+      }
     ]
   },
   {
     "id": "nanjing",
     "name": "建康",
     "modernName": "今江苏南京",
-    "aliases": ["南京", "建业", "金陵", "江宁", "石头城", "秣陵", "白下"],
+    "aliases": [
+      "南京",
+      "建业",
+      "金陵",
+      "江宁",
+      "石头城",
+      "秣陵",
+      "白下"
+    ],
     "region": "江南",
     "kind": "capital",
-    "coords": [118.7969, 32.0603],
+    "coords": [
+      118.7969,
+      32.0603
+    ],
     "summary": "六朝古都与明初、民国首都，依长江天险为东南政局枢轴。",
     "eraRoles": [
-      { "era": "three-kingdoms", "label": "孙吴建业" },
-      { "era": "eastern-jin", "label": "东晋建康" },
-      { "era": "northern-southern", "label": "南朝宋齐梁陈都城" },
-      { "era": "ming", "label": "明初京师应天府" },
-      { "era": "minguo", "label": "中华民国首都" }
+      {
+        "era": "three-kingdoms",
+        "label": "孙吴建业"
+      },
+      {
+        "era": "eastern-jin",
+        "label": "东晋建康"
+      },
+      {
+        "era": "northern-southern",
+        "label": "南朝宋齐梁陈都城"
+      },
+      {
+        "era": "ming",
+        "label": "明初京师应天府"
+      },
+      {
+        "era": "minguo",
+        "label": "中华民国首都"
+      }
     ]
   },
   {
     "id": "beijing",
     "name": "北京",
     "modernName": "今北京",
-    "aliases": ["大都", "幽州", "燕京", "北平", "顺天府", "蓟城"],
+    "aliases": [
+      "大都",
+      "幽州",
+      "燕京",
+      "北平",
+      "顺天府",
+      "蓟城"
+    ],
     "region": "燕蓟",
     "kind": "capital",
-    "coords": [116.4074, 39.9042],
+    "coords": [
+      116.4074,
+      39.9042
+    ],
     "summary": "燕蓟古镇，自辽南京、金中都、元大都至明清京师，长期为北方军事与帝国中心。",
     "eraRoles": [
-      { "era": "tang", "label": "幽州藩镇重镇" },
-      { "era": "yuan", "label": "元大都" },
-      { "era": "ming", "label": "明永乐后京师" },
-      { "era": "qing", "label": "清京师" }
+      {
+        "era": "tang",
+        "label": "幽州藩镇重镇"
+      },
+      {
+        "era": "yuan",
+        "label": "元大都"
+      },
+      {
+        "era": "ming",
+        "label": "明永乐后京师"
+      },
+      {
+        "era": "qing",
+        "label": "清京师"
+      }
     ]
   },
   {
     "id": "hangzhou",
     "name": "临安",
     "modernName": "今浙江杭州",
-    "aliases": ["杭州", "临安府", "钱塘", "余杭", "皋亭山"],
+    "aliases": [
+      "杭州",
+      "临安府",
+      "钱塘",
+      "余杭",
+      "皋亭山"
+    ],
     "region": "江南",
     "kind": "capital",
-    "coords": [120.1551, 30.2741],
+    "coords": [
+      120.1551,
+      30.2741
+    ],
     "summary": "吴越国都与南宋行在临安府，江南市舶、文教与政局枢纽。",
     "eraRoles": [
-      { "era": "wudai", "label": "吴越杭州" },
-      { "era": "song", "label": "南宋行在临安府" }
+      {
+        "era": "wudai",
+        "label": "吴越杭州"
+      },
+      {
+        "era": "song",
+        "label": "南宋行在临安府"
+      }
     ]
   },
   {
     "id": "chengdu",
     "name": "成都",
     "modernName": "今四川成都",
-    "aliases": ["锦官城", "蓉城", "成都府"],
+    "aliases": [
+      "锦官城",
+      "蓉城",
+      "成都府"
+    ],
     "region": "巴蜀",
     "kind": "capital",
-    "coords": [104.0665, 30.5723],
+    "coords": [
+      104.0665,
+      30.5723
+    ],
     "summary": "巴蜀盆地核心都会，蜀汉、成汉、前后蜀都城及历代西南重镇。",
     "eraRoles": [
-      { "era": "three-kingdoms", "label": "蜀汉都城" },
-      { "era": "tang", "label": "剑南西川治所" },
-      { "era": "wudai", "label": "前后蜀都城" }
+      {
+        "era": "three-kingdoms",
+        "label": "蜀汉都城"
+      },
+      {
+        "era": "tang",
+        "label": "剑南西川治所"
+      },
+      {
+        "era": "wudai",
+        "label": "前后蜀都城"
+      }
     ]
   },
   {
     "id": "taiyuan",
     "name": "晋阳",
     "modernName": "今山西太原",
-    "aliases": ["太原", "太原府", "并州"],
+    "aliases": [
+      "太原",
+      "太原府",
+      "并州"
+    ],
     "region": "河东",
     "kind": "city",
-    "coords": [112.5489, 37.8706],
+    "coords": [
+      112.5489,
+      37.8706
+    ],
     "summary": "表里山河的晋阳重镇，李唐起兵龙兴之地与五代河东、北汉中心。",
     "eraRoles": [
-      { "era": "northern-southern", "label": "东魏北齐别都" },
-      { "era": "tang", "label": "李渊起兵与北都太原" },
-      { "era": "wudai", "label": "河东与北汉都城" }
+      {
+        "era": "northern-southern",
+        "label": "东魏北齐别都"
+      },
+      {
+        "era": "tang",
+        "label": "李渊起兵与北都太原"
+      },
+      {
+        "era": "wudai",
+        "label": "河东与北汉都城"
+      }
     ]
   },
   {
     "id": "jiangling",
     "name": "江陵",
     "modernName": "今湖北荆州",
-    "aliases": ["荆州", "纪南城", "南郡", "渚宫"],
+    "aliases": [
+      "荆州",
+      "纪南城",
+      "南郡",
+      "渚宫"
+    ],
     "region": "荆楚",
     "kind": "city",
-    "coords": [112.2397, 30.3352],
+    "coords": [
+      112.2397,
+      30.3352
+    ],
     "summary": "先秦楚郢都至汉晋唐宋荆襄江防锁钥，扼长江中游与南北水陆孔道。",
     "eraRoles": [
-      { "era": "spring-autumn", "label": "楚国郢都" },
-      { "era": "three-kingdoms", "label": "南郡江陵重镇" },
-      { "era": "northern-southern", "label": "西梁江陵" }
+      {
+        "era": "spring-autumn",
+        "label": "楚国郢都"
+      },
+      {
+        "era": "three-kingdoms",
+        "label": "南郡江陵重镇"
+      },
+      {
+        "era": "northern-southern",
+        "label": "西梁江陵"
+      }
     ]
   },
   {
     "id": "xiangyang",
     "name": "襄阳",
     "modernName": "今湖北襄阳",
-    "aliases": ["樊城", "襄樊", "襄州"],
+    "aliases": [
+      "樊城",
+      "襄樊",
+      "襄州"
+    ],
     "region": "荆楚",
     "kind": "city",
-    "coords": [112.1224, 32.0089],
+    "coords": [
+      112.1224,
+      32.0089
+    ],
     "summary": "汉水咽喉、南北必争重镇，三国攻防与宋元襄樊持久战的焦点。",
     "eraRoles": [
-      { "era": "three-kingdoms", "label": "曹魏荆州北门襄樊" },
-      { "era": "song", "label": "南宋宋元襄樊攻防战线" }
+      {
+        "era": "three-kingdoms",
+        "label": "曹魏荆州北门襄樊"
+      },
+      {
+        "era": "song",
+        "label": "南宋宋元襄樊攻防战线"
+      }
     ]
   },
   {
     "id": "yangzhou",
     "name": "扬州",
     "modernName": "今江苏扬州",
-    "aliases": ["广陵", "江都", "维扬"],
+    "aliases": [
+      "广陵",
+      "江都",
+      "维扬"
+    ],
     "region": "江淮",
     "kind": "city",
-    "coords": [119.4129, 32.3942],
+    "coords": [
+      119.4129,
+      32.3942
+    ],
     "summary": "江淮运河盐漕总汇，汉吴王濞、隋炀帝江都宫及唐宋东南财赋枢纽。",
     "eraRoles": [
-      { "era": "sui", "label": "隋江都行宫" },
-      { "era": "tang", "label": "淮南道治所与盐运枢纽" }
+      {
+        "era": "sui",
+        "label": "隋江都行宫"
+      },
+      {
+        "era": "tang",
+        "label": "淮南道治所与盐运枢纽"
+      }
     ]
   },
   {
     "id": "guangzhou",
     "name": "广州",
     "modernName": "今广东广州",
-    "aliases": ["番禺", "南海郡", "羊城"],
+    "aliases": [
+      "番禺",
+      "南海郡",
+      "羊城"
+    ],
     "region": "岭南",
     "kind": "city",
-    "coords": [113.2644, 23.1291],
+    "coords": [
+      113.2644,
+      23.1291
+    ],
     "summary": "秦汉南越番禺至唐宋明清岭南首府与海外市舶重港。",
     "eraRoles": [
-      { "era": "western-han", "label": "南越国番禺" },
-      { "era": "wudai", "label": "南汉兴王府" },
-      { "era": "qing", "label": "一口通商广州口岸" }
+      {
+        "era": "western-han",
+        "label": "南越国番禺"
+      },
+      {
+        "era": "wudai",
+        "label": "南汉兴王府"
+      },
+      {
+        "era": "qing",
+        "label": "一口通商广州口岸"
+      }
     ]
   },
   {
     "id": "xianyang",
     "name": "咸阳",
     "modernName": "今陕西咸阳",
-    "aliases": ["咸阳城", "秦咸阳"],
+    "aliases": [
+      "咸阳城",
+      "秦咸阳"
+    ],
     "region": "关中",
     "kind": "capital",
-    "coords": [108.709, 34.3296],
+    "coords": [
+      108.709,
+      34.3296
+    ],
     "summary": "战国商鞅变法后秦都与大一统秦帝国首都，渭水北岸咸阳宫所在。",
     "eraRoles": [
-      { "era": "warring-states", "label": "秦孝公迁都咸阳" },
-      { "era": "qin", "label": "秦帝国首都" }
+      {
+        "era": "warring-states",
+        "label": "秦孝公迁都咸阳"
+      },
+      {
+        "era": "qin",
+        "label": "秦帝国首都"
+      }
     ]
   },
   {
     "id": "wuwei",
     "name": "姑臧",
     "modernName": "今甘肃武威",
-    "aliases": ["武威", "凉州", "休屠"],
+    "aliases": [
+      "武威",
+      "凉州",
+      "休屠"
+    ],
     "region": "河西",
     "kind": "city",
-    "coords": [102.638, 37.9283],
+    "coords": [
+      102.638,
+      37.9283
+    ],
     "summary": "河西走廊东端门户，西汉武威郡治、十六国五凉首府与凉州会盟之地。",
     "eraRoles": [
-      { "era": "western-han", "label": "河西武威郡" },
-      { "era": "shiliuguo", "label": "前凉后凉南凉北凉姑臧" },
-      { "era": "mongol", "label": "凉州会盟" }
+      {
+        "era": "western-han",
+        "label": "河西武威郡"
+      },
+      {
+        "era": "shiliuguo",
+        "label": "前凉后凉南凉北凉姑臧"
+      },
+      {
+        "era": "mongol",
+        "label": "凉州会盟"
+      }
     ]
   },
   {
     "id": "handan",
     "name": "邯郸",
     "modernName": "今河北邯郸",
-    "aliases": ["邯鄲"],
+    "aliases": [
+      "邯鄲"
+    ],
     "region": "燕赵",
     "kind": "capital",
-    "coords": [114.539, 36.6256],
+    "coords": [
+      114.539,
+      36.6256
+    ],
     "summary": "战国赵国都城与秦汉华北名都，赵武灵王胡服骑射与长平前后策源之地。",
-    "eraRoles": [{ "era": "warring-states", "label": "赵国都城" }]
+    "eraRoles": [
+      {
+        "era": "warring-states",
+        "label": "赵国都城"
+      }
+    ]
   },
   {
     "id": "shouchun",
     "name": "寿春",
     "modernName": "今安徽寿县",
-    "aliases": ["寿县", "寿州", "寿阳"],
+    "aliases": [
+      "寿县",
+      "寿州",
+      "寿阳"
+    ],
     "region": "江淮",
     "kind": "city",
-    "coords": [116.7847, 32.5766],
+    "coords": [
+      116.7847,
+      32.5766
+    ],
     "summary": "楚考烈王迁都郢陈后之新郢与淮南重镇，淝水之战及五代周淮南征战核心。",
     "eraRoles": [
-      { "era": "warring-states", "label": "楚国晚期都城" },
-      { "era": "eastern-jin", "label": "淝水前线寿阳" },
-      { "era": "wudai", "label": "后周三征淮南寿州" }
+      {
+        "era": "warring-states",
+        "label": "楚国晚期都城"
+      },
+      {
+        "era": "eastern-jin",
+        "label": "淝水前线寿阳"
+      },
+      {
+        "era": "wudai",
+        "label": "后周三征淮南寿州"
+      }
     ]
   },
   {
     "id": "changsha",
     "name": "长沙",
     "modernName": "今湖南长沙",
-    "aliases": ["潭州", "临湘", "星沙"],
+    "aliases": [
+      "潭州",
+      "临湘",
+      "星沙"
+    ],
     "region": "荆楚",
     "kind": "city",
-    "coords": [112.9388, 28.2282],
+    "coords": [
+      112.9388,
+      28.2282
+    ],
     "summary": "秦汉长沙郡国、五代马楚潭州与湖湘理学文教中心。",
     "eraRoles": [
-      { "era": "western-han", "label": "长沙国" },
-      { "era": "wudai", "label": "马楚潭州" }
+      {
+        "era": "western-han",
+        "label": "长沙国"
+      },
+      {
+        "era": "wudai",
+        "label": "马楚潭州"
+      }
     ]
   },
   {
     "id": "nanchang",
     "name": "南昌",
     "modernName": "今江西南昌",
-    "aliases": ["豫章", "洪州", "隆兴府"],
+    "aliases": [
+      "豫章",
+      "洪州",
+      "隆兴府"
+    ],
     "region": "江南",
     "kind": "city",
-    "coords": [115.8582, 28.6829],
+    "coords": [
+      115.8582,
+      28.6829
+    ],
     "summary": "赣江下游与鄱阳湖畔重镇，汉豫章郡、唐洪州及明清江西省治所在。",
     "eraRoles": [
-      { "era": "tang", "label": "洪州都督府" },
-      { "era": "ming", "label": "宁王宸濠之乱起兵地" }
+      {
+        "era": "tang",
+        "label": "洪州都督府"
+      },
+      {
+        "era": "ming",
+        "label": "宁王宸濠之乱起兵地"
+      }
     ]
   },
   {
     "id": "wuchang",
     "name": "武昌",
     "modernName": "今湖北鄂州",
-    "aliases": ["鄂州", "鄂县"],
+    "aliases": [
+      "鄂州",
+      "鄂县"
+    ],
     "region": "荆楚",
     "kind": "city",
-    "coords": [114.8949, 30.3919],
+    "coords": [
+      114.8949,
+      30.3919
+    ],
     "summary": "三国孙权营建的东吴前期都城与东晋荆江上游军镇，扼长江中游要冲。",
     "eraRoles": [
-      { "era": "three-kingdoms", "label": "孙权称帝之武昌" },
-      { "era": "eastern-jin", "label": "王敦、陶侃荆州镇所" }
+      {
+        "era": "three-kingdoms",
+        "label": "孙权称帝之武昌"
+      },
+      {
+        "era": "eastern-jin",
+        "label": "王敦、陶侃荆州镇所"
+      }
     ]
   },
   {
     "id": "shanghai",
     "name": "上海",
     "modernName": "今上海",
-    "aliases": ["松江府", "沪上", "申城"],
+    "aliases": [
+      "松江府",
+      "沪上",
+      "申城"
+    ],
     "region": "江南",
     "kind": "city",
-    "coords": [121.4737, 31.2304],
+    "coords": [
+      121.4737,
+      31.2304
+    ],
     "summary": "近代开埠后的江海通商口岸与工业、政党、抗战重镇。",
     "eraRoles": [
-      { "era": "qing", "label": "开埠口岸与江南制造局" },
-      { "era": "minguo", "label": "近代政治文化与淞沪抗战中心" }
+      {
+        "era": "qing",
+        "label": "开埠口岸与江南制造局"
+      },
+      {
+        "era": "minguo",
+        "label": "近代政治文化与淞沪抗战中心"
+      }
     ]
   },
   {
     "id": "fuzhou",
     "name": "福州",
     "modernName": "今福建福州",
-    "aliases": ["冶城", "三山", "福京"],
+    "aliases": [
+      "冶城",
+      "三山",
+      "福京"
+    ],
     "region": "东南",
     "kind": "city",
-    "coords": [119.2965, 26.0745],
+    "coords": [
+      119.2965,
+      26.0745
+    ],
     "summary": "闽越故都、五代闽国长乐府及南宋景炎行朝、晚清船政重镇。",
     "eraRoles": [
-      { "era": "wudai", "label": "闽国都城" },
-      { "era": "song", "label": "端宗赵昰即位改元景炎" }
+      {
+        "era": "wudai",
+        "label": "闽国都城"
+      },
+      {
+        "era": "song",
+        "label": "端宗赵昰即位改元景炎"
+      }
     ]
   },
   {
     "id": "suzhou",
     "name": "苏州",
     "modernName": "今江苏苏州",
-    "aliases": ["姑苏", "吴郡", "平江", "平江府", "吴县"],
+    "aliases": [
+      "姑苏",
+      "吴郡",
+      "平江",
+      "平江府",
+      "吴县"
+    ],
     "region": "江南",
     "kind": "city",
-    "coords": [120.5853, 31.2989],
+    "coords": [
+      120.5853,
+      31.2989
+    ],
     "summary": "春秋吴国姑苏都城与唐宋明清江南财赋、诗文、园林之薮。",
     "eraRoles": [
-      { "era": "spring-autumn", "label": "吴国都城姑苏" },
-      { "era": "song", "label": "平江府" }
+      {
+        "era": "spring-autumn",
+        "label": "吴国都城姑苏"
+      },
+      {
+        "era": "song",
+        "label": "平江府"
+      }
     ]
   },
   {
     "id": "xuzhou",
     "name": "徐州",
     "modernName": "今江苏徐州",
-    "aliases": ["彭城", "徐方"],
+    "aliases": [
+      "彭城",
+      "徐方"
+    ],
     "region": "江淮",
     "kind": "city",
-    "coords": [117.2841, 34.2058],
+    "coords": [
+      117.2841,
+      34.2058
+    ],
     "summary": "楚汉项羽西楚都彭城与南北攻防淮海咽喉，兵家必争之地。",
     "eraRoles": [
-      { "era": "qin", "label": "项羽西楚都彭城" },
-      { "era": "northern-southern", "label": "南北朝淮北锁钥" }
+      {
+        "era": "qin",
+        "label": "项羽西楚都彭城"
+      },
+      {
+        "era": "northern-southern",
+        "label": "南北朝淮北锁钥"
+      }
     ]
   },
   {
     "id": "datong",
     "name": "平城",
     "modernName": "今山西大同",
-    "aliases": ["大同", "云州", "大同府", "武州塞"],
+    "aliases": [
+      "大同",
+      "云州",
+      "大同府",
+      "武州塞"
+    ],
     "region": "塞北",
     "kind": "capital",
-    "coords": [113.3001, 40.0768],
+    "coords": [
+      113.3001,
+      40.0768
+    ],
     "summary": "北魏前期都城平城、辽金西京与明九边宣大重镇。",
     "eraRoles": [
-      { "era": "northern-southern", "label": "北魏都城平城" },
-      { "era": "ming", "label": "明九边大同镇" }
+      {
+        "era": "northern-southern",
+        "label": "北魏都城平城"
+      },
+      {
+        "era": "ming",
+        "label": "明九边大同镇"
+      }
     ]
   },
   {
     "id": "qufu",
     "name": "曲阜",
     "modernName": "今山东曲阜",
-    "aliases": ["鲁城", "鲁国故城", "阙里"],
+    "aliases": [
+      "鲁城",
+      "鲁国故城",
+      "阙里"
+    ],
     "region": "齐鲁",
     "kind": "city",
-    "coords": [116.9865, 35.5809],
+    "coords": [
+      116.9865,
+      35.5809
+    ],
     "summary": "周公封鲁故城与孔子讲学故里，儒家礼乐制度源流之地。",
     "eraRoles": [
-      { "era": "western-zhou", "label": "鲁国封都" },
-      { "era": "spring-autumn", "label": "孔子设教阙里" }
+      {
+        "era": "western-zhou",
+        "label": "鲁国封都"
+      },
+      {
+        "era": "spring-autumn",
+        "label": "孔子设教阙里"
+      }
     ]
   },
   {
     "id": "linzi",
     "name": "临淄",
     "modernName": "今山东淄博临淄",
-    "aliases": ["临菑", "营丘"],
+    "aliases": [
+      "临菑",
+      "营丘"
+    ],
     "region": "齐鲁",
     "kind": "capital",
-    "coords": [118.3096, 36.8259],
+    "coords": [
+      118.3096,
+      36.8259
+    ],
     "summary": "西周至战国齐国都城，稷下学宫与东方工商都会所在。",
     "eraRoles": [
-      { "era": "spring-autumn", "label": "齐桓公霸业都城" },
-      { "era": "warring-states", "label": "稷下学宫所在地" }
+      {
+        "era": "spring-autumn",
+        "label": "齐桓公霸业都城"
+      },
+      {
+        "era": "warring-states",
+        "label": "稷下学宫所在地"
+      }
     ]
   },
   {
     "id": "shangqiu",
     "name": "商丘",
     "modernName": "今河南商丘",
-    "aliases": ["睢阳", "宋州", "归德府"],
+    "aliases": [
+      "睢阳",
+      "宋州",
+      "归德府"
+    ],
     "region": "中原",
     "kind": "city",
-    "coords": [115.6563, 34.4142],
+    "coords": [
+      115.6563,
+      34.4142
+    ],
     "summary": "春秋战国宋都商丘、安史之乱张巡许远睢阳保卫战及北宋南京应天府所在。",
     "eraRoles": [
-      { "era": "spring-autumn", "label": "宋国都城" },
-      { "era": "tang", "label": "睢阳保卫战" }
+      {
+        "era": "spring-autumn",
+        "label": "宋国都城"
+      },
+      {
+        "era": "tang",
+        "label": "睢阳保卫战"
+      }
     ]
   },
   {
     "id": "jiujiang",
     "name": "浔阳",
     "modernName": "今江西九江",
-    "aliases": ["九江", "潯陽", "柴桑"],
+    "aliases": [
+      "九江",
+      "潯陽",
+      "柴桑"
+    ],
     "region": "江南",
     "kind": "city",
-    "coords": [116.0019, 29.7051],
+    "coords": [
+      116.0019,
+      29.7051
+    ],
     "summary": "长江与鄱阳湖交汇水陆锁钥，汉晋柴桑浔阳及历代文人贬谪流寓重镇。",
     "eraRoles": [
-      { "era": "tang", "label": "白居易贬谪江州司马" },
-      { "era": "minguo", "label": "湖口二次革命" }
+      {
+        "era": "tang",
+        "label": "白居易贬谪江州司马"
+      },
+      {
+        "era": "minguo",
+        "label": "湖口二次革命"
+      }
     ]
   },
   {
     "id": "dunhuang",
     "name": "敦煌",
     "modernName": "今甘肃敦煌",
-    "aliases": ["沙州", "莫高窟", "鸣沙"],
+    "aliases": [
+      "沙州",
+      "莫高窟",
+      "鸣沙"
+    ],
     "region": "河西",
     "kind": "city",
-    "coords": [94.6619, 40.1421],
+    "coords": [
+      94.6619,
+      40.1421
+    ],
     "summary": "河西走廊西端门户与丝路交汇重镇，莫高窟艺术与张议潮归义军中心。",
     "eraRoles": [
-      { "era": "western-han", "label": "河西敦煌郡" },
-      { "era": "tang", "label": "沙州归义军" }
+      {
+        "era": "western-han",
+        "label": "河西敦煌郡"
+      },
+      {
+        "era": "tang",
+        "label": "沙州归义军"
+      }
     ]
   },
   {
     "id": "jiuquan",
     "name": "酒泉",
     "modernName": "今甘肃酒泉",
-    "aliases": ["肃州", "福禄"],
+    "aliases": [
+      "肃州",
+      "福禄"
+    ],
     "region": "河西",
     "kind": "city",
-    "coords": [98.4944, 39.7325],
+    "coords": [
+      98.4944,
+      39.7325
+    ],
     "summary": "汉武帝河西四郡之一，历代屯戍河西与通往玉门、西域的要津。",
-    "eraRoles": [{ "era": "western-han", "label": "河西酒泉郡" }]
+    "eraRoles": [
+      {
+        "era": "western-han",
+        "label": "河西酒泉郡"
+      }
+    ]
   },
   {
     "id": "zhangye",
     "name": "张掖",
     "modernName": "今甘肃张掖",
-    "aliases": ["甘州", "觻得"],
+    "aliases": [
+      "甘州",
+      "觻得"
+    ],
     "region": "河西",
     "kind": "city",
-    "coords": [100.4498, 38.9259],
+    "coords": [
+      100.4498,
+      38.9259
+    ],
     "summary": "河西走廊腹心甘州，汉张掖郡、隋炀帝西巡万国来朝及回鹘重镇。",
     "eraRoles": [
-      { "era": "western-han", "label": "河西张掖郡" },
-      { "era": "sui", "label": "隋炀帝西巡张掖" }
+      {
+        "era": "western-han",
+        "label": "河西张掖郡"
+      },
+      {
+        "era": "sui",
+        "label": "隋炀帝西巡张掖"
+      }
     ]
   },
   {
     "id": "chibi",
     "name": "赤壁",
     "modernName": "今湖北赤壁",
-    "aliases": ["乌林", "蒲圻"],
+    "aliases": [
+      "乌林",
+      "蒲圻"
+    ],
     "region": "荆楚",
     "kind": "battlefield",
-    "coords": [113.9004, 29.8414],
+    "coords": [
+      113.9004,
+      29.8414
+    ],
     "summary": "建安十三年孙刘联军火攻破曹古战场，奠定三国鼎立雏形。",
-    "eraRoles": [{ "era": "eastern-han", "label": "赤壁之战" }]
+    "eraRoles": [
+      {
+        "era": "eastern-han",
+        "label": "赤壁之战"
+      }
+    ]
   },
   {
     "id": "guandu",
     "name": "官渡",
     "modernName": "今河南中牟",
-    "aliases": ["官渡口"],
+    "aliases": [
+      "官渡口"
+    ],
     "region": "中原",
     "kind": "battlefield",
-    "coords": [114.035, 34.72],
+    "coords": [
+      114.035,
+      34.72
+    ],
     "summary": "建安五年曹操奇袭乌巢、大破袁绍决战地，决定北方统一走向。",
-    "eraRoles": [{ "era": "eastern-han", "label": "官渡之战" }]
+    "eraRoles": [
+      {
+        "era": "eastern-han",
+        "label": "官渡之战"
+      }
+    ]
   },
   {
     "id": "tongguan",
     "name": "潼关",
     "modernName": "今陕西潼关",
-    "aliases": ["桃林塞"],
+    "aliases": [
+      "桃林塞"
+    ],
     "region": "关中",
     "kind": "pass",
-    "coords": [110.2471, 34.5446],
+    "coords": [
+      110.2471,
+      34.5446
+    ],
     "summary": "黄土塬与黄河、秦岭挟峙的关中东门第一天险，汉末、安史及明清易代决战所在。",
     "eraRoles": [
-      { "era": "eastern-han", "label": "潼关之战" },
-      { "era": "tang", "label": "哥舒翰潼关守御战" }
+      {
+        "era": "eastern-han",
+        "label": "潼关之战"
+      },
+      {
+        "era": "tang",
+        "label": "哥舒翰潼关守御战"
+      }
     ]
   },
   {
     "id": "shanhaiguan",
     "name": "山海关",
     "modernName": "今河北秦皇岛山海关",
-    "aliases": ["榆关", "临渝关"],
+    "aliases": [
+      "榆关",
+      "临渝关"
+    ],
     "region": "燕蓟",
     "kind": "pass",
-    "coords": [119.7575, 40.0085],
+    "coords": [
+      119.7575,
+      40.0085
+    ],
     "summary": "长城东端依山面海的辽西走廊总隘，明清鼎革山海关一片石决战发生地。",
-    "eraRoles": [{ "era": "ming", "label": "蓟辽边防山海关与甲申之战" }]
+    "eraRoles": [
+      {
+        "era": "ming",
+        "label": "蓟辽边防山海关与甲申之战"
+      }
+    ]
   },
   {
     "id": "yashan",
     "name": "崖山",
     "modernName": "今广东江门新会崖门",
-    "aliases": ["厓山", "崖门"],
+    "aliases": [
+      "厓山",
+      "崖门"
+    ],
     "region": "岭南",
     "kind": "battlefield",
-    "coords": [113.076, 22.193],
+    "coords": [
+      113.076,
+      22.193
+    ],
     "summary": "祥兴二年（1279）宋元海上最后决战之地，陆秀夫负幼帝赴海，南宋彻底覆亡。",
-    "eraRoles": [{ "era": "song", "label": "崖山海战" }]
+    "eraRoles": [
+      {
+        "era": "song",
+        "label": "崖山海战"
+      }
+    ]
   },
   {
     "id": "poyanghu",
     "name": "鄱阳湖",
     "modernName": "今江西鄱阳湖",
-    "aliases": ["鄱阳", "番阳", "彭蠡"],
+    "aliases": [
+      "鄱阳",
+      "番阳",
+      "彭蠡"
+    ],
     "region": "江南",
     "kind": "battlefield",
-    "coords": [116.28, 29.15],
+    "coords": [
+      116.28,
+      29.15
+    ],
     "summary": "元末朱元璋与陈友谅三十六日水战决胜之地，决定江南与中原归属。",
-    "eraRoles": [{ "era": "yuan", "label": "鄱阳湖之战" }]
+    "eraRoles": [
+      {
+        "era": "yuan",
+        "label": "鄱阳湖之战"
+      }
+    ]
   },
   {
     "id": "gaixia",
     "name": "垓下",
     "modernName": "今安徽灵璧",
-    "aliases": ["垓下古战场"],
+    "aliases": [
+      "垓下古战场"
+    ],
     "region": "江淮",
     "kind": "battlefield",
-    "coords": [117.56, 33.43],
+    "coords": [
+      117.56,
+      33.43
+    ],
     "summary": "前202年汉军十面埋伏围歼西楚霸王项羽之地，楚汉争霸终局。",
-    "eraRoles": [{ "era": "western-han", "label": "垓下之战" }]
+    "eraRoles": [
+      {
+        "era": "western-han",
+        "label": "垓下之战"
+      }
+    ]
   },
   {
     "id": "baideng",
     "name": "白登",
     "modernName": "今山西大同东北",
-    "aliases": ["白登山"],
+    "aliases": [
+      "白登山"
+    ],
     "region": "塞北",
     "kind": "battlefield",
-    "coords": [113.38, 40.12],
+    "coords": [
+      113.38,
+      40.12
+    ],
     "summary": "前200年汉高祖刘邦北击匈奴被冒顿单于围困七日之山地，催生汉初和亲国策。",
-    "eraRoles": [{ "era": "western-han", "label": "白登之围" }]
+    "eraRoles": [
+      {
+        "era": "western-han",
+        "label": "白登之围"
+      }
+    ]
   },
   {
     "id": "mobei",
     "name": "漠北",
     "modernName": "今蒙古高原",
-    "aliases": ["大漠以北", "幕北"],
+    "aliases": [
+      "大漠以北",
+      "幕北"
+    ],
     "region": "漠北",
     "kind": "region",
-    "coords": [106.9057, 47.8864],
+    "coords": [
+      106.9057,
+      47.8864
+    ],
     "summary": "戈壁大漠以北草原腹地，汉卫青霍去病远征匈奴、北魏破柔然与明成祖北征战域。",
     "eraRoles": [
-      { "era": "western-han", "label": "元狩四年漠北之战" },
-      { "era": "northern-southern", "label": "北魏破柔然" }
+      {
+        "era": "western-han",
+        "label": "元狩四年漠北之战"
+      },
+      {
+        "era": "northern-southern",
+        "label": "北魏破柔然"
+      }
     ]
   },
   {
     "id": "hanzhong",
     "name": "汉中",
     "modernName": "今陕西汉中",
-    "aliases": ["南郑", "褒中"],
+    "aliases": [
+      "南郑",
+      "褒中"
+    ],
     "region": "巴蜀",
     "kind": "city",
-    "coords": [107.0238, 33.0676],
+    "coords": [
+      107.0238,
+      33.0676
+    ],
     "summary": "秦岭与巴山之间汉水盆地重镇，刘邦汉王初封与拜将台、汉中之战北伐门户。",
     "eraRoles": [
-      { "era": "western-han", "label": "刘邦汉王都南郑" },
-      { "era": "eastern-han", "label": "刘备曹魏汉中之战" }
+      {
+        "era": "western-han",
+        "label": "刘邦汉王都南郑"
+      },
+      {
+        "era": "eastern-han",
+        "label": "刘备曹魏汉中之战"
+      }
     ]
   },
   {
     "id": "baidicheng",
     "name": "白帝城",
     "modernName": "今重庆奉节",
-    "aliases": ["奉节", "夔州", "鱼复"],
+    "aliases": [
+      "奉节",
+      "夔州",
+      "鱼复"
+    ],
     "region": "巴蜀",
     "kind": "city",
-    "coords": [109.575, 31.045],
+    "coords": [
+      109.575,
+      31.045
+    ],
     "summary": "瞿塘峡西口长江险隘，刘备夷陵败后白帝托孤及杜甫夔州流寓诗史之地。",
     "eraRoles": [
-      { "era": "three-kingdoms", "label": "永安白帝城托孤" },
-      { "era": "tang", "label": "杜甫寓居夔州" }
+      {
+        "era": "three-kingdoms",
+        "label": "永安白帝城托孤"
+      },
+      {
+        "era": "tang",
+        "label": "杜甫寓居夔州"
+      }
     ]
   },
   {
     "id": "xingyang",
     "name": "荥阳",
     "modernName": "今河南荥阳",
-    "aliases": ["滎陽", "虎牢", "成皋", "荥泽"],
+    "aliases": [
+      "滎陽",
+      "虎牢",
+      "成皋",
+      "荥泽"
+    ],
     "region": "中原",
     "kind": "battlefield",
-    "coords": [113.392, 34.789],
+    "coords": [
+      113.392,
+      34.789
+    ],
     "summary": "黄河出洛口入华北平原咽喉，楚汉成皋相持及唐初虎牢之战决胜要隘。",
     "eraRoles": [
-      { "era": "western-han", "label": "楚汉荥阳成皋相持" },
-      { "era": "tang", "label": "虎牢之战" }
+      {
+        "era": "western-han",
+        "label": "楚汉荥阳成皋相持"
+      },
+      {
+        "era": "tang",
+        "label": "虎牢之战"
+      }
     ]
   },
   {
     "id": "dali",
     "name": "大理",
     "modernName": "今云南大理",
-    "aliases": ["羊苴咩城", "太和城", "南诏"],
+    "aliases": [
+      "羊苴咩城",
+      "太和城",
+      "南诏"
+    ],
     "region": "西南",
     "kind": "capital",
-    "coords": [100.2257, 25.5894],
+    "coords": [
+      100.2257,
+      25.5894
+    ],
     "summary": "苍山洱海间南诏与大理国都城，唐宋西南民族政权与茶马通道核心。",
     "eraRoles": [
-      { "era": "tang", "label": "南诏羊苴咩城" },
-      { "era": "song", "label": "大理国都城" }
+      {
+        "era": "tang",
+        "label": "南诏羊苴咩城"
+      },
+      {
+        "era": "song",
+        "label": "大理国都城"
+      }
     ]
   },
   {
     "id": "fengxiang",
     "name": "凤翔",
     "modernName": "今陕西宝鸡凤翔",
-    "aliases": ["岐州", "扶风", "雍城"],
+    "aliases": [
+      "岐州",
+      "扶风",
+      "雍城"
+    ],
     "region": "关中",
     "kind": "city",
-    "coords": [107.396, 34.521],
+    "coords": [
+      107.396,
+      34.521
+    ],
     "summary": "春秋战国秦雍城故地与唐肃宗、僖宗驻跸行在及岐镇藩府重镇。",
     "eraRoles": [
-      { "era": "spring-autumn", "label": "秦国都雍城" },
-      { "era": "tang", "label": "凤翔府藩镇与西幸驻跸" }
+      {
+        "era": "spring-autumn",
+        "label": "秦国都雍城"
+      },
+      {
+        "era": "tang",
+        "label": "凤翔府藩镇与西幸驻跸"
+      }
     ]
   },
   {
     "id": "lingwu",
     "name": "灵武",
     "modernName": "今宁夏灵武",
-    "aliases": ["灵州"],
+    "aliases": [
+      "灵州"
+    ],
     "region": "朔方",
     "kind": "city",
-    "coords": [106.3347, 38.1026],
+    "coords": [
+      106.3347,
+      38.1026
+    ],
     "summary": "朔方军重镇与安史之乱唐肃宗即位兴复之地，扼黄河河套西缘。",
-    "eraRoles": [{ "era": "tang", "label": "朔方重镇与肃宗灵武即位" }]
+    "eraRoles": [
+      {
+        "era": "tang",
+        "label": "朔方重镇与肃宗灵武即位"
+      }
+    ]
   },
   {
     "id": "dingxiang",
     "name": "定襄",
     "modernName": "今内蒙古和林格尔一带",
-    "aliases": ["定襄郡"],
+    "aliases": [
+      "定襄郡"
+    ],
     "region": "塞北",
     "kind": "region",
-    "coords": [111.824, 40.38],
+    "coords": [
+      111.824,
+      40.38
+    ],
     "summary": "汉代阴山南麓边郡，卫青元朔、元狩年间数度出师击匈奴之出塞总集结地。",
     "eraRoles": [
-      { "era": "western-han", "label": "卫青出定襄击匈奴" },
-      { "era": "tang", "label": "李靖夜袭定襄破东突厥" }
+      {
+        "era": "western-han",
+        "label": "卫青出定襄击匈奴"
+      },
+      {
+        "era": "tang",
+        "label": "李靖夜袭定襄破东突厥"
+      }
     ]
   },
   {
     "id": "daijun",
     "name": "代郡",
     "modernName": "今河北蔚县、山西广灵一带",
-    "aliases": ["代北", "代州"],
+    "aliases": [
+      "代北",
+      "代州"
+    ],
     "region": "塞北",
     "kind": "region",
-    "coords": [114.588, 39.84],
+    "coords": [
+      114.588,
+      39.84
+    ],
     "summary": "战国赵至汉唐燕山太行北麓边郡，元狩四年霍去病分路出塞破左贤王之地。",
-    "eraRoles": [{ "era": "western-han", "label": "霍去病出代郡击匈奴" }]
+    "eraRoles": [
+      {
+        "era": "western-han",
+        "label": "霍去病出代郡击匈奴"
+      }
+    ]
   },
   {
     "id": "zhenjiang",
     "name": "镇江",
     "modernName": "今江苏镇江",
-    "aliases": ["京口", "丹徒", "润州"],
+    "aliases": [
+      "京口",
+      "丹徒",
+      "润州"
+    ],
     "region": "江南",
     "kind": "city",
-    "coords": [119.4258, 32.1878],
+    "coords": [
+      119.4258,
+      32.1878
+    ],
     "summary": "长江与大运河交汇渡口京口，东晋北府兵驻地与南宋文天祥脱险北返之处。",
     "eraRoles": [
-      { "era": "eastern-jin", "label": "北府兵重镇京口" },
-      { "era": "song", "label": "文天祥押解至镇江脱走" }
+      {
+        "era": "eastern-jin",
+        "label": "北府兵重镇京口"
+      },
+      {
+        "era": "song",
+        "label": "文天祥押解至镇江脱走"
+      }
     ]
   },
   {
     "id": "hanguguan",
     "name": "函谷关",
     "modernName": "今河南灵宝",
-    "aliases": ["函谷關"],
+    "aliases": [
+      "函谷關"
+    ],
     "region": "中原",
     "kind": "pass",
-    "coords": [110.973, 34.621],
+    "coords": [
+      110.973,
+      34.621
+    ],
     "summary": "战国秦东守门户关隘，六国合纵攻秦屡次顿兵于此。",
-    "eraRoles": [{ "era": "warring-states", "label": "合纵攻秦函谷关战线" }]
+    "eraRoles": [
+      {
+        "era": "warring-states",
+        "label": "合纵攻秦函谷关战线"
+      }
+    ]
   },
   {
     "id": "jinan",
     "name": "济南",
     "modernName": "今山东济南",
-    "aliases": ["历城", "齐州"],
+    "aliases": [
+      "历城",
+      "齐州"
+    ],
     "region": "齐鲁",
     "kind": "city",
-    "coords": [117.1201, 36.6512],
+    "coords": [
+      117.1201,
+      36.6512
+    ],
     "summary": "齐鲁名城，汉济南国、唐宋齐州及李清照、辛弃疾故乡所在。",
-    "eraRoles": [{ "era": "song", "label": "齐州济南府" }]
+    "eraRoles": [
+      {
+        "era": "song",
+        "label": "齐州济南府"
+      }
+    ]
   },
   {
     "id": "yecheng",
     "name": "邺城",
     "modernName": "今河北临漳",
-    "aliases": ["邺下", "相州", "临漳"],
+    "aliases": [
+      "邺下",
+      "相州",
+      "临漳"
+    ],
     "region": "燕赵",
     "kind": "capital",
-    "coords": [114.48, 36.29],
+    "coords": [
+      114.48,
+      36.29
+    ],
     "summary": "曹魏陪都及后赵、冉魏、前燕、东魏、北齐都城，建安文学中心。",
     "eraRoles": [
-      { "era": "eastern-han", "label": "曹操营建邺都" },
-      { "era": "northern-southern", "label": "东魏北齐都城" }
+      {
+        "era": "eastern-han",
+        "label": "曹操营建邺都"
+      },
+      {
+        "era": "northern-southern",
+        "label": "东魏北齐都城"
+      }
     ]
   },
   {
     "id": "julu",
     "name": "巨鹿",
     "modernName": "今河北平乡",
-    "aliases": ["钜鹿", "鉅鹿"],
+    "aliases": [
+      "钜鹿",
+      "鉅鹿"
+    ],
     "region": "燕赵",
     "kind": "battlefield",
-    "coords": [115.03, 37.02],
+    "coords": [
+      115.03,
+      37.02
+    ],
     "summary": "前207年项羽破釜沉舟摧毁秦军主力之决战地，亦为黄巾起义发源州郡。",
-    "eraRoles": [{ "era": "qin", "label": "巨鹿之战" }]
+    "eraRoles": [
+      {
+        "era": "qin",
+        "label": "巨鹿之战"
+      }
+    ]
   },
   {
     "id": "hexi",
     "name": "河西走廊",
     "modernName": "今甘肃河西走廊",
-    "aliases": ["河西五郡"],
+    "aliases": [
+      "河西五郡"
+    ],
     "region": "河西",
     "kind": "region",
-    "coords": [99.8, 39.0],
+    "coords": [
+      99.8,
+      39
+    ],
     "summary": "祁连山与巴丹吉林沙漠间狭长通道，西汉元狩二年霍去病两出河西开通通往西域的战略廊道。",
     "eraRoles": [
-      { "era": "western-han", "label": "霍去病河西之战与置四郡" },
-      { "era": "tang", "label": "河西节度使防线" }
+      {
+        "era": "western-han",
+        "label": "霍去病河西之战与置四郡"
+      },
+      {
+        "era": "tang",
+        "label": "河西节度使防线"
+      }
     ]
   },
   {
     "id": "changping",
     "name": "长平",
     "modernName": "今山西高平西北",
-    "aliases": ["長平"],
+    "aliases": [
+      "長平"
+    ],
     "region": "上党",
     "kind": "battlefield",
-    "coords": [112.88, 35.86],
+    "coords": [
+      112.88,
+      35.86
+    ],
     "summary": "秦赵两军在上党丹河谷地相持，秦军截断赵军粮道，在长平决战中取胜。",
-    "eraRoles": [{ "era": "warring-states", "label": "秦赵长平之战" }]
+    "eraRoles": [
+      {
+        "era": "warring-states",
+        "label": "秦赵长平之战"
+      }
+    ]
   },
   {
     "id": "chengpu",
     "name": "城濮",
     "modernName": "今山东鄄城西南一带",
-    "aliases": ["城濮古战场"],
+    "aliases": [
+      "城濮古战场"
+    ],
     "region": "中原",
     "kind": "battlefield",
-    "coords": [115.37, 35.47],
+    "coords": [
+      115.37,
+      35.47
+    ],
     "summary": "春秋卫地，晋军联合齐、秦、宋军在此击败楚军，晋国由此确立霸主地位。",
-    "eraRoles": [{ "era": "spring-autumn", "label": "晋楚城濮之战" }]
+    "eraRoles": [
+      {
+        "era": "spring-autumn",
+        "label": "晋楚城濮之战"
+      }
+    ]
   },
   {
     "id": "feishui",
     "name": "淝水",
     "modernName": "今安徽寿县东南",
-    "aliases": ["东淝河", "肥水"],
+    "aliases": [
+      "东淝河",
+      "肥水"
+    ],
     "region": "江淮",
     "kind": "battlefield",
-    "coords": [116.81, 32.55],
+    "coords": [
+      116.81,
+      32.55
+    ],
     "summary": "东晋与前秦两军隔淝水列阵，晋军趁秦军后撤渡水进击，击溃秦军。",
-    "eraRoles": [{ "era": "eastern-jin", "label": "晋军渡淝水破前秦" }]
+    "eraRoles": [
+      {
+        "era": "eastern-jin",
+        "label": "晋军渡淝水破前秦"
+      }
+    ]
   },
   {
     "id": "muye",
     "name": "牧野",
     "modernName": "今河南淇县以南、卫辉以北一带",
-    "aliases": ["牧野古战场"],
+    "aliases": [
+      "牧野古战场"
+    ],
     "region": "中原",
     "kind": "battlefield",
-    "coords": [114.18, 35.51],
+    "coords": [
+      114.18,
+      35.51
+    ],
     "summary": "商都朝歌以南的平野，周军与诸侯联军在此击败商军，商朝覆亡。",
-    "eraRoles": [{ "era": "shang", "label": "商周牧野决战" }]
+    "eraRoles": [
+      {
+        "era": "shang",
+        "label": "商周牧野决战"
+      }
+    ]
   },
   {
     "id": "kunyang",
     "name": "昆阳",
     "modernName": "今河南叶县",
-    "aliases": ["昆陽"],
+    "aliases": [
+      "昆陽"
+    ],
     "region": "中原",
     "kind": "battlefield",
-    "coords": [113.35, 33.62],
+    "coords": [
+      113.35,
+      33.62
+    ],
     "summary": "新朝末年，新军围攻昆阳，城外援军与守军夹击解围。",
-    "eraRoles": [{ "era": "xin", "label": "昆阳之战" }]
+    "eraRoles": [
+      {
+        "era": "xin",
+        "label": "昆阳之战"
+      }
+    ]
   },
   {
     "id": "maling",
     "name": "马陵",
     "modernName": "今山东莘县西南一带",
-    "aliases": ["馬陵", "马陵道"],
+    "aliases": [
+      "馬陵",
+      "马陵道"
+    ],
     "region": "中原",
     "kind": "battlefield",
-    "coords": [115.4, 35.89],
+    "coords": [
+      115.4,
+      35.89
+    ],
     "summary": "战国齐军在马陵设伏，大败魏军。战址有莘县、郯城等说，图中标示莘县一带。",
-    "eraRoles": [{ "era": "warring-states", "label": "齐魏马陵之战" }]
+    "eraRoles": [
+      {
+        "era": "warring-states",
+        "label": "齐魏马陵之战"
+      }
+    ]
   },
   {
     "id": "yiling",
     "name": "夷陵",
     "modernName": "今湖北宜昌",
-    "aliases": ["猇亭", "西陵"],
+    "aliases": [
+      "猇亭",
+      "西陵"
+    ],
     "region": "荆楚",
     "kind": "battlefield",
-    "coords": [111.43, 30.55],
+    "coords": [
+      111.43,
+      30.55
+    ],
     "summary": "长江出三峡后进入平原的门户。蜀军沿江东进，在夷陵一线与吴军相持，终败于猇亭。",
-    "eraRoles": [{ "era": "three-kingdoms", "label": "吴蜀夷陵之战" }]
+    "eraRoles": [
+      {
+        "era": "three-kingdoms",
+        "label": "吴蜀夷陵之战"
+      }
+    ]
   },
   {
     "id": "jiangxia",
     "name": "江夏",
     "modernName": "今湖北武汉",
-    "aliases": ["江夏郡", "夏口", "武汉"],
+    "aliases": [
+      "江夏郡",
+      "夏口",
+      "武汉"
+    ],
     "region": "荆楚",
     "kind": "city",
-    "coords": [114.3, 30.55],
+    "coords": [
+      114.3,
+      30.55
+    ],
     "summary": "长江与汉水在武汉交汇，古夏口控扼两江航道；宋代江夏县为鄂州州治。",
     "eraRoles": [
-      { "era": "three-kingdoms", "label": "长江中游夏口要津" },
-      { "era": "song", "label": "鄂州治江夏县" }
+      {
+        "era": "three-kingdoms",
+        "label": "长江中游夏口要津"
+      },
+      {
+        "era": "song",
+        "label": "鄂州治江夏县"
+      }
     ]
   },
   {
     "id": "shaoxing",
     "name": "绍兴",
     "modernName": "今浙江绍兴",
-    "aliases": ["越州", "山阴", "东晋会稽", "绍兴府"],
+    "aliases": [
+      "越州",
+      "山阴",
+      "东晋会稽",
+      "绍兴府"
+    ],
     "region": "江南",
     "kind": "city",
-    "coords": [120.58, 30],
+    "coords": [
+      120.58,
+      30
+    ],
     "summary": "会稽山北麓的越国故都，唐代为越州州治，南宋升为绍兴府。",
     "eraRoles": [
-      { "era": "spring-autumn", "label": "越国都城" },
-      { "era": "tang", "label": "越州州治" },
-      { "era": "song", "label": "绍兴府治" }
+      {
+        "era": "spring-autumn",
+        "label": "越国都城"
+      },
+      {
+        "era": "tang",
+        "label": "越州州治"
+      },
+      {
+        "era": "song",
+        "label": "绍兴府治"
+      }
     ]
   },
   {
     "id": "quanzhou",
     "name": "泉州",
     "modernName": "今福建泉州",
-    "aliases": ["刺桐", "清源军"],
+    "aliases": [
+      "刺桐",
+      "清源军"
+    ],
     "region": "东南",
     "kind": "city",
-    "coords": [118.59, 24.91],
+    "coords": [
+      118.59,
+      24.91
+    ],
     "summary": "晋江下游的海港，五代为清源军治所。宋元海商从这里出海，经南海往来于印度洋诸港。",
     "eraRoles": [
-      { "era": "wudai", "label": "清源军治所" },
-      { "era": "song", "label": "市舶司与海外贸易" },
-      { "era": "yuan", "label": "海上贸易港口" }
+      {
+        "era": "wudai",
+        "label": "清源军治所"
+      },
+      {
+        "era": "song",
+        "label": "市舶司与海外贸易"
+      },
+      {
+        "era": "yuan",
+        "label": "海上贸易港口"
+      }
     ]
   },
   {
     "id": "jingdezhen",
     "name": "景德镇",
     "modernName": "今江西景德镇",
-    "aliases": ["昌南镇"],
+    "aliases": [
+      "昌南镇"
+    ],
     "region": "江南",
     "kind": "city",
-    "coords": [117.2, 29.29],
+    "coords": [
+      117.2,
+      29.29
+    ],
     "summary": "窑场沿昌江分布，瓷器经水路外运。宋代以青白瓷闻名，明代御器厂承烧宫廷用瓷。清代唐英在这里督窑，《陶冶图》记录了从采石制泥到束草装桶的活计。",
     "eraRoles": [
-      { "era": "song", "label": "青白瓷产地" },
-      { "era": "ming", "label": "御器厂所在地" },
-      { "era": "qing", "label": "唐英督窑与《陶冶图》" }
+      {
+        "era": "song",
+        "label": "青白瓷产地"
+      },
+      {
+        "era": "ming",
+        "label": "御器厂所在地"
+      },
+      {
+        "era": "qing",
+        "label": "唐英督窑与《陶冶图》"
+      }
     ]
   },
   {
     "id": "huizhou",
     "name": "徽州",
     "modernName": "今安徽歙县",
-    "aliases": ["新安郡", "歙州"],
+    "aliases": [
+      "新安郡",
+      "歙州"
+    ],
     "region": "江南",
     "kind": "city",
-    "coords": [118.43, 29.87],
+    "coords": [
+      118.43,
+      29.87
+    ],
     "summary": "徽州府治在歙县，新安江经此东流入浙。明清徽商从山区出发，在江南各地经营盐、茶等货物。",
     "eraRoles": [
-      { "era": "song", "label": "歙州改徽州" },
-      { "era": "ming", "label": "徽州府治与徽商故里" }
+      {
+        "era": "song",
+        "label": "歙州改徽州"
+      },
+      {
+        "era": "ming",
+        "label": "徽州府治与徽商故里"
+      }
     ]
   },
   {
     "id": "tianjin",
     "name": "天津",
     "modernName": "今天津",
-    "aliases": ["直沽", "津门"],
+    "aliases": [
+      "直沽",
+      "津门"
+    ],
     "region": "燕蓟",
     "kind": "city",
-    "coords": [117.19, 39.14],
+    "coords": [
+      117.19,
+      39.14
+    ],
     "summary": "元代在直沽设仓，接收由海路运往大都的粮米；明代在运河与海河交汇处设天津卫。",
     "eraRoles": [
-      { "era": "yuan", "label": "直沽海运粮仓" },
-      { "era": "ming", "label": "天津卫与漕运" }
+      {
+        "era": "yuan",
+        "label": "直沽海运粮仓"
+      },
+      {
+        "era": "ming",
+        "label": "天津卫与漕运"
+      }
     ]
   },
   {
     "id": "ningbo",
     "name": "宁波",
     "modernName": "今浙江宁波",
-    "aliases": ["明州", "庆元府", "宁波府"],
+    "aliases": [
+      "明州",
+      "庆元府",
+      "宁波府"
+    ],
     "region": "江南",
     "kind": "city",
-    "coords": [121.55, 29.87],
+    "coords": [
+      121.55,
+      29.87
+    ],
     "summary": "姚江与奉化江在城中汇为甬江，船只可顺流出海。唐称明州，南宋升庆元府，明代改称宁波府。",
     "eraRoles": [
-      { "era": "tang", "label": "明州海港" },
-      { "era": "song", "label": "庆元府与对外海运" }
+      {
+        "era": "tang",
+        "label": "明州海港"
+      },
+      {
+        "era": "song",
+        "label": "庆元府与对外海运"
+      }
     ]
   },
   {
     "id": "guilin",
     "name": "桂林",
     "modernName": "今广西桂林",
-    "aliases": ["桂州", "静江府"],
+    "aliases": [
+      "桂州",
+      "静江府"
+    ],
     "region": "岭南",
     "kind": "city",
-    "coords": [110.3, 25.28],
+    "coords": [
+      110.3,
+      25.28
+    ],
     "summary": "漓江畔的桂北重镇，向北经灵渠可通湘江。唐为桂州治所，南宋升为静江府。",
     "eraRoles": [
-      { "era": "tang", "label": "桂州州治" },
-      { "era": "song", "label": "静江府治" }
+      {
+        "era": "tang",
+        "label": "桂州州治"
+      },
+      {
+        "era": "song",
+        "label": "静江府治"
+      }
     ]
   },
   {
     "id": "kunming",
     "name": "昆明",
     "modernName": "今云南昆明",
-    "aliases": ["滇池", "中庆路"],
+    "aliases": [
+      "滇池",
+      "中庆路"
+    ],
     "region": "西南",
     "kind": "city",
-    "coords": [102.71, 25.04],
+    "coords": [
+      102.71,
+      25.04
+    ],
     "summary": "滇池北岸的城市。元代中庆路治与云南行省治所同设于此，明代为云南府治。",
     "eraRoles": [
-      { "era": "yuan", "label": "中庆路与云南行省治所" },
-      { "era": "ming", "label": "云南府治" }
+      {
+        "era": "yuan",
+        "label": "中庆路与云南行省治所"
+      },
+      {
+        "era": "ming",
+        "label": "云南府治"
+      }
     ]
   },
   {
     "id": "lhasa",
     "name": "拉萨",
     "modernName": "今西藏拉萨",
-    "aliases": ["逻些", "逻些城"],
+    "aliases": [
+      "逻些",
+      "逻些城"
+    ],
     "region": "青藏高原",
     "kind": "capital",
-    "coords": [91.13, 29.65],
+    "coords": [
+      91.13,
+      29.65
+    ],
     "summary": "拉萨河谷的高原城市，唐代史籍称吐蕃都城为逻些。清代驻藏大臣驻于此地。",
     "eraRoles": [
-      { "era": "tang", "label": "吐蕃都城逻些" },
-      { "era": "qing", "label": "驻藏大臣驻地" }
+      {
+        "era": "tang",
+        "label": "吐蕃都城逻些"
+      },
+      {
+        "era": "qing",
+        "label": "驻藏大臣驻地"
+      }
     ]
   },
   {
     "id": "shenyang",
     "name": "沈阳",
     "modernName": "今辽宁沈阳",
-    "aliases": ["盛京", "奉天府"],
+    "aliases": [
+      "盛京",
+      "奉天府"
+    ],
     "region": "辽东",
     "kind": "capital",
-    "coords": [123.45, 41.8],
+    "coords": [
+      123.45,
+      41.8
+    ],
     "summary": "后金迁都沈阳，后改称盛京。清廷迁都北京后，盛京仍为陪都，设奉天府。",
-    "eraRoles": [{ "era": "qing", "label": "盛京陪都与奉天府治" }]
+    "eraRoles": [
+      {
+        "era": "qing",
+        "label": "盛京陪都与奉天府治"
+      }
+    ]
   },
   {
     "id": "shangjing-liao",
     "name": "上京临潢府",
     "modernName": "今内蒙古巴林左旗",
-    "aliases": ["临潢", "临潢府"],
+    "aliases": [
+      "临潢",
+      "临潢府"
+    ],
     "region": "塞北",
     "kind": "capital",
-    "coords": [119.397, 43.965],
+    "coords": [
+      119.397,
+      43.965
+    ],
     "summary": "辽的开国都城，城址在今林东镇南，北为皇城，南为汉城。",
-    "eraRoles": [{ "era": "liao", "label": "辽五京之一，开国都城" }]
+    "eraRoles": [
+      {
+        "era": "liao",
+        "label": "辽五京之一，开国都城"
+      }
+    ]
   },
   {
     "id": "huining",
     "name": "会宁",
     "modernName": "今黑龙江哈尔滨阿城",
-    "aliases": ["上京会宁府", "金源", "阿城"],
+    "aliases": [
+      "上京会宁府",
+      "金源",
+      "阿城"
+    ],
     "region": "东北",
     "kind": "capital",
-    "coords": [126.974, 45.501],
+    "coords": [
+      126.974,
+      45.501
+    ],
     "summary": "阿什河畔的金朝早期都城。金廷迁都燕京后，会宁仍保有旧都城址，遗址在今阿城南郊。",
-    "eraRoles": [{ "era": "jin-chao", "label": "金初都城上京会宁府" }]
+    "eraRoles": [
+      {
+        "era": "jin-chao",
+        "label": "金初都城上京会宁府"
+      }
+    ]
   },
   {
     "id": "xingqing",
     "name": "兴庆",
     "modernName": "今宁夏银川",
-    "aliases": ["兴庆府", "中兴府", "兴州", "银川"],
+    "aliases": [
+      "兴庆府",
+      "中兴府",
+      "兴州",
+      "银川"
+    ],
     "region": "朔方",
     "kind": "capital",
-    "coords": [106.28, 38.47],
+    "coords": [
+      106.28,
+      38.47
+    ],
     "summary": "西夏都城，西倚贺兰山，东临黄河，所在平原引黄河水灌溉。兴州升为兴庆府，后改称中兴府。",
-    "eraRoles": [{ "era": "xixia", "label": "西夏国都" }]
+    "eraRoles": [
+      {
+        "era": "xixia",
+        "label": "西夏国都"
+      }
+    ]
   },
   {
     "id": "yanmenguan",
     "name": "雁门关",
     "modernName": "今山西代县北",
-    "aliases": ["勾注", "西陉关"],
+    "aliases": [
+      "勾注",
+      "西陉关"
+    ],
     "region": "河东",
     "kind": "pass",
-    "coords": [112.863, 39.187],
+    "coords": [
+      112.863,
+      39.187
+    ],
     "summary": "穿越雁门山的关隘，北通大同盆地，南下可入太原。明代与宁武关、偏关同守山西北境。",
-    "eraRoles": [{ "era": "ming", "label": "山西外三关之一" }]
+    "eraRoles": [
+      {
+        "era": "ming",
+        "label": "山西外三关之一"
+      }
+    ]
   },
   {
     "id": "jiayuguan",
     "name": "嘉峪关",
     "modernName": "今甘肃嘉峪关",
-    "aliases": ["嘉峪关城"],
+    "aliases": [
+      "嘉峪关城"
+    ],
     "region": "河西",
     "kind": "pass",
-    "coords": [98.216, 39.801],
+    "coords": [
+      98.216,
+      39.801
+    ],
     "summary": "河西走廊西段的关城，把守由肃州西行出塞的通道，是明长城西端的重要关隘。",
-    "eraRoles": [{ "era": "ming", "label": "长城西端关城" }]
+    "eraRoles": [
+      {
+        "era": "ming",
+        "label": "长城西端关城"
+      }
+    ]
   },
   {
     "id": "jiange",
     "name": "剑阁",
     "modernName": "今四川剑阁剑门关镇",
-    "aliases": ["剑门关"],
+    "aliases": [
+      "剑门关"
+    ],
     "region": "巴蜀",
     "kind": "pass",
-    "coords": [105.56, 32.22],
+    "coords": [
+      105.56,
+      32.22
+    ],
     "summary": "蜀道穿过大剑山的隘口，扼守从汉中南入成都平原的道路。魏伐蜀时，蜀军曾据险阻住魏军主力。",
-    "eraRoles": [{ "era": "three-kingdoms", "label": "蜀汉北部关隘" }]
+    "eraRoles": [
+      {
+        "era": "three-kingdoms",
+        "label": "蜀汉北部关隘"
+      }
+    ]
   },
   {
     "id": "kashgar",
     "name": "喀什",
     "modernName": "今新疆喀什",
-    "aliases": ["疏勒", "喀什噶尔"],
+    "aliases": [
+      "疏勒",
+      "喀什噶尔"
+    ],
     "region": "西域",
     "kind": "city",
-    "coords": [75.99, 39.47],
+    "coords": [
+      75.99,
+      39.47
+    ],
     "summary": "塔里木盆地西缘的绿洲，商旅由此西越葱岭。汉代为疏勒国所在，唐代疏勒为安西四镇之一。",
     "eraRoles": [
-      { "era": "western-han", "label": "西域疏勒国" },
-      { "era": "tang", "label": "安西四镇疏勒镇" }
+      {
+        "era": "western-han",
+        "label": "西域疏勒国"
+      },
+      {
+        "era": "tang",
+        "label": "安西四镇疏勒镇"
+      }
     ]
   },
   {
     "id": "turpan",
     "name": "吐鲁番",
     "modernName": "今新疆吐鲁番",
-    "aliases": ["高昌", "交河"],
+    "aliases": [
+      "高昌",
+      "交河"
+    ],
     "region": "西域",
     "kind": "region",
-    "coords": [89.18, 42.95],
+    "coords": [
+      89.18,
+      42.95
+    ],
     "summary": "天山东部的绿洲盆地，交河故城与高昌故城分处今市区以西、以东。唐平高昌后，在盆地设西州。",
     "eraRoles": [
-      { "era": "western-han", "label": "车师前国治交河城" },
-      { "era": "tang", "label": "高昌故地置西州" }
+      {
+        "era": "western-han",
+        "label": "车师前国治交河城"
+      },
+      {
+        "era": "tang",
+        "label": "高昌故地置西州"
+      }
+    ]
+  },
+  {
+    "id": "ming-tiao",
+    "name": "鸣条",
+    "modernName": "今山西运城夏县一带，地望有异说",
+    "aliases": [],
+    "region": "河东",
+    "kind": "battlefield",
+    "coords": [
+      111.22,
+      35.14
+    ],
+    "summary": "商汤伐桀，桀败于鸣条；其地望有山西夏县、河南开封等异说，纪事取夏县一带。",
+    "eraRoles": [
+      {
+        "era": "xia",
+        "label": "鸣条之战战场（夏商更替）"
+      }
+    ]
+  },
+  {
+    "id": "yinxu",
+    "name": "殷",
+    "modernName": "今河南安阳小屯村一带（殷墟）",
+    "aliases": [
+      "北蒙",
+      "殷墟",
+      "安阳"
+    ],
+    "region": "中原",
+    "kind": "capital",
+    "coords": [
+      114.32,
+      36.12
+    ],
+    "summary": "盘庚迁殷后的商代后期王都，甲骨文与殷墟遗址出土地。",
+    "eraRoles": [
+      {
+        "era": "shang",
+        "label": "商后期王都，盘庚迁殷至此"
+      }
+    ]
+  },
+  {
+    "id": "xuge",
+    "name": "繻葛",
+    "modernName": "今河南长葛市北",
+    "aliases": [],
+    "region": "中原",
+    "kind": "battlefield",
+    "coords": [
+      113.77,
+      34.22
+    ],
+    "summary": "郑地。周桓王率师伐郑，郑庄公大败王师于繻葛。",
+    "eraRoles": [
+      {
+        "era": "spring-autumn",
+        "label": "周郑繻葛之战战场"
+      }
+    ]
+  },
+  {
+    "id": "zhaoling",
+    "name": "召陵",
+    "modernName": "今河南漯河市召陵区",
+    "aliases": [],
+    "region": "中原",
+    "kind": "city",
+    "coords": [
+      114.09,
+      33.58
+    ],
+    "summary": "颍川召陵，齐桓公率诸侯伐楚，与楚使屈完盟于召陵。",
+    "eraRoles": [
+      {
+        "era": "spring-autumn",
+        "label": "齐楚召陵之盟处"
+      }
+    ]
+  },
+  {
+    "id": "kuiqiu",
+    "name": "葵丘",
+    "modernName": "今河南民权县东北",
+    "aliases": [],
+    "region": "中原",
+    "kind": "city",
+    "coords": [
+      115.2,
+      34.72
+    ],
+    "summary": "宋地。齐桓公会诸侯于葵丘，周襄王使宰孔赐胙。",
+    "eraRoles": [
+      {
+        "era": "spring-autumn",
+        "label": "齐桓公葵丘之会处"
+      }
+    ]
+  },
+  {
+    "id": "yao-shan",
+    "name": "崤山",
+    "modernName": "今河南三门峡市陕州区至洛宁西北的崤函古道",
+    "aliases": [
+      "殽",
+      "崤"
+    ],
+    "region": "中原",
+    "kind": "battlefield",
+    "coords": [
+      111.55,
+      34.45
+    ],
+    "summary": "秦晋崤之战处，崤有二陵，晋军伏击秦师于此。",
+    "eraRoles": [
+      {
+        "era": "spring-autumn",
+        "label": "秦晋崤之战战场"
+      }
+    ]
+  },
+  {
+    "id": "yanling",
+    "name": "鄢陵",
+    "modernName": "今河南许昌市鄢陵县",
+    "aliases": [],
+    "region": "中原",
+    "kind": "battlefield",
+    "coords": [
+      114.19,
+      34.1
+    ],
+    "summary": "郑地鄢陵，晋楚鄢陵之战处。",
+    "eraRoles": [
+      {
+        "era": "spring-autumn",
+        "label": "晋楚鄢陵之战战场"
+      }
+    ]
+  },
+  {
+    "id": "xinzheng",
+    "name": "新郑",
+    "modernName": "今河南新郑市",
+    "aliases": [
+      "郑韩故城",
+      "郑都"
+    ],
+    "region": "中原",
+    "kind": "capital",
+    "coords": [
+      113.74,
+      34.4
+    ],
+    "summary": "郑国都城；战国时韩灭郑后迁都于此，故称郑韩故城。",
+    "eraRoles": [
+      {
+        "era": "spring-autumn",
+        "label": "郑国都城"
+      },
+      {
+        "era": "warring-states",
+        "label": "韩国都城"
+      }
+    ]
+  },
+  {
+    "id": "suizhou",
+    "name": "随",
+    "modernName": "今湖北随州市",
+    "aliases": [
+      "随国"
+    ],
+    "region": "荆楚",
+    "kind": "city",
+    "coords": [
+      113.38,
+      31.69
+    ],
+    "summary": "汉东随国，楚武王多次伐随。",
+    "eraRoles": [
+      {
+        "era": "spring-autumn",
+        "label": "汉东随国都城"
+      }
+    ]
+  },
+  {
+    "id": "hanyuan",
+    "name": "韩原",
+    "modernName": "今山西河津、万荣之间",
+    "aliases": [],
+    "region": "河东",
+    "kind": "battlefield",
+    "coords": [
+      110.75,
+      35.4
+    ],
+    "summary": "秦晋韩原之战处，晋惠公兵败被俘。",
+    "eraRoles": [
+      {
+        "era": "spring-autumn",
+        "label": "秦晋韩原之战战场"
+      }
+    ]
+  },
+  {
+    "id": "hongshui",
+    "name": "泓水",
+    "modernName": "今河南柘城县西北",
+    "aliases": [
+      "泓"
+    ],
+    "region": "中原",
+    "kind": "battlefield",
+    "coords": [
+      115.3,
+      34.1
+    ],
+    "summary": "宋楚泓水之战处，宋襄公不击半渡而败。",
+    "eraRoles": [
+      {
+        "era": "spring-autumn",
+        "label": "宋楚泓水之战战场"
+      }
+    ]
+  },
+  {
+    "id": "zuili",
+    "name": "槜李",
+    "modernName": "今浙江嘉兴市西南",
+    "aliases": [
+      "醉李"
+    ],
+    "region": "江南",
+    "kind": "battlefield",
+    "coords": [
+      120.75,
+      30.75
+    ],
+    "summary": "吴越槜李之战处，越王勾践败吴师。",
+    "eraRoles": [
+      {
+        "era": "spring-autumn",
+        "label": "吴越槜李之战战场"
+      }
+    ]
+  },
+  {
+    "id": "ke-zhi",
+    "name": "柯",
+    "modernName": "今山东阳谷县东",
+    "aliases": [],
+    "region": "齐鲁",
+    "kind": "battlefield",
+    "coords": [
+      115.85,
+      36.1
+    ],
+    "summary": "齐地柯邑，齐鲁柯之盟处。",
+    "eraRoles": [
+      {
+        "era": "spring-autumn",
+        "label": "齐鲁柯之盟处"
+      }
+    ]
+  },
+  {
+    "id": "dazexiang",
+    "name": "大泽乡",
+    "modernName": "今安徽宿州东南",
+    "aliases": [],
+    "region": "江淮",
+    "kind": "battlefield",
+    "coords": [
+      117,
+      33.6
+    ],
+    "summary": "秦末陈胜、吴广揭竿起义处。",
+    "eraRoles": [
+      {
+        "era": "qin",
+        "label": "陈胜吴广起义处"
+      }
+    ]
+  },
+  {
+    "id": "wusun",
+    "name": "乌孙",
+    "modernName": "今新疆伊犁河谷至伊塞克湖一带",
+    "aliases": [],
+    "region": "西域",
+    "kind": "region",
+    "coords": [
+      81.3,
+      43.7
+    ],
+    "summary": "汉代西域乌孙国，汉以细君、解忧公主和亲乌孙。",
+    "eraRoles": [
+      {
+        "era": "western-han",
+        "label": "乌孙国地，汉和亲公主出嫁处"
+      }
+    ]
+  },
+  {
+    "id": "wancheng",
+    "name": "宛城",
+    "modernName": "今河南南阳市",
+    "aliases": [
+      "宛",
+      "南阳"
+    ],
+    "region": "中原",
+    "kind": "city",
+    "coords": [
+      112.53,
+      33
+    ],
+    "summary": "南阳郡治宛，东汉末曹操征张绣的宛城之战处。",
+    "eraRoles": [
+      {
+        "era": "eastern-han",
+        "label": "南阳郡治，宛城之战处"
+      }
+    ]
+  },
+  {
+    "id": "xiaoyaojin",
+    "name": "逍遥津",
+    "modernName": "今安徽合肥旧城东北逍遥津",
+    "aliases": [],
+    "region": "江淮",
+    "kind": "battlefield",
+    "coords": [
+      117.3,
+      31.86
+    ],
+    "summary": "合肥城东津渡，张辽袭破孙权的逍遥津之战处。",
+    "eraRoles": [
+      {
+        "era": "eastern-han",
+        "label": "逍遥津之战战场"
+      }
+    ]
+  },
+  {
+    "id": "xuxia",
+    "name": "许下",
+    "modernName": "今河南许昌市",
+    "aliases": [
+      "许县",
+      "许昌"
+    ],
+    "region": "中原",
+    "kind": "city",
+    "coords": [
+      113.85,
+      34.04
+    ],
+    "summary": "东汉许县，曹操迎献帝都许、兴屯田；曹魏黄初二年改名许昌。",
+    "eraRoles": [
+      {
+        "era": "eastern-han",
+        "label": "献帝都许与曹魏屯田所在"
+      },
+      {
+        "era": "three-kingdoms",
+        "label": "曹魏许昌"
+      }
+    ]
+  },
+  {
+    "id": "mayi",
+    "name": "马邑",
+    "modernName": "今山西朔州市",
+    "aliases": [],
+    "region": "塞北",
+    "kind": "city",
+    "coords": [
+      112.43,
+      39.33
+    ],
+    "summary": "汉马邑县，元光二年汉伏兵马邑之谋处。",
+    "eraRoles": [
+      {
+        "era": "western-han",
+        "label": "马邑之谋处"
+      }
+    ]
+  },
+  {
+    "id": "xiangguo",
+    "name": "襄国",
+    "modernName": "今河北邢台市",
+    "aliases": [],
+    "region": "燕赵",
+    "kind": "capital",
+    "coords": [
+      114.5,
+      37.07
+    ],
+    "summary": "石勒据襄国建后赵，为后赵都城；后赵末年迁邺。",
+    "eraRoles": [
+      {
+        "era": "eastern-jin",
+        "label": "后赵都城"
+      }
+    ]
+  },
+  {
+    "id": "longcheng",
+    "name": "龙城",
+    "modernName": "今辽宁朝阳市",
+    "aliases": [
+      "和龙"
+    ],
+    "region": "辽东",
+    "kind": "capital",
+    "coords": [
+      120.45,
+      41.57
+    ],
+    "summary": "前燕慕容皝建都龙城，后燕、北燕相继都之，即三燕都城和龙。",
+    "eraRoles": [
+      {
+        "era": "eastern-jin",
+        "label": "前燕都城"
+      }
+    ]
+  },
+  {
+    "id": "canhepo",
+    "name": "参合陂",
+    "modernName": "今内蒙古凉城东北",
+    "aliases": [],
+    "region": "塞北",
+    "kind": "battlefield",
+    "coords": [
+      112.6,
+      40.5
+    ],
+    "summary": "北魏拓跋珪大败后燕慕容宝的参合陂之战处。",
+    "eraRoles": [
+      {
+        "era": "eastern-jin",
+        "label": "参合陂之战战场"
+      }
+    ]
+  },
+  {
+    "id": "shayuan",
+    "name": "沙苑",
+    "modernName": "今陕西大荔南",
+    "aliases": [],
+    "region": "关中",
+    "kind": "battlefield",
+    "coords": [
+      109.94,
+      34.79
+    ],
+    "summary": "西魏宇文泰以少胜多、大败东魏高欢的沙苑之战处。",
+    "eraRoles": [
+      {
+        "era": "northern-southern",
+        "label": "沙苑之战战场"
+      }
+    ]
+  },
+  {
+    "id": "yubi",
+    "name": "玉壁",
+    "modernName": "今山西稷山西南",
+    "aliases": [],
+    "region": "河东",
+    "kind": "battlefield",
+    "coords": [
+      110.98,
+      35.6
+    ],
+    "summary": "西魏玉壁城，韦孝宽据守，高欢攻城不克而退。",
+    "eraRoles": [
+      {
+        "era": "northern-southern",
+        "label": "玉壁之战战场"
+      }
+    ]
+  },
+  {
+    "id": "renshou-gong",
+    "name": "仁寿宫",
+    "modernName": "今陕西麟游县",
+    "aliases": [],
+    "region": "关中",
+    "kind": "city",
+    "coords": [
+      107.79,
+      34.68
+    ],
+    "summary": "隋文帝离宫仁寿宫，仁寿四年宫变，文帝崩于此。",
+    "eraRoles": [
+      {
+        "era": "sui",
+        "label": "隋离宫，仁寿宫变处"
+      }
+    ]
+  },
+  {
+    "id": "zhongli",
+    "name": "钟离",
+    "modernName": "今安徽凤阳东北",
+    "aliases": [
+      "钟离郡"
+    ],
+    "region": "江淮",
+    "kind": "battlefield",
+    "coords": [
+      117.56,
+      32.87
+    ],
+    "summary": "淮上钟离城，梁天监六年钟离之战梁军大破魏军。",
+    "eraRoles": [
+      {
+        "era": "northern-southern",
+        "label": "钟离之战战场"
+      }
+    ]
+  },
+  {
+    "id": "woye-zhen",
+    "name": "沃野镇",
+    "modernName": "今内蒙古五原北",
+    "aliases": [],
+    "region": "塞北",
+    "kind": "city",
+    "coords": [
+      108.5,
+      41.1
+    ],
+    "summary": "北魏六镇之一，正光五年沃野镇民破六韩拔陵起兵，六镇之乱始此。",
+    "eraRoles": [
+      {
+        "era": "northern-southern",
+        "label": "北魏六镇之一，六镇之乱首发起处"
+      }
+    ]
+  },
+  {
+    "id": "shengle",
+    "name": "盛乐",
+    "modernName": "今内蒙古和林格尔县北",
+    "aliases": [],
+    "region": "塞北",
+    "kind": "capital",
+    "coords": [
+      111.82,
+      40.38
+    ],
+    "summary": "鲜卑拓跋氏代国与北魏早期都城，登国元年拓跋珪即代王位于此。",
+    "eraRoles": [
+      {
+        "era": "eastern-jin",
+        "label": "北魏早期都城"
+      }
+    ]
+  },
+  {
+    "id": "tingzhou",
+    "name": "庭州",
+    "modernName": "今新疆吉木萨尔县北（北庭故城）",
+    "aliases": [
+      "北庭"
+    ],
+    "region": "西域",
+    "kind": "city",
+    "coords": [
+      89.18,
+      44
+    ],
+    "summary": "唐庭州，长安二年置北庭都护府于此。",
+    "eraRoles": [
+      {
+        "era": "tang",
+        "label": "北庭都护府治所"
+      }
+    ]
+  },
+  {
+    "id": "dafeichuan",
+    "name": "大非川",
+    "modernName": "今青海西南部一带",
+    "aliases": [],
+    "region": "青藏高原",
+    "kind": "battlefield",
+    "coords": [
+      100.5,
+      36.2
+    ],
+    "summary": "唐蕃大非川之战处，唐军大败。",
+    "eraRoles": [
+      {
+        "era": "tang",
+        "label": "大非川之战战场"
+      }
+    ]
+  },
+  {
+    "id": "luzhou",
+    "name": "潞州",
+    "modernName": "今山西长治市",
+    "aliases": [
+      "上党"
+    ],
+    "region": "上党",
+    "kind": "city",
+    "coords": [
+      113.12,
+      36.2
+    ],
+    "summary": "唐昭义军潞州，后梁筑夹寨围攻，李存勖破夹寨。",
+    "eraRoles": [
+      {
+        "era": "wudai",
+        "label": "后梁潞州夹寨之战处"
+      }
+    ]
+  },
+  {
+    "id": "baixiang",
+    "name": "柏乡",
+    "modernName": "今河北柏乡县",
+    "aliases": [],
+    "region": "燕赵",
+    "kind": "battlefield",
+    "coords": [
+      114.69,
+      37.49
+    ],
+    "summary": "后梁与晋王李存勖柏乡之战处。",
+    "eraRoles": [
+      {
+        "era": "wudai",
+        "label": "柏乡之战战场"
+      }
+    ]
+  },
+  {
+    "id": "weizhou",
+    "name": "魏州",
+    "modernName": "今河北大名县东北",
+    "aliases": [
+      "魏博",
+      "大名"
+    ],
+    "region": "燕赵",
+    "kind": "city",
+    "coords": [
+      115.15,
+      36.29
+    ],
+    "summary": "唐魏博节度使治所，后梁末帝时魏博兵变归晋。",
+    "eraRoles": [
+      {
+        "era": "wudai",
+        "label": "魏博节度使治所"
+      }
+    ]
+  },
+  {
+    "id": "jianzhou-fujian",
+    "name": "建州",
+    "modernName": "今福建建瓯市",
+    "aliases": [],
+    "region": "东南",
+    "kind": "city",
+    "coords": [
+      118.32,
+      27.03
+    ],
+    "summary": "闽国王延政据建州称帝，南唐保大三年灭闽。",
+    "eraRoles": [
+      {
+        "era": "wudai",
+        "label": "王延政殷国都城，南唐灭闽处"
+      }
+    ]
+  },
+  {
+    "id": "waqiaoguan",
+    "name": "瓦桥关",
+    "modernName": "今河北雄县",
+    "aliases": [],
+    "region": "燕赵",
+    "kind": "pass",
+    "coords": [
+      116.11,
+      38.99
+    ],
+    "summary": "后周显德六年周世宗北伐收复瓦桥关，置雄州。",
+    "eraRoles": [
+      {
+        "era": "wudai",
+        "label": "周世宗北伐收复处"
+      }
+    ]
+  },
+  {
+    "id": "qigouguan",
+    "name": "岐沟关",
+    "modernName": "今河北涿州市",
+    "aliases": [],
+    "region": "燕蓟",
+    "kind": "battlefield",
+    "coords": [
+      115.98,
+      39.49
+    ],
+    "summary": "宋雍熙三年北伐，曹彬败于岐沟关。",
+    "eraRoles": [
+      {
+        "era": "liao",
+        "label": "岐沟关之战战场"
+      }
+    ]
+  },
+  {
+    "id": "gaoping",
+    "name": "高平",
+    "modernName": "今山西高平市",
+    "aliases": [],
+    "region": "上党",
+    "kind": "city",
+    "coords": [
+      112.92,
+      35.8
+    ],
+    "summary": "后周显德元年高平之战，周世宗亲征大败北汉。",
+    "eraRoles": [
+      {
+        "era": "wudai",
+        "label": "高平之战战场"
+      }
+    ]
+  },
+  {
+    "id": "chanzhou",
+    "name": "澶州",
+    "modernName": "今河南濮阳市",
+    "aliases": [
+      "澶渊"
+    ],
+    "region": "中原",
+    "kind": "city",
+    "coords": [
+      115.03,
+      35.76
+    ],
+    "summary": "北宋澶州，景德元年辽军南下，真宗亲征至此与辽会盟。",
+    "eraRoles": [
+      {
+        "era": "song",
+        "label": "澶渊之盟处"
+      }
+    ]
+  },
+  {
+    "id": "caishi",
+    "name": "采石",
+    "modernName": "今安徽马鞍山市采石矶",
+    "aliases": [
+      "东采石"
+    ],
+    "region": "江南",
+    "kind": "battlefield",
+    "coords": [
+      118.5,
+      31.68
+    ],
+    "summary": "绍兴三十一年虞允文督师大败金帝完颜亮于采石。",
+    "eraRoles": [
+      {
+        "era": "song",
+        "label": "采石之战战场"
+      }
+    ]
+  },
+  {
+    "id": "sanfengshan",
+    "name": "三峰山",
+    "modernName": "今河南禹州市东南三峰山",
+    "aliases": [
+      "钧州三峰山"
+    ],
+    "region": "中原",
+    "kind": "battlefield",
+    "coords": [
+      113.6,
+      34.05
+    ],
+    "summary": "蒙古拖雷军于金正大八年大败金军于钧州三峰山。",
+    "eraRoles": [
+      {
+        "era": "song",
+        "label": "三峰山之战战场"
+      }
+    ]
+  },
+  {
+    "id": "caizhou",
+    "name": "蔡州",
+    "modernName": "今河南汝南县",
+    "aliases": [
+      "汝南"
+    ],
+    "region": "中原",
+    "kind": "city",
+    "coords": [
+      114.36,
+      33
+    ],
+    "summary": "唐淮西镇治所蔡州，元和十二年李愬雪夜入蔡州；金末哀宗迁都于此，天兴三年城破金亡。",
+    "eraRoles": [
+      {
+        "era": "tang",
+        "label": "淮西镇治所"
+      },
+      {
+        "era": "song",
+        "label": "金末行都，蔡州之战金亡处"
+      }
+    ]
+  },
+  {
+    "id": "diaoyucheng",
+    "name": "钓鱼城",
+    "modernName": "今重庆市合川区钓鱼城",
+    "aliases": [
+      "钓鱼山",
+      "合州"
+    ],
+    "region": "巴蜀",
+    "kind": "battlefield",
+    "coords": [
+      106.32,
+      30.01
+    ],
+    "summary": "南宋四川合州钓鱼城，开庆元年蒙哥汗围攻，崩于钓鱼山。",
+    "eraRoles": [
+      {
+        "era": "song",
+        "label": "钓鱼城之战战场"
+      }
+    ]
+  },
+  {
+    "id": "yingzhou",
+    "name": "颍州",
+    "modernName": "今安徽阜阳市",
+    "aliases": [
+      "顺昌"
+    ],
+    "region": "江淮",
+    "kind": "city",
+    "coords": [
+      115.81,
+      32.89
+    ],
+    "summary": "北宋颍州，绍兴十年刘锜顺昌之战大败金兀术；元末至正十一年刘福通红巾起义起于颍州。",
+    "eraRoles": [
+      {
+        "era": "song",
+        "label": "顺昌之战处"
+      },
+      {
+        "era": "yuan",
+        "label": "红巾起义首起处"
+      }
+    ]
+  },
+  {
+    "id": "hetuala",
+    "name": "赫图阿拉",
+    "modernName": "今辽宁新宾满族自治县",
+    "aliases": [
+      "兴京"
+    ],
+    "region": "辽东",
+    "kind": "capital",
+    "coords": [
+      125.04,
+      41.73
+    ],
+    "summary": "努尔哈赤所建后金第一座都城，八旗定制于此。",
+    "eraRoles": [
+      {
+        "era": "ming",
+        "label": "后金都城，八旗定制处"
+      }
+    ]
+  },
+  {
+    "id": "aomen",
+    "name": "澳门",
+    "modernName": "今澳门特别行政区",
+    "aliases": [
+      "濠镜",
+      "望厦"
+    ],
+    "region": "岭南",
+    "kind": "city",
+    "coords": [
+      113.54,
+      22.2
+    ],
+    "summary": "清道光二十四年中美在澳门望厦村签订《望厦条约》。",
+    "eraRoles": [
+      {
+        "era": "qing",
+        "label": "《望厦条约》签订处"
+      }
+    ]
+  },
+  {
+    "id": "aihui",
+    "name": "瑷珲",
+    "modernName": "今黑龙江黑河市瑷珲区",
+    "aliases": [
+      "爱珲",
+      "黑龙江城"
+    ],
+    "region": "东北",
+    "kind": "city",
+    "coords": [
+      127.45,
+      50.25
+    ],
+    "summary": "清黑龙江将军驻地，咸丰八年中俄签订《瑷珲条约》处。",
+    "eraRoles": [
+      {
+        "era": "qing",
+        "label": "黑龙江将军驻地，《瑷珲条约》签订处"
+      }
+    ]
+  },
+  {
+    "id": "yaksa",
+    "name": "雅克萨",
+    "modernName": "今俄罗斯阿尔巴津诺（黑龙江北岸，漠河对面）",
+    "aliases": [
+      "阿尔巴津"
+    ],
+    "region": "东北",
+    "kind": "battlefield",
+    "coords": [
+      123.5,
+      53.4
+    ],
+    "summary": "康熙二十四年、二十五年清军两次围攻俄军据点雅克萨处。",
+    "eraRoles": [
+      {
+        "era": "qing",
+        "label": "雅克萨之战战场"
+      }
+    ]
+  },
+  {
+    "id": "chuhedian",
+    "name": "出河店",
+    "modernName": "今黑龙江肇源县境",
+    "aliases": [],
+    "region": "东北",
+    "kind": "battlefield",
+    "coords": [
+      125.1,
+      45.5
+    ],
+    "summary": "辽天庆四年阿骨打大败辽军的出河店之战处。",
+    "eraRoles": [
+      {
+        "era": "liao",
+        "label": "出河店之战战场"
+      }
+    ]
+  },
+  {
+    "id": "yehuling",
+    "name": "野狐岭",
+    "modernName": "今河北张家口张北县境",
+    "aliases": [],
+    "region": "塞北",
+    "kind": "battlefield",
+    "coords": [
+      114.7,
+      41
+    ],
+    "summary": "金大安三年成吉思汗大败金军的野狐岭之战处。",
+    "eraRoles": [
+      {
+        "era": "song",
+        "label": "野狐岭之战战场"
+      }
+    ]
+  },
+  {
+    "id": "heshangyuan",
+    "name": "和尚原",
+    "modernName": "今陕西宝鸡西南",
+    "aliases": [],
+    "region": "关中",
+    "kind": "battlefield",
+    "coords": [
+      107,
+      34.3
+    ],
+    "summary": "南宋绍兴元年吴玠据和尚原大败金军处。",
+    "eraRoles": [
+      {
+        "era": "song",
+        "label": "和尚原之战战场"
+      }
+    ]
+  },
+  {
+    "id": "xianrenguan",
+    "name": "仙人关",
+    "modernName": "今陕西凤县与甘肃徽县之间",
+    "aliases": [],
+    "region": "关中",
+    "kind": "pass",
+    "coords": [
+      106.5,
+      33.9
+    ],
+    "summary": "南宋绍兴四年吴玠兄弟大败金军的仙人关之战处。",
+    "eraRoles": [
+      {
+        "era": "song",
+        "label": "仙人关之战战场"
+      }
+    ]
+  },
+  {
+    "id": "fuping",
+    "name": "富平",
+    "modernName": "今陕西富平县",
+    "aliases": [],
+    "region": "关中",
+    "kind": "battlefield",
+    "coords": [
+      109.18,
+      34.75
+    ],
+    "summary": "南宋建炎四年金军大败宋军的富平之战处。",
+    "eraRoles": [
+      {
+        "era": "song",
+        "label": "富平之战战场"
+      }
+    ]
+  },
+  {
+    "id": "yancheng",
+    "name": "郾城",
+    "modernName": "今河南漯河市郾城区",
+    "aliases": [],
+    "region": "中原",
+    "kind": "battlefield",
+    "coords": [
+      114,
+      33.58
+    ],
+    "summary": "绍兴十年岳飞大败金军的郾城之战处。",
+    "eraRoles": [
+      {
+        "era": "song",
+        "label": "郾城之战战场"
+      }
+    ]
+  },
+  {
+    "id": "fuli",
+    "name": "符离",
+    "modernName": "今安徽宿州市埇桥区",
+    "aliases": [],
+    "region": "江淮",
+    "kind": "battlefield",
+    "coords": [
+      116.98,
+      33.63
+    ],
+    "summary": "南宋隆兴元年北伐军败于符离处。",
+    "eraRoles": [
+      {
+        "era": "song",
+        "label": "符离之战战场"
+      }
+    ]
+  },
+  {
+    "id": "dingjiazhou",
+    "name": "丁家洲",
+    "modernName": "今安徽铜陵市义安区丁家洲",
+    "aliases": [],
+    "region": "江南",
+    "kind": "battlefield",
+    "coords": [
+      117.8,
+      30.9
+    ],
+    "summary": "南宋德祐元年贾似道率师迎战元军，败于丁家洲。",
+    "eraRoles": [
+      {
+        "era": "song",
+        "label": "丁家洲之战战场"
+      }
+    ]
+  },
+  {
+    "id": "dengzhou",
+    "name": "登州",
+    "modernName": "今山东蓬莱市",
+    "aliases": [],
+    "region": "齐鲁",
+    "kind": "city",
+    "coords": [
+      120.75,
+      37.8
+    ],
+    "summary": "北宋登州，与高丽通使的海上往来门户。",
+    "eraRoles": [
+      {
+        "era": "song",
+        "label": "宋丽通使的北方港口"
+      }
+    ]
+  },
+  {
+    "id": "ehusi",
+    "name": "鹅湖寺",
+    "modernName": "今江西铅山县鹅湖",
+    "aliases": [],
+    "region": "江南",
+    "kind": "city",
+    "coords": [
+      117.7,
+      28.3
+    ],
+    "summary": "宋淳熙二年朱熹、陆九渊等鹅湖之会所在。",
+    "eraRoles": [
+      {
+        "era": "song",
+        "label": "鹅湖之会处"
+      }
+    ]
+  },
+  {
+    "id": "shangdu-yuan",
+    "name": "上都",
+    "modernName": "今内蒙古锡林郭勒盟正蓝旗境内（元上都遗址）",
+    "aliases": [
+      "开平"
+    ],
+    "region": "塞北",
+    "kind": "capital",
+    "coords": [
+      116.18,
+      42.36
+    ],
+    "summary": "元朝夏都，皇帝岁岁巡幸；元顺帝即位于此。",
+    "eraRoles": [
+      {
+        "era": "yuan",
+        "label": "元朝夏都"
+      }
+    ]
+  },
+  {
+    "id": "yemili",
+    "name": "叶密立",
+    "modernName": "今新疆塔城地区额敏县一带",
+    "aliases": [],
+    "region": "西域",
+    "kind": "capital",
+    "coords": [
+      93.87,
+      46.52
+    ],
+    "summary": "西辽耶律大石在此称帝建国。",
+    "eraRoles": [
+      {
+        "era": "song",
+        "label": "西辽耶律大石建号处"
+      }
+    ]
+  },
+  {
+    "id": "longchang",
+    "name": "龙场驿",
+    "modernName": "今贵州修文县龙场镇",
+    "aliases": [],
+    "region": "西南",
+    "kind": "city",
+    "coords": [
+      106.6,
+      26.84
+    ],
+    "summary": "明贵州宣慰司龙场驿，正德三年王阳明谪居于此悟道。",
+    "eraRoles": [
+      {
+        "era": "ming",
+        "label": "王阳明龙场悟道处"
+      }
+    ]
+  },
+  {
+    "id": "bozhou",
+    "name": "播州",
+    "modernName": "今贵州遵义市",
+    "aliases": [
+      "遵义"
+    ],
+    "region": "西南",
+    "kind": "city",
+    "coords": [
+      106.93,
+      27.73
+    ],
+    "summary": "明播州宣慰司杨氏世居，万历二十八年李化龙分八路进讨，克海龙囤，杨应龙自缢，播州平。",
+    "eraRoles": [
+      {
+        "era": "ming",
+        "label": "播州杨氏土司，播州之乱处"
+      }
+    ]
+  },
+  {
+    "id": "songshan-jinzhou",
+    "name": "松山",
+    "modernName": "今辽宁锦州市松山新区",
+    "aliases": [],
+    "region": "辽东",
+    "kind": "battlefield",
+    "coords": [
+      121.13,
+      41.05
+    ],
+    "summary": "明崇祯十四年至十五年松锦之战，清军破松山，洪承畴被俘。",
+    "eraRoles": [
+      {
+        "era": "ming",
+        "label": "松锦之战战场"
+      }
+    ]
+  },
+  {
+    "id": "weihai",
+    "name": "威海卫",
+    "modernName": "今山东威海市",
+    "aliases": [],
+    "region": "齐鲁",
+    "kind": "city",
+    "coords": [
+      122.12,
+      37.51
+    ],
+    "summary": "清北洋水师基地，光绪十四年成军。",
+    "eraRoles": [
+      {
+        "era": "qing",
+        "label": "北洋水师基地"
+      }
+    ]
+  },
+  {
+    "id": "jiaozhouwan",
+    "name": "胶州湾",
+    "modernName": "今山东青岛市胶州湾",
+    "aliases": [
+      "青岛"
+    ],
+    "region": "齐鲁",
+    "kind": "region",
+    "coords": [
+      120.3,
+      36.08
+    ],
+    "summary": "光绪二十三年德国以巨野教案为借口强租胶州湾，列强随之竞相租借。",
+    "eraRoles": [
+      {
+        "era": "qing",
+        "label": "德国强租胶州湾处"
+      }
+    ]
+  },
+  {
+    "id": "rehe",
+    "name": "热河",
+    "modernName": "今河北承德市",
+    "aliases": [
+      "承德",
+      "避暑山庄"
+    ],
+    "region": "塞北",
+    "kind": "city",
+    "coords": [
+      117.96,
+      40.95
+    ],
+    "summary": "清帝避暑山庄所在，乾隆五十八年马戛尔尼使团在此觐见。",
+    "eraRoles": [
+      {
+        "era": "qing",
+        "label": "避暑山庄所在，马戛尔尼使团觐见处"
+      }
+    ]
+  },
+  {
+    "id": "duolun",
+    "name": "多伦诺尔",
+    "modernName": "今内蒙古多伦县",
+    "aliases": [],
+    "region": "塞北",
+    "kind": "region",
+    "coords": [
+      116.49,
+      42.2
+    ],
+    "summary": "康熙三十年康熙帝与喀尔喀蒙古诸部会盟处。",
+    "eraRoles": [
+      {
+        "era": "qing",
+        "label": "多伦会盟处"
+      }
+    ]
+  },
+  {
+    "id": "taierzhuang",
+    "name": "台儿庄",
+    "modernName": "今山东枣庄市台儿庄区",
+    "aliases": [],
+    "region": "齐鲁",
+    "kind": "battlefield",
+    "coords": [
+      117.73,
+      34.56
+    ],
+    "summary": "1938 年台儿庄战役，中国军队大败日军。",
+    "eraRoles": [
+      {
+        "era": "minguo",
+        "label": "台儿庄战役战场"
+      }
+    ]
+  },
+  {
+    "id": "huliubei",
+    "name": "胡柳陂",
+    "modernName": "今河南濮阳市东南",
+    "aliases": [],
+    "region": "中原",
+    "kind": "battlefield",
+    "coords": [
+      115.1,
+      35.6
+    ],
+    "summary": "后梁贞明四年晋王李存勖与后梁军胡柳陂之战处。",
+    "eraRoles": [
+      {
+        "era": "wudai",
+        "label": "胡柳陂之战战场"
+      }
+    ]
+  },
+  {
+    "id": "yangcheng-baituan",
+    "name": "阳城",
+    "modernName": "今河北保定市清苑区一带（白团卫村）",
+    "aliases": [
+      "白团卫村"
+    ],
+    "region": "燕赵",
+    "kind": "battlefield",
+    "coords": [
+      115.5,
+      38.75
+    ],
+    "summary": "后晋开运二年晋军白团卫村之战大败契丹处。",
+    "eraRoles": [
+      {
+        "era": "wudai",
+        "label": "白团卫村之战战场"
+      }
     ]
   }
 ]

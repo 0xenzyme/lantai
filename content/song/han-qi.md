@@ -61,6 +61,7 @@ experiences:
       - work: 宋史
         part: 卷三百一十二·列传第七十一·韩琦
         kind: classic
+    personalActivity: true
   - id: qingli-songxia-zhanzheng
     label: 帅陕西与范仲淹共御西夏，军中谣传韩范威名破敌胆
     yearAccuracy: unknown
@@ -98,6 +99,7 @@ experiences:
       - work: 宋史
         part: 卷三百一十二·列传第七十一·韩琦
         kind: classic
+    personalActivity: true
   - id: xining-zhengxinfa
     label: 熙宁极陈青苗法之弊不合安石，出判大名府相州薨谥忠献
     year: 1070

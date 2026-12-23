@@ -36,6 +36,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
   - id: banished-to-wei
     label: 晋国将他放逐到卫国
     year: -608

@@ -56,6 +56,7 @@ experiences:
       - work: 史記
         part: 齊太公世家
         kind: classic
+    personalActivity: true
   - id: explains-harmony-and-agreement
     label: 以调羹为例向景公解释和与同
     year: -522
@@ -65,6 +66,7 @@ experiences:
       - work: 春秋左傳正義
         part: 昭公二十年
         kind: classic
+    personalActivity: true
   - id: advises-against-comet-rite
     label: 劝齐景公停止为彗星祈禳
     year: -516
@@ -74,6 +76,7 @@ experiences:
       - work: 春秋左傳正義
         part: 昭公二十有六年
         kind: classic
+    personalActivity: true
   - id: redeems-yue-shifu
     label: 赎越石父，后以上客礼相待
     yearAccuracy: unknown

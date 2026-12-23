@@ -66,6 +66,7 @@ experiences:
       - work: 新唐書
         part: 卷126·張九齡傳
         kind: classic
+    personalActivity: true
   - id: zhangjiuling-xiang
     label: 起复入相，迁中书令兼修国史
     year: 733
@@ -78,6 +79,7 @@ experiences:
       - work: 舊唐書
         part: 卷8·玄宗本紀上
         kind: classic
+    personalActivity: true
   - id: zhangjiuling-baxiang
     label: 力谏牛仙客与安禄山事，迁右丞相罢政
     year: 736
@@ -90,6 +92,7 @@ experiences:
       - work: 新唐書
         part: 卷126·張九齡傳
         kind: classic
+    personalActivity: true
   - id: zhangjiuling-jingzhou
     label: 坐荐周子谅贬荆州长史，后归乡病卒
     year: 737

@@ -36,6 +36,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷22
         kind: classic
+    personalActivity: true
   - id: sunshuao-bizhan
     label: 邲战前谏止
     year: -597

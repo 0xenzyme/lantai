@@ -45,6 +45,7 @@ experiences:
       - work: 滇考
         part: 卷上
         kind: classic
+    personalActivity: true
   - id: zhu-nongzhigao-hanshou
     label: 诛侬智高，函首送京师
     year: 1053
@@ -62,6 +63,7 @@ experiences:
       - work: 续资治通鉴
         part: 卷五十五·宋纪五十五
         kind: classic
+    personalActivity: true
   - id: tao-yang-yunxian
     label: 命高智升讨杨允贤
     year: 1063
@@ -72,6 +74,7 @@ experiences:
       - work: 南诏野史
         part: 大理国
         kind: classic
+    personalActivity: true
   - id: shanwei-wei-seng
     label: 禅位为僧，传子廉义
     year: 1075

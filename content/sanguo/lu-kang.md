@@ -70,6 +70,7 @@ experiences:
         part: 卷七十四
         note: 正始六年抗为建武校尉，代领逊众，注明公元二四五年。
         kind: classic
+    personalActivity: true
   - id: du-xi-ling
     label: 都督西陵
     year: 259
@@ -81,6 +82,7 @@ experiences:
         part: 吴书·陆逊传
         note: 永安二年都督西陵，并注259年。
         kind: classic
+    personalActivity: true
   - id: zhi-le-xiang
     label: 都督诸军治乐乡
     year: 270
@@ -96,6 +98,7 @@ experiences:
         part: 卷七十九
         note: 泰始六年夏四月治乐乡，注明西元二七零年。
         kind: classic
+    personalActivity: true
   - id: ping-xi-ling
     label: 围西陵诛步阐
     year: 272
@@ -111,6 +114,7 @@ experiences:
         part: 吴书·三嗣主传
         note: 凤皇元年秋八月围取步阐，并注272年。
         kind: classic
+    personalActivity: true
   - id: da-si-ma
     label: 拜大司马、荆州牧
     year: 273
@@ -129,6 +133,7 @@ experiences:
         part: 卷八十
         note: 泰始九年为大司马、荆州牧，注明公元二七三年。
         kind: classic
+    personalActivity: true
 ---
 
 陆抗，字幼节，孙策外孙。陆逊卒时，抗年二十，拜建武校尉，领逊众五千人，送葬东还，诣都谢恩。孙权以杨竺所白逊二十事问抗，抗无所顾问，事事条答，权意渐解。赤乌九年，迁立节中郎将，与诸葛恪换屯柴桑。抗临去，更缮完城围，恪入屯，俨然若新。太元元年，就都治病。病差当还，权涕泣与别，谓曰：「吾前听用谗言，与汝父大义不笃，以此负汝。前后所问，一焚灭之，莫令人见也。」

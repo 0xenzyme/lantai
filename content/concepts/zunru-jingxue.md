@@ -16,6 +16,9 @@ proponents:
     role: 采行尊儒更化、兴太学等举措，使经学与朝廷选士相接
   - id: dong-zhongshu
     role: 在对策中论《春秋》大一统，并批评师异道、人异论使一统难持
+opponents:
+  - id: liu-xun
+    role: 汉宣帝不赞成纯任儒术，谓「汉家自有制度，本以霸王道杂之」，俗儒不达时宜、好是古非今，何足委任
 evolution:
   - era: 汉武帝时期
     year: -134
@@ -44,6 +47,9 @@ sources:
     kind: classic
   - work: 后汉书
     part: 章帝纪、灵帝纪、儒林传
+    kind: classic
+  - work: 汉书
+    part: 卷九·元帝纪
     kind: classic
 ---
 

@@ -41,6 +41,8 @@ relations:
   - source: zhong-yao
     target: zhong-hui
     type: kin
+events:
+  - wei-mie-shu-zhizhan
 dynasties:
   - three-kingdoms
   - northern-southern
@@ -49,6 +51,7 @@ views:
   - members
   - timeline
   - relations
+  - events
   - works
 defaultView: overview
 sources:

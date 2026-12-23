@@ -34,6 +34,7 @@ experiences:
       - work: 晋书
         part: 卷111·载记第十一·慕容暐
         kind: classic
+    personalActivity: true
   - id: murong-ping-shouhuo-juyi
     label: 苻廋以陕城降燕，评受贿沮议不图关右
     year: 368
@@ -47,6 +48,7 @@ experiences:
       - work: 晋书
         part: 卷111·载记第十一·慕容暐
         kind: classic
+    personalActivity: true
   - id: murong-ping-mou-sha-chui
     label: 与可足浑氏谋杀慕容垂，垂惧奔前秦
     year: 369
@@ -60,6 +62,7 @@ experiences:
       - work: 晋书
         part: 卷111·载记第十一·慕容暐
         kind: classic
+    personalActivity: true
   - id: murong-ping-luchuan-danqi-dun
     label: 潞川丧师单骑遁，奔高句丽被缚送苻坚
     year: 370

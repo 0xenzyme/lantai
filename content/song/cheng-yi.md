@@ -64,6 +64,7 @@ experiences:
       - work: 宋史
         part: 卷四百二十七·列传第一百八十六·道学一·程颐
         kind: classic
+    personalActivity: true
   - id: chongzheng-shuoshu
     label: 元祐元年司马光荐为崇政殿说书，日进规谏严正有古风
     year: 1086
@@ -74,6 +75,7 @@ experiences:
       - work: 宋史
         part: 卷四百二十七·列传第一百八十六·道学一·程颐
         kind: classic
+    personalActivity: true
   - id: shaosheng-bian
     label: 绍圣四年新党废元祐学术，贬涪州编管洛学立伪学之禁
     year: 1097
@@ -84,6 +86,7 @@ experiences:
       - work: 宋史
         part: 卷四百二十七·列传第一百八十六·道学一·程颐
         kind: classic
+    personalActivity: true
   - id: fang-gui
     label: 建中靖国初遇赦放还洛阳，晚岁著周易程氏传大成性理
     year: 1100
@@ -94,6 +97,7 @@ experiences:
       - work: 宋史
         part: 卷四百二十七·列传第一百八十六·道学一·程颐
         kind: classic
+    personalActivity: true
   - id: hong-yichuan
     label: 大观元年九月卒于洛阳私第享年七十五，门人尹焞张绎奔吊
     year: 1107

@@ -39,6 +39,7 @@ experiences:
       - work: 梁书
         part: 裴邃传
         kind: classic
+    personalActivity: true
   - id: pei-sui-beifa-shouyang
     label: 普通四年北伐寿阳
     year: 523
@@ -49,6 +50,7 @@ experiences:
       - work: 梁书
         part: 裴邃传
         kind: classic
+    personalActivity: true
 ---
 
 裴邃字渊明，河东闻喜人，魏襄州刺史裴绰之后。十岁能属文，善《左氏春秋》。齐建武中入萧遥昌府，后因东昏败乱，值寿阳刺史裴叔业以寿阳降魏，邃随众北徙。魏宣武帝雅重之，迁中书郎、魏郡太守；天监初自拔还梁，除庐江太守，拒破魏将吕颇五万之众，因而知名。五年征邵阳洲，邃密作没突舰，会淮水暴溢，遂破魏长桥，克羊石、霍丘诸城，以功封夷陵县子；后因论帝王功业遭诬，左迁始安太守，上书吕僧珍自比「三始」求边用，未至郡又拒宿预之寇。

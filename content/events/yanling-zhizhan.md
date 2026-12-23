@@ -13,6 +13,8 @@ yearAccuracy: exact
 yearNote: 《春秋·成公十六年》「甲午晦，晉侯及楚子、鄭伯戰於鄢陵。楚子、鄭師敗績」；《左傳》呂錡射共王中目；《史記·晉世家》厲公六年「射中楚共王目，楚兵敗於鄢陵」。成公十六年＝前575。
 place: 鄢陵（鄭地）
 placeNow: 今河南省许昌市鄢陵县（杜注：鄢陵，鄭地，今屬潁川郡）
+placeIds:
+  - yanling
 belligerents:
   - jin-guo
   - chu

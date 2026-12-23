@@ -124,6 +124,7 @@ experiences:
       - work: 續資治通鑑
         part: 卷八十三
         kind: classic
+    personalActivity: true
   - id: li-gefei-dangji
     label: 召为校书郎迁礼部员外郎提点京东刑狱，坐元祐党籍罢
     year: 1102

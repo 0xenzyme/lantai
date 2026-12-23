@@ -36,6 +36,7 @@ experiences:
       - work: 三国志
         part: 魏书·任城陈萧王传
         kind: classic
+    personalActivity: true
   - id: jianan23-daibei
     label: 北征代郡乌丸
     year: 218
@@ -46,6 +47,7 @@ experiences:
       - work: 三国志
         part: 魏书·任城陈萧王传
         kind: classic
+    personalActivity: true
   - id: huangchu4-zhaohui
     label: 黄初四年朝薨
     year: 223

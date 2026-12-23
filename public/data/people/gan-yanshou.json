@@ -176,7 +176,16 @@
           "part": "卷070·傅常郑甘陈段传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "乌孙",
+            "kind": "place",
+            "id": "wusun"
+          }
+        ]
+      }
     },
     {
       "id": "feng-yicheng",
@@ -232,5 +241,15 @@
       "text": "安远侯",
       "personId": "zheng-ji"
     }
-  ]
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "乌孙",
+        "kind": "place",
+        "id": "wusun",
+        "occurrence": 2
+      }
+    ]
+  }
 }

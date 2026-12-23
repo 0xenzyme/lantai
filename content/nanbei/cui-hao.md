@@ -46,6 +46,7 @@ experiences:
       - work: 魏书
         part: 崔浩传
         kind: classic
+    personalActivity: true
   - id: cui-hao-guoshi
     label: 国史之狱
     event: guoshi-zhiyu
@@ -66,6 +67,7 @@ experiences:
       - work: 魏书
         part: 崔浩传
         kind: classic
+    personalActivity: true
 ---
 
 崔浩字伯渊，清河人，白马公崔玄伯长子，少好文学，博览经史，于阴阳百家与制度律令皆有深识。历事太祖、太宗、世祖三朝，军国大计与朝廷礼仪常先咨于浩而后施行。太宗朝以博士祭酒侍讲，献储副、排迁都之议、假道刘裕诸策多出其画；荧惑入狱、彗星主晋灭等占验亦一一应验，故宠密日隆，朝野文书与宗庙典礼多所关白。

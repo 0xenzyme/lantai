@@ -69,6 +69,7 @@ experiences:
       - work: 明史
         part: 卷190·列传第七十八·杨廷和
         kind: classic
+    personalActivity: true
   - id: zhengde-ru-ge
     label: 正德二年入阁预机务
     year: 1507
@@ -82,6 +83,7 @@ experiences:
       - work: 明史
         part: 卷109·表第十·宰辅年表一
         kind: classic
+    personalActivity: true
   - id: shoufu-jishoufu
     label: 继李东阳为首辅
     year: 1512
@@ -100,6 +102,7 @@ experiences:
       - work: 明史
         part: 卷110·表第十一·宰辅年表二
         kind: classic
+    personalActivity: true
   - id: dingce-yingli-zong
     label: 武宗崩后总朝政迎立世宗
     year: 1521
@@ -131,6 +134,7 @@ experiences:
       - work: 明史
         part: 卷17·本纪第十七·世宗一
         kind: classic
+    personalActivity: true
 ---
 
 杨廷和，字介夫，新都人，父春，湖广提学佥事。他年十二举于乡，成化十四年（1478）年十九，先其父成进士，改庶吉士，告归娶，还朝授检讨。他美风姿，性沉静详审，为文简畅有法，好考究掌故、民瘼、边事及一切法家言，「郁然负公辅望」。弘治间预修《宪宗实录》《会典》成，进侍读，超拜左春坊大学士，充日讲官。正德二年（1507）由詹事入东阁，专典诰敕，以讲筵指斥佞幸忤刘瑾，改南京吏部左侍郎，寻以南京户部尚书召还，进兼文渊阁大学士，参预机务。

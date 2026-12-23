@@ -50,6 +50,7 @@ experiences:
       - work: 资治通鉴
         part: 卷三十九·汉纪三十一
         kind: classic
+    personalActivity: true
   - id: wulou-douzhou
     label: 无蒌亭豆粥，南宫麦饭
     year: 24
@@ -64,6 +65,7 @@ experiences:
       - work: 资治通鉴
         part: 卷三十九·汉纪三十一
         kind: classic
+    personalActivity: true
   - id: jianwu-erdai-xizheng
     label: 定封阳夏侯，代邓禹西征关中
     year: 26
@@ -74,6 +76,7 @@ experiences:
       - work: 后汉书
         part: 冯岑贾列传
         kind: classic
+    personalActivity: true
   - id: xiaodi-dapo-chibei
     label: 征西大将军，崤底大破赤眉
     year: 27
@@ -84,6 +87,7 @@ experiences:
       - work: 后汉书
         part: 冯岑贾列传
         kind: classic
+    personalActivity: true
   - id: xunyi-po-xingxun
     label: 栒邑以逸待劳，大破行巡
     year: 30
@@ -94,6 +98,7 @@ experiences:
       - work: 后汉书
         part: 冯岑贾列传
         kind: classic
+    personalActivity: true
 ---
 
 冯异字公孙，颍川父城人，好读书，能《左氏春秋》《孙子兵法》。王莽末，他以郡掾监五县，与父城长苗萌共城守，为王莽拒汉。光武略地颍川，攻父城不下，屯兵巾车乡，冯异间出行属县，为汉兵所执，经从兄孝等共荐得见。他自请归据五城以效功，苗萌答以「死生同命，敬从子计」，遂开门奉牛酒迎光武，被署为主簿。伯升败后，光武不敢显其悲戚，独居不御酒肉，唯冯异叩头宽譬，进言「天下同苦王氏，思汉久矣」，劝其分遣官属徇行郡县、理冤结、布惠泽；又劝厚结曹竟父子，光武之得渡河北，诩有力焉。

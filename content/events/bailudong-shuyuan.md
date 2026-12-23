@@ -11,6 +11,8 @@ year: 1179
 yearAccuracy: approx
 yearNote: 《宋史·朱熹传》记朱熹知南康军时访立白鹿洞书院学规而未直系年；年份依《朱子年谱》淳熙六年（1179）复建书院之说。
 place: 庐山白鹿洞
+placeIds:
+  - jiujiang
 polity:
   - song
 people:

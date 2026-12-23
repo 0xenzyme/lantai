@@ -35,6 +35,7 @@ experiences:
       - work: 清史稿
         part: 卷216·宗室传
         kind: classic
+    personalActivity: true
   - id: fu-lin-dingding-yanjing
     label: 定鼎燕京告祭天地
     year: 1644
@@ -44,6 +45,7 @@ experiences:
       - work: 清史稿
         part: 卷4·世祖本纪
         kind: classic
+    personalActivity: true
   - id: fu-lin-qinzheng
     label: 顺治八年亲政
     year: 1651
@@ -53,6 +55,7 @@ experiences:
       - work: 清史稿
         part: 卷5·世祖本纪
         kind: classic
+    personalActivity: true
   - id: fu-lin-beng-yangxindian
     label: 崩于养心殿遗诏罪己
     year: 1661

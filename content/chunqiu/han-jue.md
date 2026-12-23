@@ -32,6 +32,7 @@ experiences:
       - work: 史记
         part: 韓世家
         kind: classic
+    personalActivity: true
   - id: hanjue-zhaowu
     label: 请复赵氏祀
     yearAccuracy: unknown

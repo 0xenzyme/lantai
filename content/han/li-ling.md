@@ -64,6 +64,7 @@ experiences:
       - work: 汉书
         part: 卷054·李广苏建传
         kind: classic
+    personalActivity: true
   - id: zu-jia
     label: 公孙敖诬其教匈奴为兵，族其家
     year: -97
@@ -75,6 +76,7 @@ experiences:
       - work: 汉书
         part: 卷054·李广苏建传
         kind: classic
+    personalActivity: true
   - id: li-ling-zu
     label: 在匈奴二十余年，元平元年病死
     year: -74

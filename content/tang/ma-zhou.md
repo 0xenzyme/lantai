@@ -92,6 +92,7 @@ experiences:
       - work: 旧唐书
         part: 卷74·列传第二十四 马周
         kind: classic
+    personalActivity: true
   - id: qian-zhongshu-ling
     label: 拜中书侍郎，迁中书令
     year: 644
@@ -111,6 +112,7 @@ experiences:
       - work: 资治通鉴
         part: 卷197·唐纪十三
         kind: classic
+    personalActivity: true
   - id: dingzhou-jiwu
     label: 定州同掌机务，还摄吏部
     year: 645
@@ -130,6 +132,7 @@ experiences:
       - work: 资治通鉴
         part: 卷198·唐纪十四
         kind: classic
+    personalActivity: true
   - id: cuwei-bingzu
     label: 病消渴，正月庚寅卒，陪葬昭陵
     year: 648

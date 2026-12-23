@@ -63,6 +63,7 @@ experiences:
       - work: 宋史
         part: 卷四百二十七·列传第一百八十六·道学一·程颢
         kind: classic
+    personalActivity: true
   - id: jinshi
     label: 嘉祐二年登进士第调鄠县主簿，治政简肃民怀德化
     year: 1057
@@ -73,6 +74,7 @@ experiences:
       - work: 宋史
         part: 卷四百二十七·列传第一百八十六·道学一·程颢
         kind: classic
+    personalActivity: true
   - id: yushi-lihang
     label: 熙宁二年神宗召为太子中允权监察御史里行，数陈新法得失
     year: 1069
@@ -83,6 +85,7 @@ experiences:
       - work: 宋史
         part: 卷四百二十七·列传第一百八十六·道学一·程颢
         kind: classic
+    personalActivity: true
   - id: jincheng-ling
     label: 熙宁年间知晋城县，视民如伤立乡校除淫祠爱物利民
     year: 1077
@@ -93,6 +96,7 @@ experiences:
       - work: 宋史
         part: 卷四百二十七·列传第一百八十六·道学一·程颢
         kind: classic
+    personalActivity: true
   - id: hong-mingdao
     label: 元丰八年哲宗即位召为宗正丞，未及赴官而卒享年五十四
     year: 1085

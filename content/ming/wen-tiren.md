@@ -33,6 +33,7 @@ experiences:
       - work: 明史
         part: 卷308·奸臣传·温体仁（列传第一百九十六）
         kind: classic
+    personalActivity: true
   - id: chongzhen-3-entry-cabinet
     label: 崇祯三年六月入阁参机务
     year: 1630
@@ -42,6 +43,7 @@ experiences:
       - work: 明史
         part: 卷23·庄烈帝本纪·崇祯三年六月
         kind: classic
+    personalActivity: true
   - id: chongzhen-10-retirement
     label: 崇祯十年六月辞归
     year: 1637
@@ -51,6 +53,7 @@ experiences:
       - work: 明史
         part: 卷308·奸臣传·温体仁（列传第一百九十六）
         kind: classic
+    personalActivity: true
 ---
 
 温体仁，字长卿，乌程人，万历二十六年中进士，改庶起士，授编修，后来历任礼部侍郎；崇祯初年升为尚书，协理詹事府。他在崇祯元年冬的阁臣会推中未被列名，便重理钱谦益科场旧案，指其结党受贿。旧案此前已有定议，次日皇帝召阁部科道诸臣于文华殿对质，温体仁与钱谦益皆至；钱谦益辩词颇屈，温体仁盛气陈说，章允儒则指出温体仁热中觖望，质问何以不早纠劾。皇帝命礼部进呈钱千秋试卷，阅后责问钱谦益，谦益引罪。皇帝叹称“微体仁，朕几误”，随即罢钱谦益官，章允儒、瞿式耜等也被降谪。

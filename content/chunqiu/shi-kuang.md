@@ -52,6 +52,7 @@ experiences:
       - work: 春秋左傳正義
         part: 襄公十四年
         kind: classic
+    personalActivity: true
   - id: shi-kuang-court-dispute
     label: 评论晋臣争执
     year: -547
@@ -61,6 +62,7 @@ experiences:
       - work: 春秋左傳正義
         part: 襄公二十六年
         kind: classic
+    personalActivity: true
   - id: shi-kuang-stone
     label: 借“石言”劝谏晋侯
     year: -534

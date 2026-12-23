@@ -35,6 +35,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷16
         kind: classic
+    personalActivity: true
   - id: xique-hequ
     label: 率上军战河曲
     year: -615
@@ -44,6 +45,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷19
         kind: classic
+    personalActivity: true
   - id: xique-zheng
     label: 为晋政并救郑
     year: -601

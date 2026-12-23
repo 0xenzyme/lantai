@@ -68,6 +68,7 @@ experiences:
       - work: 明史
         part: 卷283·儒林传二·湛若水
         kind: classic
+    personalActivity: true
   - id: hui-shi-ru-hanlin
     label: 会试第二，授翰林编修
     year: 1505
@@ -77,6 +78,7 @@ experiences:
       - work: 明史
         part: 卷283·儒林传二·湛若水
         kind: classic
+    personalActivity: true
   - id: nanjing-taimiao-yi-bing-si
     label: 南京太庙灾议并祀
     year: 1534

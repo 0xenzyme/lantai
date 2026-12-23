@@ -55,6 +55,7 @@ experiences:
       - work: 资治通鉴
         part: 卷49
         kind: classic
+    personalActivity: true
   - id: zheng-wei-taipu
     label: 征入为太仆，迁太常
     year: 117
@@ -65,6 +66,7 @@ experiences:
       - work: 后汉书
         part: 卷54·杨震列传
         kind: classic
+    personalActivity: true
   - id: ren-situ-jian-wangsheng
     label: 代刘恺为司徒，疏谏王圣伯荣
     year: 120
@@ -78,6 +80,7 @@ experiences:
       - work: 后汉书
         part: 卷5·孝安帝纪
         kind: classic
+    personalActivity: true
   - id: ren-taiwei-ju-qingtuo
     label: 代刘恺为太尉，拒耿宝阎显请托
     year: 123
@@ -94,6 +97,7 @@ experiences:
       - work: 资治通鉴
         part: 卷50
         kind: classic
+    personalActivity: true
   - id: yin-zhen-jixiangting
     label: 罢免饮鸩，卒于城西几阳亭
     year: 124

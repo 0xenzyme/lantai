@@ -33,6 +33,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷12
         kind: classic
+    personalActivity: true
   - id: gongzimuyi-meng
     label: 谏宋勿争盟
     year: -639
@@ -42,6 +43,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷13
         kind: classic
+    personalActivity: true
   - id: gongzimuyi-hong
     label: 泓战前后进谏
     year: -638

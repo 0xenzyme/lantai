@@ -33,6 +33,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷03
         kind: classic
+    personalActivity: true
   - id: gongzihui-shi
     label: 遣贼弑隐公
     year: -712
@@ -42,6 +43,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷03
         kind: classic
+    personalActivity: true
   - id: gongzihui-qi
     label: 赴齐迎女
     year: -709

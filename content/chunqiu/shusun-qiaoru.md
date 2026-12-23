@@ -34,6 +34,7 @@ experiences:
       - work: 春秋左傳正義
         part: 成公二年
         kind: classic
+    personalActivity: true
   - id: exiled-to-qi
     label: 事败出奔齐国
     year: -575

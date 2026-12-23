@@ -28,6 +28,7 @@ experiences:
       - work: 清史稿
         part: 卷76·地理志·疏勒府
         kind: classic
+    personalActivity: true
   - id: bo-luo-ni-du-kun-heishuiying-1758
     label: 自喀什噶尔来援困黑水营
     year: 1758
@@ -37,6 +38,7 @@ experiences:
       - work: 清史稿
         part: 卷313·兆惠传
         kind: classic
+    personalActivity: true
   - id: bo-luo-ni-du-huermain-1759
     label: 呼尔璊中创退回喀什噶尔
     year: 1759

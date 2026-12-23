@@ -113,6 +113,7 @@ experiences:
       - work: 后汉书
         part: 马融列传
         kind: classic
+    personalActivity: true
   - id: shang-guang-cheng-song
     label: 上广成颂忤邓氏
     year: 115
@@ -124,6 +125,7 @@ experiences:
       - work: 后汉书
         part: 马融列传
         kind: classic
+    personalActivity: true
   - id: dun-pu-dui-ce
     label: 敦朴对策拜议郎
     year: 133
@@ -138,6 +140,7 @@ experiences:
       - work: 资治通鉴
         part: 卷051·汉纪四十三
         kind: classic
+    personalActivity: true
   - id: shu-lun-ma-xian-bi-bai
     label: 疏论马贤必败
     year: 140
@@ -152,6 +155,7 @@ experiences:
       - work: 资治通鉴
         part: 卷052·汉纪四十四
         kind: classic
+    personalActivity: true
   - id: kun-xi-shuo-fang
     label: 忤梁冀髡徙朔方
     year: 151
@@ -169,6 +173,7 @@ experiences:
       - work: 资治通鉴
         part: 卷053·汉纪四十五
         kind: classic
+    personalActivity: true
 ---
 
 马融字季长，扶风茂陵人，将作大匠马严之子、马援兄马余之孙，为人美辞貌，有俊才。早年京兆挚恂以儒术教授，隐于南山，不应征聘，名重关西，融从其游学，博通经籍，恂奇融才，以女妻之。永初二年（108），大将军邓骘闻融名，召为舍人，融非其好，不应命，客于凉州武都、汉阳界中；会羌虏起，边方扰乱，米谷踊贵，道殣相望，融既饥困，谓“生贵于天下也”，遂往应骘召。永初四年（110）拜校书郎中，诣东观典校秘书，时邓太后临朝，骘兄弟辅政。

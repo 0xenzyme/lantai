@@ -14,6 +14,8 @@ yearNote: 隆兴元年五月复灵璧、虹县、宿州，甲寅溃于符离。�
 endYear: 1163
 endYearAccuracy: exact
 place: 符离
+placeIds:
+  - fuli
 belligerents:
   - song
   - jin-chao

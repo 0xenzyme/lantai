@@ -58,6 +58,7 @@ experiences:
       - work: 资治通鉴
         part: 卷183·隋纪七
         kind: classic
+    personalActivity: true
   - id: chi-an-po-huangfu-wan
     label: 赤岸破皇甫绾，尽有陇西之地
     year: 617
@@ -72,6 +73,7 @@ experiences:
       - work: 资治通鉴
         part: 卷183·隋纪七
         kind: classic
+    personalActivity: true
   - id: jian-hao-lanzhou
     label: 僭号于兰州，自称秦帝
     year: 617
@@ -89,6 +91,7 @@ experiences:
       - work: 资治通鉴
         part: 卷184·隋纪八
         kind: classic
+    personalActivity: true
   - id: qianshuiyuan-da-po-tang-jun
     label: 浅水原之战大破唐军，取高墌
     year: 618
@@ -103,6 +106,7 @@ experiences:
       - work: 资治通鉴
         part: 卷185·唐纪一
         kind: classic
+    personalActivity: true
   - id: linfa-bingzu
     label: 临发遇疾，卒于军
     year: 618

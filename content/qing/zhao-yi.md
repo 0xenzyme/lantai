@@ -36,6 +36,7 @@ experiences:
       - work: 清史稿
         part: 卷485·文苑传
         kind: classic
+    personalActivity: true
   - id: zhao-yi-tansan-jinshi
     label: 殿试拟一甲第一移第三授编修
     year: 1761
@@ -45,6 +46,7 @@ experiences:
       - work: 清史稿
         part: 卷485·文苑传
         kind: classic
+    personalActivity: true
   - id: zhao-yi-mian-dian-zanhua
     label: 赴云南军赞画征缅甸
     yearAccuracy: unknown
@@ -62,6 +64,7 @@ experiences:
       - work: 清史稿
         part: 卷485·文苑传
         kind: classic
+    personalActivity: true
   - id: zhao-yi-zhongyan-luming
     label: 重宴鹿鸣赐三品衔
     year: 1810
@@ -71,6 +74,7 @@ experiences:
       - work: 清史稿
         part: 卷485·文苑传
         kind: classic
+    personalActivity: true
 ---
 
 赵翼，字耘松，阳湖人。传称他三岁识字，十二岁一日能成七篇文章，乡人惊异其才。乾隆十九年，他由举人中明通榜，任内阁中书并入直军机，大学士傅恒尤其看重他；二十六年复中进士，殿试原拟一甲第一。高宗认为陕西自清开国以来尚无人以一甲第一及第，遂拔王杰居首，移赵翼为第三，授编修。

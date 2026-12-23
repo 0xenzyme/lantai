@@ -13,6 +13,8 @@ yearAccuracy: exact
 yearNote: 通鉴系开平四年十一月，公历910年末。是岁李存勖尚为晋王，河东未国号唐，交兵之一方史称后唐前身。
 place: 柏乡
 placeNow: 今河北柏乡
+placeIds:
+  - baixiang
 belligerents:
   - hou-tang
   - hou-liang

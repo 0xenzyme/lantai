@@ -75,6 +75,7 @@ experiences:
       - work: 资治通鉴
         part: 卷217·唐纪三十三
         kind: classic
+    personalActivity: true
   - id: ji-lushan-fan
     label: 极言安禄山反迹
     year: 755
@@ -91,6 +92,7 @@ experiences:
       - work: 旧唐书
         part: 卷108·列传第五十八 韦见素
         kind: classic
+    personalActivity: true
   - id: mawei-feng-bin
     label: 马嵬被伤，至蜀封豳国公
     year: 756
@@ -104,6 +106,7 @@ experiences:
       - work: 旧唐书
         part: 卷9·本纪第九 玄宗下
         kind: classic
+    personalActivity: true
   - id: fengce-shunhua
     label: 奉传国宝册至顺化
     year: 756
@@ -120,6 +123,7 @@ experiences:
       - work: 旧唐书
         part: 卷108·列传第五十八 韦见素
         kind: classic
+    personalActivity: true
   - id: baixiang-fengying
     label: 罢知政事，入蜀奉迎上皇
     year: 757
@@ -139,6 +143,7 @@ experiences:
       - work: 新唐书
         part: 卷118·列传第四十三 韦见素
         kind: classic
+    personalActivity: true
 ---
 
 韦见素，字会微，京兆万年人。父凑，开元中太原尹。旧唐书称学科登第，新唐书称及进士第。景龙中解褐相王府参军。丁父忧，服阕，起为大理寺丞，袭彭城郡公。入为库部员外郎，历右司、兵部二员外，左司、兵部二郎中，迁谏议大夫。天宝五年充江西、山南、黔中、岭南黜陟使，弹纠长吏，所至肃然。使还拜给事中，改右丞。九载迁吏部侍郎。新唐书称迁文部侍郎，「平判皆诵于口」，铨叙平允。

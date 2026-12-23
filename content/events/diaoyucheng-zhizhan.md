@@ -12,6 +12,8 @@ year: 1259
 yearAccuracy: exact
 yearNote: 宪宗八年（1258）已入蜀，九年七月癸亥崩于钓鱼山。
 place: 钓鱼山
+placeIds:
+  - diaoyucheng
 belligerents:
   - song
   - mongol

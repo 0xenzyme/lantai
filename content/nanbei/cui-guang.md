@@ -37,6 +37,7 @@ experiences:
       - work: 魏书
         part: 卷067·崔光传
         kind: classic
+    personalActivity: true
   - id: cui-guang-suzong
     label: 迎肃宗定策
     year: 515
@@ -47,6 +48,7 @@ experiences:
       - work: 魏书
         part: 卷067·崔光传
         kind: classic
+    personalActivity: true
   - id: cui-guang-zhengguang-si
     label: 正光四年薨
     year: 523

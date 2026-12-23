@@ -43,6 +43,7 @@ experiences:
       - work: 清史稿
         part: 卷109·选举志·制科
         kind: classic
+    personalActivity: true
   - id: yuan-mei-qianlong-jinshi
     label: 乾隆四年成进士知县江南
     year: 1739

@@ -52,6 +52,7 @@ experiences:
       - work: 后汉书
         part: 窦何列传
         kind: classic
+    personalActivity: true
   - id: yongkang-shu-dang
     label: 永康上疏讼党人，狱囚得原
     year: 167
@@ -62,6 +63,7 @@ experiences:
       - work: 后汉书
         part: 窦何列传
         kind: classic
+    personalActivity: true
   - id: dingce-yingli
     label: 定策迎立灵帝，拜大将军
     year: 167
@@ -76,6 +78,7 @@ experiences:
       - work: 资治通鉴
         part: 卷56 汉纪四十八
         kind: classic
+    personalActivity: true
   - id: riushi-mou-zhu
     label: 因日食谋诛宦官，太后冘豫不发
     year: 168
@@ -89,6 +92,7 @@ experiences:
       - work: 资治通鉴
         part: 卷56 汉纪四十八
         kind: classic
+    personalActivity: true
   - id: zhengbian-bai-si
     label: 事泄兵败，自杀枭首都亭
     year: 168

@@ -73,6 +73,7 @@ experiences:
       - work: 晋书
         part: 景帝纪
         kind: classic
+    personalActivity: true
   - id: huainan-sanpan
     label: 平淮南诸葛诞
     yearAccuracy: unknown
@@ -116,6 +117,7 @@ experiences:
       - work: 晋书
         part: 武帝纪
         kind: classic
+    personalActivity: true
 ---
 
 司马昭字子上，宣帝司马懿之子，与兄司马师同为穆张皇后所生。魏景初二年封新城乡侯。正始初为洛阳典农中郎将，蠲除苛碎，不夺农时。曹爽伐蜀，以昭为征蜀将军，副夏侯玄出骆谷。蜀将王林夜袭其营，昭坚卧不动。林退，昭谓玄曰：「费祎以据险距守，进不获战，攻之不可，宜亟旋军，以为后图。」爽等引旋，祎驰兵趣三岭。还，拜议郎。宣帝将诛曹爽，只与司马师潜画，昭事先弗知，不能安席。事平，昭帅众卫二宫。

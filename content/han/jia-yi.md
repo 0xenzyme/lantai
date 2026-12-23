@@ -90,6 +90,7 @@ experiences:
       - work: 史记
         part: 卷084·屈原贾生列传
         kind: classic
+    personalActivity: true
   - id: zhe-changsha
     label: 遭绛灌排挤，谪长沙王太傅
     year: -177
@@ -101,6 +102,7 @@ experiences:
       - work: 史记
         part: 卷084·屈原贾生列传
         kind: classic
+    personalActivity: true
   - id: xuanshi-wengui
     label: 宣室问鬼神，文帝前席
     year: -174
@@ -112,6 +114,7 @@ experiences:
       - work: 史记
         part: 卷084·屈原贾生列传
         kind: classic
+    personalActivity: true
   - id: liangwang-taifu
     label: 拜梁怀王太傅，数上疏削诸侯
     year: -173
@@ -123,6 +126,7 @@ experiences:
       - work: 史记
         part: 卷084·屈原贾生列传
         kind: classic
+    personalActivity: true
   - id: jia-yi-zu
     label: 梁怀王堕马死，贾谊哭泣岁余卒
     year: -168

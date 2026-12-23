@@ -60,6 +60,7 @@ experiences:
       - work: 汉书
         part: 卷081·匡张孔马传
         kind: classic
+    personalActivity: true
   - id: shangshu-jiaohua
     label: 上疏陈教化本源，迁光禄大夫、太子少傅
     year: -47
@@ -71,6 +72,7 @@ experiences:
       - work: 汉书
         part: 卷081·匡张孔马传
         kind: classic
+    personalActivity: true
   - id: chengxiang
     label: 建昭三年代韦玄成为丞相，封乐安侯
     year: -36
@@ -81,6 +83,7 @@ experiences:
       - work: 汉书
         part: 卷081·匡张孔马传
         kind: classic
+    personalActivity: true
   - id: zhuan-di-dao-tu
     label: 子昌醉杀人，有司奏专地盗土，免为庶人
     year: -30

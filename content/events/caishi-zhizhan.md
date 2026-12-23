@@ -12,6 +12,8 @@ year: 1161
 yearAccuracy: exact
 yearNote: 绍兴三十一年十一月丙子。完颜亮同月乙未被弑。
 place: 东采石
+placeIds:
+  - caishi
 belligerents:
   - song
   - jin-chao

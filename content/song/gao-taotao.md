@@ -54,6 +54,7 @@ experiences:
       - work: 宋史
         part: 后妃传·宣仁圣烈高皇后
         kind: classic
+    personalActivity: true
   - id: zun-huangtaihou
     label: 神宗立，尊皇太后居宝慈宫
     year: 1067
@@ -67,6 +68,7 @@ experiences:
       - work: 宋史
         part: 本纪·神宗纪
         kind: classic
+    personalActivity: true
   - id: yuanfeng-dingce
     label: 元丰八年定策立储、垂帘听政
     year: 1085
@@ -83,6 +85,7 @@ experiences:
       - work: 宋史
         part: 本纪·哲宗纪
         kind: classic
+    personalActivity: true
   - id: yuanyou-genghua
     label: 驿召马吕，元祐更化九年
     year: 1085
@@ -99,6 +102,7 @@ experiences:
       - work: 宋史
         part: 本纪·哲宗纪
         kind: classic
+    personalActivity: true
   - id: beng-yonghou-ling
     label: 崩于崇庆宫，谥宣仁圣烈
     year: 1093

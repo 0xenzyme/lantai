@@ -45,6 +45,7 @@ experiences:
       - work: 资治通鉴
         part: 卷75·魏纪七
         kind: classic
+    personalActivity: true
   - id: la-hui-zhu-lin
     label: 腊会伏击孙綝
     year: 258
@@ -59,6 +60,7 @@ experiences:
       - work: 三国志
         part: 吴书·三嗣主传
         kind: classic
+    personalActivity: true
   - id: shou-shu-xiang-shou
     label: 督军向寿春救蜀
     year: 263
@@ -73,6 +75,7 @@ experiences:
       - work: 三国志
         part: 吴书·三嗣主传
         kind: classic
+    personalActivity: true
   - id: jianheng-zu
     label: 建衡三年卒
     year: 271

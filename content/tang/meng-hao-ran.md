@@ -105,6 +105,7 @@ experiences:
       - work: 新唐书
         part: 卷203·列传第一百二十八 文艺下·孟浩然
         kind: classic
+    personalActivity: true
   - id: bucai-mingzhu-qi
     label: 内署诵诗忤玄宗意，失意放还江南漫游
     year: 728
@@ -116,6 +117,7 @@ experiences:
       - work: 新唐书
         part: 卷203·列传第一百二十八 文艺下·孟浩然
         kind: classic
+    personalActivity: true
   - id: luo-bing-xiangyang
     label: 荆州幕罢归襄阳，病疽发作而卒
     year: 740

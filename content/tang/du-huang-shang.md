@@ -71,6 +71,7 @@ experiences:
       - work: 旧唐书
         part: 卷一百四十七·列传第九十七·杜黄裳
         kind: classic
+    personalActivity: true
   - id: qing-jian-guo
     label: 不造叔文之门，令婿请太子监国
     year: 805
@@ -83,6 +84,7 @@ experiences:
       - work: 资治通鉴
         part: 卷二百三十六·唐纪·永贞元年
         kind: classic
+    personalActivity: true
   - id: yongzhen-baixiang
     label: 永贞七月拜门下侍郎、同平章事
     year: 805
@@ -92,6 +94,7 @@ experiences:
       - work: 资治通鉴
         part: 卷二百三十六·唐纪·永贞元年
         kind: classic
+    personalActivity: true
   - id: tao-liu-pi
     label: 独请讨刘辟，专委高崇文
     year: 806
@@ -104,6 +107,7 @@ experiences:
       - work: 旧唐书
         part: 卷一百四十七·列传第九十七·杜黄裳
         kind: classic
+    personalActivity: true
   - id: hezhong-jiedu
     label: 出镇河中，封邠国公，卒于镇
     year: 807

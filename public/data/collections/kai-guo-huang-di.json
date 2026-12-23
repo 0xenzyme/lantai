@@ -339,7 +339,8 @@
     "members",
     "timeline",
     "relations",
-    "events"
+    "events",
+    "works"
   ],
   "defaultView": "overview",
   "path": [
@@ -1004,6 +1005,11 @@
       "proseLinks": {
         "bio": [
           {
+            "text": "参合陂",
+            "kind": "place",
+            "id": "canhepo"
+          },
+          {
             "text": "平城",
             "kind": "place",
             "id": "datong"
@@ -1078,6 +1084,15 @@
           "personId": "yang-xiu-618"
         }
       ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "仁寿宫",
+            "kind": "place",
+            "id": "renshou-gong"
+          }
+        ]
+      },
       "aliases": [
         "杨坚",
         "杨那罗延",
@@ -1451,6 +1466,15 @@
           "personId": "wanyan-xiyin"
         }
       ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "出河店",
+            "kind": "place",
+            "id": "chuhedian"
+          }
+        ]
+      },
       "aliases": [
         "金太祖",
         "完颜旻"
@@ -1597,6 +1621,11 @@
             "kind": "event",
             "id": "shaoxing-heyi",
             "occurrence": 1
+          },
+          {
+            "text": "采石",
+            "kind": "place",
+            "id": "caishi"
           }
         ]
       },
@@ -1662,6 +1691,11 @@
             "text": "西夏",
             "kind": "era",
             "id": "xixia"
+          },
+          {
+            "text": "野狐岭",
+            "kind": "place",
+            "id": "yehuling"
           }
         ]
       },
@@ -1785,9 +1819,20 @@
             "occurrence": 2
           },
           {
+            "text": "丁家洲",
+            "kind": "place",
+            "id": "dingjiazhou"
+          },
+          {
             "text": "临安",
             "kind": "place",
             "id": "hangzhou"
+          },
+          {
+            "text": "上都",
+            "kind": "place",
+            "id": "shangdu-yuan",
+            "occurrence": 1
           }
         ]
       },

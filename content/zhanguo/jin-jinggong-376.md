@@ -38,6 +38,7 @@ experiences:
       - work: 史記三家註
         part: 六國年表
         kind: classic
+    personalActivity: true
   - id: jinjing-deposed
     label: 三晋分地，被废为家人
     year: -376

@@ -59,6 +59,7 @@ experiences:
       - work: 汉书
         part: 卷074·魏相丙吉传
         kind: classic
+    personalActivity: true
   - id: chengxiang
     label: 奏夺霍氏权，代韦贤为丞相
     year: -67
@@ -69,6 +70,7 @@ experiences:
       - work: 汉书
         part: 卷074·魏相丙吉传
         kind: classic
+    personalActivity: true
   - id: jian-xiongnu
     label: 谏止出兵匈奴右地，陈五兵之义
     year: -61
@@ -80,6 +82,7 @@ experiences:
       - work: 汉书
         part: 卷074·魏相丙吉传
         kind: classic
+    personalActivity: true
 ---
 
 魏相，字弱翁，济阴定陶人，徙平陵。少学易，为郡卒史，举贤良，以对策高第，为茂陵令。顷之，御史大夫桑弘羊客诈称御史止传，丞不以时谒，客怒缚丞。相疑其有奸，收捕，案致其罪，论弃客市，茂陵大治。后迁河南太守，禁止奸邪，豪强畏服。

@@ -75,6 +75,7 @@ views:
   - timeline
   - relations
   - events
+  - works
 defaultView: overview
 sources:
   - work: 汉书

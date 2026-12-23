@@ -86,6 +86,7 @@ experiences:
       - work: 隋书
         part: 卷57·列传第二十二 薛道衡
         kind: classic
+    personalActivity: true
   - id: fachen-zhangwenhan
     label: 开皇八年伐陈，掌行台文翰
     year: 588
@@ -95,6 +96,7 @@ experiences:
       - work: 隋书
         part: 卷57·列传第二十二 薛道衡
         kind: classic
+    personalActivity: true
   - id: dangwei-peifanglingbiao
     label: 坐党苏威除名，配防岭表
     yearAccuracy: unknown
@@ -130,6 +132,7 @@ experiences:
       - work: 资治通鉴
         part: 卷181·隋纪五
         kind: classic
+    personalActivity: true
 ---
 
 薛道衡，字玄卿，河东汾阴人，祖聪仕魏为济州刺史，父孝通任常山太守。六岁而孤，专精好学，年十三讲《左氏传》，见子产相郑之功，作《国侨赞》。其后才名益著，齐司州牧彭城王浟引为兵曹从事，尚书左仆射杨遵彦见而嗟赏，授奉朝请；裴谳目之曰「自鼎迁河朔，吾谓关西孔子罕值其人，今复遇薛君矣」。武成作相，召为记室，即位累迁太尉府主簿。陈使傅縡聘齐，道衡兼主客郎接对，和其赠诗五十韵，南北称美，魏收曰「傅縡所谓以蚓投鱼耳」。待诏文林馆，与卢思道、李德林齐名友善，拜中书侍郎，参太子侍读。齐亡入周，为御史二命士，后自州主簿入为司禄上士。

@@ -63,6 +63,7 @@ experiences:
       - work: 后汉书
         part: 显宗孝明帝纪
         kind: classic
+    personalActivity: true
   - id: zun-huangtaihou
     label: 明帝崩，尊为皇太后
     year: 75
@@ -86,6 +87,7 @@ experiences:
       - work: 后汉书
         part: 皇后纪·明德马皇后
         kind: classic
+    personalActivity: true
   - id: beng-zang-xianjieling
     label: 建初四年六月崩，合葬显节陵
     year: 79

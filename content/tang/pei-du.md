@@ -45,6 +45,7 @@ experiences:
       - work: 资治通鉴
         part: 卷239·唐纪五十五
         kind: classic
+    personalActivity: true
   - id: yuanhe-huaixi
     label: 亲督诸军讨吴元济，李愬雪夜入蔡州
     yearAccuracy: unknown
@@ -73,6 +74,7 @@ experiences:
       - work: 旧唐书
         part: 卷170·列传第一百二十 裴度
         kind: classic
+    personalActivity: true
 ---
 
 河东闻喜人，河东裴氏东眷房之后。裴度少孤贫坚忍，涉览经史，工文章。德宗贞元五年登进士第，登博学宏词科，累迁监察御史；武元衡帅西川，表掌节度府书记，召为起居舍人。元和七年魏博节度使田季安卒，牙军立小将田兴为留后，宪宗遣度使魏州宣谕，魏人郊迎感悦，使还拜中书舍人；九年十月改御史中丞，寻兼刑部侍郎，奉使蔡州行营宣谕诸军，还朝言李光颜见义能勇，不数日光颜果大破贼于时曲，宪宗尤叹其知人。度劲正言辩，深合帝意，成为宪宗朝削藩大计之核心枢纽。

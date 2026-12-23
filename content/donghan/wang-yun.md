@@ -58,6 +58,7 @@ experiences:
       - work: 后汉书
         part: 陈王列传
         kind: classic
+    personalActivity: true
   - id: xialun-lunjiu
     label: 构陷下狱，三公论救
     year: 185
@@ -69,6 +70,7 @@ experiences:
       - work: 后汉书
         part: 陈王列传
         kind: classic
+    personalActivity: true
   - id: dong-zhuo-luan-zheng
     label: 董卓乱政与迁都
     yearAccuracy: unknown
@@ -91,6 +93,7 @@ experiences:
       - work: 后汉书
         part: 献帝纪
         kind: classic
+    personalActivity: true
   - id: sima-sishen
     label: 长安城陷死难
     year: 192
@@ -104,6 +107,7 @@ experiences:
       - work: 资治通鉴
         part: 卷60
         kind: classic
+    personalActivity: true
 ---
 
 王允字子师，太原祁人，世代仕于州郡，为一郡冠盖。他少好大节，有志于立功，常习诵经传，朝夕试驰射；同郡郭林宗见而奇之，说「王生一日千里，王佐才也」，遂与他定交。年十九为郡吏，小黄门赵津贪横放恣，为一县巨患，允讨捕杀之；津兄弟谄事宦官，因缘谮诉，桓帝震怒，太守刘瓚下狱死，允送丧还平原，终毕三年方归。后太守王球召少无名行的路佛补吏，允犯颜固争，球怒收允欲杀之，刺史邓盛闻而驰传辟为别驾从事，允由是知名。三公并辟，以司徒高第为侍御史。

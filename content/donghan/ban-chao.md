@@ -49,6 +49,7 @@ experiences:
       - work: 后汉书
         part: 卷47·班梁列传
         kind: classic
+    personalActivity: true
   - id: yueshi-weicheng
     label: 却月氏副王谢七万之众
     year: 90
@@ -59,6 +60,7 @@ experiences:
       - work: 后汉书
         part: 卷47·班梁列传
         kind: classic
+    personalActivity: true
   - id: tao-yanqi
     label: 讨焉耆，西域五十余国纳质内属
     year: 94
@@ -69,6 +71,7 @@ experiences:
       - work: 后汉书
         part: 卷47·班梁列传
         kind: classic
+    personalActivity: true
   - id: gui-luoyang-zu
     label: 老病归洛阳，拜射声校尉，卒
     year: 102

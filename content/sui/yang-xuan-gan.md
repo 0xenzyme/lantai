@@ -56,6 +56,7 @@ experiences:
       - work: 隋书
         part: 卷70·列传第三十五 杨玄感
         kind: classic
+    personalActivity: true
   - id: dadoubu-xinggong
     label: 从征吐谷浑，谋袭行宫未遂
     year: 609
@@ -69,6 +70,7 @@ experiences:
       - work: 隋书
         part: 卷3·帝纪第三 炀帝纪上
         kind: classic
+    personalActivity: true
   - id: yang-xuangan-zhiluan
     label: 黎阳起兵，进围东都
     yearAccuracy: unknown
@@ -91,6 +93,7 @@ experiences:
       - work: 隋书
         part: 卷4·帝纪第四 炀帝纪下
         kind: classic
+    personalActivity: true
 ---
 
 杨玄感，弘农华阴人，司徒杨素长子。体貌雄伟，美须髯。少时晚成，人多谓之痴，杨素每谓所亲曰「此儿不痴也」。及长好读书，便骑射，以父军功位至柱国，与其父俱为第二品，朝会则齐列；高祖命玄感降一等，玄感拜谢曰「不意陛下宠臣之甚，许以公廷获展私敬」。初拜郢州刺史，到官潜布耳目，察长吏能不，善政及赃污者纤介必知，往往发其事，吏民敬服，皆称其能；后转宋州刺史，父忧去职，岁余起拜鸿胪卿，袭爵楚国公，大业四年迁礼部尚书。

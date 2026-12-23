@@ -76,6 +76,7 @@ experiences:
       - work: 资治通鉴
         part: 卷204·唐纪二十
         kind: classic
+    personalActivity: true
   - id: yanzai-ru-xiang
     personalActivity: true
     label: 延载元年入相，证圣元年贬出

@@ -65,6 +65,7 @@ experiences:
       - work: 史记
         part: 卷085·吕不韦列传
         kind: classic
+    personalActivity: true
   - id: lvshi-chunqiu
     label: 《吕氏春秋》成书
     yearAccuracy: unknown
@@ -83,6 +84,7 @@ experiences:
       - work: 史记
         part: 卷085·吕不韦列传
         kind: classic
+    personalActivity: true
   - id: mian-xiang-jiu-guo
     label: 免相就国河南，诸侯宾客相望于道
     yearAccuracy: unknown

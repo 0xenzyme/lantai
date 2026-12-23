@@ -590,7 +590,8 @@
     "members",
     "timeline",
     "relations",
-    "events"
+    "events",
+    "works"
   ],
   "defaultView": "overview",
   "path": [
@@ -1564,6 +1565,11 @@
       "proseLinks": {
         "bio": [
           {
+            "text": "松山",
+            "kind": "place",
+            "id": "songshan-jinzhou"
+          },
+          {
             "text": "山海关",
             "kind": "place",
             "id": "shanhaiguan"
@@ -1656,7 +1662,16 @@
           "text": "鳌拜",
           "personId": "ao-bai"
         }
-      ]
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "松山",
+            "kind": "place",
+            "id": "songshan-jinzhou"
+          }
+        ]
+      }
     },
     {
       "id": "ao-bai",
@@ -1727,6 +1742,11 @@
       ],
       "proseLinks": {
         "bio": [
+          {
+            "text": "热河",
+            "kind": "place",
+            "id": "rehe"
+          },
           {
             "text": "军机处",
             "kind": "concept",
@@ -2434,7 +2454,8 @@
       "place": "洛阳",
       "placeNow": "今河南洛阳东南，高平陵在汝阳一带",
       "placeIds": [
-        "luoyang"
+        "luoyang",
+        "gaoping"
       ],
       "polity": [
         "wei"
@@ -2488,6 +2509,11 @@
             "text": "洛阳",
             "kind": "place",
             "id": "luoyang"
+          },
+          {
+            "text": "高平",
+            "kind": "place",
+            "id": "gaoping"
           }
         ],
         "result": [

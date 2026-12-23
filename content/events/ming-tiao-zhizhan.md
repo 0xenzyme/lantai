@@ -13,6 +13,8 @@ yearAccuracy: approx
 yearNote: 夏商周断代工程通常置商灭夏约前1600；《竹书纪年》仅记夏桀三十一年，绝对年仍有争议。
 place: 鸣条
 placeNow: 今山西运城夏县一带，地望有异说
+placeIds:
+  - ming-tiao
 belligerents:
   - shang
   - xia

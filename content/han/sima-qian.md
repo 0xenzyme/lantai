@@ -113,6 +113,7 @@ experiences:
       - work: 史记
         part: 卷130·太史公自序
         kind: classic
+    personalActivity: true
   - id: fu-tuo
     label: 父司马谈临终托付论著之志
     year: -110
@@ -123,6 +124,7 @@ experiences:
       - work: 史记
         part: 卷130·太史公自序
         kind: classic
+    personalActivity: true
   - id: taichu-gaili
     label: 太初改历，以正月为岁首
     year: -104
@@ -133,6 +135,7 @@ experiences:
       - work: 史记
         part: 卷130·太史公自序
         kind: classic
+    personalActivity: true
   - id: liling-zhihuo
     label: 为李陵辩护，下狱受宫刑
     year: -99
@@ -143,6 +146,7 @@ experiences:
       - work: 汉书
         part: 卷062·司马迁传
         kind: classic
+    personalActivity: true
   - id: shiji-chengshu
     label: 《史记》百三十篇成书
     yearAccuracy: unknown

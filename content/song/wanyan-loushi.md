@@ -51,6 +51,7 @@ experiences:
       - work: 金史
         part: 卷二·太祖纪
         kind: classic
+    personalActivity: true
   - id: loushi-huoliao
     label: 在余睹谷擒获辽主
     year: 1125
@@ -64,6 +65,7 @@ experiences:
       - work: 金史
         part: 卷三·太宗纪
         kind: classic
+    personalActivity: true
   - id: loushi-shouyang
     label: 在寿阳击退太原援军
     year: 1126
@@ -77,6 +79,7 @@ experiences:
       - work: 金史
         part: 卷三·太宗纪
         kind: classic
+    personalActivity: true
   - id: fuping-zhizhan
     label: 带病率右翼战富平
     yearAccuracy: unknown

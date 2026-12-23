@@ -133,6 +133,7 @@ experiences:
       - work: 后汉书
         part: 卷60下·蔡邕列传
         kind: classic
+    personalActivity: true
   - id: wangming-jianghai
     label: 亡命江海，远迹吴会
     year: 179
@@ -147,6 +148,7 @@ experiences:
       - work: 资治通鉴
         part: 卷59·汉纪五十一
         kind: classic
+    personalActivity: true
   - id: dongzhuo-bijiu
     label: 董卓强辟，三日周历三台
     year: 189
@@ -157,6 +159,7 @@ experiences:
       - work: 后汉书
         part: 卷60下·蔡邕列传
         kind: classic
+    personalActivity: true
   - id: si-yu-wangyun-zhi-yu
     label: 死于王允之狱
     year: 192

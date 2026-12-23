@@ -57,6 +57,7 @@ experiences:
       - work: 宋史
         part: 卷三十三·孝宗纪一
         kind: classic
+    personalActivity: true
   - id: zhao-shen-pingfan
     label: 绍兴三十二年即位初即下诏为岳飞昭雪，追复原官
     year: 1162
@@ -67,6 +68,7 @@ experiences:
       - work: 宋史
         part: 卷三十三·孝宗纪一
         kind: classic
+    personalActivity: true
   - id: longxing-beifa
     label: 隆兴元年命张浚督师北伐，受阻于符离前功尽弃
     yearAccuracy: unknown
@@ -97,6 +99,7 @@ experiences:
       - work: 宋史
         part: 卷三十五·孝宗纪三
         kind: classic
+    personalActivity: true
 ---
 
 宋孝宗赵昚，初名伯琮，后赐名玮，字元永，宋太祖赵匡胤七世孙。靖康之难后，北宋宗室皇嗣尽被掳北迁，宋高宗赵构南渡建立南宋，因唯一亲子元懿太子幼殇且自身丧失生育能力，高宗感于「太祖以神武定天下，子孙不得享之」，遂决意在太祖后裔中遴选养子。绍兴二年（1132），年仅五岁的赵伯琮自民间选入宫中抚养，由张婕妤育之。伯琮自幼敦厚勤学，恭谨自律，历经三十年考验，于绍兴三十二年（1162）五月被正式立为皇太子，改名赵昚。同年六月，高宗在采石之战后心力交瘁，宣布禅位，赵昚登基为帝，是为宋孝宗。

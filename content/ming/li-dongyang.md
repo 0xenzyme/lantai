@@ -61,6 +61,7 @@ experiences:
       - work: 明史
         part: 卷181·列传第六十九·李东阳传
         kind: classic
+    personalActivity: true
   - id: hongzhi-ru-neige
     label: 入内阁专典诰敕
     year: 1492
@@ -71,6 +72,7 @@ experiences:
       - work: 明史
         part: 卷181·列传第六十九·李东阳传
         kind: classic
+    personalActivity: true
   - id: queili-huan-shu
     label: 祭阙里还朝疏陈民瘼
     year: 1504
@@ -81,6 +83,7 @@ experiences:
       - work: 明史
         part: 卷181·列传第六十九·李东阳传
         kind: classic
+    personalActivity: true
   - id: zhengde-du-liu
     label: 正德初独留内阁
     year: 1506
@@ -94,6 +97,7 @@ experiences:
       - work: 明史
         part: 卷181·列传第六十九·李东阳传
         kind: classic
+    personalActivity: true
   - id: zhengde-zhi-shi
     label: 以老疾乞休致仕
     year: 1512
@@ -107,6 +111,7 @@ experiences:
       - work: 明史
         part: 卷181·列传第六十九·李东阳传
         kind: classic
+    personalActivity: true
 ---
 
 李东阳，字宾之，湖广茶陵人，以戍籍居京师。他四岁作径尺书，景帝召试，喜而抱膝赐果钞；后两召讲《尚书》大义，称旨，命入京学。天顺八年（1464），年十八成进士，选庶吉士，授编修，累迁侍讲学士，充东宫讲官。他事父淳孝。初官翰林，常饮酒至夜深，父不寝忍寒待归，他自此终身不夜饮于外。弘治四年《宪宗实录》成，东阳由左庶子兼侍讲学士进太常少卿。五年旱灾求言，他摘《孟子》七篇大义、附时政得失，累数千言上疏；孝宗称善，擢礼部右侍郎兼侍读学士，入阁专典诰敕。八年直文渊阁参预机务，与谢迁同日登用。

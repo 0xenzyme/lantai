@@ -74,6 +74,7 @@ experiences:
       - work: 宋史
         part: 卷四百二十七·周敦颐传
         kind: classic
+    personalActivity: true
   - id: zhou-dunyi-taiji
     label: 历任郴令黔阳主簿，阐发无极太极之奥撰《太极图说》《通书》
     year: 1056
@@ -84,6 +85,7 @@ experiences:
       - work: 宋史
         part: 卷四百二十七·周敦颐传
         kind: classic
+    personalActivity: true
   - id: zhou-dunyi-nankang
     label: 熙宁四年知南康军筑濂溪书院，凿池种白莲作千古名篇《爱莲说》
     year: 1071
@@ -94,6 +96,7 @@ experiences:
       - work: 宋史
         part: 卷四百二十七·周敦颐传
         kind: classic
+    personalActivity: true
   - id: zhou-dunyi-wanren
     label: 熙宁五年提点广东刑狱多方平狱洗冤，六年病卒于星子谥号元公
     year: 1073

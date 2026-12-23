@@ -52,6 +52,11 @@
         "id": "nanbeimian-guan"
       },
       {
+        "text": "岐沟关",
+        "kind": "place",
+        "id": "qigouguan"
+      },
+      {
         "text": "澶渊之盟",
         "kind": "event",
         "id": "chanyuan-zhimeng"
@@ -179,6 +184,13 @@
         "text": "辽朝",
         "kind": "era",
         "id": "liao"
+      }
+    ],
+    "member:yelv-xiuge": [
+      {
+        "text": "岐沟关",
+        "kind": "place",
+        "id": "qigouguan"
       }
     ]
   },
@@ -537,6 +549,12 @@
             "id": "taiyuan"
           },
           {
+            "text": "阳城",
+            "kind": "place",
+            "id": "yangcheng-baituan",
+            "occurrence": 1
+          },
+          {
             "text": "汴京",
             "kind": "place",
             "id": "kaifeng"
@@ -720,6 +738,15 @@
           "personId": "zhao-hen"
         }
       ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "澶州",
+            "kind": "place",
+            "id": "chanzhou"
+          }
+        ]
+      },
       "aliases": [
         "文殊奴"
       ]
@@ -815,6 +842,20 @@
           "personId": "li-jilong"
         }
       ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "瓦桥关",
+            "kind": "place",
+            "id": "waqiaoguan"
+          },
+          {
+            "text": "岐沟关",
+            "kind": "place",
+            "id": "qigouguan"
+          }
+        ]
+      },
       "aliases": [
         "耶律逊宁",
         "于越"
@@ -881,6 +922,9 @@
       "yearAccuracy": "disputed",
       "yearNote": "辽史、宋史、续资治通鉴都把讲和写在统和二十二年、景德元年十二月。十二月庚辰朔是 1005-01-13。下一朔是正月庚戌，在 1005-02-12。丙戌遣使、戊子许岁币、乙未誓书至、辛丑录誓书都在这个月，即 1005 年 1 月下旬至 2 月上旬。景德元年常被标成 1004，故系年存疑。景德二年正月庚戌朔的大赦是和后的赦，不是盟日。推算用今人历表，不是原典里的公历。",
       "place": "澶州",
+      "placeIds": [
+        "chanzhou"
+      ],
       "polity": [
         "song",
         "liao"
@@ -921,7 +965,23 @@
           "part": "卷25",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "澶州",
+            "kind": "place",
+            "id": "chanzhou"
+          }
+        ],
+        "result": [
+          {
+            "text": "澶州",
+            "kind": "place",
+            "id": "chanzhou"
+          }
+        ]
+      }
     },
     {
       "id": "nanbeimian-guanzhi",

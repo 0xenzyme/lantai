@@ -37,6 +37,7 @@ experiences:
       - work: 旧唐书
         part: 卷109·列传第五十九 阿史那社尔
         kind: classic
+    personalActivity: true
   - id: ping-gaochang
     label: 从征高昌，清廉不取虏获
     year: 640
@@ -47,6 +48,7 @@ experiences:
       - work: 旧唐书
         part: 卷109·列传第五十九 阿史那社尔
         kind: classic
+    personalActivity: true
   - id: zhengui-ji-burial
     label: 永徽六年卒，陪葬昭陵
     year: 655

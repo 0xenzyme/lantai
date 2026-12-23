@@ -152,6 +152,7 @@ experiences:
       - work: 资治通鉴
         part: 卷106·晋纪二十八
         kind: classic
+    personalActivity: true
   - id: changan
     label: 在长安与姚兴、僧众校译经文
     year: 401
@@ -168,6 +169,7 @@ experiences:
       - work: 资治通鉴
         part: 卷112·晋纪三十四
         kind: classic
+    personalActivity: true
   - id: jiangjing
     personalActivity: true
     label: 为姚兴及群臣讲经

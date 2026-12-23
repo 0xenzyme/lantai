@@ -68,6 +68,7 @@ experiences:
       - work: 后汉书
         part: 吴延史卢赵列传
         kind: classic
+    personalActivity: true
   - id: fengshi-bashi
     label: 光和元年日食上封事，陈八事
     year: 178
@@ -78,6 +79,7 @@ experiences:
       - work: 后汉书
         part: 吴延史卢赵列传
         kind: classic
+    personalActivity: true
   - id: guangzong-taojiao
     label: 北中郎将讨张角，垂拔广宗遭谗槛征
     year: 184
@@ -91,6 +93,7 @@ experiences:
       - work: 资治通鉴
         part: 卷59·汉纪五十一
         kind: classic
+    personalActivity: true
   - id: feili-kangzhuo
     label: 追帝河上，废立议独抗董卓
     year: 189
@@ -104,6 +107,7 @@ experiences:
       - work: 资治通鉴
         part: 卷59·汉纪五十一
         kind: classic
+    personalActivity: true
   - id: yinshanggu-zhong
     label: 隐于上谷，初平三年卒
     year: 192

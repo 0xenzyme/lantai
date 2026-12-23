@@ -69,6 +69,7 @@ experiences:
       - work: 后汉书
         part: 卷1上·光武帝纪第一上
         kind: classic
+    personalActivity: true
   - id: ji-wucao-sanjun
     label: 击平魏郡清河东郡五校
     year: 26
@@ -86,6 +87,7 @@ experiences:
       - work: 资治通鉴
         part: 卷40
         kind: classic
+    personalActivity: true
   - id: bing-xifang
     label: 攻拔西防，逐走佼彊
     year: 29
@@ -100,6 +102,7 @@ experiences:
       - work: 后汉书
         part: 卷12·王刘张李彭卢列传
         kind: classic
+    personalActivity: true
   - id: beitun-jinyang-guangwu
     label: 北屯晋阳广武，镇守北边备胡
     year: 31
@@ -123,6 +126,7 @@ experiences:
       - work: 资治通鉴
         part: 卷43
         kind: classic
+    personalActivity: true
   - id: mian-guan-cansuihou
     label: 坐免官，定封参蘧乡侯
     year: 39
@@ -136,6 +140,7 @@ experiences:
       - work: 资治通鉴
         part: 卷43
         kind: classic
+    personalActivity: true
 ---
 
 杜茂字诸公，南阳冠军人。初归光武于河北，为中坚将军，常从征伐，是随光武经营河北的元从旧部。建武元年秋七月，光武已即帝位，杜茂与诸将同日升擢，由中坚将军拜为大将军，封乐乡侯，随即北击五校于真定，进降广平。

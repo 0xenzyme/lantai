@@ -49,6 +49,7 @@ experiences:
       - work: 元史
         part: 卷四十·顺帝本纪
         kind: classic
+    personalActivity: true
   - id: shun-di-hongjin
     label: 红巾起于颍州
     year: 1351
@@ -58,6 +59,7 @@ experiences:
       - work: 元史
         part: 卷四十二·顺帝本纪
         kind: classic
+    personalActivity: true
   - id: dadu-xianluo
     label: 大都陷落
     yearAccuracy: unknown

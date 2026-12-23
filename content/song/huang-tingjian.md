@@ -62,6 +62,7 @@ experiences:
       - work: 宋史
         part: 卷四百四十四·列传第二百〇三·文苑六·黄庭坚
         kind: classic
+    personalActivity: true
   - id: yuanyou-jinshi
     label: 元祐初召为太常博士集贤校理神宗实录检讨官，苏轼推服
     year: 1086
@@ -72,6 +73,7 @@ experiences:
       - work: 宋史
         part: 卷四百四十四·列传第二百〇三·文苑六·黄庭坚
         kind: classic
+    personalActivity: true
   - id: shaosheng-bian
     label: 绍圣初新党修实录诬以浮夸，贬黔州安远军戎州安置
     year: 1094
@@ -82,6 +84,7 @@ experiences:
       - work: 宋史
         part: 卷四百四十四·列传第二百〇三·文苑六·黄庭坚
         kind: classic
+    personalActivity: true
   - id: chongning-bian
     label: 崇宁二年赵挺之等指承天院塔记谤国，除名除籍贬宜州
     year: 1103
@@ -92,6 +95,7 @@ experiences:
       - work: 宋史
         part: 卷四百四十四·列传第二百〇三·文苑六·黄庭坚
         kind: classic
+    personalActivity: true
   - id: cu-yizhou
     label: 崇宁四年九月羁寓宜州城楼卒，享年六十一，赠直龙图阁
     year: 1105

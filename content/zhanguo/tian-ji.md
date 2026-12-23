@@ -53,6 +53,7 @@ experiences:
       - work: 資治通鑑
         part: 卷002
         kind: classic
+    personalActivity: true
   - id: tianji-maling
     label: 马陵统军败魏
     year: -341
@@ -68,6 +69,7 @@ experiences:
       - work: 史記
         part: 田敬仲完世家
         kind: classic
+    personalActivity: true
   - id: tianji-exile
     label: 受谗奔楚，后召复
     yearAccuracy: approx

@@ -40,6 +40,7 @@ experiences:
       - work: 春秋左傳正義
         part: 定公八年
         kind: classic
+    personalActivity: true
   - id: applies-bamboo-code
     label: 据《左传》，杀邓析而用《竹刑》
     year: -501

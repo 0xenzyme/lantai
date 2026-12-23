@@ -94,6 +94,7 @@ experiences:
       - work: 资治通鉴
         part: 卷56·汉纪四十八
         kind: classic
+    personalActivity: true
   - id: bei-hai-xiang
     label: 忤董卓，出为北海相抗黄巾
     yearAccuracy: unknown
@@ -117,6 +118,7 @@ experiences:
       - work: 资治通鉴
         part: 卷62·汉纪五十四
         kind: classic
+    personalActivity: true
   - id: xu-du-qingyi
     label: 许都清议，议礼谏刑
     yearAccuracy: unknown
@@ -140,6 +142,7 @@ experiences:
       - work: 资治通鉴
         part: 卷65·汉纪五十七
         kind: classic
+    personalActivity: true
 ---
 
 孔融字文举，鲁国人，孔子二十世孙。七世祖孔霸为元帝师，位至侍中；父孔宙，官至太山都尉。融幼有异才，本传注引《融家传》记兄弟七人居第六，四岁时每与诸兄共食梨辄引小者，问其故，答「我小儿，法当取小者」，由是宗族奇之。十岁随父诣京师，独造以简重自居的李膺之门，自称「我是李君通家子弟」，举孔子问礼老聃、累世师友的故事作答，一座惊叹，膺大笑曰「高明必为伟器」。十三岁丧父，哀悴过毁，扶而后起，州里归其孝。建宁二年，中常侍侯览刊章捕张俭，俭与融兄褒有旧，亡抵褒家不遇，年十六的融留舍之；事泄后一门争死，郡县不能决，诏书竟坐褒，融由是显名。

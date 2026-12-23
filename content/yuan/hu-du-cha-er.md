@@ -47,6 +47,7 @@ experiences:
       - work: 元史
         part: 世祖本纪
         kind: classic
+    personalActivity: true
   - id: hu-du-cha-er-gaoli
     label: 招谕高丽
     year: 1271
@@ -56,6 +57,7 @@ experiences:
       - work: 元史
         part: 世祖本纪
         kind: classic
+    personalActivity: true
 ---
 
 忽都察儿，在《元史》本纪中写作忽都答儿。忽必烈在位时，他与安童、史天泽、耶律铸、伯颜等人同掌中书政务。至元二年的《宰相年表》说当年置丞相五员，忽都察儿是其中之一。到至元三年，本纪明记任他为中书左丞相。年表逐年排列各人的班次，本纪则留下朝廷在其中一日下达的任命；二年已经列名，三年有明文可核的左丞相任命，不必把两次记录并成同一次升迁。

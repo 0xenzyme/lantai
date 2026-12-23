@@ -49,6 +49,7 @@ experiences:
       - work: 清史稿
         part: 卷481·儒林传
         kind: classic
+    personalActivity: true
   - id: qian-daxin-jinshi-bianxiu
     label: 成进士授编修、大考屡擢
     year: 1754
@@ -58,6 +59,7 @@ experiences:
       - work: 清史稿
         part: 卷481·儒林传
         kind: classic
+    personalActivity: true
   - id: qian-daxin-shangshufang
     label: 补原官入直上书房提督广东学政
     year: 1769
@@ -67,6 +69,7 @@ experiences:
       - work: 清史稿
         part: 卷481·儒林传
         kind: classic
+    personalActivity: true
   - id: qian-daxin-dingyou
     label: 丁父艰病不复出
     year: 1775
@@ -76,6 +79,7 @@ experiences:
       - work: 清史稿
         part: 卷481·儒林传
         kind: classic
+    personalActivity: true
   - id: qian-daxin-zu
     label: 嘉庆九年卒
     year: 1804

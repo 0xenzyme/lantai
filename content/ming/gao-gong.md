@@ -35,6 +35,7 @@ experiences:
       - work: 明史
         part: 卷213·高拱传
         kind: classic
+    personalActivity: true
   - id: ba-gui-1567
     label: 忤徐阶罢归
     year: 1567
@@ -48,6 +49,7 @@ experiences:
       - work: 明史
         part: 卷19·穆宗本纪
         kind: classic
+    personalActivity: true
   - id: zhang-libu-1569
     label: 复起兼掌吏部
     year: 1569
@@ -61,6 +63,7 @@ experiences:
       - work: 明史
         part: 卷213·高拱传
         kind: classic
+    personalActivity: true
   - id: fenggong-1571
     label: 力主俺答封贡
     year: 1571
@@ -74,6 +77,7 @@ experiences:
       - work: 明史
         part: 卷213·高拱传
         kind: classic
+    personalActivity: true
   - id: gu-ming-1572
     label: 受顾命与去位
     year: 1572
@@ -90,6 +94,7 @@ experiences:
       - work: 明史
         part: 卷213·高拱传
         kind: classic
+    personalActivity: true
 ---
 
 高拱，字肃卿，新郑人。嘉靖二十年进士，选庶吉士，逾年授编修。裕王出阁请读，高拱与检讨陈以勤并为侍讲；其时世宗讳言立太子，景王未之国，中外危疑，高拱侍裕邸九年，启王敦孝谨，敷陈剀切，裕王手书「怀贤忠贞」赐之。严嵩、徐阶递当国，皆以高拱他日当得重，荐于世宗，累迁侍讲学士，拜太常卿掌国子监祭酒事，四十一年擢礼部左侍郎，进礼部尚书，四十五年与郭朴同入阁预机务。

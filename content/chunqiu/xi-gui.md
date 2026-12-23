@@ -39,6 +39,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
   - id: taken-to-chu-after-xi-falls
     label: 楚灭息，息妫被带往楚国
     year: -680

@@ -35,6 +35,7 @@ experiences:
       - work: 春秋左傳正義
         part: 成公四年
         kind: classic
+    personalActivity: true
   - id: banished-to-qi
     label: 被赵同、赵括逐往齐
     year: -586

@@ -97,6 +97,7 @@ experiences:
       - work: 汉书
         part: 卷036·楚元王传
         kind: classic
+    personalActivity: true
   - id: jian-waichao
     label: 与萧望之周堪同心，为恭显所谮免官
     year: -47
@@ -107,6 +108,7 @@ experiences:
       - work: 汉书
         part: 卷036·楚元王传
         kind: classic
+    personalActivity: true
   - id: lingjiao-mishu
     label: 领校中五经秘书，撰《洪范五行传论》
     year: -26
@@ -117,6 +119,7 @@ experiences:
       - work: 汉书
         part: 卷036·楚元王传
         kind: classic
+    personalActivity: true
   - id: ji-jian-wangshi
     label: 上封事极谏王氏，著《列女传》《新序》《说苑》
     year: -20

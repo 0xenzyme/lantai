@@ -40,6 +40,7 @@ experiences:
       - work: 宋高僧传
         part: 唐扬州大云寺鉴真传
         kind: classic
+    personalActivity: true
   - id: jian-zhen-riben
     label: 抵日授戒、建寺号招提
     year: 754
@@ -51,6 +52,7 @@ experiences:
       - work: 宋高僧传
         part: 唐扬州大云寺鉴真传
         kind: classic
+    personalActivity: true
 ---
 
 鉴真俗姓淳于，广陵江阳县人。童年聪敏，仪度宏阔，随父入大云寺见像而起出家之志，获父亲应允后依智满禅师受教。长安元年，朝廷诏天下度僧，他在本寺出家；神龙元年从道岸律师受菩萨戒，景龙元年赴长安，次年三月二十八日在实际寺从荆州恒景律师受具足戒。

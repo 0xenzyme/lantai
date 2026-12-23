@@ -14,6 +14,8 @@ yearAccuracy: exact
 yearNote: 通鉴系显德六年四月至五月，取三关，莫、瀛、易三州降；谋取幽州，世宗不豫而还。公历959。
 place: 瓦桥关
 placeNow: 今河北雄县
+placeIds:
+  - waqiaoguan
 belligerents:
   - hou-zhou
   - liao

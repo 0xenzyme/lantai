@@ -47,6 +47,7 @@ views:
   - timeline
   - relations
   - events
+  - works
 defaultView: overview
 path:
   - label: 赤壁：孙刘联军面对的是谁

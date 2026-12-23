@@ -39,6 +39,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷35
         kind: classic
+    personalActivity: true
   - id: gongsunhui-zan
     label: 称许子产辞邑
     year: -547
@@ -48,6 +49,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷37
         kind: classic
+    personalActivity: true
   - id: gongsunhui-shi
     label: 任行人接待卫使
     year: -542
@@ -57,6 +59,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷40
         kind: classic
+    personalActivity: true
   - id: gongsunhui-zheng
     label: 参与子产外交筹划
     year: -542
@@ -66,6 +69,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷40
         kind: classic
+    personalActivity: true
   - id: gongsunhui-chu
     label: 与楚使交涉
     year: -541
@@ -75,6 +79,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷41
         kind: classic
+    personalActivity: true
   - id: gongsunhui-huan
     label: 谏子产应晋使之请
     year: -526

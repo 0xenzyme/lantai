@@ -45,6 +45,7 @@ experiences:
       - work: 宋书
         part: 孝武帝纪
         kind: classic
+    personalActivity: true
   - id: liu-jun-ping-yixuan
     label: 平定南郡王义宣
     year: 454
@@ -54,6 +55,7 @@ experiences:
       - work: 宋书
         part: 孝武帝纪
         kind: classic
+    personalActivity: true
   - id: liu-jun-beng
     label: 大明八年崩
     year: 464

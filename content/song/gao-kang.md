@@ -72,6 +72,7 @@ experiences:
       - work: 宋史
         part: 卷四百三十三·列传第一百九十二·儒林三·高闶
         kind: classic
+    personalActivity: true
   - id: gao-kang-sanchang
     label: 绍兴十三年为国子司业，奏定太学课士与郡国科举三场法
     year: 1143
@@ -87,6 +88,7 @@ experiences:
       - work: 续资治通鉴
         part: 卷一百二十六·宋纪一百二十六
         kind: classic
+    personalActivity: true
   - id: gao-kang-xingtaixue
     label: 绍兴十四年三月帝幸太学，讲《易·泰卦》，赐三品服
     year: 1144

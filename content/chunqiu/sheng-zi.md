@@ -32,6 +32,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
   - id: emissary-to-jin
     label: 赴晋通使
     year: -546

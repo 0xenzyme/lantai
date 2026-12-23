@@ -52,6 +52,7 @@ experiences:
       - work: 资治通鉴
         part: 卷47 汉纪三十九
         kind: classic
+    personalActivity: true
   - id: yanran-zhizhan
     label: 燕然之战
     yearAccuracy: unknown
@@ -74,6 +75,7 @@ experiences:
       - work: 后汉书
         part: 和帝纪
         kind: classic
+    personalActivity: true
   - id: shou-yinshou-jiuguo
     label: 收大将军印绶，就国自杀
     year: 92

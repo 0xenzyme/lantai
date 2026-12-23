@@ -71,6 +71,7 @@ experiences:
       - work: 资治通鉴
         part: 卷七十·魏纪二
         kind: classic
+    personalActivity: true
   - id: fuguo-jiangjun
     label: 加辅国将军
     year: 243
@@ -86,6 +87,7 @@ experiences:
       - work: 资治通鉴
         part: 卷七十四·魏纪六
         kind: classic
+    personalActivity: true
   - id: shou-shangshu-ling
     label: 守尚书令
     year: 244
@@ -98,6 +100,7 @@ experiences:
       - work: 资治通鉴
         part: 卷七十四·魏纪六
         kind: classic
+    personalActivity: true
 ---
 
 董允字休昭，南郡人，掌军中郎将董和之子。和字幼宰，枝江人。费祎留益土，与汝南许叔龙、南郡董允齐名。许靖丧子，允与祎欲共会其葬所。允白父和请车，和遣开后鹿车给之。允有难载之色。祎便从前先上。及于丧所，诸葛亮及诸贵人悉集，车乘甚鲜，允犹神色未泰，而祎晏然自若。持车人还，和问之，知其如此，乃谓允曰：「吾常疑汝于文伟优劣未别也。而今而后，吾意了矣。」先主立太子，允以选为舍人，徙洗马。后主袭位，迁黄门侍郎。

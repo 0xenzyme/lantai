@@ -58,6 +58,7 @@ experiences:
       - work: 史记
         part: 卷010·孝文本纪
         kind: classic
+    personalActivity: true
   - id: chu-rouxing
     label: 缇萦上书，除肉刑
     year: -167
@@ -68,6 +69,7 @@ experiences:
       - work: 史记
         part: 卷010·孝文本纪
         kind: classic
+    personalActivity: true
   - id: xiliu-laojun
     label: 匈奴入边，周亚夫细柳屯军
     year: -158
@@ -78,6 +80,7 @@ experiences:
       - work: 史记
         part: 卷057·绛侯周勃世家
         kind: classic
+    personalActivity: true
   - id: wen-di-beng
     label: 崩于未央宫，遗诏薄葬
     year: -157

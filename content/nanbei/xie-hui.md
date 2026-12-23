@@ -36,6 +36,7 @@ experiences:
       - work: 宋书
         part: 谢晦传
         kind: classic
+    personalActivity: true
   - id: xie-hui-jingzhou
     label: 出镇荆州
     year: 424
@@ -46,6 +47,7 @@ experiences:
       - work: 宋书
         part: 谢晦传
         kind: classic
+    personalActivity: true
   - id: xie-hui-qibing
     label: 西讨举兵
     year: 426
@@ -56,6 +58,7 @@ experiences:
       - work: 宋书
         part: 谢晦传
         kind: classic
+    personalActivity: true
 ---
 
 谢晦字宣明，陈郡阳夏人，出自东晋名门。早岁机敏，高祖镇京口，举为太尉参军，典狱刑罚应答如流，一日擢刑狱贼曹；义熙中分判扬豫土断，以平允称。喜怒不形，眉目如画，兼涉文义，自征关洛以来，机要军书多委晦与曜；与刘穆之稍争权柄，穆之世不迁侍中，穆之丧始转从事中郎。

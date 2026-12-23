@@ -58,6 +58,7 @@ experiences:
       - work: 辽史
         part: 卷9·景宗本纪下
         kind: classic
+    personalActivity: true
   - id: shou-guming
     label: 受景宗顾命，总领宿卫
     year: 982
@@ -73,6 +74,7 @@ experiences:
       - work: 辽史
         part: 卷71·后妃传
         kind: classic
+    personalActivity: true
   - id: sanjing-shenyu
     label: 请禁三京审案受托与滥刑
     year: 994
@@ -82,6 +84,7 @@ experiences:
       - work: 辽史
         part: 卷82·耶律隆运传
         kind: classic
+    personalActivity: true
   - id: jianbei-shumiyuan
     label: 兼知北院枢密使事
     year: 999
@@ -94,6 +97,7 @@ experiences:
       - work: 辽史
         part: 卷82·耶律隆运传
         kind: classic
+    personalActivity: true
   - id: ciming-longyun
     label: 获赐名隆运
     year: 1010
@@ -106,6 +110,7 @@ experiences:
       - work: 辽史
         part: 卷14·圣宗本纪五
         kind: classic
+    personalActivity: true
 ---
 
 《辽史》以耶律隆运之名为韩德让立传。德让是韩匡嗣之子，最初侍奉景宗，在枢密院做过通事，后任上京皇城使，代父任上京留守，又代父守南京。乾亨元年（979），宋军取河东，乘胜进围辽南京。城外的辽将已经败退，城中的人也因宋军招降威胁而动摇。德让登上城头，日夜守御，直到援军赶到解围。高梁河一战，宋军败走，他又出兵截击。《景宗本纪》记战后朝廷褒奖三人：韩德让、耶律学古、刘弘。诏书表彰的正是他们在围城时安定人心、保住城池的功劳。德让因功授辽兴军节度使，乾亨三年又任南院枢密使。

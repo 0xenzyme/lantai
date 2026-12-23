@@ -47,6 +47,7 @@ experiences:
       - work: 明史
         part: 卷196·夏言传
         kind: classic
+    personalActivity: true
   - id: xia-yan-shangshu
     label: 去谏官未浃岁拜六卿，代李时为礼部尚书
     year: 1531
@@ -57,6 +58,7 @@ experiences:
       - work: 明史
         part: 卷196·夏言传
         kind: classic
+    personalActivity: true
   - id: xia-yan-shoufu
     label: 闰十二月入阁参机务，十七年冬为首辅
     year: 1536
@@ -71,6 +73,7 @@ experiences:
       - work: 明史
         part: 卷110·宰辅年表
         kind: classic
+    personalActivity: true
   - id: xia-yan-hetao
     label: 赞决复河套议，为严嵩所构，弃市
     year: 1548
@@ -84,6 +87,7 @@ experiences:
       - work: 明史
         part: 卷110·宰辅年表
         kind: classic
+    personalActivity: true
 ---
 
 夏言，字公谨，江西贵溪人，父夏鼎官临清知州。正德十二年举进士，授行人，擢兵科给事中；性警敏，善属文，居言路謇谔自负。世宗嗣位，疏请召阁臣面决章疏，不宜径发中旨，帝嘉纳之；奉诏核亲军及京卫冗员，汰三千二百人。嘉靖初出按庄田，悉夺还民产，劾中官赵霦、建昌侯张延龄，疏凡七上，屡迁兵科都给事中。

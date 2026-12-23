@@ -59,6 +59,7 @@ experiences:
       - work: 宋史
         part: 卷四百二十七·列传第一百八十六·道学一·张载
         kind: classic
+    personalActivity: true
   - id: jinshi
     label: 嘉祐二年登进士第调祁州司法，与二程论易于京师坐虎皮讲学
     year: 1057
@@ -69,6 +70,7 @@ experiences:
       - work: 宋史
         part: 卷四百二十七·列传第一百八十六·道学一·张载
         kind: classic
+    personalActivity: true
   - id: hengqu-jiangxue
     label: 熙宁初讲学横渠镇，立横渠四句创关学，撰正蒙西铭
     year: 1069
@@ -79,6 +81,7 @@ experiences:
       - work: 宋史
         part: 卷四百二十七·列传第一百八十六·道学一·张载
         kind: classic
+    personalActivity: true
   - id: cu-lintong
     label: 熙宁十年知太常礼院议礼不合引疾归，十二月卒于临潼
     year: 1077

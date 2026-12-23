@@ -52,6 +52,7 @@ experiences:
       - work: 汉书
         part: 卷078·萧望之传
         kind: classic
+    personalActivity: true
   - id: xiongnu-yili
     label: 议匈奴单于朝仪，待以客礼位诸侯王上
     year: -51
@@ -62,6 +63,7 @@ experiences:
       - work: 汉书
         part: 卷078·萧望之传
         kind: classic
+    personalActivity: true
   - id: yizhao-fuzheng
     label: 宣帝遗诏辅政，领尚书事
     year: -49
@@ -72,6 +74,7 @@ experiences:
       - work: 汉书
         part: 卷078·萧望之传
         kind: classic
+    personalActivity: true
   - id: shixian-gou-xian
     label: 议罢中书宦官，为弘恭石显所谮免官
     year: -47
@@ -82,6 +85,7 @@ experiences:
       - work: 汉书
         part: 卷078·萧望之传
         kind: classic
+    personalActivity: true
   - id: yin-zhen
     label: 再被奏下狱，饮鸩自杀
     year: -47

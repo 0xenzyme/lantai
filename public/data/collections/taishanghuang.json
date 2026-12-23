@@ -283,7 +283,8 @@
     "members",
     "timeline",
     "relations",
-    "events"
+    "events",
+    "works"
   ],
   "defaultView": "overview",
   "sources": [
@@ -919,6 +920,11 @@
             "kind": "event",
             "id": "shaoxing-heyi",
             "occurrence": 1
+          },
+          {
+            "text": "采石",
+            "kind": "place",
+            "id": "caishi"
           }
         ]
       },
@@ -1004,6 +1010,11 @@
             "text": "采石之战",
             "kind": "event",
             "id": "caishi-zhizhan"
+          },
+          {
+            "text": "符离",
+            "kind": "place",
+            "id": "fuli"
           },
           {
             "text": "隆兴北伐",

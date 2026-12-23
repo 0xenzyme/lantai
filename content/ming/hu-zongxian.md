@@ -45,6 +45,7 @@ experiences:
       - work: 明史
         part: 卷205·列传第九十三
         kind: classic
+    personalActivity: true
   - id: an-zhejiang-1554
     label: 出按浙江，谄附文华
     year: 1554
@@ -54,6 +55,7 @@ experiences:
       - work: 明史
         part: 卷205·列传第九十三
         kind: classic
+    personalActivity: true
   - id: liangzhuang-po-xuhai-1556
     label: 代督军务，梁庄破徐海
     year: 1556
@@ -66,6 +68,7 @@ experiences:
       - work: 明史
         part: 卷205·列传第九十三
         kind: classic
+    personalActivity: true
   - id: zhi-wang-zhi-1557
     label: 兼抚浙江，诱执汪直
     year: 1557
@@ -75,6 +78,7 @@ experiences:
       - work: 明史
         part: 卷205·列传第九十三
         kind: classic
+    personalActivity: true
   - id: xia-yu-1565
     label: 获遣下狱，瘐死
     year: 1565
@@ -88,6 +92,7 @@ experiences:
       - work: 明史
         part: 卷18·世宗本纪二
         kind: classic
+    personalActivity: true
 ---
 
 胡宗宪，字汝贞，绩溪人。嘉靖十七年（1538）成进士，历知益都、余姚二县，擢御史，巡按宣、大。诏徙大同左卫军于阳和、独石，军士聚哗，单骑慰谕，许以勿徙，事乃定。三十三年（1554）出按浙江，时汪直据五岛煽倭入寇，徐海、陈东、麻叶等分巢柘林、乍浦、川沙洼，日扰郡邑。总督张经、巡抚李天宠不附督察军务的赵文华，独宗宪附之；文华恃严嵩内援，大悦而与之合力排去二人。王江泾之捷本出张经，文华尽掩其功归于宗宪，经遂得罪；寻又构陷李天宠，超擢宗宪右佥都御史代之。

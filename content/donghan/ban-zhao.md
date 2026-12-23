@@ -94,6 +94,7 @@ experiences:
       - work: 后汉书
         part: 卷47·班超传
         kind: classic
+    personalActivity: true
   - id: lin-chao-yu-wen
     label: 邓太后临朝，与闻政事
     year: 106
@@ -107,6 +108,7 @@ experiences:
       - work: 后汉书
         part: 列女传
         kind: classic
+    personalActivity: true
   - id: shu-xu-deng-zhi
     label: 疏许邓骘乞身归第
     year: 107
@@ -117,6 +119,7 @@ experiences:
       - work: 后汉书
         part: 列女传
         kind: classic
+    personalActivity: true
   - id: zuo-nv-jie
     label: 作《女诫》七篇
     yearAccuracy: unknown

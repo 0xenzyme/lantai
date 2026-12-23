@@ -69,6 +69,7 @@ experiences:
       - work: 明史
         part: 卷250·孙承宗传
         kind: classic
+    personalActivity: true
   - id: sun-chengzong-dutiao
     label: 天启二年拜大学士掌兵部，寻自请督师
     year: 1622
@@ -79,6 +80,7 @@ experiences:
       - work: 明史
         part: 卷250·孙承宗传
         kind: classic
+    personalActivity: true
   - id: sun-chengzong-retire
     label: 天启五年柳河败后致仕归里
     year: 1625
@@ -88,6 +90,7 @@ experiences:
       - work: 明史
         part: 卷250·孙承宗传
         kind: classic
+    personalActivity: true
   - id: sun-chengzong-jingqinwang
     label: 崇祯二年己巳勤王，总督京城守御
     year: 1629
@@ -98,6 +101,7 @@ experiences:
       - work: 明史
         part: 卷250·孙承宗传
         kind: classic
+    personalActivity: true
   - id: sun-chengzong-fusicheng
     label: 崇祯三年收复滦迁永遵四城
     year: 1630
@@ -108,6 +112,7 @@ experiences:
       - work: 明史
         part: 卷250·孙承宗传
         kind: classic
+    personalActivity: true
 ---
 
 孙承宗，字稚绳，高阳人。早年为县学生，授经边郡，往来飞狐、拒马之间，直走白登，喜从材官老兵究问险要厄塞，用是晓畅边事。万历三十二年（1604）登进士第二人，授编修，进中允。梃击案起，大学士吴道南以咨承宗，他答：「不可深问」道南如其言，具揭上之，事遂定。熹宗即位，以左庶子充日讲官，帝每听承宗讲，辄曰「心开」，故眷注特殷。天启元年进少詹事；时沈、辽相继失陷，廷臣以承宗知兵，推主东事，二年擢礼部右侍郎。

@@ -42,6 +42,7 @@ experiences:
       - work: 晋书
         part: 卷113·苻坚载记上
         kind: classic
+    personalActivity: true
   - id: jinyang-tunnel-370
     label: 地道入晋阳，大呼斩关
     year: 370
@@ -52,6 +53,7 @@ experiences:
       - work: 资治通鉴
         part: 卷102·晋纪二十四·太和五年
         kind: classic
+    personalActivity: true
   - id: luchuan-charge-370
     label: 潞川驰突燕阵破慕容评
     year: 370
@@ -62,6 +64,7 @@ experiences:
       - work: 资治通鉴
         part: 卷102·晋纪二十四·太和五年
         kind: classic
+    personalActivity: true
   - id: feishui-front-383
     label: 为淝水前锋，败谢石逼肥水
     year: 383
@@ -75,6 +78,7 @@ experiences:
       - work: 晋书
         part: 卷114·苻坚载记下
         kind: classic
+    personalActivity: true
   - id: jinyang-kingmaker-386
     label: 迎苻丕入晋阳，拜司空进太尉
     year: 386

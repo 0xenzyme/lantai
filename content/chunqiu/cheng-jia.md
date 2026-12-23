@@ -26,6 +26,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷19
         kind: classic
+    personalActivity: true
   - id: chengjia-weichao
     label: 执舒子并围巢
     year: -615
@@ -35,6 +36,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷19
         kind: classic
+    personalActivity: true
   - id: chengjia-yunansi
     label: 郢乱中遇刺未遂
     year: -613

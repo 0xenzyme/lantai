@@ -63,6 +63,7 @@ experiences:
       - work: 新五代史
         part: 卷62·南唐世家第二·李煜
         kind: classic
+    personalActivity: true
   - id: jiangnan-guozhu
     label: 改称江南国主
     year: 971
@@ -73,6 +74,7 @@ experiences:
       - work: 宋史
         part: 卷478·南唐李氏世家·李煜
         kind: classic
+    personalActivity: true
   - id: mie-nantang
     label: 灭南唐
     event: mie-nantang

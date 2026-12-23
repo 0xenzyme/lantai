@@ -134,6 +134,7 @@ experiences:
       - work: 资治通鉴
         part: 卷239·唐纪五十五
         kind: classic
+    personalActivity: true
   - id: jin-liujing
     label: 与路随进《六经法言》改中书舍人
     year: 822
@@ -149,6 +150,7 @@ experiences:
       - work: 旧唐书
         part: 卷159·列传第一百九 韦处厚
         kind: classic
+    personalActivity: true
   - id: jiu-li-shen
     label: 上疏营救李绅并谏敬宗畋游
     year: 824
@@ -169,6 +171,7 @@ experiences:
       - work: 新唐书
         part: 卷142·列传第六十七 韦处厚
         kind: classic
+    personalActivity: true
   - id: dingce-baixiang
     label: 定内难礼仪并拜平章事
     year: 826
@@ -184,6 +187,7 @@ experiences:
       - work: 资治通鉴
         part: 卷243·唐纪五十九
         kind: classic
+    personalActivity: true
   - id: yan-ying-zu
     label: 延英奏对疾作一夕而卒
     year: 828

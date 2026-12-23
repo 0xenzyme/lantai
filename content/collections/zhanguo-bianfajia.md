@@ -64,6 +64,7 @@ views:
   - timeline
   - relations
   - events
+  - works
 defaultView: overview
 path:
   - label: 魏国：丰年为什么要买粮

@@ -60,6 +60,7 @@ experiences:
       - work: 宋史
         part: 卷四百五十一·陆秀夫传
         kind: classic
+    personalActivity: true
   - id: lu-xiufu-fengbiao
     label: 德祐二年奉表求和于伯颜，力辞不达退保温州立益王
     year: 1276
@@ -70,6 +71,7 @@ experiences:
       - work: 宋史
         part: 卷四百五十一·陆秀夫传
         kind: classic
+    personalActivity: true
   - id: lu-xiufu-zuoxiang
     label: 景炎三年任左丞相兼枢密院事，辅幼帝昺维系行朝
     year: 1278
@@ -80,6 +82,7 @@ experiences:
       - work: 宋史
         part: 卷四百五十一·陆秀夫传
         kind: classic
+    personalActivity: true
   - id: yashan-zhizhan
     label: 祥兴二年崖山战败负幼帝蹈海，宋末残余社稷至此终结
     yearAccuracy: unknown

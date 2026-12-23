@@ -25,6 +25,7 @@ experiences:
       - work: 史記
         part: 秦始皇本紀
         kind: classic
+    personalActivity: true
   - id: teng-han
     label: 攻韩俘韩王安
     year: -230
@@ -47,6 +48,7 @@ experiences:
       - work: 資治通鑑
         part: 卷六
         kind: classic
+    personalActivity: true
 ---
 
 内史腾的生年、籍贯与早年履历，史书不载。他第一次出现在史籍，是秦王政十六年（前231）：韩国献出南阳地，秦发兵接收，《史记·秦始皇本纪》记作"十六年九月，发卒受地韩南阳假守腾"，即以腾为代理郡守接收其地；《资治通鉴》同年记"韩献南阳地"，秋九月"发卒受地于韩"，未提腾名。这是他登上史书的第一笔：一项具体的差事，一个"假守"的临时官位。同年秦"初令男子书年"，开始登记男子年龄，魏也向秦献地。

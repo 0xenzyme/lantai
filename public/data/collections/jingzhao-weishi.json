@@ -32,6 +32,16 @@
       {
         "text": "韦处厚",
         "personId": "wei-chu-hou"
+      },
+      {
+        "text": "钟离",
+        "kind": "place",
+        "id": "zhongli"
+      },
+      {
+        "text": "玉壁",
+        "kind": "place",
+        "id": "yubi"
       }
     ],
     "summary": [
@@ -99,6 +109,13 @@
         "text": "钟离之战",
         "kind": "event",
         "id": "zhongli-zhizhan"
+      }
+    ],
+    "member:wei-xiaokuan": [
+      {
+        "text": "玉壁",
+        "kind": "place",
+        "id": "yubi"
       }
     ],
     "member:wei-juyuan": [
@@ -311,6 +328,11 @@
             "text": "江夏",
             "kind": "place",
             "id": "jiangxia"
+          },
+          {
+            "text": "钟离",
+            "kind": "place",
+            "id": "zhongli"
           }
         ]
       },
@@ -351,6 +373,11 @@
             "text": "潼关",
             "kind": "place",
             "id": "tongguan"
+          },
+          {
+            "text": "玉壁",
+            "kind": "place",
+            "id": "yubi"
           }
         ]
       }
@@ -692,6 +719,9 @@
       "yearAccuracy": "exact",
       "place": "钟离",
       "placeNow": "今安徽凤阳东北",
+      "placeIds": [
+        "zhongli"
+      ],
       "belligerents": [
         "nan",
         "bei"
@@ -748,6 +778,11 @@
           {
             "text": "韦叡",
             "personId": "wei-rui"
+          },
+          {
+            "text": "钟离",
+            "kind": "place",
+            "id": "zhongli"
           }
         ]
       }

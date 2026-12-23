@@ -16,6 +16,11 @@
       {
         "text": "蔡祐",
         "personId": "cai-you"
+      },
+      {
+        "text": "高平",
+        "kind": "place",
+        "id": "gaoping"
       }
     ],
     "summary": [
@@ -34,6 +39,11 @@
       {
         "text": "蔡祐",
         "personId": "cai-you"
+      },
+      {
+        "text": "高平",
+        "kind": "place",
+        "id": "gaoping"
       }
     ],
     "listBasis": [
@@ -52,12 +62,24 @@
       {
         "text": "蔡祐",
         "personId": "cai-you"
+      },
+      {
+        "text": "高平",
+        "kind": "place",
+        "id": "gaoping"
       }
     ],
     "member:cai-wenji": [
       {
         "text": "蔡邕",
         "personId": "cai-yong"
+      }
+    ],
+    "member:cai-you": [
+      {
+        "text": "高平",
+        "kind": "place",
+        "id": "gaoping"
       }
     ]
   },
@@ -368,7 +390,16 @@
           "text": "贺拔岳",
           "personId": "heba-yue"
         }
-      ]
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "高平",
+            "kind": "place",
+            "id": "gaoping"
+          }
+        ]
+      }
     }
   ],
   "resolvedRelations": [

@@ -13,6 +13,8 @@ yearNote: 万历二十七年三月受命，二十八年二月出师，六月丁�
 endYear: 1600
 endYearAccuracy: exact
 place: 播州
+placeIds:
+  - bozhou
 polity:
   - ming
 people:

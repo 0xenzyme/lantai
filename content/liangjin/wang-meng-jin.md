@@ -34,6 +34,7 @@ experiences:
       - work: 晋书
         part: 卷093·外戚·王濛
         kind: classic
+    personalActivity: true
   - id: jianyuan1-sihao
     label: 与谢尚同伺殷浩出处以卜江左兴亡
     year: 343
@@ -44,6 +45,7 @@ experiences:
       - work: 资治通鉴
         part: 卷097·晋纪十九·建元元年
         kind: classic
+    personalActivity: true
   - id: yonghe1-tanke
     label: 为简文「入室之宾」，与刘惔并为谈客
     year: 345

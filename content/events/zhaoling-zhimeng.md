@@ -11,6 +11,8 @@ yearAccuracy: exact
 yearNote: 《春秋·僖公四年》諸侯侵蔡蔡潰、遂伐楚次於陘，「楚屈完來盟於師，盟於召陵」；《史記·秦本紀》繆公四年「其歲，齊桓公伐楚，至邵陵」。僖公四年＝前656。
 place: 召陵
 placeNow: 今河南省漯河市召陵区（郾城东）
+placeIds:
+  - zhaoling
 polity:
   - qi
   - chu

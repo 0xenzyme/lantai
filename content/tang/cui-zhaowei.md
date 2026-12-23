@@ -33,6 +33,7 @@ experiences:
       - work: 旧唐书
         part: 崔昭纬传
         kind: classic
+    personalActivity: true
   - id: cui-zhaowei-xingyu
     label: 勾结王行瑜祸乱
     year: 895
@@ -44,6 +45,7 @@ experiences:
       - work: 旧唐书
         part: 崔昭纬传
         kind: classic
+    personalActivity: true
   - id: cui-zhaowei-zisi
     label: 贬所赐死
     year: 896

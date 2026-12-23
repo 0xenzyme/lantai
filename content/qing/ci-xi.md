@@ -36,6 +36,7 @@ experiences:
       - work: 清史稿
         part: 卷214·后妃传·孝钦显皇后
         kind: classic
+    personalActivity: true
   - id: xinyou-zhengbian
     label: 御养心殿垂帘听政
     yearAccuracy: unknown
@@ -54,6 +55,7 @@ experiences:
       - work: 清史稿
         part: 卷23·德宗本纪
         kind: classic
+    personalActivity: true
   - id: wuxu-bianfa
     label: 复出训政幽瀛台
     yearAccuracy: unknown
@@ -72,6 +74,7 @@ experiences:
       - work: 清史稿
         part: 卷214·后妃传·孝钦显皇后
         kind: classic
+    personalActivity: true
   - id: ci-xi-li-xuantong
     label: 定策立宣统次日崩
     year: 1908

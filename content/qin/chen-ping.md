@@ -54,6 +54,7 @@ experiences:
       - work: 史记
         part: 卷056·陈丞相世家
         kind: classic
+    personalActivity: true
   - id: fanjian-zhongli
     label: 捐金行反间，离间项王君臣
     year: -204
@@ -64,6 +65,7 @@ experiences:
       - work: 史记
         part: 卷056·陈丞相世家
         kind: classic
+    personalActivity: true
   - id: weiyou-yunmeng
     label: 献伪游云梦计，擒楚王韩信
     year: -201
@@ -74,6 +76,7 @@ experiences:
       - work: 史记
         part: 卷056·陈丞相世家
         kind: classic
+    personalActivity: true
   - id: zhulv-zhiluan
     label: 与周勃合谋诛诸吕，迎立文帝
     yearAccuracy: unknown

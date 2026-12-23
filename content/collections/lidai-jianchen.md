@@ -100,6 +100,7 @@ views:
   - timeline
   - relations
   - events
+  - works
 defaultView: overview
 path:
   - label: 屈原：谏怀王勿入秦

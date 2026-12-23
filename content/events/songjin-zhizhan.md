@@ -14,6 +14,8 @@ yearNote: 崇祯十四年七月驻松山，八月夜溃。崇德七年二月松�
 endYear: 1642
 endYearAccuracy: exact
 place: 松山
+placeIds:
+  - songshan-jinzhou
 belligerents:
   - ming
   - qing

@@ -173,6 +173,9 @@
       "role": "书西明寺《金刚经碑》，兼取欧阳询、虞世南、褚遂良等人的笔法"
     }
   ],
+  "events": [
+    "yiwen-leiju"
+  ],
   "dynasties": [
     "tang"
   ],
@@ -180,6 +183,7 @@
     "overview",
     "members",
     "timeline",
+    "events",
     "works"
   ],
   "defaultView": "overview",
@@ -554,5 +558,64 @@
     }
   ],
   "resolvedRelations": [],
-  "eventRecords": []
+  "eventRecords": [
+    {
+      "id": "yiwen-leiju",
+      "name": "《艺文类聚》修成进呈",
+      "display": "艺文类聚",
+      "kind": "point",
+      "type": "cultural",
+      "catalogs": [
+        "history"
+      ],
+      "importance": 2,
+      "year": 624,
+      "yearAccuracy": "exact",
+      "placeIds": [
+        "changan"
+      ],
+      "polity": [
+        "tang"
+      ],
+      "people": [
+        "ouyang-xun",
+        "chen-shu-da",
+        "li-yuan"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "desc": "武德七年，欧阳询等进呈《艺文类聚》一百卷，高祖赐帛二百段。此书由裴矩、陈叔达等同修，按事类汇集旧籍与诗文，使读者可就一题查考前代记述与篇章。",
+      "sources": [
+        {
+          "work": "旧唐书",
+          "part": "卷一百八十九上·儒学传·欧阳询",
+          "kind": "classic"
+        },
+        {
+          "work": "新唐书",
+          "part": "卷五十九·艺文志",
+          "kind": "classic"
+        },
+        {
+          "work": "陕西省志",
+          "part": "第七十卷·出版志",
+          "note": "《艺文类聚》在长安编纂。",
+          "kind": "modern"
+        }
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "欧阳询",
+            "personId": "ouyang-xun"
+          },
+          {
+            "text": "陈叔达",
+            "personId": "chen-shu-da"
+          }
+        ]
+      }
+    }
+  ]
 }

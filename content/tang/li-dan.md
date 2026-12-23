@@ -61,6 +61,7 @@ experiences:
       - work: 资治通鉴
         part: 卷二百零三至二百一十一
         kind: classic
+    personalActivity: true
   - id: tanglong-zhibian
     label: 隆基诛灭韦氏复辟登基，改元景云整饬纲纪
     yearAccuracy: unknown
@@ -86,6 +87,7 @@ experiences:
       - work: 新唐书
         part: 卷5·本纪第五 睿宗
         kind: classic
+    personalActivity: true
 ---
 
 高宗第八子，武则天幼子，初名旭轮，总章二年去旭字改名轮，仪凤三年又改名旦。李旦生而长于宫禁，为人谦恭仁厚、好学工草隶，晓声律，尤爱文字训诂之书。历封殷王、豫王、冀王、相王。嗣圣元年（684）二月，高宗崩逝未久，武则天因唐中宗李显意图任用外戚韦玄贞而悍然废中宗为庐陵王，迁于房州。己未，武则天遂立豫王旦为皇帝，是为唐睿宗，赦天下改元文明。然而李旦名为天下之主，实为深宫傀儡，武后临朝称制总揽万机，居南面发号施令，睿宗不得居正殿，亦不得过问政事，居于别殿幽居自守。

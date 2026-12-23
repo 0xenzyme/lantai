@@ -14,6 +14,9 @@
   "yearAccuracy": "exact",
   "yearNote": "绍兴十年七月己酉。同月壬戌班师。",
   "place": "郾城",
+  "placeIds": [
+    "yancheng"
+  ],
   "belligerents": [
     "song",
     "jin-chao"
@@ -51,6 +54,11 @@
         "personId": "yue-fei"
       },
       {
+        "text": "郾城",
+        "kind": "place",
+        "id": "yancheng"
+      },
+      {
         "text": "绍兴和议",
         "kind": "event",
         "id": "shaoxing-heyi"
@@ -60,6 +68,11 @@
       {
         "text": "岳飞",
         "personId": "yue-fei"
+      },
+      {
+        "text": "郾城",
+        "kind": "place",
+        "id": "yancheng"
       }
     ]
   },
@@ -133,6 +146,7 @@
     }
   ],
   "collections": [
+    "songci-mingjia",
     "nansong-zhongxing-sijiang"
   ]
 }

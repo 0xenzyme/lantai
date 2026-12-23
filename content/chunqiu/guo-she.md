@@ -29,6 +29,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷12
         kind: classic
+    personalActivity: true
   - id: guoshe-mi
     label: 反对向秦输粟
     year: -646
@@ -38,6 +39,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷12
         kind: classic
+    personalActivity: true
   - id: guoshe-han
     label: 韩原之战迎秦伯
     year: -645

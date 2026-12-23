@@ -38,6 +38,7 @@ experiences:
       - work: 旧唐书
         part: 裴行俭传
         kind: classic
+    personalActivity: true
   - id: pei-xingjian-dingxiang
     label: 定襄大破突厥
     year: 680
@@ -49,6 +50,7 @@ experiences:
       - work: 旧唐书
         part: 裴行俭传
         kind: classic
+    personalActivity: true
   - id: pei-xingjian-jinyadao
     label: 授金牙道大总管
     year: 682
@@ -59,6 +61,7 @@ experiences:
       - work: 旧唐书
         part: 裴行俭传
         kind: classic
+    personalActivity: true
 ---
 
 裴行俭出自绛州闻喜裴氏，祖辈受封琅邪公；父亲裴仁基陷于王世充后谋归唐，事泄遇害，唐初追赠原州都督。行俭幼凭门荫进入弘文馆，贞观中举明经，任左屯卫仓曹参军。苏定方看重他的才能，把用兵奇术尽数传授。显庆二年，他任长安县令；高宗欲废王皇后、立武昭仪时，行俭与长孙无忌、褚遂良私下议论，遭人诬陷，左迁西州都督府长史。

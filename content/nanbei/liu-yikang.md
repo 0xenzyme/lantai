@@ -34,6 +34,7 @@ experiences:
       - work: 宋书
         part: 彭城王义康传
         kind: classic
+    personalActivity: true
   - id: liu-yikang-jiangzhou
     label: 贬徙江州
     year: 440
@@ -44,6 +45,7 @@ experiences:
       - work: 宋书
         part: 彭城王义康传
         kind: classic
+    personalActivity: true
   - id: liu-yikang-ancheng
     label: 赐死安成
     year: 451

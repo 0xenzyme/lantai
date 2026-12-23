@@ -77,6 +77,14 @@ relations:
   - source: yang-biao-donghan
     target: yang-xiu
     type: kin
+events:
+  - kaihuang-lv
+  - keju-kaishi
+  - renshou-gongbian
+  - sui-mie-chen
+  - yang-jian-dai-zhou
+  - yang-xuangan-zhiluan
+  - yingjian-dongdu
 dynasties:
   - western-han
   - eastern-han
@@ -91,6 +99,7 @@ views:
   - members
   - timeline
   - relations
+  - events
   - works
 defaultView: overview
 sources:

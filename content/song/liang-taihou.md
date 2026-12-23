@@ -43,6 +43,7 @@ experiences:
         work: 宋史
         part: 卷486·夏国下
         kind: classic
+    personalActivity: true
   - id: zhu-liqing-duzheng
     label: 诛李清而夺秉常政，秉常见囚
     year: 1081
@@ -51,6 +52,7 @@ experiences:
     sources:
       - *a1
     place: 兴庆府
+    personalActivity: true
   - id: jianbi-qingye
     label: 采坚壁清野之策，五路宋师无功
     year: 1081
@@ -59,6 +61,7 @@ experiences:
     sources:
       - *a1
     place: 灵州
+    personalActivity: true
   - id: yongle-zhisheng
     label: 永乐城之战大破宋军
     year: 1082
@@ -67,6 +70,7 @@ experiences:
     sources:
       - *a1
     place: 永乐城
+    personalActivity: true
   - id: yuanfeng-bahao
     label: 元丰八年薨，宋辽皆遣使吊祭
     year: 1085

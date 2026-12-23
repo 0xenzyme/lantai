@@ -39,10 +39,10 @@ relations:
     target: cao-zhi
     type: kin
 events:
-  - guandu-zhizhan
-  - chibi-zhizhan
   - caocao-jianweiguo
   - caopi-shou-chan
+  - chibi-zhizhan
+  - guandu-zhizhan
 dynasties:
   - eastern-han
   - three-kingdoms

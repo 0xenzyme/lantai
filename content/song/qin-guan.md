@@ -58,6 +58,7 @@ experiences:
       - work: 宋史
         part: 卷四百四十四·列传第二百〇三·文苑六·秦观
         kind: classic
+    personalActivity: true
   - id: jinshi
     label: 元丰八年登进士第授定海主簿，苏轼荐入太学博士正字
     year: 1085
@@ -68,6 +69,7 @@ experiences:
       - work: 宋史
         part: 卷四百四十四·列传第二百〇三·文苑六·秦观
         kind: classic
+    personalActivity: true
   - id: shaosheng-bian
     label: 绍圣元年坐元祐党籍贬通判杭州，徙处州郴州雷州编管
     year: 1094
@@ -78,6 +80,7 @@ experiences:
       - work: 宋史
         part: 卷四百四十四·列传第二百〇三·文苑六·秦观
         kind: classic
+    personalActivity: true
   - id: cu-tengzhou
     label: 元符三年遇赦北还至藤州华光亭，索水笑视而卒享年五十二
     year: 1100

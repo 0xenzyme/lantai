@@ -52,6 +52,7 @@ experiences:
       - work: 资治通鉴
         part: 卷178·隋纪
         kind: classic
+    personalActivity: true
   - id: qutu-tong-chousang
     label: 东行被俘，受任唐兵部尚书
     year: 617
@@ -65,6 +66,7 @@ experiences:
       - work: 资治通鉴
         part: 卷184·隋纪
         kind: classic
+    personalActivity: true
   - id: qutu-tong-luoyang
     label: 与齐王分兵围守洛阳
     year: 621
@@ -78,6 +80,7 @@ experiences:
       - work: 资治通鉴
         part: 卷189·唐纪
         kind: classic
+    personalActivity: true
 ---
 
 屈突通家居长安。隋开皇十七年，他奉命清查陇西官牧，查出隐匿的马二万余匹。隋文帝大怒，打算处死太仆卿慕容悉达与牧监官吏千余人。屈突通却为他们求情，甚至愿以一身代死。文帝终于减免众人死罪，此后愈发信任他。他执法严峻，即便亲属犯法也不宽纵。弟弟屈突盖任长安令，同样以严整著称，当时人甚至编了歌谣，把兄弟二人并称。到炀帝时，屈突通已升任左骁卫大将军。

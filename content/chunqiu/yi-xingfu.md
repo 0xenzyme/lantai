@@ -35,6 +35,7 @@ experiences:
       - work: 春秋左傳正義
         part: 宣公九年
         kind: classic
+    personalActivity: true
   - id: flees-to-chu
     label: 陈灵公遇弑后与孔宁奔楚
     year: -599

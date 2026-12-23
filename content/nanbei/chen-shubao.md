@@ -68,6 +68,7 @@ experiences:
       - work: 陈书
         part: 卷六·本纪第六·后主纪
         kind: classic
+    personalActivity: true
   - id: ji-wei-582
     label: 太建十四年即皇帝位
     year: 582
@@ -77,6 +78,7 @@ experiences:
       - work: 陈书
         part: 卷六·本纪第六·后主纪
         kind: classic
+    personalActivity: true
   - id: sui-mie-chen
     label: 隋灭陈
     yearAccuracy: unknown

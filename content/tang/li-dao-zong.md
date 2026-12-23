@@ -39,6 +39,7 @@ experiences:
       - work: 旧唐书
         part: 卷60·宗室传 江夏王道宗
         kind: classic
+    personalActivity: true
   - id: song-wencheng
     label: 持节送文成公主入吐蕃
     year: 641
@@ -50,6 +51,7 @@ experiences:
       - work: 旧唐书
         part: 卷196上·列传第一百四十六上 吐蕃
         kind: classic
+    personalActivity: true
   - id: fangyiai-liu
     label: 房遗爱案牵连，配流象州
     year: 653
@@ -59,6 +61,7 @@ experiences:
       - work: 旧唐书
         part: 卷60·宗室传 江夏王道宗
         kind: classic
+    personalActivity: true
 ---
 
 江夏王道宗字承范，父韶追封东平王，道宗为道玄从父弟。武德元年封略阳郡公、起家左千牛备身；十七岁从太宗讨刘武周，在度索原初战失利后随行拒敌。太宗问敌势，他主张坚壁高垒，待敌粮尽自溃，太宗赞他“汝意暗与我合”；刘武周果然夜遁，追至介州后一战将其击灭。此后道宗又从平窦建德、破王世充，屡著战功。

@@ -37,6 +37,7 @@ experiences:
       - work: 資治通鑑
         part: 卷004
         kind: classic
+    personalActivity: true
   - id: lin-mianchi
     label: 渑池会上请秦王击缶
     year: -279
@@ -49,6 +50,7 @@ experiences:
       - work: 資治通鑑
         part: 卷004
         kind: classic
+    personalActivity: true
   - id: lin-pingyi
     label: 统兵攻齐至平邑
     year: -271
@@ -61,6 +63,7 @@ experiences:
       - work: 資治通鑑
         part: 卷005
         kind: classic
+    personalActivity: true
   - id: lin-changping
     label: 反对以赵括代廉颇
     year: -260

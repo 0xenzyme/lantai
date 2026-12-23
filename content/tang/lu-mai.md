@@ -28,6 +28,7 @@ experiences:
       - work: 旧唐书
         part: 卷136·列传第八十六·卢迈
         kind: classic
+    personalActivity: true
   - id: retire-illness-798
     label: 风眩罢为太子宾客
     year: 798
@@ -37,6 +38,7 @@ experiences:
       - work: 旧唐书
         part: 卷136·列传第八十六·卢迈
         kind: classic
+    personalActivity: true
 ---
 
 卢迈，字子玄，范阳人。少以孝友谨厚著称，为叔舅崔祐甫所亲重。两经及第，历太子正字、蓝田尉，以书判拔萃授河南主簿。历右补阙、侍御史、刑部吏部员外郎，因叔父兄弟居江介，值蝗灾饥岁，恳请江南上佐，授滁州刺史。入为司门郎中，迁右谏议大夫，累表陈时政得失；转给事中，遇校定考课，固让不居上考，时人重其谦抑。

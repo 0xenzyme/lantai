@@ -59,6 +59,7 @@ experiences:
       - work: 金史
         part: 卷七十四·列传第十二·宗翰传
         kind: classic
+    personalActivity: true
   - id: jingkang-zhibian
     label: 靖康之变，两路伐宋西路主帅
     yearAccuracy: unknown
@@ -84,6 +85,7 @@ experiences:
       - work: 金史
         part: 卷七十四·列传第十二·宗翰传
         kind: classic
+    personalActivity: true
   - id: zonghan-ce-li-liuyu
     label: 主议备礼册立刘豫为大齐皇帝
     year: 1130
@@ -100,6 +102,7 @@ experiences:
       - work: 续资治通鉴
         part: 卷一百零七
         kind: classic
+    personalActivity: true
   - id: zonghan-ding-chu
     label: 定议立熙宗为谙班勃极烈
     year: 1132
@@ -112,6 +115,7 @@ experiences:
       - work: 金史
         part: 卷七十四·列传第十二·宗翰传
         kind: classic
+    personalActivity: true
 ---
 
 完颜宗翰，本名粘没喝，汉语讹为粘罕，国相撒改长子，金初军政第一人。年十七，军中服其勇。及议伐辽，宗翰与太祖意合；太祖败辽师获耶律谢十，撒改使宗翰及完颜希尹来贺捷，即称帝为贺。太宗以下群臣劝进，太祖犹谦让，宗翰与阿离合懑、蒲家奴等进曰：「若不以时建号，无以系天下心。」太祖意乃决。达鲁古城之战，宗翰为右军，大败辽人。

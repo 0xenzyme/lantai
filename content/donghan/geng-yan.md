@@ -65,6 +65,7 @@ experiences:
       - work: 资治通鉴
         part: 卷39
         kind: classic
+    personalActivity: true
   - id: wenmingdian-beifayouzhou
     label: 温明殿请间议罢兵不可从，拜大将军与吴汉北发幽州十郡兵
     year: 24
@@ -78,6 +79,7 @@ experiences:
       - work: 资治通鉴
         part: 卷39
         kind: classic
+    personalActivity: true
   - id: jianwei-haozhihou
     label: 光武即位拜建威大将军，更封好畤侯
     year: 25
@@ -91,6 +93,7 @@ experiences:
       - work: 资治通鉴
         part: 卷40
         kind: classic
+    personalActivity: true
   - id: pingqi-pozhangbu
     label: 南阳建策，度河破张步平齐地，帝叹有志者事竟成
     year: 29
@@ -104,6 +107,7 @@ experiences:
       - work: 资治通鉴
         part: 卷41
         kind: classic
+    personalActivity: true
   - id: kangkui-shanglong
     label: 西拒隗嚣屯漆，从上陇，与来歙分徇安定北地
     year: 30
@@ -119,6 +123,7 @@ experiences:
       - work: 资治通鉴
         part: 卷42
         kind: classic
+    personalActivity: true
 ---
 
 耿弇字伯昭，扶风茂陵人，其先武帝时以吏二千石自巨鹿徙居。父耿况以明经为郎，王莽时为朔调连率。弇少好学，习父业，见郡尉试骑士建旗鼓、肄驰射，由是好将帅之事。王莽败，更始立，诸将擅权改易守令，耿况自以王莽所置，怀不自安。弇年二十一，辞父奉奏诣更始，行至宋子，会王郎诈称成帝子子舆起兵邯郸，从吏孙仓、卫包谋降，弇按剑斥曰「子舆弊贼，卒为降虏耳」，言「归发突骑以辚乌合之众，如摧枯折腐耳」。弇道闻光武在卢奴，驰北上谒，留署门下吏，又求归发兵定邯郸，光武笑曰「小儿曹乃有大意哉」。

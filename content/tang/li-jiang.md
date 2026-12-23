@@ -43,6 +43,7 @@ experiences:
       - work: 新唐书
         part: 卷152·列传第七十七
         kind: classic
+    personalActivity: true
   - id: tian-xing-guiming
     label: 谋田兴六州归命
     year: 812
@@ -56,6 +57,7 @@ experiences:
       - work: 资治通鉴
         part: 卷239·唐纪五十五
         kind: classic
+    personalActivity: true
   - id: nanzhong-xi-shouhai
     label: 山南西道军乱遇害
     year: 830

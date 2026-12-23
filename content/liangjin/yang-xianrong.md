@@ -34,6 +34,7 @@ experiences:
       - work: 晋书
         part: 卷031·惠羊皇后
         kind: classic
+    personalActivity: true
   - id: yongan-1-feihou
     label: 成都王颖表废后幽金墉城，旋复位
     year: 304
@@ -47,6 +48,7 @@ experiences:
       - work: 晋书
         part: 卷031·惠羊皇后
         kind: classic
+    personalActivity: true
   - id: yongjia-5-beifup
     label: 洛阳陷落，为刘曜所纳
     year: 311
@@ -60,6 +62,7 @@ experiences:
       - work: 晋书
         part: 卷031·惠羊皇后
         kind: classic
+    personalActivity: true
   - id: taixing-2-zhao-huanghou
     label: 刘曜僭号立为赵皇后
     year: 319
@@ -70,6 +73,7 @@ experiences:
       - work: 资治通鉴
         part: 卷091·晋纪十三·太兴二年
         kind: classic
+    personalActivity: true
   - id: yongchang-1-hong
     label: 永昌元年卒，谥献文皇后
     year: 322

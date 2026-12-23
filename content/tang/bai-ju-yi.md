@@ -103,6 +103,7 @@ experiences:
       - work: 旧唐书
         part: 卷166·列传第一百一十六 白居易
         kind: classic
+    personalActivity: true
   - id: wuyuanheng-bianjiangzhou
     label: 首疏请捕刺武元衡之贼，出为江州司马
     year: 815
@@ -116,6 +117,7 @@ experiences:
       - work: 资治通鉴
         part: 卷239·唐纪五十五
         kind: classic
+    personalActivity: true
   - id: hangzhou-cishi
     label: 出任杭州与苏州刺史，浚井筑堤
     year: 822
@@ -132,6 +134,7 @@ experiences:
       - work: 新唐书
         part: 卷119·列传第四十四 白居易
         kind: classic
+    personalActivity: true
   - id: xiangshan-jiulao
     label: 晚节退居洛阳，结香山九老之会
     year: 829
@@ -142,6 +145,7 @@ experiences:
       - work: 旧唐书
         part: 卷166·列传第一百一十六 白居易
         kind: classic
+    personalActivity: true
 ---
 
 太原人，后徙下邽。白居易幼年聪颖过人，五六岁学为诗，九岁谙识声韵。因藩镇割据中原战乱频仍，自少孤贫飘零，笃志苦读，口舌成疮，手肘成胝，遂以文学自见。贞元十四年始以进士就试，礼部侍郎高郢擢升甲科，吏部判入等，授秘书省校书郎；明年中拔萃甲科。元和元年四月，宪宗策试制举人，居易应才识兼茂、明于体用科，策入第四等，授盩厔尉，作长篇叙事诗《长恨歌》，借唐玄宗与杨贵妃情爱与安史离乱寄寓兴亡哀叹，文采华赡，名动京师，脍炙人口。

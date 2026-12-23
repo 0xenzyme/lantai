@@ -8,6 +8,7 @@ tags:
   - 夏商
   - 殷墟
   - 断代
+featuredOrder: 19
 readingMinutes: 4
 steps:
   - order: 1

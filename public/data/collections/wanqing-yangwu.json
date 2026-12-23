@@ -231,7 +231,8 @@
     "overview",
     "members",
     "timeline",
-    "events"
+    "events",
+    "works"
   ],
   "defaultView": "overview",
   "sources": [
@@ -286,6 +287,11 @@
       ],
       "proseLinks": {
         "bio": [
+          {
+            "text": "热河",
+            "kind": "place",
+            "id": "rehe"
+          },
           {
             "text": "军机处",
             "kind": "concept",
@@ -661,6 +667,11 @@
             "text": "上海",
             "kind": "place",
             "id": "shanghai"
+          },
+          {
+            "text": "颍州",
+            "kind": "place",
+            "id": "yingzhou"
           }
         ]
       },
@@ -766,6 +777,9 @@
       "endYearNote": "甲午之败，海军尽丧，故以1895为军亡之岁。",
       "place": "威海卫",
       "placeNow": "今山东威海",
+      "placeIds": [
+        "weihai"
+      ],
       "polity": [
         "qing"
       ],

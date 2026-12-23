@@ -35,6 +35,7 @@ experiences:
       - work: 魏书
         part: 卷036·李顺传
         kind: classic
+    personalActivity: true
   - id: li-shun-beiwei-liangzhou
     label: 再使凉州论蒙逊
     year: 432
@@ -45,6 +46,7 @@ experiences:
       - work: 魏书
         part: 卷036·李顺传
         kind: classic
+    personalActivity: true
   - id: li-shun-beiwei-zhenjun-xing
     label: 真君三年诛死
     year: 442
@@ -54,6 +56,7 @@ experiences:
       - work: 魏书
         part: 卷036·李顺传
         kind: classic
+    personalActivity: true
 ---
 
 李顺字德正，赵郡平棘人。博涉经史，有才策，神瑞中中书博士，始光初从征蠕蠕，以筹略赐爵平棘子。世祖将讨赫连昌，欲令总摄前驱，崔浩以为“智足周务，然性果于去就，不可专委”，乃止；顺仍从克统万，谋功居右，赐珍惟取书数千卷，帝善之。

@@ -32,6 +32,7 @@ experiences:
       - work: 周书
         part: 卷027·蔡祐传
         kind: classic
+    personalActivity: true
   - id: cai-you-heqiao
     label: 河桥步战
     year: 537
@@ -42,6 +43,7 @@ experiences:
       - work: 周书
         part: 卷027·蔡祐传
         kind: classic
+    personalActivity: true
   - id: cai-you-yuanzhou
     label: 卒于原州
     year: 557

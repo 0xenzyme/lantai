@@ -12,6 +12,8 @@ year: 395
 yearAccuracy: exact
 place: 参合陂
 placeNow: 今内蒙古凉城东北
+placeIds:
+  - canhepo
 belligerents:
   - bei
   - shiliuguo

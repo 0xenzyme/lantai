@@ -66,6 +66,7 @@ experiences:
       - work: 宋史
         part: 卷四百二十九·张栻传
         kind: classic
+    personalActivity: true
   - id: zhang-shi-zhuzhang
     label: 乾道三年朱熹远来长沙会讲岳麓，开宋代理学自由辨析之宏规
     year: 1167
@@ -76,6 +77,7 @@ experiences:
       - work: 宋史
         part: 卷四百二十九·张栻传
         kind: classic
+    personalActivity: true
   - id: zhang-shi-zhaodui
     label: 乾道年间数蒙孝宗召对便殿，力谏正心诚意淘汰冗官进贤退奸
     year: 1173
@@ -86,6 +88,7 @@ experiences:
       - work: 宋史
         part: 卷四百二十九·张栻传
         kind: classic
+    personalActivity: true
   - id: zhang-shi-wanren
     label: 出知江陵府治水理兵葺城防金，淳熙七年病卒于任谥号宣公
     year: 1180

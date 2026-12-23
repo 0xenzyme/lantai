@@ -37,6 +37,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷56
         kind: classic
+    personalActivity: true
   - id: nanzi-kongzi
     label: 接见孔子
     year: -495

@@ -42,6 +42,7 @@ experiences:
       - work: 滇考
         part: 卷上·大理国
         kind: classic
+    personalActivity: true
   - id: era-baoding
     label: 改元保定，又改建安、天祐
     year: 1082
@@ -57,6 +58,7 @@ experiences:
       - work: 滇考
         part: 卷上·大理国
         kind: classic
+    personalActivity: true
   - id: abdicate-da-zhongguo
     label: 避位为僧，禅位高升泰
     year: 1094
@@ -90,6 +92,7 @@ experiences:
       - work: 滇考
         part: 卷上·大理国
         kind: classic
+    personalActivity: true
 ---
 
 段正明是段思廉之孙。《南诏野史》记寿辉在位之年「日月交晦，星辰昼见」，寿辉因天变禅位于他；《滇考》则记寿辉「逼于高氏不自安」，避位为僧，高氏「更立思廉之孙正明」。即位之年两说并存：《南诏野史》系于宋神宗元丰四年（1081），《滇考》《滇载记》作元丰五年（1082）。即位后改元保定，《滇考》明记「改元保定时神宗元丰五年也」，后又改元建安、天祐；《滇载记》所记首元作「保立」。

@@ -39,6 +39,7 @@ experiences:
       - work: 春秋左傳正義
         part: 宣公二年
         kind: classic
+    personalActivity: true
   - id: huayuan-songwei
     label: 夜入楚营解宋围
     year: -594
@@ -48,6 +49,7 @@ experiences:
       - work: 春秋左傳正義
         part: 宣公十五年
         kind: classic
+    personalActivity: true
   - id: huayuan-jinchu
     label: 促成晋楚弭兵
     year: -579
@@ -57,6 +59,7 @@ experiences:
       - work: 春秋左傳正義
         part: 成公十二年
         kind: classic
+    personalActivity: true
   - id: huayuan-benchu
     label: 宋国内乱暂奔晋
     year: -576
@@ -66,6 +69,7 @@ experiences:
       - work: 春秋左傳正義
         part: 成公十五年
         kind: classic
+    personalActivity: true
   - id: huayuan-qi
     label: 戚地会盟
     year: -571

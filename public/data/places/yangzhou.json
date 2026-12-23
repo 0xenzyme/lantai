@@ -14,7 +14,7 @@
     32.3942
   ],
   "summary": "江淮运河盐漕总汇，汉吴王濞、隋炀帝江都宫及唐宋东南财赋枢纽。",
-  "eventCount": 10,
+  "eventCount": 11,
   "personCount": 86,
   "dynasties": [
     "northern-southern",
@@ -249,6 +249,52 @@
           }
         ]
       }
+    },
+    {
+      "id": "yangdi-xingjiangdu",
+      "name": "炀帝幸江都",
+      "display": "炀帝幸江都",
+      "kind": "point",
+      "type": "political",
+      "catalogs": [
+        "history"
+      ],
+      "importance": 2,
+      "year": 616,
+      "yearAccuracy": "exact",
+      "yearNote": "《隋书·炀帝纪》大业十二年八月壬寅记上御龙舟幸江都；《资治通鉴》卷一八〇同。大业十二年即616年。",
+      "place": "江都",
+      "placeNow": "今江苏扬州",
+      "placeIds": [
+        "yangzhou"
+      ],
+      "polity": [
+        "sui"
+      ],
+      "people": [
+        "yang-guang"
+      ],
+      "result": "上御龙舟幸江都，文武官五品以上给楼船，舳舻相接二百余里。",
+      "aliases": [
+        "三下江都",
+        "炀帝赴江都"
+      ],
+      "dynasties": [
+        "sui"
+      ],
+      "desc": "大业十二年八月壬寅，上御龙舟幸江都，以左武卫大将军郭衍为前军，右武卫大将军李景为后军，文武官五品以上给楼船，九品以上给黄篾，舳舻相接二百余里。此行之后，炀帝不复北归。",
+      "sources": [
+        {
+          "work": "隋書",
+          "part": "卷03 煬帝紀",
+          "kind": "classic"
+        },
+        {
+          "work": "資治通鑑",
+          "part": "卷180",
+          "kind": "classic"
+        }
+      ]
     },
     {
       "id": "jiangdu-zhibian",
@@ -4527,7 +4573,8 @@
   "collections": [
     "kai-guo-huang-di",
     "haishang-yuanhang",
-    "nantang-junzhu"
+    "nantang-junzhu",
+    "hongnong-yangshi"
   ],
   "collectionRecords": [
     {
@@ -5059,6 +5106,123 @@
       ],
       "memberCount": 3,
       "featuredMembers": []
+    },
+    {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "杨敞",
+            "personId": "yang-chang"
+          },
+          {
+            "text": "杨震",
+            "personId": "yang-zhen"
+          },
+          {
+            "text": "杨彪",
+            "personId": "yang-biao-donghan"
+          },
+          {
+            "text": "西汉",
+            "kind": "era",
+            "id": "western-han"
+          },
+          {
+            "text": "东汉",
+            "kind": "era",
+            "id": "eastern-han"
+          },
+          {
+            "text": "西晋",
+            "kind": "era",
+            "id": "western-jin"
+          }
+        ]
+      },
+      "contractVersion": 1,
+      "id": "hongnong-yangshi",
+      "name": "弘农杨氏",
+      "category": "era",
+      "summary": "弘农华阴杨氏自西汉丞相杨敞起，经东汉杨震至杨彪四世太尉，再延续为西晋外戚、北朝与隋代勋贵帝室，直至唐宋之际犹出宰相与名士，绵延千年。",
+      "tags": [
+        "世家大族"
+      ],
+      "featuredOrder": 83,
+      "listType": "curated",
+      "dynasties": [
+        "western-han",
+        "eastern-han",
+        "three-kingdoms",
+        "western-jin",
+        "northern-southern",
+        "sui",
+        "tang",
+        "wudai"
+      ],
+      "memberSearchTerms": [
+        "杨敞",
+        "杨震",
+        "杨伯起",
+        "杨秉",
+        "杨叔节",
+        "杨赐",
+        "杨伯献",
+        "文烈侯",
+        "杨彪",
+        "杨文先",
+        "杨修",
+        "杨德祖",
+        "杨艳",
+        "武元杨皇后",
+        "武元皇后",
+        "杨骏",
+        "杨文长",
+        "杨忠",
+        "杨揜于",
+        "隋桓公",
+        "杨愔",
+        "杨遵彦",
+        "杨坚",
+        "隋文帝杨坚",
+        "杨那罗延",
+        "隋文帝",
+        "杨素",
+        "杨处道",
+        "越国公",
+        "楚景武公",
+        "杨玄感",
+        "楚国公",
+        "杨恭仁",
+        "杨炯",
+        "杨盈川",
+        "杨嗣复",
+        "杨凝式",
+        "杨少师",
+        "杨虚白",
+        "袁术",
+        "袁公路"
+      ],
+      "memberIds": [
+        "yang-chang",
+        "yang-zhen",
+        "yang-bing",
+        "yang-ci",
+        "yang-biao-donghan",
+        "yang-xiu",
+        "yang-yan-jin",
+        "yang-jun",
+        "yang-zhong",
+        "yang-yin",
+        "yang-jian",
+        "yang-su",
+        "yang-xuan-gan",
+        "yang-gong-ren",
+        "yang-jiong",
+        "yang-si-fu",
+        "yang-ningshi"
+      ],
+      "memberCount": 17,
+      "featuredMembers": []
     }
   ],
   "eraBreakdown": [
@@ -5100,7 +5264,7 @@
     {
       "eraId": "sui",
       "eraName": "隋",
-      "eventCount": 3
+      "eventCount": 4
     },
     {
       "eraId": "tang",

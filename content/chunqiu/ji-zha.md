@@ -50,6 +50,7 @@ experiences:
       - work: 春秋左傳正義
         part: 襄公二十九年
         kind: classic
+    personalActivity: true
   - id: jizha-shijin
     label: 使晋后返吴
     year: -515

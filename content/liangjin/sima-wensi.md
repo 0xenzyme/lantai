@@ -52,6 +52,7 @@ experiences:
       - work: 資治通鑑
         part: 卷117·晉紀三十九·義熙十一年
         kind: classic
+    personalActivity: true
   - id: wensi-benqin-wei-415
     label: 奔秦后随父降魏
     year: 415
@@ -64,6 +65,7 @@ experiences:
       - work: 資治通鑑
         part: 卷118·晉紀四十·義熙十三年
         kind: classic
+    personalActivity: true
 ---
 
 司马文思本为司马休之长子。桓玄害死谯忠王司马尚之；桓玄随后上疏，称闵王不应绝嗣。安帝反正，追赠尚之卫将军，并以文思承嗣，袭封谯郡王。此后文思以“谯王”身份居于建康，父亲休之当时在江陵。

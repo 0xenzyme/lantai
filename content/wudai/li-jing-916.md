@@ -50,6 +50,7 @@ experiences:
       - work: 宋史
         part: 卷478·世家·南唐李景
         kind: classic
+    personalActivity: true
   - id: gong-min
     label: 遣军攻闽，进取建州
     event: nantang-mie-min
@@ -96,6 +97,7 @@ experiences:
       - work: 新五代史
         part: 卷62·南唐世家·李璟
         kind: classic
+    personalActivity: true
 ---
 
 李璟是李昪长子，初名景通。李昪在杨吴掌权、出镇金陵时，留他在广陵任司徒、同平章事，与宋齐丘等共辅吴主杨溥。李昪将要取代杨氏，又召他回金陵，任副都统。南唐建立后，他受封齐王。李昪去世，李璟继位，改元保大。即位之初，他重用宋齐丘、冯延巳等人，又把军政重任交给弟弟李景遂、李景达，并在父亲柩前盟约，议定兄弟相继。早年的广陵留守经历和即位后的安排，都使宗室与宰臣同时成为南唐朝局的重要力量。

@@ -55,6 +55,7 @@ experiences:
       - work: 明史
         part: 卷173·朱晖传
         kind: classic
+    personalActivity: true
   - id: huo-shai-datong-1504
     personalActivity: true
     label: 入大同，指挥郑瑀力战死，明史系年至此

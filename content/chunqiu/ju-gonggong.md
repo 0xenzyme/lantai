@@ -32,6 +32,7 @@ experiences:
       - work: 春秋左傳正義
         part: 昭公十四年
         kind: classic
+    personalActivity: true
   - id: ju-gong-qi-campaign
     label: 齐军攻纪鄣时离城
     year: -523
@@ -41,6 +42,7 @@ experiences:
       - work: 春秋左傳正義
         part: 昭公十九年
         kind: classic
+    personalActivity: true
   - id: ju-gong-expelled
     label: 为国人所逐
     year: -519

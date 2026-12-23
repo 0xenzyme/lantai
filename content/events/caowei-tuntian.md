@@ -14,6 +14,8 @@ endYearAccuracy: approx
 endYearNote: 终点以通鉴卷78魏咸熙元年（264）罢屯田官为制度终点；民屯裁撤为标志，军屯余绪另有演变。
 place: 许下
 placeNow: 今河南许昌一带
+placeIds:
+  - xuxia
 polity:
   - han
 people:

@@ -113,6 +113,12 @@
   ],
   "events": [
     {
+      "id": "hanliner-chengdi",
+      "roles": [
+        "person"
+      ]
+    },
+    {
       "id": "hongjin-qiyi",
       "roles": [
         "person"
@@ -144,6 +150,12 @@
           {
             "text": "韩山童",
             "personId": "han-shantong"
+          },
+          {
+            "text": "颍州",
+            "kind": "place",
+            "id": "yingzhou",
+            "occurrence": 1
           }
         ]
       }
@@ -197,6 +209,12 @@
   ],
   "proseLinks": {
     "bio": [
+      {
+        "text": "颍州",
+        "kind": "place",
+        "id": "yingzhou",
+        "occurrence": 1
+      },
       {
         "text": "汴梁",
         "kind": "place",

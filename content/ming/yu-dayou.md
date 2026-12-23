@@ -63,6 +63,7 @@ experiences:
       - work: 明史
         part: 卷212·俞大猷传
         kind: classic
+    personalActivity: true
   - id: yu-dayou-wangjiangjing
     label: 王江泾大捷
     year: 1555
@@ -76,6 +77,7 @@ experiences:
       - work: 明史
         part: 卷18·世宗本纪二
         kind: classic
+    personalActivity: true
   - id: yu-dayou-zhejiang-general
     label: 接任浙江总兵官
     year: 1556
@@ -86,6 +88,7 @@ experiences:
       - work: 明史
         part: 卷212·俞大猷传
         kind: classic
+    personalActivity: true
   - id: yu-dayou-zhanglian
     label: 转调南赣，擒张琏
     year: 1561
@@ -96,6 +99,7 @@ experiences:
       - work: 明史
         part: 卷212·俞大猷传
         kind: classic
+    personalActivity: true
   - id: yu-dayou-pinghai
     label: 福建总兵复兴化、平海破倭
     year: 1563
@@ -109,6 +113,7 @@ experiences:
       - work: 明史
         part: 卷18·世宗本纪二
         kind: classic
+    personalActivity: true
 ---
 
 俞大猷字志辅，福建晋江人。少好读书，从王宣、林福受《易》，得蔡清之传；又从赵本学以《易》推衍兵家奇正虚实；后从李良钦学剑。家贫屡空而意气豁如，父殁后弃诸生，袭世职百户。嘉靖十四年武会试中式，授千户守御金门，导军民以礼让，讼事衰止；因上书监司论海寇，被斥「小校安得上书？」，杖而夺职。二十一年俺答大入山西，他诣巡按御史自荐，送宣大总督翟鹏所，论兵屡折翟鹏，鹏下堂谢曰「吾不当以武人待子」，然终不能用。后经毛伯温用为汀漳守备，莅武平日教武士击剑，连破海贼康老，俘斩三百余人，擢署都指挥佥事，佥书广东都司。

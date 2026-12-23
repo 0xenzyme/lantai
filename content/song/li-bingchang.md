@@ -50,6 +50,7 @@ experiences:
       - work: 宋史
         part: 外国二·夏国上
         kind: classic
+    personalActivity: true
   - id: yuanfeng-duozheng
     label: 元丰四年为母党夺政被囚，宋五路乘乱征夏
     year: 1081
@@ -74,6 +75,7 @@ experiences:
       - work: 宋史
         part: 神宗纪三
         kind: classic
+    personalActivity: true
   - id: yuanyou-zu
     label: 元祐元年七月殂，年二十六，庙号惠宗
     year: 1086
@@ -86,6 +88,7 @@ experiences:
       - work: 宋史
         part: 哲宗纪一
         kind: classic
+    personalActivity: true
 ---
 
 李秉常为毅宗的长子，母为恭肃章宪皇后梁氏。治平四年冬，他即位时年七岁，由梁太后摄政。熙宁二年二月，宋遣河南监牧使刘航等册他为夏国主。关于册封，宋廷曾议以官爵收纳夏国首领、分散其势力；秉常不肯奉诏，遣都罗重进责问：“上方以孝治天下，奈何反教小国之臣叛其君哉！”宋廷于是停止原议，赐誓诏。秉常又于当年八月请求去汉仪、复用蕃礼，宋廷从其请。

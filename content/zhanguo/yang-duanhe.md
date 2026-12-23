@@ -36,6 +36,7 @@ experiences:
       - work: 資治通鑑
         part: 卷006
         kind: classic
+    personalActivity: true
   - id: yang-duanhe-ye
     label: 与王翦、桓齮攻邺，取九城
     year: -236
@@ -45,6 +46,7 @@ experiences:
       - work: 史記
         part: 秦始皇本紀
         kind: classic
+    personalActivity: true
   - id: yang-duanhe-handan
     label: 将河内兵围邯郸
     year: -229

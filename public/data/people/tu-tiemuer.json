@@ -106,7 +106,14 @@
       ]
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "id": "jingshi-dadian-zuanxiu",
+      "roles": [
+        "person"
+      ]
+    }
+  ],
   "collections": [],
   "aliases": [
     "图帖睦尔",
@@ -125,7 +132,16 @@
           "part": "文宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "上都",
+            "kind": "place",
+            "id": "shangdu-yuan"
+          }
+        ]
+      }
     },
     {
       "id": "tu-tiemuer-kuizhangge",
@@ -179,6 +195,11 @@
         "text": "建康",
         "kind": "place",
         "id": "nanjing"
+      },
+      {
+        "text": "上都",
+        "kind": "place",
+        "id": "shangdu-yuan"
       },
       {
         "text": "江陵",

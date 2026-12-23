@@ -115,7 +115,7 @@ function makeCollection(overrides: Partial<RegistryCollection> = {}): RegistryCo
 }
 
 test('places.json 词表数量、核心地点与 lintPlaces 校验全部通过', () => {
-  assert.ok(realPlaces.length >= 75 && realPlaces.length <= 90, `places 数量应为 75–90，实际 ${realPlaces.length}`);
+  assert.ok(realPlaces.length >= 75 && realPlaces.length <= 200, `places 数量应为 75–200，实际 ${realPlaces.length}`);
   const ids = new Set(realPlaces.map((item) => item.id));
   for (const requiredId of [
     'changan',

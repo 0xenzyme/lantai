@@ -32,6 +32,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷27
         kind: classic
+    personalActivity: true
   - id: dingjiang-duan-xian-gong
     label: 预忧献公失德
     year: -577

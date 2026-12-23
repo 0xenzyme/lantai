@@ -63,6 +63,7 @@ experiences:
       - work: 明史
         part: 戚继光传
         kind: classic
+    personalActivity: true
   - id: hengyu-niutian
     label: 破横屿、捣牛田
     year: 1562
@@ -73,6 +74,7 @@ experiences:
       - work: 明史
         part: 戚继光传
         kind: classic
+    personalActivity: true
   - id: pinghai-xiandeng
     label: 平海卫先登首功
     year: 1563
@@ -83,6 +85,7 @@ experiences:
       - work: 明史
         part: 戚继光传
         kind: classic
+    personalActivity: true
   - id: jimen-jiantai
     label: 总理蓟州练兵、建敌台
     year: 1568
@@ -93,6 +96,7 @@ experiences:
       - work: 明史
         part: 戚继光传
         kind: classic
+    personalActivity: true
 ---
 
 戚继光，字元敬，世袭登州卫指挥佥事。父景通，历官都指挥，署大宁都司，入为神机坐营，有操行。幼倜傥负奇气，家贫好读书，通经史大义。嘉靖中嗣职，用荐擢署都指挥佥事，备倭山东，改佥浙江都司，充参将，分部宁、绍、台三郡。三十六年倭犯乐清、瑞安、临海，援不及，以道阻不罪；旋会俞大猷兵围汪直余党于岑港，久不克，坐免官，戴罪办贼，给事中罗嘉宾等劾其无功且通番，方按问，旋以平汪直功复官，改守台、金、严三郡。

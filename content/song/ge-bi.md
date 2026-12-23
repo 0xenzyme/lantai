@@ -64,6 +64,7 @@ experiences:
       - work: 宋史
         part: 高宗本纪
         kind: classic
+    personalActivity: true
   - id: donggong-ann
     label: 为东宫僚属八年，孝宗书「安遇」赐之
     yearAccuracy: unknown
@@ -93,6 +94,7 @@ experiences:
       - work: 宋史
         part: 列传第一百四十四
         kind: classic
+    personalActivity: true
   - id: bai-youxiang
     label: 绍熙四年三月拜右丞相
     year: 1193
@@ -124,6 +126,7 @@ experiences:
       - work: 宋史
         part: 列传第一百四十四
         kind: classic
+    personalActivity: true
 ---
 
 葛邲字楚辅，其先居丹阳，后徙吴兴。葛氏世以儒学名家，自高祖葛密至邲，五世登科第；自祖父葛胜仲至邲，三世掌词命。他少时警敏，叶梦得、陈与义一见称为国器。以荫授建康府上元丞。绍兴三十一年（1161）金主亮大举南侵，上元县当敌冲，调度百出，葛邲不扰而办，留守张浚、王纶皆器重之。其后登进士第，御史萧之敏荐其才，除国子博士。

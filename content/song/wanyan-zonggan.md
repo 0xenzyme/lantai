@@ -50,6 +50,7 @@ experiences:
       - work: 金史
         part: 卷七十六·列传第十四·太宗诸子·杲传
         kind: classic
+    personalActivity: true
   - id: zonggan-guolun-bojile
     label: 太宗即位为国论勃极烈，与斜也同辅政
     year: 1123
@@ -62,6 +63,7 @@ experiences:
       - work: 金史
         part: 卷三·本纪第三·太宗纪
         kind: classic
+    personalActivity: true
   - id: zonggan-dingli-xizong
     label: 定议立熙宗为谙班勃极烈
     year: 1132
@@ -74,6 +76,7 @@ experiences:
       - work: 金史
         part: 卷七十六·列传第十四·太宗诸子·宗幹传
         kind: classic
+    personalActivity: true
   - id: zonggan-fa-zongpan
     label: 发宗磐、宗隽谋反，进太师封梁宋国王
     year: 1139
@@ -86,6 +89,7 @@ experiences:
       - work: 金史
         part: 卷七十六·列传第十四·太宗诸子·宗幹传
         kind: classic
+    personalActivity: true
   - id: zonggan-hongtong
     label: 薨于上幸燕京之役，辍朝七日
     year: 1141

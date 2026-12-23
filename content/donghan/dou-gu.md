@@ -35,6 +35,7 @@ experiences:
       - work: 后汉书
         part: 卷23·窦融列传
         kind: classic
+    personalActivity: true
   - id: bai-fengche-duwei
     label: 以明习边事拜奉车都尉，出屯凉州
     year: 72
@@ -45,6 +46,7 @@ experiences:
       - work: 后汉书
         part: 卷23·窦融列传
         kind: classic
+    personalActivity: true
   - id: yongping-xiyu-kaifu
     label: 永平通西域：天山破呼衍王，取伊吾卢
     yearAccuracy: unknown
@@ -64,6 +66,7 @@ experiences:
       - work: 后汉书
         part: 卷23·窦融列传
         kind: classic
+    personalActivity: true
   - id: suzong-chao-jiuqing
     label: 肃宗世历大鸿胪、光禄勋、卫尉
     year: 75

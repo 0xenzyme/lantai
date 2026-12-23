@@ -158,6 +158,7 @@ experiences:
       - work: 新唐书
         part: 卷176·列传第一百一 韩愈
         kind: classic
+    personalActivity: true
   - id: jian-ying-fogu
     label: 上表极谏迎佛骨，雪拥蓝关贬潮州
     year: 819
@@ -168,6 +169,7 @@ experiences:
       - work: 旧唐书
         part: 卷160·列传第一百一十 韩愈
         kind: classic
+    personalActivity: true
   - id: zhenfu-zhenzhou
     label: 奉使镇州单骑宣谕，安抚叛将成德
     year: 822
@@ -184,6 +186,7 @@ experiences:
       - work: 资治通鉴
         part: 卷242·唐纪五十八
         kind: classic
+    personalActivity: true
 ---
 
 河南河阳人，祖籍昌黎，自称「郡望昌黎」，世称昌黎先生。韩愈三岁而孤，随兄韩会生活；韩会早逝，由寡嫂郑氏抚育成人。韩愈刻苦自励，尽览诸子百家，日记数千言。登进士第，初仕汴州董晋、徐州张建封幕府，后拜国子监四门博士。目睹六朝以来骈偶文体靡丽浮华、言之无物，且佛道泛滥侵凌儒道，韩愈倡导「文以载道」「气盛言宜」，主张复兴先秦两汉质朴雄健之古文散文，作《原道》《师说》《进学解》，抗颜为师，大开奖掖后进之门，孟郊、贾岛、李贺皆受其甄拔，古文运动由此风靡天下。

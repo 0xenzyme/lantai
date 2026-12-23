@@ -58,6 +58,7 @@ experiences:
       - work: 滇考
         part: 卷上·大理国·素興
         kind: classic
+    personalActivity: true
   - id: palaces-dikes-feasting
     label: 广营宫室筑堤行乐
     yearAccuracy: unknown

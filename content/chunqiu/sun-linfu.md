@@ -49,6 +49,7 @@ experiences:
       - work: 春秋左傳正義
         part: 成公十有四年
         kind: classic
+    personalActivity: true
   - id: supports-gongsun-piao
     label: 与宁殖辅佐公孙剽
     year: -559
@@ -58,6 +59,7 @@ experiences:
       - work: 春秋左傳正義
         part: 襄公十有四年
         kind: classic
+    personalActivity: true
   - id: rebels-with-qi
     label: 据戚叛卫，附晋
     year: -547
@@ -67,6 +69,7 @@ experiences:
       - work: 春秋左傳正義
         part: 襄公二十有六年
         kind: classic
+    personalActivity: true
   - id: hears-ji-zha
     label: 闻季札评语后不听琴瑟
     year: -544

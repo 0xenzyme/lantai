@@ -67,6 +67,7 @@ experiences:
       - work: 旧唐书
         part: 长孙无忌传
         kind: classic
+    personalActivity: true
   - id: zhenguan-fubi
     label: 以司徒赵国公列凌烟阁功臣第一，定策立晋王
     year: 643
@@ -77,6 +78,7 @@ experiences:
       - work: 旧唐书
         part: 长孙无忌传
         kind: classic
+    personalActivity: true
   - id: tanglv-shuyi
     label: 领衔编纂《唐律疏议》，奠定千古法典
     year: 652
@@ -87,6 +89,7 @@ experiences:
       - work: 旧唐书
         part: 刑法志
         kind: classic
+    personalActivity: true
   - id: fei-wang-li-wu
     label: 坚拒废王立武遭谗，黔州削爵自缢
     yearAccuracy: unknown

@@ -14,6 +14,9 @@
   "yearAccuracy": "exact",
   "yearNote": "建炎四年九月癸亥。关陇六路尽陷写在次年六月，是战败的后果。",
   "place": "富平",
+  "placeIds": [
+    "fuping"
+  ],
   "belligerents": [
     "song",
     "jin-chao"
@@ -52,6 +55,23 @@
       {
         "text": "张浚",
         "personId": "zhang-jun"
+      },
+      {
+        "text": "富平",
+        "kind": "place",
+        "id": "fuping"
+      },
+      {
+        "text": "和尚原",
+        "kind": "place",
+        "id": "heshangyuan"
+      }
+    ],
+    "result": [
+      {
+        "text": "富平",
+        "kind": "place",
+        "id": "fuping"
       }
     ]
   },

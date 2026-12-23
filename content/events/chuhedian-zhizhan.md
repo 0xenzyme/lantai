@@ -14,6 +14,8 @@ yearAccuracy: exact
 yearNote: 辽史天祚皇帝纪系天庆四年（1114）十一月辽军溃于出河店；金史太祖本纪系是年，女真兵于是满万。
 place: 出河店
 placeNow: 今黑龙江肇源县境
+placeIds:
+  - chuhedian
 belligerents:
   - liao
   - jin-chao

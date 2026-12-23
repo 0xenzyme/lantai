@@ -57,6 +57,7 @@ experiences:
       - work: 后汉书
         part: 卷1上·光武帝纪第一上
         kind: classic
+    personalActivity: true
   - id: shequan-yeyao
     label: 射犬夜战，敢死二千人绕后破贼
     year: 24
@@ -68,6 +69,7 @@ experiences:
       - work: 后汉书
         part: 卷21·任李万邳刘耿列传
         kind: classic
+    personalActivity: true
   - id: nanpingji-jinyan
     label: 南平棘进言，促世祖正号即位
     year: 25
@@ -79,6 +81,7 @@ experiences:
       - work: 后汉书
         part: 卷1上·光武帝纪第一上
         kind: classic
+    personalActivity: true
   - id: zhu-liuyang
     label: 持节诛真定王刘扬
     year: 26
@@ -92,6 +95,7 @@ experiences:
       - work: 后汉书
         part: 卷1上·光武帝纪第一上
         kind: classic
+    personalActivity: true
   - id: fu-dongjun
     label: 复为东郡太守，九千人诣降
     year: 32
@@ -102,6 +106,7 @@ experiences:
       - work: 后汉书
         part: 卷21·任李万邳刘耿列传
         kind: classic
+    personalActivity: true
 ---
 
 耿纯字伯山，巨鹿宋子人。父艾任王莽济平尹，纯学于长安，除为纳言士。更始立，遣李轶徇降郡国，父艾降，还为济南太守。李轶兄弟用事，纯连求谒不得通，久之乃得见，说轶曰『大王以龙虎之姿，遭风云之时，奋迅拔起，期月之间兄弟称王……兢兢自危，犹惧不终，而况沛然自足，可以成功者乎？』轶奇之，又以其巨鹿大姓，承制拜为骑都尉，授节，令安集赵、魏。世祖度河至邯郸，纯即谒见，退见官属将兵法度不与它将同，遂求自结纳，献马及缣帛数百匹。

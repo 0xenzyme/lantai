@@ -63,6 +63,7 @@ experiences:
       - work: 资治通鉴
         part: 卷39·汉纪三十一
         kind: classic
+    personalActivity: true
   - id: shui-jiang-zhu-wei
     label: 说降朱鲔，洛阳平定
     year: 25
@@ -76,6 +77,7 @@ experiences:
       - work: 资治通鉴
         part: 卷40·汉纪三十二
         kind: classic
+    personalActivity: true
   - id: qian-zhengnan-dajiangjun
     label: 迁征南大将军，南讨邓奉董欣
     year: 26
@@ -89,6 +91,7 @@ experiences:
       - work: 资治通鉴
         part: 卷40·汉纪三十二
         kind: classic
+    personalActivity: true
   - id: longxi-wei-xicheng
     label: 围隗嚣西城，殿后全师东归
     year: 32
@@ -105,6 +108,7 @@ experiences:
       - work: 资治通鉴
         part: 卷42·汉纪三十四
         kind: classic
+    personalActivity: true
   - id: po-jingmen-ru-shu
     label: 烧荆门浮桥，长驱武阳遇刺
     year: 35
@@ -121,6 +125,7 @@ experiences:
       - work: 资治通鉴
         part: 卷42·汉纪三十四
         kind: classic
+    personalActivity: true
 ---
 
 岑彭字君然，南阳棘阳人。王莽时守本县长；汉兵起攻拔棘阳，彭携家属奔甄阜，阜拘彭母妻，令效功自赎，彭将宾客战斗甚力。甄阜败死，彭被创亡归宛，与前队贰严说共守；汉兵攻之数月，城中粮尽人相食，乃举城降。诸将欲诛之，大司徒刘縯说：「彭，郡之大吏，执心坚守，是其节也。今举大事，当表义士，不如封之，以劝其后。」更始遂封归德侯。縯遇害后，彭复为朱鲔校尉，从杀王莽扬州牧李圣，迁颍川太守，会乱不得之官。及光武徇河内，太守韩歆欲城守，彭止之不听；歆迎降被收将斩，光武召见彭。彭进说：「窃闻大王平河北，开王业，此诚皇天祐汉，士人之福也。」光武深接纳之，贳歆以为邓禹军师；彭又说降更始大将军吕植，拜刺奸大将军，督察众营，从平河北。

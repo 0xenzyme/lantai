@@ -42,6 +42,7 @@ experiences:
       - work: 魏书
         part: 太祖纪
         kind: classic
+    personalActivity: true
   - id: beiwei-jianli
     label: 北魏立国
     yearAccuracy: unknown
@@ -70,6 +71,7 @@ experiences:
       - work: 魏书
         part: 太祖纪
         kind: classic
+    personalActivity: true
 ---
 
 鲜卑拓跋部人，昭成皇帝嫡孙、献明皇帝之子，以建国三十四年七月七日生于参合陂北。年六岁昭成崩，部众离散，帝随库仁、独孤部流离，库仁常谓诸子「帝有高天下之志，兴复洪业，光扬祖宗者，必此主也」。苻坚败后诸部推珪即代王位：登国元年春正月戊申郊天于牛川，建元大会，夏四月改称魏王，连破窟咄、刘显，北服高车蠕蠕，奠定复国之基。

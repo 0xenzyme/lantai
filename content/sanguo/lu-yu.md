@@ -81,6 +81,7 @@ experiences:
       - work: 资治通鉴
         part: 卷六十五·汉纪五十七
         kind: classic
+    personalActivity: true
   - id: ru-shizhong
     label: 青龙二年入为侍中
     year: 234
@@ -97,6 +98,7 @@ experiences:
       - work: 资治通鉴
         part: 卷七十三·魏纪五
         kind: classic
+    personalActivity: true
   - id: xuanju-zhao
     label: 景初元年受诏勿取虚名
     year: 237
@@ -113,6 +115,7 @@ experiences:
       - work: 资治通鉴
         part: 卷七十四·魏纪六
         kind: classic
+    personalActivity: true
   - id: tu-pushe
     label: 景初三年徙仆射
     year: 239
@@ -132,6 +135,7 @@ experiences:
       - work: 三国志
         part: 魏书·三少帝纪
         kind: classic
+    personalActivity: true
   - id: fu-xuanju
     label: 嘉平元年复典选举
     year: 249
@@ -148,6 +152,7 @@ experiences:
       - work: 晋书
         part: 卷二·景帝纪
         kind: classic
+    personalActivity: true
   - id: qian-sikong
     label: 甘露元年迁司空
     year: 256
@@ -164,6 +169,7 @@ experiences:
       - work: 资治通鉴
         part: 卷七十七·魏纪九
         kind: classic
+    personalActivity: true
 ---
 
 涿郡涿人，字子家。父植有名于世。裴注引续汉书，植初平三年卒，有四子，毓最小。十岁而孤，二兄死难。当袁绍、公孙瓒交兵，幽冀饥荒，养寡嫂孤兄子，以学行见称。文帝为五官将，召署门下贼曹。崔琰举为冀州主簿，称『卢清警明理，百炼不消』。亡士妻白等始适夫家数日，未与夫相见，大理奏弃市。毓驳之。太祖曰：「毓执之是也。又引经典有意，使孤叹息。」由是为丞相法曹议令史。通鉴系建安十三年六月曹操为丞相之后，称「毓，植之子也」。

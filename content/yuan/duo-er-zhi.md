@@ -34,6 +34,7 @@ experiences:
       - work: 元史
         part: 朵儿只传
         kind: classic
+    personalActivity: true
   - id: zhi-zheng-you-xiang
     label: 至正右丞相
     year: 1347

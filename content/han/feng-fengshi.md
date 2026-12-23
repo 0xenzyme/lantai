@@ -58,6 +58,7 @@ experiences:
       - work: 汉书
         part: 卷096上·西域传
         kind: classic
+    personalActivity: true
   - id: yi-guji
     label: 议遣谷吉送郅支侍子
     year: -45
@@ -68,6 +69,7 @@ experiences:
       - work: 汉书
         part: 卷070·傅常郑甘陈段传
         kind: classic
+    personalActivity: true
   - id: ji-longxi-qiang
     label: 将兵击破陇西羌
     year: -42
@@ -81,6 +83,7 @@ experiences:
       - work: 汉书
         part: 卷009·元帝纪
         kind: classic
+    personalActivity: true
   - id: hou-guannei
     label: 还京更为左将军，赐爵关内侯
     year: -41
@@ -100,6 +103,7 @@ experiences:
       - work: 前漢紀
         part: 卷22·孝元皇帝紀中
         kind: classic
+    personalActivity: true
 ---
 
 冯奉世字子明，上党潞人，后徙杜陵。其先冯亭为韩上党守，秦攻上党绝太行道，冯亭乃入上党城守于赵，赵封华阳君，与赵括距秦，战死长平，宗族由是分散；汉兴，文帝时显名的冯唐即代相之子。武帝末，奉世以良家子选为郎；昭帝时以功次补武安长，失官，年三十余乃学《春秋》涉大义，读兵法明习，前将军韩增奏以为军司空令；本始中从军击匈奴，军罢复为郎。

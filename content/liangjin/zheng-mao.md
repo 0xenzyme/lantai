@@ -32,6 +32,7 @@ experiences:
       - work: 三国志
         part: 卷019·曹植传
         kind: classic
+    personalActivity: true
   - id: zhengyuan-fengying-yuancheng
     label: 正元元年备法驾奉迎高贵乡公
     year: 254
@@ -42,6 +43,7 @@ experiences:
       - work: 晋书
         part: 卷044·郑袤传
         kind: classic
+    personalActivity: true
   - id: zhengyuan-two-wenji
     label: 正元二年追军问计毌丘俭
     year: 255
@@ -55,6 +57,7 @@ experiences:
       - work: 资治通鉴
         part: 卷076·魏纪八·正元二年
         kind: classic
+    personalActivity: true
   - id: taishi-seven-cisikong
     label: 泰始七年十二月诏拜司空固辞
     year: 271
@@ -68,6 +71,7 @@ experiences:
       - work: 晋书
         part: 卷044·郑袤传
         kind: classic
+    personalActivity: true
   - id: taishi-nine-si
     label: 泰始九年正月薨
     year: 273

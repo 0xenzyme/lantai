@@ -44,6 +44,7 @@ experiences:
       - work: 新五代史
         part: 卷10·汉本纪·高祖
         kind: classic
+    personalActivity: true
   - id: tai-yuan-cheng-di
     label: 太原受册即位
     event: liu-zhiyuan-jian-han
@@ -69,6 +70,7 @@ experiences:
       - work: 新五代史
         part: 卷10·汉本纪·高祖及隐帝
         kind: classic
+    personalActivity: true
 ---
 
 刘知远生于太原，祖先属沙陀部。他早年和石敬瑭同在李嗣源麾下。德胜交战时，石敬瑭的马甲断裂，梁兵将至，刘知远把自己的坐骑让给石敬瑭，换骑石马殿后，从此深受石敬瑭信任。石敬瑭留守太原，刘知远为押衙。朝廷由后唐明宗旧部掌握军镇时，这段关系使他从一名偏将进入河东的军府。李从珂起兵时，石敬瑭在卫州遇出奔的李从厚。双方商议未决，李从厚的随从将要动手，刘知远护石敬瑭入室，继而率兵杀其随从。后来两人同在太原参与起兵，已共同度过几次军中险局。

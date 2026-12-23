@@ -32,6 +32,7 @@ experiences:
       - work: 春秋左傳正義
         part: 桓公十三年
         kind: classic
+    personalActivity: true
   - id: jihou-qingcheng
     label: 向鲁求王命
     yearAccuracy: unknown

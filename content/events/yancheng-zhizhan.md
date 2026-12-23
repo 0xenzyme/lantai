@@ -12,6 +12,8 @@ year: 1140
 yearAccuracy: exact
 yearNote: 绍兴十年七月己酉。同月壬戌班师。
 place: 郾城
+placeIds:
+  - yancheng
 belligerents:
   - song
   - jin-chao

@@ -12,6 +12,8 @@ year: 1211
 yearAccuracy: exact
 place: 野狐岭
 placeNow: 今河北张家口张北县境
+placeIds:
+  - yehuling
 belligerents:
   - jin-chao
   - mongol

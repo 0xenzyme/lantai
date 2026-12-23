@@ -46,6 +46,7 @@ experiences:
       - work: 史記
         part: 趙世家
         kind: classic
+    personalActivity: true
   - id: lou-shiqin
     label: 奉使入秦
     year: -306
@@ -58,6 +59,7 @@ experiences:
       - work: 資治通鑑
         part: 卷003
         kind: classic
+    personalActivity: true
   - id: lou-qin
     label: 任秦丞相后免相
     year: -300
@@ -70,6 +72,7 @@ experiences:
       - work: 資治通鑑
         part: 卷004
         kind: classic
+    personalActivity: true
   - id: lou-zhao
     label: 在赵议割地和秦
     year: -259

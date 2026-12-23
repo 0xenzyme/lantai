@@ -34,6 +34,7 @@ experiences:
       - work: 春秋左傳正義
         part: 成公十有五年
         kind: classic
+    personalActivity: true
   - id: enters-pengcheng-with-chu-support
     label: 借楚、郑兵势进入彭城
     year: -573
@@ -43,6 +44,7 @@ experiences:
       - work: 春秋左傳正義
         part: 成公十有八年
         kind: classic
+    personalActivity: true
   - id: settles-in-huqiu-after-pengcheng-falls
     label: 彭城降晋后被安置在瓠丘
     year: -572

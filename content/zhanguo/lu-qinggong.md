@@ -39,6 +39,7 @@ experiences:
       - work: 史記
         part: 魯周公世家
         kind: classic
+    personalActivity: true
   - id: luqing-deposed
     label: 楚灭鲁，顷公被迁为家人
     year: -249

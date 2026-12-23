@@ -75,6 +75,7 @@ experiences:
       - work: 后汉书
         part: 卷22·朱景王杜马刘傅坚马列传
         kind: classic
+    personalActivity: true
   - id: shizhong-yinghou
     label: 即位拜侍中迎阴后
     year: 25
@@ -88,6 +89,7 @@ experiences:
       - work: 后汉书
         part: 卷10上·皇后纪
         kind: classic
+    personalActivity: true
   - id: jinu-jiangdong
     label: 拜积弩将军徇定江东
     year: 27
@@ -101,6 +103,7 @@ experiences:
       - work: 资治通鉴
         part: 卷41·汉纪三十三
         kind: classic
+    personalActivity: true
   - id: nanji-tianrong
     label: 南击田戎拔夷陵
     year: 29
@@ -114,6 +117,7 @@ experiences:
       - work: 资治通鉴
         part: 卷41·汉纪三十三
         kind: classic
+    personalActivity: true
 ---
 
 傅俊字子卫，颍川襄城人。更始元年（公元23年）三月，刘秀与诸将略地颍川，傅俊以县亭长迎军，拜为校尉；襄城人收其母弟宗族，皆灭之，他为追随刘秀付出了全家性命。同月从军的还有父城冯异、颍阳王霸、棘阳马成等，此后傅俊从破王寻等，拜偏将军，又别击京、密破之，得遣归颍川，收葬家属。

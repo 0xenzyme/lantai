@@ -65,6 +65,7 @@ experiences:
       - work: 宋史
         part: 卷四百七十一·列传第二百三十·奸臣一·蔡确
         kind: classic
+    personalActivity: true
   - id: yf5-bai-youpuye
     label: 元丰五年拜尚书右仆射兼中书侍郎，名为次相实颛大政
     year: 1082
@@ -78,6 +79,7 @@ experiences:
       - work: 宋史
         part: 卷四百七十一·列传第二百三十·奸臣一·蔡确
         kind: classic
+    personalActivity: true
   - id: yf8-zhuan-zuopuye
     label: 元丰八年哲宗立转左仆射，以山陵使不谨为公论所攻
     year: 1085
@@ -91,6 +93,7 @@ experiences:
       - work: 宋史
         part: 卷四百七十一·列传第二百三十·奸臣一·蔡确
         kind: classic
+    personalActivity: true
   - id: yy1-baxiang-chenzhou
     label: 元祐元年闰二月罢相知陈州，寻夺职徙安州邓州
     year: 1086
@@ -104,6 +107,7 @@ experiences:
       - work: 宋史
         part: 卷四百七十一·列传第二百三十·奸臣一·蔡确
         kind: classic
+    personalActivity: true
   - id: yy4-chegaiting-an
     label: 车盖亭诗案发，再贬英州别驾新州安置
     year: 1089
@@ -117,6 +121,7 @@ experiences:
       - work: 宋史
         part: 卷四百七十一·列传第二百三十·奸臣一·蔡确
         kind: classic
+    personalActivity: true
 ---
 
 蔡确，字持正，泉州晋江人，其父迁居陈地。确有智数，尚气，不拘细行。登进士第，调邠州司理参军，以受贿闻名。转运使薛向行部欲按治，见他仪表秀伟，召与语而奇之，更为延誉。韩绛宣抚陕西，见他所作乐语，认为有才，荐给其弟开封尹韩维，辟为管干右厢公事。旧制僚属当庭参，确不肯行礼，后任开封尹刘庠责问他，他答称今辇毂之下比肩事主，故事不可沿用，遂请求解职。

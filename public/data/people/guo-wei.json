@@ -193,6 +193,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -230,6 +231,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -260,7 +262,16 @@
           "part": "卷11·周本纪·太祖",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "澶州",
+            "kind": "place",
+            "id": "chanzhou"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -313,5 +324,14 @@
       "text": "王溥",
       "personId": "wang-pu"
     }
-  ]
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "澶州",
+        "kind": "place",
+        "id": "chanzhou"
+      }
+    ]
+  }
 }

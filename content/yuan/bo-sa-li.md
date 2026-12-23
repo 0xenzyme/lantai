@@ -49,6 +49,7 @@ experiences:
       - work: 元史
         part: 卷047·顺帝本纪十
         kind: classic
+    personalActivity: true
   - id: you-cheng-1365
     label: 至正二十五年拜右相
     year: 1365

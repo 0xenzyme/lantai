@@ -53,6 +53,7 @@ experiences:
       - work: 资治通鉴
         part: 卷66
         kind: classic
+    personalActivity: true
   - id: li-wei-huanghou
     label: 建安二十年立为皇后
     year: 215
@@ -66,6 +67,7 @@ experiences:
       - work: 后汉书
         part: 皇后纪·献穆曹皇后
         kind: classic
+    personalActivity: true
   - id: shou-chan-ju-xi
     label: 魏受禅拒玺，掷玺曰天不祚尔
     year: 220
@@ -79,6 +81,7 @@ experiences:
       - work: 后汉书
         part: 献帝纪
         kind: classic
+    personalActivity: true
   - id: hong-zang-chanling
     label: 景初元年薨，合葬禅陵
     year: 237

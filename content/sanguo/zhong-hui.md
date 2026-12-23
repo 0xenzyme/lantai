@@ -69,6 +69,7 @@ experiences:
       - work: 资治通鉴
         part: 卷七十六
         kind: classic
+    personalActivity: true
   - id: shouchun-po-dan
     label: 寿春破诸葛诞
     year: 257
@@ -87,6 +88,7 @@ experiences:
       - work: 资治通鉴
         part: 卷七十七
         kind: classic
+    personalActivity: true
   - id: dudu-guanzhong
     label: 都督关中
     year: 262
@@ -100,6 +102,7 @@ experiences:
       - work: 资治通鉴
         part: 卷七十八
         kind: classic
+    personalActivity: true
   - id: wei-mie-shu-zhizhan
     label: 魏灭蜀之战
     yearAccuracy: unknown

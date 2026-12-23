@@ -58,6 +58,7 @@ experiences:
       - work: 宋史
         part: 卷四百三十四·陆九渊传
         kind: classic
+    personalActivity: true
   - id: lu-jiuyuan-ehu
     label: 淳熙二年赴信州鹅湖之会，与朱熹辩论为学异同
     year: 1175
@@ -68,6 +69,7 @@ experiences:
       - work: 宋史
         part: 卷四百三十四·陆九渊传
         kind: classic
+    personalActivity: true
   - id: lu-jiuyuan-bailudong
     label: 淳熙八年应朱熹之请讲学白鹿洞，主讲义利之辨
     year: 1181
@@ -78,6 +80,7 @@ experiences:
       - work: 宋史
         part: 卷四百三十四·陆九渊传
         kind: classic
+    personalActivity: true
   - id: lu-jiuyuan-jingmen
     label: 绍熙二年出知荆门军大展政绩，政通人和卒于任
     year: 1191

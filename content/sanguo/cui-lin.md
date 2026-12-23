@@ -67,6 +67,7 @@ experiences:
       - work: 资治通鉴
         part: 卷六十五·汉纪五十七
         kind: classic
+    personalActivity: true
   - id: youzhou-cishi
     label: 出为幽州刺史
     yearAccuracy: unknown
@@ -88,6 +89,7 @@ experiences:
       - work: 资治通鉴
         part: 卷七十二·魏纪四
         kind: classic
+    personalActivity: true
   - id: bai-sikong
     label: 拜司空
     year: 238
@@ -103,6 +105,7 @@ experiences:
       - work: 资治通鉴
         part: 卷七十四·魏纪六
         kind: classic
+    personalActivity: true
   - id: death-zhengshi
     label: 薨于司空
     year: 244

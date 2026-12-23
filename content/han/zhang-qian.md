@@ -46,6 +46,7 @@ experiences:
       - work: 史记
         part: 卷123·大宛列传
         kind: classic
+    personalActivity: true
   - id: kouliu-guihan
     label: 亡走大宛月氏，十三岁得还
     year: -126
@@ -57,6 +58,7 @@ experiences:
       - work: 史记
         part: 卷123·大宛列传
         kind: classic
+    personalActivity: true
   - id: feng-bowang
     label: 从卫青击匈奴，知水草处，封博望侯
     year: -123
@@ -67,6 +69,7 @@ experiences:
       - work: 史记
         part: 卷123·大宛列传
         kind: classic
+    personalActivity: true
   - id: shi-wusun
     label: 拜中郎将，使乌孙，分遣副使通西域
     year: -119
@@ -77,6 +80,7 @@ experiences:
       - work: 史记
         part: 卷123·大宛列传
         kind: classic
+    personalActivity: true
   - id: zhang-qian-zu
     label: 还拜大行，岁余卒，西北国始通于汉
     year: -114

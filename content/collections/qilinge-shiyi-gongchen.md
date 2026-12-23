@@ -69,6 +69,7 @@ views:
   - timeline
   - relations
   - events
+  - works
 defaultView: overview
 path:
   - label: 武帝临终托付霍光

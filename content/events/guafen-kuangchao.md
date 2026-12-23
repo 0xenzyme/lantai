@@ -14,6 +14,8 @@ endYear: 1899
 endYearAccuracy: exact
 place: 胶州湾
 placeNow: 今山东青岛一带
+placeIds:
+  - jiaozhouwan
 polity:
   - qing
 result: 强邻各据军港、画势力范围，中国之不亡几不能以一息

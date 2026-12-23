@@ -32,6 +32,7 @@ experiences:
       - work: 春秋左傳正義
         part: 隱公四年
         kind: classic
+    personalActivity: true
   - id: advises-six-rows-at-ritual
     label: 答鲁隐公问羽舞应列几佾
     year: -718
@@ -41,6 +42,7 @@ experiences:
       - work: 春秋左傳正義
         part: 隱公五年
         kind: classic
+    personalActivity: true
   - id: answers-qi-envoy
     label: 奉鲁隐公命答齐使
     year: -715

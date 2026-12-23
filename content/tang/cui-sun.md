@@ -74,6 +74,7 @@ experiences:
       - work: 资治通鉴
         part: 卷235·唐纪五十一
         kind: classic
+    personalActivity: true
   - id: xiu-feng-ba-ling
     label: 修奉八陵，进门下侍郎
     year: 798
@@ -89,6 +90,7 @@ experiences:
       - work: 新唐书
         part: 卷62·表第二 宰相中
         kind: classic
+    personalActivity: true
   - id: she-tai-wei-gao-miao
     label: 摄太尉告太庙
     year: 803
@@ -102,6 +104,7 @@ experiences:
       - work: 旧唐书
         part: 卷13·本纪第十三 德宗下
         kind: classic
+    personalActivity: true
   - id: zu-zeng-tai-fu
     label: 卒，赠太子太傅
     year: 803

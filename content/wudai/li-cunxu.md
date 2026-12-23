@@ -44,6 +44,7 @@ experiences:
       - work: 旧五代史
         part: 卷27·唐书·庄宗纪一
         kind: classic
+    personalActivity: true
   - id: wei-bo
     label: 领魏博节度
     year: 915
@@ -54,6 +55,7 @@ experiences:
       - work: 新五代史
         part: 卷5·唐本纪·庄宗
         kind: classic
+    personalActivity: true
   - id: mie-liang
     label: 称帝后袭灭后梁
     event: houdang-mie-houliang

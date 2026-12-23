@@ -58,6 +58,7 @@ experiences:
       - work: 资治通鉴
         part: 卷39
         kind: classic
+    personalActivity: true
   - id: bai-zhenglu-ding-feng-yingyang-hou
     label: 拜征虏将军定封颍阳侯，箕关中弩仍战
     year: 26
@@ -68,6 +69,7 @@ experiences:
       - work: 后汉书
         part: 卷20·铫期王霸祭遵列传
         kind: classic
+    personalActivity: true
   - id: qin-zhang-feng-ju-liangxiang
     label: 讨禽张丰，留屯良乡拒彭宠，进定渔阳
     year: 28
@@ -81,6 +83,7 @@ experiences:
       - work: 资治通鉴
         part: 卷41
         kind: classic
+    personalActivity: true
   - id: longdi-qianxing-po-wangyuan
     label: 陇坻之役力主速进，为前行破王元，诏军汧
     year: 30
@@ -94,6 +97,7 @@ experiences:
       - work: 资治通鉴
         part: 卷42
         kind: classic
+    personalActivity: true
   - id: shanglong-du-liu-zu-yu-jun
     label: 带病从上陇独留不却，卒于军，帝临丧谥成侯
     year: 33

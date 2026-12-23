@@ -83,6 +83,7 @@ experiences:
       - work: 资治通鉴
         part: 卷73 魏纪五
         kind: classic
+    personalActivity: true
   - id: dajiangjun-wuchang
     label: 迁大将军，代陆逊镇武昌
     year: 246
@@ -99,6 +100,7 @@ experiences:
       - work: 资治通鉴
         part: 卷75 魏纪七
         kind: classic
+    personalActivity: true
   - id: taifu-dongxing
     label: 为太傅，东兴破魏军
     year: 252
@@ -115,6 +117,7 @@ experiences:
       - work: 资治通鉴
         part: 卷75 魏纪七
         kind: classic
+    personalActivity: true
   - id: weixin-cheng
     label: 发二十万众围新城，疫退
     year: 253
@@ -134,6 +137,7 @@ experiences:
       - work: 晋书
         part: 卷2·帝纪第二
         kind: classic
+    personalActivity: true
   - id: diantang-zhu
     label: 冬十月为孙峻所诛于殿堂
     year: 253
@@ -150,6 +154,7 @@ experiences:
       - work: 资治通鉴
         part: 卷76 魏纪八
         kind: classic
+    personalActivity: true
 ---
 
 诸葛恪字元逊，诸葛瑾长子。《江表传》记孙权谓瑾曰：「蓝田生玉，真不虚也。」弱冠拜骑都尉，侍太子登，为左辅都尉。权问父与叔父孰贤，对曰：「臣父为优。」问其故，曰：「臣父知所事，叔父不知，以是为优。」权令守节度。诸葛亮闻将用恪代徐详，与陆逊书曰：「家兄年老，而恪性疏」，请转其任。逊白权，即转恪领兵。

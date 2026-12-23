@@ -47,6 +47,7 @@ experiences:
       - work: 晋书
         part: 卷087·凉后主歆
         kind: classic
+    personalActivity: true
   - id: li-xin-xiliang-zhangtishun-jianzhi
     label: 蒙逊伐凉，张体顺固谏乃止
     year: 418
@@ -57,6 +58,7 @@ experiences:
       - work: 资治通鉴
         part: 卷118·晋纪四十·义熙十四年
         kind: classic
+    personalActivity: true
   - id: li-xin-xiliang-huaicheng-liaoquan
     label: 贪功袭张掖，怀城败死蓼泉
     year: 420
@@ -70,6 +72,7 @@ experiences:
       - work: 晋书
         part: 卷087·凉后主歆
         kind: classic
+    personalActivity: true
 ---
 
 李歆字士业，西凉李暠的次子。长兄李谭早卒，李歆做了世子。李暠还在酒泉时，北凉军曾背盟来攻，李歆奉父命领兵截击，擒获敌将。等李暠病重，对长史宋繇的交代却是好好教导世子。义熙十三年二月，李暠去世，府僚奉李歆为大都督、大将军、凉公，改元嘉兴。李歆尊母亲尹氏为太后，把总理三府政事的责任交给宋繇，又任索仙为张掖太守。张掖此时并不在他手中：北凉的沮渠蒙逊也有自己的张掖太守。

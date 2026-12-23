@@ -47,6 +47,7 @@ experiences:
       - work: 南齐书
         part: 王俭传
         kind: classic
+    personalActivity: true
   - id: wang-jian-jianyuan
     label: 建元拜相
     year: 479
@@ -57,6 +58,7 @@ experiences:
       - work: 南齐书
         part: 王俭传
         kind: classic
+    personalActivity: true
   - id: wang-jian-yongming
     label: 永明掌选
     year: 483
@@ -67,6 +69,7 @@ experiences:
       - work: 南齐书
         part: 王俭传
         kind: classic
+    personalActivity: true
 ---
 
 王俭字仲宝，琅琊临沂人。祖昙首宋右光禄，父僧绰金紫光禄；僧绰遇害，俭为叔父僧虔所养。幼慧嗜学，尚阳羡公主，驸马入仕。秘书丞上《七志》四十卷献阙，典奥为袁粲所称，又掌《元徽四部书目》，由此见知于文史目录之学。母服后遵官制，上书恢复长史著朝服旧例，显其持礼之谨。

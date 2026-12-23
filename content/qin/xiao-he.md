@@ -57,6 +57,7 @@ experiences:
       - work: 史记
         part: 卷053·萧相国世家
         kind: classic
+    personalActivity: true
   - id: shou-guanzhong
     label: 留守关中，转漕给军
     year: -205
@@ -67,6 +68,7 @@ experiences:
       - work: 史记
         part: 卷053·萧相国世家
         kind: classic
+    personalActivity: true
   - id: lun-gong-diyi
     label: 论功第一，封酂侯
     year: -202
@@ -77,6 +79,7 @@ experiences:
       - work: 史记
         part: 卷053·萧相国世家
         kind: classic
+    personalActivity: true
   - id: lvhou-sha-hanxin
     label: 献计诱斩韩信于长乐宫
     yearAccuracy: unknown
@@ -96,6 +99,7 @@ experiences:
       - work: 史记
         part: 卷053·萧相国世家
         kind: classic
+    personalActivity: true
 ---
 
 萧何，沛郡丰人。以文无害为沛主吏掾。刘邦为布衣时，萧何数以吏事护之；刘邦为亭长，常左右之。刘邦以吏繇咸阳，吏皆送奉钱三，萧何独以五。秦御史监郡，与从事常辨之，萧何给泗水卒史事，第一。御史欲入言征萧何，萧何固请，得毋行。及刘邦起为沛公，萧何常为丞督事。

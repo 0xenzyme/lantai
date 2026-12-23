@@ -85,6 +85,7 @@ experiences:
       - work: 旧唐书
         part: 刘禹锡传
         kind: classic
+    personalActivity: true
   - id: yongzhen-gexin
     label: 参预永贞革新谋断大计，事败贬朗州司马
     yearAccuracy: unknown
@@ -104,6 +105,7 @@ experiences:
       - work: 旧唐书
         part: 刘禹锡传
         kind: classic
+    personalActivity: true
   - id: luoyang-changhe
     label: 二十三载沉沦归洛，与白居易诗酒并称刘白
     year: 828

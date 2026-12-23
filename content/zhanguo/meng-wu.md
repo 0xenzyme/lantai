@@ -46,6 +46,7 @@ experiences:
       - work: 史記三家註
         part: 六國年表
         kind: classic
+    personalActivity: true
   - id: mengwu-chu23
     label: 以裨将军随王翦攻楚
     year: -224
@@ -58,6 +59,7 @@ experiences:
       - work: 史記三家註
         part: 六國年表
         kind: classic
+    personalActivity: true
   - id: mengwu-chu24
     label: 攻楚虏楚王负刍
     year: -223

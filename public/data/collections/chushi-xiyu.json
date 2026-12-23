@@ -42,6 +42,12 @@
         "personId": "qiu-chuji"
       },
       {
+        "text": "乌孙",
+        "kind": "place",
+        "id": "wusun",
+        "occurrence": 3
+      },
+      {
         "text": "东汉",
         "kind": "era",
         "id": "eastern-han"
@@ -81,6 +87,13 @@
         "text": "张掖",
         "kind": "place",
         "id": "zhangye"
+      }
+    ],
+    "member:duan-hui-zong": [
+      {
+        "text": "乌孙",
+        "kind": "place",
+        "id": "wusun"
       }
     ],
     "member:gan-ying": [
@@ -264,6 +277,7 @@
     "timeline",
     "relations",
     "events",
+    "works",
     "route"
   ],
   "defaultView": "overview",
@@ -446,6 +460,12 @@
             "text": "汉中",
             "kind": "place",
             "id": "hanzhong"
+          },
+          {
+            "text": "乌孙",
+            "kind": "place",
+            "id": "wusun",
+            "occurrence": 2
           }
         ]
       },
@@ -538,6 +558,16 @@
           "personId": "zhao-chongguo"
         }
       ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "乌孙",
+            "kind": "place",
+            "id": "wusun",
+            "occurrence": 5
+          }
+        ]
+      },
       "aliases": [
         "常惠",
         "长罗侯"
@@ -656,6 +686,12 @@
             "text": "长安",
             "kind": "place",
             "id": "changan"
+          },
+          {
+            "text": "乌孙",
+            "kind": "place",
+            "id": "wusun",
+            "occurrence": 3
           }
         ]
       },
@@ -691,6 +727,16 @@
       ],
       "gender": "male",
       "lane": "",
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "乌孙",
+            "kind": "place",
+            "id": "wusun",
+            "occurrence": 1
+          }
+        ]
+      },
       "aliases": [
         "段会宗",
         "段子松"
@@ -881,6 +927,11 @@
             "text": "敦煌",
             "kind": "place",
             "id": "dunhuang"
+          },
+          {
+            "text": "马邑",
+            "kind": "place",
+            "id": "mayi"
           }
         ]
       }

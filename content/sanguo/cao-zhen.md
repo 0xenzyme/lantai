@@ -70,6 +70,7 @@ experiences:
       - work: 资治通鉴
         part: 卷068
         kind: classic
+    personalActivity: true
   - id: caopi-fawu
     label: 三路伐吴围南郡
     yearAccuracy: unknown
@@ -119,6 +120,7 @@ experiences:
       - work: 资治通鉴
         part: 卷071
         kind: classic
+    personalActivity: true
 ---
 
 曹真字子丹，曹操族子。太祖起兵时，真父邵募徒众从太祖周旋，为州郡所杀。太祖哀真少孤，收养与诸子同，使与文帝共止。他常猎，为虎所逐，顾射虎，应声而倒。太祖壮其鸷勇，使将虎豹骑。讨伐灵丘贼，拔之，封灵寿亭侯。以偏将军击刘备别将于下辩，破之，拜中坚将军。从至长安，领中领军。夏侯渊没于阳平，太祖以他为征蜀护军，督徐晃等破刘备别将高详于阳平。太祖自至汉中拔出诸军，使真至武都迎曹洪等还，屯陈仓。

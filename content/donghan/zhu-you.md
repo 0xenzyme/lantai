@@ -45,6 +45,7 @@ experiences:
       - work: 后汉书
         part: 卷22·朱景王杜马刘傅坚马列传
         kind: classic
+    personalActivity: true
   - id: dongyang-dayan
     label: 东阳大破延岑，临阵斩张成
     year: 27
@@ -59,6 +60,7 @@ experiences:
       - work: 后汉书
         part: 卷1上·光武帝纪
         kind: classic
+    personalActivity: true
   - id: liqiu-wei-qinfeng
     label: 代岑彭围秦丰于黎丘，明年丰降
     year: 28
@@ -75,6 +77,7 @@ experiences:
       - work: 后汉书
         part: 卷17·冯岑贾列传
         kind: classic
+    personalActivity: true
   - id: tun-nanxingtang
     label: 屯南行唐拒匈奴
     year: 33
@@ -85,6 +88,7 @@ experiences:
       - work: 后汉书
         part: 卷22·朱景王杜马刘傅坚马列传
         kind: classic
+    personalActivity: true
   - id: shang-yinshou-fengchaoqing
     label: 上大将军印绶留奉朝请，奏改诸王为公
     year: 39
@@ -95,6 +99,7 @@ experiences:
       - work: 后汉书
         part: 卷22·朱景王杜马刘傅坚马列传
         kind: classic
+    personalActivity: true
 ---
 
 朱祐字仲先，南阳宛人。少孤，归外家复阳刘氏，往来舂陵，与世祖有旧，世祖与伯升皆亲爱之。伯升拜大司徒，以祐为护军；及世祖为大司马讨河北，复以祐为护军，常见亲幸，舍止于中。侍宴时祐从容言「长安政乱，公有日角之相，此天命也」，世祖曰「召刺奸收护军！」，祐乃不敢复言。从征河北，常力战陷阵，以为偏将军，封安阳侯；世祖即位，拜为建义大将军。

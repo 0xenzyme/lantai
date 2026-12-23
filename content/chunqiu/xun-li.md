@@ -35,6 +35,7 @@ experiences:
       - work: 史記
         part: 晉世家
         kind: classic
+    personalActivity: true
   - id: presses-zhao-about-dong-anyu
     label: 逼赵氏处置董安于
     year: -496

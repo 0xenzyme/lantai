@@ -75,6 +75,7 @@ experiences:
       - work: 新唐书
         part: 卷六·本纪第六·肃宗代宗
         kind: classic
+    personalActivity: true
   - id: bai-xiang
     label: 乾元二年三月拜中书侍郎同平章事
     year: 759
@@ -91,6 +92,7 @@ experiences:
       - work: 新唐书
         part: 卷六·本纪第六·肃宗代宗
         kind: classic
+    personalActivity: true
   - id: bian-yuanzhou
     label: 上元二年二月贬袁州长史
     year: 761
@@ -110,6 +112,7 @@ experiences:
       - work: 资治通鉴
         part: 卷二百二十二·唐纪三十八
         kind: classic
+    personalActivity: true
   - id: qi-muzhou
     label: 大历十二年四月起为睦州刺史
     year: 777
@@ -123,6 +126,7 @@ experiences:
       - work: 旧唐书
         part: 卷一百二十六·列传第七十六·李揆
         kind: classic
+    personalActivity: true
   - id: ru-fan
     label: 建中四年七月充入吐蕃会盟使
     year: 783
@@ -139,6 +143,7 @@ experiences:
       - work: 旧唐书
         part: 卷一百二十六·列传第七十六·李揆
         kind: classic
+    personalActivity: true
 ---
 
 李揆字端卿，陇西成纪人，代为冠族。旧唐书说他家于郑州，新唐书说他去客荥阳。祖玄道，新唐书作文学馆学士；旧唐书作玄道玄孙、秦府学士给事中，通鉴作玄道玄孙。父成裕为秘书监。开元末举进士，补陈留尉，献书阙下，诏中书试文章，擢右拾遗。改右补阙、起居郎，知宗子表疏，迁司勋员外郎、考功郎中，并知制诰。扈从剑南后拜中书舍人。通鉴乾元元年五月仍称考功郎中、知制诰，次年二月才称中书舍人。

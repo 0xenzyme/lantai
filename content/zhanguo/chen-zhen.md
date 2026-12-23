@@ -55,6 +55,7 @@ experiences:
       - work: 史記
         part: 楚世家
         kind: classic
+    personalActivity: true
   - id: chen-chu
     label: 商於之谋独吊，再谏勿攻秦
     year: -313

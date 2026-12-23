@@ -50,6 +50,7 @@ experiences:
       - work: 明史
         part: 卷213·徐阶传
         kind: classic
+    personalActivity: true
   - id: jiajing-31-ruge
     label: 以礼部尚书兼东阁大学士入阁预机务
     year: 1552
@@ -62,6 +63,7 @@ experiences:
       - work: 明史
         part: 卷110·宰辅年表
         kind: classic
+    personalActivity: true
   - id: jiajing-41-daishoufu
     label: 令邹应龙劾严世蕃，代嵩为首辅
     year: 1562
@@ -74,6 +76,7 @@ experiences:
       - work: 明史
         part: 卷110·宰辅年表
         kind: classic
+    personalActivity: true
   - id: shizong-yizhao
     label: 草世宗遗诏，牵复得罪诸臣
     year: 1567
@@ -86,6 +89,7 @@ experiences:
       - work: 明史
         part: 卷18·世宗本纪
         kind: classic
+    personalActivity: true
   - id: longqing-2-zhishi
     label: 为张齐所劾，致仕归
     year: 1568
@@ -98,6 +102,7 @@ experiences:
       - work: 明史
         part: 卷213·徐阶传
         kind: classic
+    personalActivity: true
 ---
 
 徐阶（约1503—1583），字子升，松江华亭人。生甫周岁堕眢井，出三日而苏；五岁堕高岭挂于树得免，人咸异之。嘉靖二年进士第三人，授翰林院编修，予归娶。性颖敏，有权略，而阴重不泄。读书为古文辞，从王守仁门人游，有声士大夫间。张孚敬议去孔子王号，下儒臣议，阶独持不可；孚敬盛气诘之，阶抗辩不屈：「叛生于附。阶未尝附公，何得言叛？」长揖出，斥为延平府推官，连摄郡事，出系囚三百，毁淫祠，创乡社学，捕剧盗百二十人。历黄州府同知、浙江按察佥事、江西按察副使，俱视学政。皇太子出阁，召拜司经局洗马兼翰林院侍讲；丁母忧服除，擢国子祭酒，迁礼部右侍郎，寻改吏部。在吏部折节下庶官，咨边腹要害、吏治民瘼；所引宋景、张岳、王道皆长者。寻掌院事，进礼部尚书；青词独称旨，召直无逸殿。

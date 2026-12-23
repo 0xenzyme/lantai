@@ -112,6 +112,7 @@ experiences:
       - work: 资治通鉴
         part: 卷237·唐纪五十三
         kind: classic
+    personalActivity: true
   - id: chu-xiang
     label: 拜中书侍郎同平章事
     year: 807
@@ -124,6 +125,7 @@ experiences:
       - work: 旧唐书
         part: 卷148·列传第九十八 李吉甫
         kind: classic
+    personalActivity: true
   - id: huai-nan
     label: 出镇淮南
     year: 808
@@ -137,6 +139,7 @@ experiences:
       - work: 资治通鉴
         part: 卷237·唐纪五十三
         kind: classic
+    personalActivity: true
   - id: zai-xiang
     label: 自淮南再入为相
     year: 811
@@ -149,6 +152,7 @@ experiences:
       - work: 旧唐书
         part: 卷148·列传第九十八 李吉甫
         kind: classic
+    personalActivity: true
   - id: huai-xi
     label: 复宥州并主取淮西
     year: 814
@@ -161,6 +165,7 @@ experiences:
       - work: 旧唐书
         part: 卷148·列传第九十八 李吉甫
         kind: classic
+    personalActivity: true
 ---
 
 李吉甫字弘宪，赵郡人。父栖筠，代宗朝为御史大夫，名重于时。吉甫少好学，能属文。年二十七为太常博士。宰臣李泌、窦参推重其才。陆贽为相，出为明州员外长史。久之遇赦，起为忠州刺史。时贽已谪在忠州，及吉甫到部，与贽甚欢，未尝以宿嫌介意。通鉴称其忻然以宰相礼事贽，后遂为深交。旧传称六年不徙官，以疾罢免，寻授柳州刺史，迁饶州。新唐书称宰相起吉甫为忠州刺史，使甘心焉，不徙者六岁，改郴、饶二州。州城以频丧四牧，废而不居。吉甫至，发城门管钥，剪荆榛而居之，后人乃安。

@@ -50,6 +50,7 @@ experiences:
       - work: 辽史
         part: 卷72·列传第二·宗室·义宗倍
         kind: classic
+    personalActivity: true
   - id: ren-huangwang
     label: 从征渤海，为人皇王主东丹
     year: 926
@@ -62,6 +63,7 @@ experiences:
       - work: 辽史
         part: 卷2·本纪第二·太祖下
         kind: classic
+    personalActivity: true
   - id: fuhai-shitang
     label: 让位见疑，浮海适唐
     year: 930
@@ -74,6 +76,7 @@ experiences:
       - work: 辽史
         part: 卷3·本纪第三·太宗上
         kind: classic
+    personalActivity: true
   - id: hai-yu-luoyang
     label: 遇害于洛阳，追谥让国皇帝
     year: 936

@@ -63,6 +63,7 @@ experiences:
       - work: 明史
         part: 卷308·奸臣传·严嵩
         kind: classic
+    personalActivity: true
   - id: ru-ge
     label: 入阁预机务
     year: 1542
@@ -77,6 +78,7 @@ experiences:
       - work: 明史
         part: 卷17·世宗本纪
         kind: classic
+    personalActivity: true
   - id: gou-xiayan
     label: 构陷夏言弃市
     year: 1548
@@ -91,6 +93,7 @@ experiences:
       - work: 明史
         part: 卷18·世宗本纪
         kind: classic
+    personalActivity: true
   - id: anda-boducheng
     label: 俺答围城委祸礼部
     year: 1550
@@ -105,6 +108,7 @@ experiences:
       - work: 明史
         part: 卷18·世宗本纪
         kind: classic
+    personalActivity: true
   - id: ba-xiang
     label: 罢相致仕
     year: 1562
@@ -119,6 +123,7 @@ experiences:
       - work: 明史
         part: 卷18·世宗本纪
         kind: classic
+    personalActivity: true
 ---
 
 严嵩，字惟中，分宜人，长身戍削，疏眉目，声音洪亮。弘治十八年举进士，授编修，移疾归里，读书钤山十年，为诗古文辞，颇著清誉。还朝后进侍讲，署南京翰林院事，召为国子祭酒。嘉靖七年历礼部右侍郎，奉世宗命祭告显陵，还奏宝册奉安皆应时雨霁、群鹳集绕等祥瑞，请撰文刻石以纪天眷，帝大悦。此后迁吏部左侍郎，进南京礼部尚书，改吏部；居南京五年，以贺万寿节至京师，会廷议更修《宋史》，留嵩以礼部尚书兼翰林学士董其事。

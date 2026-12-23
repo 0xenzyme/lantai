@@ -56,6 +56,7 @@ experiences:
       - work: 后汉书
         part: 卷1上·光武帝纪第一上
         kind: classic
+    personalActivity: true
   - id: cong-du-hebei
     label: 从度河北，独留见重
     year: 23
@@ -70,6 +71,7 @@ experiences:
       - work: 后汉书
         part: 卷1上·光武帝纪第一上
         kind: classic
+    personalActivity: true
   - id: po-wanglang
     label: 王郎之乱，追斩王郎
     year: 24
@@ -84,6 +86,7 @@ experiences:
       - work: 后汉书
         part: 卷1上·光武帝纪第一上
         kind: classic
+    personalActivity: true
   - id: chuihui-zhizhan
     label: 垂惠之战，坚壁挫苏茂
     year: 28
@@ -94,6 +97,7 @@ experiences:
       - work: 后汉书
         part: 卷20·铫期王霸祭遵列传
         kind: classic
+    personalActivity: true
   - id: bai-shanggu-taishou
     label: 拜上谷太守，镇北边二十余年
     year: 33
@@ -104,6 +108,7 @@ experiences:
       - work: 后汉书
         part: 卷20·铫期王霸祭遵列传
         kind: classic
+    personalActivity: true
 ---
 
 王霸字符伯，颍川颍阳人，世好文法，父为郡决曹掾，霸亦少为狱吏，常慷慨不乐吏职，其父奇之，遣他西学长安。汉兵起，光武过颍阳，霸率宾客上谒：「将军兴义兵，窃不自知量，贪慕威德，愿充行伍。」光武答：「梦想贤士，共成功业，岂有二哉！」遂从击破王寻、王邑于昆阳，还休乡里。光武为司隶校尉道过颍阳，霸请其父愿从，父勉之曰：「吾老矣，不任军旅，汝往，勉之！」霸从至洛阳；光武为大司马，以霸为功曹令史，从度河北。

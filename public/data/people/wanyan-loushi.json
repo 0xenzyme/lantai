@@ -123,7 +123,8 @@
           "part": "卷二·太祖纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "loushi-huoliao",
@@ -143,7 +144,8 @@
           "part": "卷三·太宗纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "loushi-shouyang",
@@ -163,7 +165,8 @@
           "part": "卷三·太宗纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "fuping-zhizhan",
@@ -188,6 +191,11 @@
           {
             "text": "张浚",
             "personId": "zhang-jun"
+          },
+          {
+            "text": "富平",
+            "kind": "place",
+            "id": "fuping"
           }
         ]
       }
@@ -236,6 +244,11 @@
         "text": "洛阳",
         "kind": "place",
         "id": "luoyang"
+      },
+      {
+        "text": "富平",
+        "kind": "place",
+        "id": "fuping"
       }
     ]
   }

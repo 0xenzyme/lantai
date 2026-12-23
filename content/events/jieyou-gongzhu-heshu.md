@@ -10,6 +10,8 @@ year: -101
 yearAccuracy: approx
 yearNote: 《汉书》不记初嫁之年。《资治通鉴》卷二十六系迎少主未成于神爵二年（前60），《汉书》载萧望之此时称前一位公主已在乌孙四十余年。结合细君约前105年先嫁，推在前100年稍前，前101为约数。
 place: 乌孙
+placeIds:
+  - wusun
 polity:
   - han
 people:

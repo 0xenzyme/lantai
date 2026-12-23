@@ -119,7 +119,8 @@
           "part": "太祖纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "beiwei-jianli",
@@ -147,7 +148,16 @@
           "part": "太祖纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "参合陂",
+            "kind": "place",
+            "id": "canhepo"
+          }
+        ]
+      }
     },
     {
       "id": "tianxing-dingdu",
@@ -163,6 +173,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -188,6 +199,11 @@
   ],
   "proseLinks": {
     "bio": [
+      {
+        "text": "参合陂",
+        "kind": "place",
+        "id": "canhepo"
+      },
       {
         "text": "平城",
         "kind": "place",

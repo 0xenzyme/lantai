@@ -49,6 +49,7 @@ experiences:
       - work: 资治通鉴
         part: 卷007·秦纪二
         kind: classic
+    personalActivity: true
   - id: guan-daliang-mie-wei
     label: 引河沟灌大梁，魏王假降
     year: -225
@@ -65,6 +66,7 @@ experiences:
       - work: 资治通鉴
         part: 卷007·秦纪二
         kind: classic
+    personalActivity: true
   - id: mie-yan-liaodong
     label: 攻辽东得燕王喜，还攻代虏代王嘉
     year: -222
@@ -78,6 +80,7 @@ experiences:
       - work: 资治通鉴
         part: 卷007·秦纪二
         kind: classic
+    personalActivity: true
   - id: cong-yan-mie-qi
     label: 自燕南攻齐，入临淄得齐王建
     year: -221
@@ -91,6 +94,7 @@ experiences:
       - work: 资治通鉴
         part: 卷007·秦纪二
         kind: classic
+    personalActivity: true
   - id: langya-keshi
     label: 琅邪台刻石列名通武侯
     year: -219

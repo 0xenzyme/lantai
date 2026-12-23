@@ -63,6 +63,7 @@ experiences:
       - work: 晋书
         part: 卷004·惠帝纪·太安元年
         kind: classic
+    personalActivity: true
   - id: gao-gui
     label: 见世方乱，称疾笃告归，卒于家
     yearAccuracy: unknown

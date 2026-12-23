@@ -75,6 +75,7 @@ experiences:
       - work: 續資治通鑑
         part: 卷六十九
         kind: classic
+    personalActivity: true
   - id: yuanfeng-canzheng
     label: 元丰拜参知政事、门下侍郎
     year: 1080
@@ -91,6 +92,7 @@ experiences:
       - work: 續資治通鑑
         part: 卷七十七
         kind: classic
+    personalActivity: true
   - id: yuanyou-bo-yifa
     label: 元祐初帘前争议役法，罢知汝州
     year: 1086
@@ -104,6 +106,7 @@ experiences:
       - work: 續資治通鑑
         part: 卷七十九
         kind: classic
+    personalActivity: true
   - id: shaosheng-shaoshu
     label: 绍圣绍述
     yearAccuracy: unknown
@@ -132,6 +135,7 @@ experiences:
       - work: 續資治通鑑
         part: 卷八十七
         kind: classic
+    personalActivity: true
 ---
 
 章惇，字子厚，建州浦城人，父章俞徙居苏州。惇豪俊博学善文。初举进士，耻名出侄章衡下，委敕而出；再举登甲科，调商洛令。治平四年（1067）学士院试诗赋中等，诏授著作佐郎。尝与苏轼游南山仙游潭，潭下临绝壁万仞，惇平步过之，垂索挽树，摄衣而下，以漆墨濡笔大书石壁曰「苏轼、章惇来。」既还，神彩不动。苏轼拊其背曰「君他日必能杀人。」惇问其故，轼曰「能自判命者，能杀人也。」惇大笑。

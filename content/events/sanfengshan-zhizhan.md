@@ -12,6 +12,8 @@ importance: 3
 year: 1232
 yearAccuracy: exact
 place: 钧州三峰山
+placeIds:
+  - sanfengshan
 belligerents:
   - mongol
   - jin-chao

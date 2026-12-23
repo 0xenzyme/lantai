@@ -42,6 +42,7 @@ experiences:
       - work: 滇载记
         part: 大理国·段氏
         kind: classic
+    personalActivity: true
   - id: era-tianshou
     label: 改元天授
     year: 1097
@@ -57,6 +58,7 @@ experiences:
       - work: 滇载记
         part: 大理国·段氏
         kind: classic
+    personalActivity: true
   - id: sought-classics-song
     label: 遣高泰运入宋求经籍
     year: 1103
@@ -72,6 +74,7 @@ experiences:
       - work: 滇载记
         part: 大理国·段氏
         kind: classic
+    personalActivity: true
   - id: enfeoffed-chuxiong
     label: 筑楚雄城封高明亮
     yearAccuracy: unknown

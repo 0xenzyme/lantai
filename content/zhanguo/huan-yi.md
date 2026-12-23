@@ -40,6 +40,7 @@ experiences:
       - work: 資治通鑑
         part: 卷006
         kind: classic
+    personalActivity: true
   - id: huanyi-pingyang
     label: 攻赵平阳杀扈辄
     year: -234
@@ -52,6 +53,7 @@ experiences:
       - work: 資治通鑑
         part: 卷006
         kind: classic
+    personalActivity: true
   - id: huanyi-yian
     label: 攻赵宜安后受李牧击败
     year: -233

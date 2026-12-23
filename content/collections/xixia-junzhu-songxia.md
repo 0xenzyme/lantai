@@ -64,6 +64,7 @@ views:
   - members
   - timeline
   - events
+  - works
 defaultView: overview
 path:
   - label: 1038年：元昊为何既要称帝又要宋廷承认

@@ -60,6 +60,7 @@ experiences:
       - work: 资治通鉴
         part: 卷39·汉纪三十一
         kind: classic
+    personalActivity: true
   - id: shequan-xiandeng
     label: 射犬被羽先登破青犊
     year: 24
@@ -73,6 +74,7 @@ experiences:
       - work: 资治通鉴
         part: 卷39·汉纪三十一
         kind: classic
+    personalActivity: true
   - id: zhending-zhongchuang
     label: 真定大破五校，重伤几殆
     year: 25
@@ -86,6 +88,7 @@ experiences:
       - work: 资治通鉴
         part: 卷40·汉纪三十二
         kind: classic
+    personalActivity: true
   - id: ji-yan-yinzun
     label: 请击郾王，月余尹尊降
     year: 26
@@ -99,6 +102,7 @@ experiences:
       - work: 资治通鉴
         part: 卷40·汉纪三十二
         kind: classic
+    personalActivity: true
   - id: jianwu-13-dingfeng
     label: 定封胶东侯，偃甲敦儒学
     year: 37
@@ -112,6 +116,7 @@ experiences:
       - work: 资治通鉴
         part: 卷43·汉纪三十五
         kind: classic
+    personalActivity: true
 ---
 
 贾复字君文，南阳冠军人。少好学，习《尚书》，师事舞阴李生；李生奇之，谓门人曰：「贾君之容貌志气如此，而勤于学，将相之器也。」王莽末为县掾，迎盐河东，遇盗，同辈皆散其盐，复独完以还县，县中称其信。下江、新市兵起，复聚众数百人于羽山，自号将军。更始立，将其众归汉中王刘嘉为校尉；见更始政乱，说嘉进取，嘉自度不能任，答曰：「卿言大，非吾任也。大司马刘公在河北，必能相施，第持我书往。」复受书北度河，及光武于柏人，因邓禹得召见。光武奇之，邓禹亦称其有将帅节，署破虏将军督盗贼；复马羸，光武解左骖以赐之。官属以复后来而好陵折等辈，调补鄗尉，光武特敕：「贾督有折冲千里之威，方任以职，勿得擅除。」

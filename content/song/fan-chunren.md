@@ -60,6 +60,7 @@ experiences:
       - work: 宋史
         part: 卷三百一十四·范纯仁传
         kind: classic
+    personalActivity: true
   - id: fan-chunren-qingmiao
     label: 熙宁初任侍御史知杂事，极陈青苗新法利害忤王安石出知襄州
     year: 1069
@@ -70,6 +71,7 @@ experiences:
       - work: 宋史
         part: 卷三百一十四·范纯仁传
         kind: classic
+    personalActivity: true
   - id: fan-chunren-baixiang
     label: 元祐元年拜尚书右仆射兼中书侍郎，力主宽和调护调停新旧
     year: 1086
@@ -80,6 +82,7 @@ experiences:
       - work: 宋史
         part: 卷三百一十四·范纯仁传
         kind: classic
+    personalActivity: true
   - id: fan-chunren-shishi
     label: 绍圣绍述贬永州双目失明泰然处之，徽宗即位还朝薨赠太师
     year: 1101

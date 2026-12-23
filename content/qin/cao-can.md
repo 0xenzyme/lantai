@@ -47,6 +47,7 @@ experiences:
       - work: 史记
         part: 卷054·曹相国世家
         kind: classic
+    personalActivity: true
   - id: gongfeng-pingyang
     label: 从韩信破魏赵齐，封平阳侯
     year: -201
@@ -57,6 +58,7 @@ experiences:
       - work: 史记
         part: 卷054·曹相国世家
         kind: classic
+    personalActivity: true
   - id: xiangqi-huanglao
     label: 相齐九年，用黄老术安集百姓
     year: -194
@@ -67,6 +69,7 @@ experiences:
       - work: 史记
         part: 卷054·曹相国世家
         kind: classic
+    personalActivity: true
   - id: jixiang
     label: 继萧何为相国，举事无所变更
     year: -193
@@ -77,6 +80,7 @@ experiences:
       - work: 史记
         part: 卷054·曹相国世家
         kind: classic
+    personalActivity: true
   - id: cao-can-zu
     label: 为相三年卒，百姓歌萧规曹随
     year: -190

@@ -94,6 +94,7 @@ experiences:
       - work: 資治通鑑
         part: 卷006
         kind: classic
+    personalActivity: true
   - id: hanfei-qin
     label: 使秦遭李斯谗害
     year: -233
@@ -106,6 +107,7 @@ experiences:
       - work: 資治通鑑
         part: 卷006
         kind: classic
+    personalActivity: true
 ---
 
 韩非是韩国公子，喜好刑名法术之学，学说归本于黄老。他口吃，不善当面游说，却擅长著书；与李斯一同受业于荀卿，李斯自认不如他。这些本传所述经历说明，他的影响首先通过文字而非仕宦显现。原典不载其生年，轴上的前280年沿用旧稿推定，只作约数，并非寿数之证。

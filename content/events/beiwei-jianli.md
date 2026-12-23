@@ -11,6 +11,8 @@ yearAccuracy: exact
 yearNote: 386 年（登国元年）拓跋珪复国称代王；改国号魏、称皇帝、都平城在 398 年（天兴元年），通史以 386 为北朝起点。
 place: 盛乐
 placeNow: 今内蒙古和林格尔北
+placeIds:
+  - shengle
 polity:
   - bei
 people:

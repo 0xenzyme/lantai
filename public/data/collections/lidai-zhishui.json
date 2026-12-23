@@ -217,6 +217,12 @@
       "role": "任河东河道总督，查验河工用料，奏请因地制宜以碎石辅助埽工"
     }
   ],
+  "events": [
+    "dujiangyan",
+    "huitong-tonghui-he",
+    "qingli-xinzheng",
+    "yapian-zhanzheng"
+  ],
   "dynasties": [
     "warring-states",
     "eastern-han",
@@ -229,7 +235,9 @@
   "views": [
     "overview",
     "members",
-    "timeline"
+    "timeline",
+    "events",
+    "works"
   ],
   "defaultView": "overview",
   "sources": [
@@ -732,7 +740,16 @@
         "yuan"
       ],
       "gender": "male",
-      "lane": ""
+      "lane": "",
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "高平",
+            "kind": "place",
+            "id": "gaoping"
+          }
+        ]
+      }
     },
     {
       "id": "pan-jixun",
@@ -859,5 +876,288 @@
     }
   ],
   "resolvedRelations": [],
-  "eventRecords": []
+  "eventRecords": [
+    {
+      "id": "dujiangyan",
+      "name": "都江堰",
+      "display": "都江堰",
+      "kind": "point",
+      "type": "cultural",
+      "catalogs": [
+        "history"
+      ],
+      "importance": 2,
+      "year": -256,
+      "yearAccuracy": "approx",
+      "yearNote": "《史记·河渠书》载「蜀守冰鑿離碓，辟沫水之害，穿二江成都之中」未系年；通说取秦昭襄王五十一年（约前256）李冰主持修建（光明网等通说源）。",
+      "placeIds": [
+        "chengdu"
+      ],
+      "polity": [
+        "qin"
+      ],
+      "people": [
+        "li-bing",
+        "ying-ji"
+      ],
+      "aliases": [
+        "离碓",
+        "穿二江",
+        "李冰治蜀"
+      ],
+      "dynasties": [
+        "warring-states"
+      ],
+      "desc": "约前256年（秦昭襄王五十一年前后），蜀守李冰主持凿离碓、辟沫水之害，穿二江于成都之中，溉田万顷，「水旱从人，不知饥馑」。都江堰为无坝引水工程，至今仍在使用。",
+      "sources": [
+        {
+          "work": "史记",
+          "part": "卷二十九·河渠书",
+          "kind": "classic"
+        },
+        {
+          "work": "光明网：世界灌溉工程的中国明珠",
+          "kind": "modern"
+        }
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "秦昭襄王",
+            "personId": "ying-ji"
+          },
+          {
+            "text": "李冰",
+            "personId": "li-bing"
+          },
+          {
+            "text": "成都",
+            "kind": "place",
+            "id": "chengdu"
+          }
+        ]
+      }
+    },
+    {
+      "id": "huitong-tonghui-he",
+      "name": "会通河成",
+      "display": "会通河成",
+      "kind": "span",
+      "type": "institutional",
+      "catalogs": [
+        "history"
+      ],
+      "importance": 2,
+      "year": 1289,
+      "yearAccuracy": "exact",
+      "yearNote": "至元二十六年开会通河，二十九年通惠河成，江淮之粟始可由海运入直沽、由内河入大都。详见《元史·河渠志》《世祖本纪》。",
+      "endYear": 1293,
+      "endYearAccuracy": "exact",
+      "place": "会通河",
+      "placeNow": "今山东临清至东平，南以北接泗、北以南接卫",
+      "placeIds": [
+        "beijing"
+      ],
+      "polity": [
+        "yuan"
+      ],
+      "people": [
+        "guo-shoujing",
+        "hu-bi-lie"
+      ],
+      "result": "京杭大运河截弯取直，漕运不由海运，京师之粟始有常经",
+      "aliases": [
+        "开会通河",
+        "通惠河"
+      ],
+      "dynasties": [
+        "yuan"
+      ],
+      "desc": "元都于燕，而东南之粟自江淮来，一由海运，风波不测；一由河、渭、沁、泗故道，迂回数千里。世祖命科学者郭守敬措置水利，守敬乃陈水利十有一事。至元二十六年，断山东南旺、沽头诸陂之旧，开会通河，引汶水绝河，南接济州之漕，北至于临清，长二百五十里，间设闸三十有一，以节水势。二十九年，复开通惠河，引白浮、瓮山诸水入大都，注通州，置闸七，岁运粟一百五十二万石。自是海运、内河并行，而内河为大宗；漕舟直达积水潭，舳舻蔽水，大都之盛称极。后之运河河道，大抵因元之旧而不改。",
+      "sources": [
+        {
+          "work": "元史",
+          "part": "河渠志",
+          "kind": "classic"
+        },
+        {
+          "work": "元史",
+          "part": "世祖本纪",
+          "kind": "classic"
+        }
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "郭守敬",
+            "personId": "guo-shoujing"
+          }
+        ]
+      }
+    },
+    {
+      "id": "qingli-xinzheng",
+      "name": "庆历新政",
+      "display": "庆历新政",
+      "kind": "span",
+      "type": "institutional",
+      "catalogs": [
+        "history"
+      ],
+      "importance": 3,
+      "year": 1043,
+      "yearAccuracy": "exact",
+      "yearNote": "庆历三年九月开天章阁，范仲淹上十事；五年正月乙酉范仲淹、富弼罢，为 1045-02-17。",
+      "endYear": 1045,
+      "endYearAccuracy": "exact",
+      "placeIds": [
+        "kaifeng"
+      ],
+      "polity": [
+        "song"
+      ],
+      "people": [
+        "fan-zhongyan",
+        "fu-bi",
+        "han-qi",
+        "ou-yangxiu",
+        "zhao-zhen"
+      ],
+      "result": "十事大多颁行，府兵法未行；主持者于庆历五年正月罢职，新法停废。",
+      "causes": [
+        "qingli-songxia-zhanzheng"
+      ],
+      "aliases": [
+        "庆历革新",
+        "song-qingli"
+      ],
+      "dynasties": [
+        "liao",
+        "song",
+        "xixia"
+      ],
+      "desc": "庆历三年九月，仁宗开天章阁，范仲淹上十事。十事大多颁行，府兵法未行；庆历五年正月范仲淹、富弼罢职，新法停废。改革以考课、荫补、贡举和按察重组官僚任用，失败也标出北宋前期的改革上限。",
+      "sources": [
+        {
+          "work": "宋史",
+          "part": "卷三百十四",
+          "kind": "classic"
+        },
+        {
+          "work": "宋史",
+          "part": "卷十一",
+          "kind": "classic"
+        }
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "范仲淹",
+            "personId": "fan-zhongyan"
+          },
+          {
+            "text": "富弼",
+            "personId": "fu-bi"
+          }
+        ]
+      }
+    },
+    {
+      "id": "yapian-zhanzheng",
+      "name": "鸦片战争",
+      "display": "鸦片战争",
+      "kind": "span",
+      "type": "military",
+      "catalogs": [
+        "military",
+        "history"
+      ],
+      "scale": "war",
+      "importance": 3,
+      "year": 1840,
+      "yearAccuracy": "exact",
+      "yearNote": "道光二十年英人陷定海，二十二年白门条约。",
+      "endYear": 1842,
+      "endYearAccuracy": "exact",
+      "placeIds": [
+        "guangzhou",
+        "shanghai",
+        "zhenjiang",
+        "nanjing"
+      ],
+      "belligerents": [
+        "qing",
+        "yingjili"
+      ],
+      "commanders": [
+        {
+          "id": "lin-zexu",
+          "side": "qing"
+        }
+      ],
+      "people": [
+        "lin-zexu",
+        "dao-guang",
+        "guan-tianpei"
+      ],
+      "result": "英人陷定海，白门条约成",
+      "consequences": [
+        "baimen-heyue"
+      ],
+      "dynasties": [
+        "qing"
+      ],
+      "desc": "道光二十年，林则徐击毁载烟洋艇，英人陷定海县。二十一年春正月英人寇广东虎门，副将陈连陛及其子举鹏死之；二月英人陷虎门炮台及乌涌卡座，广东水师提督关天培等死之。道光二十二年画诺于静海寺，是为白门条约。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷十八",
+          "note": "林則徐等奏擊毀載煙洋艇",
+          "kind": "classic"
+        },
+        {
+          "work": "清史稿",
+          "part": "卷十八",
+          "note": "英人陷定海縣",
+          "kind": "classic"
+        },
+        {
+          "work": "清史稿",
+          "part": "卷十九",
+          "note": "英人寇廣東虎門，副將陳連陛及其子舉鵬死之",
+          "kind": "classic"
+        },
+        {
+          "work": "清史稿",
+          "part": "卷一百五十四",
+          "note": "畫諾於靜海寺，是為白門條約",
+          "kind": "classic"
+        }
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "林则徐",
+            "personId": "lin-zexu"
+          },
+          {
+            "text": "关天培",
+            "personId": "guan-tianpei"
+          },
+          {
+            "text": "白门条约",
+            "kind": "event",
+            "id": "baimen-heyue"
+          }
+        ],
+        "result": [
+          {
+            "text": "白门条约",
+            "kind": "event",
+            "id": "baimen-heyue"
+          }
+        ]
+      }
+    }
+  ]
 }

@@ -37,6 +37,7 @@ experiences:
       - work: 魏书
         part: 李冲传
         kind: classic
+    personalActivity: true
   - id: li-chong-qianyi
     label: 议定迁都洛阳
     year: 493
@@ -46,6 +47,7 @@ experiences:
       - work: 魏书
         part: 李冲传
         kind: classic
+    personalActivity: true
   - id: li-chong-luoyang
     label: 留守经造洛阳
     year: 494
@@ -56,6 +58,7 @@ experiences:
       - work: 魏书
         part: 李冲传
         kind: classic
+    personalActivity: true
   - id: li-chong-xuannuo
     label: 卒于悬瓠
     year: 498

@@ -108,7 +108,8 @@
           "part": "卷123·大宛列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "kouliu-guihan",
@@ -124,7 +125,8 @@
           "part": "卷123·大宛列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "feng-bowang",
@@ -140,6 +142,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -166,7 +169,18 @@
           "part": "卷123·大宛列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "乌孙",
+            "kind": "place",
+            "id": "wusun",
+            "occurrence": 1
+          }
+        ]
+      }
     },
     {
       "id": "zhang-qian-zu",
@@ -212,6 +226,12 @@
         "text": "汉中",
         "kind": "place",
         "id": "hanzhong"
+      },
+      {
+        "text": "乌孙",
+        "kind": "place",
+        "id": "wusun",
+        "occurrence": 2
       }
     ]
   }

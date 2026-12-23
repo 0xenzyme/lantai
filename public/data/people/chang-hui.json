@@ -162,6 +162,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -184,7 +185,8 @@
           "part": "卷070·傅常郑甘陈段传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "youguli-ting",
@@ -200,7 +202,8 @@
           "part": "卷070·傅常郑甘陈段传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "gong-qiuci",
@@ -217,11 +220,17 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
             "text": "霍光",
             "personId": "huo-guang"
+          },
+          {
+            "text": "乌孙",
+            "kind": "place",
+            "id": "wusun"
           }
         ]
       }
@@ -241,6 +250,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -280,5 +290,15 @@
       "text": "赵充国",
       "personId": "zhao-chongguo"
     }
-  ]
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "乌孙",
+        "kind": "place",
+        "id": "wusun",
+        "occurrence": 5
+      }
+    ]
+  }
 }

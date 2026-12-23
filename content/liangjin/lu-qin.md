@@ -32,6 +32,7 @@ experiences:
       - work: 资治通鉴
         part: 卷075·魏纪七·嘉平元年
         kind: classic
+    personalActivity: true
   - id: taishou-mianbei-dujun
     label: 武帝受禅都督沔北诸军事
     year: 265
@@ -42,6 +43,7 @@ experiences:
       - work: 晋书
         part: 卷044·卢钦传
         kind: classic
+    personalActivity: true
   - id: puye-libu-lianping
     label: 约咸宁初入为尚书仆射领吏部
     year: 275
@@ -52,6 +54,7 @@ experiences:
       - work: 晋书
         part: 卷044·卢钦传
         kind: classic
+    personalActivity: true
   - id: xianning-four-si
     label: 咸宁四年三月卒于左仆射
     year: 278

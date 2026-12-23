@@ -41,6 +41,7 @@ experiences:
       - work: 清史稿
         part: 卷481·儒林传
         kind: classic
+    personalActivity: true
   - id: dai-zhen-siku-guan
     label: 荐充四库全书馆纂修
     year: 1773
@@ -50,6 +51,7 @@ experiences:
       - work: 清史稿
         part: 卷481·儒林传
         kind: classic
+    personalActivity: true
   - id: dai-zhen-dianshi
     label: 特命殿试赐同进士出身
     year: 1775
@@ -59,6 +61,7 @@ experiences:
       - work: 清史稿
         part: 卷481·儒林传
         kind: classic
+    personalActivity: true
   - id: dai-zhen-zu
     label: 卒于官
     year: 1777

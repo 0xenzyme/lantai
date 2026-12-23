@@ -37,6 +37,7 @@ experiences:
       - work: 旧唐书
         part: 卷118·列传第六十八
         kind: classic
+    personalActivity: true
   - id: dali-12-yuanzai-fall-wang-jin
     label: 元载败连坐贬括州
     year: 777
@@ -46,6 +47,7 @@ experiences:
       - work: 旧唐书
         part: 卷118·列传第六十八
         kind: classic
+    personalActivity: true
 ---
 
 王缙字夏卿，河中人，与兄王维早以文翰知名，连应草泽、文辞清丽举，历侍御史、武部员外。安史之乱时，他为太原少尹，与李光弼同守太原，以谋略有闻，迁宪部侍郎。兄王维陷贼并受伪署，乱平后将受吏议，王缙请以己官赎兄罪，上特为减等，由此见重于人伦之义。

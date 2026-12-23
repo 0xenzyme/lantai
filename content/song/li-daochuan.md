@@ -66,6 +66,7 @@ experiences:
       - work: 续资治通鉴
         part: 卷一百五十八
         kind: classic
+    personalActivity: true
   - id: li-daochuan-sishu-congsi
     label: 为著作佐郎，见帝首言八事，请颁朱熹四书于太学，以周惇颐等五人从祀孔子庙
     year: 1211
@@ -80,6 +81,7 @@ experiences:
       - work: 续资治通鉴
         part: 卷一百五十九
         kind: classic
+    personalActivity: true
   - id: li-daochuan-jiangdong-zhenji
     label: 提举江东路常平茶盐公事，与真德秀分部振饥，摄宣州行朱熹社仓法
     year: 1215
@@ -97,6 +99,7 @@ experiences:
       - work: 宋史
         part: 儒林传七·真德秀传
         kind: classic
+    personalActivity: true
 ---
 
 李道传字贯之，隆州井研人，父李舜臣尝为宗正寺主簿。他少年庄重，稍长读河南程氏之书，玩索义理至忘寝食，虽处暗室也整襟危坐，神色端肃。庆元二年（1196）擢进士第，调利州司户参军，徙蓬州教授。

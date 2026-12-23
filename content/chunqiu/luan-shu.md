@@ -32,6 +32,7 @@ experiences:
       - work: 史記
         part: 晉世家
         kind: classic
+    personalActivity: true
   - id: luanshu-an
     label: 随郤克伐齐
     year: -589
@@ -41,6 +42,7 @@ experiences:
       - work: 史記
         part: 晉世家
         kind: classic
+    personalActivity: true
   - id: luanshu-yanling
     label: 主张出兵郑、战于鄢陵
     year: -575
@@ -50,6 +52,7 @@ experiences:
       - work: 史記
         part: 晉世家
         kind: classic
+    personalActivity: true
   - id: luanshu-li
     label: 与中行偃弑厉公
     year: -573

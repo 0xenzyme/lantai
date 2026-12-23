@@ -61,6 +61,7 @@ experiences:
       - work: 资治通鉴
         part: 卷39
         kind: classic
+    personalActivity: true
   - id: tuqi-nangui-guanga
     label: 王郎起，将上谷突骑南归光武，广阿拜奉义侯
     year: 24
@@ -75,6 +76,7 @@ experiences:
       - work: 资治通鉴
         part: 卷39
         kind: classic
+    personalActivity: true
   - id: bai-piaoqi-dajiangjun
     label: 建武元年七月壬午，拜骠骑大将军
     year: 25
@@ -92,6 +94,7 @@ experiences:
       - work: 资治通鉴
         part: 卷40
         kind: classic
+    personalActivity: true
   - id: feng-liyang-wuxiao-hongnong
     label: 定封栎阳侯，破五校于羛阳，力疾镇弘农而薨
     year: 26

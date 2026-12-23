@@ -66,6 +66,7 @@ experiences:
       - work: 宋史
         part: 卷四百三十四·叶适传
         kind: classic
+    personalActivity: true
   - id: ye-shi-bianxue
     label: 创立永嘉事功学说，倡「物到何处，理即在此」抗衡理学心性论
     year: 1188
@@ -76,6 +77,7 @@ experiences:
       - work: 宋史
         part: 卷四百三十四·叶适传
         kind: classic
+    personalActivity: true
   - id: ye-shi-kaixi
     label: 开禧二年督沿江防务筑堡扼金，建康江淮守御有功迁兵部侍郎
     year: 1206
@@ -86,6 +88,7 @@ experiences:
       - work: 宋史
         part: 卷四百三十四·叶适传
         kind: classic
+    personalActivity: true
   - id: ye-shi-wanren
     label: 战后受排挤罢归永嘉水心村，著书讲学嘉定十六年卒
     year: 1223

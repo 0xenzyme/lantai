@@ -37,6 +37,7 @@ experiences:
       - work: 周书
         part: 杨忠传
         kind: classic
+    personalActivity: true
   - id: yang-zhong-anlu
     label: 淙头擒仲礼
     year: 550
@@ -47,6 +48,7 @@ experiences:
       - work: 周书
         part: 杨忠传
         kind: classic
+    personalActivity: true
   - id: yang-zhong-jinyang
     label: 晋阳伐齐
     year: 564
@@ -56,6 +58,7 @@ experiences:
       - work: 周书
         part: 杨忠传
         kind: classic
+    personalActivity: true
   - id: yang-zhong-xiaozhen
     label: 迎消难
     year: 565
@@ -66,6 +69,7 @@ experiences:
       - work: 周书
         part: 杨忠传
         kind: classic
+    personalActivity: true
 ---
 
 杨忠弘农华阴人，小名奴奴，祖元寿镇武川，父祯讨鲜于脩礼阵亡。美须髯，身长七尺八寸，武艺绝伦，识量深沉。年十八客游泰山遇梁兵陷郡，被执南方五年，随北海王颢入洛为直阁；颢败属尔朱度律，兆入洛赐爵。从独孤信破溠戍平南阳，随孝武西迁进侯。与信讨穰城，驰至城下叱门者散，与康洛儿等登城弯弓，斩辛纂，半岁后因东魏逼与信奔梁，武帝奇之。

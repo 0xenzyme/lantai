@@ -87,6 +87,7 @@ experiences:
       - work: 资治通鉴
         part: 卷027
         kind: classic
+    personalActivity: true
   - id: yongguang-yi-ba-guomiao
     label: 永光四年议罢郡国庙
     year: -40

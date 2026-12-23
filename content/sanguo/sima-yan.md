@@ -61,6 +61,7 @@ experiences:
       - work: 晋书
         part: 卷三·帝纪第三
         kind: classic
+    personalActivity: true
   - id: nanjiao-shouchan
     label: 南郊受禅称帝
     event: jin-jian-guo
@@ -79,6 +80,7 @@ experiences:
       - work: 晋书
         part: 卷三·帝纪第三
         kind: classic
+    personalActivity: true
   - id: liu-lu-ping-wu
     label: 六路伐吴，孙皓出降
     year: 279
@@ -90,6 +92,7 @@ experiences:
       - work: 晋书
         part: 卷三·帝纪第三
         kind: classic
+    personalActivity: true
   - id: beng-hanzhang
     label: 崩于含章殿
     year: 290

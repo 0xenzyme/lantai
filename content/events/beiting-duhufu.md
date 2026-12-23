@@ -10,6 +10,8 @@ year: 703
 yearAccuracy: disputed
 yearNote: 《资治通鉴》卷207记长安二年十二月戊申置北庭都护府于庭州；若以年号统年则常系于702年，十二月戊申折合公历为703年1月，此处从公历，记 703 年。
 place: 庭州
+placeIds:
+  - tingzhou
 polity:
   - tang
 people:

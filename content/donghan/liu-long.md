@@ -72,6 +72,7 @@ experiences:
       - work: 资治通鉴
         part: 卷41
         kind: classic
+    personalActivity: true
   - id: shou-nanjun
     label: 守南郡太守，会荆门伐蜀
     year: 35
@@ -89,6 +90,7 @@ experiences:
       - work: 资治通鉴
         part: 卷42
         kind: classic
+    personalActivity: true
   - id: dutian-xialing
     label: 度田不实，下狱免为庶人
     year: 40
@@ -100,6 +102,7 @@ experiences:
       - work: 后汉书
         part: 卷22·朱景王杜马刘傅坚马列传
         kind: classic
+    personalActivity: true
   - id: fu-jiao-zhi
     label: 副马援南击交趾
     year: 41
@@ -117,6 +120,7 @@ experiences:
       - work: 资治通鉴
         part: 卷43
         kind: classic
+    personalActivity: true
   - id: xing-dasima
     label: 骠骑将军行大司马事
     year: 44
@@ -137,6 +141,7 @@ experiences:
       - work: 资治通鉴
         part: 卷44
         kind: classic
+    personalActivity: true
 ---
 
 刘隆字元伯，南阳安众侯宗室。王莽居摄年间，其父刘礼与安众侯刘崇起兵诛莽，事泄，隆以年未七岁独得免。及壮，学于长安，更始拜为骑都尉，谒归迎妻子置洛阳。闻光武在河内，即追及于射犬，仍拜骑都尉，与冯异共拒朱鲔、李轶等；相持洛下，李轶遂杀隆妻子。建武二年，封亢父侯，从吴汉击檀乡贼于邺东漳水，大破之；其夏又从盖延南伐刘永，攻拔襄邑、麻乡，围永于睢阳。

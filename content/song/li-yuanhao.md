@@ -77,6 +77,7 @@ experiences:
       - work: 宋史
         part: 夏国传上
         kind: classic
+    personalActivity: true
   - id: yuanhao-chengdi
     label: 筑坛受册即皇帝位，国号大夏
     yearAccuracy: unknown
@@ -128,6 +129,7 @@ experiences:
       - work: 续资治通鉴
         part: 卷四十九·宋纪四十九
         kind: classic
+    personalActivity: true
 ---
 
 李元昊小字嵬理，西平王李德明之子，母卫慕氏。他性雄毅，多大略，通蕃汉文字。天圣六年（1028）他攻甘州，拔之；又袭破回鹘夜洛隔可汗王，夺甘州，遂立为皇太子。他屡劝父亲不要臣服宋朝，德明告诫说「吾久用兵，疲矣。吾族三十年衣锦绮，此宋恩也，不可负」，元昊答以「衣皮毛，事畜牧，蕃性所便。英雄之生，当王霸耳，何锦绮为？」德明卒，他继立，明道元年（1032）宋授特进、检校太师兼侍中、定难军节度、西平王。既袭封，他明号令，以兵法勒诸部，自号嵬名吾祖，避父讳改称明道年号为显道。

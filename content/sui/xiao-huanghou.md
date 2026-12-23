@@ -72,6 +72,7 @@ experiences:
       - work: 北史
         part: 卷14·列传第二·隋后妃
         kind: classic
+    personalActivity: true
   - id: jiangdu-suijun
     label: 江都之变
     year: 618
@@ -87,6 +88,7 @@ experiences:
       - work: 北史
         part: 卷14·列传第二·隋后妃
         kind: classic
+    personalActivity: true
   - id: ru-tujue
     label: 随军至聊城，携孙入突厥
     year: 619
@@ -99,6 +101,7 @@ experiences:
       - work: 北史
         part: 卷14·列传第二·隋后妃
         kind: classic
+    personalActivity: true
   - id: gui-jingshi
     label: 贞观四年归京师，卒谥湣
     year: 630

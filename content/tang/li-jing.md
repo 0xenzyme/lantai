@@ -57,6 +57,7 @@ experiences:
       - work: 旧唐书
         part: 卷67·列传第十七 李靖
         kind: classic
+    personalActivity: true
   - id: zhenguan-zhizhi
     label: 佐命贞观，位列尚书右仆射
     yearAccuracy: unknown
@@ -85,6 +86,7 @@ experiences:
       - work: 旧唐书
         part: 卷67·列传第十七 李靖
         kind: classic
+    personalActivity: true
 ---
 
 京兆三原人，隋赵郡守李诠之子，名将韩擒虎之外甥。李靖少敏捷有大志，姿貌魁秀，博通经史，深明天文地理与战阵之法。其舅韩擒虎号为名将，每与论兵，未尝不称善，抚之曰「可与论孙、吴之术者，惟斯人矣」。大业末年任马邑郡丞，察觉太原李渊有起兵异志，自系诣江都告变，至长安，道塞不通而止。及高祖克京城，执靖将斩之，靖大呼曰「公起义兵，本为天下除暴乱，不欲就大事，而以私怨斩壮士乎！」高祖壮其言，太宗又固请，遂舍之，寻召入幕府。

@@ -52,6 +52,7 @@ experiences:
       - work: 宋史
         part: 卷三百三十六·列传第九十五·吕公著
         kind: classic
+    personalActivity: true
   - id: zhongcheng-bojian
     label: 熙宁三年任御史中丞切论青苗之弊，忤王安石罢出知颍州
     year: 1070
@@ -65,6 +66,7 @@ experiences:
       - work: 宋史
         part: 卷三百三十六·列传第九十五·吕公著
         kind: classic
+    personalActivity: true
   - id: yuanfeng-shumi
     label: 元丰年间复起拜同知枢密院事，神宗重其端方出镇定州
     year: 1082
@@ -75,6 +77,7 @@ experiences:
       - work: 宋史
         part: 卷三百三十六·列传第九十五·吕公著
         kind: classic
+    personalActivity: true
   - id: yuanyou-genghua
     label: 哲宗初与司马光并主元祐更化，拜司空平章调和旧党纷争
     yearAccuracy: unknown

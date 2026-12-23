@@ -65,6 +65,7 @@ experiences:
       - work: 春秋左傳正義
         part: 哀公十二年
         kind: classic
+    personalActivity: true
   - id: responds-to-duke-chu-of-wei
     label: 答卫出公问能否返卫
     year: -469

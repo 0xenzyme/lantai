@@ -38,6 +38,7 @@ experiences:
       - work: 清史稿
         part: 卷481·儒林传二·全祖望
         kind: classic
+    personalActivity: true
   - id: quan-zuwang-cheng-jinshi
     label: 乾隆元年成进士选庶吉士
     year: 1736
@@ -47,6 +48,7 @@ experiences:
       - work: 清史稿
         part: 卷481·儒林传二·全祖望
         kind: classic
+    personalActivity: true
   - id: quan-zuwang-san-guan-guibai
     label: 散馆归班不复出
     year: 1737
@@ -56,6 +58,7 @@ experiences:
       - work: 清史稿
         part: 卷481·儒林传二·全祖望
         kind: classic
+    personalActivity: true
   - id: quan-zuwang-zhujiang-shuyuan
     label: 主讲蕺山端溪书院
     yearAccuracy: unknown

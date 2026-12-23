@@ -134,6 +134,7 @@ experiences:
       - work: 旧唐书
         part: 柳宗元传
         kind: classic
+    personalActivity: true
   - id: bozhou-liuzhou
     label: 与刘禹锡同召还又外放，请代播州迁柳州
     year: 815
@@ -144,6 +145,7 @@ experiences:
       - work: 旧唐书
         part: 柳宗元传
         kind: classic
+    personalActivity: true
   - id: liuzhou-huimin
     label: 治柳四年兴学废巫赎奴，卒于贬所
     year: 819

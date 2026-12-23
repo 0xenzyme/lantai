@@ -54,6 +54,7 @@ experiences:
       - work: 后汉书
         part: 窦融列传
         kind: classic
+    personalActivity: true
   - id: hexi-wujun-tongmeng
     label: 推行河西五郡大将军事
     year: 25
@@ -68,6 +69,7 @@ experiences:
       - work: 资治通鉴
         part: 卷40 汉纪三十二
         kind: classic
+    personalActivity: true
   - id: liujun-fengshu-xianma
     label: 决策东向，遣使奉书献马
     year: 29
@@ -84,6 +86,7 @@ experiences:
       - work: 资治通鉴
         part: 卷41 汉纪三十三
         kind: classic
+    personalActivity: true
   - id: gaoping-huijun
     label: 会高平共破隗嚣，封安丰侯
     year: 32
@@ -97,6 +100,7 @@ experiences:
       - work: 资治通鉴
         part: 卷42 汉纪三十四
         kind: classic
+    personalActivity: true
   - id: ru-chao-dasikong
     label: 入朝就诸侯位，迁大司空
     year: 37
@@ -110,6 +114,7 @@ experiences:
       - work: 后汉书
         part: 光武帝纪
         kind: classic
+    personalActivity: true
 ---
 
 窦融，字周公，扶风平陵人。七世祖广国为孝文皇后之弟，封章武侯，高祖父宣帝时以吏二千石自常山徙居平陵，融早孤。王莽居摄中为强弩将军司马，东击翟义，还攻槐里，以军功封建武男，后从王邑败于昆阳。汉兵入关，王邑荐为波水将军，赐黄金千斤，引兵至新丰。王莽败，以军降更始大司马赵萌，萌以为校尉，甚重之，荐为巨鹿太守。融以高祖父尝为张掖太守、从祖父为护羌校尉、从弟为武威太守，累世在河西，谓「天下安危未可知，河西殷富，带河为固，张掖属国精兵万骑，一旦缓急，杜绝河津，足以自守，此遗种处也」，遂辞巨鹿，求出河西，得为张掖属国都尉，即将家属而西。

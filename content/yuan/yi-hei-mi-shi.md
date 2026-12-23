@@ -28,6 +28,7 @@ experiences:
       - work: 元史
         part: 亦黑迷失传
         kind: classic
+    personalActivity: true
   - id: yhms-zhancheng
     label: 征占城战失利
     yearAccuracy: unknown
@@ -46,6 +47,7 @@ experiences:
       - work: 元史
         part: 亦黑迷失传
         kind: classic
+    personalActivity: true
   - id: year-1265-record
     label: 入备宿卫
     year: 1265

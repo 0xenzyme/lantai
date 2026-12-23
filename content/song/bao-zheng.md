@@ -56,6 +56,7 @@ experiences:
       - work: 宋史
         part: 卷三百一十六·列传第七十五·包拯
         kind: classic
+    personalActivity: true
   - id: duanzhou-bu-chi-yiyan
     label: 知端州不持一砚归，任御史直陈抗颜弹劾权贵不避亲故
     year: 1040
@@ -66,6 +67,7 @@ experiences:
       - work: 宋史
         part: 卷三百一十六·列传第七十五·包拯
         kind: classic
+    personalActivity: true
   - id: kaifengfu-guanjiebudao
     label: 嘉祐二年权知开封府，大开公堂革除弊政贵戚敛手
     year: 1057
@@ -76,6 +78,7 @@ experiences:
       - work: 续资治通鉴长编
         part: 卷一百八十五
         kind: classic
+    personalActivity: true
   - id: shumi-xiaosu
     label: 嘉祐六年拜枢密副使，次年病卒于开封年六十四谥孝肃
     year: 1061

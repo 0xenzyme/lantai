@@ -30,6 +30,7 @@ experiences:
       - work: 清史稿
         part: 卷386·文祥传
         kind: classic
+    personalActivity: true
   - id: zongliyamen-sheli
     label: 总理衙门设立
     yearAccuracy: unknown
@@ -49,6 +50,7 @@ experiences:
       - work: 清史稿
         part: 卷386·文祥传
         kind: classic
+    personalActivity: true
   - id: wen-xiang-chuilian-zhengju
     label: 回銮后疏请两宫垂帘听政
     year: 1861
@@ -58,6 +60,7 @@ experiences:
       - work: 清史稿
         part: 卷386·文祥传
         kind: classic
+    personalActivity: true
   - id: wen-xiang-fengtian-mazei
     label: 率神机营兵出关剿奉天马贼
     year: 1865
@@ -67,6 +70,7 @@ experiences:
       - work: 清史稿
         part: 卷386·文祥传
         kind: classic
+    personalActivity: true
   - id: wen-xiang-guangxu-2-nian-mishu
     label: 光绪二年上自强密疏、未几卒
     year: 1876

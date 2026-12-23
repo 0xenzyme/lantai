@@ -42,6 +42,7 @@ experiences:
       - work: 春秋左傳正義
         part: 文公七年
         kind: classic
+    personalActivity: true
   - id: shi-hui-return
     label: 魏寿余诱士会归晋
     year: -614
@@ -51,6 +52,7 @@ experiences:
       - work: 春秋左傳正義
         part: 文公十三年
         kind: classic
+    personalActivity: true
   - id: shi-hui-ling-remonstrance
     label: 与赵盾议谏晋灵公
     year: -607
@@ -60,6 +62,7 @@ experiences:
       - work: 春秋左傳正義
         part: 宣公二年
         kind: classic
+    personalActivity: true
   - id: shi-hui-commander
     label: 将中军并任太傅
     year: -593
@@ -69,6 +72,7 @@ experiences:
       - work: 春秋左傳正義
         part: 宣公十六年
         kind: classic
+    personalActivity: true
   - id: shi-hui-retirement
     label: 请老，由郤克为政
     year: -592
@@ -78,6 +82,7 @@ experiences:
       - work: 春秋左傳正義
         part: 宣公十七年
         kind: classic
+    personalActivity: true
   - id: bce-589-record
     label: 与子士燮论事
     year: -589

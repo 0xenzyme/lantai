@@ -29,6 +29,7 @@ experiences:
       - work: 春秋左傳正義
         part: 哀公十五年
         kind: classic
+    personalActivity: true
   - id: kongkui-install-zhuanggong
     label: 被劫后立蒯聩为卫后庄公
     year: -480
@@ -38,6 +39,7 @@ experiences:
       - work: 春秋左傳正義
         part: 哀公十五年
         kind: classic
+    personalActivity: true
   - id: kongkui-exile-song
     label: 出奔宋
     year: -479

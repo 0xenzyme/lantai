@@ -52,6 +52,7 @@ experiences:
       - work: 资治通鉴
         part: 卷184·隋纪
         kind: classic
+    personalActivity: true
   - id: chai-shao-tuyuhun
     label: 以乐舞引开弓手，遣骑解围
     year: 623
@@ -64,6 +65,7 @@ experiences:
       - work: 资治通鉴
         part: 卷190·唐纪
         kind: classic
+    personalActivity: true
   - id: chai-shao-shuofang
     label: 击退援兵，围朔方
     year: 628
@@ -77,6 +79,7 @@ experiences:
       - work: 资治通鉴
         part: 卷192·唐纪
         kind: classic
+    personalActivity: true
 ---
 
 柴绍字嗣昌，晋州临汾人，祖父柴烈在北周任骠骑大将军，父亲柴慎在隋朝任太子右内率。柴绍少有勇力，以任侠闻于关中，在隋太子身边任千牛备身，娶李渊之女，即后来的平阳公主。李渊在太原将要起兵，夫妻却都在长安。公主让柴绍先走，自己另想办法。柴绍取间道赶赴太原，途中遇到李建成、李元吉。李建成担心父亲已起兵，沿途要过许多隋朝郡县，主张先就近投靠一股兵马。柴绍反问，别人若知道来人是唐公之子，把他捆送官府就能领赏，又怎可托身？三人于是继续赶路，入雀鼠谷才得知起兵的消息。公主则回鄠县散家财募兵。后来李渊渡河，派柴绍带数百骑从华阴沿南山去迎她。公主当时已有自己的部众，她带精兵一万余人在渭北与李世民会合，夫妻二人各置幕府，同围长安。

@@ -46,6 +46,7 @@ experiences:
       - work: 旧唐书
         part: 卷66·列传第十六 杜如晦、卷2·本纪第二 太宗上
         kind: classic
+    personalActivity: true
   - id: junzhong-pouduan
     label: 随秦王征平中原群雄，筹画机宜
     year: 621
@@ -57,6 +58,7 @@ experiences:
       - work: 旧唐书
         part: 卷66·列传第十六 杜如晦、卷2·本纪第二 太宗上
         kind: classic
+    personalActivity: true
   - id: xuanwu-dingce
     label: 参谋定策玄武门，拜兵部尚书
     year: 626
@@ -67,6 +69,7 @@ experiences:
       - work: 旧唐书
         part: 卷66·列传第十六 杜如晦、卷2·本纪第二 太宗上
         kind: classic
+    personalActivity: true
   - id: zhenguan-zhizhi
     label: 拜尚书右仆射，同心辅就贞观之治
     yearAccuracy: unknown

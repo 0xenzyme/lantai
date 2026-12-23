@@ -80,6 +80,7 @@ experiences:
       - work: 宋史
         part: 卷三百九十五·陆游传
         kind: classic
+    personalActivity: true
   - id: cichushen-beifa
     label: 孝宗即位赐进士出身，力赞张浚北伐而遭主和派排挤罢归
     year: 1162
@@ -90,6 +91,7 @@ experiences:
       - work: 宋史
         part: 卷三百九十五·陆游传
         kind: classic
+    personalActivity: true
   - id: nanzheng-congjun
     label: 乾道八年入幕南郑从军前线，亲历铁马秋风大散关生涯
     year: 1172
@@ -100,6 +102,7 @@ experiences:
       - work: 宋史
         part: 卷三百九十五·陆游传
         kind: classic
+    personalActivity: true
   - id: shanyin-shier
     label: 淳熙末罢归山阴自号放翁，存诗九千余首临终绝笔《示儿》
     year: 1189
@@ -110,6 +113,7 @@ experiences:
       - work: 宋史
         part: 卷三百九十五·陆游传
         kind: classic
+    personalActivity: true
 ---
 
 陆游字务观，越州山阴人。出生次年即逢靖康之难，幼年随父陆宰携家避战乱流离，自幼耳濡目染父辈痛陈国耻之言，立下矢志报国之志。绍兴二十三年（1153）陆游赴临安参加锁厅试，名列第一，压倒权相秦桧之孙秦埙，并于次年礼部试仍居前列。秦桧大怒，不仅将主考官贬逐，更在殿试时将陆游直接黜落。直至绍兴二十五年秦桧病死，陆游方得起仕，与表妹唐琬悲欢离合之《钗头凤》亦传为绝响。

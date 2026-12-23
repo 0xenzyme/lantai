@@ -70,6 +70,7 @@ experiences:
       - work: 后汉书
         part: 卷22·朱景王杜马刘傅坚马列传
         kind: classic
+    personalActivity: true
   - id: nanfa-liuyong
     label: 南伐刘永，定沛楚临淮
     year: 26
@@ -84,6 +85,7 @@ experiences:
       - work: 资治通鉴
         part: 卷40
         kind: classic
+    personalActivity: true
   - id: wei-suiyang-bairi
     label: 复围睢阳百日，刘永灭
     year: 27
@@ -98,6 +100,7 @@ experiences:
       - work: 资治通鉴
         part: 卷41
         kind: classic
+    personalActivity: true
   - id: lanling-pangmeng
     label: 兰陵失利与庞萌之乱
     year: 29
@@ -115,6 +118,7 @@ experiences:
       - work: 资治通鉴
         part: 卷41
         kind: classic
+    personalActivity: true
   - id: hechi-shoujie
     label: 随来歙定陇右，河池受诫
     year: 35
@@ -132,6 +136,7 @@ experiences:
       - work: 后汉书
         part: 卷1下·光武帝纪第一下
         kind: classic
+    personalActivity: true
 ---
 
 盖延字巨卿，渔阳要阳人。身长八尺，弯弓三百斤，边地风俗尚勇力，他以豪气闻名州郡，历任郡列掾、州从事，所任职事都能办成。彭宠任渔阳太守，召他署营尉、行护军。王郎起兵，北州疑惑，盖延与吴汉同谋归光武，又与王梁同劝彭宠发兵；渔阳发步骑三千，以吴汉行长史，盖延、王梁共将其众，南攻蓟，斩王郎大将赵闳，与上谷军合兵而南，会光武于广阿。光武以盖延、吴汉、王梁等皆为偏将军，封列侯，号建功侯，遂从平河北。光武即位，以延为虎牙将军。

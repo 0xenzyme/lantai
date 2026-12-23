@@ -13,7 +13,7 @@
     34.3296
   ],
   "summary": "战国商鞅变法后秦都与大一统秦帝国首都，渭水北岸咸阳宫所在。",
-  "eventCount": 16,
+  "eventCount": 19,
   "personCount": 34,
   "dynasties": [
     "warring-states",
@@ -219,7 +219,8 @@
       "place": "华阳",
       "placeNow": "今河南省郑州市新郑市北（华阳故城）",
       "placeIds": [
-        "xianyang"
+        "xianyang",
+        "xinzheng"
       ],
       "belligerents": [
         "qin",
@@ -833,6 +834,62 @@
       }
     },
     {
+      "id": "epang-gong-chidao",
+      "name": "阿房宫与驰道兴修",
+      "display": "阿房宫与驰道兴修",
+      "kind": "point",
+      "type": "institutional",
+      "catalogs": [
+        "history"
+      ],
+      "importance": 2,
+      "year": -212,
+      "yearAccuracy": "exact",
+      "yearNote": "《史记·秦始皇本纪》系于三十五年，即前212年。",
+      "place": "咸阳",
+      "placeNow": "今陕西咸阳（阿房宫前殿遗址在今西安西）",
+      "placeIds": [
+        "xianyang",
+        "changan"
+      ],
+      "polity": [
+        "qin"
+      ],
+      "people": [
+        "ying-zheng"
+      ],
+      "result": "除道九原抵云阳，堑山堙谷直通之；营作朝宫渭南上林苑，先作前殿阿房。",
+      "aliases": [
+        "阿房宫",
+        "修驰道"
+      ],
+      "dynasties": [
+        "qin"
+      ],
+      "desc": "三十五年，始皇除道，道九原抵云阳，堑山堙谷，直通之。又以咸阳人多、先王宫廷小，乃营作朝宫渭南上林苑中，先作前殿阿房，东西五百步，南北五十丈。宫未成，欲俟成后更择令名名之。",
+      "sources": [
+        {
+          "work": "史記",
+          "part": "卷006 秦始皇本紀",
+          "kind": "classic"
+        },
+        {
+          "work": "史記三家註",
+          "part": "卷006 秦始皇本紀",
+          "kind": "classic"
+        }
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "咸阳",
+            "kind": "place",
+            "id": "xianyang"
+          }
+        ]
+      }
+    },
+    {
       "id": "keng-ru",
       "name": "坑儒",
       "display": "坑儒",
@@ -902,6 +959,76 @@
       }
     },
     {
+      "id": "li-si-bei-sha",
+      "name": "李斯被杀",
+      "display": "李斯被杀",
+      "kind": "point",
+      "type": "political",
+      "catalogs": [
+        "history"
+      ],
+      "importance": 2,
+      "year": -208,
+      "yearAccuracy": "exact",
+      "yearNote": "《史记·李斯列传》记二世二年七月具斯五刑，论腰斩咸阳市，即前208年。",
+      "place": "咸阳",
+      "placeNow": "今陕西咸阳",
+      "placeIds": [
+        "xianyang"
+      ],
+      "polity": [
+        "qin"
+      ],
+      "people": [
+        "li-si",
+        "zhao-gao"
+      ],
+      "result": "李斯具五刑，腰斩咸阳市，夷三族。",
+      "aliases": [
+        "李斯腰斩"
+      ],
+      "dynasties": [
+        "qin"
+      ],
+      "desc": "二世二年七月，李斯具五刑，论腰斩咸阳市。出狱时顾谓其中子，欲与复牵黄犬出上蔡东门逐狡兔而不可得，父子相哭，夷三族。",
+      "sources": [
+        {
+          "work": "史記",
+          "part": "卷087 李斯列傳",
+          "kind": "classic"
+        },
+        {
+          "work": "史記三家註",
+          "part": "卷087 李斯列傳",
+          "kind": "classic"
+        }
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "李斯",
+            "personId": "li-si"
+          },
+          {
+            "text": "咸阳",
+            "kind": "place",
+            "id": "xianyang"
+          }
+        ],
+        "result": [
+          {
+            "text": "李斯",
+            "personId": "li-si"
+          },
+          {
+            "text": "咸阳",
+            "kind": "place",
+            "id": "xianyang"
+          }
+        ]
+      }
+    },
+    {
       "id": "wangyigong-zhibian",
       "name": "望夷宫之变",
       "display": "望夷宫之变",
@@ -944,6 +1071,81 @@
           "work": "史記",
           "part": "卷087 李斯列傳",
           "note": "二世出居望夷之宮，趙高詐詔衛士入告山東群盜兵大至，因劫令自殺",
+          "kind": "classic"
+        }
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "赵高",
+            "personId": "zhao-gao"
+          },
+          {
+            "text": "咸阳",
+            "kind": "place",
+            "id": "xianyang"
+          }
+        ],
+        "result": [
+          {
+            "text": "赵高",
+            "personId": "zhao-gao"
+          },
+          {
+            "text": "咸阳",
+            "kind": "place",
+            "id": "xianyang"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ziying-sha-zhaogao",
+      "name": "子婴杀赵高",
+      "display": "子婴杀赵高",
+      "kind": "point",
+      "type": "political",
+      "catalogs": [
+        "history"
+      ],
+      "importance": 2,
+      "year": -207,
+      "yearAccuracy": "exact",
+      "yearNote": "《史记·秦始皇本纪》记子婴刺杀赵高于斋宫在二世三年，即前207年；子婴为秦王四十六日而降。",
+      "place": "咸阳",
+      "placeNow": "今陕西咸阳",
+      "placeIds": [
+        "xianyang"
+      ],
+      "polity": [
+        "qin"
+      ],
+      "people": [
+        "zhao-gao"
+      ],
+      "result": "子婴刺杀赵高于斋宫，三族高家以徇咸阳；四十六日后沛公入关，子婴降。",
+      "causes": [
+        "wangyigong-zhibian"
+      ],
+      "consequences": [
+        "qin-miewang"
+      ],
+      "aliases": [
+        "子婴诛赵高"
+      ],
+      "dynasties": [
+        "qin"
+      ],
+      "desc": "赵高遣人请子婴数辈，子婴称病不行，高果自往，子婴遂刺杀高于斋宫，三族高家以徇咸阳。子婴为秦王四十六日，沛公破秦军入武关，至霸上，子婴系颈以组，奉天子玺符降。",
+      "sources": [
+        {
+          "work": "史記",
+          "part": "卷006 秦始皇本紀",
+          "kind": "classic"
+        },
+        {
+          "work": "史記三家註",
+          "part": "卷006 秦始皇本紀",
           "kind": "classic"
         }
       ],
@@ -3039,7 +3241,7 @@
     {
       "eraId": "qin",
       "eraName": "秦",
-      "eventCount": 8
+      "eventCount": 11
     },
     {
       "eraId": "western-han",

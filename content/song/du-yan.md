@@ -61,6 +61,7 @@ experiences:
       - work: 宋史
         part: 卷三百一十·列传第六十九·杜衍
         kind: classic
+    personalActivity: true
   - id: du-zhuanyun
     label: 宝元二年为淮南江东转运使，绝苞苴抑豪强不增赋而足用
     year: 1039
@@ -71,6 +72,7 @@ experiences:
       - work: 宋史
         part: 卷三百一十·列传第六十九·杜衍
         kind: classic
+    personalActivity: true
   - id: bai-xiang
     label: 庆历四年九月拜同平章事兼枢密使，力主新政封还中旨
     year: 1044
@@ -81,6 +83,7 @@ experiences:
       - work: 宋史
         part: 卷三百一十·列传第六十九·杜衍
         kind: classic
+    personalActivity: true
   - id: zhi-shi-nandu
     label: 庆历七年年七十引退南都，居第卑陋清风峻节凡十年
     year: 1047
@@ -91,6 +94,7 @@ experiences:
       - work: 宋史
         part: 卷三百一十·列传第六十九·杜衍
         kind: classic
+    personalActivity: true
   - id: hong-zhengxian
     label: 嘉祐二年二月薨享年八十，遗疏戒子俭葬赠司徒谥正献
     year: 1057

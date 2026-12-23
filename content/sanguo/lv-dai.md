@@ -71,6 +71,7 @@ experiences:
       - work: 三国志
         part: 吴书·贺全吕周钟离传
         kind: classic
+    personalActivity: true
   - id: lv-dai-shi-hui
     label: 分交广并讨士徽
     year: 226
@@ -91,6 +92,7 @@ experiences:
       - work: 资治通鉴
         part: 卷70·魏纪·黄初七年
         kind: classic
+    personalActivity: true
   - id: lv-dai-li-huan
     label: 督军讨李桓等
     year: 235
@@ -107,6 +109,7 @@ experiences:
       - work: 资治通鉴
         part: 卷73·魏纪·青龙三年
         kind: classic
+    personalActivity: true
   - id: lv-dai-shang-dajiangjun
     label: 迁上大将军，拜大司马
     year: 246

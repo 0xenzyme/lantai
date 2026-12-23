@@ -109,6 +109,7 @@ experiences:
       - work: 资治通鉴
         part: 卷六十二·汉纪五十四
         kind: classic
+    personalActivity: true
   - id: guandu-xiance
     label: 官渡献策
     year: 200
@@ -125,6 +126,7 @@ experiences:
       - work: 资治通鉴
         part: 卷六十三·汉纪五十五
         kind: classic
+    personalActivity: true
   - id: tongguan-zhizhan
     label: 潼关之战
     yearAccuracy: unknown
@@ -149,6 +151,7 @@ experiences:
       - work: 资治通鉴
         part: 卷六十九·魏纪一
         kind: classic
+    personalActivity: true
 ---
 
 贾诩字文和，武威姑臧人。少时名声不显，汉阳阎忠却看重他。他察孝廉为郎，因病西归，在汧被氐人扣押，冒称是太尉段颎的外孙，得以脱身。董卓入洛阳后，贾诩以太尉掾为平津都尉，迁讨虏校尉，随牛辅驻军。初平三年，董卓被杀，牛辅也死了。李傕、郭汜等听说长安要尽杀凉州人，打算散兵回乡。贾诩指出散兵各走容易被捕，劝他们收兵西进。李傕等攻陷长安，汉廷再陷动乱。贾诩自称献策只为保命，谢绝封侯，后来任尚书，掌管官员选任。

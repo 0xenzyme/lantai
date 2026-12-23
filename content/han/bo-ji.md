@@ -59,6 +59,7 @@ experiences:
       - work: 史记
         part: 卷049·外戚世家
         kind: classic
+    personalActivity: true
   - id: cong-zi-zhi-dai
     label: 高祖崩，以希见得出，从子之代
     year: -195
@@ -82,6 +83,7 @@ experiences:
       - work: 汉书
         part: 卷004·文帝纪
         kind: classic
+    personalActivity: true
   - id: beng-mang-nanling
     label: 孝景前二年崩，葬南陵
     year: -155

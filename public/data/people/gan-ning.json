@@ -50,7 +50,8 @@
           "part": "卷55·甘寧傳",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "ganning-yiling",
@@ -70,6 +71,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -97,7 +99,8 @@
           "part": "卷54·呂蒙傳",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "ganning-yiyang",
@@ -137,7 +140,17 @@
           "part": "卷55·甘寧傳",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "逍遥津",
+            "kind": "place",
+            "id": "xiaoyaojin"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -163,6 +176,11 @@
         "text": "夷陵",
         "kind": "place",
         "id": "yiling"
+      },
+      {
+        "text": "逍遥津",
+        "kind": "place",
+        "id": "xiaoyaojin"
       }
     ]
   }

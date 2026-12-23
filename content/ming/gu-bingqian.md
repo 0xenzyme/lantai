@@ -34,6 +34,7 @@ experiences:
       - work: 明史
         part: 卷306·阉党传·顾秉谦
         kind: classic
+    personalActivity: true
   - id: tianqi-3-entry-cabinet
     label: 天启三年入阁参机务
     year: 1623
@@ -46,6 +47,7 @@ experiences:
       - work: 明史
         part: 卷110·表十一·宰辅年表二
         kind: classic
+    personalActivity: true
   - id: tianqi-4-to-6-prime-minister
     label: 天启四年至六年为首辅，参与拟旨与修《三朝要典》
     year: 1624
@@ -57,6 +59,7 @@ experiences:
       - work: 明史
         part: 卷306·阉党传·顾秉谦
         kind: classic
+    personalActivity: true
   - id: chongzhen-2-kunshan-riot
     label: 崇祯二年昆山民众焚掠其家
     year: 1629

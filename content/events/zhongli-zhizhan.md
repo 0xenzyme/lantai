@@ -12,6 +12,8 @@ year: 507
 yearAccuracy: exact
 place: 钟离
 placeNow: 今安徽凤阳东北
+placeIds:
+  - zhongli
 belligerents:
   - nan
   - bei

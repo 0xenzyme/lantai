@@ -68,6 +68,7 @@ experiences:
       - work: 史记
         part: 卷092·淮阴侯列传
         kind: classic
+    personalActivity: true
   - id: beishui-pozhao
     label: 井陉背水破赵，斩成安君
     year: -204
@@ -78,6 +79,7 @@ experiences:
       - work: 史记
         part: 卷092·淮阴侯列传
         kind: classic
+    personalActivity: true
   - id: gaixia-zhizhan
     label: 将三十万会垓下，围灭项羽
     yearAccuracy: unknown

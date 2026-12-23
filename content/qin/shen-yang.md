@@ -48,6 +48,7 @@ experiences:
       - work: 汉书
         part: 卷001·高帝纪
         kind: classic
+    personalActivity: true
   - id: jiang-han
     label: 以河南王降汉，汉置河南郡
     year: -205

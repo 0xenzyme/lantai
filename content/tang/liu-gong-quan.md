@@ -54,6 +54,7 @@ experiences:
       - work: 旧唐书
         part: 卷165·列传第一百一十六 柳公权
         kind: classic
+    personalActivity: true
   - id: wenzong-lianju
     label: 文宗联句，题于殿壁
     year: 836
@@ -65,6 +66,7 @@ experiences:
       - work: 旧唐书
         part: 卷165·列传第一百一十六 柳公权
         kind: classic
+    personalActivity: true
 ---
 
 柳公权字诚悬，京兆华原人，柳公绰之弟。幼嗜学，十二能为辞赋。元和初进士擢第，释褐秘书校书郎。李听镇夏州，辟掌书记。穆宗即位入奏，帝曾于佛寺见其笔迹，即日拜右拾遗、翰林侍书学士。穆宗问笔何尽善，对曰「用笔在心，心正则笔正」，帝改容知其以笔谏。历穆、敬、文三朝侍书，自耻以书伎专宠，请兄公绰求换散秩，改右司郎中等职。

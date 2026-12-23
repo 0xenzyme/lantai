@@ -63,6 +63,7 @@ experiences:
       - work: 宋史
         part: 卷三百三十九·列传第九十八·苏辙
         kind: classic
+    personalActivity: true
   - id: tiaoli-si
     label: 熙宁二年命为三司条例司检详文字，论青苗法扰民与安石抗争
     year: 1069
@@ -73,6 +74,7 @@ experiences:
       - work: 宋史
         part: 卷三百三十九·列传第九十八·苏辙
         kind: classic
+    personalActivity: true
   - id: shangshu-youcheng
     label: 元祐四年累拜尚书右丞门下侍郎，辅宣仁太后持正持重
     year: 1089
@@ -83,6 +85,7 @@ experiences:
       - work: 宋史
         part: 卷三百三十九·列传第九十八·苏辙
         kind: classic
+    personalActivity: true
   - id: shaosheng-bian
     label: 绍圣初哲宗亲政章惇用事，连贬汝州袁州化州雷州循州
     year: 1094
@@ -93,6 +96,7 @@ experiences:
       - work: 宋史
         part: 卷三百三十九·列传第九十八·苏辙
         kind: classic
+    personalActivity: true
   - id: cu-yingchuan
     label: 晚年隐居颍川自号颍滨遗老，政和二年十月卒谥文定
     year: 1112

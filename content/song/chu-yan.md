@@ -60,6 +60,7 @@ experiences:
       - work: 续资治通鉴
         part: 卷三十六·宋纪三十六
         kind: classic
+    personalActivity: true
   - id: jingyou-jiufangfen
     label: 景祐三年详定钟律，据楚衍等围九方分之法校律尺
     year: 1036
@@ -70,6 +71,7 @@ experiences:
       - work: 宋史
         part: 卷一百二十七·志第80·乐二
         kind: classic
+    personalActivity: true
   - id: huangyou-sichen-xilou
     label: 皇祐中同造《司辰星漏历》十二卷
     year: 1051

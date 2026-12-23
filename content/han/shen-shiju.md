@@ -87,6 +87,7 @@ experiences:
       - work: 资治通鉴
         part: 卷009
         kind: classic
+    personalActivity: true
   - id: feng-biyang-hou
     label: 高帝六年八月甲子封辟阳侯
     year: -201
@@ -100,6 +101,7 @@ experiences:
       - work: 汉书
         part: 高惠高后文功臣表
         kind: classic
+    personalActivity: true
   - id: wei-zuo-chengxiang
     label: 高后元年十一月甲子拜左丞相
     year: -187
@@ -116,6 +118,7 @@ experiences:
       - work: 资治通鉴
         part: 卷013
         kind: classic
+    personalActivity: true
   - id: wei-di-taifu-mian-xiang
     label: 吕后崩拜帝太傅，旋免相
     year: -180
@@ -148,6 +151,7 @@ experiences:
       - work: 资治通鉴
         part: 卷014
         kind: classic
+    personalActivity: true
 ---
 
 审食其是沛人，以舍人从汉王起事。汉二年汉王败彭城西，楚军取太上皇、吕后为质，食其以舍人侍吕后，随行楚营一岁，侯表记他「以舍人初起，侍吕后、孝惠」。楚亡汉兴，「从破项籍为侯」，高帝六年八月甲子受封辟阳侯，又「幸于吕太后」。其生年史无明文。

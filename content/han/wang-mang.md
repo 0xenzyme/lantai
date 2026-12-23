@@ -56,6 +56,7 @@ experiences:
       - work: 汉书
         part: 卷099上·王莽传上
         kind: classic
+    personalActivity: true
   - id: da-sima
     label: 绥和元年擢大司马，年三十八
     year: -8
@@ -66,6 +67,7 @@ experiences:
       - work: 汉书
         part: 卷099上·王莽传上
         kind: classic
+    personalActivity: true
   - id: anhan-ji-zhen
     label: 迎立平帝，为安汉公，终即真称帝
     year: 9
@@ -76,6 +78,7 @@ experiences:
       - work: 汉书
         part: 卷099上·王莽传上
         kind: classic
+    personalActivity: true
   - id: xin-wang
     label: 绿林赤眉并起，地皇四年被杀于渐台
     year: 23

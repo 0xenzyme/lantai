@@ -107,6 +107,7 @@ experiences:
       - work: 元史
         part: 列传第五十一·郭守敬
         kind: classic
+    personalActivity: true
   - id: sihai-ceyan
     label: 四海测验
     year: 1276
@@ -117,6 +118,7 @@ experiences:
       - work: 元史
         part: 列传第五十一·郭守敬
         kind: classic
+    personalActivity: true
   - id: huitong-tonghui-he
     label: 会通河成
     yearAccuracy: unknown

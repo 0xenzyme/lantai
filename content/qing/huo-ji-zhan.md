@@ -31,6 +31,7 @@ experiences:
       - work: 清史稿
         part: 卷313·兆惠传
         kind: classic
+    personalActivity: true
   - id: huo-ji-zhan-heishui-1758
     label: 黑水营之战
     year: 1758
@@ -40,6 +41,7 @@ experiences:
       - work: 清史稿
         part: 卷313·兆惠传
         kind: classic
+    personalActivity: true
   - id: huo-ji-zhan-huermain-1759
     label: 呼尔璊战败弃城西走
     year: 1759

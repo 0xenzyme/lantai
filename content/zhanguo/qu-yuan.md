@@ -72,6 +72,7 @@ experiences:
       - work: 史記三家註
         part: 六國年表
         kind: classic
+    personalActivity: true
   - id: quyuan-advice-qin
     label: 据本传劝怀王勿赴秦会
     year: -299
@@ -88,6 +89,7 @@ experiences:
       - work: 史記三家註
         part: 六國年表
         kind: classic
+    personalActivity: true
   - id: quyuan-miluo
     label: 作《怀沙》后沉汨罗
     yearAccuracy: unknown

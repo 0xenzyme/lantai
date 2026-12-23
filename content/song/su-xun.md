@@ -60,6 +60,7 @@ experiences:
       - work: 宋史
         part: 卷四百四十三·列传第二百〇二·文苑五·苏洵
         kind: classic
+    personalActivity: true
   - id: ru-jing
     label: 嘉祐元年携轼辙入京师，欧阳修上其兵书权书名震天下
     year: 1056
@@ -70,6 +71,7 @@ experiences:
       - work: 宋史
         part: 卷四百四十三·列传第二百〇二·文苑五·苏洵
         kind: classic
+    personalActivity: true
   - id: xiu-yingeli
     label: 嘉祐五年除霸州文安主簿，与姚辟同修太常因革礼百卷
     year: 1060
@@ -80,6 +82,7 @@ experiences:
       - work: 宋史
         part: 卷四百四十三·列传第二百〇二·文苑五·苏洵
         kind: classic
+    personalActivity: true
   - id: cu-kaifeng
     label: 治平三年四月书成暴疾卒于京师，欧阳修为撰墓志铭
     year: 1066

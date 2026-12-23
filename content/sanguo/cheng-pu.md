@@ -53,6 +53,7 @@ experiences:
       - work: 三國志
         part: 卷55·程普傳
         kind: classic
+    personalActivity: true
   - id: chengpu-wulin
     label: 与周瑜为左右督破曹于乌林并走曹仁
     year: 208
@@ -65,6 +66,7 @@ experiences:
       - work: 三國志
         part: 卷54·周瑜傳
         kind: classic
+    personalActivity: true
   - id: chengpu-nanjun
     label: 代周瑜领南郡太守，寻还领江夏迁荡寇将军
     year: 210

@@ -42,6 +42,7 @@ experiences:
       - work: 明史
         part: 卷147·黄淮传
         kind: classic
+    personalActivity: true
   - id: zhang-hongwenge
     label: 掌弘文阁，亲授阁印
     year: 1425
@@ -54,6 +55,7 @@ experiences:
       - work: 明史
         part: 卷8·仁宗本纪
         kind: classic
+    personalActivity: true
   - id: ru-neige-dian-jiwu
     label: 召入内阁，共典机务
     year: 1425
@@ -66,6 +68,7 @@ experiences:
       - work: 明史
         part: 卷109·宰辅年表
         kind: classic
+    personalActivity: true
   - id: qing-kai-jingyan
     label: 英宗初立，请开经筵
     year: 1435
@@ -78,6 +81,7 @@ experiences:
       - work: 明史
         part: 卷10·英宗前纪
         kind: classic
+    personalActivity: true
   - id: zu-shi-wending
     label: 正统十一年七月卒，谥文定
     year: 1446

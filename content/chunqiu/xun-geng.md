@@ -32,6 +32,7 @@ experiences:
       - work: 春秋左傳正義
         part: 成公二年
         kind: classic
+    personalActivity: true
   - id: visits-lu-and-renews-alliance
     label: 奉命聘鲁并与鲁君结盟
     year: -588
@@ -41,6 +42,7 @@ experiences:
       - work: 春秋左傳正義
         part: 成公三年
         kind: classic
+    personalActivity: true
   - id: assists-central-army
     label: 任晋中军佐
     year: -578

@@ -41,6 +41,7 @@ experiences:
         work: 明史
         part: 卷253·列传第一百四十一·程国祥传（附蔡国用）
         kind: classic
+    personalActivity: true
   - id: chongzhen-1-duxiu-ducheng
     label: 崇祯元年起故官，督修都城取牙石
     year: 1628
@@ -48,6 +49,7 @@ experiences:
     note: 起故官，屡迁工部右侍郎；督修都城需石甚急，议取崇文、宣武两街旧列牙石充用，帝阅城嘉其功。
     sources:
       - *a1
+    personalActivity: true
   - id: chongzhen-11-tezhi-ruge
     label: 崇祯十一年六月特旨入阁
     year: 1638
@@ -61,6 +63,7 @@ experiences:
       - work: 明史
         part: 卷24·庄烈帝纪
         kind: classic
+    personalActivity: true
   - id: chongzhen-13-zu-yu-wei
     label: 崇祯十三年六月卒于位
     year: 1640

@@ -57,6 +57,7 @@ experiences:
       - work: 资治通鉴
         part: 卷009·汉纪一
         kind: classic
+    personalActivity: true
   - id: geng-shi-ruyin
     label: 从击臧荼、至陈取楚王信，更食汝阴
     year: -202
@@ -66,6 +67,7 @@ experiences:
       - work: 史记
         part: 卷095·樊郦滕灌列传
         kind: classic
+    personalActivity: true
   - id: pingcheng
     label: 平城解围时为高帝驾车
     year: -200
@@ -78,6 +80,7 @@ experiences:
       - work: 资治通鉴
         part: 卷011·汉纪三
         kind: classic
+    personalActivity: true
   - id: ying-dai
     label: 以天子法驾迎代王
     yearAccuracy: unknown

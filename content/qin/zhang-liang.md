@@ -49,6 +49,7 @@ experiences:
       - work: 史记
         part: 卷055·留侯世家
         kind: classic
+    personalActivity: true
   - id: yishang-shoushu
     label: 下邳圯上受黄石公书
     yearAccuracy: unknown
@@ -77,6 +78,7 @@ experiences:
       - work: 史记
         part: 卷055·留侯世家
         kind: classic
+    personalActivity: true
   - id: shangshan-sihao
     label: 招商山四皓，定太子之位
     year: -195
@@ -87,6 +89,7 @@ experiences:
       - work: 史记
         part: 卷055·留侯世家
         kind: classic
+    personalActivity: true
 ---
 
 张良，其先韩人。大父开地相韩昭侯、宣惠王、襄哀王，父平相釐王、悼惠王。悼惠王二十三年，平卒，卒二十岁，秦灭韩。良年少，未宦事韩。韩破，良家僮三百人，弟死不葬，悉以家财求客刺秦王，为韩报仇。良学礼淮阳，东见仓海君，得力士，为铁椎重百二十斤。秦皇帝东游，良与客狙击秦皇帝博浪沙中，误中副车。秦皇帝大怒，大索天下，良乃更名姓，亡匿下邳。

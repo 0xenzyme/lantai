@@ -51,6 +51,7 @@ experiences:
       - work: 宋史
         part: 卷四百五十一·张世杰传
         kind: classic
+    personalActivity: true
   - id: zhang-shijie-qinwang
     label: 德祐元年率舟师入卫临安，焦山之战败绩退保定海
     year: 1275
@@ -61,6 +62,7 @@ experiences:
       - work: 宋史
         part: 卷四百五十一·张世杰传
         kind: classic
+    personalActivity: true
   - id: zhang-shijie-hujia
     label: 德祐二年奉益王卫王浮海入闽广，拜少保枢密副使
     year: 1276
@@ -71,6 +73,7 @@ experiences:
       - work: 宋史
         part: 卷四百五十一·张世杰传
         kind: classic
+    personalActivity: true
   - id: yashan-zhizhan
     label: 祥兴二年结千艘为一字大阵御元，突围遇飓风覆舟殉国
     yearAccuracy: unknown

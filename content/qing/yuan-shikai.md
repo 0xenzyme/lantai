@@ -36,6 +36,7 @@ experiences:
       - work: 清史稿
         part: 卷24·德宗本纪
         kind: classic
+    personalActivity: true
   - id: wuxu-bianfa
     label: 超授侍郎专任练兵
     yearAccuracy: unknown
@@ -54,6 +55,7 @@ experiences:
       - work: 清史稿
         part: 卷24·德宗本纪
         kind: classic
+    personalActivity: true
   - id: yuan-shikai-junji-waiwu
     label: 入军机任外务部尚书
     year: 1907
@@ -63,6 +65,7 @@ experiences:
       - work: 清史稿
         part: 卷24·德宗本纪
         kind: classic
+    personalActivity: true
   - id: qingdi-tuiwei
     label: 全权议南北统一
     yearAccuracy: unknown

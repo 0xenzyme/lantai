@@ -11,6 +11,8 @@ yearAccuracy: exact
 yearNote: 咸康三年（337）慕容皝即燕王位，始置百官，为前燕立国之始；正式称帝在 352 年（元玺元年），皝追尊文明皇帝。
 place: 龙城
 placeNow: 今辽宁朝阳
+placeIds:
+  - longcheng
 polity:
   - qianyan
 people:

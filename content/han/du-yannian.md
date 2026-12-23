@@ -64,6 +64,7 @@ experiences:
       - work: 汉书
         part: 卷060·杜周传
         kind: classic
+    personalActivity: true
   - id: yushi
     label: 由西河太守入为御史大夫
     year: -55
@@ -76,6 +77,7 @@ experiences:
       - work: 资治通鉴
         part: 卷027·汉纪十九
         kind: classic
+    personalActivity: true
 ---
 
 杜延年字幼公，是御史大夫杜周的少子。他和父亲一样熟悉法律，行事却以宽厚著称。昭帝初立，霍光执政，补他为军司空。始元四年，他以校尉领南阳士卒出征益州，回朝任谏大夫。燕仓探知上官桀父子等人的密谋，先向大司农杨敞告发。杨敞不敢上奏，称病后把事情告诉延年，延年报知朝廷，因功封建平侯，后擢太仆、右曹、给事中。

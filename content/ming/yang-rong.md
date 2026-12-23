@@ -81,6 +81,7 @@ experiences:
       - work: 明史
         part: 卷148·列传第三十六 杨荣
         kind: classic
+    personalActivity: true
   - id: chusai-lukuhe
     label: 永乐八年从出塞，领勇士三百为卫
     year: 1410
@@ -92,6 +93,7 @@ experiences:
       - work: 明史
         part: 卷148·列传第三十六 杨荣
         kind: classic
+    personalActivity: true
   - id: yumuchuan-mifasang
     label: 榆木川帝崩，秘不发丧驰讣
     year: 1424
@@ -114,6 +116,7 @@ experiences:
       - work: 明史
         part: 卷148·列传第三十六 杨荣
         kind: classic
+    personalActivity: true
   - id: qigui-zhanmu-wulin
     label: 乞归展墓，卒于武林驿
     year: 1440

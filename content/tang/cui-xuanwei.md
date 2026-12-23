@@ -51,6 +51,7 @@ experiences:
       - work: 资治通鉴
         part: 卷二百、卷二百一、二百零七至二百零八
         kind: classic
+    personalActivity: true
   - id: tianguan-shilang
     label: 知天官侍郎总掌铨衡，绝私请托拜同平章事
     year: 704
@@ -62,6 +63,7 @@ experiences:
       - work: 资治通鉴
         part: 卷二百七
         kind: classic
+    personalActivity: true
   - id: shenlong-zhibian
     label: 协同张柬之玄武发难，诛二张复唐封博陵王
     yearAccuracy: unknown

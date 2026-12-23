@@ -108,6 +108,7 @@ experiences:
       - work: 新唐书
         part: 卷201·文艺上·王勃附杨炯
         kind: classic
+    personalActivity: true
   - id: zizhou-sifa
     label: 因亲属受牵连，出任梓州司法参军
     yearAccuracy: unknown

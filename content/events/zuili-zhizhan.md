@@ -13,6 +13,8 @@ yearAccuracy: exact
 yearNote: 《春秋·定公十四年》「五月，於越敗吳于槜李。吳子光卒」；《左傳》靈姑浮以戈擊闔廬，闔廬傷將指，還卒於陘；《史記·吳太伯世家》闔廬十九年（前496）「迎撃之槜李…吳王病傷而死」。定公十四年＝前496。
 place: 槜李
 placeNow: 今浙江省嘉兴市西南（杜注：吳郡嘉興縣南醉李城）
+placeIds:
+  - zuili
 belligerents:
   - yue
   - wu-guo

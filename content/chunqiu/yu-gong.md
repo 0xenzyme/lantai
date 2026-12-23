@@ -29,6 +29,7 @@ experiences:
       - work: 春秋左傳正義
         part: 僖公二年
         kind: classic
+    personalActivity: true
   - id: captured-after-jin-raid
     label: 晋灭虢后袭虞、俘虞公
     year: -655

@@ -93,6 +93,7 @@ experiences:
       - work: 明史
         part: 卷196·张璁传
         kind: classic
+    personalActivity: true
   - id: ru-ge
     label: 拜礼部尚书兼文渊阁大学士入参机务
     year: 1527
@@ -106,6 +107,7 @@ experiences:
       - work: 明史
         part: 卷110·宰辅年表
         kind: classic
+    personalActivity: true
   - id: shoufu
     label: 罢而旋召，杨一清罢后为首辅
     year: 1529
@@ -119,6 +121,7 @@ experiences:
       - work: 明史
         part: 卷110·宰辅年表
         kind: classic
+    personalActivity: true
   - id: ciming
     label: 以名嫌御讳请更，赐名孚敬
     year: 1531
@@ -132,6 +135,7 @@ experiences:
       - work: 明史
         part: 卷110·宰辅年表
         kind: classic
+    personalActivity: true
 ---
 
 张璁，字秉用，永嘉人。举于乡，七试不第，将谒选，御史萧鸣凤善星术，语之曰：「从此三载成进士，又三载当骤贵。」璁乃归。正德十六年登第，年四十七矣。世宗初践阼，议追崇所生父兴献王，廷臣持之，议三上三却。璁时在部观政，以是年七月朔上疏，直问「夫天下岂有无父母之国哉？」帝方扼廷议，得璁疏大喜，曰：「此论出，吾父子获全矣。」会献王妃至通州，止不肯入，帝欲避位归藩。璁乃著《大礼或问》上之，帝于是连驳礼官疏。

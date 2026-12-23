@@ -50,6 +50,7 @@ experiences:
       - work: 资治通鉴
         part: 卷53
         kind: classic
+    personalActivity: true
   - id: jian-weixing
     label: 谏桓帝微行幸梁胤府，不纳
     year: 151
@@ -63,6 +64,7 @@ experiences:
       - work: 资治通鉴
         part: 卷53
         kind: classic
+    personalActivity: true
   - id: liyun-shimian
     label: 争李云下狱，坐免官，寻复拜河南尹
     year: 160
@@ -90,6 +92,7 @@ experiences:
       - work: 资治通鉴
         part: 卷54
         kind: classic
+    personalActivity: true
   - id: he-lanyuan-zu
     label: 劾奏侯览、具瑗，薨于太尉任
     year: 165

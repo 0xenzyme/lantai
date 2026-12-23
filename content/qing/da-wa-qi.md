@@ -32,6 +32,7 @@ experiences:
       - work: 清史稿
         part: 卷523·藩部六·和硕特部
         kind: classic
+    personalActivity: true
   - id: da-wa-qi-xi-sacheding-1753
     label: 遣宰桑袭三车凌未及
     year: 1753
@@ -44,6 +45,7 @@ experiences:
       - work: 清史稿
         part: 卷11·高宗本纪
         kind: classic
+    personalActivity: true
   - id: da-wa-qi-gedengshan-1755
     label: 格登山溃败
     year: 1755

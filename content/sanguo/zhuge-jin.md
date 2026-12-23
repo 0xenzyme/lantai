@@ -96,6 +96,7 @@ experiences:
       - work: 资治通鉴
         part: 卷七十
         kind: classic
+    personalActivity: true
   - id: chengdi-dajiangjun
     label: 称尊号拜大将军
     yearAccuracy: unknown
@@ -137,6 +138,7 @@ experiences:
       - work: 资治通鉴
         part: 卷七十
         kind: classic
+    personalActivity: true
   - id: qu-zhazhong
     label: 取柤中
     year: 241
@@ -150,6 +152,7 @@ experiences:
       - work: 资治通鉴
         part: 卷七十四
         kind: classic
+    personalActivity: true
 ---
 
 诸葛瑾字子瑜，琅邪阳都人。吴书说先葛氏，本琅邪诸县人，徙阳都。阳都先有姓葛者，时人谓之诸葛，因以为氏。少游京师，治毛诗、尚书、左氏春秋。遭母忧，居丧至孝，事继母恭谨。风俗通说葛婴为陈涉将军，有功而诛，孝文帝封其孙诸县侯，因并氏，与吴书异。汉末避乱江东。孙策卒，权姊婿曲阿弘咨见而异之，荐于权，与鲁肃等并见宾待，与步骘、严畯俱游吴中。后为权长史，转中司马。

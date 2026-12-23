@@ -33,6 +33,7 @@ experiences:
       - work: 旧唐书
         part: 戴胄传
         kind: classic
+    personalActivity: true
   - id: dai-zhou-minbu
     label: 民部尚书摄吏部
     year: 629
@@ -44,6 +45,7 @@ experiences:
       - work: 旧唐书
         part: 戴胄传
         kind: classic
+    personalActivity: true
   - id: dai-zhou-sheyi
     label: 上言立义仓
     year: 628
@@ -55,6 +57,7 @@ experiences:
       - work: 旧唐书
         part: 戴胄传
         kind: classic
+    personalActivity: true
 ---
 
 戴胄字玄胤，相州安阳人，性情贞正，有才干，熟习律令和文簿。隋末任门下录事，越王侗用为给事郎。王世充意图篡位，戴胄多次切谏，因不被采纳而出任郑州长史；李世民攻克武牢后得到他，召入秦王府任士曹参军。唐太宗即位后，授兵部郎中，封武昌县男。

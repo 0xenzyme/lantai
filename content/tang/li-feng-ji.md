@@ -109,6 +109,7 @@ experiences:
       - work: 旧唐书
         part: 卷167·列传第一百十七 李逢吉
         kind: classic
+    personalActivity: true
   - id: dongchuan
     label: 罢相出东川，移镇襄州
     year: 817
@@ -132,6 +133,7 @@ experiences:
       - work: 资治通鉴
         part: 卷二百四十一·唐纪五十七
         kind: classic
+    personalActivity: true
   - id: changqing-xiang
     label: 复相，出德裕并构李绅
     year: 822
@@ -152,6 +154,7 @@ experiences:
       - work: 旧唐书
         part: 卷174·列传第一百二十四 李德裕
         kind: classic
+    personalActivity: true
   - id: jingzong-xiang
     label: 封凉国公，出为山南东道
     year: 824
@@ -166,6 +169,7 @@ experiences:
       - work: 资治通鉴
         part: 卷二百四十三·唐纪五十九
         kind: classic
+    personalActivity: true
   - id: dongdu-zu
     label: 历宣武、东都，司徒致仕卒
     year: 828

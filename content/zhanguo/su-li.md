@@ -42,6 +42,7 @@ experiences:
       - work: 史記
         part: 趙世家
         kind: classic
+    personalActivity: true
   - id: suli-zhou-jun
     label: 说周君止白起攻梁
     year: -281

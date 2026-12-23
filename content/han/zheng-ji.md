@@ -56,6 +56,7 @@ experiences:
       - work: 汉书
         part: 卷070·傅常郑甘陈段传
         kind: classic
+    personalActivity: true
   - id: zhi-duhu
     label: 并护南北道，号曰都护，自吉始
     year: -60
@@ -66,6 +67,7 @@ experiences:
       - work: 汉书
         part: 卷070·傅常郑甘陈段传
         kind: classic
+    personalActivity: true
   - id: an-yuan-hou
     label: 封安远侯，汉号令班于西域
     year: -59
@@ -77,6 +79,7 @@ experiences:
       - work: 汉书
         part: 卷008·宣帝纪
         kind: classic
+    personalActivity: true
   - id: zheng-ji-zu
     label: 薨谥缪侯，元始中封曾孙为安远侯
     yearAccuracy: unknown

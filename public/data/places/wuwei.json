@@ -14,7 +14,7 @@
     37.9283
   ],
   "summary": "河西走廊东端门户，西汉武威郡治、十六国五凉首府与凉州会盟之地。",
-  "eventCount": 5,
+  "eventCount": 6,
   "personCount": 25,
   "dynasties": [
     "western-han",
@@ -312,6 +312,75 @@
             "text": "十六国",
             "kind": "era",
             "id": "shiliuguo"
+          }
+        ]
+      }
+    },
+    {
+      "id": "juqu-mengxun-zu",
+      "name": "沮渠蒙逊卒",
+      "display": "沮渠蒙逊卒",
+      "kind": "point",
+      "type": "political",
+      "catalogs": [
+        "history"
+      ],
+      "importance": 2,
+      "year": 433,
+      "yearAccuracy": "exact",
+      "yearNote": "《资治通鉴》卷一二二记凉王蒙逊卒，牧犍即河西王位，改元永和；事在元嘉十年，即433年。",
+      "place": "姑臧",
+      "placeNow": "今甘肃武威",
+      "placeIds": [
+        "wuwei"
+      ],
+      "polity": [
+        "shiliuguo"
+      ],
+      "people": [
+        "juqu-mengxun",
+        "juqu-muqian"
+      ],
+      "result": "蒙逊卒，谥武宣王，庙号太祖；牧犍即河西王位，改元永和，遣使请命于魏。",
+      "aliases": [
+        "蒙逊卒"
+      ],
+      "dynasties": [
+        "shiliuguo",
+        "northern-southern"
+      ],
+      "desc": "凉王蒙逊病甚，国人共议以世子菩提幼弱，立菩提之兄敦煌太守牧犍为世子。蒙逊卒，谥曰武宣王，庙号太祖；牧犍即河西王位，大赦，改元永和，遣使请命于魏。",
+      "sources": [
+        {
+          "work": "資治通鑑",
+          "part": "卷122",
+          "kind": "classic"
+        },
+        {
+          "work": "魏書",
+          "part": "卷36 李順傳",
+          "kind": "classic"
+        }
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "武宣王",
+            "personId": "juqu-mengxun"
+          },
+          {
+            "text": "河西王",
+            "personId": "juqu-muqian"
+          }
+        ],
+        "result": [
+          {
+            "text": "武宣王",
+            "personId": "juqu-mengxun"
+          },
+          {
+            "text": "河西王",
+            "personId": "juqu-muqian"
           }
         ]
       }
@@ -803,8 +872,11 @@
         "武宣王"
       ],
       "roles": [
+        "event",
         "active"
-      ]
+      ],
+      "sampleNote": "沮渠蒙逊卒",
+      "sampleYear": 433
     },
     {
       "person": {
@@ -1871,12 +1943,12 @@
     {
       "eraId": "shiliuguo",
       "eraName": "十六国",
-      "eventCount": 4
+      "eventCount": 5
     },
     {
       "eraId": "northern-southern",
       "eraName": "南北朝",
-      "eventCount": 2
+      "eventCount": 3
     },
     {
       "eraId": "sui",

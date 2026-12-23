@@ -32,6 +32,7 @@ experiences:
       - work: 春秋左傳正義
         part: 宣公九年
         kind: classic
+    personalActivity: true
   - id: kongning-flight
     label: 灵公被弑后奔楚
     year: -599

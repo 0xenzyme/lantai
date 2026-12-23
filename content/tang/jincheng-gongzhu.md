@@ -54,6 +54,7 @@ experiences:
       - work: 旧唐书
         part: 卷196上·吐蕃上
         kind: classic
+    personalActivity: true
   - id: chiling-libei
     label: 请在赤岭立界碑
     year: 733
@@ -66,6 +67,7 @@ experiences:
       - work: 新唐书
         part: 卷216上·吐蕃上
         kind: classic
+    personalActivity: true
 ---
 
 金城公主是雍王李守礼的女儿，由唐中宗抚养。吐蕃赞普的祖母遣使为孙请婚，中宗将她封为金城公主，许嫁赞普。景龙三年（709）十一月，吐蕃大臣前来迎亲。次年正月，杨矩奉命持节护送，中宗亲至始平，在百顷泊旁设帐，宴请王公和吐蕃使者。席间他将使者召到跟前，说公主年幼，如今为了两国和好才割爱远嫁，说着流下泪来。始平县因这次送别改名金城县。公主到吐蕃后，另有一座城供她居住。

@@ -61,6 +61,7 @@ experiences:
       - work: 宋史
         part: 卷三百一十三·列传第七十二·富弼
         kind: classic
+    personalActivity: true
   - id: qingli-zengbi
     label: 庆历二年两度使辽折冲，死拒割地力主增币保北疆和平
     yearAccuracy: unknown
@@ -92,6 +93,7 @@ experiences:
       - work: 宋史
         part: 卷三百一十三·列传第七十二·富弼
         kind: classic
+    personalActivity: true
   - id: xining-guiyin
     label: 熙宁复相不合王安石罢归洛阳，预洛阳耆英会薨谥文忠
     year: 1069

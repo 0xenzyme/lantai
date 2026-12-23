@@ -52,6 +52,7 @@ experiences:
       - work: 资治通鉴
         part: 卷008·秦纪三
         kind: classic
+    personalActivity: true
   - id: cong-ru-guan-feng-qi
     label: 从入关，项王立为齐王，都临菑
     year: -206

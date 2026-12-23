@@ -12,6 +12,8 @@ yearAccuracy: exact
 yearNote: 辽史天祚皇帝纪四记耶律大石西行至叶密立称帝，号菊儿汗；系年通作 1132（宋绍兴二年），其后迁都虎思斡耳朵（1134）。年份取称帝之年。
 place: 叶密立
 placeNow: 今新疆塔城地区一带
+placeIds:
+  - yemili
 polity:
   - liao
 people:

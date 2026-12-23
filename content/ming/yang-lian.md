@@ -52,6 +52,7 @@ experiences:
       - work: 明史
         part: 熹宗本纪
         kind: classic
+    personalActivity: true
   - id: yang-lian-shu-zhongxian
     label: 抗疏劾魏忠贤二十四大罪
     year: 1624
@@ -65,6 +66,7 @@ experiences:
       - work: 明史
         part: 熹宗本纪
         kind: classic
+    personalActivity: true
   - id: donglin-dangjin
     label: 东林党禁
     yearAccuracy: unknown
@@ -84,6 +86,7 @@ experiences:
       - work: 明史
         part: 杨涟传
         kind: classic
+    personalActivity: true
 ---
 
 杨涟，字文孺，别字大洪，应山人，为人磊落负奇节。万历三十五年成进士，除常熟知县，举廉吏第一，擢户科给事中，转兵科右给事中。神宗疾，不食且半月，皇太子未得见，涟偕诸给事、御史走谒大学士方从哲，趣其日三问安、宿阁中，又遣人语东宫伴读王安，请太子力请入侍，尝药视膳，太子深纳之。

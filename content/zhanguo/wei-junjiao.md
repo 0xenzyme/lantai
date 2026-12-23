@@ -42,6 +42,7 @@ experiences:
       - work: 資治通鑑
         part: 秦紀
         kind: classic
+    personalActivity: true
   - id: wei-junjiao-access
     label: 元君卒后继立
     year: -229

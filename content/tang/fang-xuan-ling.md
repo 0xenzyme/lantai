@@ -65,6 +65,7 @@ experiences:
       - work: 资治通鉴
         part: 卷184·隋纪八
         kind: classic
+    personalActivity: true
   - id: xuanwu-mouhua
     label: 参谋定策玄武门，授中书令
     year: 626
@@ -78,6 +79,7 @@ experiences:
       - work: 旧唐书
         part: 卷2·本纪第二 太宗上
         kind: classic
+    personalActivity: true
   - id: zhenguan-zhizhi
     label: 拜尚书左仆射，同心辅就贞观之治
     yearAccuracy: unknown

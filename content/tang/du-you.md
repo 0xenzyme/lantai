@@ -64,6 +64,7 @@ experiences:
       - work: 旧唐书
         part: 卷147·列传第九十七 杜佑
         kind: classic
+    personalActivity: true
   - id: tongdian-xianque
     label: 贞元十七年献《通典》二百卷
     year: 801
@@ -73,6 +74,7 @@ experiences:
       - work: 旧唐书
         part: 卷147·列传第九十七 杜佑
         kind: classic
+    personalActivity: true
   - id: yuanhe-situ
     label: 宪宗元和元年册拜司徒、岐国公
     year: 806
@@ -85,6 +87,7 @@ experiences:
       - work: 旧唐书
         part: 卷15·本纪第十五
         kind: classic
+    personalActivity: true
 ---
 
 杜佑字君卿，京兆万年人，祖父多任官职，父希望历任鸿胪卿、恒州刺史、西河太守。杜佑凭门荫入仕，起初任济南郡参军、剡县丞。润州刺史韦元甫先受恩于其父，起初只把杜佑当故人之子；一次处理疑案，韦元甫临时询问，杜佑应答敏捷、切中要点，遂被荐为司法参军，后来长期在韦氏幕府任职。

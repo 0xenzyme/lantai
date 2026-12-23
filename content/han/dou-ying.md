@@ -47,6 +47,7 @@ experiences:
       - work: 史记
         part: 卷107·魏其武安侯列传
         kind: classic
+    personalActivity: true
   - id: dajiangjun
     label: 吴楚反，拜大将军守荥阳，封魏其侯
     year: -154
@@ -57,6 +58,7 @@ experiences:
       - work: 史记
         part: 卷107·魏其武安侯列传
         kind: classic
+    personalActivity: true
   - id: taizi-fu
     label: 为栗太子傅，太子废，谢病屏居蓝田
     year: -150
@@ -67,6 +69,7 @@ experiences:
       - work: 史记
         part: 卷107·魏其武安侯列传
         kind: classic
+    personalActivity: true
   - id: chengxiang
     label: 建元元年为丞相，与田蚡同好儒术
     year: -140
@@ -77,6 +80,7 @@ experiences:
       - work: 史记
         part: 卷107·魏其武安侯列传
         kind: classic
+    personalActivity: true
   - id: weiqi-wuan-zhi-zheng
     label: 与田蚡争，东朝廷辩，坐矫诏弃市
     year: -131
@@ -87,6 +91,7 @@ experiences:
       - work: 史记
         part: 卷107·魏其武安侯列传
         kind: classic
+    personalActivity: true
 ---
 
 魏其侯窦婴，孝文后从兄子也，父世观津人。喜宾客。孝文时，婴为吴相，病免；孝景初即位，为詹事。梁孝王为景帝同母弟，其母窦太后爱之。梁孝王朝，因昆弟燕饮，是时上未立太子，酒酣，从容言曰：「千秋之后传梁王。」太后欢。窦婴引卮酒进上曰：「天下者，高祖天下，父子相传，此汉之约也，上何以得擅传梁王！」太后由此憎窦婴；婴亦薄其官，因病免，太后除其门籍，不得入朝请。

@@ -26,6 +26,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷11
         kind: classic
+    personalActivity: true
   - id: gongzhiqi-zai
     label: 再谏晋假道
     year: -655

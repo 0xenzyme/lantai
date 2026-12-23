@@ -181,6 +181,7 @@ experiences:
       - work: 旧唐书
         part: 卷190下·列传第一百四十下 文苑下 杜甫传
         kind: classic
+    personalActivity: true
   - id: fengxiang-zuoshiyi
     label: 脱身贼营奔凤翔，拜右拾遗
     year: 757
@@ -211,6 +212,7 @@ experiences:
       - work: 新唐书
         part: 卷201·列传第一百二十六 文艺上 杜甫传
         kind: classic
+    personalActivity: true
   - id: kui-zhou-piaobo
     label: 流寓夔州抱病作诗，客耒阳而卒
     year: 765

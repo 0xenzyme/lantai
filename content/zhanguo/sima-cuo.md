@@ -34,6 +34,7 @@ experiences:
       - work: 史記
         part: 秦本紀
         kind: classic
+    personalActivity: true
   - id: cuo-shu-revolt
     label: 平定蜀侯叛乱
     year: -301
@@ -43,6 +44,7 @@ experiences:
       - work: 史記
         part: 秦本紀
         kind: classic
+    personalActivity: true
   - id: cuo-qianzhong
     label: 经蜀攻楚取黔中
     year: -280

@@ -12,6 +12,8 @@ year: 1131
 yearAccuracy: exact
 yearNote: 绍兴元年十月癸酉。五月另有吴玠击败犯和尚原的金军。
 place: 和尚原
+placeIds:
+  - heshangyuan
 belligerents:
   - song
   - jin-chao

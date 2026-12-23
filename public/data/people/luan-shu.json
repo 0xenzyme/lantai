@@ -88,7 +88,8 @@
           "part": "晉世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "luanshu-an",
@@ -102,7 +103,8 @@
           "part": "晉世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "luanshu-yanling",
@@ -117,11 +119,17 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
             "text": "晋厉公",
             "personId": "jin-ligong"
+          },
+          {
+            "text": "鄢陵",
+            "kind": "place",
+            "id": "yanling"
           }
         ]
       }

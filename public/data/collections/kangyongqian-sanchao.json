@@ -74,7 +74,8 @@
     "overview",
     "members",
     "timeline",
-    "events"
+    "events",
+    "works"
   ],
   "defaultView": "overview",
   "sources": [
@@ -423,6 +424,9 @@
       "endYear": 1686,
       "endYearAccuracy": "exact",
       "place": "雅克萨",
+      "placeIds": [
+        "yaksa"
+      ],
       "belligerents": [
         "qing",
         "eluosi"
@@ -458,9 +462,21 @@
       "proseLinks": {
         "desc": [
           {
+            "text": "雅克萨",
+            "kind": "place",
+            "id": "yaksa"
+          },
+          {
             "text": "尼布楚条约",
             "kind": "event",
             "id": "nibuchu-heyue"
+          }
+        ],
+        "result": [
+          {
+            "text": "雅克萨",
+            "kind": "place",
+            "id": "yaksa"
           }
         ]
       }

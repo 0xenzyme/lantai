@@ -62,6 +62,7 @@ experiences:
       - work: 资治通鉴
         part: 卷207·唐纪二十三
         kind: classic
+    personalActivity: true
   - id: changan-yangzhou
     label: 举奏张易之，出为扬州长史
     year: 704
@@ -78,6 +79,7 @@ experiences:
       - work: 资治通鉴
         part: 卷207·唐纪二十三
         kind: classic
+    personalActivity: true
   - id: shenlong-zhongshu
     label: 神龙元年复知政事，封郧国公
     year: 705
@@ -90,6 +92,7 @@ experiences:
       - work: 旧唐书
         part: 卷7·本纪第七 中宗睿宗
         kind: classic
+    personalActivity: true
   - id: jingyun-liushou
     label: 拒太平公主，罢为东都留守
     year: 711
@@ -106,6 +109,7 @@ experiences:
       - work: 资治通鉴
         part: 卷210·唐纪二十六
         kind: classic
+    personalActivity: true
   - id: kaiyuan-mianzhou
     label: 贬沔州别驾，至州愤激而卒
     year: 714

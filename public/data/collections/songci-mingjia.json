@@ -223,6 +223,12 @@
       "role": "《扬州慢》写冬日过城所见所闻，并自度其曲，开南宋雅词一派"
     }
   ],
+  "events": [
+    "qingli-xinzheng",
+    "xiangyang-shoufu",
+    "yancheng-zhizhan",
+    "yuefei-yunsi"
+  ],
   "dynasties": [
     "song"
   ],
@@ -230,6 +236,7 @@
     "overview",
     "members",
     "timeline",
+    "events",
     "works"
   ],
   "defaultView": "overview",
@@ -555,6 +562,11 @@
             "text": "青苗法",
             "kind": "concept",
             "id": "qingmiao-yifa"
+          },
+          {
+            "text": "颍州",
+            "kind": "place",
+            "id": "yingzhou"
           }
         ]
       },
@@ -1351,5 +1363,303 @@
     }
   ],
   "resolvedRelations": [],
-  "eventRecords": []
+  "eventRecords": [
+    {
+      "id": "qingli-xinzheng",
+      "name": "庆历新政",
+      "display": "庆历新政",
+      "kind": "span",
+      "type": "institutional",
+      "catalogs": [
+        "history"
+      ],
+      "importance": 3,
+      "year": 1043,
+      "yearAccuracy": "exact",
+      "yearNote": "庆历三年九月开天章阁，范仲淹上十事；五年正月乙酉范仲淹、富弼罢，为 1045-02-17。",
+      "endYear": 1045,
+      "endYearAccuracy": "exact",
+      "placeIds": [
+        "kaifeng"
+      ],
+      "polity": [
+        "song"
+      ],
+      "people": [
+        "fan-zhongyan",
+        "fu-bi",
+        "han-qi",
+        "ou-yangxiu",
+        "zhao-zhen"
+      ],
+      "result": "十事大多颁行，府兵法未行；主持者于庆历五年正月罢职，新法停废。",
+      "causes": [
+        "qingli-songxia-zhanzheng"
+      ],
+      "aliases": [
+        "庆历革新",
+        "song-qingli"
+      ],
+      "dynasties": [
+        "liao",
+        "song",
+        "xixia"
+      ],
+      "desc": "庆历三年九月，仁宗开天章阁，范仲淹上十事。十事大多颁行，府兵法未行；庆历五年正月范仲淹、富弼罢职，新法停废。改革以考课、荫补、贡举和按察重组官僚任用，失败也标出北宋前期的改革上限。",
+      "sources": [
+        {
+          "work": "宋史",
+          "part": "卷三百十四",
+          "kind": "classic"
+        },
+        {
+          "work": "宋史",
+          "part": "卷十一",
+          "kind": "classic"
+        }
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "范仲淹",
+            "personId": "fan-zhongyan"
+          },
+          {
+            "text": "富弼",
+            "personId": "fu-bi"
+          }
+        ]
+      }
+    },
+    {
+      "id": "xiangyang-shoufu",
+      "name": "收复襄阳",
+      "display": "收复襄阳",
+      "kind": "span",
+      "type": "military",
+      "catalogs": [
+        "military",
+        "history"
+      ],
+      "scale": "campaign",
+      "importance": 2,
+      "year": 1134,
+      "yearAccuracy": "exact",
+      "yearNote": "绍兴四年五月甲寅复郢州，丙寅取襄阳，七月复邓、唐、信阳，八月设襄阳府路。同一年结束。",
+      "endYear": 1134,
+      "endYearAccuracy": "exact",
+      "place": "襄阳",
+      "placeIds": [
+        "xiangyang"
+      ],
+      "belligerents": [
+        "song",
+        "jin-chao"
+      ],
+      "people": [
+        "yue-fei"
+      ],
+      "result": "宋从伪齐和金军手里收回襄汉六郡，并设襄阳府路。唐、邓后来在绍兴和议中割走，襄阳仍在宋。",
+      "aliases": [
+        "襄阳六郡",
+        "岳飞第一次北伐"
+      ],
+      "dynasties": [
+        "song",
+        "xixia",
+        "jin-chao"
+      ],
+      "desc": "绍兴四年五月至七月，岳飞复郢州、襄阳、邓州、唐州及信阳军，八月以襄阳、随、郢、唐、邓、信阳六郡为襄阳府路。宋从伪齐和金军手里收回这块荆襄基地。唐、邓后来在绍兴和议中割走，襄阳仍在宋。",
+      "sources": [
+        {
+          "work": "宋史",
+          "part": "卷27",
+          "kind": "classic"
+        },
+        {
+          "work": "续资治通鉴",
+          "part": "卷113",
+          "kind": "classic"
+        }
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "岳飞",
+            "personId": "yue-fei"
+          },
+          {
+            "text": "襄阳",
+            "kind": "place",
+            "id": "xiangyang"
+          },
+          {
+            "text": "绍兴和议",
+            "kind": "event",
+            "id": "shaoxing-heyi"
+          }
+        ],
+        "result": [
+          {
+            "text": "襄阳",
+            "kind": "place",
+            "id": "xiangyang"
+          },
+          {
+            "text": "绍兴和议",
+            "kind": "event",
+            "id": "shaoxing-heyi"
+          }
+        ]
+      }
+    },
+    {
+      "id": "yancheng-zhizhan",
+      "name": "郾城之战",
+      "display": "郾城之战",
+      "kind": "point",
+      "type": "military",
+      "catalogs": [
+        "military",
+        "history"
+      ],
+      "scale": "battle",
+      "importance": 2,
+      "year": 1140,
+      "yearAccuracy": "exact",
+      "yearNote": "绍兴十年七月己酉。同月壬戌班师。",
+      "place": "郾城",
+      "placeIds": [
+        "yancheng"
+      ],
+      "belligerents": [
+        "song",
+        "jin-chao"
+      ],
+      "people": [
+        "yue-fei",
+        "wanyan-zongbi"
+      ],
+      "result": "岳飞在郾城击败兀术，随即奉诏从郾城班师，颍昌、蔡、郑复为金有。",
+      "aliases": [
+        "郾城大捷"
+      ],
+      "dynasties": [
+        "song",
+        "xixia",
+        "jin-chao"
+      ],
+      "desc": "绍兴十年七月己酉，岳飞与兀术战于郾城，败之；同月壬戌奉诏班师，颍昌、蔡、郑复为金有。这是1140年宋军打得最深的一场会战。班师后州城复失，持久疆界由绍兴和议写定。",
+      "sources": [
+        {
+          "work": "宋史",
+          "part": "卷29",
+          "kind": "classic"
+        },
+        {
+          "work": "续资治通鉴",
+          "part": "卷123",
+          "kind": "classic"
+        }
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "岳飞",
+            "personId": "yue-fei"
+          },
+          {
+            "text": "郾城",
+            "kind": "place",
+            "id": "yancheng"
+          },
+          {
+            "text": "绍兴和议",
+            "kind": "event",
+            "id": "shaoxing-heyi"
+          }
+        ],
+        "result": [
+          {
+            "text": "岳飞",
+            "personId": "yue-fei"
+          },
+          {
+            "text": "郾城",
+            "kind": "place",
+            "id": "yancheng"
+          }
+        ]
+      }
+    },
+    {
+      "id": "yuefei-yunsi",
+      "name": "岳飞遇害",
+      "display": "岳飞遇害",
+      "kind": "point",
+      "type": "political",
+      "catalogs": [
+        "history"
+      ],
+      "importance": 3,
+      "year": 1142,
+      "yearAccuracy": "exact",
+      "yearNote": "宋绍兴十一年十二月二十九日，即公历 1142 年 1 月。绍兴和议立盟在十一年十一月，赐死在其后之除夕。",
+      "place": "临安",
+      "placeNow": "今浙江杭州",
+      "placeIds": [
+        "hangzhou"
+      ],
+      "polity": [
+        "song"
+      ],
+      "people": [
+        "yue-fei",
+        "qin-hui"
+      ],
+      "result": "岳飞赐死于大理寺狱，年三十九；子云、部将张宪同日死",
+      "causes": [
+        "shaoxing-shoubing"
+      ],
+      "aliases": [
+        "岳飞之死"
+      ],
+      "dynasties": [
+        "song",
+        "xixia",
+        "jin-chao"
+      ],
+      "desc": "绍兴十一年四月，宋廷夺诸将兵，岳飞与韩世忠、张俊同赴枢密，兵柄归于朝廷。时宋金和议垂成，秦桧主之甚力，忌飞异己。十月，桧使万俟卨、罗汝楫交章论飞，下大理寺狱；御史中丞何铸鞫之，飞裂衣示背，有「尽忠报国」四字，铸察其冤白于桧，桧不悦，易以谏议大夫万俟卨。狱成，飞无辞可坐。十一月和议既立，十二月二十九日除夕，赐死于大理寺狱中，年三十九；其子云与部将张宪斩于市，家入蛮籍，徙岭南。岳家军自是散入诸军，江上恢复之议遂绝。",
+      "sources": [
+        {
+          "work": "宋史",
+          "part": "卷三百六十五",
+          "kind": "classic"
+        },
+        {
+          "work": "宋史",
+          "part": "卷四百七十三",
+          "kind": "classic"
+        }
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "岳飞",
+            "personId": "yue-fei"
+          },
+          {
+            "text": "秦桧",
+            "personId": "qin-hui"
+          }
+        ],
+        "result": [
+          {
+            "text": "岳飞",
+            "personId": "yue-fei"
+          }
+        ]
+      }
+    }
+  ]
 }

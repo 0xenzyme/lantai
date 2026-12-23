@@ -126,6 +126,7 @@ experiences:
       - work: 后汉书
         part: 卷71·皇甫嵩朱儁列传
         kind: classic
+    personalActivity: true
   - id: zouji-tui-zhujun
     label: 列名奏记朱儁，谋讨李傕
     year: 192

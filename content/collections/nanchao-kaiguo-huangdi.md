@@ -38,6 +38,7 @@ views:
   - members
   - timeline
   - events
+  - works
 defaultView: overview
 path:
   - label: 刘裕京口起兵，两番北伐立威

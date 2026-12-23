@@ -13,6 +13,8 @@ yearAccuracy: exact
 yearNote: 后梁贞明四年、晋天祐十五年十二月癸亥（廿四）。两史记该月庚子朔。癸亥折合儒略历919年1月28日，逆推格里高利历为919年2月2日。史书将这场战役系于通常对应918年的年号卷末。
 place: 胡柳陂
 placeNow: 河南省濮阳市东南
+placeIds:
+  - huliubei
 belligerents:
   - hou-liang
   - hou-tang

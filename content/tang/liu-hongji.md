@@ -50,6 +50,7 @@ experiences:
       - work: 资治通鉴
         part: 卷184·隋纪
         kind: classic
+    personalActivity: true
   - id: liu-hongji-qianshui
     label: 浅水原战至矢尽被俘
     year: 618
@@ -63,6 +64,7 @@ experiences:
       - work: 资治通鉴
         part: 卷185·唐纪
         kind: classic
+    personalActivity: true
   - id: liu-hongji-zhubi
     label: 以前军大总管从征辽东
     year: 645
@@ -76,6 +78,7 @@ experiences:
       - work: 资治通鉴
         part: 卷198·唐纪
         kind: classic
+    personalActivity: true
 ---
 
 刘弘基是雍州池阳人，父亲做过隋朝刺史，他以父荫任右勋侍。随军征辽途中，他因无资赶路，估计误期将获死罪，便故意宰牛让差吏拘捕，后来赎罪脱身。流亡到太原后，他结识李渊父子；李渊将起兵时，他召集了两千人，又与长孙顺德埋伏在厅后，协助拘捕副留守王威、高君雅。

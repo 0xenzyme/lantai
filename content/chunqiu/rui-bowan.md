@@ -38,6 +38,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
   - id: captured-at-wei
     label: 周、秦军围魏，被执
     year: -708
@@ -50,6 +51,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
   - id: restored-to-rui
     label: 秦人纳芮伯万于芮
     year: -702

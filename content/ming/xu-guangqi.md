@@ -113,6 +113,7 @@ experiences:
       - work: 明史
         part: 徐光启传
         kind: classic
+    personalActivity: true
   - id: lianbing-tongzhou
     label: 杨镐四路丧师后疏请练兵，练兵通州
     year: 1619
@@ -127,6 +128,7 @@ experiences:
       - work: 明史
         part: 熊廷弼传
         kind: classic
+    personalActivity: true
   - id: du-xiu-xin-li
     label: 崇祯二年奉敕督修新历，为监督
     year: 1629
@@ -139,6 +141,7 @@ experiences:
       - work: 明史
         part: 艺文三·历数
         kind: classic
+    personalActivity: true
   - id: ru-ge-chongzhen
     label: 崇祯五年五月兼东阁大学士，入参机务
     year: 1632
@@ -148,6 +151,7 @@ experiences:
       - work: 明史
         part: 徐光启传
         kind: classic
+    personalActivity: true
 ---
 
 徐光启，字子先，上海人。万历二十五年（1597）举乡试第一，又七年成进士，由庶吉士历赞善。从西洋人利玛窦学天文、历算、火器，尽其术，遂遍习兵机、屯田、盐策、水利诸书，倡务实用，尤重水利荒政；所译《几何原本》，开中西会通之风。

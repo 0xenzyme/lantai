@@ -28,6 +28,7 @@ experiences:
       - work: 清史稿
         part: 卷413·沈葆桢传
         kind: classic
+    personalActivity: true
   - id: shen-baozhen-jiangxi-xunfu
     label: 超擢江西巡抚、广信筹防
     year: 1861
@@ -37,6 +38,7 @@ experiences:
       - work: 清史稿
         part: 卷413·沈葆桢传
         kind: classic
+    personalActivity: true
   - id: shen-baozhen-shicheng-qin-hongfuzhen
     label: 石城擒洪仁玕、搜获洪福瑱
     year: 1864
@@ -46,6 +48,7 @@ experiences:
       - work: 清史稿
         part: 卷413·沈葆桢传
         kind: classic
+    personalActivity: true
   - id: shen-baozhen-zongli-chuanzheng
     label: 总理船政大臣、创兴马尾船政
     year: 1867
@@ -55,6 +58,7 @@ experiences:
       - work: 清史稿
         part: 卷413·沈葆桢传
         kind: classic
+    personalActivity: true
   - id: shen-baozhen-xunshi-taiwan
     label: 同治十三年巡台筹防
     year: 1874
@@ -64,6 +68,7 @@ experiences:
       - work: 清史稿
         part: 卷413·沈葆桢传
         kind: classic
+    personalActivity: true
   - id: shen-baozhen-liangjiang-zongdu
     label: 再赴台开山抚番、擢两江总督
     year: 1875
@@ -73,6 +78,7 @@ experiences:
       - work: 清史稿
         part: 卷413·沈葆桢传
         kind: classic
+    personalActivity: true
 ---
 
 沈葆桢，字幼丹，福建侯官人，林则徐女婿。道光二十七年中进士，选庶吉士，授编修，后迁御史，屡次上疏论兵事，为文宗所知。咸丰五年出任九江知府时，九江已陷于贼，转从曾国藩办理营务；次年署广信府。杨辅清连陷贵溪、弋阳，逼近广信，沈葆桢当时赴河口筹饷，闻警即驰回。其妻林氏先刺血书，向浙江总兵饶廷选求援；饶廷选先入城，随后七战皆捷，广信之围得解。曾国藩奏报其守城事迹，朝廷嘉奖，命以道员任用。

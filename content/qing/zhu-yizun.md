@@ -29,6 +29,7 @@ experiences:
       - work: 清史稿
         part: 卷484·文苑传
         kind: classic
+    personalActivity: true
   - id: zhu-yizun-nanshufang
     label: 充日讲起居注官入值南书房
     year: 1681
@@ -38,6 +39,7 @@ experiences:
       - work: 清史稿
         part: 卷484·文苑传
         kind: classic
+    personalActivity: true
   - id: zhu-yizun-jiagui-wuxi
     label: 假归里居、御书「研经博物」之赐
     year: 1692

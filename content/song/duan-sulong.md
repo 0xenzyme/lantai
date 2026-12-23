@@ -43,6 +43,7 @@ experiences:
       - work: 滇考
         part: 卷上·大理国
         kind: classic
+    personalActivity: true
   - id: era-mingtong
     label: 改元明通
     year: 1023
@@ -59,6 +60,7 @@ experiences:
       - work: 滇考
         part: 卷上·大理国
         kind: classic
+    personalActivity: true
   - id: abdicates-to-su-zhen
     label: 禅位为僧，传国素真
     year: 1026

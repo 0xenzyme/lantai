@@ -9,6 +9,8 @@ importance: 3
 year: 1844
 yearAccuracy: exact
 place: 澳门望厦
+placeIds:
+  - aomen
 polity:
   - qing
   - meilijian

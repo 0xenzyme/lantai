@@ -59,6 +59,7 @@ experiences:
       - work: 资治通鉴
         part: 卷39
         kind: classic
+    personalActivity: true
   - id: gengshi-xindu-taishou
     label: 更始至洛阳，拜信都太守
     year: 23
@@ -73,6 +74,7 @@ experiences:
       - work: 资治通鉴
         part: 卷39
         kind: classic
+    personalActivity: true
   - id: xindu-gucheng-ying-shizu
     label: 信都孤城拒王郎，迎光武拜左大将军
     year: 24
@@ -87,6 +89,7 @@ experiences:
       - work: 资治通鉴
         part: 卷39
         kind: classic
+    personalActivity: true
   - id: jianwu-wu-nian-zu
     label: 建武五年征诣京师，奉朝请，其冬卒
     year: 29

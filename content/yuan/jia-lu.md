@@ -32,6 +32,7 @@ experiences:
       - work: 元史
         part: 贾鲁传
         kind: classic
+    personalActivity: true
   - id: taizhou-hongjin-jun
     label: 随脱脱平徐州
     year: 1352
@@ -42,6 +43,7 @@ experiences:
       - work: 元史
         part: 贾鲁传
         kind: classic
+    personalActivity: true
   - id: duchuanzao-sanshi
     label: 参修辽金宋三史
     year: 1343
@@ -52,6 +54,7 @@ experiences:
       - work: 元史
         part: 贾鲁传
         kind: classic
+    personalActivity: true
 ---
 
 河东高平人，字友恒。幼负志节，延祐、至治间两以明经领乡贡。泰定初授东平路儒学教授，历宪吏、行省掾、潞城县尹、丞相东曹掾，擢户部主事；居丧服阕后起为太医院都事，会诏修辽金宋三史，为宋史局官。书成后为燕南山东道奉使宣抚幕官，考绩居最，迁中书检校官，言十八河仓近岁沦没官粮之弊，数言切中。

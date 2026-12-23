@@ -56,6 +56,7 @@ experiences:
       - work: 资治通鉴
         part: 卷40
         kind: classic
+    personalActivity: true
   - id: bai-qiangnu-dajiangjun
     label: 拜强弩大将军，定河内
     year: 26
@@ -67,6 +68,7 @@ experiences:
       - work: 后汉书
         part: 卷18·吴盖陈臧列传
         kind: classic
+    personalActivity: true
   - id: taishan-yingxia
     label: 拜太山太守，嬴下定太山
     year: 28
@@ -81,6 +83,7 @@ experiences:
       - work: 资治通鉴
         part: 卷41
         kind: classic
+    personalActivity: true
   - id: langya-jidongxian
     label: 徙琅邪太守，击董宪
     year: 29
@@ -95,6 +98,7 @@ experiences:
       - work: 资治通鉴
         part: 卷41
         kind: classic
+    personalActivity: true
   - id: zhan-zhangbu-zhuanzheng
     label: 追斩张步，专征青徐
     year: 32
@@ -109,6 +113,7 @@ experiences:
       - work: 资治通鉴
         part: 卷42
         kind: classic
+    personalActivity: true
 ---
 
 陈俊字子昭，西鄂人。少为郡吏。更始立，以宗室刘嘉为太常将军，俊为长史。光武徇河北，刘嘉遣书荐俊，光武以为安集掾。从击铜马于清阳，进至蒲阳，拜强弩将军。

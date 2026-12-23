@@ -33,6 +33,7 @@ experiences:
       - work: 晋书
         part: 卷077·陆晔传
         kind: classic
+    personalActivity: true
   - id: taining2-jianglingbo
     label: 明帝朝历台省，以平钱凤功进爵江陵伯
     year: 324
@@ -46,6 +47,7 @@ experiences:
       - work: 晋书
         part: 卷006·明帝纪
         kind: classic
+    personalActivity: true
   - id: taining3-shouyizhao
     label: 与王导等同受明帝遗诏，委以六军
     year: 325
@@ -59,6 +61,7 @@ experiences:
       - work: 晋书
         part: 卷077·陆晔传
         kind: classic
+    personalActivity: true
   - id: sujun-gongcheng
     label: 苏峻之乱守留台、督宫城军事
     year: 328
@@ -72,6 +75,7 @@ experiences:
       - work: 晋书
         part: 卷077·陆晔传
         kind: classic
+    personalActivity: true
   - id: xianhe9-zu
     label: 咸和九年卒，谥穆
     year: 334

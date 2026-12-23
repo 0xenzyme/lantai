@@ -14,6 +14,9 @@
   "yearAccuracy": "exact",
   "yearNote": "绍兴四年三月辛亥朔取胜。二月辛丑金军已犯关。四月复凤、秦、陇是胜后的收复。",
   "place": "仙人关",
+  "placeIds": [
+    "xianrenguan"
+  ],
   "belligerents": [
     "song",
     "jin-chao"
@@ -54,6 +57,16 @@
       {
         "text": "吴璘",
         "personId": "wu-lin"
+      },
+      {
+        "text": "仙人关",
+        "kind": "place",
+        "id": "xianrenguan"
+      },
+      {
+        "text": "和尚原",
+        "kind": "place",
+        "id": "heshangyuan"
       }
     ],
     "result": [
@@ -64,6 +77,11 @@
       {
         "text": "吴璘",
         "personId": "wu-lin"
+      },
+      {
+        "text": "仙人关",
+        "kind": "place",
+        "id": "xianrenguan"
       }
     ]
   },

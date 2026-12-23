@@ -59,6 +59,7 @@ experiences:
       - work: 明史
         part: 卷243·孙慎行传
         kind: classic
+    personalActivity: true
   - id: san-shu-qixiu-zhishi
     label: 三疏乞休致仕，逾二年卒
     year: 1625

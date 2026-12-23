@@ -54,6 +54,7 @@ experiences:
       - work: 宋史
         part: 卷三百九十四·列传第一百五十三·陈自强传
         kind: classic
+    personalActivity: true
   - id: chen-ziqiang-tongzishi
     label: 庆元二年以侂胄童子师骤进，四年由选人至枢府
     year: 1196
@@ -67,6 +68,7 @@ experiences:
       - work: 续资治通鉴
         part: 卷一百五十五
         kind: classic
+    personalActivity: true
   - id: chen-ziqiang-baixiang
     label: 嘉泰三年五月自知枢密院事拜右丞相
     year: 1203
@@ -80,6 +82,7 @@ experiences:
       - work: 宋史
         part: 卷三百九十四·列传第一百五十三·陈自强传
         kind: classic
+    personalActivity: true
   - id: chen-ziqiang-guoyongsi
     label: 嘉泰四年创国用司自为国用使，掊克民财
     year: 1204
@@ -93,6 +96,7 @@ experiences:
       - work: 宋史
         part: 卷三百九十四·列传第一百五十三·陈自强传
         kind: classic
+    personalActivity: true
   - id: chen-ziqiang-baxiang
     label: 开禧三年阿附充位罢右丞相，夺官窜逐
     year: 1207
@@ -106,6 +110,7 @@ experiences:
       - work: 宋史
         part: 卷三百九十四·列传第一百五十三·陈自强传
         kind: classic
+    personalActivity: true
   - id: chen-ziqiang-leizhou
     label: 贬雷州安置，籍没家产
     year: 1208

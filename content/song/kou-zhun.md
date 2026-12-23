@@ -47,6 +47,7 @@ experiences:
       - work: 宋史
         part: 卷二百八十一·列传第四十·寇准
         kind: classic
+    personalActivity: true
   - id: yinyi-jizheng
     label: 殿廷引帝衣决事极言切谏，太宗叹比文皇之得魏徵
     year: 994
@@ -57,6 +58,7 @@ experiences:
       - work: 宋史
         part: 卷二百八十一·列传第四十·寇准
         kind: classic
+    personalActivity: true
   - id: chanyuan-zhimeng
     label: 契丹南犯排众力主真宗亲征，澶州城下促成澶渊之盟
     yearAccuracy: unknown

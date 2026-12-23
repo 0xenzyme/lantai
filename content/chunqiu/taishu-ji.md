@@ -26,6 +26,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷58
         kind: classic
+    personalActivity: true
   - id: taishuji-huiwei
     label: 复归卫国
     year: -480

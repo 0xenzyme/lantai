@@ -53,6 +53,7 @@ experiences:
       - work: 新唐書
         part: 卷196·隱逸·賀知章傳
         kind: classic
+    personalActivity: true
   - id: hezhizhang-jixian
     label: 迁礼部侍郎兼集贤院学士，讲定泰山封禅仪注
     year: 725
@@ -65,6 +66,7 @@ experiences:
       - work: 新唐書
         part: 卷196·隱逸·賀知章傳
         kind: classic
+    personalActivity: true
   - id: hezhizhang-kuangke
     label: 任太子宾客、秘书监，晚节诞放号“四明狂客”
     yearAccuracy: unknown

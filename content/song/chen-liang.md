@@ -62,6 +62,7 @@ experiences:
       - work: 宋史
         part: 卷四百三十六·陈亮传
         kind: classic
+    personalActivity: true
   - id: chen-liang-bianxue
     label: 淳熙年间与朱熹展开王霸义利之辩，创立永康事功学派
     year: 1184
@@ -72,6 +73,7 @@ experiences:
       - work: 宋史
         part: 卷四百三十六·陈亮传
         kind: classic
+    personalActivity: true
   - id: chen-liang-ehu
     label: 淳熙十五年赴铅山会辛弃疾于鹅湖，留连旬余纵论抗金恢复
     year: 1188
@@ -82,6 +84,7 @@ experiences:
       - work: 宋史
         part: 卷四百三十六·陈亮传
         kind: classic
+    personalActivity: true
   - id: chen-liang-zhuangyuan
     label: 绍熙四年光宗策试擢为第一甲第一名状元，除建康佥判未赴而卒
     year: 1193

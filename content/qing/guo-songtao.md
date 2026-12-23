@@ -30,6 +30,7 @@ experiences:
       - work: 清史稿
         part: 卷446·郭嵩焘传
         kind: classic
+    personalActivity: true
   - id: guo-songtao-beitang-liyi
     label: 津沽力争北塘设防不合辞去
     year: 1859
@@ -39,6 +40,7 @@ experiences:
       - work: 清史稿
         part: 卷446·郭嵩焘传
         kind: classic
+    personalActivity: true
   - id: guo-songtao-lianghuai-yanyunshi
     label: 同治改元起授苏松粮储道、迁两淮盐运使
     year: 1862
@@ -48,6 +50,7 @@ experiences:
       - work: 清史稿
         part: 卷446·郭嵩焘传
         kind: classic
+    personalActivity: true
   - id: guo-songtao-guangdong-xunfu
     label: 署广东巡抚
     year: 1863
@@ -57,6 +60,7 @@ experiences:
       - work: 清史稿
         part: 卷446·郭嵩焘传
         kind: classic
+    personalActivity: true
   - id: guo-songtao-chushi-yingguo
     label: 直总署、擢兵部侍郎出使英国兼使法
     year: 1875
@@ -66,6 +70,7 @@ experiences:
       - work: 清史稿
         part: 卷446·郭嵩焘传
         kind: classic
+    personalActivity: true
   - id: guo-songtao-chonghou-an-liushi
     label: 崇厚案条上六事
     year: 1880
@@ -76,6 +81,7 @@ experiences:
       - work: 清史稿
         part: 卷446·郭嵩焘传
         kind: classic
+    personalActivity: true
 ---
 
 字伯琛，号筠仙，湖南湘阴人。道光二十七年进士，选庶吉士，因母丧归里。粤寇犯长沙时，曾国藩奉诏治军，郭嵩焘力劝其出山；江西战事紧急，他随江忠源守章门。见敌军舟船聚泊饶州、瑞州并分泊长江，他提出编练水师，建议湖南、湖北、四川制造战舰；因造船不能很快完成，又先造载炮巨筏，配合陆军夹击，迫使敌军退去，湘军因此声名渐著。论功授编修，返京后入直上书房。咸丰九年英军犯津沽，僧格林沁撤去北塘防备，他力争不成，遂辞职离去。

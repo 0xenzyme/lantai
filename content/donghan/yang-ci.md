@@ -53,6 +53,7 @@ experiences:
         work: 后汉书
         part: 杨震列传
         kind: classic
+    personalActivity: true
   - id: zouqing-zhengding-liujing
     label: 奏求正定六经文字
     year: 175
@@ -63,6 +64,7 @@ experiences:
       - work: 后汉书
         part: 蔡邕列传
         kind: classic
+    personalActivity: true
   - id: jinshangmen-duiwen
     label: 金商门对问，极言阉尹之祸
     year: 178
@@ -71,6 +73,7 @@ experiences:
     note: 光和元年虹蜺昼降嘉德殿前，与蔡邕同入金商门崇德署对问，誓「猥当大问，死而后已」；奏忤曹节，邕坐直对抵罪，赐以师傅恩得免。
     sources:
       - *a1
+    personalActivity: true
   - id: shangshu-xianbu-zhangjiao
     label: 司徒任上先发张角之谋
     year: 180
@@ -84,6 +87,7 @@ experiences:
         work: 资治通鉴
         part: 卷58
         kind: classic
+    personalActivity: true
   - id: fuwei-sikong-hongzhong
     label: 复为司空，其月薨
     year: 185

@@ -429,6 +429,11 @@
             "personId": "zhu-zhen"
           },
           {
+            "text": "魏州",
+            "kind": "place",
+            "id": "weizhou"
+          },
+          {
             "text": "洛阳",
             "kind": "place",
             "id": "luoyang"
@@ -613,6 +618,11 @@
           {
             "text": "耶律德光",
             "personId": "yelv-deguang"
+          },
+          {
+            "text": "阳城",
+            "kind": "place",
+            "id": "yangcheng-baituan"
           },
           {
             "text": "阳城之战",
@@ -946,6 +956,11 @@
           {
             "text": "郭威",
             "personId": "guo-wei"
+          },
+          {
+            "text": "澶州",
+            "kind": "place",
+            "id": "chanzhou"
           }
         ],
         "result": [
@@ -1367,6 +1382,11 @@
           {
             "text": "富弼",
             "personId": "fu-bi"
+          },
+          {
+            "text": "瓦桥关",
+            "kind": "place",
+            "id": "waqiaoguan"
           },
           {
             "text": "宋朝",
@@ -2255,6 +2275,11 @@
             "personId": "tie-mu-zhen"
           },
           {
+            "text": "野狐岭",
+            "kind": "place",
+            "id": "yehuling"
+          },
+          {
             "text": "汴京",
             "kind": "place",
             "id": "kaifeng"
@@ -2263,6 +2288,11 @@
             "text": "三峰山之战",
             "kind": "event",
             "id": "sanfengshan-zhizhan"
+          },
+          {
+            "text": "蔡州",
+            "kind": "place",
+            "id": "caizhou"
           }
         ]
       }
@@ -11173,11 +11203,13 @@
   "collections": [
     "kai-guo-huang-di",
     "tang-song-ba-da-jia",
+    "songci-mingjia",
     "qingli-xinzheng",
     "beisong-xinjiu-dangzheng",
     "gaige-huangdi",
     "modai-huangdi",
     "linchao-taihou",
+    "lidai-zhishui",
     "jin-chu-kaiguo-nanzheng",
     "xixia-junzhu-songxia",
     "wudai-kaiguo-huangdi"
@@ -11760,6 +11792,137 @@
       "proseLinks": {
         "summary": [
           {
+            "text": "范仲淹",
+            "personId": "fan-zhongyan"
+          },
+          {
+            "text": "柳永",
+            "personId": "liu-yong"
+          },
+          {
+            "text": "苏轼",
+            "personId": "su-shi"
+          },
+          {
+            "text": "周邦彦",
+            "personId": "zhou-bangyan"
+          },
+          {
+            "text": "李清照",
+            "personId": "li-qingzhao"
+          },
+          {
+            "text": "朱敦儒",
+            "personId": "zhu-dunru"
+          },
+          {
+            "text": "岳飞",
+            "personId": "yue-fei"
+          },
+          {
+            "text": "陆游",
+            "personId": "lu-you"
+          },
+          {
+            "text": "辛弃疾",
+            "personId": "xin-qiji"
+          },
+          {
+            "text": "姜夔",
+            "personId": "jiang-kui"
+          }
+        ]
+      },
+      "contractVersion": 1,
+      "id": "songci-mingjia",
+      "name": "宋词名家",
+      "category": "literature",
+      "summary": "从范仲淹边塞苍凉与晏欧小令，到柳永慢词、苏轼以诗为词及苏门诸子、周邦彦格律，再至两宋之际李清照、朱敦儒与南宋岳飞、陆游、辛弃疾、姜夔，读宋词三百年气象演变。",
+      "featuredOrder": 14,
+      "listType": "curated",
+      "dynasties": [
+        "song"
+      ],
+      "memberSearchTerms": [
+        "范仲淹",
+        "范希文",
+        "范文正",
+        "晏殊",
+        "晏同叔",
+        "晏元献",
+        "元献公",
+        "柳永",
+        "柳三变",
+        "柳屯田",
+        "欧阳修",
+        "欧阳永叔",
+        "醉翁",
+        "六一居士",
+        "欧阳文忠",
+        "苏轼",
+        "苏子瞻",
+        "苏东坡",
+        "东坡居士",
+        "苏文忠",
+        "晏几道",
+        "小山",
+        "黄庭坚",
+        "黄鲁直",
+        "山谷道人",
+        "涪翁",
+        "黄文节",
+        "秦观",
+        "秦少游",
+        "秦太虚",
+        "淮海居士",
+        "贺铸",
+        "贺方回",
+        "庆湖遗老",
+        "周邦彦",
+        "清真居士",
+        "朱敦儒",
+        "李清照",
+        "易安居士",
+        "岳飞",
+        "岳鹏举",
+        "岳武穆",
+        "岳少保",
+        "陆游",
+        "陆务观",
+        "陆放翁",
+        "辛弃疾",
+        "辛幼安",
+        "稼轩居士",
+        "辛忠敏",
+        "姜夔",
+        "姜尧章",
+        "白石道人"
+      ],
+      "memberIds": [
+        "fan-zhongyan",
+        "yan-shu",
+        "liu-yong",
+        "ou-yangxiu",
+        "su-shi",
+        "yan-jidao",
+        "huang-tingjian",
+        "qin-guan",
+        "he-zhu",
+        "zhou-bangyan",
+        "zhu-dunru",
+        "li-qingzhao",
+        "yue-fei",
+        "lu-you",
+        "xin-qiji",
+        "jiang-kui"
+      ],
+      "memberCount": 16,
+      "featuredMembers": []
+    },
+    {
+      "proseLinks": {
+        "summary": [
+          {
             "text": "宋仁宗",
             "personId": "zhao-zhen"
           },
@@ -12317,6 +12480,125 @@
         "ci-xi"
       ],
       "memberCount": 11,
+      "featuredMembers": []
+    },
+    {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "西门豹",
+            "personId": "ximen-bao"
+          },
+          {
+            "text": "李冰",
+            "personId": "li-bing"
+          },
+          {
+            "text": "郑国",
+            "personId": "zheng-guo"
+          },
+          {
+            "text": "王景",
+            "personId": "wang-jing"
+          },
+          {
+            "text": "白居易",
+            "personId": "bai-ju-yi"
+          },
+          {
+            "text": "范仲淹",
+            "personId": "fan-zhongyan"
+          },
+          {
+            "text": "苏轼",
+            "personId": "su-shi"
+          },
+          {
+            "text": "贾鲁",
+            "personId": "jia-lu"
+          },
+          {
+            "text": "潘季驯",
+            "personId": "pan-jixun"
+          },
+          {
+            "text": "靳辅",
+            "personId": "jin-fu"
+          },
+          {
+            "text": "林则徐",
+            "personId": "lin-zexu"
+          },
+          {
+            "text": "东汉",
+            "kind": "era",
+            "id": "eastern-han"
+          },
+          {
+            "text": "徐州",
+            "kind": "place",
+            "id": "xuzhou"
+          }
+        ]
+      },
+      "contractVersion": 1,
+      "id": "lidai-zhishui",
+      "name": "历代治水名臣",
+      "category": "politics",
+      "summary": "西门豹引漳溉邺，李冰与郑国兴修都江堰、郑国渠，东汉王景修治黄河汴渠；白居易疏浚西湖与六井、范仲淹筑捍海堰、苏轼筑堤守徐州；到了黄河决口，贾鲁回河故道，潘季驯借淮刷沙，靳辅开中河治黄淮，林则徐查验河工。因水势定方略，各见其法。",
+      "featuredOrder": 55,
+      "listType": "curated",
+      "dynasties": [
+        "warring-states",
+        "eastern-han",
+        "tang",
+        "song",
+        "yuan",
+        "ming",
+        "qing"
+      ],
+      "memberSearchTerms": [
+        "西门豹",
+        "李冰",
+        "郑国",
+        "王景",
+        "王仲通",
+        "白居易",
+        "白乐天",
+        "白香山",
+        "香山居士",
+        "诗魔",
+        "范仲淹",
+        "范希文",
+        "范文正",
+        "苏轼",
+        "苏子瞻",
+        "苏东坡",
+        "东坡居士",
+        "苏文忠",
+        "郭守敬",
+        "贾鲁",
+        "潘季驯",
+        "时良",
+        "靳辅",
+        "紫垣",
+        "林则徐"
+      ],
+      "memberIds": [
+        "ximen-bao",
+        "li-bing",
+        "zheng-guo",
+        "wang-jing",
+        "bai-ju-yi",
+        "fan-zhongyan",
+        "su-shi",
+        "guo-shoujing",
+        "jia-lu",
+        "pan-jixun",
+        "jin-fu",
+        "lin-zexu"
+      ],
+      "memberCount": 12,
       "featuredMembers": []
     },
     {

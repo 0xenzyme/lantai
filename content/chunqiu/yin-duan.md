@@ -41,6 +41,7 @@ experiences:
       - work: 春秋左傳正義
         part: 襄公二十七年
         kind: classic
+    personalActivity: true
   - id: visits-zhou-for-royal-funeral
     label: 奉命赴周会葬
     year: -544
@@ -50,6 +51,7 @@ experiences:
       - work: 春秋左傳正義
         part: 襄公二十九年
         kind: classic
+    personalActivity: true
   - id: follows-zichan-through-bo-you-crisis
     label: 伯有之乱从子产殓葬死者
     year: -543
@@ -59,6 +61,7 @@ experiences:
       - work: 春秋左傳正義
         part: 襄公三十年
         kind: classic
+    personalActivity: true
   - id: visits-jin-for-condolences
     label: 如晋吊少姜
     year: -540

@@ -32,12 +32,15 @@ members:
   - id: liu-gong-quan
     order: 8
     role: 书西明寺《金刚经碑》，兼取欧阳询、虞世南、褚遂良等人的笔法
+events:
+  - yiwen-leiju
 dynasties:
   - tang
 views:
   - overview
   - members
   - timeline
+  - events
   - works
 defaultView: overview
 sources:

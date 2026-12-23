@@ -35,6 +35,7 @@ experiences:
       - work: 清史稿
         part: 卷416·刘铭传传
         kind: classic
+    personalActivity: true
   - id: liu-ming-chuan-ke-changzhou
     label: 克江阴无锡、克常州擒陈坤书
     year: 1864
@@ -44,6 +45,7 @@ experiences:
       - work: 清史稿
         part: 卷416·刘铭传传
         kind: classic
+    personalActivity: true
   - id: liu-ming-chuan-zhao-fang
     label: 剿捻为诸将冠、枪毙任柱东捻平
     year: 1865
@@ -53,6 +55,7 @@ experiences:
       - work: 清史稿
         part: 卷416·刘铭传传
         kind: classic
+    personalActivity: true
   - id: liu-ming-chuan-changyi-tielu
     label: 光绪六年召对疏陈铁路之利
     year: 1880
@@ -62,6 +65,7 @@ experiences:
       - work: 清史稿
         part: 卷416·刘铭传传
         kind: classic
+    personalActivity: true
   - id: liu-ming-chuan-duban-taiwan
     label: 光绪十年督办台湾事务、复基隆守沪尾
     year: 1884
@@ -74,6 +78,7 @@ experiences:
       - work: 清史稿
         part: 卷416·刘铭传传
         kind: classic
+    personalActivity: true
   - id: liu-ming-chuan-taiwan-xunfu
     label: 台湾改建行省任首任台湾巡抚
     year: 1885
@@ -87,6 +92,7 @@ experiences:
       - work: 清史稿
         part: 卷24·德宗本纪
         kind: classic
+    personalActivity: true
 ---
 
 刘铭传，字省三，安徽合肥人。咸丰四年粤匪陷庐州，乡团筑堡自卫；其父惠世受别堡豪强凌辱，铭传年十八时追杀之，由此被诸团推重。此后从官军攻克六安、援救寿州，获奖叙千总。

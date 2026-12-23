@@ -28,6 +28,7 @@ experiences:
       - work: 清史稿
         part: 卷249·列传三十六·遏必隆
         kind: classic
+    personalActivity: true
   - id: ebilong-songshan-yufu-zhan
     label: 崇德六年松山御营夜战
     year: 1641
@@ -37,6 +38,7 @@ experiences:
       - work: 清史稿
         part: 卷249·列传三十六·遏必隆
         kind: classic
+    personalActivity: true
   - id: ebilong-lijin-tiemenguan
     label: 顺治二年剿李锦、拔铁门关
     year: 1645
@@ -46,6 +48,7 @@ experiences:
       - work: 清史稿
         part: 卷249·列传三十六·遏必隆
         kind: classic
+    personalActivity: true
   - id: ebilong-shouyizhao-fuzheng
     label: 顺治十八年受遗诏辅政
     year: 1661
@@ -55,6 +58,7 @@ experiences:
       - work: 清史稿
         part: 卷249·列传三十六·遏必隆
         kind: classic
+    personalActivity: true
   - id: ebilong-xiayu-youjue
     label: 八年下狱论死、宽宥削爵
     year: 1669
@@ -67,6 +71,7 @@ experiences:
       - work: 清史稿
         part: 卷6·本纪六·圣祖本纪一
         kind: classic
+    personalActivity: true
 ---
 
 遏必隆是钮祜禄氏，满洲镶黄旗人，额亦都第十六子，母为和硕公主。天聪八年承袭一等昂邦章京，任侍卫并管理牛录。崇德六年随太宗征明、围松山，曹变蛟突袭御营时，他与锡翰等力战，传文称杀伤十余人、变蛟负伤退走；七年又随阿巴泰入长城、攻夏津，因先登破城获得牛录章京世职。本传指出，贝勒尼堪福晋是遏必隆兄长图尔格之女；她无子，诈取仆妇女冒称己生，遏必隆因徇庇被夺世职。这是他早年失去世职的经过之一，顺治年间还经历另一次告发、申冤复职。顺治二年，他参与追剿李自成侄李锦，攻取铁门关、晋二等甲喇章京；顺治五年再遭告发而失去世职与佐领，后来才申诉复职。

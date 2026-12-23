@@ -39,6 +39,7 @@ experiences:
       - work: 旧唐书
         part: 秦叔宝传
         kind: classic
+    personalActivity: true
   - id: qin-qiong-wulao
     label: 武牢先陷窦建德阵
     year: 621
@@ -49,6 +50,7 @@ experiences:
       - work: 旧唐书
         part: 秦叔宝传
         kind: classic
+    personalActivity: true
   - id: qin-qiong-lingyan
     label: 图形凌烟阁
     year: 643
@@ -59,6 +61,7 @@ experiences:
       - work: 旧唐书
         part: 秦叔宝传
         kind: classic
+    personalActivity: true
 ---
 
 秦叔宝名琼，齐州历城人，隋末在隋将来护儿帐内任职。秦叔宝母亲去世时，来护儿特遣使者吊唁；军吏不解，来护儿称他勇悍有志节，日后必能自取富贵。后来他随张须陀进攻卢明月，敌军十余万、张须陀所部仅万人，粮尽将退时，秦叔宝与罗士信请率千人夜袭敌营；二人焚毁三十余栅，令敌营大乱，卢明月仅率数百骑逃走，其余部众被俘。秦叔宝由此以勇名闻远近，继而在海曲先登击破孙宣雅，累功授建节尉。

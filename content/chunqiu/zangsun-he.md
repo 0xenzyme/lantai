@@ -35,6 +35,7 @@ experiences:
       - work: 春秋左傳正義
         part: 襄公四年
         kind: classic
+    personalActivity: true
   - id: visits-jin
     label: 代表鲁国赴晋
     year: -551
@@ -44,6 +45,7 @@ experiences:
       - work: 春秋左傳正義
         part: 襄公二十有二年
         kind: classic
+    personalActivity: true
   - id: flees-zhou-and-qi
     label: 失去臧氏家位，出奔邾再奔齐
     year: -550
@@ -53,6 +55,7 @@ experiences:
       - work: 春秋左傳正義
         part: 襄公二十有三年
         kind: classic
+    personalActivity: true
   - id: criticizes-human-sacrifice-at-lu
     label: 在齐听闻鲁国以俘人祭社
     year: -532

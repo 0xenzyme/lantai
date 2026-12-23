@@ -285,7 +285,8 @@
     "members",
     "timeline",
     "relations",
-    "events"
+    "events",
+    "works"
   ],
   "defaultView": "overview",
   "sources": [
@@ -827,6 +828,11 @@
       ],
       "proseLinks": {
         "bio": [
+          {
+            "text": "马邑",
+            "kind": "place",
+            "id": "mayi"
+          },
           {
             "text": "长安",
             "kind": "place",
@@ -1374,6 +1380,11 @@
             "text": "玄武门之变",
             "kind": "event",
             "id": "xuanwu-zhibian"
+          },
+          {
+            "text": "大非川",
+            "kind": "place",
+            "id": "dafeichuan"
           }
         ]
       },

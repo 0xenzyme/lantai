@@ -98,7 +98,16 @@
           "part": "定公九年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "召陵",
+            "kind": "place",
+            "id": "zhaoling"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -128,5 +137,15 @@
       "text": "郑定公",
       "personId": "zheng-dinggong"
     }
-  ]
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "召陵",
+        "kind": "place",
+        "id": "zhaoling",
+        "occurrence": 1
+      }
+    ]
+  }
 }

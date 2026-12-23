@@ -43,6 +43,7 @@ experiences:
       - work: 汉书
         part: 卷069·赵充国辛庆忌传
         kind: classic
+    personalActivity: true
   - id: dingce-xuan
     label: 与霍光定策，尊立宣帝，封营平侯
     year: -74
@@ -53,6 +54,7 @@ experiences:
       - work: 汉书
         part: 卷069·赵充国辛庆忌传
         kind: classic
+    personalActivity: true
   - id: pingqiang
     label: 年七十余自请将兵，平先零羌
     year: -61
@@ -63,6 +65,7 @@ experiences:
       - work: 汉书
         part: 卷069·赵充国辛庆忌传
         kind: classic
+    personalActivity: true
   - id: tuntian
     label: 上屯田奏，陈留田十二便
     year: -61
@@ -73,6 +76,7 @@ experiences:
       - work: 汉书
         part: 卷069·赵充国辛庆忌传
         kind: classic
+    personalActivity: true
   - id: zhao-chongguo-zu
     label: 年八十六薨，麒麟阁图形
     year: -52

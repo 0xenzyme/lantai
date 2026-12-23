@@ -51,6 +51,7 @@ experiences:
       - work: 辽史
         part: 卷83·耶律斜轸传
         kind: classic
+    personalActivity: true
   - id: gaoliang-jiaji
     label: 与耶律休哥合击高梁河
     year: 979
@@ -64,6 +65,7 @@ experiences:
       - work: 辽史
         part: 卷9·景宗本纪下
         kind: classic
+    personalActivity: true
   - id: shoufu-weizhou
     label: 收复蔚州，擒杨继业
     year: 986
@@ -76,6 +78,7 @@ experiences:
       - work: 辽史
         part: 卷11·圣宗本纪二
         kind: classic
+    personalActivity: true
   - id: nanfa-zuyu-jun
     label: 随太后南征，卒于军中
     year: 999

@@ -58,6 +58,7 @@ experiences:
       - work: 晋书
         part: 宣帝纪
         kind: classic
+    personalActivity: true
   - id: fujun-regency
     label: 抚军大将军辅政
     year: 251
@@ -73,6 +74,7 @@ experiences:
       - work: 资治通鉴
         part: 卷七十五·魏纪七
         kind: classic
+    personalActivity: true
   - id: resist-zhuge-ke
     label: 拒诸葛恪于新城
     year: 253
@@ -86,6 +88,7 @@ experiences:
       - work: 三国志
         part: 魏书·三少帝纪
         kind: classic
+    personalActivity: true
   - id: depose-cao-fang
     label: 废齐王芳、立高贵乡公
     year: 254
@@ -101,6 +104,7 @@ experiences:
       - work: 资治通鉴
         part: 卷七十六·魏纪八
         kind: classic
+    personalActivity: true
   - id: huainan-campaign
     label: 亲征毌丘俭、文钦
     yearAccuracy: unknown

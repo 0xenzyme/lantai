@@ -35,6 +35,7 @@ experiences:
       - work: 今本竹書紀年
         part: 周紀·幽王
         kind: classic
+    personalActivity: true
   - id: quanrong-gong-youwang
     label: 犬戎攻幽王
     yearAccuracy: unknown

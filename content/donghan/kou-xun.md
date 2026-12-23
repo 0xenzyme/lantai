@@ -55,6 +55,7 @@ experiences:
       - work: 资治通鉴
         part: 卷三十九·汉纪三十一
         kind: classic
+    personalActivity: true
   - id: shou-henei
     label: 拜河内太守行大将军事
     year: 24
@@ -69,6 +70,7 @@ experiences:
       - work: 资治通鉴
         part: 卷三十九·汉纪三十一
         kind: classic
+    personalActivity: true
   - id: po-sumao-wen
     label: 温之战大破苏茂
     year: 25
@@ -83,6 +85,7 @@ experiences:
       - work: 资治通鉴
         part: 卷四十·汉纪三十二
         kind: classic
+    personalActivity: true
   - id: fuyan-yingchuan-fenghou
     label: 复平颍川封雍奴侯
     year: 26
@@ -93,6 +96,7 @@ experiences:
       - work: 后汉书
         part: 卷16·邓寇列传
         kind: classic
+    personalActivity: true
   - id: feng-xishu-xiang-gaojun
     label: 奉玺书降高峻
     year: 34
@@ -106,6 +110,7 @@ experiences:
       - work: 资治通鉴
         part: 卷四十二·汉纪三十四
         kind: classic
+    personalActivity: true
 ---
 
 寇恂字子翼，上谷昌平人，世为著姓，初为郡功曹，太守耿况甚重之。更始立，使者徇郡国，曰「先降者复爵位」。耿况上印绶，使者纳之一宿无还意，恂勒兵入见就请之，责其先堕大信，无以号令它郡，使者不得已承制复任耿况。王郎起，恂与门下掾闵业共说耿况拒邯郸，称大司马刘公「尊贤下士，士多归之，可攀附也」，请「东约渔阳，齐心合众」，与况子耿弇等俱南及光武于广阿，拜偏将军，号承义侯，数与邓禹谋议，禹奇之。

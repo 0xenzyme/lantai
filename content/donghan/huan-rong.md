@@ -55,6 +55,7 @@ experiences:
       - work: 后汉书
         part: 卷37·桓荣丁鸿列传
         kind: classic
+    personalActivity: true
   - id: jianwu-28-bai-taizi-shaofu
     label: 拜太子少傅，稽古之力
     year: 52
@@ -65,6 +66,7 @@ experiences:
       - work: 后汉书
         part: 卷37·桓荣丁鸿列传
         kind: classic
+    personalActivity: true
   - id: jianwu-30-bai-taichang
     label: 迁太常
     year: 54
@@ -75,6 +77,7 @@ experiences:
       - work: 后汉书
         part: 卷37·桓荣丁鸿列传
         kind: classic
+    personalActivity: true
   - id: shangyan-yili-piyong-mingtang
     label: 以博士上言宜立辟雍、明堂
     yearAccuracy: unknown
@@ -97,6 +100,7 @@ experiences:
       - work: 后汉书
         part: 卷2·显宗孝明帝纪
         kind: classic
+    personalActivity: true
 ---
 
 桓荣字春卿，沛郡龙亢人。少学长安，习《欧阳尚书》，师事博士九江朱普。家贫无资，常为人客佣以自给，精力不倦，十五年不窥家园，至王莽篡位方归。会朱普卒，他奔丧九江，负土成坟，因留教授，门徒数百人。莽败天下乱，他抱经书与弟子逃匿山谷，虽常饥困而讲论不辍，后复客授江淮之间。早年与族人桓元卿同饥厄，讲诵不息，元卿嗤之曰「但自苦气力，何时复施用乎？」荣笑而不应。

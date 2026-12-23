@@ -50,6 +50,7 @@ experiences:
       - work: 滇载记
         part: 大理国·段氏
         kind: classic
+    personalActivity: true
   - id: envoy-investiture
     label: 遣使入贡，受宋册封
     year: 1117
@@ -65,6 +66,7 @@ experiences:
       - work: 南诏野史
         part: 後理國·和譽
         kind: classic
+    personalActivity: true
   - id: rebellion-xuanhe
     label: 宣和兵败，三十七部陷鄯阐
     year: 1119
@@ -74,6 +76,7 @@ experiences:
       - work: 南诏野史
         part: 後理國·和譽
         kind: classic
+    personalActivity: true
   - id: abdicate-as-monk
     label: 禅位为僧，传子正兴
     year: 1147

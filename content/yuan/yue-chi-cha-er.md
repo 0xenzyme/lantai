@@ -30,6 +30,7 @@ experiences:
       - work: 元史
         part: 博尔忽传附子月赤察儿
         kind: classic
+    personalActivity: true
   - id: ycce-hequ
     label: 倡筑通惠河
     year: 1292
@@ -40,6 +41,7 @@ experiences:
       - work: 元史
         part: 博尔忽传附子月赤察儿
         kind: classic
+    personalActivity: true
   - id: ycce-beizheng
     label: 大德五年督北师大败海都
     year: 1301

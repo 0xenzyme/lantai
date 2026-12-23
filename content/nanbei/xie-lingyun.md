@@ -54,6 +54,7 @@ experiences:
       - work: 宋书
         part: 谢灵运传
         kind: classic
+    personalActivity: true
   - id: xie-lingyun-linchuan
     label: 临川内史诛门生免官
     year: 426
@@ -65,6 +66,7 @@ experiences:
       - work: 宋书
         part: 谢灵运传
         kind: classic
+    personalActivity: true
   - id: xie-lingyun-guangzhou
     label: 元嘉十年广州弃市
     year: 433
@@ -75,6 +77,7 @@ experiences:
       - work: 宋书
         part: 谢灵运传
         kind: classic
+    personalActivity: true
 ---
 
 谢灵运陈郡阳夏人，祖谢玄有淝水之功，袭封康乐公。幼颖悟，文章之美江左莫逮，名士竞写其诗。性奢豪，改旧车服，世称谢康乐；历大司马、秘书丞，坐事免。高祖伐长安时作《撰征赋》，顺天演运，别开生面，然以才傲世，常怀愤懑，谓当参权要而不得实任。

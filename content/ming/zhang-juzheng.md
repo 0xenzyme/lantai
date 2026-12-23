@@ -67,6 +67,7 @@ experiences:
       - work: 明史
         part: 穆宗本纪
         kind: classic
+    personalActivity: true
   - id: kaocheng-fa
     label: 创考成法责吏治
     year: 1573
@@ -78,6 +79,7 @@ experiences:
       - work: 明史
         part: 卷二百十三·列传第一百〇一·张居正
         kind: classic
+    personalActivity: true
   - id: duojue-qifu
     label: 夺情起复与廷杖言官
     year: 1577
@@ -91,6 +93,7 @@ experiences:
       - work: 明史
         part: 卷二百十三·列传第一百〇一·张居正
         kind: classic
+    personalActivity: true
   - id: yitiaobian-fa
     label: 一条鞭法
     yearAccuracy: unknown

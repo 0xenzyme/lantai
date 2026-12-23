@@ -65,6 +65,7 @@ experiences:
       - work: 宋史
         part: 卷三百一十九·列传第七十八·曾巩
         kind: classic
+    personalActivity: true
   - id: jinshi
     label: 嘉祐二年登欧阳修榜进士第，兄弟四人同科登第天下艳称
     year: 1057
@@ -75,6 +76,7 @@ experiences:
       - work: 宋史
         part: 卷三百一十九·列传第七十八·曾巩
         kind: classic
+    personalActivity: true
   - id: guan-ge
     label: 熙宁初编校馆阁典籍二十年，撰战国策李白集叙厘正旧编
     year: 1069
@@ -85,6 +87,7 @@ experiences:
       - work: 宋史
         part: 卷三百一十九·列传第七十八·曾巩
         kind: classic
+    personalActivity: true
   - id: zhi-zhou
     label: 历出知齐州福州毫州洪州，治绩明敏除盗赈灾民立生祠
     year: 1077
@@ -95,6 +98,7 @@ experiences:
       - work: 宋史
         part: 卷三百一十九·列传第七十八·曾巩
         kind: classic
+    personalActivity: true
   - id: cu-jiangning
     label: 元丰五年迁中书舍人，元丰六年四月卒于江宁享年六十五
     year: 1083

@@ -72,6 +72,7 @@ experiences:
       - work: 明史
         part: 卷110·表十一·宰辅年表二
         kind: classic
+    personalActivity: true
   - id: dismissed-1635-wen-tiren
     label: 助文震孟争许誉卿，八年十一月罢官
     year: 1635
@@ -90,6 +91,7 @@ experiences:
       - work: 明史
         part: 卷110·表十一·宰辅年表二
         kind: classic
+    personalActivity: true
   - id: longwu-first-grand-secretary
     label: 唐王召为首辅，与郑芝龙议事相牴牾
     year: 1645
@@ -102,6 +104,7 @@ experiences:
       - work: 明史
         part: 卷280·何腾蛟传
         kind: classic
+    personalActivity: true
   - id: shaowu-coalescence-1646
     label: 参与拥立绍武帝，进秩居辅
     year: 1646
@@ -115,6 +118,7 @@ experiences:
       - work: 明史
         part: 卷278·陈子壮传
         kind: classic
+    personalActivity: true
   - id: yongli-second-tenure-ouster
     label: 永历朝再居首辅，为金堡等排去
     year: 1648
@@ -131,6 +135,7 @@ experiences:
       - work: 明史
         part: 卷253·王应熊传（附何吾驺）
         kind: classic
+    personalActivity: true
   - id: year-1649-record
     label: 受召入辅
     year: 1649

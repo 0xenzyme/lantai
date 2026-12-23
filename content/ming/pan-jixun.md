@@ -63,6 +63,7 @@ experiences:
         work: 明史
         part: 卷223·潘季驯传
         kind: classic
+    personalActivity: true
   - id: wanli-river-project-1578
     label: 再起治河
     year: 1578
@@ -71,6 +72,7 @@ experiences:
     note: 奉命接替吴桂芳，提出塞崔镇决口、筑遥堤与高堰的方案。
     sources:
       - *a2
+    personalActivity: true
   - id: gaizhi-xingbu-1583
     label: 改刑部尚书、居正案落职
     year: 1583
@@ -79,6 +81,7 @@ experiences:
     note: 季驯之再起以张居正援；居正殁后乞宥其母，被李植劾党庇居正，落职为民。
     sources:
       - *a2
+    personalActivity: true
   - id: sizhou-flood-1592
     label: 泗州水患后归乡
     year: 1592
@@ -89,6 +92,7 @@ experiences:
     sources:
       - *a2
       - *a3
+    personalActivity: true
 ---
 
 潘季驯字时良，乌程人，嘉靖二十九年进士，授九江推官。任御史巡抚广东时行均平里甲法，广人称便；临代去，上疏请饬后至者守其法，帝从之，进大理丞。嘉靖四十四年，由左少卿进右佥都御史，总理河道，与朱衡共开新河；他以浚旧渠为便，与朱衡议不合，寻以忧去。

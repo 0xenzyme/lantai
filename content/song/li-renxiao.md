@@ -60,6 +60,7 @@ experiences:
       - work: 宋史
         part: 夏国传下
         kind: classic
+    personalActivity: true
   - id: renqing-jianxue
     label: 改元人庆，始建学校于国中，立小学于禁中
     year: 1143
@@ -70,6 +71,7 @@ experiences:
       - work: 宋史
         part: 夏国传下
         kind: classic
+    personalActivity: true
   - id: feng-rendejing-chuwang
     label: 封任得敬为楚王，相任得敬专政
     year: 1160
@@ -85,6 +87,7 @@ experiences:
       - work: 续资治通鉴
         part: 卷一百四十一
         kind: classic
+    personalActivity: true
   - id: mou-zhu-rendejing
     label: 金世宗却分国之请，仁孝谋诛任得敬
     year: 1170

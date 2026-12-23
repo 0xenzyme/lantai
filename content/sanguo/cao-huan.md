@@ -49,6 +49,7 @@ experiences:
       - work: 三国志
         part: 魏书·三少帝纪
         kind: classic
+    personalActivity: true
   - id: luoyang-jiwei
     label: 洛阳即位
     year: 260
@@ -62,6 +63,7 @@ experiences:
       - work: 资治通鉴
         part: 卷七十七·魏纪九
         kind: classic
+    personalActivity: true
   - id: wei-mie-shu-zhizhan
     label: 钟会、邓艾灭蜀
     yearAccuracy: unknown
@@ -84,6 +86,7 @@ experiences:
       - work: 晋书
         part: 卷三·帝纪第三
         kind: classic
+    personalActivity: true
 ---
 
 曹奂原名璜，字景明，是魏武帝曹操的孙子、燕王曹宇的儿子。魏明帝病重时，曾任曹宇为大将军，托付后事。曹宇坚辞，任职四日便被免官。甘露三年，曹奂受封为安次县常道乡公。甘露五年五月，魏帝曹髦率左右讨司马昭，遇害。司马昭与公卿议立常道乡公。司马炎奉命迎接曹奂入继魏明帝一系。六月，郭太后下诏改其名为奂。曹奂随后到洛阳拜见太后，当日在太极前殿即位，改元景元。《资治通鉴》记他即位时年十五。

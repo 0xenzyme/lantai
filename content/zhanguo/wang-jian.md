@@ -47,6 +47,7 @@ experiences:
       - work: 资治通鉴
         part: 卷六
         kind: classic
+    personalActivity: true
   - id: gong-zhao-handan
     label: 攻赵取邯郸
     yearAccuracy: unknown
@@ -99,6 +100,7 @@ experiences:
       - work: 资治通鉴
         part: 卷七
         kind: classic
+    personalActivity: true
 ---
 
 王翦是频阳东乡人，少而好兵，后来事秦王政。《史记》没有记他的生年，也没有交代早年仕途。秦王政十一年，王翦与桓齮、杨端和攻赵鄴，秦军取九城；他又攻阏与、橑杨。他后来以秦国宿将的身份参与兼并诸侯之战，但史书并未把六国的战功都归于他一人。

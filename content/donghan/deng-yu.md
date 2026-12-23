@@ -47,6 +47,7 @@ experiences:
       - work: 后汉书
         part: 卷16·邓寇列传
         kind: classic
+    personalActivity: true
   - id: guangwu-dengji
     label: 光武即位，持节拜大司徒
     yearAccuracy: unknown
@@ -72,6 +73,7 @@ experiences:
       - work: 后汉书
         part: 卷17·冯岑贾列传
         kind: classic
+    personalActivity: true
   - id: dingfeng-gaomi
     label: 定封高密侯，特进奉朝请
     year: 37
@@ -82,6 +84,7 @@ experiences:
       - work: 后汉书
         part: 卷16·邓寇列传
         kind: classic
+    personalActivity: true
   - id: bai-taifu
     label: 显宗即位，拜太傅
     year: 57
@@ -95,6 +98,7 @@ experiences:
       - work: 后汉书
         part: 卷2·显宗孝明帝纪
         kind: classic
+    personalActivity: true
 ---
 
 邓禹字仲华，南阳新野人。年十三能诵诗，受业长安，时刘秀亦游学京师，禹年虽幼，见光武知其非常人，遂相亲附，数年归家。更始既立，豪杰多荐举他，不肯从；闻刘秀安集河北，即杖策北渡，追及于邺。光武谓曰『我得专封拜，生远来，宁欲仕乎』，禹对『不愿也。但愿明公威德加于四海，禹得效其尺寸，垂功名于竹帛耳』。又进说更始诸将志在财币，四方分崩，劝以『莫如延揽英雄，务悦民心，立高祖之业，救万民之命。以公而虑天下，不足定也』。光武大悦，令左右号曰邓将军，常宿止于中，与定计议。

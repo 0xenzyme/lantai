@@ -70,6 +70,7 @@ experiences:
       - work: 後漢紀
         part: 卷1
         kind: classic
+    personalActivity: true
   - id: wei-shu-zhan-li-xian
     label: 扬武将军围舒斩李宪，平江淮
     year: 28
@@ -91,6 +92,7 @@ experiences:
       - work: 资治通鉴
         part: 卷41
         kind: classic
+    personalActivity: true
   - id: dai-laishe-ping-wudu
     label: 守中郎将代来歙，破河池平武都
     year: 35
@@ -126,6 +128,7 @@ experiences:
       - work: 资治通鉴
         part: 卷43
         kind: classic
+    personalActivity: true
 ---
 
 马成字君迁，南阳棘阳人。少为县吏。更始元年（23）三月，世祖与诸将略地颍川，棘阳人马成从世祖，以成为安集掾，调守郏令。及世祖讨河北，成即弃官步负，追及于蒲阳，以为期门，从征伐。世祖即位，再迁护军都尉。

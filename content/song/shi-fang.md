@@ -45,6 +45,7 @@ experiences:
       - work: 辽史
         part: 卷79·列传第九·室昉
         kind: classic
+    personalActivity: true
   - id: jin-wuyi
     label: 进《尚书·无逸篇》以谏
     year: 983
@@ -54,6 +55,7 @@ experiences:
       - work: 辽史
         part: 卷79·列传第九·室昉
         kind: classic
+    personalActivity: true
   - id: xiu-linglu
     label: 诏修诸岭路，一日毕功
     year: 984
@@ -63,6 +65,7 @@ experiences:
       - work: 辽史
         part: 卷79·列传第九·室昉
         kind: classic
+    personalActivity: true
   - id: jin-shilu
     label: 表进实录二十卷，加政事令
     year: 991
@@ -75,6 +78,7 @@ experiences:
       - work: 辽史
         part: 卷13·本纪第十三·圣宗四
         kind: classic
+    personalActivity: true
   - id: shou-zhongjing-shangfu
     label: 就第授中京留守，加尚父
     year: 994
@@ -87,6 +91,7 @@ experiences:
       - work: 辽史
         part: 卷79·列传第九·室昉
         kind: classic
+    personalActivity: true
 ---
 
 室昉字梦奇，南京人。幼谨厚笃学，不出外户者二十年，虽里人莫识，其精如此。会同初登进士第，为卢龙巡捕官——辽以进士进身之汉臣，此为著者之一。太宗入汴受册礼，诏昉知制诰，总礼仪事。天禄中为南京留守判官；应历间累迁翰林学士，出入禁闼十余年。保宁间兼政事舍人，数延问古今治乱得失，奏对称旨。景宗多昉有理剧才，改南京副留守，决讼平允，人皆便之；迁工部尚书，寻改枢密副使、参知政事，顷之拜枢密使，兼北府宰相，加同政事门下平章事，历太宗、世宗、穆宗、景宗、圣宗五朝而位任弥重。

@@ -61,6 +61,7 @@ experiences:
       - work: 明史
         part: 解缙传
         kind: classic
+    personalActivity: true
   - id: zhi-wenyuange
     label: 直文渊阁预机务
     year: 1402
@@ -71,6 +72,7 @@ experiences:
       - work: 明史
         part: 解缙传
         kind: classic
+    personalActivity: true
   - id: yongle-dadian
     label: 《永乐大典》纂修
     yearAccuracy: unknown
@@ -89,6 +91,7 @@ experiences:
       - work: 明史
         part: 解缙传
         kind: classic
+    personalActivity: true
   - id: xia-zhaoyu
     label: 私谒太子下诏狱
     year: 1410
@@ -98,6 +101,7 @@ experiences:
       - work: 明史
         part: 解缙传
         kind: classic
+    personalActivity: true
 ---
 
 解缙，字大绅，吉水人。祖子元，任元安福州判官，兵乱中守义而死；父解开，太祖尝召见论元事，欲授官，辞去。缙幼年颖敏，洪武二十一年举进士，授中书庶吉士，甚见爱重。太祖在大庖西室谕他说：「朕与尔义则君臣，恩犹父子，当知无不言。」缙即日上封事万言，极言令数改则民疑、刑太繁则民玩；书奏，帝称其才，复献《太平十策》。后入兵部索皂隶，语涉轻慢，为尚书沈溍所奏，太祖改命为御史。韩国公李善长得罪死，缙代郎中王国用草疏申冤；又为同官夏长文草疏劾都御史袁泰，泰深衔之。太祖对缙父说：「大器晚成，若以而子归，益令进学，后十年来，大用未晚也。」遂命携归读书。

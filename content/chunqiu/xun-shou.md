@@ -35,6 +35,7 @@ experiences:
       - work: 春秋左傳正義
         part: 宣公十二年
         kind: classic
+    personalActivity: true
   - id: exchanges-captives-for-son
     label: 晋楚换俘迎归知罃
     year: -588
@@ -44,6 +45,7 @@ experiences:
       - work: 春秋左傳正義
         part: 成公三年
         kind: classic
+    personalActivity: true
   - id: opposes-attack-on-cai
     label: 劝止晋军深入蔡地攻楚
     year: -585
@@ -63,6 +65,7 @@ experiences:
       - work: 春秋左傳正義
         part: 成公五年
         kind: classic
+    personalActivity: true
 ---
 
 荀首是荀林父的弟弟，也是知罃之父，后称知庄子、知季。邲之战中他任晋下军大夫；先縠违背军令率师渡河时，荀首引《易》说“师出以律，否臧，凶”，并指出“有帅而不从，临孰甚焉”，把此战的危险与违背军令相连。楚军俘获知罃后，荀首率家族兵力回战，射中连尹襄老，俘虏公子谷臣。这两项战果后来成为晋楚换回知罃的交涉筹码。

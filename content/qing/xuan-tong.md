@@ -38,6 +38,7 @@ experiences:
       - work: 清史稿
         part: 卷25·宣统皇帝本纪
         kind: classic
+    personalActivity: true
   - id: xuan-tong-zeren-neige
     label: 改立责任内阁
     year: 1911
@@ -47,6 +48,7 @@ experiences:
       - work: 清史稿
         part: 卷25·宣统皇帝本纪
         kind: classic
+    personalActivity: true
   - id: xuan-tong-wuchang-bian
     label: 武昌新军变命荫昌督师
     year: 1911
@@ -56,6 +58,7 @@ experiences:
       - work: 清史稿
         part: 卷25·宣统皇帝本纪
         kind: classic
+    personalActivity: true
   - id: qingdi-tuiwei
     label: 逊位诏下统治权公诸全国
     yearAccuracy: unknown

@@ -36,6 +36,7 @@ experiences:
       - work: 宋书
         part: 沈攸之传
         kind: classic
+    personalActivity: true
   - id: shen-youzhi-yingzhou
     label: 郢州镇戍十余年
     year: 471
@@ -47,6 +48,7 @@ experiences:
       - work: 宋书
         part: 沈攸之传
         kind: classic
+    personalActivity: true
   - id: shen-youzhi-fan
     label: 升明二年举兵攻郢
     year: 478
@@ -57,6 +59,7 @@ experiences:
       - work: 宋书
         part: 沈攸之传
         kind: classic
+    personalActivity: true
 ---
 
 沈攸之字仲达，吴兴武康人，司空沈庆之从父兄子。少孤贫，元嘉中以军功起家，随庆之征讨，屡受箭创，前废帝时与宗越、谭金专命诛戮公卿。太宗即位削封，后因告发同谋复得起用；邓琬、袁顗之乱时，孝祖战死于赭圻，攸之与江方兴相会，自言效廉蔺相推，翌日大破贼于城外，追至姥山，又破其水军，与张兴世约勒所部不犯秋毫，士论多之。

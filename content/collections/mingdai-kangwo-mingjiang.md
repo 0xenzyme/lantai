@@ -55,6 +55,7 @@ views:
   - timeline
   - relations
   - events
+  - works
 defaultView: overview
 path:
   - label: 平海卫：谭纶怎样分派三军

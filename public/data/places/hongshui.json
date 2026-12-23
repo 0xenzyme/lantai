@@ -1,0 +1,292 @@
+{
+  "id": "hongshui",
+  "name": "泓水",
+  "modernName": "今河南柘城县西北",
+  "aliases": [
+    "泓"
+  ],
+  "region": "中原",
+  "kind": "battlefield",
+  "coords": [
+    115.3,
+    34.1
+  ],
+  "summary": "宋楚泓水之战处，宋襄公不击半渡而败。",
+  "eventCount": 1,
+  "personCount": 2,
+  "dynasties": [
+    "spring-autumn"
+  ],
+  "proseLinks": {
+    "summary": [
+      {
+        "text": "宋襄公",
+        "personId": "zi-zifu"
+      },
+      {
+        "text": "泓水之战",
+        "kind": "event",
+        "id": "hongshui-zhizhan"
+      }
+    ],
+    "role:0": [
+      {
+        "text": "泓水之战",
+        "kind": "event",
+        "id": "hongshui-zhizhan"
+      }
+    ]
+  },
+  "contractVersion": 1,
+  "eraRoles": [
+    {
+      "era": "spring-autumn",
+      "label": "宋楚泓水之战战场"
+    }
+  ],
+  "eventRecords": [
+    {
+      "id": "hongshui-zhizhan",
+      "name": "泓水之战",
+      "display": "泓水之战",
+      "kind": "point",
+      "type": "military",
+      "catalogs": [
+        "military",
+        "history"
+      ],
+      "scale": "battle",
+      "importance": 2,
+      "year": -638,
+      "yearAccuracy": "exact",
+      "yearNote": "《春秋·僖公二十二年》「冬，十有一月，己巳朔，宋公及楚人戰於泓，宋師敗績」；《史記·宋微子世家》襄公十三年（前638）冬十一月戰于泓。僖公二十二年＝前638。",
+      "place": "泓（泓水）",
+      "placeNow": "今河南柘城县西北（泓水故道）",
+      "placeIds": [
+        "hongshui"
+      ],
+      "belligerents": [
+        "song-guo",
+        "chu"
+      ],
+      "commanders": [
+        {
+          "id": "zi-zifu",
+          "side": "song-guo"
+        },
+        {
+          "id": "xiong-yun",
+          "side": "chu"
+        }
+      ],
+      "result": "宋师大败，襄公伤股，宋襄公图霸就此破灭",
+      "dynasties": [
+        "spring-autumn"
+      ],
+      "desc": "宋襄公伐郑，楚成王伐宋救郑；宋既成列，襄公不击楚半渡、不鼓不成列，待楚既陈而击，宋师大败，襄公伤股。「君子不重伤，不禽二毛」成迂仁之讥，宋霸梦碎。",
+      "sources": [
+        {
+          "work": "春秋左傳正義",
+          "part": "卷14",
+          "kind": "classic"
+        },
+        {
+          "work": "史記",
+          "part": "卷038·宋微子世家",
+          "kind": "classic"
+        }
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "宋襄公",
+            "personId": "zi-zifu"
+          },
+          {
+            "text": "楚成王",
+            "personId": "xiong-yun"
+          }
+        ],
+        "result": [
+          {
+            "text": "宋襄公",
+            "personId": "zi-zifu"
+          }
+        ]
+      }
+    }
+  ],
+  "people": [
+    {
+      "person": {
+        "id": "xiong-yun",
+        "name": "熊恽",
+        "display": "楚成王",
+        "birthAccuracy": "unknown",
+        "death": -626,
+        "deathAccuracy": "exact",
+        "deathNote": "《春秋左傳正義》卷17鲁文公元年经书十月丁未楚世子商臣弑君頵，传记成王自缢；《史記三家註·十二諸侯年表》以文公元年及楚成王四十六年系前626年，《史記·楚世家》亦记四十六年丁未自绞。经传与年表为本人卒年锚点。",
+        "title": "北争中原的楚王，城濮败后死于宫变",
+        "bio": "《史记·楚世家》称成王名熊恽，是楚文王之子、庄敖之弟。庄敖在位时欲杀熊恽，他奔往随国，后来与随人袭杀庄敖，回国继位。原典没有交代他的出生年，也未给出这次夺位的独立绝对年，不应由后来在位年数倒造出生日期。成王即位之初，史书记他施惠于诸侯，并遣人向周天子进献；周天子赐胙，命他镇抚南方。楚以自己的君主和疆土参与周诸侯秩序，却也持续向北参与诸国争霸。候选仍将其 polity 归楚，不因他与周使往来而改属周。\n\n齐桓公率诸侯南下伐楚时，成王派屈完率兵应对。《左传》僖公四年记齐师次于陉，楚子又使屈完到齐师，军队退至召陵后由屈完与诸侯结盟。楚王本人没有到召陵与齐桓公会面的记载，故其在这件事中可证的行动是遣将而非亲赴盟场。成王后又北伐许、黄及宋，楚与中原诸侯的冲突逐渐从外交谈判转为战场对抗。《楚世家》记他在盂地拘辱宋襄公，后来又率楚军北伐宋，在泓击败宋师。泓水之战既有《春秋》僖公二十二年的战事年锚，个人经历仍从公共事件继承年地，不能另行填一套日期。\n\n晋公子重耳流亡到楚时，成王以诸侯客礼接待，并厚送其往秦。《晋世家》记子玉曾请杀重耳，成王不许。重耳归晋成为晋文公后，楚围宋、晋救宋，两国转而争衡。《晋世家》记成王听闻晋军攻曹、卫，遂引兵归；《楚世家》又说子玉坚持求战，成王只给少量军队。城濮之战是子玉率留楚师与晋军交锋，不能写成成王本人在城濮指挥并战败。楚军败后，楚成王责备子玉；《楚世家》写成王“诛子玉”，《晋世家》则记子玉受责而自杀，两个记法宜并陈，不把有分歧的死法写成单一确定事实。\n\n晚年，成王先立商臣为太子，后来想改立王子职。商臣从潘崇之计试探后，以宫卫兵围王。《左传》鲁文公元年传记成王请求吃熊掌再死，商臣不允，成王于十月丁未自缢；经书“楚世子商臣弑其君頵”，这里的“頵”与《楚世家》所记“惲”为姓名异文。《十二诸侯年表》把鲁文公元年、楚成王四十六年列在前626年，故卒年有可核的本人绝对锚点。原稿的前626年与自缢结论可留，但应从经传而不是仅靠泓战与楚王在位年数推算；原稿将城濮概括为成王战败，也需分清他撤军与子玉领兵的先后。",
+        "tags": [
+          "召陵之盟",
+          "泓水之战",
+          "城濮之战"
+        ],
+        "categories": [
+          "hegemon"
+        ],
+        "polity": [
+          "chu"
+        ],
+        "gender": "male",
+        "lane": ""
+      },
+      "eraIds": [
+        "spring-autumn"
+      ],
+      "aliases": [
+        "楚成王",
+        "熊恽"
+      ],
+      "roles": [
+        "event",
+        "experience"
+      ],
+      "sampleNote": "率楚师败宋于泓",
+      "sampleYear": -638
+    },
+    {
+      "person": {
+        "id": "zi-zifu",
+        "name": "子兹甫",
+        "display": "宋襄公",
+        "birthAccuracy": "unknown",
+        "death": -637,
+        "deathAccuracy": "exact",
+        "deathNote": "《春秋左傳正義》卷14鲁僖公二十三年經直书“夏五月庚寅宋公茲父卒”，傳言伤于前一年泓战；该年为前637。《史記·宋微子世家》名茲甫，經作茲父，为名的异文。",
+        "title": "争盟诸侯、泓战伤股的宋君",
+        "bio": "宋襄公名子兹甫，《春秋》作“宋公兹父”，是宋桓公之子。父亲病重时，他曾请让太子位给庶兄目夷，宋桓公不许；桓公卒后，兹甫继位，并以目夷为相。《史记·宋微子世家》记他参加齐桓公葵丘之会，后来齐桓公去世，齐国诸子争立；次年即鲁僖公十八年（前642），宋襄公率诸侯伐齐，支持齐孝公即位。齐桓在世时的会盟与其死后的宋军行动不可合写成襄公“继承霸位”。\n\n宋襄公后来在鹿上求诸侯于楚，盂会与诸侯结盟。目夷以宋国小而争盟为忧，襄公未听；楚人在盂会后拘执宋公，并伐宋，宋公到薄会才获释。他继续伐郑，楚国救郑而伐宋，双方战于泓。《左传》鲁僖公二十二年记楚师未全渡水及既渡未成列时，目夷都请求进击，宋襄公两次不许，直到楚军列阵后才开战。宋师败绩，襄公伤股。战后襄公以“君子不重伤，不禽二毛”“古之为军也，不以阻隘也”“不鼓不成列”解释不愿早击楚师；子鱼则说“君未知战”，认为楚师未列、身处隘地正是可乘之机。两人的对答把败绩后的争论落在守礼与求胜的原则冲突上。史记与经传均记此役。\n\n次年《春秋》鲁僖公二十三年经直书“夏，五月，庚寅，宋公兹父卒”，传记他因泓战创伤去世。僖公二十三年为前637年，故其卒年可标 exact；“兹甫”“兹父”是两书对名字的异写。襄公欲争盟、泓战持不乘敌半渡的作战原则，都有本人行动依据；战败与伤股的后果也不能据此解释为他独自造成宋国此后所有局势。",
+        "tags": [
+          "宋国",
+          "泓之战"
+        ],
+        "categories": [
+          "hegemon"
+        ],
+        "polity": [
+          "song-guo"
+        ],
+        "gender": "male",
+        "activePlaces": [
+          "shangqiu"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "spring-autumn"
+      ],
+      "aliases": [
+        "宋襄公",
+        "子兹父"
+      ],
+      "roles": [
+        "event",
+        "experience"
+      ],
+      "sampleNote": "泓战不击半渡而伤股",
+      "sampleYear": -638
+    }
+  ],
+  "collections": [
+    "chunqiu-wuba"
+  ],
+  "collectionRecords": [
+    {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "齐桓公",
+            "personId": "jiang-xiaobai"
+          },
+          {
+            "text": "晋文公",
+            "personId": "ji-chonger"
+          },
+          {
+            "text": "楚庄王",
+            "personId": "mi-lv"
+          },
+          {
+            "text": "秦穆公",
+            "personId": "ying-renhao"
+          },
+          {
+            "text": "宋襄公",
+            "personId": "zi-zifu"
+          },
+          {
+            "text": "春秋时期",
+            "kind": "era",
+            "id": "spring-autumn"
+          }
+        ]
+      },
+      "contractVersion": 1,
+      "id": "chunqiu-wuba",
+      "name": "春秋五霸",
+      "aliases": [
+        "春秋五伯"
+      ],
+      "category": "politics",
+      "summary": "春秋时期周室衰微之际相继称霸诸侯的五位国君，依《史记索隐》所列为齐桓公、晋文公、楚庄王、秦穆公与宋襄公，以会盟征伐主导了春秋大国争霸的格局。",
+      "tags": [
+        "春秋",
+        "诸侯",
+        "会盟"
+      ],
+      "featuredOrder": 10,
+      "listType": "traditional",
+      "dynasties": [
+        "spring-autumn"
+      ],
+      "memberSearchTerms": [
+        "姜小白",
+        "齐桓公",
+        "姬重耳",
+        "晋文公",
+        "芈侣",
+        "楚庄王",
+        "熊旅",
+        "嬴任好",
+        "秦穆公",
+        "秦繆公",
+        "子兹甫",
+        "宋襄公",
+        "子兹父",
+        "姬光",
+        "吴王阖闾",
+        "阖庐",
+        "姒勾践",
+        "越王勾践",
+        "句践"
+      ],
+      "memberIds": [
+        "jiang-xiaobai",
+        "ji-chonger",
+        "mi-lv",
+        "ying-renhao",
+        "zi-zifu"
+      ],
+      "memberCount": 5,
+      "featuredMembers": []
+    }
+  ],
+  "eraBreakdown": [
+    {
+      "eraId": "spring-autumn",
+      "eraName": "春秋",
+      "eventCount": 1
+    }
+  ]
+}

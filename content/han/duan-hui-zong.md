@@ -40,6 +40,7 @@ experiences:
       - work: 汉书
         part: 卷070·傅常郑甘陈段传
         kind: classic
+    personalActivity: true
   - id: fu-wei-duhu
     label: 阳朔中西域诸国上书愿得会宗，复为都护
     year: -24
@@ -51,6 +52,7 @@ experiences:
       - work: 汉书
         part: 卷070·傅常郑甘陈段传
         kind: classic
+    personalActivity: true
   - id: anji-wusun
     label: 使安辑乌孙，立小昆弥兄末振将
     year: -11
@@ -62,6 +64,7 @@ experiences:
       - work: 汉书
         part: 卷070·傅常郑甘陈段传
         kind: classic
+    personalActivity: true
   - id: zhu-fanqiu
     label: 以三十弩深入，手剑击杀番丘
     year: -10
@@ -73,6 +76,7 @@ experiences:
       - work: 汉书
         part: 卷070·傅常郑甘陈段传
         kind: classic
+    personalActivity: true
   - id: si-yu-wusun
     label: 封关内侯，病死乌孙，诸国为立祠
     year: -10
@@ -84,6 +88,7 @@ experiences:
       - work: 汉书
         part: 卷070·傅常郑甘陈段传
         kind: classic
+    personalActivity: true
 ---
 
 段会宗，字子松，天水上邽人。竟宁中，以杜陵令五府举为西域都护、骑都尉光禄大夫，西域敬其威信。三岁更尽还，拜为沛郡太守；以单于当朝，徙为雁门太守。数年，坐法免。西域诸国上书愿得会宗，阳朔中复为都护。

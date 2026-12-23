@@ -29,6 +29,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷05
         kind: classic
+    personalActivity: true
   - id: doubobi-sui-ping
     label: 劝楚与随议和
     year: -704
@@ -38,6 +39,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷06
         kind: classic
+    personalActivity: true
   - id: doubobi-luo-yu
     label: 预警屈瑕伐罗
     year: -699

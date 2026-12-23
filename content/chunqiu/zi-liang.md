@@ -44,6 +44,7 @@ experiences:
       - work: 春秋左傳正義
         part: 宣公四年
         kind: classic
+    personalActivity: true
   - id: hostage-in-chu
     label: 入楚为质，后由子张代质归郑
     year: -597
@@ -58,6 +59,7 @@ experiences:
       - work: 春秋左傳正義
         part: 宣公十有四年
         kind: classic
+    personalActivity: true
   - id: visits-jin-with-chenggong
     label: 陪郑成公赴晋拜谢救郑之师
     year: -584

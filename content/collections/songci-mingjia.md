@@ -56,12 +56,18 @@ members:
   - id: jiang-kui
     order: 16
     role: 《扬州慢》写冬日过城所见所闻，并自度其曲，开南宋雅词一派
+events:
+  - qingli-xinzheng
+  - xiangyang-shoufu
+  - yancheng-zhizhan
+  - yuefei-yunsi
 dynasties:
   - song
 views:
   - overview
   - members
   - timeline
+  - events
   - works
 defaultView: overview
 path:

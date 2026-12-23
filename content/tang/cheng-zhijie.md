@@ -54,6 +54,7 @@ experiences:
       - work: 资治通鉴
         part: 卷186·唐纪
         kind: classic
+    personalActivity: true
   - id: cheng-zhijie-jiuqu
     label: 九曲阵前辞王世充归唐
     year: 619
@@ -67,6 +68,7 @@ experiences:
       - work: 资治通鉴
         part: 卷187·唐纪
         kind: classic
+    personalActivity: true
   - id: cheng-zhijie-congshan
     label: 领葱山道军西征贺鲁
     year: 656
@@ -82,6 +84,7 @@ experiences:
       - work: 资治通鉴
         part: 卷200·唐纪
         kind: classic
+    personalActivity: true
 ---
 
 程知节本名咬金，济州东阿人，善用马槊。隋末，他聚集数百人守护乡里，后来投奔李密。李密把八千精兵分给四名骠骑将领，作为护卫自己的内军，自许这八千人足以抵挡百万之众。程知节执掌其中一部，统内马军，驻在北邙山上；单雄信领外马军，另驻偃师城北。王世充派兵袭击单雄信，李密让程知节和裴行俨去救。裴行俨先冲到敌前，中箭落马。程知节赶来，把他抱上自己的马。追兵挺槊刺来，他回身折断槊杆，两人才得以脱身。

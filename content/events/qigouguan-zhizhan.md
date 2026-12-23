@@ -12,6 +12,8 @@ year: 986
 yearAccuracy: exact
 yearNote: 《宋史·太宗纪》系岐沟关之败于雍熙三年五月庚午；辽为统和四年。
 place: 岐沟关、拒马河、易州
+placeIds:
+  - qigouguan
 belligerents:
   - song
   - liao

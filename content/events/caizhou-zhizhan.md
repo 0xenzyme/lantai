@@ -12,6 +12,8 @@ year: 1234
 yearAccuracy: exact
 yearNote: 孟珙以兵粮来助在金天兴二年十一月。城破在天兴三年正月，系于城破之年。
 place: 蔡州
+placeIds:
+  - caizhou
 belligerents:
   - mongol
   - jin-chao

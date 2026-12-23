@@ -65,6 +65,7 @@ experiences:
       - work: 汉书
         part: 董仲舒传
         kind: classic
+    personalActivity: true
   - id: jue-huainan-yu
     label: 持节决淮南狱
     year: -122

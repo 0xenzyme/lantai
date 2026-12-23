@@ -73,6 +73,10 @@ relations:
   - source: xue-ju
     target: xue-rengao
     type: kin
+events:
+  - dafeichuan-zhizhan
+  - taishi-zhihuo
+  - tang-mie-gaogouli
 dynasties:
   - northern-southern
   - sui
@@ -82,6 +86,7 @@ views:
   - members
   - timeline
   - relations
+  - events
   - works
 defaultView: overview
 sources:

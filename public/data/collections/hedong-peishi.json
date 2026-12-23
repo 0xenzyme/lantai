@@ -275,6 +275,11 @@
       "type": "kin"
     }
   ],
+  "events": [
+    "pei-songzhi-zhu-sanguozhi",
+    "yuanhe-huaixi",
+    "yuanhe-zhongxing"
+  ],
   "dynasties": [
     "western-jin",
     "eastern-jin",
@@ -287,6 +292,7 @@
     "members",
     "timeline",
     "relations",
+    "events",
     "works"
   ],
   "defaultView": "overview",
@@ -588,6 +594,11 @@
             "text": "敦煌",
             "kind": "place",
             "id": "dunhuang"
+          },
+          {
+            "text": "马邑",
+            "kind": "place",
+            "id": "mayi"
           }
         ]
       }
@@ -897,6 +908,11 @@
       "proseLinks": {
         "bio": [
           {
+            "text": "郾城",
+            "kind": "place",
+            "id": "yancheng"
+          },
+          {
             "text": "甘露之变",
             "kind": "event",
             "id": "ganlu-zhibian"
@@ -947,5 +963,200 @@
       ]
     }
   ],
-  "eventRecords": []
+  "eventRecords": [
+    {
+      "id": "pei-songzhi-zhu-sanguozhi",
+      "name": "裴松之注《三国志》",
+      "display": "裴注三国志",
+      "kind": "point",
+      "type": "cultural",
+      "catalogs": [
+        "history"
+      ],
+      "importance": 2,
+      "year": 429,
+      "yearAccuracy": "exact",
+      "yearNote": "宋文帝元嘉六年（429），裴松之疏上所注《三国志》，奉诏贮之秘阁。",
+      "placeIds": [
+        "nanjing"
+      ],
+      "polity": [
+        "nan"
+      ],
+      "people": [
+        "pei-songzhi"
+      ],
+      "result": "《三国志》自此有详注本，史注体例为后世所宗",
+      "aliases": [
+        "裴注三国志",
+        "三国志裴注"
+      ],
+      "dynasties": [
+        "shiliuguo",
+        "northern-southern"
+      ],
+      "desc": "陈寿所撰《三国志》简约过甚，宋文帝元嘉六年（429）诏裴松之注之。裴松之博采群书，凡史文失实者正之，事有阙者补之，正史未详者广为耳目，旧事已著者不复重录；其书引《战国策》《汉记》及杂家、地理、医卜诸家之说，备载异闻而不轻信，上奏后奉诏贮之秘阁，与经史同列。注凡六十五卷。此注开史书详注之体，后世注《汉书》《晋书》《隋书》者多仿其例。",
+      "sources": [
+        {
+          "work": "宋书",
+          "part": "裴松之传",
+          "kind": "classic"
+        },
+        {
+          "work": "南史",
+          "part": "裴松之传",
+          "kind": "classic"
+        }
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "裴松之",
+            "personId": "pei-songzhi"
+          }
+        ]
+      }
+    },
+    {
+      "id": "yuanhe-huaixi",
+      "name": "元和淮西之战",
+      "display": "元和淮西之战",
+      "kind": "span",
+      "type": "military",
+      "catalogs": [
+        "military",
+        "history"
+      ],
+      "scale": "campaign",
+      "importance": 2,
+      "year": 815,
+      "yearAccuracy": "exact",
+      "endYear": 817,
+      "endYearAccuracy": "exact",
+      "place": "淮西",
+      "placeIds": [
+        "changan"
+      ],
+      "belligerents": [
+        "tang",
+        "minbian"
+      ],
+      "commanders": [
+        {
+          "id": "pei-du",
+          "side": "tang"
+        },
+        {
+          "id": "wu-yuan-ji",
+          "side": "minbian"
+        }
+      ],
+      "result": "吴元济败亡，唐廷暂时恢复对淮西的直接控制",
+      "consequences": [
+        "yuanhe-zhongxing"
+      ],
+      "aliases": [
+        "元和削藩（淮西）"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "desc": "815 至 817 年，唐宪宗调集多道兵力讨伐淮西吴元济，最终攻破蔡州并擒杀吴元济。战事显示中央在安史之后仍能集中资源削平强藩，但成效具有阶段性。",
+      "sources": [
+        {
+          "work": "旧唐书",
+          "part": "宪宗本纪、吴元济传",
+          "kind": "classic"
+        },
+        {
+          "work": "新唐书",
+          "part": "宪宗本纪、裴度传",
+          "kind": "classic"
+        }
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "吴元济",
+            "personId": "wu-yuan-ji"
+          },
+          {
+            "text": "蔡州",
+            "kind": "place",
+            "id": "caizhou"
+          }
+        ],
+        "result": [
+          {
+            "text": "吴元济",
+            "personId": "wu-yuan-ji"
+          }
+        ]
+      }
+    },
+    {
+      "id": "yuanhe-zhongxing",
+      "name": "元和中兴",
+      "display": "元和中兴",
+      "kind": "point",
+      "type": "political",
+      "catalogs": [
+        "history"
+      ],
+      "importance": 2,
+      "year": 817,
+      "yearAccuracy": "exact",
+      "placeIds": [
+        "changan"
+      ],
+      "polity": [
+        "tang"
+      ],
+      "people": [
+        "li-chun",
+        "pei-du"
+      ],
+      "result": "淮西平定、河朔诸镇归顺，宪宗朝削藩达到顶点",
+      "causes": [
+        "yuanhe-huaixi"
+      ],
+      "aliases": [
+        "tang-yuanhe"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "desc": "元和十二年（817）裴度督师平淮西，李愬雪夜入蔡州擒吴元济，河朔诸镇相继归顺，宪宗朝削藩达到顶点，史称元和中兴。中兴依赖宪宗一朝的军事与财政集中，穆宗即位后河朔复叛，格局并未持久。战役经过见元和淮西之战。",
+      "sources": [
+        {
+          "work": "旧唐书",
+          "part": "宪宗本纪、裴度传",
+          "kind": "classic"
+        },
+        {
+          "work": "资治通鉴",
+          "part": "卷二百四十",
+          "kind": "classic"
+        }
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "裴度",
+            "personId": "pei-du"
+          },
+          {
+            "text": "蔡州",
+            "kind": "place",
+            "id": "caizhou"
+          },
+          {
+            "text": "元和淮西之战",
+            "kind": "event",
+            "id": "yuanhe-huaixi"
+          }
+        ]
+      }
+    }
+  ]
 }

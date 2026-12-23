@@ -361,6 +361,7 @@
     "timeline",
     "relations",
     "events",
+    "works",
     "route"
   ],
   "defaultView": "overview",
@@ -810,6 +811,11 @@
       "proseLinks": {
         "bio": [
           {
+            "text": "龙城",
+            "kind": "place",
+            "id": "longcheng"
+          },
+          {
             "text": "定襄",
             "kind": "place",
             "id": "dingxiang"
@@ -938,6 +944,11 @@
             "text": "敦煌",
             "kind": "place",
             "id": "dunhuang"
+          },
+          {
+            "text": "宛城",
+            "kind": "place",
+            "id": "wancheng"
           }
         ]
       },
@@ -1098,6 +1109,12 @@
             "text": "长安",
             "kind": "place",
             "id": "changan"
+          },
+          {
+            "text": "乌孙",
+            "kind": "place",
+            "id": "wusun",
+            "occurrence": 3
           }
         ]
       },
@@ -1396,6 +1413,11 @@
           {
             "text": "卫青",
             "personId": "wei-qing"
+          },
+          {
+            "text": "符离",
+            "kind": "place",
+            "id": "fuli"
           }
         ]
       }
@@ -1489,6 +1511,9 @@
       "yearNote": "元光二年（前 133 年）六月，本纪纪年直接可查。",
       "place": "马邑",
       "placeNow": "今山西朔州",
+      "placeIds": [
+        "mayi"
+      ],
       "belligerents": [
         "han",
         "xiongnu"

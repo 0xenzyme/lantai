@@ -44,6 +44,7 @@ experiences:
         part: 卷485·夏国上
         kind: classic
     place: 两岔河
+    personalActivity: true
   - id: liaoshi-qichengchen
     label: 辽军入境后遣使乞依旧称臣
     year: 1049
@@ -55,6 +56,7 @@ experiences:
         part: 卷115·西夏外记
         kind: classic
     place: 兴庆府
+    personalActivity: true
   - id: qiu-tanglong-jincheng
     label: 表乞代党项进贡，求唐隆镇并乞罢城邑
     year: 1051
@@ -63,6 +65,7 @@ experiences:
     sources:
       - *a1
     place: 兴庆府
+    personalActivity: true
   - id: jiayou-sihao
     label: 嘉祐元年薨，宋遣使吊慰
     year: 1056

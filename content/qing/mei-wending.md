@@ -36,6 +36,7 @@ experiences:
       - work: 清史稿
         part: 卷506·畴人一·梅文鼎
         kind: classic
+    personalActivity: true
   - id: mei-wending-ye-liguangdi-jin-shu
     label: 谒李光地作历学疑问进呈
     year: 1689
@@ -45,6 +46,7 @@ experiences:
       - work: 清史稿
         part: 卷506·畴人一·梅文鼎
         kind: classic
+    personalActivity: true
   - id: mei-wending-yubi-pidian-fahui
     label: 圣祖御笔批点发回历学疑问
     year: 1703
@@ -54,6 +56,7 @@ experiences:
       - work: 清史稿
         part: 卷506·畴人一·梅文鼎
         kind: classic
+    personalActivity: true
   - id: mei-wending-zhaodui-yuzhou
     label: 召对御舟三日赐绩学参微
     year: 1705
@@ -63,6 +66,7 @@ experiences:
       - work: 清史稿
         part: 卷506·畴人一·梅文鼎
         kind: classic
+    personalActivity: true
   - id: mei-wending-zu
     label: 卒年八十九帝命经纪其丧
     year: 1721

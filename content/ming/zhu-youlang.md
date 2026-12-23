@@ -50,6 +50,7 @@ experiences:
       - work: 明史
         part: 卷280·列传第一百六十八 瞿式耜
         kind: classic
+    personalActivity: true
   - id: wugang-xiechi-liuli
     label: 刘承胤挟制，奔靖州柳州后返桂林
     year: 1647
@@ -60,6 +61,7 @@ experiences:
       - work: 明史
         part: 卷120·列传第八 诸王五
         kind: classic
+    personalActivity: true
   - id: anlong-qiongcum-mizhao-dingguo
     label: 可望迎入安龙，密召李定国
     year: 1652
@@ -70,6 +72,7 @@ experiences:
       - work: 明史
         part: 卷120·列传第八 诸王五
         kind: classic
+    personalActivity: true
   - id: rumian-juhekeng
     label: 清军入滇，走缅甸居赭硁
     year: 1659
@@ -80,6 +83,7 @@ experiences:
       - work: 明史
         part: 卷120·列传第八 诸王五
         kind: classic
+    personalActivity: true
   - id: shushui-zhunan-beisha
     label: 咒水之难，被献遇害
     year: 1661

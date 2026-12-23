@@ -161,7 +161,8 @@
           "part": "卷八十三·列传第十三·耶律休哥",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "wajiaoguan-zhizhan",
@@ -176,7 +177,17 @@
           "part": "卷八十三·列传第十三·耶律休哥",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "瓦桥关",
+            "kind": "place",
+            "id": "waqiaoguan"
+          }
+        ]
+      }
     },
     {
       "id": "zong-nanmian-junwu",
@@ -196,7 +207,8 @@
           "part": "卷十·本纪第十·圣宗一",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "yongxi-beifa",
@@ -250,5 +262,19 @@
       "text": "李继隆",
       "personId": "li-jilong"
     }
-  ]
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "瓦桥关",
+        "kind": "place",
+        "id": "waqiaoguan"
+      },
+      {
+        "text": "岐沟关",
+        "kind": "place",
+        "id": "qigouguan"
+      }
+    ]
+  }
 }

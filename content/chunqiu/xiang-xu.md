@@ -39,6 +39,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
   - id: xiangxu-peace
     label: 倡弭兵会于宋
     year: -546
@@ -48,6 +49,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷38
         kind: classic
+    personalActivity: true
   - id: xiangxu-refuse-reward
     label: 子罕责备后辞邑
     year: -546
@@ -57,6 +59,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷38
         kind: classic
+    personalActivity: true
   - id: xiangxu-warn-hua
     label: 劝华亥
     year: -536

@@ -39,6 +39,7 @@ experiences:
       - work: 北齐书
         part: 神武帝纪
         kind: classic
+    personalActivity: true
   - id: gao-huan-yubi
     label: 围玉壁无功而还
     year: 546
@@ -49,6 +50,7 @@ experiences:
       - work: 北齐书
         part: 神武帝纪
         kind: classic
+    personalActivity: true
   - id: gao-huan-death
     label: 崩于晋阳
     year: 547

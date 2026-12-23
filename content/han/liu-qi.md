@@ -51,6 +51,7 @@ experiences:
       - work: 史记
         part: 卷011·孝景本纪
         kind: classic
+    personalActivity: true
   - id: qiguo-zhi-luan
     label: 采晁错削藩策，吴楚七国反
     yearAccuracy: unknown
@@ -70,6 +71,7 @@ experiences:
       - work: 史记
         part: 卷011·孝景本纪
         kind: classic
+    personalActivity: true
   - id: gai-guanzhi
     label: 更命官制，收诸侯支郡
     year: -144
@@ -80,6 +82,7 @@ experiences:
       - work: 史记
         part: 卷011·孝景本纪
         kind: classic
+    personalActivity: true
   - id: jingdi-beng
     label: 崩于未央宫，太子彻即位
     year: -141
