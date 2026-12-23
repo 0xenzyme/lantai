@@ -11,6 +11,8 @@ export interface CardContext {
   focusMode?: boolean;
   selectedPersonId?: string | null;
   isCompared?: boolean;
+  compareCount?: number;
+  comparePickMode?: boolean;
 }
 
 /** 人物卡的字段来源：当前专题里的完整记录，或跨专题瘦索引。 */
@@ -146,7 +148,7 @@ export function renderPersonCard(ctx: CardContext, id: string): string {
       ${
         ctx.selectedPersonId && ctx.selectedPersonId !== id
           ? `<button type="button" class="tool lt-compare-toggle ${ctx.isCompared ? 'active' : ''}" data-action="toggle-compare" data-id="${esc(id)}">${ctx.isCompared ? '✓ 移除对比' : '+ 加入对比'}</button>`
-          : ''
+          : `<button type="button" class="tool lt-compare-toggle ${ctx.comparePickMode ? 'active' : ''}" data-action="start-compare">${ctx.comparePickMode ? '正在选对比人…' : ctx.compareCount ? '+ 添加对比' : '+ 对比人物'}</button>`
       }
       <button type="button" class="card-disclosure" aria-controls="card-facts" aria-expanded="false">展开资料</button>
     </div>

@@ -44,6 +44,7 @@ import {
   hideCard,
   hideCardSilent,
   renderSearchResults,
+  runMultiCompareSearch,
   runSearch,
   setAllLanes,
   showCard,
@@ -163,6 +164,7 @@ export async function boot(root: ParentNode, signal: AbortSignal): Promise<void>
       focusMode: false,
       comparedPersonIds: new Set(),
       compareShowRelations: false,
+      comparePickMode: false,
       hiddenLanes: readHiddenLanes(),
       stripOpen: localStorage.getItem(STORAGE.strip) === '1',
       groups: { ...DEFAULT_TIMELINE_LAYERS },
@@ -724,7 +726,29 @@ async function resolveEventRecord(id: string): Promise<EventRecord | null> {
 }
 
 async function selectAndReveal(selection: Selection, sync = true, keepDomain = false): Promise<void> {
+  state.comparePickMode = false;
   if (selection.kind === 'person') {
+    const switchingComparedPeer =
+      state.line === 'people' &&
+      state.focusMode &&
+      state.comparedPersonIds.size > 0 &&
+      state.comparedPersonIds.has(selection.id);
+    if (switchingComparedPeer) {
+      const previousId = state.selected?.kind === 'person' ? state.selected.id : null;
+      state.comparedPersonIds.delete(selection.id);
+      if (previousId && previousId !== selection.id) state.comparedPersonIds.add(previousId);
+      state.selected = selection;
+      const record = state.library.personById.get(selection.id);
+      announce(`人物：${record?.display ?? selection.id}`);
+      showCard(selection);
+      if (dom.stage.clientHeight !== H || dom.stage.clientWidth !== W) resizeChart();
+      rebuildLayout();
+      syncFocusPill();
+      syncSearchCompareUi();
+      syncTimelineUrl();
+      draw();
+      return;
+    }
     const record = state.library.personById.get(selection.id);
     // 人就在当前专题里时不切走：personById 是「首见即存」，跨专题人物会总跳到发布顺序最靠前的那个专题。
     const inCurrentTopic =
@@ -756,6 +780,8 @@ async function selectAndReveal(selection: Selection, sync = true, keepDomain = f
     state.selected = selection;
     if (state.focusMode) {
       state.focusMode = false;
+      state.comparedPersonIds.clear();
+      state.compareShowRelations = false;
     }
     const event = await resolveEventRecord(selection.id);
     if (state.selected !== selection) return;
@@ -777,6 +803,7 @@ async function selectAndReveal(selection: Selection, sync = true, keepDomain = f
     scrollTo(selection.kind, selection.id);
   }
   syncFocusPill();
+  syncSearchCompareUi();
   syncTimelineUrl();
   draw();
 }
@@ -817,7 +844,10 @@ function syncFocusPill(): void {
       : new Set<string>();
 
   if (state.comparedPersonIds.size === 0) {
-    dom.focusPillText.innerHTML = `已聚焦：<strong>${esc(name)}</strong> 与关联人物（共 ${focusIds.size} 人）`;
+    dom.focusPillText.innerHTML =
+      focusIds.size > 1
+        ? `已聚焦：<strong>${esc(name)}</strong> 与关联人物（共 ${focusIds.size} 人）`
+        : `已聚焦：<strong>${esc(name)}</strong>（仅此 1 人）`;
     if (dom.btnToggleRelations) dom.btnToggleRelations.hidden = true;
   } else {
     const tagsHtml = [...state.comparedPersonIds]
@@ -837,20 +867,68 @@ function syncFocusPill(): void {
   dom.focusPill.hidden = false;
 }
 
+function personDisplayName(id: string): string {
+  const person = state.topic?.people.find((item) => item.id === id) ?? state.library.personById.get(id);
+  return person?.display || person?.name || id;
+}
+
+function syncSearchCompareUi(): void {
+  const hasPerson = state.line === 'people' && state.selected?.kind === 'person';
+  if (!hasPerson) state.comparePickMode = false;
+  const active = Boolean(hasPerson && state.comparePickMode);
+  const name = hasPerson && state.selected ? personDisplayName(state.selected.id) : '';
+  dom.searchBox?.classList.toggle('is-compare-pick', active);
+  if (dom.btnCancelComparePick) dom.btnCancelComparePick.hidden = !active;
+  if (dom.search) {
+    dom.search.placeholder = active
+      ? `输入人物名，与「${name}」对比…`
+      : hasPerson
+        ? `查人物/事件，或搜人对比「${name}」…`
+        : '查找人物或事件…';
+  }
+  const startBtn = dom.cardActions?.querySelector<HTMLButtonElement>('[data-action="start-compare"]');
+  if (startBtn) {
+    startBtn.classList.toggle('active', active);
+    startBtn.textContent = active ? '正在选对比人…' : state.comparedPersonIds.size > 0 ? '+ 添加对比' : '+ 对比人物';
+  }
+}
+
+function setComparePickMode(active: boolean, focusInput = true): void {
+  const hasPerson = state.line === 'people' && state.selected?.kind === 'person';
+  state.comparePickMode = Boolean(active && hasPerson);
+  syncSearchCompareUi();
+  if (state.comparePickMode && focusInput) {
+    dom.search.value = '';
+    dom.search.focus();
+    dom.search.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+    renderSearchResults('');
+  } else if (!state.comparePickMode && dom.search.value.trim().length === 0) {
+    dom.searchResults.hidden = true;
+  } else if (!state.comparePickMode && !dom.searchResults.hidden) {
+    renderSearchResults(dom.search.value);
+  }
+}
+
 function adjustCompareDomain(): void {
   const ids = [state.selected?.id, ...state.comparedPersonIds].filter(Boolean) as string[];
   let minYear = Infinity;
   let maxYear = -Infinity;
   for (const id of ids) {
     const p = state.topic?.people.find((item) => item.id === id) ?? state.library.personById.get(id);
-    if (!p || !hasTimelineDate(p.birth, p.death)) continue;
-    const b = personFrom(p.birth, p.death);
-    const d = personTo(p.birth, p.death);
-    if (b < minYear) minYear = b;
-    if (d > maxYear) maxYear = d;
+    if (!p) continue;
+    if (hasTimelineDate(p.birth, p.death)) {
+      const b = personFrom(p.birth, p.death);
+      const d = personTo(p.birth, p.death);
+      if (b < minYear) minYear = b;
+      if (d > maxYear) maxYear = d;
+    }
+    for (const point of p.activityPoints ?? []) {
+      if (point.year < minYear) minYear = point.year;
+      if (point.year > maxYear) maxYear = point.year;
+    }
   }
-  if (minYear < maxYear && isFinite(minYear) && isFinite(maxYear)) {
-    const span = maxYear - minYear;
+  if (minYear <= maxYear && isFinite(minYear) && isFinite(maxYear)) {
+    const span = Math.max(40, maxYear - minYear);
     const pad = Math.max(20, Math.round(span * 0.15));
     state.domain = [minYear - pad, maxYear + pad];
   }
@@ -858,27 +936,107 @@ function adjustCompareDomain(): void {
 
 function toggleComparePerson(id: string): void {
   if (state.line !== 'people') return;
+  state.comparePickMode = false;
   if (!state.selected || state.selected.kind !== 'person') {
     state.focusMode = true;
     state.comparedPersonIds.clear();
     state.compareShowRelations = false;
+    syncSearchCompareUi();
     void selectAndReveal({ kind: 'person', id });
     return;
   }
-  if (state.selected.id === id) return;
+  if (state.selected.id === id) {
+    syncSearchCompareUi();
+    return;
+  }
 
   state.focusMode = true;
-  if (state.comparedPersonIds.has(id)) {
-    state.comparedPersonIds.delete(id);
-  } else {
+  const added = !state.comparedPersonIds.has(id);
+  if (added) {
     state.comparedPersonIds.add(id);
     adjustCompareDomain();
+    state.scrollY = 0;
+  } else {
+    state.comparedPersonIds.delete(id);
   }
 
   rebuildLayout();
   syncFocusPill();
+  syncSearchCompareUi();
   showCard(state.selected);
   draw();
+  if (added) {
+    const msg = `已将「${personDisplayName(id)}」加入同屏对比`;
+    announce(msg);
+    flashHint(msg);
+  }
+}
+
+async function compareMultiplePeople(rawIds: string[]): Promise<void> {
+  const uniqueIds: string[] = [];
+  for (const id of rawIds) {
+    if (!id || uniqueIds.includes(id) || !state.library.personById.has(id)) continue;
+    uniqueIds.push(id);
+    if (uniqueIds.length >= 8) break;
+  }
+  const hasAnchor = state.comparePickMode && state.line === 'people' && state.selected?.kind === 'person';
+  if (hasAnchor && state.selected) {
+    const primaryId = state.selected.id;
+    const toAdd = uniqueIds.filter((id) => id !== primaryId);
+    state.comparePickMode = false;
+    if (toAdd.length === 0) {
+      syncSearchCompareUi();
+      return;
+    }
+    state.focusMode = true;
+    for (const id of toAdd) state.comparedPersonIds.add(id);
+    adjustCompareDomain();
+    state.scrollY = 0;
+    rebuildLayout();
+    syncFocusPill();
+    syncSearchCompareUi();
+    showCard(state.selected);
+    syncTimelineUrl();
+    draw();
+    const names = [primaryId, ...state.comparedPersonIds].map(personDisplayName).join(' × ');
+    announce(`同屏对比：${names}`);
+    flashHint(`同屏对比：${names}`);
+    return;
+  }
+  if (uniqueIds.length < 2) return;
+  const [primaryId, ...otherIds] = uniqueIds;
+  state.comparePickMode = false;
+  if (state.line !== 'people') setLine('people', false);
+  const record = state.library.personById.get(primaryId);
+  const inCurrentTopic = Boolean(state.topic?.people.some((item) => item.id === primaryId));
+  if (!inCurrentTopic && record && record.topicId !== state.topicId) {
+    if (!(await setTopic(record.topicId, false, () => void compareMultiplePeople(uniqueIds)))) return;
+  }
+  state.selected = { kind: 'person', id: primaryId };
+  const person = state.topic?.people.find((item) => item.id === primaryId);
+  if (person) {
+    const chapter = state.topic?.views.find((view) => view.id === state.viewId);
+    if (chapter?.people && !chapter.people.includes(person.id)) {
+      state.viewId = state.topic?.views.find((view) => !view.people)?.id ?? null;
+      buildLanePanel();
+    }
+  }
+  state.focusMode = true;
+  state.compareShowRelations = false;
+  state.comparedPersonIds = new Set(otherIds);
+  adjustCompareDomain();
+  state.scrollY = 0;
+  showCard(state.selected);
+  if (dom.stage.clientHeight !== H || dom.stage.clientWidth !== W) resizeChart();
+  rebuildLayout();
+  syncFocusPill();
+  syncSearchCompareUi();
+  writeTopicHash('replace');
+  syncTimelineUrl();
+  draw();
+  const names = uniqueIds.map(personDisplayName).join(' × ');
+  announce(`同屏对比：${names}`);
+  flashHint(`同屏对比：${names}`);
 }
 
 function toggleFocusMode(force?: boolean): void {
@@ -886,7 +1044,9 @@ function toggleFocusMode(force?: boolean): void {
     state.focusMode = false;
     state.comparedPersonIds.clear();
     state.compareShowRelations = false;
+    state.comparePickMode = false;
     syncFocusPill();
+    syncSearchCompareUi();
     return;
   }
   const next = force !== undefined ? force : !state.focusMode;
@@ -894,11 +1054,13 @@ function toggleFocusMode(force?: boolean): void {
   if (!next) {
     state.comparedPersonIds.clear();
     state.compareShowRelations = false;
+    state.comparePickMode = false;
   } else {
     state.scrollY = 0;
   }
   rebuildLayout();
   syncFocusPill();
+  syncSearchCompareUi();
   showCard(state.selected);
   draw();
 }
@@ -1084,6 +1246,13 @@ function wireEvents(signal: AbortSignal): void {
       toggleFocusMode();
       return;
     }
+    const startCompare = (event.target as HTMLElement).closest<HTMLElement>('[data-action="start-compare"]');
+    if (startCompare) {
+      event.preventDefault();
+      event.stopPropagation();
+      setComparePickMode(!state.comparePickMode, true);
+      return;
+    }
     const compareToggle = (event.target as HTMLElement).closest<HTMLElement>('[data-action="toggle-compare"]');
     if (compareToggle?.dataset.id) {
       event.preventDefault();
@@ -1112,6 +1281,18 @@ function wireEvents(signal: AbortSignal): void {
   });
   dom.btnExitFocus?.addEventListener('click', () => {
     toggleFocusMode(false);
+  });
+  dom.btnAddCompare?.addEventListener('click', (event) => {
+    event.preventDefault();
+    event.stopPropagation();
+    setComparePickMode(true, true);
+  });
+  dom.btnCancelComparePick?.addEventListener('click', (event) => {
+    event.preventDefault();
+    event.stopPropagation();
+    dom.search.value = '';
+    dom.searchResults.hidden = true;
+    setComparePickMode(false);
   });
   dom.btnToggleRelations?.addEventListener('click', () => {
     state.compareShowRelations = !state.compareShowRelations;
@@ -1149,6 +1330,7 @@ function wireEvents(signal: AbortSignal): void {
   dom.search.addEventListener('focus', () => {
     searchWidth = window.innerWidth;
     searchHeight = window.innerHeight;
+    if (state.comparePickMode) renderSearchResults(dom.search.value);
   });
   const chooseSearchResult = (selection: Selection) => {
     if (window.innerWidth === searchWidth && window.innerHeight < searchHeight) {
@@ -1176,26 +1358,67 @@ function wireEvents(signal: AbortSignal): void {
       }
       return;
     }
-    if (event.key === 'Escape' && !dom.searchResults.hidden) {
+    if (event.key === 'Escape' && (!dom.searchResults.hidden || state.comparePickMode)) {
       event.stopPropagation();
       dom.searchResults.hidden = true;
+      if (state.comparePickMode) setComparePickMode(false);
       return;
     }
     if (event.key !== 'Enter') return;
+    const multi = runMultiCompareSearch(dom.search.value);
+    if (multi) {
+      dom.searchResults.hidden = true;
+      dom.search.value = '';
+      dom.search.blur();
+      void compareMultiplePeople(multi.ids);
+      return;
+    }
     const hits = runSearch(dom.search.value);
+    if (state.comparePickMode) {
+      const personHit = hits.find((hit) => hit.kind === 'person' && hit.id !== state.selected?.id);
+      if (personHit) {
+        dom.searchResults.hidden = true;
+        dom.search.value = '';
+        dom.search.blur();
+        toggleComparePerson(personHit.id);
+      } else {
+        flashHint(`没有找到可对比的人物「${dom.search.value.trim()}」`);
+      }
+      return;
+    }
     if (hits.length > 0) {
       chooseSearchResult({ kind: hits[0].kind, id: hits[0].id });
     } else {
       flashHint(`没有找到「${dom.search.value.trim()}」`);
     }
   });
+  dom.searchResults.addEventListener('keydown', (event) => {
+    if (event.key !== 'Escape') return;
+    event.preventDefault();
+    event.stopPropagation();
+    dom.searchResults.hidden = true;
+    if (state.comparePickMode) setComparePickMode(false);
+    dom.search.focus();
+  });
   dom.searchResults.addEventListener('click', (event) => {
+    const multiBtn = (event.target as HTMLElement).closest<HTMLElement>('[data-action="compare-multi"]');
+    if (multiBtn?.dataset.ids) {
+      event.preventDefault();
+      event.stopPropagation();
+      const ids = multiBtn.dataset.ids.split(',').filter(Boolean);
+      dom.searchResults.hidden = true;
+      dom.search.value = '';
+      dom.search.blur();
+      void compareMultiplePeople(ids);
+      return;
+    }
     const compareBtn = (event.target as HTMLElement).closest<HTMLElement>('[data-action="toggle-compare"]');
     if (compareBtn?.dataset.id) {
       event.preventDefault();
       event.stopPropagation();
       dom.searchResults.hidden = true;
       dom.search.value = '';
+      dom.search.blur();
       toggleComparePerson(compareBtn.dataset.id);
       return;
     }
@@ -1218,6 +1441,13 @@ function wireEvents(signal: AbortSignal): void {
       }
       if (!target.closest('.search') && !target.closest('.search-results')) {
         dom.searchResults.hidden = true;
+        if (
+          state.comparePickMode &&
+          !target.closest('#btn-add-compare') &&
+          !target.closest('[data-action="start-compare"]')
+        ) {
+          setComparePickMode(false);
+        }
       }
     },
     { signal },
@@ -1432,7 +1662,10 @@ setHooks({
   resizeChart,
   syncTimelineUrl,
   syncFocusPill,
+  syncSearchCompareUi,
   toggleFocusMode,
   toggleComparePerson,
+  setComparePickMode,
+  compareMultiplePeople,
   syncChrome: syncWorkspaceChrome,
 });

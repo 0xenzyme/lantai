@@ -4020,6 +4020,70 @@ body.timeline-app #app:empty {
   width: 100%;
 }
 
+.lt-timeline-search.is-compare-pick .search-input {
+  padding-right: 54px;
+  border-color: var(--lt-accent, #8b5a2b);
+  box-shadow: 0 0 0 2px rgba(139, 90, 43, 0.16);
+}
+
+.lt-timeline-search.is-compare-pick .search-input::-webkit-search-cancel-button {
+  display: none;
+}
+
+.lt-compare-pick-cancel {
+  position: absolute;
+  top: 50%;
+  right: 6px;
+  transform: translateY(-50%);
+  padding: 4px 8px;
+  border: 1px solid var(--lt-border, #e5ded6);
+  border-radius: 999px;
+  background: var(--lt-paper-warm, #f7f3ec);
+  color: var(--lt-ink-secondary, #5a4f45);
+  font: inherit;
+  font-size: 12px;
+  line-height: 1.2;
+  cursor: pointer;
+}
+
+.lt-compare-pick-cancel:hover {
+  border-color: var(--lt-accent, #8b5a2b);
+  color: var(--lt-accent, #8b5a2b);
+}
+
+.lt-compare-pick-cancel[hidden] {
+  display: none;
+}
+
+.search-compare-banner {
+  padding: 6px 8px;
+  margin-bottom: 4px;
+  border-radius: 6px;
+  background: var(--lt-paper-warm, #f7f3ec);
+  color: var(--lt-ink-secondary, #5a4f45);
+  font-size: 12px;
+  line-height: 1.45;
+}
+
+.search-compare-banner strong {
+  color: var(--lt-ink, #2c2523);
+}
+
+.search-hit-multi {
+  margin-bottom: 4px;
+  border: 1px solid var(--lt-accent, #8b5a2b);
+  background: var(--lt-paper-warm, #f7f3ec);
+}
+
+.search-hit-multi:hover {
+  background: #f2e8da;
+}
+
+.search-hit-multi .search-hit-title {
+  color: var(--lt-accent-hover, #6f441e);
+  font-weight: 600;
+}
+
 .lt-timeline-search .search-input::placeholder {
   color: var(--lt-ink-secondary);
 }
@@ -4984,6 +5048,7 @@ body.timeline-app .lt-timeline-statusbar .hint {
 
   body.timeline-app:not(.timeline-legacy) #card-actions .card-actions {
     display: flex;
+    flex-wrap: wrap;
     gap: 8px;
     margin: 0;
     padding: 12px 20px;
@@ -4992,10 +5057,12 @@ body.timeline-app .lt-timeline-statusbar .hint {
   }
 
   body.timeline-app:not(.timeline-legacy) #card-actions .tool {
-    flex: 1;
+    flex: 1 1 0;
+    white-space: nowrap;
   }
 
   body.timeline-app:not(.timeline-legacy) #card-actions .tool[data-open-detail] {
+    flex: 1 0 100%;
     width: auto;
   }
 
@@ -5243,8 +5310,11 @@ body.timeline-app .lt-timeline-statusbar .hint {
   transform: translateX(-50%);
   z-index: 10;
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  gap: 10px;
+  justify-content: center;
+  max-width: calc(100% - 20px);
+  gap: 6px 8px;
   padding: 6px 14px 6px 12px;
   background: var(--lt-surface, #fff);
   border: 1px solid var(--lt-accent, #8b5a2b);

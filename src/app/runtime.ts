@@ -42,6 +42,8 @@ export interface AppState {
   comparedPersonIds: Set<string>;
   /** 对比时是否展示一度关联人物（默认 false 保持对比目标极简；true 时拉入主人物关系网）。 */
   compareShowRelations: boolean;
+  /** 搜索框是否处于「添加对比人物」拾取模式。 */
+  comparePickMode: boolean;
   hiddenLanes: Set<string>;
   stripOpen: boolean;
   /** 02 同图：人物 / 战事 / 历史事件三个分组的显隐。 */
@@ -135,13 +137,16 @@ export interface TimelineDom {
   laneList: HTMLElement;
   laneChapters: HTMLDetailsElement;
   stripToggle: HTMLButtonElement;
+  searchBox?: HTMLElement | null;
   search: HTMLInputElement;
   searchResults: HTMLElement;
+  btnCancelComparePick?: HTMLButtonElement | null;
   status: HTMLElement;
   exportMenu: HTMLElement;
   topbar: HTMLElement;
   focusPill?: HTMLElement | null;
   focusPillText?: HTMLElement | null;
+  btnAddCompare?: HTMLButtonElement | null;
   btnToggleRelations?: HTMLButtonElement | null;
   btnExitFocus?: HTMLButtonElement | null;
 }
@@ -170,13 +175,16 @@ export function initializeRuntimeDom(root: ParentNode): void {
     laneList: get<HTMLElement>('#lane-list'),
     laneChapters: get<HTMLDetailsElement>('#lane-chapters'),
     stripToggle: get<HTMLButtonElement>('#btn-strip'),
+    searchBox: root.querySelector<HTMLElement>('#timeline-search-box'),
     search: get<HTMLInputElement>('#search'),
     searchResults: get<HTMLElement>('#search-results'),
+    btnCancelComparePick: root.querySelector<HTMLButtonElement>('#btn-cancel-compare-pick'),
     status: get<HTMLElement>('#status'),
     exportMenu: get<HTMLElement>('#export-menu'),
     topbar: get<HTMLElement>('#topbar'),
     focusPill: root.querySelector<HTMLElement>('#focus-pill'),
     focusPillText: root.querySelector<HTMLElement>('#focus-pill-text'),
+    btnAddCompare: root.querySelector<HTMLButtonElement>('#btn-add-compare'),
     btnToggleRelations: root.querySelector<HTMLButtonElement>('#btn-toggle-relations'),
     btnExitFocus: root.querySelector<HTMLButtonElement>('#btn-exit-focus'),
   } satisfies TimelineDom);
@@ -198,8 +206,11 @@ export interface AppHooks {
   resizeChart(): void;
   syncTimelineUrl(mode?: 'push' | 'replace'): void;
   syncFocusPill?(): void;
+  syncSearchCompareUi?(): void;
   toggleFocusMode?(force?: boolean): void;
   toggleComparePerson?(id: string): void;
+  setComparePickMode?(active: boolean, focusInput?: boolean): void;
+  compareMultiplePeople?(ids: string[]): Promise<void>;
   /** 每次绘制后同步工作区 DOM（场景头、朝代高亮、缩放读数）。 */
   syncChrome?(): void;
 }

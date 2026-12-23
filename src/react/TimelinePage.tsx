@@ -53,6 +53,16 @@ export function TimelinePage() {
               autoComplete="off"
               aria-controls="search-results"
             />
+            <button
+              type="button"
+              className="lt-compare-pick-cancel"
+              id="btn-cancel-compare-pick"
+              aria-label="退出添加对比模式"
+              title="退出添加对比模式 (Esc)"
+              hidden
+            >
+              取消
+            </button>
             <div className="search-results" id="search-results" role="group" aria-label="年表搜索结果" hidden />
           </div>
           <details id="lane-chapters" className="lt-timeline-menu" hidden>
@@ -197,6 +207,14 @@ export function TimelinePage() {
                 </svg>
               </span>
               <span className="lt-focus-pill-text" id="focus-pill-text" />
+              <button
+                type="button"
+                className="lt-focus-pill-btn lt-focus-pill-btn-sub"
+                id="btn-add-compare"
+                title="搜索并加入更多人物同屏对比"
+              >
+                + 添加对比
+              </button>
               <button
                 type="button"
                 className="lt-focus-pill-btn lt-focus-pill-btn-sub"

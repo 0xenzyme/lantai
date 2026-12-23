@@ -77,18 +77,40 @@ export function peopleSpan(topic: Topic): [number, number] {
   return [lo, hi];
 }
 
-/** 视野钳制的完整跨度：人物线跟着当前专题，事件线跟着该条目录自己的范围。 */
+/** 视野钳制的完整跨度：人物线跟着当前专题（跨专题对比时覆盖全部对比人物），事件线跟着该条目录自己的范围。 */
 export function fullSpan(): [number, number] {
+  const expandForCompare = (span: [number, number]): [number, number] => {
+    if (state.line !== 'people' || !state.focusMode || !state.comparedPersonIds?.size) return span;
+    let [lo, hi] = span;
+    const ids = [state.selected?.kind === 'person' ? state.selected.id : null, ...state.comparedPersonIds].filter(
+      (id): id is string => Boolean(id),
+    );
+    for (const id of ids) {
+      const person = state.topic?.people.find((item) => item.id === id) ?? state.library.personById.get(id);
+      if (!person) continue;
+      if (hasTimelineDate(person.birth, person.death)) {
+        lo = Math.min(lo, personFrom(person.birth, person.death) - 20);
+        hi = Math.max(hi, personTo(person.birth, person.death) + 20);
+      }
+      for (const point of person.activityPoints ?? []) {
+        lo = Math.min(lo, point.year - 20);
+        hi = Math.max(hi, point.year + 20);
+      }
+    }
+    return [lo, hi];
+  };
   const dynasty = state.dynastyId && state.library.dynasties.find(({ id }) => id === state.dynastyId);
   if (dynasty) {
     if (state.line === 'people' && state.topicId && state.topic && !state.topic.collectionEvents) {
       const [from, to] = peopleSpan(state.topic);
-      return [Math.min(from, dynasty.from), Math.max(to, dynasty.to)];
+      return expandForCompare([Math.min(from, dynasty.from), Math.max(to, dynasty.to)]);
     }
-    return [dynasty.from, dynasty.to];
+    return expandForCompare([dynasty.from, dynasty.to]);
   }
   const line = state.line;
-  if (line === 'people') return state.topic ? peopleSpan(state.topic) : state.library.lines.history.range;
+  if (line === 'people') {
+    return expandForCompare(state.topic ? peopleSpan(state.topic) : state.library.lines.history.range);
+  }
   return state.library.lines[line].range;
 }
 

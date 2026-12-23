@@ -4,6 +4,7 @@
  */
 
 import { cardBio, renderEventCard, renderPersonCard, type CardContext } from './cards';
+import { matchMultiPersonCompare, type MultiCompareMatch } from './compare-query';
 import { ensurePersonBio } from './model';
 import { linkedBiography } from '../site/components';
 import { mountPortraits } from '../site/portrait';
@@ -25,6 +26,8 @@ function cardContext(viewedId?: string): CardContext {
     focusMode: state.focusMode,
     selectedPersonId,
     isCompared: Boolean(viewedId && state.comparedPersonIds?.has(viewedId)),
+    compareCount: state.comparedPersonIds?.size ?? 0,
+    comparePickMode: state.comparePickMode,
   };
 }
 
@@ -214,6 +217,8 @@ export function hideCard(): void {
   state.focusMode = false;
   state.comparedPersonIds?.clear();
   state.compareShowRelations = false;
+  state.comparePickMode = false;
+  getHooks().syncSearchCompareUi?.();
   if (hadFocus) {
     getHooks().rebuildLayout();
     getHooks().syncFocusPill?.();
@@ -235,6 +240,8 @@ export function hideCardSilent(): void {
   state.focusMode = false;
   state.comparedPersonIds?.clear();
   state.compareShowRelations = false;
+  state.comparePickMode = false;
+  getHooks().syncSearchCompareUi?.();
   if (hadFocus) {
     getHooks().rebuildLayout();
     getHooks().syncFocusPill?.();
@@ -345,11 +352,26 @@ export function syncStripToggle(): void {
 
 // ---------- 搜索 ----------
 
-interface SearchHit {
+export interface SearchHit {
   kind: 'person' | 'event';
   id: string;
   title: string;
   meta: string;
+}
+
+function selectedPersonDisplay(): string {
+  if (state.line !== 'people' || state.selected?.kind !== 'person') return '';
+  const id = state.selected.id;
+  const person = state.topic?.people.find((item) => item.id === id) ?? state.library.personById.get(id);
+  return person?.display || person?.name || id;
+}
+
+export function runMultiCompareSearch(query: string): MultiCompareMatch | null {
+  const anchorId =
+    state.comparePickMode && state.line === 'people' && state.selected?.kind === 'person'
+      ? state.selected.id
+      : undefined;
+  return matchMultiPersonCompare(query, state.library.people, state.library.eventSearch, anchorId);
 }
 
 function aliasEventId(query: string): string | undefined {
@@ -400,19 +422,66 @@ export function runSearch(query: string): SearchHit[] {
 }
 
 export function renderSearchResults(query: string): void {
-  const hits = runSearch(query);
-  if (hits.length === 0) {
-    dom.searchResults.hidden = query.trim().length === 0;
-    dom.searchResults.innerHTML =
-      query.trim().length === 0 ? '' : `<div class="search-empty">没有匹配「${esc(query.trim())}」的条目</div>`;
+  const trimmed = query.trim();
+  const canCompare = Boolean(state.line === 'people' && state.selected?.kind === 'person');
+  const pickMode = canCompare && state.comparePickMode;
+  const selectedName = selectedPersonDisplay();
+  const multiMatch = runMultiCompareSearch(query);
+  const rawHits = runSearch(query);
+  const hits = pickMode ? rawHits.filter((hit) => hit.kind === 'person' && hit.id !== state.selected?.id) : rawHits;
+
+  if (trimmed.length === 0) {
+    if (pickMode) {
+      dom.searchResults.innerHTML = `<div class="search-compare-banner">输入另一位人物姓名（如「诸葛亮」），点击或按回车即可与「<strong>${esc(selectedName)}</strong>」同屏对比</div>`;
+      dom.searchResults.hidden = false;
+    } else {
+      dom.searchResults.hidden = true;
+      dom.searchResults.innerHTML = '';
+    }
     return;
   }
-  const canCompare = Boolean(state.line === 'people' && state.selected?.kind === 'person');
-  dom.searchResults.innerHTML = hits
+
+  const bannerHtml = pickMode
+    ? `<div class="search-compare-banner">正在与「<strong>${esc(selectedName)}</strong>」对比 · 点击结果或按回车直接加入</div>`
+    : '';
+
+  const multiHtml = multiMatch
+    ? `<div class="search-hit search-hit-multi">
+      <button type="button" class="search-hit-main" data-action="compare-multi" data-ids="${esc(multiMatch.ids.join(','))}">
+        <span class="search-hit-title">同屏对比：${esc(multiMatch.names.join(' × '))}</span>
+        <span class="search-hit-meta">${multiMatch.ids.length} 人同屏 · 回车对比</span>
+      </button>
+    </div>`
+    : '';
+
+  if (hits.length === 0 && !multiMatch) {
+    dom.searchResults.hidden = false;
+    dom.searchResults.innerHTML = `${bannerHtml}<div class="search-empty">${
+      pickMode
+        ? `没有找到可与「${esc(selectedName)}」对比的人物「${esc(trimmed)}」`
+        : `没有匹配「${esc(trimmed)}」的条目`
+    }</div>`;
+    return;
+  }
+
+  const hitsHtml = hits
     .map((hit) => {
       const isPerson = hit.kind === 'person';
       const isSelected = isPerson && state.selected?.id === hit.id;
       const isCompared = isPerson && Boolean(state.comparedPersonIds?.has(hit.id));
+      if (pickMode) {
+        return `
+    <div class="search-hit" data-kind="${hit.kind}" data-id="${esc(hit.id)}">
+      <button type="button" class="search-hit-main" data-action="toggle-compare" data-id="${esc(hit.id)}">
+        <span class="search-hit-title">${esc(hit.title)}</span>
+        <span class="search-hit-meta">${esc(hit.meta)}</span>
+      </button>
+      <button type="button" class="search-hit-compare ${isCompared ? 'active' : ''}" data-action="toggle-compare" data-id="${esc(hit.id)}" title="${isCompared ? '移除对比' : '加入对比'}">
+        ${isCompared ? '已对比' : '+ 加入对比'}
+      </button>
+    </div>
+  `;
+      }
       const showCompareBtn = canCompare && isPerson && !isSelected;
       return `
     <div class="search-hit" data-kind="${hit.kind}" data-id="${esc(hit.id)}">
@@ -431,6 +500,8 @@ export function renderSearchResults(query: string): void {
   `;
     })
     .join('');
+
+  dom.searchResults.innerHTML = `${bannerHtml}${multiHtml}${hitsHtml}`;
   dom.searchResults.hidden = false;
 }
 

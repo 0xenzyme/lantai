@@ -266,9 +266,26 @@ test('人物卡支持对比操作：非主选中人物提供加入对比与移�
   assert.ok(comparedHtml.includes('✓ 移除对比'));
   assert.ok(comparedHtml.includes('lt-compare-toggle active'));
 
-  // 查看苏轼自身：不显示对比按钮
+  // 查看苏轼自身：不显示 toggle-compare，改为显示发起对比入口
   const selfHtml = renderPersonCard(notComparedCtx, 'su-shi');
   assert.ok(!selfHtml.includes('data-action="toggle-compare"'));
+  assert.ok(selfHtml.includes('data-action="start-compare"'));
+  assert.ok(selfHtml.includes('+ 对比人物'));
+
+  // 已处于对比模式时，主人物卡片提示继续添加对比
+  const hasCompareHtml = renderPersonCard(
+    makeContext({ topic: testTopic, selectedPersonId: 'su-shi', compareCount: 1, comparePickMode: false }),
+    'su-shi',
+  );
+  assert.ok(hasCompareHtml.includes('+ 添加对比'));
+
+  // 正在拾取对比人物时，按钮进入 active 态
+  const pickingHtml = renderPersonCard(
+    makeContext({ topic: testTopic, selectedPersonId: 'su-shi', compareCount: 0, comparePickMode: true }),
+    'su-shi',
+  );
+  assert.ok(pickingHtml.includes('lt-compare-toggle active'));
+  assert.ok(pickingHtml.includes('正在选对比人…'));
 });
 
 test('人物卡支持瘦专题占位与内联传记混合形状', () => {
