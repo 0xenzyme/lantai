@@ -6,31 +6,36 @@ import { fmtYear } from '../app/util';
 import {
   loadCollectionIndex,
   loadConceptIndex,
+  loadEraIndex,
   loadPathIndex,
   loadPlaceIndex,
   loadReignTitles,
   loadTimelineEventIndex,
   loadTimelinePeopleIndex,
+  loadWorkIndex,
 } from '../loader';
+import { WORK_KIND_NAMES } from '../site/collection';
 import { CONCEPT_CATEGORY_NAMES } from '../site/concepts';
 import { openEntity, openSiteUrl } from '../site/context';
 import { searchScore } from '../site/discovery-state';
-import { formatLifeRange } from '../site/format';
+import { formatLifeRange, formatYear } from '../site/format';
 import { PLACE_KIND_NAMES } from '../site/places';
 import { parseTimeQuery } from '../site/synchronicity';
 import type {
   CollectionSummary,
   ConceptSummary,
+  EraSummary,
   PlaceSummary,
   ReadingPathSummary,
   ReignTitle,
   TimelineEventRecord,
   TimelinePersonRecord,
+  WorkSearchRecord,
 } from '../types';
 
-type QuickHitKind = 'person' | 'event' | 'collection' | 'place' | 'concept' | 'path';
+type QuickHitKind = 'person' | 'event' | 'collection' | 'era' | 'place' | 'concept' | 'work' | 'path';
 
-interface QuickHit {
+export interface QuickHit {
   kind: QuickHitKind;
   id: string;
   title: string;
@@ -46,15 +51,25 @@ interface QuickYearHit {
 
 type QuickRow = QuickHit | QuickYearHit | 'site';
 
-interface QuickIndex {
+export interface QuickIndex {
   incomplete: boolean;
   people: TimelinePersonRecord[];
   events: TimelineEventRecord[];
   reignTitles: ReignTitle[];
   collections: CollectionSummary[];
+  /** 断代索引只有二十来条，随瘦索引同批到位。 */
+  eras: EraSummary[];
   places: PlaceSummary[];
   concepts: ConceptSummary[];
   paths: ReadingPathSummary[];
+  /** 作品索引近 350KB，晚于瘦索引单独一批到位；未到位前是空表。 */
+  works: WorkSearchRecord[];
+}
+
+export interface QuickWorks {
+  works: WorkSearchRecord[];
+  /** 作品索引没取到；界面按「部分条目暂时无法查找」提示，不当作没有这部作品。 */
+  failed: boolean;
 }
 
 const MAX_PEOPLE_HITS = 4;
@@ -63,6 +78,8 @@ const MAX_ENTITY_HITS = 3;
 
 /** 瘦索引全站共用一份，首次唤起后缓存在模块里；单项失败按空表降级，不阻断其余实体搜索。 */
 let indexPromise: Promise<QuickIndex> | null = null;
+/** 作品索引单独一批：它一份就顶得上其余索引的三成，不该拖慢人物、事件这些最常用的结果。 */
+let worksPromise: Promise<QuickWorks> | null = null;
 
 function loadIndex(): Promise<QuickIndex> {
   if (indexPromise) return indexPromise;
@@ -79,11 +96,30 @@ function loadIndex(): Promise<QuickIndex> {
     loadPlaceIndex('/data/places.json').catch(unavailable),
     loadConceptIndex('/data/concepts.json').catch(unavailable),
     loadPathIndex('/data/paths.json').catch(unavailable),
-  ]).then(([people, events, reignTitles, collections, places, concepts, paths]) => {
+    loadEraIndex('/data/eras.json').catch(unavailable),
+  ]).then(([people, events, reignTitles, collections, places, concepts, paths, eras]) => {
     if (incomplete) indexPromise = null;
-    return { people, events, reignTitles, collections, places, concepts, paths, incomplete };
+    return { incomplete, people, events, reignTitles, collections, eras, places, concepts, paths, works: [] };
   });
   return indexPromise;
+}
+
+function loadWorks(): Promise<QuickWorks> {
+  if (worksPromise) return worksPromise;
+  worksPromise = loadWorkIndex('/data/works.json').then(
+    (works) => ({ works, failed: false }),
+    () => {
+      // 失败不缓存，下次唤起重新取。
+      worksPromise = null;
+      return { works: [], failed: true };
+    },
+  );
+  return worksPromise;
+}
+
+interface ScoredHit {
+  score: number;
+  hit: QuickHit;
 }
 
 function topMatches<T>(
@@ -91,18 +127,27 @@ function topMatches<T>(
   limit: number,
   score: (record: T) => number,
   toHit: (record: T) => QuickHit,
-): QuickHit[] {
-  const scored: Array<{ score: number; hit: QuickHit }> = [];
+): ScoredHit[] {
+  const scored: ScoredHit[] = [];
   for (const record of records) {
     const value = score(record);
     if (value < 0) continue;
     scored.push({ score: value, hit: toHit(record) });
   }
   scored.sort((left, right) => left.score - right.score);
-  return scored.slice(0, limit).map((item) => item.hit);
+  return scored.slice(0, limit);
 }
 
-function searchHits(query: string, index: QuickIndex): QuickHit[] {
+/** 各类结果按全站搜索页的类目顺序排列；精确匹配（如输入「唐」命中的断代）提到最前，其余不动。 */
+function orderHits(groups: readonly ScoredHit[][]): QuickHit[] {
+  const exact = (item: ScoredHit): number => Number(item.score > 0);
+  return groups
+    .flat()
+    .sort((left, right) => exact(left) - exact(right))
+    .map((item) => item.hit);
+}
+
+export function searchHits(query: string, index: QuickIndex): QuickHit[] {
   const needle = query.trim();
   if (needle.length === 0) return [];
   const people = topMatches(
@@ -138,6 +183,17 @@ function searchHits(query: string, index: QuickIndex): QuickHit[] {
       meta: `群像 · ${record.memberCount} 位人物`,
     }),
   );
+  const eras = topMatches(
+    index.eras,
+    MAX_ENTITY_HITS,
+    (record) => searchScore(needle, [record.name, ...(record.aliases ?? [])], []),
+    (record) => ({
+      kind: 'era',
+      id: record.id,
+      title: record.name,
+      meta: `断代 · ${formatYear(record.from, 'exact', false)}—${formatYear(record.to)}`,
+    }),
+  );
   const places = topMatches(
     index.places,
     MAX_ENTITY_HITS,
@@ -165,6 +221,18 @@ function searchHits(query: string, index: QuickIndex): QuickHit[] {
       meta: `制度 · ${CONCEPT_CATEGORY_NAMES[record.category]}`,
     }),
   );
+  const works = topMatches(
+    index.works,
+    MAX_ENTITY_HITS,
+    // 只认作品名与作者；导读正文里的提及交给全站搜索，免得短词把结果冲淡。
+    (record) => searchScore(needle, [record.title], [record.authorName]),
+    (record) => ({
+      kind: 'work',
+      id: record.id,
+      title: record.title,
+      meta: `${record.kind ? (WORK_KIND_NAMES[record.kind] ?? '作品') : '作品'} · ${record.authorName}`,
+    }),
+  );
   const paths = topMatches(
     index.paths,
     MAX_ENTITY_HITS,
@@ -176,7 +244,48 @@ function searchHits(query: string, index: QuickIndex): QuickHit[] {
       meta: `导读 · ${record.stepCount} 步`,
     }),
   );
-  return [...people, ...events, ...collections, ...places, ...concepts, ...paths];
+  return orderHits([people, events, collections, eras, places, concepts, works, paths]);
+}
+
+export type QuickHitTarget = { entity: 'person' | 'event'; id: string } | { url: string };
+
+/**
+ * 作品没有独立页面：有开着作品视图的群像，就去那里的作品导读；
+ * 否则去作者列传；作者也不在轴上时交给全站搜索的作品页签。
+ */
+function workHitTarget(work: WorkSearchRecord | undefined, index: QuickIndex): QuickHitTarget {
+  const guide = work?.collectionIds
+    .map((id) => index.collections.find((collection) => collection.id === id))
+    .find((collection) => collection?.views?.includes('works'));
+  if (guide) return { url: `/collections/${encodeURIComponent(guide.id)}?tab=works` };
+  if (work && index.people.some((person) => person.id === work.authorId)) {
+    return { entity: 'person', id: work.authorId };
+  }
+  return { url: `/search?q=${encodeURIComponent(work?.title ?? '')}&type=work` };
+}
+
+export function hitTarget(row: QuickHit, index: QuickIndex): QuickHitTarget {
+  if (row.kind === 'work')
+    return workHitTarget(
+      index.works.find((work) => work.id === row.id),
+      index,
+    );
+  if (row.kind === 'person' || row.kind === 'event') return { entity: row.kind, id: row.id };
+  const base = {
+    collection: '/collections',
+    era: '/eras',
+    place: '/places',
+    concept: '/concepts',
+    path: '/paths',
+  }[row.kind];
+  return { url: `${base}/${encodeURIComponent(row.id)}` };
+}
+
+/** ↑↓ 在结果行间移动，到头即停；后加的断代、作品行与人物行一视同仁。 */
+export function nextSelectedIndex(key: string, selected: number, count: number): number {
+  if (key === 'ArrowDown' && count > 0) return Math.min(selected + 1, count - 1);
+  if (key === 'ArrowUp') return Math.max(selected - 1, 0);
+  return selected;
 }
 
 /**
@@ -189,8 +298,12 @@ export function QuickSearch() {
   const inputRef = useRef<HTMLInputElement>(null);
   const [open, setOpen] = useState(false);
   const [query, setQuery] = useState('');
-  const [index, setIndex] = useState<QuickIndex | null>(null);
+  const [core, setCore] = useState<QuickIndex | null>(null);
+  const [works, setWorks] = useState<QuickWorks | null>(null);
   const [selected, setSelected] = useState(0);
+  // 瘦索引与作品索引各到各的：作品未到位时照常出人物、事件等结果。
+  const index = useMemo<QuickIndex | null>(() => (core ? { ...core, works: works?.works ?? [] } : null), [core, works]);
+  const incomplete = Boolean(core?.incomplete || works?.failed);
   const hits = useMemo(() => (index ? searchHits(query, index) : []), [query, index]);
   const yearHits = useMemo<QuickYearHit[]>(
     () =>
@@ -205,6 +318,9 @@ export function QuickSearch() {
   const needle = query.trim();
   const rows: QuickRow[] = needle.length > 0 ? [...yearHits, ...hits, 'site'] : [];
   const activeIndex = rows.length > 0 ? Math.min(selected, rows.length - 1) : 0;
+  const noHits = needle.length > 0 && index !== null && !incomplete && hits.length === 0 && yearHits.length === 0;
+  // 作品索引未到位时还不能下「没有匹配」的结论。
+  const searching = needle.length > 0 && (index === null || (noHits && works === null));
 
   useEffect(() => {
     const onKey = (event: KeyboardEvent): void => {
@@ -228,7 +344,8 @@ export function QuickSearch() {
     if (open) {
       if (!dialog.open) dialog.showModal();
       trackEvent('search-open');
-      void loadIndex().then(setIndex);
+      void loadIndex().then(setCore);
+      void loadWorks().then(setWorks);
       inputRef.current?.focus();
       inputRef.current?.select();
     } else {
@@ -250,18 +367,10 @@ export function QuickSearch() {
       openSiteUrl(`/search?q=${encodeURIComponent(needle)}`);
     } else if (row.kind === 'year') {
       openSiteUrl(`/year/${row.year}`);
-    } else if (row.kind === 'person' || row.kind === 'event') {
-      openEntity(row.kind, row.id);
-    } else {
-      const routeBase =
-        row.kind === 'collection'
-          ? '/collections'
-          : row.kind === 'place'
-            ? '/places'
-            : row.kind === 'concept'
-              ? '/concepts'
-              : '/paths';
-      openSiteUrl(`${routeBase}/${encodeURIComponent(row.id)}`);
+    } else if (index) {
+      const target = hitTarget(row, index);
+      if ('url' in target) openSiteUrl(target.url);
+      else openEntity(target.entity, target.id);
     }
     setOpen(false);
   };
@@ -289,10 +398,10 @@ export function QuickSearch() {
         if (event.target !== inputRef.current) return;
         if (event.key === 'ArrowDown' && rows.length) {
           event.preventDefault();
-          setSelected((value) => Math.min(value + 1, rows.length - 1));
+          setSelected((value) => nextSelectedIndex(event.key, value, rows.length));
         } else if (event.key === 'ArrowUp') {
           event.preventDefault();
-          setSelected((value) => Math.max(value - 1, 0));
+          setSelected((value) => nextSelectedIndex(event.key, value, rows.length));
         } else if (event.key === 'Enter' && rows[activeIndex]) {
           event.preventDefault();
           run(rows[activeIndex]);
@@ -312,7 +421,7 @@ export function QuickSearch() {
           type="search"
           value={query}
           placeholder="查找人名、事件、地名或年份"
-          aria-label="查找人物、纪事、年份/年号、群像、地名、制度或导读"
+          aria-label="查找人物、纪事、年份/年号、群像、断代、地名、制度、作品或导读"
           onChange={(event) => {
             setQuery(event.target.value);
             setSelected(0);
@@ -357,17 +466,17 @@ export function QuickSearch() {
           );
         })}
       </ul>
-      {needle.length > 0 && index === null && (
+      {searching && (
         <p role="status" className="lt-quick-search-empty">
           正在查找…
         </p>
       )}
-      {needle.length > 0 && index !== null && !index.incomplete && hits.length === 0 && yearHits.length === 0 && (
+      {noHits && works !== null && (
         <p role="status" className="lt-quick-search-empty">
           没有直接匹配的条目，可在全站搜索相关内容。
         </p>
       )}
-      {index?.incomplete && (
+      {incomplete && (
         <p className="lt-quick-search-empty" role="status">
           部分条目暂时无法查找。可使用全站搜索，或稍后重新打开。
         </p>

@@ -1,5 +1,8 @@
 import {
+  COMPARE_PRESET_PEOPLE_MAX,
+  COMPARE_PRESET_PEOPLE_MIN,
   CONTRACT_VERSION,
+  HOME_PATHS_MAX,
   type Catalog,
   type CollectionDetail,
   type CollectionMember,
@@ -1423,8 +1426,8 @@ export function validateCatalog(catalog: Catalog): string[] {
 
   const homePaths = catalog.homePaths;
   if (homePaths !== undefined) {
-    if (!Array.isArray(homePaths) || homePaths.length > 4) {
-      problems.push('homePaths 应为最多 4 条的导读数组');
+    if (!Array.isArray(homePaths) || homePaths.length > HOME_PATHS_MAX) {
+      problems.push(`homePaths 应为最多 ${HOME_PATHS_MAX} 条的导读数组`);
     } else {
       const seenPathIds = new Set<string>();
       for (const item of homePaths) {
@@ -1437,6 +1440,56 @@ export function validateCatalog(catalog: Catalog): string[] {
         else if (seenPathIds.has(item.id)) problems.push(`${tag} id 重复`);
         else seenPathIds.add(item.id);
         problems.push(...validatePathSummaryItem(item, tag));
+      }
+    }
+  }
+
+  const comparePresets = catalog.comparePresets;
+  if (comparePresets !== undefined) {
+    if (!Array.isArray(comparePresets)) {
+      problems.push('comparePresets 不是数组');
+    } else {
+      const seenPresetIds = new Set<string>();
+      for (const preset of comparePresets) {
+        const tag = `comparePresets ${preset?.id ?? '(空)'}`;
+        if (typeof preset?.id !== 'string' || preset.id.trim() === '') problems.push(`${tag} 缺少 id`);
+        else if (seenPresetIds.has(preset.id)) problems.push(`${tag} id 重复`);
+        else seenPresetIds.add(preset.id);
+        if (typeof preset?.title !== 'string' || preset.title.trim() === '') problems.push(`${tag} 缺少 title`);
+        if (typeof preset?.subtitle !== 'string' || preset.subtitle.trim() === '') {
+          problems.push(`${tag} 缺少 subtitle`);
+        }
+        if (
+          !Array.isArray(preset?.people) ||
+          preset.people.length < COMPARE_PRESET_PEOPLE_MIN ||
+          preset.people.length > COMPARE_PRESET_PEOPLE_MAX
+        ) {
+          problems.push(`${tag} 应为 ${COMPARE_PRESET_PEOPLE_MIN}–${COMPARE_PRESET_PEOPLE_MAX} 个人物的数组`);
+        } else {
+          const seenPeople = new Set<string>();
+          for (const id of preset.people) {
+            if (typeof id !== 'string' || id.trim() === '') problems.push(`${tag} 的人物编号无效`);
+            else if (seenPeople.has(id)) problems.push(`${tag} 人物重复：${id}`);
+            else seenPeople.add(id);
+          }
+        }
+      }
+    }
+  }
+
+  const yearSlices = catalog.yearSlices;
+  if (yearSlices !== undefined) {
+    if (!Array.isArray(yearSlices)) {
+      problems.push('yearSlices 不是数组');
+    } else {
+      const seenYears = new Set<number>();
+      for (const slice of yearSlices) {
+        const tag = `yearSlices ${slice?.year ?? '(空)'}`;
+        if (!Number.isInteger(slice?.year) || slice.year === 0) problems.push(`${tag} year 无效（不能是公元 0 年）`);
+        else if (seenYears.has(slice.year)) problems.push(`${tag} 年份重复`);
+        else seenYears.add(slice.year);
+        if (typeof slice?.title !== 'string' || slice.title.trim() === '') problems.push(`${tag} 缺少 title`);
+        if (typeof slice?.note !== 'string' || slice.note.trim() === '') problems.push(`${tag} 缺少 note`);
       }
     }
   }

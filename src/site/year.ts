@@ -1,4 +1,4 @@
-import type { EventRecord } from '../types';
+import type { EventRecord, YearSlice } from '../types';
 import { pageBanner } from './banner';
 import { credibilityBadge, entityLink, eventSummary, lifeDates, sectionHeading } from './components';
 import { categoryName, polityName, type SiteLibrary } from './data';
@@ -19,13 +19,11 @@ import {
   type YearSnapshot,
 } from './synchronicity';
 
-interface CuratedYearSlice {
-  year: number;
-  title: string;
-  note: string;
-}
-
-const CURATED_YEAR_SLICES: readonly CuratedYearSlice[] = [
+/**
+ * 迁移前的精选切片，只在目录缺 yearSlices 字段（旧版 index.json）时兜底。
+ * 正本是 pipeline/editorial/year-slices.json，改切片只改那份文件，不必同步这里。
+ */
+const LEGACY_YEAR_SLICES: readonly YearSlice[] = [
   { year: -221, title: '秦统一六国', note: '嬴政称始皇帝，分天下为三十六郡，书同文、车同轨。' },
   { year: 208, title: '赤壁之战', note: '曹操南下荆州，孙刘联军于赤壁拒曹，三国格局渐成。' },
   { year: 627, title: '贞观之治发端', note: '唐太宗李世民即位改元，贞观之治由此发端。' },
@@ -35,6 +33,11 @@ const CURATED_YEAR_SLICES: readonly CuratedYearSlice[] = [
   { year: 1368, title: '明代建立', note: '朱元璋于应天府即帝位建元洪武，徐达北伐攻克大都。' },
   { year: 1840, title: '鸦片战争', note: '林则徐虎门销烟后战事起，中国近代史由此转折。' },
 ];
+
+/** 目录带 yearSlices 就以它为准（空数组也算策展结果）；只有字段缺失才退回内置清单。 */
+export function yearSlicesOf(library: SiteLibrary): readonly YearSlice[] {
+  return library.catalog?.yearSlices ?? LEGACY_YEAR_SLICES;
+}
 
 /** 跳转表单；带上收录范围，超出范围的输入在提交时就地提示，不进空白切片。 */
 function yearJumpForm(initialValue = '', range?: { from: number; to: number }): string {
@@ -74,7 +77,7 @@ function yearEventGroup(phase: 'started' | 'ongoing', events: EventRecord[]): st
 }
 
 /** 精选切片一年一行：年份与年号、事件与一句说明、当年规模；年号由词表推出，不再写进标题。 */
-function curatedSliceRow(slice: CuratedYearSlice, library: SiteLibrary): string {
+function curatedSliceRow(slice: YearSlice, library: SiteLibrary): string {
   const snapshot = buildYearSnapshot(slice.year, library);
   const eventCount = snapshot.started.length + snapshot.ongoing.length;
   const reign = snapshot.reigns
@@ -193,7 +196,9 @@ export function yearDirectoryPage(library: SiteLibrary): string {
     })}
     <section class="lt-section lt-year-curated" aria-labelledby="year-curated-title">
       ${sectionHeading('精选切片', { id: 'year-curated-title' })}
-      <ol class="lt-year-slice-list">${CURATED_YEAR_SLICES.map((slice) => curatedSliceRow(slice, library)).join('')}</ol>
+      <ol class="lt-year-slice-list">${yearSlicesOf(library)
+        .map((slice) => curatedSliceRow(slice, library))
+        .join('')}</ol>
     </section>
     <section class="lt-section lt-year-index" aria-labelledby="year-index-title">
       ${sectionHeading('大事年', {

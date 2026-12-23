@@ -1,5 +1,11 @@
 export const CONTRACT_VERSION = 1;
 
+/** 首页问题导读的条数上限；home.json 的 paths 与目录里的 homePaths 都以它为准。 */
+export const HOME_PATHS_MAX = 8;
+/** 一组对比预设的人数区间：少于两人不成对比。 */
+export const COMPARE_PRESET_PEOPLE_MIN = 2;
+export const COMPARE_PRESET_PEOPLE_MAX = 4;
+
 export type Accuracy = 'exact' | 'approx' | 'disputed' | 'unknown';
 
 export type Gender = 'female' | 'male' | 'unknown';
@@ -322,6 +328,24 @@ export interface HomeEditorial {
   collections: string[];
   /** schema 要求正式配置提供；旧版运行时目录允许缺省以便安全降级。 */
   events?: string[];
+  /** 首页问题导读，按展示顺序；缺省时按导读推荐序（featuredOrder）取前 HOME_PATHS_MAX 篇。 */
+  paths?: string[];
+}
+
+/** 「自由对比台」的一组预设；正本是 pipeline/editorial/compare-presets.json。 */
+export interface ComparePreset {
+  id: string;
+  title: string;
+  subtitle: string;
+  people: string[];
+}
+
+/** 「那一年」的一页精选切片；正本是 pipeline/editorial/year-slices.json。 */
+export interface YearSlice {
+  /** 非零公元年，必须命中库内事件。 */
+  year: number;
+  title: string;
+  note: string;
 }
 
 export interface CollectionSummary extends LinkedProse {
@@ -555,8 +579,14 @@ export interface Catalog {
   editorial?: HomeEditorial;
   /** 首页纪事的完整事件记录（编译期解析 editorial.events，按展示顺序排列），首页因此无需下载两条事件线。 */
   homeEvents?: EventRecord[];
-  /** 首页精选问题导读切片（编译期嵌入精简摘要，至多 4 条），避免首页额外请求 paths.json。 */
+  /** 首页精选问题导读切片（编译期嵌入精简摘要，至多 HOME_PATHS_MAX 条），避免首页额外请求 paths.json。 */
   homePaths?: ReadingPathSummary[];
+  /**
+   * 对比台预设与「那一年」精选切片，编译期自 pipeline/editorial/ 带入，两页只读 index.json。
+   * 旧版目录可缺省，页面用迁移前的内置清单兜底。
+   */
+  comparePresets?: ComparePreset[];
+  yearSlices?: YearSlice[];
 }
 
 export interface TopicFilters {

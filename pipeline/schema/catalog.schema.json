@@ -69,7 +69,7 @@
     },
     "homePaths": {
       "type": "array",
-      "maxItems": 4,
+      "maxItems": 8,
       "items": {
         "type": "object",
         "additionalProperties": false,
@@ -92,7 +92,40 @@
       "required": ["dynasties", "collections"],
       "properties": {
         "dynasties": { "type": "array", "maxItems": 5, "items": { "type": "string", "minLength": 1 } },
-        "collections": { "type": "array", "items": { "type": "string", "minLength": 1 } }
+        "collections": { "type": "array", "items": { "type": "string", "minLength": 1 } },
+        "paths": { "type": "array", "maxItems": 8, "items": { "type": "string", "minLength": 1 } }
+      }
+    },
+    "comparePresets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "title", "subtitle", "people"],
+        "properties": {
+          "id": { "type": "string", "minLength": 1 },
+          "title": { "type": "string", "minLength": 1 },
+          "subtitle": { "type": "string", "minLength": 1 },
+          "people": {
+            "type": "array",
+            "minItems": 2,
+            "maxItems": 4,
+            "items": { "type": "string", "minLength": 1 }
+          }
+        }
+      }
+    },
+    "yearSlices": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["year", "title", "note"],
+        "properties": {
+          "year": { "type": "integer" },
+          "title": { "type": "string", "minLength": 1 },
+          "note": { "type": "string", "minLength": 1 }
+        }
       }
     }
   },

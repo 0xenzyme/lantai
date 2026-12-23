@@ -4,7 +4,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 import { bioLinkProblems, memberGroupReferenceProblems } from '../src/contract';
-import type { Catalog, Topic } from '../src/types';
+import { FAMILY_COLLECTION_TAG, type Catalog, type CollectionView, type PlaceRecord, type Topic } from '../src/types';
 import { dynastyHits } from './compile';
 import type {
   CandidateEntry,
@@ -12,6 +12,7 @@ import type {
   DynastyTerm,
   LintMessage,
   PipelineData,
+  RegistryCollection,
   RegistryEvent,
   RegistryPerson,
   SourceRef,
@@ -1553,6 +1554,508 @@ export function resolveCollectionRelationKey(
   const reverse = [ref.target, ref.source, ref.type].join('\0');
   const other = relations.get(reverse);
   return other && !other.directed ? reverse : undefined;
+}
+
+// ---------------------------------------------------------------------------
+// Q3 群像视图质量门禁。口径见 docs/内容规划.md 第三节 Q3。
+// ---------------------------------------------------------------------------
+
+/**
+ * 视图门禁的档位。Phase 0 以警告态上线，不影响 collections:check 的退出码；Phase 1 收官改成 true，
+ * collections:check 即整体切为错误态。
+ *
+ * 门禁只由 collections:check 调用，不并入 lintCollections：人物、事件准入走 lintPipeline，并对 warning 做基线差分，
+ * 人物批次给成员补上作品或关系后会带出群像侧的新 warning，而群像文件不在那些批次的文件域里。
+ */
+export const COLLECTION_VIEW_GATES_STRICT = false;
+
+/** 占比一律用整数相乘比较，避免浮点边界。 */
+export const COLLECTION_VIEW_GATE_THRESHOLDS = {
+  /** 关系图多于 SPARSE_RELATIONS（8 条）才默认图态，所以 9 条起必须声明 relations 视图。 */
+  relationsGraphEdges: 9,
+  groupMinMembers: 10,
+  worksMinAuthors: 3,
+  worksMinWorks: 3,
+  featuredFullMembers: 5,
+  featuredFullCount: 3,
+} as const;
+
+/** 清单与统计里的固定顺序：先视图，再字段。 */
+export const COLLECTION_VIEW_GATE_CODES = [
+  'RELATIONS_INCOMPLETE',
+  'RELATIONS_VIEW_MISSING',
+  'WORKS_BELOW_THRESHOLD',
+  'WORKS_VIEW_MISSING',
+  'GROUPS_MISSING',
+  'GROUPS_ORDER_SPLIT',
+  'GROUPS_COVERAGE',
+  'ROUTE_MISSING_COORDS',
+  'FEATURED_MISSING',
+  'PATH_MISSING',
+  'EVENTS_VIEW_MISSING',
+  'EVENTS_SINGLE',
+] as const;
+
+export type CollectionViewGateCode = (typeof COLLECTION_VIEW_GATE_CODES)[number];
+
+export const COLLECTION_VIEW_GATE_LABELS: Record<CollectionViewGateCode, string> = {
+  RELATIONS_INCOMPLETE: 'relations 引用不完备',
+  RELATIONS_VIEW_MISSING: '≥ 9 条关系未开 relations 视图',
+  WORKS_BELOW_THRESHOLD: 'works 未达准入线',
+  WORKS_VIEW_MISSING: 'works 达标而漏开',
+  GROUPS_MISSING: '≥ 10 人未分组',
+  GROUPS_ORDER_SPLIT: '分组 order 不连续',
+  GROUPS_COVERAGE: '世家的分组覆盖率不足 2/3',
+  ROUTE_MISSING_COORDS: 'route 节点缺坐标',
+  FEATURED_MISSING: '缺 featuredMembers',
+  PATH_MISSING: '缺 path',
+  EVENTS_VIEW_MISSING: '有纪事未开 events 视图',
+  EVENTS_SINGLE: 'events 仅 1 条纪事',
+};
+
+export interface CollectionViewGateProblem {
+  code: CollectionViewGateCode;
+  message: string;
+}
+
+export interface CollectionRelationEdgeRef {
+  source: string;
+  target: string;
+  type: string;
+}
+
+export interface CollectionUnattachedEvent {
+  id: string;
+  name: string;
+  year: number;
+  /** 群像成员或关联人物里的参与者 */
+  personIds: string[];
+}
+
+/** 一组已发布群像的视图事实。门禁告警与 collections:gaps 的缺口清单都从这里出，两边不会对不上。 */
+export interface CollectionViewAudit {
+  id: string;
+  path: string;
+  name: string;
+  /** tags 含「世家大族」 */
+  family: boolean;
+  memberCount: number;
+  relatedCount: number;
+  views: CollectionView[];
+  relations: {
+    declared: boolean;
+    /** 两端都落在成员与关联人物之内的已核验边 */
+    verified: number;
+    /** 其中已被 relations 引用并能解析的边 */
+    cited: number;
+    missing: CollectionRelationEdgeRef[];
+  };
+  works: {
+    declared: boolean;
+    authors: number;
+    total: number;
+    /** 有作品成员占正式成员的比例 */
+    authorShare: number;
+    /** 有作品成员 ≥ 3 人、作品 ≥ 3 件、占比 ≥ 30%，三条同时满足 */
+    meetsThreshold: boolean;
+    /** 作者占比 ≥ 50%，是优质线而不是准入线 */
+    meetsQualityLine: boolean;
+  };
+  groups: {
+    defined: number;
+    grouped: number;
+    coverage: number;
+    /** 成员的阅读顺序被别的组或未分组成员隔开的分组 */
+    split: string[];
+  };
+  route: {
+    declared: boolean;
+    steps: number;
+    /** placeId 缺失或解析不到坐标的节点数 */
+    missingCoords: number;
+  };
+  featured: number;
+  paths: number;
+  events: {
+    declared: boolean;
+    attached: number;
+    /** 成员或关联人物参与过、群像尚未挂接的已发布纪事 */
+    unattached: CollectionUnattachedEvent[];
+  };
+  problems: CollectionViewGateProblem[];
+}
+
+/** 与前端 memberRoster 同一口径：按阅读顺序逐段渲染，同一个组再次出现就会重复标题。 */
+function splitMemberGroups(members: RegistryCollection['members']): string[] {
+  const seen = new Set<string>();
+  const split = new Set<string>();
+  let current: string | undefined;
+  for (const member of [...members].sort((left, right) => left.order - right.order)) {
+    if (member.groupId === current) continue;
+    current = member.groupId;
+    if (current === undefined) continue;
+    if (seen.has(current)) split.add(current);
+    seen.add(current);
+  }
+  return [...split];
+}
+
+function formatEdge(edge: CollectionRelationEdgeRef): string {
+  return `${edge.source}→${edge.target}/${edge.type}`;
+}
+
+/** 形如「2/10 人（20.0%）」。 */
+function shareText(numerator: number, denominator: number): string {
+  return `${numerator}/${denominator} 人（${((numerator / denominator) * 100).toFixed(1)}%）`;
+}
+
+function auditCollectionViews(
+  collection: RegistryCollection,
+  path: string,
+  people: ReadonlyMap<string, RegistryPerson>,
+  merged: RelationMerge[],
+  relationByKey: ReadonlyMap<string, RelationMerge>,
+  placeById: ReadonlyMap<string, PlaceRecord>,
+  eventsByPerson: ReadonlyMap<string, number[]>,
+  orderedEvents: RegistryEvent[],
+): CollectionViewAudit {
+  const thresholds = COLLECTION_VIEW_GATE_THRESHOLDS;
+  const views = collection.views;
+  const has = (view: CollectionView) => views.includes(view);
+  const members = collection.members;
+  const memberIds = new Set(members.map((member) => member.id));
+  const peopleIds = new Set([...memberIds, ...(collection.relatedPeople ?? []).map((item) => item.id)]);
+  const family = collection.tags?.includes(FAMILY_COLLECTION_TAG) ?? false;
+
+  const verified = merged.filter((relation) => peopleIds.has(relation.source) && peopleIds.has(relation.target));
+  const citedKeys = new Set(
+    (collection.relations ?? []).map((ref) => resolveCollectionRelationKey(relationByKey, ref)),
+  );
+  // 对外只给 source / target / type，与群像 relations 的写法一致，可以直接抄进文件。
+  const missing = verified
+    .filter((relation) => !citedKeys.has(relation.key))
+    .map(({ source, target, type }) => ({ source, target, type }));
+
+  let authors = 0;
+  let worksTotal = 0;
+  for (const member of members) {
+    const count = (people.get(member.id)?.works ?? []).length;
+    if (count > 0) authors += 1;
+    worksTotal += count;
+  }
+  const worksMeetsThreshold =
+    authors >= thresholds.worksMinAuthors &&
+    worksTotal >= thresholds.worksMinWorks &&
+    authors * 10 >= members.length * 3;
+  const worksMeetsQualityLine = authors * 2 >= members.length;
+
+  const groups = Array.isArray(collection.memberGroups) ? collection.memberGroups : [];
+  const grouped = members.filter((member) => member.groupId !== undefined).length;
+  const split = splitMemberGroups(members);
+
+  // 与前端 projectRouteNodes 同一口径：placeId 要能解析到两个数的坐标才算有坐标。
+  const hasCoords = (placeId: string | undefined): boolean => {
+    const coords = placeId ? placeById.get(placeId)?.coords : undefined;
+    return Array.isArray(coords) && coords.length === 2;
+  };
+  const routeSteps = Array.isArray(collection.route) ? collection.route : [];
+  const coordless = routeSteps.filter((step) => !hasCoords(step.placeId));
+
+  const featured = members.filter((member) => member.featured).length;
+  const paths = Array.isArray(collection.path) ? collection.path.length : 0;
+
+  const attachedIds = new Set(collection.events ?? []);
+  const unattachedByEvent = new Map<number, string[]>();
+  for (const personId of peopleIds) {
+    for (const index of eventsByPerson.get(personId) ?? []) {
+      if (attachedIds.has(orderedEvents[index].id)) continue;
+      const list = unattachedByEvent.get(index);
+      if (list) list.push(personId);
+      else unattachedByEvent.set(index, [personId]);
+    }
+  }
+  // orderedEvents 已按年份、id 排好，按事件下标回排即得纪年时间序。
+  const unattached = [...unattachedByEvent.entries()]
+    .sort(([left], [right]) => left - right)
+    .map(([index, personIds]) => {
+      const event = orderedEvents[index];
+      return { id: event.id, name: event.name, year: event.year, personIds };
+    });
+
+  const problems: CollectionViewGateProblem[] = [];
+  const add = (code: CollectionViewGateCode, message: string): void => {
+    problems.push({ code, message });
+  };
+
+  if (missing.length > 0) {
+    const preview = missing.slice(0, 12).map(formatEdge).join('、');
+    add(
+      'RELATIONS_INCOMPLETE',
+      `成员与关联人物之间已核验关系 ${verified.length} 条，relations 只引用 ${verified.length - missing.length} 条，漏 ${missing.length} 条：${preview}${
+        missing.length > 12 ? ' 等' : ''
+      }；逐条清单见 npm run collections:gaps -- --audit`,
+    );
+  }
+  if (!has('relations') && verified.length >= thresholds.relationsGraphEdges) {
+    add('RELATIONS_VIEW_MISSING', `成员与关联人物之间已有 ${verified.length} 条已核验关系，未声明 relations 视图`);
+  }
+
+  if (has('works') && !worksMeetsThreshold) {
+    add(
+      'WORKS_BELOW_THRESHOLD',
+      `声明了 works 视图但未达准入线（有作品成员 ≥ ${thresholds.worksMinAuthors} 人、作品 ≥ ${thresholds.worksMinWorks} 件、占比 ≥ 30%）：有作品成员 ${shareText(authors, members.length)}，作品 ${worksTotal} 件`,
+    );
+  }
+  if (!has('works') && worksMeetsThreshold && worksMeetsQualityLine) {
+    add(
+      'WORKS_VIEW_MISSING',
+      `有作品成员 ${shareText(authors, members.length)}，作品 ${worksTotal} 件，已达准入线且作者过半，未开 works 视图`,
+    );
+  }
+
+  if (members.length >= thresholds.groupMinMembers && groups.length === 0) {
+    add(
+      'GROUPS_MISSING',
+      `${members.length} 名成员未设 memberGroups（≥ ${thresholds.groupMinMembers} 人的群像必须分组）`,
+    );
+  }
+  if (groups.length > 0 && split.length > 0) {
+    add('GROUPS_ORDER_SPLIT', `分组 ${split.join('、')} 的成员 order 不连续，同一组的标题会重复出现`);
+  }
+  if (family && grouped * 3 < members.length * 2) {
+    add(
+      'GROUPS_COVERAGE',
+      groups.length === 0
+        ? `世家大族未设 memberGroups，${members.length} 名成员都未归组；按房支或世代分组，覆盖率须 ≥ 2/3`
+        : `世家大族分组覆盖率 ${grouped}/${members.length}，低于 2/3`,
+    );
+  }
+
+  if (has('route') && coordless.length > 0) {
+    const labels = coordless.map((step) => `${step.order}. ${step.placeName}`);
+    add(
+      'ROUTE_MISSING_COORDS',
+      `route 视图有 ${coordless.length}/${routeSteps.length} 个节点的 placeId 解析不到坐标，会回退成序列折线：${labels.join('、')}`,
+    );
+  }
+
+  const featuredRequired = members.length >= thresholds.featuredFullMembers ? thresholds.featuredFullCount : 1;
+  if (featured < featuredRequired) {
+    add(
+      'FEATURED_MISSING',
+      featured === 0
+        ? `没有 featured: true 的代表成员${featuredRequired > 1 ? `（≥ ${thresholds.featuredFullMembers} 人的群像取 ${featuredRequired} 名）` : ''}`
+        : `代表成员 ${featured} 名，≥ ${thresholds.featuredFullMembers} 人的群像应取 ${featuredRequired} 名`,
+    );
+  }
+
+  if (paths === 0) add('PATH_MISSING', '没有探索路径 path，published 群像至少 1 条');
+
+  if (attachedIds.size > 0 && !has('events')) {
+    add('EVENTS_VIEW_MISSING', `已挂 ${attachedIds.size} 条纪事，未声明 events 视图`);
+  }
+  if (has('events') && attachedIds.size === 1)
+    add('EVENTS_SINGLE', 'events 视图仅 1 条纪事，待从成员已关联的纪事中补挂');
+
+  return {
+    id: collection.id,
+    path,
+    name: collection.name,
+    family,
+    memberCount: members.length,
+    relatedCount: peopleIds.size - memberIds.size,
+    views,
+    relations: {
+      declared: has('relations'),
+      verified: verified.length,
+      cited: verified.length - missing.length,
+      missing,
+    },
+    works: {
+      declared: has('works'),
+      authors,
+      total: worksTotal,
+      authorShare: Math.round((authors / members.length) * 1000) / 1000,
+      meetsThreshold: worksMeetsThreshold,
+      meetsQualityLine: worksMeetsQualityLine,
+    },
+    groups: {
+      defined: groups.length,
+      grouped,
+      coverage: Math.round((grouped / members.length) * 1000) / 1000,
+      split,
+    },
+    route: { declared: has('route'), steps: routeSteps.length, missingCoords: coordless.length },
+    featured,
+    paths,
+    events: { declared: has('events'), attached: attachedIds.size, unattached },
+    problems,
+  };
+}
+
+/** 全部已发布群像的视图事实，按 id 排序。 */
+export function analyzeCollectionViewGates(data: PipelineData): CollectionViewAudit[] {
+  const merged = mergeTopicRelations(data.topics, data.crossTopicKin).relations;
+  const relationByKey = new Map(merged.map((relation) => [relation.key, relation]));
+  const placeById = new Map((data.places ?? []).map((place) => [place.id, place]));
+  const orderedEvents = [...data.events.values()].sort(
+    (left, right) => left.year - right.year || left.id.localeCompare(right.id),
+  );
+  const eventsByPerson = new Map<string, number[]>();
+  orderedEvents.forEach((event, index) => {
+    const participants = new Set([...(event.people ?? []), ...(event.commanders ?? []).map((item) => item.id)]);
+    for (const personId of participants) {
+      const list = eventsByPerson.get(personId);
+      if (list) list.push(index);
+      else eventsByPerson.set(personId, [index]);
+    }
+  });
+  return [...data.collections.values()]
+    .sort((left, right) => left.id.localeCompare(right.id))
+    .map((collection) =>
+      auditCollectionViews(
+        collection,
+        data.collectionPaths.get(collection.id) ?? `content/collections/${collection.id}.md`,
+        data.people,
+        merged,
+        relationByKey,
+        placeById,
+        eventsByPerson,
+        orderedEvents,
+      ),
+    );
+}
+
+/** 门禁告警的级别：警告态不改变退出码，错误态由调用方按 error 处理。 */
+export function collectionViewGateLevel(strict: boolean = COLLECTION_VIEW_GATES_STRICT): LintMessage['level'] {
+  return strict ? 'error' : 'warning';
+}
+
+/** message 以 [COLLECTION_<code>] 开头，便于按类统计。 */
+export function collectionViewGateMessages(
+  audit: CollectionViewAudit[],
+  strict: boolean = COLLECTION_VIEW_GATES_STRICT,
+): LintMessage[] {
+  const level = collectionViewGateLevel(strict);
+  return audit.flatMap((entry) =>
+    entry.problems.map((problem) => ({
+      level,
+      path: entry.path,
+      message: `[COLLECTION_${problem.code}] ${problem.message}`,
+    })),
+  );
+}
+
+/** P1-G1 非世家大题治理的范围：三部分都只取非世家，并集去重后交给主控写进派发 Prompt。 */
+export interface CollectionP1G1Scope {
+  ids: string[];
+  /** ≥ 10 人的非世家组，按成员数取全集，不随分组补齐而缩水 */
+  large: string[];
+  /** 图内 ≥ 9 条边而未开 relations 视图 */
+  relationsViewMissing: string[];
+  /** 已核验边 ≥ 9 条且已声明 relations 视图 */
+  relationsDeclared: string[];
+}
+
+export function p1g1Scope(audit: CollectionViewAudit[]): CollectionP1G1Scope {
+  const nonFamily = audit.filter((entry) => !entry.family);
+  const dense = nonFamily.filter(
+    (entry) => entry.relations.verified >= COLLECTION_VIEW_GATE_THRESHOLDS.relationsGraphEdges,
+  );
+  const large = nonFamily
+    .filter((entry) => entry.memberCount >= COLLECTION_VIEW_GATE_THRESHOLDS.groupMinMembers)
+    .map((entry) => entry.id);
+  const relationsViewMissing = dense.filter((entry) => !entry.relations.declared).map((entry) => entry.id);
+  const relationsDeclared = dense.filter((entry) => entry.relations.declared).map((entry) => entry.id);
+  return {
+    ids: [...new Set([...large, ...relationsViewMissing, ...relationsDeclared])].sort(),
+    large,
+    relationsViewMissing,
+    relationsDeclared,
+  };
+}
+
+export interface CollectionViewGateSummary {
+  total: number;
+  family: number;
+  /** 至少有一项待治的群像 */
+  flagged: number;
+  problems: number;
+  /** 每类待治涉及的群像数 */
+  byCode: Record<CollectionViewGateCode, number>;
+  relations: { verified: number; cited: number; missing: number };
+  /** ≥ 10 人未分组，按是否世家拆开 */
+  largeUngrouped: { nonFamily: number; family: number };
+  /** 世家未设分组 / 设了分组但有成员未归组 */
+  familyGroups: { withoutGroups: number; partial: number };
+  /** 只统计已声明 works 的群像 */
+  works: { declared: number; belowThreshold: number; belowHalf: number; singleAuthor: number; singleWork: number };
+  route: { declared: number; plottable: number; missingSteps: number };
+  withPath: number;
+  featuredEmpty: number;
+  /** 只统计已声明 events 的群像 */
+  events: { declared: number; single: number; withUnattached: number };
+}
+
+export function summarizeCollectionViewGates(audit: CollectionViewAudit[]): CollectionViewGateSummary {
+  const byCode = Object.fromEntries(COLLECTION_VIEW_GATE_CODES.map((code) => [code, 0])) as Record<
+    CollectionViewGateCode,
+    number
+  >;
+  for (const entry of audit) {
+    for (const code of new Set(entry.problems.map((problem) => problem.code))) byCode[code] += 1;
+  }
+  const sum = (values: number[]) => values.reduce((total, value) => total + value, 0);
+  const declaredWorks = audit.filter((entry) => entry.works.declared);
+  const declaredEvents = audit.filter((entry) => entry.events.declared);
+  const declaredRoutes = audit.filter((entry) => entry.route.declared);
+  const families = audit.filter((entry) => entry.family);
+  return {
+    total: audit.length,
+    family: families.length,
+    flagged: audit.filter((entry) => entry.problems.length > 0).length,
+    problems: sum(audit.map((entry) => entry.problems.length)),
+    byCode,
+    relations: {
+      verified: sum(audit.map((entry) => entry.relations.verified)),
+      cited: sum(audit.map((entry) => entry.relations.cited)),
+      missing: sum(audit.map((entry) => entry.relations.missing.length)),
+    },
+    largeUngrouped: {
+      nonFamily: audit.filter(
+        (entry) =>
+          !entry.family &&
+          entry.memberCount >= COLLECTION_VIEW_GATE_THRESHOLDS.groupMinMembers &&
+          entry.groups.defined === 0,
+      ).length,
+      family: families.filter(
+        (entry) => entry.memberCount >= COLLECTION_VIEW_GATE_THRESHOLDS.groupMinMembers && entry.groups.defined === 0,
+      ).length,
+    },
+    familyGroups: {
+      withoutGroups: families.filter((entry) => entry.groups.defined === 0).length,
+      partial: families.filter((entry) => entry.groups.defined > 0 && entry.groups.grouped < entry.memberCount).length,
+    },
+    works: {
+      declared: declaredWorks.length,
+      belowThreshold: declaredWorks.filter((entry) => !entry.works.meetsThreshold).length,
+      belowHalf: declaredWorks.filter((entry) => !entry.works.meetsQualityLine).length,
+      singleAuthor: declaredWorks.filter((entry) => entry.works.authors === 1).length,
+      singleWork: declaredWorks.filter((entry) => entry.works.total === 1).length,
+    },
+    route: {
+      declared: declaredRoutes.length,
+      plottable: declaredRoutes.filter((entry) => entry.route.missingCoords === 0).length,
+      missingSteps: sum(declaredRoutes.map((entry) => entry.route.missingCoords)),
+    },
+    withPath: audit.filter((entry) => entry.paths > 0).length,
+    featuredEmpty: audit.filter((entry) => entry.featured === 0).length,
+    events: {
+      declared: declaredEvents.length,
+      single: declaredEvents.filter((entry) => entry.events.attached === 1).length,
+      withUnattached: audit.filter((entry) => entry.events.unattached.length > 0).length,
+    },
+  };
 }
 
 function lintCandidates(data: PipelineData): LintMessage[] {

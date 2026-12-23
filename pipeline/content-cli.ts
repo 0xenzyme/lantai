@@ -12,7 +12,8 @@ function usage(): void {
   npm run events:new -- <id>
   npm run collections:check
   npm run collections:format
-  npm run collections:new -- <id>`);
+  npm run collections:new -- <id>
+  npm run collections:gaps [--audit] [--json]`);
   process.exit(1);
 }
 

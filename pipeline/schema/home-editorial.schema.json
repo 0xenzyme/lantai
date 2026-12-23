@@ -8,6 +8,12 @@
   "properties": {
     "dynasties": { "type": "array", "maxItems": 5, "items": { "type": "string", "minLength": 1 } },
     "collections": { "type": "array", "items": { "type": "string", "minLength": 1 } },
-    "events": { "type": "array", "maxItems": 5, "items": { "type": "string", "minLength": 1 } }
+    "events": { "type": "array", "maxItems": 5, "items": { "type": "string", "minLength": 1 } },
+    "paths": {
+      "type": "array",
+      "maxItems": 8,
+      "items": { "type": "string", "minLength": 1 },
+      "description": "首页问题切片导读，按展示顺序排列的已发布导读 id"
+    }
   }
 }

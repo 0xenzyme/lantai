@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://history-timeline.local/schema/year-slices.schema.json",
+  "title": "YearSlices",
+  "description": "「那一年」的精选切片，按数组顺序展示。年份须为非零公元年、不重复且命中库内事件，由 pipeline/editorial-check.ts 核对。",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["slices"],
+  "properties": {
+    "slices": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["year", "title", "note"],
+        "properties": {
+          "year": { "type": "integer" },
+          "title": { "type": "string", "minLength": 1 },
+          "note": { "type": "string", "minLength": 1 }
+        }
+      }
+    }
+  }
+}

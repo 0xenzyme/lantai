@@ -1,4 +1,4 @@
-import type { Accuracy, EventRecord } from '../types';
+import type { Accuracy, ComparePreset, EventRecord } from '../types';
 import { pageBanner } from './banner';
 import { credibilityBadge, entityLink, eventDates, lifeDates, type CredibilityTier } from './components';
 import { categoryName, personName, polityName, type SiteLibrary } from './data';
@@ -18,34 +18,41 @@ import {
   type RelationPathResult,
 } from './synchronicity';
 
-interface ComparePreset {
-  title: string;
-  subtitle: string;
-  people: readonly string[];
-}
-
-const COMPARE_PRESETS: readonly ComparePreset[] = [
+/**
+ * 迁移前的预设清单，只在目录缺 comparePresets 字段（旧版 index.json）时兜底。
+ * 正本是 pipeline/editorial/compare-presets.json，改预设只改那份文件，不必同步这里。
+ */
+const LEGACY_COMPARE_PRESETS: readonly ComparePreset[] = [
   {
+    id: 'su-shi-vs-wang-anshi',
     title: '苏轼 vs 王安石',
     subtitle: '熙宁变法中的政见交锋与文坛双璧',
     people: ['su-shi', 'wang-anshi'],
   },
   {
+    id: 'cao-cao-vs-liu-bei-vs-sun-quan',
     title: '曹操 vs 刘备 vs 孙权',
     subtitle: '汉末三国鼎立者的生命交叠与战役交集',
     people: ['cao-cao', 'liu-bei', 'sun-quan'],
   },
   {
+    id: 'li-bai-vs-du-fu-vs-gao-shi',
     title: '李白 vs 杜甫 vs 高适',
     subtitle: '盛唐诗坛与安史之乱前后的同代交游',
     people: ['li-bai', 'du-fu', 'gao-shi'],
   },
   {
+    id: 'wei-qing-vs-huo-qubing-vs-li-guang',
     title: '卫青 vs 霍去病 vs 李广',
     subtitle: '西汉武帝朝漠北、河西战场的名将对照',
     people: ['wei-qing', 'huo-qubing', 'li-guang'],
   },
 ];
+
+/** 目录带 comparePresets 就以它为准（空数组也算策展结果）；只有字段缺失才退回内置清单。 */
+export function comparePresetsOf(library: SiteLibrary): readonly ComparePreset[] {
+  return library.catalog?.comparePresets ?? LEGACY_COMPARE_PRESETS;
+}
 
 function accuracyBadge(accuracy: Accuracy, unknownLabel = '年份未详'): string {
   if (accuracy === 'unknown') return credibilityBadge('disputed', unknownLabel);
@@ -554,7 +561,7 @@ export function comparePage(library: SiteLibrary, search: string): string {
       comparison.people.length === 0 ? '选择至少两位人物开始对比' : '再添加至少一位人物即可生成对比'
     }</h2>
     <div class="lt-compare-presets-grid">
-      ${COMPARE_PRESETS.map(presetCard).join('')}
+      ${comparePresetsOf(library).map(presetCard).join('')}
     </div>
   </section>`;
 

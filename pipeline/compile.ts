@@ -3,6 +3,7 @@ import { datedPersonExperiences } from '../src/activity-dates';
 import {
   CONTRACT_VERSION,
   FAMILY_COLLECTION_TAG,
+  HOME_PATHS_MAX,
   type Catalog,
   type CatalogLine,
   type DynastyTerm,
@@ -261,6 +262,48 @@ export function compileHomeEvents(editorial: HomeEditorial | undefined, events: 
       (left, right) => right.importance - left.importance || left.year - right.year || left.id.localeCompare(right.id),
     )
     .slice(0, 3);
+}
+
+/**
+ * 首页问题导读：home.json 的 paths 按配置顺序解析成精简卡片；
+ * 未配置时沿用导读推荐序（featuredOrder）取前 HOME_PATHS_MAX 篇。
+ * proseLinks 只服务详情页，不带进首页首包。
+ */
+export function compileHomePaths(
+  editorial: HomeEditorial | undefined,
+  paths: readonly ReadingPathSummary[],
+): ReadingPathSummary[] {
+  const strip = ({ proseLinks: _links, ...card }: ReadingPathSummary): ReadingPathSummary => card;
+  const configured = editorial?.paths ?? [];
+  if (configured.length === 0) return paths.slice(0, HOME_PATHS_MAX).map(strip);
+  const byId = new Map(paths.map((path) => [path.id, path]));
+  const selected = new Set<string>();
+  const resolved: ReadingPathSummary[] = [];
+  for (const id of configured) {
+    const path = byId.get(id);
+    // 不存在的 id 由 editorial-check 在 home.json 上报；这里只保证不带出重复或空的卡片。
+    if (!path || selected.has(id)) continue;
+    selected.add(id);
+    resolved.push(path);
+  }
+  return resolved.map(strip);
+}
+
+/** 对比台预设与「那一年」精选切片原样进目录；两页都只读 index.json，改策展不必再动 src/。 */
+export function compileCuration(data: PipelineData): Pick<Catalog, 'comparePresets' | 'yearSlices'> {
+  return {
+    ...(data.comparePresets && {
+      comparePresets: data.comparePresets.map(({ id, title, subtitle, people }) => ({
+        id,
+        title,
+        subtitle,
+        people: [...people],
+      })),
+    }),
+    ...(data.yearSlices && {
+      yearSlices: data.yearSlices.map(({ year, title, note }) => ({ year, title, note })),
+    }),
+  };
 }
 
 const DYNASTY_GROUPS: Record<string, EraSummary['group']> = {
@@ -1662,10 +1705,9 @@ export function compileAll(data: PipelineData): {
   const paths = compilePathSummaries(data);
   const catalog: Catalog = {
     ...compileCatalog(data),
+    ...compileCuration(data),
     homeEvents: compileHomeEvents(data.homeEditorial, events),
-    ...(paths.paths.length > 0
-      ? { homePaths: paths.paths.slice(0, 4).map(({ proseLinks: _links, ...card }) => card) }
-      : {}),
+    ...(paths.paths.length > 0 ? { homePaths: compileHomePaths(data.homeEditorial, paths.paths) } : {}),
   };
   const topics = data.topics.map((draft) => compileTopic(data, draft.meta.id));
   const lines = [compileLine(data, 'military'), compileLine(data, 'history')];

@@ -1,6 +1,7 @@
 import type {
   Accuracy,
   BioLink,
+  ComparePreset,
   DynastyTerm,
   EventCommander,
   EventPartRef,
@@ -24,6 +25,7 @@ import type {
   SourceRef,
   TimelineEvent,
   View,
+  YearSlice,
 } from '../src/types';
 
 export type { DynastyTerm, EventCatalog, SourceRef };
@@ -194,6 +196,9 @@ export interface PipelineData {
   dynastyProfiles: Map<string, DynastyProfile>;
   dynastyProfilePaths: Map<string, string>;
   homeEditorial: HomeEditorial;
+  /** 对比台预设与「那一年」精选切片：loadPipeline 从 pipeline/editorial/ 读入；文件缺席与手写夹具都可缺省。 */
+  comparePresets?: ComparePreset[];
+  yearSlices?: YearSlice[];
   collectionCategories: VocabFile[];
   people: Map<string, RegistryPerson>;
   /** 人物 id → 相对仓库根的源文件。存量 JSON 与新 Markdown 各一条。 */

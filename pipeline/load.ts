@@ -7,12 +7,14 @@ import { ConceptMarkdownError, readConceptMarkdown } from './concept-md';
 import { PathMarkdownError, readPathMarkdown } from './path-md';
 import { PersonMarkdownError, publishedPersonMarkdown, readContentMarkdown } from './person-md';
 import type {
+  ComparePreset,
   DynastyProfile,
   HomeEditorial,
   PlaceRecord,
   RegistryConcept,
   RegistryReadingPath,
   ReignTitle,
+  YearSlice,
 } from '../src/types';
 import type {
   CandidateFile,
@@ -36,6 +38,18 @@ function listJsonFiles(dir: string): string[] {
     .filter((entry) => entry.isFile() && entry.name.endsWith('.json') && !entry.name.startsWith('_'))
     .map((entry) => join(dir, entry.name))
     .sort();
+}
+
+/**
+ * 策展清单（对比预设、年份切片）：这里只认顶层形状，字段细节交给 editorial-check 按 schema 逐条报告。
+ * 文件缺席返回 undefined 而不抛错，因为测试会拼出只含部分文件的管线目录；正式仓库缺文件由 editorial-check 报错。
+ */
+function readEditorialList<T>(path: string, key: string): T[] | undefined {
+  if (!existsSync(path)) return undefined;
+  const value = readJson<unknown>(path) as Record<string, unknown> | null;
+  const items = value?.[key];
+  if (!Array.isArray(items)) throw new Error(`${path} 必须包含 ${key} 数组`);
+  return items as T[];
 }
 
 export function loadPipeline(
@@ -82,6 +96,8 @@ export function loadPipeline(
   const homeEditorial = existsSync(editorialPath)
     ? readJson<HomeEditorial>(editorialPath)
     : { dynasties: [], collections: [] };
+  const comparePresets = readEditorialList<ComparePreset>(join(root, 'editorial/compare-presets.json'), 'presets');
+  const yearSlices = readEditorialList<YearSlice>(join(root, 'editorial/year-slices.json'), 'slices');
 
   const people = new Map<string, RegistryPerson>();
   const personPaths = new Map<string, string>();
@@ -257,6 +273,8 @@ export function loadPipeline(
     dynastyProfiles,
     dynastyProfilePaths,
     homeEditorial,
+    comparePresets,
+    yearSlices,
     collectionCategories,
     people,
     personPaths,

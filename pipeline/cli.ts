@@ -28,6 +28,7 @@ import { checkLegacyEventManifest } from './event-migration';
 import { EventMarkdownError } from './event-md';
 import { CollectionMarkdownError } from './collection-md';
 import { ConceptMarkdownError } from './concept-md';
+import { checkEditorial } from './editorial-check';
 import { PathMarkdownError } from './path-md';
 import { lintPipeline, summarizeRoster } from './lint';
 import { lintTimelineEventSchema, lintTimelinePeopleSchema } from './lint-schema';
@@ -91,6 +92,12 @@ function main(): void {
     }
     throw error;
   }
+  // 策展一致性先于编译：坏引用会被原样带进 index.json，先在源头报清楚再往下走。
+  const editorial = checkEditorial(data);
+  reportAndExit(
+    editorial.filter((item) => item.level === 'error').map((item) => `error ${item.path}: ${item.message}`),
+    editorial.filter((item) => item.level === 'warning').map((item) => `warning ${item.path}: ${item.message}`),
+  );
   const {
     catalog,
     topics,
