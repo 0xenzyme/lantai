@@ -87,6 +87,12 @@ test('年表同屏对比：卡片引导、对比拾取态、跨专题互点不�
     assert.match(pillText, /诸葛亮/);
     assert.ok(await page.locator('#btn-add-compare').isVisible());
 
+    // 2.1 对比条停靠在画布上方，不遮挡画布刻度尺，且右侧详情卡自动收起留出宽画布
+    const pillBox = await page.locator('#focus-pill').boundingBox();
+    const stageBox = await page.locator('#stage').boundingBox();
+    assert.ok(pillBox && stageBox && pillBox.y + pillBox.height <= stageBox.y + 1, '对比条不应覆盖画布');
+    assert.equal(await page.locator('#card.show').count(), 0);
+
     // 3. 在对比态点击聚焦条「+ 添加对比」，继续加入曹操
     await page.locator('#btn-add-compare').click();
     assert.ok(await page.locator('#timeline-search-box.is-compare-pick').isVisible());
@@ -97,14 +103,21 @@ test('年表同屏对比：卡片引导、对比拾取态、跨专题互点不�
     assert.match(tripleText, /诸葛亮/);
     assert.match(tripleText, /曹操/);
 
-    // 4. 在跨专题对比态下点击实体列表中的诸葛亮（三国专题），切看诸葛亮详情卡且不退出对比
-    await page.locator('#timeline-accessible-entities summary').click();
-    await page.locator('#timeline-entity-list button[data-kind="person"][data-id="zhuge-liang"]').click();
+    // 4. 在跨专题对比态下点击顶部对比条中的诸葛亮（三国专题），切看诸葛亮详情卡且不退出对比
+    await page.locator('#focus-pill [data-inspect-id="zhuge-liang"]').click();
+    await page.waitForSelector('#card.show');
     assert.match(await page.locator('#card .card-title').innerText(), /诸葛亮/);
     assert.ok(await page.locator('#focus-pill:not([hidden])').isVisible());
     const swappedPill = await page.locator('#focus-pill-text').innerText();
     assert.match(swappedPill, /诸葛亮/);
     assert.match(swappedPill, /汉献帝/);
+
+    // 4.1 关闭右侧详情卡时仅隐藏面板，不退出同屏对比
+    await page.locator('#card-close').click();
+    assert.equal(await page.locator('#card.show').count(), 0);
+    assert.ok(await page.locator('#focus-pill:not([hidden])').isVisible());
+    assert.match(await page.locator('#focus-pill-text').innerText(), /诸葛亮/);
+    assert.match(await page.locator('#focus-pill-text').innerText(), /汉献帝/);
 
     // 5. 退出聚焦后，直接在搜索框输入「汉献帝 诸葛亮」一步进入同屏对比
     await page.locator('#btn-exit-focus').click();

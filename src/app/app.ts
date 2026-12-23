@@ -73,6 +73,7 @@ import {
 } from './render';
 import {
   DEFAULT_TOPIC,
+  activeFocusPersonId,
   currentDpr,
   H,
   STORAGE,
@@ -162,6 +163,7 @@ export async function boot(root: ParentNode, signal: AbortSignal): Promise<void>
       chip: 'all',
       selected: null,
       focusMode: false,
+      focusAnchorId: null,
       comparedPersonIds: new Set(),
       compareShowRelations: false,
       comparePickMode: false,
@@ -361,11 +363,12 @@ function rebuildLayout(): void {
   const isComparing = Boolean(
     state.line === 'people' && state.focusMode && state.comparedPersonIds && state.comparedPersonIds.size > 0,
   );
+  const focusAnchor = activeFocusPersonId();
   const focusIds =
-    state.line === 'people' && state.focusMode && state.selected?.kind === 'person' && state.topic
+    state.line === 'people' && state.focusMode && focusAnchor && state.topic
       ? getFocusIds(
           state.topic,
-          state.selected.id,
+          focusAnchor,
           state.comparedPersonIds,
           state.compareShowRelations || state.comparedPersonIds.size === 0,
         )
@@ -394,7 +397,7 @@ function rebuildLayout(): void {
             knownDatesOnly: Boolean(state.dynastyId),
             viewId: state.viewId,
             domain: state.domain,
-            selectedPersonId: selectedPersonId(),
+            selectedPersonId: activeFocusPersonId() ?? selectedPersonId(),
             largeRows,
             focusIds,
             isComparing,
@@ -728,15 +731,17 @@ async function resolveEventRecord(id: string): Promise<EventRecord | null> {
 async function selectAndReveal(selection: Selection, sync = true, keepDomain = false): Promise<void> {
   state.comparePickMode = false;
   if (selection.kind === 'person') {
+    const inFocusedSession = state.line === 'people' && state.focusMode && Boolean(state.focusAnchorId);
+    const inspectingAnchor = inFocusedSession && selection.id === state.focusAnchorId;
     const switchingComparedPeer =
-      state.line === 'people' &&
-      state.focusMode &&
-      state.comparedPersonIds.size > 0 &&
-      state.comparedPersonIds.has(selection.id);
-    if (switchingComparedPeer) {
-      const previousId = state.selected?.kind === 'person' ? state.selected.id : null;
-      state.comparedPersonIds.delete(selection.id);
-      if (previousId && previousId !== selection.id) state.comparedPersonIds.add(previousId);
+      inFocusedSession && state.comparedPersonIds.size > 0 && state.comparedPersonIds.has(selection.id);
+    if (inspectingAnchor || switchingComparedPeer) {
+      if (switchingComparedPeer) {
+        const previousId = state.focusAnchorId;
+        state.comparedPersonIds.delete(selection.id);
+        if (previousId && previousId !== selection.id) state.comparedPersonIds.add(previousId);
+        state.focusAnchorId = selection.id;
+      }
       state.selected = selection;
       const record = state.library.personById.get(selection.id);
       announce(`人物：${record?.display ?? selection.id}`);
@@ -758,6 +763,7 @@ async function selectAndReveal(selection: Selection, sync = true, keepDomain = f
     }
     if (state.line !== 'people') setLine('people', false);
     state.selected = selection;
+    if (state.focusMode) state.focusAnchorId = selection.id;
     const person = state.topic?.people.find((item) => item.id === selection.id);
     if (person) {
       const chapter = state.topic?.views.find((view) => view.id === state.viewId);
@@ -780,6 +786,7 @@ async function selectAndReveal(selection: Selection, sync = true, keepDomain = f
     state.selected = selection;
     if (state.focusMode) {
       state.focusMode = false;
+      state.focusAnchorId = null;
       state.comparedPersonIds.clear();
       state.compareShowRelations = false;
     }
@@ -820,44 +827,49 @@ function scrollTo(kind: 'person' | 'event', id: string): void {
   }
 }
 
+function closeCardKeepingFocus(): void {
+  dom.card.classList.remove('show', 'is-expanded');
+  dom.cardBody.innerHTML = '';
+  dom.cardActions.replaceChildren();
+  syncCardModal();
+  state.selected = null;
+}
+
 function syncFocusPill(): void {
   if (!dom.focusPill || !dom.focusPillText) return;
-  const active = Boolean(
-    state.line === 'people' && state.focusMode && state.selected?.kind === 'person' && state.topic,
-  );
-  if (!active) {
+  const anchorId = activeFocusPersonId();
+  const active = Boolean(state.line === 'people' && state.focusMode && anchorId && state.topic);
+  if (!active || !anchorId) {
+    const wasVisible = !dom.focusPill.hidden;
     dom.focusPill.hidden = true;
+    if (wasVisible && (dom.stage.clientHeight !== H || dom.stage.clientWidth !== W)) resizeChart();
     return;
   }
-  const person =
-    state.topic?.people.find((item) => item.id === state.selected?.id) ??
-    state.library.personById.get(state.selected!.id);
-  const name = person?.display || person?.name || state.selected?.id || '';
-  const focusIds =
-    state.topic && state.selected
-      ? getFocusIds(
-          state.topic,
-          state.selected.id,
-          state.comparedPersonIds,
-          state.compareShowRelations || state.comparedPersonIds.size === 0,
-        )
-      : new Set<string>();
+  const name = personDisplayName(anchorId);
+  const focusIds = state.topic
+    ? getFocusIds(
+        state.topic,
+        anchorId,
+        state.comparedPersonIds,
+        state.compareShowRelations || state.comparedPersonIds.size === 0,
+      )
+    : new Set<string>();
 
+  const anchorBtn = `<button type="button" class="lt-pill-name" data-inspect-id="${esc(anchorId)}" title="查看${esc(name)}详情"><strong>${esc(name)}</strong></button>`;
   if (state.comparedPersonIds.size === 0) {
     dom.focusPillText.innerHTML =
       focusIds.size > 1
-        ? `已聚焦：<strong>${esc(name)}</strong> 与关联人物（共 ${focusIds.size} 人）`
-        : `已聚焦：<strong>${esc(name)}</strong>（仅此 1 人）`;
+        ? `已聚焦：${anchorBtn} 与关联人物（共 ${focusIds.size} 人）`
+        : `已聚焦：${anchorBtn}（仅此 1 人）`;
     if (dom.btnToggleRelations) dom.btnToggleRelations.hidden = true;
   } else {
     const tagsHtml = [...state.comparedPersonIds]
       .map((id) => {
-        const cp = state.topic?.people.find((item) => item.id === id) ?? state.library.personById.get(id);
-        const cName = cp?.display || cp?.name || id;
-        return `<span class="lt-pill-tag">${esc(cName)}<button type="button" class="lt-pill-remove" data-remove-id="${esc(id)}" title="移除对比">×</button></span>`;
+        const cName = personDisplayName(id);
+        return `<span class="lt-pill-tag"><button type="button" class="lt-pill-tag-name" data-inspect-id="${esc(id)}" title="查看${esc(cName)}详情">${esc(cName)}</button><button type="button" class="lt-pill-remove" data-remove-id="${esc(id)}" title="移除对比">×</button></span>`;
       })
       .join('');
-    dom.focusPillText.innerHTML = `对比：<strong>${esc(name)}</strong>${tagsHtml} <span class="lt-pill-count">（共 ${focusIds.size} 人）</span>`;
+    dom.focusPillText.innerHTML = `对比：${anchorBtn}${tagsHtml} <span class="lt-pill-count">（共 ${focusIds.size} 人）</span>`;
     if (dom.btnToggleRelations) {
       dom.btnToggleRelations.hidden = false;
       dom.btnToggleRelations.textContent = state.compareShowRelations ? '仅看对比目标' : '显示关联人物';
@@ -865,6 +877,7 @@ function syncFocusPill(): void {
   }
 
   dom.focusPill.hidden = false;
+  if (dom.stage.clientHeight !== H || dom.stage.clientWidth !== W) resizeChart();
 }
 
 function personDisplayName(id: string): string {
@@ -873,10 +886,11 @@ function personDisplayName(id: string): string {
 }
 
 function syncSearchCompareUi(): void {
-  const hasPerson = state.line === 'people' && state.selected?.kind === 'person';
+  const anchorId = activeFocusPersonId();
+  const hasPerson = Boolean(anchorId);
   if (!hasPerson) state.comparePickMode = false;
   const active = Boolean(hasPerson && state.comparePickMode);
-  const name = hasPerson && state.selected ? personDisplayName(state.selected.id) : '';
+  const name = anchorId ? personDisplayName(anchorId) : '';
   dom.searchBox?.classList.toggle('is-compare-pick', active);
   if (dom.btnCancelComparePick) dom.btnCancelComparePick.hidden = !active;
   if (dom.search) {
@@ -894,7 +908,7 @@ function syncSearchCompareUi(): void {
 }
 
 function setComparePickMode(active: boolean, focusInput = true): void {
-  const hasPerson = state.line === 'people' && state.selected?.kind === 'person';
+  const hasPerson = Boolean(activeFocusPersonId());
   state.comparePickMode = Boolean(active && hasPerson);
   syncSearchCompareUi();
   if (state.comparePickMode && focusInput) {
@@ -910,7 +924,7 @@ function setComparePickMode(active: boolean, focusInput = true): void {
 }
 
 function adjustCompareDomain(): void {
-  const ids = [state.selected?.id, ...state.comparedPersonIds].filter(Boolean) as string[];
+  const ids = [activeFocusPersonId(), ...state.comparedPersonIds].filter(Boolean) as string[];
   let minYear = Infinity;
   let maxYear = -Infinity;
   for (const id of ids) {
@@ -937,33 +951,40 @@ function adjustCompareDomain(): void {
 function toggleComparePerson(id: string): void {
   if (state.line !== 'people') return;
   state.comparePickMode = false;
-  if (!state.selected || state.selected.kind !== 'person') {
+  const anchorId = activeFocusPersonId();
+  if (!anchorId) {
     state.focusMode = true;
+    state.focusAnchorId = id;
     state.comparedPersonIds.clear();
     state.compareShowRelations = false;
     syncSearchCompareUi();
     void selectAndReveal({ kind: 'person', id });
     return;
   }
-  if (state.selected.id === id) {
+  if (anchorId === id) {
     syncSearchCompareUi();
     return;
   }
 
   state.focusMode = true;
+  state.focusAnchorId = anchorId;
   const added = !state.comparedPersonIds.has(id);
   if (added) {
     state.comparedPersonIds.add(id);
     adjustCompareDomain();
     state.scrollY = 0;
+    // 进入同屏对比后收起右侧详情面板，把画布空间让给时间线；点击人物条或顶栏人名可随时重开详情。
+    closeCardKeepingFocus();
   } else {
     state.comparedPersonIds.delete(id);
   }
 
-  rebuildLayout();
   syncFocusPill();
+  if (dom.stage.clientHeight !== H || dom.stage.clientWidth !== W) resizeChart();
+  rebuildLayout();
   syncSearchCompareUi();
-  showCard(state.selected);
+  if (state.selected) showCard(state.selected);
+  syncTimelineUrl();
   draw();
   if (added) {
     const msg = `已将「${personDisplayName(id)}」加入同屏对比`;
@@ -979,26 +1000,28 @@ async function compareMultiplePeople(rawIds: string[]): Promise<void> {
     uniqueIds.push(id);
     if (uniqueIds.length >= 8) break;
   }
-  const hasAnchor = state.comparePickMode && state.line === 'people' && state.selected?.kind === 'person';
-  if (hasAnchor && state.selected) {
-    const primaryId = state.selected.id;
-    const toAdd = uniqueIds.filter((id) => id !== primaryId);
+  const anchorId = activeFocusPersonId();
+  const hasAnchor = state.comparePickMode && Boolean(anchorId);
+  if (hasAnchor && anchorId) {
+    const toAdd = uniqueIds.filter((id) => id !== anchorId);
     state.comparePickMode = false;
     if (toAdd.length === 0) {
       syncSearchCompareUi();
       return;
     }
     state.focusMode = true;
+    state.focusAnchorId = anchorId;
     for (const id of toAdd) state.comparedPersonIds.add(id);
     adjustCompareDomain();
     state.scrollY = 0;
-    rebuildLayout();
+    closeCardKeepingFocus();
     syncFocusPill();
+    if (dom.stage.clientHeight !== H || dom.stage.clientWidth !== W) resizeChart();
+    rebuildLayout();
     syncSearchCompareUi();
-    showCard(state.selected);
     syncTimelineUrl();
     draw();
-    const names = [primaryId, ...state.comparedPersonIds].map(personDisplayName).join(' × ');
+    const names = [anchorId, ...state.comparedPersonIds].map(personDisplayName).join(' × ');
     announce(`同屏对比：${names}`);
     flashHint(`同屏对比：${names}`);
     return;
@@ -1012,7 +1035,6 @@ async function compareMultiplePeople(rawIds: string[]): Promise<void> {
   if (!inCurrentTopic && record && record.topicId !== state.topicId) {
     if (!(await setTopic(record.topicId, false, () => void compareMultiplePeople(uniqueIds)))) return;
   }
-  state.selected = { kind: 'person', id: primaryId };
   const person = state.topic?.people.find((item) => item.id === primaryId);
   if (person) {
     const chapter = state.topic?.views.find((view) => view.id === state.viewId);
@@ -1022,14 +1044,15 @@ async function compareMultiplePeople(rawIds: string[]): Promise<void> {
     }
   }
   state.focusMode = true;
+  state.focusAnchorId = primaryId;
   state.compareShowRelations = false;
   state.comparedPersonIds = new Set(otherIds);
+  closeCardKeepingFocus();
   adjustCompareDomain();
   state.scrollY = 0;
-  showCard(state.selected);
+  syncFocusPill();
   if (dom.stage.clientHeight !== H || dom.stage.clientWidth !== W) resizeChart();
   rebuildLayout();
-  syncFocusPill();
   syncSearchCompareUi();
   writeTopicHash('replace');
   syncTimelineUrl();
@@ -1040,8 +1063,10 @@ async function compareMultiplePeople(rawIds: string[]): Promise<void> {
 }
 
 function toggleFocusMode(force?: boolean): void {
-  if (state.line !== 'people' || state.selected?.kind !== 'person') {
+  const anchorId = activeFocusPersonId();
+  if (state.line !== 'people' || !anchorId) {
     state.focusMode = false;
+    state.focusAnchorId = null;
     state.comparedPersonIds.clear();
     state.compareShowRelations = false;
     state.comparePickMode = false;
@@ -1052,16 +1077,19 @@ function toggleFocusMode(force?: boolean): void {
   const next = force !== undefined ? force : !state.focusMode;
   state.focusMode = next;
   if (!next) {
+    state.focusAnchorId = null;
     state.comparedPersonIds.clear();
     state.compareShowRelations = false;
     state.comparePickMode = false;
   } else {
+    state.focusAnchorId = anchorId;
     state.scrollY = 0;
   }
-  rebuildLayout();
   syncFocusPill();
+  if (dom.stage.clientHeight !== H || dom.stage.clientWidth !== W) resizeChart();
+  rebuildLayout();
   syncSearchCompareUi();
-  showCard(state.selected);
+  if (state.selected) showCard(state.selected);
   draw();
 }
 
@@ -1306,6 +1334,13 @@ function wireEvents(signal: AbortSignal): void {
       event.preventDefault();
       event.stopPropagation();
       toggleComparePerson(removeBtn.dataset.removeId);
+      return;
+    }
+    const inspectBtn = (event.target as HTMLElement).closest<HTMLButtonElement>('[data-inspect-id]');
+    if (inspectBtn?.dataset.inspectId) {
+      event.preventDefault();
+      event.stopPropagation();
+      void selectAndReveal({ kind: 'person', id: inspectBtn.dataset.inspectId });
     }
   });
   dom.stripToggle.addEventListener('click', () => {
@@ -1375,7 +1410,8 @@ function wireEvents(signal: AbortSignal): void {
     }
     const hits = runSearch(dom.search.value);
     if (state.comparePickMode) {
-      const personHit = hits.find((hit) => hit.kind === 'person' && hit.id !== state.selected?.id);
+      const anchorId = activeFocusPersonId();
+      const personHit = hits.find((hit) => hit.kind === 'person' && hit.id !== anchorId);
       if (personHit) {
         dom.searchResults.hidden = true;
         dom.search.value = '';

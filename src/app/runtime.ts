@@ -38,6 +38,8 @@ export interface AppState {
   selected: Selection | null;
   /** 人物线聚焦模式：只排版选中人物及其关联人物与关联事件，收起全部无关条目。 */
   focusMode: boolean;
+  /** 聚焦/对比模式的主人物 ID；与详情卡选中态解耦，关闭右侧详情卡后仍保持对比视图。 */
+  focusAnchorId: string | null;
   /** 聚焦对比模式：额外加入同屏比对的人物 ID 集合。 */
   comparedPersonIds: Set<string>;
   /** 对比时是否展示一度关联人物（默认 false 保持对比目标极简；true 时拉入主人物关系网）。 */
@@ -58,6 +60,13 @@ export function setState(next: AppState): void {
 
 export function selectedPersonId(): string | undefined {
   return state.selected?.kind === 'person' ? state.selected.id : undefined;
+}
+
+/** 当前聚焦/对比模式的主人物 ID；普通模式下回退到当前选中的人物。 */
+export function activeFocusPersonId(): string | null {
+  if (state.line !== 'people') return null;
+  if (state.selected?.kind === 'person') return state.selected.id;
+  return state.focusMode ? state.focusAnchorId : null;
 }
 
 export function personCategoryVisible(lane: string, showPeople = state.groups.people): boolean {

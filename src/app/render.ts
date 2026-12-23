@@ -34,6 +34,7 @@ import {
   roundRect,
 } from './util';
 import {
+  activeFocusPersonId,
   contentH,
   ctx,
   dom,
@@ -82,9 +83,7 @@ export function fullSpan(): [number, number] {
   const expandForCompare = (span: [number, number]): [number, number] => {
     if (state.line !== 'people' || !state.focusMode || !state.comparedPersonIds?.size) return span;
     let [lo, hi] = span;
-    const ids = [state.selected?.kind === 'person' ? state.selected.id : null, ...state.comparedPersonIds].filter(
-      (id): id is string => Boolean(id),
-    );
+    const ids = [activeFocusPersonId(), ...state.comparedPersonIds].filter((id): id is string => Boolean(id));
     for (const id of ids) {
       const person = state.topic?.people.find((item) => item.id === id) ?? state.library.personById.get(id);
       if (!person) continue;
@@ -401,7 +400,7 @@ function drawLanes(c: CanvasRenderingContext2D, width: number, height: number): 
   c.clip();
   c.translate(0, hdrH() - state.scrollY);
 
-  const selectedPersonId = state.line === 'people' && state.selected?.kind === 'person' ? state.selected.id : null;
+  const selectedPersonId = activeFocusPersonId();
   const relatedMap = selectedPersonId ? getRelatedPeopleMap(selectedPersonId) : new Map<string, RelatedPersonInfo>();
   let selectedRow: { item: PersonItem; lane: LaneLayout; placement: Placement } | undefined;
 
@@ -578,7 +577,7 @@ function drawEventBar(
   const event = item.event;
   const color = EVENT_COLORS[event.type];
   const selected = state.selected?.kind === 'event' && state.selected.id === event.id;
-  const selectedPersonId = state.line === 'people' && state.selected?.kind === 'person' ? state.selected.id : null;
+  const selectedPersonId = activeFocusPersonId();
   const comparedIds = state.line === 'people' ? state.comparedPersonIds : undefined;
   const isLinkedToPerson = Boolean(
     (selectedPersonId && event.people?.includes(selectedPersonId)) ||
@@ -687,11 +686,11 @@ function drawEventBar(
 }
 
 function personEmphasis(person: Person, relatedMap: Map<string, RelatedPersonInfo>) {
-  const selected = state.selected?.kind === 'person' && state.selected.id === person.id;
+  const focusPersonId = activeFocusPersonId();
+  const selected = focusPersonId === person.id;
   const isCompared = state.line === 'people' && Boolean(state.comparedPersonIds?.has(person.id));
   const relatedInfo = relatedMap.get(person.id);
-  const outsideSelection =
-    state.chip === 'all' && state.line === 'people' && state.selected?.kind === 'person' && !relatedInfo;
+  const outsideSelection = state.chip === 'all' && Boolean(focusPersonId) && !relatedInfo;
   const dim = !selected && !isCompared && (personDim(person) || outsideSelection);
   // 用时间条的强弱区分主题；姓名仍可读，方便在图上继续选择。
   return { selected, isCompared, relatedInfo, dim, contextLabel: dim && !state.focusMode };
@@ -1150,7 +1149,7 @@ function drawRelations(
   selectedPersonId?: string,
   _relatedMap?: Map<string, RelatedPersonInfo>,
 ): void {
-  const selectionId = selectedPersonId ?? (state.selected?.kind === 'person' ? state.selected.id : null);
+  const selectionId = selectedPersonId ?? activeFocusPersonId();
   const topic = state.topic;
   if (!selectionId || !topic || !topic.relations) return;
   const C = skinPalette();

@@ -182,15 +182,8 @@ export function TimelinePage() {
             <span role="status" />
             <button type="button">重试</button>
           </div>
-          <div id="stage">
-            <canvas
-              id="chart"
-              tabIndex={0}
-              role="img"
-              aria-label="历史时间轴。使用左右方向键平移，加减键缩放；也可打开当前时间窗内的人物与事件列表选择对象。"
-              aria-describedby="timeline-description"
-            />
-            <div className="lt-focus-pill" id="focus-pill" hidden aria-live="polite">
+          <div className="lt-focus-pill" id="focus-pill" hidden aria-live="polite">
+            <div className="lt-focus-pill-main">
               <span className="lt-focus-pill-icon" aria-hidden="true">
                 <svg
                   width="16"
@@ -207,6 +200,8 @@ export function TimelinePage() {
                 </svg>
               </span>
               <span className="lt-focus-pill-text" id="focus-pill-text" />
+            </div>
+            <div className="lt-focus-pill-actions">
               <button
                 type="button"
                 className="lt-focus-pill-btn lt-focus-pill-btn-sub"
@@ -227,6 +222,15 @@ export function TimelinePage() {
                 恢复全览
               </button>
             </div>
+          </div>
+          <div id="stage">
+            <canvas
+              id="chart"
+              tabIndex={0}
+              role="img"
+              aria-label="历史时间轴。使用左右方向键平移，加减键缩放；也可打开当前时间窗内的人物与事件列表选择对象。"
+              aria-describedby="timeline-description"
+            />
             <div className="lt-gesture-hint" id="gesture-hint" hidden aria-hidden="true">
               {typeof window !== 'undefined' && window.matchMedia('(pointer: coarse)').matches
                 ? '拖动平移 · 双指缩放 · 轻点查看详情'

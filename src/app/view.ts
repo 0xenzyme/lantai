@@ -13,7 +13,7 @@ import { BAR_H, ROW_GAP, buildEventLayout, topicPeopleForView } from './layout';
 import { TYPE_NAMES } from './skins';
 import { esc, fmtYear } from './util';
 import { availableEvents, draw, skinPalette } from './render';
-import { dom, getHooks, state, STORAGE, type Selection } from './runtime';
+import { activeFocusPersonId, dom, getHooks, state, STORAGE, type Selection } from './runtime';
 
 // ---------- 详情卡 ----------
 
@@ -213,16 +213,24 @@ export function hideCard(): void {
   dom.cardActions.replaceChildren();
   syncCardModal();
   state.selected = null;
-  const hadFocus = state.focusMode;
-  state.focusMode = false;
-  state.comparedPersonIds?.clear();
-  state.compareShowRelations = false;
-  state.comparePickMode = false;
-  getHooks().syncSearchCompareUi?.();
-  if (hadFocus) {
+  const keepFocus = state.line === 'people' && state.focusMode && Boolean(state.focusAnchorId);
+  if (!keepFocus) {
+    const hadFocus = state.focusMode;
+    state.focusMode = false;
+    state.focusAnchorId = null;
+    state.comparedPersonIds?.clear();
+    state.compareShowRelations = false;
+    if (hadFocus) {
+      getHooks().rebuildLayout();
+      getHooks().syncFocusPill?.();
+    }
+  } else {
+    getHooks().resizeChart();
     getHooks().rebuildLayout();
     getHooks().syncFocusPill?.();
   }
+  state.comparePickMode = false;
+  getHooks().syncSearchCompareUi?.();
   announce('已关闭详情');
   draw();
   getHooks().syncTimelineUrl();
@@ -238,6 +246,7 @@ export function hideCardSilent(): void {
   state.selected = null;
   const hadFocus = state.focusMode;
   state.focusMode = false;
+  state.focusAnchorId = null;
   state.comparedPersonIds?.clear();
   state.compareShowRelations = false;
   state.comparePickMode = false;
@@ -360,17 +369,14 @@ export interface SearchHit {
 }
 
 function selectedPersonDisplay(): string {
-  if (state.line !== 'people' || state.selected?.kind !== 'person') return '';
-  const id = state.selected.id;
+  const id = activeFocusPersonId();
+  if (!id) return '';
   const person = state.topic?.people.find((item) => item.id === id) ?? state.library.personById.get(id);
   return person?.display || person?.name || id;
 }
 
 export function runMultiCompareSearch(query: string): MultiCompareMatch | null {
-  const anchorId =
-    state.comparePickMode && state.line === 'people' && state.selected?.kind === 'person'
-      ? state.selected.id
-      : undefined;
+  const anchorId = state.comparePickMode ? (activeFocusPersonId() ?? undefined) : undefined;
   return matchMultiPersonCompare(query, state.library.people, state.library.eventSearch, anchorId);
 }
 
@@ -423,12 +429,13 @@ export function runSearch(query: string): SearchHit[] {
 
 export function renderSearchResults(query: string): void {
   const trimmed = query.trim();
-  const canCompare = Boolean(state.line === 'people' && state.selected?.kind === 'person');
+  const anchorId = activeFocusPersonId();
+  const canCompare = Boolean(anchorId);
   const pickMode = canCompare && state.comparePickMode;
   const selectedName = selectedPersonDisplay();
   const multiMatch = runMultiCompareSearch(query);
   const rawHits = runSearch(query);
-  const hits = pickMode ? rawHits.filter((hit) => hit.kind === 'person' && hit.id !== state.selected?.id) : rawHits;
+  const hits = pickMode ? rawHits.filter((hit) => hit.kind === 'person' && hit.id !== anchorId) : rawHits;
 
   if (trimmed.length === 0) {
     if (pickMode) {
@@ -467,7 +474,7 @@ export function renderSearchResults(query: string): void {
   const hitsHtml = hits
     .map((hit) => {
       const isPerson = hit.kind === 'person';
-      const isSelected = isPerson && state.selected?.id === hit.id;
+      const isSelected = isPerson && anchorId === hit.id;
       const isCompared = isPerson && Boolean(state.comparedPersonIds?.has(hit.id));
       if (pickMode) {
         return `
