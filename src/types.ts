@@ -172,6 +172,36 @@ export interface PersonDetail extends LinkedProse {
 export type CollectionView = 'overview' | 'members' | 'timeline' | 'relations' | 'events' | 'works' | 'route';
 
 export const FAMILY_COLLECTION_TAG = '世家大族';
+/** 世家在受控词表体系组里的词条 id，也是群像目录一级切换的取值：世家视图的规范地址是 /collections?tag=family。 */
+export const FAMILY_COLLECTION_TAG_ID = 'family';
+
+/** 受控群像标签词表的一个词条。群像 tags 里写的就是词条的 name。 */
+export interface CollectionTagTerm {
+  id: string;
+  name: string;
+  /** 取值口径，只给编辑看，不随目录下发。 */
+  note?: string;
+}
+
+/** 词表的一组。正本在 pipeline/vocab/collection-tags.json；组 id 兼作目录筛选的 query 参数名。 */
+export interface CollectionTagGroup {
+  id: string;
+  name: string;
+  note?: string;
+  tags: CollectionTagTerm[];
+}
+
+export type CollectionTagVocabulary = CollectionTagGroup[];
+
+/** 编译进 index.json 的词表词条：只带目录筛选要用的 id 与 name。 */
+export type CompiledCollectionTagTerm = Pick<CollectionTagTerm, 'id' | 'name'>;
+
+/** 编译进 index.json 的词表：一组词条，不带口径说明。 */
+export interface CompiledCollectionTagGroup {
+  id: string;
+  name: string;
+  tags: CompiledCollectionTagTerm[];
+}
 
 export interface CollectionRouteStep {
   order: number;
@@ -576,6 +606,8 @@ export interface Catalog {
   /** 三条内容线。人物按专题组织，军事与历史事件按时间组织。 */
   lines?: CatalogLine[];
   collectionCategories?: VocabTerm[];
+  /** 群像目录的受控标签词表（身份、主题、郡望地域），编译期自 pipeline/vocab/ 带入；体系组由一级切换承担，不下发。旧版目录可缺省。 */
+  collectionTags?: CompiledCollectionTagGroup[];
   editorial?: HomeEditorial;
   /** 首页纪事的完整事件记录（编译期解析 editorial.events，按展示顺序排列），首页因此无需下载两条事件线。 */
   homeEvents?: EventRecord[];

@@ -6,7 +6,11 @@ import { CollectionMarkdownError, readCollectionMarkdown } from './collection-md
 import { ConceptMarkdownError, readConceptMarkdown } from './concept-md';
 import { PathMarkdownError, readPathMarkdown } from './path-md';
 import { PersonMarkdownError, publishedPersonMarkdown, readContentMarkdown } from './person-md';
+import { FAMILY_COLLECTION_TAG, FAMILY_COLLECTION_TAG_ID } from '../src/types';
 import type {
+  CollectionTagGroup,
+  CollectionTagTerm,
+  CollectionTagVocabulary,
   ComparePreset,
   DynastyProfile,
   HomeEditorial,
@@ -52,6 +56,69 @@ function readEditorialList<T>(path: string, key: string): T[] | undefined {
   return items as T[];
 }
 
+const COLLECTION_TAG_ID = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
+/** 目录按组 id 认筛选维度：体系组走一级切换，地域组只在世家视图出现，其余各组在专题视图各占一行。 */
+export const COLLECTION_TAG_GROUP_IDS = ['system', 'identity', 'theme', 'region'] as const;
+
+/**
+ * 词表自身先过一遍，坏了就加载失败。词条 id 全表唯一，它兼作目录的 query 参数值；词条 name 全表唯一，
+ * 它就是群像 tags 里的写法；体系组必须正好是「世家大族」，否则 ?tag=family 与前端常量会对不上。
+ */
+export function parseCollectionTagVocabulary(value: unknown, path: string): CollectionTagVocabulary {
+  if (!Array.isArray(value)) throw new Error(`${path} 必须是分组数组`);
+  const problems: string[] = [];
+  const groupIds = new Set<string>();
+  const termIds = new Set<string>();
+  const names = new Set<string>();
+  value.forEach((input: unknown, index: number) => {
+    const at = `${path} 第 ${index + 1} 组`;
+    if (!input || typeof input !== 'object' || Array.isArray(input)) {
+      problems.push(`${at}不是对象`);
+      return;
+    }
+    const group = input as Partial<CollectionTagGroup>;
+    if (typeof group.id !== 'string' || !(COLLECTION_TAG_GROUP_IDS as readonly string[]).includes(group.id)) {
+      problems.push(`${at}的 id 必须是 ${COLLECTION_TAG_GROUP_IDS.join('、')} 之一`);
+    } else if (groupIds.has(group.id)) problems.push(`分组 id 重复：${group.id}`);
+    else groupIds.add(group.id);
+    if (typeof group.name !== 'string' || !group.name.trim()) problems.push(`${at}缺少 name`);
+    if (!Array.isArray(group.tags) || group.tags.length === 0) {
+      problems.push(`${at}的 tags 必须是非空数组`);
+      return;
+    }
+    group.tags.forEach((input: unknown, termIndex: number) => {
+      const termAt = `${at}第 ${termIndex + 1} 个词条`;
+      if (!input || typeof input !== 'object' || Array.isArray(input)) {
+        problems.push(`${termAt}不是对象`);
+        return;
+      }
+      const term = input as Partial<CollectionTagTerm>;
+      if (typeof term.id !== 'string' || !COLLECTION_TAG_ID.test(term.id)) {
+        problems.push(`${termAt}的 id 必须是小写 kebab-case`);
+      } else if (termIds.has(term.id)) problems.push(`词条 id 重复：${term.id}`);
+      else termIds.add(term.id);
+      if (typeof term.name !== 'string' || !term.name.trim()) problems.push(`${termAt}缺少 name`);
+      else if (names.has(term.name)) problems.push(`词条 name 重复：${term.name}`);
+      else names.add(term.name);
+    });
+  });
+  const system = (value as Partial<CollectionTagGroup>[]).find((group) => group?.id === 'system');
+  const systemTags = system?.tags as Partial<CollectionTagTerm>[] | undefined;
+  if (!systemTags) problems.push(`${path} 缺少体系组 system`);
+  else if (
+    systemTags.length !== 1 ||
+    systemTags[0].id !== FAMILY_COLLECTION_TAG_ID ||
+    systemTags[0].name !== FAMILY_COLLECTION_TAG
+  ) {
+    problems.push(`${path} 的体系组必须正好是 ${FAMILY_COLLECTION_TAG_ID}／${FAMILY_COLLECTION_TAG} 一个词条`);
+  }
+  if (!(value as Partial<CollectionTagGroup>[]).some((group) => group?.id === 'region')) {
+    problems.push(`${path} 缺少地域组 region`);
+  }
+  if (problems.length > 0) throw new Error(problems.join('\n'));
+  return value as CollectionTagVocabulary;
+}
+
 export function loadPipeline(
   root: string,
   options: { allowEventIndexDrift?: boolean; allowTopicIndexDrift?: boolean } = {},
@@ -72,6 +139,11 @@ export function loadPipeline(
   const placesPath = join(root, 'vocab/places.json');
   const places = existsSync(placesPath) ? readJson<PlaceRecord[]>(placesPath) : [];
   const collectionCategories = readJson<VocabFile[]>(join(root, 'vocab/collection-categories.json'));
+  // 词表缺席时返回 undefined：测试与工具会拼出只含部分文件的管线目录。正式仓库缺文件由 collections:check 报错。
+  const collectionTagsPath = join(root, 'vocab/collection-tags.json');
+  const collectionTags = existsSync(collectionTagsPath)
+    ? parseCollectionTagVocabulary(readJson<unknown>(collectionTagsPath), 'pipeline/vocab/collection-tags.json')
+    : undefined;
   const dynastyProfiles = new Map<string, DynastyProfile>();
   const dynastyProfilePaths = new Map<string, string>();
   const profileDir = join(root, 'dynasties');
@@ -276,6 +348,7 @@ export function loadPipeline(
     comparePresets,
     yearSlices,
     collectionCategories,
+    collectionTags,
     people,
     personPaths,
     events,

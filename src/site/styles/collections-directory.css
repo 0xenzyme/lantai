@@ -1,0 +1,49 @@
+/*
+  群像目录的一级切换：专题与世家大族是两条浏览线，比下面的时代、主分类、标签高一层。
+  桌面与窄屏都是并排的两个文字按钮，不收进下拉；选中态沿用筛选行的深木底，全站皮肤变量取色。
+*/
+.lt-collection-tier {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 3px;
+  margin-block: 6px;
+  padding: 3px;
+  border: 1px solid var(--lt-border);
+  border-radius: 8px;
+  background: var(--lt-surface-sunken);
+}
+
+.lt-collection-tier-choice {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 0.3em;
+  min-height: 40px;
+  padding: 7px 10px;
+  border-radius: 6px;
+  color: var(--lt-ink-secondary);
+  font: 600 15px/1.4 var(--font-sans);
+  text-decoration: none;
+}
+
+.lt-collection-tier-choice:hover {
+  background: var(--lt-surface);
+  color: var(--lt-ink);
+}
+
+.lt-collection-tier-choice[aria-current] {
+  background: var(--lt-wood);
+  color: var(--lt-wood-text);
+}
+
+.lt-collection-tier-choice small {
+  font-size: 0.8em;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 767px) {
+  .lt-collection-tier-choice {
+    min-height: 44px;
+  }
+}

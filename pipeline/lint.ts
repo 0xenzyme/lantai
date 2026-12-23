@@ -4,7 +4,14 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 import { bioLinkProblems, memberGroupReferenceProblems } from '../src/contract';
-import { FAMILY_COLLECTION_TAG, type Catalog, type CollectionView, type PlaceRecord, type Topic } from '../src/types';
+import {
+  FAMILY_COLLECTION_TAG,
+  type Catalog,
+  type CollectionTagVocabulary,
+  type CollectionView,
+  type PlaceRecord,
+  type Topic,
+} from '../src/types';
 import { dynastyHits } from './compile';
 import type {
   CandidateEntry,
@@ -1580,7 +1587,7 @@ export const COLLECTION_VIEW_GATE_THRESHOLDS = {
   featuredFullCount: 3,
 } as const;
 
-/** 清单与统计里的固定顺序：先视图，再字段。 */
+/** 清单与统计里的固定顺序：先视图，再字段；标签三项排最后，它们由 P1-H1 的标签清洗收口。 */
 export const COLLECTION_VIEW_GATE_CODES = [
   'RELATIONS_INCOMPLETE',
   'RELATIONS_VIEW_MISSING',
@@ -1594,6 +1601,9 @@ export const COLLECTION_VIEW_GATE_CODES = [
   'PATH_MISSING',
   'EVENTS_VIEW_MISSING',
   'EVENTS_SINGLE',
+  'TAG_UNKNOWN',
+  'TAGS_MISSING',
+  'FAMILY_REGION_MISSING',
 ] as const;
 
 export type CollectionViewGateCode = (typeof COLLECTION_VIEW_GATE_CODES)[number];
@@ -1611,6 +1621,9 @@ export const COLLECTION_VIEW_GATE_LABELS: Record<CollectionViewGateCode, string>
   PATH_MISSING: '缺 path',
   EVENTS_VIEW_MISSING: '有纪事未开 events 视图',
   EVENTS_SINGLE: 'events 仅 1 条纪事',
+  TAG_UNKNOWN: 'tags 不在受控词表',
+  TAGS_MISSING: '缺 tags',
+  FAMILY_REGION_MISSING: '世家缺郡望地域标签',
 };
 
 export interface CollectionViewGateProblem {
@@ -1682,8 +1695,29 @@ export interface CollectionViewAudit {
     /** 成员或关联人物参与过、群像尚未挂接的已发布纪事 */
     unattached: CollectionUnattachedEvent[];
   };
+  /** 词表加载后才查：词表外的 tags，以及命中的郡望地域标签 */
+  tags: {
+    unknown: string[];
+    regions: string[];
+  };
   problems: CollectionViewGateProblem[];
 }
+
+/** 标签门禁要查的两样：全部词条的 name，以及地域组的 name。词表未加载时返回 undefined，不做标签门禁。 */
+export interface CollectionTagIndex {
+  names: Set<string>;
+  regions: string[];
+}
+
+export function collectionTagIndex(vocabulary: CollectionTagVocabulary | undefined): CollectionTagIndex | undefined {
+  if (!vocabulary) return undefined;
+  return {
+    names: new Set(vocabulary.flatMap((group) => group.tags.map((tag) => tag.name))),
+    regions: (vocabulary.find((group) => group.id === 'region')?.tags ?? []).map((tag) => tag.name),
+  };
+}
+
+const COLLECTION_TAGS_PATH = 'pipeline/vocab/collection-tags.json';
 
 /** 与前端 memberRoster 同一口径：按阅读顺序逐段渲染，同一个组再次出现就会重复标题。 */
 function splitMemberGroups(members: RegistryCollection['members']): string[] {
@@ -1718,6 +1752,7 @@ function auditCollectionViews(
   placeById: ReadonlyMap<string, PlaceRecord>,
   eventsByPerson: ReadonlyMap<string, number[]>,
   orderedEvents: RegistryEvent[],
+  tagIndex: CollectionTagIndex | undefined,
 ): CollectionViewAudit {
   const thresholds = COLLECTION_VIEW_GATE_THRESHOLDS;
   const views = collection.views;
@@ -1857,6 +1892,28 @@ function auditCollectionViews(
   if (has('events') && attachedIds.size === 1)
     add('EVENTS_SINGLE', 'events 视图仅 1 条纪事，待从成员已关联的纪事中补挂');
 
+  // 标签口径见 docs/内容规划.md Q2：tags 只能取词表内的值，一题一个身份标签加若干主题标签，世家另带郡望地域标签。
+  const tags = collection.tags ?? [];
+  const unknown = tagIndex ? tags.filter((tag) => !tagIndex.names.has(tag)) : [];
+  const regions = tagIndex ? tags.filter((tag) => tagIndex.regions.includes(tag)) : [];
+  if (tagIndex) {
+    if (unknown.length > 0) {
+      add(
+        'TAG_UNKNOWN',
+        `tags 里有 ${unknown.length} 个不在受控词表 ${COLLECTION_TAGS_PATH}：${unknown.join('、')}；题目异名进 aliases，能对应词表的替换，其余删除`,
+      );
+    }
+    if (!family && tags.length === 0) {
+      add('TAGS_MISSING', `published 群像没有 tags；按受控词表 ${COLLECTION_TAGS_PATH} 取一个身份标签与若干主题标签`);
+    }
+    if (family && regions.length === 0) {
+      add(
+        'FAMILY_REGION_MISSING',
+        `世家大族缺郡望地域标签；从受控词表 ${COLLECTION_TAGS_PATH} 的地域组取一个：${tagIndex.regions.join('、')}`,
+      );
+    }
+  }
+
   return {
     id: collection.id,
     path,
@@ -1889,6 +1946,7 @@ function auditCollectionViews(
     featured,
     paths,
     events: { declared: has('events'), attached: attachedIds.size, unattached },
+    tags: { unknown, regions },
     problems,
   };
 }
@@ -1910,6 +1968,7 @@ export function analyzeCollectionViewGates(data: PipelineData): CollectionViewAu
       else eventsByPerson.set(personId, [index]);
     }
   });
+  const tagIndex = collectionTagIndex(data.collectionTags);
   return [...data.collections.values()]
     .sort((left, right) => left.id.localeCompare(right.id))
     .map((collection) =>
@@ -1922,6 +1981,7 @@ export function analyzeCollectionViewGates(data: PipelineData): CollectionViewAu
         placeById,
         eventsByPerson,
         orderedEvents,
+        tagIndex,
       ),
     );
 }
@@ -1995,6 +2055,8 @@ export interface CollectionViewGateSummary {
   featuredEmpty: number;
   /** 只统计已声明 events 的群像 */
   events: { declared: number; single: number; withUnattached: number };
+  /** 已发布群像 tags 里的词表外词条：出现次数、去重个数，以及只被一组使用的个数（对应 F-39 的一次性散词） */
+  tags: { withUnknown: number; unknownUses: number; unknownTerms: number; unknownSingles: number };
 }
 
 export function summarizeCollectionViewGates(audit: CollectionViewAudit[]): CollectionViewGateSummary {
@@ -2010,6 +2072,10 @@ export function summarizeCollectionViewGates(audit: CollectionViewAudit[]): Coll
   const declaredEvents = audit.filter((entry) => entry.events.declared);
   const declaredRoutes = audit.filter((entry) => entry.route.declared);
   const families = audit.filter((entry) => entry.family);
+  const unknownUses = new Map<string, number>();
+  for (const entry of audit) {
+    for (const tag of new Set(entry.tags.unknown)) unknownUses.set(tag, (unknownUses.get(tag) ?? 0) + 1);
+  }
   return {
     total: audit.length,
     family: families.length,
@@ -2054,6 +2120,12 @@ export function summarizeCollectionViewGates(audit: CollectionViewAudit[]): Coll
       declared: declaredEvents.length,
       single: declaredEvents.filter((entry) => entry.events.attached === 1).length,
       withUnattached: audit.filter((entry) => entry.events.unattached.length > 0).length,
+    },
+    tags: {
+      withUnknown: audit.filter((entry) => entry.tags.unknown.length > 0).length,
+      unknownUses: sum(audit.map((entry) => entry.tags.unknown.length)),
+      unknownTerms: unknownUses.size,
+      unknownSingles: [...unknownUses.values()].filter((count) => count === 1).length,
     },
   };
 }

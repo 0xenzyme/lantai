@@ -8,6 +8,7 @@ import { collectionGapReport, formatGapReport, parseGapOptions } from '../pipeli
 import {
   analyzeCollectionViewGates,
   COLLECTION_VIEW_GATES_STRICT,
+  collectionTagIndex,
   collectionViewGateMessages,
   p1g1Scope,
   summarizeCollectionViewGates,
@@ -19,6 +20,7 @@ import {
   FAMILY_COLLECTION_TAG,
   type CollectionMember,
   type CollectionRouteStep,
+  type CollectionTagVocabulary,
   type CollectionView,
   type PersonWork,
   type PlaceRecord,
@@ -849,7 +851,142 @@ test('汇总口径：世家缺分组与局部覆盖分开计数，works、events
     PATH_MISSING: 0,
     EVENTS_VIEW_MISSING: 0,
     EVENTS_SINGLE: 2,
+    TAG_UNKNOWN: 0,
+    TAGS_MISSING: 0,
+    FAMILY_REGION_MISSING: 0,
   });
+});
+
+const vocabulary: CollectionTagVocabulary = [
+  { id: 'system', name: '体系', tags: [{ id: 'family', name: FAMILY_COLLECTION_TAG }] },
+  {
+    id: 'identity',
+    name: '身份',
+    tags: [
+      { id: 'diwang', name: '帝王' },
+      { id: 'mingchen', name: '名臣' },
+    ],
+  },
+  { id: 'theme', name: '主题', tags: [{ id: 'shici', name: '诗词' }] },
+  {
+    id: 'region',
+    name: '郡望地域',
+    tags: [
+      { id: 'guanzhong', name: '关中' },
+      { id: 'hedong', name: '河东' },
+    ],
+  },
+];
+/** 带词表的管线数据；其余同 library。 */
+const tagged = (input: RegistryCollection, overrides: Partial<PipelineData> = {}): PipelineData => ({
+  ...library(input),
+  collectionTags: vocabulary,
+  ...overrides,
+});
+/** 分组齐全的世家，免得分组覆盖率的告警干扰标签门禁的断言。 */
+const familyPlaced = (tags: string[], overrides: Partial<RegistryCollection> = {}): RegistryCollection =>
+  collection({ ...allGrouped(2), tags: [FAMILY_COLLECTION_TAG, ...tags], ...overrides });
+
+test('标签门禁：词表外的 tags 逐个报出，非世家缺 tags 告警，世家另须带郡望地域标签', () => {
+  const unknown = auditOf(tagged(collection({ tags: ['名臣', '开国君主', '秦末'] })));
+  assert.deepEqual(codes(unknown), ['TAG_UNKNOWN']);
+  assert.match(
+    unknown.problems[0].message,
+    /^tags 里有 2 个不在受控词表 pipeline\/vocab\/collection-tags\.json：开国君主、秦末；题目异名进 aliases，能对应词表的替换，其余删除$/,
+  );
+  assert.deepEqual(unknown.tags, { unknown: ['开国君主', '秦末'], regions: [] });
+
+  const missing = auditOf(tagged(collection()));
+  assert.deepEqual(codes(missing), ['TAGS_MISSING']);
+  assert.match(
+    missing.problems[0].message,
+    /^published 群像没有 tags；按受控词表 pipeline\/vocab\/collection-tags\.json 取一个身份标签与若干主题标签$/,
+  );
+  assert.deepEqual(missing.tags, { unknown: [], regions: [] });
+
+  const regionless = auditOf(tagged(familyPlaced(['名臣'])));
+  assert.deepEqual(codes(regionless), ['FAMILY_REGION_MISSING']);
+  assert.match(
+    regionless.problems[0].message,
+    /^世家大族缺郡望地域标签；从受控词表 pipeline\/vocab\/collection-tags\.json 的地域组取一个：关中、河东$/,
+  );
+  // 世家不要求身份标签；词表内的标签齐全就没有标签待治项。
+  const placed = auditOf(tagged(familyPlaced(['河东', '诗词'])));
+  assert.deepEqual(codes(placed), []);
+  assert.deepEqual(placed.tags, { unknown: [], regions: ['河东'] });
+  assert.deepEqual(codes(auditOf(tagged(collection({ tags: ['帝王', '诗词'] })))), []);
+});
+
+test('标签门禁与其余门禁同一档：默认 warning，切到错误态为 error；draft 同样不查', () => {
+  const entry = auditOf(tagged(collection({ tags: [FAMILY_COLLECTION_TAG, '散词'] })));
+  const messages = collectionViewGateMessages([entry]);
+  assert.deepEqual(
+    messages.map(({ message }) => message.slice(0, message.indexOf(']') + 1)),
+    ['[COLLECTION_GROUPS_COVERAGE]', '[COLLECTION_TAG_UNKNOWN]', '[COLLECTION_FAMILY_REGION_MISSING]'],
+  );
+  assert.deepEqual(
+    collectionViewGateMessages([entry], true).map(({ level }) => level),
+    ['error', 'error', 'error'],
+  );
+
+  const draft = collection({ id: 'draft-series', status: 'draft', tags: ['散词'] });
+  draft.members.forEach((item) => {
+    item.featured = undefined;
+  });
+  assert.deepEqual(
+    analyzeCollectionViewGates(
+      tagged(draft, {
+        collections: new Map(),
+        draftCollections: new Map([[draft.id, draft]]),
+      }),
+    ),
+    [],
+  );
+});
+
+test('词表未加载时不做标签门禁；空词表把所有标签都当作词表外', () => {
+  assert.deepEqual(codes(auditOf(library(collection()))), []);
+  assert.equal(collectionTagIndex(undefined), undefined);
+  const empty = analyzeCollectionViewGates({ ...library(collection({ tags: ['名臣'] })), collectionTags: [] });
+  assert.deepEqual(codes(empty[0]), ['TAG_UNKNOWN']);
+  assert.deepEqual(empty[0].tags, { unknown: ['名臣'], regions: [] });
+});
+
+test('汇总与缺口清单统计词表外标签：出现次数、去重个数、一次性个数，并逐组列出词表外的标签', () => {
+  const inputs = [
+    collection({ id: 'a', tags: ['名臣', '散词甲', '散词乙'] }),
+    collection({ id: 'b', tags: ['散词甲', '散词丙'] }),
+    collection({ id: 'c', tags: ['帝王'] }),
+    collection({ id: 'd' }),
+    familyPlaced([], { id: 'e' }),
+    familyPlaced(['关中'], { id: 'f' }),
+  ];
+  const report = collectionGapReport(
+    tagged(collection(), { collections: new Map(inputs.map((input) => [input.id, input])) }),
+  );
+  const { summary } = report;
+  assert.deepEqual(summary.tags, { withUnknown: 2, unknownUses: 4, unknownTerms: 3, unknownSingles: 2 });
+  assert.equal(summary.byCode.TAG_UNKNOWN, 2);
+  assert.equal(summary.byCode.TAGS_MISSING, 1);
+  assert.equal(summary.byCode.FAMILY_REGION_MISSING, 1);
+  // 每项待治只有一个代码：按类求和等于总数。
+  assert.equal(
+    Object.values(summary.byCode).reduce((total, count) => total + count, 0),
+    summary.problems,
+  );
+  const lines = formatGapReport(report).split('\n');
+  assert.ok(
+    lines.includes(
+      '  tags：缺 tags 1 组、世家缺郡望地域标签 1 组、词表外词条 3 个（出现 4 次、涉及 2 组、一次性 2 个）',
+    ),
+  );
+  assert.ok(lines.includes('  待治：tags 不在受控词表（散词甲、散词乙）'), lines.join('\n'));
+  assert.ok(lines.includes('  待治：缺 tags'));
+  assert.ok(lines.includes('  待治：世家缺郡望地域标签'));
+  // 标签齐全的群像仍是「无缺口」。
+  const clean = lines.indexOf('[c] 测试群像｜2 人｜非世家');
+  assert.ok(clean > 0);
+  assert.equal(lines[clean + 2], '  无缺口');
 });
 
 test('真实内容：清单覆盖 content/collections/ 的全部已发布群像，已引用数不超过已核验数', () => {

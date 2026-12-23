@@ -62,6 +62,17 @@ function report(messages: LintMessage[]): void {
   }
 }
 
+function tagSummaryText(tags: CollectionViewGateSummary['tags']): string {
+  return `词表外词条 ${tags.unknownTerms} 个（出现 ${tags.unknownUses} 次、涉及 ${tags.withUnknown} 组、一次性 ${tags.unknownSingles} 个）`;
+}
+
+/** 标签门禁要有词表才查得动；正式仓库缺文件是硬伤，不能在警告态下静默跳过。 */
+function requireCollectionTags(data: PipelineData): void {
+  if (data.collectionTags) return;
+  console.error('error pipeline/vocab/collection-tags.json: 受控标签词表缺失，标签门禁无法执行');
+  process.exit(1);
+}
+
 /** 视图门禁按 COLLECTION_VIEW_GATES_STRICT 报 warning 或 error；错误态下列完全部再以非零码退出。 */
 function reportCollectionViewGates(audit: CollectionViewAudit[]): void {
   const summary = summarizeCollectionViewGates(audit);
@@ -79,6 +90,7 @@ function reportCollectionViewGates(audit: CollectionViewAudit[]): void {
   for (const code of COLLECTION_VIEW_GATE_CODES) {
     if (summary.byCode[code] > 0) console.log(`  ${COLLECTION_VIEW_GATE_LABELS[code]}：${summary.byCode[code]} 组`);
   }
+  console.log(`  标签：${tagSummaryText(summary.tags)}`);
   if (level === 'error') {
     console.error(`视图门禁处于错误态，${summary.problems} 项待治；逐组清单见 npm run collections:gaps -- --audit`);
     process.exit(1);
@@ -91,6 +103,7 @@ function commandCheck(): void {
   report(files.flatMap((file) => file.messages));
   const data = loadPipeline(pipelineRoot);
   report(lintCollections(data));
+  requireCollectionTags(data);
   reportCollectionViewGates(analyzeCollectionViewGates(data));
   console.log(`collections check passed：模板 1，索引 1，已发布 ${publishedCollectionMarkdown(files).length} 个`);
 }
@@ -213,7 +226,16 @@ function formatCollectionGap(entry: CollectionViewAudit): string[] {
     } 名｜探索路径 ${entry.paths} 条｜纪事：已挂 ${events.attached} 条，未挂接 ${events.unattached.length} 条`,
   ];
   if (entry.problems.length > 0) {
-    const labels = [...new Set(entry.problems.map((problem) => COLLECTION_VIEW_GATE_LABELS[problem.code]))];
+    // 词表外的标签直接列出来，P1-H1 清洗时不必再翻文件。
+    const labels = [
+      ...new Set(
+        entry.problems.map((problem) =>
+          problem.code === 'TAG_UNKNOWN'
+            ? `${COLLECTION_VIEW_GATE_LABELS.TAG_UNKNOWN}（${entry.tags.unknown.join('、')}）`
+            : COLLECTION_VIEW_GATE_LABELS[problem.code],
+        ),
+      ),
+    ];
     lines.push(`  待治：${labels.join('、')}`);
   }
   if (relations.missing.length > 0) {
@@ -255,6 +277,7 @@ export function formatGapReport(report: CollectionGapReport): string {
     `  works：已声明 ${summary.works.declared} 组，其中作者不足一半 ${summary.works.belowHalf} 组、仅 1 人有作品 ${summary.works.singleAuthor} 组、仅 1 件作品 ${summary.works.singleWork} 组；达标而漏开 ${summary.byCode.WORKS_VIEW_MISSING} 组`,
     `  route：已声明 ${summary.route.declared} 组，节点坐标齐全 ${summary.route.plottable} 组，缺坐标节点 ${summary.route.missingSteps} 个`,
     `  featuredMembers 为空 ${summary.featuredEmpty} 组；path ${summary.withPath}/${summary.total} 组；events 已声明 ${summary.events.declared} 组，其中仅 1 条纪事 ${summary.events.single} 组；成员已参与而未挂接的纪事涉及 ${summary.events.withUnattached} 组`,
+    `  tags：缺 tags ${summary.byCode.TAGS_MISSING} 组、世家缺郡望地域标签 ${summary.byCode.FAMILY_REGION_MISSING} 组、${tagSummaryText(summary.tags)}`,
     `P1-G1 非世家集合 ${p1g1.ids.length} 组：≥ ${COLLECTION_VIEW_GATE_THRESHOLDS.groupMinMembers} 人 ${p1g1.large.length} 组、图内 ≥ ${COLLECTION_VIEW_GATE_THRESHOLDS.relationsGraphEdges} 条边而未开 relations 视图 ${p1g1.relationsViewMissing.length} 组、已声明且 ≥ ${COLLECTION_VIEW_GATE_THRESHOLDS.relationsGraphEdges} 条边 ${p1g1.relationsDeclared.length} 组`,
     `  ${p1g1.ids.join(' ') || '无'}`,
     '',
@@ -272,6 +295,7 @@ function commandGaps(args: string[]): void {
   }
   const data = loadPipeline(pipelineRoot);
   if (options.audit) {
+    requireCollectionTags(data);
     let report: CollectionGapReport;
     try {
       report = collectionGapReport(data, options.ids);

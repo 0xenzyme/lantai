@@ -27,6 +27,8 @@ import {
   type RegistryCollection,
   type CollectionDetail,
   type CollectionSummary,
+  type CollectionTagVocabulary,
+  type CompiledCollectionTagGroup,
   type ConceptDetail,
   type ConceptIndex,
   type ConceptSummary,
@@ -212,6 +214,16 @@ export function compileTopic(data: PipelineData, topicId: string): Topic {
   };
 }
 
+/**
+ * 目录筛选只认词条的 id 与 name，给编辑看的 note 不进首包；体系组（世家大族）由目录的一级切换承担，也不下发。
+ * 首包里只多出这一小段，N9 的首包红线见 tests/n9-first-package.test.ts。
+ */
+function compileCollectionTags(vocabulary: CollectionTagVocabulary): CompiledCollectionTagGroup[] {
+  return vocabulary
+    .filter((group) => group.id !== 'system')
+    .map(({ id, name, tags }) => ({ id, name, tags: tags.map(({ id, name }) => ({ id, name })) }));
+}
+
 export function compileCatalog(data: PipelineData): Catalog {
   return {
     contractVersion: CONTRACT_VERSION,
@@ -232,6 +244,7 @@ export function compileCatalog(data: PipelineData): Catalog {
     })),
     lines: LINES,
     collectionCategories: data.collectionCategories,
+    ...(data.collectionTags && { collectionTags: compileCollectionTags(data.collectionTags) }),
     editorial: data.homeEditorial,
   };
 }

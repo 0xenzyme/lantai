@@ -1,6 +1,7 @@
 import type {
   Accuracy,
   BioLink,
+  CollectionTagVocabulary,
   ComparePreset,
   DynastyTerm,
   EventCommander,
@@ -200,6 +201,8 @@ export interface PipelineData {
   comparePresets?: ComparePreset[];
   yearSlices?: YearSlice[];
   collectionCategories: VocabFile[];
+  /** 群像受控标签词表，正本 pipeline/vocab/collection-tags.json。文件缺席与手写夹具可缺省，此时不做标签门禁。 */
+  collectionTags?: CollectionTagVocabulary;
   people: Map<string, RegistryPerson>;
   /** 人物 id → 相对仓库根的源文件。存量 JSON 与新 Markdown 各一条。 */
   personPaths: Map<string, string>;

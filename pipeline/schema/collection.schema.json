@@ -15,7 +15,12 @@
     "listBasis": { "type": "string", "minLength": 1 },
     "summary": { "type": "string", "minLength": 1 },
     "body": { "type": "string", "minLength": 1 },
-    "tags": { "type": "array", "minItems": 1, "items": { "type": "string", "minLength": 1 } },
+    "tags": {
+      "description": "受控标签：取 pipeline/vocab/collection-tags.json 里词条的 name。published 群像的标签由 collections:check 的标签门禁校验。",
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string", "minLength": 1 }
+    },
     "featuredOrder": { "type": "integer" },
     "cover": { "$ref": "#/$defs/media" },
     "memberGroups": {
