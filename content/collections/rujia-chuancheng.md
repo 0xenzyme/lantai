@@ -134,6 +134,7 @@ views:
   - timeline
   - relations
   - events
+  - works
 defaultView: overview
 path:
   - label: 孔门授受

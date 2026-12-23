@@ -222,6 +222,12 @@ function renderToolbar(comparison: ComparisonResult, library: SiteLibrary): stri
             ? `<button type="button" class="lt-button lt-button-secondary" data-study-save-compare data-compare-ids="${escapeHtml(currentCsv)}" data-compare-labels="${escapeHtml(JSON.stringify(compareLabels))}">保存到书房</button><button type="button" class="lt-button lt-button-secondary" data-share-card="compare" data-share-payload="${escapeHtml(JSON.stringify(comparePayload))}">生成对比分享卡</button>`
             : ''
         }
+        ${
+          // 同一份名单带进年表，在时间轴上同屏看他们的生平；年表按 compare 恢复对比态。
+          canSaveOrShare
+            ? `<a class="lt-compare-text-action" href="/timeline?compare=${comparison.personIds.map((id) => encodeURIComponent(id)).join(',')}" data-timeline-link>在年表中同屏对比</a>`
+            : ''
+        }
         <button type="button" class="lt-compare-text-action" data-compare-copy>复制对比链接</button>
         <a class="lt-compare-text-action" href="/compare" data-site-link>清空重选</a>
         <span class="lt-compare-copy-status" data-compare-copy-status role="status" aria-live="polite"></span>

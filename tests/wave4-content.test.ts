@@ -152,7 +152,8 @@ test('王安石作品补齐，唐宋八大家与三曹激活 works 视图且通�
     sanCao.members.map((member) => member.id),
     ['cao-cao', 'cao-pi', 'cao-zhi'],
   );
-  assert.deepEqual(sanCao.views, ['overview', 'members', 'timeline', 'relations', 'works']);
+  // 三曹挂了 4 条纪事，Phase 0 补开 events 视图；works 视图自 Wave 4 起开放。
+  assert.deepEqual(sanCao.views, ['overview', 'members', 'timeline', 'relations', 'events', 'works']);
   assert.deepEqual(sanCao.dynasties, ['eastern-han', 'three-kingdoms']);
   assert.equal(sanCao.resolvedRelations.length, 3);
   for (const member of sanCao.people) {

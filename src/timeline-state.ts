@@ -18,6 +18,8 @@ export interface TimelineState {
   layers?: EntityGroups;
   strip?: boolean;
   scroll?: number;
+  /** 同屏对比：首位是主人物，其余是对比目标；至少两人才成立。 */
+  compare?: string[];
 }
 
 function viewportNumber(value: string | null): number | undefined {
@@ -32,6 +34,18 @@ function viewportYear(value: string | null): number | undefined {
   return year === 0 && value !== '0.0' ? undefined : year;
 }
 
+/** 对比名单去空、去重，保持主人物在先的顺序；人数上限由年表自己把关，地址只负责原样往返。 */
+export function compareIds(value: string | null): string[] {
+  return [
+    ...new Set(
+      (value ?? '')
+        .split(',')
+        .map((id) => id.trim())
+        .filter(Boolean),
+    ),
+  ];
+}
+
 export function parseTimelineState(search: string): TimelineState {
   const query = new URLSearchParams(search);
   const line = query.get('line');
@@ -44,6 +58,8 @@ export function parseTimelineState(search: string): TimelineState {
   if (line === 'people' || line === 'military' || line === 'history') state.line = line;
   if (query.get('person')) state.person = query.get('person')!;
   if (query.get('event')) state.event = query.get('event')!;
+  const compare = compareIds(query.get('compare'));
+  if (compare.length > 0) state.compare = compare;
   const from = viewportYear(query.get('from'));
   const to = viewportYear(query.get('to'));
   if (from !== undefined) state.from = from;
@@ -74,6 +90,7 @@ export function timelinePath(state: TimelineState): string {
   if (state.line) query.set('line', state.line);
   if (state.person) query.set('person', state.person);
   if (state.event) query.set('event', state.event);
+  if (state.compare?.length) query.set('compare', state.compare.join(','));
   if (state.from !== undefined) query.set('from', state.from === 0 ? '0.0' : String(state.from));
   if (state.to !== undefined) query.set('to', state.to === 0 ? '0.0' : String(state.to));
   if (state.chip && state.chip !== 'all') query.set('chip', state.chip);

@@ -214,6 +214,7 @@ test('M5 Chrome 真实儒家传承、来源往返、键盘和响应式', { timeo
       '人物年表',
       '人物关系',
       '相关纪事',
+      '成员作品',
     ]);
     assert.equal(await page.locator('.lt-collection-member-list > li').count(), 3);
     assert.equal(await page.locator('.lt-collection-path > li').count(), 3);

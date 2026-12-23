@@ -15,6 +15,7 @@ import {
   lifeDates,
   linkedParagraphs,
   linkedProse,
+  relatedReading,
   sourceList,
   studyBookmarkButton,
   type CredibilityTier,
@@ -335,6 +336,7 @@ export function renderConceptDetail(concept: ConceptDetail, library: SiteLibrary
     ${renderEvolutionSection(concept)}
     ${renderConceptEventsSection(concept)}
     ${renderConceptCollectionsSection(concept, library)}
+    ${relatedReading(concept.relatedPaths)}
     ${sourcesSection}
   </main>`;
 }

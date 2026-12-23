@@ -35,6 +35,7 @@ sources:
 works:
   - id: jinluan-miji
     title: 金銮密记
+    kind: book
     note: 《宋史·艺文志》著录一卷。
     sources:
       - work: 宋史
@@ -42,6 +43,7 @@ works:
         kind: classic
   - id: xianglian-xiaoji
     title: 香奁小集
+    kind: book
     note: 《宋史·艺文志》著录一卷。
     sources:
       - work: 宋史

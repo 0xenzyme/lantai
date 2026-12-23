@@ -30,7 +30,7 @@ consequences:
   - shutongwen
 sources:
   - work: 史记
-    part: 卷六·卷006）
+    part: 卷006 秦始皇本紀
     kind: classic
   - work: 资治通鉴
     part: 卷七

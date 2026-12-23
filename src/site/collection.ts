@@ -307,6 +307,10 @@ function collectionHero(collection: CollectionDetail, library: SiteLibrary): str
     .join('<span class="lt-meta-sep" aria-hidden="true">·</span>');
   return pageBanner({
     image: 'collections',
+    // 封面压在装饰横幅的右半幅；窄屏由样式隐藏，加载失败由页面移除，两处都露出下面的通用横幅。
+    overlay: collection.cover
+      ? `<img class="lt-collection-detail-cover" src="${escapeHtml(collection.cover.src)}" alt="${escapeHtml(collection.cover.alt)}" data-collection-cover decoding="async" />`
+      : undefined,
     title: collection.name,
     subtitle: collection.summary,
     subtitleLinks: collection.proseLinks?.summary,

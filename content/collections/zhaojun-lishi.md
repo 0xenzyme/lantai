@@ -41,14 +41,14 @@ members:
     order: 3
     groupId: xizu
     role: 记各镇地势，绘图置于篇首；在相位上屡与同僚李绛争论
-  - id: li-jiang
-    order: 4
-    groupId: dongzu
-    role: 入相前掌户部，不肯拿户部的钱进献内藏以求私恩
   - id: li-de-yu
-    order: 5
+    order: 4
     groupId: xizu
     role: 李吉甫之子，曾随父居贬所，父亲任相时避嫌不入台省
+  - id: li-jiang
+    order: 5
+    groupId: dongzu
+    role: 入相前掌户部，不肯拿户部的钱进献内藏以求私恩
 relations:
   - source: li-de-yu
     target: li-ji-fu

@@ -10,6 +10,7 @@ tags:
   - 辅政
   - 顾命
   - 权臣
+featuredOrder: 75
 members:
   - id: yi-yin
     order: 1

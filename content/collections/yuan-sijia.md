@@ -12,6 +12,7 @@ tags:
   - 元
   - 绘画
   - 文人画
+featuredOrder: 70
 members:
   - id: huang-gongwang
     order: 1

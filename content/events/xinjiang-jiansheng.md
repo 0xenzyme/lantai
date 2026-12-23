@@ -17,6 +17,7 @@ people:
 result: 新疆改建行省
 causes:
   - agubo-zhanzheng
+  - haifang-saifang-zhizheng
   - yili-heyue
 aliases:
   - 新疆行省

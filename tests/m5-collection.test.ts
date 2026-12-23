@@ -33,19 +33,21 @@ const library: SiteLibrary = {
   failures: [],
 };
 
-test('M5 真实 Collection 开放五个视图并保留显式关系', () => {
+test('M5 真实 Collection 开放六个视图并保留显式关系', () => {
   assert.equal(realCollection.id, 'rujia-chuancheng');
   const memberIds = realCollection.members.map((member) => member.id);
   assert.equal(memberIds.length, 30);
   for (const id of ['kong-zi', 'yan-hui', 'zeng-zi', 'zi-si', 'meng-zi', 'xun-zi', 'cheng-hao', 'cheng-yi', 'zhu-xi']) {
     assert.ok(memberIds.includes(id), `rujia-chuancheng 缺少 ${id}`);
   }
+  // 成员作品达标（18 人 73 件），Phase 0 补开 works 视图。
   assert.deepEqual(availableCollectionViews(realCollection), [
     'overview',
     'members',
     'timeline',
     'relations',
     'events',
+    'works',
   ]);
   assert.equal(realCollection.listType, 'curated');
   assert.equal(realCollection.resolvedRelations.length, 2);
@@ -201,7 +203,10 @@ test('M5 tab/defaultView/member 由 Collection 契约驱动，非法参数明确
   assert.equal(resolveCollectionView(generic, '').tab, 'members');
   assert.equal(collectionUrl(generic, { tab: 'members' }), '/collections/rujia-chuancheng');
   assert.equal(resolveCollectionView(realCollection, '?tab=events').tab, 'events');
-  assert.equal(resolveCollectionView(realCollection, '?tab=works').tab, 'overview');
+  // 视图以群像自己声明的为准：儒家传承已开 works，没声明的群像仍回退到概览。
+  assert.equal(resolveCollectionView(realCollection, '?tab=works').tab, 'works');
+  const withoutWorks = { ...realCollection, views: realCollection.views.filter((view) => view !== 'works') };
+  assert.equal(resolveCollectionView(withoutWorks, '?tab=works').tab, 'overview');
   assert.equal(resolveCollectionView(realCollection, '?tab=route').tab, 'overview');
 });
 

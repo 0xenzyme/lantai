@@ -10,6 +10,7 @@ tags:
   - 唐诗
   - 边塞
   - 开元天宝
+featuredOrder: 68
 members:
   - id: gao-shi
     order: 1

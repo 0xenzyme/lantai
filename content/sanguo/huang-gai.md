@@ -53,6 +53,7 @@ experiences:
       - work: 三國志
         part: 卷54·周瑜傳
         kind: classic
+    personalActivity: true
   - id: huanggai-wuling
     label: 领武陵太守平蛮夷乱并讨益阳山贼
     yearAccuracy: unknown

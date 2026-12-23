@@ -68,12 +68,11 @@ function homeClosing(collections: CollectionSummary[], pathPeople: PersonDetail[
 export function homePage(library: SiteLibrary, pathPeople: PersonDetail[] = []): string {
   const editorial = library.catalog?.editorial ?? { dynasties: [], collections: [], events: [] };
   const erasById = new Map(library.eras.map((era) => [era.id, era]));
-  let recommendedEras = editorial.dynasties
-    .flatMap((id) => {
-      const era = erasById.get(id);
-      return era ? [era] : [];
-    })
-    .slice(0, 4);
+  // 配置了几项就列几项；首页不加自己的截断，策展数量只由 home.json 决定。
+  let recommendedEras = editorial.dynasties.flatMap((id) => {
+    const era = erasById.get(id);
+    return era ? [era] : [];
+  });
   if (recommendedEras.length === 0) {
     recommendedEras = library.eras
       .filter((era): era is EraSummary & { summary: string } => Boolean(era.summary))

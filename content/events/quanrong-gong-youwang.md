@@ -24,6 +24,8 @@ people:
   - shen-hou
   - ji-you
 result: 申侯联合缯、犬戎攻破宗周，幽王与郑桓公被杀于骊山下；西周灭亡。
+causes:
+  - youwang-feidi
 consequences:
   - pingwang-dongqian
 aliases:

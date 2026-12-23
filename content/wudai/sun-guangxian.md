@@ -36,6 +36,7 @@ sources:
 works:
   - id: beimeng-suoyan
     title: 北梦琐言
+    kind: book
     note: 《宋史》著录三十卷；旧稿五十卷与此不合。
     sources:
       - work: 宋史
@@ -43,6 +44,7 @@ works:
         kind: classic
   - id: jingtai-ji
     title: 荆台集
+    kind: book
     note: 《宋史》著录三十卷。
     sources:
       - work: 宋史
@@ -50,6 +52,7 @@ works:
         kind: classic
   - id: xu-tongli
     title: 续通历
+    kind: book
     note: 《宋史》记此书纪事失实，宋太平兴国初奉诏毁版。
     sources:
       - work: 宋史

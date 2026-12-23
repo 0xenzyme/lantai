@@ -31,6 +31,7 @@ sources:
 works:
   - id: niyi-ji
     title: 拟议集
+    kind: book
     note: 《十国春秋》本传著录五十卷。
     sources:
       - work: 十国春秋
@@ -38,6 +39,7 @@ works:
         kind: classic
   - id: dingju-ji
     title: 定居集
+    kind: book
     note: 《十国春秋》本传著录二卷。
     sources:
       - work: 十国春秋

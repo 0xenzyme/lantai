@@ -12,6 +12,7 @@ tags:
   - 明
   - 公安派
   - 性灵
+featuredOrder: 71
 members:
   - id: yuan-zongdao
     order: 1

@@ -10,6 +10,7 @@ tags:
   - 南朝
   - 开国君主
   - 禅让
+featuredOrder: 73
 members:
   - id: liu-yu
     order: 1

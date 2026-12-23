@@ -784,8 +784,8 @@
   "collections": [
     "shuhan-sixiang",
     "dongwu-mingjiang",
-    "wujun-lushi",
-    "lidai-fuzheng-dachen"
+    "lidai-fuzheng-dachen",
+    "wujun-lushi"
   ],
   "collectionRecords": [
     {
@@ -822,6 +822,14 @@
         "辅政"
       ],
       "featuredOrder": 38,
+      "views": [
+        "overview",
+        "members",
+        "timeline",
+        "relations",
+        "events",
+        "works"
+      ],
       "listType": "traditional",
       "dynasties": [
         "three-kingdoms"
@@ -918,6 +926,13 @@
       "category": "military",
       "summary": "东吴防线以长江与荆州为命脉：程普、黄盖、太史慈、甘宁撑起早期征伐与赤壁前锋，周瑜、鲁肃、吕蒙、陆逊先后接棒掌兵，中后期更有朱然守江陵、吕岱经略交广、丁奉东兴破魏、陆抗保西陵，支撑孙吴近百年基业。",
       "featuredOrder": 43,
+      "views": [
+        "overview",
+        "members",
+        "timeline",
+        "relations",
+        "events"
+      ],
       "listType": "curated",
       "dynasties": [
         "eastern-han",
@@ -979,77 +994,6 @@
       "proseLinks": {
         "summary": [
           {
-            "text": "陆逊",
-            "personId": "lu-xun"
-          },
-          {
-            "text": "陆抗",
-            "personId": "lu-kang"
-          },
-          {
-            "text": "陆机",
-            "personId": "lu-ji"
-          },
-          {
-            "text": "陆云",
-            "personId": "lu-yun"
-          },
-          {
-            "text": "陆晔",
-            "personId": "lu-ye"
-          },
-          {
-            "text": "洛阳",
-            "kind": "place",
-            "id": "luoyang"
-          },
-          {
-            "text": "东晋",
-            "kind": "era",
-            "id": "eastern-jin"
-          }
-        ]
-      },
-      "contractVersion": 1,
-      "id": "wujun-lushi",
-      "name": "吴郡陆氏",
-      "category": "era",
-      "summary": "吴郡陆氏在东吴由陆逊、陆抗父子镇守荆襄，吴亡后陆机、陆云兄弟入洛阳以文章闻名；从弟陆晔则仕于东晋，历事元、明、成三帝，延续江东冠族声望。",
-      "tags": [
-        "世家大族"
-      ],
-      "featuredOrder": 86,
-      "listType": "curated",
-      "dynasties": [
-        "three-kingdoms",
-        "western-jin",
-        "eastern-jin"
-      ],
-      "memberSearchTerms": [
-        "陆逊",
-        "陆伯言",
-        "陆抗",
-        "陆幼节",
-        "陆机",
-        "陆士衡",
-        "陆云",
-        "陆士龙",
-        "陆晔"
-      ],
-      "memberIds": [
-        "lu-xun",
-        "lu-kang",
-        "lu-ji",
-        "lu-yun",
-        "lu-ye"
-      ],
-      "memberCount": 5,
-      "featuredMembers": []
-    },
-    {
-      "proseLinks": {
-        "summary": [
-          {
             "text": "伊尹",
             "personId": "yi-yin"
           },
@@ -1093,6 +1037,15 @@
         "辅政",
         "顾命",
         "权臣"
+      ],
+      "featuredOrder": 75,
+      "views": [
+        "overview",
+        "members",
+        "timeline",
+        "relations",
+        "events",
+        "works"
       ],
       "listType": "curated",
       "dynasties": [
@@ -1262,6 +1215,85 @@
           "lane": ""
         }
       ]
+    },
+    {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "陆逊",
+            "personId": "lu-xun"
+          },
+          {
+            "text": "陆抗",
+            "personId": "lu-kang"
+          },
+          {
+            "text": "陆机",
+            "personId": "lu-ji"
+          },
+          {
+            "text": "陆云",
+            "personId": "lu-yun"
+          },
+          {
+            "text": "陆晔",
+            "personId": "lu-ye"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          },
+          {
+            "text": "东晋",
+            "kind": "era",
+            "id": "eastern-jin"
+          }
+        ]
+      },
+      "contractVersion": 1,
+      "id": "wujun-lushi",
+      "name": "吴郡陆氏",
+      "category": "era",
+      "summary": "吴郡陆氏在东吴由陆逊、陆抗父子镇守荆襄，吴亡后陆机、陆云兄弟入洛阳以文章闻名；从弟陆晔则仕于东晋，历事元、明、成三帝，延续江东冠族声望。",
+      "tags": [
+        "世家大族"
+      ],
+      "featuredOrder": 86,
+      "views": [
+        "overview",
+        "members",
+        "timeline",
+        "relations",
+        "events",
+        "works"
+      ],
+      "listType": "curated",
+      "dynasties": [
+        "three-kingdoms",
+        "western-jin",
+        "eastern-jin"
+      ],
+      "memberSearchTerms": [
+        "陆逊",
+        "陆伯言",
+        "陆抗",
+        "陆幼节",
+        "陆机",
+        "陆士衡",
+        "陆云",
+        "陆士龙",
+        "陆晔"
+      ],
+      "memberIds": [
+        "lu-xun",
+        "lu-kang",
+        "lu-ji",
+        "lu-yun",
+        "lu-ye"
+      ],
+      "memberCount": 5,
+      "featuredMembers": []
     }
   ],
   "eraBreakdown": [

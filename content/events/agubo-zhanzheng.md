@@ -26,6 +26,7 @@ people:
   - a-gu-bai
 result: 光绪八年全部荡平
 consequences:
+  - haifang-saifang-zhizheng
   - xinjiang-jiansheng
 sources:
   - work: 清史稿

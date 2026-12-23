@@ -51,6 +51,7 @@ views:
   - members
   - timeline
   - relations
+  - events
   - works
 defaultView: overview
 path:

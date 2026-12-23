@@ -10,6 +10,7 @@ tags:
   - 五代
   - 开国君主
   - 禅让与兵变
+featuredOrder: 74
 members:
   - id: zhu-wen
     order: 1

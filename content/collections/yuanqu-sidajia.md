@@ -10,6 +10,7 @@ tags:
   - 元
   - 杂剧
   - 戏曲
+featuredOrder: 69
 members:
   - id: guan-hanqing
     order: 1

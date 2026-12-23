@@ -47,9 +47,9 @@ function ranked<T extends SearchEntity>(values: T[], query: string, score: (valu
     .map((item) => item.value);
 }
 
+/** 新版群像索引带 views，以群像自己声明的视图为准；旧版索引缺省时才按分类兜底。 */
 function collectionHasWorksView(collection: CollectionSummary): boolean {
-  const views = (collection as CollectionSummary & { views?: string[] }).views;
-  if (Array.isArray(views)) return views.includes('works');
+  if (collection.views) return collection.views.includes('works');
   return collection.category === 'literature' || collection.id === 'tang-song-ba-da-jia' || collection.id === 'san-cao';
 }
 

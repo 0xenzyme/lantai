@@ -10,6 +10,7 @@ tags:
   - 谏臣
   - 直谏
   - 君臣
+featuredOrder: 76
 members:
   - id: yan-ying
     order: 1

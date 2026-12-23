@@ -5,6 +5,7 @@ import {
   type CollectionMember,
   type CollectionMemberGroup,
   type CollectionSummary,
+  type CollectionView,
   type ConceptCategory,
   type ConceptDetail,
   type ConceptIndex,
@@ -39,6 +40,15 @@ const eventCatalogs = new Set(['military', 'history']);
 const placeKinds = new Set<PlaceKind>(['capital', 'city', 'battlefield', 'pass', 'region']);
 const placePersonRoles = new Set<PlacePersonRole>(['event', 'experience', 'active', 'origin']);
 const workKinds = new Set<WorkKind>(['poetry', 'prose', 'calligraphy', 'painting', 'music', 'drama', 'book', 'other']);
+const collectionViews = new Set<CollectionView>([
+  'overview',
+  'members',
+  'timeline',
+  'relations',
+  'events',
+  'works',
+  'route',
+]);
 const conceptCategories = new Set<ConceptCategory>(['politics', 'economy', 'selection', 'military', 'thought']);
 const readingPathTargetKinds = new Set<ReadingPathTargetKind>([
   'person',
@@ -273,6 +283,12 @@ export function validateCollectionIndex(collections: CollectionSummary[]): strin
       (!Array.isArray(collection.memberIds) || collection.memberIds.some((id) => typeof id !== 'string' || !id.trim()))
     )
       problems.push(`Collection ${collection.id} 的 memberIds 必须是非空字符串组成的数组`);
+    // 索引里的 views 决定搜索与地名页是否给出直达入口，出现未知视图会把读者送到不存在的页签。
+    if (
+      collection.views !== undefined &&
+      (!Array.isArray(collection.views) || collection.views.some((view) => !collectionViews.has(view)))
+    )
+      problems.push(`Collection ${collection.id} 的 views 无效`);
     if (!Array.isArray(collection.featuredMembers)) problems.push(`Collection ${collection.id} 缺代表成员数组`);
   }
   return problems;
@@ -1020,6 +1036,7 @@ export function validateConceptDetail(detail: ConceptDetail, expectedId?: string
   if (!Array.isArray(detail?.opponentRecords)) problems.push('制度概念详情 opponentRecords 必须是数组');
   if (!Array.isArray(detail?.eventRecords)) problems.push('制度概念详情 eventRecords 必须是数组');
   if (!Array.isArray(detail?.collectionRecords)) problems.push('制度概念详情 collectionRecords 必须是数组');
+  if (!validRelatedPaths(detail?.relatedPaths)) problems.push('制度概念相关导读无效');
   const proponents = detail?.proponents ?? [];
   const opponents = detail?.opponents ?? [];
   if (Array.isArray(detail?.proponentRecords) && detail.proponentRecords.length !== proponents.length) {

@@ -20,6 +20,8 @@ people:
   - li-mi
   - zhai-rang
 result: 开仓振饥，众至数十万，河南郡县相继陷，关东崩解
+consequences:
+  - limi-cheng-weigong
 aliases:
   - 李密称魏公
   - 洛口仓之变

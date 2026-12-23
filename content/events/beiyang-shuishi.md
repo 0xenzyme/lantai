@@ -23,6 +23,8 @@ people:
   - li-hongzhang
   - guang-xu
 result: 南洋、北洋、福建三水师并立，北洋为最盛；甲午一战而覆
+causes:
+  - haifang-saifang-zhizheng
 aliases:
   - 北洋海军章程
   - 海军署

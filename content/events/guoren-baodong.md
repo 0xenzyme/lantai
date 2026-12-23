@@ -20,6 +20,9 @@ people:
   - ji-hu
   - shao-hu
 result: 国人逐厉王奔彘，王权中断十四年；此后周天子权威大减。
+causes:
+  - liwang-zhuanli
+  - liwang-mibang
 consequences:
   - gonghe-xingzheng
 aliases:

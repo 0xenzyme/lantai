@@ -318,14 +318,118 @@ export function compileEraSummaries(data: PipelineData, topics: Topic[], events:
   });
 }
 
-function relatedReadingPaths(data: PipelineData, kind: 'eras' | 'places', id: string) {
+/** 导读一步的分量；next 链接同价。 */
+const READING_STEP_WEIGHT = 2;
+/** 导读与页面相关的门槛：至少有一步过半落在该页。 */
+const RELATED_PATH_MIN_SCORE = 1;
+
+/**
+ * 一篇导读反向挂到哪些页面。next 链接直达的页面，加上各步骤目标的归属：
+ * 人物按断代名录与制度立场；事件按年份命中的朝代（声明了政权时只认政权所在朝代）与制度关联；
+ * 群像、制度取自带的 dynasties；年份落在哪个朝代区间。
+ * 一步 2 分，落到几个页面就均分，跨十几朝的群像、制度不会把导读刷到每个断代页。
+ * 地名只回挂地名页，不向断代扩散。
+ */
+interface ReadingPathReach {
+  id: string;
+  title: string;
+  hrefs: Set<string>;
+  eras: Map<string, number>;
+  concepts: Map<string, number>;
+  places: Set<string>;
+}
+
+/** 一步的分量落到几个页面就均分；人物立场这类点对点关系不均分，见 addWhole。 */
+function addShare(scores: Map<string, number>, keys: Iterable<string>): void {
+  const unique = [...new Set(keys)];
+  for (const key of unique) scores.set(key, (scores.get(key) ?? 0) + READING_STEP_WEIGHT / unique.length);
+}
+
+function addWhole(scores: Map<string, number>, keys: Iterable<string>): void {
+  for (const key of new Set(keys)) scores.set(key, (scores.get(key) ?? 0) + READING_STEP_WEIGHT);
+}
+
+/** 事件归属的朝代：年份命中的朝代里只留事件自己声明的政权与交战方，一个都对不上时退回年份命中。 */
+function eventEras(event: EventRecord | undefined): string[] {
+  const hits = event?.dynasties ?? [];
+  const owners = new Set([...(event?.polity ?? []), ...(event?.belligerents ?? [])]);
+  const owned = hits.filter((id) => owners.has(id));
+  return owned.length > 0 ? owned : hits;
+}
+
+function readingPathReach(data: PipelineData, events: EventRecord[]): ReadingPathReach[] {
+  const add = (index: Map<string, string[]>, key: string, value: string) => {
+    const list = index.get(key);
+    if (list) list.push(value);
+    else index.set(key, [value]);
+  };
+  // 与断代页的 personCount 同一份名录，导读才不会挂到页面上其实列不出该人物的断代。
+  const erasOfPerson = new Map<string, string[]>();
+  for (const dynasty of data.dynasties) {
+    for (const id of eraPersonIds(data, data.topics, dynasty.id)) add(erasOfPerson, id, dynasty.id);
+  }
+  const eventById = new Map(events.map((event) => [event.id, event]));
+  const conceptsOfPerson = new Map<string, string[]>();
+  const conceptsOfEvent = new Map<string, string[]>();
+  const conceptsOfCollection = new Map<string, string[]>();
+  for (const concept of data.concepts?.values() ?? []) {
+    for (const { id } of [...(concept.proponents ?? []), ...(concept.opponents ?? [])]) {
+      add(conceptsOfPerson, id, concept.id);
+    }
+    for (const id of concept.events ?? []) add(conceptsOfEvent, id, concept.id);
+    for (const id of concept.collections ?? []) add(conceptsOfCollection, id, concept.id);
+  }
+  return [...(data.paths?.values() ?? [])].map((path) => {
+    const reach: ReadingPathReach = {
+      id: path.id,
+      title: path.title,
+      hrefs: new Set((path.next ?? []).map((link) => link.href.split(/[?#]/, 1)[0])),
+      eras: new Map(),
+      concepts: new Map(),
+      places: new Set(),
+    };
+    for (const { target } of path.steps) {
+      const id = target.id ?? '';
+      if (target.kind === 'person' || target.kind === 'compare') {
+        for (const personId of target.kind === 'compare' ? (target.people ?? []) : [id]) {
+          addWhole(reach.eras, erasOfPerson.get(personId) ?? []);
+          addWhole(reach.concepts, conceptsOfPerson.get(personId) ?? []);
+        }
+      } else if (target.kind === 'event') {
+        addShare(reach.eras, eventEras(eventById.get(id)));
+        addWhole(reach.concepts, conceptsOfEvent.get(id) ?? []);
+      } else if (target.kind === 'collection') {
+        addShare(reach.eras, data.collections.get(id)?.dynasties ?? []);
+        addShare(reach.concepts, conceptsOfCollection.get(id) ?? []);
+      } else if (target.kind === 'concept') {
+        addShare(reach.eras, data.concepts?.get(id)?.dynasties ?? []);
+        addWhole(reach.concepts, data.concepts?.has(id) ? [id] : []);
+      } else if (target.kind === 'year' && target.year !== undefined) {
+        addShare(reach.eras, dynastyHits(data.dynasties, target.year));
+      } else if (target.kind === 'place' && id) reach.places.add(id);
+    }
+    return reach;
+  });
+}
+
+/** 相关导读按相关度降序，同分保持导读的收录顺序。 */
+function relatedReadingPaths(paths: readonly ReadingPathReach[], kind: 'eras' | 'places' | 'concepts', id: string) {
   const href = `/${kind}/${id}`;
-  const refs = [...(data.paths?.values() ?? [])]
-    .filter(
-      (path) =>
-        path.next?.some((link) => link.href.split(/[?#]/, 1)[0] === href) ||
-        (kind === 'places' && path.steps.some(({ target }) => target.kind === 'place' && target.id === id)),
-    )
+  const score = (path: ReadingPathReach): number =>
+    (path.hrefs.has(href) ? READING_STEP_WEIGHT : 0) +
+    (kind === 'eras'
+      ? (path.eras.get(id) ?? 0)
+      : kind === 'concepts'
+        ? (path.concepts.get(id) ?? 0)
+        : path.places.has(id)
+          ? READING_STEP_WEIGHT
+          : 0);
+  const refs = paths
+    .flatMap((path, index) => {
+      const value = score(path);
+      return value >= RELATED_PATH_MIN_SCORE ? [{ index, value, id: path.id, title: path.title }] : [];
+    })
+    .sort((left, right) => right.value - left.value || left.index - right.index)
     .map(({ id, title }) => ({ id, title }));
   return refs.length ? { relatedPaths: refs } : {};
 }
@@ -334,6 +438,7 @@ export function compileEraDetails(data: PipelineData, topics: Topic[], events: E
   const annotate = proseAnnotator(data);
   const summaries = new Map(compileEraSummaries(data, topics, events).map((summary) => [summary.id, summary]));
   const collectionSummaries = compileCollectionSummaries(data);
+  const readingPaths = readingPathReach(data, events);
   return data.dynasties.map((dynasty) => {
     const profile = data.dynastyProfiles.get(dynasty.id);
     const allPeople = eraPeople(data, topics, dynasty.id);
@@ -349,12 +454,17 @@ export function compileEraDetails(data: PipelineData, topics: Topic[], events: E
         : allPeople.slice(0, 6)
     ).slice(0, 6);
     const sharedTopic = profile?.peopleLane ? topics.find((topic) => topic.meta.id === profile.topics?.[0]) : undefined;
+    const eraTopics = dynastyTopics(data, dynasty.id);
+    const rest = allPeople
+      .filter((person) => !people.some((featured) => featured.id === person.id))
+      .map(({ id, display }) => ({ id, display }));
+    // 有专题的断代把其余人物交给专题目录；没有专题可跳时，其余人物只能列在本页的人物页签。
     const otherPeople =
       profile?.peopleLane || profile?.additionalPeople
-        ? allPeople
-            .filter((person) => !people.some((featured) => featured.id === person.id))
-            .map(({ id, display }) => ({ id, display }))
-        : undefined;
+        ? rest
+        : eraTopics.length === 0 && rest.length > 0
+          ? rest
+          : undefined;
     const eraEvents = (
       profile?.featuredEvents?.length
         ? profile.featuredEvents.flatMap((id) => {
@@ -409,7 +519,7 @@ export function compileEraDetails(data: PipelineData, topics: Topic[], events: E
         const person = data.people.get(founder.id);
         return person ? [personCard(person)] : [];
       }),
-      topics: dynastyTopics(data, dynasty.id),
+      topics: eraTopics,
       sharedTopic: sharedTopic
         ? { id: sharedTopic.meta.id, title: sharedTopic.meta.title, personCount: sharedTopic.people.length }
         : undefined,
@@ -417,7 +527,7 @@ export function compileEraDetails(data: PipelineData, topics: Topic[], events: E
       people,
       events: eraEvents,
       eventPeople,
-      ...relatedReadingPaths(data, 'eras', dynasty.id),
+      ...relatedReadingPaths(readingPaths, 'eras', dynasty.id),
       collections: collectionIds,
       collectionRecords: collectionSummaries.filter((collection) => collectionIds.includes(collection.id)),
       cover: profile?.cover,
@@ -945,6 +1055,8 @@ export function compileCollectionSummaries(data: PipelineData): CollectionSummar
       tags: collection.tags,
       featuredOrder: collection.featuredOrder,
       cover: collection.cover,
+      // 搜索的作品导读与地名页的历史路线都只认 views；索引缺了它，前端只能按分类猜。
+      views: collection.views,
       ...(collection.listType && { listType: collection.listType }),
       ...(collection.dynasties && { dynasties: collection.dynasties }),
       ...(terms.size > 0 && { memberSearchTerms: [...terms] }),
@@ -1104,6 +1216,7 @@ function buildPlaceDetails(data: PipelineData, events: EventRecord[]): PlaceDeta
   if (places.length === 0) return [];
   const collectionSummaries = compileCollectionSummaries(data);
   const collectionSummaryMap = new Map(collectionSummaries.map((item) => [item.id, item]));
+  const readingPaths = readingPathReach(data, events);
   const dynastyOrder = new Map(data.dynasties.map((dynasty, index) => [dynasty.id, index]));
 
   // 预索引人物经历中的地点命中，避免对每座城重复扫 3591 个人物。
@@ -1295,7 +1408,7 @@ function buildPlaceDetails(data: PipelineData, events: EventRecord[]): PlaceDeta
       contractVersion: CONTRACT_VERSION,
       ...(place.eraRoles?.length ? { eraRoles: place.eraRoles } : {}),
       eventRecords: placeEvents,
-      ...relatedReadingPaths(data, 'places', place.id),
+      ...relatedReadingPaths(readingPaths, 'places', place.id),
       people,
       collections,
       collectionRecords,
@@ -1408,6 +1521,7 @@ export function compileConceptDetails(data: PipelineData, events: EventRecord[])
   if (published.length === 0) return [];
   const eventMap = new Map(events.map((event) => [event.id, event]));
   const collectionMap = new Map(compileCollectionSummaries(data).map((item) => [item.id, item]));
+  const readingPaths = readingPathReach(data, events);
   return published.map((concept) => {
     const proponentRecords = (concept.proponents ?? []).map((item) => {
       const person = data.people.get(item.id);
@@ -1444,6 +1558,7 @@ export function compileConceptDetails(data: PipelineData, events: EventRecord[])
       ),
       ...concept,
       contractVersion: CONTRACT_VERSION,
+      ...relatedReadingPaths(readingPaths, 'concepts', concept.id),
       proponentRecords,
       opponentRecords,
       eventRecords,

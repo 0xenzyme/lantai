@@ -21,6 +21,7 @@ result: 子婴白马素车奉天子玺符降轵道旁，刘邦入咸阳，秦亡
 causes:
   - daizexiang-qiyi
   - julu-zhizhan
+  - ziying-sha-zhaogao
 consequences:
   - hanwang-fengjian
   - hongmen-yan

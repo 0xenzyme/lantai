@@ -52,13 +52,13 @@ members:
     order: 8
     groupId: pei-xingjian-fuzi
     role: 主持选官，设长名榜，并订立州县升降、依资拟官的规则
-  - id: pei-yan
-    order: 9
-    role: 绛州闻喜人，高宗末受遗诏辅政，后因请武则天归政而被诛
   - id: pei-guangting
-    order: 10
+    order: 9
     groupId: pei-xingjian-fuzi
     role: 裴行俭之子，沿父亲的长名榜立循资格，以资历考绩定升迁
+  - id: pei-yan
+    order: 10
+    role: 绛州闻喜人，高宗末受遗诏辅政，后因请武则天归政而被诛
   - id: pei-zun-qing
     order: 11
     role: 绛州闻喜人，肃宗、代宗朝宰相，天宝间判南曹以吏事精核闻名

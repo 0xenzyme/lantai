@@ -290,6 +290,21 @@ async function applyTimelineState(timeline: TimelineState | null, fromHash = fal
     rebuildLayout();
     syncChipControls();
     syncStripToggle();
+    // 同屏对比以地址为准：带 compare 就照名单恢复，没有就退出，后退到旧地址时不残留对比态。
+    // 先恢复对比再选人，选中主人物才会重新打开详情卡而不打断对比。
+    const compare = knownCompareIds(timeline.compare ?? []);
+    if (compare.length >= 2) {
+      if (!(await startCompare(compare, retry))) return;
+    } else if (state.comparedPersonIds.size > 0) {
+      state.comparedPersonIds.clear();
+      state.compareShowRelations = false;
+      // 对比带来的聚焦一并退出；地址点名了人物时，留给随后的选中去定聚焦。
+      if (!timeline.person) {
+        state.focusMode = false;
+        state.focusAnchorId = null;
+      }
+      syncFocusPill();
+    }
     if (timeline.person) await selectAndReveal({ kind: 'person', id: timeline.person }, false, true);
     if (timeline.event) await selectAndReveal({ kind: 'event', id: timeline.event }, false, true);
     if (range) state.domain = range;
@@ -315,6 +330,11 @@ function currentTimelineState(): TimelineState {
     line: state.line,
     person: state.selected?.kind === 'person' ? state.selected.id : undefined,
     event: state.selected?.kind === 'event' ? state.selected.id : undefined,
+    // 对比态下详情卡多半是收起的，只写 person 找不回对比，主人物与对比目标都要进地址。
+    compare:
+      state.line === 'people' && state.focusMode && state.focusAnchorId && state.comparedPersonIds.size > 0
+        ? [state.focusAnchorId, ...state.comparedPersonIds]
+        : undefined,
     from: state.domain[0],
     to: state.domain[1],
     chip: state.chip,
@@ -993,13 +1013,54 @@ function toggleComparePerson(id: string): void {
   }
 }
 
-async function compareMultiplePeople(rawIds: string[]): Promise<void> {
+/** 对比名单去重并只留人物库里有的人；搜索加入时最多八人，按地址恢复时照单全收。 */
+function knownCompareIds(rawIds: readonly string[]): string[] {
   const uniqueIds: string[] = [];
   for (const id of rawIds) {
     if (!id || uniqueIds.includes(id) || !state.library.personById.has(id)) continue;
     uniqueIds.push(id);
-    if (uniqueIds.length >= 8) break;
   }
+  return uniqueIds;
+}
+
+/** 以首位为主人物开始一组新的同屏对比；专题加载被更新的请求顶替时返回 false，调用方就此止步。 */
+async function startCompare(uniqueIds: string[], retry?: () => void): Promise<boolean> {
+  if (uniqueIds.length < 2) return false;
+  const [primaryId, ...otherIds] = uniqueIds;
+  state.comparePickMode = false;
+  if (state.line !== 'people') setLine('people', false);
+  const record = state.library.personById.get(primaryId);
+  const inCurrentTopic = Boolean(state.topic?.people.some((item) => item.id === primaryId));
+  if (!inCurrentTopic && record && record.topicId !== state.topicId) {
+    if (!(await setTopic(record.topicId, false, retry))) return false;
+  }
+  const person = state.topic?.people.find((item) => item.id === primaryId);
+  if (person) {
+    const chapter = state.topic?.views.find((view) => view.id === state.viewId);
+    if (chapter?.people && !chapter.people.includes(person.id)) {
+      state.viewId = state.topic?.views.find((view) => !view.people)?.id ?? null;
+      buildLanePanel();
+    }
+  }
+  state.focusMode = true;
+  state.focusAnchorId = primaryId;
+  state.compareShowRelations = false;
+  state.comparedPersonIds = new Set(otherIds);
+  closeCardKeepingFocus();
+  adjustCompareDomain();
+  state.scrollY = 0;
+  syncFocusPill();
+  if (dom.stage.clientHeight !== H || dom.stage.clientWidth !== W) resizeChart();
+  rebuildLayout();
+  syncSearchCompareUi();
+  writeTopicHash('replace');
+  syncTimelineUrl();
+  draw();
+  return true;
+}
+
+async function compareMultiplePeople(rawIds: string[]): Promise<void> {
+  const uniqueIds = knownCompareIds(rawIds).slice(0, 8);
   const anchorId = activeFocusPersonId();
   const hasAnchor = state.comparePickMode && Boolean(anchorId);
   if (hasAnchor && anchorId) {
@@ -1026,37 +1087,7 @@ async function compareMultiplePeople(rawIds: string[]): Promise<void> {
     flashHint(`同屏对比：${names}`);
     return;
   }
-  if (uniqueIds.length < 2) return;
-  const [primaryId, ...otherIds] = uniqueIds;
-  state.comparePickMode = false;
-  if (state.line !== 'people') setLine('people', false);
-  const record = state.library.personById.get(primaryId);
-  const inCurrentTopic = Boolean(state.topic?.people.some((item) => item.id === primaryId));
-  if (!inCurrentTopic && record && record.topicId !== state.topicId) {
-    if (!(await setTopic(record.topicId, false, () => void compareMultiplePeople(uniqueIds)))) return;
-  }
-  const person = state.topic?.people.find((item) => item.id === primaryId);
-  if (person) {
-    const chapter = state.topic?.views.find((view) => view.id === state.viewId);
-    if (chapter?.people && !chapter.people.includes(person.id)) {
-      state.viewId = state.topic?.views.find((view) => !view.people)?.id ?? null;
-      buildLanePanel();
-    }
-  }
-  state.focusMode = true;
-  state.focusAnchorId = primaryId;
-  state.compareShowRelations = false;
-  state.comparedPersonIds = new Set(otherIds);
-  closeCardKeepingFocus();
-  adjustCompareDomain();
-  state.scrollY = 0;
-  syncFocusPill();
-  if (dom.stage.clientHeight !== H || dom.stage.clientWidth !== W) resizeChart();
-  rebuildLayout();
-  syncSearchCompareUi();
-  writeTopicHash('replace');
-  syncTimelineUrl();
-  draw();
+  if (!(await startCompare(uniqueIds, () => void compareMultiplePeople(uniqueIds)))) return;
   const names = uniqueIds.map(personDisplayName).join(' × ');
   announce(`同屏对比：${names}`);
   flashHint(`同屏对比：${names}`);
@@ -1072,6 +1103,7 @@ function toggleFocusMode(force?: boolean): void {
     state.comparePickMode = false;
     syncFocusPill();
     syncSearchCompareUi();
+    syncTimelineUrl();
     return;
   }
   const next = force !== undefined ? force : !state.focusMode;
@@ -1091,6 +1123,8 @@ function toggleFocusMode(force?: boolean): void {
   syncSearchCompareUi();
   if (state.selected) showCard(state.selected);
   draw();
+  // 退出对比时详情卡多半已收起，没有人替它同步地址；compare 名单却必须在这里撤掉。
+  syncTimelineUrl();
 }
 
 // ---------- 地址 ----------

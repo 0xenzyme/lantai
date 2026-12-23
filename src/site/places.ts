@@ -1,4 +1,4 @@
-import type { CollectionSummary, EventRecord, PlaceDetail, PlaceKind, PlaceSummary } from '../types';
+import type { EventRecord, PlaceDetail, PlaceKind, PlaceSummary } from '../types';
 import { pageBanner } from './banner';
 import {
   credibilityBadge,
@@ -292,8 +292,7 @@ function renderCollectionsSection(place: PlaceDetail, library: SiteLibrary): str
   if (!place.collectionRecords.length) return '';
   return `<section class="lt-section lt-place-collections-section" aria-labelledby="place-collections-title"><h2 id="place-collections-title">相关群像</h2><div class="lt-collection-roster lt-collection-roster-list"><div class="lt-collection-roster-columns" aria-hidden="true"><span>群像</span><span>主题与时代</span><span>简介</span></div>${place.collectionRecords
     .map((collection) => {
-      const views = (collection as CollectionSummary & { views?: string[] }).views;
-      const route = Array.isArray(views) && views.includes('route');
+      const route = collection.views?.includes('route') ?? false;
       return collectionEntry(
         collection,
         library,

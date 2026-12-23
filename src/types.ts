@@ -295,6 +295,10 @@ export interface EraSummary extends DynastyTerm, LinkedProse {
 }
 
 export interface EraDetail extends EraSummary, LinkedProse {
+  /**
+   * next 链接直达本断代，或任一步骤的人物、事件、群像、制度、年份落在本断代的导读，按相关度降序。
+   * 地名步骤只回挂地名页。旧版数据可缺省。
+   */
   relatedPaths?: ReadingPathRef[];
   body?: string;
   note?: string;
@@ -332,6 +336,8 @@ export interface CollectionSummary extends LinkedProse {
   featuredOrder?: number;
   cover?: MediaRef;
   dynasties?: string[];
+  /** 群像启用的视图，与详情一致；搜索与地名页据此决定是否给出作品导读、历史路线直达。旧版索引缺省。 */
+  views?: CollectionView[];
   memberSearchTerms?: string[];
   /** 全部正式成员的去重 ID，用于搜索与反查；可选以兼容旧版 fixture。 */
   memberIds?: string[];
@@ -802,6 +808,11 @@ export interface ConceptSummary extends LinkedProse {
 
 export interface ConceptDetail extends RegistryConcept, LinkedProse {
   contractVersion: number;
+  /**
+   * next 链接直达本制度，或任一步骤的目标是本制度、其人物立场、事件、关联群像的导读，按相关度降序。
+   * 旧版数据可缺省。
+   */
+  relatedPaths?: ReadingPathRef[];
   proponentRecords: Person[];
   opponentRecords: Person[];
   eventRecords: EventRecord[];
