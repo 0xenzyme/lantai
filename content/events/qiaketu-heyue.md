@@ -16,6 +16,8 @@ polity:
 people:
   - yong-zheng
 result: 清俄划定喀尔喀北部边界，并把恰克图定为互市地点。
+causes:
+  - gaerdan-zhanzheng
 sources:
   - work: 清史稿
     part: 卷153·邦交志·俄罗斯

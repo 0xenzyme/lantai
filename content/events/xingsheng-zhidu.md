@@ -18,6 +18,8 @@ people:
   - shi-tianze
   - xu-heng
 result: 中书省统京师，行省分治方面，省之为一级政区自此始
+causes:
+  - menggu-hanwei-zhi-zheng
 aliases:
   - 行中书省
 sources:

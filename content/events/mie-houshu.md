@@ -23,6 +23,16 @@ people:
   - cao-bin
 result: 孟昶降，后蜀亡。宋得四十五州、一百九十八县。
 parent: beisong-tongyi
+partOf:
+  - id: beisong-tongyi
+    note: 灭后蜀是北宋统一战争中的重要组成战事。
+    sources:
+      - work: 续资治通鉴
+        part: 卷4
+        kind: classic
+      - work: 宋史
+        part: 卷2
+        kind: classic
 aliases:
   - 宋平后蜀
   - 伐蜀

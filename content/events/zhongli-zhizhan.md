@@ -29,6 +29,8 @@ people:
   - chang-yizhi
   - yuan-ying
 result: 魏军大溃，俘斩数十万，梁魏战争自此转折
+causes:
+  - xiao-yan-dai-qi
 aliases:
   - 邵阳洲之战
 sources:

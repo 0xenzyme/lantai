@@ -18,6 +18,8 @@ people:
 result: 定尼布楚为界
 causes:
   - yaksa-zhizhan
+consequences:
+  - gaerdan-zhanzheng
 aliases:
   - 尼布楚条约
 sources:

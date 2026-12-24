@@ -19,6 +19,7 @@ people:
 result: 枪炮、轮船之局立于上海，洋务之业自此重实
 causes:
   - taiping-qiyi
+  - xinyou-zhengbian
 aliases:
   - 沪局
   - 江南制造局

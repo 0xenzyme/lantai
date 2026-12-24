@@ -21,6 +21,13 @@ people:
   - tuoba-tao
 result: 魏军破夏都统万，夏主赫连昌奔上邽，夏国自此衰亡
 parent: beiwei-tongyi-beifang
+partOf:
+  - id: beiwei-tongyi-beifang
+    note: 统万之战是北魏统一北方中的重要组成战事。
+    sources:
+      - work: 魏书
+        part: 世祖纪上
+        kind: classic
 aliases:
   - 魏克统万
 sources:

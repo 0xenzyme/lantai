@@ -26,6 +26,8 @@ people:
   - hong-chengchou
 result: 松山陷，洪承畴被擒
 parent: mingqing-zhanzheng
+causes:
+  - daqing-jianguo
 aliases:
   - 松山之战
 sources:

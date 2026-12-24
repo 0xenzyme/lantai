@@ -27,6 +27,10 @@ commanders:
 people:
   - shi-chonggui
 result: 契丹三次南侵终灭后晋：杜重威全军降、张彦泽入汴，中原王朝首次整体为北族政权征服。
+causes:
+  - shi-jingtang-jie-bing
+consequences:
+  - qidan-mie-houjin
 aliases:
   - 契丹灭后晋
   - 契丹灭晋

@@ -14,6 +14,8 @@ polity:
 people:
   - yuwen-tai
 result: 兵农合一的军制定型，直通隋唐三百年兵制
+causes:
+  - beiwei-fenlie
 aliases:
   - 府兵制
   - 八柱国十二大将军

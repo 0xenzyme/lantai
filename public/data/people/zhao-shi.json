@@ -263,7 +263,16 @@
           "part": "端宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "占城",
+            "kind": "place",
+            "id": "zhancheng"
+          }
+        ]
+      }
     },
     {
       "id": "zhao-shi-gangzhou-beng",
@@ -278,7 +287,16 @@
           "part": "端宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "占城",
+            "kind": "place",
+            "id": "zhancheng"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -351,6 +369,11 @@
         "kind": "place",
         "id": "quanzhou",
         "occurrence": 1
+      },
+      {
+        "text": "占城",
+        "kind": "place",
+        "id": "zhancheng"
       }
     ]
   }

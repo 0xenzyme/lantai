@@ -22,6 +22,16 @@ people:
   - ying-zheng
 result: 王贲引河沟灌大梁，三月城坏，魏王假降，魏亡
 parent: qin-mie-liuguo
+partOf:
+  - id: qin-mie-liuguo
+    note: 秦灭魏（灌大梁）是秦灭六国战争中的重要组成战事。
+    sources:
+      - work: 史记
+        part: 卷六·卷006）
+        kind: classic
+      - work: 资治通鉴
+        part: 卷七
+        kind: classic
 consequences:
   - qin-yitong
 sources:

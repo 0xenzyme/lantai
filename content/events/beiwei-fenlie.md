@@ -22,6 +22,8 @@ people:
 result: 北魏一分为二为东、西魏，对峙三十余年
 causes:
   - hanling-zhizhan
+consequences:
+  - fubing-chuangzhi
 aliases:
   - 东西魏分裂
   - nb-dongxi

@@ -26,6 +26,8 @@ commanders:
 people:
   - liu-zhuang
 result: 汉军取伊吾卢并置屯田，西域交通恢复
+consequences:
+  - yanran-zhizhan
 sources:
   - work: 后汉书
     part: 西域传

@@ -28,6 +28,16 @@ people:
   - ying-zheng
 result: 王翦破赵，李牧遭谗被杀，虏赵王迁，公子嘉走代自立
 parent: qin-mie-liuguo
+partOf:
+  - id: qin-mie-liuguo
+    note: 秦灭赵是秦灭六国战争中的重要组成战事。
+    sources:
+      - work: 史记
+        part: 卷六·卷006）
+        kind: classic
+      - work: 资治通鉴
+        part: 卷七
+        kind: classic
 consequences:
   - jingke-ciqin
   - qin-yitong

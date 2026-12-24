@@ -43,6 +43,7 @@ causes:
 consequences:
   - xiexuan-beifa
   - murongchui-jian-houyan
+  - beiwei-jianli
 tags:
   - battle
   - 南北对峙

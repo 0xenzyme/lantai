@@ -27,9 +27,11 @@ people:
 result: 契丹册立石敬瑭，败唐兵，废帝自焚；石敬瑭入汴，改国号晋。
 causes:
   - jinyang-zhiwei
+  - qidan-jianguo
 consequences:
   - houjin-jianli
   - yanyun-shiliuzhou-gerang
+  - qidan-fa-houjin
 aliases:
   - wudai-936
   - 石敬瑭借兵割燕云

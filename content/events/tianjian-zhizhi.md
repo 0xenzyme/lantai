@@ -18,6 +18,8 @@ polity:
 people:
   - xiao-yan
 result: 制礼作乐、兴学崇文、轻刑薄赋，南朝文物制度臻于极盛
+causes:
+  - xiao-yan-dai-qi
 aliases:
   - 梁武之治
 sources:

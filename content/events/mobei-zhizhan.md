@@ -27,6 +27,8 @@ people:
 result: 汉军重创匈奴主力并远征漠北，匈奴对汉北部边境的战略压力显著减弱
 causes:
   - hexi-zhizhan
+consequences:
+  - huhanxie-laichao
 sources:
   - work: 史记
     part: 卫将军骠骑列传

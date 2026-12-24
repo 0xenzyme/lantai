@@ -24,6 +24,13 @@ people:
   - liu-yilong
 result: 魏军掠民户北还，江淮残破，宋廷经此一蹶不振
 parent: yuanjia-beifa
+partOf:
+  - id: yuanjia-beifa
+    note: 瓜步之役是元嘉北伐中的重要组成战事。
+    sources:
+      - work: 宋书
+        part: 索虏传
+        kind: classic
 causes:
   - yuanjia-beifa
 aliases:

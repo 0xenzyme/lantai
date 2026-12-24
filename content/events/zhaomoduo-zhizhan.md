@@ -25,6 +25,15 @@ people:
   - kang-xi
 result: 大败噶尔丹于昭莫多
 parent: gaerdan-zhanzheng
+partOf:
+  - id: gaerdan-zhanzheng
+    note: 昭莫多之战是噶尔丹之役中的重要组成战事。
+    sources:
+      - work: 清史稿
+        part: 卷七
+        kind: classic
+causes:
+  - gaerdan-zhanzheng
 sources:
   - work: 清史稿
     part: 卷七

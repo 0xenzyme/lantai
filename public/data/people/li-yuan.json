@@ -282,6 +282,36 @@
       "topicIds": [
         "tang"
       ]
+    },
+    {
+      "source": "dugu-xin",
+      "target": "li-yuan",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "独孤信第四女嫁李昞生唐高祖李渊，独孤信为李渊外祖父。（旧唐书·高祖本纪）"
+      ],
+      "topicIds": []
+    },
+    {
+      "source": "dugu-huanghou",
+      "target": "li-yuan",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "隋文献独孤皇后是唐高祖李渊之姨母。（旧唐书·高祖本纪）"
+      ],
+      "topicIds": []
+    },
+    {
+      "source": "li-yuan",
+      "target": "yang-guang",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "隋炀帝杨广与唐高祖李渊系姨表兄弟（其母皆独孤信女）。（旧唐书·高祖本纪）"
+      ],
+      "topicIds": []
     }
   ],
   "events": [
@@ -444,6 +474,14 @@
     }
   ],
   "bioLinks": [
+    {
+      "text": "独孤皇后",
+      "personId": "dugu-huanghou"
+    },
+    {
+      "text": "隋炀帝",
+      "personId": "yang-guang"
+    },
     {
       "text": "李建成",
       "personId": "li-jian-cheng"

@@ -16,6 +16,8 @@ polity:
 people:
   - yang-guang
 result: 隋平吐谷浑，置鄯善、且末、西海、河源四郡，置在鄯善城，即古楼兰城。
+causes:
+  - renshou-gongbian
 aliases:
   - 炀帝西征吐谷浑
   - 隋置西海等四郡

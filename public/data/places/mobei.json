@@ -94,6 +94,9 @@
       "causes": [
         "hexi-zhizhan"
       ],
+      "consequences": [
+        "huhanxie-laichao"
+      ],
       "dynasties": [
         "western-han"
       ],
@@ -185,6 +188,9 @@
         "liu-zhao"
       ],
       "result": "汉军大破北匈奴，窦宪登燕然山刻石纪功",
+      "causes": [
+        "yongping-xiyu-kaifu"
+      ],
       "aliases": [
         "dh-yanran"
       ],
@@ -555,6 +561,10 @@
       "causes": [
         "diaoyucheng-zhizhan"
       ],
+      "consequences": [
+        "xingsheng-zhidu",
+        "dayuan-jianguo"
+      ],
       "aliases": [
         "yuan-zhengwei",
         "蒙古内战"
@@ -778,6 +788,14 @@
         "ga-er-dan"
       ],
       "result": "噶尔丹仰药死",
+      "causes": [
+        "nibuchu-heyue"
+      ],
+      "consequences": [
+        "duolun-huimeng",
+        "zhaomoduo-zhizhan",
+        "qiaketu-heyue"
+      ],
       "dynasties": [
         "qing"
       ],
@@ -857,6 +875,22 @@
       ],
       "result": "大败噶尔丹于昭莫多",
       "parent": "gaerdan-zhanzheng",
+      "partOf": [
+        {
+          "id": "gaerdan-zhanzheng",
+          "note": "昭莫多之战是噶尔丹之役中的重要组成战事。",
+          "sources": [
+            {
+              "work": "清史稿",
+              "part": "卷七",
+              "kind": "classic"
+            }
+          ]
+        }
+      ],
+      "causes": [
+        "gaerdan-zhanzheng"
+      ],
       "dynasties": [
         "qing"
       ],

@@ -23,6 +23,20 @@ commanders:
 people:
   - zhu-yuanzhang
 result: 元廷退出大都，中原朝廷结束
+partOf:
+  - id: yuanmo-qunxiong
+    note: 大都陷落是元末群雄中的重要组成事件。
+    sources:
+      - work: 元史
+        part: 卷四十七·顺帝本纪
+        kind: classic
+      - work: 明史
+        part: 卷二·太祖本纪
+        kind: classic
+causes:
+  - hongwu-chengdi
+consequences:
+  - weisuo-huangce
 aliases:
   - 元顺帝北走
   - 明军入大都

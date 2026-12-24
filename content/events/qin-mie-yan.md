@@ -21,6 +21,16 @@ people:
   - ying-zheng
 result: 王贲破辽东虏燕王喜，并代王嘉，燕赵余烬俱灭
 parent: qin-mie-liuguo
+partOf:
+  - id: qin-mie-liuguo
+    note: 秦灭燕是秦灭六国战争中的重要组成战事。
+    sources:
+      - work: 史记
+        part: 卷六·卷006）
+        kind: classic
+      - work: 资治通鉴
+        part: 卷七
+        kind: classic
 causes:
   - qin-po-yan
 consequences:

@@ -18,6 +18,8 @@ people:
 result: 刘邦即皇帝位，西汉政权建立
 causes:
   - gaixia-zhizhan
+consequences:
+  - baideng-zhiwei
 sources:
   - work: 史记
     part: 高祖本纪

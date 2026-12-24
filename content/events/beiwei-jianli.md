@@ -18,6 +18,10 @@ polity:
 people:
   - tuoba-gui
 result: 拓跋氏复国建魏，北朝一百六十余年之业自此始
+causes:
+  - feishui-zhizhan
+consequences:
+  - canhepo-zhizhan
 aliases:
   - nb-tuoba
   - 拓跋珪建魏

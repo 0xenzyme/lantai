@@ -17,6 +17,16 @@ belligerents:
   - bei
   - huxia
 result: 奚斤、安颉等擒赫连昌，送于京师；其余众立昌弟定为主。
+partOf:
+  - id: beiwei-tongyi-beifang
+    note: 魏军擒赫连昌是北魏统一北方中的重要组成战事。
+    sources:
+      - work: 魏書
+        part: 卷105之一 天象志
+        kind: classic
+      - work: 魏書
+        part: 卷106上 地形志
+        kind: classic
 aliases:
   - 擒赫连昌
 sources:

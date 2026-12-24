@@ -443,16 +443,16 @@ test('真实内容：专题视图不混入世家、时代群像恢复为 7 组�
   const allFamilies = real.collections.filter(isFamilyCollection);
   const allTopics = real.collections.filter((collection) => !isFamilyCollection(collection));
 
-  // Phase 1 收口基线（2026-12-24）：lidai-nvshiren 并入 lidai-nvzuozhe 后为 73 组专题、32 组世家，全部世家的 category 都是 era。
-  assert.equal(allTopics.length, 73);
+  // Phase 2 第一波基线（2026-12-24）：新增 7 组弱朝专题后为 80 组专题、32 组世家，全部世家的 category 都是 era。
+  assert.equal(allTopics.length, 80);
   assert.equal(allFamilies.length, 32);
   assert.ok(allFamilies.every((collection) => collection.category === 'era'));
 
   const topic = collectionsDirectory(real, '');
-  assert.equal(count(topic), '73');
+  assert.equal(count(topic), '80');
   assert.deepEqual([...allIds(real, '')].sort(), allTopics.map((collection) => collection.id).sort());
   const eraTopics = collectionsDirectory(real, '?category=era');
-  assert.equal(count(eraTopics), '7');
+  assert.equal(count(eraTopics), '8');
   assert.deepEqual(
     [...ids(eraTopics)].sort(),
     allTopics
@@ -476,7 +476,7 @@ test('真实内容：专题视图不混入世家、时代群像恢复为 7 组�
   );
   assert.ok(choices(topic, 'identity').length > 10);
   assert.ok(choices(topic, 'theme').length > 15);
-  assert.equal(countOf(topic, 'category', '时代群像'), 7);
+  assert.equal(countOf(topic, 'category', '时代群像'), 8);
 
   const family = collectionsDirectory(real, '?tag=family');
   assert.equal(count(family), '32');

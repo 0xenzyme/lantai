@@ -27,6 +27,8 @@ people:
   - xue-ren-gui
   - qi-bi-he-li
 result: 李世勣围平壤，高句丽王出降，高句丽亡
+causes:
+  - dongtujue-zhanzheng
 sources:
   - work: 旧唐书
     part: 高宗本纪、李勣传、高丽传

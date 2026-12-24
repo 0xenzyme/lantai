@@ -30,6 +30,7 @@ people:
 result: 孙刘联军火攻大破曹军，三分之势始定
 causes:
   - changban-zhizhan
+  - sunce-ping-jiangdong
 consequences:
   - nanjun-zhizhan
 sources:

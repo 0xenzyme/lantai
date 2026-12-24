@@ -22,8 +22,12 @@ people:
   - zhou-gong-dan
   - zhou-cheng-wang
 result: 周公东征平定管蔡、武庚之乱，商遗民秩序重整、周室统治巩固
+causes:
+  - muye-zhizhan
 consequences:
   - yingjian-chengzhou
+  - zhougong-zhili
+  - chengkang-zhizhi
 aliases:
   - 三监之乱
   - 管蔡之乱

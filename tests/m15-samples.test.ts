@@ -62,6 +62,7 @@ test('安史之乱组合保留事实类型，成员和组成说明、出处可�
   assert.equal(event.parent, undefined);
   assert.deepEqual(event.children, []);
   assert.deepEqual(event.components.map((component) => component.event.id).sort(), [
+    'mawei-zhibian',
     'suiyang-baowei-zhan',
     'xiangjisi-zhizhan',
   ]);

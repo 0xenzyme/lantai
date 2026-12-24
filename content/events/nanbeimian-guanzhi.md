@@ -18,6 +18,8 @@ polity:
 people:
   - yelv-deguang
 result: 北面官依契丹旧制治理宫帐部族，南面官依汉制治理州县
+causes:
+  - qidan-jianguo
 sources:
   - work: 辽史
     part: 卷四·太宗纪下

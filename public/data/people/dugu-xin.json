@@ -79,6 +79,56 @@
       "topicIds": [
         "nanbei"
       ]
+    },
+    {
+      "source": "dugu-huanghou",
+      "target": "dugu-xin",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "隋文献独孤皇后是西魏柱国独孤信第七女。（隋书·文献独孤皇后传）"
+      ],
+      "topicIds": []
+    },
+    {
+      "source": "dugu-xin",
+      "target": "yang-jian",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "独孤信是隋文帝杨坚之岳父。（隋书·高祖纪上）"
+      ],
+      "topicIds": []
+    },
+    {
+      "source": "dugu-xin",
+      "target": "yang-guang",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "独孤信是隋炀帝杨广之外祖父。（隋书·炀帝纪上）"
+      ],
+      "topicIds": []
+    },
+    {
+      "source": "dugu-xin",
+      "target": "yang-yong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "独孤信是房陵王杨勇之外祖父。（隋书·房陵王勇传）"
+      ],
+      "topicIds": []
+    },
+    {
+      "source": "dugu-xin",
+      "target": "li-yuan",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "独孤信第四女嫁李昞生唐高祖李渊，独孤信为李渊外祖父。（旧唐书·高祖本纪）"
+      ],
+      "topicIds": []
     }
   ],
   "events": [],
@@ -152,6 +202,16 @@
       "work": "周书",
       "part": "独孤信传",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "隋文帝",
+      "personId": "yang-jian"
+    },
+    {
+      "text": "文献皇后",
+      "personId": "dugu-huanghou"
     }
   ]
 }

@@ -157,6 +157,13 @@
         "id": "daijun"
       }
     ],
+    "member:chen-tang": [
+      {
+        "text": "郅支城",
+        "kind": "place",
+        "id": "zhizhicheng"
+      }
+    ],
     "member:liu-che": [
       {
         "text": "西汉",
@@ -1195,6 +1202,11 @@
             "kind": "place",
             "id": "wusun",
             "occurrence": 3
+          },
+          {
+            "text": "郅支城",
+            "kind": "place",
+            "id": "zhizhicheng"
           }
         ]
       },
@@ -1729,6 +1741,9 @@
       "result": "汉军重创匈奴主力并远征漠北，匈奴对汉北部边境的战略压力显著减弱",
       "causes": [
         "hexi-zhizhan"
+      ],
+      "consequences": [
+        "huhanxie-laichao"
       ],
       "dynasties": [
         "western-han"

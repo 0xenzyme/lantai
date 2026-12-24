@@ -16,6 +16,10 @@ people:
   - ji-fucha
   - jin-dinggong
   - tai-zai-pi
+causes:
+  - wuyue-zhanzheng
+consequences:
+  - yue-mie-wu
 aliases:
   - 吴晋争长
   - 吴王夫差会晋定公

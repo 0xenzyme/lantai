@@ -17,6 +17,8 @@ people:
   - bai-zhu
   - ying-zong
 result: 铁失弑英宗
+consequences:
+  - tianli-zhibian
 aliases:
   - 英宗遇弑
 sources:

@@ -20,6 +20,8 @@ polity:
   - zhou
 people:
   - zhou-cheng-wang
+causes:
+  - zhou-gong-dong-zheng
 sources:
   - work: 史記
     part: 卷004·周本紀

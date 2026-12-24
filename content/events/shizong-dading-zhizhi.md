@@ -21,6 +21,8 @@ polity:
 people:
   - wanyan-yong
   - heshilie-liangbi
+causes:
+  - jin-shizong-jiwei
 sources:
   - work: 金史
     part: 卷6—8·世宗紀

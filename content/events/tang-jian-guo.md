@@ -22,6 +22,8 @@ causes:
   - jiangdu-zhibian
 consequences:
   - hulao-zhizhan
+  - zuyongdiao-zhidu
+  - dongtujue-zhanzheng
 aliases:
   - tang-gai
 sources:

@@ -24,6 +24,10 @@ people:
   - li-sheng
   - zhu-ci
 result: 泾原军入长安并拥立朱泚，唐德宗出奔奉天；援军解围后唐廷暂时恢复关中控制
+causes:
+  - anshi-zhiluan
+consequences:
+  - yongzhen-gexin
 aliases:
   - 泾原兵变
   - 奉天之难

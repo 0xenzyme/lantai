@@ -19,6 +19,8 @@ polity:
 people:
   - jia-qing
 result: 三省余匪净尽
+consequences:
+  - tianlijiao-qiyi
 aliases:
   - 白莲教
 sources:

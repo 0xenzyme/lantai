@@ -90,7 +90,16 @@
           "kind": "classic"
         }
       ],
-      "personalActivity": true
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "始平",
+            "kind": "place",
+            "id": "shiping"
+          }
+        ]
+      }
     },
     {
       "id": "chiling-libei",
@@ -110,7 +119,16 @@
           "kind": "classic"
         }
       ],
-      "personalActivity": true
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "赤岭",
+            "kind": "place",
+            "id": "chiling"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -154,9 +172,19 @@
   "proseLinks": {
     "bio": [
       {
+        "text": "始平",
+        "kind": "place",
+        "id": "shiping"
+      },
+      {
         "text": "唐朝",
         "kind": "era",
         "id": "tang"
+      },
+      {
+        "text": "赤岭",
+        "kind": "place",
+        "id": "chiling"
       }
     ]
   }

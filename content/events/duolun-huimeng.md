@@ -19,6 +19,8 @@ polity:
 people:
   - kang-xi
 result: 喀尔喀三部归附，清得漠北，多行蒙古之礼以怀之
+causes:
+  - gaerdan-zhanzheng
 aliases:
   - 多伦会盟
   - 喀尔喀归附

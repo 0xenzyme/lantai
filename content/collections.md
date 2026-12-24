@@ -14,6 +14,7 @@
 | [chunqiu-wuba](collections/chunqiu-wuba.md) | 春秋五霸 | politics | 5 |
 | [chushi-xiyu](collections/chushi-xiyu.md) | 出使西域 | era | 10 |
 | [chutang-sijie](collections/chutang-sijie.md) | 初唐四杰 | literature | 4 |
+| [dongjin-mingchen](collections/dongjin-mingchen.md) | 东晋名臣与北伐诸将 | politics | 8 |
 | [donglin-renwu](collections/donglin-renwu.md) | 东林党人物 | politics | 10 |
 | [dongwu-mingjiang](collections/dongwu-mingjiang.md) | 东吴名将 | military | 12 |
 | [fanyang-lushi](collections/fanyang-lushi.md) | 范阳卢氏 | era | 6 |
@@ -62,6 +63,8 @@
 | [pengcheng-liushi](collections/pengcheng-liushi.md) | 彭城刘氏 | era | 14 |
 | [qiaoguo-huanshi](collections/qiaoguo-huanshi.md) | 谯国桓氏 | era | 5 |
 | [qilinge-shiyi-gongchen](collections/qilinge-shiyi-gongchen.md) | 麒麟阁十一功臣 | era | 11 |
+| [qingdai-mingjiang](collections/qingdai-mingjiang.md) | 清代平边与晚清名将 | military | 9 |
+| [qingdai-xueshu-sixiang](collections/qingdai-xueshu-sixiang.md) | 清代思想与考据名家 | thought | 9 |
 | [qinghe-cuishi](collections/qinghe-cuishi.md) | 清河崔氏 | era | 8 |
 | [qingli-xinzheng](collections/qingli-xinzheng.md) | 庆历新政 | politics | 8 |
 | [rujia-chuancheng](collections/rujia-chuancheng.md) | 儒家传承 | thought | 30 |
@@ -70,12 +73,14 @@
 | [san-su](collections/san-su.md) | 三苏 | literature | 3 |
 | [sanguo-kaiguo-huangdi](collections/sanguo-kaiguo-huangdi.md) | 三国开国皇帝 | politics | 3 |
 | [shengtang-shiren](collections/shengtang-shiren.md) | 盛唐诗人 | literature | 11 |
+| [shiliuguo-bazhu](collections/shiliuguo-bazhu.md) | 十六国霸主与谋臣 | era | 9 |
 | [shuhan-sixiang](collections/shuhan-sixiang.md) | 蜀汉四相 | politics | 4 |
 | [shuhan-wuhujiang](collections/shuhan-wuhujiang.md) | 蜀汉五虎将 | military | 5 |
 | [song-mo-san-jie](collections/song-mo-san-jie.md) | 宋末三杰 | era | 3 |
 | [song-si-jia](collections/song-si-jia.md) | 宋四家 | literature | 4 |
 | [songci-mingjia](collections/songci-mingjia.md) | 宋词名家 | literature | 16 |
 | [songming-lixue](collections/songming-lixue.md) | 宋明理学 | thought | 22 |
+| [suichu-kaiguo-gongchen](collections/suichu-kaiguo-gongchen.md) | 隋初开国功臣 | politics | 9 |
 | [taishan-yangshi](collections/taishan-yangshi.md) | 泰山羊氏 | era | 4 |
 | [taishanghuang](collections/taishanghuang.md) | 太上皇 | politics | 10 |
 | [taiyuan-wangshi](collections/taiyuan-wangshi.md) | 太原王氏 | era | 11 |
@@ -100,6 +105,8 @@
 | [yingchuan-yushi](collections/yingchuan-yushi.md) | 颍川庾氏 | era | 5 |
 | [yingchuan-zhongshi](collections/yingchuan-zhongshi.md) | 颍川钟氏 | era | 3 |
 | [yuan-sijia](collections/yuan-sijia.md) | 元四家 | literature | 4 |
+| [yuanchu-mingchen](collections/yuanchu-mingchen.md) | 元代政治与治世名臣 | politics | 9 |
+| [yuanchu-mingjiang](collections/yuanchu-mingjiang.md) | 蒙元开国与平宋名将 | military | 9 |
 | [yuanqu-sidajia](collections/yuanqu-sidajia.md) | 元曲四大家 | literature | 4 |
 | [yuntai-ershiba-jiang](collections/yuntai-ershiba-jiang.md) | 云台二十八将 | military | 28 |
 | [zhanguo-bianfajia](collections/zhanguo-bianfajia.md) | 战国变法家 | thought | 7 |

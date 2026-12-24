@@ -37,7 +37,8 @@
   ],
   "result": "荆湖、后蜀、南汉、南唐和北汉先后并入宋，十国的割据局面结束。",
   "causes": [
-    "chenqiao-bingbian"
+    "chenqiao-bingbian",
+    "shizong-zheng-nantang"
   ],
   "aliases": [
     "宋灭诸国",
@@ -78,7 +79,492 @@
     "mie-nantang",
     "mie-beihan"
   ],
-  "components": [],
+  "components": [
+    {
+      "id": "beisong-tongyi",
+      "note": "平荆湖是北宋统一战争中的重要组成战事。",
+      "sources": [
+        {
+          "work": "宋史",
+          "part": "卷1",
+          "kind": "classic"
+        }
+      ],
+      "event": {
+        "id": "ping-jinghu",
+        "name": "平荆湖",
+        "display": "平荆湖",
+        "kind": "point",
+        "type": "military",
+        "catalogs": [
+          "military",
+          "history"
+        ],
+        "scale": "campaign",
+        "importance": 2,
+        "year": 963,
+        "yearAccuracy": "exact",
+        "yearNote": "本纪用乾德元年追记正月出师、二月荆南归附、三月湖南平。改元在这年十一月。公历仍是963。",
+        "place": "荆湖",
+        "placeIds": [
+          "jiangling"
+        ],
+        "belligerents": [
+          "song",
+          "jingnan",
+          "hunan"
+        ],
+        "people": [
+          "zhao-kuangyin"
+        ],
+        "result": "高继冲归朝，宋得荆南三州。周保权的湖南十四州随朗州克复而平。",
+        "parent": "beisong-tongyi",
+        "partOf": [
+          {
+            "id": "beisong-tongyi",
+            "note": "平荆湖是北宋统一战争中的重要组成战事。",
+            "sources": [
+              {
+                "work": "宋史",
+                "part": "卷1",
+                "kind": "classic"
+              }
+            ]
+          }
+        ],
+        "aliases": [
+          "荆湖之役",
+          "宋平荆南湖南"
+        ],
+        "dynasties": [
+          "liao",
+          "song"
+        ],
+        "desc": "乾德元年二月高继冲归朝，宋得荆南三州；三月朗州克复，周保权的湖南十四州平。荆南与湖南同时退出割据。这是宋统一战争的第一场决定性战役。",
+        "sources": [
+          {
+            "work": "宋史",
+            "part": "卷1",
+            "kind": "classic"
+          }
+        ]
+      }
+    },
+    {
+      "id": "beisong-tongyi",
+      "note": "灭后蜀是北宋统一战争中的重要组成战事。",
+      "sources": [
+        {
+          "work": "续资治通鉴",
+          "part": "卷4",
+          "kind": "classic"
+        },
+        {
+          "work": "宋史",
+          "part": "卷2",
+          "kind": "classic"
+        }
+      ],
+      "event": {
+        "id": "mie-houshu",
+        "name": "灭后蜀",
+        "display": "灭后蜀",
+        "kind": "span",
+        "type": "military",
+        "catalogs": [
+          "military",
+          "history"
+        ],
+        "scale": "campaign",
+        "importance": 2,
+        "year": 964,
+        "yearAccuracy": "exact",
+        "yearNote": "乾德二年十一月甲戌出兵。该月癸酉朔在 964-12-07，甲戌是次日 964-12-08，仍在 964。乾德三年正月孟昶降，在 965。",
+        "endYear": 965,
+        "endYearAccuracy": "exact",
+        "place": "成都",
+        "placeIds": [
+          "chengdu"
+        ],
+        "belligerents": [
+          "song",
+          "houshu"
+        ],
+        "people": [
+          "zhao-kuangyin",
+          "meng-chang",
+          "cao-bin"
+        ],
+        "result": "孟昶降，后蜀亡。宋得四十五州、一百九十八县。",
+        "parent": "beisong-tongyi",
+        "partOf": [
+          {
+            "id": "beisong-tongyi",
+            "note": "灭后蜀是北宋统一战争中的重要组成战事。",
+            "sources": [
+              {
+                "work": "续资治通鉴",
+                "part": "卷4",
+                "kind": "classic"
+              },
+              {
+                "work": "宋史",
+                "part": "卷2",
+                "kind": "classic"
+              }
+            ]
+          }
+        ],
+        "aliases": [
+          "宋平后蜀",
+          "伐蜀",
+          "wudai-965"
+        ],
+        "dynasties": [
+          "liao",
+          "song"
+        ],
+        "desc": "乾德二年十一月宋军分路进讨，乾德三年正月孟昶降，后蜀亡。宋得四十五州、一百九十八县、五十三万四千三十有九户。后蜀灭亡，剑南并入宋。",
+        "sources": [
+          {
+            "work": "续资治通鉴",
+            "part": "卷4",
+            "kind": "classic"
+          },
+          {
+            "work": "宋史",
+            "part": "卷2",
+            "kind": "classic"
+          }
+        ],
+        "proseLinks": {
+          "desc": [
+            {
+              "text": "孟昶",
+              "personId": "meng-chang"
+            }
+          ],
+          "result": [
+            {
+              "text": "孟昶",
+              "personId": "meng-chang"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "beisong-tongyi",
+      "note": "灭南汉是北宋统一战争中的重要组成战事。",
+      "sources": [
+        {
+          "work": "续资治通鉴",
+          "part": "卷6",
+          "kind": "classic"
+        },
+        {
+          "work": "宋史",
+          "part": "卷2",
+          "kind": "classic"
+        }
+      ],
+      "event": {
+        "id": "mie-nanhan",
+        "name": "灭南汉",
+        "display": "灭南汉",
+        "kind": "span",
+        "type": "military",
+        "catalogs": [
+          "military",
+          "history"
+        ],
+        "scale": "campaign",
+        "importance": 2,
+        "year": 970,
+        "yearAccuracy": "exact",
+        "yearNote": "开宝三年九月己亥朔出师，在970。开宝四年二月己丑克广州，在971。总页把开宝四年括为辛未（971）。",
+        "endYear": 971,
+        "endYearAccuracy": "exact",
+        "place": "广州",
+        "placeIds": [
+          "guangzhou"
+        ],
+        "belligerents": [
+          "song",
+          "nanhan"
+        ],
+        "people": [
+          "zhao-kuangyin",
+          "pan-mei",
+          "liu-chang"
+        ],
+        "result": "潘美克广州，俘刘鋹，南汉亡。宋得六十州。",
+        "parent": "beisong-tongyi",
+        "partOf": [
+          {
+            "id": "beisong-tongyi",
+            "note": "灭南汉是北宋统一战争中的重要组成战事。",
+            "sources": [
+              {
+                "work": "续资治通鉴",
+                "part": "卷6",
+                "kind": "classic"
+              },
+              {
+                "work": "宋史",
+                "part": "卷2",
+                "kind": "classic"
+              }
+            ]
+          }
+        ],
+        "aliases": [
+          "宋平南汉",
+          "伐广南",
+          "wudai-971"
+        ],
+        "dynasties": [
+          "liao",
+          "song"
+        ],
+        "desc": "开宝三年九月潘美出师，开宝四年二月克广州，俘刘鋹，南汉亡。宋得六十州，岭南并入宋。",
+        "sources": [
+          {
+            "work": "续资治通鉴",
+            "part": "卷6",
+            "kind": "classic"
+          },
+          {
+            "work": "宋史",
+            "part": "卷2",
+            "kind": "classic"
+          }
+        ],
+        "proseLinks": {
+          "desc": [
+            {
+              "text": "潘美",
+              "personId": "pan-mei"
+            },
+            {
+              "text": "刘鋹",
+              "personId": "liu-chang"
+            },
+            {
+              "text": "广州",
+              "kind": "place",
+              "id": "guangzhou"
+            }
+          ],
+          "result": [
+            {
+              "text": "潘美",
+              "personId": "pan-mei"
+            },
+            {
+              "text": "刘鋹",
+              "personId": "liu-chang"
+            },
+            {
+              "text": "广州",
+              "kind": "place",
+              "id": "guangzhou"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "beisong-tongyi",
+      "note": "灭南唐是北宋统一战争中的重要组成战事。",
+      "sources": [
+        {
+          "work": "宋史",
+          "part": "卷3",
+          "kind": "classic"
+        }
+      ],
+      "event": {
+        "id": "mie-nantang",
+        "name": "灭南唐",
+        "display": "灭南唐",
+        "kind": "span",
+        "type": "military",
+        "catalogs": [
+          "military",
+          "history"
+        ],
+        "scale": "campaign",
+        "importance": 2,
+        "year": 974,
+        "yearAccuracy": "exact",
+        "yearNote": "开宝七年九月癸亥命曹彬伐江南，该月在 974-09-19 至 974-10-17，癸亥是 974-10-06。开宝八年十一月乙未克昇州。十一月己巳朔是 975-12-06，乙未是第二十七日，为 976-01-01。下一朔戊戌是 976-01-04。开宝八年常被标成 975，终点取克城日的公历年，故系年存疑。推算用今人历表，不是原典里的公历。",
+        "endYear": 976,
+        "endYearAccuracy": "disputed",
+        "endYearNote": "开宝八年十一月乙未克昇州，合朔推算约在公历 976 年初；开宝八年常被标成 975。",
+        "place": "昇州",
+        "placeIds": [
+          "nanjing"
+        ],
+        "belligerents": [
+          "song",
+          "nantang"
+        ],
+        "people": [
+          "zhao-kuangyin",
+          "cao-bin",
+          "pan-mei",
+          "li-yu-937"
+        ],
+        "result": "曹彬克昇州，俘李煜，南唐亡。宋得十九州、三军、一百八十县。",
+        "parent": "beisong-tongyi",
+        "partOf": [
+          {
+            "id": "beisong-tongyi",
+            "note": "灭南唐是北宋统一战争中的重要组成战事。",
+            "sources": [
+              {
+                "work": "宋史",
+                "part": "卷3",
+                "kind": "classic"
+              }
+            ]
+          }
+        ],
+        "aliases": [
+          "宋平江南",
+          "伐江南",
+          "wudai-975"
+        ],
+        "dynasties": [
+          "liao",
+          "song"
+        ],
+        "desc": "开宝七年九月曹彬伐江南，开宝八年十一月乙未克昇州，俘李煜，南唐亡。宋得十九州、三军、一百八十县。江南并入宋。",
+        "sources": [
+          {
+            "work": "宋史",
+            "part": "卷3",
+            "kind": "classic"
+          }
+        ],
+        "proseLinks": {
+          "desc": [
+            {
+              "text": "曹彬",
+              "personId": "cao-bin"
+            },
+            {
+              "text": "李煜",
+              "personId": "li-yu-937"
+            }
+          ],
+          "result": [
+            {
+              "text": "曹彬",
+              "personId": "cao-bin"
+            },
+            {
+              "text": "李煜",
+              "personId": "li-yu-937"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "beisong-tongyi",
+      "note": "灭北汉是北宋统一战争中的重要组成战事。",
+      "sources": [
+        {
+          "work": "宋史",
+          "part": "卷4",
+          "kind": "classic"
+        },
+        {
+          "work": "辽史",
+          "part": "卷9",
+          "kind": "classic"
+        }
+      ],
+      "event": {
+        "id": "mie-beihan",
+        "name": "灭北汉",
+        "display": "灭北汉",
+        "kind": "point",
+        "type": "military",
+        "catalogs": [
+          "military",
+          "history"
+        ],
+        "scale": "campaign",
+        "importance": 2,
+        "year": 979,
+        "yearAccuracy": "exact",
+        "yearNote": "太平兴国四年四月次太原，五月甲申刘继元降。五月在979年。辽史记在乾亨元年六月。",
+        "place": "太原",
+        "placeIds": [
+          "taiyuan"
+        ],
+        "belligerents": [
+          "song",
+          "beihan"
+        ],
+        "people": [
+          "zhao-guangyi",
+          "pan-mei",
+          "cao-bin",
+          "yang-ye"
+        ],
+        "result": "刘继元降，北汉亡。宋得十州、四十县。",
+        "parent": "beisong-tongyi",
+        "partOf": [
+          {
+            "id": "beisong-tongyi",
+            "note": "灭北汉是北宋统一战争中的重要组成战事。",
+            "sources": [
+              {
+                "work": "宋史",
+                "part": "卷4",
+                "kind": "classic"
+              },
+              {
+                "work": "辽史",
+                "part": "卷9",
+                "kind": "classic"
+              }
+            ]
+          }
+        ],
+        "consequences": [
+          "gaolianghe-zhizhan"
+        ],
+        "aliases": [
+          "宋平北汉",
+          "平太原",
+          "song-beihan",
+          "wudai-979"
+        ],
+        "dynasties": [
+          "liao",
+          "song"
+        ],
+        "desc": "太平兴国四年五月甲申刘继元降，北汉亡，宋得十州、四十县、三万五千二百二十户。辽史记汉亡在乾亨元年六月，年仍是979。河东并入宋，十国最后一国结束。",
+        "sources": [
+          {
+            "work": "宋史",
+            "part": "卷4",
+            "kind": "classic"
+          },
+          {
+            "work": "辽史",
+            "part": "卷9",
+            "kind": "classic"
+          }
+        ]
+      }
+    }
+  ],
   "personRecords": [
     {
       "id": "zhao-kuangyin",

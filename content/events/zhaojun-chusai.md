@@ -19,6 +19,7 @@ people:
 result: 王嫱为呼韩邪宁胡阏氏，汉匈约为保塞，边郡数十年无大警
 causes:
   - chen-tang-gong-zhizhi
+  - huhanxie-laichao
 aliases:
   - 昭君出塞
   - 宁胡阏氏

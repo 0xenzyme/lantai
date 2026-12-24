@@ -46,6 +46,26 @@
       "topicIds": [
         "zhanguo"
       ]
+    },
+    {
+      "source": "meng-tian",
+      "target": "meng-wu",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "蒙恬是秦将蒙武之子。（史记·蒙恬列传）"
+      ],
+      "topicIds": []
+    },
+    {
+      "source": "meng-wu",
+      "target": "meng-yi",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "蒙毅是秦将蒙武之子、蒙恬之弟。（史记·蒙恬列传）"
+      ],
+      "topicIds": []
     }
   ],
   "events": [],
@@ -93,6 +113,10 @@
       "proseLinks": {
         "note": [
           {
+            "text": "蒙恬",
+            "personId": "meng-tian"
+          },
+          {
             "text": "王翦",
             "personId": "wang-jian"
           }
@@ -127,7 +151,15 @@
           "kind": "classic"
         }
       ],
-      "personalActivity": true
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "蒙恬",
+            "personId": "meng-tian"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -175,6 +207,10 @@
     {
       "text": "王翦",
       "personId": "wang-jian"
+    },
+    {
+      "text": "蒙毅",
+      "personId": "meng-yi"
     }
   ]
 }

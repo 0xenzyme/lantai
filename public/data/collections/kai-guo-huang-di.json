@@ -922,6 +922,10 @@
         {
           "text": "耿弇",
           "personId": "geng-yan"
+        },
+        {
+          "text": "孝文皇帝",
+          "personId": "liu-heng"
         }
       ],
       "proseLinks": {
@@ -1073,6 +1077,10 @@
       "lane": "",
       "bioLinks": [
         {
+          "text": "杨忠",
+          "personId": "yang-zhong"
+        },
+        {
           "text": "尉迟迥",
           "personId": "yuchi-jiong"
         },
@@ -1152,6 +1160,14 @@
       ],
       "lane": "",
       "bioLinks": [
+        {
+          "text": "独孤皇后",
+          "personId": "dugu-huanghou"
+        },
+        {
+          "text": "隋炀帝",
+          "personId": "yang-guang"
+        },
         {
           "text": "李建成",
           "personId": "li-jian-cheng"
@@ -2380,7 +2396,8 @@
       ],
       "result": "荆湖、后蜀、南汉、南唐和北汉先后并入宋，十国的割据局面结束。",
       "causes": [
-        "chenqiao-bingbian"
+        "chenqiao-bingbian",
+        "shizong-zheng-nantang"
       ],
       "aliases": [
         "宋灭诸国",
@@ -2617,6 +2634,10 @@
         "hong-taiji"
       ],
       "result": "定国号大清，改元崇德",
+      "consequences": [
+        "songjin-zhizhan",
+        "shanhaiguan-zhizhan"
+      ],
       "aliases": [
         "崇德改元"
       ],
@@ -2683,6 +2704,14 @@
         "liu-bingzhong"
       ],
       "result": "国号定为大元",
+      "causes": [
+        "menggu-hanwei-zhi-zheng"
+      ],
+      "consequences": [
+        "linan-xiangbiao",
+        "yuanri-zhanzheng",
+        "shizu-beng-chengzong-jiwei"
+      ],
       "aliases": [
         "至元建号",
         "大元"
@@ -2750,6 +2779,9 @@
       "result": "刘邦即皇帝位，西汉政权建立",
       "causes": [
         "gaixia-zhizhan"
+      ],
+      "consequences": [
+        "baideng-zhiwei"
       ],
       "dynasties": [
         "western-han"
@@ -2826,7 +2858,8 @@
       ],
       "consequences": [
         "weisuo-huangce",
-        "zhongshu-feisheng"
+        "zhongshu-feisheng",
+        "dadu-xianluo"
       ],
       "aliases": [
         "朱元璋称帝",
@@ -2941,6 +2974,24 @@
       "people": [
         "ying-zheng"
       ],
+      "partOf": [
+        {
+          "id": "qin-mie-liuguo",
+          "note": "秦统一六国是秦灭六国战争中的重要组成战事。",
+          "sources": [
+            {
+              "work": "史记",
+              "part": "卷006 秦始皇本紀",
+              "kind": "classic"
+            },
+            {
+              "work": "资治通鉴",
+              "part": "卷七",
+              "kind": "classic"
+            }
+          ]
+        }
+      ],
       "causes": [
         "zhengguo-qu",
         "qin-mie-liuguo",
@@ -2953,7 +3004,9 @@
       "consequences": [
         "junxian-zhi",
         "shihuang-cheng-huangdi",
-        "shutongwen"
+        "shutongwen",
+        "mengtian-beiji-xiongnu",
+        "shiqiu-jiabeng"
       ],
       "dynasties": [
         "warring-states",
@@ -3187,7 +3240,9 @@
         "jiangdu-zhibian"
       ],
       "consequences": [
-        "hulao-zhizhan"
+        "hulao-zhizhan",
+        "zuyongdiao-zhidu",
+        "dongtujue-zhanzheng"
       ],
       "aliases": [
         "tang-gai"

@@ -38,6 +38,7 @@ consequences:
   - liangshui-fa
   - suiyang-baowei-zhan
   - tubo-ru-changan
+  - jingyuan-zhibian
 aliases:
   - 安禄山史思明之乱
   - tang-tianbao

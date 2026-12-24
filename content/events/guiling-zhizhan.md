@@ -30,6 +30,8 @@ people:
 result: 齐以孙膑「围魏救赵」败魏军于桂陵，庞涓被擒（《史记》系其死于马陵）
 causes:
   - wei-ba-handan
+consequences:
+  - maling-zhizhan
 aliases:
   - 围魏救赵
   - 齐魏桂陵之战

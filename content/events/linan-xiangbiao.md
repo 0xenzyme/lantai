@@ -24,6 +24,7 @@ result: 宋廷降元，朝廷中心结束
 parent: mengsong-zhanzheng
 causes:
   - dingjiazhou-zhizhan
+  - dayuan-jianguo
 consequences:
   - yashan-zhizhan
 aliases:

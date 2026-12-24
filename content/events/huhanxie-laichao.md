@@ -20,6 +20,10 @@ people:
   - liu-xun
   - zhi-zhi
 result: 呼韩邪单于来朝甘泉宫，赞谒称藩臣而不名，匈奴首次正式称臣于汉
+causes:
+  - mobei-zhizhan
+consequences:
+  - zhaojun-chusai
 aliases:
   - 匈奴称臣
   - 呼韩邪归汉

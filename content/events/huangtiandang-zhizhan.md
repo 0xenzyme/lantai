@@ -25,6 +25,16 @@ people:
   - han-shizhong
   - wanyan-zongbi
 result: 金师不得渡江，几为所困；世忠以八千人拒十万之众，江上自是知金可御
+partOf:
+  - id: jinjun-dujiang
+    note: 黄天荡之战是金军渡江中的重要组成战事。
+    sources:
+      - work: 宋史
+        part: 卷三百六十四
+        kind: classic
+      - work: 金史
+        part: 卷七十七
+        kind: classic
 aliases:
   - 黄天荡之役
 sources:

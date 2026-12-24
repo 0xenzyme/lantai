@@ -15,6 +15,10 @@ polity:
 people:
   - wanyan-liang
 result: 完颜雍即位改元大定，南征之乱收束，金入大定之治
+causes:
+  - caishi-zhizhan
+consequences:
+  - shizong-dading-zhizhi
 sources:
   - work: 金史
     part: 世宗本纪

@@ -19,6 +19,16 @@ belligerents:
   - minguo
   - riben
 result: 破袭日军交通线，八路军在敌后发起大规模攻势
+partOf:
+  - id: kangri-zhanzheng
+    note: 百团大战是抗日战争中的重要组成战事。
+    sources:
+      - work: 中华民国史事日志
+        part: 1940年8月20日
+        kind: modern
+      - work: 中国抗日战争史
+        part: 百团大战相关章节
+        kind: modern
 aliases:
   - 百团大破袭战
 sources:

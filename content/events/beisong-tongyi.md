@@ -34,6 +34,7 @@ people:
 result: 荆湖、后蜀、南汉、南唐和北汉先后并入宋，十国的割据局面结束。
 causes:
   - chenqiao-bingbian
+  - shizong-zheng-nantang
 aliases:
   - 宋灭诸国
   - 宋平列国

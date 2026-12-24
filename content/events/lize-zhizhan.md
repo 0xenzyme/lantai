@@ -27,6 +27,16 @@ people:
   - wen-zhong
 result: 越潜涉大败吴师，再败之于没、郊，进围吴都
 parent: wuyue-zhanzheng
+partOf:
+  - id: wuyue-zhanzheng
+    note: 笠泽之战是吴越争霸中的重要组成战事。
+    sources:
+      - work: 春秋左傳正義
+        part: 卷60（哀公十七、二十二年經傳）
+        kind: classic
+      - work: 维基百科：笠泽之战
+        part: https://zh.wikipedia.org/wiki/笠澤之戰
+        kind: modern
 consequences:
   - yue-mie-wu
 sources:

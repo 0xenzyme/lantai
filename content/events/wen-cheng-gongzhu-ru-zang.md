@@ -19,6 +19,9 @@ people:
   - li-dao-zong
   - songzan-ganbu
 result: 唐蕃和亲，甥舅名分与近两百年交往框架自此确立
+consequences:
+  - changqing-huimeng
+  - dafeichuan-zhizhan
 aliases:
   - 文成公主和亲
 sources:

@@ -17,6 +17,16 @@ belligerents:
   - minguo
   - riben
 result: 卢沟桥事变爆发，全面抗战开始
+partOf:
+  - id: kangri-zhanzheng
+    note: 七七事变是抗日战争中的重要组成战事。
+    sources:
+      - work: 中华民国史事日志
+        part: 1937年7月7日
+        kind: modern
+      - work: 中国抗日战争史
+        part: 七七事变相关章节
+        kind: modern
 consequences:
   - kangri-zhanzheng
 aliases:

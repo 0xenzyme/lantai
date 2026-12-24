@@ -29,6 +29,14 @@
     "juqu-muqian"
   ],
   "result": "439 年灭北凉，北方归于统一，与刘宋形成南北对峙",
+  "causes": [
+    "canhepo-zhizhan"
+  ],
+  "consequences": [
+    "beiwei-ke-tongwan",
+    "beiwei-mie-beiyan",
+    "beiwei-mie-beiliang"
+  ],
   "aliases": [
     "太武统一北方",
     "北魏统一北方战争",
@@ -81,7 +89,555 @@
     "beiwei-mie-beiyan",
     "beiwei-mie-beiliang"
   ],
-  "components": [],
+  "components": [
+    {
+      "id": "beiwei-tongyi-beifang",
+      "note": "北魏克统万是北魏统一北方中的重要组成战事。",
+      "sources": [
+        {
+          "work": "資治通鑑",
+          "part": "卷120",
+          "kind": "classic"
+        },
+        {
+          "work": "魏書",
+          "part": "卷4上 世祖紀",
+          "kind": "classic"
+        }
+      ],
+      "event": {
+        "id": "beiwei-ke-tongwan",
+        "name": "北魏克统万",
+        "display": "北魏克统万",
+        "kind": "point",
+        "type": "military",
+        "catalogs": [
+          "military",
+          "history"
+        ],
+        "scale": "campaign",
+        "importance": 3,
+        "year": 427,
+        "yearAccuracy": "exact",
+        "yearNote": "《资治通鉴》卷一二〇记始光四年魏克统万，赫连定闻统万已破而奔上邽；始光四年即427年。",
+        "place": "统万城",
+        "placeNow": "今陕西靖边县白城子（统万城遗址）",
+        "placeIds": [
+          "tongwancheng"
+        ],
+        "belligerents": [
+          "bei",
+          "huxia"
+        ],
+        "commanders": [
+          {
+            "id": "tuoba-tao",
+            "side": "bei"
+          }
+        ],
+        "result": "魏主亲征，克统万，赫连昌奔上邽，夏失其都。",
+        "parent": "beiwei-tongyi-beifang",
+        "partOf": [
+          {
+            "id": "beiwei-tongyi-beifang",
+            "note": "北魏克统万是北魏统一北方中的重要组成战事。",
+            "sources": [
+              {
+                "work": "資治通鑑",
+                "part": "卷120",
+                "kind": "classic"
+              },
+              {
+                "work": "魏書",
+                "part": "卷4上 世祖紀",
+                "kind": "classic"
+              }
+            ]
+          }
+        ],
+        "causes": [
+          "beiwei-tongyi-beifang"
+        ],
+        "aliases": [
+          "攻克统万",
+          "统万城之战"
+        ],
+        "dynasties": [
+          "shiliuguo",
+          "northern-southern"
+        ],
+        "desc": "始光四年，魏主拓跋焘自将攻夏，至统万，赫连昌不及备，奔上邽。魏军克统万，夏失其都；赫连定闻统万已破，亦自长安西走，奚斤等追定关中。此前一年魏已遣军攻夏，取长安。",
+        "sources": [
+          {
+            "work": "資治通鑑",
+            "part": "卷120",
+            "kind": "classic"
+          },
+          {
+            "work": "魏書",
+            "part": "卷4上 世祖紀",
+            "kind": "classic"
+          }
+        ],
+        "proseLinks": {
+          "desc": [
+            {
+              "text": "拓跋焘",
+              "personId": "tuoba-tao"
+            },
+            {
+              "text": "长安",
+              "kind": "place",
+              "id": "changan"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "beiwei-tongyi-beifang",
+      "note": "统万之战是北魏统一北方中的重要组成战事。",
+      "sources": [
+        {
+          "work": "魏书",
+          "part": "世祖纪上",
+          "kind": "classic"
+        }
+      ],
+      "event": {
+        "id": "tongwan-zhizhan",
+        "name": "统万之战",
+        "display": "统万之战",
+        "kind": "point",
+        "type": "military",
+        "catalogs": [
+          "military"
+        ],
+        "scale": "battle",
+        "importance": 1,
+        "year": 427,
+        "yearAccuracy": "exact",
+        "place": "统万",
+        "placeNow": "今陕西靖边白城子",
+        "placeIds": [
+          "tongwancheng"
+        ],
+        "belligerents": [
+          "bei",
+          "shiliuguo"
+        ],
+        "commanders": [
+          {
+            "id": "tuoba-tao",
+            "side": "bei"
+          }
+        ],
+        "people": [
+          "tuoba-tao"
+        ],
+        "result": "魏军破夏都统万，夏主赫连昌奔上邽，夏国自此衰亡",
+        "parent": "beiwei-tongyi-beifang",
+        "partOf": [
+          {
+            "id": "beiwei-tongyi-beifang",
+            "note": "统万之战是北魏统一北方中的重要组成战事。",
+            "sources": [
+              {
+                "work": "魏书",
+                "part": "世祖纪上",
+                "kind": "classic"
+              }
+            ]
+          }
+        ],
+        "aliases": [
+          "魏克统万"
+        ],
+        "dynasties": [
+          "shiliuguo",
+          "northern-southern"
+        ],
+        "desc": "427 年（始光四年）魏军乘夏军不备分路进攻，太武帝亲至城下，诱赫连昌出城会战，大破之，乘胜入统万，俘夏王公后妃及府库珍宝不可胜计。夏都一破，夏国一蹶不振，此为北魏统一北方的决定性会战。",
+        "sources": [
+          {
+            "work": "魏书",
+            "part": "世祖纪上",
+            "kind": "classic"
+          }
+        ],
+        "proseLinks": {
+          "desc": [
+            {
+              "text": "太武帝",
+              "personId": "tuoba-tao"
+            },
+            {
+              "text": "北魏统一北方",
+              "kind": "event",
+              "id": "beiwei-tongyi-beifang"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "beiwei-tongyi-beifang",
+      "note": "魏军擒赫连昌是北魏统一北方中的重要组成战事。",
+      "sources": [
+        {
+          "work": "魏書",
+          "part": "卷105之一 天象志",
+          "kind": "classic"
+        },
+        {
+          "work": "魏書",
+          "part": "卷106上 地形志",
+          "kind": "classic"
+        }
+      ],
+      "event": {
+        "id": "wei-qin-helianchang",
+        "name": "魏军擒赫连昌",
+        "display": "魏军擒赫连昌",
+        "kind": "point",
+        "type": "military",
+        "catalogs": [
+          "military",
+          "history"
+        ],
+        "scale": "battle",
+        "importance": 2,
+        "year": 428,
+        "yearAccuracy": "exact",
+        "yearNote": "《魏书·天象志》记神䴥元年二月司空奚斤等讨赫连昌，擒之于安定；神䴥元年即428年。",
+        "place": "上邽",
+        "placeNow": "今甘肃天水市",
+        "belligerents": [
+          "bei",
+          "huxia"
+        ],
+        "result": "奚斤、安颉等擒赫连昌，送于京师；其余众立昌弟定为主。",
+        "partOf": [
+          {
+            "id": "beiwei-tongyi-beifang",
+            "note": "魏军擒赫连昌是北魏统一北方中的重要组成战事。",
+            "sources": [
+              {
+                "work": "魏書",
+                "part": "卷105之一 天象志",
+                "kind": "classic"
+              },
+              {
+                "work": "魏書",
+                "part": "卷106上 地形志",
+                "kind": "classic"
+              }
+            ]
+          }
+        ],
+        "aliases": [
+          "擒赫连昌"
+        ],
+        "dynasties": [
+          "shiliuguo",
+          "northern-southern"
+        ],
+        "desc": "神䴥元年二月，司空奚斤、监军侍御史安颉讨赫连昌，擒之于安定，送于京师。其余众立昌弟定为主。魏于禽昌之地置禽昌郡，即以此事得名。",
+        "sources": [
+          {
+            "work": "魏書",
+            "part": "卷105之一 天象志",
+            "kind": "classic"
+          },
+          {
+            "work": "魏書",
+            "part": "卷106上 地形志",
+            "kind": "classic"
+          }
+        ]
+      }
+    },
+    {
+      "id": "beiwei-tongyi-beifang",
+      "note": "赫连夏灭亡是北魏统一北方中的重要组成战事。",
+      "sources": [
+        {
+          "work": "魏書",
+          "part": "卷101 吐谷渾傳",
+          "kind": "classic"
+        },
+        {
+          "work": "魏書",
+          "part": "卷4上 世祖紀",
+          "kind": "classic"
+        }
+      ],
+      "event": {
+        "id": "helian-xia-miewang",
+        "name": "赫连夏灭亡",
+        "display": "赫连夏灭亡",
+        "kind": "point",
+        "type": "political",
+        "catalogs": [
+          "history"
+        ],
+        "importance": 2,
+        "year": 431,
+        "yearAccuracy": "exact",
+        "yearNote": "《魏书·吐谷浑传》记世祖时慕璝讨禽赫连定送之京师；事在神䴥四年，即431年。",
+        "polity": [
+          "huxia"
+        ],
+        "result": "吐谷浑慕璝讨擒赫连定，送于魏京师，夏亡；世祖策拜慕璝为大将军、西秦王。",
+        "partOf": [
+          {
+            "id": "beiwei-tongyi-beifang",
+            "note": "赫连夏灭亡是北魏统一北方中的重要组成战事。",
+            "sources": [
+              {
+                "work": "魏書",
+                "part": "卷101 吐谷渾傳",
+                "kind": "classic"
+              },
+              {
+                "work": "魏書",
+                "part": "卷4上 世祖紀",
+                "kind": "classic"
+              }
+            ]
+          }
+        ],
+        "aliases": [
+          "赫连定被擒",
+          "夏亡"
+        ],
+        "dynasties": [
+          "shiliuguo",
+          "northern-southern"
+        ],
+        "desc": "神䴥四年，吐谷浑慕璝讨擒赫连定，送于魏京师，夏亡。世祖遣使策拜慕璝为大将军、西秦王；慕璝表称「俘禽僭逆，献捷王府」。",
+        "sources": [
+          {
+            "work": "魏書",
+            "part": "卷101 吐谷渾傳",
+            "kind": "classic"
+          },
+          {
+            "work": "魏書",
+            "part": "卷4上 世祖紀",
+            "kind": "classic"
+          }
+        ]
+      }
+    },
+    {
+      "id": "beiwei-tongyi-beifang",
+      "note": "北魏灭北燕是北魏统一北方中的重要组成战事。",
+      "sources": [
+        {
+          "work": "資治通鑑",
+          "part": "卷123",
+          "kind": "classic"
+        },
+        {
+          "work": "魏書",
+          "part": "卷4上 世祖紀",
+          "kind": "classic"
+        }
+      ],
+      "event": {
+        "id": "beiwei-mie-beiyan",
+        "name": "北魏灭北燕",
+        "display": "北魏灭北燕",
+        "kind": "point",
+        "type": "military",
+        "catalogs": [
+          "military",
+          "history"
+        ],
+        "scale": "campaign",
+        "importance": 3,
+        "year": 436,
+        "yearAccuracy": "exact",
+        "yearNote": "事在太延二年，即436年；《资治通鉴》卷一二三记高丽不送燕王于魏。",
+        "place": "和龙",
+        "placeNow": "今辽宁朝阳",
+        "placeIds": [
+          "longcheng"
+        ],
+        "belligerents": [
+          "bei",
+          "shiliuguo"
+        ],
+        "commanders": [
+          {
+            "id": "tuoba-tao",
+            "side": "bei"
+          }
+        ],
+        "result": "魏主至和龙，冯弘奔高句丽，北燕亡。",
+        "parent": "beiwei-tongyi-beifang",
+        "partOf": [
+          {
+            "id": "beiwei-tongyi-beifang",
+            "note": "北魏灭北燕是北魏统一北方中的重要组成战事。",
+            "sources": [
+              {
+                "work": "資治通鑑",
+                "part": "卷123",
+                "kind": "classic"
+              },
+              {
+                "work": "魏書",
+                "part": "卷4上 世祖紀",
+                "kind": "classic"
+              }
+            ]
+          }
+        ],
+        "causes": [
+          "beiwei-tongyi-beifang"
+        ],
+        "aliases": [
+          "灭北燕",
+          "冯弘奔高句丽"
+        ],
+        "dynasties": [
+          "shiliuguo",
+          "northern-southern"
+        ],
+        "desc": "太延二年，魏主拓跋焘亲征北燕，至和龙。燕王冯弘窘迫，奔高句丽，北燕亡。此后高句丽不送冯弘于魏，遣使称「当与冯弘俱奉王化」，魏主议击之。",
+        "sources": [
+          {
+            "work": "資治通鑑",
+            "part": "卷123",
+            "kind": "classic"
+          },
+          {
+            "work": "魏書",
+            "part": "卷4上 世祖紀",
+            "kind": "classic"
+          }
+        ],
+        "proseLinks": {
+          "desc": [
+            {
+              "text": "拓跋焘",
+              "personId": "tuoba-tao"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "beiwei-tongyi-beifang",
+      "note": "北魏灭北凉是北魏统一北方中的重要组成战事。",
+      "sources": [
+        {
+          "work": "魏书",
+          "part": "世祖纪下",
+          "kind": "classic"
+        }
+      ],
+      "event": {
+        "id": "beiwei-mie-beiliang",
+        "name": "北魏灭北凉",
+        "display": "北魏灭北凉",
+        "kind": "point",
+        "type": "military",
+        "catalogs": [
+          "military",
+          "history"
+        ],
+        "scale": "campaign",
+        "importance": 2,
+        "year": 439,
+        "yearAccuracy": "exact",
+        "place": "姑臧",
+        "placeNow": "今甘肃武威",
+        "placeIds": [
+          "wuwei",
+          "zhangye",
+          "jiuquan"
+        ],
+        "belligerents": [
+          "bei",
+          "shiliuguo"
+        ],
+        "commanders": [
+          {
+            "id": "tuoba-tao",
+            "side": "bei"
+          }
+        ],
+        "people": [
+          "tuoba-tao",
+          "juqu-muqian"
+        ],
+        "result": "沮渠牧犍出降，北凉亡，北魏完成北方统一",
+        "parent": "beiwei-tongyi-beifang",
+        "partOf": [
+          {
+            "id": "beiwei-tongyi-beifang",
+            "note": "北魏灭北凉是北魏统一北方中的重要组成战事。",
+            "sources": [
+              {
+                "work": "魏书",
+                "part": "世祖纪下",
+                "kind": "classic"
+              }
+            ]
+          }
+        ],
+        "causes": [
+          "beiwei-tongyi-beifang"
+        ],
+        "aliases": [
+          "魏灭北凉"
+        ],
+        "dynasties": [
+          "shiliuguo",
+          "northern-southern"
+        ],
+        "desc": "439 年（太延五年）太武帝以沮渠牧犍“外从正朔、内实乖异”为名亲征北凉，渡弱水围姑臧。牧犍兄子举城开门内应，牧犍面缚出降，凉地郡县皆下。黄河流域最后一块割据政权覆灭，南北朝对峙格局就此定型。",
+        "sources": [
+          {
+            "work": "魏书",
+            "part": "世祖纪下",
+            "kind": "classic"
+          }
+        ],
+        "proseLinks": {
+          "desc": [
+            {
+              "text": "太武帝",
+              "personId": "tuoba-tao"
+            },
+            {
+              "text": "沮渠牧犍",
+              "personId": "juqu-muqian"
+            },
+            {
+              "text": "姑臧",
+              "kind": "place",
+              "id": "wuwei"
+            },
+            {
+              "text": "南北朝",
+              "kind": "era",
+              "id": "northern-southern"
+            }
+          ],
+          "result": [
+            {
+              "text": "沮渠牧犍",
+              "personId": "juqu-muqian"
+            }
+          ]
+        }
+      }
+    }
+  ],
   "personRecords": [
     {
       "id": "tuoba-tao",

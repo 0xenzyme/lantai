@@ -110,6 +110,7 @@ route:
       - xuan-zang
     eventId: xuanzang-xixing
   - order: 6
+    placeId: zhongtianzhu
     placeName: 中天竺
     modernName: 今印度北部恒河流域
     label: 玄奘会见戒日王

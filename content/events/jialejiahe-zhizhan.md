@@ -22,6 +22,13 @@ commanders:
     side: mongol
 result: 蒙古军大破罗斯诸部与钦察联军，罗斯重创，蒙古东还
 parent: tie-mu-zhen-xi-zheng
+partOf:
+  - id: tie-mu-zhen-xi-zheng
+    note: 迦勒迦河之战是成吉思汗西征中的重要组成战事。
+    sources:
+      - work: 元史
+        part: 太祖本纪
+        kind: classic
 sources:
   - work: 元史
     part: 太祖本纪

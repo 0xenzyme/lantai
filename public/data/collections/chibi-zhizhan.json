@@ -218,6 +218,24 @@
         "text": "关羽",
         "personId": "guan-yu"
       }
+    ],
+    "alternate:0": [
+      {
+        "text": "诸葛亮",
+        "personId": "zhuge-liang"
+      }
+    ],
+    "history:1": [
+      {
+        "text": "孙权",
+        "personId": "sun-quan"
+      }
+    ],
+    "alternate:1": [
+      {
+        "text": "诸葛亮",
+        "personId": "zhuge-liang"
+      }
     ]
   },
   "id": "chibi-zhizhan",
@@ -229,8 +247,7 @@
   "summary": "曹操得荆州后未纳贾诩先抚民之议而顺江东下；刘备在当阳长坂赖张飞断桥、赵云护幼主、关羽舟师接应脱险；江东朝堂上张昭主迎而周瑜、鲁肃主战，诸葛亮出使柴桑促成孙刘合兵，周瑜与程普分任左右督、黄盖建策火攻、甘宁破敌并取夷陵，终成赤壁一战。",
   "tags": [
     "名将",
-    "统一战争",
-    "演义与传说"
+    "统一战争"
   ],
   "featuredOrder": 15,
   "memberGroups": [
@@ -614,6 +631,36 @@
       "label": "江上火攻：周瑜与黄盖",
       "event": "chibi-zhizhan",
       "view": "events"
+    }
+  ],
+  "comparisons": [
+    {
+      "topic": "火攻献计与借东风",
+      "kind": "history-vs-folklore",
+      "history": "《三国志·周瑜传》《黄盖传》记黄盖审时度势建策诈降火攻，周瑜采纳并趁东南风急纵火焚曹船。",
+      "alternateLabel": "《三国演义》",
+      "alternate": "《三国演义》演为诸葛亮筑七星坛借东风。",
+      "sources": [
+        {
+          "work": "三国志",
+          "part": "卷五十四《周瑜鲁肃吕蒙传》（周瑜传）、卷五十五《程黄韩蒋周陈董甘凌徐潘丁传》（黄盖传）",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "topic": "草船借箭与江上观营",
+      "kind": "history-vs-folklore",
+      "history": "《三国志·吴主传》注引《魏略》载建安十八年濡须之役孙权乘大船入曹军前，船偏重受箭乃回船受另一面平衡而还。",
+      "alternateLabel": "《三国演义》",
+      "alternate": "《三国演义》将其移置赤壁战前并改归诸葛亮草船借箭。",
+      "sources": [
+        {
+          "work": "三国志",
+          "part": "卷四十七《吴主传》注引《魏略》",
+          "kind": "classic"
+        }
+      ]
     }
   ],
   "sources": [
@@ -2591,7 +2638,8 @@
       ],
       "result": "孙刘联军火攻大破曹军，三分之势始定",
       "causes": [
-        "changban-zhizhan"
+        "changban-zhizhan",
+        "sunce-ping-jiangdong"
       ],
       "consequences": [
         "nanjun-zhizhan"

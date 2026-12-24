@@ -30,6 +30,7 @@ people:
 result: 杜重威全军降，德光入汴废晋主，改号大辽；北还，卒于杀胡林。
 causes:
   - hutuo-zhizhan
+  - qidan-fa-houjin
 consequences:
   - liu-zhiyuan-jian-han
 aliases:

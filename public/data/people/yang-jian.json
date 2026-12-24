@@ -418,6 +418,26 @@
       "topicIds": [
         "sui"
       ]
+    },
+    {
+      "source": "yang-jian",
+      "target": "yang-zhong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "隋文帝杨坚是北周随国公杨忠长子。（隋书·高祖纪上）"
+      ],
+      "topicIds": []
+    },
+    {
+      "source": "dugu-xin",
+      "target": "yang-jian",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "独孤信是隋文帝杨坚之岳父。（隋书·高祖纪上）"
+      ],
+      "topicIds": []
     }
   ],
   "events": [
@@ -485,6 +505,7 @@
   "collections": [
     "kai-guo-huang-di",
     "gaige-huangdi",
+    "suichu-kaiguo-gongchen",
     "hongnong-yangshi"
   ],
   "aliases": [
@@ -592,6 +613,10 @@
     }
   ],
   "bioLinks": [
+    {
+      "text": "杨忠",
+      "personId": "yang-zhong"
+    },
     {
       "text": "尉迟迥",
       "personId": "yuchi-jiong"

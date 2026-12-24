@@ -17,6 +17,9 @@ people:
   - xiao-yan
   - shen-yue
 result: 萧衍受禅称帝，国号梁，梁武帝时代开启
+consequences:
+  - tianjian-zhizhi
+  - zhongli-zhizhan
 aliases:
   - 萧衍建梁
   - 梁代齐

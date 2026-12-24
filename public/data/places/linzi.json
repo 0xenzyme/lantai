@@ -159,8 +159,12 @@
         "gongzi-jiu",
         "gongsun-wuzhi"
       ],
+      "causes": [
+        "quwo-daiyi"
+      ],
       "consequences": [
-        "guanzhong-gaige"
+        "guanzhong-gaige",
+        "zhaoling-zhimeng"
       ],
       "aliases": [
         "小白入齐",
@@ -679,6 +683,19 @@
       ],
       "result": "田单以火牛阵大破燕军，尽复齐七十余城，迎齐襄王入临淄",
       "parent": "leyifa-qi",
+      "partOf": [
+        {
+          "id": "leyifa-qi",
+          "note": "即墨之战（田单复国）是乐毅伐齐（济西之战）中的重要组成战事。",
+          "sources": [
+            {
+              "work": "史记",
+              "part": "卷八十二·田单列传",
+              "kind": "classic"
+            }
+          ]
+        }
+      ],
       "causes": [
         "leyifa-qi"
       ],
@@ -833,6 +850,24 @@
       "people": [
         "ying-zheng"
       ],
+      "partOf": [
+        {
+          "id": "qin-mie-liuguo",
+          "note": "秦统一六国是秦灭六国战争中的重要组成战事。",
+          "sources": [
+            {
+              "work": "史记",
+              "part": "卷006 秦始皇本紀",
+              "kind": "classic"
+            },
+            {
+              "work": "资治通鉴",
+              "part": "卷七",
+              "kind": "classic"
+            }
+          ]
+        }
+      ],
       "causes": [
         "zhengguo-qu",
         "qin-mie-liuguo",
@@ -845,7 +880,9 @@
       "consequences": [
         "junxian-zhi",
         "shihuang-cheng-huangdi",
-        "shutongwen"
+        "shutongwen",
+        "mengtian-beiji-xiongnu",
+        "shiqiu-jiabeng"
       ],
       "dynasties": [
         "warring-states",

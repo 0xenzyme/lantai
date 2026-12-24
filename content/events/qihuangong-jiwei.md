@@ -20,8 +20,11 @@ people:
   - bao-shuya
   - gongzi-jiu
   - gongsun-wuzhi
+causes:
+  - quwo-daiyi
 consequences:
   - guanzhong-gaige
+  - zhaoling-zhimeng
 aliases:
   - 小白入齐
   - 鲍叔牙荐管仲

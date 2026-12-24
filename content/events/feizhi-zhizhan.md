@@ -22,6 +22,16 @@ people:
   - li-mu
   - ying-zheng
 result: 李牧大破秦军于肥下，秦东出受挫
+partOf:
+  - id: qin-mie-liuguo
+    note: 肥之战是秦灭六国战争中的重要组成战事。
+    sources:
+      - work: 史记
+        part: 卷四十三·卷043）
+        kind: classic
+      - work: 资治通鉴
+        part: 卷六
+        kind: classic
 sources:
   - work: 史记
     part: 卷四十三·卷043）

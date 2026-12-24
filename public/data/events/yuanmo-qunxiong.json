@@ -86,7 +86,351 @@
   },
   "contractVersion": 1,
   "children": [],
-  "components": [],
+  "components": [
+    {
+      "id": "yuanmo-qunxiong",
+      "note": "红巾起义是元末群雄中的重要组成事件。",
+      "sources": [
+        {
+          "work": "元史",
+          "part": "卷四十二·顺帝本纪",
+          "kind": "classic"
+        },
+        {
+          "work": "续资治通鉴",
+          "part": "卷二百一十",
+          "kind": "classic"
+        }
+      ],
+      "event": {
+        "id": "hongjin-qiyi",
+        "name": "红巾起义",
+        "display": "红巾起义",
+        "kind": "point",
+        "type": "rebellion",
+        "catalogs": [
+          "military",
+          "history"
+        ],
+        "importance": 3,
+        "year": 1351,
+        "yearAccuracy": "exact",
+        "yearNote": "至正十一年五月起于颍州。徐寿辉同年十月称天完。",
+        "place": "颍州",
+        "placeIds": [
+          "yingzhou"
+        ],
+        "polity": [
+          "yuan"
+        ],
+        "people": [
+          "liu-futong",
+          "han-shantong",
+          "han-liner",
+          "xu-shouhui"
+        ],
+        "result": "红巾起兵，元对中原的控制开始瓦解",
+        "partOf": [
+          {
+            "id": "yuanmo-qunxiong",
+            "note": "红巾起义是元末群雄中的重要组成事件。",
+            "sources": [
+              {
+                "work": "元史",
+                "part": "卷四十二·顺帝本纪",
+                "kind": "classic"
+              },
+              {
+                "work": "续资治通鉴",
+                "part": "卷二百一十",
+                "kind": "classic"
+              }
+            ]
+          }
+        ],
+        "causes": [
+          "jialu-zhihe"
+        ],
+        "consequences": [
+          "yuanmo-qunxiong"
+        ],
+        "aliases": [
+          "刘福通起兵",
+          "红军"
+        ],
+        "dynasties": [
+          "yuan"
+        ],
+        "desc": "至正十一年五月辛亥，刘福通在颍州起兵，韩山童就擒，韩林儿逃往武安。同年十月，徐寿辉据蕲水称帝，国号天完。起兵之后元对中原的控制开始瓦解。",
+        "sources": [
+          {
+            "work": "元史",
+            "part": "卷四十二·顺帝本纪",
+            "note": "五月刘福通陷颍州，韩山童就擒，十月徐寿辉称天完",
+            "kind": "classic"
+          },
+          {
+            "work": "续资治通鉴",
+            "part": "卷二百一十",
+            "note": "五月刘福通以红巾陷颍州",
+            "kind": "classic"
+          }
+        ],
+        "proseLinks": {
+          "desc": [
+            {
+              "text": "刘福通",
+              "personId": "liu-futong"
+            },
+            {
+              "text": "韩山童",
+              "personId": "han-shantong"
+            },
+            {
+              "text": "韩林儿",
+              "personId": "han-liner"
+            },
+            {
+              "text": "徐寿辉",
+              "personId": "xu-shouhui"
+            },
+            {
+              "text": "颍州",
+              "kind": "place",
+              "id": "yingzhou"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "yuanmo-qunxiong",
+      "note": "鄱阳湖之战是元末群雄中的重要组成事件。",
+      "sources": [
+        {
+          "work": "明史",
+          "part": "太祖本纪",
+          "kind": "classic"
+        },
+        {
+          "work": "元史",
+          "part": "顺帝本纪",
+          "kind": "classic"
+        }
+      ],
+      "event": {
+        "id": "panyanghu-zhizhan",
+        "name": "鄱阳湖之战",
+        "display": "鄱阳湖之战",
+        "kind": "point",
+        "type": "military",
+        "catalogs": [
+          "military",
+          "history"
+        ],
+        "scale": "battle",
+        "importance": 3,
+        "year": 1363,
+        "yearAccuracy": "exact",
+        "yearNote": "至正二十三年，陈友谅攻洪都，朱元璋逆战于鄱阳湖，凡三十六日，友谅中流矢死。《明史·太祖本纪》与《元史》并系于此年。",
+        "place": "鄱阳湖",
+        "placeNow": "今江西鄱阳湖",
+        "placeIds": [
+          "poyanghu"
+        ],
+        "belligerents": [
+          "ming",
+          "yuan"
+        ],
+        "commanders": [
+          {
+            "id": "chen-youliang",
+            "side": "yuan"
+          },
+          {
+            "id": "zhu-yuanzhang",
+            "side": "ming"
+          }
+        ],
+        "people": [
+          "chen-youliang",
+          "zhu-yuanzhang",
+          "zhang-shicheng"
+        ],
+        "result": "友谅败死，其地为元璋所并；东南之敌一，而明之兴基于此",
+        "partOf": [
+          {
+            "id": "yuanmo-qunxiong",
+            "note": "鄱阳湖之战是元末群雄中的重要组成事件。",
+            "sources": [
+              {
+                "work": "明史",
+                "part": "太祖本纪",
+                "kind": "classic"
+              },
+              {
+                "work": "元史",
+                "part": "顺帝本纪",
+                "kind": "classic"
+              }
+            ]
+          }
+        ],
+        "consequences": [
+          "hongwu-chengdi"
+        ],
+        "aliases": [
+          "鄱阳湖水战"
+        ],
+        "dynasties": [
+          "yuan"
+        ],
+        "desc": "至正二十三年，陈友谅以巨舰六十万攻洪都，朱元璋救之。友谅之舰高大，连锁为阵，旌旗楼橹千里相望；元璋兵少而舟小，乃分十一队，以火攻之。郭兴献策，令舣舟近敌，裹纸裹灰，顺风掷火；敢死士以枪钩其舟，人不得反顾。战凡三十六日，元璋亲督战，不为动；会日暮，友谅从舟尾窥之，为流矢所中，贯睛及颅而死。其兵大溃，资仗器械尽为元璋所得。友谅之子理立，逾年而降。张士诚素与友谅相持，至此南北之势已成；未几，元璋乃南定陈理、东取士诚，而大明之业肇于此一战。",
+        "sources": [
+          {
+            "work": "明史",
+            "part": "太祖本纪",
+            "kind": "classic"
+          },
+          {
+            "work": "元史",
+            "part": "顺帝本纪",
+            "kind": "classic"
+          }
+        ],
+        "proseLinks": {
+          "desc": [
+            {
+              "text": "陈友谅",
+              "personId": "chen-youliang"
+            },
+            {
+              "text": "朱元璋",
+              "personId": "zhu-yuanzhang"
+            },
+            {
+              "text": "张士诚",
+              "personId": "zhang-shicheng"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "yuanmo-qunxiong",
+      "note": "大都陷落是元末群雄中的重要组成事件。",
+      "sources": [
+        {
+          "work": "元史",
+          "part": "卷四十七·顺帝本纪",
+          "kind": "classic"
+        },
+        {
+          "work": "明史",
+          "part": "卷二·太祖本纪",
+          "kind": "classic"
+        }
+      ],
+      "event": {
+        "id": "dadu-xianluo",
+        "name": "大都陷落",
+        "display": "大都陷落",
+        "kind": "point",
+        "type": "military",
+        "catalogs": [
+          "military",
+          "history"
+        ],
+        "scale": "battle",
+        "importance": 3,
+        "year": 1368,
+        "yearAccuracy": "exact",
+        "yearNote": "闰七月丙寅夜半北奔，八月庚午明军入城。元史八月原作庚申，校记改午，与明史庚午一致。",
+        "place": "大都",
+        "placeIds": [
+          "beijing"
+        ],
+        "belligerents": [
+          "yuan",
+          "ming"
+        ],
+        "commanders": [
+          {
+            "id": "xu-da",
+            "side": "ming"
+          },
+          {
+            "id": "shun-di",
+            "side": "yuan"
+          }
+        ],
+        "people": [
+          "zhu-yuanzhang"
+        ],
+        "result": "元廷退出大都，中原朝廷结束",
+        "partOf": [
+          {
+            "id": "yuanmo-qunxiong",
+            "note": "大都陷落是元末群雄中的重要组成事件。",
+            "sources": [
+              {
+                "work": "元史",
+                "part": "卷四十七·顺帝本纪",
+                "kind": "classic"
+              },
+              {
+                "work": "明史",
+                "part": "卷二·太祖本纪",
+                "kind": "classic"
+              }
+            ]
+          }
+        ],
+        "causes": [
+          "hongwu-chengdi"
+        ],
+        "consequences": [
+          "weisuo-huangce"
+        ],
+        "aliases": [
+          "元顺帝北走",
+          "明军入大都"
+        ],
+        "dynasties": [
+          "yuan",
+          "ming"
+        ],
+        "desc": "至正二十八年闰七月丙寅夜半，元顺帝开健德门北奔。八月庚午，徐达率明军进入大都，元史称国亡。元朝在中原的朝廷由此结束。",
+        "sources": [
+          {
+            "work": "元史",
+            "part": "卷四十七·顺帝本纪",
+            "note": "闰七月丙寅开健德门北奔，八月庚午大明兵入京城",
+            "kind": "classic"
+          },
+          {
+            "work": "明史",
+            "part": "卷二·太祖本纪",
+            "note": "八月庚午徐达入元都",
+            "kind": "classic"
+          }
+        ],
+        "proseLinks": {
+          "desc": [
+            {
+              "text": "徐达",
+              "personId": "xu-da"
+            },
+            {
+              "text": "元朝",
+              "kind": "era",
+              "id": "yuan"
+            }
+          ]
+        }
+      }
+    }
+  ],
   "personRecords": [
     {
       "id": "han-shantong",

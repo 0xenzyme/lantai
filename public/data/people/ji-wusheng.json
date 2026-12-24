@@ -114,6 +114,26 @@
       "topicIds": [
         "chunqiu"
       ]
+    },
+    {
+      "source": "ji-jutuo",
+      "target": "ji-wusheng",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "郑庄公姬寤生是郑武公姬掘突之子。（史记·郑世家）"
+      ],
+      "topicIds": []
+    },
+    {
+      "source": "ji-wusheng",
+      "target": "ji-you",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "郑庄公姬寤生是郑桓公姬友之孙。（史记·郑世家）"
+      ],
+      "topicIds": []
     }
   ],
   "events": [
@@ -307,6 +327,10 @@
     }
   ],
   "bioLinks": [
+    {
+      "text": "郑武公",
+      "personId": "ji-jutuo"
+    },
     {
       "text": "武姜",
       "personId": "wu-jiang"

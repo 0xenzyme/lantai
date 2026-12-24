@@ -22,6 +22,8 @@ people:
   - jin-hou-min
   - ji-hu-qi
   - shi-fu
+consequences:
+  - qihuangong-jiwei
 aliases:
   - 曲沃代晋
   - 曲沃武公并晋

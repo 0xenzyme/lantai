@@ -20,6 +20,10 @@ people:
   - yang-jian
   - yang-su
 result: 文帝崩于仁寿宫，杨广继位，弑逆之说留疑
+consequences:
+  - dayunhe-kaozhuo
+  - sui-ping-tuyuhun
+  - sui-zheng-gaogouli
 aliases:
   - 仁寿宫之变
   - 隋文帝之死

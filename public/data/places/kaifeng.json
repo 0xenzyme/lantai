@@ -161,6 +161,24 @@
       ],
       "result": "王贲引河沟灌大梁，三月城坏，魏王假降，魏亡",
       "parent": "qin-mie-liuguo",
+      "partOf": [
+        {
+          "id": "qin-mie-liuguo",
+          "note": "秦灭魏（灌大梁）是秦灭六国战争中的重要组成战事。",
+          "sources": [
+            {
+              "work": "史记",
+              "part": "卷六·卷006）",
+              "kind": "classic"
+            },
+            {
+              "work": "资治通鉴",
+              "part": "卷七",
+              "kind": "classic"
+            }
+          ]
+        }
+      ],
       "consequences": [
         "qin-yitong"
       ],
@@ -209,7 +227,8 @@
         "huangchao-zhi-luan"
       ],
       "consequences": [
-        "liangjin-zhanzheng"
+        "liangjin-zhanzheng",
+        "qidan-jianguo"
       ],
       "aliases": [
         "唐亡",
@@ -573,6 +592,12 @@
         "shi-chonggui"
       ],
       "result": "契丹三次南侵终灭后晋：杜重威全军降、张彦泽入汴，中原王朝首次整体为北族政权征服。",
+      "causes": [
+        "shi-jingtang-jie-bing"
+      ],
+      "consequences": [
+        "qidan-mie-houjin"
+      ],
       "aliases": [
         "契丹灭后晋",
         "契丹灭晋"
@@ -685,7 +710,8 @@
       ],
       "result": "杜重威全军降，德光入汴废晋主，改号大辽；北还，卒于杀胡林。",
       "causes": [
-        "hutuo-zhizhan"
+        "hutuo-zhizhan",
+        "qidan-fa-houjin"
       ],
       "consequences": [
         "liu-zhiyuan-jian-han"
@@ -999,6 +1025,9 @@
       "result": "世宗以毁佛省寺、销像铸钱、整军理财振饬内政，后周国力大振，为北宋统一与制度奠定基础。",
       "causes": [
         "gaoping-zhizhan"
+      ],
+      "consequences": [
+        "shizong-zheng-nantang"
       ],
       "aliases": [
         "周世宗改革",
@@ -13180,8 +13209,7 @@
       "summary": "同是防止封国坐大，秦始皇废分封，汉武帝行推恩；王莽托古改制招致动荡，北魏均田、隋定三省科举、后周整军均税、北宋募役、雍正摊丁入亩与光绪戊戌变法，则把改制的成败写进了赋役与中枢权力之间。",
       "tags": [
         "帝王",
-        "变法与党争",
-        "治世"
+        "变法与党争"
       ],
       "featuredOrder": 47,
       "views": [

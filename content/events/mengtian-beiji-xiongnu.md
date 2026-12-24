@@ -25,6 +25,8 @@ commanders:
 people:
   - ying-zheng
 result: 秦取河南地并渡河筑亭障，匈奴北却；因河为塞，长城起临洮至辽东，延袤万余里。
+causes:
+  - qin-yitong
 aliases:
   - 北击胡
   - 略取河南地

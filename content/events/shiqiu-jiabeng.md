@@ -18,6 +18,10 @@ people:
   - zhao-gao
   - li-si
 result: 李斯秘不发丧；赵高与胡亥、李斯阴谋立胡亥为太子，更矫诏赐扶苏死。
+causes:
+  - qin-yitong
+consequences:
+  - daizexiang-qiyi
 aliases:
   - 沙丘之谋
 sources:

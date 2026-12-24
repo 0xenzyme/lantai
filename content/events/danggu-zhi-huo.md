@@ -21,6 +21,8 @@ people:
   - guo-tai
   - liu-zhi
 result: 清流士人遭禁锢，宦官与外戚主导的权力结构进一步固化
+consequences:
+  - huangjin-zhi-luan
 aliases:
   - dh-danggu
 sources:

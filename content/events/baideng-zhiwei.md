@@ -23,6 +23,8 @@ commanders:
   - id: mo-dun
     side: xiongnu
 result: 汉军突围南还，汉匈关系转入以和亲和边境防御为主的阶段
+causes:
+  - han-jian-guo
 aliases:
   - qian200-baideng
 sources:

@@ -106,10 +106,32 @@
       "topicIds": [
         "sui"
       ]
+    },
+    {
+      "source": "zhangsun-sheng",
+      "target": "zhangsun-wu-ji",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "唐宰相长孙无忌是隋右骁卫将军长孙晟之子。（旧唐书·长孙无忌传）"
+      ],
+      "topicIds": []
+    },
+    {
+      "source": "zhangsun-huanghou",
+      "target": "zhangsun-sheng",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "唐太宗文德长孙皇后是隋右骁卫将军长孙晟之女。（旧唐书·太宗文德皇后长孙氏传）"
+      ],
+      "topicIds": []
     }
   ],
   "events": [],
-  "collections": [],
+  "collections": [
+    "suichu-kaiguo-gongchen"
+  ],
   "aliases": [
     "长孙晟",
     "季晟"

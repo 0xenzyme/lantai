@@ -18,6 +18,8 @@ people:
   - wei-wenhou
   - zhao-liehou
   - han-jinghou
+causes:
+  - jinyang-zhizhan
 aliases:
   - 三家分晋（前453灭智氏）
   - 初命晋大夫魏斯赵籍韩虔为诸侯

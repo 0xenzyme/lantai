@@ -19,6 +19,8 @@ people:
 result: 丁银并入钱粮，地丁合一，无田者不纳丁；耗羡归公而养廉有资
 causes:
   - yongbu-jiafu
+consequences:
+  - gaitu-guiliu
 aliases:
   - 丁随地起
   - 耗羡归公

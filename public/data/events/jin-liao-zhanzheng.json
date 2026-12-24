@@ -66,7 +66,205 @@
     "chuhedian-zhizhan",
     "hushibugang-zhizhan"
   ],
-  "components": [],
+  "components": [
+    {
+      "id": "jin-liao-zhanzheng",
+      "note": "出河店之战是金辽战争中的重要组成战事。",
+      "sources": [
+        {
+          "work": "金史",
+          "part": "太祖本纪",
+          "kind": "classic"
+        },
+        {
+          "work": "辽史",
+          "part": "天祚皇帝纪",
+          "kind": "classic"
+        }
+      ],
+      "event": {
+        "id": "chuhedian-zhizhan",
+        "name": "出河店之战",
+        "display": "出河店",
+        "kind": "point",
+        "type": "military",
+        "catalogs": [
+          "military",
+          "history"
+        ],
+        "scale": "battle",
+        "importance": 2,
+        "year": 1114,
+        "yearAccuracy": "exact",
+        "yearNote": "辽史天祚皇帝纪系天庆四年（1114）十一月辽军溃于出河店；金史太祖本纪系是年，女真兵于是满万。",
+        "place": "出河店",
+        "placeNow": "今黑龙江肇源县境",
+        "placeIds": [
+          "chuhedian"
+        ],
+        "belligerents": [
+          "liao",
+          "jin-chao"
+        ],
+        "commanders": [
+          {
+            "id": "wanyan-aguda",
+            "side": "jin-chao"
+          }
+        ],
+        "result": "女真以少击众破辽军，辽之东北藩篱尽撤",
+        "parent": "jin-liao-zhanzheng",
+        "partOf": [
+          {
+            "id": "jin-liao-zhanzheng",
+            "note": "出河店之战是金辽战争中的重要组成战事。",
+            "sources": [
+              {
+                "work": "金史",
+                "part": "太祖本纪",
+                "kind": "classic"
+              },
+              {
+                "work": "辽史",
+                "part": "天祚皇帝纪",
+                "kind": "classic"
+              }
+            ]
+          }
+        ],
+        "consequences": [
+          "da-jin-jianguo"
+        ],
+        "dynasties": [
+          "liao",
+          "song",
+          "xixia"
+        ],
+        "desc": "天庆四年（1114）十月，阿骨打先下宁江州；十一月，辽以都统萧嗣先、副都统萧挞不也将兵七千余进屯出河店，与女真隔江相待。阿骨打乘其未阵鼓行而进，辽军大溃，蹂藉死者相枕，获甲马辎重无算。辽人尝言「女直兵若满万则不可敌」，至是始满万，其谚乃验。此战之后，东北番部望风归女真，辽之藩篱尽撤，阿骨打遂以次年建国称帝。",
+        "sources": [
+          {
+            "work": "金史",
+            "part": "太祖本纪",
+            "kind": "classic"
+          },
+          {
+            "work": "辽史",
+            "part": "天祚皇帝纪",
+            "kind": "classic"
+          }
+        ],
+        "proseLinks": {
+          "desc": [
+            {
+              "text": "出河店",
+              "kind": "place",
+              "id": "chuhedian"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "jin-liao-zhanzheng",
+      "note": "护步达冈之战是金辽战争中的重要组成战事。",
+      "sources": [
+        {
+          "work": "金史",
+          "part": "卷2·太祖紀",
+          "kind": "classic"
+        },
+        {
+          "work": "遼史",
+          "part": "卷28·天祚皇帝紀二",
+          "kind": "classic"
+        }
+      ],
+      "event": {
+        "id": "hushibugang-zhizhan",
+        "name": "护步达冈之战",
+        "display": "护步达冈之战",
+        "kind": "point",
+        "type": "military",
+        "catalogs": [
+          "military",
+          "history"
+        ],
+        "scale": "battle",
+        "importance": 3,
+        "year": 1115,
+        "yearAccuracy": "exact",
+        "yearNote": "《金史·太祖纪》收国元年、《辽史·天祚皇帝纪》天庆五年均记十二月戊申交战；按儒略历为 1115 年 12 月，若逆推格里历则为 1116 年 1 月。",
+        "place": "护步答冈",
+        "belligerents": [
+          "jin-chao",
+          "liao"
+        ],
+        "commanders": [
+          {
+            "id": "wanyan-aguda",
+            "side": "jin-chao"
+          },
+          {
+            "id": "yelv-yanxi",
+            "side": "liao"
+          }
+        ],
+        "result": "辽亲征军溃败，金军缴获御帐、车辇等辎重。",
+        "parent": "jin-liao-zhanzheng",
+        "partOf": [
+          {
+            "id": "jin-liao-zhanzheng",
+            "note": "护步达冈之战是金辽战争中的重要组成战事。",
+            "sources": [
+              {
+                "work": "金史",
+                "part": "卷2·太祖紀",
+                "kind": "classic"
+              },
+              {
+                "work": "遼史",
+                "part": "卷28·天祚皇帝紀二",
+                "kind": "classic"
+              }
+            ]
+          }
+        ],
+        "causes": [
+          "da-jin-jianguo"
+        ],
+        "aliases": [
+          "护步答冈之战"
+        ],
+        "dynasties": [
+          "liao",
+          "song",
+          "xixia",
+          "jin-chao"
+        ],
+        "desc": "辽天祚帝亲征女真，军中生变，辽军西还。完颜阿骨打追至护步答冈，判断辽主在中军，先令右翼接战，再令左翼合击。辽军溃败，连天祚帝的车辇和帷帐也落入金军手中。",
+        "sources": [
+          {
+            "work": "金史",
+            "part": "卷2·太祖紀",
+            "kind": "classic"
+          },
+          {
+            "work": "遼史",
+            "part": "卷28·天祚皇帝紀二",
+            "kind": "classic"
+          }
+        ],
+        "proseLinks": {
+          "desc": [
+            {
+              "text": "完颜阿骨打",
+              "personId": "wanyan-aguda"
+            }
+          ]
+        }
+      }
+    }
+  ],
   "personRecords": [
     {
       "id": "wanyan-aguda",

@@ -27,6 +27,7 @@ people:
 result: 周武王联军大败商军，商王朝终结，周取得天下
 consequences:
   - zhou-fenfeng
+  - zhou-gong-dong-zheng
 aliases:
   - 武王伐纣
   - 武王克商

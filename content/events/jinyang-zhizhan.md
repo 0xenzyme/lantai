@@ -27,6 +27,8 @@ commanders:
 people:
   - jin-dinggong
 result: 赵氏胜，范氏中行氏出奔齐，晋六卿并为四卿，三家分晋格局成形
+consequences:
+  - sanjia-fenjin
 aliases:
   - 范中行之乱
   - 赵鞅围晋阳之役

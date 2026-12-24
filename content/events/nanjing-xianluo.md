@@ -17,6 +17,16 @@ belligerents:
   - minguo
   - riben
 result: 南京陷落，国民政府迁重庆继续抗战
+partOf:
+  - id: kangri-zhanzheng
+    note: 南京陷落是抗日战争中的重要组成战事。
+    sources:
+      - work: 中华民国史事日志
+        part: 1937年12月13日
+        kind: modern
+      - work: 中国抗日战争史
+        part: 南京陷落相关章节
+        kind: modern
 causes:
   - songhu-huizhan
 aliases:

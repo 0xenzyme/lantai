@@ -20,6 +20,16 @@ belligerents:
 people:
   - yang-guang
 result: 诏百僚议伐高丽，数日无敢言者。
+partOf:
+  - id: sui-zheng-gaogouli
+    note: 隋炀帝第三次征高句丽是隋征高句丽中的重要组成战事。
+    sources:
+      - work: 隋書
+        part: 卷04 煬帝紀
+        kind: classic
+      - work: 資治通鑑
+        part: 卷182
+        kind: classic
 aliases:
   - 三征高丽
 sources:

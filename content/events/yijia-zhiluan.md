@@ -16,6 +16,16 @@ polity:
 people:
   - liu-yu-xiangdong
 result: 刘子勋伏诛，宋宗室与方镇伤残略尽，刘宋由是衰亡
+partOf:
+  - id: taishi-zhihuo
+    note: 义嘉之乱是泰始之祸中的重要组成战事。
+    sources:
+      - work: 宋书
+        part: 明帝纪
+        kind: classic
+      - work: 宋书
+        part: 邓琬传
+        kind: classic
 aliases:
   - 义嘉之役
   - 寻阳之乱

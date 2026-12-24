@@ -183,6 +183,16 @@
       "topicIds": [
         "tang"
       ]
+    },
+    {
+      "source": "han-qinhu",
+      "target": "li-jing",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "隋名将韩擒虎是唐名将李靖之舅父，每与论兵辄叹其可语孙吴。（旧唐书·李靖传）"
+      ],
+      "topicIds": []
     }
   ],
   "events": [
@@ -329,6 +339,10 @@
     }
   ],
   "bioLinks": [
+    {
+      "text": "韩擒虎",
+      "personId": "han-qinhu"
+    },
     {
       "text": "赵郡王",
       "personId": "li-xiaogong"

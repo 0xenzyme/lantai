@@ -20,6 +20,16 @@ people:
   - han-qi
 result: 任福战死，宋军大败。
 parent: qingli-songxia-zhanzheng
+partOf:
+  - id: qingli-songxia-zhanzheng
+    note: 好水川之战是庆历宋夏战争中的重要组成战事。
+    sources:
+      - work: 宋史
+        part: 卷十一
+        kind: classic
+      - work: 续资治通鉴
+        part: 卷四十三
+        kind: classic
 sources:
   - work: 宋史
     part: 卷十一

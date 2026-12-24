@@ -15,6 +15,16 @@ placeNow: 今江苏南京
 polity:
   - minguo
 result: 日本投降，台湾、澎湖列岛归还中国
+partOf:
+  - id: kangri-zhanzheng
+    note: 抗战胜利与台湾光复是抗日战争中的重要组成战事。
+    sources:
+      - work: 中华民国史事日志
+        part: 1945年10月25日
+        kind: modern
+      - work: 中国抗日战争史
+        part: 受降与台湾光复相关章节
+        kind: modern
 causes:
   - kangri-zhanzheng
   - taipingyang-zhanzheng

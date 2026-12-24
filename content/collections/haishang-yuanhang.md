@@ -67,6 +67,7 @@ path:
     view: relations
 route:
   - order: 1
+    placeId: shiziguo
     placeName: 师子国
     modernName: 今斯里兰卡
     label: 法显随商船东归
@@ -74,6 +75,7 @@ route:
     personIds:
       - fa-xian
   - order: 2
+    placeId: laoshan
     placeName: 青州长广郡牢山
     modernName: 今山东青岛崂山
     year: 412
@@ -93,6 +95,7 @@ route:
     personIds:
       - jian-zhen
   - order: 4
+    placeId: nara
     placeName: 日本卢遮那殿
     modernName: 今日本奈良东大寺
     label: 鉴真在殿前设戒坛
@@ -101,6 +104,7 @@ route:
       - jian-zhen
     eventId: jianzhen-dongdu
   - order: 5
+    placeId: suzhou
     placeName: 苏州刘家河
     modernName: 今江苏太仓浏河
     year: 1405
@@ -111,6 +115,7 @@ route:
       - zheng-he
     eventId: zhenghe-xiayang
   - order: 6
+    placeId: fuzhou
     placeName: 福建五虎门
     modernName: 今福建福州闽江口
     label: 船队从闽江口放洋
@@ -118,6 +123,7 @@ route:
     personIds:
       - zheng-he
   - order: 7
+    placeId: zhancheng
     placeName: 占城
     modernName: 今越南中南部沿海
     label: 首航先到占城

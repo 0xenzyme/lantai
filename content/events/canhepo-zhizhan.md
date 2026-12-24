@@ -23,6 +23,10 @@ commanders:
   - id: murong-baiyao
     side: shiliuguo
 result: 后燕精锐尽丧，拓跋珪次年入中山，华北归属遂定
+causes:
+  - beiwei-jianli
+consequences:
+  - beiwei-tongyi-beifang
 aliases:
   - 参合陂之役
 sources:

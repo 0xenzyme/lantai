@@ -280,7 +280,7 @@
   "summary": "弘农华阴杨氏自西汉丞相杨敞起，经东汉杨震至杨彪四世太尉，再延续为西晋外戚、北朝与隋代勋贵帝室，直至唐宋之际犹出宰相与名士，绵延千年。",
   "tags": [
     "世家大族",
-    "中原"
+    "关中"
   ],
   "memberGroups": [
     {
@@ -569,6 +569,11 @@
     {
       "source": "xiao-huanghou",
       "target": "yang-jian",
+      "type": "kin"
+    },
+    {
+      "source": "yang-jian",
+      "target": "yang-zhong",
       "type": "kin"
     }
   ],
@@ -1225,6 +1230,10 @@
       "lane": "",
       "bioLinks": [
         {
+          "text": "杨忠",
+          "personId": "yang-zhong"
+        },
+        {
           "text": "尉迟迥",
           "personId": "yuchi-jiong"
         },
@@ -1473,6 +1482,12 @@
         "zhangye"
       ],
       "lane": "",
+      "bioLinks": [
+        {
+          "text": "杨雄",
+          "personId": "yang-xiong-542"
+        }
+      ],
       "proseLinks": {
         "bio": [
           {
@@ -1721,6 +1736,11 @@
             "text": "寿春",
             "kind": "place",
             "id": "shouchun"
+          },
+          {
+            "text": "青州",
+            "kind": "place",
+            "id": "qingzhou"
           }
         ]
       },
@@ -1977,6 +1997,10 @@
       "gender": "female",
       "lane": "",
       "bioLinks": [
+        {
+          "text": "独孤信",
+          "personId": "dugu-xin"
+        },
         {
           "text": "杨坚",
           "personId": "yang-jian"
@@ -2263,6 +2287,16 @@
         "杨修是杨彪之子。曹操杀杨修后，杨彪以老牛舐犊自述丧子之痛。（后汉书卷五十四·杨震传附杨彪）"
       ],
       "topicIds": []
+    },
+    {
+      "source": "yang-jian",
+      "target": "yang-zhong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "隋文帝杨坚是北周随国公杨忠长子。（隋书·高祖纪上）"
+      ],
+      "topicIds": []
     }
   ],
   "eventRecords": [
@@ -2423,6 +2457,11 @@
         "yang-su"
       ],
       "result": "文帝崩于仁寿宫，杨广继位，弑逆之说留疑",
+      "consequences": [
+        "dayunhe-kaozhuo",
+        "sui-ping-tuyuhun",
+        "sui-zheng-gaogouli"
+      ],
       "aliases": [
         "仁寿宫之变",
         "隋文帝之死"

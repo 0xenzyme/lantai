@@ -30,6 +30,11 @@ people:
   - xu-shi-ji
   - jie-li
 result: 唐军击溃东突厥汗国并俘获颉利可汗，北方边界秩序改组
+causes:
+  - tang-jian-guo
+consequences:
+  - xitu-jue-zhanzheng
+  - tang-mie-gaogouli
 sources:
   - work: 旧唐书
     part: 太宗本纪上

@@ -21,6 +21,7 @@ causes:
   - huangchao-zhi-luan
 consequences:
   - liangjin-zhanzheng
+  - qidan-jianguo
 aliases:
   - 唐亡
   - 后梁代唐

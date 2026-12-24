@@ -11,6 +11,9 @@
   "year": 97,
   "yearAccuracy": "exact",
   "place": "条支海滨",
+  "placeIds": [
+    "tiaozhi"
+  ],
   "polity": [
     "han"
   ],
@@ -47,6 +50,18 @@
       {
         "text": "甘英",
         "personId": "gan-ying"
+      },
+      {
+        "text": "条支",
+        "kind": "place",
+        "id": "tiaozhi"
+      }
+    ],
+    "result": [
+      {
+        "text": "条支",
+        "kind": "place",
+        "id": "tiaozhi"
       }
     ]
   },

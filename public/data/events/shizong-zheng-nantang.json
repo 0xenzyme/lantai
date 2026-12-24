@@ -29,6 +29,12 @@
     "zhao-kuangyin"
   ],
   "result": "周师三驾淮上，寿州降、紫金山丧师，南唐去帝号称国主，尽献江北十四州。",
+  "causes": [
+    "xiande-gaige"
+  ],
+  "consequences": [
+    "beisong-tongyi"
+  ],
   "aliases": [
     "wudai-958",
     "周世宗征淮南",
@@ -73,7 +79,227 @@
     "shouzhou-zhizhan",
     "zijinshan-zhizhan"
   ],
-  "components": [],
+  "components": [
+    {
+      "id": "shizong-zheng-nantang",
+      "note": "寿州之战是周世宗三征南唐中的重要组成战事。",
+      "sources": [
+        {
+          "work": "资治通鉴",
+          "part": "卷292",
+          "kind": "classic"
+        },
+        {
+          "work": "资治通鉴",
+          "part": "卷293",
+          "kind": "classic"
+        }
+      ],
+      "event": {
+        "id": "shouzhou-zhizhan",
+        "name": "寿州之战",
+        "display": "寿州之战",
+        "kind": "point",
+        "type": "military",
+        "catalogs": [
+          "military",
+          "history"
+        ],
+        "scale": "battle",
+        "importance": 2,
+        "year": 957,
+        "yearAccuracy": "exact",
+        "yearNote": "城降系于显德四年三月丙午（通鉴卷293：刘仁赡病甚，监军使周廷构等作仁赡表来降，戊申帝受降于寿春城北），公历957年3-4月。围城自显德二年十二月李谷攻寿州城下起（通鉴卷292），首尾逾两年；年份系于城降。",
+        "place": "寿州（寿春）",
+        "placeNow": "安徽寿县",
+        "placeIds": [
+          "shouchun"
+        ],
+        "belligerents": [
+          "wudai",
+          "nantang"
+        ],
+        "commanders": [
+          {
+            "id": "chai-rong",
+            "side": "wudai"
+          },
+          {
+            "id": "li-chongjin",
+            "side": "wudai"
+          }
+        ],
+        "people": [
+          "li-jing-916"
+        ],
+        "result": "刘仁赡病笃，监军以城降，周军克淮南重镇；柴荣褒恤刘仁赡，改清淮军为忠正军以旌其节。",
+        "parent": "shizong-zheng-nantang",
+        "partOf": [
+          {
+            "id": "shizong-zheng-nantang",
+            "note": "寿州之战是周世宗三征南唐中的重要组成战事。",
+            "sources": [
+              {
+                "work": "资治通鉴",
+                "part": "卷292",
+                "kind": "classic"
+              },
+              {
+                "work": "资治通鉴",
+                "part": "卷293",
+                "kind": "classic"
+              }
+            ]
+          }
+        ],
+        "aliases": [
+          "寿州之围"
+        ],
+        "dynasties": [
+          "wudai",
+          "liao"
+        ],
+        "desc": "围城自显德二年十二月李谷攻寿州城下起，首尾逾两年。显德四年三月周军破紫金山援军，杀获万余，擒许文稹、边镐诸将，寿州外援断绝。清淮节度使刘仁赡病甚、已不知人，监军使周廷构等作仁赡表举城降，柴荣戊申受降于寿春城北。柴荣褒恤刘仁赡，改清淮军为忠正军以旌其节；刘仁赡为新五代史死节传中的著名人物。",
+        "sources": [
+          {
+            "work": "资治通鉴",
+            "part": "卷292",
+            "kind": "classic"
+          },
+          {
+            "work": "资治通鉴",
+            "part": "卷293",
+            "kind": "classic"
+          }
+        ],
+        "proseLinks": {
+          "desc": [
+            {
+              "text": "柴荣",
+              "personId": "chai-rong"
+            },
+            {
+              "text": "寿春",
+              "kind": "place",
+              "id": "shouchun"
+            }
+          ],
+          "result": [
+            {
+              "text": "柴荣",
+              "personId": "chai-rong"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "shizong-zheng-nantang",
+      "note": "紫金山之战是周世宗三征南唐中的重要组成战事。",
+      "sources": [
+        {
+          "work": "资治通鉴",
+          "part": "后周纪·显德五年",
+          "kind": "classic"
+        },
+        {
+          "work": "旧五代史",
+          "part": "世宗本纪",
+          "kind": "classic"
+        }
+      ],
+      "event": {
+        "id": "zijinshan-zhizhan",
+        "name": "紫金山之战",
+        "display": "紫金山之战",
+        "kind": "point",
+        "type": "military",
+        "catalogs": [
+          "military",
+          "history"
+        ],
+        "scale": "battle",
+        "importance": 2,
+        "year": 958,
+        "yearAccuracy": "exact",
+        "yearNote": "通鉴系显德五年春，周师破紫金山，南唐援军大溃，遂请和；公历958。",
+        "place": "紫金山",
+        "placeNow": "今安徽寿县西北",
+        "placeIds": [
+          "shouchun"
+        ],
+        "belligerents": [
+          "hou-zhou",
+          "nantang"
+        ],
+        "commanders": [
+          {
+            "id": "chai-rong",
+            "side": "hou-zhou"
+          }
+        ],
+        "people": [
+          "zhao-kuangyin",
+          "li-jing-916"
+        ],
+        "result": "周师破紫金山，南唐诸军皆溃；李璟大惧，奉表请成。",
+        "parent": "shizong-zheng-nantang",
+        "partOf": [
+          {
+            "id": "shizong-zheng-nantang",
+            "note": "紫金山之战是周世宗三征南唐中的重要组成战事。",
+            "sources": [
+              {
+                "work": "资治通鉴",
+                "part": "后周纪·显德五年",
+                "kind": "classic"
+              },
+              {
+                "work": "旧五代史",
+                "part": "世宗本纪",
+                "kind": "classic"
+              }
+            ]
+          }
+        ],
+        "dynasties": [
+          "wudai",
+          "liao"
+        ],
+        "desc": "显德四年冬，周世宗复驾淮上，围寿州。南唐聚兵数万阵于紫金山，与寿州为犄角。五年春，周师攻之，南唐军大溃，诸将不能成军。刘仁赡病甚，监军周廷构以寿州降。李璟闻之，遣使奉表，尽献江北之地，去帝号称国主。紫金山一战，淮南之局遂决。",
+        "sources": [
+          {
+            "work": "资治通鉴",
+            "part": "后周纪·显德五年",
+            "kind": "classic"
+          },
+          {
+            "work": "旧五代史",
+            "part": "世宗本纪",
+            "kind": "classic"
+          }
+        ],
+        "proseLinks": {
+          "desc": [
+            {
+              "text": "周世宗",
+              "personId": "chai-rong"
+            },
+            {
+              "text": "李璟",
+              "personId": "li-jing-916"
+            }
+          ],
+          "result": [
+            {
+              "text": "李璟",
+              "personId": "li-jing-916"
+            }
+          ]
+        }
+      }
+    }
+  ],
   "personRecords": [
     {
       "id": "chai-rong",

@@ -15,6 +15,8 @@ people:
   - e-er-tai
   - yong-zheng
 result: 改土归流
+causes:
+  - tanding-ruimu
 aliases:
   - 西南改流
 sources:

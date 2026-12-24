@@ -22,6 +22,10 @@ commanders:
 people:
   - hu-bi-lie
 result: 元师再举，皆为飓风所破；日本号曰神风，终元之世不复东伐
+causes:
+  - dayuan-jianguo
+consequences:
+  - hongan-zhiyi
 aliases:
   - 文永之役
   - 弘安之役

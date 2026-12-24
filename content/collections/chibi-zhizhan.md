@@ -248,6 +248,25 @@ path:
   - label: 江上火攻：周瑜与黄盖
     event: chibi-zhizhan
     view: events
+comparisons:
+  - topic: 火攻献计与借东风
+    kind: history-vs-folklore
+    history: 《三国志·周瑜传》《黄盖传》记黄盖审时度势建策诈降火攻，周瑜采纳并趁东南风急纵火焚曹船。
+    alternateLabel: 《三国演义》
+    alternate: 《三国演义》演为诸葛亮筑七星坛借东风。
+    sources:
+      - work: 三国志
+        part: 卷五十四《周瑜鲁肃吕蒙传》（周瑜传）、卷五十五《程黄韩蒋周陈董甘凌徐潘丁传》（黄盖传）
+        kind: classic
+  - topic: 草船借箭与江上观营
+    kind: history-vs-folklore
+    history: 《三国志·吴主传》注引《魏略》载建安十八年濡须之役孙权乘大船入曹军前，船偏重受箭乃回船受另一面平衡而还。
+    alternateLabel: 《三国演义》
+    alternate: 《三国演义》将其移置赤壁战前并改归诸葛亮草船借箭。
+    sources:
+      - work: 三国志
+        part: 卷四十七《吴主传》注引《魏略》
+        kind: classic
 sources:
   - work: 三国志
     part: 卷一《武帝纪》、卷十《荀彧荀攸贾诩传》、卷三十二《先主传》、卷三十五《诸葛亮传》、卷三十六《关张马黄赵传》、卷四十七《吴主传》、卷五十二《张顾诸葛步传》、卷五十四《周瑜鲁肃吕蒙传》、卷五十五《程黄韩蒋周陈董甘凌徐潘丁传》

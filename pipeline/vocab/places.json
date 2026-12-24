@@ -289,7 +289,9 @@
       "荆州",
       "纪南城",
       "南郡",
-      "渚宫"
+      "渚宫",
+      "郢",
+      "郢都"
     ],
     "region": "荆楚",
     "kind": "city",
@@ -621,7 +623,8 @@
     "aliases": [
       "冶城",
       "三山",
-      "福京"
+      "福京",
+      "五虎门"
     ],
     "region": "东南",
     "kind": "city",
@@ -650,7 +653,9 @@
       "吴郡",
       "平江",
       "平江府",
-      "吴县"
+      "吴县",
+      "刘家河",
+      "太仓刘家河"
     ],
     "region": "江南",
     "kind": "city",
@@ -1224,7 +1229,8 @@
     "aliases": [
       "岐州",
       "扶风",
-      "雍城"
+      "雍城",
+      "雍"
     ],
     "region": "关中",
     "kind": "city",
@@ -2378,7 +2384,10 @@
     "id": "wusun",
     "name": "乌孙",
     "modernName": "今新疆伊犁河谷至伊塞克湖一带",
-    "aliases": [],
+    "aliases": [
+      "赤谷城",
+      "乌孙赤谷城"
+    ],
     "region": "西域",
     "kind": "region",
     "coords": [
@@ -3479,6 +3488,365 @@
       {
         "era": "wudai",
         "label": "白团卫村之战战场"
+      }
+    ]
+  },
+  {
+    "id": "loulan",
+    "name": "楼兰",
+    "modernName": "今新疆若羌罗布泊西岸",
+    "aliases": [
+      "鄯善"
+    ],
+    "region": "西域",
+    "kind": "city",
+    "coords": [
+      89.91,
+      40.53
+    ],
+    "summary": "楼兰为汉代丝绸之路南北道分界的西域要国，后改称鄯善并南迁。",
+    "eraRoles": [
+      {
+        "era": "western-han",
+        "label": "丝路咽喉楼兰国"
+      }
+    ]
+  },
+  {
+    "id": "zhizhicheng",
+    "name": "郅支城",
+    "modernName": "今哈萨克斯坦塔拉兹一带都赖水畔",
+    "aliases": [
+      "都赖水"
+    ],
+    "region": "西域",
+    "kind": "battlefield",
+    "coords": [
+      71.37,
+      42.9
+    ],
+    "summary": "汉元帝时陈汤矫制发西域诸国兵西征，于此攻破郅支单于城并斩之。",
+    "eraRoles": [
+      {
+        "era": "western-han",
+        "label": "陈汤远袭郅支单于处"
+      }
+    ]
+  },
+  {
+    "id": "tiaozhi",
+    "name": "条支",
+    "modernName": "今波斯湾北岸伊拉克一带",
+    "aliases": [
+      "条支国"
+    ],
+    "region": "域外",
+    "kind": "region",
+    "coords": [
+      47.78,
+      30.51
+    ],
+    "summary": "条支地处西亚两河流域至波斯湾一带，东汉甘英出使大秦曾西抵其地临于西海。",
+    "eraRoles": [
+      {
+        "era": "eastern-han",
+        "label": "甘英出使大秦西抵处"
+      }
+    ]
+  },
+  {
+    "id": "shiziguo",
+    "name": "师子国",
+    "modernName": "今斯里兰卡",
+    "aliases": [
+      "狮子国",
+      "锡兰"
+    ],
+    "region": "域外",
+    "kind": "region",
+    "coords": [
+      80.7,
+      7.87
+    ],
+    "summary": "师子国即今斯里兰卡，东晋法显求法与明代郑和远航均曾抵达此地。",
+    "eraRoles": [
+      {
+        "era": "eastern-jin",
+        "label": "法显求法渡海驻锡处"
+      },
+      {
+        "era": "ming",
+        "label": "郑和船队经略锡兰山"
+      }
+    ]
+  },
+  {
+    "id": "laoshan",
+    "name": "牢山",
+    "modernName": "今山东青岛崂山",
+    "aliases": [
+      "崂山",
+      "长广郡牢山"
+    ],
+    "region": "齐鲁",
+    "kind": "region",
+    "coords": [
+      120.62,
+      36.18
+    ],
+    "summary": "牢山即今崂山，东晋法显自师子国乘商船渡海归国时在此登岸。",
+    "eraRoles": [
+      {
+        "era": "eastern-jin",
+        "label": "法显海路归国登岸处"
+      }
+    ]
+  },
+  {
+    "id": "nara",
+    "name": "平城京",
+    "modernName": "今日本奈良",
+    "aliases": [
+      "奈良",
+      "东大寺"
+    ],
+    "region": "域外",
+    "kind": "capital",
+    "coords": [
+      135.8,
+      34.69
+    ],
+    "summary": "平城京为奈良时代日本都城，鉴真六次东渡成功后在此授戒并建唐招提寺。",
+    "eraRoles": [
+      {
+        "era": "tang",
+        "label": "鉴真东渡传律与唐招提寺"
+      }
+    ]
+  },
+  {
+    "id": "zhancheng",
+    "name": "占城",
+    "modernName": "今越南中南部归仁一带",
+    "aliases": [
+      "林邑",
+      "环王"
+    ],
+    "region": "域外",
+    "kind": "region",
+    "coords": [
+      109.22,
+      13.78
+    ],
+    "summary": "占城古又称林邑、环王，为中南半岛东南沿海古国，郑和下西洋常以此为首站。",
+    "eraRoles": [
+      {
+        "era": "ming",
+        "label": "郑和下西洋首站补给港"
+      }
+    ]
+  },
+  {
+    "id": "heyuan",
+    "name": "河源",
+    "modernName": "今青海玛多星宿海、柏海一带",
+    "aliases": [
+      "柏海",
+      "星宿海"
+    ],
+    "region": "青藏高原",
+    "kind": "region",
+    "coords": [
+      97.45,
+      34.9
+    ],
+    "summary": "河源一带为黄河源头高原区域，唐贞观年间松赞干布曾在柏海迎娶文成公主。",
+    "eraRoles": [
+      {
+        "era": "tang",
+        "label": "松赞干布迎文成公主于柏海"
+      }
+    ]
+  },
+  {
+    "id": "shiping",
+    "name": "始平",
+    "modernName": "今陕西兴平",
+    "aliases": [
+      "始平百顷泊",
+      "金城县"
+    ],
+    "region": "关中",
+    "kind": "city",
+    "coords": [
+      108.49,
+      34.3
+    ],
+    "summary": "始平位于长安以西，唐中宗曾在此送别金城公主远嫁吐蕃赞普。",
+    "eraRoles": [
+      {
+        "era": "tang",
+        "label": "唐中宗送别金城公主入蕃处"
+      }
+    ]
+  },
+  {
+    "id": "chiling",
+    "name": "赤岭",
+    "modernName": "今青海湟源日月山",
+    "aliases": [
+      "日月山"
+    ],
+    "region": "青藏高原",
+    "kind": "pass",
+    "coords": [
+      101.07,
+      36.57
+    ],
+    "summary": "赤岭即今日月山，为唐代中原与吐蕃分界要隘，双方曾在此立碑定界并设互市。",
+    "eraRoles": [
+      {
+        "era": "tang",
+        "label": "唐蕃立碑分界与互市处"
+      }
+    ]
+  },
+  {
+    "id": "zhongtianzhu",
+    "name": "中天竺",
+    "modernName": "今印度北部恒河流域",
+    "aliases": [
+      "天竺",
+      "那烂陀",
+      "摩揭陀"
+    ],
+    "region": "域外",
+    "kind": "region",
+    "coords": [
+      85.44,
+      25.14
+    ],
+    "summary": "中天竺为印度恒河流域佛教核心区域，玄奘西行求法长期驻学那烂陀寺并会见戒日王。",
+    "eraRoles": [
+      {
+        "era": "tang",
+        "label": "玄奘留侍那烂陀与会见戒日王"
+      }
+    ]
+  },
+  {
+    "id": "tongwancheng",
+    "name": "统万城",
+    "modernName": "今陕西靖边白城子",
+    "aliases": [
+      "统万",
+      "夏州"
+    ],
+    "region": "朔方",
+    "kind": "capital",
+    "coords": [
+      108.85,
+      37.99
+    ],
+    "summary": "统万城由十六国大夏赫连勃勃营建为国都，北魏攻破后改置夏州。",
+    "eraRoles": [
+      {
+        "era": "shiliuguo",
+        "label": "赫连勃勃建大夏国都"
+      },
+      {
+        "era": "northern-southern",
+        "label": "北魏克统万置夏州"
+      }
+    ]
+  },
+  {
+    "id": "baijiangkou",
+    "name": "白江口",
+    "modernName": "今韩国忠清南道锦江入海口",
+    "aliases": [
+      "白村江"
+    ],
+    "region": "域外",
+    "kind": "battlefield",
+    "coords": [
+      126.72,
+      36
+    ],
+    "summary": "龙朔三年唐军水师于白江口大败援助百济复国的日本水军。",
+    "eraRoles": [
+      {
+        "era": "tang",
+        "label": "唐与百济、倭水师白江口之战"
+      }
+    ]
+  },
+  {
+    "id": "talas",
+    "name": "怛罗斯",
+    "modernName": "今哈萨克斯坦塔拉兹一带",
+    "aliases": [
+      "塔拉兹"
+    ],
+    "region": "西域",
+    "kind": "battlefield",
+    "coords": [
+      71.37,
+      42.9
+    ],
+    "summary": "天宝十载高仙芝率唐军与阿拔斯王朝军队战于怛罗斯，是东西势力在中亚交锋的著名战役。",
+    "eraRoles": [
+      {
+        "era": "tang",
+        "label": "高仙芝与大食怛罗斯之战"
+      }
+    ]
+  },
+  {
+    "id": "quwo",
+    "name": "曲沃",
+    "modernName": "今山西曲沃",
+    "aliases": [
+      "晋国新田",
+      "沃"
+    ],
+    "region": "河东",
+    "kind": "capital",
+    "coords": [
+      111.47,
+      35.64
+    ],
+    "summary": "曲沃为春秋晋国重要宗邑与别都，曲沃一支代翼后晋国霸业兴盛。",
+    "eraRoles": [
+      {
+        "era": "spring-autumn",
+        "label": "曲沃代翼与晋国霸业宗邑"
+      }
+    ]
+  },
+  {
+    "id": "qingzhou",
+    "name": "青州",
+    "modernName": "今山东青州",
+    "aliases": [
+      "广固",
+      "益都"
+    ],
+    "region": "齐鲁",
+    "kind": "city",
+    "coords": [
+      118.48,
+      36.69
+    ],
+    "summary": "青州地控齐鲁，十六国南燕以广固为都，北宋时为京东东路重镇。",
+    "eraRoles": [
+      {
+        "era": "shiliuguo",
+        "label": "南燕广固都城"
+      },
+      {
+        "era": "song",
+        "label": "北宋京东东路重镇"
       }
     ]
   }

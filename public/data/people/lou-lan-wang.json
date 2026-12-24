@@ -122,7 +122,17 @@
           "part": "卷023·汉纪十五",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "楼兰",
+            "kind": "place",
+            "id": "loulan",
+            "occurrence": 1
+          }
+        ]
+      }
     },
     {
       "id": "yufeng-bei-ci",
@@ -189,5 +199,15 @@
       "text": "霍光",
       "personId": "huo-guang"
     }
-  ]
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "楼兰",
+        "kind": "place",
+        "id": "loulan",
+        "occurrence": 8
+      }
+    ]
+  }
 }

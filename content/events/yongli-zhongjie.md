@@ -22,6 +22,8 @@ commanders:
     side: qing
 result: 永历帝被绞杀，清史稿写明亡
 parent: mingqing-zhanzheng
+causes:
+  - shanhaiguan-zhizhan
 aliases:
   - 永历之死
 sources:

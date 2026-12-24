@@ -91,6 +91,16 @@ path:
   - label: 延伸阅读：从刘显守闽到其子刘綎援朝
     event: wanli-chaoxian
     view: events
+comparisons:
+  - topic: 嘉靖倭寇的真实构成
+    kind: variant
+    history: 嘉靖东南倭患中「大抵真倭十之三，从倭者十之七」，海禁之下沿海海商、亡命汉人与日本浪人合流，首领王直（汪直）、徐海皆为徽浙籍汉人。
+    alternateLabel: 通俗印象：倭寇全是日本武士
+    alternate: 嘉靖年间骚扰东南沿海的倭寇清一色是来自日本的武士和浪人，中国人只是被动受害的百姓。
+    sources:
+      - work: 明史
+        part: 卷三百二十二《日本传》、卷二百零五《朱纨传》、卷二百一十二《戚继光传》
+        kind: classic
 sources:
   - work: 明史
     part: 卷二百零五《朱纨传》《张经传》《胡宗宪传》、卷二百一十二《俞大猷传》《戚继光传》《刘显传》、卷二百二十二《谭纶传》、卷二百四十七《刘綎传》

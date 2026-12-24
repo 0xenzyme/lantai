@@ -27,6 +27,16 @@ people:
   - zhuge-liang
 result: 马谡违亮节度、舍水上山，被张郃断汲道大破；蜀军退汉中，诸葛亮斩马谡并自贬三等，第一次北伐功败垂成
 parent: zhuge-liang-beifa
+partOf:
+  - id: zhuge-liang-beifa
+    note: 街亭之战是诸葛亮北伐中的重要组成战事。
+    sources:
+      - work: 三国志
+        part: 蜀书·诸葛亮传
+        kind: classic
+      - work: 资治通鉴
+        part: 卷七十一
+        kind: classic
 aliases:
   - 街亭之败
 sources:

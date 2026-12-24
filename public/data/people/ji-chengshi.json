@@ -64,6 +64,16 @@
       "topicIds": [
         "xizhou"
       ]
+    },
+    {
+      "source": "ji-chengshi",
+      "target": "jin-zhaohou",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "曲沃桓叔姬成师是晋文侯之弟、晋昭侯之叔父。（史记·晋世家）"
+      ],
+      "topicIds": []
     }
   ],
   "events": [
@@ -184,6 +194,11 @@
         "text": "千亩之战",
         "kind": "event",
         "id": "xuanwang-qianmu"
+      },
+      {
+        "text": "曲沃",
+        "kind": "place",
+        "id": "quwo"
       }
     ]
   }

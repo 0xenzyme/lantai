@@ -16,6 +16,16 @@ polity:
   - qin
 people:
   - ying-zheng
+partOf:
+  - id: qin-mie-liuguo
+    note: 秦统一六国是秦灭六国战争中的重要组成战事。
+    sources:
+      - work: 史记
+        part: 卷006 秦始皇本紀
+        kind: classic
+      - work: 资治通鉴
+        part: 卷七
+        kind: classic
 causes:
   - zhengguo-qu
   - qin-mie-liuguo
@@ -28,6 +38,8 @@ consequences:
   - junxian-zhi
   - shihuang-cheng-huangdi
   - shutongwen
+  - mengtian-beiji-xiongnu
+  - shiqiu-jiabeng
 sources:
   - work: 史记
     part: 卷006 秦始皇本紀

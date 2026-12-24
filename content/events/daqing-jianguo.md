@@ -16,6 +16,9 @@ polity:
 people:
   - hong-taiji
 result: 定国号大清，改元崇德
+consequences:
+  - songjin-zhizhan
+  - shanhaiguan-zhizhan
 aliases:
   - 崇德改元
 sources:

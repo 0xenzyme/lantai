@@ -578,6 +578,16 @@ path:
   - label: 光武即位
     event: guangwu-dengji
     view: events
+comparisons:
+  - topic: 马援为何不入云台二十八将
+    kind: variant
+    history: 《后汉书·朱景王杜马刘傅坚马传》记永平中明帝图画二十八将于南宫云台，益以王常、李通、窦融、卓茂合三十二人；《后汉书·马援传》注引《东观汉记》说明帝因马援系明德马皇后之父（椒房之亲），为避外戚之嫌故独不图画，并非战功不及。
+    alternateLabel: 异说
+    alternate: 世俗或疑马援战功不足以列云台，实因外戚避讳而不预图画。
+    sources:
+      - work: 后汉书
+        part: 卷二十二《朱景王杜马刘傅坚马传》、卷二十四《马援传》注引《东观汉记》
+        kind: classic
 sources:
   - work: 后汉书
     part: 卷二十二·朱景王杜马刘傅坚马列传，马成传、马武传及篇末云台名录

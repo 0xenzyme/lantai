@@ -21,6 +21,8 @@ people:
 result: 世宗以毁佛省寺、销像铸钱、整军理财振饬内政，后周国力大振，为北宋统一与制度奠定基础。
 causes:
   - gaoping-zhizhan
+consequences:
+  - shizong-zheng-nantang
 aliases:
   - 周世宗改革
   - 显德毁佛

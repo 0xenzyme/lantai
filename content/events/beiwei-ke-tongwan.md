@@ -21,6 +21,18 @@ commanders:
     side: bei
 result: 魏主亲征，克统万，赫连昌奔上邽，夏失其都。
 parent: beiwei-tongyi-beifang
+partOf:
+  - id: beiwei-tongyi-beifang
+    note: 北魏克统万是北魏统一北方中的重要组成战事。
+    sources:
+      - work: 資治通鑑
+        part: 卷120
+        kind: classic
+      - work: 魏書
+        part: 卷4上 世祖紀
+        kind: classic
+causes:
+  - beiwei-tongyi-beifang
 aliases:
   - 攻克统万
   - 统万城之战

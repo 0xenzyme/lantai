@@ -15,6 +15,16 @@ people:
   - yang-guo-zhong
   - yang-yu-huan
 result: 禁军杀杨国忠并迫玄宗赐死杨贵妃，玄宗入蜀、太子北上灵武
+partOf:
+  - id: anshi-zhiluan
+    note: 马嵬之变是安史之乱中的重要组成事件。
+    sources:
+      - work: 旧唐书
+        part: 玄宗本纪、杨贵妃传
+        kind: classic
+      - work: 资治通鉴
+        part: 卷二百一十八
+        kind: classic
 causes:
   - anshi-zhiluan
 aliases:

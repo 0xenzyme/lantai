@@ -135,6 +135,42 @@
         "text": "慈禧",
         "personId": "ci-xi"
       }
+    ],
+    "history:0": [
+      {
+        "text": "慈禧",
+        "personId": "ci-xi"
+      },
+      {
+        "text": "谭嗣同",
+        "personId": "tan-sitong"
+      },
+      {
+        "text": "袁世凯",
+        "personId": "yuan-shikai"
+      },
+      {
+        "text": "康有为",
+        "personId": "kang-youwei"
+      }
+    ],
+    "alternate:0": [
+      {
+        "text": "谭嗣同",
+        "personId": "tan-sitong"
+      },
+      {
+        "text": "袁世凯",
+        "personId": "yuan-shikai"
+      },
+      {
+        "text": "荣禄",
+        "personId": "rong-lu"
+      },
+      {
+        "text": "慈禧",
+        "personId": "ci-xi"
+      }
     ]
   },
   "id": "wuxu-bianfa",
@@ -453,6 +489,27 @@
       "label": "政变：慈禧回宫训政",
       "event": "wuxu-bianfa",
       "view": "events"
+    }
+  ],
+  "comparisons": [
+    {
+      "topic": "袁世凯告密与政变触发时间",
+      "kind": "variant",
+      "history": "据《清实录》所载上谕与晚清宫廷档案时序考证，慈禧回宫训政之局在谭嗣同夜访袁世凯之前已渐成形；袁世凯回津告密属实，但其作用主要是促使当局加速搜捕康有为等维新党人及后续处决，而非政变发动的唯一触发点。",
+      "alternateLabel": "传统通俗说法：袁世凯告密直接引发政变",
+      "alternate": "谭嗣同夜访后袁世凯立即回天津向荣禄告密，慈禧闻讯才在八月初六发动政变、训政擒帝，政变全由这一次告密触发。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷二十四《德宗本纪二》、卷四百七十三《康有为传》",
+          "kind": "classic"
+        },
+        {
+          "work": "清实录",
+          "part": "德宗景皇帝实录·光绪二十四年八月",
+          "kind": "classic"
+        }
+      ]
     }
   ],
   "sources": [

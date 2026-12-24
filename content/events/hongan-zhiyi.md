@@ -17,6 +17,18 @@ belligerents:
   - yuan
   - riben
 result: 东路军四万由高丽合浦、江南军十万由庆元定海渡海，期至一岐、平户等岛合兵登岸；兵未交，秋八月风坏舟而还。
+partOf:
+  - id: yuanri-zhanzheng
+    note: 弘安之役是元日战争中的重要组成战事。
+    sources:
+      - work: 元史
+        part: 卷154 洪茶丘傳
+        kind: classic
+      - work: 元史
+        part: 卷208 外夷傳·日本
+        kind: classic
+causes:
+  - yuanri-zhanzheng
 aliases:
   - 元第二次征日本
   - 元日弘安之役

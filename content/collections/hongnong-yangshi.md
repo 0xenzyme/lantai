@@ -190,6 +190,9 @@ relations:
   - source: xiao-huanghou
     target: yang-jian
     type: kin
+  - source: yang-jian
+    target: yang-zhong
+    type: kin
 events:
   - kaihuang-lv
   - keju-kaishi

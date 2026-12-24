@@ -23,6 +23,8 @@ result: 天津开埠，清廷割九龙司部分土地予英国，又依中俄续
 causes:
   - aihui-heyue
   - tianjin-heyue
+consequences:
+  - xinyou-zhengbian
 sources:
   - work: 清史稿
     part: 卷153·邦交志·俄罗斯

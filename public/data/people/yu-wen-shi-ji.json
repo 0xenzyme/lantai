@@ -77,6 +77,26 @@
       "topicIds": [
         "tang"
       ]
+    },
+    {
+      "source": "yu-wen-shi-ji",
+      "target": "yu-wen-shu",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "唐宰相宇文士及是隋右翊卫大将军宇文述之子。（旧唐书·宇文士及传）"
+      ],
+      "topicIds": []
+    },
+    {
+      "source": "yu-wen-huaji",
+      "target": "yu-wen-shi-ji",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "宇文士及是宇文化及之弟。（旧唐书·宇文士及传）"
+      ],
+      "topicIds": []
     }
   ],
   "events": [],
@@ -151,6 +171,14 @@
     }
   ],
   "bioLinks": [
+    {
+      "text": "宇文述",
+      "personId": "yu-wen-shu"
+    },
+    {
+      "text": "宇文化及",
+      "personId": "yu-wen-huaji"
+    },
     {
       "text": "刘洎",
       "personId": "liu-ji-xiang"

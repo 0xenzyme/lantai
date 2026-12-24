@@ -209,6 +209,16 @@
       "topicIds": [
         "tang"
       ]
+    },
+    {
+      "source": "zhangsun-sheng",
+      "target": "zhangsun-wu-ji",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "唐宰相长孙无忌是隋右骁卫将军长孙晟之子。（旧唐书·长孙无忌传）"
+      ],
+      "topicIds": []
     }
   ],
   "events": [
@@ -390,6 +400,10 @@
     }
   ],
   "bioLinks": [
+    {
+      "text": "长孙晟",
+      "personId": "zhangsun-sheng"
+    },
     {
       "text": "李世民",
       "personId": "li-shimin"

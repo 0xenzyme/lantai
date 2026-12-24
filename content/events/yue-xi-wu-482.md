@@ -26,6 +26,16 @@ commanders:
     side: yue
 result: 越乘虚攻入吴都，获太子友、焚姑苏，夫差仓卒自黄池返国
 parent: wuyue-zhanzheng
+partOf:
+  - id: wuyue-zhanzheng
+    note: 越袭吴都（黄池会盟期间）是吴越争霸中的重要组成战事。
+    sources:
+      - work: 春秋左傳正義
+        part: 卷59（哀公十三年經傳）
+        kind: classic
+      - work: 國語
+        part: 卷19·吳語
+        kind: classic
 aliases:
   - 越入吴（哀公十三年）
 sources:

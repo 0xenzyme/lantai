@@ -17,6 +17,8 @@ belligerents:
   - minguo
   - jiefangjun
 result: 中央红军到陕北，三大主力会师；红军骨干与中共重心移至西北
+consequences:
+  - xian-shibian
 aliases:
   - 战略转移
   - 二万五千里长征

@@ -130,6 +130,26 @@
       "topicIds": [
         "qin"
       ]
+    },
+    {
+      "source": "meng-tian",
+      "target": "meng-wu",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "蒙恬是秦将蒙武之子。（史记·蒙恬列传）"
+      ],
+      "topicIds": []
+    },
+    {
+      "source": "meng-ao",
+      "target": "meng-tian",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "蒙恬是秦将蒙骜之孙。（史记·蒙恬列传）"
+      ],
+      "topicIds": []
     }
   ],
   "events": [
@@ -240,6 +260,14 @@
     }
   ],
   "bioLinks": [
+    {
+      "text": "蒙骜",
+      "personId": "meng-ao"
+    },
+    {
+      "text": "蒙武",
+      "personId": "meng-wu"
+    },
     {
       "text": "蒙毅",
       "personId": "meng-yi"

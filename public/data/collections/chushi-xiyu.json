@@ -53,6 +53,11 @@
         "id": "eastern-han"
       },
       {
+        "text": "条支",
+        "kind": "place",
+        "id": "tiaozhi"
+      },
+      {
         "text": "张掖",
         "kind": "place",
         "id": "zhangye"
@@ -89,6 +94,20 @@
         "id": "zhangye"
       }
     ],
+    "member:fu-jiezi": [
+      {
+        "text": "楼兰",
+        "kind": "place",
+        "id": "loulan"
+      }
+    ],
+    "member:chen-tang": [
+      {
+        "text": "郅支城",
+        "kind": "place",
+        "id": "zhizhicheng"
+      }
+    ],
     "member:duan-hui-zong": [
       {
         "text": "乌孙",
@@ -100,6 +119,11 @@
       {
         "text": "班超",
         "personId": "ban-chao"
+      },
+      {
+        "text": "条支",
+        "kind": "place",
+        "id": "tiaozhi"
       }
     ],
     "member:liu-che": [
@@ -143,6 +167,11 @@
       {
         "text": "傅介子",
         "personId": "fu-jiezi"
+      },
+      {
+        "text": "楼兰",
+        "kind": "place",
+        "id": "loulan"
       }
     ],
     "route:4": [
@@ -155,6 +184,11 @@
       {
         "text": "陈汤",
         "personId": "chen-tang"
+      },
+      {
+        "text": "郅支城",
+        "kind": "place",
+        "id": "zhizhicheng"
       }
     ],
     "route:6": [
@@ -427,6 +461,7 @@
     },
     {
       "order": 3,
+      "placeId": "loulan",
       "placeName": "楼兰",
       "modernName": "今新疆罗布泊一带",
       "year": -77,
@@ -439,6 +474,7 @@
     },
     {
       "order": 4,
+      "placeId": "wusun",
       "placeName": "乌孙",
       "modernName": "今伊犁河流域一带",
       "year": -72,
@@ -451,6 +487,7 @@
     },
     {
       "order": 5,
+      "placeId": "zhizhicheng",
       "placeName": "郅支城（都赖水畔）",
       "modernName": "今中亚塔拉斯河流域，城址未定",
       "year": -36,
@@ -463,6 +500,7 @@
     },
     {
       "order": 6,
+      "placeId": "kashgar",
       "placeName": "疏勒",
       "modernName": "今新疆喀什一带",
       "year": 74,
@@ -475,6 +513,7 @@
     },
     {
       "order": 7,
+      "placeId": "tiaozhi",
       "placeName": "条支（西海之滨）",
       "modernName": "今西亚，甘英所至海岸的确址未定",
       "year": 97,
@@ -807,6 +846,11 @@
             "kind": "place",
             "id": "wusun",
             "occurrence": 3
+          },
+          {
+            "text": "郅支城",
+            "kind": "place",
+            "id": "zhizhicheng"
           }
         ]
       },
@@ -951,6 +995,12 @@
             "text": "东汉",
             "kind": "era",
             "id": "eastern-han"
+          },
+          {
+            "text": "条支",
+            "kind": "place",
+            "id": "tiaozhi",
+            "occurrence": 1
           },
           {
             "text": "西汉",
@@ -1441,6 +1491,10 @@
       "yearNote": "建昭三年冬。《汉书·元帝纪》「秋，使护西域骑都尉甘延寿、副校尉陈汤挢发戊己校尉屯田吏士及西域胡兵攻郅支单于。冬，斩其首，传诣京师，县蛮夷邸门」。",
       "place": "郅支城",
       "placeNow": "今哈萨克斯坦塔拉兹（江布尔）一带，地望诸说不一",
+      "placeIds": [
+        "zhizhicheng",
+        "talas"
+      ],
       "belligerents": [
         "han",
         "xiongnu"
@@ -1496,6 +1550,18 @@
           {
             "text": "甘延寿",
             "personId": "gan-yanshou"
+          },
+          {
+            "text": "郅支城",
+            "kind": "place",
+            "id": "zhizhicheng"
+          }
+        ],
+        "result": [
+          {
+            "text": "郅支城",
+            "kind": "place",
+            "id": "zhizhicheng"
           }
         ]
       }
@@ -1513,6 +1579,9 @@
       "year": 97,
       "yearAccuracy": "exact",
       "place": "条支海滨",
+      "placeIds": [
+        "tiaozhi"
+      ],
       "polity": [
         "han"
       ],
@@ -1549,6 +1618,18 @@
           {
             "text": "甘英",
             "personId": "gan-ying"
+          },
+          {
+            "text": "条支",
+            "kind": "place",
+            "id": "tiaozhi"
+          }
+        ],
+        "result": [
+          {
+            "text": "条支",
+            "kind": "place",
+            "id": "tiaozhi"
           }
         ]
       }
@@ -1654,6 +1735,9 @@
         "liu-zhuang"
       ],
       "result": "汉军取伊吾卢并置屯田，西域交通恢复",
+      "consequences": [
+        "yanran-zhizhan"
+      ],
       "dynasties": [
         "eastern-han"
       ],

@@ -27,6 +27,15 @@ people:
   - juqu-muqian
 result: 沮渠牧犍出降，北凉亡，北魏完成北方统一
 parent: beiwei-tongyi-beifang
+partOf:
+  - id: beiwei-tongyi-beifang
+    note: 北魏灭北凉是北魏统一北方中的重要组成战事。
+    sources:
+      - work: 魏书
+        part: 世祖纪下
+        kind: classic
+causes:
+  - beiwei-tongyi-beifang
 aliases:
   - 魏灭北凉
 sources:

@@ -71,6 +71,9 @@
         "jin-dinggong"
       ],
       "result": "赵氏胜，范氏中行氏出奔齐，晋六卿并为四卿，三家分晋格局成形",
+      "consequences": [
+        "sanjia-fenjin"
+      ],
       "aliases": [
         "范中行之乱",
         "赵鞅围晋阳之役"
@@ -107,6 +110,18 @@
             "text": "晋阳",
             "kind": "place",
             "id": "taiyuan"
+          },
+          {
+            "text": "三家分晋",
+            "kind": "event",
+            "id": "sanjia-fenjin"
+          }
+        ],
+        "result": [
+          {
+            "text": "三家分晋",
+            "kind": "event",
+            "id": "sanjia-fenjin"
           }
         ]
       }
@@ -244,6 +259,9 @@
       "result": "齐以孙膑「围魏救赵」败魏军于桂陵，庞涓被擒（《史记》系其死于马陵）",
       "causes": [
         "wei-ba-handan"
+      ],
+      "consequences": [
+        "maling-zhizhan"
       ],
       "aliases": [
         "围魏救赵",
@@ -678,6 +696,24 @@
       ],
       "result": "王翦破赵，李牧遭谗被杀，虏赵王迁，公子嘉走代自立",
       "parent": "qin-mie-liuguo",
+      "partOf": [
+        {
+          "id": "qin-mie-liuguo",
+          "note": "秦灭赵是秦灭六国战争中的重要组成战事。",
+          "sources": [
+            {
+              "work": "史记",
+              "part": "卷六·卷006）",
+              "kind": "classic"
+            },
+            {
+              "work": "资治通鉴",
+              "part": "卷七",
+              "kind": "classic"
+            }
+          ]
+        }
+      ],
       "consequences": [
         "jingke-ciqin",
         "qin-yitong"

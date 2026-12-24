@@ -23,6 +23,7 @@ causes:
   - likui-bianfa
 consequences:
   - qin-qian-du-xianyang
+  - yanying-zhizhan
 aliases:
   - 商鞅两次变法
   - 徙木立信

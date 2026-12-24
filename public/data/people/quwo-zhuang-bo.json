@@ -71,7 +71,16 @@
           "part": "十二諸侯年表",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "曲沃",
+            "kind": "place",
+            "id": "quwo"
+          }
+        ]
+      }
     },
     {
       "id": "attacked-jin-after-ehou",
@@ -141,5 +150,15 @@
       "text": "曲沃武公",
       "personId": "quwo-wugong"
     }
-  ]
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "曲沃",
+        "kind": "place",
+        "id": "quwo",
+        "occurrence": 4
+      }
+    ]
+  }
 }

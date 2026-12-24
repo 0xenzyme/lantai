@@ -22,6 +22,7 @@ causes:
 consequences:
   - weisuo-huangce
   - zhongshu-feisheng
+  - dadu-xianluo
 aliases:
   - 朱元璋称帝
   - 建国号明

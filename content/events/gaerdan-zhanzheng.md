@@ -27,6 +27,12 @@ people:
   - kang-xi
   - ga-er-dan
 result: 噶尔丹仰药死
+causes:
+  - nibuchu-heyue
+consequences:
+  - duolun-huimeng
+  - zhaomoduo-zhizhan
+  - qiaketu-heyue
 sources:
   - work: 清史稿
     part: 卷七

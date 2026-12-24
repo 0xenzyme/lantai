@@ -631,6 +631,14 @@
       "lane": "",
       "bioLinks": [
         {
+          "text": "独孤皇后",
+          "personId": "dugu-huanghou"
+        },
+        {
+          "text": "隋炀帝",
+          "personId": "yang-guang"
+        },
+        {
           "text": "李建成",
           "personId": "li-jian-cheng"
         },
@@ -1707,7 +1715,8 @@
         "mawei-zhibian",
         "liangshui-fa",
         "suiyang-baowei-zhan",
-        "tubo-ru-changan"
+        "tubo-ru-changan",
+        "jingyuan-zhibian"
       ],
       "aliases": [
         "安禄山史思明之乱",
@@ -1806,6 +1815,24 @@
         "yang-yu-huan"
       ],
       "result": "禁军杀杨国忠并迫玄宗赐死杨贵妃，玄宗入蜀、太子北上灵武",
+      "partOf": [
+        {
+          "id": "anshi-zhiluan",
+          "note": "马嵬之变是安史之乱中的重要组成事件。",
+          "sources": [
+            {
+              "work": "旧唐书",
+              "part": "玄宗本纪、杨贵妃传",
+              "kind": "classic"
+            },
+            {
+              "work": "资治通鉴",
+              "part": "卷二百一十八",
+              "kind": "classic"
+            }
+          ]
+        }
+      ],
       "causes": [
         "anshi-zhiluan"
       ],

@@ -17,6 +17,8 @@ polity:
 people:
   - mi-lv
   - ji-yu
+consequences:
+  - bi-zhizhan
 aliases:
   - 问鼎之大小轻重
   - 观兵周疆

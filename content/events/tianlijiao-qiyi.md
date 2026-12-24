@@ -18,6 +18,8 @@ people:
   - jia-qing
   - lin-qing
 result: 林清就擒
+causes:
+  - chuanchu-qiyi
 aliases:
   - 八卦教
   - 紫禁城之变

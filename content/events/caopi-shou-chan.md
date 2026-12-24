@@ -19,6 +19,7 @@ causes:
   - caocao-jianweiguo
 consequences:
   - liubei-chengdi
+  - jiupin-zhongzheng
 sources:
   - work: 三国志
     part: 魏书·文帝纪

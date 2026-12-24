@@ -29,6 +29,16 @@ people:
   - changping-jun
 result: 王翦率六十万大破楚军、杀项燕，虏楚王负刍，楚亡
 parent: qin-mie-liuguo
+partOf:
+  - id: qin-mie-liuguo
+    note: 秦灭楚是秦灭六国战争中的重要组成战事。
+    sources:
+      - work: 资治通鉴
+        part: 卷七
+        kind: classic
+      - work: 史记
+        part: 卷七十三·卷073）
+        kind: classic
 consequences:
   - qin-yitong
 sources:

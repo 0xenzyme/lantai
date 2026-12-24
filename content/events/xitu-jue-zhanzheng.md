@@ -26,6 +26,8 @@ people:
   - su-ding-fang
   - a-shi-na-he-lu
 result: 苏定方击败并俘获阿史那贺鲁，唐在中亚设置濛池、昆陵等都护府
+causes:
+  - dongtujue-zhanzheng
 sources:
   - work: 旧唐书
     part: 高宗本纪

@@ -66,7 +66,293 @@
     "haoshuichuan-zhizhan",
     "dingchuanzhai-zhizhan"
   ],
-  "components": [],
+  "components": [
+    {
+      "id": "qingli-songxia-zhanzheng",
+      "note": "三川口之战是庆历宋夏战争中的重要组成战事。",
+      "sources": [
+        {
+          "work": "宋史",
+          "part": "卷十",
+          "kind": "classic"
+        },
+        {
+          "work": "宋史",
+          "part": "卷四百八十五",
+          "kind": "classic"
+        }
+      ],
+      "event": {
+        "id": "sanchuankou-zhizhan",
+        "name": "三川口之战",
+        "display": "三川口之战",
+        "kind": "point",
+        "type": "military",
+        "catalogs": [
+          "military",
+          "history"
+        ],
+        "scale": "battle",
+        "importance": 2,
+        "year": 1040,
+        "yearAccuracy": "exact",
+        "yearNote": "仁宗本纪康定元年正月，是月元昊寇延州，执刘平、石元孙。正月初一为 1040-02-15，全月在 1040。",
+        "place": "三川口",
+        "belligerents": [
+          "song",
+          "xixia"
+        ],
+        "people": [
+          "li-yuanhao"
+        ],
+        "result": "宋军败，刘平、石元孙被执，延州围解但关中震动。",
+        "parent": "qingli-songxia-zhanzheng",
+        "partOf": [
+          {
+            "id": "qingli-songxia-zhanzheng",
+            "note": "三川口之战是庆历宋夏战争中的重要组成战事。",
+            "sources": [
+              {
+                "work": "宋史",
+                "part": "卷十",
+                "kind": "classic"
+              },
+              {
+                "work": "宋史",
+                "part": "卷四百八十五",
+                "kind": "classic"
+              }
+            ]
+          }
+        ],
+        "aliases": [
+          "延州之战"
+        ],
+        "dynasties": [
+          "liao",
+          "song",
+          "xixia"
+        ],
+        "desc": "康定元年正月，元昊寇延州，设伏三川口，执刘平、石元孙。宋军战败，延州围解，关中震动。这是庆历宋夏战争的第一场决定性会战。",
+        "sources": [
+          {
+            "work": "宋史",
+            "part": "卷十",
+            "kind": "classic"
+          },
+          {
+            "work": "宋史",
+            "part": "卷四百八十五",
+            "kind": "classic"
+          },
+          {
+            "work": "续资治通鉴",
+            "part": "卷四十二",
+            "kind": "classic"
+          }
+        ],
+        "proseLinks": {
+          "desc": [
+            {
+              "text": "庆历宋夏战争",
+              "kind": "event",
+              "id": "qingli-songxia-zhanzheng"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "qingli-songxia-zhanzheng",
+      "note": "好水川之战是庆历宋夏战争中的重要组成战事。",
+      "sources": [
+        {
+          "work": "宋史",
+          "part": "卷十一",
+          "kind": "classic"
+        },
+        {
+          "work": "续资治通鉴",
+          "part": "卷四十三",
+          "kind": "classic"
+        }
+      ],
+      "event": {
+        "id": "haoshuichuan-zhizhan",
+        "name": "好水川之战",
+        "display": "好水川之战",
+        "kind": "point",
+        "type": "military",
+        "catalogs": [
+          "military",
+          "history"
+        ],
+        "scale": "battle",
+        "importance": 2,
+        "year": 1041,
+        "yearAccuracy": "exact",
+        "yearNote": "本纪与夏国传都作庆历元年二月。二月初一为 1041-03-05。",
+        "place": "好水川",
+        "belligerents": [
+          "song",
+          "xixia"
+        ],
+        "people": [
+          "li-yuanhao",
+          "han-qi"
+        ],
+        "result": "任福战死，宋军大败。",
+        "parent": "qingli-songxia-zhanzheng",
+        "partOf": [
+          {
+            "id": "qingli-songxia-zhanzheng",
+            "note": "好水川之战是庆历宋夏战争中的重要组成战事。",
+            "sources": [
+              {
+                "work": "宋史",
+                "part": "卷十一",
+                "kind": "classic"
+              },
+              {
+                "work": "续资治通鉴",
+                "part": "卷四十三",
+                "kind": "classic"
+              }
+            ]
+          }
+        ],
+        "dynasties": [
+          "liao",
+          "song",
+          "xixia"
+        ],
+        "desc": "庆历元年二月，元昊寇渭州，任福军败于好水川，任福战死。宋军大败，韩琦因此降职。这是庆历宋夏三战里政治冲击最大的一场会战。",
+        "sources": [
+          {
+            "work": "宋史",
+            "part": "卷十一",
+            "kind": "classic"
+          },
+          {
+            "work": "续资治通鉴",
+            "part": "卷四十三",
+            "kind": "classic"
+          },
+          {
+            "work": "宋史",
+            "part": "卷四百八十五",
+            "kind": "classic"
+          }
+        ],
+        "proseLinks": {
+          "desc": [
+            {
+              "text": "韩琦",
+              "personId": "han-qi"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "qingli-songxia-zhanzheng",
+      "note": "定川寨之战是庆历宋夏战争中的重要组成战事。",
+      "sources": [
+        {
+          "work": "宋史",
+          "part": "卷十一",
+          "kind": "classic"
+        },
+        {
+          "work": "续资治通鉴",
+          "part": "卷四十四",
+          "kind": "classic"
+        }
+      ],
+      "event": {
+        "id": "dingchuanzhai-zhizhan",
+        "name": "定川寨之战",
+        "display": "定川寨之战",
+        "kind": "point",
+        "type": "military",
+        "catalogs": [
+          "military",
+          "history"
+        ],
+        "scale": "battle",
+        "importance": 2,
+        "year": 1042,
+        "yearAccuracy": "exact",
+        "yearNote": "本纪放在庆历二年九月之后、十月之前的闰月，即闰九月。闰九月初一为 1042-10-17，全月在 1042。",
+        "place": "定川寨",
+        "belligerents": [
+          "song",
+          "xixia"
+        ],
+        "people": [
+          "li-yuanhao"
+        ],
+        "result": "葛怀敏战死，元昊大掠渭州。",
+        "parent": "qingli-songxia-zhanzheng",
+        "partOf": [
+          {
+            "id": "qingli-songxia-zhanzheng",
+            "note": "定川寨之战是庆历宋夏战争中的重要组成战事。",
+            "sources": [
+              {
+                "work": "宋史",
+                "part": "卷十一",
+                "kind": "classic"
+              },
+              {
+                "work": "续资治通鉴",
+                "part": "卷四十四",
+                "kind": "classic"
+              }
+            ]
+          }
+        ],
+        "consequences": [
+          "qingli-heyi"
+        ],
+        "aliases": [
+          "定川砦之战"
+        ],
+        "dynasties": [
+          "liao",
+          "song",
+          "xixia"
+        ],
+        "desc": "庆历二年闰九月，元昊寇定川寨，葛怀敏战死，元昊大掠渭州。宋军再度大败，战后转向求和。这是庆历宋夏战争的最后一场决定性失败。",
+        "sources": [
+          {
+            "work": "宋史",
+            "part": "卷十一",
+            "kind": "classic"
+          },
+          {
+            "work": "续资治通鉴",
+            "part": "卷四十四",
+            "kind": "classic"
+          },
+          {
+            "work": "宋史",
+            "part": "卷四百八十五",
+            "kind": "classic"
+          }
+        ],
+        "proseLinks": {
+          "desc": [
+            {
+              "text": "庆历宋夏战争",
+              "kind": "event",
+              "id": "qingli-songxia-zhanzheng"
+            }
+          ]
+        }
+      }
+    }
+  ],
   "personRecords": [
     {
       "id": "li-yuanhao",

@@ -29,6 +29,8 @@ people:
 result: 金军渡江追至海上，未能俘获高宗；韩世忠邀击失败后，金军焚建康北归。南宋政权留在江南。
 causes:
   - nansong-jianli
+consequences:
+  - caishi-zhizhan
 aliases:
   - 建炎渡江
 sources:

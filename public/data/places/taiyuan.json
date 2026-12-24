@@ -158,6 +158,9 @@
         "jin-dinggong"
       ],
       "result": "赵氏胜，范氏中行氏出奔齐，晋六卿并为四卿，三家分晋格局成形",
+      "consequences": [
+        "sanjia-fenjin"
+      ],
       "aliases": [
         "范中行之乱",
         "赵鞅围晋阳之役"
@@ -194,6 +197,18 @@
             "text": "晋阳",
             "kind": "place",
             "id": "taiyuan"
+          },
+          {
+            "text": "三家分晋",
+            "kind": "event",
+            "id": "sanjia-fenjin"
+          }
+        ],
+        "result": [
+          {
+            "text": "三家分晋",
+            "kind": "event",
+            "id": "sanjia-fenjin"
           }
         ]
       }
@@ -222,6 +237,9 @@
         "wei-wenhou",
         "zhao-liehou",
         "han-jinghou"
+      ],
+      "causes": [
+        "jinyang-zhizhan"
       ],
       "aliases": [
         "三家分晋（前453灭智氏）",
@@ -287,6 +305,24 @@
         "ying-zheng"
       ],
       "result": "李牧再破秦军于番吾，赵国屏障暂保",
+      "partOf": [
+        {
+          "id": "qin-mie-liuguo",
+          "note": "番吾之战是秦灭六国战争中的重要组成战事。",
+          "sources": [
+            {
+              "work": "史记",
+              "part": "卷四十三·卷043）",
+              "kind": "classic"
+            },
+            {
+              "work": "资治通鉴",
+              "part": "卷六",
+              "kind": "classic"
+            }
+          ]
+        }
+      ],
       "dynasties": [
         "warring-states"
       ],
@@ -954,11 +990,13 @@
       ],
       "result": "契丹册立石敬瑭，败唐兵，废帝自焚；石敬瑭入汴，改国号晋。",
       "causes": [
-        "jinyang-zhiwei"
+        "jinyang-zhiwei",
+        "qidan-jianguo"
       ],
       "consequences": [
         "houjin-jianli",
-        "yanyun-shiliuzhou-gerang"
+        "yanyun-shiliuzhou-gerang",
+        "qidan-fa-houjin"
       ],
       "aliases": [
         "wudai-936",
@@ -1274,7 +1312,8 @@
       ],
       "result": "荆湖、后蜀、南汉、南唐和北汉先后并入宋，十国的割据局面结束。",
       "causes": [
-        "chenqiao-bingbian"
+        "chenqiao-bingbian",
+        "shizong-zheng-nantang"
       ],
       "aliases": [
         "宋灭诸国",
@@ -1339,6 +1378,24 @@
       ],
       "result": "刘继元降，北汉亡。宋得十州、四十县。",
       "parent": "beisong-tongyi",
+      "partOf": [
+        {
+          "id": "beisong-tongyi",
+          "note": "灭北汉是北宋统一战争中的重要组成战事。",
+          "sources": [
+            {
+              "work": "宋史",
+              "part": "卷4",
+              "kind": "classic"
+            },
+            {
+              "work": "辽史",
+              "part": "卷9",
+              "kind": "classic"
+            }
+          ]
+        }
+      ],
       "consequences": [
         "gaolianghe-zhizhan"
       ],
@@ -1393,6 +1450,24 @@
         "riben"
       ],
       "result": "破袭日军交通线，八路军在敌后发起大规模攻势",
+      "partOf": [
+        {
+          "id": "kangri-zhanzheng",
+          "note": "百团大战是抗日战争中的重要组成战事。",
+          "sources": [
+            {
+              "work": "中华民国史事日志",
+              "part": "1940年8月20日",
+              "kind": "modern"
+            },
+            {
+              "work": "中国抗日战争史",
+              "part": "百团大战相关章节",
+              "kind": "modern"
+            }
+          ]
+        }
+      ],
       "aliases": [
         "百团大破袭战"
       ],

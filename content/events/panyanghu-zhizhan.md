@@ -27,6 +27,16 @@ people:
   - zhu-yuanzhang
   - zhang-shicheng
 result: 友谅败死，其地为元璋所并；东南之敌一，而明之兴基于此
+partOf:
+  - id: yuanmo-qunxiong
+    note: 鄱阳湖之战是元末群雄中的重要组成事件。
+    sources:
+      - work: 明史
+        part: 太祖本纪
+        kind: classic
+      - work: 元史
+        part: 顺帝本纪
+        kind: classic
 consequences:
   - hongwu-chengdi
 aliases:

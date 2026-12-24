@@ -24,6 +24,8 @@ commanders:
 people:
   - xue-ren-gui
 result: 唐军败于吐蕃，吐谷浑失守，唐在青海至西域方向遭遇战略退却
+causes:
+  - wen-cheng-gongzhu-ru-zang
 sources:
   - work: 旧唐书
     part: 高宗本纪

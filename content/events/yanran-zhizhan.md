@@ -23,6 +23,8 @@ commanders:
 people:
   - liu-zhao
 result: 汉军大破北匈奴，窦宪登燕然山刻石纪功
+causes:
+  - yongping-xiyu-kaifu
 aliases:
   - dh-yanran
 sources:

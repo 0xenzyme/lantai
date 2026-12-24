@@ -15,6 +15,8 @@ people:
   - cao-pi
   - chen-qun
 result: 州郡皆置中正，区别人物第其高下为九品，吏部凭之以补授百官
+causes:
+  - caopi-shou-chan
 aliases:
   - 九品官人法
   - 九品中正

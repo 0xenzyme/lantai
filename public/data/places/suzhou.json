@@ -7,7 +7,9 @@
     "吴郡",
     "平江",
     "平江府",
-    "吴县"
+    "吴县",
+    "刘家河",
+    "太仓刘家河"
   ],
   "region": "江南",
   "kind": "city",
@@ -151,6 +153,9 @@
         "tai-zai-pi"
       ],
       "result": "越灭吴，夫差自缢，勾践北上会齐晋、号称霸王，东南格局倒转",
+      "consequences": [
+        "huangchi-zhihui"
+      ],
       "aliases": [
         "吴越战争"
       ],
@@ -231,6 +236,24 @@
       ],
       "result": "吴大败越师，勾践以五千人保栖会稽，行成入吴为臣",
       "parent": "wuyue-zhanzheng",
+      "partOf": [
+        {
+          "id": "wuyue-zhanzheng",
+          "note": "夫椒之战是吴越争霸中的重要组成战事。",
+          "sources": [
+            {
+              "work": "春秋左傳正義",
+              "part": "卷57（哀公元、二、五年經傳）",
+              "kind": "classic"
+            },
+            {
+              "work": "史記",
+              "part": "卷041·越王句踐世家",
+              "kind": "classic"
+            }
+          ]
+        }
+      ],
       "causes": [
         "zuili-zhizhan"
       ],
@@ -303,6 +326,24 @@
       ],
       "result": "越乘虚攻入吴都，获太子友、焚姑苏，夫差仓卒自黄池返国",
       "parent": "wuyue-zhanzheng",
+      "partOf": [
+        {
+          "id": "wuyue-zhanzheng",
+          "note": "越袭吴都（黄池会盟期间）是吴越争霸中的重要组成战事。",
+          "sources": [
+            {
+              "work": "春秋左傳正義",
+              "part": "卷59（哀公十三年經傳）",
+              "kind": "classic"
+            },
+            {
+              "work": "國語",
+              "part": "卷19·吳語",
+              "kind": "classic"
+            }
+          ]
+        }
+      ],
       "aliases": [
         "越入吴（哀公十三年）"
       ],
@@ -375,6 +416,24 @@
       ],
       "result": "越潜涉大败吴师，再败之于没、郊，进围吴都",
       "parent": "wuyue-zhanzheng",
+      "partOf": [
+        {
+          "id": "wuyue-zhanzheng",
+          "note": "笠泽之战是吴越争霸中的重要组成战事。",
+          "sources": [
+            {
+              "work": "春秋左傳正義",
+              "part": "卷60（哀公十七、二十二年經傳）",
+              "kind": "classic"
+            },
+            {
+              "work": "维基百科：笠泽之战",
+              "part": "https://zh.wikipedia.org/wiki/笠澤之戰",
+              "kind": "modern"
+            }
+          ]
+        }
+      ],
       "consequences": [
         "yue-mie-wu"
       ],
@@ -444,8 +503,27 @@
       ],
       "result": "越破吴都，夫差自缢，吴亡；勾践会诸侯于徐州、受周命为伯",
       "parent": "wuyue-zhanzheng",
+      "partOf": [
+        {
+          "id": "wuyue-zhanzheng",
+          "note": "越灭吴是吴越争霸中的重要组成战事。",
+          "sources": [
+            {
+              "work": "春秋左傳正義",
+              "part": "卷60（哀公十七、二十二年經傳）",
+              "kind": "classic"
+            },
+            {
+              "work": "史記",
+              "part": "卷031·吳太伯世家",
+              "kind": "classic"
+            }
+          ]
+        }
+      ],
       "causes": [
-        "lize-zhizhan"
+        "lize-zhizhan",
+        "huangchi-zhihui"
       ],
       "aliases": [
         "吴国灭亡"
@@ -605,6 +683,9 @@
         "taishi-ci"
       ],
       "result": "孙策以数千之众渡江，连破刘繇、严白虎、王朗、刘勋、黄祖，至 199 年取豫章，据有江东，奠定孙吴立国之基",
+      "consequences": [
+        "chibi-zhizhan"
+      ],
       "aliases": [
         "孙策平江东",
         "孙策渡江",
@@ -4310,6 +4391,11 @@
           {
             "text": "郑和",
             "personId": "zheng-he"
+          },
+          {
+            "text": "师子国",
+            "kind": "place",
+            "id": "shiziguo"
           }
         ]
       },
@@ -4320,8 +4406,7 @@
       "summary": "同是出海，法显在师子国搭上东行商船，义净自番禺独航二十五年携梵本归洛阳，鉴真在广陵买舟携经东渡，郑和的船队则从刘家河先到福建，再向占城扬帆。",
       "tags": [
         "出使与远行",
-        "中外交流",
-        "海防"
+        "中外交流"
       ],
       "featuredOrder": 35,
       "views": [

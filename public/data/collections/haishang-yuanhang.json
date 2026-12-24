@@ -18,6 +18,11 @@
         "personId": "zheng-he"
       },
       {
+        "text": "青州",
+        "kind": "place",
+        "id": "qingzhou"
+      },
+      {
         "text": "洛阳",
         "kind": "place",
         "id": "luoyang"
@@ -39,6 +44,11 @@
       {
         "text": "郑和",
         "personId": "zheng-he"
+      },
+      {
+        "text": "师子国",
+        "kind": "place",
+        "id": "shiziguo"
       }
     ],
     "listBasis": [
@@ -59,6 +69,20 @@
         "personId": "zheng-he"
       }
     ],
+    "member:fa-xian": [
+      {
+        "text": "青州",
+        "kind": "place",
+        "id": "qingzhou"
+      }
+    ],
+    "member:zheng-he": [
+      {
+        "text": "占城",
+        "kind": "place",
+        "id": "zhancheng"
+      }
+    ],
     "member:zhu-di": [
       {
         "text": "郑和",
@@ -69,6 +93,11 @@
       {
         "text": "法显",
         "personId": "fa-xian"
+      },
+      {
+        "text": "师子国",
+        "kind": "place",
+        "id": "shiziguo"
       }
     ],
     "route:2": [
@@ -111,8 +140,7 @@
   "summary": "同是出海，法显在师子国搭上东行商船，义净自番禺独航二十五年携梵本归洛阳，鉴真在广陵买舟携经东渡，郑和的船队则从刘家河先到福建，再向占城扬帆。",
   "tags": [
     "出使与远行",
-    "中外交流",
-    "海防"
+    "中外交流"
   ],
   "featuredOrder": 35,
   "members": [
@@ -202,6 +230,7 @@
   "route": [
     {
       "order": 1,
+      "placeId": "shiziguo",
       "placeName": "师子国",
       "modernName": "今斯里兰卡",
       "label": "法显随商船东归",
@@ -212,6 +241,7 @@
     },
     {
       "order": 2,
+      "placeId": "laoshan",
       "placeName": "青州长广郡牢山",
       "modernName": "今山东青岛崂山",
       "year": 412,
@@ -237,6 +267,7 @@
     },
     {
       "order": 4,
+      "placeId": "nara",
       "placeName": "日本卢遮那殿",
       "modernName": "今日本奈良东大寺",
       "label": "鉴真在殿前设戒坛",
@@ -248,6 +279,7 @@
     },
     {
       "order": 5,
+      "placeId": "suzhou",
       "placeName": "苏州刘家河",
       "modernName": "今江苏太仓浏河",
       "year": 1405,
@@ -261,6 +293,7 @@
     },
     {
       "order": 6,
+      "placeId": "fuzhou",
       "placeName": "福建五虎门",
       "modernName": "今福建福州闽江口",
       "label": "船队从闽江口放洋",
@@ -271,6 +304,7 @@
     },
     {
       "order": 7,
+      "placeId": "zhancheng",
       "placeName": "占城",
       "modernName": "今越南中南部沿海",
       "label": "首航先到占城",
@@ -345,10 +379,31 @@
       "proseLinks": {
         "bio": [
           {
+            "text": "中天竺",
+            "kind": "place",
+            "id": "zhongtianzhu"
+          },
+          {
+            "text": "师子国",
+            "kind": "place",
+            "id": "shiziguo"
+          },
+          {
+            "text": "牢山",
+            "kind": "place",
+            "id": "laoshan"
+          },
+          {
             "text": "长安",
             "kind": "place",
             "id": "changan",
             "occurrence": 1
+          },
+          {
+            "text": "青州",
+            "kind": "place",
+            "id": "qingzhou",
+            "occurrence": 2
           },
           {
             "text": "金陵",
@@ -658,9 +713,9 @@
             "personId": "jian-zhen"
           },
           {
-            "text": "平城",
+            "text": "平城京",
             "kind": "place",
-            "id": "datong"
+            "id": "nara"
           }
         ],
         "result": [

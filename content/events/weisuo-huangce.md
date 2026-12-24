@@ -20,6 +20,7 @@ people:
 result: 兵籍定于卫所军户，赋役定于黄册里甲，明之国家骨立于此
 causes:
   - hongwu-chengdi
+  - dadu-xianluo
 aliases:
   - 卫所制度
   - 赋役黄册

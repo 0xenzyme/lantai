@@ -139,6 +139,26 @@
       "topicIds": [
         "sui"
       ]
+    },
+    {
+      "source": "dugu-huanghou",
+      "target": "dugu-xin",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "隋文献独孤皇后是西魏柱国独孤信第七女。（隋书·文献独孤皇后传）"
+      ],
+      "topicIds": []
+    },
+    {
+      "source": "dugu-huanghou",
+      "target": "li-yuan",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "隋文献独孤皇后是唐高祖李渊之姨母。（旧唐书·高祖本纪）"
+      ],
+      "topicIds": []
     }
   ],
   "events": [],
@@ -165,6 +185,10 @@
       ],
       "proseLinks": {
         "note": [
+          {
+            "text": "独孤信",
+            "personId": "dugu-xin"
+          },
           {
             "text": "杨坚",
             "personId": "yang-jian"
@@ -294,6 +318,10 @@
     }
   ],
   "bioLinks": [
+    {
+      "text": "独孤信",
+      "personId": "dugu-xin"
+    },
     {
       "text": "杨坚",
       "personId": "yang-jian"

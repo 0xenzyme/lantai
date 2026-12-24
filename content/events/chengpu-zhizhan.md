@@ -32,6 +32,7 @@ causes:
   - jinwen-yuantian
 consequences:
   - jiantu-zhimeng
+  - xiao-zhizhan
 aliases:
   - chengpu
 sources:

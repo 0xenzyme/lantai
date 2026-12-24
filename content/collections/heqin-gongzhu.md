@@ -62,6 +62,7 @@ path:
     view: members
 route:
   - order: 1
+    placeId: wusun
     placeName: 乌孙赤谷城
     label: 解忧在赤谷被围
     note: 解忧与汉使谋除乌孙王泥靡未成，被围在赤谷城数月，都护郑吉发兵解围。
@@ -87,12 +88,7 @@ route:
       - wang-zhaojun
     eventId: zhaojun-chusai
   - order: 4
-    placeName: 匈奴境内（上书地点未载）
-    label: 昭君上书求归
-    note: 呼韩邪死后，昭君请归汉，成帝命她遵从当地婚俗，她遂为继任单于的阏氏。
-    personIds:
-      - wang-zhaojun
-  - order: 5
+    placeId: heyuan
     placeName: 河源
     year: 641
     yearAccuracy: exact
@@ -101,7 +97,8 @@ route:
     personIds:
       - wen-cheng-gongzhu
     eventId: wen-cheng-gongzhu-ru-zang
-  - order: 6
+  - order: 5
+    placeId: shiping
     placeName: 始平百顷泊
     year: 710
     yearAccuracy: exact
@@ -110,7 +107,8 @@ route:
     personIds:
       - jincheng-gongzhu
     eventId: jincheng-gongzhu-ruzang
-  - order: 7
+  - order: 6
+    placeId: chiling
     placeName: 赤岭（拟立碑分界处）
     year: 733
     yearAccuracy: exact
@@ -118,6 +116,19 @@ route:
     note: 开元二十一年，金城公主奏请以赤岭为立碑分界之地，玄宗允准。
     personIds:
       - jincheng-gongzhu
+comparisons:
+  - topic: 和亲公主的真实出身
+    kind: history-vs-folklore
+    history: 细君、解忧本为宗室罪侯之女封公主远嫁；王昭君原为掖庭良家子；唐之文成公主、金城公主皆宗室女册封，唐代和亲公主中仅宁国、咸安、太和等少数为皇帝亲女。
+    alternateLabel: 通俗叙述：和亲公主多为皇帝亲女
+    alternate: 远赴塞外和亲的公主一般都是皇帝舍不得亲生的金枝玉叶，临时认宗室女顶替只是特例。
+    sources:
+      - work: 汉书
+        part: 卷九十六下《西域传下》、卷九十四《匈奴传》
+        kind: classic
+      - work: 旧唐书
+        part: 列传·吐蕃传
+        kind: classic
 sources:
   - work: 汉书
     part: 卷九十六下·西域传下·乌孙国；卷九十四下·匈奴传下
@@ -133,6 +144,6 @@ sources:
     kind: classic
 ---
 
-汉武帝元封年间，江都王女刘细君首嫁乌孙昆莫猎骄靡，远托异域、悲愁作歌；昆莫年老欲将其转嫁其孙岑陬，细君上书请示，武帝诏命从其国俗以共制匈奴。细君卒后，汉廷再遣解忧续嫁乌孙。解忧晚年向汉廷求的，是身后能葬在故土。宣帝遣人去迎，她回到长安时已年近七十。昭君当初是自己向掖庭令请行的；等呼韩邪去世，她也向汉廷提出归国。这次成帝让她从当地婚俗。把两人求归的经历放在一起，才看得出，出嫁时能开口请行，并不意味着后来也能自己决定归期。
+汉武帝元封年间，江都王女刘细君首嫁乌孙昆莫猎骄靡，远托异域、悲愁作歌；昆莫年老欲将其转嫁其孙岑陬，细君上书请示，武帝诏命从其国俗以共制匈奴。细君卒后，汉廷再遣解忧续嫁乌孙。解忧晚年向汉廷求的，是身后能葬在故土。宣帝遣人去迎，她回到长安时已年近七十。昭君当初是自己向掖庭令请行的；等呼韩邪去世，她也向汉廷提出归国。这次成帝让她从当地婚俗（昭君上书的具体地点史书未载，路线图中不单列此站）。把两人求归的经历放在一起，才看得出，出嫁时能开口请行，并不意味着后来也能自己决定归期。
 
 《旧唐书》写文成公主入蕃，把迎亲礼落在河源：赞普弄赞向送亲的李道宗行子婿礼。写到金城公主，则把送别宴落在始平：中宗对着吐蕃使者说起孩子远嫁，当场落泪。多年以后，轮到金城公主向唐廷提议，要在赤岭立碑，把两国的边界标出来。

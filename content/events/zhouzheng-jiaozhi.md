@@ -18,6 +18,8 @@ people:
   - ji-wusheng
   - ji-yijiu
   - zheng-zhaogong
+consequences:
+  - xuge-zhizhan
 aliases:
   - 周郑交质交恶
   - 王子狐质于郑

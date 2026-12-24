@@ -29,8 +29,19 @@ people:
   - tai-zai-pi
 result: 越破吴都，夫差自缢，吴亡；勾践会诸侯于徐州、受周命为伯
 parent: wuyue-zhanzheng
+partOf:
+  - id: wuyue-zhanzheng
+    note: 越灭吴是吴越争霸中的重要组成战事。
+    sources:
+      - work: 春秋左傳正義
+        part: 卷60（哀公十七、二十二年經傳）
+        kind: classic
+      - work: 史記
+        part: 卷031·吳太伯世家
+        kind: classic
 causes:
   - lize-zhizhan
+  - huangchi-zhihui
 aliases:
   - 吴国灭亡
 sources:

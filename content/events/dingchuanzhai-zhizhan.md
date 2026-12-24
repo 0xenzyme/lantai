@@ -19,6 +19,16 @@ people:
   - li-yuanhao
 result: 葛怀敏战死，元昊大掠渭州。
 parent: qingli-songxia-zhanzheng
+partOf:
+  - id: qingli-songxia-zhanzheng
+    note: 定川寨之战是庆历宋夏战争中的重要组成战事。
+    sources:
+      - work: 宋史
+        part: 卷十一
+        kind: classic
+      - work: 续资治通鉴
+        part: 卷四十四
+        kind: classic
 consequences:
   - qingli-heyi
 aliases:

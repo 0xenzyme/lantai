@@ -24,6 +24,8 @@ commanders:
   - id: pang-juan
     side: wei-zhanguo
 result: 孙膑减灶诱敌，魏太子申、庞涓全军覆没于马陵，魏霸权坠落
+causes:
+  - guiling-zhizhan
 aliases:
   - 齐魏马陵之战
 sources:

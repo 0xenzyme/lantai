@@ -20,6 +20,8 @@ people:
   - jiang-xiaobai
   - guan-zhong
   - ji-zheng
+causes:
+  - zhaoling-zhimeng
 aliases:
   - 葵丘之盟
   - 会诸侯于葵丘

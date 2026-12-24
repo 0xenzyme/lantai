@@ -170,6 +170,7 @@ route:
     personIds:
       - liu-che
   - order: 3
+    placeId: loulan
     placeName: 楼兰
     modernName: 今新疆罗布泊一带
     year: -77
@@ -179,6 +180,7 @@ route:
     personIds:
       - fu-jiezi
   - order: 4
+    placeId: wusun
     placeName: 乌孙
     modernName: 今伊犁河流域一带
     year: -72
@@ -188,6 +190,7 @@ route:
     personIds:
       - chang-hui
   - order: 5
+    placeId: zhizhicheng
     placeName: 郅支城（都赖水畔）
     modernName: 今中亚塔拉斯河流域，城址未定
     year: -36
@@ -197,6 +200,7 @@ route:
     personIds:
       - chen-tang
   - order: 6
+    placeId: kashgar
     placeName: 疏勒
     modernName: 今新疆喀什一带
     year: 74
@@ -206,6 +210,7 @@ route:
     personIds:
       - ban-chao
   - order: 7
+    placeId: tiaozhi
     placeName: 条支（西海之滨）
     modernName: 今西亚，甘英所至海岸的确址未定
     year: 97

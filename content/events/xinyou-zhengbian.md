@@ -21,6 +21,10 @@ people:
   - tong-zhi
   - xian-feng
 result: 肃顺处斩，垂帘听政
+causes:
+  - beijing-heyue
+consequences:
+  - jiangnan-zhizaoju
 aliases:
   - 祺祥政变
   - 垂帘听政

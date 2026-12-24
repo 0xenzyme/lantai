@@ -48,6 +48,26 @@
       "topicIds": [
         "wudai"
       ]
+    },
+    {
+      "source": "xiao-chuo",
+      "target": "xiao-siwen",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "辽承天太后萧绰是辽北府宰相萧思温之女。（辽史·后妃传）"
+      ],
+      "topicIds": []
+    },
+    {
+      "source": "xiao-siwen",
+      "target": "yelv-longxu",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "萧思温是辽圣宗耶律隆绪之外祖父。（辽史·圣宗纪一）"
+      ],
+      "topicIds": []
     }
   ],
   "events": [],
@@ -142,6 +162,10 @@
     {
       "text": "耶律贤",
       "personId": "yelv-xian"
+    },
+    {
+      "text": "萧绰",
+      "personId": "xiao-chuo"
     }
   ],
   "proseLinks": {

@@ -53,6 +53,9 @@
     "tai-zai-pi"
   ],
   "result": "越灭吴，夫差自缢，勾践北上会齐晋、号称霸王，东南格局倒转",
+  "consequences": [
+    "huangchi-zhihui"
+  ],
   "aliases": [
     "吴越战争"
   ],
@@ -99,7 +102,558 @@
     "lize-zhizhan",
     "yue-mie-wu"
   ],
-  "components": [],
+  "components": [
+    {
+      "id": "wuyue-zhanzheng",
+      "note": "槜李之战是吴越争霸中的重要组成战事。",
+      "sources": [
+        {
+          "work": "春秋左傳正義",
+          "part": "卷56（定公十三、十四年經傳）",
+          "kind": "classic"
+        },
+        {
+          "work": "史記",
+          "part": "卷031·吳太伯世家",
+          "kind": "classic"
+        }
+      ],
+      "event": {
+        "id": "zuili-zhizhan",
+        "name": "槜李之战",
+        "display": "槜李之战",
+        "kind": "point",
+        "type": "military",
+        "catalogs": [
+          "military",
+          "history"
+        ],
+        "scale": "battle",
+        "importance": 2,
+        "year": -496,
+        "yearAccuracy": "exact",
+        "yearNote": "《春秋·定公十四年》「五月，於越敗吳于槜李。吳子光卒」；《左傳》靈姑浮以戈擊闔廬，闔廬傷將指，還卒於陘；《史記·吳太伯世家》闔廬十九年（前496）「迎撃之槜李…吳王病傷而死」。定公十四年＝前496。",
+        "place": "槜李",
+        "placeNow": "今浙江省嘉兴市西南（杜注：吳郡嘉興縣南醉李城）",
+        "placeIds": [
+          "zuili"
+        ],
+        "belligerents": [
+          "yue",
+          "wu-guo"
+        ],
+        "commanders": [
+          {
+            "id": "si-goujian",
+            "side": "yue"
+          },
+          {
+            "id": "ji-guang",
+            "side": "wu-guo"
+          }
+        ],
+        "result": "越大败吴师，阖闾伤将指卒于陘，夫差誓三年报越",
+        "parent": "wuyue-zhanzheng",
+        "partOf": [
+          {
+            "id": "wuyue-zhanzheng",
+            "note": "槜李之战是吴越争霸中的重要组成战事。",
+            "sources": [
+              {
+                "work": "春秋左傳正義",
+                "part": "卷56（定公十三、十四年經傳）",
+                "kind": "classic"
+              },
+              {
+                "work": "史記",
+                "part": "卷031·吳太伯世家",
+                "kind": "classic"
+              }
+            ]
+          }
+        ],
+        "consequences": [
+          "fujiao-zhizhan"
+        ],
+        "aliases": [
+          "檇李之战"
+        ],
+        "dynasties": [
+          "spring-autumn"
+        ],
+        "desc": "阖闾乘越王允常之丧伐越，勾践御之，陈于槜李。患吴师严整，使死士再挑战不动，乃使罪人三行属剑于颈、阵前自剄，吴师属目而骇，越因伐之，大败吴师；越大夫灵姑浮以戈击阖闾，伤其将指（足大指）取其一屦，吴师还而阖闾卒于陘（去槜李七里）。夫差使人立于庭，日警「而忘越王之杀而父乎」，三年乃报越。",
+        "sources": [
+          {
+            "work": "春秋左傳正義",
+            "part": "卷56（定公十三、十四年經傳）",
+            "kind": "classic"
+          },
+          {
+            "work": "史記",
+            "part": "卷031·吳太伯世家",
+            "kind": "classic"
+          }
+        ],
+        "proseLinks": {
+          "desc": [
+            {
+              "text": "槜李",
+              "kind": "place",
+              "id": "zuili"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "wuyue-zhanzheng",
+      "note": "夫椒之战是吴越争霸中的重要组成战事。",
+      "sources": [
+        {
+          "work": "春秋左傳正義",
+          "part": "卷57（哀公元、二、五年經傳）",
+          "kind": "classic"
+        },
+        {
+          "work": "史記",
+          "part": "卷041·越王句踐世家",
+          "kind": "classic"
+        }
+      ],
+      "event": {
+        "id": "fujiao-zhizhan",
+        "name": "夫椒之战",
+        "display": "夫椒之战",
+        "kind": "point",
+        "type": "military",
+        "catalogs": [
+          "military",
+          "history"
+        ],
+        "scale": "battle",
+        "importance": 2,
+        "year": -494,
+        "yearAccuracy": "exact",
+        "yearNote": "《左傳·哀公元年》「吳王夫差敗越於夫椒，報槜李也，遂入越」；《史記·越王句踐世家》句踐三年（前494）「敗之夫椒…保棲於會稽」。哀公元年＝前494。",
+        "place": "夫椒（太湖中椒山）",
+        "placeNow": "今江苏省苏州市西南太湖中（杜注椒山，通行作洞庭西山；一说马迹山）",
+        "placeIds": [
+          "suzhou"
+        ],
+        "belligerents": [
+          "wu-guo",
+          "yue"
+        ],
+        "commanders": [
+          {
+            "id": "ji-fucha",
+            "side": "wu-guo"
+          },
+          {
+            "id": "si-goujian",
+            "side": "yue"
+          }
+        ],
+        "people": [
+          "wu-yuan",
+          "wen-zhong",
+          "tai-zai-pi"
+        ],
+        "result": "吴大败越师，勾践以五千人保栖会稽，行成入吴为臣",
+        "parent": "wuyue-zhanzheng",
+        "partOf": [
+          {
+            "id": "wuyue-zhanzheng",
+            "note": "夫椒之战是吴越争霸中的重要组成战事。",
+            "sources": [
+              {
+                "work": "春秋左傳正義",
+                "part": "卷57（哀公元、二、五年經傳）",
+                "kind": "classic"
+              },
+              {
+                "work": "史記",
+                "part": "卷041·越王句踐世家",
+                "kind": "classic"
+              }
+            ]
+          }
+        ],
+        "causes": [
+          "zuili-zhizhan"
+        ],
+        "dynasties": [
+          "spring-autumn"
+        ],
+        "desc": "夫差即位三年誓报父仇（立庭之警），悉发精兵伐越，败勾践于夫椒，遂入越。勾践以甲楯五千保栖于会稽，使文种因太宰嚭行成；伍子胥力谏「今不灭，后必悔之」，并举少康中兴为喻，又预言「越十年生聚，而十年教训，二十年之外，吴其为沼乎」，夫差不听而许越平。勾践入吴为臣、返国后置胆于坐生聚教训（国语·越语、史记·越世家）。",
+        "sources": [
+          {
+            "work": "春秋左傳正義",
+            "part": "卷57（哀公元、二、五年經傳）",
+            "kind": "classic"
+          },
+          {
+            "work": "史記",
+            "part": "卷041·越王句踐世家",
+            "kind": "classic"
+          }
+        ],
+        "proseLinks": {
+          "desc": [
+            {
+              "text": "文种",
+              "personId": "wen-zhong"
+            },
+            {
+              "text": "太宰嚭",
+              "personId": "tai-zai-pi"
+            },
+            {
+              "text": "伍子胥",
+              "personId": "wu-yuan"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "wuyue-zhanzheng",
+      "note": "越袭吴都（黄池会盟期间）是吴越争霸中的重要组成战事。",
+      "sources": [
+        {
+          "work": "春秋左傳正義",
+          "part": "卷59（哀公十三年經傳）",
+          "kind": "classic"
+        },
+        {
+          "work": "國語",
+          "part": "卷19·吳語",
+          "kind": "classic"
+        }
+      ],
+      "event": {
+        "id": "yue-xi-wu-482",
+        "name": "越袭吴都（黄池会盟期间）",
+        "display": "越袭吴都",
+        "kind": "point",
+        "type": "military",
+        "catalogs": [
+          "military",
+          "history"
+        ],
+        "scale": "battle",
+        "importance": 2,
+        "year": -482,
+        "yearAccuracy": "exact",
+        "yearNote": "《春秋·哀公十三年》经「於越入吳」；《左傳》六月丙子越子伐吴…丁亥入吳；《國語·吳語》韋昭注「黃池會在魯哀十三年」；《史記·吳太伯世家》夫差十四年（前482）六月丙子/乙酉/丙戌/丁亥同载。哀公十三年＝前482。",
+        "place": "吳都郊（姑熊夷、泓上一线）",
+        "placeNow": "今江苏省苏州市西南郊一带（吴郊地名，细部无考）",
+        "placeIds": [
+          "suzhou"
+        ],
+        "belligerents": [
+          "yue",
+          "wu-guo"
+        ],
+        "commanders": [
+          {
+            "id": "si-goujian",
+            "side": "yue"
+          },
+          {
+            "id": "fan-li",
+            "side": "yue"
+          }
+        ],
+        "result": "越乘虚攻入吴都，获太子友、焚姑苏，夫差仓卒自黄池返国",
+        "parent": "wuyue-zhanzheng",
+        "partOf": [
+          {
+            "id": "wuyue-zhanzheng",
+            "note": "越袭吴都（黄池会盟期间）是吴越争霸中的重要组成战事。",
+            "sources": [
+              {
+                "work": "春秋左傳正義",
+                "part": "卷59（哀公十三年經傳）",
+                "kind": "classic"
+              },
+              {
+                "work": "國語",
+                "part": "卷19·吳語",
+                "kind": "classic"
+              }
+            ]
+          }
+        ],
+        "aliases": [
+          "越入吴（哀公十三年）"
+        ],
+        "dynasties": [
+          "spring-autumn"
+        ],
+        "desc": "夫差空国北上会晋定公于黄池，勾践命范蠡、舌庸率师沿海泝淮绝吴归路，自率中军袭吴：六月丙子伐吴，吴太子友、王子地、王孙弥庸御于泓上，弥庸违令出战先胜（获畴无余），丙戌复战大败吴师，获太子友、弥庸、寿于姚，丁亥越入吴国（国语：入其郛、焚其姑蘇、徙其大舟）。吴人告败于黄池，夫差恶诸侯闻之，自刭七人于幕下灭口，仓卒与晋争先歃血而返；归国后使厚币与越平。",
+        "sources": [
+          {
+            "work": "春秋左傳正義",
+            "part": "卷59（哀公十三年經傳）",
+            "kind": "classic"
+          },
+          {
+            "work": "國語",
+            "part": "卷19·吳語",
+            "kind": "classic"
+          },
+          {
+            "work": "吳越春秋",
+            "part": "夫差內傳",
+            "kind": "classic"
+          }
+        ],
+        "proseLinks": {
+          "desc": [
+            {
+              "text": "范蠡",
+              "personId": "fan-li"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "wuyue-zhanzheng",
+      "note": "笠泽之战是吴越争霸中的重要组成战事。",
+      "sources": [
+        {
+          "work": "春秋左傳正義",
+          "part": "卷60（哀公十七、二十二年經傳）",
+          "kind": "classic"
+        },
+        {
+          "work": "维基百科：笠泽之战",
+          "part": "https://zh.wikipedia.org/wiki/笠澤之戰",
+          "kind": "modern"
+        }
+      ],
+      "event": {
+        "id": "lize-zhizhan",
+        "name": "笠泽之战",
+        "display": "笠泽之战",
+        "kind": "point",
+        "type": "military",
+        "catalogs": [
+          "military",
+          "history"
+        ],
+        "scale": "battle",
+        "importance": 2,
+        "year": -478,
+        "yearAccuracy": "exact",
+        "yearNote": "《左傳·哀公十七年》「三月，越子伐吳。吳子禦之笠澤，夾水而陳…越子以三軍潛涉，當吳中軍而鼓之，吳師大亂，遂敗之」。哀公十七年＝前478。",
+        "place": "笠澤",
+        "placeNow": "今江苏省苏州市南（吴江区一带，古水名，太湖东通吴淞江水域）",
+        "placeIds": [
+          "suzhou"
+        ],
+        "belligerents": [
+          "yue",
+          "wu-guo"
+        ],
+        "commanders": [
+          {
+            "id": "si-goujian",
+            "side": "yue"
+          },
+          {
+            "id": "ji-fucha",
+            "side": "wu-guo"
+          }
+        ],
+        "people": [
+          "wen-zhong"
+        ],
+        "result": "越潜涉大败吴师，再败之于没、郊，进围吴都",
+        "parent": "wuyue-zhanzheng",
+        "partOf": [
+          {
+            "id": "wuyue-zhanzheng",
+            "note": "笠泽之战是吴越争霸中的重要组成战事。",
+            "sources": [
+              {
+                "work": "春秋左傳正義",
+                "part": "卷60（哀公十七、二十二年經傳）",
+                "kind": "classic"
+              },
+              {
+                "work": "维基百科：笠泽之战",
+                "part": "https://zh.wikipedia.org/wiki/笠澤之戰",
+                "kind": "modern"
+              }
+            ]
+          }
+        ],
+        "consequences": [
+          "yue-mie-wu"
+        ],
+        "dynasties": [
+          "spring-autumn"
+        ],
+        "desc": "吴大荒荐饥、民移东海之滨（国语·越语），文种唱谋大戒师。三月越伐吴，夫差御于笠泽，夹水而阵。勾践为左右句卒，夜使或左或右鼓噪佯渡分吴兵力，自以三军精卒潜涉直击吴中军，吴师大乱遂败；越乘胜再败之于没、郊，进围吴都。",
+        "sources": [
+          {
+            "work": "春秋左傳正義",
+            "part": "卷60（哀公十七、二十二年經傳）",
+            "kind": "classic"
+          },
+          {
+            "work": "维基百科：笠泽之战",
+            "part": "https://zh.wikipedia.org/wiki/笠澤之戰",
+            "kind": "modern"
+          }
+        ],
+        "proseLinks": {
+          "desc": [
+            {
+              "text": "文种",
+              "personId": "wen-zhong"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "wuyue-zhanzheng",
+      "note": "越灭吴是吴越争霸中的重要组成战事。",
+      "sources": [
+        {
+          "work": "春秋左傳正義",
+          "part": "卷60（哀公十七、二十二年經傳）",
+          "kind": "classic"
+        },
+        {
+          "work": "史記",
+          "part": "卷031·吳太伯世家",
+          "kind": "classic"
+        }
+      ],
+      "event": {
+        "id": "yue-mie-wu",
+        "name": "越灭吴",
+        "display": "越灭吴",
+        "kind": "point",
+        "type": "military",
+        "catalogs": [
+          "military",
+          "history"
+        ],
+        "scale": "campaign",
+        "importance": 3,
+        "year": -473,
+        "yearAccuracy": "exact",
+        "yearNote": "《春秋·哀公二十二年》「冬，十一月，丁卯，越滅吳」；《左傳》請使吳王居甬東、乃縊；《史記·吳太伯世家》夫差二十三年十一月丁卯越敗吳、遂自剄死——经传两系一致，争议小。围城战起于约前475（越世家「留圍之三年」）。",
+        "place": "吳都（姑蘇）",
+        "placeNow": "今江苏省苏州市",
+        "placeIds": [
+          "suzhou"
+        ],
+        "belligerents": [
+          "yue",
+          "wu-guo"
+        ],
+        "commanders": [
+          {
+            "id": "si-goujian",
+            "side": "yue"
+          },
+          {
+            "id": "ji-fucha",
+            "side": "wu-guo"
+          }
+        ],
+        "people": [
+          "fan-li",
+          "wen-zhong",
+          "tai-zai-pi"
+        ],
+        "result": "越破吴都，夫差自缢，吴亡；勾践会诸侯于徐州、受周命为伯",
+        "parent": "wuyue-zhanzheng",
+        "partOf": [
+          {
+            "id": "wuyue-zhanzheng",
+            "note": "越灭吴是吴越争霸中的重要组成战事。",
+            "sources": [
+              {
+                "work": "春秋左傳正義",
+                "part": "卷60（哀公十七、二十二年經傳）",
+                "kind": "classic"
+              },
+              {
+                "work": "史記",
+                "part": "卷031·吳太伯世家",
+                "kind": "classic"
+              }
+            ]
+          }
+        ],
+        "causes": [
+          "lize-zhizhan",
+          "huangchi-zhihui"
+        ],
+        "aliases": [
+          "吴国灭亡"
+        ],
+        "dynasties": [
+          "warring-states"
+        ],
+        "desc": "笠泽之败后越围吴都三年，吴民疲敝。越复攻破吴师，栖吴王于姑苏之山；夫差使公孙雄肉袒膝行请成（愿如会稽之赦），范蠡曰「天以吴赐越，越其可逆天乎」，鼓进兵不许。越请使吴王居甬东、君百家，夫差辞「孤老矣，焉能事君」，自缢死，蔽面曰吾无面见子胥；吴亡，勾践诛太宰嚭。勾践遂北上会齐晋诸侯于徐州、致贡于周，周元王使人赐胙、命为伯，号令中原。",
+        "sources": [
+          {
+            "work": "春秋左傳正義",
+            "part": "卷60（哀公十七、二十二年經傳）",
+            "kind": "classic"
+          },
+          {
+            "work": "史記",
+            "part": "卷031·吳太伯世家",
+            "kind": "classic"
+          },
+          {
+            "work": "史記",
+            "part": "卷041·越王句踐世家",
+            "kind": "classic"
+          }
+        ],
+        "proseLinks": {
+          "desc": [
+            {
+              "text": "范蠡",
+              "personId": "fan-li"
+            },
+            {
+              "text": "太宰嚭",
+              "personId": "tai-zai-pi"
+            },
+            {
+              "text": "姑苏",
+              "kind": "place",
+              "id": "suzhou"
+            },
+            {
+              "text": "徐州",
+              "kind": "place",
+              "id": "xuzhou"
+            }
+          ],
+          "result": [
+            {
+              "text": "徐州",
+              "kind": "place",
+              "id": "xuzhou"
+            }
+          ]
+        }
+      }
+    }
+  ],
   "personRecords": [
     {
       "id": "tai-zai-pi",

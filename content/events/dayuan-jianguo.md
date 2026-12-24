@@ -18,6 +18,12 @@ people:
   - hu-bi-lie
   - liu-bingzhong
 result: 国号定为大元
+causes:
+  - menggu-hanwei-zhi-zheng
+consequences:
+  - linan-xiangbiao
+  - yuanri-zhanzheng
+  - shizu-beng-chengzong-jiwei
 aliases:
   - 至元建号
   - 大元

@@ -662,6 +662,36 @@
       "topicIds": [
         "sui"
       ]
+    },
+    {
+      "source": "yang-guang",
+      "target": "yang-zhong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "隋炀帝杨广是杨忠之孙。（隋书·炀帝纪上）"
+      ],
+      "topicIds": []
+    },
+    {
+      "source": "dugu-xin",
+      "target": "yang-guang",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "独孤信是隋炀帝杨广之外祖父。（隋书·炀帝纪上）"
+      ],
+      "topicIds": []
+    },
+    {
+      "source": "li-yuan",
+      "target": "yang-guang",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "隋炀帝杨广与唐高祖李渊系姨表兄弟（其母皆独孤信女）。（旧唐书·高祖本纪）"
+      ],
+      "topicIds": []
     }
   ],
   "events": [
@@ -972,6 +1002,10 @@
     {
       "text": "始毕可汗",
       "personId": "shibi-kehan"
+    },
+    {
+      "text": "李渊",
+      "personId": "li-yuan"
     },
     {
       "text": "宇文化及",

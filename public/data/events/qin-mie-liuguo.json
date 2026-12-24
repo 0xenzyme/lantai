@@ -94,7 +94,984 @@
     "qin-mie-chu",
     "qin-mie-yan"
   ],
-  "components": [],
+  "components": [
+    {
+      "id": "qin-mie-liuguo",
+      "note": "肥之战是秦灭六国战争中的重要组成战事。",
+      "sources": [
+        {
+          "work": "史记",
+          "part": "卷四十三·卷043）",
+          "kind": "classic"
+        },
+        {
+          "work": "资治通鉴",
+          "part": "卷六",
+          "kind": "classic"
+        }
+      ],
+      "event": {
+        "id": "feizhi-zhizhan",
+        "name": "肥之战",
+        "display": "肥之战",
+        "kind": "point",
+        "type": "military",
+        "catalogs": [
+          "military",
+          "history"
+        ],
+        "scale": "battle",
+        "importance": 2,
+        "year": -233,
+        "yearAccuracy": "exact",
+        "yearNote": "《史記·趙世家》幽繆王遷三年（前233）：「秦攻赤麗、宜安，李牧率師與戰肥下，卻之。封牧爲武安君」；《資治通鑑》卷6始皇十四年（前233）：李牧戰於宜安、肥下，「秦師敗績，桓齮奔還」。",
+        "place": "肥下（宜安附近）",
+        "belligerents": [
+          "qin",
+          "zhao"
+        ],
+        "commanders": [
+          {
+            "id": "li-mu",
+            "side": "zhao"
+          }
+        ],
+        "people": [
+          "li-mu",
+          "ying-zheng"
+        ],
+        "result": "李牧大破秦军于肥下，秦东出受挫",
+        "partOf": [
+          {
+            "id": "qin-mie-liuguo",
+            "note": "肥之战是秦灭六国战争中的重要组成战事。",
+            "sources": [
+              {
+                "work": "史记",
+                "part": "卷四十三·卷043）",
+                "kind": "classic"
+              },
+              {
+                "work": "资治通鉴",
+                "part": "卷六",
+                "kind": "classic"
+              }
+            ]
+          }
+        ],
+        "dynasties": [
+          "warring-states"
+        ],
+        "desc": "秦攻赤丽、宜安，赵将李牧迎战于肥下，大破秦军，赵封李牧为武安君。",
+        "sources": [
+          {
+            "work": "史记",
+            "part": "卷四十三·卷043）",
+            "kind": "classic"
+          },
+          {
+            "work": "资治通鉴",
+            "part": "卷六",
+            "kind": "classic"
+          }
+        ],
+        "proseLinks": {
+          "desc": [
+            {
+              "text": "李牧",
+              "personId": "li-mu"
+            }
+          ],
+          "result": [
+            {
+              "text": "李牧",
+              "personId": "li-mu"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "qin-mie-liuguo",
+      "note": "番吾之战是秦灭六国战争中的重要组成战事。",
+      "sources": [
+        {
+          "work": "史记",
+          "part": "卷四十三·卷043）",
+          "kind": "classic"
+        },
+        {
+          "work": "资治通鉴",
+          "part": "卷六",
+          "kind": "classic"
+        }
+      ],
+      "event": {
+        "id": "fanwu-zhizhan",
+        "name": "番吾之战",
+        "display": "番吾之战",
+        "kind": "point",
+        "type": "military",
+        "catalogs": [
+          "military"
+        ],
+        "scale": "battle",
+        "importance": 1,
+        "year": -232,
+        "yearAccuracy": "exact",
+        "yearNote": "《史記·趙世家》幽繆王遷四年（前232）：「秦攻番吾，李牧與之戰，卻之」；《資治通鑑》卷6始皇十五年（前232）：「王大興師伐趙，一軍抵鄴，一軍抵太原，取狼孟；遇李牧〔於番吾，秦師敗〕還」。",
+        "place": "番吾",
+        "placeIds": [
+          "yecheng",
+          "taiyuan"
+        ],
+        "belligerents": [
+          "qin",
+          "zhao"
+        ],
+        "commanders": [
+          {
+            "id": "li-mu",
+            "side": "zhao"
+          }
+        ],
+        "people": [
+          "li-mu",
+          "ying-zheng"
+        ],
+        "result": "李牧再破秦军于番吾，赵国屏障暂保",
+        "partOf": [
+          {
+            "id": "qin-mie-liuguo",
+            "note": "番吾之战是秦灭六国战争中的重要组成战事。",
+            "sources": [
+              {
+                "work": "史记",
+                "part": "卷四十三·卷043）",
+                "kind": "classic"
+              },
+              {
+                "work": "资治通鉴",
+                "part": "卷六",
+                "kind": "classic"
+              }
+            ]
+          }
+        ],
+        "dynasties": [
+          "warring-states"
+        ],
+        "desc": "秦大举伐赵，两路出兵；李牧迎战于番吾，秦师败还。次年秦再无攻赵，转而用间。",
+        "sources": [
+          {
+            "work": "史记",
+            "part": "卷四十三·卷043）",
+            "kind": "classic"
+          },
+          {
+            "work": "资治通鉴",
+            "part": "卷六",
+            "kind": "classic"
+          }
+        ],
+        "proseLinks": {
+          "desc": [
+            {
+              "text": "李牧",
+              "personId": "li-mu"
+            }
+          ],
+          "result": [
+            {
+              "text": "李牧",
+              "personId": "li-mu"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "qin-mie-liuguo",
+      "note": "秦灭韩是秦灭六国战争中的重要组成战事。",
+      "sources": [
+        {
+          "work": "史记",
+          "part": "卷六·卷006）",
+          "kind": "classic"
+        },
+        {
+          "work": "资治通鉴",
+          "part": "卷六",
+          "kind": "classic"
+        }
+      ],
+      "event": {
+        "id": "qin-mie-han",
+        "name": "秦灭韩",
+        "display": "秦灭韩",
+        "kind": "point",
+        "type": "military",
+        "catalogs": [
+          "military"
+        ],
+        "scale": "battle",
+        "importance": 1,
+        "year": -230,
+        "yearAccuracy": "exact",
+        "yearNote": "《史記·秦始皇本紀》十七年（前230）：「內史騰攻韓，得韓王安，盡納其地，以其地為郡，命曰潁川」；《資治通鑑》卷6始皇十七年（前230）同。",
+        "place": "新鄭",
+        "placeNow": "河南省郑州市新郑市",
+        "placeIds": [
+          "xinzheng"
+        ],
+        "belligerents": [
+          "qin",
+          "han-guo"
+        ],
+        "people": [
+          "ying-zheng"
+        ],
+        "result": "内史腾虏韩王安，以韩地为颍川郡，六国第一个出局",
+        "parent": "qin-mie-liuguo",
+        "partOf": [
+          {
+            "id": "qin-mie-liuguo",
+            "note": "秦灭韩是秦灭六国战争中的重要组成战事。",
+            "sources": [
+              {
+                "work": "史记",
+                "part": "卷六·卷006）",
+                "kind": "classic"
+              },
+              {
+                "work": "资治通鉴",
+                "part": "卷六",
+                "kind": "classic"
+              }
+            ]
+          }
+        ],
+        "consequences": [
+          "qin-yitong"
+        ],
+        "dynasties": [
+          "warring-states"
+        ],
+        "desc": "秦将内史腾攻韩，俘韩王安，以其地为颍川郡，韩亡。",
+        "sources": [
+          {
+            "work": "史记",
+            "part": "卷六·卷006）",
+            "kind": "classic"
+          },
+          {
+            "work": "资治通鉴",
+            "part": "卷六",
+            "kind": "classic"
+          }
+        ]
+      }
+    },
+    {
+      "id": "qin-mie-liuguo",
+      "note": "秦灭赵是秦灭六国战争中的重要组成战事。",
+      "sources": [
+        {
+          "work": "史记",
+          "part": "卷六·卷006）",
+          "kind": "classic"
+        },
+        {
+          "work": "资治通鉴",
+          "part": "卷七",
+          "kind": "classic"
+        }
+      ],
+      "event": {
+        "id": "qin-mie-zhao",
+        "name": "秦灭赵",
+        "display": "秦灭赵",
+        "kind": "span",
+        "type": "military",
+        "catalogs": [
+          "military",
+          "history"
+        ],
+        "scale": "campaign",
+        "importance": 2,
+        "year": -229,
+        "yearAccuracy": "exact",
+        "yearNote": "《史記·秦始皇本紀》十八年（前229）：「大興兵攻趙，王翦將上地，下井陘，端和將河內，羌瘣伐趙，端和圍邯鄲城」；《資治通鑑》卷6始皇十八年（前229）条同。主錨取大举攻赵之年。",
+        "endYear": -228,
+        "endYearAccuracy": "exact",
+        "place": "邯鄲",
+        "placeNow": "河北省邯郸市",
+        "placeIds": [
+          "handan"
+        ],
+        "belligerents": [
+          "qin",
+          "zhao"
+        ],
+        "commanders": [
+          {
+            "id": "wang-jian",
+            "side": "qin"
+          }
+        ],
+        "people": [
+          "wang-jian",
+          "ying-zheng"
+        ],
+        "result": "王翦破赵，李牧遭谗被杀，虏赵王迁，公子嘉走代自立",
+        "parent": "qin-mie-liuguo",
+        "partOf": [
+          {
+            "id": "qin-mie-liuguo",
+            "note": "秦灭赵是秦灭六国战争中的重要组成战事。",
+            "sources": [
+              {
+                "work": "史记",
+                "part": "卷六·卷006）",
+                "kind": "classic"
+              },
+              {
+                "work": "资治通鉴",
+                "part": "卷七",
+                "kind": "classic"
+              }
+            ]
+          }
+        ],
+        "consequences": [
+          "jingke-ciqin",
+          "qin-yitong"
+        ],
+        "dynasties": [
+          "warring-states"
+        ],
+        "desc": "秦大举攻赵，用郭开谗言杀李牧；王翦破赵军尽定赵地，虏赵王迁于邯郸；公子嘉走代自立。秦王亲至邯郸坑旧怨。",
+        "sources": [
+          {
+            "work": "史记",
+            "part": "卷六·卷006）",
+            "kind": "classic"
+          },
+          {
+            "work": "资治通鉴",
+            "part": "卷七",
+            "kind": "classic"
+          },
+          {
+            "work": "史记",
+            "part": "卷四十三·卷043）",
+            "kind": "classic"
+          }
+        ],
+        "proseLinks": {
+          "desc": [
+            {
+              "text": "王翦",
+              "personId": "wang-jian"
+            },
+            {
+              "text": "邯郸",
+              "kind": "place",
+              "id": "handan"
+            }
+          ],
+          "result": [
+            {
+              "text": "王翦",
+              "personId": "wang-jian"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "qin-mie-liuguo",
+      "note": "荆轲刺秦王是秦灭六国战争中的重要组成战事。",
+      "sources": [
+        {
+          "work": "史记",
+          "part": "卷八十六·卷086）",
+          "kind": "classic"
+        },
+        {
+          "work": "资治通鉴",
+          "part": "卷七",
+          "kind": "classic"
+        }
+      ],
+      "event": {
+        "id": "jingke-ciqin",
+        "name": "荆轲刺秦王",
+        "display": "荆轲刺秦王",
+        "kind": "point",
+        "type": "political",
+        "catalogs": [
+          "history"
+        ],
+        "importance": 2,
+        "year": -227,
+        "yearAccuracy": "exact",
+        "yearNote": "《史記·秦始皇本紀》二十年（前227）：「燕太子丹患秦兵至國……使荊軻刺秦王。秦王覺之，體解軻以徇，而使王翦、辛勝攻燕」；《資治通鑑》卷7始皇二十年（前227）荊軻至咸陽條；《史記·刺客列傳》叙事最详但无独立纪年——系年依秦纪。",
+        "placeIds": [
+          "xianyang"
+        ],
+        "polity": [
+          "qin"
+        ],
+        "people": [
+          "taizi-dan",
+          "ying-zheng"
+        ],
+        "partOf": [
+          {
+            "id": "qin-mie-liuguo",
+            "note": "荆轲刺秦王是秦灭六国战争中的重要组成战事。",
+            "sources": [
+              {
+                "work": "史记",
+                "part": "卷八十六·卷086）",
+                "kind": "classic"
+              },
+              {
+                "work": "资治通鉴",
+                "part": "卷七",
+                "kind": "classic"
+              }
+            ]
+          }
+        ],
+        "causes": [
+          "qin-mie-zhao"
+        ],
+        "consequences": [
+          "qin-po-yan"
+        ],
+        "dynasties": [
+          "warring-states"
+        ],
+        "desc": "燕太子丹遣荆轲以樊於期首级与督亢地图入献秦王，「图穷匕见」而刺秦王于咸阳殿，不中被杀。秦怒，前226年使王翦破燕拔蓟，燕王喜走辽东。",
+        "sources": [
+          {
+            "work": "史记",
+            "part": "卷八十六·卷086）",
+            "kind": "classic"
+          },
+          {
+            "work": "资治通鉴",
+            "part": "卷七",
+            "kind": "classic"
+          },
+          {
+            "work": "史记",
+            "part": "卷六·卷006）",
+            "kind": "classic"
+          }
+        ],
+        "proseLinks": {
+          "desc": [
+            {
+              "text": "燕太子丹",
+              "personId": "taizi-dan"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "qin-mie-liuguo",
+      "note": "秦破燕拔蓟是秦灭六国战争中的重要组成战事。",
+      "sources": [
+        {
+          "work": "资治通鉴",
+          "part": "卷七",
+          "kind": "classic"
+        },
+        {
+          "work": "史记",
+          "part": "卷六·卷006）",
+          "kind": "classic"
+        }
+      ],
+      "event": {
+        "id": "qin-po-yan",
+        "name": "秦破燕拔蓟",
+        "display": "秦破燕拔蓟",
+        "kind": "point",
+        "type": "military",
+        "catalogs": [
+          "military"
+        ],
+        "scale": "battle",
+        "importance": 1,
+        "year": -226,
+        "yearAccuracy": "exact",
+        "yearNote": "《資治通鑑》卷7始皇二十一年（前226）：「冬，十月，王翦拔薊，燕王及太子率其精兵東保遼東」；《史記·秦始皇本紀》二十一年「遂破燕太子軍，取燕薊城，得太子丹之首」。二十年（前227）先有「戰於易水之西，大破之」（本纪、通鉴同），年份取拔蓟之年。",
+        "place": "薊",
+        "placeNow": "北京市城区西南（蓟城故址一带）",
+        "placeIds": [
+          "beijing"
+        ],
+        "belligerents": [
+          "qin",
+          "yan"
+        ],
+        "commanders": [
+          {
+            "id": "wang-jian",
+            "side": "qin"
+          }
+        ],
+        "people": [
+          "wang-jian",
+          "taizi-dan",
+          "ying-zheng"
+        ],
+        "result": "王翦破燕代联军于易水之西，拔蓟城，燕王喜走辽东",
+        "parent": "qin-mie-liuguo",
+        "partOf": [
+          {
+            "id": "qin-mie-liuguo",
+            "note": "秦破燕拔蓟是秦灭六国战争中的重要组成战事。",
+            "sources": [
+              {
+                "work": "资治通鉴",
+                "part": "卷七",
+                "kind": "classic"
+              },
+              {
+                "work": "史记",
+                "part": "卷六·卷006）",
+                "kind": "classic"
+              }
+            ]
+          }
+        ],
+        "causes": [
+          "jingke-ciqin"
+        ],
+        "consequences": [
+          "qin-mie-yan"
+        ],
+        "dynasties": [
+          "warring-states"
+        ],
+        "desc": "荆轲刺秦后秦军破燕、代联军于易水之西，次年王翦拔蓟，燕王喜东保辽东，太子丹被杀。",
+        "sources": [
+          {
+            "work": "资治通鉴",
+            "part": "卷七",
+            "kind": "classic"
+          },
+          {
+            "work": "史记",
+            "part": "卷六·卷006）",
+            "kind": "classic"
+          }
+        ],
+        "proseLinks": {
+          "desc": [
+            {
+              "text": "王翦",
+              "personId": "wang-jian"
+            },
+            {
+              "text": "太子丹",
+              "personId": "taizi-dan"
+            }
+          ],
+          "result": [
+            {
+              "text": "王翦",
+              "personId": "wang-jian"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "qin-mie-liuguo",
+      "note": "秦灭魏（灌大梁）是秦灭六国战争中的重要组成战事。",
+      "sources": [
+        {
+          "work": "史记",
+          "part": "卷六·卷006）",
+          "kind": "classic"
+        },
+        {
+          "work": "资治通鉴",
+          "part": "卷七",
+          "kind": "classic"
+        }
+      ],
+      "event": {
+        "id": "qin-mie-wei",
+        "name": "秦灭魏（灌大梁）",
+        "display": "秦灭魏",
+        "kind": "point",
+        "type": "military",
+        "catalogs": [
+          "military"
+        ],
+        "scale": "battle",
+        "importance": 1,
+        "year": -225,
+        "yearAccuracy": "exact",
+        "yearNote": "《史記·秦始皇本紀》二十二年（前225）：「王賁攻魏，引河溝灌大梁，大梁城壞，其王請降，盡取其地」；《資治通鑑》卷7始皇二十二年（前225）：「王賁伐魏，引河溝以灌大梁。〔春〕，三月，城壞。魏王假降，殺之，遂滅魏」。",
+        "place": "大梁",
+        "placeNow": "河南省开封市西北（大梁故城）",
+        "placeIds": [
+          "kaifeng"
+        ],
+        "belligerents": [
+          "qin",
+          "wei-zhanguo"
+        ],
+        "people": [
+          "ying-zheng"
+        ],
+        "result": "王贲引河沟灌大梁，三月城坏，魏王假降，魏亡",
+        "parent": "qin-mie-liuguo",
+        "partOf": [
+          {
+            "id": "qin-mie-liuguo",
+            "note": "秦灭魏（灌大梁）是秦灭六国战争中的重要组成战事。",
+            "sources": [
+              {
+                "work": "史记",
+                "part": "卷六·卷006）",
+                "kind": "classic"
+              },
+              {
+                "work": "资治通鉴",
+                "part": "卷七",
+                "kind": "classic"
+              }
+            ]
+          }
+        ],
+        "consequences": [
+          "qin-yitong"
+        ],
+        "dynasties": [
+          "warring-states"
+        ],
+        "desc": "王贲引河沟水灌大梁，三月城坏，魏王假降，魏亡。",
+        "sources": [
+          {
+            "work": "史记",
+            "part": "卷六·卷006）",
+            "kind": "classic"
+          },
+          {
+            "work": "资治通鉴",
+            "part": "卷七",
+            "kind": "classic"
+          }
+        ]
+      }
+    },
+    {
+      "id": "qin-mie-liuguo",
+      "note": "秦灭楚是秦灭六国战争中的重要组成战事。",
+      "sources": [
+        {
+          "work": "资治通鉴",
+          "part": "卷七",
+          "kind": "classic"
+        },
+        {
+          "work": "史记",
+          "part": "卷七十三·卷073）",
+          "kind": "classic"
+        }
+      ],
+      "event": {
+        "id": "qin-mie-chu",
+        "name": "秦灭楚",
+        "display": "秦灭楚",
+        "kind": "span",
+        "type": "military",
+        "catalogs": [
+          "military",
+          "history"
+        ],
+        "scale": "campaign",
+        "importance": 2,
+        "year": -224,
+        "yearAccuracy": "exact",
+        "yearNote": "《資治通鑑》卷7始皇二十三年（前224）：王翦堅壁久之，「大破楚師，至蘄南，殺其將軍項燕」、二十四年（前223）「王翦、蒙武虜楚王負芻」；《史記·白起王翦列傳》「大破荊軍。至蘄南，殺其將軍項燕……歲餘，虜荊王負芻，竟平荊地為郡縣」；《史記·秦始皇本紀》則系「取陳以南至平輿，虜荊王」於二十三年（前224）、「昌平君死，項燕遂自殺」於二十四年（前223），与通鉴差一年。主錨取王翦破楚杀项燕之年前224，虏楚王终楚在前223。前段：李信、蒙（武/恬）二十万伐楚败于前225（通鉴二十二年條「大敗李信，入兩壁，殺七都尉」）。",
+        "endYear": -223,
+        "endYearAccuracy": "exact",
+        "place": "陳—蘄南",
+        "placeNow": "河南省周口市淮阳区（陳）",
+        "placeIds": [
+          "shouchun"
+        ],
+        "belligerents": [
+          "qin",
+          "chu"
+        ],
+        "commanders": [
+          {
+            "id": "wang-jian",
+            "side": "qin"
+          }
+        ],
+        "people": [
+          "wang-jian",
+          "ying-zheng",
+          "changping-jun"
+        ],
+        "result": "王翦率六十万大破楚军、杀项燕，虏楚王负刍，楚亡",
+        "parent": "qin-mie-liuguo",
+        "partOf": [
+          {
+            "id": "qin-mie-liuguo",
+            "note": "秦灭楚是秦灭六国战争中的重要组成战事。",
+            "sources": [
+              {
+                "work": "资治通鉴",
+                "part": "卷七",
+                "kind": "classic"
+              },
+              {
+                "work": "史记",
+                "part": "卷七十三·卷073）",
+                "kind": "classic"
+              }
+            ]
+          }
+        ],
+        "consequences": [
+          "qin-yitong"
+        ],
+        "dynasties": [
+          "warring-states"
+        ],
+        "desc": "李信二十万伐楚先胜后败（前225）；秦王亲请王翦以六十万伐楚，坚壁耗楚，追至蘄南杀项燕，虏楚王负刍，楚亡。",
+        "sources": [
+          {
+            "work": "资治通鉴",
+            "part": "卷七",
+            "kind": "classic"
+          },
+          {
+            "work": "史记",
+            "part": "卷七十三·卷073）",
+            "kind": "classic"
+          },
+          {
+            "work": "史记",
+            "part": "卷六·卷006）",
+            "kind": "classic"
+          }
+        ],
+        "proseLinks": {
+          "desc": [
+            {
+              "text": "王翦",
+              "personId": "wang-jian"
+            }
+          ],
+          "result": [
+            {
+              "text": "王翦",
+              "personId": "wang-jian"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "qin-mie-liuguo",
+      "note": "秦灭燕是秦灭六国战争中的重要组成战事。",
+      "sources": [
+        {
+          "work": "史记",
+          "part": "卷六·卷006）",
+          "kind": "classic"
+        },
+        {
+          "work": "资治通鉴",
+          "part": "卷七",
+          "kind": "classic"
+        }
+      ],
+      "event": {
+        "id": "qin-mie-yan",
+        "name": "秦灭燕",
+        "display": "秦灭燕",
+        "kind": "point",
+        "type": "military",
+        "catalogs": [
+          "military"
+        ],
+        "scale": "battle",
+        "importance": 1,
+        "year": -222,
+        "yearAccuracy": "exact",
+        "yearNote": "《史記·秦始皇本紀》二十五年（前222）：「使王賁將，攻燕遼東，得燕王喜。還攻代，虜代王嘉」；《資治通鑑》卷7始皇二十五年（前222）条同。",
+        "place": "遼東",
+        "placeNow": "辽宁省辽阳市一带（辽东郡治襄平说）",
+        "placeIds": [
+          "daijun"
+        ],
+        "belligerents": [
+          "qin",
+          "yan"
+        ],
+        "people": [
+          "ying-zheng"
+        ],
+        "result": "王贲破辽东虏燕王喜，并代王嘉，燕赵余烬俱灭",
+        "parent": "qin-mie-liuguo",
+        "partOf": [
+          {
+            "id": "qin-mie-liuguo",
+            "note": "秦灭燕是秦灭六国战争中的重要组成战事。",
+            "sources": [
+              {
+                "work": "史记",
+                "part": "卷六·卷006）",
+                "kind": "classic"
+              },
+              {
+                "work": "资治通鉴",
+                "part": "卷七",
+                "kind": "classic"
+              }
+            ]
+          }
+        ],
+        "causes": [
+          "qin-po-yan"
+        ],
+        "consequences": [
+          "qin-yitong"
+        ],
+        "dynasties": [
+          "warring-states"
+        ],
+        "desc": "王贲远征辽东虏燕王喜，还攻代虏代王嘉；同年王翦定荆江南地、降越君置会稽郡。",
+        "sources": [
+          {
+            "work": "史记",
+            "part": "卷六·卷006）",
+            "kind": "classic"
+          },
+          {
+            "work": "资治通鉴",
+            "part": "卷七",
+            "kind": "classic"
+          }
+        ]
+      }
+    },
+    {
+      "id": "qin-mie-liuguo",
+      "note": "秦统一六国是秦灭六国战争中的重要组成战事。",
+      "sources": [
+        {
+          "work": "史记",
+          "part": "卷006 秦始皇本紀",
+          "kind": "classic"
+        },
+        {
+          "work": "资治通鉴",
+          "part": "卷七",
+          "kind": "classic"
+        }
+      ],
+      "event": {
+        "id": "qin-yitong",
+        "name": "秦统一六国",
+        "display": "秦统一六国",
+        "kind": "point",
+        "type": "political",
+        "catalogs": [
+          "history"
+        ],
+        "importance": 3,
+        "year": -221,
+        "yearAccuracy": "exact",
+        "yearNote": "《史記·秦始皇本紀》二十六年（前221）：「齊王建與其相后勝發兵守其西界，不通秦。秦使將軍王賁從燕南攻齊，得齊王建」；《資治通鑑》卷7始皇二十六年（前221）：「王賁自燕南攻齊，卒入臨淄，民莫敢格者……齊王遂降，秦遷之共」。",
+        "placeIds": [
+          "linzi",
+          "xianyang"
+        ],
+        "polity": [
+          "qin"
+        ],
+        "people": [
+          "ying-zheng"
+        ],
+        "partOf": [
+          {
+            "id": "qin-mie-liuguo",
+            "note": "秦统一六国是秦灭六国战争中的重要组成战事。",
+            "sources": [
+              {
+                "work": "史记",
+                "part": "卷006 秦始皇本紀",
+                "kind": "classic"
+              },
+              {
+                "work": "资治通鉴",
+                "part": "卷七",
+                "kind": "classic"
+              }
+            ]
+          }
+        ],
+        "causes": [
+          "zhengguo-qu",
+          "qin-mie-liuguo",
+          "qin-mie-han",
+          "qin-mie-zhao",
+          "qin-mie-wei",
+          "qin-mie-chu",
+          "qin-mie-yan"
+        ],
+        "consequences": [
+          "junxian-zhi",
+          "shihuang-cheng-huangdi",
+          "shutongwen",
+          "mengtian-beiji-xiongnu",
+          "shiqiu-jiabeng"
+        ],
+        "dynasties": [
+          "warring-states",
+          "qin"
+        ],
+        "desc": "前221年王贲自燕南下灭齐，齐王建不战而降，六国尽并于秦。秦王政称「皇帝」，分天下为三十六郡，海内为郡县、书同文、车同轨，战国时代终结。",
+        "sources": [
+          {
+            "work": "史记",
+            "part": "卷006 秦始皇本紀",
+            "kind": "classic"
+          },
+          {
+            "work": "资治通鉴",
+            "part": "卷七",
+            "kind": "classic"
+          }
+        ],
+        "proseLinks": {
+          "desc": [
+            {
+              "text": "秦王政",
+              "personId": "ying-zheng"
+            }
+          ]
+        }
+      }
+    }
+  ],
   "personRecords": [
     {
       "id": "ying-zheng",
