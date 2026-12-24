@@ -55,6 +55,7 @@ experiences:
       - work: 旧唐书
         part: 卷191·列传第一百四十一 僧玄奘
         kind: classic
+    personalActivity: true
   - id: zhenguan-19-gui-chang
     label: 携经六百五十七部归唐
     year: 645
@@ -64,6 +65,7 @@ experiences:
       - work: 旧唐书
         part: 卷191·列传第一百四十一 僧玄奘
         kind: classic
+    personalActivity: true
   - id: yuhua-si-zu
     label: 迁玉华宫译经卒
     year: 661

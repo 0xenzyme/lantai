@@ -93,6 +93,7 @@ experiences:
       - work: 资治通鉴
         part: 卷六十八
         kind: classic
+    personalActivity: true
   - id: jian-dongzheng
     label: 谏阻东征
     year: 221
@@ -106,6 +107,7 @@ experiences:
       - work: 资治通鉴
         part: 卷六十九
         kind: classic
+    personalActivity: true
   - id: zhuge-liang-beifa
     label: 箕谷失利
     yearAccuracy: unknown

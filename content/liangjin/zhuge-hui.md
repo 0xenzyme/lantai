@@ -12,6 +12,9 @@ primary: official
 birthAccuracy: unknown
 death: 345
 deathAccuracy: exact
+activePlaces:
+  - nanjing
+  - shaoxing
 title: 东晋尚书令，中兴三明
 sources:
   - work: 晋书

@@ -16,6 +16,9 @@ birthNote: 《旧五代史》卷128引《游宦纪闻》年谱称咸通十四年
 death: 954
 deathAccuracy: exact
 deathNote: 《旧五代史》卷128记后周显德元年冬卒于洛阳，年八十五；享年与引载873年生不合。
+activePlaces:
+  - luoyang
+  - kaifeng
 title: 历事五代、以诗书题壁著称的洛阳书家
 tags:
   - 五代
@@ -48,6 +51,7 @@ experiences:
       - work: 旧五代史
         part: 卷128·杨凝式
         kind: classic
+    personalActivity: true
   - id: luoyang-yinju
     label: 洛阳退居与寺观题壁
     year: 936
@@ -58,6 +62,7 @@ experiences:
       - work: 旧五代史
         part: 卷128·杨凝式
         kind: classic
+    personalActivity: true
   - id: xian-de-cu
     label: 显德元年卒
     year: 954

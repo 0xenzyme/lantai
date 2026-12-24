@@ -10,9 +10,11 @@ featuredOrder: 60
 members:
   - id: bian-que
     order: 1
+    featured: true
     role: 在虢国辨太子为尸厥，与弟子一同施治
   - id: hua-tuo
     order: 2
+    featured: true
     role: 授吴普五禽戏，临终所托的一卷书却未能传下
   - id: huangfu-mi
     order: 3
@@ -28,6 +30,7 @@ members:
     role: 著《千金方》，在序论中告诫读者不可无故服药
   - id: li-shi-zhen
     order: 7
+    featured: true
     role: 编《本草纲目》，先定药物正名，再记产地与形色
 events:
   - bencao-gangmu
@@ -46,6 +49,22 @@ views:
   - events
   - works
 defaultView: overview
+path:
+  - label: 扁鹊：虢太子的「尸厥」
+    person: bian-que
+    view: members
+  - label: 华佗：教吴普五禽戏，烧掉一卷书
+    person: hua-tuo
+    view: members
+  - label: 葛洪的药方与陶弘景的本草
+    person: ge-hong
+    view: works
+  - label: 孙思邈：《千金方》序论里的话
+    person: sun-si-miao
+    view: works
+  - label: 李建元进呈《本草纲目》
+    event: bencao-gangmu
+    view: events
 sources:
   - work: 史记
     part: 卷一百零五《扁鹊仓公列传》

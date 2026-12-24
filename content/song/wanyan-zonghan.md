@@ -16,6 +16,11 @@ birthNote: 本传载「天会十四年薨，年五十八」，未载生年；熙
 death: 1137
 deathAccuracy: disputed
 deathNote: 《金史·熙宗纪》天会十五年七月辛巳「太保、领三省事、晋国王宗翰薨」，即 1137；《续资治通鉴》卷一百一十八系绍兴七年七月，与纪同。本传则作「天会十四年薨」，当 1136，纪传互异；从纪年取 1137，不标 exact。旧稿 death 1137 标 exact 无 note，与本传十四年之文不合，故改为 disputed 并注明两说。
+activePlaces:
+  - datong
+  - taiyuan
+  - kaifeng
+  - huining
 title: 粘罕，靖康之变的西路主帅
 tags:
   - 金

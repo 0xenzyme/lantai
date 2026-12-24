@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: 228
 deathAccuracy: exact
 deathNote: 本传称太和二年薨，谥壮侯。《明帝纪》同年书「与吴将陆议战于石亭，败绩」后「庚子，大司马曹休薨」。《资治通鉴》太和二年年题西元228年，书九月庚子长平壮侯曹休卒。
+activePlaces:
+  - yecheng
 title: 魏大司马，石亭之败
 tags:
   - 三国
@@ -74,6 +76,7 @@ experiences:
       - work: 资治通鉴
         part: 卷068
         kind: classic
+    personalActivity: true
   - id: caopi-fawu
     label: 洞浦破吕范
     yearAccuracy: unknown

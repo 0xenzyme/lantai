@@ -40,6 +40,7 @@ experiences:
       - work: 清史稿
         part: 卷23·德宗本纪
         kind: classic
+    personalActivity: true
   - id: jiawu-zhanzheng
     label: 甲午开衅
     yearAccuracy: unknown

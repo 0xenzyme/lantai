@@ -111,13 +111,15 @@ test('儒家 Collection 跨专题含朱熹，成员反查和显式关系正确',
     assert.ok(memberIds.includes(id), `rujia-chuancheng 缺少 ${id}`);
   }
   assert.equal(collection.people.length, 30);
-  assert.deepEqual(
-    collection.resolvedRelations.map((relation) => `${relation.source}/${relation.target}`),
-    ['kong-zi/yan-hui', 'kong-zi/zeng-zi'],
-  );
+  const pairs = collection.resolvedRelations.map((relation) => `${relation.source}/${relation.target}`);
+  assert.ok(pairs.length >= 29, `rujia-chuancheng 应引用全部已核验关系，实际 ${pairs.length}`);
+  for (const expected of ['kong-zi/yan-hui', 'kong-zi/zeng-zi', 'cheng-yi/zhu-xi', 'lu-jiuyuan/zhu-xi']) {
+    assert.ok(pairs.includes(expected), `rujia-chuancheng 缺少显式关系 ${expected}`);
+  }
   assert.equal(
-    collection.resolvedRelations.some((relation) => relation.target === 'zhu-xi'),
+    pairs.includes('meng-zi/zhu-xi') || pairs.includes('zhu-xi/meng-zi'),
     false,
+    '不应臆造跨时代无直接交往的关系',
   );
   const zhuXiCollections = read<PersonDetail>('public/data/people/zhu-xi.json').collections;
   for (const id of ['rujia-chuancheng', 'songming-lixue']) {

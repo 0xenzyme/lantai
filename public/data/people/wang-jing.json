@@ -30,7 +30,33 @@
       "lane": "scholar"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "liu-zhuang",
+      "target": "wang-jing",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 69,
+      "notes": [
+        "明帝引见问理水形便，遣与王吴修汴渠筑堤，赐山海经、河渠书、禹贡图（《后汉书》卷76·循吏列传：「永平十二年，議修汴渠，乃引見景，問以理水形便」）"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "fu-gong",
+      "target": "wang-jing",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "王景被辟入司空伏恭府（《后汉书》卷76·循吏列传：「辟司空伏恭府」）"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    }
+  ],
   "events": [],
   "collections": [
     "lidai-zhishui"
@@ -50,7 +76,19 @@
           "part": "循吏列傳",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "伏恭",
+            "personId": "fu-gong"
+          },
+          {
+            "text": "汉明帝",
+            "personId": "liu-zhuang"
+          }
+        ]
+      }
     },
     {
       "id": "wangjing-zhibian",
@@ -103,6 +141,16 @@
       "work": "後漢書",
       "part": "循吏列傳",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "伏恭",
+      "personId": "fu-gong"
+    },
+    {
+      "text": "汉明帝",
+      "personId": "liu-zhuang"
     }
   ],
   "proseLinks": {

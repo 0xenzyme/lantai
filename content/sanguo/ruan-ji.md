@@ -124,6 +124,7 @@ experiences:
       - work: 资治通鉴
         part: 卷七十六·魏纪八
         kind: classic
+    personalActivity: true
   - id: bai-dongping
     label: 拜东平相，旬日而还
     yearAccuracy: unknown

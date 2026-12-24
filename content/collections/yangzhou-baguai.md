@@ -26,6 +26,7 @@ members:
   - id: luo-pin
     order: 4
     role: 金农高足，自号花之寺僧，画鬼趣图
+    featured: true
   - id: huang-shen
     order: 5
     role: 在扬州作工笔人物、粗笔仙佛，写漱石捧砚像

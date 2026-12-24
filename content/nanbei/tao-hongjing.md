@@ -13,8 +13,11 @@ categories:
 primary: daoism
 birth: 456
 birthAccuracy: exact
+birthPlaceId: nanjing
 death: 536
 deathAccuracy: exact
+activePlaces:
+  - nanjing
 title: 山中宰相，本草与炼丹，道教上清派
 tags:
   - 南朝
@@ -46,6 +49,7 @@ experiences:
       - work: 梁书
         part: 陶弘景传
         kind: classic
+    personalActivity: true
   - id: tao-hongjing-liang
     label: 援引图谶赞梁代
     yearAccuracy: unknown

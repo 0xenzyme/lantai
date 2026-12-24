@@ -183,6 +183,42 @@
       "topicIds": [
         "sanguo"
       ]
+    },
+    {
+      "source": "cheng-pu",
+      "target": "zhou-yu",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "与周瑜为左右督破曹公于乌林；普初陵侮瑜，后敬服，称与周公瑾交如饮醇醪（《三国志》卷55·程普传：「與周瑜爲左右督，破曹公於烏林」；卷54·周瑜传注引江表传：「若飲醇醪，不覺自醉」）"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "huang-gai",
+      "target": "zhou-yu",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "随周瑜拒曹公于赤壁，建策火攻（《三国志》卷54·周瑜传：「今寇眾我寡，難與持久」）"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "gan-ning",
+      "target": "zhou-yu",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "周瑜与吕蒙共荐甘宁；宁后随瑜拒破曹公于乌林、攻曹仁于南郡（《三国志》卷55·甘宁传：「後隨周瑜拒破曹公於烏林。攻曹仁於南郡」）"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
     }
   ],
   "events": [
@@ -236,6 +272,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -275,8 +312,16 @@
       "proseLinks": {
         "note": [
           {
+            "text": "程普",
+            "personId": "cheng-pu"
+          },
+          {
             "text": "刘备",
             "personId": "liu-bei"
+          },
+          {
+            "text": "黄盖",
+            "personId": "huang-gai"
           },
           {
             "text": "赤壁",
@@ -302,12 +347,20 @@
       "proseLinks": {
         "note": [
           {
+            "text": "程普",
+            "personId": "cheng-pu"
+          },
+          {
             "text": "曹仁",
             "personId": "cao-ren"
           },
           {
             "text": "吕蒙",
             "personId": "lv-meng"
+          },
+          {
+            "text": "甘宁",
+            "personId": "gan-ning"
           }
         ]
       }
@@ -331,6 +384,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -381,8 +435,20 @@
       "personId": "zhuge-liang"
     },
     {
+      "text": "程普",
+      "personId": "cheng-pu"
+    },
+    {
+      "text": "黄盖",
+      "personId": "huang-gai"
+    },
+    {
       "text": "曹仁",
       "personId": "cao-ren"
+    },
+    {
+      "text": "甘宁",
+      "personId": "gan-ning"
     },
     {
       "text": "吕蒙",

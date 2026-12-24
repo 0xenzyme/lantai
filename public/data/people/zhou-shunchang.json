@@ -48,6 +48,18 @@
       "topicIds": [
         "ming"
       ]
+    },
+    {
+      "source": "wei-dazhong",
+      "target": "zhou-shunchang",
+      "type": "contact",
+      "directed": false,
+      "notes": [
+        "魏大中被逮道经吴门，周顺昌出饯，同卧起三日，并以女许聘其孙（明史卷245·周顺昌传：「順昌出餞，與同臥起者三日，許以女聘大中孫」）"
+      ],
+      "topicIds": [
+        "ming"
+      ]
     }
   ],
   "events": [],
@@ -88,7 +100,8 @@
           "part": "卷22·熹宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "zhaoyu-yuhai",
@@ -121,6 +134,10 @@
     {
       "text": "魏忠贤",
       "personId": "wei-zhongxian"
+    },
+    {
+      "text": "魏大中",
+      "personId": "wei-dazhong"
     }
   ],
   "proseLinks": {

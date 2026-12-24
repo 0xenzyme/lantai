@@ -12,9 +12,13 @@ primary: literature
 birth: 481
 birthAccuracy: approx
 birthNote: 大同五年卒，年五十九，上推生年。
+birthPlaceId: xuzhou
 death: 539
 deathAccuracy: exact
 deathNote: 「大同五年，卒官，時年五十九」（梁书·刘孝绰传）。
+activePlaces:
+  - nanjing
+  - shaoxing
 title: 彭城才子，辞藻为后进所宗，昭明太子深相礼重
 tags:
   - 南北朝
@@ -70,6 +74,17 @@ experiences:
       - work: 梁书
         part: 刘孝绰传
         kind: classic
+  - id: liu-xiaochuo-zhuozuo
+    label: 起家著作佐郎，赋《归沐诗》赠任昉
+    year: 502
+    yearAccuracy: approx
+    yearNote: 本传记「天监初，起家著作佐郎」，取天监元年（502）为约年，非明文纪年。
+    note: 天监初起家著作佐郎，作《归沐诗》赠任昉，任昉有答章。
+    sources:
+      - work: 梁书
+        part: 卷33·刘孝绰传
+        kind: classic
+    personalActivity: true
 ---
 
 刘孝绰字孝绰，彭城人，本名冉。祖勔为宋司空，父绘齐掌诏诰。幼而聪敏，七岁能属文；舅中书郎王融深赏异之，常与同载适亲友，号曰神童，融每言「天下文章，若无我当归阿士」。天监初起家著作佐郎，为《归沐诗》赠任昉，名流相称；范云年长于绘，其子孝才与孝绰并十四五，云遇孝绰便申伯季，命孝才拜之。

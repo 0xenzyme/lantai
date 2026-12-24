@@ -35,7 +35,72 @@
       "lane": "chancellor"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "yang-rui",
+      "target": "zhang-zhidong",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "督学张之洞奇其才招入幕，督两广时从赴粤，二十四年荐应经济特科（卷464·杨锐传：「督學張之洞奇其才，招入幕」）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "guang-xu",
+      "target": "yang-rui",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 1898,
+      "notes": [
+        "召见面陈兴学练兵为救亡策；光绪帝下手诏密谕与刘光第、谭嗣同、林旭详悉筹议（卷464·杨锐传：「銳面陳興學、練兵為救亡策，稱旨」）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "liu-guangdi",
+      "target": "yang-rui",
+      "type": "contact",
+      "directed": false,
+      "since": 1898,
+      "notes": [
+        "刘光第独与杨锐善，同参新政；临刑杨锐呼其跪遵旨（卷464·刘光第传：「獨與楊銳善」）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "tan-sitong",
+      "target": "yang-rui",
+      "type": "peer",
+      "directed": false,
+      "since": 1898,
+      "notes": [
+        "与刘光第、谭嗣同、林旭并加四品卿，充军机章京参新政（卷464·杨锐传：「與劉光第、譚嗣同、林旭並加四品卿，充軍機章京，參新政」）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "lin-xu",
+      "target": "yang-rui",
+      "type": "peer",
+      "directed": false,
+      "since": 1898,
+      "notes": [
+        "与刘光第、谭嗣同、林旭并加四品卿，充军机章京参新政（卷464·杨锐传：「與劉光第、譚嗣同、林旭並加四品卿，充軍機章京，參新政」）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    }
+  ],
   "events": [],
   "collections": [
     "wuxu-bianfa"
@@ -53,6 +118,24 @@
       "work": "清史稿",
       "part": "卷24·德宗本紀二",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "张之洞",
+      "personId": "zhang-zhidong"
+    },
+    {
+      "text": "刘光第",
+      "personId": "liu-guangdi"
+    },
+    {
+      "text": "谭嗣同",
+      "personId": "tan-sitong"
+    },
+    {
+      "text": "林旭",
+      "personId": "lin-xu"
     }
   ]
 }

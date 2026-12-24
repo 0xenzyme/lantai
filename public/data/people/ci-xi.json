@@ -119,6 +119,32 @@
       "topicIds": [
         "qing"
       ]
+    },
+    {
+      "source": "ci-xi",
+      "target": "yang-shenxiu",
+      "type": "rival",
+      "directed": false,
+      "since": 1898,
+      "notes": [
+        "戊戌政变举朝惴惴，独杨深秀抗疏请太后归政，被逮弃市（卷464·杨深秀传：「獨深秀抗疏請太后歸政」）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "ci-xi",
+      "target": "kang-guangren",
+      "type": "rival",
+      "directed": false,
+      "since": 1898,
+      "notes": [
+        "戊戌政变康有为走免，其弟广仁被逮，与杨锐等俱处斩（卷24·德宗本纪：「康廣仁俱處斬」）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
     }
   ],
   "events": [
@@ -216,6 +242,10 @@
           {
             "text": "康有为",
             "personId": "kang-youwei"
+          },
+          {
+            "text": "杨深秀",
+            "personId": "yang-shenxiu"
           },
           {
             "text": "谭嗣同",

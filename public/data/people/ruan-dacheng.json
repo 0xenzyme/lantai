@@ -103,6 +103,30 @@
       "topicIds": [
         "ming"
       ]
+    },
+    {
+      "source": "ruan-dacheng",
+      "target": "wei-dazhong",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "阮大铖与左光斗、魏大中有隙，与章允儒定计，嘱傅櫆劾大中（明史卷244·魏大中传：「阮大铖与光斗、大中有隙」）"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "ruan-dacheng",
+      "target": "zhao-nanxing",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "吏科都给事中缺，赵南星、高攀龙、杨涟以阮大铖轻躁不可任，欲用魏大中；大铖由是恨之（明史卷308·阮大铖传：「趙南星、高攀龍、楊漣等以察典近，大鋮輕躁不可任，欲用魏大中」）"
+      ],
+      "topicIds": [
+        "ming"
+      ]
     }
   ],
   "events": [],
@@ -150,6 +174,10 @@
       ],
       "proseLinks": {
         "note": [
+          {
+            "text": "魏大中",
+            "personId": "wei-dazhong"
+          },
           {
             "text": "魏忠贤",
             "personId": "wei-zhongxian"
@@ -247,6 +275,14 @@
     {
       "text": "马士英",
       "personId": "ma-shiying"
+    },
+    {
+      "text": "赵南星",
+      "personId": "zhao-nanxing"
+    },
+    {
+      "text": "魏大中",
+      "personId": "wei-dazhong"
     },
     {
       "text": "魏忠贤",

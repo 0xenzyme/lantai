@@ -11,6 +11,8 @@ categories:
 birthAccuracy: unknown
 death: -295
 deathAccuracy: exact
+activePlaces:
+  - handan
 title: 赵王，胡服骑射
 tags:
   - 赵国
@@ -53,6 +55,7 @@ experiences:
       - work: 资治通鉴
         part: 卷三
         kind: classic
+    personalActivity: true
   - id: chuanwei-zhaohe
     label: 传位少子何，自号主父
     year: -299
@@ -66,6 +69,7 @@ experiences:
       - work: 资治通鉴
         part: 卷三
         kind: classic
+    personalActivity: true
   - id: zhao-mie-zhongshan
     label: 赵灭中山
     yearAccuracy: unknown

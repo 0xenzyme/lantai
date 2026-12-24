@@ -12,9 +12,13 @@ primary: official
 birth: 156
 birthAccuracy: approx
 birthNote: 本传只记「年八十一，嘉禾五年卒」，《资治通鉴》系青龙四年三月。生年按虚岁上推，非独立纪年。
+birthPlaceId: xuzhou
 death: 236
 deathAccuracy: exact
 deathNote: 吴主传嘉禾五年春铸大钱，卒事紧接二月「武昌言甘露降于礼宾殿」；《资治通鉴》作青龙四年三月吴张昭卒，年八十一。
+activePlaces:
+  - suzhou
+  - nanjing
 title: 辅吴将军，班亚三司
 tags:
   - 三国

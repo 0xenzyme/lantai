@@ -14,6 +14,8 @@ birthNote: 《宋史》卷436载郑樵卒时年五十九，未记生年；1104�
 death: 1162
 deathAccuracy: exact
 deathNote: 《宋史》卷436载高宗幸建康、郑樵进《通志》后会病卒；卷032《高宗纪》将高宗至建康系于绍兴三十二年（1162）（raw/宋/宋史/卷032.md:42–43），据此定卒年为1162。
+activePlaces:
+  - hangzhou
 title: 夹漈先生，《通志》二十略
 tags:
   - 宋

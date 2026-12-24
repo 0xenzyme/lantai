@@ -50,7 +50,7 @@ test('M5 真实 Collection 开放六个视图并保留显式关系', () => {
     'works',
   ]);
   assert.equal(realCollection.listType, 'curated');
-  assert.equal(realCollection.resolvedRelations.length, 2);
+  assert.ok(realCollection.resolvedRelations.length >= 29);
   assert.equal(realCollection.eventRecords.length, 3);
   assert.equal(realCollection.defaultView, 'overview');
   // 朱熹、孟子均只保留有写明出处的作品；孔子只收《史记·孔子世家》明记的《春秋》；
@@ -132,7 +132,7 @@ test('M5 跨时代范围覆盖朱熹并保留未知、BCE 和日期精度', () =
     realCollection.members.map(({ id }) => id),
   );
   assert.deepEqual(topic.meta.range, [-621, 1847]);
-  assert.equal(topic.relations.length, 2);
+  assert.equal(topic.relations.length, realCollection.resolvedRelations.length);
   assert.equal(timelineMembers(realCollection).dated.length + timelineMembers(realCollection).undated.length, 30);
   const html = renderCollectionDetail(realCollection, library, resolveCollectionView(realCollection, '?tab=timeline'));
   assert.match(html, /前 551（异说）/);
@@ -211,43 +211,37 @@ test('M5 tab/defaultView/member 由 Collection 契约驱动，非法参数明确
 });
 
 test('M5 关系图包含孤立成员但不生成额外关系；几条关系默认用列表读，关系多才先看图', () => {
-  const state = resolveCollectionView(realCollection, '?tab=relations&member=meng-zi', 'list');
-  const html = renderCollectionDetail(realCollection, library, state);
-  assert.equal((html.match(/class="lt-relation-node[ "]/g) ?? []).length, realCollection.members.length);
+  const sparseCollection: CollectionDetail = {
+    ...realCollection,
+    resolvedRelations: realCollection.resolvedRelations.filter(
+      (r) => r.source === 'kong-zi' && (r.target === 'yan-hui' || r.target === 'zeng-zi'),
+    ),
+  };
+  const state = resolveCollectionView(sparseCollection, '?tab=relations&member=meng-zi', 'list');
+  const html = renderCollectionDetail(sparseCollection, library, state);
+  assert.equal((html.match(/class="lt-relation-node[ "]/g) ?? []).length, sparseCollection.members.length);
   assert.equal((html.match(/class="lt-relation-edge[ "]/g) ?? []).length, 2);
   assert.match(html, /当前成员：<strong>孟子<\/strong>/);
   assert.match(html, /该成员没有系列内直接关系/);
   assert.match(html, /lt-relation-graph-container" hidden/);
   assert.doesNotMatch(html, /孟子 → 朱熹|朱熹 → 孟子/);
   // 与列传页同一口径：关系不多时宽屏也先用列表读；地址里写明了呈现方式就照地址，窄屏一律先读列表。
-  const dense: CollectionDetail = {
-    ...realCollection,
-    resolvedRelations: [
-      ...realCollection.resolvedRelations,
-      ...['yan-hui', 'zeng-zi', 'meng-zi', 'zhu-xi'].flatMap((target) =>
-        (['kin', 'peer', 'contact'] as const).map((type) => ({
-          source: 'kong-zi',
-          target,
-          type,
-          directed: type === 'kin',
-          notes: [],
-          topicIds: [],
-        })),
-      ),
-    ],
-  };
-  assert.ok(dense.resolvedRelations.length > SPARSE_RELATIONS);
-  assert.equal(resolveCollectionView(dense, '?tab=relations').relationMode, 'graph');
-  assert.equal(resolveCollectionView(dense, '?tab=relations', 'list').relationMode, 'list');
-  assert.equal(resolveCollectionView(dense, '?tab=relations&relation=list').relationMode, 'list');
-  assert.equal(resolveCollectionView(realCollection, '?tab=relations&relation=graph').relationMode, 'graph');
+  assert.equal(resolveCollectionView(sparseCollection, '?tab=relations').relationMode, 'list');
+  assert.equal(resolveCollectionView(sparseCollection, '?tab=relations&relation=graph').relationMode, 'graph');
+  assert.ok(realCollection.resolvedRelations.length > SPARSE_RELATIONS);
+  assert.equal(resolveCollectionView(realCollection, '?tab=relations').relationMode, 'graph');
+  assert.equal(resolveCollectionView(realCollection, '?tab=relations', 'list').relationMode, 'list');
+  assert.equal(resolveCollectionView(realCollection, '?tab=relations&relation=list').relationMode, 'list');
 });
 
 test('M5 关系图与列传页同一种画法：圆点加姓名、连线按类型着色、图下读注记', () => {
+  const baseTwo = realCollection.resolvedRelations.filter(
+    (r) => r.source === 'kong-zi' && (r.target === 'yan-hui' || r.target === 'zeng-zi'),
+  );
   const dense: CollectionDetail = {
     ...realCollection,
     resolvedRelations: [
-      ...realCollection.resolvedRelations,
+      ...baseTwo,
       ...['yan-hui', 'zeng-zi', 'meng-zi', 'zhu-xi'].flatMap((target) =>
         (['kin', 'peer', 'contact'] as const).map((type) => ({
           source: 'kong-zi',
@@ -447,7 +441,7 @@ test('名单与异说按出处分区；关联人物可从路径进入关系图�
   assert.deepEqual(resolveCollectionView(fixture, query).invalid, []);
   const graph = render(query);
   assert.equal((graph.match(/class="lt-relation-node[ "]/g) ?? []).length, memberCount + 1);
-  assert.equal((graph.match(/class="lt-relation-edge[ "]/g) ?? []).length, 3);
+  assert.equal((graph.match(/class="lt-relation-edge[ "]/g) ?? []).length, fixture.resolvedRelations.length);
   assert.match(graph, /data-member-id="guide" data-person-role="related"/);
   assert.match(graph, /data-collection-member-filter="guide"[^>]*aria-pressed="true"/);
   assert.equal((graph.match(/<li data-relation-source=/g) ?? []).length, 1);

@@ -12,6 +12,7 @@ categories:
 primary: poetry
 birthAccuracy: unknown
 birthNote: 《后汉书·列女传》没有记载蔡琰生年或出嫁年龄。
+birthPlaceId: kaifeng
 deathAccuracy: unknown
 deathNote: 本传止于追述乱离所作的两章诗，不载卒年或享年。
 title: 追写乱离与别子之痛的诗人

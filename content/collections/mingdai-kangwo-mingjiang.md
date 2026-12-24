@@ -17,15 +17,18 @@ members:
   - id: hu-zongxian
     order: 3
     role: 总督东南军务，梁庄破徐海、诱执汪直，调遣俞大猷、戚继光抗倭
+    featured: true
   - id: yu-dayou
     order: 4
     role: 历任浙、闽总兵，王江泾、舟山破倭，平海卫之战领右军会击收复兴化
+    featured: true
   - id: tan-lun
     order: 5
     role: 巡抚福建，平海卫之战统一调度三路兵马收复兴化
   - id: qi-jiguang
     order: 6
     role: 在浙江募兵训练，率浙兵入闽，平海卫之战领中军先攻
+    featured: true
   - id: liu-xian
     order: 7
     role: 镇守江浙与广东，援闽会击平海卫，领左军助攻收复兴化
@@ -45,6 +48,24 @@ relations:
   - source: tan-lun
     target: yu-dayou
     type: ruler-subject
+  - source: tan-lun
+    target: yu-dayou
+    type: peer
+  - source: liu-xian
+    target: yu-dayou
+    type: peer
+  - source: liu-xian
+    target: tan-lun
+    type: peer
+  - source: liu-xian
+    target: qi-jiguang
+    type: peer
+  - source: yu-dayou
+    target: zhang-jing
+    type: peer
+  - source: hu-zongxian
+    target: zhang-jing
+    type: rival
 events:
   - wanli-chaoxian
 dynasties:

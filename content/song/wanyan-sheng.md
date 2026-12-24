@@ -13,6 +13,8 @@ birth: 1075
 birthAccuracy: exact
 death: 1135
 deathAccuracy: exact
+activePlaces:
+  - huining
 title: 金太宗，灭辽破汴
 sources:
   - work: 金史

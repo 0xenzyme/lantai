@@ -22,6 +22,12 @@
     "wu"
   ],
   "gender": "male",
+  "birthPlaceId": "yangzhou",
+  "activePlaces": [
+    "guangzhou",
+    "wuchang",
+    "changsha"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -235,8 +241,7 @@
           {
             "text": "武昌",
             "kind": "place",
-            "id": "wuchang",
-            "occurrence": 1
+            "id": "wuchang"
           }
         ]
       }
@@ -358,10 +363,19 @@
   "proseLinks": {
     "bio": [
       {
+        "text": "长沙",
+        "kind": "place",
+        "id": "changsha"
+      },
+      {
+        "text": "广州",
+        "kind": "place",
+        "id": "guangzhou"
+      },
+      {
         "text": "武昌",
         "kind": "place",
-        "id": "wuchang",
-        "occurrence": 1
+        "id": "wuchang"
       }
     ]
   }

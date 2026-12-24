@@ -14,6 +14,8 @@ birthAccuracy: approx
 birthNote: 旧唐书本传与宪宗纪记元和六年七月卒、年七十二。原典不载生年，按虚岁由811倒推为740。本传又云天宝末年十五，与此相差约一至二年，年份仍保留，只降为约略。
 death: 811
 deathAccuracy: exact
+activePlaces:
+  - changan
 title: 德宗朝宰相，掌贡三岁，元和六年七月卒
 tags:
   - 唐

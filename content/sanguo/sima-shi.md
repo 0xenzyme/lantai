@@ -16,6 +16,8 @@ birthAccuracy: approx
 birthNote: 本传仅云正元二年闰月辛亥崩于许昌，时年四十八，未明载生年。按虚岁据卒年上推为208年。
 death: 255
 deathAccuracy: exact
+activePlaces:
+  - luoyang
 title: 魏大将军，废曹芳、平毌丘俭
 tags:
   - 三国

@@ -135,6 +135,7 @@
     {
       "id": "ouyang-xun",
       "order": 1,
+      "featured": true,
       "role": "驻足三日细看索靖碑，所写尺牍也被人用作范本"
     },
     {
@@ -165,16 +166,36 @@
     {
       "id": "yan-zhen-qing",
       "order": 7,
+      "featured": true,
       "role": "受笔法于张旭，书写元德秀墓碑，碑成后人争相临摹"
     },
     {
       "id": "liu-gong-quan",
       "order": 8,
+      "featured": true,
       "role": "书西明寺《金刚经碑》，兼取欧阳询、虞世南、褚遂良等人的笔法"
     }
   ],
+  "relations": [
+    {
+      "source": "liu-gong-quan",
+      "target": "yan-zhen-qing",
+      "type": "peer"
+    },
+    {
+      "source": "he-zhizhang",
+      "target": "zhang-xu-tang",
+      "type": "contact"
+    },
+    {
+      "source": "zhang-xu-tang",
+      "target": "yan-zhen-qing",
+      "type": "mentor"
+    }
+  ],
   "events": [
-    "yiwen-leiju"
+    "yiwen-leiju",
+    "fei-wang-li-wu"
   ],
   "dynasties": [
     "tang"
@@ -187,6 +208,38 @@
     "works"
   ],
   "defaultView": "overview",
+  "path": [
+    {
+      "label": "欧阳询：在索靖碑旁住了三天",
+      "person": "ouyang-xun",
+      "view": "works"
+    },
+    {
+      "label": "《艺文类聚》修成进呈",
+      "event": "yiwen-leiju",
+      "view": "events"
+    },
+    {
+      "label": "虞世南与褚遂良：品评欧阳询的用笔",
+      "person": "yu-shi-nan",
+      "view": "members"
+    },
+    {
+      "label": "废王立武：褚遂良与顾命大臣的失势",
+      "event": "fei-wang-li-wu",
+      "view": "events"
+    },
+    {
+      "label": "颜真卿：受笔法于张旭",
+      "person": "yan-zhen-qing",
+      "view": "works"
+    },
+    {
+      "label": "柳公权：一碑之中见几家笔法",
+      "person": "liu-gong-quan",
+      "view": "works"
+    }
+  ],
   "sources": [
     {
       "work": "新唐书",
@@ -306,6 +359,11 @@
         "tang"
       ],
       "gender": "male",
+      "activePlaces": [
+        "changan",
+        "changsha",
+        "guilin"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -377,6 +435,20 @@
         "changan"
       ],
       "lane": "",
+      "bioLinks": [
+        {
+          "text": "魏征",
+          "personId": "wei-zheng"
+        },
+        {
+          "text": "太平公主",
+          "personId": "tai-ping-gong-zhu"
+        },
+        {
+          "text": "唐玄宗",
+          "personId": "li-long-ji"
+        }
+      ],
       "aliases": [
         "薛嗣通",
         "嗣通"
@@ -414,6 +486,20 @@
         "shaoxing"
       ],
       "lane": "",
+      "bioLinks": [
+        {
+          "text": "张说",
+          "personId": "zhang-shuo"
+        },
+        {
+          "text": "张旭",
+          "personId": "zhang-xu-tang"
+        },
+        {
+          "text": "李白",
+          "personId": "li-bai"
+        }
+      ],
       "proseLinks": {
         "bio": [
           {
@@ -455,6 +541,12 @@
         "changan"
       ],
       "lane": "",
+      "bioLinks": [
+        {
+          "text": "颜真卿",
+          "personId": "yan-zhen-qing"
+        }
+      ],
       "proseLinks": {
         "bio": [
           {
@@ -543,6 +635,9 @@
         "tang"
       ],
       "gender": "male",
+      "activePlaces": [
+        "changan"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -557,8 +652,103 @@
       ]
     }
   ],
-  "resolvedRelations": [],
+  "resolvedRelations": [
+    {
+      "source": "liu-gong-quan",
+      "target": "yan-zhen-qing",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "颜筋柳骨，并称楷书极则"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    },
+    {
+      "source": "he-zhizhang",
+      "target": "zhang-xu-tang",
+      "type": "contact",
+      "directed": false,
+      "notes": [
+        "吴郡张旭与贺知章相善，善草书而好酒（《旧唐书》卷190中·贺知章传附张旭：「時有吳郡張旭，亦與知章相善」）"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    },
+    {
+      "source": "zhang-xu-tang",
+      "target": "yan-zhen-qing",
+      "type": "mentor",
+      "directed": true,
+      "notes": [
+        "新唐书称张旭传其笔法者惟崔邈、颜真卿（新唐书卷202·李白传附张旭：「傳其法，惟崔邈、顏真卿云」）"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    }
+  ],
   "eventRecords": [
+    {
+      "id": "fei-wang-li-wu",
+      "name": "废王立武",
+      "display": "废王立武",
+      "kind": "point",
+      "type": "political",
+      "catalogs": [
+        "history"
+      ],
+      "importance": 2,
+      "year": 655,
+      "yearAccuracy": "exact",
+      "placeIds": [
+        "changan"
+      ],
+      "polity": [
+        "tang"
+      ],
+      "people": [
+        "li-zhi",
+        "wu-zetian",
+        "zhangsun-wu-ji"
+      ],
+      "result": "武昭仪立为皇后，长孙无忌等顾命大臣失势",
+      "consequences": [
+        "wuzhou-jianli"
+      ],
+      "dynasties": [
+        "tang"
+      ],
+      "desc": "永徽六年（655）高宗废王皇后，立武昭仪为皇后。武后入主中宫后清除长孙无忌、褚遂良等顾命大臣，关陇元老重臣失势，高宗朝权力结构重组。册立本身是后宫名分之争，实际后果是相权重构，为武后临朝称帝铺路。",
+      "sources": [
+        {
+          "work": "旧唐书",
+          "part": "高宗本纪、后妃传、长孙无忌传",
+          "kind": "classic"
+        },
+        {
+          "work": "资治通鉴",
+          "part": "卷二百",
+          "kind": "classic"
+        }
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "长孙无忌",
+            "personId": "zhangsun-wu-ji"
+          }
+        ],
+        "result": [
+          {
+            "text": "长孙无忌",
+            "personId": "zhangsun-wu-ji"
+          }
+        ]
+      }
+    },
     {
       "id": "yiwen-leiju",
       "name": "《艺文类聚》修成进呈",

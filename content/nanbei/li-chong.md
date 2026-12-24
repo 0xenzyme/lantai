@@ -15,6 +15,9 @@ birthNote: 据《李冲传》太和二十二年卒时年四十九上推。
 death: 498
 deathAccuracy: exact
 deathNote: 「旬有餘日而卒，時年四十九。高祖為舉哀於懸瓠」（魏书·李冲传），承太和二十二年南征纪传系年。
+activePlaces:
+  - luoyang
+  - datong
 title: 孝文改制股肱，佐定迁都之议，忧恚而卒于悬瓠
 tags:
   - 南北朝

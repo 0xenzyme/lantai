@@ -14,6 +14,9 @@ birthNote: 本传不载生年；前280年沿用旧稿推定，只作约数。
 death: -233
 deathAccuracy: exact
 deathNote: 《資治通鑑》始皇帝十四年（前233年）记韩非使秦并死于狱中；《史記·老子韓非列傳》叙其受害过程。
+activePlaces:
+  - xinzheng
+  - xianyang
 title: 韩国公子，刑名法术著述者
 tags:
   - 法术势

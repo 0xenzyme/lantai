@@ -12,8 +12,13 @@ categories:
 primary: monarch
 birth: 892
 birthAccuracy: exact
+birthPlaceId: taiyuan
 death: 942
 deathAccuracy: exact
+activePlaces:
+  - taiyuan
+  - kaifeng
+  - luoyang
 title: 后晋高祖，起兵太原而建晋
 tags:
   - 五代

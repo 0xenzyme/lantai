@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -265
 deathAccuracy: exact
 deathNote: 《史记·秦本纪》记昭襄王四十二年十月宣太后薨；昭襄王四十二年为前265年。
+activePlaces:
+  - xianyang
 title: 秦昭襄王母，曾自治国政
 aliases:
   - 宣太后
@@ -83,6 +85,7 @@ experiences:
       - work: 資治通鑑
         part: 卷005
         kind: classic
+    personalActivity: true
   - id: xuan-taihou-death
     label: 昭襄王四十二年十月薨
     year: -265

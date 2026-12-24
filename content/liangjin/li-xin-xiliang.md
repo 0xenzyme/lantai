@@ -12,6 +12,8 @@ primary: monarch
 birthAccuracy: unknown
 death: 420
 deathAccuracy: exact
+activePlaces:
+  - jiuquan
 title: 西凉嗣主，败于蓼泉
 sources:
   - work: 晋书

@@ -12,8 +12,11 @@ categories:
 birth: 297
 birthAccuracy: approx
 birthNote: 咸和三年（328）忧崩，年三十二，虚岁上推生年。
+birthPlaceId: yanling
 death: 328
 deathAccuracy: exact
+activePlaces:
+  - nanjing
 title: 明穆皇后，苏峻之乱中忧崩的临朝太后
 tags:
   - 晋

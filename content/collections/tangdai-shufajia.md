@@ -10,6 +10,7 @@ featuredOrder: 67
 members:
   - id: ouyang-xun
     order: 1
+    featured: true
     role: 驻足三日细看索靖碑，所写尺牍也被人用作范本
   - id: yu-shi-nan
     order: 2
@@ -28,12 +29,25 @@ members:
     role: 盛唐草书名家，世称「张颠」，文宗诏列「三绝」，传法颜真卿
   - id: yan-zhen-qing
     order: 7
+    featured: true
     role: 受笔法于张旭，书写元德秀墓碑，碑成后人争相临摹
   - id: liu-gong-quan
     order: 8
+    featured: true
     role: 书西明寺《金刚经碑》，兼取欧阳询、虞世南、褚遂良等人的笔法
+relations:
+  - source: liu-gong-quan
+    target: yan-zhen-qing
+    type: peer
+  - source: he-zhizhang
+    target: zhang-xu-tang
+    type: contact
+  - source: zhang-xu-tang
+    target: yan-zhen-qing
+    type: mentor
 events:
   - yiwen-leiju
+  - fei-wang-li-wu
 dynasties:
   - tang
 views:
@@ -43,6 +57,25 @@ views:
   - events
   - works
 defaultView: overview
+path:
+  - label: 欧阳询：在索靖碑旁住了三天
+    person: ouyang-xun
+    view: works
+  - label: 《艺文类聚》修成进呈
+    event: yiwen-leiju
+    view: events
+  - label: 虞世南与褚遂良：品评欧阳询的用笔
+    person: yu-shi-nan
+    view: members
+  - label: 废王立武：褚遂良与顾命大臣的失势
+    event: fei-wang-li-wu
+    view: events
+  - label: 颜真卿：受笔法于张旭
+    person: yan-zhen-qing
+    view: works
+  - label: 柳公权：一碑之中见几家笔法
+    person: liu-gong-quan
+    view: works
 sources:
   - work: 新唐书
     part: 卷九十八《薛收传》附薛稷、卷一百九十六《隐逸·贺知章传》、卷一百九十八《儒学上》欧阳询、卷二百零二《文艺中·李白传》附张旭

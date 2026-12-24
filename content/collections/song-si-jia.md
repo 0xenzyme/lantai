@@ -17,9 +17,11 @@ featuredOrder: 11
 members:
   - id: su-shi
     order: 1
+    featured: true
     role: 「苏黄米蔡」中的苏，黄庭坚曾游其门下
   - id: huang-tingjian
     order: 2
+    featured: true
     role: 善行书、草书，楷书也自成一家
   - id: mi-fu
     order: 3
@@ -37,6 +39,9 @@ relations:
   - source: su-shi
     target: huang-tingjian
     type: mentor
+  - source: mi-fu
+    target: su-shi
+    type: peer
 dynasties:
   - song
 views:

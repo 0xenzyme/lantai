@@ -79,6 +79,7 @@ experiences:
       - work: 史記
         part: 孫子吳起列傳
         kind: classic
+    personalActivity: true
   - id: wuqi-death
     label: 悼王卒后遭宗室攻杀
     year: -381

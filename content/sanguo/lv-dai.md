@@ -13,8 +13,13 @@ primary: general
 birth: 161
 birthAccuracy: approx
 birthNote: 传云卒时年九十六，据卒年上推。卒年减岁数加 1。
+birthPlaceId: yangzhou
 death: 256
 deathAccuracy: exact
+activePlaces:
+  - guangzhou
+  - wuchang
+  - changsha
 title: 吴大司马，年九十六而卒
 tags:
   - 三国

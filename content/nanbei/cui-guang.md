@@ -14,6 +14,9 @@ birthAccuracy: approx
 birthNote: 生年无史料直书，由卒年与享年虚岁上推。据「四年十月…至第而薨，年七十三」raw/北朝/魏書/卷67.md:58
 death: 523
 deathAccuracy: exact
+activePlaces:
+  - datong
+  - luoyang
 title: 北魏史学家，历事五朝
 tags:
   - 南北朝

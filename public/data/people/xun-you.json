@@ -100,12 +100,23 @@
   "events": [
     {
       "id": "caocao-jianweiguo",
+      "activityDate": {
+        "year": 213,
+        "yearAccuracy": "exact",
+        "yearNote": "三国志·武帝纪系建安十八年（213）五月丙申策命魏公、冀州十郡、九锡、秋七月始建魏社稷宗庙；建安二十一年（216）夏五月进公爵为魏王。两步合为一条：起于魏公建国之 213 年，止于进爵魏王之 216 年。",
+        "endYear": 216,
+        "endYearAccuracy": "exact"
+      },
       "roles": [
         "person"
       ]
     },
     {
       "id": "guandu-zhizhan",
+      "activityDate": {
+        "year": 200,
+        "yearAccuracy": "exact"
+      },
       "roles": [
         "commander"
       ]
@@ -153,6 +164,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -183,7 +195,8 @@
           "part": "魏书·荀彧荀攸贾诩传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "jianan19-dao",

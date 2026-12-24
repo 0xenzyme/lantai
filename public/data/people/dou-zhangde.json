@@ -22,6 +22,9 @@
     "han"
   ],
   "gender": "female",
+  "activePlaces": [
+    "luoyang"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -167,6 +170,7 @@
   ],
   "events": [],
   "collections": [
+    "fufeng-mashi",
     "fufeng-doushi"
   ],
   "aliases": [
@@ -328,6 +332,11 @@
     }
   ],
   "familyLinks": [
+    {
+      "collectionId": "fufeng-mashi",
+      "kind": "related",
+      "role": "姻亲：汉章帝皇后，入宫时见于长乐宫"
+    },
     {
       "collectionId": "fufeng-doushi",
       "kind": "member"

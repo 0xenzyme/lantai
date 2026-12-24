@@ -10,8 +10,12 @@ categories:
   - literature
 primary: literature
 birthAccuracy: unknown
+birthPlaceId: jiangling
 deathAccuracy: unknown
 deathNote: 《明史》卷288记天启四年进南京吏部郎中，“卒于官”，未明言卒于同年。1624年是本传可系年的任职记录，不能据以确定卒年。
+activePlaces:
+  - nanjing
+  - huizhou
 title: 三袁之幼，珂雪斋主人，豪迈足迹半天下
 tags:
   - 明

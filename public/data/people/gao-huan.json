@@ -23,6 +23,12 @@
     "bei"
   ],
   "gender": "male",
+  "activePlaces": [
+    "taiyuan",
+    "yubi",
+    "yecheng",
+    "shayuan"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -410,7 +416,16 @@
           "kind": "classic"
         }
       ],
-      "personalActivity": true
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "邺城",
+            "kind": "place",
+            "id": "yecheng"
+          }
+        ]
+      }
     },
     {
       "id": "gao-huan-yubi",
@@ -482,15 +497,20 @@
   "proseLinks": {
     "bio": [
       {
-        "text": "玉壁",
+        "text": "沙苑",
         "kind": "place",
-        "id": "yubi"
+        "id": "shayuan"
       },
       {
         "text": "晋阳",
         "kind": "place",
         "id": "taiyuan",
-        "occurrence": 3
+        "occurrence": 1
+      },
+      {
+        "text": "玉壁",
+        "kind": "place",
+        "id": "yubi"
       }
     ]
   }

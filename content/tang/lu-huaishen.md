@@ -12,6 +12,9 @@ primary: chancellor
 birthAccuracy: unknown
 death: 716
 deathAccuracy: exact
+activePlaces:
+  - changan
+  - luoyang
 title: 开元宰相，人称伴食宰相
 sources:
   - work: 旧唐书
@@ -31,6 +34,7 @@ experiences:
       - work: 旧唐书
         part: 卷98·列传第四十八·卢怀慎
         kind: classic
+    personalActivity: true
   - id: death-wen-cheng
     label: 兼吏部尚书以疾卒
     year: 716

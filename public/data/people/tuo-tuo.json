@@ -21,6 +21,10 @@
     "yuan"
   ],
   "gender": "male",
+  "activePlaces": [
+    "beijing",
+    "xuzhou"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -267,7 +271,16 @@
           "kind": "classic"
         }
       ],
-      "personalActivity": true
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "徐州",
+            "kind": "place",
+            "id": "xuzhou"
+          }
+        ]
+      }
     },
     {
       "id": "tuotuo-death",
@@ -291,5 +304,14 @@
       "part": "脱脱传",
       "kind": "classic"
     }
-  ]
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "徐州",
+        "kind": "place",
+        "id": "xuzhou"
+      }
+    ]
+  }
 }

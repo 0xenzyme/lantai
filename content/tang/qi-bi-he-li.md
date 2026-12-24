@@ -13,6 +13,10 @@ primary: general
 birthAccuracy: unknown
 death: 677
 deathAccuracy: exact
+activePlaces:
+  - changan
+  - turpan
+  - wuwei
 title: 铁勒内附名将，镇遏辽东，平定高句丽
 tags:
   - 唐

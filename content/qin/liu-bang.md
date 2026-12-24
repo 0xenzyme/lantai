@@ -67,6 +67,7 @@ experiences:
       - work: 史记
         part: 卷008·高祖本纪
         kind: classic
+    personalActivity: true
   - id: qin-miewang
     label: 先诸侯入关，子婴出降，约法三章
     yearAccuracy: unknown

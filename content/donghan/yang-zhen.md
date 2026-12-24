@@ -14,6 +14,8 @@ birthAccuracy: unknown
 death: 124
 deathAccuracy: exact
 deathNote: 本传系于延光三年（124）安帝东巡岱宗之后，饮鸩而卒，「時年七十餘」；资治通鉴卷50同年系事，安帝纪载三年三月「是日，太尉楊震免」。生年原典不载，故留空。
+activePlaces:
+  - luoyang
 title: 太尉，天知地知，饮鸩而卒
 tags:
   - 东汉

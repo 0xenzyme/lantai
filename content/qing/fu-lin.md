@@ -14,6 +14,9 @@ birth: 1638
 birthAccuracy: exact
 death: 1661
 deathAccuracy: exact
+activePlaces:
+  - shenyang
+  - beijing
 title: 入关第一帝
 tags:
   - 清

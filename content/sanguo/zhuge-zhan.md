@@ -15,6 +15,8 @@ birthAccuracy: approx
 birthNote: 生年不详。本传载亮出武功时与兄瑾书称瞻年八岁，时在 234 年，据此上推约生于 227 年，非逐年明文。
 death: 263
 deathAccuracy: exact
+activePlaces:
+  - chengdu
 title: 诸葛亮长子，绵竹拒降战殁
 tags:
   - 三国
@@ -45,6 +47,7 @@ experiences:
       - work: 三国志
         part: 蜀书·诸葛亮传
         kind: classic
+    personalActivity: true
   - id: mianzhu-zhanmo
     label: 绵竹拒降战死
     year: 263
@@ -54,6 +57,7 @@ experiences:
       - work: 三国志
         part: 蜀书·诸葛亮传
         kind: classic
+    personalActivity: true
 ---
 
 诸葛瞻字思远，是诸葛亮之子。建兴十二年（234）诸葛亮出兵武功时，曾写信给兄长诸葛瑾，说瞻已八岁、聪慧可爱，又担心他早熟而难成大器；由八岁逆推，生年约在227年，不能写作确切出生年。瞻十七岁尚公主、拜骑都尉，次年为羽林中郎将，后来历任射声校尉、侍中、尚书仆射，加军师将军。本传不述他少时受学的细节，但这段官历显示他从皇室婚姻进入朝廷任职。

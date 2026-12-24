@@ -76,6 +76,7 @@ experiences:
       - work: 晋书
         part: 卷003·武帝纪
         kind: classic
+    personalActivity: true
   - id: lu-yun-junyi-ling
     label: 任浚仪令，以计破杀夫案
     yearAccuracy: unknown

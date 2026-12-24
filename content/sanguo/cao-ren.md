@@ -83,6 +83,7 @@ experiences:
       - work: 资治通鉴
         part: 卷063
         kind: classic
+    personalActivity: true
   - id: nanjun-zhizhan
     label: 江陵拒周瑜
     yearAccuracy: unknown

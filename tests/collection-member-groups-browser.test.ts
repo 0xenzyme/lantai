@@ -29,6 +29,7 @@ test('分组长名单共用姓名和别名搜索，返回后保持命中组，�
     for (const member of detail.members) {
       if (member.order <= 12) member.groupId = 'first';
       else if (member.order <= 24) member.groupId = 'next';
+      else delete member.groupId;
     }
     await route.fulfill({ response, json: detail });
   });
@@ -44,13 +45,13 @@ test('分组长名单共用姓名和别名搜索，返回后保持命中组，�
   assert.equal(await section.locator('#collection-member-liu-long').count(), 1);
 
   await query.fill('王');
-  assert.deepEqual(await groupNames(), ['前十二位', '第十三至二十四位']);
+  assert.deepEqual(await groupNames(), ['第十三至二十四位', '其他成员']);
   assert.deepEqual(await people.locator('.lt-member-heading a').allTextContents(), ['王梁', '王霸']);
   await query.fill('没有这位');
   assert.deepEqual(await groupNames(), []);
   await section.getByText(/没有匹配的人物/).waitFor();
   await query.fill('刘元伯');
-  assert.deepEqual(await groupNames(), ['其他成员']);
+  assert.deepEqual(await groupNames(), ['第十三至二十四位']);
   assert.match(await section.getByRole('status').innerText(), /1 \/ 28/);
   await people.getByText('别名：刘元伯').waitFor();
   await people.getByRole('link', { name: '刘隆', exact: true }).click();
@@ -58,7 +59,7 @@ test('分组长名单共用姓名和别名搜索，返回后保持命中组，�
   await page.goBack();
   await query.waitFor();
   assert.equal(await query.inputValue(), '刘元伯');
-  assert.deepEqual(await groupNames(), ['其他成员']);
+  assert.deepEqual(await groupNames(), ['第十三至二十四位']);
   await section.getByRole('button', { name: '清空查找' }).click();
   assert.deepEqual(await groupNames(), ['前十二位', '第十三至二十四位', '其他成员']);
   assert.equal(await people.count(), 28);

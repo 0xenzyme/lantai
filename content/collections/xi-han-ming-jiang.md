@@ -7,39 +7,74 @@ listType: curated
 listBasis: 以西汉自开国定鼎至经略边疆的军事脉络为线索，选取楚汉、文景、武帝及宣元各朝十位代表将领，既见漠北合击之分工，也见屯田平羌与远击西域之变局；汉武帝刘彻作为对匈奴反击战略的决策者列为关联人物。
 summary: 从韩信登坛拜将、周勃与周亚夫父子定乱，到卫青、霍去病、李广出击漠北，再到李广利伐大宛、赵充国屯田平羌、冯奉世与陈汤远征西域，十位将领串起西汉百余年的用兵轨迹。
 featuredOrder: 5
+memberGroups:
+  - id: chuhan-wenjing
+    name: 楚汉与文景
+    basis: 韩信登坛拜将，井陉破赵、潍水击齐，垓下会师围灭项羽；周勃从刘邦起沛，后入北军诛诸吕、迎立文帝；其子周亚夫屯军细柳，景帝时任太尉，断粮道平吴楚七国之乱。
+    sources:
+      - work: 史记
+        part: 卷九十二《淮阴侯列传》、卷五十七《绛侯周勃世家》
+        kind: classic
+  - id: wudi-chao
+    name: 武帝朝
+    basis: 李广历文、景、武三朝守边，漠北之战以前将军随卫青出征，走东道失道；卫青出定襄绝幕击单于，霍去病两出河西、出代郡封狼居胥；李广利以贰师将军再伐大宛取善马，后出五原击匈奴兵败降敌。
+    sources:
+      - work: 史记
+        part: 卷一百九《李将军列传》、卷一百一十一《卫将军骠骑列传》
+        kind: classic
+      - work: 汉书
+        part: 卷六十一《张骞李广利传》
+        kind: classic
+  - id: xuan-yuan
+    name: 宣元两朝
+    basis: 赵充国宣帝时年逾七十自请领兵平先零羌，上屯田奏以计破敌；冯奉世矫制发西域诸国兵攻拔莎车，元帝时领兵击破陇西羌；陈汤与甘延寿矫制发兵逾葱岭，攻破郅支城斩单于。
+    sources:
+      - work: 汉书
+        part: 卷六十九《赵充国传》、卷七十九《冯奉世传》、卷七十《傅常郑甘陈段传》
+        kind: classic
 members:
   - id: han-xin
     order: 1
+    groupId: chuhan-wenjing
     role: 登坛拜将，井陉背水破赵、潍水击齐，垓下围灭项羽
   - id: zhou-bo
     order: 2
+    groupId: chuhan-wenjing
     role: 从刘邦起沛定天下，后入北军诛诸吕、迎立文帝
   - id: zhou-yafu
     order: 3
+    groupId: chuhan-wenjing
     role: 屯军细柳获称真将军，景帝时绝粮道三月平吴楚七国之乱
   - id: li-guang
     order: 4
+    groupId: wudi-chao
     featured: true
     role: 汉景、武两朝守边名将，漠北之战以前将军随卫青出征、走东道失道
   - id: wei-qing
     order: 5
+    groupId: wudi-chao
     featured: true
     role: 率军出定襄绝幕击单于，西汉对匈奴反击主力统帅
   - id: huo-qubing
     order: 6
+    groupId: wudi-chao
     featured: true
     role: 两出河西断匈奴右臂，漠北出代郡封狼居胥
   - id: li-guang-li
     order: 7
+    groupId: wudi-chao
     role: 任贰师将军再伐大宛取善马，后出五原击匈奴兵败降敌
   - id: zhao-chongguo
     order: 8
+    groupId: xuan-yuan
     role: 宣帝时年逾七十自请领兵平先零羌，上屯田奏以计破敌
   - id: feng-fengshi
     order: 9
+    groupId: xuan-yuan
     role: 矫制发西域诸国兵攻拔莎车，元帝时领兵击破陇西羌
   - id: chen-tang
     order: 10
+    groupId: xuan-yuan
     role: 与甘延寿矫制发兵逾葱岭，攻破都赖水畔郅支城斩单于
 relatedPeople:
   - id: liu-che
@@ -64,6 +99,18 @@ relations:
   - source: huo-qubing
     target: li-guang
     type: rival
+  - source: zhou-bo
+    target: zhou-yafu
+    type: kin
+  - source: liu-che
+    target: li-guang-li
+    type: ruler-subject
+  - source: han-xin
+    target: zhou-bo
+    type: peer
+  - source: feng-fengshi
+    target: zhao-chongguo
+    type: peer
 events:
   - mayi-zhimou
   - henan-zhizhan
@@ -77,7 +124,6 @@ views:
   - timeline
   - relations
   - events
-  - works
   - route
 defaultView: overview
 path:

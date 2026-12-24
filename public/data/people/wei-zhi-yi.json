@@ -23,6 +23,10 @@
     "tang"
   ],
   "gender": "male",
+  "birthPlaceId": "changan",
+  "activePlaces": [
+    "changan"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -105,6 +109,7 @@
     }
   ],
   "collections": [
+    "jingzhao-dushi",
     "jingzhao-weishi"
   ],
   "aliases": [
@@ -241,6 +246,11 @@
     }
   ],
   "familyLinks": [
+    {
+      "collectionId": "jingzhao-dushi",
+      "kind": "related",
+      "role": "姻亲：杜黄裳的女婿"
+    },
     {
       "collectionId": "jingzhao-weishi",
       "kind": "member"

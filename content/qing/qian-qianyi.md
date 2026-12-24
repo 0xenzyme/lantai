@@ -10,7 +10,11 @@ categories:
   - poetry
 primary: poetry
 birthAccuracy: unknown
+birthPlaceId: suzhou
 deathAccuracy: unknown
+activePlaces:
+  - beijing
+  - nanjing
 title: 江左诗坛盟主
 sources:
   - work: 清史稿

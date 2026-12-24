@@ -14,6 +14,11 @@
     "ming"
   ],
   "gender": "male",
+  "birthPlaceId": "jiangling",
+  "activePlaces": [
+    "suzhou",
+    "beijing"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -126,6 +131,11 @@
         "text": "国子监",
         "kind": "concept",
         "id": "shuyuan-taixue"
+      },
+      {
+        "text": "北京",
+        "kind": "place",
+        "id": "beijing"
       }
     ]
   }

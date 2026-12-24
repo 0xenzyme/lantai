@@ -56,6 +56,9 @@
   "id": "langya-zhugeshi",
   "status": "published",
   "name": "琅邪诸葛氏",
+  "aliases": [
+    "琅琊诸葛氏"
+  ],
   "category": "era",
   "listType": "curated",
   "listBasis": "亮、瑾本传都写琅邪阳都，并记为兄弟；恪是瑾长子，瞻是亮之子。诞本传也写琅邪阳都、诸葛丰之后，恢本传写祖父诞、父靓。诞与亮、瑾之间，档案没有写旁系。",
@@ -100,12 +103,14 @@
       "id": "zhuge-jin",
       "order": 1,
       "groupId": "jin-liang",
+      "featured": true,
       "role": "琅邪阳都人，与弟亮分仕吴、蜀；本传并记得姓的两种说法"
     },
     {
       "id": "zhuge-liang",
       "order": 2,
       "groupId": "jin-liang",
+      "featured": true,
       "role": "琅邪阳都人，诸葛丰之后，父圭；永安受遗诏辅后主"
     },
     {
@@ -124,6 +129,7 @@
       "id": "zhuge-dan",
       "order": 5,
       "groupId": "dan-line",
+      "featured": true,
       "role": "琅邪阳都人，诸葛丰之后；甘露三年寿春城陷被斩"
     },
     {
@@ -158,6 +164,11 @@
       "source": "zhuge-dan",
       "target": "zhuge-hui",
       "type": "kin"
+    },
+    {
+      "source": "zhuge-dan",
+      "target": "zhuge-ke",
+      "type": "rival"
     }
   ],
   "events": [
@@ -177,6 +188,23 @@
     "works"
   ],
   "defaultView": "overview",
+  "path": [
+    {
+      "label": "诸葛亮北伐：为何出师祁山",
+      "event": "zhuge-liang-beifa",
+      "view": "events"
+    },
+    {
+      "label": "兄弟分仕吴蜀：诸葛瑾与诸葛亮",
+      "person": "zhuge-jin",
+      "view": "relations"
+    },
+    {
+      "label": "隔代两支：诸葛诞与诸葛恢",
+      "person": "zhuge-hui",
+      "view": "relations"
+    }
+  ],
   "sources": [
     {
       "work": "三国志",
@@ -217,6 +245,11 @@
         "wu"
       ],
       "gender": "male",
+      "activePlaces": [
+        "jiangling",
+        "xiangyang",
+        "jiangxia"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -248,6 +281,20 @@
           "personId": "lu-xun"
         }
       ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "襄阳",
+            "kind": "place",
+            "id": "xiangyang"
+          },
+          {
+            "text": "江夏",
+            "kind": "place",
+            "id": "jiangxia"
+          }
+        ]
+      },
       "aliases": [
         "诸葛瑾",
         "诸葛子瑜"
@@ -470,6 +517,9 @@
         "shu"
       ],
       "gender": "male",
+      "activePlaces": [
+        "chengdu"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -509,6 +559,11 @@
         "wei"
       ],
       "gender": "male",
+      "activePlaces": [
+        "shouchun",
+        "luoyang",
+        "xingyang"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -539,6 +594,11 @@
       "proseLinks": {
         "bio": [
           {
+            "text": "荥阳",
+            "kind": "place",
+            "id": "xingyang"
+          },
+          {
             "text": "寿春",
             "kind": "place",
             "id": "shouchun"
@@ -567,6 +627,10 @@
         "jin"
       ],
       "gender": "male",
+      "activePlaces": [
+        "nanjing",
+        "shaoxing"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -632,6 +696,18 @@
       "directed": false,
       "notes": [
         "亮书谓恪性疏，请转其任"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "zhuge-dan",
+      "target": "zhuge-ke",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "诞等攻东兴，为恪军所破"
       ],
       "topicIds": [
         "sanguo"

@@ -12,6 +12,8 @@ primary: chancellor
 birthAccuracy: unknown
 death: 798
 deathAccuracy: exact
+activePlaces:
+  - changan
 title: 贞元宰相，守文奉法
 sources:
   - work: 旧唐书

@@ -18,6 +18,10 @@
         "personId": "zheng-achun"
       },
       {
+        "text": "晋元帝",
+        "personId": "sima-rui"
+      },
+      {
         "text": "郑余庆",
         "personId": "zheng-yu-qing"
       },
@@ -153,17 +157,37 @@
         "personId": "zheng-zhong-dasinong"
       }
     ],
+    "member:zheng-achun": [
+      {
+        "text": "晋元帝",
+        "personId": "sima-rui"
+      }
+    ],
     "member:zheng-yu-qing": [
       {
         "text": "国子监",
         "kind": "concept",
         "id": "shuyuan-taixue"
       }
+    ],
+    "member:sima-rui": [
+      {
+        "text": "郑阿春",
+        "personId": "zheng-achun"
+      },
+      {
+        "text": "晋元帝",
+        "personId": "sima-rui"
+      }
     ]
   },
   "id": "xingyang-zhengshi",
   "status": "published",
   "name": "荥阳郑氏",
+  "aliases": [
+    "荥阳开封郑氏",
+    "开封郑氏"
+  ],
   "category": "era",
   "listType": "curated",
   "listBasis": "依《后汉书》《晋书》及两《唐书》，收录东汉至唐代荥阳郑氏七人：既有汉晋开封郑兴、郑众、郑袤与东晋简文宣太后郑阿春，也涵盖《新唐书·宰相世系表》所列唐代北祖郑余庆、郑覃与科举世家郑畋。",
@@ -207,6 +231,7 @@
     {
       "id": "zheng-xing",
       "order": 1,
+      "featured": true,
       "groupId": "kaifeng",
       "role": "带弟子随刘歆研习《左传》，又受托整理章句、训诂"
     },
@@ -236,13 +261,21 @@
     {
       "id": "zheng-tan",
       "order": 6,
+      "featured": true,
       "groupId": "beizu",
       "role": "奏请诸儒校定九经刻石，也向文宗提出停罢进士科"
     },
     {
       "id": "zheng-tian",
       "order": 7,
+      "featured": true,
       "role": "曾祖、祖父及父亲均登进士第，自己也在十八岁登第"
+    }
+  ],
+  "relatedPeople": [
+    {
+      "id": "sima-rui",
+      "role": "姻亲：郑阿春之夫；建武元年纳郑阿春为琅邪王夫人，即晋元帝"
     }
   ],
   "relations": [
@@ -254,6 +287,11 @@
     {
       "source": "zheng-zhong-dasinong",
       "target": "zheng-mao",
+      "type": "kin"
+    },
+    {
+      "source": "sima-rui",
+      "target": "zheng-achun",
       "type": "kin"
     }
   ],
@@ -275,6 +313,33 @@
     "events"
   ],
   "defaultView": "overview",
+  "path": [
+    {
+      "label": "郑兴与郑众：父子传习《左传》",
+      "person": "zheng-xing",
+      "view": "relations"
+    },
+    {
+      "label": "郑袤：郑众玄孙，在济阴办学",
+      "person": "zheng-mao",
+      "view": "members"
+    },
+    {
+      "label": "郑阿春：简文宣太后",
+      "person": "zheng-achun",
+      "view": "relations"
+    },
+    {
+      "label": "开成石经刊刻",
+      "event": "kaicheng-shijing",
+      "view": "events"
+    },
+    {
+      "label": "郑畋：曾祖以下四世登进士第",
+      "person": "zheng-tian",
+      "view": "members"
+    }
+  ],
   "sources": [
     {
       "work": "后汉书",
@@ -378,6 +443,11 @@
         "han"
       ],
       "gender": "male",
+      "activePlaces": [
+        "luoyang",
+        "wuwei",
+        "dunhuang"
+      ],
       "lane": ""
     },
     {
@@ -398,6 +468,10 @@
         "jin"
       ],
       "gender": "male",
+      "birthPlaceId": "kaifeng",
+      "activePlaces": [
+        "luoyang"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -427,6 +501,10 @@
         "jin"
       ],
       "gender": "female",
+      "birthPlaceId": "xingyang",
+      "activePlaces": [
+        "nanjing"
+      ],
       "lane": "",
       "proseLinks": {
         "bio": [
@@ -461,6 +539,13 @@
         "tang"
       ],
       "gender": "male",
+      "birthPlaceId": "xingyang",
+      "activePlaces": [
+        "changan",
+        "luoyang",
+        "hanzhong",
+        "fengxiang"
+      ],
       "lane": "",
       "proseLinks": {
         "bio": [
@@ -501,6 +586,9 @@
         "tang"
       ],
       "gender": "male",
+      "activePlaces": [
+        "changan"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -535,6 +623,13 @@
         "tang"
       ],
       "gender": "male",
+      "birthPlaceId": "xingyang",
+      "activePlaces": [
+        "fengxiang",
+        "changan",
+        "chengdu",
+        "luoyang"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -545,14 +640,91 @@
       "proseLinks": {
         "bio": [
           {
+            "text": "荥阳",
+            "kind": "place",
+            "id": "xingyang"
+          },
+          {
             "text": "凤翔",
             "kind": "place",
             "id": "fengxiang"
+          },
+          {
+            "text": "成都",
+            "kind": "place",
+            "id": "chengdu"
           }
         ]
       },
       "aliases": [
         "郑畋"
+      ]
+    }
+  ],
+  "relatedPeopleRecords": [
+    {
+      "id": "sima-rui",
+      "name": "司马睿",
+      "display": "晋元帝司马睿",
+      "birth": 276,
+      "birthAccuracy": "exact",
+      "death": 323,
+      "deathAccuracy": "exact",
+      "title": "东晋元帝，王与马共天下",
+      "bio": "司马睿字景文，是宣帝司马懿曾孙、琅邪恭王司马觐之子。咸宁二年（276年）生于洛阳，十五岁承袭琅邪王。惠帝时宗室多故，他谨慎退让以避祸；曾随军讨成都王司马颖，荡阴败后叔父东安王司马繇被杀，他担心祸及自身，趁夜间雷雨、禁卫驰散时逃出洛阳。抵河阳时又遭津吏拦阻，随从宋典故意鞭马发笑，津吏才放行。晋书记侍中嵇绍称他“殆非人臣之相”。\n\n东海王司马越收兵下邳时，任司马睿为辅国将军，后加平东、安东将军，镇下邳并都督扬州诸军事。永嘉初，他采纳王导之谋移镇建邺，以顾荣为军司马、贺循为参佐，并以王敦、王导、周顗、刁协为腹心。史书称他宾礼名贤、存问风俗，江东士人逐渐归附。太妃在琅邪去世，他上表奔丧，葬毕返回镇所；朝廷增封宣城二万户，授镇东大将军、开府仪同三司，他又受命讨周馥，迫使对方退走。\n\n怀帝被俘后，荀籓等移檄推司马睿为盟主；江州刺史华轶不从，他派周广、卫展讨擒华轶。愍帝即位后授他左丞相，继而进丞相、大都督中外诸军事，并诏令摄理万机、据守旧都修复陵庙。司马睿遣将平定江东，诛宣城叛者孙弼、平杜弢之乱，承制赦免荆、扬二州。西都失守后，他亲披甲胄、露宿出师，移檄四方征兵。建武元年（317年）群臣劝进，他一度不肯受尊号，终依魏晋故事即晋王位，备百官、立宗庙社稷于建康。\n\n大兴元年（318年），愍帝遇害的消息传至建康，百官再请，司马睿即皇帝位。王敦任大将军，王导进开府仪同三司，王氏与皇权并立，时人以“王与马，共天下”概括政局。永昌元年王敦起兵攻石头，司马睿亲披甲巡视六军，遣使劝敦停兵，仍未能收回局势。晋书记他性情简俭、容纳直言，曾拒绝为太极殿设绛帐、为贵人购买雀钗。司马睿忧愤成疾而崩，时年四十七；史臣评其恭俭有余而雄武不足。",
+      "tags": [
+        "东晋",
+        "衣冠南渡"
+      ],
+      "categories": [
+        "monarch",
+        "founding"
+      ],
+      "primary": "monarch",
+      "polity": [
+        "jin"
+      ],
+      "gender": "male",
+      "birthPlaceId": "luoyang",
+      "activePlaces": [
+        "nanjing"
+      ],
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "司马懿",
+          "personId": "sima-yi"
+        },
+        {
+          "text": "王导",
+          "personId": "wang-dao"
+        },
+        {
+          "text": "王敦",
+          "personId": "wang-dun"
+        },
+        {
+          "text": "杜弢",
+          "personId": "du-tao"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          },
+          {
+            "text": "建康",
+            "kind": "place",
+            "id": "nanjing"
+          }
+        ]
+      },
+      "aliases": [
+        "司马睿",
+        "晋元帝"
       ]
     }
   ],
@@ -567,6 +739,19 @@
       ],
       "topicIds": [
         "donghan"
+      ]
+    },
+    {
+      "source": "sima-rui",
+      "target": "zheng-achun",
+      "type": "kin",
+      "directed": false,
+      "since": 317,
+      "notes": [
+        "夫妻；建武元年元帝纳郑阿春为琅邪王夫人甚有宠，帝崩后诏太子及东海、武陵王皆母事之（《晋书》卷032简文宣郑太后传）"
+      ],
+      "topicIds": [
+        "liangjin"
       ]
     },
     {

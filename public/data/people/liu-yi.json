@@ -23,6 +23,14 @@
     "jin"
   ],
   "gender": "male",
+  "birthPlaceId": "xuzhou",
+  "activePlaces": [
+    "zhenjiang",
+    "yangzhou",
+    "nanjing",
+    "nanchang",
+    "jiangling"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -229,8 +237,12 @@
       {
         "text": "江陵",
         "kind": "place",
-        "id": "jiangling",
-        "occurrence": 1
+        "id": "jiangling"
+      },
+      {
+        "text": "扬州",
+        "kind": "place",
+        "id": "yangzhou"
       }
     ]
   }

@@ -21,6 +21,10 @@
     "wei"
   ],
   "gender": "male",
+  "birthPlaceId": "kaifeng",
+  "activePlaces": [
+    "yecheng"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -129,15 +133,23 @@
     {
       "id": "jimou-jijiu",
       "label": "司空军谋祭酒管记室",
-      "yearAccuracy": "unknown",
+      "year": 205,
+      "yearAccuracy": "exact",
+      "yearNote": "《资治通鉴》卷六十四系陈琳归曹、与阮瑀俱管记室于建安十年，即公元205年；军谋祭酒之命本传不系年。",
       "note": "太祖并以琳、瑀为司空军谋祭酒，管记室；军国书檄多琳、瑀所作。后瑀为仓曹掾属。本传不系年。",
       "sources": [
         {
           "work": "三国志",
           "part": "魏书·王卫二刘傅传",
           "kind": "classic"
+        },
+        {
+          "work": "资治通鉴",
+          "part": "卷064·汉纪五十六",
+          "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "jianan-shiqi",

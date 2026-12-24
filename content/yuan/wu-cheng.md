@@ -14,6 +14,9 @@ birth: 1249
 birthAccuracy: exact
 death: 1333
 deathAccuracy: exact
+activePlaces:
+  - beijing
+  - nanchang
 title: 草庐先生
 tags:
   - 元

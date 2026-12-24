@@ -15,6 +15,9 @@ birthNote: 乾明元年被诛，年五十，上推生年。
 death: 560
 deathAccuracy: exact
 deathNote: 「乾明元年二月，為孝昭帝所誅，時年五十」（北齐书·杨愔传）。
+activePlaces:
+  - yecheng
+  - taiyuan
 title: 北齐文宣顾命重臣，乾明政变中诛于御府
 tags:
   - 南北朝

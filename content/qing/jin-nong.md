@@ -10,8 +10,11 @@ categories:
   - painting
 primary: painting
 birthAccuracy: unknown
+birthPlaceId: hangzhou
 deathAccuracy: unknown
 deathNote: 《清史稿》卷504本传不载生卒，只记“歿後，羅聘搜輯雜文編為集”。
+activePlaces:
+  - yangzhou
 title: 扬州名流，冬心先生，年五十始作画
 tags:
   - 清

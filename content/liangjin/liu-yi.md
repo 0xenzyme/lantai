@@ -13,8 +13,15 @@ categories:
 primary: rebel
 birthAccuracy: unknown
 birthNote: 传无岁数，不编生年。
+birthPlaceId: xuzhou
 death: 412
 deathAccuracy: exact
+activePlaces:
+  - zhenjiang
+  - yangzhou
+  - nanjing
+  - nanchang
+  - jiangling
 title: 京口义军的第二人，败于刘裕之权
 tags:
   - 晋

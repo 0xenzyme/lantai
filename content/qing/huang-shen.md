@@ -14,6 +14,8 @@ birthAccuracy: exact
 death: 1772
 deathAccuracy: disputed
 deathNote: 故宫《漱石捧砚图》画家小传作1772年；该院《清中晚期扬州、上海地区的花木画与商品经济》列约1770年。
+activePlaces:
+  - yangzhou
 title: 以草书笔意写人物的瘿瓢
 sources:
   - work: 扬州画舫录

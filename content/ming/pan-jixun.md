@@ -15,6 +15,10 @@ birthNote: 本传作「歸三年卒，年七十五」`raw/明/明史/卷223.md:5
 death: 1595
 deathAccuracy: approx
 deathNote: 本传万历「二十年」泗州大水后「都給事中楊其休請允季馴去。歸三年卒」`raw/明/明史/卷223.md:53`；二十年承万历，即1592，归三年约1595，此系近似。
+activePlaces:
+  - beijing
+  - nanjing
+  - jiujiang
 title: 四任总督的治河名臣
 tags:
   - 明

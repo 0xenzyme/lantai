@@ -15,6 +15,8 @@ birthAccuracy: approx
 birthNote: 泰始七年（271）薨，年四十八，虚岁上推生年。
 death: 271
 deathAccuracy: exact
+activePlaces:
+  - luoyang
 title: 西晋司空，定制图六体
 tags:
   - 晋
@@ -52,6 +54,7 @@ experiences:
       - work: 晋书
         part: 文帝纪
         kind: classic
+    personalActivity: true
   - id: yu-gong-regional-map
     label: 撰《禹贡地域图》十八篇
     yearAccuracy: unknown

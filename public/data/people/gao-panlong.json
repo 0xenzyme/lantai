@@ -21,6 +21,9 @@
     "ming"
   ],
   "gender": "male",
+  "activePlaces": [
+    "beijing"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -74,6 +77,31 @@
       "directed": false,
       "notes": [
         "疏诋锡爵逐贤，讥五十步笑百步"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "gao-panlong",
+      "target": "wei-dazhong",
+      "type": "mentor",
+      "directed": true,
+      "notes": [
+        "魏大中自为诸生时从高攀龙受业（明史卷244·魏大中传：「从高攀龙受业」）"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "zhao-nanxing",
+      "target": "gao-panlong",
+      "type": "mentor",
+      "directed": true,
+      "since": 1589,
+      "notes": [
+        "高攀龙举万历十七年进士，出赵南星门（明史卷231·薛敷教传：「與高攀龍同出趙南星門」）"
       ],
       "topicIds": [
         "ming"

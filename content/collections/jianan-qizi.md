@@ -10,12 +10,15 @@ featuredOrder: 12
 members:
   - id: kong-rong
     order: 1
+    featured: true
     role: 曹丕欣赏其文章的气韵，也指出他议论的短处
   - id: chen-lin
     order: 2
+    featured: true
     role: 为袁绍作檄，历数曹操罪状
   - id: wang-can
     order: 3
+    featured: true
     role: 曹丕论辞赋时特举其《登楼赋》
   - id: xu-gan
     order: 4

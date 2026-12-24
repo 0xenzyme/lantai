@@ -18,12 +18,15 @@ members:
   - id: guan-yu
     order: 1
     role: 前将军，起初不肯与黄忠同列
+    featured: true
   - id: zhang-fei
     order: 2
     role: 右将军，曾在长坂率骑断后
+    featured: true
   - id: zhao-yun
     order: 3
     role: 长坂保护甘夫人与幼主，成都平定后任翊军将军
+    featured: true
   - id: ma-chao
     order: 4
     role: 率军抵达成都城下，刘备称汉中王后拜左将军
@@ -51,6 +54,30 @@ relations:
     type: ruler-subject
   - source: guan-yu
     target: huang-zhong
+    type: peer
+  - source: guan-yu
+    target: zhang-fei
+    type: kin
+  - source: guan-yu
+    target: liu-bei
+    type: kin
+  - source: liu-bei
+    target: zhang-fei
+    type: kin
+  - source: guan-yu
+    target: zhao-yun
+    type: peer
+  - source: zhang-fei
+    target: zhao-yun
+    type: peer
+  - source: huang-zhong
+    target: zhang-fei
+    type: peer
+  - source: huang-zhong
+    target: zhao-yun
+    type: peer
+  - source: huang-zhong
+    target: ma-chao
     type: peer
 events:
   - changban-zhizhan

@@ -183,6 +183,8 @@
     }
   ],
   "events": [
+    "yijing-sengzhi",
+    "houliang-jianli",
     "xuanzang-xixing"
   ],
   "dynasties": [
@@ -199,6 +201,38 @@
     "route"
   ],
   "defaultView": "overview",
+  "path": [
+    {
+      "label": "鸠摩罗什：随吕光东来，凉州到长安",
+      "person": "jiumo-luoshi",
+      "view": "route"
+    },
+    {
+      "label": "从道安到鸠摩罗什：译经怎样成规模",
+      "event": "yijing-sengzhi",
+      "view": "events"
+    },
+    {
+      "label": "吕光建后凉：鸠摩罗什滞留凉州",
+      "event": "houliang-jianli",
+      "view": "events"
+    },
+    {
+      "label": "法显：从长安西行求律，到金陵定律文",
+      "person": "fa-xian",
+      "view": "route"
+    },
+    {
+      "label": "玄奘西行",
+      "event": "xuanzang-xixing",
+      "view": "events"
+    },
+    {
+      "label": "义净：番禺登舟，洛阳归来",
+      "person": "yi-jing",
+      "view": "route"
+    }
+  ],
   "route": [
     {
       "order": 1,
@@ -483,6 +517,11 @@
         "tang"
       ],
       "gender": "male",
+      "activePlaces": [
+        "luoyang",
+        "changan",
+        "guangzhou"
+      ],
       "lane": "",
       "proseLinks": {
         "bio": [
@@ -570,6 +609,80 @@
   "resolvedRelations": [],
   "eventRecords": [
     {
+      "id": "houliang-jianli",
+      "name": "吕光建后凉",
+      "display": "吕光建后凉",
+      "kind": "point",
+      "type": "political",
+      "catalogs": [
+        "history"
+      ],
+      "importance": 2,
+      "year": 386,
+      "yearAccuracy": "exact",
+      "yearNote": "太元十一年（386）吕光闻苻坚败亡（385 年姚苌缢坚于新平），引军东归据姑臧，自称凉州牧，改元太安，为后凉立国之始；389 年（太元十四）称三河王，396 年即天王位、国号大凉。通说以 386—403 为后凉。",
+      "place": "姑臧",
+      "placeNow": "今甘肃武威",
+      "placeIds": [
+        "wuwei"
+      ],
+      "polity": [
+        "hou-liang-shi"
+      ],
+      "people": [
+        "lv-guang"
+      ],
+      "result": "吕光西征归据姑臧建后凉，河西安定，与前后秦分立",
+      "aliases": [
+        "吕光据姑臧",
+        "后凉建国"
+      ],
+      "tags": [
+        "state-founding",
+        "十六国"
+      ],
+      "dynasties": [
+        "eastern-jin",
+        "shiliuguo"
+      ],
+      "desc": "吕光，略阳氐人，为苻坚将。淝水战前奉坚命率步骑七万西讨西域，降焉耆、平龟兹，西域三十余国皆附，并迎鸠摩罗什东还。淝水败后关中瓦解，光不得西归，引军东下，太元十一年（386）据姑臧，自称凉州牧，改元太安，后凉立国。太元十四年（389）称三河王，太元二十一年（396）即天王位，国号大凉，史称后凉。光刑政严峻，河西粗安，鸠摩罗什滞留凉州十七年，遂开中国译经盛业。光没而诸子相残，403 年后秦姚兴乘机伐凉，吕隆面缚出降，后凉亡。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "吕光载记",
+          "kind": "classic"
+        },
+        {
+          "work": "资治通鉴",
+          "kind": "classic"
+        }
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "吕光",
+            "personId": "lv-guang"
+          },
+          {
+            "text": "姑臧",
+            "kind": "place",
+            "id": "wuwei"
+          }
+        ],
+        "result": [
+          {
+            "text": "吕光",
+            "personId": "lv-guang"
+          },
+          {
+            "text": "姑臧",
+            "kind": "place",
+            "id": "wuwei"
+          }
+        ]
+      }
+    },
+    {
       "id": "xuanzang-xixing",
       "name": "玄奘西行",
       "display": "玄奘西行",
@@ -626,6 +739,84 @@
           {
             "text": "玄奘",
             "personId": "xuan-zang"
+          }
+        ]
+      }
+    },
+    {
+      "id": "yijing-sengzhi",
+      "name": "南北朝译经与僧团制度",
+      "display": "译经与僧制",
+      "kind": "span",
+      "type": "cultural",
+      "catalogs": [
+        "history"
+      ],
+      "importance": 2,
+      "year": 379,
+      "yearAccuracy": "approx",
+      "yearNote": "取东晋太元四年（379）襄阳陷、道安被致长安译经撰录为起点，取陈太建元年（569，一说 568）真谛卒为南朝旧译之终局。两端皆长期过程的边界，并非单一定型之年；中心段落即史籍所称南北朝。",
+      "endYear": 569,
+      "endYearAccuracy": "approx",
+      "endYearNote": "真谛卒年通作太建元年（569），《续高僧传》所记与近人考订略有参差，一说 568；南朝译业以此为终局。",
+      "place": "长安",
+      "placeNow": "今陕西西安",
+      "placeIds": [
+        "changan"
+      ],
+      "polity": [
+        "jin",
+        "shiliuguo",
+        "bei",
+        "nan"
+      ],
+      "people": [
+        "dao-an",
+        "yao-xing"
+      ],
+      "result": "汉译佛典由疑伪转为依梵本重译，经录、僧尼轨范与僧官之制递立，汉传佛教的规模于此定之",
+      "aliases": [
+        "南北朝译经",
+        "僧团制度"
+      ],
+      "dynasties": [
+        "eastern-jin",
+        "shiliuguo",
+        "northern-southern"
+      ],
+      "desc": "汉魏以来佛典初传，多凭口授、出大意，译人不署名，经文多疑伪。太元四年（379）襄阳陷，道安被致长安，住五重寺，僧众数千；乃请僧伽提婆、昙摩难提等译出众经百余万言，自注《般若》《道行》诸经，又总集名目、诠品新旧撰为经录，众经有据实始于安；复立僧尼轨范，条为三例，天下寺舍则而从之。弘始三年（401）姚兴迎鸠摩罗什于长安，待以国师之礼，译大品、小品般若及《中论》《百论》《十二门论》《法华》诸经，什以梵本对校前出，译事由是大进；同时佛驮跋陀罗译《华严经》，真谛于梁、陈之际译《摄大乘论》，并为世重。自道安至真谛，译人、译场、文本之次序大备。僧官、僧制亦随国力以立：北魏先立监福曹，寻改昭玄曹，备有官属以断僧务，以沙门统统之；南朝宋、梁置僧正，陈因之。度僧、立寺、试经之政，皆入国典。汉传佛教之规模，实于此数百年中定之。",
+      "sources": [
+        {
+          "work": "高僧传",
+          "part": "道安传",
+          "kind": "classic"
+        },
+        {
+          "work": "高僧传",
+          "part": "鸠摩罗什传",
+          "kind": "classic"
+        },
+        {
+          "work": "续高僧传",
+          "part": "拘那罗陀传",
+          "kind": "classic"
+        }
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "道安",
+            "personId": "dao-an"
+          },
+          {
+            "text": "姚兴",
+            "personId": "yao-xing"
+          },
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan",
+            "occurrence": 1
           }
         ]
       }

@@ -13,6 +13,10 @@ primary: scholar-official
 birthAccuracy: unknown
 death: 830
 deathAccuracy: exact
+activePlaces:
+  - changan
+  - luoyang
+  - hanzhong
 title: 宪宗翰林，魏博归命之谋
 tags:
   - 唐

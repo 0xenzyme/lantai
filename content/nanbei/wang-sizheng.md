@@ -10,7 +10,10 @@ categories:
   - general
 primary: general
 birthAccuracy: unknown
+birthPlaceId: taiyuan
 deathAccuracy: unknown
+activePlaces:
+  - yubi
 title: 西魏名将，守颍川而全节
 sources:
   - work: 北史

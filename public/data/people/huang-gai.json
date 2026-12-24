@@ -26,7 +26,56 @@
       "lane": "sunwu"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "sun-jian",
+      "target": "huang-gai",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "孙坚举义兵，黄盖从之，拜别部司马（《三国志》卷55·黄盖传：「孫堅舉義兵，蓋從之」）"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "sun-ce",
+      "target": "huang-gai",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "孙坚卒，黄盖随孙策及孙权擐甲周旋（《三国志》卷55·黄盖传：「堅薨，蓋隨策及權，擐甲周旋」）"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "sun-quan",
+      "target": "huang-gai",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "黄盖随孙权周旋，权践阼后追论其功，赐子爵关内侯（《三国志》卷55·黄盖传：「及權踐阼，追論其功，賜子柄爵關內侯」）"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "huang-gai",
+      "target": "zhou-yu",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "随周瑜拒曹公于赤壁，建策火攻（《三国志》卷54·周瑜传：「今寇眾我寡，難與持久」）"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    }
+  ],
   "events": [],
   "collections": [
     "chibi-zhizhan",
@@ -48,7 +97,15 @@
           "part": "卷55·黃蓋傳",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "孙坚",
+            "personId": "sun-jian"
+          }
+        ]
+      }
     },
     {
       "id": "huanggai-shicheng",
@@ -84,6 +141,10 @@
       "personalActivity": true,
       "proseLinks": {
         "note": [
+          {
+            "text": "周瑜",
+            "personId": "zhou-yu"
+          },
           {
             "text": "赤壁",
             "kind": "place",
@@ -125,6 +186,24 @@
       "work": "三國志",
       "part": "卷54·周瑜傳",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "孙坚",
+      "personId": "sun-jian"
+    },
+    {
+      "text": "孙策",
+      "personId": "sun-ce"
+    },
+    {
+      "text": "孙权",
+      "personId": "sun-quan"
+    },
+    {
+      "text": "周瑜",
+      "personId": "zhou-yu"
     }
   ],
   "proseLinks": {

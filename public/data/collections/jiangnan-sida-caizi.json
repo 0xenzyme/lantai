@@ -77,6 +77,7 @@
     {
       "id": "tang-yin",
       "order": 1,
+      "featured": true,
       "role": "弘治十一年乡试第一，会试案后不肯就吏职"
     },
     {
@@ -87,6 +88,7 @@
     {
       "id": "wen-zhengming",
       "order": 3,
+      "featured": true,
       "role": "与三人切磋诗文书画，以岁贡生赴试，授翰林院待诏"
     },
     {
@@ -99,6 +101,31 @@
     {
       "source": "tang-yin",
       "target": "wen-zhengming",
+      "type": "peer"
+    },
+    {
+      "source": "tang-yin",
+      "target": "xu-zhenqing",
+      "type": "peer"
+    },
+    {
+      "source": "xu-zhenqing",
+      "target": "zhu-yunming",
+      "type": "peer"
+    },
+    {
+      "source": "wen-zhengming",
+      "target": "xu-zhenqing",
+      "type": "peer"
+    },
+    {
+      "source": "wen-zhengming",
+      "target": "zhu-yunming",
+      "type": "peer"
+    },
+    {
+      "source": "tang-yin",
+      "target": "zhu-yunming",
       "type": "peer"
     }
   ],
@@ -113,6 +140,33 @@
     "works"
   ],
   "defaultView": "overview",
+  "path": [
+    {
+      "label": "唐寅：乡试第一之后",
+      "person": "tang-yin",
+      "view": "works"
+    },
+    {
+      "label": "祝允明：工书法，由举人出任兴宁知县",
+      "person": "zhu-yunming",
+      "view": "works"
+    },
+    {
+      "label": "文徵明：翰林院待诏与《武宗实录》",
+      "person": "wen-zhengming",
+      "view": "works"
+    },
+    {
+      "label": "徐祯卿：以诗知名，中进士而未入馆阁",
+      "person": "xu-zhenqing",
+      "view": "works"
+    },
+    {
+      "label": "四人在吴中怎样相切磋",
+      "person": "wen-zhengming",
+      "view": "relations"
+    }
+  ],
   "comparisons": [
     {
       "topic": "唐伯虎为何被称作「唐解元」？",
@@ -354,6 +408,66 @@
       "directed": false,
       "notes": [
         "同为吴中才士，一放诞一谨重"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "tang-yin",
+      "target": "xu-zhenqing",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "祯卿与里人唐寅善，寅言之沈周、杨循吉，由是知名；少与祝允明、文徵明齐名号吴中四才子"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "xu-zhenqing",
+      "target": "zhu-yunming",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "祯卿少与祝允明、唐寅、文徵明齐名，号吴中四才子"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "wen-zhengming",
+      "target": "xu-zhenqing",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "徵明与祝允明、唐寅、徐祯卿辈相切劘，名日益著；四人号吴中四才子"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "wen-zhengming",
+      "target": "zhu-yunming",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "徵明与祝允明、唐寅、徐祯卿辈相切劘"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "tang-yin",
+      "target": "zhu-yunming",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "寅与张灵纵酒不事诸生业，祝允明规之乃闭户浃岁；二人同列吴中四才子"
       ],
       "topicIds": [
         "ming"

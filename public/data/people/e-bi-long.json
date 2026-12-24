@@ -16,6 +16,12 @@
     "qing"
   ],
   "gender": "male",
+  "activePlaces": [
+    "beijing",
+    "shenyang",
+    "songshan-jinzhou",
+    "jiangxia"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -129,7 +135,16 @@
           "kind": "classic"
         }
       ],
-      "personalActivity": true
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "松山",
+            "kind": "place",
+            "id": "songshan-jinzhou"
+          }
+        ]
+      }
     },
     {
       "id": "ebilong-lijin-tiemenguan",

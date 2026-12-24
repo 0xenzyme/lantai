@@ -80,6 +80,7 @@ experiences:
       - work: 资治通鉴
         part: 卷六十七
         kind: classic
+    personalActivity: true
   - id: langzhong
     label: 阆中被杀
     year: 221

@@ -102,6 +102,18 @@
       "topicIds": [
         "tang"
       ]
+    },
+    {
+      "source": "zhang-jiuling",
+      "target": "meng-hao-ran",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "张九龄镇荆州，署孟浩然为从事，与之唱和（《旧唐书》卷190下·孟浩然传：「襄陽張九齡鎮荆州，署為從事，與之唱和」）"
+      ],
+      "topicIds": [
+        "tang"
+      ]
     }
   ],
   "events": [],
@@ -229,6 +241,10 @@
             "personId": "wang-wei"
           },
           {
+            "text": "张九龄",
+            "personId": "zhang-jiuling"
+          },
+          {
             "text": "长安",
             "kind": "place",
             "id": "changan"
@@ -279,6 +295,10 @@
       "proseLinks": {
         "note": [
           {
+            "text": "张九龄",
+            "personId": "zhang-jiuling"
+          },
+          {
             "text": "王昌龄",
             "personId": "wang-changling"
           },
@@ -312,6 +332,10 @@
     {
       "text": "李白",
       "personId": "li-bai"
+    },
+    {
+      "text": "张九龄",
+      "personId": "zhang-jiuling"
     },
     {
       "text": "王维",

@@ -14,6 +14,12 @@ birthAccuracy: unknown
 death: 1148
 deathAccuracy: exact
 deathNote: 《金史·熙宗纪》：皇统八年十月辛酉，太师、领三省事、都元帅、越国王宗弼薨；本传作“皇统八年，薨”，即宋绍兴十八年（1148）。
+activePlaces:
+  - hangzhou
+  - fuping
+  - heshangyuan
+  - kaifeng
+  - huining
 title: 金兀术，搜山检海捉赵构
 tags:
   - 金
@@ -107,6 +113,7 @@ experiences:
       - work: 金史
         part: 卷四·本纪第四·熙宗
         kind: classic
+    personalActivity: true
   - id: shaoxing-heyi
     label: 皇统元年渡淮伐江南，约以画淮水为界
     yearAccuracy: unknown
@@ -134,6 +141,7 @@ experiences:
       - work: 续资治通鉴
         part: 卷一百二十八·宋纪一百二十八
         kind: classic
+    personalActivity: true
 ---
 
 完颜宗弼，本名斡啜，又作兀术，亦作斡出，或作晃斡出，金太祖第四子。天辅六年（1122），都统杲出青岭，宗弼与宗望率百骑逐辽兵，矢尽，夺辽兵士枪，独杀八人，生获五人，由此审知辽主尚在鸳鸯泺畋猎未去。天会四年（1126），宗弼从宗望伐宋，取汤阴县，降其卒三千人；宗望遣吴孝民入汴谕宋人，宗弼以三千骑薄汴城，追出奔的宋上皇不及，获马三千而还。宗望卒后，宗弼随右副元帅宗辅徇地淄、青，败宋郑宗孟数万众，克青州、临朐；天会六年（1128）攻开德府、大名府，两城皆以宗弼军先登而破，河北平。

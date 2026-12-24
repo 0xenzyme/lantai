@@ -14,6 +14,8 @@ birthNote: 前483年为旧说约数。《史记·孔子世家》仅记子思年�
 death: -402
 deathAccuracy: approx
 deathNote: 前402年为旧说约数，与约前483年的生年相距约八十一年，不能与《史记·孔子世家》所记六十二岁合算。
+activePlaces:
+  - qufu
 title: 孔子之孙，《中庸》传人
 tags:
   - 中庸

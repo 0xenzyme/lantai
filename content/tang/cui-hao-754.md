@@ -10,9 +10,12 @@ categories:
   - poetry
 primary: poetry
 birthAccuracy: unknown
+birthPlaceId: kaifeng
 death: 754
 deathAccuracy: exact
 deathNote: 《旧唐书》卷190下本传记“天宝十三年，卒”，754 即天宝十三载；生年无载。
+activePlaces:
+  - changan
 title: 汴州诗人，历司勋员外郎
 tags:
   - 唐
@@ -59,6 +62,7 @@ experiences:
       - work: 旧唐书
         part: 卷190下·文苑下·崔颢
         kind: classic
+    personalActivity: true
   - id: cui-hao-xian-li-yong
     label: 献诗李邕遭叱
     yearAccuracy: unknown

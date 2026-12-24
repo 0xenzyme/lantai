@@ -14,6 +14,10 @@ birthAccuracy: unknown
 death: 258
 deathAccuracy: exact
 deathNote: 寿春城破，斩诞，传首，夷三族，承甘露三年叙事系年。
+activePlaces:
+  - shouchun
+  - luoyang
+  - xingyang
 title: 魏征东大将军，淮南三叛
 tags:
   - 三国
@@ -63,6 +67,16 @@ experiences:
       - work: 三国志
         part: 魏书·王毌丘诸葛邓钟传
         kind: classic
+  - id: zhuge-dan-shou-chun
+    label: 被召为司空，杀乐綝举淮南兵
+    year: 257
+    yearAccuracy: exact
+    note: 贾充使淮南还，言诸葛诞在扬州得众心，不召必反；司马昭下诏以诞为司空召赴京师。诞得诏愈恐，杀扬州刺史乐綝，敛淮南、淮北郡县屯田口十余万官兵及扬州新附胜兵四五万人，聚谷足一年食，闭门自守，遣长史吴纲入吴称臣请救。
+    sources:
+      - work: 资治通鉴
+        part: 卷077·魏纪九
+        kind: classic
+    personalActivity: true
 ---
 
 诸葛诞字公休，琅邪阳都人，诸葛丰之后。初任荥阳令，后入为吏部郎；有人托请，他会公开说明所荐之言，再按后续表现议论得失，使同僚谨慎举人。累迁御史中丞、尚书，与夏侯玄、邓飏交好，名重京都，裴注引《世语》称他与夏侯玄、邓飏等被题为“八达”。明帝厌恶浮华名声而免其官；正始初复职，出任扬州刺史、昭武将军。

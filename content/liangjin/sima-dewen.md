@@ -14,6 +14,10 @@ birthAccuracy: approx
 birthNote: 《晋书》卷010仅记宋永初二年遇害、享年三十六，现登记386年据享年逆推，原典未明载生年。
 death: 421
 deathAccuracy: exact
+activePlaces:
+  - nanjing
+  - jiujiang
+  - jiangling
 title: 东晋恭帝，禅宋之明年被杀
 tags:
   - 东晋

@@ -12,9 +12,13 @@ primary: chancellor
 birth: 1371
 birthAccuracy: approx
 birthNote: 本传不载生年，仅书正统五年卒时「年七十」；正统五年为1440年，按本库虚岁口径逆推为1371年生，故为approx。
+birthPlaceId: jianzhou-fujian
 death: 1440
 deathAccuracy: exact
 deathNote: 本传系于正统三年进少师之后「五年乞歸展墓，命中官護行。還至武林驛而卒，年七十」，正统五年即1440年。
+activePlaces:
+  - beijing
+  - nanjing
 title: 三杨之一，长于应变
 tags:
   - 明

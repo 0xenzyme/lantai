@@ -57,6 +57,7 @@ experiences:
       - work: 資治通鑑
         part: 卷003
         kind: classic
+    personalActivity: true
   - id: mengchang-qi
     label: 脱秦返齐并为齐相
     yearAccuracy: unknown

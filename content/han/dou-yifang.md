@@ -14,6 +14,8 @@ birthAccuracy: unknown
 birthNote: 生年不详
 death: -135
 deathAccuracy: exact
+activePlaces:
+  - changan
 title: 汉文帝皇后，景帝之母，好黄老之术
 tags:
   - 西汉
@@ -54,6 +56,7 @@ experiences:
       - work: 史记
         part: 卷049·外戚世家
         kind: classic
+    personalActivity: true
   - id: ren-di
     label: 与弟窦广国相认，窦氏三人为侯
     yearAccuracy: unknown

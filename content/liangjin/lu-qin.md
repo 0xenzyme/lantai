@@ -13,6 +13,8 @@ primary: official
 birthAccuracy: unknown
 death: 278
 deathAccuracy: exact
+activePlaces:
+  - luoyang
 title: 西晋仆射，选举廉平
 sources:
   - work: 晋书

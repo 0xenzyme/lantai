@@ -16,6 +16,8 @@ birthNote: 太和十一年卒，年九十八，上推生年。
 death: 487
 deathAccuracy: exact
 deathNote: （魏书·高允传）书太和十一年卒，年九十八。
+activePlaces:
+  - datong
 title: 历事五朝的直臣，国史之狱中抗辩得免，寿至九十八
 tags:
   - 南北朝
@@ -55,12 +57,18 @@ experiences:
         kind: classic
   - id: gao-yun-shenyuan
     label: 国史之狱廷争得免
-    yearAccuracy: unknown
+    year: 450
+    yearAccuracy: exact
+    yearNote: 《资治通鉴》卷一百二十五系国史之狱于宋元嘉二十七年，即公元450年。
     note: 浩族灭，允对质事事申明；世祖称直臣，太子先求赦其命。
     sources:
       - work: 魏书
         part: 高允传
         kind: classic
+      - work: 资治通鉴
+        part: 卷125·宋纪七
+        kind: classic
+    personalActivity: true
   - id: gao-yun-si
     label: 太和十一年卒
     year: 487

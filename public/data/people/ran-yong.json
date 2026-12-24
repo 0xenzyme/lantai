@@ -25,7 +25,20 @@
       "lane": "shi"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "kong-zi",
+      "target": "ran-yong",
+      "type": "mentor",
+      "directed": true,
+      "notes": [
+        "仲弓问政，孔子答以出门如见大宾，又称雍也可使南面（《史记》卷67·仲尼弟子列传：「出門如見大賓，使民如承大祭」）"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    }
+  ],
   "events": [],
   "collections": [
     "rujia-chuancheng"
@@ -38,6 +51,12 @@
       "work": "史記",
       "part": "仲尼弟子列傳",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "孔子",
+      "personId": "kong-zi"
     }
   ]
 }

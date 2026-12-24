@@ -14,6 +14,10 @@ birth: 872
 birthAccuracy: exact
 death: 926
 deathAccuracy: exact
+activePlaces:
+  - shangjing-liao
+  - datong
+  - beijing
 title: 契丹之君，并八部而建辽基
 tags:
   - 契丹
@@ -39,6 +43,7 @@ experiences:
       - work: 辽史
         part: 卷1·太祖本纪
         kind: classic
+    personalActivity: true
   - id: qidan-jianguo
     label: 契丹建国
     yearAccuracy: unknown

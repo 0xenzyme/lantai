@@ -14,6 +14,8 @@ birthAccuracy: unknown
 death: 168
 deathAccuracy: exact
 deathNote: 灵帝纪建宁元年九月丁亥「中常侍曹节矫诏诛太傅陈蕃、大将军窦武」；传文「武、绍走，诸军追围之，皆自杀，枭首洛阳都亭」。
+activePlaces:
+  - luoyang
 title: 大将军，桓思窦后之父，谋诛群阉不果
 tags:
   - 东汉

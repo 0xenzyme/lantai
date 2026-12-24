@@ -11,8 +11,11 @@ categories:
 birth: 321
 birthAccuracy: approx
 birthNote: 咸康七年（341）崩，年二十一，虚岁上推生年。
+birthPlaceId: changan
 death: 341
 deathAccuracy: exact
+activePlaces:
+  - nanjing
 title: 成恭杜皇后，纳采之日一夜齿尽生
 tags:
   - 晋

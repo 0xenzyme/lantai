@@ -4,77 +4,161 @@ status: published
 name: 开国皇帝
 category: politics
 listType: curated
-listBasis: 选取秦至清主要王朝的开国、重建或定号君主共十九位作跨朝对照，将建立政权、称帝定号与完成统一分开读；蒙古与后金奠基者同定号、入关君主成组对照，兼收东汉、两晋、北魏、南宋与辽、金、西夏开国之君。
+listBasis: 选取秦至清主要王朝的开国、重建或定号君主共十九位作跨朝对照，将建立政权、称帝定号与完成统一分开读；蒙古与后金奠基者同定号、入关君主成组对照，兼收东汉、两晋、北魏、南宋与辽、金、西夏开国之君。成员按开国的形态分组，不再按时代排列。
 summary: 杨坚建隋在先，灭陈在后；赵匡胤建宋，北汉则到宋太宗时才归降；耶律阿保机、完颜阿骨打、李元昊则在边疆另立国号。从十九位君主的经历看，开国、定国号与统一各在何时发生。
 featuredOrder: 3
+memberGroups:
+  - id: yitong-wangchao
+    name: 一统王朝的开国
+    basis: 嬴政并六国后称始皇帝，刘邦在楚汉战后即皇帝位；刘秀鄗南称帝、重建汉室；司马炎受魏禅建西晋，灭吴后统一；杨坚受北周禅建隋，在位时灭陈；李渊受隋禅建唐；赵匡胤陈桥兵变后即位建宋；朱元璋即皇帝位，定国号为明。
+    sources:
+      - work: 史记
+        part: 卷六《秦始皇本纪》、卷八《高祖本纪》
+        kind: classic
+      - work: 后汉书
+        part: 卷一上、卷一下《光武帝纪》
+        kind: classic
+      - work: 晋书
+        part: 卷三《武帝纪》
+        kind: classic
+      - work: 隋书
+        part: 卷一、卷二《高祖纪》
+        kind: classic
+      - work: 旧唐书
+        part: 卷一《高祖本纪》
+        kind: classic
+      - work: 宋史
+        part: 卷一至卷三《太祖本纪》
+        kind: classic
+      - work: 明史
+        part: 卷一至卷三《太祖本纪》
+        kind: classic
+  - id: nandu-xutong
+    name: 南渡续统
+    basis: 司马睿渡江镇建康，永嘉乱后即位建东晋；赵构在靖康之变后于南京应天府即位，建南宋。两人都在旧都陷落后南渡续统。
+    sources:
+      - work: 晋书
+        part: 卷六《元帝纪》
+        kind: classic
+      - work: 宋史
+        part: 卷二十四《高宗本纪一》
+        kind: classic
+  - id: beifang-xibei
+    name: 北方与西北立国
+    basis: 拓跋珪复代建魏，登国称王、天兴称帝，定都平城；耶律阿保机统一契丹诸部，神册元年称帝建国；李元昊筑坛称帝，建国大夏；完颜阿骨打起兵反辽，收国元年称帝建国大金。四国在北方与西北自建国号，与中原王朝长期并峙。
+    sources:
+      - work: 魏书
+        part: 卷二《太祖纪》
+        kind: classic
+      - work: 辽史
+        part: 卷一、卷二《太祖本纪》
+        kind: classic
+      - work: 宋史
+        part: 卷四百八十五《夏国传上》
+        kind: classic
+      - work: 金史
+        part: 卷二《太祖本纪》
+        kind: classic
+  - id: dianji-dinghao
+    name: 奠基、定号与入关
+    basis: 铁木真在斡难河源受推戴，为蒙古奠基，定国号为大元的则是忽必烈；努尔哈赤建后金、皇太极定国号为大清、福临顺治元年迁都北京。两组各收奠基者与定号者，清朝再加入关后的第一位皇帝。
+    sources:
+      - work: 元史
+        part: 卷一《太祖本纪》、卷七《世祖本纪四》
+        kind: classic
+      - work: 清史稿
+        part: 卷一《太祖本纪》、卷三《太宗本纪二》、卷四《世祖本纪一》
+        kind: classic
 members:
   - id: ying-zheng
     order: 1
+    groupId: yitong-wangchao
     featured: true
     role: 并六国后称始皇帝
   - id: liu-bang
     order: 2
+    groupId: yitong-wangchao
     featured: true
     role: 楚汉战后即皇帝位，建立汉朝
   - id: liu-xiu
     order: 3
+    groupId: yitong-wangchao
     role: 鄗南称帝，平定群雄，重建汉室
   - id: sima-yan
     order: 4
+    groupId: yitong-wangchao
     role: 受魏禅建西晋，太康元年灭吴统一
-  - id: sima-rui
-    order: 5
-    role: 渡江镇建康，永嘉乱后即位建东晋
-  - id: tuoba-gui
-    order: 6
-    role: 复代建魏，登国称王、天兴称帝，定都平城
   - id: yang-jian
-    order: 7
+    order: 5
+    groupId: yitong-wangchao
     featured: true
     role: 受北周禅建隋，在位时灭陈
   - id: li-yuan
-    order: 8
+    order: 6
+    groupId: yitong-wangchao
     role: 受隋禅建唐，改元武德
-  - id: yelv-abaoji
-    order: 9
-    role: 统一契丹诸部，神册元年称帝建国
   - id: zhao-kuangyin
-    order: 10
+    order: 7
+    groupId: yitong-wangchao
     featured: true
     role: 陈桥兵变后即位建宋
-  - id: li-yuanhao
-    order: 11
-    role: 天授礼法延祚元年筑坛称帝，建国大夏
-  - id: wanyan-aguda
-    order: 12
-    role: 起兵反辽，收国元年称帝建国大金
-  - id: zhao-gou
-    order: 13
-    role: 靖康之变后于南京应天府即位，建南宋
-  - id: tie-mu-zhen
-    order: 14
-    role: 在斡难河源受推戴，为蒙古奠基
-  - id: hu-bi-lie
-    order: 15
-    role: 定国号为大元，灭南宋统一中原
   - id: zhu-yuanzhang
-    order: 16
+    order: 8
+    groupId: yitong-wangchao
     featured: true
     role: 即皇帝位，定国号为明，建元洪武
+  - id: sima-rui
+    order: 9
+    groupId: nandu-xutong
+    role: 渡江镇建康，永嘉乱后即位建东晋
+  - id: zhao-gou
+    order: 10
+    groupId: nandu-xutong
+    role: 靖康之变后于南京应天府即位，建南宋
+  - id: tuoba-gui
+    order: 11
+    groupId: beifang-xibei
+    role: 复代建魏，登国称王、天兴称帝，定都平城
+  - id: yelv-abaoji
+    order: 12
+    groupId: beifang-xibei
+    role: 统一契丹诸部，神册元年称帝建国
+  - id: li-yuanhao
+    order: 13
+    groupId: beifang-xibei
+    role: 天授礼法延祚元年筑坛称帝，建国大夏
+  - id: wanyan-aguda
+    order: 14
+    groupId: beifang-xibei
+    role: 起兵反辽，收国元年称帝建国大金
+  - id: tie-mu-zhen
+    order: 15
+    groupId: dianji-dinghao
+    role: 在斡难河源受推戴，为蒙古奠基
+  - id: hu-bi-lie
+    order: 16
+    groupId: dianji-dinghao
+    role: 定国号为大元，灭南宋统一中原
   - id: nu-er-ha-chi
     order: 17
+    groupId: dianji-dinghao
     role: 建后金，建元天命
   - id: hong-taiji
     order: 18
+    groupId: dianji-dinghao
     role: 定国号为大清，改元崇德
   - id: fu-lin
     order: 19
+    groupId: dianji-dinghao
     role: 顺治元年迁都北京，清朝入关后第一位皇帝
 relations:
   - source: tie-mu-zhen
     target: hu-bi-lie
     type: kin
   - source: nu-er-ha-chi
+    target: hong-taiji
+    type: kin
+  - source: fu-lin
     target: hong-taiji
     type: kin
 events:

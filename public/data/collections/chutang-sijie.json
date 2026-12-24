@@ -73,6 +73,7 @@
     {
       "id": "wang-bo-zian",
       "order": 1,
+      "featured": true,
       "role": "赴交趾省父，途中在江上作《采莲赋》"
     },
     {
@@ -106,6 +107,41 @@
       "source": "pei-xing-jian",
       "target": "li-jing-xuan",
       "type": "peer"
+    },
+    {
+      "source": "wang-bo-zian",
+      "target": "yang-jiong",
+      "type": "peer"
+    },
+    {
+      "source": "lu-zhaolin",
+      "target": "yang-jiong",
+      "type": "peer"
+    },
+    {
+      "source": "luo-binwang",
+      "target": "yang-jiong",
+      "type": "peer"
+    },
+    {
+      "source": "li-jing-xuan",
+      "target": "wang-bo-zian",
+      "type": "peer"
+    },
+    {
+      "source": "li-jing-xuan",
+      "target": "yang-jiong",
+      "type": "peer"
+    },
+    {
+      "source": "li-jing-xuan",
+      "target": "lu-zhaolin",
+      "type": "peer"
+    },
+    {
+      "source": "li-jing-xuan",
+      "target": "luo-binwang",
+      "type": "peer"
     }
   ],
   "dynasties": [
@@ -119,6 +155,33 @@
     "works"
   ],
   "defaultView": "overview",
+  "path": [
+    {
+      "label": "杨炯论四杰的排次：「愧在卢前，耻居王后」",
+      "person": "yang-jiong",
+      "view": "relations"
+    },
+    {
+      "label": "王勃：赴交趾省父，江上作《采莲赋》",
+      "person": "wang-bo-zian",
+      "view": "works"
+    },
+    {
+      "label": "卢照邻：病中的《释疾文》",
+      "person": "lu-zhaolin",
+      "view": "works"
+    },
+    {
+      "label": "骆宾王：《帝京篇》与扬州军中的檄书",
+      "person": "luo-binwang",
+      "view": "works"
+    },
+    {
+      "label": "李敬玄与裴行俭：怎样看四杰的仕途",
+      "person": "li-jing-xuan",
+      "view": "relations"
+    }
+  ],
   "sources": [
     {
       "work": "旧唐书",
@@ -452,6 +515,90 @@
       "directed": false,
       "notes": [
         "同典选十余年，时称裴、李"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    },
+    {
+      "source": "wang-bo-zian",
+      "target": "yang-jiong",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "炯谓人曰吾愧在卢前耻居王后，时议以为然；海内称王杨卢骆四杰"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    },
+    {
+      "source": "lu-zhaolin",
+      "target": "yang-jiong",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "愧在卢前：炯与照邻同列王杨卢骆四杰"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    },
+    {
+      "source": "luo-binwang",
+      "target": "yang-jiong",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "炯与王勃、卢照邻、宾王以文词齐名，海内称为王杨卢骆，亦号四杰"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    },
+    {
+      "source": "li-jing-xuan",
+      "target": "wang-bo-zian",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "李敬玄尤重杨炯、卢照邻、骆宾王与勃四人，谓必当显贵"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    },
+    {
+      "source": "li-jing-xuan",
+      "target": "yang-jiong",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "李敬玄尤重炯与王勃等四人"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    },
+    {
+      "source": "li-jing-xuan",
+      "target": "lu-zhaolin",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "李敬玄尤重照邻等四人"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    },
+    {
+      "source": "li-jing-xuan",
+      "target": "luo-binwang",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "李敬玄尤重宾王等四人"
       ],
       "topicIds": [
         "tang"

@@ -14,6 +14,8 @@ birthAccuracy: approx
 birthNote: 生年据元丰六年（1083）卒时年五十七逆推。
 death: 1083
 deathAccuracy: exact
+activePlaces:
+  - suizhou
 title: 取绥州、谋横山的关中「三种」名将
 tags:
   - 宋

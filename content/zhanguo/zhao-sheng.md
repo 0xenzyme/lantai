@@ -51,6 +51,7 @@ experiences:
       - work: 史記
         part: 平原君虞卿列傳
         kind: classic
+    personalActivity: true
   - id: zhaosheng-chu
     label: 赴楚求援、毛遂入盟
     yearAccuracy: unknown

@@ -12,6 +12,9 @@ primary: minister
 birthAccuracy: unknown
 death: 430
 deathAccuracy: exact
+activePlaces:
+  - jiangling
+  - nanjing
 title: 宋武帝心腹，宋初佐命之臣
 sources:
   - work: 宋书

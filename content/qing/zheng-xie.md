@@ -13,10 +13,13 @@ categories:
 primary: painting
 birth: 1693
 birthAccuracy: exact
-birthNote: 《郑板桥集》附年表载康熙三十二年十月二十五日生。
+birthNote: 《郑板桥集》附年表载康熙三十二年十月二十五日生。籍里兴化，清属扬州府，今属泰州。
+birthPlaceId: yangzhou
 death: 1766
 deathAccuracy: exact
 deathNote: 附年表载乾隆三十年十二月十二日卒，合公历1766年1月22日。通常将乾隆三十年简称1765年，卒日已过公历元旦。
+activePlaces:
+  - yangzhou
 title: 潍县知县，六分半书作者
 aliases:
   - 郑板桥

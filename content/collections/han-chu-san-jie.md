@@ -64,7 +64,6 @@ views:
   - timeline
   - relations
   - events
-  - works
 defaultView: overview
 path:
   - label: 南宫论功：刘邦如何解释取胜

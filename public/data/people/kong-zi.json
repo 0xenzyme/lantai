@@ -312,6 +312,78 @@
       "topicIds": [
         "chunqiu"
       ]
+    },
+    {
+      "source": "lao-zi",
+      "target": "kong-zi",
+      "type": "mentor",
+      "directed": true,
+      "notes": [
+        "孔子适周问礼于老子，归而叹其犹龙（《史记》卷63·老子韩非列传：「孔子適周，將問禮於老子」）"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    },
+    {
+      "source": "kong-zi",
+      "target": "min-sun",
+      "type": "mentor",
+      "directed": true,
+      "notes": [
+        "闵损少孔子十五岁，孔子称其孝（《史记》卷67·仲尼弟子列传：「孝哉閔子騫！人不閒於其父母昆弟之言」）"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    },
+    {
+      "source": "kong-zi",
+      "target": "ran-yong",
+      "type": "mentor",
+      "directed": true,
+      "notes": [
+        "仲弓问政，孔子答以出门如见大宾，又称雍也可使南面（《史记》卷67·仲尼弟子列传：「出門如見大賓，使民如承大祭」）"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    },
+    {
+      "source": "kong-zi",
+      "target": "yan-yan",
+      "type": "mentor",
+      "directed": true,
+      "notes": [
+        "子游受业为武城宰，孔子过闻弦歌之声（《史记》卷67·仲尼弟子列传：「子游既已受業，爲武城宰。孔子過，聞弦歌之聲」）"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    },
+    {
+      "source": "kong-zi",
+      "target": "zhuansun-shi",
+      "type": "mentor",
+      "directed": true,
+      "notes": [
+        "子张问干禄，孔子答以多闻阙疑、慎言其余（《史记》卷67·仲尼弟子列传：「多聞闕疑，慎言其餘，則寡尤」）"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    },
+    {
+      "source": "kong-zi",
+      "target": "zuo-qiuming",
+      "type": "contact",
+      "directed": false,
+      "notes": [
+        "孔子自言与左丘明同以巧言令色为耻；史又称左丘明因孔子史记作左氏春秋（《论语》公冶长：「左丘明恥之，丘亦恥之」；《史记》卷14·十二诸侯年表：「因孔子史記具論其語，成左氏春秋」）"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
     }
   ],
   "events": [
@@ -387,6 +459,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {

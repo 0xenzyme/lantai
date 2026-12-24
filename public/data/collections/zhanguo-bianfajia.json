@@ -125,16 +125,19 @@
     {
       "id": "li-kui-wei",
       "order": 1,
+      "featured": true,
       "role": "为魏文侯作尽地力之教，主张按收成买入或发售粮食"
     },
     {
       "id": "wu-qi",
       "order": 2,
+      "featured": true,
       "role": "在楚国为相，裁去不急之官，削减疏远公族的待遇以养战士"
     },
     {
       "id": "shang-yang",
       "order": 3,
+      "featured": true,
       "role": "在秦国以军功定爵赏，使耕织所得粟帛多者免役"
     },
     {
@@ -187,6 +190,16 @@
       "source": "ying-quliang",
       "target": "shang-yang",
       "type": "ruler-subject"
+    },
+    {
+      "source": "wei-wenhou",
+      "target": "wu-qi",
+      "type": "ruler-subject"
+    },
+    {
+      "source": "li-kui-wei",
+      "target": "wu-qi",
+      "type": "peer"
     }
   ],
   "events": [
@@ -384,6 +397,9 @@
         "han-guo"
       ],
       "gender": "male",
+      "activePlaces": [
+        "xinzheng"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -415,6 +431,9 @@
         "zhao"
       ],
       "gender": "male",
+      "activePlaces": [
+        "handan"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -585,6 +604,10 @@
           "personId": "zhou-weiliewang"
         },
         {
+          "text": "西门豹",
+          "personId": "ximen-bao"
+        },
+        {
           "text": "吴起",
           "personId": "wu-qi"
         },
@@ -714,6 +737,18 @@
       ]
     },
     {
+      "source": "wei-wenhou",
+      "target": "wu-qi",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "文侯礼贤，用吴起守西河，秦人不敢东向"
+      ],
+      "topicIds": [
+        "zhanguo"
+      ]
+    },
+    {
       "source": "chu-daowang",
       "target": "wu-qi",
       "type": "ruler-subject",
@@ -732,6 +767,18 @@
       "directed": true,
       "notes": [
         "魏文侯任悝为相，作尽地力之教，著《法经》六篇，魏以是先富强"
+      ],
+      "topicIds": [
+        "zhanguo"
+      ]
+    },
+    {
+      "source": "li-kui-wei",
+      "target": "wu-qi",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "魏文侯问吴起为人，李克评其用兵，文侯以为将"
       ],
       "topicIds": [
         "zhanguo"

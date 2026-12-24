@@ -12,8 +12,14 @@ primary: chancellor
 birth: 687
 birthAccuracy: approx
 birthNote: 两唐书本传均云宝应元年卒、年七十六，不载生年。旧唐书代宗纪系十二月庚戌。以宝应元年为762，按虚岁逆推得687，故作约数。
+birthPlaceId: changan
 death: 762
 deathAccuracy: exact
+activePlaces:
+  - changan
+  - fengxiang
+  - lingwu
+  - chengdu
 title: 天宝末宰相，从幸蜀，宝应元年卒
 tags:
   - 唐

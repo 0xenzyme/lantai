@@ -10,8 +10,13 @@ categories:
   - chancellor
 primary: chancellor
 birthAccuracy: unknown
+birthPlaceId: xuzhou
 death: 874
 deathAccuracy: exact
+activePlaces:
+  - changan
+  - jiangling
+  - taiyuan
 title: 懿宗贤相，谏同昌狱
 sources:
   - work: 新唐书
@@ -30,6 +35,7 @@ experiences:
       - work: 旧唐书
         part: 卷177·列传第一百二十七·刘瞻
         kind: classic
+    personalActivity: true
   - id: return-chancellor-death
     label: 僖宗召复相三月卒
     year: 874
@@ -40,6 +46,7 @@ experiences:
       - work: 新唐书
         part: 卷181·列传第一百一十六·刘瞻
         kind: classic
+    personalActivity: true
 ---
 
 刘瞻，字几之，其先出彭城，后徙桂阳。太和初进士及第，又登博学宏词，历盐铁府辟署、太常博士。宰相刘瑑以同宗待之，荐入翰林，历中书舍人、承旨。咸通年间外任河东节度使，入为中书侍郎、同平章事，与懿宗朝大政委寄。旧传还载他曾入拜京兆尹，再任户部侍郎、翰林学士；咸通十年以本官同平章事，加中书侍郎，兼刑部尚书、集贤殿大学士。

@@ -62,9 +62,9 @@ test('李白局部图谱正确提取一度人物与关系连线', () => {
 
   assert.equal(nodes[0].id, 'li-bai');
   assert.equal(nodes[0].isCenter, true);
-  // 李白现在包含 8 条显式关联关系 (杜甫、唐玄宗、高适、永王李璘、孟浩然、王维、郭子仪、白居易)
-  assert.equal(nodes.length, 9); // 1 中心 + 8 关联
-  assert.equal(edges.length, 8);
+  // 李白现在包含 9 条显式关联关系 (杜甫、唐玄宗、高适、永王李璘、孟浩然、王维、郭子仪、白居易、贺知章)
+  assert.equal(nodes.length, 10); // 1 中心 + 9 关联
+  assert.equal(edges.length, 9);
 
   const targetIds = new Set(nodes.map((n) => n.id));
   assert.ok(targetIds.has('du-fu'));
@@ -75,6 +75,7 @@ test('李白局部图谱正确提取一度人物与关系连线', () => {
   assert.ok(targetIds.has('wang-wei'));
   assert.ok(targetIds.has('guo-zi-yi'));
   assert.ok(targetIds.has('bai-ju-yi'));
+  assert.ok(targetIds.has('he-zhizhang'));
 });
 
 test('杜甫局部图谱正确提取盛唐文人圈与政治圈多维关系网络', () => {
@@ -105,8 +106,8 @@ test('李隆基关系网：节点记全关系类型，关系多的图给分类�
   assert.equal(nodes[0].id, 'li-long-ji');
   assert.equal(nodes[0].isCenter, true);
   assert.equal(nodes[0].types.length, 4, '中心人物记全涉及的关系类型');
-  assert.equal(nodes.length, 38); // 1 中心 + 37 关联人物（随专题关系编译增量更新）
-  assert.equal(edges.length, 38);
+  assert.equal(nodes.length, 42); // 1 中心 + 41 关联人物（随专题关系编译增量更新）
+  assert.equal(edges.length, 42);
 
   assert.ok(nodes.some((n) => n.id === 'gao-xian-zhi'));
   assert.ok(nodes.some((n) => n.id === 'ge-shu-han'));
@@ -135,8 +136,9 @@ test('关系图只有一种呈现：页内没有展开大图的入口，关系�
   assert.match(panel, /<svg viewBox="0 0 933 505" class="lt-local-graph-svg"/, '关系多的先看图，图直接画在页内');
   assert.doesNotMatch(page, /expand-modal|展开大图|lt-person-graph-dialog|lt-graph-node-initial|lt-graph-node-halo/);
 
-  // 李白只有几条关系：先给列表，不给分类筛选，也不在页内放查找框。
-  const sparse = renderPersonDetail(liBai, library);
+  // 只有几条关系的人物（如仅 6 条边的孟浩然）：先给列表，不给分类筛选，也不在页内放查找框。
+  const mengHaoRan = JSON.parse(readFileSync('public/data/people/meng-hao-ran.json', 'utf8')) as PersonDetail;
+  const sparse = renderPersonDetail(mengHaoRan, library);
   assert.match(sparse, /lt-person-relations-panel" aria-labelledby="person-relations" data-relation-sparse>/);
   assert.match(sparse, /data-person-relation-mode="list" aria-pressed="true"/);
   assert.doesNotMatch(sparse, /data-graph-filter=/);

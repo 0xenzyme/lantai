@@ -14,6 +14,10 @@ birthAccuracy: approx
 birthNote: 生年无史料直书，由卒年与享年虚岁上推。据「永明三年，薨…僧虔時年六十」raw/南朝/南齊書/卷33.md:46
 death: 485
 deathAccuracy: exact
+activePlaces:
+  - nanjing
+  - suzhou
+  - changsha
 title: 南齐重臣，善书，兼明礼乐
 sources:
   - work: 南齐书

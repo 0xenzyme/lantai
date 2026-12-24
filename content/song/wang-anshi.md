@@ -96,6 +96,7 @@ experiences:
       - work: 宋史
         part: 卷三百二十七·列传第八十六·王安石
         kind: classic
+    personalActivity: true
   - id: xining-bianfa
     label: 熙宁二年拜参知政事旋拜相，推行青苗募役市易保甲等变法
     yearAccuracy: unknown
@@ -127,6 +128,7 @@ experiences:
       - work: 宋史
         part: 卷三百二十七·列传第八十六·王安石
         kind: classic
+    personalActivity: true
 ---
 
 王安石字介甫，抚州临川人。少好读书，下笔成章，博闻强记。庆历二年（1042）登进士第四名，初签书淮南判官，后历知鄞县、常州及提点江东刑狱。在鄞县任内试行“贷谷与民、立息以偿”并兴修水利，大见成效。嘉祐三年（1058）入为度支判官，向宋仁宗上长达万言之《上仁宗皇帝言事书》，尖锐指出北宋内外“患在不知法度，理财无方”，呼吁“改易更革”天下法度。然仁宗宽厚守成未予采纳，安石遂累辞馆职，声望震动海内士大夫。

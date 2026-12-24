@@ -16,6 +16,11 @@ birthNote: 《辽史·景宗纪》载保宁三年十二月己丑皇子隆绪生�
 death: 1031
 deathAccuracy: exact
 deathNote: 《辽史·圣宗纪》载太平十一年（1031）六月丁丑朔、己卯帝崩于大福河之北行宫，年六十一，在位四十九年；景福元年闰十月上尊谥文武大孝宣皇帝，庙号圣宗。
+activePlaces:
+  - qigouguan
+  - chanzhou
+  - beijing
+  - shangjing-liao
 title: 辽圣宗，澶渊定盟的辽帝
 tags:
   - 辽
@@ -42,6 +47,7 @@ experiences:
       - work: 辽史
         part: 圣宗本纪
         kind: classic
+    personalActivity: true
   - id: qigou-dabai-song
     label: 歧沟关大败宋军
     year: 986
@@ -52,6 +58,7 @@ experiences:
       - work: 辽史
         part: 圣宗本纪
         kind: classic
+    personalActivity: true
   - id: chanyuan-zhimeng
     label: 澶渊之盟
     event: chanyuan-zhimeng
@@ -70,6 +77,7 @@ experiences:
       - work: 辽史
         part: 圣宗本纪
         kind: classic
+    personalActivity: true
   - id: zijiang-fa-gaoli
     label: 自将伐高丽
     year: 1010
@@ -80,6 +88,7 @@ experiences:
       - work: 辽史
         part: 圣宗本纪
         kind: classic
+    personalActivity: true
 ---
 
 耶律隆绪是辽景宗耶律贤的长子，母亲是睿智皇后萧氏，小字文殊奴。《辽史》说他「幼喜书翰，十岁能诗」，成年后又「精射法，晓音律，好绘画」。乾亨二年（980），封梁王。乾亨四年（982）九月，景宗行猎得病，次焦山，崩于行在；隆绪即皇帝位于柩前，时年十二岁，遗诏命军国大事听皇后裁断。统和元年（983），群臣上皇太后尊号曰承天皇太后，改元统和；此后皇太后临朝听政近三十年，隆绪多随太后出征四邻。

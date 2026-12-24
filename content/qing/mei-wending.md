@@ -13,6 +13,8 @@ birth: 1633
 birthAccuracy: exact
 death: 1721
 deathAccuracy: exact
+activePlaces:
+  - beijing
 title: 清初历算大家
 sources:
   - work: 清史稿

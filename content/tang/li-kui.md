@@ -14,6 +14,9 @@ birthAccuracy: approx
 birthNote: 旧唐书本传记兴元元年四月卒，年七十四。原典不载生年，按虚岁自784上推为711
 death: 784
 deathAccuracy: exact
+activePlaces:
+  - changan
+  - luoyang
 title: 肃宗朝宰相，兴元元年四月卒，年七十四
 tags:
   - 唐

@@ -2,6 +2,8 @@
 id: hedong-xueshi
 status: published
 name: 河东薛氏
+aliases:
+  - 汾阴薛氏
 category: era
 listType: curated
 listBasis: 五份列传写河东汾阴，仁贵本传写绛州龙门、河东薛氏南祖房、薛安都六世孙。举与长子仁杲的父子关系写在本传里。道衡写祖聪、父孝通，世雄写父回、其先寓居关中。这几支彼此没有连成一谱。
@@ -49,10 +51,12 @@ members:
   - id: xue-ren-gui
     order: 2
     groupId: andu-line
+    featured: true
     role: 绛州龙门人；本传称南祖房之后，薛安都六世孙
   - id: xue-ju
     order: 3
     groupId: ju-line
+    featured: true
     role: 河东汾阴人，父薛汪迁金城；隋末起兵，称西秦
   - id: xue-rengao
     order: 4
@@ -61,6 +65,7 @@ members:
   - id: xue-daoheng
     order: 5
     groupId: daoheng-line
+    featured: true
     role: 河东汾阴人，祖聪、父孝通；年十三讲《左氏传》
   - id: xue-shixiong
     order: 6
@@ -89,6 +94,16 @@ views:
   - events
   - works
 defaultView: overview
+path:
+  - label: 大非川之战：薛仁贵统军遭遇了什么
+    event: dafeichuan-zhizhan
+    view: events
+  - label: 唐灭高句丽：薛仁贵如何屡立战功
+    event: tang-mie-gaogouli
+    view: events
+  - label: 六世之隔：薛安都与薛仁贵
+    person: xue-ren-gui
+    view: relations
 sources:
   - work: 魏书
     part: 卷六十一·薛安都传

@@ -14,8 +14,15 @@ categories:
 primary: monarch
 birth: 363
 birthAccuracy: exact
+birthPlaceId: xuzhou
 death: 422
 deathAccuracy: exact
+activePlaces:
+  - nanjing
+  - zhenjiang
+  - changan
+  - jiangling
+  - xuzhou
 title: 北府将出身，灭南燕后秦，代晋建宋
 tags:
   - 东晋

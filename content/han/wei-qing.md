@@ -48,6 +48,7 @@ experiences:
       - work: 史记
         part: 卷111·卫将军骠骑列传
         kind: classic
+    personalActivity: true
   - id: henan-zhizhan
     label: 出云中取河南地，置朔方郡
     yearAccuracy: unknown
@@ -67,6 +68,7 @@ experiences:
       - work: 史记
         part: 卷111·卫将军骠骑列传
         kind: classic
+    personalActivity: true
   - id: mobei-zhizhan
     label: 漠北围单于，追至赵信城
     yearAccuracy: unknown

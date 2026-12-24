@@ -123,6 +123,13 @@
   "events": [
     {
       "id": "handan-zhizhan",
+      "activityDate": {
+        "year": -259,
+        "yearAccuracy": "exact",
+        "yearNote": "《史記·白起王翦列傳》「其九月，秦復發兵，使五大夫王陵攻趙邯鄲」（昭王四十八年，前259）；《資治通鑑》卷5赧王五十八年（前257）「魏公子無忌大破秦師於邯鄲下，王齕解邯鄲圍走」。主錨取围城之始前259，解围在257。",
+        "endYear": -257,
+        "endYearAccuracy": "exact"
+      },
       "roles": [
         "person"
       ]
@@ -213,8 +220,8 @@
     {
       "id": "huangxie-handan",
       "label": "率楚兵救邯郸",
-      "event": "handan-zhizhan",
       "yearAccuracy": "unknown",
+      "event": "handan-zhizhan",
       "note": "春申君相楚五年，邯郸告急，楚遣其将兵往救；年地继承公共事件。",
       "sources": [
         {
@@ -223,6 +230,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {

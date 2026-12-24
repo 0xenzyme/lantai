@@ -36,7 +36,57 @@
       "lane": "general"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "zhu-houcong",
+      "target": "zhang-jing",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 1554,
+      "notes": [
+        "嘉靖三十三年命张经总督江南、江北、浙江、山东、福建、湖广诸军讨倭（明史卷205·张经传：「命經不解部務，總督江南、江北、浙江、山東、福建、湖廣諸軍」）"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "yan-song",
+      "target": "zhang-jing",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "赵文华密疏劾经，帝问严嵩，嵩对如文华指，帝遂逮经论死（明史卷308·严嵩传：「張經、李天寵、王忬之死，嵩皆有力焉」）"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "yu-dayou",
+      "target": "zhang-jing",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "张经以俞大猷督永顺兵，与卢镗、汤克宽合战王江泾，斩贼首一千九百余级（明史卷205·张经传：「以大猷督永順兵由泖湖趨平望」）"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "hu-zongxian",
+      "target": "zhang-jing",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "赵文华与浙江巡按胡宗宪比，屡趋张经进兵，经守便宜不听（明史卷205·张经传：「與浙江巡按胡宗憲比，屢趨經進兵」）"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    }
+  ],
   "events": [],
   "collections": [
     "mingdai-kangwo-mingjiang"
@@ -55,6 +105,20 @@
       "work": "明史",
       "part": "卷18·世宗本紀二",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "俞大猷",
+      "personId": "yu-dayou"
+    },
+    {
+      "text": "胡宗宪",
+      "personId": "hu-zongxian"
+    },
+    {
+      "text": "严嵩",
+      "personId": "yan-song"
     }
   ]
 }

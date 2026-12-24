@@ -2,6 +2,9 @@
 id: jingzhao-dushi
 status: published
 name: 京兆杜氏
+aliases:
+  - 京兆杜陵杜氏
+  - 城南杜氏
 category: era
 listType: curated
 listBasis: 按现有列传能写明的郡望与世系分成四组。杜陵阳本传称自己是杜预曾孙；杜牧本传称自己是杜预之后、杜佑之孙。杜如晦写杜徽之后，杜黄裳只写京兆籍与城南杜氏乡里。各组之间，档案没有连成一谱。
@@ -48,6 +51,7 @@ members:
   - id: du-yu
     order: 1
     groupId: du-yu-line
+    featured: true
     role: 京兆杜陵人，祖杜畿、父杜恕；以镇南大将军都督荆州，分路伐吴
   - id: du-lingyang
     order: 2
@@ -60,15 +64,22 @@ members:
   - id: du-mu
     order: 4
     groupId: du-you-line
+    featured: true
     role: 京兆万年人；本传称杜预之后、杜佑之孙，作《阿房宫赋》并注《孙子》
   - id: du-ru-hui
     order: 5
     groupId: du-hui-line
+    featured: true
     role: 京兆杜陵人，杜徽之后；房玄龄说经营四方非此人不可
   - id: du-huang-shang
     order: 6
     groupId: chengnan
     role: 旧书作京兆杜陵人，新书作京兆万年人；德宗称其居地为城南杜氏乡里
+relatedPeople:
+  - id: sima-yan-cheng
+    role: 姻亲：晋成帝，咸康二年立杜陵阳为皇后
+  - id: wei-zhi-yi
+    role: 姻亲：杜黄裳的女婿
 relations:
   - source: du-yu
     target: du-lingyang
@@ -78,6 +89,15 @@ relations:
     type: kin
   - source: du-yu
     target: du-mu
+    type: kin
+  - source: du-lingyang
+    target: sima-yan-cheng
+    type: kin
+  - source: du-mu
+    target: du-you
+    type: peer
+  - source: du-huang-shang
+    target: wei-zhi-yi
     type: kin
 events:
   - jin-mie-wu-zhizhan
@@ -93,6 +113,16 @@ views:
   - events
   - works
 defaultView: overview
+path:
+  - label: 晋灭吴之战：杜预如何分路进兵
+    event: jin-mie-wu-zhizhan
+    view: events
+  - label: 自称杜预之后：杜牧与杜佑、杜预
+    person: du-mu
+    view: relations
+  - label: 翁婿同议：杜黄裳让韦执谊请太子监国
+    person: wei-zhi-yi
+    view: relations
 sources:
   - work: 晋书
     part: 杜预传；后妃传·成恭杜皇后；卷九十三·外戚传·杜乂

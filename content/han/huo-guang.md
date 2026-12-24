@@ -67,6 +67,7 @@ experiences:
       - work: 汉书
         part: 卷068·霍光金日磾传
         kind: classic
+    personalActivity: true
   - id: fei-changyiwang
     label: 废昌邑王，迎立宣帝
     yearAccuracy: unknown

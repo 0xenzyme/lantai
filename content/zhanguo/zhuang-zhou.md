@@ -10,7 +10,11 @@ categories:
   - thinker
 primary: thinker
 birthAccuracy: unknown
+birthNote: 籍里蒙，宋国之邑，在今商丘东北
+birthPlaceId: shangqiu
 deathAccuracy: unknown
+activePlaces:
+  - shangqiu
 title: 蒙漆园吏，以寓言著书
 aliases:
   - 庄周

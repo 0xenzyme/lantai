@@ -191,6 +191,58 @@
       "topicIds": [
         "qing"
       ]
+    },
+    {
+      "source": "guang-xu",
+      "target": "yang-shenxiu",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 1898,
+      "notes": [
+        "杨深秀与徐致靖先后疏请定国是，又连上书请设译书局、派王公游历，德宗皆报可（卷464·杨深秀传：「深秀乃與徐致靖先後疏請定國是」）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "guang-xu",
+      "target": "yang-rui",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 1898,
+      "notes": [
+        "召见面陈兴学练兵为救亡策；光绪帝下手诏密谕与刘光第、谭嗣同、林旭详悉筹议（卷464·杨锐传：「銳面陳興學、練兵為救亡策，稱旨」）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "guang-xu",
+      "target": "liu-guangdi",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 1898,
+      "notes": [
+        "召见力陈时危民困，上称善；章京任上竟日批答奏事，签识可否以待上裁（卷464·刘光第传：「力陳時危民困，外患日迫，亟宜虛懷圖治，上稱善」）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "guang-xu",
+      "target": "lin-xu",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 1898,
+      "notes": [
+        "以奏保人才召见，退而缮折上称善，命与谭嗣等同参机务，诏谕多旭起草（卷464·林旭传：「退繕摺，上稱善」）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
     }
   ],
   "events": [
@@ -289,7 +341,8 @@
           "part": "卷23·德宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "jiawu-zhanzheng",
@@ -342,6 +395,18 @@
       ],
       "proseLinks": {
         "note": [
+          {
+            "text": "杨锐",
+            "personId": "yang-rui"
+          },
+          {
+            "text": "林旭",
+            "personId": "lin-xu"
+          },
+          {
+            "text": "刘光第",
+            "personId": "liu-guangdi"
+          },
           {
             "text": "谭嗣同",
             "personId": "tan-sitong"
@@ -412,8 +477,24 @@
       "personId": "kang-youwei"
     },
     {
+      "text": "杨锐",
+      "personId": "yang-rui"
+    },
+    {
+      "text": "林旭",
+      "personId": "lin-xu"
+    },
+    {
+      "text": "刘光第",
+      "personId": "liu-guangdi"
+    },
+    {
       "text": "谭嗣同",
       "personId": "tan-sitong"
+    },
+    {
+      "text": "杨深秀",
+      "personId": "yang-shenxiu"
     },
     {
       "text": "荣禄",

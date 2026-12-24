@@ -57,6 +57,7 @@ experiences:
       - work: 后汉书
         part: 皇后纪第十下
         kind: classic
+    personalActivity: true
   - id: caocao-feng-tianzi
     label: 曹操奉天子迁都许
     yearAccuracy: unknown

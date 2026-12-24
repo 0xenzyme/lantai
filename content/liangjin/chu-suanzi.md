@@ -14,6 +14,8 @@ birthAccuracy: approx
 birthNote: 太元九年崩，年六十一，上推生年。
 death: 384
 deathAccuracy: exact
+activePlaces:
+  - nanjing
 title: 多次临朝的东晋太后
 tags:
   - 晋

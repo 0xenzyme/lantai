@@ -22,6 +22,10 @@
     "ming"
   ],
   "gender": "male",
+  "activePlaces": [
+    "beijing",
+    "suzhou"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -112,6 +116,30 @@
       "directed": false,
       "notes": [
         "共议移宫，朝野并称杨左；天启五年同日死于诏狱"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "wei-dazhong",
+      "target": "yang-lian",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "杨涟疏劾魏忠贤，大中率同官继上疏；天启五年与涟、左光斗同夕死于诏狱（明史卷244·魏大中传：「与涟、光斗同夕毙之」）"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "yang-lian",
+      "target": "zhao-nanxing",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "杨涟益与赵南星、左光斗、魏大中激扬讽议，务植善类（明史卷244·杨涟传：「涟益与赵南星、左光斗、魏大中辈激扬讽议，务植善类」）"
       ],
       "topicIds": [
         "ming"
@@ -222,6 +250,10 @@
           {
             "text": "左光斗",
             "personId": "zuo-guangdou"
+          },
+          {
+            "text": "魏大中",
+            "personId": "wei-dazhong"
           }
         ]
       }
@@ -275,6 +307,14 @@
     {
       "text": "魏忠贤",
       "personId": "wei-zhongxian"
+    },
+    {
+      "text": "赵南星",
+      "personId": "zhao-nanxing"
+    },
+    {
+      "text": "魏大中",
+      "personId": "wei-dazhong"
     },
     {
       "text": "魏广微",

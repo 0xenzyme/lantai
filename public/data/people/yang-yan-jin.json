@@ -20,6 +20,9 @@
     "jin"
   ],
   "gender": "female",
+  "activePlaces": [
+    "luoyang"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -57,7 +60,8 @@
   ],
   "events": [],
   "collections": [
-    "hongnong-yangshi"
+    "hongnong-yangshi",
+    "henei-simashi"
   ],
   "aliases": [
     "杨艳",
@@ -74,6 +78,11 @@
     {
       "collectionId": "hongnong-yangshi",
       "kind": "member"
+    },
+    {
+      "collectionId": "henei-simashi",
+      "kind": "related",
+      "role": "姻亲：晋武帝皇后，晋惠帝生母"
     }
   ],
   "bioLinks": [

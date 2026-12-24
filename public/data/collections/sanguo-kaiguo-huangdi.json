@@ -83,16 +83,19 @@
     {
       "id": "cao-pi",
       "order": 1,
+      "featured": true,
       "role": "承袭魏王位，后受汉帝禅让，改元黄初"
     },
     {
       "id": "liu-bei",
       "order": 2,
+      "featured": true,
       "role": "以汉中王身份在成都即帝位，改元章武"
     },
     {
       "id": "sun-quan",
       "order": 3,
+      "featured": true,
       "role": "先受封吴王，后在武昌即帝位，改元黄龙"
     }
   ],
@@ -117,6 +120,16 @@
       "source": "sun-quan",
       "target": "cao-cao",
       "type": "rival"
+    },
+    {
+      "source": "liu-bei",
+      "target": "sun-quan",
+      "type": "rival"
+    },
+    {
+      "source": "cao-pi",
+      "target": "sun-quan",
+      "type": "rival"
     }
   ],
   "events": [
@@ -133,8 +146,7 @@
     "members",
     "timeline",
     "relations",
-    "events",
-    "works"
+    "events"
   ],
   "defaultView": "overview",
   "path": [
@@ -456,6 +468,10 @@
           "personId": "zhou-yu"
         },
         {
+          "text": "程普",
+          "personId": "cheng-pu"
+        },
+        {
           "text": "吕范",
           "personId": "lv-fan"
         },
@@ -470,6 +486,10 @@
         {
           "text": "刘备",
           "personId": "liu-bei"
+        },
+        {
+          "text": "黄盖",
+          "personId": "huang-gai"
         },
         {
           "text": "关羽",
@@ -721,6 +741,30 @@
       "directed": false,
       "notes": [
         "赤壁联军抗曹"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "liu-bei",
+      "target": "sun-quan",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "赤壁并力，争荆州，夷陵相攻"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "cao-pi",
+      "target": "sun-quan",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "曹丕封权为吴王，权拒遣子入质后交兵"
       ],
       "topicIds": [
         "sanguo"

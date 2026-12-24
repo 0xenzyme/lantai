@@ -124,6 +124,21 @@
       "source": "zhong-sicheng",
       "target": "zheng-guangzu",
       "type": "contact"
+    },
+    {
+      "source": "bai-pu",
+      "target": "guan-hanqing",
+      "type": "peer"
+    },
+    {
+      "source": "guan-hanqing",
+      "target": "ma-zhiyuan",
+      "type": "peer"
+    },
+    {
+      "source": "bai-pu",
+      "target": "ma-zhiyuan",
+      "type": "peer"
     }
   ],
   "events": [
@@ -311,6 +326,9 @@
         "yuan"
       ],
       "gender": "male",
+      "activePlaces": [
+        "hangzhou"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -391,6 +409,42 @@
       "directed": true,
       "notes": [
         "汴京破后挈白朴北渡，抚育以至于成"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
+    },
+    {
+      "source": "bai-pu",
+      "target": "guan-hanqing",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "同为元曲前期大家，杂剧行于大都"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
+    },
+    {
+      "source": "guan-hanqing",
+      "target": "ma-zhiyuan",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "录鬼簿吊词共庚白关老齐肩"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
+    },
+    {
+      "source": "bai-pu",
+      "target": "ma-zhiyuan",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "录鬼簿吊词共庚白关老齐肩"
       ],
       "topicIds": [
         "yuan"

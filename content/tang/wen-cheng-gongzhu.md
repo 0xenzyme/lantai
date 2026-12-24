@@ -32,6 +32,7 @@ experiences:
       - work: 旧唐书
         part: 卷196上·列传第一百四十六上 吐蕃 文成公主
         kind: classic
+    personalActivity: true
   - id: yonglong-bingwei
     label: 永隆元年薨于逻些
     year: 680

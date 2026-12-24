@@ -13,6 +13,10 @@ birthAccuracy: approx
 birthNote: 《宋史》卷28记绍兴五年（1135）卒，卷428载享年八十三；按虚岁推算，1135−83＋1＝1053。生年未见明载，故1053仅作approx。
 death: 1135
 deathAccuracy: exact
+activePlaces:
+  - luoyang
+  - jiangling
+  - kaifeng
 title: 程门立雪，道南第一人
 tags:
   - 宋

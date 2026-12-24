@@ -11,8 +11,11 @@ categories:
   - official
 birthAccuracy: unknown
 birthNote: 传无卒年岁数，不编生年。
+birthPlaceId: xuxia
 death: 289
 deathAccuracy: exact
+activePlaces:
+  - luoyang
 title: 西晋尚书令，校正音律
 tags:
   - 晋

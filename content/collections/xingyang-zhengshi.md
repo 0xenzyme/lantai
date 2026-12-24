@@ -2,6 +2,9 @@
 id: xingyang-zhengshi
 status: published
 name: 荥阳郑氏
+aliases:
+  - 荥阳开封郑氏
+  - 开封郑氏
 category: era
 listType: curated
 listBasis: 依《后汉书》《晋书》及两《唐书》，收录东汉至唐代荥阳郑氏七人：既有汉晋开封郑兴、郑众、郑袤与东晋简文宣太后郑阿春，也涵盖《新唐书·宰相世系表》所列唐代北祖郑余庆、郑覃与科举世家郑畋。
@@ -30,6 +33,7 @@ memberGroups:
 members:
   - id: zheng-xing
     order: 1
+    featured: true
     groupId: kaifeng
     role: 带弟子随刘歆研习《左传》，又受托整理章句、训诂
   - id: zheng-zhong-dasinong
@@ -49,17 +53,25 @@ members:
     role: 以进士入仕，见太学荒废，奏请出文官俸钱修两京国子监
   - id: zheng-tan
     order: 6
+    featured: true
     groupId: beizu
     role: 奏请诸儒校定九经刻石，也向文宗提出停罢进士科
   - id: zheng-tian
     order: 7
+    featured: true
     role: 曾祖、祖父及父亲均登进士第，自己也在十八岁登第
+relatedPeople:
+  - id: sima-rui
+    role: 姻亲：郑阿春之夫；建武元年纳郑阿春为琅邪王夫人，即晋元帝
 relations:
   - source: zheng-xing
     target: zheng-zhong-dasinong
     type: kin
   - source: zheng-zhong-dasinong
     target: zheng-mao
+    type: kin
+  - source: sima-rui
+    target: zheng-achun
     type: kin
 events:
   - kaicheng-shijing
@@ -76,6 +88,22 @@ views:
   - relations
   - events
 defaultView: overview
+path:
+  - label: 郑兴与郑众：父子传习《左传》
+    person: zheng-xing
+    view: relations
+  - label: 郑袤：郑众玄孙，在济阴办学
+    person: zheng-mao
+    view: members
+  - label: 郑阿春：简文宣太后
+    person: zheng-achun
+    view: relations
+  - label: 开成石经刊刻
+    event: kaicheng-shijing
+    view: events
+  - label: 郑畋：曾祖以下四世登进士第
+    person: zheng-tian
+    view: members
 sources:
   - work: 后汉书
     part: 卷三十六·郑兴传

@@ -64,6 +64,7 @@ experiences:
       - work: 宋史
         part: 卷三百六十五·列传第一百二十四·岳飞
         kind: classic
+    personalActivity: true
   - id: xiangyang-shoufu
     label: 绍兴四年挥师北伐收复襄阳六郡，移屯鄂州成中兴首功
     yearAccuracy: unknown

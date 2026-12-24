@@ -1,5 +1,6 @@
 import { lazy, Suspense, useEffect, useState } from 'react';
 import { flushSync } from 'react-dom';
+import { redirectLegacyCollection } from '../routing';
 import { wireEntityLinks, wireReturnLinks, wireSiteLinks } from '../site/context';
 import { isTimelinePage, readBrowserLocation, type BrowserLocation } from './location';
 import { SITE_ROUTE_EVENT, TIMELINE_ROUTE_EVENT } from './navigation-events';
@@ -8,12 +9,21 @@ import { SitePage } from './SitePage';
 
 const TimelinePage = lazy(() => import('./TimelinePage').then((module) => ({ default: module.TimelinePage })));
 
+/** 地址带旧群像 id 时先换成规范地址，页面与年表读到的都是合并后的群像。 */
+function readRoute(): BrowserLocation {
+  const route = readBrowserLocation();
+  const redirect = redirectLegacyCollection(route.pathname, route.search, route.hash);
+  if (!redirect) return route;
+  history.replaceState(history.state, '', redirect);
+  return readBrowserLocation();
+}
+
 export function App() {
-  const [route, setRoute] = useState<BrowserLocation>(readBrowserLocation);
+  const [route, setRoute] = useState<BrowserLocation>(readRoute);
   const timeline = isTimelinePage(route);
 
   useEffect(() => {
-    const update = () => flushSync(() => setRoute(readBrowserLocation()));
+    const update = () => flushSync(() => setRoute(readRoute()));
     window.addEventListener('popstate', update);
     window.addEventListener('hashchange', update);
     window.addEventListener(SITE_ROUTE_EVENT, update);

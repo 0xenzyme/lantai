@@ -122,6 +122,10 @@
         "ming"
       ],
       "gender": "male",
+      "birthPlaceId": "jiangling",
+      "activePlaces": [
+        "beijing"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -163,6 +167,11 @@
         "ming"
       ],
       "gender": "male",
+      "birthPlaceId": "jiangling",
+      "activePlaces": [
+        "suzhou",
+        "beijing"
+      ],
       "lane": "",
       "proseLinks": {
         "bio": [
@@ -170,6 +179,11 @@
             "text": "国子监",
             "kind": "concept",
             "id": "shuyuan-taixue"
+          },
+          {
+            "text": "北京",
+            "kind": "place",
+            "id": "beijing"
           }
         ]
       }
@@ -195,9 +209,19 @@
         "ming"
       ],
       "gender": "male",
+      "birthPlaceId": "jiangling",
+      "activePlaces": [
+        "nanjing",
+        "huizhou"
+      ],
       "lane": "",
       "proseLinks": {
         "bio": [
+          {
+            "text": "徽州",
+            "kind": "place",
+            "id": "huizhou"
+          },
           {
             "text": "浔阳",
             "kind": "place",

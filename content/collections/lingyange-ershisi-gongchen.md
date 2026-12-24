@@ -7,78 +7,134 @@ listType: roster
 listBasis: 依《旧唐书·长孙无忌传》贞观十七年图画凌烟阁诏，按诏书列名次序收录二十四人，官爵取诏中所署。
 summary: 唐太宗贞观十七年命图画于凌烟阁的二十四位开国与治世功臣，依诏书次序起于长孙无忌、终于秦叔宝，囊括房玄龄、杜如晦、魏征、李靖、尉迟恭等文武重臣。
 featuredOrder: 32
+memberGroups:
+  - id: sangong
+    name: 三公
+    basis: 诏书前五位都位至三公：长孙无忌为司徒，李孝恭、杜如晦、魏征、房玄龄为司空。李孝恭、杜如晦、魏征的官衔前都带「故」字，三人在画像时已经去世。
+    sources:
+      - work: 旧唐书
+        part: 卷六十五《长孙无忌传》，贞观十七年图画凌烟阁诏
+        kind: classic
+  - id: kaifu-tejin
+    name: 开府仪同三司与特进
+    basis: 第六至第九位：高士廉署开府仪同三司、尚书右仆射，尉迟恭署开府仪同三司，李靖与萧瑀署特进。
+    sources:
+      - work: 旧唐书
+        part: 卷六十五《长孙无忌传》，贞观十七年图画凌烟阁诏
+        kind: classic
+  - id: da-jiangjun
+    name: 大将军、仆射、都督与行台
+    basis: 第十至第十九位多署武职与地方军政：段志玄、刘弘基为辅国大将军，屈突通为尚书左仆射，殷峤为陕东道行台右仆射，柴绍、长孙顺德、张亮为都督，侯君集为光禄大夫、吏部尚书，张公谨、程知节为大将军。
+    sources:
+      - work: 旧唐书
+        part: 卷六十五《长孙无忌传》，贞观十七年图画凌烟阁诏
+        kind: classic
+  - id: shangshu
+    name: 尚书与都督
+    basis: 末五位以尚书居多：虞世南为礼部尚书，刘政会、唐俭为户部尚书，徐世勣为兵部尚书；排在最后的秦琼署故徐州都督。
+    sources:
+      - work: 旧唐书
+        part: 卷六十五《长孙无忌传》，贞观十七年图画凌烟阁诏
+        kind: classic
 members:
   - id: zhangsun-wu-ji
     order: 1
+    groupId: sangong
     role: 司徒，赵国公
   - id: li-xiaogong
     order: 2
+    groupId: sangong
     role: 故司空、扬州都督，河间元王
   - id: du-ru-hui
     order: 3
+    groupId: sangong
     role: 故司空，莱国成公
   - id: wei-zheng
     order: 4
+    groupId: sangong
+    featured: true
     role: 故司空、相州都督、太子太师，郑国文贞公
   - id: fang-xuan-ling
     order: 5
+    groupId: sangong
+    featured: true
     role: 司空，梁国公
   - id: gao-shilian
     order: 6
+    groupId: kaifu-tejin
     role: 开府仪同三司、尚书右仆射，申国公
   - id: yu-chi-gong
     order: 7
+    groupId: kaifu-tejin
     role: 开府仪同三司，鄂国公
   - id: li-jing
     order: 8
+    groupId: kaifu-tejin
+    featured: true
     role: 特进，卫国公
   - id: xiao-yu
     order: 9
+    groupId: kaifu-tejin
     role: 特进，宋国公
   - id: duan-zhixuan
     order: 10
+    groupId: da-jiangjun
     role: 故辅国大将军、扬州都督，褒忠壮公
   - id: liu-hongji
     order: 11
+    groupId: da-jiangjun
     role: 辅国大将军，夔国公
   - id: qutu-tong
     order: 12
+    groupId: da-jiangjun
     role: 故尚书左仆射，蒋忠公
   - id: yin-kaishan
     order: 13
+    groupId: da-jiangjun
     role: 故陕东道行台右仆射，郧节公
   - id: chai-shao
     order: 14
+    groupId: da-jiangjun
     role: 故荆州都督，谯襄公
   - id: zhangsun-shunde
     order: 15
+    groupId: da-jiangjun
     role: 故荆州都督，邳襄公
   - id: zhang-liang-tang
     order: 16
+    groupId: da-jiangjun
     role: 洛州都督，郧国公
   - id: hou-jun-ji
     order: 17
+    groupId: da-jiangjun
     role: 光禄大夫、吏部尚书，陈国公
   - id: zhang-gongjin
     order: 18
+    groupId: da-jiangjun
     role: 故左骁卫大将军，郯襄公
   - id: cheng-zhijie
     order: 19
+    groupId: da-jiangjun
     role: 左领军大将军，卢国公
   - id: yu-shi-nan
     order: 20
+    groupId: shangshu
     role: 故礼部尚书，永兴文懿公
   - id: liu-zhenghui
     order: 21
+    groupId: shangshu
     role: 故户部尚书，渝襄公
   - id: tang-jian
     order: 22
+    groupId: shangshu
     role: 光禄大夫、户部尚书，莒国公
   - id: xu-shi-ji
     order: 23
+    groupId: shangshu
     role: 光禄大夫、兵部尚书，英国公
   - id: qin-qiong
     order: 24
+    groupId: shangshu
     role: 故徐州都督，胡壮公
 relatedPeople:
   - id: li-shimin
@@ -99,9 +155,133 @@ relations:
   - source: du-ru-hui
     target: zhangsun-wu-ji
     type: peer
+  - source: li-shimin
+    target: zhangsun-wu-ji
+    type: kin
+  - source: wei-zheng
+    target: li-shimin
+    type: ruler-subject
+  - source: li-shimin
+    target: du-ru-hui
+    type: ruler-subject
+  - source: li-shimin
+    target: gao-shilian
+    type: ruler-subject
+  - source: li-shimin
+    target: yu-chi-gong
+    type: ruler-subject
+  - source: li-shimin
+    target: li-jing
+    type: ruler-subject
+  - source: li-shimin
+    target: duan-zhixuan
+    type: ruler-subject
+  - source: li-shimin
+    target: liu-hongji
+    type: ruler-subject
+  - source: li-shimin
+    target: qutu-tong
+    type: ruler-subject
+  - source: li-shimin
+    target: yin-kaishan
+    type: ruler-subject
+  - source: li-shimin
+    target: chai-shao
+    type: ruler-subject
+  - source: li-shimin
+    target: zhang-liang-tang
+    type: ruler-subject
+  - source: li-shimin
+    target: hou-jun-ji
+    type: ruler-subject
+  - source: li-shimin
+    target: zhang-gongjin
+    type: ruler-subject
+  - source: li-shimin
+    target: cheng-zhijie
+    type: ruler-subject
+  - source: li-shimin
+    target: yu-shi-nan
+    type: ruler-subject
+  - source: li-shimin
+    target: tang-jian
+    type: ruler-subject
+  - source: li-shimin
+    target: xu-shi-ji
+    type: ruler-subject
+  - source: li-shimin
+    target: qin-qiong
+    type: ruler-subject
+  - source: du-ru-hui
+    target: wei-zheng
+    type: peer
+  - source: fang-xuan-ling
+    target: zhangsun-wu-ji
+    type: peer
+  - source: fang-xuan-ling
+    target: wei-zheng
+    type: peer
+  - source: fang-xuan-ling
+    target: gao-shilian
+    type: peer
+  - source: fang-xuan-ling
+    target: li-jing
+    type: peer
+  - source: fang-xuan-ling
+    target: zhang-liang-tang
+    type: peer
+  - source: fang-xuan-ling
+    target: yu-shi-nan
+    type: peer
+  - source: gao-shilian
+    target: wei-zheng
+    type: peer
+  - source: gao-shilian
+    target: yu-chi-gong
+    type: peer
+  - source: gao-shilian
+    target: hou-jun-ji
+    type: peer
+  - source: yu-chi-gong
+    target: zhangsun-wu-ji
+    type: peer
+  - source: li-jing
+    target: li-xiaogong
+    type: peer
+  - source: li-jing
+    target: zhang-gongjin
+    type: peer
+  - source: li-jing
+    target: tang-jian
+    type: peer
+  - source: li-jing
+    target: xu-shi-ji
+    type: peer
+  - source: liu-hongji
+    target: yin-kaishan
+    type: peer
+  - source: chai-shao
+    target: li-jing
+    type: peer
+  - source: hou-jun-ji
+    target: li-jing
+    type: peer
+  - source: cheng-zhijie
+    target: qin-qiong
+    type: peer
+  - source: xu-shi-ji
+    target: zhang-gongjin
+    type: peer
+  - source: qin-qiong
+    target: yu-chi-gong
+    type: peer
+  - source: hou-jun-ji
+    target: zhang-liang-tang
+    type: rival
 events:
   - jinyang-qibing
   - xuanwu-zhibian
+  - dongtujue-zhanzheng
 dynasties:
   - tang
 views:
@@ -112,6 +292,19 @@ views:
   - events
   - works
 defaultView: overview
+path:
+  - label: 诏书里的「故」字：杜如晦、魏征与房玄龄
+    person: du-ru-hui
+    view: members
+  - label: 玄武门：同谋诸人
+    event: xuanwu-zhibian
+    view: events
+  - label: 李靖与李勣：灭东突厥
+    event: dongtujue-zhanzheng
+    view: events
+  - label: 房谋杜断：两人共定典章
+    person: fang-xuan-ling
+    view: relations
 sources:
   - work: 旧唐书
     part: 卷六十五·长孙无忌传，贞观十七年图画凌烟阁诏

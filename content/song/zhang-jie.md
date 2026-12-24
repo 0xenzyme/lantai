@@ -12,9 +12,14 @@ primary: general
 birth: 1027
 birthAccuracy: approx
 birthNote: 原典不载生年。1027 据原稿所载享年七十六与卒年崇宁元年（1102）虚岁逆推，降标约略；宋史本传不载寿数。
+birthPlaceId: jianzhou-fujian
 death: 1102
 deathAccuracy: exact
 deathNote: 崇宁元年（1102）七月庚子罢同知枢密院事，授资政殿学士、中太一宫使，未几卒；据续资治通鉴卷八十八崇宁元年七月条与宋史宰辅表三。本传作逾年力谢事罢、未几卒，不载卒年。
+activePlaces:
+  - shangqiu
+  - guangzhou
+  - kaifeng
 title: 平夏城之战的制夏方略家
 tags:
   - 宋

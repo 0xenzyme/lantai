@@ -20,6 +20,11 @@
     "yuan"
   ],
   "gender": "male",
+  "birthPlaceId": "gaoping",
+  "activePlaces": [
+    "beijing",
+    "xuzhou"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -98,7 +103,16 @@
           "kind": "classic"
         }
       ],
-      "personalActivity": true
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "徐州",
+            "kind": "place",
+            "id": "xuzhou"
+          }
+        ]
+      }
     },
     {
       "id": "duchuanzao-sanshi",
@@ -130,6 +144,11 @@
         "text": "高平",
         "kind": "place",
         "id": "gaoping"
+      },
+      {
+        "text": "徐州",
+        "kind": "place",
+        "id": "xuzhou"
       }
     ]
   }

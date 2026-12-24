@@ -28,7 +28,44 @@
       "lane": "shi"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "kong-zi",
+      "target": "zhuansun-shi",
+      "type": "mentor",
+      "directed": true,
+      "notes": [
+        "子张问干禄，孔子答以多闻阙疑、慎言其余（《史记》卷67·仲尼弟子列传：「多聞闕疑，慎言其餘，則寡尤」）"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    },
+    {
+      "source": "zhuansun-shi",
+      "target": "zi-xia",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "子夏门人向子张问交友之道，子张答以异乎吾所闻（《论语》子张：「異乎吾所聞」）"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    },
+    {
+      "source": "yan-yan",
+      "target": "zhuansun-shi",
+      "type": "contact",
+      "directed": false,
+      "notes": [
+        "子游称子张为友，许其难能而惜其未仁（《论语》子张：「吾友張也，爲難能也，然而未仁」）"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    }
+  ],
   "events": [],
   "collections": [
     "rujia-chuancheng"
@@ -41,6 +78,12 @@
       "work": "史記",
       "part": "仲尼弟子列傳",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "孔子",
+      "personId": "kong-zi"
     }
   ]
 }

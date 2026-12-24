@@ -14,6 +14,8 @@ birth: 778
 birthAccuracy: exact
 death: 865
 deathAccuracy: exact
+activePlaces:
+  - changan
 title: 太子少师，柳骨，心正则笔正
 tags:
   - 唐

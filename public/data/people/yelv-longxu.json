@@ -22,6 +22,12 @@
     "liao"
   ],
   "gender": "male",
+  "activePlaces": [
+    "qigouguan",
+    "chanzhou",
+    "beijing",
+    "shangjing-liao"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -194,7 +200,8 @@
           "part": "圣宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "qigou-dabai-song",
@@ -210,6 +217,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -254,6 +262,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -276,7 +285,8 @@
           "part": "圣宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     }
   ],
   "sources": [

@@ -13,6 +13,9 @@ birthAccuracy: unknown
 death: 271
 deathAccuracy: exact
 deathNote: 本传唯书建衡三年卒，卷55不注西元；建衡三年合公元271年。
+activePlaces:
+  - shouchun
+  - nanjing
 title: 吴右大司马，雪中奋短兵
 tags:
   - 三国

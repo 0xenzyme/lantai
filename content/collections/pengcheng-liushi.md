@@ -2,6 +2,8 @@
 id: pengcheng-liushi
 status: published
 name: 彭城刘氏
+aliases:
+  - 彭城绥舆刘氏
 category: era
 listType: curated
 listBasis: 刘裕本传写籍贯彭城绥舆里。刘义符、刘义隆、刘义康、刘义恭的本传写明是武帝之子。刘骏本传写文帝第三子。刘义庆写彭城人、长沙景王第二子，没有写成刘裕之子。刘季连写宋高祖族弟刘考思考之后，中间的人没有列传。刘孝绰只写彭城与祖父、父亲。刘牢之、刘敬宣、刘毅是另一批彭城人。刘禹锡写祖籍彭城，刘瞻写其先出彭城。西汉楚王刘戊都彭城，不收。
@@ -65,6 +67,7 @@ memberGroups:
 members:
   - id: liu-yu
     order: 1
+    featured: true
     groupId: yu-line
     role: 籍贯彭城绥舆里；父亲刘翘侨居京口
   - id: liu-yifu
@@ -73,6 +76,7 @@ members:
     role: 武帝长子
   - id: liu-yilong
     order: 3
+    featured: true
     groupId: yu-line
     role: 武帝第三子
   - id: liu-yikang
@@ -89,6 +93,7 @@ members:
     role: 文帝第三子
   - id: liu-yiqing
     order: 7
+    featured: true
     groupId: yiqing-line
     role: 彭城人，长沙景王第二子；出继刘道规
   - id: liu-jilian
@@ -144,6 +149,24 @@ relations:
   - source: liu-laozhi
     target: liu-jingxuan
     type: kin
+  - source: liu-yi
+    target: liu-yu
+    type: rival
+  - source: liu-laozhi
+    target: liu-yu
+    type: ruler-subject
+  - source: liu-yu
+    target: liu-jingxuan
+    type: ruler-subject
+  - source: liu-yifu
+    target: liu-yiqing
+    type: kin
+  - source: liu-yu
+    target: liu-yiqing
+    type: ruler-subject
+  - source: liu-xiaochuo
+    target: liu-yigong
+    type: ruler-subject
 events:
   - liu-yu-dai-jin
   - sunen-luxun-qiyi
@@ -159,6 +182,22 @@ views:
   - events
   - works
 defaultView: overview
+path:
+  - label: 刘裕：从彭城绥舆里侨居京口起家
+    person: liu-yu
+    view: members
+  - label: 刘裕代晋
+    event: liu-yu-dai-jin
+    view: events
+  - label: 刘裕之子：刘义符、刘义隆、刘义康、刘义恭
+    person: liu-yilong
+    view: relations
+  - label: 刘牢之与刘敬宣：另一支彭城人
+    person: liu-laozhi
+    view: relations
+  - label: 唐人追述祖籍：刘禹锡
+    person: liu-yu-xi
+    view: works
 sources:
   - work: 宋书
     part: 武帝纪；少帝纪；文帝纪；彭城王义康传；江夏文献王义恭传；孝武帝纪；临川义庆传

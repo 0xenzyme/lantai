@@ -2,6 +2,8 @@
 id: langya-zhugeshi
 status: published
 name: 琅邪诸葛氏
+aliases:
+  - 琅琊诸葛氏
 category: era
 listType: curated
 listBasis: 亮、瑾本传都写琅邪阳都，并记为兄弟；恪是瑾长子，瞻是亮之子。诞本传也写琅邪阳都、诸葛丰之后，恢本传写祖父诞、父靓。诞与亮、瑾之间，档案没有写旁系。
@@ -31,10 +33,12 @@ members:
   - id: zhuge-jin
     order: 1
     groupId: jin-liang
+    featured: true
     role: 琅邪阳都人，与弟亮分仕吴、蜀；本传并记得姓的两种说法
   - id: zhuge-liang
     order: 2
     groupId: jin-liang
+    featured: true
     role: 琅邪阳都人，诸葛丰之后，父圭；永安受遗诏辅后主
   - id: zhuge-ke
     order: 3
@@ -47,6 +51,7 @@ members:
   - id: zhuge-dan
     order: 5
     groupId: dan-line
+    featured: true
     role: 琅邪阳都人，诸葛丰之后；甘露三年寿春城陷被斩
   - id: zhuge-hui
     order: 6
@@ -68,6 +73,9 @@ relations:
   - source: zhuge-dan
     target: zhuge-hui
     type: kin
+  - source: zhuge-dan
+    target: zhuge-ke
+    type: rival
 events:
   - zhuge-liang-beifa
 dynasties:
@@ -82,6 +90,16 @@ views:
   - events
   - works
 defaultView: overview
+path:
+  - label: 诸葛亮北伐：为何出师祁山
+    event: zhuge-liang-beifa
+    view: events
+  - label: 兄弟分仕吴蜀：诸葛瑾与诸葛亮
+    person: zhuge-jin
+    view: relations
+  - label: 隔代两支：诸葛诞与诸葛恢
+    person: zhuge-hui
+    view: relations
 sources:
   - work: 三国志
     part: 蜀书·诸葛亮传；吴书·张顾诸葛步传；吴书·诸葛滕二孙濮阳传；魏书·王毌丘诸葛邓钟传

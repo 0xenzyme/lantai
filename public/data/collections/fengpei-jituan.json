@@ -76,6 +76,12 @@
         "personId": "liu-bang"
       }
     ],
+    "member:shen-shiju": [
+      {
+        "text": "辟阳侯",
+        "personId": "shen-shiju"
+      }
+    ],
     "member:cao-can": [
       {
         "text": "萧何",
@@ -106,12 +112,6 @@
         "text": "刘邦",
         "personId": "liu-bang"
       }
-    ],
-    "member:shen-shiju": [
-      {
-        "text": "辟阳侯",
-        "personId": "shen-shiju"
-      }
     ]
   },
   "id": "fengpei-jituan",
@@ -131,55 +131,105 @@
     "开国功臣"
   ],
   "featuredOrder": 24,
+  "memberGroups": [
+    {
+      "id": "gaohou-yixi",
+      "name": "高后一系",
+      "basis": "吕雉随父避仇居沛而嫁刘邦，惠帝死后以太后身份临朝称制；审食其为沛人，以舍人随侍吕后入楚为质，封辟阳侯，高后朝任左丞相。",
+      "sources": [
+        {
+          "work": "史记",
+          "part": "卷九《吕太后本纪》、卷十八《高祖功臣侯者年表》",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "xiangguo",
+      "name": "沛县吏出的两任相国",
+      "basis": "萧何、曹参都出自沛县：萧何为主吏，入咸阳先收秦律令图书，留守关中转运军粮；曹参从沛起兵，汉朝建立后继萧何为相国，沿用其规制。",
+      "sources": [
+        {
+          "work": "史记",
+          "part": "卷五十三《萧相国世家》、卷五十四《曹相国世家》",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "fengpei-wujiang",
+      "name": "丰沛武将与故人",
+      "basis": "樊哙、周勃都是沛人，夏侯婴本在沛县驾车，卢绾与刘邦同里；灌婴本在睢阳贩缯，沛公还军砀时才来投。五人从起兵到楚汉之交随军征战。",
+      "sources": [
+        {
+          "work": "史记",
+          "part": "卷九十五《樊郦滕灌列传》、卷五十七《绛侯周勃世家》、卷九十三《韩信卢绾列传》",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "members": [
     {
       "id": "liu-bang",
       "order": 1,
+      "featured": true,
       "role": "丰邑人，在沛起兵，后受封汉王、建立汉朝"
     },
     {
       "id": "lv-zhi",
       "order": 2,
+      "groupId": "gaohou-yixi",
       "role": "随父避仇居沛并嫁刘邦，佐定天下，惠帝崩后临朝称制"
     },
     {
-      "id": "xiao-he",
+      "id": "shen-shiju",
       "order": 3,
+      "groupId": "gaohou-yixi",
+      "role": "沛人，以舍人初起随侍吕后入楚为质，封辟阳侯，高后朝任左丞相"
+    },
+    {
+      "id": "xiao-he",
+      "order": 4,
+      "groupId": "xiangguo",
+      "featured": true,
       "role": "沛县主吏出身，收秦律令图书，留守关中转运军粮"
     },
     {
       "id": "cao-can",
-      "order": 4,
+      "order": 5,
+      "groupId": "xiangguo",
+      "featured": true,
       "role": "从沛起兵，后继萧何为相国，沿用其规制"
     },
     {
       "id": "fan-kuai",
-      "order": 5,
+      "order": 6,
+      "groupId": "fengpei-wujiang",
       "role": "沛县屠狗出身，鸿门宴中持盾入帐"
     },
     {
       "id": "xiahou-ying",
-      "order": 6,
+      "order": 7,
+      "groupId": "fengpei-wujiang",
       "role": "本在沛县驾车，后为刘邦驾车从军"
     },
     {
       "id": "zhou-bo",
-      "order": 7,
+      "order": 8,
+      "groupId": "fengpei-wujiang",
       "role": "家居沛县，刘邦初起时以中涓随军，后诛诸吕安刘氏"
     },
     {
       "id": "lu-wan",
-      "order": 8,
-      "role": "与刘邦同里，在沛起兵时随行，后为燕王"
-    },
-    {
-      "id": "shen-shiju",
       "order": 9,
-      "role": "沛人，以舍人初起随侍吕后入楚为质，封辟阳侯，高后朝任左丞相"
+      "groupId": "fengpei-wujiang",
+      "role": "与刘邦同里，在沛起兵时随行，后为燕王"
     },
     {
       "id": "guan-ying",
       "order": 10,
+      "groupId": "fengpei-wujiang",
       "role": "睢阳贩缯人，沛公还军砀时来投，后领车骑追击项羽"
     }
   ],
@@ -208,6 +258,66 @@
       "source": "xiao-he",
       "target": "cao-can",
       "type": "peer"
+    },
+    {
+      "source": "liu-bang",
+      "target": "lv-zhi",
+      "type": "kin"
+    },
+    {
+      "source": "fan-kuai",
+      "target": "liu-bang",
+      "type": "kin"
+    },
+    {
+      "source": "fan-kuai",
+      "target": "lv-zhi",
+      "type": "kin"
+    },
+    {
+      "source": "liu-bang",
+      "target": "xiahou-ying",
+      "type": "ruler-subject"
+    },
+    {
+      "source": "liu-bang",
+      "target": "lu-wan",
+      "type": "ruler-subject"
+    },
+    {
+      "source": "liu-bang",
+      "target": "lu-wan",
+      "type": "peer"
+    },
+    {
+      "source": "lv-zhi",
+      "target": "xiao-he",
+      "type": "peer"
+    },
+    {
+      "source": "lv-zhi",
+      "target": "shen-shiju",
+      "type": "peer"
+    },
+    {
+      "source": "xiahou-ying",
+      "target": "xiao-he",
+      "type": "peer"
+    },
+    {
+      "source": "xiahou-ying",
+      "target": "zhou-bo",
+      "type": "peer"
+    },
+    {
+      "source": "guan-ying",
+      "target": "zhou-bo",
+      "type": "peer"
+    },
+    {
+      "source": "liu-bang",
+      "target": "lu-wan",
+      "type": "rival"
     }
   ],
   "events": [
@@ -480,6 +590,48 @@
         "吕后",
         "高后",
         "吕太后"
+      ]
+    },
+    {
+      "id": "shen-shiju",
+      "name": "审食其",
+      "display": "辟阳侯审食其",
+      "birthAccuracy": "unknown",
+      "death": -177,
+      "deathAccuracy": "exact",
+      "birthNote": "生年史无明文，不据封侯、拜相之年逆推寿数",
+      "deathNote": "文帝三年夏四月为淮南厉王长所杀，汉书称免后三岁而遇害；通鉴系于文帝前三年",
+      "title": "辟阳侯，吕后幸臣，官至左丞相、帝太傅",
+      "bio": "审食其是沛人，以舍人从汉王起事。汉二年汉王败彭城西，楚军取太上皇、吕后为质，食其以舍人侍吕后，随行楚营一岁，侯表记他「以舍人初起，侍吕后、孝惠」。楚亡汉兴，「从破项籍为侯」，高帝六年八月甲子受封辟阳侯，又「幸于吕太后」。其生年史无明文。\n\n高帝崩，吕后与审食其谋，以为诸将与帝为编户民、心常怏怏，欲诛诸将，四日不发丧。郦商往见审食其，谓「大臣内叛，诸侯外反，亡可翘足而待也」，审食其入言之，乃以丁未发丧，大赦天下。惠帝时为典客。审食其早想结识平原君朱建，朱建却不肯见他。朱建的母亲去世，家中穷得要借贷办丧事。陆贾劝审食其前往吊丧，说这是与朱建结交的机会；审食其果然送去百金。列侯贵人因辟阳侯的缘故，也都前往助丧。后来，人或毁辟阳侯于惠帝，惠帝大怒，下吏欲诛之，吕太后惭不可以言，赖平原君朱建说惠帝幸臣闳籍孺，「果出辟阳侯」。高后元年十一月甲子，审食其为左丞相，「左丞相不治事，令监宫中，如郎中令」，「公卿皆因而决事」。\n\n高后八年七月辛巳吕后崩；高后已葬，以左丞相审食其为帝太傅，其后一度复为丞相，旋于后九月免相。大臣诛诸吕，「辟阳侯于诸吕至深，而卒不诛」，「计画所以全者，皆陆生、平原君之力也」。免相之后三岁，他死于淮南王之手。\n\n文帝三年，淮南厉王长入朝，往请辟阳侯，「即自袖铁椎椎辟阳侯，令从者魏敬刭之」，驰走阙下肉袒谢罪，数其三罪：母不当坐赵事而力能得之吕后不争，赵王如意母子无罪见杀而不争，吕后王诸吕欲危刘氏而不争，自言「谨为天下诛贼臣辟阳侯，报母之仇」。「孝文伤其志，为亲故，弗治，赦厉王」；「辟阳侯食其免后三岁而为淮南王所杀」，文帝令其子平嗣侯。武帝元朔年间，故辟阳侯孙审卿怨淮南厉王杀其大父，「阴求淮南事而构之于弘」，丞相公孙弘乃疑淮南有畔逆计，深探其狱。",
+      "tags": [
+        "汉初",
+        "辟阳侯",
+        "吕后",
+        "左丞相"
+      ],
+      "categories": [
+        "regent",
+        "chancellor"
+      ],
+      "primary": "regent",
+      "polity": [
+        "han"
+      ],
+      "gender": "male",
+      "birthPlaceId": "xuzhou",
+      "activePlaces": [
+        "changan"
+      ],
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "吕太后",
+          "personId": "lv-zhi"
+        }
+      ],
+      "aliases": [
+        "审食其",
+        "辟阳侯"
       ]
     },
     {
@@ -878,44 +1030,6 @@
       ]
     },
     {
-      "id": "shen-shiju",
-      "name": "审食其",
-      "display": "辟阳侯审食其",
-      "birthAccuracy": "unknown",
-      "death": -177,
-      "deathAccuracy": "exact",
-      "birthNote": "生年史无明文，不据封侯、拜相之年逆推寿数",
-      "deathNote": "文帝三年夏四月为淮南厉王长所杀，汉书称免后三岁而遇害；通鉴系于文帝前三年",
-      "title": "辟阳侯，吕后幸臣，官至左丞相、帝太傅",
-      "bio": "审食其是沛人，以舍人从汉王起事。汉二年汉王败彭城西，楚军取太上皇、吕后为质，食其以舍人侍吕后，随行楚营一岁，侯表记他「以舍人初起，侍吕后、孝惠」。楚亡汉兴，「从破项籍为侯」，高帝六年八月甲子受封辟阳侯，又「幸于吕太后」。其生年史无明文。\n\n高帝崩，吕后与审食其谋，以为诸将与帝为编户民、心常怏怏，欲诛诸将，四日不发丧。郦商往见审食其，谓「大臣内叛，诸侯外反，亡可翘足而待也」，审食其入言之，乃以丁未发丧，大赦天下。惠帝时为典客。审食其早想结识平原君朱建，朱建却不肯见他。朱建的母亲去世，家中穷得要借贷办丧事。陆贾劝审食其前往吊丧，说这是与朱建结交的机会；审食其果然送去百金。列侯贵人因辟阳侯的缘故，也都前往助丧。后来，人或毁辟阳侯于惠帝，惠帝大怒，下吏欲诛之，吕太后惭不可以言，赖平原君朱建说惠帝幸臣闳籍孺，「果出辟阳侯」。高后元年十一月甲子，审食其为左丞相，「左丞相不治事，令监宫中，如郎中令」，「公卿皆因而决事」。\n\n高后八年七月辛巳吕后崩；高后已葬，以左丞相审食其为帝太傅，其后一度复为丞相，旋于后九月免相。大臣诛诸吕，「辟阳侯于诸吕至深，而卒不诛」，「计画所以全者，皆陆生、平原君之力也」。免相之后三岁，他死于淮南王之手。\n\n文帝三年，淮南厉王长入朝，往请辟阳侯，「即自袖铁椎椎辟阳侯，令从者魏敬刭之」，驰走阙下肉袒谢罪，数其三罪：母不当坐赵事而力能得之吕后不争，赵王如意母子无罪见杀而不争，吕后王诸吕欲危刘氏而不争，自言「谨为天下诛贼臣辟阳侯，报母之仇」。「孝文伤其志，为亲故，弗治，赦厉王」；「辟阳侯食其免后三岁而为淮南王所杀」，文帝令其子平嗣侯。武帝元朔年间，故辟阳侯孙审卿怨淮南厉王杀其大父，「阴求淮南事而构之于弘」，丞相公孙弘乃疑淮南有畔逆计，深探其狱。",
-      "tags": [
-        "汉初",
-        "辟阳侯",
-        "吕后",
-        "左丞相"
-      ],
-      "categories": [
-        "regent",
-        "chancellor"
-      ],
-      "primary": "regent",
-      "polity": [
-        "han"
-      ],
-      "gender": "male",
-      "lane": "",
-      "bioLinks": [
-        {
-          "text": "吕太后",
-          "personId": "lv-zhi"
-        }
-      ],
-      "aliases": [
-        "审食其",
-        "辟阳侯"
-      ]
-    },
-    {
       "id": "guan-ying",
       "name": "灌婴",
       "display": "灌婴",
@@ -1032,6 +1146,20 @@
       ]
     },
     {
+      "source": "fan-kuai",
+      "target": "liu-bang",
+      "type": "kin",
+      "directed": false,
+      "since": -209,
+      "notes": [
+        "娶吕后妹吕媭，鸿门闯帐护主，沛县从起"
+      ],
+      "topicIds": [
+        "qin",
+        "han"
+      ]
+    },
+    {
       "source": "liu-bang",
       "target": "guan-ying",
       "type": "ruler-subject",
@@ -1067,6 +1195,143 @@
       "since": -209,
       "notes": [
         "沛县从起，身被七十创，继萧何为相"
+      ],
+      "topicIds": [
+        "han"
+      ]
+    },
+    {
+      "source": "liu-bang",
+      "target": "lv-zhi",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "吕公相女妻之，共历楚汉；后临朝称制"
+      ],
+      "topicIds": [
+        "han"
+      ]
+    },
+    {
+      "source": "lv-zhi",
+      "target": "xiao-he",
+      "type": "peer",
+      "directed": false,
+      "since": -196,
+      "notes": [
+        "吕后用何计诱斩韩信"
+      ],
+      "topicIds": [
+        "han"
+      ]
+    },
+    {
+      "source": "fan-kuai",
+      "target": "lv-zhi",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "吕后妹吕须为哙妻，故哙比诸将最亲"
+      ],
+      "topicIds": [
+        "han"
+      ]
+    },
+    {
+      "source": "lv-zhi",
+      "target": "shen-shiju",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "为左丞相，居中用事，公卿皆因决事；得幸于太后"
+      ],
+      "topicIds": [
+        "han"
+      ]
+    },
+    {
+      "source": "guan-ying",
+      "target": "zhou-bo",
+      "type": "peer",
+      "directed": false,
+      "since": -180,
+      "notes": [
+        "屯兵荥阳共谋，诛诸吕后同立代王"
+      ],
+      "topicIds": [
+        "han"
+      ]
+    },
+    {
+      "source": "liu-bang",
+      "target": "xiahou-ying",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": -209,
+      "notes": [
+        "沛公即以婴为太仆常奉车，从入蜀汉、定三秦；垓下后以汝阴侯仍为太仆"
+      ],
+      "topicIds": [
+        "han"
+      ]
+    },
+    {
+      "source": "xiahou-ying",
+      "target": "zhou-bo",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "吕后崩与绛侯等谋，屯兵荥阳不动；与周勃、陈平共立文帝，后为太尉、丞相"
+      ],
+      "topicIds": [
+        "han"
+      ]
+    },
+    {
+      "source": "xiahou-ying",
+      "target": "xiao-he",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "攻胡陵时与萧何同降泗水监平；同为沛县元从"
+      ],
+      "topicIds": [
+        "han"
+      ]
+    },
+    {
+      "source": "liu-bang",
+      "target": "lu-wan",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "与高祖同里同日生，父辈相爱、壮又相爱，布衣时随侍上下，亲幸群臣莫及"
+      ],
+      "topicIds": [
+        "han"
+      ]
+    },
+    {
+      "source": "liu-bang",
+      "target": "lu-wan",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": -202,
+      "notes": [
+        "以太尉从击臧荼，群臣议功最多，高帝五年立为燕王"
+      ],
+      "topicIds": [
+        "han"
+      ]
+    },
+    {
+      "source": "liu-bang",
+      "target": "lu-wan",
+      "type": "rival",
+      "directed": false,
+      "since": -195,
+      "notes": [
+        "高帝十二年陈豨降将言绾使之豨所阴谋，遣樊哙、周勃击之，绾亡入匈奴"
       ],
       "topicIds": [
         "han"

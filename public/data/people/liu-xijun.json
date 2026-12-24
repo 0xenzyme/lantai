@@ -15,6 +15,9 @@
     "xiyu"
   ],
   "gender": "female",
+  "activePlaces": [
+    "wusun"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -24,7 +27,20 @@
       "lane": "kin"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "liu-che",
+      "target": "liu-xijun",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "武帝以江都王建女细君为公主妻乌孙昆莫；昆莫欲使其孙岑陬尚公主，公主不听、上书言状，武帝报令从其国俗（《汉书》卷96下·西域传：「漢元封中，遣江都王建女細君為公主」）"
+      ],
+      "topicIds": [
+        "han"
+      ]
+    }
+  ],
   "events": [],
   "collections": [
     "heqin-gongzhu"
@@ -46,7 +62,20 @@
           "part": "西域傳下",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "汉武帝",
+            "personId": "liu-che"
+          },
+          {
+            "text": "乌孙",
+            "kind": "place",
+            "id": "wusun"
+          }
+        ]
+      }
     },
     {
       "id": "liuxijun-zuoge-gaishi",
@@ -78,6 +107,12 @@
       "kind": "classic"
     }
   ],
+  "bioLinks": [
+    {
+      "text": "汉武帝",
+      "personId": "liu-che"
+    }
+  ],
   "proseLinks": {
     "bio": [
       {
@@ -88,8 +123,7 @@
       {
         "text": "乌孙",
         "kind": "place",
-        "id": "wusun",
-        "occurrence": 4
+        "id": "wusun"
       }
     ]
   }

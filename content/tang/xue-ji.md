@@ -63,6 +63,7 @@ experiences:
       - work: 資治通鑑
         part: 卷209
         kind: classic
+    personalActivity: true
   - id: xueji-jinguogong
     label: 历工部、礼部尚书及太子少保，封晋国公
     yearAccuracy: unknown

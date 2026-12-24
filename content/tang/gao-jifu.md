@@ -14,6 +14,8 @@ birthAccuracy: unknown
 death: 654
 deathAccuracy: exact
 deathNote: 永徽四年十二月庚子卒，公历已入654年1月。旧唐书高宗纪、新唐书高宗纪、宰相表与资治通鉴同日；通鉴仍系于永徽四年条。两传只记卒年五十八。
+activePlaces:
+  - changan
 title: 定州同掌机务，永徽中为侍中
 tags:
   - 唐

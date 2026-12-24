@@ -22,6 +22,10 @@
     "yuan"
   ],
   "gender": "male",
+  "birthPlaceId": "dengzhou",
+  "activePlaces": [
+    "beijing"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -64,7 +68,8 @@
           "part": "卷202·释老传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "qiu-chuji-changchun",
@@ -87,5 +92,14 @@
       "part": "释老传",
       "kind": "classic"
     }
-  ]
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "登州",
+        "kind": "place",
+        "id": "dengzhou"
+      }
+    ]
+  }
 }

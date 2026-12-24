@@ -15,6 +15,8 @@ birthNote: 两唐书本传只记贞观二十二年卒、年四十八，未书生
 death: 648
 deathAccuracy: exact
 deathNote: 旧唐书本纪贞观二十二年正月庚寅书中书令马周卒，新唐书本纪与资治通鉴同日书薨。本传云年四十八。
+activePlaces:
+  - changan
 title: 中书令，贞观布衣入相
 tags:
   - 唐

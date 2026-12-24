@@ -20,6 +20,10 @@
     "ming"
   ],
   "gender": "male",
+  "activePlaces": [
+    "beijing",
+    "quanzhou"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -77,6 +81,18 @@
       "topicIds": [
         "ming"
       ]
+    },
+    {
+      "source": "gu-xiancheng",
+      "target": "zhao-nanxing",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "张居正寝疾朝士群祷，二人相约不往；癸巳京察尽黜执政私人，宪成左右之（明史卷243·赵南星传：「南星與顧憲成、姜士昌戒弗往」）"
+      ],
+      "topicIds": [
+        "ming"
+      ]
     }
   ],
   "events": [],
@@ -110,8 +126,21 @@
       "personId": "wang-xijue"
     },
     {
+      "text": "赵南星",
+      "personId": "zhao-nanxing"
+    },
+    {
       "text": "高攀龙",
       "personId": "gao-panlong"
     }
-  ]
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "泉州",
+        "kind": "place",
+        "id": "quanzhou"
+      }
+    ]
+  }
 }

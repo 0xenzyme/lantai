@@ -14,6 +14,8 @@ birthNote: 正史不载生年。
 death: 618
 deathAccuracy: exact
 deathNote: 《旧唐书》本传系于武德元年；《资治通鉴》卷186系于八月辛巳，书「辛巳，举卒」。
+activePlaces:
+  - fengxiang
 title: 陇西群雄，僭号西秦
 tags:
   - 隋末

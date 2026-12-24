@@ -15,6 +15,9 @@ birthNote: 武定七年遇盗而殂，年二十九，上推生年。
 death: 549
 deathAccuracy: exact
 deathNote: 「七月，王還晉陽。辛卯，王遇盜而殂，時年二十九」（北齐书·文襄纪），系武定七年。
+activePlaces:
+  - yecheng
+  - taiyuan
 title: 东魏权臣高澄，邺城遇盗而殂，追谥文襄帝
 tags:
   - 南北朝
@@ -39,6 +42,7 @@ experiences:
       - work: 北齐书
         part: 文襄纪
         kind: classic
+    personalActivity: true
   - id: gao-cheng-houjing
     label: 与侯景书战高欢遗产
     yearAccuracy: unknown

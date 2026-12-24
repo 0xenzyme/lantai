@@ -14,6 +14,9 @@ birthAccuracy: approx
 birthNote: 《晋书》卷七十四记卒时年五十八，《孝武帝纪》系卒于太元二年（377），按虚岁逆推约生于320年。
 death: 377
 deathAccuracy: exact
+activePlaces:
+  - xiangyang
+  - wancheng
 title: 东晋方镇，久督荆州
 sources:
   - work: 资治通鉴

@@ -182,61 +182,131 @@
   "listBasis": "选取自两汉至隋、蒙元间奉使、经营或西行西域的十位代表人物，按先后顺序串读通使、设官都护、用兵探路、掌市撰图与万里赴召的不同西域行迹。",
   "summary": "从张骞凿空、郑吉首任西域都护、班超与甘英远至疏勒与条支，到隋代裴矩在张掖访录西域撰《西域图记》，再到丘处机历时四载西行雪山觐见成吉思汗，十人呈现出中原与西域往来的多元形态。",
   "featuredOrder": 34,
+  "memberGroups": [
+    {
+      "id": "zao-kong",
+      "name": "凿空与使节",
+      "basis": "张骞应募出使月氏，由大宛人引路西行；傅介子出使大宛，后再赴楼兰刺杀楼兰王；常惠出使乌孙，向汉廷转达乌孙出兵夹击匈奴之议。三人都以使者行事。",
+      "sources": [
+        {
+          "work": "史记",
+          "part": "卷一百二十三《大宛列传》",
+          "kind": "classic"
+        },
+        {
+          "work": "汉书",
+          "part": "卷七十《傅常郑甘陈段传》、卷九十六上《西域传上》",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "duhu",
+      "name": "西域都护与西域用兵",
+      "basis": "郑吉屯田渠黎、破车师，迎日逐王降汉，任首任西域都护，治乌垒城；陈汤与甘延寿领兵至都赖水畔的郅支城，斩郅支单于；段会宗两任西域都护，以三十弩深入乌孙诛番丘，卒于乌孙任上。",
+      "sources": [
+        {
+          "work": "汉书",
+          "part": "卷七十《傅常郑甘陈段传》、卷九十六上《西域传上》",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "donghan",
+      "name": "东汉经营西域",
+      "basis": "班超奉使鄯善，经于窴抵疏勒，经营西域三十余年；甘英奉班超之命出使大秦，行至条支临西海而还。",
+      "sources": [
+        {
+          "work": "后汉书",
+          "part": "卷四十七《班梁列传》、卷八十八《西域传》",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "sui-yuan",
+      "name": "隋元西行",
+      "basis": "裴矩在隋炀帝时掌张掖关市，访录西域四十四国撰《西域图记》；丘处机应成吉思汗之召率弟子西行四载至雪山，进言止杀爱民。",
+      "sources": [
+        {
+          "work": "隋书",
+          "part": "卷六十七《裴矩传》",
+          "kind": "classic"
+        },
+        {
+          "work": "元史",
+          "part": "卷二百零二《释老传》",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "members": [
     {
       "id": "zhang-qian",
       "order": 1,
+      "groupId": "zao-kong",
       "featured": true,
       "role": "应募出使月氏，由大宛人引路西行，凿空西域"
     },
     {
       "id": "fu-jiezi",
       "order": 2,
+      "groupId": "zao-kong",
       "featured": true,
       "role": "曾出使大宛，后再赴楼兰刺杀楼兰王"
     },
     {
       "id": "chang-hui",
       "order": 3,
+      "groupId": "zao-kong",
       "featured": true,
       "role": "出使乌孙，向汉廷转达乌孙出兵夹击匈奴之议"
     },
     {
       "id": "zheng-ji",
       "order": 4,
+      "groupId": "duhu",
       "role": "屯田渠黎破车师、迎日逐王降汉，任首任西域都护治乌垒城"
     },
     {
       "id": "chen-tang",
       "order": 5,
+      "groupId": "duhu",
       "featured": true,
       "role": "与甘延寿领兵至都赖水畔的郅支城，斩郅支单于"
     },
     {
       "id": "duan-hui-zong",
       "order": 6,
+      "groupId": "duhu",
       "role": "两任西域都护，以三十弩深入乌孙诛番丘，卒于乌孙任上"
     },
     {
       "id": "ban-chao",
       "order": 7,
+      "groupId": "donghan",
       "featured": true,
       "role": "奉使鄯善，经于窴抵疏勒，经营西域三十余年"
     },
     {
       "id": "gan-ying",
       "order": 8,
+      "groupId": "donghan",
       "featured": true,
       "role": "奉班超之命出使大秦，行至条支临西海而还"
     },
     {
       "id": "pei-ju",
       "order": 9,
+      "groupId": "sui-yuan",
       "role": "隋炀帝时掌张掖关市，访录西域四十四国撰《西域图记》"
     },
     {
       "id": "qiu-chuji",
       "order": 10,
+      "groupId": "sui-yuan",
       "role": "应成吉思汗之召率弟子西行四载至雪山，进言止杀爱民"
     }
   ],
@@ -260,10 +330,30 @@
       "source": "su-wu",
       "target": "chang-hui",
       "type": "peer"
+    },
+    {
+      "source": "ban-chao",
+      "target": "gan-ying",
+      "type": "ruler-subject"
+    },
+    {
+      "source": "chen-tang",
+      "target": "zheng-ji",
+      "type": "peer"
+    },
+    {
+      "source": "chen-tang",
+      "target": "duan-hui-zong",
+      "type": "peer"
     }
   ],
   "events": [
-    "zhangqian-tong-xiyu"
+    "zhangqian-tong-xiyu",
+    "xiyu-duhu",
+    "chen-tang-gong-zhizhi",
+    "yongping-xiyu-kaifu",
+    "banchao-jingying-xiyu",
+    "ganying-shi-daqin"
   ],
   "dynasties": [
     "western-han",
@@ -277,10 +367,30 @@
     "timeline",
     "relations",
     "events",
-    "works",
     "route"
   ],
   "defaultView": "overview",
+  "path": [
+    {
+      "label": "张骞：路走通了，盟约却没有成",
+      "event": "zhangqian-tong-xiyu",
+      "view": "events"
+    },
+    {
+      "label": "郑吉：从屯田到首任西域都护",
+      "person": "zheng-ji",
+      "view": "members"
+    },
+    {
+      "label": "甘英：临海为何折返",
+      "event": "ganying-shi-daqin",
+      "view": "events"
+    },
+    {
+      "label": "从长安到条支：十人的西行路线",
+      "view": "route"
+    }
+  ],
   "route": [
     {
       "order": 1,
@@ -726,14 +836,16 @@
         "han"
       ],
       "gender": "male",
+      "activePlaces": [
+        "wusun"
+      ],
       "lane": "",
       "proseLinks": {
         "bio": [
           {
             "text": "乌孙",
             "kind": "place",
-            "id": "wusun",
-            "occurrence": 1
+            "id": "wusun"
           }
         ]
       },
@@ -960,7 +1072,20 @@
         "yuan"
       ],
       "gender": "male",
-      "lane": ""
+      "birthPlaceId": "dengzhou",
+      "activePlaces": [
+        "beijing"
+      ],
+      "lane": "",
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "登州",
+            "kind": "place",
+            "id": "dengzhou"
+          }
+        ]
+      }
     }
   ],
   "relatedPeopleRecords": [
@@ -1184,9 +1309,371 @@
       "topicIds": [
         "han"
       ]
+    },
+    {
+      "source": "chen-tang",
+      "target": "zheng-ji",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "吉首任都护定官制，汤继其后逾葱岭诛郅支"
+      ],
+      "topicIds": [
+        "han"
+      ]
+    },
+    {
+      "source": "chen-tang",
+      "target": "duan-hui-zong",
+      "type": "peer",
+      "directed": false,
+      "since": -20,
+      "notes": [
+        "会宗为乌孙兵所围，王凤召汤问策，汤预言五日当解"
+      ],
+      "topicIds": [
+        "han"
+      ]
+    },
+    {
+      "source": "ban-chao",
+      "target": "gan-ying",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 97,
+      "notes": [
+        "永元九年都护班超遣掾甘英使大秦，穷临西海而还"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
     }
   ],
   "eventRecords": [
+    {
+      "id": "banchao-jingying-xiyu",
+      "name": "班超经略西域",
+      "display": "班超经略西域",
+      "kind": "span",
+      "type": "diplomatic",
+      "catalogs": [
+        "history"
+      ],
+      "importance": 3,
+      "year": 73,
+      "yearAccuracy": "exact",
+      "endYear": 91,
+      "endYearAccuracy": "exact",
+      "place": "疏勒、龟兹、车师前部",
+      "placeIds": [
+        "kashgar",
+        "turpan"
+      ],
+      "polity": [
+        "han"
+      ],
+      "people": [
+        "ban-chao",
+        "dou-gu"
+      ],
+      "result": "汉廷复置西域都护，班超驻龟兹，长史徐干屯疏勒。",
+      "consequences": [
+        "ganying-shi-daqin"
+      ],
+      "dynasties": [
+        "eastern-han"
+      ],
+      "desc": "班超早年为官府抄书，曾投笔自许，要效张骞立功异域。永平十六年，他随窦固出兵，继而奉使西域；龟兹攻疏勒时，他留守盘橐城，与疏勒王相援。永元三年，龟兹等国归附，汉廷任班超为西域都护，驻龟兹，长史徐干屯疏勒，另置戊己校尉驻车师前部高昌壁。",
+      "sources": [
+        {
+          "work": "后汉书",
+          "part": "卷47·班超传",
+          "kind": "classic"
+        },
+        {
+          "work": "后汉书",
+          "part": "卷88·西域传",
+          "kind": "classic"
+        },
+        {
+          "work": "资治通鉴",
+          "part": "卷047·永元三年",
+          "kind": "classic"
+        }
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "班超",
+            "personId": "ban-chao"
+          },
+          {
+            "text": "窦固",
+            "personId": "dou-gu"
+          }
+        ],
+        "result": [
+          {
+            "text": "班超",
+            "personId": "ban-chao"
+          }
+        ]
+      }
+    },
+    {
+      "id": "chen-tang-gong-zhizhi",
+      "name": "陈汤伐郅支单于",
+      "display": "陈汤伐郅支单于",
+      "kind": "point",
+      "type": "military",
+      "catalogs": [
+        "military"
+      ],
+      "scale": "battle",
+      "importance": 1,
+      "year": -36,
+      "yearAccuracy": "exact",
+      "yearNote": "建昭三年冬。《汉书·元帝纪》「秋，使护西域骑都尉甘延寿、副校尉陈汤挢发戊己校尉屯田吏士及西域胡兵攻郅支单于。冬，斩其首，传诣京师，县蛮夷邸门」。",
+      "place": "郅支城",
+      "placeNow": "今哈萨克斯坦塔拉兹（江布尔）一带，地望诸说不一",
+      "belligerents": [
+        "han",
+        "xiongnu"
+      ],
+      "commanders": [
+        {
+          "id": "chen-tang",
+          "side": "han"
+        },
+        {
+          "id": "gan-yanshou",
+          "side": "han"
+        },
+        {
+          "id": "zhi-zhi",
+          "side": "xiongnu"
+        }
+      ],
+      "people": [
+        "chen-tang",
+        "gan-yanshou"
+      ],
+      "result": "汉军攻破郅支城，斩郅支单于，传首长安",
+      "consequences": [
+        "zhaojun-chusai"
+      ],
+      "aliases": [
+        "郅支城之战",
+        "明犯强汉者虽远必诛"
+      ],
+      "dynasties": [
+        "western-han"
+      ],
+      "desc": "建昭三年，匈奴郅支单于西走康居，于都赖水畔筑郅支城自固，数困辱汉使、侵陵乌孙大宛。西域副校尉陈汤与都护甘延寿谋，矫制发城郭诸国兵及戊己校尉屯田吏士，合四万余人，别为六校分南北道逾葱岭而西；围郅支城，攻破其外城，单于被创死，军候假丞杜勋斩其首，传诣长安。郅支既诛，匈奴西支势力瓦解，呼韩邪单于内附之势由此不可动摇，竟宁元年的昭君出塞即其后续。甘延寿以都护领同役，与陈汤同功，封义成侯。",
+      "sources": [
+        {
+          "work": "汉书",
+          "part": "傅常郑甘陈段传",
+          "kind": "classic"
+        },
+        {
+          "work": "资治通鉴",
+          "part": "卷二十九",
+          "kind": "classic"
+        }
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "陈汤",
+            "personId": "chen-tang"
+          },
+          {
+            "text": "甘延寿",
+            "personId": "gan-yanshou"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ganying-shi-daqin",
+      "name": "甘英奉使大秦至条支",
+      "display": "甘英西行至条支",
+      "kind": "point",
+      "type": "diplomatic",
+      "catalogs": [
+        "history"
+      ],
+      "importance": 2,
+      "year": 97,
+      "yearAccuracy": "exact",
+      "place": "条支海滨",
+      "polity": [
+        "han"
+      ],
+      "people": [
+        "gan-ying",
+        "ban-chao"
+      ],
+      "result": "汉使到达条支海滨，未渡海至大秦。",
+      "causes": [
+        "banchao-jingying-xiyu"
+      ],
+      "dynasties": [
+        "eastern-han"
+      ],
+      "desc": "永元九年，西域都护班超遣属吏甘英出使大秦。甘英抵条支，临海欲渡；安息西境的船人告诉他，顺风也要三个月，若风迟则可久至两年。甘英遂自海滨折返，未至大秦。",
+      "sources": [
+        {
+          "work": "后汉书",
+          "part": "卷88·西域传·安息国",
+          "kind": "classic"
+        },
+        {
+          "work": "资治通鉴",
+          "part": "卷048·永元九年",
+          "kind": "classic"
+        }
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "班超",
+            "personId": "ban-chao"
+          },
+          {
+            "text": "甘英",
+            "personId": "gan-ying"
+          }
+        ]
+      }
+    },
+    {
+      "id": "xiyu-duhu",
+      "name": "置西域都护府",
+      "display": "置西域都护府",
+      "kind": "point",
+      "type": "institutional",
+      "catalogs": [
+        "history"
+      ],
+      "importance": 2,
+      "year": -60,
+      "yearAccuracy": "exact",
+      "yearNote": "神爵二年秋。《汉书·宣帝纪》「匈奴日逐王先贤掸将人众万余来降。使都护西域骑都尉郑吉迎日逐，破车师，皆封列侯」；《汉书·西域传上》「乃因使吉并护北道，故号曰都护。都护之起，自吉置矣」。",
+      "place": "交河城（破车师）、乌垒城（都护治所）",
+      "placeIds": [
+        "turpan"
+      ],
+      "polity": [
+        "han"
+      ],
+      "people": [
+        "zheng-ji"
+      ],
+      "result": "西域都护府立，汉廷正式设官统辖西域南北道",
+      "aliases": [
+        "初置西域都护",
+        "郑吉为西域都护"
+      ],
+      "dynasties": [
+        "western-han"
+      ],
+      "desc": "神爵二年，匈奴日逐王先贤掸率众降汉，护鄯善以西使者郑吉发兵迎之，又破车师；汉廷遂并南北两道为一，号曰都护，以郑吉为首任，治乌垒城。都护督察乌孙、康居诸外国动静，可安辑者安辑之、可击者击之，并领屯田以供使者。汉廷对西域由通使转为设官，西域正式纳入版图；此制历西汉之末不绝，东汉经营西域的三绝三通皆以复置都护为标志。",
+      "sources": [
+        {
+          "work": "汉书",
+          "part": "西域传",
+          "kind": "classic"
+        },
+        {
+          "work": "资治通鉴",
+          "part": "卷二十六",
+          "kind": "classic"
+        }
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "郑吉",
+            "personId": "zheng-ji"
+          },
+          {
+            "text": "西汉",
+            "kind": "era",
+            "id": "western-han"
+          },
+          {
+            "text": "东汉",
+            "kind": "era",
+            "id": "eastern-han"
+          }
+        ]
+      }
+    },
+    {
+      "id": "yongping-xiyu-kaifu",
+      "name": "永平通西域",
+      "display": "永平通西域",
+      "kind": "span",
+      "type": "military",
+      "catalogs": [
+        "military",
+        "history"
+      ],
+      "scale": "campaign",
+      "importance": 3,
+      "year": 73,
+      "yearAccuracy": "exact",
+      "endYear": 74,
+      "endYearAccuracy": "exact",
+      "place": "伊吾卢",
+      "placeIds": [
+        "hexi"
+      ],
+      "belligerents": [
+        "han",
+        "xiongnu"
+      ],
+      "commanders": [
+        {
+          "id": "dou-gu",
+          "side": "han"
+        },
+        {
+          "id": "ban-chao",
+          "side": "han"
+        }
+      ],
+      "people": [
+        "liu-zhuang"
+      ],
+      "result": "汉军取伊吾卢并置屯田，西域交通恢复",
+      "dynasties": [
+        "eastern-han"
+      ],
+      "desc": "73年，明帝命窦固等北征匈奴，取伊吾卢、置宜禾都尉屯田；次年复置西域都护与戊己校尉，东汉由此重建西域经营体系。",
+      "sources": [
+        {
+          "work": "后汉书",
+          "part": "西域传",
+          "kind": "classic"
+        }
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "窦固",
+            "personId": "dou-gu"
+          },
+          {
+            "text": "东汉",
+            "kind": "era",
+            "id": "eastern-han"
+          }
+        ]
+      }
+    },
     {
       "id": "zhangqian-tong-xiyu",
       "name": "张骞通西域",

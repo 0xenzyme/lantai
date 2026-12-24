@@ -16,12 +16,14 @@ featuredOrder: 29
 members:
   - id: tang-yin
     order: 1
+    featured: true
     role: 弘治十一年乡试第一，会试案后不肯就吏职
   - id: zhu-yunming
     order: 2
     role: 工书法，由举人出任兴宁知县，后迁应天通判
   - id: wen-zhengming
     order: 3
+    featured: true
     role: 与三人切磋诗文书画，以岁贡生赴试，授翰林院待诏
   - id: xu-zhenqing
     order: 4
@@ -29,6 +31,21 @@ members:
 relations:
   - source: tang-yin
     target: wen-zhengming
+    type: peer
+  - source: tang-yin
+    target: xu-zhenqing
+    type: peer
+  - source: xu-zhenqing
+    target: zhu-yunming
+    type: peer
+  - source: wen-zhengming
+    target: xu-zhenqing
+    type: peer
+  - source: wen-zhengming
+    target: zhu-yunming
+    type: peer
+  - source: tang-yin
+    target: zhu-yunming
     type: peer
 dynasties:
   - ming
@@ -39,6 +56,22 @@ views:
   - relations
   - works
 defaultView: overview
+path:
+  - label: 唐寅：乡试第一之后
+    person: tang-yin
+    view: works
+  - label: 祝允明：工书法，由举人出任兴宁知县
+    person: zhu-yunming
+    view: works
+  - label: 文徵明：翰林院待诏与《武宗实录》
+    person: wen-zhengming
+    view: works
+  - label: 徐祯卿：以诗知名，中进士而未入馆阁
+    person: xu-zhenqing
+    view: works
+  - label: 四人在吴中怎样相切磋
+    person: wen-zhengming
+    view: relations
 comparisons:
   - topic: 唐伯虎为何被称作「唐解元」？
     kind: history-vs-folklore

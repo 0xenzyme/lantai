@@ -21,6 +21,13 @@
     "tang"
   ],
   "gender": "male",
+  "birthPlaceId": "xingyang",
+  "activePlaces": [
+    "fengxiang",
+    "changan",
+    "chengdu",
+    "luoyang"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -177,9 +184,19 @@
   "proseLinks": {
     "bio": [
       {
+        "text": "荥阳",
+        "kind": "place",
+        "id": "xingyang"
+      },
+      {
         "text": "凤翔",
         "kind": "place",
         "id": "fengxiang"
+      },
+      {
+        "text": "成都",
+        "kind": "place",
+        "id": "chengdu"
       }
     ]
   }

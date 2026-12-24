@@ -116,12 +116,6 @@
         "personId": "lv-yijian"
       }
     ],
-    "member:lv-yijian": [
-      {
-        "text": "范仲淹",
-        "personId": "fan-zhongyan"
-      }
-    ],
     "member:du-yan": [
       {
         "text": "范仲淹",
@@ -149,6 +143,12 @@
         "personId": "fan-zhongyan"
       }
     ],
+    "member:lv-yijian": [
+      {
+        "text": "范仲淹",
+        "personId": "fan-zhongyan"
+      }
+    ],
     "member:zhao-zhen": [
       {
         "text": "宋仁宗",
@@ -170,46 +170,82 @@
     "朋党"
   ],
   "featuredOrder": 20,
-  "members": [
+  "memberGroups": [
     {
-      "id": "lv-yijian",
-      "order": 1,
-      "role": "仁宗朝三度当国，曾与范仲淹因用人起隙，庆历三年致仕前夕举荐后进"
+      "id": "zhengxiang",
+      "name": "主持新政的宰执",
+      "basis": "杜衍庆历四年入相，屡次封还内降恩泽，居中力护新政；范仲淹应手诏上十事，请改官员考课、荫补与贡举；富弼主张逐步更换不称职的监司；韩琦与范仲淹同在陕西防御西夏，后入枢密院议政。",
+      "sources": [
+        {
+          "work": "宋史",
+          "part": "卷三百一十《杜衍传》、卷三百一十四《范仲淹传》、卷三百一十三《富弼传》、卷三百一十二《韩琦传》",
+          "kind": "classic"
+        }
+      ]
     },
     {
+      "id": "yanyu",
+      "name": "以言论声援",
+      "basis": "欧阳修任谏官直言时务，作《朋党论》辨别君子与小人之党；蔡襄为庆历四谏官之一，作《四贤一不肖》诗声援范仲淹等改革派；石介任太学直讲，作《庆历圣德诗》歌颂新政诸贤。",
+      "sources": [
+        {
+          "work": "宋史",
+          "part": "卷三百一十九《欧阳修传》、卷三百二十《蔡襄传》、卷四百三十二《石介传》",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
+  "members": [
+    {
       "id": "du-yan",
-      "order": 2,
+      "order": 1,
+      "groupId": "zhengxiang",
       "role": "庆历四年入相，屡次封还内降恩泽，居中力护范仲淹、富弼新政"
     },
     {
       "id": "fan-zhongyan",
-      "order": 3,
+      "order": 2,
+      "groupId": "zhengxiang",
+      "featured": true,
       "role": "应手诏上十事，请改官员考课、荫补与贡举，为新政主将"
     },
     {
       "id": "fu-bi",
-      "order": 4,
+      "order": 3,
+      "groupId": "zhengxiang",
       "role": "向仁宗进安边之策，主张逐步更换不称职的监司，由监司考察属吏"
     },
     {
       "id": "han-qi",
-      "order": 5,
+      "order": 4,
+      "groupId": "zhengxiang",
+      "featured": true,
       "role": "与范仲淹同在陕西防御西夏，后入枢密院议政，支持庆历整顿"
     },
     {
       "id": "ou-yangxiu",
-      "order": 6,
+      "order": 5,
+      "groupId": "yanyu",
+      "featured": true,
       "role": "任谏官直言时务，作《朋党论》辨别君子与小人之党"
     },
     {
       "id": "cai-xiang",
-      "order": 7,
+      "order": 6,
+      "groupId": "yanyu",
       "role": "庆历四谏官之一，作《四贤一不肖》诗声援范仲淹等改革派"
     },
     {
       "id": "shi-jie",
-      "order": 8,
+      "order": 7,
+      "groupId": "yanyu",
       "role": "任太学直讲，作《庆历圣德诗》歌颂新政诸贤、直斥权贵，激化朝局争议"
+    },
+    {
+      "id": "lv-yijian",
+      "order": 8,
+      "role": "仁宗朝三度当国，曾与范仲淹因用人起隙，庆历三年致仕前夕举荐后进"
     }
   ],
   "relatedPeople": [
@@ -238,6 +274,66 @@
       "source": "fan-zhongyan",
       "target": "ou-yangxiu",
       "type": "peer"
+    },
+    {
+      "source": "shi-jie",
+      "target": "fan-zhongyan",
+      "type": "mentor"
+    },
+    {
+      "source": "du-yan",
+      "target": "zhao-zhen",
+      "type": "ruler-subject"
+    },
+    {
+      "source": "zhao-zhen",
+      "target": "lv-yijian",
+      "type": "ruler-subject"
+    },
+    {
+      "source": "zhao-zhen",
+      "target": "fu-bi",
+      "type": "ruler-subject"
+    },
+    {
+      "source": "zhao-zhen",
+      "target": "han-qi",
+      "type": "ruler-subject"
+    },
+    {
+      "source": "zhao-zhen",
+      "target": "cai-xiang",
+      "type": "ruler-subject"
+    },
+    {
+      "source": "du-yan",
+      "target": "fan-zhongyan",
+      "type": "peer"
+    },
+    {
+      "source": "du-yan",
+      "target": "fu-bi",
+      "type": "peer"
+    },
+    {
+      "source": "du-yan",
+      "target": "shi-jie",
+      "type": "peer"
+    },
+    {
+      "source": "fu-bi",
+      "target": "han-qi",
+      "type": "peer"
+    },
+    {
+      "source": "cai-xiang",
+      "target": "ou-yangxiu",
+      "type": "peer"
+    },
+    {
+      "source": "fan-zhongyan",
+      "target": "lv-yijian",
+      "type": "rival"
     }
   ],
   "events": [
@@ -256,6 +352,23 @@
     "works"
   ],
   "defaultView": "overview",
+  "path": [
+    {
+      "label": "《答手诏条陈十事》：要改什么",
+      "person": "fan-zhongyan",
+      "view": "members"
+    },
+    {
+      "label": "杜衍：封还内降",
+      "person": "du-yan",
+      "view": "members"
+    },
+    {
+      "label": "《朋党论》与《庆历圣德诗》",
+      "person": "ou-yangxiu",
+      "view": "works"
+    }
+  ],
   "sources": [
     {
       "work": "宋史",
@@ -266,68 +379,6 @@
   "body": "景祐、宝元以来，吕夷简久任宰相，以稳重调和见长，却也与主张更张的范仲淹因用人问题屡生龃龉。随着宋夏战事吃紧，仁宗于庆历三年开天章阁问政，起用曾在陕西共守边疆的范仲淹、韩琦与使辽有功的富弼，并由清介刚直的杜衍入相，屡次封还内降恩泽以护持新政。\n\n范仲淹应诏条陈十事，直指官僚升迁、荫补子弟与科举偏重诗赋等积弊；富弼主张汰换不称职的监司。朝中言论亦随之激荡：欧阳修、蔡襄出任谏官力挺改革，欧阳修作《朋党论》回击结党指控，太学直讲石介更作《庆历圣德诗》公开品评朝臣贤奸，反令政敌借“朋党”之名群起反扑。\n\n庆历五年，杜衍、范仲淹、富弼相继罢去，欧阳修等亦遭贬逐，新政措施陆续停废。庆历新政虽短促，却已把北宋中叶的吏治困境与朋党之争推到台前，成为二十余年后熙宁变法的前奏。",
   "contractVersion": 1,
   "people": [
-    {
-      "id": "lv-yijian",
-      "name": "吕夷简",
-      "display": "吕夷简",
-      "birth": 979,
-      "birthAccuracy": "exact",
-      "death": 1044,
-      "deathAccuracy": "exact",
-      "title": "仁宗朝三度当国二十载文靖许国公",
-      "bio": "吕夷简字坦夫，寿州寿春人，北宋名相吕蒙正从子。夷简少有重名，敏悟强识，咸平三年（1000）登进士第。初授水部员外郎，出知通州，以平反冤滞、整饬赋税见称。后入为开封府推官，历刑部员外郎、知制诰。吕蒙正尝对真宗称许其族中唯夷简具备宰相器识。天禧年间，吕夷简迁给事中、参知政事，周旋于朝中大臣与宫闱之间，处事详审坚凝，动合机宜，深得真宗信任。\n\n乾兴元年（1022）真宗崩逝，宋仁宗赵祯年方十三即位，章献明肃太后刘氏临朝称制。吕夷简拜同中书门下平章事、兼中书侍郎，主持中书大政。当太后当朝、外戚权臣蠢动之际，夷简周旋其间，力抑侥幸，调和中外，密保幼主社稷。仁宗生母李宸妃病笃，夷简力请太后以一品礼备太后法驾厚葬于洪福院，并用水银实棺。及太后崩逝、燕王揭露仁宗生母真相，仁宗亲验棺椁完好无毁，感悟夷简先见之明，刘氏家族遂免于屠戮株连，朝局稳如磐石。\n\n仁宗亲政，吕夷简备受尊崇，进位司空，前后期三度执政当国，辅佐仁宗二十余载。夷简通晓典故，深谋沉虑，朝廷大政多出其擘画。然其秉政持重，动有权术，曾支持仁宗废黜郭皇后，激起范仲淹、孔道辅等谏官伏阁极谏；景祐年间范仲淹进《百官图》讥弹夷简任人唯私，夷简斥仲淹越职树朋党，二人由是深结水火。然而康定年间西夏李元昊叛宋破边，三路大军败绩，延州震恐，吕夷简毅然奏请仁宗召还范仲淹、韩琦巡抚陕西，全权经略西北边务，并亲迎仲淹抚慰释怨，仲淹深感其国士大度。\n\n庆历年间，契丹聚兵幽蓟，遣使求关南十县地，中外汹汹。吕夷简决断枢密，力荐富弼使辽争辩，以增岁币维持和平，使宋辽重归修好。庆历三年（1043），夷简因中风疾剧连章乞骸骨，仁宗优诏许之，拜太尉、进封许国公致仕，命宰执大事就第咨访。庆历四年九月薨逝，享年六十六。仁宗震悼痛哭辍朝，亲临奠祭，追赠太师、中书令，谥文靖，后特诏配享仁宗庙庭。",
-      "tags": [
-        "宋",
-        "北宋",
-        "宰相",
-        "庆历",
-        "仁宗亲政",
-        "许国公",
-        "文靖"
-      ],
-      "categories": [
-        "chancellor"
-      ],
-      "primary": "chancellor",
-      "polity": [
-        "song"
-      ],
-      "gender": "male",
-      "lane": "",
-      "bioLinks": [
-        {
-          "text": "吕蒙正",
-          "personId": "lv-mengzheng"
-        },
-        {
-          "text": "宋仁宗",
-          "personId": "zhao-zhen"
-        },
-        {
-          "text": "范仲淹",
-          "personId": "fan-zhongyan"
-        }
-      ],
-      "proseLinks": {
-        "bio": [
-          {
-            "text": "寿春",
-            "kind": "place",
-            "id": "shouchun"
-          },
-          {
-            "text": "西夏",
-            "kind": "era",
-            "id": "xixia"
-          }
-        ]
-      },
-      "aliases": [
-        "吕坦夫",
-        "吕文靖",
-        "许国公"
-      ]
-    },
     {
       "id": "du-yan",
       "name": "杜衍",
@@ -880,6 +931,10 @@
         "song"
       ],
       "gender": "male",
+      "activePlaces": [
+        "kaifeng",
+        "shangqiu"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -907,6 +962,73 @@
       "aliases": [
         "石守道",
         "徂徕先生"
+      ]
+    },
+    {
+      "id": "lv-yijian",
+      "name": "吕夷简",
+      "display": "吕夷简",
+      "birth": 979,
+      "birthAccuracy": "exact",
+      "death": 1044,
+      "deathAccuracy": "exact",
+      "title": "仁宗朝三度当国二十载文靖许国公",
+      "bio": "吕夷简字坦夫，寿州寿春人，北宋名相吕蒙正从子。夷简少有重名，敏悟强识，咸平三年（1000）登进士第。初授水部员外郎，出知通州，以平反冤滞、整饬赋税见称。后入为开封府推官，历刑部员外郎、知制诰。吕蒙正尝对真宗称许其族中唯夷简具备宰相器识。天禧年间，吕夷简迁给事中、参知政事，周旋于朝中大臣与宫闱之间，处事详审坚凝，动合机宜，深得真宗信任。\n\n乾兴元年（1022）真宗崩逝，宋仁宗赵祯年方十三即位，章献明肃太后刘氏临朝称制。吕夷简拜同中书门下平章事、兼中书侍郎，主持中书大政。当太后当朝、外戚权臣蠢动之际，夷简周旋其间，力抑侥幸，调和中外，密保幼主社稷。仁宗生母李宸妃病笃，夷简力请太后以一品礼备太后法驾厚葬于洪福院，并用水银实棺。及太后崩逝、燕王揭露仁宗生母真相，仁宗亲验棺椁完好无毁，感悟夷简先见之明，刘氏家族遂免于屠戮株连，朝局稳如磐石。\n\n仁宗亲政，吕夷简备受尊崇，进位司空，前后期三度执政当国，辅佐仁宗二十余载。夷简通晓典故，深谋沉虑，朝廷大政多出其擘画。然其秉政持重，动有权术，曾支持仁宗废黜郭皇后，激起范仲淹、孔道辅等谏官伏阁极谏；景祐年间范仲淹进《百官图》讥弹夷简任人唯私，夷简斥仲淹越职树朋党，二人由是深结水火。然而康定年间西夏李元昊叛宋破边，三路大军败绩，延州震恐，吕夷简毅然奏请仁宗召还范仲淹、韩琦巡抚陕西，全权经略西北边务，并亲迎仲淹抚慰释怨，仲淹深感其国士大度。\n\n庆历年间，契丹聚兵幽蓟，遣使求关南十县地，中外汹汹。吕夷简决断枢密，力荐富弼使辽争辩，以增岁币维持和平，使宋辽重归修好。庆历三年（1043），夷简因中风疾剧连章乞骸骨，仁宗优诏许之，拜太尉、进封许国公致仕，命宰执大事就第咨访。庆历四年九月薨逝，享年六十六。仁宗震悼痛哭辍朝，亲临奠祭，追赠太师、中书令，谥文靖，后特诏配享仁宗庙庭。",
+      "tags": [
+        "宋",
+        "北宋",
+        "宰相",
+        "庆历",
+        "仁宗亲政",
+        "许国公",
+        "文靖"
+      ],
+      "categories": [
+        "chancellor"
+      ],
+      "primary": "chancellor",
+      "polity": [
+        "song"
+      ],
+      "gender": "male",
+      "birthPlaceId": "shouchun",
+      "activePlaces": [
+        "kaifeng",
+        "weizhou"
+      ],
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "吕蒙正",
+          "personId": "lv-mengzheng"
+        },
+        {
+          "text": "宋仁宗",
+          "personId": "zhao-zhen"
+        },
+        {
+          "text": "范仲淹",
+          "personId": "fan-zhongyan"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "寿春",
+            "kind": "place",
+            "id": "shouchun"
+          },
+          {
+            "text": "西夏",
+            "kind": "era",
+            "id": "xixia"
+          }
+        ]
+      },
+      "aliases": [
+        "吕坦夫",
+        "吕文靖",
+        "许国公"
       ]
     }
   ],
@@ -1045,6 +1167,32 @@
       ]
     },
     {
+      "source": "zhao-zhen",
+      "target": "han-qi",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 1038,
+      "notes": [
+        "历任陕西招讨使、枢密使及首相，嘉祐晚年采琦议建储立英宗"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "zhao-zhen",
+      "target": "fu-bi",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 1042,
+      "notes": [
+        "庆历二年出使契丹折冲增币息兵，至和二年与文彦博并相天下称富公"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
       "source": "fan-zhongyan",
       "target": "fu-bi",
       "type": "peer",
@@ -1052,6 +1200,128 @@
       "since": 1043,
       "notes": [
         "仲淹早重弼才，仲淹贬饶州时弼独疏救之，庆历三年共领新政"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "fu-bi",
+      "target": "han-qi",
+      "type": "peer",
+      "directed": false,
+      "since": 1043,
+      "notes": [
+        "同为庆历新政与仁宗朝名相，历三朝而政风稳健互补"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "fan-zhongyan",
+      "target": "lv-yijian",
+      "type": "rival",
+      "directed": false,
+      "since": 1036,
+      "notes": [
+        "景祐三年仲淹进百官图指斥吕夷简专私落职贬饶州，后于西北战事时释嫌共事"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "zhao-zhen",
+      "target": "lv-yijian",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "仁宗朝三度拜相辅政二十年，亲政后倚为重相"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "zhao-zhen",
+      "target": "cai-xiang",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "知谏院直言敢谏，仁宗嘉其风节亲书忠字赐之"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "cai-xiang",
+      "target": "ou-yangxiu",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "庆历同道名臣，共倡诗文革新，欧阳修叹其书法当世第一"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "shi-jie",
+      "target": "fan-zhongyan",
+      "type": "mentor",
+      "directed": true,
+      "notes": [
+        "范仲淹荐为太学直讲，介作圣德诗赞颂范公"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "du-yan",
+      "target": "shi-jie",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "作庆历圣德诗首推杜衍为贤相，新政贬谪后蒙其力保"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "du-yan",
+      "target": "zhao-zhen",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "拜同平章事兼枢密使，每有中旨封还不行，仁宗深敬"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "du-yan",
+      "target": "fan-zhongyan",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "庆历新政同心辅相，杜衍居首首应更张"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "du-yan",
+      "target": "fu-bi",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "同执大政行新政，后同遭朋党流言攻讦去职"
       ],
       "topicIds": [
         "song"

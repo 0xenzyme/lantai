@@ -22,6 +22,9 @@
     "han"
   ],
   "gender": "male",
+  "activePlaces": [
+    "luoyang"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -326,6 +329,11 @@
           {
             "text": "张奂",
             "personId": "zhang-huan"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
           }
         ]
       }
@@ -405,6 +413,11 @@
         "text": "清朝",
         "kind": "era",
         "id": "qing"
+      },
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
       }
     ]
   }

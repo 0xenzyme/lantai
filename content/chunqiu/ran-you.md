@@ -12,6 +12,8 @@ birth: -522
 birthAccuracy: approx
 birthNote: 《史記·仲尼弟子列傳》記冉求少孔子二十九歲；舊前522按《史記·孔子世家》魯襄公二十二年（前551）孔子生推算。《史記三家註·孔子世家》索隱引《公羊傳》襄公二十一年（前552）孔子生，並以周正十一月歸年解釋差一歲；這是孔子紀年異說，不能作冉求本人出生年直證。
 deathAccuracy: unknown
+activePlaces:
+  - qufu
 title: 孔门政事弟子，率鲁军御齐
 aliases:
   - 冉求
@@ -56,6 +58,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷58（哀公十一年傳）
         kind: classic
+    personalActivity: true
   - id: ranyou-ju-lian
     label: 为季氏聚敛而受孔子责
     yearAccuracy: unknown

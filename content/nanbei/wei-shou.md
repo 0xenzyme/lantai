@@ -16,6 +16,8 @@ birthNote: 《北史·魏收传》未书生年，通行系于 507 年，记约�
 death: 572
 deathAccuracy: exact
 deathNote: 《北史·魏收传》载「武平三年薨，贈司空、尚書左僕射，諡文貞」，即 572 年。
+activePlaces:
+  - yecheng
 title: 北齐奉敕撰《魏书》百三十卷，天保五年奏上
 tags:
   - 南北朝
@@ -51,6 +53,7 @@ experiences:
       - work: 北齐书
         part: 魏收传
         kind: classic
+    personalActivity: true
   - id: wei-shou-shi-bian
     label: 「秽史」讼辩
     year: 554
@@ -61,6 +64,7 @@ experiences:
       - work: 北齐书
         part: 魏收传
         kind: classic
+    personalActivity: true
 ---
 
 魏收字伯起，小字佛助，钜鹿下曲阳人。年十五颇能属文，随父赴边好骑射，荥阳郑伯嘲之，收惭而折节读书，夏月随树阴诵书，板床为之锐减而力不辍。永安中除北主客郎，节闵立试作《封禅书》，下笔便就，文帝叹其有七步之才。孝武之朝历中书舍人，与温子升、邢子才齐誉，世号三才。

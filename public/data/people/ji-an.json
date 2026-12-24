@@ -29,7 +29,80 @@
       "lane": "scholar"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "liu-che",
+      "target": "ji-an",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "数犯主颜色直谏，武帝不冠不见黯（《史记》卷120·汲郑列传：「至如黯見，上不冠不見也」）"
+      ],
+      "topicIds": [
+        "han"
+      ]
+    },
+    {
+      "source": "ji-an",
+      "target": "zhang-tang",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "黯数于武帝前质责张汤更定律令，忿骂刀笔吏不可为公卿（《史记》卷120·汲郑列传：「黯數質責湯於上前」）"
+      ],
+      "topicIds": [
+        "han"
+      ]
+    },
+    {
+      "source": "gongsun-hong",
+      "target": "ji-an",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "黯面触公孙弘怀诈饰智；弘为丞相，请徙黯为右内史（《史记》卷120·汲郑列传：「請徙黯為右內史」）"
+      ],
+      "topicIds": [
+        "han"
+      ]
+    },
+    {
+      "source": "ji-an",
+      "target": "wei-qing",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "黯与大将军卫青亢礼，只揖不拜；卫青愈贤之，数请问朝政（《史记》卷120·汲郑列传：「大將軍聞，愈賢黯，數請問國家朝廷所疑」）"
+      ],
+      "topicIds": [
+        "han"
+      ]
+    },
+    {
+      "source": "ji-an",
+      "target": "tian-fen",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "丞相田蚡受中二千石拜谒不为礼，黯见之未尝拜，常揖之（《史记》卷120·汲郑列传：「黯見蚡未嘗拜，常揖之」）"
+      ],
+      "topicIds": [
+        "han"
+      ]
+    },
+    {
+      "source": "ji-an",
+      "target": "yan-zhu",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "黯病满三月，严助为之请告（《史记》卷120·汲郑列传：「最後病，莊助為請告」）"
+      ],
+      "topicIds": [
+        "han"
+      ]
+    }
+  ],
   "events": [],
   "collections": [
     "lidai-jianchen"
@@ -85,7 +158,19 @@
           "part": "河渠書",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "张汤",
+            "personId": "zhang-tang"
+          },
+          {
+            "text": "公孙弘",
+            "personId": "gongsun-hong"
+          }
+        ]
+      }
     },
     {
       "id": "jian-huaiyang",
@@ -105,7 +190,8 @@
           "part": "張馮汲鄭傳",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     }
   ],
   "sources": [
@@ -128,6 +214,32 @@
       "work": "漢書",
       "part": "武帝紀",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "汉武帝",
+      "personId": "liu-che"
+    },
+    {
+      "text": "田蚡",
+      "personId": "tian-fen"
+    },
+    {
+      "text": "严助",
+      "personId": "yan-zhu"
+    },
+    {
+      "text": "卫青",
+      "personId": "wei-qing"
+    },
+    {
+      "text": "公孙弘",
+      "personId": "gongsun-hong"
+    },
+    {
+      "text": "张汤",
+      "personId": "zhang-tang"
     }
   ],
   "proseLinks": {

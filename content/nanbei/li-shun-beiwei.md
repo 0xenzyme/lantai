@@ -13,6 +13,10 @@ birthAccuracy: unknown
 death: 442
 deathAccuracy: exact
 deathNote: 真君三年当太平真君三年，即 442。全库另有宋人李顺，显示名加北魏。据「世祖大怒，真君三年遂刑順於城西」raw/北朝/魏書/卷36.md:28
+activePlaces:
+  - wuwei
+  - changan
+  - datong
 title: 魏室重臣，坐诛城西
 tags:
   - 南北朝

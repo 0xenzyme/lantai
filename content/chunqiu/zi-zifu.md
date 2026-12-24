@@ -50,6 +50,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷13（僖公十八年傳）
         kind: classic
+    personalActivity: true
   - id: xianggong-meng-yu
     label: 鹿上求盟、盂会被楚执
     yearAccuracy: unknown

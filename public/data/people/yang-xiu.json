@@ -21,6 +21,9 @@
     "wei"
   ],
   "gender": "male",
+  "activePlaces": [
+    "yecheng"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -143,6 +146,56 @@
           "kind": "classic"
         }
       ]
+    },
+    {
+      "id": "yang-xiu-bai-song",
+      "label": "劝曹操辟张松",
+      "year": 208,
+      "yearAccuracy": "exact",
+      "note": "刘璋遣张松致敬曹操，操已定荆州，不复存录张松；主簿杨修白操请辟松，操不纳，张松因此怨操，归而劝刘璋绝操、与刘备相结。",
+      "sources": [
+        {
+          "work": "资治通鉴",
+          "part": "卷065·汉纪五十七",
+          "kind": "classic"
+        }
+      ],
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "曹操",
+            "personId": "cao-cao"
+          }
+        ]
+      }
+    },
+    {
+      "id": "yang-xiu-quan-li-zhi",
+      "label": "与丁氏兄弟劝立曹植为嗣",
+      "year": 217,
+      "yearAccuracy": "exact",
+      "note": "丁仪因曹操以女妻之被曹丕谏止而怨丕，与弟廙及丞相主簿杨修屡称临菑侯曹植之才，劝曹操立以为嗣。",
+      "sources": [
+        {
+          "work": "资治通鉴",
+          "part": "卷068·汉纪六十",
+          "kind": "classic"
+        }
+      ],
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "曹操",
+            "personId": "cao-cao"
+          },
+          {
+            "text": "曹植",
+            "personId": "cao-zhi"
+          }
+        ]
+      }
     }
   ],
   "sources": [

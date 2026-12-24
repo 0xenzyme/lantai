@@ -115,6 +115,7 @@ experiences:
       - work: 資治通鑑
         part: 卷006
         kind: classic
+    personalActivity: true
   - id: xunzi-retire
     label: 春申君死后居兰陵著述
     yearAccuracy: unknown

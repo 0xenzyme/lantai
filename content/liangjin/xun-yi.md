@@ -14,6 +14,8 @@ primary: minister
 birthAccuracy: unknown
 death: 274
 deathAccuracy: exact
+activePlaces:
+  - luoyang
 title: 西晋太尉，奉诏定晋礼
 sources:
   - work: 晋书

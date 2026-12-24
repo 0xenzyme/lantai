@@ -12,6 +12,8 @@ categories:
 birthAccuracy: unknown
 death: 528
 deathAccuracy: exact
+activePlaces:
+  - luoyang
 title: 孝明之母，武泰元年沉于河
 tags:
   - 南北朝

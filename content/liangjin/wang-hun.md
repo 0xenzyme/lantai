@@ -57,6 +57,7 @@ experiences:
       - work: 晋书
         part: 王浑传
         kind: classic
+    personalActivity: true
   - id: death-yuankang-seven
     label: 元康七年薨
     year: 297

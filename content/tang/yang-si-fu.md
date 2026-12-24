@@ -14,6 +14,10 @@ birthAccuracy: approx
 birthNote: 旧传未明载生年，据大中二年卒年六十六逆推。
 death: 848
 deathAccuracy: exact
+activePlaces:
+  - changan
+  - chengdu
+  - changsha
 title: 大中二年卒，年六十六
 tags:
   - 唐
@@ -34,6 +38,7 @@ experiences:
       - work: 旧唐书
         part: 卷176·列传第一百二十六 杨嗣复
         kind: classic
+    personalActivity: true
   - id: wenzong-beng
     label: 文宗崩后出镇湖南
     year: 840
@@ -43,6 +48,7 @@ experiences:
       - work: 旧唐书
         part: 卷176·列传第一百二十六 杨嗣复
         kind: classic
+    personalActivity: true
   - id: dazhong-death
     label: 征吏部卒于岳州
     year: 848
@@ -52,6 +58,7 @@ experiences:
       - work: 旧唐书
         part: 卷176·列传第一百二十六 杨嗣复
         kind: classic
+    personalActivity: true
   - id: dongchuan-jiedu
     label: 剑南东川节度
     year: 830

@@ -14,6 +14,8 @@ birthAccuracy: approx
 birthNote: 开元二十一年（733）卒，本传记年五十八，按虚岁逆推约生于676年。
 death: 733
 deathAccuracy: exact
+activePlaces:
+  - changan
 title: 开元宰相，行循资格
 tags:
   - 唐

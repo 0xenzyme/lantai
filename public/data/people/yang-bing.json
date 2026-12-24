@@ -23,6 +23,11 @@
     "han"
   ],
   "gender": "male",
+  "activePlaces": [
+    "luoyang",
+    "xuzhou",
+    "changan"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -305,5 +310,14 @@
       "text": "侯览",
       "personId": "hou-lan"
     }
-  ]
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

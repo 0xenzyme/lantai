@@ -53,6 +53,7 @@ experiences:
       - work: 明史
         part: 卷22·熹宗本纪
         kind: classic
+    personalActivity: true
   - id: zhaoyu-yuhai
     label: 死于京师诏狱
     year: 1626

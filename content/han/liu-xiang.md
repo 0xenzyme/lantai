@@ -16,6 +16,8 @@ birthNote: 生年不详
 death: -5
 deathAccuracy: approx
 deathNote: 本传称「年七十二卒，卒后十三岁而王氏代汉」，据此推为前 5 年；通行另有前 8 年一说。
+activePlaces:
+  - changan
 title: 校书中秘，屡劾王氏，著《列女传》《新序》《说苑》
 tags:
   - 西汉

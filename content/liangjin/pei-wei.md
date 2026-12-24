@@ -15,6 +15,8 @@ birthAccuracy: approx
 birthNote: 永康元年（300）遇害，年三十四，虚岁上推生年。
 death: 300
 deathAccuracy: exact
+activePlaces:
+  - luoyang
 title: 西晋仆射，著崇有论
 tags:
   - 晋
@@ -57,6 +59,7 @@ experiences:
       - work: 晋书
         part: 裴頠传
         kind: classic
+    personalActivity: true
   - id: yang-jun-zhuling
     label: 杨骏被诛后领左军
     year: 291
@@ -70,6 +73,7 @@ experiences:
       - work: 晋书
         part: 惠帝纪
         kind: classic
+    personalActivity: true
   - id: yongkang-zaohai
     label: 永康元年遇害
     year: 300

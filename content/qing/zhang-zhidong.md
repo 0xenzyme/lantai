@@ -14,6 +14,9 @@ birth: 1837
 birthAccuracy: exact
 death: 1909
 deathAccuracy: exact
+activePlaces:
+  - beijing
+  - jiangxia
 title: 中体西用
 tags:
   - 清

@@ -2,6 +2,9 @@
 id: yingchuan-xunshi
 status: published
 name: 颍川荀氏
+aliases:
+  - 颍川颍阴荀氏
+  - 颍阴荀氏
 category: era
 listType: curated
 listBasis: 选取颍川荀氏六人。汉末的荀悦、荀彧曾一同给献帝讲学，荀攸由荀彧荐给曹操；入晋则读荀彧之子荀顗和荀爽的曾孙荀勖。
@@ -30,14 +33,17 @@ members:
     role: 汉末出任司空，是荀彧的叔父、荀勖的曾祖
   - id: xun-yue
     order: 2
+    featured: true
     groupId: hanmo
     role: 奉献帝诏，仿《左传》体例编写《汉纪》三十篇
   - id: xun-yu
     order: 3
+    featured: true
     groupId: hanmo
     role: 荀悦的从弟，劝曹操迎天子，又举荐族中晚辈荀攸
   - id: xun-you
     order: 4
+    featured: true
     groupId: hanmo
     role: 荀彧的从子，官渡对阵时献计截烧袁绍的运粮车
   - id: xun-yi
@@ -78,6 +84,22 @@ views:
   - events
   - works
 defaultView: overview
+path:
+  - label: 荀悦：奉诏编《汉纪》三十篇
+    person: xun-yue
+    view: works
+  - label: 荀爽：汉末司空，荀彧的叔父
+    person: xun-shuang
+    view: members
+  - label: 荀彧与荀攸：叔侄同在曹操军中
+    person: xun-yu
+    view: relations
+  - label: 官渡之战：荀攸献计截烧袁绍运粮车
+    event: guandu-zhizhan
+    view: events
+  - label: 荀勖：奉诏编次汲郡竹书
+    person: xun-xu
+    view: works
 sources:
   - work: 后汉书
     part: 卷六十二·荀淑传附荀悦；卷七十·荀彧传

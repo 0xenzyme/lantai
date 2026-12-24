@@ -16,6 +16,10 @@
     "nan"
   ],
   "gender": "male",
+  "birthPlaceId": "xuzhou",
+  "activePlaces": [
+    "chengdu"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -86,7 +90,16 @@
           "kind": "classic"
         }
       ],
-      "personalActivity": true
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "成都",
+            "kind": "place",
+            "id": "chengdu"
+          }
+        ]
+      }
     }
   ],
   "sources": [

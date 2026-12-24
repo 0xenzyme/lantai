@@ -16,6 +16,9 @@ birthNote: 《明史》本传不载生年，仅于卒时记「年五十四」；
 death: 1625
 deathAccuracy: exact
 deathNote: 本传记天启五年七月「遂于夜中毙之，年五十四」；同卷左光斗传载涟与光斗同日为狱卒所毙，时五年七月二十有六日；《熹宗本纪》系五年三月丁丑逮涟等六人下镇抚司狱，未几相继死狱中。
+activePlaces:
+  - beijing
+  - suzhou
 title: 二十四大罪疏
 tags:
   - 明

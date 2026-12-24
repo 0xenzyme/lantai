@@ -12,6 +12,9 @@ birthAccuracy: unknown
 death: -310
 deathAccuracy: exact
 deathNote: 《资治通鉴》卷三周赧王五年（前310）记张仪相魏一岁而卒；旧前309年与此编年不合。
+activePlaces:
+  - xianyang
+  - kaifeng
 title: 连横策士，秦惠文王相
 tags:
   - 秦国
@@ -34,12 +37,18 @@ experiences:
         kind: classic
   - id: zhangyi-puyang
     label: 说魏入上郡
-    yearAccuracy: unknown
+    year: -328
+    yearAccuracy: exact
+    yearNote: 《资治通鉴》卷二系于周显王四十一年，即公元前328年；《史记》本传记于秦惠王十年，为同一年。
     note: 与公子华取蒲阳后说秦归还，魏入上郡、少梁。
     sources:
       - work: 史记
         part: 张仪列传
         kind: classic
+      - work: 资治通鉴
+        part: 卷002·周纪二
+        kind: classic
+    personalActivity: true
   - id: zhangyi-chu
     label: 说楚绝齐
     yearAccuracy: unknown

@@ -14,6 +14,8 @@ birthAccuracy: exact
 death: 1762
 deathAccuracy: disputed
 deathNote: 故宫《梅花图》轴作者小传作1762年，同院《扬州八怪》专题则作1759年。
+activePlaces:
+  - yangzhou
 title: 青杉书屋写繁枝梅的巢林
 sources:
   - work: 扬州画舫录

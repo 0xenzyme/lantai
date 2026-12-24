@@ -181,6 +181,10 @@
     ],
     "member:yang-yan-jin": [
       {
+        "text": "晋武帝",
+        "personId": "sima-yan"
+      },
+      {
         "text": "武元皇后",
         "personId": "yang-yan-jin"
       }
@@ -229,11 +233,47 @@
         "text": "杨修",
         "personId": "yang-xiu"
       }
+    ],
+    "member:sima-qian": [
+      {
+        "text": "杨敞",
+        "personId": "yang-chang"
+      }
+    ],
+    "member:sima-yan": [
+      {
+        "text": "晋武帝",
+        "personId": "sima-yan"
+      },
+      {
+        "text": "杨艳",
+        "personId": "yang-yan-jin"
+      }
+    ],
+    "member:sima-zhong": [
+      {
+        "text": "晋惠帝",
+        "personId": "sima-zhong"
+      },
+      {
+        "text": "杨艳",
+        "personId": "yang-yan-jin"
+      }
+    ],
+    "member:dugu-huanghou": [
+      {
+        "text": "隋文帝",
+        "personId": "yang-jian"
+      }
     ]
   },
   "id": "hongnong-yangshi",
   "status": "published",
   "name": "弘农杨氏",
+  "aliases": [
+    "弘农华阴杨氏",
+    "华阴杨氏"
+  ],
   "category": "era",
   "listType": "curated",
   "listBasis": "依《汉书》《后汉书》《晋书》《北齐书》《周书》《隋书》《旧唐书》《新唐书·宰相世系表》及《旧五代史》，收录西汉至五代弘农华阴杨氏十七人：自丞相杨敞、东汉四世太尉一脉，延及西晋外戚、北齐与隋代勋贵帝室、唐代宰相文士与五代书家杨凝式。",
@@ -242,97 +282,207 @@
     "世家大族"
   ],
   "featuredOrder": 83,
+  "memberGroups": [
+    {
+      "id": "han",
+      "name": "杨敞与杨震四世",
+      "basis": "杨敞本传称华阴人。《后汉书》称杨震弘农华阴人、高祖敞，秉是震中子，赐、彪相继为太尉，修是彪之子，自震至彪四世太尉。",
+      "sources": [
+        {
+          "work": "汉书",
+          "part": "卷六十六·杨敞传附杨恽",
+          "kind": "classic"
+        },
+        {
+          "work": "后汉书",
+          "part": "卷五十四·杨震列传附秉、赐、彪、修",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "jin",
+      "name": "西晋外戚",
+      "basis": "武元皇后杨艳本传称弘农华阴人。武悼皇后杨芷是元后从妹，父骏；杨骏本传称他「以后父超居重位」。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷三十一·武元杨皇后传、武悼杨皇后传；卷四十·杨骏传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "zhou-sui",
+      "name": "北朝与隋代的华阴杨氏",
+      "basis": "杨忠、杨坚、杨愔、杨素的本传或帝纪都称弘农华阴人：坚是忠之子，愔是魏司空杨津之子，素祖暄、父敷；杨玄感是素之子。",
+      "sources": [
+        {
+          "work": "周书",
+          "part": "卷十九·杨忠传",
+          "kind": "classic"
+        },
+        {
+          "work": "隋书",
+          "part": "卷一·高祖纪上；卷四十八·杨素传；卷七十·杨玄感传",
+          "kind": "classic"
+        },
+        {
+          "work": "北齐书",
+          "part": "卷三十四·杨愔传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "tang-wudai",
+      "name": "唐五代的华阴杨氏",
+      "basis": "杨恭仁是隋观王杨雄长子。杨炯本传称华阴人。杨嗣复是杨於陵之子，於陵本传称汉太尉震第五子奉之后；杨凝式是唐末宰相杨涉之子。",
+      "sources": [
+        {
+          "work": "旧唐书",
+          "part": "卷六十二·杨恭仁传；卷一百六十四·杨於陵传、杨嗣复传；卷一百九十上·文苑上·杨炯",
+          "kind": "classic"
+        },
+        {
+          "work": "旧五代史",
+          "part": "卷一百二十八·杨凝式传",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "members": [
     {
       "id": "yang-chang",
       "order": 1,
+      "groupId": "han",
       "role": "华阴人，汉昭帝朝官至丞相、封安平侯，《后汉书》记为杨震高祖"
     },
     {
       "id": "yang-zhen",
       "order": 2,
+      "groupId": "han",
+      "featured": true,
       "role": "赴东莱途中拒收故人夜送的金子，也不肯替子孙置产"
     },
     {
       "id": "yang-bing",
       "order": 3,
+      "groupId": "han",
       "role": "杨震之子，自称不为酒、色、财三事所惑"
     },
     {
       "id": "yang-ci",
       "order": 4,
+      "groupId": "han",
       "role": "杨秉之子，以通《尚书》获荐，在华光殿为灵帝讲经"
     },
     {
       "id": "yang-biao-donghan",
       "order": 5,
+      "groupId": "han",
       "role": "杨赐之子，任司徒时当面反对董卓迁都长安"
     },
     {
       "id": "yang-xiu",
       "order": 6,
+      "groupId": "han",
       "role": "杨彪之子，在曹操丞相府任主簿，总理府中内外事务"
     },
     {
       "id": "yang-yan-jin",
       "order": 7,
+      "groupId": "jin",
       "role": "弘农华阴人，晋武帝武元皇后，早年以聪慧善书被聘为世子妃"
     },
     {
       "id": "yang-jun",
       "order": 8,
+      "groupId": "jin",
       "role": "弘农华阴人，武悼皇后杨芷之父，西晋末以「三杨」外戚专权"
     },
     {
       "id": "yang-zhong",
       "order": 9,
+      "groupId": "zhou-sui",
       "role": "弘农华阴人，西魏北周名将、隋国公，隋文帝杨坚之父"
     },
     {
       "id": "yang-yin",
       "order": 10,
+      "groupId": "zhou-sui",
       "role": "弘农华阴人，魏司空杨津之子，北齐宰相，总领朝政十余年"
     },
     {
       "id": "yang-jian",
       "order": 11,
+      "groupId": "zhou-sui",
+      "featured": true,
       "role": "弘农华阴人，史称杨震十四世孙，杨忠之子，代周建隋、统一南北"
     },
     {
       "id": "yang-su",
       "order": 12,
+      "groupId": "zhou-sui",
+      "featured": true,
       "role": "弘农华阴人，隋代名将重臣，平陈、击突厥并总领朝政"
     },
     {
       "id": "yang-xuan-gan",
       "order": 13,
+      "groupId": "zhou-sui",
       "role": "杨素长子，袭封楚国公，大业九年趁炀帝东征在黎阳起兵反隋"
     },
     {
       "id": "yang-gong-ren",
       "order": 14,
+      "groupId": "tang-wudai",
       "role": "弘农华阴人，隋观王杨雄长子，入唐拜相，屡掌西北军政"
     },
     {
       "id": "yang-jiong",
       "order": 15,
+      "groupId": "tang-wudai",
       "role": "华阴人，幼以神童举，与王勃、卢照邻、骆宾王并称「初唐四杰」"
     },
     {
       "id": "yang-si-fu",
       "order": 16,
+      "groupId": "tang-wudai",
       "role": "杨於陵之子，史称杨震第五子杨奉之后，唐文宗朝入相"
     },
     {
       "id": "yang-ningshi",
       "order": 17,
+      "groupId": "tang-wudai",
       "role": "华阴人，唐末宰相杨涉之子，历仕唐、梁至后周，以行草书法闻名"
     }
   ],
   "relatedPeople": [
     {
       "id": "yuan-shu",
-      "role": "杨修的舅父；《后汉书》记曹操对杨修有所顾忌，也因为这层亲缘"
+      "role": "姻亲：杨修的舅父；《后汉书》记曹操对杨修有所顾忌，也因为这层亲缘"
+    },
+    {
+      "id": "sima-qian",
+      "role": "姻亲：杨敞之妻的父亲，杨恽的外祖父"
+    },
+    {
+      "id": "sima-yan",
+      "role": "姻亲：晋武帝，杨艳之夫"
+    },
+    {
+      "id": "sima-zhong",
+      "role": "姻亲：晋惠帝，杨艳之子"
+    },
+    {
+      "id": "dugu-huanghou",
+      "role": "姻亲：隋文帝皇后，独孤信之女"
+    },
+    {
+      "id": "xiao-huanghou",
+      "role": "姻亲：隋炀帝皇后，梁明帝萧岿之女"
     }
   ],
   "relations": [
@@ -354,6 +504,71 @@
     {
       "source": "yang-biao-donghan",
       "target": "yang-xiu",
+      "type": "kin"
+    },
+    {
+      "source": "sima-qian",
+      "target": "yang-chang",
+      "type": "kin"
+    },
+    {
+      "source": "yang-biao-donghan",
+      "target": "yuan-shu",
+      "type": "kin"
+    },
+    {
+      "source": "yang-ci",
+      "target": "yang-zhen",
+      "type": "kin"
+    },
+    {
+      "source": "yang-biao-donghan",
+      "target": "yang-zhen",
+      "type": "kin"
+    },
+    {
+      "source": "sima-yan",
+      "target": "sima-zhong",
+      "type": "kin"
+    },
+    {
+      "source": "sima-yan",
+      "target": "yang-yan-jin",
+      "type": "kin"
+    },
+    {
+      "source": "sima-zhong",
+      "target": "yang-yan-jin",
+      "type": "kin"
+    },
+    {
+      "source": "sima-yan",
+      "target": "yang-jun",
+      "type": "ruler-subject"
+    },
+    {
+      "source": "yang-jian",
+      "target": "yang-su",
+      "type": "ruler-subject"
+    },
+    {
+      "source": "dugu-huanghou",
+      "target": "yang-jian",
+      "type": "kin"
+    },
+    {
+      "source": "yang-su",
+      "target": "yang-xuan-gan",
+      "type": "kin"
+    },
+    {
+      "source": "dugu-huanghou",
+      "target": "yang-su",
+      "type": "peer"
+    },
+    {
+      "source": "xiao-huanghou",
+      "target": "yang-jian",
       "type": "kin"
     }
   ],
@@ -385,6 +600,23 @@
     "works"
   ],
   "defaultView": "overview",
+  "path": [
+    {
+      "label": "杨坚代周：华阴杨氏如何登上皇位",
+      "event": "yang-jian-dai-zhou",
+      "view": "events"
+    },
+    {
+      "label": "杨玄感之乱：杨素之子为何在黎阳起兵",
+      "event": "yang-xuangan-zhiluan",
+      "view": "events"
+    },
+    {
+      "label": "四世太尉：杨震、杨秉、杨赐、杨彪",
+      "person": "yang-biao-donghan",
+      "view": "relations"
+    }
+  ],
   "sources": [
     {
       "work": "汉书",
@@ -398,7 +630,7 @@
     },
     {
       "work": "晋书",
-      "part": "卷三十一·武元杨皇后传；卷四十·杨骏传",
+      "part": "卷三十一·武元杨皇后传、武悼杨皇后传；卷四十·杨骏传",
       "kind": "classic"
     },
     {
@@ -414,6 +646,11 @@
     {
       "work": "隋书",
       "part": "卷一、卷二·高祖纪；卷四十八·杨素传；卷七十·杨玄感传",
+      "kind": "classic"
+    },
+    {
+      "work": "隋书",
+      "part": "卷三十六·后妃传·文献独孤皇后、炀帝萧皇后",
       "kind": "classic"
     },
     {
@@ -459,6 +696,9 @@
         "han"
       ],
       "gender": "male",
+      "activePlaces": [
+        "changan"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -499,6 +739,9 @@
         "han"
       ],
       "gender": "male",
+      "activePlaces": [
+        "luoyang"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -545,6 +788,11 @@
         "han"
       ],
       "gender": "male",
+      "activePlaces": [
+        "luoyang",
+        "xuzhou",
+        "changan"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -564,6 +812,15 @@
           "personId": "hou-lan"
         }
       ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      },
       "aliases": [
         "杨秉",
         "杨叔节"
@@ -594,6 +851,9 @@
         "han"
       ],
       "gender": "male",
+      "activePlaces": [
+        "luoyang"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -650,6 +910,12 @@
         "han"
       ],
       "gender": "male",
+      "activePlaces": [
+        "luoyang",
+        "changan",
+        "xuxia",
+        "wancheng"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -708,6 +974,9 @@
         "wei"
       ],
       "gender": "male",
+      "activePlaces": [
+        "yecheng"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -759,6 +1028,9 @@
         "jin"
       ],
       "gender": "female",
+      "activePlaces": [
+        "luoyang"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -799,6 +1071,9 @@
         "jin"
       ],
       "gender": "male",
+      "activePlaces": [
+        "luoyang"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -835,6 +1110,12 @@
         "bei"
       ],
       "gender": "male",
+      "activePlaces": [
+        "jiangling",
+        "taiyuan",
+        "wancheng",
+        "changan"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -848,6 +1129,11 @@
       ],
       "proseLinks": {
         "bio": [
+          {
+            "text": "江陵",
+            "kind": "place",
+            "id": "jiangling"
+          },
           {
             "text": "晋阳",
             "kind": "place",
@@ -885,6 +1171,10 @@
         "bei"
       ],
       "gender": "male",
+      "activePlaces": [
+        "yecheng",
+        "taiyuan"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -892,6 +1182,15 @@
           "personId": "gao-huan"
         }
       ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "邺城",
+            "kind": "place",
+            "id": "yecheng"
+          }
+        ]
+      },
       "aliases": [
         "杨愔",
         "杨遵彦"
@@ -1002,6 +1301,13 @@
         "sui"
       ],
       "gender": "male",
+      "activePlaces": [
+        "changan",
+        "renshou-gong",
+        "lingwu",
+        "taiyuan",
+        "fuzhou"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -1160,7 +1466,28 @@
         "tang"
       ],
       "gender": "male",
+      "activePlaces": [
+        "changan",
+        "wuwei",
+        "luoyang",
+        "yangzhou",
+        "zhangye"
+      ],
       "lane": "",
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "扬州",
+            "kind": "place",
+            "id": "yangzhou"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      },
       "aliases": [
         "杨恭仁"
       ]
@@ -1235,6 +1562,11 @@
         "tang"
       ],
       "gender": "male",
+      "activePlaces": [
+        "changan",
+        "chengdu",
+        "changsha"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -1246,6 +1578,15 @@
           "personId": "quan-de-yu"
         }
       ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "成都",
+            "kind": "place",
+            "id": "chengdu"
+          }
+        ]
+      },
       "aliases": [
         "杨嗣复"
       ]
@@ -1276,14 +1617,17 @@
         "wudai"
       ],
       "gender": "male",
+      "activePlaces": [
+        "luoyang",
+        "kaifeng"
+      ],
       "lane": "",
       "proseLinks": {
         "bio": [
           {
             "text": "洛阳",
             "kind": "place",
-            "id": "luoyang",
-            "occurrence": 1
+            "id": "luoyang"
           }
         ]
       },
@@ -1317,6 +1661,12 @@
         "han"
       ],
       "gender": "male",
+      "birthPlaceId": "caizhou",
+      "activePlaces": [
+        "luoyang",
+        "shouchun",
+        "wancheng"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -1379,9 +1729,364 @@
         "袁术",
         "袁公路"
       ]
+    },
+    {
+      "id": "sima-qian",
+      "name": "司马迁",
+      "display": "太史公",
+      "birth": -145,
+      "birthAccuracy": "approx",
+      "death": -86,
+      "deathAccuracy": "approx",
+      "birthNote": "生卒皆为约数",
+      "deathNote": "卒年史无明文，前 86 为通行推定约数。",
+      "title": "西汉太史令，《史记》作者",
+      "bio": "司马迁，字子长，生于龙门，耕牧河山之阳。年十岁则诵古文。二十而南游江淮，上会稽，探禹穴，窥九疑，浮沅湘；北涉汶泗，讲业齐鲁之都，观孔子遗风；厄困鄱、薛、彭城，过梁、楚以归。于是仕为郎中，奉使西征巴、蜀以南，南略邛、笮、昆明，还报命。\n\n其父司马谈为太史令，学天官于唐都，受易于杨何，习道论于黄子。谈留滞周南，不得从武帝封禅，发愤且卒。迁适使反，见父于河洛之间。谈执迁手而泣曰：「余死，汝必为太史；为太史，无忘吾所欲论著矣。」迁俯首流涕曰：「小子不敏，请悉论先人所次旧闻，弗敢阙。」卒三岁而迁为太史令，紬史记石室金匮之书。太初元年，汉改历，以正月为岁首，迁与壶遂等定其议。\n\n天汉二年，李陵以步卒五千深入匈奴，兵败降敌。迁与李陵俱居门下，素非相善，然观其为人有国士之风，乃力言陵之功，触怒武帝，以为沮贰师、为陵游说，下迁于理。家贫，财赂不足以自赎，交游莫救，卒受宫刑。迁曰：「人固有一死，死有重于泰山，或轻于鸿毛，用之所趋异也。」乃忍辱苟活，发愤著书。迁既被刑，为中书令，尊宠任职。每念斯耻，汗未尝不发背沾衣。\n\n迁据左氏、国语，采世本、战国策，述楚汉春秋，网罗天下放失旧闻，考之行事，稽其成败兴坏之理，凡百三十篇，五十二万六千五百字，为《太史公书》。其书上记轩辕，下至于兹，为十二本纪、十表、八书、三十世家、七十列传。迁曰：「亦欲以究天人之际，通古今之变，成一家之言。」书成，藏之名山，副在京师，以俟后圣君子。迁既死后，其书稍出，宣帝时外孙杨恽祖述其书，遂宣布焉。班固称其「善序事理，辨而不华，质而不俚，其文直，其事核，不虚美，不隐恶，故谓之实录」。自刘向、扬雄博极群书，皆称迁有良史之材。其十篇缺，有录无书。",
+      "tags": [
+        "西汉",
+        "史记",
+        "纪传体",
+        "李陵之祸",
+        "太史公"
+      ],
+      "categories": [
+        "historian",
+        "official",
+        "literature"
+      ],
+      "primary": "historian",
+      "polity": [
+        "han"
+      ],
+      "gender": "male",
+      "activePlaces": [
+        "changan",
+        "linzi",
+        "qufu",
+        "xuzhou"
+      ],
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "司马谈",
+          "personId": "sima-tan"
+        },
+        {
+          "text": "李陵",
+          "personId": "li-ling"
+        }
+      ],
+      "aliases": [
+        "司马迁",
+        "太史公",
+        "子长",
+        "司马子长"
+      ]
+    },
+    {
+      "id": "sima-yan",
+      "name": "司马炎",
+      "display": "晋武帝司马炎",
+      "birth": 236,
+      "birthAccuracy": "approx",
+      "death": 290,
+      "deathAccuracy": "exact",
+      "birthNote": "本纪只记太熙元年崩、时年五十五，不载生年。按虚岁上推，290-55+1=236。",
+      "deathNote": "本纪明载太熙元年夏四月己酉崩于含章殿，时年五十五。太熙元年即公元290年。",
+      "title": "晋武帝，受魏禅，灭吴一天下",
+      "bio": "司马炎字安世，文帝司马昭长子。魏嘉平中封北平亭侯，累迁中护军、假节。高贵乡公卒，本纪记他迎常道乡公于东武阳，迁任中抚军。《三国志》作行中护军、中垒将军北迎常道乡公璜，《资治通鉴》作迎于邺。其后进封新昌乡侯。晋国既建，立为世子，拜抚军大将军，开府、副贰相国。《三国志》分系咸熙元年八月庚寅副贰相国，九月戊午为抚军大将军，十月丙午立为晋世子。文帝以景帝为宣帝嫡子，早世无后，欲以弟攸为嗣，每曰「此景王之天下也，吾何与焉。」何曾等固争，称中抚军「聪明神武，有超世之才。发委地，手过膝，此非人臣之相也。」咸熙二年五月，立为晋王太子。\n\n《晋书》作泰始元年八月辛卯文帝崩，太子嗣相国、晋王位。《三国志》作咸熙二年八月辛卯相国晋王薨，壬辰晋太子炎绍封袭位，十二月壬戌诏禅位于晋嗣王，甲子奉策。《晋书》记泰始元年冬十二月丙寅设坛于南郊，入洛阳宫，大赦改元。丁卯，封魏帝为陈留王，邑万户，居邺宫，魏氏诸王皆为县侯，并封皇叔祖父孚为安平王、皇弟攸为齐王。《资治通鉴》记群从十七人皆为王，帝惩魏氏孤立之敝，故大封宗室。戊辰下诏大弘俭约。己巳，诏陈留王载天子旌旗，行魏正朔，上书不称臣，赐安乐公刘禅子弟一人为驸马都尉。泰始三年正月丁卯，立皇子衷为皇太子。诏称「于置胤树嫡，非所先务」，不因立储宽宥施惠。咸宁四年十一月，太医司马程据献雉头裘，帝焚之于殿前。\n\n咸宁五年十一月，大举伐吴。琅邪王伷出涂中，王浑出江西，王戎出武昌，胡奋出夏口，杜预出江陵，王濬、唐彬浮江而下，东西凡二十余万。贾充为大都督，行冠军将军杨济为副，总统众军。太康元年三月壬寅，王濬至建邺石头，孙皓面缚舆榇，降于军门。收其图籍，得州四、郡四十三、县三百一十三、户五十二万三千、吏三万二千、兵二十三万、男女口二百三十万。五月辛亥封孙皓为归命侯，丙寅临轩引皓升殿。《晋书·地理志》记太康元年平吴，户二百四十五万九千八百四十，口一千六百一十六万三千八百六十三。吴平之后，诏罢军役，州郡悉去兵，大郡置武吏百人，小郡五十人。山涛以为不宜去州郡武备，帝称「天下名言也」，而不能用。\n\n平吴之后，帝怠于政术，耽于游宴，宠爱后党，知惠帝弗克负荷，恃皇孙聪睿，无废立之心，又虑皇孙非贾后所生，终致危败。用王佑之谋，遣太子母弟秦王柬都督关中，楚王玮、淮南王允镇守要害，又恐杨氏之逼，以王佑为北军中候，典禁兵。太康十年十一月甲申，改封南阳王柬为秦王、始平王玮为楚王、濮阳王允为淮南王，并假节之国。太熙元年夏四月辛丑，以杨骏为太尉、都督中外诸军、录尚书事。诏以汝南王亮辅政，杨骏秘而不宣，杨后辄为诏以骏辅政。己酉，崩于含章殿，时年五十五，葬峻阳陵，庙号世祖。史论谓「中朝之乱，实始于斯矣。」",
+      "tags": [
+        "三国",
+        "西晋"
+      ],
+      "categories": [
+        "monarch",
+        "founding"
+      ],
+      "primary": "monarch",
+      "polity": [
+        "jin"
+      ],
+      "gender": "male",
+      "activePlaces": [
+        "luoyang"
+      ],
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "司马昭",
+          "personId": "sima-zhao"
+        },
+        {
+          "text": "何曾",
+          "personId": "he-zeng"
+        },
+        {
+          "text": "陈留王",
+          "personId": "cao-huan"
+        },
+        {
+          "text": "安乐公",
+          "personId": "liu-shan"
+        },
+        {
+          "text": "王浑",
+          "personId": "wang-hun"
+        },
+        {
+          "text": "杜预",
+          "personId": "du-yu"
+        },
+        {
+          "text": "王濬",
+          "personId": "wang-jun"
+        },
+        {
+          "text": "贾充",
+          "personId": "jia-chong"
+        },
+        {
+          "text": "孙皓",
+          "personId": "sun-hao"
+        },
+        {
+          "text": "山涛",
+          "personId": "shan-tao"
+        },
+        {
+          "text": "杨骏",
+          "personId": "yang-jun"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "武昌",
+            "kind": "place",
+            "id": "wuchang"
+          },
+          {
+            "text": "江陵",
+            "kind": "place",
+            "id": "jiangling"
+          }
+        ]
+      },
+      "aliases": [
+        "司马炎",
+        "司马安世",
+        "晋武帝"
+      ]
+    },
+    {
+      "id": "sima-zhong",
+      "name": "司马衷",
+      "display": "晋惠帝司马衷",
+      "birth": 259,
+      "birthAccuracy": "approx",
+      "death": 307,
+      "deathAccuracy": "approx",
+      "birthNote": "据《晋书》记泰始三年（267）立太子时年九岁，按虚岁推算生于259年；原典未直书生年。",
+      "deathNote": "原记307年与《资治通鉴》卷八十六所系光熙元年（306）不合；按原档保留年份，降为约年。",
+      "title": "晋惠帝，何不食肉糜，八王之乱",
+      "bio": "司马衷字正度，是武帝第二子。泰始三年（267），年九岁即被立为皇太子。武帝曾召东宫官属，让太子裁决尚书事，衷不能答；贾妃令左右代答，张泓指出不应引古义、应直据事理，遂拟草令太子亲书，武帝看后大悦，太子之位因此暂安。朝臣原已怀疑他不堪政事，武帝也心有疑虑；这场试问虽暂保储位，却没有消除朝廷对太子治政能力的担心。\n\n武帝崩后，衷即位，大赦并改元永熙，尊杨氏为皇太后，立贾氏为皇后；杨骏任太傅辅政。元康元年（291），贾后密使董猛与孟观、李肇谋诛骏、废太后；三月，孟观、李肇夜作诏书，诬骏谋反。骏被杀，杨太后被废为庶人；贾后又矫诏使楚王玮杀太宰汝南王亮、太保卫瓘，帝随即以玮擅杀为罪将其诛死。名义上的皇帝连续颁出命令，真正掌握朝局的却是围绕皇后与诸王的权力集团，皇帝本人难以左右各方。\n\n此后，贾后亲党与朝臣并在中枢：贾模、张华、裴頠、王戎等参与机要，张华、裴頠辅政的数年里朝野一度安静。《晋书》又记帝在华林园听到蛙声，问左右蛙鸣是为官还是私；其后天下荒乱、百姓饿死，他竟反问“何不食肉糜”。帝纪的史评还称，他在位时“政出群下，纲纪大坏”，货贿公行、忠贤路绝，朝中决策与民间实情渐远。这几条闻听与史评并列，写出司马衷隔绝于民间困苦和朝廷政务之外的处境。\n\n元康九年，贾后废皇太子遹；永康元年（300）又害遹于许昌。《资治通鉴》记太子被废后“众情愤怒”，卫督司马雅、常从督许超等谋废贾后、复立太子；司马雅向孙秀游说，孙秀进言赵王伦，伦接受此议并令张林、张衡等为内应。随后伦与孙秀矫诏废贾后，同年又遣使赐金屑酒杀后。次年伦篡位，迁衷于金墉，称太上皇；齐王冏起兵，王舆等捕杀孙秀及其党羽，伦亦被诛，帝复位。此后诸王相攻：太安元年，河间王顒与成都王颖等请废齐王冏，长沙王乂攻杀冏；次年顒、颖又举兵讨乂，东海王越执乂于金墉，乂为张方所害。永兴元年（304），朝臣奉帝北征成都王颖，兵败荡阴，嵇绍死于乱军；帝伤颊、中三矢，失六枚玉玺，先被送往邺。八月颖败，帝与颖单车走洛阳，服御散失，途中曾以粗米饭充饥；十一月，张方劫帝幸长安。光熙元年祁弘等迎帝回洛阳。十一月，帝崩于显阳殿，时年四十八；《晋书》记因食饼中毒而崩，又记“或云司马越之鸩”。",
+      "tags": [
+        "西晋",
+        "八王之乱"
+      ],
+      "categories": [
+        "monarch"
+      ],
+      "primary": "monarch",
+      "polity": [
+        "jin"
+      ],
+      "gender": "male",
+      "activePlaces": [
+        "luoyang",
+        "changan",
+        "yecheng"
+      ],
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "楚王玮",
+          "personId": "sima-wei"
+        },
+        {
+          "text": "汝南王亮",
+          "personId": "sima-liang"
+        },
+        {
+          "text": "赵王伦",
+          "personId": "sima-lun"
+        },
+        {
+          "text": "齐王冏",
+          "personId": "sima-jiong"
+        },
+        {
+          "text": "成都王颖",
+          "personId": "sima-ying"
+        },
+        {
+          "text": "长沙王乂",
+          "personId": "sima-yi-changsha"
+        },
+        {
+          "text": "东海王",
+          "personId": "sima-yue-donghai"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      },
+      "aliases": [
+        "司马衷",
+        "晋惠帝"
+      ]
+    },
+    {
+      "id": "dugu-huanghou",
+      "name": "独孤皇后",
+      "display": "文献皇后独孤氏",
+      "birth": 544,
+      "birthAccuracy": "disputed",
+      "death": 602,
+      "deathAccuracy": "exact",
+      "birthNote": "享年异说：《隋书》本传作崩时年五十，上推553年生；《北史》卷14作年五十九，上推544年生。隋书一说推嫁年约566，而父独孤信已死于557年，与其主婚相矛盾；北史一说十四岁当557年，与之相合。二说并存，取北史。",
+      "title": "隋文帝皇后，宫中称二圣，废勇立广皆出其谋",
+      "bio": "独孤皇后，河南洛阳人，周大司马、河内公独孤信之女。独孤信见杨坚有奇表，以女妻之，时年十四；帝与后相得，誓无异生之子。后姊为周明帝皇后，长女为周宣帝皇后，贵戚之盛莫与为比，而后每谦卑自守，世以为贤。周宣帝崩，杨坚入居禁中，总百揆，后使人谓曰「大事已然，骑兽之势，必不得下，勉之！」杨坚受禅，立为皇后。\n\n帝甚宠惮之。上每临朝，后辄与上方辇而进，至阁乃止；使宦官伺上，政有所失，随则匡谏，多所弘益，候上退朝而同反燕寝，相顾欣然。突厥与中原交市，有明珠一箧，价值八百万，幽州总管阴寿白后市之；后曰「当今戎狄屡寇，将士罢劳，未若以八百万分赏有功者」，百僚闻而毕贺。有司奏依周礼命百官之妻于王后，后以「以妇人与政，或从此渐，不可开其源也」不许。大都督崔长仁，后之中外兄弟，犯法当斩，帝欲以后故免之；后曰「国家之事，焉可顾私！」长仁竟坐死。异母弟独孤陀以猫鬼巫蛊咒诅于后，坐当死，后三日不食为之请命，陀得减死一等。后每与帝言及政事，往往意合，宫中称为二圣；每闻大理决囚，未尝不流涕。\n\n然性尤妒忌，后宫莫敢进御。尉迟迥女孙有美色，先在宫中，帝于仁寿宫见而悦之，因得幸；后伺帝听朝，阴杀之。帝大怒，单骑从苑中而出，不由径路，入山谷间二十余里；高熲、杨素等追及扣马苦谏，帝太息曰「吾贵为天子，而不得自由！」高熲曰「陛下岂以一妇人而轻天下！」帝意少解，中夜方始还宫，后流涕拜谢，熲、素等为之和解。初，后以高熲是父之家客，甚见亲礼；至是闻熲谓己为一妇人，因此衔恨；又以熲夫人死，其妾生男，益不善之，渐加谮毁，帝亦每事唯后言是用。开皇十九年，高熲坐免上柱国、左仆射。\n\n时皇太子勇多内宠，妃元氏暴薨，后意太子爱妾云氏害之；由是讽帝黜高熲，竟废太子勇而立晋王广，皆后之谋也。仁寿二年八月，后崩于永安宫，时年五十，葬于太陵。其后宣华夫人陈氏、容华夫人蔡氏俱有宠，帝颇惑之，由是发疾；及危笃，谓侍者曰「使皇后在，吾不及此」。史臣论曰：「文献德异鸤鸠，心非均一，擅宠移嫡，倾覆宗社，惜哉！」",
+      "tags": [
+        "隋",
+        "皇后",
+        "二圣"
+      ],
+      "categories": [
+        "consort"
+      ],
+      "primary": "consort",
+      "polity": [
+        "sui"
+      ],
+      "gender": "female",
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "杨坚",
+          "personId": "yang-jian"
+        },
+        {
+          "text": "杨素",
+          "personId": "yang-su"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          },
+          {
+            "text": "仁寿宫",
+            "kind": "place",
+            "id": "renshou-gong"
+          }
+        ]
+      },
+      "aliases": [
+        "独孤皇后",
+        "文献皇后"
+      ]
+    },
+    {
+      "id": "xiao-huanghou",
+      "name": "萧皇后",
+      "display": "炀帝萧皇后",
+      "birthAccuracy": "unknown",
+      "death": 647,
+      "deathAccuracy": "exact",
+      "birthNote": "原典不载生年：本传只记「二月生」，江南俗二月生子不举，生年留空",
+      "deathNote": "《北史》本传承「大唐贞观四年」叙事载「二十一年，殂」，即贞观二十一年（647）",
+      "title": "炀帝湣皇后",
+      "bio": "萧皇后是梁明帝萧岿之女。江南风俗二月生子不举，她恰以二月生，先由季父萧岌收养；萧岌夫妻不久俱亡，转养于舅父张轲家，张轲家甚贫，她躬亲劳苦。隋文帝为晋王杨广选妃于梁，占遍诸女皆不吉，萧岿将她从舅家迎回，令使者占之，得「吉」，遂册为晋王妃。她性婉顺，有智识，好学解属文，颇知占候，文帝大善之，杨广对她甚宠敬。\n\n大业元年（605）正月，炀帝改元，立萧妃为皇后，立后诏称她「夙禀成训，妇道克修」。炀帝每游幸，她未尝不随从。见炀帝失德，她心知不可而不敢措言，作《述志赋》以自寄，赋中自警「愿立志于恭俭，私自兢于诫盈」。\n\n炀帝幸江都后，臣下离贰。宫人白她「外间人人欲反」，她说「任汝奏之」；宫人奏之，炀帝大怒斩之。此后宫人再报宿卫者偶语谋反，她答：「天下事一朝至此，势去已然，无可救也。何用言，徒令帝忧烦耳。」自是无复言者。《资治通鉴》又载，炀帝曾引镜自照，顾谓她「好头颈，谁当斫之」。义宁二年（618）三月，宇文化及弑太上皇于江都宫，她与宫人撤漆床板为小棺，将炀帝与赵王杲同殡于西院流珠堂。\n\n武德二年（619）正月，宇文化及为唐兵所败，东走聊城，她随军至聊城；窦建德破聊城生擒化及，「先谒隋萧皇后，语皆称臣，素服哭炀帝尽哀」。她没于建德，被置于武强县；突厥处罗可汗遣使来迎，其可贺敦即隋义成公主，建德不敢留，她携孙杨政道及诸女入突厥。贞观四年（630）唐破突厥，她以礼归京师，赐宅兴道里；有降胡告发中原人曾私通书信于萧后，太宗以「既往之罪，何须问也」置而不问。贞观二十一年（647）卒，诏以皇后礼于扬州合葬炀帝陵，谥曰湣。《隋书》史臣评她「初归藩邸，有辅佐君子之心」，而终至「国破家亡，窜身无地，飘流异域」。",
+      "tags": [
+        "隋"
+      ],
+      "categories": [
+        "consort"
+      ],
+      "primary": "consort",
+      "polity": [
+        "sui"
+      ],
+      "gender": "female",
+      "activePlaces": [
+        "changan",
+        "yangzhou"
+      ],
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "隋文帝",
+          "personId": "yang-jian"
+        },
+        {
+          "text": "杨广",
+          "personId": "yang-guang"
+        },
+        {
+          "text": "宇文化及",
+          "personId": "yu-wen-huaji"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "扬州",
+            "kind": "place",
+            "id": "yangzhou"
+          }
+        ]
+      },
+      "aliases": [
+        "萧后",
+        "萧氏"
+      ]
     }
   ],
   "resolvedRelations": [
+    {
+      "source": "sima-qian",
+      "target": "yang-chang",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "其子杨恽为司马迁外孙，始布《史记》"
+      ],
+      "topicIds": [
+        "han"
+      ]
+    },
+    {
+      "source": "yang-biao-donghan",
+      "target": "yuan-shu",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "杨修为术之甥，两家姻亲"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
     {
       "source": "yang-bing",
       "target": "yang-zhen",
@@ -1407,6 +2112,18 @@
       ]
     },
     {
+      "source": "yang-ci",
+      "target": "yang-zhen",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "祖孙。弘农杨氏自震至彪四世太尉"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
       "source": "yang-biao-donghan",
       "target": "yang-ci",
       "type": "kin",
@@ -1416,6 +2133,126 @@
       ],
       "topicIds": [
         "donghan"
+      ]
+    },
+    {
+      "source": "yang-biao-donghan",
+      "target": "yang-zhen",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "震为彪曾祖，自震至彪四世太尉"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "sima-yan",
+      "target": "sima-zhong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "父子，惠帝愚钝"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "sima-yan",
+      "target": "yang-yan-jin",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "武帝皇后。泰始十年崩于明光殿，年三十七"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "sima-zhong",
+      "target": "yang-yan-jin",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "母子。杨艳生惠帝"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "sima-yan",
+      "target": "yang-jun",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "武帝遗诏太傅辅政，骏矫藏诏书独任威权"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "yang-jian",
+      "target": "yang-su",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "杨素将兵平陈，后渐骄恣"
+      ],
+      "topicIds": [
+        "sui"
+      ]
+    },
+    {
+      "source": "dugu-huanghou",
+      "target": "yang-jian",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "独孤信以女妻坚。受禅立为皇后，废勇立广皆后之谋"
+      ],
+      "topicIds": [
+        "sui"
+      ]
+    },
+    {
+      "source": "yang-su",
+      "target": "yang-xuan-gan",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "子玄感嗣爵，后举兵族灭"
+      ],
+      "topicIds": [
+        "sui"
+      ]
+    },
+    {
+      "source": "dugu-huanghou",
+      "target": "yang-su",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "营宫启后得解，结托以助夺宗"
+      ],
+      "topicIds": [
+        "sui"
+      ]
+    },
+    {
+      "source": "xiao-huanghou",
+      "target": "yang-jian",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "公媳。文帝为晋王选妃于梁，占吉册妃"
+      ],
+      "topicIds": [
+        "sui"
       ]
     },
     {

@@ -12,8 +12,11 @@ primary: chancellor
 birth: 773
 birthAccuracy: approx
 birthNote: 旧唐书本传与新唐书本传皆云卒年五十六，不载生年。旧传系太和二年十二月，旧唐书文宗纪作大和二年十二月壬申暴卒，资治通鉴于太和二年标公元828年。年五十六按虚岁计，生年为本年减五十五，即773年，故作约略。
+birthPlaceId: changan
 death: 828
 deathAccuracy: exact
+activePlaces:
+  - changan
 title: 灵昌郡公，文宗初拜相
 tags:
   - 唐

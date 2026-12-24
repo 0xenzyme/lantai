@@ -141,90 +141,242 @@
   "listBasis": "沿北宋至南宋的次序选读十六位词人，兼顾小令与慢词、婉约与豪放、格律与雅词，从宴饮送别读到家国兴亡。名单依作品与流派脉络选取，并非古已有之的并称。",
   "summary": "从范仲淹边塞苍凉与晏欧小令，到柳永慢词、苏轼以诗为词及苏门诸子、周邦彦格律，再至两宋之际李清照、朱敦儒与南宋岳飞、陆游、辛弃疾、姜夔，读宋词三百年气象演变。",
   "featuredOrder": 14,
+  "memberGroups": [
+    {
+      "id": "beisong-qianqi",
+      "name": "北宋前期：小令与慢词",
+      "basis": "范仲淹以边塞苍凉入词，开宋词豪放先声；晏殊小令雍容闲雅；柳永《雨霖铃》大畅慢词体势；欧阳修承晏殊而更趋自然。",
+      "sources": [
+        {
+          "work": "宋史",
+          "part": "卷三百一十四《范仲淹传》、卷三百一十一《晏殊传》、卷三百一十九《欧阳修传》",
+          "kind": "classic"
+        },
+        {
+          "work": "乐章集",
+          "part": "彊村丛书本·卷中《雨霖铃》",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "beisong-houqi",
+      "name": "北宋后期：以诗为词与苏门",
+      "basis": "苏轼以诗为词拓展词境；黄庭坚、秦观出其门下，为苏门四学士之列；晏几道著《小山词》，以「落花人独立，微雨燕双飞」见深情清丽；贺铸兼善英雄悲慨与巧思；周邦彦集北宋格律词大成。",
+      "sources": [
+        {
+          "work": "宋史",
+          "part": "卷三百三十八《苏轼传》、卷四百四十四《文苑传》黄庭坚、秦观、周邦彦、卷四百四十三《贺铸传》",
+          "kind": "classic"
+        },
+        {
+          "work": "片玉词",
+          "part": "四库全书本·卷上《兰陵王》",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "nandu-zhiji",
+      "name": "南渡之际：故国之思与身世之痛",
+      "basis": "朱敦儒历经靖康之变，词兼故国之思与旷达之气；李清照以寻常语写深沉身世；岳飞词作慷慨激昂，寄托收复中原之志。",
+      "sources": [
+        {
+          "work": "宋史",
+          "part": "卷四百四十五《朱敦儒传》、卷三百六十五《岳飞传》",
+          "kind": "classic"
+        },
+        {
+          "work": "改正白香词谱",
+          "part": "第七十调·李清照《声声慢》",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "nansong",
+      "name": "南宋：豪放与雅词",
+      "basis": "陆游词兼铁马豪情与沉痛婉转；辛弃疾《破阵子》为豪放词宗；姜夔自度其曲，开南宋雅词一派。",
+      "sources": [
+        {
+          "work": "宋史",
+          "part": "卷三百九十五《陆游传》、卷四百零一《辛弃疾传》",
+          "kind": "classic"
+        },
+        {
+          "work": "白石道人歌曲",
+          "part": "四库全书本·卷四《扬州慢》及小序",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "members": [
     {
       "id": "fan-zhongyan",
       "order": 1,
+      "groupId": "beisong-qianqi",
       "role": "以边塞苍凉入词，《渔家傲》开宋词豪放先声"
     },
     {
       "id": "yan-shu",
       "order": 2,
+      "groupId": "beisong-qianqi",
       "role": "北宋宰相词人，著《珠玉词》，小令雍容闲雅"
     },
     {
       "id": "liu-yong",
       "order": 3,
+      "groupId": "beisong-qianqi",
       "role": "《雨霖铃》从临别写到别后的清晨，大畅慢词体势"
     },
     {
       "id": "ou-yangxiu",
       "order": 4,
+      "groupId": "beisong-qianqi",
       "role": "著《六一词》，小令疏隽深婉，承晏殊而更趋自然"
     },
     {
       "id": "su-shi",
       "order": 5,
+      "groupId": "beisong-houqi",
+      "featured": true,
       "role": "《水调歌头》仰头问月、落笔怀人，以诗为词拓展词境"
     },
     {
       "id": "yan-jidao",
       "order": 6,
+      "groupId": "beisong-houqi",
       "role": "著《小山词》，以「落花人独立，微雨燕双飞」见深情清丽"
     },
     {
       "id": "huang-tingjian",
       "order": 7,
+      "groupId": "beisong-houqi",
       "role": "苏门学士，词兼雅俗与奇崛，善以俚语入词"
     },
     {
       "id": "qin-guan",
       "order": 8,
+      "groupId": "beisong-houqi",
       "role": "淮海居士，词风清丽深婉，为北宋婉约词宗"
     },
     {
       "id": "he-zhu",
       "order": 9,
+      "groupId": "beisong-houqi",
       "role": "著《东山词》，兼善英雄悲慨与「梅子黄时雨」之巧思"
     },
     {
       "id": "zhou-bangyan",
       "order": 10,
+      "groupId": "beisong-houqi",
       "role": "《兰陵王》借堤柳勾起几度送行的回忆，集北宋格律词大成"
     },
     {
       "id": "zhu-dunru",
       "order": 11,
+      "groupId": "nandu-zhiji",
       "role": "著《樵歌》，历经靖康之变，词兼故国之思与旷达之气"
     },
     {
       "id": "li-qingzhao",
       "order": 12,
+      "groupId": "nandu-zhiji",
+      "featured": true,
       "role": "《声声慢》从独坐窗前写到黄昏雨声，以寻常语写深沉身世"
     },
     {
       "id": "yue-fei",
       "order": 13,
+      "groupId": "nandu-zhiji",
       "role": "抗金名将，词作慷慨激昂，寄托收复中原之志"
     },
     {
       "id": "lu-you",
       "order": 14,
+      "groupId": "nansong",
       "role": "南宋大家，词兼铁马豪情与钗头凤之沉痛婉转"
     },
     {
       "id": "xin-qiji",
       "order": 15,
+      "groupId": "nansong",
+      "featured": true,
       "role": "《破阵子》寄友，从梦中点兵写回眼前白发，为豪放词宗"
     },
     {
       "id": "jiang-kui",
       "order": 16,
+      "groupId": "nansong",
       "role": "《扬州慢》写冬日过城所见所闻，并自度其曲，开南宋雅词一派"
+    }
+  ],
+  "relations": [
+    {
+      "source": "yan-jidao",
+      "target": "yan-shu",
+      "type": "kin"
+    },
+    {
+      "source": "yan-shu",
+      "target": "fan-zhongyan",
+      "type": "mentor"
+    },
+    {
+      "source": "yan-shu",
+      "target": "ou-yangxiu",
+      "type": "mentor"
+    },
+    {
+      "source": "su-shi",
+      "target": "huang-tingjian",
+      "type": "mentor"
+    },
+    {
+      "source": "su-shi",
+      "target": "qin-guan",
+      "type": "mentor"
+    },
+    {
+      "source": "fan-zhongyan",
+      "target": "ou-yangxiu",
+      "type": "peer"
+    },
+    {
+      "source": "ou-yangxiu",
+      "target": "su-shi",
+      "type": "peer"
+    },
+    {
+      "source": "huang-tingjian",
+      "target": "qin-guan",
+      "type": "peer"
+    },
+    {
+      "source": "he-zhu",
+      "target": "huang-tingjian",
+      "type": "peer"
+    },
+    {
+      "source": "li-qingzhao",
+      "target": "su-shi",
+      "type": "peer"
+    },
+    {
+      "source": "lu-you",
+      "target": "xin-qiji",
+      "type": "peer"
+    },
+    {
+      "source": "jiang-kui",
+      "target": "xin-qiji",
+      "type": "peer"
     }
   ],
   "events": [
     "qingli-xinzheng",
+    "wutai-shi-an",
     "xiangyang-shoufu",
     "yancheng-zhizhan",
     "yuefei-yunsi"
@@ -236,6 +388,7 @@
     "overview",
     "members",
     "timeline",
+    "relations",
     "events",
     "works"
   ],
@@ -255,6 +408,16 @@
       "label": "南宋的城：随姜夔走进扬州",
       "person": "jiang-kui",
       "view": "works"
+    },
+    {
+      "label": "苏门：苏轼与黄庭坚、秦观",
+      "person": "su-shi",
+      "view": "relations"
+    },
+    {
+      "label": "乌台诗案",
+      "event": "wutai-shi-an",
+      "view": "events"
     }
   ],
   "sources": [
@@ -411,6 +574,11 @@
         "song"
       ],
       "gender": "male",
+      "activePlaces": [
+        "shangqiu",
+        "kaifeng",
+        "xuxia"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -436,6 +604,11 @@
       ],
       "proseLinks": {
         "bio": [
+          {
+            "text": "商丘",
+            "kind": "place",
+            "id": "shangqiu"
+          },
           {
             "text": "西夏",
             "kind": "era",
@@ -814,6 +987,12 @@
         "song"
       ],
       "gender": "male",
+      "birthPlaceId": "yangzhou",
+      "activePlaces": [
+        "kaifeng",
+        "hangzhou",
+        "ningbo"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -833,6 +1012,15 @@
           "personId": "zhang-lei"
         }
       ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "扬州",
+            "kind": "place",
+            "id": "yangzhou"
+          }
+        ]
+      },
       "aliases": [
         "秦少游",
         "秦太虚",
@@ -865,6 +1053,9 @@
         "song"
       ],
       "gender": "male",
+      "activePlaces": [
+        "taiyuan"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -920,6 +1111,7 @@
       "display": "朱敦儒",
       "birthAccuracy": "unknown",
       "deathAccuracy": "unknown",
+      "birthNote": "本传作河南人，宋河南府治洛阳",
       "title": "辞聘的高节词人",
       "bio": "朱敦儒字希真，河南人，父亲朱勃曾任绍圣谏官。传记称他志行高洁，尚未出仕时已有朝野声望。靖康年间朝廷召他到京师，拟授学官；他以麋鹿喜爱闲旷、不愿爵禄为由坚辞还山。高宗即位后诏举草泽人才，淮西使者推荐他有文武才，他仍未应召；后来避乱客居南雄州，张浚请他到军前计议，他也没有出面。\n\n绍兴二年，宣谕使明橐称他通晓治体、有经世之才，廷臣也多称赞其退隐。朝廷授右迪功郎，遣肇庆府催促他赴行在，他仍不肯接受诏书。故人以谯定、苏庠、张自牧先后受召、名声远播为例劝说，又以“声流天京，风动郡国”鼓励他进京，追问：“君何为栖茅茹藿，白首岩谷乎？”敦儒才动身入朝；他在便殿应对，论议明畅，高宗赐他进士出身，任秘书省正字。不久兼兵部郎官，迁两浙东路提点刑狱。右谏议大夫汪勃弹劾他立异论、与李光往来，高宗回应说：“爵禄所以厉世，如其可与，则文臣便至侍从，武臣便至节钺。如其不可，虽一命亦不容轻授。”敦儒因此罢官。\n\n朱敦儒擅长诗和乐府，风格婉丽清畅。\n\n他的《相见欢》有好几种截然不同的秋景。写金陵的一阕从西楼望出去，先见夕阳垂地、大江流动，直到换片才说中原兵乱、士人离散，追问何时能收复。最后一句把本来向远处铺开的视野折了回来：人在金陵，只能请风替自己把眼泪送过扬州。另有一阕把目光落在旧日吴王宫殿，眼前的江梅已经吹尽，橘花新开，青苔却爬上了旧宫。晚潮还会回转，夕阳依旧西去。两首词用的是同一词调，金陵词从眼前江水写到失去的中原，吴宫词则从身旁的花木写出古今易代。\n\n绍兴十九年，他上疏请求归乡，朝廷准许。秦桧当权时，先安排敦儒的儿子任删定官，后又任敦儒为鸿胪少卿；秦桧去世后，敦儒也被废置。史传批评他晚年顾念儿子、畏惧流放，认为其节操未能始终如一。",
       "categories": [
@@ -930,6 +1122,10 @@
         "song"
       ],
       "gender": "male",
+      "birthPlaceId": "luoyang",
+      "activePlaces": [
+        "hangzhou"
+      ],
       "lane": "",
       "proseLinks": {
         "bio": [
@@ -1362,7 +1558,154 @@
       ]
     }
   ],
-  "resolvedRelations": [],
+  "resolvedRelations": [
+    {
+      "source": "fan-zhongyan",
+      "target": "ou-yangxiu",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "同倡革新，奖掖士风"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "ou-yangxiu",
+      "target": "su-shi",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "欧阳公拔识东坡于礼部试"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "lu-you",
+      "target": "xin-qiji",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "爱国诗人词客，恢复之志相期"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "li-qingzhao",
+      "target": "su-shi",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "两宋词坛先后并峙，易安「语尽而意不尽」自出机杼"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "su-shi",
+      "target": "huang-tingjian",
+      "type": "mentor",
+      "directed": true,
+      "notes": [
+        "苏门四学士，诗并称苏黄"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "su-shi",
+      "target": "qin-guan",
+      "type": "mentor",
+      "directed": true,
+      "notes": [
+        "苏门四学士，词称婉约之宗"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "jiang-kui",
+      "target": "xin-qiji",
+      "type": "peer",
+      "directed": false,
+      "since": 1190,
+      "notes": [
+        "辛弃疾在浙东深赏姜夔词作清空骚雅，相聚放歌唱和"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "yan-shu",
+      "target": "fan-zhongyan",
+      "type": "mentor",
+      "directed": true,
+      "notes": [
+        "知应天府延范仲淹主书院，极力荐举于朝"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "yan-shu",
+      "target": "ou-yangxiu",
+      "type": "mentor",
+      "directed": true,
+      "notes": [
+        "奖掖引荐于馆阁，欧阳修执门生礼"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "huang-tingjian",
+      "target": "qin-guan",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "苏门四学士齐名，倡和不辍，情同手足",
+        "苏门四学士之秀，诗词唱和，交谊笃厚"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "he-zhu",
+      "target": "huang-tingjian",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "黄庭坚自黔中还，读其「江南梅子」句，以为似谢玄晖"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "yan-jidao",
+      "target": "yan-shu",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "晏殊第七子，父子词家并称二晏"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    }
+  ],
   "eventRecords": [
     {
       "id": "qingli-xinzheng",
@@ -1427,6 +1770,65 @@
           {
             "text": "富弼",
             "personId": "fu-bi"
+          }
+        ]
+      }
+    },
+    {
+      "id": "wutai-shi-an",
+      "name": "乌台诗案",
+      "display": "乌台诗案",
+      "kind": "point",
+      "type": "cultural",
+      "catalogs": [
+        "history"
+      ],
+      "importance": 2,
+      "year": 1079,
+      "yearAccuracy": "exact",
+      "yearNote": "《宋史·苏轼传》记苏轼徙知湖州上表谢，御史李定、舒亶、何正臣摭其表语，逮赴台狱，以黄州团练副使安置；事在元丰二年，即1079年。",
+      "place": "湖州",
+      "placeNow": "今浙江湖州",
+      "polity": [
+        "song"
+      ],
+      "people": [
+        "su-shi"
+      ],
+      "result": "苏轼逮赴台狱，锻炼久之不决，神宗独怜之，以黄州团练副使安置。",
+      "aliases": [
+        "乌台诗狱",
+        "苏轼下御史台狱"
+      ],
+      "dynasties": [
+        "liao",
+        "song",
+        "xixia"
+      ],
+      "desc": "苏轼徙知湖州，上表以谢，又以事不便民者不敢言，以诗托讽。御史李定、舒亶、何正臣摭其表语，并媒糵所为诗以为讪谤，逮赴台狱，欲置之死，锻炼久之不决。神宗独怜之，以黄州团练副使安置。李定自鞫轼狱，一日于崇政殿门外语同列「苏轼乃奇才也」，俱不敢对。",
+      "sources": [
+        {
+          "work": "宋史",
+          "part": "卷338 蘇軾傳",
+          "kind": "classic"
+        },
+        {
+          "work": "宋史",
+          "part": "卷329 李定傳",
+          "kind": "classic"
+        }
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "苏轼",
+            "personId": "su-shi"
+          }
+        ],
+        "result": [
+          {
+            "text": "苏轼",
+            "personId": "su-shi"
           }
         ]
       }

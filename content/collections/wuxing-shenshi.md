@@ -2,6 +2,9 @@
 id: wuxing-shenshi
 status: published
 name: 吴兴沈氏
+aliases:
+  - 吴兴武康沈氏
+  - 武康沈氏
 category: era
 listType: curated
 listBasis: 六人的列传都写吴兴或武康。攸之本传写明是庆之的从父兄子。沈约写祖林子、父璞，演之写曾祖勁、家世为将，法兴写世为郡中著姓。这几支彼此没有写成亲属。沈光只写吴兴、父君道。
@@ -41,14 +44,17 @@ memberGroups:
 members:
   - id: shen-qingzhi
     order: 1
+    featured: true
     groupId: qingzhi-line
     role: 吴兴武康人；对文帝说耕当问奴、织当访婢
   - id: shen-youzhi
     order: 2
+    featured: true
     groupId: qingzhi-line
     role: 吴兴武康人，庆之的从父兄子；受命送药赐庆之死
   - id: shen-yue
     order: 3
+    featured: true
     groupId: linzi-line
     role: 吴兴武康人，祖林子、父璞；父被杀后流寓，后来撰《宋书》
   - id: shen-yanzhi
@@ -80,6 +86,22 @@ views:
   - events
   - works
 defaultView: overview
+path:
+  - label: 沈庆之：耕当问奴，织当访婢
+    person: shen-qingzhi
+    view: members
+  - label: 沈攸之：从父兄子与送药
+    person: shen-youzhi
+    view: relations
+  - label: 泰始之祸
+    event: taishi-zhihuo
+    view: events
+  - label: 沈约：父死流寓，后来撰《宋书》
+    person: shen-yue
+    view: works
+  - label: 沈法兴与沈光：隋唐之际的吴兴人
+    person: shen-faxing
+    view: members
 sources:
   - work: 宋书
     part: 沈庆之传；沈攸之传；卷六十三·沈演之传

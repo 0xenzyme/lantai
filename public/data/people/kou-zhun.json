@@ -24,6 +24,10 @@
     "song"
   ],
   "gender": "male",
+  "activePlaces": [
+    "kaifeng",
+    "chanzhou"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -301,7 +305,16 @@
           "part": "卷二百八十一·列传第四十·寇准",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "澶州",
+            "kind": "place",
+            "id": "chanzhou"
+          }
+        ]
+      }
     },
     {
       "id": "zai-xiang-bianzhe",
@@ -361,15 +374,14 @@
   "proseLinks": {
     "bio": [
       {
+        "text": "澶州",
+        "kind": "place",
+        "id": "chanzhou"
+      },
+      {
         "text": "成都",
         "kind": "place",
         "id": "chengdu"
-      },
-      {
-        "text": "澶州",
-        "kind": "place",
-        "id": "chanzhou",
-        "occurrence": 1
       }
     ]
   }

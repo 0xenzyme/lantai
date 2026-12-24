@@ -13,6 +13,9 @@ birthAccuracy: unknown
 death: 572
 deathAccuracy: exact
 deathNote: 「泉惶懼，斫不能傷。時衞王直先匿於戶內，乃出斬之」（周书·晋荡公护传），系建德元年武帝诛之。
+activePlaces:
+  - changan
+  - jiangling
 title: 北周晋公护，三立三弑，建德元年为武帝所诛
 tags:
   - 南北朝
@@ -36,6 +39,7 @@ experiences:
       - work: 周书
         part: 晋荡公护传
         kind: classic
+    personalActivity: true
   - id: yuwen-hu-zhu-di
     label: 废弑二帝立明帝
     year: 557
@@ -46,6 +50,7 @@ experiences:
       - work: 周书
         part: 晋荡公护传
         kind: classic
+    personalActivity: true
   - id: yuwen-hu-zhusha
     label: 武帝诛护
     yearAccuracy: unknown

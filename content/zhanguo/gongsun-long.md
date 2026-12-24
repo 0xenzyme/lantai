@@ -10,6 +10,8 @@ categories:
   - scholar
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - handan
 title: 赵平原君客，辨坚白同异
 tags:
   - 赵国

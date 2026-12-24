@@ -10,7 +10,11 @@ categories:
   - poetry
 primary: poetry
 birthAccuracy: unknown
+birthNote: 本传作河南人，宋河南府治洛阳
+birthPlaceId: luoyang
 deathAccuracy: unknown
+activePlaces:
+  - hangzhou
 title: 辞聘的高节词人
 sources:
   - work: 朱敦儒詞

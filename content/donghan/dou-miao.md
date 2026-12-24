@@ -14,6 +14,8 @@ birthAccuracy: unknown
 death: 172
 deathAccuracy: exact
 deathNote: 皇后纪云熹平元年太后母卒于比景，太后感疾而崩，立七年；灵帝纪书「癸巳，皇太后窦氏崩」，秋七月甲寅葬桓思皇后；通鉴卷57系其崩于六月癸巳，即公元172年。
+activePlaces:
+  - luoyang
 title: 桓帝皇后，窦武之女，临朝定策立灵帝
 tags:
   - 东汉

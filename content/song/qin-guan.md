@@ -13,9 +13,14 @@ primary: poetry
 birth: 1049
 birthAccuracy: exact
 birthNote: 据《宋史·秦观传》元符三年卒「年五十三」（虚岁）逆推，生于皇祐元年。
+birthPlaceId: yangzhou
 death: 1100
 deathAccuracy: exact
 deathNote: 《宋史·秦观传》：元符三年（1100）放还至藤州，「水至，笑视之而卒，年五十三。」
+activePlaces:
+  - kaifeng
+  - hangzhou
+  - ningbo
 title: 婉约词宗，苏门四学士，淮海居士，两情若是久长时
 tags:
   - 北宋

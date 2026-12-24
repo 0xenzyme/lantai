@@ -15,6 +15,11 @@ birth: 496
 birthAccuracy: exact
 death: 547
 deathAccuracy: exact
+activePlaces:
+  - taiyuan
+  - yubi
+  - yecheng
+  - shayuan
 title: 东魏权臣，北齐之基，玉壁折戟
 tags:
   - 北朝

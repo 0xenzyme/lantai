@@ -25,6 +25,10 @@ members:
   - id: chen-ba-xian
     order: 4
     role: 讨平侯景、袭杀王僧辩，受梁禅即位建陈
+relations:
+  - source: xiao-daocheng
+    target: xiao-yan
+    type: kin
 events:
   - liu-yu-dai-jin
   - liuyu-mie-nanyan
@@ -39,7 +43,6 @@ views:
   - members
   - timeline
   - events
-  - works
 defaultView: overview
 path:
   - label: 刘裕京口起兵，两番北伐立威

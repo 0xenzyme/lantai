@@ -16,6 +16,8 @@ birthNote: 本传不载生年，薨时亦无享年可据，生年无从推知，
 death: 185
 deathAccuracy: exact
 deathNote: 《后汉书·杨震列传》：中平二年九月复代张温为司空，「其月薨」，谥文烈侯；《资治通鉴》卷58系薨于冬十月庚寅（185年）。
+activePlaces:
+  - luoyang
 title: 灵帝师，历司空、司徒、太尉，先发张角之谋
 tags:
   - 东汉

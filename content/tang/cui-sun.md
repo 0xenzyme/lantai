@@ -12,6 +12,8 @@ primary: chancellor
 birthAccuracy: unknown
 death: 803
 deathAccuracy: exact
+activePlaces:
+  - changan
 title: 贞元十二年拜相，修奉八陵，十九年卒
 tags:
   - 唐

@@ -10,8 +10,12 @@ categories:
   - painting
 primary: painting
 birthAccuracy: unknown
+birthPlaceId: yangzhou
 deathAccuracy: unknown
 deathNote: 《清史稿》卷504本传只记“曾燠为两淮运使，资之归，未几卒”，不载卒年。
+activePlaces:
+  - yangzhou
+  - beijing
 title: 江都人，金农高足，花之寺僧
 tags:
   - 清

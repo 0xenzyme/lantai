@@ -2,6 +2,8 @@
 id: bohai-gaoshi
 status: published
 name: 渤海高氏
+aliases:
+  - 勃海高氏
 category: era
 listType: curated
 listBasis: 高欢本传写渤海蓨人，并写世子澄、子洋。高演、高湛等本传也写神武之子，这一篇只收到澄、洋。高昂写勃海蓨、高乾第三弟，与高欢的关系是合兵，不是亲属。高肇、高颎都写「自云」。高允只写渤海人。高士廉写渤海蓨、祖岳。高适、高季辅、高郢只写蓚县或先世，彼此没有连谱。
@@ -59,6 +61,7 @@ members:
   - id: gao-huan
     order: 1
     groupId: huan-line
+    featured: true
     role: 渤海蓨人，六世祖隐；本传写世子澄与子洋
   - id: gao-cheng
     order: 2
@@ -79,6 +82,7 @@ members:
   - id: gao-jiong
     order: 6
     groupId: ziyun
+    featured: true
     role: 自云渤海蓨人；父宾背齐归周
   - id: gao-yun
     order: 7
@@ -91,6 +95,7 @@ members:
   - id: gao-shi
     order: 9
     groupId: tiao-ji
+    featured: true
     role: 旧传作渤海蓚人，少孤贫
   - id: gao-jifu
     order: 10
@@ -100,6 +105,17 @@ members:
     order: 11
     groupId: tiao-ji
     role: 其先渤海蓚人，徙卫州
+relatedPeople:
+  - id: lou-zhaojun
+    role: 姻亲：高欢之妻，神武明皇后
+  - id: yuan-hou-wenxiang
+    role: 姻亲：高澄之妻，魏孝静帝之姊，封冯翊公主
+  - id: yang-yong
+    role: 姻亲：隋文帝的太子，高颎之子高表仁娶其女
+  - id: zhangsun-huanghou
+    role: 姻亲：唐太宗文德皇后，高士廉之妹所生
+  - id: zhangsun-wu-ji
+    role: 姻亲：高士廉之甥，文德皇后之兄
 relations:
   - source: gao-huan
     target: gao-cheng
@@ -109,6 +125,33 @@ relations:
     type: kin
   - source: gao-yang
     target: gao-cheng
+    type: kin
+  - source: gao-huan
+    target: lou-zhaojun
+    type: kin
+  - source: gao-ang
+    target: gao-huan
+    type: peer
+  - source: gao-cheng
+    target: yuan-hou-wenxiang
+    type: kin
+  - source: gao-yang
+    target: yuan-hou-wenxiang
+    type: rival
+  - source: gao-jiong
+    target: yang-yong
+    type: kin
+  - source: gao-jifu
+    target: gao-shilian
+    type: peer
+  - source: gao-shilian
+    target: zhangsun-wu-ji
+    type: kin
+  - source: gao-shilian
+    target: zhangsun-huanghou
+    type: kin
+  - source: zhangsun-huanghou
+    target: zhangsun-wu-ji
     type: kin
 events:
   - yubi-zhizhan
@@ -124,9 +167,22 @@ views:
   - events
   - works
 defaultView: overview
+path:
+  - label: 玉壁之战：高欢倾众攻城为何不克
+    event: yubi-zhizhan
+    view: events
+  - label: 父子相继：高欢身后由谁执掌东魏
+    person: gao-cheng
+    view: relations
+  - label: 以甥女为后：高士廉与长孙皇后、长孙无忌
+    person: zhangsun-huanghou
+    view: relations
 sources:
   - work: 北齐书
     part: 神武帝纪；文襄纪；文宣纪；高昂传
+    kind: classic
+  - work: 北齐书
+    part: 卷九·神武娄后、文襄元后
     kind: classic
   - work: 魏书
     part: 高允传；卷八十三下·外戚下·高肇
@@ -136,6 +192,9 @@ sources:
     kind: classic
   - work: 旧唐书
     part: 卷六十五·高士廉传；卷七十八·高季辅传；卷一百一十一·高适传；卷一百四十七·高郢传
+    kind: classic
+  - work: 旧唐书
+    part: 卷五十一·文德长孙皇后传
     kind: classic
 ---
 

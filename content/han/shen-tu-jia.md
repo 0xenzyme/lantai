@@ -15,6 +15,8 @@ birthNote: 生年不详
 death: -155
 deathAccuracy: exact
 deathNote: 《史记·张丞相列传》：「嘉为丞相五岁，孝文帝崩，孝景帝即位。二年……嘉……欧血而死。」景帝二年即前 155 年。
+activePlaces:
+  - changan
 title: 汉文帝末年丞相，刚毅守节，檄召邓通
 tags:
   - 西汉

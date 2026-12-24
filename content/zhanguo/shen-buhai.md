@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -337
 deathAccuracy: exact
 deathNote: 《資治通鑑》卷002顯王三十二年標前337年，直記「韓申不害卒」；《史記·韓世家》於昭侯二十二年書「申不害死」，兩說相合；《史記·老子韓非列傳》記其相韓十五年，故卒年 exact。
+activePlaces:
+  - xinzheng
 title: 韩昭侯相，主刑名之术
 tags:
   - 韩国
@@ -47,6 +49,7 @@ experiences:
       - work: 史記
         part: 老子韓非列傳
         kind: classic
+    personalActivity: true
   - id: shen-kin
     label: 求官与昭侯论私请
     yearAccuracy: unknown

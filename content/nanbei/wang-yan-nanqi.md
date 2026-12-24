@@ -13,6 +13,9 @@ birthAccuracy: unknown
 death: 497
 deathAccuracy: exact
 deathNote: 建武四年诛于华林，事见南齐书·王晏传。
+activePlaces:
+  - nanjing
+  - jiangxia
 title: 南齐尚书令，预废立而被诛
 sources:
   - work: 南齐书
@@ -29,12 +32,15 @@ experiences:
     note: 沈攸之事难，专奉世祖，军旅书翰皆委焉。
   - id: wang-yan-nanqi-xuan
     label: 领选权行台阁
-    yearAccuracy: unknown
+    year: 489
+    yearAccuracy: exact
+    yearNote: 《南齐书》本传记永明七年转江州刺史，固辞，留为吏部尚书；永明七年即公元489年。
+    note: 领吏部尚书，权行台阁，与尚书令王俭颇不平。
     sources:
       - work: 南齐书
         part: 卷042·王晏传
         kind: classic
-    note: 领吏部尚书，权行台阁，与尚书令王俭颇不平。
+    personalActivity: true
   - id: wang-yan-nanqi-zhu
     label: 建武四年伏诛
     year: 497

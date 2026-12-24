@@ -59,6 +59,7 @@ experiences:
       - work: 资治通鉴
         part: 卷二百五十五
         kind: classic
+    personalActivity: true
   - id: baima-yi-zhi-huo
     label: 迁都洛阳，白马驿尽诛唐朝士族名士
     yearAccuracy: unknown

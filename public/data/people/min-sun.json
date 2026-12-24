@@ -27,7 +27,20 @@
       "lane": "shi"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "kong-zi",
+      "target": "min-sun",
+      "type": "mentor",
+      "directed": true,
+      "notes": [
+        "闵损少孔子十五岁，孔子称其孝（《史记》卷67·仲尼弟子列传：「孝哉閔子騫！人不閒於其父母昆弟之言」）"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    }
+  ],
   "events": [],
   "collections": [
     "rujia-chuancheng"
@@ -41,6 +54,12 @@
       "work": "史記",
       "part": "仲尼弟子列傳",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "孔子",
+      "personId": "kong-zi"
     }
   ]
 }

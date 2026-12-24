@@ -15,6 +15,11 @@ birthNote: 两传只记卒年七十八，不载生年。758按大和九年虚岁
 death: 835
 deathAccuracy: exact
 deathNote: 旧纪大和九年正月壬申，司徒致仕李逢吉卒。通鉴书太和九年为公元八三五年。本传记时年七十八。
+activePlaces:
+  - changan
+  - xiangyang
+  - kaifeng
+  - luoyang
 title: 两度入相，封凉国公，大和九年卒
 tags:
   - 唐

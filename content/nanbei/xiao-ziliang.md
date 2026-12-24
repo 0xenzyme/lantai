@@ -13,6 +13,9 @@ birthAccuracy: unknown
 death: 494
 deathAccuracy: exact
 deathNote: 「帝常慮子良有異志，及薨，甚悅」（南齐书·竟陵文宣王子良传），系隆昌元年。
+activePlaces:
+  - nanjing
+  - shaoxing
 title: 竟陵文宣王，开西邸聚文学之士，鸡笼山下开讲
 tags:
   - 南北朝
@@ -41,11 +44,12 @@ experiences:
     year: 493
     yearAccuracy: approx
     yearNote: 永明末谏猎，纪传系年。
+    note: 屡谏世祖畋猎，与文惠太子同好释氏。
     sources:
       - work: 南齐书
         part: 竟陵文宣王子良传
         kind: classic
-    note: 屡谏世祖畋猎，与文惠太子同好释氏。
+    personalActivity: true
   - id: xiao-ziliang-si
     label: 隆昌元年薨
     year: 494

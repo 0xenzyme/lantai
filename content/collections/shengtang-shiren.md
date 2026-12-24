@@ -12,39 +12,91 @@ tags:
   - 天宝
   - 诗人交游
 featuredOrder: 26
+memberGroups:
+  - id: chaotang
+    name: 朝堂与京师
+    basis: 贺知章任秘书监，张九龄为开元名相；王翰开元间任驾部员外郎，崔颢历司勋员外郎。四人都有明确的朝官履历。
+    sources:
+      - work: 新唐书
+        part: 卷一百二十六《张九龄传》、卷一百九十六《贺知章传》、卷二百零二《王翰传》、卷二百零三《崔颢传》
+        kind: classic
+      - work: 旧唐书
+        part: 卷九十九《张九龄传》、卷一百九十中《文苑中·贺知章传》
+        kind: classic
+  - id: yinju-wangchuan
+    name: 隐居与辋川
+    basis: 孟浩然隐居鹿门山，以诗自适，亦曾游京师；王维在辋川与友人泛舟赋诗，过郢州时把孟浩然的像画在刺史亭里。
+    sources:
+      - work: 新唐书
+        part: 卷二百零三《孟浩然传》、卷二百零二《王维传》
+        kind: classic
+  - id: bianzhou-tongyou
+    name: 汴州同游与乱后去向
+    basis: 杜甫与李白、高适同游汴州，诗中多记时事；李白天宝初待诏翰林，乱中入永王幕；高适曾为哥舒翰掌书记，安史乱中随守潼关。汴州同游的人，后来走上了不同的路。
+    sources:
+      - work: 新唐书
+        part: 卷二百零一《杜甫传》、卷二百零二《李白传》
+        kind: classic
+      - work: 旧唐书
+        part: 卷一百一十一《高适传》
+        kind: classic
+  - id: bianze-chusai
+    name: 贬谪与出塞
+    basis: 王昌龄开元、天宝间以诗知名，曾贬为龙标尉；岑参两度出塞，善写边地与秋景。《旧唐书·文苑传》把崔颢、王昌龄、高适、孟浩然并举，王昌龄即在其中。
+    sources:
+      - work: 旧唐书
+        part: 卷一百九十下《文苑下》王昌龄
+        kind: classic
+      - work: 新唐书
+        part: 卷六十《艺文志》岑参集
+        kind: classic
 members:
   - id: he-zhizhang
     order: 1
+    groupId: chaotang
     role: 任秘书监，晚号“四明狂客”，称李白为“谪仙人”并度为道士还乡
   - id: zhang-jiuling
     order: 2
+    groupId: chaotang
     role: 开元名相与诗人，张说称其为“后来词人称首”，有集二十卷
-  - id: meng-hao-ran
-    order: 3
-    role: 隐居鹿门山，以诗自适，亦曾游京师
   - id: wang-han
-    order: 4
+    order: 3
+    groupId: chaotang
     role: 开元间驾部员外郎，豪健恃才，曾撰出塞送行歌诗
-  - id: wang-wei
+  - id: cui-hao-754
+    order: 4
+    groupId: chaotang
+    role: 汴州诗人，历司勋员外郎，与王昌龄、高适、孟浩然并见文苑传
+  - id: meng-hao-ran
     order: 5
+    groupId: yinju-wangchuan
+    role: 隐居鹿门山，以诗自适，亦曾游京师
+  - id: wang-wei
+    order: 6
+    groupId: yinju-wangchuan
+    featured: true
     role: 在辋川与友人泛舟赋诗，曾在郢州画孟浩然像
   - id: li-bai
-    order: 6
-    role: 天宝初待诏翰林，乱中入永王幕
-  - id: gao-shi
     order: 7
-    role: 曾为哥舒翰掌书记，安史乱中随守潼关
+    groupId: bianzhou-tongyou
+    featured: true
+    role: 天宝初待诏翰林，乱中入永王幕
   - id: du-fu
     order: 8
+    groupId: bianzhou-tongyou
+    featured: true
     role: 与李白、高适同游汴州，诗中多记时事
-  - id: cui-hao-754
+  - id: gao-shi
     order: 9
-    role: 汴州诗人，历司勋员外郎，与王昌龄、高适、孟浩然并见文苑传
+    groupId: bianzhou-tongyou
+    role: 曾为哥舒翰掌书记，安史乱中随守潼关
   - id: wang-changling
     order: 10
+    groupId: bianze-chusai
     role: 开元、天宝间以诗知名，曾贬为龙标尉
   - id: cen-shen
     order: 11
+    groupId: bianze-chusai
     role: 《新唐书》著录其诗文集十卷，两度出塞并善写边地与秋景
 relations:
   - source: li-bai
@@ -59,6 +111,39 @@ relations:
   - source: wang-wei
     target: meng-hao-ran
     type: peer
+  - source: meng-hao-ran
+    target: wang-changling
+    type: peer
+  - source: li-bai
+    target: meng-hao-ran
+    type: peer
+  - source: li-bai
+    target: wang-wei
+    type: peer
+  - source: gao-shi
+    target: wang-changling
+    type: peer
+  - source: du-fu
+    target: meng-hao-ran
+    type: peer
+  - source: du-fu
+    target: wang-wei
+    type: peer
+  - source: cui-hao-754
+    target: gao-shi
+    type: peer
+  - source: cui-hao-754
+    target: wang-changling
+    type: peer
+  - source: cen-shen
+    target: du-fu
+    type: peer
+  - source: zhang-jiuling
+    target: meng-hao-ran
+    type: ruler-subject
+  - source: he-zhizhang
+    target: li-bai
+    type: contact
 events:
   - kaiyuan-shengshi
   - anshi-zhiluan

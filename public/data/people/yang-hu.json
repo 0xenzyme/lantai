@@ -21,6 +21,11 @@
     "jin"
   ],
   "gender": "male",
+  "activePlaces": [
+    "xiangyang",
+    "luoyang",
+    "jiangling"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -189,6 +194,11 @@
           {
             "text": "杜预",
             "personId": "du-yu"
+          },
+          {
+            "text": "襄阳",
+            "kind": "place",
+            "id": "xiangyang"
           }
         ]
       }
@@ -216,5 +226,14 @@
       "text": "杜预",
       "personId": "du-yu"
     }
-  ]
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "襄阳",
+        "kind": "place",
+        "id": "xiangyang"
+      }
+    ]
+  }
 }

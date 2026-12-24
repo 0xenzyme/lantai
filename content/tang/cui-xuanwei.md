@@ -14,6 +14,9 @@ birthAccuracy: approx
 birthNote: 《新唐书》本传载卒年六十九，据卒年神龙二年（706）逆推约为638年；两《唐书》本传均不载生年。
 death: 706
 deathAccuracy: exact
+activePlaces:
+  - luoyang
+  - chengdu
 title: 宰相，神龙政变五王之一，封博陵郡王
 tags:
   - 唐

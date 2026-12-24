@@ -15,6 +15,9 @@ birthNote: 元嘉三年伏诛，年三十七，上推生年。
 death: 426
 deathAccuracy: exact
 deathNote: 「與晦……等並伏誅……晦死時，年三十七」（宋书·谢晦传），系元嘉三年。
+activePlaces:
+  - jiangling
+  - nanjing
 title: 刘宋顾命大臣，徐傅之变举兵，兵败伏诛
 tags:
   - 南北朝

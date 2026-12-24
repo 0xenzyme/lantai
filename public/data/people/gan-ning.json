@@ -27,7 +27,105 @@
       "lane": "sunwu"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "liu-biao",
+      "target": "gan-ning",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "甘宁往依刘表，居南阳不见进用，后转托黄祖（《三国志》卷55·甘宁传：「乃往依劉表，因居南陽，不見進用」）"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "sun-quan",
+      "target": "gan-ning",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "周瑜、吕蒙共荐达，孙权加异同于旧臣（《三国志》卷55·甘宁传：「周瑜、呂蒙皆共薦達，孫權加異，同於舊臣」）"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "gan-ning",
+      "target": "zhou-yu",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "周瑜与吕蒙共荐甘宁；宁后随瑜拒破曹公于乌林、攻曹仁于南郡（《三国志》卷55·甘宁传：「後隨周瑜拒破曹公於烏林。攻曹仁於南郡」）"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "gan-ning",
+      "target": "lv-meng",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "甘宁杀吕蒙所护厨下儿，蒙怒欲攻宁，因母谏和解，同还见母欢宴竟日（《三国志》卷55·甘宁传：「與蒙俱還見母，歡宴竟日」）"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "gan-ning",
+      "target": "lu-su",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "甘宁随鲁肃镇益阳拒关羽，肃选千兵益之（《三国志》卷55·甘宁传：「後隨魯肅鎮益陽，拒關羽」）"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "gan-ning",
+      "target": "guan-yu",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "益阳对峙，甘宁请兵夜往，关羽闻之住不渡，其处遂名关羽濑（《三国志》卷55·甘宁传：「羽聞之，住不渡，而結柴營，今遂名此處爲關羽瀨」）"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "gan-ning",
+      "target": "zhang-liao",
+      "type": "rival",
+      "directed": false,
+      "since": 215,
+      "notes": [
+        "合肥之战张辽奄至逍遥津北，甘宁引弓射敌，与凌统等死战（《三国志》卷55·甘宁传：「建安二十年，從攻合肥」）"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "gan-ning",
+      "target": "zhang-zhao",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "甘宁议取黄祖，张昭当席非难，宁反诘其居守而忧乱（《三国志》卷55·甘宁传：「國家以蕭何之任付君，君居守而憂亂，奚以希慕古人乎」）"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    }
+  ],
   "events": [],
   "collections": [
     "chibi-zhizhan",
@@ -51,7 +149,31 @@
           "kind": "classic"
         }
       ],
-      "personalActivity": true
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘表",
+            "personId": "liu-biao"
+          },
+          {
+            "text": "周瑜",
+            "personId": "zhou-yu"
+          },
+          {
+            "text": "吕蒙",
+            "personId": "lv-meng"
+          },
+          {
+            "text": "孙权",
+            "personId": "sun-quan"
+          },
+          {
+            "text": "张昭",
+            "personId": "zhang-zhao"
+          }
+        ]
+      }
     },
     {
       "id": "ganning-yiling",
@@ -74,6 +196,14 @@
       "personalActivity": true,
       "proseLinks": {
         "note": [
+          {
+            "text": "周瑜",
+            "personId": "zhou-yu"
+          },
+          {
+            "text": "吕蒙",
+            "personId": "lv-meng"
+          },
           {
             "text": "夷陵",
             "kind": "place",
@@ -100,7 +230,19 @@
           "kind": "classic"
         }
       ],
-      "personalActivity": true
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "孙权",
+            "personId": "sun-quan"
+          },
+          {
+            "text": "吕蒙",
+            "personId": "lv-meng"
+          }
+        ]
+      }
     },
     {
       "id": "ganning-yiyang",
@@ -113,7 +255,19 @@
           "part": "卷55·甘寧傳",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "关羽",
+            "personId": "guan-yu"
+          },
+          {
+            "text": "孙权",
+            "personId": "sun-quan"
+          }
+        ]
+      }
     },
     {
       "id": "ganning-ruxu",
@@ -126,7 +280,15 @@
           "part": "卷55·甘寧傳",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "孙权",
+            "personId": "sun-quan"
+          }
+        ]
+      }
     },
     {
       "id": "ganning-hefei",
@@ -144,6 +306,14 @@
       "personalActivity": true,
       "proseLinks": {
         "note": [
+          {
+            "text": "张辽",
+            "personId": "zhang-liao"
+          },
+          {
+            "text": "吕蒙",
+            "personId": "lv-meng"
+          },
           {
             "text": "逍遥津",
             "kind": "place",
@@ -168,6 +338,40 @@
       "work": "三國志",
       "part": "卷54·呂蒙傳",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "刘表",
+      "personId": "liu-biao"
+    },
+    {
+      "text": "孙权",
+      "personId": "sun-quan"
+    },
+    {
+      "text": "周瑜",
+      "personId": "zhou-yu"
+    },
+    {
+      "text": "吕蒙",
+      "personId": "lv-meng"
+    },
+    {
+      "text": "张昭",
+      "personId": "zhang-zhao"
+    },
+    {
+      "text": "鲁肃",
+      "personId": "lu-su"
+    },
+    {
+      "text": "关羽",
+      "personId": "guan-yu"
+    },
+    {
+      "text": "张辽",
+      "personId": "zhang-liao"
     }
   ],
   "proseLinks": {

@@ -24,6 +24,10 @@
     "wudai"
   ],
   "gender": "male",
+  "activePlaces": [
+    "luoyang",
+    "kaifeng"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -83,7 +87,8 @@
           "part": "卷128·杨凝式",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "luoyang-yinju",
@@ -99,6 +104,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -121,7 +127,16 @@
           "part": "卷128·杨凝式",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -142,8 +157,7 @@
       {
         "text": "洛阳",
         "kind": "place",
-        "id": "luoyang",
-        "occurrence": 1
+        "id": "luoyang"
       }
     ]
   }

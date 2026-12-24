@@ -14,6 +14,10 @@ birthAccuracy: unknown
 death: 499
 deathAccuracy: exact
 deathNote: 「又使御史中丞范岫奏收朓，下獄死」（南齐书·谢朓传），系永元元年。
+activePlaces:
+  - jiangling
+  - zhenjiang
+  - nanjing
 title: 宣城太守，「余霞散成绮」，山水诗中兴唐音之首
 tags:
   - 南北朝
@@ -69,6 +73,7 @@ experiences:
       - work: 南齐书
         part: 谢朓传
         kind: classic
+    personalActivity: true
 ---
 
 谢朓字玄晖，陈郡阳夏人，祖述吴兴太守，父纬散骑侍郎。少好学有美名，文章清丽，长五言诗。起家豫章王太尉行参军，历随王东中郎文学、王俭卫军东阎祭酒、太子舍人。随王子隆镇荆州好辞赋，数集僚友，朓以文才尤被赏爱，流连晤对不舍日夕；长史王秀之密启，世祖敕「朓可还都」，道中寄诗西府曰「常恐鹰隼击，秋菊委严霜」，迁新安王中军记室，笺辞子隆情切。

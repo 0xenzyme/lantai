@@ -29,7 +29,44 @@
       "lane": "shi"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "kong-zi",
+      "target": "yan-yan",
+      "type": "mentor",
+      "directed": true,
+      "notes": [
+        "子游受业为武城宰，孔子过闻弦歌之声（《史记》卷67·仲尼弟子列传：「子游既已受業，爲武城宰。孔子過，聞弦歌之聲」）"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    },
+    {
+      "source": "yan-yan",
+      "target": "zi-xia",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "子游讥子夏门人只习洒扫应对，子夏闻而责其言过（《论语》子张：「子夏之門人小子，當洒掃應對進退則可矣」）"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    },
+    {
+      "source": "yan-yan",
+      "target": "zhuansun-shi",
+      "type": "contact",
+      "directed": false,
+      "notes": [
+        "子游称子张为友，许其难能而惜其未仁（《论语》子张：「吾友張也，爲難能也，然而未仁」）"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    }
+  ],
   "events": [],
   "collections": [
     "rujia-chuancheng"
@@ -42,6 +79,12 @@
       "work": "史記",
       "part": "仲尼弟子列傳",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "孔子",
+      "personId": "kong-zi"
     }
   ]
 }

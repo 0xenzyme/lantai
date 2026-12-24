@@ -60,6 +60,7 @@ experiences:
       - work: 资治通鉴
         part: 卷191·唐纪
         kind: classic
+    personalActivity: true
   - id: zhang-gongjin-daitun
     label: 任代州都督，奏设屯田
     year: 627
@@ -70,6 +71,7 @@ experiences:
       - work: 旧唐书
         part: 卷68·张公谨传
         kind: classic
+    personalActivity: true
   - id: zhang-gongjin-liushi
     label: 陈取突厥六事，任李靖副将
     year: 629
@@ -83,6 +85,7 @@ experiences:
       - work: 资治通鉴
         part: 卷193·唐纪
         kind: classic
+    personalActivity: true
 ---
 
 张公谨字弘慎，魏州繁水人。他原在王世充所辖洧州任长史，与刺史崔枢举城归唐。朝廷先授他邹州别驾，几经迁转，又任右武候长史。起初在唐并不知名，经李勣、尉迟敬德举荐，才进入秦王幕府。李世民准备对太子李建成动手，命人占卜吉凶。张公谨从外面进来，把龟甲抛在地上：占卜本是为了解决疑事，若事已不能停止，即使卜出不吉，又怎能因此罢手？李世民听从了他。

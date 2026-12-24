@@ -23,6 +23,9 @@
     "ming"
   ],
   "gender": "male",
+  "activePlaces": [
+    "beijing"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -52,6 +55,30 @@
       "directed": false,
       "notes": [
         "光斗草疏劾忠贤，未及上奏即遭削籍，后被逮入狱"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "wei-dazhong",
+      "target": "zuo-guangdou",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "傅櫆劾大中与左光斗交通汪文言，二人同夕死于诏狱（明史卷244·魏大中传：「与光斗等交通文言，肆为奸利」）"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "zhao-nanxing",
+      "target": "zuo-guangdou",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "赵南星、高攀龙、杨涟、魏大中诸人咸居要地，左光斗与相得（明史卷244·左光斗传：「诸人咸居要地，光斗与相得」）"
       ],
       "topicIds": [
         "ming"
@@ -91,7 +118,8 @@
           "part": "卷244·左光斗传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "zhaoyu-yuhai",

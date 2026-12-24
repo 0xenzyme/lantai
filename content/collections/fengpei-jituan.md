@@ -14,36 +14,70 @@ tags:
   - 楚汉之争
   - 开国功臣
 featuredOrder: 24
+memberGroups:
+  - id: gaohou-yixi
+    name: 高后一系
+    basis: 吕雉随父避仇居沛而嫁刘邦，惠帝死后以太后身份临朝称制；审食其为沛人，以舍人随侍吕后入楚为质，封辟阳侯，高后朝任左丞相。
+    sources:
+      - work: 史记
+        part: 卷九《吕太后本纪》、卷十八《高祖功臣侯者年表》
+        kind: classic
+  - id: xiangguo
+    name: 沛县吏出的两任相国
+    basis: 萧何、曹参都出自沛县：萧何为主吏，入咸阳先收秦律令图书，留守关中转运军粮；曹参从沛起兵，汉朝建立后继萧何为相国，沿用其规制。
+    sources:
+      - work: 史记
+        part: 卷五十三《萧相国世家》、卷五十四《曹相国世家》
+        kind: classic
+  - id: fengpei-wujiang
+    name: 丰沛武将与故人
+    basis: 樊哙、周勃都是沛人，夏侯婴本在沛县驾车，卢绾与刘邦同里；灌婴本在睢阳贩缯，沛公还军砀时才来投。五人从起兵到楚汉之交随军征战。
+    sources:
+      - work: 史记
+        part: 卷九十五《樊郦滕灌列传》、卷五十七《绛侯周勃世家》、卷九十三《韩信卢绾列传》
+        kind: classic
 members:
   - id: liu-bang
     order: 1
+    featured: true
     role: 丰邑人，在沛起兵，后受封汉王、建立汉朝
   - id: lv-zhi
     order: 2
+    groupId: gaohou-yixi
     role: 随父避仇居沛并嫁刘邦，佐定天下，惠帝崩后临朝称制
-  - id: xiao-he
+  - id: shen-shiju
     order: 3
+    groupId: gaohou-yixi
+    role: 沛人，以舍人初起随侍吕后入楚为质，封辟阳侯，高后朝任左丞相
+  - id: xiao-he
+    order: 4
+    groupId: xiangguo
+    featured: true
     role: 沛县主吏出身，收秦律令图书，留守关中转运军粮
   - id: cao-can
-    order: 4
+    order: 5
+    groupId: xiangguo
+    featured: true
     role: 从沛起兵，后继萧何为相国，沿用其规制
   - id: fan-kuai
-    order: 5
+    order: 6
+    groupId: fengpei-wujiang
     role: 沛县屠狗出身，鸿门宴中持盾入帐
   - id: xiahou-ying
-    order: 6
+    order: 7
+    groupId: fengpei-wujiang
     role: 本在沛县驾车，后为刘邦驾车从军
   - id: zhou-bo
-    order: 7
+    order: 8
+    groupId: fengpei-wujiang
     role: 家居沛县，刘邦初起时以中涓随军，后诛诸吕安刘氏
   - id: lu-wan
-    order: 8
-    role: 与刘邦同里，在沛起兵时随行，后为燕王
-  - id: shen-shiju
     order: 9
-    role: 沛人，以舍人初起随侍吕后入楚为质，封辟阳侯，高后朝任左丞相
+    groupId: fengpei-wujiang
+    role: 与刘邦同里，在沛起兵时随行，后为燕王
   - id: guan-ying
     order: 10
+    groupId: fengpei-wujiang
     role: 睢阳贩缯人，沛公还军砀时来投，后领车骑追击项羽
 relations:
   - source: liu-bang
@@ -61,6 +95,42 @@ relations:
   - source: xiao-he
     target: cao-can
     type: peer
+  - source: liu-bang
+    target: lv-zhi
+    type: kin
+  - source: fan-kuai
+    target: liu-bang
+    type: kin
+  - source: fan-kuai
+    target: lv-zhi
+    type: kin
+  - source: liu-bang
+    target: xiahou-ying
+    type: ruler-subject
+  - source: liu-bang
+    target: lu-wan
+    type: ruler-subject
+  - source: liu-bang
+    target: lu-wan
+    type: peer
+  - source: lv-zhi
+    target: xiao-he
+    type: peer
+  - source: lv-zhi
+    target: shen-shiju
+    type: peer
+  - source: xiahou-ying
+    target: xiao-he
+    type: peer
+  - source: xiahou-ying
+    target: zhou-bo
+    type: peer
+  - source: guan-ying
+    target: zhou-bo
+    type: peer
+  - source: liu-bang
+    target: lu-wan
+    type: rival
 events:
   - hanwang-fengjian
   - hongmen-yan

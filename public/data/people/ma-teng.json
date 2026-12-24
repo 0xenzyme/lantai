@@ -20,6 +20,10 @@
     "han"
   ],
   "gender": "male",
+  "activePlaces": [
+    "xuxia",
+    "changan"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -97,15 +101,23 @@
     {
       "id": "changping-guibing",
       "label": "长平观败还凉州",
-      "yearAccuracy": "unknown",
+      "year": 194,
+      "yearAccuracy": "exact",
+      "yearNote": "《资治通鉴》卷六十一系长平观之战于兴平元年，即公元194年。",
       "note": "兴平元年与韩遂合攻李傕，战于长平观下，斩首万余级后败走还凉州。",
       "sources": [
         {
           "work": "后汉书",
           "part": "卷72 董卓传",
           "kind": "classic"
+        },
+        {
+          "work": "资治通鉴",
+          "part": "卷061·汉纪五十三",
+          "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {

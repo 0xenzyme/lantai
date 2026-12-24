@@ -43,6 +43,7 @@ experiences:
       - work: 南齐书
         part: 卷051·裴叔业传
         kind: classic
+    personalActivity: true
   - id: pei-shuye-pan
     label: 永元叛降寻卒
     year: 500
@@ -52,6 +53,7 @@ experiences:
       - work: 南齐书
         part: 卷051·裴叔业传
         kind: classic
+    personalActivity: true
 ---
 
 河东闻喜人，晋冀州刺史裴徽之后，少便弓马有武干。宋元徽末历羽林监，建元以来累官至右军，高宗镇豫州时引为司马，在寿春为佐数年；王奂事难，叔业率部曲城内起义，以干用留任。高宗辅政，厚委心腹，使领军掩袭诸蕃镇，建武四年封武昌县伯，迁都督豫州。

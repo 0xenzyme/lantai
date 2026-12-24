@@ -16,6 +16,10 @@ birth: 441
 birthAccuracy: exact
 death: 513
 deathAccuracy: exact
+activePlaces:
+  - nanjing
+  - jiangxia
+  - jiangling
 title: 尚书令，四声八病，撰《宋书》
 tags:
   - 南朝
@@ -56,6 +60,7 @@ experiences:
       - work: 梁书
         part: 沈约传
         kind: classic
+    personalActivity: true
   - id: shen-yue-songshu
     label: 撰《宋书》
     yearAccuracy: unknown

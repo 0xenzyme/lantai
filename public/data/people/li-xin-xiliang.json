@@ -15,6 +15,9 @@
     "shiliuguo"
   ],
   "gender": "male",
+  "activePlaces": [
+    "jiuquan"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -128,7 +131,17 @@
           "kind": "classic"
         }
       ],
-      "personalActivity": true
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "酒泉",
+            "kind": "place",
+            "id": "jiuquan",
+            "occurrence": 1
+          }
+        ]
+      }
     },
     {
       "id": "li-xin-xiliang-huaicheng-liaoquan",
@@ -153,15 +166,14 @@
       "proseLinks": {
         "note": [
           {
+            "text": "酒泉",
+            "kind": "place",
+            "id": "jiuquan"
+          },
+          {
             "text": "敦煌",
             "kind": "place",
             "id": "dunhuang"
-          },
-          {
-            "text": "酒泉",
-            "kind": "place",
-            "id": "jiuquan",
-            "occurrence": 1
           }
         ]
       }

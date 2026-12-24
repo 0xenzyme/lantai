@@ -19,6 +19,11 @@
     "qing"
   ],
   "gender": "male",
+  "birthPlaceId": "yangzhou",
+  "activePlaces": [
+    "yangzhou",
+    "beijing"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -162,5 +167,14 @@
       "text": "金农",
       "personId": "jin-nong"
     }
-  ]
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "扬州",
+        "kind": "place",
+        "id": "yangzhou"
+      }
+    ]
+  }
 }

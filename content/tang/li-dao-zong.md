@@ -15,6 +15,9 @@ birthAccuracy: approx
 birthNote: 宗室传未直载生年；永徽四年道病卒、年五十四，按享年逆推约600年。
 death: 653
 deathAccuracy: exact
+activePlaces:
+  - lingwu
+  - changan
 title: 江夏王，送文成公主入蕃
 tags:
   - 唐

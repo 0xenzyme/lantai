@@ -16,6 +16,7 @@ members:
   - id: zhang-liao
     order: 1
     role: 吕布败后率众降曹，在合肥募兵出击孙权
+    featured: true
   - id: yue-jin
     order: 2
     role: 从曹操为帐下吏，在官渡力战，合肥之役奉令守营
@@ -25,9 +26,11 @@ members:
   - id: zhang-he
     order: 4
     role: 官渡之战由袁入曹，后来在街亭断马谡汲道
+    featured: true
   - id: xu-huang
     order: 5
     role: 原从杨奉，归曹后出援樊城，击破关羽围军
+    featured: true
 relatedPeople:
   - id: cao-cao
     role: 五将所事的主帅；守合肥时分派出战与守营的职责
@@ -50,6 +53,18 @@ relations:
   - source: yue-jin
     target: zhang-liao
     type: peer
+  - source: yu-jin
+    target: zhang-liao
+    type: peer
+  - source: yu-jin
+    target: yue-jin
+    type: peer
+  - source: zhang-he
+    target: zhang-liao
+    type: peer
+  - source: xu-huang
+    target: zhang-liao
+    type: peer
 events:
   - guandu-zhizhan
   - xiaoyaojin-zhizhan
@@ -65,6 +80,16 @@ views:
   - relations
   - events
 defaultView: overview
+path:
+  - label: 合肥：张辽募兵出击孙权
+    event: xiaoyaojin-zhizhan
+    view: events
+  - label: 樊城：于禁降、徐晃救
+    person: xu-huang
+    view: relations
+  - label: 街亭：张郃断马谡汲道
+    event: jieting-zhizhan
+    view: events
 sources:
   - work: 三国志
     part: 卷十七《张乐于张徐传》，含卷末评

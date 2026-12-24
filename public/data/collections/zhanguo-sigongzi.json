@@ -84,6 +84,7 @@
     {
       "id": "mengchang-jun",
       "order": 1,
+      "featured": true,
       "role": "齐国田文，广纳宾客，自秦归齐时靠门客脱险"
     },
     {
@@ -94,6 +95,7 @@
     {
       "id": "wei-wuji",
       "order": 3,
+      "featured": true,
       "role": "魏国信陵君，领兵救赵，后来率五国之兵在河外击秦"
     },
     {
@@ -106,6 +108,11 @@
     {
       "source": "zhao-sheng",
       "target": "wei-wuji",
+      "type": "peer"
+    },
+    {
+      "source": "huang-xie",
+      "target": "zhao-sheng",
       "type": "peer"
     }
   ],
@@ -454,6 +461,18 @@
       "directed": false,
       "notes": [
         "信陵君窃符救赵，解开邯郸之围"
+      ],
+      "topicIds": [
+        "zhanguo"
+      ]
+    },
+    {
+      "source": "huang-xie",
+      "target": "zhao-sheng",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "平原君定纵于楚，春申君将兵赴救邯郸"
       ],
       "topicIds": [
         "zhanguo"

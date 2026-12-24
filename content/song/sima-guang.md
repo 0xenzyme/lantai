@@ -83,6 +83,7 @@ experiences:
       - work: 宋史
         part: 卷三百三十六·列传第九十五·司马光
         kind: classic
+    personalActivity: true
   - id: xining-bianfa
     label: 经筵激辩新法固辞枢密副使，自请判西京御史台退居洛阳
     yearAccuracy: unknown

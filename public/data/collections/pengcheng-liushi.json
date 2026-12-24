@@ -181,6 +181,9 @@
   "id": "pengcheng-liushi",
   "status": "published",
   "name": "彭城刘氏",
+  "aliases": [
+    "彭城绥舆刘氏"
+  ],
   "category": "era",
   "listType": "curated",
   "listBasis": "刘裕本传写籍贯彭城绥舆里。刘义符、刘义隆、刘义康、刘义恭的本传写明是武帝之子。刘骏本传写文帝第三子。刘义庆写彭城人、长沙景王第二子，没有写成刘裕之子。刘季连写宋高祖族弟刘考思考之后，中间的人没有列传。刘孝绰只写彭城与祖父、父亲。刘牢之、刘敬宣、刘毅是另一批彭城人。刘禹锡写祖籍彭城，刘瞻写其先出彭城。西汉楚王刘戊都彭城，不收。",
@@ -284,6 +287,7 @@
     {
       "id": "liu-yu",
       "order": 1,
+      "featured": true,
       "groupId": "yu-line",
       "role": "籍贯彭城绥舆里；父亲刘翘侨居京口"
     },
@@ -296,6 +300,7 @@
     {
       "id": "liu-yilong",
       "order": 3,
+      "featured": true,
       "groupId": "yu-line",
       "role": "武帝第三子"
     },
@@ -320,6 +325,7 @@
     {
       "id": "liu-yiqing",
       "order": 7,
+      "featured": true,
       "groupId": "yiqing-line",
       "role": "彭城人，长沙景王第二子；出继刘道规"
     },
@@ -406,6 +412,36 @@
       "source": "liu-laozhi",
       "target": "liu-jingxuan",
       "type": "kin"
+    },
+    {
+      "source": "liu-yi",
+      "target": "liu-yu",
+      "type": "rival"
+    },
+    {
+      "source": "liu-laozhi",
+      "target": "liu-yu",
+      "type": "ruler-subject"
+    },
+    {
+      "source": "liu-yu",
+      "target": "liu-jingxuan",
+      "type": "ruler-subject"
+    },
+    {
+      "source": "liu-yifu",
+      "target": "liu-yiqing",
+      "type": "kin"
+    },
+    {
+      "source": "liu-yu",
+      "target": "liu-yiqing",
+      "type": "ruler-subject"
+    },
+    {
+      "source": "liu-xiaochuo",
+      "target": "liu-yigong",
+      "type": "ruler-subject"
     }
   ],
   "events": [
@@ -426,6 +462,33 @@
     "works"
   ],
   "defaultView": "overview",
+  "path": [
+    {
+      "label": "刘裕：从彭城绥舆里侨居京口起家",
+      "person": "liu-yu",
+      "view": "members"
+    },
+    {
+      "label": "刘裕代晋",
+      "event": "liu-yu-dai-jin",
+      "view": "events"
+    },
+    {
+      "label": "刘裕之子：刘义符、刘义隆、刘义康、刘义恭",
+      "person": "liu-yilong",
+      "view": "relations"
+    },
+    {
+      "label": "刘牢之与刘敬宣：另一支彭城人",
+      "person": "liu-laozhi",
+      "view": "relations"
+    },
+    {
+      "label": "唐人追述祖籍：刘禹锡",
+      "person": "liu-yu-xi",
+      "view": "works"
+    }
+  ],
   "sources": [
     {
       "work": "宋书",
@@ -481,6 +544,14 @@
         "nan"
       ],
       "gender": "male",
+      "birthPlaceId": "xuzhou",
+      "activePlaces": [
+        "nanjing",
+        "zhenjiang",
+        "changan",
+        "jiangling",
+        "xuzhou"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -525,8 +596,7 @@
           {
             "text": "江陵",
             "kind": "place",
-            "id": "jiangling",
-            "occurrence": 1
+            "id": "jiangling"
           },
           {
             "text": "洛阳",
@@ -677,6 +747,11 @@
         "nan"
       ],
       "gender": "male",
+      "activePlaces": [
+        "nanjing",
+        "shouchun",
+        "nanchang"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -728,6 +803,12 @@
         "nan"
       ],
       "gender": "male",
+      "activePlaces": [
+        "jiangling",
+        "nanjing",
+        "zhenjiang",
+        "yangzhou"
+      ],
       "lane": "",
       "aliases": [
         "刘义恭",
@@ -758,6 +839,12 @@
         "nan"
       ],
       "gender": "male",
+      "activePlaces": [
+        "nanjing",
+        "xiangyang",
+        "xuzhou",
+        "jiujiang"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -767,6 +854,11 @@
       ],
       "proseLinks": {
         "bio": [
+          {
+            "text": "襄阳",
+            "kind": "place",
+            "id": "xiangyang"
+          },
           {
             "text": "江陵",
             "kind": "place",
@@ -805,6 +897,12 @@
         "nan"
       ],
       "gender": "male",
+      "activePlaces": [
+        "jiangling",
+        "nanjing",
+        "jiujiang",
+        "yangzhou"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -836,6 +934,10 @@
         "nan"
       ],
       "gender": "male",
+      "birthPlaceId": "xuzhou",
+      "activePlaces": [
+        "chengdu"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -877,6 +979,11 @@
         "nan"
       ],
       "gender": "male",
+      "birthPlaceId": "xuzhou",
+      "activePlaces": [
+        "nanjing",
+        "shaoxing"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -982,6 +1089,11 @@
         "jin"
       ],
       "gender": "male",
+      "activePlaces": [
+        "jiujiang",
+        "baidicheng",
+        "nanjing"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -1040,6 +1152,14 @@
         "jin"
       ],
       "gender": "male",
+      "birthPlaceId": "xuzhou",
+      "activePlaces": [
+        "zhenjiang",
+        "yangzhou",
+        "nanjing",
+        "nanchang",
+        "jiangling"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -1069,8 +1189,12 @@
           {
             "text": "江陵",
             "kind": "place",
-            "id": "jiangling",
-            "occurrence": 1
+            "id": "jiangling"
+          },
+          {
+            "text": "扬州",
+            "kind": "place",
+            "id": "yangzhou"
           }
         ]
       },
@@ -1192,16 +1316,55 @@
         "tang"
       ],
       "gender": "male",
+      "birthPlaceId": "xuzhou",
+      "activePlaces": [
+        "changan",
+        "jiangling",
+        "taiyuan"
+      ],
       "lane": "",
       "bioLinks": [
         {
           "text": "郑畋",
           "personId": "zheng-tian"
         }
-      ]
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "江陵",
+            "kind": "place",
+            "id": "jiangling"
+          }
+        ]
+      }
     }
   ],
   "resolvedRelations": [
+    {
+      "source": "liu-yi",
+      "target": "liu-yu",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "义熙八年先发讨毅，毅自缢于江陵"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "liu-laozhi",
+      "target": "liu-yu",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "参军刘裕出其麾下"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
     {
       "source": "liu-jingxuan",
       "target": "liu-laozhi",
@@ -1209,6 +1372,19 @@
       "directed": false,
       "notes": [
         "父子；牢之长子，史称智略不及父而技艺过之（《晋书》卷084刘牢之附子敬宣传）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "liu-yu",
+      "target": "liu-jingxuan",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 404,
+      "notes": [
+        "元兴三年敬宣来归即授晋陵太守，寻表为江州刺史镇寻阳；义熙三年表帅众伐蜀，后为青州刺史改镇冀州，皆裕所任（《资治通鉴》卷113、卷114；《晋书》卷084）"
       ],
       "topicIds": [
         "liangjin"
@@ -1276,6 +1452,30 @@
       ]
     },
     {
+      "source": "liu-yifu",
+      "target": "liu-yiqing",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "兄弟。长沙景王刘道怜之子，义符为宋少帝，义庆出继临川烈武王刘道规"
+      ],
+      "topicIds": [
+        "nanbei"
+      ]
+    },
+    {
+      "source": "liu-yu",
+      "target": "liu-yiqing",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "幼为高祖所知，永初元年袭封临川王"
+      ],
+      "topicIds": [
+        "nanbei"
+      ]
+    },
+    {
       "source": "liu-yikang",
       "target": "liu-yilong",
       "type": "kin",
@@ -1294,6 +1494,18 @@
       "directed": false,
       "notes": [
         "武帝之子，元嘉元年前后后总录"
+      ],
+      "topicIds": [
+        "nanbei"
+      ]
+    },
+    {
+      "source": "liu-xiaochuo",
+      "target": "liu-yigong",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "讨元凶后劝进即位，太傅辅政"
       ],
       "topicIds": [
         "nanbei"

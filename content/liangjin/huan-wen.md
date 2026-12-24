@@ -80,6 +80,7 @@ experiences:
       - work: 资治通鉴
         part: 卷103·晋纪二十五
         kind: classic
+    personalActivity: true
   - id: ningkang-hong
     label: 宁康元年薨，九锡未成
     year: 373
@@ -92,6 +93,7 @@ experiences:
       - work: 资治通鉴
         part: 卷103·晋纪二十五
         kind: classic
+    personalActivity: true
 ---
 
 桓温字元子，谯国龙亢人，宣城太守桓彝之子。生未期而温峤见之，称为「真英物」，遂以为名。桓彝为韩晃所害，温时年十五，枕戈泣血，志在复仇；十八岁诡称吊宾，手刃仇家江播之子彪兄弟三人，时人称之。少与刘惔善，惔称其「眼如紫石棱，须作猥毛磔，孙仲谋、晋宣王之流亚也」。尚南康长公主，拜驸马都尉，累迁徐州刺史。庾翼荐其「少有雄略」；翼卒，温都督荆梁四州诸军事、安西将军、荆州刺史。

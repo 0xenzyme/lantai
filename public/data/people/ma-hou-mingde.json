@@ -20,6 +20,9 @@
     "han"
   ],
   "gender": "female",
+  "activePlaces": [
+    "luoyang"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -118,7 +121,8 @@
   "events": [],
   "collections": [
     "lidai-nvzuozhe",
-    "fufeng-mashi"
+    "fufeng-mashi",
+    "fufeng-doushi"
   ],
   "aliases": [
     "马皇后",
@@ -272,6 +276,11 @@
     {
       "collectionId": "fufeng-mashi",
       "kind": "member"
+    },
+    {
+      "collectionId": "fufeng-doushi",
+      "kind": "related",
+      "role": "姻亲：明德马太后，章德窦后入宫时见于长乐宫"
     }
   ],
   "bioLinks": [

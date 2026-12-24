@@ -15,6 +15,8 @@ birthNote: 《辽史》卷71记应历三年（953）卒年七十五，按虚岁�
 death: 953
 deathAccuracy: exact
 deathNote: 《辽史》卷71明记应历三年卒；旧稿926年是耶律阿保机去世之年。
+activePlaces:
+  - shangjing-liao
 title: 辽太祖淳钦皇后，太宗朝摄政太后
 tags:
   - 辽
@@ -47,6 +49,7 @@ experiences:
       - work: 辽史
         part: 卷71·太祖淳钦皇后述律氏传
         kind: classic
+    personalActivity: true
   - id: supports-deguang
     label: 立耶律德光继位
     year: 926
@@ -57,6 +60,7 @@ experiences:
       - work: 资治通鉴
         part: 卷275·后唐纪四
         kind: classic
+    personalActivity: true
   - id: fights-shizong
     label: 出兵反对世宗继位
     year: 947
@@ -66,6 +70,7 @@ experiences:
       - work: 辽史
         part: 卷71·太祖淳钦皇后述律氏传
         kind: classic
+    personalActivity: true
 ---
 
 述律平是契丹右大部人，小字月理朵，先世有回鹘血统。《辽史》称她“簡重果斷，有雄略”。耶律阿保机即位后，群臣尊她为地皇后；神册元年又加应天大明地皇后。她不只参与宫廷礼制，也参与军事决策。阿保机出征党项，室韦乘虚来袭，述律平整兵迎击，打败来军。她还劝阿保机礼用不屈的韩延徽，使其成为谋臣。吴主献猛火油时，阿保机一度欲以骑兵攻幽州，她判断仓促试新兵器风险过大，主张先断其四野供给，不以一次围攻赌部落安危。

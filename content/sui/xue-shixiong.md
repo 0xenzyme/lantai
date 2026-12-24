@@ -15,6 +15,8 @@ birthNote: 由卒年 617 与隋书·卷65 本传「时年六十三」上推（61
 death: 617
 deathAccuracy: exact
 deathNote: 资治通鉴·卷184（义宁元年，617）：「世雄不能禁，与左右数十骑遁归涿郡，惭恚发病卒」（raw/通代/資治通鑑/卷184.md:52）。隋书·卷65 本传作「未几而卒，时年六十三」，不系年。
+activePlaces:
+  - changan
 title: 筑新伊吾的廉谨之将
 tags:
   - 隋

@@ -51,6 +51,7 @@ experiences:
       - work: 金史
         part: 太祖本纪
         kind: classic
+    personalActivity: true
   - id: chuhedian-zhizhan
     label: 出河店之战
     yearAccuracy: unknown
@@ -85,6 +86,7 @@ experiences:
       - work: 辽史
         part: 天祚皇帝纪
         kind: classic
+    personalActivity: true
   - id: haishang-zhi-meng
     label: 海上之盟
     yearAccuracy: unknown

@@ -12,9 +12,12 @@ categories:
 primary: thinker
 birth: 1428
 birthAccuracy: approx
-birthNote: 《明史》卷283本传记弘治十三年卒、年七十三；按虚岁逆推，生年约为1428，原典未明载，故由exact降为approx。
+birthNote: 《明史》卷283本传记弘治十三年卒、年七十三；按虚岁逆推，生年约为1428，原典未明载，故由exact降为approx。籍里新会，明属广州府，今广东江门新会。
+birthPlaceId: guangzhou
 death: 1500
 deathAccuracy: exact
+activePlaces:
+  - beijing
 title: 白沙先生
 tags:
   - 明

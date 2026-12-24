@@ -12,6 +12,8 @@ primary: chancellor
 birthAccuracy: unknown
 death: 842
 deathAccuracy: exact
+activePlaces:
+  - changan
 title: 会昌二年卒
 tags:
   - 唐
@@ -33,6 +35,7 @@ experiences:
       - work: 旧唐书
         part: 卷173·列传第一百二十三 郑覃
         kind: classic
+    personalActivity: true
   - id: kaicheng-xiang
     label: 开成年拜相
     year: 835
@@ -42,6 +45,7 @@ experiences:
       - work: 旧唐书
         part: 卷173·列传第一百二十三 郑覃
         kind: classic
+    personalActivity: true
   - id: huichang-zhi
     label: 会昌致仕卒
     year: 842
@@ -51,6 +55,7 @@ experiences:
       - work: 旧唐书
         part: 卷173·列传第一百二十三 郑覃
         kind: classic
+    personalActivity: true
 ---
 
 郑覃是宰相郑珣瑜之子，凭父荫补弘文馆校理，历任拾遗、补阙、考功员外郎、刑部郎中。元和十四年迁谏议大夫。宪宗任用内官为京西北和籴使，他上疏请求罢免。穆宗即位初吐蕃寇边，郑覃与崔玄亮等谏官在朝廷进言，指出宴乐畋游过度、近习赏赐太厚，可能使紧急边报无人应对，也会加重百姓负担。穆宗起初不悦，经萧俛说明谏官职责后，转而称臣下进谏是忠，并准郑覃等今后到延英面陈。隔多年重新有大臣在阁中奏事，朝廷官员相贺。

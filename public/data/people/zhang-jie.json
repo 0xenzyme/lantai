@@ -24,6 +24,12 @@
     "song"
   ],
   "gender": "male",
+  "birthPlaceId": "jianzhou-fujian",
+  "activePlaces": [
+    "shangqiu",
+    "guangzhou",
+    "kaifeng"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -292,5 +298,19 @@
       "text": "王韶",
       "personId": "wang-shao"
     }
-  ]
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "建州",
+        "kind": "place",
+        "id": "jianzhou-fujian"
+      },
+      {
+        "text": "广州",
+        "kind": "place",
+        "id": "guangzhou"
+      }
+    ]
+  }
 }

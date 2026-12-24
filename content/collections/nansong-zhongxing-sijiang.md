@@ -14,9 +14,11 @@ featuredOrder: 18
 members:
   - id: yue-fei
     order: 1
+    featured: true
     role: 率军在郾城迎击金军，后入为枢密副使
   - id: han-shizhong
     order: 2
+    featured: true
     role: 在黄天荡以舟师阻金军北还
   - id: zhang-jun-1086
     order: 3
@@ -29,6 +31,21 @@ relatedPeople:
     role: 《宋史·张俊传》另记并称「张、韩、刘、岳」时所指的刘氏，非《中兴四将图卷》所绘刘光世
 relations:
   - source: yue-fei
+    target: zhang-jun-1086
+    type: rival
+  - source: han-shizhong
+    target: yue-fei
+    type: peer
+  - source: liu-qi-1098
+    target: yue-fei
+    type: peer
+  - source: han-shizhong
+    target: zhang-jun-1086
+    type: peer
+  - source: liu-guangshi
+    target: zhang-jun-1086
+    type: peer
+  - source: liu-qi-1098
     target: zhang-jun-1086
     type: rival
 events:
@@ -45,6 +62,22 @@ views:
   - relations
   - events
 defaultView: overview
+path:
+  - label: 黄天荡之战：韩世忠以舟师阻金军北还
+    event: huangtiandang-zhizhan
+    view: events
+  - label: 郾城之战：岳飞迎击金军
+    event: yancheng-zhizhan
+    view: events
+  - label: 绍兴收兵权：三将入朝，宣抚司撤销
+    event: shaoxing-shoubing
+    view: events
+  - label: 岳飞遇害：韩世忠相救，张俊助成其狱
+    event: yuefei-yunsi
+    view: events
+  - label: 张俊与刘锜：「张、韩、刘、岳」里的刘是谁
+    person: liu-qi-1098
+    view: relations
 sources:
   - work: 宋史
     part: 卷二十九《高宗纪》、卷三百六十一《张浚传》、卷三百六十四《韩世忠传》、卷三百六十五《岳飞传》、卷三百六十九张俊及刘光世本传

@@ -14,6 +14,8 @@ birthNote: 原典不载生年，故留空。身世异说并存，逐说列出处
 death: -206
 deathAccuracy: disputed
 deathNote: 二世三年立为秦王，为秦王四十六日；汉元年十月降刘邦于轵道，居月余为项羽所杀。汉初以十月为岁首，十月约当前 207 年末，故事件条 qin-miewang 取出降为 -207。杀婴之月系推出：卷八只记「十二月中」项羽至戏，卷六接言「居月余」诸侯兵至，故当汉元年十二月至岁末，约当前 207 年末至前 206 年初。本人物条取 -206；《史记·六国年表》与旧史把立、降、杀同系于二世三年（前 207），两说皆可征，故 accuracy 记 disputed。
+activePlaces:
+  - xianyang
 title: 秦末代君主，诛赵高，降刘邦
 tags:
   - 秦朝
@@ -56,6 +58,7 @@ experiences:
       - work: 史记
         part: 卷006·秦始皇本纪
         kind: classic
+    personalActivity: true
   - id: zhu-zhao-gao
     label: 称病不入庙，刺杀赵高于斋宫
     year: -207
@@ -66,6 +69,7 @@ experiences:
       - work: 史记
         part: 卷006·秦始皇本纪
         kind: classic
+    personalActivity: true
   - id: qin-miewang
     label: 系颈以组，白马素车降轵道
     yearAccuracy: unknown

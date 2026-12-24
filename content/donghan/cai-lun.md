@@ -15,6 +15,8 @@ birthNote: 本传不载生年，仅知以永平末始给事宫掖，生年留空
 death: 121
 deathAccuracy: exact
 deathNote: 本传系于邓太后崩、安帝始亲万机之后；通鉴卷五十系于建光元年（121）三月皇太后邓氏崩、追尊宋贵人之后，伦饮药死。
+activePlaces:
+  - luoyang
 title: 宦官，中常侍，尚方令，龙亭侯，长乐太仆
 tags:
   - 东汉

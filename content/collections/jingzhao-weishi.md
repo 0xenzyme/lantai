@@ -2,6 +2,9 @@
 id: jingzhao-weishi
 status: published
 name: 京兆韦氏
+aliases:
+  - 京兆杜陵韦氏
+  - 城南韦氏
 category: era
 listType: curated
 listBasis: 按现有列传能写明的郡望与世系分组。韦叡写自汉丞相贤以后世为三辅著姓；韦孝宽也写三辅著姓，两传没有互指亲属。韦安石本传称自己是孝宽曾孙，韦巨源写与安石为近属、与韦后为三等亲。韦执谊单写龙门公房。韦见素、韦处厚只写京兆籍。
@@ -34,18 +37,28 @@ memberGroups:
       - work: 旧唐书
         part: 卷一百三十五·韦执谊传
         kind: classic
+  - id: jingzhao-ji
+    name: 只写京兆籍的两位宰相
+    basis: 韦见素本传称京兆万年人，父韦凑；韦处厚本传称京兆人。两传都没有写房支，也没有写与韦孝宽、韦安石的亲属。
+    sources:
+      - work: 旧唐书
+        part: 卷一百零八·韦见素传；卷一百五十九·韦处厚传
+        kind: classic
 members:
   - id: wei-rui
     order: 1
     groupId: wei-rui-line
+    featured: true
     role: 京兆杜陵人，自汉丞相贤以后世为三辅著姓；钟离之战乘舆督战
   - id: wei-xiaokuan
     order: 2
     groupId: xiaokuan-line
+    featured: true
     role: 京兆杜陵人，世为三辅著姓；守玉壁，齐神武围城六十日不克
   - id: wei-an-shi
     order: 3
     groupId: xiaokuan-line
+    featured: true
     role: 京兆万年人，本传称周大司空、郧国公孝宽的曾孙
   - id: wei-juyuan
     order: 4
@@ -61,10 +74,17 @@ members:
     role: 京兆杜陵人，出身京兆韦氏龙门公房
   - id: wei-jian-su
     order: 7
+    groupId: jingzhao-ji
     role: 京兆万年人，父韦凑；本传没有写房支
   - id: wei-chu-hou
     order: 8
+    groupId: jingzhao-ji
     role: 旧书作京兆人，新书作京兆万年人；预修《德宗实录》
+relatedPeople:
+  - id: li-xian
+    role: 姻亲：唐中宗，韦后之夫
+  - id: du-huang-shang
+    role: 姻亲：韦执谊的岳父
 relations:
   - source: wei-xiaokuan
     target: wei-an-shi
@@ -75,6 +95,15 @@ relations:
   - source: wei-juyuan
     target: wei-huang-hou
     type: kin
+  - source: li-xian
+    target: wei-huang-hou
+    type: kin
+  - source: du-huang-shang
+    target: wei-zhi-yi
+    type: kin
+  - source: li-xian
+    target: wei-an-shi
+    type: ruler-subject
 events:
   - zhongli-zhizhan
 dynasties:
@@ -88,6 +117,16 @@ views:
   - events
   - works
 defaultView: overview
+path:
+  - label: 钟离之战：韦叡如何乘舆督战
+    event: zhongli-zhizhan
+    view: events
+  - label: 守玉壁：韦孝宽为何能挡住高欢
+    person: wei-xiaokuan
+    view: members
+  - label: 近属与三等亲：韦安石、韦巨源、韦后
+    person: wei-juyuan
+    view: relations
 sources:
   - work: 梁书
     part: 韦叡传

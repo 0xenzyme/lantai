@@ -26,6 +26,12 @@
     "song"
   ],
   "gender": "male",
+  "birthPlaceId": "yangzhou",
+  "activePlaces": [
+    "kaifeng",
+    "hangzhou",
+    "ningbo"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -269,5 +275,14 @@
       "text": "张耒",
       "personId": "zhang-lei"
     }
-  ]
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "扬州",
+        "kind": "place",
+        "id": "yangzhou"
+      }
+    ]
+  }
 }

@@ -14,6 +14,8 @@ birth: 1272
 birthAccuracy: exact
 death: 1279
 deathAccuracy: exact
+activePlaces:
+  - yashan
 title: 宋末帝，崖山蹈海
 tags:
   - 宋

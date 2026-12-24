@@ -92,6 +92,18 @@
       "topicIds": [
         "tang"
       ]
+    },
+    {
+      "source": "pei-yao-qing",
+      "target": "zhang-jiuling",
+      "type": "contact",
+      "directed": false,
+      "notes": [
+        "裴耀卿与张九龄同在相位，素相友善（《旧唐书》卷99·严挺之传：「耀卿與九齡素善」）"
+      ],
+      "topicIds": [
+        "tang"
+      ]
     }
   ],
   "events": [],
@@ -229,7 +241,15 @@
           "part": "卷二百一十四·唐纪三十",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "张九龄",
+            "personId": "zhang-jiuling"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -290,6 +310,10 @@
     }
   ],
   "bioLinks": [
+    {
+      "text": "张九龄",
+      "personId": "zhang-jiuling"
+    },
     {
       "text": "李林甫",
       "personId": "li-lin-fu"

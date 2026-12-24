@@ -15,6 +15,8 @@ birthNote: 太清二年坠井卒，年六十九，上推生年。
 death: 548
 deathAccuracy: exact
 deathNote: 「夜忽有盜攻之，驚懼墜井卒，時年六十九」（梁书·王筠传），系太清二年。
+activePlaces:
+  - nanjing
 title: 七叶文宗之后，沈约称「好诗流利」，侯景乱中惊死
 tags:
   - 南北朝
@@ -55,12 +57,15 @@ experiences:
         kind: classic
   - id: wang-jun-yun-aice
     label: 为昭明撰哀策
-    yearAccuracy: unknown
-    note: 大通三年昭明薨，敕筠撰哀策，复见嗟赏。
+    year: 531
+    yearAccuracy: exact
+    yearNote: 《梁书》本传记「中大通三年，昭明太子薨，敕为哀策文」；中大通三年即公元531年。
+    note: 中大通三年昭明薨，敕筠撰哀策，复见嗟赏。
     sources:
       - work: 梁书
         part: 王筠传
         kind: classic
+    personalActivity: true
   - id: wang-jun-yun-death
     label: 侯景乱惊坠井卒
     year: 548

@@ -22,6 +22,9 @@
     "jin"
   ],
   "gender": "male",
+  "activePlaces": [
+    "nanjing"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -71,7 +74,8 @@
   ],
   "events": [],
   "collections": [
-    "langya-wangshi"
+    "langya-wangshi",
+    "chenjun-xieshi"
   ],
   "aliases": [
     "子敬",
@@ -131,7 +135,8 @@
           "part": "卷9·孝武帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     }
   ],
   "sources": [
@@ -165,6 +170,11 @@
     {
       "collectionId": "langya-wangshi",
       "kind": "member"
+    },
+    {
+      "collectionId": "chenjun-xieshi",
+      "kind": "related",
+      "role": "姻亲：谢道韫的小叔，王凝之之弟"
     }
   ],
   "bioLinks": [

@@ -13,9 +13,15 @@ primary: general
 birth: 222
 birthAccuracy: approx
 birthNote: 《晋书》卷034载杜预卒时年六十三；《资治通鉴》卷081载其卒于太康五年（284），据享年逆推，生年为约数，原典未明载。
+birthPlaceId: changan
 death: 285
 deathAccuracy: approx
 deathNote: 原登记285年与《晋书》卷003、《资治通鉴》卷081所载太康五年（284）卒不合；保留原年份并降为approx，记其与原典所载相差一年。
+activePlaces:
+  - jiangling
+  - xiangyang
+  - yiling
+  - luoyang
 title: 镇南大将军，灭吴统帅，作《春秋左氏传集解》
 tags:
   - 西晋
@@ -72,6 +78,7 @@ experiences:
       - work: 晋书
         part: 杜预传
         kind: classic
+    personalActivity: true
   - id: build-fuping-bridge
     label: 建成富平津河桥
     yearAccuracy: unknown

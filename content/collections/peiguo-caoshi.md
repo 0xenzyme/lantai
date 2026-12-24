@@ -2,6 +2,9 @@
 id: peiguo-caoshi
 status: published
 name: 沛国曹氏
+aliases:
+  - 沛国谯曹氏
+  - 曹魏宗室
 category: era
 listType: curated
 listBasis: 曹操本传写沛国谯人、汉相国曹参之后。曹丕、曹彰、曹植、曹节的本传写明是他的子女。曹仁、曹洪写从弟，曹休、曹真写族子，其中曹休本传又写沛国谯人。曹叡以后的魏帝没有再收。曹参本传只写沛人，不收入。站内已有「三曹」文学群像，这一篇不改那一条。
@@ -30,10 +33,12 @@ memberGroups:
 members:
   - id: cao-cao
     order: 1
+    featured: true
     groupId: cao-line
     role: 沛国谯人；本传称曹参之后，父曹嵩
   - id: cao-pi
     order: 2
+    featured: true
     groupId: cao-line
     role: 曹操次子
   - id: cao-zhang
@@ -42,6 +47,7 @@ members:
     role: 曹操之子
   - id: cao-zhi
     order: 4
+    featured: true
     groupId: cao-line
     role: 武皇帝之子；与曹丕、曹彰同母
   - id: cao-jie
@@ -95,6 +101,30 @@ relations:
   - source: cao-cao
     target: cao-zhen
     type: kin
+  - source: cao-pi
+    target: cao-ren
+    type: ruler-subject
+  - source: cao-ren
+    target: cao-zhang
+    type: kin
+  - source: cao-pi
+    target: cao-zhen
+    type: ruler-subject
+  - source: cao-cao
+    target: cao-xiu
+    type: ruler-subject
+  - source: cao-pi
+    target: cao-xiu
+    type: ruler-subject
+  - source: cao-hong
+    target: cao-xiu
+    type: peer
+  - source: cao-pi
+    target: cao-hong
+    type: ruler-subject
+  - source: cao-hong
+    target: cao-zhen
+    type: peer
 events:
   - guandu-zhizhan
   - chibi-zhizhan
@@ -109,6 +139,19 @@ views:
   - events
   - works
 defaultView: overview
+path:
+  - label: 官渡之战：曹操击败袁绍
+    event: guandu-zhizhan
+    view: events
+  - label: 赤壁之战：孙刘联军抗曹
+    event: chibi-zhizhan
+    view: events
+  - label: 曹操与子女：本传写明的父子
+    person: cao-cao
+    view: relations
+  - label: 从弟与族子：曹仁、曹洪、曹休、曹真
+    person: cao-ren
+    view: relations
 sources:
   - work: 三国志
     part: 魏书·武帝纪；魏书·文帝纪；魏书·任城陈萧王传；魏书·诸夏侯曹传

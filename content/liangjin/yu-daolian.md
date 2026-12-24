@@ -10,9 +10,12 @@ categories:
   - consort
 birthAccuracy: unknown
 birthNote: 传无岁数，不编生年。
+birthPlaceId: yanling
 death: 366
 deathAccuracy: disputed
 deathNote: 《晋书》卷032后妃传作太和六年崩；卷008《海西公》及《资治通鉴》卷101系于太和元年五月戊寅崩、七月癸酉葬敬平陵，两种系年并存。
+activePlaces:
+  - nanjing
 title: 废帝孝庾皇后，帝废之后追贬海西公夫人
 tags:
   - 晋

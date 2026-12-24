@@ -15,6 +15,9 @@ birthNote: 遇害时年二十八，自卒年逆推。
 death: 618
 deathAccuracy: exact
 deathNote: 骁果给使营统领，号「肉飞仙」。江都之难潜构义勇，与麦孟才谋袭宇文化及为炀帝复仇，事泄，身无介胄遂为所害（隋书·沈光传）；恭帝纪系「折冲郎将、朝请大夫沈光，同谋讨贼，夜袭化及营，反为所害」于义宁二年三月，纪传两证。
+activePlaces:
+  - changan
+  - yangzhou
 title: 号肉飞仙的骁将
 tags:
   - 隋
@@ -60,6 +63,7 @@ experiences:
       - work: 资治通鉴
         part: 卷一百八十二、一百八十五
         kind: classic
+    personalActivity: true
   - id: zhechong-langjiang
     label: 迁折冲郎将，化及使将给使营于禁内
     yearAccuracy: unknown
@@ -89,6 +93,7 @@ experiences:
       - work: 资治通鉴
         part: 卷一百八十二、一百八十五
         kind: classic
+    personalActivity: true
 ---
 
 沈光，字总持，吴兴人。父亲沈君道仕陈为吏部侍郎，陈亡后举家迁居长安；皇太子杨勇引他署学士，后来入汉王杨谅府为掾，杨谅败，除名为民。沈光少年骁捷，善戏马，号称天下之最；略综书记，微有词藻，常慕立功名，不拘小节。家中甚贫，父兄都以佣书为业，唯独沈光跅驰不羁，交通轻侠，京师的恶少年都朋附于他；他因此多得赡遗，得以养亲，常致甘食美服，未尝困匮。

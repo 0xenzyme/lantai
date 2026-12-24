@@ -15,6 +15,10 @@ birthNote: 据《晋书》记泰始三年（267）立太子时年九岁，按虚
 death: 307
 deathAccuracy: approx
 deathNote: 原记307年与《资治通鉴》卷八十六所系光熙元年（306）不合；按原档保留年份，降为约年。
+activePlaces:
+  - luoyang
+  - changan
+  - yecheng
 title: 晋惠帝，何不食肉糜，八王之乱
 tags:
   - 西晋

@@ -20,6 +20,10 @@
     "wei"
   ],
   "gender": "male",
+  "activePlaces": [
+    "yecheng",
+    "luoyang"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -198,6 +202,11 @@
           {
             "text": "郭太后",
             "personId": "guo-hou-mingyuan"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
           }
         ]
       }
@@ -320,8 +329,7 @@
       {
         "text": "洛阳",
         "kind": "place",
-        "id": "luoyang",
-        "occurrence": 1
+        "id": "luoyang"
       }
     ]
   }

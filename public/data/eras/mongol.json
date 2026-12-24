@@ -366,70 +366,6 @@
       }
     },
     {
-      "id": "zhongdu-zhiyi",
-      "name": "蒙金中都之役",
-      "display": "中都",
-      "kind": "span",
-      "type": "military",
-      "catalogs": [
-        "military",
-        "history"
-      ],
-      "scale": "campaign",
-      "importance": 3,
-      "year": 1214,
-      "yearAccuracy": "exact",
-      "yearNote": "迁汴在太祖九年甲戌五月，城陷在十年乙亥五月。",
-      "endYear": 1215,
-      "endYearAccuracy": "exact",
-      "place": "中都",
-      "placeIds": [
-        "beijing"
-      ],
-      "belligerents": [
-        "mongol",
-        "jin-chao"
-      ],
-      "commanders": [
-        {
-          "id": "tie-mu-zhen",
-          "side": "mongol"
-        }
-      ],
-      "result": "中都陷落，金廷已迁汴",
-      "parent": "mengjin-zhanzheng",
-      "causes": [
-        "jin-xuanzong-nanqian"
-      ],
-      "aliases": [
-        "中都陷落"
-      ],
-      "dynasties": [
-        "song",
-        "xixia",
-        "jin-chao",
-        "mongol"
-      ],
-      "desc": "1214年五月，金宣宗迁汴，完颜福兴留守中都，蒙古军随后围城。1215年五月庚申，完颜福兴仰药死，蒙古军入城。中都失守后，蒙金战争从边境攻防转入黄河以南。",
-      "sources": [
-        {
-          "work": "元史",
-          "part": "卷一·太祖本纪",
-          "note": "九年五月金主迁汴，十年五月完颜福兴仰药死",
-          "kind": "classic"
-        }
-      ],
-      "proseLinks": {
-        "desc": [
-          {
-            "text": "蒙金战争",
-            "kind": "event",
-            "id": "mengjin-zhanzheng"
-          }
-        ]
-      }
-    },
-    {
       "id": "tie-mu-zhen-xi-zheng",
       "name": "成吉思汗西征",
       "display": "西征",
@@ -586,79 +522,6 @@
       }
     },
     {
-      "id": "menggu-mie-xia",
-      "name": "夏主李睍出降",
-      "display": "夏主李睍出降",
-      "kind": "point",
-      "type": "military",
-      "catalogs": [
-        "military",
-        "history"
-      ],
-      "scale": "campaign",
-      "importance": 3,
-      "year": 1227,
-      "yearAccuracy": "exact",
-      "yearNote": "《元史·太祖纪》系李晛降于二十二年丁亥六月，《续资治通鉴》同。《元史·察罕传》则记城中正在议降时太祖去世，两说先后不同。",
-      "place": "西夏中兴府",
-      "placeIds": [
-        "xingqing"
-      ],
-      "belligerents": [
-        "mongol",
-        "xixia"
-      ],
-      "people": [
-        "li-xian-1227",
-        "tie-mu-zhen"
-      ],
-      "result": "夏主出降，西夏灭亡。",
-      "parent": "mengxia-zhanzheng",
-      "causes": [
-        "mengxia-zhanzheng"
-      ],
-      "dynasties": [
-        "song",
-        "xixia",
-        "jin-chao",
-        "mongol"
-      ],
-      "desc": "蒙古军攻至西夏都城中兴府，夏主李睍据城固守，蒙古遣察罕入城劝降。《元史·太祖纪》记丁亥六月夏主出降，《续资治通鉴》记他随后被押走。西夏至此亡国。",
-      "sources": [
-        {
-          "work": "元史",
-          "part": "卷001·太祖紀",
-          "kind": "classic"
-        },
-        {
-          "work": "元史",
-          "part": "卷120·察罕傳",
-          "kind": "classic"
-        },
-        {
-          "work": "續資治通鑑",
-          "part": "卷164·宋宝庆三年",
-          "kind": "classic"
-        }
-      ],
-      "proseLinks": {
-        "desc": [
-          {
-            "text": "西夏",
-            "kind": "era",
-            "id": "xixia"
-          }
-        ],
-        "result": [
-          {
-            "text": "西夏",
-            "kind": "era",
-            "id": "xixia"
-          }
-        ]
-      }
-    },
-    {
       "id": "sanfengshan-zhizhan",
       "name": "三峰山之战",
       "display": "三峰山",
@@ -740,6 +603,78 @@
           }
         ]
       }
+    },
+    {
+      "id": "diaoyucheng-zhizhan",
+      "name": "钓鱼城之战",
+      "display": "钓鱼城之战",
+      "kind": "point",
+      "type": "military",
+      "catalogs": [
+        "military",
+        "history"
+      ],
+      "scale": "battle",
+      "importance": 3,
+      "year": 1259,
+      "yearAccuracy": "exact",
+      "yearNote": "宪宗八年（1258）已入蜀，九年七月癸亥崩于钓鱼山。",
+      "place": "钓鱼山",
+      "placeIds": [
+        "diaoyucheng"
+      ],
+      "belligerents": [
+        "song",
+        "mongol"
+      ],
+      "people": [
+        "meng-ge",
+        "wang-jian-1264"
+      ],
+      "result": "蒙哥死于钓鱼山，东路围鄂州的蒙古军北还，宋蒙战争中断。",
+      "parent": "mengsong-zhanzheng",
+      "consequences": [
+        "menggu-hanwei-zhi-zheng"
+      ],
+      "aliases": [
+        "钓鱼山蒙哥之死",
+        "合州之战"
+      ],
+      "dynasties": [
+        "song",
+        "mongol"
+      ],
+      "desc": "宪宗八年蒙哥已入蜀，九年七月癸亥崩于钓鱼山，合州守将王坚使人走报。蒙古大汗死于城下，东路围鄂州的蒙古军北还，攻宋中止。此事牵动汗位继承，宋蒙战争因而中断，不只是一次守城。",
+      "sources": [
+        {
+          "work": "元史",
+          "part": "卷三",
+          "kind": "classic"
+        },
+        {
+          "work": "宋史",
+          "part": "卷四百七十四",
+          "kind": "classic"
+        }
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "蒙哥",
+            "personId": "meng-ge"
+          },
+          {
+            "text": "王坚",
+            "personId": "wang-jian-1264"
+          }
+        ],
+        "result": [
+          {
+            "text": "蒙哥",
+            "personId": "meng-ge"
+          }
+        ]
+      }
     }
   ],
   "eventPeople": [
@@ -756,17 +691,21 @@
       "display": "速不台"
     },
     {
-      "id": "li-xian-1227",
-      "display": "李𪾢"
-    },
-    {
       "id": "wo-kuo-tai",
       "display": "窝阔台"
+    },
+    {
+      "id": "meng-ge",
+      "display": "蒙哥"
+    },
+    {
+      "id": "wang-jian-1264",
+      "display": "王坚"
     }
   ],
   "collections": [
-    "chushi-xiyu",
-    "kai-guo-huang-di"
+    "kai-guo-huang-di",
+    "chushi-xiyu"
   ],
   "collectionRecords": [
     {
@@ -815,7 +754,6 @@
         "timeline",
         "relations",
         "events",
-        "works",
         "route"
       ],
       "listType": "curated",
@@ -1120,13 +1058,6 @@
         "晋武帝司马炎",
         "司马安世",
         "晋武帝",
-        "司马睿",
-        "晋元帝司马睿",
-        "晋元帝",
-        "拓跋珪",
-        "道武帝拓跋珪",
-        "拓跋涉珪",
-        "道武帝",
         "杨坚",
         "隋文帝杨坚",
         "杨那罗延",
@@ -1135,11 +1066,24 @@
         "唐高祖李渊",
         "李叔德",
         "唐高祖",
-        "耶律阿保机",
-        "辽太祖",
         "赵匡胤",
         "宋太祖",
         "赵香孩",
+        "朱元璋",
+        "明太祖朱元璋",
+        "司马睿",
+        "晋元帝司马睿",
+        "晋元帝",
+        "赵构",
+        "宋高宗",
+        "康王赵构",
+        "德寿太上皇",
+        "拓跋珪",
+        "道武帝拓跋珪",
+        "拓跋涉珪",
+        "道武帝",
+        "耶律阿保机",
+        "辽太祖",
         "李元昊",
         "嵬名曩霄",
         "赵元昊",
@@ -1149,18 +1093,12 @@
         "完颜阿骨打",
         "金太祖",
         "完颜旻",
-        "赵构",
-        "宋高宗",
-        "康王赵构",
-        "德寿太上皇",
         "铁木真",
         "元太祖",
         "成吉思汗",
         "忽必烈",
         "元世祖忽必烈",
         "薛禅皇帝",
-        "朱元璋",
-        "明太祖朱元璋",
         "努尔哈赤",
         "皇太极",
         "福临",
@@ -1172,18 +1110,18 @@
         "liu-bang",
         "liu-xiu",
         "sima-yan",
-        "sima-rui",
-        "tuoba-gui",
         "yang-jian",
         "li-yuan",
-        "yelv-abaoji",
         "zhao-kuangyin",
+        "zhu-yuanzhang",
+        "sima-rui",
+        "zhao-gou",
+        "tuoba-gui",
+        "yelv-abaoji",
         "li-yuanhao",
         "wanyan-aguda",
-        "zhao-gou",
         "tie-mu-zhen",
         "hu-bi-lie",
-        "zhu-yuanzhang",
         "nu-er-ha-chi",
         "hong-taiji",
         "fu-lin"

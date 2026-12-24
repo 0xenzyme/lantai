@@ -33,7 +33,60 @@
       "lane": "chancellor"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "liu-guangdi",
+      "target": "yang-rui",
+      "type": "contact",
+      "directed": false,
+      "since": 1898,
+      "notes": [
+        "刘光第独与杨锐善，同参新政；临刑杨锐呼其跪遵旨（卷464·刘光第传：「獨與楊銳善」）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "guang-xu",
+      "target": "liu-guangdi",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 1898,
+      "notes": [
+        "召见力陈时危民困，上称善；章京任上竟日批答奏事，签识可否以待上裁（卷464·刘光第传：「力陳時危民困，外患日迫，亟宜虛懷圖治，上稱善」）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "liu-guangdi",
+      "target": "tan-sitong",
+      "type": "peer",
+      "directed": false,
+      "since": 1898,
+      "notes": [
+        "与杨锐、谭嗣同、林旭并加四品卿，充军机章京参新政（卷464·杨锐传：「與劉光第、譚嗣同、林旭並加四品卿，充軍機章京，參新政」）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "lin-xu",
+      "target": "liu-guangdi",
+      "type": "peer",
+      "directed": false,
+      "since": 1898,
+      "notes": [
+        "与杨锐、谭嗣同、林旭并加四品卿，充军机章京参新政（卷464·杨锐传：「與劉光第、譚嗣同、林旭並加四品卿，充軍機章京，參新政」）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    }
+  ],
   "events": [],
   "collections": [
     "wuxu-bianfa"
@@ -65,6 +118,20 @@
       "work": "清史稿",
       "part": "卷24·德宗本紀二",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "杨锐",
+      "personId": "yang-rui"
+    },
+    {
+      "text": "谭嗣同",
+      "personId": "tan-sitong"
+    },
+    {
+      "text": "林旭",
+      "personId": "lin-xu"
     }
   ]
 }

@@ -33,7 +33,46 @@
       "lane": "chancellor"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "guang-xu",
+      "target": "yang-shenxiu",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 1898,
+      "notes": [
+        "杨深秀与徐致靖先后疏请定国是，又连上书请设译书局、派王公游历，德宗皆报可（卷464·杨深秀传：「深秀乃與徐致靖先後疏請定國是」）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "ci-xi",
+      "target": "yang-shenxiu",
+      "type": "rival",
+      "directed": false,
+      "since": 1898,
+      "notes": [
+        "戊戌政变举朝惴惴，独杨深秀抗疏请太后归政，被逮弃市（卷464·杨深秀传：「獨深秀抗疏請太后歸政」）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "kang-youwei",
+      "target": "yang-shenxiu",
+      "type": "contact",
+      "directed": false,
+      "notes": [
+        "御史文悌劾杨深秀传布康有为所立保国会（卷464·杨深秀传：「劾深秀傳布有為所立保國會」）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    }
+  ],
   "events": [],
   "collections": [
     "wuxu-bianfa"
@@ -78,6 +117,16 @@
       "work": "清史稿",
       "part": "卷24·德宗本紀二",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "康有为",
+      "personId": "kang-youwei"
+    },
+    {
+      "text": "慈禧太后",
+      "personId": "ci-xi"
     }
   ]
 }

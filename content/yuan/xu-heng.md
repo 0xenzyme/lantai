@@ -15,6 +15,9 @@ birth: 1209
 birthAccuracy: exact
 death: 1281
 deathAccuracy: exact
+activePlaces:
+  - changan
+  - beijing
 title: 鲁斋先生，兴国学
 tags:
   - 元

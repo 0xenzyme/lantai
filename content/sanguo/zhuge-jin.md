@@ -16,6 +16,10 @@ birthNote: 旧稿生年174。本传只记赤乌四年卒、年六十八，通鉴
 death: 241
 deathAccuracy: exact
 deathNote: 本传记赤乌四年年六十八卒。吴主传赤乌四年闰月大将军瑾卒，闰月在六月与八月之间。通鉴系于正始二年（公元二四一年）闰月。
+activePlaces:
+  - jiangling
+  - xiangyang
+  - jiangxia
 title: 大将军，诸葛亮之兄，守吴不改其度
 tags:
   - 三国

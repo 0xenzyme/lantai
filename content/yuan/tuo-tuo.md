@@ -15,6 +15,9 @@ birth: 1314
 birthAccuracy: exact
 death: 1355
 deathAccuracy: exact
+activePlaces:
+  - beijing
+  - xuzhou
 title: 顺帝朝丞相，修三史
 tags:
   - 元

@@ -76,58 +76,216 @@
     "宋金战争"
   ],
   "featuredOrder": 64,
+  "memberGroups": [
+    {
+      "id": "liangdai-junzhu",
+      "name": "两代君主",
+      "basis": "完颜阿骨打起兵反辽，定国号大金，推行猛安谋克编制；其同母弟完颜晟继位为金太宗，继续灭辽并发动对宋战争。",
+      "sources": [
+        {
+          "work": "金史",
+          "part": "卷二《太祖本纪》、卷三《太宗本纪》",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "junzheng-zhidu",
+      "name": "军政与制度草创",
+      "basis": "完颜斜也为太祖同母弟，率军取辽中京、西京，伐宋时居京师兼领都元帅；完颜宗干为太祖庶长子，辅佐太宗、熙宗首建礼制官制；完颜希尹奉诏创制女直大字，熙宗朝任左丞相。",
+      "sources": [
+        {
+          "work": "金史",
+          "part": "卷七十三《完颜希尹传》、卷七十六《完颜杲传》《完颜宗干传》、卷四《熙宗本纪》",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "mie-liao-gong-song",
+      "name": "灭辽攻宋的统帅",
+      "basis": "完颜娄室请守黄龙府，余睹谷擒辽天祚帝，后经略陕西、带病战富平；完颜宗翰与完颜宗望横跨灭辽与攻宋两大战线，分道南下达汴京。",
+      "sources": [
+        {
+          "work": "金史",
+          "part": "卷七十二《完颜娄室传》、卷七十四《宗翰传》《宗望传》",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "nanzheng-hezhan",
+      "name": "南征与和战",
+      "basis": "完颜昌攻宋克拱州、亳州，镇抚山东力举刘豫，后倡议还河南、陕西地于宋；完颜宗弼在南宋初期统军南征，复取河南、陕西，后参与对宋和议。",
+      "sources": [
+        {
+          "work": "金史",
+          "part": "卷七十七《完颜昌传》《完颜宗弼传》",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "members": [
     {
       "id": "wanyan-aguda",
       "order": 1,
+      "groupId": "liangdai-junzhu",
       "featured": true,
       "role": "起兵反辽，定国号大金，推行猛安谋克编制"
     },
     {
       "id": "wanyan-sheng",
       "order": 2,
+      "groupId": "liangdai-junzhu",
       "role": "金太宗，继承灭辽并发动对宋战争"
     },
     {
       "id": "wanyan-xieye",
       "order": 3,
+      "groupId": "junzheng-zhidu",
       "role": "太祖同母弟，率军取辽中京、西京，伐宋时居京师兼领都元帅"
     },
     {
       "id": "wanyan-zonggan",
       "order": 4,
+      "groupId": "junzheng-zhidu",
       "role": "太祖庶长子，从取辽中京，辅佐太宗、熙宗首建礼制官制"
     },
     {
       "id": "wanyan-xiyin",
       "order": 5,
+      "groupId": "junzheng-zhidu",
       "role": "奉诏创制女直大字，随军灭辽伐宋，熙宗朝任左丞相"
     },
     {
       "id": "wanyan-loushi",
       "order": 6,
+      "groupId": "mie-liao-gong-song",
       "role": "请守黄龙府，余睹谷擒辽天祚帝，经略陕西、带病战富平"
     },
     {
       "id": "wanyan-zonghan",
       "order": 7,
+      "groupId": "mie-liao-gong-song",
+      "featured": true,
       "role": "从阿骨打起兵到灭辽、攻宋的西线统帅"
     },
     {
       "id": "wanyan-zongwang",
       "order": 8,
+      "groupId": "mie-liao-gong-song",
       "role": "追获辽传国玺，后与宗翰分道南下达汴京"
     },
     {
       "id": "wanyan-chang",
       "order": 9,
+      "groupId": "nanzheng-hezhan",
       "role": "攻宋克拱州、亳州，镇抚山东力举刘豫，后倡议还河南、陕西地于宋"
     },
     {
       "id": "wanyan-zongbi",
       "order": 10,
+      "groupId": "nanzheng-hezhan",
       "featured": true,
       "role": "南宋初期统军南征，复取河南陕西，参与对宋和议"
+    }
+  ],
+  "relations": [
+    {
+      "source": "wanyan-aguda",
+      "target": "wanyan-sheng",
+      "type": "kin"
+    },
+    {
+      "source": "wanyan-aguda",
+      "target": "wanyan-xieye",
+      "type": "kin"
+    },
+    {
+      "source": "wanyan-aguda",
+      "target": "wanyan-zonggan",
+      "type": "kin"
+    },
+    {
+      "source": "wanyan-aguda",
+      "target": "wanyan-zongwang",
+      "type": "kin"
+    },
+    {
+      "source": "wanyan-aguda",
+      "target": "wanyan-chang",
+      "type": "kin"
+    },
+    {
+      "source": "wanyan-aguda",
+      "target": "wanyan-zongbi",
+      "type": "kin"
+    },
+    {
+      "source": "wanyan-zongbi",
+      "target": "wanyan-zongwang",
+      "type": "kin"
+    },
+    {
+      "source": "wanyan-aguda",
+      "target": "wanyan-sheng",
+      "type": "ruler-subject"
+    },
+    {
+      "source": "wanyan-aguda",
+      "target": "wanyan-xiyin",
+      "type": "ruler-subject"
+    },
+    {
+      "source": "wanyan-aguda",
+      "target": "wanyan-loushi",
+      "type": "ruler-subject"
+    },
+    {
+      "source": "wanyan-aguda",
+      "target": "wanyan-zonghan",
+      "type": "ruler-subject"
+    },
+    {
+      "source": "wanyan-aguda",
+      "target": "wanyan-zongwang",
+      "type": "ruler-subject"
+    },
+    {
+      "source": "wanyan-sheng",
+      "target": "wanyan-zongbi",
+      "type": "ruler-subject"
+    },
+    {
+      "source": "wanyan-zonggan",
+      "target": "wanyan-zonghan",
+      "type": "peer"
+    },
+    {
+      "source": "wanyan-xiyin",
+      "target": "wanyan-zonggan",
+      "type": "peer"
+    },
+    {
+      "source": "wanyan-loushi",
+      "target": "wanyan-zonghan",
+      "type": "peer"
+    },
+    {
+      "source": "wanyan-zonghan",
+      "target": "wanyan-zongwang",
+      "type": "peer"
+    },
+    {
+      "source": "wanyan-zongbi",
+      "target": "wanyan-zonghan",
+      "type": "peer"
+    },
+    {
+      "source": "wanyan-chang",
+      "target": "wanyan-zongbi",
+      "type": "rival"
     }
   ],
   "events": [
@@ -146,6 +304,7 @@
     "overview",
     "members",
     "timeline",
+    "relations",
     "events"
   ],
   "defaultView": "overview",
@@ -169,6 +328,16 @@
       "label": "宗弼南征之后的绍兴和议",
       "event": "shaoxing-heyi",
       "view": "events"
+    },
+    {
+      "label": "阿骨打与宗翰、宗望：谁主张建号伐辽",
+      "person": "wanyan-aguda",
+      "view": "relations"
+    },
+    {
+      "label": "完颜昌与宗弼：还地与南征之争",
+      "person": "wanyan-chang",
+      "view": "relations"
     }
   ],
   "sources": [
@@ -259,6 +428,9 @@
         "jin-chao"
       ],
       "gender": "male",
+      "activePlaces": [
+        "huining"
+      ],
       "lane": "",
       "proseLinks": {
         "bio": [
@@ -497,6 +669,12 @@
         "jin-chao"
       ],
       "gender": "male",
+      "activePlaces": [
+        "datong",
+        "taiyuan",
+        "kaifeng",
+        "huining"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -504,6 +682,15 @@
           "personId": "liu-yu-1073"
         }
       ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "汴京",
+            "kind": "place",
+            "id": "kaifeng"
+          }
+        ]
+      },
       "aliases": [
         "粘罕",
         "粘没喝"
@@ -529,7 +716,21 @@
         "jin-chao"
       ],
       "gender": "male",
+      "activePlaces": [
+        "beijing",
+        "kaifeng",
+        "huining"
+      ],
       "lane": "",
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "汴京",
+            "kind": "place",
+            "id": "kaifeng"
+          }
+        ]
+      },
       "aliases": [
         "斡离不"
       ]
@@ -613,6 +814,13 @@
         "jin-chao"
       ],
       "gender": "male",
+      "activePlaces": [
+        "hangzhou",
+        "fuping",
+        "heshangyuan",
+        "kaifeng",
+        "huining"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -679,7 +887,240 @@
       ]
     }
   ],
-  "resolvedRelations": [],
+  "resolvedRelations": [
+    {
+      "source": "wanyan-aguda",
+      "target": "wanyan-sheng",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "同母弟吴乞买任谙班勃极烈辅政监国，崩后继位"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "wanyan-aguda",
+      "target": "wanyan-sheng",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "同母弟，兄终弟及，是为金太宗"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "wanyan-aguda",
+      "target": "wanyan-zonghan",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "宗翰力劝建号，请伐辽，太祖倚为西路统帅"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "wanyan-aguda",
+      "target": "wanyan-zongwang",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "宗望追辽主获传国玺，取燕京率兵先驱"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "wanyan-aguda",
+      "target": "wanyan-zongwang",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "太祖第二子，每从征伐常在左右"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "wanyan-aguda",
+      "target": "wanyan-zongbi",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "太祖第四子，即金兀术"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "wanyan-zongbi",
+      "target": "wanyan-zongwang",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "兄弟，天会四年从宗望伐宋，以三千骑薄汴城"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "wanyan-sheng",
+      "target": "wanyan-zongbi",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "太宗朝奉诏伐宋，自取汤阴至渡江追宋主"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "wanyan-zongbi",
+      "target": "wanyan-zonghan",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "同秉元帅府兵柄，再议伐宋时意见相左"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "wanyan-zonghan",
+      "target": "wanyan-zongwang",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "两路伐宋会师汴京城下，二帝北迁同功"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "wanyan-aguda",
+      "target": "wanyan-xieye",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "太祖同母弟，任谙班勃极烈协助立国与灭辽"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "wanyan-aguda",
+      "target": "wanyan-xiyin",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "金初重臣，创制女真大字并参预建国军谋"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "wanyan-aguda",
+      "target": "wanyan-loushi",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 1114,
+      "notes": [
+        "太祖克宁江州使娄室招系辽籍女直；见上于军中，上以马三百给之，使隶右翼"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "wanyan-loushi",
+      "target": "wanyan-zonghan",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "娄室隶右翼宗翰军，与银术可冲中坚九陷阵；宗翰定太原趋汴州，使娄室自平阳道先趋河南"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "wanyan-aguda",
+      "target": "wanyan-zonggan",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "太祖庶长子，本名斡本；达鲁古城之战以中军为疑兵，劝太祖毋攻春州休息士卒（金史卷七十六宗幹传）"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "wanyan-zonggan",
+      "target": "wanyan-zonghan",
+      "type": "peer",
+      "directed": false,
+      "since": 1132,
+      "notes": [
+        "同领三省事、共定立储之议；天辅六年宗幹谓杲「移赉勃极烈灼见事机」促会奚王岭，袭辽主方略二人相成（金史卷七十六宗幹传、卷四熙宗纪）"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "wanyan-xiyin",
+      "target": "wanyan-zonggan",
+      "type": "peer",
+      "directed": false,
+      "since": 1139,
+      "notes": [
+        "天眷二年宗磐、宗隽、挞懒谋作乱，宗干与希尹发其事，熙宗下诏诛之（金史卷七十六宗磐传、卷四熙宗纪）"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "wanyan-aguda",
+      "target": "wanyan-chang",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "昌本名挞懒，穆宗盈歌之子、太祖从弟；为奚六路军帅镇抚奚部，请以遥辇九营为九猛安（金史卷七十七昌传）"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "wanyan-chang",
+      "target": "wanyan-zongbi",
+      "type": "rival",
+      "directed": false,
+      "since": 1139,
+      "notes": [
+        "宗弼请复取河南、陕西以正挞懒倡割地之失；会有上变者，熙宗下诏诛之，挞懒自燕京南走，追而杀之于祁州（金史卷七十七昌传）"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    }
+  ],
   "eventRecords": [
     {
       "id": "da-jin-jianguo",

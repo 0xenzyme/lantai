@@ -80,6 +80,7 @@ experiences:
       - work: 资治通鉴
         part: 卷207·唐纪二十三 长安二年
         kind: classic
+    personalActivity: true
   - id: wuzhou-jianli
     label: 革唐命称帝建大周，号圣神皇帝
     yearAccuracy: unknown

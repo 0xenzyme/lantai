@@ -17,6 +17,8 @@ birthNote: 《宋书·范晔传》称元嘉二十二年被诛时年四十八，�
 death: 445
 deathAccuracy: exact
 deathNote: 元嘉二十二年（445）以与孔熙先、谢综等谋逆被诛，事在《宋书·范晔传》「晔时年四十八」。
+activePlaces:
+  - nanjing
 title: 撰《后汉书》九十卷，纪传为体而《光武纪》兼用编年，元嘉二十二年以谋逆被诛
 tags:
   - 南北朝

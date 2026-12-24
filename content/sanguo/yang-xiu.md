@@ -14,6 +14,8 @@ birthAccuracy: unknown
 death: 219
 deathAccuracy: exact
 deathNote: 裴注引《典略》：至二十四年秋，公以修前后漏泄言教，交关诸侯，乃收杀之。
+activePlaces:
+  - yecheng
 title: 魏丞相主簿，以漏泄言教被杀
 tags:
   - 三国
@@ -70,6 +72,26 @@ experiences:
       - work: 三国志
         part: 魏书·陈思王传
         kind: classic
+  - id: yang-xiu-bai-song
+    label: 劝曹操辟张松
+    year: 208
+    yearAccuracy: exact
+    note: 刘璋遣张松致敬曹操，操已定荆州，不复存录张松；主簿杨修白操请辟松，操不纳，张松因此怨操，归而劝刘璋绝操、与刘备相结。
+    sources:
+      - work: 资治通鉴
+        part: 卷065·汉纪五十七
+        kind: classic
+    personalActivity: true
+  - id: yang-xiu-quan-li-zhi
+    label: 与丁氏兄弟劝立曹植为嗣
+    year: 217
+    yearAccuracy: exact
+    note: 丁仪因曹操以女妻之被曹丕谏止而怨丕，与弟廙及丞相主簿杨修屡称临菑侯曹植之才，劝曹操立以为嗣。
+    sources:
+      - work: 资治通鉴
+        part: 卷068·汉纪六十
+        kind: classic
+    personalActivity: true
 ---
 
 弘农人，字德祖，太尉杨彪之子。裴注《典略》称其谦恭才博。《三国志》卷二十一附传列「沛国丁仪、丁廙、弘农杨修」等与建安士林并列；其详事主要见卷十九陈思王传正文，及裴松之所引《典略》《世语》。

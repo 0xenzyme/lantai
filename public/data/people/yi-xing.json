@@ -20,6 +20,11 @@
     "tang"
   ],
   "gender": "male",
+  "birthPlaceId": "weizhou",
+  "activePlaces": [
+    "changan",
+    "jiangling"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -74,7 +79,8 @@
           "part": "卷191·方伎",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "kaiyuan-cehou",
@@ -89,7 +95,8 @@
           "part": "卷35·历志",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     }
   ],
   "sources": [
@@ -98,5 +105,14 @@
       "part": "卷191·方伎",
       "kind": "classic"
     }
-  ]
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "魏州",
+        "kind": "place",
+        "id": "weizhou"
+      }
+    ]
+  }
 }

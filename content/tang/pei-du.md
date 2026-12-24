@@ -14,6 +14,11 @@ birthAccuracy: disputed
 birthNote: 旧唐书卷170记开成四年（839）卒时年七十五，虚岁上推生于765年；新唐书卷173作年七十六，则当生于764年。两书享年不同，从旧唐书取765年。
 death: 839
 deathAccuracy: exact
+activePlaces:
+  - changan
+  - caizhou
+  - luoyang
+  - taiyuan
 title: 晋国公，主淮西之役，元和中兴名相，四朝元老
 tags:
   - 唐

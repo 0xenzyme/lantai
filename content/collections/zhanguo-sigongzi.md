@@ -14,12 +14,14 @@ featuredOrder: 39
 members:
   - id: mengchang-jun
     order: 1
+    featured: true
     role: 齐国田文，广纳宾客，自秦归齐时靠门客脱险
   - id: zhao-sheng
     order: 2
     role: 赵相平原君，邯郸被围时携门客赴楚求援
   - id: wei-wuji
     order: 3
+    featured: true
     role: 魏国信陵君，领兵救赵，后来率五国之兵在河外击秦
   - id: huang-xie
     order: 4
@@ -27,6 +29,9 @@ members:
 relations:
   - source: zhao-sheng
     target: wei-wuji
+    type: peer
+  - source: huang-xie
+    target: zhao-sheng
     type: peer
 events:
   - xinlingjun-hezong

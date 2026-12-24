@@ -12,6 +12,7 @@ featuredOrder: 33
 members:
   - id: wang-bo-zian
     order: 1
+    featured: true
     role: 赴交趾省父，途中在江上作《采莲赋》
   - id: yang-jiong
     order: 2
@@ -31,6 +32,27 @@ relations:
   - source: pei-xing-jian
     target: li-jing-xuan
     type: peer
+  - source: wang-bo-zian
+    target: yang-jiong
+    type: peer
+  - source: lu-zhaolin
+    target: yang-jiong
+    type: peer
+  - source: luo-binwang
+    target: yang-jiong
+    type: peer
+  - source: li-jing-xuan
+    target: wang-bo-zian
+    type: peer
+  - source: li-jing-xuan
+    target: yang-jiong
+    type: peer
+  - source: li-jing-xuan
+    target: lu-zhaolin
+    type: peer
+  - source: li-jing-xuan
+    target: luo-binwang
+    type: peer
 dynasties:
   - tang
 views:
@@ -40,6 +62,22 @@ views:
   - relations
   - works
 defaultView: overview
+path:
+  - label: 杨炯论四杰的排次：「愧在卢前，耻居王后」
+    person: yang-jiong
+    view: relations
+  - label: 王勃：赴交趾省父，江上作《采莲赋》
+    person: wang-bo-zian
+    view: works
+  - label: 卢照邻：病中的《释疾文》
+    person: lu-zhaolin
+    view: works
+  - label: 骆宾王：《帝京篇》与扬州军中的檄书
+    person: luo-binwang
+    view: works
+  - label: 李敬玄与裴行俭：怎样看四杰的仕途
+    person: li-jing-xuan
+    view: relations
 sources:
   - work: 旧唐书
     part: 卷一九〇上·文苑上·卢照邻、杨炯、王勃、骆宾王；卷八十四·裴行俭传

@@ -11,9 +11,12 @@ categories:
 primary: general
 birthAccuracy: unknown
 birthNote: 本传仅载「至武帝末，奉世以良家子選為郎」「失官，年三十餘矣，乃學《春秋》」，均无纪年，无从逆推生年，birth 留空为 unknown。（原文：raw/西汉/漢書/卷079-馮奉世傳.md:19）
+birthPlaceId: luzhou
 death: -39
 deathAccuracy: approx
 deathNote: 据《汉书·冯奉世传》「後歲餘，奉世病卒」：《百官公卿表》永光三年（前41）条下记「右將軍奉世為左將軍光祿勳，二年卒」，《资治通鉴》卷029系还京更为左将军、赐爵关内侯于永光三年春二月，自前41岁余或二年后卒，推得约前40至前39，取前39作 approx；本传又谓「奉世死後二年」甘延寿封列侯，封义成侯在竟宁元年（前33），倒推为前35，与本传叙述互有参差，故不标 exact。（原文：raw/西汉/漢書/卷079-馮奉世傳.md:33,35,39；raw/西汉/漢書/卷019-百官公卿表.md:339；raw/通代/資治通鑑/卷029.md:19,166）
+activePlaces:
+  - changan
 title: 矫制发兵平莎车，击陇西羌
 tags:
   - 西汉

@@ -76,6 +76,7 @@ experiences:
       - work: 资治通鉴
         part: 卷七十四
         kind: classic
+    personalActivity: true
   - id: resist-xingshi
     label: 假节御兴势
     yearAccuracy: unknown

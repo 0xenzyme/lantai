@@ -13,6 +13,9 @@ birthAccuracy: unknown
 death: 1643
 deathAccuracy: exact
 deathNote: 崇祯十六年冬十二月，勒令自尽。
+activePlaces:
+  - beijing
+  - nanjing
 title: 崇祯再相，勒令自尽
 tags:
   - 明

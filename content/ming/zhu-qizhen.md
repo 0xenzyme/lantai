@@ -15,6 +15,8 @@ birthNote: 《宣宗本纪》宣德二年十一月己亥「以皇长子生大赦
 death: 1464
 deathAccuracy: exact
 deathNote: 《英宗后纪》天顺八年正月「庚午，崩，年三十有八」，即崩于1464年。
+activePlaces:
+  - beijing
 title: 土木堡被俘的皇帝
 tags:
   - 明
@@ -33,6 +35,7 @@ experiences:
       - work: 明史
         part: 英宗本纪
         kind: classic
+    personalActivity: true
   - id: tumu-zhibian
     label: 土木之变
     yearAccuracy: unknown
@@ -57,6 +60,7 @@ experiences:
       - work: 明史
         part: 景帝本纪
         kind: classic
+    personalActivity: true
   - id: duomen-zhibian
     label: 夺门之变
     yearAccuracy: unknown
@@ -76,6 +80,7 @@ experiences:
       - work: 明史
         part: 英宗本纪
         kind: classic
+    personalActivity: true
 ---
 
 英宗法天立道仁明诚敬昭文宪武至德广孝睿皇帝朱祁镇，明宣宗长子。宣德二年十一月己亥，以皇长子生大赦天下；他生四月，立为皇太子。名义上的母亲孙贵妃并无子息，「阴取宫人子为己子，即英宗也」，生母究竟是谁，「人卒无知之者」。宣德十年春正月，宣宗崩，壬午即皇帝位，「英宗方九岁」，以明年为正统元年，封弟祁钰为郕王。张太后趣召诸大臣至乾清宫，指太子泣谓「此新天子也」，旋尊为太皇太后，拒绝垂帘听政之请，委任三杨等累朝旧臣，王振虽宠于帝，「终太后世不敢专大政」。

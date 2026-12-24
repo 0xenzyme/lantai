@@ -12,9 +12,12 @@ primary: chancellor
 birth: 571
 birthAccuracy: approx
 birthNote: 本传只记贞观十三年卒、年六十九，未记生年。以虚岁逆推，639减69再加1，得571。
+birthPlaceId: taiyuan
 death: 639
 deathAccuracy: exact
 deathNote: 旧传、新传云十三年卒，年六十九。通鉴卷195系于贞观十三年，书礼部尚书永宁懿公王珪薨，未著日。贞观十三年为639。
+activePlaces:
+  - changan
 title: 贞观侍中，以激浊扬清自许
 tags:
   - 唐

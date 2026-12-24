@@ -100,7 +100,8 @@
     {
       "id": "zhuge-liang",
       "order": 1,
-      "role": "刘备所拜丞相，在永安受托辅佐后主，后率军北伐"
+      "role": "刘备所拜丞相，在永安受托辅佐后主，后率军北伐",
+      "featured": true
     },
     {
       "id": "jiang-wan",
@@ -157,6 +158,56 @@
     {
       "source": "fei-yi",
       "target": "dong-yun",
+      "type": "peer"
+    },
+    {
+      "source": "liu-bei",
+      "target": "liu-shan",
+      "type": "kin"
+    },
+    {
+      "source": "zhuge-liang",
+      "target": "jiang-wan",
+      "type": "ruler-subject"
+    },
+    {
+      "source": "zhuge-liang",
+      "target": "fei-yi",
+      "type": "ruler-subject"
+    },
+    {
+      "source": "zhuge-liang",
+      "target": "liu-shan",
+      "type": "ruler-subject"
+    },
+    {
+      "source": "liu-bei",
+      "target": "jiang-wan",
+      "type": "ruler-subject"
+    },
+    {
+      "source": "liu-bei",
+      "target": "fei-yi",
+      "type": "ruler-subject"
+    },
+    {
+      "source": "liu-bei",
+      "target": "dong-yun",
+      "type": "ruler-subject"
+    },
+    {
+      "source": "fei-yi",
+      "target": "jiang-wan",
+      "type": "peer"
+    },
+    {
+      "source": "dong-yun",
+      "target": "zhuge-liang",
+      "type": "peer"
+    },
+    {
+      "source": "dong-yun",
+      "target": "jiang-wan",
       "type": "peer"
     }
   ],
@@ -801,6 +852,42 @@
       ]
     },
     {
+      "source": "liu-bei",
+      "target": "liu-shan",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "父子"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "zhuge-liang",
+      "target": "jiang-wan",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "诸葛亮称其社稷之器，亮卒后主持蜀政"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "zhuge-liang",
+      "target": "fei-yi",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "诸葛亮器重，亮卒后与蒋琬共掌蜀政"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
       "source": "liu-shan",
       "target": "dong-yun",
       "type": "ruler-subject",
@@ -825,12 +912,60 @@
       ]
     },
     {
+      "source": "liu-bei",
+      "target": "jiang-wan",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "先主怒其广都废事，亮请而免官"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
       "source": "liu-shan",
       "target": "jiang-wan",
       "type": "ruler-subject",
       "directed": true,
       "notes": [
         "后主命其总统国事，进大司马"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "fei-yi",
+      "target": "jiang-wan",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "代为尚书令，还涪后录尚书事"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "dong-yun",
+      "target": "jiang-wan",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "领州上疏让允，裴注并称四英"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "liu-bei",
+      "target": "fei-yi",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "先主立太子，祎与董允为舍人"
       ],
       "topicIds": [
         "sanguo"
@@ -855,6 +990,42 @@
       "directed": false,
       "notes": [
         "与董允齐名，同为太子舍人"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "liu-bei",
+      "target": "dong-yun",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "先主立太子，以允为舍人，徙洗马"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "dong-yun",
+      "target": "zhuge-liang",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "出师表举允掌宫省，寻迁侍中"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "zhuge-liang",
+      "target": "liu-shan",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "白帝托孤，受遗诏辅后主，北伐亲临卒于军"
       ],
       "topicIds": [
         "sanguo"

@@ -14,6 +14,8 @@ birthNote: 传无岁数，不编生年。
 death: 291
 deathAccuracy: exact
 deathNote: 永平元年三月辛卯为贾后矫诏所诛；《晋书》卷四记次日壬辰大赦改元，《资治通鉴》卷八十二系于元康元年。
+activePlaces:
+  - luoyang
 title: 外戚太傅，矫藏遗诏独任辅政而族灭
 tags:
   - 晋

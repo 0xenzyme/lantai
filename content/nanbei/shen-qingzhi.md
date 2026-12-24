@@ -15,6 +15,9 @@ birthNote: 景和元年赐死，年八十，上推生年。
 death: 465
 deathAccuracy: exact
 deathNote: 「帝乃遣慶之從子攸之齎藥賜慶之死，時年八十」（宋书·沈庆之传），不肯饮药，攸之以被掩杀。
+activePlaces:
+  - yangzhou
+  - nanjing
 title: 宋室宿将，历事四朝，八十岁为废帝赐死
 tags:
   - 南北朝

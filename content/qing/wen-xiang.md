@@ -9,9 +9,13 @@ polity:
 categories:
   - chancellor
 birthAccuracy: unknown
+birthPlaceId: shenyang
 death: 1876
 deathAccuracy: exact
 deathNote: 清史稿·卷386·文祥传：光绪二年上自强密疏，"疏上，未几卒"，年号承上文系光绪二年；卷177·军机大臣年表：光绪二年丙子条 文祥（五月甲午卒），谥文忠。体仁阁大学士、军机大臣，总理衙门创设者之一。
+activePlaces:
+  - beijing
+  - shenyang
 title: 军机大臣，总理衙门创办者
 sources:
   - work: 清史稿

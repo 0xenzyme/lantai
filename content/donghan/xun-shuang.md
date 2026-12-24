@@ -15,6 +15,9 @@ birthNote: 据本传卒年及所载享年按虚岁逆推，约生于128年。
 death: 190
 deathAccuracy: exact
 deathNote: 《后汉书》卷九《献帝纪》初平元年五月记司空荀爽薨；本传记年六十三。
+activePlaces:
+  - luoyang
+  - changan
 title: 字慈明，汉末司空，荀彧的叔父
 sources:
   - work: 后汉书

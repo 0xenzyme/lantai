@@ -55,6 +55,7 @@ experiences:
       - work: 新唐书
         part: 卷196·列传第一百二十一 隐逸
         kind: classic
+    personalActivity: true
   - id: yongchun-death
     label: 上元元年称疾还山卒
     year: 682

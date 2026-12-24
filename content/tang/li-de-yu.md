@@ -14,6 +14,11 @@ birthAccuracy: exact
 death: 849
 deathAccuracy: exact
 deathNote: 旧唐书本传：大中三年正月至崖州（珠崖郡），十二月卒于贬所，时年六十三；新唐书本传：贬崖州之明年卒。按朝代纪年系于大中三年（849）。
+activePlaces:
+  - changan
+  - zhenjiang
+  - chengdu
+  - yangzhou
 title: 太尉，李党之首，会昌名相，卫国公
 tags:
   - 唐
@@ -69,6 +74,7 @@ experiences:
       - work: 旧唐书
         part: 卷18上·武宗纪
         kind: classic
+    personalActivity: true
   - id: huichang-miefo
     label: 主持会昌灭佛，整饬寺产充实财政
     yearAccuracy: unknown
@@ -91,6 +97,7 @@ experiences:
       - work: 新唐书
         part: 卷180·列传第一百五 李德裕
         kind: classic
+    personalActivity: true
 ---
 
 赵郡人，宪宗元和名相李吉甫之子。李德裕少有大志，博览经史典故，善属文，然而深嫉科举进士浮华朋比之习，不赴贡举，以门荫补校书郎。穆宗即位，召入翰林充学士，禁中书诏大手笔多出其手，迁中书舍人。德裕风仪俊爽，精通典章，长于经国大策，深得敬宗、文宗器重，与牛僧孺、李宗闵同朝竞进。双方因科举门荫与政见之别渐成水火，各引亲党排挤倾轧，开启晚唐长达四十余年之「牛李党争」。长庆二年为李逢吉所摈，出为浙西观察使，居镇八年；太和三年召拜兵部侍郎，裴度荐其材堪宰相，而李宗闵先秉政，出为郑滑节度使，逾年徙剑南西川。在蜀中降吐蕃生羌，修筑筹边楼，指画山川形势，威震西南。

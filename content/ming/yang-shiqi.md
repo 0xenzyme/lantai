@@ -16,6 +16,10 @@ birthNote: 本传不著生年，仅载「九年三月卒，年八十」（raw/�
 death: 1444
 deathAccuracy: exact
 deathNote: 本传载正统九年三月卒，赠太师，谥文贞（raw/明/明史/卷148.md）；英宗前纪于正统九年三月系「杨士奇卒」（raw/明/明史/卷10.md），正统九年即1444年。
+activePlaces:
+  - beijing
+  - nanjing
+  - jiangxia
 title: 三杨之首
 tags:
   - 明

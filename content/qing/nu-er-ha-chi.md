@@ -14,6 +14,9 @@ birth: 1559
 birthAccuracy: exact
 death: 1626
 deathAccuracy: exact
+activePlaces:
+  - hetuala
+  - shenyang
 title: 后金大汗
 tags:
   - 清

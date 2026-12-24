@@ -13,9 +13,14 @@ primary: chancellor
 birth: 595
 birthAccuracy: approx
 birthNote: 《旧唐书》《新唐书》本传并云年五十一。卒于贞观十九年，原典未记生年，按虚岁由卒年逆推为595年。
+birthPlaceId: wancheng
 death: 645
 deathAccuracy: exact
 deathNote: 《旧唐书》本纪贞观十九年夏四月丁未卒于师。《新唐书》本纪作丁未薨。两传记至幽州暴疾，年五十一。
+activePlaces:
+  - jiangling
+  - changan
+  - beijing
 title: 中书令
 tags:
   - 唐

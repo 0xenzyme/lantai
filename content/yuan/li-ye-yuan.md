@@ -15,6 +15,8 @@ birthAccuracy: approx
 birthNote: 本传记卒时年八十八，上推生年约一一九二年。
 death: 1279
 deathAccuracy: exact
+activePlaces:
+  - beijing
 title: 天元术之大家
 tags:
   - 元
@@ -48,14 +50,15 @@ experiences:
         kind: classic
   - id: li-ye-yuan-zhi-shi
     label: 再征辞归
-    year: 1271
-    yearAccuracy: approx
-    yearNote: 至元二年再以学士召，就职期月复以老病辞。
+    year: 1265
+    yearAccuracy: exact
+    yearNote: 《元史》本传记「至元二年，再以学士召，就职期月，复以老病辞去」；至元二年即公元1265年。
     note: 至元二年再以学士召，就职期月，复以老病辞去，卒于家。
     sources:
       - work: 元史
         part: 卷160·李冶
         kind: classic
+    personalActivity: true
 ---
 
 李冶字仁卿，真定栾城人。登金进士第，调高陵簿未上，辟知钧州事。岁壬辰城溃，冶微服北渡，流落忻、崞间，聚书环堵，人所不堪，冶处之裕如也。晚家元氏，买田封龙山下，学徒益众。王鹗开翰林学士院，遂荐冶与李昶、王磐等为学士；商挺等修辽金二史、纂五经要语，皆与同列儒臣相望于朝。

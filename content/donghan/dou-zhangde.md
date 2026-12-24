@@ -15,6 +15,8 @@ birthNote: 本传自「章德竇皇后諱某」起不载生年，亦无享年可
 death: 97
 deathAccuracy: exact
 deathNote: 传文「九年，太后崩」；和帝纪永元九年书「閏月辛巳，皇太后竇氏崩。丙申，葬章德皇后」。
+activePlaces:
+  - luoyang
 title: 章帝皇后，临朝而窦宪专权
 tags:
   - 东汉

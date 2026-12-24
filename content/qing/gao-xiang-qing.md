@@ -11,9 +11,13 @@ categories:
 primary: painting
 birth: 1688
 birthAccuracy: exact
+birthNote: 籍里甘泉，清雍正间析江都置，为扬州府附郭县，今属扬州。
+birthPlaceId: yangzhou
 death: 1753
 deathAccuracy: disputed
 deathNote: 故宫藏《山水图》卷的作者小传作1753年；该院《扬州八怪》专题作1752年。
+activePlaces:
+  - yangzhou
 title: 五岳草堂写山水的西唐
 sources:
   - work: 扬州画舫录

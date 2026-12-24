@@ -50,6 +50,7 @@ experiences:
       - work: 宋史
         part: 卷十四·神宗纪一
         kind: classic
+    personalActivity: true
   - id: xining-bianfa
     label: 熙宁二年破格大用王安石，设条例司推行富国强兵新法
     yearAccuracy: unknown

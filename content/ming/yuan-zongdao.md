@@ -10,8 +10,11 @@ categories:
   - literature
 primary: literature
 birthAccuracy: unknown
+birthPlaceId: jiangling
 deathAccuracy: unknown
 deathNote: 《明史》卷288只记“卒官右庶子”，不载卒年。
+activePlaces:
+  - beijing
 title: 三袁之长，白苏斋主人，公安派先导
 tags:
   - 明

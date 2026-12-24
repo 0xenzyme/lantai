@@ -10,8 +10,11 @@ categories:
   - consort
 primary: consort
 birthAccuracy: unknown
+birthPlaceId: xingyang
 death: 326
 deathAccuracy: exact
+activePlaces:
+  - nanjing
 title: 晋简文帝之母，郑太后
 sources:
   - work: 晋书
@@ -28,6 +31,7 @@ experiences:
       - work: 晋书
         part: 卷032·简文宣郑太后
         kind: classic
+    personalActivity: true
   - id: shengzi-jianwen
     label: 生琅邪悼王、简文帝、寻阳公主
     yearAccuracy: unknown

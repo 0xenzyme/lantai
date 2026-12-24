@@ -15,6 +15,8 @@ birthNote: 本传不载生年，只记建安十一年卒、年四十一。生年
 death: 206
 deathAccuracy: exact
 deathNote: 本传记年四十一，建安十一年卒。《资治通鉴》卷65题建安十一年为206年。未记月日，不改到邻年。
+activePlaces:
+  - zhenjiang
 title: 建昌都尉，猿臂善射，北海突围
 tags:
   - 三国
@@ -82,6 +84,7 @@ experiences:
       - work: 资治通鉴
         part: 卷62·汉纪五十四
         kind: classic
+    personalActivity: true
   - id: jianchang-duwei
     label: 为建昌都尉，治海昏拒刘磐
     yearAccuracy: unknown

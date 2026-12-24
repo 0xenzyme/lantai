@@ -40,6 +40,7 @@ experiences:
       - work: 晋书
         part: 王戎传
         kind: classic
+    personalActivity: true
   - id: advise-sima-jiong
     label: 劝齐王冏委权退让
     yearAccuracy: unknown

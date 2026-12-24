@@ -43,6 +43,7 @@ experiences:
       - work: 旧唐书
         part: 薛仁贵传
         kind: classic
+    personalActivity: true
   - id: sanjian-ding-tianshan
     label: 副郑仁泰征九姓铁勒，三箭定天山
     year: 661
@@ -53,6 +54,7 @@ experiences:
       - work: 新唐书
         part: 薛仁贵传
         kind: classic
+    personalActivity: true
   - id: tang-mie-gaogouli
     label: 经略辽东合围平壤，抚恤孤老
     yearAccuracy: unknown
@@ -81,6 +83,7 @@ experiences:
       - work: 旧唐书
         part: 薛仁贵传
         kind: classic
+    personalActivity: true
 ---
 
 绛州龙门人，河东薛氏南祖房之后，北魏将领薛安都六世孙。薛仁贵少孤贫，耕于农亩，有万夫不当之勇。贞观十九年唐太宗亲征高句丽，将领张士贵招募骁勇，妻柳氏勉其从军立奇功以显扬门户。行至安地，唐将刘君邛为敌所围势危，仁贵跃马提戟驰往，直取敌将首级悬于马鞍，敌众骇退。及大军攻安市城，仁贵身着白袍，手持戟，腰张弓，大呼陷阵，所向披靡，唐军乘势大溃高句丽军。战后太宗特召见问名，赐马二匹、绢四十匹，擢授游击将军，叹曰「朕不喜得辽东，喜得卿也」。

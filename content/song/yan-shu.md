@@ -14,6 +14,10 @@ birth: 991
 birthAccuracy: exact
 death: 1055
 deathAccuracy: exact
+activePlaces:
+  - shangqiu
+  - kaifeng
+  - xuxia
 title: 神童及第宰相词人庆历兴学拔欧韩诸贤元献
 tags:
   - 宋

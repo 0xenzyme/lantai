@@ -226,6 +226,31 @@
       "topicIds": [
         "ming"
       ]
+    },
+    {
+      "source": "wei-dazhong",
+      "target": "wei-zhongxian",
+      "type": "rival",
+      "directed": false,
+      "since": 1624,
+      "notes": [
+        "大中抗疏论魏忠贤罪状，忠贤矫旨切责；后坐汪文言狱逮下诏狱死之（明史卷244·魏大中传：「忠贤得疏大怒，矫旨切让」）"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "wei-zhongxian",
+      "target": "zhao-nanxing",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "魏忠贤遣傅应星通好，南星麾之去；并坐弘政门正色相戒，忠贤怒形于色（明史卷243·赵南星传：「南星麾之去」）"
+      ],
+      "topicIds": [
+        "ming"
+      ]
     }
   ],
   "events": [],
@@ -358,6 +383,10 @@
     {
       "text": "左光斗",
       "personId": "zuo-guangdou"
+    },
+    {
+      "text": "魏大中",
+      "personId": "wei-dazhong"
     },
     {
       "text": "韩爌",

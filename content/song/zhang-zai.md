@@ -13,9 +13,12 @@ primary: neo-confucian
 birth: 1020
 birthAccuracy: exact
 birthNote: 据《宋史·张载传》熙宁十年卒「年五十八」逆推，生于天禧四年。
+birthPlaceId: changan
 death: 1077
 deathAccuracy: exact
 deathNote: 《宋史·张载传》：熙宁十年（1077）十二月「旦而卒，年五十八。」
+activePlaces:
+  - kaifeng
 title: 横渠四句，关学开山，气本论巨擘，谥曰明公
 tags:
   - 北宋

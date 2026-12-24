@@ -162,6 +162,7 @@ experiences:
       - work: 孟子
         part: 梁惠王上
         kind: classic
+    personalActivity: true
   - id: mengzi-write
     label: 与万章等序述成书
     yearAccuracy: unknown

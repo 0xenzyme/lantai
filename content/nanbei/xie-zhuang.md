@@ -14,6 +14,8 @@ birthAccuracy: approx
 birthNote: 生年无史料直书，由卒年与享年虚岁上推。据「泰始二年，卒，時年四十六」raw/南朝/宋書/卷85.md:73
 death: 466
 deathAccuracy: exact
+activePlaces:
+  - nanjing
 title: 刘宋文臣，辞赋之美冠绝一时
 sources:
   - work: 宋书
@@ -36,11 +38,12 @@ experiences:
     label: 赤鹦鹉赋
     year: 452
     yearAccuracy: exact
+    note: 南平王献赤鹦鹉，诏群臣作赋，庄赋竟而袁淑叹服。
     sources:
       - work: 宋书
         part: 卷085·谢庄
         kind: classic
-    note: 南平王献赤鹦鹉，诏群臣作赋，庄赋竟而袁淑叹服。
+    personalActivity: true
   - id: xie-zhuang-taishi-2
     label: 泰始二年卒
     year: 466

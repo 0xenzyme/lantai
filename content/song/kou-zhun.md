@@ -13,6 +13,9 @@ birth: 961
 birthAccuracy: exact
 death: 1023
 deathAccuracy: exact
+activePlaces:
+  - kaifeng
+  - chanzhou
 title: 北宋名相，澶渊之盟主盟者
 tags:
   - 宋

@@ -84,6 +84,18 @@
       {
         "text": "王夫之",
         "personId": "wang-fuzhi"
+      },
+      {
+        "text": "鹅湖之会",
+        "kind": "event",
+        "id": "ehu-zhihui"
+      }
+    ],
+    "summary": [
+      {
+        "text": "鹅湖之会",
+        "kind": "event",
+        "id": "ehu-zhihui"
       }
     ],
     "member:cheng-hao": [
@@ -102,6 +114,13 @@
       {
         "text": "朱熹",
         "personId": "zhu-xi"
+      }
+    ],
+    "member:lv-zuqian": [
+      {
+        "text": "鹅湖之会",
+        "kind": "event",
+        "id": "ehu-zhihui"
       }
     ],
     "member:chen-liang": [
@@ -143,115 +162,224 @@
     "鹅湖之会"
   ],
   "featuredOrder": 22,
+  "memberGroups": [
+    {
+      "id": "beisong-wuzi",
+      "name": "北宋五子与道南一脉",
+      "basis": "邵雍、周敦颐、张载与程颢、程颐从象数、太极、气化与天理多路立说。周敦颐让二程体会孔颜乐处；杨时为程门高弟，学成南归，开道南一脉。",
+      "sources": [
+        {
+          "work": "宋史",
+          "part": "卷四百二十七《道学传》邵雍、周敦颐、张载及二程、卷四百二十八《杨时传》",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "dongnan-ehu",
+      "name": "东南三贤与鹅湖之会",
+      "basis": "朱熹以格物致知为为学之先；张栻为湖湘学派代表，与朱熹往复论中和义理；吕祖谦主持鹅湖之会，以调和朱陆；陆九渊主张从本心体认道理，与朱熹在鹅湖论学。",
+      "sources": [
+        {
+          "work": "宋史",
+          "part": "卷四百二十九《朱熹传》《张栻传》、卷四百三十四《吕祖谦传》《陆九渊传》",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "zhedong-shigong",
+      "name": "浙东事功之学",
+      "basis": "陈亮倡永康事功之学，与朱熹往复辩论王霸义利；叶适为永嘉学派集大成者，重实事实功以评骘性理空谈。",
+      "sources": [
+        {
+          "work": "宋史",
+          "part": "卷四百三十六《陈亮传》、卷四百三十四《叶适传》",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "yuan",
+      "name": "元代的朱学与调和",
+      "basis": "元初许衡主国学，尊行朱熹《小学》《四书》之教；吴澄兼采朱陆之长，著《五经纂言》。",
+      "sources": [
+        {
+          "work": "元史",
+          "part": "卷一百五十八《许衡传》、卷一百七十一《吴澄传》",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "mingdai-xinxue",
+      "name": "明代心学",
+      "basis": "陈献章由静坐涵养自得，开明代心学先声；湛若水承其学，倡随处体认天理；王守仁在龙场重思格物致知，发展出致良知之教；王艮开泰州学派，以百姓日用论道；李贽倡童心说以破假道学。",
+      "sources": [
+        {
+          "work": "明史",
+          "part": "卷一百九十五《王守仁传》、卷二百八十三《儒林二》陈献章、湛若水、王艮、卷二百二十一《耿定向传》（李贽附见）",
+          "kind": "classic"
+        },
+        {
+          "work": "焚书",
+          "part": "童心说",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "mingqing-zongjie",
+      "name": "晚明与明清之际的总结",
+      "basis": "刘宗周主慎独与诚意以救王学末流；黄宗羲师事刘宗周，辑《明儒学案》系统总结明代学术源流；王夫之承张载气论，对宋明理气心性之学作系统批判与重构。",
+      "sources": [
+        {
+          "work": "明史",
+          "part": "卷二百五十五《刘宗周传》",
+          "kind": "classic"
+        },
+        {
+          "work": "清史稿",
+          "part": "卷四百八十《儒林传》黄宗羲、王夫之",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "members": [
     {
       "id": "shao-yong",
       "order": 1,
+      "groupId": "beisong-wuzi",
       "role": "北宋象数宗师，著《皇极经世书》以推演宇宙人事"
     },
     {
       "id": "zhou-dunyi",
       "order": 2,
+      "groupId": "beisong-wuzi",
       "role": "以太极、阴阳解释万物生成，教二程体会孔子、颜子的乐处"
     },
     {
       "id": "zhang-zai",
       "order": 3,
+      "groupId": "beisong-wuzi",
       "role": "关学开山，以气化立论，著《正蒙》与《西铭》"
     },
     {
       "id": "cheng-hao",
       "order": 4,
+      "groupId": "beisong-wuzi",
       "role": "与弟从周敦颐问学，转而读六经求道，体贴天理"
     },
     {
       "id": "cheng-yi",
       "order": 5,
+      "groupId": "beisong-wuzi",
       "role": "以颜子为例，论人如何由学习与力行达到圣人之道"
     },
     {
       "id": "yang-shi",
       "order": 6,
+      "groupId": "beisong-wuzi",
       "role": "程门高弟，学成南归，开道南一脉"
     },
     {
       "id": "zhu-xi",
       "order": 7,
+      "groupId": "dongnan-ehu",
+      "featured": true,
       "role": "以格物致知为为学之先，与陆九渊在鹅湖论学"
     },
     {
       "id": "zhang-shi",
       "order": 8,
+      "groupId": "dongnan-ehu",
       "role": "湖湘学派代表，与朱熹往复论中和义理"
     },
     {
       "id": "lv-zuqian",
       "order": 9,
+      "groupId": "dongnan-ehu",
       "role": "东莱学者，主持鹅湖之会以调和朱陆之学"
     },
     {
       "id": "lu-jiuyuan",
       "order": 10,
+      "groupId": "dongnan-ehu",
+      "featured": true,
       "role": "主张从本心体认道理，在白鹿洞讲君子与小人的义利之别"
     },
     {
       "id": "chen-liang",
       "order": 11,
+      "groupId": "zhedong-shigong",
       "role": "倡永康事功之学，与朱熹往复辩论王霸义利"
     },
     {
       "id": "ye-shi",
       "order": 12,
+      "groupId": "zhedong-shigong",
       "role": "永嘉学派集大成者，重实事实功以评骘性理空谈"
     },
     {
       "id": "xu-heng",
       "order": 13,
+      "groupId": "yuan",
       "role": "元初主国学，尊行朱熹《小学》《四书》之教"
     },
     {
       "id": "wu-cheng",
       "order": 14,
+      "groupId": "yuan",
       "role": "元代大儒，兼采朱陆之长，著《五经纂言》"
     },
     {
       "id": "chen-xianzhang",
       "order": 15,
+      "groupId": "mingdai-xinxue",
       "role": "明代白沙先生，由静坐涵养自得，开明代心学先声"
     },
     {
       "id": "zhan-ruoshui",
       "order": 16,
+      "groupId": "mingdai-xinxue",
       "role": "承白沙之学，倡随处体认天理，与王守仁并世讲学"
     },
     {
       "id": "wang-shouren",
       "order": 17,
+      "groupId": "mingdai-xinxue",
+      "featured": true,
       "role": "在龙场重思格物致知，从自求诸心发展出致良知之教"
     },
     {
       "id": "wang-gen",
       "order": 18,
+      "groupId": "mingdai-xinxue",
       "role": "阳明门下泰州学派之祖，以百姓日用论道"
     },
     {
       "id": "li-zhi-ming",
       "order": 19,
+      "groupId": "mingdai-xinxue",
       "role": "晚明思想家，作《焚书》《藏书》，倡童心说以破假道学"
     },
     {
       "id": "liu-zongzhou",
       "order": 20,
+      "groupId": "mingqing-zongjie",
       "role": "晚明蕺山学者，主慎独与诚意以救王学末流"
     },
     {
       "id": "huang-zongxi",
       "order": 21,
+      "groupId": "mingqing-zongjie",
       "role": "师事刘宗周，辑《明儒学案》系统总结明代学术源流"
     },
     {
       "id": "wang-fuzhi",
       "order": 22,
+      "groupId": "mingqing-zongjie",
       "role": "承张载气论，对宋明理气心性之学作系统批判与重构"
     }
   ],
@@ -270,9 +398,106 @@
       "source": "cheng-hao",
       "target": "cheng-yi",
       "type": "kin"
+    },
+    {
+      "source": "cheng-yi",
+      "target": "zhu-xi",
+      "type": "mentor"
+    },
+    {
+      "source": "chen-xianzhang",
+      "target": "zhan-ruoshui",
+      "type": "mentor"
+    },
+    {
+      "source": "wang-shouren",
+      "target": "wang-gen",
+      "type": "mentor"
+    },
+    {
+      "source": "wang-gen",
+      "target": "li-zhi-ming",
+      "type": "mentor"
+    },
+    {
+      "source": "shao-yong",
+      "target": "zhou-dunyi",
+      "type": "peer"
+    },
+    {
+      "source": "cheng-hao",
+      "target": "shao-yong",
+      "type": "peer"
+    },
+    {
+      "source": "cheng-hao",
+      "target": "zhang-zai",
+      "type": "peer"
+    },
+    {
+      "source": "cheng-yi",
+      "target": "zhang-zai",
+      "type": "peer"
+    },
+    {
+      "source": "zhang-shi",
+      "target": "zhu-xi",
+      "type": "peer"
+    },
+    {
+      "source": "lv-zuqian",
+      "target": "zhu-xi",
+      "type": "peer"
+    },
+    {
+      "source": "lv-zuqian",
+      "target": "zhang-shi",
+      "type": "peer"
+    },
+    {
+      "source": "lu-jiuyuan",
+      "target": "zhu-xi",
+      "type": "peer"
+    },
+    {
+      "source": "lu-jiuyuan",
+      "target": "lv-zuqian",
+      "type": "peer"
+    },
+    {
+      "source": "chen-liang",
+      "target": "ye-shi",
+      "type": "peer"
+    },
+    {
+      "source": "chen-xianzhang",
+      "target": "wang-shouren",
+      "type": "peer"
+    },
+    {
+      "source": "wang-shouren",
+      "target": "zhan-ruoshui",
+      "type": "peer"
+    },
+    {
+      "source": "huang-zongxi",
+      "target": "wang-fuzhi",
+      "type": "peer"
+    },
+    {
+      "source": "chen-liang",
+      "target": "zhu-xi",
+      "type": "rival"
+    },
+    {
+      "source": "ye-shi",
+      "target": "zhu-xi",
+      "type": "rival"
     }
   ],
   "events": [
+    "ehu-zhihui",
+    "bailudong-shuyuan",
     "longchang-wudao"
   ],
   "dynasties": [
@@ -290,6 +515,28 @@
     "works"
   ],
   "defaultView": "overview",
+  "path": [
+    {
+      "label": "鹅湖之会：朱陆怎样相争",
+      "event": "ehu-zhihui",
+      "view": "events"
+    },
+    {
+      "label": "张栻与吕祖谦：同朱熹往复论学",
+      "person": "zhang-shi",
+      "view": "relations"
+    },
+    {
+      "label": "王守仁：龙场悟道",
+      "event": "longchang-wudao",
+      "view": "events"
+    },
+    {
+      "label": "王艮与李贽：百姓日用与童心",
+      "person": "wang-gen",
+      "view": "relations"
+    }
+  ],
   "sources": [
     {
       "work": "宋史",
@@ -474,6 +721,10 @@
         "song"
       ],
       "gender": "male",
+      "birthPlaceId": "changan",
+      "activePlaces": [
+        "kaifeng"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -686,7 +937,21 @@
         "song"
       ],
       "gender": "male",
+      "activePlaces": [
+        "luoyang",
+        "jiangling",
+        "kaifeng"
+      ],
       "lane": "",
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      },
       "aliases": [
         "龟山先生"
       ]
@@ -867,6 +1132,9 @@
         "song"
       ],
       "gender": "male",
+      "activePlaces": [
+        "hangzhou"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -992,6 +1260,9 @@
         "song"
       ],
       "gender": "male",
+      "activePlaces": [
+        "hangzhou"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -1015,6 +1286,11 @@
             "id": "nanjing"
           },
           {
+            "text": "临安",
+            "kind": "place",
+            "id": "hangzhou"
+          },
+          {
             "text": "程朱理学",
             "kind": "concept",
             "id": "lixue-xinxue"
@@ -1023,12 +1299,6 @@
             "text": "鹅湖寺",
             "kind": "place",
             "id": "ehusi"
-          },
-          {
-            "text": "临安",
-            "kind": "place",
-            "id": "hangzhou",
-            "occurrence": 1
           }
         ]
       },
@@ -1134,6 +1404,10 @@
         "yuan"
       ],
       "gender": "male",
+      "activePlaces": [
+        "changan",
+        "beijing"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -1172,6 +1446,10 @@
         "yuan"
       ],
       "gender": "male",
+      "activePlaces": [
+        "beijing",
+        "nanchang"
+      ],
       "lane": "",
       "proseLinks": {
         "bio": [
@@ -1191,7 +1469,7 @@
       "birthAccuracy": "approx",
       "death": 1500,
       "deathAccuracy": "exact",
-      "birthNote": "《明史》卷283本传记弘治十三年卒、年七十三；按虚岁逆推，生年约为1428，原典未明载，故由exact降为approx。",
+      "birthNote": "《明史》卷283本传记弘治十三年卒、年七十三；按虚岁逆推，生年约为1428，原典未明载，故由exact降为approx。籍里新会，明属广州府，今广东江门新会。",
       "title": "白沙先生",
       "bio": "陈献章，字公甫，新会人。正统十二年中乡试，此后再赴礼部会试，仍未中第。他曾从吴与弼讲学，住了半年便回乡，日夜读书不辍，又筑阳春台静坐，数年不出户外。稍后他再游太学，祭酒邢让命他和杨时《此日不再得》诗，读后称“龟山不如也”，并在朝中称许他是真儒复出，陈献章因此名震京师。\n\n给事中贺钦听他讲学后立即上疏辞官，以弟子礼事奉他；陈献章归乡后，来学者日增。广东布政使彭韶、总督朱英相继推荐他，朝廷召至京师，命赴吏部考试。他多次称病不赴，又上疏请求终养，后授翰林院检讨而归。到南安时，知府张弼疑其受官与吴与弼辞官的做法不同；陈献章说明吴与弼求见秘阁藏书是为开悟君主，时宰先令受职再观书，违背吴氏本意，自己是待选国子生，不敢假意辞官博取名声。此后他仍多次被荐，始终没有再应召出仕。\n\n陈献章所传之学以静为主，教人端坐澄心，在静中养出端倪；有人劝他著述，他没有答应。他回忆自己二十七岁才从吴聘君学习，读古圣贤书很多，却仍不知入门。回到白沙后，他先寻找用力的方法，也没有立即所得；后来舍繁求约，静坐良久，才觉得心体呈现，日常应酬也能从容自如。他把这一过程形容为“如马之御勒也”，说的是内心有所主宰后，日用进退不再失控。\n\n他在家奉养母亲，史书称母亲二十四岁守节，他对母亲至孝，母亲有所思念，他便心动而立即归家。弘治十三年（1500），陈献章去世，年七十三；按虚岁逆推的1428年只是约生年，并非本传明载的出生年。其学问被论者比作鸢飞鱼跃之乐，姜麟甚至称他“活孟子”；万历初年，他从祀孔庙，追谥文恭。",
       "tags": [
@@ -1206,6 +1484,10 @@
         "ming"
       ],
       "gender": "male",
+      "birthPlaceId": "guangzhou",
+      "activePlaces": [
+        "beijing"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -1343,7 +1625,7 @@
       "birthAccuracy": "approx",
       "death": 1541,
       "deathAccuracy": "approx",
-      "birthNote": "本传只记七岁受书，未载公历出生年；1483仅保留原档值作approx，不能视为本传确年。",
+      "birthNote": "本传只记七岁受书，未载公历出生年；1483仅保留原档值作approx，不能视为本传确年。籍里泰州，明属扬州府，今江苏泰州。",
       "deathNote": "本传未载卒年；1541仅保留原档值作approx，不能视为本传明记的卒年。",
       "title": "泰州学派之祖",
       "bio": "王艮字汝止，初名银，王守仁为他更名。七岁在乡塾受书，家贫不能完成学业。其父为灶丁，冬日清晨冒寒服役于官府；王艮哭着说：“为人子，令父至此，得为人乎！”他出门代父服役，回家后仍谨慎定省。本传记他读《孝经》《论语》《大学》，又说他信口谈说而中于义理。\n\n王艮虽未完成乡塾学业，却能信口谈论而中于义理。有客听他说话，惊问“何类王中丞语”。他后来到江西拜见王守仁，二人辩论很久，王艮折服而拜师；次日他一度后悔，仍回宾客席，最后再度折服，正式称弟子。传记把这段往复写得很具体：师徒关系是在争论和认可中建立，而不是只凭一次从游。\n\n王艮随守仁回乡后，感叹“吾师倡明绝学，何风之不广也！”他制小车北行，沿途邀约人士讲述王守仁之道，观者千百。到京师后，同门觉得他举止惊异，藏起他的车，催他返程；守仁听说后不悦。王艮再去拜谒遭拒，长跪谢过后才罢。以布衣身份传播老师之学，是他门徒声势扩大的一个关键转折。\n\n史书称王艮以布衣处在多有爵位势力的王门弟子之间，声名反而高出诸弟子；同时指出他常把老师说法推得更远，持论益高远，思想出入佛、道二氏。这使他呈现出既有声望、又不完全等同于王守仁本人的一面。王艮传林春、徐樾，继由徐樾传颜钧，再传罗汝芳、梁汝元等。卷283王畿传还称王艮的门徒之盛与王畿相当，学者称他为心斋先生，并将其列入阳明学派代表人物。",
@@ -1359,6 +1641,10 @@
         "ming"
       ],
       "gender": "male",
+      "birthPlaceId": "yangzhou",
+      "activePlaces": [
+        "beijing"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -1514,7 +1800,19 @@
         "qing"
       ],
       "gender": "male",
-      "lane": ""
+      "activePlaces": [
+        "guilin"
+      ],
+      "lane": "",
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "桂林",
+            "kind": "place",
+            "id": "guilin"
+          }
+        ]
+      }
     }
   ],
   "resolvedRelations": [
@@ -1525,6 +1823,18 @@
       "directed": false,
       "notes": [
         "兄弟，并创洛学"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "cheng-yi",
+      "target": "zhu-xi",
+      "type": "mentor",
+      "directed": true,
+      "notes": [
+        "二程之学，朱子集其大成"
       ],
       "topicIds": [
         "song"
@@ -1553,9 +1863,358 @@
       "topicIds": [
         "song"
       ]
+    },
+    {
+      "source": "lu-jiuyuan",
+      "target": "zhu-xi",
+      "type": "peer",
+      "directed": false,
+      "since": 1175,
+      "notes": [
+        "鹅湖之会，论学多不合而各成其统"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "lv-zuqian",
+      "target": "zhu-xi",
+      "type": "peer",
+      "directed": false,
+      "since": 1175,
+      "notes": [
+        "合编《近思录》，吕祖谦促成淳熙二年鹅湖之会共论儒学"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "lu-jiuyuan",
+      "target": "lv-zuqian",
+      "type": "peer",
+      "directed": false,
+      "since": 1175,
+      "notes": [
+        "祖谦主盟鹅湖之会，力促朱陆二家会讲辨析道统"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "chen-liang",
+      "target": "zhu-xi",
+      "type": "rival",
+      "directed": false,
+      "since": 1184,
+      "notes": [
+        "开展王霸义利之辩，主张功到成处便是有德，力抗理学空谈",
+        "往复书札辩论王霸义利，折服其气魄而严守天理纯正之防"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "chen-liang",
+      "target": "ye-shi",
+      "type": "peer",
+      "directed": false,
+      "since": 1180,
+      "notes": [
+        "同倡浙东经世事功之学，永康学派与永嘉学派并峙",
+        "志同道合，推重龙川豪迈有经略大志，同主实事实上求是"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "ye-shi",
+      "target": "zhu-xi",
+      "type": "rival",
+      "directed": false,
+      "since": 1188,
+      "notes": [
+        "批判理学家空谈心性脱离实际，倡导物到何处理即在此"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "zhang-shi",
+      "target": "zhu-xi",
+      "type": "peer",
+      "directed": false,
+      "since": 1167,
+      "notes": [
+        "朱张会讲岳麓书院，研辩中庸仁说两月，开宋代理学讲学盛规",
+        "千里赴潭州岳麓会讲，论辩知行与仁说，称其纯正高迈"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "lv-zuqian",
+      "target": "zhang-shi",
+      "type": "peer",
+      "directed": false,
+      "since": 1167,
+      "notes": [
+        "同为东南三贤，书札频繁切磋性命仁义之学",
+        "并称东南三贤，叹赏敬夫学行高明醇实"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "shao-yong",
+      "target": "zhou-dunyi",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "同为北宋理学奠基先驱，洛阳论道交游"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "cheng-hao",
+      "target": "shao-yong",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "程颢常访邵雍，叹其纯明从容如光风霁月"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "cheng-hao",
+      "target": "zhang-zai",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "从表侄。同论易学大服二程，撤虎皮倡学二程",
+        "关洛相资，程颢盛赞西铭为充尽去不得一字"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "cheng-yi",
+      "target": "zhang-zai",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "洛关二学相表里，张载撰西铭二程极其推崇"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "chen-xianzhang",
+      "target": "wang-shouren",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "白沙之学启阳明心学之先路"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "wang-shouren",
+      "target": "wang-gen",
+      "type": "mentor",
+      "directed": true,
+      "notes": [
+        "受业门下，遂传百姓日用之学"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "wang-gen",
+      "target": "li-zhi-ming",
+      "type": "mentor",
+      "directed": true,
+      "notes": [
+        "本其日用即道之说而益纵之"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "wang-shouren",
+      "target": "zhan-ruoshui",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "同讲学吏部相应和，后各立宗旨分王湛"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "chen-xianzhang",
+      "target": "zhan-ruoshui",
+      "type": "mentor",
+      "directed": true,
+      "notes": [
+        "弘治五年从献章游，所至建书院祀之"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "huang-zongxi",
+      "target": "wang-fuzhi",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "三大儒之一，倡经世之学"
+      ],
+      "topicIds": [
+        "qing"
+      ]
     }
   ],
   "eventRecords": [
+    {
+      "id": "bailudong-shuyuan",
+      "name": "朱熹复兴白鹿洞书院",
+      "display": "白鹿洞书院",
+      "kind": "point",
+      "type": "cultural",
+      "catalogs": [
+        "history"
+      ],
+      "importance": 2,
+      "year": 1179,
+      "yearAccuracy": "approx",
+      "yearNote": "《宋史·朱熹传》记朱熹知南康军时访立白鹿洞书院学规而未直系年；年份依《朱子年谱》淳熙六年（1179）复建书院之说。",
+      "place": "庐山白鹿洞",
+      "placeIds": [
+        "jiujiang"
+      ],
+      "polity": [
+        "song"
+      ],
+      "people": [
+        "zhu-xi"
+      ],
+      "dynasties": [
+        "song",
+        "xixia",
+        "jin-chao"
+      ],
+      "desc": "淳熙六年，朱熹知南康军，访得白鹿洞书院遗址，奏请恢复旧院。朱熹为诸生订立学规，后来刘爚请朝廷将《白鹿洞规》颁示太学。",
+      "sources": [
+        {
+          "work": "宋史",
+          "part": "卷四百二十九·朱熹传",
+          "kind": "classic"
+        },
+        {
+          "work": "宋史",
+          "part": "卷四百一·刘爚传",
+          "kind": "classic"
+        }
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "朱熹",
+            "personId": "zhu-xi"
+          },
+          {
+            "text": "白鹿洞书院",
+            "kind": "concept",
+            "id": "shuyuan-taixue"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ehu-zhihui",
+      "name": "鹅湖之会",
+      "display": "鹅湖之会",
+      "kind": "point",
+      "type": "cultural",
+      "catalogs": [
+        "history"
+      ],
+      "importance": 2,
+      "year": 1175,
+      "yearAccuracy": "approx",
+      "yearNote": "《宋史·陆九渊传》《续资治通鉴》记朱、陆会于鹅湖而未直系年；年份依《朱子年谱》《象山年谱》，系于淳熙二年（1175）。",
+      "place": "信州鹅湖寺",
+      "placeIds": [
+        "ehusi"
+      ],
+      "polity": [
+        "song"
+      ],
+      "people": [
+        "zhu-xi",
+        "lu-jiuyuan",
+        "lv-zuqian"
+      ],
+      "dynasties": [
+        "song",
+        "xixia",
+        "jin-chao"
+      ],
+      "desc": "淳熙二年，吕祖谦约朱熹、陆九龄、陆九渊会于信州鹅湖寺。争论在于教人从何入手：朱熹主张广读而后归约，陆氏兄弟主张先明本心再博览，双方未能相合。",
+      "sources": [
+        {
+          "work": "宋史",
+          "part": "卷四百三十四·陆九渊传",
+          "kind": "classic"
+        },
+        {
+          "work": "续资治通鉴",
+          "part": "卷一百五十四·庆元年间追述广信鹅湖寺讲学",
+          "kind": "classic"
+        }
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "吕祖谦",
+            "personId": "lv-zuqian"
+          },
+          {
+            "text": "朱熹",
+            "personId": "zhu-xi"
+          },
+          {
+            "text": "陆九渊",
+            "personId": "lu-jiuyuan"
+          },
+          {
+            "text": "鹅湖寺",
+            "kind": "place",
+            "id": "ehusi"
+          }
+        ]
+      }
+    },
     {
       "id": "longchang-wudao",
       "name": "龙场悟道",

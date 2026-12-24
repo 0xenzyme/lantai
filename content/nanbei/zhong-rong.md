@@ -16,6 +16,8 @@ birthNote: 《梁书·文学传》未书生年，通行系于 468 年。
 death: 518
 deathAccuracy: approx
 deathNote: 《梁书·文学传》未书卒年，通行作梁天监十七年（518）前后，记约。
+activePlaces:
+  - shaoxing
 title: 齐永明中为国子生，梁初历王国侍郎、诸王记室，撰《诗品》三卷论五言诗
 tags:
   - 南北朝

@@ -44,6 +44,7 @@ experiences:
       - work: 资治通鉴
         part: 卷一百一·晋纪二十三 兴宁元年
         kind: classic
+    personalActivity: true
   - id: feishui-zhizhan
     label: 淝水之战
     yearAccuracy: unknown

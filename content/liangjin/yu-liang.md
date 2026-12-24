@@ -16,6 +16,9 @@ birthAccuracy: approx
 birthNote: 《晋书·庾亮传》只载咸康六年卒、时年五十二，未载生年；按虚岁由卒年逆推约为289年，属推算值。
 death: 340
 deathAccuracy: exact
+activePlaces:
+  - nanjing
+  - wuchang
 title: 征西将军，苏峻之乱由之而发
 tags:
   - 东晋

@@ -146,6 +146,7 @@ experiences:
       - work: 资治通鉴
         part: 卷51
         kind: classic
+    personalActivity: true
   - id: he-jian-xiang
     label: 出为河间相，征拜尚书
     year: 136
@@ -160,6 +161,7 @@ experiences:
       - work: 后汉书
         part: 张衡列传
         kind: classic
+    personalActivity: true
 ---
 
 张衡字平子，南阳西鄂人，世为著姓，祖父张堪官至蜀郡太守。他少善属文，游于三辅，因入京师观太学，遂通五经，贯六艺；虽才高于世，而无骄尚之情，常从容淡静，不好交接俗人。永元中举孝廉不行，连辟公府不就。时天下承平日久，自王侯以下莫不逾侈，他乃拟班固《两都》，作《二京赋》，因以讽谏，「精思傅会，十年乃成」。大将军邓骘奇其才，累召不应。

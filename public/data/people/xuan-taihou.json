@@ -16,6 +16,9 @@
     "qin"
   ],
   "gender": "female",
+  "activePlaces": [
+    "xianyang"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -132,7 +135,8 @@
           "part": "卷005",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "xuan-taihou-death",
@@ -191,5 +195,14 @@
       "text": "范雎",
       "personId": "fan-ju"
     }
-  ]
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "咸阳",
+        "kind": "place",
+        "id": "xianyang"
+      }
+    ]
+  }
 }

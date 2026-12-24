@@ -14,12 +14,15 @@ featuredOrder: 37
 members:
   - id: cao-pi
     order: 1
+    featured: true
     role: 承袭魏王位，后受汉帝禅让，改元黄初
   - id: liu-bei
     order: 2
+    featured: true
     role: 以汉中王身份在成都即帝位，改元章武
   - id: sun-quan
     order: 3
+    featured: true
     role: 先受封吴王，后在武昌即帝位，改元黄龙
 relatedPeople:
   - id: cao-cao
@@ -34,6 +37,12 @@ relations:
   - source: sun-quan
     target: cao-cao
     type: rival
+  - source: liu-bei
+    target: sun-quan
+    type: rival
+  - source: cao-pi
+    target: sun-quan
+    type: rival
 events:
   - caocao-jianweiguo
   - chibi-zhizhan
@@ -47,7 +56,6 @@ views:
   - timeline
   - relations
   - events
-  - works
 defaultView: overview
 path:
   - label: 赤壁：孙刘联军面对的是谁

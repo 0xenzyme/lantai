@@ -23,6 +23,11 @@
     "jin"
   ],
   "gender": "male",
+  "activePlaces": [
+    "nanjing",
+    "jiangling",
+    "jiujiang"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -301,6 +306,11 @@
           {
             "text": "殷仲堪",
             "personId": "yin-zhongkan"
+          },
+          {
+            "text": "江陵",
+            "kind": "place",
+            "id": "jiangling"
           }
         ]
       }
@@ -404,15 +414,14 @@
   "proseLinks": {
     "bio": [
       {
+        "text": "江陵",
+        "kind": "place",
+        "id": "jiangling"
+      },
+      {
         "text": "建康",
         "kind": "place",
         "id": "nanjing"
-      },
-      {
-        "text": "江陵",
-        "kind": "place",
-        "id": "jiangling",
-        "occurrence": 1
       }
     ]
   }

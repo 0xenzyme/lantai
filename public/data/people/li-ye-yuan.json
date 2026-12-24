@@ -21,6 +21,9 @@
     "yuan"
   ],
   "gender": "male",
+  "activePlaces": [
+    "beijing"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -103,9 +106,9 @@
     {
       "id": "li-ye-yuan-zhi-shi",
       "label": "再征辞归",
-      "year": 1271,
-      "yearAccuracy": "approx",
-      "yearNote": "至元二年再以学士召，就职期月复以老病辞。",
+      "year": 1265,
+      "yearAccuracy": "exact",
+      "yearNote": "《元史》本传记「至元二年，再以学士召，就职期月，复以老病辞去」；至元二年即公元1265年。",
       "note": "至元二年再以学士召，就职期月，复以老病辞去，卒于家。",
       "sources": [
         {
@@ -113,7 +116,8 @@
           "part": "卷160·李冶",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     }
   ],
   "sources": [

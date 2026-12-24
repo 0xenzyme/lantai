@@ -15,6 +15,9 @@ birthNote: 本传不载生年，惟记建武二十四年（48）请征五溪「�
 death: 49
 deathAccuracy: exact
 deathNote: 本传记建武二十四年请征五溪，「明年春」军至临乡，「会援病卒」于壶头军中；《资治通鉴》卷44系其卒于建武二十五年（49）。
+activePlaces:
+  - luoyang
+  - xiangguo
 title: 伏波将军，交趾与五溪，死于军中
 tags:
   - 东汉

@@ -222,6 +222,7 @@ experiences:
       - work: 旧唐书
         part: 卷190上·文苑上·王勃
         kind: classic
+    personalActivity: true
   - id: zhongling-yan
     label: 重阳赴滕王阁宴作序
     yearAccuracy: unknown

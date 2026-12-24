@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: 674
 deathAccuracy: exact
 deathNote: 上元元年卒，见《旧唐书·崔行功传》。
+activePlaces:
+  - changan
 title: 唐秘书少监，崔玄暐的叔父
 sources:
   - work: 旧唐书

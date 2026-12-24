@@ -13,6 +13,10 @@ birthAccuracy: unknown
 death: 232
 deathAccuracy: exact
 deathNote: 《三国志·魏书·诸夏侯曹传》记太和六年薨，谥恭侯；传文括注232年。
+activePlaces:
+  - xingyang
+  - xuxia
+  - luoyang
 title: 魏骠骑将军，荥阳让马
 tags:
   - 三国

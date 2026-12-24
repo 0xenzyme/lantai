@@ -12,6 +12,9 @@ primary: consort
 birthAccuracy: unknown
 death: 322
 deathAccuracy: exact
+activePlaces:
+  - luoyang
+  - changan
 title: 晋惠帝皇后，五废五立
 sources:
   - work: 资治通鉴

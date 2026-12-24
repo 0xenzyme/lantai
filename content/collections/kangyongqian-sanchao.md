@@ -10,12 +10,15 @@ featuredOrder: 46
 members:
   - id: kang-xi
     order: 1
+    featured: true
     role: 决定撤藩，平定三藩；雅克萨之战后遣使议界
   - id: yong-zheng
     order: 2
+    featured: true
     role: 因西北用兵设军机房，将要事密折与日常奏疏分办
   - id: qian-long
     order: 3
+    featured: true
     role: 趁准噶尔内乱命两路进兵伊犁，擒达瓦齐后又遇变乱
 events:
   - sanfan-zhiluan
@@ -28,8 +31,20 @@ views:
   - members
   - timeline
   - events
-  - works
 defaultView: overview
+path:
+  - label: 康熙撤藩：吴三桂起兵与三藩平定
+    event: sanfan-zhiluan
+    view: events
+  - label: 雅克萨之战与战后议界
+    event: yaksa-zhizhan
+    view: events
+  - label: 雍正：因西北用兵设军机房
+    person: yong-zheng
+    view: members
+  - label: 准噶尔之役：擒达瓦齐之后
+    event: zhungeer-zhanzheng
+    view: events
 sources:
   - work: 清史稿
     part: 卷六、卷七《圣祖本纪》，卷九《世宗本纪》，卷十、卷十一《高宗本纪》

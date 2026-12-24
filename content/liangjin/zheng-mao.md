@@ -11,8 +11,11 @@ categories:
   - gentry
 primary: official
 birthAccuracy: unknown
+birthPlaceId: kaifeng
 death: 273
 deathAccuracy: exact
+activePlaces:
+  - luoyang
 title: 西晋密陵侯，固辞司空
 sources:
   - work: 晋书

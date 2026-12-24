@@ -16,6 +16,8 @@ birthNote: 传称「会宗病死乌孙中，年七十五」，元延中（前 12
 death: -10
 deathAccuracy: approx
 deathNote: 传称「元延中，复遣会宗发戊己校尉诸国兵……明年，会宗病死乌孙中，年七十五」，元延为前 12 至前 9 年，推算约卒于前 10 年。
+activePlaces:
+  - wusun
 title: 两为西域都护，卒于乌孙任上
 tags:
   - 西域都护

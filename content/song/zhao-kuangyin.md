@@ -51,6 +51,7 @@ experiences:
       - work: 宋史
         part: 卷一·本纪第一·太祖一
         kind: classic
+    personalActivity: true
   - id: chenqiao-bingbian
     label: 陈桥驿诸将黄袍加身，受禅代周开创大宋
     yearAccuracy: unknown

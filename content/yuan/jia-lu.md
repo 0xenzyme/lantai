@@ -11,9 +11,13 @@ categories:
   - craft
 primary: minister
 birthAccuracy: unknown
+birthPlaceId: gaoping
 death: 1353
 deathAccuracy: approx
 deathNote: 本传系其卒于至正十三年。
+activePlaces:
+  - beijing
+  - xuzhou
 title: 总治河防使
 tags:
   - 元

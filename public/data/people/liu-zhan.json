@@ -15,6 +15,12 @@
     "tang"
   ],
   "gender": "male",
+  "birthPlaceId": "xuzhou",
+  "activePlaces": [
+    "changan",
+    "jiangling",
+    "taiyuan"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -67,7 +73,8 @@
           "part": "卷177·列传第一百二十七·刘瞻",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "return-chancellor-death",
@@ -82,7 +89,8 @@
           "part": "卷181·列传第一百一十六·刘瞻",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     }
   ],
   "sources": [
@@ -108,5 +116,14 @@
       "text": "郑畋",
       "personId": "zheng-tian"
     }
-  ]
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "江陵",
+        "kind": "place",
+        "id": "jiangling"
+      }
+    ]
+  }
 }

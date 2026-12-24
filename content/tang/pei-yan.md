@@ -14,6 +14,9 @@ birthNote: 两唐书本传与资治通鉴均不载生年。
 death: 684
 deathAccuracy: exact
 deathNote: 旧传系光宅元年十月斩于都亭驿之前街，旧纪书冬十月杀内史裴炎。通鉴光宅元年为公元六八四年，故卒年取684。
+activePlaces:
+  - changan
+  - luoyang
 title: 中书令，光宅元年斩于都亭
 tags:
   - 唐

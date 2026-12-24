@@ -11,6 +11,9 @@ categories:
 primary: regent
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - changan
+  - luoyang
 title: 辅佐武王、摄政东征的周公
 sources:
   - work: 史記

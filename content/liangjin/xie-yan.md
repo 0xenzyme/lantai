@@ -13,6 +13,10 @@ birthAccuracy: unknown
 birthNote: 传无岁数，不编生年。
 death: 400
 deathAccuracy: exact
+activePlaces:
+  - feishui
+  - shaoxing
+  - nanjing
 title: 谢安之子，淝水之将而死于孙恩
 tags:
   - 晋
@@ -66,6 +70,7 @@ experiences:
       - work: 晋书
         part: 卷010·安帝纪·隆安四年
         kind: classic
+    personalActivity: true
 ---
 
 谢琰字瑗度，是谢安之子。弱冠时以贞干著称，风姿出众；虽与从兄谢淡比邻而居，却不往来，只与宗族中少数才令之士交接。起家著作郎，转秘书丞，历任散骑常侍、侍中。太元八年苻坚南侵，谢安认为他有军国才用，任为辅国将军，给精兵八千；谢琰与从兄谢玄同在阵前击败苻坚，因功封望蔡公。

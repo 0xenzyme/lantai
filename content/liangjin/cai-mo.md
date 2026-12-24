@@ -12,8 +12,12 @@ categories:
 birth: 281
 birthAccuracy: approx
 birthNote: 永和十二年（356）卒，年七十六，虚岁上推生年。
+birthPlaceId: kaifeng
 death: 356
 deathAccuracy: exact
+activePlaces:
+  - suzhou
+  - nanjing
 title: 东晋司徒，固让不拜
 tags:
   - 晋

@@ -51,6 +51,7 @@ experiences:
       - work: 资治通鉴
         part: 卷63·汉纪五十五
         kind: classic
+    personalActivity: true
   - id: hanzhong-zhizhan
     label: 汉中之战
     yearAccuracy: unknown
@@ -82,6 +83,7 @@ experiences:
       - work: 资治通鉴
         part: 卷72·魏纪四
         kind: classic
+    personalActivity: true
 ---
 
 河间鄚人，字儁乂。汉末应募讨黄巾，为军司马，属韩馥；馥败，以兵归袁绍。绍以郃为校尉，使拒公孙瓒，累功迁宁国中郎将。官渡之役，郃劝绍急救乌巢淳于琼，郭图主张攻曹公本营；郃警告曹营坚固难拔，若乌巢失守则众人将被俘。绍只遣轻骑救瓊，反以重兵攻曹营，果然两处皆失利。郭图羞惭，又谮郃“快军败，出言不逊”，郃惧而归太祖。裴注引《汉晋春秋》另载郃曾劝绍勿与曹公正战、密遣轻骑抄其南路；这是另一条进言，不与本传乌巢之议混作一说。太祖得之甚喜，比之于微子去殷、韩信归汉，拜偏将军，封都亭侯。本传不载生年。

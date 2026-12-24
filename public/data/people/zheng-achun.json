@@ -15,6 +15,10 @@
     "jin"
   ],
   "gender": "female",
+  "birthPlaceId": "xingyang",
+  "activePlaces": [
+    "nanjing"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -53,7 +57,8 @@
   ],
   "events": [],
   "collections": [
-    "xingyang-zhengshi"
+    "xingyang-zhengshi",
+    "henei-simashi"
   ],
   "experiences": [
     {
@@ -69,7 +74,8 @@
           "part": "卷032·简文宣郑太后",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "shengzi-jianwen",
@@ -126,6 +132,11 @@
     {
       "collectionId": "xingyang-zhengshi",
       "kind": "member"
+    },
+    {
+      "collectionId": "henei-simashi",
+      "kind": "related",
+      "role": "姻亲：晋元帝琅邪王夫人，简文帝之母"
     }
   ],
   "proseLinks": {

@@ -129,11 +129,27 @@
         "text": "韦巨源",
         "personId": "wei-juyuan"
       }
+    ],
+    "member:li-xian": [
+      {
+        "text": "唐中宗",
+        "personId": "li-xian"
+      }
+    ],
+    "member:du-huang-shang": [
+      {
+        "text": "韦执谊",
+        "personId": "wei-zhi-yi"
+      }
     ]
   },
   "id": "jingzhao-weishi",
   "status": "published",
   "name": "京兆韦氏",
+  "aliases": [
+    "京兆杜陵韦氏",
+    "城南韦氏"
+  ],
   "category": "era",
   "listType": "curated",
   "listBasis": "按现有列传能写明的郡望与世系分组。韦叡写自汉丞相贤以后世为三辅著姓；韦孝宽也写三辅著姓，两传没有互指亲属。韦安石本传称自己是孝宽曾孙，韦巨源写与安石为近属、与韦后为三等亲。韦执谊单写龙门公房。韦见素、韦处厚只写京兆籍。",
@@ -183,6 +199,18 @@
           "kind": "classic"
         }
       ]
+    },
+    {
+      "id": "jingzhao-ji",
+      "name": "只写京兆籍的两位宰相",
+      "basis": "韦见素本传称京兆万年人，父韦凑；韦处厚本传称京兆人。两传都没有写房支，也没有写与韦孝宽、韦安石的亲属。",
+      "sources": [
+        {
+          "work": "旧唐书",
+          "part": "卷一百零八·韦见素传；卷一百五十九·韦处厚传",
+          "kind": "classic"
+        }
+      ]
     }
   ],
   "members": [
@@ -190,18 +218,21 @@
       "id": "wei-rui",
       "order": 1,
       "groupId": "wei-rui-line",
+      "featured": true,
       "role": "京兆杜陵人，自汉丞相贤以后世为三辅著姓；钟离之战乘舆督战"
     },
     {
       "id": "wei-xiaokuan",
       "order": 2,
       "groupId": "xiaokuan-line",
+      "featured": true,
       "role": "京兆杜陵人，世为三辅著姓；守玉壁，齐神武围城六十日不克"
     },
     {
       "id": "wei-an-shi",
       "order": 3,
       "groupId": "xiaokuan-line",
+      "featured": true,
       "role": "京兆万年人，本传称周大司空、郧国公孝宽的曾孙"
     },
     {
@@ -225,12 +256,24 @@
     {
       "id": "wei-jian-su",
       "order": 7,
+      "groupId": "jingzhao-ji",
       "role": "京兆万年人，父韦凑；本传没有写房支"
     },
     {
       "id": "wei-chu-hou",
       "order": 8,
+      "groupId": "jingzhao-ji",
       "role": "旧书作京兆人，新书作京兆万年人；预修《德宗实录》"
+    }
+  ],
+  "relatedPeople": [
+    {
+      "id": "li-xian",
+      "role": "姻亲：唐中宗，韦后之夫"
+    },
+    {
+      "id": "du-huang-shang",
+      "role": "姻亲：韦执谊的岳父"
     }
   ],
   "relations": [
@@ -248,6 +291,21 @@
       "source": "wei-juyuan",
       "target": "wei-huang-hou",
       "type": "kin"
+    },
+    {
+      "source": "li-xian",
+      "target": "wei-huang-hou",
+      "type": "kin"
+    },
+    {
+      "source": "du-huang-shang",
+      "target": "wei-zhi-yi",
+      "type": "kin"
+    },
+    {
+      "source": "li-xian",
+      "target": "wei-an-shi",
+      "type": "ruler-subject"
     }
   ],
   "events": [
@@ -266,6 +324,23 @@
     "works"
   ],
   "defaultView": "overview",
+  "path": [
+    {
+      "label": "钟离之战：韦叡如何乘舆督战",
+      "event": "zhongli-zhizhan",
+      "view": "events"
+    },
+    {
+      "label": "守玉壁：韦孝宽为何能挡住高欢",
+      "person": "wei-xiaokuan",
+      "view": "members"
+    },
+    {
+      "label": "近属与三等亲：韦安石、韦巨源、韦后",
+      "person": "wei-juyuan",
+      "view": "relations"
+    }
+  ],
   "sources": [
     {
       "work": "梁书",
@@ -315,6 +390,13 @@
         "nan"
       ],
       "gender": "male",
+      "birthPlaceId": "changan",
+      "activePlaces": [
+        "xiaoyaojin",
+        "zhongli",
+        "jiangxia",
+        "nanjing"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -360,6 +442,14 @@
         "bei"
       ],
       "gender": "male",
+      "birthPlaceId": "changan",
+      "activePlaces": [
+        "yubi",
+        "yecheng",
+        "shouchun",
+        "jiangling",
+        "tongguan"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -378,6 +468,11 @@
             "text": "玉壁",
             "kind": "place",
             "id": "yubi"
+          },
+          {
+            "text": "江陵",
+            "kind": "place",
+            "id": "jiangling"
           }
         ]
       }
@@ -459,6 +554,10 @@
         "tang"
       ],
       "gender": "male",
+      "activePlaces": [
+        "luoyang",
+        "changan"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -492,6 +591,10 @@
         "tang"
       ],
       "gender": "female",
+      "birthPlaceId": "changan",
+      "activePlaces": [
+        "changan"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -529,6 +632,10 @@
         "tang"
       ],
       "gender": "male",
+      "birthPlaceId": "changan",
+      "activePlaces": [
+        "changan"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -597,6 +704,13 @@
         "tang"
       ],
       "gender": "male",
+      "birthPlaceId": "changan",
+      "activePlaces": [
+        "changan",
+        "fengxiang",
+        "lingwu",
+        "chengdu"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -608,6 +722,20 @@
           "personId": "fang-guan"
         }
       ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "成都",
+            "kind": "place",
+            "id": "chengdu"
+          },
+          {
+            "text": "灵武",
+            "kind": "place",
+            "id": "lingwu"
+          }
+        ]
+      },
       "aliases": [
         "韦见素",
         "会微",
@@ -639,6 +767,10 @@
         "tang"
       ],
       "gender": "male",
+      "birthPlaceId": "changan",
+      "activePlaces": [
+        "changan"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -666,7 +798,154 @@
       ]
     }
   ],
+  "relatedPeopleRecords": [
+    {
+      "id": "li-xian",
+      "name": "李显",
+      "display": "唐中宗李显",
+      "birth": 656,
+      "birthAccuracy": "exact",
+      "death": 710,
+      "deathAccuracy": "exact",
+      "title": "两朝为帝，神龙复位",
+      "bio": "李显是高宗第七子，母为武后，显庆元年生于长安。次年封周王，后徙封英王、改名哲。永隆元年，章怀太子被废，李显被立为皇太子。弘道元年十二月高宗去世，他在灵柩前即位，年号嗣圣。武后临朝称制，政务并未实际由新帝掌握。即位后，李显希望任命后父韦玄贞为侍中，还想授乳母之子五品官；裴炎坚决反对，他因不满而对左右表示，宁可把天下让给韦玄贞，也不愿被阻止任命。武后由此判定其不可继续执政。\n\n嗣圣元年二月，武后将李显废为庐陵王，先幽居别所，五月迁往均州，后来徙居房陵。圣历元年，他被召回东都，重新立为皇太子，并恢复李显之名。神龙元年正月，张柬之、崔玄暐、敬晖、桓彦范、袁恕己等率羽林兵诛杀张易之、张昌宗，迎太子监国。武后随后传位，李显即皇帝位；朝廷恢复唐国号，国家典章依永淳以前旧制，周兴、来俊臣等酷吏制造的冤案也下令平反。\n\n复位后，李显尊武后为则天大圣皇帝，立韦氏为皇后。武三思借上官昭容结韦后，得以入宫谋议，随后骄横用事；敬晖、王同皎等先后被杀。曾参与拥立的敬晖、桓彦范、袁恕己、崔玄暐、张柬之五王于神龙二年一并贬逐，并追夺官爵。景龙年间，韦后、安乐公主及武氏亲属影响朝政；史臣概括孝和之世斜封授官、纳贿趋竞之风盛行。神龙二年三月，朝廷大置员外官，京师诸司与诸州佐合计二千余人；四月又追赠韦玄贞为酆王，玄贞四弟并赠郡王。安乐公主恃宠骄恣，卖官鬻狱，势倾朝廷；长宁公主与其他公主亦相仿效，天下嗟怨。李显常游幸宴乐，对近亲干政也缺少约束，史臣据此批评他失于治理。\n\n景龙四年五月，燕钦融上书指韦后干预国政、安乐公主谋求皇太女，李显召见并命人将他扑杀。旧史记安乐公主希望韦后临朝、自己为皇太女，韦后与她合谋进毒；六月李显遇毒，崩于神龙殿，年五十五。韦后秘不发丧并暂掌政务，临淄王与太平公主之子薛崇简等定策讨乱，率兵诛杀韦氏；相王即位，是为睿宗。九月百官上谥孝和皇帝，十一月葬定陵。史臣讥其漫游隳政，几不免齐眉之祸。",
+      "tags": [
+        "唐"
+      ],
+      "categories": [
+        "monarch"
+      ],
+      "primary": "monarch",
+      "polity": [
+        "tang"
+      ],
+      "gender": "male",
+      "birthPlaceId": "changan",
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "裴炎",
+          "personId": "pei-yan"
+        },
+        {
+          "text": "张柬之",
+          "personId": "zhang-jian-zhi"
+        },
+        {
+          "text": "崔玄暐",
+          "personId": "cui-xuanwei"
+        },
+        {
+          "text": "敬晖",
+          "personId": "jing-hui"
+        },
+        {
+          "text": "桓彦范",
+          "personId": "huan-yanfan"
+        },
+        {
+          "text": "袁恕己",
+          "personId": "yuan-shuji"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          }
+        ]
+      },
+      "aliases": [
+        "李显",
+        "唐中宗"
+      ]
+    },
+    {
+      "id": "du-huang-shang",
+      "name": "杜黄裳",
+      "display": "杜黄裳",
+      "birth": 739,
+      "birthAccuracy": "disputed",
+      "death": 808,
+      "deathAccuracy": "exact",
+      "birthNote": "原典不载生年。新唐书称卒年七十，以元和三年虚岁倒推为739；旧唐书称年七十一，倒推为738。两说并存，暂系739。",
+      "deathNote": "旧唐书本纪于元和元年后之三年九月戊戌条记河中节度使杜黄裳卒。本传称年七十一、谥宣，新唐书称年七十、谥宣献。卒年无异说。",
+      "title": "宪宗初相，主征刘辟，请以法度整肃藩镇",
+      "bio": "杜黄裳字遵素。旧唐书称京兆杜陵人，新唐书称京兆万年人。登进士第、宏辞科，杜鸿渐深器重之。为郭子仪朔方从事。大历十三年，子仪入朝，令黄裳主留务于朔方。邠将李怀光与监军阴谋代子仪，乃为伪诏书，欲诛大将温儒雅等。黄裳立辨其伪，以告怀光，怀光流汗伏罪。诸将有难制者，黄裳矫子仪命尽出之，数月而乱不作。\n\n后入为台省官。建中四年十二月，自司封郎中为给事中。兴元元年正月，以给事中为江淮宣慰副使。贞元五年三月，为河南尹。旧唐书称其为裴延龄所恶，十年不迁；新唐书称入为侍御史，十期不迁，贞元末拜太子宾客，居韦曲。中人欲请其地赐公主，德宗曰：「城南杜氏乡里，不可易。」遂迁太常卿。资治通鉴称留滞台阁，及其婿韦执谊为相，始迁太常卿。其为吏部侍郎时，为中贵谗谮，宰相赵憬保护救解；穆赞、韦武、李宣、卢云等同遭裴延龄构陷者，亦多从轻贬。永贞元年，王叔文窃权，黄裳终不造其门，尝令韦执谊率百官请皇太子监国。执谊曰：「丈人才得一官，可复开口议禁中事耶！」黄裳曰：「黄裳受恩三朝，岂可以一官见买！」即拂衣而出。\n\n永贞元年七月乙未，权令皇太子纯句当军国政事，以太常卿杜黄裳为门下侍郎、同中书门下平章事。资治通鉴称俱文珍等以其旧臣，故引用之。十一月，礼仪使杜黄裳等议迁高宗神主于西夹室，从之。寻奏罢韩全义。资治通鉴称其以全义出征无功，骄蹇不逊，直令致仕。元和元年，刘辟求兼领三川，宪宗不许，辟发兵围梓州。公卿议者以为蜀险固难取，黄裳独曰：「辟狂戆书生，取之如拾芥耳！」请专以军事委高崇文，勿置监军，又使人谓崇文曰：「若不奋命，当以刘澭代之。」既平刘辟，宪宗目黄裳曰：「此卿之功也。」黄裳奏曰：「陛下宜熟思贞元故事，稍以法度整肃诸侯，则天下何忧不治！」宪宗然其言。旧唐书谓由是用兵诛蜀、夏之后，不容藩臣蹇傲，克复两河，威令复振，盖黄裳启其衷也。\n\n元和二年正月乙巳，以门下侍郎、同平章事、南阳郡开国公杜黄裳检校司空、同平章事，兼河中尹、河中晋绛等州节度使。旧唐书称其有经画之才，达于权变，然检身律物，寡廉洁之誉，以是居鼎职不久。八月辛巳，封邠国公。三年九月戊戌，卒于河中。旧唐书称年七十一，赠司徒，谥曰宣；新唐书称年七十，谥曰宣献。性雅淡宽恕。女嫁韦执谊，深不为执谊所称；及执谊谴逐，终保全之，洎死岭表，请归其丧，以办葬事。被疾，医人误进药，疾甚而不怒。为宰相，除授不分流品，或官以赂迁。元和八年夏四月，御史台奏：僧鉴虚为高崇文纳赂四万五千贯与宰相杜黄裳，引致人永乐县仿吴赁付钱与黄裳男载。敕吴赁配流昭州，杜载等并释放；黄裳、崇文已薨，所用钱不须勘问。新唐书赞称「黄裳亦以受饷见疵，至于忠烈峣然，则不可掩已」。",
+      "tags": [
+        "唐",
+        "宰相",
+        "元和",
+        "藩镇"
+      ],
+      "categories": [
+        "chancellor"
+      ],
+      "primary": "chancellor",
+      "polity": [
+        "tang"
+      ],
+      "gender": "male",
+      "birthPlaceId": "changan",
+      "activePlaces": [
+        "lingwu",
+        "changan"
+      ],
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "杜鸿渐",
+          "personId": "du-hong-jian"
+        },
+        {
+          "text": "郭子仪",
+          "personId": "guo-zi-yi"
+        },
+        {
+          "text": "韦执谊",
+          "personId": "wei-zhi-yi"
+        },
+        {
+          "text": "赵憬",
+          "personId": "zhao-jing"
+        },
+        {
+          "text": "王叔文",
+          "personId": "wang-shu-wen"
+        }
+      ],
+      "aliases": [
+        "杜遵素"
+      ]
+    }
+  ],
   "resolvedRelations": [
+    {
+      "source": "li-xian",
+      "target": "wei-huang-hou",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "中宗皇后，景龙四年临淄王起兵时被杀"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    },
+    {
+      "source": "du-huang-shang",
+      "target": "wei-zhi-yi",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "女婿，令其率百官请太子监国"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    },
     {
       "source": "wei-an-shi",
       "target": "wei-juyuan",
@@ -686,6 +965,18 @@
       "directed": false,
       "notes": [
         "韦巨源与韦后结为三等亲"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    },
+    {
+      "source": "li-xian",
+      "target": "wei-an-shi",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "望夜幸其第，纳谏止公主楼船"
       ],
       "topicIds": [
         "tang"

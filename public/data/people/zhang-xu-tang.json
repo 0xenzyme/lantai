@@ -31,7 +31,32 @@
       "lane": "literati"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "he-zhizhang",
+      "target": "zhang-xu-tang",
+      "type": "contact",
+      "directed": false,
+      "notes": [
+        "吴郡张旭与贺知章相善，善草书而好酒（《旧唐书》卷190中·贺知章传附张旭：「時有吳郡張旭，亦與知章相善」）"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    },
+    {
+      "source": "zhang-xu-tang",
+      "target": "yan-zhen-qing",
+      "type": "mentor",
+      "directed": true,
+      "notes": [
+        "新唐书称张旭传其笔法者惟崔邈、颜真卿（新唐书卷202·李白传附张旭：「傳其法，惟崔邈、顏真卿云」）"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    }
+  ],
   "events": [],
   "collections": [
     "tangdai-shufajia"
@@ -64,7 +89,15 @@
           "part": "卷202·文藝中·李白附張旭傳",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "颜真卿",
+            "personId": "yan-zhen-qing"
+          }
+        ]
+      }
     },
     {
       "id": "zhangxu-sanjue",
@@ -77,7 +110,15 @@
           "part": "卷202·文藝中·李白傳",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "贺知章",
+            "personId": "he-zhizhang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -90,6 +131,12 @@
       "work": "舊唐書",
       "part": "卷190中·文苑中·賀知章附張旭傳",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "颜真卿",
+      "personId": "yan-zhen-qing"
     }
   ],
   "proseLinks": {

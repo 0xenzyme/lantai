@@ -11,6 +11,8 @@ categories:
 birthAccuracy: unknown
 birthNote: 宋史不为李诫立传，续资治通鉴全书亦无其名，生年无可系，留空作 unknown；原稿作 1035 年，本地原典无据，不取。
 deathAccuracy: unknown
+activePlaces:
+  - kaifeng
 title: 《营造法式》的编修者
 tags:
   - 宋

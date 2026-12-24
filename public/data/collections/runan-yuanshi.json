@@ -81,11 +81,21 @@
         "text": "袁绍",
         "personId": "yuan-shao"
       }
+    ],
+    "member:yang-biao-donghan": [
+      {
+        "text": "袁术",
+        "personId": "yuan-shu"
+      }
     ]
   },
   "id": "runan-yuanshi",
   "status": "published",
   "name": "汝南袁氏",
+  "aliases": [
+    "汝南汝阳袁氏",
+    "四世三公"
+  ],
   "category": "era",
   "listType": "curated",
   "listBasis": "从汝南汝阳的袁安读起，选取汉末分别起兵的袁绍、袁术，再看袁绍的两个儿子怎样争夺河北。",
@@ -94,31 +104,88 @@
     "世家大族"
   ],
   "featuredOrder": 84,
+  "memberGroups": [
+    {
+      "id": "an-dai",
+      "name": "袁安：四世三公的起点",
+      "basis": "袁安本传写汝南汝阳人。《三国志》称袁绍的高祖父袁安为汉司徒，自袁安以下四世位居三公。",
+      "sources": [
+        {
+          "work": "后汉书",
+          "part": "卷四十五·袁安传",
+          "kind": "classic"
+        },
+        {
+          "work": "三国志",
+          "part": "卷六·袁绍传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "shao-shu",
+      "name": "汉末起兵：袁绍、袁术",
+      "basis": "两传都写汝南汝阳人。袁术本传称司空袁逢之子；袁绍本传称司徒袁汤之孙、父袁成，注引袁山松《书》与《魏书》则称他是袁逢之子、过继给伯父袁成。",
+      "sources": [
+        {
+          "work": "后汉书",
+          "part": "卷七十四上·袁绍传；卷七十五·袁术传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "shao-zi",
+      "name": "袁绍之子：袁谭、袁尚",
+      "basis": "袁绍本传写袁绍有三子，袁谭是长子，袁尚最得后妻刘氏喜爱，袁绍想让袁尚继嗣，把袁谭过继到兄长名下。",
+      "sources": [
+        {
+          "work": "后汉书",
+          "part": "卷七十四上·袁绍传",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "members": [
     {
       "id": "yuan-an",
       "order": 1,
+      "featured": true,
+      "groupId": "an-dai",
       "role": "任楚郡太守，逐案奏请释放受楚王英案牵连、没有实据的人"
     },
     {
       "id": "yuan-shao",
       "order": 2,
+      "featured": true,
+      "groupId": "shao-shu",
       "role": "讨董联军推举的盟主，后来据河北，在官渡败给曹操"
     },
     {
       "id": "yuan-shu",
       "order": 3,
+      "featured": true,
+      "groupId": "shao-shu",
       "role": "袁逢之子，在淮南称帝，设公卿百官"
     },
     {
       "id": "yuan-tan",
       "order": 4,
+      "groupId": "shao-zi",
       "role": "袁绍长子，争位败退平原，派辛毗向曹操求援"
     },
     {
       "id": "yuan-shang",
       "order": 5,
+      "groupId": "shao-zi",
       "role": "袁绍少子，受审配等拥立，曾率兵救兄，后来又围攻兄长"
+    }
+  ],
+  "relatedPeople": [
+    {
+      "id": "yang-biao-donghan",
+      "role": "姻亲：杨修之父。杨修是袁术的外甥，《后汉书》记曹操杀杨修时也顾虑这层亲缘"
     }
   ],
   "relations": [
@@ -156,6 +223,11 @@
       "source": "yuan-tan",
       "target": "yuan-shang",
       "type": "kin"
+    },
+    {
+      "source": "yang-biao-donghan",
+      "target": "yuan-shu",
+      "type": "kin"
     }
   ],
   "events": [
@@ -172,6 +244,28 @@
     "events"
   ],
   "defaultView": "overview",
+  "path": [
+    {
+      "label": "袁安：楚郡平冤，四世三公的起点",
+      "person": "yuan-an",
+      "view": "members"
+    },
+    {
+      "label": "袁绍与袁术：河北与淮南",
+      "person": "yuan-shao",
+      "view": "relations"
+    },
+    {
+      "label": "官渡之战",
+      "event": "guandu-zhizhan",
+      "view": "events"
+    },
+    {
+      "label": "袁谭、袁尚：争位与相攻",
+      "person": "yuan-tan",
+      "view": "relations"
+    }
+  ],
   "sources": [
     {
       "work": "后汉书",
@@ -210,6 +304,10 @@
         "han"
       ],
       "gender": "male",
+      "birthPlaceId": "caizhou",
+      "activePlaces": [
+        "luoyang"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -327,6 +425,12 @@
         "han"
       ],
       "gender": "male",
+      "birthPlaceId": "caizhou",
+      "activePlaces": [
+        "luoyang",
+        "shouchun",
+        "wancheng"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -445,6 +549,9 @@
         "han"
       ],
       "gender": "male",
+      "activePlaces": [
+        "yecheng"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -470,7 +577,81 @@
       ]
     }
   ],
+  "relatedPeopleRecords": [
+    {
+      "id": "yang-biao-donghan",
+      "name": "杨彪",
+      "display": "杨彪",
+      "birthAccuracy": "unknown",
+      "death": 225,
+      "deathAccuracy": "exact",
+      "title": "太尉，弘农杨氏四世太尉",
+      "bio": "杨彪字文先，弘农华阴人，曾祖杨震、祖父杨秉、父杨赐，自震至彪四世太尉，德业相继，与袁氏俱为东京名族。他少传家学，初举孝廉，州举茂才，辟公府，皆不应；熹平中以博习旧闻，公车征拜议郎，迁侍中、京兆尹。\n\n光和中，黄门令王甫使门生于郡界辜榷官财物七千余万，彪发其奸，言之司隶，司隶校尉阳球因此奏诛甫，天下莫不惬心。他征还为侍中、五官中郎将，迁颍川、南阳太守，复历永乐少府、太仆、卫尉。中平六年，代董卓为司空，其冬代黄琬为司徒。初平元年关东兵起，董卓欲迁都避难，大会公卿，称案石包谶徙都长安，百官无敢言者。彪独说「移都改制，天下大事，故盘庚五迁，殷民胥怨」，又言「无故捐宗庙，弃园陵，恐百姓惊动，必有糜沸之乱」，直指「石包室谶，妖邪之书，岂可信用」。卓以关中肥饶自辩，彪又答「天下动之至易，安之甚难，惟明公虑焉」，卓作色说「公欲沮国计邪」，黄琬助争，终不能得。议罢，卓使宣播以灾异奏免琬、彪等，彪诣阙谢拜光禄大夫，迁大鸿胪，从入关转少府、太常，以病免，复为京兆尹、光禄勋，再迁光禄大夫。\n\n初平三年秋，彪复为司空，录尚书事；初平四年十月京师地震，坐免，复拜太常。兴平元年，代朱儁为太尉，录尚书事。及李傕、郭汜之乱，他尽节卫主，崎岖危难之间，几不免于害：李傕遣兄子暹以车三乘迎帝，彪谓暹曰「古今帝王，无在人臣家者」；帝使彪与司空张喜等十余人譬喻傕、汜，汜不从，质留公卿，彪面责「一人劫天子，一人质公卿，此可行邪？」汜怒欲手刃彪，彪曰「卿尚不奉国家，吾岂求生邪！」左右多谏乃止。车驾东归，东涧败后随帝夜渡大河。建安元年，从帝都许，大会公卿，兖州刺史曹操上殿见彪色不悦，恐于此图之，未得燕设，托疾如厕，因出还营，彪以疾罢。旋袁术僭乱，操托彪与术婚姻，诬以欲图废置，奏收下狱，劾以大逆；将作大匠孔融不及朝服往见操说「杨公四世清德，海内所瞻。周书父子兄弟罪不相及，况以袁氏归罪杨公」，又言「孔融鲁国男子，明日便当拂衣而去，不复朝矣」；操使许令满宠按彪狱，宠一无所报，考讯如法，数日进言「杨彪考讯，无他辞语。此人有名海内，若罪不明白，必大失民望」，操即日赦出彪。\n\n建安四年，复拜太常，十年免；十一年，诸以恩泽为侯者皆夺封。彪见汉室衰微，汉祚将终，遂称脚挛不复行，积十年，由是得免于祸。后子修为曹操所杀，操见彪问「公何瘦之甚」，对曰「愧无日磾先见之明，犹怀老牛舐犊之爱」，操为之改容。及魏文帝受禅，欲以彪为太尉，先遣使示旨，彪辞曰「彪备汉三公，遭世倾乱，不能有所补益。耄年被病，岂可赞惟新之朝」，固辞；乃授光禄大夫，赐几杖衣袍，朝会引见，令著布单衣、鹿皮冠，杖而入，待以宾客之礼。年八十四，黄初六年卒于家。范晔赞曰「彪诚匪忒」。",
+      "tags": [
+        "东汉"
+      ],
+      "categories": [
+        "official"
+      ],
+      "polity": [
+        "han"
+      ],
+      "gender": "male",
+      "activePlaces": [
+        "luoyang",
+        "changan",
+        "xuxia",
+        "wancheng"
+      ],
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "杨震",
+          "personId": "yang-zhen"
+        },
+        {
+          "text": "杨赐",
+          "personId": "yang-ci"
+        },
+        {
+          "text": "董卓",
+          "personId": "dong-zhuo"
+        },
+        {
+          "text": "朱儁",
+          "personId": "zhu-jun"
+        },
+        {
+          "text": "曹操",
+          "personId": "cao-cao"
+        },
+        {
+          "text": "袁术",
+          "personId": "yuan-shu"
+        },
+        {
+          "text": "孔融",
+          "personId": "kong-rong"
+        }
+      ],
+      "aliases": [
+        "杨文先"
+      ]
+    }
+  ],
   "resolvedRelations": [
+    {
+      "source": "yang-biao-donghan",
+      "target": "yuan-shu",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "杨修为术之甥，两家姻亲"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
     {
       "source": "yuan-shao",
       "target": "yuan-shu",

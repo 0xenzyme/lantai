@@ -318,6 +318,19 @@
       "topicIds": [
         "donghan"
       ]
+    },
+    {
+      "source": "liu-zhuang",
+      "target": "wang-jing",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 69,
+      "notes": [
+        "明帝引见问理水形便，遣与王吴修汴渠筑堤，赐山海经、河渠书、禹贡图（《后汉书》卷76·循吏列传：「永平十二年，議修汴渠，乃引見景，問以理水形便」）"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
     }
   ],
   "events": [
@@ -334,7 +347,9 @@
       ]
     }
   ],
-  "collections": [],
+  "collections": [
+    "fufeng-mashi"
+  ],
   "aliases": [
     "汉明帝",
     "显宗"
@@ -547,6 +562,13 @@
       "work": "资治通鉴",
       "part": "卷045·汉纪三十七",
       "kind": "classic"
+    }
+  ],
+  "familyLinks": [
+    {
+      "collectionId": "fufeng-mashi",
+      "kind": "related",
+      "role": "姻亲：汉明帝，明德马皇后之夫"
     }
   ],
   "bioLinks": [

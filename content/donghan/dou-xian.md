@@ -15,6 +15,10 @@ birthNote: 本传自「宪字伯度」起不载生年，亦无享年可推，生
 death: 92
 deathAccuracy: exact
 deathNote: 永元四年六月庚申帝幸北宫，收宪大将军印绶，遣就国，到国迫令自杀；后汉书和帝纪、资治通鉴卷48并系永元四年。
+activePlaces:
+  - luoyang
+  - mobei
+  - wuwei
 title: 大将军，燕然勒功，旋即赐死
 tags:
   - 东汉

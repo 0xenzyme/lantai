@@ -11,10 +11,13 @@ categories:
 primary: chancellor
 birth: 1408
 birthAccuracy: approx
-birthNote: 《明史》本传不载生年，只记成化二年（1466）冬卒，年五十九；1408 按本库虚岁口径逆推，作约年。
+birthNote: 《明史》本传不载生年，只记成化二年（1466）冬卒，年五十九；1408 按本库虚岁口径逆推，作约年。籍里邓州，明属南阳府，今河南邓州。
+birthPlaceId: wancheng
 death: 1466
 deathAccuracy: exact
 deathNote: 《明史》本传：成化二年三月遭父丧，诏起复，遂视事，其年冬卒，年五十九，赠太师，谥文达。
+activePlaces:
+  - beijing
 title: 天顺朝的内阁之望
 tags:
   - 明

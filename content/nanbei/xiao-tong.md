@@ -47,13 +47,14 @@ works:
 experiences:
   - id: xiao-tong-wenxuan
     label: 编《文选》
-    event: wenxuan
     yearAccuracy: unknown
+    event: wenxuan
     note: 引纳刘孝绰、刘勰等学士商榷篇籍，在东宫成书。
     sources:
       - work: 梁书
         part: 昭明太子传
         kind: classic
+    personalActivity: true
   - id: xiao-tong-dingchu
     label: 白渐中病薨
     year: 531

@@ -14,6 +14,10 @@ birthAccuracy: approx
 birthNote: 旧唐书本传与新唐书皆称年五十七。资治通鉴系元和九年冬十月丙午，年条标公元八一四年。原典未书生年。旧唐书李德裕传称吉甫年五十一出镇淮南、五十四复相，与年五十七同于虚岁计龄，上推得758。
 death: 814
 deathAccuracy: exact
+activePlaces:
+  - changan
+  - yangzhou
+  - ningbo
 title: 赵国公，两度为相，始谋取淮西
 tags:
   - 唐

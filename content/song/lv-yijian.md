@@ -11,8 +11,12 @@ categories:
 primary: chancellor
 birth: 979
 birthAccuracy: exact
+birthPlaceId: shouchun
 death: 1044
 deathAccuracy: exact
+activePlaces:
+  - kaifeng
+  - weizhou
 title: 仁宗朝三度当国二十载文靖许国公
 tags:
   - 宋

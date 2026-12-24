@@ -89,11 +89,13 @@
     {
       "id": "yue-fei",
       "order": 1,
+      "featured": true,
       "role": "率军在郾城迎击金军，后入为枢密副使"
     },
     {
       "id": "han-shizhong",
       "order": 2,
+      "featured": true,
       "role": "在黄天荡以舟师阻金军北还"
     },
     {
@@ -118,6 +120,31 @@
       "source": "yue-fei",
       "target": "zhang-jun-1086",
       "type": "rival"
+    },
+    {
+      "source": "han-shizhong",
+      "target": "yue-fei",
+      "type": "peer"
+    },
+    {
+      "source": "liu-qi-1098",
+      "target": "yue-fei",
+      "type": "peer"
+    },
+    {
+      "source": "han-shizhong",
+      "target": "zhang-jun-1086",
+      "type": "peer"
+    },
+    {
+      "source": "liu-guangshi",
+      "target": "zhang-jun-1086",
+      "type": "peer"
+    },
+    {
+      "source": "liu-qi-1098",
+      "target": "zhang-jun-1086",
+      "type": "rival"
     }
   ],
   "events": [
@@ -137,6 +164,33 @@
     "events"
   ],
   "defaultView": "overview",
+  "path": [
+    {
+      "label": "黄天荡之战：韩世忠以舟师阻金军北还",
+      "event": "huangtiandang-zhizhan",
+      "view": "events"
+    },
+    {
+      "label": "郾城之战：岳飞迎击金军",
+      "event": "yancheng-zhizhan",
+      "view": "events"
+    },
+    {
+      "label": "绍兴收兵权：三将入朝，宣抚司撤销",
+      "event": "shaoxing-shoubing",
+      "view": "events"
+    },
+    {
+      "label": "岳飞遇害：韩世忠相救，张俊助成其狱",
+      "event": "yuefei-yunsi",
+      "view": "events"
+    },
+    {
+      "label": "张俊与刘锜：「张、韩、刘、岳」里的刘是谁",
+      "person": "liu-qi-1098",
+      "view": "relations"
+    }
+  ],
   "sources": [
     {
       "work": "宋史",
@@ -579,12 +633,74 @@
   ],
   "resolvedRelations": [
     {
+      "source": "han-shizhong",
+      "target": "yue-fei",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "抗金双璧，同遭抑勒"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
       "source": "yue-fei",
       "target": "zhang-jun-1086",
       "type": "rival",
       "directed": false,
       "notes": [
         "飞冤狱，世忠救之而俊独助桧成其事"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "liu-qi-1098",
+      "target": "yue-fei",
+      "type": "peer",
+      "directed": false,
+      "since": 1140,
+      "notes": [
+        "南宋中兴名将，顺昌坚城阻遏于前，岳飞应援策应于颍昌郾城",
+        "顺昌告急，岳飞遣部将应援并出师中原策应"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "han-shizhong",
+      "target": "zhang-jun-1086",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "苗刘之变借军与俱，世称张韩刘岳"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "liu-guangshi",
+      "target": "zhang-jun-1086",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "同赴平江勤王，俊释旧憾共破苗刘"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "liu-qi-1098",
+      "target": "zhang-jun-1086",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "柘皋会战破金，濠寿役有隙有濠梁之劫"
       ],
       "topicIds": [
         "song"

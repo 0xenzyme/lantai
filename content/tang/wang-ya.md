@@ -10,8 +10,11 @@ categories:
   - chancellor
 primary: chancellor
 birthAccuracy: unknown
+birthPlaceId: taiyuan
 death: 835
 deathAccuracy: exact
+activePlaces:
+  - changan
 title: 文宗宰相，甘露之变
 sources:
   - work: 新唐书

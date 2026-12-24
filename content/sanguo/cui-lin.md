@@ -14,6 +14,9 @@ birthAccuracy: unknown
 death: 244
 deathAccuracy: exact
 deathNote: 本传记正始五年（244年）薨，不书月日。齐王纪在正始五年十二月书司空崔林薨，不书日；正始元年标240年，六年春二月才换年。通鉴在正始五年下书冬十二月安阳孝侯崔林卒，年题为公元二四四年。三书同年，无另一卒年。十二月留在正始五年。
+activePlaces:
+  - beijing
+  - luoyang
 title: 魏司空，政尚清简
 tags:
   - 三国

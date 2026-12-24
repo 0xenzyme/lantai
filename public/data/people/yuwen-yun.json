@@ -20,6 +20,10 @@
     "bei"
   ],
   "gender": "male",
+  "activePlaces": [
+    "changan",
+    "luoyang"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -101,7 +105,8 @@
           "part": "宣帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "yuwen-yun-chanwei",
@@ -116,7 +121,8 @@
           "part": "宣帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "yuwen-yun-beng",
@@ -140,5 +146,15 @@
       "part": "宣帝纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang",
+        "occurrence": 1
+      }
+    ]
+  }
 }

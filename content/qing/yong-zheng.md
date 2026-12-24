@@ -36,6 +36,7 @@ experiences:
       - work: 清史稿
         part: 卷9·世宗本纪
         kind: classic
+    personalActivity: true
   - id: tanding-ruimu
     label: 推行摊丁入亩
     yearAccuracy: unknown
@@ -66,6 +67,7 @@ experiences:
       - work: 清史稿
         part: 卷292·高其倬传
         kind: classic
+    personalActivity: true
   - id: junjichu-sheli
     label: 设军机房后称军机处
     yearAccuracy: unknown

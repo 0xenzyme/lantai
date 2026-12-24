@@ -11,8 +11,11 @@ categories:
 primary: chancellor
 birthAccuracy: unknown
 birthNote: 生年正史不载。旧唐书本传云「卒于贬所」、新唐书本传云「果贬死」，均不著卒年与享年；原稿以元和七年（812）卒、年四十九倒推生年764，通鉴与两《唐书》皆无此说，故不取精确生年
+birthPlaceId: changan
 deathAccuracy: unknown
 deathNote: 《旧唐书》记卒于贬所，未系卒年。
+activePlaces:
+  - changan
 title: 永贞朝宰相，二王八司马之一，贬死崖州
 tags:
   - 唐

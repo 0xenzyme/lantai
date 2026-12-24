@@ -11,8 +11,11 @@ categories:
   - consort
 birthAccuracy: unknown
 birthNote: 《汉书》记其以良家子入掖庭，未载生年。
+birthPlaceId: jiangling
 deathAccuracy: unknown
 deathNote: 《汉书·匈奴传下》载其再嫁及子女，未载卒年。
+activePlaces:
+  - changan
 title: 出塞与呼韩邪单于和亲的宁胡阏氏
 tags:
   - 汉匈和亲

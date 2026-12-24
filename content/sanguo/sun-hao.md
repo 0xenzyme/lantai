@@ -16,6 +16,10 @@ birthNote: 本传不载生年。元兴元年迎立，时年二十三，本传于
 death: 283
 deathAccuracy: disputed
 deathNote: 本传记五年皓死于洛阳。吴录记皓以四年十二月死，时年四十二，葬河南县界。资治通鉴太康四年标西元二八三年并书归命侯孙皓卒，太康五年标西元二八四年。三说不同，年份取通鉴所系二八三年，不把吴录的十二月改到下一年。
+activePlaces:
+  - nanjing
+  - wuchang
+  - luoyang
 title: 吴末帝，天纪四年降晋，封归命侯
 tags:
   - 三国

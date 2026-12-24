@@ -17,6 +17,9 @@
     "zhao"
   ],
   "gender": "male",
+  "activePlaces": [
+    "handan"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -192,6 +195,11 @@
           {
             "text": "平原君",
             "personId": "zhao-sheng"
+          },
+          {
+            "text": "邯郸",
+            "kind": "place",
+            "id": "handan"
           }
         ]
       }
@@ -250,6 +258,12 @@
         "text": "邯郸之围",
         "kind": "event",
         "id": "wei-ba-handan"
+      },
+      {
+        "text": "邯郸",
+        "kind": "place",
+        "id": "handan",
+        "occurrence": 1
       }
     ]
   }

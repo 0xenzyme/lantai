@@ -11,65 +11,132 @@ tags:
   - 顾命
   - 权臣
 featuredOrder: 75
+memberGroups:
+  - id: dianfan
+    name: 古典范式
+    basis: 伊尹佐汤建商，放太甲于桐宫摄政，待其悔过复归政；周公旦辅佐幼主成王摄政东征，制礼作乐后还政。后世评议辅政大臣，动辄以伊、周为标尺。
+    sources:
+      - work: 史记
+        part: 卷三《殷本纪》、卷三十三《鲁周公世家》
+        kind: classic
+  - id: feili-yidai
+    name: 行废立或终至易代
+    basis: 霍光受武帝遗诏辅八岁昭帝，后废昌邑王、迎立宣帝；王莽以大司马辅政，居摄践祚，终代汉建新；司马懿受魏明帝遗诏辅幼主曹芳，在高平陵之变夺权；北周宇文护专断朝政十余年，三立三弑，终为武帝所诛。
+    sources:
+      - work: 汉书
+        part: 卷六十八《霍光金日磾传》、卷九十九《王莽传》
+        kind: classic
+      - work: 晋书
+        part: 卷一《宣帝纪》
+        kind: classic
+      - work: 周书
+        part: 卷十一《晋荡公护传》
+        kind: classic
+  - id: jinchu-tiaohuo
+    name: 尽瘁与调和
+    basis: 诸葛亮白帝城受遗诏辅刘禅，北伐躬亲至卒；王导、谢安在东晋幼主频立与强敌压境之间维系朝局；长孙无忌受太宗遗诏辅高宗，力谏立武后；元末脱脱行至正新政，明初杨士奇与万历初张居正以宰辅撑持大政。
+    sources:
+      - work: 三国志
+        part: 卷三十五《诸葛亮传》
+        kind: classic
+      - work: 晋书
+        part: 卷六十五《王导传》、卷七十九《谢安传》
+        kind: classic
+      - work: 旧唐书
+        part: 卷六十五《长孙无忌传》
+        kind: classic
+      - work: 元史
+        part: 卷一百三十八《脱脱传》
+        kind: classic
+      - work: 明史
+        part: 卷一百四十八《杨士奇传》、卷二百一十三《张居正传》
+        kind: classic
+  - id: qingdai
+    name: 清代：摄政、辅政与议政王
+    basis: 多尔衮拥立世祖福临，称叔父摄政王；顺治十八年索尼、苏克萨哈、遏必隆、鳌拜同受顾命为四辅政，鳌拜专擅朝政，康熙八年被禁锢；晚清恭亲王奕䜣在辛酉政变后任议政王领军机，辅佐同治中兴。
+    sources:
+      - work: 清史稿
+        part: 卷二百一十八《多尔衮传》、卷二百二十一《奕䜣传》、卷二百四十九《索尼传》《苏克萨哈传》《遏必隆传》《鳌拜传》
+        kind: classic
 members:
   - id: yi-yin
     order: 1
+    groupId: dianfan
     role: 佐汤建商，放太甲于桐宫摄政，待其悔过复归政
   - id: zhou-gong-dan
     order: 2
+    groupId: dianfan
     role: 辅佐幼主成王摄政东征，制礼作乐后还政
   - id: huo-guang
     order: 3
+    groupId: feili-yidai
     featured: true
     role: 受武帝遗诏辅八岁昭帝，后废昌邑王、迎立宣帝
   - id: wang-mang
     order: 4
+    groupId: feili-yidai
     role: 汉平帝时以大司马辅政，居摄践祚，终代汉建新
-  - id: zhuge-liang
+  - id: sima-yi
     order: 5
+    groupId: feili-yidai
+    role: 受魏明帝遗诏辅幼主曹芳，高平陵之变夺权
+  - id: yuwen-hu
+    order: 6
+    groupId: feili-yidai
+    role: 北周晋公，专断朝政十余年，三立三弑，终为武帝所诛
+  - id: zhuge-liang
+    order: 7
+    groupId: jinchu-tiaohuo
     featured: true
     role: 白帝城受遗诏辅刘禅，北伐躬亲至卒
-  - id: sima-yi
-    order: 6
-    role: 受魏明帝遗诏辅幼主曹芳，高平陵之变夺权
   - id: wang-dao
-    order: 7
+    order: 8
+    groupId: jinchu-tiaohuo
     role: 历仕东晋元、明、成三帝，受遗诏辅政，维系江左大局
   - id: xie-an
-    order: 8
-    role: 孝武帝冲龄时录尚书事辅政，坐镇指挥淝水之战
-  - id: yuwen-hu
     order: 9
-    role: 北周晋公，专断朝政十余年，三立三弑，终为武帝所诛
+    groupId: jinchu-tiaohuo
+    role: 孝武帝冲龄时录尚书事辅政，坐镇指挥淝水之战
   - id: zhangsun-wu-ji
     order: 10
+    groupId: jinchu-tiaohuo
     role: 受太宗遗诏辅高宗，力谏立武后，后遭诬贬死黔州
   - id: tuo-tuo
     order: 11
+    groupId: jinchu-tiaohuo
     role: 元顺帝朝两度入相辅政，行至正新政、修宋辽金三史
   - id: yang-shiqi
     order: 12
+    groupId: jinchu-tiaohuo
     role: 历仕五朝，“三杨”之首，英宗冲龄时与太皇太后共维朝政
   - id: zhang-juzheng
     order: 13
+    groupId: jinchu-tiaohuo
+    featured: true
     role: 代高拱为首辅，以师相辅冲龄万历帝，行考成法
   - id: duo-er-gun
     order: 14
+    groupId: qingdai
     role: 拥立世祖福临，与济尔哈朗共辅政，称叔父摄政王
   - id: suo-ni
     order: 15
+    groupId: qingdai
     role: 顺治十八年受顾命为四辅政之首，康熙六年请帝亲政
   - id: su-ke-sa-ha
     order: 16
+    groupId: qingdai
     role: 康熙初四辅政之一，与鳌拜争权，遭构陷处死
   - id: e-bi-long
     order: 17
+    groupId: qingdai
     role: 康熙初四辅政之一，依违鳌拜间，后夺爵复爵
   - id: ao-bai
     order: 18
+    groupId: qingdai
     role: 顺治十八年受顾命为四辅政之一，专擅朝政，康熙八年被禁锢
   - id: yi-xin
     order: 19
+    groupId: qingdai
     role: 咸丰末留京议和，辛酉政变后任议政王领军机，辅同治中兴
 relatedPeople:
   - id: liu-fuling
@@ -107,6 +174,42 @@ relations:
     type: ruler-subject
   - source: ao-bai
     target: kang-xi
+    type: rival
+  - source: liu-fuling
+    target: liu-xun
+    type: kin
+  - source: liu-fuling
+    target: huo-guang
+    type: ruler-subject
+  - source: liu-xun
+    target: huo-guang
+    type: ruler-subject
+  - source: liu-shan
+    target: zhuge-liang
+    type: ruler-subject
+  - source: cao-fang
+    target: sima-yi
+    type: ruler-subject
+  - source: zhu-yijun
+    target: zhang-juzheng
+    type: ruler-subject
+  - source: fu-lin
+    target: e-bi-long
+    type: ruler-subject
+  - source: kang-xi
+    target: e-bi-long
+    type: ruler-subject
+  - source: fu-lin
+    target: ao-bai
+    type: ruler-subject
+  - source: ao-bai
+    target: e-bi-long
+    type: peer
+  - source: sima-yi
+    target: zhuge-liang
+    type: rival
+  - source: ao-bai
+    target: su-ke-sa-ha
     type: rival
 events:
   - wudi-tuogu
@@ -150,6 +253,12 @@ path:
   - label: 山海关之战：多尔衮入关
     event: shanhaiguan-zhizhan
     view: events
+  - label: 四辅政：鳌拜与苏克萨哈、遏必隆
+    person: ao-bai
+    view: relations
+  - label: 受遗诏的君主们：昭帝、后主与魏少帝
+    person: cao-fang
+    view: relations
 comparisons:
   - topic: 辅政之权归谁：一人独辅还是数臣同受顾命
     kind: variant

@@ -12,6 +12,8 @@ primary: chancellor
 birthAccuracy: unknown
 death: 775
 deathAccuracy: exact
+activePlaces:
+  - changan
 title: 上元二年拜相，大历十年薨，年九十余
 tags:
   - 唐

@@ -14,6 +14,8 @@ birthAccuracy: unknown
 death: -500
 deathAccuracy: exact
 deathNote: 《史记·齐太公世家》齐景公四十八年条明记“是岁，晏婴卒”；《十二诸侯年表》将齐景公四十八年系于前500年。
+activePlaces:
+  - linzi
 title: 齐相，晏子
 sources:
   - work: 史記

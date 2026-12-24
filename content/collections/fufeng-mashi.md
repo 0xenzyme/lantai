@@ -2,6 +2,8 @@
 id: fufeng-mashi
 status: published
 name: 扶风马氏
+aliases:
+  - 扶风茂陵马氏
 category: era
 listType: curated
 listBasis: 马援、马融、马腾、马超的本传都写扶风茂陵或右扶风茂陵。明德马皇后本传写马援小女。马融本传写马援兄马余之孙，不是马援的子孙。马腾本传只写马援之后，没有写隔几代。马超本传写马腾之子。同县的万修、耿弇、公孙述不姓马，不收。马武是南阳湖阳人，不收。
@@ -38,6 +40,7 @@ members:
   - id: ma-yuan
     order: 1
     groupId: yuan-line
+    featured: true
     role: 扶风茂陵人；武帝时自邯郸徙茂陵
   - id: ma-hou-mingde
     order: 2
@@ -46,6 +49,7 @@ members:
   - id: ma-rong
     order: 3
     groupId: rong-line
+    featured: true
     role: 扶风茂陵人；马援兄马余之孙，父马严
   - id: ma-teng
     order: 4
@@ -54,7 +58,17 @@ members:
   - id: ma-chao
     order: 5
     groupId: teng-line
+    featured: true
     role: 右扶风茂陵人；马腾之子
+relatedPeople:
+  - id: liu-zhuang
+    role: 姻亲：汉明帝，明德马皇后之夫
+  - id: yin-lihua
+    role: 姻亲：汉明帝之母，马皇后为太子妃时奉承阴后
+  - id: liu-da
+    role: 姻亲：汉章帝，马皇后无子，奉诏抚养为子
+  - id: dou-zhangde
+    role: 姻亲：汉章帝皇后，入宫时见于长乐宫
 relations:
   - source: ma-yuan
     target: ma-hou-mingde
@@ -68,6 +82,30 @@ relations:
   - source: ma-teng
     target: ma-chao
     type: kin
+  - source: liu-zhuang
+    target: ma-hou-mingde
+    type: kin
+  - source: liu-da
+    target: ma-hou-mingde
+    type: kin
+  - source: liu-zhuang
+    target: yin-lihua
+    type: kin
+  - source: liu-da
+    target: liu-zhuang
+    type: kin
+  - source: dou-zhangde
+    target: liu-da
+    type: kin
+  - source: ma-hou-mingde
+    target: yin-lihua
+    type: kin
+  - source: dou-zhangde
+    target: ma-hou-mingde
+    type: kin
+  - source: dou-zhangde
+    target: ma-hou-mingde
+    type: peer
 events:
   - mayuan-jiaozhi
   - tongguan-zhizhan
@@ -82,9 +120,22 @@ views:
   - events
   - works
 defaultView: overview
+path:
+  - label: 马援南征交趾：老将军如何请行
+    event: mayuan-jiaozhi
+    view: events
+  - label: 潼关之战：马超为何起兵
+    event: tongguan-zhizhan
+    view: events
+  - label: 同出一县的三支：马援、马皇后与马融
+    person: ma-rong
+    view: relations
 sources:
   - work: 后汉书
     part: 马援列传；皇后纪·明德马皇后；马融列传；卷七十二·董卓传
+    kind: classic
+  - work: 后汉书
+    part: 皇后纪·章德窦皇后
     kind: classic
   - work: 三国志
     part: 蜀书·关张马黄赵传

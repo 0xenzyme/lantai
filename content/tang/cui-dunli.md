@@ -10,8 +10,13 @@ categories:
   - official
 primary: official
 birthAccuracy: unknown
+birthPlaceId: xianyang
 death: 656
 deathAccuracy: exact
+activePlaces:
+  - beijing
+  - lingwu
+  - changan
 title: 唐初宰相，持节抚回纥
 tags:
   - 唐

@@ -16,6 +16,10 @@ birthNote: 本传不载生年。旧唐书谓显庆二年贬爱州刺史，明年
 death: 658
 deathAccuracy: exact
 deathNote: 旧唐书本传云贬爱州刺史之明年卒官，年六十三。资治通鉴显庆三年（戊午，公元658年）书是岁爱州刺史褚遂良卒。新唐书作贬爱州后岁余卒，年同。
+activePlaces:
+  - changan
+  - changsha
+  - guilin
 title: 中书令，谏立武后，显庆三年卒于爱州
 tags:
   - 唐

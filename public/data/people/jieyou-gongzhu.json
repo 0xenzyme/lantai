@@ -22,6 +22,10 @@
     "han"
   ],
   "gender": "female",
+  "activePlaces": [
+    "wusun",
+    "changan"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -120,7 +124,16 @@
           "part": "卷096下·西域传下",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "乌孙",
+            "kind": "place",
+            "id": "wusun"
+          }
+        ]
+      }
     },
     {
       "id": "gui-han",
@@ -134,7 +147,17 @@
           "part": "卷096下·西域传下",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "乌孙",
+            "kind": "place",
+            "id": "wusun"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -159,8 +182,7 @@
       {
         "text": "乌孙",
         "kind": "place",
-        "id": "wusun",
-        "occurrence": 3
+        "id": "wusun"
       }
     ]
   }

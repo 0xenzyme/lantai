@@ -26,6 +26,10 @@
         "personId": "xie-daoyun"
       },
       {
+        "text": "晋安帝",
+        "personId": "sima-dezong"
+      },
+      {
         "text": "王昙首",
         "personId": "wang-tanshou"
       },
@@ -152,6 +156,10 @@
       {
         "text": "王献之",
         "personId": "wang-xianzhi"
+      },
+      {
+        "text": "晋安帝",
+        "personId": "sima-dezong"
       }
     ],
     "member:wang-sengqian": [
@@ -177,11 +185,25 @@
         "text": "王凝之",
         "personId": "wang-ningzhi"
       }
+    ],
+    "member:sima-dezong": [
+      {
+        "text": "晋安帝",
+        "personId": "sima-dezong"
+      },
+      {
+        "text": "王神爱",
+        "personId": "wang-shenai"
+      }
     ]
   },
   "id": "langya-wangshi",
   "status": "published",
   "name": "琅琊王氏",
+  "aliases": [
+    "琅邪王氏",
+    "临沂王氏"
+  ],
   "category": "era",
   "listType": "curated",
   "listBasis": "依《晋书》《宋书》《南齐书》《梁书》《魏书》选取琅琊临沂王氏十五人，从西晋清谈、江左建国、王羲之父子书法与帝室婚姻，读到南朝宋齐梁的门第清望、礼乐目录、永明文坛与北奔魏室的王肃。",
@@ -191,6 +213,30 @@
   ],
   "featuredOrder": 58,
   "memberGroups": [
+    {
+      "id": "rong-yan",
+      "name": "王戎与王衍",
+      "basis": "王戎本传称琅邪临沂人，祖雄、父浑；王衍是平北将军王乂之子。王戎传称「族弟敦有高名」，王衍传称以「族弟敦」为青州，而王敦是王导的从父兄，两传把王戎、王衍与王导、王敦写成同族。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷四十三·王戎传、王衍传；卷九十八·王敦传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "lan-zhi-sun",
+      "name": "王导与从父兄王敦",
+      "basis": "王导本传称光禄大夫王览之孙，父裁；王敦本传称司徒王导之从父兄，父基。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷六十五·王导传；卷九十八·王敦传",
+          "kind": "classic"
+        }
+      ]
+    },
     {
       "id": "xizhi-fuzi",
       "name": "王羲之的儿孙",
@@ -202,33 +248,83 @@
           "kind": "classic"
         }
       ]
+    },
+    {
+      "id": "hong-tanshou",
+      "name": "王昙首与子孙",
+      "basis": "王昙首是太保王弘的少弟，王弘曾祖王导。王僧虔是昙首之子；王俭是昙首之孙，父亲僧绰遇害后由叔父僧虔抚养。",
+      "sources": [
+        {
+          "work": "宋书",
+          "part": "卷四十二·王弘传；卷六十三·王昙首传",
+          "kind": "classic"
+        },
+        {
+          "work": "南齐书",
+          "part": "卷二十三·王俭传；卷三十三·王僧虔传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "xuan-sun",
+      "name": "王珣的玄孙王融、王筠",
+      "basis": "王融本传称祖僧达，僧达是王弘的少子；王筠本传称祖僧虔、父楫。《新唐书·宰相世系表》列弘、昙首为王珣之子，王融与王筠都是王珣的玄孙。",
+      "sources": [
+        {
+          "work": "南齐书",
+          "part": "卷四十七·王融传",
+          "kind": "classic"
+        },
+        {
+          "work": "梁书",
+          "part": "卷三十三·王筠传",
+          "kind": "classic"
+        },
+        {
+          "work": "宋书",
+          "part": "卷七十五·王僧达传",
+          "kind": "classic"
+        },
+        {
+          "work": "新唐书",
+          "part": "卷七十二中·宰相世系表·琅邪王氏",
+          "kind": "classic"
+        }
+      ]
     }
   ],
   "members": [
     {
       "id": "wang-rong",
       "order": 1,
+      "groupId": "rong-yan",
       "role": "曾与嵇康、阮籍同游竹林，过黄公酒垆时追念二人"
     },
     {
       "id": "wang-yan",
       "order": 2,
+      "groupId": "rong-yan",
       "role": "以谈老庄闻名，乱中为王澄、王敦谋取州镇"
     },
     {
       "id": "wang-dao",
       "order": 3,
+      "groupId": "lan-zhi-sun",
+      "featured": true,
       "role": "为司马睿延请江东名士，王敦起兵后率子弟待罪"
     },
     {
       "id": "wang-dun",
       "order": 4,
+      "groupId": "lan-zhi-sun",
       "role": "与王导同辅司马睿，后来从武昌举兵"
     },
     {
       "id": "wang-xizhi",
       "order": 5,
       "groupId": "xizhi-fuzi",
+      "featured": true,
       "role": "与友人在会稽山阴兰亭修禊，亲自为诗集作序"
     },
     {
@@ -252,22 +348,26 @@
     {
       "id": "wang-tanshou",
       "order": 9,
+      "groupId": "hong-tanshou",
       "role": "琅邪临沂人，王弘少弟，兄弟分财唯取图书，刘宋初辅佐文帝"
     },
     {
       "id": "wang-sengqian",
       "order": 10,
+      "groupId": "hong-tanshou",
       "role": "王昙首少子，工隶书，齐初官至司空，以宽惠善书闻名"
     },
     {
       "id": "wang-jian-nanchang",
       "order": 11,
+      "groupId": "hong-tanshou",
+      "featured": true,
       "role": "仿《七略》撰成《七志》四十卷，又撰定《元徽四部书目》"
     },
     {
       "id": "wang-yan-nanqi",
       "order": 12,
-      "role": "琅邪临沂人，王弘之孙，南齐初佐明帝辅政，官至尚书令"
+      "role": "琅邪临沂人，祖王弘之、父王普曜，南齐初佐明帝辅政，官至尚书令"
     },
     {
       "id": "wang-su-gongyi",
@@ -277,11 +377,13 @@
     {
       "id": "wang-rong-yuanchang",
       "order": 14,
+      "groupId": "xuan-sun",
       "role": "琅邪临沂人，王僧达之孙，竟陵八友之一，永明体代表诗人"
     },
     {
       "id": "wang-jun-yun",
       "order": 15,
+      "groupId": "xuan-sun",
       "role": "王僧虔之孙，南梁文士，与从兄王泰并称，以「一官一集」著称"
     }
   ],
@@ -289,6 +391,10 @@
     {
       "id": "xie-daoyun",
       "role": "姻亲：王凝之之妻"
+    },
+    {
+      "id": "sima-dezong",
+      "role": "姻亲：晋安帝，王神爱为太子妃，安帝即位后立为皇后"
     }
   ],
   "relations": [
@@ -336,6 +442,26 @@
       "source": "wang-ningzhi",
       "target": "xie-daoyun",
       "type": "kin"
+    },
+    {
+      "source": "sima-dezong",
+      "target": "wang-shenai",
+      "type": "kin"
+    },
+    {
+      "source": "wang-dao",
+      "target": "wang-yan",
+      "type": "kin"
+    },
+    {
+      "source": "wang-xianzhi",
+      "target": "xie-daoyun",
+      "type": "kin"
+    },
+    {
+      "source": "wang-sengqian",
+      "target": "wang-tanshou",
+      "type": "kin"
     }
   ],
   "events": [
@@ -356,7 +482,29 @@
     "works"
   ],
   "defaultView": "overview",
+  "path": [
+    {
+      "label": "王羲之兰亭修禊：为何为诗集作序",
+      "event": "wangxizhi-lanting",
+      "view": "events"
+    },
+    {
+      "label": "王敦之乱：王导为何率子弟待罪",
+      "event": "wangdun-zhiluan",
+      "view": "events"
+    },
+    {
+      "label": "姻亲与翁侄：谢道韫嫁入王氏",
+      "person": "xie-daoyun",
+      "view": "relations"
+    }
+  ],
   "sources": [
+    {
+      "work": "新唐书",
+      "part": "卷七十二中·宰相世系表·琅邪王氏",
+      "kind": "classic"
+    },
     {
       "work": "晋书",
       "part": "卷四十三·王戎、王衍传；卷六十五·王导传；卷九十八·王敦传",
@@ -375,6 +523,11 @@
     {
       "work": "宋书",
       "part": "卷六十三·王昙首传",
+      "kind": "classic"
+    },
+    {
+      "work": "宋书",
+      "part": "卷四十二·王弘传；卷七十五·王僧达传",
       "kind": "classic"
     },
     {
@@ -475,6 +628,9 @@
         "jin"
       ],
       "gender": "male",
+      "activePlaces": [
+        "luoyang"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -490,6 +646,15 @@
           "personId": "shi-le"
         }
       ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      },
       "aliases": [
         "王衍"
       ]
@@ -696,6 +861,9 @@
         "jin"
       ],
       "gender": "male",
+      "activePlaces": [
+        "shaoxing"
+      ],
       "lane": ""
     },
     {
@@ -722,6 +890,9 @@
         "jin"
       ],
       "gender": "male",
+      "activePlaces": [
+        "nanjing"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -756,6 +927,9 @@
         "jin"
       ],
       "gender": "female",
+      "activePlaces": [
+        "nanjing"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -784,6 +958,10 @@
         "nan"
       ],
       "gender": "male",
+      "activePlaces": [
+        "jiangling",
+        "nanjing"
+      ],
       "lane": ""
     },
     {
@@ -805,6 +983,11 @@
         "nan"
       ],
       "gender": "male",
+      "activePlaces": [
+        "nanjing",
+        "suzhou",
+        "changsha"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -837,6 +1020,9 @@
         "nan"
       ],
       "gender": "male",
+      "activePlaces": [
+        "nanjing"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -872,6 +1058,10 @@
         "nan"
       ],
       "gender": "male",
+      "activePlaces": [
+        "nanjing",
+        "jiangxia"
+      ],
       "lane": ""
     },
     {
@@ -931,6 +1121,9 @@
         "nan"
       ],
       "gender": "male",
+      "activePlaces": [
+        "nanjing"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -967,6 +1160,9 @@
         "nan"
       ],
       "gender": "male",
+      "activePlaces": [
+        "nanjing"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -1049,6 +1245,78 @@
           }
         ]
       }
+    },
+    {
+      "id": "sima-dezong",
+      "name": "司马德宗",
+      "display": "晋安帝",
+      "birth": 382,
+      "birthAccuracy": "exact",
+      "death": 419,
+      "deathAccuracy": "exact",
+      "title": "东晋安帝，桓玄废而刘裕迎还",
+      "bio": "司马德宗是孝武帝长子，太元十二年八月被立为皇太子；孝武帝庚申日去世，次日德宗即位，癸亥司马道子受命为太傅摄政。安帝自少至长口不能言，史书还记他不能辨寒暑、举止不能自主；《资治通鉴》补记其母弟司马德文常侍左右，照料饮食起居，才使日常生活适宜。隆安元年，安帝加元服、改元，太傅司马道子稽首归政；但成年礼并未使安帝亲掌朝政。安帝继位后，帝位和辅政安排很快确立，实际运转却长期依赖近亲与辅臣。\n\n隆安年间，朝廷先后面对孙恩之乱与桓玄之变。隆安四年，刘裕破孙恩于南山；元兴元年，朝廷以司马元显为征讨大都督，并命刘牢之为前锋。安帝在西池为元显戎服饯行后，刘牢之叛降桓玄，元显所率王师败于新亭，元显等遇害。桓玄入京总揽朝政，将司马道子迁往安城。元显曾获皇帝饯行，却无法阻止朝廷兵权转入桓玄手中；此后帝位几度随战局漂泊，朝廷内部的权力冲突也和对外用兵交织。\n\n元兴二年，桓玄自号相国、楚王，十一月迁安帝于永安宫，十二月篡位后降安帝为平固王，帝蒙尘于寻阳。次年，刘裕、刘毅、何无忌等举义兵，桓玄败亡，安帝在江陵复位。桓玄故将桓振陷江陵，安帝再被挟于贼营。桓振跃马奋戈至阶下，怒问桓家何负国家而遭屠灭；安帝下床答：“此岂我兄弟意邪！”桓振随即下马致拜。司马德文与安帝同居寻阳，后来随至江陵，这段问答呈现兄弟面对桓氏余党的处境。义熙元年正月，刘道规击退桓谦；二月，留台备法驾迎帝于江陵；三月，桓振复袭江陵，刘怀肃讨斩桓振，安帝至建康。桓玄败亡使帝复位，却没有使权力回到皇帝手中。反桓者以奉迎安帝恢复晋廷，军队与诏令仍掌握在刘裕及其诸将手里。\n\n义熙元年安帝回到建康后，授刘裕侍中、车骑将军、都督中外诸军事；后来又命刘裕领扬州刺史、录尚书事，并进位相国、封宋公。安帝的朝廷虽重新运作，军政要务却日渐由刘裕掌握。义熙十四年，刘裕将行禅代，密使王韶之在东堂缢杀安帝，司马德文继位。《晋书》称安帝自少至长口不能言，凡所动止皆非己出；他的结局不只是个人遭遇，也标示东晋复位后的皇权仍受制于掌兵权臣。",
+      "tags": [
+        "东晋"
+      ],
+      "categories": [
+        "monarch"
+      ],
+      "primary": "monarch",
+      "polity": [
+        "jin"
+      ],
+      "gender": "male",
+      "activePlaces": [
+        "nanjing"
+      ],
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "司马德文",
+          "personId": "sima-dewen"
+        },
+        {
+          "text": "桓玄",
+          "personId": "huan-xuan"
+        },
+        {
+          "text": "刘裕",
+          "personId": "liu-yu"
+        },
+        {
+          "text": "刘毅",
+          "personId": "liu-yi"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "孙恩之乱",
+            "kind": "event",
+            "id": "sunen-luxun-qiyi"
+          },
+          {
+            "text": "江陵",
+            "kind": "place",
+            "id": "jiangling"
+          },
+          {
+            "text": "建康",
+            "kind": "place",
+            "id": "nanjing"
+          },
+          {
+            "text": "东晋",
+            "kind": "era",
+            "id": "eastern-jin"
+          }
+        ]
+      },
+      "aliases": [
+        "司马德宗",
+        "晋安帝"
+      ]
     }
   ],
   "resolvedRelations": [
@@ -1059,6 +1327,18 @@
       "directed": false,
       "notes": [
         "从兄弟，敦乱导稳"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "sima-dezong",
+      "target": "wang-shenai",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "王献之女。安帝皇后，义熙八年崩"
       ],
       "topicIds": [
         "liangjin"
@@ -1077,12 +1357,36 @@
       ]
     },
     {
+      "source": "wang-dao",
+      "target": "wang-yan",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "从兄弟，衍谈导政"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
       "source": "wang-xianzhi",
       "target": "wang-xizhi",
       "type": "kin",
       "directed": false,
       "notes": [
         "父子，羲之见献之幼年执笔甚坚，称其将有大名"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "wang-xianzhi",
+      "target": "xie-daoyun",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "叔嫂，道韫曾隔青绫步障替献之与客辩论"
       ],
       "topicIds": [
         "liangjin"
@@ -1158,6 +1462,18 @@
       ],
       "topicIds": [
         "liangjin"
+      ]
+    },
+    {
+      "source": "wang-sengqian",
+      "target": "wang-tanshou",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "僧虔为昙首少子"
+      ],
+      "topicIds": [
+        "nanbei"
       ]
     }
   ],

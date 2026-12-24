@@ -89,6 +89,30 @@
       "topicIds": [
         "ming"
       ]
+    },
+    {
+      "source": "wei-dazhong",
+      "target": "wei-guangwei",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "孟冬时享魏广微后至，大中抗疏劾之；广微与忠贤合（明史卷244·魏大中传：「广微偃蹇后至，大中遂抗疏劾之」）"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "wei-guangwei",
+      "target": "zhao-nanxing",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "魏广微入阁后三至南星门皆拒勿见，叹曰见泉无子；广微恨刺骨，与忠贤比而龁南星（明史卷243·赵南星传：「廣微入內閣，嘗三至南星門，拒勿見」）"
+      ],
+      "topicIds": [
+        "ming"
+      ]
     }
   ],
   "events": [],
@@ -204,8 +228,16 @@
       "personId": "gu-bingqian"
     },
     {
+      "text": "赵南星",
+      "personId": "zhao-nanxing"
+    },
+    {
       "text": "杨涟",
       "personId": "yang-lian"
+    },
+    {
+      "text": "魏大中",
+      "personId": "wei-dazhong"
     }
   ]
 }

@@ -173,6 +173,18 @@
       "topicIds": [
         "zhanguo"
       ]
+    },
+    {
+      "source": "wei-wenhou",
+      "target": "ximen-bao",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "魏文侯时任邺令，投巫治河伯娶妇之弊，凿十二渠引河水灌民田（《史记》卷126·滑稽列传：「魏文侯時，西門豹為鄴令」）"
+      ],
+      "topicIds": [
+        "zhanguo"
+      ]
     }
   ],
   "events": [
@@ -289,6 +301,10 @@
       "proseLinks": {
         "note": [
           {
+            "text": "西门豹",
+            "personId": "ximen-bao"
+          },
+          {
             "text": "吴起",
             "personId": "wu-qi"
           }
@@ -350,6 +366,10 @@
     {
       "text": "周威烈王",
       "personId": "zhou-weiliewang"
+    },
+    {
+      "text": "西门豹",
+      "personId": "ximen-bao"
     },
     {
       "text": "吴起",

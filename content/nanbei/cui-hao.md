@@ -15,6 +15,8 @@ birth: 381
 birthAccuracy: exact
 death: 450
 deathAccuracy: exact
+activePlaces:
+  - datong
 title: 北魏司徒，谋谟冠一时，国史之狱被诛
 tags:
   - 北朝

@@ -56,6 +56,7 @@ experiences:
       - work: 旧唐书
         part: 李勣传
         kind: classic
+    personalActivity: true
   - id: dongtujue-zhanzheng
     label: 屯白道断颉利可汗退路，合力灭东突厥
     yearAccuracy: unknown

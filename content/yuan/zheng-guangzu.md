@@ -13,6 +13,8 @@ birthAccuracy: unknown
 birthNote: 《录鬼簿》载籍贯、官职，未载生年。
 deathAccuracy: unknown
 deathNote: 《录鬼簿》记其病卒、葬于西湖灵芝寺，不系年。
+activePlaces:
+  - hangzhou
 title: 写倩女离魂的杭州路吏
 aliases:
   - 郑德辉

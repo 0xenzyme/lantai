@@ -27,7 +27,20 @@
       "lane": "shi"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "lao-zi",
+      "target": "kong-zi",
+      "type": "mentor",
+      "directed": true,
+      "notes": [
+        "孔子适周问礼于老子，归而叹其犹龙（《史记》卷63·老子韩非列传：「孔子適周，將問禮於老子」）"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    }
+  ],
   "events": [],
   "collections": [
     "zhuzi-baijia"
@@ -61,7 +74,15 @@
           "part": "老子韓非列傳",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "孔子",
+            "personId": "kong-zi"
+          }
+        ]
+      }
     },
     {
       "id": "laozi-chuguan",
@@ -87,6 +108,12 @@
       "work": "史記",
       "part": "仲尼弟子列傳",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "孔子",
+      "personId": "kong-zi"
     }
   ]
 }

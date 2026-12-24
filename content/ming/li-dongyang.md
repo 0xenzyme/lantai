@@ -12,10 +12,13 @@ categories:
 primary: minister
 birth: 1447
 birthAccuracy: approx
-birthNote: 本传不书生年，只记天顺八年（1464）成进士年十八；1447 按本库虚岁口径逆推，作约年。
+birthNote: 本传不书生年，只记天顺八年（1464）成进士年十八；1447 按本库虚岁口径逆推，作约年。籍里茶陵，明为茶陵州，属长沙府，今湖南茶陵。
+birthPlaceId: changsha
 death: 1516
 deathAccuracy: approx
 deathNote: 本传不书卒年，只记致仕后「又四年卒，年七十」；《明史·武宗本纪》明载正德七年（1512）十二月丁卯致仕，又四年推得正德十一年（1516），与年七十互证，作约年。
+activePlaces:
+  - beijing
 title: 茶陵诗派的宗主
 tags:
   - 明

@@ -17,6 +17,9 @@ birthNote: 宣帝纪记嘉平三年崩，时年七十三，不记出生之年。
 death: 251
 deathAccuracy: exact
 deathNote: 晋书与资治通鉴作嘉平三年八月戊寅。三国志齐王纪将太傅司马宣王薨系于是年秋七月戊寅。年皆在嘉平三年，通鉴标公元二五一年，故卒年作251。
+activePlaces:
+  - luoyang
+  - wancheng
 title: 魏太傅，渭南拒亮，高平陵诛曹爽
 tags:
   - 三国
@@ -106,6 +109,7 @@ experiences:
       - work: 资治通鉴
         part: 卷七十四
         kind: classic
+    personalActivity: true
   - id: gaopingling-zhibian
     label: 高平陵之变，诛曹爽
     yearAccuracy: unknown

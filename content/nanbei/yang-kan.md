@@ -15,6 +15,9 @@ birthNote: 太清二年卒，年五十四，上推生年。
 death: 549
 deathAccuracy: exact
 deathNote: 「十二月，遘疾卒于臺內，時年五十四」（梁书·羊侃传），系太清二年台城之守。
+activePlaces:
+  - nanjing
+  - xuzhou
 title: 南朝北来之将，台城之守的柱石，疾殁于危城之中
 tags:
   - 南北朝
@@ -37,6 +40,7 @@ experiences:
       - work: 梁书
         part: 羊侃传
         kind: classic
+    personalActivity: true
   - id: yang-kan-taicheng
     label: 太清二年守台城
     year: 549
@@ -47,6 +51,7 @@ experiences:
       - work: 梁书
         part: 羊侃传
         kind: classic
+    personalActivity: true
 ---
 
 羊侃字祖忻，泰山梁甫人，祖羊规仕宋，以彭城降北陷魏。侃少瑰伟，好《左传》《孙吴兵法》，魏正光中射杀羌帅莫遮天生，以功迁东道行台、钜平侯。将举河济成父志，为堂兄羊敦据兖州拒之；侃以精兵三万攻不克，魏军数十万连营围之，矢尽之后夜溃围而出，众尚万余，至渣口怆慷悲歌，侃谢怀土之众，各拜辞而去，然后南投本朝。

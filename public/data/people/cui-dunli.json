@@ -18,6 +18,12 @@
     "tang"
   ],
   "gender": "male",
+  "birthPlaceId": "xianyang",
+  "activePlaces": [
+    "beijing",
+    "lingwu",
+    "changan"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -137,5 +143,14 @@
       "text": "高季辅",
       "personId": "gao-jifu"
     }
-  ]
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "咸阳",
+        "kind": "place",
+        "id": "xianyang"
+      }
+    ]
+  }
 }

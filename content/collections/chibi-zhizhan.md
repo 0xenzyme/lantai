@@ -11,48 +11,94 @@ tags:
   - 孙刘联盟
   - 荆州
 featuredOrder: 15
+memberGroups:
+  - id: caoying
+    name: 曹营
+    basis: 曹操受刘琮之降，自江陵顺江东下，赤壁失利后北还；贾诩劝他得荆州后先犒军抚民、勿急东下，未被采纳。
+    sources:
+      - work: 三国志
+        part: 卷一《武帝纪》、卷十《荀彧荀攸贾诩传》
+        kind: classic
+  - id: jiangdong-chaitang
+    name: 江东朝堂：迎曹与拒曹
+    basis: 曹军南下时，长史张昭力主迎降，鲁肃在当阳长坂迎见刘备后力主拒曹；孙权权衡两议，听取拒曹之策。
+    sources:
+      - work: 三国志
+        part: 卷四十七《吴主传》、卷五十二《张顾诸葛步传》、卷五十四《周瑜鲁肃吕蒙传》
+        kind: classic
+  - id: wulin
+    name: 乌林破敌
+    basis: 孙权遣周瑜、程普分任左右督领江东军赴赤壁会击曹军。黄盖见曹军船舰首尾相接，建策火攻并致书诈降；甘宁随周瑜破曹军于乌林，旋建计径取夷陵。
+    sources:
+      - work: 三国志
+        part: 卷五十四《周瑜鲁肃吕蒙传》、卷五十五《程黄韩蒋周陈董甘凌徐潘丁传》
+        kind: classic
+  - id: liubei-yifang
+    name: 刘备一方
+    basis: 刘备长坂败后退保夏口，联络孙权。张飞领二十骑据水断桥，赵云身抱后主、保护甘夫人，关羽率水军在汉津接应；诸葛亮从夏口出使柴桑，向孙权分析合兵破曹的胜算。
+    sources:
+      - work: 三国志
+        part: 卷三十二《先主传》、卷三十五《诸葛亮传》、卷三十六《关张马黄赵传》
+        kind: classic
 members:
   - id: cao-cao
     order: 1
+    groupId: caoying
+    featured: true
     role: 受刘琮降，自江陵顺江东下，赤壁失利后北还
   - id: jia-xu
     order: 2
+    groupId: caoying
     role: 劝曹操得荆州后先犒军抚民、勿急东下，未获采纳
   - id: sun-quan
     order: 3
+    groupId: jiangdong-chaitang
     role: 权衡迎战之议，听取拒曹之策，遣周瑜、程普出兵
   - id: zhang-zhao
     order: 4
+    groupId: jiangdong-chaitang
     role: 任孙权长史，曹军南下时力主迎降，与主战派形成分歧
   - id: lu-su
     order: 5
+    groupId: jiangdong-chaitang
     role: 在当阳长坂迎见刘备，转达孙权之意并力主拒曹
   - id: zhou-yu
     order: 6
+    groupId: wulin
+    featured: true
     role: 力主迎战，与程普分任左右督领江东军赴赤壁会击曹军
   - id: cheng-pu
     order: 7
+    groupId: wulin
     role: 任右都督，与周瑜共领江东军破曹操于乌林、进攻南郡走曹仁
   - id: huang-gai
     order: 8
+    groupId: wulin
     role: 见曹军船舰首尾相接，建策火攻并致书诈降，乘风纵火大破曹军
   - id: gan-ning
     order: 9
+    groupId: wulin
     role: 随周瑜破曹军于乌林，寻建计径取夷陵、以少守城待援
   - id: liu-bei
     order: 10
+    groupId: liubei-yifang
     role: 长坂败后退保夏口，联络孙权，率部与吴军并进
   - id: zhuge-liang
     order: 11
+    groupId: liubei-yifang
+    featured: true
     role: 从夏口出使柴桑，向孙权分析合兵破曹胜算
   - id: guan-yu
     order: 12
+    groupId: liubei-yifang
     role: 长坂败后率水军在汉津接应刘备，共赴夏口整军
   - id: zhang-fei
     order: 13
+    groupId: liubei-yifang
     role: 当阳长坂领二十骑据水断桥拒后，掩护刘备脱险
   - id: zhao-yun
     order: 14
+    groupId: liubei-yifang
     role: 当阳长坂身抱后主、护甘夫人免难，随刘备会关羽舟师赴夏口
 relations:
   - source: liu-bei
@@ -70,6 +116,114 @@ relations:
   - source: cao-cao
     target: liu-bei
     type: rival
+  - source: liu-bei
+    target: zhang-fei
+    type: kin
+  - source: guan-yu
+    target: liu-bei
+    type: kin
+  - source: guan-yu
+    target: zhang-fei
+    type: kin
+  - source: cao-cao
+    target: jia-xu
+    type: ruler-subject
+  - source: sun-quan
+    target: zhang-zhao
+    type: ruler-subject
+  - source: liu-bei
+    target: guan-yu
+    type: ruler-subject
+  - source: liu-bei
+    target: zhang-fei
+    type: ruler-subject
+  - source: liu-bei
+    target: zhao-yun
+    type: ruler-subject
+  - source: cao-cao
+    target: guan-yu
+    type: peer
+  - source: zhang-zhao
+    target: zhou-yu
+    type: peer
+  - source: lu-su
+    target: zhang-zhao
+    type: peer
+  - source: lu-su
+    target: zhou-yu
+    type: peer
+  - source: lu-su
+    target: zhuge-liang
+    type: peer
+  - source: liu-bei
+    target: lu-su
+    type: peer
+  - source: guan-yu
+    target: zhuge-liang
+    type: peer
+  - source: guan-yu
+    target: zhao-yun
+    type: peer
+  - source: zhang-fei
+    target: zhuge-liang
+    type: peer
+  - source: zhang-fei
+    target: zhao-yun
+    type: peer
+  - source: zhao-yun
+    target: zhuge-liang
+    type: peer
+  - source: cao-cao
+    target: sun-quan
+    type: rival
+  - source: cao-cao
+    target: zhou-yu
+    type: rival
+  - source: cao-cao
+    target: zhuge-liang
+    type: rival
+  - source: liu-bei
+    target: sun-quan
+    type: rival
+  - source: liu-bei
+    target: zhou-yu
+    type: rival
+  - source: guan-yu
+    target: sun-quan
+    type: rival
+  - source: guan-yu
+    target: lu-su
+    type: rival
+  - source: sun-quan
+    target: cheng-pu
+    type: ruler-subject
+  - source: sun-quan
+    target: huang-gai
+    type: ruler-subject
+  - source: sun-quan
+    target: gan-ning
+    type: ruler-subject
+  - source: cheng-pu
+    target: zhang-zhao
+    type: peer
+  - source: cheng-pu
+    target: zhou-yu
+    type: peer
+  - source: huang-gai
+    target: zhou-yu
+    type: peer
+  - source: gan-ning
+    target: zhang-zhao
+    type: peer
+  - source: gan-ning
+    target: lu-su
+    type: peer
+  - source: gan-ning
+    target: zhou-yu
+    type: peer
+  - source: gan-ning
+    target: guan-yu
+    type: rival
 events:
   - changban-zhizhan
   - chibi-zhizhan
@@ -83,6 +237,19 @@ views:
   - events
   - works
 defaultView: overview
+path:
+  - label: 长坂：刘备怎样脱身
+    event: changban-zhizhan
+    view: events
+  - label: 曹营：贾诩的劝谏为何没被采纳
+    person: jia-xu
+    view: members
+  - label: 江东朝堂：张昭主迎，鲁肃主战
+    person: lu-su
+    view: relations
+  - label: 江上火攻：周瑜与黄盖
+    event: chibi-zhizhan
+    view: events
 sources:
   - work: 三国志
     part: 卷一《武帝纪》、卷十《荀彧荀攸贾诩传》、卷三十二《先主传》、卷三十五《诸葛亮传》、卷三十六《关张马黄赵传》、卷四十七《吴主传》、卷五十二《张顾诸葛步传》、卷五十四《周瑜鲁肃吕蒙传》、卷五十五《程黄韩蒋周陈董甘凌徐潘丁传》

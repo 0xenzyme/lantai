@@ -98,7 +98,8 @@
     {
       "id": "zhang-liao",
       "order": 1,
-      "role": "吕布败后率众降曹，在合肥募兵出击孙权"
+      "role": "吕布败后率众降曹，在合肥募兵出击孙权",
+      "featured": true
     },
     {
       "id": "yue-jin",
@@ -113,12 +114,14 @@
     {
       "id": "zhang-he",
       "order": 4,
-      "role": "官渡之战由袁入曹，后来在街亭断马谡汲道"
+      "role": "官渡之战由袁入曹，后来在街亭断马谡汲道",
+      "featured": true
     },
     {
       "id": "xu-huang",
       "order": 5,
-      "role": "原从杨奉，归曹后出援樊城，击破关羽围军"
+      "role": "原从杨奉，归曹后出援樊城，击破关羽围军",
+      "featured": true
     }
   ],
   "relatedPeople": [
@@ -157,6 +160,26 @@
       "source": "yue-jin",
       "target": "zhang-liao",
       "type": "peer"
+    },
+    {
+      "source": "yu-jin",
+      "target": "zhang-liao",
+      "type": "peer"
+    },
+    {
+      "source": "yu-jin",
+      "target": "yue-jin",
+      "type": "peer"
+    },
+    {
+      "source": "zhang-he",
+      "target": "zhang-liao",
+      "type": "peer"
+    },
+    {
+      "source": "xu-huang",
+      "target": "zhang-liao",
+      "type": "peer"
     }
   ],
   "events": [
@@ -177,6 +200,23 @@
     "events"
   ],
   "defaultView": "overview",
+  "path": [
+    {
+      "label": "合肥：张辽募兵出击孙权",
+      "event": "xiaoyaojin-zhizhan",
+      "view": "events"
+    },
+    {
+      "label": "樊城：于禁降、徐晃救",
+      "person": "xu-huang",
+      "view": "relations"
+    },
+    {
+      "label": "街亭：张郃断马谡汲道",
+      "event": "jieting-zhizhan",
+      "view": "events"
+    }
+  ],
   "sources": [
     {
       "work": "三国志",
@@ -842,6 +882,54 @@
       "directed": false,
       "notes": [
         "同屯合肥，教令使乐进守护军"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "zhang-he",
+      "target": "zhang-liao",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "督张郃进天柱山，共斩陈兰"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "yu-jin",
+      "target": "zhang-liao",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "于禁攻梅成，运粮助辽斩陈兰"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "xu-huang",
+      "target": "zhang-liao",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "还救樊城未至，徐晃已破关羽"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "yu-jin",
+      "target": "yue-jin",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "建安十一年同表虎威折冲"
       ],
       "topicIds": [
         "sanguo"

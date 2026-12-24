@@ -13,12 +13,15 @@ members:
     role: 元封中远嫁乌孙昆莫猎骄靡，悲愁作歌，奉诏依俗改嫁岑陬
   - id: jieyou-gongzhu
     order: 2
+    featured: true
     role: 嫁入乌孙王家，遇匈奴来侵时遣使向汉廷求援
   - id: wang-zhaojun
     order: 3
+    featured: true
     role: 自请随呼韩邪单于出塞，号宁胡阏氏
   - id: wen-cheng-gongzhu
     order: 4
+    featured: true
     role: 由李道宗持节护送入蕃，赞普弄赞亲至河源相迎
   - id: jincheng-gongzhu
     order: 5
@@ -38,6 +41,22 @@ views:
   - events
   - route
 defaultView: overview
+path:
+  - label: 解忧：和亲乌孙，晚年求归汉地
+    event: jieyou-gongzhu-heshu
+    view: events
+  - label: 昭君出塞：自请随呼韩邪单于
+    event: zhaojun-chusai
+    view: events
+  - label: 文成公主入藏：河源的迎亲礼
+    event: wen-cheng-gongzhu-ru-zang
+    view: events
+  - label: 金城公主：始平的送别宴与赤岭立碑之议
+    person: jincheng-gongzhu
+    view: route
+  - label: 刘细君：远嫁乌孙的悲愁歌
+    person: liu-xijun
+    view: members
 route:
   - order: 1
     placeName: 乌孙赤谷城

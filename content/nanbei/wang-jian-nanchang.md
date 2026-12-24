@@ -15,6 +15,8 @@ birthNote: 永明七年薨，年三十八，上推生年。
 death: 489
 deathAccuracy: exact
 deathNote: 「其年疾，上親臨視，薨，年三十八」（南齐书·王俭传），系永明七年。
+activePlaces:
+  - nanjing
 title: 南齐名相，撰《七志》，一代礼乐宗主
 tags:
   - 南北朝

@@ -10,9 +10,12 @@ categories:
   - royal-kin
 primary: royal-kin
 birthAccuracy: unknown
+birthPlaceId: xuzhou
 death: 505
 deathAccuracy: exact
 deathNote: 「四年正月」承天监元年、二年，即天监四年，当 505。据「四年正月，因出建陽門，爲蜀人藺道恭所殺」raw/南朝/梁書/卷20.md:36
+activePlaces:
+  - chengdu
 title: 宋室疏属，蜀中见杀
 sources:
   - work: 梁书

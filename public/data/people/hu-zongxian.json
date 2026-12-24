@@ -119,6 +119,18 @@
       "topicIds": [
         "ming"
       ]
+    },
+    {
+      "source": "hu-zongxian",
+      "target": "zhang-jing",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "赵文华与浙江巡按胡宗宪比，屡趋张经进兵，经守便宜不听（明史卷205·张经传：「與浙江巡按胡宗憲比，屢趨經進兵」）"
+      ],
+      "topicIds": [
+        "ming"
+      ]
     }
   ],
   "events": [],
@@ -169,7 +181,15 @@
           "kind": "classic"
         }
       ],
-      "personalActivity": true
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "张经",
+            "personId": "zhang-jing"
+          }
+        ]
+      }
     },
     {
       "id": "liangzhuang-po-xuhai-1556",
@@ -236,6 +256,10 @@
     }
   ],
   "bioLinks": [
+    {
+      "text": "张经",
+      "personId": "zhang-jing"
+    },
     {
       "text": "俞大猷",
       "personId": "yu-dayou"

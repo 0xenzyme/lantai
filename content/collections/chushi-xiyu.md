@@ -7,42 +7,87 @@ listType: curated
 listBasis: 选取自两汉至隋、蒙元间奉使、经营或西行西域的十位代表人物，按先后顺序串读通使、设官都护、用兵探路、掌市撰图与万里赴召的不同西域行迹。
 summary: 从张骞凿空、郑吉首任西域都护、班超与甘英远至疏勒与条支，到隋代裴矩在张掖访录西域撰《西域图记》，再到丘处机历时四载西行雪山觐见成吉思汗，十人呈现出中原与西域往来的多元形态。
 featuredOrder: 34
+memberGroups:
+  - id: zao-kong
+    name: 凿空与使节
+    basis: 张骞应募出使月氏，由大宛人引路西行；傅介子出使大宛，后再赴楼兰刺杀楼兰王；常惠出使乌孙，向汉廷转达乌孙出兵夹击匈奴之议。三人都以使者行事。
+    sources:
+      - work: 史记
+        part: 卷一百二十三《大宛列传》
+        kind: classic
+      - work: 汉书
+        part: 卷七十《傅常郑甘陈段传》、卷九十六上《西域传上》
+        kind: classic
+  - id: duhu
+    name: 西域都护与西域用兵
+    basis: 郑吉屯田渠黎、破车师，迎日逐王降汉，任首任西域都护，治乌垒城；陈汤与甘延寿领兵至都赖水畔的郅支城，斩郅支单于；段会宗两任西域都护，以三十弩深入乌孙诛番丘，卒于乌孙任上。
+    sources:
+      - work: 汉书
+        part: 卷七十《傅常郑甘陈段传》、卷九十六上《西域传上》
+        kind: classic
+  - id: donghan
+    name: 东汉经营西域
+    basis: 班超奉使鄯善，经于窴抵疏勒，经营西域三十余年；甘英奉班超之命出使大秦，行至条支临西海而还。
+    sources:
+      - work: 后汉书
+        part: 卷四十七《班梁列传》、卷八十八《西域传》
+        kind: classic
+  - id: sui-yuan
+    name: 隋元西行
+    basis: 裴矩在隋炀帝时掌张掖关市，访录西域四十四国撰《西域图记》；丘处机应成吉思汗之召率弟子西行四载至雪山，进言止杀爱民。
+    sources:
+      - work: 隋书
+        part: 卷六十七《裴矩传》
+        kind: classic
+      - work: 元史
+        part: 卷二百零二《释老传》
+        kind: classic
 members:
   - id: zhang-qian
     order: 1
+    groupId: zao-kong
     featured: true
     role: 应募出使月氏，由大宛人引路西行，凿空西域
   - id: fu-jiezi
     order: 2
+    groupId: zao-kong
     featured: true
     role: 曾出使大宛，后再赴楼兰刺杀楼兰王
   - id: chang-hui
     order: 3
+    groupId: zao-kong
     featured: true
     role: 出使乌孙，向汉廷转达乌孙出兵夹击匈奴之议
   - id: zheng-ji
     order: 4
+    groupId: duhu
     role: 屯田渠黎破车师、迎日逐王降汉，任首任西域都护治乌垒城
   - id: chen-tang
     order: 5
+    groupId: duhu
     featured: true
     role: 与甘延寿领兵至都赖水畔的郅支城，斩郅支单于
   - id: duan-hui-zong
     order: 6
+    groupId: duhu
     role: 两任西域都护，以三十弩深入乌孙诛番丘，卒于乌孙任上
   - id: ban-chao
     order: 7
+    groupId: donghan
     featured: true
     role: 奉使鄯善，经于窴抵疏勒，经营西域三十余年
   - id: gan-ying
     order: 8
+    groupId: donghan
     featured: true
     role: 奉班超之命出使大秦，行至条支临西海而还
   - id: pei-ju
     order: 9
+    groupId: sui-yuan
     role: 隋炀帝时掌张掖关市，访录西域四十四国撰《西域图记》
   - id: qiu-chuji
     order: 10
+    groupId: sui-yuan
     role: 应成吉思汗之召率弟子西行四载至雪山，进言止杀爱民
 relatedPeople:
   - id: liu-che
@@ -56,8 +101,22 @@ relations:
   - source: su-wu
     target: chang-hui
     type: peer
+  - source: ban-chao
+    target: gan-ying
+    type: ruler-subject
+  - source: chen-tang
+    target: zheng-ji
+    type: peer
+  - source: chen-tang
+    target: duan-hui-zong
+    type: peer
 events:
   - zhangqian-tong-xiyu
+  - xiyu-duhu
+  - chen-tang-gong-zhizhi
+  - yongping-xiyu-kaifu
+  - banchao-jingying-xiyu
+  - ganying-shi-daqin
 dynasties:
   - western-han
   - eastern-han
@@ -69,9 +128,20 @@ views:
   - timeline
   - relations
   - events
-  - works
   - route
 defaultView: overview
+path:
+  - label: 张骞：路走通了，盟约却没有成
+    event: zhangqian-tong-xiyu
+    view: events
+  - label: 郑吉：从屯田到首任西域都护
+    person: zheng-ji
+    view: members
+  - label: 甘英：临海为何折返
+    event: ganying-shi-daqin
+    view: events
+  - label: 从长安到条支：十人的西行路线
+    view: route
 route:
   - order: 1
     placeId: changan

@@ -16,6 +16,8 @@ birthNote: 本传不载生年，仅记永乐十三年死，年四十七；据卒
 death: 1415
 deathAccuracy: exact
 deathNote: 本传载永乐十三年锦衣卫帅纪纲醉缙以酒，埋积雪中，立死。
+activePlaces:
+  - nanjing
 title: 首直文渊阁预机务
 tags:
   - 明

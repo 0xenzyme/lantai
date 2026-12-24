@@ -12,6 +12,12 @@ primary: chancellor
 birthAccuracy: unknown
 death: 639
 deathAccuracy: exact
+activePlaces:
+  - changan
+  - wuwei
+  - luoyang
+  - yangzhou
+  - zhangye
 title: 贞观十三年卒
 tags:
   - 唐

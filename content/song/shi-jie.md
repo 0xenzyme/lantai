@@ -16,6 +16,9 @@ birthNote: 据《徂徕石先生文集》及《宋史·石介传》庆历五年�
 death: 1045
 deathAccuracy: exact
 deathNote: 《宋史·儒林传二·石介传》：庆历五年（1045）通判濮州，「未赴，卒，年四十一。」
+activePlaces:
+  - kaifeng
+  - shangqiu
 title: 徂徕先生，太学直讲，作庆历圣德诗
 tags:
   - 北宋

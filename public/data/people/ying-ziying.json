@@ -21,6 +21,9 @@
     "qin"
   ],
   "gender": "male",
+  "activePlaces": [
+    "xianyang"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -139,6 +142,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -162,11 +166,17 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
             "text": "赵高",
             "personId": "zhao-gao"
+          },
+          {
+            "text": "咸阳",
+            "kind": "place",
+            "id": "xianyang"
           }
         ]
       }
@@ -214,6 +224,11 @@
           {
             "text": "项籍",
             "personId": "xiang-yu"
+          },
+          {
+            "text": "咸阳",
+            "kind": "place",
+            "id": "xianyang"
           }
         ]
       }

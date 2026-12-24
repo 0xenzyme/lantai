@@ -99,6 +99,7 @@ experiences:
       - work: 资治通鉴
         part: 卷六十五·汉纪五十七
         kind: classic
+    personalActivity: true
   - id: chibi-zhizhan
     label: 赤壁求援
     yearAccuracy: unknown

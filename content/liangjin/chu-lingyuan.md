@@ -13,6 +13,8 @@ birthAccuracy: approx
 birthNote: 元嘉十三年崩，年五十三，上推生年。
 death: 436
 deathAccuracy: exact
+activePlaces:
+  - nanjing
 title: 晋恭帝皇后，降为零陵王妃
 tags:
   - 晋

@@ -10,6 +10,7 @@ featuredOrder: 47
 members:
   - id: ying-zheng
     order: 1
+    featured: true
     role: 兼并六国后否决分封之议，分天下为郡，统一文字度量衡
   - id: liu-che
     order: 2
@@ -22,6 +23,7 @@ members:
     role: 太和年间颁均田令、三长制，亲政后迁都洛阳并改胡俗
   - id: yang-jian
     order: 5
+    featured: true
     role: 开皇年间定三省六部、颁《开皇律》、行大索貌阅与输籍定样
   - id: chai-rong
     order: 6
@@ -31,6 +33,7 @@ members:
     role: 熙宁年间任用王安石推行新法，将差役改为出钱募役
   - id: yong-zheng
     order: 8
+    featured: true
     role: 设军机处，推行摊丁入亩、火耗归公与改土归流
   - id: guang-xu
     order: 9
@@ -54,8 +57,29 @@ views:
   - members
   - timeline
   - events
-  - works
 defaultView: overview
+path:
+  - label: 推恩令：让王国逐代分小
+    event: tuien-ling
+    view: events
+  - label: 太和改制：均田令与三长制
+    event: taihe-gaizhi
+    view: events
+  - label: 孝文帝迁都洛阳
+    event: xiaowen-qiandu
+    view: events
+  - label: 熙宁变法：从按户轮差到出钱募役
+    event: xining-bianfa
+    view: events
+  - label: 秦始皇：否决分封，分天下为郡
+    person: ying-zheng
+    view: members
+  - label: 雍正：军机处与摊丁入亩
+    person: yong-zheng
+    view: members
+  - label: 光绪：明定国是诏与戊戌变法
+    person: guang-xu
+    view: members
 sources:
   - work: 史记
     part: 卷六《秦始皇本纪》

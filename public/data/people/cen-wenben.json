@@ -23,6 +23,12 @@
     "tang"
   ],
   "gender": "male",
+  "birthPlaceId": "wancheng",
+  "activePlaces": [
+    "jiangling",
+    "changan",
+    "beijing"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -370,7 +376,16 @@
           "kind": "classic"
         }
       ],
-      "personalActivity": true
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "江陵",
+            "kind": "place",
+            "id": "jiangling"
+          }
+        ]
+      }
     },
     {
       "id": "bai-zhongshu-ling",
@@ -552,8 +567,7 @@
       {
         "text": "江陵",
         "kind": "place",
-        "id": "jiangling",
-        "occurrence": 1
+        "id": "jiangling"
       }
     ]
   }

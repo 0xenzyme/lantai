@@ -14,6 +14,9 @@ birthAccuracy: approx
 birthNote: 《宋史》本传不载生年，据靖康元年（1126）十月卒、年七十六逆推。
 death: 1126
 deathAccuracy: exact
+activePlaces:
+  - kaifeng
+  - waqiaoguan
 title: 西军宿将，靖康前的最后屏障
 tags:
   - 宋

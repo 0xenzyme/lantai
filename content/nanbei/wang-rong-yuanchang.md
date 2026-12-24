@@ -15,6 +15,8 @@ birthNote: 永明十一年死于狱，年二十七，上推生年。
 death: 493
 deathAccuracy: exact
 deathNote: 「詔於獄賜死」（南齐书·王融传），系永明十一年；传书其死「時年二十七」。
+activePlaces:
+  - nanjing
 title: 拥竟陵王欲立萧子良，事败下狱赐死，年二十七
 tags:
   - 南北朝
@@ -69,6 +71,7 @@ experiences:
       - work: 南齐书
         part: 王融传
         kind: classic
+    personalActivity: true
 ---
 
 王融字元长，琅邪临沂人，祖僧达、父道琰皆有令闻，母谢惠宣女，惇敏妇教以学。融少而神明警惠，博涉文才，举秀才，历太子舍人、中书郎。自恃门地，三十内望为公辅，直中书省夜叹「车前无八驺卒，何得称为丈夫」。庾杲复得仪同，融赠诗讥之曰「穰侯印讵便可解」，锋芒早见。

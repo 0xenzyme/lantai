@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -480
 deathAccuracy: exact
 deathNote: 《左传》鲁哀公十五年（前480）记子路在卫国孔悝之难中结缨而死；《史记·仲尼弟子列传》亦载其死于蒯聩入卫。
+activePlaces:
+  - qufu
 title: 孔门政事，赴卫国孔氏之难
 sources:
   - work: 史記
@@ -53,6 +55,7 @@ experiences:
       - work: 春秋左傳正義
         part: 哀公十四年
         kind: classic
+    personalActivity: true
   - id: dies-in-wei-succession-conflict
     label: 入卫城赴孔氏之难，结缨而死
     year: -480
@@ -65,6 +68,7 @@ experiences:
       - work: 史記
         part: 仲尼弟子列傳
         kind: classic
+    personalActivity: true
 ---
 
 仲由字子路，卞人。《史记》说他比孔子小九岁，年轻时好勇，自负刚直，曾以雄鸡作冠、佩豭豚。孔子以礼相引，他后来经孔门弟子引介，向孔子求学。《论语》列他与冉有于政事一科，也记子路问政时孔子回答“先之，劳之”，他请求补充后，孔子又说“无倦”。子路常以直接发问进入政事讨论。

@@ -12,9 +12,12 @@ categories:
 primary: regent
 birthAccuracy: unknown
 birthNote: 生年史无明文，不据封侯、拜相之年逆推寿数
+birthPlaceId: xuzhou
 death: -177
 deathAccuracy: exact
 deathNote: 文帝三年夏四月为淮南厉王长所杀，汉书称免后三岁而遇害；通鉴系于文帝前三年
+activePlaces:
+  - changan
 title: 辟阳侯，吕后幸臣，官至左丞相、帝太傅
 tags:
   - 汉初

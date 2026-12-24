@@ -12,6 +12,8 @@ primary: official
 birthAccuracy: unknown
 death: 1902
 deathAccuracy: exact
+activePlaces:
+  - nanjing
 title: 两江总督，南洋大臣
 sources:
   - work: 清史稿

@@ -14,6 +14,9 @@ birth: 385
 birthAccuracy: exact
 death: 433
 deathAccuracy: exact
+activePlaces:
+  - shaoxing
+  - guangzhou
 title: 康乐公，山水诗之祖，死于广州
 tags:
   - 南朝

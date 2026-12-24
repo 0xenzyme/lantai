@@ -13,6 +13,8 @@ birthAccuracy: approx
 birthNote: 义熙八年崩，年二十九，上推生年。
 death: 412
 deathAccuracy: exact
+activePlaces:
+  - nanjing
 title: 晋安帝皇后，王献之女
 tags:
   - 晋

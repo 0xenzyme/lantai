@@ -23,6 +23,9 @@
     "han"
   ],
   "gender": "male",
+  "activePlaces": [
+    "xuzhou"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -436,6 +439,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -458,7 +462,17 @@
           "part": "郑玄列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "徐州",
+            "kind": "place",
+            "id": "xuzhou"
+          }
+        ]
+      }
     },
     {
       "id": "guandu-bi-zheng-zu-yu-yuancheng",
@@ -474,6 +488,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -536,8 +551,7 @@
       {
         "text": "徐州",
         "kind": "place",
-        "id": "xuzhou",
-        "occurrence": 1
+        "id": "xuzhou"
       },
       {
         "text": "官渡",

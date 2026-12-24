@@ -22,6 +22,13 @@
     "tang"
   ],
   "gender": "male",
+  "birthPlaceId": "changan",
+  "activePlaces": [
+    "changan",
+    "fengxiang",
+    "lingwu",
+    "chengdu"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -236,6 +243,11 @@
           {
             "text": "房琯",
             "personId": "fang-guan"
+          },
+          {
+            "text": "灵武",
+            "kind": "place",
+            "id": "lingwu"
           }
         ]
       }
@@ -339,5 +351,19 @@
       "text": "房琯",
       "personId": "fang-guan"
     }
-  ]
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "成都",
+        "kind": "place",
+        "id": "chengdu"
+      },
+      {
+        "text": "灵武",
+        "kind": "place",
+        "id": "lingwu"
+      }
+    ]
+  }
 }

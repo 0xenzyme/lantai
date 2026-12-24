@@ -14,6 +14,9 @@ birthAccuracy: unknown
 birthNote: 本传只载万历四年举乡试、八年成进士，不载生年及享年；旧稿1550无本传原典依据，撤去具体年份并标为unknown。
 death: 1612
 deathAccuracy: exact
+activePlaces:
+  - beijing
+  - quanzhou
 title: 东林讲议之首
 tags:
   - 明

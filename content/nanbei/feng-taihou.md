@@ -14,6 +14,8 @@ birth: 442
 birthAccuracy: exact
 death: 490
 deathAccuracy: exact
+activePlaces:
+  - datong
 title: 文明太后，临朝十四年，行均田
 tags:
   - 北朝

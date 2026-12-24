@@ -198,65 +198,130 @@
     "削藩"
   ],
   "featuredOrder": 19,
+  "memberGroups": [
+    {
+      "id": "liangdi-lianggong",
+      "name": "两帝与两宫太后",
+      "basis": "汉文帝刘恒减免田租、废除肉刑，汉景帝刘启定三十税一；文帝生母薄姬谦退自守，皇后窦漪房崇尚黄老无为之术，形成两朝轻徭薄赋、与民休息的底色。",
+      "sources": [
+        {
+          "work": "汉书",
+          "part": "卷四《文帝纪》、卷五《景帝纪》、卷九十七上《外戚传上》",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "pinglv-shoufa",
+      "name": "平吕定策与守法诸相",
+      "basis": "陈平、周勃共诛诸吕、迎立文帝，分任左、右丞相；申屠嘉在文帝末年为丞相，廉直守法，曾檄召宠臣邓通。",
+      "sources": [
+        {
+          "work": "汉书",
+          "part": "卷四十《张陈王周传》、卷四十二《申屠嘉传》",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "xiaofan-zhiyi",
+      "name": "削藩之议",
+      "basis": "贾谊上《治安策》，建议众建诸侯而少其力；晁错上《削藩策》请按罪削诸侯支郡，与申屠嘉政见相左，七国以诛错为名起兵后，被景帝腰斩。",
+      "sources": [
+        {
+          "work": "汉书",
+          "part": "卷四十八《贾谊传》、卷四十九《爰盎晁错传》",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "qiguo-gongshou",
+      "name": "七国之乱的攻守双方",
+      "basis": "吴王刘濞以「清君侧、诛晁错」为名联合七国起兵；文帝临终举荐的周亚夫任太尉，以梁国牵制吴楚并断其粮道；窦太后堂侄窦婴任大将军驻荥阳监齐赵兵。",
+      "sources": [
+        {
+          "work": "汉书",
+          "part": "卷三十五《荆燕吴传》、卷四十《张陈王周传》周亚夫、卷五十二《窦田灌韩传》",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "members": [
     {
       "id": "liu-heng",
       "order": 1,
+      "groupId": "liangdi-lianggong",
+      "featured": true,
       "role": "汉文帝，减免田租、废除肉刑，听取贾谊关于诸侯强弱的分析"
     },
     {
       "id": "bo-ji",
       "order": 2,
+      "groupId": "liangdi-lianggong",
       "role": "汉文帝生母，谦退自守，尊为皇太后、太皇太后"
     },
     {
       "id": "dou-yifang",
       "order": 3,
+      "groupId": "liangdi-lianggong",
       "role": "汉文帝皇后、景帝之母，崇尚黄老无为之术，深刻影响两朝政风"
     },
     {
       "id": "liu-qi",
       "order": 4,
+      "groupId": "liangdi-lianggong",
+      "featured": true,
       "role": "汉景帝，定三十税一，采纳削地之议并平定七国之乱"
     },
     {
       "id": "chen-ping",
       "order": 5,
+      "groupId": "pinglv-shoufa",
       "role": "与周勃共诛诸吕、迎立文帝，任左丞相主理朝政"
     },
     {
       "id": "zhou-bo",
       "order": 6,
+      "groupId": "pinglv-shoufa",
       "role": "诛诸吕安刘氏、迎立文帝的首功之臣，任右丞相"
     },
     {
       "id": "shen-tu-jia",
       "order": 7,
+      "groupId": "pinglv-shoufa",
       "role": "文帝末年丞相，廉直守法，曾檄召宠臣邓通，与晁错政见相左"
     },
     {
       "id": "jia-yi",
       "order": 8,
+      "groupId": "xiaofan-zhiyi",
+      "featured": true,
       "role": "上《治安策》，建议众建诸侯而少其力"
     },
     {
       "id": "chao-cuo",
       "order": 9,
+      "groupId": "xiaofan-zhiyi",
       "role": "上《削藩策》请按罪削诸侯支郡，七国以诛错为名起兵，被景帝腰斩"
     },
     {
       "id": "zhou-yafu",
       "order": 10,
+      "groupId": "qiguo-gongshou",
       "role": "文帝临终举荐之将，七国之乱时任太尉，以梁国牵制吴楚并断其粮道"
     },
     {
       "id": "dou-ying",
       "order": 11,
+      "groupId": "qiguo-gongshou",
       "role": "窦太后堂侄，七国之乱时任大将军驻荥阳监齐赵兵，平乱封魏其侯"
     },
     {
       "id": "liu-pi",
       "order": 12,
+      "groupId": "qiguo-gongshou",
       "role": "吴王，因削藩之议联合楚、赵等七国起兵反汉，兵败被杀"
     }
   ],
@@ -285,9 +350,115 @@
       "source": "liu-qi",
       "target": "zhou-yafu",
       "type": "ruler-subject"
+    },
+    {
+      "source": "bo-ji",
+      "target": "liu-heng",
+      "type": "kin"
+    },
+    {
+      "source": "bo-ji",
+      "target": "dou-yifang",
+      "type": "kin"
+    },
+    {
+      "source": "bo-ji",
+      "target": "liu-qi",
+      "type": "kin"
+    },
+    {
+      "source": "dou-yifang",
+      "target": "liu-heng",
+      "type": "kin"
+    },
+    {
+      "source": "dou-yifang",
+      "target": "liu-qi",
+      "type": "kin"
+    },
+    {
+      "source": "dou-yifang",
+      "target": "dou-ying",
+      "type": "kin"
+    },
+    {
+      "source": "zhou-bo",
+      "target": "zhou-yafu",
+      "type": "kin"
+    },
+    {
+      "source": "liu-heng",
+      "target": "zhou-bo",
+      "type": "ruler-subject"
+    },
+    {
+      "source": "liu-heng",
+      "target": "chao-cuo",
+      "type": "ruler-subject"
+    },
+    {
+      "source": "liu-qi",
+      "target": "dou-ying",
+      "type": "ruler-subject"
+    },
+    {
+      "source": "shen-tu-jia",
+      "target": "liu-heng",
+      "type": "ruler-subject"
+    },
+    {
+      "source": "bo-ji",
+      "target": "zhou-bo",
+      "type": "peer"
+    },
+    {
+      "source": "chen-ping",
+      "target": "zhou-bo",
+      "type": "peer"
+    },
+    {
+      "source": "dou-ying",
+      "target": "zhou-yafu",
+      "type": "peer"
+    },
+    {
+      "source": "jia-yi",
+      "target": "zhou-bo",
+      "type": "rival"
+    },
+    {
+      "source": "chao-cuo",
+      "target": "shen-tu-jia",
+      "type": "rival"
+    },
+    {
+      "source": "chao-cuo",
+      "target": "dou-ying",
+      "type": "rival"
+    },
+    {
+      "source": "chao-cuo",
+      "target": "liu-pi",
+      "type": "rival"
+    },
+    {
+      "source": "dou-ying",
+      "target": "liu-pi",
+      "type": "rival"
+    },
+    {
+      "source": "liu-pi",
+      "target": "liu-qi",
+      "type": "rival"
+    },
+    {
+      "source": "liu-pi",
+      "target": "zhou-yafu",
+      "type": "rival"
     }
   ],
   "events": [
+    "zhulv-zhiluan",
     "qiguo-zhi-luan"
   ],
   "dynasties": [
@@ -302,6 +473,28 @@
     "works"
   ],
   "defaultView": "overview",
+  "path": [
+    {
+      "label": "贾谊：众建诸侯而少其力",
+      "person": "jia-yi",
+      "view": "members"
+    },
+    {
+      "label": "诸吕既平：陈平、周勃迎立代王",
+      "event": "zhulv-zhiluan",
+      "view": "events"
+    },
+    {
+      "label": "七国之乱：周亚夫与窦婴",
+      "event": "qiguo-zhi-luan",
+      "view": "events"
+    },
+    {
+      "label": "两宫：薄姬与窦漪房",
+      "person": "dou-yifang",
+      "view": "relations"
+    }
+  ],
   "sources": [
     {
       "work": "汉书",
@@ -400,6 +593,9 @@
         "han"
       ],
       "gender": "female",
+      "activePlaces": [
+        "changan"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -449,6 +645,9 @@
         "han"
       ],
       "gender": "female",
+      "activePlaces": [
+        "changan"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -777,6 +976,9 @@
         "han"
       ],
       "gender": "male",
+      "activePlaces": [
+        "changan"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -1088,12 +1290,36 @@
   ],
   "resolvedRelations": [
     {
+      "source": "dou-yifang",
+      "target": "liu-heng",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "夫妻；文帝为代王时独幸窦姬，生景帝与梁孝王；文帝即位立为皇后"
+      ],
+      "topicIds": [
+        "han"
+      ]
+    },
+    {
       "source": "liu-heng",
       "target": "liu-qi",
       "type": "kin",
       "directed": false,
       "notes": [
         "父子；文帝崩，太子启即位"
+      ],
+      "topicIds": [
+        "han"
+      ]
+    },
+    {
+      "source": "dou-yifang",
+      "target": "dou-ying",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "堂姑侄；吴楚反时窦婴将兵，以军功为魏其侯"
       ],
       "topicIds": [
         "han"
@@ -1107,6 +1333,18 @@
       "since": -178,
       "notes": [
         "召为博士，一岁中超迁太中大夫；议改正朔，后谪长沙"
+      ],
+      "topicIds": [
+        "han"
+      ]
+    },
+    {
+      "source": "liu-heng",
+      "target": "chao-cuo",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "为太子家令，号智囊，辅导太子启"
       ],
       "topicIds": [
         "han"
@@ -1127,12 +1365,113 @@
     },
     {
       "source": "liu-qi",
+      "target": "dou-ying",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": -154,
+      "notes": [
+        "吴楚反拜大将军守荥阳，封魏其侯；后为栗太子傅"
+      ],
+      "topicIds": [
+        "han"
+      ]
+    },
+    {
+      "source": "chao-cuo",
+      "target": "dou-ying",
+      "type": "rival",
+      "directed": false,
+      "since": -154,
+      "notes": [
+        "削藩之争，窦婴持反对"
+      ],
+      "topicIds": [
+        "han"
+      ]
+    },
+    {
+      "source": "bo-ji",
+      "target": "liu-heng",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "母子。薄姬生文帝。景帝前二年崩"
+      ],
+      "topicIds": [
+        "han"
+      ]
+    },
+    {
+      "source": "chen-ping",
+      "target": "zhou-bo",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "与周勃合谋诛诸吕，迎立代王"
+      ],
+      "topicIds": [
+        "han"
+      ]
+    },
+    {
+      "source": "liu-heng",
+      "target": "zhou-bo",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "诸吕既平，周勃等迎立代王；后勃以谋反下狱"
+      ],
+      "topicIds": [
+        "han"
+      ]
+    },
+    {
+      "source": "chao-cuo",
+      "target": "shen-tu-jia",
+      "type": "rival",
+      "directed": false,
+      "since": -155,
+      "notes": [
+        "奏请诛晁错擅穿宗庙堧垣，景帝不许，嘉呕血死"
+      ],
+      "topicIds": [
+        "han"
+      ]
+    },
+    {
+      "source": "liu-pi",
+      "target": "liu-qi",
+      "type": "rival",
+      "directed": false,
+      "since": -154,
+      "notes": [
+        "七国之乱，吴为首谋；三月而平"
+      ],
+      "topicIds": [
+        "han"
+      ]
+    },
+    {
+      "source": "liu-qi",
       "target": "zhou-yafu",
       "type": "ruler-subject",
       "directed": true,
       "since": -154,
       "notes": [
         "吴楚反，拜太尉，绝粮道三月破之；后下狱死"
+      ],
+      "topicIds": [
+        "han"
+      ]
+    },
+    {
+      "source": "liu-pi",
+      "target": "zhou-yafu",
+      "type": "rival",
+      "directed": false,
+      "since": -154,
+      "notes": [
+        "吴楚反，亚夫绝其粮道，吴王濞弃军走死"
       ],
       "topicIds": [
         "han"
@@ -1146,6 +1485,131 @@
       "since": -158,
       "notes": [
         "细柳劳军，称真将军，拜中尉；临终告景帝可任将兵"
+      ],
+      "topicIds": [
+        "han"
+      ]
+    },
+    {
+      "source": "jia-yi",
+      "target": "zhou-bo",
+      "type": "rival",
+      "directed": false,
+      "since": -178,
+      "notes": [
+        "绛灌等短贾生于文帝，谊被疏，出为长沙王太傅"
+      ],
+      "topicIds": [
+        "han"
+      ]
+    },
+    {
+      "source": "chao-cuo",
+      "target": "liu-pi",
+      "type": "rival",
+      "directed": false,
+      "since": -154,
+      "notes": [
+        "吴楚以诛晁错为名起兵，错终斩东市"
+      ],
+      "topicIds": [
+        "han"
+      ]
+    },
+    {
+      "source": "zhou-bo",
+      "target": "zhou-yafu",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "父子；勃卒，亚夫嗣条侯"
+      ],
+      "topicIds": [
+        "han"
+      ]
+    },
+    {
+      "source": "dou-ying",
+      "target": "zhou-yafu",
+      "type": "peer",
+      "directed": false,
+      "since": -154,
+      "notes": [
+        "七国之乱并为将帅，婴屯荥阳，亚夫绝吴楚粮道"
+      ],
+      "topicIds": [
+        "han"
+      ]
+    },
+    {
+      "source": "dou-yifang",
+      "target": "liu-qi",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "母子；景帝即位尊为皇太后"
+      ],
+      "topicIds": [
+        "han"
+      ]
+    },
+    {
+      "source": "dou-ying",
+      "target": "liu-pi",
+      "type": "rival",
+      "directed": false,
+      "since": -154,
+      "notes": [
+        "窦婴为大将军屯荥阳，监齐赵兵"
+      ],
+      "topicIds": [
+        "han"
+      ]
+    },
+    {
+      "source": "shen-tu-jia",
+      "target": "liu-heng",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": -179,
+      "notes": [
+        "文帝元年赐爵关内侯，迁御史大夫；张苍免相继为丞相"
+      ],
+      "topicIds": [
+        "han"
+      ]
+    },
+    {
+      "source": "bo-ji",
+      "target": "liu-qi",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "祖孙；景帝尊太皇太后，崩于景前二年"
+      ],
+      "topicIds": [
+        "han"
+      ]
+    },
+    {
+      "source": "bo-ji",
+      "target": "dou-yifang",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "婆媳；诏追尊窦后父母为安成侯夫人"
+      ],
+      "topicIds": [
+        "han"
+      ]
+    },
+    {
+      "source": "bo-ji",
+      "target": "zhou-bo",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "周勃下狱，太后以冒絮提帝辨白得赦"
       ],
       "topicIds": [
         "han"
@@ -1219,6 +1683,81 @@
           {
             "text": "周亚夫",
             "personId": "zhou-yafu"
+          }
+        ]
+      }
+    },
+    {
+      "id": "zhulv-zhiluan",
+      "name": "诸吕之乱",
+      "display": "诸吕之乱",
+      "kind": "point",
+      "type": "political",
+      "catalogs": [
+        "history"
+      ],
+      "importance": 3,
+      "year": -180,
+      "yearAccuracy": "exact",
+      "yearNote": "高后八年（前 180 年），周勃、陈平诛诸吕、废少帝，本纪纪年直接可查。",
+      "place": "长安",
+      "placeNow": "今陕西西安",
+      "placeIds": [
+        "changan"
+      ],
+      "polity": [
+        "han"
+      ],
+      "people": [
+        "zhou-bo",
+        "chen-ping",
+        "lv-chan",
+        "lv-lu",
+        "liu-heng",
+        "lv-zhi",
+        "guan-ying"
+      ],
+      "result": "诸吕尽诛，少帝废，刘氏皇权复归",
+      "aliases": [
+        "诛诸吕"
+      ],
+      "dynasties": [
+        "western-han"
+      ],
+      "desc": "高后八年（前 180 年），吕后崩后，周勃、陈平与朱虚侯刘章等合谋诛灭诸吕，尽斩吕产、吕禄，废少帝，迎立代王刘恒即位，是为汉文帝。诛诸吕、废少帝、迎立文帝为连续一事，刘氏皇权由此复归。",
+      "sources": [
+        {
+          "work": "史記",
+          "part": "卷九 呂太后本紀",
+          "kind": "classic"
+        },
+        {
+          "work": "漢書",
+          "part": "卷三 高后紀",
+          "kind": "classic"
+        }
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "周勃",
+            "personId": "zhou-bo"
+          },
+          {
+            "text": "陈平",
+            "personId": "chen-ping"
+          },
+          {
+            "text": "吕产",
+            "personId": "lv-chan"
+          },
+          {
+            "text": "吕禄",
+            "personId": "lv-lu"
+          },
+          {
+            "text": "刘恒",
+            "personId": "liu-heng"
           }
         ]
       }

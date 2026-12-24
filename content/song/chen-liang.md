@@ -13,6 +13,8 @@ birth: 1143
 birthAccuracy: exact
 death: 1194
 deathAccuracy: exact
+activePlaces:
+  - hangzhou
 title: 倡永康事功之学上书力陈恢复之状元
 tags:
   - 宋

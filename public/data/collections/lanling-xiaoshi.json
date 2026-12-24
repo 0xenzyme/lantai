@@ -155,11 +155,37 @@
         "text": "萧詧",
         "personId": "xiao-cha"
       }
+    ],
+    "member:liu-zhirong": [
+      {
+        "text": "齐高帝",
+        "personId": "xiao-daocheng"
+      }
+    ],
+    "member:xi-hui": [
+      {
+        "text": "梁武帝",
+        "personId": "xiao-yan"
+      }
+    ],
+    "member:ding-lingguang": [
+      {
+        "text": "梁武帝",
+        "personId": "xiao-yan"
+      },
+      {
+        "text": "昭明太子",
+        "personId": "xiao-tong"
+      }
     ]
   },
   "id": "lanling-xiaoshi",
   "status": "published",
   "name": "兰陵萧氏",
+  "aliases": [
+    "南兰陵萧氏",
+    "齐梁萧氏"
+  ],
   "category": "era",
   "listType": "curated",
   "listBasis": "依《宋书》《南齐书》《梁书》《周书》及两《唐书》，收录南朝至唐代兰陵萧氏十人：从刘宋皇舅房萧思话、南齐萧道成祖孙与萧颖胄、南梁萧衍父子与西梁萧詧，延伸至隋唐齐梁房宰相萧瑀、萧倣、萧遘。",
@@ -170,25 +196,69 @@
   "featuredOrder": 89,
   "memberGroups": [
     {
+      "id": "huangjiu",
+      "name": "皇舅房的萧思话",
+      "basis": "萧思话本传称南兰陵人，孝懿皇后弟子。《新唐书·宰相世系表》称萧卓之女为宋高祖继母，号皇舅房，卓生源之，源之生思话。",
+      "sources": [
+        {
+          "work": "宋书",
+          "part": "卷七十八·萧思话传",
+          "kind": "classic"
+        },
+        {
+          "work": "新唐书",
+          "part": "卷七十一下·宰相世系表·萧氏",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
       "id": "qi-xiaoshi",
       "name": "南齐萧氏",
-      "basis": "萧道成的长子萧赜是齐武帝，竟陵王萧子良是萧赜次子。",
+      "basis": "萧赜是齐高帝萧道成的长子，竟陵王萧子良是萧赜次子。萧颖胄是萧赤斧之子，赤斧本传称齐高帝的从祖弟。",
       "sources": [
         {
           "work": "南齐书",
-          "part": "卷三·武帝纪；卷四十·竟陵文宣王子良传",
+          "part": "卷三·武帝纪；卷四十·竟陵文宣王子良传；卷三十八·萧赤斧传附萧颖胄",
           "kind": "classic"
         }
       ]
     },
     {
       "id": "liang-xiaoshi",
-      "name": "南梁萧氏",
-      "basis": "《梁书》称萧衍之父萧顺之为齐高帝族弟，昭明太子萧统是萧衍长子。",
+      "name": "南梁萧氏与入唐的萧瑀",
+      "basis": "《梁书》称萧衍之父萧顺之为齐高帝族弟，昭明太子萧统是萧衍长子。萧詧是昭明太子第三子；萧瑀是萧詧之孙，梁明帝萧岿之子。",
       "sources": [
         {
           "work": "梁书",
           "part": "卷一·武帝纪上；卷八·昭明太子传",
+          "kind": "classic"
+        },
+        {
+          "work": "周书",
+          "part": "卷四十八·萧詧传附萧岿",
+          "kind": "classic"
+        },
+        {
+          "work": "旧唐书",
+          "part": "卷六十三·萧瑀传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "tang-qiliang",
+      "name": "唐代齐梁房的萧倣、萧遘",
+      "basis": "《新唐书·宰相世系表》称萧氏定著二房，齐梁房的宰相有俛、倣、寘、遘、瑀等人。萧遘本传称兰陵人，是萧嵩的四代孙。",
+      "sources": [
+        {
+          "work": "新唐书",
+          "part": "卷七十一下·宰相世系表·萧氏",
+          "kind": "classic"
+        },
+        {
+          "work": "旧唐书",
+          "part": "卷一百七十二·萧倣传；卷一百七十九·萧遘传",
           "kind": "classic"
         }
       ]
@@ -198,12 +268,14 @@
     {
       "id": "xiao-sihua",
       "order": 1,
+      "groupId": "huangjiu",
       "role": "南兰陵人，刘宋孝懿皇后之侄，历十二州刺史、善书弹琴的方镇名臣"
     },
     {
       "id": "xiao-daocheng",
       "order": 2,
       "groupId": "qi-xiaoshi",
+      "featured": true,
       "role": "受宋禅建立南齐，竟陵王萧子良的祖父"
     },
     {
@@ -215,39 +287,60 @@
     {
       "id": "xiao-yingzhou",
       "order": 4,
+      "groupId": "qi-xiaoshi",
       "role": "南兰陵人，萧赤斧之子，齐末在江陵举兵拥立和帝、与萧衍相应"
     },
     {
       "id": "xiao-yan",
       "order": 5,
       "groupId": "liang-xiaoshi",
+      "featured": true,
       "role": "萧顺之之子，曾与沈约、谢朓同游西邸，后来代齐建梁"
     },
     {
       "id": "xiao-tong",
       "order": 6,
       "groupId": "liang-xiaoshi",
+      "featured": true,
       "role": "梁武帝长子，常在东宫与学士论书，编《文选》三十卷"
     },
     {
       "id": "xiao-cha",
       "order": 7,
+      "groupId": "liang-xiaoshi",
       "role": "梁武帝之孙、昭明太子萧统第三子，依附西魏在江陵称帝，为西梁宣帝"
     },
     {
       "id": "xiao-yu",
       "order": 8,
+      "groupId": "liang-xiaoshi",
       "role": "萧詧之孙、梁明帝之子，入隋仕唐，贞观朝拜相并屡以刚直见称"
     },
     {
       "id": "xiao-fang",
       "order": 9,
+      "groupId": "tang-qiliang",
       "role": "兰陵萧氏齐梁房，萧俛从父弟，懿宗朝封还制书、僖宗朝入相"
     },
     {
       "id": "xiao-gou",
       "order": 10,
+      "groupId": "tang-qiliang",
       "role": "兰陵人，玄宗相萧嵩四代孙，僖宗朝拜相，终遭田令孜构陷遇害"
+    }
+  ],
+  "relatedPeople": [
+    {
+      "id": "liu-zhirong",
+      "role": "姻亲：齐高帝之妻，追尊高昭皇后"
+    },
+    {
+      "id": "xi-hui",
+      "role": "姻亲：梁武帝之妻，追尊德皇后"
+    },
+    {
+      "id": "ding-lingguang",
+      "role": "姻亲：梁武帝贵嫔，昭明太子之母"
     }
   ],
   "relations": [
@@ -265,6 +358,36 @@
       "source": "xiao-daocheng",
       "target": "xiao-ziliang",
       "type": "kin"
+    },
+    {
+      "source": "xiao-cha",
+      "target": "xiao-tong",
+      "type": "kin"
+    },
+    {
+      "source": "xiao-yan",
+      "target": "ding-lingguang",
+      "type": "ruler-subject"
+    },
+    {
+      "source": "ding-lingguang",
+      "target": "xiao-tong",
+      "type": "kin"
+    },
+    {
+      "source": "liu-zhirong",
+      "target": "xiao-daocheng",
+      "type": "kin"
+    },
+    {
+      "source": "xi-hui",
+      "target": "xiao-yan",
+      "type": "kin"
+    },
+    {
+      "source": "xiao-yan",
+      "target": "xiao-yingzhou",
+      "type": "peer"
     }
   ],
   "events": [
@@ -285,6 +408,23 @@
     "works"
   ],
   "defaultView": "overview",
+  "path": [
+    {
+      "label": "萧道成代宋",
+      "event": "xiao-daocheng-dai-song",
+      "view": "events"
+    },
+    {
+      "label": "萧衍代齐建梁",
+      "event": "xiao-yan-dai-qi",
+      "view": "events"
+    },
+    {
+      "label": "祖孙三代：萧衍、萧统、萧詧与萧瑀",
+      "person": "xiao-cha",
+      "view": "relations"
+    }
+  ],
   "sources": [
     {
       "work": "宋书",
@@ -297,8 +437,18 @@
       "kind": "classic"
     },
     {
+      "work": "南齐书",
+      "part": "卷二十·高昭刘皇后传",
+      "kind": "classic"
+    },
+    {
       "work": "梁书",
       "part": "卷一、卷二·武帝纪；卷八·昭明太子传",
+      "kind": "classic"
+    },
+    {
+      "work": "梁书",
+      "part": "卷七·高祖德皇后郗氏传、高祖丁贵嫔传",
       "kind": "classic"
     },
     {
@@ -380,6 +530,9 @@
         "nan"
       ],
       "gender": "male",
+      "activePlaces": [
+        "nanjing"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -431,6 +584,10 @@
         "nan"
       ],
       "gender": "male",
+      "activePlaces": [
+        "nanjing",
+        "shaoxing"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -471,6 +628,10 @@
         "nan"
       ],
       "gender": "male",
+      "activePlaces": [
+        "jiangling",
+        "zhenjiang"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -481,7 +642,16 @@
           "text": "萧衍",
           "personId": "xiao-yan"
         }
-      ]
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "江陵",
+            "kind": "place",
+            "id": "jiangling"
+          }
+        ]
+      }
     },
     {
       "id": "xiao-yan",
@@ -769,6 +939,10 @@
         "tang"
       ],
       "gender": "male",
+      "activePlaces": [
+        "changan",
+        "guangzhou"
+      ],
       "lane": ""
     },
     {
@@ -788,6 +962,11 @@
         "tang"
       ],
       "gender": "male",
+      "activePlaces": [
+        "chengdu",
+        "changan",
+        "taiyuan"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -798,6 +977,125 @@
           "text": "孔纬",
           "personId": "kong-wei"
         }
+      ]
+    }
+  ],
+  "relatedPeopleRecords": [
+    {
+      "id": "liu-zhirong",
+      "name": "刘智容",
+      "display": "刘智容",
+      "birth": 423,
+      "birthAccuracy": "approx",
+      "death": 472,
+      "deathAccuracy": "exact",
+      "birthNote": "生年无史料直书，由卒年与享年虚岁上推。据「宋泰豫元年殂，年五十」raw/南朝/南齊書/卷20.md:30",
+      "title": "齐高帝嫡妻，追尊高昭皇后",
+      "bio": "广陵人，祖玄之、父寿之并员外郎；母桓氏梦吞玉胜生后，时见紫光满室。年十余岁归萧道成，严正有礼法，闺门肃然，史臣以「高昭诞武，世载母仪」与裴后、王后即可妇德相比，而她实享正嫡名分于昇明前夜。\n\n宋泰豫元年殂，年五十，归葬宣帝墓侧，今称泰安陵。门生王清与墓工下锸，有白兔跃起寻失，及坟成兔还栖其上，时人多目为异徵。昇明二年赠竟陵公国夫人，三年赠齐国妃，仪同太妃；道成受禅，未改其陵寝而先申追崇之礼。\n\n建元元年追尊为高昭皇后，并赠后父金紫光禄大夫、母桓氏上虞都乡君，子弟兴道等并有拔擢。史书评南朝后妃「椒庭虚位」之叹，昭后与其二后同以贤明称而皆不得久处国母之位；在太祖创命、宫禁贬约之年，她的礼范仍被系于赞语「宣武孝则，识有先知」，与齐初俭约宫掖的改革取向相表里。\n\n齐代母后多沿宋以来册赠、别宫与山陵制度，智容身后名号为文武二代所共认：身前只是公国夫人与王妃，死后方与宣帝陵衔接，读者宜由此辨南朝礼法如何在权臣禅代之间，先以闺门秩序沉积、再以谥册收束。\n\n本传又载后弟兴道为司徒属、文蔚为豫章内史、义徽拜光禄大夫，皆于建元追尊之后叙用，使戚属有常禄而不令宫闱主政；故智容虽不及穆后之持储贰、文安之历年居中，却在齐书后妃类传里居立德之先。",
+      "categories": [
+        "consort"
+      ],
+      "primary": "consort",
+      "polity": [
+        "nan"
+      ],
+      "gender": "female",
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "萧道成",
+          "personId": "xiao-daocheng"
+        }
+      ]
+    },
+    {
+      "id": "xi-hui",
+      "name": "郗徽",
+      "display": "郗徽",
+      "birth": 468,
+      "birthAccuracy": "approx",
+      "death": 499,
+      "deathAccuracy": "exact",
+      "birthNote": "生年无史料直书，由卒年与享年虚岁上推。据「永元元年八月殂于襄陽官舍，時年三十二」raw/南朝/梁書/卷07.md:35",
+      "title": "梁武帝德皇后，早卒而追尊",
+      "bio": "高平金乡人，讳徽，祖绍为国子祭酒领东海王师，父烨太子舍人早卒。后幼而明慧，善隶书，读史传，女工无不闲习；宋后废帝将纳、齐安陆王緬又欲婚，郗氏均以女疾辞。建元未高祖始聘焉，生永兴、永世、永康三公主。史载后母方娠梦贵子、产时光照一室，家人祓除水滨，虽附灵异之说，本传正文重在才德而非征兆。\n\n建武五年高祖为雍州刺史，先之镇，后乃迎至州。至州未几，永元元年八月殂于襄阳官舍，时年三十二，归葬南东海武进县东城里山。中天监二年齐禅梁，追赠为梁公妃；高祖践阼，吏部尚书沈约议谥，以「忠和纯备」「贵而好礼」合谥德皇后，诏从之，陵曰脩陵。\n\n后母寻阳公主方娠时梦贵子、产时光照室内，巫言宜祓水滨，虽属附着，传未言死因。高祖即位追赠后父金紫光禄大夫，忠和之谥亦见议表原文；后之在雍州，正当齐季兵尘将起之际，未睹受禅而先卒，故梁初庙号多追尊之辞。\n\n今据《梁书·皇后》高祖郗皇后节叙内闱才德与襄阳之丧；中兴二年进相国、封梁公时已追赠为梁公妃，受禅后沈约议谥表其「应祥月德」「俔天作合」，而「神猷夙掩，所隔升运」，故庙谥德系追尊而非在位册立。三女名次本传明载，不增婿室世系；永元殂与受禅相隔数年，读者可见萧衍开基亦多有悼亡之痛。",
+      "categories": [
+        "consort"
+      ],
+      "primary": "consort",
+      "polity": [
+        "nan"
+      ],
+      "gender": "female",
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "沈约",
+          "personId": "shen-yue"
+        },
+        {
+          "text": "萧衍",
+          "personId": "xiao-yan"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "襄阳",
+            "kind": "place",
+            "id": "xiangyang"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ding-lingguang",
+      "name": "丁令光",
+      "display": "梁武帝丁贵嫔丁令光",
+      "birth": 485,
+      "birthAccuracy": "approx",
+      "death": 526,
+      "deathAccuracy": "exact",
+      "birthNote": "普通七年薨，年四十二，上推生年。",
+      "deathNote": "「普通七年十一月庚辰薨，殯於東宮臨雲殿，年四十二」（梁书·后妃传·高祖丁贵嫔）。",
+      "title": "梁武帝丁贵嫔，昭明太子与简文帝之母",
+      "bio": "丁令光谯国人，世居襄阳，生于樊城，有神光异、紫烟满室，故以「光」为名，相者称当大贵。高祖临州时十四岁纳入，臂有赤痣治之不灭，入宫后忽失所在。事德皇后小心祗敬，供养经案侧仿佛见神人。义师起时与昭明太子留州城，京邑平乃还建康。天监元年五月奏为贵人未拜，八月进贵嫔，位在三夫人上，居显阳殿；太子定位后有司奏母以子贵，贵嫔典章礼数同于太子，言则称令。\n\n有司奏母以子贵，谓皇储所生当以吏敬敬之，贵嫔于宫臣虽非小君，义与同太子礼，宫阉贺问宜诣神虎门奉笺，故备典章与太子不异。贵嫔性仁恕，居宫内接驭自下皆得其欢心，不好华饰，器服无珍丽，未尝为亲属私谒。高祖弘佛，贵嫔奉而行之，屏绝滋腴，长进蔬膳；受戒日甘露降于殿前方丈五尺。高祖所立经义皆得其指归，尤精《净名经》，供赐悉充法事。生昭明太子统与简文帝纲，二子皆位终储君，贵嫔以母凭子在宫闱声望益重。普通七年十一月庚辰薨，年四十二，殯于东宫临云殿，诏吏部郎张缵撰哀策，有司奏谥穆。\n\n哀策称轩纬之精、江汉之英，归于君袂而生离明，寓其诞育元良、克固大业。父仲迁天监初官至兖州刺史。太宗即位追崇曰穆太后，以贵嫔既殁而储君在位，追尊名号称穆太后，丁氏一生仁恕奉佛、礼同太子之实，遂定著于梁书后妃。",
+      "tags": [
+        "南北朝",
+        "梁"
+      ],
+      "categories": [
+        "consort"
+      ],
+      "primary": "consort",
+      "polity": [
+        "nan"
+      ],
+      "gender": "female",
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "昭明太子",
+          "personId": "xiao-tong"
+        },
+        {
+          "text": "简文帝",
+          "personId": "xiao-gang"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "襄阳",
+            "kind": "place",
+            "id": "xiangyang"
+          }
+        ]
+      },
+      "aliases": [
+        "丁令光",
+        "丁贵嫔",
+        "穆太后"
       ]
     }
   ],
@@ -821,6 +1119,78 @@
       "directed": false,
       "notes": [
         "父子，昭明太子编《文选》"
+      ],
+      "topicIds": [
+        "nanbei"
+      ]
+    },
+    {
+      "source": "xiao-cha",
+      "target": "xiao-tong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "昭明太子第三子，统后即位追尊"
+      ],
+      "topicIds": [
+        "nanbei"
+      ]
+    },
+    {
+      "source": "xiao-yan",
+      "target": "ding-lingguang",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "临州纳十四岁为贵嫔，礼同储君"
+      ],
+      "topicIds": [
+        "nanbei"
+      ]
+    },
+    {
+      "source": "ding-lingguang",
+      "target": "xiao-tong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "生昭明太子统，义师起时留州城护之"
+      ],
+      "topicIds": [
+        "nanbei"
+      ]
+    },
+    {
+      "source": "liu-zhirong",
+      "target": "xiao-daocheng",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "年十余归太祖，嫡妻，建元追尊高昭皇后"
+      ],
+      "topicIds": [
+        "nanbei"
+      ]
+    },
+    {
+      "source": "xi-hui",
+      "target": "xiao-yan",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "建元末聘为妻，早卒而追尊德皇后"
+      ],
+      "topicIds": [
+        "nanbei"
+      ]
+    },
+    {
+      "source": "xiao-yan",
+      "target": "xiao-yingzhou",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "定契起兵，遗表尊衍"
       ],
       "topicIds": [
         "nanbei"

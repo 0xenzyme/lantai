@@ -64,6 +64,7 @@ experiences:
       - work: 旧唐书
         part: 魏征传
         kind: classic
+    personalActivity: true
   - id: xuanwu-zhibian
     label: 玄武门之变后得太宗擢拔，拜谏议大夫
     year: 626
@@ -74,6 +75,7 @@ experiences:
       - work: 旧唐书
         part: 魏征传
         kind: classic
+    personalActivity: true
   - id: zhenguan-zhizhi
     label: 犯颜直谏二百余事，辅就贞观之治
     yearAccuracy: unknown

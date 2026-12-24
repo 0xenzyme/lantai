@@ -14,6 +14,10 @@ birthNote: 本传不载生年，亦无享年可推，不系生年。
 death: 231
 deathAccuracy: exact
 deathNote: 《三国志·魏书·曹真传》记真薨，谥元侯。《明帝纪》太和五年春三月大司马曹真薨。《资治通鉴》将太和五年系于公元231年。
+activePlaces:
+  - luoyang
+  - jiangling
+  - changan
 title: 魏大司马，久镇关中
 tags:
   - 三国

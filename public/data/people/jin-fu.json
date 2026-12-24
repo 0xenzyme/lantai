@@ -34,7 +34,45 @@
       "lane": "chancellor"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "kang-xi",
+      "target": "jin-fu",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 1677,
+      "notes": [
+        "康熙十六年授河道总督；二十三年南巡阅河，召入行宫慰谕，书阅河堤诗赐之（卷279·靳辅传：「十六年，授河道總督」）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "jin-fu",
+      "target": "ming-zhu",
+      "type": "contact",
+      "directed": false,
+      "notes": [
+        "辅病剧乞解任，康熙命内大臣明珠往视，传谕调治（卷279·靳辅传：「命內大臣明珠往視，傳諭調治」）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "jin-fu",
+      "target": "zhang-yushu",
+      "type": "contact",
+      "directed": false,
+      "notes": [
+        "康熙遣张玉书等阅工，遍察靳辅所缮治，还奏多守辅旧规（卷279·靳辅传：「多守輔舊規」）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    }
+  ],
   "events": [],
   "collections": [
     "lidai-zhishui"
@@ -52,6 +90,16 @@
       "work": "清史稿",
       "part": "卷7·聖祖本紀二",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "张玉书",
+      "personId": "zhang-yushu"
+    },
+    {
+      "text": "明珠",
+      "personId": "ming-zhu"
     }
   ],
   "proseLinks": {

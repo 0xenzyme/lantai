@@ -26,7 +26,20 @@
       "lane": "minister"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "wei-wenhou",
+      "target": "ximen-bao",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "魏文侯时任邺令，投巫治河伯娶妇之弊，凿十二渠引河水灌民田（《史记》卷126·滑稽列传：「魏文侯時，西門豹為鄴令」）"
+      ],
+      "topicIds": [
+        "zhanguo"
+      ]
+    }
+  ],
   "events": [],
   "collections": [
     "lidai-zhishui"
@@ -43,7 +56,15 @@
           "part": "魏世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "魏文侯",
+            "personId": "wei-wenhou"
+          }
+        ]
+      }
     },
     {
       "id": "ximenbao-hebo",
@@ -92,6 +113,12 @@
       "work": "史記",
       "part": "滑稽列傳",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "魏文侯",
+      "personId": "wei-wenhou"
     }
   ]
 }

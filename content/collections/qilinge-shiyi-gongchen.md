@@ -11,39 +11,75 @@ tags:
   - 汉宣帝
   - 功臣画像
 featuredOrder: 28
+memberGroups:
+  - id: lingbing-jiangjun
+    name: 领兵的将军
+    basis: 名录前四位都是领兵的将军：霍光为大司马大将军，张安世为卫将军，韩增为车骑将军，赵充国为后将军。霍光的题署只称霍氏，不书名。
+    sources:
+      - work: 汉书
+        part: 卷五十四《李广苏建传》，苏武传末；卷六十八《霍光金日磾传》
+        kind: classic
+  - id: sangong
+    name: 三公
+    basis: 第五至第七位是三公：魏相、丙吉都曾任丞相，杜延年为御史大夫。
+    sources:
+      - work: 汉书
+        part: 卷五十四《李广苏建传》，苏武传末；卷七十四《魏相丙吉传》；卷六十《杜周传》杜延年
+        kind: classic
+  - id: jiuqing-jinchen
+    name: 九卿与近臣
+    basis: 后四位是九卿与近臣：刘德为宗正，梁丘贺为少府，萧望之为太子太傅，苏武为典属国。
+    sources:
+      - work: 汉书
+        part: 卷五十四《李广苏建传》，苏武传末；卷三十六《楚元王传》刘德；卷八十八《儒林传》梁丘贺；卷七十一《萧望之传》
+        kind: classic
 members:
   - id: huo-guang
     order: 1
+    groupId: lingbing-jiangjun
+    featured: true
     role: 大司马大将军博陆侯，题署只称霍氏
   - id: zhang-an-shi
     order: 2
+    groupId: lingbing-jiangjun
     role: 卫将军富平侯
   - id: han-zeng
     order: 3
+    groupId: lingbing-jiangjun
     role: 车骑将军龙额侯
   - id: zhao-chongguo
     order: 4
+    groupId: lingbing-jiangjun
+    featured: true
     role: 后将军营平侯
   - id: wei-xiang
     order: 5
+    groupId: sangong
     role: 丞相高平侯
   - id: bing-ji
     order: 6
+    groupId: sangong
     role: 丞相博阳侯
   - id: du-yannian
     order: 7
+    groupId: sangong
     role: 御史大夫建平侯
   - id: liu-de-lushu
     order: 8
+    groupId: jiuqing-jinchen
     role: 宗正阳城侯
   - id: liangqiu-he
     order: 9
+    groupId: jiuqing-jinchen
     role: 少府
   - id: xiao-wang-zhi
     order: 10
+    groupId: jiuqing-jinchen
     role: 太子太傅
   - id: su-wu
     order: 11
+    groupId: jiuqing-jinchen
+    featured: true
     role: 典属国
 relatedPeople:
   - id: liu-xun
@@ -58,6 +94,72 @@ relations:
   - source: liu-xun
     target: zhao-chongguo
     type: ruler-subject
+  - source: huo-guang
+    target: du-yannian
+    type: ruler-subject
+  - source: huo-guang
+    target: liu-xun
+    type: ruler-subject
+  - source: su-wu
+    target: liu-xun
+    type: ruler-subject
+  - source: liu-xun
+    target: zhang-an-shi
+    type: ruler-subject
+  - source: liu-xun
+    target: han-zeng
+    type: ruler-subject
+  - source: liu-xun
+    target: wei-xiang
+    type: ruler-subject
+  - source: liu-xun
+    target: bing-ji
+    type: ruler-subject
+  - source: liu-xun
+    target: du-yannian
+    type: ruler-subject
+  - source: liu-xun
+    target: liu-de-lushu
+    type: ruler-subject
+  - source: liu-xun
+    target: liangqiu-he
+    type: ruler-subject
+  - source: huo-guang
+    target: zhao-chongguo
+    type: peer
+  - source: huo-guang
+    target: liu-de-lushu
+    type: peer
+  - source: huo-guang
+    target: su-wu
+    type: peer
+  - source: han-zeng
+    target: su-wu
+    type: peer
+  - source: wei-xiang
+    target: zhao-chongguo
+    type: peer
+  - source: bing-ji
+    target: huo-guang
+    type: peer
+  - source: bing-ji
+    target: zhang-an-shi
+    type: peer
+  - source: bing-ji
+    target: zhao-chongguo
+    type: peer
+  - source: bing-ji
+    target: wei-xiang
+    type: peer
+  - source: bing-ji
+    target: xiao-wang-zhi
+    type: peer
+  - source: du-yannian
+    target: su-wu
+    type: peer
+  - source: huo-guang
+    target: wei-xiang
+    type: rival
 events:
   - wudi-tuogu
   - huoguang-fei-changyiwang
@@ -69,7 +171,6 @@ views:
   - timeline
   - relations
   - events
-  - works
 defaultView: overview
 path:
   - label: 武帝临终托付霍光

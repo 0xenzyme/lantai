@@ -13,6 +13,8 @@ birthNote: 本传与献帝纪皆不载生年。建安十八年操进三女时，
 death: 237
 deathAccuracy: exact
 deathNote: 皇后纪：「魏景初元年薨，合葬禅陵」；景初元年当公元 237 年。前此青龙二年（234）三月庚寅山阳公先薨（献帝纪）。
+activePlaces:
+  - xuxia
 title: 献帝皇后，魏受禅时掷玺曰天不祚尔
 tags:
   - 东汉

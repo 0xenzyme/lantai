@@ -13,6 +13,8 @@ birth: 1047
 birthAccuracy: exact
 death: 1067
 deathAccuracy: exact
+activePlaces:
+  - xingqing
 title: 西夏毅宗，亲政去蕃礼
 sources:
   - work: 宋史

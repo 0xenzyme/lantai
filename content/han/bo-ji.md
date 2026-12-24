@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -155
 deathAccuracy: exact
 deathNote: 孝景帝前二年崩，葬南陵
+activePlaces:
+  - changan
 title: 汉文帝生母，尊为皇太后、太皇太后
 tags:
   - 西汉

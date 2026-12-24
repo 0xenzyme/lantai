@@ -13,8 +13,15 @@ primary: science
 birth: 1020
 birthAccuracy: approx
 birthNote: 《宋史》卷340记建中靖国元年卒，年八十二；按卒年虚岁倒推约生于1020，非原典明载生年。
+birthPlaceId: quanzhou
 death: 1101
 deathAccuracy: exact
+activePlaces:
+  - kaifeng
+  - zhenjiang
+  - yangzhou
+  - hangzhou
+  - nanjing
 title: 元祐宰相，造水运仪象台
 tags:
   - 北宋

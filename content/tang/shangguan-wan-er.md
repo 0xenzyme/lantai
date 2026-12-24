@@ -13,6 +13,9 @@ primary: consort
 birthAccuracy: unknown
 death: 710
 deathAccuracy: exact
+activePlaces:
+  - luoyang
+  - changan
 title: 上官昭容，掌诏命，死于唐隆之变
 tags:
   - 唐

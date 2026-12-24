@@ -12,8 +12,14 @@ primary: general
 birth: 705
 birthAccuracy: approx
 birthNote: 本传未载生年，据卒年748、享年四十五逆推。
+birthPlaceId: taiyuan
 death: 749
 deathAccuracy: exact
+activePlaces:
+  - lingwu
+  - hexi
+  - taiyuan
+  - daijun
 title: 陇右节度，天宝八载暴卒
 tags:
   - 唐

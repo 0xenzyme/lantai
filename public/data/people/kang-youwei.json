@@ -70,6 +70,42 @@
       "topicIds": [
         "qing"
       ]
+    },
+    {
+      "source": "kang-youwei",
+      "target": "yang-shenxiu",
+      "type": "contact",
+      "directed": false,
+      "notes": [
+        "御史文悌劾杨深秀传布康有为所立保国会（卷464·杨深秀传：「劾深秀傳布有為所立保國會」）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "kang-youwei",
+      "target": "lin-xu",
+      "type": "contact",
+      "directed": false,
+      "notes": [
+        "林旭为闽学会领袖，又充康有为所倡保国会会员（卷464·林旭传：「旭為閩學會領袖，又充保國會會員」）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "kang-guangren",
+      "target": "kang-youwei",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "康广仁名有溥，康有为之弟，少从兄学（卷464·康广仁传：「有為弟。少從兄學」）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
     }
   ],
   "events": [
@@ -173,6 +209,10 @@
     }
   ],
   "bioLinks": [
+    {
+      "text": "林旭",
+      "personId": "lin-xu"
+    },
     {
       "text": "谭嗣同",
       "personId": "tan-sitong"

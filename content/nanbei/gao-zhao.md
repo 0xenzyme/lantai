@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: 515
 deathAccuracy: exact
 deathNote: 「四年，世宗崩」后入省被拉杀。四年承延昌，即延昌四年，当 515。据「肇入省，壯士搤而拉殺之」raw/北朝/魏書/卷83下.md:29
+activePlaces:
+  - luoyang
 title: 宣武舅氏，入省被拉杀
 tags:
   - 南北朝
@@ -42,6 +44,19 @@ experiences:
       - work: 魏书
         part: 卷083下·外戚下
         kind: classic
+  - id: gao-zhao-gouxian-zhaoxiu
+    label: 构陷赵修之罪
+    year: 503
+    yearAccuracy: exact
+    note: 赵修恃宠骄恣，葬父奢僭；高肇与甄琛等密构成其罪，甄琛、李凭惧相连及，争助攻之，赵修由是获罪。
+    sources:
+      - work: 资治通鉴
+        part: 卷145·梁纪一
+        kind: classic
+      - work: 魏书
+        part: 卷093·列传恩幸第八十一·赵修
+        kind: classic
+    personalActivity: true
 ---
 
 高肇字首文，文昭皇太后之兄，宣武帝之舅。自云本勃海蓨人，五世祖顾于晋永嘉避乱入高丽。父飏字法修，高祖初与弟乘信等入国，待以客礼；遂纳飏女为文昭皇后，生世宗。景明初世宗追思舅氏，征肇兄弟，同日封肇平原郡公、弟显澄城郡公，未几为尚书左仆射、领吏部、尚世宗姑高平公主，迁尚书令。肇出自夷土，时望轻之，及至要职留心百揆孜孜无倦，世咸谓为能；然无亲族，颇结朋党，附者旬月超升，背者陷以大罪，因构杀北海王详，又说世宗防卫诸王殆同囚禁，并谮杀彭城王勰，朝野侧目。

@@ -121,6 +121,7 @@ experiences:
       - work: 三国志
         part: 魏书·王卫二刘傅传
         kind: classic
+    personalActivity: true
   - id: jianan22-zhengwu
     label: 建安二十二春道病卒
     year: 217

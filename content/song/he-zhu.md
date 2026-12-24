@@ -15,6 +15,8 @@ birthNote: 宋史本传不载生卒纪年。旧稿作 1052 年生，据旧稿卒
 death: 1125
 deathAccuracy: approx
 deathNote: 旧稿作宣和七年（1125）卒，年七十四，年份保留为旧稿存录；宋史本传不载卒年，故降 approx，不标 exact。
+activePlaces:
+  - taiyuan
 title: 「梅子黄时雨」的贺梅子
 tags:
   - 宋

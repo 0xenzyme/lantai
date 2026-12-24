@@ -14,6 +14,9 @@ birthNote: 原典不载生年：本传只记「二月生」，江南俗二月生
 death: 647
 deathAccuracy: exact
 deathNote: 《北史》本传承「大唐贞观四年」叙事载「二十一年，殂」，即贞观二十一年（647）
+activePlaces:
+  - changan
+  - yangzhou
 title: 炀帝湣皇后
 tags:
   - 隋

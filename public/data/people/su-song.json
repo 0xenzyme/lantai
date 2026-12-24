@@ -23,6 +23,14 @@
     "song"
   ],
   "gender": "male",
+  "birthPlaceId": "quanzhou",
+  "activePlaces": [
+    "kaifeng",
+    "zhenjiang",
+    "yangzhou",
+    "hangzhou",
+    "nanjing"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -116,5 +124,19 @@
       "part": "进仪象状",
       "kind": "classic"
     }
-  ]
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "泉州",
+        "kind": "place",
+        "id": "quanzhou"
+      },
+      {
+        "text": "扬州",
+        "kind": "place",
+        "id": "yangzhou"
+      }
+    ]
+  }
 }

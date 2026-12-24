@@ -18,6 +18,7 @@ members:
     role: 入哥舒翰河西幕府掌书记，潼关陷后驰奔行在
   - id: cen-shen
     order: 2
+    featured: true
     role: 两度出塞，官库部郎中、嘉州都督
   - id: wang-changling
     order: 3
@@ -41,6 +42,9 @@ relations:
     type: peer
   - source: wang-changling
     target: cui-hao-754
+    type: peer
+  - source: meng-hao-ran
+    target: wang-changling
     type: peer
 events:
   - anxi-duhufu

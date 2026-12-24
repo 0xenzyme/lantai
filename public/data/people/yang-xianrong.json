@@ -15,6 +15,10 @@
     "jin"
   ],
   "gender": "female",
+  "activePlaces": [
+    "luoyang",
+    "changan"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -78,7 +82,8 @@
   ],
   "events": [],
   "collections": [
-    "taishan-yangshi"
+    "taishan-yangshi",
+    "henei-simashi"
   ],
   "experiences": [
     {
@@ -233,6 +238,11 @@
     {
       "collectionId": "taishan-yangshi",
       "kind": "member"
+    },
+    {
+      "collectionId": "henei-simashi",
+      "kind": "related",
+      "role": "姻亲：晋惠帝皇后，太安元年立"
     }
   ],
   "bioLinks": [
@@ -254,8 +264,7 @@
       {
         "text": "洛阳",
         "kind": "place",
-        "id": "luoyang",
-        "occurrence": 1
+        "id": "luoyang"
       },
       {
         "text": "长安",

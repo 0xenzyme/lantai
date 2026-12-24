@@ -2,6 +2,8 @@
 id: chenliu-caishi
 status: published
 name: 陈留蔡氏
+aliases:
+  - 陈留圉蔡氏
 category: era
 listType: curated
 listBasis: 蔡邕本传写陈留圉人。蔡琰本传写陈留人、蔡邕之女。蔡谟本传写陈留考城人、出身著姓，没有写与蔡邕的亲属。蔡祐本传写其先陈留圉人、世居高平，也没有写与蔡邕的亲属。
@@ -35,10 +37,12 @@ members:
   - id: cai-yong
     order: 1
     groupId: yong-line
+    featured: true
     role: 陈留圉人；父蔡棱
   - id: cai-wenji
     order: 2
     groupId: yong-line
+    featured: true
     role: 陈留人；蔡邕之女
   - id: cai-mo
     order: 3
@@ -66,6 +70,13 @@ views:
   - events
   - works
 defaultView: overview
+path:
+  - label: 熹平石经刊刻：蔡邕如何奏求正定六经文字
+    event: xiping-shijing
+    view: events
+  - label: 父女传书：蔡邕以藏书授蔡琰
+    person: cai-wenji
+    view: relations
 sources:
   - work: 后汉书
     part: 卷六十下·蔡邕列传；卷八十四·列女传

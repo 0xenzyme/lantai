@@ -28,7 +28,68 @@
       "lane": "sunwu"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "sun-jian",
+      "target": "cheng-pu",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "从孙坚征伐，讨黄巾于宛邓、破董卓于阳人（《三国志》卷55·程普传：「從孫堅征伐，討黃巾於宛、鄧，破董卓於陽人」）"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "sun-ce",
+      "target": "cheng-pu",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "孙策攻祖郎被围，程普与一骑共蔽扞策，驱马突贼（《三国志》卷55·程普传：「普與一騎共蔽扞策」）"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "sun-quan",
+      "target": "cheng-pu",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "孙策卒，程普与张昭等共辅孙权（《三国志》卷55·程普传：「策薨，與張昭等共輔孫權」）"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "cheng-pu",
+      "target": "zhang-zhao",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "孙策卒后，二人共辅孙权（《三国志》卷55·程普传：「與張昭等共輔孫權」）"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "cheng-pu",
+      "target": "zhou-yu",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "与周瑜为左右督破曹公于乌林；普初陵侮瑜，后敬服，称与周公瑾交如饮醇醪（《三国志》卷55·程普传：「與周瑜爲左右督，破曹公於烏林」；卷54·周瑜传注引江表传：「若飲醇醪，不覺自醉」）"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    }
+  ],
   "events": [],
   "collections": [
     "chibi-zhizhan",
@@ -51,7 +112,15 @@
           "part": "卷55·程普傳",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "孙坚",
+            "personId": "sun-jian"
+          }
+        ]
+      }
     },
     {
       "id": "chengpu-sunce",
@@ -64,7 +133,15 @@
           "part": "卷55·程普傳",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "孙策",
+            "personId": "sun-ce"
+          }
+        ]
+      }
     },
     {
       "id": "chengpu-fuzhu",
@@ -82,6 +159,18 @@
       "personalActivity": true,
       "proseLinks": {
         "note": [
+          {
+            "text": "孙策",
+            "personId": "sun-ce"
+          },
+          {
+            "text": "张昭",
+            "personId": "zhang-zhao"
+          },
+          {
+            "text": "孙权",
+            "personId": "sun-quan"
+          },
           {
             "text": "江夏",
             "kind": "place",
@@ -108,7 +197,15 @@
           "kind": "classic"
         }
       ],
-      "personalActivity": true
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "周瑜",
+            "personId": "zhou-yu"
+          }
+        ]
+      }
     },
     {
       "id": "chengpu-nanjun",
@@ -131,6 +228,14 @@
       "proseLinks": {
         "note": [
           {
+            "text": "周瑜",
+            "personId": "zhou-yu"
+          },
+          {
+            "text": "孙权",
+            "personId": "sun-quan"
+          },
+          {
             "text": "江夏",
             "kind": "place",
             "id": "jiangxia"
@@ -149,6 +254,28 @@
       "work": "三國志",
       "part": "卷54·周瑜傳",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "孙坚",
+      "personId": "sun-jian"
+    },
+    {
+      "text": "孙策",
+      "personId": "sun-ce"
+    },
+    {
+      "text": "张昭",
+      "personId": "zhang-zhao"
+    },
+    {
+      "text": "孙权",
+      "personId": "sun-quan"
+    },
+    {
+      "text": "周瑜",
+      "personId": "zhou-yu"
     }
   ],
   "proseLinks": {

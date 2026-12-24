@@ -15,6 +15,9 @@ birthAccuracy: approx
 birthNote: 《晋书·成帝纪》系苏峻之反于咸和二年（327），本传称庾翼当时二十二岁，按虚岁推约生于306年；本传又载他永和元年（345）卒、年四十一，按虚岁推约生于305年。两项推算相差一年，暂据卒年与享年保留305年并标approx，尚不能确定确年。
 death: 345
 deathAccuracy: exact
+activePlaces:
+  - wuchang
+  - xiangyang
 title: 庾亮之弟，代镇武昌而谋北伐
 tags:
   - 晋

@@ -16,6 +16,10 @@ birthNote: 本传明载延熹八年薨时年七十四；生年原典无载，据
 death: 165
 deathAccuracy: exact
 deathNote: 本传明载延熹八年薨，时年七十四；资治通鉴系于延熹八年五月丙戌，薨于太尉任。
+activePlaces:
+  - luoyang
+  - xuzhou
+  - changan
 title: 杨震中子，三不惑，劾侯览具瑗
 tags:
   - 东汉

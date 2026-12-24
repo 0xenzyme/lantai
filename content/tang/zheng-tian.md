@@ -12,8 +12,14 @@ primary: chancellor
 birth: 824
 birthAccuracy: approx
 birthNote: 旧传未直载生年，据中和二年薨年五十九逆推。
+birthPlaceId: xingyang
 death: 882
 deathAccuracy: exact
+activePlaces:
+  - fengxiang
+  - changan
+  - chengdu
+  - luoyang
 title: 中和二年薨，年五十九
 tags:
   - 唐

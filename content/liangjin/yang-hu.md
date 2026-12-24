@@ -14,6 +14,10 @@ birthAccuracy: approx
 birthNote: 按卒年278与《晋书·羊祜传》享年五十八依虚岁反推；原典未明载生年，保留为推算约年。
 death: 278
 deathAccuracy: exact
+activePlaces:
+  - xiangyang
+  - luoyang
+  - jiangling
 title: 征南大将军，与陆抗对境而各保其民
 tags:
   - 西晋

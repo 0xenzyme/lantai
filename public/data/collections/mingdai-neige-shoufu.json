@@ -232,100 +232,208 @@
     "赋役"
   ],
   "featuredOrder": 21,
+  "memberGroups": [
+    {
+      "id": "neige-faqi",
+      "name": "内阁发端与三杨",
+      "basis": "永乐初解缙首直文渊阁预机务，主编《永乐大典》，为明代内阁首辅发端。其后“三杨”久居阁中：杨士奇开创票拟成例，杨荣屡随永乐帝北征，杨溥系狱十年不废读，正统初继杨士奇任首辅。",
+      "sources": [
+        {
+          "work": "明史",
+          "part": "卷一百四十七《解缙传》、卷一百四十八《杨士奇传》《杨荣传》《杨溥传》",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "tianshun-chenghua",
+      "name": "天顺、成化朝首辅",
+      "basis": "天顺朝李贤任首辅，得英宗深信，力陈时弊、整饬吏治；成化朝商辂三元及第，力谏罢撤西厂汪直。",
+      "sources": [
+        {
+          "work": "明史",
+          "part": "卷一百七十六《李贤传》《商辂传》",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "hongzhi-zhengde",
+      "name": "弘治、正德朝首辅",
+      "basis": "弘治朝刘健任首辅，与李东阳、谢迁同心辅政；正德初李东阳继任首辅，于刘瑾专权之际委曲周旋、保全士类。",
+      "sources": [
+        {
+          "work": "明史",
+          "part": "卷一百八十一《刘健传》《李东阳传》",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "dali-yi",
+      "name": "大礼议中的两任首辅",
+      "basis": "杨廷和诛江彬、定策迎立世宗，在大礼议中坚持世宗应称孝宗为皇考；张璁因大礼议受世宗倚重，三度任首辅，力革镇守中官等积弊。",
+      "sources": [
+        {
+          "work": "明史",
+          "part": "卷一百九十《杨廷和传》、卷一百九十六《张璁传》",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "jiajing-longqing",
+      "name": "嘉靖至隆庆的倾轧与更替",
+      "basis": "夏言支持曾铣收复河套，与严嵩在此事上决裂并被害；严嵩以青词得世宗信任，久任首辅；徐阶继严嵩为首辅，廓清严党积弊；隆庆时高拱任首辅兼掌吏部，与张居正支持俺答封贡。",
+      "sources": [
+        {
+          "work": "明史",
+          "part": "卷一百九十六《夏言传》、卷三百零八《严嵩传》、卷二百一十三《徐阶传》《高拱传》",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "wanli",
+      "name": "万历朝首辅",
+      "basis": "张居正继高拱主政，以考成法督办政务，当政时一条鞭法推及全国；申时行继任，行宽大调和之政；叶向高在万历末独相七年。",
+      "sources": [
+        {
+          "work": "明史",
+          "part": "卷二百一十三《张居正传》、卷二百一十八《申时行传》、卷二百四十《叶向高传》",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "chongzhen",
+      "name": "崇祯朝首辅",
+      "basis": "温体仁任首辅八年，性刻深，排挤异己而无补时局；周延儒两度任首辅，终因虚报边功与贪墨被勒令自尽。",
+      "sources": [
+        {
+          "work": "明史",
+          "part": "卷三百零八《温体仁传》《周延儒传》",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "members": [
     {
       "id": "xie-jin",
       "order": 1,
+      "groupId": "neige-faqi",
       "role": "永乐初首直文渊阁预机务，主编《永乐大典》，为明代内阁首辅发端"
     },
     {
       "id": "yang-shiqi",
       "order": 2,
+      "groupId": "neige-faqi",
+      "featured": true,
       "role": "“三杨”之首，历仕五朝，宣德、正统初任首辅，开创票拟成例"
     },
     {
       "id": "yang-rong",
       "order": 3,
+      "groupId": "neige-faqi",
       "role": "“三杨”之一，屡随永乐帝北征，长于谋断应变，辅成仁宣之治"
     },
     {
       "id": "yang-pu",
       "order": 4,
+      "groupId": "neige-faqi",
       "role": "“三杨”之一，系狱十年不废读，正统初继杨士奇任首辅"
     },
     {
       "id": "li-xian-ming",
       "order": 5,
+      "groupId": "tianshun-chenghua",
       "role": "天顺朝首辅，得英宗深信，力陈时弊、整饬吏治"
     },
     {
       "id": "shang-lu",
       "order": 6,
+      "groupId": "tianshun-chenghua",
       "role": "三元及第，成化朝任首辅，力谏罢撤西厂汪直"
     },
     {
       "id": "liu-jian",
       "order": 7,
+      "groupId": "hongzhi-zhengde",
       "role": "弘治朝首辅，与李东阳、谢迁同心辅政，世称“李公谋，刘公断”"
     },
     {
       "id": "li-dongyang",
       "order": 8,
+      "groupId": "hongzhi-zhengde",
       "role": "正德初任首辅，于刘瑾专权之际委曲周旋、保全士类"
     },
     {
       "id": "yang-tinghe",
       "order": 9,
+      "groupId": "dali-yi",
       "role": "诛江彬定策迎立世宗，在大礼议中坚持世宗应称孝宗为皇考"
     },
     {
       "id": "zhang-cong",
       "order": 10,
+      "groupId": "dali-yi",
       "role": "嘉靖朝因大礼议受世宗倚重，三度任首辅，力革镇守中官等积弊"
     },
     {
       "id": "xia-yan",
       "order": 11,
+      "groupId": "jiajing-longqing",
       "role": "支持曾铣收复河套，与严嵩在此事上决裂并被害"
     },
     {
       "id": "yan-song",
       "order": 12,
+      "groupId": "jiajing-longqing",
+      "featured": true,
       "role": "以青词得世宗信任，久任首辅，借河套之议倾陷夏言"
     },
     {
       "id": "xu-jie",
       "order": 13,
+      "groupId": "jiajing-longqing",
       "role": "继严嵩为首辅，廓清严党积弊，与张居正商议世宗遗诏"
     },
     {
       "id": "gao-gong",
       "order": 14,
+      "groupId": "jiajing-longqing",
       "role": "隆庆时任首辅兼掌吏部，与张居正支持俺答封贡"
     },
     {
       "id": "zhang-juzheng",
       "order": 15,
+      "groupId": "wanli",
+      "featured": true,
       "role": "继高拱主政，以考成法督办政务，当政时一条鞭法推及全国"
     },
     {
       "id": "shen-shixing",
       "order": 16,
+      "groupId": "wanli",
       "role": "继张居正为首辅，行宽大调和之政，周旋于神宗与言官之间"
     },
     {
       "id": "ye-xianggao",
       "order": 17,
+      "groupId": "wanli",
       "role": "万历末独相七年，天启初再任首辅，调护东林与朝局"
     },
     {
       "id": "wen-tiren",
       "order": 18,
+      "groupId": "chongzhen",
       "role": "崇祯朝任首辅八年，性刻深，排挤异己而无补时局"
     },
     {
       "id": "zhou-yanru",
       "order": 19,
+      "groupId": "chongzhen",
       "role": "崇祯朝两度任首辅，终因虚报边功与贪墨被勒令自尽"
     }
   ],
@@ -349,6 +457,76 @@
       "source": "xia-yan",
       "target": "xu-jie",
       "type": "peer"
+    },
+    {
+      "source": "xie-jin",
+      "target": "yang-shiqi",
+      "type": "peer"
+    },
+    {
+      "source": "yang-rong",
+      "target": "yang-shiqi",
+      "type": "peer"
+    },
+    {
+      "source": "yang-pu",
+      "target": "yang-shiqi",
+      "type": "peer"
+    },
+    {
+      "source": "yang-pu",
+      "target": "yang-rong",
+      "type": "peer"
+    },
+    {
+      "source": "li-dongyang",
+      "target": "liu-jian",
+      "type": "peer"
+    },
+    {
+      "source": "li-dongyang",
+      "target": "yang-tinghe",
+      "type": "peer"
+    },
+    {
+      "source": "yan-song",
+      "target": "zhang-juzheng",
+      "type": "peer"
+    },
+    {
+      "source": "shen-shixing",
+      "target": "zhang-juzheng",
+      "type": "peer"
+    },
+    {
+      "source": "yang-tinghe",
+      "target": "zhang-cong",
+      "type": "rival"
+    },
+    {
+      "source": "xia-yan",
+      "target": "zhang-cong",
+      "type": "rival"
+    },
+    {
+      "source": "xia-yan",
+      "target": "yan-song",
+      "type": "rival"
+    },
+    {
+      "source": "xu-jie",
+      "target": "zhang-cong",
+      "type": "rival"
+    },
+    {
+      "source": "gao-gong",
+      "target": "xu-jie",
+      "type": "rival"
+    },
+    {
+      "source": "wen-tiren",
+      "target": "zhou-yanru",
+      "type": "rival"
     }
   ],
   "events": [
@@ -368,6 +546,28 @@
     "works"
   ],
   "defaultView": "overview",
+  "path": [
+    {
+      "label": "三杨：票拟怎样成例",
+      "person": "yang-shiqi",
+      "view": "members"
+    },
+    {
+      "label": "大礼议：杨廷和与张璁",
+      "event": "dali-yi",
+      "view": "events"
+    },
+    {
+      "label": "夏言与严嵩：河套之议的决裂",
+      "person": "xia-yan",
+      "view": "relations"
+    },
+    {
+      "label": "张居正：考成法与一条鞭法",
+      "event": "yitiaobian-fa",
+      "view": "events"
+    }
+  ],
   "sources": [
     {
       "work": "明史",
@@ -407,6 +607,9 @@
         "ming"
       ],
       "gender": "male",
+      "activePlaces": [
+        "nanjing"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -447,6 +650,11 @@
         "ming"
       ],
       "gender": "male",
+      "activePlaces": [
+        "beijing",
+        "nanjing",
+        "jiangxia"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -461,7 +669,16 @@
           "text": "于谦",
           "personId": "yu-qian"
         }
-      ]
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "江夏",
+            "kind": "place",
+            "id": "jiangxia"
+          }
+        ]
+      }
     },
     {
       "id": "yang-rong",
@@ -486,6 +703,11 @@
         "ming"
       ],
       "gender": "male",
+      "birthPlaceId": "jianzhou-fujian",
+      "activePlaces": [
+        "beijing",
+        "nanjing"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -509,7 +731,7 @@
       "birthAccuracy": "approx",
       "death": 1446,
       "deathAccuracy": "exact",
-      "birthNote": "本传不载生年，仅记\"十一年七月，溥卒，年七十五\"；1372 为自正统十一年（1446）卒按虚岁逆推的约数，非原典明文。",
+      "birthNote": "本传不载生年，仅记\"十一年七月，溥卒，年七十五\"；1372 为自正统十一年（1446）卒按虚岁逆推的约数，非原典明文。籍里石首，明属荆州府，今湖北石首。",
       "deathNote": "本传载\"十一年七月，溥卒，年七十五，赠太师，谥文定\"；《英宗前纪》系杨溥卒于正统十一年（1446）七月庚辰。",
       "title": "三杨之一，狱十年而不废读",
       "bio": "杨溥字弘济，石首人，与杨荣同举进士，授编修。永乐初侍皇太子为洗马，太子读《汉书》，称张释之贤，他答：\"释之诚贤，非文帝宽仁，未得行其志也。\"又采文帝事编类以献，太子大悦。仁宗为太子时被谗，宫僚多死诏狱。永乐十二年（1414），东宫遣使迎帝迟，成祖怒，黄淮逮至北京系狱；及金问至，帝益怒：\"问何人，得侍太子！\"事连杨溥，逮系锦衣卫狱，家人供食数绝，帝意不可测，旦夕且死。他愈益发奋，读书不辍，系狱十年，读经史诸子数周。\n\n永乐二十二年（1424）仁宗即位，释溥出狱，擢翰林学士，尝密疏言事，帝褒答之，赐钞币，又念其由己故久困，尤加怜惜。洪熙元年（1425）正月建弘文阁，命儒臣入直，杨溥掌阁事，亲授阁印，说：\"朕用卿左右，非止学问。欲广知民事，为治道辅。有所建白，封识以进。\"寻进太常卿。宣宗即位，弘文阁罢，召入内阁，与杨士奇等共典机务，居四年以母丧去，起复，宣德九年（1434）迁礼部尚书，学士值内阁如故。\n\n英宗初立（1435），他与士奇、荣请开经筵，豫择讲官必取学识平正、言行端谨、老成达大体者，又请慎选宫中朝夕侍从内臣，张太后大喜。太后尝坐便殿，帝西向立，召英国公张辅及士奇、荣、溥、尚书胡濙入，谕曰：\"卿等老臣，嗣君幼，幸同心共安社稷。\"又召溥前曰：\"仁宗皇帝念卿忠，屡加叹息，不意今尚见卿。\"溥感泣，太后亦泣，左右皆悲怆。正统三年（1438）《宣宗实录》成，进少保、武英殿大学士；溥后士奇、荣二十余年入阁，至是乃与之并。是时王振尚未横，天下清平，中外臣民翕然称\"三杨\"，以居第目之，士奇曰西杨，荣曰东杨，溥尝自署郡望曰南郡，因号\"南杨\"。\n\n溥质直廉静，无城府，性恭谨，每入朝循墙而走；诸大臣论事争可否，或至违言，他平心处之，诸大臣皆叹服。时谓士奇有学行，荣有才识，溥有雅操，皆人所不及。正统六年（1441）归省墓，寻还。及杨荣、杨士奇相继卒，在阁者马愉、高谷、曹鼐皆后进望轻，溥孤立，王振益用事。正统十一年（1446）七月卒，年七十五，赠太师，谥文定。后三年，王振遂导英宗北征，陷土木，几至大乱，时人追思此三人者在，当不至此；后起者争暴其短，以为依违中旨，酿成贼奄之祸，亦过刻之端也。史赞称三人逮事四朝，为时耆硕，明称贤相，必首三杨。",
@@ -524,6 +746,11 @@
         "ming"
       ],
       "gender": "male",
+      "birthPlaceId": "jiangling",
+      "activePlaces": [
+        "beijing",
+        "nanjing"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -565,7 +792,7 @@
       "birthAccuracy": "approx",
       "death": 1466,
       "deathAccuracy": "exact",
-      "birthNote": "《明史》本传不载生年，只记成化二年（1466）冬卒，年五十九；1408 按本库虚岁口径逆推，作约年。",
+      "birthNote": "《明史》本传不载生年，只记成化二年（1466）冬卒，年五十九；1408 按本库虚岁口径逆推，作约年。籍里邓州，明属南阳府，今河南邓州。",
       "deathNote": "《明史》本传：成化二年三月遭父丧，诏起复，遂视事，其年冬卒，年五十九，赠太师，谥文达。",
       "title": "天顺朝的内阁之望",
       "bio": "李贤，字原德，邓州人。举乡试第一，宣德八年成进士，奉命察蝗灾于河津，授验封主事，少师杨士奇欲一见，他竟不往。正统初上言塞外降人居京师者盈万、一降人月俸当京官十七员半，请「宜渐出之外，省冗费，且消患未萌」，帝不能用；又言诰敕限以九年则「无以劝臣下」，请仍三年便，从之。迁考功郎中，改文选，扈从北征，师覆脱还。\n\n景泰二年二月，上正本十策，曰勤圣学、顾箴警、戒嗜欲、绝玩好、慎举措、崇节俭、畏天变、勉贵近、振士风、结民心，帝善之，命翰林写置左右，备省览，寻又陈车战火器之利，帝颇采纳。是冬擢兵部右侍郎，转户部；也先数贡马，他谓辇金帛以强寇自弊非策，因陈边备废弛状，于谦请下其章厉诸将。转吏部，采古二十二君行事可法者，为《鉴古录》上之。英宗复位，命兼翰林学士，入直文渊阁，与徐有贞同预机务，未几进尚书，帝深眷之；山东饥，有贞虑颁振多中饱，贤曰「虑中饱而不贷，坐视民死，是因噎废食也」，帝遂命增银。\n\n石亨、曹吉祥与有贞争权，并忌贤，诉于帝，下二人狱；会有风雷变，得释，谪福建参政，未行，王翱奏贤可大用，遂留为吏部左侍郎，逾月复尚书，直内阁如故。亨知帝向贤，佯与交欢，贤深自匿，非宣召不入，而帝益亲贤，顾问无虚日。帝屏人问此辈干政为之奈何，贤劝「陛下惟独断，则趋附自息」「愿制之以渐」；及亨得罪，帝问「夺门」事，贤对「『迎驾』则可，『夺门』岂可示后」，帝悟，诏自今章奏勿用「夺门」字，并议革冒功者四千余人。曹钦之反，击贤东朝房，执将杀之，逼草奏释己罪，赖王翱救乃免；他裹伤入见，密疏请擒贼党，特加太子太保。门达用事，锦衣官校恣横，贤累请禁止，达衔之次骨，因袁彬狱陷贤，贤几不免。\n\n终天顺之世，贤为首辅，吕原、彭时佐之，委任最专，所荐引年富、轩輗、王竑、李秉、姚夔等皆为名臣，「自三杨以来，得君无如贤者」。英宗不豫，有间东宫者，帝颇惑之，密告贤，贤顿首曰「此大事，愿陛下三思」，帝曰「然则必传位太子乎」，贤又顿首曰「宗社幸甚」，帝起立召太子至，谗竟不行。景帝崩，将以汪后殉葬，用贤言而止；惠帝少子幽禁已六十年，英宗怜欲赦之，贤曰「此尧、舜用心也」，帝意乃决。宪宗即位，进少保、华盖殿大学士，知经筵事，偕同官请放还浣衣局没官妇女，中外欣悦。成化二年三月遭父丧，诏起复，三辞不许，遂视事，其年冬卒，年五十九，帝震悼，赠太师，谥文达。然他抑叶盛、挤岳正、不救罗伦，尤为世所惜；赞曰「李贤以一身搘拄其间，沛然若有余」，宪、孝之世名臣相望，「犹多贤所识拔」。",
@@ -580,6 +807,10 @@
         "ming"
       ],
       "gender": "male",
+      "birthPlaceId": "wancheng",
+      "activePlaces": [
+        "beijing"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -615,6 +846,9 @@
         "ming"
       ],
       "gender": "male",
+      "activePlaces": [
+        "beijing"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -700,7 +934,7 @@
       "birthAccuracy": "approx",
       "death": 1516,
       "deathAccuracy": "approx",
-      "birthNote": "本传不书生年，只记天顺八年（1464）成进士年十八；1447 按本库虚岁口径逆推，作约年。",
+      "birthNote": "本传不书生年，只记天顺八年（1464）成进士年十八；1447 按本库虚岁口径逆推，作约年。籍里茶陵，明为茶陵州，属长沙府，今湖南茶陵。",
       "deathNote": "本传不书卒年，只记致仕后「又四年卒，年七十」；《明史·武宗本纪》明载正德七年（1512）十二月丁卯致仕，又四年推得正德十一年（1516），与年七十互证，作约年。",
       "title": "茶陵诗派的宗主",
       "bio": "李东阳，字宾之，湖广茶陵人，以戍籍居京师。他四岁作径尺书，景帝召试，喜而抱膝赐果钞；后两召讲《尚书》大义，称旨，命入京学。天顺八年（1464），年十八成进士，选庶吉士，授编修，累迁侍讲学士，充东宫讲官。他事父淳孝。初官翰林，常饮酒至夜深，父不寝忍寒待归，他自此终身不夜饮于外。弘治四年《宪宗实录》成，东阳由左庶子兼侍讲学士进太常少卿。五年旱灾求言，他摘《孟子》七篇大义、附时政得失，累数千言上疏；孝宗称善，擢礼部右侍郎兼侍读学士，入阁专典诰敕。八年直文渊阁参预机务，与谢迁同日登用。\n\n弘治中，他进太子少保、礼部尚书兼文渊阁大学士。孝宗数召阁臣议政，东阳与首辅刘健等竭心献纳，时政阙失必尽言极谏；工古文，阁中疏草多出其手，「疏出，天下传诵」。弘治十七年阙里庙重建成，东阳奉命往祭，返朝疏陈天津麦禾失收、江南浙东流民、军伍空虚、库无旬日之储，言「容隐之端甚小，蒙蔽之祸甚深」，乞内外条奏采择、断在必行，孝宗嘉叹，悉付所司。明年孝宗崩，他与刘健、谢迁同受顾命。\n\n武宗立，刘瑾入司礼，东阳与健、迁即日辞位；中旨去健、迁，独留东阳。东阳耻之，再疏请去，不许。健、迁欲诛瑾，词甚厉，惟东阳稍缓，故独留。临行祖饯，东阳泣下，刘健正色道：「何泣为？使当日力争，与我辈同去矣。」瑾既得志，务摧抑缙绅，焦芳入阁助之虐，东阳悒悒不得志，亦委蛇避祸。凡瑾所为乱政，他弥缝其间，亦多所补救。崔璿、姚祥、张瑋因违制乘肩舆、从者索驿马而荷重校，东阳力救后谪戍；安奎、张彧因核边饷失瑾意亦荷重校，东阳力救后释为民。刘健、谢迁、刘大夏、杨一清几遭危祸，皆赖东阳解救。然气节之士多非之，侍郎罗玘上书劝其早退，至请削门生籍，他俯首长叹而已。五年秋瑾诛，东阳上疏自列，称「因循隐忍，所损亦多」，并交代曾被驳改诏敕、持回私室另拟或逼迫他人落橐，导致真假混淆、无从别白；他认为理宜黜罢，帝慰留之。\n\n此后张永、魏彬、马永成、谷大用等仍用事，帝嬉游如故，又议大兴豹房、建禁中寺观，东阳等屡谏不报。正德七年京师与山西、陕西、云南、福建相继地震，东阳屡疏极谏，帝不听。帝欲调宣府军三千入卫，东阳等力持不奉诏，次日帝仍以内降行之。正德七年冬，他以老疾乞休，至是始许，赐敕、给廪隶如故事；又四年卒，年七十，赠太师，谥文正。他为文典雅流丽，朝廷大著作多出其手，工篆隶书，碑版篇翰流播四裔；奖成后进，推挽才彦，「自明兴以来，宰臣以文章领袖缙绅者，杨士奇后，东阳而已」。立朝五十年，清节不渝；罢政居家，请诗文书篆者填塞户限，颇资以给朝夕，夫人笑曰「今日设客，可使案无鱼菜耶」，乃欣然命笔。《明史》赞曰：「李东阳以依违蒙诟，然善类赖以扶持，所全不少。」",
@@ -716,6 +950,10 @@
         "ming"
       ],
       "gender": "male",
+      "birthPlaceId": "changsha",
+      "activePlaces": [
+        "beijing"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -832,6 +1070,10 @@
         "ming"
       ],
       "gender": "male",
+      "activePlaces": [
+        "beijing",
+        "nanjing"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -943,6 +1185,10 @@
         {
           "text": "夏言",
           "personId": "xia-yan"
+        },
+        {
+          "text": "张经",
+          "personId": "zhang-jing"
         },
         {
           "text": "徐阶",
@@ -1251,6 +1497,9 @@
         "ming"
       ],
       "gender": "male",
+      "activePlaces": [
+        "beijing"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -1292,6 +1541,10 @@
         "ming"
       ],
       "gender": "male",
+      "activePlaces": [
+        "beijing",
+        "nanjing"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -1311,6 +1564,42 @@
     }
   ],
   "resolvedRelations": [
+    {
+      "source": "yang-rong",
+      "target": "yang-shiqi",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "同为三杨，历事四朝"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "yang-pu",
+      "target": "yang-shiqi",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "同为三杨，共成仁宣之治"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "li-dongyang",
+      "target": "liu-jian",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "同为顾命之臣，同心辅政"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
     {
       "source": "xu-jie",
       "target": "yan-song",
@@ -1338,6 +1627,90 @@
       ]
     },
     {
+      "source": "shen-shixing",
+      "target": "zhang-juzheng",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "同为万历初政的内阁重臣"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "wen-tiren",
+      "target": "zhou-yanru",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "同在崇祯朝，体仁欲倾延儒"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "xie-jin",
+      "target": "yang-shiqi",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "同直文渊阁预机务，仁宗出缙疏示之"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "yang-pu",
+      "target": "yang-rong",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "同举进士同直内阁，与溥并称三杨"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "li-dongyang",
+      "target": "yang-tinghe",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "正德中援廷和共事，倚以自强"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "xia-yan",
+      "target": "yan-song",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "香叶冠邀宠倾夏言，构河套狱杀之"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "xia-yan",
+      "target": "zhang-cong",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "言数事讦孚敬，孚敬构薛侃狱害言"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
       "source": "xia-yan",
       "target": "xu-jie",
       "type": "peer",
@@ -1351,11 +1724,59 @@
     },
     {
       "source": "xu-jie",
+      "target": "zhang-cong",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "议去孔子王号，抗辩不屈，被斥延平"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "gao-gong",
+      "target": "xu-jie",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "齐康劾阶互攻，拱再出尽夺其田"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "xu-jie",
       "target": "zhang-juzheng",
       "type": "peer",
       "directed": false,
       "notes": [
         "阶草遗诏，引居正共谋"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "yang-tinghe",
+      "target": "zhang-cong",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "兴王邦奇狱构陷廷和"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "yan-song",
+      "target": "zhang-juzheng",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "嵩忌阶，善阶者避匿，然器居正"
       ],
       "topicIds": [
         "ming"

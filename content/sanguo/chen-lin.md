@@ -50,12 +50,18 @@ works:
 experiences:
   - id: hejin-zhubu-jian
     label: 为何进主簿谏召外兵
-    yearAccuracy: unknown
+    year: 189
+    yearAccuracy: exact
+    yearNote: 《资治通鉴》卷五十九系何进召外兵、陈琳谏阻于中平六年，即公元189年。
     note: 琳谏进以四方猛将劫太后失策，进不纳竟取祸。本传不系年。
     sources:
       - work: 三国志
         part: 魏书·王卫二刘傅传
         kind: classic
+      - work: 资治通鉴
+        part: 卷059·汉纪五十一
+        kind: classic
+    personalActivity: true
   - id: yuanshao-dianwen
     label: 依袁绍典掌文章
     yearAccuracy: unknown

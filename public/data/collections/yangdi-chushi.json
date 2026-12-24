@@ -64,6 +64,9 @@
   "id": "yangdi-chushi",
   "status": "published",
   "name": "阳翟褚氏",
+  "aliases": [
+    "河南阳翟褚氏"
+  ],
   "category": "era",
   "listType": "curated",
   "listBasis": "褚裒、褚蒜子、褚灵媛、褚渊的本传都写河南阳翟。褚蒜子本传写父亲褚裒。褚灵媛本传只写义兴太守褚爽之女。褚渊本传写祖褚秀之、父褚湛之。三支没有互指亲属。褚遂良的「褚河南」是封号，本传没有写阳翟，不收。",
@@ -132,8 +135,9 @@
     {
       "id": "chu-yuan",
       "order": 4,
+      "featured": true,
       "groupId": "yuan-line",
-      "role": "河南阳翟人；祖褚秀之、父褚湛之"
+      "role": "河南阳翟人，祖褚秀之、父褚湛之"
     }
   ],
   "relations": [
@@ -154,6 +158,28 @@
     "relations"
   ],
   "defaultView": "overview",
+  "path": [
+    {
+      "label": "褚裒：康献皇后之父",
+      "person": "chu-pou",
+      "view": "members"
+    },
+    {
+      "label": "褚蒜子：以皇太后临朝",
+      "person": "chu-suanzi",
+      "view": "relations"
+    },
+    {
+      "label": "褚灵媛：恭帝皇后",
+      "person": "chu-lingyuan",
+      "view": "members"
+    },
+    {
+      "label": "褚渊：祖褚秀之、父褚湛之",
+      "person": "chu-yuan",
+      "view": "members"
+    }
+  ],
   "sources": [
     {
       "work": "晋书",
@@ -195,6 +221,13 @@
         "jin"
       ],
       "gender": "male",
+      "activePlaces": [
+        "nanjing",
+        "zhenjiang",
+        "xuzhou",
+        "jiujiang",
+        "nanchang"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -247,6 +280,9 @@
         "jin"
       ],
       "gender": "female",
+      "activePlaces": [
+        "nanjing"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -281,6 +317,9 @@
         "jin"
       ],
       "gender": "female",
+      "activePlaces": [
+        "nanjing"
+      ],
       "lane": "",
       "aliases": [
         "褚灵媛"
@@ -310,6 +349,9 @@
         "nan"
       ],
       "gender": "male",
+      "activePlaces": [
+        "nanjing"
+      ],
       "lane": "",
       "bioLinks": [
         {

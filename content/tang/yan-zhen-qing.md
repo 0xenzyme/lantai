@@ -65,6 +65,7 @@ experiences:
       - work: 旧唐书
         part: 卷128·列传第七十八
         kind: classic
+    personalActivity: true
   - id: jianzhong-xuanwei
     label: 使宣慰李希烈
     year: 783
@@ -74,6 +75,7 @@ experiences:
       - work: 旧唐书
         part: 卷128·列传第七十八
         kind: classic
+    personalActivity: true
   - id: xingyuan-martyrdom
     label: 缢死于龙兴寺
     year: 784

@@ -14,6 +14,9 @@ birthAccuracy: approx
 birthNote: 生年无史料直书，由卒年与享年虚岁上推。据「二十六年，車駕拜京陵…暴卒，時年五十三」raw/南朝/宋書/卷63.md:76
 death: 449
 deathAccuracy: exact
+activePlaces:
+  - nanjing
+  - hangzhou
 title: 宋文帝所倚，官至中领军
 sources:
   - work: 宋书

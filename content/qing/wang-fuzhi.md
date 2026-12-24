@@ -15,6 +15,8 @@ birth: 1619
 birthAccuracy: exact
 death: 1692
 deathAccuracy: exact
+activePlaces:
+  - guilin
 title: 船山遗书
 tags:
   - 清

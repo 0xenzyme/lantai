@@ -24,6 +24,9 @@
     "han"
   ],
   "gender": "male",
+  "activePlaces": [
+    "wusun"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -118,7 +121,16 @@
           "kind": "classic"
         }
       ],
-      "personalActivity": true
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "乌孙",
+            "kind": "place",
+            "id": "wusun"
+          }
+        ]
+      }
     },
     {
       "id": "zhu-fanqiu",
@@ -185,8 +197,7 @@
       {
         "text": "乌孙",
         "kind": "place",
-        "id": "wusun",
-        "occurrence": 1
+        "id": "wusun"
       }
     ]
   }

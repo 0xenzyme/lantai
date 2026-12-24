@@ -22,6 +22,11 @@
     "ming"
   ],
   "gender": "male",
+  "activePlaces": [
+    "beijing",
+    "nanjing",
+    "jiangxia"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -330,5 +335,14 @@
       "text": "于谦",
       "personId": "yu-qian"
     }
-  ]
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "江夏",
+        "kind": "place",
+        "id": "jiangxia"
+      }
+    ]
+  }
 }

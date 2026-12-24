@@ -127,21 +127,22 @@ function bioHtml(person: PersonDetail): string {
   return `<div class="lt-person-bio">${paragraphs.map((text) => `<p class="lt-prose">${text}</p>`).join('')}</div>`;
 }
 
-/** 年份与精度并作一格：有注记时整格是展开项，展开后注记通栏。 */
-function experienceWhen(item: PersonExperience, yearLink: string): string {
+/** 年份与精度并作一格：有注记时整格是展开项，展开后注记通栏；禁止在 summary 内嵌套链接。 */
+function experienceWhen(item: PersonExperience, date: string, yearHref?: string): string {
   const accuracy = item.yearAccuracy && item.yearAccuracy !== 'unknown' ? item.yearAccuracy : undefined;
   const mark = accuracy ? credibilityBadge(accuracy) : '';
   if (item.yearNote) {
-    return `<details class="lt-year-note lt-experience-year"><summary>${yearLink}${mark}</summary><p>${escapeHtml(item.yearNote)}</p></details>`;
+    const yearJump = yearHref ? ` <a href="${yearHref}" data-site-link>查看当年</a>` : '';
+    return `<details class="lt-year-note lt-experience-year"><summary>${date}${mark}</summary><p>${escapeHtml(item.yearNote)}${yearJump}</p></details>`;
   }
-  return `<div class="lt-experience-year">${yearLink}${mark}</div>`;
+  const yearLabel = yearHref ? `<a href="${yearHref}" data-site-link>${date}</a>` : date;
+  return `<div class="lt-experience-year">${yearLabel}${mark}</div>`;
 }
 
 /** 经历一人一事一行：年份与精度、标题与地点、事由与出处各占一栏；标题就是事件名时，标题直接链到事件。 */
 function experienceItem(item: PersonExperience, dated: boolean, eventName?: string): string {
   const date = dated ? formatEventRange(item) : '';
-  const yearLink =
-    item.personalActivity && dated ? `<a href="/year/${item.year}#year-activities" data-site-link>${date}</a>` : date;
+  const yearHref = item.personalActivity && dated ? `/year/${item.year}#year-activities` : undefined;
   const event = eventName
     ? entityLink(
         'event',
@@ -156,7 +157,7 @@ function experienceItem(item: PersonExperience, dated: boolean, eventName?: stri
     !dated && item.yearNote
       ? `<details class="lt-year-note"><summary>年份说明</summary><p>${escapeHtml(item.yearNote)}</p></details>`
       : '';
-  return `<li id="experience-${escapeHtml(item.id)}">${dated ? experienceWhen(item, yearLink) : ''}<div class="lt-person-experience-heading"><h3>${title}</h3>${item.place ? `<p class="lt-data lt-person-experience-place">${escapeHtml(item.place)}</p>` : ''}${title === event ? '' : event}</div><div class="lt-person-experience-copy"><p class="lt-person-experience-note">${linkedProse(item, 'note', item.note)}</p>${undatedNote}${accuracyNote(item.endYearAccuracy, item.endYearNote, '结束')}${expandableSources(item.sources)}</div></li>`;
+  return `<li id="experience-${escapeHtml(item.id)}">${dated ? experienceWhen(item, date, yearHref) : ''}<div class="lt-person-experience-heading"><h3>${title}</h3>${item.place ? `<p class="lt-data lt-person-experience-place">${escapeHtml(item.place)}</p>` : ''}${title === event ? '' : event}</div><div class="lt-person-experience-copy"><p class="lt-person-experience-note">${linkedProse(item, 'note', item.note)}</p>${undatedNote}${accuracyNote(item.endYearAccuracy, item.endYearNote, '结束')}${expandableSources(item.sources)}</div></li>`;
 }
 
 /** 作品一件一行：书名与体裁、年份与精度、说明与出处；没有年份时说明紧接书名。 */

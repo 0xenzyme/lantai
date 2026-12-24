@@ -57,6 +57,7 @@ experiences:
       - work: 晋书
         part: 谢安传
         kind: classic
+    personalActivity: true
   - id: feishui-zhizhan
     label: 淝水之战
     yearAccuracy: unknown
@@ -88,6 +89,7 @@ experiences:
       - work: 资治通鉴
         part: 卷一百六·晋纪二十八
         kind: classic
+    personalActivity: true
 ---
 
 陈郡阳夏人，字安石，裒之子。四岁时桓彝见而叹曰「此儿风神秀彻，后当不减王东海」；弱冠诣王蒙清言，蒙称其「亹亹，为来逼人」，王导深器之，由是少有重名。初辟司徒府、除佐著作郎，以疾辞；寓居会稽，与王羲之及高阳许询、桑门支遁游处，出则渔弋山水，入则言咏属文，无处世意。后除尚书郎、琅邪王友，不起；有司奏其历年不至，禁锢终身，遂栖迟东土。尝与孙绰等泛海，风起浪涌，诸人并惧，安吟啸自若，众咸服其雅量。

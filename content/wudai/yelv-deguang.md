@@ -13,6 +13,11 @@ birth: 902
 birthAccuracy: exact
 death: 947
 deathAccuracy: exact
+activePlaces:
+  - shangjing-liao
+  - taiyuan
+  - yangcheng-baituan
+  - kaifeng
 title: 得燕云之君，卒于杀胡林
 tags:
   - 契丹
@@ -38,6 +43,7 @@ experiences:
       - work: 辽史
         part: 卷3·太宗本纪
         kind: classic
+    personalActivity: true
   - id: yanyun-shiliuzhou-gerang
     label: 割燕云十六州
     yearAccuracy: unknown

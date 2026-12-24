@@ -10,8 +10,11 @@ categories:
   - consort
 primary: consort
 birthAccuracy: unknown
+birthPlaceId: changan
 death: 710
 deathAccuracy: exact
+activePlaces:
+  - changan
 title: 唐隆元年为乱兵所杀
 tags:
   - 唐
@@ -41,6 +44,7 @@ experiences:
       - work: 旧唐书
         part: 卷51·后妃上 韦庶人
         kind: classic
+    personalActivity: true
   - id: tanglong-beisha
     label: 临朝摄政，唐隆之变被杀
     year: 710
@@ -50,6 +54,7 @@ experiences:
       - work: 旧唐书
         part: 卷51·后妃上 韦庶人
         kind: classic
+    personalActivity: true
 ---
 
 韦氏为京兆万年人，祖弘表曾任曹王府典军。中宗为太子时纳她为妃，嗣圣元年立为皇后；同年中宗被废，她随行迁居房州。中宗听闻制使到来，常惶恐欲自杀，韦氏劝他说祸福相倚、何必急于一死，二人在房州多年同历艰危。安乐公主在房州出生，皇帝曾脱衣包裹她，名为裹儿，格外宠爱。

@@ -32,7 +32,57 @@
       "lane": "literati"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "wei-zheng",
+      "target": "xue-ji",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "薛稷是魏征的外孙；魏征家多藏虞世南、褚遂良书迹，稷锐精临仿遂以书名（新唐书卷98·薛收传附薛稷：「稷外祖魏征家多藏虞、褚書」）"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    },
+    {
+      "source": "li-long-ji",
+      "target": "xue-ji",
+      "type": "rival",
+      "directed": false,
+      "since": 713,
+      "notes": [
+        "先天二年薛稷与太平公主等谋废太子，事败赐死万年狱（新唐书卷98·薛收传附薛稷：「竇懷貞誅，稷以知本謀，賜死萬年獄」）"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    },
+    {
+      "source": "tai-ping-gong-zhu",
+      "target": "xue-ji",
+      "type": "contact",
+      "directed": false,
+      "notes": [
+        "薛稷为太平公主党，先天二年与其同谋废太子（新唐书卷83·太平公主传：「中書令蕭至忠崔湜、太子少保薛稷、雍州長史李晉」）"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    },
+    {
+      "source": "guo-yuanzhen",
+      "target": "xue-ji",
+      "type": "contact",
+      "directed": false,
+      "notes": [
+        "郭元振十六岁时与薛稷、赵彦昭同为太学生（新唐书卷122·郭震传：「十六，與薛稷、趙彥昭同為太學生」）"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    }
+  ],
   "events": [],
   "collections": [
     "tangdai-shufajia"
@@ -58,7 +108,15 @@
           "part": "卷098·薛收傳附薛稷",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "魏征",
+            "personId": "wei-zheng"
+          }
+        ]
+      }
     },
     {
       "id": "xueji-xiang",
@@ -77,7 +135,8 @@
           "part": "卷209",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "xueji-jinguogong",
@@ -119,7 +178,15 @@
           "part": "卷210",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "太平公主",
+            "personId": "tai-ping-gong-zhu"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -147,6 +214,20 @@
       "work": "資治通鑑",
       "part": "卷210",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "魏征",
+      "personId": "wei-zheng"
+    },
+    {
+      "text": "太平公主",
+      "personId": "tai-ping-gong-zhu"
+    },
+    {
+      "text": "唐玄宗",
+      "personId": "li-long-ji"
     }
   ]
 }

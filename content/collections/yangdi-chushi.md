@@ -2,6 +2,8 @@
 id: yangdi-chushi
 status: published
 name: 阳翟褚氏
+aliases:
+  - 河南阳翟褚氏
 category: era
 listType: curated
 listBasis: 褚裒、褚蒜子、褚灵媛、褚渊的本传都写河南阳翟。褚蒜子本传写父亲褚裒。褚灵媛本传只写义兴太守褚爽之女。褚渊本传写祖褚秀之、父褚湛之。三支没有互指亲属。褚遂良的「褚河南」是封号，本传没有写阳翟，不收。
@@ -46,8 +48,9 @@ members:
     role: 河南阳翟人；褚爽之女
   - id: chu-yuan
     order: 4
+    featured: true
     groupId: yuan-line
-    role: 河南阳翟人；祖褚秀之、父褚湛之
+    role: 河南阳翟人，祖褚秀之、父褚湛之
 relations:
   - source: chu-suanzi
     target: chu-pou
@@ -61,6 +64,19 @@ views:
   - timeline
   - relations
 defaultView: overview
+path:
+  - label: 褚裒：康献皇后之父
+    person: chu-pou
+    view: members
+  - label: 褚蒜子：以皇太后临朝
+    person: chu-suanzi
+    view: relations
+  - label: 褚灵媛：恭帝皇后
+    person: chu-lingyuan
+    view: members
+  - label: 褚渊：祖褚秀之、父褚湛之
+    person: chu-yuan
+    view: members
 sources:
   - work: 晋书
     part: 外戚传·褚裒；后妃传·康献褚皇后；后妃传·恭思褚皇后

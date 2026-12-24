@@ -15,12 +15,15 @@ featuredOrder: 40
 members:
   - id: li-kui-wei
     order: 1
+    featured: true
     role: 为魏文侯作尽地力之教，主张按收成买入或发售粮食
   - id: wu-qi
     order: 2
+    featured: true
     role: 在楚国为相，裁去不急之官，削减疏远公族的待遇以养战士
   - id: shang-yang
     order: 3
+    featured: true
     role: 在秦国以军功定爵赏，使耕织所得粟帛多者免役
   - id: shen-buhai
     order: 4
@@ -51,6 +54,12 @@ relations:
   - source: ying-quliang
     target: shang-yang
     type: ruler-subject
+  - source: wei-wenhou
+    target: wu-qi
+    type: ruler-subject
+  - source: li-kui-wei
+    target: wu-qi
+    type: peer
 events:
   - likui-bianfa
   - wuqi-bianfa

@@ -14,6 +14,8 @@ birthAccuracy: unknown
 death: 192
 deathAccuracy: exact
 deathNote: 初平三年卒，见本传；本传不载享年，生年无考。
+activePlaces:
+  - luoyang
 title: 北中郎将广宗破贼，学为儒宗
 tags:
   - 东汉

@@ -22,6 +22,10 @@
     "nan"
   ],
   "gender": "male",
+  "activePlaces": [
+    "nanjing",
+    "xuzhou"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -67,7 +71,8 @@
           "part": "羊侃传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "yang-kan-taicheng",
@@ -82,7 +87,8 @@
           "part": "羊侃传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     }
   ],
   "sources": [
@@ -97,5 +103,14 @@
       "collectionId": "taishan-yangshi",
       "kind": "member"
     }
-  ]
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "徐州",
+        "kind": "place",
+        "id": "xuzhou"
+      }
+    ]
+  }
 }

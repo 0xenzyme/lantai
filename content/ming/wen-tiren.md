@@ -13,6 +13,8 @@ birthAccuracy: unknown
 birthNote: 《明史》卷308本传与卷23庄烈帝本纪均不载生年；原档所列1573年未找到可核的原典或现代考证依据，故留空待考。
 death: 1638
 deathAccuracy: exact
+activePlaces:
+  - beijing
 title: 崇祯朝的刻深之辅
 tags:
   - 明

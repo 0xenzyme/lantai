@@ -183,6 +183,18 @@
       "topicIds": [
         "sanguo"
       ]
+    },
+    {
+      "source": "gan-ning",
+      "target": "lv-meng",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "甘宁杀吕蒙所护厨下儿，蒙怒欲攻宁，因母谏和解，同还见母欢宴竟日（《三国志》卷55·甘宁传：「與蒙俱還見母，歡宴竟日」）"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
     }
   ],
   "events": [
@@ -270,7 +282,16 @@
           "part": "卷六十七",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "甘宁",
+            "personId": "gan-ning"
+          }
+        ]
+      }
     },
     {
       "id": "xiangshui-huajie",
@@ -319,6 +340,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -413,6 +435,10 @@
     {
       "text": "曹仁",
       "personId": "cao-ren"
+    },
+    {
+      "text": "甘宁",
+      "personId": "gan-ning"
     },
     {
       "text": "鲁肃",

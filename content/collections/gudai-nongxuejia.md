@@ -13,16 +13,23 @@ members:
     role: 著《四民月令》，按月令记述东汉田庄农事、纺织与岁时经营
   - id: jia-si-xie
     order: 2
+    featured: true
     role: 撰《齐民要术》，兼采书本、歌谣和有经验者的说法
   - id: wang-zhen
     order: 3
     role: 在《农书》中图解耧车，说明构造和下种时的用法
   - id: xu-guangqi
     order: 4
+    featured: true
     role: 著《农政全书》，所录柜田法后来被用作护田排水的依据
   - id: song-yingxing
     order: 5
+    featured: true
     role: 撰《天工开物》，以《乃粒》《乃服》等篇详记耕作、水利与纺织工艺
+relations:
+  - source: song-yingxing
+    target: xu-guangqi
+    type: peer
 events:
   - qimin-yaoshu
   - nongzheng-quanshu
@@ -38,6 +45,22 @@ views:
   - events
   - works
 defaultView: overview
+path:
+  - label: 崔寔：按月编排的《四民月令》
+    person: cui-shi
+    view: works
+  - label: 《齐民要术》成书：采农谚，也问有经验的人
+    event: qimin-yaoshu
+    view: events
+  - label: 王祯的耧车图：种子从哪条路落进土里
+    person: wang-zhen
+    view: members
+  - label: 《农政全书》刊行与柜田法
+    event: nongzheng-quanshu
+    view: events
+  - label: 宋应星：以《乃粒》《乃服》开篇的《天工开物》
+    person: song-yingxing
+    view: members
 sources:
   - work: 后汉书
     part: 卷五十二《崔骃列传》附崔寔

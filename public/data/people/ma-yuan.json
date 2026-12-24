@@ -22,6 +22,10 @@
     "han"
   ],
   "gender": "male",
+  "activePlaces": [
+    "luoyang",
+    "xiangguo"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -262,7 +266,16 @@
           "kind": "classic"
         }
       ],
-      "personalActivity": true
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "襄国",
+            "kind": "place",
+            "id": "xiangguo"
+          }
+        ]
+      }
     },
     {
       "id": "wuxi-zhanyi",
@@ -324,6 +337,16 @@
         "text": "邯郸",
         "kind": "place",
         "id": "handan"
+      },
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      },
+      {
+        "text": "襄国",
+        "kind": "place",
+        "id": "xiangguo"
       }
     ]
   }

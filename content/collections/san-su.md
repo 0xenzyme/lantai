@@ -10,12 +10,15 @@ featuredOrder: 13
 members:
   - id: su-xun
     order: 1
+    featured: true
     role: 父亲，携二子入京，以《权书》《衡论》等文受知
   - id: su-shi
     order: 2
+    featured: true
     role: 兄长，《水调歌头》小序点明中秋怀弟
   - id: su-zhe
     order: 3
+    featured: true
     role: 弟弟，《怀渑池寄子瞻兄》追忆兄弟同游
 relatedPeople:
   - id: ou-yangxiu
@@ -32,6 +35,9 @@ relations:
     type: kin
   - source: ou-yangxiu
     target: su-xun
+    type: peer
+  - source: ou-yangxiu
+    target: su-shi
     type: peer
 dynasties:
   - song

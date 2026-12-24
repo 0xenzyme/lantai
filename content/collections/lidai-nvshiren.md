@@ -13,9 +13,11 @@ members:
     role: 退居东宫后作赋，从昔日受宠写到眼前空庭
   - id: ban-zhao
     order: 2
+    featured: true
     role: 奉诏作赋颂，所作《东征赋》后来被张说用来品评辞赋
   - id: cai-wenji
     order: 3
+    featured: true
     role: 追写乱离作诗二章，写下得归时与孩子的诀别
   - id: xie-daoyun
     order: 4
@@ -25,6 +27,7 @@ members:
     role: 中宗朝拜昭容，掌制命并品评群臣诗作，遗集二十卷由张说作序
   - id: li-qingzhao
     order: 6
+    featured: true
     role: 自号易安居士，《宋史》分别著录其文集和词集
 events:
   - hanshu-chengshu
@@ -41,6 +44,25 @@ views:
   - events
   - works
 defaultView: overview
+path:
+  - label: 班婕妤：长信宫的庭草
+    person: ban-jieyu
+    view: works
+  - label: 班固撰《汉书》、班昭等续成
+    event: hanshu-chengshu
+    view: events
+  - label: 蔡文姬：与孩子临别的问话
+    person: cai-wenji
+    view: works
+  - label: 谢道韫：柳絮因风起
+    person: xie-daoyun
+    view: works
+  - label: 上官婉儿：掌诏命，身后有文集二十卷
+    person: shangguan-wan-er
+    view: works
+  - label: 李清照：文集与词集分列
+    person: li-qingzhao
+    view: works
 sources:
   - work: 汉书
     part: 卷九十七下·外戚传下

@@ -147,6 +147,7 @@ experiences:
       - work: 新唐书
         part: 卷202·列传第一百二十七 文艺中·李白
         kind: classic
+    personalActivity: true
   - id: cijin-fanghuan
     label: 疏狂傲岸不容于朝，赐金放还
     year: 744
@@ -181,6 +182,7 @@ experiences:
       - work: 新唐书
         part: 卷202·列传第一百二十七 文艺中·李白
         kind: classic
+    personalActivity: true
   - id: baimen-shehai
     label: 巫山遇赦东归，病卒当涂
     year: 759

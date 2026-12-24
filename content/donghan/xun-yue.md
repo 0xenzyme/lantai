@@ -16,6 +16,8 @@ birthNote: 原典未载生年。本传称「年六十二，建安十四年卒」
 death: 209
 deathAccuracy: exact
 deathNote: 《后汉书》卷62荀韩钟陈列传：「年六十二，建安十四年卒。」建安十四年为公元209年。
+activePlaces:
+  - xuxia
 title: 《汉纪》《申鉴》作者
 tags:
   - 东汉

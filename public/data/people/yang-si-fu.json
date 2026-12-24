@@ -21,6 +21,11 @@
     "tang"
   ],
   "gender": "male",
+  "activePlaces": [
+    "changan",
+    "chengdu",
+    "changsha"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -136,7 +141,8 @@
           "part": "卷176·列传第一百二十六 杨嗣复",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "wenzong-beng",
@@ -150,7 +156,8 @@
           "part": "卷176·列传第一百二十六 杨嗣复",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "dazhong-death",
@@ -164,7 +171,8 @@
           "part": "卷176·列传第一百二十六 杨嗣复",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "dongchuan-jiedu",
@@ -203,5 +211,14 @@
       "text": "权德舆",
       "personId": "quan-de-yu"
     }
-  ]
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "成都",
+        "kind": "place",
+        "id": "chengdu"
+      }
+    ]
+  }
 }

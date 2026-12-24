@@ -72,6 +72,7 @@ experiences:
     note: 奏孙权内乱可制，遣州泰袭巫归、秭归、房陵，王基诣夷陵，昶诣江陵，渡江击施绩，伏兵破其追军，斩钟离茂、许旻。
     sources:
       - *a1
+    personalActivity: true
   - id: huainan-yi
     label: 拒毌丘俭、文钦并逼江陵
     yearAccuracy: unknown

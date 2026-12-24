@@ -15,6 +15,8 @@ birthAccuracy: approx
 birthNote: 永嘉五年（311）遇害，年五十六，虚岁上推生年。
 death: 311
 deathAccuracy: exact
+activePlaces:
+  - luoyang
 title: 西晋太尉，清谈领袖
 tags:
   - 晋

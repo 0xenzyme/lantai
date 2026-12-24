@@ -76,6 +76,7 @@ experiences:
       - work: 漢書
         part: 張馮汲鄭傳
         kind: classic
+    personalActivity: true
 ---
 
 汲黯字长孺，濮阳人，其先世有宠于古之卫君，世代为卿大夫（《史记》称至黯七世，《汉书》作十世）。汉景帝时，汲黯以父任为太子洗马，以庄严为人所忌惮。

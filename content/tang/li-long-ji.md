@@ -71,6 +71,7 @@ experiences:
       - work: 旧唐书
         part: 卷8·本纪第八 玄宗上
         kind: classic
+    personalActivity: true
   - id: mawei-xingshu
     label: 潼关失守西奔入蜀，马嵬兵变
     yearAccuracy: unknown

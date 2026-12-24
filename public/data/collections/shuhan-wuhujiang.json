@@ -160,17 +160,20 @@
     {
       "id": "guan-yu",
       "order": 1,
-      "role": "前将军，起初不肯与黄忠同列"
+      "role": "前将军，起初不肯与黄忠同列",
+      "featured": true
     },
     {
       "id": "zhang-fei",
       "order": 2,
-      "role": "右将军，曾在长坂率骑断后"
+      "role": "右将军，曾在长坂率骑断后",
+      "featured": true
     },
     {
       "id": "zhao-yun",
       "order": 3,
-      "role": "长坂保护甘夫人与幼主，成都平定后任翊军将军"
+      "role": "长坂保护甘夫人与幼主，成都平定后任翊军将军",
+      "featured": true
     },
     {
       "id": "ma-chao",
@@ -218,6 +221,46 @@
     {
       "source": "guan-yu",
       "target": "huang-zhong",
+      "type": "peer"
+    },
+    {
+      "source": "guan-yu",
+      "target": "zhang-fei",
+      "type": "kin"
+    },
+    {
+      "source": "guan-yu",
+      "target": "liu-bei",
+      "type": "kin"
+    },
+    {
+      "source": "liu-bei",
+      "target": "zhang-fei",
+      "type": "kin"
+    },
+    {
+      "source": "guan-yu",
+      "target": "zhao-yun",
+      "type": "peer"
+    },
+    {
+      "source": "zhang-fei",
+      "target": "zhao-yun",
+      "type": "peer"
+    },
+    {
+      "source": "huang-zhong",
+      "target": "zhang-fei",
+      "type": "peer"
+    },
+    {
+      "source": "huang-zhong",
+      "target": "zhao-yun",
+      "type": "peer"
+    },
+    {
+      "source": "huang-zhong",
+      "target": "ma-chao",
       "type": "peer"
     }
   ],
@@ -886,6 +929,30 @@
   ],
   "resolvedRelations": [
     {
+      "source": "guan-yu",
+      "target": "liu-bei",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "寝则同床，恩若兄弟"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "liu-bei",
+      "target": "zhang-fei",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "寝则同床，恩若兄弟"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
       "source": "liu-bei",
       "target": "zhao-yun",
       "type": "ruler-subject",
@@ -935,6 +1002,18 @@
     },
     {
       "source": "guan-yu",
+      "target": "zhang-fei",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "年长数岁，飞兄事羽"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "guan-yu",
       "target": "huang-zhong",
       "type": "peer",
       "directed": false,
@@ -952,6 +1031,66 @@
       "directed": true,
       "notes": [
         "少与关羽俱事，任至车骑"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "zhang-fei",
+      "target": "zhao-yun",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "俱溯江西上，平定郡县"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "huang-zhong",
+      "target": "zhao-yun",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "北山取米过期，云出营视"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "huang-zhong",
+      "target": "zhang-fei",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "汉中王同拜右、后将军"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "huang-zhong",
+      "target": "ma-chao",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "汉中王同拜左、后将军"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "guan-yu",
+      "target": "zhao-yun",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "身抱后主，与关羽船会得济"
       ],
       "topicIds": [
         "sanguo"

@@ -20,6 +20,12 @@
     "han"
   ],
   "gender": "male",
+  "birthPlaceId": "caizhou",
+  "activePlaces": [
+    "luoyang",
+    "shouchun",
+    "wancheng"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -248,6 +254,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -280,6 +287,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -301,7 +309,8 @@
           "part": "袁术传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "yuanshu-chengdi",
@@ -357,6 +366,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -366,6 +376,11 @@
           {
             "text": "刘备",
             "personId": "liu-bei"
+          },
+          {
+            "text": "寿春",
+            "kind": "place",
+            "id": "shouchun"
           }
         ]
       }
@@ -397,7 +412,7 @@
     {
       "collectionId": "hongnong-yangshi",
       "kind": "related",
-      "role": "杨修的舅父；《后汉书》记曹操对杨修有所顾忌，也因为这层亲缘"
+      "role": "姻亲：杨修的舅父；《后汉书》记曹操对杨修有所顾忌，也因为这层亲缘"
     },
     {
       "collectionId": "runan-yuanshi",

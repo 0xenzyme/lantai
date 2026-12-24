@@ -20,6 +20,10 @@
     "bei"
   ],
   "gender": "male",
+  "activePlaces": [
+    "changan",
+    "jiangling"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -163,7 +167,8 @@
           "part": "晋荡公护传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "yuwen-hu-zhu-di",
@@ -178,7 +183,8 @@
           "part": "晋荡公护传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "yuwen-hu-zhusha",
@@ -207,5 +213,14 @@
       "text": "赵贵",
       "personId": "zhao-gui"
     }
-  ]
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "江陵",
+        "kind": "place",
+        "id": "jiangling"
+      }
+    ]
+  }
 }

@@ -46,6 +46,7 @@ experiences:
       - work: 史记
         part: 卷111·卫将军骠骑列传
         kind: classic
+    personalActivity: true
   - id: hexi-zhizhan
     label: 两出河西，破浑邪休屠，受降数万
     yearAccuracy: unknown

@@ -16,6 +16,10 @@
     "nan"
   ],
   "gender": "male",
+  "activePlaces": [
+    "nanjing",
+    "jiangxia"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -72,7 +76,10 @@
     {
       "id": "wang-yan-nanqi-xuan",
       "label": "领选权行台阁",
-      "yearAccuracy": "unknown",
+      "year": 489,
+      "yearAccuracy": "exact",
+      "yearNote": "《南齐书》本传记永明七年转江州刺史，固辞，留为吏部尚书；永明七年即公元489年。",
+      "note": "领吏部尚书，权行台阁，与尚书令王俭颇不平。",
       "sources": [
         {
           "work": "南齐书",
@@ -80,7 +87,7 @@
           "kind": "classic"
         }
       ],
-      "note": "领吏部尚书，权行台阁，与尚书令王俭颇不平。"
+      "personalActivity": true
     },
     {
       "id": "wang-yan-nanqi-zhu",

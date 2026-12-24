@@ -13,6 +13,9 @@ birth: 662
 birthAccuracy: exact
 death: 716
 deathAccuracy: exact
+activePlaces:
+  - luoyang
+  - changan
 title: 唐睿宗，三让天下避祸保身，景云复辟定策开元
 tags:
   - 唐

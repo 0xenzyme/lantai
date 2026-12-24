@@ -13,6 +13,8 @@ birthAccuracy: unknown
 birthNote: 《汉书》记成帝即位之初入宫，不载当时年龄或生年。
 deathAccuracy: unknown
 deathNote: 《汉书·外戚传下》记成帝崩后奉园陵，死后葬于园中，不载卒年。
+activePlaces:
+  - changan
 title: 辞与成帝同辇，退居长信宫作赋
 tags:
   - 长信宫

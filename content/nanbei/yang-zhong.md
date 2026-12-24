@@ -15,6 +15,11 @@ birthNote: 天和三年薨，年六十二，上推生年。
 death: 568
 deathAccuracy: exact
 deathNote: 「天和三年，以疾還京……尋薨，年六十二」（周书·杨忠传）。
+activePlaces:
+  - jiangling
+  - taiyuan
+  - wancheng
+  - changan
 title: 西魏十二大将军之一，隋文帝杨坚之父
 tags:
   - 南北朝

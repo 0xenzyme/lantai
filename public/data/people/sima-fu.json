@@ -15,6 +15,10 @@
     "jin"
   ],
   "gender": "male",
+  "activePlaces": [
+    "shouchun",
+    "luoyang"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -113,7 +117,16 @@
           "kind": "classic"
         }
       ],
-      "personalActivity": true
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "寿春",
+            "kind": "place",
+            "id": "shouchun"
+          }
+        ]
+      }
     },
     {
       "id": "taoxi-xizhen-guanzhong",

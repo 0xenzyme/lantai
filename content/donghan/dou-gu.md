@@ -13,6 +13,11 @@ birthAccuracy: unknown
 death: 88
 deathAccuracy: exact
 deathNote: 本传明载章和二年（88年）卒，谥曰文侯；生年原典无载。
+activePlaces:
+  - hexi
+  - wuwei
+  - turpan
+  - luoyang
 title: 奉车都尉，天山破虏屯伊吾
 tags:
   - 东汉

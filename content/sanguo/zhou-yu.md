@@ -54,6 +54,7 @@ experiences:
       - work: 资治通鉴
         part: 卷六十二
         kind: classic
+    personalActivity: true
   - id: sunce-ping-jiangdong
     label: 从策平定江东
     yearAccuracy: unknown
@@ -94,6 +95,7 @@ experiences:
       - work: 资治通鉴
         part: 卷六十六
         kind: classic
+    personalActivity: true
 ---
 
 周瑜字公瑾，庐江舒人。从祖父景与景子忠都做过汉太尉，父异为洛阳令。孙坚讨董卓，把家迁到舒。坚子策与他同年，独相友善，瑜把道南大宅让给策住，升堂拜母，有无通共。策东渡到历阳，驰书相报，瑜领兵迎接。策说：「吾得卿。谐也。」他随策渡江，部众已有数万，回镇丹杨。袁术想用他为将，他看出术终无所成，求为居巢长，借道东归。建安三年，他从居巢回到吴。策亲自迎接，授建威中郎将，给兵二千人、骑五十匹。时年二十四，吴中称他周郎。后来任中护军，从攻皖城，策纳大桥，瑜纳小桥。又破刘勋，讨江夏，平定豫章、庐陵，留镇巴丘。

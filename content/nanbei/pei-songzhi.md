@@ -16,6 +16,9 @@ birthNote: 《宋书·裴松之传》称元嘉二十八年卒时年八十，据�
 death: 451
 deathAccuracy: exact
 deathNote: 元嘉二十八年（451）卒，年八十，事在《宋书·裴松之传》。
+activePlaces:
+  - nanjing
+  - changsha
 title: 元嘉六年奏上《三国志》注六十五卷，与《三国志》并行传世，为史注之冠
 tags:
   - 南北朝

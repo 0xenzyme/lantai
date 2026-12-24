@@ -12,6 +12,10 @@ categories:
 birthAccuracy: unknown
 death: 1127
 deathAccuracy: exact
+activePlaces:
+  - beijing
+  - kaifeng
+  - huining
 title: 二太子，东路破汴的主帅
 tags:
   - 金

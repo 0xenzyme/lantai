@@ -65,6 +65,7 @@ experiences:
       - work: 史记
         part: 卷109·李将军列传
         kind: classic
+    personalActivity: true
   - id: sheshi
     label: 出猎射石，中石没镞
     yearAccuracy: unknown

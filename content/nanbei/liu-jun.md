@@ -14,6 +14,11 @@ birthAccuracy: exact
 death: 464
 deathAccuracy: exact
 deathNote: 宋书·孝武帝纪：大明八年闰五月庚申帝崩于玉烛殿，年三十五。
+activePlaces:
+  - nanjing
+  - xiangyang
+  - xuzhou
+  - jiujiang
 title: 刘宋孝武帝，大明八年崩
 tags:
   - 南北朝

@@ -117,6 +117,7 @@
     {
       "id": "cen-shen",
       "order": 2,
+      "featured": true,
       "role": "两度出塞，官库部郎中、嘉州都督"
     },
     {
@@ -156,6 +157,11 @@
     {
       "source": "wang-changling",
       "target": "cui-hao-754",
+      "type": "peer"
+    },
+    {
+      "source": "meng-hao-ran",
+      "target": "wang-changling",
       "type": "peer"
     }
   ],
@@ -429,6 +435,11 @@
         "tang"
       ],
       "gender": "male",
+      "birthPlaceId": "taiyuan",
+      "activePlaces": [
+        "changan",
+        "luoyang"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -475,6 +486,10 @@
         "tang"
       ],
       "gender": "male",
+      "birthPlaceId": "kaifeng",
+      "activePlaces": [
+        "changan"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -533,6 +548,10 @@
           "personId": "li-bai"
         },
         {
+          "text": "张九龄",
+          "personId": "zhang-jiuling"
+        },
+        {
           "text": "王维",
           "personId": "wang-wei"
         },
@@ -567,6 +586,18 @@
     }
   ],
   "resolvedRelations": [
+    {
+      "source": "meng-hao-ran",
+      "target": "wang-changling",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "旧唐书文苑传并举：开元天宝间知名文士崔颢、王昌龄、高适、孟浩然，皆名位不振"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    },
     {
       "source": "gao-shi",
       "target": "wang-changling",

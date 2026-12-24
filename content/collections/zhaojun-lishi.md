@@ -2,6 +2,9 @@
 id: zhaojun-lishi
 status: published
 name: 赵郡李氏
+aliases:
+  - 赵郡平棘李氏
+  - 赞皇李氏
 category: era
 listType: curated
 listBasis: 依《魏书》《旧唐书》及《新唐书·宰相世系表》，收录北魏至唐代赵郡李氏五人：前有北魏平棘名臣李顺与唐高宗朝宰相李敬玄，后依西祖、东祖两房列宪宗朝同朝争论的李吉甫、李绛与李吉甫之子李德裕。
@@ -10,6 +13,26 @@ tags:
   - 世家大族
 featuredOrder: 95
 memberGroups:
+  - id: dongzu-beiwei
+    name: 东祖：北魏李顺
+    basis: 李顺本传写赵郡平棘人、父亲李系。《新唐书·宰相世系表》在东祖之下列李系、李顺父子。
+    sources:
+      - work: 魏书
+        part: 卷三十六·李顺传
+        kind: classic
+      - work: 新唐书
+        part: 卷七十二上·宰相世系表·赵郡李氏
+        kind: classic
+  - id: nanzu
+    name: 南祖：李敬玄
+    basis: 《新唐书·宰相世系表》在南祖之后列李敬玄，记其先祖李善权徙居谯郡；《旧唐书》记李敬玄为亳州谯人。
+    sources:
+      - work: 新唐书
+        part: 卷七十二上·宰相世系表·赵郡李氏
+        kind: classic
+      - work: 旧唐书
+        part: 卷八十一·李敬玄传
+        kind: classic
   - id: xizu
     name: 西祖：李吉甫父子
     basis: 世系表将李吉甫、李德裕同列西祖；李德裕本传明记祖父李栖筠、父亲李吉甫。
@@ -33,20 +56,25 @@ memberGroups:
 members:
   - id: li-shun-beiwei
     order: 1
+    groupId: dongzu-beiwei
     role: 赵郡平棘人，北魏太武帝朝谋臣，从克统万唯取书数千卷，屡使凉州
   - id: li-jing-xuan
     order: 2
+    groupId: nanzu
     role: 《新唐书·宰相世系表》列于赵郡李氏，高宗朝宰相，久掌吏部铨选
   - id: li-ji-fu
     order: 3
+    featured: true
     groupId: xizu
     role: 记各镇地势，绘图置于篇首；在相位上屡与同僚李绛争论
   - id: li-de-yu
     order: 4
+    featured: true
     groupId: xizu
     role: 李吉甫之子，曾随父居贬所，父亲任相时避嫌不入台省
   - id: li-jiang
     order: 5
+    featured: true
     groupId: dongzu
     role: 入相前掌户部，不肯拿户部的钱进献内藏以求私恩
 relations:
@@ -69,6 +97,22 @@ views:
   - events
   - works
 defaultView: overview
+path:
+  - label: 李顺：赵郡平棘人，屡使凉州
+    person: li-shun-beiwei
+    view: members
+  - label: 李敬玄：南祖之后，久掌吏部铨选
+    person: li-jing-xuan
+    view: works
+  - label: 李吉甫与李绛：同居相位，当廷争论
+    person: li-ji-fu
+    view: relations
+  - label: 牛李党争
+    event: niu-li-dangzheng
+    view: events
+  - label: 李德裕：西祖父子
+    person: li-de-yu
+    view: works
 sources:
   - work: 魏书
     part: 卷三十六·李顺传

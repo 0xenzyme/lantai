@@ -16,6 +16,9 @@ birthNote: 两传均无生的年份，只记贞观十一年卒。旧传明年薨
 death: 637
 deathAccuracy: exact
 deathNote: 贞观十一年六月甲寅薨。旧唐书太宗本纪、新唐书太宗本纪、宰相表与资治通鉴并系于是年六月。
+activePlaces:
+  - beijing
+  - changan
 title: 虞国公，贞观中书令、尚书右仆射
 tags:
   - 唐

@@ -14,6 +14,9 @@ birthAccuracy: unknown
 death: 212
 deathAccuracy: disputed
 deathNote: 卒年有异说（211 / 212）：《资治通鉴》系「夏，五月，癸未，诛卫尉马腾，夷三族」于建安十六、十七年前后之夏月；与《后汉书》超叛后腾夷族叙事相合，两说并存，取 212，不取一为精确。
+activePlaces:
+  - xuxia
+  - changan
 title: 西州宿将，马超之父
 tags:
   - 三国
@@ -46,12 +49,18 @@ experiences:
         kind: classic
   - id: changping-guibing
     label: 长平观败还凉州
-    yearAccuracy: unknown
+    year: 194
+    yearAccuracy: exact
+    yearNote: 《资治通鉴》卷六十一系长平观之战于兴平元年，即公元194年。
     note: 兴平元年与韩遂合攻李傕，战于长平观下，斩首万余级后败走还凉州。
     sources:
       - work: 后汉书
         part: 卷72 董卓传
         kind: classic
+      - work: 资治通鉴
+        part: 卷061·汉纪五十三
+        kind: classic
+    personalActivity: true
   - id: weiyu-chaozhao
     label: 征为卫尉留超领部
     yearAccuracy: unknown

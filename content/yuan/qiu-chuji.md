@@ -13,8 +13,11 @@ categories:
 primary: daoism
 birth: 1148
 birthAccuracy: exact
+birthPlaceId: dengzhou
 death: 1227
 deathAccuracy: exact
+activePlaces:
+  - beijing
 title: 长春真人，雪山之对
 tags:
   - 元
@@ -34,6 +37,7 @@ experiences:
       - work: 元史
         part: 卷202·释老传
         kind: classic
+    personalActivity: true
   - id: qiu-chuji-changchun
     label: 卒于长春宫
     year: 1227

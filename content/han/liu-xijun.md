@@ -12,6 +12,8 @@ categories:
   - diplomat
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - wusun
 title: 西汉江都王女，元封中远嫁乌孙的和亲公主
 aliases:
   - 细君公主

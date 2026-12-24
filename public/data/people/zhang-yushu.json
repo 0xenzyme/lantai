@@ -51,6 +51,18 @@
       "topicIds": [
         "qing"
       ]
+    },
+    {
+      "source": "jin-fu",
+      "target": "zhang-yushu",
+      "type": "contact",
+      "directed": false,
+      "notes": [
+        "康熙遣张玉书等阅工，遍察靳辅所缮治，还奏多守辅旧规（卷279·靳辅传：「多守輔舊規」）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
     }
   ],
   "events": [
@@ -103,6 +115,10 @@
       ],
       "proseLinks": {
         "note": [
+          {
+            "text": "靳辅",
+            "personId": "jin-fu"
+          },
           {
             "text": "马齐",
             "personId": "ma-qi"
@@ -192,6 +208,12 @@
       "work": "清史稿",
       "part": "卷174·大学士年表",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "靳辅",
+      "personId": "jin-fu"
     }
   ],
   "proseLinks": {

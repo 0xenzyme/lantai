@@ -21,6 +21,10 @@
     "wei"
   ],
   "gender": "male",
+  "birthPlaceId": "taiyuan",
+  "activePlaces": [
+    "yangzhou"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -171,7 +175,8 @@
           "part": "魏书·王毌丘诸葛邓钟传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "huainan-sanpan",
@@ -236,6 +241,11 @@
   ],
   "proseLinks": {
     "bio": [
+      {
+        "text": "扬州",
+        "kind": "place",
+        "id": "yangzhou"
+      },
       {
         "text": "淮南三叛",
         "kind": "event",

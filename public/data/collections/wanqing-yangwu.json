@@ -162,66 +162,211 @@
   "listBasis": "按十一人经办的洋务分工选录：奕䜣与文祥在京主持总理衙门，曾、李、左、张与刘坤一、刘铭传等督抚在南北与台湾筹设船厂、铁厂、铁路、水师和学堂，沈葆桢接办船政，丁日昌主持机器局，郭嵩焘出任驻外使臣。",
   "summary": "中枢有奕䜣与文祥筹办总理衙门与同文馆，地方有曾、李、左、张及沈葆桢、丁日昌、刘铭传、刘坤一分建船政、机器局、铁厂、水师与台湾新政，对外则有郭嵩焘首任驻外使臣。十一人拼出晚清自强运动的完整版图。",
   "featuredOrder": 53,
+  "memberGroups": [
+    {
+      "id": "zhongshu",
+      "name": "中枢：总理衙门",
+      "basis": "咸丰十年新设总理各国事务衙门，奕䜣与文祥同疏奏请、共同领办，又共创京师同文馆；文祥任事最专，恭亲王领之。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷二百二十一《恭忠亲王奕䜣传》、卷三百八十六《文祥传》",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "dufu",
+      "name": "地方督抚：军工、船政与实业",
+      "basis": "曾国藩创安庆内军械所，李鸿章出自曾门，设江南制造局、轮船招商局与北洋水师，并倚重丁日昌主持上海机器局；左宗棠定址福州马尾船厂，由沈葆桢接办；刘坤一久任两江总督兼南洋大臣，刘铭传为首任台湾巡抚，张之洞奏请在汉阳设炼铁厂。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷四百零五《曾国藩传》、卷四百一十一《李鸿章传》、卷四百一十二《左宗棠传》、卷四百一十三《沈葆桢传》《刘坤一传》、卷四百一十六《刘铭传传》、卷四百三十七《张之洞传》、卷四百四十八《丁日昌传》",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "waishi",
+      "name": "驻外使臣",
+      "basis": "郭嵩焘由总理衙门出任首任驻英使臣，兼使法国。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷四百四十六《郭嵩焘传》",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "members": [
     {
       "id": "yi-xin",
       "order": 1,
+      "groupId": "zhongshu",
       "role": "与桂良、文祥领办新设的总理各国事务衙门，为中枢洋务核心"
     },
     {
       "id": "wen-xiang",
       "order": 2,
+      "groupId": "zhongshu",
       "role": "军机大臣，与奕䜣共创总理衙门与京师同文馆，长期主持外交与练兵"
     },
     {
       "id": "zeng-guofan",
       "order": 3,
+      "groupId": "dufu",
+      "featured": true,
       "role": "创安庆内军械所，与李鸿章联名奏请选派幼童赴美求学"
     },
     {
       "id": "li-hongzhang",
       "order": 4,
+      "groupId": "dufu",
+      "featured": true,
       "role": "设江南制造局、轮船招商局与北洋水师，在天津办武备学堂"
     },
     {
       "id": "zuo-zongtang",
       "order": 5,
+      "groupId": "dufu",
+      "featured": true,
       "role": "倡议在福州马尾设船厂，调任陕甘时举荐沈葆桢承办，后设兰州机器局"
     },
     {
       "id": "shen-baozhen",
       "order": 6,
+      "groupId": "dufu",
       "role": "接办马尾船政，建船坞和机器厂，招募水勇学习驾驶"
     },
     {
       "id": "ding-richang",
       "order": 7,
+      "groupId": "dufu",
       "role": "在上海受李鸿章委派主持机器局，后任苏松太道、福建巡抚办理交涉与海防"
     },
     {
-      "id": "guo-songtao",
-      "order": 8,
-      "role": "由总理衙门出任首位驻英使臣，兼使法国"
-    },
-    {
       "id": "liu-ming-chuan",
-      "order": 9,
+      "order": 8,
+      "groupId": "dufu",
       "role": "首任台湾巡抚，在台兴修铁路、架设电报、建炮台并筹办西学堂"
     },
     {
       "id": "liu-kunyi",
-      "order": 10,
+      "order": 9,
+      "groupId": "dufu",
       "role": "久任两江总督兼南洋大臣，筹办南洋水师、江南炮台与实业制造"
     },
     {
       "id": "zhang-zhidong",
-      "order": 11,
+      "order": 10,
+      "groupId": "dufu",
       "role": "为修铁路筹措铁料，奏请在汉阳设炼铁厂并创办汉阳兵工厂、织布局"
+    },
+    {
+      "id": "guo-songtao",
+      "order": 11,
+      "groupId": "waishi",
+      "role": "由总理衙门出任首位驻英使臣，兼使法国"
+    }
+  ],
+  "relations": [
+    {
+      "source": "guo-songtao",
+      "target": "zuo-zongtang",
+      "type": "kin"
+    },
+    {
+      "source": "zeng-guofan",
+      "target": "li-hongzhang",
+      "type": "mentor"
+    },
+    {
+      "source": "wen-xiang",
+      "target": "yi-xin",
+      "type": "peer"
+    },
+    {
+      "source": "wen-xiang",
+      "target": "zuo-zongtang",
+      "type": "peer"
+    },
+    {
+      "source": "li-hongzhang",
+      "target": "yi-xin",
+      "type": "peer"
+    },
+    {
+      "source": "li-hongzhang",
+      "target": "liu-ming-chuan",
+      "type": "peer"
+    },
+    {
+      "source": "li-hongzhang",
+      "target": "liu-kunyi",
+      "type": "peer"
+    },
+    {
+      "source": "li-hongzhang",
+      "target": "zhang-zhidong",
+      "type": "peer"
+    },
+    {
+      "source": "shen-baozhen",
+      "target": "wen-xiang",
+      "type": "peer"
+    },
+    {
+      "source": "shen-baozhen",
+      "target": "zeng-guofan",
+      "type": "peer"
+    },
+    {
+      "source": "shen-baozhen",
+      "target": "zuo-zongtang",
+      "type": "peer"
+    },
+    {
+      "source": "ding-richang",
+      "target": "zeng-guofan",
+      "type": "peer"
+    },
+    {
+      "source": "ding-richang",
+      "target": "li-hongzhang",
+      "type": "peer"
+    },
+    {
+      "source": "ding-richang",
+      "target": "shen-baozhen",
+      "type": "peer"
+    },
+    {
+      "source": "guo-songtao",
+      "target": "zeng-guofan",
+      "type": "peer"
+    },
+    {
+      "source": "liu-ming-chuan",
+      "target": "zeng-guofan",
+      "type": "peer"
+    },
+    {
+      "source": "liu-kunyi",
+      "target": "zhang-zhidong",
+      "type": "peer"
+    },
+    {
+      "source": "li-hongzhang",
+      "target": "zuo-zongtang",
+      "type": "rival"
     }
   ],
   "events": [
     "zongliyamen-sheli",
     "jiangnan-zhizaoju",
+    "haifang-saifang-zhizheng",
     "beiyang-shuishi"
   ],
   "dynasties": [
@@ -231,10 +376,33 @@
     "overview",
     "members",
     "timeline",
+    "relations",
     "events",
     "works"
   ],
   "defaultView": "overview",
+  "path": [
+    {
+      "label": "总理衙门：奕䜣与文祥",
+      "event": "zongliyamen-sheli",
+      "view": "events"
+    },
+    {
+      "label": "曾国藩与李鸿章：师承与洋务",
+      "person": "li-hongzhang",
+      "view": "relations"
+    },
+    {
+      "label": "海防与塞防：李鸿章与左宗棠之争",
+      "event": "haifang-saifang-zhizheng",
+      "view": "events"
+    },
+    {
+      "label": "郭嵩焘：首任驻英使臣",
+      "person": "guo-songtao",
+      "view": "members"
+    }
+  ],
   "sources": [
     {
       "work": "清史稿",
@@ -274,6 +442,9 @@
         "qing"
       ],
       "gender": "male",
+      "activePlaces": [
+        "beijing"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -317,6 +488,11 @@
         "qing"
       ],
       "gender": "male",
+      "birthPlaceId": "shenyang",
+      "activePlaces": [
+        "beijing",
+        "shenyang"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -601,37 +777,6 @@
       }
     },
     {
-      "id": "guo-songtao",
-      "name": "郭嵩焘",
-      "display": "郭嵩焘",
-      "birthAccuracy": "unknown",
-      "death": 1891,
-      "deathAccuracy": "approx",
-      "deathNote": "本传不载生年与寿数。清史稿卷446作「及庚子祸作，其言始大验，而嵩焘已于十七年卒矣」；十七年指光绪十七年，即 1891，证据只及年，故标 approx。raw/清/清史稿/卷446.md:30",
-      "title": "首任驻英公使",
-      "bio": "字伯琛，号筠仙，湖南湘阴人。道光二十七年进士，选庶吉士，因母丧归里。粤寇犯长沙时，曾国藩奉诏治军，郭嵩焘力劝其出山；江西战事紧急，他随江忠源守章门。见敌军舟船聚泊饶州、瑞州并分泊长江，他提出编练水师，建议湖南、湖北、四川制造战舰；因造船不能很快完成，又先造载炮巨筏，配合陆军夹击，迫使敌军退去，湘军因此声名渐著。论功授编修，返京后入直上书房。咸丰九年英军犯津沽，僧格林沁撤去北塘防备，他力争不成，遂辞职离去。\n\n同治元年，郭嵩焘起用为苏松粮储道，后迁两淮盐运使。他亲自查验盐货、配置各营供给，并派人逮捕倚仗重兵贩卖私盐的提督李世忠，盐政因而通畅。次年署广东巡抚，先后派兵应对阳山、诏安等地战事，又反对裁撤厘捐。香港有避匿当地的森王侯玉山，恃英人保护，地方官难以拘捕；郭嵩焘援引公法与英方交涉，将其拘回。因瑞麟抢报功劳、英方屡次来文诘责，他力阻总督率兵赴捕；他又上疏弹劾幕僚徐灝，最终逾年解职。\n\n光绪元年，他获授福建按察使，未赴任便奉命在总理各国事务衙门办事，继而升兵部侍郎，出使英国并兼使法国。马嘉理入滇边遇害后，他上疏弹劾岑毓英；清史稿记其用意在让朝廷自行罢免岑职，以免外人借此要挟。此举引起士论大哗，当时有人指他媚外。他再就中英邦交上言，提出交涉须分别衡量“理”与“势”，但奏议未获采用；威妥玛离都后，两国邦交一度几近破裂。郭嵩焘在英任职时，副使刘锡鸿屡与他抵牾，他因病请求回国，返湘主讲城南书院。\n\n俄国问题吃紧时，崇厚因签约失当获罪，群臣多主张开战。郭嵩焘上陈六事，认为处理伊犁问题应审慎权衡战、守、和，并主张依万国公法衡量崇厚案；皇帝称许其见解，随后派曾纪泽赴俄，最终改订条约。传末追述他后来仍议论朝鲜与法越等事，并称庚子之祸发生后其忧虑才显应验；卷中系其卒于光绪十七年。",
-      "categories": [
-        "diplomat",
-        "official"
-      ],
-      "primary": "diplomat",
-      "polity": [
-        "qing"
-      ],
-      "gender": "male",
-      "lane": "",
-      "bioLinks": [
-        {
-          "text": "曾国藩",
-          "personId": "zeng-guofan"
-        },
-        {
-          "text": "崇厚",
-          "personId": "chong-hou"
-        }
-      ]
-    },
-    {
       "id": "liu-ming-chuan",
       "name": "刘铭传",
       "display": "刘铭传",
@@ -650,6 +795,10 @@
         "qing"
       ],
       "gender": "male",
+      "activePlaces": [
+        "shanghai",
+        "suzhou"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -697,6 +846,9 @@
         "qing"
       ],
       "gender": "male",
+      "activePlaces": [
+        "nanjing"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -744,6 +896,10 @@
         "qing"
       ],
       "gender": "male",
+      "activePlaces": [
+        "beijing",
+        "jiangxia"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -755,9 +911,260 @@
           "personId": "liu-kunyi"
         }
       ]
+    },
+    {
+      "id": "guo-songtao",
+      "name": "郭嵩焘",
+      "display": "郭嵩焘",
+      "birthAccuracy": "unknown",
+      "death": 1891,
+      "deathAccuracy": "approx",
+      "deathNote": "本传不载生年与寿数。清史稿卷446作「及庚子祸作，其言始大验，而嵩焘已于十七年卒矣」；十七年指光绪十七年，即 1891，证据只及年，故标 approx。raw/清/清史稿/卷446.md:30",
+      "title": "首任驻英公使",
+      "bio": "字伯琛，号筠仙，湖南湘阴人。道光二十七年进士，选庶吉士，因母丧归里。粤寇犯长沙时，曾国藩奉诏治军，郭嵩焘力劝其出山；江西战事紧急，他随江忠源守章门。见敌军舟船聚泊饶州、瑞州并分泊长江，他提出编练水师，建议湖南、湖北、四川制造战舰；因造船不能很快完成，又先造载炮巨筏，配合陆军夹击，迫使敌军退去，湘军因此声名渐著。论功授编修，返京后入直上书房。咸丰九年英军犯津沽，僧格林沁撤去北塘防备，他力争不成，遂辞职离去。\n\n同治元年，郭嵩焘起用为苏松粮储道，后迁两淮盐运使。他亲自查验盐货、配置各营供给，并派人逮捕倚仗重兵贩卖私盐的提督李世忠，盐政因而通畅。次年署广东巡抚，先后派兵应对阳山、诏安等地战事，又反对裁撤厘捐。香港有避匿当地的森王侯玉山，恃英人保护，地方官难以拘捕；郭嵩焘援引公法与英方交涉，将其拘回。因瑞麟抢报功劳、英方屡次来文诘责，他力阻总督率兵赴捕；他又上疏弹劾幕僚徐灝，最终逾年解职。\n\n光绪元年，他获授福建按察使，未赴任便奉命在总理各国事务衙门办事，继而升兵部侍郎，出使英国并兼使法国。马嘉理入滇边遇害后，他上疏弹劾岑毓英；清史稿记其用意在让朝廷自行罢免岑职，以免外人借此要挟。此举引起士论大哗，当时有人指他媚外。他再就中英邦交上言，提出交涉须分别衡量“理”与“势”，但奏议未获采用；威妥玛离都后，两国邦交一度几近破裂。郭嵩焘在英任职时，副使刘锡鸿屡与他抵牾，他因病请求回国，返湘主讲城南书院。\n\n俄国问题吃紧时，崇厚因签约失当获罪，群臣多主张开战。郭嵩焘上陈六事，认为处理伊犁问题应审慎权衡战、守、和，并主张依万国公法衡量崇厚案；皇帝称许其见解，随后派曾纪泽赴俄，最终改订条约。传末追述他后来仍议论朝鲜与法越等事，并称庚子之祸发生后其忧虑才显应验；卷中系其卒于光绪十七年。",
+      "categories": [
+        "diplomat",
+        "official"
+      ],
+      "primary": "diplomat",
+      "polity": [
+        "qing"
+      ],
+      "gender": "male",
+      "activePlaces": [
+        "beijing"
+      ],
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "曾国藩",
+          "personId": "zeng-guofan"
+        },
+        {
+          "text": "崇厚",
+          "personId": "chong-hou"
+        }
+      ]
     }
   ],
-  "resolvedRelations": [],
+  "resolvedRelations": [
+    {
+      "source": "zeng-guofan",
+      "target": "li-hongzhang",
+      "type": "mentor",
+      "directed": true,
+      "notes": [
+        "李鸿章出自曾门，编练淮军"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "li-hongzhang",
+      "target": "zuo-zongtang",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "塞防海防之争，洋务同途异见"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "li-hongzhang",
+      "target": "zhang-zhidong",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "同办洋务，南北呼应"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "li-hongzhang",
+      "target": "yi-xin",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "总理衙门主洋务，倚李主持"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "wen-xiang",
+      "target": "yi-xin",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "咸丰十年随恭亲王奕䜣议和出入敌营，同疏奏设总理各国事务衙门，恭亲王领之而「文祥任事最專」；自同治初年偕恭亲王同心辅政，恭亲王忤旨斥罢时涕泣偕同列力谏几同谴（卷386·文祥传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "shen-baozhen",
+      "target": "wen-xiang",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "文祥疏言僧格林沁兵力单薄、胜保新募未经行阵，荐富明阿成明隶其军，「又薦江西九江道沈葆楨、湖北候補知縣劉蓉堪大用」，疏上并嘉纳（卷386·文祥传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "wen-xiang",
+      "target": "zuo-zongtang",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "新疆军事渐定与俄国议交还伊犁，「大學士左宗棠引以自任，文祥力主之，奏請專任」；文祥殁后崇厚出使被迫胁擅允条款，朝论哗然，皆如文祥所虑（卷386·文祥传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "shen-baozhen",
+      "target": "zeng-guofan",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "咸丰五年九江陷贼从曾国藩管营务，六年广信守城国藩上其城守状诏以道员用，十一年国藩屡荐其才超擢江西巡抚；后因江西协饷之争国藩疏争，御史华祝三言两人龃龉虑误大局，诏两解之命各分其半（卷413·沈葆桢传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "shen-baozhen",
+      "target": "zuo-zongtang",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "左宗棠创议福州马尾山麓设船厂，未及兴工调陕甘，「疏言非葆楨莫能任」，同治六年沈葆桢出任总理船政大臣承其局（卷413·沈葆桢传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "ding-richang",
+      "target": "zeng-guofan",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "坐吉安不守罢免后「參曾國籓戎幕，復官」，由幕府叙功起复（卷448·丁日昌传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "ding-richang",
+      "target": "li-hongzhang",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "李鸿章治军上海「檄主機器局」，积勋至知府；江宁既下除苏松太道，「鴻章倚以辦外交，事有鉤棘，徐起應付，率皆就範」（卷448·丁日昌传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "ding-richang",
+      "target": "shen-baozhen",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "船政前后相承：同治六年沈葆桢总理船政，光绪元年丁日昌起授福建巡抚「兼督船政」并力疾渡台抚番（卷448·丁日昌传，卷413·沈葆桢传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "guo-songtao",
+      "target": "zeng-guofan",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "粤寇犯长沙曾国藩奉诏治军，「嵩燾力讚之出」；随江忠源守章门献编练水师议，湘军名大显（卷446·郭嵩焘传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "guo-songtao",
+      "target": "zuo-zongtang",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "「左、郭本姻家」：宗棠早岁厄于官文罪不测，嵩焘为求解于肃顺并言于同列潘祖荫白无他始获免；后嵩焘署粤抚疏劾幕僚徐灝事下左宗棠议，宗棠言其迹近负气被诃责（卷446·郭嵩焘传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "li-hongzhang",
+      "target": "liu-kunyi",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "光绪二十六年拳匪乱起，「坤一偕李鴻章、張之洞創議，會東南疆吏與各國領事訂約，互為保護，人心始定」（卷413·刘坤一传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "liu-kunyi",
+      "target": "zhang-zhidong",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "光绪二十六年共倡东南互保；二十七年偕张之洞会议请变法，中法应整顿变通者十二事、西法应兼采并用者十一事联衔分三疏上之，诏下政务处议行「是為實行變法之始」；张之洞后疏陈坤一居官廉静宽厚能断大事（卷413·刘坤一传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "li-hongzhang",
+      "target": "liu-ming-chuan",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "同治元年李鸿章募淮军援江苏，铭传率练勇至上海号铭字营；剿捻时「鴻章專倚銘傳」，东捻平论为首功（卷416·刘铭传传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "liu-ming-chuan",
+      "target": "zeng-guofan",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "同治四年曾国藩督师剿捻主用淮军，「淮軍自程學啟歿後，銘傳為諸將冠」；东捻平国藩鸿章奏捷论铭传首功（卷416·刘铭传传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    }
+  ],
   "eventRecords": [
     {
       "id": "beiyang-shuishi",
@@ -822,6 +1229,138 @@
           {
             "text": "李鸿章",
             "personId": "li-hongzhang"
+          }
+        ]
+      }
+    },
+    {
+      "id": "haifang-saifang-zhizheng",
+      "name": "海防塞防之争",
+      "display": "海防塞防之争",
+      "kind": "span",
+      "type": "political",
+      "catalogs": [
+        "history"
+      ],
+      "importance": 2,
+      "year": 1874,
+      "yearAccuracy": "exact",
+      "yearNote": "同治十三年（1874）九月丙寅，谕李鸿章等详议总理衙门条奏海防六事；光绪元年（1875）三月决意西征、四月分督南北洋海防。",
+      "endYear": 1875,
+      "endYearAccuracy": "exact",
+      "endYearNote": "光绪元年三月授左宗棠钦差大臣督办新疆军务，四月分命沈葆桢督南洋海防、李鸿章督北洋海防，大议乃定。",
+      "place": "北京",
+      "placeNow": "今北京",
+      "placeIds": [
+        "beijing"
+      ],
+      "polity": [
+        "qing"
+      ],
+      "people": [
+        "li-hongzhang",
+        "zuo-zongtang",
+        "wen-xiang",
+        "yi-xin",
+        "shen-baozhen",
+        "ding-richang",
+        "ding-baozhen",
+        "ci-xi",
+        "guang-xu"
+      ],
+      "result": "朝廷采海防与塞防并重之策，授左宗棠钦差大臣督办新疆军务，分命李鸿章、沈葆桢督办北洋、南洋海防",
+      "causes": [
+        "agubo-zhanzheng"
+      ],
+      "consequences": [
+        "beiyang-shuishi",
+        "xinjiang-jiansheng"
+      ],
+      "aliases": [
+        "海防之议",
+        "海防塞防之议",
+        "海防陆防之争"
+      ],
+      "dynasties": [
+        "qing"
+      ],
+      "desc": "同治十三年（1874），日本兵船登岸台湾生番之地，朝廷命沈葆桢赴台筹防，旋与日方成议退兵。台湾事平后，恭亲王奕䜣与军机大臣文祥于九月条上海防六事——练兵、简器、造船、筹饷、用人、持久，诏下沿海及各省督抚详议以闻，由此引发晚清规模最大的一次国防战略大讨论。\n\n当时西北阿古柏仍踞南疆，陕甘总督左宗棠甫平关陇、正待出关西征，国库难以同时支应海、塞两线巨饷，朝野遂生分歧。直隶总督李鸿章指出，历代备边多在西北，而今东南海疆万里、列强环伺，实为“数千年来未有之变局”与“数千年来未有之强敌”；论者多谓新疆岁糜数百万，宜徇英人议许阿古柏自立称藩，停撤西征、移饷专力海防，李鸿章言之尤力。沈葆桢、丁日昌等亦力筹铁甲兵轮、枪炮煤铁与沿海设防事宜。\n\n左宗棠则坚决反对罢兵弃疆，指出关陇新平正宜乘时规复旧土，若割弃新疆使阿古柏自立，“万一帕夏不能有，不西为英并，即北折而入俄”，边要尽失后防边兵饷仍不可减，“无益海防而挫国威，且长乱”。军机大臣文祥独善左宗棠之议，力主不可弃塞。光绪元年（1875）三月，朝廷决意出塞，授左宗棠钦差大臣督办新疆军务，以金顺副之；次月又以沈葆桢为两江总督督南洋海防，李鸿章督北洋海防。这场争论最终以“海防与塞防并重”落定，既直接促成左宗棠挥师收复新疆与日后新疆建省，也开启了南北洋水师分途筹建的新局。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷22·穆宗本纪二",
+          "note": "同治十三年九月丙寅，諭李鴻章等於總署條奏海防、練兵、簡器、造船、籌餉、用人、持久諸事，詳議以聞",
+          "kind": "classic"
+        },
+        {
+          "work": "清史稿",
+          "part": "卷23·德宗本纪一",
+          "note": "光緒元年三月乙丑，授左宗棠欽差大臣，督辦新疆軍務，以金順為烏魯木齊都統副之；四月壬辰，以沈葆楨為兩江總督，兼通商大臣，督南洋海防，李鴻章督北洋海防",
+          "kind": "classic"
+        },
+        {
+          "work": "清史稿",
+          "part": "卷386·文祥传",
+          "note": "當台灣事平，文祥即偕恭親王議興海防，條上六事：曰練兵，曰簡器，曰造船，曰籌餉，曰用人，曰持久",
+          "kind": "classic"
+        },
+        {
+          "work": "清史稿",
+          "part": "卷411·李鸿章传",
+          "note": "光緒元年，台灣事變，王大臣奏籌善后海防六策。鴻章議曰：今則東南海疆萬餘里……實為數千年來未有之變局……又為數千年來未有之強敵",
+          "kind": "classic"
+        },
+        {
+          "work": "清史稿",
+          "part": "卷412·左宗棠传",
+          "note": "光緒元年，宗棠既平關隴，將出關，而海防議起。論者多言宜罷西征、專力海防，鴻章言之尤力；軍機大臣文祥獨善宗棠議，遂決策出塞，不罷兵",
+          "kind": "classic"
+        }
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "沈葆桢",
+            "personId": "shen-baozhen"
+          },
+          {
+            "text": "奕䜣",
+            "personId": "yi-xin"
+          },
+          {
+            "text": "文祥",
+            "personId": "wen-xiang"
+          },
+          {
+            "text": "左宗棠",
+            "personId": "zuo-zongtang"
+          },
+          {
+            "text": "李鸿章",
+            "personId": "li-hongzhang"
+          },
+          {
+            "text": "丁日昌",
+            "personId": "ding-richang"
+          },
+          {
+            "text": "新疆建省",
+            "kind": "event",
+            "id": "xinjiang-jiansheng"
+          }
+        ],
+        "result": [
+          {
+            "text": "左宗棠",
+            "personId": "zuo-zongtang"
+          },
+          {
+            "text": "李鸿章",
+            "personId": "li-hongzhang"
+          },
+          {
+            "text": "沈葆桢",
+            "personId": "shen-baozhen"
           }
         ]
       }

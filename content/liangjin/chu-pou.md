@@ -16,6 +16,12 @@ birthAccuracy: approx
 birthNote: 永和五年（349）卒，年四十七，虚岁上推生年。
 death: 349
 deathAccuracy: exact
+activePlaces:
+  - nanjing
+  - zhenjiang
+  - xuzhou
+  - jiujiang
+  - nanchang
 title: 康献皇后父，皮里春秋而败于代陂
 tags:
   - 晋

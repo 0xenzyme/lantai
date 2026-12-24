@@ -16,6 +16,10 @@ birthAccuracy: approx
 birthNote: 《晋书》卷九十九仅记玄卒时年三十六，未载生年；按元兴三年（404）卒年回推，369年作约数。
 death: 404
 deathAccuracy: exact
+activePlaces:
+  - nanjing
+  - jiangling
+  - jiujiang
 title: 桓温之子，篡晋建楚，为刘裕所败
 tags:
   - 东晋

@@ -673,6 +673,42 @@
       "topicIds": [
         "sanguo"
       ]
+    },
+    {
+      "source": "sun-quan",
+      "target": "cheng-pu",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "孙策卒，程普与张昭等共辅孙权（《三国志》卷55·程普传：「策薨，與張昭等共輔孫權」）"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "sun-quan",
+      "target": "huang-gai",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "黄盖随孙权周旋，权践阼后追论其功，赐子爵关内侯（《三国志》卷55·黄盖传：「及權踐阼，追論其功，賜子柄爵關內侯」）"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "sun-quan",
+      "target": "gan-ning",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "周瑜、吕蒙共荐达，孙权加异同于旧臣（《三国志》卷55·甘宁传：「周瑜、呂蒙皆共薦達，孫權加異，同於舊臣」）"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
     }
   ],
   "events": [
@@ -754,6 +790,10 @@
             "personId": "zhou-yu"
           },
           {
+            "text": "程普",
+            "personId": "cheng-pu"
+          },
+          {
             "text": "吕范",
             "personId": "lv-fan"
           }
@@ -787,8 +827,16 @@
             "personId": "zhou-yu"
           },
           {
+            "text": "程普",
+            "personId": "cheng-pu"
+          },
+          {
             "text": "刘备",
             "personId": "liu-bei"
+          },
+          {
+            "text": "黄盖",
+            "personId": "huang-gai"
           }
         ]
       }
@@ -925,6 +973,10 @@
       "personId": "zhou-yu"
     },
     {
+      "text": "程普",
+      "personId": "cheng-pu"
+    },
+    {
       "text": "吕范",
       "personId": "lv-fan"
     },
@@ -939,6 +991,10 @@
     {
       "text": "刘备",
       "personId": "liu-bei"
+    },
+    {
+      "text": "黄盖",
+      "personId": "huang-gai"
     },
     {
       "text": "关羽",

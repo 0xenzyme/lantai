@@ -2,6 +2,9 @@
 id: yingchuan-zhongshi
 status: published
 name: 颍川钟氏
+aliases:
+  - 颍川长社钟氏
+  - 长社钟氏
 category: era
 listType: curated
 listBasis: 钟繇、钟会本传都写颍川长社，会是繇的少子。钟嵘也写颍川长社，但是晋侍中钟雅的七世孙、父钟蹈。嵘与繇、会之间，档案没有写亲属。
@@ -27,6 +30,7 @@ memberGroups:
 members:
   - id: zhong-yao
     order: 1
+    featured: true
     groupId: yao-hui
     role: 颍川长社人；说动李傕、郭汜接受曹操的使者
   - id: zhong-hui
@@ -54,6 +58,19 @@ views:
   - events
   - works
 defaultView: overview
+path:
+  - label: 钟繇：说动李傕、郭汜接受曹操的使者
+    person: zhong-yao
+    view: members
+  - label: 钟会：钟繇少子，五岁见蒋济
+    person: zhong-hui
+    view: relations
+  - label: 魏灭蜀之战
+    event: wei-mie-shu-zhizhan
+    view: events
+  - label: 钟嵘：钟雅七世孙
+    person: zhong-rong
+    view: works
 sources:
   - work: 三国志
     part: 魏书·钟繇华歆王朗传；魏书·王毌丘诸葛邓钟传

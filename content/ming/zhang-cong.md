@@ -16,6 +16,9 @@ birthNote: 本传作「正德十六年登第，年四十七矣」`raw/明/明史
 death: 1539
 deathAccuracy: exact
 deathNote: 本传作「行至金華，疾大作，乃歸。十八年二月卒」`raw/明/明史/卷196.md`；嘉靖十八年即公元 1539 年。
+activePlaces:
+  - beijing
+  - nanjing
 title: 嘉靖议礼功臣，屡起为相
 tags:
   - 明

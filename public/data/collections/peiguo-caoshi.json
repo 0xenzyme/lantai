@@ -158,6 +158,10 @@
   "id": "peiguo-caoshi",
   "status": "published",
   "name": "沛国曹氏",
+  "aliases": [
+    "沛国谯曹氏",
+    "曹魏宗室"
+  ],
   "category": "era",
   "listType": "curated",
   "listBasis": "曹操本传写沛国谯人、汉相国曹参之后。曹丕、曹彰、曹植、曹节的本传写明是他的子女。曹仁、曹洪写从弟，曹休、曹真写族子，其中曹休本传又写沛国谯人。曹叡以后的魏帝没有再收。曹参本传只写沛人，不收入。站内已有「三曹」文学群像，这一篇不改那一条。",
@@ -201,12 +205,14 @@
     {
       "id": "cao-cao",
       "order": 1,
+      "featured": true,
       "groupId": "cao-line",
       "role": "沛国谯人；本传称曹参之后，父曹嵩"
     },
     {
       "id": "cao-pi",
       "order": 2,
+      "featured": true,
       "groupId": "cao-line",
       "role": "曹操次子"
     },
@@ -219,6 +225,7 @@
     {
       "id": "cao-zhi",
       "order": 4,
+      "featured": true,
       "groupId": "cao-line",
       "role": "武皇帝之子；与曹丕、曹彰同母"
     },
@@ -303,6 +310,46 @@
       "source": "cao-cao",
       "target": "cao-zhen",
       "type": "kin"
+    },
+    {
+      "source": "cao-pi",
+      "target": "cao-ren",
+      "type": "ruler-subject"
+    },
+    {
+      "source": "cao-ren",
+      "target": "cao-zhang",
+      "type": "kin"
+    },
+    {
+      "source": "cao-pi",
+      "target": "cao-zhen",
+      "type": "ruler-subject"
+    },
+    {
+      "source": "cao-cao",
+      "target": "cao-xiu",
+      "type": "ruler-subject"
+    },
+    {
+      "source": "cao-pi",
+      "target": "cao-xiu",
+      "type": "ruler-subject"
+    },
+    {
+      "source": "cao-hong",
+      "target": "cao-xiu",
+      "type": "peer"
+    },
+    {
+      "source": "cao-pi",
+      "target": "cao-hong",
+      "type": "ruler-subject"
+    },
+    {
+      "source": "cao-hong",
+      "target": "cao-zhen",
+      "type": "peer"
     }
   ],
   "events": [
@@ -322,6 +369,28 @@
     "works"
   ],
   "defaultView": "overview",
+  "path": [
+    {
+      "label": "官渡之战：曹操击败袁绍",
+      "event": "guandu-zhizhan",
+      "view": "events"
+    },
+    {
+      "label": "赤壁之战：孙刘联军抗曹",
+      "event": "chibi-zhizhan",
+      "view": "events"
+    },
+    {
+      "label": "曹操与子女：本传写明的父子",
+      "person": "cao-cao",
+      "view": "relations"
+    },
+    {
+      "label": "从弟与族子：曹仁、曹洪、曹休、曹真",
+      "person": "cao-ren",
+      "view": "relations"
+    }
+  ],
   "sources": [
     {
       "work": "三国志",
@@ -728,6 +797,9 @@
         "han"
       ],
       "gender": "female",
+      "activePlaces": [
+        "xuxia"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -868,6 +940,11 @@
         "wei"
       ],
       "gender": "male",
+      "activePlaces": [
+        "xingyang",
+        "xuxia",
+        "luoyang"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -915,6 +992,9 @@
         "wei"
       ],
       "gender": "male",
+      "activePlaces": [
+        "yecheng"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -978,6 +1058,11 @@
         "wei"
       ],
       "gender": "male",
+      "activePlaces": [
+        "luoyang",
+        "jiangling",
+        "changan"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -1020,6 +1105,11 @@
             "text": "汉中",
             "kind": "place",
             "id": "hanzhong"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
           }
         ]
       },
@@ -1146,6 +1236,102 @@
       "directed": false,
       "notes": [
         "彰谓先王欲立植，植不许"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "cao-pi",
+      "target": "cao-ren",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "文帝拜车骑将军，后迁大司马"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "cao-ren",
+      "target": "cao-zhang",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "文帝戒彰为将当如征南奉法"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "cao-pi",
+      "target": "cao-zhen",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "文帝为上军、中军大将军，临终受遗诏辅政"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "cao-cao",
+      "target": "cao-xiu",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "族子见待如子，使领虎豹骑"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "cao-pi",
+      "target": "cao-xiu",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "即位封侯，征吴拜征东大将军"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "cao-hong",
+      "target": "cao-xiu",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "下辩洪委军事，从休击兰"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "cao-pi",
+      "target": "cao-hong",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "即位拜卫将军，迁骠骑都阳侯"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "cao-hong",
+      "target": "cao-zhen",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "文帝收洪，真在侧为之请"
       ],
       "topicIds": [
         "sanguo"

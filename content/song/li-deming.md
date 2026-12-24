@@ -16,6 +16,8 @@ birthNote: 《宋史》不载生年。本传载天圣九年（1031）十月卒�
 death: 1031
 deathAccuracy: exact
 deathNote: 《宋史·夏国传上》明载天圣九年（1031）十月德明卒，时年五十一，追谥光圣皇帝，庙号太宗，墓号嘉陵；宋赠太师、尚书令兼中书令，帝与皇太后成服于苑中，子曩霄立。
+activePlaces:
+  - xingqing
 title: 外和宋辽、内拓河西的夏主
 tags:
   - 西夏

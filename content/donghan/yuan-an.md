@@ -11,9 +11,12 @@ categories:
 primary: chancellor
 birthAccuracy: unknown
 birthNote: 本传自「袁安字邵公」起不载生年，亦无享年可推，生年留空。
+birthPlaceId: caizhou
 death: 92
 deathAccuracy: exact
 deathNote: 本传系「四年春，薨」于永元之世；后汉书和帝纪明书「三月癸丑，司徒袁安薨」，资治通鉴卷48同系永元四年，即公元92年。
+activePlaces:
+  - luoyang
 title: 司徒，汝南袁氏始祖，与窦宪廷争
 tags:
   - 东汉

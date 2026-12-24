@@ -11,6 +11,11 @@ categories:
 birthAccuracy: unknown
 death: 225
 deathAccuracy: exact
+activePlaces:
+  - luoyang
+  - changan
+  - xuxia
+  - wancheng
 title: 太尉，弘农杨氏四世太尉
 tags:
   - 东汉

@@ -260,65 +260,118 @@
   "listBasis": "从《三国志·吴书》中选取孙吴自创业至末年镇守长江与经略南疆的十二位代表将领，既含程普、黄盖、太史慈、甘宁等创业与前线宿将，又以周瑜、鲁肃、吕蒙、陆逊四任都督的兵权交接为主线，兼及朱然、吕岱、丁奉与陆抗的守土与征伐。",
   "summary": "东吴防线以长江与荆州为命脉：程普、黄盖、太史慈、甘宁撑起早期征伐与赤壁前锋，周瑜、鲁肃、吕蒙、陆逊先后接棒掌兵，中后期更有朱然守江陵、吕岱经略交广、丁奉东兴破魏、陆抗保西陵，支撑孙吴近百年基业。",
   "featuredOrder": 43,
+  "memberGroups": [
+    {
+      "id": "sujiang",
+      "name": "创业宿将",
+      "basis": "程普、黄盖自孙坚起兵时随军征战；太史慈勇里归孙策后任建昌都尉，督诸将拒刘磐；甘宁归吴献策先取黄祖，赤壁后径取夷陵。",
+      "sources": [
+        {
+          "work": "三国志",
+          "part": "卷四十九《刘繇太史慈士燮传》、卷五十五《程黄韩蒋周陈董甘凌徐潘丁传》",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "sidu",
+      "name": "四任都督",
+      "basis": "周瑜、鲁肃、吕蒙、陆逊先后接掌兵权：周瑜临终举荐鲁肃，鲁肃之后由吕蒙接守陆口，吕蒙举荐陆逊代守。",
+      "sources": [
+        {
+          "work": "三国志",
+          "part": "卷五十四《周瑜鲁肃吕蒙传》、卷五十八《陆逊传》",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "zhonghouqi",
+      "name": "中后期守土",
+      "basis": "朱然接替吕蒙镇江陵，守城抗曹真围攻六月；吕岱历任交州刺史、上大将军、大司马，平士徽、讨武陵蛮；丁奉在东兴之战雪中奋短兵破魏前屯；陆抗为陆逊之子，都督西陵与荆州诸军，围西陵诛步阐、击退晋军。",
+      "sources": [
+        {
+          "work": "三国志",
+          "part": "卷五十六《朱治朱然吕范朱桓传》、卷六十《贺全吕周钟离传》、卷五十五《程黄韩蒋周陈董甘凌徐潘丁传》、卷五十八《陆逊传》",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "members": [
     {
       "id": "cheng-pu",
       "order": 1,
+      "groupId": "sujiang",
       "role": "孙吴三世宿将，随孙坚、孙策征战，辅孙权平三郡，赤壁与周瑜分任左右督破曹于乌林"
     },
     {
       "id": "huang-gai",
       "order": 2,
+      "groupId": "sujiang",
       "role": "从孙坚起兵，历守九县平山越，赤壁建策火攻破曹军，后领武陵太守平蛮夷"
     },
     {
       "id": "taishi-ci",
       "order": 3,
+      "groupId": "sujiang",
       "role": "勇里归孙策，任建昌都尉治海昏，督诸将拒刘磐"
     },
     {
-      "id": "zhou-yu",
+      "id": "gan-ning",
       "order": 4,
-      "role": "与程普分任左右督，在赤壁与刘备合力迎击曹操"
+      "groupId": "sujiang",
+      "role": "归吴献策先取黄祖，赤壁后径取夷陵坚守待援，破皖城拜折冲将军"
     },
     {
-      "id": "gan-ning",
+      "id": "zhou-yu",
       "order": 5,
-      "role": "归吴献策先取黄祖，赤壁后径取夷陵坚守待援，破皖城拜折冲将军"
+      "groupId": "sidu",
+      "featured": true,
+      "role": "与程普分任左右督，在赤壁与刘备合力迎击曹操"
     },
     {
       "id": "lu-su",
       "order": 6,
+      "groupId": "sidu",
       "role": "在当阳劝刘备联吴，后接领周瑜部众镇陆口"
     },
     {
       "id": "lv-meng",
       "order": 7,
+      "groupId": "sidu",
+      "featured": true,
       "role": "接替鲁肃驻陆口，趁关羽北征袭取南郡"
     },
     {
       "id": "lu-xun",
       "order": 8,
+      "groupId": "sidu",
+      "featured": true,
       "role": "受吕蒙举荐接守陆口，后在夷陵督军大破刘备"
     },
     {
       "id": "zhu-ran",
       "order": 9,
+      "groupId": "zhonghouqi",
       "role": "接替吕蒙镇江陵，夷陵助陆逊拒蜀，守江陵抗曹真围攻六月"
     },
     {
       "id": "lv-dai",
       "order": 10,
+      "groupId": "zhonghouqi",
       "role": "历任交州刺史、上大将军、大司马，平士徽、讨武陵蛮，年九十六卒于任"
     },
     {
       "id": "ding-feng",
       "order": 11,
+      "groupId": "zhonghouqi",
       "role": "东兴之战雪中奋短兵破魏前屯，后助孙休诛孙綝，官至右大司马"
     },
     {
       "id": "lu-kang",
       "order": 12,
+      "groupId": "zhonghouqi",
       "role": "陆逊之子，都督西陵与荆州诸军，围西陵诛步阐、击退晋军"
     }
   ],
@@ -363,6 +416,96 @@
       "source": "lv-meng",
       "target": "lu-xun",
       "type": "peer"
+    },
+    {
+      "source": "lu-kang",
+      "target": "lu-xun",
+      "type": "kin"
+    },
+    {
+      "source": "sun-quan",
+      "target": "taishi-ci",
+      "type": "ruler-subject"
+    },
+    {
+      "source": "sun-quan",
+      "target": "zhu-ran",
+      "type": "ruler-subject"
+    },
+    {
+      "source": "sun-quan",
+      "target": "lv-dai",
+      "type": "ruler-subject"
+    },
+    {
+      "source": "sun-quan",
+      "target": "ding-feng",
+      "type": "ruler-subject"
+    },
+    {
+      "source": "sun-quan",
+      "target": "lu-kang",
+      "type": "ruler-subject"
+    },
+    {
+      "source": "lv-meng",
+      "target": "zhou-yu",
+      "type": "peer"
+    },
+    {
+      "source": "lv-meng",
+      "target": "zhu-ran",
+      "type": "peer"
+    },
+    {
+      "source": "lu-xun",
+      "target": "zhu-ran",
+      "type": "peer"
+    },
+    {
+      "source": "lu-xun",
+      "target": "lv-dai",
+      "type": "peer"
+    },
+    {
+      "source": "sun-quan",
+      "target": "cheng-pu",
+      "type": "ruler-subject"
+    },
+    {
+      "source": "sun-quan",
+      "target": "huang-gai",
+      "type": "ruler-subject"
+    },
+    {
+      "source": "sun-quan",
+      "target": "gan-ning",
+      "type": "ruler-subject"
+    },
+    {
+      "source": "cheng-pu",
+      "target": "zhou-yu",
+      "type": "peer"
+    },
+    {
+      "source": "huang-gai",
+      "target": "zhou-yu",
+      "type": "peer"
+    },
+    {
+      "source": "gan-ning",
+      "target": "zhou-yu",
+      "type": "peer"
+    },
+    {
+      "source": "gan-ning",
+      "target": "lu-su",
+      "type": "peer"
+    },
+    {
+      "source": "gan-ning",
+      "target": "lv-meng",
+      "type": "peer"
     }
   ],
   "events": [
@@ -381,6 +524,23 @@
     "events"
   ],
   "defaultView": "overview",
+  "path": [
+    {
+      "label": "赤壁：周瑜、程普与黄盖",
+      "event": "chibi-zhizhan",
+      "view": "events"
+    },
+    {
+      "label": "四任都督：兵权怎样交接",
+      "person": "lu-su",
+      "view": "relations"
+    },
+    {
+      "label": "夷陵：陆逊怎样破刘备",
+      "event": "yiling-zhizhan",
+      "view": "events"
+    }
+  ],
   "sources": [
     {
       "work": "三国志",
@@ -413,6 +573,28 @@
         "hangzhou"
       ],
       "lane": "",
+      "bioLinks": [
+        {
+          "text": "孙坚",
+          "personId": "sun-jian"
+        },
+        {
+          "text": "孙策",
+          "personId": "sun-ce"
+        },
+        {
+          "text": "张昭",
+          "personId": "zhang-zhao"
+        },
+        {
+          "text": "孙权",
+          "personId": "sun-quan"
+        },
+        {
+          "text": "周瑜",
+          "personId": "zhou-yu"
+        }
+      ],
       "proseLinks": {
         "bio": [
           {
@@ -448,6 +630,24 @@
         "changsha"
       ],
       "lane": "",
+      "bioLinks": [
+        {
+          "text": "孙坚",
+          "personId": "sun-jian"
+        },
+        {
+          "text": "孙策",
+          "personId": "sun-ce"
+        },
+        {
+          "text": "孙权",
+          "personId": "sun-quan"
+        },
+        {
+          "text": "周瑜",
+          "personId": "zhou-yu"
+        }
+      ],
       "proseLinks": {
         "bio": [
           {
@@ -491,6 +691,9 @@
         "wu"
       ],
       "gender": "male",
+      "activePlaces": [
+        "zhenjiang"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -505,6 +708,80 @@
       "aliases": [
         "太史慈",
         "太史子义"
+      ]
+    },
+    {
+      "id": "gan-ning",
+      "name": "甘宁",
+      "display": "甘宁",
+      "birthAccuracy": "unknown",
+      "deathAccuracy": "unknown",
+      "title": "孙吴猛将，献策取黄祖并屡以奇兵破敌",
+      "bio": "甘宁，字兴霸，巴郡临江人。《三国志·甘宁传》裴注引《吴书》称其先本南阳人，客居巴郡，甘宁曾为郡吏、举计掾、补蜀郡丞，不久弃官归家。他少有气力，好游侠，招聚轻薄少年为渠帅，挟持弓弩，身负羽毦、腰带铜铃，乡民闻铃声即知甘宁将至；出入水陆侍从皆衣文绣，行止豪奢，对礼遇己者倾心交欢，否则纵部下掠其资财。如此二十余年后，甘宁止息攻劫，颇读诸子，率部往依刘表，居南阳而不见进用，又转投江夏太守黄祖，仍被视同凡庸。其间孙权攻黄祖，甘宁断后善射，射杀吴将凌操，黄祖得免而仍不加礼遇。赖黄祖都督苏飞屡荐并助其出任邾长，甘宁得以招合旧部数百人，乘隙东归孙吴。\n\n甘宁归吴后，经周瑜、吕蒙共同举荐，孙权待之如同旧臣。甘宁献策指出刘表年老无远虑、诸子庸劣，曹操终将南图荆州，孙权宜先取昏耄无备的黄祖，破夏口后鼓行西进、据楚关以渐图巴蜀。张昭在座忧虑江东空虚生乱，甘宁当面以萧何居守之任折之。孙权深纳其计，举酒相属，遂于建安十三年（208）西讨禽杀黄祖，授甘宁兵屯当口。《吴书》记孙权初欲并斩苏飞，甘宁下席叩头、血涕交流，以性命担保苏飞旧恩，孙权感其义而赦之。\n\n同年冬，甘宁随周瑜拒破曹操于乌林。随后吴军围攻南郡曹仁未下，甘宁建计率部径袭夷陵，一举夺城入守。当时城中兵不满千，曹仁遣五六千人合围，架高楼雨射城中，众皆惶惧，唯甘宁谈笑自若，遣使求援，终得周瑜、吕蒙率军解围。建安十九年（214），孙权亲征皖城，吕蒙荐甘宁为升城督，甘宁手持练、身缘城墙率先登城，擒获曹魏庐江太守朱光，计功次于吕蒙，拜折冲将军。此后甘宁随鲁肃镇守益阳拒关羽，关羽率锐士五千欲夜渡上游浅濑，甘宁请益兵夜往对峙，关羽闻知甘宁在彼，遂止步结柴营，后世称其地为“关羽濑”；孙权嘉其功，拜西陵太守，领阳新、下雉二县。\n\n曹操出兵濡须时，甘宁任前部督，受密敕率健儿百余人于二更衔枚夜袭曹营，拔鹿角、逾垒斩首数十级而还，曹军惊骇引退。孙权厚加赏赐并增兵二千，《江表传》载孙权喜称“孟德有张辽，孤有兴霸，足相敌也”。建安二十年（215）合肥之役，吴军因疫撤退，张辽步骑突袭逍遥津北，甘宁与吕蒙、蒋钦、凌统死战护卫孙权，仍厉声问鼓吹何以不作，壮气毅然。甘宁虽粗猛好杀，尝违诺射杀投奔吕蒙的厨下儿，险酿兵戎，赖吕蒙母出面劝解方释前嫌，又因昔日射杀凌操而常避凌统；然其开爽有计略，轻财敬士，厚养健儿，故能屡立奇功。吕蒙亦曾劝孙权容忍其性，谓“天下未定，斗将如宁难得”。甘宁卒后孙权痛惜，《潘璋传》记其部众并归潘璋，惟原典未载其生卒确年。",
+      "categories": [
+        "general"
+      ],
+      "polity": [
+        "wu"
+      ],
+      "gender": "male",
+      "activePlaces": [
+        "jiangxia",
+        "chibi",
+        "yiling"
+      ],
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "刘表",
+          "personId": "liu-biao"
+        },
+        {
+          "text": "孙权",
+          "personId": "sun-quan"
+        },
+        {
+          "text": "周瑜",
+          "personId": "zhou-yu"
+        },
+        {
+          "text": "吕蒙",
+          "personId": "lv-meng"
+        },
+        {
+          "text": "张昭",
+          "personId": "zhang-zhao"
+        },
+        {
+          "text": "鲁肃",
+          "personId": "lu-su"
+        },
+        {
+          "text": "关羽",
+          "personId": "guan-yu"
+        },
+        {
+          "text": "张辽",
+          "personId": "zhang-liao"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "夷陵",
+            "kind": "place",
+            "id": "yiling"
+          },
+          {
+            "text": "逍遥津",
+            "kind": "place",
+            "id": "xiaoyaojin"
+          }
+        ]
+      },
+      "aliases": [
+        "甘兴霸",
+        "兴霸"
       ]
     },
     {
@@ -562,8 +839,20 @@
           "personId": "zhuge-liang"
         },
         {
+          "text": "程普",
+          "personId": "cheng-pu"
+        },
+        {
+          "text": "黄盖",
+          "personId": "huang-gai"
+        },
+        {
           "text": "曹仁",
           "personId": "cao-ren"
+        },
+        {
+          "text": "甘宁",
+          "personId": "gan-ning"
         },
         {
           "text": "吕蒙",
@@ -600,46 +889,6 @@
         "周瑜",
         "周公瑾",
         "周郎"
-      ]
-    },
-    {
-      "id": "gan-ning",
-      "name": "甘宁",
-      "display": "甘宁",
-      "birthAccuracy": "unknown",
-      "deathAccuracy": "unknown",
-      "title": "孙吴猛将，献策取黄祖并屡以奇兵破敌",
-      "bio": "甘宁，字兴霸，巴郡临江人。《三国志·甘宁传》裴注引《吴书》称其先本南阳人，客居巴郡，甘宁曾为郡吏、举计掾、补蜀郡丞，不久弃官归家。他少有气力，好游侠，招聚轻薄少年为渠帅，挟持弓弩，身负羽毦、腰带铜铃，乡民闻铃声即知甘宁将至；出入水陆侍从皆衣文绣，行止豪奢，对礼遇己者倾心交欢，否则纵部下掠其资财。如此二十余年后，甘宁止息攻劫，颇读诸子，率部往依刘表，居南阳而不见进用，又转投江夏太守黄祖，仍被视同凡庸。其间孙权攻黄祖，甘宁断后善射，射杀吴将凌操，黄祖得免而仍不加礼遇。赖黄祖都督苏飞屡荐并助其出任邾长，甘宁得以招合旧部数百人，乘隙东归孙吴。\n\n甘宁归吴后，经周瑜、吕蒙共同举荐，孙权待之如同旧臣。甘宁献策指出刘表年老无远虑、诸子庸劣，曹操终将南图荆州，孙权宜先取昏耄无备的黄祖，破夏口后鼓行西进、据楚关以渐图巴蜀。张昭在座忧虑江东空虚生乱，甘宁当面以萧何居守之任折之。孙权深纳其计，举酒相属，遂于建安十三年（208）西讨禽杀黄祖，授甘宁兵屯当口。《吴书》记孙权初欲并斩苏飞，甘宁下席叩头、血涕交流，以性命担保苏飞旧恩，孙权感其义而赦之。\n\n同年冬，甘宁随周瑜拒破曹操于乌林。随后吴军围攻南郡曹仁未下，甘宁建计率部径袭夷陵，一举夺城入守。当时城中兵不满千，曹仁遣五六千人合围，架高楼雨射城中，众皆惶惧，唯甘宁谈笑自若，遣使求援，终得周瑜、吕蒙率军解围。建安十九年（214），孙权亲征皖城，吕蒙荐甘宁为升城督，甘宁手持练、身缘城墙率先登城，擒获曹魏庐江太守朱光，计功次于吕蒙，拜折冲将军。此后甘宁随鲁肃镇守益阳拒关羽，关羽率锐士五千欲夜渡上游浅濑，甘宁请益兵夜往对峙，关羽闻知甘宁在彼，遂止步结柴营，后世称其地为“关羽濑”；孙权嘉其功，拜西陵太守，领阳新、下雉二县。\n\n曹操出兵濡须时，甘宁任前部督，受密敕率健儿百余人于二更衔枚夜袭曹营，拔鹿角、逾垒斩首数十级而还，曹军惊骇引退。孙权厚加赏赐并增兵二千，《江表传》载孙权喜称“孟德有张辽，孤有兴霸，足相敌也”。建安二十年（215）合肥之役，吴军因疫撤退，张辽步骑突袭逍遥津北，甘宁与吕蒙、蒋钦、凌统死战护卫孙权，仍厉声问鼓吹何以不作，壮气毅然。甘宁虽粗猛好杀，尝违诺射杀投奔吕蒙的厨下儿，险酿兵戎，赖吕蒙母出面劝解方释前嫌，又因昔日射杀凌操而常避凌统；然其开爽有计略，轻财敬士，厚养健儿，故能屡立奇功。吕蒙亦曾劝孙权容忍其性，谓“天下未定，斗将如宁难得”。甘宁卒后孙权痛惜，《潘璋传》记其部众并归潘璋，惟原典未载其生卒确年。",
-      "categories": [
-        "general"
-      ],
-      "polity": [
-        "wu"
-      ],
-      "gender": "male",
-      "activePlaces": [
-        "jiangxia",
-        "chibi",
-        "yiling"
-      ],
-      "lane": "",
-      "proseLinks": {
-        "bio": [
-          {
-            "text": "夷陵",
-            "kind": "place",
-            "id": "yiling"
-          },
-          {
-            "text": "逍遥津",
-            "kind": "place",
-            "id": "xiaoyaojin"
-          }
-        ]
-      },
-      "aliases": [
-        "甘兴霸",
-        "兴霸"
       ]
     },
     {
@@ -753,6 +1002,10 @@
         {
           "text": "曹仁",
           "personId": "cao-ren"
+        },
+        {
+          "text": "甘宁",
+          "personId": "gan-ning"
         },
         {
           "text": "鲁肃",
@@ -1009,6 +1262,12 @@
         "wu"
       ],
       "gender": "male",
+      "birthPlaceId": "yangzhou",
+      "activePlaces": [
+        "guangzhou",
+        "wuchang",
+        "changsha"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -1031,10 +1290,19 @@
       "proseLinks": {
         "bio": [
           {
+            "text": "长沙",
+            "kind": "place",
+            "id": "changsha"
+          },
+          {
+            "text": "广州",
+            "kind": "place",
+            "id": "guangzhou"
+          },
+          {
             "text": "武昌",
             "kind": "place",
-            "id": "wuchang",
-            "occurrence": 1
+            "id": "wuchang"
           }
         ]
       },
@@ -1065,6 +1333,10 @@
         "wu"
       ],
       "gender": "male",
+      "activePlaces": [
+        "shouchun",
+        "nanjing"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -1220,6 +1492,10 @@
           "personId": "zhou-yu"
         },
         {
+          "text": "程普",
+          "personId": "cheng-pu"
+        },
+        {
           "text": "吕范",
           "personId": "lv-fan"
         },
@@ -1234,6 +1510,10 @@
         {
           "text": "刘备",
           "personId": "liu-bei"
+        },
+        {
+          "text": "黄盖",
+          "personId": "huang-gai"
         },
         {
           "text": "关羽",
@@ -1309,6 +1589,54 @@
     },
     {
       "source": "sun-quan",
+      "target": "lv-dai",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "孙权时为交州刺史，平定岭南"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "sun-quan",
+      "target": "zhu-ran",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "朱治之甥，孙权同学，守江陵"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "sun-quan",
+      "target": "ding-feng",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "孙权时为偏将军，东兴之战雪中奋短兵"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "lu-kang",
+      "target": "lu-xun",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "父子；陆抗为陆逊之子，吴末荆州都督"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "sun-quan",
       "target": "lu-su",
       "type": "ruler-subject",
       "directed": true,
@@ -1344,6 +1672,18 @@
       ]
     },
     {
+      "source": "lv-meng",
+      "target": "zhou-yu",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "南郡用吕蒙计救甘宁"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
       "source": "lu-su",
       "target": "lv-meng",
       "type": "peer",
@@ -1362,6 +1702,162 @@
       "directed": false,
       "notes": [
         "蒙荐其才堪负重，同为前部"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "sun-quan",
+      "target": "lu-kang",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "以杨竺所白问抗，后愧负其父"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "lv-meng",
+      "target": "zhu-ran",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "权使朱然断关羽归路"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "sun-quan",
+      "target": "taishi-ci",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "孙权统事，委以南方之事"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "lu-xun",
+      "target": "lv-dai",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "与陆逊共领荆州文书"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "lu-xun",
+      "target": "zhu-ran",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "夷陵并力拒备，然别破前锋"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "sun-quan",
+      "target": "cheng-pu",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "孙策卒，程普与张昭等共辅孙权（《三国志》卷55·程普传：「策薨，與張昭等共輔孫權」）"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "cheng-pu",
+      "target": "zhou-yu",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "与周瑜为左右督破曹公于乌林；普初陵侮瑜，后敬服，称与周公瑾交如饮醇醪（《三国志》卷55·程普传：「與周瑜爲左右督，破曹公於烏林」；卷54·周瑜传注引江表传：「若飲醇醪，不覺自醉」）"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "sun-quan",
+      "target": "huang-gai",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "黄盖随孙权周旋，权践阼后追论其功，赐子爵关内侯（《三国志》卷55·黄盖传：「及權踐阼，追論其功，賜子柄爵關內侯」）"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "huang-gai",
+      "target": "zhou-yu",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "随周瑜拒曹公于赤壁，建策火攻（《三国志》卷54·周瑜传：「今寇眾我寡，難與持久」）"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "sun-quan",
+      "target": "gan-ning",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "周瑜、吕蒙共荐达，孙权加异同于旧臣（《三国志》卷55·甘宁传：「周瑜、呂蒙皆共薦達，孫權加異，同於舊臣」）"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "gan-ning",
+      "target": "zhou-yu",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "周瑜与吕蒙共荐甘宁；宁后随瑜拒破曹公于乌林、攻曹仁于南郡（《三国志》卷55·甘宁传：「後隨周瑜拒破曹公於烏林。攻曹仁於南郡」）"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "gan-ning",
+      "target": "lv-meng",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "甘宁杀吕蒙所护厨下儿，蒙怒欲攻宁，因母谏和解，同还见母欢宴竟日（《三国志》卷55·甘宁传：「與蒙俱還見母，歡宴竟日」）"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "gan-ning",
+      "target": "lu-su",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "甘宁随鲁肃镇益阳拒关羽，肃选千兵益之（《三国志》卷55·甘宁传：「後隨魯肅鎮益陽，拒關羽」）"
       ],
       "topicIds": [
         "sanguo"

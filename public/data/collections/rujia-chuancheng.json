@@ -216,7 +216,7 @@
   "name": "儒家传承",
   "category": "thought",
   "listType": "curated",
-  "listBasis": "从孔门授受、战国儒学、汉唐经学与道统，延续至宋明理学心学与明清实学考据，选取三十位代表人物，呈现儒学脉络的展开，名单不构成连续直接师承。",
+  "listBasis": "从孔门授受、战国儒学、汉唐经学与道统，延续至宋明理学心学与明清实学考据，选取三十位代表人物，呈现儒学脉络的展开，名单不构成连续直接师承。孔门弟子按德行、言语、政事、文学四科相从，其后依时代为序。",
   "summary": "从孔门弟子分科传习经典，经孟荀与汉唐经学、宋明理气心性之辨，直至明清实学与乾嘉考据，沿三十位人物读儒学的传授与诠释。",
   "tags": [
     "儒学",
@@ -228,6 +228,173 @@
     "alt": "孔门讲学水墨意象插画（AI 生成）",
     "credit": "AI 生成插画（现代插画，非历史图像）"
   },
+  "memberGroups": [
+    {
+      "id": "dexing",
+      "name": "孔门德行科",
+      "basis": "《论语·先进》以德行、言语、政事、文学分列孔门弟子，德行一科为颜渊、闵子骞、冉伯牛、仲弓。本题收闵损、颜回、冉雍三人：闵损以孝行与不仕污君著称，颜回以好学受孔子称许，孔子许冉雍可使南面。",
+      "sources": [
+        {
+          "work": "论语",
+          "part": "卷十一《先进》",
+          "kind": "classic"
+        },
+        {
+          "work": "史记",
+          "part": "卷六十七《仲尼弟子列传》",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "yanyu",
+      "name": "孔门言语科",
+      "basis": "言语一科为宰我、子贡。宰予与孔子论礼乐与三年之丧；子贡周说列国救鲁，孔子卒后筑室守冢。",
+      "sources": [
+        {
+          "work": "论语",
+          "part": "卷十一《先进》",
+          "kind": "classic"
+        },
+        {
+          "work": "史记",
+          "part": "卷六十七《仲尼弟子列传》",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "zhengshi",
+      "name": "孔门政事科",
+      "basis": "政事一科为冉有、季路。冉有曾率鲁军御齐；仲由赴卫国孔氏之难而死。",
+      "sources": [
+        {
+          "work": "论语",
+          "part": "卷十一《先进》",
+          "kind": "classic"
+        },
+        {
+          "work": "史记",
+          "part": "卷六十七《仲尼弟子列传》",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "wenxue",
+      "name": "孔门文学科",
+      "basis": "文学一科为子游、子夏。言偃任武城宰，以礼乐弦歌化民；子夏居西河教授，为魏文侯师。",
+      "sources": [
+        {
+          "work": "论语",
+          "part": "卷十一《先进》",
+          "kind": "classic"
+        },
+        {
+          "work": "史记",
+          "part": "卷六十七《仲尼弟子列传》",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "sike-zhiwai",
+      "name": "四科之外的孔门弟子",
+      "basis": "有若、曾参、颛孙师不在四科之列：有若在孔子卒后被同门推为师，曾参以孝著称并传习孔学，颛孙师从孔子厄于陈蔡。",
+      "sources": [
+        {
+          "work": "史记",
+          "part": "卷六十七《仲尼弟子列传》",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "zhanguo",
+      "name": "战国儒学",
+      "basis": "孔伋为孔子之孙，承传《中庸》之学；孟轲倡仁政与性善说；荀况为稷下祭酒，以礼义师法回应性善之论。",
+      "sources": [
+        {
+          "work": "史记",
+          "part": "卷四十七《孔子世家》、卷七十四《孟子荀卿列传》",
+          "kind": "classic"
+        },
+        {
+          "work": "孟子",
+          "part": "《公孙丑上》《滕文公下》",
+          "kind": "classic"
+        },
+        {
+          "work": "荀子",
+          "part": "性恶篇",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "hantang",
+      "name": "汉唐经学与道统",
+      "basis": "西汉董仲舒上天人三策，推明孔氏；东汉郑玄遍注群经，为经学集大成者；唐代韩愈倡古文与道统，谏迎佛骨以明儒道。",
+      "sources": [
+        {
+          "work": "汉书",
+          "part": "卷五十六《董仲舒传》",
+          "kind": "classic"
+        },
+        {
+          "work": "后汉书",
+          "part": "卷三十五《郑玄列传》",
+          "kind": "classic"
+        },
+        {
+          "work": "旧唐书",
+          "part": "卷一百六十《韩愈传》",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "songdai-lixue",
+      "name": "宋代理学",
+      "basis": "周敦颐为北宋理学开山；张载为关学宗师，以气论道；程颢、程颐兄弟为洛学奠基人，从周敦颐问学；朱熹集注《四书》，为程朱理学集大成者。",
+      "sources": [
+        {
+          "work": "宋史",
+          "part": "卷四百二十七《道学传》周敦颐、张载及二程、卷四百二十九《朱熹传》",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "xin-xue",
+      "name": "宋明心学",
+      "basis": "南宋陆九渊主张发明本心，与朱熹鹅湖论学；明代王守仁在龙场悟道，倡致良知，为心学集大成者。",
+      "sources": [
+        {
+          "work": "宋史",
+          "part": "卷四百三十四《陆九渊传》",
+          "kind": "classic"
+        },
+        {
+          "work": "明史",
+          "part": "卷一百九十五《王守仁传》",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "mingqing",
+      "name": "明清之际的反思与乾嘉考据",
+      "basis": "黄宗羲著《明夷待访录》并梳理宋元明学案，顾炎武倡经世致用，王夫之隐居著述、重阐气化与史论；清代戴震以训诂考证重释孟子义理，为乾嘉考据学宗师。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷四百八十至四百八十二《儒林传》",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "members": [
     {
       "id": "kong-zi",
@@ -236,150 +403,179 @@
       "role": "孔门讲学与经典传授的起点"
     },
     {
-      "id": "min-sun",
-      "order": 2,
-      "role": "孔门德行弟子，以孝行与不仕污君著称"
-    },
-    {
-      "id": "ran-you",
-      "order": 3,
-      "role": "孔门政事弟子，曾率鲁军御齐"
-    },
-    {
       "id": "yan-hui",
-      "order": 4,
+      "order": 2,
+      "groupId": "dexing",
       "role": "孔门德行弟子，以好学受孔子称许"
     },
     {
+      "id": "min-sun",
+      "order": 3,
+      "groupId": "dexing",
+      "role": "孔门德行弟子，以孝行与不仕污君著称"
+    },
+    {
       "id": "ran-yong",
-      "order": 5,
+      "order": 4,
+      "groupId": "dexing",
       "role": "孔门德行弟子，孔子许以可使南面"
+    },
+    {
+      "id": "zai-yu",
+      "order": 5,
+      "groupId": "yanyu",
+      "role": "孔门言语弟子，与孔子论礼乐与三年之丧"
     },
     {
       "id": "zi-gong",
       "order": 6,
+      "groupId": "yanyu",
       "role": "孔门言语弟子，周说列国救鲁并筑室守冢"
     },
     {
-      "id": "zi-lu",
+      "id": "ran-you",
       "order": 7,
+      "groupId": "zhengshi",
+      "role": "孔门政事弟子，曾率鲁军御齐"
+    },
+    {
+      "id": "zi-lu",
+      "order": 8,
+      "groupId": "zhengshi",
       "role": "孔门政事弟子，赴卫国孔氏之难而死"
     },
     {
-      "id": "zai-yu",
-      "order": 8,
-      "role": "孔门言语弟子，与孔子论礼乐与三年之丧"
-    },
-    {
-      "id": "you-ruo",
+      "id": "yan-yan",
       "order": 9,
-      "role": "孔门弟子，孔子卒后曾被同门推为师"
+      "groupId": "wenxue",
+      "role": "孔门文学弟子，任武城宰以礼乐弦歌化民"
     },
     {
       "id": "zi-xia",
       "order": 10,
+      "groupId": "wenxue",
       "role": "孔门文学弟子，居西河教授为魏文侯师"
     },
     {
-      "id": "yan-yan",
+      "id": "you-ruo",
       "order": 11,
-      "role": "孔门文学弟子，任武城宰以礼乐弦歌化民"
+      "groupId": "sike-zhiwai",
+      "role": "孔门弟子，孔子卒后曾被同门推为师"
     },
     {
       "id": "zeng-zi",
       "order": 12,
+      "groupId": "sike-zhiwai",
       "role": "孔门弟子，以孝著称并传习孔学"
     },
     {
       "id": "zhuansun-shi",
       "order": 13,
+      "groupId": "sike-zhiwai",
       "role": "孔门弟子，从孔子厄于陈蔡，书“言忠信行笃敬”于绅"
     },
     {
       "id": "zi-si",
       "order": 14,
+      "groupId": "zhanguo",
       "role": "孔子之孙，承传《中庸》之学"
     },
     {
       "id": "meng-zi",
       "order": 15,
+      "groupId": "zhanguo",
       "featured": true,
       "role": "战国儒学代表，倡仁政与性善说"
     },
     {
       "id": "xun-zi",
       "order": 16,
+      "groupId": "zhanguo",
       "role": "稷下祭酒，以礼义师法回应性善之论"
     },
     {
       "id": "dong-zhongshu",
       "order": 17,
+      "groupId": "hantang",
       "role": "西汉大儒，上天人三策，推明孔氏"
     },
     {
       "id": "zheng-xuan",
       "order": 18,
+      "groupId": "hantang",
       "role": "东汉经学集大成者，遍注群经"
     },
     {
       "id": "han-yu",
       "order": 19,
+      "groupId": "hantang",
       "role": "唐代古文与道统倡导者，谏迎佛骨以明儒道"
     },
     {
       "id": "zhou-dunyi",
       "order": 20,
+      "groupId": "songdai-lixue",
       "role": "北宋理学开山，著《太极图说》《通书》"
     },
     {
       "id": "zhang-zai",
       "order": 21,
+      "groupId": "songdai-lixue",
       "role": "关学宗师，以气论道并著《正蒙》"
     },
     {
       "id": "cheng-hao",
       "order": 22,
+      "groupId": "songdai-lixue",
       "role": "洛学奠基人，从周敦颐问学，体贴天理"
     },
     {
       "id": "cheng-yi",
       "order": 23,
+      "groupId": "songdai-lixue",
       "role": "洛学大宗，作《易传》，重格物与主敬"
     },
     {
       "id": "zhu-xi",
       "order": 24,
+      "groupId": "songdai-lixue",
       "featured": true,
       "role": "程朱理学集大成者，集注《四书》"
     },
     {
       "id": "lu-jiuyuan",
       "order": 25,
+      "groupId": "xin-xue",
       "role": "南宋心学代表，主张发明本心，与朱熹鹅湖论学"
     },
     {
       "id": "wang-shouren",
       "order": 26,
+      "groupId": "xin-xue",
       "role": "明代心学集大成者，龙场悟道并倡致良知"
     },
     {
       "id": "huang-zongxi",
       "order": 27,
+      "groupId": "mingqing",
       "role": "明清之际大儒，著《明夷待访录》并梳理宋元明学案"
     },
     {
       "id": "gu-yanwu",
       "order": 28,
+      "groupId": "mingqing",
       "role": "倡经世致用与实学考辨，著《日知录》"
     },
     {
       "id": "wang-fuzhi",
       "order": 29,
+      "groupId": "mingqing",
       "role": "隐居著述，重阐气化与史论，留《船山遗书》"
     },
     {
       "id": "dai-zhen",
       "order": 30,
+      "groupId": "mingqing",
       "role": "乾嘉考据学宗师，以训诂考证重释孟子义理"
     }
   ],
@@ -393,6 +589,141 @@
       "source": "kong-zi",
       "target": "zeng-zi",
       "type": "mentor"
+    },
+    {
+      "source": "kong-zi",
+      "target": "zi-si",
+      "type": "kin"
+    },
+    {
+      "source": "cheng-hao",
+      "target": "cheng-yi",
+      "type": "kin"
+    },
+    {
+      "source": "kong-zi",
+      "target": "ran-you",
+      "type": "mentor"
+    },
+    {
+      "source": "kong-zi",
+      "target": "zi-gong",
+      "type": "mentor"
+    },
+    {
+      "source": "kong-zi",
+      "target": "zi-lu",
+      "type": "mentor"
+    },
+    {
+      "source": "kong-zi",
+      "target": "zai-yu",
+      "type": "mentor"
+    },
+    {
+      "source": "kong-zi",
+      "target": "you-ruo",
+      "type": "mentor"
+    },
+    {
+      "source": "kong-zi",
+      "target": "zi-xia",
+      "type": "mentor"
+    },
+    {
+      "source": "zeng-zi",
+      "target": "zi-si",
+      "type": "mentor"
+    },
+    {
+      "source": "zi-si",
+      "target": "meng-zi",
+      "type": "mentor"
+    },
+    {
+      "source": "zhou-dunyi",
+      "target": "cheng-hao",
+      "type": "mentor"
+    },
+    {
+      "source": "zhou-dunyi",
+      "target": "cheng-yi",
+      "type": "mentor"
+    },
+    {
+      "source": "cheng-yi",
+      "target": "zhu-xi",
+      "type": "mentor"
+    },
+    {
+      "source": "yan-hui",
+      "target": "zi-lu",
+      "type": "peer"
+    },
+    {
+      "source": "cheng-hao",
+      "target": "zhang-zai",
+      "type": "peer"
+    },
+    {
+      "source": "cheng-yi",
+      "target": "zhang-zai",
+      "type": "peer"
+    },
+    {
+      "source": "lu-jiuyuan",
+      "target": "zhu-xi",
+      "type": "peer"
+    },
+    {
+      "source": "huang-zongxi",
+      "target": "wang-fuzhi",
+      "type": "peer"
+    },
+    {
+      "source": "gu-yanwu",
+      "target": "huang-zongxi",
+      "type": "peer"
+    },
+    {
+      "source": "meng-zi",
+      "target": "xun-zi",
+      "type": "rival"
+    },
+    {
+      "source": "kong-zi",
+      "target": "min-sun",
+      "type": "mentor"
+    },
+    {
+      "source": "kong-zi",
+      "target": "ran-yong",
+      "type": "mentor"
+    },
+    {
+      "source": "kong-zi",
+      "target": "yan-yan",
+      "type": "mentor"
+    },
+    {
+      "source": "kong-zi",
+      "target": "zhuansun-shi",
+      "type": "mentor"
+    },
+    {
+      "source": "yan-yan",
+      "target": "zi-xia",
+      "type": "peer"
+    },
+    {
+      "source": "zhuansun-shi",
+      "target": "zi-xia",
+      "type": "peer"
+    },
+    {
+      "source": "yan-yan",
+      "target": "zhuansun-shi",
+      "type": "contact"
     }
   ],
   "events": [
@@ -550,65 +881,6 @@
       }
     },
     {
-      "id": "min-sun",
-      "name": "闵损",
-      "display": "闵损",
-      "birth": -536,
-      "birthAccuracy": "approx",
-      "deathAccuracy": "unknown",
-      "birthNote": "《史記·仲尼弟子列傳》記閔損少孔子十五歲，依孔子生年通行前551年推算約前536；孔子生年本有異說，且原典未直載其生年，故作約年。",
-      "title": "孔门德行弟子，以孝行与不仕污君著称",
-      "bio": "闵损字子骞，亦称闵子骞，为孔子弟子。《史记·仲尼弟子列传》记他比孔子小十五岁，依孔子生年通行前551年推算，约生于前536年；原典未载其卒年。\n\n在孔门四科中，闵损与颜回、冉耕、冉雍并列“德行”一科。孔子称赞他的孝行说：“孝哉闵子骞！人不间于其父母昆弟之言。”意指旁人对他父母兄弟称赞其孝的话毫无异议。闵损立身清介，不愿出仕大夫之家，不食污君之禄，面对召仕时曾直言：“如有复我者，必在汶上矣。”表达若再相强便将北渡汶水离去的决心。",
-      "categories": [
-        "confucian"
-      ],
-      "polity": [
-        "lu"
-      ],
-      "gender": "male",
-      "activePlaces": [
-        "qufu"
-      ],
-      "lane": "",
-      "aliases": [
-        "闵子骞",
-        "子骞"
-      ]
-    },
-    {
-      "id": "ran-you",
-      "name": "冉有",
-      "display": "冉有",
-      "birth": -522,
-      "birthAccuracy": "approx",
-      "deathAccuracy": "unknown",
-      "birthNote": "《史記·仲尼弟子列傳》記冉求少孔子二十九歲；舊前522按《史記·孔子世家》魯襄公二十二年（前551）孔子生推算。《史記三家註·孔子世家》索隱引《公羊傳》襄公二十一年（前552）孔子生，並以周正十一月歸年解釋差一歲；這是孔子紀年異說，不能作冉求本人出生年直證。",
-      "title": "孔门政事弟子，率鲁军御齐",
-      "bio": "冉有名求，字子有，是孔子弟子，属于孔门“政事”一科。《史记·仲尼弟子列传》记他比孔子小二十九岁，曾为季氏宰。旧前522年依《史记·孔子世家》孔子生于鲁襄公二十二年（前551），再按两人相差二十九岁推得。《史记三家注·孔子世家》索隐引《公羊传》记孔子生于鲁襄公二十一年（前552），司马贞认为《史记》把周正十一月归入次年，因而差一岁。这是孔子的纪年异说，不是冉求本人的出生记载；其生年仍只能作依附推估。其卒年无原典绝对锚点，保持 unknown。\n\n冉求在季氏家任职，也与孔子持续往来。《论语·季氏》记季氏欲伐颛臾，冉有与季路共同告知孔子。冉有称两人都不愿伐，孔子却指出其言辞与臣下责任相矛盾。《论语·先进》又记冉求为已富的季氏聚敛，孔子说“非吾徒也”，让弟子公开批评。两段并不说明冉求只有单一政见；它们展示了他在季氏任职与孔门师生关系之间的张力。\n\n《左传》鲁哀公十一年记齐军伐鲁，冉求为季孙家臣，提出抵御方案，后来率鲁国左师出战；樊迟任车右，建议以约定时间取得军众信任后越沟，冉求采纳，左师进入齐军。战后他三次请追齐军，季孙不许。哀公十一年对应前484年，给冉求本人行动提供绝对纪年锚点；但不能由这一年推定他的卒年。《史记》说他能治赋，《论语》把他列入孔门“政事”，与经传所见军政能力可以互相参照。",
-      "categories": [
-        "scholar-official"
-      ],
-      "polity": [
-        "lu"
-      ],
-      "gender": "male",
-      "lane": "",
-      "bioLinks": [
-        {
-          "text": "孔子",
-          "personId": "kong-zi"
-        },
-        {
-          "text": "樊迟",
-          "personId": "fan-xu"
-        }
-      ],
-      "aliases": [
-        "冉求",
-        "子有"
-      ]
-    },
-    {
       "id": "yan-hui",
       "name": "颜回",
       "display": "颜回",
@@ -650,6 +922,38 @@
       ]
     },
     {
+      "id": "min-sun",
+      "name": "闵损",
+      "display": "闵损",
+      "birth": -536,
+      "birthAccuracy": "approx",
+      "deathAccuracy": "unknown",
+      "birthNote": "《史記·仲尼弟子列傳》記閔損少孔子十五歲，依孔子生年通行前551年推算約前536；孔子生年本有異說，且原典未直載其生年，故作約年。",
+      "title": "孔门德行弟子，以孝行与不仕污君著称",
+      "bio": "闵损字子骞，亦称闵子骞，为孔子弟子。《史记·仲尼弟子列传》记他比孔子小十五岁，依孔子生年通行前551年推算，约生于前536年；原典未载其卒年。\n\n在孔门四科中，闵损与颜回、冉耕、冉雍并列“德行”一科。孔子称赞他的孝行说：“孝哉闵子骞！人不间于其父母昆弟之言。”意指旁人对他父母兄弟称赞其孝的话毫无异议。闵损立身清介，不愿出仕大夫之家，不食污君之禄，面对召仕时曾直言：“如有复我者，必在汶上矣。”表达若再相强便将北渡汶水离去的决心。",
+      "categories": [
+        "confucian"
+      ],
+      "polity": [
+        "lu"
+      ],
+      "gender": "male",
+      "activePlaces": [
+        "qufu"
+      ],
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "孔子",
+          "personId": "kong-zi"
+        }
+      ],
+      "aliases": [
+        "闵子骞",
+        "子骞"
+      ]
+    },
+    {
       "id": "ran-yong",
       "name": "冉雍",
       "display": "冉雍",
@@ -668,62 +972,14 @@
         "qufu"
       ],
       "lane": "",
+      "bioLinks": [
+        {
+          "text": "孔子",
+          "personId": "kong-zi"
+        }
+      ],
       "aliases": [
         "仲弓"
-      ]
-    },
-    {
-      "id": "zi-gong",
-      "name": "子贡",
-      "display": "子贡",
-      "birth": -520,
-      "birthAccuracy": "approx",
-      "deathAccuracy": "unknown",
-      "birthNote": "《史記·仲尼弟子列傳》記端木賜少孔子三十一歲；《史記·孔子世家》及《十二諸侯年表》記孔子生於魯襄公二十二年前551，推得端木賜約生前520，非本人直接生年。",
-      "title": "孔门言语弟子，周说列国救鲁",
-      "bio": "端木赐是卫人，字子贡，孔子弟子。《史记·仲尼弟子列传》说他比孔子年轻三十一岁，列于“言语”一科。孔子生于鲁襄公二十二年，年表对应前551，由年龄差推得子贡约生前520；这是约数，不是子贡出生的直接纪年。后来他既是孔门弟子，也为鲁国出使。\n\n子贡能言，孔子也常抑其辩。孔子问他与颜回谁更强，他说颜回闻一知十，自己只能闻一知二。子贡问自己像什么器物，孔子以祭器“瑚琏”答之；又问富而无骄、贫而无谄，孔子认为还不及贫而乐道、富而好礼。这些问答保留了子贡本人不断发问、辨析与自我定位的过程。列传记陈子禽问孔子从何处学习，子贡回答文武之道散在人间，夫子无常师，显示他不仅向孔子求教，也对外解释孔子的学问。\n\n田常准备以齐兵伐鲁，孔子认为父母之国有危，准子贡出使。子贡先赴齐，劝田常不要攻鲁而转向吴，以免攻弱国使齐君与大臣坐大；田常答应让他游说吴王。子贡见夫差，提出救鲁伐齐可得名利；吴王担心越国，子贡又往越，说勾践暂顺吴意、积待机会。勾践许诺后，子贡返回吴国，促成夫差发兵；他又赴晋，劝晋侯修兵以待吴军。列传以“存鲁，乱齐，破吴，强晋而霸越”总括此行；这是一种事后概括，不能把各国后来的战争胜负全写成子贡直接指挥。他可核的本人行动是依次与田常、夫差、勾践和晋侯交涉。\n\n《左传》另记两件能确切系年的外交事件。前483年，鲁君在橐皋会吴，吴太宰嚭请重申旧盟。鲁君不愿，派子贡答复。子贡指出，既有盟约能约束各方，就不必反复更立，鲁国最终辞盟。前469年，卫出公在城鉏托使者送弓，询问能否返卫。子贡收弓而没有当面允诺，私下又就昔日卫君返国的旧例向使者作了说明。\n\n子贡还经营货殖。《仲尼弟子列传》记他随时转货，家累千金，并曾相鲁、卫，但没有给这两次任相的年份。孔子去世后，弟子服三年之丧，散去时子贡独留墓旁，庐墓共六年，《孔子世家》对此有专门记载。列传只说他“卒终于齐”，没有卒年，不能用孔子之卒或守墓年数倒推出一个死亡年份。前469年的卫事能够说明子贡当年仍在活动，不能据此说他何时去世。",
-      "categories": [
-        "scholar"
-      ],
-      "polity": [
-        "lu"
-      ],
-      "gender": "male",
-      "lane": "",
-      "bioLinks": [
-        {
-          "text": "孔子",
-          "personId": "kong-zi"
-        }
-      ],
-      "aliases": [
-        "端木赐"
-      ]
-    },
-    {
-      "id": "zi-lu",
-      "name": "仲由",
-      "display": "子路",
-      "birthAccuracy": "unknown",
-      "death": -480,
-      "deathAccuracy": "exact",
-      "deathNote": "《左传》鲁哀公十五年（前480）记子路在卫国孔悝之难中结缨而死；《史记·仲尼弟子列传》亦载其死于蒯聩入卫。",
-      "title": "孔门政事，赴卫国孔氏之难",
-      "bio": "仲由字子路，卞人。《史记》说他比孔子小九岁，年轻时好勇，自负刚直，曾以雄鸡作冠、佩豭豚。孔子以礼相引，他后来经孔门弟子引介，向孔子求学。《论语》列他与冉有于政事一科，也记子路问政时孔子回答“先之，劳之”，他请求补充后，孔子又说“无倦”。子路常以直接发问进入政事讨论。\n\n子路曾在鲁国任季氏家宰。《史记》还记他到蒲地任职前向孔子辞行，孔子告诫他以恭敬约束勇力，以宽正团结当地人。孔子谈到卫君待他施政时，又说应先“正名”，并说明名分不正会导致政事不成、礼乐不兴和刑罚失当。前481年，小邾射带着句绎来奔鲁，愿只凭子路一言取信。子路认为此举会给背离原君的人作保，没有答应。\n\n子路后来是卫大夫孔悝的邑宰。前480年，出奔在外的蒯聩回来争君位。《左传》记蒯聩胁迫孔悝立盟、带他登台；《史记》则把孔悝写为与蒯聩共同起事。两书都记子路得知变乱后入城。子羔先出城劝他离开，子路以受孔氏俸禄便不能躲避孔氏之难作答。他赶到卫都时，子羔已离开，子路仍设法制止蒯聩。\n\n子路试图阻止蒯聩挟持孔悝。蒯聩派石乞、盂黶迎击，子路的冠缨被击断。《左传》记子路说君子即使死也不应使冠落地，便重新系好冠缨而死。孔子听说卫乱后，预言“柴也其来，由也死矣”；柴即子羔，子路则未能脱身。同年，蒯聩经孔悝拥立，成为卫庄公。",
-      "categories": [
-        "confucian"
-      ],
-      "primary": "confucian",
-      "polity": [
-        "lu"
-      ],
-      "gender": "male",
-      "lane": "",
-      "bioLinks": [
-        {
-          "text": "孔子",
-          "personId": "kong-zi"
-        }
       ]
     },
     {
@@ -744,6 +1000,9 @@
         "lu"
       ],
       "gender": "male",
+      "activePlaces": [
+        "linzi"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -756,28 +1015,132 @@
       ]
     },
     {
-      "id": "you-ruo",
-      "name": "有若",
-      "display": "有若",
-      "birth": -508,
-      "birthAccuracy": "disputed",
+      "id": "zi-gong",
+      "name": "子贡",
+      "display": "子贡",
+      "birth": -520,
+      "birthAccuracy": "approx",
       "deathAccuracy": "unknown",
-      "birthNote": "《史记·仲尼弟子列传》正文记有若小孔子四十三岁，合孔子前551年生的主说推为约前508；孔子前552年异说则约前509。《史记三家注》另引《孔子家语》小三十三岁，可推约前518或前519；索隐又称“今此传”作四十二岁，可推约前509或前510。年龄差异载，所列前508是主说推算，不是出生实录。",
-      "title": "孔门弟子，曾被同门推为师",
-      "bio": "有若是孔门弟子，《论语》称他“有子”。《史记·仲尼弟子列传》正文说他比孔子小四十三岁。以孔子生于前551年的记载推算，有若约生于前508年；若取孔子前552年异说，则约前509年。《史记三家注》又引《孔子家语》小三十三岁，推得约前518或前519年；索隐另写“今此传”作四十二岁，推得约前509或前510年。几说不能合为确年，他的卒年也未见记载。\n\n《论语·学而》保存了有若的两组言论，均以“有子曰”记下。他说“礼之用，和为贵；先王之道，斯为美”，随即指出小大虽由和，不以礼节制也不可行；他又说“信近于义，言可复也；恭近于礼，远耻辱也”，并以“因不失其亲，亦可宗也”收束，讨论守信与行礼。《论语·颜渊》又记鲁哀公年饥、用度不足而问有若，有若建议行彻法。哀公说“二，吾犹不足”，有若以“百姓足，君孰与不足？百姓不足，君孰与足！”回答。篇章没有记载哀公是否采纳，也未标出这两次言论的时间。\n\n孔子死后，同门因有若形貌似孔子而推他为师。后来弟子先以孔子凭“月离于毕”预知降雨的故事发问，再以商瞿受命赴齐、其母请留、孔子预言五子的故事追问；有若无法回答，被请离师座。他曾受推举，也未能长期居于孔子的座位；商瞿往事是弟子质问的内容，不是有若的亲身经历。",
+      "birthNote": "《史記·仲尼弟子列傳》記端木賜少孔子三十一歲；《史記·孔子世家》及《十二諸侯年表》記孔子生於魯襄公二十二年前551，推得端木賜約生前520，非本人直接生年。",
+      "title": "孔门言语弟子，周说列国救鲁",
+      "bio": "端木赐是卫人，字子贡，孔子弟子。《史记·仲尼弟子列传》说他比孔子年轻三十一岁，列于“言语”一科。孔子生于鲁襄公二十二年，年表对应前551，由年龄差推得子贡约生前520；这是约数，不是子贡出生的直接纪年。后来他既是孔门弟子，也为鲁国出使。\n\n子贡能言，孔子也常抑其辩。孔子问他与颜回谁更强，他说颜回闻一知十，自己只能闻一知二。子贡问自己像什么器物，孔子以祭器“瑚琏”答之；又问富而无骄、贫而无谄，孔子认为还不及贫而乐道、富而好礼。这些问答保留了子贡本人不断发问、辨析与自我定位的过程。列传记陈子禽问孔子从何处学习，子贡回答文武之道散在人间，夫子无常师，显示他不仅向孔子求教，也对外解释孔子的学问。\n\n田常准备以齐兵伐鲁，孔子认为父母之国有危，准子贡出使。子贡先赴齐，劝田常不要攻鲁而转向吴，以免攻弱国使齐君与大臣坐大；田常答应让他游说吴王。子贡见夫差，提出救鲁伐齐可得名利；吴王担心越国，子贡又往越，说勾践暂顺吴意、积待机会。勾践许诺后，子贡返回吴国，促成夫差发兵；他又赴晋，劝晋侯修兵以待吴军。列传以“存鲁，乱齐，破吴，强晋而霸越”总括此行；这是一种事后概括，不能把各国后来的战争胜负全写成子贡直接指挥。他可核的本人行动是依次与田常、夫差、勾践和晋侯交涉。\n\n《左传》另记两件能确切系年的外交事件。前483年，鲁君在橐皋会吴，吴太宰嚭请重申旧盟。鲁君不愿，派子贡答复。子贡指出，既有盟约能约束各方，就不必反复更立，鲁国最终辞盟。前469年，卫出公在城鉏托使者送弓，询问能否返卫。子贡收弓而没有当面允诺，私下又就昔日卫君返国的旧例向使者作了说明。\n\n子贡还经营货殖。《仲尼弟子列传》记他随时转货，家累千金，并曾相鲁、卫，但没有给这两次任相的年份。孔子去世后，弟子服三年之丧，散去时子贡独留墓旁，庐墓共六年，《孔子世家》对此有专门记载。列传只说他“卒终于齐”，没有卒年，不能用孔子之卒或守墓年数倒推出一个死亡年份。前469年的卫事能够说明子贡当年仍在活动，不能据此说他何时去世。",
       "categories": [
-        "confucian"
+        "scholar"
       ],
       "polity": [
         "lu"
       ],
       "gender": "male",
+      "activePlaces": [
+        "qufu"
+      ],
       "lane": "",
       "bioLinks": [
         {
           "text": "孔子",
           "personId": "kong-zi"
         }
+      ],
+      "aliases": [
+        "端木赐"
+      ]
+    },
+    {
+      "id": "ran-you",
+      "name": "冉有",
+      "display": "冉有",
+      "birth": -522,
+      "birthAccuracy": "approx",
+      "deathAccuracy": "unknown",
+      "birthNote": "《史記·仲尼弟子列傳》記冉求少孔子二十九歲；舊前522按《史記·孔子世家》魯襄公二十二年（前551）孔子生推算。《史記三家註·孔子世家》索隱引《公羊傳》襄公二十一年（前552）孔子生，並以周正十一月歸年解釋差一歲；這是孔子紀年異說，不能作冉求本人出生年直證。",
+      "title": "孔门政事弟子，率鲁军御齐",
+      "bio": "冉有名求，字子有，是孔子弟子，属于孔门“政事”一科。《史记·仲尼弟子列传》记他比孔子小二十九岁，曾为季氏宰。旧前522年依《史记·孔子世家》孔子生于鲁襄公二十二年（前551），再按两人相差二十九岁推得。《史记三家注·孔子世家》索隐引《公羊传》记孔子生于鲁襄公二十一年（前552），司马贞认为《史记》把周正十一月归入次年，因而差一岁。这是孔子的纪年异说，不是冉求本人的出生记载；其生年仍只能作依附推估。其卒年无原典绝对锚点，保持 unknown。\n\n冉求在季氏家任职，也与孔子持续往来。《论语·季氏》记季氏欲伐颛臾，冉有与季路共同告知孔子。冉有称两人都不愿伐，孔子却指出其言辞与臣下责任相矛盾。《论语·先进》又记冉求为已富的季氏聚敛，孔子说“非吾徒也”，让弟子公开批评。两段并不说明冉求只有单一政见；它们展示了他在季氏任职与孔门师生关系之间的张力。\n\n《左传》鲁哀公十一年记齐军伐鲁，冉求为季孙家臣，提出抵御方案，后来率鲁国左师出战；樊迟任车右，建议以约定时间取得军众信任后越沟，冉求采纳，左师进入齐军。战后他三次请追齐军，季孙不许。哀公十一年对应前484年，给冉求本人行动提供绝对纪年锚点；但不能由这一年推定他的卒年。《史记》说他能治赋，《论语》把他列入孔门“政事”，与经传所见军政能力可以互相参照。",
+      "categories": [
+        "scholar-official"
+      ],
+      "polity": [
+        "lu"
+      ],
+      "gender": "male",
+      "activePlaces": [
+        "qufu"
+      ],
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "孔子",
+          "personId": "kong-zi"
+        },
+        {
+          "text": "樊迟",
+          "personId": "fan-xu"
+        }
+      ],
+      "aliases": [
+        "冉求",
+        "子有"
+      ]
+    },
+    {
+      "id": "zi-lu",
+      "name": "仲由",
+      "display": "子路",
+      "birthAccuracy": "unknown",
+      "death": -480,
+      "deathAccuracy": "exact",
+      "deathNote": "《左传》鲁哀公十五年（前480）记子路在卫国孔悝之难中结缨而死；《史记·仲尼弟子列传》亦载其死于蒯聩入卫。",
+      "title": "孔门政事，赴卫国孔氏之难",
+      "bio": "仲由字子路，卞人。《史记》说他比孔子小九岁，年轻时好勇，自负刚直，曾以雄鸡作冠、佩豭豚。孔子以礼相引，他后来经孔门弟子引介，向孔子求学。《论语》列他与冉有于政事一科，也记子路问政时孔子回答“先之，劳之”，他请求补充后，孔子又说“无倦”。子路常以直接发问进入政事讨论。\n\n子路曾在鲁国任季氏家宰。《史记》还记他到蒲地任职前向孔子辞行，孔子告诫他以恭敬约束勇力，以宽正团结当地人。孔子谈到卫君待他施政时，又说应先“正名”，并说明名分不正会导致政事不成、礼乐不兴和刑罚失当。前481年，小邾射带着句绎来奔鲁，愿只凭子路一言取信。子路认为此举会给背离原君的人作保，没有答应。\n\n子路后来是卫大夫孔悝的邑宰。前480年，出奔在外的蒯聩回来争君位。《左传》记蒯聩胁迫孔悝立盟、带他登台；《史记》则把孔悝写为与蒯聩共同起事。两书都记子路得知变乱后入城。子羔先出城劝他离开，子路以受孔氏俸禄便不能躲避孔氏之难作答。他赶到卫都时，子羔已离开，子路仍设法制止蒯聩。\n\n子路试图阻止蒯聩挟持孔悝。蒯聩派石乞、盂黶迎击，子路的冠缨被击断。《左传》记子路说君子即使死也不应使冠落地，便重新系好冠缨而死。孔子听说卫乱后，预言“柴也其来，由也死矣”；柴即子羔，子路则未能脱身。同年，蒯聩经孔悝拥立，成为卫庄公。",
+      "categories": [
+        "confucian"
+      ],
+      "primary": "confucian",
+      "polity": [
+        "lu"
+      ],
+      "gender": "male",
+      "activePlaces": [
+        "qufu"
+      ],
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "孔子",
+          "personId": "kong-zi"
+        }
+      ]
+    },
+    {
+      "id": "yan-yan",
+      "name": "言偃",
+      "display": "言偃",
+      "birth": -506,
+      "birthAccuracy": "approx",
+      "deathAccuracy": "unknown",
+      "birthNote": "《史記·仲尼弟子列傳》記言偃少孔子四十五歲，依孔子生年通行前551年推算約前506；孔子生年本有異說，且原典未直載言偃生年，故作約年。",
+      "title": "孔门文学弟子，曾任鲁国武城宰",
+      "bio": "言偃是吴人，字子游，为孔子弟子。《史记·仲尼弟子列传》记他比孔子小四十五岁，依孔子生年通行前551年推算，约生于前506年；原典未载其卒年。\n\n在孔门四科中，言偃与卜商并列“文学”一科，孔子亦称许他习于文学。言偃受业之后，出任武城宰。孔子路过武城时，听见城中弦歌之声，微笑着说“割鸡焉用牛刀”。言偃对答，从前听老师说过，君子学道则爱人，小人学道则易使。孔子听后向随行弟子肯定言偃的话是对的，刚才所说不过是戏言。",
+      "categories": [
+        "confucian",
+        "literature"
+      ],
+      "polity": [
+        "wu-guo",
+        "lu"
+      ],
+      "gender": "male",
+      "activePlaces": [
+        "qufu"
+      ],
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "孔子",
+          "personId": "kong-zi"
+        }
+      ],
+      "aliases": [
+        "子游"
       ]
     },
     {
@@ -809,30 +1172,28 @@
       ]
     },
     {
-      "id": "yan-yan",
-      "name": "言偃",
-      "display": "言偃",
-      "birth": -506,
-      "birthAccuracy": "approx",
+      "id": "you-ruo",
+      "name": "有若",
+      "display": "有若",
+      "birth": -508,
+      "birthAccuracy": "disputed",
       "deathAccuracy": "unknown",
-      "birthNote": "《史記·仲尼弟子列傳》記言偃少孔子四十五歲，依孔子生年通行前551年推算約前506；孔子生年本有異說，且原典未直載言偃生年，故作約年。",
-      "title": "孔门文学弟子，曾任鲁国武城宰",
-      "bio": "言偃是吴人，字子游，为孔子弟子。《史记·仲尼弟子列传》记他比孔子小四十五岁，依孔子生年通行前551年推算，约生于前506年；原典未载其卒年。\n\n在孔门四科中，言偃与卜商并列“文学”一科，孔子亦称许他习于文学。言偃受业之后，出任武城宰。孔子路过武城时，听见城中弦歌之声，微笑着说“割鸡焉用牛刀”。言偃对答，从前听老师说过，君子学道则爱人，小人学道则易使。孔子听后向随行弟子肯定言偃的话是对的，刚才所说不过是戏言。",
+      "birthNote": "《史记·仲尼弟子列传》正文记有若小孔子四十三岁，合孔子前551年生的主说推为约前508；孔子前552年异说则约前509。《史记三家注》另引《孔子家语》小三十三岁，可推约前518或前519；索隐又称“今此传”作四十二岁，可推约前509或前510。年龄差异载，所列前508是主说推算，不是出生实录。",
+      "title": "孔门弟子，曾被同门推为师",
+      "bio": "有若是孔门弟子，《论语》称他“有子”。《史记·仲尼弟子列传》正文说他比孔子小四十三岁。以孔子生于前551年的记载推算，有若约生于前508年；若取孔子前552年异说，则约前509年。《史记三家注》又引《孔子家语》小三十三岁，推得约前518或前519年；索隐另写“今此传”作四十二岁，推得约前509或前510年。几说不能合为确年，他的卒年也未见记载。\n\n《论语·学而》保存了有若的两组言论，均以“有子曰”记下。他说“礼之用，和为贵；先王之道，斯为美”，随即指出小大虽由和，不以礼节制也不可行；他又说“信近于义，言可复也；恭近于礼，远耻辱也”，并以“因不失其亲，亦可宗也”收束，讨论守信与行礼。《论语·颜渊》又记鲁哀公年饥、用度不足而问有若，有若建议行彻法。哀公说“二，吾犹不足”，有若以“百姓足，君孰与不足？百姓不足，君孰与足！”回答。篇章没有记载哀公是否采纳，也未标出这两次言论的时间。\n\n孔子死后，同门因有若形貌似孔子而推他为师。后来弟子先以孔子凭“月离于毕”预知降雨的故事发问，再以商瞿受命赴齐、其母请留、孔子预言五子的故事追问；有若无法回答，被请离师座。他曾受推举，也未能长期居于孔子的座位；商瞿往事是弟子质问的内容，不是有若的亲身经历。",
       "categories": [
-        "confucian",
-        "literature"
+        "confucian"
       ],
       "polity": [
-        "wu-guo",
         "lu"
       ],
       "gender": "male",
-      "activePlaces": [
-        "qufu"
-      ],
       "lane": "",
-      "aliases": [
-        "子游"
+      "bioLinks": [
+        {
+          "text": "孔子",
+          "personId": "kong-zi"
+        }
       ]
     },
     {
@@ -892,6 +1253,12 @@
         "qufu"
       ],
       "lane": "",
+      "bioLinks": [
+        {
+          "text": "孔子",
+          "personId": "kong-zi"
+        }
+      ],
       "aliases": [
         "子张"
       ]
@@ -919,6 +1286,9 @@
         "lu"
       ],
       "gender": "unknown",
+      "activePlaces": [
+        "qufu"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -1092,6 +1462,9 @@
         "han"
       ],
       "gender": "male",
+      "activePlaces": [
+        "xuzhou"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -1128,8 +1501,7 @@
           {
             "text": "徐州",
             "kind": "place",
-            "id": "xuzhou",
-            "occurrence": 1
+            "id": "xuzhou"
           },
           {
             "text": "官渡",
@@ -1301,6 +1673,10 @@
         "song"
       ],
       "gender": "male",
+      "birthPlaceId": "changan",
+      "activePlaces": [
+        "kaifeng"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -1794,7 +2170,19 @@
         "qing"
       ],
       "gender": "male",
-      "lane": ""
+      "activePlaces": [
+        "guilin"
+      ],
+      "lane": "",
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "桂林",
+            "kind": "place",
+            "id": "guilin"
+          }
+        ]
+      }
     },
     {
       "id": "dai-zhen",
@@ -1816,6 +2204,10 @@
         "qing"
       ],
       "gender": "male",
+      "birthPlaceId": "huizhou",
+      "activePlaces": [
+        "beijing"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -1848,6 +2240,78 @@
     },
     {
       "source": "kong-zi",
+      "target": "zi-lu",
+      "type": "mentor",
+      "directed": true,
+      "notes": [
+        "子路问为政之先，孔丘答以正名"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    },
+    {
+      "source": "kong-zi",
+      "target": "zi-gong",
+      "type": "mentor",
+      "directed": true,
+      "notes": [
+        "子贡问师商贤否，孔丘亲答"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    },
+    {
+      "source": "kong-zi",
+      "target": "zi-xia",
+      "type": "mentor",
+      "directed": true,
+      "notes": [
+        "子夏问孝，孔丘答以色难"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    },
+    {
+      "source": "yan-hui",
+      "target": "zi-lu",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "同侍孔子，各述其志"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    },
+    {
+      "source": "kong-zi",
+      "target": "ran-you",
+      "type": "mentor",
+      "directed": true,
+      "notes": [
+        "孔子教冉求，论语记二人议颛臾与聚敛"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    },
+    {
+      "source": "kong-zi",
+      "target": "you-ruo",
+      "type": "mentor",
+      "directed": true,
+      "notes": [
+        "有若為孔門弟子，孔子卒後一度被推為師"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    },
+    {
+      "source": "kong-zi",
       "target": "zeng-zi",
       "type": "mentor",
       "directed": true,
@@ -1856,6 +2320,260 @@
       ],
       "topicIds": [
         "chunqiu"
+      ]
+    },
+    {
+      "source": "kong-zi",
+      "target": "zi-si",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "祖孙"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    },
+    {
+      "source": "zeng-zi",
+      "target": "zi-si",
+      "type": "mentor",
+      "directed": true,
+      "notes": [
+        "传统道统所记"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    },
+    {
+      "source": "kong-zi",
+      "target": "zai-yu",
+      "type": "mentor",
+      "directed": true,
+      "notes": [
+        "宰予受业于孔子，曾向他问三年之丧（《史记》卷67·仲尼弟子列傳：「宰予字子我。利口辯辭。既受業」）"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    },
+    {
+      "source": "kong-zi",
+      "target": "min-sun",
+      "type": "mentor",
+      "directed": true,
+      "notes": [
+        "闵损少孔子十五岁，孔子称其孝（《史记》卷67·仲尼弟子列传：「孝哉閔子騫！人不閒於其父母昆弟之言」）"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    },
+    {
+      "source": "kong-zi",
+      "target": "ran-yong",
+      "type": "mentor",
+      "directed": true,
+      "notes": [
+        "仲弓问政，孔子答以出门如见大宾，又称雍也可使南面（《史记》卷67·仲尼弟子列传：「出門如見大賓，使民如承大祭」）"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    },
+    {
+      "source": "kong-zi",
+      "target": "yan-yan",
+      "type": "mentor",
+      "directed": true,
+      "notes": [
+        "子游受业为武城宰，孔子过闻弦歌之声（《史记》卷67·仲尼弟子列传：「子游既已受業，爲武城宰。孔子過，聞弦歌之聲」）"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    },
+    {
+      "source": "kong-zi",
+      "target": "zhuansun-shi",
+      "type": "mentor",
+      "directed": true,
+      "notes": [
+        "子张问干禄，孔子答以多闻阙疑、慎言其余（《史记》卷67·仲尼弟子列传：「多聞闕疑，慎言其餘，則寡尤」）"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    },
+    {
+      "source": "yan-yan",
+      "target": "zi-xia",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "子游讥子夏门人只习洒扫应对，子夏闻而责其言过（《论语》子张：「子夏之門人小子，當洒掃應對進退則可矣」）"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    },
+    {
+      "source": "zhuansun-shi",
+      "target": "zi-xia",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "子夏门人向子张问交友之道，子张答以异乎吾所闻（《论语》子张：「異乎吾所聞」）"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    },
+    {
+      "source": "yan-yan",
+      "target": "zhuansun-shi",
+      "type": "contact",
+      "directed": false,
+      "notes": [
+        "子游称子张为友，许其难能而惜其未仁（《论语》子张：「吾友張也，爲難能也，然而未仁」）"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    },
+    {
+      "source": "meng-zi",
+      "target": "xun-zi",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "性善与性恶"
+      ],
+      "topicIds": [
+        "zhanguo"
+      ]
+    },
+    {
+      "source": "zi-si",
+      "target": "meng-zi",
+      "type": "mentor",
+      "directed": true,
+      "notes": [
+        "《史记》作受业子思门人；《通鉴》作师子思"
+      ],
+      "topicIds": [
+        "zhanguo"
+      ]
+    },
+    {
+      "source": "cheng-hao",
+      "target": "cheng-yi",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "兄弟，并创洛学"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "cheng-yi",
+      "target": "zhu-xi",
+      "type": "mentor",
+      "directed": true,
+      "notes": [
+        "二程之学，朱子集其大成"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "zhou-dunyi",
+      "target": "cheng-hao",
+      "type": "mentor",
+      "directed": true,
+      "notes": [
+        "颢年十五六，与弟从敦颐问学"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "zhou-dunyi",
+      "target": "cheng-yi",
+      "type": "mentor",
+      "directed": true,
+      "notes": [
+        "与兄颢同从敦颐受业，遂厌科举之习"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "lu-jiuyuan",
+      "target": "zhu-xi",
+      "type": "peer",
+      "directed": false,
+      "since": 1175,
+      "notes": [
+        "鹅湖之会，论学多不合而各成其统"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "cheng-hao",
+      "target": "zhang-zai",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "从表侄。同论易学大服二程，撤虎皮倡学二程",
+        "关洛相资，程颢盛赞西铭为充尽去不得一字"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "cheng-yi",
+      "target": "zhang-zai",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "洛关二学相表里，张载撰西铭二程极其推崇"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "gu-yanwu",
+      "target": "huang-zongxi",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "清初三大儒，并称于世"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "huang-zongxi",
+      "target": "wang-fuzhi",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "三大儒之一，倡经世之学"
+      ],
+      "topicIds": [
+        "qing"
       ]
     }
   ],

@@ -13,8 +13,11 @@ primary: official
 birth: 163
 birthAccuracy: approx
 birthNote: 三国志本传载荀彧建安十七年卒，年五十。以卒年212年按虚岁逆推为163年，原典未明载生年。
+birthPlaceId: xuxia
 death: 212
 deathAccuracy: exact
+activePlaces:
+  - xuxia
 title: 曹操谋主，汉侍中、守尚书令
 tags:
   - 三国

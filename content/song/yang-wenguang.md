@@ -13,6 +13,8 @@ birthAccuracy: unknown
 birthNote: 《宋史》卷272附传未载生年或享年。
 deathAccuracy: unknown
 deathNote: 附传仅记辽人争代州地界时献策，未及朝廷答复而卒，未系卒年。
+activePlaces:
+  - kaifeng
 title: 杨延昭之子，受命筑筚篥城
 tags:
   - 北宋

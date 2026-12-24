@@ -148,6 +148,7 @@
     {
       "id": "li-cunxu",
       "order": 2,
+      "featured": true,
       "role": "魏州称帝，国号大唐，同年灭后梁"
     },
     {
@@ -191,6 +192,16 @@
     },
     {
       "source": "liu-zhiyuan",
+      "target": "guo-wei",
+      "type": "ruler-subject"
+    },
+    {
+      "source": "li-ke-yong",
+      "target": "zhu-wen",
+      "type": "rival"
+    },
+    {
+      "source": "shi-jingtang",
       "target": "guo-wei",
       "type": "ruler-subject"
     }
@@ -513,6 +524,12 @@
         "wudai"
       ],
       "gender": "male",
+      "birthPlaceId": "taiyuan",
+      "activePlaces": [
+        "taiyuan",
+        "kaifeng",
+        "luoyang"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -677,6 +694,13 @@
         "wudai"
       ],
       "gender": "male",
+      "birthPlaceId": "xiangguo",
+      "activePlaces": [
+        "kaifeng",
+        "weizhou",
+        "taiyuan",
+        "chanzhou"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -810,6 +834,20 @@
   ],
   "resolvedRelations": [
     {
+      "source": "li-ke-yong",
+      "target": "zhu-wen",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "中和四年朱温设宴汴州上源驿夜袭李克用，克用雨夜缒城脱险，结终身世仇",
+        "上源驿之祸，梁晋世仇"
+      ],
+      "topicIds": [
+        "tang",
+        "wudai"
+      ]
+    },
+    {
       "source": "li-cunxu",
       "target": "li-ke-yong",
       "type": "kin",
@@ -852,6 +890,18 @@
       "directed": true,
       "notes": [
         "郭威随知远历镇，后汉立后拜枢密副使"
+      ],
+      "topicIds": [
+        "wudai"
+      ]
+    },
+    {
+      "source": "shi-jingtang",
+      "target": "guo-wei",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "石敬瑭见郭威长于书计，召掌军籍"
       ],
       "topicIds": [
         "wudai"

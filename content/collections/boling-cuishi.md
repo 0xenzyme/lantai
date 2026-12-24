@@ -2,6 +2,8 @@
 id: boling-cuishi
 status: published
 name: 博陵崔氏
+aliases:
+  - 博陵安平崔氏
 category: era
 listType: curated
 listBasis: 依《后汉书》《北齐书》及两《唐书》，收录东汉至唐代博陵崔氏六人：从博陵安平的崔寔与后人崔暹，读到唐初博陵第二房的崔敦礼，以及崔行功、侄子崔玄暐、玄孙崔损一脉。
@@ -17,6 +19,16 @@ memberGroups:
       - work: 北齐书
         part: 卷三十·崔暹传
         kind: classic
+  - id: di-er-fang
+    name: 博陵第二房
+    basis: 《新唐书·宰相世系表》博陵第二房下载「安上字敦礼，相高宗」。崔敦礼本传称其先本居博陵，是隋礼部尚书崔仲方之孙，魏末徙关中，没有写与崔行功一支的亲属。
+    sources:
+      - work: 新唐书
+        part: 卷七十二下·宰相世系表·博陵第二房崔氏
+        kind: classic
+      - work: 旧唐书
+        part: 卷八十一·崔敦礼传
+        kind: classic
   - id: xinggong
     name: 崔行功、侄子与后人
     basis: 崔行功是崔玄暐的叔父；《旧唐书·崔损传》又称行功为崔损的高祖。
@@ -28,6 +40,7 @@ members:
   - id: cui-shi
     order: 1
     groupId: anping
+    featured: true
     role: 著《政论》，任五原太守时置办织具，教当地百姓纺织御寒
   - id: cui-xian
     order: 2
@@ -35,6 +48,8 @@ members:
     role: 崔寔后人，任御史中尉，弹劾尚书令司马子如等权贵
   - id: cui-dunli
     order: 3
+    groupId: di-er-fang
+    featured: true
     role: 博陵第二房，魏末徙关中，使幽州被执不屈，高宗朝官至中书令
   - id: cui-xinggong
     order: 4
@@ -43,6 +58,7 @@ members:
   - id: cui-xuanwei
     order: 5
     groupId: xinggong
+    featured: true
     role: 受母亲卢氏告诫，不受请托；武则天晚年参与诛张易之
   - id: cui-sun
     order: 6
@@ -72,6 +88,16 @@ views:
   - events
   - works
 defaultView: overview
+path:
+  - label: 神龙政变：崔玄暐怎样参与诛张易之兄弟
+    event: shenlong-zhibian
+    view: events
+  - label: 叔侄与高祖：崔行功、崔玄暐、崔损
+    person: cui-xinggong
+    view: relations
+  - label: 教民纺织：崔寔任五原太守
+    person: cui-shi
+    view: members
 sources:
   - work: 后汉书
     part: 卷五十二·崔骃传附崔寔

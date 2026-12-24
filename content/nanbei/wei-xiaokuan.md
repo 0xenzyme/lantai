@@ -12,8 +12,15 @@ primary: general
 birth: 509
 birthAccuracy: approx
 birthNote: 生年无史料直书，由卒年与享年虚岁上推。据「十一月薨，時年七十二」raw/北朝/周書/卷31.md:75
+birthPlaceId: changan
 death: 580
 deathAccuracy: exact
+activePlaces:
+  - yubi
+  - yecheng
+  - shouchun
+  - jiangling
+  - tongguan
 title: 玉璧守将，周之名将
 sources:
   - work: 周书

@@ -123,11 +123,59 @@
         "text": "司马昭",
         "personId": "sima-zhao"
       }
+    ],
+    "member:yang-yan-jin": [
+      {
+        "text": "晋武帝",
+        "personId": "sima-yan"
+      },
+      {
+        "text": "晋惠帝",
+        "personId": "sima-zhong"
+      }
+    ],
+    "member:jia-nanfeng": [
+      {
+        "text": "晋惠帝",
+        "personId": "sima-zhong"
+      }
+    ],
+    "member:yang-xianrong": [
+      {
+        "text": "晋惠帝",
+        "personId": "sima-zhong"
+      }
+    ],
+    "member:yang-xuanzhi": [
+      {
+        "text": "晋惠帝",
+        "personId": "sima-zhong"
+      },
+      {
+        "text": "羊献容",
+        "personId": "yang-xianrong"
+      }
+    ],
+    "member:xiahou-guangji": [
+      {
+        "text": "晋元帝",
+        "personId": "sima-rui"
+      }
+    ],
+    "member:zheng-achun": [
+      {
+        "text": "晋元帝",
+        "personId": "sima-rui"
+      }
     ]
   },
   "id": "henei-simashi",
   "status": "published",
   "name": "河内司马氏",
+  "aliases": [
+    "河内温县司马氏",
+    "温县司马氏"
+  ],
   "category": "era",
   "listType": "curated",
   "listBasis": "司马懿本传写河内温县孝敬里。司马师、司马昭、司马炎、司马衷、司马孚、司马睿的本传写明与他的亲属。后面的晋帝没有再收。司马谈、司马迁的「司马」是姓，不是这支。",
@@ -167,6 +215,7 @@
       "id": "sima-yi",
       "order": 1,
       "groupId": "yi-line",
+      "featured": true,
       "role": "河内温县孝敬里人；司马防第二子"
     },
     {
@@ -191,12 +240,14 @@
       "id": "sima-rui",
       "order": 5,
       "groupId": "yi-line",
+      "featured": true,
       "role": "宣帝司马懿曾孙；琅邪恭王司马觐之子"
     },
     {
       "id": "sima-yan",
       "order": 6,
       "groupId": "yan-line",
+      "featured": true,
       "role": "文帝司马昭长子"
     },
     {
@@ -204,6 +255,32 @@
       "order": 7,
       "groupId": "yan-line",
       "role": "武帝第二子"
+    }
+  ],
+  "relatedPeople": [
+    {
+      "id": "yang-yan-jin",
+      "role": "姻亲：晋武帝皇后，晋惠帝生母"
+    },
+    {
+      "id": "jia-nanfeng",
+      "role": "姻亲：晋惠帝为太子时聘为太子妃"
+    },
+    {
+      "id": "yang-xianrong",
+      "role": "姻亲：晋惠帝皇后，太安元年立"
+    },
+    {
+      "id": "yang-xuanzhi",
+      "role": "姻亲：晋惠帝皇后羊献容之父"
+    },
+    {
+      "id": "xiahou-guangji",
+      "role": "姻亲：琅邪恭王司马觐之妃，晋元帝生母"
+    },
+    {
+      "id": "zheng-achun",
+      "role": "姻亲：晋元帝琅邪王夫人，简文帝之母"
     }
   ],
   "relations": [
@@ -246,6 +323,56 @@
       "source": "sima-yi",
       "target": "sima-rui",
       "type": "kin"
+    },
+    {
+      "source": "sima-shi",
+      "target": "sima-yan",
+      "type": "kin"
+    },
+    {
+      "source": "jia-nanfeng",
+      "target": "sima-zhong",
+      "type": "kin"
+    },
+    {
+      "source": "sima-yan",
+      "target": "yang-yan-jin",
+      "type": "kin"
+    },
+    {
+      "source": "sima-zhong",
+      "target": "yang-yan-jin",
+      "type": "kin"
+    },
+    {
+      "source": "sima-yan",
+      "target": "sima-fu",
+      "type": "ruler-subject"
+    },
+    {
+      "source": "sima-zhong",
+      "target": "yang-xianrong",
+      "type": "kin"
+    },
+    {
+      "source": "sima-zhong",
+      "target": "yang-xuanzhi",
+      "type": "kin"
+    },
+    {
+      "source": "yang-xianrong",
+      "target": "yang-xuanzhi",
+      "type": "kin"
+    },
+    {
+      "source": "sima-rui",
+      "target": "xiahou-guangji",
+      "type": "kin"
+    },
+    {
+      "source": "sima-rui",
+      "target": "zheng-achun",
+      "type": "kin"
     }
   ],
   "events": [
@@ -267,10 +394,32 @@
     "works"
   ],
   "defaultView": "overview",
+  "path": [
+    {
+      "label": "高平陵之变：司马懿怎样一举夺权",
+      "event": "gaopingling-zhibian",
+      "view": "events"
+    },
+    {
+      "label": "司马炎代魏建晋",
+      "event": "jin-jian-guo",
+      "view": "events"
+    },
+    {
+      "label": "两朝后族：司马氏与弘农杨氏、泰山羊氏",
+      "person": "yang-yan-jin",
+      "view": "relations"
+    }
+  ],
   "sources": [
     {
       "work": "晋书",
       "part": "宣帝纪；景帝纪；文帝纪；武帝纪；惠帝纪；卷三十七·安平献王孚；元帝纪",
+      "kind": "classic"
+    },
+    {
+      "work": "晋书",
+      "part": "卷三十一·武元杨皇后传、惠贾皇后传、惠羊皇后传、元夏侯太妃传；卷三十二·简文宣郑太后传；卷九十三·外戚传·羊玄之",
       "kind": "classic"
     }
   ],
@@ -305,6 +454,10 @@
         "wei"
       ],
       "gender": "male",
+      "activePlaces": [
+        "luoyang",
+        "wancheng"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -386,6 +539,9 @@
         "wei"
       ],
       "gender": "male",
+      "activePlaces": [
+        "luoyang"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -580,6 +736,10 @@
         "jin"
       ],
       "gender": "male",
+      "activePlaces": [
+        "shouchun",
+        "luoyang"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -772,6 +932,11 @@
         "jin"
       ],
       "gender": "male",
+      "activePlaces": [
+        "luoyang",
+        "changan",
+        "yecheng"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -803,10 +968,279 @@
           "personId": "sima-yue-donghai"
         }
       ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      },
       "aliases": [
         "司马衷",
         "晋惠帝"
       ]
+    }
+  ],
+  "relatedPeopleRecords": [
+    {
+      "id": "yang-yan-jin",
+      "name": "杨艳",
+      "display": "武元杨皇后",
+      "birth": 238,
+      "birthAccuracy": "approx",
+      "death": 274,
+      "deathAccuracy": "exact",
+      "birthNote": "泰始十年崩，年三十七，上推生年。",
+      "title": "晋武帝皇后，惠帝之母",
+      "bio": "杨艳字琼芝，弘农华阴人。母亲赵氏早卒，她先依舅家生活，舅母亲自哺乳抚养；长大后又随继母段氏。史书称她少时聪慧、善书，容貌美丽而通晓女工。有人为她相面，断言她将极贵，司马文帝听闻后便为世子司马炎聘她为妻。\n\n杨艳颇受司马炎宠遇，生毗陵悼王司马轨、后来的惠帝司马衷、秦献王司马柬，以及平阳、新丰、阳平三位公主。司马炎即位后立她为皇后。朝廷曾奏请依汉代旧例，令皇后与太子各食汤沐邑四十县，武帝以此并非古制而不许。杨后则念及舅家恩情，促使赵俊显贵，又将赵俊兄长赵虞的女儿赵粲纳入后宫为夫人。\n\n武帝私下告诉皇后，认为太子不堪承受大统。杨艳以“立嫡以长不以贤”劝他不可轻动储位。贾充妻郭氏曾贿赂杨后，希望让女儿成为太子妃；武帝后来属意卫瓘之女，她却称贾南风有淑德，并暗使太子太傅荀顗进言，武帝最终听从。此事使杨后在储位与婚配上的意见直接进入朝廷决策。\n\n泰始年间，武帝广选良家女子充实后宫，诏令州郡送选，交由杨后挑选。传文记她妒忌，只取“洁白长大”者，不留端正美丽的女子；卞藩女容貌出众，武帝掩扇示意称好，杨后以卞氏三世后族、不宜屈居低位为由阻止。她病重时，见武帝素来宠幸胡夫人，担忧自己死后另立皇后会使太子不安，遂临终请求武帝纳叔父杨骏之女男胤入六宫。泰始十年，她在明光殿去世，时年三十七。武帝诏书追念她早失双亲、曾想改葬父祖，命杨骏等筹办葬事，并追封其母赵氏为县君、继母段氏为乡君。",
+      "tags": [
+        "晋",
+        "西晋"
+      ],
+      "categories": [
+        "consort"
+      ],
+      "polity": [
+        "jin"
+      ],
+      "gender": "female",
+      "activePlaces": [
+        "luoyang"
+      ],
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "司马炎",
+          "personId": "sima-yan"
+        },
+        {
+          "text": "司马衷",
+          "personId": "sima-zhong"
+        }
+      ],
+      "aliases": [
+        "杨艳",
+        "武元皇后"
+      ]
+    },
+    {
+      "id": "jia-nanfeng",
+      "name": "贾南风",
+      "display": "贾皇后贾南风",
+      "birth": 257,
+      "birthAccuracy": "approx",
+      "death": 300,
+      "deathAccuracy": "exact",
+      "birthNote": "据《晋书》记泰始八年册为太子妃时年十五、年长太子二岁推算，原典未直书生年，故降为约年。",
+      "title": "惠帝皇后，乱政十年，赐死于金墉",
+      "bio": "贾南风是贾充之女，平阳人，小名时。武帝为太子择妃时，原意娶卫瓘之女；元后采纳贾、郭亲党之议，支持太子娶贾氏女；荀顗、荀勖则称贾充之女贤德，婚议遂定。泰始八年二月，册立南风为太子妃。晋书说她“妒忌多权诈”，曾亲手杀害数人，又以戟掷向有孕的妾；武帝一度修金墉城准备废她，荀勖力救，她才未被废。太子身边也少有嫔御得幸。武帝常疑太子不慧，又听和峤等朝臣议论，便召东宫大小官属设宴，密封疑事命太子决断。南风十分惧怕，请外人代答；答者多引古义。给使张泓认为太子没有学问，若在答诏时引古义，必追究起草的人，反增责罚，建议直接按太子本意作答。南风听后甚喜，让张泓代为拟草；张泓写好后交太子亲自抄录。武帝阅后十分高兴，太子才得以安稳。她自太子妃时已介入储君前途，也由此进入宫廷政局。\n\n惠帝即位，南风立为皇后。太傅杨骏压制她干预政事，她遂转而与殿中中郎孟观、李肇及黄门董猛密谋诛骏、废杨太后。元康元年（291），夜间诏书指骏谋反，殿中兵攻骏，东安公繇率兵、楚王玮屯司马门。骏死后，她废杨太后为庶人；同年又矫诏让玮杀汝南王亮、卫瓘，并在事后以擅杀之名处死玮。董猛因参与诛骏受封武安侯，其兄弟也受封亭侯。她以诏命和皇帝名分排除反对者，也让宗室军队直接卷入洛阳政局。\n\n贾后专朝后，委任亲党，族兄贾模、从舅郭彰、妹妹之子贾谧以及楚王玮、东安王繇都参与国政。与此同时，张华任侍中、中书监，裴頠任侍中，裴楷为中书令，与王戎共同管机要。贾模与华、頠同心辅政，《资治通鉴》称数年间虽暗主在上，朝野仍然安静，并归功于华等人。贾谧宾客满门，石崇、陆机、陆云、潘岳等人附于贾谧，被称为“二十四友”。\n\n贾南风后来与太子遹的冲突不可挽回。元康九年十二月，太子遹被废为庶人，幽于金墉；太子被废后，众情愤怒，赵王伦、孙秀因众怨谋废后、复太子。永康元年，贾后命太医程据调制毒药，又矫诏遣黄门孙虑赴许昌毒太子；太子拒绝服毒后，孙虑以药杵将他击杀。太子遇害后，伦又矫诏称“中宫与贾谧等杀吾太子”，借此举兵废后，赐金屑酒于金墉城。被废时，她问齐王冏来意，听说梁、赵起事，斥责道：“系狗当系颈，今反系其尾，何得不然！”出宫时她隔阖呼帝，说“陛下有妇，使人废之，亦行自废”，将废后与皇帝自身安危相连，却再无法挽回局势。她主政近十年，政治斗争从诛骏、杀亮与瓘、处死玮，走到害遹、被伦所杀。她掌权的十年正是八王之乱由内廷争权发展为宗室兵争的起头阶段。",
+      "tags": [
+        "西晋",
+        "八王之乱"
+      ],
+      "categories": [
+        "consort",
+        "regent"
+      ],
+      "primary": "consort",
+      "polity": [
+        "jin"
+      ],
+      "gender": "female",
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "贾充",
+          "personId": "jia-chong"
+        },
+        {
+          "text": "杨骏",
+          "personId": "yang-jun"
+        },
+        {
+          "text": "孟观",
+          "personId": "meng-guan"
+        },
+        {
+          "text": "楚王玮",
+          "personId": "sima-wei"
+        },
+        {
+          "text": "汝南王亮",
+          "personId": "sima-liang"
+        },
+        {
+          "text": "张华",
+          "personId": "zhang-hua"
+        },
+        {
+          "text": "赵王伦",
+          "personId": "sima-lun"
+        },
+        {
+          "text": "齐王冏",
+          "personId": "sima-jiong"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          },
+          {
+            "text": "八王之乱",
+            "kind": "event",
+            "id": "baxia-zhiluan"
+          }
+        ]
+      },
+      "aliases": [
+        "贾南风",
+        "贾后"
+      ]
+    },
+    {
+      "id": "yang-xianrong",
+      "name": "羊献容",
+      "display": "羊献容",
+      "birthAccuracy": "unknown",
+      "death": 322,
+      "deathAccuracy": "exact",
+      "title": "晋惠帝皇后，五废五立",
+      "bio": "羊献容是泰山南城人，祖父羊瑾，父亲羊玄之。贾皇后被废后，孙秀倡议立她为后；其外祖父孙旂与孙秀同宗，诸舅也与孙秀结交，她因而在太安元年入宫。将入宫时衣中忽然起火，传记记下这一异事，但没有说明其缘由。\n\n此后羊献容的皇后名位多次随洛阳政局而变。成都王司马颖攻长沙王司马乂，以讨羊玄之为名；司马乂败后，司马颖奏请废羊后为庶人，将她幽置金墉城。陈眕等人起兵讨颖并大赦，她才复位。张方进入洛阳后又废她，并逼迫皇帝迁往长安；留台再次立她为后。永兴初张方再废羊后，河间王司马顒又矫诏命人赐她死。\n\n司马顒屡次派人赐死，司隶校尉刘暾与尚书仆射荀藩、河南尹周馥联名上奏，请求暂缓处决。刘暾指出，羊献容已被废黜幽闭，与宫外奸乱无从相通；众人也认为她受刑不当，担心杀一名困顿失势的女子反而激怒人心。司马顒见表震怒，派陈颜、吕朗赴东收捕刘暾；刘暾逃奔青州，羊献容因此获免。皇帝还洛后迎她复位，后来洛阳令何乔又废她，张方首级送到之日她再次复位。\n\n惠帝去世后，她担心太弟即位会因叔嫂名分而不能称太后，曾催促前太子清河王司马覃入宫，拟立之事未能成。怀帝即位后尊她为惠帝皇后。洛阳陷落后，她被刘曜俘获；刘曜称帝后立她为皇后。刘曜问自己与司马家的皇帝相比如何，她答称“陛下开基之圣主，彼亡国之暗夫”，并说自侍奉他起才知天下另有丈夫。刘曜宠爱她，二人生下两个儿子；羊献容后来去世，刘曜为她上伪谥“献文皇后”。",
+      "categories": [
+        "consort"
+      ],
+      "primary": "consort",
+      "polity": [
+        "jin"
+      ],
+      "gender": "female",
+      "activePlaces": [
+        "luoyang",
+        "changan"
+      ],
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "羊玄之",
+          "personId": "yang-xuanzhi"
+        },
+        {
+          "text": "成都王司马颖",
+          "personId": "sima-ying"
+        },
+        {
+          "text": "刘曜",
+          "personId": "liu-yao"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          },
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          }
+        ]
+      }
+    },
+    {
+      "id": "yang-xuanzhi",
+      "name": "羊玄之",
+      "display": "羊玄之",
+      "birthAccuracy": "unknown",
+      "death": 303,
+      "deathAccuracy": "approx",
+      "deathNote": "本传作成都王颖攻长沙王乂、以讨玄之为名，玄之忧惧而卒（raw/晋/晉書/卷093.md:30）；此系事件之年（太安二年，303），非寿数。",
+      "title": "西晋外戚，兴晋侯",
+      "bio": "羊玄之是惠帝羊皇后的父亲，尚书右仆射羊瑾之子。早年任尚书郎；女儿成为皇后后，他以外戚身份拜光禄大夫、特进、散骑常侍，改封兴晋侯，后来迁尚书右仆射、加侍中，爵位进为公。这些升迁都发生在女儿入宫以后，卷093将其家世、仕途和后妃身份列在外戚传中。\n\n《后妃传》记羊献容的立后缘由：贾皇后被废后，孙秀建议立她为后；其外祖父孙旂与孙秀同宗，诸舅又主动交结孙秀，羊献容因此于太安元年立为皇后。她将入宫时衣中起火，传文也记下这一异事。对羊玄之而言，女儿被立后带来显贵，也使他成为宗室战争公开指向的对象。\n\n成都王司马颖攻长沙王司马乂时，以讨羊玄之为名。司马乂败后，司马颖请求废羊献容，命她居金墉城；她此后在成都王、张方和河间王的行动中多次被废、复位，河间王司马顒还矫诏赐她死。父女命运在这段记录中紧密相连：后妃传详记女儿如何被幽闭、获救和复位，外戚传则只用“以讨玄之为名”概括战争借口。\n\n羊玄之最终在司马颖攻长沙王乂之际忧惧而卒，晋书没有记他的寿年或临终情形。其死后朝廷追赠车骑将军、开府仪同三司。传记所能确认的是，他先凭女儿立后而受官爵，继而被卷入以其为名的宗室争战，并在这场危局中去世；没有证据把文中的讨伐名义进一步写成他本人参与了叛乱。",
+      "categories": [
+        "consort-kin"
+      ],
+      "primary": "consort-kin",
+      "polity": [
+        "jin"
+      ],
+      "gender": "male",
+      "activePlaces": [
+        "luoyang"
+      ],
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "羊献容",
+          "personId": "yang-xianrong"
+        },
+        {
+          "text": "成都王司马颖",
+          "personId": "sima-ying"
+        },
+        {
+          "text": "长沙王司马乂",
+          "personId": "sima-yi-changsha"
+        }
+      ]
+    },
+    {
+      "id": "xiahou-guangji",
+      "name": "夏侯光姬",
+      "display": "夏侯光姬",
+      "birthAccuracy": "unknown",
+      "death": 307,
+      "deathAccuracy": "exact",
+      "title": "晋元帝之母，夏侯太妃",
+      "bio": "夏侯光姬是沛国谯人，祖父夏侯威曾任兖州刺史，父亲夏侯庄字仲容，任淮南太守、封清明亭侯。《晋书》称她“生自华宗，幼而明慧”。琅邪武王为世子时纳她为妃，她生下元帝。恭王薨后，元帝嗣立，她称王太妃。永嘉元年，她在江左去世，葬于琅邪国。本传还记有“铜马入海建邺期”的谶语，并称太妃小字铜环，元帝后来在江左中兴。",
+      "categories": [
+        "consort"
+      ],
+      "primary": "consort",
+      "polity": [
+        "jin"
+      ],
+      "gender": "female",
+      "lane": ""
+    },
+    {
+      "id": "zheng-achun",
+      "name": "郑阿春",
+      "display": "郑阿春",
+      "birthAccuracy": "unknown",
+      "death": 326,
+      "deathAccuracy": "exact",
+      "title": "晋简文帝之母，郑太后",
+      "bio": "郑阿春是河南荥阳人，出自世代冠族；祖父郑合任临济令，父亲郑恺字祖元，任安丰太守。她早年丧父，没有兄弟，在四姐妹中居长。她先嫁给渤海田氏，生下一子后守寡，依靠舅父濮阳吴氏居住。前婚所生之子与她后来为元帝生的孩子分属两段婚姻，传文将两段经历分别记下。\n\n元帝为丞相时，原本准备纳吴氏女为夫人；郑阿春也与吴氏女同游后园，有人见到二人后向元帝称赞郑氏，认为她虽为寡妇仍胜过吴氏。建武元年，元帝纳郑阿春为琅邪王夫人，对她甚为宠爱。她虽受宠，却一直为尚未婚配的妹妹担心，怕自己的妾室身份影响妹妹们寻得合宜婚姻。元帝遂托刘隗为她的妹妹择配，并安排王褒任尚书郎以宽慰她。\n\n郑阿春后来生琅邪悼王、简文帝和寻阳公主。元帝去世后，她被称为建平国夫人；咸和元年她去世时，简文帝还在琅邪王位，按母子关系为她服重丧，并上疏说明自己虽出继仍应服丧。明穆皇后没有夺其志，朝廷遂改封琅邪王为会稽王，并追号郑阿春为会稽太妃。此后简文帝即位，未及追尊她为简文太后。\n\n太元十九年，孝武帝依先帝遗旨追尊她为简文太后，并建庙、定陵名嘉平。群臣曾议她是否配食元帝；徐邈认为她生前并非元帝的正配，主张尊号、陵庙礼制可以完备，但不应祔葬、配食，皇帝采纳其议。郑阿春因此有简文太后名号，却不是元帝皇后，也没有配食元帝；这两项礼制区分在她身后仍被朝廷讨论。",
+      "categories": [
+        "consort"
+      ],
+      "primary": "consort",
+      "polity": [
+        "jin"
+      ],
+      "gender": "female",
+      "birthPlaceId": "xingyang",
+      "activePlaces": [
+        "nanjing"
+      ],
+      "lane": "",
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "荥阳",
+            "kind": "place",
+            "id": "xingyang"
+          }
+        ]
+      }
     }
   ],
   "resolvedRelations": [
@@ -871,12 +1305,134 @@
       ]
     },
     {
+      "source": "sima-shi",
+      "target": "sima-yan",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "炎诏称师为伯考景王"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
       "source": "sima-yan",
       "target": "sima-zhong",
       "type": "kin",
       "directed": false,
       "notes": [
         "父子，惠帝愚钝"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "jia-nanfeng",
+      "target": "sima-zhong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "夫妻，贾后专政"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "sima-yan",
+      "target": "yang-yan-jin",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "武帝皇后。泰始十年崩于明光殿，年三十七"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "sima-zhong",
+      "target": "yang-yan-jin",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "母子。杨艳生惠帝"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "sima-yan",
+      "target": "sima-fu",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 266,
+      "notes": [
+        "受禅封安平王拜太宰；帝每拜孚跪而止之，尊宠而孚常有忧色（《晋书》卷037）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "sima-zhong",
+      "target": "yang-xianrong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "夫妻；永康元年立为惠帝皇后，八王乱中屡废屡立（《晋书》卷031、《资治通鉴》卷083）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "sima-zhong",
+      "target": "yang-xuanzhi",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "羊玄之女献容立为惠帝皇后，玄之以后父拜光禄大夫、特进、散骑常侍，封兴晋侯（《资治通鉴》卷083永康元年、《晋书》卷093外戚传）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "yang-xianrong",
+      "target": "yang-xuanzhi",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "羊献容是羊玄之的女儿"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "sima-rui",
+      "target": "xiahou-guangji",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "母子；夏侯光姬为琅邪王妃生元帝司马睿，元帝嗣立称王太妃，永嘉元年薨葬琅邪国（《晋书》卷031元夏侯太妃传）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "sima-rui",
+      "target": "zheng-achun",
+      "type": "kin",
+      "directed": false,
+      "since": 317,
+      "notes": [
+        "夫妻；建武元年元帝纳郑阿春为琅邪王夫人甚有宠，帝崩后诏太子及东海、武陵王皆母事之（《晋书》卷032简文宣郑太后传）"
       ],
       "topicIds": [
         "liangjin"

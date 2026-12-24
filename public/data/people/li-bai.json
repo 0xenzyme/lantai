@@ -138,6 +138,18 @@
       "topicIds": [
         "tang"
       ]
+    },
+    {
+      "source": "he-zhizhang",
+      "target": "li-bai",
+      "type": "contact",
+      "directed": false,
+      "notes": [
+        "李白往见贺知章，知章见其文叹为谪仙人（新唐书卷202·李白传：「子，謫仙人也」）"
+      ],
+      "topicIds": [
+        "tang"
+      ]
     }
   ],
   "events": [],
@@ -343,7 +355,16 @@
           "part": "卷202·列传第一百二十七 文艺中·李白",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "贺知章",
+            "personId": "he-zhizhang"
+          }
+        ]
+      }
     },
     {
       "id": "cijin-fanghuan",
@@ -413,6 +434,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -465,6 +487,10 @@
     }
   ],
   "bioLinks": [
+    {
+      "text": "贺知章",
+      "personId": "he-zhizhang"
+    },
     {
       "text": "杜甫",
       "personId": "du-fu"

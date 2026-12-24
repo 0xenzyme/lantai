@@ -23,6 +23,9 @@
     "bei"
   ],
   "gender": "male",
+  "activePlaces": [
+    "datong"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -131,15 +134,23 @@
     {
       "id": "gao-yun-shenyuan",
       "label": "国史之狱廷争得免",
-      "yearAccuracy": "unknown",
+      "year": 450,
+      "yearAccuracy": "exact",
+      "yearNote": "《资治通鉴》卷一百二十五系国史之狱于宋元嘉二十七年，即公元450年。",
       "note": "浩族灭，允对质事事申明；世祖称直臣，太子先求赦其命。",
       "sources": [
         {
           "work": "魏书",
           "part": "高允传",
           "kind": "classic"
+        },
+        {
+          "work": "资治通鉴",
+          "part": "卷125·宋纪七",
+          "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "gao-yun-si",

@@ -47,6 +47,7 @@ experiences:
       - work: 三国志
         part: 魏书·荀彧荀攸贾诩传
         kind: classic
+    personalActivity: true
   - id: caocao-jianweiguo
     label: 曹操建魏国
     yearAccuracy: unknown
@@ -56,6 +57,7 @@ experiences:
       - work: 三国志
         part: 魏书·荀彧荀攸贾诩传
         kind: classic
+    personalActivity: true
   - id: jianan19-dao
     label: 建安十九年道薨
     year: 214

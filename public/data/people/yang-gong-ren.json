@@ -19,6 +19,13 @@
     "tang"
   ],
   "gender": "male",
+  "activePlaces": [
+    "changan",
+    "wuwei",
+    "luoyang",
+    "yangzhou",
+    "zhangye"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -107,7 +114,16 @@
           "kind": "classic"
         }
       ],
-      "personalActivity": true
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      }
     },
     {
       "id": "zhenguan-13-death",
@@ -136,5 +152,19 @@
       "collectionId": "hongnong-yangshi",
       "kind": "member"
     }
-  ]
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "扬州",
+        "kind": "place",
+        "id": "yangzhou"
+      },
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

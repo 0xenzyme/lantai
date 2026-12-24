@@ -120,6 +120,18 @@
       "topicIds": [
         "han"
       ]
+    },
+    {
+      "source": "ji-an",
+      "target": "tian-fen",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "丞相田蚡受中二千石拜谒不为礼，黯见之未尝拜，常揖之（《史记》卷120·汲郑列传：「黯見蚡未嘗拜，常揖之」）"
+      ],
+      "topicIds": [
+        "han"
+      ]
     }
   ],
   "events": [],
@@ -274,7 +286,15 @@
           "part": "卷018·汉纪十",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "汲黯",
+            "personId": "ji-an"
+          }
+        ]
+      }
     },
     {
       "id": "weiqi-wuan-zhi-yu",

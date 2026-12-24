@@ -11,10 +11,14 @@ categories:
 primary: chancellor
 birth: 1372
 birthAccuracy: approx
-birthNote: 本传不载生年，仅记"十一年七月，溥卒，年七十五"；1372 为自正统十一年（1446）卒按虚岁逆推的约数，非原典明文。
+birthNote: 本传不载生年，仅记"十一年七月，溥卒，年七十五"；1372 为自正统十一年（1446）卒按虚岁逆推的约数，非原典明文。籍里石首，明属荆州府，今湖北石首。
+birthPlaceId: jiangling
 death: 1446
 deathAccuracy: exact
 deathNote: 本传载"十一年七月，溥卒，年七十五，赠太师，谥文定"；《英宗前纪》系杨溥卒于正统十一年（1446）七月庚辰。
+activePlaces:
+  - beijing
+  - nanjing
 title: 三杨之一，狱十年而不废读
 tags:
   - 明

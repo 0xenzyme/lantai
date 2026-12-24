@@ -14,6 +14,10 @@ birthAccuracy: approx
 birthNote: 建元二年（344）卒，年四十九，虚岁上推生年。
 death: 344
 deathAccuracy: exact
+activePlaces:
+  - nanjing
+  - wuchang
+  - shaoxing
 title: 东晋中书监，立长君之议
 tags:
   - 晋

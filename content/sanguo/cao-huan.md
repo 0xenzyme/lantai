@@ -14,6 +14,9 @@ birthAccuracy: approx
 birthNote: 原典未载生年。《资治通鉴》记景元元年（260）即位时年十五，《三国志》本纪记咸熙二年（265）禅位时年二十，按虚岁均逆推为246年；裴注引《魏世谱》记太安元年（302）卒、年五十八，同法推得245年。暂从即位与禅位所记年龄。
 death: 302
 deathAccuracy: exact
+activePlaces:
+  - yecheng
+  - luoyang
 title: 魏元帝，禅晋后为陈留王
 tags:
   - 魏

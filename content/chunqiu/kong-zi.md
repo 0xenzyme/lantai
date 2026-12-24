@@ -66,6 +66,7 @@ experiences:
       - work: 論語
         part: 憲問第十四
         kind: classic
+    personalActivity: true
   - id: xishou-jianlin
     label: 西狩见麟
     yearAccuracy: unknown

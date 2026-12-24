@@ -12,8 +12,14 @@ categories:
 primary: monarch
 birth: 904
 birthAccuracy: exact
+birthPlaceId: xiangguo
 death: 954
 deathAccuracy: exact
+activePlaces:
+  - kaifeng
+  - weizhou
+  - taiyuan
+  - chanzhou
 title: 后周太祖，由后汉枢密使建周
 tags:
   - 五代

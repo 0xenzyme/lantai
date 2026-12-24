@@ -23,6 +23,11 @@
     "wu"
   ],
   "gender": "male",
+  "activePlaces": [
+    "jiangling",
+    "xiangyang",
+    "jiangxia"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -283,6 +288,16 @@
           {
             "text": "陆逊",
             "personId": "lu-xun"
+          },
+          {
+            "text": "江夏",
+            "kind": "place",
+            "id": "jiangxia"
+          },
+          {
+            "text": "襄阳",
+            "kind": "place",
+            "id": "xiangyang"
           }
         ]
       }
@@ -301,7 +316,16 @@
           "kind": "classic"
         }
       ],
-      "personalActivity": true
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "襄阳",
+            "kind": "place",
+            "id": "xiangyang"
+          }
+        ]
+      }
     },
     {
       "id": "qu-zhazhong",
@@ -407,5 +431,19 @@
       "text": "陆逊",
       "personId": "lu-xun"
     }
-  ]
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "襄阳",
+        "kind": "place",
+        "id": "xiangyang"
+      },
+      {
+        "text": "江夏",
+        "kind": "place",
+        "id": "jiangxia"
+      }
+    ]
+  }
 }

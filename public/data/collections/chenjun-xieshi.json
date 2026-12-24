@@ -165,11 +165,30 @@
         "text": "谢道韫",
         "personId": "xie-daoyun"
       }
+    ],
+    "member:wang-xianzhi": [
+      {
+        "text": "谢道韫",
+        "personId": "xie-daoyun"
+      },
+      {
+        "text": "王凝之",
+        "personId": "wang-ningzhi"
+      }
+    ],
+    "member:wang-guobao": [
+      {
+        "text": "谢安",
+        "personId": "xie-an"
+      }
     ]
   },
   "id": "chenjun-xieshi",
   "status": "published",
   "name": "陈郡谢氏",
+  "aliases": [
+    "陈郡阳夏谢氏"
+  ],
   "category": "era",
   "listType": "curated",
   "listBasis": "依《晋书》《宋书》《南齐书》从陈郡阳夏谢氏选取东晋至南齐八人，以谢安与子侄谢玄、谢道韫、谢琰的淝水勋业为起点，延续至刘宋顾命大臣谢晦、文臣谢庄及山水诗大家谢灵运、谢朓。",
@@ -178,52 +197,107 @@
     "世家大族"
   ],
   "featuredOrder": 59,
+  "memberGroups": [
+    {
+      "id": "an-xiongdi-zhihou",
+      "name": "谢安兄弟的后人",
+      "basis": "《晋书》列女传称谢道韫是安西将军谢奕之女、谢安为叔父；谢玄是谢奕之子、谢安之侄，谢琰是谢安之子。《宋书》称谢灵运是谢玄之孙。《晋书》谢朗传标「安兄据子」，朗子重、孙绚；《宋书》谢晦本传称祖朗、父重、兄绚，出谢据一支。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷七十九·谢安传附谢朗、谢玄、谢琰；卷九十六·列女传·王凝之妻谢氏",
+          "kind": "classic"
+        },
+        {
+          "work": "宋书",
+          "part": "卷四十四·谢晦传；卷六十七·谢灵运传",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "songqi",
+      "name": "宋齐的谢庄、谢朓",
+      "basis": "谢庄本传称陈郡阳夏人，是谢弘微之子；谢朓本传称陈郡阳夏人，祖述、父纬。两传都没有写他们与谢安一支的旁系。",
+      "sources": [
+        {
+          "work": "宋书",
+          "part": "卷八十五·谢庄传",
+          "kind": "classic"
+        },
+        {
+          "work": "南齐书",
+          "part": "卷四十七·谢朓传",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "members": [
     {
       "id": "xie-an",
       "order": 1,
+      "groupId": "an-xiongdi-zhihou",
+      "featured": true,
       "role": "向朝廷举荐侄子谢玄守北境，淝水战时指授诸将"
     },
     {
       "id": "xie-xuan",
       "order": 2,
+      "groupId": "an-xiongdi-zhihou",
+      "featured": true,
       "role": "受叔父举荐领兵，在淝水与谢琰、桓伊等渡水迎战"
     },
     {
       "id": "xie-daoyun",
       "order": 3,
+      "groupId": "an-xiongdi-zhihou",
       "role": "在叔父谢安面前咏雪，也曾当面追问谢玄的学业"
     },
     {
       "id": "xie-yan",
       "order": 4,
+      "groupId": "an-xiongdi-zhihou",
       "role": "谢安之子，淝水之战与谢玄同破苻坚封望蔡公，后讨孙恩战死会稽"
     },
     {
       "id": "xie-lingyun",
       "order": 5,
+      "groupId": "an-xiongdi-zhihou",
+      "featured": true,
       "role": "谢玄之孙，经营始宁别业，作《山居赋》并自注"
     },
     {
       "id": "xie-hui",
       "order": 6,
+      "groupId": "an-xiongdi-zhihou",
       "role": "陈郡阳夏人，佐刘裕起家，为刘宋顾命大臣，后举兵败死"
     },
     {
       "id": "xie-zhuang",
       "order": 7,
+      "groupId": "songqi",
       "role": "陈郡阳夏人，谢弘微之子，以《月赋》与制木方丈山川图闻名元嘉朝"
     },
     {
       "id": "xie-tiao",
       "order": 8,
+      "groupId": "songqi",
       "role": "长于五言诗，离开荆州时作诗寄给随王府中旧人"
     }
   ],
   "relatedPeople": [
     {
       "id": "wang-ningzhi",
-      "role": "姻亲，谢道韫之夫、王羲之之子"
+      "role": "姻亲：谢道韫之夫、王羲之之子"
+    },
+    {
+      "id": "wang-xianzhi",
+      "role": "姻亲：谢道韫的小叔，王凝之之弟"
+    },
+    {
+      "id": "wang-guobao",
+      "role": "姻亲：谢安的女婿"
     }
   ],
   "relations": [
@@ -251,6 +325,31 @@
       "source": "xie-daoyun",
       "target": "xie-xuan",
       "type": "kin"
+    },
+    {
+      "source": "xie-an",
+      "target": "xie-yan",
+      "type": "kin"
+    },
+    {
+      "source": "xie-xuan",
+      "target": "xie-yan",
+      "type": "kin"
+    },
+    {
+      "source": "xie-an",
+      "target": "xie-xuan",
+      "type": "ruler-subject"
+    },
+    {
+      "source": "wang-xianzhi",
+      "target": "xie-daoyun",
+      "type": "kin"
+    },
+    {
+      "source": "wang-guobao",
+      "target": "xie-an",
+      "type": "kin"
     }
   ],
   "events": [
@@ -269,10 +368,32 @@
     "works"
   ],
   "defaultView": "overview",
+  "path": [
+    {
+      "label": "淝水之战：谢安如何指授诸将",
+      "event": "feishui-zhizhan",
+      "view": "events"
+    },
+    {
+      "label": "叔侄举将：谢安为何举谢玄守北境",
+      "person": "xie-xuan",
+      "view": "relations"
+    },
+    {
+      "label": "叔嫂与翁侄：谢道韫与琅琊王氏",
+      "person": "xie-daoyun",
+      "view": "relations"
+    }
+  ],
   "sources": [
     {
       "work": "晋书",
       "part": "卷七十九·谢安传附谢玄、谢琰；卷九十六·列女传·王凝之妻谢氏",
+      "kind": "classic"
+    },
+    {
+      "work": "晋书",
+      "part": "卷八十一·桓伊传；卷七十五·范宁传附王国宝",
       "kind": "classic"
     },
     {
@@ -515,6 +636,11 @@
         "jin"
       ],
       "gender": "male",
+      "activePlaces": [
+        "feishui",
+        "shaoxing",
+        "nanjing"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -574,6 +700,10 @@
         "nan"
       ],
       "gender": "male",
+      "activePlaces": [
+        "shaoxing",
+        "guangzhou"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -625,6 +755,10 @@
         "nan"
       ],
       "gender": "male",
+      "activePlaces": [
+        "jiangling",
+        "nanjing"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -642,6 +776,12 @@
             "text": "东晋",
             "kind": "era",
             "id": "eastern-jin"
+          },
+          {
+            "text": "江陵",
+            "kind": "place",
+            "id": "jiangling",
+            "occurrence": 1
           }
         ]
       },
@@ -669,6 +809,9 @@
         "nan"
       ],
       "gender": "male",
+      "activePlaces": [
+        "nanjing"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -700,6 +843,11 @@
         "nan"
       ],
       "gender": "male",
+      "activePlaces": [
+        "jiangling",
+        "zhenjiang",
+        "nanjing"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -732,7 +880,86 @@
         "jin"
       ],
       "gender": "male",
+      "activePlaces": [
+        "shaoxing"
+      ],
       "lane": ""
+    },
+    {
+      "id": "wang-xianzhi",
+      "name": "王献之",
+      "display": "王献之",
+      "birthAccuracy": "unknown",
+      "death": 386,
+      "deathAccuracy": "approx",
+      "birthNote": "《晋书》附传记七八岁学书，未系年份，也未载享年。",
+      "deathNote": "太元十年（385）八月谢安卒，献之议赠礼后不久卒于中书令任上。《晋书》卷65记王瑉继任，《宋书》卷16载太元十二年（387）五月议礼时王珉已为中书令。两事之间约为386年，非明载卒年。",
+      "title": "中书令，工草隶，与父王羲之齐名",
+      "bio": "王献之字子敬，王羲之之子。七八岁学书时，父亲悄悄从背后抽他的笔，没有抽动，便说这孩子日后也会有大名。他在墙上写方丈大字，引来数百人观看。献之工草书、隶书，也善丹青。桓温叫他在扇面题字，他失手落笔，便就着笔迹画成一头黑白相间的母牛。谢安曾问他，自己的书法比父亲如何。献之答「故当不同」。谢安说外人不这样看，他只回了一句：「人那得知！」\n\n献之早年任州主簿、秘书郎，升秘书丞，后娶新安公主。谢安很赏识他，延请他任长史；谢安进号卫将军，又请他做长史。太元年间新建太极殿，谢安想请献之题匾，不便开口，先讲起魏时韦仲将被人高高悬起、替凌云殿题榜的故事。献之听出言外之意，反问魏国怎会这样对待大臣，若果真如此，也就不难理解魏朝为何不长。谢安没有再逼他。献之后任建威将军、吴兴太守，朝廷又征他为中书令。继任者王瑉也以书法知名，时人称献之为「大令」，称王瑉为「小令」。\n\n太元十年（385）谢安去世，朝中对追赠之礼有不同意见。献之与徐邈同为谢安申明功勋。他在疏中从谢安早年的隐居写起，指出他在孝武帝年少时尽力辅政，破敌立功后又愿退让。孝武帝遂加谢安殊礼。不久献之病重，家人依道家仪式请他自陈过失，他只提起与前妻郗氏离婚一事，随后卒于任上。他的女儿后来成为安僖皇后，献之以皇后之父受追赠，谥宪。桓玄爱王氏父子的字，将两人的书迹分装两帙，放在手边赏玩。",
+      "tags": [
+        "东晋",
+        "书法"
+      ],
+      "categories": [
+        "calligraphy",
+        "official"
+      ],
+      "primary": "calligraphy",
+      "polity": [
+        "jin"
+      ],
+      "gender": "male",
+      "activePlaces": [
+        "nanjing"
+      ],
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "王羲之",
+          "personId": "wang-xizhi"
+        }
+      ],
+      "aliases": [
+        "子敬",
+        "大令"
+      ]
+    },
+    {
+      "id": "wang-guobao",
+      "name": "王国宝",
+      "display": "王国宝",
+      "birthAccuracy": "unknown",
+      "death": 397,
+      "deathAccuracy": "exact",
+      "title": "东晋权臣，附道子赐死",
+      "bio": "王国宝是太原晋阳王氏后裔、王坦之之子。少无士操，不修廉隅；妻父谢安厌其倾侧，常压抑不用。其从妹为会稽王司马道子妃，王国宝由此与道子游处。范宁是他的舅父，王国宝因谄媚侍奉道子，担心范宁不接纳自己，便在两人之间挑拨，亲族关系因此疏离。范宁曾劝孝武帝黜退王国宝；王国宝于是通过袁悦之借尼支妙音向太子之母陈淑媛传书，称自己忠谨、应受信任。孝武帝得知后托称其他罪名杀袁悦之，王国宝因此大惧。\n\n王国宝后来任秘书丞、琅邪内史，兼堂邑太守，加辅国将军；又历任侍中、中书令、中领军，与道子共同掌握威权。他曾因弟弟王忱的丧事停留不行、穿女衣假扮王家婢女向道子求救，也曾在宴席上对尚书左丞祖台之发怒投掷器物。朝廷一度以其放纵免官，旋即复职；他修建规模近似清暑殿的斋室，孝武帝厌恶其僭侈，王国宝转而谄媚皇帝、疏远道子，旧交遂生嫌隙。\n\n安帝即位后，王国宝重新依附道子，进用从祖弟王绪，逐渐参与朝权。王恭与殷仲堪并以才器、各居名藩；王恭担忧道子、国宝乱政，以讨国宝为名发兵。王国宝先因王绪建议而打算矫称道子命令，召王珣、车胤入朝除掉他们；王珣劝他放下兵权迎王恭，国宝一度上疏解职、到宫阙待罪，随后又悔而复任，打算收兵抵抗王恭。道子未能抵御诸侯，遂遣谯王司马尚之收押国宝、交廷尉赐死，以向王恭谢罪。王恭被诛后，朝廷下诏追复国宝本官。\n\n王珣之外，车胤也曾当面替王国宝算过用兵的难处：上游荆州的军队还没到，如果朝廷先攻王恭，王恭只须闭城不出。昔日桓温攻寿阳都围了很久，万一京口未下、上游军队已到，朝廷靠什么应付？王国宝于是更为恐惧。其后上表解职，既因王珣劝他交权，也因车胤指出了同时对付两路来军的危险。\n\n《晋书》记王国宝贪纵聚敛不知纪极，后房伎妾以百数，珍玩充室。元兴初年桓玄得势，上表将王国宝家属迁往交州。",
+      "categories": [
+        "regent"
+      ],
+      "primary": "regent",
+      "polity": [
+        "jin"
+      ],
+      "gender": "male",
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "王坦之",
+          "personId": "wang-tanzhi"
+        },
+        {
+          "text": "谢安",
+          "personId": "xie-an"
+        },
+        {
+          "text": "会稽王司马道子",
+          "personId": "sima-daozi"
+        },
+        {
+          "text": "王恭",
+          "personId": "wang-gong"
+        }
+      ]
     }
   ],
   "resolvedRelations": [
@@ -750,11 +977,71 @@
     },
     {
       "source": "xie-an",
+      "target": "xie-yan",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "父子。琰与玄共破苻坚"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "xie-xuan",
+      "target": "xie-yan",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "从兄弟，同涉肥水破坚"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "xie-an",
+      "target": "xie-xuan",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "安为征讨都督，玄为前锋受指授"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "xie-an",
       "target": "xie-daoyun",
       "type": "kin",
       "directed": false,
       "notes": [
         "谢安是道韫的叔父，在家集问雪何似，道韫以柳絮作答"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "wang-xianzhi",
+      "target": "xie-daoyun",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "叔嫂，道韫曾隔青绫步障替献之与客辩论"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "wang-guobao",
+      "target": "xie-an",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "国宝为谢安女婿，安恶其倾侧每抑而不用；后安以国宝专利无检行为主相嫌隙之端（《晉書》卷081「時謝安女婿王國寶專利無檢行」、卷075）"
       ],
       "topicIds": [
         "liangjin"

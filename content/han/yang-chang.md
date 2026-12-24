@@ -14,6 +14,8 @@ birthNote: 生年不详，本传不载其寿数
 death: -74
 deathAccuracy: exact
 deathNote: 元平元年八月己巳薨：《百官公卿表》「八月己巳，丞相敞薨」，《资治通鉴》卷024同；本传「宣帝即位月馀，敞薨，谥曰敬侯」，death 记 -74、exact。
+activePlaces:
+  - changan
 title: 霍光幕府出身的谨畏丞相
 tags:
   - 西汉

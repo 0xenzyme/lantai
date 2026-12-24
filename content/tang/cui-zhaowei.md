@@ -12,6 +12,8 @@ primary: official
 birthAccuracy: unknown
 death: 896
 deathAccuracy: exact
+activePlaces:
+  - changan
 title: 昭宗奸相，赐自尽
 tags:
   - 唐

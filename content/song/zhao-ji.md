@@ -16,6 +16,8 @@ birth: 1082
 birthAccuracy: exact
 death: 1135
 deathAccuracy: exact
+activePlaces:
+  - kaifeng
 title: 宋徽宗，书画皇帝与靖康亡国之君
 tags:
   - 宋
@@ -72,6 +74,7 @@ experiences:
       - work: 宋史
         part: 卷十九·徽宗纪一
         kind: classic
+    personalActivity: true
   - id: fang-la-qiyi
     label: 应奉局搜刮花石引发东南民变，宣和二年爆发方腊大起义
     yearAccuracy: unknown

@@ -15,12 +15,15 @@ featuredOrder: 25
 members:
   - id: ruan-ji
     order: 1
+    featured: true
     role: 作《咏怀诗》，与嵇康、山涛交游
   - id: ji-kang
     order: 2
+    featured: true
     role: 作《声无哀乐论》，写信辞谢山涛的荐举
   - id: shan-tao
     order: 3
+    featured: true
     role: 欲举嵇康自代，入晋后任吏部尚书，掌选举
   - id: xiang-xiu
     order: 4
@@ -40,6 +43,24 @@ relations:
     type: peer
   - source: shan-tao
     target: wang-rong
+    type: peer
+  - source: liu-ling
+    target: shan-tao
+    type: peer
+  - source: liu-ling
+    target: wang-rong
+    type: peer
+  - source: ruan-xian
+    target: shan-tao
+    type: peer
+  - source: ruan-xian
+    target: wang-rong
+    type: peer
+  - source: shan-tao
+    target: xiang-xiu
+    type: peer
+  - source: wang-rong
+    target: xiang-xiu
     type: peer
 events:
   - gaopingling-zhibian

@@ -19,6 +19,11 @@
     "song"
   ],
   "gender": "male",
+  "activePlaces": [
+    "luoyang",
+    "jiangling",
+    "kaifeng"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -105,5 +110,14 @@
       "part": "杨时传",
       "kind": "classic"
     }
-  ]
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

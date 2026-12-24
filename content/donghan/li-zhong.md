@@ -15,6 +15,10 @@ birthNote: 本传不载生年，自父任与仕历起叙，仅知元始年间以
 death: 43
 deathAccuracy: exact
 deathNote: 本传「病去官，征诣京师。十九年，卒」，承建武十四年奏课之后，为建武十九年（43）。
+activePlaces:
+  - nanchang
+  - julu
+  - luoyang
 title: 云台将，丹阳起学，课为天下第一
 tags:
   - 东汉

@@ -21,6 +21,14 @@ const LEGACY_VIEWS: Record<string, { topicId: string; viewId: string }> = {
   wudi: { topicId: 'han', viewId: 'wudi' },
 };
 
+/**
+ * 群像合并后留下的旧 id：地址里的旧 id 改写到右侧的规范群像，如历代女诗人并入历代女性作者。
+ * 只登记被合并掉的 id，规范群像自己的地址不进表。
+ */
+export const COLLECTION_ID_REDIRECTS: Record<string, string> = {
+  'lidai-nvshiren': 'lidai-nvzuozhe',
+};
+
 function timeLineIds(catalog: Catalog): Set<string> {
   return new Set((catalog.lines ?? []).filter((line) => line.axis === 'time').map((line) => line.id));
 }
@@ -32,6 +40,73 @@ export function decodeHash(value: string): string {
   } catch {
     return value;
   }
+}
+
+/** 旧 id 沿映射表走到最终的群像，链上的中间 id 一并跳过；不是旧 id 时原样返回。 */
+export function canonicalCollectionId(id: string, redirects: Record<string, string> = COLLECTION_ID_REDIRECTS): string {
+  const seen = new Set<string>();
+  let current = id;
+  // 映射表若误写成环，走到重复的 id 就停下，不能让页面启动卡死。
+  while (!seen.has(current) && Object.prototype.hasOwnProperty.call(redirects, current)) {
+    seen.add(current);
+    current = redirects[current];
+  }
+  return current;
+}
+
+function canonicalCollectionTopic(topicId: string): string {
+  if (!topicId.startsWith(COLLECTION_TOPIC_PREFIX)) return topicId;
+  return COLLECTION_TOPIC_PREFIX + canonicalCollectionId(topicId.slice(COLLECTION_TOPIC_PREFIX.length));
+}
+
+/** 只把 `collection` 参数里的旧 id 换成规范 id，其余键值与先后顺序逐字不动；没有旧 id 时返回 null。 */
+function canonicalCollectionQuery(search: string): string | null {
+  let changed = false;
+  const pairs = search
+    .replace(/^\?/, '')
+    .split('&')
+    .map((pair) => {
+      const index = pair.indexOf('=');
+      const name = index === -1 ? pair : pair.slice(0, index);
+      if (decodeHash(name) !== 'collection') return pair;
+      const id = decodeHash(index === -1 ? '' : pair.slice(index + 1));
+      const canonical = canonicalCollectionId(id);
+      if (canonical === id) return pair;
+      changed = true;
+      return `${name}=${encodeURIComponent(canonical)}`;
+    });
+  return changed ? `?${pairs.join('&')}` : null;
+}
+
+/** 只把旧哈希 `#collection:<旧 id>` 里的 id 换成规范 id，章节段原样保留；没有旧 id 时返回 null。 */
+function canonicalCollectionHash(hash: string): string | null {
+  const match = /^#collection:([^/]+)(.*)$/.exec(hash);
+  if (!match) return null;
+  const id = decodeHash(match[1]);
+  const canonical = canonicalCollectionId(id);
+  return canonical === id ? null : `#${COLLECTION_TOPIC_PREFIX}${encodeURIComponent(canonical)}${match[2]}`;
+}
+
+/**
+ * 地址带着旧群像 id 时返回规范地址，否则返回 null，由入口决定是否改写地址栏。
+ * 只换 id 本身：`/collections/<旧 id>` 换路径段，`/timeline?collection=<旧 id>` 换这一个参数，
+ * `/#collection:<旧 id>` 换专题段；其余路径、查询串与 hash 原样保留。
+ */
+export function redirectLegacyCollection(pathname: string, search: string, hash: string): string | null {
+  const path = pathname.replace(/\/+$/, '');
+  const detail = /^\/collections\/([^/]+)$/.exec(path);
+  if (detail) {
+    const id = decodeHash(detail[1]);
+    const canonical = canonicalCollectionId(id);
+    return canonical === id ? null : `/collections/${encodeURIComponent(canonical)}${search}${hash}`;
+  }
+  if (path === '/timeline') {
+    const query = canonicalCollectionQuery(search);
+    return query === null ? null : `${path}${query}${hash}`;
+  }
+  // 年表从哈希启动时不回写地址，旧哈希链接只能在这里换掉；它可以落在任何承载年表的页面上。
+  const topic = canonicalCollectionHash(hash);
+  return topic === null ? null : `${pathname}${search}${topic}`;
 }
 
 function emptyRoute(catalog: Catalog): Route {
@@ -84,7 +159,10 @@ export function parseHash(hash: string, catalog: Catalog): Route {
   if (parts[0] === 'rujia' || parts[0].startsWith(COLLECTION_TOPIC_PREFIX)) {
     return {
       ...empty,
-      topicId: parts[0] === 'rujia' ? COLLECTION_TOPIC_PREFIX + LEGACY_CONFUCIAN_COLLECTION : parts[0],
+      topicId:
+        parts[0] === 'rujia'
+          ? COLLECTION_TOPIC_PREFIX + LEGACY_CONFUCIAN_COLLECTION
+          : canonicalCollectionTopic(parts[0]),
       viewId: 'overview',
       canonicalize: true,
     };

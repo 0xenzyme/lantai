@@ -38,7 +38,68 @@
       "lane": "literati"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "he-zhizhang",
+      "target": "zhang-xu-tang",
+      "type": "contact",
+      "directed": false,
+      "notes": [
+        "吴郡张旭与贺知章相善，善草书而好酒（《旧唐书》卷190中·贺知章传附张旭：「時有吳郡張旭，亦與知章相善」）"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    },
+    {
+      "source": "li-long-ji",
+      "target": "he-zhizhang",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "玄宗封东岳召知章讲定仪注；天宝三载知章请度为道士，御制诗赠行（《旧唐书》卷190中·贺知章传：「召知章講定儀註」）"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    },
+    {
+      "source": "li-heng",
+      "target": "he-zhizhang",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "玄宗命贺知章为陕王（后来的肃宗）侍读（新唐书卷6·肃宗纪：「遣賀知章、潘肅、呂向、皇甫彬、邢璹等侍讀左右」）"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    },
+    {
+      "source": "he-zhizhang",
+      "target": "zhang-shuo",
+      "type": "contact",
+      "directed": false,
+      "notes": [
+        "张说为丽正殿修书使，奏请贺知章入书院同撰六典（《旧唐书》卷190中·贺知章传：「奏請知章及秘書員外監徐堅、監察御史趙冬曦，皆入書院」）"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    },
+    {
+      "source": "he-zhizhang",
+      "target": "li-bai",
+      "type": "contact",
+      "directed": false,
+      "notes": [
+        "李白往见贺知章，知章见其文叹为谪仙人（新唐书卷202·李白传：「子，謫仙人也」）"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    }
+  ],
   "events": [],
   "collections": [
     "shengtang-shiren",
@@ -107,7 +168,19 @@
           "part": "卷202·文藝中·李白傳",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "李白",
+            "personId": "li-bai"
+          },
+          {
+            "text": "张旭",
+            "personId": "zhang-xu-tang"
+          }
+        ]
+      }
     },
     {
       "id": "hezhizhang-daoshi",
@@ -144,6 +217,20 @@
       "work": "舊唐書",
       "part": "卷9·玄宗本紀下",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "张说",
+      "personId": "zhang-shuo"
+    },
+    {
+      "text": "张旭",
+      "personId": "zhang-xu-tang"
+    },
+    {
+      "text": "李白",
+      "personId": "li-bai"
     }
   ],
   "proseLinks": {

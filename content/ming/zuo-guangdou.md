@@ -16,6 +16,8 @@ birthNote: 《明史》卷244记天启五年（1625）死于狱中，年五十�
 death: 1625
 deathAccuracy: exact
 deathNote: 《明史》卷244明记天启五年七月二十六日，与杨涟同日死于狱中。
+activePlaces:
+  - beijing
 title: 左佥都御史，治畿辅屯田，与杨涟争移宫
 tags:
   - 明
@@ -47,6 +49,7 @@ experiences:
       - work: 明史
         part: 卷244·左光斗传
         kind: classic
+    personalActivity: true
   - id: zhaoyu-yuhai
     label: 与杨涟同陷诏狱
     year: 1625

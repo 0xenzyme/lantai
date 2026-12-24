@@ -13,6 +13,8 @@ birth: 999
 birthAccuracy: exact
 death: 1062
 deathAccuracy: exact
+activePlaces:
+  - kaifeng
 title: 包孝肃，铁面御史与开封清官
 tags:
   - 宋

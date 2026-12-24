@@ -10,6 +10,9 @@ categories:
   - military-theory
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - suzhou
+  - jiangling
 title: 吴将，《孙子兵法》作者
 tags:
   - 吴国

@@ -24,6 +24,8 @@ relatedPeople:
   - id: jiumo-luoshi
     role: 随吕光自龟兹东来，久居凉州，后在长安与僧众校译经论
 events:
+  - yijing-sengzhi
+  - houliang-jianli
   - xuanzang-xixing
 dynasties:
   - eastern-jin
@@ -37,6 +39,25 @@ views:
   - works
   - route
 defaultView: overview
+path:
+  - label: 鸠摩罗什：随吕光东来，凉州到长安
+    person: jiumo-luoshi
+    view: route
+  - label: 从道安到鸠摩罗什：译经怎样成规模
+    event: yijing-sengzhi
+    view: events
+  - label: 吕光建后凉：鸠摩罗什滞留凉州
+    event: houliang-jianli
+    view: events
+  - label: 法显：从长安西行求律，到金陵定律文
+    person: fa-xian
+    view: route
+  - label: 玄奘西行
+    event: xuanzang-xixing
+    view: events
+  - label: 义净：番禺登舟，洛阳归来
+    person: yi-jing
+    view: route
 route:
   - order: 1
     placeId: wuwei

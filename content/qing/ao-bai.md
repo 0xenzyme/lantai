@@ -16,6 +16,11 @@ birthAccuracy: approx
 birthNote: 《清史稿》不载生年，通行作一六一〇年前后。
 death: 1669
 deathAccuracy: exact
+activePlaces:
+  - beijing
+  - shenyang
+  - datong
+  - baidicheng
 title: 辅政大臣
 tags:
   - 清

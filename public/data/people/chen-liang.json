@@ -25,6 +25,9 @@
     "song"
   ],
   "gender": "male",
+  "activePlaces": [
+    "hangzhou"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -256,6 +259,11 @@
         "id": "nanjing"
       },
       {
+        "text": "临安",
+        "kind": "place",
+        "id": "hangzhou"
+      },
+      {
         "text": "程朱理学",
         "kind": "concept",
         "id": "lixue-xinxue"
@@ -264,12 +272,6 @@
         "text": "鹅湖寺",
         "kind": "place",
         "id": "ehusi"
-      },
-      {
-        "text": "临安",
-        "kind": "place",
-        "id": "hangzhou",
-        "occurrence": 1
       }
     ]
   }

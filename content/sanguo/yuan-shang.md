@@ -12,6 +12,8 @@ primary: warlord
 birthAccuracy: unknown
 death: 207
 deathAccuracy: exact
+activePlaces:
+  - yecheng
 title: 袁绍少子，见斩于辽东
 tags:
   - 三国
@@ -53,6 +55,7 @@ experiences:
       - work: 三国志
         part: 魏书六·袁绍传
         kind: classic
+    personalActivity: true
 ---
 
 袁尚字显甫，袁绍少子。陈寿记袁绍爱其容貌，曾想立他为后而未明言；《后汉书》补称后妻刘氏偏爱袁尚，沮授以继嗣未定为祸根进谏，袁绍却说要让诸子各据一州、观察能力。袁绍死后，审配、逢纪奉袁尚代位，辛评、郭图与袁谭一方相合，继承争议转成两支兵权的冲突。袁谭长而先据青州，袁尚掌冀州中枢；这不是稳定的分权安排，而是未定继承下形成的对峙。

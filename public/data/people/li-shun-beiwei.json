@@ -20,6 +20,11 @@
     "bei"
   ],
   "gender": "male",
+  "activePlaces": [
+    "wuwei",
+    "changan",
+    "datong"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -109,7 +114,16 @@
           "kind": "classic"
         }
       ],
-      "personalActivity": true
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "姑臧",
+            "kind": "place",
+            "id": "wuwei"
+          }
+        ]
+      }
     }
   ],
   "sources": [

@@ -42,6 +42,7 @@ experiences:
       - work: 晋书
         part: 卷006·帝纪第六·元帝纪
         kind: classic
+    personalActivity: true
   - id: yiguan-nandu
     label: 衣冠南渡，王与马共天下
     yearAccuracy: unknown

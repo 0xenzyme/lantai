@@ -14,16 +14,25 @@ featuredOrder: 16
 members:
   - id: bai-qi
     order: 1
+    featured: true
     role: 秦昭王时攻取楚郢，长平后段接掌秦军
   - id: wang-jian
     order: 2
     role: 秦王政时攻赵，后领大军伐楚
   - id: lian-po
     order: 3
+    featured: true
     role: 赵惠文王十六年伐齐取阳晋，孝成王时在长平筑垒固守
   - id: li-mu
     order: 4
     role: 先守代、雁门，赵王迁时在宜安、番吾击秦
+relations:
+  - source: bai-qi
+    target: lian-po
+    type: rival
+  - source: li-mu
+    target: wang-jian
+    type: rival
 events:
   - changping-zhizhan
   - fanwu-zhizhan
@@ -37,6 +46,25 @@ views:
   - timeline
   - events
 defaultView: overview
+path:
+  - label: 长平之战：换将的先后
+    event: changping-zhizhan
+    view: events
+  - label: 番吾之战：李牧击秦
+    event: fanwu-zhizhan
+    view: events
+  - label: 秦灭赵：李牧被杀之后
+    event: qin-mie-zhao
+    view: events
+  - label: 秦灭楚：王翦领兵伐楚
+    event: qin-mie-chu
+    view: events
+  - label: 白起：长平后段接掌秦军
+    person: bai-qi
+    view: members
+  - label: 廉颇：长平筑垒固守
+    person: lian-po
+    view: members
 sources:
   - work: 千字文
     part: 周兴嗣并举四将一节

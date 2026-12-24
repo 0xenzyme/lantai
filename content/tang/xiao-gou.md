@@ -12,6 +12,10 @@ primary: chancellor
 birthAccuracy: unknown
 death: 887
 deathAccuracy: exact
+activePlaces:
+  - chengdu
+  - changan
+  - taiyuan
 title: 僖宗宰相，拒草伪册
 sources:
   - work: 新唐书
@@ -30,6 +34,7 @@ experiences:
       - work: 旧唐书
         part: 卷179·列传第一百二十九
         kind: classic
+    personalActivity: true
   - id: guangqi-3-xiao-gou-cisi
     label: 永乐赐死
     year: 887

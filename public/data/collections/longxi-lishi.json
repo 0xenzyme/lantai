@@ -169,11 +169,20 @@
         "text": "李暠",
         "personId": "li-gao"
       }
+    ],
+    "member:chai-shao": [
+      {
+        "text": "唐高祖",
+        "personId": "li-yuan"
+      }
     ]
   },
   "id": "longxi-lishi",
   "status": "published",
   "name": "陇西李氏",
+  "aliases": [
+    "陇西成纪李氏"
+  ],
   "category": "era",
   "listType": "curated",
   "listBasis": "依《史记》《汉书》《晋书》《魏书》及两《唐书》，收录西汉至唐代陇西李氏十人：前溯西汉成纪名将李广、李陵祖孙（《晋书》记西凉李暠自承李广十六世孙），中承西凉李暠父子与北魏敦煌公李宝一门，后接自称李暠七世孙的唐高祖李渊及唐代姑臧大房宰相李揆、李逢吉。",
@@ -183,6 +192,23 @@
   ],
   "featuredOrder": 82,
   "memberGroups": [
+    {
+      "id": "chengji",
+      "name": "西汉成纪的李广、李陵",
+      "basis": "李广本传称陇西成纪人，传末附「广孙陵」。《晋书》凉武昭王李暠传称李暠是李广的十六世孙。",
+      "sources": [
+        {
+          "work": "史记",
+          "part": "卷一百零九·李将军列传",
+          "kind": "classic"
+        },
+        {
+          "work": "晋书",
+          "part": "卷八十七·凉武昭王传",
+          "kind": "classic"
+        }
+      ]
+    },
     {
       "id": "xiliang",
       "name": "西凉的父子",
@@ -208,6 +234,23 @@
       ]
     },
     {
+      "id": "tangshi",
+      "name": "自承李暠七代孙的唐高祖",
+      "basis": "唐高祖本纪称其先陇西狄道人，凉武昭王李暠七代孙，祖父李虎封陇西郡公、唐国公。",
+      "sources": [
+        {
+          "work": "旧唐书",
+          "part": "卷一·高祖本纪",
+          "kind": "classic"
+        },
+        {
+          "work": "新唐书",
+          "part": "卷一·高祖本纪",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
       "id": "guzang",
       "name": "唐代姑臧房",
       "basis": "《新唐书·宰相世系表》把李揆、李逢吉同列于陇西李氏姑臧大房。",
@@ -224,11 +267,14 @@
     {
       "id": "li-guang",
       "order": 1,
+      "groupId": "chengji",
+      "featured": true,
       "role": "陇西成纪人，西汉名将，历任边郡太守与前将军，匈奴畏称「飞将军」"
     },
     {
       "id": "li-ling",
       "order": 2,
+      "groupId": "chengji",
       "role": "李广之孙，率步卒五千深入浚稽山力战匈奴，矢尽降敌而终老塞外"
     },
     {
@@ -253,6 +299,7 @@
       "id": "li-chong",
       "order": 6,
       "groupId": "beiwei",
+      "featured": true,
       "role": "李宝幼子，提出设三长编查民户，得到文明太后支持"
     },
     {
@@ -264,6 +311,8 @@
     {
       "id": "li-yuan",
       "order": 8,
+      "groupId": "tangshi",
+      "featured": true,
       "role": "陇西成纪人，唐国公李虎之孙，唐室自承李暠七世孙，太原起兵建唐"
     },
     {
@@ -277,6 +326,12 @@
       "order": 10,
       "groupId": "guzang",
       "role": "进士出身，先后以副使身份出使吐蕃、南诏"
+    }
+  ],
+  "relatedPeople": [
+    {
+      "id": "chai-shao",
+      "role": "姻亲：唐高祖之婿，平阳公主之夫"
     }
   ],
   "relations": [
@@ -304,6 +359,16 @@
       "source": "li-bao-dunhuang",
       "target": "li-chong",
       "type": "kin"
+    },
+    {
+      "source": "li-guang",
+      "target": "li-ling",
+      "type": "kin"
+    },
+    {
+      "source": "chai-shao",
+      "target": "li-yuan",
+      "type": "kin"
     }
   ],
   "events": [
@@ -324,6 +389,23 @@
     "works"
   ],
   "defaultView": "overview",
+  "path": [
+    {
+      "label": "北魏均田令与三长制：李冲如何议置三长",
+      "event": "sanchang-juntian",
+      "view": "events"
+    },
+    {
+      "label": "飞将军与降将：李广祖孙",
+      "person": "li-ling",
+      "view": "relations"
+    },
+    {
+      "label": "自承西凉之后：唐高祖李渊",
+      "person": "li-yuan",
+      "view": "members"
+    }
+  ],
   "sources": [
     {
       "work": "史记",
@@ -348,6 +430,11 @@
     {
       "work": "旧唐书",
       "part": "卷一·高祖本纪；卷一百六十七·李逢吉传",
+      "kind": "classic"
+    },
+    {
+      "work": "旧唐书",
+      "part": "卷五十八·柴绍传",
       "kind": "classic"
     },
     {
@@ -514,6 +601,10 @@
         "shiliuguo"
       ],
       "gender": "male",
+      "activePlaces": [
+        "dunhuang",
+        "jiuquan"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -570,6 +661,9 @@
         "shiliuguo"
       ],
       "gender": "male",
+      "activePlaces": [
+        "jiuquan"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -611,6 +705,10 @@
         "bei"
       ],
       "gender": "male",
+      "activePlaces": [
+        "dunhuang",
+        "datong"
+      ],
       "lane": ""
     },
     {
@@ -637,6 +735,10 @@
         "bei"
       ],
       "gender": "male",
+      "activePlaces": [
+        "luoyang",
+        "datong"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -680,6 +782,9 @@
         "bei"
       ],
       "gender": "male",
+      "activePlaces": [
+        "luoyang"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -697,6 +802,11 @@
             "text": "晋阳",
             "kind": "place",
             "id": "taiyuan"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
           },
           {
             "text": "河阴之变",
@@ -822,6 +932,10 @@
         "tang"
       ],
       "gender": "male",
+      "activePlaces": [
+        "changan",
+        "luoyang"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -867,6 +981,12 @@
         "tang"
       ],
       "gender": "male",
+      "activePlaces": [
+        "changan",
+        "xiangyang",
+        "kaifeng",
+        "luoyang"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -908,7 +1028,89 @@
       ]
     }
   ],
+  "relatedPeopleRecords": [
+    {
+      "id": "chai-shao",
+      "name": "柴绍",
+      "display": "柴绍",
+      "birthAccuracy": "unknown",
+      "death": 638,
+      "deathAccuracy": "exact",
+      "title": "谯国公，与平阳公主分领军营，后平梁师都",
+      "bio": "柴绍字嗣昌，晋州临汾人，祖父柴烈在北周任骠骑大将军，父亲柴慎在隋朝任太子右内率。柴绍少有勇力，以任侠闻于关中，在隋太子身边任千牛备身，娶李渊之女，即后来的平阳公主。李渊在太原将要起兵，夫妻却都在长安。公主让柴绍先走，自己另想办法。柴绍取间道赶赴太原，途中遇到李建成、李元吉。李建成担心父亲已起兵，沿途要过许多隋朝郡县，主张先就近投靠一股兵马。柴绍反问，别人若知道来人是唐公之子，把他捆送官府就能领赏，又怎可托身？三人于是继续赶路，入雀鼠谷才得知起兵的消息。公主则回鄠县散家财募兵。后来李渊渡河，派柴绍带数百骑从华阴沿南山去迎她。公主当时已有自己的部众，她带精兵一万余人在渭北与李世民会合，夫妻二人各置幕府，同围长安。\n\n从晋阳南下时，柴绍统率马军，先到霍邑城下察看形势，断定宋老生不会据城固守。等李渊大军将至，宋老生果然出战。柴绍随后又参与攻取临汾、绛郡，多次先登。隋将桑显和来攻，他没有从正面硬接，而是转到对方背后，会合史大奈的兵马击败桑显和，随诸将进取京城。唐朝建立后，他随秦王讨宋金刚、王世充、窦建德，从左翊卫大将军转右骁卫大将军，进封霍国公。武德六年与吐谷浑交战，敌军占据高处，他让人弹起胡琵琶，两名女子相对而舞；对方停射聚观，柴绍趁机遣骑兵从后进击，解了包围。\n\n贞观二年，柴绍与薛万均进击梁师都，在距朔方数十里处打退突厥援军，随即进围朔方。突厥不敢再救，守军的粮食逐渐耗尽。梁师都被堂弟梁洛仁所杀，梁洛仁以城降唐。柴绍转左卫大将军，出任华州刺史。贞观七年，加镇军大将军，改封谯国公。贞观十二年卧病，太宗亲往探视，不久病卒，赠荆州都督，谥襄。长子柴哲威袭爵。贞观十七年，太宗将柴绍列入凌烟阁二十四功臣，诏文用的是他最后的封爵与身后的谥号：谯襄公。",
+      "tags": [
+        "唐",
+        "凌烟阁功臣"
+      ],
+      "categories": [
+        "general",
+        "founding"
+      ],
+      "primary": "general",
+      "polity": [
+        "tang"
+      ],
+      "gender": "male",
+      "activePlaces": [
+        "taiyuan",
+        "changan"
+      ],
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "李渊",
+          "personId": "li-yuan"
+        },
+        {
+          "text": "李世民",
+          "personId": "li-shimin"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "隋朝",
+            "kind": "era",
+            "id": "sui"
+          },
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          },
+          {
+            "text": "晋阳",
+            "kind": "place",
+            "id": "taiyuan"
+          },
+          {
+            "text": "凌烟阁二十四功臣",
+            "kind": "collection",
+            "id": "lingyange-ershisi-gongchen"
+          }
+        ]
+      },
+      "aliases": [
+        "柴绍",
+        "柴嗣昌",
+        "霍国公",
+        "谯国公"
+      ]
+    }
+  ],
   "resolvedRelations": [
+    {
+      "source": "li-guang",
+      "target": "li-ling",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "祖孙；陵兵败降匈奴，李氏名败"
+      ],
+      "topicIds": [
+        "han"
+      ]
+    },
     {
       "source": "li-gao",
       "target": "li-xin-xiliang",
@@ -943,6 +1145,18 @@
       ],
       "topicIds": [
         "nanbei"
+      ]
+    },
+    {
+      "source": "chai-shao",
+      "target": "li-yuan",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "高祖微时妻之以女，即平阳公主；义旗建，绍自京间道趣太原"
+      ],
+      "topicIds": [
+        "tang"
       ]
     },
     {

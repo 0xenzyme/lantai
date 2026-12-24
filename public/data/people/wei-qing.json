@@ -163,6 +163,18 @@
       "topicIds": [
         "han"
       ]
+    },
+    {
+      "source": "ji-an",
+      "target": "wei-qing",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "黯与大将军卫青亢礼，只揖不拜；卫青愈贤之，数请问朝政（《史记》卷120·汲郑列传：「大將軍聞，愈賢黯，數請問國家朝廷所疑」）"
+      ],
+      "topicIds": [
+        "han"
+      ]
     }
   ],
   "events": [
@@ -203,6 +215,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -239,7 +252,8 @@
           "part": "卷111·卫将军骠骑列传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "mobei-zhizhan",

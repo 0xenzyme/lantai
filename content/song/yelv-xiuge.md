@@ -14,6 +14,10 @@ birthAccuracy: unknown
 death: 998
 deathAccuracy: exact
 deathNote: 本传「十六年，薨。是夕，雨木冰」，统和十六年当公元998年。
+activePlaces:
+  - beijing
+  - waqiaoguan
+  - qigouguan
 title: 高梁河、岐沟关的辽军统帅
 tags:
   - 辽

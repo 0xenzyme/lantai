@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: 620
 deathAccuracy: exact
 deathNote: 旧唐书本传书「以义宁二年起兵，至武德三年而灭」；《资治通鉴·卷188·唐纪四》系李子通渡江攻法兴、蒋元超战死庱亭、法兴赴江溺死于武德三年（620）。生年两唐书本传与通鉴皆无载。
+activePlaces:
+  - suzhou
 title: 江表群雄，称梁延康
 tags:
   - 隋末

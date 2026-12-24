@@ -22,6 +22,10 @@
     "bei"
   ],
   "gender": "male",
+  "activePlaces": [
+    "yecheng",
+    "taiyuan"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -118,6 +122,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -182,5 +187,19 @@
       "text": "高洋",
       "personId": "gao-yang"
     }
-  ]
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "晋阳",
+        "kind": "place",
+        "id": "taiyuan"
+      },
+      {
+        "text": "邺城",
+        "kind": "place",
+        "id": "yecheng"
+      }
+    ]
+  }
 }

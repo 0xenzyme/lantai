@@ -46,6 +46,7 @@ experiences:
       - work: 北齐书
         part: 卷030·崔暹传
         kind: classic
+    personalActivity: true
   - id: cui-xian-tianbao
     label: 天保末右仆射卒
     year: 559

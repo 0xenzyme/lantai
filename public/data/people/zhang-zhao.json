@@ -22,6 +22,11 @@
     "wu"
   ],
   "gender": "male",
+  "birthPlaceId": "xuzhou",
+  "activePlaces": [
+    "suzhou",
+    "nanjing"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -147,6 +152,30 @@
       "directed": false,
       "notes": [
         "为子承索诸葛瑾女，遂为婿"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "cheng-pu",
+      "target": "zhang-zhao",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "孙策卒后，二人共辅孙权（《三国志》卷55·程普传：「與張昭等共輔孫權」）"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "gan-ning",
+      "target": "zhang-zhao",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "甘宁议取黄祖，张昭当席非难，宁反诘其居守而忧乱（《三国志》卷55·甘宁传：「國家以蕭何之任付君，君居守而憂亂，奚以希慕古人乎」）"
       ],
       "topicIds": [
         "sanguo"
@@ -315,6 +344,10 @@
     {
       "text": "周瑜",
       "personId": "zhou-yu"
+    },
+    {
+      "text": "程普",
+      "personId": "cheng-pu"
     },
     {
       "text": "顾雍",

@@ -14,6 +14,8 @@ primary: science
 birthAccuracy: unknown
 death: 527
 deathAccuracy: exact
+activePlaces:
+  - luoyang
 title: 《水经注》作者，死于阴盘驿
 tags:
   - 北朝
@@ -72,6 +74,16 @@ experiences:
       - work: 魏书
         part: 郦道元传
         kind: classic
+  - id: li-daoyuan-anxing-dongjing
+    label: 奉诏按行东荆州，规划置郡县
+    year: 508
+    yearAccuracy: exact
+    note: 北魏东荆州表称桓晖之弟招抚太阳蛮，归附者万余户，请置郡十六、县五十；诏前镇东府长史郦道元案行，规划设置。
+    sources:
+      - work: 资治通鉴
+        part: 卷147·梁纪三
+        kind: classic
+    personalActivity: true
 ---
 
 郦道元字善长，范阳人，青州刺史郦范之子。太和间入仕，历尚书主客郎、治书侍御史，李彪以其执法清勤引之。累迁辅国将军、东荆州刺史，威猛抚州，蛮民诣阙讼其刻峻坐免；久之行河南尹，不久真除，肃宗巡边改镇为州，遣道元持节与都督李崇筹边备，又除安南将军、御史中尉，朝野畏其严猛。

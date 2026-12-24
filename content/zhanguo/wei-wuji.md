@@ -47,13 +47,14 @@ experiences:
         kind: classic
   - id: weiwujix-handan
     label: 窃符夺军救邯郸
-    event: handan-zhizhan
     yearAccuracy: unknown
+    event: handan-zhizhan
     note: 如姬盗兵符，朱亥杀晋鄙，无忌率魏兵解邯郸围；年地继承公共事件。
     sources:
       - work: 史記
         part: 魏公子列傳
         kind: classic
+    personalActivity: true
   - id: weiwujix-zhao
     label: 留赵十年后归魏
     yearAccuracy: unknown

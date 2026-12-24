@@ -12,9 +12,13 @@ primary: chancellor
 birth: 739
 birthAccuracy: disputed
 birthNote: 原典不载生年。新唐书称卒年七十，以元和三年虚岁倒推为739；旧唐书称年七十一，倒推为738。两说并存，暂系739。
+birthPlaceId: changan
 death: 808
 deathAccuracy: exact
 deathNote: 旧唐书本纪于元和元年后之三年九月戊戌条记河中节度使杜黄裳卒。本传称年七十一、谥宣，新唐书称年七十、谥宣献。卒年无异说。
+activePlaces:
+  - lingwu
+  - changan
 title: 宪宗初相，主征刘辟，请以法度整肃藩镇
 tags:
   - 唐

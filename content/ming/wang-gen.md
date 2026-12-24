@@ -12,10 +12,13 @@ categories:
 primary: thinker
 birth: 1483
 birthAccuracy: approx
-birthNote: 本传只记七岁受书，未载公历出生年；1483仅保留原档值作approx，不能视为本传确年。
+birthNote: 本传只记七岁受书，未载公历出生年；1483仅保留原档值作approx，不能视为本传确年。籍里泰州，明属扬州府，今江苏泰州。
+birthPlaceId: yangzhou
 death: 1541
 deathAccuracy: approx
 deathNote: 本传未载卒年；1541仅保留原档值作approx，不能视为本传明记的卒年。
+activePlaces:
+  - beijing
 title: 泰州学派之祖
 tags:
   - 明

@@ -15,6 +15,8 @@ birthAccuracy: approx
 birthNote: 原典不载生年，由治平四年冬即位「時年七歲」与元祐元年殂「時年二十六」两处年岁逆推，同得生于1061年。
 death: 1086
 deathAccuracy: exact
+activePlaces:
+  - xingqing
 title: 西夏惠宗，梁太后摄政
 tags:
   - 西夏

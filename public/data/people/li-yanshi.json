@@ -16,6 +16,9 @@
     "bei"
   ],
   "gender": "male",
+  "activePlaces": [
+    "luoyang"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -95,6 +98,34 @@
           "kind": "classic"
         }
       ]
+    },
+    {
+      "id": "li-yanshi-taibao",
+      "label": "拜太保封濮阳王，抗表固辞",
+      "year": 528,
+      "yearAccuracy": "exact",
+      "note": "孝庄帝即位，以元舅之尊超授侍中、太保，封濮阳郡王；延寔以太保犯祖讳、王爵非庶姓所宜，抗表固辞，徙封濮阳郡公，改授太傅。",
+      "sources": [
+        {
+          "work": "魏书",
+          "part": "卷083下·外戚下",
+          "kind": "classic"
+        },
+        {
+          "work": "资治通鉴",
+          "part": "卷152·梁纪八",
+          "kind": "classic"
+        }
+      ],
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "孝庄帝",
+            "personId": "yuan-ziyou"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -126,6 +157,11 @@
         "text": "晋阳",
         "kind": "place",
         "id": "taiyuan"
+      },
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
       },
       {
         "text": "河阴之变",

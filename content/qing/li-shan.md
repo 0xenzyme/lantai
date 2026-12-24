@@ -10,8 +10,12 @@ categories:
   - painting
 primary: painting
 birthAccuracy: unknown
+birthNote: 籍里兴化，清属扬州府，今属泰州。
+birthPlaceId: yangzhou
 deathAccuracy: unknown
 deathNote: 《清史稿》卷504附传仅一行行实，不载生卒。
+activePlaces:
+  - yangzhou
 title: 兴化人，滕县知县，花鸟学林良
 tags:
   - 清

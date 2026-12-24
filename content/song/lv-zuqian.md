@@ -15,6 +15,8 @@ birthNote: 《宋史》卷434本传只载卒年四十五，未载生年；1137�
 death: 1181
 deathAccuracy: approx
 deathNote: 《宋史》卷434本传仅载「卒，年四十五」；本地《续资治通鉴》卷146未见具体卒年。1181沿用旧稿，非原典直载，保留年份并降精度。
+activePlaces:
+  - hangzhou
 title: 东莱先生，鹅湖之会的主持人
 tags:
   - 宋

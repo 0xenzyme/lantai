@@ -10,8 +10,11 @@ categories:
   - official
 primary: official
 birthAccuracy: unknown
+birthPlaceId: yecheng
 death: 633
 deathAccuracy: exact
+activePlaces:
+  - changan
 title: 贞观名臣，犯颜执法
 tags:
   - 唐

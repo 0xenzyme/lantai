@@ -16,6 +16,8 @@ birth: 1833
 birthAccuracy: exact
 death: 1898
 deathAccuracy: exact
+activePlaces:
+  - beijing
 title: 总理衙门
 tags:
   - 清

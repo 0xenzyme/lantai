@@ -2,6 +2,8 @@
 id: longxi-lishi
 status: published
 name: 陇西李氏
+aliases:
+  - 陇西成纪李氏
 category: era
 listType: curated
 listBasis: 依《史记》《汉书》《晋书》《魏书》及两《唐书》，收录西汉至唐代陇西李氏十人：前溯西汉成纪名将李广、李陵祖孙（《晋书》记西凉李暠自承李广十六世孙），中承西凉李暠父子与北魏敦煌公李宝一门，后接自称李暠七世孙的唐高祖李渊及唐代姑臧大房宰相李揆、李逢吉。
@@ -10,6 +12,16 @@ tags:
   - 世家大族
 featuredOrder: 82
 memberGroups:
+  - id: chengji
+    name: 西汉成纪的李广、李陵
+    basis: 李广本传称陇西成纪人，传末附「广孙陵」。《晋书》凉武昭王李暠传称李暠是李广的十六世孙。
+    sources:
+      - work: 史记
+        part: 卷一百零九·李将军列传
+        kind: classic
+      - work: 晋书
+        part: 卷八十七·凉武昭王传
+        kind: classic
   - id: xiliang
     name: 西凉的父子
     basis: 李暠迁居酒泉，派世子李歆迎击北凉；李歆是次子，兄长早卒，由他继位。
@@ -24,6 +36,16 @@ memberGroups:
       - work: 魏书
         part: 卷三十九·李宝传；卷五十三·李冲传；卷八十三下·李延寔传
         kind: classic
+  - id: tangshi
+    name: 自承李暠七代孙的唐高祖
+    basis: 唐高祖本纪称其先陇西狄道人，凉武昭王李暠七代孙，祖父李虎封陇西郡公、唐国公。
+    sources:
+      - work: 旧唐书
+        part: 卷一·高祖本纪
+        kind: classic
+      - work: 新唐书
+        part: 卷一·高祖本纪
+        kind: classic
   - id: guzang
     name: 唐代姑臧房
     basis: 《新唐书·宰相世系表》把李揆、李逢吉同列于陇西李氏姑臧大房。
@@ -34,9 +56,12 @@ memberGroups:
 members:
   - id: li-guang
     order: 1
+    groupId: chengji
+    featured: true
     role: 陇西成纪人，西汉名将，历任边郡太守与前将军，匈奴畏称「飞将军」
   - id: li-ling
     order: 2
+    groupId: chengji
     role: 李广之孙，率步卒五千深入浚稽山力战匈奴，矢尽降敌而终老塞外
   - id: li-gao
     order: 3
@@ -53,6 +78,7 @@ members:
   - id: li-chong
     order: 6
     groupId: beiwei
+    featured: true
     role: 李宝幼子，提出设三长编查民户，得到文明太后支持
   - id: li-yanshi
     order: 7
@@ -60,6 +86,8 @@ members:
     role: 李冲长子，以孝庄帝之舅受封郡王，上表辞让，改封郡公
   - id: li-yuan
     order: 8
+    groupId: tangshi
+    featured: true
     role: 陇西成纪人，唐国公李虎之孙，唐室自承李暠七世孙，太原起兵建唐
   - id: li-kui
     order: 9
@@ -69,6 +97,9 @@ members:
     order: 10
     groupId: guzang
     role: 进士出身，先后以副使身份出使吐蕃、南诏
+relatedPeople:
+  - id: chai-shao
+    role: 姻亲：唐高祖之婿，平阳公主之夫
 relations:
   - source: li-gao
     target: li-xin-xiliang
@@ -85,6 +116,12 @@ relations:
   - source: li-bao-dunhuang
     target: li-chong
     type: kin
+  - source: li-guang
+    target: li-ling
+    type: kin
+  - source: chai-shao
+    target: li-yuan
+    type: kin
 events:
   - sanchang-juntian
 dynasties:
@@ -100,6 +137,16 @@ views:
   - events
   - works
 defaultView: overview
+path:
+  - label: 北魏均田令与三长制：李冲如何议置三长
+    event: sanchang-juntian
+    view: events
+  - label: 飞将军与降将：李广祖孙
+    person: li-ling
+    view: relations
+  - label: 自承西凉之后：唐高祖李渊
+    person: li-yuan
+    view: members
 sources:
   - work: 史记
     part: 卷一百零九·李将军列传
@@ -115,6 +162,9 @@ sources:
     kind: classic
   - work: 旧唐书
     part: 卷一·高祖本纪；卷一百六十七·李逢吉传
+    kind: classic
+  - work: 旧唐书
+    part: 卷五十八·柴绍传
     kind: classic
   - work: 新唐书
     part: 卷一·高祖本纪；卷七十二上·宰相世系表·陇西李氏；卷一百五十·李揆传

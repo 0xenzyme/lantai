@@ -14,12 +14,15 @@ featuredOrder: 30
 members:
   - id: yang-ye
     order: 1
+    featured: true
     role: 潘美副将，陈家谷失援被俘，绝食而死
   - id: yang-yanzhao
     order: 2
+    featured: true
     role: 杨业之子，本名延朗，曾守遂城
   - id: yang-wenguang
     order: 3
+    featured: true
     role: 杨延昭之子，曾随狄青南征，晚年献取幽燕之策
 relatedPeople:
   - id: pan-mei
@@ -28,6 +31,12 @@ relations:
   - source: pan-mei
     target: yang-ye
     type: peer
+  - source: yang-yanzhao
+    target: yang-ye
+    type: kin
+  - source: yang-wenguang
+    target: yang-yanzhao
+    type: kin
 events:
   - yang-ye-yanmenguan-po-liao
   - yongxi-beifa
@@ -40,6 +49,22 @@ views:
   - relations
   - events
 defaultView: overview
+path:
+  - label: 杨业雁门关破辽
+    event: yang-ye-yanmenguan-po-liao
+    view: events
+  - label: 雍熙北伐：陈家谷失援
+    event: yongxi-beifa
+    view: events
+  - label: 杨延昭：本名延朗，曾守遂城
+    person: yang-yanzhao
+    view: members
+  - label: 杨文广：随狄青南征，献取幽燕之策
+    person: yang-wenguang
+    view: members
+  - label: 潘美与杨业：陈家谷口的援兵
+    person: pan-mei
+    view: relations
 comparisons:
   - topic: 六郎和文广之间，隔着一代人吗？
     kind: history-vs-folklore

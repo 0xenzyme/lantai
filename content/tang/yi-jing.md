@@ -15,6 +15,10 @@ birthNote: 《宋高僧传》卷一载先天二年（713）卒，春秋七十九
 death: 713
 deathAccuracy: exact
 deathNote: 《宋高僧传》卷一义净本传明记先天二年卒。
+activePlaces:
+  - luoyang
+  - changan
+  - guangzhou
 title: 记述西行求法僧人的唐代沙门
 tags:
   - 佛教
@@ -75,6 +79,7 @@ experiences:
       - work: 宋高僧传
         part: 卷一·唐京兆大荐福寺义净传
         kind: classic
+    personalActivity: true
   - id: write-qiufa-biographies
     label: 撰集西域求法僧传
     yearAccuracy: unknown

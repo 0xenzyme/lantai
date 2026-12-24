@@ -99,6 +99,7 @@ experiences:
       - work: 元史
         part: 世祖本纪
         kind: classic
+    personalActivity: true
   - id: qinzheng-naiyan
     label: 自将征乃颜
     yearAccuracy: unknown

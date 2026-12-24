@@ -12,6 +12,9 @@ primary: chancellor
 birthAccuracy: unknown
 death: 710
 deathAccuracy: exact
+activePlaces:
+  - luoyang
+  - changan
 title: 中宗宰相，党韦后
 sources:
   - work: 新唐书
@@ -33,6 +36,7 @@ experiences:
       - work: 旧唐书
         part: 卷92·列传第四十二
         kind: classic
+    personalActivity: true
   - id: jinglong-wei-juyuan-si
     label: 韦氏之难遇害
     year: 710

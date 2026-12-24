@@ -14,6 +14,8 @@ birthNote: 前340年沿用旧录约值；《史记·屈原贾生列传》未载�
 death: -278
 deathAccuracy: approx
 deathNote: 《史记·屈原贾生列传》记自沉汨罗，未载卒年；本轴沿用前278年的传统系年。《楚世家》只记这一年白起拔郢，未记屈原同年自沉。
+activePlaces:
+  - jiangling
 title: 楚怀王左徒，作《离骚》《怀沙》
 tags:
   - 楚国

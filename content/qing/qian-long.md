@@ -60,6 +60,7 @@ experiences:
       - work: 清史稿
         part: 卷10·高宗本纪
         kind: classic
+    personalActivity: true
   - id: daxiaojinchuan-zhizhi
     label: 两金川之役遣将经略
     yearAccuracy: unknown

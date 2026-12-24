@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: 303
 deathAccuracy: approx
 deathNote: 本传作成都王颖攻长沙王乂、以讨玄之为名，玄之忧惧而卒（raw/晋/晉書/卷093.md:30）；此系事件之年（太安二年，303），非寿数。
+activePlaces:
+  - luoyang
 title: 西晋外戚，兴晋侯
 sources:
   - work: 晋书
@@ -35,6 +37,7 @@ experiences:
       - work: 晋书
         part: 卷004·惠帝纪·永康元年
         kind: classic
+    personalActivity: true
   - id: taian-two-biaozhu
     label: 太安二年八月为二王起兵名义所指
     year: 303

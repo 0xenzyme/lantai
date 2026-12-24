@@ -12,6 +12,9 @@ categories:
 primary: daoism
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - guangzhou
+  - nanjing
 title: 句漏令，抱朴子，炼丹与医药
 tags:
   - 东晋

@@ -10,12 +10,14 @@ featuredOrder: 52
 members:
   - id: li-bian
     order: 1
+    featured: true
     role: 受吴主禅让，初以齐为国号，复姓李后改国号为唐
   - id: li-jing-916
     order: 2
     role: 李昪长子，割江北之地与后周，以长江为界，去帝号称国主
   - id: li-yu-937
     order: 3
+    featured: true
     role: 李璟之子，在金陵继位，宋军破城后出降
 relations:
   - source: li-bian
@@ -39,8 +41,29 @@ views:
   - timeline
   - relations
   - events
-  - works
 defaultView: overview
+path:
+  - label: 南唐代吴：李昪把国号从齐改为唐
+    event: libian-dai-wu
+    view: events
+  - label: 南唐灭闽
+    event: nantang-mie-min
+    view: events
+  - label: 南唐灭楚
+    event: nantang-mie-chu
+    view: events
+  - label: 周世宗三征南唐：割江北，去帝号
+    event: shizong-zheng-nantang
+    view: events
+  - label: 李煜：改称江南国主，国印随之更换
+    person: li-yu-937
+    view: members
+  - label: 灭南唐：宋军破金陵
+    event: mie-nantang
+    view: events
+  - label: 祖孙三代的君位传承
+    person: li-jing-916
+    view: relations
 sources:
   - work: 新五代史
     part: 卷六十二《南唐世家第二》

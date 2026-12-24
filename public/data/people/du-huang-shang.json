@@ -24,6 +24,11 @@
     "tang"
   ],
   "gender": "male",
+  "birthPlaceId": "changan",
+  "activePlaces": [
+    "lingwu",
+    "changan"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -140,7 +145,8 @@
     }
   ],
   "collections": [
-    "jingzhao-dushi"
+    "jingzhao-dushi",
+    "jingzhao-weishi"
   ],
   "aliases": [
     "杜遵素"
@@ -326,6 +332,11 @@
     {
       "collectionId": "jingzhao-dushi",
       "kind": "member"
+    },
+    {
+      "collectionId": "jingzhao-weishi",
+      "kind": "related",
+      "role": "姻亲：韦执谊的岳父"
     }
   ],
   "bioLinks": [

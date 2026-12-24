@@ -15,6 +15,8 @@ birthNote: 本传不载生年，止书谢政后「居十年卒，年七十三」
 death: 1486
 deathAccuracy: approx
 deathNote: 本传不直书卒年，止书谢政后「居十年卒」。致仕据宪宗本纪系于成化十三年（1477）六月丁巳；按「居十年」计年可能为约1486或1487，故以1486作approx轴锚并注明范围，不视为原典明载。
+activePlaces:
+  - beijing
 title: 三元及第的阁臣
 tags:
   - 明

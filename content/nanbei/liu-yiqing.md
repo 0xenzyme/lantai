@@ -17,6 +17,11 @@ birthNote: 《宋书·临川义庆传》未书生年，载元嘉二十一年（4
 death: 444
 deathAccuracy: exact
 deathNote: 《宋书·临川义庆传》载「二十一年，薨於京邑，時年四十二」，即元嘉二十一年（444），追赠侍中、司空，谥康王。
+activePlaces:
+  - jiangling
+  - nanjing
+  - jiujiang
+  - yangzhou
 title: 袭封临川王，招集文学之士撰《世说新语》三十卷
 tags:
   - 南北朝
@@ -61,6 +66,7 @@ experiences:
       - work: 南史
         part: 卷13·义庆
         kind: classic
+    personalActivity: true
   - id: liu-yiqing-jingzhou
     label: 镇荆州八年
     yearAccuracy: unknown

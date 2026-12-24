@@ -220,25 +220,25 @@ test('M5 Chrome 真实儒家传承、来源往返、键盘和响应式', { timeo
     assert.equal(await page.locator('.lt-collection-path > li').count(), 3);
     assert.match(await page.locator('#collection-sources').locator('..').innerText(), /史记|宋史/);
     await page.locator('.lt-path-view').first().click();
-    await ready(page, '.lt-relation-list');
+    await ready(page, '.lt-relation-graph-container');
     assert.equal(await page.evaluate(() => document.activeElement?.id), 'collection-view');
     assert.match(page.url(), /tab=relations&member=kong-zi/);
-    assert.equal(await page.locator('.lt-collection-relation-list > li').count(), 2);
     assert.equal(await page.locator('.lt-relation-node').count(), 30);
-    assert.equal(await page.locator('.lt-relation-edge line[marker-end]').count(), 2);
+    assert.ok((await page.locator('.lt-relation-edge').count()) >= 29);
+    await page.locator('[data-collection-view-mode="list"]').click();
+    await ready(page, '.lt-relation-list');
+    assert.equal(await page.locator('.lt-relation-graph-container').isHidden(), true);
+    assert.match(page.url(), /relation=list/);
     // 关系行左端的两个人名连着读，列表里不再复述一遍「甲 → 乙」。
     const endpoints = await page.locator('.lt-relation-endpoints').allTextContents();
     assert.ok(endpoints.includes('孔子→颜回'));
     assert.ok(endpoints.includes('孔子→曾子'));
     assert.ok(!endpoints.some((text) => /孟子→朱熹|朱熹→孟子/.test(text)));
-    await page.locator('[data-collection-view-mode="list"]').click();
-    assert.equal(await page.locator('.lt-relation-graph-container').isHidden(), true);
-    assert.match(page.url(), /relation=list/);
     await page.locator('[data-collection-member-filter="yan-hui"]').click();
     await ready(page, '.lt-collection-relation-list');
     assert.match(page.url(), /member=yan-hui&relation=list/);
     assert.equal(await page.locator('.lt-relation-graph-container').isHidden(), true);
-    assert.equal(await page.locator('.lt-collection-relation-list > li').count(), 1);
+    assert.ok((await page.locator('.lt-collection-relation-list > li').count()) >= 1);
     await page.reload();
     await ready(page, '.lt-relation-list');
     assert.equal(await page.locator('.lt-relation-graph-container').isHidden(), true);
@@ -277,7 +277,7 @@ test('M5 Chrome 真实儒家传承、来源往返、键盘和响应式', { timeo
 
     await page.locator('[data-collection-tab="timeline"]').focus();
     await page.keyboard.press('ArrowRight');
-    await ready(page, '.lt-relation-list');
+    await ready(page, '.lt-relation-graph-container');
     assert.match(page.url(), /tab=relations/);
     assert.equal(await page.locator('[role="tab"][aria-selected="true"]').innerText(), '人物关系');
     assert.equal(await page.evaluate(() => document.activeElement?.textContent), '人物关系');
@@ -339,9 +339,8 @@ test('M5 Chrome 真实儒家传承、来源往返、键盘和响应式', { timeo
     await page.goto(`${origin}${real}#%E0%A4%A`);
     await ready(page, '.lt-collection-page');
     assert.equal(await page.evaluate(() => document.activeElement?.tagName), 'H1');
-    await page.goto(`${origin}${real}?tab=relations&member=meng-zi`);
+    await page.goto(`${origin}${real}?tab=relations&member=dong-zhongshu&relation=list`);
     await ready(page, '.lt-empty-results');
-    await page.locator('[data-collection-view-mode="list"]').click();
     await page.locator('[data-collection-member-filter=""]').last().click();
     await ready(page, '.lt-collection-relation-list');
     assert.equal(await page.evaluate(() => document.activeElement?.tagName), 'H1');

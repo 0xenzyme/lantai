@@ -17,6 +17,9 @@ birthNote: 《辽史》后妃传与景宗、圣宗两纪不载生年，亦无享
 death: 1009
 deathAccuracy: exact
 deathNote: 本传「二十七年崩」；《辽史·圣宗纪》统和二十七年十二月辛卯皇太后崩于行宫，壬辰遣使报哀于宋、夏、高丽；统和二十七年当公元 1009 年。
+activePlaces:
+  - shangjing-liao
+  - chanzhou
 title: 承天太后，澶渊之役的辽方主帅
 tags:
   - 辽
@@ -58,6 +61,7 @@ experiences:
       - work: 辽史
         part: 圣宗本纪
         kind: classic
+    personalActivity: true
   - id: qigouguan-queshi
     label: 统和四年却宋三路北伐
     year: 986
@@ -68,6 +72,7 @@ experiences:
       - work: 辽史
         part: 圣宗本纪
         kind: classic
+    personalActivity: true
   - id: chanyuan-zhimeng
     label: 澶渊之盟
     yearAccuracy: unknown

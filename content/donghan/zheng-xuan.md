@@ -16,6 +16,8 @@ birthNote: 原典未载生年。本传载其卒年七十四，卒于建安五年
 death: 200
 deathAccuracy: exact
 deathNote: 本传载建安五年（200）其年六月卒于元城，年七十四。
+activePlaces:
+  - xuzhou
 title: 经学集大成者，遍注群经
 tags:
   - 东汉
@@ -199,6 +201,7 @@ experiences:
       - work: 后汉书
         part: 郑玄列传
         kind: classic
+    personalActivity: true
   - id: jianan-yuan-gaomi
     label: 建安元年自徐州还高密
     year: 196
@@ -209,6 +212,7 @@ experiences:
       - work: 后汉书
         part: 郑玄列传
         kind: classic
+    personalActivity: true
   - id: guandu-bi-zheng-zu-yu-yuancheng
     label: 官渡逼征，卒于元城
     year: 200
@@ -219,6 +223,7 @@ experiences:
       - work: 后汉书
         part: 郑玄列传
         kind: classic
+    personalActivity: true
 ---
 
 郑玄字康成，北海高密人，八世祖郑崇在哀帝时官尚书仆射。他年轻时为乡啬夫，不乐为吏，父数怒不能禁。北海相杜密行春到高密，知其异器，召署郡职，遣他就学。遂入太学受业，师事京兆第五元先，通《京氏易》《公羊春秋》《三统历》《九章算术》；又从东郡张恭祖受《周官》《礼记》《左氏春秋》《韩诗》《古文尚书》。乃西入关，因涿郡卢植，事扶风马融。

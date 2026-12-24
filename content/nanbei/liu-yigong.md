@@ -13,6 +13,11 @@ birthAccuracy: unknown
 death: 465
 deathAccuracy: exact
 deathNote: 「帝誅義恭、元景等」（宋书·沈庆之传）；前废帝「斷析義恭支體」（宋书·江夏文献王义恭传），系永光元年。
+activePlaces:
+  - jiangling
+  - nanjing
+  - zhenjiang
+  - yangzhou
 title: 江夏王，宋文惠之长，元嘉老臣，遇害支解
 tags:
   - 南北朝
@@ -44,6 +49,7 @@ experiences:
       - work: 宋书
         part: 卷061·江夏文献王义恭传
         kind: classic
+    personalActivity: true
 ---
 
 刘义恭为武帝之子，幼而明颖，高祖特所钟爱。元嘉初封江夏王，历南徐、南兖、荆州诸镇，入为司徒、录尚书事，领太子太傅。义康出藩后总录朝务，奉行文书，太祖安之；彭城监军虽议追虏未果，丛柱二十四株被伐，士人多叹息。元凶之变时单骑南奔劝世祖即位，十二子皆被害。

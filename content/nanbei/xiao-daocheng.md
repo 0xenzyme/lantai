@@ -14,6 +14,8 @@ birth: 427
 birthAccuracy: exact
 death: 482
 deathAccuracy: exact
+activePlaces:
+  - nanjing
 title: 代宋建齐，尚节俭而国祚短
 tags:
   - 南朝
@@ -46,6 +48,7 @@ experiences:
       - work: 南齐书
         part: 高帝纪
         kind: classic
+    personalActivity: true
   - id: ta-shen-youzhi
     label: 讨平沈攸之
     year: 478
@@ -55,6 +58,7 @@ experiences:
       - work: 南齐书
         part: 高帝纪
         kind: classic
+    personalActivity: true
 ---
 
 东海兰陵人，萧何二十四世孙，父承之以军功见重于宋。太祖以元嘉四年丁卯岁生，姿表英异，龙颙钟声，鳞文遍体。儒士雷次宗立学于鸡笼山，太祖年十三受业，治礼及左氏春秋。后以军功累迁：征沔北蛮、伐索虏，至盱眙与虏遇战败绩，事宁还京师；又领偏军征仇池，拔談堤城，闻文帝崩乃烧城还南郑，袭爵晋兴县五等男。明帝时平东诸贼，一日破贼十二垒，迁骁骑将军、封西阳县侯。泰始三年镇淮阴，遣军主高道庆以数百张弩浮舰淮中遥射城外虏，虏骑相引避之，遂解角城之围；又讨索儿于石梁、葛冢，贼马自相践踏而死，索儿走向钟离。明帝常嫌太祖非人臣相，遣吴喜北使，令留军破釜，自持银壶酒封赐太祖；太祖戎衣出门迎，即酌饮之，帝意乃悦。

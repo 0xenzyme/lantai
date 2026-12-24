@@ -12,8 +12,12 @@ categories:
 primary: astronomy
 birth: 683
 birthAccuracy: exact
+birthPlaceId: weizhou
 death: 727
 deathAccuracy: exact
+activePlaces:
+  - changan
+  - jiangling
 title: 僧一行，大衍历与子午线实测
 tags:
   - 唐
@@ -36,6 +40,7 @@ experiences:
       - work: 旧唐书
         part: 卷191·方伎
         kind: classic
+    personalActivity: true
   - id: kaiyuan-cehou
     label: 河南河北测影
     year: 724
@@ -46,6 +51,7 @@ experiences:
       - work: 旧唐书
         part: 卷35·历志
         kind: classic
+    personalActivity: true
 ---
 
 张遂，字一行，魏州昌乐人，郯国公张公谨之孙，父擅为武功令。少聪敏，博览经史，尤精历象阴阳五行；诣道士尹崇借扬雄《太玄》，数日即撰《大衍玄图》，崇惊其邃悟，称宛若颜子，一行由是大知名。武三思慕其学行请结交，一行逃匿不赴，后出家为僧，隐于嵩山，师事普寂。睿宗敕东都韦安石礼征，固辞以疾；又步行至荆州当阳山，依悟真习梵律，踪迹难测。

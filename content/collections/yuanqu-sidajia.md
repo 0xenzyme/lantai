@@ -38,6 +38,15 @@ relations:
   - source: zhong-sicheng
     target: zheng-guangzu
     type: contact
+  - source: bai-pu
+    target: guan-hanqing
+    type: peer
+  - source: guan-hanqing
+    target: ma-zhiyuan
+    type: peer
+  - source: bai-pu
+    target: ma-zhiyuan
+    type: peer
 events:
   - yuanqu-zaju
 dynasties:

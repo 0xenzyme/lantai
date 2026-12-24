@@ -16,6 +16,12 @@ birthAccuracy: approx
 birthNote: 隋书卷48本传、北史卷41、资治通鉴卷180均不载寿数与生年（北史卷41杨素传作「其年病薨，諡曰景武」，亦无寿数）；生年544为前稿旧值，来历于原典无考，或系前稿所记「卒年六十三」逆推（606-63+1=544），「卒年六十三」于上列三书均无载，未采信为据，仅承旧值作 approx。卒于大业二年（606）有本传「其年，卒官」及通鉴卷180「乙亥，素薨」为据。
 death: 606
 deathAccuracy: exact
+activePlaces:
+  - changan
+  - renshou-gong
+  - lingwu
+  - taiyuan
+  - fuzhou
 title: 隋朝名将权相，平陈水师统帅，助立炀帝而见忌
 tags:
   - 隋
@@ -90,6 +96,7 @@ experiences:
       - work: 隋书
         part: 卷48·列传第十三 杨素
         kind: classic
+    personalActivity: true
   - id: renshou-gongbian
     label: 仁寿宫侍疾矫诏
     yearAccuracy: unknown

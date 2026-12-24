@@ -12,6 +12,9 @@ primary: royal-kin
 birthAccuracy: unknown
 death: 272
 deathAccuracy: exact
+activePlaces:
+  - shouchun
+  - luoyang
 title: 大魏纯臣，晋室太宰
 sources:
   - work: 晋书

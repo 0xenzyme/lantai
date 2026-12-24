@@ -15,6 +15,8 @@ birthNote: 《宋史·夏国传下》不书生年：绍兴九年（1139）六月
 death: 1193
 deathAccuracy: exact
 deathNote: 《宋史·夏国传下》：「绍熙四年九月二十日，仁孝殂，年七十。」绍熙四年即公元1193年。
+activePlaces:
+  - xingqing
 title: 夏仁宗，尊孔子为文宣帝，兴学设科
 tags:
   - 西夏

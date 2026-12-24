@@ -13,6 +13,8 @@ birthAccuracy: approx
 birthNote: 泰始十年崩，年三十七，上推生年。
 death: 274
 deathAccuracy: exact
+activePlaces:
+  - luoyang
 title: 晋武帝皇后，惠帝之母
 tags:
   - 晋

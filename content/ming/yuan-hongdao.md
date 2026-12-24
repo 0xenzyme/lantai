@@ -10,7 +10,11 @@ categories:
   - literature
 primary: literature
 birthAccuracy: unknown
+birthPlaceId: jiangling
 deathAccuracy: unknown
+activePlaces:
+  - suzhou
+  - beijing
 title: 公安派首领，倡性灵之说
 sources:
   - work: 瓶花齋集

@@ -132,6 +132,11 @@
   "events": [
     {
       "id": "wenxuan",
+      "activityDate": {
+        "year": 526,
+        "yearAccuracy": "approx",
+        "yearNote": "编成无确切纪年，通说在普通年间至中大通三年（531 萧统卒）之间，取约 526。"
+      },
       "roles": [
         "person"
       ]
@@ -177,8 +182,8 @@
     {
       "id": "xiao-tong-wenxuan",
       "label": "编《文选》",
-      "event": "wenxuan",
       "yearAccuracy": "unknown",
+      "event": "wenxuan",
       "note": "引纳刘孝绰、刘勰等学士商榷篇籍，在东宫成书。",
       "sources": [
         {
@@ -187,6 +192,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {

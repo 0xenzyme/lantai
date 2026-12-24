@@ -13,6 +13,9 @@ birthAccuracy: unknown
 death: 478
 deathAccuracy: exact
 deathNote: 「昇明二年正月十九日夜，劉攘兵燒營入降郢城……為封人所斬送」（宋书·沈攸之传）。
+activePlaces:
+  - jiangxia
+  - jiangling
 title: 郢州举兵讨萧道成，兵败走死华容界
 tags:
   - 南北朝

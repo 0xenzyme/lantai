@@ -15,6 +15,9 @@ birthAccuracy: approx
 birthNote: 光绪七年崩，年四十五，上推生年。
 death: 1881
 deathAccuracy: exact
+activePlaces:
+  - beijing
+  - rehe
 title: 母后皇太后，与慈禧并垂帘
 tags:
   - 清

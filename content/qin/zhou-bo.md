@@ -47,6 +47,7 @@ experiences:
       - work: 史记
         part: 卷057·绛侯周勃世家
         kind: classic
+    personalActivity: true
   - id: feng-jianghou
     label: 从定天下，剖符封绛侯
     year: -201
@@ -57,6 +58,7 @@ experiences:
       - work: 史记
         part: 卷057·绛侯周勃世家
         kind: classic
+    personalActivity: true
   - id: gaixia-zhizhan
     label: 从高祖会垓下，破项籍
     yearAccuracy: unknown

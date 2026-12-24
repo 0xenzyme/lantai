@@ -16,6 +16,9 @@ birthAccuracy: approx
 birthNote: 建初十三年（417）薨，年六十七，虚岁上推生年。
 death: 417
 deathAccuracy: exact
+activePlaces:
+  - dunhuang
+  - jiuquan
 title: 西凉之主，凉公而好学
 tags:
   - 十六国

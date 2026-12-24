@@ -61,13 +61,14 @@ experiences:
         kind: classic
   - id: huangxie-handan
     label: 率楚兵救邯郸
-    event: handan-zhizhan
     yearAccuracy: unknown
+    event: handan-zhizhan
     note: 春申君相楚五年，邯郸告急，楚遣其将兵往救；年地继承公共事件。
     sources:
       - work: 史記
         part: 春申君列傳
         kind: classic
+    personalActivity: true
   - id: huangxie-death
     label: 考烈王卒后棘门遇刺
     year: -238

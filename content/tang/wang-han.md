@@ -10,8 +10,12 @@ categories:
   - poetry
 primary: poetry
 birthAccuracy: unknown
+birthPlaceId: taiyuan
 deathAccuracy: unknown
 deathNote: 《新唐书》本传只记“坐贬道州司马，卒”，不系年。
+activePlaces:
+  - changan
+  - luoyang
 title: 并州晋阳人，驾部员外郎，豪健恃才
 tags:
   - 唐

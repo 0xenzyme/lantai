@@ -13,6 +13,9 @@ birth: 559
 birthAccuracy: exact
 death: 580
 deathAccuracy: exact
+activePlaces:
+  - changan
+  - luoyang
 title: 北周宣帝，大象二年崩
 tags:
   - 南北朝
@@ -35,6 +38,7 @@ experiences:
       - work: 周书
         part: 宣帝纪
         kind: classic
+    personalActivity: true
   - id: yuwen-yun-chanwei
     label: 禅位太子
     year: 579
@@ -45,6 +49,7 @@ experiences:
       - work: 周书
         part: 宣帝纪
         kind: classic
+    personalActivity: true
   - id: yuwen-yun-beng
     label: 天德殿崩
     year: 580

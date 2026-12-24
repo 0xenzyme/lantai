@@ -32,7 +32,56 @@
       "lane": "literati"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "source": "wu-zetian",
+      "target": "liu-zhiji",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "武后诏陈时政得失，刘知几上书讥官爵僭滥，后嘉其直而不能用（新唐书卷132·刘子玄传：「后嘉其直，不能用也」）"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    },
+    {
+      "source": "li-long-ji",
+      "target": "liu-zhiji",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "玄宗为太子时知几避讳改名子玄；后玄宗读《史通》善之，追赠之（《旧唐书》卷102·刘子玄传：「時玄宗在東宮，知幾以名音類上名，乃改子玄」）"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    },
+    {
+      "source": "liu-zhiji",
+      "target": "xiao-zhi-zhong",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "萧至忠责其著述无课，刘知几奏记陈五不可求罢史任，至忠惜其才不许（《旧唐书》卷102·刘子玄传：「蕭至忠又嘗責知幾著述無課，知幾於是求罷史任，奏記於至忠曰」）"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    },
+    {
+      "source": "liu-zhiji",
+      "target": "zhang-shuo",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "二人同修《三教珠英》（《旧唐书》卷102·徐坚传：「定王府倉曹劉知幾、右補闕張說同修《三教珠英》」）"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    }
+  ],
   "events": [],
   "collections": [
     "lidai-shijia"
@@ -78,7 +127,15 @@
           "part": "卷132·劉子玄傳",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "萧至忠",
+            "personId": "xiao-zhi-zhong"
+          }
+        ]
+      }
     },
     {
       "id": "liuzhiji-shitong",
@@ -153,6 +210,16 @@
       "work": "資治通鑑",
       "part": "卷212",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "唐玄宗",
+      "personId": "li-long-ji"
+    },
+    {
+      "text": "萧至忠",
+      "personId": "xiao-zhi-zhong"
     }
   ]
 }

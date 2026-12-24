@@ -44,9 +44,24 @@ views:
   - timeline
   - relations
   - events
-  - works
   - route
 defaultView: overview
+path:
+  - label: 法显：师子国登舟，牢山登陆
+    person: fa-xian
+    view: route
+  - label: 义净：自番禺泛海西行，携梵本归洛阳
+    person: yi-jing
+    view: members
+  - label: 鉴真东渡：买舟携经，离岸遇风涛
+    event: jianzhen-dongdu
+    view: events
+  - label: 郑和下西洋：从刘家河到五虎门，再到占城
+    event: zhenghe-xiayang
+    view: events
+  - label: 明成祖命郑和通使西洋
+    person: zhu-di
+    view: relations
 route:
   - order: 1
     placeName: 师子国

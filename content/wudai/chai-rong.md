@@ -43,6 +43,7 @@ experiences:
       - work: 新五代史
         part: 卷12·周本纪·世宗
         kind: classic
+    personalActivity: true
   - id: gao-ping
     label: 高平亲征，败北汉军
     event: gaoping-zhizhan

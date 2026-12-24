@@ -110,6 +110,7 @@ experiences:
       - work: 资治通鉴
         part: 卷七十二
         kind: classic
+    personalActivity: true
   - id: wei-mie-shu-zhizhan
     label: 魏灭蜀之战
     yearAccuracy: unknown
@@ -143,6 +144,7 @@ experiences:
       - work: 资治通鉴
         part: 卷七十九
         kind: classic
+    personalActivity: true
 ---
 
 刘禅字公嗣，先主子也。甘皇后随先主于荆州，产后主。曹公军至，追及先主于当阳长坂，先主于时困逼，弃后及后主，赵云身抱弱子，即后主，保护甘夫人得免。建安二十四年，先主为汉中王，立为王太子。章武元年五月辛巳，册以禅为皇太子，使使持节丞相亮授印绶。本传不记生年，只云初即帝位，年十七。裴松之案二主妃子传「后主生于荆州」，与「初即帝位，年十七」相核，则建安十二年生；诸葛与杜微书曰「朝廷今年十八」，与禅传相应。鱼豢《魏略》称禅幼时与备相失、为人买养，松之断为妄说。

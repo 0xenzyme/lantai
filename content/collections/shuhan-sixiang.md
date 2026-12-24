@@ -16,6 +16,7 @@ members:
   - id: zhuge-liang
     order: 1
     role: 刘备所拜丞相，在永安受托辅佐后主，后率军北伐
+    featured: true
   - id: jiang-wan
     order: 2
     role: 留府供给兵粮，诸葛亮卒后任尚书令，后进大司马
@@ -48,6 +49,36 @@ relations:
     type: ruler-subject
   - source: fei-yi
     target: dong-yun
+    type: peer
+  - source: liu-bei
+    target: liu-shan
+    type: kin
+  - source: zhuge-liang
+    target: jiang-wan
+    type: ruler-subject
+  - source: zhuge-liang
+    target: fei-yi
+    type: ruler-subject
+  - source: zhuge-liang
+    target: liu-shan
+    type: ruler-subject
+  - source: liu-bei
+    target: jiang-wan
+    type: ruler-subject
+  - source: liu-bei
+    target: fei-yi
+    type: ruler-subject
+  - source: liu-bei
+    target: dong-yun
+    type: ruler-subject
+  - source: fei-yi
+    target: jiang-wan
+    type: peer
+  - source: dong-yun
+    target: zhuge-liang
+    type: peer
+  - source: dong-yun
+    target: jiang-wan
     type: peer
 events:
   - baidi-tuogu

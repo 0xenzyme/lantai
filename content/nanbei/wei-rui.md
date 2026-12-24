@@ -12,9 +12,15 @@ primary: general
 birth: 442
 birthAccuracy: approx
 birthNote: 普通元年卒，年七十九，上推生年。
+birthPlaceId: changan
 death: 520
 deathAccuracy: exact
 deathNote: 「普通元年夏……八月，卒于家，時年七十九」（梁书·韦叡传）。
+activePlaces:
+  - xiaoyaojin
+  - zhongli
+  - jiangxia
+  - nanjing
 title: 钟离之战的儒将统帅，执白角如意乘小舸督战
 tags:
   - 南北朝
@@ -37,6 +43,7 @@ experiences:
       - work: 梁书
         part: 韦叡传
         kind: classic
+    personalActivity: true
   - id: zhongli-zhizhan
     label: 钟离之战
     yearAccuracy: unknown

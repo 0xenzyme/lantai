@@ -16,6 +16,10 @@ birthNote: 隋書·卷57 本傳作「縊而殺之，妻子徙且末…時年七�
 death: 609
 deathAccuracy: exact
 deathNote: 隋書本傳紀「時年七十」，縊殺與徙且末事同；通鑑卷181繫於大業五年（609）。
+activePlaces:
+  - changan
+  - xiangyang
+  - guangzhou
 title: 内史侍郎、司隶大夫，隋代诗文名手
 tags:
   - 隋

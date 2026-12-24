@@ -12,8 +12,14 @@ primary: chancellor
 birth: 746
 birthAccuracy: approx
 birthNote: 旧传未直载生年，据元和十五年卒年七十五逆推。
+birthPlaceId: xingyang
 death: 820
 deathAccuracy: exact
+activePlaces:
+  - changan
+  - luoyang
+  - hanzhong
+  - fengxiang
 title: 元和十五年卒，年七十五
 tags:
   - 唐
@@ -34,6 +40,7 @@ experiences:
       - work: 旧唐书
         part: 卷158·列传第一百八 郑余庆
         kind: classic
+    personalActivity: true
   - id: yuanhe-13-puye
     label: 元和十三年拜仆射
     year: 818
@@ -43,6 +50,7 @@ experiences:
       - work: 旧唐书
         part: 卷158·列传第一百八 郑余庆
         kind: classic
+    personalActivity: true
   - id: yuanhe-15-zu
     label: 元和十五年卒
     year: 820

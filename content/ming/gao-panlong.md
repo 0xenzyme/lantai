@@ -15,6 +15,8 @@ birthAccuracy: approx
 birthNote: 本传卷243记攀龙卒时年六十五，卷22系其被逮、赴水于天启六年（1626）；按虚岁逆推约生于1562，原典未明载生年，故标approx。
 death: 1626
 deathAccuracy: exact
+activePlaces:
+  - beijing
 title: 东林之魁
 tags:
   - 明

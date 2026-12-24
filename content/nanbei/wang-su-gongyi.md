@@ -27,11 +27,12 @@ experiences:
     year: 494
     yearAccuracy: exact
     yearNote: 父奂为齐所杀，肃来奔魏。
+    note: 父奂为齐所杀，肃来奔魏。
     sources:
       - work: 魏书
         part: 卷063·王肃
         kind: classic
-    note: 父奂为齐所杀，肃来奔魏。
+    personalActivity: true
   - id: wang-su-gongyi-shouyang
     label: 寿春破的立功
     yearAccuracy: unknown

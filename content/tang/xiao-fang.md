@@ -12,6 +12,9 @@ primary: chancellor
 birthAccuracy: unknown
 death: 875
 deathAccuracy: exact
+activePlaces:
+  - changan
+  - guangzhou
 title: 僖宗宰相，封还制书
 sources:
   - work: 新唐书
@@ -31,6 +34,7 @@ experiences:
       - work: 资治通鉴
         part: 卷249
         kind: classic
+    personalActivity: true
   - id: xianfeng-xiao-fang-si
     label: 乾符二年薨
     year: 875

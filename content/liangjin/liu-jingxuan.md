@@ -12,6 +12,10 @@ primary: general
 birthAccuracy: unknown
 death: 415
 deathAccuracy: exact
+activePlaces:
+  - jiujiang
+  - baidicheng
+  - nanjing
 title: 牢之之子，北府宿将
 sources:
   - work: 晋书

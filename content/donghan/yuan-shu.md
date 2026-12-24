@@ -11,9 +11,14 @@ categories:
   - monarch
 primary: warlord
 birthAccuracy: unknown
+birthPlaceId: caizhou
 death: 199
 deathAccuracy: exact
 deathNote: 本传系建安四年六月（199），复走还寿春，至江亭，愤慨结病，呕血死；三国志本传作「发病道死」。
+activePlaces:
+  - luoyang
+  - shouchun
+  - wancheng
 title: 后将军，僭号仲氏，呕血而死
 tags:
   - 三国
@@ -44,6 +49,7 @@ experiences:
       - work: 后汉书
         part: 袁术传
         kind: classic
+    personalActivity: true
   - id: kuangting-bai-ben-jiuliu
     label: 败于匡亭，奔九江自领扬州
     year: 193
@@ -54,6 +60,7 @@ experiences:
       - work: 后汉书
         part: 袁术传
         kind: classic
+    personalActivity: true
   - id: xingping-yijian
     label: 大会群下议僭号
     year: 195
@@ -63,6 +70,7 @@ experiences:
       - work: 后汉书
         part: 袁术传
         kind: classic
+    personalActivity: true
   - id: yuanshu-chengdi
     label: 僭号称帝建仲家
     yearAccuracy: unknown
@@ -85,6 +93,7 @@ experiences:
       - work: 后汉书
         part: 袁术传
         kind: classic
+    personalActivity: true
 ---
 
 袁术字公路，汝南汝阳人，司空袁逢之子，袁绍从弟。少以侠气闻，数与诸公子飞鹰走狗，后颇折节；举孝廉，累迁至河南尹，后为折冲校尉、虎贲中郎将。董卓将欲废立，以术为后将军，术畏卓之祸，出奔南阳。会长沙太守孙坚杀南阳太守张咨，引兵从术；刘表上术为南阳太守，术又表坚领豫州刺史，使率荆、豫之卒，击破董卓于阳人。

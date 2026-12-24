@@ -11,53 +11,101 @@ tags:
   - 直谏
   - 君臣
 featuredOrder: 76
+memberGroups:
+  - id: xianqin-lianghan
+    name: 先秦与汉
+    basis: 春秋晏婴历仕齐灵、庄、景三公，善以微言切谏；战国屈原劝怀王勿赴秦会，怀王入秦不返；西汉汲黯在武帝朝列九卿，面谏「内多欲而外施仁义」。
+    sources:
+      - work: 史记
+        part: 卷六十二《管晏列传》、卷八十四《屈原贾生列传》、卷一百二十《汲郑列传》
+        kind: classic
+  - id: tangdai
+    name: 唐代
+    basis: 魏征犯颜直谏二百余事，马周为常何代草二十余事条陈时政；褚遂良谏立武后，笏还陛前；张九龄力谏牛仙客赐封与诛安禄山；陆贽直谏赋税与军政弊端；韩愈上《论佛骨表》。
+    sources:
+      - work: 旧唐书
+        part: 卷七十一《魏征传》、卷七十四《马周传》、卷八十《褚遂良传》、卷九十九《张九龄传》、卷一百三十九《陆贽传》、卷一百六十《韩愈传》
+        kind: classic
+      - work: 贞观政要
+        part: 卷二《任贤》
+        kind: classic
+  - id: songdai
+    name: 宋代
+    basis: 寇准在澶渊之役排众议力主真宗亲征；范仲淹屡上疏言事，因谏废郭皇后及献百官图连遭贬谪；包拯任御史知谏院弹劾权贵；欧阳修任谏官直言时政，作《朋党论》辨明君子小人之别。
+    sources:
+      - work: 宋史
+        part: 卷二百八十一《寇准传》、卷三百一十四《范仲淹传》、卷三百一十六《包拯传》、卷三百一十九《欧阳修传》
+        kind: classic
+  - id: mingdai
+    name: 明代
+    basis: 嘉靖四十五年海瑞上《治安疏》直谏世宗，市一棺诀妻子待罪；天启四年杨涟上疏列魏忠贤二十四大罪，翌年惨死诏狱。
+    sources:
+      - work: 明史
+        part: 卷二百二十六《海瑞传》、卷二百四十四《杨涟传》
+        kind: classic
 members:
   - id: yan-ying
     order: 1
+    groupId: xianqin-lianghan
     role: 历仕齐灵、庄、景三公，善以微言切谏君主奢靡与苛刑
   - id: qu-yuan
     order: 2
+    groupId: xianqin-lianghan
     role: 劝怀王勿赴秦会，子兰劝行，怀王入秦不返
   - id: ji-an
     order: 3
+    groupId: xianqin-lianghan
     role: 武帝朝列九卿，面谏“内多欲而外施仁义”，屡斥张汤、公孙弘
   - id: wei-zheng
     order: 4
+    groupId: tangdai
     featured: true
     role: 太宗朝谏议大夫至宰相，犯颜直谏二百余事
   - id: ma-zhou
     order: 5
+    groupId: tangdai
     role: 为常何代草二十余事条陈时政，得太宗破格拔擢，切谏务实
   - id: chu-sui-liang
     order: 6
+    groupId: tangdai
     role: 谏立武后，笏还陛前，叩头流血，终贬死爱州
   - id: zhang-jiuling
     order: 7
+    groupId: tangdai
     role: 开元贤相，进《千秋金鉴录》，力谏牛仙客赐封与诛安禄山
   - id: lu-zhi
     order: 8
+    groupId: tangdai
     role: 德宗朝任翰林学士、宰相，直谏赋税与军政弊端，后贬死忠州
   - id: han-yu
     order: 9
+    groupId: tangdai
     role: 上《论佛骨表》力谏宪宗迎佛骨，触怒贬潮州刺史
   - id: kou-zhun
     order: 10
+    groupId: songdai
     role: 澶渊之役排众议力主真宗亲征
   - id: fan-zhongyan
     order: 11
+    groupId: songdai
     role: 屡上疏言事，因谏废郭皇后及献百官图连遭贬谪
   - id: bao-zheng
     order: 12
+    groupId: songdai
+    featured: true
     role: 御史知谏院弹劾权贵，知开封府大开正门
   - id: ou-yangxiu
     order: 13
+    groupId: songdai
     role: 任谏官直言时政，作《朋党论》辨明君子小人之别
   - id: hai-rui
     order: 14
+    groupId: mingdai
     featured: true
     role: 上治安疏直谏世宗，市一棺诀妻子待罪
   - id: yang-lian
     order: 15
+    groupId: mingdai
     role: 天启四年上疏列魏忠贤二十四大罪，翌年惨死诏狱
 relatedPeople:
   - id: xiong-huai
@@ -85,6 +133,54 @@ relations:
   - source: hai-rui
     target: zhu-houcong
     type: ruler-subject
+  - source: li-shimin
+    target: li-zhi
+    type: kin
+  - source: zhao-hen
+    target: zhao-zhen
+    type: kin
+  - source: xiong-huai
+    target: qu-yuan
+    type: ruler-subject
+  - source: li-shimin
+    target: wei-zheng
+    type: ruler-subject
+  - source: li-shimin
+    target: ma-zhou
+    type: ruler-subject
+  - source: li-zhi
+    target: ma-zhou
+    type: ruler-subject
+  - source: li-zhi
+    target: chu-sui-liang
+    type: ruler-subject
+  - source: li-shimin
+    target: chu-sui-liang
+    type: ruler-subject
+  - source: zhao-hen
+    target: kou-zhun
+    type: ruler-subject
+  - source: zhao-zhen
+    target: fan-zhongyan
+    type: ruler-subject
+  - source: zhao-zhen
+    target: bao-zheng
+    type: ruler-subject
+  - source: zhu-houcong
+    target: hai-rui
+    type: ruler-subject
+  - source: chu-sui-liang
+    target: wei-zheng
+    type: peer
+  - source: fan-zhongyan
+    target: ou-yangxiu
+    type: peer
+  - source: bao-zheng
+    target: ou-yangxiu
+    type: peer
+  - source: chu-sui-liang
+    target: ma-zhou
+    type: rival
 events:
   - zhenguan-zhizhi
   - chanyuan-zhimeng

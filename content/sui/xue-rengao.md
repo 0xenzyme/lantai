@@ -11,6 +11,8 @@ categories:
 birthAccuracy: unknown
 death: 618
 deathAccuracy: exact
+activePlaces:
+  - fengxiang
 title: 西秦太子，继立折墌城，败降斩于长安
 tags:
   - 隋末

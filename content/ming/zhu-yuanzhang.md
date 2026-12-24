@@ -84,6 +84,7 @@ experiences:
       - work: 明史
         part: 太祖本纪
         kind: classic
+    personalActivity: true
   - id: panyanghu-zhizhan
     label: 鄱阳湖之战
     yearAccuracy: unknown
@@ -121,6 +122,7 @@ experiences:
       - work: 明史
         part: 太祖本纪
         kind: classic
+    personalActivity: true
 ---
 
 朱元璋，讳元璋，字国瑞，先世家沛，徙句容，再徙泗州，至其父朱世珍始徙濠州之钟离。兄弟四人他最幼。至正四年，旱蝗大饥疫，他时年十七，父母兄相继殁，贫不克葬，里人刘继祖与之地乃克葬，遂入皇觉寺为僧，游食合肥，历光、固、汝、颍诸州三年，复还寺。其时元政不纲，盗贼四起，刘福通奉韩山童起于颍，徐寿辉僭帝号起于蕲，天下大乱。至正十二年他年二十五，谋避兵卜于神，去留皆不吉，自问「得毋当举大事乎？」卜之得吉，遂入濠州投郭子兴。子兴奇其状貌，留为亲兵，战辄胜，又妻以所抚马公女，即后来的高皇后。

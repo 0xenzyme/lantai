@@ -22,6 +22,11 @@
     "jin"
   ],
   "gender": "male",
+  "activePlaces": [
+    "luoyang",
+    "changan",
+    "yecheng"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -164,6 +169,8 @@
     }
   ],
   "collections": [
+    "hongnong-yangshi",
+    "taishan-yangshi",
     "henei-simashi"
   ],
   "aliases": [
@@ -218,6 +225,16 @@
   ],
   "familyLinks": [
     {
+      "collectionId": "hongnong-yangshi",
+      "kind": "related",
+      "role": "姻亲：晋惠帝，杨艳之子"
+    },
+    {
+      "collectionId": "taishan-yangshi",
+      "kind": "related",
+      "role": "姻亲：羊献容之夫，即晋惠帝；羊玄之因为皇后之父拜光禄大夫、封兴晋侯"
+    },
+    {
       "collectionId": "henei-simashi",
       "kind": "member"
     }
@@ -251,5 +268,14 @@
       "text": "东海王",
       "personId": "sima-yue-donghai"
     }
-  ]
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

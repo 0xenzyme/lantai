@@ -12,6 +12,8 @@ birth: -520
 birthAccuracy: approx
 birthNote: 《史記·仲尼弟子列傳》記端木賜少孔子三十一歲；《史記·孔子世家》及《十二諸侯年表》記孔子生於魯襄公二十二年前551，推得端木賜約生前520，非本人直接生年。
 deathAccuracy: unknown
+activePlaces:
+  - qufu
 title: 孔门言语弟子，周说列国救鲁
 aliases:
   - 端木赐

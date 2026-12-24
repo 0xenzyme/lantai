@@ -18,6 +18,7 @@ members:
     role: 受唐禅即位，改国号梁，史称后梁
   - id: li-cunxu
     order: 2
+    featured: true
     role: 魏州称帝，国号大唐，同年灭后梁
   - id: shi-jingtang
     order: 3
@@ -43,6 +44,12 @@ relations:
     target: liu-zhiyuan
     type: ruler-subject
   - source: liu-zhiyuan
+    target: guo-wei
+    type: ruler-subject
+  - source: li-ke-yong
+    target: zhu-wen
+    type: rival
+  - source: shi-jingtang
     target: guo-wei
     type: ruler-subject
 events:

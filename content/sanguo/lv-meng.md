@@ -70,6 +70,7 @@ experiences:
       - work: 资治通鉴
         part: 卷六十七
         kind: classic
+    personalActivity: true
   - id: xiangshui-huajie
     label: 湘水划界
     yearAccuracy: unknown
@@ -95,6 +96,7 @@ experiences:
       - work: 资治通鉴
         part: 卷六十八
         kind: classic
+    personalActivity: true
   - id: lvmeng-xi-jingzhou
     label: 袭取荆州
     yearAccuracy: unknown

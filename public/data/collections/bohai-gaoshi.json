@@ -134,11 +134,52 @@
         "kind": "event",
         "id": "guoshi-zhiyu"
       }
+    ],
+    "member:lou-zhaojun": [
+      {
+        "text": "高欢",
+        "personId": "gao-huan"
+      }
+    ],
+    "member:yuan-hou-wenxiang": [
+      {
+        "text": "高澄",
+        "personId": "gao-cheng"
+      }
+    ],
+    "member:yang-yong": [
+      {
+        "text": "高颎",
+        "personId": "gao-jiong"
+      }
+    ],
+    "member:zhangsun-huanghou": [
+      {
+        "text": "文德皇后",
+        "personId": "zhangsun-huanghou"
+      },
+      {
+        "text": "高士廉",
+        "personId": "gao-shilian"
+      }
+    ],
+    "member:zhangsun-wu-ji": [
+      {
+        "text": "高士廉",
+        "personId": "gao-shilian"
+      },
+      {
+        "text": "文德皇后",
+        "personId": "zhangsun-huanghou"
+      }
     ]
   },
   "id": "bohai-gaoshi",
   "status": "published",
   "name": "渤海高氏",
+  "aliases": [
+    "勃海高氏"
+  ],
   "category": "era",
   "listType": "curated",
   "listBasis": "高欢本传写渤海蓨人，并写世子澄、子洋。高演、高湛等本传也写神武之子，这一篇只收到澄、洋。高昂写勃海蓨、高乾第三弟，与高欢的关系是合兵，不是亲属。高肇、高颎都写「自云」。高允只写渤海人。高士廉写渤海蓨、祖岳。高适、高季辅、高郢只写蓚县或先世，彼此没有连谱。",
@@ -231,6 +272,7 @@
       "id": "gao-huan",
       "order": 1,
       "groupId": "huan-line",
+      "featured": true,
       "role": "渤海蓨人，六世祖隐；本传写世子澄与子洋"
     },
     {
@@ -261,6 +303,7 @@
       "id": "gao-jiong",
       "order": 6,
       "groupId": "ziyun",
+      "featured": true,
       "role": "自云渤海蓨人；父宾背齐归周"
     },
     {
@@ -279,6 +322,7 @@
       "id": "gao-shi",
       "order": 9,
       "groupId": "tiao-ji",
+      "featured": true,
       "role": "旧传作渤海蓚人，少孤贫"
     },
     {
@@ -292,6 +336,28 @@
       "order": 11,
       "groupId": "tiao-ji",
       "role": "其先渤海蓚人，徙卫州"
+    }
+  ],
+  "relatedPeople": [
+    {
+      "id": "lou-zhaojun",
+      "role": "姻亲：高欢之妻，神武明皇后"
+    },
+    {
+      "id": "yuan-hou-wenxiang",
+      "role": "姻亲：高澄之妻，魏孝静帝之姊，封冯翊公主"
+    },
+    {
+      "id": "yang-yong",
+      "role": "姻亲：隋文帝的太子，高颎之子高表仁娶其女"
+    },
+    {
+      "id": "zhangsun-huanghou",
+      "role": "姻亲：唐太宗文德皇后，高士廉之妹所生"
+    },
+    {
+      "id": "zhangsun-wu-ji",
+      "role": "姻亲：高士廉之甥，文德皇后之兄"
     }
   ],
   "relations": [
@@ -308,6 +374,51 @@
     {
       "source": "gao-yang",
       "target": "gao-cheng",
+      "type": "kin"
+    },
+    {
+      "source": "gao-huan",
+      "target": "lou-zhaojun",
+      "type": "kin"
+    },
+    {
+      "source": "gao-ang",
+      "target": "gao-huan",
+      "type": "peer"
+    },
+    {
+      "source": "gao-cheng",
+      "target": "yuan-hou-wenxiang",
+      "type": "kin"
+    },
+    {
+      "source": "gao-yang",
+      "target": "yuan-hou-wenxiang",
+      "type": "rival"
+    },
+    {
+      "source": "gao-jiong",
+      "target": "yang-yong",
+      "type": "kin"
+    },
+    {
+      "source": "gao-jifu",
+      "target": "gao-shilian",
+      "type": "peer"
+    },
+    {
+      "source": "gao-shilian",
+      "target": "zhangsun-wu-ji",
+      "type": "kin"
+    },
+    {
+      "source": "gao-shilian",
+      "target": "zhangsun-huanghou",
+      "type": "kin"
+    },
+    {
+      "source": "zhangsun-huanghou",
+      "target": "zhangsun-wu-ji",
       "type": "kin"
     }
   ],
@@ -328,10 +439,32 @@
     "works"
   ],
   "defaultView": "overview",
+  "path": [
+    {
+      "label": "玉壁之战：高欢倾众攻城为何不克",
+      "event": "yubi-zhizhan",
+      "view": "events"
+    },
+    {
+      "label": "父子相继：高欢身后由谁执掌东魏",
+      "person": "gao-cheng",
+      "view": "relations"
+    },
+    {
+      "label": "以甥女为后：高士廉与长孙皇后、长孙无忌",
+      "person": "zhangsun-huanghou",
+      "view": "relations"
+    }
+  ],
   "sources": [
     {
       "work": "北齐书",
       "part": "神武帝纪；文襄纪；文宣纪；高昂传",
+      "kind": "classic"
+    },
+    {
+      "work": "北齐书",
+      "part": "卷九·神武娄后、文襄元后",
       "kind": "classic"
     },
     {
@@ -347,6 +480,11 @@
     {
       "work": "旧唐书",
       "part": "卷六十五·高士廉传；卷七十八·高季辅传；卷一百一十一·高适传；卷一百四十七·高郢传",
+      "kind": "classic"
+    },
+    {
+      "work": "旧唐书",
+      "part": "卷五十一·文德长孙皇后传",
       "kind": "classic"
     }
   ],
@@ -378,6 +516,12 @@
         "bei"
       ],
       "gender": "male",
+      "activePlaces": [
+        "taiyuan",
+        "yubi",
+        "yecheng",
+        "shayuan"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -404,15 +548,20 @@
       "proseLinks": {
         "bio": [
           {
-            "text": "玉壁",
+            "text": "沙苑",
             "kind": "place",
-            "id": "yubi"
+            "id": "shayuan"
           },
           {
             "text": "晋阳",
             "kind": "place",
             "id": "taiyuan",
-            "occurrence": 3
+            "occurrence": 1
+          },
+          {
+            "text": "玉壁",
+            "kind": "place",
+            "id": "yubi"
           }
         ]
       },
@@ -446,6 +595,10 @@
         "bei"
       ],
       "gender": "male",
+      "activePlaces": [
+        "yecheng",
+        "taiyuan"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -461,6 +614,20 @@
           "personId": "gao-yang"
         }
       ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "晋阳",
+            "kind": "place",
+            "id": "taiyuan"
+          },
+          {
+            "text": "邺城",
+            "kind": "place",
+            "id": "yecheng"
+          }
+        ]
+      },
       "aliases": [
         "高澄",
         "高子惠",
@@ -548,14 +715,17 @@
         "bei"
       ],
       "gender": "male",
+      "activePlaces": [
+        "taiyuan",
+        "luoyang"
+      ],
       "lane": "",
       "proseLinks": {
         "bio": [
           {
             "text": "晋阳",
             "kind": "place",
-            "id": "taiyuan",
-            "occurrence": 1
+            "id": "taiyuan"
           }
         ]
       },
@@ -588,6 +758,9 @@
         "bei"
       ],
       "gender": "male",
+      "activePlaces": [
+        "luoyang"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -627,6 +800,10 @@
         "sui"
       ],
       "gender": "male",
+      "activePlaces": [
+        "changan",
+        "nanjing"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -684,6 +861,9 @@
         "bei"
       ],
       "gender": "male",
+      "activePlaces": [
+        "datong"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -905,6 +1085,9 @@
         "tang"
       ],
       "gender": "male",
+      "activePlaces": [
+        "changan"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -964,6 +1147,9 @@
         "tang"
       ],
       "gender": "male",
+      "activePlaces": [
+        "changan"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -1009,6 +1195,294 @@
       ]
     }
   ],
+  "relatedPeopleRecords": [
+    {
+      "id": "lou-zhaojun",
+      "name": "娄昭君",
+      "display": "神武明皇后娄昭君",
+      "birth": 501,
+      "birthAccuracy": "approx",
+      "death": 562,
+      "deathAccuracy": "exact",
+      "birthNote": "大宁二年崩，年六十二，上推生年。",
+      "title": "高欢之妻，两度下诏定帝",
+      "bio": "娄昭君赠司徒内干之女，少明悟，强族多聘之皆不肯。及见神武于城上执役，惊曰「此真吾夫也」，使婢通意，数致私财以聘，父母不得已而许。神武既有澄清之志，倾产结英豪，密谋秘策，后恒参预；拜渤海王妃，阃闱之事悉决焉。史称其高明严断、雅遵俭约，往来外舍侍从不过十人，性宽厚不妒忌，神武姬侍咸加恩待，诸子不异己出，手缝戎服以帅左右，亲属有才则荐用、不以私乱公。\n\n夜半神武将西讨，后夜孪生一男一女，左右以危急请追告，后弗听曰「王出统大兵，何得以我故轻离军幕；死生命也，来复何为」。沙苑败后，侯景屡请精骑二万必取之，神武悦以告后，后曰「若如其言岂有还理，得獺失景亦有何利」，乃止。神武迫于茹茹欲娶其女，后曰「国家大计愿不疑也」，茹茹公主至，后避正室处之，神武愧而拜谢。文襄嗣位进太妃，文宣将受魏禅，后固执不许，帝所以中止；天保初尊皇太后，济南、武成、后主三世皆尊为太皇太后。\n\n孝昭帝崩，杨愔等受遗诏辅政疏忌诸王，太皇太后密与孝昭及诸大将定策诛之，下令废立；孝昭即位复为皇太后，孝昭崩又下诏立武成帝。大宁二年春寝疾，衣忽自举，用巫媪言改姓石氏；四月辛丑崩于北宫，年六十二，五月合葬义平陵。凡孕六男二女多感异梦，童谣「九龙母死不作孝」，后崩武成不改服，与诸子次第失礼相印证。\n\n论者谓北齐兴于神武之武、成于文襄之文，而娄后则在创业与易代之际以妇德号令内外，非徒戚属。她止景之精骑、允茹茹之女、拒文宣禅代、诛杨愔定立，皆关国本；又不以亲媚乱公，弟娄昭虽有功名亦未尝妄请爵位。后世多以冯太后、独孤皇后比其贤敏，而娄后处王世积弱、侯景反侧之际，尤重审时度势；千载读《神武后传》，常见「密谋常参预」五字，正是北朝妇人与军国同命之写照。",
+      "tags": [
+        "南北朝",
+        "北齐"
+      ],
+      "categories": [
+        "consort",
+        "regent"
+      ],
+      "polity": [
+        "bei"
+      ],
+      "gender": "female",
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "侯景",
+          "personId": "hou-jing"
+        },
+        {
+          "text": "武成帝",
+          "personId": "gao-zhan"
+        }
+      ],
+      "aliases": [
+        "娄昭君",
+        "娄太后"
+      ]
+    },
+    {
+      "id": "yuan-hou-wenxiang",
+      "name": "元氏（文襄敬皇后）",
+      "display": "元氏（文襄敬皇后）",
+      "birthAccuracy": "unknown",
+      "death": 573,
+      "deathAccuracy": "approx",
+      "deathNote": "「武平中」后崩。武平凡七年（570–576），「中」不能定年，取区间中段 573，年号区间，非寿数。据「武平中，后崩，祔葬義平陵」raw/北朝/北齊書/卷9.md:23",
+      "title": "北齐文襄敬皇后，孝静帝之姊",
+      "bio": "文襄敬皇后元氏，魏孝静帝之姊也。《北齐书·后宫》称其容德兼美，曲尽和敬。孝武帝时尚在北魏宫廷，封冯翊公主而归于文襄高澄；婚后居于邺城世子之门，礼仪雅饬，由高氏篡代之前缘舆论观之，这桩魏室女与北齐封郫第一的联姻，既收宗室羽翼之效，也预伏了东魏社稷被挟持之后的身世跌宕。\n\n皇后初生河间王孝琬，时文襄仍为神武王世子，出生三日而孝静帝幸世子第，赠锦彩及布帛万匹，世子辞谢，请准受诸贵礼遗，于是十屋皆满；后又生二公主。文宣受禅，尊为文襄皇后，居静德宫，名分虽隆，却须随着齐室对魏宗室态度的变脸而一再移位。及天保六年，文宣渐致昏狂，移居高阳之宅，既夺取其府库，又自言兄昔奸其妇须报，遂淫辱于后，并对高氏亲疏妇女肆行凌辱，藉葛为絙命安德公主骑上推引，又命胡人苦辱，帝且自呈露以示群下，史称后宫骇惧如此。\n\n武平中，后崩，祔葬义平陵，与文襄兆域相守。她以魏帝姊贵女入齐为后，本传所记宠赐、尊号与暴辱皆系于男子权力更迭；卒年唯云武平中，不能定月，只好借年号之中段为展示锚点，而非享年推算。读者由此仍可窥见，南北朝末宗室女性命运往往紧系于几度禅代之秽恶玩笑，清名与奇辱同一卷册相连。河间王孝琬既出其门，后又卷入齐室诸多角斗；二公主之事本传不详，唯知恩宠与凌逼皆系于父兄王业。后世读北齐诸帝荒诞行记，后这一条往往被视为权臣家族对魏宗女报复性的象征，其来龙去脉仍须回到孝武、孝静两朝挟天子以令诸侯的大格局中理解。",
+      "categories": [
+        "consort"
+      ],
+      "primary": "consort",
+      "polity": [
+        "beiqi"
+      ],
+      "gender": "female",
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "高澄",
+          "personId": "gao-cheng"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "邺城",
+            "kind": "place",
+            "id": "yecheng"
+          },
+          {
+            "text": "南北朝",
+            "kind": "era",
+            "id": "northern-southern"
+          }
+        ]
+      }
+    },
+    {
+      "id": "yang-yong",
+      "name": "杨勇",
+      "display": "房陵王杨勇",
+      "birthAccuracy": "unknown",
+      "death": 604,
+      "deathAccuracy": "exact",
+      "deathNote": "仁寿四年七月丁未文帝崩于仁寿宫大宝殿，乙卯发丧后矫诏赐勇死，追封房陵王；隋书卷45本传系于高祖暴崩秘不发丧、伪为敕书赐庶人死之后，资治通鉴卷180系于仁寿四年七月乙卯，遣杨约入长安缢杀之。生年本传不载，birthAccuracy 从原稿作 unknown。",
+      "title": "隋文帝长子，开皇初立为皇太子，因谗被废，仁寿末遇害",
+      "bio": "杨勇字睍地伐，隋文帝杨坚的长子。北周时以太祖军功封博平侯，杨坚辅政，立为世子，拜大将军、左司卫，封长宁郡公；出为洛州总管、东京小冢宰，总统旧齐之地，征还京师后进位上柱国、大司马，领内史御正，诸禁卫皆归其统属。开皇元年，杨坚受禅，勇立为皇太子，军国政事及尚书奏死罪以下皆令参决。当时山东民多流冗，朝廷欲徙民北实边塞，勇上书进谏，说恋土怀旧民之本情，若假以数岁沐浴皇风，逃窜之徒自然归本，不必迁配劳扰，文帝览奏称善，其事遂止；此后时政不便之处勇多所损益，文帝每每采纳。勇颇好学，解属词赋，性宽仁和厚而率意任情，无矫饰之行，引明克让、姚察、陆开明等人为宾友。\n\n勇曾装饰蜀铠，文帝见而不悦，诫之曰「我闻天道无亲，唯德是与，历观前代帝王，未有奢华而得长久者」，并赐刀子以自警戒。其后冬至，百官朝东宫，勇张乐受贺，文帝以为殊乖礼制，下诏「诸方岳牧，正冬朝贺，任土作贡，别上东宫，事非典则，宜悉停断」，自此恩宠始衰，渐生疑阻。勇多内宠，昭训云氏尤称嬖幸，礼匹于嫡；妃元氏无宠，遇心疾二日而薨，独孤献皇后疑其有他故，深责于勇。晋王广知之，弥自矫饰，入内辞皇后时哽咽流涕，诉勇「恒蓄盛怒，欲加屠陷」，皇后决意别立；广于是引张衡定策，遣宇文述深交杨约，使喻旨于杨素，素盛言太子不才，皇后遗素金，废立之意遂成。文帝又疑高颎以其子尚勇女而私于东宫，东宫宿卫选强之奏遭作色驳回，健儿咸屏去之。勇知夺宗之谋，忧惧无计，召新丰人王辅贤占候，以铜铁五兵造诸厌胜，又在后园作庶人村，布衣草褥冀以禳避。\n\n杨素奉命观勇，至东宫偃息不入，激其怨怒形于言色，还奏勇怨望恐有他变；晋王又令段达胁东宫幸臣姬威告发太子消息，密报杨素，于是内外喧谤，过失日闻。开皇二十年九月，车驾自仁寿宫还京，翌日文帝御大兴殿责问东宫官属，执唐令则等付所司讯鞫；帝言今欲废之以安天下，左卫大将军元旻谏「废立大事，天子无二言，诏旨若行，后悔无及」，辞直争强，声色俱厉，帝不答；姬威抗表告勇骄奢，欲以樊川至于散关总规为苑，又言「若有谏者，正当斩之」。勇及诸子被禁锢，杨素舞文巧诋，锻炼成狱；数日后有司承素意奏旻常曲事于勇，元旻被收付法，旋见杀于十月己巳。十月乙丑，帝戎服陈兵御武德殿，命薛道衡宣废勇之诏，勇及男女为王、公主者并废为庶人；勇再拜言「臣合尸之都市，为将来鉴诫，幸蒙哀怜，得全性命」，言毕泣下流襟。广平王雄奉答诏，称「至尊为百姓割骨肉之恩，废黜无德，实为大庆，天下幸甚」。勇移囚内史省，付晋王广掌之，复囚于东宫。文林郎杨孝政上书谏「皇太子为小人所误，宜加训诲，不宜废黜」，帝怒挞其胸；贝州长史裴肃请封勇一小国，文帝征之入朝具陈废立之意，终不许封。\n\n勇自以废非其罪，屡请面见文帝申冤，太子广遏之，不得闻奏；勇升树大叫，声闻于上，冀得引见，杨素反奏「勇情志昏乱，为癫鬼所著，不可复收」，帝以为然，终不得见。仁寿四年七月，文帝寝疾仁寿宫，闻皇太子奸乱宫闱之事，抵床叹「枉废我儿」，遣人追召勇，未及发使而暴崩于大宝殿。杨广秘不发丧，伪为敕书赐勇死，追封房陵王，不为立嗣；《通鉴》系其死于发丧之日，遣杨约入长安缢杀之。勇有十男，云昭训生长宁王俨、平原王裕、安城王筠等；炀帝践极后，俨常从行，卒于道，实为鸩杀，诸弟分徙岭外，敕在所皆杀。",
+      "tags": [
+        "隋",
+        "夺嫡",
+        "废储"
+      ],
+      "categories": [
+        "royal-kin"
+      ],
+      "primary": "royal-kin",
+      "polity": [
+        "sui"
+      ],
+      "gender": "male",
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "隋文帝杨坚",
+          "personId": "yang-jian"
+        },
+        {
+          "text": "宇文述",
+          "personId": "yu-wen-shu"
+        },
+        {
+          "text": "杨素",
+          "personId": "yang-su"
+        },
+        {
+          "text": "高颎",
+          "personId": "gao-jiong"
+        },
+        {
+          "text": "杨广",
+          "personId": "yang-guang"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "仁寿宫",
+            "kind": "place",
+            "id": "renshou-gong"
+          },
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          }
+        ]
+      },
+      "aliases": [
+        "杨勇",
+        "杨睍地伐"
+      ]
+    },
+    {
+      "id": "zhangsun-huanghou",
+      "name": "长孙皇后",
+      "display": "长孙皇后",
+      "birth": 601,
+      "birthAccuracy": "approx",
+      "death": 636,
+      "deathAccuracy": "exact",
+      "birthNote": "本传未直纪生年，据卒时三十六岁逆推。 — raw/唐/舊唐書/卷51.md:38",
+      "title": "文德皇后，贞观十年崩，年三十六",
+      "bio": "文德皇后长孙氏，长安人，隋右骁卫将军晟之女；晟妻为隋扬州刺史高敬德女。后少好读书，造次必循礼则，年十三嫔于太宗。隋大业中归宁永兴里，有相士遇《坤》之《泰》，言其后贵不可言。武德元年册为秦王妃；时太宗功业既高，隐太子猜忌滋甚，后孝事高祖，恭顺妃嫔，尽力弥缝，以存内助。\n\n武德九年，册拜皇太子妃。玄武门难作，太宗引将士入宫授甲，后亲慰勉之，左右莫不感激。太宗即位，立为皇后，赠父晟司空、齐献公。后性尤俭约，凡所服御取给而已；太宗弥加礼待，常与论赏罚，对曰牝鸡之晨惟家之索，妇人不敢豫闻政事，竟不之答。兄无忌夙与太宗布衣之交，又以佐命元勋将任朝政，后固言不可，每乘间奏请以吕、霍为诫，愿圣朝勿以妾兄为宰执；太宗不听，竟用无忌为左武候大将军、吏部尚书、右仆射，后又密遣无忌苦求逊职，改授开府仪同三司。\n\n后劝止外戚权位之外，于魏徵谏长乐公主资送、太子请赦囚徒度道、疾革求留用房玄龄诸事，皆有可据。《女则》勒成十卷，自为序，又著论驳汉明德马皇后不能抑退外戚；崩后宫司以闻，太宗览而增恸，示近臣曰皇后此书足可垂于后世。贞观十年六月己卯崩于立政殿，年三十六，十一月庚寅葬昭陵；遗命因山而葬，无起坟，器服用木瓦，务从俭薄。上元元年八月改上尊号曰文德顺圣皇后。史载其于关陇新定之际，以妇德辅太宗，却政于内闱而外戚不得专权，太宗每得魏徵逆耳之言辄思后之支持，故贞观之盛亦有闺范之助，其传列于后妃之上，为唐代后妃之仪范。",
+      "tags": [
+        "唐",
+        "贞观"
+      ],
+      "categories": [
+        "consort"
+      ],
+      "primary": "consort",
+      "polity": [
+        "tang"
+      ],
+      "gender": "female",
+      "lane": "",
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          }
+        ]
+      },
+      "aliases": [
+        "长孙皇后",
+        "文德皇后"
+      ]
+    },
+    {
+      "id": "zhangsun-wu-ji",
+      "name": "长孙无忌",
+      "display": "长孙无忌",
+      "birth": 594,
+      "birthAccuracy": "approx",
+      "death": 659,
+      "deathAccuracy": "exact",
+      "birthNote": "两唐书本传不载生年，卒时享年亦无明文；594 是现代通行的推算值，未见于本地原典，存为约略。",
+      "title": "太尉、赵国公，凌烟功臣第一，主持修定《唐律疏议》，死于废立",
+      "bio": "河南洛阳人，字辅机，鲜卑拓跋氏后裔。父长孙晟为隋朝右骁卫将军，无忌少敏悟好学，该博文史，尤工谋略。其妹长孙氏适秦王李世民，故无忌与李世民情好莫逆，自太原起兵即倾心辅佐。武德初年随太宗征讨薛仁杲、刘武周、王世充、窦建德，参谋帷幄，出入必俱。武德末年太子李建成与齐王李元吉构陷秦王府，大难临头之际，长孙无忌与房玄龄、杜如晦极力劝说太宗下定决心先发制人，定策诛杀隐、齐于玄武门，辅弼太宗登上九五之尊，立殊绝之奇功。\n\n太宗即位，论功拜吏部尚书，封齐国公。长孙皇后深知外戚专权之害，屡次泣劝太宗勿以兄长居显位，无忌亦深以盈满为诫，恳辞机密，太宗不获已，乃拜开府仪同三司，解尚书右仆射。然而太宗眷顾殊深，视如心腹肱股，重大军国机谋无不密商。贞观十七年（643）太子李承乾与魏王李泰争储相倾，承乾谋逆被废，太宗欲立晋王而限以非次，回惑不决。长孙无忌力主册立，奉诏曰有异议者请斩之，又奏晋王仁孝、天下属心久矣，遂定册立仁厚之晋王李治为皇太子，奠定高宗即位大局。是年太宗绘二十四功臣于凌烟阁，长孙无忌以佐命元勋、地兼外戚，名列第一。贞观二十三年太宗寝疾，召无忌与褚遂良入受顾命，嘱以辅政后事。\n\n高宗即位，长孙无忌进拜太尉，检校中书令，仍同中书门下三品，永徽二年监修国史，总领朝政。无忌为人精慎严谨，时位当元舅，数进谋议，高宗无不优纳。永徽初年，无忌奉敕与司空李勣、左仆射于志宁、右仆射张行成、太常少卿令狐德棻等共撰定律令格式，旧制不便者皆随删改；永徽三年，高宗以律学未有定疏下诏，无忌领衔与李勣、于志宁等参撰，四年十月《律疏》三十卷成，对全书五百条律文逐一增附疏议解说，颁于天下。该书将儒家经学与成文法典完美熔铸于一体，“一准乎礼”，成为中国古代最为完备严谨之封建法典，对后世宋、明、清律及东亚日本、朝鲜法律产生深远影响，堪称中华法系之最高法典。\n\n永徽中叶高宗宠爱武昭仪，意欲废黜王皇后而立武氏为后。高宗偕武昭仪亲幸长孙无忌第宅，载金宝缯锦十车以赐，并拜其庶子三人为朝散大夫，从容言及废立之事。无忌顾及太宗顾命与礼法国统，始终避重就轻、坚拒不允。褚遂良、韩瑗等亦竭力死争。永徽六年高宗决意下诏废王立武，武后正位中宫，自此深恨长孙无忌。显庆四年（659），中书令许敬宗迎合武后旨意，借洛阳朋党案捕风捉影，诬告长孙无忌谋反。高宗懦弱不察，未召无忌当面质询即听信谗奏，削夺其官爵封邑，长流黔州。不久许敬宗与李义府遣大理正袁公瑜驰赴黔州重鞫反状，无忌被逼自缢而死，诸子流放岭外，族子祥坐与无忌通书见杀，大抵期亲皆谪徙。上元元年唐高宗下诏为无忌昭雪，追复官爵，陪葬昭陵。一代开国元勋辅弼两朝，终因抗拒女主废立而惨死绝域，令人长叹。",
+      "tags": [
+        "唐",
+        "凌烟阁",
+        "贞观之治",
+        "唐律疏议",
+        "名相"
+      ],
+      "categories": [
+        "consort-kin",
+        "chancellor"
+      ],
+      "primary": "chancellor",
+      "polity": [
+        "tang"
+      ],
+      "gender": "male",
+      "birthPlaceId": "luoyang",
+      "activePlaces": [
+        "changan"
+      ],
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "李世民",
+          "personId": "li-shimin"
+        },
+        {
+          "text": "房玄龄",
+          "personId": "fang-xuan-ling"
+        },
+        {
+          "text": "杜如晦",
+          "personId": "du-ru-hui"
+        },
+        {
+          "text": "长孙皇后",
+          "personId": "zhangsun-huanghou"
+        },
+        {
+          "text": "李治",
+          "personId": "li-zhi"
+        },
+        {
+          "text": "褚遂良",
+          "personId": "chu-sui-liang"
+        },
+        {
+          "text": "李勣",
+          "personId": "xu-shi-ji"
+        },
+        {
+          "text": "韩瑗",
+          "personId": "han-yuan"
+        },
+        {
+          "text": "许敬宗",
+          "personId": "xu-jingzong"
+        },
+        {
+          "text": "李义府",
+          "personId": "li-yi-fu"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          },
+          {
+            "text": "隋朝",
+            "kind": "era",
+            "id": "sui"
+          },
+          {
+            "text": "律令格式",
+            "kind": "concept",
+            "id": "tanglv-lingge"
+          },
+          {
+            "text": "废王立武",
+            "kind": "event",
+            "id": "fei-wang-li-wu"
+          }
+        ]
+      },
+      "aliases": [
+        "长孙无忌",
+        "长孙辅机",
+        "赵国公"
+      ]
+    }
+  ],
   "resolvedRelations": [
     {
       "source": "gao-huan",
@@ -1017,6 +1491,18 @@
       "directed": false,
       "notes": [
         "父子。文宣为高祖第二子"
+      ],
+      "topicIds": [
+        "nanbei"
+      ]
+    },
+    {
+      "source": "gao-huan",
+      "target": "lou-zhaojun",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "神武明皇后。密谋常参预，大宁二年崩"
       ],
       "topicIds": [
         "nanbei"
@@ -1035,6 +1521,18 @@
       ]
     },
     {
+      "source": "gao-ang",
+      "target": "gao-huan",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "信都合兵，常以前驱统汉部曲"
+      ],
+      "topicIds": [
+        "nanbei"
+      ]
+    },
+    {
       "source": "gao-cheng",
       "target": "gao-huan",
       "type": "kin",
@@ -1044,6 +1542,90 @@
       ],
       "topicIds": [
         "nanbei"
+      ]
+    },
+    {
+      "source": "gao-cheng",
+      "target": "yuan-hou-wenxiang",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "冯翊公主归于文襄"
+      ],
+      "topicIds": [
+        "nanbei"
+      ]
+    },
+    {
+      "source": "gao-yang",
+      "target": "yuan-hou-wenxiang",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "天保淫辱迁居高阳"
+      ],
+      "topicIds": [
+        "nanbei"
+      ]
+    },
+    {
+      "source": "gao-jiong",
+      "target": "yang-yong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "子表仁娶勇女，颎谏存储位"
+      ],
+      "topicIds": [
+        "sui"
+      ]
+    },
+    {
+      "source": "gao-jifu",
+      "target": "gao-shilian",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "乙卯摄太傅，与季辅同掌机务"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    },
+    {
+      "source": "gao-shilian",
+      "target": "zhangsun-wu-ji",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "甥舅，同预诛隐太子，无忌临丧谏驾"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    },
+    {
+      "source": "gao-shilian",
+      "target": "zhangsun-huanghou",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "以妹之女妻太宗，即文德皇后"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    },
+    {
+      "source": "zhangsun-huanghou",
+      "target": "zhangsun-wu-ji",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "兄妹，后屡谏太宗勿以外戚为宰执"
+      ],
+      "topicIds": [
+        "tang"
       ]
     }
   ],

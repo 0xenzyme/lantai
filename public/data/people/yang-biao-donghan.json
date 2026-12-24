@@ -17,6 +17,12 @@
     "han"
   ],
   "gender": "male",
+  "activePlaces": [
+    "luoyang",
+    "changan",
+    "xuxia",
+    "wancheng"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -184,7 +190,8 @@
   ],
   "events": [],
   "collections": [
-    "hongnong-yangshi"
+    "hongnong-yangshi",
+    "runan-yuanshi"
   ],
   "aliases": [
     "杨文先"
@@ -381,6 +388,11 @@
     {
       "collectionId": "hongnong-yangshi",
       "kind": "member"
+    },
+    {
+      "collectionId": "runan-yuanshi",
+      "kind": "related",
+      "role": "姻亲：杨修之父。杨修是袁术的外甥，《后汉书》记曹操杀杨修时也顾虑这层亲缘"
     }
   ],
   "bioLinks": [

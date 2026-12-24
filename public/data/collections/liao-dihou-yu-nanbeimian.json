@@ -207,68 +207,197 @@
     "承天太后"
   ],
   "featuredOrder": 63,
+  "memberGroups": [
+    {
+      "id": "jianguo-rangguo",
+      "name": "立国与让国",
+      "basis": "耶律阿保机确立皇位与诸部统治的新秩序，淳钦皇后述律平佐他建国，太祖崩后称制决断嗣位；幽州谋臣韩延徽为阿保机建城郭、安辑汉人降户。长子耶律倍通辽汉典籍，让国于弟耶律德光；德光灭后晋、改号大辽，南北面官制在其朝逐渐定型。",
+      "sources": [
+        {
+          "work": "辽史",
+          "part": "卷一至卷四《太祖本纪》《太宗本纪》、卷七十一《后妃传》、卷七十二《宗室传·义宗倍》、卷七十四《韩延徽传》",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "shengzong-wenzhi",
+      "name": "圣宗朝：摄政与文治",
+      "basis": "圣宗耶律隆绪年幼即位，承天皇太后萧绰奉遗诏摄政，行科举、整法度；汉臣韩德让总宿卫、辅政，后总南北二枢密院事，赐姓耶律；南院枢密使室昉监修国史，进《无逸》以谏。",
+      "sources": [
+        {
+          "work": "辽史",
+          "part": "卷十至卷十七《圣宗本纪》、卷七十一《后妃传·景宗睿智皇后》、卷七十九《室昉传》、卷八十二《耶律隆运传》",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "kangsong-shoubian",
+      "name": "抗宋守边",
+      "basis": "北院枢密使、南京留守耶律休哥在高梁河、岐沟关大破宋军，镇守南境；耶律斜轸与休哥齐名，高梁河合击宋师，山西路擒杨继业。",
+      "sources": [
+        {
+          "work": "辽史",
+          "part": "卷八十三《耶律休哥传》《耶律斜轸传》",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "members": [
     {
       "id": "yelv-abaoji",
       "order": 1,
+      "groupId": "jianguo-rangguo",
       "featured": true,
       "role": "契丹开国者，确立皇位与诸部统治的新秩序"
     },
     {
       "id": "shulv-ping",
       "order": 2,
+      "groupId": "jianguo-rangguo",
       "role": "辽太祖淳钦皇后，佐阿保机建国，太祖崩后称制决断嗣位"
     },
     {
       "id": "han-yanhui",
       "order": 3,
+      "groupId": "jianguo-rangguo",
       "role": "幽州谋臣，为阿保机建城郭、置市里、安辑汉人降户，开启汉制治理"
     },
     {
       "id": "yelv-bei",
       "order": 4,
+      "groupId": "jianguo-rangguo",
       "role": "太祖长子、东丹人皇王，让国于德光，通辽汉典籍，主政东丹"
     },
     {
       "id": "yelv-deguang",
       "order": 5,
+      "groupId": "jianguo-rangguo",
+      "featured": true,
       "role": "灭后晋、改号大辽，南北面官制在其朝逐渐定型"
     },
     {
       "id": "shi-fang",
       "order": 6,
+      "groupId": "shengzong-wenzhi",
       "role": "历仕景宗、圣宗，任南院枢密使、监修国史，进《无逸》以谏"
     },
     {
       "id": "xiao-chuo",
       "order": 7,
+      "groupId": "shengzong-wenzhi",
       "featured": true,
       "role": "承天皇太后，奉遗诏摄政，与圣宗亲征并议定澶渊之盟"
     },
     {
       "id": "yelv-longxu",
       "order": 8,
+      "groupId": "shengzong-wenzhi",
       "role": "辽圣宗，承摄政之业，行科举、整法度，与宋定澶渊之盟，开辽朝盛世"
     },
     {
       "id": "han-derang",
       "order": 9,
+      "groupId": "shengzong-wenzhi",
       "role": "圣宗初年总宿卫、辅政，后总南北二枢密院事，赐姓耶律"
     },
     {
       "id": "yelv-xiuge",
       "order": 10,
+      "groupId": "kangsong-shoubian",
       "role": "北院枢密使、南京留守，高梁河、岐沟关大破宋军，镇守南境"
     },
     {
       "id": "yelv-xiezhen",
       "order": 11,
+      "groupId": "kangsong-shoubian",
       "role": "北院枢密使，与休哥齐名，高梁河合击宋师、山西路擒杨继业"
+    }
+  ],
+  "relations": [
+    {
+      "source": "yelv-abaoji",
+      "target": "yelv-bei",
+      "type": "kin"
+    },
+    {
+      "source": "yelv-abaoji",
+      "target": "yelv-deguang",
+      "type": "kin"
+    },
+    {
+      "source": "shulv-ping",
+      "target": "yelv-abaoji",
+      "type": "kin"
+    },
+    {
+      "source": "shulv-ping",
+      "target": "yelv-deguang",
+      "type": "kin"
+    },
+    {
+      "source": "yelv-bei",
+      "target": "yelv-deguang",
+      "type": "kin"
+    },
+    {
+      "source": "xiao-chuo",
+      "target": "yelv-longxu",
+      "type": "kin"
+    },
+    {
+      "source": "yelv-abaoji",
+      "target": "han-yanhui",
+      "type": "ruler-subject"
+    },
+    {
+      "source": "xiao-chuo",
+      "target": "shi-fang",
+      "type": "ruler-subject"
+    },
+    {
+      "source": "xiao-chuo",
+      "target": "han-derang",
+      "type": "ruler-subject"
+    },
+    {
+      "source": "xiao-chuo",
+      "target": "yelv-xiuge",
+      "type": "ruler-subject"
+    },
+    {
+      "source": "xiao-chuo",
+      "target": "yelv-xiezhen",
+      "type": "ruler-subject"
+    },
+    {
+      "source": "yelv-longxu",
+      "target": "shi-fang",
+      "type": "ruler-subject"
+    },
+    {
+      "source": "yelv-longxu",
+      "target": "yelv-xiuge",
+      "type": "ruler-subject"
+    },
+    {
+      "source": "shi-fang",
+      "target": "yelv-xiezhen",
+      "type": "peer"
+    },
+    {
+      "source": "han-derang",
+      "target": "shi-fang",
+      "type": "peer"
     }
   ],
   "events": [
     "qidan-jianguo",
     "nanbeimian-guanzhi",
+    "gaolianghe-zhizhan",
+    "qigouguan-zhizhan",
     "chanyuan-zhimeng"
   ],
   "dynasties": [
@@ -279,6 +408,7 @@
     "overview",
     "members",
     "timeline",
+    "relations",
     "events"
   ],
   "defaultView": "overview",
@@ -296,6 +426,21 @@
     {
       "label": "承天太后与澶渊之盟",
       "event": "chanyuan-zhimeng",
+      "view": "events"
+    },
+    {
+      "label": "立国班子：阿保机、述律平与韩延徽",
+      "person": "yelv-abaoji",
+      "view": "relations"
+    },
+    {
+      "label": "圣宗初年：谁在辅政",
+      "person": "xiao-chuo",
+      "view": "relations"
+    },
+    {
+      "label": "高梁河与岐沟关：休哥、斜轸怎样守南境",
+      "event": "gaolianghe-zhizhan",
       "view": "events"
     }
   ],
@@ -337,6 +482,11 @@
         "liao"
       ],
       "gender": "male",
+      "activePlaces": [
+        "shangjing-liao",
+        "datong",
+        "beijing"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -386,6 +536,9 @@
         "liao"
       ],
       "gender": "female",
+      "activePlaces": [
+        "shangjing-liao"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -514,6 +667,12 @@
         "liao"
       ],
       "gender": "male",
+      "activePlaces": [
+        "shangjing-liao",
+        "taiyuan",
+        "yangcheng-baituan",
+        "kaifeng"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -645,6 +804,10 @@
         "liao"
       ],
       "gender": "female",
+      "activePlaces": [
+        "shangjing-liao",
+        "chanzhou"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -711,6 +874,12 @@
         "liao"
       ],
       "gender": "male",
+      "activePlaces": [
+        "qigouguan",
+        "chanzhou",
+        "beijing",
+        "shangjing-liao"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -823,6 +992,11 @@
         "liao"
       ],
       "gender": "male",
+      "activePlaces": [
+        "beijing",
+        "waqiaoguan",
+        "qigouguan"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -906,7 +1080,191 @@
       ]
     }
   ],
-  "resolvedRelations": [],
+  "resolvedRelations": [
+    {
+      "source": "yelv-abaoji",
+      "target": "yelv-deguang",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "父子，以德光为天下兵马大元帅，灭晋之役自将"
+      ],
+      "topicIds": [
+        "wudai"
+      ]
+    },
+    {
+      "source": "shulv-ping",
+      "target": "yelv-abaoji",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "太祖皇后，参与军事与用人决策"
+      ],
+      "topicIds": [
+        "wudai"
+      ]
+    },
+    {
+      "source": "shulv-ping",
+      "target": "yelv-deguang",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "母子，拥立德光继位并摄军国事"
+      ],
+      "topicIds": [
+        "wudai"
+      ]
+    },
+    {
+      "source": "yelv-abaoji",
+      "target": "han-yanhui",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "耶律阿保机召见韩延徽，命他参与军谋（《辽史》卷74：「太祖召與語，合上意，立命參軍事」）"
+      ],
+      "topicIds": [
+        "wudai"
+      ]
+    },
+    {
+      "source": "xiao-chuo",
+      "target": "yelv-longxu",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "母睿智皇后萧氏，奉遗诏摄政二十七年，统和二十七年崩"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "yelv-longxu",
+      "target": "yelv-xiuge",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "命休哥总南边事戍南京，歧沟破曹彬，封宋国王"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "xiao-chuo",
+      "target": "yelv-xiuge",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "承天太后称制，命总南面军务便宜从事"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "xiao-chuo",
+      "target": "han-derang",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "辅佐萧绰主政并总宿卫，赐姓耶律、名隆运"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "xiao-chuo",
+      "target": "yelv-xiezhen",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "统和中任北院枢密使，与韩德让共辅萧绰参决大政并屡领兵事"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "han-derang",
+      "target": "shi-fang",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "同僚辅政。「是时，昉与韩德让、耶律斜轸相友善，同心辅政，整析蠹弊，知无不言，务在息民薄赋，以故法度修明」；统和九年室昉荐德让自代不从。卷79·室昉传"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "shi-fang",
+      "target": "yelv-xiezhen",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "同僚辅政。「昉与韩德让、耶律斜轸相友善，同心辅政」，务在息民薄赋。卷79·室昉传"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "xiao-chuo",
+      "target": "shi-fang",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 983,
+      "notes": [
+        "君臣。统和元年室昉告老不许，进《尚书·无逸篇》以谏，太后闻而嘉奖；二年秋诏修诸岭路，昉发民夫二十万一日毕功；八年复请致政，太后遣阁门使李从训持诏劳问。卷79·室昉传"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "yelv-longxu",
+      "target": "shi-fang",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 991,
+      "notes": [
+        "君臣。统和九年正月乙酉枢密使监修国史室昉等进《实录》，赐物有差，手诏褒之加政事令；十二年七月辛酉病剧就第授中京留守加尚父。卷13·圣宗纪、卷79·室昉传"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "yelv-abaoji",
+      "target": "yelv-bei",
+      "type": "kin",
+      "directed": false,
+      "since": 916,
+      "notes": [
+        "父子。神册元年春立倍为皇太子，倍请先祀孔子，太祖建孔子庙诏皇太子春秋释奠；后从征乌古党项为先锋都统。卷72·义宗倍传"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "yelv-bei",
+      "target": "yelv-deguang",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "兄弟。倍知皇太后意欲立德光，与群臣请于太后而让位；太宗既立见疑，以东平为南京徙倍居之，尽迁其民，置卫士阴伺动静，倍遂浮海适唐。卷72·义宗倍传"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    }
+  ],
   "eventRecords": [
     {
       "id": "chanyuan-zhimeng",
@@ -982,6 +1340,64 @@
           }
         ]
       }
+    },
+    {
+      "id": "gaolianghe-zhizhan",
+      "name": "高梁河之战",
+      "display": "高梁河之战",
+      "kind": "point",
+      "type": "military",
+      "catalogs": [
+        "military",
+        "history"
+      ],
+      "scale": "battle",
+      "importance": 2,
+      "year": 979,
+      "yearAccuracy": "exact",
+      "yearNote": "宋史与辽史都系于七月癸未。宋太平兴国四年、辽乾亨元年，同是979。",
+      "place": "高梁河",
+      "placeIds": [
+        "beijing"
+      ],
+      "belligerents": [
+        "song",
+        "liao"
+      ],
+      "people": [
+        "zhao-guangyi",
+        "yelv-xiuge"
+      ],
+      "result": "宋师败绩，次日班师。辽方记休哥、斜轸横击，宋主仅以身免。燕云未入宋。",
+      "causes": [
+        "mie-beihan"
+      ],
+      "aliases": [
+        "高梁河之败",
+        "幽州之战"
+      ],
+      "dynasties": [
+        "liao",
+        "song"
+      ],
+      "desc": "太平兴国四年七月癸未，宋师与辽援军大战于高梁河，宋师败绩，次日班师。辽史记休哥、斜轸横击，宋主仅以身免，窃乘驴车遁去。燕云未入宋，宋从统一转入对辽失利。",
+      "sources": [
+        {
+          "work": "宋史",
+          "part": "卷4",
+          "kind": "classic"
+        },
+        {
+          "work": "辽史",
+          "part": "卷9",
+          "kind": "classic"
+        },
+        {
+          "work": "续资治通鉴",
+          "part": "卷10",
+          "kind": "classic"
+        }
+      ]
     },
     {
       "id": "nanbeimian-guanzhi",
@@ -1098,6 +1514,101 @@
           {
             "text": "耶律阿保机",
             "personId": "yelv-abaoji"
+          }
+        ]
+      }
+    },
+    {
+      "id": "qigouguan-zhizhan",
+      "name": "岐沟关之战",
+      "display": "岐沟关之战",
+      "kind": "point",
+      "type": "military",
+      "catalogs": [
+        "military",
+        "history"
+      ],
+      "scale": "battle",
+      "importance": 2,
+      "year": 986,
+      "yearAccuracy": "exact",
+      "yearNote": "《宋史·太宗纪》系岐沟关之败于雍熙三年五月庚午；辽为统和四年。",
+      "place": "岐沟关、拒马河、易州",
+      "placeIds": [
+        "qigouguan"
+      ],
+      "belligerents": [
+        "song",
+        "liao"
+      ],
+      "commanders": [
+        {
+          "id": "cao-bin",
+          "side": "song"
+        },
+        {
+          "id": "yelv-xiuge",
+          "side": "liao"
+        }
+      ],
+      "people": [
+        "xiao-chuo",
+        "yelv-xiezhen"
+      ],
+      "result": "曹彬东路军溃败，余部夜渡拒马河，退屯易州。",
+      "causes": [
+        "yongxi-beifa"
+      ],
+      "dynasties": [
+        "liao",
+        "song"
+      ],
+      "desc": "雍熙北伐时，宋军分路进兵：辽以耶律斜轸应对山西一路，耶律休哥则在涿州一带截断曹彬东路军的粮运。曹彬再进涿州，闻萧太后援军将至而撤兵，休哥追及围击。五月，宋军败于岐沟关，余众夜渡拒马河，退守易州。",
+      "sources": [
+        {
+          "work": "宋史",
+          "part": "卷005·太宗紀、卷258·曹彬傳",
+          "kind": "classic"
+        },
+        {
+          "work": "遼史",
+          "part": "卷11·聖宗紀、卷83·耶律休哥傳",
+          "kind": "classic"
+        }
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "耶律斜轸",
+            "personId": "yelv-xiezhen"
+          },
+          {
+            "text": "耶律休哥",
+            "personId": "yelv-xiuge"
+          },
+          {
+            "text": "曹彬",
+            "personId": "cao-bin"
+          },
+          {
+            "text": "萧太后",
+            "personId": "xiao-chuo"
+          },
+          {
+            "text": "雍熙北伐",
+            "kind": "event",
+            "id": "yongxi-beifa"
+          },
+          {
+            "text": "岐沟关",
+            "kind": "place",
+            "id": "qigouguan"
+          }
+        ],
+        "result": [
+          {
+            "text": "曹彬",
+            "personId": "cao-bin"
           }
         ]
       }

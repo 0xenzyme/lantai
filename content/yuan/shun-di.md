@@ -14,6 +14,10 @@ birth: 1320
 birthAccuracy: exact
 death: 1370
 deathAccuracy: exact
+activePlaces:
+  - beijing
+  - shangdu-yuan
+  - guilin
 title: 元朝末帝
 tags:
   - 元

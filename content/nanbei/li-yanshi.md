@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: 530
 deathAccuracy: approx
 deathNote: 见害系于尔朱兆入洛。兆入洛在永安三年（530）。传无月日，作政变年，非寿数。据「尒朱兆入洛，乘輿幽縶，以延寔外戚，見害於州館」raw/北朝/魏書/卷83下.md:74
+activePlaces:
+  - luoyang
 title: 庄帝元舅，州馆见害
 sources:
   - work: 魏书
@@ -37,6 +39,19 @@ experiences:
       - work: 魏书
         part: 卷083下·外戚下
         kind: classic
+  - id: li-yanshi-taibao
+    label: 拜太保封濮阳王，抗表固辞
+    year: 528
+    yearAccuracy: exact
+    note: 孝庄帝即位，以元舅之尊超授侍中、太保，封濮阳郡王；延寔以太保犯祖讳、王爵非庶姓所宜，抗表固辞，徙封濮阳郡公，改授太傅。
+    sources:
+      - work: 魏书
+        part: 卷083下·外戚下
+        kind: classic
+      - work: 资治通鉴
+        part: 卷152·梁纪八
+        kind: classic
+    personalActivity: true
 ---
 
 李延寔字禧，陇西人，尚书仆射李冲长子。性温良，少为太子舍人。世宗初袭父爵清泉县侯，历左将军、光州刺史。孝庄帝即位，以元舅之尊超授侍中、太保，封濮阳郡王。延寔以太保犯祖讳，又以王爵非庶姓所宜，抗表固辞，改封濮阳郡公，改授太傅；寻转司徒公，出为使持节、侍中、太傅、录尚书事、青州刺史，仍领山东要寄。史称其不尚浮华，在藩多循吏仪，未尝以戚里身份干预台省铨授。

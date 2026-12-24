@@ -77,6 +77,7 @@ experiences:
       - work: 宋史
         part: 卷二百七十二·列传第三十一·杨业
         kind: classic
+    personalActivity: true
   - id: yongxi-beifa
     label: 雍熙西路拔四州，奸监逼战陈家谷力竭殉国
     yearAccuracy: unknown

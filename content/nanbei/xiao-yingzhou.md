@@ -14,6 +14,9 @@ birthAccuracy: approx
 birthNote: 生年无史料直书，由卒年与享年虚岁上推。据「十二月壬寅夜，卒」raw/南朝/南齊書/卷38.md:94
 death: 501
 deathAccuracy: exact
+activePlaces:
+  - jiangling
+  - zhenjiang
 title: 齐末与萧衍共起兵，中兴而卒
 sources:
   - work: 南齐书
@@ -27,20 +30,22 @@ experiences:
     label: 斩刘山阳定荆
     year: 500
     yearAccuracy: exact
+    note: 与梁王定契，伏兵斩山阳于江津。
     sources:
       - work: 南齐书
         part: 卷038·萧赤斧子颖胄
         kind: classic
-    note: 与梁王定契，伏兵斩山阳于江津。
+    personalActivity: true
   - id: xiao-yingzhou-ling
     label: 迎和帝于江陵
     year: 501
     yearAccuracy: exact
+    note: 加尚书令，依建康宫置五省，尊号改元。
     sources:
       - work: 南齐书
         part: 卷038·萧赤斧子颖胄
         kind: classic
-    note: 加尚书令，依建康宫置五省，尊号改元。
+    personalActivity: true
   - id: xiao-yingzhou-si
     label: 中兴元年夜卒
     year: 501

@@ -11,9 +11,12 @@ categories:
   - rebel
 primary: official
 birthAccuracy: unknown
+birthPlaceId: taiyuan
 death: 251
 deathAccuracy: exact
 deathNote: 淮南兵败，凌至项，饮药死，承嘉平三年叙事系年。
+activePlaces:
+  - yangzhou
 title: 魏太尉，淮南一叛主谋
 tags:
   - 三国
@@ -54,6 +57,7 @@ experiences:
       - work: 三国志
         part: 魏书·王毌丘诸葛邓钟传
         kind: classic
+    personalActivity: true
   - id: huainan-sanpan
     label: 淮南一叛
     yearAccuracy: unknown

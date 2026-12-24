@@ -61,22 +61,10 @@
         "personId": "deng-yu"
       }
     ],
-    "member:ma-cheng": [
-      {
-        "text": "全椒侯",
-        "personId": "ma-cheng"
-      }
-    ],
     "member:wu-han": [
       {
         "text": "广平侯",
         "personId": "wu-han"
-      }
-    ],
-    "member:wang-liang": [
-      {
-        "text": "阜成侯",
-        "personId": "wang-liang"
       }
     ],
     "member:jia-fu-junwen": [
@@ -85,16 +73,28 @@
         "personId": "jia-fu-junwen"
       }
     ],
-    "member:chen-jun": [
-      {
-        "text": "祝阿侯",
-        "personId": "chen-jun"
-      }
-    ],
     "member:geng-yan": [
       {
         "text": "好畤侯",
         "personId": "geng-yan"
+      }
+    ],
+    "member:jing-dan": [
+      {
+        "text": "栎阳侯",
+        "personId": "jing-dan"
+      }
+    ],
+    "member:ge-yan": [
+      {
+        "text": "安平侯",
+        "personId": "ge-yan"
+      }
+    ],
+    "member:wan-xiu": [
+      {
+        "text": "槐里侯",
+        "personId": "wan-xiu"
       }
     ],
     "member:kou-xun": [
@@ -103,16 +103,64 @@
         "personId": "kou-xun"
       }
     ],
-    "member:fu-jun": [
+    "member:yao-qi": [
       {
-        "text": "昆阳侯",
-        "personId": "fu-jun"
+        "text": "安成侯",
+        "personId": "yao-qi"
+      }
+    ],
+    "member:zang-gong": [
+      {
+        "text": "朗陵侯",
+        "personId": "zang-gong"
+      }
+    ],
+    "member:pi-tong": [
+      {
+        "text": "灵寿侯",
+        "personId": "pi-tong"
       }
     ],
     "member:jian-tan": [
       {
         "text": "合肥侯",
         "personId": "jian-tan"
+      }
+    ],
+    "member:fu-jun": [
+      {
+        "text": "昆阳侯",
+        "personId": "fu-jun"
+      }
+    ],
+    "member:jia-zun": [
+      {
+        "text": "颍阳侯",
+        "personId": "jia-zun"
+      }
+    ],
+    "member:ma-wu": [
+      {
+        "text": "杨虚侯",
+        "personId": "ma-wu"
+      }
+    ],
+    "member:ma-cheng": [
+      {
+        "text": "全椒侯",
+        "personId": "ma-cheng"
+      }
+    ],
+    "member:wang-liang": [
+      {
+        "text": "阜成侯",
+        "personId": "wang-liang"
+      }
+    ],
+    "member:chen-jun": [
+      {
+        "text": "祝阿侯",
+        "personId": "chen-jun"
       }
     ],
     "member:wang-ba": [
@@ -127,64 +175,16 @@
         "personId": "ren-guang"
       }
     ],
-    "member:jia-zun": [
-      {
-        "text": "颍阳侯",
-        "personId": "jia-zun"
-      }
-    ],
     "member:li-zhong": [
       {
         "text": "中水侯",
         "personId": "li-zhong"
       }
     ],
-    "member:jing-dan": [
-      {
-        "text": "栎阳侯",
-        "personId": "jing-dan"
-      }
-    ],
-    "member:wan-xiu": [
-      {
-        "text": "槐里侯",
-        "personId": "wan-xiu"
-      }
-    ],
-    "member:ge-yan": [
-      {
-        "text": "安平侯",
-        "personId": "ge-yan"
-      }
-    ],
-    "member:pi-tong": [
-      {
-        "text": "灵寿侯",
-        "personId": "pi-tong"
-      }
-    ],
-    "member:yao-qi": [
-      {
-        "text": "安成侯",
-        "personId": "yao-qi"
-      }
-    ],
     "member:geng-chun": [
       {
         "text": "东光侯",
         "personId": "geng-chun"
-      }
-    ],
-    "member:zang-gong": [
-      {
-        "text": "朗陵侯",
-        "personId": "zang-gong"
-      }
-    ],
-    "member:ma-wu": [
-      {
-        "text": "杨虚侯",
-        "personId": "ma-wu"
       }
     ],
     "member:liu-xiu": [
@@ -200,149 +200,242 @@
   "name": "云台二十八将",
   "category": "military",
   "listType": "roster",
-  "listBasis": "依《后汉书》卷二十二篇末次序，起于邓禹，终于刘隆。王常、李通、窦融、卓茂另有画像，卷中明言在二十八将之外。",
+  "listBasis": "依《后汉书》卷二十二篇末所记二十八将的次序与官爵选录，起于邓禹，终于刘隆；王常、李通、窦融、卓茂另有画像，卷中明言在二十八将之外。各人职衔后括注篇末次序，阅读顺序则按篇末所列官爵归类，以便同类对照。",
   "summary": "汉明帝永平年间图画于南宫云台的二十八位东汉开国功臣，涵盖辅政谋臣邓禹与统兵征伐的吴汉、冯异、耿弇、寇恂、岑彭等将帅，依《后汉书》次序起于邓禹、终于刘隆。",
   "featuredOrder": 31,
+  "memberGroups": [
+    {
+      "id": "taifu-dasima",
+      "name": "太傅与大司马",
+      "basis": "邓禹官太傅，吴汉官大司马，在篇末名录中分居第一、第三。",
+      "sources": [
+        {
+          "work": "后汉书",
+          "part": "卷二十二《朱景王杜马刘傅坚马列传》篇末功臣次序",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "da-chonghao-jiangjun",
+      "name": "大将军与前后左右将军",
+      "basis": "贾复为左将军，万修为右将军；耿弇、杜茂、景丹、岑彭、冯异、朱祐、盖延七人以大将军为号：建威、骠骑、征南、征西、建义、虎牙。",
+      "sources": [
+        {
+          "work": "后汉书",
+          "part": "卷二十二《朱景王杜马刘傅坚马列传》篇末功臣次序",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "qing-xiaowei",
+      "name": "列卿、校尉与左曹",
+      "basis": "寇恂官执金吾，铫期官卫尉，臧宫官城门校尉，邳彤官太常，坚镡为左曹。",
+      "sources": [
+        {
+          "work": "后汉书",
+          "part": "卷二十二《朱景王杜马刘傅坚马列传》篇末功臣次序",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "zhuhao-jiangjun",
+      "name": "诸号将军",
+      "basis": "傅俊为积弩将军，祭遵为征虏将军，刘植为骁骑将军，马武为捕虏将军，刘隆为骠骑将军，各以所加将军号见称。",
+      "sources": [
+        {
+          "work": "后汉书",
+          "part": "卷二十二《朱景王杜马刘傅坚马列传》篇末功臣次序",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "junguo-shouyin",
+      "name": "郡国守尹",
+      "basis": "马成为中山太守，王梁为河南尹，陈俊为琅邪太守，王霸为上谷太守，任光为信都太守，李忠为豫章太守，耿纯为东郡太守。",
+      "sources": [
+        {
+          "work": "后汉书",
+          "part": "卷二十二《朱景王杜马刘傅坚马列传》篇末功臣次序",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "members": [
     {
       "id": "deng-yu",
       "order": 1,
-      "role": "太傅，高密侯"
-    },
-    {
-      "id": "ma-cheng",
-      "order": 2,
-      "role": "中山太守，全椒侯"
+      "groupId": "taifu-dasima",
+      "featured": true,
+      "role": "太傅，高密侯（二十八将第一）"
     },
     {
       "id": "wu-han",
-      "order": 3,
-      "role": "大司马，广平侯"
-    },
-    {
-      "id": "wang-liang",
-      "order": 4,
-      "role": "河南尹，阜成侯"
+      "order": 2,
+      "groupId": "taifu-dasima",
+      "featured": true,
+      "role": "大司马，广平侯（二十八将第三）"
     },
     {
       "id": "jia-fu-junwen",
-      "order": 5,
-      "role": "左将军，胶东侯"
-    },
-    {
-      "id": "chen-jun",
-      "order": 6,
-      "role": "琅邪太守，祝阿侯"
+      "order": 3,
+      "groupId": "da-chonghao-jiangjun",
+      "role": "左将军，胶东侯（二十八将第五）"
     },
     {
       "id": "geng-yan",
-      "order": 7,
-      "role": "建威大将军，好畤侯"
+      "order": 4,
+      "groupId": "da-chonghao-jiangjun",
+      "role": "建威大将军，好畤侯（二十八将第七）"
     },
     {
       "id": "du-mao",
-      "order": 8,
-      "role": "骠骑大将军，参蘧侯"
-    },
-    {
-      "id": "kou-xun",
-      "order": 9,
-      "role": "执金吾，雍奴侯"
-    },
-    {
-      "id": "fu-jun",
-      "order": 10,
-      "role": "积弩将军，昆阳侯"
-    },
-    {
-      "id": "cen-peng",
-      "order": 11,
-      "role": "征南大将军，舞阳侯"
-    },
-    {
-      "id": "jian-tan",
-      "order": 12,
-      "role": "左曹，合肥侯"
-    },
-    {
-      "id": "feng-yi",
-      "order": 13,
-      "role": "征西大将军，阳夏侯"
-    },
-    {
-      "id": "wang-ba",
-      "order": 14,
-      "role": "上谷太守，淮陵侯"
-    },
-    {
-      "id": "zhu-you",
-      "order": 15,
-      "role": "建义大将军，鬲侯"
-    },
-    {
-      "id": "ren-guang",
-      "order": 16,
-      "role": "信都太守，阿陵侯"
-    },
-    {
-      "id": "jia-zun",
-      "order": 17,
-      "role": "征虏将军，颍阳侯"
-    },
-    {
-      "id": "li-zhong",
-      "order": 18,
-      "role": "豫章太守，中水侯"
+      "order": 5,
+      "groupId": "da-chonghao-jiangjun",
+      "role": "骠骑大将军，参蘧侯（二十八将第八）"
     },
     {
       "id": "jing-dan",
-      "order": 19,
-      "role": "骠骑大将军，栎阳侯"
+      "order": 6,
+      "groupId": "da-chonghao-jiangjun",
+      "role": "骠骑大将军，栎阳侯（二十八将第十九）"
     },
     {
-      "id": "wan-xiu",
-      "order": 20,
-      "role": "右将军，槐里侯"
+      "id": "cen-peng",
+      "order": 7,
+      "groupId": "da-chonghao-jiangjun",
+      "role": "征南大将军，舞阳侯（二十八将第十一）"
+    },
+    {
+      "id": "feng-yi",
+      "order": 8,
+      "groupId": "da-chonghao-jiangjun",
+      "featured": true,
+      "role": "征西大将军，阳夏侯（二十八将第十三）"
+    },
+    {
+      "id": "zhu-you",
+      "order": 9,
+      "groupId": "da-chonghao-jiangjun",
+      "role": "建义大将军，鬲侯（二十八将第十五）"
     },
     {
       "id": "ge-yan",
-      "order": 21,
-      "role": "虎牙大将军，安平侯"
+      "order": 10,
+      "groupId": "da-chonghao-jiangjun",
+      "role": "虎牙大将军，安平侯（二十八将第二十一）"
     },
     {
-      "id": "pi-tong",
-      "order": 22,
-      "role": "太常，灵寿侯"
+      "id": "wan-xiu",
+      "order": 11,
+      "groupId": "da-chonghao-jiangjun",
+      "role": "右将军，槐里侯（二十八将第二十）"
+    },
+    {
+      "id": "kou-xun",
+      "order": 12,
+      "groupId": "qing-xiaowei",
+      "role": "执金吾，雍奴侯（二十八将第九）"
     },
     {
       "id": "yao-qi",
-      "order": 23,
-      "role": "卫尉，安成侯"
-    },
-    {
-      "id": "liu-zhi-boxian",
-      "order": 24,
-      "role": "骁骑将军，昌成侯"
-    },
-    {
-      "id": "geng-chun",
-      "order": 25,
-      "role": "东郡太守，东光侯"
+      "order": 13,
+      "groupId": "qing-xiaowei",
+      "role": "卫尉，安成侯（二十八将第二十三）"
     },
     {
       "id": "zang-gong",
-      "order": 26,
-      "role": "城门校尉，朗陵侯"
+      "order": 14,
+      "groupId": "qing-xiaowei",
+      "role": "城门校尉，朗陵侯（二十八将第二十六）"
+    },
+    {
+      "id": "pi-tong",
+      "order": 15,
+      "groupId": "qing-xiaowei",
+      "role": "太常，灵寿侯（二十八将第二十二）"
+    },
+    {
+      "id": "jian-tan",
+      "order": 16,
+      "groupId": "qing-xiaowei",
+      "role": "左曹，合肥侯（二十八将第十二）"
+    },
+    {
+      "id": "fu-jun",
+      "order": 17,
+      "groupId": "zhuhao-jiangjun",
+      "role": "积弩将军，昆阳侯（二十八将第十）"
+    },
+    {
+      "id": "jia-zun",
+      "order": 18,
+      "groupId": "zhuhao-jiangjun",
+      "role": "征虏将军，颍阳侯（二十八将第十七）"
+    },
+    {
+      "id": "liu-zhi-boxian",
+      "order": 19,
+      "groupId": "zhuhao-jiangjun",
+      "role": "骁骑将军，昌成侯（二十八将第二十四）"
     },
     {
       "id": "ma-wu",
-      "order": 27,
-      "role": "捕虏将军，杨虚侯"
+      "order": 20,
+      "groupId": "zhuhao-jiangjun",
+      "role": "捕虏将军，杨虚侯（二十八将第二十七）"
     },
     {
       "id": "liu-long",
+      "order": 21,
+      "groupId": "zhuhao-jiangjun",
+      "role": "骠骑将军，慎侯（二十八将第二十八）"
+    },
+    {
+      "id": "ma-cheng",
+      "order": 22,
+      "groupId": "junguo-shouyin",
+      "role": "中山太守，全椒侯（二十八将第二）"
+    },
+    {
+      "id": "wang-liang",
+      "order": 23,
+      "groupId": "junguo-shouyin",
+      "role": "河南尹，阜成侯（二十八将第四）"
+    },
+    {
+      "id": "chen-jun",
+      "order": 24,
+      "groupId": "junguo-shouyin",
+      "role": "琅邪太守，祝阿侯（二十八将第六）"
+    },
+    {
+      "id": "wang-ba",
+      "order": 25,
+      "groupId": "junguo-shouyin",
+      "role": "上谷太守，淮陵侯（二十八将第十四）"
+    },
+    {
+      "id": "ren-guang",
+      "order": 26,
+      "groupId": "junguo-shouyin",
+      "role": "信都太守，阿陵侯（二十八将第十六）"
+    },
+    {
+      "id": "li-zhong",
+      "order": 27,
+      "groupId": "junguo-shouyin",
+      "role": "豫章太守，中水侯（二十八将第十八）"
+    },
+    {
+      "id": "geng-chun",
       "order": 28,
-      "role": "骠骑将军，慎侯"
+      "groupId": "junguo-shouyin",
+      "role": "东郡太守，东光侯（二十八将第二十五）"
     }
   ],
   "relatedPeople": [
@@ -376,6 +469,626 @@
       "source": "feng-yi",
       "target": "liu-long",
       "type": "peer"
+    },
+    {
+      "source": "liu-xiu",
+      "target": "ma-cheng",
+      "type": "ruler-subject"
+    },
+    {
+      "source": "liu-xiu",
+      "target": "wu-han",
+      "type": "ruler-subject"
+    },
+    {
+      "source": "liu-xiu",
+      "target": "wang-liang",
+      "type": "ruler-subject"
+    },
+    {
+      "source": "liu-xiu",
+      "target": "jia-fu-junwen",
+      "type": "ruler-subject"
+    },
+    {
+      "source": "liu-xiu",
+      "target": "chen-jun",
+      "type": "ruler-subject"
+    },
+    {
+      "source": "liu-xiu",
+      "target": "geng-yan",
+      "type": "ruler-subject"
+    },
+    {
+      "source": "liu-xiu",
+      "target": "du-mao",
+      "type": "ruler-subject"
+    },
+    {
+      "source": "liu-xiu",
+      "target": "kou-xun",
+      "type": "ruler-subject"
+    },
+    {
+      "source": "liu-xiu",
+      "target": "fu-jun",
+      "type": "ruler-subject"
+    },
+    {
+      "source": "liu-xiu",
+      "target": "cen-peng",
+      "type": "ruler-subject"
+    },
+    {
+      "source": "liu-xiu",
+      "target": "jian-tan",
+      "type": "ruler-subject"
+    },
+    {
+      "source": "liu-xiu",
+      "target": "feng-yi",
+      "type": "ruler-subject"
+    },
+    {
+      "source": "liu-xiu",
+      "target": "wang-ba",
+      "type": "ruler-subject"
+    },
+    {
+      "source": "liu-xiu",
+      "target": "zhu-you",
+      "type": "ruler-subject"
+    },
+    {
+      "source": "liu-xiu",
+      "target": "ren-guang",
+      "type": "ruler-subject"
+    },
+    {
+      "source": "liu-xiu",
+      "target": "jia-zun",
+      "type": "ruler-subject"
+    },
+    {
+      "source": "liu-xiu",
+      "target": "li-zhong",
+      "type": "ruler-subject"
+    },
+    {
+      "source": "liu-xiu",
+      "target": "jing-dan",
+      "type": "ruler-subject"
+    },
+    {
+      "source": "liu-xiu",
+      "target": "wan-xiu",
+      "type": "ruler-subject"
+    },
+    {
+      "source": "liu-xiu",
+      "target": "ge-yan",
+      "type": "ruler-subject"
+    },
+    {
+      "source": "liu-xiu",
+      "target": "pi-tong",
+      "type": "ruler-subject"
+    },
+    {
+      "source": "liu-xiu",
+      "target": "yao-qi",
+      "type": "ruler-subject"
+    },
+    {
+      "source": "liu-xiu",
+      "target": "liu-zhi-boxian",
+      "type": "ruler-subject"
+    },
+    {
+      "source": "liu-xiu",
+      "target": "geng-chun",
+      "type": "ruler-subject"
+    },
+    {
+      "source": "liu-xiu",
+      "target": "zang-gong",
+      "type": "ruler-subject"
+    },
+    {
+      "source": "liu-xiu",
+      "target": "liu-long",
+      "type": "ruler-subject"
+    },
+    {
+      "source": "deng-yu",
+      "target": "wu-han",
+      "type": "peer"
+    },
+    {
+      "source": "deng-yu",
+      "target": "jia-fu-junwen",
+      "type": "peer"
+    },
+    {
+      "source": "deng-yu",
+      "target": "kou-xun",
+      "type": "peer"
+    },
+    {
+      "source": "deng-yu",
+      "target": "feng-yi",
+      "type": "peer"
+    },
+    {
+      "source": "deng-yu",
+      "target": "ge-yan",
+      "type": "peer"
+    },
+    {
+      "source": "deng-yu",
+      "target": "yao-qi",
+      "type": "peer"
+    },
+    {
+      "source": "deng-yu",
+      "target": "ma-wu",
+      "type": "peer"
+    },
+    {
+      "source": "ma-cheng",
+      "target": "wu-han",
+      "type": "peer"
+    },
+    {
+      "source": "ma-cheng",
+      "target": "zhu-you",
+      "type": "peer"
+    },
+    {
+      "source": "wu-han",
+      "target": "zhu-you",
+      "type": "peer"
+    },
+    {
+      "source": "wu-han",
+      "target": "zang-gong",
+      "type": "peer"
+    },
+    {
+      "source": "wang-liang",
+      "target": "wu-han",
+      "type": "peer"
+    },
+    {
+      "source": "jia-fu-junwen",
+      "target": "zhu-you",
+      "type": "peer"
+    },
+    {
+      "source": "jia-fu-junwen",
+      "target": "zang-gong",
+      "type": "peer"
+    },
+    {
+      "source": "chen-jun",
+      "target": "wu-han",
+      "type": "peer"
+    },
+    {
+      "source": "chen-jun",
+      "target": "geng-yan",
+      "type": "peer"
+    },
+    {
+      "source": "chen-jun",
+      "target": "du-mao",
+      "type": "peer"
+    },
+    {
+      "source": "chen-jun",
+      "target": "jian-tan",
+      "type": "peer"
+    },
+    {
+      "source": "geng-yan",
+      "target": "wu-han",
+      "type": "peer"
+    },
+    {
+      "source": "geng-yan",
+      "target": "jia-fu-junwen",
+      "type": "peer"
+    },
+    {
+      "source": "geng-yan",
+      "target": "kou-xun",
+      "type": "peer"
+    },
+    {
+      "source": "geng-yan",
+      "target": "jian-tan",
+      "type": "peer"
+    },
+    {
+      "source": "geng-yan",
+      "target": "zhu-you",
+      "type": "peer"
+    },
+    {
+      "source": "geng-yan",
+      "target": "jia-zun",
+      "type": "peer"
+    },
+    {
+      "source": "geng-yan",
+      "target": "jing-dan",
+      "type": "peer"
+    },
+    {
+      "source": "geng-yan",
+      "target": "zang-gong",
+      "type": "peer"
+    },
+    {
+      "source": "geng-yan",
+      "target": "ma-wu",
+      "type": "peer"
+    },
+    {
+      "source": "du-mao",
+      "target": "wu-han",
+      "type": "peer"
+    },
+    {
+      "source": "du-mao",
+      "target": "wang-liang",
+      "type": "peer"
+    },
+    {
+      "source": "du-mao",
+      "target": "kou-xun",
+      "type": "peer"
+    },
+    {
+      "source": "du-mao",
+      "target": "jian-tan",
+      "type": "peer"
+    },
+    {
+      "source": "du-mao",
+      "target": "wang-ba",
+      "type": "peer"
+    },
+    {
+      "source": "du-mao",
+      "target": "zhu-you",
+      "type": "peer"
+    },
+    {
+      "source": "du-mao",
+      "target": "ma-wu",
+      "type": "peer"
+    },
+    {
+      "source": "du-mao",
+      "target": "liu-long",
+      "type": "peer"
+    },
+    {
+      "source": "kou-xun",
+      "target": "wang-liang",
+      "type": "peer"
+    },
+    {
+      "source": "fu-jun",
+      "target": "jia-fu-junwen",
+      "type": "peer"
+    },
+    {
+      "source": "fu-jun",
+      "target": "wang-ba",
+      "type": "peer"
+    },
+    {
+      "source": "fu-jun",
+      "target": "zang-gong",
+      "type": "peer"
+    },
+    {
+      "source": "cen-peng",
+      "target": "wu-han",
+      "type": "peer"
+    },
+    {
+      "source": "cen-peng",
+      "target": "jia-fu-junwen",
+      "type": "peer"
+    },
+    {
+      "source": "cen-peng",
+      "target": "geng-yan",
+      "type": "peer"
+    },
+    {
+      "source": "cen-peng",
+      "target": "fu-jun",
+      "type": "peer"
+    },
+    {
+      "source": "cen-peng",
+      "target": "feng-yi",
+      "type": "peer"
+    },
+    {
+      "source": "cen-peng",
+      "target": "zhu-you",
+      "type": "peer"
+    },
+    {
+      "source": "cen-peng",
+      "target": "jia-zun",
+      "type": "peer"
+    },
+    {
+      "source": "cen-peng",
+      "target": "ge-yan",
+      "type": "peer"
+    },
+    {
+      "source": "cen-peng",
+      "target": "liu-zhi-boxian",
+      "type": "peer"
+    },
+    {
+      "source": "cen-peng",
+      "target": "zang-gong",
+      "type": "peer"
+    },
+    {
+      "source": "cen-peng",
+      "target": "liu-long",
+      "type": "peer"
+    },
+    {
+      "source": "jian-tan",
+      "target": "wu-han",
+      "type": "peer"
+    },
+    {
+      "source": "jian-tan",
+      "target": "wang-ba",
+      "type": "peer"
+    },
+    {
+      "source": "jian-tan",
+      "target": "zhu-you",
+      "type": "peer"
+    },
+    {
+      "source": "jian-tan",
+      "target": "wan-xiu",
+      "type": "peer"
+    },
+    {
+      "source": "jian-tan",
+      "target": "yao-qi",
+      "type": "peer"
+    },
+    {
+      "source": "jian-tan",
+      "target": "liu-zhi-boxian",
+      "type": "peer"
+    },
+    {
+      "source": "jian-tan",
+      "target": "zang-gong",
+      "type": "peer"
+    },
+    {
+      "source": "jian-tan",
+      "target": "ma-wu",
+      "type": "peer"
+    },
+    {
+      "source": "feng-yi",
+      "target": "kou-xun",
+      "type": "peer"
+    },
+    {
+      "source": "feng-yi",
+      "target": "jian-tan",
+      "type": "peer"
+    },
+    {
+      "source": "feng-yi",
+      "target": "jia-zun",
+      "type": "peer"
+    },
+    {
+      "source": "wang-ba",
+      "target": "wu-han",
+      "type": "peer"
+    },
+    {
+      "source": "wang-ba",
+      "target": "zhu-you",
+      "type": "peer"
+    },
+    {
+      "source": "wang-ba",
+      "target": "zang-gong",
+      "type": "peer"
+    },
+    {
+      "source": "ren-guang",
+      "target": "wan-xiu",
+      "type": "peer"
+    },
+    {
+      "source": "jia-zun",
+      "target": "jian-tan",
+      "type": "peer"
+    },
+    {
+      "source": "jia-zun",
+      "target": "wang-ba",
+      "type": "peer"
+    },
+    {
+      "source": "jia-zun",
+      "target": "zhu-you",
+      "type": "peer"
+    },
+    {
+      "source": "jia-zun",
+      "target": "jing-dan",
+      "type": "peer"
+    },
+    {
+      "source": "jia-zun",
+      "target": "liu-zhi-boxian",
+      "type": "peer"
+    },
+    {
+      "source": "jia-zun",
+      "target": "ma-wu",
+      "type": "peer"
+    },
+    {
+      "source": "li-zhong",
+      "target": "ren-guang",
+      "type": "peer"
+    },
+    {
+      "source": "li-zhong",
+      "target": "wan-xiu",
+      "type": "peer"
+    },
+    {
+      "source": "jing-dan",
+      "target": "wu-han",
+      "type": "peer"
+    },
+    {
+      "source": "jing-dan",
+      "target": "kou-xun",
+      "type": "peer"
+    },
+    {
+      "source": "jing-dan",
+      "target": "zhu-you",
+      "type": "peer"
+    },
+    {
+      "source": "ge-yan",
+      "target": "ma-cheng",
+      "type": "peer"
+    },
+    {
+      "source": "ge-yan",
+      "target": "wu-han",
+      "type": "peer"
+    },
+    {
+      "source": "ge-yan",
+      "target": "wang-liang",
+      "type": "peer"
+    },
+    {
+      "source": "ge-yan",
+      "target": "jian-tan",
+      "type": "peer"
+    },
+    {
+      "source": "ge-yan",
+      "target": "wang-ba",
+      "type": "peer"
+    },
+    {
+      "source": "ge-yan",
+      "target": "jia-zun",
+      "type": "peer"
+    },
+    {
+      "source": "ge-yan",
+      "target": "ma-wu",
+      "type": "peer"
+    },
+    {
+      "source": "ge-yan",
+      "target": "liu-long",
+      "type": "peer"
+    },
+    {
+      "source": "pi-tong",
+      "target": "ren-guang",
+      "type": "peer"
+    },
+    {
+      "source": "liu-zhi-boxian",
+      "target": "wang-ba",
+      "type": "peer"
+    },
+    {
+      "source": "geng-chun",
+      "target": "wu-han",
+      "type": "peer"
+    },
+    {
+      "source": "geng-chun",
+      "target": "geng-yan",
+      "type": "peer"
+    },
+    {
+      "source": "geng-chun",
+      "target": "jian-tan",
+      "type": "peer"
+    },
+    {
+      "source": "geng-chun",
+      "target": "liu-zhi-boxian",
+      "type": "peer"
+    },
+    {
+      "source": "zang-gong",
+      "target": "zhu-you",
+      "type": "peer"
+    },
+    {
+      "source": "ma-wu",
+      "target": "wu-han",
+      "type": "peer"
+    },
+    {
+      "source": "ma-wu",
+      "target": "wang-ba",
+      "type": "peer"
+    },
+    {
+      "source": "ma-wu",
+      "target": "zang-gong",
+      "type": "peer"
+    },
+    {
+      "source": "liu-long",
+      "target": "wu-han",
+      "type": "peer"
+    },
+    {
+      "source": "liu-long",
+      "target": "wang-ba",
+      "type": "peer"
+    },
+    {
+      "source": "liu-long",
+      "target": "ma-wu",
+      "type": "peer"
+    },
+    {
+      "source": "jia-fu-junwen",
+      "target": "kou-xun",
+      "type": "rival"
     }
   ],
   "events": [
@@ -393,6 +1106,28 @@
     "events"
   ],
   "defaultView": "overview",
+  "path": [
+    {
+      "label": "刘秀与诸将：君臣关系一览",
+      "person": "liu-xiu",
+      "view": "relations"
+    },
+    {
+      "label": "邓禹所荐：吴汉与寇恂",
+      "person": "deng-yu",
+      "view": "relations"
+    },
+    {
+      "label": "贾复与寇恂：光武怎样为他们解忿",
+      "person": "jia-fu-junwen",
+      "view": "relations"
+    },
+    {
+      "label": "光武即位",
+      "event": "guangwu-dengji",
+      "view": "events"
+    }
+  ],
   "sources": [
     {
       "work": "后汉书",
@@ -473,73 +1208,6 @@
       "aliases": [
         "邓禹",
         "高密侯"
-      ]
-    },
-    {
-      "id": "ma-cheng",
-      "name": "马成",
-      "display": "马成",
-      "birthAccuracy": "unknown",
-      "death": 56,
-      "deathAccuracy": "disputed",
-      "deathNote": "后汉书本传直书「三十二年卒」，然建武纪元止三十一年（55），三十二年即中元元年（56），传犹追计建武之年；袁宏后汉纪卷8则将「全椒侯马成薨」系于建武二十八年（52）之末，与本传相歧。两说皆可征，标disputed，姑从本传系56。",
-      "title": "云台将，围舒定江淮，缮塞备北边",
-      "bio": "马成字君迁，南阳棘阳人。少为县吏。更始元年（23）三月，世祖与诸将略地颍川，棘阳人马成从世祖，以成为安集掾，调守郏令。及世祖讨河北，成即弃官步负，追及于蒲阳，以为期门，从征伐。世祖即位，再迁护军都尉。\n\n建武四年（28），拜扬武将军，督诛虏将军刘隆、振威将军宋登、射声校尉王赏，发会稽、丹阳、九江、六安四郡兵击李宪；时帝幸寿春，设坛场，祖礼遣之。成进围宪于舒，令诸军各深沟高垒，宪数挑战，成坚壁不出，守之岁余。至六年春（30），城中食尽，乃攻之，遂屠舒，斩李宪，尽平江淮地，七年夏封平舒侯。八年，从征破隗嚣，以为天水太守，将军如故，冬征还京师。来歙遇刺，帝以成守中郎将代之，率武威将军刘尚等破河池，遂平武都；时先零诸种羌数万人屯聚寇钞，拒浩亹隘，成与马援深入讨击，大破之，徙降羌置天水、陇西、扶风。其后大司空李通罢，以成行大司空事，居府如真，数月复拜扬武将军。\n\n建武十四年（38），屯常山、中山以备北边，并领建义大将军朱祐营；又代骠骑大将军杜茂缮治障塞，自西河至渭桥，河上至安邑，太原至井陉，中山至邺，皆筑保壁，起烽燧，十里一候。在事五六年，帝以成勤劳，征还京师，边人多上书求请者，复遣成还屯。及南单于保塞，北方无事，拜为中山太守，上将军印绶，领屯兵如故。二十四年（48），南击武溪蛮贼，无功，上太守印绶。二十七年（51），定封全椒侯，就国。\n\n本传书其卒于「三十二年」：建武纪元止于三十一年（55），三十二年即中元元年（56），传犹追计建武之年；袁宏后汉纪则系「全椒侯马成薨」于建武二十八年（52），两说并存，今从本传系五十六年。子卫嗣，卫卒子香嗣，徙封棘陵侯，其后丰、玄、邑、丑相继，至桓帝时以罪失国；延熹二年（159），帝复封成玄孙昌为益阳亭侯。永平中，显宗追感前世功臣，图画二十八将于南宫云台，成题名在列，书「中山太守全椒侯」。云台诸将多以奇功见称，马成特以久任边事、缮治障塞著于本传，坚壁守舒与十里一候的边备，是其一生最可见的两个印记。",
-      "tags": [
-        "东汉",
-        "云台二十八将"
-      ],
-      "categories": [
-        "general",
-        "founding"
-      ],
-      "primary": "general",
-      "polity": [
-        "han"
-      ],
-      "gender": "male",
-      "activePlaces": [
-        "shouchun",
-        "luoyang",
-        "taiyuan",
-        "yecheng"
-      ],
-      "lane": "",
-      "bioLinks": [
-        {
-          "text": "李宪",
-          "personId": "li-xian-donghan"
-        },
-        {
-          "text": "来歙",
-          "personId": "lai-she"
-        },
-        {
-          "text": "马援",
-          "personId": "ma-yuan"
-        },
-        {
-          "text": "朱祐",
-          "personId": "zhu-you"
-        },
-        {
-          "text": "杜茂",
-          "personId": "du-mao"
-        }
-      ],
-      "proseLinks": {
-        "bio": [
-          {
-            "text": "寿春",
-            "kind": "place",
-            "id": "shouchun"
-          }
-        ]
-      },
-      "aliases": [
-        "马成",
-        "马君迁",
-        "全椒侯"
       ]
     },
     {
@@ -634,79 +1302,6 @@
       ]
     },
     {
-      "id": "wang-liang",
-      "name": "王梁",
-      "display": "王梁",
-      "birthAccuracy": "unknown",
-      "death": 38,
-      "deathAccuracy": "exact",
-      "deathNote": "本传书「十四年，卒官」，系建武十四年（38）；生年本传、《资治通鉴》均不载，留空。",
-      "title": "云台将，以谶文拜大司空",
-      "bio": "王梁字君严，渔阳要阳人，郡吏出身。更始二年（24），渔阳太守彭宠署他守狐奴令；吴汉、盖延与他共劝彭宠发兵南附光武，王梁遂与盖延、吴汉将兵南及光武于广阿，与景丹、寇恂、耿弇等同拜偏将军，各还领其兵。既拔邯郸、诛王郎，赐爵关内侯。从平河北，拜野王令，南拒洛阳、北守天井关，与河内太守寇恂共保河内，朱鲔等不敢出兵，世祖把这份守御之功记在王梁名下。\n\n建武元年（25），光武即帝位，秋七月议选大司空。帝以《赤伏符》「王梁主卫作玄武」，超拜大司空，封武强侯；然两违诏敕，几至军法。按帝的解说，野王为卫之所徙，玄武是水神之名，司空乃水土之官，谶文恰应在身为野王令的王梁身上。\n\n所谓两违诏敕，都出在建武二年（26）的檀乡之役。他与大司马吴汉等九将军击檀乡于邺东漳水上，大破之，降者十余万人；有诏军事一属大司马，而梁辄发野王兵，帝以其不奉诏敕，令止在所县，梁复以便宜进军。帝以前后违命，大怒，遣尚书宗广持节军中斩梁；宗广不忍，乃槛车送京师，既至赦之，以宋弘代为大司空。月余，梁为中郎将，行执金吾事，北守箕关，击降赤眉别校。三年春，转击五校，追至信都、赵国，破之，悉平诸屯聚，冬拜前将军。四年春拔肥城、文阳，进与骠骑大将军杜茂击佼彊、苏茂于楚、沛间，拔大梁、啮桑，与捕虏将军马武、偏将军王霸分道并进，岁余悉平之。五年从救桃城，破庞萌等，梁战尤力，拜山阳太守，镇抚新附，将兵如故。\n\n数月，征入代欧阳歙为河南尹。他到任穿渠引穀水注洛阳城下，东写巩川，及渠成而水不流；七年，有司劾奏之，梁惭惧，上书乞骸骨。帝下诏宽解，说他前将兵征伐时众人称贤，故擢典京师；建议开渠本为人兴利，而旅力既愆，迄无成功，百姓怨讟，谈者讙哗，「君子成人之美」，徙为济南太守。建武十三年增邑，定封阜成侯，十四年卒官。子禹嗣，孙坚石追坐父禹及弟平与楚王英谋反，弃市，国除。永平中，显宗追感前世功臣，图画二十八将于南宫云台，王梁以河南尹阜成侯名列其间。他以谶文超拜三公，两遭谴而复起，前典京师，继绾郡兵，终以济南太守卒官，是云台诸将中宦途最起伏的一位。",
-      "tags": [
-        "东汉",
-        "云台二十八将"
-      ],
-      "categories": [
-        "general",
-        "founding"
-      ],
-      "primary": "general",
-      "polity": [
-        "han"
-      ],
-      "gender": "male",
-      "activePlaces": [
-        "beijing",
-        "handan",
-        "yecheng",
-        "luoyang",
-        "jinan"
-      ],
-      "lane": "",
-      "bioLinks": [
-        {
-          "text": "彭宠",
-          "personId": "peng-chong"
-        },
-        {
-          "text": "吴汉",
-          "personId": "wu-han"
-        },
-        {
-          "text": "盖延",
-          "personId": "ge-yan"
-        },
-        {
-          "text": "寇恂",
-          "personId": "kou-xun"
-        },
-        {
-          "text": "杜茂",
-          "personId": "du-mao"
-        }
-      ],
-      "proseLinks": {
-        "bio": [
-          {
-            "text": "邯郸",
-            "kind": "place",
-            "id": "handan"
-          },
-          {
-            "text": "洛阳",
-            "kind": "place",
-            "id": "luoyang"
-          }
-        ]
-      },
-      "aliases": [
-        "王梁",
-        "王君严",
-        "阜成侯"
-      ]
-    },
-    {
       "id": "jia-fu-junwen",
       "name": "贾复",
       "display": "贾复",
@@ -772,68 +1367,6 @@
         "贾复",
         "贾君文",
         "胶东侯"
-      ]
-    },
-    {
-      "id": "chen-jun",
-      "name": "陈俊",
-      "display": "陈俊",
-      "birthAccuracy": "unknown",
-      "death": 47,
-      "deathAccuracy": "exact",
-      "deathNote": "本传书「二十三年卒」，系建武二十三年（公元47年）；生年本传与《资治通鉴》均不载，留空。",
-      "title": "云台将，强弩困贼坚壁之策",
-      "bio": "陈俊字子昭，西鄂人。少为郡吏。更始立，以宗室刘嘉为太常将军，俊为长史。光武徇河北，刘嘉遣书荐俊，光武以为安集掾。从击铜马于清阳，进至蒲阳，拜强弩将军。\n\n其后光武北征，与五校战于安次。俊下马，手接短兵，所向必破，追奔二十余里，斩其渠帅而还；光武望而叹曰「战将尽如是，岂有忧哉！」五校引退入渔阳，所过虏掠。俊言于光武曰「宜令轻骑出贼前，使百姓各自坚壁，以绝其食，可不战而殄也」。光武然之，遣俊将轻骑驰出贼前，视人保壁坚完者敕令固守，放散在野者因掠取之；贼至无所得，遂散败。军还，光武谓俊曰「困此虏者，将军策也」。\n\n光武即位，封俊为列侯；又使与骠骑大将军景丹、建威大将军耿弇击厌新将军刘茂，茂降，旋与耿弇军五社津，备荥阳以东。建武二年春，攻匡贼，下四县，引击顿丘，降三城，更封新处侯；其秋，大司马吴汉承制拜俊为强弩大将军，别击金门、白马贼于河内，皆破之。三年，吴汉围苏茂于广乐，留俊与杜茂共守之。四年，转徇汝阳及项，又拔南武阳。\n\n其时太山豪杰多拥众与张步连兵，吴汉言于帝曰「非陈俊莫能定此郡」，乃拜俊太山太守，行大将军事。张步遣将击俊，战于嬴下，俊大破之，追至济南，收得印绶九十余，稍攻下诸县，遂定太山；五年，与建威大将军耿弇共破张步。时琅邪未平，徙俊为琅邪太守，领将军如故；齐地素闻俊名，入界，盗贼皆解散。俊将兵击董宪于赣榆，进破朐贼孙阳。八年，张步畔，还琅邪，俊追讨，斩之；帝美其功，诏俊得专征青、徐。俊抚贫弱，表有义，检制军吏，不得与郡县相干，百姓歌之；数上书自请，愿奋击陇、蜀，诏报曰「东州新平，大将军之功也。负海猾夏，盗贼之处，国家以为重忧，且勉镇抚之」。十三年，增邑，定封祝阿侯，明年征奉朝请；二十三年卒。永平三年，明帝思中兴功臣，图画二十八将于南宫云台，俊列名其间；史臣赞曰「宫、俊休休，是亦鹰扬」。",
-      "tags": [
-        "东汉",
-        "云台二十八将"
-      ],
-      "categories": [
-        "general",
-        "founding"
-      ],
-      "primary": "general",
-      "polity": [
-        "han"
-      ],
-      "gender": "male",
-      "activePlaces": [
-        "xingyang",
-        "jinan"
-      ],
-      "lane": "",
-      "bioLinks": [
-        {
-          "text": "耿弇",
-          "personId": "geng-yan"
-        },
-        {
-          "text": "吴汉",
-          "personId": "wu-han"
-        },
-        {
-          "text": "杜茂",
-          "personId": "du-mao"
-        }
-      ],
-      "proseLinks": {
-        "bio": [
-          {
-            "text": "荥阳",
-            "kind": "place",
-            "id": "xingyang"
-          },
-          {
-            "text": "济南",
-            "kind": "place",
-            "id": "jinan"
-          }
-        ]
-      },
-      "aliases": [
-        "陈俊",
-        "陈子昭",
-        "祝阿侯"
       ]
     },
     {
@@ -1005,15 +1538,15 @@
       ]
     },
     {
-      "id": "kou-xun",
-      "name": "寇恂",
-      "display": "寇恂",
+      "id": "jing-dan",
+      "name": "景丹",
+      "display": "景丹",
       "birthAccuracy": "unknown",
-      "death": 36,
+      "death": 26,
       "deathAccuracy": "exact",
-      "deathNote": "本传明书「十二年卒，谥曰威侯」，建武十二年当公元36年；生年诸传不载，无从推算。",
-      "title": "云台将，守河内足食足兵",
-      "bio": "寇恂字子翼，上谷昌平人，世为著姓，初为郡功曹，太守耿况甚重之。更始立，使者徇郡国，曰「先降者复爵位」。耿况上印绶，使者纳之一宿无还意，恂勒兵入见就请之，责其先堕大信，无以号令它郡，使者不得已承制复任耿况。王郎起，恂与门下掾闵业共说耿况拒邯郸，称大司马刘公「尊贤下士，士多归之，可攀附也」，请「东约渔阳，齐心合众」，与况子耿弇等俱南及光武于广阿，拜偏将军，号承义侯，数与邓禹谋议，禹奇之。\n\n光武南定河内，而朱鲔盛兵据洛阳，问邓禹，禹曰「今河内带河为固，户口殷实，北通上党，南迫洛阳。寇恂文武备足，有牧人御众之才，非此子莫可使也」，乃拜河内太守，行大将军事，光武谓恂：「河内完富，吾将因是而起。」恂移书属县，讲兵肄射，伐淇园之竹为矢百余万，养马二千匹，收租四百万斛转以给军。朱鲔遣苏茂、贾彊三万余人度巩河攻温，恂勒军驰出，与冯异救兵会，令士卒乘城鼓噪「刘公兵到」，奔击大破之，遂斩贾彊，洛阳震恐，城门昼闭。光武闻檄大喜曰：「吾知寇子翼可任也！」诸将因上尊号即位。恂辇车骊驾转输不绝，帝数策书劳问；董崇说其功高为谗人侧目，恂称疾不视事，遣兄子寇张、姊子谷崇将突骑为军锋。\n\n建武二年坐系考上书者免。颍川严终、赵敦与贾期连兵为寇，免数月复拜颍川太守，与侯进俱击之，数月斩期首，郡中悉平定，封雍奴侯，邑万户。执金吾贾复部将杀人于颍川，恂捕得戮之于市，复以为耻，扬言「今见恂，必手剑之」。恂不与斗，曰「昔蔺相如不畏秦王而屈于廉颇者，为国也」，敕属县盛供具，出迎称疾而还。帝征恂至，贾复欲起避，帝曰：「天下未定，两虎安得私斗？今日朕分之。」并坐极欢，共车同出，结友而去。三年，即拜汝南太守，杜茂将兵助讨盗贼，郡中无事；素好学，修乡校，教生徒，聘能为《左氏春秋》者亲受学。七年代朱浮为执金吾。明年从击隗嚣而颍川盗起，恂愿执锐前驱，车驾南征，盗贼悉降，竟不拜郡，百姓遮道曰：「愿从陛下复借寇君一年。」留恂长社镇抚。\n\n隗嚣将高峻拥兵万人据高平第一，耿弇等围之一岁不拔。十年帝入关将自征，恂谏「非万乘之固，前年颍川，可为至戒」。帝不从，进军及汧不下，乃谓恂：「卿前止吾此举，今为吾行也。」恂奉玺书至第一，峻遣军师皇甫文出谒，辞礼不屈，恂不应，遂斩之，遣其副告曰：「军师无礼，已戮之矣。欲降，急降；不欲，固守。」峻即日开城门降。诸将问故，恂曰皇甫文「峻之腹心，其所取计者也」，杀之则峻亡其胆。秩奉厚施朋友故人从吏士，曰：「吾因士大夫以致此，其可独享之乎！」时人归其长者，以为有宰相器。十二年卒，谥曰威侯，同产弟及兄子、姊子以军功封侯者凡八人。永平中图画二十八将于南宫云台，恂与焉，论赞称「子翼守温，萧公是埒。系兵转食，以集鸿烈」。",
+      "deathNote": "《后汉书·光武帝纪上》建武二年九月（26）明书「驃騎大將軍景丹薨」。",
+      "title": "云台将，将渔阳突骑南下",
+      "bio": "冯翊栎阳人，字孙卿，少学长安。王莽时举四科，以言语为固德侯相，有干事称，迁朔调连率副贰。更始立，遣使者徇上谷，丹与连率耿况降，复为上谷长史。\n\n王郎起，丹与耿况共谋拒之，况使丹与耿弇、寇恂等将突骑南归光武。光武引见丹等，笑曰「邯郸将帅数言我发渔阳、上谷兵，吾卿应言然，何意二郡良为吾来！方与士大夫共此功名耳」，拜偏将军，号奉义侯。从击王郎将宏等，郎兵迎战，汉军退却，丹等纵突骑击，大破之，追奔十余里，死伤者从横。光武谓曰「吾闻突骑天下精兵，今乃见其战，乐可言邪」，此后随军北征。光武回到蓟，又遣景丹与耿弇、吴汉等追击北走的各部。他们追到潞东，在平谷一带再战，越过右北平的无终、土垠，直到俊靡才折返。\n\n光武即位，议大司马：以谶文用平狄将军孙咸行大司马，众皆不悦；诏举可为大司马者，群臣所推惟吴汉与丹。帝曰「景将军北州大将，是其人也。然吴将军有建大策之勋，又诛苗幽州、谢尚书，其功大。旧制骠骑将军官与大司马相兼也」，乃以吴汉为大司马，而拜丹骠骑大将军，居汉之副。\n\n拜骠骑大将军后，景丹曾与耿弇、陈俊攻敖仓，降厌新军。次年春，他率祭遵等击破弘农一带的武装；这是他亲领诸将出征，与同年秋天抱病镇守弘农，是两次不同的任事。\n\n建武二年，定封栎阳侯，帝谓「今关东故王国，虽数县，不过栎阳万户邑。夫富贵不归故乡，如衣绣夜行，故以封卿耳」，丹顿首谢。其秋，与吴汉、耿弇、朱祐、贾复、冯异、陈俊、王常、臧宫等从击破五校于羛阳，降其众五万人。会陕贼苏况攻破弘农，生获郡守，丹时病，帝以其旧将，夜召入谓曰「贼迫近京师，但得将军威重，卧以镇之足矣」。丹不敢辞，力疾拜命，将营到郡，十余日薨于弘农任上。永平中，显宗追感前世功臣，图画二十八将于南宫云台，丹以骠骑大将军栎阳侯列名其间。子尚嗣，徙封余吾侯；尚卒，子苞嗣；苞卒，子临嗣，无子，国绝。",
       "tags": [
         "东汉",
         "云台二十八将"
@@ -1022,13 +1555,13 @@
         "general",
         "founding"
       ],
-      "primary": "general",
       "polity": [
         "han"
       ],
       "gender": "male",
       "activePlaces": [
-        "luoyang"
+        "changan",
+        "xingyang"
       ],
       "lane": "",
       "bioLinks": [
@@ -1037,109 +1570,26 @@
           "personId": "geng-yan"
         },
         {
-          "text": "邓禹",
-          "personId": "deng-yu"
+          "text": "寇恂",
+          "personId": "kou-xun"
         },
         {
-          "text": "冯异",
-          "personId": "feng-yi"
+          "text": "吴汉",
+          "personId": "wu-han"
         },
         {
-          "text": "贾复",
-          "personId": "jia-fu-junwen"
+          "text": "祭遵",
+          "personId": "jia-zun"
         },
         {
-          "text": "杜茂",
-          "personId": "du-mao"
-        },
-        {
-          "text": "隗嚣",
-          "personId": "kui-xiao"
+          "text": "朱祐",
+          "personId": "zhu-you"
         }
       ],
-      "proseLinks": {
-        "bio": [
-          {
-            "text": "洛阳",
-            "kind": "place",
-            "id": "luoyang"
-          }
-        ]
-      },
       "aliases": [
-        "寇恂",
-        "寇子翼",
-        "雍奴侯"
-      ]
-    },
-    {
-      "id": "fu-jun",
-      "name": "傅俊",
-      "display": "傅俊",
-      "birthAccuracy": "unknown",
-      "death": 31,
-      "deathAccuracy": "exact",
-      "deathNote": "本传明书「七年，卒，谥曰威侯」，纪年承建武二年封昆阳侯、三年拜积弩将军，卒年即建武七年（公元31年）。",
-      "title": "云台将，积弩定江东",
-      "bio": "傅俊字子卫，颍川襄城人。更始元年（公元23年）三月，刘秀与诸将略地颍川，傅俊以县亭长迎军，拜为校尉；襄城人收其母弟宗族，皆灭之，他为追随刘秀付出了全家性命。同月从军的还有父城冯异、颍阳王霸、棘阳马成等，此后傅俊从破王寻等，拜偏将军，又别击京、密破之，得遣归颍川，收葬家属。\n\n及世祖讨河北，傅俊与宾客十余人北追，及于邯郸，上谒，世祖使将颍川兵，常从征伐。建武元年光武即位，以俊为侍中，又奉命迎阴丽华，与胡阳、宁平主诸宫人俱到洛阳。王霸传载，光武以王霸晓兵爱士可独任，拜偏将军，并将臧宫、傅俊之兵，以宫、俊为骑都尉；自平河北以来，三人常共营。建武二年，封昆阳侯。\n\n建武三年，拜积弩将军，与征南大将军岑彭击破秦丰。同年夏，帝自将征邓奉，岑彭与耿弇、贾复及积弩将军傅俊、骑都尉臧宫等从追邓奉于小长安，帝率诸将亲战，大破之；车驾引还，又令岑彭率傅俊、臧宫、刘宏等三万余人南击秦丰，拔黄邮。秦丰与其大将蔡宏拒彭等于邓，数月不得进；秋七月，彭击破秦丰，进围黎丘，别遣傅俊将兵徇江东，扬州悉定。建武四年十二月，帝幸黎丘，使岑彭、傅俊南击田戎；五年攻拔夷陵，追至秭归，田戎与数十骑亡入蜀，其妻子士众数万人尽为汉军所获。《后汉纪》又载，彭遣傅俊至江南班行诏书，陈国家威德，交州牧邓让等于是上书贡献。\n\n建武七年（公元31年）傅俊卒，谥曰威侯。子昌嗣，徙封芜湖侯。建初中，昌遭母忧，上书以国贫不愿之封，乞钱五十万求为关内侯，肃宗怒，贬为关内侯，竟不赐钱；永初七年，邓太后复封昌子铁为高置亭侯。永平中，显宗追感前世功臣，图画二十八将于南宫云台，另有王常、李通、窦融、卓茂增入，合三十二人；傅俊位次第十，题「积弩将军昆阳侯傅俊」，与岑彭、贾复等并列中兴佐命。",
-      "tags": [
-        "东汉",
-        "云台二十八将"
-      ],
-      "categories": [
-        "general",
-        "founding"
-      ],
-      "primary": "general",
-      "polity": [
-        "han"
-      ],
-      "gender": "male",
-      "activePlaces": [
-        "handan",
-        "luoyang"
-      ],
-      "lane": "",
-      "bioLinks": [
-        {
-          "text": "刘秀",
-          "personId": "liu-xiu"
-        },
-        {
-          "text": "王霸",
-          "personId": "wang-ba"
-        },
-        {
-          "text": "臧宫",
-          "personId": "zang-gong"
-        },
-        {
-          "text": "岑彭",
-          "personId": "cen-peng"
-        },
-        {
-          "text": "贾复",
-          "personId": "jia-fu-junwen"
-        }
-      ],
-      "proseLinks": {
-        "bio": [
-          {
-            "text": "邯郸",
-            "kind": "place",
-            "id": "handan"
-          },
-          {
-            "text": "洛阳",
-            "kind": "place",
-            "id": "luoyang"
-          }
-        ]
-      },
-      "aliases": [
-        "傅俊",
-        "傅子卫",
-        "昆阳侯"
+        "景丹",
+        "景孙卿",
+        "栎阳侯"
       ]
     },
     {
@@ -1223,6 +1673,524 @@
       ]
     },
     {
+      "id": "feng-yi",
+      "name": "冯异",
+      "display": "冯异",
+      "birthAccuracy": "unknown",
+      "death": 34,
+      "deathAccuracy": "exact",
+      "birthNote": "本传开篇只记字籍乡里与所学，不载生年，生年不可考。",
+      "deathNote": "本传建武九年春祭遵卒后，明年夏与诸将攻落门未拔，「病发，薨于军」，谥曰节侯，即建武十年；《资治通鉴》卷四十二系于建武十年（34）夏。",
+      "title": "云台将，大树将军，定关中",
+      "bio": "冯异字公孙，颍川父城人，好读书，能《左氏春秋》《孙子兵法》。王莽末，他以郡掾监五县，与父城长苗萌共城守，为王莽拒汉。光武略地颍川，攻父城不下，屯兵巾车乡，冯异间出行属县，为汉兵所执，经从兄孝等共荐得见。他自请归据五城以效功，苗萌答以「死生同命，敬从子计」，遂开门奉牛酒迎光武，被署为主簿。伯升败后，光武不敢显其悲戚，独居不御酒肉，唯冯异叩头宽譬，进言「天下同苦王氏，思汉久矣」，劝其分遣官属徇行郡县、理冤结、布惠泽；又劝厚结曹竟父子，光武之得渡河北，诩有力焉。\n\n及王郎起，光武自蓟东南驰，至饶阳无蒌亭，天寒众饥，冯异进豆粥，光武称「昨得公孙豆粥，饥寒俱解」；南宫遇大风雨，异抱薪，邓禹爇火，复进麦饭菟肩。从破王郎，封应侯。他为人谦退不伐，行与诸将相逢辄引车避道，每所止舍，诸将并坐论功，独屏树下，军中号曰「大树将军」；破邯郸后更配隶诸部，军士皆言愿属大树将军。光武北徇燕赵，拜为孟津将军，与寇恂合军河上拒朱鲔；遗书李轶晓以成败，轶自通书后不复与异争锋，异因此北攻天井关，下成皋以东十三县，降者十余万，又渡河斩武勃；光武故宣露轶书，朱鲔怒而使人刺杀轶。冯异劝进：「三王反畔，更始败亡，天下无主」，遂与诸将军议上尊号。\n\n建武二年春，定封阳夏侯。赤眉、延岑暴乱三辅，大司徒邓禹不能定，乃遣冯异代禹讨之。车驾送至河南，赐乘舆七尺具剑，敕以「要在平定安集之耳」。异引而西，弘农群盗十余辈率众降；与赤眉遇于华阴，相拒六十余日，降其将刘始、王宣等五千余人。三年春即拜征西大将军。邓禹、邓弘要异共攻赤眉，异主张「可稍以恩信倾诱」，不听，复战大败，死伤三千余人，异弃马步走上回溪阪。他复坚壁收散卒数万人，约期会战，使壮士变服伏于道侧；赤眉悉众来攻，日昃气衰，伏兵卒起，衣服相乱，众遂惊溃，追击大破于崤底，降男女八万人。玺书劳曰：「始虽垂翅回溪，终能奋翼渑池，可谓失之东隅，收之桑榆。」\n\n时关中人相食，黄金一斤易豆五升。异且战且行，屯军上林苑中，击破自称武安王的延岑，怀来百姓，申理枉结，出入三岁，上林成都，威行关中。人有上章言其专制关中，号「咸阳王」，帝使以章示异，异惶惧上书称「皆自国家谋虑」，诏报曰：「将军之于国家，义为君臣，恩犹父子。何嫌何疑，而有惧意？」建武六年春朝京师，帝谓公卿曰：「是我起兵时主簿也。为吾披荆棘，定关中。」又诏「仓卒无蒌亭豆粥，虖沱河麦饭，厚意久不报」，异对以「愿国家无忘河北之难，小臣不敢忘巾车之恩」。夏，诸将上陇为隗嚣所败，异先据栒邑偃旗鼓，卒击大破行巡，玺书称「征西功若丘山，犹自以为不足」。其后进军义渠，领北地、安定、天水太守事，常为众军锋。十年夏攻落门未拔，病发薨于军，谥曰节侯。",
+      "tags": [
+        "东汉"
+      ],
+      "categories": [
+        "general",
+        "founding"
+      ],
+      "primary": "general",
+      "polity": [
+        "han"
+      ],
+      "gender": "male",
+      "activePlaces": [
+        "handan",
+        "xingyang",
+        "luoyang"
+      ],
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "邓禹",
+          "personId": "deng-yu"
+        },
+        {
+          "text": "寇恂",
+          "personId": "kou-xun"
+        },
+        {
+          "text": "隗嚣",
+          "personId": "kui-xiao"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "邯郸",
+            "kind": "place",
+            "id": "handan"
+          }
+        ]
+      },
+      "aliases": [
+        "冯异",
+        "大树将军"
+      ]
+    },
+    {
+      "id": "zhu-you",
+      "name": "朱祐",
+      "display": "朱祐",
+      "birthAccuracy": "unknown",
+      "death": 48,
+      "deathAccuracy": "exact",
+      "title": "云台将，建义质直，受降不戮",
+      "bio": "朱祐字仲先，南阳宛人。少孤，归外家复阳刘氏，往来舂陵，与世祖有旧，世祖与伯升皆亲爱之。伯升拜大司徒，以祐为护军；及世祖为大司马讨河北，复以祐为护军，常见亲幸，舍止于中。侍宴时祐从容言「长安政乱，公有日角之相，此天命也」，世祖曰「召刺奸收护军！」，祐乃不敢复言。从征河北，常力战陷阵，以为偏将军，封安阳侯；世祖即位，拜为建义大将军。\n\n世祖即位后与诸将围洛阳，朱鲔别将私约坚镡晨开上东门，镡与祐乘朝而入，大战武库下，杀伤甚众，至旦食乃罢，朱鲔由是遂降。建武二年（26）更封堵阳侯；冬，祐与诸将击邓奉于淯阳，军败，为奉所获；明年奉破，乃肉袒因祐降，帝复祐位而厚加慰赐，遣击新野、随，皆平之。\n\n延岑自败于穰，遂与秦丰将张成合，祐率征虏将军祭遵与战于东阳，大破之，临阵斩成，延岑败走归丰，祐收得印绶九十七；进击黄邮，降之，赐黄金三十斤。先是岑彭攻秦丰三岁，斩首九万余级，丰余兵裁千人，城中食且尽，帝以丰转弱；建武四年（28），祐率破奸将军侯进、辅威将军耿植代彭围秦丰于黎丘，破其将张康于蔡阳，斩之。帝自至黎丘，使御史中丞李由持玺书招丰，丰出恶言，不肯降；车驾引还，敕祐方略，祐尽力攻之。明年夏，城中穷困，丰乃将其母、妻、子九人肉袒降，祐监车传丰送洛阳，斩之。大司马吴汉劾奏祐废诏受降，违将帅之任，帝不加罪。祐还，与骑都尉臧宫会击延岑余党阴、酂、筑阳三县贼，悉平之。\n\n祐为人质直，尚儒学，将兵率众多受降，以克定城邑为本，不存首级之功，又禁制士卒不得虏掠百姓，军人乐放纵，多以此怨之。建武九年（33），屯南行唐拒匈奴；十三年（37），增邑，定封鬲侯，食邑七千三百户。十五年（39），朝京师，上大将军印绶，因留奉朝请；奏古者人臣受封不加王爵，可改诸王为公，帝即施行；又奏宜令三公并去「大」名，以法经典，后遂从其议。祐初学长安，帝往候之，不时相劳苦而先升讲舍；后车驾幸其第，帝笑曰「主人得无舍我讲乎？」，以有旧恩，数蒙赏赉。建武二十四年（48）卒，子商嗣。永平中，显宗追感前世功臣，图画二十八将于南宫云台，祐以建义大将军鬲侯列名其间。",
+      "tags": [
+        "东汉",
+        "云台二十八将"
+      ],
+      "categories": [
+        "general",
+        "founding"
+      ],
+      "primary": "general",
+      "polity": [
+        "han"
+      ],
+      "gender": "male",
+      "activePlaces": [
+        "changan",
+        "luoyang"
+      ],
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "坚镡",
+          "personId": "jian-tan"
+        },
+        {
+          "text": "祭遵",
+          "personId": "jia-zun"
+        },
+        {
+          "text": "岑彭",
+          "personId": "cen-peng"
+        },
+        {
+          "text": "吴汉",
+          "personId": "wu-han"
+        },
+        {
+          "text": "臧宫",
+          "personId": "zang-gong"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      },
+      "aliases": [
+        "朱祐",
+        "朱仲先",
+        "鬲侯"
+      ]
+    },
+    {
+      "id": "ge-yan",
+      "name": "盖延",
+      "display": "盖延",
+      "birthAccuracy": "unknown",
+      "death": 39,
+      "deathAccuracy": "exact",
+      "deathNote": "本传书建武十五年薨于位；《后汉书·光武帝纪》系建武十五年「虎牙大将军盖延薨」。生年两书均不载，留空。",
+      "title": "云台将，虎牙定东方",
+      "bio": "盖延字巨卿，渔阳要阳人。身长八尺，弯弓三百斤，边地风俗尚勇力，他以豪气闻名州郡，历任郡列掾、州从事，所任职事都能办成。彭宠任渔阳太守，召他署营尉、行护军。王郎起兵，北州疑惑，盖延与吴汉同谋归光武，又与王梁同劝彭宠发兵；渔阳发步骑三千，以吴汉行长史，盖延、王梁共将其众，南攻蓟，斩王郎大将赵闳，与上谷军合兵而南，会光武于广阿。光武以盖延、吴汉、王梁等皆为偏将军，封列侯，号建功侯，遂从平河北。光武即位，以延为虎牙将军。\n\n建武二年，更封安平侯。其夏，盖延督驸马都尉马武、骑都尉刘隆、护军都尉马成、偏将军王霸南伐刘永，拔襄邑、取麻乡，围刘永于睢阳；数月，尽收野麦，夜梯其城入。刘永惊惧，引兵走出东门，延追击大破之，永弃军走谯。延进攻拔薛，斩鲁郡太守，彭城、扶阳、杼秋、萧皆降。苏茂、佼强、周建以三万余人救永，延与战于沛西，大破之，永军遁没溺死者大半，永弃城走湖陵。盖延遂定沛、楚、临淮，修高祖庙，置啬夫、祝宰、乐人。三年，睢阳人反城迎刘永，延复围之百日，收其野谷；永乏食突围，延追击尽得辎重，永为其所杀，弟防举城降。\n\n建武四年春，延又击苏茂、周建于蕲，进与董宪战于留下，皆破之；因率平狄将军庞萌攻西防，拔之，复追败周建、苏茂于彭城。董宪将贲休举兰陵城降，宪自郯围休；时延与庞萌在楚，请往救之。帝敕曰「可直往捣郯，则兰陵必自解。」延等以贲休城危先赴之，宪逆战阳败，延等追击，因拔围入城；明日，宪大出兵合围，延等惧，遽出突走，转攻郯。帝让之曰「间欲先赴郯者，以其不意故耳。今既奔走，贼计已立，围岂可解乎！」延等至郯果不能克，宪遂拔兰陵，杀贲休。帝以延轻敌深入，数以书诫之。五年，帝尝称「可以托六尺之孤，寄百里之命者，庞萌是也。」诏书独下延而不及萌，萌以为延谮己，遂反，袭败延军；延走北渡泗水，破舟楫、坏津梁，仅而得免。帝自将而东，征延与吴汉、王常、王梁、马武、王霸等会任城，讨庞萌于桃乡，又并从征董宪于昌虑，皆破平之。\n\n建武六年春，延屯长安；寻从陇道伐公孙述，隗嚣反，延等与嚣战于陇坻，诸将败绩。八年，帝自征嚣，陇右溃，命盖延与耿弇攻上邽；冬，公孙述遣兵救嚣，吴汉、盖延等还军长安。九年，隗嚣死，延西击街泉、略阳、清水诸屯聚，皆定。十一年，与中郎将来歙攻河池，六月大破述将王元、环安，遂克下辨；蜀人使刺客刺歙，歙未殊，驰召盖延。延伏悲哀不能仰视，歙叱延曰「虎牙何敢然！」延收泪强起，受所诫。其后攻河池未克，以病引还，拜左冯翊，将军如故。十三年增封，定食万户。十五年，薨于位。子扶嗣，孙侧嗣国除；永初七年，邓太后绍封曾孙恢为芦亭侯。永平中图画二十八将于南宫云台，盖延以虎牙大将军安平侯在列；赞曰「虎牙猛力，功立睢阳。」",
+      "tags": [
+        "东汉",
+        "云台二十八将"
+      ],
+      "categories": [
+        "general",
+        "founding"
+      ],
+      "primary": "general",
+      "polity": [
+        "han"
+      ],
+      "gender": "male",
+      "activePlaces": [
+        "beijing",
+        "shangqiu",
+        "xuzhou",
+        "changan"
+      ],
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "彭宠",
+          "personId": "peng-chong"
+        },
+        {
+          "text": "吴汉",
+          "personId": "wu-han"
+        },
+        {
+          "text": "王梁",
+          "personId": "wang-liang"
+        },
+        {
+          "text": "马武",
+          "personId": "ma-wu"
+        },
+        {
+          "text": "马成",
+          "personId": "ma-cheng"
+        },
+        {
+          "text": "王霸",
+          "personId": "wang-ba"
+        },
+        {
+          "text": "刘永",
+          "personId": "liu-yong-donghan"
+        },
+        {
+          "text": "来歙",
+          "personId": "lai-she"
+        }
+      ],
+      "aliases": [
+        "盖延",
+        "盖巨卿",
+        "安平侯"
+      ]
+    },
+    {
+      "id": "wan-xiu",
+      "name": "万修",
+      "display": "万修",
+      "birthAccuracy": "unknown",
+      "death": 26,
+      "deathAccuracy": "exact",
+      "deathNote": "《后汉书》卷21记征南阳时病卒，卷22《坚镡传》将其卒系于建武二年（26年）董訢、邓奉起兵时。",
+      "title": "信都守城迎刘秀的右将军、槐里侯",
+      "bio": "万修字君游，扶风茂陵人，《后汉书》作「萬脩」。更始时，他是信都县令。同在一城任事的，还有信都太守任光与都尉李忠。王郎在邯郸起兵，河北郡县多已归附，信都官署也收到了他的檄文。任光拒不受命，万修和李忠、功曹阮况、五官掾郭唐等与他同心守城。任光把持檄来府的廷掾斩于市中，以此晓示百姓，又发精兵四千守卫信都，城中却并无必能独守的把握。\n\n更始二年春，刘秀从蓟南归，狼狈不知所向，听说信都独为汉拒邯郸，便赶来投奔。任光等人孤城独守，也正恐不能自全，闻讯大喜，吏民皆称万岁，即时开门。任光、李忠、万修带着官属出来迎见。刘秀入传舍，还在犹豫要不要投城头子路、力子都的部队，任光劝他以募兵攻傍县为上。刘秀授万修偏将军，封造义侯。守城时他是地方县令，出迎之后则以将领身份随军而行。邯郸攻破，万修拜右将军，跟从刘秀平定河北。\n\n建武元年刘秀即位，万修以右将军参加围攻洛阳：与他同列的还有大司马吴汉、大司空王梁、建义大将军朱祐、执金吾贾复、骁骑将军刘植、杨化将军坚镡等，围城数月。守将朱鲔坚守不肯下，最后由岑彭登城游说，朱鲔才出降。《后汉书》排布诸将名录时，把右将军万修列在建义大将军朱祐之后。\n\n建武二年，万修改封槐里侯，与扬化将军坚镡共同出兵南阳。《坚镡传》记下了当时的局势：堵乡人董訢在宛城反叛，捉住了南阳太守刘驎；坚镡引军赶赴宛城，选敢死士夜间登城，斩关而入，董訢退回堵乡；邓奉又在新野起兵，攻破吴汉军。就在这时，万修得病，死于军中。坚镡失去同来的将领，独当两面：南拒邓奉，北当董訢，一年间道路隔塞、粮馈不至，他以蔬菜充饥，与士卒共劳苦；每逢危急，总先挡在矢石之前，身被三创，才保全了部队。\n\n万修死后，子万普承袭，徙封泫氏侯；普死，子万亲嗣，徙封扶柳侯；亲死无子，封国废除。永初七年，邓太后绍封万修曾孙万丰为曲平亭侯；丰死，子万炽嗣；永建元年炽死无子，封国再度废除；延熹二年，桓帝又绍封万修玄孙万恭为门德亭侯。明帝永平年间追念中兴功臣，在南宫云台绘二十八将之像。《后汉书》列他们的官爵时，仍用万修最后的将号和封爵，称他为右将军槐里侯。",
+      "tags": [
+        "东汉",
+        "云台二十八将"
+      ],
+      "categories": [
+        "general",
+        "founding"
+      ],
+      "polity": [
+        "han"
+      ],
+      "gender": "male",
+      "activePlaces": [
+        "handan"
+      ],
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "任光",
+          "personId": "ren-guang"
+        },
+        {
+          "text": "李忠",
+          "personId": "li-zhong"
+        },
+        {
+          "text": "刘秀",
+          "personId": "liu-xiu"
+        },
+        {
+          "text": "坚镡",
+          "personId": "jian-tan"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "邯郸",
+            "kind": "place",
+            "id": "handan"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          },
+          {
+            "text": "宛城",
+            "kind": "place",
+            "id": "wancheng"
+          }
+        ]
+      },
+      "aliases": [
+        "萬脩",
+        "万君游",
+        "槐里侯"
+      ]
+    },
+    {
+      "id": "kou-xun",
+      "name": "寇恂",
+      "display": "寇恂",
+      "birthAccuracy": "unknown",
+      "death": 36,
+      "deathAccuracy": "exact",
+      "deathNote": "本传明书「十二年卒，谥曰威侯」，建武十二年当公元36年；生年诸传不载，无从推算。",
+      "title": "云台将，守河内足食足兵",
+      "bio": "寇恂字子翼，上谷昌平人，世为著姓，初为郡功曹，太守耿况甚重之。更始立，使者徇郡国，曰「先降者复爵位」。耿况上印绶，使者纳之一宿无还意，恂勒兵入见就请之，责其先堕大信，无以号令它郡，使者不得已承制复任耿况。王郎起，恂与门下掾闵业共说耿况拒邯郸，称大司马刘公「尊贤下士，士多归之，可攀附也」，请「东约渔阳，齐心合众」，与况子耿弇等俱南及光武于广阿，拜偏将军，号承义侯，数与邓禹谋议，禹奇之。\n\n光武南定河内，而朱鲔盛兵据洛阳，问邓禹，禹曰「今河内带河为固，户口殷实，北通上党，南迫洛阳。寇恂文武备足，有牧人御众之才，非此子莫可使也」，乃拜河内太守，行大将军事，光武谓恂：「河内完富，吾将因是而起。」恂移书属县，讲兵肄射，伐淇园之竹为矢百余万，养马二千匹，收租四百万斛转以给军。朱鲔遣苏茂、贾彊三万余人度巩河攻温，恂勒军驰出，与冯异救兵会，令士卒乘城鼓噪「刘公兵到」，奔击大破之，遂斩贾彊，洛阳震恐，城门昼闭。光武闻檄大喜曰：「吾知寇子翼可任也！」诸将因上尊号即位。恂辇车骊驾转输不绝，帝数策书劳问；董崇说其功高为谗人侧目，恂称疾不视事，遣兄子寇张、姊子谷崇将突骑为军锋。\n\n建武二年坐系考上书者免。颍川严终、赵敦与贾期连兵为寇，免数月复拜颍川太守，与侯进俱击之，数月斩期首，郡中悉平定，封雍奴侯，邑万户。执金吾贾复部将杀人于颍川，恂捕得戮之于市，复以为耻，扬言「今见恂，必手剑之」。恂不与斗，曰「昔蔺相如不畏秦王而屈于廉颇者，为国也」，敕属县盛供具，出迎称疾而还。帝征恂至，贾复欲起避，帝曰：「天下未定，两虎安得私斗？今日朕分之。」并坐极欢，共车同出，结友而去。三年，即拜汝南太守，杜茂将兵助讨盗贼，郡中无事；素好学，修乡校，教生徒，聘能为《左氏春秋》者亲受学。七年代朱浮为执金吾。明年从击隗嚣而颍川盗起，恂愿执锐前驱，车驾南征，盗贼悉降，竟不拜郡，百姓遮道曰：「愿从陛下复借寇君一年。」留恂长社镇抚。\n\n隗嚣将高峻拥兵万人据高平第一，耿弇等围之一岁不拔。十年帝入关将自征，恂谏「非万乘之固，前年颍川，可为至戒」。帝不从，进军及汧不下，乃谓恂：「卿前止吾此举，今为吾行也。」恂奉玺书至第一，峻遣军师皇甫文出谒，辞礼不屈，恂不应，遂斩之，遣其副告曰：「军师无礼，已戮之矣。欲降，急降；不欲，固守。」峻即日开城门降。诸将问故，恂曰皇甫文「峻之腹心，其所取计者也」，杀之则峻亡其胆。秩奉厚施朋友故人从吏士，曰：「吾因士大夫以致此，其可独享之乎！」时人归其长者，以为有宰相器。十二年卒，谥曰威侯，同产弟及兄子、姊子以军功封侯者凡八人。永平中图画二十八将于南宫云台，恂与焉，论赞称「子翼守温，萧公是埒。系兵转食，以集鸿烈」。",
+      "tags": [
+        "东汉",
+        "云台二十八将"
+      ],
+      "categories": [
+        "general",
+        "founding"
+      ],
+      "primary": "general",
+      "polity": [
+        "han"
+      ],
+      "gender": "male",
+      "activePlaces": [
+        "luoyang"
+      ],
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "耿弇",
+          "personId": "geng-yan"
+        },
+        {
+          "text": "邓禹",
+          "personId": "deng-yu"
+        },
+        {
+          "text": "冯异",
+          "personId": "feng-yi"
+        },
+        {
+          "text": "贾复",
+          "personId": "jia-fu-junwen"
+        },
+        {
+          "text": "杜茂",
+          "personId": "du-mao"
+        },
+        {
+          "text": "隗嚣",
+          "personId": "kui-xiao"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      },
+      "aliases": [
+        "寇恂",
+        "寇子翼",
+        "雍奴侯"
+      ]
+    },
+    {
+      "id": "yao-qi",
+      "name": "铫期",
+      "display": "铫期",
+      "birthAccuracy": "unknown",
+      "death": 34,
+      "deathAccuracy": "exact",
+      "birthNote": "本传只记字籍、状貌与父官，不载生年，生年不可考。",
+      "deathNote": "本传明书「十年卒」，即建武十年（公元34年），帝亲临襚敛，谥曰忠侯。",
+      "title": "云台将，瞋目全光武于蓟城",
+      "bio": "铫期，字次况，颍川郏人。身长八尺二寸，容貌绝异，矜严有威。父铫猛任桂阳太守，卒于任上；期为父服丧三年，乡里称之。刘秀徇地颍川，闻期志义，召署贼曹掾，期自是追随左右，从徇蓟，遂从平河北。\n\n王郎于更始元年十二月起兵立为天子；二年正月，檄书到蓟，蓟中乱，光武趋驾出城，百姓聚观喧呼满道，遮路不得行；期骑马奋戟，瞋目大呼，「众皆披靡」，及至城门，门已闭，攻之得出，冒刃扞卫光武得出城门。行至信都，以期为裨将，与傅宽、吕晏俱属邓禹；禹以期为能，独拜偏将军，授兵二千人，还言其状，光武甚善之。期别徇真定宋子，攻拔乐阳、槁、肥累；又从击王郎将儿宏、刘奉于钜鹿城下，「先登陷陈，手杀五十余人」，被创中额，摄帻复战，遂大破之。王郎灭，拜期虎牙大将军。他因闲说光武：「今更始失政，大统危殆，海内无所归往。」劝其据河山之固，拥精锐之众，以顺万人思汉之心，则天下谁敢不从。铜马数十万众入清阳、博平，期与诸将迎击，连战不利，乃更背水而战，所杀伤甚多，会光武救至，遂大破之，追至馆陶，皆降之。又从击青犊、赤眉于射犬，贼袭期辎重，期还击之，手杀伤数十人，身被三创而战方力，遂破走之。\n\n光武即位，封安成侯，食邑五千户。时檀乡、五楼贼入繁阳、内黄，魏郡大姓数反复，更始将卓京谋欲反邺城，帝以期为魏郡太守，行大将军事。期发郡兵击卓京，破之，斩首六百余级，追斩其将校数十人，获京妻子；进击繁阳、内黄，复斩数百级，郡界清平。督盗贼李熊，邺中之豪，其弟李陆谋反城迎檀乡，告者三四，期乃召问熊，熊叩头首服，愿与老母俱就死。期曰：「为吏傥不若为贼乐者，可归与老母往就陆也。」使吏送出城；熊行求得陆，将诣邺城西门，陆不胜愧感，自杀以谢期；期嗟叹，以礼葬之，而还熊故职。于是郡中服其威信，以义信化李熊、陆反侧之谋，威信一郡。\n\n建武五年，光武行幸魏郡，拜期太中大夫，从还洛阳，又拜卫尉。期重于信义：自为将，有所降下，未尝虏掠；及在朝廷，忧国爱主，其有不得于心，必犯颜谏诤。帝尝轻与期门近出，期顿首车前曰：「臣闻古今之戒，变生不意，诚不愿陛下微行数出。」帝为之回舆而还。建武十年卒，帝亲临襚敛，赠以卫尉、安成侯印绶，谥曰忠侯。病笃之际，帝使使者存问，加赐医药甚厚；其母问当封何子，期自言受国家恩深，常恐有负，死且不知何以报国，不敢议封子。子丹嗣侯，复封丹弟统为建平侯。云台图画中兴功臣，期以卫尉安成侯列名二十八将；瞋目开道以全光武，背水陷陈以定河北，重信义、敢直谏，是云台宿将中威信最著者之一。",
+      "tags": [
+        "东汉",
+        "云台二十八将"
+      ],
+      "categories": [
+        "general",
+        "founding"
+      ],
+      "primary": "general",
+      "polity": [
+        "han"
+      ],
+      "gender": "male",
+      "activePlaces": [
+        "beijing",
+        "yecheng",
+        "luoyang"
+      ],
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "刘秀",
+          "personId": "liu-xiu"
+        },
+        {
+          "text": "邓禹",
+          "personId": "deng-yu"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "邺城",
+            "kind": "place",
+            "id": "yecheng"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      },
+      "aliases": [
+        "铫期",
+        "铫次况",
+        "安成侯"
+      ]
+    },
+    {
+      "id": "zang-gong",
+      "name": "臧宫",
+      "display": "臧宫",
+      "birthAccuracy": "unknown",
+      "death": 58,
+      "deathAccuracy": "exact",
+      "birthNote": "本传不载生年与寿数，生年无据，不立推算整数。",
+      "deathNote": "《后汉书》本传：宫永平元年卒，谥曰湣侯。永平元年即公元58年。",
+      "title": "云台将，沈水破蜀，质朴敢谏",
+      "bio": "臧宫字君翁，颍川郏人。少为县亭长、游徼，后率宾客入下江兵中为校尉，因从光武征战，诸将多称其勇。光武察宫勤力少言，甚亲纳之；及至河北，以为偏将军，从破群贼，数陷陈却敌。光武即位，以为侍中、骑都尉，建武二年封成安侯；明年将突骑与征虏将军祭遵击更始将左防、韦颜于涅阳、郦，悉降之。建武三年，从岑彭与耿弇、贾复等追邓奉于小长安；车驾引还，又从岑彭南击秦丰。五年将兵徇江夏，击代乡、钟武、竹里皆下之，帝使太中大夫持节拜宫为辅威将军；七年更封期思侯，击梁郡、济阴皆平之。\n\n建武十一年，宫将兵至中卢，屯骆越。时公孙述将田戎、任满与征南大将军岑彭相拒于荆门，彭等战数不利，越人谋叛从蜀，官兵少，力不能制。会属县送委输车数百乘至，宫夜使锯断城门限，令车声回转出入至旦；越人候伺者闻车声不绝而门限断，相告以汉兵大至，渠帅乃奉牛酒劳军。宫陈兵大会，击牛酾酒飨赐慰纳，越人由是遂安。宫与岑彭等破荆门，通道出秭归至江州；岑彭下巴郡，使宫将降卒五万，从涪水上平曲。\n\n延岑盛兵于沈水，时宫众多食少，转输不至，降者皆欲散畔，郡邑复更保聚，观望成败。宫欲引还，恐为所反，会帝遣谒者诣岑彭，有马七百匹，宫矫制取以自益，晨夜进兵，多张旗帜，登山鼓噪，右步左骑，挟船而引，呼声动山谷。延岑不意汉军猝至，登山望之大震恐；宫因纵击大破之，斩首溺死者万余人，水为之浊流，延岑奔成都，其众悉降。宫乘胜追北，降者以十万数；军至平阳乡，蜀将王元举众降。进拔绵竹，破涪城，斩公孙述弟恢，复攻拔繁、郫，前后收得节五、印绶千八百。宫连屠大城，乘兵入小雒郭门，历成都城下，至吴汉营饮酒高会；吴汉谓穷寇难量，「还营愿从它道矣」，宫不从，复路而归，贼亦不敢近之。建武十二年冬十一月，进军咸门，与吴汉并灭公孙述。帝以蜀地新定，拜宫为广汉太守；十三年增邑更封酂侯，十五年征还京师，以列侯奉朝请，定封朗陵侯。\n\n十八年，拜太中大夫。十九年，妖巫单臣、傅镇等相聚入原武城，自称将军，宫将北军及黎阳营数千人围之；贼谷食多，数攻不下，东海王独对曰「宜小挺缓，令得逃亡，逃亡则一亭长足以禽矣」，帝然之，即敕宫彻围缓贼，贼众分散，遂斩臣、镇。宫还，迁城门校尉，复转左中郎将，击武溪贼至江陵降之。宫以谨信质朴，故常见任用。后匈奴饥疫，自相分争，帝以问宫，宫曰「愿得五千骑以立功」，帝笑曰「常胜之家，难与虑敌，吾方自思之」。二十七年，宫与杨虚侯马武上书，请命将临塞，喻告缘边诸族合击匈奴，「北虏之灭，不过数年」；诏报引《黄石公记》「柔能制刚，弱能制强」，谓「苟非其时，不如息人」，自是诸将莫敢复言兵事。永平元年卒，谥曰湣侯。范晔称「臧宫、马武之徒，抚鸣剑而抵掌，志驰于伊吾之北矣」。",
+      "tags": [
+        "东汉",
+        "云台二十八将"
+      ],
+      "categories": [
+        "general",
+        "founding"
+      ],
+      "primary": "general",
+      "polity": [
+        "han"
+      ],
+      "gender": "male",
+      "activePlaces": [
+        "chengdu",
+        "jiangling"
+      ],
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "岑彭",
+          "personId": "cen-peng"
+        },
+        {
+          "text": "耿弇",
+          "personId": "geng-yan"
+        },
+        {
+          "text": "贾复",
+          "personId": "jia-fu-junwen"
+        },
+        {
+          "text": "公孙述",
+          "personId": "gongsun-shu"
+        },
+        {
+          "text": "吴汉",
+          "personId": "wu-han"
+        },
+        {
+          "text": "杨虚侯",
+          "personId": "ma-wu"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "成都",
+            "kind": "place",
+            "id": "chengdu"
+          },
+          {
+            "text": "江陵",
+            "kind": "place",
+            "id": "jiangling"
+          }
+        ]
+      },
+      "aliases": [
+        "臧宫",
+        "臧君翁",
+        "朗陵侯"
+      ]
+    },
+    {
+      "id": "pi-tong",
+      "name": "邳彤",
+      "display": "邳彤",
+      "birthAccuracy": "unknown",
+      "death": 30,
+      "deathAccuracy": "exact",
+      "deathNote": "《后汉纪》卷5建武六年（30年）记「灵寿侯邳彤薨」。《后汉书》卷21所记九年徙封者为其子邳汤。",
+      "title": "劝刘秀留在河北的灵寿侯",
+      "bio": "邳彤字伟君，信都人，父亲邳吉任辽西太守。王莽时，析钜鹿郡置和成郡，以邳彤为郡卒正（《后汉书》注引《东观记》，卒正职如太守）。刘秀巡行河北，到了下曲阳，邳彤举城归附，刘秀让他继续以太守身份治理当地，留止数日。王郎在邯郸起兵，派将领出略郡县，所到之县莫不奉迎，和成与信都却没有交出去。邳彤得知刘秀从蓟南下，已失去部队，便派五官掾张万、督邮尹绥选调精骑二千余匹，沿路接应，自己也赶到信都会合。\n\n虽然有了两个郡的支持，军队还没有聚齐。部属多主张让信都出兵，护送刘秀回长安。邳彤当面反问：王郎不过是一名卜者，尚能借势使燕、赵震动；刘秀已得两郡，何必先认定不能立足？他尤其不同意把眼前的士兵当作可以随意带走的兵力。他们肯为保全父母乡里而战，却未必愿意背井离乡，远送千里。若现在决定西去，只怕连护送的人也召集不齐。刘秀听从了他的意见，当日拜为后大将军，仍领和成太守，令他带兵走在前面。范晔在传论里把这次廷议提到「一言可以兴邦」的高度：众人想着靠两个郡的兵力西还，把已成之业委于不测，而邳彤一人扭转了局面。\n\n到了堂阳，城中已归附王郎。邳彤仍派张万、尹绥先行晓谕，刘秀夜间抵达，守者开门出迎。他随即引兵在中山击破白奢贼，自此常从战攻。后来信都一度复反归王郎，王郎所立的信都王扣押了邳彤的父亲、弟弟和妻儿，令他写手书招降，许诺「降者封爵，不降族灭」。邳彤流泪作答：「事君者不得顾家。亲属所以至今得安于信都，是刘公之恩；公方正争国事，彤不得复念私。」任光奉命带兵救信都，中途兵散降了王郎；恰逢更始政权派兵攻拔信都，王郎兵败走，他的家属才得脱险。\n\n邯郸攻克，邳彤封武义侯。更始二年光武北击尤来、大枪、五幡，在顺水受挫，退保范阳；自蓟还师后，复遣吴汉率耿弇、景丹、邳彤等十三将军追贼至潞东、平谷，再战斩首万三千余级，穷追到右北平无终、土垠之间，至俊靡而还。建武元年改封灵寿侯，行大司空事；入洛阳后任太常，一个多月后转少府，当年免职，后来以左曹侍中继续从征，建武六年回到封国。明帝永平中图画中兴功臣于南宫云台，邳彤以「太常、灵寿侯」的官爵列名二十八将。袁宏《后汉纪》把他的去世记在建武六年；《后汉书》所记建武九年徙封乐陵侯，已经是他儿子邳汤的事了。汤在位十九年而卒，其子无子，封国废除；元初元年，邓太后绍封邳彤之孙邳音为平亭侯，音死后子邳柴嗣位。",
+      "tags": [
+        "东汉",
+        "云台二十八将"
+      ],
+      "categories": [
+        "general",
+        "founding"
+      ],
+      "polity": [
+        "han"
+      ],
+      "gender": "male",
+      "activePlaces": [
+        "luoyang"
+      ],
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "刘秀",
+          "personId": "liu-xiu"
+        },
+        {
+          "text": "任光",
+          "personId": "ren-guang"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "邯郸",
+            "kind": "place",
+            "id": "handan"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      },
+      "aliases": [
+        "邳伟君",
+        "灵寿侯"
+      ]
+    },
+    {
       "id": "jian-tan",
       "name": "坚镡",
       "display": "坚镡",
@@ -1301,72 +2269,15 @@
       ]
     },
     {
-      "id": "feng-yi",
-      "name": "冯异",
-      "display": "冯异",
+      "id": "fu-jun",
+      "name": "傅俊",
+      "display": "傅俊",
       "birthAccuracy": "unknown",
-      "death": 34,
+      "death": 31,
       "deathAccuracy": "exact",
-      "birthNote": "本传开篇只记字籍乡里与所学，不载生年，生年不可考。",
-      "deathNote": "本传建武九年春祭遵卒后，明年夏与诸将攻落门未拔，「病发，薨于军」，谥曰节侯，即建武十年；《资治通鉴》卷四十二系于建武十年（34）夏。",
-      "title": "云台将，大树将军，定关中",
-      "bio": "冯异字公孙，颍川父城人，好读书，能《左氏春秋》《孙子兵法》。王莽末，他以郡掾监五县，与父城长苗萌共城守，为王莽拒汉。光武略地颍川，攻父城不下，屯兵巾车乡，冯异间出行属县，为汉兵所执，经从兄孝等共荐得见。他自请归据五城以效功，苗萌答以「死生同命，敬从子计」，遂开门奉牛酒迎光武，被署为主簿。伯升败后，光武不敢显其悲戚，独居不御酒肉，唯冯异叩头宽譬，进言「天下同苦王氏，思汉久矣」，劝其分遣官属徇行郡县、理冤结、布惠泽；又劝厚结曹竟父子，光武之得渡河北，诩有力焉。\n\n及王郎起，光武自蓟东南驰，至饶阳无蒌亭，天寒众饥，冯异进豆粥，光武称「昨得公孙豆粥，饥寒俱解」；南宫遇大风雨，异抱薪，邓禹爇火，复进麦饭菟肩。从破王郎，封应侯。他为人谦退不伐，行与诸将相逢辄引车避道，每所止舍，诸将并坐论功，独屏树下，军中号曰「大树将军」；破邯郸后更配隶诸部，军士皆言愿属大树将军。光武北徇燕赵，拜为孟津将军，与寇恂合军河上拒朱鲔；遗书李轶晓以成败，轶自通书后不复与异争锋，异因此北攻天井关，下成皋以东十三县，降者十余万，又渡河斩武勃；光武故宣露轶书，朱鲔怒而使人刺杀轶。冯异劝进：「三王反畔，更始败亡，天下无主」，遂与诸将军议上尊号。\n\n建武二年春，定封阳夏侯。赤眉、延岑暴乱三辅，大司徒邓禹不能定，乃遣冯异代禹讨之。车驾送至河南，赐乘舆七尺具剑，敕以「要在平定安集之耳」。异引而西，弘农群盗十余辈率众降；与赤眉遇于华阴，相拒六十余日，降其将刘始、王宣等五千余人。三年春即拜征西大将军。邓禹、邓弘要异共攻赤眉，异主张「可稍以恩信倾诱」，不听，复战大败，死伤三千余人，异弃马步走上回溪阪。他复坚壁收散卒数万人，约期会战，使壮士变服伏于道侧；赤眉悉众来攻，日昃气衰，伏兵卒起，衣服相乱，众遂惊溃，追击大破于崤底，降男女八万人。玺书劳曰：「始虽垂翅回溪，终能奋翼渑池，可谓失之东隅，收之桑榆。」\n\n时关中人相食，黄金一斤易豆五升。异且战且行，屯军上林苑中，击破自称武安王的延岑，怀来百姓，申理枉结，出入三岁，上林成都，威行关中。人有上章言其专制关中，号「咸阳王」，帝使以章示异，异惶惧上书称「皆自国家谋虑」，诏报曰：「将军之于国家，义为君臣，恩犹父子。何嫌何疑，而有惧意？」建武六年春朝京师，帝谓公卿曰：「是我起兵时主簿也。为吾披荆棘，定关中。」又诏「仓卒无蒌亭豆粥，虖沱河麦饭，厚意久不报」，异对以「愿国家无忘河北之难，小臣不敢忘巾车之恩」。夏，诸将上陇为隗嚣所败，异先据栒邑偃旗鼓，卒击大破行巡，玺书称「征西功若丘山，犹自以为不足」。其后进军义渠，领北地、安定、天水太守事，常为众军锋。十年夏攻落门未拔，病发薨于军，谥曰节侯。",
-      "tags": [
-        "东汉"
-      ],
-      "categories": [
-        "general",
-        "founding"
-      ],
-      "primary": "general",
-      "polity": [
-        "han"
-      ],
-      "gender": "male",
-      "activePlaces": [
-        "handan",
-        "xingyang",
-        "luoyang"
-      ],
-      "lane": "",
-      "bioLinks": [
-        {
-          "text": "邓禹",
-          "personId": "deng-yu"
-        },
-        {
-          "text": "寇恂",
-          "personId": "kou-xun"
-        },
-        {
-          "text": "隗嚣",
-          "personId": "kui-xiao"
-        }
-      ],
-      "proseLinks": {
-        "bio": [
-          {
-            "text": "邯郸",
-            "kind": "place",
-            "id": "handan"
-          }
-        ]
-      },
-      "aliases": [
-        "冯异",
-        "大树将军"
-      ]
-    },
-    {
-      "id": "wang-ba",
-      "name": "王霸",
-      "display": "王霸",
-      "birthAccuracy": "unknown",
-      "death": 59,
-      "deathAccuracy": "approx",
-      "deathNote": "永平二年（59）以病免，「后数月卒」，或跨入永平三年，依免年定为59。",
-      "title": "云台将，疾风知劲草，二十年镇代北",
-      "bio": "王霸字符伯，颍川颍阳人，世好文法，父为郡决曹掾，霸亦少为狱吏，常慷慨不乐吏职，其父奇之，遣他西学长安。汉兵起，光武过颍阳，霸率宾客上谒：「将军兴义兵，窃不自知量，贪慕威德，愿充行伍。」光武答：「梦想贤士，共成功业，岂有二哉！」遂从击破王寻、王邑于昆阳，还休乡里。光武为司隶校尉道过颍阳，霸请其父愿从，父勉之曰：「吾老矣，不任军旅，汝往，勉之！」霸从至洛阳；光武为大司马，以霸为功曹令史，从度河北。\n\n既度河，宾客从霸者数十人稍稍引去，独霸留不去，光武勖之曰：「颍川从我者皆逝，而子独留。努力！疾风知劲草。」及王郎起，光武在蓟，令霸至市中募人以击郎，市人皆大笑、举手邪揄之，霸惭懅而还。光武南驰，从者皆恐；至虖沱河，候吏白河水流澌无船不可济，官属大惧。霸恐惊众，还即诡曰：「冰坚可度。」官属皆喜，遂前；比至河，河冰亦合，令霸护度，未毕数骑而冰解。光武曰：「安吾觿得济免者，卿之力也。」又谓官属：「王霸权以济事，殆天瑞也。」以为军正，爵关内侯。既至信都，发兵攻拔邯郸，霸追斩王郎，得其玺绶，封王乡侯。\n\n光武即位，以霸晓兵爱士，可独任，拜偏将军，并将臧宫、傅俊兵；从平河北，常与臧宫、傅俊共营，霸独善抚士卒，死者脱衣以敛之，伤者躬亲以养之。建武二年更封富波侯。四年秋，使霸与捕虏将军马武东讨周建于垂惠，苏茂将五校兵四千余人救建。马武为茂、建所败，奔过霸营大呼求救，霸曰：「贼兵盛，出必两败，努力而已。」乃闭营坚壁；茂、建果悉出攻武，霸知士心锐，开营后出精骑袭其背，茂、建前后受敌，惊乱败走。贼复聚众挑战，霸坚卧不出，方飨士作倡乐，茂雨射营中，中霸前酒樽，霸安坐不动。霸曰：「苏茂客兵远来，粮食不足，故数挑战，以儌一切之胜。今闭营休士，所谓不战而屈人之兵，善之善者也。」其夜建兄子诵反，茂、建遁去。五年春拜讨虏将军；六年屯田新安，八年屯田函谷关，击荥阳、中牟盗贼皆平之。\n\n建武九年，霸与吴汉等五万余人击卢芳将贾览、闵堪于高柳，匈奴遣骑助芳，战不利；玺书拜霸上谷太守，领屯兵如故，捕击胡虏，无拘郡界。明年复与吴汉等四将军六万人出高柳击贾览，连战平城下，破匈奴左南将军，追出塞斩首数百级。十三年增邑更封向侯，时卢芳与匈奴、乌桓连兵，寇盗尤数，诏霸将刑徒六千余人与杜茂治飞狐道，堆石布土，筑起亭障、修烽火，自代至平城三百余里。凡与匈奴、乌桓大小数十百战，颇识边事，数上书言宜与匈奴结和亲，又陈委输可从温水漕，以省陆转输之劳，事皆施行。后南单于、乌桓降服，北边无事，霸在上谷二十余岁。三十年定封淮陵侯。永平二年以病免，后数月卒，子符嗣。永平中，显宗追感前世功臣，图画二十八将于南宫云台，霸以「上谷太守淮陵侯」在列。",
+      "deathNote": "本传明书「七年，卒，谥曰威侯」，纪年承建武二年封昆阳侯、三年拜积弩将军，卒年即建武七年（公元31年）。",
+      "title": "云台将，积弩定江东",
+      "bio": "傅俊字子卫，颍川襄城人。更始元年（公元23年）三月，刘秀与诸将略地颍川，傅俊以县亭长迎军，拜为校尉；襄城人收其母弟宗族，皆灭之，他为追随刘秀付出了全家性命。同月从军的还有父城冯异、颍阳王霸、棘阳马成等，此后傅俊从破王寻等，拜偏将军，又别击京、密破之，得遣归颍川，收葬家属。\n\n及世祖讨河北，傅俊与宾客十余人北追，及于邯郸，上谒，世祖使将颍川兵，常从征伐。建武元年光武即位，以俊为侍中，又奉命迎阴丽华，与胡阳、宁平主诸宫人俱到洛阳。王霸传载，光武以王霸晓兵爱士可独任，拜偏将军，并将臧宫、傅俊之兵，以宫、俊为骑都尉；自平河北以来，三人常共营。建武二年，封昆阳侯。\n\n建武三年，拜积弩将军，与征南大将军岑彭击破秦丰。同年夏，帝自将征邓奉，岑彭与耿弇、贾复及积弩将军傅俊、骑都尉臧宫等从追邓奉于小长安，帝率诸将亲战，大破之；车驾引还，又令岑彭率傅俊、臧宫、刘宏等三万余人南击秦丰，拔黄邮。秦丰与其大将蔡宏拒彭等于邓，数月不得进；秋七月，彭击破秦丰，进围黎丘，别遣傅俊将兵徇江东，扬州悉定。建武四年十二月，帝幸黎丘，使岑彭、傅俊南击田戎；五年攻拔夷陵，追至秭归，田戎与数十骑亡入蜀，其妻子士众数万人尽为汉军所获。《后汉纪》又载，彭遣傅俊至江南班行诏书，陈国家威德，交州牧邓让等于是上书贡献。\n\n建武七年（公元31年）傅俊卒，谥曰威侯。子昌嗣，徙封芜湖侯。建初中，昌遭母忧，上书以国贫不愿之封，乞钱五十万求为关内侯，肃宗怒，贬为关内侯，竟不赐钱；永初七年，邓太后复封昌子铁为高置亭侯。永平中，显宗追感前世功臣，图画二十八将于南宫云台，另有王常、李通、窦融、卓茂增入，合三十二人；傅俊位次第十，题「积弩将军昆阳侯傅俊」，与岑彭、贾复等并列中兴佐命。",
       "tags": [
         "东汉",
         "云台二十八将"
@@ -1381,204 +2292,50 @@
       ],
       "gender": "male",
       "activePlaces": [
-        "changan",
-        "luoyang",
-        "beijing",
         "handan",
-        "hanguguan",
-        "xingyang",
-        "daijun",
-        "datong"
+        "luoyang"
       ],
       "lane": "",
       "bioLinks": [
+        {
+          "text": "刘秀",
+          "personId": "liu-xiu"
+        },
+        {
+          "text": "王霸",
+          "personId": "wang-ba"
+        },
         {
           "text": "臧宫",
           "personId": "zang-gong"
-        },
-        {
-          "text": "傅俊",
-          "personId": "fu-jun"
-        },
-        {
-          "text": "马武",
-          "personId": "ma-wu"
-        },
-        {
-          "text": "吴汉",
-          "personId": "wu-han"
-        },
-        {
-          "text": "杜茂",
-          "personId": "du-mao"
-        }
-      ],
-      "proseLinks": {
-        "bio": [
-          {
-            "text": "昆阳",
-            "kind": "place",
-            "id": "kunyang"
-          },
-          {
-            "text": "洛阳",
-            "kind": "place",
-            "id": "luoyang"
-          },
-          {
-            "text": "邯郸",
-            "kind": "place",
-            "id": "handan"
-          },
-          {
-            "text": "函谷关",
-            "kind": "place",
-            "id": "hanguguan"
-          },
-          {
-            "text": "荥阳",
-            "kind": "place",
-            "id": "xingyang"
-          },
-          {
-            "text": "平城",
-            "kind": "place",
-            "id": "datong"
-          }
-        ]
-      },
-      "aliases": [
-        "王霸",
-        "王符伯",
-        "淮陵侯"
-      ]
-    },
-    {
-      "id": "zhu-you",
-      "name": "朱祐",
-      "display": "朱祐",
-      "birthAccuracy": "unknown",
-      "death": 48,
-      "deathAccuracy": "exact",
-      "title": "云台将，建义质直，受降不戮",
-      "bio": "朱祐字仲先，南阳宛人。少孤，归外家复阳刘氏，往来舂陵，与世祖有旧，世祖与伯升皆亲爱之。伯升拜大司徒，以祐为护军；及世祖为大司马讨河北，复以祐为护军，常见亲幸，舍止于中。侍宴时祐从容言「长安政乱，公有日角之相，此天命也」，世祖曰「召刺奸收护军！」，祐乃不敢复言。从征河北，常力战陷阵，以为偏将军，封安阳侯；世祖即位，拜为建义大将军。\n\n世祖即位后与诸将围洛阳，朱鲔别将私约坚镡晨开上东门，镡与祐乘朝而入，大战武库下，杀伤甚众，至旦食乃罢，朱鲔由是遂降。建武二年（26）更封堵阳侯；冬，祐与诸将击邓奉于淯阳，军败，为奉所获；明年奉破，乃肉袒因祐降，帝复祐位而厚加慰赐，遣击新野、随，皆平之。\n\n延岑自败于穰，遂与秦丰将张成合，祐率征虏将军祭遵与战于东阳，大破之，临阵斩成，延岑败走归丰，祐收得印绶九十七；进击黄邮，降之，赐黄金三十斤。先是岑彭攻秦丰三岁，斩首九万余级，丰余兵裁千人，城中食且尽，帝以丰转弱；建武四年（28），祐率破奸将军侯进、辅威将军耿植代彭围秦丰于黎丘，破其将张康于蔡阳，斩之。帝自至黎丘，使御史中丞李由持玺书招丰，丰出恶言，不肯降；车驾引还，敕祐方略，祐尽力攻之。明年夏，城中穷困，丰乃将其母、妻、子九人肉袒降，祐监车传丰送洛阳，斩之。大司马吴汉劾奏祐废诏受降，违将帅之任，帝不加罪。祐还，与骑都尉臧宫会击延岑余党阴、酂、筑阳三县贼，悉平之。\n\n祐为人质直，尚儒学，将兵率众多受降，以克定城邑为本，不存首级之功，又禁制士卒不得虏掠百姓，军人乐放纵，多以此怨之。建武九年（33），屯南行唐拒匈奴；十三年（37），增邑，定封鬲侯，食邑七千三百户。十五年（39），朝京师，上大将军印绶，因留奉朝请；奏古者人臣受封不加王爵，可改诸王为公，帝即施行；又奏宜令三公并去「大」名，以法经典，后遂从其议。祐初学长安，帝往候之，不时相劳苦而先升讲舍；后车驾幸其第，帝笑曰「主人得无舍我讲乎？」，以有旧恩，数蒙赏赉。建武二十四年（48）卒，子商嗣。永平中，显宗追感前世功臣，图画二十八将于南宫云台，祐以建义大将军鬲侯列名其间。",
-      "tags": [
-        "东汉",
-        "云台二十八将"
-      ],
-      "categories": [
-        "general",
-        "founding"
-      ],
-      "primary": "general",
-      "polity": [
-        "han"
-      ],
-      "gender": "male",
-      "activePlaces": [
-        "changan",
-        "luoyang"
-      ],
-      "lane": "",
-      "bioLinks": [
-        {
-          "text": "坚镡",
-          "personId": "jian-tan"
-        },
-        {
-          "text": "祭遵",
-          "personId": "jia-zun"
         },
         {
           "text": "岑彭",
           "personId": "cen-peng"
         },
         {
-          "text": "吴汉",
-          "personId": "wu-han"
-        },
-        {
-          "text": "臧宫",
-          "personId": "zang-gong"
+          "text": "贾复",
+          "personId": "jia-fu-junwen"
         }
       ],
       "proseLinks": {
         "bio": [
-          {
-            "text": "洛阳",
-            "kind": "place",
-            "id": "luoyang"
-          }
-        ]
-      },
-      "aliases": [
-        "朱祐",
-        "朱仲先",
-        "鬲侯"
-      ]
-    },
-    {
-      "id": "ren-guang",
-      "name": "任光",
-      "display": "任光",
-      "birthAccuracy": "unknown",
-      "death": 29,
-      "deathAccuracy": "exact",
-      "deathNote": "传云「五年，征诣京师，奉朝请。其冬卒」，上承「建武元年入洛阳、明年击檀乡」系年，五年即建武五年（29）；旧报告作26，误以「是岁更封阿陵侯」之封侯年（建武二年）为卒年。",
-      "title": "云台将，孤城守汉，迎光武于信都",
-      "bio": "任光，南阳宛人，字伯卿。少忠厚，为乡里所爱，初为乡啬夫、郡县吏。汉兵至宛，军人见他冠服鲜明，令解衣，将杀而夺之，会光禄勋刘赐适至，视其容貌长者，乃救全之。任光因率党与从赐，为安集掾，拜偏将军，随光武在昆阳大破王寻、王邑，从郡县小吏跻身中兴开国功臣之列。\n\n更始至洛阳，以任光为信都太守。王郎新起，势倾河北，郡国望风皆降，任光独不肯，与都尉李忠、令万脩、功曹阮况、五官掾郭唐等同心固守。廷掾持王郎檄诣府白光，任光斩之于市，以徇百姓，发精兵四千人城守。更始二年春，光武自蓟还，狼狈不知所向，传闻「信都独为汉拒邯郸」，即驰赴之。任光等孤城独守，恐不能全，闻光武至，大喜，吏民皆称万岁，即时开门，与李忠、万脩率官属迎谒。光武中兴河北之业，实自此始。\n\n光武入传舍，谓任光曰：「伯卿，今势力虚弱，欲俱入城头子路、力子都兵中，何如邪？」城头子路寇掠河、济间，众至二十余万，力子都众亦有六七万，任光以为不可，献策募发奔命，出攻傍县：「人贪财物，则兵可招而致也。」光武从之，拜任光左大将军，封武成侯，留南阳宗广领信都太守事，使任光将兵从。任光乃多作檄文，声言「大司马刘公将城头子路、力子都兵百万众从东方来，击诸反虏」，遣骑驰至巨鹿界中，吏民得檄，传相告语。光武遂与任光等投暮入堂阳界，使骑各持炬火，弥满泽中，光炎烛天地，举城莫不震惊惶怖，其夜即降。旬日之间，兵众大盛。\n\n兵既大盛，光武因攻城邑，东围巨鹿，月余未下，王郎遣将反攻信都，大姓马宠等开城内之，光武使任光将兵往救，兵于道散降王郎，无功而还；会更始遣将攻破信都，事乃解。及屠邯郸，乃遣任光归郡，李忠还复为都尉。檀乡既平，更封阿陵侯，食邑万户。建武五年，征诣京师，奉朝请，其冬卒。子隗嗣，少好黄老，清静寡欲，常以奉秩赈恤宗族，后位至司空。后阮况为南阳太守，郭唐至河南尹，皆有能名。永平中，显宗追感前世功臣，图画二十八将于南宫云台，任光以信都太守阿陵侯列名其间。",
-      "tags": [
-        "东汉",
-        "云台二十八将"
-      ],
-      "categories": [
-        "general",
-        "founding"
-      ],
-      "polity": [
-        "han"
-      ],
-      "gender": "male",
-      "activePlaces": [
-        "handan",
-        "luoyang"
-      ],
-      "lane": "",
-      "bioLinks": [
-        {
-          "text": "李忠",
-          "personId": "li-zhong"
-        }
-      ],
-      "proseLinks": {
-        "bio": [
-          {
-            "text": "昆阳",
-            "kind": "place",
-            "id": "kunyang"
-          },
-          {
-            "text": "洛阳",
-            "kind": "place",
-            "id": "luoyang"
-          },
-          {
-            "text": "巨鹿",
-            "kind": "place",
-            "id": "julu"
-          },
           {
             "text": "邯郸",
             "kind": "place",
-            "id": "handan",
-            "occurrence": 1
+            "id": "handan"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
           }
         ]
       },
       "aliases": [
-        "任光",
-        "任伯卿",
-        "阿陵侯"
+        "傅俊",
+        "傅子卫",
+        "昆阳侯"
       ]
     },
     {
@@ -1654,365 +2411,6 @@
       ]
     },
     {
-      "id": "li-zhong",
-      "name": "李忠",
-      "display": "李忠",
-      "birthAccuracy": "unknown",
-      "death": 43,
-      "deathAccuracy": "exact",
-      "birthNote": "本传不载生年，自父任与仕历起叙，仅知元始年间以父任为郎，生年不可考。",
-      "deathNote": "本传「病去官，征诣京师。十九年，卒」，承建武十四年奏课之后，为建武十九年（43）。",
-      "title": "云台将，丹阳起学，课为天下第一",
-      "bio": "李忠字仲都，东莱黄人。父亲官至高密都尉，他在元始年间凭父职任郎，署中同列数十人，唯独他以好礼修整见称。王莽时出任新博属长，郡中上下都敬信他。更始称帝，遣使者巡行郡国，就地拜他为都尉。\n\n王郎起兵，河北郡国多望风降附，李忠以信都都尉与太守任光同心固守信都。更始二年（24）春，刘秀自蓟还，传闻信都独为汉拒邯郸，驰赴之，李忠与任光、万脩率官属开城迎谒。刘秀以李忠为右大将军，封武固侯，亲自解下所佩绶带替他系上，李忠随军攻下属县。军至苦陉，刘秀会集诸将，问所得财物，唯独李忠无所掠，刘秀说「我欲特赐，李忠，诸卿得无望乎」，即以所乘大骊马及绣被衣物赐他。\n\n大军进围巨鹿未下，王郎遣将攻信都，信都大姓马宠等开城纳之，收太守宗广及李忠的母亲、妻子，令亲属招呼李忠。马宠之弟正从李忠为校尉，李忠当即召见，责数其背恩反城，把他格杀。诸将惊言「家属在人手中，杀其弟，何猛也」，李忠答「若纵贼不诛，则二心也」。刘秀闻而美之，许他回救老母妻子，自募吏民，赐钱千万；李忠辞曰「蒙明公大恩，思得效命，诚不敢内顾宗亲」。会更始遣将攻破信都，家属得全。刘秀使李忠还郡行太守事，收郡中依附邯郸的大姓，诛杀数百人；及任光归郡，李忠还复为都尉。\n\n建武二年（26），李忠更封中水侯，食邑三千户，同年征拜五官中郎将，从平宠萌、董宪等。六年（30），迁丹阳太守。其时海内新定，南方滨海江淮多拥兵据土，李忠到郡招怀降附，不服者悉诛之，旬月皆平。他以丹阳越俗不好学、嫁娶礼仪衰于中国，为郡起学校、习礼容，行春秋乡饮，选用明经，郡中向慕，垦田增多，三岁间流民占著者五万余口。十四年（38），三公奏课为天下第一，迁豫章太守。后病去官，征诣京师，建武十九年（43）卒。子威嗣，威卒子纯嗣，永平九年坐母杀叔父国除，永初七年邓太后复封纯琴亭侯。永平中，显宗追感前世功臣，图画二十八将于南宫云台，李忠以豫章太守中水侯名列其中。",
-      "tags": [
-        "东汉",
-        "云台二十八将"
-      ],
-      "categories": [
-        "general",
-        "founding"
-      ],
-      "primary": "general",
-      "polity": [
-        "han"
-      ],
-      "gender": "male",
-      "lane": "",
-      "bioLinks": [
-        {
-          "text": "任光",
-          "personId": "ren-guang"
-        },
-        {
-          "text": "刘秀",
-          "personId": "liu-xiu"
-        }
-      ],
-      "proseLinks": {
-        "bio": [
-          {
-            "text": "巨鹿",
-            "kind": "place",
-            "id": "julu"
-          }
-        ]
-      },
-      "aliases": [
-        "李忠",
-        "李仲都",
-        "中水侯"
-      ]
-    },
-    {
-      "id": "jing-dan",
-      "name": "景丹",
-      "display": "景丹",
-      "birthAccuracy": "unknown",
-      "death": 26,
-      "deathAccuracy": "exact",
-      "deathNote": "《后汉书·光武帝纪上》建武二年九月（26）明书「驃騎大將軍景丹薨」。",
-      "title": "云台将，将渔阳突骑南下",
-      "bio": "冯翊栎阳人，字孙卿，少学长安。王莽时举四科，以言语为固德侯相，有干事称，迁朔调连率副贰。更始立，遣使者徇上谷，丹与连率耿况降，复为上谷长史。\n\n王郎起，丹与耿况共谋拒之，况使丹与耿弇、寇恂等将突骑南归光武。光武引见丹等，笑曰「邯郸将帅数言我发渔阳、上谷兵，吾卿应言然，何意二郡良为吾来！方与士大夫共此功名耳」，拜偏将军，号奉义侯。从击王郎将宏等，郎兵迎战，汉军退却，丹等纵突骑击，大破之，追奔十余里，死伤者从横。光武谓曰「吾闻突骑天下精兵，今乃见其战，乐可言邪」，此后随军北征。光武回到蓟，又遣景丹与耿弇、吴汉等追击北走的各部。他们追到潞东，在平谷一带再战，越过右北平的无终、土垠，直到俊靡才折返。\n\n光武即位，议大司马：以谶文用平狄将军孙咸行大司马，众皆不悦；诏举可为大司马者，群臣所推惟吴汉与丹。帝曰「景将军北州大将，是其人也。然吴将军有建大策之勋，又诛苗幽州、谢尚书，其功大。旧制骠骑将军官与大司马相兼也」，乃以吴汉为大司马，而拜丹骠骑大将军，居汉之副。\n\n拜骠骑大将军后，景丹曾与耿弇、陈俊攻敖仓，降厌新军。次年春，他率祭遵等击破弘农一带的武装；这是他亲领诸将出征，与同年秋天抱病镇守弘农，是两次不同的任事。\n\n建武二年，定封栎阳侯，帝谓「今关东故王国，虽数县，不过栎阳万户邑。夫富贵不归故乡，如衣绣夜行，故以封卿耳」，丹顿首谢。其秋，与吴汉、耿弇、朱祐、贾复、冯异、陈俊、王常、臧宫等从击破五校于羛阳，降其众五万人。会陕贼苏况攻破弘农，生获郡守，丹时病，帝以其旧将，夜召入谓曰「贼迫近京师，但得将军威重，卧以镇之足矣」。丹不敢辞，力疾拜命，将营到郡，十余日薨于弘农任上。永平中，显宗追感前世功臣，图画二十八将于南宫云台，丹以骠骑大将军栎阳侯列名其间。子尚嗣，徙封余吾侯；尚卒，子苞嗣；苞卒，子临嗣，无子，国绝。",
-      "tags": [
-        "东汉",
-        "云台二十八将"
-      ],
-      "categories": [
-        "general",
-        "founding"
-      ],
-      "polity": [
-        "han"
-      ],
-      "gender": "male",
-      "activePlaces": [
-        "changan",
-        "xingyang"
-      ],
-      "lane": "",
-      "bioLinks": [
-        {
-          "text": "耿弇",
-          "personId": "geng-yan"
-        },
-        {
-          "text": "寇恂",
-          "personId": "kou-xun"
-        },
-        {
-          "text": "吴汉",
-          "personId": "wu-han"
-        },
-        {
-          "text": "祭遵",
-          "personId": "jia-zun"
-        },
-        {
-          "text": "朱祐",
-          "personId": "zhu-you"
-        }
-      ],
-      "aliases": [
-        "景丹",
-        "景孙卿",
-        "栎阳侯"
-      ]
-    },
-    {
-      "id": "wan-xiu",
-      "name": "万修",
-      "display": "万修",
-      "birthAccuracy": "unknown",
-      "death": 26,
-      "deathAccuracy": "exact",
-      "deathNote": "《后汉书》卷21记征南阳时病卒，卷22《坚镡传》将其卒系于建武二年（26年）董訢、邓奉起兵时。",
-      "title": "信都守城迎刘秀的右将军、槐里侯",
-      "bio": "万修字君游，扶风茂陵人，《后汉书》作「萬脩」。更始时，他是信都县令。同在一城任事的，还有信都太守任光与都尉李忠。王郎在邯郸起兵，河北郡县多已归附，信都官署也收到了他的檄文。任光拒不受命，万修和李忠、功曹阮况、五官掾郭唐等与他同心守城。任光把持檄来府的廷掾斩于市中，以此晓示百姓，又发精兵四千守卫信都，城中却并无必能独守的把握。\n\n更始二年春，刘秀从蓟南归，狼狈不知所向，听说信都独为汉拒邯郸，便赶来投奔。任光等人孤城独守，也正恐不能自全，闻讯大喜，吏民皆称万岁，即时开门。任光、李忠、万修带着官属出来迎见。刘秀入传舍，还在犹豫要不要投城头子路、力子都的部队，任光劝他以募兵攻傍县为上。刘秀授万修偏将军，封造义侯。守城时他是地方县令，出迎之后则以将领身份随军而行。邯郸攻破，万修拜右将军，跟从刘秀平定河北。\n\n建武元年刘秀即位，万修以右将军参加围攻洛阳：与他同列的还有大司马吴汉、大司空王梁、建义大将军朱祐、执金吾贾复、骁骑将军刘植、杨化将军坚镡等，围城数月。守将朱鲔坚守不肯下，最后由岑彭登城游说，朱鲔才出降。《后汉书》排布诸将名录时，把右将军万修列在建义大将军朱祐之后。\n\n建武二年，万修改封槐里侯，与扬化将军坚镡共同出兵南阳。《坚镡传》记下了当时的局势：堵乡人董訢在宛城反叛，捉住了南阳太守刘驎；坚镡引军赶赴宛城，选敢死士夜间登城，斩关而入，董訢退回堵乡；邓奉又在新野起兵，攻破吴汉军。就在这时，万修得病，死于军中。坚镡失去同来的将领，独当两面：南拒邓奉，北当董訢，一年间道路隔塞、粮馈不至，他以蔬菜充饥，与士卒共劳苦；每逢危急，总先挡在矢石之前，身被三创，才保全了部队。\n\n万修死后，子万普承袭，徙封泫氏侯；普死，子万亲嗣，徙封扶柳侯；亲死无子，封国废除。永初七年，邓太后绍封万修曾孙万丰为曲平亭侯；丰死，子万炽嗣；永建元年炽死无子，封国再度废除；延熹二年，桓帝又绍封万修玄孙万恭为门德亭侯。明帝永平年间追念中兴功臣，在南宫云台绘二十八将之像。《后汉书》列他们的官爵时，仍用万修最后的将号和封爵，称他为右将军槐里侯。",
-      "tags": [
-        "东汉",
-        "云台二十八将"
-      ],
-      "categories": [
-        "general",
-        "founding"
-      ],
-      "polity": [
-        "han"
-      ],
-      "gender": "male",
-      "activePlaces": [
-        "handan"
-      ],
-      "lane": "",
-      "bioLinks": [
-        {
-          "text": "任光",
-          "personId": "ren-guang"
-        },
-        {
-          "text": "李忠",
-          "personId": "li-zhong"
-        },
-        {
-          "text": "刘秀",
-          "personId": "liu-xiu"
-        },
-        {
-          "text": "坚镡",
-          "personId": "jian-tan"
-        }
-      ],
-      "proseLinks": {
-        "bio": [
-          {
-            "text": "邯郸",
-            "kind": "place",
-            "id": "handan"
-          },
-          {
-            "text": "洛阳",
-            "kind": "place",
-            "id": "luoyang"
-          },
-          {
-            "text": "宛城",
-            "kind": "place",
-            "id": "wancheng"
-          }
-        ]
-      },
-      "aliases": [
-        "萬脩",
-        "万君游",
-        "槐里侯"
-      ]
-    },
-    {
-      "id": "ge-yan",
-      "name": "盖延",
-      "display": "盖延",
-      "birthAccuracy": "unknown",
-      "death": 39,
-      "deathAccuracy": "exact",
-      "deathNote": "本传书建武十五年薨于位；《后汉书·光武帝纪》系建武十五年「虎牙大将军盖延薨」。生年两书均不载，留空。",
-      "title": "云台将，虎牙定东方",
-      "bio": "盖延字巨卿，渔阳要阳人。身长八尺，弯弓三百斤，边地风俗尚勇力，他以豪气闻名州郡，历任郡列掾、州从事，所任职事都能办成。彭宠任渔阳太守，召他署营尉、行护军。王郎起兵，北州疑惑，盖延与吴汉同谋归光武，又与王梁同劝彭宠发兵；渔阳发步骑三千，以吴汉行长史，盖延、王梁共将其众，南攻蓟，斩王郎大将赵闳，与上谷军合兵而南，会光武于广阿。光武以盖延、吴汉、王梁等皆为偏将军，封列侯，号建功侯，遂从平河北。光武即位，以延为虎牙将军。\n\n建武二年，更封安平侯。其夏，盖延督驸马都尉马武、骑都尉刘隆、护军都尉马成、偏将军王霸南伐刘永，拔襄邑、取麻乡，围刘永于睢阳；数月，尽收野麦，夜梯其城入。刘永惊惧，引兵走出东门，延追击大破之，永弃军走谯。延进攻拔薛，斩鲁郡太守，彭城、扶阳、杼秋、萧皆降。苏茂、佼强、周建以三万余人救永，延与战于沛西，大破之，永军遁没溺死者大半，永弃城走湖陵。盖延遂定沛、楚、临淮，修高祖庙，置啬夫、祝宰、乐人。三年，睢阳人反城迎刘永，延复围之百日，收其野谷；永乏食突围，延追击尽得辎重，永为其所杀，弟防举城降。\n\n建武四年春，延又击苏茂、周建于蕲，进与董宪战于留下，皆破之；因率平狄将军庞萌攻西防，拔之，复追败周建、苏茂于彭城。董宪将贲休举兰陵城降，宪自郯围休；时延与庞萌在楚，请往救之。帝敕曰「可直往捣郯，则兰陵必自解。」延等以贲休城危先赴之，宪逆战阳败，延等追击，因拔围入城；明日，宪大出兵合围，延等惧，遽出突走，转攻郯。帝让之曰「间欲先赴郯者，以其不意故耳。今既奔走，贼计已立，围岂可解乎！」延等至郯果不能克，宪遂拔兰陵，杀贲休。帝以延轻敌深入，数以书诫之。五年，帝尝称「可以托六尺之孤，寄百里之命者，庞萌是也。」诏书独下延而不及萌，萌以为延谮己，遂反，袭败延军；延走北渡泗水，破舟楫、坏津梁，仅而得免。帝自将而东，征延与吴汉、王常、王梁、马武、王霸等会任城，讨庞萌于桃乡，又并从征董宪于昌虑，皆破平之。\n\n建武六年春，延屯长安；寻从陇道伐公孙述，隗嚣反，延等与嚣战于陇坻，诸将败绩。八年，帝自征嚣，陇右溃，命盖延与耿弇攻上邽；冬，公孙述遣兵救嚣，吴汉、盖延等还军长安。九年，隗嚣死，延西击街泉、略阳、清水诸屯聚，皆定。十一年，与中郎将来歙攻河池，六月大破述将王元、环安，遂克下辨；蜀人使刺客刺歙，歙未殊，驰召盖延。延伏悲哀不能仰视，歙叱延曰「虎牙何敢然！」延收泪强起，受所诫。其后攻河池未克，以病引还，拜左冯翊，将军如故。十三年增封，定食万户。十五年，薨于位。子扶嗣，孙侧嗣国除；永初七年，邓太后绍封曾孙恢为芦亭侯。永平中图画二十八将于南宫云台，盖延以虎牙大将军安平侯在列；赞曰「虎牙猛力，功立睢阳。」",
-      "tags": [
-        "东汉",
-        "云台二十八将"
-      ],
-      "categories": [
-        "general",
-        "founding"
-      ],
-      "primary": "general",
-      "polity": [
-        "han"
-      ],
-      "gender": "male",
-      "activePlaces": [
-        "beijing",
-        "shangqiu",
-        "xuzhou",
-        "changan"
-      ],
-      "lane": "",
-      "bioLinks": [
-        {
-          "text": "彭宠",
-          "personId": "peng-chong"
-        },
-        {
-          "text": "吴汉",
-          "personId": "wu-han"
-        },
-        {
-          "text": "王梁",
-          "personId": "wang-liang"
-        },
-        {
-          "text": "马武",
-          "personId": "ma-wu"
-        },
-        {
-          "text": "马成",
-          "personId": "ma-cheng"
-        },
-        {
-          "text": "王霸",
-          "personId": "wang-ba"
-        },
-        {
-          "text": "刘永",
-          "personId": "liu-yong-donghan"
-        },
-        {
-          "text": "来歙",
-          "personId": "lai-she"
-        }
-      ],
-      "aliases": [
-        "盖延",
-        "盖巨卿",
-        "安平侯"
-      ]
-    },
-    {
-      "id": "pi-tong",
-      "name": "邳彤",
-      "display": "邳彤",
-      "birthAccuracy": "unknown",
-      "death": 30,
-      "deathAccuracy": "exact",
-      "deathNote": "《后汉纪》卷5建武六年（30年）记「灵寿侯邳彤薨」。《后汉书》卷21所记九年徙封者为其子邳汤。",
-      "title": "劝刘秀留在河北的灵寿侯",
-      "bio": "邳彤字伟君，信都人，父亲邳吉任辽西太守。王莽时，析钜鹿郡置和成郡，以邳彤为郡卒正（《后汉书》注引《东观记》，卒正职如太守）。刘秀巡行河北，到了下曲阳，邳彤举城归附，刘秀让他继续以太守身份治理当地，留止数日。王郎在邯郸起兵，派将领出略郡县，所到之县莫不奉迎，和成与信都却没有交出去。邳彤得知刘秀从蓟南下，已失去部队，便派五官掾张万、督邮尹绥选调精骑二千余匹，沿路接应，自己也赶到信都会合。\n\n虽然有了两个郡的支持，军队还没有聚齐。部属多主张让信都出兵，护送刘秀回长安。邳彤当面反问：王郎不过是一名卜者，尚能借势使燕、赵震动；刘秀已得两郡，何必先认定不能立足？他尤其不同意把眼前的士兵当作可以随意带走的兵力。他们肯为保全父母乡里而战，却未必愿意背井离乡，远送千里。若现在决定西去，只怕连护送的人也召集不齐。刘秀听从了他的意见，当日拜为后大将军，仍领和成太守，令他带兵走在前面。范晔在传论里把这次廷议提到「一言可以兴邦」的高度：众人想着靠两个郡的兵力西还，把已成之业委于不测，而邳彤一人扭转了局面。\n\n到了堂阳，城中已归附王郎。邳彤仍派张万、尹绥先行晓谕，刘秀夜间抵达，守者开门出迎。他随即引兵在中山击破白奢贼，自此常从战攻。后来信都一度复反归王郎，王郎所立的信都王扣押了邳彤的父亲、弟弟和妻儿，令他写手书招降，许诺「降者封爵，不降族灭」。邳彤流泪作答：「事君者不得顾家。亲属所以至今得安于信都，是刘公之恩；公方正争国事，彤不得复念私。」任光奉命带兵救信都，中途兵散降了王郎；恰逢更始政权派兵攻拔信都，王郎兵败走，他的家属才得脱险。\n\n邯郸攻克，邳彤封武义侯。更始二年光武北击尤来、大枪、五幡，在顺水受挫，退保范阳；自蓟还师后，复遣吴汉率耿弇、景丹、邳彤等十三将军追贼至潞东、平谷，再战斩首万三千余级，穷追到右北平无终、土垠之间，至俊靡而还。建武元年改封灵寿侯，行大司空事；入洛阳后任太常，一个多月后转少府，当年免职，后来以左曹侍中继续从征，建武六年回到封国。明帝永平中图画中兴功臣于南宫云台，邳彤以「太常、灵寿侯」的官爵列名二十八将。袁宏《后汉纪》把他的去世记在建武六年；《后汉书》所记建武九年徙封乐陵侯，已经是他儿子邳汤的事了。汤在位十九年而卒，其子无子，封国废除；元初元年，邓太后绍封邳彤之孙邳音为平亭侯，音死后子邳柴嗣位。",
-      "tags": [
-        "东汉",
-        "云台二十八将"
-      ],
-      "categories": [
-        "general",
-        "founding"
-      ],
-      "polity": [
-        "han"
-      ],
-      "gender": "male",
-      "activePlaces": [
-        "luoyang"
-      ],
-      "lane": "",
-      "bioLinks": [
-        {
-          "text": "刘秀",
-          "personId": "liu-xiu"
-        },
-        {
-          "text": "任光",
-          "personId": "ren-guang"
-        }
-      ],
-      "proseLinks": {
-        "bio": [
-          {
-            "text": "邯郸",
-            "kind": "place",
-            "id": "handan"
-          },
-          {
-            "text": "洛阳",
-            "kind": "place",
-            "id": "luoyang"
-          }
-        ]
-      },
-      "aliases": [
-        "邳伟君",
-        "灵寿侯"
-      ]
-    },
-    {
-      "id": "yao-qi",
-      "name": "铫期",
-      "display": "铫期",
-      "birthAccuracy": "unknown",
-      "death": 34,
-      "deathAccuracy": "exact",
-      "birthNote": "本传只记字籍、状貌与父官，不载生年，生年不可考。",
-      "deathNote": "本传明书「十年卒」，即建武十年（公元34年），帝亲临襚敛，谥曰忠侯。",
-      "title": "云台将，瞋目全光武于蓟城",
-      "bio": "铫期，字次况，颍川郏人。身长八尺二寸，容貌绝异，矜严有威。父铫猛任桂阳太守，卒于任上；期为父服丧三年，乡里称之。刘秀徇地颍川，闻期志义，召署贼曹掾，期自是追随左右，从徇蓟，遂从平河北。\n\n王郎于更始元年十二月起兵立为天子；二年正月，檄书到蓟，蓟中乱，光武趋驾出城，百姓聚观喧呼满道，遮路不得行；期骑马奋戟，瞋目大呼，「众皆披靡」，及至城门，门已闭，攻之得出，冒刃扞卫光武得出城门。行至信都，以期为裨将，与傅宽、吕晏俱属邓禹；禹以期为能，独拜偏将军，授兵二千人，还言其状，光武甚善之。期别徇真定宋子，攻拔乐阳、槁、肥累；又从击王郎将儿宏、刘奉于钜鹿城下，「先登陷陈，手杀五十余人」，被创中额，摄帻复战，遂大破之。王郎灭，拜期虎牙大将军。他因闲说光武：「今更始失政，大统危殆，海内无所归往。」劝其据河山之固，拥精锐之众，以顺万人思汉之心，则天下谁敢不从。铜马数十万众入清阳、博平，期与诸将迎击，连战不利，乃更背水而战，所杀伤甚多，会光武救至，遂大破之，追至馆陶，皆降之。又从击青犊、赤眉于射犬，贼袭期辎重，期还击之，手杀伤数十人，身被三创而战方力，遂破走之。\n\n光武即位，封安成侯，食邑五千户。时檀乡、五楼贼入繁阳、内黄，魏郡大姓数反复，更始将卓京谋欲反邺城，帝以期为魏郡太守，行大将军事。期发郡兵击卓京，破之，斩首六百余级，追斩其将校数十人，获京妻子；进击繁阳、内黄，复斩数百级，郡界清平。督盗贼李熊，邺中之豪，其弟李陆谋反城迎檀乡，告者三四，期乃召问熊，熊叩头首服，愿与老母俱就死。期曰：「为吏傥不若为贼乐者，可归与老母往就陆也。」使吏送出城；熊行求得陆，将诣邺城西门，陆不胜愧感，自杀以谢期；期嗟叹，以礼葬之，而还熊故职。于是郡中服其威信，以义信化李熊、陆反侧之谋，威信一郡。\n\n建武五年，光武行幸魏郡，拜期太中大夫，从还洛阳，又拜卫尉。期重于信义：自为将，有所降下，未尝虏掠；及在朝廷，忧国爱主，其有不得于心，必犯颜谏诤。帝尝轻与期门近出，期顿首车前曰：「臣闻古今之戒，变生不意，诚不愿陛下微行数出。」帝为之回舆而还。建武十年卒，帝亲临襚敛，赠以卫尉、安成侯印绶，谥曰忠侯。病笃之际，帝使使者存问，加赐医药甚厚；其母问当封何子，期自言受国家恩深，常恐有负，死且不知何以报国，不敢议封子。子丹嗣侯，复封丹弟统为建平侯。云台图画中兴功臣，期以卫尉安成侯列名二十八将；瞋目开道以全光武，背水陷陈以定河北，重信义、敢直谏，是云台宿将中威信最著者之一。",
-      "tags": [
-        "东汉",
-        "云台二十八将"
-      ],
-      "categories": [
-        "general",
-        "founding"
-      ],
-      "primary": "general",
-      "polity": [
-        "han"
-      ],
-      "gender": "male",
-      "activePlaces": [
-        "beijing",
-        "yecheng",
-        "luoyang"
-      ],
-      "lane": "",
-      "bioLinks": [
-        {
-          "text": "刘秀",
-          "personId": "liu-xiu"
-        },
-        {
-          "text": "邓禹",
-          "personId": "deng-yu"
-        }
-      ],
-      "proseLinks": {
-        "bio": [
-          {
-            "text": "邺城",
-            "kind": "place",
-            "id": "yecheng"
-          },
-          {
-            "text": "洛阳",
-            "kind": "place",
-            "id": "luoyang"
-          }
-        ]
-      },
-      "aliases": [
-        "铫期",
-        "铫次况",
-        "安成侯"
-      ]
-    },
-    {
       "id": "liu-zhi-boxian",
       "name": "刘植",
       "display": "刘植",
@@ -2080,142 +2478,6 @@
         "刘植",
         "刘伯先",
         "昌城侯"
-      ]
-    },
-    {
-      "id": "geng-chun",
-      "name": "耿纯",
-      "display": "耿纯",
-      "birthAccuracy": "unknown",
-      "death": 37,
-      "deathAccuracy": "disputed",
-      "deathNote": "两说并存：本传明载「十三年，卒官，謚曰成侯」，建武十三年即公元37年；通鉴卷043系王常、耿况、耿纯之薨于「建武十二年（丙申，公元三六年）」条下，即公元36年，卷15王常传「十二年，薨於屯所」与之相合，通鉴系年自洽。卒年从本传取37，不以一说为精确。",
-      "title": "云台将，举宗归汉，定计真定",
-      "bio": "耿纯字伯山，巨鹿宋子人。父艾任王莽济平尹，纯学于长安，除为纳言士。更始立，遣李轶徇降郡国，父艾降，还为济南太守。李轶兄弟用事，纯连求谒不得通，久之乃得见，说轶曰『大王以龙虎之姿，遭风云之时，奋迅拔起，期月之间兄弟称王……兢兢自危，犹惧不终，而况沛然自足，可以成功者乎？』轶奇之，又以其巨鹿大姓，承制拜为骑都尉，授节，令安集赵、魏。世祖度河至邯郸，纯即谒见，退见官属将兵法度不与它将同，遂求自结纳，献马及缣帛数百匹。\n\n王郎反，世祖自蓟东南驰，纯与从昆弟訢、宿、植共率宗族宾客二千余人，老病者皆载木自随，奉迎于育，拜前将军，封耿乡侯。纯恐宗家怀异心，使訢、宿归烧庐舍，对曰『窃见明公单车临河北……徒以恩德怀之，是故士众乐附』，燔烧屋室以绝宗人反顾之望。至鄗，大姓苏公反城纳王郎将李恽，纯先觉逆战，大破斩之；从平邯郸，又破铜马。赤眉、青犊、五幡等十余万众并在射犬，纯军在前，贼夜攻营，士多死伤；纯坚守不动，选敢死二千人衔枚间行绕出贼后，齐声呼噪，强弩并发，贼众惊走，遂破之。至南平棘，诸将复固请正号位，纯进曰「天下士大夫捐亲戚，弃土壤，从大王于矢石之间者，其计固望其攀龙鳞，附凤翼，以成其所志耳」，光武深感。即皇帝位，封纯高阳侯，击刘永于济阴下定陶。\n\n从攻王郎堕马折肩，疾发还怀宫，帝问兄弟谁可使者，纯举从弟植代将其营。真定王刘扬造作谶记云『赤九之后，瘿扬为主』，病瘿惑众，与绵曼贼交通。建武二年春，陈副、邓隆征扬，扬闭城不内；乃遣纯持节行赦幽冀，密敕曰『刘扬若见，因而收之』。纯以吏士百余骑与副、隆会元氏，俱至真定。扬称病不谒，以纯真定宗室之出，遣使欲相见，纯报曰『奉使见王侯牧守，不得先诣，如欲面会，宜出传舍』。扬自恃众强诣之，弟让、从兄细拥兵万余在门外。扬入见，纯接以礼敬，延请其兄弟皆入，乃闭閤悉诛之，勒兵而出，真定震怖，无敢动者。纯还京师自请『愿试治一郡，尽力自效』，帝笑曰『卿既治武，复欲修文邪？』乃拜东郡太守，视事数月，盗贼清宁。四年击降东平太守范荆，进平太山、济南及平原贼。居东郡四岁，案奏发干长，奏未下长自杀，纯坐免，以列侯奉朝请。\n\n后从击董宪，道过东郡，百姓老小数千涕泣，云『愿复得耿君』。六年，定封为东光侯，纯辞就国，到国吊死问病，民爱敬之。八年东郡、济阴盗贼群起，帝以纯威信著于卫地，拜太中大夫会大兵东郡，盗贼九千余人诣纯降，不战而还，玺书复以为东郡太守。十三年，卒官，谥曰成侯。宗族封列侯者四人，关内侯者三人，为二千石者九人。永平中图画二十八将于南宫云台，纯以「东郡太守东光侯耿纯」列名其间。子阜嗣，徙封莒乡侯，永平十四年坐耿歙狱国除；建初二年肃宗追思纯功，绍封阜子盱为高亭侯。",
-      "tags": [
-        "东汉",
-        "云台二十八将"
-      ],
-      "categories": [
-        "general",
-        "founding"
-      ],
-      "primary": "general",
-      "polity": [
-        "han"
-      ],
-      "gender": "male",
-      "activePlaces": [
-        "changan",
-        "handan",
-        "jinan"
-      ],
-      "lane": "",
-      "bioLinks": [
-        {
-          "text": "刘永",
-          "personId": "liu-yong-donghan"
-        }
-      ],
-      "proseLinks": {
-        "bio": [
-          {
-            "text": "长安",
-            "kind": "place",
-            "id": "changan"
-          },
-          {
-            "text": "邯郸",
-            "kind": "place",
-            "id": "handan"
-          },
-          {
-            "text": "济南",
-            "kind": "place",
-            "id": "jinan",
-            "occurrence": 1
-          }
-        ]
-      },
-      "aliases": [
-        "耿纯",
-        "耿伯山",
-        "东光侯"
-      ]
-    },
-    {
-      "id": "zang-gong",
-      "name": "臧宫",
-      "display": "臧宫",
-      "birthAccuracy": "unknown",
-      "death": 58,
-      "deathAccuracy": "exact",
-      "birthNote": "本传不载生年与寿数，生年无据，不立推算整数。",
-      "deathNote": "《后汉书》本传：宫永平元年卒，谥曰湣侯。永平元年即公元58年。",
-      "title": "云台将，沈水破蜀，质朴敢谏",
-      "bio": "臧宫字君翁，颍川郏人。少为县亭长、游徼，后率宾客入下江兵中为校尉，因从光武征战，诸将多称其勇。光武察宫勤力少言，甚亲纳之；及至河北，以为偏将军，从破群贼，数陷陈却敌。光武即位，以为侍中、骑都尉，建武二年封成安侯；明年将突骑与征虏将军祭遵击更始将左防、韦颜于涅阳、郦，悉降之。建武三年，从岑彭与耿弇、贾复等追邓奉于小长安；车驾引还，又从岑彭南击秦丰。五年将兵徇江夏，击代乡、钟武、竹里皆下之，帝使太中大夫持节拜宫为辅威将军；七年更封期思侯，击梁郡、济阴皆平之。\n\n建武十一年，宫将兵至中卢，屯骆越。时公孙述将田戎、任满与征南大将军岑彭相拒于荆门，彭等战数不利，越人谋叛从蜀，官兵少，力不能制。会属县送委输车数百乘至，宫夜使锯断城门限，令车声回转出入至旦；越人候伺者闻车声不绝而门限断，相告以汉兵大至，渠帅乃奉牛酒劳军。宫陈兵大会，击牛酾酒飨赐慰纳，越人由是遂安。宫与岑彭等破荆门，通道出秭归至江州；岑彭下巴郡，使宫将降卒五万，从涪水上平曲。\n\n延岑盛兵于沈水，时宫众多食少，转输不至，降者皆欲散畔，郡邑复更保聚，观望成败。宫欲引还，恐为所反，会帝遣谒者诣岑彭，有马七百匹，宫矫制取以自益，晨夜进兵，多张旗帜，登山鼓噪，右步左骑，挟船而引，呼声动山谷。延岑不意汉军猝至，登山望之大震恐；宫因纵击大破之，斩首溺死者万余人，水为之浊流，延岑奔成都，其众悉降。宫乘胜追北，降者以十万数；军至平阳乡，蜀将王元举众降。进拔绵竹，破涪城，斩公孙述弟恢，复攻拔繁、郫，前后收得节五、印绶千八百。宫连屠大城，乘兵入小雒郭门，历成都城下，至吴汉营饮酒高会；吴汉谓穷寇难量，「还营愿从它道矣」，宫不从，复路而归，贼亦不敢近之。建武十二年冬十一月，进军咸门，与吴汉并灭公孙述。帝以蜀地新定，拜宫为广汉太守；十三年增邑更封酂侯，十五年征还京师，以列侯奉朝请，定封朗陵侯。\n\n十八年，拜太中大夫。十九年，妖巫单臣、傅镇等相聚入原武城，自称将军，宫将北军及黎阳营数千人围之；贼谷食多，数攻不下，东海王独对曰「宜小挺缓，令得逃亡，逃亡则一亭长足以禽矣」，帝然之，即敕宫彻围缓贼，贼众分散，遂斩臣、镇。宫还，迁城门校尉，复转左中郎将，击武溪贼至江陵降之。宫以谨信质朴，故常见任用。后匈奴饥疫，自相分争，帝以问宫，宫曰「愿得五千骑以立功」，帝笑曰「常胜之家，难与虑敌，吾方自思之」。二十七年，宫与杨虚侯马武上书，请命将临塞，喻告缘边诸族合击匈奴，「北虏之灭，不过数年」；诏报引《黄石公记》「柔能制刚，弱能制强」，谓「苟非其时，不如息人」，自是诸将莫敢复言兵事。永平元年卒，谥曰湣侯。范晔称「臧宫、马武之徒，抚鸣剑而抵掌，志驰于伊吾之北矣」。",
-      "tags": [
-        "东汉",
-        "云台二十八将"
-      ],
-      "categories": [
-        "general",
-        "founding"
-      ],
-      "primary": "general",
-      "polity": [
-        "han"
-      ],
-      "gender": "male",
-      "activePlaces": [
-        "chengdu",
-        "jiangling"
-      ],
-      "lane": "",
-      "bioLinks": [
-        {
-          "text": "岑彭",
-          "personId": "cen-peng"
-        },
-        {
-          "text": "耿弇",
-          "personId": "geng-yan"
-        },
-        {
-          "text": "贾复",
-          "personId": "jia-fu-junwen"
-        },
-        {
-          "text": "公孙述",
-          "personId": "gongsun-shu"
-        },
-        {
-          "text": "吴汉",
-          "personId": "wu-han"
-        },
-        {
-          "text": "杨虚侯",
-          "personId": "ma-wu"
-        }
-      ],
-      "proseLinks": {
-        "bio": [
-          {
-            "text": "成都",
-            "kind": "place",
-            "id": "chengdu"
-          },
-          {
-            "text": "江陵",
-            "kind": "place",
-            "id": "jiangling"
-          }
-        ]
-      },
-      "aliases": [
-        "臧宫",
-        "臧君翁",
-        "朗陵侯"
       ]
     },
     {
@@ -2384,6 +2646,484 @@
         "刘元伯",
         "慎侯"
       ]
+    },
+    {
+      "id": "ma-cheng",
+      "name": "马成",
+      "display": "马成",
+      "birthAccuracy": "unknown",
+      "death": 56,
+      "deathAccuracy": "disputed",
+      "deathNote": "后汉书本传直书「三十二年卒」，然建武纪元止三十一年（55），三十二年即中元元年（56），传犹追计建武之年；袁宏后汉纪卷8则将「全椒侯马成薨」系于建武二十八年（52）之末，与本传相歧。两说皆可征，标disputed，姑从本传系56。",
+      "title": "云台将，围舒定江淮，缮塞备北边",
+      "bio": "马成字君迁，南阳棘阳人。少为县吏。更始元年（23）三月，世祖与诸将略地颍川，棘阳人马成从世祖，以成为安集掾，调守郏令。及世祖讨河北，成即弃官步负，追及于蒲阳，以为期门，从征伐。世祖即位，再迁护军都尉。\n\n建武四年（28），拜扬武将军，督诛虏将军刘隆、振威将军宋登、射声校尉王赏，发会稽、丹阳、九江、六安四郡兵击李宪；时帝幸寿春，设坛场，祖礼遣之。成进围宪于舒，令诸军各深沟高垒，宪数挑战，成坚壁不出，守之岁余。至六年春（30），城中食尽，乃攻之，遂屠舒，斩李宪，尽平江淮地，七年夏封平舒侯。八年，从征破隗嚣，以为天水太守，将军如故，冬征还京师。来歙遇刺，帝以成守中郎将代之，率武威将军刘尚等破河池，遂平武都；时先零诸种羌数万人屯聚寇钞，拒浩亹隘，成与马援深入讨击，大破之，徙降羌置天水、陇西、扶风。其后大司空李通罢，以成行大司空事，居府如真，数月复拜扬武将军。\n\n建武十四年（38），屯常山、中山以备北边，并领建义大将军朱祐营；又代骠骑大将军杜茂缮治障塞，自西河至渭桥，河上至安邑，太原至井陉，中山至邺，皆筑保壁，起烽燧，十里一候。在事五六年，帝以成勤劳，征还京师，边人多上书求请者，复遣成还屯。及南单于保塞，北方无事，拜为中山太守，上将军印绶，领屯兵如故。二十四年（48），南击武溪蛮贼，无功，上太守印绶。二十七年（51），定封全椒侯，就国。\n\n本传书其卒于「三十二年」：建武纪元止于三十一年（55），三十二年即中元元年（56），传犹追计建武之年；袁宏后汉纪则系「全椒侯马成薨」于建武二十八年（52），两说并存，今从本传系五十六年。子卫嗣，卫卒子香嗣，徙封棘陵侯，其后丰、玄、邑、丑相继，至桓帝时以罪失国；延熹二年（159），帝复封成玄孙昌为益阳亭侯。永平中，显宗追感前世功臣，图画二十八将于南宫云台，成题名在列，书「中山太守全椒侯」。云台诸将多以奇功见称，马成特以久任边事、缮治障塞著于本传，坚壁守舒与十里一候的边备，是其一生最可见的两个印记。",
+      "tags": [
+        "东汉",
+        "云台二十八将"
+      ],
+      "categories": [
+        "general",
+        "founding"
+      ],
+      "primary": "general",
+      "polity": [
+        "han"
+      ],
+      "gender": "male",
+      "activePlaces": [
+        "shouchun",
+        "luoyang",
+        "taiyuan",
+        "yecheng"
+      ],
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "李宪",
+          "personId": "li-xian-donghan"
+        },
+        {
+          "text": "来歙",
+          "personId": "lai-she"
+        },
+        {
+          "text": "马援",
+          "personId": "ma-yuan"
+        },
+        {
+          "text": "朱祐",
+          "personId": "zhu-you"
+        },
+        {
+          "text": "杜茂",
+          "personId": "du-mao"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "寿春",
+            "kind": "place",
+            "id": "shouchun"
+          }
+        ]
+      },
+      "aliases": [
+        "马成",
+        "马君迁",
+        "全椒侯"
+      ]
+    },
+    {
+      "id": "wang-liang",
+      "name": "王梁",
+      "display": "王梁",
+      "birthAccuracy": "unknown",
+      "death": 38,
+      "deathAccuracy": "exact",
+      "deathNote": "本传书「十四年，卒官」，系建武十四年（38）；生年本传、《资治通鉴》均不载，留空。",
+      "title": "云台将，以谶文拜大司空",
+      "bio": "王梁字君严，渔阳要阳人，郡吏出身。更始二年（24），渔阳太守彭宠署他守狐奴令；吴汉、盖延与他共劝彭宠发兵南附光武，王梁遂与盖延、吴汉将兵南及光武于广阿，与景丹、寇恂、耿弇等同拜偏将军，各还领其兵。既拔邯郸、诛王郎，赐爵关内侯。从平河北，拜野王令，南拒洛阳、北守天井关，与河内太守寇恂共保河内，朱鲔等不敢出兵，世祖把这份守御之功记在王梁名下。\n\n建武元年（25），光武即帝位，秋七月议选大司空。帝以《赤伏符》「王梁主卫作玄武」，超拜大司空，封武强侯；然两违诏敕，几至军法。按帝的解说，野王为卫之所徙，玄武是水神之名，司空乃水土之官，谶文恰应在身为野王令的王梁身上。\n\n所谓两违诏敕，都出在建武二年（26）的檀乡之役。他与大司马吴汉等九将军击檀乡于邺东漳水上，大破之，降者十余万人；有诏军事一属大司马，而梁辄发野王兵，帝以其不奉诏敕，令止在所县，梁复以便宜进军。帝以前后违命，大怒，遣尚书宗广持节军中斩梁；宗广不忍，乃槛车送京师，既至赦之，以宋弘代为大司空。月余，梁为中郎将，行执金吾事，北守箕关，击降赤眉别校。三年春，转击五校，追至信都、赵国，破之，悉平诸屯聚，冬拜前将军。四年春拔肥城、文阳，进与骠骑大将军杜茂击佼彊、苏茂于楚、沛间，拔大梁、啮桑，与捕虏将军马武、偏将军王霸分道并进，岁余悉平之。五年从救桃城，破庞萌等，梁战尤力，拜山阳太守，镇抚新附，将兵如故。\n\n数月，征入代欧阳歙为河南尹。他到任穿渠引穀水注洛阳城下，东写巩川，及渠成而水不流；七年，有司劾奏之，梁惭惧，上书乞骸骨。帝下诏宽解，说他前将兵征伐时众人称贤，故擢典京师；建议开渠本为人兴利，而旅力既愆，迄无成功，百姓怨讟，谈者讙哗，「君子成人之美」，徙为济南太守。建武十三年增邑，定封阜成侯，十四年卒官。子禹嗣，孙坚石追坐父禹及弟平与楚王英谋反，弃市，国除。永平中，显宗追感前世功臣，图画二十八将于南宫云台，王梁以河南尹阜成侯名列其间。他以谶文超拜三公，两遭谴而复起，前典京师，继绾郡兵，终以济南太守卒官，是云台诸将中宦途最起伏的一位。",
+      "tags": [
+        "东汉",
+        "云台二十八将"
+      ],
+      "categories": [
+        "general",
+        "founding"
+      ],
+      "primary": "general",
+      "polity": [
+        "han"
+      ],
+      "gender": "male",
+      "activePlaces": [
+        "beijing",
+        "handan",
+        "yecheng",
+        "luoyang",
+        "jinan"
+      ],
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "彭宠",
+          "personId": "peng-chong"
+        },
+        {
+          "text": "吴汉",
+          "personId": "wu-han"
+        },
+        {
+          "text": "盖延",
+          "personId": "ge-yan"
+        },
+        {
+          "text": "寇恂",
+          "personId": "kou-xun"
+        },
+        {
+          "text": "杜茂",
+          "personId": "du-mao"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "邯郸",
+            "kind": "place",
+            "id": "handan"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      },
+      "aliases": [
+        "王梁",
+        "王君严",
+        "阜成侯"
+      ]
+    },
+    {
+      "id": "chen-jun",
+      "name": "陈俊",
+      "display": "陈俊",
+      "birthAccuracy": "unknown",
+      "death": 47,
+      "deathAccuracy": "exact",
+      "deathNote": "本传书「二十三年卒」，系建武二十三年（公元47年）；生年本传与《资治通鉴》均不载，留空。",
+      "title": "云台将，强弩困贼坚壁之策",
+      "bio": "陈俊字子昭，西鄂人。少为郡吏。更始立，以宗室刘嘉为太常将军，俊为长史。光武徇河北，刘嘉遣书荐俊，光武以为安集掾。从击铜马于清阳，进至蒲阳，拜强弩将军。\n\n其后光武北征，与五校战于安次。俊下马，手接短兵，所向必破，追奔二十余里，斩其渠帅而还；光武望而叹曰「战将尽如是，岂有忧哉！」五校引退入渔阳，所过虏掠。俊言于光武曰「宜令轻骑出贼前，使百姓各自坚壁，以绝其食，可不战而殄也」。光武然之，遣俊将轻骑驰出贼前，视人保壁坚完者敕令固守，放散在野者因掠取之；贼至无所得，遂散败。军还，光武谓俊曰「困此虏者，将军策也」。\n\n光武即位，封俊为列侯；又使与骠骑大将军景丹、建威大将军耿弇击厌新将军刘茂，茂降，旋与耿弇军五社津，备荥阳以东。建武二年春，攻匡贼，下四县，引击顿丘，降三城，更封新处侯；其秋，大司马吴汉承制拜俊为强弩大将军，别击金门、白马贼于河内，皆破之。三年，吴汉围苏茂于广乐，留俊与杜茂共守之。四年，转徇汝阳及项，又拔南武阳。\n\n其时太山豪杰多拥众与张步连兵，吴汉言于帝曰「非陈俊莫能定此郡」，乃拜俊太山太守，行大将军事。张步遣将击俊，战于嬴下，俊大破之，追至济南，收得印绶九十余，稍攻下诸县，遂定太山；五年，与建威大将军耿弇共破张步。时琅邪未平，徙俊为琅邪太守，领将军如故；齐地素闻俊名，入界，盗贼皆解散。俊将兵击董宪于赣榆，进破朐贼孙阳。八年，张步畔，还琅邪，俊追讨，斩之；帝美其功，诏俊得专征青、徐。俊抚贫弱，表有义，检制军吏，不得与郡县相干，百姓歌之；数上书自请，愿奋击陇、蜀，诏报曰「东州新平，大将军之功也。负海猾夏，盗贼之处，国家以为重忧，且勉镇抚之」。十三年，增邑，定封祝阿侯，明年征奉朝请；二十三年卒。永平三年，明帝思中兴功臣，图画二十八将于南宫云台，俊列名其间；史臣赞曰「宫、俊休休，是亦鹰扬」。",
+      "tags": [
+        "东汉",
+        "云台二十八将"
+      ],
+      "categories": [
+        "general",
+        "founding"
+      ],
+      "primary": "general",
+      "polity": [
+        "han"
+      ],
+      "gender": "male",
+      "activePlaces": [
+        "xingyang",
+        "jinan"
+      ],
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "耿弇",
+          "personId": "geng-yan"
+        },
+        {
+          "text": "吴汉",
+          "personId": "wu-han"
+        },
+        {
+          "text": "杜茂",
+          "personId": "du-mao"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "荥阳",
+            "kind": "place",
+            "id": "xingyang"
+          },
+          {
+            "text": "济南",
+            "kind": "place",
+            "id": "jinan"
+          }
+        ]
+      },
+      "aliases": [
+        "陈俊",
+        "陈子昭",
+        "祝阿侯"
+      ]
+    },
+    {
+      "id": "wang-ba",
+      "name": "王霸",
+      "display": "王霸",
+      "birthAccuracy": "unknown",
+      "death": 59,
+      "deathAccuracy": "approx",
+      "deathNote": "永平二年（59）以病免，「后数月卒」，或跨入永平三年，依免年定为59。",
+      "title": "云台将，疾风知劲草，二十年镇代北",
+      "bio": "王霸字符伯，颍川颍阳人，世好文法，父为郡决曹掾，霸亦少为狱吏，常慷慨不乐吏职，其父奇之，遣他西学长安。汉兵起，光武过颍阳，霸率宾客上谒：「将军兴义兵，窃不自知量，贪慕威德，愿充行伍。」光武答：「梦想贤士，共成功业，岂有二哉！」遂从击破王寻、王邑于昆阳，还休乡里。光武为司隶校尉道过颍阳，霸请其父愿从，父勉之曰：「吾老矣，不任军旅，汝往，勉之！」霸从至洛阳；光武为大司马，以霸为功曹令史，从度河北。\n\n既度河，宾客从霸者数十人稍稍引去，独霸留不去，光武勖之曰：「颍川从我者皆逝，而子独留。努力！疾风知劲草。」及王郎起，光武在蓟，令霸至市中募人以击郎，市人皆大笑、举手邪揄之，霸惭懅而还。光武南驰，从者皆恐；至虖沱河，候吏白河水流澌无船不可济，官属大惧。霸恐惊众，还即诡曰：「冰坚可度。」官属皆喜，遂前；比至河，河冰亦合，令霸护度，未毕数骑而冰解。光武曰：「安吾觿得济免者，卿之力也。」又谓官属：「王霸权以济事，殆天瑞也。」以为军正，爵关内侯。既至信都，发兵攻拔邯郸，霸追斩王郎，得其玺绶，封王乡侯。\n\n光武即位，以霸晓兵爱士，可独任，拜偏将军，并将臧宫、傅俊兵；从平河北，常与臧宫、傅俊共营，霸独善抚士卒，死者脱衣以敛之，伤者躬亲以养之。建武二年更封富波侯。四年秋，使霸与捕虏将军马武东讨周建于垂惠，苏茂将五校兵四千余人救建。马武为茂、建所败，奔过霸营大呼求救，霸曰：「贼兵盛，出必两败，努力而已。」乃闭营坚壁；茂、建果悉出攻武，霸知士心锐，开营后出精骑袭其背，茂、建前后受敌，惊乱败走。贼复聚众挑战，霸坚卧不出，方飨士作倡乐，茂雨射营中，中霸前酒樽，霸安坐不动。霸曰：「苏茂客兵远来，粮食不足，故数挑战，以儌一切之胜。今闭营休士，所谓不战而屈人之兵，善之善者也。」其夜建兄子诵反，茂、建遁去。五年春拜讨虏将军；六年屯田新安，八年屯田函谷关，击荥阳、中牟盗贼皆平之。\n\n建武九年，霸与吴汉等五万余人击卢芳将贾览、闵堪于高柳，匈奴遣骑助芳，战不利；玺书拜霸上谷太守，领屯兵如故，捕击胡虏，无拘郡界。明年复与吴汉等四将军六万人出高柳击贾览，连战平城下，破匈奴左南将军，追出塞斩首数百级。十三年增邑更封向侯，时卢芳与匈奴、乌桓连兵，寇盗尤数，诏霸将刑徒六千余人与杜茂治飞狐道，堆石布土，筑起亭障、修烽火，自代至平城三百余里。凡与匈奴、乌桓大小数十百战，颇识边事，数上书言宜与匈奴结和亲，又陈委输可从温水漕，以省陆转输之劳，事皆施行。后南单于、乌桓降服，北边无事，霸在上谷二十余岁。三十年定封淮陵侯。永平二年以病免，后数月卒，子符嗣。永平中，显宗追感前世功臣，图画二十八将于南宫云台，霸以「上谷太守淮陵侯」在列。",
+      "tags": [
+        "东汉",
+        "云台二十八将"
+      ],
+      "categories": [
+        "general",
+        "founding"
+      ],
+      "primary": "general",
+      "polity": [
+        "han"
+      ],
+      "gender": "male",
+      "activePlaces": [
+        "changan",
+        "luoyang",
+        "beijing",
+        "handan",
+        "hanguguan",
+        "xingyang",
+        "daijun",
+        "datong"
+      ],
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "臧宫",
+          "personId": "zang-gong"
+        },
+        {
+          "text": "傅俊",
+          "personId": "fu-jun"
+        },
+        {
+          "text": "马武",
+          "personId": "ma-wu"
+        },
+        {
+          "text": "吴汉",
+          "personId": "wu-han"
+        },
+        {
+          "text": "杜茂",
+          "personId": "du-mao"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "昆阳",
+            "kind": "place",
+            "id": "kunyang"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          },
+          {
+            "text": "邯郸",
+            "kind": "place",
+            "id": "handan"
+          },
+          {
+            "text": "函谷关",
+            "kind": "place",
+            "id": "hanguguan"
+          },
+          {
+            "text": "荥阳",
+            "kind": "place",
+            "id": "xingyang"
+          },
+          {
+            "text": "平城",
+            "kind": "place",
+            "id": "datong"
+          }
+        ]
+      },
+      "aliases": [
+        "王霸",
+        "王符伯",
+        "淮陵侯"
+      ]
+    },
+    {
+      "id": "ren-guang",
+      "name": "任光",
+      "display": "任光",
+      "birthAccuracy": "unknown",
+      "death": 29,
+      "deathAccuracy": "exact",
+      "deathNote": "传云「五年，征诣京师，奉朝请。其冬卒」，上承「建武元年入洛阳、明年击檀乡」系年，五年即建武五年（29）；旧报告作26，误以「是岁更封阿陵侯」之封侯年（建武二年）为卒年。",
+      "title": "云台将，孤城守汉，迎光武于信都",
+      "bio": "任光，南阳宛人，字伯卿。少忠厚，为乡里所爱，初为乡啬夫、郡县吏。汉兵至宛，军人见他冠服鲜明，令解衣，将杀而夺之，会光禄勋刘赐适至，视其容貌长者，乃救全之。任光因率党与从赐，为安集掾，拜偏将军，随光武在昆阳大破王寻、王邑，从郡县小吏跻身中兴开国功臣之列。\n\n更始至洛阳，以任光为信都太守。王郎新起，势倾河北，郡国望风皆降，任光独不肯，与都尉李忠、令万脩、功曹阮况、五官掾郭唐等同心固守。廷掾持王郎檄诣府白光，任光斩之于市，以徇百姓，发精兵四千人城守。更始二年春，光武自蓟还，狼狈不知所向，传闻「信都独为汉拒邯郸」，即驰赴之。任光等孤城独守，恐不能全，闻光武至，大喜，吏民皆称万岁，即时开门，与李忠、万脩率官属迎谒。光武中兴河北之业，实自此始。\n\n光武入传舍，谓任光曰：「伯卿，今势力虚弱，欲俱入城头子路、力子都兵中，何如邪？」城头子路寇掠河、济间，众至二十余万，力子都众亦有六七万，任光以为不可，献策募发奔命，出攻傍县：「人贪财物，则兵可招而致也。」光武从之，拜任光左大将军，封武成侯，留南阳宗广领信都太守事，使任光将兵从。任光乃多作檄文，声言「大司马刘公将城头子路、力子都兵百万众从东方来，击诸反虏」，遣骑驰至巨鹿界中，吏民得檄，传相告语。光武遂与任光等投暮入堂阳界，使骑各持炬火，弥满泽中，光炎烛天地，举城莫不震惊惶怖，其夜即降。旬日之间，兵众大盛。\n\n兵既大盛，光武因攻城邑，东围巨鹿，月余未下，王郎遣将反攻信都，大姓马宠等开城内之，光武使任光将兵往救，兵于道散降王郎，无功而还；会更始遣将攻破信都，事乃解。及屠邯郸，乃遣任光归郡，李忠还复为都尉。檀乡既平，更封阿陵侯，食邑万户。建武五年，征诣京师，奉朝请，其冬卒。子隗嗣，少好黄老，清静寡欲，常以奉秩赈恤宗族，后位至司空。后阮况为南阳太守，郭唐至河南尹，皆有能名。永平中，显宗追感前世功臣，图画二十八将于南宫云台，任光以信都太守阿陵侯列名其间。",
+      "tags": [
+        "东汉",
+        "云台二十八将"
+      ],
+      "categories": [
+        "general",
+        "founding"
+      ],
+      "polity": [
+        "han"
+      ],
+      "gender": "male",
+      "activePlaces": [
+        "handan",
+        "luoyang"
+      ],
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "李忠",
+          "personId": "li-zhong"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "昆阳",
+            "kind": "place",
+            "id": "kunyang"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          },
+          {
+            "text": "巨鹿",
+            "kind": "place",
+            "id": "julu"
+          },
+          {
+            "text": "邯郸",
+            "kind": "place",
+            "id": "handan",
+            "occurrence": 1
+          }
+        ]
+      },
+      "aliases": [
+        "任光",
+        "任伯卿",
+        "阿陵侯"
+      ]
+    },
+    {
+      "id": "li-zhong",
+      "name": "李忠",
+      "display": "李忠",
+      "birthAccuracy": "unknown",
+      "death": 43,
+      "deathAccuracy": "exact",
+      "birthNote": "本传不载生年，自父任与仕历起叙，仅知元始年间以父任为郎，生年不可考。",
+      "deathNote": "本传「病去官，征诣京师。十九年，卒」，承建武十四年奏课之后，为建武十九年（43）。",
+      "title": "云台将，丹阳起学，课为天下第一",
+      "bio": "李忠字仲都，东莱黄人。父亲官至高密都尉，他在元始年间凭父职任郎，署中同列数十人，唯独他以好礼修整见称。王莽时出任新博属长，郡中上下都敬信他。更始称帝，遣使者巡行郡国，就地拜他为都尉。\n\n王郎起兵，河北郡国多望风降附，李忠以信都都尉与太守任光同心固守信都。更始二年（24）春，刘秀自蓟还，传闻信都独为汉拒邯郸，驰赴之，李忠与任光、万脩率官属开城迎谒。刘秀以李忠为右大将军，封武固侯，亲自解下所佩绶带替他系上，李忠随军攻下属县。军至苦陉，刘秀会集诸将，问所得财物，唯独李忠无所掠，刘秀说「我欲特赐，李忠，诸卿得无望乎」，即以所乘大骊马及绣被衣物赐他。\n\n大军进围巨鹿未下，王郎遣将攻信都，信都大姓马宠等开城纳之，收太守宗广及李忠的母亲、妻子，令亲属招呼李忠。马宠之弟正从李忠为校尉，李忠当即召见，责数其背恩反城，把他格杀。诸将惊言「家属在人手中，杀其弟，何猛也」，李忠答「若纵贼不诛，则二心也」。刘秀闻而美之，许他回救老母妻子，自募吏民，赐钱千万；李忠辞曰「蒙明公大恩，思得效命，诚不敢内顾宗亲」。会更始遣将攻破信都，家属得全。刘秀使李忠还郡行太守事，收郡中依附邯郸的大姓，诛杀数百人；及任光归郡，李忠还复为都尉。\n\n建武二年（26），李忠更封中水侯，食邑三千户，同年征拜五官中郎将，从平宠萌、董宪等。六年（30），迁丹阳太守。其时海内新定，南方滨海江淮多拥兵据土，李忠到郡招怀降附，不服者悉诛之，旬月皆平。他以丹阳越俗不好学、嫁娶礼仪衰于中国，为郡起学校、习礼容，行春秋乡饮，选用明经，郡中向慕，垦田增多，三岁间流民占著者五万余口。十四年（38），三公奏课为天下第一，迁豫章太守。后病去官，征诣京师，建武十九年（43）卒。子威嗣，威卒子纯嗣，永平九年坐母杀叔父国除，永初七年邓太后复封纯琴亭侯。永平中，显宗追感前世功臣，图画二十八将于南宫云台，李忠以豫章太守中水侯名列其中。",
+      "tags": [
+        "东汉",
+        "云台二十八将"
+      ],
+      "categories": [
+        "general",
+        "founding"
+      ],
+      "primary": "general",
+      "polity": [
+        "han"
+      ],
+      "gender": "male",
+      "activePlaces": [
+        "nanchang",
+        "julu",
+        "luoyang"
+      ],
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "任光",
+          "personId": "ren-guang"
+        },
+        {
+          "text": "刘秀",
+          "personId": "liu-xiu"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "巨鹿",
+            "kind": "place",
+            "id": "julu"
+          }
+        ]
+      },
+      "aliases": [
+        "李忠",
+        "李仲都",
+        "中水侯"
+      ]
+    },
+    {
+      "id": "geng-chun",
+      "name": "耿纯",
+      "display": "耿纯",
+      "birthAccuracy": "unknown",
+      "death": 37,
+      "deathAccuracy": "disputed",
+      "deathNote": "两说并存：本传明载「十三年，卒官，謚曰成侯」，建武十三年即公元37年；通鉴卷043系王常、耿况、耿纯之薨于「建武十二年（丙申，公元三六年）」条下，即公元36年，卷15王常传「十二年，薨於屯所」与之相合，通鉴系年自洽。卒年从本传取37，不以一说为精确。",
+      "title": "云台将，举宗归汉，定计真定",
+      "bio": "耿纯字伯山，巨鹿宋子人。父艾任王莽济平尹，纯学于长安，除为纳言士。更始立，遣李轶徇降郡国，父艾降，还为济南太守。李轶兄弟用事，纯连求谒不得通，久之乃得见，说轶曰『大王以龙虎之姿，遭风云之时，奋迅拔起，期月之间兄弟称王……兢兢自危，犹惧不终，而况沛然自足，可以成功者乎？』轶奇之，又以其巨鹿大姓，承制拜为骑都尉，授节，令安集赵、魏。世祖度河至邯郸，纯即谒见，退见官属将兵法度不与它将同，遂求自结纳，献马及缣帛数百匹。\n\n王郎反，世祖自蓟东南驰，纯与从昆弟訢、宿、植共率宗族宾客二千余人，老病者皆载木自随，奉迎于育，拜前将军，封耿乡侯。纯恐宗家怀异心，使訢、宿归烧庐舍，对曰『窃见明公单车临河北……徒以恩德怀之，是故士众乐附』，燔烧屋室以绝宗人反顾之望。至鄗，大姓苏公反城纳王郎将李恽，纯先觉逆战，大破斩之；从平邯郸，又破铜马。赤眉、青犊、五幡等十余万众并在射犬，纯军在前，贼夜攻营，士多死伤；纯坚守不动，选敢死二千人衔枚间行绕出贼后，齐声呼噪，强弩并发，贼众惊走，遂破之。至南平棘，诸将复固请正号位，纯进曰「天下士大夫捐亲戚，弃土壤，从大王于矢石之间者，其计固望其攀龙鳞，附凤翼，以成其所志耳」，光武深感。即皇帝位，封纯高阳侯，击刘永于济阴下定陶。\n\n从攻王郎堕马折肩，疾发还怀宫，帝问兄弟谁可使者，纯举从弟植代将其营。真定王刘扬造作谶记云『赤九之后，瘿扬为主』，病瘿惑众，与绵曼贼交通。建武二年春，陈副、邓隆征扬，扬闭城不内；乃遣纯持节行赦幽冀，密敕曰『刘扬若见，因而收之』。纯以吏士百余骑与副、隆会元氏，俱至真定。扬称病不谒，以纯真定宗室之出，遣使欲相见，纯报曰『奉使见王侯牧守，不得先诣，如欲面会，宜出传舍』。扬自恃众强诣之，弟让、从兄细拥兵万余在门外。扬入见，纯接以礼敬，延请其兄弟皆入，乃闭閤悉诛之，勒兵而出，真定震怖，无敢动者。纯还京师自请『愿试治一郡，尽力自效』，帝笑曰『卿既治武，复欲修文邪？』乃拜东郡太守，视事数月，盗贼清宁。四年击降东平太守范荆，进平太山、济南及平原贼。居东郡四岁，案奏发干长，奏未下长自杀，纯坐免，以列侯奉朝请。\n\n后从击董宪，道过东郡，百姓老小数千涕泣，云『愿复得耿君』。六年，定封为东光侯，纯辞就国，到国吊死问病，民爱敬之。八年东郡、济阴盗贼群起，帝以纯威信著于卫地，拜太中大夫会大兵东郡，盗贼九千余人诣纯降，不战而还，玺书复以为东郡太守。十三年，卒官，谥曰成侯。宗族封列侯者四人，关内侯者三人，为二千石者九人。永平中图画二十八将于南宫云台，纯以「东郡太守东光侯耿纯」列名其间。子阜嗣，徙封莒乡侯，永平十四年坐耿歙狱国除；建初二年肃宗追思纯功，绍封阜子盱为高亭侯。",
+      "tags": [
+        "东汉",
+        "云台二十八将"
+      ],
+      "categories": [
+        "general",
+        "founding"
+      ],
+      "primary": "general",
+      "polity": [
+        "han"
+      ],
+      "gender": "male",
+      "activePlaces": [
+        "changan",
+        "handan",
+        "jinan"
+      ],
+      "lane": "",
+      "bioLinks": [
+        {
+          "text": "刘永",
+          "personId": "liu-yong-donghan"
+        }
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          },
+          {
+            "text": "邯郸",
+            "kind": "place",
+            "id": "handan"
+          },
+          {
+            "text": "济南",
+            "kind": "place",
+            "id": "jinan",
+            "occurrence": 1
+          }
+        ]
+      },
+      "aliases": [
+        "耿纯",
+        "耿伯山",
+        "东光侯"
+      ]
     }
   ],
   "relatedPeopleRecords": [
@@ -2512,12 +3252,972 @@
       ]
     },
     {
+      "source": "liu-xiu",
+      "target": "wu-han",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "云台将，战功居首"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "liu-xiu",
+      "target": "feng-yi",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "云台将，征赤眉"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "liu-xiu",
+      "target": "geng-yan",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "云台将，定齐地"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "liu-xiu",
+      "target": "kou-xun",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "委守河内比萧何，曰吾知寇子翼可任"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "liu-xiu",
+      "target": "jia-fu-junwen",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "执金吾围洛阳，帝解其与寇恂之忿"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "liu-xiu",
+      "target": "cen-peng",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "敕书既平陇复望蜀，令说降朱鲔定洛阳"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "liu-xiu",
+      "target": "zang-gong",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "亲纳其谨信，诏报息兵不如息人"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "deng-yu",
+      "target": "wu-han",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "夜荐吴汉发幽州突骑，称其勇鸷有智谋"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "deng-yu",
+      "target": "kou-xun",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "荐恂守河内，比萧何关中之任"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "deng-yu",
+      "target": "feng-yi",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "三年要异共击赤眉，败于回溪"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "deng-yu",
+      "target": "ge-yan",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "清阳同击铜马，禹进战解延围"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "feng-yi",
+      "target": "kou-xun",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "孟津、河内合军拒朱鲔，合击苏茂破之"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "cen-peng",
+      "target": "feng-yi",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "偏将军冯异在围洛阳诸军中，与彭同役"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "cen-peng",
+      "target": "geng-yan",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "并力讨邓奉，同谏帝诛奉以惩恶"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "cen-peng",
+      "target": "jia-fu-junwen",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "并力讨邓奉，谏辞念复伤痍见获"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "cen-peng",
+      "target": "zhu-you",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "同讨邓奉；后朱祐代彭围秦丰黎丘"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "cen-peng",
+      "target": "wu-han",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "围洛阳共伐蜀，帝令荆门事一由彭"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "cen-peng",
+      "target": "zang-gong",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "率宫南击秦丰，自将宫长驱入江关"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "cen-peng",
+      "target": "fu-jun",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "偕俊击秦丰，又与俊拔夷陵逐田戎"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "cen-peng",
+      "target": "liu-long",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "荆门并举，彭上隆为南郡太守"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "cen-peng",
+      "target": "ge-yan",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "陇右同役，彭殿后拒嚣诸将全师"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "ge-yan",
+      "target": "wu-han",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "与延同谋归光武，助延围刘永睢阳"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "geng-yan",
+      "target": "wu-han",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "率弇破青犊、富平获索诸贼"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "ma-wu",
+      "target": "wu-han",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "建武二年共击檀乡，十五年同征匈奴"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "ma-cheng",
+      "target": "wu-han",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "十五年率成北击匈奴徙边民"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "wu-han",
+      "target": "zang-gong",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "宫过汉营高会，并灭公孙述，同讨史歆"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "chen-jun",
+      "target": "wu-han",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "承制拜俊强弩将军，荐俊定太山"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "deng-yu",
+      "target": "jia-fu-junwen",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "因禹得见光武，天下定又并偃甲兵敦儒学"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "jia-fu-junwen",
+      "target": "kou-xun",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "部将杀人恂戮之，几欲手剑之，帝解和"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "jia-fu-junwen",
+      "target": "zhu-you",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "祐等荐复宜为宰相，讨邓奉同役"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "geng-yan",
+      "target": "jia-fu-junwen",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "与弇同讨邓奉，弇谏念复伤痍"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "jia-fu-junwen",
+      "target": "zang-gong",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "偕宫从追邓奉于小长安"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "fu-jun",
+      "target": "jia-fu-junwen",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "与俊同从小长安追邓奉"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "geng-yan",
+      "target": "kou-xun",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "同率上谷突骑南会光武于广阿，共定河北"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "geng-yan",
+      "target": "jing-dan",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "同率上谷兵南会广阿，共攻厌新贼于敖仓"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "chen-jun",
+      "target": "geng-yan",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "同讨张步，俊谏闭营待帝，弇言击牛酾酒以待百官"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "geng-yan",
+      "target": "zhu-you",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "初谒光武，说护军朱祐求归发兵定邯郸"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "du-mao",
+      "target": "kou-xun",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "汝南太守任内，杜茂将兵助讨盗贼"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "ma-wu",
+      "target": "zang-gong",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "建武二十七年联名上书请击匈奴，同被诏报"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "geng-yan",
+      "target": "zang-gong",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "与耿弇同从岑彭追邓奉于小长安"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "liu-xiu",
+      "target": "chen-jun",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "徇河北以为安集掾，叹战将尽如是，诏专征青徐"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "chen-jun",
+      "target": "du-mao",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "建武三年吴汉留二人同守广乐"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "liu-xiu",
+      "target": "du-mao",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "河北初从即位拜大将军，建武朝遣镇北边备胡"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "du-mao",
+      "target": "wu-han",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "同击檀乡围广乐，汉留茂守之，后数击卢芳"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "du-mao",
+      "target": "ma-wu",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "五年春率马武进攻西防，数月拔之"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "du-mao",
+      "target": "jian-tan",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "建武二年春同击檀乡贼于邺东漳水"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "du-mao",
+      "target": "zhu-you",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "檀乡之战同列吴汉麾下诸将并击"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "du-mao",
+      "target": "liu-long",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "檀乡之战隆以骑都尉与茂并军"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "du-mao",
+      "target": "wang-liang",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "与王梁击五校于魏郡清河东郡，悉平营保"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "du-mao",
+      "target": "wang-ba",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "十三年诏霸与茂治飞狐道，筑亭障备边"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
       "source": "du-mao",
       "target": "ma-cheng",
       "type": "peer",
       "directed": false,
       "notes": [
         "茂坐免，成代茂缮治障塞，十里一候"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "liu-xiu",
+      "target": "fu-jun",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "北追邯郸上谒，使将颍川兵，拜侍中积弩将军"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "fu-jun",
+      "target": "wang-ba",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "平河北共营，即位并将俊兵，以俊为骑都尉"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "fu-jun",
+      "target": "zang-gong",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "与俊共营，又偕从彭击秦丰、追邓奉"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "liu-xiu",
+      "target": "ge-yan",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "拜虎牙将军遣定东方，数以书诫延轻敌"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "ge-yan",
+      "target": "wang-liang",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "同起渔阳，共将突骑南会光武于广阿"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "ge-yan",
+      "target": "ma-wu",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "建武二年延督马武等四将军南伐刘永"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "ge-yan",
+      "target": "ma-cheng",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "延督护军都尉马成南伐刘永围睢阳"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "ge-yan",
+      "target": "liu-long",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "延督骑都尉刘隆南伐刘永围睢阳"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "ge-yan",
+      "target": "wang-ba",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "延督王霸伐永，又会任城同讨庞萌"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "liu-xiu",
+      "target": "geng-chun",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "奉迎于育献马结纳，南平棘进言定大计"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "geng-chun",
+      "target": "liu-zhi-boxian",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "各率宗亲子弟奉光武，又同列十三将军"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "geng-chun",
+      "target": "geng-yan",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "同为十三将军追尤来五幡至潞东"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "geng-chun",
+      "target": "wu-han",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "同列十三将军追贼，连战至平谷"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "liu-xiu",
+      "target": "jian-tan",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "讨河北以吏能召见署主簿，即位拜扬化将军、左曹"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "jian-tan",
+      "target": "zhu-you",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "洛阳之役与朱祐乘朝入上东门，大战武库下"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "jian-tan",
+      "target": "wu-han",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "建武二年隶吴汉麾下击檀乡贼于邺东漳水"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "geng-yan",
+      "target": "jian-tan",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "十三将军同列，追尤来大枪五幡至潞东平谷"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "jian-tan",
+      "target": "wang-ba",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "同为十三将军追贼；又同从吴汉击檀乡"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "chen-jun",
+      "target": "jian-tan",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "同为十三将军，追贼至潞东、平谷"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "jian-tan",
+      "target": "ma-wu",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "同为十三将军；又同从吴汉击檀乡"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "ge-yan",
+      "target": "jian-tan",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "同为十三将军，追贼至潞东、平谷"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "geng-chun",
+      "target": "jian-tan",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "同为十三将军，追贼至潞东、平谷"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "jian-tan",
+      "target": "liu-zhi-boxian",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "同为十三将军，追贼至潞东、平谷"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "feng-yi",
+      "target": "jian-tan",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "颍川同郡掾吏旧僚，从世祖至河北"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "jian-tan",
+      "target": "yao-qi",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "颍川同郡掾吏旧僚，从世祖至河北"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "jia-zun",
+      "target": "jian-tan",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "颍川同郡掾吏旧僚，从世祖至河北"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "jian-tan",
+      "target": "zang-gong",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "同为颍川掾吏，从世祖至河北"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "liu-xiu",
+      "target": "li-zhong",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "信都奉迎，自解佩绶带之，苦陉特赐"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "li-zhong",
+      "target": "ren-guang",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "同心固守信都，共奉世祖迎谒"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "liu-xiu",
+      "target": "liu-long",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "追及射犬拜骑都尉，终行大司马事"
       ],
       "topicIds": [
         "donghan"
@@ -2537,11 +4237,71 @@
     },
     {
       "source": "liu-long",
+      "target": "wu-han",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "同击檀乡、会荆门伐蜀，汉薨隆代"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "liu-long",
       "target": "ma-cheng",
       "type": "peer",
       "directed": false,
       "notes": [
         "成督隆击李宪，进围宪于舒"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "liu-long",
+      "target": "ma-wu",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "同隶吴汉、盖延麾下击檀乡伐刘永"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "liu-long",
+      "target": "wang-ba",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "檀乡破贼、睢阳围永两役同列"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "liu-xiu",
+      "target": "ma-cheng",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "颍川授安集掾，讨河北成弃官步负追及蒲阳"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "ma-cheng",
+      "target": "zhu-you",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "十四年屯常山中山，并领朱祐营"
       ],
       "topicIds": [
         "donghan"
@@ -2554,6 +4314,477 @@
       "directed": true,
       "notes": [
         "丛台问对归心；宴语纵其面折同列"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "deng-yu",
+      "target": "ma-wu",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "功臣宴语同席，邓禹先对、武次对"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "geng-yan",
+      "target": "ma-wu",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "建武六年同西击隗嚣，武选精骑为后拒"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "ma-wu",
+      "target": "wang-ba",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "垂惠为茂建所败奔霸营，霸出骑救之"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "liu-xiu",
+      "target": "wang-ba",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "颍川独留，勖以疾风知劲草；玺书拜上谷太守"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "wang-ba",
+      "target": "wu-han",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "建武九、十年两与吴汉出高柳击贾览"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "wang-ba",
+      "target": "zhu-you",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "建武九年与朱祐同击卢芳将贾览于高柳"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "wang-ba",
+      "target": "zang-gong",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "从平河北共营，即位并将臧宫兵"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "liu-xiu",
+      "target": "zhu-you",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "少相亲爱，言天命几获罪，终倚为建义大将军"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "wu-han",
+      "target": "zhu-you",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "麾下同击檀乡；汉尝劾祐废诏受降"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "zang-gong",
+      "target": "zhu-you",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "会击延岑余党阴、酂、筑阳三县贼，悉平之"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "jia-zun",
+      "target": "zhu-you",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "率遵战东阳大破延岑，临阵斩张成"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "liu-xiu",
+      "target": "jia-zun",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "署门下史，拜刺奸、征虏将军，临丧叹忧国奉公"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "feng-yi",
+      "target": "jia-zun",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "分军汧、栒邑拒嚣；卒后异将其营"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "geng-yan",
+      "target": "jia-zun",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "四年俱讨张丰，六年分军漆、汧"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "jia-zun",
+      "target": "jing-dan",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "二年与丹等入箕关南击弘农、厌新贼"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "cen-peng",
+      "target": "jia-zun",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "与彭同围洛阳，彭时廷尉行大将军事"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "jia-zun",
+      "target": "wang-ba",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "同为偏将军围洛阳，并列岑彭传"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "jia-zun",
+      "target": "liu-zhi-boxian",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "围洛阳同役，植骁骑、遵偏将军并列"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "ge-yan",
+      "target": "jia-zun",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "六年同诏从天水伐公孙述"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "jia-zun",
+      "target": "ma-wu",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "六年同列西征伐蜀诸将"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "liu-xiu",
+      "target": "jing-dan",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "帝称北州大将，拜为骠骑大将军"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "jing-dan",
+      "target": "wu-han",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "大司马之议群臣并推，同破五校于羛阳"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "jing-dan",
+      "target": "kou-xun",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "同为耿况所遣，将上谷突骑南归"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "jing-dan",
+      "target": "zhu-you",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "建武二年秋同从破五校于羛阳"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "liu-xiu",
+      "target": "liu-zhi-boxian",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "据昌城开门迎世祖，拜骁骑将军为列侯"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "cen-peng",
+      "target": "liu-zhi-boxian",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "岑彭传载围洛阳数月，植与彭同列诸将"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "liu-zhi-boxian",
+      "target": "wang-ba",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "同列十三将军追贼至潞东；又同在围洛阳之役"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "liu-xiu",
+      "target": "ren-guang",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "信都独守迎驾，拜左大将军封阿陵侯"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "liu-xiu",
+      "target": "wang-liang",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "以《赤伏符》擢拜大司空；违命槛车征还，既至赦之"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "wang-liang",
+      "target": "wu-han",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "同将渔阳兵南会广阿，建武二年同击檀乡"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "kou-xun",
+      "target": "wang-liang",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "同保河内拒朱鲔，恂守郡梁守天井关"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "liu-xiu",
+      "target": "yao-qi",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "蓟中瞋目开道，魏郡行大将军事，还朝切谏微行"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "deng-yu",
+      "target": "yao-qi",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "信都以期为裨将隶禹，禹独拜偏将军授二千人"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "liu-xiu",
+      "target": "wan-xiu",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 24,
+      "notes": [
+        "更始时为信都令，与任光、李忠共城守拒王郎，迎世祖于信都；拜偏将军封造义侯，破邯郸后拜右将军从平河北"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "ren-guang",
+      "target": "wan-xiu",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "与太守任光同心固守信都，斩王郎檄使，开城迎世祖"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "li-zhong",
+      "target": "wan-xiu",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "与都尉李忠共城守，迎世祖；云台并列为元从功臣"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "jian-tan",
+      "target": "wan-xiu",
+      "type": "peer",
+      "directed": false,
+      "since": 26,
+      "notes": [
+        "建武二年与扬化将军坚镡俱徇南阳诸县，董訢邓奉乱起，未克而病卒于军"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "liu-xiu",
+      "target": "pi-tong",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 23,
+      "notes": [
+        "王莽和成卒正，世祖徇河北至下曲阳举城降；闻帝自蓟还失军，选精骑缘路迎于信都，廷对力主留定河北，即日拜后大将军居前"
+      ],
+      "topicIds": [
+        "donghan"
+      ]
+    },
+    {
+      "source": "pi-tong",
+      "target": "ren-guang",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "王郎兵起河北郡县莫不奉迎，唯和成、信都二郡坚守不下，共成世祖中兴之基"
       ],
       "topicIds": [
         "donghan"
