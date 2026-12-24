@@ -6,6 +6,9 @@ category: era
 listType: curated
 listBasis: 并读法显海路归国、义净自番禺泛海西行求法、鉴真赴日传戒与郑和首次奉使西洋四段海程，对照不同时代的登舟起点与远航使命。
 summary: 同是出海，法显在师子国搭上东行商船，义净自番禺独航二十五年携梵本归洛阳，鉴真在广陵买舟携经东渡，郑和的船队则从刘家河先到福建，再向占城扬帆。
+tags:
+  - 出使与远行
+  - 中外交流
 featuredOrder: 35
 members:
   - id: fa-xian

@@ -11,7 +11,7 @@ listBasis: 依《三国志》《晋书》选取吴郡陆氏五人：前有陆逊
 summary: 吴郡陆氏在东吴由陆逊、陆抗父子镇守荆襄，吴亡后陆机、陆云兄弟入洛阳以文章闻名；从弟陆晔则仕于东晋，历事元、明、成三帝，延续江东冠族声望。
 tags:
   - 世家大族
-featuredOrder: 86
+  - 江东
 memberGroups:
   - id: xun-kang
     name: 孙吴：陆逊与次子陆抗
@@ -84,7 +84,6 @@ views:
   - timeline
   - relations
   - events
-  - works
 defaultView: overview
 path:
   - label: 夷陵之战：陆逊火攻破刘备连营
@@ -98,10 +97,10 @@ path:
     view: events
   - label: 陆机：吴亡后作《辩亡论》
     person: lu-ji
-    view: works
+    view: members
   - label: 陆云：与兄并称「二陆」
     person: lu-yun
-    view: works
+    view: members
 sources:
   - work: 三国志
     part: 卷五十八·陆逊传附陆抗

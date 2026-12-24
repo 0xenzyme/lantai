@@ -7,9 +7,9 @@ listType: roster
 listBasis: 据《汉书·李广苏建传》苏武传末所列十一幅画像，自霍光至苏武依原次序排列；每人名下列画像所署官爵。
 summary: 汉宣帝甘露三年图画于麒麟阁的十一位中兴辅臣，起于霍光、张安世，终于萧望之、苏武，涵盖辅政重臣、治边宿将与持节使臣，勾勒昭宣中兴的朝廷班底。
 tags:
-  - 西汉
-  - 汉宣帝
-  - 功臣画像
+  - 功臣
+  - 治世
+  - 谏诤与辅政
 featuredOrder: 28
 memberGroups:
   - id: lingbing-jiangjun

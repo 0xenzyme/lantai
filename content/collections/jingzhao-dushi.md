@@ -11,7 +11,7 @@ listBasis: 按现有列传能写明的郡望与世系分成四组。杜陵阳本
 summary: 杜陵阳的本传称她是杜预的曾孙。到了唐代，杜牧又把自己写成杜预之后、杜佑之孙。杜如晦和杜黄裳同出京兆，列传却各自写自己的先世。
 tags:
   - 世家大族
-featuredOrder: 96
+  - 关中
 memberGroups:
   - id: du-yu-line
     name: 杜预与曾孙

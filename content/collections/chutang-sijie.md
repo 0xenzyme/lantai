@@ -8,6 +8,9 @@ category: literature
 listType: traditional
 listBasis: 《旧唐书·文苑上》记载四人以文词齐名，时称「王杨卢骆」，亦号「四杰」。成员依这一合称排列。
 summary: 初唐以文词齐名、并称「王杨卢骆」的四位文学家：王勃、杨炯、卢照邻与骆宾王。四人突破宫廷应制诗文的局促格局，拓展五律与歌行题材，开启盛唐诗歌气象之先声。
+tags:
+  - 诗人
+  - 诗词
 featuredOrder: 33
 members:
   - id: wang-bo-zian

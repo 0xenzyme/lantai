@@ -2,14 +2,16 @@
 id: lidai-nvzuozhe
 status: published
 name: 历代女性作者
+aliases:
+  - 历代女诗人
 category: literature
 listType: curated
 listBasis: 从站内已有原典著录或史传保存作品的女性作者中选录十人，兼收史书、训诫、赋、诗、词与词学评论。本题读著述怎样留下，不以“才女”名次排序，也不把存目等同于作品全文尚存。成员按著述留存的形态分组，不再按时代排列。
 summary: 班昭续史又作《女诫》，蔡文姬把乱离写入诗，李清照既有词作也有《词论》。从宫廷、家集到个人文集，十位女性留下的文字并不属于同一种文体。
 tags:
-  - 女性史
-  - 女性著述
-  - 作品导读
+  - 女性
+  - 诗词
+  - 古文
 featuredOrder: 66
 memberGroups:
   - id: shizhuan-shifu
@@ -124,11 +126,23 @@ views:
   - works
 defaultView: overview
 path:
+  - label: 班婕妤：长信宫的庭草
+    person: ban-jieyu
+    view: works
   - label: 班昭：续史、赋与《女诫》
     person: ban-zhao
     view: works
+  - label: 班固撰《汉书》、班昭等续成
+    event: hanshu-chengshu
+    view: events
   - label: 蔡文姬：史传怎样保存诗声
     person: cai-wenji
+    view: works
+  - label: 谢道韫：柳絮因风起
+    person: xie-daoyun
+    view: works
+  - label: 上官婉儿：掌诏命，身后有文集二十卷
+    person: shangguan-wan-er
     view: works
   - label: 李清照：词作与《词论》并读
     person: li-qingzhao
@@ -151,6 +165,12 @@ sources:
     kind: classic
   - work: 明史
     part: 后妃传、艺文志
+    kind: classic
+  - work: 旧唐书
+    part: 卷五十一·后妃上·上官昭容传
+    kind: classic
+  - work: 新唐书
+    part: 卷六十·艺文志四·上官昭容集
     kind: classic
 ---
 

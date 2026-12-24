@@ -11,7 +11,7 @@ listBasis: 选取颍川荀氏六人。汉末的荀悦、荀彧曾一同给献帝
 summary: 汉末至西晋以经学与谋略著称的颍川世家：东汉有司空荀爽、著《汉纪》的荀悦，曹魏有辅佐曹操的谋臣荀彧、荀攸，入晋后更有荀顗撰定晋礼、荀勖编次汲郡竹书，数代居中枢。
 tags:
   - 世家大族
-featuredOrder: 85
+  - 中原
 memberGroups:
   - id: hanmo
     name: 献帝朝的讲席与军营
@@ -82,12 +82,11 @@ views:
   - timeline
   - relations
   - events
-  - works
 defaultView: overview
 path:
   - label: 荀悦：奉诏编《汉纪》三十篇
     person: xun-yue
-    view: works
+    view: members
   - label: 荀爽：汉末司空，荀彧的叔父
     person: xun-shuang
     view: members
@@ -99,7 +98,7 @@ path:
     view: events
   - label: 荀勖：奉诏编次汲郡竹书
     person: xun-xu
-    view: works
+    view: members
 sources:
   - work: 后汉书
     part: 卷六十二·荀淑传附荀悦；卷七十·荀彧传

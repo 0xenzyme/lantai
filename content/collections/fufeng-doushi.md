@@ -10,7 +10,7 @@ listBasis: 窦融、窦固、章德窦皇后、窦武、窦妙的本传都写扶
 summary: 窦融是扶风平陵人。本传写明的后人里，窦固是弟弟窦友的儿子，章德窦皇后和窦宪是曾孙，窦武是玄孙。窦妙是窦武的女儿。
 tags:
   - 世家大族
-featuredOrder: 107
+  - 关中
 memberGroups:
   - id: rong-line
     name: 窦融与本传写明的后人

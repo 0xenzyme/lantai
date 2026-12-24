@@ -10,7 +10,7 @@ listBasis: 依《史记》《汉书》《晋书》《魏书》及两《唐书》
 summary: 陇西成纪李氏自西汉飞将军李广、李陵起扬名西北，十六国时李暠在河西建立西凉，孙李宝、曾孙李冲归北魏并主持三长制编户；至隋唐之际，自承西凉后裔的李渊开唐建国，姑臧大房的李揆、李逢吉亦入主政事堂。
 tags:
   - 世家大族
-featuredOrder: 82
+  - 陇右
 memberGroups:
   - id: chengji
     name: 西汉成纪的李广、李陵
@@ -135,7 +135,6 @@ views:
   - timeline
   - relations
   - events
-  - works
 defaultView: overview
 path:
   - label: 北魏均田令与三长制：李冲如何议置三长

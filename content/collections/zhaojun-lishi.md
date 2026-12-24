@@ -11,7 +11,7 @@ listBasis: 依《魏书》《旧唐书》及《新唐书·宰相世系表》，�
 summary: 赵郡李氏自北魏平棘人李顺出使凉州、参谋军国起显于北朝；入唐以后，高宗朝有典选有序的宰相李敬玄，中晚唐更有西祖李吉甫、李德裕父子与东祖李绛同居宰辅、各持政见。
 tags:
   - 世家大族
-featuredOrder: 95
+  - 河北
 memberGroups:
   - id: dongzu-beiwei
     name: 东祖：北魏李顺

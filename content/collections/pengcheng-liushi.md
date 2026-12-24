@@ -10,7 +10,7 @@ listBasis: 刘裕本传写籍贯彭城绥舆里。刘义符、刘义隆、刘义
 summary: 刘裕籍贯彭城绥舆里。本传写明是他儿子的，有刘义符、刘义隆、刘义康、刘义恭。刘牢之父子也是彭城人，档案没有写成一家。
 tags:
   - 世家大族
-featuredOrder: 104
+  - 中原
 memberGroups:
   - id: yu-line
     name: 刘裕与本传写明的子孙
@@ -180,7 +180,6 @@ views:
   - timeline
   - relations
   - events
-  - works
 defaultView: overview
 path:
   - label: 刘裕：从彭城绥舆里侨居京口起家
@@ -197,7 +196,7 @@ path:
     view: relations
   - label: 唐人追述祖籍：刘禹锡
     person: liu-yu-xi
-    view: works
+    view: members
 sources:
   - work: 宋书
     part: 武帝纪；少帝纪；文帝纪；彭城王义康传；江夏文献王义恭传；孝武帝纪；临川义庆传

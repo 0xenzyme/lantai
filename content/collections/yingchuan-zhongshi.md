@@ -11,7 +11,7 @@ listBasis: 钟繇、钟会本传都写颍川长社，会是繇的少子。钟嵘
 summary: 钟繇让五岁的儿子钟会去见蒋济。蒋济说，这不是寻常人。到了梁代，钟嵘的本传把自己写成钟雅的七世孙，没有再写回钟繇这一支。
 tags:
   - 世家大族
-featuredOrder: 102
+  - 中原
 memberGroups:
   - id: yao-hui
     name: 钟繇父子
@@ -56,7 +56,6 @@ views:
   - timeline
   - relations
   - events
-  - works
 defaultView: overview
 path:
   - label: 钟繇：说动李傕、郭汜接受曹操的使者
@@ -70,7 +69,7 @@ path:
     view: events
   - label: 钟嵘：钟雅七世孙
     person: zhong-rong
-    view: works
+    view: members
 sources:
   - work: 三国志
     part: 魏书·钟繇华歆王朗传；魏书·王毌丘诸葛邓钟传

@@ -10,7 +10,7 @@ listBasis: 亮、瑾本传都写琅邪阳都，并记为兄弟；恪是瑾长子
 summary: 诸葛瑾的儿子诸葛恪回答孙权：父亲知道自己事奉的是谁，叔父不知道。叔父是分仕蜀汉的诸葛亮。诸葛诞同出琅邪阳都，孙子诸葛恢的本传才把诞、靓、恢三代写下来。
 tags:
   - 世家大族
-featuredOrder: 98
+  - 山东
 memberGroups:
   - id: jin-liang
     name: 诸葛瑾与诸葛亮
@@ -88,7 +88,6 @@ views:
   - timeline
   - relations
   - events
-  - works
 defaultView: overview
 path:
   - label: 诸葛亮北伐：为何出师祁山

@@ -6,6 +6,11 @@ category: politics
 listType: curated
 listBasis: 按十一人经办的洋务分工选录：奕䜣与文祥在京主持总理衙门，曾、李、左、张与刘坤一、刘铭传等督抚在南北与台湾筹设船厂、铁厂、铁路、水师和学堂，沈葆桢接办船政，丁日昌主持机器局，郭嵩焘出任驻外使臣。
 summary: 中枢有奕䜣与文祥筹办总理衙门与同文馆，地方有曾、李、左、张及沈葆桢、丁日昌、刘铭传、刘坤一分建船政、机器局、铁厂、水师与台湾新政，对外则有郭嵩焘首任驻外使臣。十一人拼出晚清自强运动的完整版图。
+tags:
+  - 名臣
+  - 变法与党争
+  - 中外交流
+  - 海防
 featuredOrder: 53
 memberGroups:
   - id: zhongshu
@@ -145,7 +150,6 @@ views:
   - timeline
   - relations
   - events
-  - works
 defaultView: overview
 path:
   - label: 总理衙门：奕䜣与文祥

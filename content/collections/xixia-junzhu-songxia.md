@@ -7,9 +7,9 @@ listType: curated
 listBasis: 依《宋史·夏国传》及北宋边防脉络，选录西夏奠基与历代核心君主、摄政太后（李继迁、李德明、李元昊、没藏太后、李谅祚、梁太后、李秉常、李仁孝），并对读北宋经略西北的五位关键文武重臣（范仲淹、韩琦、种谔、章楶、种师道），共十三人。
 summary: 从李继迁叛宋自立、李德明拓土河西，到李元昊称帝建夏、没藏氏与梁太后母党摄政，直至李仁孝崇文兴盛；对岸则是范仲淹、韩琦、种谔、章楶、种师道数代宋臣在西北筑城备边。十三人并读，呈现百余年宋夏和战全貌。
 tags:
-  - 西夏
-  - 宋夏关系
-  - 庆历和议
+  - 帝王
+  - 民族关系
+  - 王朝兴亡
 featuredOrder: 65
 memberGroups:
   - id: dianji-jianguo
@@ -152,7 +152,6 @@ views:
   - timeline
   - relations
   - events
-  - works
 defaultView: overview
 path:
   - label: 1038年：元昊为何既要称帝又要宋廷承认

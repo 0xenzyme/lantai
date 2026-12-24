@@ -10,7 +10,7 @@ listBasis: 褚裒、褚蒜子、褚灵媛、褚渊的本传都写河南阳翟。
 summary: 褚裒是河南阳翟人，女儿是康献皇后褚蒜子。褚灵媛、褚渊也写河南阳翟，本传没有和褚裒连成一家。
 tags:
   - 世家大族
-featuredOrder: 108
+  - 中原
 memberGroups:
   - id: pou-line
     name: 褚裒父女

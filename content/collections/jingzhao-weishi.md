@@ -11,7 +11,7 @@ listBasis: 按现有列传能写明的郡望与世系分组。韦叡写自汉丞
 summary: 韦叡写自己出自汉丞相韦贤，世为三辅著姓。韦安石的本传称他是韦孝宽的曾孙，韦巨源又说自己与安石为近属。龙门公房的韦执谊，以及只写京兆籍的韦见素、韦处厚，档案都没有再往这几支上连。
 tags:
   - 世家大族
-featuredOrder: 97
+  - 关中
 memberGroups:
   - id: wei-rui-line
     name: 汉丞相贤之后
@@ -115,7 +115,6 @@ views:
   - timeline
   - relations
   - events
-  - works
 defaultView: overview
 path:
   - label: 钟离之战：韦叡如何乘舆督战

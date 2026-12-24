@@ -46,7 +46,6 @@
 | [lidai-fuzheng-dachen](collections/lidai-fuzheng-dachen.md) | 历代辅政大臣 | politics | 19 |
 | [lidai-jianchen](collections/lidai-jianchen.md) | 历代谏臣 | politics | 15 |
 | [lidai-mingyi](collections/lidai-mingyi.md) | 历代名医 | thought | 7 |
-| [lidai-nvshiren](collections/lidai-nvshiren.md) | 历代女诗人 | literature | 6 |
 | [lidai-nvzuozhe](collections/lidai-nvzuozhe.md) | 历代女性作者 | literature | 10 |
 | [lidai-shijia](collections/lidai-shijia.md) | 历代史家 | thought | 20 |
 | [lidai-zhishui](collections/lidai-zhishui.md) | 历代治水名臣 | politics | 12 |

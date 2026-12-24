@@ -12,7 +12,7 @@ listBasis: 依《后汉书》《三国志》《晋书》《北史》及两《唐
 summary: 太原王氏以祁县、晋阳二支最为著称：汉晋间有王允叔侄与王昶父子，西魏有死守颍川的王思政；入唐以后，太原王氏更迭出宰相王珪、王缙、王涯，名将王忠嗣，以及诗人王翰、王维。
 tags:
   - 世家大族
-featuredOrder: 81
+  - 河东
 memberGroups:
   - id: qi-wangshi
     name: 祁县王氏
@@ -132,7 +132,6 @@ views:
   - timeline
   - relations
   - events
-  - works
 defaultView: overview
 path:
   - label: 王允与王凌：汉魏之际的祁县王氏
@@ -143,7 +142,7 @@ path:
     view: events
   - label: 王昶家诫与王浑：晋阳王氏
     person: wang-chang
-    view: works
+    view: members
   - label: 晋灭吴之战
     event: jin-mie-wu-zhizhan
     view: events
@@ -152,7 +151,7 @@ path:
     view: members
   - label: 王维与王缙：蒲州兄弟
     person: wang-wei
-    view: works
+    view: members
 sources:
   - work: 后汉书
     part: 卷六十六·王允列传

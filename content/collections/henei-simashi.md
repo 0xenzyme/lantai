@@ -11,7 +11,7 @@ listBasis: 司马懿本传写河内温县孝敬里。司马师、司马昭、司
 summary: 司马懿是河内温县孝敬里人。本传写明的亲属，有长子司马师、子司马昭、次弟司马孚，以及曾孙司马睿。司马炎是司马昭长子，司马衷是司马炎的第二子。
 tags:
   - 世家大族
-featuredOrder: 105
+  - 中原
 memberGroups:
   - id: yi-line
     name: 司马懿与本传写明的亲属
@@ -141,7 +141,6 @@ views:
   - timeline
   - relations
   - events
-  - works
 defaultView: overview
 path:
   - label: 高平陵之变：司马懿怎样一举夺权

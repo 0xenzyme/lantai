@@ -1568,13 +1568,14 @@ export function resolveCollectionRelationKey(
 // ---------------------------------------------------------------------------
 
 /**
- * 视图门禁的档位。Phase 0 以警告态上线，不影响 collections:check 的退出码；Phase 1 收官改成 true，
- * collections:check 即整体切为错误态。
+ * 视图门禁的档位。Phase 0 以警告态上线；Phase 1 收官后切为 true，
+ * 已清零的 13 项硬门禁按 error 处理并阻断 collections:check，
+ * COLLECTION_VIEW_GATE_ADVISORY_CODES 中的 2 项软告警保留 warning。
  *
  * 门禁只由 collections:check 调用，不并入 lintCollections：人物、事件准入走 lintPipeline，并对 warning 做基线差分，
  * 人物批次给成员补上作品或关系后会带出群像侧的新 warning，而群像文件不在那些批次的文件域里。
  */
-export const COLLECTION_VIEW_GATES_STRICT = false;
+export const COLLECTION_VIEW_GATES_STRICT = true;
 
 /** 占比一律用整数相乘比较，避免浮点边界。 */
 export const COLLECTION_VIEW_GATE_THRESHOLDS = {
@@ -1607,6 +1608,16 @@ export const COLLECTION_VIEW_GATE_CODES = [
 ] as const;
 
 export type CollectionViewGateCode = (typeof COLLECTION_VIEW_GATE_CODES)[number];
+
+/**
+ * 严格态下仍保留为 warning 的软告警项：
+ * - ROUTE_MISSING_COORDS：待 Phase 2（P2-P1 / P2-C2）补齐地点坐标后再视情况收严；
+ * - EVENTS_SINGLE：按 docs/内容规划.md Q3 口径长期作为内容完善提示。
+ */
+export const COLLECTION_VIEW_GATE_ADVISORY_CODES: ReadonlySet<CollectionViewGateCode> = new Set([
+  'ROUTE_MISSING_COORDS',
+  'EVENTS_SINGLE',
+]);
 
 export const COLLECTION_VIEW_GATE_LABELS: Record<CollectionViewGateCode, string> = {
   RELATIONS_INCOMPLETE: 'relations 引用不完备',
@@ -1986,9 +1997,14 @@ export function analyzeCollectionViewGates(data: PipelineData): CollectionViewAu
     );
 }
 
-/** 门禁告警的级别：警告态不改变退出码，错误态由调用方按 error 处理。 */
-export function collectionViewGateLevel(strict: boolean = COLLECTION_VIEW_GATES_STRICT): LintMessage['level'] {
-  return strict ? 'error' : 'warning';
+/** 门禁告警的级别：警告态一律 warning；错误态下除软告警项外均为 error。 */
+export function collectionViewGateLevel(
+  strict: boolean = COLLECTION_VIEW_GATES_STRICT,
+  code?: CollectionViewGateCode,
+): LintMessage['level'] {
+  if (!strict) return 'warning';
+  if (code && COLLECTION_VIEW_GATE_ADVISORY_CODES.has(code)) return 'warning';
+  return 'error';
 }
 
 /** message 以 [COLLECTION_<code>] 开头，便于按类统计。 */
@@ -1996,10 +2012,9 @@ export function collectionViewGateMessages(
   audit: CollectionViewAudit[],
   strict: boolean = COLLECTION_VIEW_GATES_STRICT,
 ): LintMessage[] {
-  const level = collectionViewGateLevel(strict);
   return audit.flatMap((entry) =>
     entry.problems.map((problem) => ({
-      level,
+      level: collectionViewGateLevel(strict, problem.code),
       path: entry.path,
       message: `[COLLECTION_${problem.code}] ${problem.message}`,
     })),

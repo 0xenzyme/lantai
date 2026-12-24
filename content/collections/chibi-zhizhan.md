@@ -7,9 +7,8 @@ listType: curated
 listBasis: 取曹操南下、孙刘接洽、长坂突围与江上合击诸环节中有明确参战或建言记载的十四人，分见曹营主战与劝缓、江东迎曹与拒曹及前线破敌，以及刘备一方脱险联吴的全过程。
 summary: 曹操得荆州后未纳贾诩先抚民之议而顺江东下；刘备在当阳长坂赖张飞断桥、赵云护幼主、关羽舟师接应脱险；江东朝堂上张昭主迎而周瑜、鲁肃主战，诸葛亮出使柴桑促成孙刘合兵，周瑜与程普分任左右督、黄盖建策火攻、甘宁破敌并取夷陵，终成赤壁一战。
 tags:
-  - 汉末
-  - 孙刘联盟
-  - 荆州
+  - 名将
+  - 统一战争
 featuredOrder: 15
 memberGroups:
   - id: caoying
@@ -235,7 +234,6 @@ views:
   - timeline
   - relations
   - events
-  - works
 defaultView: overview
 path:
   - label: 长坂：刘备怎样脱身

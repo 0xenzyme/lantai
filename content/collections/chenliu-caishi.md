@@ -10,7 +10,7 @@ listBasis: 蔡邕本传写陈留圉人。蔡琰本传写陈留人、蔡邕之女
 summary: 蔡邕是陈留圉人，女儿是蔡琰。蔡谟写陈留考城著姓，蔡祐写先世陈留圉、后来世居高平。三支没有连成一谱。
 tags:
   - 世家大族
-featuredOrder: 110
+  - 中原
 memberGroups:
   - id: yong-line
     name: 蔡邕父女
@@ -68,7 +68,6 @@ views:
   - timeline
   - relations
   - events
-  - works
 defaultView: overview
 path:
   - label: 熹平石经刊刻：蔡邕如何奏求正定六经文字

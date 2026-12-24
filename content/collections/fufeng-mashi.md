@@ -10,7 +10,7 @@ listBasis: 马援、马融、马腾、马超的本传都写扶风茂陵或右扶
 summary: 马援是扶风茂陵人。小女是明德马皇后。马融是他哥哥马余的孙子。马腾本传只写马援之后，儿子是马超。
 tags:
   - 世家大族
-featuredOrder: 106
+  - 关中
 memberGroups:
   - id: yuan-line
     name: 马援与小女
@@ -118,7 +118,6 @@ views:
   - timeline
   - relations
   - events
-  - works
 defaultView: overview
 path:
   - label: 马援南征交趾：老将军如何请行

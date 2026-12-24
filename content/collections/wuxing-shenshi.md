@@ -11,7 +11,7 @@ listBasis: 六人的列传都写吴兴或武康。攸之本传写明是庆之的
 summary: 前废帝派人送药赐沈庆之死，来人是他的从父兄子沈攸之。沈约、沈演之、沈法兴、沈光也出吴兴或武康，列传却各自写自己的父祖，没有把他们连成一谱。
 tags:
   - 世家大族
-featuredOrder: 99
+  - 江东
 memberGroups:
   - id: qingzhi-line
     name: 沈庆之与从子
@@ -84,7 +84,6 @@ views:
   - timeline
   - relations
   - events
-  - works
 defaultView: overview
 path:
   - label: 沈庆之：耕当问奴，织当访婢
@@ -98,7 +97,7 @@ path:
     view: events
   - label: 沈约：父死流寓，后来撰《宋书》
     person: shen-yue
-    view: works
+    view: members
   - label: 沈法兴与沈光：隋唐之际的吴兴人
     person: shen-faxing
     view: members

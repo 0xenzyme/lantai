@@ -10,9 +10,9 @@ listType: curated
 listBasis: 以刘邦为中心，选录他的丰沛故交、姻亲及起兵后不久来投的九位核心成员。灌婴本在睢阳贩缯，沛公还军砀时才加入，按从军经历收入；吕雉随父避仇居沛嫁刘邦，审食其为沛人舍人侍吕后，亦具沛县渊源。
 summary: 萧何进咸阳先收秦律令图书，夏侯婴在败退车上救回刘邦儿女，吕雉与审食其从沛县家室与舍人一路入主汉廷，灌婴则领骑兵追至东城。十人合读，可见丰沛核心圈如何从县吏、乡党与姻亲演化为汉初权枢。
 tags:
-  - 秦末
-  - 楚汉之争
-  - 开国功臣
+  - 功臣
+  - 王朝兴亡
+  - 统一战争
 featuredOrder: 24
 memberGroups:
   - id: gaohou-yixi
@@ -145,7 +145,6 @@ views:
   - timeline
   - relations
   - events
-  - works
 defaultView: overview
 path:
   - label: 鸿门宴：樊哙持盾入帐

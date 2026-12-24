@@ -19,6 +19,7 @@ import {
   analyzeCollectionViewGates,
   COLLECTION_VIEW_GATE_CODES,
   COLLECTION_VIEW_GATE_LABELS,
+  COLLECTION_VIEW_GATES_STRICT,
   COLLECTION_VIEW_GATE_THRESHOLDS,
   collectionViewGateLevel,
   collectionViewGateMessages,
@@ -73,29 +74,39 @@ function requireCollectionTags(data: PipelineData): void {
   process.exit(1);
 }
 
-/** 视图门禁按 COLLECTION_VIEW_GATES_STRICT 报 warning 或 error；错误态下列完全部再以非零码退出。 */
+/** 视图门禁按 COLLECTION_VIEW_GATES_STRICT 报 warning 或 error；错误态下硬门禁 error 导致非零退出，软告警保留 warning。 */
 function reportCollectionViewGates(audit: CollectionViewAudit[]): void {
   const summary = summarizeCollectionViewGates(audit);
   if (summary.problems === 0) {
     console.log(`视图门禁：${summary.total} 组已发布群像全部通过`);
     return;
   }
-  const level = collectionViewGateLevel();
-  const lines = collectionViewGateMessages(audit).map((message) => `${level} ${message.path}: ${message.message}`);
-  if (level === 'error') console.error(lines.join('\n'));
-  else for (const line of lines) console.warn(line);
+  const messages = collectionViewGateMessages(audit);
+  const errors = messages.filter((message) => message.level === 'error');
+  const warnings = messages.filter((message) => message.level === 'warning');
+  if (errors.length > 0) {
+    console.error(errors.map((message) => `error ${message.path}: ${message.message}`).join('\n'));
+  }
+  for (const message of warnings) {
+    console.warn(`warning ${message.path}: ${message.message}`);
+  }
   console.log(
-    `视图门禁（${level === 'error' ? '错误态' : '警告态'}）：${summary.flagged}/${summary.total} 组有待治项，共 ${summary.problems} 项`,
+    `视图门禁（${COLLECTION_VIEW_GATES_STRICT ? '错误态' : '警告态'}）：${summary.flagged}/${summary.total} 组有待治项，共 ${summary.problems} 项（error ${errors.length}，warning ${warnings.length}）`,
   );
   for (const code of COLLECTION_VIEW_GATE_CODES) {
-    if (summary.byCode[code] > 0) console.log(`  ${COLLECTION_VIEW_GATE_LABELS[code]}：${summary.byCode[code]} 组`);
+    if (summary.byCode[code] > 0) {
+      const level = collectionViewGateLevel(COLLECTION_VIEW_GATES_STRICT, code);
+      console.log(`  [${level}] ${COLLECTION_VIEW_GATE_LABELS[code]}：${summary.byCode[code]} 组`);
+    }
   }
   console.log(`  标签：${tagSummaryText(summary.tags)}`);
-  if (level === 'error') {
-    console.error(`视图门禁处于错误态，${summary.problems} 项待治；逐组清单见 npm run collections:gaps -- --audit`);
+  if (errors.length > 0) {
+    console.error(
+      `视图门禁处于错误态，${errors.length} 项硬门禁未通过；逐组清单见 npm run collections:gaps -- --audit`,
+    );
     process.exit(1);
   }
-  console.log('  警告态不影响退出码；逐组清单见 npm run collections:gaps -- --audit');
+  console.log('  硬门禁全部通过（其余为软告警，不影响退出码）；逐组清单见 npm run collections:gaps -- --audit');
 }
 
 function commandCheck(): void {

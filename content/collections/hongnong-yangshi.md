@@ -11,7 +11,7 @@ listBasis: 依《汉书》《后汉书》《晋书》《北齐书》《周书》
 summary: 弘农华阴杨氏自西汉丞相杨敞起，经东汉杨震至杨彪四世太尉，再延续为西晋外戚、北朝与隋代勋贵帝室，直至唐宋之际犹出宰相与名士，绵延千年。
 tags:
   - 世家大族
-featuredOrder: 83
+  - 关中
 memberGroups:
   - id: han
     name: 杨敞与杨震四世
@@ -213,7 +213,6 @@ views:
   - timeline
   - relations
   - events
-  - works
 defaultView: overview
 path:
   - label: 杨坚代周：华阴杨氏如何登上皇位

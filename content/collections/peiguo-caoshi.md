@@ -11,7 +11,7 @@ listBasis: 曹操本传写沛国谯人、汉相国曹参之后。曹丕、曹彰
 summary: 曹操是沛国谯人。本传写明的子女有曹丕、曹彰、曹植和曹节。曹仁、曹洪是从弟，曹休、曹真是族子。这是宗族，不是「三曹」那一篇。
 tags:
   - 世家大族
-featuredOrder: 109
+  - 中原
 memberGroups:
   - id: cao-line
     name: 曹操与本传写明的子女

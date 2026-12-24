@@ -10,7 +10,7 @@ listBasis: 依《后汉书》《北齐书》及两《唐书》，收录东汉至
 summary: 博陵崔氏自东汉教民纺织的崔寔与北齐敢弹权贵的崔暹起，至唐代更屡登台阁：既有魏末徙居关中、使幽州不屈的宰相崔敦礼，也有秉持家训不受请托的崔玄暐与崔行功、崔损一脉。
 tags:
   - 世家大族
-featuredOrder: 92
+  - 河北
 memberGroups:
   - id: anping
     name: 崔寔与后人崔暹
@@ -86,7 +86,6 @@ views:
   - timeline
   - relations
   - events
-  - works
 defaultView: overview
 path:
   - label: 神龙政变：崔玄暐怎样参与诛张易之兄弟

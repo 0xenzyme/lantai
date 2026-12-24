@@ -11,7 +11,7 @@ listBasis: 依《晋书》选取颍川鄢陵庾氏两代五人，从庾文君临
 summary: 东晋成帝年幼即位，颍川鄢陵庾文君以皇太后临朝，兄长庾亮、庾冰、庾翼相继执掌中枢与荆襄重镇；次代更有庾冰之女庾道怜入主中宫，成为晋废帝皇后。
 tags:
   - 世家大族
-featuredOrder: 87
+  - 中原
 memberGroups:
   - id: wenjun-xiongdi
     name: 庾文君与三位兄弟

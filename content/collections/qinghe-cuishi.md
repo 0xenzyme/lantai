@@ -10,7 +10,7 @@ listBasis: 依《三国志》《魏书》及两《唐书》，收录汉魏至唐
 summary: 清河崔氏自汉魏之际崔琰、崔林起，北魏有掌文诰的崔玄伯、修国史致祸的崔浩与历事三朝的文宗崔光；入唐以后，清河诸房仍连出宰相崔圆、崔群与唐末专权的崔昭纬。
 tags:
   - 世家大族
-featuredOrder: 91
+  - 河北
 memberGroups:
   - id: cao-wei
     name: 曹魏：崔琰、崔林从兄弟
@@ -108,7 +108,6 @@ views:
   - timeline
   - relations
   - events
-  - works
 defaultView: overview
 path:
   - label: 崔琰与崔林：汉魏之际的从兄弟
@@ -116,7 +115,7 @@ path:
     view: relations
   - label: 崔玄伯与崔浩：北魏的文诰与国史
     person: cui-hao
-    view: works
+    view: members
   - label: 国史之狱
     event: guoshi-zhiyu
     view: events

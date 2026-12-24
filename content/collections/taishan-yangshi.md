@@ -10,7 +10,7 @@ listBasis: 羊祜、羊献容都写泰山南城。献容本传写父羊玄之、
 summary: 羊献容的父亲羊玄之，在成都王出兵时成了讨伐的借口，忧惧而卒。羊祜也是泰山南城人，本传写的是另一支父祖。羊侃则出自泰山梁甫。
 tags:
   - 世家大族
-featuredOrder: 101
+  - 山东
 memberGroups:
   - id: nancheng-hu
     name: 羊祜

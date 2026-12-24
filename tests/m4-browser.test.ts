@@ -1209,7 +1209,7 @@ test('纪事与群像：按唐代组合筛选，详情返回同一结果和阅�
     });
     for (const [kind, key, id, name, count] of [
       ['events', 'type', 'rebellion', '安史之乱', '4'],
-      ['collections', 'category', 'literature', '盛唐诗人', '7'],
+      ['collections', 'category', 'literature', '盛唐诗人', '6'],
     ]) {
       await page.goto(`${origin}/${kind}`);
       for (const [facet, value] of [

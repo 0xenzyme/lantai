@@ -6,6 +6,10 @@ category: era
 listType: roster
 listBasis: 依《旧唐书·长孙无忌传》贞观十七年图画凌烟阁诏，按诏书列名次序收录二十四人，官爵取诏中所署。
 summary: 唐太宗贞观十七年命图画于凌烟阁的二十四位开国与治世功臣，依诏书次序起于长孙无忌、终于秦叔宝，囊括房玄龄、杜如晦、魏征、李靖、尉迟恭等文武重臣。
+tags:
+  - 功臣
+  - 治世
+  - 统一战争
 featuredOrder: 32
 memberGroups:
   - id: sangong
@@ -290,7 +294,6 @@ views:
   - timeline
   - relations
   - events
-  - works
 defaultView: overview
 path:
   - label: 诏书里的「故」字：杜如晦、魏征与房玄龄

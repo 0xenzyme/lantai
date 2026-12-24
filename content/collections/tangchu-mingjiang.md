@@ -6,6 +6,10 @@ category: military
 listType: curated
 listBasis: 选取高祖、太宗、高宗三朝在统一海内与经略边疆中领兵征战的十三位代表将领，兼收宗室、关陇与山东宿将及铁勒、突厥内附名将，不以是否入凌烟阁为限。
 summary: 从李孝恭下江陵、秦琼与尉迟恭、程知节随太宗平群雄，到李靖、徐世勣、李道宗、侯君集及阿史那社尔、契苾何力拓边四方，再到高宗朝苏定方、薛仁贵、裴行俭独当一面，十三将勾勒出唐初数十年的军事版图。
+tags:
+  - 名将
+  - 统一战争
+  - 民族关系
 featuredOrder: 42
 memberGroups:
   - id: tongyi-zhanzheng
@@ -144,7 +148,6 @@ views:
   - timeline
   - relations
   - events
-  - works
 defaultView: overview
 path:
   - label: 灭东突厥：李靖、李勣与苏定方

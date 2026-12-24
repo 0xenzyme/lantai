@@ -10,7 +10,7 @@ listBasis: 依《晋书》《宋书》《南齐书》从陈郡阳夏谢氏选取
 summary: 陈郡阳夏谢氏在东晋凭谢安与谢玄、谢琰父子叔侄的淝水之功位极江左，才女谢道韫更以咏雪留名；入南朝宋齐以后，既有参预政局的谢晦、谢庄，更有开创山水诗与永明新声的谢灵运、谢朓。
 tags:
   - 世家大族
-featuredOrder: 59
+  - 中原
 memberGroups:
   - id: an-xiongdi-zhihou
     name: 谢安兄弟的后人

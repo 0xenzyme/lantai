@@ -6,6 +6,9 @@ category: thought
 listType: curated
 listBasis: 选取东汉至晚清十一位天文历算家，沿制器观象、推步改历与算学演进（含译介西算）三条线，追看后人怎样检验和补充前人的算法。
 summary: 从张衡浑天仪、刘徽割圆术与祖冲之密率，到李冶天元术、郭守敬制器修历，再到明清朱载堉、徐光启、梅文鼎与李善兰对传统历算与西算的会通，读中国古代天文数学的演进。
+tags:
+  - 科学家
+  - 天文历算
 featuredOrder: 62
 memberGroups:
   - id: guanxiang

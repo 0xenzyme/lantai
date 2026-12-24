@@ -11,7 +11,7 @@ listBasis: 依《后汉书》《晋书》收录龙亢桓氏五人：上溯东汉
 summary: 谯国龙亢桓氏的渊源可上溯至东汉授《欧阳尚书》的帝师桓荣。九世以后，桓彝诸子桓温、桓豁、桓冲在东晋相继执掌荆襄重兵，桓冲主动辞扬州以安朝廷，桓温之子桓玄却走上了逼禅篡晋之路。
 tags:
   - 世家大族
-featuredOrder: 88
+  - 中原
 memberGroups:
   - id: han-longkang
     name: 东汉龙亢：桓荣
@@ -83,7 +83,6 @@ views:
   - timeline
   - relations
   - events
-  - works
 defaultView: overview
 path:
   - label: 桓荣：东汉的经学帝师

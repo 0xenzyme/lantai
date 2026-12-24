@@ -443,13 +443,13 @@ test('真实内容：专题视图不混入世家、时代群像恢复为 7 组�
   const allFamilies = real.collections.filter(isFamilyCollection);
   const allTopics = real.collections.filter((collection) => !isFamilyCollection(collection));
 
-  // Phase 0 的验收基线（2026-12-24）：74 组专题、32 组世家，全部世家的 category 都是 era。扩面后同步更新。
-  assert.equal(allTopics.length, 74);
+  // Phase 1 收口基线（2026-12-24）：lidai-nvshiren 并入 lidai-nvzuozhe 后为 73 组专题、32 组世家，全部世家的 category 都是 era。
+  assert.equal(allTopics.length, 73);
   assert.equal(allFamilies.length, 32);
   assert.ok(allFamilies.every((collection) => collection.category === 'era'));
 
   const topic = collectionsDirectory(real, '');
-  assert.equal(count(topic), '74');
+  assert.equal(count(topic), '73');
   assert.deepEqual([...allIds(real, '')].sort(), allTopics.map((collection) => collection.id).sort());
   const eraTopics = collectionsDirectory(real, '?category=era');
   assert.equal(count(eraTopics), '7');
@@ -460,15 +460,22 @@ test('真实内容：专题视图不混入世家、时代群像恢复为 7 组�
       .map((collection) => collection.id)
       .sort(),
   );
-  // 现状只有少数几个词表标签在存量数据里有命中，其余词条不列成空按钮。
+  // P1-H1 清洗完受控标签后，专题视图的身份与主题筛选项全部来自有命中的词表词条。
+  const vocabByGroup = new Map((real.catalog?.collectionTags ?? []).map((group) => [group.id, group.tags]));
+  const hitNames = (groupId: 'identity' | 'theme' | 'region', pool: CollectionSummary[]) =>
+    (vocabByGroup.get(groupId) ?? [])
+      .filter((tag) => pool.some((collection) => collection.tags?.includes(tag.name)))
+      .map((tag) => tag.name);
   assert.deepEqual(
     choices(topic, 'identity').map(({ label }) => label),
-    ['不限', '诸侯', '功臣'],
+    ['不限', ...hitNames('identity', allTopics)],
   );
   assert.deepEqual(
     choices(topic, 'theme').map(({ label }) => label),
-    ['不限', '戏曲', '儒学', '理学'],
+    ['不限', ...hitNames('theme', allTopics)],
   );
+  assert.ok(choices(topic, 'identity').length > 10);
+  assert.ok(choices(topic, 'theme').length > 15);
   assert.equal(countOf(topic, 'category', '时代群像'), 7);
 
   const family = collectionsDirectory(real, '?tag=family');
@@ -488,13 +495,13 @@ test('真实内容：专题视图不混入世家、时代群像恢复为 7 组�
       .map((collection) => collection.id),
   );
   assert.doesNotMatch(family, /data-index-facet="category"/);
-  // P1-H1 给世家补地域标签之前，没有任何词条命中，地域行整行不渲染。
-  const realRegions = new Set(
-    (real.catalog?.collectionTags ?? []).find((group) => group.id === 'region')?.tags.map((tag) => tag.name) ?? [],
+  // P1-H1 补齐 32 组世家的郡望地域标签后，世家视图渲染地域行且只列有命中的地域。
+  const familyRegions = hitNames('region', allFamilies);
+  assert.ok(familyRegions.length > 0);
+  assert.match(family, /data-index-facet="region"/);
+  assert.deepEqual(
+    choices(family, 'region').map(({ label }) => label),
+    ['不限', ...familyRegions],
   );
-  assert.ok(realRegions.size > 0);
-  if (!allFamilies.some((collection) => collection.tags?.some((tag) => realRegions.has(tag)))) {
-    assert.doesNotMatch(family, /data-index-facet="region"/);
-  }
   assert.equal(real.catalog?.collectionTags?.length, 3);
 });

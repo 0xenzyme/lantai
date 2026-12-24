@@ -7,6 +7,7 @@ import { publishedCollectionMarkdown, readCollectionMarkdown } from '../pipeline
 import { collectionGapReport, formatGapReport, parseGapOptions } from '../pipeline/collections-cli';
 import {
   analyzeCollectionViewGates,
+  COLLECTION_VIEW_GATE_ADVISORY_CODES,
   COLLECTION_VIEW_GATES_STRICT,
   collectionTagIndex,
   collectionViewGateMessages,
@@ -557,15 +558,16 @@ test('门禁只看已发布群像：draft 不进清单，也不产生告警', ()
   assert.deepEqual(collectionViewGateMessages([]), []);
 });
 
-test('门禁默认警告态，切到错误态后全部为 error；message 以可统计的代码开头', () => {
-  assert.equal(COLLECTION_VIEW_GATES_STRICT, false);
+test('门禁默认错误态：硬门禁为 error、软告警保持 warning；切到警告态后全部为 warning；message 以可统计的代码开头', () => {
+  assert.equal(COLLECTION_VIEW_GATES_STRICT, true);
+  assert.deepEqual([...COLLECTION_VIEW_GATE_ADVISORY_CODES].sort(), ['EVENTS_SINGLE', 'ROUTE_MISSING_COORDS']);
   const entry = auditOf(library(collection({ members: members(10), path: undefined })));
   const messages = collectionViewGateMessages([entry]);
   assert.deepEqual(
     messages.map(({ level, path }) => [level, path]),
     [
-      ['warning', 'content/collections/series.md'],
-      ['warning', 'content/collections/series.md'],
+      ['error', 'content/collections/series.md'],
+      ['error', 'content/collections/series.md'],
     ],
   );
   assert.deepEqual(
@@ -573,8 +575,32 @@ test('门禁默认警告态，切到错误态后全部为 error；message 以可
     ['[COLLECTION_GROUPS_MISSING]', '[COLLECTION_PATH_MISSING]'],
   );
   assert.deepEqual(
-    collectionViewGateMessages([entry], true).map(({ level }) => level),
-    ['error', 'error'],
+    collectionViewGateMessages([entry], false).map(({ level }) => level),
+    ['warning', 'warning'],
+  );
+  // 软告警项在严格态下仍保持 warning。
+  const advisory = auditOf(
+    library(
+      collection({
+        views: viewsWith('events', 'route'),
+        route: [routeStep(1, { placeId: 'no-coords' })],
+        events: ['evt-one'],
+      }),
+      {
+        places: [place('no-coords')],
+        events: [event('evt-one')],
+      },
+    ),
+  );
+  assert.deepEqual(
+    collectionViewGateMessages([advisory], true).map(({ level, message }) => [
+      level,
+      message.slice(0, message.indexOf(']') + 1),
+    ]),
+    [
+      ['warning', '[COLLECTION_ROUTE_MISSING_COORDS]'],
+      ['warning', '[COLLECTION_EVENTS_SINGLE]'],
+    ],
   );
   // 优先取 loadPipeline 记下的源文件路径。
   const located = data({
@@ -917,16 +943,20 @@ test('标签门禁：词表外的 tags 逐个报出，非世家缺 tags 告警�
   assert.deepEqual(codes(auditOf(tagged(collection({ tags: ['帝王', '诗词'] })))), []);
 });
 
-test('标签门禁与其余门禁同一档：默认 warning，切到错误态为 error；draft 同样不查', () => {
+test('标签门禁与其余硬门禁同一档：默认 error，切到警告态为 warning；draft 同样不查', () => {
   const entry = auditOf(tagged(collection({ tags: [FAMILY_COLLECTION_TAG, '散词'] })));
   const messages = collectionViewGateMessages([entry]);
   assert.deepEqual(
-    messages.map(({ message }) => message.slice(0, message.indexOf(']') + 1)),
-    ['[COLLECTION_GROUPS_COVERAGE]', '[COLLECTION_TAG_UNKNOWN]', '[COLLECTION_FAMILY_REGION_MISSING]'],
+    messages.map(({ level, message }) => [level, message.slice(0, message.indexOf(']') + 1)]),
+    [
+      ['error', '[COLLECTION_GROUPS_COVERAGE]'],
+      ['error', '[COLLECTION_TAG_UNKNOWN]'],
+      ['error', '[COLLECTION_FAMILY_REGION_MISSING]'],
+    ],
   );
   assert.deepEqual(
-    collectionViewGateMessages([entry], true).map(({ level }) => level),
-    ['error', 'error', 'error'],
+    collectionViewGateMessages([entry], false).map(({ level }) => level),
+    ['warning', 'warning', 'warning'],
   );
 
   const draft = collection({ id: 'draft-series', status: 'draft', tags: ['散词'] });
@@ -1009,6 +1039,9 @@ test('真实内容：清单覆盖 content/collections/ 的全部已发布群像�
   const report = collectionGapReport(pipeline);
   assert.equal(report.total, published.length);
   assert.equal(report.summary.relations.cited + report.summary.relations.missing, report.summary.relations.verified);
+  // 严格态下 13 项硬门禁全部清零，仅允许软告警存在。
+  const gateErrors = collectionViewGateMessages(audit).filter((message) => message.level === 'error');
+  assert.deepEqual(gateErrors, []);
   // JSON 是给主控直接取 id 的，必须能完整往返，且只含已发布群像。
   assert.deepEqual(JSON.parse(JSON.stringify(report.p1g1)), report.p1g1);
   assert.ok(report.p1g1.ids.every((id) => published.includes(id)));

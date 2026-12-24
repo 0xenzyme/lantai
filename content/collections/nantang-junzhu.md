@@ -6,6 +6,10 @@ category: politics
 listType: roster
 listBasis: 依《新五代史·南唐世家》所记君位传承，按即位先后列李昪、李璟、李煜。李璟去帝号后仍为国主，世系未断。
 summary: 李昪把国号从齐改为唐。到儿子李璟时，国号还在，却已向后周称臣。孙子李煜连国印上的「唐」字也换成了「江南」。
+tags:
+  - 帝王
+  - 王朝兴亡
+  - 诗词
 featuredOrder: 52
 members:
   - id: li-bian

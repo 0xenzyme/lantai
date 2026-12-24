@@ -10,7 +10,7 @@ listBasis: 五份列传写河东汾阴，仁贵本传写绛州龙门、河东薛
 summary: 薛仁贵的本传把自己写成薛安都的六世孙，属河东薛氏南祖房。薛举临死前告诫长子薛仁杲：你能办事，可是待人苛虐，终究会覆掉宗社。道衡、世雄同出汾阴，列传没有写他们和这两支的亲属。
 tags:
   - 世家大族
-featuredOrder: 100
+  - 河东
 memberGroups:
   - id: andu-line
     name: 薛安都与六世孙
@@ -92,7 +92,6 @@ views:
   - timeline
   - relations
   - events
-  - works
 defaultView: overview
 path:
   - label: 大非川之战：薛仁贵统军遭遇了什么

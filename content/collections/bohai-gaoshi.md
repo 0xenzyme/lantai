@@ -10,7 +10,7 @@ listBasis: 高欢本传写渤海蓨人，并写世子澄、子洋。高演、高
 summary: 高欢本传点名两个儿子：世子高澄，还有高洋。高昂也是勃海蓨人，却是高乾的弟弟。高肇、高颎的郡望都写着「自云」。
 tags:
   - 世家大族
-featuredOrder: 103
+  - 河北
 memberGroups:
   - id: huan-line
     name: 高欢与子澄、洋

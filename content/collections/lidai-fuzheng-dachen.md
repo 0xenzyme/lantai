@@ -7,9 +7,9 @@ listType: curated
 listBasis: 选商周至晚清十九位受遗诏辅幼主、摄政或定策中枢的重臣：伊尹、周公旦、霍光、王莽、诸葛亮、司马懿、王导、谢安、宇文护、长孙无忌、脱脱、杨士奇、张居正、多尔衮、索尼、苏克萨哈、遏必隆、鳌拜与奕䜣。部分辅政对象另入对照名单，以见君臣权力消长。
 summary: 从伊尹放太甲、周公摄政，到霍光废立、诸葛亮鞠躬尽瘁、司马懿翻盘、王导谢安维系东晋、宇文护三立三弑、清初摄政与四辅政，辅政的结局反复把“权臣”与“忠臣”的边界写得模糊。
 tags:
-  - 辅政
-  - 顾命
-  - 权臣
+  - 名臣
+  - 谏诤与辅政
+  - 帝位传承
 featuredOrder: 75
 memberGroups:
   - id: dianfan
@@ -235,7 +235,6 @@ views:
   - timeline
   - relations
   - events
-  - works
 defaultView: overview
 path:
   - label: 武帝托孤：霍光辅政的起点
