@@ -136,6 +136,19 @@ export interface PersonRelation extends Relation {
 export type PersonFamilyLink =
   { collectionId: string; kind: 'member' } | { collectionId: string; kind: 'related'; role: string };
 
+export interface PersonRelationPeer {
+  id: string;
+  name: string;
+  display: string;
+  aliases?: string[];
+}
+
+export interface EntityCollectionRef extends LinkedProse {
+  id: string;
+  name: string;
+  summary: string;
+}
+
 export interface PersonDetail extends LinkedProse {
   contractVersion: number;
   id: string;
@@ -161,8 +174,16 @@ export interface PersonDetail extends LinkedProse {
   activePlaces?: string[];
   topics: Array<{ id: string; title: string; lane: string }>;
   relations: PersonRelation[];
+  /** 直接关系人物的姓名与别称，编译期注入，避免详情页下载全站 people.json。旧版数据可缺省。 */
+  relationPeople?: PersonRelationPeer[];
   events: PersonEventRef[];
+  /** 人物相关事件与经历引用事件的完整记录，编译期注入，避免详情页下载完整事件线。旧版数据可缺省。 */
+  eventRecords?: EventRecord[];
   collections: string[];
+  /** 所属群像摘要，编译期注入，避免详情页下载全站 collections.json。旧版数据可缺省。 */
+  collectionRecords?: EntityCollectionRef[];
+  /** 籍贯与活动地名称表，编译期注入，避免详情页下载全站 places.json。旧版数据可缺省。 */
+  placeNames?: Record<string, string>;
   familyLinks?: PersonFamilyLink[];
   works?: PersonWork[];
   experiences?: PersonExperience[];
@@ -481,6 +502,14 @@ export interface EventDetail extends EventRecord {
   components: EventComponent[];
   personRecords: Person[];
   collections: string[];
+  /** 上下级、所属组合与因果关联事件的记录，编译期注入，避免详情页下载完整事件线。旧版数据可缺省。 */
+  relatedEvents?: EventRecord[];
+  /** 所属群像摘要，编译期注入，避免详情页下载全站 collections.json。旧版数据可缺省。 */
+  collectionRecords?: EntityCollectionRef[];
+  /** 事件关联地点名称表，编译期注入，避免详情页下载全站 places.json。旧版数据可缺省。 */
+  placeNames?: Record<string, string>;
+  /** 事件关联朝代名称表，编译期注入。旧版数据可缺省。 */
+  dynastyNames?: Record<string, string>;
 }
 
 /** 世纪分段。稀疏段会与相邻段合并，label 取首尾。 */

@@ -1,4 +1,5 @@
 import { useEffect, useRef } from 'react';
+import { boot } from '../app/app';
 import { SiteHeader } from './SiteHeader';
 
 export function TimelinePage() {
@@ -8,7 +9,7 @@ export function TimelinePage() {
     const root = rootRef.current;
     if (!root) return;
     const controller = new AbortController();
-    void import('../app/app').then(({ boot }) => boot(root, controller.signal));
+    void boot(root, controller.signal);
     return () => {
       controller.abort();
       document.body.classList.remove('timeline-app', 'timeline-legacy', 'strip-open');

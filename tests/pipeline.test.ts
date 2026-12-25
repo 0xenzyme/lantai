@@ -85,10 +85,13 @@ test('真实内容可以加载、编译并通过错误级校验', () => {
     biographies.get('shi-si-ming')?.proseLinks?.bio?.find((link) => link.text === '长安'),
     { text: '长安', kind: 'place', id: 'changan', occurrence: 1 },
   );
-  assert.deepEqual(
-    compilePeopleSearch({ people: biographies }, topics).find((p) => p.id === poet.id)?.proseLinks,
-    poet.proseLinks,
-  );
+  const suShi = biographies.get('su-shi')!;
+  const suShiLead = suShi.bio?.split('\n', 1)[0] ?? '';
+  const suShiLeadProse = suShi.proseLinks?.bio?.filter((link) => suShiLead.includes(link.text));
+  assert.ok(suShiLeadProse?.length, '苏轼首段应包含跨实体 proseLinks');
+  assert.deepEqual(compilePeopleSearch({ people: biographies }, topics).find((p) => p.id === suShi.id)?.proseLinks, {
+    bio: suShiLeadProse,
+  });
   assert.ok(
     poet.experiences?.some((item) =>
       item.proseLinks?.note?.some((link) => 'personId' in link && link.personId === 'du-fu'),
@@ -125,11 +128,13 @@ test('真实内容可以加载、编译并通过错误级校验', () => {
     ['su-shi', 'su-zhe'],
   ]) {
     const biography = biographies.get(id)!;
+    const lead = biography.bio?.split('\n', 1)[0] ?? '';
+    const expectedLeadLinks = biography.bioLinks?.filter((link) => lead.includes(link.text));
     assert.ok(
       biography.bioLinks?.some((link) => link.personId === peer),
       id,
     );
-    assert.deepEqual(directory.find((entry) => entry.id === id)?.bioLinks, biography.bioLinks, id);
+    assert.deepEqual(directory.find((entry) => entry.id === id)?.bioLinks, expectedLeadLinks, id);
   }
   const lineEventIds = new Set(lines.flatMap((line) => line.events.map((event) => event.id)));
   assert.deepEqual(

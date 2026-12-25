@@ -1,18 +1,18 @@
-import { collectionPage } from './collection';
-import { comparePage } from './compare';
-import { conceptPage, conceptsDirectory } from './concepts';
-import { collectionsDirectory, eventsDirectory, peopleDirectory } from './directories';
-import { eraPage, erasDirectory } from './eras';
-import { homePage } from './home';
-import { eventPage } from './event';
 import { escapeHtml } from './escape';
-import { pathPage, pathsDirectory } from './paths';
-import { personPage } from './person';
-import { placePage, placesDirectory } from './places';
-import { searchPage, type SearchKind } from './search';
-import { studyPage } from './study';
-import { yearDirectoryPage, yearSnapshotPage } from './year';
-import { loadCollectionPeople, loadSiteLibrary, type SiteDataKey, type SiteLibrary } from './data';
+import type { SearchKind } from './search';
+import {
+  loadCollection,
+  loadCollectionPeople,
+  loadConcept,
+  loadEra,
+  loadEvent,
+  loadPath,
+  loadPerson,
+  loadPlace,
+  loadSiteLibrary,
+  type SiteDataKey,
+  type SiteLibrary,
+} from './data';
 import type { CollectionViewState } from './collection-views';
 import type { SiteSection } from '../react/SiteHeader';
 
@@ -103,14 +103,19 @@ function requiredData(path: string): SiteDataKey[] {
     return ['catalog', 'paths'];
   }
   if (path === '/people') return ['catalog', 'people', 'collections'];
-  if (path.startsWith('/people/')) return ['catalog', 'people', 'history', 'military', 'collections', 'places'];
-  if (path === '/events') return ['people', 'history', 'military', 'eras'];
+  if (path.startsWith('/people/')) return ['catalog'];
+  if (path === '/events') return ['timelinePeople', 'history', 'military', 'eras'];
   if (path === '/collections') return ['catalog', 'collections', 'eras'];
   if (path === '/eras') return ['eras'];
-  if (path.startsWith('/eras/')) return ['catalog', 'collections', 'eras'];
-  if (path.startsWith('/events/')) return ['catalog', 'people', 'history', 'military', 'collections', 'places'];
+  if (path.startsWith('/eras/')) return ['catalog', 'eras'];
+  if (path.startsWith('/events/')) return ['catalog'];
   if (path.startsWith('/collections/')) return ['catalog', 'places'];
   return ['catalog', 'people', 'history', 'military', 'collections'];
+}
+
+function prefetch<T>(promise: Promise<T>): Promise<T> {
+  promise.catch(() => {});
+  return promise;
 }
 
 export async function loadSitePage(
@@ -121,50 +126,113 @@ export async function loadSitePage(
   const path = pathname.replace(/\/+$/, '') || '/';
   const query = new URLSearchParams(search);
   const section = siteSectionFor(path);
-  const library = await loadSiteLibrary(requiredData(path));
-  let content: string;
+  // 详情页把实体 JSON、路由代码模块与站点目录并行发起，消除串行等待并按路由拆包。
+  const personPrefetch = /^\/people\/[^/]+$/.test(path) ? prefetch(loadPerson(routeEntityId(path))) : undefined;
+  const eventPrefetch = /^\/events\/[^/]+$/.test(path) ? prefetch(loadEvent(routeEntityId(path))) : undefined;
+  const eraPrefetch = /^\/eras\/[^/]+$/.test(path) ? prefetch(loadEra(routeEntityId(path))) : undefined;
+  if (/^\/collections\/[^/]+$/.test(path)) prefetch(loadCollection(routeEntityId(path)));
+  else if (/^\/places\/[^/]+$/.test(path)) prefetch(loadPlace(routeEntityId(path)));
+  else if (/^\/concepts\/[^/]+$/.test(path)) prefetch(loadConcept(routeEntityId(path)));
+  else if (/^\/paths\/[^/]+$/.test(path)) prefetch(loadPath(routeEntityId(path)));
+
+  let renderContent: (library: SiteLibrary) => Promise<string> | string;
   if (path === '/') {
-    const collectionId = library.catalog?.editorial?.collections[0];
-    const personId = library.collections.find((collection) => collection.id === collectionId)?.featuredMembers[0]?.id;
-    const { people } = personId ? await loadCollectionPeople([personId]) : { people: [] };
-    content = homePage(library, people);
-  } else if (/^\/people\/[^/]+$/.test(path)) content = await personPage(routeEntityId(path), library);
-  else if (/^\/events\/[^/]+$/.test(path)) content = await eventPage(routeEntityId(path), library);
-  else if (/^\/eras\/[^/]+$/.test(path))
-    content = await eraPage(routeEntityId(path), library, search, options.replaceUrl);
-  else if (/^\/collections\/[^/]+$/.test(path))
-    content = await collectionPage(routeEntityId(path), library, { ...options, search });
-  else if (/^\/places\/[^/]+$/.test(path)) content = await placePage(routeEntityId(path), library, search);
-  else if (/^\/concepts\/[^/]+$/.test(path)) content = await conceptPage(routeEntityId(path), library);
-  else if (/^\/paths\/[^/]+$/.test(path)) content = await pathPage(routeEntityId(path), library);
-  else if (path === '/search') {
-    const requested = query.get('type');
-    const type: SearchKind = ['person', 'event', 'collection', 'dynasty', 'place', 'concept', 'work', 'path'].includes(
-      requested ?? '',
-    )
-      ? (requested as SearchKind)
-      : 'all';
-    content = searchPage(
-      query.get('q') ?? '',
-      type,
-      library,
-      requested !== null && requested !== type,
-      Number(query.get('page') ?? 1),
-    );
-  } else if (path === '/year') content = yearDirectoryPage(library);
-  else if (/^\/year\/[^/]+$/.test(path)) content = yearSnapshotPage(routeEntityId(path), library, search);
-  else if (path === '/compare') content = comparePage(library, search);
-  else if (path === '/study') content = studyPage(library);
-  else if (path === '/places') content = placesDirectory(library, search);
-  else if (path === '/concepts') content = conceptsDirectory(library, search);
-  else if (path === '/paths') content = pathsDirectory(library, search);
-  else if (path === '/people') content = peopleDirectory(library, search);
-  else if (path === '/events') content = eventsDirectory(library, search);
-  else if (path === '/collections') content = collectionsDirectory(library, search);
-  else if (path === '/eras') content = erasDirectory(library, search);
-  else {
-    content = `<main class="lt-page lt-state-page" id="main-content" tabindex="-1"><h1 tabindex="-1">未找到该页面</h1><p>你要访问的地址「${escapeHtml(path)}」没有对应的内容，链接可能已失效。</p><div class="lt-actions"><a class="lt-button" href="/search" data-site-link>全站搜索</a><a class="lt-button lt-button-secondary" href="/timeline" data-site-link>进入年表</a><a class="lt-button lt-button-secondary" href="/people" data-site-link>浏览列传</a><a class="lt-button lt-button-secondary" href="/" data-site-link>返回首页</a></div></main>`;
+    const mod = import('./home');
+    renderContent = async (library) => {
+      const collectionId = library.catalog?.editorial?.collections[0];
+      const personId = library.collections.find((collection) => collection.id === collectionId)?.featuredMembers[0]?.id;
+      const [{ homePage }, { people }] = await Promise.all([
+        mod,
+        personId ? loadCollectionPeople([personId]) : Promise.resolve({ people: [] }),
+      ]);
+      return homePage(library, people);
+    };
+  } else if (personPrefetch) {
+    const mod = import('./person');
+    renderContent = async (library) => (await mod).personPage(routeEntityId(path), library, personPrefetch);
+  } else if (eventPrefetch) {
+    const mod = import('./event');
+    renderContent = async (library) => (await mod).eventPage(routeEntityId(path), library, eventPrefetch);
+  } else if (eraPrefetch) {
+    const mod = import('./eras');
+    renderContent = async (library) =>
+      (await mod).eraPage(routeEntityId(path), library, search, options.replaceUrl, eraPrefetch);
+  } else if (/^\/collections\/[^/]+$/.test(path)) {
+    const mod = import('./collection');
+    renderContent = async (library) => (await mod).collectionPage(routeEntityId(path), library, { ...options, search });
+  } else if (/^\/places\/[^/]+$/.test(path)) {
+    const mod = import('./places');
+    renderContent = async (library) => (await mod).placePage(routeEntityId(path), library, search);
+  } else if (/^\/concepts\/[^/]+$/.test(path)) {
+    const mod = import('./concepts');
+    renderContent = async (library) => (await mod).conceptPage(routeEntityId(path), library);
+  } else if (/^\/paths\/[^/]+$/.test(path)) {
+    const mod = import('./paths');
+    renderContent = async (library) => (await mod).pathPage(routeEntityId(path), library);
+  } else if (path === '/search') {
+    const mod = import('./search');
+    renderContent = async (library) => {
+      const requested = query.get('type');
+      const type: SearchKind = [
+        'person',
+        'event',
+        'collection',
+        'dynasty',
+        'place',
+        'concept',
+        'work',
+        'path',
+      ].includes(requested ?? '')
+        ? (requested as SearchKind)
+        : 'all';
+      return (await mod).searchPage(
+        query.get('q') ?? '',
+        type,
+        library,
+        requested !== null && requested !== type,
+        Number(query.get('page') ?? 1),
+      );
+    };
+  } else if (path === '/year') {
+    const mod = import('./year');
+    renderContent = async (library) => (await mod).yearDirectoryPage(library);
+  } else if (/^\/year\/[^/]+$/.test(path)) {
+    const mod = import('./year');
+    renderContent = async (library) => (await mod).yearSnapshotPage(routeEntityId(path), library, search);
+  } else if (path === '/compare') {
+    const mod = import('./compare');
+    renderContent = async (library) => (await mod).comparePage(library, search);
+  } else if (path === '/study') {
+    const mod = import('./study');
+    renderContent = async (library) => (await mod).studyPage(library);
+  } else if (path === '/places') {
+    const mod = import('./places');
+    renderContent = async (library) => (await mod).placesDirectory(library, search);
+  } else if (path === '/concepts') {
+    const mod = import('./concepts');
+    renderContent = async (library) => (await mod).conceptsDirectory(library, search);
+  } else if (path === '/paths') {
+    const mod = import('./paths');
+    renderContent = async (library) => (await mod).pathsDirectory(library, search);
+  } else if (path === '/people') {
+    const mod = import('./directories');
+    renderContent = async (library) => (await mod).peopleDirectory(library, search);
+  } else if (path === '/events') {
+    const mod = import('./events-directory');
+    renderContent = async (library) => (await mod).eventsDirectory(library, search);
+  } else if (path === '/collections') {
+    const mod = import('./collections-directory');
+    renderContent = async (library) => (await mod).collectionsDirectory(library, search);
+  } else if (path === '/eras') {
+    const mod = import('./eras');
+    renderContent = async (library) => (await mod).erasDirectory(library, search);
+  } else {
+    renderContent = () =>
+      `<main class="lt-page lt-state-page" id="main-content" tabindex="-1"><h1 tabindex="-1">未找到该页面</h1><p>你要访问的地址「${escapeHtml(path)}」没有对应的内容，链接可能已失效。</p><div class="lt-actions"><a class="lt-button" href="/search" data-site-link>全站搜索</a><a class="lt-button lt-button-secondary" href="/timeline" data-timeline-link>进入年表</a><a class="lt-button lt-button-secondary" href="/people" data-site-link>浏览列传</a><a class="lt-button lt-button-secondary" href="/" data-site-link>返回首页</a></div></main>`;
   }
+
+  const library = await loadSiteLibrary(requiredData(path));
+  let content = await renderContent(library);
   const requiredDataFailure =
     (path === '/events' && library.events.length === 0) ||
     (path === '/collections' && library.failures.includes('collections')) ||

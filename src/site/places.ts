@@ -19,13 +19,8 @@ import { escapeHtml } from './escape';
 import { renderPlaceMap } from './place-map';
 import { renderPlaceRoster } from './place-roster';
 
-export const PLACE_KIND_NAMES: Record<PlaceKind, string> = {
-  capital: '历代都城',
-  city: '文化重镇',
-  battlefield: '古战场',
-  pass: '关隘要津',
-  region: '地理区域',
-};
+import { PLACE_KIND_NAMES } from './labels';
+export { PLACE_KIND_NAMES } from './labels';
 
 function placeSearchScore(place: PlaceSummary, query: string): number {
   return searchScore(

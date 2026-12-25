@@ -11,6 +11,9 @@ const screenshotDir = join(process.cwd(), '.impeccable', 'review');
 const axePath = process.env.M6_AXE_PATH;
 
 async function ready(page: Page, selector = '#site-page[aria-busy="false"]'): Promise<void> {
+  if (!selector.includes('aria-busy') && !selector.includes('timeline') && !selector.startsWith('#card')) {
+    await page.waitForSelector('#site-page[aria-busy="false"]', { state: 'visible' });
+  }
   await page.waitForSelector(selector, { state: 'visible' });
 }
 

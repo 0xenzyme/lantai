@@ -21,4 +21,12 @@ if (deepLink?.startsWith('/') && !deepLink.startsWith('//') && !deepLink.include
 
 const mount = document.getElementById('app');
 if (!mount) throw new Error('缺少 React 挂载节点');
-createRoot(mount).render(<App />);
+const prerenderedEl = mount.querySelector<HTMLElement>('#site-page');
+const initialPrerender =
+  location.search === '' &&
+  prerenderedEl &&
+  prerenderedEl.innerHTML.trim().length > 0 &&
+  !prerenderedEl.querySelector('.lt-state-page')
+    ? { path: location.pathname.replace(/\/+$/, '') || '/', html: prerenderedEl.innerHTML }
+    : null;
+createRoot(mount).render(<App initialPrerender={initialPrerender} />);

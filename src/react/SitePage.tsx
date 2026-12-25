@@ -17,7 +17,18 @@ interface PageError {
   message: string;
 }
 
-export function SitePage({ route }: { route: BrowserLocation }) {
+export interface InitialPrerender {
+  path: string;
+  html: string;
+}
+
+export function SitePage({
+  route,
+  initialPrerender = null,
+}: {
+  route: BrowserLocation;
+  initialPrerender?: InitialPrerender | null;
+}) {
   const [result, setResult] = useState<SitePageResult | null>(null);
   const [error, setError] = useState<PageError | null>(null);
   const [reloadKey, setReloadKey] = useState(0);
@@ -26,6 +37,17 @@ export function SitePage({ route }: { route: BrowserLocation }) {
   const requestKey = `${path}${route.search}`;
   const currentResult = result?.key === requestKey ? result : null;
   const currentError = error?.key === requestKey ? error : null;
+  const prerenderEligibleRef = useRef(
+    Boolean(initialPrerender && route.search === '' && initialPrerender.path === path),
+  );
+  if (
+    prerenderEligibleRef.current &&
+    (reloadKey > 0 || route.search !== '' || initialPrerender?.path !== path || currentError !== null)
+  ) {
+    prerenderEligibleRef.current = false;
+  }
+  const prerenderHtml = prerenderEligibleRef.current && !currentResult ? initialPrerender!.html : null;
+  if (currentResult) prerenderEligibleRef.current = false;
 
   useEffect(() => {
     let active = true;
@@ -91,6 +113,7 @@ export function SitePage({ route }: { route: BrowserLocation }) {
               [
                 'catalog',
                 'people',
+                'timelinePeople',
                 'history',
                 'military',
                 'collections',
@@ -135,6 +158,11 @@ export function SitePage({ route }: { route: BrowserLocation }) {
     document.title = sitePageTitle(currentError ? '' : path, heading);
     const collectionTab = page.querySelector<HTMLElement>('[data-collection-tabs]');
     const controlFocus = page.contains(document.activeElement) ? document.activeElement : null;
+    const externalInteractiveFocus =
+      !controlFocus &&
+      document.activeElement instanceof HTMLElement &&
+      document.activeElement !== document.body &&
+      document.activeElement !== document.documentElement;
     const source: DetailSource | undefined = history.state?.lantaiRestore;
     const savedLink = source?.url === location.href ? (source.proseLink ?? source.directoryLink) : undefined;
     const selector = source?.proseLink ? 'a.lt-bio-link' : readingLinks;
@@ -143,7 +171,7 @@ export function SitePage({ route }: { route: BrowserLocation }) {
       link.focus({ preventScroll: true });
     } else if (collectionTab && requestedTabFocus) {
       collectionTab.querySelector<HTMLElement>('[aria-selected="true"]')?.focus({ preventScroll: true });
-    } else if (route.hash ? !focusFragment(route.hash) : !controlFocus) {
+    } else if (route.hash ? !focusFragment(route.hash) : !controlFocus && !externalInteractiveFocus) {
       page.querySelector<HTMLElement>('h1[tabindex="-1"]')?.focus({ preventScroll: true });
     }
 
@@ -181,7 +209,7 @@ export function SitePage({ route }: { route: BrowserLocation }) {
 
   const content = currentError
     ? `<main class="lt-page lt-state-page" id="main-content" tabindex="-1"><h1 tabindex="-1">暂时无法加载页面</h1><p>${escapeHtml(currentError.message)}</p><button class="lt-button" type="button" data-retry>重试</button><a class="lt-button lt-button-secondary" href="/" data-site-link>返回首页</a></main>`
-    : (currentResult?.content ?? LOADING_CONTENT);
+    : (currentResult?.content ?? prerenderHtml ?? LOADING_CONTENT);
 
   const markup = useMemo(() => ({ __html: content }), [content]);
   const activeSection = currentResult?.section ?? siteSectionFor(path);

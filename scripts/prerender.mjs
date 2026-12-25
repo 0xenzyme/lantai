@@ -129,6 +129,9 @@ function metadata(path, heading, description, indexable) {
     `<meta property="og:title" content="${title}" />`,
     `<meta property="og:description" content="${summary}" />`,
     `<meta property="og:url" content="${url}" />`,
+    ...(path === '/timeline'
+      ? ['<link rel="preload" as="image" href="/media/banners/banner-timeline-1440.webp" fetchpriority="high" />']
+      : []),
     ...(indexable ? [] : ['<meta name="robots" content="noindex" />']),
   ].join('\n    ');
 }

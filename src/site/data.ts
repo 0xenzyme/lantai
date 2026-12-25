@@ -16,6 +16,7 @@ import {
   loadReignTitles,
   loadRelationsGraph,
   loadSearchIndex,
+  loadTimelinePeopleIndex,
   loadWorkIndex,
 } from '../loader';
 import type {
@@ -58,6 +59,7 @@ export interface SiteLibrary {
 export type SiteDataKey =
   | 'catalog'
   | 'people'
+  | 'timelinePeople'
   | 'history'
   | 'military'
   | 'collections'
@@ -73,6 +75,7 @@ export const SITE_DATA_ALL: SiteDataKey[] = ['catalog', 'people', 'history', 'mi
 let siteLibrary: Promise<SiteLibrary> | undefined;
 let siteCatalog: Promise<Catalog> | undefined;
 let sitePeople: Promise<SearchRecord[]> | undefined;
+let siteTimelinePeople: Promise<SearchRecord[]> | undefined;
 const siteEras = new Map<string, Promise<EraSummary[]>>();
 const siteCollections = new Map<string, Promise<CollectionSummary[]>>();
 const siteLines = new Map<string, Promise<EventLineView>>();
@@ -92,6 +95,7 @@ function reset(): void {
   siteLibrary = undefined;
   siteCatalog = undefined;
   sitePeople = undefined;
+  siteTimelinePeople = undefined;
   siteEras.clear();
   siteCollections.clear();
   siteLines.clear();
@@ -116,6 +120,7 @@ export function retrySiteData(key?: SiteDataKey): void {
   siteLibrary = undefined;
   if (key === 'catalog') siteCatalog = undefined;
   if (key === 'people') sitePeople = undefined;
+  if (key === 'timelinePeople') siteTimelinePeople = undefined;
   if (key === 'eras') siteEras.clear();
   if (key === 'collections') siteCollections.clear();
   if (key === 'history' || key === 'military') siteLines.delete(key);
@@ -181,7 +186,29 @@ export function loadSiteLibrary(keys: SiteDataKey[] = SITE_DATA_ALL): Promise<Si
               sitePeople = undefined;
               throw error;
             }))
-          : [],
+          : keys.includes('timelinePeople')
+            ? (siteTimelinePeople ??= loadTimelinePeopleIndex('/data/timeline-people.json')
+                .then((rows) =>
+                  rows.map((record): SearchRecord => ({
+                    id: record.id,
+                    name: record.name,
+                    display: record.display ?? record.name,
+                    aliases: record.aliases,
+                    tags: record.tags,
+                    gender: record.gender,
+                    birth: record.birth,
+                    death: record.death,
+                    birthAccuracy: record.birthAccuracy,
+                    deathAccuracy: record.deathAccuracy,
+                    topicId: record.topicId,
+                    topicTitle: record.topicTitle,
+                  })),
+                )
+                .catch((error) => {
+                  siteTimelinePeople = undefined;
+                  throw error;
+                }))
+            : [],
         optional('history', () => cached(siteLines, 'history', () => loadLine('/data/history.json', 'history')), null),
         optional(
           'military',

@@ -5,7 +5,7 @@ import { wireEntityLinks, wireReturnLinks, wireSiteLinks } from '../site/context
 import { isTimelinePage, readBrowserLocation, type BrowserLocation } from './location';
 import { SITE_ROUTE_EVENT, TIMELINE_ROUTE_EVENT } from './navigation-events';
 import { QuickSearch } from './QuickSearch';
-import { SitePage } from './SitePage';
+import { SitePage, type InitialPrerender } from './SitePage';
 
 const TimelinePage = lazy(() => import('./TimelinePage').then((module) => ({ default: module.TimelinePage })));
 
@@ -18,7 +18,7 @@ function readRoute(): BrowserLocation {
   return readBrowserLocation();
 }
 
-export function App() {
+export function App({ initialPrerender = null }: { initialPrerender?: InitialPrerender | null } = {}) {
   const [route, setRoute] = useState<BrowserLocation>(readRoute);
   const timeline = isTimelinePage(route);
 
@@ -64,7 +64,7 @@ export function App() {
           <TimelinePage />
         </Suspense>
       ) : (
-        <SitePage route={route} />
+        <SitePage route={route} initialPrerender={initialPrerender} />
       )}
       <QuickSearch />
     </>

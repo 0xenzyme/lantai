@@ -39,7 +39,6 @@ import {
   type DynastyTerm,
   type Person,
   type PersonWork,
-  type WorkKind,
 } from '../types';
 import {
   availableCollectionViews,
@@ -60,16 +59,8 @@ import {
   type CollectionWorksResult,
 } from './collection-views';
 
-export const WORK_KIND_NAMES: Record<WorkKind, string> = {
-  poetry: '诗歌',
-  prose: '文章',
-  calligraphy: '书法',
-  painting: '绘画',
-  music: '音乐',
-  drama: '戏曲',
-  book: '著述',
-  other: '其他',
-};
+import { WORK_KIND_NAMES } from './labels';
+export { WORK_KIND_NAMES } from './labels';
 
 function personName(collection: CollectionDetail, id: string): Person | undefined {
   return (

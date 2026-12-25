@@ -797,9 +797,26 @@ export function compilePeopleSearch(
       personalActivity && year !== undefined && yearAccuracy !== 'unknown' ? [{ id, label, year, yearAccuracy }] : [],
     );
     if (points?.length) row.activityPoints = points;
-    if (registry.bio) row.bio = registry.bio;
-    if (registry.bioLinks?.length) row.bioLinks = registry.bioLinks;
-    if (registry.proseLinks?.bio) row.proseLinks = { bio: registry.proseLinks.bio };
+    if (registry.bio) {
+      // 目录与检索只展示/高亮首段摘录，裁去后续段落可把 people.json 压小约 70%。
+      const firstParagraph = registry.bio.split('\n', 1)[0];
+      row.bio = firstParagraph;
+      const bioLinks = registry.bioLinks?.filter((link) => firstParagraph.includes(link.text));
+      if (bioLinks?.length) row.bioLinks = bioLinks;
+      const proseBioLinks = registry.proseLinks?.bio?.filter((link) => {
+        const target = 'occurrence' in link ? (link.occurrence ?? 0) : 0;
+        let seen = 0;
+        let from = 0;
+        while (seen <= target) {
+          const idx = firstParagraph.indexOf(link.text, from);
+          if (idx === -1) return false;
+          seen += 1;
+          from = idx + link.text.length;
+        }
+        return true;
+      });
+      if (proseBioLinks?.length) row.proseLinks = { bio: proseBioLinks };
+    }
   }
   return rows;
 }
@@ -925,6 +942,51 @@ function personCard(registry: RegistryPerson): Person {
   return { ...personBase(registry), lane: '' };
 }
 
+/** 列表/摘要嵌套用的人物瘦卡：去掉 bio、bioLinks、生卒考订注记与冗余标签，保留展示与筛选字段。 */
+function personSummaryCard(registry: RegistryPerson): Person {
+  return {
+    id: registry.id,
+    name: registry.name,
+    display: registry.display,
+    lane: '',
+    ...(registry.birth !== undefined ? { birth: registry.birth } : {}),
+    birthAccuracy: registry.birthAccuracy,
+    ...(registry.death !== undefined ? { death: registry.death } : {}),
+    deathAccuracy: registry.deathAccuracy,
+    ...(registry.title ? { title: registry.title } : {}),
+    ...(registry.categories?.length ? { categories: registry.categories } : {}),
+    ...(registry.primary ? { primary: registry.primary } : {}),
+    ...(registry.polity?.length ? { polity: registry.polity } : {}),
+    ...(registry.gender ? { gender: registry.gender } : {}),
+  };
+}
+
+/** 事件/断代人物行卡：在瘦卡基础上保留生卒精度注记（供 lifeAccuracy 展示），不含长传记正文。 */
+function personRowCard(registry: RegistryPerson): Person {
+  return {
+    ...personSummaryCard(registry),
+    ...(registry.birthNote ? { birthNote: registry.birthNote } : {}),
+    ...(registry.deathNote ? { deathNote: registry.deathNote } : {}),
+  };
+}
+
+function collectionRefMap(
+  data: PipelineData,
+): Map<string, Pick<CollectionSummary, 'id' | 'name' | 'summary' | 'proseLinks'>> {
+  const summaries = compileCollectionSummaries(data);
+  return new Map(
+    summaries.map((item) => [
+      item.id,
+      {
+        id: item.id,
+        name: item.name,
+        summary: item.summary,
+        ...(item.proseLinks ? { proseLinks: item.proseLinks } : {}),
+      },
+    ]),
+  );
+}
+
 function collectionIds(data: PipelineData, predicate: (collection: RegistryCollection) => boolean): string[] {
   return [...data.collections.values()]
     .filter(predicate)
@@ -940,6 +1002,9 @@ export function compilePersonDetails(data: PipelineData, events: EventRecord[]):
   const mergedRelations = mergeTopicRelations(data.topics, data.crossTopicKin).relations;
   const mentions = catalogueMentionIndex(data);
   const pages = pageMentionIndex(data);
+  const eventsById = new Map(events.map((event) => [event.id, event]));
+  const collectionsById = collectionRefMap(data);
+  const placeNameById = new Map((data.places ?? []).map((place) => [place.id, place.name]));
   const participants = new Map(
     events.map((event) => [
       event.id,
@@ -1024,16 +1089,52 @@ export function compilePersonDetails(data: PipelineData, events: EventRecord[]):
       }
       if (familyLinks.length) detail.familyLinks = familyLinks;
       const peers = new Set(detail.relations.map((edge) => (edge.source === detail.id ? edge.target : edge.source)));
+      const relationPeople = [...peers]
+        .sort((left, right) => left.localeCompare(right))
+        .flatMap((id) => {
+          const peer = data.people.get(id);
+          return peer
+            ? [
+                {
+                  id: peer.id,
+                  name: peer.name,
+                  display: peer.display,
+                  ...(peer.aliases?.length ? { aliases: peer.aliases } : {}),
+                },
+              ]
+            : [];
+        });
+      if (relationPeople.length) detail.relationPeople = relationPeople;
+      const referencedEventIds = [
+        ...new Set([
+          ...detail.events.map((e) => e.id),
+          ...(detail.experiences ?? []).flatMap((e) => (e.event ? [e.event] : [])),
+        ]),
+      ];
+      const eventRecords = referencedEventIds.flatMap((id) => {
+        const record = eventsById.get(id);
+        return record ? [record] : [];
+      });
+      if (eventRecords.length) detail.eventRecords = eventRecords;
+      const collectionRecords = detail.collections.flatMap((id) => {
+        const ref = collectionsById.get(id);
+        return ref ? [ref] : [];
+      });
+      if (collectionRecords.length) detail.collectionRecords = collectionRecords;
+      const placeIds = [
+        ...new Set([...(detail.birthPlaceId ? [detail.birthPlaceId] : []), ...(detail.activePlaces ?? [])]),
+      ];
+      const placeNames: Record<string, string> = {};
+      for (const placeId of placeIds) {
+        const name = placeNameById.get(placeId);
+        if (name) placeNames[placeId] = name;
+      }
+      if (Object.keys(placeNames).length) detail.placeNames = placeNames;
       const source = {
         kind: 'person' as const,
         id: detail.id,
         year: detail.death ?? detail.birth,
-        eventIds: [
-          ...new Set([
-            ...detail.events.map((e) => e.id),
-            ...(detail.experiences ?? []).flatMap((e) => (e.event ? [e.event] : [])),
-          ]),
-        ],
+        eventIds: referencedEventIds,
         placeIds: [...(detail.activePlaces ?? []), ...(detail.birthPlaceId ? [detail.birthPlaceId] : [])],
       };
       const annotateNote = <T extends { note?: string; year?: number }>(item: T, ids: ReadonlySet<string>): T => {
@@ -1063,27 +1164,70 @@ export function compilePersonDetails(data: PipelineData, events: EventRecord[]):
 }
 
 export function compileEventDetails(data: PipelineData, events: EventRecord[]): EventDetail[] {
-  return events.map((event) => ({
-    ...event,
-    contractVersion: CONTRACT_VERSION,
-    children: events
+  const eventsById = new Map(events.map((event) => [event.id, event]));
+  const collectionsById = collectionRefMap(data);
+  const placeNameById = new Map((data.places ?? []).map((place) => [place.id, place.name]));
+  const dynastyNameById = new Map(data.dynasties.map((dynasty) => [dynasty.id, dynasty.name]));
+  return events.map((event) => {
+    const children = events
       .filter((candidate) => candidate.parent === event.id)
       .sort(
         (left, right) =>
           left.year - right.year || right.importance - left.importance || left.id.localeCompare(right.id),
       )
-      .map((candidate) => candidate.id),
-    components: events
-      .flatMap((candidate) =>
-        (candidate.partOf ?? []).filter((part) => part.id === event.id).map((part) => ({ ...part, event: candidate })),
-      )
-      .sort((left, right) => left.event.year - right.event.year || left.event.id.localeCompare(right.event.id)),
-    personRecords: [...new Set([...(event.people ?? []), ...(event.commanders ?? []).map((commander) => commander.id)])]
-      .map((id) => data.people.get(id))
-      .filter((person): person is RegistryPerson => person !== undefined)
-      .map(personCard),
-    collections: collectionIds(data, (collection) => (collection.events ?? []).includes(event.id)),
-  }));
+      .map((candidate) => candidate.id);
+    const collections = collectionIds(data, (collection) => (collection.events ?? []).includes(event.id));
+    const relatedIds = [
+      ...new Set([
+        ...(event.parent ? [event.parent] : []),
+        ...children,
+        ...(event.partOf ?? []).map((part) => part.id),
+        ...(event.causes ?? []),
+        ...(event.consequences ?? []),
+      ]),
+    ];
+    const relatedEvents = relatedIds.flatMap((id) => {
+      const record = eventsById.get(id);
+      return record ? [record] : [];
+    });
+    const collectionRecords = collections.flatMap((id) => {
+      const ref = collectionsById.get(id);
+      return ref ? [ref] : [];
+    });
+    const placeNames: Record<string, string> = {};
+    for (const placeId of event.placeIds ?? []) {
+      const name = placeNameById.get(placeId);
+      if (name) placeNames[placeId] = name;
+    }
+    const dynastyNames: Record<string, string> = {};
+    for (const dynastyId of event.dynasties ?? []) {
+      const name = dynastyNameById.get(dynastyId);
+      if (name) dynastyNames[dynastyId] = name;
+    }
+    return {
+      ...event,
+      contractVersion: CONTRACT_VERSION,
+      children,
+      components: events
+        .flatMap((candidate) =>
+          (candidate.partOf ?? [])
+            .filter((part) => part.id === event.id)
+            .map((part) => ({ ...part, event: candidate })),
+        )
+        .sort((left, right) => left.event.year - right.event.year || left.event.id.localeCompare(right.event.id)),
+      personRecords: [
+        ...new Set([...(event.people ?? []), ...(event.commanders ?? []).map((commander) => commander.id)]),
+      ]
+        .map((id) => data.people.get(id))
+        .filter((person): person is RegistryPerson => person !== undefined)
+        .map(personRowCard),
+      collections,
+      ...(relatedEvents.length ? { relatedEvents } : {}),
+      ...(collectionRecords.length ? { collectionRecords } : {}),
+      ...(Object.keys(placeNames).length ? { placeNames } : {}),
+      ...(Object.keys(dynastyNames).length ? { dynastyNames } : {}),
+    };
+  });
 }
 
 export function compileCollectionSummaries(data: PipelineData): CollectionSummary[] {
@@ -1121,7 +1265,7 @@ export function compileCollectionSummaries(data: PipelineData): CollectionSummar
       featuredMembers: collection.members
         .filter((member) => member.featured)
         .sort((left, right) => left.order - right.order)
-        .map((member) => personCard(data.people.get(member.id)!)),
+        .map((member) => personSummaryCard(data.people.get(member.id)!)),
     };
   });
 }
@@ -1408,7 +1552,7 @@ function buildPlaceDetails(data: PipelineData, events: EventRecord[]): PlaceDeta
 
     const people: PlacePersonRef[] = [...peopleMap.values()]
       .map((entry) => ({
-        person: personCard(entry.registry),
+        person: personSummaryCard(entry.registry),
         eraIds: placePersonEraIds(entry.registry, entry.localEventYears, data.dynasties),
         ...(entry.registry.aliases?.length ? { aliases: entry.registry.aliases } : {}),
         roles: PLACE_ROLE_ORDER.filter((role) => entry.roles.has(role)),

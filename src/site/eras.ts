@@ -254,9 +254,10 @@ export async function eraPage(
   library: SiteLibrary,
   search: string,
   replaceUrl?: (url: string) => void,
+  prefetched?: Promise<EraDetail>,
 ): Promise<string> {
   try {
-    return renderEraDetail(await loadEra(id), library, search, replaceUrl);
+    return renderEraDetail(await (prefetched ?? loadEra(id)), library, search, replaceUrl);
   } catch (error) {
     const notFound = error instanceof Error && error.message.includes('404');
     return `<main class="lt-page lt-state-page" id="main-content" tabindex="-1"><h1 tabindex="-1">${notFound ? '未找到该朝代' : '暂时无法加载该朝代'}</h1><p>${notFound ? `「${escapeHtml(id)}」的链接可能已失效。` : '数据请求未完成，请重试。'}</p><div class="lt-actions">${notFound ? '' : '<button class="lt-button" type="button" data-retry>重试</button>'}<a class="lt-button lt-button-secondary" href="/eras" data-site-link>返回断代</a></div></main>`;

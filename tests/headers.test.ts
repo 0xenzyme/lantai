@@ -86,6 +86,7 @@ test('CSP 只放行同源资源与统计源，脚本不允许内联，样式允�
 
 test('缓存策略区分带 hash 资源、固定文件名数据与 HTML 入口', () => {
   assert.equal(ruleFor(rules, '/assets/*').headers.get('cache-control'), 'public, max-age=31536000, immutable');
+  assert.equal(ruleFor(rules, '/media/*').headers.get('cache-control'), 'public, max-age=2592000');
   assert.equal(ruleFor(rules, '/data/*').headers.get('cache-control'), 'public, max-age=0, must-revalidate');
   for (const pattern of ['/', '/index.html']) {
     const rule = ruleFor(rules, pattern);

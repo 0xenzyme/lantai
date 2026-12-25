@@ -183,14 +183,22 @@ test('M3 Chrome 核心路径、四档视口、键盘、异常与旧年表回归'
   assert.equal(await page.locator('[data-retry]').count(), 1);
   await page.unroute('**/data/people/li-bai.json');
 
+  // 人物详情已自包含关联事件与关系人名，即使 history.json 不可用也不依赖它、不弹降级横幅。
   await page.route('**/data/history.json', (route) => route.fulfill({ status: 500, body: 'failed' }));
   await page.goto(`${origin}/people/li-bai`);
   await ready(page, '.lt-person-page');
   assert.match(await page.locator('.lt-person-page').innerText(), /绵州昌隆人/, '人物页正文已渲染');
-  assert.match(await page.locator('.lt-notice').innerText(), /部分关联数据暂时无法加载/);
+  assert.equal(await page.locator('.lt-notice').count(), 0);
   await page.unroute('**/data/history.json');
+
+  // 列传目录依赖可选的 collections.json：局部失败时显示降级横幅，重试后恢复。
+  await page.route('**/data/collections.json', (route) => route.fulfill({ status: 500, body: 'failed' }));
+  await page.goto(`${origin}/people`);
+  await ready(page, '.lt-directory-page');
+  assert.match(await page.locator('.lt-notice').innerText(), /部分关联数据暂时无法加载/);
+  await page.unroute('**/data/collections.json');
   await page.locator('.lt-notice [data-retry]').click();
-  await ready(page, '.lt-person-page');
+  await ready(page, '.lt-directory-page');
   assert.equal(await page.locator('.lt-notice').count(), 0);
 
   await page.route('**/data/history.json', (route) => route.fulfill({ status: 500, body: 'failed' }));

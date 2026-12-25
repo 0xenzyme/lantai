@@ -53,12 +53,12 @@ function section(id: string, title: string, body: string): string {
   return `<section class="lt-section lt-person-panel" aria-labelledby="${id}"><h2 id="${id}">${escapeHtml(title)}</h2>${body}</section>`;
 }
 
-function placeName(library: SiteLibrary, id: string): string {
-  return library.places?.find((item) => item.id === id)?.name ?? id;
+function placeName(person: PersonDetail, library: SiteLibrary, id: string): string {
+  return person.placeNames?.[id] ?? library.places?.find((item) => item.id === id)?.name ?? id;
 }
 
-function placeLink(id: string, library: SiteLibrary): string {
-  return `<a class="lt-person-place-link" href="/places/${encodeURIComponent(id)}" data-site-link>${escapeHtml(placeName(library, id))}</a>`;
+function placeLink(id: string, person: PersonDetail, library: SiteLibrary): string {
+  return `<a class="lt-person-place-link" href="/places/${encodeURIComponent(id)}" data-site-link>${escapeHtml(placeName(person, library, id))}</a>`;
 }
 
 /** 小档只收标签里没有的信息：朝代与领域已经是信息行里的标签链接，不再重复一遍。 */
@@ -66,20 +66,22 @@ function identityFacts(person: PersonDetail, library: SiteLibrary): string[] {
   const facts: string[] = [];
   if (person.display !== person.name) facts.push(`姓名 ${escapeHtml(person.name)}`);
   const birthPlaceId = person.birthPlaceId?.trim();
-  if (birthPlaceId) facts.push(`籍贯出身 ${placeLink(birthPlaceId, library)}`);
+  if (birthPlaceId) facts.push(`籍贯出身 ${placeLink(birthPlaceId, person, library)}`);
   const activePlaces = [...new Set((person.activePlaces ?? []).map((id) => id.trim()).filter(Boolean))];
   if (activePlaces.length) {
-    facts.push(`主要活动地 ${activePlaces.map((id) => placeLink(id, library)).join('、')}`);
+    facts.push(`主要活动地 ${activePlaces.map((id) => placeLink(id, person, library)).join('、')}`);
   }
   return facts;
 }
 
 /** 关系列表一人一行：左栏姓名与关系，右栏年份与注记。 */
 function relationList(person: PersonDetail, library: SiteLibrary): string {
+  const embeddedPeers = new Map((person.relationPeople ?? []).map((peer) => [peer.id, peer]));
   return person.relations
     .map((relation) => {
       const otherId = relation.source === person.id ? relation.target : relation.source;
-      const other = library.people.find((item) => item.id === otherId && item.kind !== 'event');
+      const other =
+        embeddedPeers.get(otherId) ?? library.people.find((item) => item.id === otherId && item.kind !== 'event');
       const otherName = other?.display || other?.name || otherId;
       const direction = relation.directed
         ? relation.source === person.id
@@ -199,9 +201,14 @@ export function renderPersonDetail(person: PersonDetail, library: SiteLibrary): 
   const undatedExperiences = experiences.filter((item) => item.year === undefined || item.yearAccuracy === 'unknown');
   const eventName = (item: PersonExperience) =>
     item.event ? eventRecordsById.get(item.event)?.display || eventRecordsById.get(item.event)?.name : undefined;
-  const eventRecordsById = new Map(eventRecords(library).map((event) => [event.id, event]));
+  const eventRecordsById = new Map<string, EventRecord>(
+    [...eventRecords(library), ...(person.eventRecords ?? [])].map((event) => [event.id, event]),
+  );
   const events = personEvents(person, eventRecordsById);
-  const collectionIndex = new Map(library.collections.map((item) => [item.id, item]));
+  const collectionIndex = new Map<
+    string,
+    { id: string; name: string; summary: string; proseLinks?: PersonDetail['proseLinks'] }
+  >([...library.collections, ...(person.collectionRecords ?? [])].map((item) => [item.id, item]));
   const familyLinks = new Map(person.familyLinks?.map((link) => [link.collectionId, link]));
   const familyItems = [...familyLinks.values()]
     .sort((a, b) => Number(a.kind === 'related') - Number(b.kind === 'related'))
@@ -342,9 +349,13 @@ export function renderPersonDetail(person: PersonDetail, library: SiteLibrary): 
   })}${navigation}<div class="lt-detail-grid lt-person-layout${biography ? '' : ' lt-person-layout-flat'}">${biography}${relationPanel}${experiencePanel}${workPanel}${eventPanel}${aside ? `<aside class="lt-detail-aside lt-person-aside" aria-label="人物关联">${aside}</aside>` : ''}</div></main>`;
 }
 
-export async function personPage(id: string, library: SiteLibrary): Promise<string> {
+export async function personPage(
+  id: string,
+  library: SiteLibrary,
+  prefetched?: Promise<PersonDetail>,
+): Promise<string> {
   try {
-    const person = await loadPerson(id);
+    const person = await (prefetched ?? loadPerson(id));
     return renderPersonDetail(person, library);
   } catch (error) {
     const notFound = error instanceof Error && error.message.includes('404');

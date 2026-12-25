@@ -14,12 +14,10 @@ import {
   loadTimelinePeopleIndex,
   loadWorkIndex,
 } from '../loader';
-import { WORK_KIND_NAMES } from '../site/collection';
-import { CONCEPT_CATEGORY_NAMES } from '../site/concepts';
+import { CONCEPT_CATEGORY_NAMES, PLACE_KIND_NAMES, WORK_KIND_NAMES } from '../site/labels';
 import { openEntity, openSiteUrl } from '../site/context';
 import { searchScore } from '../site/discovery-state';
 import { formatLifeRange, formatYear } from '../site/format';
-import { PLACE_KIND_NAMES } from '../site/places';
 import { parseTimeQuery } from '../site/synchronicity';
 import type {
   CollectionSummary,

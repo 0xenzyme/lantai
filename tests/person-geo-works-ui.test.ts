@@ -252,7 +252,7 @@ test('关系列表一人一行：不留头像位，方向仍写作「与 / ← /
   assert.match(other, /<p class="lt-section-note">注记出处专题：秦<\/p>/);
 });
 
-test('page-loader 为 /people/:id 按需加载 places.json，而 /people 目录页不加载 places.json', async () => {
+test('page-loader 为 /people/:id 自包含渲染地名且不拉取全站重型索引', async () => {
   const previousFetch = globalThis.fetch;
   const requests: string[] = [];
   retrySiteData();
@@ -277,7 +277,15 @@ test('page-loader 为 /people/:id 按需加载 places.json，而 /people 目录�
     retrySiteData();
     requests.length = 0;
     const personResult = await loadSitePage('/people/li-long-ji', '');
-    assert.equal(requests.includes('/data/places.json'), true, '/people/:id 详情页应加载 places.json');
+    for (const forbidden of [
+      '/data/people.json',
+      '/data/history.json',
+      '/data/military.json',
+      '/data/collections.json',
+      '/data/places.json',
+    ]) {
+      assert.equal(requests.includes(forbidden), false, `/people/:id 详情页不应请求 ${forbidden}`);
+    }
     assert.match(
       personResult.content,
       /籍贯出身 <a class="lt-person-place-link" href="\/places\/luoyang" data-site-link>洛阳<\/a>/,

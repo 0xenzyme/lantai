@@ -29,13 +29,8 @@ import { referenceDirectoryEntry } from './reference-directory';
 import { escapeHtml } from './escape';
 import { formatYear } from './format';
 
-export const CONCEPT_CATEGORY_NAMES: Record<ConceptCategory, string> = {
-  politics: '政治制度',
-  economy: '经济赋役',
-  selection: '选官科举',
-  military: '军事制度',
-  thought: '思想学术',
-};
+import { CONCEPT_CATEGORY_NAMES } from './labels';
+export { CONCEPT_CATEGORY_NAMES } from './labels';
 
 function dynastyOptions(library: SiteLibrary, concepts: ConceptSummary[]): Array<{ id: string; name: string }> {
   const ordered: Array<{ id: string; name: string }> = [];

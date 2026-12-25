@@ -22,7 +22,6 @@ import {
   compilePathDetails,
   compilePeopleSearch,
   compilePlaceDetails,
-  toPrettyJson,
 } from './compile';
 import { checkLegacyEventManifest } from './event-migration';
 import { EventMarkdownError } from './event-md';
@@ -63,9 +62,9 @@ function reportAndExit(errors: string[], warnings: string[]): void {
   }
 }
 
-/** 顶层运行时 JSON 由浏览器直接加载，压缩空白以控制首包与按需包体积；个体详情仍保留缩进便于审阅。 */
-function toOutputJson(name: string, value: unknown): string {
-  return name.includes('/') ? toPrettyJson(value) : `${JSON.stringify(value)}\n`;
+/** 运行时 JSON 由浏览器直接加载，统一压缩空白以控制下载与解析体积。 */
+function toOutputJson(_name: string, value: unknown): string {
+  return `${JSON.stringify(value)}\n`;
 }
 
 function main(): void {

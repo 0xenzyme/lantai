@@ -69,6 +69,7 @@ export function extractLocalGraph(
   const nodesMap = new Map<string, LocalGraphNode>();
   nodesMap.set(centerId, { id: centerId, name: person.name, display: person.display, isCenter: true, types: [] });
 
+  const embeddedPeers = new Map((person.relationPeople ?? []).map((peer) => [peer.id, peer]));
   const edges: LocalGraphEdge[] = [];
   const keys = new Set<string>();
   for (const relation of person.relations ?? []) {
@@ -77,7 +78,8 @@ export function extractLocalGraph(
     if (known) {
       if (!known.types.includes(relation.type)) known.types.push(relation.type);
     } else {
-      const other = library.people.find((item) => item.id === otherId && item.kind !== 'event');
+      const other =
+        embeddedPeers.get(otherId) ?? library.people.find((item) => item.id === otherId && item.kind !== 'event');
       nodesMap.set(otherId, {
         id: otherId,
         name: other?.name || otherId,

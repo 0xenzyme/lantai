@@ -28,7 +28,11 @@ function timelineUrl(event: EventRecord): string {
   return `/timeline?line=${line}&event=${encodeURIComponent(event.id)}&from=${event.year - padding}&to=${(event.endYear ?? event.year) + padding}`;
 }
 
-function dynastyName(library: SiteLibrary, id: string): string | null {
+function dynastyName(event: EventDetail, library: SiteLibrary, id: string): string | null {
+  const embedded = event.dynastyNames?.[id];
+  if (embedded) return embedded;
+  const fromCatalog = library.catalog?.dynasties?.find((item) => item.id === id);
+  if (fromCatalog) return fromCatalog.name;
   for (const line of library.events) {
     const dynasty = line.dynasties.find((item) => item.id === id);
     if (dynasty) return dynasty.name;
@@ -108,8 +112,9 @@ function peopleSection(event: EventDetail, library: SiteLibrary): string {
 }
 
 function collectionsSection(event: EventDetail, library: SiteLibrary): string {
+  const embedded = new Map((event.collectionRecords ?? []).map((item) => [item.id, item]));
   const collections = event.collections.flatMap((id) => {
-    const collection = library.collections.find((item) => item.id === id);
+    const collection = embedded.get(id) ?? library.collections.find((item) => item.id === id);
     return collection ? [collection] : [];
   });
   if (collections.length === 0) return '';
@@ -122,7 +127,9 @@ function collectionsSection(event: EventDetail, library: SiteLibrary): string {
 }
 
 export function renderEventDetail(event: EventDetail, library: SiteLibrary): string {
-  const records = new Map(library.events.flatMap((line) => line.events).map((item) => [item.id, item]));
+  const records = new Map<string, EventRecord>(
+    [...library.events.flatMap((line) => line.events), ...(event.relatedEvents ?? [])].map((item) => [item.id, item]),
+  );
   const parent = event.parent ? records.get(event.parent) : undefined;
   const children = event.children.flatMap((id) => {
     const child = records.get(id);
@@ -131,7 +138,7 @@ export function renderEventDetail(event: EventDetail, library: SiteLibrary): str
   children.sort(compareEvents);
   const components = event.components.slice().sort((a, b) => compareEvents(a.event, b.event));
   const dynasties = (event.dynasties ?? []).flatMap((id) => {
-    const name = dynastyName(library, id);
+    const name = dynastyName(event, library, id);
     return name ? [{ id, name }] : [];
   });
   const timeline = timelineUrl(event);
@@ -148,7 +155,7 @@ export function renderEventDetail(event: EventDetail, library: SiteLibrary): str
       : '';
   const placeLinks = (event.placeIds ?? [])
     .map((id) => {
-      const placeName = library.places?.find((item) => item.id === id)?.name ?? id;
+      const placeName = event.placeNames?.[id] ?? library.places?.find((item) => item.id === id)?.name ?? id;
       return `<a class="lt-event-place-link" href="/places/${encodeURIComponent(id)}" data-site-link>${escapeHtml(placeName)}</a>`;
     })
     .join('、');
@@ -275,9 +282,9 @@ export function renderEventDetail(event: EventDetail, library: SiteLibrary): str
   </main>`;
 }
 
-export async function eventPage(id: string, library: SiteLibrary): Promise<string> {
+export async function eventPage(id: string, library: SiteLibrary, prefetched?: Promise<EventDetail>): Promise<string> {
   try {
-    return renderEventDetail(await loadEvent(id), library);
+    return renderEventDetail(await (prefetched ?? loadEvent(id)), library);
   } catch (error) {
     return pageError('event', id, error instanceof Error && error.message.includes('404'));
   }
