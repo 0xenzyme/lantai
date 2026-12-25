@@ -38,10 +38,48 @@
       "topicIds": [
         "qing"
       ]
+    },
+    {
+      "source": "wang-shimin",
+      "target": "wang-hui-1717",
+      "type": "mentor",
+      "directed": true,
+      "notes": [
+        "王时敏馆王翚于西田，尽出名迹并携游江南北指授垂二十年。（《清史稿》卷504）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "wang-jian-taicang",
+      "target": "wang-hui-1717",
+      "type": "mentor",
+      "directed": true,
+      "notes": [
+        "王鉴游虞山惊异王翚画艺，载归太仓引谒王时敏成其画业。（《清史稿》卷504）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "wang-hui-1717",
+      "target": "wang-yuanqi",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "同为清初画坛名家，原祁尝评王翚画「太熟」而自居不生不熟。（《清史稿》卷504）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
     }
   ],
   "events": [],
-  "collections": [],
+  "collections": [
+    "taicang-wangshi"
+  ],
   "aliases": [
     "王石谷"
   ],
@@ -67,10 +105,29 @@
       "kind": "classic"
     }
   ],
+  "familyLinks": [
+    {
+      "collectionId": "taicang-wangshi",
+      "kind": "related",
+      "role": "师承：常熟布衣画家，由王鉴引荐、受王时敏指授二十年，共列「四王」"
+    }
+  ],
   "bioLinks": [
+    {
+      "text": "王鉴",
+      "personId": "wang-jian-taicang"
+    },
+    {
+      "text": "王时敏",
+      "personId": "wang-shimin"
+    },
     {
       "text": "恽寿平",
       "personId": "yun-shouping"
+    },
+    {
+      "text": "王原祁",
+      "personId": "wang-yuanqi"
     }
   ]
 }

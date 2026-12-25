@@ -11,7 +11,7 @@
   ],
   "summary": "隋文帝离宫仁寿宫，仁寿四年宫变，文帝崩于此。",
   "eventCount": 2,
-  "personCount": 8,
+  "personCount": 10,
   "dynasties": [
     "sui"
   ],
@@ -331,6 +331,64 @@
     },
     {
       "person": {
+        "id": "liu-shu-sui",
+        "name": "柳述",
+        "display": "柳述",
+        "birthAccuracy": "unknown",
+        "deathAccuracy": "unknown",
+        "deathNote": "《隋书》卷47《柳述传》仅载大业初徙龙川，「在龙川数年，复徙宁越，遇瘴疠而死，时年三十九」，原典未系确年。",
+        "title": "尚兰陵公主、兵部尚书，仁寿宫变被贬死",
+        "bio": "柳述，字业隆，河东解人，纳言柳机之子。因尚隋文帝女兰陵公主而特蒙恩宠，袭建安郡公，入掌吏、兵二部机密，性怙宠骄豪，屡在文帝前折辱杨素，为杨素所衔。仁寿四年文帝临终斥太子杨广无礼，召柳述、元岩拟敕书召还废太子杨勇，杨素先知而与杨广矫诏下述于狱。炀帝即位后将其除名流徙龙川，强令公主离绝不从致公主愤卒，数年后柳述复徙宁越染瘴死，年三十九。",
+        "bioLinks": [
+          {
+            "text": "隋文帝",
+            "personId": "yang-jian"
+          },
+          {
+            "text": "杨素",
+            "personId": "yang-su"
+          },
+          {
+            "text": "杨广",
+            "personId": "yang-guang"
+          },
+          {
+            "text": "杨勇",
+            "personId": "yang-yong"
+          }
+        ],
+        "tags": [
+          "仁寿宫之变",
+          "兰陵公主",
+          "兵部尚书"
+        ],
+        "categories": [
+          "minister"
+        ],
+        "polity": [
+          "sui"
+        ],
+        "gender": "male",
+        "activePlaces": [
+          "changan",
+          "guangzhou"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "sui"
+      ],
+      "aliases": [
+        "业隆"
+      ],
+      "roles": [
+        "experience"
+      ],
+      "sampleNote": "仁寿宫之变奉文帝诏召废太子杨勇，为杨素矫诏下狱",
+      "sampleYear": 604
+    },
+    {
+      "person": {
         "id": "yang-guang",
         "name": "杨广",
         "display": "隋炀帝杨广",
@@ -528,6 +586,65 @@
       "roles": [
         "active"
       ]
+    },
+    {
+      "person": {
+        "id": "zhang-heng-sui",
+        "name": "张衡",
+        "display": "张衡",
+        "birthAccuracy": "unknown",
+        "death": 612,
+        "deathAccuracy": "exact",
+        "title": "炀帝蕃邸首席谋主、御史大夫，终被赐尽",
+        "bio": "张衡（？—612），字建平，河内人。少受《三礼》于沈重，早年敢直谏周武帝居丧出猎。入隋后长期担任晋王杨广并州、扬州幕府司马与心腹，炀帝夺宗及仁寿宫文帝崩变，张衡皆核心与闻。炀帝嗣位迁御史大夫，至开道九十里临幸其宅宴饮三日；旋因谏省劳役渐遭疑忌，外贬榆林、督役江都，复因杨玄感、王世充举发其惋惜薛道衡及减顿具之过而除名，大业八年赐死于家。",
+        "bioLinks": [
+          {
+            "text": "杨广",
+            "personId": "yang-guang"
+          },
+          {
+            "text": "杨玄感",
+            "personId": "yang-xuan-gan"
+          },
+          {
+            "text": "王世充",
+            "personId": "wang-shichong"
+          },
+          {
+            "text": "薛道衡",
+            "personId": "xue-daoheng"
+          }
+        ],
+        "tags": [
+          "夺宗之谋",
+          "御史大夫",
+          "仁寿宫侍疾"
+        ],
+        "categories": [
+          "minister"
+        ],
+        "polity": [
+          "sui"
+        ],
+        "gender": "male",
+        "activePlaces": [
+          "changan",
+          "luoyang",
+          "yangzhou"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "sui"
+      ],
+      "aliases": [
+        "建平"
+      ],
+      "roles": [
+        "experience"
+      ],
+      "sampleNote": "仁寿四年入寝殿侍疾，炀帝即位迁御史大夫极盛",
+      "sampleYear": 604
     },
     {
       "person": {

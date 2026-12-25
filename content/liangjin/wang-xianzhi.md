@@ -57,6 +57,19 @@ works:
       - work: 晋书
         part: 卷80·王羲之传附献之
         kind: classic
+  - id: ming-xiean-zhongxun-shu
+    title: 明谢安忠勋疏
+    kind: prose
+    year: 385
+    yearAccuracy: exact
+    note: 太元十年（385）谢安薨后，赠礼有异议，王献之与徐邈共明安之忠勋并上疏陈情，孝武帝遂加安殊礼。
+    sources:
+      - work: 晋书
+        part: 卷80·王羲之传附王献之
+        kind: classic
+      - work: 晋书
+        part: 卷9·孝武帝纪
+        kind: classic
 experiences:
   - id: xueshu
     label: 七八岁从父学书

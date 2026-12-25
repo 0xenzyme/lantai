@@ -44,6 +44,16 @@ works:
         part: 卷三十五·孝宗纪三
         kind: classic
         note: 帝好文墨，御制文集百余卷，明清传钞其遗篇
+  - id: guangyao-yushu-shijing-ge
+    title: 光尧御书石经之阁扁额
+    kind: calligraphy
+    year: 1177
+    yearAccuracy: exact
+    note: 淳熙四年二月己丑，临安府建阁安奉高宗御书石经，孝宗诏以「光尧御书石经之阁」为名并亲笔题写。
+    sources:
+      - work: 续资治通鉴
+        part: 卷一百四十五·淳熙四年二月己丑
+        kind: classic
 experiences:
   - id: zhao-shen-ruqing
     label: 太祖七世孙被选入宫抚育，绍兴三十二年受禅即位

@@ -130,6 +130,18 @@
       "topicIds": [
         "ming"
       ]
+    },
+    {
+      "source": "fang-kongzhao",
+      "target": "zhang-xianzhong",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "崇祯十一年后巡抚湖广遏张献忠，条陈主抚之误，果应其言。（《明史》卷260）"
+      ],
+      "topicIds": [
+        "ming"
+      ]
     }
   ],
   "events": [
@@ -153,7 +165,9 @@
       ]
     }
   ],
-  "collections": [],
+  "collections": [
+    "tongcheng-fangshi"
+  ],
   "experiences": [
     {
       "id": "zhangxianzhong-daxi",
@@ -195,6 +209,13 @@
       "work": "清史稿",
       "part": "卷4·世祖本纪一",
       "kind": "classic"
+    }
+  ],
+  "familyLinks": [
+    {
+      "collectionId": "tongcheng-fangshi",
+      "kind": "related",
+      "role": "政敌：在湖广屡为方孔炤所遏，孔炤早疏言其不可抚"
     }
   ],
   "bioLinks": [

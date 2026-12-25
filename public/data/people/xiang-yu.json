@@ -413,6 +413,83 @@
       ]
     },
     {
+      "source": "she-jian",
+      "target": "xiang-yu",
+      "type": "rival",
+      "directed": false,
+      "since": -207,
+      "notes": [
+        "巨鹿之战项羽大破秦军，涉间宁死不降楚自烧杀（《史记》卷7·项羽本纪）"
+      ],
+      "topicIds": [
+        "qin"
+      ]
+    },
+    {
+      "source": "su-jiao",
+      "target": "xiang-yu",
+      "type": "rival",
+      "directed": false,
+      "since": -207,
+      "notes": [
+        "项羽渡漳九战破巨鹿秦军，击杀秦将苏角（《史记》卷7·项羽本纪）"
+      ],
+      "topicIds": [
+        "qin"
+      ]
+    },
+    {
+      "source": "lv-chen",
+      "target": "xiang-yu",
+      "type": "peer",
+      "directed": false,
+      "since": -208,
+      "notes": [
+        "定陶战败后吕臣屯彭城东、项羽屯彭城西，俱隶楚怀王麾下（《史记》卷7·项羽本纪）"
+      ],
+      "topicIds": [
+        "qin"
+      ]
+    },
+    {
+      "source": "xiang-bo",
+      "target": "xiang-yu",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "叔侄，伯为项羽季父、楚左尹，屡在鸿门与广武谏阻杀刘邦与太公（《史记》卷7·项羽本纪）"
+      ],
+      "topicIds": [
+        "qin"
+      ]
+    },
+    {
+      "source": "xiang-yu",
+      "target": "ji-bu",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": -206,
+      "notes": [
+        "季布为项羽将兵，楚汉间数窘汉王（《史记》卷100·季布栾布列传）"
+      ],
+      "topicIds": [
+        "qin"
+      ]
+    },
+    {
+      "source": "wang-ling-han",
+      "target": "xiang-yu",
+      "type": "rival",
+      "directed": false,
+      "since": -205,
+      "notes": [
+        "项羽执王陵母欲招陵降，陵母伏剑死，项羽怒烹其母（《史记》卷56·陈丞相世家）"
+      ],
+      "topicIds": [
+        "qin"
+      ]
+    },
+    {
       "source": "lv-zhi",
       "target": "xiang-yu",
       "type": "rival",
@@ -708,8 +785,16 @@
       "personId": "song-yi"
     },
     {
+      "text": "苏角",
+      "personId": "su-jiao"
+    },
+    {
       "text": "王离",
       "personId": "wang-li"
+    },
+    {
+      "text": "涉间",
+      "personId": "she-jian"
     },
     {
       "text": "刘邦",

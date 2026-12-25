@@ -16,7 +16,7 @@
   ],
   "summary": "西夏都城，西倚贺兰山，东临黄河，所在平原引黄河水灌溉。兴州升为兴庆府，后改称中兴府。",
   "eventCount": 8,
-  "personCount": 30,
+  "personCount": 33,
   "dynasties": [
     "liao",
     "song",
@@ -664,6 +664,10 @@
     }
   ],
   "relatedPaths": [
+    {
+      "id": "huhan-fenzhi-yu-fanhan",
+      "title": "从单于台到蕃汉官制，多族群政权怎样同时治理部族与州县？"
+    },
     {
       "id": "liao-song-xia-jin",
       "title": "辽宋夏金之间，谁向谁称臣？"
@@ -1819,6 +1823,112 @@
     },
     {
       "person": {
+        "id": "li-deren",
+        "name": "李德任",
+        "display": "李德任",
+        "birthAccuracy": "unknown",
+        "deathAccuracy": "unknown",
+        "birthNote": "《金史》卷一百三十四未载其生卒年。",
+        "deathNote": "《金史》卷一百三十四仅记元光二年（1223）被父遵顼幽禁于灵州，未载卒年。",
+        "title": "谏止伐金求为僧、遭幽禁灵州的西夏皇太子",
+        "bio": "李德任，夏神宗李遵顼长子（皇太子）。夏金自金贞祐初年起连年兵争、精锐俱耗，至光定十三年（金元光二年，1223），大蒙古国军队又再度问罪西夏，而李遵顼仍欲乘机发兵攻金。\n\n是年，李遵顼命太子德任率师伐金，德任极力劝谏：「彼兵势尚强，不若与之约和。」遵顼笑而斥之，谓金失兰州尚不能复，不足言强。德任仍固谏不从，乃请求辞去皇太子之位，出家为僧。\n\n李遵顼大怒，将德任幽禁于灵州，别遣他将代领其军（适值天旱未能成行）。同年，李遵顼自号上皇，将帝位传予次子李德旺；德旺即位后即遣使向金修好，改称兄弟之国，实亦循德任此前力主和金之见。",
+        "bioLinks": [
+          {
+            "text": "李遵顼",
+            "personId": "li-zunxu"
+          },
+          {
+            "text": "李德旺",
+            "personId": "li-dewang"
+          }
+        ],
+        "tags": [
+          "西夏",
+          "太子",
+          "灵州"
+        ],
+        "categories": [
+          "royal-kin"
+        ],
+        "primary": "royal-kin",
+        "polity": [
+          "xixia"
+        ],
+        "gender": "male",
+        "birthPlaceId": "xingqing",
+        "activePlaces": [
+          "xingqing",
+          "lingwu"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "song",
+        "xixia",
+        "jin-chao",
+        "mongol"
+      ],
+      "roles": [
+        "active",
+        "origin"
+      ],
+      "sampleNote": "《金史》卷一百三十四未载其生卒年。"
+    },
+    {
+      "person": {
+        "id": "li-liangfu",
+        "name": "李良辅",
+        "display": "李良辅",
+        "birthAccuracy": "unknown",
+        "deathAccuracy": "unknown",
+        "birthNote": "《金史》卷七十一、七十二、一百三十四未载其生卒年。",
+        "deathNote": "《金史》及《续资治通鉴》仅记天辅六年（1122）救辽战败事，未载卒年。",
+        "title": "天辅六年率三万夏军驰援辽廷的西夏大将",
+        "bio": "李良辅，夏崇宗李干顺时期西夏将领。金辽战争后期，因辽夏世通姻好，天辅六年（夏元德四年，1122）辽兵大败、天祚帝西走阴山，夏主李干顺遣大将李良辅统兵三万驰援辽朝，驻扎于天德军境内的野谷。\n\n夏军初至时连败金将完颜娄室派出的两支候骑，金军诸将以久雨欲休兵，娄室则率千骑乘夜越陵野岭，自生口处探知夏军主帅为李良辅。将抵野谷时，娄室登高望见夏军恃众而不整、方济水布阵，遂急报西南路都统完颜斡鲁，并分军为二迭出迭入，转战三十里。\n\n及夏军过宜水，斡鲁主力赶至与娄室合击，李良辅大败，被追击至野谷，斩杀数千人；夏兵渡涧撤退时适逢涧水暴涨，漂溺者不可胜计。此役失利后，西夏转而与金议和，终在天会二年（1124）向金称藩。",
+        "bioLinks": [
+          {
+            "text": "李干顺",
+            "personId": "li-qianshun"
+          },
+          {
+            "text": "完颜娄室",
+            "personId": "wanyan-loushi"
+          },
+          {
+            "text": "完颜斡鲁",
+            "personId": "wanyan-wolu"
+          }
+        ],
+        "tags": [
+          "西夏",
+          "救辽抗金",
+          "宜水之战"
+        ],
+        "categories": [
+          "general"
+        ],
+        "primary": "general",
+        "polity": [
+          "xixia"
+        ],
+        "gender": "male",
+        "activePlaces": [
+          "xingqing"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "liao",
+        "song",
+        "xixia",
+        "jin-chao"
+      ],
+      "roles": [
+        "active"
+      ]
+    },
+    {
+      "person": {
         "id": "liang-yibu",
         "name": "梁乙逋",
         "display": "梁乙逋",
@@ -2013,6 +2123,56 @@
       ],
       "aliases": [
         "察哥郎君"
+      ],
+      "roles": [
+        "active"
+      ]
+    },
+    {
+      "person": {
+        "id": "yang-shousu",
+        "name": "杨守素",
+        "display": "杨守素",
+        "birthAccuracy": "unknown",
+        "deathAccuracy": "unknown",
+        "birthNote": "《宋史》卷三百三十及卷四百八十五未载其生卒年。",
+        "deathNote": "《宋史》卷三百三十记庆历八年（1048）奉使赴宋告哀，未载卒年。",
+        "title": "辅佐李元昊定策不称臣、议成庆历和议的西夏谋臣与使者",
+        "bio": "杨守素，西夏景宗李元昊麾下重要谋臣与外交使臣。康定、庆历初宋夏交兵之际，正是杨守素始为元昊出谋，劝其不向宋朝称臣、退还宋廷所赐旌节，自立大国体制以抗宋。\n\n宋夏连战七年后两疲于兵，庆历三年至四年（1043—1044），元昊自号夏国主与宋仁宗朝廷议和，先后派遣如定、聿舍、张延寿、尹与则及杨守素等人往来汴京与延州磋商。庆历四年，守素携元昊誓文入宋界商定条款，宋廷遂许封册为夏国主、定岁赐之数并重开榷场，史称「庆历和议」。\n\n庆历八年（1048），李元昊为子宁令哥所杀，西夏复遣杨守素赴宋告哀。宋仁宗特诏曾以辞令折服夏使的任颛担任馆伴使，任颛当面质问守素其主何以暴死，守素不能对，直至离京不敢骄肆。",
+        "bioLinks": [
+          {
+            "text": "元昊",
+            "personId": "li-yuanhao"
+          },
+          {
+            "text": "宋仁宗",
+            "personId": "zhao-zhen"
+          }
+        ],
+        "tags": [
+          "西夏",
+          "庆历和议",
+          "谋臣"
+        ],
+        "categories": [
+          "strategist",
+          "diplomat"
+        ],
+        "primary": "diplomat",
+        "polity": [
+          "xixia"
+        ],
+        "gender": "male",
+        "activePlaces": [
+          "xingqing",
+          "kaifeng"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "liao",
+        "song",
+        "xixia"
       ],
       "roles": [
         "active"

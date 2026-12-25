@@ -16,7 +16,7 @@
   ],
   "summary": "黄河出洛口入华北平原咽喉，楚汉成皋相持及唐初虎牢之战决胜要隘。",
   "eventCount": 8,
-  "personCount": 66,
+  "personCount": 70,
   "dynasties": [
     "spring-autumn",
     "western-han",
@@ -1221,6 +1221,122 @@
     },
     {
       "person": {
+        "id": "tian-zang",
+        "name": "田臧",
+        "display": "田臧",
+        "birthAccuracy": "unknown",
+        "death": -208,
+        "deathAccuracy": "exact",
+        "deathNote": "《史记》卷48《陈涉世家》及《资治通鉴》卷7均系二世二年（前208）杀假王吴广、拜上将迎章邯于敖仓，「与战，田臧死，军破」。",
+        "title": "张楚将领，矫杀吴广拜上将，战死敖仓",
+        "bio": "田臧（？—前208），秦末张楚将领，随假王吴广围攻李由把守的荥阳。二世二年（前208）闻周文入关军已破、章邯大军旦暮东至，田臧与诸将谋议以少兵留围荥阳、倾精锐西拒秦军，又患吴广自骄难与计事，遂矫陈胜命令诛杀吴广并献首陈县。陈胜只得授以楚令尹印以为上将；田臧遂率主力西赴敖仓迎战章邯，不敌战死，荥阳围军随后悉被击灭。",
+        "bioLinks": [
+          {
+            "text": "吴广",
+            "personId": "wu-guang"
+          },
+          {
+            "text": "李由",
+            "personId": "li-you-qin"
+          },
+          {
+            "text": "周文",
+            "personId": "zhou-wen"
+          },
+          {
+            "text": "陈胜",
+            "personId": "chen-sheng"
+          },
+          {
+            "text": "章邯",
+            "personId": "zhang-han"
+          }
+        ],
+        "tags": [
+          "张楚内讧",
+          "敖仓之战",
+          "假王吴广"
+        ],
+        "categories": [
+          "rebel",
+          "general"
+        ],
+        "primary": "rebel",
+        "polity": [
+          "minbian"
+        ],
+        "gender": "male",
+        "activePlaces": [
+          "xingyang"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "qin"
+      ],
+      "roles": [
+        "active"
+      ]
+    },
+    {
+      "person": {
+        "id": "yang-xiong-qin",
+        "name": "杨熊",
+        "display": "杨熊",
+        "birthAccuracy": "unknown",
+        "death": -207,
+        "deathAccuracy": "exact",
+        "deathNote": "《史记》卷8《高祖本纪》系二世三年（前207）刘邦大破杨熊于白马、曲遇东，「杨熊走之荥阳，二世使使者斩以徇」。",
+        "title": "秦将，曲遇东败于刘邦，退荥阳为二世斩",
+        "bio": "杨熊（？—前207），秦末中州守将。二世三年（前207），正当章邯与王离北困于巨鹿之时，沛公刘邦乘势西略河南地，袭取陈留、进围开封，与曹参等分兵西击阻截关东要冲的杨熊。杨熊在白马及曲遇东接连被刘邦大败，秦军司马、御史皆被俘获；杨熊残部退守荥阳后，秦二世遣使者就地将其斩首以徇，三川门户遂大开。",
+        "bioLinks": [
+          {
+            "text": "刘邦",
+            "personId": "liu-bang"
+          },
+          {
+            "text": "曹参",
+            "personId": "cao-can"
+          },
+          {
+            "text": "秦二世",
+            "personId": "ying-huhai"
+          },
+          {
+            "text": "章邯",
+            "personId": "zhang-han"
+          },
+          {
+            "text": "王离",
+            "personId": "wang-li"
+          }
+        ],
+        "tags": [
+          "曲遇之战",
+          "中原防线",
+          "战败伏诛"
+        ],
+        "categories": [
+          "general"
+        ],
+        "polity": [
+          "qin"
+        ],
+        "gender": "male",
+        "activePlaces": [
+          "xingyang"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "qin"
+      ],
+      "roles": [
+        "active"
+      ]
+    },
+    {
+      "person": {
         "id": "guan-ying",
         "name": "灌婴",
         "display": "灌婴",
@@ -1768,6 +1884,74 @@
         "张子房",
         "子房",
         "留侯"
+      ],
+      "roles": [
+        "active"
+      ]
+    },
+    {
+      "person": {
+        "id": "wang-ling-han",
+        "name": "王陵",
+        "display": "王陵",
+        "birthAccuracy": "unknown",
+        "death": -181,
+        "deathAccuracy": "approx",
+        "deathNote": "《史记》卷56《陈丞相世家》作高后元年迁太傅后「杜门竟不朝请，七年而卒」（约高后七年，前181），而《史记》卷18及《汉书》卷16《功臣表》系「八年哀侯忌嗣」，两书差一年，取约年并注明。",
+        "title": "自聚党南阳属汉，汉右丞相安国武侯",
+        "bio": "王陵（？—约前181），沛人，初为县中豪强，刘邦少时以兄礼事之。秦末自聚党羽数千人据南阳（称襄侯），汉军还击项羽时以众归附；项羽掳其母于军中招降，王陵母对汉使伏剑自尽，勉其专事汉王。定天下后晚封为安国侯，曾于阳武刑场识才救下张苍。惠帝六年继曹参为右丞相；吕太后临朝议王诸吕，王陵独守白马之盟廷争固拒，并责陈平、周勃阿意背盟，遭佯尊为太傅而实夺相权，遂杜门谢绝朝请以终，谥武侯。",
+        "bioLinks": [
+          {
+            "text": "刘邦",
+            "personId": "liu-bang"
+          },
+          {
+            "text": "项羽",
+            "personId": "xiang-yu"
+          },
+          {
+            "text": "张苍",
+            "personId": "zhang-cang"
+          },
+          {
+            "text": "曹参",
+            "personId": "cao-can"
+          },
+          {
+            "text": "陈平",
+            "personId": "chen-ping"
+          },
+          {
+            "text": "周勃",
+            "personId": "zhou-bo"
+          }
+        ],
+        "tags": [
+          "王陵廷争",
+          "白马之盟",
+          "安国武侯"
+        ],
+        "categories": [
+          "minister",
+          "general"
+        ],
+        "primary": "minister",
+        "polity": [
+          "han"
+        ],
+        "gender": "male",
+        "activePlaces": [
+          "xingyang",
+          "changan"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "western-han"
+      ],
+      "aliases": [
+        "安国武侯",
+        "襄侯"
       ],
       "roles": [
         "active"
@@ -2460,6 +2644,76 @@
       "roles": [
         "active"
       ]
+    },
+    {
+      "person": {
+        "id": "fu-zhi",
+        "name": "傅祗",
+        "display": "傅祗",
+        "birth": 244,
+        "birthAccuracy": "approx",
+        "death": 312,
+        "deathAccuracy": "exact",
+        "birthNote": "据卒年312与《晋书》卷四十七本传享年六十九依虚岁反推（312−69+1=244）。",
+        "title": "西晋司徒，洛阳陷后建行台于河阴为盟主",
+        "bio": "傅祗，字子庄，北地泥阳人，魏太常傅嘏之子。以才识明练见称，武帝时出为荥阳太守，造沈莱堰治水，免兖豫水患，百姓立碑颂之。元康元年（291）杨骏辅政，祗谏其不宜乘丧封爵；骏诛时，祗呼尚书武茂入宫听消息，事定后又证裴楷无罪，并引鲁芝赴曹爽之义救骏僚佐，朝野归重，封灵川县公。\n\n历司隶校尉、安西军司平齐万年。赵王伦篡逆迫用为中书监，王戎等谓「傅公在事，吾属无忧」；伦败后因非其起草禅文得免罪。怀帝即位，加右仆射、中书监，每于东海王越专政之际维持上下，旋迁司徒，以足疾赐版舆上殿不拜。\n\n永嘉五年（311）大将军苟晞表请迁都，祗先出诣河阴治舟楫；及洛阳陷没，遂与诸臣共建行台，推祗为盟主传檄四方，遣子傅宣求援，自屯盟津小城。永嘉六年（312）五月汉将刘粲来攻，祗以暴疾薨，年六十九，临终力疾手书勉二子以忠义。",
+        "bioLinks": [
+          {
+            "text": "杨骏",
+            "personId": "yang-jun"
+          },
+          {
+            "text": "裴楷",
+            "personId": "pei-kai"
+          },
+          {
+            "text": "王戎",
+            "personId": "wang-rong"
+          },
+          {
+            "text": "怀帝",
+            "personId": "sima-chi"
+          },
+          {
+            "text": "苟晞",
+            "personId": "gou-xi"
+          }
+        ],
+        "tags": [
+          "西晋",
+          "永嘉之乱"
+        ],
+        "categories": [
+          "chancellor",
+          "minister",
+          "gentry"
+        ],
+        "primary": "chancellor",
+        "polity": [
+          "jin"
+        ],
+        "gender": "male",
+        "activePlaces": [
+          "luoyang",
+          "xingyang"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "three-kingdoms",
+        "western-jin",
+        "shiliuguo"
+      ],
+      "aliases": [
+        "傅祗",
+        "傅子庄"
+      ],
+      "roles": [
+        "experience",
+        "active"
+      ],
+      "sampleNote": "任司徒，洛阳陷后立行台于河阴，寻卒",
+      "sampleYear": 311
     },
     {
       "person": {

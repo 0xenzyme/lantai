@@ -65,10 +65,60 @@
       "topicIds": [
         "qing"
       ]
+    },
+    {
+      "source": "zhang-tingyu",
+      "target": "zhang-ying-qing",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "父子。张廷玉为张英次子，父子相继为大学士，四世皆为讲官。（《清史稿》卷267、卷288）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "zhang-tinglu",
+      "target": "zhang-tingyu",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "兄弟。张廷璐为张廷玉弟，雍正十一年谕祭父英祠时同会本籍行礼。（《清史稿》卷267、卷288）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "zhang-ruoai",
+      "target": "zhang-tingyu",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "父子。若霭为廷玉长子，廷玉辞一甲三名改二甲一名，又屡请以若霭袭伯爵。（《清史稿》卷288）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "zhang-ruocheng",
+      "target": "zhang-tingyu",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "父子。乾隆十一年高宗以廷玉年老，命次子若澄直南书房俾资扶掖。（《清史稿》卷288、卷11）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
     }
   ],
   "events": [],
-  "collections": [],
+  "collections": [
+    "tongcheng-zhangshi"
+  ],
   "sources": [
     {
       "work": "清史稿",
@@ -76,7 +126,17 @@
       "kind": "classic"
     }
   ],
+  "familyLinks": [
+    {
+      "collectionId": "tongcheng-zhangshi",
+      "kind": "member"
+    }
+  ],
   "bioLinks": [
+    {
+      "text": "张英",
+      "personId": "zhang-ying-qing"
+    },
     {
       "text": "鄂尔泰",
       "personId": "e-er-tai"

@@ -15,7 +15,7 @@
   ],
   "summary": "长江与鄱阳湖交汇水陆锁钥，汉晋柴桑浔阳及历代文人贬谪流寓重镇。",
   "eventCount": 5,
-  "personCount": 26,
+  "personCount": 28,
   "dynasties": [
     "eastern-jin",
     "shiliuguo",
@@ -1088,6 +1088,133 @@
     },
     {
       "person": {
+        "id": "zhou-luohou",
+        "name": "周罗睺",
+        "display": "周罗睺",
+        "birth": 542,
+        "birthAccuracy": "approx",
+        "death": 605,
+        "deathAccuracy": "exact",
+        "birthNote": "《隋书》卷65《周罗睺传》载大业元年征汉王杨谅余党中流矢卒于师，「时年六十四」（605 - 64 + 1 = 542）。",
+        "title": "陈朝上江统帅，入隋讨突厥与杨谅余党战殁",
+        "bio": "周罗睺（542—605），字公布，九江寻阳人。南陈名将，少任侠善射，亦能赋诗，仕陈历豫章内史、太子左卫率。隋师伐陈，周罗睺督水军守江夏，扼秦王杨俊十余万众逾月；建康已陷犹不降，得陈叔宝手书方大临三日散军出降，朝堂对贺若弼、韩擒虎侃然自守。入隋历豳、泾刺史，开皇十九年从杨素二十骑破达头可汗，仁寿间拜东宫右虞候率。大业初副杨素平汉王杨谅，犹缌绖送葬旧主陈叔宝，旋围绛州余党中流矢卒于军，谥曰壮。",
+        "bioLinks": [
+          {
+            "text": "陈叔宝",
+            "personId": "chen-shubao"
+          },
+          {
+            "text": "贺若弼",
+            "personId": "he-ruo-bi"
+          },
+          {
+            "text": "韩擒虎",
+            "personId": "han-qinhu"
+          },
+          {
+            "text": "杨素",
+            "personId": "yang-su"
+          },
+          {
+            "text": "杨谅",
+            "personId": "yang-liang"
+          }
+        ],
+        "tags": [
+          "陈隋之际名将",
+          "九江寻阳",
+          "义宁郡公"
+        ],
+        "categories": [
+          "general"
+        ],
+        "polity": [
+          "nan",
+          "sui"
+        ],
+        "gender": "male",
+        "birthPlaceId": "jiujiang",
+        "activePlaces": [
+          "nanjing",
+          "jiangling",
+          "luoyang"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "northern-southern",
+        "sui"
+      ],
+      "aliases": [
+        "公布",
+        "义宁壮公"
+      ],
+      "roles": [
+        "origin"
+      ],
+      "sampleNote": "《隋书》卷65《周罗睺传》载大业元年征汉王杨谅余党中流矢卒于师，「时年六十四」（605 - 64 + 1 = 542）。",
+      "sampleYear": 542
+    },
+    {
+      "person": {
+        "id": "wang-shiji",
+        "name": "王世积",
+        "display": "王世积",
+        "birthAccuracy": "unknown",
+        "death": 599,
+        "deathAccuracy": "exact",
+        "deathNote": "《隋书》卷40《王世积传》不载具体卒年，《资治通鉴》卷178系开皇十九年（599）坐亲信皇甫孝谐上变伏诛，与《高熲传》「十九年...今兹斩王世積」合。",
+        "title": "平陈出九江道主帅，上柱国宜阳公",
+        "bio": "王世积（？—599），阐熙新渼人。北周有军功，从韦孝宽平尉迟迥拜上大将军。开皇九年伐陈，为行军元帅之一，自蕲水以舟师破陈将纪瑱于蕲口，进而招降江州、豫章等江南诸郡，迁荆州总管；后讨桂州李光仕进上柱国，并与汉王杨谅分任伐高丽元帅。晚年纵酒避忌，出镇凉州时因拒匿亲信皇甫孝谐而遭告发谋逆，开皇十九年伏诛，并牵连高熲免官除名。",
+        "bioLinks": [
+          {
+            "text": "韦孝宽",
+            "personId": "wei-xiaokuan"
+          },
+          {
+            "text": "高熲",
+            "personId": "gao-jiong"
+          },
+          {
+            "text": "杨谅",
+            "personId": "yang-liang"
+          }
+        ],
+        "tags": [
+          "平陈",
+          "蘄口破敌",
+          "开皇功臣被诛"
+        ],
+        "categories": [
+          "general"
+        ],
+        "polity": [
+          "sui"
+        ],
+        "gender": "male",
+        "activePlaces": [
+          "jiujiang",
+          "jiangling",
+          "guangzhou"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "northern-southern",
+        "sui"
+      ],
+      "aliases": [
+        "宜阳郡公"
+      ],
+      "roles": [
+        "experience",
+        "active"
+      ],
+      "sampleNote": "任行军元帅以舟师出蕲春，破纪瑱收江州豫章",
+      "sampleYear": 589
+    },
+    {
+      "person": {
         "id": "li-bai",
         "name": "李白",
         "display": "李白",
@@ -1848,6 +1975,11 @@
       "eraId": "northern-southern",
       "eraName": "南北朝",
       "eventCount": 1
+    },
+    {
+      "eraId": "sui",
+      "eraName": "隋",
+      "eventCount": 0
     },
     {
       "eraId": "tang",

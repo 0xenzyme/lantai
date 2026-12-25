@@ -2125,6 +2125,54 @@
     {
       "id": "ning-zining",
       "lane": "rival"
+    },
+    {
+      "id": "yelv-sha",
+      "lane": "rival"
+    },
+    {
+      "id": "yelv-shiliang",
+      "lane": "rival"
+    },
+    {
+      "id": "zhang-xiaojie",
+      "lane": "rival"
+    },
+    {
+      "id": "xiao-yanshou",
+      "lane": "rival"
+    },
+    {
+      "id": "wanyan-wolu",
+      "lane": "rival"
+    },
+    {
+      "id": "wanyan-shouzhen",
+      "lane": "rival"
+    },
+    {
+      "id": "zhang-wangong",
+      "lane": "rival"
+    },
+    {
+      "id": "xu-ding",
+      "lane": "rival"
+    },
+    {
+      "id": "wang-ruoxu",
+      "lane": "rival"
+    },
+    {
+      "id": "yang-shousu",
+      "lane": "rival"
+    },
+    {
+      "id": "li-liangfu",
+      "lane": "rival"
+    },
+    {
+      "id": "li-deren",
+      "lane": "rival"
     }
   ],
   "relationTypes": [
@@ -11554,6 +11602,218 @@
       "type": "rival",
       "since": 1219,
       "note": "金宣宗兴定年间金夏交兵，子宁率二十万夏师联宋围攻金巩州（《宋史》卷486、《金史》卷134）"
+    },
+    {
+      "source": "xiao-chuo",
+      "target": "yelv-sha",
+      "type": "ruler-subject",
+      "since": 982,
+      "note": "睿智皇后称制后优礼老臣，召赐几杖，统和四年复从伐宋（《辽史·卷八十四·耶律沙传》）"
+    },
+    {
+      "source": "yelv-sha",
+      "target": "yelv-xiuge",
+      "type": "peer",
+      "since": 979,
+      "note": "乾亨元年高梁河之战，耶律沙初战稍却，会耶律休哥等邀击大败宋师（《辽史·卷八十三·耶律休哥传、卷八十四·耶律沙传》）"
+    },
+    {
+      "source": "yelv-sha",
+      "target": "yelv-xiezhen",
+      "type": "peer",
+      "since": 979,
+      "note": "乾亨元年宋攻河东，沙至白马岭遇敌不利，耶律斜轸援至退宋师；高梁河复并力破宋（《辽史·卷八十三·耶律斜轸传、卷八十四·耶律沙传》）"
+    },
+    {
+      "source": "yelv-longxu",
+      "target": "yelv-shiliang",
+      "type": "ruler-subject",
+      "since": 1011,
+      "note": "圣宗朝历北院大王，开泰二年拜北院枢密使、封岐王，督军伐阻卜、敌烈及高丽（《辽史·卷十五·圣宗本纪六、卷九十四·耶律世良传》）"
+    },
+    {
+      "source": "han-derang",
+      "target": "yelv-shiliang",
+      "type": "peer",
+      "since": 1011,
+      "note": "北院枢密使韩德让病重时，圣宗问谁可代卿，德让独举耶律世良（《辽史·卷九十四·耶律世良传》）"
+    },
+    {
+      "source": "yelv-hongji",
+      "target": "zhang-xiaojie",
+      "type": "ruler-subject",
+      "since": 1067,
+      "note": "道宗咸雍三年拜参知政事、同知枢密院事，后迁北府宰相，大康元年赐国姓、赐名仁杰（《辽史·卷二十二、二十三、一百一十·张孝杰传》）"
+    },
+    {
+      "source": "zhang-xiaojie",
+      "target": "yelv-yixin",
+      "type": "peer",
+      "since": 1075,
+      "note": "大康元年与耶律乙辛共劾宣懿皇后狱，三年又协同乙辛诬害皇太子（《辽史·卷七十一·后妃传、卷一百一十·张孝杰传》）"
+    },
+    {
+      "source": "zhang-xiaojie",
+      "target": "xiao-guanyin",
+      "type": "rival",
+      "since": 1075,
+      "note": "大康初宣懿皇后遭诬告，道宗诏耶律乙辛与张孝杰劾状实之，赐后自尽（《辽史·卷七十一·后妃传》）"
+    },
+    {
+      "source": "yelv-hongji",
+      "target": "xiao-yanshou",
+      "type": "ruler-subject",
+      "since": 1055,
+      "note": "道宗即位后屡加进用，历同知枢密院事、北面林牙，后受乙辛谗流放被杀（《辽史·卷二十三、九十九·萧岩寿传》）"
+    },
+    {
+      "source": "xiao-yanshou",
+      "target": "yelv-yixin",
+      "type": "rival",
+      "since": 1075,
+      "note": "大康元年密奏耶律乙辛与张孝杰附会恐有异图，出乙辛于外；乙辛复起后流岩寿并诬杀之（《辽史·卷九十九·萧岩寿传、卷一百一十》）"
+    },
+    {
+      "source": "xiao-yanshou",
+      "target": "zhang-xiaojie",
+      "type": "rival",
+      "since": 1075,
+      "note": "大康元年密奏张孝杰与耶律乙辛数相过从、恐动摇皇太子（《辽史·卷九十九·萧岩寿传》）"
+    },
+    {
+      "source": "wanyan-aguda",
+      "target": "wanyan-wolu",
+      "type": "ruler-subject",
+      "since": 1116,
+      "note": "收国二年受命统诸军伐高永昌，平定辽东京，授南路都统、迭勃极烈（《金史·卷七十一·斡鲁传》）"
+    },
+    {
+      "source": "wanyan-wolu",
+      "target": "wanyan-loushi",
+      "type": "peer",
+      "since": 1122,
+      "note": "天辅六年破辽西京，并与完颜娄室合军于宜水、野谷大败救辽夏将李良辅（《金史·卷七十一·斡鲁传、卷七十二·娄室传》）"
+    },
+    {
+      "source": "wanyan-wolu",
+      "target": "li-liangfu",
+      "type": "rival",
+      "since": 1122,
+      "note": "天辅六年夏将李良辅率三万众救辽，斡鲁与娄室合军击溃之于宜水、野谷（《金史·卷七十一·斡鲁传、卷一百三十四》）"
+    },
+    {
+      "source": "wanyan-xiyin",
+      "target": "wanyan-shouzhen",
+      "type": "kin",
+      "note": "祖孙。完颜守贞为开国元勋完颜希尹之孙，贞元二年袭祖谋克（《金史·卷七十三·守贞传》）"
+    },
+    {
+      "source": "wanyan-jing",
+      "target": "wanyan-shouzhen",
+      "type": "ruler-subject",
+      "since": 1189,
+      "note": "章宗即位召为刑部尚书兼右谏议大夫，累迁尚书左丞、平章政事，封萧国公（《金史·卷十·章宗本纪二、卷七十三·守贞传》）"
+    },
+    {
+      "source": "wanyan-shouzhen",
+      "target": "zhang-wangong",
+      "type": "peer",
+      "since": 1191,
+      "note": "明昌年间同朝辅政，守贞尝赞张万公请上引咎自责之议，并共理明昌政务（《金史·卷九十五·张万公传》）"
+    },
+    {
+      "source": "wanyan-jing",
+      "target": "zhang-wangong",
+      "type": "ruler-subject",
+      "since": 1191,
+      "note": "明昌二年拜参知政事，承安四年起复平章政事、封寿国公，泰和七年薨，配享章宗庙廷（《金史·卷九十五·张万公传》）"
+    },
+    {
+      "source": "tudan-kening",
+      "target": "zhang-wangong",
+      "type": "peer",
+      "note": "徒单克宁器重张万公才识，尝谓曰「后代我者必汝也」（《金史·卷九十五·张万公传》）"
+    },
+    {
+      "source": "wanyan-xun",
+      "target": "xu-ding",
+      "type": "ruler-subject",
+      "since": 1213,
+      "note": "宣宗朝拜尚书右丞、行省平阳并进平章政事，封莘国公、温国公，统军政入援京畿（《金史·卷一百八·胥鼎传》）"
+    },
+    {
+      "source": "wanyan-shouxu",
+      "target": "xu-ding",
+      "type": "ruler-subject",
+      "since": 1225,
+      "note": "哀宗正大二年复起为平章政事、封英国公，行尚书省于卫州节制河北诸镇（《金史·卷十七·哀宗本纪上、卷一百八·胥鼎传》）"
+    },
+    {
+      "source": "xu-ding",
+      "target": "zhuhu-gaoqi",
+      "type": "rival",
+      "since": 1217,
+      "note": "兴定年间胥鼎疏谏休兵并谓天子宜操大纲，术虎高琪力沮其议、排斥不令入朝（《金史·卷一百六·术虎高琪传、卷一百八·胥鼎传》）"
+    },
+    {
+      "source": "wanyan-shouxu",
+      "target": "wang-ruoxu",
+      "type": "ruler-subject",
+      "since": 1224,
+      "note": "哀宗正大年间修成《宣宗实录》，授平凉府判官、左司谏，入为翰林直学士（《金史·卷一百二十六·王若虚传》）"
+    },
+    {
+      "source": "wang-ruoxu",
+      "target": "yuan-haowen",
+      "type": "peer",
+      "since": 1233,
+      "note": "天兴二年崔立之变，若虚与元好问共议拒作颂功碑，后共删定刘祁草定之文字（《金史·卷一百二十六·王若虚传》）"
+    },
+    {
+      "source": "li-yuanhao",
+      "target": "yang-shousu",
+      "type": "ruler-subject",
+      "note": "为李元昊谋臣，康定、庆历间谋不称臣并代表夏方议定庆历和议，元昊死后赴宋告哀（《宋史·卷三百三十、卷四百八十五》）"
+    },
+    {
+      "source": "yang-shousu",
+      "target": "zhao-zhen",
+      "type": "contact",
+      "since": 1044,
+      "note": "庆历三年至四年屡赴宋廷与宋仁宗朝议和，四年上誓表成庆历和议，八年复来告哀（《宋史·卷四百八十五·夏国上》）"
+    },
+    {
+      "source": "li-qianshun",
+      "target": "li-liangfu",
+      "type": "ruler-subject",
+      "since": 1122,
+      "note": "天辅六年（夏元德四年）夏主李干顺遣大将李良辅率兵三万驰援辽朝（《金史·卷七十一·斡鲁传、卷一百三十四》）"
+    },
+    {
+      "source": "li-liangfu",
+      "target": "wanyan-loushi",
+      "type": "rival",
+      "since": 1122,
+      "note": "天辅六年完颜娄室率千骑侦破李良辅军，会斡鲁合击于宜水、野谷大败之（《金史·卷七十二·娄室传、卷一百三十四》）"
+    },
+    {
+      "source": "li-zunxu",
+      "target": "li-deren",
+      "type": "kin",
+      "note": "父子。李德任为夏神宗李遵顼长子、皇太子（《金史·卷一百三十四·外国上·夏国》）"
+    },
+    {
+      "source": "li-zunxu",
+      "target": "li-deren",
+      "type": "ruler-subject",
+      "since": 1223,
+      "note": "元光二年遵顼命太子德任伐金，德任固谏宜和并请为僧，被遵顼幽禁于灵州（《金史·卷一百三十四·外国上·夏国》）"
+    },
+    {
+      "source": "li-deren",
+      "target": "li-dewang",
+      "type": "kin",
+      "note": "兄弟。李德任与次子李德旺同为李遵顼之子，德任被幽后遵顼传位于德旺（《金史·卷一百三十四、宋史·卷四百八十六》）"
     }
   ],
   "events": [

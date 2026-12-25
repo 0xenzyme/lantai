@@ -108,6 +108,32 @@
       "topicIds": [
         "liangjin"
       ]
+    },
+    {
+      "source": "liu-yuan",
+      "target": "liu-xuan-han",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 304,
+      "notes": [
+        "刘宣密推刘渊为大单于并谏止击鲜卑，永兴元年渊即汉王位，以宣为丞相、国事悉委之。（《晋书》卷一百〇一·刘元海载记）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "liu-yuan",
+      "target": "chen-yuanda",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 304,
+      "notes": [
+        "永兴元年刘渊即汉王位，驿书征陈元达为黄门郎，称其待分而至。（《晋书》卷一百〇二·陈元达传）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
     }
   ],
   "events": [
@@ -159,6 +185,10 @@
       "personalActivity": true,
       "proseLinks": {
         "note": [
+          {
+            "text": "刘宣",
+            "personId": "liu-xuan-han"
+          },
           {
             "text": "八王之乱",
             "kind": "event",
@@ -266,7 +296,16 @@
           "part": "卷102·载记第二·刘聪载记",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "单于台",
+            "kind": "concept",
+            "id": "huhan-fenzhi"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -280,6 +319,10 @@
     {
       "text": "成都王颖",
       "personId": "sima-ying"
+    },
+    {
+      "text": "刘宣",
+      "personId": "liu-xuan-han"
     },
     {
       "text": "刘曜",

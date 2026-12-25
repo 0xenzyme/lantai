@@ -239,7 +239,9 @@
   ],
   "collections": [
     "qingli-xinzheng",
-    "beisong-xinjiu-dangzheng"
+    "beisong-xinjiu-dangzheng",
+    "luoyang-lvshi",
+    "xiangzhou-hanshi"
   ],
   "aliases": [
     "富弼",
@@ -327,6 +329,11 @@
           {
             "text": "范仲淹",
             "personId": "fan-zhongyan"
+          },
+          {
+            "text": "枢密使",
+            "kind": "concept",
+            "id": "shumishi-fanzhen"
           }
         ]
       }
@@ -396,6 +403,18 @@
       "work": "东都事略",
       "part": "卷六十八·富弼传",
       "kind": "classic"
+    }
+  ],
+  "familyLinks": [
+    {
+      "collectionId": "luoyang-lvshi",
+      "kind": "related",
+      "role": "荐举与同朝：吕蒙正早岁识拔富弼，后复与吕夷简共理西北交涉"
+    },
+    {
+      "collectionId": "xiangzhou-hanshi",
+      "kind": "related",
+      "role": "同朝：庆历同入枢府，并相仁宗嘉祐之治"
     }
   ],
   "bioLinks": [

@@ -106,10 +106,24 @@
       "topicIds": [
         "ming"
       ]
+    },
+    {
+      "source": "fang-yizhi",
+      "target": "ma-shiying",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "马士英、阮大铖乱政修怨欲杀方以智，以智遂流离岭表。（《清史稿》卷500）"
+      ],
+      "topicIds": [
+        "ming"
+      ]
     }
   ],
   "events": [],
-  "collections": [],
+  "collections": [
+    "tongcheng-fangshi"
+  ],
   "aliases": [
     "瑶草"
   ],
@@ -224,6 +238,13 @@
       "work": "明史",
       "part": "卷255·黄道周传",
       "kind": "classic"
+    }
+  ],
+  "familyLinks": [
+    {
+      "collectionId": "tongcheng-fangshi",
+      "kind": "related",
+      "role": "政敌：南明弘光朝马阮乱政修怨，欲杀方以智迫其流离岭表"
     }
   ],
   "bioLinks": [

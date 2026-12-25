@@ -82,6 +82,31 @@
       "topicIds": [
         "song"
       ]
+    },
+    {
+      "source": "li-deren",
+      "target": "li-zunxu",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "父子。李德任为夏神宗李遵顼长子、皇太子（《金史·卷一百三十四·外国上·夏国》）"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "li-zunxu",
+      "target": "li-deren",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 1223,
+      "notes": [
+        "元光二年遵顼命太子德任伐金，德任固谏宜和并请为僧，被遵顼幽禁于灵州（《金史·卷一百三十四·外国上·夏国》）"
+      ],
+      "topicIds": [
+        "song"
+      ]
     }
   ],
   "events": [],
@@ -104,6 +129,11 @@
         "text": "金朝",
         "kind": "era",
         "id": "jin-chao"
+      },
+      {
+        "text": "枢密使",
+        "kind": "concept",
+        "id": "shumishi-fanzhen"
       },
       {
         "text": "西夏",

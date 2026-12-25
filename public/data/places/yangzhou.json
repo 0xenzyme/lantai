@@ -15,7 +15,7 @@
   ],
   "summary": "江淮运河盐漕总汇，汉吴王濞、隋炀帝江都宫及唐宋东南财赋枢纽。",
   "eventCount": 11,
-  "personCount": 112,
+  "personCount": 115,
   "dynasties": [
     "northern-southern",
     "sui",
@@ -852,7 +852,126 @@
       }
     }
   ],
+  "relatedPaths": [
+    {
+      "id": "qianjia-puxue-yu-siku",
+      "title": "四库全书开馆背后，乾嘉学者怎样凭考据重读古书？"
+    }
+  ],
   "people": [
+    {
+      "person": {
+        "id": "shao-ping-qin",
+        "name": "召平",
+        "display": "召平",
+        "birthAccuracy": "unknown",
+        "deathAccuracy": "unknown",
+        "title": "广陵起兵，渡江矫陈王命拜项梁上柱国",
+        "bio": "召平，秦末广陵人（别于汉初东陵侯召平）。陈胜大泽乡首事后，召平受张楚之命就近攻取广陵，久未克下。二世二年（前208）闻知陈胜已败走、章邯秦军且将南下，召平果断渡长江南赴吴中，假托陈王诏命拜会稽首领项梁为「楚王上柱国」，劝促项梁借「江东已定」之势率八千子弟渡江北上西击秦，直接促成项氏主力出吴与陈婴、英布汇流。",
+        "bioLinks": [
+          {
+            "text": "陈胜",
+            "personId": "chen-sheng"
+          },
+          {
+            "text": "项梁",
+            "personId": "xiang-liang"
+          },
+          {
+            "text": "陈婴",
+            "personId": "chen-ying"
+          },
+          {
+            "text": "英布",
+            "personId": "ying-bu"
+          }
+        ],
+        "tags": [
+          "广陵起事",
+          "引荐项梁",
+          "陈王将"
+        ],
+        "categories": [
+          "rebel"
+        ],
+        "polity": [
+          "minbian"
+        ],
+        "gender": "male",
+        "birthPlaceId": "yangzhou",
+        "activePlaces": [
+          "yangzhou"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "qin"
+      ],
+      "roles": [
+        "experience",
+        "active",
+        "origin"
+      ],
+      "sampleNote": "徇广陵闻陈胜败，渡江矫拜项梁为楚王上柱国促其西击秦",
+      "sampleYear": -208
+    },
+    {
+      "person": {
+        "id": "chen-ying",
+        "name": "陈婴",
+        "display": "陈婴",
+        "birthAccuracy": "unknown",
+        "death": -184,
+        "deathAccuracy": "exact",
+        "deathNote": "《汉书》卷16《高惠高后文功臣表》载堂邑安侯陈婴于高祖六年十二月甲申封，「十八年薨。高后五年，共侯禄嗣」，高祖六至十二年（7年）加孝惠七年（7年）加高后元至四年（4年）凡十八年，即前184年卒；《史记》卷18「高后四年、五年恭侯禄元年」并合。",
+        "title": "东阳起事归项梁，历楚柱国、汉堂邑安侯",
+        "bio": "陈婴（？—前184），东阳人，原为县令史，素以信谨被称为长者。秦末东阳少年杀县令起义聚至二万人，强立陈婴为首并欲尊为王，陈婴听从母亲「暴得大名不祥，不如有所属」之诫，率二万兵马归附「世世将家」的项梁，受任楚上柱国，辅楚怀王、项羽转战。项羽败亡后归汉，平定豫章与浙江，高祖六年封堂邑侯，又相楚元王十余年，高后四年卒，谥安侯。",
+        "bioLinks": [
+          {
+            "text": "项梁",
+            "personId": "xiang-liang"
+          },
+          {
+            "text": "楚怀王",
+            "personId": "xiong-xin"
+          },
+          {
+            "text": "项羽",
+            "personId": "xiang-yu"
+          }
+        ],
+        "tags": [
+          "东阳令史",
+          "母止称王",
+          "堂邑侯"
+        ],
+        "categories": [
+          "general",
+          "minister"
+        ],
+        "primary": "general",
+        "polity": [
+          "chu",
+          "han"
+        ],
+        "gender": "male",
+        "activePlaces": [
+          "yangzhou",
+          "xuzhou"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "qin",
+        "western-han"
+      ],
+      "aliases": [
+        "堂邑安侯"
+      ],
+      "roles": [
+        "active"
+      ]
+    },
     {
       "person": {
         "id": "dong-zhongshu",
@@ -2234,6 +2353,66 @@
       "roles": [
         "active"
       ]
+    },
+    {
+      "person": {
+        "id": "zhang-heng-sui",
+        "name": "张衡",
+        "display": "张衡",
+        "birthAccuracy": "unknown",
+        "death": 612,
+        "deathAccuracy": "exact",
+        "title": "炀帝蕃邸首席谋主、御史大夫，终被赐尽",
+        "bio": "张衡（？—612），字建平，河内人。少受《三礼》于沈重，早年敢直谏周武帝居丧出猎。入隋后长期担任晋王杨广并州、扬州幕府司马与心腹，炀帝夺宗及仁寿宫文帝崩变，张衡皆核心与闻。炀帝嗣位迁御史大夫，至开道九十里临幸其宅宴饮三日；旋因谏省劳役渐遭疑忌，外贬榆林、督役江都，复因杨玄感、王世充举发其惋惜薛道衡及减顿具之过而除名，大业八年赐死于家。",
+        "bioLinks": [
+          {
+            "text": "杨广",
+            "personId": "yang-guang"
+          },
+          {
+            "text": "杨玄感",
+            "personId": "yang-xuan-gan"
+          },
+          {
+            "text": "王世充",
+            "personId": "wang-shichong"
+          },
+          {
+            "text": "薛道衡",
+            "personId": "xue-daoheng"
+          }
+        ],
+        "tags": [
+          "夺宗之谋",
+          "御史大夫",
+          "仁寿宫侍疾"
+        ],
+        "categories": [
+          "minister"
+        ],
+        "polity": [
+          "sui"
+        ],
+        "gender": "male",
+        "activePlaces": [
+          "changan",
+          "luoyang",
+          "yangzhou"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "sui"
+      ],
+      "aliases": [
+        "建平"
+      ],
+      "roles": [
+        "experience",
+        "active"
+      ],
+      "sampleNote": "任晋王广并、扬二州府僚，谋划夺宗大计",
+      "sampleYear": 600
     },
     {
       "person": {

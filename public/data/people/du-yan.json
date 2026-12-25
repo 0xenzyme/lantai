@@ -139,7 +139,8 @@
   ],
   "events": [],
   "collections": [
-    "qingli-xinzheng"
+    "qingli-xinzheng",
+    "pucheng-zhangshi"
   ],
   "aliases": [
     "杜世昌",
@@ -236,6 +237,11 @@
           {
             "text": "富弼",
             "personId": "fu-bi"
+          },
+          {
+            "text": "枢密使",
+            "kind": "concept",
+            "id": "shumishi-fanzhen"
           }
         ]
       }
@@ -284,6 +290,13 @@
       "kind": "classic"
     }
   ],
+  "familyLinks": [
+    {
+      "collectionId": "pucheng-zhangshi",
+      "kind": "related",
+      "role": "同朝：庆历间与章得象并居相位，杜衍主持更张而得象持重"
+    }
+  ],
   "bioLinks": [
     {
       "text": "范仲淹",
@@ -308,6 +321,11 @@
         "text": "凤翔",
         "kind": "place",
         "id": "fengxiang"
+      },
+      {
+        "text": "枢密使",
+        "kind": "concept",
+        "id": "shumishi-fanzhen"
       },
       {
         "text": "商丘",

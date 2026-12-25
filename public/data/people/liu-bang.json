@@ -357,6 +357,71 @@
     },
     {
       "source": "liu-bang",
+      "target": "yang-xiong-qin",
+      "type": "rival",
+      "directed": false,
+      "since": -207,
+      "notes": [
+        "二世三年刘邦大破秦将杨熊于白马与曲遇东（《史记》卷8·高祖本纪）"
+      ],
+      "topicIds": [
+        "qin"
+      ]
+    },
+    {
+      "source": "liu-bang",
+      "target": "chen-ying",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": -202,
+      "notes": [
+        "项羽死后陈婴属汉，定豫章浙江封堂邑侯并相楚元王（《史记》卷18·高祖功臣侯者年表）"
+      ],
+      "topicIds": [
+        "qin"
+      ]
+    },
+    {
+      "source": "liu-bang",
+      "target": "xiang-bo",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": -201,
+      "notes": [
+        "鸿门受翼蔽解难并约为婚姻，汉兴高祖封项伯为射阳侯、赐姓刘氏（《史记》卷7·项羽本纪）"
+      ],
+      "topicIds": [
+        "qin"
+      ]
+    },
+    {
+      "source": "liu-bang",
+      "target": "ji-bu",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": -202,
+      "notes": [
+        "高祖初悬千金购季布，经滕公与朱家劝说乃赦之拜郎中（《史记》卷100·季布栾布列传）"
+      ],
+      "topicIds": [
+        "qin"
+      ]
+    },
+    {
+      "source": "liu-bang",
+      "target": "wang-ling-han",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": -205,
+      "notes": [
+        "高祖微时兄事王陵，陵以南阳众属汉定天下，封安国侯，临终嘱吕后用为右相（《史记》卷56·陈丞相世家）"
+      ],
+      "topicIds": [
+        "qin"
+      ]
+    },
+    {
+      "source": "liu-bang",
       "target": "cao-can",
       "type": "ruler-subject",
       "directed": true,
@@ -874,6 +939,10 @@
     {
       "text": "陈平",
       "personId": "chen-ping"
+    },
+    {
+      "text": "王陵",
+      "personId": "wang-ling-han"
     },
     {
       "text": "周勃",

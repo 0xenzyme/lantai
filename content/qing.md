@@ -303,3 +303,11 @@
 | [liu-guangdi](qing/liu-guangdi.md) | 刘光第 | 刘光第 | full |
 | [lin-xu](qing/lin-xu.md) | 林旭 | 林旭 | full |
 | [kang-guangren](qing/kang-guangren.md) | 康广仁 | 康广仁 | full |
+| [wang-shimin](qing/wang-shimin.md) | 王时敏 | 王时敏 | full |
+| [wang-jian-taicang](qing/wang-jian-taicang.md) | 王鉴 | 王鉴 | full |
+| [wang-yuanqi](qing/wang-yuanqi.md) | 王原祁 | 王原祁 | full |
+| [fang-guancheng](qing/fang-guancheng.md) | 方观承 | 方观承 | full |
+| [zhang-ying-qing](qing/zhang-ying-qing.md) | 张英 | 张英 | full |
+| [zhang-tinglu](qing/zhang-tinglu.md) | 张廷璐 | 张廷璐 | full |
+| [zhang-ruoai](qing/zhang-ruoai.md) | 张若霭 | 张若霭 | full |
+| [zhang-ruocheng](qing/zhang-ruocheng.md) | 张若澄 | 张若澄 | full |

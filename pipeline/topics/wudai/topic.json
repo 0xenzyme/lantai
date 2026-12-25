@@ -568,6 +568,10 @@
     {
       "id": "xiao-siwen",
       "lane": "khitan"
+    },
+    {
+      "id": "kang-moji",
+      "lane": "khitan"
     }
   ],
   "relationTypes": [
@@ -2125,6 +2129,27 @@
       "target": "li-maozhen",
       "type": "rival",
       "note": "昭宗在凤翔时韩偓坚拒为韦贻范草复相制，李茂贞与宦官俱怨之。（《新唐书·卷一百八十三·韩偓传》）"
+    },
+    {
+      "source": "yelv-abaoji",
+      "target": "kang-moji",
+      "type": "ruler-subject",
+      "since": 918,
+      "note": "太祖攻蓟州得康默记，神册三年命充版筑使建皇都，累官左尚书、皇都夷离毕、佐命功臣。（《辽史·卷七十四·康默记传》）"
+    },
+    {
+      "source": "kang-moji",
+      "target": "han-yanhui",
+      "type": "peer",
+      "since": 926,
+      "note": "天显元年三月太祖命夷离毕康默记与左仆射韩延徽共攻渤海长岭府，八月克之。（《辽史·卷二·太祖本纪下、卷七十四·康默记传》）"
+    },
+    {
+      "source": "shulv-ping",
+      "target": "kang-moji",
+      "type": "ruler-subject",
+      "since": 926,
+      "note": "天显元年七月太祖崩后述律皇后称制，八月康默记攻下长岭府，归营太祖山陵毕而卒。（《辽史·卷二·太祖本纪下、卷七十四·康默记传》）"
     }
   ],
   "events": [

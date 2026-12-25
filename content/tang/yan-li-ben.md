@@ -27,11 +27,25 @@ sources:
   - work: 旧唐书
     part: 卷77·列传第二十七
     kind: classic
+  - work: 旧唐书
+    part: 卷3·太宗本纪下
+    kind: classic
+  - work: 新唐书
+    part: 卷59·艺文三
+    kind: classic
+  - work: 新唐书
+    part: 卷102·褚亮传
+    kind: classic
+  - work: 资治通鉴
+    part: 卷189·武德四年十月
+    kind: classic
 works:
   - id: qinfu-shiba-xueshi-tu
     title: 秦府十八学士图
     kind: painting
-    note: 阎立本为秦府学士画像，褚亮作赞，画上题姓名、爵位与里籍，藏在书府。
+    year: 621
+    yearAccuracy: exact
+    note: 武德四年十月秦王世民开文学馆，使库直阎立本为十八学士图像，褚亮作赞，藏在书府。
     sources:
       - work: 新唐书
         part: 卷59·艺文三
@@ -39,13 +53,21 @@ works:
       - work: 新唐书
         part: 卷102·褚亮传
         kind: classic
+      - work: 资治通鉴
+        part: 卷189·武德四年十月
+        kind: classic
   - id: lingyange-gongchen-tu
     title: 凌烟阁功臣二十四人图
     kind: painting
-    note: 《新唐书·艺文志》在阎立本名下与《秦府十八学士图》分列：这一组画的是凌烟阁二十四位功臣。
+    year: 643
+    yearAccuracy: exact
+    note: 贞观十七年正月戊申诏图画功臣二十四人于凌烟阁，为阎立本所作。
     sources:
       - work: 新唐书
         part: 卷59·艺文三
+        kind: classic
+      - work: 旧唐书
+        part: 卷3·太宗本纪下
         kind: classic
   - id: mingjun-ru-xiongnu-tu
     title: 明君入匈奴图
@@ -62,6 +84,14 @@ works:
     sources:
       - work: 德隅斋画品
         part: 全一卷·番客入朝图
+        kind: classic
+  - id: chunyuanchi-yiniaotu
+    title: 春苑池异鸟图
+    kind: painting
+    note: 唐太宗与侍臣泛舟春苑池，见池中有异鸟随波容与，诏座者赋诗并召主爵郎中阎立本写其状。
+    sources:
+      - work: 旧唐书
+        part: 卷77·列传第二十七
         kind: classic
 experiences:
   - id: zongzhang-1-yan-li-ben-youxiang

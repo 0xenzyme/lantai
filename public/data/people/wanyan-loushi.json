@@ -101,6 +101,32 @@
       "topicIds": [
         "song"
       ]
+    },
+    {
+      "source": "wanyan-loushi",
+      "target": "wanyan-wolu",
+      "type": "peer",
+      "directed": false,
+      "since": 1122,
+      "notes": [
+        "天辅六年破辽西京，并与完颜娄室合军于宜水、野谷大败救辽夏将李良辅（《金史·卷七十一·斡鲁传、卷七十二·娄室传》）"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "li-liangfu",
+      "target": "wanyan-loushi",
+      "type": "rival",
+      "directed": false,
+      "since": 1122,
+      "notes": [
+        "天辅六年完颜娄室率千骑侦破李良辅军，会斡鲁合击于宜水、野谷大败之（《金史·卷七十二·娄室传、卷一百三十四》）"
+      ],
+      "topicIds": [
+        "song"
+      ]
     }
   ],
   "events": [
@@ -247,6 +273,10 @@
     }
   ],
   "bioLinks": [
+    {
+      "text": "李良辅",
+      "personId": "li-liangfu"
+    },
     {
       "text": "张浚",
       "personId": "zhang-jun"

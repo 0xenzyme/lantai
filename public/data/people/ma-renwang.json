@@ -94,7 +94,16 @@
           "kind": "classic"
         }
       ],
-      "personalActivity": true
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "枢密使",
+            "kind": "concept",
+            "id": "shumishi-fanzhen"
+          }
+        ]
+      }
     },
     {
       "id": "canzhi-zhengshi",
@@ -130,7 +139,16 @@
           "kind": "classic"
         }
       ],
-      "personalActivity": true
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "枢密使",
+            "kind": "concept",
+            "id": "shumishi-fanzhen"
+          }
+        ]
+      }
     },
     {
       "id": "zhishi-zhu-wenxian",
@@ -170,6 +188,11 @@
         "text": "松山",
         "kind": "place",
         "id": "songshan-jinzhou"
+      },
+      {
+        "text": "枢密使",
+        "kind": "concept",
+        "id": "shumishi-fanzhen"
       }
     ]
   }

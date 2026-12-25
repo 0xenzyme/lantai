@@ -23,6 +23,39 @@ sources:
   - work: 旧唐书
     part: 卷63·列传第十三
     kind: classic
+  - work: 新唐书
+    part: 卷58·艺文二
+    kind: classic
+  - work: 新唐书
+    part: 卷60·艺文四
+    kind: classic
+works:
+  - id: fei-bianming-lun
+    title: 非辩命论
+    kind: prose
+    note: 萧瑀常观刘孝标《辩命论》，恶其伤先王之教、迷性命之理，乃作《非辩命论》以释之。
+    sources:
+      - work: 旧唐书
+        part: 卷63·列传第十三
+        kind: classic
+  - id: wude-ling
+    title: 武德令
+    kind: book
+    year: 624
+    yearAccuracy: exact
+    note: 《新唐书·艺文志》刑法类著录《令》三十一卷，注为尚书左仆射裴寂、右仆射萧瑀等奉诏撰定，武德七年（624）上。
+    sources:
+      - work: 新唐书
+        part: 卷58·艺文二
+        kind: classic
+  - id: xiao-yu-ji
+    title: 萧瑀集
+    kind: book
+    note: 《新唐书·艺文志》别集类著录《萧瑀集》一卷。
+    sources:
+      - work: 新唐书
+        part: 卷60·艺文四
+        kind: classic
 experiences:
   - id: wude-5-neishiling
     label: 拜内史令

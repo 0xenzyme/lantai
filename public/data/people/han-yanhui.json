@@ -58,6 +58,19 @@
       "topicIds": [
         "wudai"
       ]
+    },
+    {
+      "source": "han-yanhui",
+      "target": "kang-moji",
+      "type": "peer",
+      "directed": false,
+      "since": 926,
+      "notes": [
+        "天显元年三月太祖命夷离毕康默记与左仆射韩延徽共攻渤海长岭府，八月克之。（《辽史·卷二·太祖本纪下、卷七十四·康默记传》）"
+      ],
+      "topicIds": [
+        "wudai"
+      ]
     }
   ],
   "events": [],
@@ -88,7 +101,15 @@
           "kind": "classic"
         }
       ],
-      "personalActivity": true
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "康默记",
+            "personId": "kang-moji"
+          }
+        ]
+      }
     },
     {
       "id": "hedong-celi",
@@ -141,6 +162,10 @@
     {
       "text": "冯道",
       "personId": "feng-dao"
+    },
+    {
+      "text": "康默记",
+      "personId": "kang-moji"
     }
   ]
 }

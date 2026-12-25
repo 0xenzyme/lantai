@@ -16,8 +16,8 @@
     34.6197
   ],
   "summary": "夏商周至东汉魏晋北魏隋唐的东都与中原礼制中心，居河洛之中。",
-  "eventCount": 74,
-  "personCount": 449,
+  "eventCount": 81,
+  "personCount": 470,
   "dynasties": [
     "western-zhou",
     "spring-autumn",
@@ -1124,6 +1124,77 @@
       ]
     },
     {
+      "id": "donghan-ci-wonu-guowang-yin",
+      "name": "东汉光武帝赐倭奴国王印绶",
+      "display": "赐倭奴国王印",
+      "kind": "point",
+      "type": "diplomatic",
+      "catalogs": [
+        "history"
+      ],
+      "importance": 2,
+      "year": 57,
+      "yearAccuracy": "exact",
+      "yearNote": "《后汉书·光武帝纪下》《东夷传》及《后汉纪》卷8均系倭奴国王遣使奉献、光武赐以印绶于建武中元二年（57）正月。",
+      "place": "洛阳",
+      "placeNow": "今河南洛阳",
+      "placeIds": [
+        "luoyang"
+      ],
+      "polity": [
+        "han",
+        "riben"
+      ],
+      "people": [
+        "liu-xiu"
+      ],
+      "result": "倭奴国使臣自称大夫奉贡朝贺并获赐印绶，为正史所载中日最早明确官方通使。",
+      "aliases": [
+        "建武中元倭奴入贡",
+        "汉委奴国王印"
+      ],
+      "tags": [
+        "倭奴国",
+        "朝贡",
+        "东亚外交",
+        "东汉"
+      ],
+      "dynasties": [
+        "eastern-han"
+      ],
+      "desc": "建武中元二年（57）正月，东夷倭奴国王遣使至洛阳奉贡朝贺，其使自称大夫。光武帝刘秀厚加抚纳，赐以印绶。\n\n此即后世日本九州志贺岛出土“汉委奴国王”金印所印证之中日早期官方通使史事，标志东亚海上岛国正式纳入中原王朝之朝贡视野。",
+      "sources": [
+        {
+          "work": "後漢書",
+          "part": "卷001下 光武帝紀",
+          "kind": "classic"
+        },
+        {
+          "work": "後漢書",
+          "part": "卷085 東夷傳",
+          "kind": "classic"
+        },
+        {
+          "work": "後漢紀",
+          "part": "卷008 孝光武皇帝紀",
+          "kind": "classic"
+        }
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "刘秀",
+            "personId": "liu-xiu"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      }
+    },
+    {
       "id": "yongping-qiu-fa",
       "name": "永平求法，佛教传入中土",
       "display": "永平求法",
@@ -1420,21 +1491,7 @@
           "part": "张衡与候风地动仪相关章节",
           "kind": "modern"
         }
-      ],
-      "proseLinks": {
-        "desc": [
-          {
-            "text": "张衡",
-            "personId": "zhang-heng"
-          }
-        ],
-        "result": [
-          {
-            "text": "张衡",
-            "personId": "zhang-heng"
-          }
-        ]
-      }
+      ]
     },
     {
       "id": "danggu-zhi-huo",
@@ -1848,6 +1905,87 @@
           {
             "text": "汉献帝",
             "personId": "liu-xie-xiandi"
+          }
+        ]
+      }
+    },
+    {
+      "id": "caowei-cefeng-qinwei-wowang",
+      "name": "曹魏册封卑弥呼为亲魏倭王",
+      "display": "册封亲魏倭王",
+      "kind": "span",
+      "type": "diplomatic",
+      "catalogs": [
+        "history"
+      ],
+      "importance": 2,
+      "year": 238,
+      "yearAccuracy": "disputed",
+      "yearNote": "《三国志·魏书·倭人传》系卑弥呼遣难升米朝献与魏帝诏封“亲魏倭王”于景初二年（238）；《梁书·倭传》《北史·倭国传》作景初三年（239）公孙渊既诛后，今从《三国志》系于238年，迄使节往返之239年。",
+      "endYear": 239,
+      "endYearAccuracy": "exact",
+      "endYearNote": "《梁书》《北史》所记景初三年（239）及带方太守奉诏颁赐金印紫绶迄于是年。",
+      "place": "洛阳・带方郡",
+      "placeNow": "今河南洛阳・朝鲜半岛中部",
+      "placeIds": [
+        "luoyang"
+      ],
+      "polity": [
+        "wei",
+        "riben"
+      ],
+      "people": [
+        "cao-rui"
+      ],
+      "result": "曹魏诏拜邪马台女王卑弥呼为亲魏倭王、假金印紫绶，确立三国时期东亚朝贡册封关系。",
+      "aliases": [
+        "卑弥呼遣使朝魏",
+        "亲魏倭王"
+      ],
+      "tags": [
+        "亲魏倭王",
+        "卑弥呼",
+        "朝贡",
+        "三国"
+      ],
+      "dynasties": [
+        "three-kingdoms"
+      ],
+      "desc": "景初二年（238）司马懿平定辽东公孙渊后，带方、乐浪归于曹魏。倭女王卑弥呼即遣大夫难升米、次使都市牛利诣带方郡求诣天子朝献，由太守刘夏护送至洛阳。\n\n魏明帝下诏拜卑弥呼为“亲魏倭王”，假金印紫绶，并赐绛地交龙锦、五尺刀、铜镜等物，又以难升米为率善中郎将。此后正始年间魏、倭使节仍多次往还。",
+      "sources": [
+        {
+          "work": "三國志",
+          "part": "卷030 魏書·東夷傳·倭人",
+          "kind": "classic"
+        },
+        {
+          "work": "梁書",
+          "part": "卷054 諸夷傳·倭",
+          "kind": "classic"
+        },
+        {
+          "work": "北史",
+          "part": "卷094 倭國傳",
+          "kind": "classic"
+        }
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "魏明帝",
+            "personId": "cao-rui"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ],
+        "result": [
+          {
+            "text": "三国时期",
+            "kind": "era",
+            "id": "three-kingdoms"
           }
         ]
       }
@@ -2437,6 +2575,88 @@
       }
     },
     {
+      "id": "xijin-li-guozixue",
+      "name": "西晋初立国子学",
+      "display": "西晋立国子学",
+      "kind": "point",
+      "type": "cultural",
+      "catalogs": [
+        "history"
+      ],
+      "importance": 2,
+      "year": 278,
+      "yearAccuracy": "disputed",
+      "yearNote": "《晋书·武帝纪》《职官志》均系武帝初立国子学于咸宁四年（278）五月；《宋书·礼志一》作咸宁二年（276），今从《晋书》本纪系于278年。",
+      "place": "洛阳",
+      "placeNow": "今河南洛阳",
+      "placeIds": [
+        "luoyang"
+      ],
+      "polity": [
+        "jin"
+      ],
+      "people": [
+        "sima-yan"
+      ],
+      "result": "太学之外别设国子学，置国子祭酒、博士与助教十五人专教公卿子弟，开魏晋南北朝官学双轨之制。",
+      "aliases": [
+        "咸宁立国子学",
+        "晋初立国子学"
+      ],
+      "tags": [
+        "国子学",
+        "教育",
+        "西晋"
+      ],
+      "dynasties": [
+        "three-kingdoms",
+        "western-jin"
+      ],
+      "desc": "晋初承曹魏之制，太学置博士十九人。咸宁四年（278）五月，晋武帝下诏初立国子学，定置国子祭酒、博士各一人，助教十五人，博士皆选履行清淳、通明典义者充任，以教高官公卿子弟。\n\n此后国子学与太学并立而渐重贵游子弟，成为两晋南北朝乃至隋唐最高学府国子监制度的直接渊源。",
+      "sources": [
+        {
+          "work": "晉書",
+          "part": "卷003 武帝紀",
+          "kind": "classic"
+        },
+        {
+          "work": "晉書",
+          "part": "卷024 職官志",
+          "kind": "classic"
+        },
+        {
+          "work": "宋書",
+          "part": "卷014 禮志一",
+          "kind": "classic"
+        }
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "晋武帝",
+            "personId": "sima-yan"
+          },
+          {
+            "text": "南北朝",
+            "kind": "era",
+            "id": "northern-southern"
+          },
+          {
+            "text": "国子监",
+            "kind": "concept",
+            "id": "shuyuan-taixue"
+          }
+        ],
+        "result": [
+          {
+            "text": "南北朝",
+            "kind": "era",
+            "id": "northern-southern"
+          }
+        ]
+      }
+    },
+    {
       "id": "chenshou-sanguozhi",
       "name": "陈寿撰《三国志》",
       "display": "陈寿三国志",
@@ -2505,6 +2725,80 @@
           {
             "text": "张华",
             "personId": "zhang-hua"
+          }
+        ]
+      }
+    },
+    {
+      "id": "duyu-chunqiu-jijie",
+      "name": "杜预撰《春秋左氏经传集解》",
+      "display": "《春秋左氏集解》",
+      "kind": "span",
+      "type": "cultural",
+      "catalogs": [
+        "history"
+      ],
+      "importance": 2,
+      "year": 280,
+      "yearAccuracy": "approx",
+      "yearNote": "《晋书·杜预传》记杜预平吴立功后耽思经籍、著《春秋左氏经传集解》与《释例》，平吴在太康元年（280），预卒于太康五年（284）闰十二月（公历285年初），故约系于280—284年间。",
+      "endYear": 284,
+      "endYearAccuracy": "approx",
+      "endYearNote": "《晋书·武帝纪》系杜预卒于太康五年（284）闰十二月，《集解》及《释例》比老乃成。",
+      "place": "襄阳・洛阳",
+      "placeNow": "今湖北襄阳・河南洛阳",
+      "placeIds": [
+        "xiangyang",
+        "luoyang"
+      ],
+      "polity": [
+        "jin"
+      ],
+      "people": [
+        "du-yu"
+      ],
+      "result": "汇集经传为一书并辅以《释例》《春秋长历》，奠定后世《左传》注疏正宗地位。",
+      "aliases": [
+        "春秋左氏经传集解",
+        "杜预集解"
+      ],
+      "tags": [
+        "经学",
+        "左传",
+        "西晋"
+      ],
+      "dynasties": [
+        "three-kingdoms",
+        "western-jin"
+      ],
+      "desc": "太康元年（280）平吴之后，镇南大将军杜预于镇守之余耽思经籍，斥除《公羊》《谷梁》穿凿之说，以《左传》解《春秋》经文，编撰《春秋左氏经传集解》三十卷，并著《释例》《盟会图》《春秋长历》相辅成一家之学。\n\n该书初成时唯有秘书监挚虞深加赏识，至南北朝隋唐遂与孔颖达疏并立学官，成为千余年间研治《左传》的标准注本。",
+      "sources": [
+        {
+          "work": "晉書",
+          "part": "卷034 杜預傳",
+          "kind": "classic"
+        },
+        {
+          "work": "隋書",
+          "part": "卷032 經籍志一",
+          "kind": "classic"
+        },
+        {
+          "work": "春秋左傳正義",
+          "part": "卷01 序",
+          "kind": "classic"
+        }
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "杜预",
+            "personId": "du-yu"
+          },
+          {
+            "text": "南北朝",
+            "kind": "era",
+            "id": "northern-southern"
           }
         ]
       }
@@ -2639,6 +2933,188 @@
           {
             "text": "晋武帝",
             "personId": "sima-yan"
+          }
+        ]
+      }
+    },
+    {
+      "id": "xunxu-zhongjing-xinbu",
+      "name": "荀勖领秘书监著《中经新簿》",
+      "display": "《中经新簿》",
+      "kind": "point",
+      "type": "cultural",
+      "catalogs": [
+        "history"
+      ],
+      "importance": 2,
+      "year": 281,
+      "yearAccuracy": "approx",
+      "yearNote": "《晋书·荀勖传》《隋书·经籍志一》记荀勖领秘书监与张华整理记籍、因魏郑默《中经》更著《新簿》四部并著录汲冢书，汲冢竹书出于太康二年（281），荀勖卒于太康十年（289），今约系于281年。",
+      "place": "洛阳",
+      "placeNow": "今河南洛阳",
+      "placeIds": [
+        "luoyang"
+      ],
+      "polity": [
+        "jin"
+      ],
+      "people": [
+        "xun-xu",
+        "zhang-hua"
+      ],
+      "result": "《中经新簿》始分典籍为甲乙丙丁四部，成为中国古代经史子集四部分类法之先声。",
+      "aliases": [
+        "中经新簿",
+        "荀勖新簿"
+      ],
+      "tags": [
+        "目录学",
+        "四部分类",
+        "西晋"
+      ],
+      "dynasties": [
+        "western-jin"
+      ],
+      "desc": "西晋秘书监荀勖与中书令张华依刘向《别录》整理国家藏书，并在曹魏秘书郎郑默《中经》的基础上编定《中经新簿》，合四部二万九千九百四十五卷。\n\n《新簿》首创甲、乙、丙、丁四部体例：甲部录六艺小学，乙部录诸子兵家术数，丙部录史记旧事杂事，丁部录诗赋图赞及新出汲冢书，奠定了中国古代图书经史子集四部分类法的基本格局。",
+      "sources": [
+        {
+          "work": "晉書",
+          "part": "卷039 荀勖傳",
+          "kind": "classic"
+        },
+        {
+          "work": "隋書",
+          "part": "卷032 經籍志一",
+          "kind": "classic"
+        },
+        {
+          "work": "隋書",
+          "part": "卷049 牛弘傳",
+          "kind": "classic"
+        },
+        {
+          "work": "舊唐書",
+          "part": "卷046 經籍志上",
+          "kind": "classic"
+        }
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "荀勖",
+            "personId": "xun-xu"
+          },
+          {
+            "text": "张华",
+            "personId": "zhang-hua"
+          },
+          {
+            "text": "西晋",
+            "kind": "era",
+            "id": "western-jin"
+          }
+        ]
+      }
+    },
+    {
+      "id": "zuosi-sandufu",
+      "name": "左思作《三都赋》洛阳纸贵",
+      "display": "《三都赋》洛阳纸贵",
+      "kind": "point",
+      "type": "cultural",
+      "catalogs": [
+        "history"
+      ],
+      "importance": 2,
+      "year": 282,
+      "yearAccuracy": "approx",
+      "yearNote": "《晋书·左思传》记左思构思十年成《三都赋》，呈皇甫谧作序（谧卒于太康三年即282年），其后张载、刘逵为注，张华见而叹赏致“洛阳为之纸贵”，今约系于成赋作序之282年前后。",
+      "place": "洛阳",
+      "placeNow": "今河南洛阳",
+      "placeIds": [
+        "luoyang"
+      ],
+      "polity": [
+        "jin"
+      ],
+      "people": [
+        "zuo-si",
+        "huangfu-mi",
+        "zhang-hua",
+        "lu-ji"
+      ],
+      "result": "左思以十年征实工夫成赋，得皇甫谧、张华推重而风靡京师，陆机亦为之辍笔。",
+      "aliases": [
+        "三都赋",
+        "洛阳纸贵"
+      ],
+      "tags": [
+        "辞赋",
+        "文学",
+        "洛阳纸贵",
+        "西晋"
+      ],
+      "dynasties": [
+        "western-jin"
+      ],
+      "desc": "齐人左思移家京师洛阳后，欲作《三都赋》以拟班固、张衡，乃求为秘书郎以博阅图籍，构思十年，门庭籓溷皆置笔纸，遇得一句即疏录之。赋成初未为时人所重，左思造访名士皇甫谧，谧深加称善并为其作序，著作郎张载与中书郎刘逵亦分别为三都作注。\n\n司空张华见之叹为“班、张之流”，于是京城豪贵之家竞相传写，“洛阳为之纸贵”。原本亦欲作此赋的陆机读后绝为叹伏，遂自辍笔。",
+      "sources": [
+        {
+          "work": "晉書",
+          "part": "卷092 文苑傳·左思",
+          "kind": "classic"
+        },
+        {
+          "work": "舊唐書",
+          "part": "卷047 經籍志下",
+          "kind": "classic"
+        },
+        {
+          "work": "新唐書",
+          "part": "卷060 藝文志四",
+          "kind": "classic"
+        }
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "左思",
+            "personId": "zuo-si"
+          },
+          {
+            "text": "皇甫谧",
+            "personId": "huangfu-mi"
+          },
+          {
+            "text": "张华",
+            "personId": "zhang-hua"
+          },
+          {
+            "text": "陆机",
+            "personId": "lu-ji"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ],
+        "result": [
+          {
+            "text": "左思",
+            "personId": "zuo-si"
+          },
+          {
+            "text": "皇甫谧",
+            "personId": "huangfu-mi"
+          },
+          {
+            "text": "张华",
+            "personId": "zhang-hua"
+          },
+          {
+            "text": "陆机",
+            "personId": "lu-ji"
           }
         ]
       }
@@ -4316,6 +4792,69 @@
             "text": "洛阳",
             "kind": "place",
             "id": "luoyang"
+          }
+        ]
+      }
+    },
+    {
+      "id": "suiyangdi-guanwendian-cangshu",
+      "name": "隋炀帝东都置观文殿藏书",
+      "display": "观文殿藏书",
+      "kind": "span",
+      "type": "cultural",
+      "catalogs": [
+        "history"
+      ],
+      "importance": 2,
+      "year": 605,
+      "yearAccuracy": "approx",
+      "yearNote": "《隋书·经籍志一》记炀帝即位（605）后命秘阁之书限写五十副本，分三品贮于东都观文殿东西厢并建妙楷、宝迹二台藏书画；《资治通鉴》卷182系设机关书室十四间及修撰新书成于大业十一年（615）正月。",
+      "endYear": 615,
+      "endYearAccuracy": "exact",
+      "endYearNote": "《资治通鉴》卷182系于大业十一年（615）正月。",
+      "place": "东都洛阳",
+      "placeNow": "今河南洛阳",
+      "placeIds": [
+        "luoyang"
+      ],
+      "polity": [
+        "sui"
+      ],
+      "people": [
+        "yang-guang"
+      ],
+      "result": "删冗精校得正御本三万七千余卷并写五十副本分贮，又聚历代名迹于妙楷、宝迹二台。",
+      "aliases": [
+        "东都观文殿藏书",
+        "观文殿书室"
+      ],
+      "tags": [
+        "藏书",
+        "目录",
+        "观文殿",
+        "隋"
+      ],
+      "dynasties": [
+        "sui"
+      ],
+      "desc": "隋炀帝即位后，命秘书监柳顾言等诠次西京嘉则殿三十七万卷藏书，汰除复重，得正御本三万七千余卷，限写五十副本，分上、中、下三品轴装，分置两京宫省，于东都观文殿东西厢构屋分贮甲乙丙丁四部。\n\n大业十一年（615）正月，增秘书省学士百二十员，并在观文殿前设书室十四间施机关锦幔，又于殿后建妙楷、宝迹二台专藏魏晋以来书法名画。此批典籍虽于唐初西运砥柱多所漂没，其余绪仍为《隋书·经籍志》所赖以著录。",
+      "sources": [
+        {
+          "work": "隋書",
+          "part": "卷032 經籍志一",
+          "kind": "classic"
+        },
+        {
+          "work": "資治通鑑",
+          "part": "卷182 大業十一年",
+          "kind": "classic"
+        }
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "隋炀帝",
+            "personId": "yang-guang"
           }
         ]
       }
@@ -7511,6 +8050,61 @@
       ],
       "sampleNote": "汉王受封",
       "sampleYear": -206
+    },
+    {
+      "person": {
+        "id": "ji-bu",
+        "name": "季布",
+        "display": "季布",
+        "birthAccuracy": "unknown",
+        "deathAccuracy": "unknown",
+        "title": "项羽骁将，一诺千金，归汉任中郎将、河东守",
+        "bio": "季布，楚人，素以任侠信义著称，楚谚谓「得黄金百，不如得季布一诺」。秦末楚汉战争中为项羽重要战将，屡次追窘汉王刘邦。项羽败亡后遭汉廷千金悬赏缉捕，季布听从濮阳周氏计髡钳自卖为奴于鲁人朱家，赖夏侯婴从容进言「臣各为其主用，忌壮士适足资敌」而蒙赦，召拜郎中。惠帝、吕后朝任中郎将，曾廷斥樊哙欲以十万众横行匈奴乃「面谩」；文帝时镇河东守，复直言谏止天子以一人毁誉轻进退大臣。",
+        "bioLinks": [
+          {
+            "text": "项羽",
+            "personId": "xiang-yu"
+          },
+          {
+            "text": "刘邦",
+            "personId": "liu-bang"
+          },
+          {
+            "text": "樊哙",
+            "personId": "fan-kuai"
+          }
+        ],
+        "tags": [
+          "一诺千金",
+          "楚名将",
+          "河东太守"
+        ],
+        "categories": [
+          "general"
+        ],
+        "polity": [
+          "chu",
+          "han"
+        ],
+        "gender": "male",
+        "activePlaces": [
+          "luoyang",
+          "changan"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "western-han"
+      ],
+      "aliases": [
+        "季将军"
+      ],
+      "roles": [
+        "experience",
+        "active"
+      ],
+      "sampleNote": "为项羽将数窘汉王，项亡遭购匿鲁朱家终得赦",
+      "sampleYear": -202
     },
     {
       "person": {
@@ -13965,52 +14559,6 @@
     },
     {
       "person": {
-        "id": "du-yu",
-        "name": "杜预",
-        "display": "杜预",
-        "birth": 222,
-        "birthAccuracy": "approx",
-        "death": 285,
-        "deathAccuracy": "approx",
-        "birthNote": "《晋书》卷034载杜预卒时年六十三；《资治通鉴》卷081载其卒于太康五年（284），据享年逆推，生年为约数，原典未明载。",
-        "deathNote": "原登记285年与《晋书》卷003、《资治通鉴》卷081所载太康五年（284）卒不合；保留原年份并降为approx，记其与原典所载相差一年。",
-        "title": "镇南大将军，灭吴统帅，作《春秋左氏传集解》",
-        "bio": "杜预字元凯，京兆杜陵人，祖父杜畿曾任魏尚书仆射，父亲杜恕任幽州刺史。杜恕与宣帝不合，死于幽州，杜预因此久不得调；文帝嗣立后，他尚帝妹高陆公主，起家为尚书郎，承袭丰乐亭侯。在职四年后，他转入相府参军事，钟会伐蜀时任镇西长史。钟会反叛，僚佐多被杀害，杜预凭机智脱身，增邑一千一百五十户。他博学多通，常说：“德不可以企及，立功立言可庶几也。”他不仅熟悉典籍，也愿意以功业与政务立身。\n\n西晋初年，杜预与贾充等人定律令，完成后为法令作注，主张条文简约直截，并强调“必审名分”，使禁令易守。泰始年间，他任河南尹，奉诏议官员考课。他指出魏氏考课过密，主张删去繁细条文，交由主管官逐年考察属官，累积六年后再按优劣升黜。后司隶校尉石鉴以旧怨奏劾，他被免职；陇右遭虏军侵扰时，他又任安西军司、秦州刺史。石鉴命他出兵，他判断敌军正盛、晋军兵粮悬乏，建议合力运粮、待春进讨，并陈述五不可、四不须。石鉴另以修饰城门官舍、稽乏军兴奏劾，杜预以列侯身份赎罪；后来陇右战局果如他所料。\n\n回到朝廷后，杜预因善筹略参与军国决策，先后再任度支尚书。他奏请立籍田、经营边防，并提出兴常平仓、定谷价、较盐运、制课调等五十余条措施，内求利国、外图救边，多被采纳。他也活跃于礼制、历法与工程：为元皇后丧礼议定皇太子以谅闇终制，获准；针对历法误差奏上《二元乾度历》，并使之施行；因孟津渡口险要，请建河桥于富平津。他以“造舟为梁”回应反对意见，河桥建成后，武帝率百官临会、举觞赞他，杜预则把成功归于君主支持。周庙欹器旧有形制失传后，他重新制成并奏上，武帝对此大加赞叹。精细施政和工程治理，使朝野赞他号“杜武库”，称其所学所能无所不有。\n\n平吴之议兴起时，杜预与羊祜、张华赞成出兵；羊祜病重举他自代，朝廷任为镇南大将军、都督荆州诸军事。他袭破吴西陵督张政，再把俘获士兵送还孙皓，促使孙皓召回张政、改派刘宪。太康元年正月，杜预在江陵部署进军，遣军沿江西上，另令周旨等率奇兵八百人夜渡袭乐乡，以旗帜和巴山火光扰敌，最终擒吴都督孙歆、攻克江陵，沅湘以南至交、广各州郡相继归降。诸军有人想等来年再攻，杜预说：“今兵威已振，譬如破竹，数节之后，皆迎刃而解，无复着手处也。”吴平后，他主张天下虽安也不可忘战，勤于讲武；他疏引滍水、淯水灌田万余顷，开杨口以通零、桂水运，荆州百姓称他“杜父”。杜预本人不跨马作战，射箭不能穿札，却能统兵制胜；晚年潜心经籍，著《春秋左氏经传集解》《释例》《盟会图》《春秋长历》《女记赞》。太康五年（284）他在赴任司隶校尉途中卒于邓县，年六十三。史臣称他“兼儒风而转战”。",
-        "tags": [
-          "西晋"
-        ],
-        "categories": [
-          "general",
-          "classics"
-        ],
-        "primary": "general",
-        "polity": [
-          "jin"
-        ],
-        "gender": "male",
-        "birthPlaceId": "changan",
-        "activePlaces": [
-          "jiangling",
-          "xiangyang",
-          "yiling",
-          "luoyang"
-        ],
-        "lane": ""
-      },
-      "eraIds": [
-        "three-kingdoms",
-        "western-jin"
-      ],
-      "aliases": [
-        "杜预",
-        "杜元凯"
-      ],
-      "roles": [
-        "active"
-      ]
-    },
-    {
-      "person": {
         "id": "ji-kang",
         "name": "嵇康",
         "display": "嵇康",
@@ -14388,6 +14936,69 @@
       ],
       "aliases": [
         "王戎"
+      ],
+      "roles": [
+        "active"
+      ]
+    },
+    {
+      "person": {
+        "id": "tang-bin",
+        "name": "唐彬",
+        "display": "唐彬",
+        "birth": 235,
+        "birthAccuracy": "approx",
+        "death": 294,
+        "deathAccuracy": "exact",
+        "birthNote": "据卒年294与《晋书》卷四十二本传享年六十依虚岁反推（294−60+1=235）。",
+        "title": "西晋平吴前锋名将、镇北复长城塞",
+        "bio": "唐彬，字儒宗，鲁国邹人。少便弓马、力兼人，晚乃敦悦经史，尤明《易经》，教授弟子数百人。初为郡门下掾、主簿，豫州刺史王沈集议伐吴，彬极陈可兼之势而折众疑；奉使相府，得陈骞盛赞，司马昭辟为铠曹属。邓艾死后，昭遣彬密察陇右，彬具言艾失人心、边情无虞。\n\n泰始中出守邺县、弋阳，文立虽言其「多财欲」，晋武帝仍以其能监巴东诸军事、加广武将军，上书陈平吴之策。太康元年（280）彬与王濬共率巴蜀之卒顺流东下，恒为前驱，攻陷西陵、乐乡；见吴亡将定，距建康二百里称疾迟留，以示不与诸将争物争功，士论高之，进封上庸县侯。\n\n其后监幽州诸军事、领护乌丸校尉，训兵广农、设学兴教，鲜卑遣质入贡；又重修秦长城塞，自温城抵碣石绵亘三千里，边境安宁，百姓立生碑颂之。元康初拜雍州刺史、礼延名士，元康四年（294）卒官，年六十，谥曰襄。",
+        "bioLinks": [
+          {
+            "text": "王沈",
+            "personId": "wang-shen"
+          },
+          {
+            "text": "陈骞",
+            "personId": "chen-qian"
+          },
+          {
+            "text": "王濬",
+            "personId": "wang-jun"
+          },
+          {
+            "text": "晋武帝",
+            "personId": "sima-yan"
+          }
+        ],
+        "tags": [
+          "西晋",
+          "灭吴",
+          "北边"
+        ],
+        "categories": [
+          "general",
+          "official"
+        ],
+        "primary": "general",
+        "polity": [
+          "jin"
+        ],
+        "gender": "male",
+        "activePlaces": [
+          "luoyang",
+          "beijing",
+          "changan"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "three-kingdoms",
+        "western-jin"
+      ],
+      "aliases": [
+        "唐彬",
+        "唐儒宗"
       ],
       "roles": [
         "active"
@@ -14820,6 +15431,79 @@
     },
     {
       "person": {
+        "id": "wang-jun-youzhou",
+        "name": "王浚",
+        "display": "王浚",
+        "birth": 252,
+        "birthAccuracy": "approx",
+        "death": 314,
+        "deathAccuracy": "exact",
+        "birthNote": "《晋书》卷三十九王沈传记「年十五，沈薨」，王沈卒于泰始二年（266），依虚岁推算约生于252年（266−15+1=252）。",
+        "title": "西晋幽州刺史、大司马，专制河北终为石勒所杀",
+        "bio": "王浚，字彭祖，太原晋阳人，司空王沈庶子。泰始二年（266）十五岁时王沈卒，亲戚共立为嗣，袭封博陵公。元康中转东中郎将镇许昌，及贾南风废幽愍怀太子司马遹于许昌，浚承贾后旨与黄门孙虑共害太子。\n\n后徙都督幽州诸军事，娶女妻鲜卑务勿尘以自固。八王之乱中初持两端，永兴元年（304）成都王司马颖密令右司馬和演图杀浚，浚觉而斩演，联鲜卑、乌桓二万众，以祁弘为前锋南讨，破石超、克邺城，纵鲜卑掠妇女，沉易水者八千人；惠帝还洛转骠骑大将军，怀帝朝拜司空、进大司马，兼领幽、冀二州。\n\n洛阳倾覆后，浚承制置官，与刘琨争冀州、自领尚书令，又欲因父字「处道」应「当涂高」之谶图僭尊号，诛杀谏臣霍原、刘亮等，苛暴失人心。建兴二年（314）三月，石勒佯称归附奉戴，浚喜而不设备；勒晨入蓟城执浚，责其坐观国亡、积粟不赈，押送襄国市斩之。",
+        "bioLinks": [
+          {
+            "text": "王沈",
+            "personId": "wang-shen"
+          },
+          {
+            "text": "贾南风",
+            "personId": "jia-nanfeng"
+          },
+          {
+            "text": "司马遹",
+            "personId": "sima-yu-minhuai"
+          },
+          {
+            "text": "司马颖",
+            "personId": "sima-ying"
+          },
+          {
+            "text": "刘琨",
+            "personId": "liu-kun"
+          },
+          {
+            "text": "石勒",
+            "personId": "shi-le"
+          }
+        ],
+        "tags": [
+          "西晋",
+          "幽州",
+          "八王之乱"
+        ],
+        "categories": [
+          "warlord",
+          "general"
+        ],
+        "primary": "warlord",
+        "polity": [
+          "jin"
+        ],
+        "gender": "male",
+        "birthPlaceId": "taiyuan",
+        "activePlaces": [
+          "luoyang",
+          "beijing",
+          "yecheng"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "three-kingdoms",
+        "western-jin",
+        "shiliuguo"
+      ],
+      "aliases": [
+        "王浚",
+        "王彭祖"
+      ],
+      "roles": [
+        "active"
+      ]
+    },
+    {
+      "person": {
         "id": "guanqiu-jian",
         "name": "毌丘俭",
         "display": "毌丘俭",
@@ -15166,6 +15850,78 @@
         "active"
       ],
       "sampleNote": "高贵乡公之变",
+      "sampleYear": 260
+    },
+    {
+      "person": {
+        "id": "wang-shen",
+        "name": "王沈",
+        "display": "王沈",
+        "birthAccuracy": "unknown",
+        "death": 266,
+        "deathAccuracy": "exact",
+        "title": "西晋开国佐命，博陵元公、与撰《魏书》",
+        "bio": "王沈，字处道，太原晋阳人，少孤养于从叔司空王昶。好书善文，初辟曹爽府，爽诛免官；正元中迁散骑常侍、侍中典著作，与荀顗、阮籍共撰《魏书》，《晋书》评其多为时讳。魏帝曹髦号沈为「文籍先生」，然甘露五年（260）曹髦谋讨司马昭时召沈与王业告密，沈驰白司马昭，由是封安平侯，却为清议所非。\n\n后出任豫州刺史，下教悬谷求谏，兴学敦俗、循法布政，九郡向风；复历征虏将军、都督江北诸军事，镇御东吴边境。司马炎即晋王位，拜御史大夫、守尚书令，与羊祜、荀勖、裴秀、贾充等共谋禅代大业。\n\n泰始元年（265）晋武帝受禅，以佐命勋转骠骑将军、录尚书事、统城外诸军事，固让博陵郡公而进封县公。泰始二年（266）薨，追赠司空，谥曰元，咸宁中复追封博陵郡公。子王浚嗣。",
+        "bioLinks": [
+          {
+            "text": "司马炎",
+            "personId": "sima-yan"
+          },
+          {
+            "text": "羊祜",
+            "personId": "yang-hu"
+          },
+          {
+            "text": "荀勖",
+            "personId": "xun-xu"
+          },
+          {
+            "text": "裴秀",
+            "personId": "pei-xiu"
+          },
+          {
+            "text": "贾充",
+            "personId": "jia-chong"
+          },
+          {
+            "text": "王浚",
+            "personId": "wang-jun-youzhou"
+          }
+        ],
+        "tags": [
+          "西晋",
+          "佐命",
+          "史学"
+        ],
+        "categories": [
+          "minister",
+          "historian"
+        ],
+        "primary": "minister",
+        "polity": [
+          "wei",
+          "jin"
+        ],
+        "gender": "male",
+        "birthPlaceId": "taiyuan",
+        "activePlaces": [
+          "luoyang"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "three-kingdoms",
+        "western-jin"
+      ],
+      "aliases": [
+        "王沈",
+        "王处道"
+      ],
+      "roles": [
+        "experience",
+        "active"
+      ],
+      "sampleNote": "白曹髦之谋于司马昭，封安平侯",
       "sampleYear": 260
     },
     {
@@ -15796,6 +16552,64 @@
     },
     {
       "person": {
+        "id": "liu-xuan-han",
+        "name": "刘宣",
+        "display": "刘宣",
+        "birthAccuracy": "unknown",
+        "deathAccuracy": "unknown",
+        "deathNote": "《晋书》卷一百〇一及《十六国春秋》记永凤元年（308）上尊号后未载确切卒年，永嘉四年（310）刘渊顾命大臣已无宣。",
+        "title": "汉赵丞相，密推刘渊起兵复业",
+        "bio": "刘宣，字士则，新兴匈奴人，汉赵宗室重臣。少时朴钝少言而好学修洁，师事乐安孙炎，精研《毛诗》《左氏传》，师门称其若遇汉武帝当逾金日磾；常诵《汉书·萧何、邓禹传》，立志建功立业。经并州刺史王广举荐，晋武帝召见嘉其风仪，授右部都督、给赤幛曲盖。\n\n八王之乱起，刘宣见西晋内耗、宗室相残，遂密与诸部议推从子刘渊为大单于，谋复兴匈奴基业。永兴元年（304）刘渊至左国城称大单于，复欲发兵救援司马颖而讨鲜卑、乌桓，宣固谏以为晋人奴隶御我，宜结鲜卑、乌桓为援而勿拯仇敌，渊乃止。十月刘渊即汉王位，建国号汉，以宣为丞相，军国大事悉以委之。\n\n宣历任汉赵丞相、太宰，永凤元年（308）与群僚六十四人共上尊号请刘渊称帝。其在渊草创政权之际定大计、主朝议，实为汉赵建国之首功谋主；其后未再见于永嘉四年（310）顾命之列，卒年史书未载。",
+        "bioLinks": [
+          {
+            "text": "晋武帝",
+            "personId": "sima-yan"
+          },
+          {
+            "text": "刘渊",
+            "personId": "liu-yuan"
+          }
+        ],
+        "tags": [
+          "十六国",
+          "汉赵",
+          "匈奴"
+        ],
+        "categories": [
+          "chancellor",
+          "strategist",
+          "outsider",
+          "founding"
+        ],
+        "primary": "chancellor",
+        "polity": [
+          "shiliuguo"
+        ],
+        "gender": "male",
+        "activePlaces": [
+          "luoyang",
+          "taiyuan"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "three-kingdoms",
+        "western-jin",
+        "shiliuguo"
+      ],
+      "aliases": [
+        "刘宣",
+        "刘士则"
+      ],
+      "roles": [
+        "experience",
+        "active"
+      ],
+      "sampleNote": "晋武帝召见，授匈奴右部都督",
+      "sampleYear": 279
+    },
+    {
+      "person": {
         "id": "chen-shou",
         "name": "陈寿",
         "display": "陈寿",
@@ -15836,6 +16650,55 @@
         "active"
       ],
       "sampleNote": "陈寿三国志",
+      "sampleYear": 280
+    },
+    {
+      "person": {
+        "id": "du-yu",
+        "name": "杜预",
+        "display": "杜预",
+        "birth": 222,
+        "birthAccuracy": "approx",
+        "death": 285,
+        "deathAccuracy": "approx",
+        "birthNote": "《晋书》卷034载杜预卒时年六十三；《资治通鉴》卷081载其卒于太康五年（284），据享年逆推，生年为约数，原典未明载。",
+        "deathNote": "原登记285年与《晋书》卷003、《资治通鉴》卷081所载太康五年（284）卒不合；保留原年份并降为approx，记其与原典所载相差一年。",
+        "title": "镇南大将军，灭吴统帅，作《春秋左氏传集解》",
+        "bio": "杜预字元凯，京兆杜陵人，祖父杜畿曾任魏尚书仆射，父亲杜恕任幽州刺史。杜恕与宣帝不合，死于幽州，杜预因此久不得调；文帝嗣立后，他尚帝妹高陆公主，起家为尚书郎，承袭丰乐亭侯。在职四年后，他转入相府参军事，钟会伐蜀时任镇西长史。钟会反叛，僚佐多被杀害，杜预凭机智脱身，增邑一千一百五十户。他博学多通，常说：“德不可以企及，立功立言可庶几也。”他不仅熟悉典籍，也愿意以功业与政务立身。\n\n西晋初年，杜预与贾充等人定律令，完成后为法令作注，主张条文简约直截，并强调“必审名分”，使禁令易守。泰始年间，他任河南尹，奉诏议官员考课。他指出魏氏考课过密，主张删去繁细条文，交由主管官逐年考察属官，累积六年后再按优劣升黜。后司隶校尉石鉴以旧怨奏劾，他被免职；陇右遭虏军侵扰时，他又任安西军司、秦州刺史。石鉴命他出兵，他判断敌军正盛、晋军兵粮悬乏，建议合力运粮、待春进讨，并陈述五不可、四不须。石鉴另以修饰城门官舍、稽乏军兴奏劾，杜预以列侯身份赎罪；后来陇右战局果如他所料。\n\n回到朝廷后，杜预因善筹略参与军国决策，先后再任度支尚书。他奏请立籍田、经营边防，并提出兴常平仓、定谷价、较盐运、制课调等五十余条措施，内求利国、外图救边，多被采纳。他也活跃于礼制、历法与工程：为元皇后丧礼议定皇太子以谅闇终制，获准；针对历法误差奏上《二元乾度历》，并使之施行；因孟津渡口险要，请建河桥于富平津。他以“造舟为梁”回应反对意见，河桥建成后，武帝率百官临会、举觞赞他，杜预则把成功归于君主支持。周庙欹器旧有形制失传后，他重新制成并奏上，武帝对此大加赞叹。精细施政和工程治理，使朝野赞他号“杜武库”，称其所学所能无所不有。\n\n平吴之议兴起时，杜预与羊祜、张华赞成出兵；羊祜病重举他自代，朝廷任为镇南大将军、都督荆州诸军事。他袭破吴西陵督张政，再把俘获士兵送还孙皓，促使孙皓召回张政、改派刘宪。太康元年正月，杜预在江陵部署进军，遣军沿江西上，另令周旨等率奇兵八百人夜渡袭乐乡，以旗帜和巴山火光扰敌，最终擒吴都督孙歆、攻克江陵，沅湘以南至交、广各州郡相继归降。诸军有人想等来年再攻，杜预说：“今兵威已振，譬如破竹，数节之后，皆迎刃而解，无复着手处也。”吴平后，他主张天下虽安也不可忘战，勤于讲武；他疏引滍水、淯水灌田万余顷，开杨口以通零、桂水运，荆州百姓称他“杜父”。杜预本人不跨马作战，射箭不能穿札，却能统兵制胜；晚年潜心经籍，著《春秋左氏经传集解》《释例》《盟会图》《春秋长历》《女记赞》。太康五年（284）他在赴任司隶校尉途中卒于邓县，年六十三。史臣称他“兼儒风而转战”。",
+        "tags": [
+          "西晋"
+        ],
+        "categories": [
+          "general",
+          "classics"
+        ],
+        "primary": "general",
+        "polity": [
+          "jin"
+        ],
+        "gender": "male",
+        "birthPlaceId": "changan",
+        "activePlaces": [
+          "jiangling",
+          "xiangyang",
+          "yiling",
+          "luoyang"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "three-kingdoms",
+        "western-jin"
+      ],
+      "aliases": [
+        "杜预",
+        "杜元凯"
+      ],
+      "roles": [
+        "event",
+        "active"
+      ],
+      "sampleNote": "《春秋左氏集解》",
       "sampleYear": 280
     },
     {
@@ -15968,6 +16831,37 @@
     },
     {
       "person": {
+        "id": "huangfu-mi",
+        "name": "皇甫谧",
+        "display": "皇甫谧",
+        "birthAccuracy": "unknown",
+        "death": 282,
+        "deathAccuracy": "exact",
+        "title": "玄晏先生，著帝王世纪",
+        "bio": "皇甫谧字士安，幼名静，安定朝那人，是汉太尉皇甫嵩的曾孙，出继叔父后迁居新安。二十岁时他仍不好学，游荡无度，叔母任氏以《孝经》劝诫，他感动后到乡人席坦处受书，从此勤学不怠。家贫时亲自耕作，带经下田，逐渐博览典籍百家之言；他性情沉静寡欲，以著述为事，自号玄晏先生。后来患风痹，仍手不释卷。\n\n有人劝他借交游求取声名，他以《玄守论》说明出仕与退隐各有其志，认为自己疾病缠身，不宜以官禄损害性命与所守之道。魏郡曾召他作上计掾、举孝廉，景元初相国也曾征辟，他都没有应命。晋武帝受禅后，同批受召者多出仕，皇甫谧仍以重病上疏陈述身体状况，辞意恳切，最终获准。其拒仕并非没有受到征召，而是他持续表达不愿以官位改易生活选择。\n\n此后他仍以读书和论议回应朝廷。皇甫谧曾向皇帝借书，武帝送来一车；他虽羸弱仍披阅不倦。济阴太守文立请求免除命士进见时所行的贽礼，皇甫谧认为这是沿革旧礼，不应轻易废弃，写信反对。咸宁初，朝廷授太子中庶子，他固辞；后来又被征为议郎、召补著作郎，并被刘毅请为功曹，他都没有接受。\n\n皇甫谧著述甚多，除诗赋、论难外，撰有《帝王世纪》《年历》《高士》《逸士》《列女》等传以及《玄晏春秋》。他还作《笃终》，讨论丧葬制度，主张薄葬，遗命也要求家人从简办理。传记记其太康三年卒，时年六十八，子弟遵从遗命。他的生平由勤学成名、长期拒仕和持续写作构成，疾病则是他反复拒绝官命时自述的重要理由。",
+        "categories": [
+          "medicine",
+          "scholar"
+        ],
+        "primary": "medicine",
+        "polity": [
+          "jin"
+        ],
+        "gender": "male",
+        "lane": ""
+      },
+      "eraIds": [
+        "three-kingdoms",
+        "western-jin"
+      ],
+      "roles": [
+        "event"
+      ],
+      "sampleNote": "《三都赋》洛阳纸贵",
+      "sampleYear": 282
+    },
+    {
+      "person": {
         "id": "sun-hao",
         "name": "孙皓",
         "display": "吴末帝孙皓",
@@ -16016,6 +16910,205 @@
       ],
       "sampleNote": "卒于洛阳",
       "sampleYear": 283
+    },
+    {
+      "person": {
+        "id": "hu-fen",
+        "name": "胡奋",
+        "display": "胡奋",
+        "birthAccuracy": "unknown",
+        "death": 288,
+        "deathAccuracy": "exact",
+        "title": "西晋平吴名将、尚书左/右仆射，直言戒杨骏",
+        "bio": "胡奋，字玄威，安定临泾人，魏车骑将军胡遵之子。家世将门而晚乃好学，兼有刀笔之用。少从司马懿征辽东；甘露三年（258）随司马昭平淮南，诸葛诞突围出城，奋部兵击斩之。入晋后破匈奴中部帅刘猛，累迁征南将军、都督荆州诸军事，居边有威惠。\n\n泰始末晋武帝采公卿女充六宫，奋女胡芳入选为贵嫔，奋闻之反哭曰「老奴不死，唯有二儿，男入九地之下，女上九天之上」。咸宁二年（276）杨皇后崩后杨骏因女为后而骄傲，奋面折之曰「历观前代，与天家婚，未有不灭门者，但早晚事耳」，时人皆为之凛然。\n\n咸宁五年至太康元年（279–280）伐吴之役，奋以平南将军出夏口，克江安，与杜预、王濬、王戎合势平吴。后迁尚书仆射、加镇军大将军、开府仪同三司。太康九年（288）二月卒官，赠车骑将军，谥曰壮。",
+        "bioLinks": [
+          {
+            "text": "晋武帝",
+            "personId": "sima-yan"
+          },
+          {
+            "text": "杜预",
+            "personId": "du-yu"
+          },
+          {
+            "text": "王濬",
+            "personId": "wang-jun"
+          },
+          {
+            "text": "杨骏",
+            "personId": "yang-jun"
+          }
+        ],
+        "tags": [
+          "西晋",
+          "灭吴"
+        ],
+        "categories": [
+          "general",
+          "minister"
+        ],
+        "primary": "general",
+        "polity": [
+          "jin"
+        ],
+        "gender": "male",
+        "activePlaces": [
+          "shouchun",
+          "jiangling",
+          "luoyang"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "three-kingdoms",
+        "western-jin"
+      ],
+      "aliases": [
+        "胡奋",
+        "胡玄威"
+      ],
+      "roles": [
+        "active"
+      ]
+    },
+    {
+      "person": {
+        "id": "fu-xian",
+        "name": "傅咸",
+        "display": "傅咸",
+        "birth": 239,
+        "birthAccuracy": "approx",
+        "death": 294,
+        "deathAccuracy": "exact",
+        "birthNote": "据卒年294与《晋书》卷四十七本传享年五十六依虚岁反推（294−56+1=239）。",
+        "title": "西晋司隶校尉，劲直忠果弹劾权贵",
+        "bio": "傅咸，字长虞，北地泥阳人，名臣傅玄之子。性格刚简，有大节，疾恶如仇，好属文论，庾纯叹其文「近乎诗人」。咸宁初袭父爵，迁尚书右丞、冀州刺史、司徒左长史，见泰始以来官众民少，上言请并官省事、息役务农，又上书痛陈世俗奢侈，请用毛玠旧法以厉风俗。\n\n咸历任尚书左丞、御史中丞，执正不避权贵：早曾不避司徒魏舒姻亲而独上弹章；惠帝即位杨骏辅政，咸再三上言进谏其当思隆替之宜，又弹劾司隶荀恺奔丧未降诏先谄造骏，几遭黜出；骏诛后汝南王司马亮辅政专权、妄加封赏，咸又致书直谏「前摩天子逆鳞，今触猛兽之须」。\n\n后起为长兼司隶校尉，奏免河南尹澹、左将军倩、廷尉高光等，贵戚慑伏；复劾奏兼掌选举之尚书仆射王戎不能谧静风俗，虽遭御史中丞解结反劾越局，朝廷不问。吴郡顾荣赞其「劲直忠果，劾按惊人」。元康四年（294）卒官，年五十六，谥曰贞。",
+        "bioLinks": [
+          {
+            "text": "傅玄",
+            "personId": "fu-xuan"
+          },
+          {
+            "text": "魏舒",
+            "personId": "wei-shu"
+          },
+          {
+            "text": "杨骏",
+            "personId": "yang-jun"
+          },
+          {
+            "text": "司马亮",
+            "personId": "sima-liang"
+          },
+          {
+            "text": "王戎",
+            "personId": "wang-rong"
+          }
+        ],
+        "tags": [
+          "西晋",
+          "直臣",
+          "世家"
+        ],
+        "categories": [
+          "minister",
+          "literature",
+          "gentry"
+        ],
+        "primary": "minister",
+        "polity": [
+          "jin"
+        ],
+        "gender": "male",
+        "activePlaces": [
+          "luoyang"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "three-kingdoms",
+        "western-jin"
+      ],
+      "aliases": [
+        "傅咸",
+        "傅长虞"
+      ],
+      "roles": [
+        "experience",
+        "active"
+      ],
+      "sampleNote": "任御史中丞、司隶校尉，切谏杨骏、司马亮并劾王戎",
+      "sampleYear": 291
+    },
+    {
+      "person": {
+        "id": "fu-zhi",
+        "name": "傅祗",
+        "display": "傅祗",
+        "birth": 244,
+        "birthAccuracy": "approx",
+        "death": 312,
+        "deathAccuracy": "exact",
+        "birthNote": "据卒年312与《晋书》卷四十七本传享年六十九依虚岁反推（312−69+1=244）。",
+        "title": "西晋司徒，洛阳陷后建行台于河阴为盟主",
+        "bio": "傅祗，字子庄，北地泥阳人，魏太常傅嘏之子。以才识明练见称，武帝时出为荥阳太守，造沈莱堰治水，免兖豫水患，百姓立碑颂之。元康元年（291）杨骏辅政，祗谏其不宜乘丧封爵；骏诛时，祗呼尚书武茂入宫听消息，事定后又证裴楷无罪，并引鲁芝赴曹爽之义救骏僚佐，朝野归重，封灵川县公。\n\n历司隶校尉、安西军司平齐万年。赵王伦篡逆迫用为中书监，王戎等谓「傅公在事，吾属无忧」；伦败后因非其起草禅文得免罪。怀帝即位，加右仆射、中书监，每于东海王越专政之际维持上下，旋迁司徒，以足疾赐版舆上殿不拜。\n\n永嘉五年（311）大将军苟晞表请迁都，祗先出诣河阴治舟楫；及洛阳陷没，遂与诸臣共建行台，推祗为盟主传檄四方，遣子傅宣求援，自屯盟津小城。永嘉六年（312）五月汉将刘粲来攻，祗以暴疾薨，年六十九，临终力疾手书勉二子以忠义。",
+        "bioLinks": [
+          {
+            "text": "杨骏",
+            "personId": "yang-jun"
+          },
+          {
+            "text": "裴楷",
+            "personId": "pei-kai"
+          },
+          {
+            "text": "王戎",
+            "personId": "wang-rong"
+          },
+          {
+            "text": "怀帝",
+            "personId": "sima-chi"
+          },
+          {
+            "text": "苟晞",
+            "personId": "gou-xi"
+          }
+        ],
+        "tags": [
+          "西晋",
+          "永嘉之乱"
+        ],
+        "categories": [
+          "chancellor",
+          "minister",
+          "gentry"
+        ],
+        "primary": "chancellor",
+        "polity": [
+          "jin"
+        ],
+        "gender": "male",
+        "activePlaces": [
+          "luoyang",
+          "xingyang"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "three-kingdoms",
+        "western-jin",
+        "shiliuguo"
+      ],
+      "aliases": [
+        "傅祗",
+        "傅子庄"
+      ],
+      "roles": [
+        "experience",
+        "active"
+      ],
+      "sampleNote": "杨骏诛后力保裴楷及僚佐，任司隶校尉",
+      "sampleYear": 291
     },
     {
       "person": {
@@ -16420,6 +17513,77 @@
     },
     {
       "person": {
+        "id": "suo-jing",
+        "name": "索靖",
+        "display": "索靖",
+        "birth": 239,
+        "birthAccuracy": "approx",
+        "death": 303,
+        "deathAccuracy": "exact",
+        "birthNote": "据卒年303与《晋书》卷六十本传享年六十五依虚岁反推（303−65+1=239）。",
+        "title": "西晋游击将军、书法家，铜驼荆棘之叹",
+        "bio": "索靖，字幼安，敦煌人。少与乡人泛衷等四人俱诣太学驰名，号「敦煌五龙」，该博经史，兼通内纬，傅玄、张华皆深相结纳。初出为西域戊己校尉长史，同郡张勃上表请留台阁，武帝乃擢为尚书郎，与潘岳、顾荣等同官。\n\n索靖与尚书令卫瓘俱以草书独步一时，《晋书》称靖楷法远不能及而草书峻逸，著有《草书状》《五行三统正验论》及《索子》《晋诗》。其先识远量，察知天下将乱，尝指洛阳宫门铜驼叹曰「会见汝在荆棘中耳」。\n\n元康中随梁王司马肜平西戎有功，迁始平内史；及赵王司马伦篡位，靖应三王义举，以左卫将军讨孙秀有功，迁后将军。太安二年（303）河间王司马颙举兵向洛阳，拜靖使持节、监洛城诸军事、游击将军，率雍、秦、凉义兵迎战大破之，靖亦被重伤而卒，年六十五，赠太常、司空，谥曰庄。少子索綝。",
+        "bioLinks": [
+          {
+            "text": "傅玄",
+            "personId": "fu-xuan"
+          },
+          {
+            "text": "张华",
+            "personId": "zhang-hua"
+          },
+          {
+            "text": "卫瓘",
+            "personId": "wei-guan"
+          },
+          {
+            "text": "潘岳",
+            "personId": "pan-yue"
+          },
+          {
+            "text": "索綝",
+            "personId": "suo-lin"
+          }
+        ],
+        "tags": [
+          "西晋",
+          "书法",
+          "敦煌"
+        ],
+        "categories": [
+          "general",
+          "calligraphy",
+          "scholar"
+        ],
+        "primary": "calligraphy",
+        "polity": [
+          "jin"
+        ],
+        "gender": "male",
+        "birthPlaceId": "dunhuang",
+        "activePlaces": [
+          "luoyang",
+          "changan"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "three-kingdoms",
+        "western-jin"
+      ],
+      "aliases": [
+        "索靖",
+        "索幼安"
+      ],
+      "roles": [
+        "experience",
+        "active"
+      ],
+      "sampleNote": "任尚书郎以草书闻名，叹洛阳铜驼荆棘",
+      "sampleYear": 291
+    },
+    {
+      "person": {
         "id": "yang-jun",
         "name": "杨骏",
         "display": "杨骏",
@@ -16499,6 +17663,7 @@
         "左太冲"
       ],
       "roles": [
+        "event",
         "experience",
         "active"
       ],
@@ -16551,6 +17716,81 @@
         "active"
       ],
       "sampleNote": "作《西征赋》《闲居赋》"
+    },
+    {
+      "person": {
+        "id": "yue-guang",
+        "name": "乐广",
+        "display": "乐广",
+        "birthAccuracy": "unknown",
+        "death": 304,
+        "deathAccuracy": "exact",
+        "title": "西晋尚书令、清谈名士，卫瓘目为「水镜」",
+        "bio": "乐广，字彦辅，南阳淯阳人，幼孤贫，侨居山阳。性冲约寡欲，善清言，每以约言析理服人，其所不知则默如也。王戎为荆州刺史时举为秀才，裴楷亦深叹不及，荐之于贾充。尚书令卫瓘奇其微言，命诸子往造，赞为「人之水镜，见之莹然，若披云雾而睹青天」；王衍自谓见广便觉己烦。\n\n出补元城令，累迁侍中、河南尹。广善清言而不长文笔，让尹时请潘岳作表，岳得广二百句意而成名文；在河南尹任上为亲客解壁角画蛇映杯之惑（「杯弓蛇影」），又曾为总角时的卫玠剖析「想」与「因」之梦论。愍怀太子被废，众官冒禁拜辞被收，广为河南尹随即解遣，赖孙琰说贾谧始免祸。面对王澄、胡毋辅之等裸体任放之风，广笑言「名教内自有乐地，何必乃尔」。\n\n后继王戎为尚书令，时人以继举主之位为美。广女为成都王颖妻，及颖与长沙王乂构难，广居朝望而被群小谗毁；虽以「岂以五男易一女」从容自辩，乂仍疑之，永安元年（304）正月以忧卒。",
+        "bioLinks": [
+          {
+            "text": "王戎",
+            "personId": "wang-rong"
+          },
+          {
+            "text": "裴楷",
+            "personId": "pei-kai"
+          },
+          {
+            "text": "卫瓘",
+            "personId": "wei-guan"
+          },
+          {
+            "text": "王衍",
+            "personId": "wang-yan"
+          },
+          {
+            "text": "卫玠",
+            "personId": "wei-jie"
+          },
+          {
+            "text": "成都王颖",
+            "personId": "sima-ying"
+          },
+          {
+            "text": "长沙王乂",
+            "personId": "sima-yi-changsha"
+          }
+        ],
+        "tags": [
+          "西晋",
+          "玄学",
+          "名士"
+        ],
+        "categories": [
+          "chancellor",
+          "metaphysics",
+          "scholar-official"
+        ],
+        "primary": "metaphysics",
+        "polity": [
+          "jin"
+        ],
+        "gender": "male",
+        "activePlaces": [
+          "luoyang"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "western-jin",
+        "shiliuguo"
+      ],
+      "aliases": [
+        "乐广",
+        "乐彦辅"
+      ],
+      "roles": [
+        "experience",
+        "active"
+      ],
+      "sampleNote": "任河南尹、尚书令，主名教清谈",
+      "sampleYear": 300
     },
     {
       "person": {
@@ -16642,6 +17882,7 @@
         "陆士衡"
       ],
       "roles": [
+        "event",
         "experience",
         "active"
       ],
@@ -16678,6 +17919,71 @@
       "roles": [
         "active"
       ]
+    },
+    {
+      "person": {
+        "id": "zhang-fang",
+        "name": "张方",
+        "display": "张方",
+        "birthAccuracy": "unknown",
+        "death": 306,
+        "deathAccuracy": "exact",
+        "title": "河间王司马颙主将，劫惠帝西迁长安",
+        "bio": "张方，河间人，世贫贱，以材勇得幸于河间王司马颙，历振武将军。永宁中从颙参与讨齐王司马冏，太安二年（303）复率精兵七万自函谷关东攻长沙王司马乂。洛阳城内大败退屯十三里桥，众劝夜遁，方独夜进逼城七里作垒，乘乂不备反败之；永兴元年（304）正月东海王司马越执乂送金墉，方使郅辅取乂还营炙杀之，大掠洛阳官私奴婢万余人还长安。\n\n同年荡阴之役后，方再入洛阳镇守，废皇后羊氏；惠帝自邺还洛后，方以兵入殿逼帝西迁长安，任中领军、录尚书事、京兆太守，自此关东诸侯复起兵讨颙。\n\n方军兵士暴掠、发掘陵墓，久屯长安霸上御东海王越而观望不进；光熙元年（306）正月，河间王颙参军毕垣诬方欲反，缪播等亦劝颙杀方以罢东方兵，颙遂使方亲信郅辅入帐发函时斩其首，传首送越。",
+        "bioLinks": [
+          {
+            "text": "司马颙",
+            "personId": "sima-yong"
+          },
+          {
+            "text": "齐王司马冏",
+            "personId": "sima-jiong"
+          },
+          {
+            "text": "长沙王司马乂",
+            "personId": "sima-yi-changsha"
+          },
+          {
+            "text": "惠帝",
+            "personId": "sima-zhong"
+          },
+          {
+            "text": "东海王越",
+            "personId": "sima-yue-donghai"
+          }
+        ],
+        "tags": [
+          "西晋",
+          "八王之乱"
+        ],
+        "categories": [
+          "general",
+          "political-actor"
+        ],
+        "primary": "general",
+        "polity": [
+          "jin"
+        ],
+        "gender": "male",
+        "activePlaces": [
+          "luoyang",
+          "changan"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "western-jin",
+        "shiliuguo"
+      ],
+      "aliases": [
+        "张方"
+      ],
+      "roles": [
+        "experience",
+        "active"
+      ],
+      "sampleNote": "攻洛阳炙杀长沙王乂，劫惠帝迁长安",
+      "sampleYear": 304
     },
     {
       "person": {
@@ -17021,6 +18327,74 @@
         "active"
       ],
       "sampleNote": "吴亡入洛，与陆机、陆云号称三俊"
+    },
+    {
+      "person": {
+        "id": "suo-lin",
+        "name": "索綝",
+        "display": "索綝",
+        "birthAccuracy": "unknown",
+        "death": 316,
+        "deathAccuracy": "exact",
+        "title": "西晋末尚书左仆射、太尉，守长安至出降被杀",
+        "bio": "索綝，字巨秀，敦煌人，名将索靖少子。少有逸群之量，父靖尝赞其「廊庙之才」。入仕后历好畤令、黄门侍郎、长安令；永兴中曾与张方东迎惠帝，转南阳王司马模从事中郎，任新平、冯翊太守御汉赵军，有威恩，华夷向服。\n\n永嘉五年（311）洛阳倾覆、长安继陷、司马模被害，綝赴安定联合贾疋、梁综、麴允等纠合义兵克复旧都，与阎鼎共立秦王司马业为皇太子。建兴元年（313）愍帝即位，綝迁侍中、尚书右仆射，进卫将军领太尉、上洛郡公，继转尚书左仆射、录尚书承制行事，屡败刘曜及赵染于长安城西。\n\n然綝与麴允争权逐杀阎鼎，又止允挟帝就南阳王司马保，关中诸郡由是观望不至。建兴四年（316）刘曜围长安，城中米斗直金二两、人相食；十一月愍帝出降，綝却潜留宋敞使其子密说刘曜，愿以城降而求车骑、仪同、万户郡公，为曜斩子斥还。至平阳后，刘聪以其不忠于本朝戮之于东市。",
+        "bioLinks": [
+          {
+            "text": "索靖",
+            "personId": "suo-jing"
+          },
+          {
+            "text": "张方",
+            "personId": "zhang-fang"
+          },
+          {
+            "text": "麴允",
+            "personId": "qu-yun"
+          },
+          {
+            "text": "愍帝",
+            "personId": "sima-ye"
+          },
+          {
+            "text": "刘曜",
+            "personId": "liu-yao"
+          },
+          {
+            "text": "刘聪",
+            "personId": "liu-cong"
+          }
+        ],
+        "tags": [
+          "西晋",
+          "长安"
+        ],
+        "categories": [
+          "general",
+          "chancellor"
+        ],
+        "primary": "chancellor",
+        "polity": [
+          "jin"
+        ],
+        "gender": "male",
+        "birthPlaceId": "dunhuang",
+        "activePlaces": [
+          "changan",
+          "luoyang"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "western-jin",
+        "shiliuguo"
+      ],
+      "aliases": [
+        "索綝",
+        "索巨秀"
+      ],
+      "roles": [
+        "active"
+      ]
     },
     {
       "person": {
@@ -18818,6 +20192,201 @@
     },
     {
       "person": {
+        "id": "wang-yi-sui",
+        "name": "王谊",
+        "display": "王谊",
+        "birth": 540,
+        "birthAccuracy": "approx",
+        "death": 585,
+        "deathAccuracy": "exact",
+        "birthNote": "《隋书》卷40《王谊传》载开皇五年赐死「时年四十六」（《隋书》卷1系开皇五年四月壬寅，即585年），据卒年与享年上推（585 - 46 + 1 = 540）。",
+        "title": "北周杨国公、隋初大司徒郢国公",
+        "bio": "王谊（540—585），字宜君，河南洛阳人。北周时严正护主，武帝伐齐在晋阳危殆之际率部救驾并谏成克齐，武帝临终目为社稷臣。杨坚辅政，以行军元帅击走司马消难并平巴蛮，与杨坚结姻拜大司徒、郢国公。隋初廷驳苏威削减功臣田议，后因其子早逝请除公主丧服遭杨素弹劾，恩礼渐衰，开皇五年被控与元谐怨望妄言图谶，由赵绰宣诏赐死于家，时年四十六。",
+        "bioLinks": [
+          {
+            "text": "杨坚",
+            "personId": "yang-jian"
+          },
+          {
+            "text": "苏威",
+            "personId": "su-wei"
+          },
+          {
+            "text": "杨素",
+            "personId": "yang-su"
+          },
+          {
+            "text": "赵绰",
+            "personId": "zhao-chuo"
+          }
+        ],
+        "tags": [
+          "周武帝托孤",
+          "讨司马消难",
+          "赐死"
+        ],
+        "categories": [
+          "minister",
+          "general"
+        ],
+        "primary": "minister",
+        "polity": [
+          "beizhou",
+          "sui"
+        ],
+        "gender": "male",
+        "birthPlaceId": "luoyang",
+        "activePlaces": [
+          "luoyang",
+          "changan",
+          "xiangyang"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "northern-southern",
+        "sui"
+      ],
+      "aliases": [
+        "宜君"
+      ],
+      "roles": [
+        "active",
+        "origin"
+      ],
+      "sampleNote": "《隋书》卷40《王谊传》载开皇五年赐死「时年四十六」（《隋书》卷1系开皇五年四月壬寅，即585年），据卒年与享年上推（585 - 46 + 1 = 540）。",
+      "sampleYear": 540
+    },
+    {
+      "person": {
+        "id": "zhou-luohou",
+        "name": "周罗睺",
+        "display": "周罗睺",
+        "birth": 542,
+        "birthAccuracy": "approx",
+        "death": 605,
+        "deathAccuracy": "exact",
+        "birthNote": "《隋书》卷65《周罗睺传》载大业元年征汉王杨谅余党中流矢卒于师，「时年六十四」（605 - 64 + 1 = 542）。",
+        "title": "陈朝上江统帅，入隋讨突厥与杨谅余党战殁",
+        "bio": "周罗睺（542—605），字公布，九江寻阳人。南陈名将，少任侠善射，亦能赋诗，仕陈历豫章内史、太子左卫率。隋师伐陈，周罗睺督水军守江夏，扼秦王杨俊十余万众逾月；建康已陷犹不降，得陈叔宝手书方大临三日散军出降，朝堂对贺若弼、韩擒虎侃然自守。入隋历豳、泾刺史，开皇十九年从杨素二十骑破达头可汗，仁寿间拜东宫右虞候率。大业初副杨素平汉王杨谅，犹缌绖送葬旧主陈叔宝，旋围绛州余党中流矢卒于军，谥曰壮。",
+        "bioLinks": [
+          {
+            "text": "陈叔宝",
+            "personId": "chen-shubao"
+          },
+          {
+            "text": "贺若弼",
+            "personId": "he-ruo-bi"
+          },
+          {
+            "text": "韩擒虎",
+            "personId": "han-qinhu"
+          },
+          {
+            "text": "杨素",
+            "personId": "yang-su"
+          },
+          {
+            "text": "杨谅",
+            "personId": "yang-liang"
+          }
+        ],
+        "tags": [
+          "陈隋之际名将",
+          "九江寻阳",
+          "义宁郡公"
+        ],
+        "categories": [
+          "general"
+        ],
+        "polity": [
+          "nan",
+          "sui"
+        ],
+        "gender": "male",
+        "birthPlaceId": "jiujiang",
+        "activePlaces": [
+          "nanjing",
+          "jiangling",
+          "luoyang"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "northern-southern",
+        "sui"
+      ],
+      "aliases": [
+        "公布",
+        "义宁壮公"
+      ],
+      "roles": [
+        "active"
+      ]
+    },
+    {
+      "person": {
+        "id": "li-mu-sui",
+        "name": "李穆",
+        "display": "李穆",
+        "birth": 510,
+        "birthAccuracy": "approx",
+        "death": 586,
+        "deathAccuracy": "exact",
+        "birthNote": "《隋书》卷37《李穆传》载「开皇六年薨于第，年七十七」（《隋书》卷1系开皇六年八月戊申，即586年），据卒年与享年上推（586 - 77 + 1 = 510）。",
+        "title": "北周勋旧、隋初太师申国公",
+        "bio": "李穆（510—586），字显庆，自云陇西成纪人，家高平。西魏芒山之战中突围以马策击宇文泰伪装詈骂，授骑救泰脱险，历北周太保、上柱国、并州总管。杨坚辅政时，尉迟迥起兵招降，李穆锁其使并奉天子十三环金带劝进，稳固晋阳军心；开皇受禅后拜太师、申国公，赞拜不名，又上表推动营建大兴新都。开皇六年卒于长安，年七十七，谥曰明。",
+        "bioLinks": [
+          {
+            "text": "宇文泰",
+            "personId": "yuwen-tai"
+          },
+          {
+            "text": "尉迟迥",
+            "personId": "yuchi-jiong"
+          },
+          {
+            "text": "杨坚",
+            "personId": "yang-jian"
+          }
+        ],
+        "tags": [
+          "八柱国佐命",
+          "申国公",
+          "赞拜不名"
+        ],
+        "categories": [
+          "general",
+          "minister"
+        ],
+        "primary": "general",
+        "polity": [
+          "beizhou",
+          "sui"
+        ],
+        "gender": "male",
+        "activePlaces": [
+          "changan",
+          "taiyuan"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "northern-southern",
+        "sui"
+      ],
+      "aliases": [
+        "显庆",
+        "申明公"
+      ],
+      "roles": [
+        "experience"
+      ],
+      "sampleNote": "芒山之战以马策击宇文泰脱困",
+      "sampleYear": 543
+    },
+    {
+      "person": {
         "id": "dugu-huanghou",
         "name": "独孤皇后",
         "display": "文献皇后独孤氏",
@@ -18861,6 +20430,70 @@
       ],
       "sampleNote": "享年异说：《隋书》本传作崩时年五十，上推553年生；《北史》卷14作年五十九，上推544年生。隋书一说推嫁年约566，而父独孤信已死于557年，与其主婚相矛盾；北史一说十四岁当557年，与之相合。二说并存，取北史。",
       "sampleYear": 544
+    },
+    {
+      "person": {
+        "id": "yuwen-bi",
+        "name": "宇文弼",
+        "display": "宇文弼",
+        "birth": 546,
+        "birthAccuracy": "approx",
+        "death": 607,
+        "deathAccuracy": "exact",
+        "birthNote": "《隋书》卷56《宇文弼传》（纪传亦作宇文㢸）载大业三年坐议帝好声色及长城役诛死「时年六十二」（《隋书》卷3系大业三年七月丙子，即607年），据卒年与享年上推（607 - 62 + 1 = 546）。",
+        "title": "刑部、礼部尚书，与高熲、贺若弼同冤诛",
+        "bio": "宇文弼（546—607），字公辅（纪传亦作宇文㢸），河南洛阳人，博学多通，仕北周修《五礼》并献汾曲伐齐之策，身被三创拔晋州。入隋后定西羌盐泽、蒲昌二郡，从杨素出信州道平陈有功，拜刑部尚书，出历并、朔、代、吴四州重镇。开皇十九年曾力辩高熲无罪；大业三年转礼部尚书，因对高熲讥切炀帝好声色与筑长城非急务遭告发，于七月丙子与高熲、贺若弼同日被诛，天下冤之。",
+        "bioLinks": [
+          {
+            "text": "杨素",
+            "personId": "yang-su"
+          },
+          {
+            "text": "高熲",
+            "personId": "gao-jiong"
+          },
+          {
+            "text": "贺若弼",
+            "personId": "he-ruo-bi"
+          }
+        ],
+        "tags": [
+          "三臣同诛",
+          "修五礼",
+          "名臣冤死"
+        ],
+        "categories": [
+          "minister",
+          "general"
+        ],
+        "primary": "minister",
+        "polity": [
+          "beizhou",
+          "sui"
+        ],
+        "gender": "male",
+        "birthPlaceId": "luoyang",
+        "activePlaces": [
+          "luoyang",
+          "changan",
+          "taiyuan"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "northern-southern",
+        "sui"
+      ],
+      "aliases": [
+        "公辅",
+        "宇文㢸"
+      ],
+      "roles": [
+        "active",
+        "origin"
+      ],
+      "sampleNote": "《隋书》卷56《宇文弼传》（纪传亦作宇文㢸）载大业三年坐议帝好声色及长城役诛死「时年六十二」（《隋书》卷3系大业三年七月丙子，即607年），据卒年与享年上推（607 - 62 + 1 = 546）。",
+      "sampleYear": 546
     },
     {
       "person": {
@@ -19184,6 +20817,71 @@
     },
     {
       "person": {
+        "id": "liang-rui",
+        "name": "梁睿",
+        "display": "梁睿",
+        "birth": 531,
+        "birthAccuracy": "approx",
+        "death": 595,
+        "deathAccuracy": "exact",
+        "birthNote": "《隋书》卷37《梁睿传》载「十五年，从上至洛阳而卒，时年六十五」（《隋书》卷2系开皇十五年二月丁巳，即595年），据卒年与享年上推（595 - 65 + 1 = 531）。",
+        "title": "平王谦之蜀乱，上柱国蒋国公",
+        "bio": "梁睿（531—595），字恃德，安定乌氏人，西魏太尉梁御之子。少时养于宇文泰宫中，北周时历敷州刺史、凉安二州总管、柱国。杨坚执政，益州总管王谦起兵据蜀，梁睿以行军元帅统达奚长儒等步骑二十万入剑南，破敌克成都斩谦，进位上柱国、蒋国公。镇蜀期间采纳薛道衡之言归附杨坚，又上疏筹画南宁（后由史万岁践行）及平陈、备边方略，后恐功高见忌而自晦入朝，开皇十五年卒于洛阳。",
+        "bioLinks": [
+          {
+            "text": "杨坚",
+            "personId": "yang-jian"
+          },
+          {
+            "text": "达奚长儒",
+            "personId": "daxi-changru"
+          },
+          {
+            "text": "薛道衡",
+            "personId": "xue-daoheng"
+          },
+          {
+            "text": "史万岁",
+            "personId": "shi-wansui"
+          }
+        ],
+        "tags": [
+          "平王谦",
+          "蒋国公",
+          "镇蜀"
+        ],
+        "categories": [
+          "general"
+        ],
+        "polity": [
+          "beizhou",
+          "sui"
+        ],
+        "gender": "male",
+        "activePlaces": [
+          "changan",
+          "chengdu",
+          "luoyang"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "northern-southern",
+        "sui"
+      ],
+      "aliases": [
+        "恃德",
+        "蒋襄公"
+      ],
+      "roles": [
+        "experience",
+        "active"
+      ],
+      "sampleNote": "开皇十五年从驾东巡卒于洛阳",
+      "sampleYear": 595
+    },
+    {
+      "person": {
         "id": "chen-shubao",
         "name": "陈叔宝",
         "display": "陈后主陈叔宝",
@@ -19478,6 +21176,189 @@
       "roles": [
         "active"
       ]
+    },
+    {
+      "person": {
+        "id": "zhang-heng-sui",
+        "name": "张衡",
+        "display": "张衡",
+        "birthAccuracy": "unknown",
+        "death": 612,
+        "deathAccuracy": "exact",
+        "title": "炀帝蕃邸首席谋主、御史大夫，终被赐尽",
+        "bio": "张衡（？—612），字建平，河内人。少受《三礼》于沈重，早年敢直谏周武帝居丧出猎。入隋后长期担任晋王杨广并州、扬州幕府司马与心腹，炀帝夺宗及仁寿宫文帝崩变，张衡皆核心与闻。炀帝嗣位迁御史大夫，至开道九十里临幸其宅宴饮三日；旋因谏省劳役渐遭疑忌，外贬榆林、督役江都，复因杨玄感、王世充举发其惋惜薛道衡及减顿具之过而除名，大业八年赐死于家。",
+        "bioLinks": [
+          {
+            "text": "杨广",
+            "personId": "yang-guang"
+          },
+          {
+            "text": "杨玄感",
+            "personId": "yang-xuan-gan"
+          },
+          {
+            "text": "王世充",
+            "personId": "wang-shichong"
+          },
+          {
+            "text": "薛道衡",
+            "personId": "xue-daoheng"
+          }
+        ],
+        "tags": [
+          "夺宗之谋",
+          "御史大夫",
+          "仁寿宫侍疾"
+        ],
+        "categories": [
+          "minister"
+        ],
+        "polity": [
+          "sui"
+        ],
+        "gender": "male",
+        "activePlaces": [
+          "changan",
+          "luoyang",
+          "yangzhou"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "sui"
+      ],
+      "aliases": [
+        "建平"
+      ],
+      "roles": [
+        "active"
+      ]
+    },
+    {
+      "person": {
+        "id": "fan-zigai",
+        "name": "樊子盖",
+        "display": "樊子盖",
+        "birth": 545,
+        "birthAccuracy": "approx",
+        "death": 616,
+        "deathAccuracy": "exact",
+        "birthNote": "《隋书》卷63《樊子盖传》载「卒于京第，时年七十有二」（《隋书》卷4及《资治通鉴》卷183均系大业十二年七月壬戌，即616年），据卒年与享年上推（616 - 72 + 1 = 545）。",
+        "title": "清廉武威太守、东都留守拒杨玄感，济公",
+        "bio": "樊子盖（545—616），字华宗，庐江人。平陈后历辰、嵩、循诸州，大业初转武威太守，以严明廉洁著称，迁民部尚书。大业九年炀帝征辽东，子盖留守东都，斩败将裴弘策立威，固守拒退杨玄感大军，受封特立郡国名「济公」。十一年雁门被围时力劝炀帝固守待援并谏暂息辽东之役；然其性严酷果杀，后讨绛郡反民不分良莠大加焚坑，久战无功，大业十二年卒于京第，年七十二。",
+        "bioLinks": [
+          {
+            "text": "炀帝",
+            "personId": "yang-guang"
+          },
+          {
+            "text": "杨玄感",
+            "personId": "yang-xuan-gan"
+          }
+        ],
+        "tags": [
+          "东都留守",
+          "杨玄感之乱",
+          "雁门护驾"
+        ],
+        "categories": [
+          "general",
+          "minister"
+        ],
+        "primary": "general",
+        "polity": [
+          "sui"
+        ],
+        "gender": "male",
+        "activePlaces": [
+          "wuwei",
+          "luoyang",
+          "changan"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "northern-southern",
+        "sui"
+      ],
+      "aliases": [
+        "华宗",
+        "济景公"
+      ],
+      "roles": [
+        "experience",
+        "active"
+      ],
+      "sampleNote": "大业九年留守东都，严刑固守拒退杨玄感",
+      "sampleYear": 613
+    },
+    {
+      "person": {
+        "id": "wei-xuan",
+        "name": "卫玄",
+        "display": "卫玄",
+        "birthAccuracy": "unknown",
+        "deathAccuracy": "unknown",
+        "deathNote": "《隋书》卷63《卫玄传》载「城陷，归于家。义宁中卒，时年七十七」，义宁年号历617—618年，原典未明确卒年。",
+        "title": "京兆内史留守关中，援东都破杨玄感",
+        "bio": "卫玄，字文升，河南洛阳人。周武帝朝历益州总管长史、京兆尹。入隋仁寿初出任资州刺史，单骑入山獠军营谕降十余万口，迁遂州总管。大业八年任刑部尚书出辽东独全师而还；九年与代王杨侑留守关中，率七万援军驰救被杨玄感围困的东都，行至华阴掘焚杨素坟墓誓死而进，血战北芒山并会同宇文述、来护儿破走玄感。晚年独镇京师，却贪鄙货贿，唐军入关后称疾家居，义宁年间卒，年七十七。",
+        "bioLinks": [
+          {
+            "text": "杨侑",
+            "personId": "yang-you"
+          },
+          {
+            "text": "杨玄感",
+            "personId": "yang-xuan-gan"
+          },
+          {
+            "text": "杨素",
+            "personId": "yang-su"
+          },
+          {
+            "text": "宇文述",
+            "personId": "yu-wen-shu"
+          },
+          {
+            "text": "来护儿",
+            "personId": "lai-hu-er"
+          }
+        ],
+        "tags": [
+          "援东都",
+          "京兆留守",
+          "安抚山獠"
+        ],
+        "categories": [
+          "general",
+          "minister"
+        ],
+        "primary": "general",
+        "polity": [
+          "sui"
+        ],
+        "gender": "male",
+        "birthPlaceId": "luoyang",
+        "activePlaces": [
+          "luoyang",
+          "changan"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "sui"
+      ],
+      "aliases": [
+        "文升",
+        "卫文升"
+      ],
+      "roles": [
+        "experience",
+        "active",
+        "origin"
+      ],
+      "sampleNote": "大业九年率七万兵赴援东都，掘杨素冢激士破杨玄感",
+      "sampleYear": 613
     },
     {
       "person": {
@@ -27211,10 +29092,6 @@
             "personId": "cai-lun"
           },
           {
-            "text": "张衡",
-            "personId": "zhang-heng"
-          },
-          {
             "text": "毕昇",
             "personId": "bi-sheng"
           },
@@ -30223,17 +32100,17 @@
     {
       "eraId": "eastern-han",
       "eraName": "东汉",
-      "eventCount": 12
+      "eventCount": 13
     },
     {
       "eraId": "three-kingdoms",
       "eraName": "三国",
-      "eventCount": 10
+      "eventCount": 13
     },
     {
       "eraId": "western-jin",
       "eraName": "西晋",
-      "eventCount": 11
+      "eventCount": 15
     },
     {
       "eraId": "eastern-jin",
@@ -30253,7 +32130,7 @@
     {
       "eraId": "sui",
       "eraName": "隋",
-      "eventCount": 5
+      "eventCount": 6
     },
     {
       "eraId": "tang",

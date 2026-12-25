@@ -145,7 +145,13 @@ test('M4 Chrome 内容发现、返回、四档视口、异常与年表回归', {
   await homeSearch.getByRole('searchbox').fill('儒家传承');
   await homeSearch.getByRole('button', { name: '搜索' }).click();
   await ready(page, '.lt-search-group');
-  assert.match(await page.locator('.lt-search-group').filter({ hasText: '群像' }).innerText(), /儒家传承/);
+  assert.match(
+    await page
+      .locator('.lt-search-group')
+      .filter({ has: page.getByRole('heading', { name: /^群像/ }) })
+      .innerText(),
+    /儒家传承/,
+  );
   await page.goto(`${origin}/search?q=%E5%94%90&type=dynasty`);
   await ready(page, '[data-era-id="tang"]');
   await page.locator('[data-era-id="tang"]').click();

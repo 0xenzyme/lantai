@@ -21,6 +21,15 @@ sources:
   - work: 资治通鉴
     part: 卷107·晋纪二十九
     kind: classic
+works:
+  - id: zheng-xuan-bei-calligraphy
+    title: 郑玄碑
+    kind: calligraphy
+    note: 戴逵总角时以鸡卵汁溲白瓦屑作《郑玄碑》，又自为文并镌书于石，词丽器妙，时人惊叹。
+    sources:
+      - work: 晋书
+        part: 卷094·隐逸·戴逵
+        kind: classic
 experiences:
   - id: zheng-xuan-bei
     label: 总角作《郑玄碑》并自镌之

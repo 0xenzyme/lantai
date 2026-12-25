@@ -106,6 +106,36 @@
     "高子惠",
     "文襄帝"
   ],
+  "works": [
+    {
+      "id": "gao-cheng-yu-houjing-shu",
+      "title": "高澄与侯景书",
+      "kind": "prose",
+      "year": 547,
+      "yearAccuracy": "exact",
+      "note": "武定五年（547）侯景叛魏，高澄作书诱责之，《北齐书》载其书辞，《隋书·经籍志》总集类著录《高澄与侯景书》一卷。",
+      "sources": [
+        {
+          "work": "北齐书",
+          "part": "文襄纪",
+          "kind": "classic"
+        },
+        {
+          "work": "隋书",
+          "part": "卷35·经籍四",
+          "kind": "classic"
+        }
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "侯景",
+            "personId": "hou-jing"
+          }
+        ]
+      }
+    }
+  ],
   "experiences": [
     {
       "id": "gao-cheng-fuzheng",
@@ -165,6 +195,11 @@
     {
       "work": "北齐书",
       "part": "文襄纪",
+      "kind": "classic"
+    },
+    {
+      "work": "隋书",
+      "part": "卷35·经籍四",
       "kind": "classic"
     }
   ],

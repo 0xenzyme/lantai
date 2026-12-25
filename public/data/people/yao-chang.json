@@ -117,6 +117,32 @@
       "topicIds": [
         "liangjin"
       ]
+    },
+    {
+      "source": "yao-chang",
+      "target": "quan-yi",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 386,
+      "notes": [
+        "太元十一年长安失守后，权翼奔归后秦姚苌，拜太常，直谏苌勿轻慢群下。（《晋书》卷一百一十六·姚苌载记）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "yao-chang",
+      "target": "yin-wei",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 384,
+      "notes": [
+        "太元九年尹纬推姚苌为盟主建后秦，历左仆射，临终受遗诏辅政。（《晋书》卷一百一十六、一百一十八）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
     }
   ],
   "events": [],
@@ -141,7 +167,15 @@
           "part": "卷116·载记第十六·姚苌载记",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "尹纬",
+            "personId": "yin-wei"
+          }
+        ]
+      }
     },
     {
       "id": "zhi-sha-fujian",
@@ -240,6 +274,10 @@
             "personId": "fu-jian"
           },
           {
+            "text": "尹纬",
+            "personId": "yin-wei"
+          },
+          {
             "text": "姚兴",
             "personId": "yao-xing"
           },
@@ -276,6 +314,10 @@
     {
       "text": "慕容泓",
       "personId": "murong-hong"
+    },
+    {
+      "text": "尹纬",
+      "personId": "yin-wei"
     },
     {
       "text": "慕容冲",

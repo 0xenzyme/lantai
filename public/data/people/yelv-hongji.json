@@ -169,6 +169,32 @@
       "topicIds": [
         "song"
       ]
+    },
+    {
+      "source": "yelv-hongji",
+      "target": "zhang-xiaojie",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 1067,
+      "notes": [
+        "道宗咸雍三年拜参知政事、同知枢密院事，后迁北府宰相，大康元年赐国姓、赐名仁杰（《辽史·卷二十二、二十三、一百一十·张孝杰传》）"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "yelv-hongji",
+      "target": "xiao-yanshou",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 1055,
+      "notes": [
+        "道宗即位后屡加进用，历同知枢密院事、北面林牙，后受乙辛谗流放被杀（《辽史·卷二十三、九十九·萧岩寿传》）"
+      ],
+      "topicIds": [
+        "song"
+      ]
     }
   ],
   "events": [
@@ -237,6 +263,11 @@
   ],
   "proseLinks": {
     "bio": [
+      {
+        "text": "枢密使",
+        "kind": "concept",
+        "id": "shumishi-fanzhen"
+      },
       {
         "text": "国子监",
         "kind": "concept",

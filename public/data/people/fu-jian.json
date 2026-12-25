@@ -266,6 +266,32 @@
       "topicIds": [
         "liangjin"
       ]
+    },
+    {
+      "source": "fu-jian",
+      "target": "quan-yi",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 357,
+      "notes": [
+        "权翼劝苻坚取苻生自立，与王猛并掌机密，历尚书左仆射，切谏伐晋与纵慕容垂。（《晋书》卷一百一十三至一百一十四）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "fu-jian",
+      "target": "yin-wei",
+      "type": "rival",
+      "directed": false,
+      "since": 385,
+      "notes": [
+        "姚苌执苻坚后遣尹纬求禅代，坚责之而叹「宰相之才，朕不知卿」。（《晋书》卷一百一十四、一百一十八）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
     }
   ],
   "events": [
@@ -454,6 +480,10 @@
     {
       "text": "苻生",
       "personId": "fu-sheng"
+    },
+    {
+      "text": "权翼",
+      "personId": "quan-yi"
     },
     {
       "text": "邓羌",

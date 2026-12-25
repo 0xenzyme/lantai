@@ -129,6 +129,19 @@
       "topicIds": [
         "liangjin"
       ]
+    },
+    {
+      "source": "yao-xing",
+      "target": "yin-wei",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 394,
+      "notes": [
+        "姚兴即位以尹纬为长史、尚书左右仆射，大破苻登于废桥，卒赠司徒。（《晋书》卷一百一十八·尹纬传）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
     }
   ],
   "events": [
@@ -179,6 +192,10 @@
       ],
       "proseLinks": {
         "note": [
+          {
+            "text": "尹纬",
+            "personId": "yin-wei"
+          },
           {
             "text": "苻登",
             "personId": "fu-deng"
@@ -312,6 +329,10 @@
     {
       "text": "苻登",
       "personId": "fu-deng"
+    },
+    {
+      "text": "尹纬",
+      "personId": "yin-wei"
     },
     {
       "text": "乞伏乾归",

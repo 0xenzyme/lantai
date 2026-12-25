@@ -224,6 +224,70 @@
       "topicIds": [
         "liangjin"
       ]
+    },
+    {
+      "source": "jin-zhun",
+      "target": "shi-le",
+      "type": "rival",
+      "directed": false,
+      "since": 318,
+      "notes": [
+        "太兴元年石勒统精锐五万讨靳准于平阳小城，送卜泰于刘曜以瓦解准众。（《晋书》卷一百〇四·石勒载记上）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "shi-le",
+      "target": "cheng-xia",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "张宾卒后石勒以程遐代为右长史、右仆射，然议每不合辄流涕思宾。（《资治通鉴》卷九十二至九十五）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "shi-le",
+      "target": "xu-guang-houzhao",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 328,
+      "notes": [
+        "咸和三年徐光独赞石勒亲征洛阳破刘曜，遂拜中书令、领秘书监。（《晋书》卷一百〇五·石勒载记下）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "shi-le",
+      "target": "wang-jun-youzhou",
+      "type": "rival",
+      "directed": false,
+      "since": 314,
+      "notes": [
+        "建兴二年三月石勒诈降许上尊号，突袭蓟城执王浚送襄国斩之。（《资治通鉴》卷八十九·建兴二年）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "gou-xi",
+      "target": "shi-le",
+      "type": "rival",
+      "directed": false,
+      "since": 307,
+      "notes": [
+        "苟晞屡破石勒于河北、东武阳，永嘉五年九月蒙城战败为勒擒杀。（《资治通鉴》卷八十六至八十七）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
     }
   ],
   "events": [
@@ -376,6 +440,10 @@
             "personId": "zhang-bin"
           },
           {
+            "text": "王浚",
+            "personId": "wang-jun-youzhou"
+          },
+          {
             "text": "刘曜",
             "personId": "liu-yao"
           },
@@ -457,6 +525,10 @@
     {
       "text": "张宾",
       "personId": "zhang-bin"
+    },
+    {
+      "text": "王浚",
+      "personId": "wang-jun-youzhou"
     },
     {
       "text": "东海王",

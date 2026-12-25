@@ -98,6 +98,19 @@
       "topicIds": [
         "liangjin"
       ]
+    },
+    {
+      "source": "zhang-zhonghua",
+      "target": "xie-ai",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 346,
+      "notes": [
+        "永和二至三年张重华任谢艾为将，三破后赵麻秋大军，封福禄伯、太府左长史。（《晋书》卷八十六·张重华传）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
     }
   ],
   "events": [],
@@ -139,7 +152,15 @@
           "part": "卷097·晋纪十九·永和二年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "谢艾",
+            "personId": "xie-ai"
+          }
+        ]
+      }
     },
     {
       "id": "linhe-dasheng-347",
@@ -160,6 +181,10 @@
           {
             "text": "石虎",
             "personId": "shi-hu"
+          },
+          {
+            "text": "谢艾",
+            "personId": "xie-ai"
           }
         ]
       }
@@ -183,6 +208,10 @@
           {
             "text": "石虎",
             "personId": "shi-hu"
+          },
+          {
+            "text": "谢艾",
+            "personId": "xie-ai"
           }
         ]
       }
@@ -247,6 +276,10 @@
     {
       "text": "张骏",
       "personId": "zhang-jun-qianliang"
+    },
+    {
+      "text": "谢艾",
+      "personId": "xie-ai"
     }
   ]
 }

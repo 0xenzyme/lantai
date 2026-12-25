@@ -268,3 +268,7 @@
 | [zhang-jing](ming/zhang-jing.md) | 张经 | 张经 | full |
 | [zhao-nanxing](ming/zhao-nanxing.md) | 赵南星 | 赵南星 | full |
 | [wei-dazhong](ming/wei-dazhong.md) | 魏大中 | 魏大中 | full |
+| [wang-yu-ming](ming/wang-yu-ming.md) | 王忬 | 王忬 | full |
+| [wang-shimao](ming/wang-shimao.md) | 王世懋 | 王世懋 | full |
+| [fang-kongzhao](ming/fang-kongzhao.md) | 方孔炤 | 方孔炤 | full |
+| [fang-yizhi](ming/fang-yizhi.md) | 方以智 | 方以智 | full |

@@ -94,6 +94,32 @@
       "topicIds": [
         "qin"
       ]
+    },
+    {
+      "source": "xiong-xin",
+      "target": "chen-ying",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": -208,
+      "notes": [
+        "楚怀王熊心朝中陈婴任楚柱国（《史记》卷18·高祖功臣侯者年表）"
+      ],
+      "topicIds": [
+        "qin"
+      ]
+    },
+    {
+      "source": "xiong-xin",
+      "target": "lv-chen",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": -208,
+      "notes": [
+        "楚怀王并自将吕臣、项羽军，拜吕臣为司徒、父青为令尹（《史记》卷7·项羽本纪）"
+      ],
+      "topicIds": [
+        "qin"
+      ]
     }
   ],
   "events": [
@@ -167,6 +193,10 @@
           {
             "text": "项羽",
             "personId": "xiang-yu"
+          },
+          {
+            "text": "吕臣",
+            "personId": "lv-chen"
           }
         ]
       }
@@ -309,8 +339,16 @@
       "personId": "xiang-liang"
     },
     {
+      "text": "陈婴",
+      "personId": "chen-ying"
+    },
+    {
       "text": "项羽",
       "personId": "xiang-yu"
+    },
+    {
+      "text": "吕臣",
+      "personId": "lv-chen"
     },
     {
       "text": "章邯",

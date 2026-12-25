@@ -546,6 +546,19 @@
       "topicIds": [
         "song"
       ]
+    },
+    {
+      "source": "yang-shousu",
+      "target": "zhao-zhen",
+      "type": "contact",
+      "directed": false,
+      "since": 1044,
+      "notes": [
+        "庆历三年至四年屡赴宋廷与宋仁宗朝议和，四年上誓表成庆历和议，八年复来告哀（《宋史·卷四百八十五·夏国上》）"
+      ],
+      "topicIds": [
+        "song"
+      ]
     }
   ],
   "events": [
@@ -594,7 +607,9 @@
   ],
   "collections": [
     "qingli-xinzheng",
-    "lidai-jianchen"
+    "lidai-jianchen",
+    "pucheng-zhangshi",
+    "xiangzhou-hanshi"
   ],
   "aliases": [
     "赵祯",
@@ -784,6 +799,18 @@
       "work": "东都事略",
       "part": "卷五至卷六·仁宗本纪",
       "kind": "classic"
+    }
+  ],
+  "familyLinks": [
+    {
+      "collectionId": "pucheng-zhangshi",
+      "kind": "related",
+      "role": "君臣：仁宗用章得象居中书八年，处范、吕、杜、贾之交"
+    },
+    {
+      "collectionId": "xiangzhou-hanshi",
+      "kind": "related",
+      "role": "君臣：仁宗嘉韩琦性直并委以陕西军事、庆历新政与立储大计"
     }
   ],
   "bioLinks": [

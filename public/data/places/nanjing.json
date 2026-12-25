@@ -19,7 +19,7 @@
   ],
   "summary": "六朝古都与明初、民国首都，依长江天险为东南政局枢轴。",
   "eventCount": 60,
-  "personCount": 259,
+  "personCount": 264,
   "dynasties": [
     "three-kingdoms",
     "western-jin",
@@ -4728,6 +4728,12 @@
           }
         ]
       }
+    }
+  ],
+  "relatedPaths": [
+    {
+      "id": "ming-weisuo-yu-haifang",
+      "title": "从卫所屯田到戚继光募兵，明朝的兵役与边防为什么变了？"
     }
   ],
   "people": [
@@ -10137,6 +10143,73 @@
     },
     {
       "person": {
+        "id": "zhou-luohou",
+        "name": "周罗睺",
+        "display": "周罗睺",
+        "birth": 542,
+        "birthAccuracy": "approx",
+        "death": 605,
+        "deathAccuracy": "exact",
+        "birthNote": "《隋书》卷65《周罗睺传》载大业元年征汉王杨谅余党中流矢卒于师，「时年六十四」（605 - 64 + 1 = 542）。",
+        "title": "陈朝上江统帅，入隋讨突厥与杨谅余党战殁",
+        "bio": "周罗睺（542—605），字公布，九江寻阳人。南陈名将，少任侠善射，亦能赋诗，仕陈历豫章内史、太子左卫率。隋师伐陈，周罗睺督水军守江夏，扼秦王杨俊十余万众逾月；建康已陷犹不降，得陈叔宝手书方大临三日散军出降，朝堂对贺若弼、韩擒虎侃然自守。入隋历豳、泾刺史，开皇十九年从杨素二十骑破达头可汗，仁寿间拜东宫右虞候率。大业初副杨素平汉王杨谅，犹缌绖送葬旧主陈叔宝，旋围绛州余党中流矢卒于军，谥曰壮。",
+        "bioLinks": [
+          {
+            "text": "陈叔宝",
+            "personId": "chen-shubao"
+          },
+          {
+            "text": "贺若弼",
+            "personId": "he-ruo-bi"
+          },
+          {
+            "text": "韩擒虎",
+            "personId": "han-qinhu"
+          },
+          {
+            "text": "杨素",
+            "personId": "yang-su"
+          },
+          {
+            "text": "杨谅",
+            "personId": "yang-liang"
+          }
+        ],
+        "tags": [
+          "陈隋之际名将",
+          "九江寻阳",
+          "义宁郡公"
+        ],
+        "categories": [
+          "general"
+        ],
+        "polity": [
+          "nan",
+          "sui"
+        ],
+        "gender": "male",
+        "birthPlaceId": "jiujiang",
+        "activePlaces": [
+          "nanjing",
+          "jiangling",
+          "luoyang"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "northern-southern",
+        "sui"
+      ],
+      "aliases": [
+        "公布",
+        "义宁壮公"
+      ],
+      "roles": [
+        "active"
+      ]
+    },
+    {
+      "person": {
         "id": "xiao-fangzhi",
         "name": "萧方智",
         "display": "梁敬帝萧方智",
@@ -14772,6 +14845,66 @@
     },
     {
       "person": {
+        "id": "wang-shimao",
+        "name": "王世懋",
+        "display": "王世懋",
+        "birthAccuracy": "unknown",
+        "death": 1590,
+        "deathAccuracy": "approx",
+        "deathNote": "《明史》卷287称王世懋「先世贞三年卒」；世贞卒于万历二十一年（1593），据此逆推约为万历十八年（1590）。",
+        "title": "太常少卿，善诗文世称「少美」",
+        "bio": "王世懋，字敬美，太仓人，蓟辽总督王忬次子、王世贞之弟。嘉靖三十八年（1559）登进士第，旋值父忬下狱，与兄世贞日匍匐严嵩门外及囚服遮道乞救，未果；父死后兄弟扶柩归乡，蔬食三年不入内寝。\n\n隆庆元年（1567）八月，兄弟伏阙讼父冤，得大学士徐阶相助平反复官。世懋始选南京礼部主事，后历任陕西、福建提学副使，再迁太常少卿，约于万历十八年（1590）先兄世贞三年卒。\n\n世懋好学善诗文，名亚其兄；世贞力为推引，以为胜己，李攀龙、汪道昆辈因目之为「少美」。其著述兼及诗文评、方志舆地与园艺物产，在《明史·艺文志》留有《奉常集》《艺圃撷馀》《闽部疏》《学圃杂疏》等。",
+        "bioLinks": [
+          {
+            "text": "王世贞",
+            "personId": "wang-shizhen"
+          },
+          {
+            "text": "王忬",
+            "personId": "wang-yu-ming"
+          },
+          {
+            "text": "严嵩",
+            "personId": "yan-song"
+          },
+          {
+            "text": "徐阶",
+            "personId": "xu-jie"
+          },
+          {
+            "text": "李攀龙",
+            "personId": "li-panlong"
+          }
+        ],
+        "categories": [
+          "literature",
+          "official"
+        ],
+        "primary": "literature",
+        "polity": [
+          "ming"
+        ],
+        "gender": "male",
+        "birthPlaceId": "suzhou",
+        "activePlaces": [
+          "beijing",
+          "nanjing",
+          "fuzhou"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "ming"
+      ],
+      "aliases": [
+        "王敬美"
+      ],
+      "roles": [
+        "active"
+      ]
+    },
+    {
+      "person": {
         "id": "shi-kefa",
         "name": "史可法",
         "display": "史可法",
@@ -15168,6 +15301,56 @@
     },
     {
       "person": {
+        "id": "zhang-ying-qing",
+        "name": "张英",
+        "display": "张英",
+        "birthAccuracy": "unknown",
+        "death": 1708,
+        "deathAccuracy": "exact",
+        "deathNote": "《清史稿》卷267本传与卷8圣祖本纪载康熙四十七年（1708）十一月己卯卒，谥文端。",
+        "title": "康熙南书房首臣，文华殿大学士",
+        "bio": "张英，字敦复，江南桐城人。康熙六年（1667）成进士，选庶吉士，授编修，充日讲起居注官。康熙十六年圣祖设立南书房，首命英入直并赐第西安门内，词臣赐居禁城自此始。时方讨三藩，英慎密恪勤，日侍懋勤殿讲论经义，制诰多出其手；次年复与李霨、陈廷敬等力荐王士禛入直翰林。\n\n二十八年以后历工部、礼部尚书兼翰林院掌院学士，总裁国史、《一统志》《渊鉴类函》与《平定朔漠方略》。三十八年（1699）拜文华殿大学士，圣祖赞其始终敬慎有古大臣风；四十年致仕后于四十四、四十六年两次迎驾南巡，在江宁首荐廉吏陈鹏年，沮抑总督阿山加耗之议。四十七年（1708）卒，谥文端，雍正间加赠太傅并入祀贤良祠。\n\n英性情和易，致政后为《聪训斋语》《恒产琐言》以务本力田、随分知足诫子弟，又著《易经衷论》《书经衷论》《笃素堂诗文集》。四子廷瓒、张廷玉、张廷璐、廷瑑皆以科第显，自英以下四世皆为讲官。",
+        "bioLinks": [
+          {
+            "text": "张廷玉",
+            "personId": "zhang-tingyu"
+          },
+          {
+            "text": "王士禛",
+            "personId": "wang-shizhen-qing"
+          },
+          {
+            "text": "张廷璐",
+            "personId": "zhang-tinglu"
+          }
+        ],
+        "categories": [
+          "chancellor",
+          "literature"
+        ],
+        "primary": "chancellor",
+        "polity": [
+          "qing"
+        ],
+        "gender": "male",
+        "activePlaces": [
+          "beijing",
+          "nanjing"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "qing"
+      ],
+      "aliases": [
+        "张敦复"
+      ],
+      "roles": [
+        "active"
+      ]
+    },
+    {
+      "person": {
         "id": "qian-long",
         "name": "弘历",
         "display": "乾隆",
@@ -15207,6 +15390,43 @@
         "弘历",
         "清高宗",
         "乾隆"
+      ],
+      "roles": [
+        "active"
+      ]
+    },
+    {
+      "person": {
+        "id": "fang-guancheng",
+        "name": "方观承",
+        "display": "方观承",
+        "birthAccuracy": "unknown",
+        "death": 1768,
+        "deathAccuracy": "exact",
+        "deathNote": "《清史稿》卷324本传与卷13高宗本纪载乾隆三十三年（1768）八月壬申直隶总督方观承卒。",
+        "title": "直隶总督二十年，治永定河与义仓备荒",
+        "bio": "方观承，字遐谷，安徽桐城人，祖登峄官工部主事，父式济康熙四十八年进士。观承少时侨居江宁，因同宗戴名世《南山集》案祖父皆戍黑龙江，观承寄食清凉山寺、岁与兄徒步塞外省亲，因是熟知南北阨塞与民情。\n\n雍正十年（1732）为定边大将军平郡王福彭奏充记室，世宗召对赐中书衔；乾隆二年充军机处章京，累迁吏部郎中、直隶清河道。乾隆十三年迁浙江巡抚，经理海塘丈地授民；十四年擢直隶总督兼理河道，二十年加太子太保，督直隶前后二十年，于三十三年（1768）八月卒，谥恪敏。\n\n任直隶期间，观承屡改永定河下口使水行地中，并治子牙、滹沱、漳河，于天津北仓设囤加快漕运起剥，复主设义仓于乡而非城中、藏谷于民而奏实数；著有《两浙海塘通志》《畿辅义仓图》《薇香集》等。",
+        "categories": [
+          "minister",
+          "official"
+        ],
+        "primary": "minister",
+        "polity": [
+          "qing"
+        ],
+        "gender": "male",
+        "activePlaces": [
+          "nanjing",
+          "hangzhou",
+          "tianjin"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "qing"
+      ],
+      "aliases": [
+        "方遐谷"
       ],
       "roles": [
         "active"
@@ -16031,6 +16251,50 @@
         "active"
       ],
       "sampleNote": "诣刘惔清言惊座，荐见简文帝称为「理窟」"
+    },
+    {
+      "person": {
+        "id": "zhang-tinglu",
+        "name": "张廷璐",
+        "display": "张廷璐",
+        "birthAccuracy": "unknown",
+        "deathAccuracy": "unknown",
+        "title": "礼部侍郎，两督江苏学政",
+        "bio": "张廷璐，字宝臣，安徽桐城人，大学士张英第三子、张廷玉之弟。康熙五十七年（1718）殿试一甲第二名进士及第，授翰林院编修，直南书房，迁侍讲学士。\n\n雍正元年（1723）督学河南坐事夺职，寻复起侍讲、迁詹事，并两任江苏学政；江南名士武进刘纶、长洲沈德潜皆出其门下，并致通显。雍正十一年任礼部右侍郎、转左侍郎，是年父张英本籍谕祭亦命与兄廷玉同会。\n\n乾隆九年（1744）三月廷璐以礼部左侍郎予告归乡卒，著有《咏花轩诗集》六卷。子若需、孙曾敞相继成进士任侍讲、少詹事，延续桐城张氏四世讲官之望。",
+        "bioLinks": [
+          {
+            "text": "张英",
+            "personId": "zhang-ying-qing"
+          },
+          {
+            "text": "张廷玉",
+            "personId": "zhang-tingyu"
+          }
+        ],
+        "categories": [
+          "official",
+          "literature"
+        ],
+        "primary": "official",
+        "polity": [
+          "qing"
+        ],
+        "gender": "male",
+        "activePlaces": [
+          "beijing",
+          "nanjing"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "qing"
+      ],
+      "aliases": [
+        "张宝臣"
+      ],
+      "roles": [
+        "active"
+      ]
     },
     {
       "person": {
@@ -16958,10 +17222,6 @@
             "personId": "cai-lun"
           },
           {
-            "text": "张衡",
-            "personId": "zhang-heng"
-          },
-          {
             "text": "毕昇",
             "personId": "bi-sheng"
           },
@@ -17506,10 +17766,6 @@
     {
       "proseLinks": {
         "summary": [
-          {
-            "text": "张衡",
-            "personId": "zhang-heng"
-          },
           {
             "text": "刘徽",
             "personId": "liu-hui"

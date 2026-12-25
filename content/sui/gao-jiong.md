@@ -41,6 +41,32 @@ sources:
   - work: 资治通鉴
     part: 卷180·隋纪四
     kind: classic
+  - work: 新唐书
+    part: 卷58·艺文二
+    kind: classic
+works:
+  - id: gao-jiong-sui-lv
+    title: 隋律
+    kind: book
+    year: 581
+    yearAccuracy: approx
+    yearNote: 《隋书·刑法志》载开皇元年（581）诏高颎等更定新律奏上之，开皇三年又敕苏威、牛弘等删定成十二卷。
+    note: 开皇元年高颎与郑译、杨素等更定新律，蠲除鞭刑及枭首轘裂之法，置十恶之条；《新唐书·艺文志》著录《高颎等隋律》十二卷。
+    sources:
+      - work: 隋书
+        part: 卷25·刑法志
+        kind: classic
+      - work: 新唐书
+        part: 卷58·艺文二
+        kind: classic
+  - id: gao-jiong-sui-jili
+    title: 隋吉礼
+    kind: book
+    note: 《新唐书·艺文志》仪注类著录高颎《隋吉礼》五十四卷。
+    sources:
+      - work: 新唐书
+        part: 卷58·艺文二
+        kind: classic
 experiences:
   - id: jianjun-ping-yuchi
     label: 自请监军沁水破尉迥

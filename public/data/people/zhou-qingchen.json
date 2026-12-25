@@ -1,0 +1,151 @@
+{
+  "id": "zhou-qingchen",
+  "name": "周青臣",
+  "display": "周青臣",
+  "birthAccuracy": "unknown",
+  "deathAccuracy": "unknown",
+  "title": "博士仆射，咸阳宫置酒颂郡县引发焚书之议",
+  "bio": "周青臣，秦朝博士仆射，秦汉间文献记其以郡县颂德见史。始皇三十四年（前213）咸阳宫大宴群臣，博士七十人献寿，周青臣盛赞始皇平定天下、改诸侯为郡县而传之万世。同席齐籍博士淳于越即席弹劾其面谀，并援引殷周旧制力主恢复分封。秦始皇将此廷议交由丞相李斯裁度，直接催生了「焚书」禁私学之策。",
+  "bioLinks": [
+    {
+      "text": "秦始皇",
+      "personId": "ying-zheng"
+    },
+    {
+      "text": "淳于越",
+      "personId": "chun-yu-yue"
+    },
+    {
+      "text": "李斯",
+      "personId": "li-si"
+    }
+  ],
+  "tags": [
+    "郡县之议",
+    "焚书诱因",
+    "博士仆射"
+  ],
+  "categories": [
+    "minister"
+  ],
+  "polity": [
+    "qin"
+  ],
+  "gender": "male",
+  "activePlaces": [
+    "xianyang"
+  ],
+  "contractVersion": 1,
+  "profile": "full",
+  "topics": [
+    {
+      "id": "qin",
+      "title": "秦 · 帝国与楚汉",
+      "lane": "qin-official"
+    }
+  ],
+  "relations": [
+    {
+      "source": "ying-zheng",
+      "target": "zhou-qingchen",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": -213,
+      "notes": [
+        "始皇三十四年咸阳宫置酒，博士仆射周青臣颂始皇郡县威德（《史记》卷6·秦始皇本纪）"
+      ],
+      "topicIds": [
+        "qin"
+      ]
+    },
+    {
+      "source": "chun-yu-yue",
+      "target": "zhou-qingchen",
+      "type": "rival",
+      "directed": false,
+      "since": -213,
+      "notes": [
+        "淳于越面斥周青臣颂郡县为面谀，廷争分封与郡县之制（《史记》卷6·秦始皇本纪）"
+      ],
+      "topicIds": [
+        "qin"
+      ]
+    },
+    {
+      "source": "li-si",
+      "target": "zhou-qingchen",
+      "type": "peer",
+      "directed": false,
+      "since": -213,
+      "notes": [
+        "周青臣与淳于越咸阳宫廷辩后，始皇下其议于丞相李斯定焚书令（《史记》卷87·李斯列传）"
+      ],
+      "topicIds": [
+        "qin"
+      ]
+    }
+  ],
+  "events": [],
+  "collections": [],
+  "experiences": [
+    {
+      "id": "xianyang-song-junxian",
+      "label": "始皇三十四年咸阳宫置酒颂郡县制，遭淳于越反驳",
+      "year": -213,
+      "yearAccuracy": "exact",
+      "place": "咸阳",
+      "note": "始皇三十四年（前213）置酒咸阳宫，博士七十人前为寿，仆射周青臣进颂始皇平定海内、以诸侯为郡县「自上古不及陛下威德」。齐人博士淳于越起而斥其「面谀以重陛下过」，请法殷周分封子弟；始皇下其议于朝堂，丞相李斯遂上焚书之奏。",
+      "sources": [
+        {
+          "work": "史记",
+          "part": "卷006·秦始皇本纪",
+          "kind": "classic"
+        },
+        {
+          "work": "史记",
+          "part": "卷087·李斯列传",
+          "kind": "classic"
+        }
+      ],
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "淳于越",
+            "personId": "chun-yu-yue"
+          },
+          {
+            "text": "李斯",
+            "personId": "li-si"
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "work": "史记",
+      "part": "卷006·秦始皇本纪",
+      "kind": "classic"
+    },
+    {
+      "work": "史记",
+      "part": "卷087·李斯列传",
+      "kind": "classic"
+    },
+    {
+      "work": "资治通鉴",
+      "part": "卷007·秦纪二",
+      "kind": "classic"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "秦朝",
+        "kind": "era",
+        "id": "qin"
+      }
+    ]
+  }
+}

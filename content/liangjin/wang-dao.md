@@ -32,6 +32,24 @@ sources:
   - work: 晋书
     part: 卷七·成帝纪
     kind: classic
+  - work: 隋书
+    part: 卷35·经籍四
+    kind: classic
+  - work: 新唐书
+    part: 卷60·艺文四
+    kind: classic
+works:
+  - id: wang-dao-ji
+    title: 王导集
+    kind: book
+    note: 《隋书·经籍志》著录晋丞相《王导集》十一卷（《新唐书·艺文志》作十卷）。
+    sources:
+      - work: 隋书
+        part: 卷35·经籍四
+        kind: classic
+      - work: 新唐书
+        part: 卷60·艺文四
+        kind: classic
 experiences:
   - id: yiguan-nandu
     label: 衣冠南渡，宾礼吴士

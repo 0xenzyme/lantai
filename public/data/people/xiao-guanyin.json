@@ -73,6 +73,19 @@
       "topicIds": [
         "song"
       ]
+    },
+    {
+      "source": "xiao-guanyin",
+      "target": "zhang-xiaojie",
+      "type": "rival",
+      "directed": false,
+      "since": 1075,
+      "notes": [
+        "大康初宣懿皇后遭诬告，道宗诏耶律乙辛与张孝杰劾状实之，赐后自尽（《辽史·卷七十一·后妃传》）"
+      ],
+      "topicIds": [
+        "song"
+      ]
     }
   ],
   "events": [],
@@ -121,6 +134,11 @@
           {
             "text": "耶律乙辛",
             "personId": "yelv-yixin"
+          },
+          {
+            "text": "枢密使",
+            "kind": "concept",
+            "id": "shumishi-fanzhen"
           }
         ]
       }
@@ -142,7 +160,15 @@
           "part": "卷71·列传第一·后妃·道宗宣懿皇后",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "张孝杰",
+            "personId": "zhang-xiaojie"
+          }
+        ]
+      }
     },
     {
       "id": "zhui-shi-xuanyi",
@@ -194,6 +220,19 @@
     {
       "text": "耶律乙辛",
       "personId": "yelv-yixin"
+    },
+    {
+      "text": "张孝杰",
+      "personId": "zhang-xiaojie"
     }
-  ]
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "枢密使",
+        "kind": "concept",
+        "id": "shumishi-fanzhen"
+      }
+    ]
+  }
 }

@@ -182,7 +182,16 @@
           "kind": "classic"
         }
       ],
-      "personalActivity": true
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "枢密使",
+            "kind": "concept",
+            "id": "shumishi-fanzhen"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -206,5 +215,14 @@
       "text": "耶律斜轸",
       "personId": "yelv-xiezhen"
     }
-  ]
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "枢密使",
+        "kind": "concept",
+        "id": "shumishi-fanzhen"
+      }
+    ]
+  }
 }

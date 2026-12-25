@@ -92,6 +92,19 @@
       "topicIds": [
         "qin"
       ]
+    },
+    {
+      "source": "tian-zang",
+      "target": "wu-guang",
+      "type": "rival",
+      "directed": false,
+      "since": -208,
+      "notes": [
+        "田臧指假王吴广骄不知兵权，与诸将矫王令斩之于荥阳外（《史记》卷48·陈涉世家）"
+      ],
+      "topicIds": [
+        "qin"
+      ]
     }
   ],
   "events": [
@@ -189,7 +202,15 @@
           "part": "卷八",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "田臧",
+            "personId": "tian-zang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -230,6 +251,10 @@
     {
       "text": "武臣",
       "personId": "wu-chen"
+    },
+    {
+      "text": "田臧",
+      "personId": "tian-zang"
     }
   ],
   "proseLinks": {

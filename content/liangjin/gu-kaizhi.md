@@ -25,6 +25,9 @@ sources:
   - work: 晋书
     part: 顾恺之传
     kind: classic
+  - work: 建康实录
+    part: 卷08·海西公纪引京师寺记
+    kind: classic
 works:
   - id: pei-kai-xiang
     title: 裴楷像
@@ -57,6 +60,14 @@ works:
     sources:
       - work: 晋书
         part: 卷92·文苑·顾恺之传
+        kind: classic
+  - id: waguansi-weimojie
+    title: 瓦官寺维摩诘像
+    kind: painting
+    note: 《建康实录》引《京师寺记》载兴宁中瓦官寺初置，顾恺之打刹一百万，闭户百余日画维摩诘一躯。
+    sources:
+      - work: 建康实录
+        part: 卷08·海西公纪引京师寺记
         kind: classic
 ---
 

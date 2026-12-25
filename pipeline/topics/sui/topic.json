@@ -368,6 +368,66 @@
     {
       "id": "liu-xuan-sui",
       "lane": "minister"
+    },
+    {
+      "id": "li-mu-sui",
+      "lane": "general"
+    },
+    {
+      "id": "liang-rui",
+      "lane": "general"
+    },
+    {
+      "id": "wang-yi-sui",
+      "lane": "minister"
+    },
+    {
+      "id": "wang-shiji",
+      "lane": "general"
+    },
+    {
+      "id": "wei-shikang",
+      "lane": "minister"
+    },
+    {
+      "id": "liu-shu-sui",
+      "lane": "minister"
+    },
+    {
+      "id": "daxi-changru",
+      "lane": "general"
+    },
+    {
+      "id": "liu-fang-sui",
+      "lane": "general"
+    },
+    {
+      "id": "yuwen-bi",
+      "lane": "minister"
+    },
+    {
+      "id": "zhang-heng-sui",
+      "lane": "minister"
+    },
+    {
+      "id": "liu-yu-sui",
+      "lane": "minister"
+    },
+    {
+      "id": "zhao-chuo",
+      "lane": "minister"
+    },
+    {
+      "id": "fan-zigai",
+      "lane": "general"
+    },
+    {
+      "id": "wei-xuan",
+      "lane": "general"
+    },
+    {
+      "id": "zhou-luohou",
+      "lane": "general"
     }
   ],
   "relationTypes": [
@@ -2167,6 +2227,391 @@
       "type": "peer",
       "since": 607,
       "note": "大业初牛弘引刘炫修《大业律》，尝问省官省事之理，甚善其言。（《隋书》卷七十五·刘炫传）"
+    },
+    {
+      "source": "yang-jian",
+      "target": "li-mu-sui",
+      "type": "ruler-subject",
+      "since": 580,
+      "note": "李穆执尉迟迥使者并奉十三环金带归杨坚，开皇受禅拜太师申国公，赞拜不名（《隋书》卷37·李穆传）"
+    },
+    {
+      "source": "li-mu-sui",
+      "target": "su-wei",
+      "type": "peer",
+      "since": 582,
+      "note": "苏威劝迁新都未纳，复因太史奏状与太师李穆抗表请迁遂定大兴之议（《隋书》卷37·李穆传）"
+    },
+    {
+      "source": "li-mu-sui",
+      "target": "niu-hong",
+      "type": "peer",
+      "since": 586,
+      "note": "李穆开皇六年薨，文帝特遣太常卿牛弘赍哀册太牢致祭（《隋书》卷37·李穆传）"
+    },
+    {
+      "source": "li-mu-sui",
+      "target": "yu-wen-kai",
+      "type": "peer",
+      "since": 582,
+      "note": "李穆上表促成迁都大兴，宇文恺旋受命营建新都（《隋书》卷37·李穆传、卷68·宇文恺传）"
+    },
+    {
+      "source": "yang-jian",
+      "target": "liang-rui",
+      "type": "ruler-subject",
+      "since": 580,
+      "note": "杨坚命梁睿为行军元帅讨平王谦蜀乱，进上柱国蒋国公（《隋书》卷37·梁睿传）"
+    },
+    {
+      "source": "liang-rui",
+      "target": "daxi-changru",
+      "type": "peer",
+      "since": 580,
+      "note": "讨平王谦之役，达奚长儒隶行军元帅梁睿麾下破沙氐杨永安（《隋书》卷37·梁睿传、卷53·达奚长儒传）"
+    },
+    {
+      "source": "liang-rui",
+      "target": "xue-daoheng",
+      "type": "peer",
+      "since": 580,
+      "note": "薛道衡从军在蜀，说梁睿密表劝进归隋（《隋书》卷37·梁睿传）"
+    },
+    {
+      "source": "liang-rui",
+      "target": "shi-wansui",
+      "type": "peer",
+      "note": "梁睿平蜀后屡上表请经略南宁爨氏，后文帝遣史万岁讨平南宁皆用睿策（《隋书》卷37·梁睿传）"
+    },
+    {
+      "source": "yang-jian",
+      "target": "wang-yi-sui",
+      "type": "ruler-subject",
+      "since": 580,
+      "note": "杨坚任王谊讨司马消难并以第五女兰陵公主妻其子奉孝，后开皇五年赐死（《隋书》卷40·王谊传）"
+    },
+    {
+      "source": "wang-yi-sui",
+      "target": "su-wei",
+      "type": "rival",
+      "since": 581,
+      "note": "苏威欲减功臣田以给民，王谊于朝堂直奏驳之竟寝威议（《隋书》卷40·王谊传）"
+    },
+    {
+      "source": "wang-yi-sui",
+      "target": "yang-su",
+      "type": "rival",
+      "note": "王谊子奉孝卒后请为兰陵公主除丧服，御史大夫杨素上疏劾其薄俗伤教（《隋书》卷40·王谊传）"
+    },
+    {
+      "source": "wang-yi-sui",
+      "target": "zhao-chuo",
+      "type": "peer",
+      "since": 585,
+      "note": "开皇五年王谊大逆坐死，文帝令大理正赵绰赴其家宣诏赐死（《隋书》卷40·王谊传）"
+    },
+    {
+      "source": "yang-jian",
+      "target": "wang-shiji",
+      "type": "ruler-subject",
+      "since": 581,
+      "note": "王世积平陈破蕲口并讨李光仕进上柱国，开皇十九年因亲信上变被诛（《隋书》卷40·王世积传）"
+    },
+    {
+      "source": "wang-shiji",
+      "target": "gao-jiong",
+      "type": "peer",
+      "note": "高熲初善世积才能而严拒其怨望周亡之言，后世积伏诛以交通赠马牵连高熲免相（《隋书》卷40·王世积传）"
+    },
+    {
+      "source": "yang-liang",
+      "target": "wang-shiji",
+      "type": "peer",
+      "since": 598,
+      "note": "开皇十八年伐高丽之役，汉王杨谅与王世积并任行军元帅出柳城（《隋书》卷40·王世积传、《资治通鉴》卷178）"
+    },
+    {
+      "source": "wang-shiji",
+      "target": "zhou-luohou",
+      "type": "peer",
+      "since": 598,
+      "note": "开皇十八年辽东之役王世积任行军元帅，周罗睺受征为水军总管自东莱泛海（《资治通鉴》卷178、《隋书》卷65·周罗睺传）"
+    },
+    {
+      "source": "yang-jian",
+      "target": "wei-shikang",
+      "type": "ruler-subject",
+      "since": 580,
+      "note": "杨坚委韦世康镇守周齐旧界绛州，入隋后两任吏部尚书并出镇荆州四大总管之一（《隋书》卷47·韦世康传）"
+    },
+    {
+      "source": "wei-shikang",
+      "target": "wei-xuan",
+      "type": "peer",
+      "since": 581,
+      "note": "开皇受禅同朝为官，韦世康屡掌礼、吏二部，卫玄历淮州总管与京兆旧僚（《隋书》卷1、卷47、卷63）"
+    },
+    {
+      "source": "wei-shikang",
+      "target": "yang-liang",
+      "type": "peer",
+      "since": 595,
+      "note": "开皇十五年天下四大总管，并、扬、益三州属晋秦蜀三王，荆州总管特委韦世康，同镇大藩（《资治通鉴》卷178、《隋书》卷47）"
+    },
+    {
+      "source": "yang-jian",
+      "target": "liu-shu-sui",
+      "type": "kin",
+      "note": "翁婿，柳述尚文帝女兰陵公主，摄兵部尚书参掌机密（《隋书》卷47·柳述传）"
+    },
+    {
+      "source": "liu-shu-sui",
+      "target": "yang-su",
+      "type": "rival",
+      "since": 602,
+      "note": "柳述屡面折杨素，素又与杨广协谋矫诏执述下大理狱（《隋书》卷47·柳述传、《资治通鉴》卷180）"
+    },
+    {
+      "source": "yang-guang",
+      "target": "liu-shu-sui",
+      "type": "rival",
+      "since": 604,
+      "note": "仁寿宫之变柳述拟敕书召还杨勇，杨广继位后将其除名流徙龙川、宁越至死（《隋书》卷47·柳述传）"
+    },
+    {
+      "source": "liu-shu-sui",
+      "target": "yang-yong",
+      "type": "peer",
+      "since": 604,
+      "note": "仁寿四年文帝临终呼柳述作敕书急召故太子杨勇还京（《资治通鉴》卷180、《隋书》卷47）"
+    },
+    {
+      "source": "yang-jian",
+      "target": "daxi-changru",
+      "type": "ruler-subject",
+      "since": 580,
+      "note": "文帝嘉达奚长儒周盘以二千步骑抗突厥十余万十四战，拜上柱国并委镇荆州南门（《隋书》卷53·达奚长儒传）"
+    },
+    {
+      "source": "daxi-changru",
+      "target": "han-qinhu",
+      "type": "peer",
+      "note": "同为北周至开皇初期著名宿将，开皇中俱任一方大镇重臣（《隋书》卷52、卷53）"
+    },
+    {
+      "source": "daxi-changru",
+      "target": "wei-shikang",
+      "type": "peer",
+      "note": "皆曾出镇襄州、荆州等江汉重镇总管（《隋书》卷47、卷53）"
+    },
+    {
+      "source": "yang-jian",
+      "target": "liu-fang-sui",
+      "type": "ruler-subject",
+      "since": 583,
+      "note": "开皇中文帝用刘方征突厥白道及交州李佛子（《隋书》卷53·刘方传）"
+    },
+    {
+      "source": "yang-su",
+      "target": "liu-fang-sui",
+      "type": "peer",
+      "since": 602,
+      "note": "交州李佛子作乱，杨素向文帝举荐刘方有将帅之略遂出任交州道行军总管（《隋书》卷53·刘方传）"
+    },
+    {
+      "source": "yang-guang",
+      "target": "liu-fang-sui",
+      "type": "ruler-subject",
+      "since": 604,
+      "note": "炀帝即位命刘方伐林邑破国都，卒于还途后追赠上柱国卢国公（《隋书》卷53·刘方传）"
+    },
+    {
+      "source": "yang-jian",
+      "target": "yuwen-bi",
+      "type": "ruler-subject",
+      "since": 581,
+      "note": "文帝朝宇文弼平陈立功擢刑部尚书，出历并、朔、代、吴诸州总管（《隋书》卷56·宇文弼传）"
+    },
+    {
+      "source": "yang-guang",
+      "target": "yuwen-bi",
+      "type": "rival",
+      "since": 607,
+      "note": "大业三年宇文弼任礼部尚书，因私议帝好声色及长城劳役被炀帝诛杀（《隋书》卷3、卷56）"
+    },
+    {
+      "source": "yuwen-bi",
+      "target": "gao-jiong",
+      "type": "peer",
+      "since": 599,
+      "note": "开皇十九年弼独明雪高熲坐属吏，大业三年两人因同议时政被同日诛杀（《资治通鉴》卷178、《隋书》卷56）"
+    },
+    {
+      "source": "yuwen-bi",
+      "target": "he-ruo-bi",
+      "type": "peer",
+      "since": 607,
+      "note": "大业三年七月丙子，礼部尚书宇文弼与高熲、贺若弼同日坐诛（《隋书》卷3·炀帝纪上）"
+    },
+    {
+      "source": "yang-guang",
+      "target": "zhang-heng-sui",
+      "type": "ruler-subject",
+      "since": 590,
+      "note": "张衡为晋王杨广并、扬府核心谋主建夺宗之计，即位后极宠，后猜忌赐尽于家（《隋书》卷56·张衡传）"
+    },
+    {
+      "source": "zhang-heng-sui",
+      "target": "yang-su",
+      "type": "peer",
+      "since": 600,
+      "note": "共参晋王夺宗及仁寿四年宫中变故，张衡入侍文帝寝殿（《隋书》卷56·张衡传、《资治通鉴》卷180）"
+    },
+    {
+      "source": "zhang-heng-sui",
+      "target": "yang-xuan-gan",
+      "type": "rival",
+      "since": 611,
+      "note": "杨玄感奉使江都，奏报张衡怨言薛道衡枉死，遂致衡被锁除名（《隋书》卷56·张衡传）"
+    },
+    {
+      "source": "zhang-heng-sui",
+      "target": "wang-shichong",
+      "type": "rival",
+      "since": 611,
+      "note": "张衡督江都宫，江都丞王世充奏衡频减顿具，激怒炀帝下狱除名（《隋书》卷56·张衡传）"
+    },
+    {
+      "source": "yang-jian",
+      "target": "liu-yu-sui",
+      "type": "ruler-subject",
+      "since": 581,
+      "note": "文帝重柳彧婞直，赐筑宅称为国宝，委以巡省河北五十二州与太原十九州（《隋书》卷62·柳彧传）"
+    },
+    {
+      "source": "liu-yu-sui",
+      "target": "yang-su",
+      "type": "rival",
+      "since": 590,
+      "note": "彧在南台正色责立杨素，素衔之，后借蜀王秀及汉王谅二案构陷彧徙敦煌（《隋书》卷62·柳彧传）"
+    },
+    {
+      "source": "liu-yu-sui",
+      "target": "gao-jiong",
+      "type": "peer",
+      "since": 585,
+      "note": "柳彧判停高熲子弘德门戟牒文，高熲闻而叹伏其守礼（《隋书》卷62·柳彧传）"
+    },
+    {
+      "source": "liu-yu-sui",
+      "target": "yang-xiu-618",
+      "type": "peer",
+      "since": 602,
+      "note": "蜀王杨秀索李文博《治道集》并遗柳彧奴婢，秀得罪时彧因之坐除名（《隋书》卷62·柳彧传）"
+    },
+    {
+      "source": "yang-jian",
+      "target": "zhao-chuo",
+      "type": "ruler-subject",
+      "since": 581,
+      "note": "文帝重赵绰平允诚直，虽辛亶、恶钱两度震怒终从其谏，引参内阁（《隋书》卷62·赵绰传）"
+    },
+    {
+      "source": "zhao-chuo",
+      "target": "gao-jiong",
+      "type": "peer",
+      "since": 594,
+      "note": "辛亶狱文帝怒命左仆射高熲将赵绰斩之，绰在朝堂抗言不屈卒获释（《隋书》卷62·赵绰传）"
+    },
+    {
+      "source": "zhao-chuo",
+      "target": "liu-yu-sui",
+      "type": "peer",
+      "since": 595,
+      "note": "市人恶钱案赵绰力谏不退，得治书侍御史柳彧上奏继谏乃止死刑（《隋书》卷62·赵绰传）"
+    },
+    {
+      "source": "yang-guang",
+      "target": "fan-zigai",
+      "type": "ruler-subject",
+      "since": 604,
+      "note": "炀帝褒樊子盖武威清政，重委东都留守拒杨玄感，特赐封济公（《隋书》卷63·樊子盖传）"
+    },
+    {
+      "source": "fan-zigai",
+      "target": "yang-xuan-gan",
+      "type": "rival",
+      "since": 613,
+      "note": "大业九年杨玄感围东都，樊子盖率军守御数月挫破玄感锐气（《隋书》卷63·樊子盖传）"
+    },
+    {
+      "source": "fan-zigai",
+      "target": "lai-hu-er",
+      "type": "peer",
+      "since": 613,
+      "note": "杨玄感围东都时樊子盖固守内城，会来护儿、卫玄等援军至遂破走玄感（《隋书》卷63·樊子盖传）"
+    },
+    {
+      "source": "fan-zigai",
+      "target": "su-wei",
+      "type": "peer",
+      "since": 615,
+      "note": "雁门围解后，纳言苏威议削减战时勋格，樊子盖执奏朝廷不宜失信（《隋书》卷63·樊子盖传）"
+    },
+    {
+      "source": "yang-guang",
+      "target": "wei-xuan",
+      "type": "ruler-subject",
+      "since": 604,
+      "note": "炀帝任卫玄与代王杨侑留守长安，破杨玄感后授右光禄大夫赐玉麟符（《隋书》卷63·卫玄传）"
+    },
+    {
+      "source": "wei-xuan",
+      "target": "yang-xuan-gan",
+      "type": "rival",
+      "since": 613,
+      "note": "大业九年卫玄率关中七万兵东援洛阳，掘杨素墓并血战北芒山破走杨玄感（《隋书》卷63·卫玄传）"
+    },
+    {
+      "source": "wei-xuan",
+      "target": "yu-wen-shu",
+      "type": "peer",
+      "since": 613,
+      "note": "卫玄与宇文述、来护儿等东西夹击，追破杨玄感于阌乡（《隋书》卷63·卫玄传）"
+    },
+    {
+      "source": "wei-xuan",
+      "target": "fan-zigai",
+      "type": "peer",
+      "since": 613,
+      "note": "大业九年东都之危，樊子盖固守城内而卫玄率关中兵外援解围（《隋书》卷63）"
+    },
+    {
+      "source": "chen-shubao",
+      "target": "zhou-luohou",
+      "type": "ruler-subject",
+      "note": "罗睺仕陈备受陈叔宝礼信守江夏，陈主亡后得其手书乃降，大业初复请服缌绖送葬陈主（《隋书》卷65·周罗睺传）"
+    },
+    {
+      "source": "yang-su",
+      "target": "zhou-luohou",
+      "type": "peer",
+      "since": 599,
+      "note": "周罗睺从杨素破突厥达头可汗，大业元年又副杨素讨平汉王杨谅（《隋书》卷65·周罗睺传）"
+    },
+    {
+      "source": "zhou-luohou",
+      "target": "he-ruo-bi",
+      "type": "peer",
+      "since": 589,
+      "note": "陈亡入隋后贺若弼矜功试言，罗睺对以若得与公周旋胜负未可知（《隋书》卷65·周罗睺传）"
+    },
+    {
+      "source": "zhou-luohou",
+      "target": "han-qinhu",
+      "type": "peer",
+      "since": 589,
+      "note": "降隋朝堂上韩擒虎戏罗睺立在羊翔下，罗睺正色责其非诚臣之论（《隋书》卷65·周罗睺传）"
     }
   ],
   "events": [

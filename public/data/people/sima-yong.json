@@ -61,6 +61,31 @@
       "topicIds": [
         "liangjin"
       ]
+    },
+    {
+      "source": "sima-yong",
+      "target": "suo-jing",
+      "type": "rival",
+      "directed": false,
+      "since": 303,
+      "notes": [
+        "太安二年河间王颙举兵逼洛阳，索靖以游击将军督军迎战，破敌而被伤卒。（《晋书》卷六十·索靖传）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "sima-yong",
+      "target": "zhang-fang",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "张方为河间王颙心腹大将，东攻洛阳、劫惠帝迁长安，光熙元年颙疑其反使郅辅斩之。（《晋书》卷六十·张方传）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
     }
   ],
   "events": [
@@ -97,6 +122,10 @@
     {
       "text": "齐王冏",
       "personId": "sima-jiong"
+    },
+    {
+      "text": "张方",
+      "personId": "zhang-fang"
     },
     {
       "text": "成都王颖",

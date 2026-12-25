@@ -167,6 +167,31 @@
       "topicIds": [
         "yuan"
       ]
+    },
+    {
+      "source": "wo-kuo-tai",
+      "target": "nianhe-zhongshan",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 1231,
+      "notes": [
+        "太宗三年始立中书省，以粘合重山为左丞相；七年从伐宋于军前行中书省事。（《元史·卷二·太宗本纪、卷一百四十六·粘合重山传》）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
+    },
+    {
+      "source": "bie-ligutai",
+      "target": "wo-kuo-tai",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "叔侄。别里古台为太祖季弟、太宗窝阔台叔父。（《元史·卷一百七·宗室世系表、卷一百一十七·别里古台传》）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
     }
   ],
   "events": [
@@ -312,6 +337,10 @@
     {
       "text": "蒙哥",
       "personId": "meng-ge"
+    },
+    {
+      "text": "粘合重山",
+      "personId": "nianhe-zhongshan"
     },
     {
       "text": "孟珙",

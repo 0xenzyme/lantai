@@ -71,7 +71,16 @@
           "kind": "classic"
         }
       ],
-      "personalActivity": true
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "枢密使",
+            "kind": "concept",
+            "id": "shumishi-fanzhen"
+          }
+        ]
+      }
     },
     {
       "id": "surrenders-with-adoptive-father",
@@ -154,5 +163,14 @@
       "text": "耶律德光",
       "personId": "yelv-deguang"
     }
-  ]
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "枢密使",
+        "kind": "concept",
+        "id": "shumishi-fanzhen"
+      }
+    ]
+  }
 }

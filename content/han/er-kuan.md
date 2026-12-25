@@ -35,7 +35,9 @@ works:
   - id: liu-fu-qu-zou
     title: 请开六辅渠奏
     kind: prose
-    note: 儿宽任左内史时上奏，请在郑国渠旁开六辅渠，把水引到原来难以灌溉的高田。
+    year: -111
+    yearAccuracy: exact
+    note: 元鼎六年（前111），儿宽任左内史时上奏，请在郑国渠旁穿凿六辅渠，以益溉傍高卬之田。
     sources:
       - work: 汉书
         part: 卷29·沟洫志

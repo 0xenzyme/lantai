@@ -14,7 +14,7 @@
   ],
   "summary": "战国商鞅变法后秦都与大一统秦帝国首都，渭水北岸咸阳宫所在。",
   "eventCount": 19,
-  "personCount": 58,
+  "personCount": 62,
   "dynasties": [
     "warring-states",
     "qin",
@@ -2398,6 +2398,56 @@
     },
     {
       "person": {
+        "id": "zhou-qingchen",
+        "name": "周青臣",
+        "display": "周青臣",
+        "birthAccuracy": "unknown",
+        "deathAccuracy": "unknown",
+        "title": "博士仆射，咸阳宫置酒颂郡县引发焚书之议",
+        "bio": "周青臣，秦朝博士仆射，秦汉间文献记其以郡县颂德见史。始皇三十四年（前213）咸阳宫大宴群臣，博士七十人献寿，周青臣盛赞始皇平定天下、改诸侯为郡县而传之万世。同席齐籍博士淳于越即席弹劾其面谀，并援引殷周旧制力主恢复分封。秦始皇将此廷议交由丞相李斯裁度，直接催生了「焚书」禁私学之策。",
+        "bioLinks": [
+          {
+            "text": "秦始皇",
+            "personId": "ying-zheng"
+          },
+          {
+            "text": "淳于越",
+            "personId": "chun-yu-yue"
+          },
+          {
+            "text": "李斯",
+            "personId": "li-si"
+          }
+        ],
+        "tags": [
+          "郡县之议",
+          "焚书诱因",
+          "博士仆射"
+        ],
+        "categories": [
+          "minister"
+        ],
+        "polity": [
+          "qin"
+        ],
+        "gender": "male",
+        "activePlaces": [
+          "xianyang"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "qin"
+      ],
+      "roles": [
+        "experience",
+        "active"
+      ],
+      "sampleNote": "始皇三十四年咸阳宫置酒颂郡县制，遭淳于越反驳",
+      "sampleYear": -213
+    },
+    {
+      "person": {
         "id": "ying-fusu",
         "name": "嬴扶苏",
         "display": "扶苏",
@@ -2797,6 +2847,66 @@
     },
     {
       "person": {
+        "id": "zhao-cheng-qin",
+        "name": "赵成",
+        "display": "赵成",
+        "birthAccuracy": "unknown",
+        "death": -207,
+        "deathAccuracy": "exact",
+        "deathNote": "《史记》卷6《秦始皇本纪》系二世三年（前207）八月望夷宫之变后，子婴立五日刺杀赵高，「三族高家以徇咸阳」，赵成为赵高弟，同死于此次夷三族之刑。",
+        "title": "秦郎中令，赵高之弟，与阎乐同弑二世",
+        "bio": "赵成（？—前207），中丞相赵高之弟，秦二世时继赵高旧职任郎中令，掌宫廷宿卫。二世三年（前207）关东群雄已起、刘邦攻破武关，赵高惧罪图易立，遂密召弟赵成与女婿咸阳令阎乐合谋。八月，赵成在望夷宫充当内应，引阎乐兵士斩卫令入宫、射天子幄坐，迫二世胡亥自杀；旋即秦王子婴刺杀赵高并灭赵氏三族，赵成一并伏诛。",
+        "bioLinks": [
+          {
+            "text": "赵高",
+            "personId": "zhao-gao"
+          },
+          {
+            "text": "阎乐",
+            "personId": "yan-le"
+          },
+          {
+            "text": "胡亥",
+            "personId": "ying-huhai"
+          },
+          {
+            "text": "子婴",
+            "personId": "ying-ziying"
+          },
+          {
+            "text": "刘邦",
+            "personId": "liu-bang"
+          }
+        ],
+        "tags": [
+          "望夷宫之变",
+          "郎中令",
+          "赵氏灭族"
+        ],
+        "categories": [
+          "minister"
+        ],
+        "polity": [
+          "qin"
+        ],
+        "gender": "male",
+        "activePlaces": [
+          "xianyang"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "qin"
+      ],
+      "roles": [
+        "experience",
+        "active"
+      ],
+      "sampleNote": "子婴刺杀赵高，夷赵氏三族以徇咸阳",
+      "sampleYear": -207
+    },
+    {
+      "person": {
         "id": "zhao-gao",
         "name": "赵高",
         "display": "赵高",
@@ -2920,6 +3030,61 @@
         "黥布",
         "九江王",
         "淮南王"
+      ],
+      "roles": [
+        "active"
+      ]
+    },
+    {
+      "person": {
+        "id": "xiang-bo",
+        "name": "项伯",
+        "display": "项伯",
+        "birthAccuracy": "unknown",
+        "death": -192,
+        "deathAccuracy": "exact",
+        "deathNote": "《史记》卷18《高祖功臣侯者年表》射阳侯项缠条载高祖六年正月丙午封，「三年，侯缠卒」，孝惠三年即前192年。",
+        "title": "楚左尹，鸿门宴护张良、刘邦，封射阳侯",
+        "bio": "项伯（？—前192），名缠，字伯，楚名将项燕之子、项羽季父，仕楚为左尹。秦时因杀人避仇，赖张良救护得以活命。前206年项羽统四十万大军屯鸿门欲击刘邦，项伯夜往军中密告张良，因引刘邦以兄礼相事、约为婚姻并返营劝解项羽；鸿门宴席间复同拔剑起舞，始终以身翼蔽沛公阻挡项庄。广武对峙时又谏阻项羽烹杀刘太公，曾奉命收九江兵。汉兴后以鸿门解难之功封射阳侯、赐姓刘氏，孝惠三年卒。",
+        "bioLinks": [
+          {
+            "text": "项羽",
+            "personId": "xiang-yu"
+          },
+          {
+            "text": "张良",
+            "personId": "zhang-liang"
+          },
+          {
+            "text": "刘邦",
+            "personId": "liu-bang"
+          }
+        ],
+        "tags": [
+          "鸿门宴",
+          "项氏宗室",
+          "射阳侯"
+        ],
+        "categories": [
+          "general"
+        ],
+        "polity": [
+          "chu",
+          "han"
+        ],
+        "gender": "male",
+        "activePlaces": [
+          "xianyang",
+          "xuzhou"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "western-han"
+      ],
+      "aliases": [
+        "项缠",
+        "刘缠"
       ],
       "roles": [
         "active"
@@ -3699,6 +3864,53 @@
       "aliases": [
         "王绾",
         "丞相绾"
+      ],
+      "roles": [
+        "active"
+      ]
+    },
+    {
+      "person": {
+        "id": "yan-le",
+        "name": "阎乐",
+        "display": "阎乐",
+        "birthAccuracy": "unknown",
+        "deathAccuracy": "unknown",
+        "title": "咸阳令，赵高女婿，主执行望夷宫弑二世",
+        "bio": "阎乐，秦二世时任咸阳令，中丞相赵高女婿。二世三年（前207）赵高指鹿为马后，先教阎乐弹劾上林苑射死行人之事，诱使二世离咸阳宫出居望夷宫。八月关东叛军逼关，赵高恐祸及己，劫阎乐母为人质，使乐率吏卒千余人袭入望夷宫，配合郎中令赵成射幄惊驾，面数二世骄恣无道、拒其降爵求生之恳请，麾兵迫使二世自杀。",
+        "bioLinks": [
+          {
+            "text": "赵高",
+            "personId": "zhao-gao"
+          },
+          {
+            "text": "赵成",
+            "personId": "zhao-cheng-qin"
+          },
+          {
+            "text": "二世",
+            "personId": "ying-huhai"
+          }
+        ],
+        "tags": [
+          "望夷宫之变",
+          "咸阳令",
+          "赵高党羽"
+        ],
+        "categories": [
+          "minister"
+        ],
+        "polity": [
+          "qin"
+        ],
+        "gender": "male",
+        "activePlaces": [
+          "xianyang"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "qin"
       ],
       "roles": [
         "active"

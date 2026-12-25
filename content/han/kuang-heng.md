@@ -30,14 +30,22 @@ sources:
   - work: 汉书
     part: 卷009·元帝纪
     kind: classic
+  - work: 资治通鉴
+    part: 卷029·汉纪二十一·竟宁元年
+    kind: classic
 works:
   - id: jie-feipi-shu
     title: 戒妃匹疏
     kind: prose
-    note: 成帝即位，匡衡上疏，既劝他慎择妃匹，也以经学和礼仪相勉。《汉书》录有疏文。
+    year: -33
+    yearAccuracy: exact
+    note: 竟宁元年（前33）六月成帝即位后，匡衡上疏戒妃匹、劝经学威仪之则，《汉书》《资治通鉴》并录其文。
     sources:
       - work: 汉书
         part: 卷81·匡衡传
+        kind: classic
+      - work: 资治通鉴
+        part: 卷029·汉纪二十一·竟宁元年
         kind: classic
 experiences:
   - id: jiupin-haoxue

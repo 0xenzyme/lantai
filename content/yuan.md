@@ -233,3 +233,7 @@
 | [cha-he-tai](yuan/cha-he-tai.md) | 察合台 | 察合台 | full |
 | [ba-du](yuan/ba-du.md) | 拔都 | 拔都 | full |
 | [zhe-bie](yuan/zhe-bie.md) | 哲别 | 哲别 | full |
+| [nianhe-zhongshan](yuan/nianhe-zhongshan.md) | 粘合重山 | 粘合重山 | full |
+| [guo-baoyu](yuan/guo-baoyu.md) | 郭宝玉 | 郭宝玉 | full |
+| [yelv-ahai](yuan/yelv-ahai.md) | 耶律阿海 | 耶律阿海 | full |
+| [bie-ligutai](yuan/bie-ligutai.md) | 别里古台 | 别里古台 | full |

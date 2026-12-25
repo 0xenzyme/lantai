@@ -45,6 +45,9 @@ sources:
   - work: 续资治通鉴
     part: 卷九十八至卷一百三十六
     kind: classic
+  - work: 续资治通鉴
+    part: 卷145·宋纪一百四十五
+    kind: classic
 works:
   - id: yushu-youwendian-mige-bang
     title: 御书右文殿、秘阁榜
@@ -65,6 +68,14 @@ works:
     sources:
       - work: 宋史
         part: 卷383·虞允文传
+        kind: classic
+  - id: yushu-shijing
+    title: 御书石经
+    kind: calligraphy
+    note: 宋高宗亲书儒家经传刻石；孝宗淳熙四年建光尧御书石经之阁安奉，龚茂良称古来帝王未有亲书诸经及传至数千万言者。
+    sources:
+      - work: 续资治通鉴
+        part: 卷145·宋纪一百四十五
         kind: classic
 experiences:
   - id: nansong-jianli

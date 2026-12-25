@@ -15,6 +15,9 @@ dynasties:
 proponents:
   - id: yuan-hong
     role: 太和九年下诏，遣使与地方长官均给民田，规定还受办法
+opponents:
+  - id: yang-yan
+    role: 建中元年鉴于均田与丁籍早已失实，奏请行两税法，以现居资产田亩征税取代还受丁田之制
 evolution:
   - era: 北魏太和九年
     year: 485
@@ -42,7 +45,7 @@ sources:
     part: 卷二十四·食货志
     kind: classic
   - work: 旧唐书
-    part: 卷四十八·食货志上
+    part: 卷四十八·食货志上、卷一百一十八·杨炎传
     kind: classic
 ---
 

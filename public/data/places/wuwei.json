@@ -15,7 +15,7 @@
   ],
   "summary": "河西走廊东端门户，西汉武威郡治、十六国五凉首府与凉州会盟之地。",
   "eventCount": 6,
-  "personCount": 29,
+  "personCount": 32,
   "dynasties": [
     "western-han",
     "eastern-jin",
@@ -906,6 +906,62 @@
     },
     {
       "person": {
+        "id": "xie-ai",
+        "name": "谢艾",
+        "display": "谢艾",
+        "birthAccuracy": "unknown",
+        "death": 353,
+        "deathAccuracy": "exact",
+        "title": "前凉儒将，轺车白帽三破后赵麻秋",
+        "bio": "谢艾，前凉张重华朝主簿、名将，以书生而兼资文武。永和二年（346）后赵石虎遣麻秋、王擢等攻克金城，诸宿将畏敌不前，凉州司马张耽推举主簿谢艾可任大事。艾自请兵七千击敌，张重华授以中坚将军、步骑五千，艾出振武大败麻秋、斩首五千，封福禄伯；旋因宠臣嫉妒，出任酒泉太守。\n\n永和三年麻秋复围枹罕、进迫姑臧，重华复用艾为军师将军、领步骑三万临河迎敌。艾乘轺车、戴白帽、鸣鼓而进，麻秋轻其年少书生，遣精骑冲击，艾泰然下车踞胡床指麾，敌疑有伏而不敢进，别将自间道截其后，遂大破敌众、斩俘一万三千。同年秋麻秋聚众十二万再逼姑臧，艾固谏重华勿轻动，自为使持节、都督征讨诸军事、行卫将军军于神鸟，再破王擢、麻秋，又平叛羌斯骨真万余落，晋封太府左长史。\n\n艾功高遭妒，复出守酒泉，上疏预言长宁侯张祚与嬖臣将乱公室。永和九年（353）十一月重华疾笃手令征艾辅佐幼主张曜灵，遭张祚等人匿令不宣；重华卒后，祚废曜灵自立，旋即杀害谢艾。",
+        "bioLinks": [
+          {
+            "text": "张重华",
+            "personId": "zhang-zhonghua"
+          },
+          {
+            "text": "张曜灵",
+            "personId": "zhang-yaoling"
+          },
+          {
+            "text": "张祚",
+            "personId": "zhang-zuo"
+          }
+        ],
+        "tags": [
+          "十六国",
+          "前凉"
+        ],
+        "categories": [
+          "general",
+          "scholar-official"
+        ],
+        "primary": "general",
+        "polity": [
+          "shiliuguo"
+        ],
+        "gender": "male",
+        "activePlaces": [
+          "wuwei"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "eastern-jin",
+        "shiliuguo"
+      ],
+      "aliases": [
+        "谢艾"
+      ],
+      "roles": [
+        "experience",
+        "active"
+      ],
+      "sampleNote": "三破后赵麻秋大军，解枹罕、姑臧之危",
+      "sampleYear": 347
+    },
+    {
+      "person": {
         "id": "fu-jian",
         "name": "苻坚",
         "display": "前秦苻坚",
@@ -1290,6 +1346,64 @@
       "roles": [
         "active"
       ]
+    },
+    {
+      "person": {
+        "id": "fan-zigai",
+        "name": "樊子盖",
+        "display": "樊子盖",
+        "birth": 545,
+        "birthAccuracy": "approx",
+        "death": 616,
+        "deathAccuracy": "exact",
+        "birthNote": "《隋书》卷63《樊子盖传》载「卒于京第，时年七十有二」（《隋书》卷4及《资治通鉴》卷183均系大业十二年七月壬戌，即616年），据卒年与享年上推（616 - 72 + 1 = 545）。",
+        "title": "清廉武威太守、东都留守拒杨玄感，济公",
+        "bio": "樊子盖（545—616），字华宗，庐江人。平陈后历辰、嵩、循诸州，大业初转武威太守，以严明廉洁著称，迁民部尚书。大业九年炀帝征辽东，子盖留守东都，斩败将裴弘策立威，固守拒退杨玄感大军，受封特立郡国名「济公」。十一年雁门被围时力劝炀帝固守待援并谏暂息辽东之役；然其性严酷果杀，后讨绛郡反民不分良莠大加焚坑，久战无功，大业十二年卒于京第，年七十二。",
+        "bioLinks": [
+          {
+            "text": "炀帝",
+            "personId": "yang-guang"
+          },
+          {
+            "text": "杨玄感",
+            "personId": "yang-xuan-gan"
+          }
+        ],
+        "tags": [
+          "东都留守",
+          "杨玄感之乱",
+          "雁门护驾"
+        ],
+        "categories": [
+          "general",
+          "minister"
+        ],
+        "primary": "general",
+        "polity": [
+          "sui"
+        ],
+        "gender": "male",
+        "activePlaces": [
+          "wuwei",
+          "luoyang",
+          "changan"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "northern-southern",
+        "sui"
+      ],
+      "aliases": [
+        "华宗",
+        "济景公"
+      ],
+      "roles": [
+        "experience",
+        "active"
+      ],
+      "sampleNote": "镇武威太守以清政称最，大业中入为民部尚书",
+      "sampleYear": 605
     },
     {
       "person": {
@@ -1867,6 +1981,64 @@
       "roles": [
         "active"
       ]
+    },
+    {
+      "person": {
+        "id": "nianhe-zhongshan",
+        "name": "粘合重山",
+        "display": "粘合重山",
+        "birthAccuracy": "unknown",
+        "deathAccuracy": "unknown",
+        "birthNote": "《元史》卷一百四十六本传未载其生年及享年。",
+        "deathNote": "《元史》卷一百四十六本传记太宗七年（1235）从伐宋后复入中书视事而卒，十年（1238）诏其子南合嗣职，未明载卒年。",
+        "title": "大蒙古国初立中书省时拜任的左丞相",
+        "bio": "粘合重山，金源贵族出身，大蒙古国建国之初入为质子；知金将亡，遂归附太祖铁木真，获赐畜马四百匹，充任宿卫官必阇赤。他从平诸国有功，围凉州时执大旗指挥六军，手中流矢而不动；既为侍从官，尝于内廷侍宴进谏「以天下为忧」而戒置酒忘忧，深得太祖嘉纳。\n\n太宗窝阔台三年（1231）八月，朝廷始立中书省，耶律楚材为中书令（本传作右丞相），粘合重山以积勋拜中书左丞相，与右丞相镇海同辅中书。凡建官立法、任贤使能、分郡邑、定课赋、通漕运、足国用诸政，多由耶律楚材筹划而重山佐成之。\n\n太宗七年（1235），重山从军伐宋，受诏于军前行中书省事并许以便宜，入宋境后江淮州邑多望风款附，先后招降三十余万民，克定城、天长二邑而不诛一人。其后复入中书视事，卒，赠太尉，封魏国公，谥忠武；太宗十年（1238）诏其子南合嗣行军前中书省事。",
+        "bioLinks": [
+          {
+            "text": "太祖",
+            "personId": "tie-mu-zhen"
+          },
+          {
+            "text": "太宗",
+            "personId": "wo-kuo-tai"
+          },
+          {
+            "text": "耶律楚材",
+            "personId": "yelv-chucai"
+          },
+          {
+            "text": "镇海",
+            "personId": "zhen-hai"
+          }
+        ],
+        "tags": [
+          "大蒙古国",
+          "中书省",
+          "左丞相"
+        ],
+        "categories": [
+          "chancellor",
+          "general"
+        ],
+        "primary": "chancellor",
+        "polity": [
+          "mongol"
+        ],
+        "gender": "male",
+        "activePlaces": [
+          "mobei",
+          "wuwei"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "song",
+        "jin-chao",
+        "mongol"
+      ],
+      "roles": [
+        "active"
+      ]
     }
   ],
   "collections": [
@@ -2319,6 +2491,11 @@
       "eraId": "song",
       "eraName": "宋",
       "eventCount": 1
+    },
+    {
+      "eraId": "jin-chao",
+      "eraName": "金",
+      "eventCount": 0
     },
     {
       "eraId": "mongol",

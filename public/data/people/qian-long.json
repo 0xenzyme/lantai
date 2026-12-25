@@ -389,6 +389,42 @@
       "topicIds": [
         "qing"
       ]
+    },
+    {
+      "source": "qian-long",
+      "target": "fang-guancheng",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "乾隆十四年擢直隶总督兼理河道，二十年加太子太保，督直二十年，卒后入御制《怀旧诗》五督臣。（《清史稿》卷324）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "qian-long",
+      "target": "zhang-ruoai",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "乾隆间迁内阁学士，命鉴御府书画，十一年扈西巡卒赐治丧银。（《清史稿》卷288、卷11）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "qian-long",
+      "target": "zhang-ruocheng",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "乾隆十一年命庶吉士张若澄直南书房扶掖父廷玉，累迁内阁学士。（《清史稿》卷288、卷11）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
     }
   ],
   "events": [
@@ -480,7 +516,9 @@
   ],
   "collections": [
     "kangyongqian-sanchao",
-    "taishanghuang"
+    "taishanghuang",
+    "tongcheng-fangshi",
+    "tongcheng-zhangshi"
   ],
   "aliases": [
     "弘历",
@@ -506,6 +544,19 @@
       "title": "松竹双清图",
       "kind": "painting",
       "note": "高宗御笔，赐给曾在御舟奉命作画的张鹏翀。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷504·艺术三·张鹏翀",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "qian-long-shuangqingge-shue",
+      "title": "双清阁书额",
+      "kind": "calligraphy",
+      "note": "高宗爱张鹏翀之才，既赐御笔《枇杷折枝》《松竹双清图》，又赐《双清阁》御书匾额。",
       "sources": [
         {
           "work": "清史稿",
@@ -657,6 +708,23 @@
       "work": "清史稿",
       "part": "高宗本纪",
       "kind": "classic"
+    },
+    {
+      "work": "清史稿",
+      "part": "卷504·艺术三·张鹏翀",
+      "kind": "classic"
+    }
+  ],
+  "familyLinks": [
+    {
+      "collectionId": "tongcheng-fangshi",
+      "kind": "related",
+      "role": "君臣：擢方苞礼部侍郎选《四书文》，并重用方观承督直二十年"
+    },
+    {
+      "collectionId": "tongcheng-zhangshi",
+      "kind": "related",
+      "role": "君臣：续用张廷玉总理事务、命张若澄扶掖入直，后终依遗诏准配享"
     }
   ],
   "bioLinks": [

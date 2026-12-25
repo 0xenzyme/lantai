@@ -78,6 +78,19 @@
       "topicIds": [
         "qin"
       ]
+    },
+    {
+      "source": "tian-dan-qiwang",
+      "target": "zhou-shi-qin",
+      "type": "rival",
+      "directed": false,
+      "since": -209,
+      "notes": [
+        "周市北徇至狄时，田儋杀狄令自立齐王反击破散市军（《史记》卷48·陈涉世家）"
+      ],
+      "topicIds": [
+        "qin"
+      ]
     }
   ],
   "events": [],
@@ -110,7 +123,15 @@
           "part": "卷007·秦纪二 二世皇帝元年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "周市",
+            "personId": "zhou-shi-qin"
+          }
+        ]
+      }
     },
     {
       "id": "zhu-gong-sun-qing",
@@ -209,6 +230,10 @@
     {
       "text": "田横",
       "personId": "tian-heng"
+    },
+    {
+      "text": "周市",
+      "personId": "zhou-shi-qin"
     },
     {
       "text": "章邯",

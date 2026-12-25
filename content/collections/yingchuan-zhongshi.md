@@ -56,6 +56,7 @@ views:
   - timeline
   - relations
   - events
+  - works
 defaultView: overview
 path:
   - label: 钟繇：说动李傕、郭汜接受曹操的使者

@@ -106,6 +106,31 @@
       "topicIds": [
         "liangjin"
       ]
+    },
+    {
+      "source": "li-liu",
+      "target": "li-xiong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "李流为李雄之叔父，特死后与雄收众赤祖，临终嘱诸将奉雄为成都王。（《晋书》卷一百二十·李流载记）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "li-xiong",
+      "target": "fan-changsheng",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 304,
+      "notes": [
+        "李雄克成都初欲让位于范长生，长生固辞，及雄建号大成，拜为丞相、天地太师。（《晋书》卷一百二十一·李雄载记）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
     }
   ],
   "events": [
@@ -185,7 +210,15 @@
           "part": "卷121·载记第二十一·李雄载记",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "范长生",
+            "personId": "fan-changsheng"
+          }
+        ]
+      }
     },
     {
       "id": "li-ban-er-zu",
@@ -237,6 +270,14 @@
     {
       "text": "李特",
       "personId": "li-te"
+    },
+    {
+      "text": "李流",
+      "personId": "li-liu"
+    },
+    {
+      "text": "范长生",
+      "personId": "fan-changsheng"
     },
     {
       "text": "李班",

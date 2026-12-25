@@ -240,6 +240,57 @@
       "topicIds": [
         "sui"
       ]
+    },
+    {
+      "source": "gao-jiong",
+      "target": "wang-shiji",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "高熲初善世积才能而严拒其怨望周亡之言，后世积伏诛以交通赠马牵连高熲免相（《隋书》卷40·王世积传）"
+      ],
+      "topicIds": [
+        "sui"
+      ]
+    },
+    {
+      "source": "gao-jiong",
+      "target": "yuwen-bi",
+      "type": "peer",
+      "directed": false,
+      "since": 599,
+      "notes": [
+        "开皇十九年弼独明雪高熲坐属吏，大业三年两人因同议时政被同日诛杀（《资治通鉴》卷178、《隋书》卷56）"
+      ],
+      "topicIds": [
+        "sui"
+      ]
+    },
+    {
+      "source": "gao-jiong",
+      "target": "liu-yu-sui",
+      "type": "peer",
+      "directed": false,
+      "since": 585,
+      "notes": [
+        "柳彧判停高熲子弘德门戟牒文，高熲闻而叹伏其守礼（《隋书》卷62·柳彧传）"
+      ],
+      "topicIds": [
+        "sui"
+      ]
+    },
+    {
+      "source": "gao-jiong",
+      "target": "zhao-chuo",
+      "type": "peer",
+      "directed": false,
+      "since": 594,
+      "notes": [
+        "辛亶狱文帝怒命左仆射高熲将赵绰斩之，绰在朝堂抗言不屈卒获释（《隋书》卷62·赵绰传）"
+      ],
+      "topicIds": [
+        "sui"
+      ]
     }
   ],
   "events": [
@@ -265,6 +316,50 @@
   "aliases": [
     "高颎",
     "高昭玄"
+  ],
+  "works": [
+    {
+      "id": "gao-jiong-sui-lv",
+      "title": "隋律",
+      "kind": "book",
+      "year": 581,
+      "yearAccuracy": "approx",
+      "yearNote": "《隋书·刑法志》载开皇元年（581）诏高颎等更定新律奏上之，开皇三年又敕苏威、牛弘等删定成十二卷。",
+      "note": "开皇元年高颎与郑译、杨素等更定新律，蠲除鞭刑及枭首轘裂之法，置十恶之条；《新唐书·艺文志》著录《高颎等隋律》十二卷。",
+      "sources": [
+        {
+          "work": "隋书",
+          "part": "卷25·刑法志",
+          "kind": "classic"
+        },
+        {
+          "work": "新唐书",
+          "part": "卷58·艺文二",
+          "kind": "classic"
+        }
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "杨素",
+            "personId": "yang-su"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gao-jiong-sui-jili",
+      "title": "隋吉礼",
+      "kind": "book",
+      "note": "《新唐书·艺文志》仪注类著录高颎《隋吉礼》五十四卷。",
+      "sources": [
+        {
+          "work": "新唐书",
+          "part": "卷58·艺文二",
+          "kind": "classic"
+        }
+      ]
+    }
   ],
   "experiences": [
     {
@@ -380,6 +475,10 @@
       "proseLinks": {
         "note": [
           {
+            "text": "宇文弼",
+            "personId": "yuwen-bi"
+          },
+          {
             "text": "贺若弼",
             "personId": "he-ruo-bi"
           }
@@ -412,6 +511,11 @@
       "work": "资治通鉴",
       "part": "卷180·隋纪四",
       "kind": "classic"
+    },
+    {
+      "work": "新唐书",
+      "part": "卷58·艺文二",
+      "kind": "classic"
     }
   ],
   "familyLinks": [
@@ -434,6 +538,10 @@
       "personId": "yang-su"
     },
     {
+      "text": "王世积",
+      "personId": "wang-shiji"
+    },
+    {
       "text": "贺若弼",
       "personId": "he-ruo-bi"
     },
@@ -444,6 +552,10 @@
     {
       "text": "观王雄",
       "personId": "yang-xiong-542"
+    },
+    {
+      "text": "宇文弼",
+      "personId": "yuwen-bi"
     }
   ]
 }

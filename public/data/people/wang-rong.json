@@ -29,6 +29,10 @@
     {
       "text": "王衍",
       "personId": "wang-yan"
+    },
+    {
+      "text": "傅咸",
+      "personId": "fu-xian"
     }
   ],
   "tags": [
@@ -127,6 +131,30 @@
       "directed": false,
       "notes": [
         "王敦为王戎的族弟，来访时王戎常托病不见。（晋书卷四十三·王戎传）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "wang-rong",
+      "target": "yue-guang",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "王戎为荆州刺史时举乐广为秀才，后广继戎为尚书令，世称美谈。（《晋书》卷四十三·乐广传）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "fu-xian",
+      "target": "wang-rong",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "傅咸为司隶校尉，奏劾兼吏部尚书王戎掌选举不平、开张浮竞。（《晋书》卷四十七·傅咸传）"
       ],
       "topicIds": [
         "liangjin"

@@ -94,6 +94,32 @@
       "topicIds": [
         "qin"
       ]
+    },
+    {
+      "source": "she-jian",
+      "target": "wang-li",
+      "type": "peer",
+      "directed": false,
+      "since": -208,
+      "notes": [
+        "秦二世时涉间随长城军主将王离合围赵巨鹿（《史记》卷7·项羽本纪、卷89·张耳陈馀列传）"
+      ],
+      "topicIds": [
+        "qin"
+      ]
+    },
+    {
+      "source": "su-jiao",
+      "target": "wang-li",
+      "type": "peer",
+      "directed": false,
+      "since": -208,
+      "notes": [
+        "巨鹿之役秦军同营围赵，战败时苏角被杀、王离被虏（《史记》卷7·项羽本纪）"
+      ],
+      "topicIds": [
+        "qin"
+      ]
     }
   ],
   "events": [
@@ -147,6 +173,10 @@
           {
             "text": "章邯",
             "personId": "zhang-han"
+          },
+          {
+            "text": "涉间",
+            "personId": "she-jian"
           }
         ]
       }
@@ -174,6 +204,14 @@
           {
             "text": "项羽",
             "personId": "xiang-yu"
+          },
+          {
+            "text": "苏角",
+            "personId": "su-jiao"
+          },
+          {
+            "text": "涉间",
+            "personId": "she-jian"
           },
           {
             "text": "章邯",
@@ -218,8 +256,16 @@
       "personId": "zhang-han"
     },
     {
+      "text": "涉间",
+      "personId": "she-jian"
+    },
+    {
       "text": "项羽",
       "personId": "xiang-yu"
+    },
+    {
+      "text": "苏角",
+      "personId": "su-jiao"
     }
   ]
 }

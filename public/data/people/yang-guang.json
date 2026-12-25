@@ -679,6 +679,84 @@
       ]
     },
     {
+      "source": "liu-shu-sui",
+      "target": "yang-guang",
+      "type": "rival",
+      "directed": false,
+      "since": 604,
+      "notes": [
+        "仁寿宫之变柳述拟敕书召还杨勇，杨广继位后将其除名流徙龙川、宁越至死（《隋书》卷47·柳述传）"
+      ],
+      "topicIds": [
+        "sui"
+      ]
+    },
+    {
+      "source": "yang-guang",
+      "target": "liu-fang-sui",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 604,
+      "notes": [
+        "炀帝即位命刘方伐林邑破国都，卒于还途后追赠上柱国卢国公（《隋书》卷53·刘方传）"
+      ],
+      "topicIds": [
+        "sui"
+      ]
+    },
+    {
+      "source": "yang-guang",
+      "target": "yuwen-bi",
+      "type": "rival",
+      "directed": false,
+      "since": 607,
+      "notes": [
+        "大业三年宇文弼任礼部尚书，因私议帝好声色及长城劳役被炀帝诛杀（《隋书》卷3、卷56）"
+      ],
+      "topicIds": [
+        "sui"
+      ]
+    },
+    {
+      "source": "yang-guang",
+      "target": "zhang-heng-sui",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 590,
+      "notes": [
+        "张衡为晋王杨广并、扬府核心谋主建夺宗之计，即位后极宠，后猜忌赐尽于家（《隋书》卷56·张衡传）"
+      ],
+      "topicIds": [
+        "sui"
+      ]
+    },
+    {
+      "source": "yang-guang",
+      "target": "fan-zigai",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 604,
+      "notes": [
+        "炀帝褒樊子盖武威清政，重委东都留守拒杨玄感，特赐封济公（《隋书》卷63·樊子盖传）"
+      ],
+      "topicIds": [
+        "sui"
+      ]
+    },
+    {
+      "source": "yang-guang",
+      "target": "wei-xuan",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 604,
+      "notes": [
+        "炀帝任卫玄与代王杨侑留守长安，破杨玄感后授右光禄大夫赐玉麟符（《隋书》卷63·卫玄传）"
+      ],
+      "topicIds": [
+        "sui"
+      ]
+    },
+    {
       "source": "yang-guang",
       "target": "yang-zhong",
       "type": "kin",
@@ -746,6 +824,12 @@
       ]
     },
     {
+      "id": "sui-changjun-shi-chitu",
+      "roles": [
+        "person"
+      ]
+    },
+    {
       "id": "sui-peishizheng-shi-wo",
       "roles": [
         "person"
@@ -761,6 +845,12 @@
       "id": "sui-zheng-gaogouli",
       "roles": [
         "commander"
+      ]
+    },
+    {
+      "id": "suiyangdi-guanwendian-cangshu",
+      "roles": [
+        "person"
       ]
     },
     {
@@ -943,6 +1033,10 @@
           {
             "text": "始毕可汗",
             "personId": "shibi-kehan"
+          },
+          {
+            "text": "樊子盖",
+            "personId": "fan-zigai"
           }
         ]
       }
@@ -1027,6 +1121,10 @@
       "personId": "he-ruo-bi"
     },
     {
+      "text": "宇文㢸",
+      "personId": "yuwen-bi"
+    },
+    {
       "text": "麦铁杖",
       "personId": "mai-tie-zhang"
     },
@@ -1041,6 +1139,10 @@
     {
       "text": "始毕可汗",
       "personId": "shibi-kehan"
+    },
+    {
+      "text": "樊子盖",
+      "personId": "fan-zigai"
     },
     {
       "text": "李渊",

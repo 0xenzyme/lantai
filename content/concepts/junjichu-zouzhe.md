@@ -14,6 +14,9 @@ proponents:
     role: 命内外大臣具折陈事
   - id: yong-zheng
     role: 令督抚区分常事与要事奏报，又命近臣秘密办理军需
+opponents:
+  - id: hong-liangji
+    role: 嘉庆四年上书军机王大臣，批评「言路似通而未通」，并指斥走军机章京之门以探诗韵等权门积弊
 evolution:
   - era: 清圣祖康熙五十一年
     year: 1712
@@ -50,6 +53,9 @@ sources:
     kind: classic
   - work: 清史稿
     part: 卷一百一十四·职官志一·军机处
+    kind: classic
+  - work: 清史稿
+    part: 卷三百五十六·洪亮吉传
     kind: classic
 ---
 

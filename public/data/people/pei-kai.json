@@ -32,6 +32,10 @@
     {
       "text": "卫瓘",
       "personId": "wei-guan"
+    },
+    {
+      "text": "傅祗",
+      "personId": "fu-zhi"
     }
   ],
   "categories": [
@@ -59,6 +63,31 @@
       "directed": false,
       "notes": [
         "潘岳作歌谣讥讽裴楷受武帝亲遇"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "pei-kai",
+      "target": "yue-guang",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "裴楷与乐广谈自夕申旦，叹己不如，并荐广于贾充。（《晋书》卷四十三·乐广传）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "fu-zhi",
+      "target": "pei-kai",
+      "type": "peer",
+      "directed": false,
+      "since": 291,
+      "notes": [
+        "杨骏诛后，尚书左仆射荀恺以楷为骏亲收付廷尉，傅祗证楷无罪得赦。（《晋书》卷四十七·傅祗传）"
       ],
       "topicIds": [
         "liangjin"

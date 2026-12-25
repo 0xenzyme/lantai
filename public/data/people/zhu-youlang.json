@@ -105,6 +105,18 @@
       "topicIds": [
         "ming"
       ]
+    },
+    {
+      "source": "zhu-youlang",
+      "target": "fang-yizhi",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "桂王朱由榔称号肇庆，以推戴功擢方以智右中允，扈幸梧州拜东阁大学士。（《清史稿》卷500）"
+      ],
+      "topicIds": [
+        "ming"
+      ]
     }
   ],
   "events": [
@@ -116,7 +128,8 @@
     }
   ],
   "collections": [
-    "modai-huangdi"
+    "modai-huangdi",
+    "tongcheng-fangshi"
   ],
   "aliases": [
     "永明王"
@@ -264,6 +277,13 @@
       "work": "清史稿",
       "part": "卷474·列传二百六十一 吴三桂",
       "kind": "classic"
+    }
+  ],
+  "familyLinks": [
+    {
+      "collectionId": "tongcheng-fangshi",
+      "kind": "related",
+      "role": "君臣：永历朝在肇庆、梧州任用方以智至东阁大学士"
     }
   ],
   "bioLinks": [

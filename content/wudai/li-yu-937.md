@@ -52,6 +52,30 @@ works:
       - work: 十国春秋
         part: 卷17·后主本纪引南唐拾遗记
         kind: classic
+  - id: li-yu-shibi-dashu
+    title: 石壁大书题记
+    kind: calligraphy
+    note: 《十国春秋》引《诗话类编》记李煜微行醉后大书石壁「浅斟低唱偎红倚翠大师，鸳鸯寺主，传风流教法」。
+    sources:
+      - work: 十国春秋
+        part: 卷17·后主本纪引诗话类编
+        kind: classic
+  - id: li-yu-nian-jiangshan-po
+    title: 念江山破
+    kind: music
+    note: 《十国春秋》记李煜洞晓音律，常造《念江山破》曲，其声噍杀。
+    sources:
+      - work: 十国春秋
+        part: 卷17·后主本纪
+        kind: classic
+  - id: li-yu-zhen-jinling-qu
+    title: 振金铃曲
+    kind: music
+    note: 《十国春秋》记李煜与《念江山破》并造《振金铃曲》，辞多凄切。
+    sources:
+      - work: 十国春秋
+        part: 卷17·后主本纪
+        kind: classic
 experiences:
   - id: jinling-jiwei
     label: 金陵继位

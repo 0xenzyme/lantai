@@ -19,7 +19,7 @@
   ],
   "summary": "春秋吴国姑苏都城与唐宋明清江南财赋、诗文、园林之薮。",
   "eventCount": 11,
-  "personCount": 101,
+  "personCount": 106,
   "dynasties": [
     "spring-autumn",
     "warring-states",
@@ -974,6 +974,12 @@
           }
         ]
       }
+    }
+  ],
+  "relatedPaths": [
+    {
+      "id": "qianjia-puxue-yu-siku",
+      "title": "四库全书开馆背后，乾嘉学者怎样凭考据重读古书？"
     }
   ],
   "people": [
@@ -4261,6 +4267,57 @@
     },
     {
       "person": {
+        "id": "wang-yu-ming",
+        "name": "王忬",
+        "display": "王忬",
+        "birthAccuracy": "unknown",
+        "death": 1560,
+        "deathAccuracy": "exact",
+        "deathNote": "《明史》卷204本传载嘉靖三十八年（1559）五月下诏狱，「明年冬，竟死西市」，即嘉靖三十九年（1560）。",
+        "title": "蓟辽总督，庚戌保通州御倭督师",
+        "bio": "王忬，字民应，太仓人，父王倬官南京兵部右侍郎。嘉靖二十年（1541）登进士，授行人，迁御史，尝劾罢东厂太监宋兴，历按湖广、顺天。\n\n嘉靖二十九年庚戌之变，俺答大举犯古北口，忬奏陈潮河川径道并疾驰通州尽徙东岸舟楫，寇果不得渡；世宗密使觇军而喜，超擢右佥都御史代守通州，寇退后请筑京师外郭及通州、张家湾城堡。三十一年改督浙江及闽海防倭，任用俞大猷、汤克宽并请筑嘉善、桐乡、慈溪等城。\n\n寻进右副都御史抚大同，移总督蓟辽、进右都御史。后因边兵入卫及练兵核查失帝眷，复为严嵩所忌；三十八年二月俺答余部由潘家口渡滦河大掠，五月被逮下诏狱。嵩父子衔其子王世贞，终批论斩，三十九年冬死西市。穆宗即位，世贞兄弟伏阙讼冤，诏复故官予恤。",
+        "bioLinks": [
+          {
+            "text": "王世贞",
+            "personId": "wang-shizhen"
+          },
+          {
+            "text": "严嵩",
+            "personId": "yan-song"
+          },
+          {
+            "text": "俞大猷",
+            "personId": "yu-dayou"
+          }
+        ],
+        "categories": [
+          "general",
+          "official"
+        ],
+        "primary": "general",
+        "polity": [
+          "ming"
+        ],
+        "gender": "male",
+        "birthPlaceId": "suzhou",
+        "activePlaces": [
+          "beijing",
+          "hangzhou"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "ming"
+      ],
+      "aliases": [
+        "王民应"
+      ],
+      "roles": [
+        "origin"
+      ]
+    },
+    {
+      "person": {
         "id": "hai-rui",
         "name": "海瑞",
         "display": "海瑞",
@@ -4352,6 +4409,178 @@
     },
     {
       "person": {
+        "id": "wang-shimao",
+        "name": "王世懋",
+        "display": "王世懋",
+        "birthAccuracy": "unknown",
+        "death": 1590,
+        "deathAccuracy": "approx",
+        "deathNote": "《明史》卷287称王世懋「先世贞三年卒」；世贞卒于万历二十一年（1593），据此逆推约为万历十八年（1590）。",
+        "title": "太常少卿，善诗文世称「少美」",
+        "bio": "王世懋，字敬美，太仓人，蓟辽总督王忬次子、王世贞之弟。嘉靖三十八年（1559）登进士第，旋值父忬下狱，与兄世贞日匍匐严嵩门外及囚服遮道乞救，未果；父死后兄弟扶柩归乡，蔬食三年不入内寝。\n\n隆庆元年（1567）八月，兄弟伏阙讼父冤，得大学士徐阶相助平反复官。世懋始选南京礼部主事，后历任陕西、福建提学副使，再迁太常少卿，约于万历十八年（1590）先兄世贞三年卒。\n\n世懋好学善诗文，名亚其兄；世贞力为推引，以为胜己，李攀龙、汪道昆辈因目之为「少美」。其著述兼及诗文评、方志舆地与园艺物产，在《明史·艺文志》留有《奉常集》《艺圃撷馀》《闽部疏》《学圃杂疏》等。",
+        "bioLinks": [
+          {
+            "text": "王世贞",
+            "personId": "wang-shizhen"
+          },
+          {
+            "text": "王忬",
+            "personId": "wang-yu-ming"
+          },
+          {
+            "text": "严嵩",
+            "personId": "yan-song"
+          },
+          {
+            "text": "徐阶",
+            "personId": "xu-jie"
+          },
+          {
+            "text": "李攀龙",
+            "personId": "li-panlong"
+          }
+        ],
+        "categories": [
+          "literature",
+          "official"
+        ],
+        "primary": "literature",
+        "polity": [
+          "ming"
+        ],
+        "gender": "male",
+        "birthPlaceId": "suzhou",
+        "activePlaces": [
+          "beijing",
+          "nanjing",
+          "fuzhou"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "ming"
+      ],
+      "aliases": [
+        "王敬美"
+      ],
+      "roles": [
+        "origin"
+      ]
+    },
+    {
+      "person": {
+        "id": "wang-shimin",
+        "name": "王时敏",
+        "display": "王时敏",
+        "birth": 1592,
+        "birthAccuracy": "approx",
+        "death": 1680,
+        "deathAccuracy": "exact",
+        "birthNote": "《清史稿》卷504载康熙十九年（1680）卒，年八十九（虚岁），依此逆推约生于1592年。",
+        "deathNote": "《清史稿》卷504本传载康熙十九年（1680）卒。",
+        "title": "清初四王之首，一代画苑领袖",
+        "bio": "王时敏，字逊之，号烟客，江南太仓人，明大学士王锡爵之孙。锡爵晚年抱孙甚钟爱，为构别业并广收名迹，少时又亲炙董其昌而得其真传；以祖荫官至太常寺少卿。\n\n明清鼎革后，时敏家居不出，以名德重于当世。其山水画学尤深契黄公望墨法，暮年益臻神化，著有《奉常家训》一卷，康熙十九年（1680）卒，年八十九。\n\n时敏爱才若渴，四方工画者踵接于门，既与同族王鉴砥砺画学，又识拔常熟王翚延馆西田、携游江南北遍观秘本，复亲授其孙王原祁浅绛之法，奠定清初正统山水「四王」画派格局。",
+        "bioLinks": [
+          {
+            "text": "王锡爵",
+            "personId": "wang-xijue"
+          },
+          {
+            "text": "董其昌",
+            "personId": "dong-qichang"
+          },
+          {
+            "text": "王鉴",
+            "personId": "wang-jian-taicang"
+          },
+          {
+            "text": "王翚",
+            "personId": "wang-hui-1717"
+          },
+          {
+            "text": "王原祁",
+            "personId": "wang-yuanqi"
+          }
+        ],
+        "categories": [
+          "painting",
+          "scholar"
+        ],
+        "primary": "painting",
+        "polity": [
+          "qing"
+        ],
+        "gender": "male",
+        "birthPlaceId": "suzhou",
+        "lane": ""
+      },
+      "eraIds": [
+        "ming",
+        "qing"
+      ],
+      "aliases": [
+        "王逊之",
+        "王烟客"
+      ],
+      "roles": [
+        "origin"
+      ],
+      "sampleNote": "《清史稿》卷504载康熙十九年（1680）卒，年八十九（虚岁），依此逆推约生于1592年。",
+      "sampleYear": 1592
+    },
+    {
+      "person": {
+        "id": "wang-jian-taicang",
+        "name": "王鉴",
+        "display": "王鉴",
+        "birth": 1598,
+        "birthAccuracy": "approx",
+        "death": 1677,
+        "deathAccuracy": "exact",
+        "birthNote": "《清史稿》卷504载康熙十六年（1677）卒，年八十（虚岁），依此逆推约生于1598年。",
+        "deathNote": "《清史稿》卷504本传载康熙十六年（1677）卒。",
+        "title": "清初四王之一，以董巨为宗",
+        "bio": "王鉴，字圆照，江南太仓人，明南京刑部尚书王世贞之曾孙。与同族王时敏属子侄行而年相若，崇祯间尝官廉州知府，甫强仕即谢职归里。\n\n归居先世弇园故址后，王鉴萧然世外，与王时敏切磋砥砺画学。其山水画以董源、巨然为宗，笔墨沉雄古逸，虽设青绿重色而书卷气盎然，时人尊之与王时敏匹。\n\n康熙间王鉴游常熟虞山，见年甫二十的王翚画作而大惊异，载归太仓引谒王时敏，使王翚得览名迹近二十年而艺成；康熙十六年（1677）王鉴卒，年八十，与王时敏、王翚、王原祁并列清初「四王」。",
+        "bioLinks": [
+          {
+            "text": "王世贞",
+            "personId": "wang-shizhen"
+          },
+          {
+            "text": "王时敏",
+            "personId": "wang-shimin"
+          },
+          {
+            "text": "王翚",
+            "personId": "wang-hui-1717"
+          }
+        ],
+        "categories": [
+          "painting"
+        ],
+        "primary": "painting",
+        "polity": [
+          "qing"
+        ],
+        "gender": "male",
+        "birthPlaceId": "suzhou",
+        "lane": ""
+      },
+      "eraIds": [
+        "ming",
+        "qing"
+      ],
+      "aliases": [
+        "王圆照"
+      ],
+      "roles": [
+        "origin"
+      ],
+      "sampleNote": "《清史稿》卷504载康熙十六年（1677）卒，年八十（虚岁），依此逆推约生于1598年。",
+      "sampleYear": 1598
+    },
+    {
+      "person": {
         "id": "zhou-shunchang",
         "name": "周顺昌",
         "display": "周顺昌",
@@ -4391,6 +4620,58 @@
       "roles": [
         "active"
       ]
+    },
+    {
+      "person": {
+        "id": "wang-yuanqi",
+        "name": "王原祁",
+        "display": "王原祁",
+        "birth": 1642,
+        "birthAccuracy": "approx",
+        "death": 1715,
+        "deathAccuracy": "exact",
+        "birthNote": "《清史稿》卷504载康熙五十四年（1715）卒于官，年七十四（虚岁），依此逆推约生于1642年。",
+        "deathNote": "《清史稿》卷504本传载康熙五十四年（1715）卒于官。",
+        "title": "户部左侍郎，清初四王与娄东派宗匠",
+        "bio": "王原祁，字茂京，号麓台，江南太仓人，王时敏之孙。幼作山水张壁，祖父见之叹曰「此子业且出我右」，称其得黄公望形神兼备之趣。康熙九年（1670）成进士，授任县知县，行取给事中，改中允入直南书房，后任户部左侍郎。\n\n康熙间海内清晏，原祁常召入便殿奏对染翰，帝凭几观之不觉移晷，奉命鉴定内府名迹，充《书画谱》与《万寿盛典》总裁；康熙五十四年（1715）卒于官，年七十四。\n\n原祁画法承祖父王时敏亲授，于黄公望浅绛法独有心得，晚复参用吴镇墨法，评王翚画「太熟」、查士标「太生」，自居不生不熟而格调浑逸；著有《雨窗漫笔》《麓台题画稿》，门下出黄鼎、唐岱等，开娄东画派。",
+        "bioLinks": [
+          {
+            "text": "王时敏",
+            "personId": "wang-shimin"
+          },
+          {
+            "text": "王翚",
+            "personId": "wang-hui-1717"
+          }
+        ],
+        "categories": [
+          "painting",
+          "official"
+        ],
+        "primary": "painting",
+        "polity": [
+          "qing"
+        ],
+        "gender": "male",
+        "birthPlaceId": "suzhou",
+        "activePlaces": [
+          "beijing"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "ming",
+        "qing"
+      ],
+      "aliases": [
+        "王茂京",
+        "王麓台"
+      ],
+      "roles": [
+        "origin"
+      ],
+      "sampleNote": "《清史稿》卷504载康熙五十四年（1715）卒于官，年七十四（虚岁），依此逆推约生于1642年。",
+      "sampleYear": 1642
     },
     {
       "person": {

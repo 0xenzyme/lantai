@@ -44,6 +44,18 @@
       "topicIds": [
         "liangjin"
       ]
+    },
+    {
+      "source": "li-liu",
+      "target": "li-te",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "李流为李特第四弟，随特安慰流民入蜀并任镇东将军，特死后继统其众。（《晋书》卷一百二十·李流载记）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
     }
   ],
   "events": [
@@ -86,6 +98,10 @@
       "proseLinks": {
         "note": [
           {
+            "text": "李流",
+            "personId": "li-liu"
+          },
+          {
             "text": "李雄",
             "personId": "li-xiong"
           },
@@ -111,6 +127,10 @@
     }
   ],
   "bioLinks": [
+    {
+      "text": "李流",
+      "personId": "li-liu"
+    },
     {
       "text": "李雄",
       "personId": "li-xiong"

@@ -18,6 +18,11 @@ proponents:
     role: 与法司删定律令格式，贞观律令由此形成较系统的文本
   - id: zhangsun-wu-ji
     role: 永徽初奉敕撰定律令格式，并参与撰定《律疏》三十卷
+opponents:
+  - id: wang-gui
+    role: 贞观议律讨论废除断右趾时，对曰「今以死刑为断趾，盖宽之也」，主张保留断趾之刑
+  - id: xiao-yu
+    role: 贞观议律讨论断趾之刑时与陈叔达等赞同以断趾代死，未主废除肉刑
 evolution:
   - era: 隋开皇年间
     year: 581

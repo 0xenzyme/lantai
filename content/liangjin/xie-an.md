@@ -37,6 +37,24 @@ sources:
   - work: 资治通鉴
     part: 卷一百六·晋纪二十八
     kind: classic
+  - work: 隋书
+    part: 卷35·经籍四
+    kind: classic
+  - work: 新唐书
+    part: 卷60·艺文四
+    kind: classic
+works:
+  - id: xie-an-ji
+    title: 谢安集
+    kind: book
+    note: 《隋书·经籍志》著录晋太傅《谢安集》十卷（《新唐书·艺文志》作五卷）。
+    sources:
+      - work: 隋书
+        part: 卷35·经籍四
+        kind: classic
+      - work: 新唐书
+        part: 卷60·艺文四
+        kind: classic
 experiences:
   - id: wangxizhi-lanting
     label: 王羲之兰亭修禊

@@ -129,6 +129,71 @@
       "topicIds": [
         "qin"
       ]
+    },
+    {
+      "source": "chen-sheng",
+      "target": "tian-zang",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": -209,
+      "notes": [
+        "田臧矫令诛杀吴广献首于陈，陈胜赐以楚令尹印以为上将（《史记》卷48·陈涉世家）"
+      ],
+      "topicIds": [
+        "qin"
+      ]
+    },
+    {
+      "source": "chen-sheng",
+      "target": "zhou-shi-qin",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": -209,
+      "notes": [
+        "陈胜遣魏人周市北徇魏地，五反乃允市迎立故魏公子咎为王（《史记》卷48·陈涉世家）"
+      ],
+      "topicIds": [
+        "qin"
+      ]
+    },
+    {
+      "source": "chen-sheng",
+      "target": "wei-jiu",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": -209,
+      "notes": [
+        "魏咎初往从陈胜，经周市五反请命乃获陈王遣立为魏王（《史记》卷90·魏豹彭越列传）"
+      ],
+      "topicIds": [
+        "qin"
+      ]
+    },
+    {
+      "source": "chen-sheng",
+      "target": "shao-ping-qin",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": -209,
+      "notes": [
+        "广陵人召平初为陈王徇广陵未下（《史记》卷7·项羽本纪）"
+      ],
+      "topicIds": [
+        "qin"
+      ]
+    },
+    {
+      "source": "chen-sheng",
+      "target": "lv-chen",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": -209,
+      "notes": [
+        "吕臣为陈胜故涓人，胜遇害后起苍头军杀庄贾复以陈为楚（《史记》卷48·陈涉世家）"
+      ],
+      "topicIds": [
+        "qin"
+      ]
     }
   ],
   "events": [
@@ -239,6 +304,10 @@
           {
             "text": "武臣",
             "personId": "wu-chen"
+          },
+          {
+            "text": "周市",
+            "personId": "zhou-shi-qin"
           },
           {
             "text": "邯郸",
@@ -372,12 +441,20 @@
       "personId": "wu-chen"
     },
     {
+      "text": "周市",
+      "personId": "zhou-shi-qin"
+    },
+    {
       "text": "周文",
       "personId": "zhou-wen"
     },
     {
       "text": "章邯",
       "personId": "zhang-han"
+    },
+    {
+      "text": "田臧",
+      "personId": "tian-zang"
     }
   ],
   "proseLinks": {

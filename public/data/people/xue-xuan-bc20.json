@@ -140,7 +140,16 @@
           "kind": "classic"
         }
       ],
-      "personalActivity": true
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "部刺史",
+            "kind": "concept",
+            "id": "cishi-zhoumu"
+          }
+        ]
+      }
     },
     {
       "id": "zuofengyi",
@@ -220,5 +229,14 @@
       "text": "安昌侯",
       "personId": "zhang-yu-bc5"
     }
-  ]
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "部刺史",
+        "kind": "concept",
+        "id": "cishi-zhoumu"
+      }
+    ]
+  }
 }

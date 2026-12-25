@@ -157,6 +157,32 @@
       "topicIds": [
         "sui"
       ]
+    },
+    {
+      "source": "he-ruo-bi",
+      "target": "yuwen-bi",
+      "type": "peer",
+      "directed": false,
+      "since": 607,
+      "notes": [
+        "大业三年七月丙子，礼部尚书宇文弼与高熲、贺若弼同日坐诛（《隋书》卷3·炀帝纪上）"
+      ],
+      "topicIds": [
+        "sui"
+      ]
+    },
+    {
+      "source": "he-ruo-bi",
+      "target": "zhou-luohou",
+      "type": "peer",
+      "directed": false,
+      "since": 589,
+      "notes": [
+        "陈亡入隋后贺若弼矜功试言，罗睺对以若得与公周旋胜负未可知（《隋书》卷65·周罗睺传）"
+      ],
+      "topicIds": [
+        "sui"
+      ]
     }
   ],
   "events": [
@@ -278,6 +304,10 @@
           {
             "text": "高颎",
             "personId": "gao-jiong"
+          },
+          {
+            "text": "宇文弼",
+            "personId": "yuwen-bi"
           }
         ]
       }
@@ -324,6 +354,10 @@
     {
       "text": "杨素",
       "personId": "yang-su"
+    },
+    {
+      "text": "宇文弼",
+      "personId": "yuwen-bi"
     }
   ],
   "proseLinks": {

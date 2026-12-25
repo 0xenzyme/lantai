@@ -33,6 +33,9 @@ sources:
   - work: 李鱓画款
     part: 《荷花图》轴，故宫博物院藏，乾隆八年款；《牡丹》轴，国立故宫博物院藏，赠画000449
     kind: classic
+  - work: 郑板桥集
+    part: 题合作花卉图轴
+    kind: classic
 works:
   - id: li-shan-bajiao-zhushi
     title: 芭蕉竹石图
@@ -62,6 +65,16 @@ works:
     sources:
       - work: 李鱓画款
         part: 牡丹·乾隆二十一年
+        kind: classic
+  - id: li-shan-hezuo-huahui-tuzhou
+    title: 合作花卉图轴
+    kind: painting
+    year: 1747
+    yearAccuracy: exact
+    note: 乾隆十二年（丁卯）秋，汪士慎画梅，李鱓补佛手、石菖蒲，李方膺添月季，郑燮题诗。
+    sources:
+      - work: 郑板桥集
+        part: 题合作花卉图轴
         kind: classic
 experiences:
   - id: li-shan-xinghua-ren

@@ -28,6 +28,18 @@ sources:
   - work: 清史稿
     part: 世祖本纪
     kind: classic
+  - work: 清史稿
+    part: 卷10·高宗本纪一
+    kind: classic
+works:
+  - id: fu-lin-zhengda-guangming
+    title: 正大光明匾额
+    kind: calligraphy
+    note: 《清史稿·高宗本纪一》记乾清宫「正大光明」匾额为清世祖福临御书，雍正以来秘密建储谕旨即缄藏其上。
+    sources:
+      - work: 清史稿
+        part: 卷10·高宗本纪一
+        kind: classic
 experiences:
   - id: fu-lin-jiwei-chongde-banian
     label: 六岁嗣位济尔哈朗多尔衮辅政

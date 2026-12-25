@@ -73,6 +73,19 @@
       "topicIds": [
         "song"
       ]
+    },
+    {
+      "source": "han-derang",
+      "target": "yelv-shiliang",
+      "type": "peer",
+      "directed": false,
+      "since": 1011,
+      "notes": [
+        "北院枢密使韩德让病重时，圣宗问谁可代卿，德让独举耶律世良（《辽史·卷九十四·耶律世良传》）"
+      ],
+      "topicIds": [
+        "song"
+      ]
     }
   ],
   "events": [],
@@ -164,7 +177,16 @@
           "kind": "classic"
         }
       ],
-      "personalActivity": true
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "枢密使",
+            "kind": "concept",
+            "id": "shumishi-fanzhen"
+          }
+        ]
+      }
     },
     {
       "id": "ciming-longyun",
@@ -223,5 +245,14 @@
       "text": "室昉",
       "personId": "shi-fang"
     }
-  ]
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "枢密使",
+        "kind": "concept",
+        "id": "shumishi-fanzhen"
+      }
+    ]
+  }
 }

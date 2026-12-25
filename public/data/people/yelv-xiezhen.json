@@ -85,6 +85,19 @@
       "topicIds": [
         "song"
       ]
+    },
+    {
+      "source": "yelv-sha",
+      "target": "yelv-xiezhen",
+      "type": "peer",
+      "directed": false,
+      "since": 979,
+      "notes": [
+        "乾亨元年宋攻河东，沙至白马岭遇敌不利，耶律斜轸援至退宋师；高梁河复并力破宋（《辽史·卷八十三·耶律斜轸传、卷八十四·耶律沙传》）"
+      ],
+      "topicIds": [
+        "song"
+      ]
     }
   ],
   "events": [
@@ -133,7 +146,15 @@
           "kind": "classic"
         }
       ],
-      "personalActivity": true
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "耶律沙",
+            "personId": "yelv-sha"
+          }
+        ]
+      }
     },
     {
       "id": "shoufu-weizhou",
@@ -172,7 +193,16 @@
           "part": "卷14·圣宗本纪五",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "枢密使",
+            "kind": "concept",
+            "id": "shumishi-fanzhen"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -209,6 +239,10 @@
   ],
   "bioLinks": [
     {
+      "text": "耶律沙",
+      "personId": "yelv-sha"
+    },
+    {
       "text": "耶律休哥",
       "personId": "yelv-xiuge"
     },
@@ -220,5 +254,14 @@
       "text": "曹彬",
       "personId": "cao-bin"
     }
-  ]
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "枢密使",
+        "kind": "concept",
+        "id": "shumishi-fanzhen"
+      }
+    ]
+  }
 }

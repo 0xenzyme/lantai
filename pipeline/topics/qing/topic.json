@@ -1259,6 +1259,38 @@
     {
       "id": "kang-guangren",
       "lane": "chancellor"
+    },
+    {
+      "id": "wang-shimin",
+      "lane": "literati"
+    },
+    {
+      "id": "wang-jian-taicang",
+      "lane": "literati"
+    },
+    {
+      "id": "wang-yuanqi",
+      "lane": "literati"
+    },
+    {
+      "id": "fang-guancheng",
+      "lane": "chancellor"
+    },
+    {
+      "id": "zhang-ying-qing",
+      "lane": "chancellor"
+    },
+    {
+      "id": "zhang-tinglu",
+      "lane": "chancellor"
+    },
+    {
+      "id": "zhang-ruoai",
+      "lane": "literati"
+    },
+    {
+      "id": "zhang-ruocheng",
+      "lane": "literati"
     }
   ],
   "relationTypes": [
@@ -4661,6 +4693,132 @@
       "target": "chen-shouqi",
       "type": "contact",
       "note": "臧庸整理《孟子年谱》辨正齐宣、湣王之讹，闽县陈寿祺叹为绝识。（《清史稿·卷四百八十一·臧庸传》）"
+    },
+    {
+      "source": "wang-shimin",
+      "target": "wang-jian-taicang",
+      "type": "kin",
+      "note": "同族子侄行而年相若，共居太仓砥砺画学，并列清初「四王」。（《清史稿》卷504）"
+    },
+    {
+      "source": "wang-shimin",
+      "target": "wang-yuanqi",
+      "type": "kin",
+      "note": "祖孙。王原祁画法为祖父王时敏亲授，于黄公望浅绛法独有心得。（《清史稿》卷504）"
+    },
+    {
+      "source": "wang-shimin",
+      "target": "wang-hui-1717",
+      "type": "mentor",
+      "note": "王时敏馆王翚于西田，尽出名迹并携游江南北指授垂二十年。（《清史稿》卷504）"
+    },
+    {
+      "source": "wang-jian-taicang",
+      "target": "wang-hui-1717",
+      "type": "mentor",
+      "note": "王鉴游虞山惊异王翚画艺，载归太仓引谒王时敏成其画业。（《清史稿》卷504）"
+    },
+    {
+      "source": "kang-xi",
+      "target": "wang-yuanqi",
+      "type": "ruler-subject",
+      "note": "圣祖召王原祁入直南书房，命鉴定内府名迹并充书画谱、万寿盛典总裁，擢户部左侍郎。（《清史稿》卷504）"
+    },
+    {
+      "source": "wang-yuanqi",
+      "target": "wang-hui-1717",
+      "type": "peer",
+      "note": "同为清初画坛名家，原祁尝评王翚画「太熟」而自居不生不熟。（《清史稿》卷504）"
+    },
+    {
+      "source": "fang-bao",
+      "target": "fang-guancheng",
+      "type": "kin",
+      "note": "同出安徽桐城方氏宗族；康熙五十年方苞因序戴名世《南山集》下狱，观承祖登峄、父式济亦以同族坐《南山集》狱戍黑龙江；观承又编《二方诗钞》。（《清史稿》卷290、卷324、卷484、卷148）"
+    },
+    {
+      "source": "yong-zheng",
+      "target": "fang-guancheng",
+      "type": "ruler-subject",
+      "note": "雍正十年方观承以平郡王福彭记室召入对，世宗赐中书衔。（《清史稿》卷324）"
+    },
+    {
+      "source": "qian-long",
+      "target": "fang-guancheng",
+      "type": "ruler-subject",
+      "note": "乾隆十四年擢直隶总督兼理河道，二十年加太子太保，督直二十年，卒后入御制《怀旧诗》五督臣。（《清史稿》卷324）"
+    },
+    {
+      "source": "zhang-ying-qing",
+      "target": "zhang-tingyu",
+      "type": "kin",
+      "note": "父子。张廷玉为张英次子，父子相继为大学士，四世皆为讲官。（《清史稿》卷267、卷288）"
+    },
+    {
+      "source": "zhang-ying-qing",
+      "target": "zhang-tinglu",
+      "type": "kin",
+      "note": "父子。张廷璐为张英子，康熙五十七年一甲二名进士，官至礼部侍郎。（《清史稿》卷267）"
+    },
+    {
+      "source": "zhang-tingyu",
+      "target": "zhang-tinglu",
+      "type": "kin",
+      "note": "兄弟。张廷璐为张廷玉弟，雍正十一年谕祭父英祠时同会本籍行礼。（《清史稿》卷267、卷288）"
+    },
+    {
+      "source": "kang-xi",
+      "target": "zhang-ying-qing",
+      "type": "ruler-subject",
+      "note": "康熙十六年首命张英入直南书房并赐第西安门内，三十八年拜文华殿大学士。（《清史稿》卷267）"
+    },
+    {
+      "source": "zhang-ying-qing",
+      "target": "wang-shizhen-qing",
+      "type": "mentor",
+      "note": "康熙十七年张英与李霨、冯溥、陈廷敬交口荐王士禛，召对懋勤殿授翰林院侍讲。（《清史稿》卷109）"
+    },
+    {
+      "source": "yong-zheng",
+      "target": "zhang-tinglu",
+      "type": "ruler-subject",
+      "note": "雍正间起张廷璐侍讲迁詹事，两督江苏学政并擢礼部侍郎。（《清史稿》卷267、卷182）"
+    },
+    {
+      "source": "zhang-tingyu",
+      "target": "zhang-ruoai",
+      "type": "kin",
+      "note": "父子。若霭为廷玉长子，廷玉辞一甲三名改二甲一名，又屡请以若霭袭伯爵。（《清史稿》卷288）"
+    },
+    {
+      "source": "zhang-tingyu",
+      "target": "zhang-ruocheng",
+      "type": "kin",
+      "note": "父子。乾隆十一年高宗以廷玉年老，命次子若澄直南书房俾资扶掖。（《清史稿》卷288、卷11）"
+    },
+    {
+      "source": "zhang-ruoai",
+      "target": "zhang-ruocheng",
+      "type": "kin",
+      "note": "兄弟。同为张廷玉子，先后直南书房迁内阁学士并工画。（《清史稿》卷288）"
+    },
+    {
+      "source": "yong-zheng",
+      "target": "zhang-ruoai",
+      "type": "ruler-subject",
+      "note": "雍正十一年廷试亲定张若霭一甲三名，从父廷玉辞改二甲一名，直南书房充军机章京。（《清史稿》卷288）"
+    },
+    {
+      "source": "qian-long",
+      "target": "zhang-ruoai",
+      "type": "ruler-subject",
+      "note": "乾隆间迁内阁学士，命鉴御府书画，十一年扈西巡卒赐治丧银。（《清史稿》卷288、卷11）"
+    },
+    {
+      "source": "qian-long",
+      "target": "zhang-ruocheng",
+      "type": "ruler-subject",
+      "note": "乾隆十一年命庶吉士张若澄直南书房扶掖父廷玉，累迁内阁学士。（《清史稿》卷288、卷11）"
     }
   ],
   "events": [

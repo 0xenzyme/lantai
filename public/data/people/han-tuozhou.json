@@ -223,7 +223,9 @@
       ]
     }
   ],
-  "collections": [],
+  "collections": [
+    "xiangzhou-hanshi"
+  ],
   "aliases": [
     "韩平原",
     "平原郡王"
@@ -353,6 +355,12 @@
       "kind": "classic"
     }
   ],
+  "familyLinks": [
+    {
+      "collectionId": "xiangzhou-hanshi",
+      "kind": "member"
+    }
+  ],
   "bioLinks": [
     {
       "text": "赵惇",
@@ -393,6 +401,11 @@
         "text": "程朱理学",
         "kind": "concept",
         "id": "lixue-xinxue"
+      },
+      {
+        "text": "殿前司",
+        "kind": "concept",
+        "id": "shumishi-fanzhen"
       }
     ]
   }

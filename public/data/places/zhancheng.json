@@ -14,7 +14,7 @@
   ],
   "summary": "占城古又称林邑、环王，为中南半岛东南沿海古国，郑和下西洋常以此为首站。",
   "eventCount": 0,
-  "personCount": 3,
+  "personCount": 4,
   "dynasties": [
     "ming"
   ],
@@ -43,6 +43,54 @@
   ],
   "eventRecords": [],
   "people": [
+    {
+      "person": {
+        "id": "liu-fang-sui",
+        "name": "刘方",
+        "display": "刘方",
+        "birthAccuracy": "unknown",
+        "death": 605,
+        "deathAccuracy": "exact",
+        "title": "定交州李佛子，南征破林邑国都名将",
+        "bio": "刘方（？—605），京兆长安人。性刚决有胆气，起家北周，入隋从破尉迟迥、击突厥于白道。仁寿二年交州李佛子据越王城反，经杨素荐任交州道行军总管，法令严明而爱抚病卒，一举迫降佛子。大业元年再受命任驩州道行军总管南伐林邑，凿坑覆草并以弩射退敌军巨象阵，直捣林邑国都、刻石纪功，旋师途中遇瘴疾卒，追赠上柱国、卢国公。",
+        "bioLinks": [
+          {
+            "text": "杨素",
+            "personId": "yang-su"
+          }
+        ],
+        "tags": [
+          "交州定乱",
+          "征林邑",
+          "卢国公"
+        ],
+        "categories": [
+          "general"
+        ],
+        "polity": [
+          "sui"
+        ],
+        "gender": "male",
+        "birthPlaceId": "changan",
+        "activePlaces": [
+          "changan",
+          "guangzhou"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "northern-southern",
+        "sui"
+      ],
+      "aliases": [
+        "卢国公"
+      ],
+      "roles": [
+        "experience"
+      ],
+      "sampleNote": "大业元年击破林邑象阵直入其都，还卒于道",
+      "sampleYear": 605
+    },
     {
       "person": {
         "id": "suo-du",
@@ -406,6 +454,11 @@
     {
       "eraId": "northern-southern",
       "eraName": "南北朝",
+      "eventCount": 0
+    },
+    {
+      "eraId": "sui",
+      "eraName": "隋",
       "eventCount": 0
     },
     {

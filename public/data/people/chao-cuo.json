@@ -174,14 +174,29 @@
       "id": "lun-guishu",
       "title": "论贵粟疏",
       "kind": "prose",
-      "note": "主张重农贵粟、入粟拜爵，以粟为赏罚，文帝从其言，令民入粟于边。",
+      "year": -168,
+      "yearAccuracy": "exact",
+      "note": "汉文帝十二年（前168）晁错上书言重农贵粟、募民入粟受爵除罪，文帝从其言，下诏赐民十二年租税之半。",
       "sources": [
         {
           "work": "汉书",
           "part": "卷024上·食货志上",
           "kind": "classic"
+        },
+        {
+          "work": "资治通鉴",
+          "part": "卷015·汉纪七·文帝前十二年",
+          "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "汉文帝",
+            "personId": "liu-heng"
+          }
+        ]
+      }
     },
     {
       "id": "yan-bingshi-shu",
@@ -312,6 +327,16 @@
     {
       "work": "汉书",
       "part": "卷049·爰盎晁错传",
+      "kind": "classic"
+    },
+    {
+      "work": "汉书",
+      "part": "卷024上·食货志上",
+      "kind": "classic"
+    },
+    {
+      "work": "资治通鉴",
+      "part": "卷015·汉纪七·文帝前十二年",
       "kind": "classic"
     }
   ],

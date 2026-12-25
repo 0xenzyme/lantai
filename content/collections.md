@@ -54,6 +54,7 @@
 | [linchao-taihou](collections/linchao-taihou.md) | 临朝太后 | politics | 11 |
 | [lingyange-ershisi-gongchen](collections/lingyange-ershisi-gongchen.md) | 凌烟阁二十四功臣 | era | 24 |
 | [longxi-lishi](collections/longxi-lishi.md) | 陇西李氏 | era | 10 |
+| [luoyang-lvshi](collections/luoyang-lvshi.md) | 洛阳吕氏 | era | 4 |
 | [mingdai-kangwo-mingjiang](collections/mingdai-kangwo-mingjiang.md) | 明代抗倭名将 | military | 7 |
 | [mingdai-neige-shoufu](collections/mingdai-neige-shoufu.md) | 明代内阁首辅 | politics | 19 |
 | [modai-huangdi](collections/modai-huangdi.md) | 末代皇帝 | politics | 15 |
@@ -62,6 +63,7 @@
 | [nantang-junzhu](collections/nantang-junzhu.md) | 南唐三主 | politics | 3 |
 | [peiguo-caoshi](collections/peiguo-caoshi.md) | 沛国曹氏 | era | 9 |
 | [pengcheng-liushi](collections/pengcheng-liushi.md) | 彭城刘氏 | era | 14 |
+| [pucheng-zhangshi](collections/pucheng-zhangshi.md) | 浦城章氏 | era | 3 |
 | [qiaoguo-huanshi](collections/qiaoguo-huanshi.md) | 谯国桓氏 | era | 5 |
 | [qilinge-shiyi-gongchen](collections/qilinge-shiyi-gongchen.md) | 麒麟阁十一功臣 | era | 11 |
 | [qingdai-mingjiang](collections/qingdai-mingjiang.md) | 清代平边与晚清名将 | military | 9 |
@@ -82,6 +84,7 @@
 | [songci-mingjia](collections/songci-mingjia.md) | 宋词名家 | literature | 16 |
 | [songming-lixue](collections/songming-lixue.md) | 宋明理学 | thought | 22 |
 | [suichu-kaiguo-gongchen](collections/suichu-kaiguo-gongchen.md) | 隋初开国功臣 | politics | 9 |
+| [taicang-wangshi](collections/taicang-wangshi.md) | 太仓王氏 | era | 7 |
 | [taishan-yangshi](collections/taishan-yangshi.md) | 泰山羊氏 | era | 4 |
 | [taishanghuang](collections/taishanghuang.md) | 太上皇 | politics | 10 |
 | [taiyuan-wangshi](collections/taiyuan-wangshi.md) | 太原王氏 | era | 11 |
@@ -89,6 +92,8 @@
 | [tang-song-ba-da-jia](collections/tang-song-ba-da-jia.md) | 唐宋八大家 | literature | 8 |
 | [tangchu-mingjiang](collections/tangchu-mingjiang.md) | 唐初名将 | military | 13 |
 | [tangdai-shufajia](collections/tangdai-shufajia.md) | 唐代书法大家 | literature | 8 |
+| [tongcheng-fangshi](collections/tongcheng-fangshi.md) | 桐城方氏 | era | 4 |
+| [tongcheng-zhangshi](collections/tongcheng-zhangshi.md) | 桐城张氏 | era | 5 |
 | [wanqing-yangwu](collections/wanqing-yangwu.md) | 晚清洋务重臣 | politics | 11 |
 | [wenjing-zhizhi](collections/wenjing-zhizhi.md) | 文景之治 | politics | 12 |
 | [wudai-kaiguo-huangdi](collections/wudai-kaiguo-huangdi.md) | 五代开国皇帝 | politics | 5 |
@@ -98,6 +103,7 @@
 | [wuxing-shenshi](collections/wuxing-shenshi.md) | 吴兴沈氏 | era | 6 |
 | [wuxu-bianfa](collections/wuxu-bianfa.md) | 戊戌变法 | politics | 15 |
 | [xi-han-ming-jiang](collections/xi-han-ming-jiang.md) | 西汉名将 | military | 10 |
+| [xiangzhou-hanshi](collections/xiangzhou-hanshi.md) | 相州韩氏 | era | 3 |
 | [xingyang-zhengshi](collections/xingyang-zhengshi.md) | 荥阳郑氏 | era | 7 |
 | [xixia-junzhu-songxia](collections/xixia-junzhu-songxia.md) | 西夏君主与宋夏和战 | politics | 13 |
 | [xixing-qiufa](collections/xixing-qiufa.md) | 西行求法高僧 | thought | 3 |

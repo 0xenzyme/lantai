@@ -180,6 +180,45 @@
     },
     {
       "source": "ying-huhai",
+      "target": "zhao-cheng-qin",
+      "type": "rival",
+      "directed": false,
+      "since": -207,
+      "notes": [
+        "二世三年八月赵成与阎乐入望夷宫射御幄迫二世自杀（《史记》卷6·秦始皇本纪）"
+      ],
+      "topicIds": [
+        "qin"
+      ]
+    },
+    {
+      "source": "yan-le",
+      "target": "ying-huhai",
+      "type": "rival",
+      "directed": false,
+      "since": -207,
+      "notes": [
+        "阎乐先劾上林杀人案诱二世离宫，继率吏卒入望夷宫面数其罪逼令自杀（《史记》卷6·秦始皇本纪）"
+      ],
+      "topicIds": [
+        "qin"
+      ]
+    },
+    {
+      "source": "ying-huhai",
+      "target": "yang-xiong-qin",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": -207,
+      "notes": [
+        "杨熊在白马、曲遇败走荥阳，二世遣使者于军中斩之以徇（《史记》卷8·高祖本纪）"
+      ],
+      "topicIds": [
+        "qin"
+      ]
+    },
+    {
+      "source": "ying-huhai",
       "target": "ying-zichu",
       "type": "kin",
       "directed": false,
@@ -390,6 +429,14 @@
             "personId": "zhao-gao"
           },
           {
+            "text": "阎乐",
+            "personId": "yan-le"
+          },
+          {
+            "text": "赵成",
+            "personId": "zhao-cheng-qin"
+          },
+          {
             "text": "咸阳",
             "kind": "place",
             "id": "xianyang"
@@ -442,6 +489,14 @@
     {
       "text": "冯劫",
       "personId": "feng-jie"
+    },
+    {
+      "text": "阎乐",
+      "personId": "yan-le"
+    },
+    {
+      "text": "赵成",
+      "personId": "zhao-cheng-qin"
     }
   ],
   "proseLinks": {

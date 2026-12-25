@@ -102,6 +102,32 @@
       "topicIds": [
         "song"
       ]
+    },
+    {
+      "source": "wanyan-shouxu",
+      "target": "xu-ding",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 1225,
+      "notes": [
+        "哀宗正大二年复起为平章政事、封英国公，行尚书省于卫州节制河北诸镇（《金史·卷十七·哀宗本纪上、卷一百八·胥鼎传》）"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "wanyan-shouxu",
+      "target": "wang-ruoxu",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 1224,
+      "notes": [
+        "哀宗正大年间修成《宣宗实录》，授平凉府判官、左司谏，入为翰林直学士（《金史·卷一百二十六·王若虚传》）"
+      ],
+      "topicIds": [
+        "song"
+      ]
     }
   ],
   "events": [],
@@ -126,6 +152,11 @@
   ],
   "proseLinks": {
     "bio": [
+      {
+        "text": "枢密使",
+        "kind": "concept",
+        "id": "shumishi-fanzhen"
+      },
       {
         "text": "三峰山",
         "kind": "place",

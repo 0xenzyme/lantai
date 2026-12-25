@@ -68,6 +68,15 @@ sources:
   - work: 资治通鉴
     part: 卷七十一
     kind: classic
+works:
+  - id: fu-rouxingshu
+    title: 复肉刑疏
+    kind: prose
+    note: 太和中钟繇上疏请以斩右趾代死刑，复用古代肉刑以全生口；司徒王朗等平议，明帝以吴蜀未平且寝。
+    sources:
+      - work: 三国志
+        part: 魏书·钟繇华歆王朗传
+        kind: classic
 experiences:
   - id: leave-changan
     label: 助天子出长安

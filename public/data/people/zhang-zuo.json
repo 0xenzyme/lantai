@@ -72,6 +72,19 @@
       "topicIds": [
         "liangjin"
       ]
+    },
+    {
+      "source": "xie-ai",
+      "target": "zhang-zuo",
+      "type": "rival",
+      "directed": false,
+      "since": 353,
+      "notes": [
+        "艾上疏言张祚将乱，重华遗令征艾辅政被祚隐匿，祚篡位后杀艾。（《资治通鉴》卷九十九·永和九年）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
     }
   ],
   "events": [],
@@ -90,7 +103,15 @@
           "part": "卷099·晋纪二十一·永和九年",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "谢艾",
+            "personId": "xie-ai"
+          }
+        ]
+      }
     },
     {
       "id": "tianwang-354",
@@ -181,6 +202,10 @@
     {
       "text": "张重华",
       "personId": "zhang-zhonghua"
+    },
+    {
+      "text": "谢艾",
+      "personId": "xie-ai"
     },
     {
       "text": "桓温",

@@ -122,6 +122,31 @@
       "topicIds": [
         "liangjin"
       ]
+    },
+    {
+      "source": "sima-ying",
+      "target": "wang-jun-youzhou",
+      "type": "rival",
+      "directed": false,
+      "since": 304,
+      "notes": [
+        "永兴元年司马颖密谋杀王浚不成，浚合鲜卑、乌桓南讨，克邺城迫颖奔洛。（《晋书》卷三十九·王浚传）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "sima-ying",
+      "target": "yue-guang",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "成都王司马颖为乐广之婿，颖与长沙王乂构难，广遂被谗以忧卒。（《晋书》卷四十三·乐广传）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
     }
   ],
   "events": [
@@ -170,6 +195,10 @@
     {
       "text": "长沙王乂",
       "personId": "sima-yi-changsha"
+    },
+    {
+      "text": "王浚",
+      "personId": "wang-jun-youzhou"
     },
     {
       "text": "东海王",

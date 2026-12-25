@@ -23,6 +23,12 @@ sources:
   - work: 元史
     part: 卷181·列传第六十八 揭傒斯
     kind: classic
+  - work: 元史
+    part: 卷035·文宗本纪四
+    kind: classic
+  - work: 桂隐文集
+    part: 卷4·书揭先生所书千字文
+    kind: classic
 works:
   - id: tai-ping-zheng-yao-ce
     title: 太平政要策
@@ -35,10 +41,23 @@ works:
   - id: jing-shi-da-dian-xian-dian
     title: 经世大典·宪典
     kind: book
-    note: 揭傒斯参与修典，负责撰写其中的《宪典》。
+    year: 1331
+    yearAccuracy: exact
+    note: 揭傒斯参与修典，负责撰写其中的《宪典》；《元史·文宗本纪》载至顺二年五月乙未《皇朝经世大典》成。
     sources:
       - work: 元史
         part: 卷一百八十一·揭傒斯传
+        kind: classic
+      - work: 元史
+        part: 卷035·文宗本纪四
+        kind: classic
+  - id: shoushu-qianziwen
+    title: 手书千字文
+    kind: calligraphy
+    note: 元刘诜《桂隐文集》记元统甲戌乙亥间见揭傒斯手书《千字文》，正直端楷，如刀画玉。
+    sources:
+      - work: 桂隐文集
+        part: 卷4·书揭先生所书千字文
         kind: classic
 experiences:
   - id: jie-xisi-yanshi

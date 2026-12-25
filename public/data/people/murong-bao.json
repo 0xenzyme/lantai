@@ -73,6 +73,31 @@
       "topicIds": [
         "liangjin"
       ]
+    },
+    {
+      "source": "murong-bao",
+      "target": "murong-nong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "慕容农为慕容宝之弟，宝即位后拜农司空，隆安二年从宝伐魏遇乱被害。（《资治通鉴》卷一百一十）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "murong-bao",
+      "target": "murong-lin",
+      "type": "rival",
+      "directed": false,
+      "since": 397,
+      "notes": [
+        "柏肆之败后慕容麟劫北地王精谋弑慕容宝，不克出奔僭号。（《晋书》卷一百二十四·慕容宝载记）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
     }
   ],
   "events": [],
@@ -97,6 +122,14 @@
     {
       "text": "慕容盛",
       "personId": "murong-sheng"
+    },
+    {
+      "text": "慕容麟",
+      "personId": "murong-lin"
+    },
+    {
+      "text": "慕容农",
+      "personId": "murong-nong"
     }
   ],
   "proseLinks": {

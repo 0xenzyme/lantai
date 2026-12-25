@@ -33,6 +33,9 @@ sources:
   - work: 清史稿
     part: 高宗本纪
     kind: classic
+  - work: 清史稿
+    part: 卷504·艺术三·张鹏翀
+    kind: classic
 works:
   - id: qian-long-pipa-zhezhi
     title: 枇杷折枝
@@ -46,6 +49,14 @@ works:
     title: 松竹双清图
     kind: painting
     note: 高宗御笔，赐给曾在御舟奉命作画的张鹏翀。
+    sources:
+      - work: 清史稿
+        part: 卷504·艺术三·张鹏翀
+        kind: classic
+  - id: qian-long-shuangqingge-shue
+    title: 双清阁书额
+    kind: calligraphy
+    note: 高宗爱张鹏翀之才，既赐御笔《枇杷折枝》《松竹双清图》，又赐《双清阁》御书匾额。
     sources:
       - work: 清史稿
         part: 卷504·艺术三·张鹏翀

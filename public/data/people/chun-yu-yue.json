@@ -58,6 +58,19 @@
       "topicIds": [
         "qin"
       ]
+    },
+    {
+      "source": "chun-yu-yue",
+      "target": "zhou-qingchen",
+      "type": "rival",
+      "directed": false,
+      "since": -213,
+      "notes": [
+        "淳于越面斥周青臣颂郡县为面谀，廷争分封与郡县之制（《史记》卷6·秦始皇本纪）"
+      ],
+      "topicIds": [
+        "qin"
+      ]
     }
   ],
   "events": [],
@@ -81,6 +94,10 @@
       "proseLinks": {
         "note": [
           {
+            "text": "周青臣",
+            "personId": "zhou-qingchen"
+          },
+          {
             "text": "李斯",
             "personId": "li-si"
           }
@@ -96,6 +113,10 @@
     }
   ],
   "bioLinks": [
+    {
+      "text": "周青臣",
+      "personId": "zhou-qingchen"
+    },
     {
       "text": "李斯",
       "personId": "li-si"

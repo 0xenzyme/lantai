@@ -89,10 +89,24 @@
       "topicIds": [
         "qing"
       ]
+    },
+    {
+      "source": "fang-bao",
+      "target": "fang-guancheng",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "同出安徽桐城方氏宗族；康熙五十年方苞因序戴名世《南山集》下狱，观承祖登峄、父式济亦以同族坐《南山集》狱戍黑龙江；观承又编《二方诗钞》。（《清史稿》卷290、卷324、卷484、卷148）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
     }
   ],
   "events": [],
-  "collections": [],
+  "collections": [
+    "tongcheng-fangshi"
+  ],
   "aliases": [
     "灵皋",
     "望溪"
@@ -215,6 +229,12 @@
       "work": "清史稿",
       "part": "卷290·列传·方苞",
       "kind": "classic"
+    }
+  ],
+  "familyLinks": [
+    {
+      "collectionId": "tongcheng-fangshi",
+      "kind": "member"
     }
   ],
   "bioLinks": [

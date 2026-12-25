@@ -28,6 +28,10 @@
     {
       "text": "世宗",
       "personId": "yong-zheng"
+    },
+    {
+      "text": "张英",
+      "personId": "zhang-ying-qing"
     }
   ],
   "categories": [
@@ -71,10 +75,24 @@
       "topicIds": [
         "qing"
       ]
+    },
+    {
+      "source": "zhang-ying-qing",
+      "target": "wang-shizhen-qing",
+      "type": "mentor",
+      "directed": true,
+      "notes": [
+        "康熙十七年张英与李霨、冯溥、陈廷敬交口荐王士禛，召对懋勤殿授翰林院侍讲。（《清史稿》卷109）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
     }
   ],
   "events": [],
-  "collections": [],
+  "collections": [
+    "tongcheng-zhangshi"
+  ],
   "aliases": [
     "王士禎",
     "王士祯",
@@ -153,7 +171,15 @@
           "part": "卷266·列传·王士禛",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "张英",
+            "personId": "zhang-ying-qing"
+          }
+        ]
+      }
     },
     {
       "id": "wang-shizhen-zuodu-yushi",
@@ -195,6 +221,13 @@
       "work": "清史稿",
       "part": "卷484·文苑传·王士禄",
       "kind": "classic"
+    }
+  ],
+  "familyLinks": [
+    {
+      "collectionId": "tongcheng-zhangshi",
+      "kind": "related",
+      "role": "荐举：康熙十七年张英等交口荐王士禛入直翰林"
     }
   ],
   "proseLinks": {

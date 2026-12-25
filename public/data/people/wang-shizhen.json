@@ -78,10 +78,46 @@
       "topicIds": [
         "ming"
       ]
+    },
+    {
+      "source": "wang-shizhen",
+      "target": "wang-yu-ming",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "父子。王世贞为王忬长子，父死西市后与弟世懋伏阙讼冤复官。（《明史》卷204、卷287）"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "wang-shimao",
+      "target": "wang-shizhen",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "兄弟。世懋名亚其兄，世贞推引之，时称「少美」。（《明史》卷287）"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "wang-jian-taicang",
+      "target": "wang-shizhen",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "清初画家王鉴是明尚书王世贞之曾孙。（清史稿卷五百〇四·艺术三·王时敏传附王鉴）"
+      ],
+      "topicIds": []
     }
   ],
   "events": [],
-  "collections": [],
+  "collections": [
+    "taicang-wangshi"
+  ],
   "works": [
     {
       "id": "yanzhou-sibu-gao",
@@ -116,7 +152,17 @@
       "kind": "classic"
     }
   ],
+  "familyLinks": [
+    {
+      "collectionId": "taicang-wangshi",
+      "kind": "member"
+    }
+  ],
   "bioLinks": [
+    {
+      "text": "王忬",
+      "personId": "wang-yu-ming"
+    },
     {
       "text": "李攀龙",
       "personId": "li-panlong"

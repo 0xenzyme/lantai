@@ -182,11 +182,24 @@
       "topicIds": [
         "ming"
       ]
+    },
+    {
+      "source": "wang-yu-ming",
+      "target": "yan-song",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "严嵩父子因恨王世贞，借滦河失事重罪王忬论斩，三十九年冬死西市。（《明史》卷204）"
+      ],
+      "topicIds": [
+        "ming"
+      ]
     }
   ],
   "events": [],
   "collections": [
-    "mingdai-neige-shoufu"
+    "mingdai-neige-shoufu",
+    "taicang-wangshi"
   ],
   "works": [
     {
@@ -340,6 +353,13 @@
       "kind": "classic"
     }
   ],
+  "familyLinks": [
+    {
+      "collectionId": "taicang-wangshi",
+      "kind": "related",
+      "role": "政敌：因恨王世贞经纪杨继盛丧，借滦河失事构杀王忬"
+    }
+  ],
   "bioLinks": [
     {
       "text": "夏言",
@@ -348,6 +368,10 @@
     {
       "text": "张经",
       "personId": "zhang-jing"
+    },
+    {
+      "text": "王忬",
+      "personId": "wang-yu-ming"
     },
     {
       "text": "徐阶",

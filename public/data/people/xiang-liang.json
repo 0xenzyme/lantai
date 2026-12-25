@@ -152,6 +152,44 @@
       "topicIds": [
         "qin"
       ]
+    },
+    {
+      "source": "shao-ping-qin",
+      "target": "xiang-liang",
+      "type": "peer",
+      "directed": false,
+      "since": -208,
+      "notes": [
+        "召平闻陈胜败走，渡江矫陈王命拜项梁为楚王上柱国，促其急西击秦（《史记》卷7·项羽本纪）"
+      ],
+      "topicIds": [
+        "qin"
+      ]
+    },
+    {
+      "source": "chen-ying",
+      "target": "xiang-liang",
+      "type": "peer",
+      "directed": false,
+      "since": -208,
+      "notes": [
+        "陈婴用母诫不敢为王，率东阳二万众以兵属世将项梁（《史记》卷7·项羽本纪）"
+      ],
+      "topicIds": [
+        "qin"
+      ]
+    },
+    {
+      "source": "xiang-bo",
+      "target": "xiang-liang",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "兄弟，俱楚将项燕之后（《史记》卷7·项羽本纪）"
+      ],
+      "topicIds": [
+        "qin"
+      ]
     }
   ],
   "events": [],
@@ -204,7 +242,19 @@
           "part": "卷008·秦纪三",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "召平",
+            "personId": "shao-ping-qin"
+          },
+          {
+            "text": "陈婴",
+            "personId": "chen-ying"
+          }
+        ]
+      }
     },
     {
       "id": "li-chu-huaiwang",
@@ -359,6 +409,14 @@
     {
       "text": "司马欣",
       "personId": "sima-xin"
+    },
+    {
+      "text": "召平",
+      "personId": "shao-ping-qin"
+    },
+    {
+      "text": "陈婴",
+      "personId": "chen-ying"
     },
     {
       "text": "秦嘉",

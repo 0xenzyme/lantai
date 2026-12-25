@@ -52,6 +52,11 @@
         "id": "nanbeimian-guan"
       },
       {
+        "text": "枢密使",
+        "kind": "concept",
+        "id": "shumishi-fanzhen"
+      },
+      {
         "text": "岐沟关",
         "kind": "place",
         "id": "qigouguan"
@@ -163,6 +168,13 @@
         "id": "nanbeimian-guan"
       }
     ],
+    "member:shi-fang": [
+      {
+        "text": "枢密使",
+        "kind": "concept",
+        "id": "shumishi-fanzhen"
+      }
+    ],
     "member:xiao-chuo": [
       {
         "text": "承天皇太后",
@@ -188,9 +200,21 @@
     ],
     "member:yelv-xiuge": [
       {
+        "text": "枢密使",
+        "kind": "concept",
+        "id": "shumishi-fanzhen"
+      },
+      {
         "text": "岐沟关",
         "kind": "place",
         "id": "qigouguan"
+      }
+    ],
+    "member:yelv-xiezhen": [
+      {
+        "text": "枢密使",
+        "kind": "concept",
+        "id": "shumishi-fanzhen"
       }
     ]
   },
@@ -599,6 +623,10 @@
         {
           "text": "冯道",
           "personId": "feng-dao"
+        },
+        {
+          "text": "康默记",
+          "personId": "kang-moji"
         }
       ],
       "aliases": [
@@ -779,6 +807,15 @@
           "personId": "yelv-xiezhen"
         }
       ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "枢密使",
+            "kind": "concept",
+            "id": "shumishi-fanzhen"
+          }
+        ]
+      },
       "aliases": [
         "梦奇"
       ]
@@ -967,6 +1004,15 @@
           "personId": "shi-fang"
         }
       ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "枢密使",
+            "kind": "concept",
+            "id": "shumishi-fanzhen"
+          }
+        ]
+      },
       "aliases": [
         "韩德昌",
         "耶律德昌",
@@ -1008,6 +1054,10 @@
         {
           "text": "耶律斜轸",
           "personId": "yelv-xiezhen"
+        },
+        {
+          "text": "耶律沙",
+          "personId": "yelv-sha"
         },
         {
           "text": "杨继业",
@@ -1072,6 +1122,10 @@
       "lane": "",
       "bioLinks": [
         {
+          "text": "耶律沙",
+          "personId": "yelv-sha"
+        },
+        {
           "text": "耶律休哥",
           "personId": "yelv-xiuge"
         },
@@ -1083,7 +1137,16 @@
           "text": "曹彬",
           "personId": "cao-bin"
         }
-      ]
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "枢密使",
+            "kind": "concept",
+            "id": "shumishi-fanzhen"
+          }
+        ]
+      }
     }
   ],
   "resolvedRelations": [

@@ -443,9 +443,9 @@ test('真实内容：专题视图不混入世家、时代群像恢复为 7 组�
   const allFamilies = real.collections.filter(isFamilyCollection);
   const allTopics = real.collections.filter((collection) => !isFamilyCollection(collection));
 
-  // Phase 2 第一波收官基线（2026-12-25）：80 组专题、36 组世家（含新增 4 组南方望族），全部世家的 category 都是 era。
+  // Phase 3 第一波收官基线（2026-12-25）：80 组专题、42 组世家（含新增 6 组宋明清世家），全部世家的 category 都是 era。
   assert.equal(allTopics.length, 80);
-  assert.equal(allFamilies.length, 36);
+  assert.equal(allFamilies.length, 42);
   assert.ok(allFamilies.every((collection) => collection.category === 'era'));
 
   const topic = collectionsDirectory(real, '');
@@ -479,7 +479,7 @@ test('真实内容：专题视图不混入世家、时代群像恢复为 7 组�
   assert.equal(countOf(topic, 'category', '时代群像'), 8);
 
   const family = collectionsDirectory(real, '?tag=family');
-  assert.equal(count(family), '36');
+  assert.equal(count(family), '42');
   const eraStart = new Map(real.eras.map((item) => [item.id, item.from]));
   const startYear = (collection: CollectionSummary) =>
     Math.min(...(collection.dynasties ?? []).map((id) => eraStart.get(id) ?? Infinity));

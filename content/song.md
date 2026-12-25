@@ -501,3 +501,15 @@
 | [weiming-amai](song/weiming-amai.md) | 嵬名阿埋 | 嵬名阿埋 | full |
 | [weiming-chage](song/weiming-chage.md) | 嵬名察哥 | 嵬名察哥 | full |
 | [ning-zining](song/ning-zining.md) | 甯子宁 | 甯子宁 | full |
+| [yelv-sha](song/yelv-sha.md) | 耶律沙 | 耶律沙 | full |
+| [yelv-shiliang](song/yelv-shiliang.md) | 耶律世良 | 耶律世良 | full |
+| [zhang-xiaojie](song/zhang-xiaojie.md) | 张孝杰 | 张孝杰 | full |
+| [xiao-yanshou](song/xiao-yanshou.md) | 萧岩寿 | 萧岩寿 | full |
+| [wanyan-wolu](song/wanyan-wolu.md) | 完颜斡鲁 | 完颜斡鲁 | full |
+| [wanyan-shouzhen](song/wanyan-shouzhen.md) | 完颜守贞 | 完颜守贞 | full |
+| [zhang-wangong](song/zhang-wangong.md) | 张万公 | 张万公 | full |
+| [xu-ding](song/xu-ding.md) | 胥鼎 | 胥鼎 | full |
+| [wang-ruoxu](song/wang-ruoxu.md) | 王若虚 | 王若虚 | full |
+| [yang-shousu](song/yang-shousu.md) | 杨守素 | 杨守素 | full |
+| [li-liangfu](song/li-liangfu.md) | 李良辅 | 李良辅 | full |
+| [li-deren](song/li-deren.md) | 李德任 | 李德任 | full |

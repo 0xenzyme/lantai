@@ -153,7 +153,14 @@ test('群像目录一级切换「专题｜世家大族」：专题不混入世�
         await pickFacet('region', term.id);
         const expected = families.filter((collection) => collection.tags?.includes(term.name));
         await settle(String(expected.length), term.name);
-        assert.deepEqual(sortIds(expected), (await entryIds(page)).sort());
+        const rendered = await entryIds(page);
+        if (expected.length <= 12) {
+          assert.deepEqual(sortIds(expected), rendered.sort());
+        } else {
+          const expectedIds = new Set(expected.map((collection) => collection.id));
+          assert.equal(rendered.length, 12);
+          assert.ok(rendered.every((id) => expectedIds.has(id)));
+        }
       }
     }
 

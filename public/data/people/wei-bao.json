@@ -75,6 +75,18 @@
       "topicIds": [
         "qin"
       ]
+    },
+    {
+      "source": "wei-bao",
+      "target": "wei-jiu",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "兄弟，咎为兄，临济自焚后弟魏豹亡走楚复用兵复魏地（《史记》卷90·魏豹彭越列传）"
+      ],
+      "topicIds": [
+        "qin"
+      ]
     }
   ],
   "events": [],
@@ -104,7 +116,15 @@
           "part": "卷008·秦纪三",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "魏王咎",
+            "personId": "wei-jiu"
+          }
+        ]
+      }
     },
     {
       "id": "xiweiwang-feng",
@@ -246,6 +266,10 @@
     }
   ],
   "bioLinks": [
+    {
+      "text": "魏咎",
+      "personId": "wei-jiu"
+    },
     {
       "text": "项羽",
       "personId": "xiang-yu"

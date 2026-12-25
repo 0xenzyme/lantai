@@ -14,7 +14,7 @@
   ],
   "summary": "楚汉项羽西楚都彭城与南北攻防淮海咽喉，兵家必争之地。",
   "eventCount": 9,
-  "personCount": 66,
+  "personCount": 69,
   "dynasties": [
     "qin",
     "eastern-han",
@@ -885,6 +885,71 @@
     },
     {
       "person": {
+        "id": "lv-chen",
+        "name": "吕臣",
+        "display": "吕臣",
+        "birthAccuracy": "unknown",
+        "death": -174,
+        "deathAccuracy": "exact",
+        "deathNote": "《汉书》卷16《高惠高后文功臣表》阳信胡侯吕青下明载「孝惠四年，顷侯臣嗣，十八年薨」（孝惠四至七年4年、高后8年、孝文一至六年6年，合十八年，孝文七年怀侯义嗣），故司徒吕臣卒于孝文六年（前174）。",
+        "title": "苍头军诛庄贾复陈，历楚司徒、阳信顷侯",
+        "bio": "吕臣（？—前174），陈胜故涓人，其父吕青亦仕楚。二世二年（前208）陈胜遭御者庄贾弑害降秦，吕臣于新阳树帜「苍头军」，攻回陈县诛杀庄贾复称楚地；定陶战败项梁死后，吕臣与刘邦、项羽并退彭城东，遂归楚怀王统属，拜楚司徒、父青为令尹。吕青入汉以令尹从汉功封阳信侯，吕臣于惠帝四年（前191）袭爵阳信侯，文帝六年卒，谥顷侯（别于同名的宁陵夷侯吕臣）。",
+        "bioLinks": [
+          {
+            "text": "陈胜",
+            "personId": "chen-sheng"
+          },
+          {
+            "text": "项梁",
+            "personId": "xiang-liang"
+          },
+          {
+            "text": "刘邦",
+            "personId": "liu-bang"
+          },
+          {
+            "text": "项羽",
+            "personId": "xiang-yu"
+          },
+          {
+            "text": "楚怀王",
+            "personId": "xiong-xin"
+          }
+        ],
+        "tags": [
+          "苍头军",
+          "复立陈县",
+          "楚司徒"
+        ],
+        "categories": [
+          "general"
+        ],
+        "polity": [
+          "chu",
+          "han"
+        ],
+        "gender": "male",
+        "activePlaces": [
+          "xuzhou"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "qin",
+        "western-han"
+      ],
+      "aliases": [
+        "阳信顷侯"
+      ],
+      "roles": [
+        "experience",
+        "active"
+      ],
+      "sampleNote": "与项羽刘邦共屯彭城，任楚司徒，入汉嗣阳信侯",
+      "sampleYear": -208
+    },
+    {
+      "person": {
         "id": "xiong-xin",
         "name": "熊心",
         "display": "楚怀王",
@@ -1170,6 +1235,118 @@
         "魏王豹",
         "西魏王",
         "魏豹"
+      ],
+      "roles": [
+        "active"
+      ]
+    },
+    {
+      "person": {
+        "id": "xiang-bo",
+        "name": "项伯",
+        "display": "项伯",
+        "birthAccuracy": "unknown",
+        "death": -192,
+        "deathAccuracy": "exact",
+        "deathNote": "《史记》卷18《高祖功臣侯者年表》射阳侯项缠条载高祖六年正月丙午封，「三年，侯缠卒」，孝惠三年即前192年。",
+        "title": "楚左尹，鸿门宴护张良、刘邦，封射阳侯",
+        "bio": "项伯（？—前192），名缠，字伯，楚名将项燕之子、项羽季父，仕楚为左尹。秦时因杀人避仇，赖张良救护得以活命。前206年项羽统四十万大军屯鸿门欲击刘邦，项伯夜往军中密告张良，因引刘邦以兄礼相事、约为婚姻并返营劝解项羽；鸿门宴席间复同拔剑起舞，始终以身翼蔽沛公阻挡项庄。广武对峙时又谏阻项羽烹杀刘太公，曾奉命收九江兵。汉兴后以鸿门解难之功封射阳侯、赐姓刘氏，孝惠三年卒。",
+        "bioLinks": [
+          {
+            "text": "项羽",
+            "personId": "xiang-yu"
+          },
+          {
+            "text": "张良",
+            "personId": "zhang-liang"
+          },
+          {
+            "text": "刘邦",
+            "personId": "liu-bang"
+          }
+        ],
+        "tags": [
+          "鸿门宴",
+          "项氏宗室",
+          "射阳侯"
+        ],
+        "categories": [
+          "general"
+        ],
+        "polity": [
+          "chu",
+          "han"
+        ],
+        "gender": "male",
+        "activePlaces": [
+          "xianyang",
+          "xuzhou"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "western-han"
+      ],
+      "aliases": [
+        "项缠",
+        "刘缠"
+      ],
+      "roles": [
+        "active"
+      ]
+    },
+    {
+      "person": {
+        "id": "chen-ying",
+        "name": "陈婴",
+        "display": "陈婴",
+        "birthAccuracy": "unknown",
+        "death": -184,
+        "deathAccuracy": "exact",
+        "deathNote": "《汉书》卷16《高惠高后文功臣表》载堂邑安侯陈婴于高祖六年十二月甲申封，「十八年薨。高后五年，共侯禄嗣」，高祖六至十二年（7年）加孝惠七年（7年）加高后元至四年（4年）凡十八年，即前184年卒；《史记》卷18「高后四年、五年恭侯禄元年」并合。",
+        "title": "东阳起事归项梁，历楚柱国、汉堂邑安侯",
+        "bio": "陈婴（？—前184），东阳人，原为县令史，素以信谨被称为长者。秦末东阳少年杀县令起义聚至二万人，强立陈婴为首并欲尊为王，陈婴听从母亲「暴得大名不祥，不如有所属」之诫，率二万兵马归附「世世将家」的项梁，受任楚上柱国，辅楚怀王、项羽转战。项羽败亡后归汉，平定豫章与浙江，高祖六年封堂邑侯，又相楚元王十余年，高后四年卒，谥安侯。",
+        "bioLinks": [
+          {
+            "text": "项梁",
+            "personId": "xiang-liang"
+          },
+          {
+            "text": "楚怀王",
+            "personId": "xiong-xin"
+          },
+          {
+            "text": "项羽",
+            "personId": "xiang-yu"
+          }
+        ],
+        "tags": [
+          "东阳令史",
+          "母止称王",
+          "堂邑侯"
+        ],
+        "categories": [
+          "general",
+          "minister"
+        ],
+        "primary": "general",
+        "polity": [
+          "chu",
+          "han"
+        ],
+        "gender": "male",
+        "activePlaces": [
+          "yangzhou",
+          "xuzhou"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "qin",
+        "western-han"
+      ],
+      "aliases": [
+        "堂邑安侯"
       ],
       "roles": [
         "active"

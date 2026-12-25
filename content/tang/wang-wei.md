@@ -81,10 +81,15 @@ works:
   - id: wang-wei-ning-bi-shi
     title: 凝碧诗
     kind: poetry
-    note: 王维被拘洛阳时，闻旧日乐工被迫为安禄山奏乐而作。本传录全诗，称为「凝碧诗」。
+    year: 756
+    yearAccuracy: exact
+    note: 至德元载（756）八月安禄山宴群臣于凝碧池，王维被拘洛阳时闻梨园旧工泣奏而作，本传录全诗，称为「凝碧诗」。
     sources:
       - work: 旧唐书
         part: 卷190下·王维传
+        kind: classic
+      - work: 资治通鉴
+        part: 卷二百一十八·唐纪三十四
         kind: classic
   - id: wang-wei-meng-hao-ran-xiang
     title: 孟浩然像

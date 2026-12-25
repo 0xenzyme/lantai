@@ -89,6 +89,19 @@
       ]
     },
     {
+      "source": "du-yu",
+      "target": "hu-fen",
+      "type": "peer",
+      "directed": false,
+      "since": 280,
+      "notes": [
+        "太康元年伐吴，胡奋出夏口克江安，与镇南大将军杜预分道进击平荆楚。（《资治通鉴》卷八十一）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
       "source": "du-mu",
       "target": "du-yu",
       "type": "kin",
@@ -100,6 +113,12 @@
     }
   ],
   "events": [
+    {
+      "id": "duyu-chunqiu-jijie",
+      "roles": [
+        "person"
+      ]
+    },
     {
       "id": "jin-mie-wu-zhizhan",
       "activityDate": {

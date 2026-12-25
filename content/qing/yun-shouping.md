@@ -27,6 +27,37 @@ sources:
   - work: 清史稿
     part: 卷305·鄒一桂传
     kind: classic
+  - work: 清史稿
+    part: 卷147·艺文三
+    kind: classic
+  - work: 清史稿
+    part: 卷148·艺文四
+    kind: classic
+works:
+  - id: yun-shouping-tihuashi
+    title: 题画诗
+    kind: book
+    note: 《清史稿·艺文志》艺术类著录恽格撰《题画诗》一卷。
+    sources:
+      - work: 清史稿
+        part: 卷147·艺文三
+        kind: classic
+  - id: yun-shouping-huaba
+    title: 画跋
+    kind: book
+    note: 《清史稿·艺文志》艺术类著录恽格撰《画跋》一卷（同卷别出《南田画跋》一卷）。
+    sources:
+      - work: 清史稿
+        part: 卷147·艺文三
+        kind: classic
+  - id: yun-shouping-ouxiangguan-ji
+    title: 瓯香馆集
+    kind: book
+    note: 《清史稿·艺文志》集部别集类著录恽格撰《瓯香馆集》十二卷。
+    sources:
+      - work: 清史稿
+        part: 卷148·艺文四
+        kind: classic
 experiences:
   - id: yun-shouping-congfu-ru-min-bei-lue
     label: 十三岁随父入闽被掠

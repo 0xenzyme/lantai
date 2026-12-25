@@ -29,6 +29,24 @@ sources:
   - work: 晋书
     part: 王敦传
     kind: classic
+  - work: 隋书
+    part: 卷35·经籍四
+    kind: classic
+  - work: 新唐书
+    part: 卷60·艺文四
+    kind: classic
+works:
+  - id: wang-dun-ji
+    title: 王敦集
+    kind: book
+    note: 《隋书·经籍志》著录晋大将军《王敦集》十卷（《新唐书·艺文志》作五卷）。
+    sources:
+      - work: 隋书
+        part: 卷35·经籍四
+        kind: classic
+      - work: 新唐书
+        part: 卷60·艺文四
+        kind: classic
 experiences:
   - id: wangdun-zhiluan
     label: 武昌举兵，东下建康

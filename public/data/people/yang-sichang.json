@@ -153,10 +153,24 @@
       "topicIds": [
         "ming"
       ]
+    },
+    {
+      "source": "fang-kongzhao",
+      "target": "yang-sichang",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "杨嗣昌忮方孔炤主战异议，借香油坪之败独劾孔炤下诏狱。（《明史》卷260）"
+      ],
+      "topicIds": [
+        "ming"
+      ]
     }
   ],
   "events": [],
-  "collections": [],
+  "collections": [
+    "tongcheng-fangshi"
+  ],
   "sources": [
     {
       "work": "明史",
@@ -167,6 +181,13 @@
       "work": "明史",
       "part": "卷24·本纪第二十四·庄烈帝二",
       "kind": "classic"
+    }
+  ],
+  "familyLinks": [
+    {
+      "collectionId": "tongcheng-fangshi",
+      "kind": "related",
+      "role": "政敌：忮方孔炤主战异议，借香油坪败绩劾孔炤下诏狱"
     }
   ],
   "bioLinks": [

@@ -11,7 +11,7 @@
   ],
   "summary": "石勒据襄国建后赵，为后赵都城；后赵末年迁邺。",
   "eventCount": 1,
-  "personCount": 8,
+  "personCount": 10,
   "dynasties": [
     "eastern-jin",
     "shiliuguo"
@@ -105,6 +105,11 @@
             "text": "洛阳",
             "kind": "place",
             "id": "luoyang"
+          },
+          {
+            "text": "胡汉分治",
+            "kind": "concept",
+            "id": "huhan-fenzhi"
           }
         ],
         "result": [
@@ -118,6 +123,12 @@
           }
         ]
       }
+    }
+  ],
+  "relatedPaths": [
+    {
+      "id": "huhan-fenzhi-yu-fanhan",
+      "title": "从单于台到蕃汉官制，多族群政权怎样同时治理部族与州县？"
     }
   ],
   "people": [
@@ -387,6 +398,134 @@
       ],
       "sampleNote": "斩王弥、据襄国、袭幽州，别建赵国",
       "sampleYear": 319
+    },
+    {
+      "person": {
+        "id": "cheng-xia",
+        "name": "程遐",
+        "display": "程遐",
+        "birthAccuracy": "unknown",
+        "death": 333,
+        "deathAccuracy": "exact",
+        "title": "后赵右长史、右仆射，石弘之舅",
+        "bio": "程遐，后赵重臣，石勒世子石弘之舅。早年从石勒起兵，任长乐太守、右司马、宁朔将军、监冀州七郡诸军事，太兴二年（319）与张宾等劝勒称赵王。咸和前，遐疾张宾权盛，使石弘母谮杀宾所荐长史张披。\n\n永昌元年（322）张宾卒后，遐代为右长史，复迁右仆射、领吏部尚书，进右光禄大夫。然而勒每与遐议有所不合，辄流涕思张宾。退既为外戚，力图巩固石弘储位：咸和三年洛阳之役固谏勒不宜亲征未获从；后劝勒营邺宫使石弘镇邺、并分车骑诸营以削弱中山王石虎威权，石虎由是深怨遐。降将祖约归勒后，遐引汉高祖斩丁公事说勒诛之。\n\n建平三年（332）遐复泣谏石勒，谓石虎勇悍残贼、诸子典兵，恐非少主之臣，若不早除将至宗庙不血食，勒犹以大业未定不听。咸和八年（333）七月石勒卒，石虎立即发兵劫石弘，收程遐与中书令徐光下廷尉，当日杀之。",
+        "bioLinks": [
+          {
+            "text": "石勒",
+            "personId": "shi-le"
+          },
+          {
+            "text": "张宾",
+            "personId": "zhang-bin"
+          },
+          {
+            "text": "石弘",
+            "personId": "shi-hong"
+          },
+          {
+            "text": "石虎",
+            "personId": "shi-hu"
+          },
+          {
+            "text": "徐光",
+            "personId": "xu-guang-houzhao"
+          }
+        ],
+        "tags": [
+          "十六国",
+          "后赵",
+          "外戚"
+        ],
+        "categories": [
+          "minister",
+          "consort-kin",
+          "official"
+        ],
+        "primary": "minister",
+        "polity": [
+          "shiliuguo"
+        ],
+        "gender": "male",
+        "activePlaces": [
+          "xiangguo",
+          "yecheng"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "eastern-jin",
+        "shiliuguo"
+      ],
+      "aliases": [
+        "程遐"
+      ],
+      "roles": [
+        "experience",
+        "active"
+      ],
+      "sampleNote": "代张宾为后赵右长史，累谏抑石虎",
+      "sampleYear": 322
+    },
+    {
+      "person": {
+        "id": "xu-guang-houzhao",
+        "name": "徐光",
+        "display": "徐光",
+        "birthAccuracy": "unknown",
+        "death": 333,
+        "deathAccuracy": "exact",
+        "title": "后赵中书令，劝勒亲征洛阳擒刘曜",
+        "bio": "徐光，后赵石勒朝谋臣、文学之士，初任记室参军。咸和三年（328）尝因醉不至被黜为牙门，又以怨色见囚；及冬刘曜率十万众围洛阳，程遐等群臣皆惧而谏止出兵，石勒独赦出徐光问计。光分析曜师老卒怠，若不救洛阳则河北危矣，力主勒亲征以初锐一战擒曜。勒大悦，果于洛阳西大破擒曜，自此重光，称帝后拜为中书令、领秘书监。\n\n徐光善于从容讽谏：石勒营邺宫欲斩苦谏的廷尉续咸，光进言人君当容直臣，勒乃赐咸绢稻以成直臣之气；勒宴群臣问己方古何等主，光颂以过汉高、亚轩辕，引出勒「若遇高皇当北面、遇光武当并驱中原」之名言；又因介山雹灾谏恢复寒食节。\n\n光屡劝石勒渐夺中山王石虎威权、早令太子石弘参政，且谓程遐「中山王常切齿于吾二人」。咸和八年（333）七月石勒病卒，石虎即位前夕收光与程遐下廷尉杀之。",
+        "bioLinks": [
+          {
+            "text": "石勒",
+            "personId": "shi-le"
+          },
+          {
+            "text": "程遐",
+            "personId": "cheng-xia"
+          },
+          {
+            "text": "刘曜",
+            "personId": "liu-yao"
+          },
+          {
+            "text": "石虎",
+            "personId": "shi-hu"
+          }
+        ],
+        "tags": [
+          "十六国",
+          "后赵"
+        ],
+        "categories": [
+          "strategist",
+          "minister"
+        ],
+        "primary": "strategist",
+        "polity": [
+          "shiliuguo"
+        ],
+        "gender": "male",
+        "activePlaces": [
+          "xiangguo",
+          "yecheng"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "eastern-jin",
+        "shiliuguo"
+      ],
+      "aliases": [
+        "徐光"
+      ],
+      "roles": [
+        "experience",
+        "active"
+      ],
+      "sampleNote": "赞成亲征洛阳擒刘曜，拜中书令",
+      "sampleYear": 328
     },
     {
       "person": {

@@ -179,6 +179,68 @@
       "topicIds": [
         "liangjin"
       ]
+    },
+    {
+      "source": "murong-chui",
+      "target": "muyu-gen",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "根尝赞慕容垂乘机伐赵，后谋乱之际垂亦劝慕容恪诛之。（《晋书》卷一百二十三、《资治通鉴》卷一百〇一）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "murong-chui",
+      "target": "murong-nong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "慕容农为慕容垂第三子，封辽西王，太元九年奔列人起兵应父复燕。（《晋书》卷一百二十三、《资治通鉴》卷一百〇五）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "murong-chui",
+      "target": "murong-nong",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 384,
+      "notes": [
+        "太元九年农引兵会慕容垂于邺，镇龙城、破西燕、略青兖，为后燕核心将帅。（《资治通鉴》卷一百〇五至一百〇八）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "murong-chui",
+      "target": "murong-lin",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "慕容麟为慕容垂之子，封赵王，从父破丁零并徇河北诸郡。（《晋书》卷一百二十三）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "murong-chui",
+      "target": "quan-yi",
+      "type": "rival",
+      "directed": false,
+      "since": 383,
+      "notes": [
+        "淝水败后权翼固谏不可纵慕容垂归邺，复密遣壮士伏河桥邀垂而不中。（《资治通鉴》卷一百〇五）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
     }
   ],
   "events": [
@@ -343,6 +405,10 @@
     {
       "text": "王猛",
       "personId": "wang-meng"
+    },
+    {
+      "text": "权翼",
+      "personId": "quan-yi"
     },
     {
       "text": "刘牢之",

@@ -299,6 +299,42 @@
       "topicIds": [
         "qing"
       ]
+    },
+    {
+      "source": "yong-zheng",
+      "target": "fang-guancheng",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "雍正十年方观承以平郡王福彭记室召入对，世宗赐中书衔。（《清史稿》卷324）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "yong-zheng",
+      "target": "zhang-tinglu",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "雍正间起张廷璐侍讲迁詹事，两督江苏学政并擢礼部侍郎。（《清史稿》卷267、卷182）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "yong-zheng",
+      "target": "zhang-ruoai",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "雍正十一年廷试亲定张若霭一甲三名，从父廷玉辞改二甲一名，直南书房充军机章京。（《清史稿》卷288）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
     }
   ],
   "events": [
@@ -370,7 +406,9 @@
   ],
   "collections": [
     "kangyongqian-sanchao",
-    "gaige-huangdi"
+    "gaige-huangdi",
+    "tongcheng-fangshi",
+    "tongcheng-zhangshi"
   ],
   "aliases": [
     "胤禛",
@@ -568,6 +606,18 @@
       "work": "清史稿",
       "part": "世宗本纪",
       "kind": "classic"
+    }
+  ],
+  "familyLinks": [
+    {
+      "collectionId": "tongcheng-fangshi",
+      "kind": "related",
+      "role": "君臣：赦方苞出旗复原籍，并召见方观承赐中书衔"
+    },
+    {
+      "collectionId": "tongcheng-zhangshi",
+      "kind": "related",
+      "role": "君臣：倚张廷玉定军机处规制、顾命配享太庙，并用张廷璐、张若霭"
     }
   ],
   "bioLinks": [

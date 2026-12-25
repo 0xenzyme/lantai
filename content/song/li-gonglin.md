@@ -32,6 +32,12 @@ sources:
   - work: 宋史
     part: 卷二百二·艺文志一·小学类
     kind: classic
+  - work: 德隅斋画品
+    part: 全一卷·长带观音
+    kind: classic
+  - work: 乾道稿
+    part: 卷上·题归去来图
+    kind: classic
 works:
   - id: shanzhuang-tu
     title: 山庄图
@@ -64,6 +70,14 @@ works:
     sources:
       - work: 德隅斋画品
         part: 全一卷·长带观音
+        kind: classic
+  - id: guiqulai-tu
+    title: 归去来图
+    kind: painting
+    note: 宋赵蕃《乾道稿》有《题归去来图》诗，中云「想见龙眠下笔时，伫目精神思尚友」。
+    sources:
+      - work: 乾道稿
+        part: 卷上·题归去来图
         kind: classic
 experiences:
   - id: jinshi-li-weiguan

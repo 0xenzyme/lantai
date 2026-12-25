@@ -71,9 +71,28 @@
       "topicIds": [
         "liangjin"
       ]
+    },
+    {
+      "source": "liu-kun",
+      "target": "wang-jun-youzhou",
+      "type": "rival",
+      "directed": false,
+      "since": 312,
+      "notes": [
+        "王浚与刘琨争冀州，遣胡矩合鲜卑段疾陸眷攻破琨将刘希于中山。（《晋书》卷三十九·王浚传）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
     }
   ],
   "events": [
+    {
+      "id": "xijin-feng-tuoba-yilu-daiwang",
+      "roles": [
+        "person"
+      ]
+    },
     {
       "id": "zuti-beifa",
       "roles": [
@@ -242,6 +261,10 @@
     {
       "text": "祖逖",
       "personId": "zu-ti"
+    },
+    {
+      "text": "王浚",
+      "personId": "wang-jun-youzhou"
     },
     {
       "text": "刘粲",

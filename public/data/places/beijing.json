@@ -17,8 +17,8 @@
     39.9042
   ],
   "summary": "燕蓟古镇，自辽南京、金中都、元大都至明清京师，长期为北方军事与帝国中心。",
-  "eventCount": 93,
-  "personCount": 338,
+  "eventCount": 98,
+  "personCount": 357,
   "dynasties": [
     "warring-states",
     "qin",
@@ -2005,6 +2005,69 @@
       }
     },
     {
+      "id": "zhamaluding-wannianli",
+      "name": "扎马鲁丁造西域仪象与《万年历》",
+      "display": "《万年历》与西域仪象",
+      "kind": "point",
+      "type": "cultural",
+      "catalogs": [
+        "history"
+      ],
+      "importance": 2,
+      "year": 1267,
+      "yearAccuracy": "exact",
+      "yearNote": "《元史·天文志一》《历志一》均明确系西域学者扎马鲁丁造西域仪象并撰进《万年历》于世祖至元四年（1267）。",
+      "place": "中都（大都）",
+      "placeNow": "今北京",
+      "placeIds": [
+        "beijing"
+      ],
+      "polity": [
+        "mongol"
+      ],
+      "people": [
+        "hu-bi-lie"
+      ],
+      "result": "引入阿拉伯天文学七种仪象与《万年历》，成为元明清回回历算体系传入中国之起点。",
+      "aliases": [
+        "扎马鲁丁万年历",
+        "西域仪象"
+      ],
+      "tags": [
+        "天文学",
+        "历法",
+        "中外交流",
+        "大蒙古国"
+      ],
+      "dynasties": [
+        "song",
+        "mongol"
+      ],
+      "desc": "至元四年（1267），西域天文学家扎马鲁丁于中都制造浑天仪（咱秃哈剌吉）、方位仪、地球仪（苦来亦阿儿子）等七种铜制西域天文仪象，同时撰进《万年历》，世祖稍颁行之。\n\n《万年历》与地圆模型等天文学知识随之传入中土，元廷随后设回回司天台，开启了元明清三代中西历算长期并行互鉴的格局。",
+      "sources": [
+        {
+          "work": "元史",
+          "part": "卷048 天文志一",
+          "kind": "classic"
+        },
+        {
+          "work": "元史",
+          "part": "卷052 曆志一",
+          "kind": "classic"
+        },
+        {
+          "work": "明史",
+          "part": "卷025 天文志一",
+          "kind": "classic"
+        },
+        {
+          "work": "明史",
+          "part": "卷037 曆志七",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
       "id": "basiba-xinzi",
       "name": "颁行八思巴蒙古新字",
       "display": "颁蒙古新字",
@@ -2356,6 +2419,85 @@
           "kind": "classic"
         }
       ]
+    },
+    {
+      "id": "yuan-gaoli-heqin",
+      "name": "元世祖以皇女下嫁高丽世子王昛",
+      "display": "元丽皇女和亲",
+      "kind": "point",
+      "type": "diplomatic",
+      "catalogs": [
+        "history"
+      ],
+      "importance": 2,
+      "year": 1274,
+      "yearAccuracy": "exact",
+      "yearNote": "《元史·世祖纪五》《续资治通鉴》卷180均系世祖以皇女忽都鲁揭里迷失（齐国大长公主）下嫁高丽世子王愖（王昛）于至元十一年（1274）五月丙申。",
+      "place": "大都・开京",
+      "placeNow": "今北京至朝鲜开城",
+      "placeIds": [
+        "beijing"
+      ],
+      "polity": [
+        "yuan",
+        "gaoli"
+      ],
+      "people": [
+        "hu-bi-lie"
+      ],
+      "result": "元丽结成持续数代之皇室联姻关系，高丽成为元朝驸马藩国。",
+      "aliases": [
+        "齐国大长公主下嫁",
+        "元丽联姻"
+      ],
+      "tags": [
+        "高丽",
+        "和亲",
+        "宗藩",
+        "元"
+      ],
+      "dynasties": [
+        "song",
+        "yuan"
+      ],
+      "desc": "蒙丽战争平息、高丽归附后，至元十一年（1274）五月丙申，元世祖忽必烈以皇女忽都鲁揭里迷失（后封齐国大长公主）下嫁高丽世子王愖（即位后名王昛，高丽忠烈王）。\n\n同年七月高丽王王禃薨，元廷遣使册立王愖为高丽国王。此后高丽历代国王多尚元室公主并入侍宿卫，形成了有元一代特殊的驸马藩国体制。",
+      "sources": [
+        {
+          "work": "元史",
+          "part": "卷008 世祖紀五",
+          "kind": "classic"
+        },
+        {
+          "work": "元史",
+          "part": "卷109 諸公主表",
+          "kind": "classic"
+        },
+        {
+          "work": "續資治通鑑",
+          "part": "卷180 至元十一年",
+          "kind": "classic"
+        }
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "元世祖忽必烈",
+            "personId": "hu-bi-lie"
+          },
+          {
+            "text": "蒙丽战争",
+            "kind": "event",
+            "id": "meng-li-zhanzheng"
+          }
+        ],
+        "result": [
+          {
+            "text": "元朝",
+            "kind": "era",
+            "id": "yuan"
+          }
+        ]
+      }
     },
     {
       "id": "shoushi-li",
@@ -2799,6 +2941,209 @@
           "kind": "classic"
         }
       ]
+    },
+    {
+      "id": "yuan-duwa-qingshi",
+      "name": "都哇、察八儿请和与归朝",
+      "display": "西北诸王请和归朝",
+      "kind": "span",
+      "type": "diplomatic",
+      "catalogs": [
+        "history"
+      ],
+      "importance": 2,
+      "year": 1303,
+      "yearAccuracy": "exact",
+      "yearNote": "《元史·成宗纪四》系西北诸王都哇、察八儿遣使请息兵于大德七年（1303）七月，八年（1304）九月遣使来附；《元史·武宗纪二》系察八儿亲至大都归朝、告祀太庙于至大三年（1310）。",
+      "endYear": 1310,
+      "endYearAccuracy": "exact",
+      "endYearNote": "《元史·武宗纪二》系察八儿等来朝、告祀太庙于至大三年（1310）六月壬申。",
+      "place": "大都・和林",
+      "placeNow": "今北京至蒙古国哈尔和林",
+      "placeIds": [
+        "beijing"
+      ],
+      "polity": [
+        "yuan"
+      ],
+      "people": [
+        "cheng-zong",
+        "hai-shan"
+      ],
+      "result": "历时四十余年之窝阔台、察合台系西北宗藩战事终告平息，驿路复通，诸汗国重归通好。",
+      "aliases": [
+        "大德西北约和",
+        "察八儿归朝"
+      ],
+      "tags": [
+        "西北宗藩",
+        "察合台汗国",
+        "和议",
+        "元"
+      ],
+      "dynasties": [
+        "yuan"
+      ],
+      "desc": "海都病逝后，大德七年（1303）七月，察合台汗国都哇与海都之子察八儿等遣使诣元成宗请息兵，元廷遂命安西王安置驿传以通使介；大德八年（1304）九月，察八儿、都哇遣使来附，朝廷赐以币帛。\n\n此后海都旧部虽屡有反复，至至大元年（1308）察八儿复率部降附，三年（1310）六月亲赴大都归朝，武宗以之告祀太庙并赐海都昔日分地所存五户丝币帛。延宕数十年之西北宗藩兵争至此平息，横贯欧亚的驿道重归畅通。",
+      "sources": [
+        {
+          "work": "元史",
+          "part": "卷021 成宗紀四",
+          "kind": "classic"
+        },
+        {
+          "work": "元史",
+          "part": "卷023 武宗紀二",
+          "kind": "classic"
+        },
+        {
+          "work": "續資治通鑑",
+          "part": "卷196 至大元年",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "yuan-jiafeng-kongzi",
+      "name": "元武宗加封孔子大成至圣文宣王",
+      "display": "加封大成至圣文宣王",
+      "kind": "point",
+      "type": "cultural",
+      "catalogs": [
+        "history"
+      ],
+      "importance": 1,
+      "year": 1307,
+      "yearAccuracy": "exact",
+      "yearNote": "《元史·武宗纪一》《续资治通鉴》卷195均系加封孔子为“大成至圣文宣王”于成宗大德十一年（1307）七月辛巳，时武宗已即位。",
+      "place": "大都・曲阜",
+      "placeNow": "今北京・山东曲阜",
+      "placeIds": [
+        "beijing",
+        "qufu"
+      ],
+      "polity": [
+        "yuan"
+      ],
+      "people": [
+        "hai-shan"
+      ],
+      "result": "加封孔子“大成”尊号并遣使阙里祀以太牢，确立元明清三代官方尊孔最高封号。",
+      "aliases": [
+        "大成至圣文宣王",
+        "加封孔子"
+      ],
+      "tags": [
+        "儒学",
+        "尊孔",
+        "礼制",
+        "元"
+      ],
+      "dynasties": [
+        "yuan"
+      ],
+      "desc": "大德十一年（1307）五月元武宗即位后，于七月辛巳下诏加封孔子至圣文宣王为“大成至圣文宣王”，并遣使赴曲阜阙里，祀以太牢。\n\n次年定制春秋二丁释奠均用太牢，此后“大成至圣文宣王”成为元明及清初朝廷尊奉孔子的定制封号。",
+      "sources": [
+        {
+          "work": "元史",
+          "part": "卷022 武宗紀一",
+          "kind": "classic"
+        },
+        {
+          "work": "續資治通鑑",
+          "part": "卷195 大德十一年",
+          "kind": "classic"
+        }
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "元武宗",
+            "personId": "hai-shan"
+          },
+          {
+            "text": "曲阜",
+            "kind": "place",
+            "id": "qufu"
+          }
+        ]
+      }
+    },
+    {
+      "id": "yuan-wucheng-sishu-jiaofa",
+      "name": "吴澄定国子监程朱教法四条",
+      "display": "吴澄定国子教法",
+      "kind": "point",
+      "type": "cultural",
+      "catalogs": [
+        "history"
+      ],
+      "importance": 1,
+      "year": 1312,
+      "yearAccuracy": "exact",
+      "yearNote": "《元史·吴澄传》《续资治通鉴》卷198均系吴澄升国子司业、约程朱诸说为教法四条于仁宗皇庆元年（1312）。",
+      "place": "大都",
+      "placeNow": "今北京",
+      "placeIds": [
+        "beijing"
+      ],
+      "polity": [
+        "yuan"
+      ],
+      "people": [
+        "wu-cheng"
+      ],
+      "result": "吴澄融程颢、胡安国、朱熹教育章程为经学、行实、文艺、治事四条，推动程朱理学成为元代官学正宗。",
+      "aliases": [
+        "吴澄教法四条",
+        "皇庆国子教法"
+      ],
+      "tags": [
+        "理学",
+        "国子监",
+        "教育",
+        "元"
+      ],
+      "dynasties": [
+        "yuan"
+      ],
+      "desc": "皇庆元年（1312），元仁宗以国子监丞吴澄升任国子司业，与齐履谦同日并命，一时号为得人。吴澄参酌程颢《学校奏疏》、胡安国《六学教法》及朱熹《学校貢举私议》，约之为教法四条：一曰经学，二曰行实，三曰文艺，四曰治事。\n\n虽因旋即辞官未及全面推行，然吴澄与许衡一脉相承之程朱义理与朱子《四书》学说由此深植北方官学，为次年皇庆科举定程朱注疏为标准奠定了学术基础。",
+      "sources": [
+        {
+          "work": "元史",
+          "part": "卷171 吳澄傳",
+          "kind": "classic"
+        },
+        {
+          "work": "續資治通鑑",
+          "part": "卷198 皇慶元年",
+          "kind": "classic"
+        }
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "吴澄",
+            "personId": "wu-cheng"
+          },
+          {
+            "text": "国子监",
+            "kind": "concept",
+            "id": "shuyuan-taixue"
+          }
+        ],
+        "result": [
+          {
+            "text": "吴澄",
+            "personId": "wu-cheng"
+          },
+          {
+            "text": "程朱理学",
+            "kind": "concept",
+            "id": "lixue-xinxue"
+          }
+        ]
+      }
     },
     {
       "id": "yanyou-fuke",
@@ -7905,6 +8250,148 @@
     },
     {
       "person": {
+        "id": "tang-bin",
+        "name": "唐彬",
+        "display": "唐彬",
+        "birth": 235,
+        "birthAccuracy": "approx",
+        "death": 294,
+        "deathAccuracy": "exact",
+        "birthNote": "据卒年294与《晋书》卷四十二本传享年六十依虚岁反推（294−60+1=235）。",
+        "title": "西晋平吴前锋名将、镇北复长城塞",
+        "bio": "唐彬，字儒宗，鲁国邹人。少便弓马、力兼人，晚乃敦悦经史，尤明《易经》，教授弟子数百人。初为郡门下掾、主簿，豫州刺史王沈集议伐吴，彬极陈可兼之势而折众疑；奉使相府，得陈骞盛赞，司马昭辟为铠曹属。邓艾死后，昭遣彬密察陇右，彬具言艾失人心、边情无虞。\n\n泰始中出守邺县、弋阳，文立虽言其「多财欲」，晋武帝仍以其能监巴东诸军事、加广武将军，上书陈平吴之策。太康元年（280）彬与王濬共率巴蜀之卒顺流东下，恒为前驱，攻陷西陵、乐乡；见吴亡将定，距建康二百里称疾迟留，以示不与诸将争物争功，士论高之，进封上庸县侯。\n\n其后监幽州诸军事、领护乌丸校尉，训兵广农、设学兴教，鲜卑遣质入贡；又重修秦长城塞，自温城抵碣石绵亘三千里，边境安宁，百姓立生碑颂之。元康初拜雍州刺史、礼延名士，元康四年（294）卒官，年六十，谥曰襄。",
+        "bioLinks": [
+          {
+            "text": "王沈",
+            "personId": "wang-shen"
+          },
+          {
+            "text": "陈骞",
+            "personId": "chen-qian"
+          },
+          {
+            "text": "王濬",
+            "personId": "wang-jun"
+          },
+          {
+            "text": "晋武帝",
+            "personId": "sima-yan"
+          }
+        ],
+        "tags": [
+          "西晋",
+          "灭吴",
+          "北边"
+        ],
+        "categories": [
+          "general",
+          "official"
+        ],
+        "primary": "general",
+        "polity": [
+          "jin"
+        ],
+        "gender": "male",
+        "activePlaces": [
+          "luoyang",
+          "beijing",
+          "changan"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "three-kingdoms",
+        "western-jin"
+      ],
+      "aliases": [
+        "唐彬",
+        "唐儒宗"
+      ],
+      "roles": [
+        "experience",
+        "active"
+      ],
+      "sampleNote": "监幽州诸军事，复秦长城塞三千里",
+      "sampleYear": 285
+    },
+    {
+      "person": {
+        "id": "wang-jun-youzhou",
+        "name": "王浚",
+        "display": "王浚",
+        "birth": 252,
+        "birthAccuracy": "approx",
+        "death": 314,
+        "deathAccuracy": "exact",
+        "birthNote": "《晋书》卷三十九王沈传记「年十五，沈薨」，王沈卒于泰始二年（266），依虚岁推算约生于252年（266−15+1=252）。",
+        "title": "西晋幽州刺史、大司马，专制河北终为石勒所杀",
+        "bio": "王浚，字彭祖，太原晋阳人，司空王沈庶子。泰始二年（266）十五岁时王沈卒，亲戚共立为嗣，袭封博陵公。元康中转东中郎将镇许昌，及贾南风废幽愍怀太子司马遹于许昌，浚承贾后旨与黄门孙虑共害太子。\n\n后徙都督幽州诸军事，娶女妻鲜卑务勿尘以自固。八王之乱中初持两端，永兴元年（304）成都王司马颖密令右司馬和演图杀浚，浚觉而斩演，联鲜卑、乌桓二万众，以祁弘为前锋南讨，破石超、克邺城，纵鲜卑掠妇女，沉易水者八千人；惠帝还洛转骠骑大将军，怀帝朝拜司空、进大司马，兼领幽、冀二州。\n\n洛阳倾覆后，浚承制置官，与刘琨争冀州、自领尚书令，又欲因父字「处道」应「当涂高」之谶图僭尊号，诛杀谏臣霍原、刘亮等，苛暴失人心。建兴二年（314）三月，石勒佯称归附奉戴，浚喜而不设备；勒晨入蓟城执浚，责其坐观国亡、积粟不赈，押送襄国市斩之。",
+        "bioLinks": [
+          {
+            "text": "王沈",
+            "personId": "wang-shen"
+          },
+          {
+            "text": "贾南风",
+            "personId": "jia-nanfeng"
+          },
+          {
+            "text": "司马遹",
+            "personId": "sima-yu-minhuai"
+          },
+          {
+            "text": "司马颖",
+            "personId": "sima-ying"
+          },
+          {
+            "text": "刘琨",
+            "personId": "liu-kun"
+          },
+          {
+            "text": "石勒",
+            "personId": "shi-le"
+          }
+        ],
+        "tags": [
+          "西晋",
+          "幽州",
+          "八王之乱"
+        ],
+        "categories": [
+          "warlord",
+          "general"
+        ],
+        "primary": "warlord",
+        "polity": [
+          "jin"
+        ],
+        "gender": "male",
+        "birthPlaceId": "taiyuan",
+        "activePlaces": [
+          "luoyang",
+          "beijing",
+          "yecheng"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "three-kingdoms",
+        "western-jin",
+        "shiliuguo"
+      ],
+      "aliases": [
+        "王浚",
+        "王彭祖"
+      ],
+      "roles": [
+        "experience",
+        "active"
+      ],
+      "sampleNote": "谋僭号失众，石勒袭破蓟城斩于襄国",
+      "sampleYear": 314
+    },
+    {
+      "person": {
         "id": "murong-jun",
         "name": "慕容儁",
         "display": "慕容儁",
@@ -9266,6 +9753,64 @@
     },
     {
       "person": {
+        "id": "kang-moji",
+        "name": "康默记",
+        "display": "康默记",
+        "birthAccuracy": "unknown",
+        "death": 927,
+        "deathAccuracy": "exact",
+        "birthNote": "《辽史》卷七十四本传未载生年及享年。",
+        "deathNote": "《辽史》卷七十四本传记太祖崩后「归营太祖山陵毕，卒」；卷三《太宗本纪上》记天显二年（927）秋「治祖陵毕」。",
+        "title": "契丹建国初期的汉人名臣与佐命将领",
+        "bio": "康默记，本名照，早年任蓟州衙校。太祖耶律阿保机攻入蓟州时得之，爱其才能而隶于麾下。当时契丹诸部新附、法令尚未完备，凡蕃汉交涉之事皆交由默记折衷处断，他推析律意、论决轻重不差毫厘，使涉案者自以为不冤。\n\n神册三年（918）二月，契丹始筑皇都（上京临潢府），时任礼部尚书的康默记受命充任版筑使，督率役夫百日完工。神册五年（920）闰六月，授皇都夷离毕；后随太祖出居庸关，统汉军进逼长芦水寨，俘获甚众。\n\n天赞四年（925）起，康默记与韩知古从征渤海；渤海王大諲譔降而复叛后，默记分兵攻其东门并率先登城。天显元年（926）三月，他与左仆射韩延徽奉命进攻长岭府，于八月攻克；及班师后新附城邑多叛，默记复与阿古只讨平之，并破回跋城。太祖崩后，默记归营太祖山陵（祖陵），天显二年（927）秋陵工既毕而卒，列为辽初佐命功臣之一。",
+        "bioLinks": [
+          {
+            "text": "太祖",
+            "personId": "yelv-abaoji"
+          },
+          {
+            "text": "韩知古",
+            "personId": "han-zhigu"
+          },
+          {
+            "text": "韩延徽",
+            "personId": "han-yanhui"
+          }
+        ],
+        "tags": [
+          "辽",
+          "佐命功臣",
+          "上京"
+        ],
+        "categories": [
+          "general",
+          "minister",
+          "founding"
+        ],
+        "primary": "general",
+        "polity": [
+          "liao"
+        ],
+        "gender": "male",
+        "activePlaces": [
+          "shangjing-liao",
+          "beijing"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "wudai",
+        "liao"
+      ],
+      "aliases": [
+        "康照"
+      ],
+      "roles": [
+        "active"
+      ]
+    },
+    {
+      "person": {
         "id": "shi-jingtang",
         "name": "石敬瑭",
         "display": "后晋高祖",
@@ -9916,6 +10461,64 @@
       ],
       "sampleNote": "雍熙西路拔四州，奸监逼战陈家谷力竭殉国",
       "sampleYear": 986
+    },
+    {
+      "person": {
+        "id": "yelv-sha",
+        "name": "耶律沙",
+        "display": "耶律沙",
+        "birthAccuracy": "unknown",
+        "death": 988,
+        "deathAccuracy": "exact",
+        "birthNote": "《辽史》卷八十四本传未载生年及享年。",
+        "deathNote": "《辽史》卷十二《圣宗本纪三》记统和六年（988）五月癸亥「南府宰相耶律沙薨」；卷八十四本传同记统和六年卒。",
+        "title": "统兵援北汉、参战高梁河的辽南府宰相",
+        "bio": "耶律沙，字安隐，性沉静有谋略，应历年间累官南府宰相，辽景宗即位后总领南面边事。保宁年间宋军进攻河东，耶律沙率兵往援并击退宋师，以功加守太保。\n\n乾亨元年（979），宋太宗再攻河东，沙受命任都统由间道驰援，在白马岭隔大涧与宋军相遇。沙主张等待后军集结再战，而冀王敌烈与监军耶律抹只等力主急击，先锋渡涧未半即遭宋军击败，敌烈及沙之子德里等五将俱殁；幸赖北院大王耶律斜轸率军赶到齐射退敌。沙拟趋太原，闻北汉已亡而勒兵北返。\n\n宋军乘胜攻燕，沙与宋军战于高梁河而稍退，适逢耶律休哥与耶律斜轸等左右夹击，大败宋师，景宗以其功赦免前过。同年冬他复随韩匡嗣南伐，战于满城失利，因皇后萧绰营救免死。圣宗即位、睿智皇后称制后，赐沙几杖以优礼老臣；统和四年（986）他再度从伐宋，击败刘廷让、李敬源之军。统和六年（988）五月薨于南府宰相任。",
+        "bioLinks": [
+          {
+            "text": "耶律斜轸",
+            "personId": "yelv-xiezhen"
+          },
+          {
+            "text": "耶律休哥",
+            "personId": "yelv-xiuge"
+          },
+          {
+            "text": "睿智皇后",
+            "personId": "xiao-chuo"
+          }
+        ],
+        "tags": [
+          "辽",
+          "南府宰相",
+          "高梁河之战"
+        ],
+        "categories": [
+          "general",
+          "chancellor",
+          "royal-kin"
+        ],
+        "primary": "general",
+        "polity": [
+          "liao"
+        ],
+        "gender": "male",
+        "activePlaces": [
+          "beijing",
+          "taiyuan"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "liao",
+        "song"
+      ],
+      "aliases": [
+        "安隐"
+      ],
+      "roles": [
+        "active"
+      ]
     },
     {
       "person": {
@@ -12035,6 +12638,69 @@
     },
     {
       "person": {
+        "id": "zhang-wangong",
+        "name": "张万公",
+        "display": "张万公",
+        "birthAccuracy": "unknown",
+        "death": 1207,
+        "deathAccuracy": "exact",
+        "birthNote": "《金史》卷九十五本传未载生年及享年。",
+        "deathNote": "《金史》卷九十五本传记泰和七年（1207）薨，赠仪同三司，谥文贞；卷十六亦载章宗秋猎闻平章张万公薨。",
+        "title": "进谏停役罢兵、反对括夺民田的金章宗朝平章政事",
+        "bio": "张万公，字良辅，东平东阿人。正隆二年（1157）进士，大定间任长山令，土寇数万至城下，万公登城谕以乡里情义而解围。入为尚书省令史、右司郎中，丞相徒单克宁谓其「后代我者必汝也」，世宗亦誉其纯直。\n\n章宗即位后，万公初任南京路提刑使，以治最迁御史中丞，谏止北边用兵。明昌二年（1191）由知大兴府拜参知政事，以旱灾建言崇尚节俭、罢不急之务，章宗因下诏罪己。后以母老乞养，出知东平、河中、济南。\n\n承安四年（1199）起复为平章政事、封寿国公。面对主兵者议括民田分给屯田军士，万公上疏力陈五不可，指出夺民田与军将「得军心而失天下心」，又谏止沿临潢至泰州挑筑边壕以苏民力，并当廷指陈张炜等营私小人令其补外。泰和三年（1203）以金紫光禄大夫致仕。泰和六年（1206）南鄙兵起、前任济南府完颜守贞卒，朝廷特起万公知济南府兼山东路安抚使，请以僧道度牒、盐引易粟赈救山东旱蝗五州。泰和七年（1207）宋金议和后致仕而薨，赠仪同三司，谥文贞，大安元年配享章宗庙廷。",
+        "bioLinks": [
+          {
+            "text": "徒单克宁",
+            "personId": "tudan-kening"
+          },
+          {
+            "text": "世宗",
+            "personId": "wanyan-yong"
+          },
+          {
+            "text": "章宗",
+            "personId": "wanyan-jing"
+          },
+          {
+            "text": "完颜守贞",
+            "personId": "wanyan-shouzhen"
+          }
+        ],
+        "tags": [
+          "金",
+          "平章政事",
+          "正直"
+        ],
+        "categories": [
+          "chancellor",
+          "minister"
+        ],
+        "primary": "chancellor",
+        "polity": [
+          "jin-chao"
+        ],
+        "gender": "male",
+        "activePlaces": [
+          "beijing",
+          "jinan"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "song",
+        "xixia",
+        "jin-chao",
+        "mongol"
+      ],
+      "aliases": [
+        "良辅"
+      ],
+      "roles": [
+        "active"
+      ]
+    },
+    {
+      "person": {
         "id": "shi-miyuan",
         "name": "史弥远",
         "display": "史弥远",
@@ -12503,6 +13169,66 @@
     },
     {
       "person": {
+        "id": "xu-ding",
+        "name": "胥鼎",
+        "display": "胥鼎",
+        "birthAccuracy": "unknown",
+        "death": 1226,
+        "deathAccuracy": "exact",
+        "birthNote": "《金史》卷一百八本传未载生年及享年。",
+        "deathNote": "《金史》卷十七《哀宗本纪上》及卷一百八本传记正大三年（1226）七月庚午，平章政事英国公胥鼎薨。",
+        "title": "南渡后以书生镇守河东、入援京畿的金末名相",
+        "bio": "胥鼎，字和之，尚书右丞胥持国之子。大定二十八年（1188）进士，累迁大理丞、右司郎中、工部侍郎，泰和六年（1206）建置急递铺文檄之制。至宁初年中都受兵，由户部尚书拜参知政事；贞祐元年（1213）改知大兴府事，次年春立法劝民间入粟赡贫，全活甚众，四月拜尚书右丞。\n\n宣宗南渡汴京后，胥鼎出镇河东、知平阳府事，连上十三事筹措军储与防务。贞祐四年（1216）正月蒙古军围平阳十余日，鼎屡战却敌并招还万余流民，朝廷乃拜为枢密副使、权尚书左丞行省平阳；及闻大军越潼关迫近京畿，鼎自率河东兵万五千并调必兰阿鲁带、徒单百家等赴援，使敌由三门集津北退。\n\n兴定元年（1217）进拜平章政事，封莘国公，疏谏休兵息民而反对征夏、伐宋，又奏请天子操大纲而委任有司，由此屡与专擅朝政的术虎高琪抵牾。兴定四年（1220）封温国公致仕，然仍频受延问国事。哀宗即位后，正大二年（1225）起复为平章政事，进封英国公，行尚书省于卫州节制大河北诸府州，招抚河朔归附者。正大三年（1226）七月庚午薨于任。史称南渡以来书生而能镇守方面者，惟胥鼎一人而已。",
+        "bioLinks": [
+          {
+            "text": "宣宗",
+            "personId": "wanyan-xun"
+          },
+          {
+            "text": "术虎高琪",
+            "personId": "zhuhu-gaoqi"
+          },
+          {
+            "text": "哀宗",
+            "personId": "wanyan-shouxu"
+          }
+        ],
+        "tags": [
+          "金",
+          "平章政事",
+          "河东防务"
+        ],
+        "categories": [
+          "chancellor",
+          "minister"
+        ],
+        "primary": "chancellor",
+        "polity": [
+          "jin-chao"
+        ],
+        "gender": "male",
+        "activePlaces": [
+          "beijing",
+          "taiyuan",
+          "kaifeng"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "song",
+        "xixia",
+        "jin-chao",
+        "mongol"
+      ],
+      "aliases": [
+        "和之"
+      ],
+      "roles": [
+        "active"
+      ]
+    },
+    {
+      "person": {
         "id": "wang-yun-yuan",
         "name": "王恽",
         "display": "王恽",
@@ -12889,58 +13615,6 @@
         "gender": "male",
         "activePlaces": [
           "beijing"
-        ],
-        "lane": ""
-      },
-      "eraIds": [
-        "song",
-        "mongol",
-        "yuan"
-      ],
-      "roles": [
-        "active"
-      ]
-    },
-    {
-      "person": {
-        "id": "wu-cheng",
-        "name": "吴澄",
-        "display": "吴澄",
-        "birth": 1249,
-        "birthAccuracy": "exact",
-        "death": 1333,
-        "deathAccuracy": "exact",
-        "title": "草庐先生",
-        "bio": "字幼清，抚州崇仁人。三岁颖悟，五岁日受千余言，夜读书至旦；既长，于经传皆习通之，知用力圣贤之学，尝举进士不中。至元十三年，盗贼蜂起，著《孝经章句》，校定诸经及《礼记》；程钜夫奉诏求贤江南，起澄至京师，未几以母老辞归。元贞初游龙兴，左丞董士选延之于家，亲执馈食，曰：「吴先生，天下士也。」荐澄有道，擢应奉翰林文字，澄即日南归；除江西儒学副提举，居三月以疾去。\n\n至大元年，召为国子监丞。澄至，旦燃烛堂上，诸生以次受业，日昃退燕居之室，执经问难者接踵而至，各因其材质反复训诱，每至夜分，寒暑不易。皇庆元年升司业，约立经学、行实、文艺、治事四教法；又言：「朱子于道问学之功居多，而陆子静以尊德性为主，学必以德性为本。」议者遂以澄为陆氏之学，澄一夕谢去。英宗即位，超迁翰林学士；有旨集善书者粉黄金为泥写浮屠藏经，澄以为福田利益与轮回之说不足示后世，请俟驾还奏之，会帝崩而止。\n\n泰定元年，初开经筵，首命澄与平章张珪、国子祭酒邓文原为讲官。至治末诏作太庙，有司疑昭穆之次，澄议古者天子七庙、庙各为宫，当考古制，有司急于行事竟如旧次。时澄已有去志，修英宗实录成而未上，即移疾不出；诏加资善大夫，赐金织文绮及钞五千贯，澄宴罢即出城登舟，驿追不及。初，所居草屋数间，程钜夫题曰草庐，学者称为草庐先生。天历三年，命次子京为抚州教授以便奉养；明年六月得疾而卒，年八十五，赠江西行省左丞、上护军，追封临川郡公，谥文正。",
-        "bioLinks": [
-          {
-            "text": "程钜夫",
-            "personId": "cheng-jufu"
-          },
-          {
-            "text": "张珪",
-            "personId": "zhang-gui"
-          },
-          {
-            "text": "邓文原",
-            "personId": "deng-wenyuan"
-          }
-        ],
-        "tags": [
-          "元"
-        ],
-        "categories": [
-          "scholar",
-          "neo-confucian"
-        ],
-        "primary": "scholar",
-        "polity": [
-          "yuan"
-        ],
-        "gender": "male",
-        "activePlaces": [
-          "beijing",
-          "nanchang"
         ],
         "lane": ""
       },
@@ -13794,46 +14468,6 @@
     },
     {
       "person": {
-        "id": "hai-shan",
-        "name": "海山",
-        "display": "元武宗海山",
-        "birth": 1281,
-        "birthAccuracy": "exact",
-        "death": 1311,
-        "deathAccuracy": "exact",
-        "title": "历钞法、行科举",
-        "bio": "海山为武宗仁惠宣孝皇帝，顺宗答剌麻八剌长子，母兴圣皇太后弘吉剌氏。《武宗本纪》记至元十八年七月十九日生。成宗大德三年，宁远王阔阔出总兵北边怠于备御，成宗命帝即军中代之；四年八月与海都军战于阔别列之地败之，十二月军至按台山，乃蛮带部落降。五年八月与海都战于迭怯里古，又于合剌合塔力战大败之，亲出阵却敌，尽获辎重。八年十月封怀宁王，赐金印，食瑞州六万五千户；十年七月逾按台山追叛王斡罗思，俘海都子察八儿家属，降王秃曲灭复叛亦败之，北边悉平。\n\n大德十一年春闻成宗崩，帝自按台山至于和林，诸王劝进。先是成宗违豫，政出中宫，仁宗与皇太后出居怀州；闻讣后哈剌哈孙定计诛阿忽台、怯烈等，挫阿难答拥立伯要真皇后之谋，遣使北迎。五月帝至上都，太后与仁宗来会，废皇后伯要真氏，执安西王阿难答等皆赐死；二十一日即皇帝位于大安阁，大赦天下，诏称自先朝肃将天威、抚军朔方殆将十年，勉徇舆情与民更始，并存恤军士、免上都大都隆兴差税三年。六月立弟爱育黎拔力八达为皇太子；追尊顺宗、成宗庙谥，定两宫次序。\n\n即位之岁蝗水并灾，帑藏渐虚。帝建行宫于旺兀察都，立宫阙为中都；九月立尚书省分理财用，御史台臣以阿合马、桑哥旧事力谏，帝仍听脱虎脱等任事。命中书、台臣遵世祖成宪，禁近侍隔越奏事。哈剌哈孙加太保、录军国重事，至大元年十二月卒。十二月改大德十二年为至大元年，诏弛山场河泊、劝农桑、兴学校、议贡举，政令得失许人上书。\n\n至大二年再立尚书省，改行省为行尚书省，颁行至大银钞，立泉府院、诸路泉货监整理泉货。帝当国日短而改作频仍，《武宗本纪》评封爵过盛、遥授官众、锡赉太隆。至大四年正月帝不豫，庚辰崩于玉德殿，在位五年，寿三十一，葬起辇谷，庙号武宗，谥仁惠宣孝。",
-        "tags": [
-          "元"
-        ],
-        "categories": [
-          "monarch"
-        ],
-        "primary": "monarch",
-        "polity": [
-          "yuan"
-        ],
-        "gender": "male",
-        "activePlaces": [
-          "mobei",
-          "shangdu-yuan",
-          "beijing"
-        ],
-        "lane": ""
-      },
-      "eraIds": [
-        "yuan"
-      ],
-      "aliases": [
-        "海山",
-        "元武宗"
-      ],
-      "roles": [
-        "active"
-      ]
-    },
-    {
-      "person": {
         "id": "bo-yan",
         "name": "伯颜",
         "display": "伯颜",
@@ -14513,6 +15147,49 @@
     },
     {
       "person": {
+        "id": "hai-shan",
+        "name": "海山",
+        "display": "元武宗海山",
+        "birth": 1281,
+        "birthAccuracy": "exact",
+        "death": 1311,
+        "deathAccuracy": "exact",
+        "title": "历钞法、行科举",
+        "bio": "海山为武宗仁惠宣孝皇帝，顺宗答剌麻八剌长子，母兴圣皇太后弘吉剌氏。《武宗本纪》记至元十八年七月十九日生。成宗大德三年，宁远王阔阔出总兵北边怠于备御，成宗命帝即军中代之；四年八月与海都军战于阔别列之地败之，十二月军至按台山，乃蛮带部落降。五年八月与海都战于迭怯里古，又于合剌合塔力战大败之，亲出阵却敌，尽获辎重。八年十月封怀宁王，赐金印，食瑞州六万五千户；十年七月逾按台山追叛王斡罗思，俘海都子察八儿家属，降王秃曲灭复叛亦败之，北边悉平。\n\n大德十一年春闻成宗崩，帝自按台山至于和林，诸王劝进。先是成宗违豫，政出中宫，仁宗与皇太后出居怀州；闻讣后哈剌哈孙定计诛阿忽台、怯烈等，挫阿难答拥立伯要真皇后之谋，遣使北迎。五月帝至上都，太后与仁宗来会，废皇后伯要真氏，执安西王阿难答等皆赐死；二十一日即皇帝位于大安阁，大赦天下，诏称自先朝肃将天威、抚军朔方殆将十年，勉徇舆情与民更始，并存恤军士、免上都大都隆兴差税三年。六月立弟爱育黎拔力八达为皇太子；追尊顺宗、成宗庙谥，定两宫次序。\n\n即位之岁蝗水并灾，帑藏渐虚。帝建行宫于旺兀察都，立宫阙为中都；九月立尚书省分理财用，御史台臣以阿合马、桑哥旧事力谏，帝仍听脱虎脱等任事。命中书、台臣遵世祖成宪，禁近侍隔越奏事。哈剌哈孙加太保、录军国重事，至大元年十二月卒。十二月改大德十二年为至大元年，诏弛山场河泊、劝农桑、兴学校、议贡举，政令得失许人上书。\n\n至大二年再立尚书省，改行省为行尚书省，颁行至大银钞，立泉府院、诸路泉货监整理泉货。帝当国日短而改作频仍，《武宗本纪》评封爵过盛、遥授官众、锡赉太隆。至大四年正月帝不豫，庚辰崩于玉德殿，在位五年，寿三十一，葬起辇谷，庙号武宗，谥仁惠宣孝。",
+        "tags": [
+          "元"
+        ],
+        "categories": [
+          "monarch"
+        ],
+        "primary": "monarch",
+        "polity": [
+          "yuan"
+        ],
+        "gender": "male",
+        "activePlaces": [
+          "mobei",
+          "shangdu-yuan",
+          "beijing"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "yuan"
+      ],
+      "aliases": [
+        "海山",
+        "元武宗"
+      ],
+      "roles": [
+        "event",
+        "active"
+      ],
+      "sampleNote": "西北诸王请和归朝",
+      "sampleYear": 1303
+    },
+    {
+      "person": {
         "id": "a-lu-hun-sa-li",
         "name": "阿鲁浑萨理",
         "display": "阿鲁浑萨理",
@@ -14616,6 +15293,61 @@
       "roles": [
         "active"
       ]
+    },
+    {
+      "person": {
+        "id": "wu-cheng",
+        "name": "吴澄",
+        "display": "吴澄",
+        "birth": 1249,
+        "birthAccuracy": "exact",
+        "death": 1333,
+        "deathAccuracy": "exact",
+        "title": "草庐先生",
+        "bio": "字幼清，抚州崇仁人。三岁颖悟，五岁日受千余言，夜读书至旦；既长，于经传皆习通之，知用力圣贤之学，尝举进士不中。至元十三年，盗贼蜂起，著《孝经章句》，校定诸经及《礼记》；程钜夫奉诏求贤江南，起澄至京师，未几以母老辞归。元贞初游龙兴，左丞董士选延之于家，亲执馈食，曰：「吴先生，天下士也。」荐澄有道，擢应奉翰林文字，澄即日南归；除江西儒学副提举，居三月以疾去。\n\n至大元年，召为国子监丞。澄至，旦燃烛堂上，诸生以次受业，日昃退燕居之室，执经问难者接踵而至，各因其材质反复训诱，每至夜分，寒暑不易。皇庆元年升司业，约立经学、行实、文艺、治事四教法；又言：「朱子于道问学之功居多，而陆子静以尊德性为主，学必以德性为本。」议者遂以澄为陆氏之学，澄一夕谢去。英宗即位，超迁翰林学士；有旨集善书者粉黄金为泥写浮屠藏经，澄以为福田利益与轮回之说不足示后世，请俟驾还奏之，会帝崩而止。\n\n泰定元年，初开经筵，首命澄与平章张珪、国子祭酒邓文原为讲官。至治末诏作太庙，有司疑昭穆之次，澄议古者天子七庙、庙各为宫，当考古制，有司急于行事竟如旧次。时澄已有去志，修英宗实录成而未上，即移疾不出；诏加资善大夫，赐金织文绮及钞五千贯，澄宴罢即出城登舟，驿追不及。初，所居草屋数间，程钜夫题曰草庐，学者称为草庐先生。天历三年，命次子京为抚州教授以便奉养；明年六月得疾而卒，年八十五，赠江西行省左丞、上护军，追封临川郡公，谥文正。",
+        "bioLinks": [
+          {
+            "text": "程钜夫",
+            "personId": "cheng-jufu"
+          },
+          {
+            "text": "张珪",
+            "personId": "zhang-gui"
+          },
+          {
+            "text": "邓文原",
+            "personId": "deng-wenyuan"
+          }
+        ],
+        "tags": [
+          "元"
+        ],
+        "categories": [
+          "scholar",
+          "neo-confucian"
+        ],
+        "primary": "scholar",
+        "polity": [
+          "yuan"
+        ],
+        "gender": "male",
+        "activePlaces": [
+          "beijing",
+          "nanchang"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "song",
+        "mongol",
+        "yuan"
+      ],
+      "roles": [
+        "event",
+        "active"
+      ],
+      "sampleNote": "吴澄定国子教法",
+      "sampleYear": 1312
     },
     {
       "person": {
@@ -16895,6 +17627,60 @@
     },
     {
       "person": {
+        "id": "wang-yu-ming",
+        "name": "王忬",
+        "display": "王忬",
+        "birthAccuracy": "unknown",
+        "death": 1560,
+        "deathAccuracy": "exact",
+        "deathNote": "《明史》卷204本传载嘉靖三十八年（1559）五月下诏狱，「明年冬，竟死西市」，即嘉靖三十九年（1560）。",
+        "title": "蓟辽总督，庚戌保通州御倭督师",
+        "bio": "王忬，字民应，太仓人，父王倬官南京兵部右侍郎。嘉靖二十年（1541）登进士，授行人，迁御史，尝劾罢东厂太监宋兴，历按湖广、顺天。\n\n嘉靖二十九年庚戌之变，俺答大举犯古北口，忬奏陈潮河川径道并疾驰通州尽徙东岸舟楫，寇果不得渡；世宗密使觇军而喜，超擢右佥都御史代守通州，寇退后请筑京师外郭及通州、张家湾城堡。三十一年改督浙江及闽海防倭，任用俞大猷、汤克宽并请筑嘉善、桐乡、慈溪等城。\n\n寻进右副都御史抚大同，移总督蓟辽、进右都御史。后因边兵入卫及练兵核查失帝眷，复为严嵩所忌；三十八年二月俺答余部由潘家口渡滦河大掠，五月被逮下诏狱。嵩父子衔其子王世贞，终批论斩，三十九年冬死西市。穆宗即位，世贞兄弟伏阙讼冤，诏复故官予恤。",
+        "bioLinks": [
+          {
+            "text": "王世贞",
+            "personId": "wang-shizhen"
+          },
+          {
+            "text": "严嵩",
+            "personId": "yan-song"
+          },
+          {
+            "text": "俞大猷",
+            "personId": "yu-dayou"
+          }
+        ],
+        "categories": [
+          "general",
+          "official"
+        ],
+        "primary": "general",
+        "polity": [
+          "ming"
+        ],
+        "gender": "male",
+        "birthPlaceId": "suzhou",
+        "activePlaces": [
+          "beijing",
+          "hangzhou"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "ming"
+      ],
+      "aliases": [
+        "王民应"
+      ],
+      "roles": [
+        "experience",
+        "active"
+      ],
+      "sampleNote": "登嘉靖二十年进士",
+      "sampleYear": 1541
+    },
+    {
+      "person": {
         "id": "anda-han",
         "name": "俺答汗",
         "display": "俺答汗",
@@ -16930,6 +17716,69 @@
       ],
       "sampleNote": "庚戌之变",
       "sampleYear": 1550
+    },
+    {
+      "person": {
+        "id": "wang-shimao",
+        "name": "王世懋",
+        "display": "王世懋",
+        "birthAccuracy": "unknown",
+        "death": 1590,
+        "deathAccuracy": "approx",
+        "deathNote": "《明史》卷287称王世懋「先世贞三年卒」；世贞卒于万历二十一年（1593），据此逆推约为万历十八年（1590）。",
+        "title": "太常少卿，善诗文世称「少美」",
+        "bio": "王世懋，字敬美，太仓人，蓟辽总督王忬次子、王世贞之弟。嘉靖三十八年（1559）登进士第，旋值父忬下狱，与兄世贞日匍匐严嵩门外及囚服遮道乞救，未果；父死后兄弟扶柩归乡，蔬食三年不入内寝。\n\n隆庆元年（1567）八月，兄弟伏阙讼父冤，得大学士徐阶相助平反复官。世懋始选南京礼部主事，后历任陕西、福建提学副使，再迁太常少卿，约于万历十八年（1590）先兄世贞三年卒。\n\n世懋好学善诗文，名亚其兄；世贞力为推引，以为胜己，李攀龙、汪道昆辈因目之为「少美」。其著述兼及诗文评、方志舆地与园艺物产，在《明史·艺文志》留有《奉常集》《艺圃撷馀》《闽部疏》《学圃杂疏》等。",
+        "bioLinks": [
+          {
+            "text": "王世贞",
+            "personId": "wang-shizhen"
+          },
+          {
+            "text": "王忬",
+            "personId": "wang-yu-ming"
+          },
+          {
+            "text": "严嵩",
+            "personId": "yan-song"
+          },
+          {
+            "text": "徐阶",
+            "personId": "xu-jie"
+          },
+          {
+            "text": "李攀龙",
+            "personId": "li-panlong"
+          }
+        ],
+        "categories": [
+          "literature",
+          "official"
+        ],
+        "primary": "literature",
+        "polity": [
+          "ming"
+        ],
+        "gender": "male",
+        "birthPlaceId": "suzhou",
+        "activePlaces": [
+          "beijing",
+          "nanjing",
+          "fuzhou"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "ming"
+      ],
+      "aliases": [
+        "王敬美"
+      ],
+      "roles": [
+        "experience",
+        "active"
+      ],
+      "sampleNote": "嘉靖三十八年成进士，遭父难救父",
+      "sampleYear": 1559
     },
     {
       "person": {
@@ -17548,6 +18397,58 @@
     },
     {
       "person": {
+        "id": "fang-kongzhao",
+        "name": "方孔炤",
+        "display": "方孔炤",
+        "birthAccuracy": "unknown",
+        "deathAccuracy": "unknown",
+        "title": "湖广巡抚，精研《周易》与边防",
+        "bio": "方孔炤，字潜夫，安徽桐城人。万历四十四年（1616）进士，天启初官兵部职方员外郎，因忤魏忠贤党崔呈秀削籍。崇祯元年（1628）复官，丁忧归里时平定桐城民变。\n\n崇祯十一年（1638）孔炤以右佥都御史巡抚湖广，败李万庆、马光玉、罗汝才于承天，八战八捷。时总理熊文灿纳张献忠降，孔炤条上八议极言主抚之失，阴厉士马备战；十二年献忠果叛，孔炤守承天、护献陵并有来家河、神通堡之捷，射中马光玉。\n\n未几部将杨世恩、罗安邦败于香油坪，督师杨嗣昌忮其抚议异己，独劾孔炤下诏狱。其子检讨方以智膝行伏阙血疏讼冤两年，乃以护陵寝功减死戍绍兴。后复官以右佥都御史屯田山东、河北，督大名、广平二监司御贼而京师已陷；南奔值马、阮乱政，遂归隐十余年而终，著《周易时论》《全边略记》。",
+        "bioLinks": [
+          {
+            "text": "张献忠",
+            "personId": "zhang-xianzhong"
+          },
+          {
+            "text": "杨嗣昌",
+            "personId": "yang-sichang"
+          },
+          {
+            "text": "方以智",
+            "personId": "fang-yizhi"
+          }
+        ],
+        "categories": [
+          "official",
+          "classics"
+        ],
+        "primary": "official",
+        "polity": [
+          "ming"
+        ],
+        "gender": "male",
+        "activePlaces": [
+          "beijing",
+          "wuchang",
+          "shaoxing"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "ming"
+      ],
+      "aliases": [
+        "方潜夫"
+      ],
+      "roles": [
+        "experience",
+        "active"
+      ],
+      "sampleNote": "登万历四十四年进士",
+      "sampleYear": 1616
+    },
+    {
+      "person": {
         "id": "nu-er-ha-chi",
         "name": "努尔哈赤",
         "display": "努尔哈赤",
@@ -17980,6 +18881,68 @@
     },
     {
       "person": {
+        "id": "fang-yizhi",
+        "name": "方以智",
+        "display": "方以智",
+        "birthAccuracy": "unknown",
+        "death": 1671,
+        "deathAccuracy": "exact",
+        "deathNote": "《清史稿》卷500本传载康熙十年（1671）赴吉安拜文信国墓，道卒。",
+        "title": "明季四公子，著《通雅》《物理小识》",
+        "bio": "方以智，字密之，安徽桐城人，明湖广巡抚方孔炤之子。年十五略能背诵群经子史，崇祯间复社、几社兴起，以智与钱澄之主桐城坛坫，并与冒襄、陈贞慧、侯方域并称「四公子」。\n\n崇祯十三年（1640）成进士授检讨，值父方孔炤被杨嗣昌劾下诏狱，以智号泣膝行持血疏讼冤，终使父得释。崇祯十七年李自成破京师，以智哭临殡宫被执，受酷刑至两髁骨见而不屈；南奔后为马士英、阮大铖所忌，遂流寓岭表卖药自隐。永历帝朱由榔立于肇庆，以智以推戴功擢右中允，扈幸梧州拜礼部侍郎、东阁大学士，旋罢相；平乐被执时舍官服趋白刃，遂祝发为僧，更名弘智、字无可，别号药地，康熙十年（1671）赴吉安拜文信国墓道卒。\n\n以智博涉天文、舆地、礼乐、律数、声音、文字、书画、医药诸学，皆考源析旨，著《通雅》《物理小识》盛行于世；三子中德、中通、中履各以史考、算学、疑义之书世其家学。",
+        "bioLinks": [
+          {
+            "text": "方孔炤",
+            "personId": "fang-kongzhao"
+          },
+          {
+            "text": "李自成",
+            "personId": "li-zicheng"
+          },
+          {
+            "text": "马士英",
+            "personId": "ma-shiying"
+          },
+          {
+            "text": "朱由榔",
+            "personId": "zhu-youlang"
+          }
+        ],
+        "categories": [
+          "thinker",
+          "science",
+          "hermit"
+        ],
+        "primary": "thinker",
+        "polity": [
+          "ming"
+        ],
+        "gender": "male",
+        "activePlaces": [
+          "beijing",
+          "guangzhou",
+          "guilin"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "ming",
+        "qing"
+      ],
+      "aliases": [
+        "方密之",
+        "无可",
+        "药地"
+      ],
+      "roles": [
+        "experience",
+        "active"
+      ],
+      "sampleNote": "中崇祯庚辰进士，血疏讼父冤",
+      "sampleYear": 1640
+    },
+    {
+      "person": {
         "id": "zhou-yanru",
         "name": "周延儒",
         "display": "周延儒",
@@ -18198,6 +19161,112 @@
       "roles": [
         "active"
       ]
+    },
+    {
+      "person": {
+        "id": "zhang-ying-qing",
+        "name": "张英",
+        "display": "张英",
+        "birthAccuracy": "unknown",
+        "death": 1708,
+        "deathAccuracy": "exact",
+        "deathNote": "《清史稿》卷267本传与卷8圣祖本纪载康熙四十七年（1708）十一月己卯卒，谥文端。",
+        "title": "康熙南书房首臣，文华殿大学士",
+        "bio": "张英，字敦复，江南桐城人。康熙六年（1667）成进士，选庶吉士，授编修，充日讲起居注官。康熙十六年圣祖设立南书房，首命英入直并赐第西安门内，词臣赐居禁城自此始。时方讨三藩，英慎密恪勤，日侍懋勤殿讲论经义，制诰多出其手；次年复与李霨、陈廷敬等力荐王士禛入直翰林。\n\n二十八年以后历工部、礼部尚书兼翰林院掌院学士，总裁国史、《一统志》《渊鉴类函》与《平定朔漠方略》。三十八年（1699）拜文华殿大学士，圣祖赞其始终敬慎有古大臣风；四十年致仕后于四十四、四十六年两次迎驾南巡，在江宁首荐廉吏陈鹏年，沮抑总督阿山加耗之议。四十七年（1708）卒，谥文端，雍正间加赠太傅并入祀贤良祠。\n\n英性情和易，致政后为《聪训斋语》《恒产琐言》以务本力田、随分知足诫子弟，又著《易经衷论》《书经衷论》《笃素堂诗文集》。四子廷瓒、张廷玉、张廷璐、廷瑑皆以科第显，自英以下四世皆为讲官。",
+        "bioLinks": [
+          {
+            "text": "张廷玉",
+            "personId": "zhang-tingyu"
+          },
+          {
+            "text": "王士禛",
+            "personId": "wang-shizhen-qing"
+          },
+          {
+            "text": "张廷璐",
+            "personId": "zhang-tinglu"
+          }
+        ],
+        "categories": [
+          "chancellor",
+          "literature"
+        ],
+        "primary": "chancellor",
+        "polity": [
+          "qing"
+        ],
+        "gender": "male",
+        "activePlaces": [
+          "beijing",
+          "nanjing"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "qing"
+      ],
+      "aliases": [
+        "张敦复"
+      ],
+      "roles": [
+        "experience",
+        "active"
+      ],
+      "sampleNote": "康熙六年进士",
+      "sampleYear": 1667
+    },
+    {
+      "person": {
+        "id": "wang-yuanqi",
+        "name": "王原祁",
+        "display": "王原祁",
+        "birth": 1642,
+        "birthAccuracy": "approx",
+        "death": 1715,
+        "deathAccuracy": "exact",
+        "birthNote": "《清史稿》卷504载康熙五十四年（1715）卒于官，年七十四（虚岁），依此逆推约生于1642年。",
+        "deathNote": "《清史稿》卷504本传载康熙五十四年（1715）卒于官。",
+        "title": "户部左侍郎，清初四王与娄东派宗匠",
+        "bio": "王原祁，字茂京，号麓台，江南太仓人，王时敏之孙。幼作山水张壁，祖父见之叹曰「此子业且出我右」，称其得黄公望形神兼备之趣。康熙九年（1670）成进士，授任县知县，行取给事中，改中允入直南书房，后任户部左侍郎。\n\n康熙间海内清晏，原祁常召入便殿奏对染翰，帝凭几观之不觉移晷，奉命鉴定内府名迹，充《书画谱》与《万寿盛典》总裁；康熙五十四年（1715）卒于官，年七十四。\n\n原祁画法承祖父王时敏亲授，于黄公望浅绛法独有心得，晚复参用吴镇墨法，评王翚画「太熟」、查士标「太生」，自居不生不熟而格调浑逸；著有《雨窗漫笔》《麓台题画稿》，门下出黄鼎、唐岱等，开娄东画派。",
+        "bioLinks": [
+          {
+            "text": "王时敏",
+            "personId": "wang-shimin"
+          },
+          {
+            "text": "王翚",
+            "personId": "wang-hui-1717"
+          }
+        ],
+        "categories": [
+          "painting",
+          "official"
+        ],
+        "primary": "painting",
+        "polity": [
+          "qing"
+        ],
+        "gender": "male",
+        "birthPlaceId": "suzhou",
+        "activePlaces": [
+          "beijing"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "ming",
+        "qing"
+      ],
+      "aliases": [
+        "王茂京",
+        "王麓台"
+      ],
+      "roles": [
+        "experience",
+        "active"
+      ],
+      "sampleNote": "康熙九年进士，授任县知县",
+      "sampleYear": 1670
     },
     {
       "person": {
@@ -18428,6 +19497,53 @@
     },
     {
       "person": {
+        "id": "zhang-tinglu",
+        "name": "张廷璐",
+        "display": "张廷璐",
+        "birthAccuracy": "unknown",
+        "deathAccuracy": "unknown",
+        "title": "礼部侍郎，两督江苏学政",
+        "bio": "张廷璐，字宝臣，安徽桐城人，大学士张英第三子、张廷玉之弟。康熙五十七年（1718）殿试一甲第二名进士及第，授翰林院编修，直南书房，迁侍讲学士。\n\n雍正元年（1723）督学河南坐事夺职，寻复起侍讲、迁詹事，并两任江苏学政；江南名士武进刘纶、长洲沈德潜皆出其门下，并致通显。雍正十一年任礼部右侍郎、转左侍郎，是年父张英本籍谕祭亦命与兄廷玉同会。\n\n乾隆九年（1744）三月廷璐以礼部左侍郎予告归乡卒，著有《咏花轩诗集》六卷。子若需、孙曾敞相继成进士任侍讲、少詹事，延续桐城张氏四世讲官之望。",
+        "bioLinks": [
+          {
+            "text": "张英",
+            "personId": "zhang-ying-qing"
+          },
+          {
+            "text": "张廷玉",
+            "personId": "zhang-tingyu"
+          }
+        ],
+        "categories": [
+          "official",
+          "literature"
+        ],
+        "primary": "official",
+        "polity": [
+          "qing"
+        ],
+        "gender": "male",
+        "activePlaces": [
+          "beijing",
+          "nanjing"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "qing"
+      ],
+      "aliases": [
+        "张宝臣"
+      ],
+      "roles": [
+        "experience",
+        "active"
+      ],
+      "sampleNote": "康熙五十七年殿试一甲二名进士",
+      "sampleYear": 1718
+    },
+    {
+      "person": {
         "id": "dai-zhen",
         "name": "戴震",
         "display": "戴震",
@@ -18582,6 +19698,45 @@
     },
     {
       "person": {
+        "id": "fang-guancheng",
+        "name": "方观承",
+        "display": "方观承",
+        "birthAccuracy": "unknown",
+        "death": 1768,
+        "deathAccuracy": "exact",
+        "deathNote": "《清史稿》卷324本传与卷13高宗本纪载乾隆三十三年（1768）八月壬申直隶总督方观承卒。",
+        "title": "直隶总督二十年，治永定河与义仓备荒",
+        "bio": "方观承，字遐谷，安徽桐城人，祖登峄官工部主事，父式济康熙四十八年进士。观承少时侨居江宁，因同宗戴名世《南山集》案祖父皆戍黑龙江，观承寄食清凉山寺、岁与兄徒步塞外省亲，因是熟知南北阨塞与民情。\n\n雍正十年（1732）为定边大将军平郡王福彭奏充记室，世宗召对赐中书衔；乾隆二年充军机处章京，累迁吏部郎中、直隶清河道。乾隆十三年迁浙江巡抚，经理海塘丈地授民；十四年擢直隶总督兼理河道，二十年加太子太保，督直隶前后二十年，于三十三年（1768）八月卒，谥恪敏。\n\n任直隶期间，观承屡改永定河下口使水行地中，并治子牙、滹沱、漳河，于天津北仓设囤加快漕运起剥，复主设义仓于乡而非城中、藏谷于民而奏实数；著有《两浙海塘通志》《畿辅义仓图》《薇香集》等。",
+        "categories": [
+          "minister",
+          "official"
+        ],
+        "primary": "minister",
+        "polity": [
+          "qing"
+        ],
+        "gender": "male",
+        "activePlaces": [
+          "nanjing",
+          "hangzhou",
+          "tianjin"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "qing"
+      ],
+      "aliases": [
+        "方遐谷"
+      ],
+      "roles": [
+        "experience"
+      ],
+      "sampleNote": "入平郡王记室，召见赐中书衔",
+      "sampleYear": 1732
+    },
+    {
+      "person": {
         "id": "weng-fanggang",
         "name": "翁方纲",
         "display": "翁方纲",
@@ -18615,6 +19770,100 @@
         "origin"
       ],
       "sampleYear": 1733
+    },
+    {
+      "person": {
+        "id": "zhang-ruoai",
+        "name": "张若霭",
+        "display": "张若霭",
+        "birthAccuracy": "unknown",
+        "death": 1746,
+        "deathAccuracy": "exact",
+        "deathNote": "《清史稿》卷288本传与卷11高宗本纪载乾隆十一年（1746）十一月予故内阁学士张若霭治丧银，是年扈西巡感疾归卒。",
+        "title": "内阁学士，军机章京兼工书画",
+        "bio": "张若霭，字晴岚，安徽桐城人，保和殿大学士张廷玉长子。雍正十一年（1733）成进士，廷试原由世宗亲定一甲三名，拆卷见其姓名而特谕廷玉；廷玉以家门盛满坚辞，乃改二甲第一名，授翰林院编修，入直南书房并充军机章京，父廷玉所得世袭伯爵亦尝屡请以若霭承袭。\n\n乾隆初，若霭累迁至内阁学士。其人雅工书画，在内廷奉命为御府所藏法书名画题品鉴别，造诣日深，著有《晴岚诗存》八卷。乾隆十一年（1746）扈从西巡途中感疾，归而卒，高宗赐治丧银并温谕张廷玉节哀；因廷玉失长子且年老，遂命次子张若澄入直南书房扶掖。",
+        "bioLinks": [
+          {
+            "text": "张廷玉",
+            "personId": "zhang-tingyu"
+          },
+          {
+            "text": "张若澄",
+            "personId": "zhang-ruocheng"
+          }
+        ],
+        "categories": [
+          "official",
+          "painting"
+        ],
+        "primary": "official",
+        "polity": [
+          "qing"
+        ],
+        "gender": "male",
+        "activePlaces": [
+          "beijing"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "qing"
+      ],
+      "aliases": [
+        "张晴岚"
+      ],
+      "roles": [
+        "experience",
+        "active"
+      ],
+      "sampleNote": "雍正十一年进士，直南书房充军机章京",
+      "sampleYear": 1733
+    },
+    {
+      "person": {
+        "id": "zhang-ruocheng",
+        "name": "张若澄",
+        "display": "张若澄",
+        "birthAccuracy": "unknown",
+        "deathAccuracy": "unknown",
+        "title": "内阁学士，直南书房兼工画",
+        "bio": "张若澄，字镜壑，安徽桐城人，大学士张廷玉次子、张若霭之弟。乾隆十年（1745）成进士，改翰林院庶吉士。\n\n乾隆十一年（1746）十一月兄若霭卒，十二月高宗以廷玉年老入直须人扶掖，特命庶吉士若澄入直南书房行走。乾隆十四年冬廷玉得请致仕并乞配享凭券，翌日遣若澄入谢，致高宗不悦而兴风波；然若澄累迁至内阁学士，亦以善画闻名，画艺亚于兄若霭。",
+        "bioLinks": [
+          {
+            "text": "张廷玉",
+            "personId": "zhang-tingyu"
+          },
+          {
+            "text": "张若霭",
+            "personId": "zhang-ruoai"
+          }
+        ],
+        "categories": [
+          "official",
+          "painting"
+        ],
+        "primary": "official",
+        "polity": [
+          "qing"
+        ],
+        "gender": "male",
+        "activePlaces": [
+          "beijing"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "qing"
+      ],
+      "aliases": [
+        "张镜壑"
+      ],
+      "roles": [
+        "experience",
+        "active"
+      ],
+      "sampleNote": "乾隆十年进士，改庶吉士",
+      "sampleYear": 1745
     },
     {
       "person": {
@@ -20238,6 +21487,70 @@
     },
     {
       "person": {
+        "id": "guo-baoyu",
+        "name": "郭宝玉",
+        "display": "郭宝玉",
+        "birthAccuracy": "unknown",
+        "deathAccuracy": "unknown",
+        "birthNote": "《元史》卷一百四十九本传未载其生年及享年。",
+        "deathNote": "《元史》卷一百四十九本传记壬午（1222）从哲别、速不台征讨后累迁断事官，卒于贺兰山，未载确切卒年。",
+        "title": "归附成吉思汗、献条画五章并从征西域的蒙古名将",
+        "bio": "郭宝玉，字玉臣，华州郑县人，唐中书令郭子仪之后，通晓天文、兵法而善骑射。金末封汾阳郡公兼猛安，引军屯定州；金廷以独吉思忠、仆散揆筑乌沙堡遭木华黎率蒙古军击败后，宝玉举军归降。\n\n木华黎引宝玉见太祖铁木真，太祖问取中原之策，宝玉建言中原势大，宜先取西南诸蕃以为凭藉；又奏请建国之初颁行新令。太祖采纳其议，遂颁《条画五章》，规定出军不得妄杀、重罪外杂犯量情笞决及蒙古、色目、汉人签军之法，授宝玉抄马都镇抚。癸酉（1213）他随木华黎攻取永清、高州，出燕南破太原、平阳诸州县。\n\n甲戌（1214）宝玉从太祖征契丹遗族，胸中流矢，帝命剖牛腹置其中而复苏。其后随太祖西征西域，连破忽章河、撏思干城、暗木河诸垒，追击乃蛮与花剌子模军至铁门、大雪山；壬午（1222）三月建言封昆仑山、大盐池神，并从先锋柘柏（哲别）、速不台收讨诸部有功，累迁断事官，后卒于贺兰山。",
+        "bioLinks": [
+          {
+            "text": "木华黎",
+            "personId": "mu-huali"
+          },
+          {
+            "text": "太祖",
+            "personId": "tie-mu-zhen"
+          },
+          {
+            "text": "柘柏",
+            "personId": "zhe-bie"
+          },
+          {
+            "text": "速不台",
+            "personId": "su-butai"
+          }
+        ],
+        "tags": [
+          "大蒙古国",
+          "西征",
+          "条画五章"
+        ],
+        "categories": [
+          "general",
+          "strategist",
+          "founding"
+        ],
+        "primary": "general",
+        "polity": [
+          "mongol"
+        ],
+        "gender": "male",
+        "activePlaces": [
+          "mobei",
+          "beijing",
+          "taiyuan"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "song",
+        "xixia",
+        "jin-chao",
+        "mongol"
+      ],
+      "aliases": [
+        "玉臣"
+      ],
+      "roles": [
+        "active"
+      ]
+    },
+    {
+      "person": {
         "id": "luo-pin",
         "name": "罗聘",
         "display": "罗聘",
@@ -20426,6 +21739,73 @@
     },
     {
       "person": {
+        "id": "wanyan-shouzhen",
+        "name": "完颜守贞",
+        "display": "完颜守贞",
+        "birthAccuracy": "unknown",
+        "deathAccuracy": "unknown",
+        "birthNote": "《金史》卷七十三本传未载生年及享年。",
+        "deathNote": "《金史》卷七十三本传记移知济南府卒；卷九十五《张万公传》记泰和六年（1206）因先任完颜守贞已卒而起万公代镇，未载确切卒年。",
+        "title": "裁订明昌礼乐刑政、为胥持国排挤而罢的金章宗朝贤相",
+        "bio": "完颜守贞，本名左靥，开国元勋完颜希尹之孙。贞元二年（1154）袭祖谋克，大定初历充符宝祗候、彰德军节度副使及北京、上京留守；后坐部内娶妻杖除名，复起为西京、中都左警巡使与大兴府同知。世宗爱其刚直，称其「又有材能，全胜其兄守道」。\n\n大定二十九年（1189）章宗即位，召授刑部尚书兼右谏议大夫，偕修起居注张暐奏复谏官、史官随朝侍立之制；使宋还朝后拜参知政事，进尚书左丞。明昌三年（1192）旱灾时尝赞参知政事张万公请上引咎自责之议，旋以旱引咎辞职，出知东平府、改西京留守。明昌四年（1193）复召拜平章政事，封萧国公。\n\n守贞读书通律令、明习国朝故事，金初以来礼乐刑政多沿辽宋旧制、杂乱无贯，至是仪式条约多经守贞裁订，明昌清明之治多其力。他又力请监察御史纯用进士、裁减经童科以清流品，并礼接正人，时有「冷岩十俊」出其门。明昌五年（1194）因高陀斡狱事与李妃、胥持国一党抵牾，被疑结援养交而罢知济南府，寻解职；承安年间降授河中防御使、节度使，晚年南鄙用兵复移知济南府而卒，谥曰肃。后赵秉文入翰林奏论君子小人，犹直指故相守贞为君子、胥持国为小人。",
+        "bioLinks": [
+          {
+            "text": "完颜希尹",
+            "personId": "wanyan-xiyin"
+          },
+          {
+            "text": "世宗",
+            "personId": "wanyan-yong"
+          },
+          {
+            "text": "章宗",
+            "personId": "wanyan-jing"
+          },
+          {
+            "text": "张万公",
+            "personId": "zhang-wangong"
+          },
+          {
+            "text": "赵秉文",
+            "personId": "zhao-bingwen"
+          }
+        ],
+        "tags": [
+          "金",
+          "平章政事",
+          "明昌之治"
+        ],
+        "categories": [
+          "chancellor",
+          "minister",
+          "royal-kin"
+        ],
+        "primary": "chancellor",
+        "polity": [
+          "jin-chao"
+        ],
+        "gender": "male",
+        "activePlaces": [
+          "beijing",
+          "datong",
+          "jinan"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "song",
+        "xixia",
+        "jin-chao"
+      ],
+      "aliases": [
+        "完颜左靥"
+      ],
+      "roles": [
+        "active"
+      ]
+    },
+    {
+      "person": {
         "id": "xiao-hanjianu",
         "name": "萧韩家奴",
         "display": "萧韩家奴",
@@ -20505,6 +21885,62 @@
       ],
       "aliases": [
         "昌榖"
+      ],
+      "roles": [
+        "active"
+      ]
+    },
+    {
+      "person": {
+        "id": "yelv-ahai",
+        "name": "耶律阿海",
+        "display": "耶律阿海",
+        "birthAccuracy": "unknown",
+        "deathAccuracy": "unknown",
+        "birthNote": "《元史》卷一百五十本传未载生年，仅记薨年七十三而未系卒年。",
+        "deathNote": "《元史》卷一百五十本传记留监寻斯干城后「以疾薨于位，年七十三」，未载确切卒年。",
+        "title": "预班朱尼河之盟、拜太师并留镇寻斯干的大蒙古国元勋",
+        "bio": "耶律阿海，辽之故族，父脱迭儿仕金为尚书奏事官。阿海勇略过人、善骑射且通诸国语。金末奉使王可汗时，见太祖铁木真姿貌异常，遂进言金廷不治戎备而亡可立待，并以弟耶律秃花为质入直宿卫，自己留侍太祖参预军谋。\n\n王可汗叛盟后，阿海兄弟预饮辨屯河水为盟，力战破王可汗，金廷因拘其家属，阿海攻战愈厉。丙寅年（1206）太祖即大汗位后，辛未（1211）敕左帅阇别（哲别）南下略地，以阿海为先锋破乌沙堡、鏖战宣平浍河、出居庸关；癸酉（1213）拔宣德、德兴，阿海奏言「好生乃圣人之大德」，劝太祖兴创之始止杀掠以安人心，并取回被拘妻子。\n\n甲戌（1214）金主南迁汴京，阿海以功拜太师、行中书省事，朝廷令秃花从木华黎经略中原，而命阿海随太祖西征西域。攻下蒲华、寻斯干（撒麻耳干）等城后，阿海留任监守寻斯干城、专任抚绥，后以疾薨于任，年七十三。元世祖至元十年追封忠武公。",
+        "bioLinks": [
+          {
+            "text": "太祖",
+            "personId": "tie-mu-zhen"
+          },
+          {
+            "text": "阇别",
+            "personId": "zhe-bie"
+          },
+          {
+            "text": "木华黎",
+            "personId": "mu-huali"
+          }
+        ],
+        "tags": [
+          "大蒙古国",
+          "班朱尼河",
+          "太师"
+        ],
+        "categories": [
+          "general",
+          "chancellor",
+          "founding"
+        ],
+        "primary": "general",
+        "polity": [
+          "mongol"
+        ],
+        "gender": "male",
+        "activePlaces": [
+          "mobei",
+          "beijing"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "song",
+        "xixia",
+        "jin-chao",
+        "mongol"
       ],
       "roles": [
         "active"
@@ -20679,7 +22115,10 @@
     "yuanqu-sidajia",
     "lidai-fuzheng-dachen",
     "yuanchu-mingchen",
-    "qingdai-mingjiang"
+    "qingdai-mingjiang",
+    "taicang-wangshi",
+    "tongcheng-fangshi",
+    "tongcheng-zhangshi"
   ],
   "collectionRecords": [
     {
@@ -23661,10 +25100,6 @@
       "proseLinks": {
         "summary": [
           {
-            "text": "张衡",
-            "personId": "zhang-heng"
-          },
-          {
             "text": "刘徽",
             "personId": "liu-hui"
           },
@@ -25155,6 +26590,650 @@
           "lane": ""
         }
       ]
+    },
+    {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "王忬",
+            "personId": "wang-yu-ming"
+          },
+          {
+            "text": "严嵩",
+            "personId": "yan-song"
+          },
+          {
+            "text": "王世贞",
+            "personId": "wang-shizhen"
+          },
+          {
+            "text": "王世懋",
+            "personId": "wang-shimao"
+          },
+          {
+            "text": "王锡爵",
+            "personId": "wang-xijue"
+          },
+          {
+            "text": "王时敏",
+            "personId": "wang-shimin"
+          },
+          {
+            "text": "王原祁",
+            "personId": "wang-yuanqi"
+          },
+          {
+            "text": "王鉴",
+            "personId": "wang-jian-taicang"
+          }
+        ]
+      },
+      "contractVersion": 1,
+      "id": "taicang-wangshi",
+      "name": "太仓王氏",
+      "aliases": [
+        "娄东王氏",
+        "太仓州王氏"
+      ],
+      "category": "era",
+      "summary": "太仓王氏为明清江南第一等衣冠文苑望族：明嘉靖、万历间，王忬以督师御倭戍边而遭严嵩构陷，子王世贞、王世懋伏阙雪冤并主盟后七子文坛，同里王锡爵则由翰林抗张居正夺情入为万历首辅；鼎革之后，锡爵孙王时敏、曾孙王原祁与世贞曾孙王鉴齐列「清初四王」，将门阀清望转化为正统山水画宗。",
+      "tags": [
+        "世家大族",
+        "江南"
+      ],
+      "views": [
+        "overview",
+        "members",
+        "timeline",
+        "relations",
+        "events",
+        "works"
+      ],
+      "listType": "curated",
+      "dynasties": [
+        "ming",
+        "qing"
+      ],
+      "memberSearchTerms": [
+        "王忬",
+        "王民应",
+        "王世贞",
+        "王世懋",
+        "王敬美",
+        "王锡爵",
+        "王时敏",
+        "王逊之",
+        "王烟客",
+        "王鉴",
+        "王圆照",
+        "王原祁",
+        "王茂京",
+        "王麓台",
+        "朱厚熜",
+        "明世宗朱厚熜",
+        "严嵩",
+        "徐阶",
+        "子升",
+        "李攀龙",
+        "归有光",
+        "朱翊钧",
+        "明神宗朱翊钧",
+        "申时行",
+        "汝默",
+        "袁宏道",
+        "玄烨",
+        "康熙",
+        "清圣祖",
+        "王翚",
+        "王石谷"
+      ],
+      "memberIds": [
+        "wang-yu-ming",
+        "wang-shizhen",
+        "wang-shimao",
+        "wang-xijue",
+        "wang-shimin",
+        "wang-jian-taicang",
+        "wang-yuanqi"
+      ],
+      "memberCount": 7,
+      "featuredMembers": [
+        {
+          "id": "wang-shimao",
+          "name": "王世懋",
+          "display": "王世懋",
+          "birthAccuracy": "unknown",
+          "death": 1590,
+          "deathAccuracy": "approx",
+          "deathNote": "《明史》卷287称王世懋「先世贞三年卒」；世贞卒于万历二十一年（1593），据此逆推约为万历十八年（1590）。",
+          "title": "太常少卿，善诗文世称「少美」",
+          "bio": "王世懋，字敬美，太仓人，蓟辽总督王忬次子、王世贞之弟。嘉靖三十八年（1559）登进士第，旋值父忬下狱，与兄世贞日匍匐严嵩门外及囚服遮道乞救，未果；父死后兄弟扶柩归乡，蔬食三年不入内寝。\n\n隆庆元年（1567）八月，兄弟伏阙讼父冤，得大学士徐阶相助平反复官。世懋始选南京礼部主事，后历任陕西、福建提学副使，再迁太常少卿，约于万历十八年（1590）先兄世贞三年卒。\n\n世懋好学善诗文，名亚其兄；世贞力为推引，以为胜己，李攀龙、汪道昆辈因目之为「少美」。其著述兼及诗文评、方志舆地与园艺物产，在《明史·艺文志》留有《奉常集》《艺圃撷馀》《闽部疏》《学圃杂疏》等。",
+          "bioLinks": [
+            {
+              "text": "王世贞",
+              "personId": "wang-shizhen"
+            },
+            {
+              "text": "王忬",
+              "personId": "wang-yu-ming"
+            },
+            {
+              "text": "严嵩",
+              "personId": "yan-song"
+            },
+            {
+              "text": "徐阶",
+              "personId": "xu-jie"
+            },
+            {
+              "text": "李攀龙",
+              "personId": "li-panlong"
+            }
+          ],
+          "categories": [
+            "literature",
+            "official"
+          ],
+          "primary": "literature",
+          "polity": [
+            "ming"
+          ],
+          "gender": "male",
+          "birthPlaceId": "suzhou",
+          "activePlaces": [
+            "beijing",
+            "nanjing",
+            "fuzhou"
+          ],
+          "lane": ""
+        },
+        {
+          "id": "wang-shimin",
+          "name": "王时敏",
+          "display": "王时敏",
+          "birth": 1592,
+          "birthAccuracy": "approx",
+          "death": 1680,
+          "deathAccuracy": "exact",
+          "birthNote": "《清史稿》卷504载康熙十九年（1680）卒，年八十九（虚岁），依此逆推约生于1592年。",
+          "deathNote": "《清史稿》卷504本传载康熙十九年（1680）卒。",
+          "title": "清初四王之首，一代画苑领袖",
+          "bio": "王时敏，字逊之，号烟客，江南太仓人，明大学士王锡爵之孙。锡爵晚年抱孙甚钟爱，为构别业并广收名迹，少时又亲炙董其昌而得其真传；以祖荫官至太常寺少卿。\n\n明清鼎革后，时敏家居不出，以名德重于当世。其山水画学尤深契黄公望墨法，暮年益臻神化，著有《奉常家训》一卷，康熙十九年（1680）卒，年八十九。\n\n时敏爱才若渴，四方工画者踵接于门，既与同族王鉴砥砺画学，又识拔常熟王翚延馆西田、携游江南北遍观秘本，复亲授其孙王原祁浅绛之法，奠定清初正统山水「四王」画派格局。",
+          "bioLinks": [
+            {
+              "text": "王锡爵",
+              "personId": "wang-xijue"
+            },
+            {
+              "text": "董其昌",
+              "personId": "dong-qichang"
+            },
+            {
+              "text": "王鉴",
+              "personId": "wang-jian-taicang"
+            },
+            {
+              "text": "王翚",
+              "personId": "wang-hui-1717"
+            },
+            {
+              "text": "王原祁",
+              "personId": "wang-yuanqi"
+            }
+          ],
+          "categories": [
+            "painting",
+            "scholar"
+          ],
+          "primary": "painting",
+          "polity": [
+            "qing"
+          ],
+          "gender": "male",
+          "birthPlaceId": "suzhou",
+          "lane": ""
+        },
+        {
+          "id": "wang-yuanqi",
+          "name": "王原祁",
+          "display": "王原祁",
+          "birth": 1642,
+          "birthAccuracy": "approx",
+          "death": 1715,
+          "deathAccuracy": "exact",
+          "birthNote": "《清史稿》卷504载康熙五十四年（1715）卒于官，年七十四（虚岁），依此逆推约生于1642年。",
+          "deathNote": "《清史稿》卷504本传载康熙五十四年（1715）卒于官。",
+          "title": "户部左侍郎，清初四王与娄东派宗匠",
+          "bio": "王原祁，字茂京，号麓台，江南太仓人，王时敏之孙。幼作山水张壁，祖父见之叹曰「此子业且出我右」，称其得黄公望形神兼备之趣。康熙九年（1670）成进士，授任县知县，行取给事中，改中允入直南书房，后任户部左侍郎。\n\n康熙间海内清晏，原祁常召入便殿奏对染翰，帝凭几观之不觉移晷，奉命鉴定内府名迹，充《书画谱》与《万寿盛典》总裁；康熙五十四年（1715）卒于官，年七十四。\n\n原祁画法承祖父王时敏亲授，于黄公望浅绛法独有心得，晚复参用吴镇墨法，评王翚画「太熟」、查士标「太生」，自居不生不熟而格调浑逸；著有《雨窗漫笔》《麓台题画稿》，门下出黄鼎、唐岱等，开娄东画派。",
+          "bioLinks": [
+            {
+              "text": "王时敏",
+              "personId": "wang-shimin"
+            },
+            {
+              "text": "王翚",
+              "personId": "wang-hui-1717"
+            }
+          ],
+          "categories": [
+            "painting",
+            "official"
+          ],
+          "primary": "painting",
+          "polity": [
+            "qing"
+          ],
+          "gender": "male",
+          "birthPlaceId": "suzhou",
+          "activePlaces": [
+            "beijing"
+          ],
+          "lane": ""
+        }
+      ]
+    },
+    {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "方孔炤",
+            "personId": "fang-kongzhao"
+          },
+          {
+            "text": "张献忠",
+            "personId": "zhang-xianzhong"
+          },
+          {
+            "text": "方以智",
+            "personId": "fang-yizhi"
+          },
+          {
+            "text": "方苞",
+            "personId": "fang-bao"
+          },
+          {
+            "text": "方观承",
+            "personId": "fang-guancheng"
+          }
+        ]
+      },
+      "contractVersion": 1,
+      "id": "tongcheng-fangshi",
+      "name": "桐城方氏",
+      "aliases": [
+        "龙眠方氏",
+        "安徽桐城方氏"
+      ],
+      "category": "era",
+      "summary": "桐城方氏横跨明清易代之际而家学殊途同归：明末方孔炤守承天遏张献忠，子方以智血疏救父、甲申不屈并著《通雅》《物理小识》开实学先声；入清后《南山集》狱起，方苞与方观承祖孙同遭族祸，却终分别崛起为「桐城派」古文宗师与督直二十年的治水名臣。",
+      "tags": [
+        "世家大族",
+        "江南"
+      ],
+      "views": [
+        "overview",
+        "members",
+        "timeline",
+        "relations",
+        "events",
+        "works"
+      ],
+      "listType": "curated",
+      "dynasties": [
+        "ming",
+        "qing"
+      ],
+      "memberSearchTerms": [
+        "方孔炤",
+        "方潜夫",
+        "方以智",
+        "方密之",
+        "无可",
+        "药地",
+        "方苞",
+        "灵皋",
+        "望溪",
+        "方观承",
+        "方遐谷",
+        "杨嗣昌",
+        "张献忠",
+        "朱由榔",
+        "永历帝朱由榔",
+        "永明王",
+        "马士英",
+        "瑶草",
+        "玄烨",
+        "康熙",
+        "清圣祖",
+        "胤禛",
+        "雍正",
+        "清世宗",
+        "弘历",
+        "乾隆",
+        "清高宗",
+        "李光地",
+        "姚鼐",
+        "姬传",
+        "惜抱",
+        "姚惜抱"
+      ],
+      "memberIds": [
+        "fang-kongzhao",
+        "fang-yizhi",
+        "fang-bao",
+        "fang-guancheng"
+      ],
+      "memberCount": 4,
+      "featuredMembers": [
+        {
+          "id": "fang-kongzhao",
+          "name": "方孔炤",
+          "display": "方孔炤",
+          "birthAccuracy": "unknown",
+          "deathAccuracy": "unknown",
+          "title": "湖广巡抚，精研《周易》与边防",
+          "bio": "方孔炤，字潜夫，安徽桐城人。万历四十四年（1616）进士，天启初官兵部职方员外郎，因忤魏忠贤党崔呈秀削籍。崇祯元年（1628）复官，丁忧归里时平定桐城民变。\n\n崇祯十一年（1638）孔炤以右佥都御史巡抚湖广，败李万庆、马光玉、罗汝才于承天，八战八捷。时总理熊文灿纳张献忠降，孔炤条上八议极言主抚之失，阴厉士马备战；十二年献忠果叛，孔炤守承天、护献陵并有来家河、神通堡之捷，射中马光玉。\n\n未几部将杨世恩、罗安邦败于香油坪，督师杨嗣昌忮其抚议异己，独劾孔炤下诏狱。其子检讨方以智膝行伏阙血疏讼冤两年，乃以护陵寝功减死戍绍兴。后复官以右佥都御史屯田山东、河北，督大名、广平二监司御贼而京师已陷；南奔值马、阮乱政，遂归隐十余年而终，著《周易时论》《全边略记》。",
+          "bioLinks": [
+            {
+              "text": "张献忠",
+              "personId": "zhang-xianzhong"
+            },
+            {
+              "text": "杨嗣昌",
+              "personId": "yang-sichang"
+            },
+            {
+              "text": "方以智",
+              "personId": "fang-yizhi"
+            }
+          ],
+          "categories": [
+            "official",
+            "classics"
+          ],
+          "primary": "official",
+          "polity": [
+            "ming"
+          ],
+          "gender": "male",
+          "activePlaces": [
+            "beijing",
+            "wuchang",
+            "shaoxing"
+          ],
+          "lane": ""
+        },
+        {
+          "id": "fang-yizhi",
+          "name": "方以智",
+          "display": "方以智",
+          "birthAccuracy": "unknown",
+          "death": 1671,
+          "deathAccuracy": "exact",
+          "deathNote": "《清史稿》卷500本传载康熙十年（1671）赴吉安拜文信国墓，道卒。",
+          "title": "明季四公子，著《通雅》《物理小识》",
+          "bio": "方以智，字密之，安徽桐城人，明湖广巡抚方孔炤之子。年十五略能背诵群经子史，崇祯间复社、几社兴起，以智与钱澄之主桐城坛坫，并与冒襄、陈贞慧、侯方域并称「四公子」。\n\n崇祯十三年（1640）成进士授检讨，值父方孔炤被杨嗣昌劾下诏狱，以智号泣膝行持血疏讼冤，终使父得释。崇祯十七年李自成破京师，以智哭临殡宫被执，受酷刑至两髁骨见而不屈；南奔后为马士英、阮大铖所忌，遂流寓岭表卖药自隐。永历帝朱由榔立于肇庆，以智以推戴功擢右中允，扈幸梧州拜礼部侍郎、东阁大学士，旋罢相；平乐被执时舍官服趋白刃，遂祝发为僧，更名弘智、字无可，别号药地，康熙十年（1671）赴吉安拜文信国墓道卒。\n\n以智博涉天文、舆地、礼乐、律数、声音、文字、书画、医药诸学，皆考源析旨，著《通雅》《物理小识》盛行于世；三子中德、中通、中履各以史考、算学、疑义之书世其家学。",
+          "bioLinks": [
+            {
+              "text": "方孔炤",
+              "personId": "fang-kongzhao"
+            },
+            {
+              "text": "李自成",
+              "personId": "li-zicheng"
+            },
+            {
+              "text": "马士英",
+              "personId": "ma-shiying"
+            },
+            {
+              "text": "朱由榔",
+              "personId": "zhu-youlang"
+            }
+          ],
+          "categories": [
+            "thinker",
+            "science",
+            "hermit"
+          ],
+          "primary": "thinker",
+          "polity": [
+            "ming"
+          ],
+          "gender": "male",
+          "activePlaces": [
+            "beijing",
+            "guangzhou",
+            "guilin"
+          ],
+          "lane": ""
+        },
+        {
+          "id": "fang-guancheng",
+          "name": "方观承",
+          "display": "方观承",
+          "birthAccuracy": "unknown",
+          "death": 1768,
+          "deathAccuracy": "exact",
+          "deathNote": "《清史稿》卷324本传与卷13高宗本纪载乾隆三十三年（1768）八月壬申直隶总督方观承卒。",
+          "title": "直隶总督二十年，治永定河与义仓备荒",
+          "bio": "方观承，字遐谷，安徽桐城人，祖登峄官工部主事，父式济康熙四十八年进士。观承少时侨居江宁，因同宗戴名世《南山集》案祖父皆戍黑龙江，观承寄食清凉山寺、岁与兄徒步塞外省亲，因是熟知南北阨塞与民情。\n\n雍正十年（1732）为定边大将军平郡王福彭奏充记室，世宗召对赐中书衔；乾隆二年充军机处章京，累迁吏部郎中、直隶清河道。乾隆十三年迁浙江巡抚，经理海塘丈地授民；十四年擢直隶总督兼理河道，二十年加太子太保，督直隶前后二十年，于三十三年（1768）八月卒，谥恪敏。\n\n任直隶期间，观承屡改永定河下口使水行地中，并治子牙、滹沱、漳河，于天津北仓设囤加快漕运起剥，复主设义仓于乡而非城中、藏谷于民而奏实数；著有《两浙海塘通志》《畿辅义仓图》《薇香集》等。",
+          "categories": [
+            "minister",
+            "official"
+          ],
+          "primary": "minister",
+          "polity": [
+            "qing"
+          ],
+          "gender": "male",
+          "activePlaces": [
+            "nanjing",
+            "hangzhou",
+            "tianjin"
+          ],
+          "lane": ""
+        }
+      ]
+    },
+    {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "张英",
+            "personId": "zhang-ying-qing"
+          },
+          {
+            "text": "张廷玉",
+            "personId": "zhang-tingyu"
+          },
+          {
+            "text": "张廷璐",
+            "personId": "zhang-tinglu"
+          },
+          {
+            "text": "张若霭",
+            "personId": "zhang-ruoai"
+          },
+          {
+            "text": "张若澄",
+            "personId": "zhang-ruocheng"
+          },
+          {
+            "text": "军机处",
+            "kind": "concept",
+            "id": "junjichu-zouzhe"
+          }
+        ]
+      },
+      "contractVersion": 1,
+      "id": "tongcheng-zhangshi",
+      "name": "桐城张氏",
+      "aliases": [
+        "安徽桐城张氏"
+      ],
+      "category": "era",
+      "summary": "桐城张氏为清代汉族门阀之冠，「父子双宰相」张英、张廷玉相继入直南书房、军机处而辅政康雍乾三朝，张廷玉更成为有清一代唯一配享太庙的汉大臣；一门自张英以下四世皆为讲官，张廷璐两督江苏学政拔识沈德潜等名士，张若霭、张若澄兄弟复以南书房词臣兼擅书画，盛极一时。",
+      "tags": [
+        "世家大族",
+        "江南"
+      ],
+      "views": [
+        "overview",
+        "members",
+        "timeline",
+        "relations",
+        "events",
+        "works"
+      ],
+      "listType": "curated",
+      "dynasties": [
+        "qing"
+      ],
+      "memberSearchTerms": [
+        "张英",
+        "张敦复",
+        "张廷玉",
+        "张廷璐",
+        "张宝臣",
+        "张若霭",
+        "张晴岚",
+        "张若澄",
+        "张镜壑",
+        "玄烨",
+        "康熙",
+        "清圣祖",
+        "胤禛",
+        "雍正",
+        "清世宗",
+        "弘历",
+        "乾隆",
+        "清高宗",
+        "鄂尔泰",
+        "刘统勋",
+        "王士禛",
+        "王士禎",
+        "王士祯",
+        "王士正",
+        "贻上",
+        "渔洋山人"
+      ],
+      "memberIds": [
+        "zhang-ying-qing",
+        "zhang-tingyu",
+        "zhang-tinglu",
+        "zhang-ruoai",
+        "zhang-ruocheng"
+      ],
+      "memberCount": 5,
+      "featuredMembers": [
+        {
+          "id": "zhang-ying-qing",
+          "name": "张英",
+          "display": "张英",
+          "birthAccuracy": "unknown",
+          "death": 1708,
+          "deathAccuracy": "exact",
+          "deathNote": "《清史稿》卷267本传与卷8圣祖本纪载康熙四十七年（1708）十一月己卯卒，谥文端。",
+          "title": "康熙南书房首臣，文华殿大学士",
+          "bio": "张英，字敦复，江南桐城人。康熙六年（1667）成进士，选庶吉士，授编修，充日讲起居注官。康熙十六年圣祖设立南书房，首命英入直并赐第西安门内，词臣赐居禁城自此始。时方讨三藩，英慎密恪勤，日侍懋勤殿讲论经义，制诰多出其手；次年复与李霨、陈廷敬等力荐王士禛入直翰林。\n\n二十八年以后历工部、礼部尚书兼翰林院掌院学士，总裁国史、《一统志》《渊鉴类函》与《平定朔漠方略》。三十八年（1699）拜文华殿大学士，圣祖赞其始终敬慎有古大臣风；四十年致仕后于四十四、四十六年两次迎驾南巡，在江宁首荐廉吏陈鹏年，沮抑总督阿山加耗之议。四十七年（1708）卒，谥文端，雍正间加赠太傅并入祀贤良祠。\n\n英性情和易，致政后为《聪训斋语》《恒产琐言》以务本力田、随分知足诫子弟，又著《易经衷论》《书经衷论》《笃素堂诗文集》。四子廷瓒、张廷玉、张廷璐、廷瑑皆以科第显，自英以下四世皆为讲官。",
+          "bioLinks": [
+            {
+              "text": "张廷玉",
+              "personId": "zhang-tingyu"
+            },
+            {
+              "text": "王士禛",
+              "personId": "wang-shizhen-qing"
+            },
+            {
+              "text": "张廷璐",
+              "personId": "zhang-tinglu"
+            }
+          ],
+          "categories": [
+            "chancellor",
+            "literature"
+          ],
+          "primary": "chancellor",
+          "polity": [
+            "qing"
+          ],
+          "gender": "male",
+          "activePlaces": [
+            "beijing",
+            "nanjing"
+          ],
+          "lane": ""
+        },
+        {
+          "id": "zhang-tinglu",
+          "name": "张廷璐",
+          "display": "张廷璐",
+          "birthAccuracy": "unknown",
+          "deathAccuracy": "unknown",
+          "title": "礼部侍郎，两督江苏学政",
+          "bio": "张廷璐，字宝臣，安徽桐城人，大学士张英第三子、张廷玉之弟。康熙五十七年（1718）殿试一甲第二名进士及第，授翰林院编修，直南书房，迁侍讲学士。\n\n雍正元年（1723）督学河南坐事夺职，寻复起侍讲、迁詹事，并两任江苏学政；江南名士武进刘纶、长洲沈德潜皆出其门下，并致通显。雍正十一年任礼部右侍郎、转左侍郎，是年父张英本籍谕祭亦命与兄廷玉同会。\n\n乾隆九年（1744）三月廷璐以礼部左侍郎予告归乡卒，著有《咏花轩诗集》六卷。子若需、孙曾敞相继成进士任侍讲、少詹事，延续桐城张氏四世讲官之望。",
+          "bioLinks": [
+            {
+              "text": "张英",
+              "personId": "zhang-ying-qing"
+            },
+            {
+              "text": "张廷玉",
+              "personId": "zhang-tingyu"
+            }
+          ],
+          "categories": [
+            "official",
+            "literature"
+          ],
+          "primary": "official",
+          "polity": [
+            "qing"
+          ],
+          "gender": "male",
+          "activePlaces": [
+            "beijing",
+            "nanjing"
+          ],
+          "lane": ""
+        },
+        {
+          "id": "zhang-ruoai",
+          "name": "张若霭",
+          "display": "张若霭",
+          "birthAccuracy": "unknown",
+          "death": 1746,
+          "deathAccuracy": "exact",
+          "deathNote": "《清史稿》卷288本传与卷11高宗本纪载乾隆十一年（1746）十一月予故内阁学士张若霭治丧银，是年扈西巡感疾归卒。",
+          "title": "内阁学士，军机章京兼工书画",
+          "bio": "张若霭，字晴岚，安徽桐城人，保和殿大学士张廷玉长子。雍正十一年（1733）成进士，廷试原由世宗亲定一甲三名，拆卷见其姓名而特谕廷玉；廷玉以家门盛满坚辞，乃改二甲第一名，授翰林院编修，入直南书房并充军机章京，父廷玉所得世袭伯爵亦尝屡请以若霭承袭。\n\n乾隆初，若霭累迁至内阁学士。其人雅工书画，在内廷奉命为御府所藏法书名画题品鉴别，造诣日深，著有《晴岚诗存》八卷。乾隆十一年（1746）扈从西巡途中感疾，归而卒，高宗赐治丧银并温谕张廷玉节哀；因廷玉失长子且年老，遂命次子张若澄入直南书房扶掖。",
+          "bioLinks": [
+            {
+              "text": "张廷玉",
+              "personId": "zhang-tingyu"
+            },
+            {
+              "text": "张若澄",
+              "personId": "zhang-ruocheng"
+            }
+          ],
+          "categories": [
+            "official",
+            "painting"
+          ],
+          "primary": "official",
+          "polity": [
+            "qing"
+          ],
+          "gender": "male",
+          "activePlaces": [
+            "beijing"
+          ],
+          "lane": ""
+        }
+      ]
     }
   ],
   "eraBreakdown": [
@@ -25186,6 +27265,11 @@
     {
       "eraId": "three-kingdoms",
       "eraName": "三国",
+      "eventCount": 0
+    },
+    {
+      "eraId": "western-jin",
+      "eraName": "西晋",
       "eventCount": 0
     },
     {
@@ -25226,7 +27310,7 @@
     {
       "eraId": "song",
       "eraName": "宋",
-      "eventCount": 17
+      "eventCount": 19
     },
     {
       "eraId": "xixia",
@@ -25241,12 +27325,12 @@
     {
       "eraId": "mongol",
       "eraName": "大蒙古国",
-      "eventCount": 7
+      "eventCount": 8
     },
     {
       "eraId": "yuan",
       "eraName": "元",
-      "eventCount": 18
+      "eventCount": 22
     },
     {
       "eraId": "ming",

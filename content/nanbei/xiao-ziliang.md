@@ -28,6 +28,17 @@ sources:
   - work: 南齐书
     part: 竟陵文宣王子良传
     kind: classic
+works:
+  - id: xiao-ziliang-sibu-yaolue
+    title: 四部要略
+    kind: book
+    year: 487
+    yearAccuracy: exact
+    note: 永明五年（487）萧子良正位司徒，移居鸡笼山邸，集学士抄五经、百家，依《皇览》例编为《四部要略》千卷。
+    sources:
+      - work: 南齐书
+        part: 竟陵文宣王子良传
+        kind: classic
 experiences:
   - id: xiao-ziliang-xi
     label: 开西邸集士

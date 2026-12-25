@@ -140,7 +140,8 @@
   ],
   "events": [],
   "collections": [
-    "songci-mingjia"
+    "songci-mingjia",
+    "xiangzhou-hanshi"
   ],
   "aliases": [
     "晏同叔",
@@ -279,6 +280,13 @@
       "kind": "classic"
     }
   ],
+  "familyLinks": [
+    {
+      "collectionId": "xiangzhou-hanshi",
+      "kind": "related",
+      "role": "荐举：晏殊识拔韩琦于科第，后于陕西和议持论相异"
+    }
+  ],
   "bioLinks": [
     {
       "text": "宋仁宗",
@@ -312,6 +320,11 @@
         "text": "西夏",
         "kind": "era",
         "id": "xixia"
+      },
+      {
+        "text": "枢密使",
+        "kind": "concept",
+        "id": "shumishi-fanzhen"
       }
     ]
   }

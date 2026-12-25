@@ -1139,6 +1139,22 @@
     {
       "id": "wei-dazhong",
       "lane": "chancellor"
+    },
+    {
+      "id": "wang-yu-ming",
+      "lane": "general"
+    },
+    {
+      "id": "wang-shimao",
+      "lane": "literati"
+    },
+    {
+      "id": "fang-kongzhao",
+      "lane": "chancellor"
+    },
+    {
+      "id": "fang-yizhi",
+      "lane": "literati"
     }
   ],
   "relationTypes": [
@@ -6423,6 +6439,72 @@
       "target": "zuo-guangdou",
       "type": "contact",
       "note": "天启间左光斗等被捕下诏狱，孙奇逢上书孙承宗求救，死后复筹资为其收葬遗骨。（《清史稿·儒林一·孙奇逢传》）"
+    },
+    {
+      "source": "wang-yu-ming",
+      "target": "wang-shizhen",
+      "type": "kin",
+      "note": "父子。王世贞为王忬长子，父死西市后与弟世懋伏阙讼冤复官。（《明史》卷204、卷287）"
+    },
+    {
+      "source": "wang-yu-ming",
+      "target": "wang-shimao",
+      "type": "kin",
+      "note": "父子。王世懋为王忬次子，登第即遭父难，后与兄世贞伏阙讼父冤。（《明史》卷287）"
+    },
+    {
+      "source": "wang-shizhen",
+      "target": "wang-shimao",
+      "type": "kin",
+      "note": "兄弟。世懋名亚其兄，世贞推引之，时称「少美」。（《明史》卷287）"
+    },
+    {
+      "source": "yan-song",
+      "target": "wang-yu-ming",
+      "type": "rival",
+      "note": "严嵩父子因恨王世贞，借滦河失事重罪王忬论斩，三十九年冬死西市。（《明史》卷204）"
+    },
+    {
+      "source": "zhu-houcong",
+      "target": "wang-yu-ming",
+      "type": "ruler-subject",
+      "note": "庚戌之变嘉王忬守通州超擢右佥都御史，后以滦河失事手批论斩。（《明史》卷204）"
+    },
+    {
+      "source": "xu-jie",
+      "target": "wang-shimao",
+      "type": "peer",
+      "note": "隆庆元年王世贞、王世懋兄弟伏阙讼父王忬冤，大学士徐阶左右之得复官。（《明史》卷204、卷287）"
+    },
+    {
+      "source": "fang-kongzhao",
+      "target": "fang-yizhi",
+      "type": "kin",
+      "note": "父子。方孔炤下狱，子检讨方以智号泣血疏讼冤两年得减死。（《明史》卷260、《清史稿》卷500）"
+    },
+    {
+      "source": "yang-sichang",
+      "target": "fang-kongzhao",
+      "type": "rival",
+      "note": "杨嗣昌忮方孔炤主战异议，借香油坪之败独劾孔炤下诏狱。（《明史》卷260）"
+    },
+    {
+      "source": "fang-kongzhao",
+      "target": "zhang-xianzhong",
+      "type": "rival",
+      "note": "崇祯十一年后巡抚湖广遏张献忠，条陈主抚之误，果应其言。（《明史》卷260）"
+    },
+    {
+      "source": "zhu-youlang",
+      "target": "fang-yizhi",
+      "type": "ruler-subject",
+      "note": "桂王朱由榔称号肇庆，以推戴功擢方以智右中允，扈幸梧州拜东阁大学士。（《清史稿》卷500）"
+    },
+    {
+      "source": "ma-shiying",
+      "target": "fang-yizhi",
+      "type": "rival",
+      "note": "马士英、阮大铖乱政修怨欲杀方以智，以智遂流离岭表。（《清史稿》卷500）"
     }
   ],
   "events": [

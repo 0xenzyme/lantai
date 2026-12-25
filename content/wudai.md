@@ -125,3 +125,4 @@
 | [han-yanhui](wudai/han-yanhui.md) | 韩延徽 | 韩延徽 | full |
 | [yelv-wuzhi](wudai/yelv-wuzhi.md) | 耶律屋质 | 耶律屋质 | full |
 | [xiao-siwen](wudai/xiao-siwen.md) | 萧思温 | 萧思温 | full |
+| [kang-moji](wudai/kang-moji.md) | 康默记 | 康默记 | full |

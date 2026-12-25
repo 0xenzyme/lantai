@@ -216,11 +216,24 @@
       "topicIds": [
         "ming"
       ]
+    },
+    {
+      "source": "wang-shimao",
+      "target": "xu-jie",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "隆庆元年王世贞、王世懋兄弟伏阙讼父王忬冤，大学士徐阶左右之得复官。（《明史》卷204、卷287）"
+      ],
+      "topicIds": [
+        "ming"
+      ]
     }
   ],
   "events": [],
   "collections": [
-    "mingdai-neige-shoufu"
+    "mingdai-neige-shoufu",
+    "taicang-wangshi"
   ],
   "aliases": [
     "子升"
@@ -347,6 +360,13 @@
       "work": "明史",
       "part": "卷99·艺文志四",
       "kind": "classic"
+    }
+  ],
+  "familyLinks": [
+    {
+      "collectionId": "taicang-wangshi",
+      "kind": "related",
+      "role": "同朝平反：隆庆初助王世贞、王世懋伏阙讼父冤复官"
     }
   ],
   "bioLinks": [

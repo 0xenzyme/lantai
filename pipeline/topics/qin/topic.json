@@ -352,6 +352,66 @@
     {
       "id": "feng-jie",
       "lane": "qin-official"
+    },
+    {
+      "id": "zhou-qingchen",
+      "lane": "qin-official"
+    },
+    {
+      "id": "zhao-cheng-qin",
+      "lane": "qin-official"
+    },
+    {
+      "id": "yan-le",
+      "lane": "qin-official"
+    },
+    {
+      "id": "she-jian",
+      "lane": "qin-official"
+    },
+    {
+      "id": "su-jiao",
+      "lane": "qin-official"
+    },
+    {
+      "id": "yang-xiong-qin",
+      "lane": "qin-official"
+    },
+    {
+      "id": "tian-zang",
+      "lane": "rebel"
+    },
+    {
+      "id": "zhou-shi-qin",
+      "lane": "rebel"
+    },
+    {
+      "id": "wei-jiu",
+      "lane": "opp"
+    },
+    {
+      "id": "shao-ping-qin",
+      "lane": "rebel"
+    },
+    {
+      "id": "chen-ying",
+      "lane": "chu"
+    },
+    {
+      "id": "lv-chen",
+      "lane": "chu"
+    },
+    {
+      "id": "xiang-bo",
+      "lane": "chu"
+    },
+    {
+      "id": "ji-bu",
+      "lane": "chu"
+    },
+    {
+      "id": "wang-ling-han",
+      "lane": "han"
     }
   ],
   "relationTypes": [
@@ -1543,6 +1603,351 @@
       "type": "peer",
       "since": -208,
       "note": "二世二年以将军与右丞相冯去疾、左丞相李斯联名谏止阿房宫役及戍转，同言「将相不辱」自杀。（《史记》卷六·秦始皇本纪）"
+    },
+    {
+      "source": "ying-zheng",
+      "target": "zhou-qingchen",
+      "type": "ruler-subject",
+      "since": -213,
+      "note": "始皇三十四年咸阳宫置酒，博士仆射周青臣颂始皇郡县威德（《史记》卷6·秦始皇本纪）"
+    },
+    {
+      "source": "zhou-qingchen",
+      "target": "chun-yu-yue",
+      "type": "rival",
+      "since": -213,
+      "note": "淳于越面斥周青臣颂郡县为面谀，廷争分封与郡县之制（《史记》卷6·秦始皇本纪）"
+    },
+    {
+      "source": "zhou-qingchen",
+      "target": "li-si",
+      "type": "peer",
+      "since": -213,
+      "note": "周青臣与淳于越咸阳宫廷辩后，始皇下其议于丞相李斯定焚书令（《史记》卷87·李斯列传）"
+    },
+    {
+      "source": "zhao-cheng-qin",
+      "target": "zhao-gao",
+      "type": "kin",
+      "note": "兄弟，赵高阴与弟郎中令赵成、婿咸阳令阎乐合谋望夷宫之变，后同遭子婴灭三族（《史记》卷6·秦始皇本纪）"
+    },
+    {
+      "source": "zhao-cheng-qin",
+      "target": "yan-le",
+      "type": "peer",
+      "since": -207,
+      "note": "郎中令赵成内应望夷宫，引咸阳令阎乐吏卒入宫逼杀秦二世（《史记》卷6·秦始皇本纪）"
+    },
+    {
+      "source": "ying-huhai",
+      "target": "zhao-cheng-qin",
+      "type": "rival",
+      "since": -207,
+      "note": "二世三年八月赵成与阎乐入望夷宫射御幄迫二世自杀（《史记》卷6·秦始皇本纪）"
+    },
+    {
+      "source": "zhao-gao",
+      "target": "yan-le",
+      "type": "kin",
+      "note": "翁婿，赵高遣女婿咸阳令阎乐领兵入望夷宫弑秦二世（《史记》卷6·秦始皇本纪、卷87·李斯列传）"
+    },
+    {
+      "source": "ying-huhai",
+      "target": "yan-le",
+      "type": "rival",
+      "since": -207,
+      "note": "阎乐先劾上林杀人案诱二世离宫，继率吏卒入望夷宫面数其罪逼令自杀（《史记》卷6·秦始皇本纪）"
+    },
+    {
+      "source": "yan-le",
+      "target": "ying-ziying",
+      "type": "peer",
+      "since": -207,
+      "note": "阎乐弑二世归报赵高后，高立子婴为秦王，五日后高被子婴刺杀（《史记》卷6·秦始皇本纪）"
+    },
+    {
+      "source": "she-jian",
+      "target": "wang-li",
+      "type": "peer",
+      "since": -208,
+      "note": "秦二世时涉间随长城军主将王离合围赵巨鹿（《史记》卷7·项羽本纪、卷89·张耳陈馀列传）"
+    },
+    {
+      "source": "she-jian",
+      "target": "su-jiao",
+      "type": "peer",
+      "since": -208,
+      "note": "同在巨鹿秦军麾下围赵，二世三年冬败溃，角死而涉间自焚（《史记》卷7·项羽本纪）"
+    },
+    {
+      "source": "she-jian",
+      "target": "xiang-yu",
+      "type": "rival",
+      "since": -207,
+      "note": "巨鹿之战项羽大破秦军，涉间宁死不降楚自烧杀（《史记》卷7·项羽本纪）"
+    },
+    {
+      "source": "zhang-han",
+      "target": "she-jian",
+      "type": "peer",
+      "since": -208,
+      "note": "章邯破邯郸后筑甬道供粟，以王离、涉间、苏角围巨鹿（《史记》卷7·项羽本纪）"
+    },
+    {
+      "source": "su-jiao",
+      "target": "wang-li",
+      "type": "peer",
+      "since": -208,
+      "note": "巨鹿之役秦军同营围赵，战败时苏角被杀、王离被虏（《史记》卷7·项羽本纪）"
+    },
+    {
+      "source": "su-jiao",
+      "target": "xiang-yu",
+      "type": "rival",
+      "since": -207,
+      "note": "项羽渡漳九战破巨鹿秦军，击杀秦将苏角（《史记》卷7·项羽本纪）"
+    },
+    {
+      "source": "zhang-han",
+      "target": "su-jiao",
+      "type": "peer",
+      "since": -208,
+      "note": "章邯军棘原护粮甬道，策应王离、苏角巨鹿之围（《史记》卷7·项羽本纪）"
+    },
+    {
+      "source": "ying-huhai",
+      "target": "yang-xiong-qin",
+      "type": "ruler-subject",
+      "since": -207,
+      "note": "杨熊在白马、曲遇败走荥阳，二世遣使者于军中斩之以徇（《史记》卷8·高祖本纪）"
+    },
+    {
+      "source": "yang-xiong-qin",
+      "target": "liu-bang",
+      "type": "rival",
+      "since": -207,
+      "note": "二世三年刘邦大破秦将杨熊于白马与曲遇东（《史记》卷8·高祖本纪）"
+    },
+    {
+      "source": "yang-xiong-qin",
+      "target": "cao-can",
+      "type": "rival",
+      "since": -207,
+      "note": "曹参从沛公西击杨熊军于曲遇破之，虏秦司马与御史各一人（《史记》卷54·曹相国世家）"
+    },
+    {
+      "source": "chen-sheng",
+      "target": "tian-zang",
+      "type": "ruler-subject",
+      "since": -209,
+      "note": "田臧矫令诛杀吴广献首于陈，陈胜赐以楚令尹印以为上将（《史记》卷48·陈涉世家）"
+    },
+    {
+      "source": "tian-zang",
+      "target": "wu-guang",
+      "type": "rival",
+      "since": -208,
+      "note": "田臧指假王吴广骄不知兵权，与诸将矫王令斩之于荥阳外（《史记》卷48·陈涉世家）"
+    },
+    {
+      "source": "tian-zang",
+      "target": "zhang-han",
+      "type": "rival",
+      "since": -208,
+      "note": "田臧自将精兵西迎章邯军于敖仓，交战阵殁军溃（《史记》卷48·陈涉世家）"
+    },
+    {
+      "source": "chen-sheng",
+      "target": "zhou-shi-qin",
+      "type": "ruler-subject",
+      "since": -209,
+      "note": "陈胜遣魏人周市北徇魏地，五反乃允市迎立故魏公子咎为王（《史记》卷48·陈涉世家）"
+    },
+    {
+      "source": "zhou-shi-qin",
+      "target": "wei-jiu",
+      "type": "ruler-subject",
+      "since": -208,
+      "note": "周市五反请立魏咎为魏王而自为相，临济被围时出求齐楚救军（《史记》卷90·魏豹彭越列传）"
+    },
+    {
+      "source": "zhou-shi-qin",
+      "target": "tian-dan-qiwang",
+      "type": "rival",
+      "since": -209,
+      "note": "周市北徇至狄时，田儋杀狄令自立齐王反击破散市军（《史记》卷48·陈涉世家）"
+    },
+    {
+      "source": "zhou-shi-qin",
+      "target": "zhang-han",
+      "type": "rival",
+      "since": -208,
+      "note": "章邯进围临济，击破杀出援魏王咎的周市及齐楚救军（《史记》卷90·魏豹彭越列传）"
+    },
+    {
+      "source": "wei-jiu",
+      "target": "wei-bao",
+      "type": "kin",
+      "note": "兄弟，咎为兄，临济自焚后弟魏豹亡走楚复用兵复魏地（《史记》卷90·魏豹彭越列传）"
+    },
+    {
+      "source": "wei-jiu",
+      "target": "zhang-han",
+      "type": "rival",
+      "since": -208,
+      "note": "章邯大军围临济，魏王咎为百姓约降后自烧杀（《史记》卷90·魏豹彭越列传）"
+    },
+    {
+      "source": "chen-sheng",
+      "target": "wei-jiu",
+      "type": "ruler-subject",
+      "since": -209,
+      "note": "魏咎初往从陈胜，经周市五反请命乃获陈王遣立为魏王（《史记》卷90·魏豹彭越列传）"
+    },
+    {
+      "source": "chen-sheng",
+      "target": "shao-ping-qin",
+      "type": "ruler-subject",
+      "since": -209,
+      "note": "广陵人召平初为陈王徇广陵未下（《史记》卷7·项羽本纪）"
+    },
+    {
+      "source": "shao-ping-qin",
+      "target": "xiang-liang",
+      "type": "peer",
+      "since": -208,
+      "note": "召平闻陈胜败走，渡江矫陈王命拜项梁为楚王上柱国，促其急西击秦（《史记》卷7·项羽本纪）"
+    },
+    {
+      "source": "shao-ping-qin",
+      "target": "chen-ying",
+      "type": "peer",
+      "since": -208,
+      "note": "召平渡江引项梁西进，同时陈婴东阳起兵二万跨淮会合项氏军（《史记》卷7·项羽本纪）"
+    },
+    {
+      "source": "chen-ying",
+      "target": "xiang-liang",
+      "type": "peer",
+      "since": -208,
+      "note": "陈婴用母诫不敢为王，率东阳二万众以兵属世将项梁（《史记》卷7·项羽本纪）"
+    },
+    {
+      "source": "xiong-xin",
+      "target": "chen-ying",
+      "type": "ruler-subject",
+      "since": -208,
+      "note": "楚怀王熊心朝中陈婴任楚柱国（《史记》卷18·高祖功臣侯者年表）"
+    },
+    {
+      "source": "liu-bang",
+      "target": "chen-ying",
+      "type": "ruler-subject",
+      "since": -202,
+      "note": "项羽死后陈婴属汉，定豫章浙江封堂邑侯并相楚元王（《史记》卷18·高祖功臣侯者年表）"
+    },
+    {
+      "source": "chen-sheng",
+      "target": "lv-chen",
+      "type": "ruler-subject",
+      "since": -209,
+      "note": "吕臣为陈胜故涓人，胜遇害后起苍头军杀庄贾复以陈为楚（《史记》卷48·陈涉世家）"
+    },
+    {
+      "source": "xiong-xin",
+      "target": "lv-chen",
+      "type": "ruler-subject",
+      "since": -208,
+      "note": "楚怀王并自将吕臣、项羽军，拜吕臣为司徒、父青为令尹（《史记》卷7·项羽本纪）"
+    },
+    {
+      "source": "lv-chen",
+      "target": "xiang-yu",
+      "type": "peer",
+      "since": -208,
+      "note": "定陶战败后吕臣屯彭城东、项羽屯彭城西，俱隶楚怀王麾下（《史记》卷7·项羽本纪）"
+    },
+    {
+      "source": "lv-chen",
+      "target": "ying-bu",
+      "type": "peer",
+      "since": -208,
+      "note": "章邯灭陈胜、破吕臣军后，英布引兵北击破秦左右校于青波，同归东进楚阵营（《史记》卷91·黥布列传）"
+    },
+    {
+      "source": "xiang-bo",
+      "target": "xiang-yu",
+      "type": "kin",
+      "note": "叔侄，伯为项羽季父、楚左尹，屡在鸿门与广武谏阻杀刘邦与太公（《史记》卷7·项羽本纪）"
+    },
+    {
+      "source": "xiang-bo",
+      "target": "xiang-liang",
+      "type": "kin",
+      "note": "兄弟，俱楚将项燕之后（《史记》卷7·项羽本纪）"
+    },
+    {
+      "source": "xiang-bo",
+      "target": "zhang-liang",
+      "type": "peer",
+      "since": -206,
+      "note": "旧交生死之交，张良早活项伯杀人难，鸿门宴前项伯夜驰告良危情（《史记》卷7·项羽本纪）"
+    },
+    {
+      "source": "liu-bang",
+      "target": "xiang-bo",
+      "type": "ruler-subject",
+      "since": -201,
+      "note": "鸿门受翼蔽解难并约为婚姻，汉兴高祖封项伯为射阳侯、赐姓刘氏（《史记》卷7·项羽本纪）"
+    },
+    {
+      "source": "xiang-yu",
+      "target": "ji-bu",
+      "type": "ruler-subject",
+      "since": -206,
+      "note": "季布为项羽将兵，楚汉间数窘汉王（《史记》卷100·季布栾布列传）"
+    },
+    {
+      "source": "liu-bang",
+      "target": "ji-bu",
+      "type": "ruler-subject",
+      "since": -202,
+      "note": "高祖初悬千金购季布，经滕公与朱家劝说乃赦之拜郎中（《史记》卷100·季布栾布列传）"
+    },
+    {
+      "source": "ji-bu",
+      "target": "fan-kuai",
+      "type": "rival",
+      "since": -192,
+      "note": "吕后时樊哙请十万众横行匈奴，中郎将季布当朝直斥其面谩可斩而罢兵（《汉书》卷37·季布传）"
+    },
+    {
+      "source": "liu-bang",
+      "target": "wang-ling-han",
+      "type": "ruler-subject",
+      "since": -205,
+      "note": "高祖微时兄事王陵，陵以南阳众属汉定天下，封安国侯，临终嘱吕后用为右相（《史记》卷56·陈丞相世家）"
+    },
+    {
+      "source": "wang-ling-han",
+      "target": "xiang-yu",
+      "type": "rival",
+      "since": -205,
+      "note": "项羽执王陵母欲招陵降，陵母伏剑死，项羽怒烹其母（《史记》卷56·陈丞相世家）"
+    },
+    {
+      "source": "wang-ling-han",
+      "target": "chen-ping",
+      "type": "peer",
+      "since": -189,
+      "note": "惠帝六年王陵右丞相与左丞相陈平同相，高后王诸吕时王陵廷争斥平背高帝白马之盟（《史记》卷56·陈丞相世家）"
+    },
+    {
+      "source": "wang-ling-han",
+      "target": "zhou-bo",
+      "type": "peer",
+      "since": -187,
+      "note": "高后元年王陵就封诸吕一事面责右左同朝太尉周勃、左相陈平背约（《资治通鉴》卷13·汉纪五）"
     }
   ],
   "events": [

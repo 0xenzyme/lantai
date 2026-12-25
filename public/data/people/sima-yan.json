@@ -528,6 +528,55 @@
       "topicIds": [
         "liangjin"
       ]
+    },
+    {
+      "source": "sima-yan",
+      "target": "liu-xuan-han",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "晋武帝召见刘宣嘉其风仪，授匈奴右部都督并特给赤幛曲盖。（《晋书》卷一百〇一·刘元海载记附刘宣）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "sima-yan",
+      "target": "wang-shen",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 265,
+      "notes": [
+        "司马炎即晋王位拜王沈御史大夫、守尚书令，受禅后转骠骑将军、录尚书事，卒赠司空。（《晋书》卷三十九·王沈传）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "sima-yan",
+      "target": "tang-bin",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "晋武帝重唐彬将才，委以监巴东诸军事伐吴，后任监幽州诸军事复长城塞。（《晋书》卷四十二·唐彬传）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "sima-yan",
+      "target": "hu-fen",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "胡奋女胡芳入选武帝为贵嫔，奋任左仆射、镇军大将军、平南将军伐吴。（《晋书》卷五十七·胡奋传）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
     }
   ],
   "events": [
@@ -545,6 +594,24 @@
     },
     {
       "id": "taikang-zhizhi",
+      "roles": [
+        "person"
+      ]
+    },
+    {
+      "id": "xijin-fuyu-fuguozhan",
+      "roles": [
+        "person"
+      ]
+    },
+    {
+      "id": "xijin-li-guozixue",
+      "roles": [
+        "person"
+      ]
+    },
+    {
+      "id": "xijin-muronghui-guifu",
       "roles": [
         "person"
       ]
@@ -761,12 +828,20 @@
       "personId": "wang-hun"
     },
     {
+      "text": "胡奋",
+      "personId": "hu-fen"
+    },
+    {
       "text": "杜预",
       "personId": "du-yu"
     },
     {
       "text": "王濬",
       "personId": "wang-jun"
+    },
+    {
+      "text": "唐彬",
+      "personId": "tang-bin"
     },
     {
       "text": "贾充",

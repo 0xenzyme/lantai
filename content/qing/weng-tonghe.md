@@ -25,6 +25,34 @@ sources:
   - work: 清史稿
     part: 卷177·军机大臣年表
     kind: classic
+  - work: 清史稿
+    part: 卷146·艺文二
+    kind: classic
+works:
+  - id: weng-tonghe-pinglu-shigao
+    title: 瓶庐诗稿
+    kind: book
+    note: 《清史稿·翁同龢传》著录其诗集《瓶庐诗稿》八卷。
+    sources:
+      - work: 清史稿
+        part: 卷436·翁同龢传
+        kind: classic
+  - id: weng-tonghe-pinglu-wengao
+    title: 瓶庐文稿
+    kind: book
+    note: 《清史稿·翁同龢传》著录其文集《瓶庐文稿》二十卷。
+    sources:
+      - work: 清史稿
+        part: 卷436·翁同龢传
+        kind: classic
+  - id: weng-wenduan-nianpu
+    title: 翁文端年谱
+    kind: book
+    note: 《清史稿·艺文志》传记类著录《翁文端年谱》一卷，翁同龢撰。
+    sources:
+      - work: 清史稿
+        part: 卷146·艺文二
+        kind: classic
 ---
 
 翁同龢，字叔平，江苏常熟人，大学士翁心存之子。咸丰六年考中一甲第一名进士，授修撰；八年典试陕甘、任陕西学政，因病回京。同治元年擢赞善、典山西试，后来先后在弘德殿侍讲，五日一进讲，所讲包括《治平宝鉴》，两宫皇太后称许；父丧服阕后转任中允，母丧服阕后复任原官；光绪初年又奉命在毓庆宫为德宗授读，讲席之外也常以勤政自勉劝谏；

@@ -142,6 +142,45 @@
       "topicIds": [
         "liangjin"
       ]
+    },
+    {
+      "source": "jin-zhun",
+      "target": "liu-yao",
+      "type": "rival",
+      "directed": false,
+      "since": 318,
+      "notes": [
+        "靳准篡汉后，刘曜自长安东讨即帝位于赤壁，合攻平阳。（《资治通鉴》卷九十·太兴元年）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "liu-yao",
+      "target": "suo-lin",
+      "type": "rival",
+      "directed": false,
+      "since": 314,
+      "notes": [
+        "建兴年间索綝屡与刘曜战于关中，城危时密子求降遭曜斩斥，终送平阳被戮。（《资治通鉴》卷八十九）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "liu-yao",
+      "target": "qu-yun",
+      "type": "rival",
+      "directed": false,
+      "since": 314,
+      "notes": [
+        "麴允率军拒刘曜于关中，灵武、北地失利后与索綝死守长安小城。（《晋书》卷八十九·麴允传）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
     }
   ],
   "events": [
@@ -262,6 +301,10 @@
       "proseLinks": {
         "note": [
           {
+            "text": "靳准",
+            "personId": "jin-zhun"
+          },
+          {
             "text": "长安",
             "kind": "place",
             "id": "changan"
@@ -334,6 +377,10 @@
     {
       "text": "刘渊",
       "personId": "liu-yuan"
+    },
+    {
+      "text": "靳准",
+      "personId": "jin-zhun"
     },
     {
       "text": "石勒",

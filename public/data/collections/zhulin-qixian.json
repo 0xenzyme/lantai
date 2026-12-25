@@ -116,6 +116,74 @@
         "text": "阮籍",
         "personId": "ruan-ji"
       }
+    ],
+    "history:0": [
+      {
+        "text": "嵇康",
+        "personId": "ji-kang"
+      },
+      {
+        "text": "山涛",
+        "personId": "shan-tao"
+      }
+    ],
+    "alternate:0": [
+      {
+        "text": "嵇康",
+        "personId": "ji-kang"
+      }
+    ],
+    "history:1": [
+      {
+        "text": "嵇康",
+        "personId": "ji-kang"
+      },
+      {
+        "text": "阮籍",
+        "personId": "ruan-ji"
+      },
+      {
+        "text": "山涛",
+        "personId": "shan-tao"
+      },
+      {
+        "text": "向秀",
+        "personId": "xiang-xiu"
+      },
+      {
+        "text": "王戎",
+        "personId": "wang-rong"
+      },
+      {
+        "text": "刘伶",
+        "personId": "liu-ling"
+      }
+    ],
+    "alternate:1": [
+      {
+        "text": "阮籍",
+        "personId": "ruan-ji"
+      },
+      {
+        "text": "山涛",
+        "personId": "shan-tao"
+      },
+      {
+        "text": "向秀",
+        "personId": "xiang-xiu"
+      },
+      {
+        "text": "刘伶",
+        "personId": "liu-ling"
+      },
+      {
+        "text": "王戎",
+        "personId": "wang-rong"
+      },
+      {
+        "text": "阮咸",
+        "personId": "ruan-xian"
+      }
     ]
   },
   "id": "zhulin-qixian",
@@ -246,6 +314,46 @@
       "view": "works"
     }
   ],
+  "comparisons": [
+    {
+      "topic": "嵇康卒年与受刑缘由的史料考辨",
+      "kind": "variant",
+      "history": "《三国志·王粲传》附传记嵇康「至景元中，坐事诛」；裴松之注引《魏氏春秋》详述山涛举康自代而康绝交、因吕安案及钟会进言遇害。《晋书·嵇康传》沿用此说，记其临刑东市时年四十。",
+      "alternateLabel": "《世语》与正元二年诛康异说",
+      "alternate": "裴松之注引《世语》谓毌丘俭反时嵇康「欲起兵应之」，又指出干宝、孙盛《晋阳秋》、习凿齿诸书皆作「正元二年，司马文王反自乐嘉，杀嵇康、吕安」。裴松之据《山涛行状》景元二年除吏部郎、钟会景元中作司隶校尉及司马昭景元四年始授相国等官职年代，反证正元二年说与《世语》俱误，定为景元中受刑。",
+      "sources": [
+        {
+          "work": "三国志",
+          "part": "卷二十一《魏书·王粲传》（附嵇康传及裴松之注引《魏氏春秋》《世语》《晋阳秋》）",
+          "kind": "classic"
+        },
+        {
+          "work": "晋书",
+          "part": "卷四十九《嵇康传》",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "topic": "「七贤」名目排列与两史立传分卷之别",
+      "kind": "variant",
+      "history": "《三国志·王粲传》裴松之注引孙盛《魏氏春秋》，是最早记「竹林七贤」名目的传世史料，先叙嵇康，次列「陈留阮籍、河内山涛、河南向秀、籍兄子咸、琅邪王戎、沛人刘伶」，称「游于竹林，号为七贤」。",
+      "alternateLabel": "《晋书》的次序调整与分卷归类",
+      "alternate": "《晋书·嵇康传》叙七贤略改排列，作「陈留阮籍、河内山涛……河内向秀、沛国刘伶、籍兄子咸、琅邪王戎」；全书更将仕晋显达的山涛、王戎另编入卷四十三，而以阮籍（附阮咸）、嵇康、向秀、刘伶合编于卷四十九，以出处仕隐分卷叙事。",
+      "sources": [
+        {
+          "work": "三国志",
+          "part": "卷二十一《魏书·王粲传》（裴松之注引《魏氏春秋》）",
+          "kind": "classic"
+        },
+        {
+          "work": "晋书",
+          "part": "卷四十三《山涛传》《王戎传》、卷四十九《阮籍传》《嵇康传》《向秀传》《刘伶传》",
+          "kind": "classic"
+        }
+      ]
+    }
+  ],
   "sources": [
     {
       "work": "晋书",
@@ -255,6 +363,11 @@
     {
       "work": "晋书",
       "part": "卷四十三《山涛传》《王戎传》",
+      "kind": "classic"
+    },
+    {
+      "work": "三国志",
+      "part": "卷二十一《魏书·王粲传》（附阮籍、嵇康传及裴松之注）",
       "kind": "classic"
     }
   ],
@@ -552,6 +665,10 @@
         {
           "text": "王衍",
           "personId": "wang-yan"
+        },
+        {
+          "text": "傅咸",
+          "personId": "fu-xian"
         }
       ],
       "tags": [

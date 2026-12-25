@@ -120,7 +120,9 @@
     }
   ],
   "events": [],
-  "collections": [],
+  "collections": [
+    "pucheng-zhangshi"
+  ],
   "aliases": [
     "章希言",
     "章文简",
@@ -238,12 +240,23 @@
       "kind": "classic"
     }
   ],
+  "familyLinks": [
+    {
+      "collectionId": "pucheng-zhangshi",
+      "kind": "member"
+    }
+  ],
   "proseLinks": {
     "bio": [
       {
         "text": "泉州",
         "kind": "place",
         "id": "quanzhou"
+      },
+      {
+        "text": "枢密使",
+        "kind": "concept",
+        "id": "shumishi-fanzhen"
       }
     ]
   }

@@ -109,6 +109,32 @@
       "topicIds": [
         "song"
       ]
+    },
+    {
+      "source": "yelv-yixin",
+      "target": "zhang-xiaojie",
+      "type": "peer",
+      "directed": false,
+      "since": 1075,
+      "notes": [
+        "大康元年与耶律乙辛共劾宣懿皇后狱，三年又协同乙辛诬害皇太子（《辽史·卷七十一·后妃传、卷一百一十·张孝杰传》）"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "xiao-yanshou",
+      "target": "yelv-yixin",
+      "type": "rival",
+      "directed": false,
+      "since": 1075,
+      "notes": [
+        "大康元年密奏耶律乙辛与张孝杰附会恐有异图，出乙辛于外；乙辛复起后流岩寿并诬杀之（《辽史·卷九十九·萧岩寿传、卷一百一十》）"
+      ],
+      "topicIds": [
+        "song"
+      ]
     }
   ],
   "events": [],
@@ -129,7 +155,16 @@
           "part": "卷一百一十·奸臣上·耶律乙辛传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "枢密使",
+            "kind": "concept",
+            "id": "shumishi-fanzhen"
+          }
+        ]
+      }
     },
     {
       "id": "jia-shoutaishi",
@@ -238,12 +273,25 @@
       "personId": "xiao-guanyin"
     },
     {
+      "text": "萧岩寿",
+      "personId": "xiao-yanshou"
+    },
+    {
+      "text": "张孝杰",
+      "personId": "zhang-xiaojie"
+    },
+    {
       "text": "萧兀纳",
       "personId": "xiao-wuna"
     }
   ],
   "proseLinks": {
     "bio": [
+      {
+        "text": "枢密使",
+        "kind": "concept",
+        "id": "shumishi-fanzhen"
+      },
       {
         "text": "重元之乱",
         "kind": "event",

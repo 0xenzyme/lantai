@@ -30,6 +30,20 @@ sources:
   - work: 清史稿
     part: 德宗本纪
     kind: classic
+  - work: 清史稿
+    part: 卷24·德宗本纪二
+    kind: classic
+works:
+  - id: guang-xu-mingding-guoshi-zhao
+    title: 明定国是诏
+    kind: prose
+    year: 1898
+    yearAccuracy: exact
+    note: 光绪二十四年（戊戌）四月乙巳诏定国是，谕中外诸臣以圣贤义理植根本、博采西学之切时势者实力讲求，并先办京师大学堂。
+    sources:
+      - work: 清史稿
+        part: 卷24·德宗本纪二
+        kind: classic
 experiences:
   - id: guang-xu-jiwei-taihedian
     label: 太和殿即皇帝位

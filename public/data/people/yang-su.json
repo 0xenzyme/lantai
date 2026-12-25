@@ -402,6 +402,83 @@
       "topicIds": [
         "sui"
       ]
+    },
+    {
+      "source": "wang-yi-sui",
+      "target": "yang-su",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "王谊子奉孝卒后请为兰陵公主除丧服，御史大夫杨素上疏劾其薄俗伤教（《隋书》卷40·王谊传）"
+      ],
+      "topicIds": [
+        "sui"
+      ]
+    },
+    {
+      "source": "liu-shu-sui",
+      "target": "yang-su",
+      "type": "rival",
+      "directed": false,
+      "since": 602,
+      "notes": [
+        "柳述屡面折杨素，素又与杨广协谋矫诏执述下大理狱（《隋书》卷47·柳述传、《资治通鉴》卷180）"
+      ],
+      "topicIds": [
+        "sui"
+      ]
+    },
+    {
+      "source": "liu-fang-sui",
+      "target": "yang-su",
+      "type": "peer",
+      "directed": false,
+      "since": 602,
+      "notes": [
+        "交州李佛子作乱，杨素向文帝举荐刘方有将帅之略遂出任交州道行军总管（《隋书》卷53·刘方传）"
+      ],
+      "topicIds": [
+        "sui"
+      ]
+    },
+    {
+      "source": "yang-su",
+      "target": "zhang-heng-sui",
+      "type": "peer",
+      "directed": false,
+      "since": 600,
+      "notes": [
+        "共参晋王夺宗及仁寿四年宫中变故，张衡入侍文帝寝殿（《隋书》卷56·张衡传、《资治通鉴》卷180）"
+      ],
+      "topicIds": [
+        "sui"
+      ]
+    },
+    {
+      "source": "liu-yu-sui",
+      "target": "yang-su",
+      "type": "rival",
+      "directed": false,
+      "since": 590,
+      "notes": [
+        "彧在南台正色责立杨素，素衔之，后借蜀王秀及汉王谅二案构陷彧徙敦煌（《隋书》卷62·柳彧传）"
+      ],
+      "topicIds": [
+        "sui"
+      ]
+    },
+    {
+      "source": "yang-su",
+      "target": "zhou-luohou",
+      "type": "peer",
+      "directed": false,
+      "since": 599,
+      "notes": [
+        "周罗睺从杨素破突厥达头可汗，大业元年又副杨素讨平汉王杨谅（《隋书》卷65·周罗睺传）"
+      ],
+      "topicIds": [
+        "sui"
+      ]
     }
   ],
   "events": [
@@ -562,6 +639,10 @@
       ],
       "proseLinks": {
         "note": [
+          {
+            "text": "柳述",
+            "personId": "liu-shu-sui"
+          },
           {
             "text": "宇文述",
             "personId": "yu-wen-shu"

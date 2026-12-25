@@ -990,6 +990,22 @@
     {
       "id": "zhe-bie",
       "lane": "general"
+    },
+    {
+      "id": "nianhe-zhongshan",
+      "lane": "chancellor"
+    },
+    {
+      "id": "guo-baoyu",
+      "lane": "general"
+    },
+    {
+      "id": "yelv-ahai",
+      "lane": "general"
+    },
+    {
+      "id": "bie-ligutai",
+      "lane": "kin"
     }
   ],
   "relationTypes": [
@@ -3521,6 +3537,81 @@
       "type": "peer",
       "since": 1222,
       "note": "太祖壬午征回回国，命速不台与哲别追其主至灰里河。（《元史·卷一百二十一·速不台传》）"
+    },
+    {
+      "source": "wo-kuo-tai",
+      "target": "nianhe-zhongshan",
+      "type": "ruler-subject",
+      "since": 1231,
+      "note": "太宗三年始立中书省，以粘合重山为左丞相；七年从伐宋于军前行中书省事。（《元史·卷二·太宗本纪、卷一百四十六·粘合重山传》）"
+    },
+    {
+      "source": "nianhe-zhongshan",
+      "target": "yelv-chucai",
+      "type": "peer",
+      "since": 1231,
+      "note": "太宗三年立中书省，耶律楚材为中书令（右丞相），粘合重山为左丞相，共定官制与课赋。（《元史·卷一百四十六·粘合重山传》）"
+    },
+    {
+      "source": "nianhe-zhongshan",
+      "target": "zhen-hai",
+      "type": "peer",
+      "since": 1231,
+      "note": "太宗三年云中始立中书省，粘合重山为左丞相，镇海为右丞相，同辅中书。（《元史·卷二·太宗本纪》）"
+    },
+    {
+      "source": "tie-mu-zhen",
+      "target": "guo-baoyu",
+      "type": "ruler-subject",
+      "since": 1211,
+      "note": "举军归附太祖，陈取中原策并请颁《条画五章》，授抄马都镇抚，随征西域。（《元史·卷一百四十九·郭宝玉传》）"
+    },
+    {
+      "source": "mu-huali",
+      "target": "guo-baoyu",
+      "type": "peer",
+      "since": 1211,
+      "note": "乌沙堡之役后降于木华黎并由其引见太祖，癸酉又从木华黎攻取永清、高州及河东州县。（《元史·卷一百四十九·郭宝玉传》）"
+    },
+    {
+      "source": "guo-baoyu",
+      "target": "zhe-bie",
+      "type": "peer",
+      "since": 1222,
+      "note": "壬午年西征期间从先锋柘柏（哲别）、速不台收讨诸部有功。（《元史·卷一百四十九·郭宝玉传》）"
+    },
+    {
+      "source": "tie-mu-zhen",
+      "target": "yelv-ahai",
+      "type": "ruler-subject",
+      "since": 1203,
+      "note": "金末奉使王可汗归附太祖，预饮班朱尼河水盟，后拜太师、行中书省事并留监寻斯干城。（《元史·卷一、卷一百五十·耶律阿海传》）"
+    },
+    {
+      "source": "yelv-ahai",
+      "target": "zhe-bie",
+      "type": "peer",
+      "since": 1211,
+      "note": "太祖六年敕左帅阇别（哲别）略地汉南，耶律阿海为其先锋破乌沙堡、出居庸。（《元史·卷一百五十·耶律阿海传》）"
+    },
+    {
+      "source": "tie-mu-zhen",
+      "target": "bie-ligutai",
+      "type": "kin",
+      "note": "兄弟。别里古台为烈祖第五子，太祖铁木真季弟。（《元史·卷一百七·宗室世系表、卷一百一十七·别里古台传》）"
+    },
+    {
+      "source": "tie-mu-zhen",
+      "target": "bie-ligutai",
+      "type": "ruler-subject",
+      "since": 1206,
+      "note": "幼从太祖平诸部，掌从马，建国后尝立为国相并长扎鲁火赤，赐广宁、恩州分地。（《元史·卷一百一十七·别里古台传》）"
+    },
+    {
+      "source": "bie-ligutai",
+      "target": "wo-kuo-tai",
+      "type": "kin",
+      "note": "叔侄。别里古台为太祖季弟、太宗窝阔台叔父。（《元史·卷一百七·宗室世系表、卷一百一十七·别里古台传》）"
     }
   ],
   "events": [

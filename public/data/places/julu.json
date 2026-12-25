@@ -14,7 +14,7 @@
   ],
   "summary": "前207年项羽破釜沉舟摧毁秦军主力之决战地，亦为黄巾起义发源州郡。",
   "eventCount": 2,
-  "personCount": 17,
+  "personCount": 19,
   "dynasties": [
     "qin",
     "eastern-han"
@@ -318,6 +318,130 @@
         "experience"
       ],
       "sampleNote": "燕将臧荼从楚救赵，因从入关",
+      "sampleYear": -207
+    },
+    {
+      "person": {
+        "id": "she-jian",
+        "name": "涉间",
+        "display": "涉间",
+        "birthAccuracy": "unknown",
+        "death": -207,
+        "deathAccuracy": "exact",
+        "deathNote": "《史记》卷7《项羽本纪》及卷89《张耳陈馀列传》均载二世三年（前207）巨鹿之战秦军大败，王离被虏、苏角被杀，「涉间不降楚，自烧杀」。",
+        "title": "秦将，随王离围巨鹿，战败不降自烧杀",
+        "bio": "涉间（？—前207），秦末将领。章邯既破赵，命其与长城边兵主帅王离及副将苏角合围赵王歇与张耳于巨鹿，陈馀所遣五千先头部队尝秦军悉数阵没。二世三年（前207）冬，项羽自率楚军破釜沉舟渡河救援，九战绝断章邯所筑输粮甬道，大破秦北军，击杀苏角、生擒王离；涉间率残部抵抗无望，拒绝降楚，举火自焚而死。",
+        "bioLinks": [
+          {
+            "text": "王离",
+            "personId": "wang-li"
+          },
+          {
+            "text": "苏角",
+            "personId": "su-jiao"
+          },
+          {
+            "text": "章邯",
+            "personId": "zhang-han"
+          },
+          {
+            "text": "项羽",
+            "personId": "xiang-yu"
+          },
+          {
+            "text": "张耳",
+            "personId": "zhang-er"
+          },
+          {
+            "text": "赵王歇",
+            "personId": "zhao-xie"
+          }
+        ],
+        "tags": [
+          "巨鹿之战",
+          "长城边将",
+          "殉节自焚"
+        ],
+        "categories": [
+          "general"
+        ],
+        "polity": [
+          "qin"
+        ],
+        "gender": "male",
+        "activePlaces": [
+          "julu"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "qin"
+      ],
+      "roles": [
+        "experience",
+        "active"
+      ],
+      "sampleNote": "随王离围赵王歇于巨鹿，败于项羽而不降自焚",
+      "sampleYear": -207
+    },
+    {
+      "person": {
+        "id": "su-jiao",
+        "name": "苏角",
+        "display": "苏角",
+        "birthAccuracy": "unknown",
+        "death": -207,
+        "deathAccuracy": "exact",
+        "deathNote": "《史记》卷7《项羽本纪》载二世三年（前207）巨鹿之战项羽大破秦军，「杀苏角，虏王离」。",
+        "title": "秦将，随王离围巨鹿，阵殁于项羽军下",
+        "bio": "苏角（？—前207），秦朝将领。秦二世二年冬章邯击破邯郸之后，令苏角与上郡长城军主帅王离、将领涉间等北渡河合围巨鹿，与筑甬道供粮的章邯互为犄角。二世三年（前207）项羽斩宋义后自领楚军破釜沉舟渡河，断绝秦军粮道并九战破敌，苏角在与楚军决战中阵殁，王离被俘、涉间自焚，秦朝主力长城兵由此覆灭。",
+        "bioLinks": [
+          {
+            "text": "王离",
+            "personId": "wang-li"
+          },
+          {
+            "text": "涉间",
+            "personId": "she-jian"
+          },
+          {
+            "text": "章邯",
+            "personId": "zhang-han"
+          },
+          {
+            "text": "项羽",
+            "personId": "xiang-yu"
+          },
+          {
+            "text": "宋义",
+            "personId": "song-yi"
+          }
+        ],
+        "tags": [
+          "巨鹿之战",
+          "秦北军将",
+          "阵亡"
+        ],
+        "categories": [
+          "general"
+        ],
+        "polity": [
+          "qin"
+        ],
+        "gender": "male",
+        "activePlaces": [
+          "julu"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "qin"
+      ],
+      "roles": [
+        "experience",
+        "active"
+      ],
+      "sampleNote": "随王离、涉间围攻巨鹿，为项羽楚军破杀",
       "sampleYear": -207
     },
     {

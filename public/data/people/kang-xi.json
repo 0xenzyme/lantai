@@ -533,6 +533,30 @@
       "topicIds": [
         "qing"
       ]
+    },
+    {
+      "source": "kang-xi",
+      "target": "wang-yuanqi",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "圣祖召王原祁入直南书房，命鉴定内府名迹并充书画谱、万寿盛典总裁，擢户部左侍郎。（《清史稿》卷504）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "kang-xi",
+      "target": "zhang-ying-qing",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "康熙十六年首命张英入直南书房并赐第西安门内，三十八年拜文华殿大学士。（《清史稿》卷267）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
     }
   ],
   "events": [
@@ -628,7 +652,10 @@
   ],
   "collections": [
     "kangyongqian-sanchao",
-    "lidai-fuzheng-dachen"
+    "lidai-fuzheng-dachen",
+    "taicang-wangshi",
+    "tongcheng-fangshi",
+    "tongcheng-zhangshi"
   ],
   "aliases": [
     "玄烨",
@@ -684,6 +711,81 @@
           }
         ]
       }
+    },
+    {
+      "id": "kang-xi-zhoukongmeng-miaobei",
+      "title": "周公孔子孟子庙碑",
+      "kind": "calligraphy",
+      "year": 1687,
+      "yearAccuracy": "exact",
+      "note": "康熙二十六年五月壬辰，圣祖自制周公、孔子、孟子庙碑文，御书勒石。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷7·圣祖本纪二",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "kang-xi-caozhi-qingjie",
+      "title": "操志清洁匾额",
+      "kind": "calligraphy",
+      "year": 1703,
+      "yearAccuracy": "exact",
+      "note": "康熙四十二年十一月己未西巡西安，赐盩厔徵士李颙御书「操志清洁」匾额。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷8·圣祖本纪三",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "kang-xi-xianzhe-yixiu",
+      "title": "贤哲遗休额",
+      "kind": "calligraphy",
+      "year": 1703,
+      "yearAccuracy": "exact",
+      "note": "康熙四十二年十二月庚辰次磁州，御书「贤哲遗休」额悬先贤子贡墓。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷8·圣祖本纪三",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "kang-xi-lingdu-anlan",
+      "title": "灵渎安澜额",
+      "kind": "calligraphy",
+      "year": 1704,
+      "yearAccuracy": "exact",
+      "note": "康熙四十三年二月甲戌封淮神为长源佑顺大淮之神，御书「灵渎安澜」额悬之。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷8·圣祖本纪三",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "kang-xi-zhide-wuming",
+      "title": "至德无名额",
+      "kind": "calligraphy",
+      "year": 1705,
+      "yearAccuracy": "exact",
+      "note": "康熙四十四年四月戊寅南巡江南，御书「至德无名」额悬吴太伯祠。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷8·圣祖本纪三",
+          "kind": "classic"
+        }
+      ]
     }
   ],
   "experiences": [
@@ -830,6 +932,38 @@
       "work": "清史稿",
       "part": "圣祖本纪",
       "kind": "classic"
+    },
+    {
+      "work": "清史稿",
+      "part": "卷7·圣祖本纪二",
+      "kind": "classic"
+    },
+    {
+      "work": "清史稿",
+      "part": "卷8·圣祖本纪三",
+      "kind": "classic"
+    },
+    {
+      "work": "清史稿",
+      "part": "卷84·礼志·先师孔子",
+      "kind": "classic"
+    }
+  ],
+  "familyLinks": [
+    {
+      "collectionId": "taicang-wangshi",
+      "kind": "related",
+      "role": "君臣：召王原祁直南书房、鉴内府名迹并充《万寿盛典》总裁"
+    },
+    {
+      "collectionId": "tongcheng-fangshi",
+      "kind": "related",
+      "role": "君臣：方苞免罪入旗后，圣祖夙知其文学而召直南书房"
+    },
+    {
+      "collectionId": "tongcheng-zhangshi",
+      "kind": "related",
+      "role": "君臣：康熙设南书房首命张英入直并拜相，称其有古大臣风"
     }
   ],
   "bioLinks": [

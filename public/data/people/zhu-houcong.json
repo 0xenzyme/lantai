@@ -443,6 +443,18 @@
       "topicIds": [
         "ming"
       ]
+    },
+    {
+      "source": "zhu-houcong",
+      "target": "wang-yu-ming",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "庚戌之变嘉王忬守通州超擢右佥都御史，后以滦河失事手批论斩。（《明史》卷204）"
+      ],
+      "topicIds": [
+        "ming"
+      ]
     }
   ],
   "events": [
@@ -460,7 +472,8 @@
     }
   ],
   "collections": [
-    "lidai-jianchen"
+    "lidai-jianchen",
+    "taicang-wangshi"
   ],
   "works": [
     {
@@ -635,6 +648,13 @@
       "work": "明史",
       "part": "世宗本纪",
       "kind": "classic"
+    }
+  ],
+  "familyLinks": [
+    {
+      "collectionId": "taicang-wangshi",
+      "kind": "related",
+      "role": "君臣：庚戌之变超擢王忬，后因滦河失事手批论斩"
     }
   ],
   "bioLinks": [

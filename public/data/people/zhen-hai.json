@@ -57,6 +57,19 @@
       "topicIds": [
         "yuan"
       ]
+    },
+    {
+      "source": "nianhe-zhongshan",
+      "target": "zhen-hai",
+      "type": "peer",
+      "directed": false,
+      "since": 1231,
+      "notes": [
+        "太宗三年云中始立中书省，粘合重山为左丞相，镇海为右丞相，同辅中书。（《元史·卷二·太宗本纪》）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
     }
   ],
   "events": [],
@@ -100,6 +113,10 @@
           {
             "text": "耶律楚材",
             "personId": "yelv-chucai"
+          },
+          {
+            "text": "粘合重山",
+            "personId": "nianhe-zhongshan"
           }
         ]
       }
@@ -141,6 +158,10 @@
     {
       "text": "耶律楚材",
       "personId": "yelv-chucai"
+    },
+    {
+      "text": "粘合重山",
+      "personId": "nianhe-zhongshan"
     }
   ],
   "proseLinks": {

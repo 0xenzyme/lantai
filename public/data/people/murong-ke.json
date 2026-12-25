@@ -105,6 +105,32 @@
       "topicIds": [
         "liangjin"
       ]
+    },
+    {
+      "source": "murong-ke",
+      "target": "muyu-gen",
+      "type": "rival",
+      "directed": false,
+      "since": 360,
+      "notes": [
+        "慕舆根忌慕容恪总朝政，先说恪废主未遂又构陷之，恪遂收根伏诛。（《晋书》卷一百一十一·慕容暐载记）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "huangfu-zhen",
+      "target": "murong-ke",
+      "type": "peer",
+      "directed": false,
+      "since": 360,
+      "notes": [
+        "真先察慕舆根谋乱告恪，又从恪讨平吕护于野王，恪深敬纳之。（《资治通鉴》卷一百〇一）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
     }
   ],
   "events": [],
@@ -183,6 +209,10 @@
           {
             "text": "慕容评",
             "personId": "murong-ping"
+          },
+          {
+            "text": "慕舆根",
+            "personId": "muyu-gen"
           }
         ]
       }
@@ -271,8 +301,16 @@
       "personId": "murong-wei"
     },
     {
+      "text": "慕舆根",
+      "personId": "muyu-gen"
+    },
+    {
       "text": "慕容评",
       "personId": "murong-ping"
+    },
+    {
+      "text": "皇甫真",
+      "personId": "huangfu-zhen"
     },
     {
       "text": "慕容垂",

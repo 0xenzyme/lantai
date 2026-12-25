@@ -18,7 +18,7 @@
   ],
   "summary": "先秦楚郢都至汉晋唐宋荆襄江防锁钥，扼长江中游与南北水陆孔道。",
   "eventCount": 15,
-  "personCount": 175,
+  "personCount": 180,
   "dynasties": [
     "spring-autumn",
     "warring-states",
@@ -5047,6 +5047,69 @@
     },
     {
       "person": {
+        "id": "hu-fen",
+        "name": "胡奋",
+        "display": "胡奋",
+        "birthAccuracy": "unknown",
+        "death": 288,
+        "deathAccuracy": "exact",
+        "title": "西晋平吴名将、尚书左/右仆射，直言戒杨骏",
+        "bio": "胡奋，字玄威，安定临泾人，魏车骑将军胡遵之子。家世将门而晚乃好学，兼有刀笔之用。少从司马懿征辽东；甘露三年（258）随司马昭平淮南，诸葛诞突围出城，奋部兵击斩之。入晋后破匈奴中部帅刘猛，累迁征南将军、都督荆州诸军事，居边有威惠。\n\n泰始末晋武帝采公卿女充六宫，奋女胡芳入选为贵嫔，奋闻之反哭曰「老奴不死，唯有二儿，男入九地之下，女上九天之上」。咸宁二年（276）杨皇后崩后杨骏因女为后而骄傲，奋面折之曰「历观前代，与天家婚，未有不灭门者，但早晚事耳」，时人皆为之凛然。\n\n咸宁五年至太康元年（279–280）伐吴之役，奋以平南将军出夏口，克江安，与杜预、王濬、王戎合势平吴。后迁尚书仆射、加镇军大将军、开府仪同三司。太康九年（288）二月卒官，赠车骑将军，谥曰壮。",
+        "bioLinks": [
+          {
+            "text": "晋武帝",
+            "personId": "sima-yan"
+          },
+          {
+            "text": "杜预",
+            "personId": "du-yu"
+          },
+          {
+            "text": "王濬",
+            "personId": "wang-jun"
+          },
+          {
+            "text": "杨骏",
+            "personId": "yang-jun"
+          }
+        ],
+        "tags": [
+          "西晋",
+          "灭吴"
+        ],
+        "categories": [
+          "general",
+          "minister"
+        ],
+        "primary": "general",
+        "polity": [
+          "jin"
+        ],
+        "gender": "male",
+        "activePlaces": [
+          "shouchun",
+          "jiangling",
+          "luoyang"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "three-kingdoms",
+        "western-jin"
+      ],
+      "aliases": [
+        "胡奋",
+        "胡玄威"
+      ],
+      "roles": [
+        "experience",
+        "active"
+      ],
+      "sampleNote": "为平南将军出夏口伐吴，克江安",
+      "sampleYear": 280
+    },
+    {
+      "person": {
         "id": "huan-wen",
         "name": "桓温",
         "display": "桓温",
@@ -6131,6 +6194,73 @@
     },
     {
       "person": {
+        "id": "zhou-luohou",
+        "name": "周罗睺",
+        "display": "周罗睺",
+        "birth": 542,
+        "birthAccuracy": "approx",
+        "death": 605,
+        "deathAccuracy": "exact",
+        "birthNote": "《隋书》卷65《周罗睺传》载大业元年征汉王杨谅余党中流矢卒于师，「时年六十四」（605 - 64 + 1 = 542）。",
+        "title": "陈朝上江统帅，入隋讨突厥与杨谅余党战殁",
+        "bio": "周罗睺（542—605），字公布，九江寻阳人。南陈名将，少任侠善射，亦能赋诗，仕陈历豫章内史、太子左卫率。隋师伐陈，周罗睺督水军守江夏，扼秦王杨俊十余万众逾月；建康已陷犹不降，得陈叔宝手书方大临三日散军出降，朝堂对贺若弼、韩擒虎侃然自守。入隋历豳、泾刺史，开皇十九年从杨素二十骑破达头可汗，仁寿间拜东宫右虞候率。大业初副杨素平汉王杨谅，犹缌绖送葬旧主陈叔宝，旋围绛州余党中流矢卒于军，谥曰壮。",
+        "bioLinks": [
+          {
+            "text": "陈叔宝",
+            "personId": "chen-shubao"
+          },
+          {
+            "text": "贺若弼",
+            "personId": "he-ruo-bi"
+          },
+          {
+            "text": "韩擒虎",
+            "personId": "han-qinhu"
+          },
+          {
+            "text": "杨素",
+            "personId": "yang-su"
+          },
+          {
+            "text": "杨谅",
+            "personId": "yang-liang"
+          }
+        ],
+        "tags": [
+          "陈隋之际名将",
+          "九江寻阳",
+          "义宁郡公"
+        ],
+        "categories": [
+          "general"
+        ],
+        "polity": [
+          "nan",
+          "sui"
+        ],
+        "gender": "male",
+        "birthPlaceId": "jiujiang",
+        "activePlaces": [
+          "nanjing",
+          "jiangling",
+          "luoyang"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "northern-southern",
+        "sui"
+      ],
+      "aliases": [
+        "公布",
+        "义宁壮公"
+      ],
+      "roles": [
+        "active"
+      ]
+    },
+    {
+      "person": {
         "id": "chen-shubao",
         "name": "陈叔宝",
         "display": "陈后主陈叔宝",
@@ -6344,6 +6474,122 @@
         "宇文护",
         "晋荡公",
         "小字萨保"
+      ],
+      "roles": [
+        "active"
+      ]
+    },
+    {
+      "person": {
+        "id": "wei-shikang",
+        "name": "韦世康",
+        "display": "韦世康",
+        "birth": 531,
+        "birthAccuracy": "approx",
+        "death": 597,
+        "deathAccuracy": "exact",
+        "birthNote": "《隋书》卷47《韦世康传》载「十七年，卒于州，时年六十七」（《隋书》卷2系开皇十七年八月丁卯，即597年），据卒年与享年上推（597 - 67 + 1 = 531）。",
+        "title": "吏部尚书、荆州总管，以廉平止足著称",
+        "bio": "韦世康（531—597），京兆杜陵人，名士韦夐长子、韦孝宽之侄。北周历官司会中大夫，尉迟迥乱作时受杨坚委托镇守绛州。入隋后历礼部、吏部尚书，典选十余年，选任公允、请托不行，素怀止足之志，尝戒子弟「禄岂须多，防满则退」。开皇十五年乞休未准，文帝特以并扬益三大亲王总管之外唯荆州委之，世康治荆静简无讼，十七年卒于任所，谥曰文。",
+        "bioLinks": [
+          {
+            "text": "韦孝宽",
+            "personId": "wei-xiaokuan"
+          },
+          {
+            "text": "杨坚",
+            "personId": "yang-jian"
+          },
+          {
+            "text": "尉迟迥",
+            "personId": "yuchi-jiong"
+          }
+        ],
+        "tags": [
+          "京兆韦氏",
+          "吏部廉平",
+          "上庸郡公"
+        ],
+        "categories": [
+          "minister"
+        ],
+        "polity": [
+          "beizhou",
+          "sui"
+        ],
+        "gender": "male",
+        "birthPlaceId": "changan",
+        "activePlaces": [
+          "changan",
+          "xiangyang",
+          "jiangling"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "northern-southern",
+        "sui"
+      ],
+      "aliases": [
+        "上庸文公"
+      ],
+      "roles": [
+        "experience",
+        "active"
+      ],
+      "sampleNote": "以四大总管出镇荆州，开皇十七年卒于州",
+      "sampleYear": 597
+    },
+    {
+      "person": {
+        "id": "wang-shiji",
+        "name": "王世积",
+        "display": "王世积",
+        "birthAccuracy": "unknown",
+        "death": 599,
+        "deathAccuracy": "exact",
+        "deathNote": "《隋书》卷40《王世积传》不载具体卒年，《资治通鉴》卷178系开皇十九年（599）坐亲信皇甫孝谐上变伏诛，与《高熲传》「十九年...今兹斩王世積」合。",
+        "title": "平陈出九江道主帅，上柱国宜阳公",
+        "bio": "王世积（？—599），阐熙新渼人。北周有军功，从韦孝宽平尉迟迥拜上大将军。开皇九年伐陈，为行军元帅之一，自蕲水以舟师破陈将纪瑱于蕲口，进而招降江州、豫章等江南诸郡，迁荆州总管；后讨桂州李光仕进上柱国，并与汉王杨谅分任伐高丽元帅。晚年纵酒避忌，出镇凉州时因拒匿亲信皇甫孝谐而遭告发谋逆，开皇十九年伏诛，并牵连高熲免官除名。",
+        "bioLinks": [
+          {
+            "text": "韦孝宽",
+            "personId": "wei-xiaokuan"
+          },
+          {
+            "text": "高熲",
+            "personId": "gao-jiong"
+          },
+          {
+            "text": "杨谅",
+            "personId": "yang-liang"
+          }
+        ],
+        "tags": [
+          "平陈",
+          "蘄口破敌",
+          "开皇功臣被诛"
+        ],
+        "categories": [
+          "general"
+        ],
+        "polity": [
+          "sui"
+        ],
+        "gender": "male",
+        "activePlaces": [
+          "jiujiang",
+          "jiangling",
+          "guangzhou"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "northern-southern",
+        "sui"
+      ],
+      "aliases": [
+        "宜阳郡公"
       ],
       "roles": [
         "active"
@@ -8231,6 +8477,58 @@
         "程德谋",
         "德谋",
         "程公"
+      ],
+      "roles": [
+        "active"
+      ]
+    },
+    {
+      "person": {
+        "id": "daxi-changru",
+        "name": "达奚长儒",
+        "display": "达奚长儒",
+        "birthAccuracy": "unknown",
+        "deathAccuracy": "unknown",
+        "deathNote": "《隋书》卷53《达奚长儒传》载历经夏、襄、兰、荆诸州总管，「复转荆州总管三十六州诸军事...岁余，卒官」，原典未载确切卒年与享年。",
+        "title": "周盘以二千骑抗突厥十余万，上柱国蘄春郡公",
+        "bio": "达奚长儒，字富仁，代人，少起家西魏，以胆烈勇武称。北周宣政元年于吕梁之役沉车轮阻陈军水师、助擒吴明彻；杨坚辅政时从梁睿讨平王谦蜀乱，入隋封蘄春郡公。开皇二年突厥沙钵略可汗大举南侵，长儒率步骑二千在周盘遇敌十余万，孤军绝援而转战三昼夜十四合，五兵尽折至以拳相搏，身被五创犹杀伤万计，逼退突厥，诏拜上柱国。后历夏、襄、兰、荆诸州总管，卒于荆州任上，谥曰威。",
+        "bioLinks": [
+          {
+            "text": "梁睿",
+            "personId": "liang-rui"
+          },
+          {
+            "text": "杨坚",
+            "personId": "yang-jian"
+          }
+        ],
+        "tags": [
+          "周盘死战",
+          "平王谦",
+          "上柱国"
+        ],
+        "categories": [
+          "general"
+        ],
+        "polity": [
+          "beizhou",
+          "sui"
+        ],
+        "gender": "male",
+        "activePlaces": [
+          "changan",
+          "xiangyang",
+          "jiangling"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "northern-southern",
+        "sui"
+      ],
+      "aliases": [
+        "富仁",
+        "蘄春威公"
       ],
       "roles": [
         "active"

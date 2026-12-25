@@ -1161,6 +1161,110 @@
     {
       "id": "ji-shao",
       "lane": "xijin"
+    },
+    {
+      "id": "liu-xuan-han",
+      "lane": "shiliuguo"
+    },
+    {
+      "id": "chen-yuanda",
+      "lane": "shiliuguo"
+    },
+    {
+      "id": "jin-zhun",
+      "lane": "shiliuguo"
+    },
+    {
+      "id": "cheng-xia",
+      "lane": "shiliuguo"
+    },
+    {
+      "id": "xu-guang-houzhao",
+      "lane": "shiliuguo"
+    },
+    {
+      "id": "muyu-gen",
+      "lane": "shiliuguo"
+    },
+    {
+      "id": "huangfu-zhen",
+      "lane": "shiliuguo"
+    },
+    {
+      "id": "murong-nong",
+      "lane": "shiliuguo"
+    },
+    {
+      "id": "murong-lin",
+      "lane": "shiliuguo"
+    },
+    {
+      "id": "quan-yi",
+      "lane": "shiliuguo"
+    },
+    {
+      "id": "yin-wei",
+      "lane": "shiliuguo"
+    },
+    {
+      "id": "xie-ai",
+      "lane": "shiliuguo"
+    },
+    {
+      "id": "li-liu",
+      "lane": "shiliuguo"
+    },
+    {
+      "id": "fan-changsheng",
+      "lane": "shiliuguo"
+    },
+    {
+      "id": "wang-shen",
+      "lane": "xijin"
+    },
+    {
+      "id": "wang-jun-youzhou",
+      "lane": "xijin"
+    },
+    {
+      "id": "tang-bin",
+      "lane": "xijin"
+    },
+    {
+      "id": "yue-guang",
+      "lane": "xijin"
+    },
+    {
+      "id": "fu-xian",
+      "lane": "xijin"
+    },
+    {
+      "id": "fu-zhi",
+      "lane": "xijin"
+    },
+    {
+      "id": "hu-fen",
+      "lane": "xijin"
+    },
+    {
+      "id": "suo-jing",
+      "lane": "xijin"
+    },
+    {
+      "id": "suo-lin",
+      "lane": "xijin"
+    },
+    {
+      "id": "zhang-fang",
+      "lane": "xijin"
+    },
+    {
+      "id": "gou-xi",
+      "lane": "xijin"
+    },
+    {
+      "id": "qu-yun",
+      "lane": "xijin"
     }
   ],
   "relationTypes": [
@@ -4935,6 +5039,528 @@
       "target": "pei-wei",
       "type": "peer",
       "note": "尚书左仆射裴頠深器嵇绍，每谓使延祖为吏部尚书可使天下无复遗才。（《晋书》卷八十九·嵇绍传）"
+    },
+    {
+      "source": "sima-yan",
+      "target": "liu-xuan-han",
+      "type": "ruler-subject",
+      "note": "晋武帝召见刘宣嘉其风仪，授匈奴右部都督并特给赤幛曲盖。（《晋书》卷一百〇一·刘元海载记附刘宣）"
+    },
+    {
+      "source": "liu-yuan",
+      "target": "liu-xuan-han",
+      "type": "ruler-subject",
+      "since": 304,
+      "note": "刘宣密推刘渊为大单于并谏止击鲜卑，永兴元年渊即汉王位，以宣为丞相、国事悉委之。（《晋书》卷一百〇一·刘元海载记）"
+    },
+    {
+      "source": "liu-yuan",
+      "target": "chen-yuanda",
+      "type": "ruler-subject",
+      "since": 304,
+      "note": "永兴元年刘渊即汉王位，驿书征陈元达为黄门郎，称其待分而至。（《晋书》卷一百〇二·陈元达传）"
+    },
+    {
+      "source": "liu-cong",
+      "target": "chen-yuanda",
+      "type": "ruler-subject",
+      "note": "陈元达任刘聪朝廷尉、御史大夫，犯颜切谏起皇仪殿与三后并立。（《晋书》卷一百〇二·刘聪载记）"
+    },
+    {
+      "source": "chen-yuanda",
+      "target": "jin-zhun",
+      "type": "rival",
+      "since": 315,
+      "note": "刘聪纳靳准女月光、月华为后，陈元达极谏并劾月光秽行致其废死。（《资治通鉴》卷八十九·建兴三年）"
+    },
+    {
+      "source": "liu-cong",
+      "target": "jin-zhun",
+      "type": "ruler-subject",
+      "note": "靳准谄事汉赵近臣而居大司空、录尚书事，受刘聪遗诏辅政，旋于刘聪卒后乱政。（《资治通鉴》卷八十九至九十）"
+    },
+    {
+      "source": "jin-zhun",
+      "target": "liu-can",
+      "type": "rival",
+      "since": 318,
+      "note": "太兴元年靳准勒兵升光极殿执杀汉隐帝刘粲，尽屠平阳刘氏。（《资治通鉴》卷九十·太兴元年）"
+    },
+    {
+      "source": "jin-zhun",
+      "target": "liu-yao",
+      "type": "rival",
+      "since": 318,
+      "note": "靳准篡汉后，刘曜自长安东讨即帝位于赤壁，合攻平阳。（《资治通鉴》卷九十·太兴元年）"
+    },
+    {
+      "source": "jin-zhun",
+      "target": "shi-le",
+      "type": "rival",
+      "since": 318,
+      "note": "太兴元年石勒统精锐五万讨靳准于平阳小城，送卜泰于刘曜以瓦解准众。（《晋书》卷一百〇四·石勒载记上）"
+    },
+    {
+      "source": "shi-le",
+      "target": "cheng-xia",
+      "type": "ruler-subject",
+      "note": "张宾卒后石勒以程遐代为右长史、右仆射，然议每不合辄流涕思宾。（《资治通鉴》卷九十二至九十五）"
+    },
+    {
+      "source": "cheng-xia",
+      "target": "shi-hong",
+      "type": "kin",
+      "note": "程遐为后赵太子石弘之舅，力主营邺宫令弘镇邺以固储位。（《资治通鉴》卷九十二至九十三）"
+    },
+    {
+      "source": "cheng-xia",
+      "target": "shi-hu",
+      "type": "rival",
+      "since": 333,
+      "note": "程遐累劝石勒早除中山王石虎，咸和八年勒卒，虎收遐下廷尉杀之。（《资治通鉴》卷九十五·咸和八年）"
+    },
+    {
+      "source": "cheng-xia",
+      "target": "xu-guang-houzhao",
+      "type": "peer",
+      "note": "同为石勒重臣并共忧石虎专权，咸和八年七月同被石虎收杀。（《资治通鉴》卷九十五·咸和八年）"
+    },
+    {
+      "source": "shi-le",
+      "target": "xu-guang-houzhao",
+      "type": "ruler-subject",
+      "since": 328,
+      "note": "咸和三年徐光独赞石勒亲征洛阳破刘曜，遂拜中书令、领秘书监。（《晋书》卷一百〇五·石勒载记下）"
+    },
+    {
+      "source": "xu-guang-houzhao",
+      "target": "shi-hu",
+      "type": "rival",
+      "since": 333,
+      "note": "徐光密劝石勒渐夺石虎威权，咸和八年勒卒，虎劫弘而杀光与程遐。（《资治通鉴》卷九十四至九十五）"
+    },
+    {
+      "source": "murong-jun",
+      "target": "muyu-gen",
+      "type": "ruler-subject",
+      "note": "慕舆根为前燕宿将，劝慕容儁乘赵乱南伐，临终受遗诏辅政。（《晋书》卷一百一十一、一百二十三）"
+    },
+    {
+      "source": "murong-wei",
+      "target": "muyu-gen",
+      "type": "ruler-subject",
+      "since": 360,
+      "note": "升平四年慕容暐即位，以慕舆根为太师辅政，旋因根谋乱下诏诛之。（《资治通鉴》卷一百〇一·升平四年）"
+    },
+    {
+      "source": "muyu-gen",
+      "target": "murong-ke",
+      "type": "rival",
+      "since": 360,
+      "note": "慕舆根忌慕容恪总朝政，先说恪废主未遂又构陷之，恪遂收根伏诛。（《晋书》卷一百一十一·慕容暐载记）"
+    },
+    {
+      "source": "muyu-gen",
+      "target": "murong-chui",
+      "type": "peer",
+      "note": "根尝赞慕容垂乘机伐赵，后谋乱之际垂亦劝慕容恪诛之。（《晋书》卷一百二十三、《资治通鉴》卷一百〇一）"
+    },
+    {
+      "source": "murong-huang",
+      "target": "huangfu-zhen",
+      "type": "ruler-subject",
+      "note": "皇甫真为慕容皝主簿，切谏严峻用法被免，后复追思其言擢平州别驾。（《资治通鉴》卷九十五）"
+    },
+    {
+      "source": "murong-jun",
+      "target": "huangfu-zhen",
+      "type": "ruler-subject",
+      "note": "慕容儁称帝后任皇甫真为尚书左仆射，临终真受遗诏辅政。（《晋书》卷一百一十至一百一十一）"
+    },
+    {
+      "source": "huangfu-zhen",
+      "target": "murong-ke",
+      "type": "peer",
+      "since": 360,
+      "note": "真先察慕舆根谋乱告恪，又从恪讨平吕护于野王，恪深敬纳之。（《资治通鉴》卷一百〇一）"
+    },
+    {
+      "source": "huangfu-zhen",
+      "target": "wang-meng",
+      "type": "peer",
+      "since": 370,
+      "note": "前秦王猛入邺，真望马首拜而明日呼之以「卿」，猛赞为国士。（《晋书》卷一百一十一·皇甫真传）"
+    },
+    {
+      "source": "murong-chui",
+      "target": "murong-nong",
+      "type": "kin",
+      "note": "慕容农为慕容垂第三子，封辽西王，太元九年奔列人起兵应父复燕。（《晋书》卷一百二十三、《资治通鉴》卷一百〇五）"
+    },
+    {
+      "source": "murong-chui",
+      "target": "murong-nong",
+      "type": "ruler-subject",
+      "since": 384,
+      "note": "太元九年农引兵会慕容垂于邺，镇龙城、破西燕、略青兖，为后燕核心将帅。（《资治通鉴》卷一百〇五至一百〇八）"
+    },
+    {
+      "source": "murong-bao",
+      "target": "murong-nong",
+      "type": "kin",
+      "note": "慕容农为慕容宝之弟，宝即位后拜农司空，隆安二年从宝伐魏遇乱被害。（《资治通鉴》卷一百一十）"
+    },
+    {
+      "source": "murong-chui",
+      "target": "murong-lin",
+      "type": "kin",
+      "note": "慕容麟为慕容垂之子，封赵王，从父破丁零并徇河北诸郡。（《晋书》卷一百二十三）"
+    },
+    {
+      "source": "murong-lin",
+      "target": "murong-bao",
+      "type": "rival",
+      "since": 397,
+      "note": "柏肆之败后慕容麟劫北地王精谋弑慕容宝，不克出奔僭号。（《晋书》卷一百二十四·慕容宝载记）"
+    },
+    {
+      "source": "murong-lin",
+      "target": "murong-de",
+      "type": "rival",
+      "since": 398,
+      "note": "隆安二年正月麟南奔邺劝慕容德徙滑台称燕王，任司空，旋谋乱为德所杀。（《资治通鉴》卷一百一十）"
+    },
+    {
+      "source": "yao-xiang",
+      "target": "quan-yi",
+      "type": "ruler-subject",
+      "note": "权翼初为姚襄参军，出使建康从容应答殷浩。（《晋书》卷一百一十六·姚襄载记）"
+    },
+    {
+      "source": "fu-jian",
+      "target": "quan-yi",
+      "type": "ruler-subject",
+      "since": 357,
+      "note": "权翼劝苻坚取苻生自立，与王猛并掌机密，历尚书左仆射，切谏伐晋与纵慕容垂。（《晋书》卷一百一十三至一百一十四）"
+    },
+    {
+      "source": "quan-yi",
+      "target": "murong-chui",
+      "type": "rival",
+      "since": 383,
+      "note": "淝水败后权翼固谏不可纵慕容垂归邺，复密遣壮士伏河桥邀垂而不中。（《资治通鉴》卷一百〇五）"
+    },
+    {
+      "source": "yao-chang",
+      "target": "quan-yi",
+      "type": "ruler-subject",
+      "since": 386,
+      "note": "太元十一年长安失守后，权翼奔归后秦姚苌，拜太常，直谏苌勿轻慢群下。（《晋书》卷一百一十六·姚苌载记）"
+    },
+    {
+      "source": "yao-chang",
+      "target": "yin-wei",
+      "type": "ruler-subject",
+      "since": 384,
+      "note": "太元九年尹纬推姚苌为盟主建后秦，历左仆射，临终受遗诏辅政。（《晋书》卷一百一十六、一百一十八）"
+    },
+    {
+      "source": "yao-xing",
+      "target": "yin-wei",
+      "type": "ruler-subject",
+      "since": 394,
+      "note": "姚兴即位以尹纬为长史、尚书左右仆射，大破苻登于废桥，卒赠司徒。（《晋书》卷一百一十八·尹纬传）"
+    },
+    {
+      "source": "yin-wei",
+      "target": "fu-jian",
+      "type": "rival",
+      "since": 385,
+      "note": "姚苌执苻坚后遣尹纬求禅代，坚责之而叹「宰相之才，朕不知卿」。（《晋书》卷一百一十四、一百一十八）"
+    },
+    {
+      "source": "yin-wei",
+      "target": "fu-deng",
+      "type": "rival",
+      "since": 394,
+      "note": "太元十九年四月尹纬据废桥断水大破苻登军，前秦由是崩溃。（《资治通鉴》卷一百〇八·太元十九年）"
+    },
+    {
+      "source": "zhang-zhonghua",
+      "target": "xie-ai",
+      "type": "ruler-subject",
+      "since": 346,
+      "note": "永和二至三年张重华任谢艾为将，三破后赵麻秋大军，封福禄伯、太府左长史。（《晋书》卷八十六·张重华传）"
+    },
+    {
+      "source": "xie-ai",
+      "target": "zhang-zuo",
+      "type": "rival",
+      "since": 353,
+      "note": "艾上疏言张祚将乱，重华遗令征艾辅政被祚隐匿，祚篡位后杀艾。（《资治通鉴》卷九十九·永和九年）"
+    },
+    {
+      "source": "li-te",
+      "target": "li-liu",
+      "type": "kin",
+      "note": "李流为李特第四弟，随特安慰流民入蜀并任镇东将军，特死后继统其众。（《晋书》卷一百二十·李流载记）"
+    },
+    {
+      "source": "li-liu",
+      "target": "li-xiong",
+      "type": "kin",
+      "note": "李流为李雄之叔父，特死后与雄收众赤祖，临终嘱诸将奉雄为成都王。（《晋书》卷一百二十·李流载记）"
+    },
+    {
+      "source": "li-liu",
+      "target": "fan-changsheng",
+      "type": "peer",
+      "since": 303,
+      "note": "太安二年流军乏食，经徐轝游说，青城山范长生资给军粮使流军复振。（《资治通鉴》卷八十五·太安二年）"
+    },
+    {
+      "source": "li-xiong",
+      "target": "fan-changsheng",
+      "type": "ruler-subject",
+      "since": 304,
+      "note": "李雄克成都初欲让位于范长生，长生固辞，及雄建号大成，拜为丞相、天地太师。（《晋书》卷一百二十一·李雄载记）"
+    },
+    {
+      "source": "sima-yan",
+      "target": "wang-shen",
+      "type": "ruler-subject",
+      "since": 265,
+      "note": "司马炎即晋王位拜王沈御史大夫、守尚书令，受禅后转骠骑将军、录尚书事，卒赠司空。（《晋书》卷三十九·王沈传）"
+    },
+    {
+      "source": "wang-shen",
+      "target": "wang-jun-youzhou",
+      "type": "kin",
+      "note": "王浚为王沈庶子，泰始二年沈卒无适子，亲戚共立浚为嗣，袭爵博陵公。（《晋书》卷三十九·王浚传）"
+    },
+    {
+      "source": "wang-jun-youzhou",
+      "target": "sima-ying",
+      "type": "rival",
+      "since": 304,
+      "note": "永兴元年司马颖密谋杀王浚不成，浚合鲜卑、乌桓南讨，克邺城迫颖奔洛。（《晋书》卷三十九·王浚传）"
+    },
+    {
+      "source": "wang-jun-youzhou",
+      "target": "liu-kun",
+      "type": "rival",
+      "since": 312,
+      "note": "王浚与刘琨争冀州，遣胡矩合鲜卑段疾陸眷攻破琨将刘希于中山。（《晋书》卷三十九·王浚传）"
+    },
+    {
+      "source": "wang-jun-youzhou",
+      "target": "shi-le",
+      "type": "rival",
+      "since": 314,
+      "note": "建兴二年三月石勒诈降许上尊号，突袭蓟城执王浚送襄国斩之。（《资治通鉴》卷八十九·建兴二年）"
+    },
+    {
+      "source": "sima-yan",
+      "target": "tang-bin",
+      "type": "ruler-subject",
+      "note": "晋武帝重唐彬将才，委以监巴东诸军事伐吴，后任监幽州诸军事复长城塞。（《晋书》卷四十二·唐彬传）"
+    },
+    {
+      "source": "tang-bin",
+      "target": "wang-jun",
+      "type": "peer",
+      "since": 280,
+      "note": "太康元年伐吴，唐彬与王濬共率巴蜀之卒顺江而下，陷西陵、乐乡。（《晋书》卷四十二·唐彬传）"
+    },
+    {
+      "source": "tang-bin",
+      "target": "wang-shen",
+      "type": "peer",
+      "note": "王沈为豫州刺史时集议伐吴，独善唐彬可兼之对。（《晋书》卷四十二·唐彬传）"
+    },
+    {
+      "source": "yue-guang",
+      "target": "wang-rong",
+      "type": "peer",
+      "note": "王戎为荆州刺史时举乐广为秀才，后广继戎为尚书令，世称美谈。（《晋书》卷四十三·乐广传）"
+    },
+    {
+      "source": "yue-guang",
+      "target": "pei-kai",
+      "type": "peer",
+      "note": "裴楷与乐广谈自夕申旦，叹己不如，并荐广于贾充。（《晋书》卷四十三·乐广传）"
+    },
+    {
+      "source": "yue-guang",
+      "target": "wei-jie",
+      "type": "peer",
+      "note": "卫玠总角时问乐广梦理「想」与「因」，成疾而广为驾析之遂愈。（《晋书》卷四十三·乐广传）"
+    },
+    {
+      "source": "yue-guang",
+      "target": "sima-ying",
+      "type": "kin",
+      "note": "成都王司马颖为乐广之婿，颖与长沙王乂构难，广遂被谗以忧卒。（《晋书》卷四十三·乐广传）"
+    },
+    {
+      "source": "fu-xuan",
+      "target": "fu-xian",
+      "type": "kin",
+      "note": "傅咸为傅玄之子，咸宁初袭父爵，以刚直著称朝野。（《晋书》卷四十七·傅咸传）"
+    },
+    {
+      "source": "fu-xian",
+      "target": "yang-jun",
+      "type": "rival",
+      "since": 290,
+      "note": "杨骏辅政时傅咸屡谏其勿久居冢宰、作笺讽切，骏不平而几出之。（《晋书》卷四十七·傅咸传）"
+    },
+    {
+      "source": "fu-xian",
+      "target": "sima-liang",
+      "type": "rival",
+      "since": 291,
+      "note": "汝南王亮辅政专权，傅咸致书直谏「今触猛兽之须」，亮不能纳。（《晋书》卷四十七·傅咸传）"
+    },
+    {
+      "source": "fu-xian",
+      "target": "wang-rong",
+      "type": "rival",
+      "note": "傅咸为司隶校尉，奏劾兼吏部尚书王戎掌选举不平、开张浮竞。（《晋书》卷四十七·傅咸传）"
+    },
+    {
+      "source": "fu-zhi",
+      "target": "pei-kai",
+      "type": "peer",
+      "since": 291,
+      "note": "杨骏诛后，尚书左仆射荀恺以楷为骏亲收付廷尉，傅祗证楷无罪得赦。（《晋书》卷四十七·傅祗传）"
+    },
+    {
+      "source": "sima-chi",
+      "target": "fu-zhi",
+      "type": "ruler-subject",
+      "note": "晋怀帝朝傅祗任右仆射、中书监、司徒，洛阳陷后于河阴建行台为盟主。（《晋书》卷四十七·傅祗传）"
+    },
+    {
+      "source": "fu-zhi",
+      "target": "gou-xi",
+      "type": "peer",
+      "since": 311,
+      "note": "永嘉五年大将军苟晞表请迁都，朝廷遂使司徒傅祗出诣河阴修治舟楫。（《晋书》卷四十七·傅祗传）"
+    },
+    {
+      "source": "sima-yan",
+      "target": "hu-fen",
+      "type": "ruler-subject",
+      "note": "胡奋女胡芳入选武帝为贵嫔，奋任左仆射、镇军大将军、平南将军伐吴。（《晋书》卷五十七·胡奋传）"
+    },
+    {
+      "source": "hu-fen",
+      "target": "yang-jun",
+      "type": "rival",
+      "since": 276,
+      "note": "杨骏以后父骄傲，胡奋直言「与天家婚未有不灭门者」，骏虽衔而不能害。（《晋书》卷五十七·胡奋传）"
+    },
+    {
+      "source": "hu-fen",
+      "target": "du-yu",
+      "type": "peer",
+      "since": 280,
+      "note": "太康元年伐吴，胡奋出夏口克江安，与镇南大将军杜预分道进击平荆楚。（《资治通鉴》卷八十一）"
+    },
+    {
+      "source": "suo-jing",
+      "target": "wei-guan",
+      "type": "peer",
+      "note": "索靖与尚书令卫瓘俱以善草书知名当世，武帝甚爱重之。（《晋书》卷六十·索靖传）"
+    },
+    {
+      "source": "suo-jing",
+      "target": "suo-lin",
+      "type": "kin",
+      "note": "索綝为索靖少子，靖称其为「廊庙之才」。（《晋书》卷六十·索靖传）"
+    },
+    {
+      "source": "suo-jing",
+      "target": "sima-yong",
+      "type": "rival",
+      "since": 303,
+      "note": "太安二年河间王颙举兵逼洛阳，索靖以游击将军督军迎战，破敌而被伤卒。（《晋书》卷六十·索靖传）"
+    },
+    {
+      "source": "sima-ye",
+      "target": "suo-lin",
+      "type": "ruler-subject",
+      "since": 313,
+      "note": "索綝与阎鼎等拥立愍帝于长安，累官太尉、尚书左仆射、录尚书事。（《晋书》卷六十·索綝传）"
+    },
+    {
+      "source": "suo-lin",
+      "target": "qu-yun",
+      "type": "peer",
+      "note": "同为西晋末关中重臣，先共逐阎鼎、扶立愍帝，建兴四年并守长安小城至出降。（《晋书》卷六十、八十九）"
+    },
+    {
+      "source": "suo-lin",
+      "target": "liu-yao",
+      "type": "rival",
+      "since": 314,
+      "note": "建兴年间索綝屡与刘曜战于关中，城危时密子求降遭曜斩斥，终送平阳被戮。（《资治通鉴》卷八十九）"
+    },
+    {
+      "source": "sima-yong",
+      "target": "zhang-fang",
+      "type": "ruler-subject",
+      "note": "张方为河间王颙心腹大将，东攻洛阳、劫惠帝迁长安，光熙元年颙疑其反使郅辅斩之。（《晋书》卷六十·张方传）"
+    },
+    {
+      "source": "zhang-fang",
+      "target": "sima-yi-changsha",
+      "type": "rival",
+      "since": 303,
+      "note": "太安二年张方攻洛阳屡败于长沙王乂，旋夜进逼城反败乂，遂炙杀乂于营。（《晋书》卷六十·张方传）"
+    },
+    {
+      "source": "zhang-fang",
+      "target": "sima-zhong",
+      "type": "rival",
+      "since": 304,
+      "note": "永兴元年张方兵入洛阳宫殿强劫晋惠帝西迁长安，纵兵大掠。（《晋书》卷六十·张方传）"
+    },
+    {
+      "source": "sima-yue-donghai",
+      "target": "gou-xi",
+      "type": "rival",
+      "since": 310,
+      "note": "苟晞初为东海王越前锋破汲桑，后因潘滔等构陷与越反目，移檄声讨。（《晋书》卷六十一·苟晞传）"
+    },
+    {
+      "source": "gou-xi",
+      "target": "shi-le",
+      "type": "rival",
+      "since": 307,
+      "note": "苟晞屡破石勒于河北、东武阳，永嘉五年九月蒙城战败为勒擒杀。（《资治通鉴》卷八十六至八十七）"
+    },
+    {
+      "source": "sima-chi",
+      "target": "gou-xi",
+      "type": "ruler-subject",
+      "since": 310,
+      "note": "晋怀帝恶东海王越专权，密诏苟晞讨越并加授大将军大都督。（《晋书》卷六十一·苟晞传）"
+    },
+    {
+      "source": "sima-ye",
+      "target": "qu-yun",
+      "type": "ruler-subject",
+      "since": 313,
+      "note": "麴允助立愍帝于长安，任尚书左仆射、录尚书事，降汉后至平阳伏地痛哭殉节。（《晋书》卷八十九·麴允传）"
+    },
+    {
+      "source": "qu-yun",
+      "target": "liu-yao",
+      "type": "rival",
+      "since": 314,
+      "note": "麴允率军拒刘曜于关中，灵武、北地失利后与索綝死守长安小城。（《晋书》卷八十九·麴允传）"
     }
   ],
   "events": [

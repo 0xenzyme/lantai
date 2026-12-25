@@ -34,6 +34,15 @@ sources:
   - work: 清史稿
     part: 圣祖本纪
     kind: classic
+  - work: 清史稿
+    part: 卷7·圣祖本纪二
+    kind: classic
+  - work: 清史稿
+    part: 卷8·圣祖本纪三
+    kind: classic
+  - work: 清史稿
+    part: 卷84·礼志·先师孔子
+    kind: classic
 works:
   - id: kang-xi-wanshi-shibiao
     title: 万世师表
@@ -61,6 +70,56 @@ works:
         kind: classic
     year: 1705
     yearAccuracy: exact
+  - id: kang-xi-zhoukongmeng-miaobei
+    title: 周公孔子孟子庙碑
+    kind: calligraphy
+    year: 1687
+    yearAccuracy: exact
+    note: 康熙二十六年五月壬辰，圣祖自制周公、孔子、孟子庙碑文，御书勒石。
+    sources:
+      - work: 清史稿
+        part: 卷7·圣祖本纪二
+        kind: classic
+  - id: kang-xi-caozhi-qingjie
+    title: 操志清洁匾额
+    kind: calligraphy
+    year: 1703
+    yearAccuracy: exact
+    note: 康熙四十二年十一月己未西巡西安，赐盩厔徵士李颙御书「操志清洁」匾额。
+    sources:
+      - work: 清史稿
+        part: 卷8·圣祖本纪三
+        kind: classic
+  - id: kang-xi-xianzhe-yixiu
+    title: 贤哲遗休额
+    kind: calligraphy
+    year: 1703
+    yearAccuracy: exact
+    note: 康熙四十二年十二月庚辰次磁州，御书「贤哲遗休」额悬先贤子贡墓。
+    sources:
+      - work: 清史稿
+        part: 卷8·圣祖本纪三
+        kind: classic
+  - id: kang-xi-lingdu-anlan
+    title: 灵渎安澜额
+    kind: calligraphy
+    year: 1704
+    yearAccuracy: exact
+    note: 康熙四十三年二月甲戌封淮神为长源佑顺大淮之神，御书「灵渎安澜」额悬之。
+    sources:
+      - work: 清史稿
+        part: 卷8·圣祖本纪三
+        kind: classic
+  - id: kang-xi-zhide-wuming
+    title: 至德无名额
+    kind: calligraphy
+    year: 1705
+    yearAccuracy: exact
+    note: 康熙四十四年四月戊寅南巡江南，御书「至德无名」额悬吴太伯祠。
+    sources:
+      - work: 清史稿
+        part: 卷8·圣祖本纪三
+        kind: classic
 experiences:
   - id: kang-xi-jiwei-banian
     label: 八岁即位四大臣辅政

@@ -265,6 +265,45 @@
       ]
     },
     {
+      "source": "li-mu-sui",
+      "target": "su-wei",
+      "type": "peer",
+      "directed": false,
+      "since": 582,
+      "notes": [
+        "苏威劝迁新都未纳，复因太史奏状与太师李穆抗表请迁遂定大兴之议（《隋书》卷37·李穆传）"
+      ],
+      "topicIds": [
+        "sui"
+      ]
+    },
+    {
+      "source": "su-wei",
+      "target": "wang-yi-sui",
+      "type": "rival",
+      "directed": false,
+      "since": 581,
+      "notes": [
+        "苏威欲减功臣田以给民，王谊于朝堂直奏驳之竟寝威议（《隋书》卷40·王谊传）"
+      ],
+      "topicIds": [
+        "sui"
+      ]
+    },
+    {
+      "source": "fan-zigai",
+      "target": "su-wei",
+      "type": "peer",
+      "directed": false,
+      "since": 615,
+      "notes": [
+        "雁门围解后，纳言苏威议削减战时勋格，樊子盖执奏朝廷不宜失信（《隋书》卷63·樊子盖传）"
+      ],
+      "topicIds": [
+        "sui"
+      ]
+    },
+    {
       "source": "su-chuo",
       "target": "su-wei",
       "type": "kin",
@@ -275,7 +314,14 @@
       "topicIds": []
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "id": "kaihuang-ding-yanyue",
+      "roles": [
+        "person"
+      ]
+    }
+  ],
   "collections": [
     "suichu-kaiguo-gongchen"
   ],

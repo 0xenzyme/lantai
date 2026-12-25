@@ -58,6 +58,16 @@ works:
         part: 竹石图·本幅题款
         note: 故宫博物院藏品：https://www.dpm.org.cn/collection/paint/229701.html
         kind: classic
+  - id: li-fangying-hezuo-huahui-tuzhou
+    title: 合作花卉图轴
+    kind: painting
+    year: 1747
+    yearAccuracy: exact
+    note: 乾隆十二年（丁卯）秋，汪士慎画梅，李鱓补佛手、石菖蒲，李方膺添月季，郑燮题诗。
+    sources:
+      - work: 郑板桥集
+        part: 题合作花卉图轴
+        kind: classic
 ---
 
 李方膺字虬仲，号晴江，江苏南通人。由父荫出任知县，宦迹在山东、安徽；罢官后寄居南京项氏借园，往来扬州，以卖画为生。因此他的画虽常放在扬州画家中来谈，落款却不见得写在扬州。纸上有时留下一座楼的名字，有时连巷名和月份都有，两幅画并读，还能看出他如何随画幅与四时换用笔墨。

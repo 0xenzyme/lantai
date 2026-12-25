@@ -188,6 +188,71 @@
       "topicIds": [
         "qin"
       ]
+    },
+    {
+      "source": "she-jian",
+      "target": "zhang-han",
+      "type": "peer",
+      "directed": false,
+      "since": -208,
+      "notes": [
+        "章邯破邯郸后筑甬道供粟，以王离、涉间、苏角围巨鹿（《史记》卷7·项羽本纪）"
+      ],
+      "topicIds": [
+        "qin"
+      ]
+    },
+    {
+      "source": "su-jiao",
+      "target": "zhang-han",
+      "type": "peer",
+      "directed": false,
+      "since": -208,
+      "notes": [
+        "章邯军棘原护粮甬道，策应王离、苏角巨鹿之围（《史记》卷7·项羽本纪）"
+      ],
+      "topicIds": [
+        "qin"
+      ]
+    },
+    {
+      "source": "tian-zang",
+      "target": "zhang-han",
+      "type": "rival",
+      "directed": false,
+      "since": -208,
+      "notes": [
+        "田臧自将精兵西迎章邯军于敖仓，交战阵殁军溃（《史记》卷48·陈涉世家）"
+      ],
+      "topicIds": [
+        "qin"
+      ]
+    },
+    {
+      "source": "zhang-han",
+      "target": "zhou-shi-qin",
+      "type": "rival",
+      "directed": false,
+      "since": -208,
+      "notes": [
+        "章邯进围临济，击破杀出援魏王咎的周市及齐楚救军（《史记》卷90·魏豹彭越列传）"
+      ],
+      "topicIds": [
+        "qin"
+      ]
+    },
+    {
+      "source": "wei-jiu",
+      "target": "zhang-han",
+      "type": "rival",
+      "directed": false,
+      "since": -208,
+      "notes": [
+        "章邯大军围临济，魏王咎为百姓约降后自烧杀（《史记》卷90·魏豹彭越列传）"
+      ],
+      "topicIds": [
+        "qin"
+      ]
     }
   ],
   "events": [
@@ -264,6 +329,10 @@
       "proseLinks": {
         "note": [
           {
+            "text": "魏咎",
+            "personId": "wei-jiu"
+          },
+          {
             "text": "田儋",
             "personId": "tian-dan-qiwang"
           },
@@ -307,8 +376,16 @@
             "personId": "wang-li"
           },
           {
+            "text": "涉间",
+            "personId": "she-jian"
+          },
+          {
             "text": "项羽",
             "personId": "xiang-yu"
+          },
+          {
+            "text": "苏角",
+            "personId": "su-jiao"
           }
         ]
       }
@@ -430,6 +507,10 @@
       "personId": "zhou-wen"
     },
     {
+      "text": "魏咎",
+      "personId": "wei-jiu"
+    },
+    {
       "text": "田儋",
       "personId": "tian-dan-qiwang"
     },
@@ -446,8 +527,16 @@
       "personId": "wang-li"
     },
     {
+      "text": "涉间",
+      "personId": "she-jian"
+    },
+    {
       "text": "项羽",
       "personId": "xiang-yu"
+    },
+    {
+      "text": "苏角",
+      "personId": "su-jiao"
     },
     {
       "text": "长史欣",
